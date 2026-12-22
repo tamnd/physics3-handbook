@@ -17,11 +17,11 @@ The sodium D lines in the Kitt Peak atlas of the Sun seen as a star, at its full
 :::
 
 ::: misconception mis:spc-colour-makeup (The colour of a star tells its make-up)
-"A blue star is made of different stuff from a red one." The colour of a hot body comes from its temperature, @sec:spc-blackbody. An iron poker in a fire glows red, then orange, then yellowish white as it heats, and it stays iron. The make-up shows in the lines, not in the colour of the glow. Each element has its own wavelengths, and the lines of hydrogen, sodium and iron are found by their places in the spectrum, @sec:spc-lines.
+"A blue star is made of other elements than a red one." The colour of a hot body comes from its temperature, @sec:spc-blackbody. An iron poker in a fire glows red, then orange, then yellowish white as it heats, and it stays iron. The make-up shows in the lines, not in the colour of the glow. Each element has its own wavelengths, and the lines of hydrogen, sodium and iron are found by their places in the spectrum, @sec:spc-lines.
 :::
 
 ::: misconception mis:spc-doppler-colour (A star that moves away looks redder)
-"A star that moves away from us looks redder, and one that comes nearer looks bluer." The Doppler shift multiplies every wavelength by the same factor $1 + z$, and the glow of a star is a broad curve. At $\qty{100}{km/s}$, close to the radial velocity of Barnard's star, $z = 3.3 \times 10^{-4}$ and the peak of a 5772 K black body moves from $\qty{502.0}{nm}$ to $\qty{502.2}{nm}$, @fig:spc-mis-doppler-colour. The eye cannot see that. The shift shows in the narrow lines, measured with a spectrograph, @sec:spc-doppler.
+"A star that moves away from us looks redder, and one that comes nearer looks bluer." The Doppler shift multiplies every wavelength by the same factor $1 + z$, and the glow of a star is a broad curve. At $\qty{100}{km/s}$, close to the radial velocity of Barnard's star, $z = 3.3 \times 10^{-4}$. The peak of a 5772 K black body then moves from $\qty{502.0}{nm}$ to $\qty{502.2}{nm}$, @fig:spc-mis-doppler-colour. The eye cannot see that. The shift shows in the narrow lines, measured with a spectrograph, @sec:spc-doppler.
 :::
 
 ::: figure fig:spc-mis-doppler-colour {fig=a1-05-mis-doppler-colour width=1}

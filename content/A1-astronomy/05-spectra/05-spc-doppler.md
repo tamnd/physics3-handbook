@@ -2,7 +2,7 @@
 title: The Doppler shift
 ---
 
-In the laboratory each line of an element has a fixed wavelength: H$\alpha$ of hydrogen sits at $\qty{656.28}{nm}$ in air, whatever lamp gives it. In the spectrum of a star the same pattern of lines appears, but each line sits a little to one side. The pattern tells which element it is (@sec:spc-lines), and the shift tells how the star moves. This section measures that motion with the [[doppler-effect]] of Volume M2 (@sec:wsp-light-doppler).
+In the laboratory each line of an element has a fixed wavelength: H$\alpha$ of hydrogen sits at $\qty{656.28}{nm}$ in air, whatever lamp gives it. In the spectrum of a star the same pattern of lines appears, but each line sits a little to one side. The pattern tells which element it is (@sec:spc-lines), and the shift tells how the star moves. This section measures that motion with the Doppler effect of Volume M2 (@sec:wsp-light-doppler).
 
 ## The shift of a line
 
@@ -64,9 +64,7 @@ The telescope moves too. The Earth goes around the Sun at $\qty{29.8}{km/s}$ (@e
 
 The Sun turns, and its two edges move along the line of sight in opposite directions. Seen from the Earth with north up, the east edge (on the left) comes towards us and the west edge (on the right) moves away, @fig:spc-sun-rotation. So a line from the east edge is shifted to the blue, and the same line from the west edge to the red.
 
-::: safety
 Never look at the Sun, with the eye or through any instrument, and never point a spectroscope, a phone or binoculars at it. The measurements of this section come from solar telescopes built for them.
-:::
 
 ::: figure fig:spc-sun-rotation {fig=a1-05-sun-rotation width=1}
 The rotation of the Sun in its spectrum. Left: the disk of the Sun with north up and east on the left, as on the sky, a sketch not to scale. The east edge comes towards us and the west edge moves away. Right: a model of the core of H$\alpha$ from the two edges. The profile is that of the light of the whole Sun from the Kitt Peak atlas [@kurucz2005], moved by $\qty{-0.0044}{nm}$ for the east edge and $\qty{+0.0044}{nm}$ for the west edge. The dashed line marks the core of the profile at rest.
@@ -78,7 +76,7 @@ At the east edge of the Sun the line H$\alpha$ is shifted by $\qty{-0.0044}{nm}$
 Half the difference of the two shifts is $\qty{0.0044}{nm}$. Any shift that the two edges share, from the motion of the Earth for example, drops out of the difference. By @eq:spc-radial-velocity
 $$ v = c\,\frac{\Delta\lambda}{\lambda_0} = \const[4]{c} \times \frac{\qty{0.0044}{nm}}{\qty{656.28}{nm}} = \qty{2.0}{km/s} . $$
 The edge goes once around a circle of radius $R_\odot = \const{R_sun}$ in the time
-$$ P = \frac{2\pi R_\odot}{v} = \frac{2\pi \times \qty{6.957e5}{km}}{\qty{2.0}{km/s}} = \qty{2.2e6}{s} = \qty{25}{d} . $$
+$$ P = \frac{2\pi R_\odot}{v} = \frac{2\pi \times \const{R_sun}}{\qty{2.0}{km/s}} = \qty{2.2e6}{s} = \qty{25}{d} . $$
 The table of Fraknoi and his co-authors gives 24 days 16 hours for the equator, from sunspots and from the Doppler shift at the edge of the Sun [@fraknoi2022, Table 15.1]. Both round to 25 days.
 :::
 

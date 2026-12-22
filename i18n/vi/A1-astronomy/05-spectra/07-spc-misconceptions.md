@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về quang phổ
 source: content/A1-astronomy/05-spectra/07-spc-misconceptions.md
-source_hash: "46212838"
+source_hash: "0dc7029b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -21,11 +21,11 @@ Các vạch D của natri trong atlas Kitt Peak của Mặt Trời nhìn như m�
 :::
 
 ::: misconception mis:spc-colour-makeup (Màu của một ngôi sao cho biết thành phần của nó)
-"Một sao lam được làm từ chất khác với một sao đỏ." Màu của một vật nóng đến từ nhiệt độ của nó, @sec:spc-blackbody. Một que cời bằng sắt trong lửa phát sáng đỏ, rồi cam, rồi trắng ngả vàng khi nóng lên, và nó vẫn là sắt. Thành phần hiện ra trong các vạch, không phải trong màu của ánh sáng phát ra. Mỗi nguyên tố có các bước sóng riêng, và các vạch của hiđrô, natri và sắt được nhận ra nhờ chỗ của chúng trong quang phổ, @sec:spc-lines.
+"Một sao lam được làm từ những nguyên tố khác với một sao đỏ." Màu của một vật nóng đến từ nhiệt độ của nó, @sec:spc-blackbody. Một que cời bằng sắt trong lửa phát sáng đỏ, rồi cam, rồi trắng ngả vàng khi nóng lên, và nó vẫn là sắt. Thành phần hiện ra trong các vạch, không phải trong màu của ánh sáng phát ra. Mỗi nguyên tố có các bước sóng riêng, và các vạch của hiđrô, natri và sắt được nhận ra nhờ chỗ của chúng trong quang phổ, @sec:spc-lines.
 :::
 
 ::: misconception mis:spc-doppler-colour (Một ngôi sao đi ra xa trông đỏ hơn)
-"Một ngôi sao đi ra xa ta trông đỏ hơn, và một ngôi sao lại gần trông lam hơn." Dịch chuyển Doppler nhân mọi bước sóng với cùng một thừa số $1 + z$, và ánh sáng phát ra của một ngôi sao là một đường cong rộng. Ở $\qty{100}{km/s}$, gần bằng vận tốc xuyên tâm của sao Barnard, $z = 3{,}3 \times 10^{-4}$ và đỉnh phổ của một vật đen 5772 K dời từ $\qty{502.0}{nm}$ đến $\qty{502.2}{nm}$, @fig:spc-mis-doppler-colour. Mắt không thể thấy điều đó. Độ dịch hiện ra trong các vạch hẹp, đo bằng một máy quang phổ, @sec:spc-doppler.
+"Một ngôi sao đi ra xa ta trông đỏ hơn, và một ngôi sao lại gần trông lam hơn." Dịch chuyển Doppler nhân mọi bước sóng với cùng một thừa số $1 + z$, và ánh sáng phát ra của một ngôi sao là một đường cong rộng. Ở $\qty{100}{km/s}$, gần bằng vận tốc xuyên tâm của sao Barnard, $z = 3{,}3 \times 10^{-4}$. Khi đó đỉnh phổ của một vật đen 5772 K dời từ $\qty{502.0}{nm}$ đến $\qty{502.2}{nm}$, @fig:spc-mis-doppler-colour. Mắt không thể thấy điều đó. Độ dịch hiện ra trong các vạch hẹp, đo bằng một máy quang phổ, @sec:spc-doppler.
 :::
 
 ::: figure fig:spc-mis-doppler-colour {fig=a1-05-mis-doppler-colour width=1}

@@ -1,12 +1,12 @@
 ---
 title: Dịch chuyển Doppler
 source: content/A1-astronomy/05-spectra/05-spc-doppler.md
-source_hash: "d0d69c12"
+source_hash: "0d435e25"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Trong phòng thí nghiệm, mỗi vạch của một nguyên tố có một bước sóng cố định: vạch H$\alpha$ của hiđrô nằm ở $\qty{656.28}{nm}$ trong không khí, dù đèn nào phát ra nó. Trong quang phổ của một ngôi sao, cùng một mẫu vạch đó xuất hiện, nhưng mỗi vạch lệch đi một chút về một phía. Mẫu vạch cho biết đó là nguyên tố nào (@sec:spc-lines), còn độ dịch cho biết ngôi sao chuyển động ra sao. Mục này đo chuyển động đó bằng [[doppler-effect]] của Tập M2 (@sec:wsp-light-doppler).
+Trong phòng thí nghiệm, mỗi vạch của một nguyên tố có một bước sóng cố định: vạch H$\alpha$ của hiđrô nằm ở $\qty{656.28}{nm}$ trong không khí, dù đèn nào phát ra nó. Trong quang phổ của một ngôi sao, cùng một mẫu vạch đó xuất hiện, nhưng mỗi vạch lệch đi một chút về một phía. Mẫu vạch cho biết đó là nguyên tố nào (@sec:spc-lines), còn độ dịch cho biết ngôi sao chuyển động ra sao. Mục này đo chuyển động đó bằng hiệu ứng Doppler của Tập M2 (@sec:wsp-light-doppler).
 
 ## Độ dịch của một vạch
 
@@ -68,9 +68,7 @@ Kính thiên văn cũng chuyển động. Trái Đất đi quanh Mặt Trời v�
 
 Mặt Trời tự quay, và hai mép của nó chuyển động dọc theo đường ngắm theo hai chiều ngược nhau. Nhìn từ Trái Đất với hướng bắc ở trên, mép đông (bên trái) tiến về phía ta còn mép tây (bên phải) đi ra xa, @fig:spc-sun-rotation. Vì vậy một vạch từ mép đông dịch về phía lam, và cùng vạch đó từ mép tây dịch về phía đỏ.
 
-::: safety
 Đừng bao giờ nhìn vào Mặt Trời, bằng mắt thường hay qua bất kì dụng cụ nào, và đừng bao giờ hướng kính quang phổ, điện thoại hay ống nhòm vào nó. Các phép đo của mục này lấy từ những kính thiên văn Mặt Trời được làm riêng cho việc đó.
-:::
 
 ::: figure fig:spc-sun-rotation {fig=a1-05-sun-rotation width=1}
 Sự quay của Mặt Trời trong quang phổ của nó. Trái: đĩa Mặt Trời với hướng bắc ở trên và hướng đông ở bên trái, như trên bầu trời, một hình phác không theo tỉ lệ. Mép đông tiến về phía ta và mép tây đi ra xa. Phải: một mô hình của lõi vạch H$\alpha$ từ hai mép. Đường cong là của ánh sáng toàn bộ Mặt Trời từ atlas Kitt Peak [@kurucz2005], dịch đi $\qty{-0.0044}{nm}$ với mép đông và $\qty{+0.0044}{nm}$ với mép tây. Đường đứt nét đánh dấu lõi của đường cong khi đứng yên.
@@ -82,7 +80,7 @@ Sự quay của Mặt Trời trong quang phổ của nó. Trái: đĩa Mặt Tr�
 Nửa hiệu của hai độ dịch là $\qty{0.0044}{nm}$. Mọi độ dịch mà hai mép có chung, chẳng hạn từ chuyển động của Trái Đất, bị loại khỏi hiệu đó. Theo @eq:spc-radial-velocity
 $$ v = c\,\frac{\Delta\lambda}{\lambda_0} = \const[4]{c} \times \frac{\qty{0.0044}{nm}}{\qty{656.28}{nm}} = \qty{2.0}{km/s} . $$
 Mép đi hết một vòng tròn bán kính $R_\odot = \const{R_sun}$ trong thời gian
-$$ P = \frac{2\pi R_\odot}{v} = \frac{2\pi \times \qty{6.957e5}{km}}{\qty{2.0}{km/s}} = \qty{2.2e6}{s} = \qty{25}{d} . $$
+$$ P = \frac{2\pi R_\odot}{v} = \frac{2\pi \times \const{R_sun}}{\qty{2.0}{km/s}} = \qty{2.2e6}{s} = \qty{25}{d} . $$
 Bảng của Fraknoi và các đồng tác giả cho 24 ngày 16 giờ ở xích đạo, từ các vết đen và từ dịch chuyển Doppler ở mép Mặt Trời [@fraknoi2022, Table 15.1]. Cả hai làm tròn thành 25 ngày.
 :::
 

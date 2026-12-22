@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.41pt" height="102.67pt" viewBox="0 0 376.41 102.67">
-<!-- figure a1-05-redshift-comb from figs/A1/a1-05-redshift-comb.py, function redshift_comb; no label -->
-<metadata id="m3-figure">{"name": "a1-05-redshift-comb", "source": "figs/A1/a1-05-redshift-comb.py", "function": "redshift_comb", "labels": [], "sha256": "408187c1a8184299948785e342cafab503ea5478801e34954d472818f73e8150", "alt": "Two horizontal spectra from 400 to 700 nm, violet on the left to red on the right, over a wavelength axis. The upper strip, at rest, has four dark lines of hydrogen at 410, 434, 486 and 656 nm. The lower strip, redshift z = 0.02, has the same four lines, each moved to the right. Thin slanted lines join each line to its new place, and the shifts are written beside them: 8.2, 8.7, 9.7 and 13.1 nm, larger for the redder lines."}</metadata>
+<!-- figure a1-05-redshift-comb from figs/A1/a1-05-redshift-comb.py, function redshift_comb; fig:spc-redshift-comb -->
+<metadata id="m3-figure">{"name": "a1-05-redshift-comb", "source": "figs/A1/a1-05-redshift-comb.py", "function": "redshift_comb", "labels": ["fig:spc-redshift-comb"], "sha256": "d79477a200f58bd77f3a68421c69e4d96f0229c153d1ccf1f108947f5d3e1bc4", "alt": "Two horizontal spectra from 400 to 700 nm, violet on the left to red on the right, over a wavelength axis. The upper strip, at rest, has four dark lines of hydrogen at 410, 434, 486 and 656 nm. The lower strip, redshift z = 0.02, has the same four lines, each moved to the right. Thin slanted lines join each line to its new place, and the shifts are written beside them: 8.2, 8.7, 9.7 and 13.1 nm, larger for the redder lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

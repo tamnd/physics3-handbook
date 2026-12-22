@@ -3882,11 +3882,6 @@
   dim: L
   unit: m
   home: A1/05-spectra
-- symbol: \Delta\lambda
-  name: shift of a line from its wavelength at rest
-  dim: L
-  unit: m
-  home: A1/05-spectra
 - symbol: z
   name: redshift
   dim: 1
