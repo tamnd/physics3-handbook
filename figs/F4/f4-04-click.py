@@ -40,13 +40,13 @@ def click(a, b):
     f = ph.Frame(a, (-0.1, 1.1), (0, 170), box=(0, 0, 2.3, 1.6))
     f.axes("t", "F", "ms", "N", xticks=[0, 0.5, 1.0], yticks=[0, 50, 100, 150], grid=False)
     g = ph.Frame(b, (0, 5), (0, 11.5), box=(0, 0, 2.3, 1.6))
-    g.axes("\\nu", "|\\tilde{F}|", "kHz", "mN s", xticks=[0, 1, 2, 3, 4, 5], yticks=[0, 5, 10], grid=False)
+    g.axes("\\nu", "|\\tilde{F}|", "kHz", "mN\\,s", xticks=[0, 1, 2, 3, 4, 5], yticks=[0, 5, 10], grid=False)
     b.path([g(0.88, 0.0), g(0.88, 11.5)], color="muted", width=style.CTRL, dash="dashed")
     for i, tau in enumerate(TAUS):
         col, dash = f"series{i + 1}", style.SERIES_DASH[i]
         f.curve((T * 1e3, halfsine(T, tau, J)), color=col, width=style.CURVE, dash=dash)
         g.curve((NU / 1e3, 1e3 * J * halfsine_spec(NU, tau)), color=col, width=style.CURVE, dash=dash)
-    for tau, x, y in ((1.0, 0.75, 15.7), (0.3, 0.3, 52.4), (0.1, 0.12, 150.0)):
+    for tau, x, y in ((1.0, 0.7, 30.0), (0.3, 0.3, 55.0), (0.1, 0.12, 150.0)):
         a.label(f(x, y), f"\\tau = {tau:g}\\,\\mathrm{{ms}}", pos="right", size="small")
     b.label(g(0.88, 11.0), "880\\,\\mathrm{Hz}", pos="right", size="small")
     a.caption = "the taps"

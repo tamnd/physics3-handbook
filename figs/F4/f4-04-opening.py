@@ -37,17 +37,17 @@ ALT = ("(a) A sketch of a wine glass on its stem, with the point of a pencil tou
 
 @figure("f4-04-opening", size=(FULL, 3.3), panels=4, cols=2, share=False, alt=ALT)
 def opening(a, b, c, d):
-    a.view(-1.3, 2.9, -1.35, 1.35)
-    bowl = [(0.8 * math.sin(u), 0.95 - 0.95 * (1 - math.cos(u)) ** 0.8) for u in np.linspace(-1.35, 1.35, 61)]
+    a.view(-1.3, 2.9, -1.35, 1.45)
+    bowl = [(0.7 * math.sin(u), 1.0 - 0.9 * math.cos(u)) for u in np.linspace(-1.45, 1.45, 61)]
     a.path(bowl, color="ink", width=style.CURVE)
-    a.path([(0.0, bowl[30][1] - 0.02), (0.0, -0.95)], color="ink", width=style.CURVE)
-    a.path([(-0.45, -1.0), (0.45, -1.0)], color="ink", width=style.CURVE)
+    a.path([(0.0, 0.1), (0.0, -0.95)], color="ink", width=style.CURVE)
+    a.path([(-0.45, -0.95), (0.45, -0.95)], color="ink", width=style.CURVE)
     rim = bowl[-1]
-    a.path([(rim[0] + 0.05, rim[1] + 0.05), (rim[0] + 0.95, rim[1] + 0.55)], color="accent", width=2.2)
-    a.text((rim[0] + 0.85, rim[1] + 0.25), "pencil")
+    a.path([(rim[0] + 0.04, rim[1] + 0.02), (rim[0] + 0.9, rim[1] + 0.35)], color="accent", width=2.2)
+    a.text((rim[0] + 0.75, rim[1] - 0.05), "pencil", pos="below")
     a.region([(1.9, -0.75), (2.5, -0.75), (2.5, 0.35), (1.9, 0.35)], color="muted", k=0.8, edge="ink")
     a.text((2.2, -0.98), "phone")
-    a.text((0.0, -1.25), "glass")
+    a.text((0.0, -1.2), "glass")
     a.caption = "the tap"
 
     f = ph.Frame(b, (-0.05, 0.25), (0, 175), box=(0, 0, 2.3, 1.2))

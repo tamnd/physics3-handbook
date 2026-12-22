@@ -39,6 +39,6 @@ def balls(a, b):
         r = np.linspace(0, 1.4, 701)
         g.curve((r, np.minimum((r / r0) ** 3, 1.0)), color=col, width=style.CURVE, dash=dash)
     for r0, h, t in zip(AS, H, ("a_0", "a_0/1.5", "a_0/2")):
-        a.label(f(r0 / 2, h), f"a = {t}", pos="above", size="small")
+        a.label(f(r0 + 0.02, h), f"a = {t}", pos="right", size="small")
     a.caption = "the density"
     b.caption = "the charge inside $r$"

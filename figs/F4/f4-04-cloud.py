@@ -41,5 +41,5 @@ def cloud(c):
     f.axes("r", "", xticks=[0, 1, 2, 3, 4], yticks=[0, 1, 2], grid=False)
     for i, e in enumerate(EPS):
         f.curve((R, shell(R, e)), color=f"series{i + 1}", width=style.CURVE, dash=style.SERIES_DASH[i])
-        rp = e * math.sqrt(2 / 3)
-        c.label(f(rp + 0.08, shell(rp, e)), f"\\varepsilon = {e:g}", pos="right", size="small")
+    for e, x, y in ((1.0, 1.3, 0.62), (0.5, 0.75, 1.2), (0.25, 0.35, 2.2)):
+        c.label(f(x, y), f"\\varepsilon = {e:g}", pos="right", size="small")
