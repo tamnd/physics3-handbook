@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-06-exr-ellipse.py in Vietnamese.
+'east (″)': 'đông (″)'
+'west': 'tây'
+'north (″)': 'bắc (″)'
+'A graph of the path of a star on the sky over a year, with east on the left and north up, both axes in arcseconds from -0.3 to 0.3 with a grid every 0.1. The path is an ellipse centred on the origin, reaching 0.2 arcseconds to the left and to the right and 0.1 arcseconds up and down. Twelve dots mark the months.': 'Đồ thị đường đi của một ngôi sao trên bầu trời trong một năm, với phía đông ở bên trái và phía bắc ở trên, cả hai trục tính bằng giây cung từ -0,3 đến 0,3 với lưới cách nhau 0,1. Đường đi là một elip có tâm ở gốc tọa độ, vươn tới 0,2 giây cung sang trái và sang phải và 0,1 giây cung lên trên và xuống dưới. Mười hai chấm đánh dấu các tháng.'

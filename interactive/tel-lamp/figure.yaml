@@ -1,0 +1,108 @@
+# A1, chapter 4, fig:tel-spheres. The inverse square, as the still program figs/A1/a1-04-spheres.py: a small lamp S
+# sends a narrow cone of light to the right, through the spheres about S at the start distance r_1 and at the
+# distance r_2 of a card (left, side view), and the two patches of the cone seen face on (right). The reader sets the
+# power L of the lamp, sent evenly in all directions, the start distance r_1 and the distance r_2 of the card. The
+# model gives the flux F = L/(4 pi r^2) at each distance (eq:tel-inverse-square), their ratio
+# F_2/F_1 = (r_1/r_2)^2, and the area of the patch at r_2 in units of the patch A at r_1, (r_2/r_1)^2
+# (der:tel-inverse-square). The lamp is a point source with no walls, as in the derivation: the text asks for a
+# distance of at least ten times the width of the lamp, so the sliders, down to 0.3 m, suit a lamp up to 3 cm wide.
+# The start values give the still picture: r_2 = 2 r_1, so the patch at r_2 is 4A. The lamp of 1.0 W is the lamp of
+# exr:tel-torch, whose flux at 2.0 m is 0.0199 W/m^2.
+inputs:
+  - key: L
+    label:
+      en: "Power of a small lamp, sent evenly in all directions, <var>L</var> (W)"
+      vi: "Công suất của một đèn nhỏ, phát đều theo mọi hướng, <var>L</var> (W)"
+    min: 0.5
+    max: 10
+    step: 0.1
+    start: 1
+  - key: r1
+    label:
+      en: "Start distance of the card, <var>r</var><sub>1</sub> (m)"
+      vi: "Khoảng cách ban đầu của tấm bìa, <var>r</var><sub>1</sub> (m)"
+    min: 0.3
+    max: 3
+    step: 0.01
+    start: 1
+  - key: r2
+    label:
+      en: "Distance of the card, <var>r</var><sub>2</sub> (m)"
+      vi: "Khoảng cách của tấm bìa, <var>r</var><sub>2</sub> (m)"
+    min: 0.3
+    max: 4
+    step: 0.01
+    start: 2
+readout:
+  - key: F1
+    label:
+      en: "Flux at the start distance, <var>F</var><sub>1</sub>"
+      vi: "Thông lượng ở khoảng cách ban đầu, <var>F</var><sub>1</sub>"
+    unit: "W/m²"
+    digits: 4
+  - key: F2
+    label:
+      en: "Flux on the card, <var>F</var><sub>2</sub>"
+      vi: "Thông lượng trên tấm bìa, <var>F</var><sub>2</sub>"
+    unit: "W/m²"
+    digits: 4
+  - key: q
+    label:
+      en: "Ratio of the fluxes, <var>F</var><sub>2</sub>/<var>F</var><sub>1</sub>"
+      vi: "Tỉ số của hai thông lượng, <var>F</var><sub>2</sub>/<var>F</var><sub>1</sub>"
+    unit: ""
+    digits: 3
+  - key: k2
+    label:
+      en: "Area of the patch at <var>r</var><sub>2</sub>, in units of <var>A</var>"
+      vi: "Diện tích của mảnh ở <var>r</var><sub>2</sub>, tính theo <var>A</var>"
+    unit: ""
+    digits: 2
+say:
+  farther:
+    en: "At {r2} m the card is {k} times as far from the lamp as at {r1} m. The same power crosses {k2} times the area, so the flux is {q} times {F1} W/m², or {F2} W/m²."
+    vi: "Ở {r2} mét, tấm bìa ở xa đèn gấp {k} lần so với ở {r1} mét. Cùng một công suất đi qua diện tích lớn gấp {k2} lần, nên thông lượng bằng {q} lần {F1} oát trên mét vuông, tức {F2} oát trên mét vuông."
+  nearer:
+    en: "At {r2} m the card is nearer the lamp than at {r1} m. The cone of light crosses {k2} times the area, so the flux is {q} times {F1} W/m², or {F2} W/m²."
+    vi: "Ở {r2} mét, tấm bìa ở gần đèn hơn so với ở {r1} mét. Hình nón ánh sáng đi qua diện tích bằng {k2} lần, nên thông lượng bằng {q} lần {F1} oát trên mét vuông, tức {F2} oát trên mét vuông."
+  same:
+    en: "The card is at the start distance, {r1} m. The flux on it is {F1} W/m², and the patch of the cone has the area A."
+    vi: "Tấm bìa ở khoảng cách ban đầu, {r1} mét. Thông lượng trên nó là {F1} oát trên mét vuông, và mảnh của hình nón có diện tích A."
+checks:
+  # The start values, the still picture (der:tel-inverse-square, fig:tel-spheres): twice the distance, four times the
+  # area and a quarter of the flux. The lamp of 1.0 W gives 0.0199 W/m^2 at 2.0 m (exr:tel-torch (b)).
+  - in: {}
+    out: {F1: 0.07957747154594767, F2: 0.019894367886486918, q: 0.25, k2: 4, say: farther}
+  # The Predict (sec Back to the Predict, fig:tel-lamp-model): 100 lx at 1 m falls to 100/3^2 = 11.1 lx at 3 m
+  - in: {r1: 1, r2: 3}
+    out: {q: 0.11111111111111112, k2: 9, say: farther}
+  # chk:tel-flux-and-luminosity, item 3: 40 lx at 1.5 m gives 10 lx at 3.0 m
+  - in: {r1: 1.5, r2: 3}
+    out: {q: 0.25, k2: 4, say: farther}
+  # chk:tel-flux-and-luminosity, item 1 (its solution): 100 W/m^2 of a star like the Sun at 3.69 au, since
+  # 1361 W/m^2 x (1/3.69)^2 = 99.95 W/m^2; the distances in au, the ratio has no unit
+  - in: {r1: 1, r2: 3.69}
+    out: {q: 0.0734424688420326, say: farther}
+  # ex:tel-sun-mars-neptune: Mars at 1.524 au gets 43 percent of the flux at the Earth, 586 W/m^2, and a panel of
+  # 400 W gives 172 W; the distances in au
+  - in: {r1: 1, r2: 1.524}
+    out: {q: 0.43055641666838884, say: farther}
+  # exr:tel-mercury (b): from aphelion, 0.467 au, to perihelion, 0.307 au, the flux grows 2.31 times; (c) at
+  # perihelion Mercury gets 10.6 times the flux at the Earth
+  - in: {r1: 0.467, r2: 0.307}
+    out: {q: 2.313966195927809, k2: 0.4321584307324074, say: nearer}
+  - in: {r1: 1, r2: 0.307}
+    out: {q: 10.610192150579849, say: nearer}
+  # The card at the start distance
+  - in: {r1: 1.5, r2: 1.5}
+    out: {q: 1, k2: 1, say: same}
+  # Outside the sliders, the same model. sec Luminosity: L_sun = 3.828e26 W (the IAU value) at 1 au,
+  # 1.495978707e11 m, gives 1361 W/m^2, the F_earth from which the text finds L_sun = 3.83e26 W.
+  - in: {L: 3.828e+26, r1: 1.495978707e+11, r2: 1.495978707e+11}
+    out: {F1: 1361.1664654085755, say: same}
+  # ex:tel-sun-mars-neptune: Neptune at 30.07 au gets 1361/30.07^2 = 1.505 W/m^2, about one nine-hundredth;
+  # chk:tel-flux-and-luminosity, item 2: a star like the Sun a million times as far gives 1.36e-9 W/m^2
+  - in: {r1: 1, r2: 30.07}
+    out: {q: 0.0011059440177773863, say: farther}
+  - in: {r1: 1, r2: 1.0e+6}
+    out: {q: 1.0e-12, say: farther}

@@ -30,6 +30,14 @@ Chapter 3 (Planets and Kepler's laws) adds three extracts, from queries of the s
   The dates are in UT to 0.01 day.
 - extract/earth-mars-2024-2025.csv: the heliocentric positions of the Earth (399) and Mars (499) in the ecliptic and
   mean equinox of J2000, in au, each second day from 2024-09-01 to 2025-05-31 (TDB), rounded to 1e-7 au.
+- extract/jupiter-moons-2027.csv: the offsets of Io (501), Europa (502), Ganymede (503) and Callisto (504) from the
+  centre of Jupiter seen from the centre of the Earth (quantity 6: X toward the east along the right ascension, Y
+  toward the north, in arc seconds), every 3 hours from 2027-01-20 to 2027-03-05 (UT), around the opposition of
+  Jupiter of 11 February 2027; and for Jupiter (599) at 0:00 UT each day the angular diameter (quantity 13, arc
+  seconds) and the distance from the Earth (quantity 20, au). The offsets are rounded to 0.001 arc second.
+- extract/jupiter-moons-1610.csv: the same offsets of the four moons and the angular diameter and the distance of
+  Jupiter at 16:00 UT each day from 1610-01-07 to 1610-03-02, the nights of Galileo's drawings in Sidereus Nuncius,
+  about an hour after sunset in Padua.
 
 Run: python fetch.py  (standard library only). The cache is $XDG_CACHE_HOME/physics3/horizons-sky.
 """
@@ -69,6 +77,7 @@ def main():
     planets_2024_2027()
     events_2010_2035()
     earth_mars()
+    jupiter_moons()
     check_sums()
 
 
@@ -121,6 +130,9 @@ PLANETS = [("Mercury", "199", "1d"), ("Venus", "299", "1d"), ("Mars", "499", "1d
 OUT_PLANETS = os.path.join(HERE, "extract", "planets-2024-2027.csv")
 OUT_EVENTS = os.path.join(HERE, "extract", "events-2010-2035.csv")
 OUT_VECTORS = os.path.join(HERE, "extract", "earth-mars-2024-2025.csv")
+OUT_JUP27 = os.path.join(HERE, "extract", "jupiter-moons-2027.csv")
+OUT_JUP1610 = os.path.join(HERE, "extract", "jupiter-moons-1610.csv")
+MOONS = [("Io", "501"), ("Europa", "502"), ("Ganymede", "503"), ("Callisto", "504")]
 
 
 def observer(name: str, code: str, start: str, stop: str, step: str, quantities: str) -> list[list[str]]:
@@ -233,6 +245,40 @@ def earth_mars():
     print(f"earth-mars-2024-2025.csv: {len(rows)} rows")
 
 
+def _plain(code: str, name: str, start: str, stop: str, step: str, quantities: str) -> list[list[str]]:
+    """An observer table from the centre of the Earth with the default units (arc seconds for the offsets)."""
+    return table(query(name, {"COMMAND": f"'{code}'", "EPHEM_TYPE": "'OBSERVER'", "CENTER": "'500@399'",
+                              "START_TIME": f"'{start}'", "STOP_TIME": f"'{stop}'", "STEP_SIZE": f"'{step}'",
+                              "QUANTITIES": f"'{quantities}'"}))
+
+
+def _jupiter(tag: str, start: str, stop: str, step: str, jstart: str, jstop: str, out: str, n_moon: int):
+    rows = []
+    for name, code in MOONS:
+        got = _plain(code, f"{name.lower()}-offsets-{tag}", start, stop, step, "6")
+        assert len(got) == n_moon, (name, len(got))
+        for p in got:
+            # date, solar presence, lunar presence, X, Y, position angle
+            rows.append((name, p[0], f"{float(p[3]):.3f}", f"{float(p[4]):.3f}", "", ""))
+    for p in _plain("599", f"jupiter-disc-{tag}", jstart, jstop, "1d", "13,20"):
+        # date, solar presence, lunar presence, angular diameter, delta, deldot
+        rows.append(("Jupiter", p[0], "", "", f"{float(p[3]):.3f}", f"{float(p[4]):.7f}"))
+    with open(out, "w", newline="") as f:
+        f.write("# JPL Horizons (DE441 and the satellite ephemeris of Jupiter), geocentric, by "
+                "data/A1/horizons-sky/fetch.py;\n# x_arcsec east and y_arcsec north of the centre of Jupiter; "
+                "diam_arcsec and delta_au of Jupiter\n")
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["body", "date_ut", "x_arcsec", "y_arcsec", "diam_arcsec", "delta_au"])
+        w.writerows(rows)
+    print(f"{os.path.basename(out)}: {len(rows)} rows")
+
+
+def jupiter_moons():
+    _jupiter("2027", "2027-01-20 00:00", "2027-03-05 00:00", "3h", "2027-01-20", "2027-03-05", OUT_JUP27, 353)
+    _jupiter("1610", "1610-01-07 16:00", "1610-03-02 16:00", "1d", "1610-01-07 16:00", "1610-03-02 16:00",
+             OUT_JUP1610, 55)
+
+
 def check_sums():
     """Compare each extract with SHA256SUMS; add the line of an extract that is not there yet."""
     sums = os.path.join(HERE, "SHA256SUMS")
@@ -242,7 +288,7 @@ def check_sums():
             if ln.strip():
                 digest, name = ln.split()
                 old[name] = digest
-    for path in (OUT, OUT_PLANETS, OUT_EVENTS, OUT_VECTORS):
+    for path in (OUT, OUT_PLANETS, OUT_EVENTS, OUT_VECTORS, OUT_JUP27, OUT_JUP1610):
         name = os.path.relpath(path, HERE)
         digest = hashlib.sha256(open(path, "rb").read()).hexdigest()
         if name in old:

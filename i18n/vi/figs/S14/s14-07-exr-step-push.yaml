@@ -1,0 +1,2 @@
+# The labels of figs/S14/s14-07-exr-step-push.py in Vietnamese.
+'A graph of the net force F in newtons, from minus 1.0 to 1.0, against the time t in seconds, from 0 to 5. The force is 1.0 from 0 to 1 s, 0.5 from 1 to 2 s, 0 from 2 to 3 s, minus 1.0 from 3 to 4 s, and 0 after 4 s. The steps are joined by vertical lines.': 'Đồ thị hợp lực F tính bằng niutơn, từ âm 1,0 đến 1,0, theo thời gian t tính bằng giây, từ 0 đến 5. Lực bằng 1,0 từ 0 đến 1 s, 0,5 từ 1 đến 2 s, 0 từ 2 đến 3 s, âm 1,0 từ 3 đến 4 s, và 0 sau 4 s. Các bậc được nối bằng những đoạn thẳng đứng.'

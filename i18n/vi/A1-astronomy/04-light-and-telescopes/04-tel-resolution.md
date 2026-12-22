@@ -1,7 +1,7 @@
 ---
 title: Độ phân giải
 source: content/A1-astronomy/04-light-and-telescopes/04-tel-resolution.md
-source_hash: "adcdb7de"
+source_hash: "b3259b44"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Hai ngôi sao sát nhau cho hai ảnh nhiễu xạ Airy. Ánh sáng của hai ng
 $$ \theta_\mathrm{R} = 1.22\,\frac{\lambda}{D} , $$ {#eq:tel-rayleigh}
 tính bằng radian. Quy tắc này dành cho hai điểm sáng như nhau và một kính thiên văn chỉ bị giới hạn bởi nhiễu xạ. Ở khoảng cách này, tổng của hai hình nhiễu xạ giảm xuống 73,5 phần trăm của các đỉnh tại điểm giữa hai ảnh, @fig:tel-rayleigh. Gần hơn $0{,}78\,\theta_\mathrm{R}$ thì chỗ lõm biến mất và hai ảnh thành một hình bầu dục.
 
-::: figure fig:tel-rayleigh {fig=a1-04-rayleigh width=1}
+::: figure fig:tel-rayleigh {fig=a1-04-rayleigh width=1 interactive=tel-rayleigh}
 Hai ngôi sao như nhau nhìn qua một lỗ tròn, ở khoảng cách bằng 1,5 lần, 1 lần và 0,6 lần giới hạn Rayleigh $\theta_\mathrm{R}$ của @eq:tel-rayleigh. Trên: các ảnh, đậm hơn ở chỗ nhiều ánh sáng hơn. Dưới: ánh sáng dọc theo đường qua hai ngôi sao, hai hình nhiễu xạ đơn (nét đứt) và tổng của chúng (nét liền). Ở $\theta_\mathrm{R}$ tổng giảm xuống 0,735 của các đỉnh; ở $0{,}6\,\theta_\mathrm{R}$ nó chỉ có một đỉnh.
 :::
 
@@ -50,7 +50,7 @@ dù kính thiên văn lớn đến đâu. Với $r_0 = \qty{10}{cm}$ ở $\lambd
 
 @fig:tel-seeing là một mô hình tính toán của điều này. Trong một lần phơi sáng ngắn, ngắn hơn thời gian không khí kịp thay đổi, ảnh là một đám những đốm sáng nhỏ. Mỗi đốm sáng nhỏ cỡ đĩa Airy, và đám đốm rộng khoảng $\lambda/r_0$. Trong một lần phơi sáng dài, các đốm sáng di chuyển và hòa thành một vết nhòe mịn. Trong mô hình, vết nhòe này rộng khoảng $\lambda/r_0$ ở nửa độ cao đỉnh, và đỉnh của nó nhỏ hơn 3 phần trăm đỉnh khi không có không khí.
 
-::: figure fig:tel-seeing {fig=a1-04-seeing width=1}
+::: figure fig:tel-seeing {fig=a1-04-seeing width=1 interactive=tel-seeing}
 Một mô hình tính toán của ảnh một ngôi sao qua kính thiên văn đường kính $D = 10\,r_0$. (a) Không có không khí: ảnh nhiễu xạ Airy. (b) Một lần phơi sáng ngắn qua một màn không khí ngẫu nhiên có thống kê của Fried [@fried1966]: một đám đốm sáng. (c) Tổng của 100 lần phơi sáng ngắn: một vết nhòe mịn rộng khoảng $\lambda/r_0$. (d) Một lần phơi sáng ngắn với quang học thích ứng loại bỏ các nếp nhăn rộng của màn. Mỗi ô được chia theo điểm sáng nhất của chính nó; vạch thước là $10\,\lambda/D$.
 :::
 

@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Give each answer with the number of significant figures of the data. Take $\sigma = \const{sigma}$, $b = \const{b}$ and $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. The data of Rubens and Kurlbaum are in `data/Q1/rubens-kurlbaum1901/`, the spectrum of the Sun is in `data/Q1/solar-am0/`, and the spectrum of FIRAS is in `data/Q1/cobe-firas/`.
+Give each answer with the number of significant figures of the data. Take $\sigma = \const{sigma}$, $b = \const{b}$ and $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. The data of Rubens and Kurlbaum are in `data/Q1/rubens-kurlbaum1901/`, the spectrum of the Sun is in `data/Q1/solar-am0/`, the spectrum of FIRAS is in `data/Q1/cobe-firas/`, Weber's diamond is in `data/Q1/weber1875-diamond/`, and the table of tungsten of Forsythe and Worthing is in `data/Q1/forsythe-worthing1925/`.
 
 ## Black bodies and cavities
 
@@ -106,4 +106,32 @@ Use the three points of `cobe-firas/extract/firas-monopole.csv` at $\qty{4.99}{c
 
 ::: exercise exr:bbr-firas-chi2 (What chi squared shows and what it does not show) {level=3 kind=data}
 (a) Use the linear model of @lab:bbr-firas-fit to show that $\chi^2(T) = \chi^2_\mathrm{min} + ((T - T_\mathrm{best})/\sigma_T)^2$ near the minimum. Check it at $T = \qty{2.725}{K}$, with $T_\mathrm{best} - \qty{2.725}{K} = \qty{15.33}{\micro K}$, $\sigma_T = \qty{7.578}{\micro K}$, $\chi^2_\mathrm{min} = 45.10$ and $\chi^2(\qty{2.725}{K}) = 49.19$. (b) If every $\sigma_i$ were twice as large, what would $T_\mathrm{best}$, $\sigma_T$ and $\chi^2_\mathrm{min}$ be, and what would you conclude from this $\chi^2$? (c) Make the intensities again as $B_\nu(\nu_i, \qty{2.725}{K})$ with today's $h$ and $k_\mathrm{B}$, plus the residuals of the file, and fit them. Compare $T$ and $\chi^2$ with the lab, and explain why $\chi^2$ did not show the shift of $\qty{15}{\micro K}$.
+:::
+
+## Quanta in solids
+
+::: exercise exr:bbr-einstein-limits (The two limits of Einstein's heat capacity) {level=2 kind=derivation}
+(a) From the second form of @eq:bbr-einstein, show that $C_V/3R \approx 1 - y^2/12$ when $y = \Theta_\mathrm{E}/T$ is small, and $C_V/3R \approx y^2e^{-y}$ when $y$ is large. (b) Compare each approximation with the exact value at $y = 1$ and at $y = 5$. (c) Find $T/\Theta_\mathrm{E}$ at which $C_V = 3R/2$.
+:::
+
+::: exercise exr:bbr-copper-theta (The Einstein temperature of copper) {level=1 kind=computation}
+JANAF gives copper $C_p = \qty{16.010}{J/(mol.K)}$ at $\qty{100}{K}$ [@chase1998]. (a) Find the Einstein temperature for which @eq:bbr-einstein passes through this point, with $3R = \qty{24.943}{J/(mol.K)}$. (b) Use it to predict the heat capacity at $\qty{200}{K}$ and $\qty{300}{K}$, and compare with the values of JANAF, $\qty{22.631}{J/(mol.K)}$ and $\qty{24.462}{J/(mol.K)}$.
+:::
+
+::: exercise exr:bbr-einstein-weber (A least-squares Einstein temperature) {level=3 kind=data}
+Use the twelve points of `weber1875-diamond/extract/diamond.csv`, $T$ and $C$ in J/(mol K). (a) Find the $\Theta_\mathrm{E}$ that makes the sum $S(\Theta_\mathrm{E}) = \sum_i (C_i - C_V(T_i))^2$ smallest, and the root-mean-square residual. (b) Do the fit again without the point at $\qty{879.7}{K}$. (c) Find the formal standard uncertainty of $\Theta_\mathrm{E}$ from the linear model of the fit. Why is the change of $\Theta_\mathrm{E}$ in (b), and the difference from the one-point value of @ex:bbr-diamond-theta, a better measure of the uncertainty?
+:::
+
+## Lab: the temperature of a torch filament
+
+::: exercise exr:bbr-filament-slope (The slope of the power) {level=2 kind=data}
+(a) Fit a straight line to $\ln P$ against $\ln T$ for the six settings of the sample record of @lab:bbr-filament, and give the slope with its standard error. (b) Fit $\ln W'$ against $\ln T$ for the eight rows of the table of Forsythe and Worthing from $\qty{1500}{K}$ to $\qty{2200}{K}$ (`forsythe-worthing1925/extract/tungsten.csv`). Why is this slope near 5? (c) Make $R_{295}$ 1 percent larger, find the six temperatures again, and fit again. Explain why the slope does not change.
+:::
+
+::: exercise exr:bbr-filament-size (The size of a filament from two readings) {level=2 kind=computation}
+At $\qty{2200}{K}$ a filament has the resistance $R_\mathrm{f} = 8.34\ \Omega$ and sends out $\qty{0.750}{W}$ as radiation. The table of Forsythe and Worthing gives $R' = 84.40 \times 10^{-6}\ \Omega$ and $W' = \qty{119.5}{W}$ at $\qty{2200}{K}$ for a wire $\qty{1}{cm}$ long and $\qty{1}{cm}$ thick. (a) Find the diameter $d$ and the length $L$ of the filament. (b) The leads take another 3 percent of the electric power. Find the current and the voltage at $\qty{2200}{K}$, and compare with the rating of the bulb, $\qty{2.5}{V}$ and $\qty{0.3}{A}$.
+:::
+
+::: exercise exr:bbr-spectrum-ratio (A temperature from two colours) {level=2 kind=computation}
+A pyrometer of two colours uses only two wavelengths. Take the readings of the sample record of @lab:bbr-filament at $\qty{450}{nm}$ and $\qty{650}{nm}$ for the settings 4 and 6: $N_6/N_4 = 118/65$ and $970/983$. (a) With $T_6 = \qty{2231.5}{K}$, find $T_4$ from @eq:bbr-filament-spectra. (b) Which conditions must hold for the result to be correct, and which property of the camera do you not need to know?
 :::

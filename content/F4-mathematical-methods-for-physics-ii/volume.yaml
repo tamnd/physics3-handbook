@@ -1,0 +1,26 @@
+code: F4
+title: Mathematical Methods for Physics II
+description: >-
+  The second methods volume takes the tools of F3 to the problems of the middle years of physics. Complex functions give the flow round a corner and the field at the edge of a plate, and integrals round a pole tell why a glass that bends light must also absorb it. The Fourier, delta and Laplace transforms turn a hair in a laser beam, the ring of a tapped glass and the switch of an RLC circuit into algebra. The equations of heat, waves and potentials are solved by separation of variables, with Legendre polynomials, spherical harmonics and Bessel functions, and by Green's functions. Cartesian tensors describe the inertia of a phone and the stress in a block, and the calculus of variations finds the fastest track for a marble. Each method starts from a physics problem, comes with a picture, and ends with a number that you can check; the proofs stay in Math 3.0. At the end you follow heat along a rod with four sensors, hear the overtones of a drum at the zeros of a Bessel function, and rebuild the magnetic field of the Earth from its published coefficients.
+slug: mathematical-methods-for-physics-ii
+level: undergraduate
+year: 2
+budget: 504
+prerequisites: [F3]
+math3: [N2, N5]
+units: SI
+status: draft
+chapters:
+  - 01-analytic
+  - 02-contour
+  - 03-fourier-transform
+  - 04-delta
+  - 05-laplace
+  - 06-pde
+  - 07-separation
+  - 08-sturm-liouville
+  - 09-legendre
+  - 10-bessel
+  - 11-green
+  - 12-tensors
+  - 13-variations

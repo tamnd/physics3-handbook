@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-03-three-solids.py in Vietnamese.
+'diamond': 'kim cương'
+'copper': 'đồng'
+'lead': 'chì'
+'A plot of the heat capacity over 3R, from 0 to 1.2, against T over the Einstein temperature from 0.1 to 10 on a logarithmic axis. One S-shaped curve rises from near 0 at 0.15 to 0.92 at 1 and levels off at 1. Twelve dots for diamond lie near the curve from 0.17 to 0.97. Six open circles for copper lie on or a little above the curve from 0.42 to 2.5. Four squares for lead lie at 2 to 8, at 0.98, 1.04, 1.08 and 1.11, all above the curve. A legend at the lower right names diamond, copper and lead.': 'Một đồ thị của nhiệt dung chia cho 3R, từ 0 đến 1,2, theo T chia cho nhiệt độ Einstein từ 0,1 đến 10 trên một trục logarit. Một đường cong hình chữ S đi lên từ gần 0 tại 0,15 đến 0,92 tại 1 và nằm ngang dần ở 1. Mười hai chấm của kim cương nằm gần đường cong từ 0,17 đến 0,97. Sáu vòng tròn rỗng của đồng nằm trên hoặc cao hơn đường cong một chút từ 0,42 đến 2,5. Bốn hình vuông của chì nằm tại 2 đến 8, ở 0,98, 1,04, 1,08 và 1,11, tất cả cao hơn đường cong. Một chú giải ở góc dưới bên phải gọi tên kim cương, đồng và chì.'

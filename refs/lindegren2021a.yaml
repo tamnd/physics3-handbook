@@ -1,0 +1,11 @@
+key: lindegren2021a
+type: article
+authors: [L. Lindegren, S. A. Klioner, J. Hernández, A. Bombrun, M. Ramos-Lerate, others]
+title: "Gaia Early Data Release 3: The astrometric solution"
+journal: Astronomy and Astrophysics
+volume: 649
+year: 2021
+pages: "A2"
+doi: 10.1051/0004-6361/202039709
+open: true
+note: The astrometry of Gaia EDR3, which DR3 keeps. Full astrometry for 1.468 billion of 1.812 billion sources, from 34 months of data. The median uncertainty of the parallax is 0.02 to 0.03 mas at G from 9 to 14 and about 0.5 mas at G = 20. The parallax errors of stars a small angle apart are correlated, with a covariance near 142 square microarcseconds times exp(-theta/16 deg) (its Eq. 24).

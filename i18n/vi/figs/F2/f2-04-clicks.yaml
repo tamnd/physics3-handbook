@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-04-clicks.py in Vietnamese.
+'(a)~clicks in 120 s': '(a)~các tiếng tách trong 120 s'
+'(b)~counts in 10 s': '(b)~số đếm trong 10 s'
+'Simulated data, in two panels. (a) A time line from 0 s to 120 s with 60 short vertical ticks at uneven places, divided by longer marks into twelve intervals of 10 s. Above the intervals are the counts 5, 9, 6, 2, 3, 5, 4, 9, 5, 4, 4, 4. (b) A histogram of these twelve counts against the count from 0 to 10: one interval each with 2 and 3, four with 4, three with 5, one with 6 and two with 9.': 'Số liệu mô phỏng, trong hai hình. (a) Một trục thời gian từ 0 s đến 120 s với 60 vạch thẳng đứng ngắn ở những chỗ không đều, được các vạch dài hơn chia thành mười hai khoảng 10 s. Trên các khoảng là các số đếm 5, 9, 6, 2, 3, 5, 4, 9, 5, 4, 4, 4. (b) Một biểu đồ tần số của mười hai số đếm này theo số đếm từ 0 đến 10: mỗi giá trị 2 và 3 có một khoảng, bốn khoảng có 4, ba khoảng có 5, một khoảng có 6 và hai khoảng có 9.'

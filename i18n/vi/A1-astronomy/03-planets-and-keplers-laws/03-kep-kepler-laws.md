@@ -1,7 +1,7 @@
 ---
 title: Các định luật Kepler trên bầu trời
 source: content/A1-astronomy/03-planets-and-keplers-laws/03-kep-kepler-laws.md
-source_hash: "344802e1"
+source_hash: "1a196f2d"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Theo định luật thứ hai, một sao chổi lao vút qua điểm cận nhậ
 Tìm tốc độ của sao chổi Halley ở điểm cận nhật và ở điểm viễn nhật. Lấy $GM_\odot = \qty{1.327e20}{m^3/s^2}$, $\qty{1}{au} = \qty{1.496e11}{m}$, $a = \qty{17.93}{au}$, $q = \qty{0.575}{au}$ và $Q = \qty{35.28}{au}$.
 
 Ở điểm cận nhật $r = q = \qty{8.602e10}{m}$ và $a = \qty{2.682e12}{m}$, nên
-$$ v_q = \sqrt{GM_\odot\left(\frac{2}{q} - \frac{1}{a}\right)} = \sqrt{\qty{1.327e20}{m^3/s^2} \times (\qty{2.325e-11}{1/m} - \qty{3.728e-13}{1/m})} = \qty{55.1}{km/s} . $$
+$$ \begin{aligned} v_q &= \sqrt{GM_\odot\left(\frac{2}{q} - \frac{1}{a}\right)} \\ &= \sqrt{\qty{1.327e20}{m^3/s^2} \times (\qty{2.325e-11}{1/m} - \qty{3.728e-13}{1/m})} = \qty{55.1}{km/s} . \end{aligned} $$
 Ở điểm viễn nhật $r = Q = \qty{5.278e12}{m}$, $2/Q = \qty{3.789e-13}{1/m}$, và hai số hạng gần như triệt tiêu nhau: $v_Q = \qty{0.90}{km/s}$. Tỉ số $v_q/v_Q = 61$ là tỉ số $Q/q$, như định luật thứ hai đòi hỏi ở hai đầu của trục dài, nơi vận tốc vuông góc với đường nối tới Mặt Trời. Trái Đất chuyển động với tốc độ $\qty{29.8}{km/s}$, nên khi ở gần Mặt Trời sao chổi chuyển động nhanh gần gấp đôi Trái Đất.
 :::
 

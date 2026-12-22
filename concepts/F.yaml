@@ -112,37 +112,37 @@
     vi: nhóm không thứ nguyên
   forms:
     en: [dimensionless groups]
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/01-bpi-groups
   prerequisites: [dimensionless-quantity]
 - id: dimension-matrix
   term:
     en: dimension matrix
     vi: ma trận thứ nguyên
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/02-bpi-matrix
   prerequisites: [dimension]
 - id: buckingham-pi-theorem
   term:
     en: Buckingham pi theorem
     vi: định lí pi Buckingham
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/03-bpi-theorem
   prerequisites: [dimensionless-group, dimension-matrix]
 - id: physical-similarity
   term:
     en: physical similarity
     vi: đồng dạng vật lí
-  home: F1/06-similarity
+  home: F1/06-similarity/01-smy-similarity
   prerequisites: [dimensionless-group]
 - id: reynolds-number
   term:
     en: Reynolds number
     vi: số Reynolds
-  home: F1/06-similarity
+  home: F1/06-similarity/02-smy-reynolds
   prerequisites: [dimensionless-group]
 - id: froude-number
   term:
     en: Froude number
     vi: số Froude
-  home: F1/06-similarity
+  home: F1/06-similarity/03-smy-froude
   prerequisites: [dimensionless-group]
 - id: square-cube-law
   term:
@@ -452,64 +452,73 @@
 - id: random-error
   term:
     en: random error
+    vi: sai số ngẫu nhiên
   forms:
     en: [random errors]
-  home: F2/04-distributions
+  home: F2/04-distributions/01-dis-histograms
   prerequisites: [measurement-error]
 - id: counting-statistics
   term:
     en: counting statistics
-  home: F2/04-distributions
+    vi: thống kê số đếm
+  home: F2/04-distributions/04-dis-poisson
   prerequisites: [random-error, type-a-evaluation]
 - id: background-count
   term:
     en: background count
+    vi: số đếm phông
   forms:
     en: [background counts]
-  home: F2/04-distributions
+  home: F2/04-distributions/04-dis-poisson
   prerequisites: [counting-statistics]
 - id: measurement-model
   term:
     en: measurement model
+    vi: mô hình đo
   forms:
     en: [measurement models]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/01-bdg-measurement-model
   prerequisites: [measurand]
 - id: input-quantity
   term:
     en: input quantity
+    vi: đại lượng đầu vào
   forms:
     en: [input quantities]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/01-bdg-measurement-model
   prerequisites: [measurement-model]
 - id: output-quantity
   term:
     en: output quantity
+    vi: đại lượng đầu ra
   forms:
     en: [output quantities]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/01-bdg-measurement-model
   prerequisites: [measurement-model]
 - id: combined-standard-uncertainty
   term:
     en: combined standard uncertainty
+    vi: độ bất định chuẩn tổng hợp
   forms:
     en: [combined standard uncertainties]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/04-bdg-combining
   prerequisites: [standard-uncertainty, output-quantity]
 - id: uncertainty-contribution
   term:
     en: uncertainty contribution
+    vi: thành phần độ bất định
   forms:
     en: [uncertainty contributions]
-  home: F2/05-uncertainty-budget
+  home: F2/05-uncertainty-budget/04-bdg-combining
   prerequisites: [combined-standard-uncertainty, input-quantity]
 - id: uncertainty-budget
   term:
     en: uncertainty budget
+    vi: bảng tổng hợp độ bất định
   forms:
     en: [uncertainty budgets]
-  home: F2/05-uncertainty-budget
-  prerequisites: [uncertainty-contribution, type-a-evaluation, type-b-evaluation]
+  home: F2/05-uncertainty-budget/03-bdg-evaluating
+  prerequisites: [input-quantity, type-a-evaluation, type-b-evaluation]
 - id: sensitivity-coefficient
   term:
     en: sensitivity coefficient
@@ -888,22 +897,243 @@
 - id: harmonic-amplitude
   term:
     en: harmonic amplitude
+    vi: biên độ hoạ âm
   forms:
     en: [harmonic amplitudes]
-  home: F3/14-fourier-series
+  home: F3/14-fourier-series/01-fsr-periodic
   prerequisites: []
 - id: square-wave-series
   term:
     en: square-wave series
-  home: F3/14-fourier-series
+    vi: chuỗi sóng vuông
+  home: F3/14-fourier-series/02-fsr-coefficients
   prerequisites: [harmonic-amplitude]
 - id: gibbs-overshoot
   term:
     en: Gibbs overshoot
-  home: F3/14-fourier-series
+    vi: độ vọt lố Gibbs
+  home: F3/14-fourier-series/04-fsr-gibbs
   prerequisites: [square-wave-series]
 - id: harmonic-power
   term:
     en: harmonic power
-  home: F3/14-fourier-series
+    vi: công suất hoạ âm
+  home: F3/14-fourier-series/05-fsr-power
   prerequisites: [harmonic-amplitude]
+# F4 Mathematical Methods for Physics II
+# The mathematical concepts of F4 (analytic function, residue, Fourier transform, distribution, Laplace transform,
+# Sturm-Liouville problem, Legendre polynomial, Bessel function, tensor, functional) have their homes in Math 3.0 and are
+# not registered here. These are the physics ideas of the methods. Each home is a chapter folder until the chapter is
+# written (docs/plan/volumes/F4.md).
+- id: complex-potential
+  term:
+    en: complex potential
+    vi: thế phức
+  forms:
+    en: [complex potentials]
+  home: F4/01-analytic/03-anf-potentials
+  prerequisites: [force-from-potential]
+- id: stream-function
+  term:
+    en: stream function
+    vi: hàm dòng
+  forms:
+    en: [stream functions]
+  home: F4/01-analytic/03-anf-potentials
+  prerequisites: [complex-potential]
+- id: field-at-an-edge
+  term:
+    en: field at an edge
+    vi: điện trường ở mép
+  home: F4/01-analytic/01-anf-maps
+  prerequisites: [force-from-potential]
+- id: response-function
+  term:
+    en: response function
+    vi: hàm đáp ứng
+  forms:
+    en: [response functions]
+  home: F4/02-contour
+  prerequisites: [complex-representation, steady-state-response]
+- id: causal-response
+  term:
+    en: causal response
+    vi: đáp ứng nhân quả
+  home: F4/02-contour
+  prerequisites: [response-function]
+- id: kramers-kronig-relation
+  term:
+    en: Kramers-Kronig relation
+    vi: hệ thức Kramers-Kronig
+  forms:
+    en: [Kramers-Kronig relations]
+  home: F4/02-contour
+  prerequisites: [causal-response]
+- id: pulse-spectrum
+  term:
+    en: pulse spectrum
+  forms:
+    en: [pulse spectra]
+  home: F4/03-fourier-transform
+  prerequisites: [harmonic-amplitude]
+- id: time-bandwidth-product
+  term:
+    en: time-bandwidth product
+  home: F4/03-fourier-transform
+  prerequisites: [pulse-spectrum]
+- id: diffraction-as-a-transform
+  term:
+    en: diffraction as a transform
+  home: F4/03-fourier-transform
+  prerequisites: [pulse-spectrum]
+- id: impulse-response
+  term:
+    en: impulse response
+  forms:
+    en: [impulse responses]
+  home: F4/04-delta
+  prerequisites: [transient-response]
+- id: point-source-density
+  term:
+    en: point-source density
+  home: F4/04-delta
+  prerequisites: [source-density]
+- id: response-by-convolution
+  term:
+    en: response by convolution
+  home: F4/04-delta
+  prerequisites: [impulse-response]
+- id: transfer-function
+  term:
+    en: transfer function
+  forms:
+    en: [transfer functions]
+  home: F4/05-laplace
+  prerequisites: [impulse-response]
+- id: pole-of-a-response
+  term:
+    en: pole of a response
+  forms:
+    en: [poles of a response]
+  home: F4/05-laplace
+  prerequisites: [transfer-function]
+- id: step-response
+  term:
+    en: step response
+  forms:
+    en: [step responses]
+  home: F4/05-laplace
+  prerequisites: [transfer-function]
+- id: square-root-spreading
+  term:
+    en: square-root spreading
+  home: F4/06-pde
+  prerequisites: []
+- id: thermal-skin-depth
+  term:
+    en: thermal skin depth
+  home: F4/06-pde
+  prerequisites: [square-root-spreading]
+- id: boundary-condition-kinds
+  term:
+    en: kinds of boundary condition
+  home: F4/06-pde
+  prerequisites: []
+- id: mode-decay-rate
+  term:
+    en: decay rate of a mode
+  forms:
+    en: [decay rates of the modes]
+  home: F4/07-separation
+  prerequisites: [mode-shape]
+- id: steady-plus-transient
+  term:
+    en: steady state plus transient
+  home: F4/07-separation
+  prerequisites: [mode-decay-rate]
+- id: weighted-orthogonality
+  term:
+    en: weighted orthogonality
+  home: F4/08-sturm-liouville
+  prerequisites: [mode-shape]
+- id: rayleigh-quotient-estimate
+  term:
+    en: Rayleigh quotient estimate
+  home: F4/08-sturm-liouville
+  prerequisites: [weighted-orthogonality]
+- id: multipole-expansion-method
+  term:
+    en: multipole expansion
+  forms:
+    en: [multipole expansions]
+  home: F4/09-legendre
+  prerequisites: []
+- id: geomagnetic-gauss-coefficients
+  term:
+    en: geomagnetic Gauss coefficients
+  home: F4/09-legendre
+  prerequisites: [multipole-expansion-method]
+- id: zonal-coefficient-j2
+  term:
+    en: zonal coefficient J2
+  home: F4/09-legendre
+  prerequisites: [multipole-expansion-method]
+- id: membrane-mode
+  term:
+    en: membrane mode
+  forms:
+    en: [membrane modes]
+  home: F4/10-bessel
+  prerequisites: [mode-shape]
+- id: airy-resolution-limit
+  term:
+    en: Airy resolution limit
+  home: F4/10-bessel
+  prerequisites: [diffraction-as-a-transform]
+- id: point-load-response
+  term:
+    en: response to a point load
+  home: F4/11-green
+  prerequisites: [impulse-response]
+- id: reciprocity-of-response
+  term:
+    en: reciprocity of response
+  home: F4/11-green
+  prerequisites: [point-load-response]
+- id: retarded-response
+  term:
+    en: retarded response
+  home: F4/11-green
+  prerequisites: [point-load-response]
+- id: tensor-transformation-rule
+  term:
+    en: tensor transformation rule
+  home: F4/12-tensors
+  prerequisites: []
+- id: principal-axes-method
+  term:
+    en: principal axes of a tensor
+  home: F4/12-tensors
+  prerequisites: [tensor-transformation-rule, principal-axes-of-inertia]
+- id: traction-on-a-plane
+  term:
+    en: traction on a plane
+  home: F4/12-tensors
+  prerequisites: [tensor-transformation-rule]
+- id: stationary-path
+  term:
+    en: stationary path
+  forms:
+    en: [stationary paths]
+  home: F4/13-variations
+  prerequisites: []
+- id: brachistochrone-curve
+  term:
+    en: brachistochrone
+  home: F4/13-variations
+  prerequisites: [stationary-path]
+- id: fermat-principle
+  term:
+    en: Fermat's principle
+  home: F4/13-variations
+  prerequisites: [stationary-path]

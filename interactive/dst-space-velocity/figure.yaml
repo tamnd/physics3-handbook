@@ -1,0 +1,86 @@
+# A1, chapter 6, fig:dst-velocity-triangle. The still (figs/A1/a1-06-velocity-triangle.py) is a sketch of the
+# velocity of a star at the distance d: the space velocity v splits into the radial velocity v_r along the line of
+# sight and the tangential velocity v_t across it, with the angle theta between v and the line of sight, and the
+# proper motion mu seen from the Sun (sec:dst-motions). The reader sets the proper motion mu in arcseconds a year, the
+# distance d in parsecs and the radial velocity v_r in km/s. The model gives v_t = 4.74 mu d (eq:dst-tangential, with
+# 4.7405 km/s for 1 au a Julian year, der:dst-tangential), v = sqrt(v_r^2 + v_t^2) (eq:dst-space-velocity) and theta
+# with tan theta = v_t/|v_r|, measured away from the Sun for a star that moves away and towards the Sun for one that
+# comes closer. Both rules are exact on the whole slider range. The arrows are to scale against the scale bar; d and
+# mu are not. At the start values, mu = 0.844 arcseconds a year at 10 pc and v_r = 30 km/s, v_t is 40.0 km/s and the
+# triangle is the 3, 4, 5 triangle of the still, with theta = 53 degrees.
+inputs:
+  - key: mu
+    label:
+      en: "Proper motion, <var>μ</var> (″ a year)"
+      vi: "Chuyển động riêng, <var>μ</var> (″ mỗi năm)"
+    min: 0
+    max: 11
+    step: 0.001
+    start: 0.844
+  - key: d
+    label:
+      en: "Distance, <var>d</var> (pc)"
+      vi: "Khoảng cách, <var>d</var> (pc)"
+    min: 1
+    max: 100
+    step: 0.001
+    start: 10
+  - key: vr
+    label:
+      en: "Radial velocity, <var>v</var><sub>r</sub> (km/s), positive away from the Sun"
+      vi: "Vận tốc xuyên tâm, <var>v</var><sub>r</sub> (km/s), dương khi ra xa Mặt Trời"
+    min: -150
+    max: 150
+    step: 0.01
+    start: 30
+readout:
+  - key: vt
+    label:
+      en: "Tangential velocity, <var>v</var><sub>t</sub> = 4.74 <var>μ</var> <var>d</var>"
+      vi: "Vận tốc tiếp tuyến, <var>v</var><sub>t</sub> = 4,74 <var>μ</var> <var>d</var>"
+    unit: "km/s"
+    digits: 1
+  - key: v
+    label:
+      en: "Space velocity, <var>v</var>"
+      vi: "Vận tốc không gian, <var>v</var>"
+    unit: "km/s"
+    digits: 1
+  - key: theta
+    label:
+      en: "Angle from the line of sight, <var>θ</var>"
+      vi: "Góc so với đường ngắm, <var>θ</var>"
+    unit: "°"
+    digits: 1
+say:
+  away:
+    en: "At {d_en} pc a proper motion of {mu_en}″ a year is a tangential velocity of {vt} km/s. With the radial velocity of {vr_en} km/s the space velocity is {v} km/s, at {theta}° from the line of sight, away from the Sun."
+    vi: "Ở {d_vi} pc, chuyển động riêng {mu_vi}″ mỗi năm ứng với vận tốc tiếp tuyến {vt} km/s. Với vận tốc xuyên tâm {vr_vi} km/s, vận tốc không gian là {v} km/s, hợp với đường ngắm góc {theta}°, theo hướng ra xa Mặt Trời."
+  towards:
+    en: "At {d_en} pc a proper motion of {mu_en}″ a year is a tangential velocity of {vt} km/s. With the radial velocity of {vr_en} km/s the space velocity is {v} km/s, at {theta}° from the line of sight, towards the Sun: the star comes closer at a slant."
+    vi: "Ở {d_vi} pc, chuyển động riêng {mu_vi}″ mỗi năm ứng với vận tốc tiếp tuyến {vt} km/s. Với vận tốc xuyên tâm {vr_vi} km/s, vận tốc không gian là {v} km/s, hợp với đường ngắm góc {theta}°, về phía Mặt Trời: ngôi sao tiến lại gần theo một đường xiên."
+  across:
+    en: "The radial velocity is zero, so the star moves straight across the line of sight: its space velocity is its tangential velocity, {vt} km/s, at 90° from the line of sight."
+    vi: "Vận tốc xuyên tâm bằng không, nên ngôi sao đi thẳng góc với đường ngắm: vận tốc không gian của nó là vận tốc tiếp tuyến, {vt} km/s, hợp với đường ngắm góc 90°."
+  radial:
+    en: "The proper motion is zero, so the star moves along the line of sight: its space velocity is the size of its radial velocity, {v} km/s."
+    vi: "Chuyển động riêng bằng không, nên ngôi sao đi dọc theo đường ngắm: vận tốc không gian của nó là độ lớn của vận tốc xuyên tâm, {v} km/s."
+  rest:
+    en: "With no proper motion and no radial velocity the star is at rest relative to the Sun, and it has no direction of motion."
+    vi: "Không có chuyển động riêng và không có vận tốc xuyên tâm, ngôi sao đứng yên đối với Mặt Trời và không có hướng chuyển động."
+checks:
+  # The start values, the still: the 3, 4, 5 triangle, v_t = 40.0 km/s, v = 50.0 km/s, theta = 53.1 degrees.
+  - in: {}
+    out: {vt: 40.00957071222145, v: 50.00765689948139, theta: 53.136681683631835, say: away}
+  # ex:dst-barnard-vt: Barnard's star, mu = 10.393″ a year at 1.828 pc, has v_t = 90.1 km/s. ex:dst-space-velocity:
+  # with v_r = -110.47 km/s, theta = 39.2 degrees towards the Sun. The text finds v = 142.6 km/s from the rounded
+  # v_t = 90.1 km/s that it prints; the unrounded 90.06 km/s gives 142.5 km/s.
+  - in: {mu: 10.393, d: 1.828, vr: -110.47}
+    out: {vt: 90.06137301627382, v: 142.52954714576347, theta: 39.188859828182416, say: towards, vr_en: "−110.47", vr_vi: "−110,47"}
+  # One part zero: the other part is the space velocity.
+  - in: {vr: 0}
+    out: {v: 40.00957071222145, theta: 90, say: across}
+  - in: {mu: 0}
+    out: {vt: 0, v: 30, theta: 0, say: radial}
+  - in: {mu: 0, vr: 0}
+    out: {v: 0, say: rest}

@@ -1,0 +1,7 @@
+title: Contour integration
+budget: 35
+concepts: [response-function, causal-response, kramers-kronig-relation]
+figures: [f4-02-opening, f4-02-predict, f4-02-paths, f4-02-circle-square, f4-02-deform, f4-02-mean-value, f4-02-sin-growth, f4-02-laurent-rings, f4-02-poles, f4-02-closing, f4-02-cos-integral, f4-02-exr-poles]
+sims: []
+data: []
+sources: [needham1997, boas2006, riley2006, arfken2013, stone2009, cauchy1825, cauchy1826]

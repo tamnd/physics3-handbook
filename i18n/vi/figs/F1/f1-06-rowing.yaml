@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-06-rowing.py in Vietnamese.
+'$n$': '$n$'
+'$v$ (m/s)': '$v$ (m/s)'
+'men': 'nam'
+'women': 'nữ'
+'slope $1/9$': 'độ dốc $1/9$'
+'A graph on log axes of the mean speed v in metres per second, from 4.4 to 7 up, against the number of rowers n, from 0.8 to 10 across, with ticks at 1, 2, 4 and 8. Four black dots, marked men, rise from about 5.1 at n = 1 to about 6.3 at n = 8. Four dots in the accent, marked women, rise from about 4.7 to about 5.7. Each set lies close to a straight line of its own colour. A dashed grey line, marked slope 1/9, starts at the black dot at n = 1 and runs a little above the black dots.': 'Đồ thị trên các trục logarit của tốc độ trung bình v tính bằng mét trên giây, từ 4,4 đến 7 theo chiều dọc, theo số người chèo n, từ 0,8 đến 10 theo chiều ngang, với các vạch tại 1, 2, 4 và 8. Bốn chấm đen, ghi nam, đi lên từ khoảng 5,1 tại n = 1 đến khoảng 6,3 tại n = 8. Bốn chấm màu nhấn, ghi nữ, đi lên từ khoảng 4,7 đến khoảng 5,7. Mỗi nhóm nằm gần một đường thẳng cùng màu của nó. Một đường nét đứt màu xám, ghi độ dốc 1/9, bắt đầu tại chấm đen ở n = 1 và chạy hơi cao hơn các chấm đen.'
