@@ -10,6 +10,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - F1 chapter 1, "Fermi problems", part 1 (en, vi): the opening and five sections on the first estimate (the piano tuners of the Chicago area, about 160), the tree of factors with two trees for the water of a city and the mass of the air in a room, the bounds and the geometric mean, the spreads on the log scale that add in quadrature with the covariance term for a shared guess, and the check against the BLS counts and the water of New York; 18 figures with Vietnamese label files, the data sets `bls-oews-tuners` and `city-water`, 13 exercises with solutions, the summary, notes, symbols and references.
 - Q1 chapter 1, "The problems of 1900", part 2 (en, vi): the lab `lab:cri-phone-spectrometer`, a spectrometer from a phone and a piece of a DVD calibrated on five mercury lines of NIST, with the grating equation, a quadratic calibration whose uncertainty uses the full covariance of its coefficients, and a simulated sample record (marked as simulated in the text and the captions); six misconceptions; six figures with the moving figure `spectrometer-calibrate`; three exercises with answers and solutions; the summary, the symbols ($d$, $X$, $X_\mathrm{c}$, $b_0$, $b_1$, $b_2$, $s$) and quantities of the lab, and six glossary terms. Part of #112.
 
+### Fixed
+
+- The Vietnamese text of S14 chapter 1 writes the unit kelvin as "kelvin", by the rule of the unit names in WRITER.md, in place of "kenvin" (I007 of phb v0.1.7). Part of #44.
+
 ## [0.1.7] - 2026-12-22
 
 ### Added
