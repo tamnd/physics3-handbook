@@ -4003,6 +4003,21 @@ entries:
     home: F3
     source: university textbooks
     note: to combine independent uncertainties as the square root of the sum of their squares
+  - en: experimental standard deviation
+    vi: độ lệch chuẩn thực nghiệm
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.2.2
+    note: the standard deviation s(q_k) of a set of readings, with the divisor n - 1
+  - en: experimental standard deviation of the mean
+    vi: độ lệch chuẩn thực nghiệm của giá trị trung bình
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.2.3
+    note: s(q̄) = s(q_k)/√n; the text also says độ lệch chuẩn của giá trị trung bình
+  - en: standard error
+    vi: sai số chuẩn
+    home: F2
+    source: university textbooks
+    note: the GUM name is experimental standard deviation of the mean
   # F3, chapter 12
   - en: "Newton's law of cooling"
     vi: định luật làm nguội Newton
