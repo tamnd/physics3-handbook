@@ -41,7 +41,7 @@ for group in ("bright", "orion", "dipper"):
 
 MARK = {"V": ("series1", False, 1.6), "IV": ("series1", True, 1.8), "III": ("series2", False, 1.8),
         "II": ("series2", True, 2.0), "I": ("series4", False, 2.2)}
-NAMES = {"Rigel": "left", "Deneb": "right", "Betelgeuse": "left", "Arcturus": "above right",
+NAMES = {"Rigel": "left", "Deneb": "right", "Betelgeuse": "above left", "Arcturus": "above left",
          "Aldebaran": "right", "Vega": "below left", "Spica": "below left", "Canopus": "right"}
 MS = [(t.class_x(d["spt"][0], float(d["spt"][1:-1])), d["mv"]) for d in t.dwarfs()]
 

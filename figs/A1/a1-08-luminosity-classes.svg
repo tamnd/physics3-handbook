@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.39pt" height="243.65pt" viewBox="0 0 302.39 243.65">
 <!-- figure a1-08-luminosity-classes from figs/A1/a1-08-luminosity-classes.py, function luminosity_classes; no label -->
-<metadata id="m3-figure">{"name": "a1-08-luminosity-classes", "source": "figs/A1/a1-08-luminosity-classes.py", "function": "luminosity_classes", "labels": [], "sha256": "26e7fe86c3561f74d8d7189e724d50d1ef548b290d324ae80c3ed6daea1b2120", "alt": "A graph of absolute magnitude, from 9 at the bottom to minus 9.5 at the top, against spectral type from O5 at the left to M5 at the right. A blue line, the main sequence, falls from magnitude minus 5 at O5 to about 10 at M2. Filled blue dots for class V stars such as Vega and Spica sit on the line. Amber dots for the giants of class III sit above the line: Arcturus and Aldebaran near magnitude minus 0.5 at K2 and K5, where the line is at 6 to 7. Purple dots for the supergiants of class I sit at the top, between minus 5 and minus 9: Rigel at B8, Deneb at A2, Canopus at F0 and Betelgeuse at M2. A cross marks the Sun on the line at G2."}</metadata>
+<metadata id="m3-figure">{"name": "a1-08-luminosity-classes", "source": "figs/A1/a1-08-luminosity-classes.py", "function": "luminosity_classes", "labels": [], "sha256": "aac0f5fd1f3093c3e30a33a8387899c460270275e54300312b9f0484f4adc581", "alt": "A graph of absolute magnitude, from 9 at the bottom to minus 9.5 at the top, against spectral type from O5 at the left to M5 at the right. A blue line, the main sequence, falls from magnitude minus 5 at O5 to about 10 at M2. Filled blue dots for class V stars such as Vega and Spica sit on the line. Amber dots for the giants of class III sit above the line: Arcturus and Aldebaran near magnitude minus 0.5 at K2 and K5, where the line is at 6 to 7. Purple dots for the supergiants of class I sit at the top, between minus 5 and minus 9: Rigel at B8, Deneb at A2, Canopus at F0 and Betelgeuse at M2. A cross marks the Sun on the line at G2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -282,18 +282,18 @@
 <use xlink:href="#glyph-3-5" x="157.924" y="65.248"/>
 <use xlink:href="#glyph-3-6" x="162.675" y="65.248"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 264.8 111.48 L 231.35 111.48 C 230.8 111.48 230.36 111.93 230.36 112.47 L 230.36 119.47 C 230.36 120.02 230.8 120.46 231.35 120.46 L 264.8 120.46 C 265.35 120.46 265.79 120.02 265.79 119.47 L 265.79 112.47 C 265.79 111.93 265.35 111.48 264.8 111.48 Z M 264.8 111.48 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 224.04 111.48 L 190.59 111.48 C 190.04 111.48 189.6 111.93 189.6 112.47 L 189.6 119.47 C 189.6 120.02 190.04 120.46 190.59 120.46 L 224.04 120.46 C 224.59 120.46 225.04 120.02 225.04 119.47 L 225.04 112.47 C 225.04 111.93 224.59 111.48 224.04 111.48 Z M 224.04 111.48 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="231.847" y="118.859"/>
-<use xlink:href="#glyph-3-8" x="238.066" y="118.859"/>
+<use xlink:href="#glyph-3-7" x="191.088" y="118.859"/>
+<use xlink:href="#glyph-3-8" x="197.307" y="118.859"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-9" x="241.332" y="118.859"/>
-<use xlink:href="#glyph-3-10" x="245.162" y="118.859"/>
-<use xlink:href="#glyph-3-5" x="247.99" y="118.859"/>
-<use xlink:href="#glyph-3-8" x="252.741" y="118.859"/>
-<use xlink:href="#glyph-3-5" x="256.07" y="118.859"/>
-<use xlink:href="#glyph-3-6" x="260.822" y="118.859"/>
+<use xlink:href="#glyph-3-9" x="200.573" y="118.859"/>
+<use xlink:href="#glyph-3-10" x="204.403" y="118.859"/>
+<use xlink:href="#glyph-3-5" x="207.231" y="118.859"/>
+<use xlink:href="#glyph-3-8" x="211.983" y="118.859"/>
+<use xlink:href="#glyph-3-5" x="215.311" y="118.859"/>
+<use xlink:href="#glyph-3-6" x="220.063" y="118.859"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 80.33 136.25 L 61.65 136.25 C 61.11 136.25 60.66 136.7 60.66 137.25 L 60.66 146.16 C 60.66 146.71 61.11 147.16 61.65 147.16 L 80.33 147.16 C 80.88 147.16 81.32 146.71 81.32 146.16 L 81.32 137.25 C 81.32 136.7 80.88 136.25 80.33 136.25 Z M 80.33 136.25 "/>
 <g fill="#1f2328">
@@ -312,18 +312,18 @@
 <use xlink:href="#glyph-3-12" x="63.455" y="48.972"/>
 <use xlink:href="#glyph-3-16" x="67.455" y="48.972"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 267.92 58.07 L 227.76 58.07 C 227.21 58.07 226.76 58.51 226.76 59.06 L 226.76 68.43 C 226.76 68.98 227.21 69.43 227.76 69.43 L 267.92 69.43 C 268.47 69.43 268.91 68.98 268.91 68.43 L 268.91 59.06 C 268.91 58.51 268.47 58.07 267.92 58.07 Z M 267.92 58.07 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 268.94 49.73 L 228.77 49.73 C 228.23 49.73 227.78 50.17 227.78 50.72 L 227.78 60.09 C 227.78 60.64 228.23 61.09 228.77 61.09 L 268.94 61.09 C 269.48 61.09 269.93 60.64 269.93 60.09 L 269.93 50.72 C 269.93 50.17 269.48 49.73 268.94 49.73 Z M 268.94 49.73 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-17" x="228.254" y="65.805"/>
-<use xlink:href="#glyph-3-12" x="233.516" y="65.805"/>
-<use xlink:href="#glyph-3-10" x="237.516" y="65.805"/>
-<use xlink:href="#glyph-3-12" x="240.343" y="65.805"/>
-<use xlink:href="#glyph-3-16" x="244.343" y="65.805"/>
-<use xlink:href="#glyph-3-13" x="246.706" y="65.805"/>
-<use xlink:href="#glyph-3-12" x="251.18" y="65.805"/>
-<use xlink:href="#glyph-3-5" x="255.18" y="65.805"/>
-<use xlink:href="#glyph-3-6" x="259.931" y="65.805"/>
-<use xlink:href="#glyph-3-12" x="263.421" y="65.805"/>
+<use xlink:href="#glyph-3-17" x="229.272" y="57.465"/>
+<use xlink:href="#glyph-3-12" x="234.534" y="57.465"/>
+<use xlink:href="#glyph-3-10" x="238.534" y="57.465"/>
+<use xlink:href="#glyph-3-12" x="241.362" y="57.465"/>
+<use xlink:href="#glyph-3-16" x="245.362" y="57.465"/>
+<use xlink:href="#glyph-3-13" x="247.724" y="57.465"/>
+<use xlink:href="#glyph-3-12" x="252.198" y="57.465"/>
+<use xlink:href="#glyph-3-5" x="256.198" y="57.465"/>
+<use xlink:href="#glyph-3-6" x="260.95" y="57.465"/>
+<use xlink:href="#glyph-3-12" x="264.439" y="57.465"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 284.71 114.16 L 245.84 114.16 C 245.29 114.16 244.84 114.6 244.84 115.15 L 244.84 122.5 C 244.84 123.05 245.29 123.5 245.84 123.5 L 284.71 123.5 C 285.26 123.5 285.7 123.05 285.7 122.5 L 285.7 115.15 C 285.7 114.6 285.26 114.16 284.71 114.16 Z M 284.71 114.16 "/>
 <g fill="#1f2328">

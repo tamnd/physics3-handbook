@@ -1,0 +1,10 @@
+key: morgan1943
+type: book
+authors: [William W. Morgan, Philip C. Keenan, Edith Kellman]
+title: "An Atlas of Stellar Spectra, with an Outline of Spectral Classification"
+series: Astrophysical Monographs
+publisher: University of Chicago Press
+year: 1943
+url: "https://ned.ipac.caltech.edu/level5/ASS_Atlas/paper.pdf"
+open: true
+note: "The MKK atlas, which adds the luminosity classes I to V to the spectral classes of Harvard and shows each with photographs of spectra. Its Introduction defines the luminosity classes; for the B and A stars it reads the luminosity from the wings of the hydrogen lines. A1 Chapter 8 cites it for the luminosity classes."

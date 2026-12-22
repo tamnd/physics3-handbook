@@ -253,9 +253,29 @@ _PEAK = {n: max(level_fraction(n, 2500.0 + 100 * k) for k in range(476)) for n i
 
 
 def strength(name: str, t: float) -> float:
-    """The darkness of the lines of a kind at t (K): the fraction in the lower level over its peak from 2500 to
+    """The strength of the lines of a kind at t (K): the fraction in the lower level over its peak from 2500 to
     50 000 K."""
     return level_fraction(name, t) / _PEAK[name]
+
+
+DECADES = 4.0                # the darkness of a drawn line spans four powers of ten of the fraction
+
+
+def darkness(name: str, t: float) -> float:
+    """The darkness of a drawn line from 0 to 1: 1 + log10(strength) / 4, so 1 at the peak, 0.5 at a hundredth of
+    it and 0 at a ten-thousandth. A sketch of a line that saturates, not a model of its equivalent width."""
+    s = strength(name, t)
+    return 0.0 if s <= 0.0 else max(0.0, 1.0 + math.log10(s) / DECADES)
+
+
+def spectrum_lines(c, f, y0: float, y1: float, t: float, floor: float = 0.15):
+    """The lines of DRAWN over a colour strip from y0 to y1 at the temperature t: ink strokes, wider for a darker
+    line; a line with a darkness below floor is left out."""
+    for name, waves in DRAWN.items():
+        d = darkness(name, t)
+        if d > floor:
+            for w in waves:
+                c.segment(f(w, y0), f(w, y1), color="ink", width=0.3 + 1.3 * d)
 
 
 # The temperature ranges of the classes in Fraknoi et al. (2022), table 17.2 (K).

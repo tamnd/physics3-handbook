@@ -25,9 +25,9 @@ assert abs(R_B - 5634) < 5 and abs(R_B / R_E - 0.884) < 0.002
 assert abs(R_BET - 3.553) < 0.005 and p3.A["Mars"] < R_BET < p3.A["Jupiter"]
 
 ALT = ("Three panels of stars to scale. (a) The white dwarf Sirius B, a pale disc, beside the blue Earth: the two are "
-       "nearly the same size, Sirius B a little smaller; scale bar 5000 kilometres. (b) The Sun, a yellow disc, beside "
+       "nearly the same size, Sirius B a little smaller; scale bar 5000 kilometres. (b) The Sun, an orange disc, beside "
        "Sirius A, a pale disc 1.7 times wider; scale bar one solar radius, 695 700 kilometres. (c) Betelgeuse as a "
-       "large red disc with the Sun as a dot at its centre: the circular orbits of the Earth and Mars lie inside the "
+       "large pale orange disc with the Sun as a dot at its centre: the circular orbits of the Earth and Mars lie inside the "
        "disc, and the orbit of Jupiter lies outside it; scale bar 1 astronomical unit.")
 
 
@@ -39,11 +39,11 @@ def bar(c, x, y, length, words, h, math_label=False):
 
 
 def dwarf(c):
-    c.circle((-7.6, 0.5), R_E / KM, color="ink", width=0.6, fill=tint("series1", 0.45))
-    c.circle((7.6, 0.5), R_B / KM, color="ink", width=0.6, fill=tint("muted", 0.88))
-    c.text((-7.6, 0.5 - R_E / KM), "Earth", pos="below", gap=2)
-    c.text((7.6, 0.5 - R_B / KM), "Sirius B", pos="below", gap=2)
-    bar(c, -2.5, 8.2, 5.0, "5000 km", 0.25)
+    c.circle((-8.5, 0.5), R_E / KM, color="ink", width=0.6, fill=tint("series1", 0.45))
+    c.circle((8.5, 0.5), R_B / KM, color="ink", width=0.6, fill=tint("muted", 0.88))
+    c.text((-8.5, 0.5 - R_E / KM), "Earth", pos="below", gap=2)
+    c.text((8.5, 0.5 - R_B / KM), "Sirius B", pos="below", gap=2)
+    bar(c, -0.5, 8.2, 5.0, "5000 km", 0.25)
     c.view(-15, 15, -10, 10)
     c.caption = "a white dwarf and the Earth"
 
@@ -61,17 +61,20 @@ def sirius(c):
 
 
 def betelgeuse(c):
-    c.circle((0, 0), R_BET, color="ink", width=0.6, fill=tint("series4", 0.65))
-    for name, where in (("Earth", 135), ("Mars", 45), ("Jupiter", 30)):
-        a = p3.A[name]
-        c.circle((0, 0), a, color="ink", width=0.6)
+    c.circle((0, 0), R_BET, color="ink", width=0.6, fill=tint("series2", 0.6))
+    for name in ("Earth", "Mars", "Jupiter"):
+        c.circle((0, 0), p3.A[name], color="ink", width=0.6)
+    c.circle((0, 0), 0.14, color=None, fill="ink")
+    for name, r, where, at in (("Sun", 0.0, 0, (-6.6, 1.6)), ("Earth", 1.0, 200, (-6.6, -0.6)),
+                               ("Mars", p3.A["Mars"], 225, (-6.6, -2.8))):
         w = math.radians(where)
-        c.text((a * math.cos(w), a * math.sin(w)), name, pos="above right", gap=1, halo=True)
-    c.circle((0, 0), 0.09, color=None, fill="series2")
-    c.text((0, 0), "Sun", pos="below", gap=2, halo=True)
-    c.text((0, -R_BET), "Betelgeuse", pos="above", gap=2, halo=True)
-    bar(c, -8.0, -4.6, 1.0, "1 au", 0.12)
-    c.view(-8.4, 8.4, -5.6, 5.6)
+        c.segment((r * math.cos(w), r * math.sin(w)), at, color="ink", width=0.4)
+        c.text(at, name, pos="left", gap=1.5)
+    w = math.radians(-35)
+    c.text((p3.A["Jupiter"] * math.cos(w), p3.A["Jupiter"] * math.sin(w)), "Jupiter", pos="below right", gap=1)
+    c.text((0, R_BET), "Betelgeuse", pos="above", gap=1.5, halo=True)
+    bar(c, -9.6, -5.6, 1.0, "1 au", 0.12)
+    c.view(-10.5, 10.5, -7.0, 7.0)
     c.caption = "Betelgeuse and the orbits"
 
 
