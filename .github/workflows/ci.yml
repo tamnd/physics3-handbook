@@ -72,3 +72,24 @@ jobs:
         run: scripts/ci.sh
         env:
           PHB_BUILD: ${{ env.BUILD }}
+
+  check-vi:
+    # The Vietnamese text of every volume, in its own job so that it runs at the same time as the job check.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          python-version: "3.14"
+          enable-cache: true
+          cache-dependency-glob: EDITION
+      - name: Install pandoc
+        run: |
+          curl -fsSL -o /tmp/pandoc.tar.gz "https://github.com/jgm/pandoc/releases/download/${PANDOC_VERSION}/pandoc-${PANDOC_VERSION}-linux-amd64.tar.gz"
+          sudo tar -xzf /tmp/pandoc.tar.gz -C /usr/local --strip-components 1
+          pandoc --version | head -1
+      - name: Run the Vietnamese check
+        run: scripts/ci.sh --vi

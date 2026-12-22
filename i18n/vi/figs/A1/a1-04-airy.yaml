@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-04-airy.py in Vietnamese.
+'(a)~image': '(a)~ảnh'
+'(b)~cross-section': '(b)~mặt cắt'
+'round opening': 'lỗ tròn'
+'slit': 'khe'
+'Two panels. a, the image of a star through a round opening: a dark central disc surrounded by faint dark rings, drawn on a white ground with the darkness of the ink standing for the light. An arrow marks the radius of the first dark ring, 1.22 lambda over D. b, a graph of the intensity over its peak against theta D over lambda from minus 3 to 3. The solid curve, the round opening, falls to zero at 1.22 and has low bumps beyond. The dashed curve, a slit of width D, falls to zero at 1 and has higher bumps.': 'Hai ô. a, ảnh của một ngôi sao qua một lỗ tròn: một đĩa tối ở giữa có các vòng tối mờ bao quanh, vẽ trên nền trắng với độ đậm của mực thay cho ánh sáng. Một mũi tên đánh dấu bán kính của vòng tối đầu tiên, 1,22 lambda chia D. b, đồ thị cường độ chia cho giá trị đỉnh theo theta D chia lambda từ âm 3 đến 3. Đường liền, của lỗ tròn, giảm về không tại 1,22 và có các bướu thấp ở xa hơn. Đường đứt, của một khe rộng D, giảm về không tại 1 và có các bướu cao hơn.'

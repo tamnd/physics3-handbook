@@ -224,39 +224,43 @@
   term:
     en: free fall
     vi: rơi tự do
-  home: S14/04-falling-bodies
+  home: S14/04-falling-bodies/01-ffa-galileo
   prerequisites: [acceleration-s14]
 - id: acceleration-of-free-fall
   term:
     en: acceleration of free fall
     vi: gia tốc rơi tự do
-  home: S14/04-falling-bodies
+  home: S14/04-falling-bodies/02-ffa-g
   prerequisites: [free-fall-s14]
 - id: scalar
   term:
     en: scalar
+    vi: đại lượng vô hướng
   forms:
     en: [scalars]
-  home: S14/05-two-dimensions
+  home: S14/05-two-dimensions/01-tdm-vectors
   prerequisites: []
 - id: vector
   term:
     en: vector
+    vi: vectơ
   forms:
     en: [vectors]
-  home: S14/05-two-dimensions
+  home: S14/05-two-dimensions/01-tdm-vectors
   prerequisites: []
 - id: vector-sum
   term:
     en: vector sum
+    vi: tổng vectơ
   forms:
     en: [vector sums]
-  home: S14/05-two-dimensions
+  home: S14/05-two-dimensions/01-tdm-vectors
   prerequisites: [vector]
 - id: perpendicular-parts
   term:
     en: perpendicular parts
-  home: S14/05-two-dimensions
+    vi: thành phần vuông góc
+  home: S14/05-two-dimensions/02-tdm-pythagoras
   prerequisites: [vector-sum]
 - id: relative-velocity-s14
   term:
@@ -264,20 +268,21 @@
     vi: vận tốc tương đối
   forms:
     en: [relative velocities]
-  home: S14/05-two-dimensions
+  home: S14/05-two-dimensions/03-tdm-relative
   prerequisites: [velocity-s14, vector-sum]
 - id: projectile
   term:
     en: projectile
+    vi: vật bị ném
   forms:
     en: [projectiles]
-  home: S14/05-two-dimensions
+  home: S14/05-two-dimensions/04-tdm-independent
   prerequisites: [free-fall-s14]
 - id: range-of-a-projectile-s14
   term:
     en: range
     vi: tầm xa
-  home: S14/05-two-dimensions
+  home: S14/05-two-dimensions/05-tdm-horizontal-launch
   prerequisites: [projectile]
 - id: force-s14
   term:

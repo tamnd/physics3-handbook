@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-02-lab-readings.py in Vietnamese.
+'d (mm)': 'd (mm)'
+'fit, slope 9.10 mm/m': 'đường khớp, hệ số góc 9,10 mm/m'
+'true angle, 9.30 mm/m': 'góc thật, 9,30 mm/m'
+'simulated readings': 'số đọc mô phỏng'
+'A graph of the diameter of the image in millimetres, from 0 to 20 up, against the distance from the pinhole to the card in metres, from 0 to 2.2 across. The words simulated readings are at the top left. Four dots at 0.5, 1.0, 1.5 and 2.0 m lie at 5.5, 10.0, 15.0 and 19.0 mm. A solid line through them is marked fit, slope 9.10 mm/m, and meets the axis of d at 1.0 mm. A dashed line from zero is marked true angle, 9.30 mm/m, and lies a little above the solid line at the right.': 'Một đồ thị của đường kính ảnh tính bằng milimét, từ 0 đến 20 theo chiều dọc, theo khoảng cách từ lỗ kim đến tấm bìa tính bằng mét, từ 0 đến 2,2 theo chiều ngang. Chữ số đọc mô phỏng ở phía trên bên trái. Bốn chấm tại 0,5, 1,0, 1,5 và 2,0 m nằm ở 5,5, 10,0, 15,0 và 19,0 mm. Một đường liền qua các chấm ghi đường khớp, hệ số góc 9,10 mm/m, và cắt trục d tại 1,0 mm. Một đường nét đứt từ số không ghi góc thật, 9,30 mm/m, và nằm cao hơn đường liền một chút ở bên phải.'

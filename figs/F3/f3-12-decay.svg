@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.89pt" height="139.24pt" viewBox="0 0 246.89 139.24">
 <!-- figure f3-12-decay from figs/F3/f3-12-decay.py, function decay; fig:fod-decay -->
-<metadata id="m3-figure">{"name": "f3-12-decay", "source": "figs/F3/f3-12-decay.py", "function": "decay", "labels": ["fig:fod-decay"], "sha256": "57d5f1c4f5589eb98c4de2739fdc95558db9031e237c257b7dd8aa35c07dd654", "alt": "A graph of the fraction of radon left against the time from 0 to 20 days. The curve falls from 1 and gets flatter. Dotted lines mark the half-lives, at about 3.8, 7.6, 11.5 and 15.3 days, where the fraction is one half, one quarter, one eighth and one sixteenth: each half-life halves what is left. A dot at 10 days marks a fraction of 0.163."}</metadata>
+<metadata id="m3-figure">{"name": "f3-12-decay", "source": "figs/F3/f3-12-decay.py", "function": "decay", "labels": ["fig:fod-decay"], "sha256": "9233e3ea114001eb36af1546bd45ba8f0a96cba37378dd64d11bdf383c23f052", "alt": "A graph of the fraction of radon left against the time from 0 to 20 days. The curve falls from 1 and gets flatter. Dotted lines mark the half-lives, at about 3.8, 7.6, 11.5 and 15.3 days, where the fraction is one half, one quarter, one eighth and one sixteenth: each half-life halves what is left. A dot at 10 days marks a fraction of 0.163."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

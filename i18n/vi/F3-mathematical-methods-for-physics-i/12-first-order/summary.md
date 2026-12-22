@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F3-mathematical-methods-for-physics-i/12-first-order/summary.md
-source_hash: "cebc9a2d"
+source_hash: "b62d117a"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,3 +16,5 @@ reviewed_by: ""
 - Một nguồn thay đổi với tốc độ đều $a$ làm một đầu đo có hằng số thời gian $\tau$ chậm sau một lượng $a\tau$, hay một thời gian $\tau$: \qty{1.8}{°C} với \qty{0.30}{°C/s} và \qty{6.0}{s}.
 - Một vật rơi với lực cản tuyến tính có $v = v_\mathrm{t}(1 - e^{-gt/v_\mathrm{t}})$; với lực cản bậc hai, $v = v_\mathrm{t}\tanh(gt/v_\mathrm{t})$ với $v_\mathrm{t} = \sqrt{mg/c}$, và nó rơi chậm sau $(v_\mathrm{t}^2/g)\ln 2$ so với một vật có $v_\mathrm{t}$ ngay từ đầu. Một tờ giấy lọc cà phê \qty{0.90}{g} với $v_\mathrm{t} = \qty{1.20}{m/s}$ có $c = \qty{6.13e-3}{kg/m}$ và đạt 95 phần trăm của $v_\mathrm{t}$ sau \qty{0.224}{s} và \qty{0.171}{m}.
 - Phương pháp Euler $y_{n+1} = y_n + hf(t_n, y_n)$ lệch $\tfrac12 h^2 y''$ trong một bước và một lượng tỉ lệ với $h$ tại một thời điểm cố định. Phương pháp Euler cải tiến, với trung bình của các độ dốc ở hai đầu, là phương pháp cấp 2. Với cà phê ở phút thứ ba mươi, 10 và 100 bước lệch \qty{1.376}{°C} và \qty{0.132}{°C} với Euler, và \qty{0.0585}{°C} và \qty{0.00054}{°C} với phương pháp cải tiến. Với một sự phân rã, chuỗi Euler dao động khi $h > \tau$ và tăng khi $h > 2\tau$; hằng số thời gian nhanh nhất của một bài toán quyết định bước.
+- Định luật Newton cần một sự mất nhiệt tỉ lệ với phần vượt. Đối lưu tự nhiên cho một sự mất nhiệt tỉ lệ với $\Delta^{5/4}$, và mỗi lần phần vượt giảm một nửa kéo dài gấp 1,189 lần lần trước. Sự bay hơi từ một cốc để hở đi theo áp suất hơi bão hòa của nước và làm hằng số thời gian ngắn lại khi cốc còn nóng: trong mô hình của @eq:fod-evaporation, tính bằng phương pháp Runge-Kutta, hằng số thời gian cục bộ là \qty{20.0}{min} ở \qty{80}{°C} và \qty{29.9}{min} ở \qty{40}{°C}, và một nắp đậy làm cốc tuân theo định luật Newton.
+- Để đo $\tau$, hãy khớp một đường thẳng với $\ln(T - T_\mathrm{a})$ theo $t$, cho độ dốc của nó cùng độ bất định, và xem các phần dư: một vòng cung nghĩa là một hàm mũ duy nhất không khớp. Một sai số $\delta$ của nhiệt độ phòng làm dịch mỗi điểm một lượng $-\delta/(T - T_\mathrm{a})$, nhiều nhất ở nơi phần vượt nhỏ. Các số đọc mô phỏng của bài thực hành cho \qty{23.1(2)}{min} từ 10 phút đầu và \qty{29.7(3)}{min} từ 20 phút cuối.
