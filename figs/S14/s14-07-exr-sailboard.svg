@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.92pt" height="119.19pt" viewBox="0 0 302.92 119.19">
 <!-- figure s14-07-exr-sailboard from figs/S14/s14-07-exr-sailboard.py, function sailboard; fig:snd-exr-sailboard -->
-<metadata id="m3-figure">{"name": "s14-07-exr-sailboard", "source": "figs/S14/s14-07-exr-sailboard.py", "function": "sailboard", "labels": ["fig:snd-exr-sailboard"], "sha256": "0f81848a522501a7fbba35b665e9339a91b88b4c0c39bf2d5ba18b211c8b61cd", "alt": "Two drawings. (a) A windsurfer stands on a board on the water, seen from the side, and holds the boom of a sail on a mast. A thin arrow below points to the right, marked forward. (b) A dot with four arrows. A long arrow marked push of the wind points forward. A shorter arrow marked drag of the water points backward, about six tenths as long. An arrow marked push of the water points up, and an arrow of the same length marked weight points down."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-exr-sailboard", "source": "figs/S14/s14-07-exr-sailboard.py", "function": "sailboard", "labels": ["fig:snd-exr-sailboard"], "sha256": "3bfb54b9122eb1c97cf9b960627d351cd757dd4f2f68600183470fc1f971cde4", "alt": "Two drawings. (a) A windsurfer stands on a board on the water, seen from the side, and holds the boom of a sail on a mast. A thin arrow below points to the right, marked forward. (b) A dot with four arrows. A long arrow marked push of the wind points forward. A shorter arrow marked drag of the water points backward, about six tenths as long. An arrow marked push of the water points up, and an arrow of the same length marked weight points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

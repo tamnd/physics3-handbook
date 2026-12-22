@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="241.26pt" height="131.71pt" viewBox="0 0 241.26 131.71">
 <!-- figure s14-07-exr-crane from figs/S14/s14-07-exr-crane.py, function crane; fig:snd-exr-crane -->
-<metadata id="m3-figure">{"name": "s14-07-exr-crane", "source": "figs/S14/s14-07-exr-crane.py", "function": "crane", "labels": ["fig:snd-exr-crane"], "sha256": "8831e68f46009b4e447a3b25812a15a9be945fc25b41b6b34f6595e355deb95f", "sidecar": "a4ab65240032a6183f51bb5272abd4b8e8f9cf0bbe6a658e8196e24d012b3e30", "alt": "Two drawings. (a) A crate hangs from the cable of a crane, above the ground. A thin arrow beside it points up, marked up. (b) The crate as a box with two arrows from its centre. The arrow marked pull of the cable points up, and the arrow marked weight points down. The upward arrow is a little longer."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-exr-crane", "source": "figs/S14/s14-07-exr-crane.py", "function": "crane", "labels": ["fig:snd-exr-crane"], "sha256": "bf7447a482159e2945e504c8c4681a1cce8d8406be017e3dbd9cedb03f07fb43", "sidecar": "a4ab65240032a6183f51bb5272abd4b8e8f9cf0bbe6a658e8196e24d012b3e30", "alt": "Two drawings. (a) A crate hangs from the cable of a crane, above the ground. A thin arrow beside it points up, marked up. (b) The crate as a box with two arrows from its centre. The arrow marked pull of the cable points up, and the arrow marked weight points down. The upward arrow is a little longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

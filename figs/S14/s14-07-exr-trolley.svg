@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.72pt" height="128.45pt" viewBox="0 0 305.72 128.45">
 <!-- figure s14-07-exr-trolley from figs/S14/s14-07-exr-trolley.py, function trolley; fig:snd-exr-trolley -->
-<metadata id="m3-figure">{"name": "s14-07-exr-trolley", "source": "figs/S14/s14-07-exr-trolley.py", "function": "trolley", "labels": ["fig:snd-exr-trolley"], "sha256": "dcfa7138c8a4273bac12e8ac7aac67677d68d95c4cc474998545f58c5f40026f", "alt": "A graph of the velocity v in metres per second, from 0 to 1.4, against the time t in seconds, from 0 to 9. The line rises straight from 0 at 0 s to 1.2 at 2 s, stays at 1.2 until 6 s, falls straight to 0 at 8 s, and stays at 0 until 9 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-exr-trolley", "source": "figs/S14/s14-07-exr-trolley.py", "function": "trolley", "labels": ["fig:snd-exr-trolley"], "sha256": "d3adad447f30ab95ce3ce2cbd132e39dcc9f84efa6867dd2b9ab4682cb7f8eae", "alt": "A graph of the velocity v in metres per second, from 0 to 1.4, against the time t in seconds, from 0 to 9. The line rises straight from 0 at 0 s to 1.2 at 2 s, stays at 1.2 until 6 s, falls straight to 0 at 8 s, and stays at 0 until 9 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

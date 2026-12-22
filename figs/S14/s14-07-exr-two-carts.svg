@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="310.98pt" height="150.29pt" viewBox="0 0 310.98 150.29">
 <!-- figure s14-07-exr-two-carts from figs/S14/s14-07-exr-two-carts.py, function two_carts; fig:snd-exr-two-carts -->
-<metadata id="m3-figure">{"name": "s14-07-exr-two-carts", "source": "figs/S14/s14-07-exr-two-carts.py", "function": "two_carts", "labels": ["fig:snd-exr-two-carts"], "sha256": "03bb1b3b34381c53512c12c7766f2925c888c668903dee737ca3c74478cef851", "alt": "A graph of the acceleration a in metres per second squared, from 0 to 2.0, against the net force F in newtons, from 0 to 0.8. Two straight lines start at the origin. The steep solid line, marked cart P, passes through 0.5 at 0.2 N, 1.0 at 0.4 N and 1.5 at 0.6 N, with a dot at each. The shallow dashed line, marked cart Q, passes through 0.25 at 0.3 N and 0.5 at 0.6 N, with a dot at each and one more at 0.8 N."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-exr-two-carts", "source": "figs/S14/s14-07-exr-two-carts.py", "function": "two_carts", "labels": ["fig:snd-exr-two-carts"], "sha256": "8e65dfa5bbacaa6f8ada475a153d2dcde8aaf3828658a7957af0211810cf364d", "alt": "A graph of the acceleration a in metres per second squared, from 0 to 2.0, against the net force F in newtons, from 0 to 0.8. Two straight lines start at the origin. The steep solid line, marked cart P, passes through 0.5 at 0.2 N, 1.0 at 0.4 N and 1.5 at 0.6 N, with a dot at each. The shallow dashed line, marked cart Q, passes through 0.25 at 0.3 N and 0.5 at 0.6 N, with a dot at each and one more at 0.8 N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

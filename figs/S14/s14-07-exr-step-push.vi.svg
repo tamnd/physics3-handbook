@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.72pt" height="135.51pt" viewBox="0 0 306.72 135.51">
 <!-- figure s14-07-exr-step-push from figs/S14/s14-07-exr-step-push.py, function step_push; fig:snd-exr-step-push -->
-<metadata id="m3-figure">{"name": "s14-07-exr-step-push", "source": "figs/S14/s14-07-exr-step-push.py", "function": "step_push", "labels": ["fig:snd-exr-step-push"], "sha256": "0542d60c4d8ea5ee9168077b8f3115d04e85c7e7f894faa0e524c611eaee2e06", "sidecar": "6209bebe3b1e4ec97ae07b04e6c1f08500d1557561c38be0eb4dce83e2610cf2", "alt": "A graph of the net force F in newtons, from minus 1.0 to 1.0, against the time t in seconds, from 0 to 5. The force is 1.0 from 0 to 1 s, 0.5 from 1 to 2 s, 0 from 2 to 3 s, minus 1.0 from 3 to 4 s, and 0 after 4 s. The steps are joined by vertical lines."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-exr-step-push", "source": "figs/S14/s14-07-exr-step-push.py", "function": "step_push", "labels": ["fig:snd-exr-step-push"], "sha256": "c503047d04a84a10c789941a2d3c3f213196dd7af9a9b43d715d8fc83c95e2c6", "sidecar": "6209bebe3b1e4ec97ae07b04e6c1f08500d1557561c38be0eb4dce83e2610cf2", "alt": "A graph of the net force F in newtons, from minus 1.0 to 1.0, against the time t in seconds, from 0 to 5. The force is 1.0 from 0 to 1 s, 0.5 from 1 to 2 s, 0 from 2 to 3 s, minus 1.0 from 3 to 4 s, and 0 after 4 s. The steps are joined by vertical lines."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
