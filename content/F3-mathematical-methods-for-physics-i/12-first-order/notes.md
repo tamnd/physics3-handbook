@@ -5,7 +5,7 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Isaac Newton published his rule of cooling in 1701, in a short Latin paper of the Philosophical Transactions that carried no author's name [@newton1701]. He wanted a scale of temperature that went beyond the range of the thermometers of the time, up to a fire of coals. Newton heated a piece of iron, laid it in a steady wind, and timed how long it took to cool past the melting points of several metals and alloys. He assumed that the iron loses heat in proportion to its excess over the air. Then equal times of cooling mean equal ratios of the excess, and he could read the high temperatures from the clock.
+Isaac Newton published his rule of cooling in 1701, in a short Latin paper of the Philosophical Transactions that carried no author's name [@newton1701]. He wanted a scale of temperature that went beyond the range of the thermometers of the time, up to a fire of coals. Newton heated a piece of iron and laid it in a steady wind. Then he timed how long it took to cool past the melting points of several metals and alloys. He assumed that the iron loses heat in proportion to its excess over the air. Then equal times of cooling mean equal ratios of the excess, and he could read the high temperatures from the clock.
 
 Leonhard Euler gave the method of small steps in 1768, in the first volume of his integral calculus [@euler1768]. It stands in the chapter on the integration of differential equations by approximation. On each short interval he holds the rate at its value at the start, and he joins the steps.
 :::

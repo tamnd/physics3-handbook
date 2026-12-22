@@ -1,7 +1,7 @@
 ---
 title: Phương trình tách biến
 source: content/F3-mathematical-methods-for-physics-i/12-first-order/02-fod-separable.md
-source_hash: "0326235d"
+source_hash: "dd74c105"
 translator: agent
 reviewed_by: ""
 ---

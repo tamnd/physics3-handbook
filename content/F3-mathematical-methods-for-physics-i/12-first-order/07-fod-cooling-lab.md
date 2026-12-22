@@ -2,7 +2,7 @@
 title: "Lab: a cooling mug"
 ---
 
-Now measure a real mug. With a kitchen thermometer and the log plot of @sec:fod-limits you find its time constant, and you test Newton's law of cooling at the same time. If the law holds, all the readings lie on one straight line. So you fit the start and the end of the run separately, and see whether the two slopes agree.
+Now measure a real mug. With a kitchen thermometer and the log plot of @sec:fod-limits you find its time constant, and you also test Newton's law of cooling. If the law holds, all the readings lie on one straight line. So you fit the start and the end of the run separately, and see whether the two slopes agree.
 
 ::: lab lab:fod-cooling-mug (A cooling mug) {kind=home kit=kitchen}
 *Goal.* Record the temperature of a mug of hot water each minute for 40 minutes, fit $\ln(T - T_\mathrm{a})$ against the time, and find the time constant with its uncertainty from the first 10 minutes and from the last 20.
@@ -13,14 +13,14 @@ Now measure a real mug. With a kitchen thermometer and the log plot of @sec:fod-
 
 1. Put the mug on a stable table, away from a window, a heater and a fan. Hold the probe in the air beside the mug for a minute and write down the room temperature.
 2. Fill the mug with water from the kettle to \qty{2}{cm} below the rim.
-3. Put the probe in the middle of the water, \qty{2}{cm} below the surface, and fix the cable so that the probe does not touch the wall. Stir once, gently.
+3. Put the probe in the middle of the water, \qty{2}{cm} below the surface, and fix the cable so that it stays clear of the wall. Stir once, gently.
 4. When the reading falls to near \qty{78}{°C}, start the timer, and write down the reading at each full minute for 40 minutes. Do not stir or move the mug.
 5. Read the room again as in step 1. Take the mean of the two room readings as $T_\mathrm{a}$, and half their difference, or \qty{0.2}{°C} if that is larger, as its uncertainty.
 6. Compute $\ln(T - T_\mathrm{a})$ for each reading and plot it against the time.
 7. Fit a straight line to the minutes 0 to 10 and another to the minutes 20 to 40. Give each slope with its uncertainty from the scatter of the points about the line [@taylor1997], and each time constant as $-1$ over the slope.
 
 ::: safety
-Hot water scalds. Use a mug on a stable table, start below \qty{80}{°C}, and keep the thermometer cable away from the edge of the table, where a hand or a pet can catch it.
+Hot water scalds. Use a mug on a stable table, and start below \qty{80}{°C}. Keep the thermometer cable away from the edge of the table, where a hand or a pet can catch it.
 :::
 :::
 

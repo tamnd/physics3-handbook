@@ -87,7 +87,7 @@ title: Solutions
 
 (b) $\sqrt{h_0} = \qty{0.632456}{m^{1/2}}$, so the tank is empty at $t = 2\sqrt{h_0}/k = \qty{126.49}{s}$. Half the depth, \qty{0.20}{m}, has $\sqrt{h} = \qty{0.447214}{m^{1/2}}$, at $t = 2(0.632456 - 0.447214)/0.010$ in seconds, \qty{37.05}{s}. The upper half drains in \qty{37}{s} and the lower half in \qty{89}{s}, since the flow slows as the depth falls.
 
-(c) For the coffee the rate is in proportion to the excess, and the derivative $-1/\tau$ of the right side is finite. The excess falls by the same factor in each equal time and never reaches zero, and by the uniqueness of @sec:fod-rates no solution can meet the room line. For the tank the rate falls only as $\sqrt{h}$, slower than $h$, and the derivative $-k/(2\sqrt{h})$ is unbounded at $h = 0$. The rate stays large enough to empty the tank at a finite time, and uniqueness fails at the empty tank.
+(c) For the coffee the rate is in proportion to the excess, and the derivative $-1/\tau$ of the right side is finite. The excess falls by the same factor in each equal time and never reaches zero. By the uniqueness of @sec:fod-rates, no solution can meet the room line. For the tank the rate falls only as $\sqrt{h}$, slower than $h$, and the derivative $-k/(2\sqrt{h})$ is unbounded at $h = 0$. The rate stays large enough to empty the tank at a finite time, and uniqueness fails at the empty tank.
 :::
 
 ::: answer exr:fod-probe
@@ -217,7 +217,7 @@ Write $s = t - \qty{15}{h}$ and try $T = 28 + A\cos\omega s + B\sin\omega s$. Pu
 ::: solution exr:fod-euler-hand
 The slope is $f(v) = g(1 - v^2/v_\mathrm{t}^2)$. From $v_0 = 0$: $f = \const{g}$, $v_1 = \qty{0.4905}{m/s}$. Then $f = g(1 - 0.16708) = \qty{8.1710}{m/s^2}$ and $v_2 = 0.4905 + 0.4085 = \qty{0.8990}{m/s}$. Then $f = g(1 - 0.56131) = \qty{4.3035}{m/s^2}$ and $v_3 = 0.8990 + 0.2152 = \qty{1.1142}{m/s}$. @eq:fod-tanh gives \qty{0.4649}{m/s}, \qty{0.8084}{m/s} and \qty{1.0098}{m/s} at 0.05, 0.10 and \qty{0.15}{s}, so the chain is high by 0.026, 0.091 and \qty{0.104}{m/s}.
 
-The speed curve bends down: its slope $f$ falls as $v$ grows. A step that keeps the slope of its start climbs too steeply and lands above the curve. The coffee curve bends up: its slope is negative and rises toward zero, so a step with the slope of its start falls too steeply and lands below. In both cases each step lies along the tangent at its start. The step $h = \qty{0.05}{s}$ is large, with $h/(v_\mathrm{t}/g) = 0.41$, and so is the error.
+The speed curve bends down: its slope $f$ falls as $v$ grows. A step that keeps the slope of its start climbs too steeply and lands above the curve. The coffee curve bends up: its slope is negative and rises toward zero. So a step with the slope of its start falls too steeply and lands below. In both cases each step lies along the tangent at its start. The step $h = \qty{0.05}{s}$ is large, with $h/(v_\mathrm{t}/g) = 0.41$, and so is the error.
 :::
 
 ::: answer exr:fod-heun-order

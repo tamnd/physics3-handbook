@@ -2,7 +2,7 @@
 title: Separable equations
 ---
 
-In its first ten minutes the coffee lost \qty{20}{°C}. In the next ten it loses less, because it starts them cooler. To say how much less, you must add up the losses of many short moments, and the rate is different in each of them. That is work for an integral, once the temperature stands on one side of the equation and the time on the other. Equations that can be pulled apart in this way are *separable*. In this section you solve three of them: the cooling of the mug, the decay of radon and the fall of the air pressure with height.
+In its first ten minutes the coffee lost \qty{20}{°C}. In the next ten it loses less, because it starts them cooler. To say how much less, you must add up the losses of many short moments, and the rate is different in each of them. That is work for an integral, once the temperature stands on one side of the equation and the time on the other. Equations that can be pulled apart in this way are *separable*. Here you solve three of them: the cooling of the mug, the decay of radon and the fall of the air pressure with height.
 
 ## Separation of the variables
 

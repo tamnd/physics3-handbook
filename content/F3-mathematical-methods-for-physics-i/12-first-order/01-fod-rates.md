@@ -6,7 +6,7 @@ Put one hand round a mug that you have filled this minute, and the other round a
 
 ## A rule for the rate
 
-**Newton's law of cooling** says that the rate at which a body loses heat is in proportion to its excess of temperature over the air round it. For a mug of coffee with the temperature $T$ in a room at $T_\mathrm{a}$, the rate of the temperature is
+**Newton's law of cooling** says that a body loses heat at a rate in proportion to its excess of temperature over the air round it. For a mug of coffee with the temperature $T$ in a room at $T_\mathrm{a}$, the rate of the temperature is
 $$ \frac{\mathrm{d}T}{\mathrm{d}t} = -\frac{T - T_\mathrm{a}}{\tau} . $$ {#eq:fod-cooling}
 The constant $\tau$ has the unit of a time, so that both sides are in \unit{°C/min}. It is the *time constant* of the mug, and it holds what the rule leaves out: the mass of the coffee, the heat it takes per degree, the area of the mug, and how well heat passes to the air. The minus sign makes a hot mug cool and a cold one warm.
 

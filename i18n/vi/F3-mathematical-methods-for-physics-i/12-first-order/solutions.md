@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/12-first-order/solutions.md
-source_hash: "ca25ec3e"
+source_hash: "5e26d488"
 translator: agent
 reviewed_by: ""
 ---

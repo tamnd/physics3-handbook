@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một cốc nguội dần"
 source: content/F3-mathematical-methods-for-physics-i/12-first-order/07-fod-cooling-lab.md
-source_hash: "8a72bff8"
+source_hash: "40708ee1"
 translator: agent
 reviewed_by: ""
 ---

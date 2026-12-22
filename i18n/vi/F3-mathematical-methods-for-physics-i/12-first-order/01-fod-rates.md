@@ -1,7 +1,7 @@
 ---
 title: Phương trình của tốc độ
 source: content/F3-mathematical-methods-for-physics-i/12-first-order/01-fod-rates.md
-source_hash: "2d10e3fa"
+source_hash: "e3b235e3"
 translator: agent
 reviewed_by: ""
 ---
