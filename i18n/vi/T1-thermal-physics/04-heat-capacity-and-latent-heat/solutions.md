@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/solutions.md
-source_hash: "00f1d47e"
+source_hash: "c231399d"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,7 +118,7 @@ Khối lượng cột khí là $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, khoảng m�
 :::
 
 ::: solution exr:cal-unknown-metal
-(a) Nước và cốc nóng thêm \qty{6.1}{K}. Chúng nhận vào $(0{,}250 \times 4186 + 0{,}080 \times 897) \times 6{,}1 = \qty{6821}{J}$. Kim loại nguội đi \qty{73.9}{K}, nên $c = 6821/(0{,}200 \times 73{,}9) = \qty{462}{J/(kg.K)}$. (b) Giá trị này gần \qty{449}{J/(kg.K)} của sắt, nên khối kim loại là sắt hoặc thép. (c) Bỏ qua cốc, nhiệt lượng là $0{,}250 \times 4186 \times 6{,}1 = \qty{6383}{J}$, và $c = \qty{432}{J/(kg.K)}$. Kết quả thấp hơn khoảng \qty{6}{\%}, vì đã bỏ mất phần nhiệt cốc nhận vào.
+(a) Nước và cốc nóng thêm \qty{6.1}{K}. Chúng nhận vào $(0{,}250 \times 4186 + 0{,}080 \times 897) \times 6{,}1 = \qty{6821}{J}$. Kim loại nguội đi \qty{73.9}{K}, nên $c = 6821/(0{,}200 \times 73{,}9) = \qty{462}{J/(kg.K)}$. (b) Giá trị này gần \qty{449}{J/(kg.K)} của sắt, nên khối kim loại là sắt hoặc thép. (c) Bỏ qua cốc, nhiệt lượng là $0{,}250 \times 4186 \times 6{,}1 = \qty{6384}{J}$, và $c = \qty{432}{J/(kg.K)}$. Kết quả thấp hơn khoảng \qty{6}{\%}, vì đã bỏ mất phần nhiệt cốc nhận vào.
 :::
 
 ::: answer exr:cal-flask-value
@@ -178,11 +178,11 @@ Khối lượng cột khí là $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, khoảng m�
 :::
 
 ::: answer exr:cal-steam-burn
-(a) \qty{25.2}{kJ}. (b) \qty{2.64}{kJ}. (c) Khoảng 9,6.
+(a) \qty{25.2}{kJ}. (b) \qty{2.64}{kJ}. (c) Khoảng 9,5.
 :::
 
 ::: solution exr:cal-steam-burn
-(a) Khi ngưng tụ, hơi nước toả ra $0{,}010 \times 2256000 = \qty{22.6}{kJ}$. Nước ngưng tụ rồi nguội thêm \qty{63}{K} và toả ra $0{,}010 \times 4186 \times 63 = \qty{2.64}{kJ}$. Tổng là \qty{25.2}{kJ}. (b) Nước chỉ nguội đi, và toả ra \qty{2.64}{kJ}. (c) Tỉ số là $25{,}2/2{,}64 = 9{,}6$. Hơi nước lại ngưng tụ ngay trên da, nên nhiệt của nó đến đúng chỗ gây hại nhiều nhất.
+(a) Khi ngưng tụ, hơi nước toả ra $0{,}010 \times 2256000 = \qty{22.6}{kJ}$. Nước ngưng tụ rồi nguội thêm \qty{63}{K} và toả ra $0{,}010 \times 4186 \times 63 = \qty{2.64}{kJ}$. Tổng là \qty{25.2}{kJ}. (b) Nước chỉ nguội đi, và toả ra \qty{2.64}{kJ}. (c) Tỉ số là $25{,}2/2{,}64 = 9{,}5$. Hơi nước lại ngưng tụ ngay trên da, nên nhiệt của nó đến đúng chỗ gây hại nhiều nhất.
 :::
 
 ::: answer exr:cal-clay-pot
@@ -273,13 +273,13 @@ Dùng bảng tính hoặc vài dòng chương trình để cộng. Trong độ l
 :::
 
 ::: solution exr:cal-cold-copper
-(a) Chia cho $R$: $16{,}010/8{,}314 = 1{,}93$, $22{,}631/8{,}314 = 2{,}72$ và $24{,}442/8{,}314 = 2{,}94$. (b) Với mỗi mol, các hình thang cho $\tfrac12 (16{,}010 + 22{,}631) \times 100 = \qty{1933}{J}$ và $\tfrac12 (22{,}631 + 24{,}442) \times 98 = \qty{2307}{J}$, cộng lại \qty{4239}{J}. Một kilôgam chứa $1000/63{,}546 = \qty{15.74}{mol}$, nên nhiệt lượng là \qty{66.7}{kJ}. (c) Lấy $3R$ suốt khoảng, $15{,}74 \times 3 \times 8{,}314 \times 198 = \qty{77.7}{kJ}$. Con số này nhiều hơn số liệu khoảng \qty{16}{\%}, vì nhiệt dung giảm khi đồng lạnh đi.
+(a) Chia cho $R$: $16{,}010/8{,}314 = 1{,}93$, $22{,}631/8{,}314 = 2{,}72$ và $24{,}442/8{,}314 = 2{,}94$. (b) Với mỗi mol, các hình thang cho $\tfrac12 (16{,}010 + 22{,}631) \times 100 = \qty{1932}{J}$ và $\tfrac12 (22{,}631 + 24{,}442) \times 98 = \qty{2307}{J}$, cộng lại \qty{4239}{J}. Một kilôgam chứa $1000/63{,}546 = \qty{15.74}{mol}$, nên nhiệt lượng là \qty{66.7}{kJ}. (c) Lấy $3R$ suốt khoảng, $15{,}74 \times 3 \times 8{,}314 \times 198 = \qty{77.7}{kJ}$. Con số này nhiều hơn số liệu khoảng \qty{16}{\%}, vì nhiệt dung giảm khi đồng lạnh đi.
 :::
 
 ::: answer exr:cal-kettle-data
-(a) \qty{0.0581}{kW.h/kg}, cho \qty{4183}{J/(kg.K)}. (b) Khoảng \qty{22}{kJ}. (c) Nhiệt lượng ấm đun nhận vào và nhiệt mất ra không khí.
+(a) \qty{0.0581}{kW.h/kg}, cho \qty{4184}{J/(kg.K)}. (b) Khoảng \qty{22}{kJ}. (c) Nhiệt lượng ấm đun nhận vào và nhiệt mất ra không khí.
 :::
 
 ::: solution exr:cal-kettle-data
-(a) Ba điểm nằm trên một đường thẳng. Hệ số góc là $(0{,}0932 - 0{,}0351)/1{,}000 = \qty{0.0581}{kW.h/kg}$, và \qty{1}{kW.h} bằng \qty{3.6}{MJ}, nên hệ số góc là \qty{209.2}{kJ/kg}. Với mức nóng lên \qty{50.0}{K}, $c = 209200/50{,}0 = \qty{4183}{J/(kg.K)}$. (b) Đường thẳng qua điểm trung bình cho tung độ gốc $0{,}0641 - 0{,}0581 = \qty{0.0060}{kW.h}$, tức \qty{22}{kJ}. (c) Dù không có nước, ấm vẫn cần năng lượng để làm nóng dây đun và thân ấm. Phần ấy như nhau với mọi khối lượng, nên nó dời đường thẳng mà không đổi hệ số góc. Nhiệt thất thoát ra không khí thì khác: nó tăng theo thời gian đun, nên nó làm đường thẳng nghiêng thêm, như bài thực hành cho thấy.
+(a) Ba điểm nằm trên một đường thẳng. Hệ số góc là $(0{,}0932 - 0{,}0351)/1{,}000 = \qty{0.0581}{kW.h/kg}$, và \qty{1}{kW.h} bằng \qty{3.6}{MJ}, nên hệ số góc là \qty{209.2}{kJ/kg}. Với mức nóng lên \qty{50.0}{K}, $c = 209200/50{,}0 = \qty{4184}{J/(kg.K)}$. (b) Đường thẳng qua điểm trung bình cho tung độ gốc $0{,}0641 - 0{,}0581 = \qty{0.0060}{kW.h}$, tức \qty{22}{kJ}. (c) Dù không có nước, ấm vẫn cần năng lượng để làm nóng dây đun và thân ấm. Phần ấy như nhau với mọi khối lượng, nên nó dời đường thẳng mà không đổi hệ số góc. Nhiệt thất thoát ra không khí thì khác: nó tăng theo thời gian đun, nên nó làm đường thẳng nghiêng thêm, như bài thực hành cho thấy.
 :::

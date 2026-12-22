@@ -1,7 +1,7 @@
 ---
 title: "Nhiệt dung của chất rắn"
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/05-cal-dulong-petit.md
-source_hash: "3a1a34e1"
+source_hash: "3948dbf5"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Như thế ở hai hàng của bảng, hai số sai bù trừ nhau. Định lu�
 Các phép đo về sau xác nhận định luật cho phần lớn nguyên tố rắn gần nhiệt độ phòng. Suốt nhiều thập kỉ sau đó, các nhà hoá học dùng nó như Petit và Dulong đã làm, để chọn giữa các khối lượng nguyên tử có thể có.
 
 ::: law law:cal-dulong-petit (Định luật Dulong và Petit) {evidence=xp:cal-petit-dulong}
-**Định luật Dulong và Petit**: gần nhiệt độ phòng, nhiệt dung mol của phần lớn nguyên tố rắn xấp xỉ
+Định luật Dulong và Petit: gần nhiệt độ phòng, nhiệt dung mol của phần lớn nguyên tố rắn xấp xỉ
 $$ C_\mathrm{m} \approx 3R = \qty{24.9}{J/(mol.K)} . $$ {#eq:cal-dulong-petit}
 :::
 

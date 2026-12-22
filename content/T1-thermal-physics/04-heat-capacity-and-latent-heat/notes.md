@@ -18,7 +18,7 @@ Petit and Dulong measured the specific heats of thirteen solid elements by the s
 
 ## Where it goes
 
-Chapter 5 follows heat across walls, through the air and through space, and it needs the heat capacities of this chapter to turn a flow of heat into a rate of cooling. Chapter 6 runs a gas round a closed loop and uses $C_V$, $C_p$ and the adiabat of @sec:cal-cp-cv at each corner. Chapter 8 finds the entropy that a body gains as it warms, $\int C\,\mathrm{d}T/T$, and the entropy of melting, $L/T$. Chapter 12 derives the curve of the vapour pressure of water from its latent heat. T2 explains with quantum mechanics why the heat capacity of a solid falls to zero in the cold, and why the hydrogen in a gas does not show all its degrees of freedom at room temperature.
+Chapter 5 follows heat across walls, through the air and through space. It needs the heat capacities of this chapter to turn a flow of heat into a rate of cooling. Chapter 6 runs a gas round a closed loop and uses $C_V$, $C_p$ and the adiabat of @sec:cal-cp-cv at each corner. Chapter 8 finds the entropy that a body gains as it warms, $\int C\,\mathrm{d}T/T$, and the entropy of melting, $L/T$. Chapter 12 derives the curve of the vapour pressure of water from its latent heat. T2 explains with quantum mechanics why the heat capacity of a solid falls to zero in the cold, and why the hydrogen in a gas does not show all its degrees of freedom at room temperature.
 
 ## Other books
 

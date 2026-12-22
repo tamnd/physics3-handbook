@@ -55,7 +55,7 @@ So two wrong numbers cancel in two rows of the table. The law did not fail there
 Later measurements confirmed the law for most solid elements near room temperature. For decades chemists then used it as Petit and Dulong did, to choose between possible atomic weights.
 
 ::: law law:cal-dulong-petit (The law of Dulong and Petit) {evidence=xp:cal-petit-dulong}
-The **law of Dulong and Petit**: near room temperature the molar heat capacity of most solid elements is close to
+The law of Dulong and Petit: near room temperature the molar heat capacity of most solid elements is close to
 $$ C_\mathrm{m} \approx 3R = \qty{24.9}{J/(mol.K)} . $$ {#eq:cal-dulong-petit}
 :::
 

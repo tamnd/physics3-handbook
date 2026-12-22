@@ -1,7 +1,7 @@
 ---
 title: Hai nhiệt dung của chất khí
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/03-cal-cp-cv.md
-source_hash: "8546d36f"
+source_hash: "808dac00"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hãy làm nóng một lượng khí trong một hộp thép kín, rồi làm nó
 
 ## Làm nóng ở thể tích không đổi
 
-Dùng chốt khóa pit-tông lại để thể tích không thể thay đổi (@fig:cal-two-heatings a). Khí không thực hiện công, và cũng không có công nào thực hiện lên khí, nên $W = 0$. Khi đó nguyên lí thứ nhất cho $Q = \Delta U$: toàn bộ nhiệt lượng đi vào nội năng. Nhiệt dung đo theo cách này là **nhiệt dung đẳng tích** $C_V$, tức nhiệt dung khi thể tích không đổi. Với một lần làm nóng nhỏ,
+Dùng chốt khóa pit-tông lại để thể tích không thể thay đổi (@fig:cal-two-heatings a). Khí không thực hiện công, và cũng không có công nào thực hiện lên khí, nên $W = 0$. Khi đó nguyên lí thứ nhất cho $Q = \Delta U$: toàn bộ nhiệt lượng đi vào nội năng. Nhiệt dung đo theo cách này là *nhiệt dung đẳng tích* $C_V$, tức nhiệt dung khi thể tích không đổi. Với một lần làm nóng nhỏ,
 $$ \delta Q = \mathrm{d}U = C_V \,\mathrm{d}T . $$
 
 Với khí lí tưởng, điều này xác định được $C_V$. Chương 3 đã tìm ra $U = \tfrac32 nRT$ cho khí đơn nguyên tử, nên $C_V = \tfrac32 nR$. Khí lưỡng nguyên tử như nitơ, hay không khí ở gần nhiệt độ phòng, có $U = \tfrac52 nRT$, nên $C_V = \tfrac52 nR$. Nội năng của khí lí tưởng chỉ phụ thuộc vào nhiệt độ. Vì vậy $\mathrm{d}U = C_V\,\mathrm{d}T$ đúng trong mọi quá trình, kể cả khi thể tích thay đổi.
@@ -23,7 +23,7 @@ Cùng một lượng khí được làm nóng theo hai cách. (a) Chốt khóa p
 
 Bây giờ rút chốt ra và đặt một quả nặng lên pit-tông (@fig:cal-two-heatings b). Áp suất của khí giữ ở giá trị $p$ đủ đỡ quả nặng. Khi nóng lên, khí nở thêm $\Delta V$ và nâng pit-tông. Công thực hiện lên khí là $W = -p\,\Delta V$, và khí thực hiện công $W' = p\,\Delta V$ lên pit-tông. Nguyên lí thứ nhất cho $\Delta U = Q - p\,\Delta V$, nên
 $$ Q = \Delta U + p\,\Delta V . $$
-Nhiệt lượng phải trả cho phần tăng nội năng và cả cho công nâng pit-tông. Nhiệt dung đo theo cách này là **nhiệt dung đẳng áp** $C_p$, tức nhiệt dung khi áp suất không đổi. Nó lớn hơn $C_V$.
+Nhiệt lượng phải trả cho phần tăng nội năng và cả cho công nâng pit-tông. Nhiệt dung đo theo cách này là *nhiệt dung đẳng áp* $C_p$, tức nhiệt dung khi áp suất không đổi. Nó lớn hơn $C_V$.
 
 ::: derivation der:cal-cp-cv (Hiệu của hai nhiệt dung)
 Xét $n$ mol khí lí tưởng ở áp suất không đổi $p$, và làm nó nóng thêm $\Delta T$. Nội năng của khí chỉ phụ thuộc vào $T$, nên $\Delta U = C_V\,\Delta T$, như khi thể tích không đổi. Định luật khí lí tưởng $pV = nRT$ ở $p$ không đổi cho $p\,\Delta V = nR\,\Delta T$. Do đó

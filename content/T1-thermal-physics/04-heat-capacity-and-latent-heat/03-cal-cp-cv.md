@@ -6,7 +6,7 @@ Warm a gas in a closed steel can, and then warm the same gas under a free piston
 
 ## Heating at a fixed volume
 
-Lock the piston with pins, so that the volume cannot change (@fig:cal-two-heatings a). The gas does no work, and none is done on it, so $W = 0$. The first law then gives $Q = \Delta U$: all the heat goes into the internal energy. The heat capacity measured in this way is the **heat capacity at constant volume**, $C_V$. For a small heating,
+Lock the piston with pins, so that the volume cannot change (@fig:cal-two-heatings a). The gas does no work, and none is done on it, so $W = 0$. The first law then gives $Q = \Delta U$: all the heat goes into the internal energy. The heat capacity measured in this way is the *heat capacity at constant volume*, $C_V$. For a small heating,
 $$ \delta Q = \mathrm{d}U = C_V \,\mathrm{d}T . $$
 
 For an ideal gas this fixes $C_V$. Chapter 3 found $U = \tfrac32 nRT$ for a monatomic gas, so $C_V = \tfrac32 nR$. A diatomic gas such as nitrogen or the air near room temperature has $U = \tfrac52 nRT$, so $C_V = \tfrac52 nR$. The internal energy of an ideal gas depends on its temperature and on nothing else. So $\mathrm{d}U = C_V\,\mathrm{d}T$ holds in any process, even one in which the volume changes.
@@ -19,7 +19,7 @@ One gas heated in two ways. (a) Pins lock the piston, so the volume stays fixed 
 
 Now take out the pins and put a weight on the piston (@fig:cal-two-heatings b). The pressure of the gas stays at the value $p$ that holds up the weight. As the gas warms, it expands by $\Delta V$ and lifts the piston. The work done on the gas is $W = -p\,\Delta V$, and the gas does the work $W' = p\,\Delta V$ on the piston. The first law gives $\Delta U = Q - p\,\Delta V$, so
 $$ Q = \Delta U + p\,\Delta V . $$
-The heat must pay for the rise of the internal energy and also for the work on the piston. The heat capacity measured in this way is the **heat capacity at constant pressure**, $C_p$. It is larger than $C_V$.
+The heat must pay for the rise of the internal energy and also for the work on the piston. The heat capacity measured in this way is the *heat capacity at constant pressure*, $C_p$. It is larger than $C_V$.
 
 ::: derivation der:cal-cp-cv (The difference of the two heat capacities)
 Take $n$ moles of an ideal gas at the fixed pressure $p$, and warm it by $\Delta T$. Its internal energy depends only on $T$, so $\Delta U = C_V\,\Delta T$, as at a fixed volume. The ideal-gas law $pV = nRT$ at a fixed $p$ gives $p\,\Delta V = nR\,\Delta T$. So

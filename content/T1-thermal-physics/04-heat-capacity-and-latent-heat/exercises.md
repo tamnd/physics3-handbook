@@ -17,11 +17,11 @@ The molar mass of water is \qty{18.02}{g/mol}. (a) Find the molar heat capacity 
 :::
 
 ::: exercise exr:cal-sea-and-air {level=3 kind=estimation}
-The air above each square metre of the sea has a mass equal to the pressure at the surface divided by $g$. (a) Estimate the heat capacity of that column of air, with \qty{1005}{J/(kg.K)} for air at a fixed pressure. (b) How deep a layer of water has the same heat capacity? (c) The top \qty{100}{m} of the ocean is mixed by the wind. Compare its heat capacity with that of the whole atmosphere above it.
+The air above each square metre of the sea has a mass equal to the pressure at the surface divided by $g$. (a) Estimate the heat capacity of that column of air, with \qty{1005}{J/(kg.K)} for air at a fixed pressure. (b) How thick a layer of water has the same heat capacity? (c) The top \qty{100}{m} of the ocean is mixed by the wind. Compare its heat capacity with that of the whole atmosphere above it.
 :::
 
 ::: exercise exr:cal-coast {level=1 kind=context}
-Lisbon, on the sea, and Madrid, inland, are near the same latitude. In Lisbon the mean temperature changes by about \qty{12}{K} from winter to summer, and in Madrid by about \qty{19}{K}. (a) Explain the difference with the heat capacity of the sea. (b) Why does the sea change its temperature even less than its heat capacity alone would suggest? (c) Which city would you expect to have the later summer?
+Lisbon, on the sea, and Madrid, inland, are near the same latitude. In Lisbon the mean temperature changes by about \qty{12}{K} from winter to summer, and in Madrid by about \qty{19}{K}. (a) Explain the difference with the heat capacity of the sea. (b) Why does the sea change its temperature even less than its heat capacity by itself would suggest? (c) Which city would you expect to have the later summer?
 :::
 
 ## Calorimetry

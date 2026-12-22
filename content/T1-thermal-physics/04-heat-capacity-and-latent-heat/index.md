@@ -3,7 +3,7 @@ title: Heat capacity and latent heat
 ---
 
 ::: figure fig:cal-opening {fig=t1-04-opening width=1}
-A lake on a still winter night, in cross-section and not to scale. (a) The air above is at \qty{-15}{°C}. Under a layer of ice \qty{10}{cm} thick the water stays liquid, at \qty{0}{°C} just under the ice and near \qty{4}{°C} at the bottom. (b) The temperature against the depth.
+A lake on a still winter night, in cross-section and not to scale. (a) The air above is at \qty{-15}{°C}. Under a layer of ice \qty{10}{cm} thick the water stays liquid, at \qty{0}{°C} right under the ice and near \qty{4}{°C} at the bottom. (b) The temperature against the depth.
 :::
 
 On a still night the air over a lake falls to \qty{-15}{°C}, and yet by morning the ice on it is only a few centimetres thicker. Under the ice the water stays liquid all winter, at \qty{0}{°C} near the top and near \qty{4}{°C} at the bottom (@fig:cal-opening). Each centimetre of new ice over a square metre must give up about \qty{3}{MJ} to the cold air above. That is the energy that a kettle uses in half an hour. The ice above lets the heat out only slowly, so the lake freezes by a centimetre or so in a few hours.

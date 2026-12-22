@@ -98,7 +98,7 @@ The mass of the column is $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, about ten tonnes
 :::
 
 ::: solution exr:cal-coast
-(a) In summer the sun puts a lot of heat into the sea, but its large heat capacity keeps its warming small. In winter it gives that heat back, and the sea stays mild. The wind from the sea brings air at the temperature of the water, so Lisbon follows the sea. Dry land has a small heat capacity, and Madrid follows the sun. (b) Wind and waves mix the top tens of metres, so the heat of a sunny day is shared by a deep layer, not a thin skin as on land. Water lets sunlight in to some depth too. (c) The sea reaches its highest temperature late in the summer, so Lisbon has its warmest weeks later than Madrid.
+(a) In summer the sun puts much heat into the sea, but its large heat capacity keeps its warming small. In winter it gives that heat back, and the sea stays mild. The wind from the sea brings air at the temperature of the water, so Lisbon follows the sea. Dry land has a small heat capacity, and Madrid follows the sun. (b) Wind and waves mix the top tens of metres, so the heat of a sunny day is shared by a deep layer, not a thin skin as on land. Water lets sunlight in to some depth too. (c) The sea reaches its highest temperature late in the summer, so Lisbon has its warmest weeks later than Madrid.
 :::
 
 ::: answer exr:cal-two-waters
@@ -114,7 +114,7 @@ The mass of the column is $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, about ten tonnes
 :::
 
 ::: solution exr:cal-unknown-metal
-(a) The water and the cup warm by \qty{6.1}{K}. They take in $(0.250 \times 4186 + 0.080 \times 897) \times 6.1 = \qty{6821}{J}$. The metal cools by \qty{73.9}{K}, so $c = 6821/(0.200 \times 73.9) = \qty{462}{J/(kg.K)}$. (b) That is close to the \qty{449}{J/(kg.K)} of iron, so the block is iron or steel. (c) Without the cup, the heat is $0.250 \times 4186 \times 6.1 = \qty{6383}{J}$, and $c = \qty{432}{J/(kg.K)}$. That is about \qty{6}{\%} lower, because the heat taken in by the cup is left out.
+(a) The water and the cup warm by \qty{6.1}{K}. They take in $(0.250 \times 4186 + 0.080 \times 897) \times 6.1 = \qty{6821}{J}$. The metal cools by \qty{73.9}{K}, so $c = 6821/(0.200 \times 73.9) = \qty{462}{J/(kg.K)}$. (b) That is close to the \qty{449}{J/(kg.K)} of iron, so the block is iron or steel. (c) Without the cup, the heat is $0.250 \times 4186 \times 6.1 = \qty{6384}{J}$, and $c = \qty{432}{J/(kg.K)}$. That is about \qty{6}{\%} lower, because the heat taken in by the cup is left out.
 :::
 
 ::: answer exr:cal-flask-value
@@ -138,7 +138,7 @@ The mass of the column is $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, about ten tonnes
 :::
 
 ::: solution exr:cal-gas-data
-(a) For helium, $20.786 - 12.473 = \qty{8.313}{J/(mol.K)}$. For nitrogen it is \qty{8.353}{J/(mol.K)}, and for carbon dioxide \qty{8.506}{J/(mol.K)}. All are near $R = \qty{8.314}{J/(mol.K)}$, as @eq:cal-cp-cv says. The gap for carbon dioxide is \qty{2.3}{\%}, because it is not quite an ideal gas near its point of condensing. (b) $\gamma = C_p/C_V$ gives 1.667, 1.401 and 1.293. (c) $2C_V/R$ gives 3.00 for helium, which moves in three directions, and 5.01 for nitrogen, which also turns about two axes. Carbon dioxide gives 6.98. A rigid line molecule would give 5, so carbon dioxide must also store energy in its vibrations. It bends easily, and at room temperature its bending motion is partly awake.
+(a) For helium, $20.786 - 12.473 = \qty{8.313}{J/(mol.K)}$. For nitrogen it is \qty{8.353}{J/(mol.K)}, and for carbon dioxide \qty{8.506}{J/(mol.K)}. All are near $R = \qty{8.314}{J/(mol.K)}$, as @eq:cal-cp-cv says. The gap for carbon dioxide is \qty{2.3}{\%}, because it departs a little from an ideal gas near its point of condensing. (b) $\gamma = C_p/C_V$ gives 1.667, 1.401 and 1.293. (c) $2C_V/R$ gives 3.00 for helium, which moves in three directions, and 5.01 for nitrogen, which also turns about two axes. Carbon dioxide gives 6.98. A rigid line molecule would give 5, so carbon dioxide must also store energy in its vibrations. It bends easily, and at room temperature its bending motion is partly awake.
 :::
 
 ::: answer exr:cal-gamma-degrees
@@ -174,11 +174,11 @@ The mass of the column is $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, about ten tonnes
 :::
 
 ::: answer exr:cal-steam-burn
-(a) \qty{25.2}{kJ}. (b) \qty{2.64}{kJ}. (c) About 9.6.
+(a) \qty{25.2}{kJ}. (b) \qty{2.64}{kJ}. (c) About 9.5.
 :::
 
 ::: solution exr:cal-steam-burn
-(a) As it condenses, the steam gives out $0.010 \times 2256000 = \qty{22.6}{kJ}$. The water then cools by \qty{63}{K} and gives out $0.010 \times 4186 \times 63 = \qty{2.64}{kJ}$. The sum is \qty{25.2}{kJ}. (b) The water only cools, and gives out \qty{2.64}{kJ}. (c) The ratio is $25.2/2.64 = 9.6$. The steam also condenses on the skin itself, so its heat arrives where it does most harm.
+(a) As it condenses, the steam gives out $0.010 \times 2256000 = \qty{22.6}{kJ}$. The water then cools by \qty{63}{K} and gives out $0.010 \times 4186 \times 63 = \qty{2.64}{kJ}$. The sum is \qty{25.2}{kJ}. (b) The water only cools, and gives out \qty{2.64}{kJ}. (c) The ratio is $25.2/2.64 = 9.5$. The steam also condenses on the skin itself, so its heat arrives where it does most harm.
 :::
 
 ::: answer exr:cal-clay-pot
@@ -269,13 +269,13 @@ A spreadsheet or a few lines of a program do the sums. Use $n - 1$ in the standa
 :::
 
 ::: solution exr:cal-cold-copper
-(a) Divide by $R$: $16.010/8.314 = 1.93$, $22.631/8.314 = 2.72$ and $24.442/8.314 = 2.94$. (b) For each mole, the trapezoids give $\tfrac12 (16.010 + 22.631) \times 100 = \qty{1933}{J}$ and $\tfrac12 (22.631 + 24.442) \times 98 = \qty{2307}{J}$, so \qty{4239}{J}. A kilogram holds $1000/63.546 = \qty{15.74}{mol}$, so the heat is \qty{66.7}{kJ}. (c) With $3R$ throughout, $15.74 \times 3 \times 8.314 \times 198 = \qty{77.7}{kJ}$. That is about \qty{16}{\%} more than the data give, because the heat capacity falls as the copper cools.
+(a) Divide by $R$: $16.010/8.314 = 1.93$, $22.631/8.314 = 2.72$ and $24.442/8.314 = 2.94$. (b) For each mole, the trapezoids give $\tfrac12 (16.010 + 22.631) \times 100 = \qty{1932}{J}$ and $\tfrac12 (22.631 + 24.442) \times 98 = \qty{2307}{J}$, so \qty{4239}{J}. A kilogram holds $1000/63.546 = \qty{15.74}{mol}$, so the heat is \qty{66.7}{kJ}. (c) With $3R$ throughout, $15.74 \times 3 \times 8.314 \times 198 = \qty{77.7}{kJ}$. That is about \qty{16}{\%} more than the data give, because the heat capacity falls as the copper cools.
 :::
 
 ::: answer exr:cal-kettle-data
-(a) \qty{0.0581}{kW.h/kg}, which gives \qty{4183}{J/(kg.K)}. (b) About \qty{22}{kJ}. (c) The heat taken in by the kettle and lost to the air.
+(a) \qty{0.0581}{kW.h/kg}, which gives \qty{4184}{J/(kg.K)}. (b) About \qty{22}{kJ}. (c) The heat taken in by the kettle and lost to the air.
 :::
 
 ::: solution exr:cal-kettle-data
-(a) The three points lie on a line. Its slope is $(0.0932 - 0.0351)/1.000 = \qty{0.0581}{kW.h/kg}$, and \qty{1}{kW.h} is \qty{3.6}{MJ}, so the slope is \qty{209.2}{kJ/kg}. For a warming of \qty{50.0}{K}, $c = 209200/50.0 = \qty{4183}{J/(kg.K)}$. (b) The line through the mean point gives the intercept $0.0641 - 0.0581 = \qty{0.0060}{kW.h}$, or \qty{22}{kJ}. (c) With no water at all, the kettle would still need energy to warm its element and its body. That part is the same for each mass, so it shifts the line but does not change its slope. The loss to the air is different: it grows with the time of heating, so it tilts the line, as the lab shows.
+(a) The three points lie on a line. Its slope is $(0.0932 - 0.0351)/1.000 = \qty{0.0581}{kW.h/kg}$, and \qty{1}{kW.h} is \qty{3.6}{MJ}, so the slope is \qty{209.2}{kJ/kg}. For a warming of \qty{50.0}{K}, $c = 209200/50.0 = \qty{4184}{J/(kg.K)}$. (b) The line through the mean point gives the intercept $0.0641 - 0.0581 = \qty{0.0060}{kW.h}$, or \qty{22}{kJ}. (c) With no water at all, the kettle would still need energy to warm its element and its body. That part is the same for each mass, so it shifts the line but does not change its slope. The loss to the air is different: it grows with the time of heating, so it tilts the line, as the lab shows.
 :::

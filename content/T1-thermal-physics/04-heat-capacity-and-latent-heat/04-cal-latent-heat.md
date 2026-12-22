@@ -6,7 +6,7 @@ Put a pan of water on the stove with a thermometer in it. The reading climbs for
 
 ## The heating curve
 
-Take \qty{1.0}{kg} of ice from a freezer at \qty{-20}{°C} and put it on a heater of \qty{2.0}{kW}. Suppose that all the heat goes into the ice, and later into the water and the steam, at the pressure of the air. @fig:cal-heating-curve shows the temperature against the time. Such a graph is called a **heating curve**.
+Take \qty{1.0}{kg} of ice from a freezer at \qty{-20}{°C} and put it on a heater of \qty{2.0}{kW}. Suppose that all the heat goes into the ice, and later into the water and the steam, at the pressure of the air. @fig:cal-heating-curve shows the temperature against the time. Such a graph is called a *heating curve*.
 
 ::: figure fig:cal-heating-curve {fig=t1-04-heating-curve width=0.9 interactive=cal-heating-curve}
 The heating curve of \qty{1.0}{kg} of ice from \qty{-20}{°C} on a heater of \qty{2.0}{kW}, with no heat lost. The temperature rises while the ice warms and while the water warms. It stays flat while the ice melts at \qty{0}{°C} and while the water boils at \qty{100}{°C}. The two flat parts take the heats $mL_\mathrm{f}$ and $mL_\mathrm{v}$.
@@ -28,7 +28,7 @@ Melting \qty{2}{kg} of ice takes twice the heat of melting \qty{1}{kg}. So the h
 ::: definition def:cal-latent-heat (Latent heat)
 The **latent heat** $L$ of a change of phase is the heat that changes \qty{1}{kg} of a material from one phase to the other. The change takes place at a fixed temperature and pressure. A mass $m$ that changes phase takes in the heat
 $$ Q = mL . $$ {#eq:cal-latent}
-The **latent heat of fusion** $L_\mathrm{f}$ belongs to melting, and the **latent heat of vaporisation** $L_\mathrm{v}$ to boiling. Both are measured in \unit{J/kg}. The reverse change, freezing or condensing, gives out the same heat.
+The *latent heat of fusion* $L_\mathrm{f}$ belongs to melting, and the *latent heat of vaporisation* $L_\mathrm{v}$ to boiling. Both are measured in \unit{J/kg}. The reverse change, freezing or condensing, gives out the same heat.
 :::
 
 For water at the pressure of the air, $L_\mathrm{f} = \qty{334}{kJ/kg}$ at \qty{0}{°C}. The NIST tables give $L_\mathrm{v} = 2675.6 - 419.2 = \qty{2256}{kJ/kg}$ at \qty{100}{°C}, the difference of the enthalpies of steam and of water [@lemmon2026]. The latent heat depends on the temperature of the change. Water that evaporates at \qty{34}{°C} takes about \qty{2420}{kJ/kg} [@lemmon2026].

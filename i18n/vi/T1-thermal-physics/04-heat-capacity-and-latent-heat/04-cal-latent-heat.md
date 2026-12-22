@@ -1,7 +1,7 @@
 ---
 title: "Ẩn nhiệt"
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/04-cal-latent-heat.md
-source_hash: "6c114faf"
+source_hash: "857fa6e6"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Đường đun nóng
 
-Lấy \qty{1.0}{kg} nước đá ở \qty{-20}{°C} từ tủ đông, đặt lên bếp điện \qty{2.0}{kW}. Giả sử toàn bộ nhiệt lượng đi vào nước đá, rồi vào nước và hơi nước, ở áp suất khí quyển. @fig:cal-heating-curve vẽ nhiệt độ theo thời gian. Đồ thị như vậy gọi là **đường đun nóng**.
+Lấy \qty{1.0}{kg} nước đá ở \qty{-20}{°C} từ tủ đông, đặt lên bếp điện \qty{2.0}{kW}. Giả sử toàn bộ nhiệt lượng đi vào nước đá, rồi vào nước và hơi nước, ở áp suất khí quyển. @fig:cal-heating-curve vẽ nhiệt độ theo thời gian. Đồ thị như vậy gọi là *đường đun nóng*.
 
 ::: figure fig:cal-heating-curve {fig=t1-04-heating-curve width=0.9 interactive=cal-heating-curve}
 Đường đun nóng của \qty{1.0}{kg} nước đá từ \qty{-20}{°C} trên bếp \qty{2.0}{kW}, không hao hụt nhiệt. Nhiệt độ tăng khi nước đá ấm lên và khi nước ấm lên. Nhiệt độ đứng yên khi nước đá nóng chảy ở \qty{0}{°C} và khi nước sôi ở \qty{100}{°C}. Hai đoạn nằm ngang nhận các nhiệt lượng $mL_\mathrm{f}$ và $mL_\mathrm{v}$.
@@ -32,7 +32,7 @@ Làm nóng chảy \qty{2}{kg} nước đá cần gấp đôi nhiệt lượng so
 ::: definition def:cal-latent-heat (Ẩn nhiệt)
 **Ẩn nhiệt** $L$ của một sự chuyển pha là nhiệt lượng làm \qty{1}{kg} chất chuyển từ pha này sang pha kia. Sự chuyển pha diễn ra ở nhiệt độ và áp suất không đổi. Khối lượng $m$ chuyển pha thì nhận nhiệt lượng
 $$ Q = mL . $$ {#eq:cal-latent}
-**Nhiệt nóng chảy riêng** $L_\mathrm{f}$ ứng với sự nóng chảy, **nhiệt hoá hơi riêng** $L_\mathrm{v}$ ứng với sự sôi. Cả hai đo bằng \unit{J/kg}. Quá trình ngược lại, đông đặc hay ngưng tụ, toả ra đúng nhiệt lượng ấy.
+*Nhiệt nóng chảy riêng* $L_\mathrm{f}$ ứng với sự nóng chảy, *nhiệt hoá hơi riêng* $L_\mathrm{v}$ ứng với sự sôi. Cả hai đo bằng \unit{J/kg}. Quá trình ngược lại, đông đặc hay ngưng tụ, toả ra đúng nhiệt lượng ấy.
 :::
 
 Với nước ở áp suất khí quyển, $L_\mathrm{f} = \qty{334}{kJ/kg}$ ở \qty{0}{°C}. Bảng NIST cho $L_\mathrm{v} = 2675{,}6 - 419{,}2 = \qty{2256}{kJ/kg}$ ở \qty{100}{°C}, là hiệu entanpi của hơi nước và của nước [@lemmon2026]. Ẩn nhiệt phụ thuộc nhiệt độ chuyển pha. Nước bay hơi ở \qty{34}{°C} cần khoảng \qty{2420}{kJ/kg} [@lemmon2026].

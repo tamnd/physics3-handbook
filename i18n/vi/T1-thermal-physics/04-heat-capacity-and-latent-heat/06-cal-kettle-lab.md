@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ấm đun nước và đồng xu"
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/06-cal-kettle-lab.md
-source_hash: "be90c99d"
+source_hash: "2aa31cac"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Số đọc mô phỏng phần 1 của @lab:cal-kettle. Trên: năng lượng $E
 
 *Phần \qty{2.5}{\%} thừa đến từ đâu.* Hệ số góc cao hơn \qty{4.186}{kJ/(kg.K)} là \qty{2.5}{\%}. Ấm hao hụt nhiệt ra phòng trong lúc đun, và lượng nước lớn hơn thì đun lâu hơn. Vì thế hao hụt tăng theo $m$ và làm đường thẳng dốc lên. Có thể đo hao hụt này. Sau lần đun cuối, đọc nhiệt độ ấm đầy nước thêm hai phút. Trong mô phỏng, ấm nguội \qty{0.87}{K/min} ở \qty{60}{°C}, với nhiệt dung \qty{6.9}{kJ/K} thì ứng với khoảng \qty{100}{W}.
 
-Hao hụt tăng theo độ chênh so với phòng. Trong mỗi lần đun, nước bắt đầu thấp hơn phòng \qty{5}{K} và kết thúc cao hơn phòng \qty{40}{K}, nên độ chênh trung bình khoảng \qty{17}{K}. Khi đó hao hụt trung bình là $\qty{100}{W} \times 17/40 = \qty{43}{W}$. Lượng nước lớn nhất đun trong $\qty{320}{kJ}/\qty{2.2}{kW} = \qty{146}{s}$, nên mất khoảng \qty{6}{kJ}. Trừ hao hụt như vậy khỏi mỗi $E$ rồi khớp lại. Hệ số góc giảm còn \qty{4.21}{kJ/(kg.K)}, lệch giá trị trong bảng chưa tới \qty{0.6}{\%}.
+Hao hụt tăng theo độ chênh so với phòng. Trong mỗi lần đun, nước bắt đầu thấp hơn phòng \qty{5}{K} và kết thúc cao hơn phòng \qty{40}{K}, nên độ chênh trung bình khoảng \qty{17}{K}. Khi đó hao hụt trung bình là $\qty{100}{W} \times 17/40 = \qty{43}{W}$. Lượng nước lớn nhất đun trong $\qty{320}{kJ}/\qty{2.2}{kW} = \qty{145}{s}$, nên mất khoảng \qty{6}{kJ}. Trừ hao hụt như vậy khỏi mỗi $E$ rồi khớp lại. Hệ số góc giảm còn \qty{4.21}{kJ/(kg.K)}, lệch giá trị trong bảng chưa tới \qty{0.6}{\%}.
 
 *Các sai số.* Ổ đo đọc mỗi năng lượng tới nửa bước, \qty{1.8}{kJ}, bằng \qty{1.5}{\%} của $E$ nhỏ nhất. Đầu dò có thể lệch tới \qty{0.5}{K} [@maxim2019ds18b20], nhưng độ lệch ấy có mặt như nhau trong $\theta_1$ và $\theta_2$, nên triệt tiêu trong $\Delta T$. Cân đọc \qty{0.50}{kg} chính xác tới \qty{0.2}{\%}. Phép khớp cho hệ số góc chính xác tới \qty{0.6}{\%}. Ổ đo giá rẻ còn có thể lệch một hai phần trăm ở mọi số đọc. Sai số này nhân mọi $E$ với cùng một hệ số, nên không lộ ra trong độ phân tán.
 
@@ -84,7 +84,7 @@ Phần 2 của @lab:cal-kettle. (a) Đồng xu ở \qty{100}{°C} được đổ
 Số đọc cao nhất là quá thấp. Trong lúc đồng xu làm nước ấm lên, bình đã hao hụt nhiệt. Hãy dùng cách hiệu chỉnh nguội của @sec:cal-calorimetry. Khớp đường thẳng với các số đọc từ giây thứ 120 trở đi. Đường này giảm \qty{0.125}{K/min}. Kéo ngược về lúc thả ở giây thứ 60, nó cho $\theta_\mathrm{f} = \qty{24.58(1)}{°C}$. Đó là nhiệt độ hỗn hợp sẽ đạt nếu không có hao hụt.
 
 Đồng xu toả nhiệt khi nguội từ \qty{100}{°C} xuống $\theta_\mathrm{f}$. Nước và bình thu nhiệt khi ấm từ \qty{20.00}{°C} lên $\theta_\mathrm{f}$. Gọi $m_\mathrm{x}$ và $c_\mathrm{x}$ là khối lượng và nhiệt dung riêng của đồng xu, ta có
-$$ c_\mathrm{x} = \frac{(m_\mathrm{w} c + C)(\theta_\mathrm{f} - 20.00)}{m_\mathrm{x}(100 - \theta_\mathrm{f})} = \frac{657.9 \times 4.58}{0.100 \times 75.42} = \qty{399}{J/(kg.K)} . $$
+$$ c_\mathrm{x} = \frac{(m_\mathrm{w} c + C)(\theta_\mathrm{f} - 20.00)}{m_\mathrm{x}(100 - \theta_\mathrm{f})} = \frac{657.7 \times 4.58}{0.100 \times 75.42} = \qty{399}{J/(kg.K)} . $$
 Nếu chỉ dùng số đọc cao nhất thì được \qty{386}{J/(kg.K)}, thấp hơn \qty{3}{\%}.
 
 *Các sai số.* Độ tăng \qty{4.58}{K} được biết chính xác khoảng \qty{0.7}{\%}, và $C$ góp thêm \qty{0.5}{\%}. Cân cho khối lượng đồng xu chính xác tới \qty{1}{\%}. Đồng xu còn nguội đi chút ít trong không khí trên đường vào bình. Nguội \qty{1}{K} sẽ làm $100 - \theta_\mathrm{f}$ đổi \qty{1.3}{\%}. Cộng bình phương, các sai số này cho \qty{1.9}{\%}, nên $c_\mathrm{x} = \qty{399(8)}{J/(kg.K)}$. Hợp kim ba phần đồng một phần niken có $0{,}75 \times 385 + 0{,}25 \times 443 = \qty{400}{J/(kg.K)}$ [@chase1998].

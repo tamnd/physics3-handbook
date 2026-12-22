@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/exercises.md
-source_hash: "43630ec5"
+source_hash: "0d9551ec"
 translator: agent
 reviewed_by: ""
 ---
