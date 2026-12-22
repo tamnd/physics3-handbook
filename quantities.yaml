@@ -4502,6 +4502,51 @@
   dim: M L^2 T^-2
   unit: J
   home: T1
+- symbol: C
+  name: heat capacity
+  dim: L^2 M T^-2 Θ^-1
+  unit: J/K
+  home: T1
+- symbol: c
+  name: specific heat capacity
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: T1
+- symbol: 'C_\mathrm{m}'
+  name: molar heat capacity
+  dim: L^2 M T^-2 Θ^-1 N^-1
+  unit: J/(mol K)
+  home: T1
+- symbol: C_V
+  name: heat capacity at constant volume
+  dim: L^2 M T^-2 Θ^-1
+  unit: J/K
+  home: T1
+- symbol: C_p
+  name: heat capacity at constant pressure
+  dim: L^2 M T^-2 Θ^-1
+  unit: J/K
+  home: T1
+- symbol: M
+  name: molar mass
+  dim: M N^-1
+  unit: kg/mol
+  home: T1
+- symbol: H
+  name: enthalpy
+  dim: M L^2 T^-2
+  unit: J
+  home: T1
+- symbol: L
+  name: latent heat
+  dim: L^2 T^-2
+  unit: J/kg
+  home: T1
+- symbol: '\gamma'
+  name: ratio of the heat capacities of a gas
+  dim: 1
+  unit: 1
+  home: T1
 
 # T1 chapter 1, Temperature
 - symbol: X

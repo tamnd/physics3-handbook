@@ -653,6 +653,13 @@ Celsius temperature: nhiệt độ Celsius
 pressure: áp suất
 heat: nhiệt lượng
 internal energy: nội năng
+heat capacity: nhiệt dung
+specific heat capacity: nhiệt dung riêng
+molar heat capacity: nhiệt dung mol
+heat capacity at constant volume: nhiệt dung đẳng tích
+heat capacity at constant pressure: nhiệt dung đẳng áp
+enthalpy: entanpi
+latent heat: ẩn nhiệt
 thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
 resistance of a sensor: điện trở của một cảm biến
 first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/exercises.md
-source_hash: ""
+source_hash: "2d78cca9"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Một quả bóng chứa \qty{0.50}{mol} heli. Nắng làm nó ấm lên từ \q
 :::
 
 ::: exercise exr:cal-gas-data {level=2 kind=data source=lemmon2026}
-NIST Chemistry WebBook cho các nhiệt dung mol sau, theo \unit{J/(mol.K)}, ở gần nhiệt độ phòng và áp suất thấp [@lemmon2026]. Heli: $C_V = 12{,}473$ và $C_p = 20{,}786$. Nitơ ở \qty{300}{K}: $C_V = 20{,}819$ và $C_p = 29{,}172$. Cacbon điôxit ở \qty{316.59}{K}: $C_V = 29{,}741$ và $C_p = 38{,}217$. (a) Tìm $C_p - C_V$ cho mỗi khí và so với $R$. (b) Tìm $\gamma$ cho mỗi khí. (c) Tìm $2C_V/R$, số cách mà một phân tử tích năng lượng, và cho biết nó gợi ý gì về cacbon điôxit.
+NIST Chemistry WebBook cho các nhiệt dung mol sau, theo \unit{J/(mol.K)}, ở \qty{300}{K} và áp suất một atmôtphe [@lemmon2026]. Heli: $C_V = 12{,}473$ và $C_p = 20{,}786$. Nitơ: $C_V = 20{,}819$ và $C_p = 29{,}172$. Cacbon điôxit: $C_V = 29{,}018$ và $C_p = 37{,}524$. (a) Tìm $C_p - C_V$ cho mỗi khí và so với $R$. (b) Tìm $\gamma$ cho mỗi khí. (c) Tìm $2C_V/R$, số cách mà một phân tử tích năng lượng, và cho biết nó gợi ý gì về cacbon điôxit.
 :::
 
 ::: exercise exr:cal-gamma-degrees {level=2 kind=derivation}
@@ -74,8 +74,8 @@ Một khối lượng $m$ nước đá ở \qty{0}{°C} được thả vào nư�
 Hơi nước ở \qty{100}{°C} làm bỏng da nặng hơn nhiều so với nước ở \qty{100}{°C}. (a) Tìm nhiệt lượng mà \qty{10}{g} hơi nước truyền cho da khi ngưng tụ rồi nguội xuống \qty{37}{°C}. (b) Tìm nhiệt lượng mà \qty{10}{g} nước ở \qty{100}{°C} toả ra khi nguội xuống \qty{37}{°C}. (c) Tỉ số giữa hai nhiệt lượng là bao nhiêu?
 :::
 
-::: exercise exr:cal-boiling-work {level=2 kind=computation}
-Ở \qty{101.3}{kPa}, một kilôgam nước ở \qty{100}{°C} chiếm \qty{1.043}{L}, còn một kilôgam hơi nước chiếm \qty{1.672}{m^3}. Nhiệt hoá hơi riêng của nước là \qty{2256}{kJ/kg}. (a) Tìm công mà hơi nước thực hiện khi đẩy lùi không khí, lúc \qty{1}{kg} nước sôi hết. (b) Tìm độ biến thiên nội năng của nước khi sôi. (c) Bao nhiêu phần ẩn nhiệt lại đi ra dưới dạng công? (d) Vì sao $L_\mathrm{v}$ là độ biến thiên entanpi, chứ không phải của nội năng?
+::: exercise exr:cal-clay-pot {level=1 kind=context}
+Nồi làm mát bằng đất nung gồm một nồi đặt trong một nồi lớn hơn, giữa hai nồi là cát ướt. Trong không khí khô, mỗi ngày khoảng \qty{1.0}{L} nước bay hơi khỏi lớp cát. Lấy $L_\mathrm{v} = \qty{2420}{kJ/kg}$, như với mồ hôi. (a) Sự bay hơi lấy đi công suất trung bình bao nhiêu từ nồi trong? (b) Nồi trong đựng \qty{5.0}{kg} rau quả, có $c$ khoảng \qty{3900}{J/(kg.K)}. Nếu không có nhiệt lọt vào, công suất ấy cần bao lâu để làm rau quả nguội từ \qty{32}{°C} xuống \qty{22}{°C}?
 :::
 
 ::: exercise exr:cal-runner {level=2 kind=estimation}
@@ -92,8 +92,8 @@ Viết một chương trình ngắn, bằng Go hay ngôn ngữ khác, cho đư�
 
 ## Nhiệt dung của chất rắn
 
-::: exercise exr:cal-tellurium-cobalt {level=3 kind=data source=petit1819}
-Trong bảng của Petit và Dulong [@petit1819], nhiệt dung riêng của telu là 0,0912 và của coban là 0,1498, theo calo trên gam và kelvin. Tích của chúng khớp với định luật chỉ vì khối lượng nguyên tử năm 1819 của cả hai đều sai. (a) Với khối lượng mol ngày nay, \qty{127.6}{g/mol} cho telu và \qty{58.93}{g/mol} cho coban, tìm nhiệt dung mol theo \unit{J/(mol.K)}, lấy một calo bằng \qty{4.184}{J}. (b) So chúng với $3R$. (c) Các bảng ngày nay cho \qty{202}{J/(kg.K)} với telu và \qty{421}{J/(kg.K)} với coban. Tính lại nhiệt dung mol, và cho biết con số nào của năm 1819 bị sai.
+::: exercise exr:cal-petit-spread {level=3 kind=data source=petit1819}
+Dùng mười ba tích số trong bảng ở @sec:cal-dulong-petit [@petit1819]. (a) Tìm giá trị trung bình và độ lệch chuẩn của chúng, tính theo phần trăm của giá trị trung bình. Hàng nào nằm xa giá trị trung bình nhất, và xa bao nhiêu? (b) Bỏ telu và coban, hai nguyên tố có nguyên tử khối bị sai. Tìm giá trị trung bình và độ lệch chuẩn của mười một hàng còn lại. (c) Định luật khớp với mười một hàng này tốt hơn hay kém hơn? Đổi giá trị trung bình của chúng ra \unit{J/(mol.K)} rồi so với $3R$.
 :::
 
 ::: exercise exr:cal-cold-copper {level=2 kind=data source=chase1998}
@@ -103,5 +103,5 @@ Các bảng nhiệt hoá học cho nhiệt dung mol của đồng là \qty{16.01
 ## Thực hành: ấm đun nước và những đồng xu
 
 ::: exercise exr:cal-kettle-data {level=2 kind=data}
-Một bạn sinh viên làm lại @lab:cal-kettle với ba khối lượng nước. Mỗi lần bạn đun nước nóng thêm \qty{50.0}{K} và đọc ổ cắm đo điện năng. Số đo mô phỏng: \qty{0.0351}{kWh} với \qty{0.500}{kg}, \qty{0.0641}{kWh} với \qty{1.000}{kg} và \qty{0.0932}{kWh} với \qty{1.500}{kg}. (a) Tìm hệ số góc của năng lượng theo khối lượng, và từ đó tìm nhiệt dung riêng của nước. (b) Tìm tung độ gốc, theo kilôjun. (c) Tung độ gốc ứng với cái gì, và vì sao hệ số góc không phụ thuộc vào nó?
+Một bạn sinh viên làm lại @lab:cal-kettle với ba khối lượng nước. Mỗi lần bạn đun nước nóng thêm \qty{50.0}{K} và đọc một ổ cắm đo điện năng hiển thị tới \qty{0.0001}{kWh}. Số đo mô phỏng: \qty{0.0351}{kWh} với \qty{0.500}{kg}, \qty{0.0641}{kWh} với \qty{1.000}{kg} và \qty{0.0932}{kWh} với \qty{1.500}{kg}. (a) Tìm hệ số góc của năng lượng theo khối lượng, và từ đó tìm nhiệt dung riêng của nước. (b) Tìm tung độ gốc, theo kilôjun. (c) Tung độ gốc ứng với cái gì, và vì sao hệ số góc không phụ thuộc vào nó?
 :::

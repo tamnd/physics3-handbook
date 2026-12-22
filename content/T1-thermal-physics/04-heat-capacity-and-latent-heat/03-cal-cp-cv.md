@@ -50,13 +50,13 @@ $$ \gamma = \frac{C_p}{C_V} . $$ {#eq:cal-gamma}
 
 For a monatomic ideal gas, $C_V = \tfrac32 nR$ and $C_p = \tfrac52 nR$, so $\gamma = 5/3$. For a diatomic gas, $C_V = \tfrac52 nR$ and $C_p = \tfrac72 nR$, so $\gamma = 7/5 = 1.40$. These are the values that Chapter 3 used in @eq:hwk-adiabat. Air is mostly nitrogen and oxygen, so it has $\gamma = 1.40$ near room temperature.
 
-@fig:cal-gas-heat-capacities tests these values on the tables of NIST [@lemmon2026]. Helium has $C_V = \qty{12.473}{J/(mol.K)}$ and $C_p = \qty{20.786}{J/(mol.K)}$, which are $1.500R$ and $2.500R$, at every temperature shown. Nitrogen at \qty{300}{K} has \qty{20.819}{J/(mol.K)} and \qty{29.172}{J/(mol.K)}, so $\gamma = 1.401$. Carbon dioxide at \qty{300}{K} has \qty{29.018}{J/(mol.K)} and \qty{37.524}{J/(mol.K)}, and $\gamma = 1.293$. For every gas the difference $C_p - C_V$ stays close to $R$, within \qty{4}{\%} even for carbon dioxide at \qty{250}{K}.
+@fig:cal-gas-heat-capacities tests these values on the tables of NIST [@lemmon2026]. Per mole, helium has $C_V = \qty{12.473}{J/(mol.K)}$ and $C_p = \qty{20.786}{J/(mol.K)}$, which are $1.500R$ and $2.500R$, at every temperature shown. Nitrogen at \qty{300}{K} has \qty{20.819}{J/(mol.K)} and \qty{29.172}{J/(mol.K)}, so $\gamma = 1.401$. Carbon dioxide at \qty{300}{K} has \qty{29.018}{J/(mol.K)} and \qty{37.524}{J/(mol.K)}, and $\gamma = 1.293$. For every gas the difference $C_p - C_V$ stays close to $R$, within \qty{4}{\%} even for carbon dioxide at \qty{250}{K}.
 
 ::: figure fig:cal-gas-heat-capacities {fig=t1-04-gas-heat-capacities width=1}
 Helium, nitrogen and carbon dioxide at \qty{1}{atm}, from \qty{250}{K} to \qty{1000}{K} [@lemmon2026]. (a) The molar heat capacities in units of $R$: $C_p$ solid and $C_V$ dashed. The two lines of each gas stay about $R$ apart. (b) Their ratio $\gamma$.
 :::
 
-The heat capacities of nitrogen and carbon dioxide rise with the temperature. At \qty{1000}{K} nitrogen has $C_V = \qty{24.386}{J/(mol.K)}$, or $2.93R$, and carbon dioxide has \qty{46.000}{J/(mol.K)}. The atoms in these molecules can vibrate against each other. At room temperature most molecules have too little energy to start the vibration, and at higher temperatures more of them do. Classical physics cannot explain this waking up. Q1 shows that it comes from the quantum rules for the energy of a vibration. As $C_V$ grows, $\gamma$ falls, to 1.34 for nitrogen and 1.18 for carbon dioxide at \qty{1000}{K}.
+The heat capacities of nitrogen and carbon dioxide rise with the temperature. At \qty{1000}{K} one mole of nitrogen has $C_V = \qty{24.386}{J/(mol.K)}$, or $2.93R$, and carbon dioxide has \qty{46.000}{J/(mol.K)}. The atoms in these molecules can vibrate against each other. At room temperature most molecules have too little energy to start the vibration, and at higher temperatures more of them do. Classical physics cannot explain this waking up. Q1 shows that it comes from the quantum rules for the energy of a vibration. As $C_V$ grows, $\gamma$ falls, to 1.34 for nitrogen and 1.18 for carbon dioxide at \qty{1000}{K}.
 
 ## The adiabat
 

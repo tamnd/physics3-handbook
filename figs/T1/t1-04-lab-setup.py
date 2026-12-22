@@ -24,7 +24,7 @@ def lab_setup(c):
     c.path([(0, -0.05), (0, 2.3)], color="ink", width=style.CURVE)
     c.rounded_rect(0.02, 1.15, 0.72, 1.95, 0.08, color="ink", width=style.VECTOR, fill=tint("muted", 0.8))
     c.polygon([(0.14, 1.55), (0.6, 1.55), (0.6, 1.8), (0.14, 1.8)], fill="white", color="ink", width=style.CONSTR)
-    c.text((0.37, 1.95), "energy meter", pos="above", gap=4)
+    c.text((0.02, 2.12), "energy meter", pos="right", gap=2)
     # the cable to the base, and the base
     c.path([(0.37, 1.15), (0.45, 0.55), (0.9, 0.12), (1.2, 0.08)], color="ink", width=style.VECTOR, smooth=True)
     c.polygon([(1.2, 0.0), (2.4, 0.0), (2.4, 0.15), (1.2, 0.15)], fill=tint("muted", 0.6), color="ink",
@@ -45,8 +45,8 @@ def lab_setup(c):
     c.path([(1.95, 2.05), (2.2, 2.2), (2.75, 2.2)], color="ink", width=style.VECTOR, smooth=True)
     c.rounded_rect(2.75, 2.0, 3.45, 2.4, 0.05, color="ink", width=style.VECTOR, fill=tint("accent", 0.7))
     c.text((3.1, 2.0), "Arduino", pos="below", gap=4)
-    c.text((1.95, 0.6), "probe", pos="right", gap=4)
-    c.text((1.8, 0.65), "water", pos="left", gap=4)
+    c.text((1.95, 1.7), "probe", pos="right", gap=4)
+    c.text((1.9, 0.38), "water", pos="left", gap=4)
     c.text((1.8, 0.0), "kettle", pos="below", gap=4)
     # the scale
     c.polygon([(2.9, 0.0), (3.8, 0.0), (3.8, 0.2), (2.9, 0.2)], fill=tint("muted", 0.8), color="ink",

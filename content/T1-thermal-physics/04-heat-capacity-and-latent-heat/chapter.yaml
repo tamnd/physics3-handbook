@@ -1,7 +1,7 @@
 title: Heat capacity and latent heat
 budget: 26
 concepts: [heat-capacity, specific-heat-capacity, molar-heat-capacity, calorimetry, enthalpy, heat-capacity-ratio, latent-heat]
-figures: [t1-04-opening, t1-04-predict, t1-04-materials, t1-04-mixture, t1-04-cooling, t1-04-two-heatings, t1-04-gas-heat-capacities, t1-04-adiabat, t1-04-heating-curve, t1-04-lake, t1-04-dulong-petit, t1-04-cold-solids, t1-04-lab-setup, t1-04-lab-fit, t1-04-lab-coins]
+figures: [t1-04-opening, t1-04-predict, t1-04-materials, t1-04-mixture, t1-04-cooling, t1-04-two-heatings, t1-04-gas-heat-capacities, t1-04-adiabat, t1-04-heating-curve, t1-04-dulong-petit, t1-04-cold-solids, t1-04-lab-setup, t1-04-lab-fit, t1-04-lab-coins]
 sims: []
-data: [nist-webbook-fluids, petit-dulong-1819, janaf-heat-capacities]
-sources: [schroeder2000, blundell2010, petit1819, lemmon2026, chase1998]
+data: [nist-webbook-fluids, petit-dulong-1819]
+sources: [schroeder2000, blundell2010, black1803, mayer1842, lemmon2026, chase1998, bergman2011, petit1819, weber1875, einstein1907, debye1912, maxim2019ds18b20, prohaska2022]

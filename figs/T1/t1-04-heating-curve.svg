@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="288.1pt" height="164.31pt" viewBox="0 0 288.1 164.31">
-<!-- figure t1-04-heating-curve from figs/T1/t1-04-heating-curve.py, function heating_curve; no label -->
-<metadata id="m3-figure">{"name": "t1-04-heating-curve", "source": "figs/T1/t1-04-heating-curve.py", "function": "heating_curve", "labels": [], "sha256": "864e8a90d19778d1b79b1c1acbd1909408a79070cc97777f2fabd00bcc6c049e", "alt": "A graph of the temperature in degrees Celsius, from minus 20 to 110, against the time in seconds, from 0 to 1600, for one kilogram of ice on a heater of 2 kilowatts. The line climbs from minus 20 to 0 degrees in 21 seconds. It stays flat at 0 degrees while the ice melts, up to 188 seconds. It climbs again to 100 degrees at 397 seconds. Then it stays flat at 100 degrees while the water boils, up to 1525 seconds. The flat part at 100 degrees is almost seven times as long as the flat part at 0 degrees."}</metadata>
+<!-- figure t1-04-heating-curve from figs/T1/t1-04-heating-curve.py, function heating_curve; fig:cal-heating-curve -->
+<metadata id="m3-figure">{"name": "t1-04-heating-curve", "source": "figs/T1/t1-04-heating-curve.py", "function": "heating_curve", "labels": ["fig:cal-heating-curve"], "sha256": "9016900410a57d481d08d04e45da53f90509c34013a874481955e6901695b79f", "alt": "A graph of the temperature in degrees Celsius, from minus 20 to 110, against the time in seconds, from 0 to 1600, for one kilogram of ice on a heater of 2 kilowatts. The line climbs from minus 20 to 0 degrees in 21 seconds. It stays flat at 0 degrees while the ice melts, up to 188 seconds. It climbs again to 100 degrees at 397 seconds. Then it stays flat at 100 degrees while the water boils, up to 1525 seconds. The flat part at 100 degrees is almost seven times as long as the flat part at 0 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -225,13 +225,13 @@
 <use xlink:href="#glyph-2-8" x="63.19" y="141.152"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="47.555" y="111.043"/>
+<use xlink:href="#glyph-1-4" x="28.442" y="123.873"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="53.93" y="111.043"/>
+<use xlink:href="#glyph-1-5" x="34.818" y="123.873"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-4-0" x="58.725" y="112.918"/>
+<use xlink:href="#glyph-4-0" x="39.613" y="125.748"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-9" x="67.484" y="81.664"/>

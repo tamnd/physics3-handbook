@@ -62,6 +62,6 @@ def lab_coins(a, b):
     f.curve(lambda t: float(FIT(t)), T0, 120, color="accent", width=style.VECTOR, dash="dashed")
     f.curve(([T0, T0], [19.5, TF]), color="ink", width=style.CONSTR, dash="dashed")
     f.errorbars([t for t, _ in READ], [v for _, v in READ], yerr=STEP / 2, color="ink", r=1.4)
-    b.label(f(T0, TF), r"\theta_\mathrm{f}", pos="above left", gap=3)
+    b.label(f(T0, TF), r"\theta_\mathrm{f}", pos="left", gap=4)
     b.text(f(T0, 21.0), "coins in", pos="right", gap=3)
     b.caption = "the readings"

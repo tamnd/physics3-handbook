@@ -13,7 +13,7 @@ Put a thermometer on each, and both read the temperature of the room. The metal 
 :::
 
 ::: misconception mis:cal-ice-water (Ice at 0 °C cools a drink as well as water at 0 °C)
-Each kilogram of ice takes in \qty{334}{kJ} as it melts, while its temperature stays at \qty{0}{°C}. That heat would warm a kilogram of water by \qty{80}{K}. Drop \qty{100}{g} of water at \qty{0}{°C} into \qty{300}{g} of juice at \qty{25}{°C}, and the mixture ends at \qty{18.8}{°C}. With \qty{100}{g} of ice instead, the juice reaches \qty{0}{°C} and \qty{6}{g} of ice are still left. The latent heat does most of the work (@sec:cal-latent-heat).
+The thermometer reads the same, but each kilogram of ice still needs \qty{334}{kJ} to melt. That heat would warm a kilogram of water by \qty{80}{K}. In the drink of @sec:cal-latent-heat, \qty{50}{g} of ice cools it to \qty{7.5}{°C}, while \qty{50}{g} of water at \qty{0}{°C} cools it only to \qty{20.8}{°C}. Twice as much ice takes the drink to \qty{0}{°C}, with ice left over.
 :::
 
 ::: misconception mis:cal-flame-boil (A bigger flame makes boiling water hotter)

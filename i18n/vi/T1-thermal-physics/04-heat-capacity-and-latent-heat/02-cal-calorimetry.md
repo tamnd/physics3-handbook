@@ -1,7 +1,7 @@
 ---
 title: Phép đo nhiệt lượng
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/02-cal-calorimetry.md
-source_hash: ""
+source_hash: "1019db31"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Với nhôm, thay 385 bằng 897, ta được $T_\mathrm{f} = \qty{34.1}{°C}$. 
 Một khối kim loại \qty{1}{kg} ở \qty{100}{°C} thả vào \qty{1}{kg} nước ở \qty{20}{°C}, không mất nhiệt. Khối kim loại (màu đậm) nguội đi và nước (có màu) nóng lên cho đến khi cả hai đạt $T_\mathrm{f}$. (a) Với đồng, nhiệt độ cuối là \qty{26.7}{°C}. (b) Với nhôm, nhiệt độ cuối là \qty{34.1}{°C}. Thang thời gian chỉ là phác họa.
 :::
 
-Dùng quy tắc theo chiều ngược lại thì đo được $c$. Thả một khối khối lượng $m$ ở nhiệt độ $T_\mathrm{b}$ vào nước có nhiệt dung $C_\mathrm{w}$ ở nhiệt độ $T_\mathrm{w}$, rồi đọc $T_\mathrm{f}$. Nhiệt lượng nước thu vào bằng nhiệt lượng khối kim loại tỏa ra, nên
+Dùng quy tắc theo chiều ngược lại thì đo được $c$. Thả một khối kim loại có khối lượng $m$ ở nhiệt độ $T_\mathrm{b}$ vào nước có nhiệt dung $C_\mathrm{w}$ ở nhiệt độ $T_\mathrm{w}$, rồi đọc $T_\mathrm{f}$. Nhiệt lượng nước thu vào bằng nhiệt lượng khối kim loại tỏa ra, nên
 $$ c = \frac{C_\mathrm{w}\,(T_\mathrm{f} - T_\mathrm{w})}{m\,(T_\mathrm{b} - T_\mathrm{f})} . $$
 Bài thực hành ở @sec:cal-kettle-lab đo $c$ của các đồng xu theo cách này.
 

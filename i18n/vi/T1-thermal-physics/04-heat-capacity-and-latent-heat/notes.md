@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/notes.md
-source_hash: ""
+source_hash: "b0a1fe15"
 translator: agent
 reviewed_by: ""
 ---

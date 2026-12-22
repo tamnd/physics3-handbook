@@ -45,7 +45,7 @@ A balloon holds \qty{0.50}{mol} of helium. The sun warms it from \qty{20}{°C} t
 :::
 
 ::: exercise exr:cal-gas-data {level=2 kind=data source=lemmon2026}
-The NIST Chemistry WebBook gives these molar heat capacities, in \unit{J/(mol.K)}, near room temperature and at a low pressure [@lemmon2026]. Helium: $C_V = 12.473$ and $C_p = 20.786$. Nitrogen at \qty{300}{K}: $C_V = 20.819$ and $C_p = 29.172$. Carbon dioxide at \qty{316.59}{K}: $C_V = 29.741$ and $C_p = 38.217$. (a) Find $C_p - C_V$ for each, and compare it with $R$. (b) Find $\gamma$ for each. (c) Find $2C_V/R$, the number of ways that a molecule stores energy, and say what it suggests about carbon dioxide.
+The NIST Chemistry WebBook gives these molar heat capacities, in \unit{J/(mol.K)}, at \qty{300}{K} and the pressure of one atmosphere [@lemmon2026]. Helium: $C_V = 12.473$ and $C_p = 20.786$. Nitrogen: $C_V = 20.819$ and $C_p = 29.172$. Carbon dioxide: $C_V = 29.018$ and $C_p = 37.524$. (a) Find $C_p - C_V$ for each, and compare it with $R$. (b) Find $\gamma$ for each. (c) Find $2C_V/R$, the number of ways that a molecule stores energy, and say what it suggests about carbon dioxide.
 :::
 
 ::: exercise exr:cal-gamma-degrees {level=2 kind=derivation}
@@ -70,8 +70,8 @@ A mass $m$ of ice at \qty{0}{°C} goes into water of heat capacity $C$ at the te
 Steam at \qty{100}{°C} burns the skin much worse than water at \qty{100}{°C}. (a) Find the heat that \qty{10}{g} of steam gives to the skin as it condenses and then cools to \qty{37}{°C}. (b) Find the heat that \qty{10}{g} of water at \qty{100}{°C} gives as it cools to \qty{37}{°C}. (c) What is the ratio?
 :::
 
-::: exercise exr:cal-boiling-work {level=2 kind=computation}
-At \qty{101.3}{kPa}, a kilogram of water at \qty{100}{°C} fills \qty{1.043}{L}, and a kilogram of steam fills \qty{1.672}{m^3}. Its latent heat of vaporization is \qty{2256}{kJ/kg}. (a) Find the work that the steam does as it pushes back the air, when \qty{1}{kg} boils. (b) Find the change of internal energy of the water as it boils. (c) What fraction of the latent heat goes out again as work? (d) Why is $L_\mathrm{v}$ a change of enthalpy, not of internal energy?
+::: exercise exr:cal-clay-pot {level=1 kind=context}
+A clay pot cooler is a pot inside a larger pot, with wet sand between them. In dry air about \qty{1.0}{L} of water evaporates from the sand each day. Take $L_\mathrm{v} = \qty{2420}{kJ/kg}$, as for sweat. (a) What mean power does the evaporation draw from the inner pot? (b) The inner pot holds \qty{5.0}{kg} of vegetables, with $c$ about \qty{3900}{J/(kg.K)}. With no heat leaking in, how long would that power take to cool them from \qty{32}{°C} to \qty{22}{°C}?
 :::
 
 ::: exercise exr:cal-runner {level=2 kind=estimation}
@@ -88,8 +88,8 @@ Write a short program, in Go or in another language, for the heating curve of @f
 
 ## The heat capacity of solids
 
-::: exercise exr:cal-tellurium-cobalt {level=3 kind=data source=petit1819}
-In the table of Petit and Dulong [@petit1819], tellurium has the specific heat 0.0912 and cobalt 0.1498, in calories per gram and kelvin. Their products fit the law only because the atomic weights of 1819 were wrong for both. (a) With the modern molar masses, \qty{127.6}{g/mol} for tellurium and \qty{58.93}{g/mol} for cobalt, find the molar heat capacities in \unit{J/(mol.K)}, with \qty{4.184}{J} to the calorie. (b) Compare them with $3R$. (c) Modern tables give \qty{202}{J/(kg.K)} for tellurium and \qty{421}{J/(kg.K)} for cobalt. Find the molar heat capacities again, and say which number of 1819 was wrong.
+::: exercise exr:cal-petit-spread {level=3 kind=data source=petit1819}
+Use the thirteen products in the table of @sec:cal-dulong-petit [@petit1819]. (a) Find their mean and their standard deviation, in per cent of the mean. Which row lies furthest from the mean, and by how much? (b) Leave out tellurium and cobalt, whose atomic weights were wrong. Find the mean and the standard deviation of the other eleven. (c) Does the law fit the eleven rows better or worse? Turn their mean into \unit{J/(mol.K)}, and compare it with $3R$.
 :::
 
 ::: exercise exr:cal-cold-copper {level=2 kind=data source=chase1998}
@@ -99,5 +99,5 @@ Tables of thermochemistry give the molar heat capacity of copper as \qty{16.010}
 ## Lab: the kettle and the coins
 
 ::: exercise exr:cal-kettle-data {level=2 kind=data}
-A student repeats @lab:cal-kettle with three masses of water. Each time she warms the water by \qty{50.0}{K} and reads the energy meter. Simulated readings: \qty{0.0351}{kWh} for \qty{0.500}{kg}, \qty{0.0641}{kWh} for \qty{1.000}{kg} and \qty{0.0932}{kWh} for \qty{1.500}{kg}. (a) Find the slope of the energy against the mass, and from it the specific heat of water. (b) Find the intercept, in kilojoules. (c) What does the intercept stand for, and why does the slope not depend on it?
+A student repeats @lab:cal-kettle with three masses of water. Each time she warms the water by \qty{50.0}{K} and reads a meter that shows \qty{0.0001}{kWh}. Simulated readings: \qty{0.0351}{kWh} for \qty{0.500}{kg}, \qty{0.0641}{kWh} for \qty{1.000}{kg} and \qty{0.0932}{kWh} for \qty{1.500}{kg}. (a) Find the slope of the energy against the mass, and from it the specific heat of water. (b) Find the intercept, in kilojoules. (c) What does the intercept stand for, and why does the slope not depend on it?
 :::

@@ -1,0 +1,66 @@
+# T1, chapter 4, fig:cal-lab-fit. The model of the kettle of lab:cal-kettle: power P, heat capacity Ck and a loss of
+# k watts for each kelvin above a room at 20 °C, heating 0.50 to 1.50 kg of water from 15 to 60 °C. The slope of the
+# line of E against m dtheta is the c of water that the lab finds, and its intercept is Ck dtheta. With no loss the
+# slope is 4.186 kJ/(kg K) exactly; the loss makes it too large, and more so when the kettle is slow. At the start
+# values the model is that of the simulated readings in figs/T1/t1-04-lab-fit.py.
+inputs:
+  - key: p
+    label:
+      en: "Power of the kettle, <var>P</var> (W)"
+      vi: "Công suất của ấm, <var>P</var> (W)"
+    min: 1000
+    max: 3000
+    step: 100
+    start: 2200
+  - key: ck
+    label:
+      en: "Heat capacity of the kettle, <var>C</var><sub>k</sub> (J/K)"
+      vi: "Nhiệt dung của ấm, <var>C</var><sub>k</sub> (J/K)"
+    min: 0
+    max: 1500
+    step: 10
+    start: 620
+  - key: loss
+    label:
+      en: "Loss for each kelvin above the room (W/K)"
+      vi: "Hao hụt cho mỗi kelvin trên nhiệt độ phòng (W/K)"
+    min: 0
+    max: 10
+    step: 0.1
+    start: 2.5
+readout:
+  - key: slope
+    label:
+      en: "Slope, the <var>c</var> that the fit finds"
+      vi: "Độ dốc, giá trị <var>c</var> mà phép khớp tìm được"
+    unit: "kJ/(kg K)"
+    digits: 3
+  - key: err
+    label:
+      en: "Error of the slope"
+      vi: "Sai lệch của độ dốc"
+    unit: "%"
+    digits: 1
+  - key: ckfit
+    label:
+      en: "Intercept over 45 K, the <var>C</var><sub>k</sub> that the fit finds"
+      vi: "Hệ số chặn chia cho 45 K, giá trị <var>C</var><sub>k</sub> mà phép khớp tìm được"
+    unit: "kJ/K"
+    digits: 3
+say:
+  no-loss:
+    en: "With no loss the slope is the true c of water, and the intercept over 45 K gives the heat capacity of the kettle exactly."
+    vi: "Khi không có hao hụt, độ dốc đúng bằng c của nước, và hệ số chặn chia cho 45 K cho đúng nhiệt dung của ấm."
+  loss:
+    en: "The heat lost to the room grows with the time of each heating, so the heavy fills lose most. The slope comes out {err} % too large."
+    vi: "Nhiệt lượng thất thoát ra phòng tăng theo thời gian mỗi lần đun, nên lần đun nhiều nước mất nhiều nhất. Độ dốc lớn hơn thực tế {err} %."
+checks:
+  # the start values: the slope 4.272 kJ/(kg K), 2.1 % too large, and the intercept 28.5 kJ
+  - in: {}
+    out: {slope: 4.271902560874802, icpt: 28.472546929863277, ckfit: 0.6327232651080729, err: 2.052139533559516, say: loss}
+  # with no loss the fit gives c = 4.186 and Ck = 0.620 kJ/K
+  - in: {loss: 0}
+    out: {slope: 4.186000000000004, ckfit: 0.6199999999999954, say: no-loss}
+  # a slow kettle of 1 kW that loses 10 W/K: the slope is 24 % too large
+  - in: {p: 1000, loss: 10}
+    out: {slope: 5.205670418439281, err: 24.359063985649332, say: loss}

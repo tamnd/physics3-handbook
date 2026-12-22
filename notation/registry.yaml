@@ -541,6 +541,9 @@ symbols:
         meaning: height of the table top above the floor, in the lab
       - scope: B1/03-bounces-and-collisions
         meaning: the height of the rise of the top ball
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the enthalpy
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -693,6 +696,9 @@ symbols:
       # T1 chapter 3, Heat and work
       - scope: T1/03-heat-and-work
         meaning: the specific heat capacity of the shot
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the specific heat capacity
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -847,6 +853,9 @@ symbols:
       # F4 chapter 2, Contour integration
       - scope: F4/02-contour
         meaning: 'a path in the complex plane'
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity of a body
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -945,6 +954,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the side of a cubic box
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the latent heat of a change of phase
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -3202,10 +3214,18 @@ symbols:
     macro: 'C_V'
     meaning: the molar heat capacity at constant volume
     volume: Q1
+    local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity at a fixed volume
   - latex: 'C_p'
     macro: 'C_p'
     meaning: the molar heat capacity at constant pressure
     volume: Q1
+    local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity at a fixed pressure
   - latex: 'N(\nu)'
     macro: 'N(\nu)'
     meaning: the number of modes of a cavity below the frequency $\nu$
@@ -3852,4 +3872,32 @@ symbols:
     volume: T1
   - latex: 'W'''
     meaning: the work done by a system, in books on engines
+    volume: T1
+  # T1 Thermal Physics, chapter 4
+  - latex: 'C_\mathrm{m}'
+    macro: 'C_\mathrm{m}'
+    meaning: the molar heat capacity
+    concept: molar-heat-capacity
+    volume: T1
+  - latex: 'T_\mathrm{f}'
+    macro: 'T_\mathrm{f}'
+    meaning: the final temperature of a mixture
+    volume: T1
+  - latex: 'C_\mathrm{v}'
+    macro: 'C_\mathrm{v}'
+    meaning: the heat capacity of the vessel
+    volume: T1
+  - latex: 'L_\mathrm{f}'
+    macro: 'L_\mathrm{f}'
+    meaning: the latent heat of fusion
+    concept: latent-heat
+    volume: T1
+  - latex: 'L_\mathrm{v}'
+    macro: 'L_\mathrm{v}'
+    meaning: the latent heat of vaporisation
+    concept: latent-heat
+    volume: T1
+  - latex: 'C_\mathrm{k}'
+    macro: 'C_\mathrm{k}'
+    meaning: the heat capacity of the kettle
     volume: T1

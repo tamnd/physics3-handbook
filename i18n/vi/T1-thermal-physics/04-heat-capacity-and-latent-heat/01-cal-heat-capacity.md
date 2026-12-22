@@ -1,7 +1,7 @@
 ---
 title: Nhiệt dung
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/01-cal-heat-capacity.md
-source_hash: ""
+source_hash: "7957ee68"
 translator: agent
 reviewed_by: ""
 ---

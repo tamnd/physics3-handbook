@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.96pt" height="165.13pt" viewBox="0 0 280.96 165.13">
-<!-- figure t1-04-cold-solids from figs/T1/t1-04-cold-solids.py, function cold_solids; no label -->
-<metadata id="m3-figure">{"name": "t1-04-cold-solids", "source": "figs/T1/t1-04-cold-solids.py", "function": "cold_solids", "labels": [], "sha256": "3e36b6b4bf585849c463f2c79157f76f2603a18540193883101348de5096360d", "sidecar": "bddc47b745b1c23d2c412ebda8628ef30e307199df8d9e961db1dbec439fd583", "alt": "A graph of the molar heat capacity in joules per mole and kelvin, from 0 to 30, against the temperature in kelvins, from 0 to 650, for solid copper and solid lead. A dashed horizontal line marks 3 R, 24.9. Lead starts at 24.4 at 100 kelvins, close to the line, and rises slowly to 29.4 at 600 kelvins. Copper starts far below, at 16.0 at 100 kelvins, rises to 22.6 at 200 kelvins and 24.4 at room temperature, and ends at 26.5 at 600 kelvins."}</metadata>
+<!-- figure t1-04-cold-solids from figs/T1/t1-04-cold-solids.py, function cold_solids; fig:cal-cold-solids -->
+<metadata id="m3-figure">{"name": "t1-04-cold-solids", "source": "figs/T1/t1-04-cold-solids.py", "function": "cold_solids", "labels": ["fig:cal-cold-solids"], "sha256": "1a5a4cf4403077ee84ed1db3260c1fa68be1b4789a060138dd32a8adba92adb1", "sidecar": "bddc47b745b1c23d2c412ebda8628ef30e307199df8d9e961db1dbec439fd583", "alt": "A graph of the molar heat capacity in joules per mole and kelvin, from 0 to 30, against the temperature in kelvins, from 0 to 650, for solid copper and solid lead. A dashed horizontal line marks 3 R, 24.9. Lead starts at 24.4 at 100 kelvins, close to the line, and rises slowly to 29.4 at 600 kelvins. Copper starts far below, at 16.0 at 100 kelvins, rises to 22.6 at 200 kelvins and 24.4 at room temperature, and ends at 26.5 at 600 kelvins."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -264,11 +264,13 @@
 <use xlink:href="#glyph-2-2" x="52.611" y="9.98"/>
 <use xlink:href="#glyph-2-3" x="59.658" y="9.98"/>
 <use xlink:href="#glyph-2-4" x="64.153" y="9.98"/>
-<use xlink:href="#glyph-2-0" x="66.508" y="9.98"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-2" x="72.189" y="9.98"/>
-<use xlink:href="#glyph-1-2" x="75.365" y="9.98"/>
+<use xlink:href="#glyph-2-0" x="67.988" y="9.98"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-2" x="73.676" y="9.98"/>
+<use xlink:href="#glyph-1-2" x="76.851" y="9.98"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="227.344" y="57.366"/>

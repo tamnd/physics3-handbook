@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/07-cal-misconceptions.md
-source_hash: ""
+source_hash: "77a08d75"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một tia lửa từ que pháo bông có nhiệt độ khoảng \qty{1000}{°C},
 :::
 
 ::: misconception mis:cal-ice-water (Nước đá ở 0 °C làm mát đồ uống như nước ở 0 °C)
-Mỗi kilôgam nước đá nhận vào \qty{334}{kJ} khi tan, trong khi nhiệt độ vẫn ở \qty{0}{°C}. Nhiệt lượng ấy đủ làm một kilôgam nước nóng thêm \qty{80}{K}. Đổ \qty{100}{g} nước ở \qty{0}{°C} vào \qty{300}{g} nước quả ở \qty{25}{°C}, hỗn hợp dừng ở \qty{18.8}{°C}. Thay bằng \qty{100}{g} nước đá, nước quả xuống tới \qty{0}{°C} mà vẫn còn \qty{6}{g} đá chưa tan. Phần lớn việc làm mát là nhờ ẩn nhiệt (@sec:cal-latent-heat).
+Nhiệt kế chỉ như nhau, nhưng mỗi kilôgam nước đá vẫn cần \qty{334}{kJ} để tan. Nhiệt lượng ấy đủ làm một kilôgam nước nóng thêm \qty{80}{K}. Với cốc đồ uống ở @sec:cal-latent-heat, \qty{50}{g} nước đá làm nó nguội xuống \qty{7.5}{°C}, còn \qty{50}{g} nước ở \qty{0}{°C} chỉ làm nó nguội xuống \qty{20.8}{°C}. Gấp đôi lượng đá thì cốc đồ uống xuống tới \qty{0}{°C} mà đá vẫn chưa tan hết.
 :::
 
 ::: misconception mis:cal-flame-boil (Lửa to hơn làm nước sôi nóng hơn)

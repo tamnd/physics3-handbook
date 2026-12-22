@@ -1,7 +1,7 @@
 ---
 title: Nhiệt dung và ẩn nhiệt
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/index.md
-source_hash: ""
+source_hash: "caec40fb"
 translator: agent
 reviewed_by: ""
 ---
