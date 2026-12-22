@@ -450,21 +450,24 @@
 - id: random-error
   term:
     en: random error
+    vi: sai số ngẫu nhiên
   forms:
     en: [random errors]
-  home: F2/04-distributions
+  home: F2/04-distributions/01-dis-histograms
   prerequisites: [measurement-error]
 - id: counting-statistics
   term:
     en: counting statistics
-  home: F2/04-distributions
+    vi: thống kê số đếm
+  home: F2/04-distributions/04-dis-poisson
   prerequisites: [random-error, type-a-evaluation]
 - id: background-count
   term:
     en: background count
+    vi: số đếm phông
   forms:
     en: [background counts]
-  home: F2/04-distributions
+  home: F2/04-distributions/04-dis-poisson
   prerequisites: [counting-statistics]
 - id: measurement-model
   term:
