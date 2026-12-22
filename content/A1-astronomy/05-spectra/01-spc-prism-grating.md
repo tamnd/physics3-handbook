@@ -1,0 +1,92 @@
+---
+title: Prisms and gratings
+---
+
+The light of the Sun, of a lamp or of a star is a mixture of many wavelengths. To read it, an astronomer first spreads it out, so that each wavelength lands at its own place. This section shows the two tools that do this, the prism and the grating. It ends with the instrument that records the spectrum of a star at the focus of a telescope.
+
+## Newton's prism
+
+Early in 1666 Isaac Newton, at Cambridge, bought a glass prism "to try therewith the celebrated Phaenomena of Colours" [@newton1672]. He darkened his room and made a small round hole in the window shutter. He set the prism in the beam of sunlight behind the hole. On the far wall the light made a band of colours, red at one end and violet at the other, @fig:spc-newton-prism.
+
+::: figure fig:spc-newton-prism {fig=a1-05-newton-prism width=1}
+Newton's prism, seen from above and not to scale. A narrow beam of sunlight comes through a hole in the shutter and passes through a glass prism. The glass bends violet light more than red light, so the beam fans out into a band of colours on the far wall, from red to violet. The bends are drawn larger than for real glass.
+:::
+
+Newton expected a round spot, the image of the round hole and the round Sun. The patch was oblong instead. The wall was 22 feet from the prism, and the band was $13\tfrac{1}{4}$ inches long and $2\tfrac{5}{8}$ inches wide. Its length was "about five times greater" than its breadth [@newton1672]. The breadth fits the angle of the Sun, as @exr:spc-newton-band shows. The length needed a new idea.
+
+Newton tested the idea with a second prism. A board with a small hole let through only one colour of the band, and a second board 12 feet away let it pass to a second prism [@newton1672]. The second prism bent that light again, by the same angle for the same colour, and made no new colours. Violet light was always bent more than red light. Newton concluded that white light is "a Heterogeneous mixture of differently refrangible Rays" [@newton1672]: each colour is bent by its own angle.
+
+In the language of M2, the speed of light in glass depends on the wavelength, and so does the refractive index of the glass, which is larger for short wavelengths. This is [[dispersion]], as for the waves on the open sea in Chapter 10 of M2. The band of light spread out by wavelength is the spectrum of the light. Newton called his band the "coloured Spectrum" [@newton1672].
+
+An instrument that spreads light into its spectrum, so that an eye or a detector can look at each wavelength, is a **spectroscope**. Newton's hole, prism and wall were a spectroscope. A prism has two faults for measurement. The angle by which it bends each wavelength depends on the glass, and has no simple rule, so each prism must be calibrated with lines of known wavelength. And ordinary glass absorbs the ultraviolet. The grating has neither fault.
+
+## The grating
+
+A transmission grating is a flat plate of glass ruled with many fine, parallel, equally spaced lines. Light goes through the clear strips between the lines. The distance $d$ from one strip to the next is the grating spacing. A grating of 600 lines per millimetre has $d = (1/600)\,\mathrm{mm} = \qty{1667}{nm}$, about three wavelengths of green light.
+
+Let a plane wave of one wavelength $\lambda$ fall on the grating square to it, @fig:spc-grating. Each strip then sends out waves in all directions, all in phase. M2 added the waves of a line of $N$ such sources in @sec:itf-many-sources. In a far direction at the angle $\theta$ from the normal, the waves of two neighbouring strips differ in path by $d \sin\theta$. When this step is a whole number of wavelengths, all $N$ waves arrive in phase and add to a bright main peak, as for two slits in @eq:itf-far-angles. The grating sends light of the wavelength $\lambda$ in the directions
+$$ d \sin\theta = m \lambda , $$ {#eq:spc-grating}
+where the whole number $m = 0, \pm 1, \pm 2$ and so on is the order. The rule holds far from the grating, or at the focus of a lens behind it, for light that falls square to the grating. The angle $\theta$ is measured from the normal, and $\lambda$ is the wavelength in the air around the grating.
+
+::: figure fig:spc-grating {fig=a1-05-grating width=0.8}
+A grating, not to scale. A plane wave falls square onto clear strips that are $d$ apart. In the direction $\theta$ the paths from two neighbouring strips differ by $d\sin\theta$, the short side of the small right triangle. Where this step is one wavelength, the waves from all strips arrive in phase: the first order, $m = 1$. Red light, with its longer wavelength, leaves at a larger angle than violet light.
+:::
+
+In the direction $\theta = 0$, the order $m = 0$, all wavelengths are in phase, and the grating passes white light straight through. In every other order the angle grows with the wavelength, so red light leaves at a larger angle than violet light. A prism does the opposite, and bends violet the most. The grating also has a simple rule: from a measured angle and a known spacing, @eq:spc-grating gives the wavelength with no calibration. A reflection grating, a mirror ruled with grooves, obeys the same rule for light that falls square to it.
+
+::: example ex:spc-h-alpha (The red line of hydrogen on a grating)
+The red line of hydrogen, H-alpha, has the wavelength $\lambda = \qty{656.279}{nm}$ in air [@kramida2026]. Find the angles at which a grating of 600 lines per millimetre, in air, sends it in the first, second and third orders.
+
+The spacing is $d = \qty{1666.7}{nm}$. The light is in air and NIST gives the wavelength in air, so @eq:spc-grating applies with this value. For $m = 1$,
+$$ \sin\theta_1 = \frac{\lambda}{d} = \frac{\qty{656.279}{nm}}{\qty{1666.7}{nm}} = 0.3938 , \qquad \theta_1 = \qty{23.19}{°} . $$
+For $m = 2$, $\sin\theta_2 = 2\lambda/d = 0.7875$ and $\theta_2 = \qty{51.96}{°}$. For $m = 3$, $3\lambda/d = 1.181$ is larger than 1, so there is no third order. On each side of the straight beam the grating shows H-alpha twice.
+:::
+
+## The orders
+
+Each order holds a whole spectrum, @fig:spc-orders. For a grating of 600 lines per millimetre, the light from $\qty{400}{nm}$ to $\qty{700}{nm}$ spreads from $\qty{13.9}{°}$ to $\qty{24.8}{°}$ in the first order. The second order runs from $\qty{28.7}{°}$ to $\qty{57.1}{°}$, twice as wide in $\sin\theta$. The third order starts at $\qty{46.1}{°}$ and stops at $\qty{556}{nm}$, where $3\lambda = d$ and the light leaves along the grating.
+
+::: figure fig:spc-orders {fig=a1-05-orders width=1}
+The visible spectrum from 400 to 700 nm in the orders $m = 0$ to 3 of a grating of 600 lines per millimetre, against the angle $\theta$ from the normal, to scale. The order 0 is white at $\theta = 0$. The first order spans 13.9° to 24.8°, the second 28.7° to 57.1°, and the third runs from 46.1° up to 556 nm at 90°. The second and the third orders overlap between 46.1° and 57.1°. The dashed lines mark H-alpha, 656.3 nm, at 23.2° and 52.0°.
+:::
+
+The second and third orders overlap. By @eq:spc-grating, two wavelengths leave at the same angle when $m\lambda$ is the same. So $\qty{600}{nm}$ in the second order and $\qty{400}{nm}$ in the third both leave at $\sin\theta = \qty{1200}{nm}/d$. A line seen at that angle could be either. Astronomers place a colour filter in the beam that passes only the band they want, so that only one order reaches the detector at each place. The first order of visible light is clean: the second order of the shortest wavelength, $2 \times \qty{400}{nm}$, lies beyond the first order of the longest, $\qty{700}{nm}$.
+
+## The resolving power
+
+Two lines of nearby wavelengths $\lambda$ and $\lambda + \Delta\lambda$ give two peaks. Each peak has a width, so if the lines are too close the peaks merge into one. The width comes from M2 again.
+
+::: derivation der:spc-resolving-power (The resolving power of a grating)
+Let $N$ strips of the grating be lit. The phase step from one strip to the next is $\phi = 2\pi d \sin\theta / \lambda$. A main peak of the order $m$ sits at $\phi = 2\pi m$. M2 found the first zero beside the central peak at $\phi = 2\pi/N$ (@eq:itf-many-width). The pattern repeats each $2\pi$ in $\phi$, so the first zero beside the peak of order $m$ is at $\phi = 2\pi m + 2\pi/N$. In $\sin\theta$ this zero lies $\lambda/(Nd)$ beyond the peak.
+
+The peak of the second line, by @eq:spc-grating, lies at $\sin\theta = m(\lambda + \Delta\lambda)/d$, which is $m\,\Delta\lambda/d$ beyond the first. Take the two lines as resolved, at the limit, when the peak of one falls on the first zero of the other, as Chapter 4 did for two stars (@eq:tel-rayleigh). Then $m\,\Delta\lambda/d = \lambda/(Nd)$, and the spacing $d$ drops out:
+$$ R = \frac{\lambda}{\Delta\lambda} = m N . $$ {#eq:spc-resolving-power}
+:::
+
+The number $R$ is the resolving power. It grows with the number of lit lines and with the order, and it does not depend on the spacing. @fig:spc-resolving shows two yellow lines of mercury, at $\qty{576.961}{nm}$ and $\qty{579.067}{nm}$ in air [@kramida2026]. They are $\qty{2.106}{nm}$ apart, so they need $R = \qty{578.01}{nm}/\qty{2.106}{nm} = 274$. A beam $\qty{2}{mm}$ wide on a grating of 600 lines per millimetre lights 1200 lines, and gives $R = 1200$ in the first order. That separates the pair with room to spare.
+
+::: figure fig:spc-resolving {fig=a1-05-resolving width=0.8}
+The two yellow lines of mercury, 576.961 nm and 579.067 nm in air [@kramida2026], in the first order of a grating with $N$ lit lines, computed from the pattern of M2 (@eq:itf-many-intensity) for equal lines. The horizontal axis is the wavelength that @eq:spc-grating gives for each angle. With $N = 100$ ($R = 100$) the two peaks merge into one. With $N = 275$ they are at the limit of being resolved, and with $N = 1200$ they stand clear apart.
+:::
+
+## The spectrograph of a telescope
+
+At the focus of a telescope a spectroscope with a detector records the spectrum of one star, @fig:spc-spectrograph. Such an instrument is a spectrograph. A narrow slit sits in the focal plane and lets through the light of the star and cuts out the light of its neighbours. A lens, the collimator, makes the light from the slit parallel. The grating sends each wavelength off at its own angle. A second lens, the camera, brings each direction to its own place on the detector.
+
+::: figure fig:spc-spectrograph {fig=a1-05-spectrograph width=1}
+The spectrograph at the focus of a telescope, seen from the side, not to scale. The light of the star comes to a focus on the slit. The collimator lens makes it parallel, the grating sends each wavelength in its own direction, and the camera lens focuses each direction onto the detector, violet nearer the axis and red farther out. Each wavelength makes its own image of the slit, a line across the spectrum.
+:::
+
+Each wavelength makes an image of the slit at its own place, so a spectral line is an image of the slit. A narrow slit gives sharp lines, and a wide one lets in more light; the astronomer chooses between them. By @eq:tel-image-scale, the camera of focal length $f$ puts the direction $\theta$ at the distance $f\theta$ on the detector. A change of wavelength $\Delta\lambda$ turns the direction by $\Delta\theta = m\,\Delta\lambda/(d\cos\theta)$, from @eq:spc-grating for small changes.
+
+Take a grating of 600 lines per millimetre in the first order near H-alpha, where $\cos\theta = \cos\qty{23.19}{°} = 0.919$. One nanometre turns the beam by $1/(\qty{1666.7}{nm} \times 0.919) = \qty{6.53e-4}{rad}$. A camera of focal length $\qty{0.5}{m}$ spreads each nanometre over $\qty{0.326}{mm}$ of the detector. A pixel $\qty{15}{\mu m}$ wide then covers $\qty{0.046}{nm}$. @sec:spc-doppler turns shifts of lines of this size into speeds of stars.
+
+The spectrum spreads the light of a star over many pixels, so each pixel gets little of it. A spectrum needs far more light than a photo of the same star. This is one reason for the large mirrors of Chapter 4.
+
+::: check chk:spc-prism-grating
+1. Which colour does a prism bend most? Which colour does a grating send farthest from the straight beam?
+2. A grating has 300 lines per millimetre. At what angle does it send light of $\qty{500}{nm}$ in the first order?
+3. A grating of 600 lines per millimetre sends light of $\qty{650}{nm}$ in the second order. Which wavelength of the third order leaves at the same angle?
+4. How many lines of a grating must be lit to separate the two yellow lines of mercury in the second order?
+5. Why does the spectrograph of a telescope have a slit at the focus?
+:::
