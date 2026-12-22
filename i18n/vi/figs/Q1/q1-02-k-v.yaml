@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-02-k-v.py in Vietnamese.
+'Newton': 'Newton'
+'relativity': 'thuyết tương đối'
+'(a)~kinetic energy': '(a)~động năng'
+'(b)~ratio, relativity over Newton': '(b)~tỉ số, thuyết tương đối chia cho Newton'
+'Two plots against v over c from 0 to 1. Left: the kinetic energy in units of m c squared. A dashed curve labelled Newton rises to 0.5 at v over c equal to 1. A solid curve labelled relativity lies on it at low speed, rises above it after about 0.4, and grows without limit near 1. Right: the ratio of the two kinetic energies, relativity over Newton. It starts at 1, is 1.07 at 0.3 and 1.24 at 0.5, and rises steeply near 1; points mark 0.3, 0.5 and 0.9, where it is 3.20.': 'Hai đồ thị theo v chia cho c từ 0 đến 1. Trái: động năng theo đơn vị m c bình phương. Một đường cong nét đứt có nhãn Newton tăng đến 0,5 tại v chia cho c bằng 1. Một đường cong liền có nhãn thuyết tương đối nằm trùng với nó ở tốc độ thấp, lên cao hơn nó sau khoảng 0,4, và tăng không giới hạn ở gần 1. Phải: tỉ số của hai động năng, thuyết tương đối chia cho Newton. Tỉ số bắt đầu tại 1, bằng 1,07 tại 0,3 và 1,24 tại 0,5, và tăng dốc ở gần 1. Các điểm đánh dấu 0,3; 0,5 và 0,9, tại đó tỉ số bằng 3,20.'

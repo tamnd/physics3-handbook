@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-02-p-v.py in Vietnamese.
+'Newton': 'Newton'
+'relativity': 'thuyết tương đối'
+'A plot of the momentum in units of m c against v over c from 0 to 1. A straight dashed line from the origin, labelled Newton, reaches 1 at v over c equal to 1. A solid curve, labelled relativity, starts on the line, stays near it up to about 0.3, and then rises above it and grows without limit near v over c equal to 1.': 'Đồ thị của động lượng theo đơn vị m c, theo v chia cho c từ 0 đến 1. Một đường thẳng nét đứt từ gốc tọa độ, có nhãn Newton, đạt 1 tại v chia cho c bằng 1. Một đường cong liền, có nhãn thuyết tương đối, bắt đầu trên đường thẳng, ở gần đường thẳng cho đến khoảng 0,3, rồi lên cao hơn và tăng không giới hạn ở gần v chia cho c bằng 1.'

@@ -1,0 +1,75 @@
+---
+title: Problems
+---
+
+Give each answer with the number of significant figures of the data. Take $c = \const{c}$, $m_\mathrm{e}c^2 = \qty{0.511}{MeV}$ and $m_\mathrm{p}c^2 = \qty{938.3}{MeV}$. The data of Bertozzi are in `data/Q1/bertozzi1964/`.
+
+## The momentum of light
+
+::: exercise exr:fst-pointer (The push of a laser pointer) {level=1 kind=computation}
+A laser pointer sends a beam of $\qty{5.0}{mW}$ onto a black wall at a right angle. Find the force on the wall. What mass has this force as its weight?
+:::
+
+::: exercise exr:fst-tilted-sail (The best tilt of a sail) {level=3 kind=derivation}
+A flat mirror sail of the area $A$ is in sunlight of the intensity $I$. Its normal makes the angle $\theta$ with the direction of the sunlight. (a) Show that the force on the sail is $F = (2IA/c)\cos^2\theta$, at a right angle to the sail. (b) Find the component of the force at a right angle to the sunlight. (c) A sail on an orbit round the Sun uses this sideways component to speed up along its orbit. For what $\theta$ is it largest, and what part of $2IA/c$ is it then?
+:::
+
+::: exercise exr:fst-ikaros (The sail IKAROS) {level=2 kind=computation}
+The sail of IKAROS was a square $\qty{14}{m}$ on a side [@tsuda2011]. Take the sail as a perfect mirror that faces the Sun at the distance of the Earth, $I = \qty{1361}{W/m^2}$, and take the mass of the craft as $\qty{300}{kg}$. (a) Find the force and the acceleration. (b) Find the change of speed in 30 days. (c) Give two reasons why the real change was smaller.
+:::
+
+## The speed limit
+
+::: exercise exr:fst-newton-time (Newton's time for 4.5 MeV) {level=1 kind=computation}
+By $K = \frac{1}{2}mv^2$, how long does an electron of $\qty{4.5}{MeV}$ take for Bertozzi's $\qty{8.4}{m}$? Compare with the measured $\qty{2.84e-8}{s}$ and with the time of light.
+:::
+
+::: exercise exr:fst-v2-ratio (How far below Newton?) {level=2 kind=data}
+Use the file `bertozzi1964/extract/runs.csv`. (a) For each run, find $v^2$ and the ratio of $v^2$ to Newton's $2K/m_\mathrm{e}$. (b) Plot the ratio against $K$. (c) Show that the ratio is close to $c^2/(2K/m_\mathrm{e})$ for the three highest energies, and say what this means.
+:::
+
+## Momentum and energy at high speed
+
+::: exercise exr:fst-gamma-values (Two speeds) {level=1 kind=computation}
+For a body at $0.6c$ and at $0.8c$, find $\gamma$, $p/(mc)$ and $K/(mc^2)$. By what factor does the kinetic energy grow from the first speed to the second, by relativity and by Newton?
+:::
+
+::: exercise exr:fst-proton-gev (A proton of 1 GeV) {level=1 kind=computation}
+A proton has the kinetic energy $\qty{1.00}{GeV}$. Find $\gamma$ and $v/c$.
+:::
+
+::: exercise exr:fst-third-term (The next term of the series) {level=3 kind=derivation}
+(a) Find the term of $(1 - x)^{-1/2}$ in $x^3$, and from it the third term of the series @eq:fst-k-series of $K$. (b) At $v = 0.5c$, find $K/(mc^2)$ from one, two and three terms of the series, and compare with the exact value $\gamma - 1$. (c) How many terms do you need for an error below 1 percent at $0.5c$?
+:::
+
+::: exercise exr:fst-box-numbers (A larger box) {level=2 kind=computation}
+In Einstein's box, take $M = \qty{10}{kg}$, $L = \qty{2.0}{m}$ and a flash of $\qty{100}{J}$. Find the shift $\Delta x$ of the box and the mass that the flash carries. Compare $\Delta x$ with the size of an atom, about $\qty{1e-10}{m}$.
+:::
+
+::: exercise exr:fst-battery (A charged battery) {level=2 kind=context}
+A phone battery of the mass $\qty{50}{g}$ stores 15 watt hours, $15 \times \qty{3600}{J} = \qty{5.4e4}{J}$, when it is full. (a) How much more mass does it have when it is full than when it is empty? (b) What part of its mass is that? (c) The best balances compare masses of $\qty{1}{kg}$ to about a part in $10^{10}$. Can they see the difference?
+:::
+
+## The energy-momentum relation
+
+::: exercise exr:fst-proton-pc (A proton with a known momentum) {level=1 kind=computation}
+A proton has the momentum $\qty{1.00}{GeV}/c$. Find its energy, its kinetic energy and its speed.
+:::
+
+::: exercise exr:fst-k-from-p (Kinetic energy from momentum) {level=2 kind=computation}
+An electron has the momentum $\qty{1.00}{MeV}/c$. (a) Find $E$, $K$ and $v/c$. (b) Newton's kinetic energy for a momentum $p$ is $p^2/(2m)$. Find it and compare with $K$. (c) Is Newton's value too large or too small, and why?
+:::
+
+::: exercise exr:fst-lhc-lap (A race with light) {level=2 kind=computation}
+A proton of the Large Hadron Collider has $K = \qty{6.8}{TeV}$ and goes round the ring of $\qty{26.7}{km}$. (a) Use @eq:fst-near-c to find $1 - v/c$. (b) A flash of light could go round the same ring in vacuum. By how much does the proton fall behind it on each lap, as a distance and as a time?
+:::
+
+## Units and scales
+
+::: exercise exr:fst-conversions (Units of particle physics) {level=1 kind=computation}
+(a) Find the momentum of Bertozzi's electron of $\qty{15}{MeV}$ in $\mathrm{MeV}/c$ and in $\mathrm{kg\,m/s}$. (b) The charged pion has the mass $\qty{139.57}{MeV}/c^2$. Find its mass in kilograms and in u.
+:::
+
+::: exercise exr:fst-which-range (Newton or relativity?) {level=2 kind=context}
+For each particle, find $K/(mc^2)$ and say which of the three ranges of @sec:fst-units it is in: (a) an electron of $\qty{100}{eV}$ in an electron microscope for surfaces; (b) a neutron of $\qty{2}{MeV}$ from the fission of uranium; (c) a proton of $\qty{200}{MeV}$ in a machine for the treatment of cancer; (d) an electron of $\qty{1}{GeV}$ in a synchrotron.
+:::
