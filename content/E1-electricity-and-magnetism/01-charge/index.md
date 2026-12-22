@@ -6,9 +6,9 @@ title: Charge
 A rubbed balloon on a wall, cut open. The balloon carries extra electrons. The wall has no extra charge, but each molecule near the balloon is stretched a little, with its positive end nearer to the balloon. Near charges pull harder than far ones, so the wall pulls the balloon.
 :::
 
-Rub a balloon on your hair and hold it against a wall. Let go, and it stays there. It can stay for an hour. Hold the balloon over small bits of paper, and they jump up to it. Your hair stands up and follows the balloon. Something pulls, and it is not gravity: the pull of the whole Earth on the balloon is weaker than this pull from one rubbed balloon.
+Rub a balloon on your hair and hold it against a wall. Let go, and it stays there. It can stay for an hour. Hold the balloon over small bits of paper, and they jump up to it. Your hair stands up and follows the balloon. Something pulls, and it is not gravity: the whole Earth pulls each bit of paper down, and one rubbed balloon lifts it.
 
-The question of this chapter is simple to ask. The rubbing gives the balloon a charge. But the wall has no charge: nobody rubbed it. Why does a rubbed balloon stick to a wall that has no charge?
+The rubbing gives the balloon a charge. But nobody rubbed the wall, so the wall has none. Why does a rubbed balloon stick to a wall that has no charge?
 
 To answer it, we need four ideas. Charge comes in two kinds, and rubbing moves it from one body to another (@sec:chg-two-kinds). The total charge never changes, and it comes in whole units of one smallest charge (@sec:chg-conservation). In some materials charge moves freely and in others it cannot, and a charged body changes the places of the charges in a neutral body near it (@sec:chg-conductors). The force between two charges falls off as one over the square of their distance (@sec:chg-coulomb-law), and the forces of many charges add as vectors (@sec:chg-superposition). With these four ideas, @sec:chg-conductors answers the balloon question in a few lines. The chapter then asks how well we know the inverse square law (@sec:chg-inverse-square), and you measure the charge on a balloon with a thread and a ruler (@sec:chg-balloon-lab).
 

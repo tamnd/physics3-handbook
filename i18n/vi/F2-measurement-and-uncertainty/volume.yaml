@@ -1,5 +1,5 @@
 source: content/F2-measurement-and-uncertainty/volume.yaml
-source_hash: "170efee1"
+source_hash: "5f95542f"
 translator: agent
 reviewed_by: ""
 code: F2
@@ -9,7 +9,7 @@ description: >-
 slug: measurement-and-uncertainty
 level: undergraduate
 year: 1
-budget: 346
+budget: 366
 prerequisites: [S23]
 math3: [P1]
 units: SI

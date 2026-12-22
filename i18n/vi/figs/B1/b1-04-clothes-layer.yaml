@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-04-clothes-layer.py in Vietnamese.
+'clothes, 1 clo': 'quần áo, 1 clo'
+'air layer': 'lớp không khí'
+? 'A graph of the temperature in degrees Celsius, from 18 to 35, against the thermal resistance counted from the skin, in square metres kelvin per watt, from 0 to 0.3. A shaded band from 0 to 0.155 is labelled clothes, 1 clo, and the band from 0.155 to 0.272 is labelled air layer. A straight line falls from 33 °C at the skin to 26.2 °C at the outside of the clothes and to 21 °C at 0.272, with dots at the three points.'
+: 'Một đồ thị của nhiệt độ tính bằng độ C, từ 18 tới 35, theo nhiệt trở tính từ da, tính bằng mét vuông kelvin trên oát, từ 0 tới 0,3. Một dải tô bóng từ 0 tới 0,155 được ghi quần áo, 1 clo, và dải từ 0,155 tới 0,272 được ghi lớp không khí. Một đường thẳng giảm từ 33 °C ở da xuống 26,2 °C ở mặt ngoài của quần áo và xuống 21 °C ở 0,272, với các chấm ở ba điểm.'

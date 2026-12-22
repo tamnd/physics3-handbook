@@ -2,7 +2,7 @@
 title: Reading spectra
 ---
 
-The tools are ready. This section reads the spectra of four signals: a voice, a whistle, a guitar string and a month of tides. Each one shows a different side of the same mathematics.
+A voice, a whistle, a guitar string and a month of tides seem to have little in common. But each of them gives a record of numbers, and every record has a spectrum. This section reads the four spectra. Each one shows a different side of the same mathematics.
 
 ## The voice: a source and a filter {#sec:fou-voice}
 

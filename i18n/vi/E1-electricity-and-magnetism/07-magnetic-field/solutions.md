@@ -107,7 +107,7 @@ theo đơn vị $\qty{1e5}{T m/s}$. Nhân với $e = \const[4]{e}$: $\mathbf{F} 
 
 (b) $r = \qty{0.060}{m}$, nên $e/m_\mathrm{e} = 2 \times \qty{200}{V}/((\qty{0.80e-3}{T})^2 \times (\qty{0.060}{m})^2) = \qty{1.74e11}{C/kg}$.
 
-(c) Giá trị trong bảng hằng số là $e/m_\mathrm{e} = \qty{1.759e11}{C/kg}$, nên kết quả thấp hơn 1,3 %. $B$ và $r$ có mặt dưới dạng bình phương, nên một sai số 0,7 % ở một trong hai đại lượng là đủ gây ra toàn bộ độ chênh lệch. Đường kính của một đường tròn phát sáng, đọc trên một thước chia độ đặt bên ngoài lớp thuỷ tinh, khó đo chính xác hơn một milimét, tức là 0,8 %. Từ trường của các cuộn dây cũng không hoàn toàn đều.
+(c) Giá trị trong bảng hằng số là $e/m_\mathrm{e} = \qty{1.759e11}{C/kg}$, nên kết quả thấp hơn 1,3 %. $B$ và $r$ có mặt dưới dạng bình phương, nên một sai số 0,7 % ở một trong hai đại lượng là đủ gây ra toàn bộ độ chênh lệch. Đường kính của một đường tròn phát sáng, đọc trên một thước chia độ đặt bên ngoài lớp thủy tinh, khó đo chính xác hơn một milimét, tức là 0,8 %. Từ trường của các cuộn dây cũng không hoàn toàn đều.
 :::
 
 ::: answer exr:mag-alpha-proton

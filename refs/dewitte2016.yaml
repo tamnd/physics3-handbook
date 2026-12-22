@@ -1,0 +1,12 @@
+key: dewitte2016
+type: article
+authors: [Steven Dewitte, Stijn Nevens]
+title: "The Total Solar Irradiance Climate Data Record"
+journal: The Astrophysical Journal
+volume: 830
+number: 1
+year: 2016
+pages: "25"
+doi: 10.3847/0004-637X/830/1/25
+open: false
+note: The ROB composite of the total solar irradiance from the radiometers flown since 1978. A1 Chapter 7 uses it, extended to 2026, through the data set tsi-composite.

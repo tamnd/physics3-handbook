@@ -2,7 +2,7 @@
 title: The eigenvalue problem
 ---
 
-The symmetry of @sec:cpl-normal-modes gave the modes without a computation. A system with two different masses or two different outer springs has no such symmetry, and the modes are not $x_1 = \pm x_2$. This section finds the modes of any two coupled oscillators with one method. The same method works for three, ten or a thousand masses, and Chapter 5 uses it for a chain.
+Put a second block on top of one of the two blocks, and the mirror of @sec:cpl-normal-modes no longer helps. The two sides are now different. With two different masses or two different outer springs there is no symmetry to give us the modes, and they are not $x_1 = \pm x_2$. In this section we find the modes of any two coupled oscillators with one method. The same method works for three, ten or a thousand masses, and Chapter 5 uses it for a chain.
 
 ## The equations as matrices
 

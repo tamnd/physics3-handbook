@@ -1,7 +1,7 @@
 ---
 title: Công và năng lượng
 source: content/M1-mechanics/06-work-and-energy/index.md
-source_hash: "4bd4efce"
+source_hash: "57a07f00"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Tốc độ lớn nhất của các tàu lượn siêu tốc lớn theo độ cao của đoạn đổ dốc đầu tiên. Mỗi điểm là một tàu lượn có xích kéo hoặc cáp kéo [@rcdb2026]. Bình phương tốc độ tăng tỉ lệ với độ cao, và các điểm nằm gần đường thẳng $v^2 = 2gh$, hơi thấp hơn đường này một chút. Các thanh sai số, do việc làm tròn các giá trị đã công bố, nhỏ hơn các điểm. Chương này rút ra đường thẳng đó và giải thích khoảng hụt.
 :::
 
-Một sợi xích kéo toa tàu lượn siêu tốc lên đỉnh ngọn đồi đầu tiên. Sau đó xích nhả ra, và không còn động cơ nào đẩy toa nữa. Toa lao xuống, leo lên, lộn ngược qua một vòng nhào lộn, chạy qua các ngọn đồi tiếp theo, rồi trở về ga mà vẫn còn dư tốc độ. Khi toa leo dốc, tốc độ của nó được cất giữ ở đâu? Vì sao không ngọn đồi nào phía sau có thể cao hơn ngọn đồi đầu tiên?
+Một sợi xích kéo toa tàu lượn siêu tốc lên đỉnh ngọn đồi đầu tiên. Sau đó xích nhả ra, và không còn động cơ nào đẩy toa nữa. Toa lao xuống, leo lên, lộn ngược qua một vòng nhào lộn, chạy qua các ngọn đồi tiếp theo, rồi trở về ga mà vẫn còn chạy nhanh. Hãy nhìn các ngọn đồi: không ngọn nào phía sau cao hơn ngọn đầu tiên. Khi toa leo dốc, tốc độ của nó được cất giữ ở đâu?
 
 @fig:coaster-opening gợi ý câu trả lời. Với mỗi tàu lượn siêu tốc lớn, hình cho biết độ cao $h$ của đoạn đổ dốc đầu tiên và tốc độ lớn nhất $v$ ở chân đoạn dốc đó. Các tàu lượn này do nhiều hãng ở nhiều nước chế tạo, và các toa có khối lượng rất khác nhau. Thế nhưng các điểm lại nằm gần một đường thẳng, $v^2 = 2gh$, và khối lượng của toa không có mặt trong đó. Các điểm nằm hơi thấp hơn đường thẳng, không bao giờ cao hơn.
 

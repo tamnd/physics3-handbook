@@ -12,6 +12,11 @@ title: Summary
 - The residue $a_{-1}$ is the one coefficient that a closed integral keeps: $\oint f\,\mathrm{d}z = 2\pi i\,a_{-1}$ round a single pole. At a simple pole it is $\lim(z - z_0)f$, or $g(z_0)/h'(z_0)$ for $f = g/h$; at a pole of order $p$ it comes from $p - 1$ derivatives of $(z - z_0)^pf$. The residues of $1/(z^2 + 1)$ are $\mp i/2$ at $\pm i$, and that of $e^{iz}/(z^2 + a^2)$ at $ia$ is $-ie^{-a}/(2a)$.
 - The residue theorem: round a closed path, $\oint f\,\mathrm{d}z = 2\pi i$ times the sum of the residues inside. Closed by a half circle, the real axis gives $\int\mathrm{d}x/(1 + x^2) = \pi$ and $\int\mathrm{d}x/(1 + x^2)^2 = \pi/2$, when the part of the arc, bounded by $\pi R\max|f|$, goes to zero.
 - With an oscillating factor $e^{ikx}$ the path closes in the half plane where the factor is small, upward for $k > 0$, and $\int\cos kx/(x^2 + a^2)\,\mathrm{d}x = (\pi/a)e^{-|k|a}$, $0.425168$ for $a = 1$, $k = 2$. Jordan's lemma, $\int_0^\pi e^{-kR\sin\theta}\,\mathrm{d}\theta < \pi/(kR)$, removes the arc when the rest of the integrand falls only as $1/R$.
+- A linear system answers a push $\tilde F e^{i\omega t}$ with $\chi(\omega)\tilde F e^{i\omega t}$, and its response function $\chi$ is the Fourier transform of its answer $G(t)$ to a unit kick. For the oscillator, $\chi = 1/\bigl(m(\omega_0^2 - \omega^2 + 2i\gamma\omega)\bigr)$ has its poles at $\pm\omega_\mathrm{d} + i\gamma$, and the residues give $G = e^{-\gamma t}\sin(\omega_\mathrm{d}t)/(m\omega_\mathrm{d})$ for $t > 0$. A body of \qty{0.50}{kg} on a spring of \qty{12.5}{N/m}, kicked with \qty{0.10}{N s}, reaches \qty{3.549}{cm}.
+- Causality, $G = 0$ for $t < 0$, makes $\chi$ analytic in the lower half plane: the poles of a causal response lie in the upper half plane, in the convention $e^{i\omega t}$. Writing $\chi = \chi' - i\chi''$, the mean power absorbed is $(\omega/2)\chi''|\tilde F|^2$.
+- Closing round a detour below a real $\omega$ gives the Kramers-Kronig relations: $\chi'$ and $\chi''$ are principal-value integrals of each other, and $n - 1 = (2/\pi)\,\mathrm{P}\!\int_0^\infty\omega'\kappa/(\omega'^2 - \omega^2)\,\mathrm{d}\omega'$. A line in the ultraviolet raises the index in the visible, more toward the blue.
+- A narrow line acts far from it only through its strength $S = \int\omega'\chi''\,\mathrm{d}\omega'$, and the sum rule $\int_0^\infty\omega'\chi''\,\mathrm{d}\omega' = (\pi/2)\omega_\mathrm{p}^2$ fixes the total strength by the number of charges, whatever the damping.
+- From the measured $\kappa$ of water, the direct relation gives $n = 1.3791$ at \qty{0.590}{\mu m} against the measured $1.3336$; the relation subtracted at \qty{1.000}{\mu m} gives $1.3303$, within $0.25\,\%$, and the far ultraviolet, whose table is the least sure, weighs much less in it.
 
 ## Symbols
 
@@ -26,3 +31,15 @@ title: Summary
 | $\operatorname{Res}_{z_0} f$ | the residue of $f$ at $z_0$ | @sec:ctr-laurent |
 | $R$ | the radius of the closing half circle | @sec:ctr-residues |
 | $C_R$ | the closing half circle | @sec:ctr-residues |
+| $\chi$ | the response function, $\chi' - i\chi''$ | @sec:ctr-response |
+| $\chi'$, $\chi''$ | the in-phase and the absorbing part of $\chi$ | @sec:ctr-response |
+| $G$ | the answer to a kick of unit impulse | @sec:ctr-response |
+| $J$ | the impulse of a kick | @sec:ctr-response |
+| $\omega_\mathrm{d}$ | $\sqrt{\omega_0^2 - \gamma^2}$, the real part of a pole | @sec:ctr-response |
+| $\bar P$ | the mean power absorbed | @sec:ctr-kramers-kronig |
+| $n$, $\kappa$ | the refractive index and the extinction index | @sec:ctr-kramers-kronig |
+| $\mathrm{P}\!\int$ | the principal value of an integral | @sec:ctr-kramers-kronig |
+| $S$ | the strength of a line | @sec:ctr-kramers-kronig |
+| $\omega_\mathrm{p}$ | the plasma frequency, set by the number of charges | @sec:ctr-kramers-kronig |
+| $\tilde\nu$ | the wave number $1/\lambda$ | @sec:ctr-water-lab |
+| $N_\mathrm{e}$ | the number of electrons in a unit volume | @sec:ctr-water-lab |

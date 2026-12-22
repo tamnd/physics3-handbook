@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.88pt" height="130.37pt" viewBox="0 0 301.88 130.37">
 <!-- figure e3-01-edge-fringes from figs/E3/e3-01-edge-fringes.py, function fringes; fig:lit-edge-fringes -->
-<metadata id="m3-figure">{"name": "e3-01-edge-fringes", "source": "figs/E3/e3-01-edge-fringes.py", "function": "fringes", "labels": ["fig:lit-edge-fringes"], "sha256": "efc11e36faf26433401e0076f571499ea502b97f70dbe23ba9ee95f4eba4a9cd", "alt": "A graph of the light behind a straight edge against the distance from the edge of the geometric shadow, from minus 2 to 5 millimetres. A dashed step goes from 0 in the shadow to 1 on the lit side. The solid curve rises smoothly from 0 deep in the shadow, passes 0.25 at the edge, overshoots to 1.37 at 0.98 millimetres, and then swings above and below 1 with closer and smaller fringes."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-edge-fringes", "source": "figs/E3/e3-01-edge-fringes.py", "function": "fringes", "labels": ["fig:lit-edge-fringes"], "sha256": "cd7cd99c2d99a941e1a3acf03658171d2e53ad9ee41f3ff26be1b4e00119cf3b", "alt": "A graph of the light behind a straight edge against the distance from the edge of the geometric shadow, from minus 2 to 5 millimetres. A dashed step goes from 0 in the shadow to 1 on the lit side. The solid curve rises smoothly from 0 deep in the shadow, passes 0.25 at the edge, overshoots to 1.37 at 0.98 millimetres, and then swings above and below 1 with closer and smaller fringes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

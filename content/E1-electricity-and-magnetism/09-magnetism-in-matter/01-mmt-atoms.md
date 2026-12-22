@@ -2,7 +2,7 @@
 title: Atoms as magnets
 ---
 
-In 1820, soon after he heard that a current turns a compass needle, Ampère proposed that a magnet is full of small closed currents, one in each molecule. Nobody then knew what could carry such currents without loss. A century later the electron gave the answer. This section builds the model of an atom as a current loop, computes its moment, and then shows where the model fails.
+When a magnet breaks in two, each half is a whole magnet, with a north end and a south end. When a half breaks, the same happens again. So the source of the magnetism must be spread through the whole piece, in parts too small to see. In 1820 a current was first seen to turn a compass needle. In the years that followed, Ampère proposed what these parts are: small closed currents, one in each molecule. Nobody then knew what could carry such currents without loss. A century later the electron gave the answer. This section builds the model of an atom as a current loop, computes its moment, and then shows where the model fails.
 
 ## The orbit as a current loop
 
@@ -16,7 +16,7 @@ $$ \mathbf{m} = -\frac{e}{2m_\mathrm{e}}\,\mathbf{L} . $$ {#eq:mmt-gyro}
 The minus sign says that the moment points against the angular momentum.
 :::
 
-@fig:mmt-orbit shows the directions. The right-hand rule for the motion of the electron gives $\mathbf{L}$. The right-hand rule for the current, which flows the other way, gives $\mathbf{m}$. The ratio $e/(2m_\mathrm{e}) = \qty{8.79e10}{C/kg}$ is the same for every orbit. So in this model an atom is a magnet because, and only if, its electrons have a net angular momentum.
+@fig:mmt-orbit shows the directions. Curl the fingers of your right hand along the motion of the electron, and the thumb gives $\mathbf{L}$. Curl them along the current, which flows the other way, and the thumb gives $\mathbf{m}$. The ratio $e/(2m_\mathrm{e}) = \qty{8.79e10}{C/kg}$ is the same for every orbit. So in this model an atom is a magnet because, and only if, its electrons have a net angular momentum.
 
 ::: figure fig:mmt-orbit {fig=e1-09-orbit}
 An electron on a circular orbit of radius $r$ round a nucleus. Its velocity $\mathbf{v}$ goes counterclockwise seen from above, so its angular momentum $\mathbf{L}$ points up. The current $I$ goes the other way, and the moment $\mathbf{m}$ points down.
@@ -49,7 +49,7 @@ A current of a milliampere in a loop one tenth of a nanometre across: that is on
 The orbit model is not the whole story. The electron itself has an angular momentum, its spin, of size $\hbar/2$ along any axis on which it is measured, and a moment of almost exactly one Bohr magneton (more exactly $1.00116\,\mu_\mathrm{B}$). For the spin, the ratio of moment to angular momentum is twice the ratio of @eq:mmt-gyro. [Spin]{.idx key="spin"} is not a small ball that turns. A ball with the mass of the electron and the radius $\qty{2.8e-15}{m}$, which is much larger than the upper limit that experiments set on the size of the electron, would need a speed at its surface of about $\qty{5e10}{m/s}$, 170 times the speed of light, to have the angular momentum $\hbar/2$. Q1 Modern Physics treats spin. Here we take it as a fact that the experiment below shows.
 
 ::: experiment xp:mmt-stern-gerlach (The experiment of Stern and Gerlach)
-In 1922 Gerlach and Stern sent a narrow beam of silver atoms from an oven through a magnetic field that was strongly non-uniform: one pole was a sharp edge and the other a flat face with a groove [@gerlach1922]. In such a field an atom with the moment component $m_z$ along the field feels the force $F_z = m_z\,\mathrm{d}B_z/\mathrm{d}z$, because its energy $U = -\mathbf{m}\cdot\mathbf{B}$ (Chapter 7) changes with $z$. If the moments of the atoms pointed in all directions, the values of $m_z$ would fill a range, and the beam would spread into one wide band on the plate. The beam split into two separate traces instead. The moment of a [silver atom]{.idx key="Stern-Gerlach experiment"} along the field has only two values, $+\mu_\mathrm{B}$ and $-\mu_\mathrm{B}$, within the uncertainty of the experiment.
+In 1922 Gerlach and Stern sent a narrow beam of silver atoms from an oven through a magnetic field that was strongly non-uniform: one pole was a sharp edge and the other a flat face with a groove [@gerlach1922]. In such a field an atom with the moment component $m_z$ along the field feels the force $F_z = m_z\,\mathrm{d}B_z/\mathrm{d}z$, because its energy $U = -\mathbf{m}\cdot\mathbf{B}$ (Chapter 7) changes with $z$. If the moments of the atoms pointed in all directions, the values of $m_z$ would fill a range, and the beam would spread into one wide band on the plate. But the beam split into two separate traces. The moment of a [silver atom]{.idx key="Stern-Gerlach experiment"} along the field has only two values, $+\mu_\mathrm{B}$ and $-\mu_\mathrm{B}$, within the uncertainty of the experiment.
 :::
 
 ::: figure fig:mmt-stern-gerlach {fig=e1-09-stern-gerlach width=1}
@@ -76,7 +76,7 @@ The field depends on the loop only through $\mathbf{m}$, so an atom, a coil and 
 (a) The field lines of a small magnet with the moment $\mathbf{m}$ at the centre, from @eq:mmt-dipole-field. At the point $P$, at the distance $r$ and the angle $\theta$ from the axis, the field has the part $B_r$ along $\hat{\mathbf{r}}$ and the part $B_\theta$ across it, drawn to scale; $\mathbf{B}$ is their sum. (b) The exact field of a loop of radius $a$ on its axis and in its middle plane, computed numerically, against the distance on log-log axes. The dashed lines are the dipole fields, two lines of slope $-3$. From $7a$ on, the exact field on the axis is within 3 % of the dipole field.
 :::
 
-The fall as $1/r^3$ is fast. At twice the distance the field is eight times weaker. So the field of a small magnet that is strong at its face is weaker than the field of the Earth, about $\qty{50}{\mu T}$, a few tens of centimetres away. The lab of this chapter uses this fall to measure the moment of a magnet.
+The fall as $1/r^3$ is fast: at twice the distance the field is eight times weaker. A small magnet can have a strong field at its face. A few tens of centimetres away, its field is weaker than that of the Earth, about $\qty{50}{\mu T}$. The lab of this chapter uses this fall to measure the moment of a magnet.
 
 @fig:mmt-loop-bar compares the field lines of a loop and of a bar magnet. Near the source they differ. Near the loop, the lines circle the wire. Near the bar magnet, they come out of its north end and go into its south end, and inside the magnet they run from the south end to the north end, so they close. Far away, the two patterns are the same dipole pattern. @sec:mmt-magnetization shows that this is no accident: a bar magnet is a set of current loops.
 

@@ -2,13 +2,13 @@
 title: Conductors and Gauss's law
 ---
 
-In a metal, some electrons can move freely through the whole body (@sec:chg-conductors). With Gauss's law, this fact tells us where the charge of a conductor sits, what field it makes at its surface, and why a closed metal box keeps out the field of charges outside. In this section a conductor is always in [electrostatic equilibrium]{.idx}: its charges have stopped moving. In a metal this takes much less than a microsecond.
+In 1836 Michael Faraday stood in a large box with metal walls while sparks jumped from its outside. His instruments in the box showed nothing. To explain this we need Gauss's law and one fact about metals: some of their electrons can move freely through the whole body (@sec:chg-conductors). Together they also tell us where the charge of a conductor sits, and what field it makes at its surface. In this section a conductor is always in [electrostatic equilibrium]{.idx}: its charges have stopped moving. In a metal this takes much less than a microsecond.
 
 ## The field inside is zero
 
 Suppose that there is a field at a point inside the metal. The field pushes the free electrons at that point, so they move. Thus while there is a field inside, the charges are not at rest. When they come to rest, the field inside the metal is zero at every point:
 $$ \mathbf{E} = 0 \quad \text{in the material of a conductor in equilibrium.} $$ {#eq:gau-conductor-zero}
-The zero is a sum: the field from outside plus the field of the charges that moved. @fig:gau-conductor-sphere shows this for a metal sphere in a uniform field. The free electrons move against the field to the left side, and they leave the right side positive. They stop when the field of these surface charges cancels the field from outside at every point in the metal. The charges are still in the metal; only their fields cancel (@mis:gau-conductor-empty).
+The zero is a sum: the field from outside plus the field of the charges that moved. @fig:gau-conductor-sphere shows this for a metal sphere in a uniform field. Free electrons move against the field to the left side, and they leave the right side positive. They stop when the field of these surface charges cancels the field from outside at every point in the metal. The charges are still in the metal; only their fields cancel (@mis:gau-conductor-empty).
 
 ::: figure fig:gau-conductor-sphere {fig=e1-03-conductor-sphere width=1}
 A metal sphere of radius $R$ in a uniform field $\mathbf{E}_0$. (a) The field lines, computed from the uniform field and the field of the surface charges. The lines end on the negative charge of the left half and start again on the positive charge of the right half. They meet the surface at right angles. Inside there is no field. (b) The charge per area on the sphere against the angle $\theta$ from the direction of $\mathbf{E}_0$. It is $\sigma = 3\varepsilon_0 E_0\cos\theta$.
@@ -27,7 +27,7 @@ In a metal, the "surface" is a layer about one atom thick. The conductor can sti
 Immediately outside the surface, the field cannot have a part along the surface. That part would push the surface charges along the surface, and they are at rest. So the field immediately outside a conductor is normal to its surface, as the lines of @fig:gau-conductor-sphere show.
 
 ::: derivation der:gau-conductor-surface (The field at the surface of a conductor)
-Take a small pillbox across the surface, with one end face of area $A$ in the air immediately outside and the other in the metal, @fig:gau-conductor-surface (b). The face in the metal has no flux, because the field there is zero. The side has no flux, because it is short, and the field outside is along it. The outer face has the flux $EA$, where $E$ is the normal part of the field. The pillbox encloses the charge $\sigma A$, so $EA = \sigma A/\varepsilon_0$:
+Take a small pillbox across the surface, with one end face of area $A$ in the air immediately outside and the other in the metal, @fig:gau-conductor-surface (b). In the metal the field is zero, so the face there has no flux. The side has none either, because it is short, and the field outside is along it. Only the outer face has a flux, $EA$, where $E$ is the normal part of the field. The pillbox encloses the charge $\sigma A$, so $EA = \sigma A/\varepsilon_0$:
 $$ E = \frac{\sigma}{\varepsilon_0} . $$ {#eq:gau-conductor-surface}
 The field points out of the surface where $\sigma$ is positive, and into it where $\sigma$ is negative.
 :::
@@ -80,7 +80,7 @@ The cut through a long metal rod with a hole off its axis, and a long charged wi
 
 ## The Faraday cage
 
-So a closed metal box is a [shield]{.idx key="shielding"}. The charges outside the box move charges on its outer surface, and these cancel the field of the outside charges in the metal and in the space inside. In 1836 [Faraday]{.idx key="Faraday, Michael"} built a cube with sides of 12 feet, about \qty{3.7}{m}, covered it with copper wire and foil, and stood inside it with electroscopes. Large sparks jumped from its outer surface, and he found no sign of them inside. A closed metal box is now called a **Faraday cage**. The metal body of a car is one: when lightning hits a car, the current goes round the people inside, through the metal body to the ground.
+So a closed metal box is a [shield]{.idx key="shielding"}. The charges outside the box move charges on its outer surface, and these cancel the field of the outside charges in the metal and in the space inside. The box that [Faraday]{.idx key="Faraday, Michael"} built in 1836 was a cube with sides of 12 feet, about \qty{3.7}{m}, covered with copper wire and foil. He stood inside it with electroscopes. Large sparks jumped from its outer surface, and he found no sign of them inside. A closed metal box is now called a **Faraday cage**. The metal body of a car is one: when lightning hits a car, the current goes round the people inside, through the metal body to the ground.
 
 A cage need not be solid metal. A box of wires has holes, and some field goes in through the holes. @fig:gau-faraday-cage shows a cage of long parallel wires in a field across them, computed with the charge on each wire that makes all the wires one conductor. With 12 wires of radius $0.02$ times the radius of the cage, the field at the centre is $0.19$ of the field outside. More wires and thicker wires shield better. [Chapman]{.idx key="Chapman, S. J."}, [Hewett]{.idx key="Hewett, D. P."} and [Trefethen]{.idx key="Trefethen, L. N."} studied such cages in detail [@chapman2015]. They showed that the shielding of a cage of wires improves with the number of wires much more slowly than some books say.
 
@@ -88,7 +88,7 @@ A cage need not be solid metal. A box of wires has holes, and some field goes in
 A cage of long parallel wires seen end on, in a uniform field $\mathbf{E}_0$ across them. The wires are joined and have no net charge; a computer finds the charge of each wire. (a) The field lines for 12 wires. Most lines end on the wires of the left half, and new lines start on the wires of the right half. A few pass through the cage. (b) The field at the centre, as a fraction of $E_0$, against the number $n$ of wires, for wires of radius $r_w$ equal to 0.005 and 0.02 times the radius of the cage. The dot is the cage of (a).
 :::
 
-The field of a radio wave changes direction millions or billions of times each second, but a metal box stops it too, if its holes are much smaller than the wavelength. The door of a microwave oven has a metal mesh with holes of a few millimetres. The waves in the oven have a wavelength of \qty{12}{cm}, so the mesh keeps them in, and you can see through it.
+The field of a radio wave changes direction millions or billions of times each second, but a metal box stops it too, if its holes are much smaller than the wavelength. Look at the door of a microwave oven: it has a metal mesh with holes of a few millimetres. Inside, the waves have a wavelength of \qty{12}{cm}, so the mesh keeps them in, and you can see through it.
 
 ## The ice pail
 

@@ -1,12 +1,12 @@
 ---
 title: Các định lí về trục quay
 source: content/M1-mechanics/08-rotation/03-axis-theorems.md
-source_hash: "9e46592a"
+source_hash: "d3a826ff"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Một vật có mômen quán tính khác nhau đối với mỗi trục. Một cánh cửa quay quanh bản lề, và một con lắc quay quanh một điểm treo ở đầu của nó, không phải quanh tâm. Ta không cần một tích phân mới cho mỗi trục. Hai định lí cho mômen quán tính đối với một trục mới từ các giá trị mà ta đã biết.
+Cầm một cây thước dài ở chính giữa và xoay nhanh qua lại. Sau đó cầm ở một đầu và làm lại như thế. Vẫn là cây thước ấy, nhưng lần thứ hai khó xoay hơn nhiều. Mômen quán tính của một vật đối với mỗi trục một khác. Mà nhiều vật lại không quay quanh tâm của chúng: con lắc quay quanh điểm treo ở một đầu. May là ta không phải tính lại tích phân cho từng trục. Có hai định lí cho ta mômen quán tính đối với một trục mới từ những giá trị đã biết.
 
 ## Định lí trục song song
 
@@ -26,14 +26,14 @@ Tích phân thứ nhất là $I_\mathrm{cm}$, và tích phân cuối là $M$. T�
 :::
 
 ::: lean der:parallel-axis
-Lean kiểm tra phép suy luận này cho một tập hữu hạn các chất điểm $m_i$ tại các vị trí $\mathbf{r}_i$, với tổng khối lượng $M \neq 0$. Một ánh xạ tuyến tính $P$ đưa mỗi độ dời về phần vuông góc với trục của nó. Vậy khoảng cách từ chất điểm $i$ tới trục đi qua điểm $\mathbf{a}$ là $\lVert P(\mathbf{r}_i - \mathbf{a})\rVert$, và $I = \sum_i m_i \lVert P(\mathbf{r}_i - \mathbf{a})\rVert^2$. Lean chứng minh rằng $I = I_\mathrm{cm} + Md^2$, trong đó $d = \lVert P(\mathbf{R} - \mathbf{a})\rVert$ và $\mathbf{R}$ là khối tâm của @def:centre-of-mass. Số hạng ở giữa bằng không vì cùng lí do như ở trên: $\sum_i m_i(\mathbf{r}_i - \mathbf{R}) = \mathbf{0}$. Lean cũng đưa ra định lí cho tenxơ quán tính của một vật rắn của Physlib, từ một định lí của Physlib.
+Lean kiểm tra phép suy luận này cho một tập hữu hạn các chất điểm $m_i$ tại các vị trí $\mathbf{r}_i$, với tổng khối lượng $M \neq 0$. Một ánh xạ tuyến tính $P$ đưa mỗi độ dịch chuyển về phần vuông góc với trục của nó. Vậy khoảng cách từ chất điểm $i$ tới trục đi qua điểm $\mathbf{a}$ là $\lVert P(\mathbf{r}_i - \mathbf{a})\rVert$, và $I = \sum_i m_i \lVert P(\mathbf{r}_i - \mathbf{a})\rVert^2$. Lean chứng minh rằng $I = I_\mathrm{cm} + Md^2$, trong đó $d = \lVert P(\mathbf{R} - \mathbf{a})\rVert$ và $\mathbf{R}$ là khối tâm của @def:centre-of-mass. Số hạng ở giữa bằng không vì cùng lí do như ở trên: $\sum_i m_i(\mathbf{r}_i - \mathbf{R}) = \mathbf{0}$. Lean cũng đưa ra định lí cho tenxơ quán tính của một vật rắn của Physlib, từ một định lí của Physlib.
 :::
 
 ::: figure fig:parallel-axis-proof {fig=m1-08-parallel-axis-proof width=0.95 interactive=parallel-axis-proof}
 (a) Một vật có khối tâm C và một trục thứ hai A ở khoảng cách $d$. Một phần $\mathrm{d}m$ ở vị trí $\mathbf{r}'$ tính từ C và $\mathbf{r}$ tính từ A. (b) Mômen quán tính của một thanh mảnh theo khoảng cách $d$ từ trục đến tâm thanh: đường parabol $I = \tfrac1{12}ML^2 + Md^2$.
 :::
 
-Số hạng $Md^2$ là mômen quán tính của một chất điểm khối lượng $M$ đặt tại khối tâm. Vậy mômen quán tính đối với một trục bất kì có hai phần: phần của chuyển động của khối tâm quanh trục, và phần của chuyển động quanh khối tâm. Phần thứ hai là $I_\mathrm{cm}$, và phần thứ nhất không bao giờ âm. Trong mọi trục song song với nhau, trục đi qua khối tâm cho mômen quán tính nhỏ nhất.
+Số hạng $Md^2$ là mômen quán tính của một chất điểm khối lượng $M$ đặt tại khối tâm. Vậy mômen quán tính đối với một trục bất kì có hai phần. Một phần ứng với chuyển động của khối tâm quanh trục, phần kia ứng với chuyển động quay quanh khối tâm. Phần thứ hai là $I_\mathrm{cm}$, và phần thứ nhất không bao giờ âm. Trong tất cả các trục song song với nhau, trục đi qua khối tâm cho mômen quán tính nhỏ nhất.
 
 ::: pitfall
 Định lí nối một trục đi qua khối tâm với một trục song song. Nó không nối hai trục cùng không đi qua khối tâm. Để đi từ một trục như vậy sang trục kia, hãy đi qua khối tâm: trước hết trừ $Md_1^2$, rồi cộng $Md_2^2$.
@@ -80,7 +80,7 @@ Một tấm phẳng trong mặt phẳng $x$-$y$. Một phần $\mathrm{d}m$ tạ
 $$ I_\text{diameter} = \tfrac12 I_z = \tfrac14 MR^2 . $$
 Với một vành mỏng, các bước tương tự cho $I_\text{diameter} = \tfrac12 MR^2$. Với một tấm hình chữ nhật có cạnh $a$ dọc theo $x$ và cạnh $b$ dọc theo $y$, trục $y$ nhìn tấm như một thanh dài $a$, nên $I_y = \tfrac1{12}Ma^2$. Tương tự, $I_x = \tfrac1{12}Mb^2$, và $I_z = \tfrac1{12}M(a^2 + b^2)$.
 
-Hai định lí cùng nhau cho mômen quán tính đối với nhiều trục chỉ từ một tích phân. @fig:i-depends-on-axis cho thấy một đĩa đối với bốn trục. Mômen quán tính thay đổi tới sáu lần giữa các trục này. Vậy một mômen quán tính luôn gắn với cả vật và trục.
+Dùng cả hai định lí, ta tìm được mômen quán tính đối với nhiều trục chỉ từ một tích phân. @fig:i-depends-on-axis cho thấy một đĩa đối với bốn trục. Mômen quán tính thay đổi tới sáu lần giữa các trục này. Vậy nói đến mômen quán tính là phải nói rõ cả vật lẫn trục.
 
 ::: figure fig:i-depends-on-axis {fig=m1-08-i-depends-on-axis width=0.95}
 Một đĩa khối lượng $M$ và bán kính $R$ đối với bốn trục, với $I$ tính theo đơn vị $MR^2$. Qua tâm và vuông góc với đĩa: $\tfrac12$. Dọc theo một đường kính: $\tfrac14$, theo @thm:perpendicular-axis. Qua vành và vuông góc với đĩa: $\tfrac12 + 1 = \tfrac32$, theo @thm:parallel-axis. Dọc theo một tiếp tuyến trong mặt phẳng của đĩa: $\tfrac14 + 1 = \tfrac54$.

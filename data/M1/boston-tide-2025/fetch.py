@@ -30,7 +30,7 @@ def sha(path):
 def get():
     path = os.path.join(RAW, f"{STATION}-{BEGIN}-{END}.csv")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-data-fetch"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
             f.write(r.read())
     return path

@@ -2,7 +2,7 @@
 title: "Lab: the speed of light from the desk"
 ---
 
-Weber and Kohlrausch found $1/\sqrt{\mu_0\varepsilon_0}$ from one charge measured in two ways. You can find it from two labs of this volume. The foil capacitor of Chapter 5 gave $\varepsilon_0$ from a capacitance, and the coils of Chapter 8 gave $\mu_0$ from a magnetic field or a force. Neither lab used light, and neither measured a speed.
+Weber and Kohlrausch found $1/\sqrt{\mu_0\varepsilon_0}$ from one charge measured in two ways. If you did two labs of this volume, you have measured it too, perhaps without noticing. The foil capacitor of Chapter 5 gave $\varepsilon_0$ from a capacitance, and the coils of Chapter 8 gave $\mu_0$ from a magnetic field or a force. Neither lab used light, and neither measured a speed. Put the two results together, and a speed comes out.
 
 ::: lab lab:mxw-speed-of-light (The speed of light from two desk labs) {kind=home kit=maker}
 *Kit.* Your result for $\varepsilon_0$ from the foil capacitor (@lab:cap-epsilon0) and your result for $\mu_0$ from the field of a coil (@lab:bsv-coil-field) or from the coil balance (@lab:bsv-coil-balance), each with its uncertainty. A calculator. @fig:mxw-lab-setup recalls the two set-ups.
@@ -26,12 +26,12 @@ The two desk labs, drawn as diagrams and not to scale. (a) The foil capacitor of
 
 ## The propagation of the uncertainty
 
-The result depends on the two inputs through powers, $c_\text{lab} = \varepsilon_0^{-1/2}\mu_0^{-1/2}$. For a product of powers, the relative uncertainty of the result is found from the relative uncertainties of the inputs, by the [delta method]{.idx} of statistics (math3:P2, Chapter 2).
+How well do you know this speed? It depends on the two inputs through powers, $c_\text{lab} = \varepsilon_0^{-1/2}\mu_0^{-1/2}$. For a product of powers, the relative uncertainty of the result is found from the relative uncertainties of the inputs, by the [delta method]{.idx} of statistics (math3:P2, Chapter 2).
 
 ::: derivation der:mxw-c-uncertainty (The uncertainty of the speed)
 Take the logarithm: $\ln c_\text{lab} = -\tfrac12\ln\varepsilon_0 - \tfrac12\ln\mu_0$. A small change $\delta\varepsilon_0$ changes $\ln\varepsilon_0$ by $\delta\varepsilon_0/\varepsilon_0$, so it changes $\ln c_\text{lab}$, which is the relative change of $c_\text{lab}$, by $-\tfrac12 u_\varepsilon$. In the same way $\delta\mu_0$ changes it by $-\tfrac12 u_\mu$. The two labs are separate, so their errors are independent, and independent errors add in squares:
 $$ \frac{\delta c_\text{lab}}{c_\text{lab}} = \frac12\sqrt{u_\varepsilon^2 + u_\mu^2} . $$ {#eq:mxw-c-uncertainty}
-The square root halves each relative uncertainty. A speed from two inputs that are each known to 4 percent is known to 2.8 percent.
+The square root halves each relative uncertainty. So the speed is known better than its inputs: two inputs that are each known to 4 percent give it to 2.8 percent.
 :::
 
 ::: lean der:mxw-c-uncertainty
@@ -67,7 +67,7 @@ $$ c_\text{lab} = \qty{3.00(6)e8}{m/s} . $$
 (a) Where the uncertainty of $c_\text{lab}$ comes from: the share of each input, half its relative uncertainty, and the total for each pair of labs. (b) The two lab results for $c$ and the result of Weber and Kohlrausch, with their uncertainties, against the exact value.
 :::
 
-The lab measures a speed from a capacitance and a magnetic force, as Weber and Kohlrausch did. Its meaning changed in 2019. Since 1983 the metre is defined so that $c$ is exact, and since 2019 the elementary charge is exact too (@sec:bsv-parallel-wires). So $\mu_0$ is now measured, and $\varepsilon_0 = 1/(\mu_0 c^2)$ follows from it. Your lab is now a test of the equations of Maxwell, which tie the speed of light to the two constants of the forces, and not a measurement of $c$.
+You found a speed from a capacitance and a magnetic field or force, much as Weber and Kohlrausch found it from a charge. But the meaning of such a lab has changed. Since 1983 the metre is defined so that $c$ is exact, and since 2019 the elementary charge is exact too (@sec:bsv-parallel-wires). So $\mu_0$ is now measured, and $\varepsilon_0 = 1/(\mu_0 c^2)$ follows from it. Your lab is now a test of the equations of Maxwell, which tie the speed of light to the two constants of the forces, and not a measurement of $c$.
 
 ::: check chk:mxw-c-lab
 1. Your $\varepsilon_0$ has an uncertainty of 6 percent and your $\mu_0$ one of 2 percent. What is the uncertainty of $c_\text{lab}$?

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/exercises.md
-source_hash: "3a845951"
+source_hash: "e0cd4ab8"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,4 +58,46 @@ Hàm của @exr:ctr-read-poles. (a) Các đường mức $|f| = 0{,}5$, $1$, $2$
 Một vạch có nửa bề rộng $a$ nằm tại $x = b$. (a) Với $k > 0$, chứng tỏ rằng
 $$ \int_{-\infty}^{\infty}\frac{\cos kx}{(x - b)^2 + a^2}\,\mathrm{d}x = \frac{\pi}{a}\,e^{-ka}\cos kb , \qquad \int_{-\infty}^{\infty}\frac{\sin kx}{(x - b)^2 + a^2}\,\mathrm{d}x = \frac{\pi}{a}\,e^{-ka}\sin kb . $$
 (b) Tính cả hai với $a = 0{,}5$, $b = 2$ và $k = 1$. (c) Giải thích vì sao tích phân thứ nhất âm mặc dù vạch dương ở mọi nơi.
+:::
+
+## Đáp ứng và tán sắc
+
+::: exercise exr:ctr-bell-poles {level=1 kind=estimation}
+Một cái chuông ngân ở \qty{440}{Hz}, và âm của nó tắt còn một nửa sau \qty{2.0}{s}. (a) Ước lượng vị trí các cực điểm của đáp ứng của nó, và khoảng cách của chúng tới trục thực so với khoảng cách tới $0$. (b) Ước lượng bề rộng, tính bằng \unit{Hz}, của đỉnh của $\chi''$ quanh \qty{440}{Hz}, tức khoảng giữa các tần số tại đó $\chi''$ bằng một nửa giá trị đỉnh.
+:::
+
+::: exercise exr:ctr-overdamped-kick {level=1 kind=computation}
+Vật của @ex:ctr-kick, khối lượng \qty{0.50}{kg} gắn vào một lò xo \qty{12.5}{N/m}, nằm trong dầu đặc làm cho $\gamma = \qty{13}{s^{-1}}$, và nhận cùng cú hích \qty{0.10}{N s}. (a) Tìm các cực điểm của đáp ứng của nó. (b) Tìm chuyển động của nó bằng @eq:ctr-g-from-chi và các thặng dư. (c) Tìm thời điểm nó đạt $x$ lớn nhất, và nó đi được bao xa.
+:::
+
+::: exercise exr:ctr-debye {level=2 kind=derivation}
+Trong một chất lỏng gồm các phân tử phân cực, như nước trong vùng vi sóng, độ phân cực hồi phục về phía trường với một hằng số thời gian $\tau$, và đáp ứng là $\chi(\omega) = \chi_0/(1 + i\omega\tau)$ (@fig:ctr-exr-debye). (a) Tìm cực điểm của nó, và nói vì sao đáp ứng là nhân quả. (b) Tìm $G(t)$ bằng @eq:ctr-g-from-chi. Vì sao cận của @sec:ctr-residues không loại bỏ được nửa đường tròn ở đây, và cái gì loại bỏ nó? (c) Tìm $\chi'$ và $\chi''$, và kiểm tra hệ thức @eq:ctr-kk-even tại $\omega = 0$.
+:::
+
+::: figure fig:ctr-exr-debye {fig=f4-02-exr-debye width=1}
+Đáp ứng hồi phục của @exr:ctr-debye. (a) Cực điểm duy nhất của nó trên trục ảo của mặt phẳng của $\omega\tau$ phức (chấm), với nửa mặt phẳng dưới được tô. (b) $\chi'/\chi_0$ (màu mực) và $\chi''/\chi_0$ (màu nhấn) theo $\omega\tau$ trên thang lôgarit từ $0{,}01$ tới $100$.
+:::
+
+::: exercise exr:ctr-acausal {level=2 kind=derivation}
+Một sinh viên viết đáp ứng của dao động tử là $\tilde\chi(\omega) = 1/\bigl(m(\omega_0^2 - \omega^2 - 2i\gamma\omega)\bigr)$, với dấu của số hạng tắt dần bị đổi. (a) Tìm các cực điểm của $\tilde\chi$, với $\gamma < \omega_0$. (b) Tính $\tilde G(t)$ từ @eq:ctr-g-from-chi với $t > 0$ và với $t < 0$. (c) So sánh $\tilde G$ với @eq:ctr-kick-response, và nói $\tilde\chi$ sai ở đâu và công thức của sinh viên sẽ đúng ở đâu.
+:::
+
+::: exercise exr:ctr-glass-lines {level=2 kind=computation}
+Một thủy tinh mẫu có hai vạch hấp thụ hẹp, một trong tử ngoại tại bước sóng $\lambda_1 = \qty{0.10}{\mu m}$ và một trong hồng ngoại tại $\lambda_2 = \qty{10.0}{\mu m}$ (@fig:ctr-exr-glass). (a) Chứng tỏ từ @eq:ctr-narrow-line rằng một vạch hẹp tại $\omega_j$ thêm $b_j\lambda^2/(\lambda^2 - \lambda_j^2)$ vào $\chi'$, với $b_j = 2S_j/(\pi\omega_j^2)$. (b) Với $b_1 = 1{,}25$ và $b_2 = 1{,}00$, và $n^2 = 1 + \chi'$ ở xa các vạch, tính $n$ tại \qty{0.400}{\mu m}, \qty{0.589}{\mu m} và \qty{0.700}{\mu m}. (c) Vạch nào làm $n$ trong vùng lam lớn hơn trong vùng đỏ? Cho phần của mỗi vạch trong $n^2(\qty{0.400}{\mu m}) - n^2(\qty{0.700}{\mu m})$.
+:::
+
+::: figure fig:ctr-exr-glass {fig=f4-02-exr-glass width=0.8}
+Thủy tinh mẫu của @exr:ctr-glass-lines: chiết suất $n$ của nó theo bước sóng từ \qty{0.2}{\mu m} tới \qty{5}{\mu m} trên thang lôgarit (màu mực), với vùng khả kiến được tô; vạch tử ngoại nằm ngoài hình về bên trái và vạch hồng ngoại nằm ngoài hình về bên phải.
+:::
+
+::: exercise exr:ctr-xray-index {level=2 kind=computation}
+Câu hỏi của Kronig năm 1926 là chiết suất của vật chất đối với tia X. Ở xa phía trên mọi vạch của một vật liệu, mỗi electron chuyển động như một electron tự do, và $n = 1 - \omega_\mathrm{p}^2/(2\omega^2)$ với $\omega_\mathrm{p}^2 = N_\mathrm{e}e^2/(\varepsilon_0 m_\mathrm{e})$. (a) Tìm $N_\mathrm{e}$ của nước, với \qty{997}{kg/m^3}, \qty{18.015}{g/mol} và 10 electron trong mỗi phân tử, và $\hbar\omega_\mathrm{p}$ tính bằng \unit{eV}. (b) Tìm $1 - n$ với tia X \qty{10}{keV}. (c) Tia X gặp một mặt nước phẳng dưới một góc sượt $\theta$ nhỏ hơn góc $\theta_\mathrm{c}$ với $\cos\theta_\mathrm{c} = n$ thì bị phản xạ toàn phần. Tìm $\theta_\mathrm{c}$.
+:::
+
+::: exercise exr:ctr-lab-prism {level=2 kind=data}
+Một lăng kính thủy tinh rỗng có góc đỉnh \qty{60}{°} được đổ đầy nước. Ở độ lệch cực tiểu, một tia rời lăng kính bị lệch một góc $D = 2\arcsin\bigl(n\sin 30^\circ\bigr) - 60^\circ$. (a) Dùng các chiết suất mà hệ thức trừ của @lab:ctr-water-index cho tại \qty{0.400}{\mu m} và \qty{0.700}{\mu m} để tìm $D$ với ánh sáng tím và ánh sáng đỏ, và góc giữa chúng. (b) Làm lại với các chiết suất của bảng. (c) Phép tính Kramers-Kronig cho được bao nhiêu phần của độ xòe các màu đo được?
+:::
+
+::: exercise exr:ctr-sum-rule-residues {level=3 kind=derivation}
+Với dao động tử của @eq:ctr-oscillator-response có $\gamma < \omega_0$, chứng tỏ bằng thặng dư rằng $\int_0^\infty\omega\chi''(\omega)\,\mathrm{d}\omega = \pi/(2m)$ với mọi $\gamma$, đó là quy tắc tổng @eq:ctr-sum-rule với $1/m$ thay cho $\omega_\mathrm{p}^2$. Sau đó kiểm tra giới hạn ở $\omega$ lớn của $\chi$ mà quy tắc cần.
 :::

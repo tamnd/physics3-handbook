@@ -34,7 +34,7 @@ The reactance $X_L = \omega L$ of a coil of $\qty{10}{mH}$ and $X_C = 1/(\omega 
 
 ## Phasors
 
-A signal $A\cos(\omega t + \varphi)$ has two numbers, the amplitude $A$ and the phase $\varphi$, since all the signals of a circuit share the frequency of the source. A complex number holds two numbers too. With $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chapter 16),
+In a series circuit you must add three voltages that peak at different moments, and a sum of shifted cosines is slow work. There is a shorter way. All the signals of the circuit share the frequency of the source, so a signal $A\cos(\omega t + \varphi)$ needs only two numbers, the amplitude $A$ and the phase $\varphi$. A complex number holds two numbers too. With $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chapter 16),
 $$ A\cos(\omega t + \varphi) = \mathrm{Re}\left[A e^{i\varphi}\,e^{i\omega t}\right] . $$ {#eq:lac-phasor}
 The complex number $Ae^{i\varphi}$ is the **phasor** of the signal. Draw it as an arrow of length $A$ at the angle $\varphi$, and let the arrow turn at the rate $\omega$: its shadow on the real axis is the signal, @fig:lac-phasors (a). We write the phasor of a current as $\hat{I}$ and of a voltage as $\hat{V}$.
 
@@ -91,7 +91,7 @@ $$ |Z| = \sqrt{R^2 + X^2} \ge \sqrt{R^2} = R , $$
 with equality exactly when $X = 0$. So @eq:lac-i0 gives $I_0 = V_0/|Z| \le V_0/R$, again with equality exactly when $X = 0$. Multiply $\omega L = 1/(\omega C)$ by $\omega/L$. Then $\omega^2 = 1/(LC)$, and its only positive root is $\omega_0 = 1/\sqrt{LC}$.
 :::
 
-The large response of a system driven at its own frequency is called resonance, and in a circuit it is **electrical resonance**. At resonance the voltages of the coil and the capacitor cancel, $Z = R$, the current is $V_0/R$, and it is in step with the source. The voltage of the capacitor then has the amplitude
+Push a child on a swing in time with the swing, and small pushes build up a large motion. The large response of a system driven at its own frequency is called resonance, and in a circuit it is **electrical resonance**. At resonance the voltages of the coil and the capacitor cancel, $Z = R$, the current is $V_0/R$, and it is in step with the source. The voltage of the capacitor then has the amplitude
 $$ V_{C} = \frac{I_0}{\omega_0C} = \frac{V_0}{R}\,\omega_0L = QV_0 , $$ {#eq:lac-vc-res}
 with $Q = \omega_0L/R$ from @eq:lac-q. A circuit with $Q = 100$ has a hundred times the voltage of the source across its capacitor.
 

@@ -2,8 +2,9 @@
 
 (a) The integrand cos(2x)/(x^2 + 1) (accent) inside its envelope +-1/(x^2 + 1) (dashed) for -6 <= x <= 6. (b) The
 residue result I(k) = pi e^-|k| (ink) against k from 0 to 3.2, and the trapezoid sums of the integrand from -2000
-to 2000 with the step 0.01 at k = 0, 0.5, ..., 3 (dots). They agree with pi e^-k to 1e-6 for k >= 0.5, and at k = 2
-both give 0.425168 (asserted); at k = 0 the sum is 3.140593, short of pi by the tails beyond +-2000, which carry 2/2000.
+to 2000 with the step 0.01 at k from 0 to 3 in steps of 0.5 (dots). They agree with pi e^-k to 1e-6 for k >= 0.5,
+and at k = 2 both give 0.425168 (asserted); at k = 0 the sum is 3.140593, short of pi by the tails beyond +-2000,
+which carry 2/2000.
 """
 
 import math

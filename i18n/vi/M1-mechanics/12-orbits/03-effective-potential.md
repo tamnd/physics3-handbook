@@ -1,12 +1,12 @@
 ---
 title: Thế năng hiệu dụng
 source: content/M1-mechanics/12-orbits/03-effective-potential.md
-source_hash: "0878564a"
+source_hash: "bf651287"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Quỹ đạo nằm trong một mặt phẳng, nên nó có hai tọa độ, $r$ và $\theta$. Động lượng góc quyết định $\theta$ thay đổi nhanh đến mức nào tại mỗi $r$. Còn lại một tọa độ, $r$, và một phương trình cho nó. Mục này dùng năng lượng để biến phương trình đó thành một chuyển động một chiều, trong một thế năng mà bạn có thể vẽ ra. Từ hình vẽ, bạn đọc được vật quay lui ở đâu, nó bị giữ lại hay thoát ra xa, và những quỹ đạo nào là đường tròn.
+Suốt mấy chục năm, sao chổi Halley rơi về phía Mặt Trời, mỗi lúc một nhanh. Nó không đâm vào Mặt Trời. Nó vòng qua, bay ra xa, rồi ở rất xa nó quay lui để rơi lần nữa. Ta muốn biết điều gì làm nó quay lui ở cả hai đầu. Trong mặt phẳng quỹ đạo, nó có hai tọa độ, $r$ và $\theta$, và động lượng góc quyết định $\theta$ thay đổi nhanh đến mức nào tại mỗi $r$. Còn lại một tọa độ, $r$, và một phương trình cho nó. Nhờ năng lượng, ta biến phương trình này thành một chuyển động một chiều, trong một thế năng mà bạn có thể vẽ ra. Nhìn hình vẽ, bạn biết được vật quay lui ở đâu, nó bị giữ lại hay thoát ra xa, và những quỹ đạo nào là đường tròn.
 
 ## Năng lượng của quỹ đạo {#sec:orbit-energy}
 
@@ -18,7 +18,7 @@ $$ \frac{\mathrm{d}E}{\mathrm{d}t} = m\,\mathbf{v} \cdot \dot{\mathbf{v}} + \fra
 Theo @eq:kepler-force, $m\dot{\mathbf{v}} = -(GMm/r^3)\,\mathbf{r}$, và hai số hạng triệt tiêu nhau. Vậy $\mathrm{d}E/\mathrm{d}t = 0$ và $E$ không đổi.
 :::
 
-Bây giờ hãy tách động năng thành phần xuyên tâm và phần ngang theo @eq:polar-velocity: $v^2 = \dot r^2 + r^2\dot\theta^2$. Phần ngang được xác định bởi động lượng góc, vì $r\dot\theta = L/(mr)$ theo @eq:L-polar.
+Bây giờ hãy tách động năng thành phần xuyên tâm và phần ngang theo @eq:polar-velocity: $v^2 = \dot r^2 + r^2\dot\theta^2$. Phần ngang được xác định bởi động lượng góc, vì $r\dot\theta = L/(mr)$ theo @eq:l-polar.
 
 ::: derivation der:effective-potential (Phương trình năng lượng theo phương xuyên tâm)
 Thay $v^2 = \dot r^2 + r^2\dot\theta^2$ và $r^2\dot\theta^2 = L^2/(m^2r^2)$ vào @eq:orbit-energy:
@@ -26,12 +26,12 @@ $$ E = \frac12 m\dot r^2 + \frac{L^2}{2mr^2} - \frac{GMm}{r}. $$ {#eq:radial-ene
 Góc $\theta$ đã biến mất. Còn lại các hằng số $E$ và $L$, và biến duy nhất là $r$.
 :::
 
-@eq:radial-energy có dạng năng lượng của một hạt trên một đường thẳng, $\tfrac12 m\dot r^2 + U_\text{eff}(r)$, với thế năng
+@eq:radial-energy có dạng năng lượng của một chất điểm trên một đường thẳng, $\tfrac12 m\dot r^2 + U_\text{eff}(r)$, với thế năng
 $$ U_\text{eff}(r) = \frac{L^2}{2mr^2} - \frac{GMm}{r}. $$ {#eq:effective-potential}
-Đây là **thế năng hiệu dụng** của quỹ đạo. Nó có hai số hạng. Số hạng thứ hai là lực hút của hấp dẫn. Số hạng thứ nhất là động năng của chuyển động quanh tâm, viết thành hàm của $r$ khi $L$ cố định. Khi $r \to 0$, nó tăng theo $1/r^2$, nhanh hơn số hạng thứ hai giảm theo $-1/r$. Vì vậy $U_\text{eff}$ vượt lên trên mọi năng lượng $E$, và một vật có $L \ne 0$ không thể đến được tâm. Ta gọi số hạng thứ nhất là hàng rào động lượng góc. @fig:effective-potential vẽ hai số hạng và tổng của chúng.
+Đây là **thế năng hiệu dụng** của quỹ đạo. Số hạng thứ hai của nó là thế năng hấp dẫn, ứng với lực kéo vật vào trong. Số hạng thứ nhất là động năng của chuyển động quanh tâm, viết thành hàm của $r$ khi $L$ cố định. Khi $r \to 0$, nó tăng theo $1/r^2$, nhanh hơn số hạng thứ hai giảm theo $-1/r$. Vì vậy $U_\text{eff}$ vượt lên trên mọi năng lượng $E$, và một vật có $L \ne 0$ không thể đến được tâm. Nhờ vậy sao chổi không rơi vào Mặt Trời. Ta gọi số hạng thứ nhất là hàng rào động lượng góc. @fig:effective-potential vẽ hai số hạng và tổng của chúng.
 
 ::: figure fig:effective-potential {fig=m1-12-effective-potential width=0.85 interactive=effective-potential alt="Đồ thị năng lượng theo khoảng cách r. Một đường cong liền, thế năng hiệu dụng, giảm nhanh từ phía trên, đạt cực tiểu tại r0 rồi tăng chậm về không. Hai đường cong nét đứt cho các thành phần của nó: một thành phần dương tăng lớn gần r = 0 và một thành phần âm. Bốn đường nằm ngang cho các mức năng lượng: một mức dương cắt đường cong một lần, đường không cắt nó một lần, một mức âm cắt nó hai lần tại r_p và r_a, và đường đi qua cực tiểu."}
-Thế năng hiệu dụng $U_\text{eff}$ (nét liền) là tổng của hàng rào $L^2/(2mr^2)$ và lực hút $-GMm/r$ (nét đứt). Bốn mức năng lượng cho bốn loại quỹ đạo. Với $E > 0$ và $E = 0$, vật có một điểm quay lui và đi ra xa vô cùng. Với $E_\text{min} < E < 0$, nó chuyển động giữa hai điểm quay lui $r_p$ và $r_a$. Với $E = E_\text{min}$, nó luôn ở $r_0$, trên một đường tròn. Trên trang web, bạn kéo đường năng lượng và chọn $L$; các điểm quay lui di chuyển, và một hình thứ hai vẽ quỹ đạo.
+Thế năng hiệu dụng $U_\text{eff}$ (nét liền) là tổng của hàng rào $L^2/(2mr^2)$ và thế năng hút $-GMm/r$ (nét đứt). Bốn mức năng lượng cho bốn loại quỹ đạo. Với $E > 0$ và $E = 0$, vật có một điểm quay lui và đi ra xa vô cùng. Với $E_\text{min} < E < 0$, nó chuyển động giữa hai điểm quay lui $r_p$ và $r_a$. Với $E = E_\text{min}$, nó luôn ở $r_0$, trên một đường tròn. Trên trang web, bạn kéo đường năng lượng và chọn $L$; các điểm quay lui di chuyển, và một hình thứ hai vẽ quỹ đạo.
 :::
 
 ::: lean der:effective-potential
@@ -42,7 +42,7 @@ Lean kiểm tra @eq:radial-energy cho một đơn vị khối lượng: với $h
 
 Hãy đọc @eq:radial-energy dưới dạng $\tfrac12 m\dot r^2 = E - U_\text{eff}(r)$. Vế trái không bao giờ âm, nên vật chỉ có thể ở những chỗ có $U_\text{eff}(r) \le E$. Tại chỗ $U_\text{eff}(r) = E$, tốc độ xuyên tâm $\dot r$ bằng không, và $r$ thôi tăng hoặc thôi giảm: đó là các điểm quay lui. Vật không dừng lại ở đó. Nó vẫn chuyển động quanh tâm với tốc độ theo phương ngang $L/(mr)$. Nhân $U_\text{eff}(r) = E$ với $r^2$ để được một phương trình bậc hai cho các điểm quay lui:
 $$ E r^2 + GMm\,r - \frac{L^2}{2m} = 0. $$ {#eq:turning-points}
-Hình vẽ cho bạn biết các loại chuyển động trước khi bạn giải phương trình.
+Trước khi giải phương trình, hãy nhìn hình vẽ. Nó đã cho bạn biết các loại chuyển động.
 
 - $E > 0$. Đường năng lượng cắt $U_\text{eff}$ một lần. Vật đi vào từ rất xa, quay lui ở khoảng cách nhỏ nhất rồi lại đi ra. Nó không bị giữ lại.
 - $E = 0$. Như trên, nhưng vật đến vô cùng với tốc độ bằng không. Đây là ranh giới giữa bị giữ lại và không bị giữ lại.
@@ -55,7 +55,7 @@ $$ r \le \frac{GMm}{-E}. $$ {#eq:bound-orbit}
 Một vật có năng lượng âm không bao giờ đi xa tâm hơn khoảng cách này.
 :::
 
-Với một quỹ đạo có $L \ne 0$, giới hạn trong @eq:bound-orbit không đạt được, vì số hạng hàng rào cộng thêm vào năng lượng. Nó đạt được khi $L = 0$: một vật rơi thẳng xuống từ trạng thái nghỉ tại $r$ có $E = -GMm/r$. @fig:radial-motion vẽ một [quỹ đạo liên kết]{.idx key="quỹ đạo!liên kết"} dưới dạng một chuyển động theo $r$: nó dao động giữa $r_p$ và $r_a$ một lần trong mỗi vòng quanh tâm, nhanh ở gần $r_p$ và chậm ở gần $r_a$.
+Một quỹ đạo có $L \ne 0$ không bao giờ đạt đến giới hạn trong @eq:bound-orbit, vì số hạng hàng rào cộng thêm vào năng lượng. Một vật có $L = 0$ thì đạt được: nếu rơi thẳng xuống từ trạng thái nghỉ tại $r$, nó có $E = -GMm/r$. @fig:radial-motion vẽ một [quỹ đạo liên kết]{.idx key="quỹ đạo!liên kết"} dưới dạng một chuyển động theo $r$: nó dao động giữa $r_p$ và $r_a$ một lần trong mỗi vòng quanh tâm, nhanh ở gần $r_p$ và chậm ở gần $r_a$.
 
 ::: figure fig:radial-motion {fig=m1-12-radial-motion width=0.9 alt="Hai hình. Bên trái: đồ thị r theo t, một sóng nằm giữa hai đường nét đứt r_p và r_a; các chỗ trũng của nó nhọn và các đỉnh của nó rộng. Bên phải: một elip nằm giữa hai đường tròn nét đứt có tâm tại vật hút, chạm đường tròn trong tại một điểm và đường tròn ngoài tại điểm đối diện."}
 Một quỹ đạo liên kết với $e = 0{,}5$. (a) Khoảng cách $r$ theo thời gian $t$ trong hai chu kì $T$. Nó dao động giữa hai điểm quay lui $r_p$ và $r_a$, với những chỗ trũng nhọn tại $r_p$, nơi vật chuyển động nhanh, và những đỉnh rộng tại $r_a$. (b) Cũng quỹ đạo đó trong mặt phẳng. Nó nằm trong vành khăn giữa hai đường tròn bán kính $r_p$ và $r_a$, và chạm mỗi đường tròn một lần trong mỗi vòng.
@@ -70,7 +70,7 @@ tức là $2{,}7380 \times 10^7\ \mathrm{J/kg} - 4{,}9825 \times 10^7\ \mathrm{J
 
 Chia @eq:turning-points cho $m$ và giải phương trình bậc hai:
 $$ r = \frac{-GM_\oplus \pm \sqrt{(GM_\oplus)^2 + 2(E/m)(L/m)^2}}{2E/m}. $$
-Hai số hạng dưới dấu căn gần triệt tiêu nhau, nên hãy giữ năm chữ số trong $E/m$ và $L/m$. Căn bậc hai bằng $7{,}938 \times 10^{13}\ \mathrm{m^3/s^2}$, và hai nghiệm là $r_p = 7111\ \mathrm{km}$ và $r_a = 10\,648\ \mathrm{km}$. Các độ cao là $733\ \mathrm{km}$ và $4270\ \mathrm{km}$. Vệ tinh không bao giờ xuống thấp hơn 733 km, nơi không khí loãng, nên lực cản lên nó nhỏ.
+Dưới dấu căn, hai số hạng gần triệt tiêu nhau, nên hãy giữ năm chữ số trong $E/m$ và $L/m$. Căn bậc hai bằng $7{,}938 \times 10^{13}\ \mathrm{m^3/s^2}$, và hai nghiệm là $r_p = 7111\ \mathrm{km}$ và $r_a = 10\,648\ \mathrm{km}$. So với mặt đất, đó là độ cao $733\ \mathrm{km}$ và $4270\ \mathrm{km}$. Vệ tinh không bao giờ xuống thấp hơn 733 km, nơi không khí loãng, nên lực cản lên nó nhỏ.
 
 Để kiểm tra, @eq:bound-orbit cho $r \le GM_\oplus/(-E/m) = 17\,759\ \mathrm{km}$, đúng bằng $r_p + r_a$, như phải thế: tổng hai nghiệm của phương trình bậc hai là $-GMm/E$.
 :::
@@ -86,7 +86,7 @@ Giản đồ lực của một vật khối lượng $m$ trên quỹ đạo trò
 :::
 
 ::: derivation der:circular-orbit (Quỹ đạo tròn)
-Trên một đường tròn bán kính $R$, định luật II Newton theo $\hat{\mathbf{r}}$, cùng với @eq:kepler-force, có dạng $-mR\omega^2 = -GMm/R^2$. Khối lượng $m$ triệt tiêu:
+Trên một đường tròn bán kính $R$, định luật 2 Newton theo $\hat{\mathbf{r}}$, cùng với @eq:kepler-force, có dạng $-mR\omega^2 = -GMm/R^2$. Khối lượng $m$ triệt tiêu:
 $$ \omega^2 R^3 = GM. $$ {#eq:circular-omega}
 Chu kì là $T = 2\pi/\omega$, nên $\omega^2 = 4\pi^2/T^2$ và
 $$ T^2 = \frac{4\pi^2 R^3}{GM}. $$ {#eq:circular-period}
@@ -100,9 +100,9 @@ $$ v_c = \sqrt{\frac{GM}{R}}. $$ {#eq:circular-speed}
 
 Ở mặt đất, tốc độ quỹ đạo tròn là $\sqrt{GM_\oplus/R_\oplus} = 7{,}905\ \mathrm{km/s}$, tốc độ vũ trụ cấp I. Ở độ cao 300 km, nó bằng 7,726 km/s, và chu kì là 90,5 phút. Năng lượng của một quỹ đạo tròn là $E_\text{min} = U_\text{eff}(r_0) = \tfrac12 m v_c^2 - GMm/r_0 = -GMm/(2r_0)$: động năng có độ lớn bằng một nửa độ lớn của thế năng.
 
-Đường tròn có ổn định không? Hãy cho vật một cú đẩy nhỏ theo phương xuyên tâm. Giếng thế trong @fig:effective-potential có cực tiểu tại $r_0$, nên vật lăn trở lại và dao động quanh $r_0$, như một viên bi trong cái bát. Đường tròn là ổn định. Độ cong của đáy giếng cho tần số của dao động xuyên tâm. Lấy đạo hàm $U_\text{eff}$ hai lần và dùng $L^2 = GMm^2r_0$:
+Đường tròn có ổn định không? Hãy cho vật một cú đẩy nhỏ theo phương xuyên tâm. Khi đó đường năng lượng của nó nằm cao hơn một chút so với đáy giếng thế trong @fig:effective-potential. Vậy $r$ dao động quanh $r_0$, như một viên bi trong cái bát. Đường tròn là ổn định. Độ cong của đáy giếng cho biết $r$ dao động nhanh đến mức nào. Lấy đạo hàm $U_\text{eff}$ hai lần và dùng $L^2 = GMm^2r_0$:
 $$ U_\text{eff}''(r_0) = \frac{3L^2}{mr_0^4} - \frac{2GMm}{r_0^3} = \frac{GMm}{r_0^3}. $$
-Một vật khối lượng $m$ trong một giếng có độ cong $U''$ dao động với tần số góc $\kappa$, trong đó $\kappa^2 = U''/m$ (Chương 6), nên $\kappa^2 = GM/r_0^3 = \omega^2$. Dao động xuyên tâm có cùng chu kì với chuyển động trên quỹ đạo. Mỗi vòng, vật ở gần tâm nhất một lần, tại cùng một góc, nên quỹ đạo bị nhiễu nhẹ vẫn khép kín. Đó là dấu hiệu đầu tiên của đường elip. Với một lực giảm nhanh hơn hoặc chậm hơn $1/r^2$ một chút, hai chu kì khác nhau một chút, và điểm gần tâm nhất dịch đi một chút sau mỗi vòng. Mục 12.4 vẽ một quỹ đạo như vậy trong @fig:precession.
+Một vật khối lượng $m$ trong một giếng có độ cong $U''$ dao động với tần số góc $\kappa$, trong đó $\kappa^2 = U''/m$ (Chương 6), nên $\kappa^2 = GM/r_0^3 = \omega^2$. Vậy $r$ giảm rồi tăng trở lại một lần trong đúng thời gian của một vòng. Mỗi vòng, vật ở gần tâm nhất một lần, tại cùng một góc, và quỹ đạo bị nhiễu nhẹ vẫn khép kín. Đó là dấu hiệu đầu tiên của đường elip. Với một lực giảm nhanh hơn hoặc chậm hơn $1/r^2$ một chút, hai chu kì khác nhau một chút, và điểm gần tâm nhất dịch đi một chút sau mỗi vòng. Mục 12.4 vẽ một quỹ đạo như vậy trong @fig:precession.
 
 @fig:ueff-family cho thấy giếng thế phụ thuộc vào $L$ như thế nào. Với động lượng góc lớn hơn, hàng rào đẩy cực tiểu ra một $r_0$ lớn hơn và làm giếng nông hơn. Với $L = 0$ không có hàng rào và không có giếng: vật rơi vào tâm.
 

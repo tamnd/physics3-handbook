@@ -1,0 +1,10 @@
+key: kramers1927
+type: inproceedings
+authors: [H. A. Kramers]
+title: La diffusion de la lumière par les atomes
+booktitle: Atti del Congresso Internazionale dei Fisici, Como, settembre 1927
+volume: 2
+year: 1927
+pages: "545-557"
+open: false
+note: Kramers's talk at the Volta congress in Como, in French, where he derives the index of a medium from its absorption at all frequencies. F4 Chapter 2 cites it for the history of the Kramers-Kronig relations.

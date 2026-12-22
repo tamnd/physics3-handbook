@@ -18,7 +18,7 @@ Could there be a third kind? If there were, some new strip would repel both T an
 
 ## The name and the signs
 
-The property that causes these pushes and pulls is the electric charge, or charge for short. [Benjamin Franklin]{.idx key="Franklin, Benjamin"} called the two kinds positive and negative [@purcell2013, Chapter 1]. The signs are not only names: when you put equal amounts of the two kinds on one body, their effects cancel and the body acts as if it had no charge. A plus and a minus that cancel are the right way to count that.
+The property that causes these pushes and pulls is the electric charge, or charge for short. [Benjamin Franklin]{.idx key="Franklin, Benjamin"} called the two kinds positive and negative [@purcell2013, Chapter 1]. The signs are not only names: when you put equal amounts of the two kinds on one body, their effects cancel and the body acts as if it had no charge. Numbers with a plus and a minus sign do the same when you add them.
 
 ::: definition def:chg-charge (Electric charge)
 The **electric charge** $q$ of a body is the property that causes electric forces between bodies. It is positive or negative. Two charges of the same sign repel each other, and two charges of opposite signs attract each other. A body with equal amounts of positive and negative charge is *neutral*: its total charge is zero. The SI unit of charge is the [coulomb]{.idx} (C).
@@ -30,7 +30,7 @@ The coulomb is a large charge for a rubbed object. A balloon rubbed on hair carr
 
 ## The triboelectric series
 
-Rubbing, or even firm contact and separation, of two different materials leaves one of them positive and the other negative. This is the **triboelectric effect** (from the Greek *tribein*, to rub). The tape strips charge in the same way: the glue of the top strip touches the back of the bottom strip, and the two leave with opposite charges.
+You never rubbed the tape, and still it was charged. Firm contact and separation are enough: of two different materials, one is left positive and the other negative. In the tape pair, the glue of the top strip touches the back of the bottom strip, and the two leave with opposite charges. Rubbing does the same. This is the **triboelectric effect** (from the Greek *tribein*, to rub).
 
 Experimenters list materials in a [triboelectric series]{.idx}, @fig:chg-triboelectric. When two materials touch and separate, the one higher in the list usually takes the positive charge. Use the series with care. Small changes in the surface, the humidity and the way you rub can change the order of two neighbours, and two pieces of the same material can charge each other. The physics of [contact charging]{.idx key="charging!by contact"} is still an open question [@lacks2019].
 
@@ -42,7 +42,7 @@ A triboelectric series. When two materials touch and separate, the one higher in
 
 All ordinary matter is made of atoms. Each atom has a small nucleus with positive charge and a cloud of negative electrons around it. In a neutral atom the charges of the electrons and of the nucleus cancel. The nucleus holds more than 99.9 percent of the mass of the atom, and it sits at the centre of the atom, held in place by the other atoms of the solid. The outer electrons are on the surface of the atom, and a few of them can move to another body when two surfaces touch.
 
-So when you rub a balloon on your hair, electrons move from your hair to the rubber, @fig:chg-atom-rub. The balloon gains electrons and becomes negative. Your hair loses the same number of electrons and becomes positive. Rubbing makes no charge. It moves charge that was there before, as @sec:chg-conservation shows in the strict form. A positive body is a body that lacks some electrons, and a negative body has some extra electrons.
+So when you rub a balloon on your hair, electrons move from your hair to the rubber, @fig:chg-atom-rub. The balloon gains electrons and becomes negative. Your hair loses the same number of electrons and becomes positive. Rubbing makes no charge. It moves charge that was there before, as @sec:chg-conservation shows in the strict form. A positive body is a body that lacks some electrons, and a negative body has some extra electrons. This is the picture that we use in this book. For two insulators, ions and tiny bits of the material can also cross and carry charge, and how much each of them does is part of the open question above [@lacks2019].
 
 ::: figure fig:chg-atom-rub {fig=e1-01-atom-rub width=1 alt="Two panels. In the first, a hair atom and a balloon atom are each drawn as a nucleus with plus signs and electrons around it, both neutral. In the second, after contact, one electron has moved from the hair atom to the balloon atom. The hair atom now has a net charge of plus one and the balloon atom minus one."}
 Rubbing moves electrons. Before contact (a) each atom is neutral. After contact (b) one electron has moved from the hair to the rubber. The hair is left positive and the balloon becomes negative by the same amount. The drawing is not to scale: the nucleus is about one hundred thousand times smaller than the atom.

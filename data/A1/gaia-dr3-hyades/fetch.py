@@ -56,7 +56,7 @@ MEMBERS = "?-source=J/A%2bA/616/A10/tablea1a&Cluster=Hyades&-out.max=unlimited&-
 TAP = "https://gea.esac.esa.int/tap-server/tap/async"
 HERE = os.path.dirname(os.path.abspath(__file__))
 EXTRACT = os.path.join(HERE, "extract")
-UA = {"User-Agent": "physics3-handbook data"}
+UA = {"User-Agent": "Mozilla/5.0 (data check)"}
 BARNARD = 4472832130942575872
 
 ASTRO = ("g.source_id, g.ra, g.dec, g.parallax, g.parallax_error, g.pmra, g.pmra_error, g.pmdec, g.pmdec_error, "

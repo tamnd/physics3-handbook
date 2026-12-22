@@ -74,13 +74,13 @@ With the standard error, the true peak power of this student is likely between a
 The peak power of a squat jump from the relation of Sayers and others (@eq:jmp-sayers), against the body mass, for jump-and-reach scores of $\qty{30}{cm}$, $\qty{45}{cm}$ and $\qty{60}{cm}$. The shaded band is the range of body mass of the sample, from about $\qty{45}{kg}$ to $\qty{109}{kg}$; outside the band the lines are extrapolations. The dot is @ex:jmp-sayers.
 :::
 
-We can test the fit on the model record, with care. If the hand keeps its height above the centre of mass, the model jump has a reach score of about $\qty{51.1}{cm}$, from @sec:jmp-standing-jump. For $\qty{70}{kg}$, @eq:jmp-sayers gives $\qty{4.22}{kW}$. The peak of @fig:jmp-power-time is $\qty{4.49}{kW}$. The difference is 6 percent, less than one standard error. The model is a countermovement jump and its reach score is an estimate, so this agreement is a rough check, not a test.
+We can test the fit on the model record, with care. If the hand keeps its height above the centre of mass, the model jump has a reach score of about $\qty{51.1}{cm}$, from @sec:jmp-standing-jump. For $\qty{70}{kg}$, @eq:jmp-sayers gives $\qty{4.22}{kW}$. The peak of @fig:jmp-power-time is $\qty{4.49}{kW}$. The difference is 6 percent, less than one standard error. The fit comes from squat jumps, but the model is a countermovement jump, and its reach score is an estimate. So this agreement is a rough check, not a test.
 
 ## Power per kilogram of muscle
 
 Not all of the body pushes. The power comes from the muscles that straighten the hip, the knee and the ankle. Let $\phi$ be the fraction of the body mass in these muscles. As a model value we take $\phi = 0.20$; the true fraction differs from person to person, and this value is an assumption, not a measurement. For the student of @ex:jmp-sayers the muscles are $0.20 \times \qty{70}{kg} = \qty{14}{kg}$, and the peak power per kilogram of muscle is
 $$ \frac{\qty{3848}{W}}{\qty{14}{kg}} = \qty{275}{W/kg} . $$
-For the peak of the model record it is $\qty{4491}{W}/\qty{14}{kg} = \qty{321}{W/kg}$. These values are near the largest power that the muscles of animals with a backbone can give, a few hundred watts per kilogram. A person who jumps from a stand uses the leg muscles near their limit.
+For the peak of the model record it is $\qty{4491}{W}/\qty{14}{kg} = \qty{321}{W/kg}$. These values are near the largest power per kilogram measured for any muscle. In a take-off flight, the flight muscle of a quail gives on average $\qty{390}{W/kg}$, and bundles of muscle fibres in the laboratory give at most $\qty{433}{W/kg}$ [@askew2001]. A person who jumps from a stand uses the leg muscles near their limit.
 
 This number is the start of the argument of @sec:jmp-scaling. A small animal has short legs, so its push distance is short and its push time is short. To give the same energy per kilogram in a much shorter time, it needs a much larger power per kilogram of muscle. No muscle can give it. Fleas and locusts solve the problem in another way, as that section shows.
 

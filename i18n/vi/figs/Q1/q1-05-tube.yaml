@@ -1,0 +1,8 @@
+# The labels of figs/Q1/q1-05-tube.py in Vietnamese.
+'heater': 'bộ nung'
+'cathode': 'catốt'
+'target': 'bia'
+'electrons': 'các electron'
+'X-rays': 'tia X'
+'beryllium window': 'cửa sổ beri'
+'A scheme of a glass tube in a horizontal line. On the left a coiled filament, labelled cathode, is joined to a small source labelled heater. On the right a thick block with a slanted face, labelled target, is joined to a cooling pipe. A high voltage V joins the cathode to the target below the tube. A narrow beam of electrons, labelled electrons, goes from the filament to the slanted face. From the spot where it hits, three straight arrows labelled X-rays go down through a small window labelled beryllium window in the wall of the tube.': 'Sơ đồ một ống thuỷ tinh trên một đường nằm ngang. Bên trái, một sợi đốt cuộn xoắn, có nhãn catốt, được nối với một nguồn nhỏ có nhãn bộ nung. Bên phải, một khối dày có mặt nghiêng, có nhãn bia, được nối với một ống làm nguội. Một hiệu điện thế cao V nối catốt với bia ở phía dưới ống. Một chùm electron hẹp, có nhãn các electron, đi từ sợi đốt tới mặt nghiêng. Từ chỗ chùm tia đập vào, ba mũi tên thẳng có nhãn tia X đi xuống qua một cửa sổ nhỏ có nhãn cửa sổ beri trên thành ống.'

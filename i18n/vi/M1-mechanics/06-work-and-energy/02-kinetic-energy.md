@@ -1,12 +1,12 @@
 ---
 title: Động năng
 source: content/M1-mechanics/06-work-and-energy/02-kinetic-energy.md
-source_hash: "b29249e2"
+source_hash: "0a6a0e2e"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
 
-Trong @ex:sledge-work, công toàn phần lên xe trượt tuyết bằng không, và tốc độ của xe không đổi. Đó là một quy luật chung, và quy luật này còn một nửa thứ hai: khi công toàn phần khác không, nó cho bạn biết tốc độ thay đổi bao nhiêu. Để thấy vì sao, ta theo dõi một vật dọc theo đường đi của nó và áp dụng định luật 2 Newton trên từng đoạn ngắn.
+Trong @ex:sledge-work, công toàn phần lên xe trượt tuyết bằng không, và tốc độ của xe không đổi. Đó là một quy luật chung, và quy luật này còn một nửa thứ hai: khi công toàn phần khác không, nó cho bạn biết tốc độ thay đổi bao nhiêu. Để thấy vì sao, ta theo dõi một vật dọc theo đường đi và áp dụng định luật 2 Newton trên từng đoạn ngắn. Khi cộng các đoạn lại, ta sẽ gặp một tổ hợp của khối lượng và tốc độ, $\tfrac12 mv^2$, nên ta đặt tên cho nó trước.
 
 ## Định lí động năng
 
@@ -59,19 +59,19 @@ Một hòn đá rơi từ trạng thái nghỉ qua độ cao $h = \qty{20}{m}$. 
 *Lời giải.* Chỉ có trọng lượng tác dụng. Theo @eq:work-gravity, công của trọng lượng là $W_g = -mg\,\Delta y = mgh$. Định lí động năng cho $mgh = \tfrac12 mv^2 - 0$, nên
 $$ v = \sqrt{2gh} = \sqrt{2 \times \const{g} \times \qty{20}{m}} = \qty{19.8}{m/s} . $$
 
-*Kiểm tra.* Khối lượng bị triệt tiêu, đúng như các thí nghiệm của Galileo đòi hỏi. Cùng kết quả này cũng suy ra từ phương trình của chuyển động có gia tốc không đổi $v^2 = v_0^2 + 2a\Delta x$ ở Chương 1, vốn chính là định lí động năng cho một lực không đổi.
+*Kiểm tra.* Khối lượng bị triệt tiêu, nên khi không có không khí, hòn đá nặng và hòn đá nhẹ chạm đất với cùng tốc độ. Điều này phù hợp với các thí nghiệm của Galilei. Cùng kết quả này cũng suy ra từ phương trình của chuyển động có gia tốc không đổi $v^2 = v_0^2 + 2a\Delta x$ ở Chương 1, vốn chính là định lí động năng cho một lực không đổi.
 :::
 
 ## Quãng đường phanh
 
-Một chiếc ô tô phanh gấp trên đường phẳng và khô. Các bánh xe bị bó cứng, hoặc hệ thống [phanh chống bó cứng]{.idx} giữ chúng ở gần giới hạn, và mặt đường đẩy ngược lại lốp xe bằng một lực ma sát vào khoảng $\mu mg$. @fig:braking-fbd cho thấy giản đồ lực.
+Một chiếc ô tô phanh gấp trên đường bằng và khô. Các bánh xe bị bó cứng, hoặc hệ thống [phanh chống bó cứng]{.idx} giữ chúng ở gần giới hạn, và mặt đường đẩy ngược lại lốp xe bằng một lực ma sát vào khoảng $\mu mg$. @fig:braking-fbd cho thấy giản đồ lực.
 
 ::: figure fig:braking-fbd {fig=m1-06-braking-fbd width=0.9}
-(a) Một ô tô phanh trên đường phẳng. (b) Giản đồ lực của ô tô khi coi là chất điểm: trọng lượng $\mathbf{F}_g$, phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường và lực ma sát $\mathbf{F}_f$ ngược chiều chuyển động. Chỉ lực ma sát thực hiện công.
+(a) Một ô tô phanh trên đường bằng. (b) Giản đồ lực của ô tô khi coi là chất điểm: trọng lượng $\mathbf{F}_g$, phản lực pháp tuyến $\mathbf{F}_N$ của mặt đường và lực ma sát $\mathbf{F}_f$ ngược chiều chuyển động. Chỉ lực ma sát thực hiện công.
 :::
 
 ::: example ex:braking-distance (Ô tô trượt đi bao xa?)
-Một ô tô chạy với $v_0 = \qty{30}{m/s}$ (\qty{108}{km/h}) trên đường khô, hệ số ma sát giữa lốp và mặt đường là $\mu = 0{,}7$. Người lái phanh gấp. Xe đi được bao xa trước khi dừng lại? Bỏ qua thời gian phản ứng của người lái.
+Một ô tô chạy với tốc độ $v_0 = \qty{30}{m/s}$ (\qty{108}{km/h}) trên đường khô, hệ số ma sát giữa lốp và mặt đường là $\mu = 0{,}7$. Người lái phanh gấp. Xe đi được bao xa trước khi dừng lại? Bỏ qua thời gian phản ứng của người lái.
 
 *Ước lượng.* Lực ma sát gây ra gia tốc hãm vào khoảng $\qty{7}{m/s^2}$. Từ \qty{30}{m/s}, xe cần khoảng \qty{4}{s} để dừng, với tốc độ trung bình \qty{15}{m/s}: khoảng \qty{60}{m}.
 
@@ -81,7 +81,7 @@ $$ d = \frac{v_0^2}{2\mu g} = \frac{(\qty{30}{m/s})^2}{2 \times 0.7 \times \cons
 *Kiểm tra.* Đơn vị là $\mathrm{m^2/s^2}$ chia cho $\mathrm{m/s^2}$, tức là mét. Khối lượng bị triệt tiêu: một xe tải nặng có cùng loại lốp và cùng $\mu$ dừng lại sau cùng một quãng đường.
 :::
 
-@eq:braking-distance chứa bài học chính của an toàn giao thông. [Quãng đường phanh]{.idx key="quãng đường phanh"} tăng theo bình phương của tốc độ. @fig:braking-distance-vs-v vẽ đồ thị của nó. Tốc độ gấp đôi cần quãng đường gấp bốn. Ở \qty{25}{m/s} thay vì \qty{30}{m/s}, quãng đường giảm từ \qty{65.5}{m} xuống \qty{45.5}{m}. Giả sử một ô tô phanh từ \qty{25}{m/s} và dừng lại ngay trước mặt một em nhỏ. Nếu cùng chiếc xe đó phanh tại cùng chỗ đó từ \qty{30}{m/s}, thì khi đến chỗ em nhỏ, xe vẫn còn chạy với tốc độ $\sqrt{30^2 - 25^2} = \qty{16.6}{m/s}$, khoảng \qty{60}{km/h}.
+Chỉ cần chạy nhanh hơn một chút, xe đã cần thêm rất nhiều đường để dừng lại. Theo @eq:braking-distance, [quãng đường phanh]{.idx key="quãng đường phanh"} tăng theo bình phương của tốc độ, như @fig:braking-distance-vs-v cho thấy. Tốc độ gấp đôi thì quãng đường phanh gấp bốn. Ở \qty{25}{m/s} thay vì \qty{30}{m/s}, quãng đường giảm từ \qty{65.5}{m} xuống \qty{45.5}{m}. Giả sử một ô tô phanh từ tốc độ \qty{25}{m/s} và dừng lại ngay trước mặt một em nhỏ. Nếu cùng chiếc xe đó phanh tại đúng chỗ đó từ tốc độ \qty{30}{m/s}, thì khi đến chỗ em nhỏ, xe vẫn còn chạy với tốc độ $\sqrt{30^2 - 25^2} = \qty{16.6}{m/s}$, khoảng \qty{60}{km/h}.
 
 ::: figure fig:braking-distance-vs-v {fig=m1-06-braking-distance-vs-v width=0.9}
 Quãng đường phanh $d = v_0^2/(2\mu g)$ theo tốc độ ban đầu, trên đường khô ($\mu = 0{,}7$) và trên đường ướt ($\mu = 0{,}4$), không tính thời gian phản ứng của người lái. Quãng đường tăng theo bình phương của tốc độ.
