@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="247.38pt" height="166.18pt" viewBox="0 0 247.38 166.18">
 <!-- figure m1-13-gps-clocks from figs/M1/m1-13-gps-clocks.py, function clocks; fig:gps-clocks -->
-<metadata id="m3-figure">{"name": "m1-13-gps-clocks", "source": "figs/M1/m1-13-gps-clocks.py", "function": "clocks", "labels": ["fig:gps-clocks"], "sha256": "6370768f19a2a360a861d7880f749599b02b6c8ef256a16cee0f79af48bcc1b1", "alt": "A bar chart of the daily gain of a GPS clock over a clock on the ground, in microseconds. The first bar, for the speed of the satellite, goes down to minus 7.2. The second bar, for the height of the satellite, goes up to 45.7. The third bar, the sum, goes up to 38.5, with the note that light crosses 11.5 kilometres in that time."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-gps-clocks", "source": "figs/M1/m1-13-gps-clocks.py", "function": "clocks", "labels": ["fig:gps-clocks"], "sha256": "a3581eae3d8bfdb3f8a35e7e983a3d11615f3c2b25bbfba0376d2ef13af0ff03", "alt": "A bar chart of the daily gain of a GPS clock over a clock on the ground, in microseconds. The first bar, for the speed of the satellite, goes down to minus 7.2. The second bar, for the height of the satellite, goes up to 45.7. The third bar, the sum, goes up to 38.5, with the note that light crosses 11.5 kilometres in that time."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
