@@ -11,7 +11,7 @@ Buộc một quả bóng mềm vào sợi dây rồi quay nó đều theo một 
 ## Hợp lực hướng vào tâm
 
 Trong @sec:circular-motion bạn đã tìm gia tốc của một vật chuyển động với tốc độ $v$ trên đường tròn bán kính $r$. Gia tốc này hướng vào tâm đường tròn và có độ lớn $a = v^2/r$. Khi đó định luật 2 Newton cho độ lớn của hợp lực tác dụng lên vật:
-$$ F_\text{net} = \frac{mv^2}{r}, \qquad \text{toward the centre}. $$ {#eq:centripetal-force}
+$$ F_\text{net} = \frac{mv^2}{r}, \qquad \text{hướng vào tâm}. $$ {#eq:centripetal-force}
 Hợp lực giữ một vật trên đường tròn là **lực hướng tâm**. Cái tên này nói lực hướng về đâu, không nói lực đó là gì. Nó không phải một loại lực mới, và không bao giờ được vẽ thêm thành một mũi tên riêng trên giản đồ lực. Bạn vẽ các lực thật (trọng lượng, phản lực pháp tuyến, lực ma sát, lực căng), rồi hỏi lực nào, hay thành phần nào của chúng, hướng vào tâm. Tổng của chúng phải bằng $mv^2/r$.
 
 Với một vật chuyển động trên đường tròn nằm ngang, phương pháp vẫn là phương pháp của Chương 3, với một trục hướng vào tâm, dọc theo gia tốc, và một trục hướng lên. Theo trục hướng vào tâm, tổng các thành phần bằng $mv^2/r$. Theo trục thẳng đứng, tổng các thành phần bằng không, vì vật không đi lên hay đi xuống.

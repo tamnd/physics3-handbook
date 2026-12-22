@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Joseph Henry, một thầy giáo ở Học viện Albany tại New York, đã chế tạo những nam châm điện lớn trong những năm trước 1832. Ông thấy rằng một sợi dây dài không cho tia lửa điện khi đóng mạch, nhưng cho một tia lửa điện sáng khi ngắt mạch, và ông giải thích điều đó là sự cảm ứng của dòng điện lên chính nó [@henry1832]. Faraday đã tìm ra sự cảm ứng của một cuộn dây lên một cuộn khác năm 1831, với hai cuộn dây trên một vòng sắt, chiếc máy biến áp đầu tiên. Faraday tự mình tìm ra hiện tượng tự cảm muộn hơn một chút. Đơn vị của độ tự cảm được đặt theo tên Henry.
+Joseph Henry, một thầy giáo ở trường Albany Academy, bang New York, đã chế tạo những nam châm điện lớn trong những năm trước 1832. Ông thấy rằng một sợi dây dài không cho tia lửa điện khi đóng mạch, nhưng cho một tia lửa điện sáng khi ngắt mạch, và ông giải thích điều đó là sự cảm ứng của dòng điện lên chính nó [@henry1832]. Faraday đã tìm ra sự cảm ứng của một cuộn dây lên một cuộn khác năm 1831, với hai cuộn dây trên một vòng sắt, chiếc máy biến áp đầu tiên. Faraday tự mình tìm ra hiện tượng tự cảm muộn hơn một chút. Đơn vị của độ tự cảm được đặt theo tên Henry.
 :::
 
 Năm 1853, William Thomson, về sau là Huân tước Kelvin, đã viết phương trình của một tụ điện, một chai Leyden, phóng điện qua một cuộn dây [@thomson1853]. Ông tìm ra rằng sự phóng điện dao động khi điện trở nhỏ, và tắt dần mà không dao động khi điện trở lớn. Giới hạn giữa hai trường hợp là điện trở tới hạn của @sec:lac-lc. Vài năm sau, Feddersen chụp ảnh tia lửa điện của một chai Leyden qua một chiếc gương quay và thấy nó chạy qua chạy lại, như Thomson đã nói.
@@ -20,7 +20,7 @@ Năm 1909, Nagaoka cho độ tự cảm của một cuộn dây có chiều dài
 
 ## Đi tiếp về đâu
 
-Phasor và tổng trở phức (@sec:lac-ac) trở lại ở bất cứ đâu một hệ được kích thích ở một tần số. Tập M2 dùng cùng biên độ phức đó cho một vật nặng gắn vào lò xo được kích thích, với cùng đường cong cộng hưởng và cùng hệ số phẩm chất (@sec:dmp-energy-q). Hệ số công suất và hao phí của máy biến áp (@sec:lac-power) là một phần trong thiết kế của lưới điện và của điện tử công suất. Chương 12 thêm một số hạng vào định luật Ampère. Chương 13 khi đó cho thấy rằng điện trường và từ trường có thể chuyển năng lượng qua lại trong không gian trống và lan đi thành một sóng. Tụ điện và cuộn dây của một mạch LC chuyển năng lượng theo cùng cách đó. Dao động tắt dần của @sec:lac-lc trở lại trong M2 với mọi hệ có lò xo và ma sát.
+Phasor và tổng trở phức (@sec:lac-ac) trở lại ở bất cứ đâu một hệ được kích thích ở một tần số. Tập M2 dùng cùng biên độ phức đó cho một vật nặng gắn vào lò xo được kích thích, với cùng đường cong cộng hưởng và cùng hệ số phẩm chất (@sec:dmp-energy-q). Hệ số công suất và hao phí của máy biến áp (@sec:lac-power) là một phần trong thiết kế của lưới điện và của điện tử công suất. Chương 12 thêm một số hạng vào định luật Ampère. Chương 13 khi đó cho thấy rằng điện trường và từ trường có thể chuyển năng lượng qua lại trong không gian trống và lan đi thành một sóng. Tụ điện và cuộn dây của một mạch LC cũng trao đổi năng lượng như vậy. Dao động tắt dần của @sec:lac-lc trở lại trong M2 với mọi hệ có lò xo và ma sát.
 
 ## Các sách khác
 

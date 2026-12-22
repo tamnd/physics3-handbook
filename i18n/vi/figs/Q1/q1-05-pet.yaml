@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-05-pet.py in Vietnamese.
+'detectors': 'các đầu dò'
+'body': 'cơ thể'
+'middle': 'điểm giữa'
+'A ring of small rectangles labelled detectors around an oval labelled body. Inside the oval, a dot a little to the left of the centre sends two wavy arrows in opposite directions to two rectangles of the ring, each arrow labelled 511 keV. A dashed line joins the two rectangles through the dot. A small mark at the middle of the dashed line is labelled middle, and the distance from it to the dot is labelled delta x.': 'Một vòng gồm các hình chữ nhật nhỏ có nhãn các đầu dò, bao quanh một hình bầu dục có nhãn cơ thể. Trong hình bầu dục, một chấm hơi lệch trái so với tâm phát ra hai mũi tên lượn sóng ngược chiều nhau tới hai hình chữ nhật của vòng, mỗi mũi tên có nhãn 511 keV. Một đường nét đứt nối hai hình chữ nhật ấy qua chấm. Một vạch nhỏ ở giữa đường nét đứt có nhãn điểm giữa, và khoảng cách từ đó tới chấm có nhãn delta x.'

@@ -1,0 +1,68 @@
+# B1, chapter 5, fig:bik-eigenvalues. The benchmark bicycle of Meijaard and others (2007), eq:bik-benchmark, with no
+# rider control. The reader sets the speed. The left panel shows the four eigenvalues of eq:bik-eigen at that speed in
+# the complex plane; the right panel shows the lean and the steer in the 6 s after a small sideways push, a lean rate
+# of 0.5 rad/s at t = 0 (a model value), from the linear equations of motion. The still picture,
+# figs/B1/b1-05-eigenvalues.py, draws the real parts against the speed with the same matrices and g = 9.81 m/s^2.
+inputs:
+  - key: v
+    label:
+      en: "Speed, <var>v</var> (m/s)"
+      vi: "Tốc độ, <var>v</var> (m/s)"
+    min: 0
+    max: 10
+    step: 0.1
+    start: 5
+readout:
+  - key: sw
+    label:
+      en: "weave, real part"
+      vi: "dao động lắc, phần thực"
+    unit: "1/s"
+    digits: 3
+  - key: om
+    label:
+      en: "weave, imaginary part"
+      vi: "dao động lắc, phần ảo"
+    unit: "1/s"
+    digits: 3
+  - key: cap
+    label:
+      en: "capsize"
+      vi: "lật nghiêng"
+    unit: "1/s"
+    digits: 3
+  - key: cas
+    label:
+      en: "castering"
+      vi: "bám vết"
+    unit: "1/s"
+    digits: 2
+say:
+  slow:
+    en: "Below 0.68 m/s the weave is two real eigenvalues, and both are positive. After the push the bicycle falls over at once."
+    vi: "Dưới 0,68 m/s, dao động lắc là hai giá trị riêng thực, và cả hai đều dương. Sau cú đẩy, xe đổ ngay."
+  grows:
+    en: "The real part of the weave is +{sw} 1/s, so each swing is larger than the swing before it, and the bicycle falls."
+    vi: "Phần thực của dao động lắc là +{sw} 1/s, nên mỗi lần lắc lớn hơn lần trước, và xe đổ."
+  stable:
+    en: "All four real parts are negative. One swing takes {T} s, its size halves in {half} s, and the bicycle comes back upright."
+    vi: "Cả bốn phần thực đều âm. Một lần lắc mất {T} s, độ lớn của nó giảm một nửa sau {half} s, và xe trở lại thẳng đứng."
+  capsize:
+    en: "The weave dies out, but the capsize eigenvalue is +{cap} 1/s. The bicycle leans over slowly and falls, unless a rider steers."
+    vi: "Dao động lắc tắt dần, nhưng giá trị riêng lật nghiêng là +{cap} 1/s. Xe nghiêng dần và đổ, trừ khi có người lái."
+# ex:bik-weave-5: at 5 m/s the weave is -0.775 +- 4.465i 1/s, one swing takes 1.407 s and its size halves in 0.894 s.
+# The exercise of sec:bik-self-stability: at 6 m/s the weave is -1.526 +- 5.877i 1/s. At rest the eigenvalues are
+# +-3.1316 and +-5.5309 1/s (the asserts of the still picture). v_w = 4.29 m/s and v_c = 6.02 m/s.
+checks:
+  - in: {v: 5}
+    out: {sw: -0.7753418821958105, om: 4.464867713788191, cap: -0.32286642900410706, cas: -14.07838969279806, T: 1.4072500485907238, half: 0.8939890859460793, say: stable}
+  - in: {v: 6}
+    out: {sw: -1.5264448658413876, om: 5.8767306059870466, cap: -0.004066900769713177, say: stable}
+  - in: {v: 0}
+    out: {sw: 5.530943717653896, om: 0, cap: -3.131643247906556, cas: -5.530943717653889, say: slow}
+  - in: {v: 2}
+    out: {sw: 2.682345175127453, om: 1.6806629659067502, cas: -8.673879848317279, say: grows}
+  - in: {v: 4.3}
+    out: {sw: -0.01019618636624299, say: stable}
+  - in: {v: 8}
+    out: {sw: -2.6934868358109103, cap: 0.14327879765712384, say: capsize}

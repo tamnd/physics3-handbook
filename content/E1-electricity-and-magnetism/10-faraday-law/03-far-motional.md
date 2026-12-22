@@ -2,7 +2,7 @@
 title: Motional emf
 ---
 
-In Faraday's ring the field changes and the wires are at rest. Now we keep the field steady and move the wire. The flux through a circuit changes when a part of the circuit moves, as in @fig:far-flux-ways(b) and (c). This section computes the emf of a moving rod in two ways, follows the energy, and ends with the machine that makes almost all of our electric power.
+In Faraday's ring the field changes and the wires are at rest. Now we keep the field steady and move the wire. The flux through a circuit changes when a part of the circuit moves, as in @fig:far-flux-ways(b) and (c). This section computes the emf of a moving rod in two ways, follows the energy, and ends with the machine that makes most of our electric power.
 
 ## A rod on rails
 
@@ -39,7 +39,7 @@ This is Lenz's law again: the force opposes the motion that makes the current. T
 $$ Fv = \frac{B^2\ell^2v^2}{R} = \frac{\mathcal{E}^2}{R} = I^2R . $$ {#eq:far-rod-power}
 :::
 
-The last form is the power that the current turns into heat in the resistor (Chapter 6). The work of your push becomes heat in the resistor, joule for joule. The magnetic field only passes the energy on: the magnetic force on a charge is perpendicular to its velocity, so it does no net work. It takes the work of your push through the rod and hands it to the current.
+The last form is the power that the current turns into heat in the resistor (Chapter 6). The work of your push becomes heat in the resistor, joule for joule. The magnetic field supplies none of this energy: the magnetic force on a charge is perpendicular to its velocity, so it does no net work. One part of the force drives the charges along the rod, and the other part pushes the rod back against your hand. The work of the two parts adds up to zero. So all that the current gets comes from your push.
 
 ::: example ex:far-rails (A rod pushed along rails)
 The rails of @fig:far-rod-rails are $\ell = \qty{0.20}{m}$ apart in a field $B = \qty{0.50}{T}$, and the resistor has $R = \qty{0.50}{\ohm}$. You push the rod at the steady speed $v = \qty{2.0}{m/s}$. Find the emf, the current, the force that you need, and the power.
@@ -81,7 +81,7 @@ The rod of @ex:far-rails after the push stops: mass \qty{0.10}{kg}, $B = \qty{0.
 
 ## The sign again
 
-The rod shows in numbers why the sign of Faraday's law cannot be plus, @fig:far-lenz-energy. With the other sign, the current in the rod would flow the other way, the force of @eq:far-rod-force would point along the motion, and Newton's law would read $\mathrm{d}v/\mathrm{d}t = +v/\tau$. The solution $v_0e^{t/\tau}$ grows without end. After $\qty{10}{s}$ the rod of @ex:far-rails would move at $e^2 \times \qty{2.0}{m/s}$, about $\qty{15}{m/s}$, with its kinetic energy and the heat in the resistor both growing, and nothing that pays for them. Lenz's law, @sec:far-lenz, is the rule that forbids this.
+The rod shows in numbers why the sign of Faraday's law cannot be plus, @fig:far-lenz-energy. With the other sign, the current in the rod would flow the other way, the force of @eq:far-rod-force would point along the motion, and Newton's law would read $\mathrm{d}v/\mathrm{d}t = +v/\tau$. The solution $v_0e^{t/\tau}$ grows without end. After $\qty{10}{s}$ the rod of @ex:far-rails would move at $e^2 \times \qty{2.0}{m/s}$, about $\qty{15}{m/s}$, with its kinetic energy and the heat in the resistor both growing, and no source of energy for them. Lenz's law, @sec:far-lenz, is the rule that forbids this.
 
 ::: figure fig:far-lenz-energy {fig=e1-10-lenz-energy width=0.8}
 Why the sign is minus. A rod coasts on rails through a resistor, with the speed $v_0$ at $t = 0$. With the real sign (Lenz's rule) the force on the rod opposes its motion, and its speed falls as $v_0e^{-t/\tau}$. With the other sign the force would push the rod on, and its speed would grow as $v_0e^{t/\tau}$ with no source of energy.
@@ -120,7 +120,7 @@ $$ \mathcal{E}_0 = NBA\omega = \qty{0.20}{Wb} \times \qty{314}{rad/s} = \qty{63}
 The generator of @ex:far-generator: 200 turns of area \qty{0.010}{m^2} in \qty{0.10}{T}, at \qty{50}{Hz}. (a) The flux linkage $N\Phi_B = NBA\cos\omega t$, with the peak \qty{0.20}{Wb}. (b) The emf $\mathcal{E} = NBA\omega\sin\omega t$, with the peak \qty{63}{V}. The emf is largest when the flux passes through zero, and zero when the flux is largest.
 :::
 
-A generator does not make energy. When it drives a current $I$, the field pushes on the currents in the turning coil, as on the rod on rails, and the forces make a torque against the rotation. The engine that turns the coil must do work at the rate $\mathcal{E}I$ against this torque, which is the electric power that the generator delivers. When you switch on more lamps, the current grows, the torque grows, and the power station must burn more fuel or let more water through its turbines to keep the speed of the generator steady. A later section of this chapter follows the power from the generator through transformers to the wall socket.
+A generator does not make energy. When it drives a current $I$, the field pushes on the currents in the turning coil, as on the rod on rails, and the forces make a torque against the rotation. The engine that turns the coil must do work at the rate $\mathcal{E}I$ against this torque, which is the electric power that the generator delivers. When you switch on more lamps, the current grows, the torque grows, and the power station must burn more fuel or let more water through its turbines to keep the speed of the generator steady. @sec:far-transformer follows the power from the generator through transformers to the wall socket.
 
 ::: check chk:far-motional
 1. An aircraft with wings $\qty{40}{m}$ from tip to tip flies level at $\qty{250}{m/s}$ where the vertical part of the field of the Earth is $\qty{45}{\mu T}$. Find the voltage between the wing tips. Can you light a lamp with it by joining a wire from tip to tip?

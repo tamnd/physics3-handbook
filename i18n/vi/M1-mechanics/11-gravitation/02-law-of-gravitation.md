@@ -20,8 +20,8 @@ Vậy độ lớn của lực giữa hai vật tỉ lệ với tích các khối
 
 ::: law law:gravitation (Định luật hấp dẫn của Newton) {evidence=xp:moon-test lean="none: an empirical law; the evidence is the Moon test, the orbits of Chapter 12 and the Cavendish experiment"}
 Hai chất điểm $m_1$ và $m_2$ ở cách nhau một khoảng $r$ hút nhau. Gọi $\hat{\mathbf{r}}$ là vectơ đơn vị hướng từ vật 1 đến vật 2. Lực do vật 1 tác dụng lên vật 2 là
-$$ \mathbf{F}_\text{1 on 2} = -\frac{G m_1 m_2}{r^2}\,\hat{\mathbf{r}} , $$ {#eq:gravitation}
-và lực do vật 2 tác dụng lên vật 1 là $\mathbf{F}_\text{2 on 1} = -\mathbf{F}_\text{1 on 2}$. Hằng số $G$ như nhau cho mọi cặp vật.
+$$ \mathbf{F}_\text{1 lên 2} = -\frac{G m_1 m_2}{r^2}\,\hat{\mathbf{r}} , $$ {#eq:gravitation}
+và lực do vật 2 tác dụng lên vật 1 là $\mathbf{F}_\text{2 lên 1} = -\mathbf{F}_\text{1 lên 2}$. Hằng số $G$ như nhau cho mọi cặp vật.
 :::
 
 Phát biểu này là **định luật vạn vật hấp dẫn**. Hãy để ý dấu trừ: lực tác dụng lên vật 2 hướng ngược về vật 1, vì lực hấp dẫn luôn là lực hút. Hai lực trên @fig:force-pair-gravity là một cặp lực tương tác của định luật 3 Newton: cùng độ lớn, ngược chiều, nằm trên đường thẳng nối hai vật, và đặt vào hai vật khác nhau.

@@ -13,7 +13,7 @@ On a smooth string, $f_n = nf_1$. On a chain, $f_n$ grows as $\sin(n\pi/(2(N + 1
 :::
 
 ::: misconception mis:chn-any-frequency (A chain carries a wave of any frequency)
-No mode is faster than $\omega_\mathrm{max} = 2\sqrt{\kappa/m}$ (@eq:chn-cut-off). Shake the end of a chain above it, and the swing falls by a fixed factor from each mass to the next. Nothing travels down the chain (@sec:chn-dispersion).
+No mode has a frequency above $\omega_\mathrm{max} = 2\sqrt{\kappa/m}$ (@eq:chn-cut-off). Shake the end of a chain above it, and the swing falls by a fixed factor from each mass to the next. Nothing travels down the chain (@sec:chn-dispersion).
 :::
 
 ::: misconception mis:chn-short-fast (A shorter wave always has a higher frequency)
@@ -25,5 +25,5 @@ The dispersion curve of a chain, drawn past the cut-off to $ka = 2\pi$. The two 
 :::
 
 ::: misconception mis:chn-mode-drive (A mode needs a drive to keep going)
-A [normal mode]{.idx key="normal mode!as a free motion"} is a free motion. Start the masses in the shape of mode $n$, and they keep that shape at $\omega_n$ with no force from outside (@eq:chn-superposition). In the lab of @sec:chn-beaded-string the hand only starts the mode, and the camera films the free swing. Friction makes it die out slowly.
+A [normal mode]{.idx key="normal mode!as a free motion"} is a free motion. Start the masses in the shape of mode $n$, and they keep that shape at $\omega_n$ with no force from outside (@eq:chn-superposition). In the lab of @sec:chn-beaded-string the hand only starts the mode, and the phone films the free swing. Friction makes it die out slowly.
 :::

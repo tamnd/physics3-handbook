@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Trong cuốn *Harmonie universelle* năm 1636, Marin Mersenne phát biểu độ cao của một dây đàn phụ thuộc thế nào vào chiều dài, lực căng và độ dày của nó: đó là các định luật ở @sec:stw-harmonics. Khoảng năm 1700, Joseph Sauveur nhận thấy rằng một dây dài phát ra nhiều độ cao cùng một lúc, và ông đặt tên cho các nút, các bụng và các hoạ âm. Những mẩu giấy nhỏ vắt lên dây cho thấy các nút: chúng bị hất khỏi dây đang dao động, trừ ở các nút.
+Trong cuốn *Harmonie universelle* năm 1636, Marin Mersenne phát biểu độ cao của một dây đàn phụ thuộc thế nào vào chiều dài, lực căng và độ dày của nó: đó là các định luật ở @sec:stw-harmonics. Khoảng năm 1700, Joseph Sauveur nhận thấy rằng một dây dài phát ra nhiều độ cao cùng một lúc, và ông đặt tên cho các nút, các bụng và các họa âm. Những mẩu giấy nhỏ vắt lên dây cho thấy các nút: chúng bị hất khỏi dây đang dao động, trừ ở các nút.
 
 Chuyển động của dây đàn đã mở đầu một cuộc tranh luận dài. Năm 1747 Jean d'Alembert viết phương trình sóng cho dây và tìm ra nghiệm của nó dưới dạng hai hình dạng chạy theo hai chiều ngược nhau. Leonhard Euler cho phép mọi hình dạng ban đầu, kể cả hình dạng có góc gãy như một lần gảy. Năm 1753 Daniel Bernoulli viết chuyển động thành một tổng các mode, như ở @eq:stw-motion-sum, và khẳng định rằng mọi chuyển động đều là một tổng như vậy. Euler và d'Alembert không tin rằng một tổng các hàm sin trơn lại có thể tạo ra một góc gãy, và câu hỏi này còn bỏ ngỏ suốt năm mươi năm.
 
@@ -21,8 +21,8 @@ Năm 1848 Henry Wilbraham tính độ vọt lố tại một bước nhảy [@wi
 ## Ứng dụng ngày nay
 
 - Đàn guitar điện có các bộ thu âm (pickup) đặt dưới dây, và mỗi bộ thu cảm nhận từng mode tỉ lệ với chuyển động của đoạn dây ngay phía trên nó. Bộ thu gần ngựa đàn, nằm sát một nút của mọi mode, cảm nhận các mode cao gần như tốt bằng các mode thấp, và cho âm sáng; bộ thu gần chính giữa dây cho âm tròn. Đây là quy tắc ở @sec:stw-pluck-point, áp dụng cho việc nghe thay vì cho việc gảy.
-- Đàn organ điện tử và máy tổng hợp âm tạo ra các âm bằng cách cộng các hoạ âm với biên độ được chọn, tức là chạy chuỗi Fourier theo chiều ngược lại. Các thanh kéo (drawbar) của đàn organ Hammond cho phép đặt bằng tay biên độ của chín âm, tất cả đều là hoạ âm của âm thấp nhất.
-- Những người làm ống đàn organ, sáo và clarinet dùng các mode ở @sec:stw-air-columns, cùng với hiệu chỉnh đầu ống và sự thay đổi của lòng ống dọc theo ống, để đặt các lỗ bấm và lên dây cho nhạc cụ.
+- Đàn organ điện tử và máy tổng hợp âm tạo ra các âm bằng cách cộng các họa âm với biên độ được chọn, tức là chạy chuỗi Fourier theo chiều ngược lại. Các thanh kéo (drawbar) của đàn organ Hammond cho phép đặt bằng tay biên độ của chín âm, tất cả đều là họa âm của âm thấp nhất.
+- Những người làm ống đàn organ, sáo và clarinet dùng các mode ở @sec:stw-air-columns, cùng với hiệu chỉnh đầu ống và sự thay đổi của lòng ống dọc theo ống, để đặt các lỗ bấm và chỉnh âm cho nhạc cụ.
 - Máy tính lưu hình ảnh và âm thanh dưới dạng tổng các hàm sin và côsin với một vài hệ số lớn, như các tệp ảnh JPEG và tệp âm thanh MP3. Các gợn sóng gần những cạnh sắc của một bức ảnh bị nén mạnh chính là độ vọt lố Gibbs ở @sec:stw-gibbs.
 
 ## Đi tiếp đến đâu
@@ -40,4 +40,4 @@ Chương 9 viết chuỗi Fourier bằng các hàm mũ phức, lấy giới hạ
 
 1. Một người bạn nói rằng sóng dừng không phải là sóng, vì trong nó không có gì chuyển động dọc theo dây. Trong một sóng dừng, cái gì chuyển động và cái gì không? Có phép thử nào phân biệt một sóng dừng với hai sóng chạy không?
 2. Bernoulli nói rằng mọi chuyển động của một sợi dây là một tổng các mode. Euler nói rằng một tổng các hàm sin trơn không thể tạo ra một góc gãy. Ai đúng, và mỗi người đúng theo nghĩa nào?
-3. Hãy nhắm mắt, gảy một dây guitar ở chính giữa rồi gần ngựa đàn. Bạn có nghe ra các hoạ âm chẵn bị thiếu của lần gảy ở chính giữa không? Bạn cần gì để đo chúng?
+3. Hãy nhắm mắt, gảy một dây guitar ở chính giữa rồi gần ngựa đàn. Bạn có nghe ra các họa âm chẵn bị thiếu của lần gảy ở chính giữa không? Bạn cần gì để đo chúng?

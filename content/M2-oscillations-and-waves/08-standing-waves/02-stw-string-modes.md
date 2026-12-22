@@ -2,7 +2,7 @@
 title: The modes of a string
 ---
 
-A guitar string is held at the [nut]{.idx key="guitar!nut"} and at the bridge. Neither end can move, so each end must be a node of any standing wave on the string. Only a few wavelengths fit this condition, and so only a few frequencies are possible. This section finds them, and finds that they are whole-number multiples of the lowest one.
+Look closely at a guitar string after a pluck. In the middle it is a blur, but at the [nut]{.idx key="guitar!nut"} and at the bridge it stays still. Neither end can move, so each end must be a node of any standing wave on the string. Only certain wavelengths fit this condition, and so only certain frequencies are possible. In this section we find them, and they turn out to be whole-number multiples of the lowest one.
 
 ## The condition at the two ends {#sec:stw-fixed-ends}
 
@@ -51,7 +51,7 @@ Chapter 5 found the modes of a chain of $N$ beads, each of mass $m$, held a dist
 $$ \omega_n = 2\sqrt{\frac{\kappa}{m}}\,\sin\frac{n\pi}{2(N + 1)} . $$
 Now spread the same mass along the string. The chain has the length $L = (N + 1)a$ and the mass per length $\mu = m/a$. The bead $j$ sits at $x = ja$, so its displacement is $\sin(nj\pi/(N + 1)) = \sin(n\pi x/L)$. That is the mode $n$ of the string, @eq:stw-mode, read at the beads. For the frequency, $\sqrt{\kappa/m} = \sqrt{F_\mathrm{T}/(\mu a^2)} = v/a$, so
 $$ \omega_n = \frac{2v}{a}\sin\frac{n\pi a}{2L} \approx \frac{2v}{a}\cdot\frac{n\pi a}{2L} = \frac{n\pi v}{L} \quad \text{when } n \ll N , $$ {#eq:stw-chain-limit}
-which is $2\pi f_n$ of @eq:stw-string-frequencies. When the wavelength $2L/n$ is long compared with the spacing $a$, the chain does not know that it is made of beads. For the high modes of the chain the sine bends below the straight line, as @fig:stw-harmonic-ladder shows for nine beads: at $n = 9$ the chain is 30 percent below the string. A string is a chain whose beads are so close that every mode we can hear is a long-wave mode. @fig:stw-chain-string sets the modes of the two side by side.
+which is $2\pi f_n$ of @eq:stw-string-frequencies. When the wavelength $2L/n$ is long compared with the spacing $a$, it makes no difference that the chain is made of beads. For the high modes of the chain the sine bends below the straight line, as @fig:stw-harmonic-ladder shows for nine beads: at $n = 9$ the chain is 30 percent below the string. A string is a chain whose beads are so close that every mode we can hear is a long-wave mode. @fig:stw-chain-string sets the modes of the two side by side.
 
 ::: figure fig:stw-chain-string {fig=m2-08-chain-string width=1}
 The first three modes of a chain of five beads (dots, joined by straight pieces of string) and of a string with the same length (curves). The beads sit on the curves. Compare the shapes, then the frequencies written beside each mode.

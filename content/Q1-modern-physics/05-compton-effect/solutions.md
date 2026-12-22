@@ -22,6 +22,24 @@ title: Solutions
 3. With the order of the weights, $\sqrt{\nu}$ would step down from one element to the next. Every other step goes up by the same amount. In the order of the chemistry, every step is regular. The spectrum follows a whole number that the weight does not give: the charge of the nucleus.
 :::
 
+::: answer chk:xry-shift
+1. By @eq:xry-compton, $\Delta\lambda = \qty{2.4263}{pm} \times (1 - 0.5) = \qty{1.2132}{pm}$ at $60°$, and $\qty{2.4263}{pm} \times 2 = \qty{4.8526}{pm}$ at $180°$.
+2. Here $\varepsilon = 100/510.999 = 0.19570$ and $1 - \cos 90° = 1$. By @eq:xry-recoil, $K = \qty{100}{keV} \times 0.19570/1.19570 = \qty{16.37}{keV}$.
+3. The shift comes from the balance of energy and momentum with the electron. It holds the mass of the electron and the angle, not the wavelength. A shorter wavelength has the same shift added, so the shift is a larger part of it.
+:::
+
+::: answer chk:xry-data
+1. $\theta_\mathrm{B} = 6.7033°$ and $\theta_\mathrm{B}' = 6.9317°$, so $\lambda' = \qty{71.07}{pm} \times \sin(6.9317°)/\sin(6.7033°) = \qty{73.479}{pm}$, a shift of $\qty{2.409}{pm}$.
+2. Both peaks reflect from the same crystal in the same order, so @eq:xry-ratio holds only the ratio of the two sines, and $d$ cancels.
+3. In that theory the recoil electron and the scattered ray are not produced together. The two counters would fire only together by chance, as often as two independent counters do.
+:::
+
+::: answer chk:xry-pair
+1. A photon has $E = pc$. A pair with the same momentum has at least the energy $\sqrt{(pc)^2 + (2m_\mathrm{e}c^2)^2}$, more than $pc$, at any photon energy. A nucleus must take a part of the momentum.
+2. $\qty{5}{MeV} - \qty{1.022}{MeV} = \qty{3.978}{MeV}$.
+3. By @eq:xry-pet, $\Delta x = c\Delta t/2 = (\qty{2.998e8}{m/s} \times \qty{0.2e-9}{s})/2 = \qty{3.0}{cm}$, on the side of the detector that fired first.
+:::
+
 ## Problems
 
 ::: answer exr:xry-dental
@@ -102,4 +120,72 @@ Use @eq:xry-z0-var for the uncertainty of $Z_0$, with $\operatorname{cov}(a, b) 
 
 ::: solution exr:xry-moseley-l
 (a) With $\sqrt{\nu}$ in units of $\qty{1e8}{Hz^{1/2}}$, the fit gives $a = -1.504 \pm 0.016$, $b = 0.21240 \pm 0.00027$ and the standard deviation of the residuals $s = 0.017$. (b) $Z_0 = -a/b = 7.08$. By @eq:xry-z0-var with the covariance, $\sigma_{Z_0} = 0.067$; without it, 0.077. (c) $\sqrt{\frac{5}{36}\nu_\mathrm{R}} = 0.21376$, so $b$ is 0.64 percent lower, five standard errors. Moseley's 7.4 came from the ratios $Q_\mathrm{L}$ of single elements, with the slope fixed at the Bohr value; a free slope moves the crossing. (d) The residuals are $+0.023$ at zirconium, negative from tin to gadolinium, down to $-0.022$, and positive again from tantalum, up to $+0.030$ at platinum. A pattern like this, as in the K series, means that the straight line is only an approximation. Then the standard errors of the fit understate the uncertainty of $b$ and $Z_0$.
+:::
+
+::: answer exr:xry-cs-60
+$\lambda = \qty{1.873}{pm}$, $\lambda' = \qty{3.086}{pm}$, $E' = \qty{401.8}{keV}$ and $K = \qty{260.2}{keV}$.
+:::
+
+::: solution exr:xry-cs-60
+$\lambda = \qty{1239.842}{keV.pm}/\qty{662}{keV} = \qty{1.8729}{pm}$. At $60°$ the shift is $\lambda_\mathrm{C}/2 = \qty{1.2132}{pm}$, so $\lambda' = \qty{3.0860}{pm}$ and $E' = \qty{1239.842}{keV.pm}/\qty{3.0860}{pm} = \qty{401.76}{keV}$. The electron takes $K = 662 - 401.76 = \qty{260.24}{keV}$. At this energy the shift is larger than the first wavelength, and the photon loses 39 percent of its energy.
+:::
+
+::: answer exr:xry-electron-angle
+(b) $\varphi = \qty{44.04}{°}$. (c) $\varphi = \qty{37.04}{°}$.
+:::
+
+::: solution exr:xry-electron-angle
+(a) Along the beam, $p = p'\cos\theta + p_\mathrm{e}\cos\varphi$; across it, $0 = p'\sin\theta - p_\mathrm{e}\sin\varphi$. So $\cot\varphi = (p - p'\cos\theta)/(p'\sin\theta) = (\lambda'/\lambda - \cos\theta)/\sin\theta$. By @eq:xry-compton, $\lambda'/\lambda = 1 + \varepsilon(1 - \cos\theta)$, because $\lambda_\mathrm{C}/\lambda = \varepsilon$. Then $\cot\varphi = (1 + \varepsilon)(1 - \cos\theta)/\sin\theta = (1 + \varepsilon)\tan(\theta/2)$. (b) For molybdenum K-alpha, $\varepsilon = 17.445/510.999 = 0.03414$, and at $90°$ $\tan 45° = 1$, so $\cot\varphi = 1.03414$ and $\varphi = \qty{44.04}{°}$, as in the example. (c) $\varepsilon = 1.2955$ and $\tan 30° = 0.57735$, so $\cot\varphi = 1.3253$ and $\varphi = \qty{37.04}{°}$.
+:::
+
+::: answer exr:xry-co60-edge
+The edges are at $\qty{963.4}{keV}$ and $\qty{1118.1}{keV}$, $\qty{209.8}{keV}$ and $\qty{214.4}{keV}$ below the full energies.
+:::
+
+::: solution exr:xry-co60-edge
+The electron gets the most when the photon goes straight back, $\theta = 180°$. Then @eq:xry-recoil gives $K_\mathrm{max} = E\,2\varepsilon/(1 + 2\varepsilon)$. For $\qty{1173.2}{keV}$, $\varepsilon = 2.2959$ and $K_\mathrm{max} = \qty{963.4}{keV}$; for $\qty{1332.5}{keV}$, $\varepsilon = 2.6076$ and $K_\mathrm{max} = \qty{1118.1}{keV}$. The gap is the energy of the photon that goes back, $E/(1 + 2\varepsilon)$: $\qty{209.8}{keV}$ and $\qty{214.4}{keV}$. At high energies it tends to $m_\mathrm{e}c^2/2 = \qty{255.5}{keV}$.
+:::
+
+::: answer exr:xry-compton-two
+(a) $\lambda_\mathrm{C} = \qty{2.427}{pm}$. (b) $\qty{0.010}{pm}$ from the scatter, $\qty{0.038}{pm}$ from the reading error; trust the second. (c) Yes, if the reason is stated before the fit: the two peaks overlap at $45°$.
+:::
+
+::: hint exr:xry-compton-two
+The slope through the origin is $\sum x_i\Delta\lambda_i/\sum x_i^2$, and $\sum x_i^2 = 1 + 1.7071^2$. With two points and one parameter the scatter has one degree of freedom. How well does one number estimate a standard deviation?
+:::
+
+::: solution exr:xry-compton-two
+(a) The shifts at $90°$ and $135°$ are $\qty{2.4092}{pm}$ and $\qty{4.1536}{pm}$, at $x = 1$ and $x = 1.7071$. So $\sum x_i^2 = 3.9142$ and $\lambda_\mathrm{C} = (2.4092 + 1.7071 \times 4.1536)/3.9142 = \qty{2.4270}{pm}$, $\qty{0.0007}{pm}$ above CODATA [@mohr2025]. (b) The residuals are $\qty{-0.0178}{pm}$ and $\qty{0.0104}{pm}$, so $s = \qty{0.021}{pm}$ with one degree of freedom, and the standard error is $s/\sqrt{3.9142} = \qty{0.010}{pm}$. With one degree of freedom $s$ itself is uncertain by about 70 percent, and two points can agree by luck. The reading error gives $\qty{0.075}{pm}/\sqrt{3.9142} = \qty{0.038}{pm}$, which does not depend on luck. Quote $\lambda_\mathrm{C} = (2.427 \pm 0.038)\ \mathrm{pm}$. (c) At $45°$ the theory gives a shift of only $\qty{0.711}{pm}$, and the two peaks overlap, as @lab:xry-compton-fit notes. Each top is pulled towards the other, so the shift read from the tops is too small. This is a physical reason, known before the fit, so the point may be left out. Leaving out a point only because it lies far from the line would not be fair.
+:::
+
+::: answer exr:xry-pair-tracks
+$K = \qty{0.489}{MeV}$ and $pc = \qty{0.860}{MeV}$ for each; the radius is $\qty{1.9}{mm}$.
+:::
+
+::: solution exr:xry-pair-tracks
+The pair takes $\qty{1.022}{MeV}$ as rest energy, so each particle has $K = (2.0 - 1.022)/2 = \qty{0.489}{MeV}$ and the total energy $E = \qty{1.000}{MeV}$. Then $pc = \sqrt{E^2 - (m_\mathrm{e}c^2)^2} = \qty{0.860}{MeV}$. With $pc$ in MeV equal to $299.79$ times $Br$ in tesla metres, $Br = \qty{2.87e-3}{T.m}$ and $r = \qty{1.9}{mm}$ at $\qty{1.5}{T}$. The two tracks curl in opposite senses into small spirals.
+:::
+
+::: answer exr:xry-threshold-electron
+$E_\gamma = 4m_\mathrm{e}c^2 = \qty{2.044}{MeV}$, the same as @eq:xry-pair-threshold with $M = m_\mathrm{e}$.
+:::
+
+::: solution exr:xry-threshold-electron
+Before, the photon and the electron have the total energy $E_\gamma + m_\mathrm{e}c^2$ and the momentum $E_\gamma/c$. So $E^2 - (pc)^2 = (E_\gamma + m_\mathrm{e}c^2)^2 - E_\gamma^2 = 2E_\gamma m_\mathrm{e}c^2 + (m_\mathrm{e}c^2)^2$. After, three particles of mass $m_\mathrm{e}$ move together, and $E^2 - (pc)^2 = (3m_\mathrm{e}c^2)^2$. Equal values give $2E_\gamma m_\mathrm{e}c^2 = 8(m_\mathrm{e}c^2)^2$, so $E_\gamma = 4m_\mathrm{e}c^2$. @eq:xry-pair-threshold with $M = m_\mathrm{e}$ gives $2m_\mathrm{e}c^2(1 + 1)$, the same.
+:::
+
+::: answer exr:xry-dvd-green
+(a) $\theta_1 = \qty{45.97}{°}$ and $D_1 = \qty{124.1}{mm}$. (b) No.
+:::
+
+::: solution exr:xry-dvd-green
+(a) $\sin\theta_1 = 0.532/0.74 = 0.7189$, so $\theta_1 = \qty{45.97}{°}$ and $D_1 = 2L\tan\theta_1 = 2 \times \qty{60}{mm} \times 1.0344 = \qty{124.1}{mm}$. (b) The second order needs $\sin\theta_2 = 2 \times 0.405/0.74 = 1.095$, more than 1, so it does not exist. The first order of violet light leaves at $\qty{33.18}{°}$.
+:::
+
+::: answer exr:xry-cd-distance
+(a) 1.57 percent. (b) It falls as $1/L$; at $L = \qty{334}{mm}$ it is 0.38 percent. (c) The wavelength gives 1.54 percent at any $L$.
+:::
+
+::: solution exr:xry-cd-distance
+(a) Here $\theta_1 = \qty{23.97}{°}$, $\tan\theta_1 = 0.4446$ and $\cos^2\theta_1 = 0.8350$. At $L = \qty{80}{mm}$, $D_1 = \qty{71.1}{mm}$, and @eq:xry-cd-uncertainty gives $u_d/d = 0.8350\sqrt{(1/71.1)^2 + (1/80)^2} = 1.57$ percent. (b) $D_1 = 2L\tan\theta_1$ grows with $L$, so both terms fall as $1/L$. The spots fit while $2L\tan\theta_1 \leq \qty{297}{mm}$, that is $L \leq \qty{334}{mm}$, and there $u_d/d = 0.38$ percent. (c) The wavelength adds $10/650 = 1.54$ percent at every $L$. At $\qty{80}{mm}$ the two shares are equal, and at $\qty{334}{mm}$ the wavelength dominates. A longer $L$ helps only after the wavelength is measured better.
 :::

@@ -410,13 +410,13 @@
   term:
     en: weight
     vi: trọng lượng
-  home: S14/09-weight
+  home: S14/09-weight/01-wgt-weight
   prerequisites: [force-s14, mass-s14]
 - id: gravitational-field-strength
   term:
     en: gravitational field strength
     vi: cường độ trường hấp dẫn
-  home: S14/09-weight
+  home: S14/09-weight/01-wgt-weight
   prerequisites: [weight-s14]
 - id: normal-force-s14
   term:
@@ -424,19 +424,19 @@
     vi: phản lực pháp tuyến
   forms:
     en: [normal forces]
-  home: S14/09-weight
+  home: S14/09-weight/02-wgt-normal
   prerequisites: [force-s14]
 - id: apparent-weight-s14
   term:
     en: apparent weight
     vi: trọng lượng biểu kiến
-  home: S14/09-weight
+  home: S14/09-weight/03-wgt-scales
   prerequisites: [normal-force-s14, weight-s14]
 - id: weightlessness
   term:
     en: weightlessness
     vi: trạng thái không trọng lượng
-  home: S14/09-weight
+  home: S14/09-weight/04-wgt-lifts
   prerequisites: [apparent-weight-s14, free-fall-s14]
 - id: static-friction-s14
   term:

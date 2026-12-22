@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: một kính quang phổ bằng đĩa DVD"
 source: content/A1-astronomy/05-spectra/06-spc-dvd-lab.md
-source_hash: "1b933ea0"
+source_hash: "51a72ecb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bạn có thể tự mình thấy các vạch của chương này không? Một 
 
 ## Đĩa DVD đặt nghiêng
 
-Vì sao phải đặt nghiêng đĩa DVD? Đĩa DVD lưu dữ liệu dọc theo một đường xoắn ốc có các vòng cách nhau $d = \qty{740}{nm}$, như ở Q1. Vì thế một mảnh nhỏ của đĩa hoạt động như cách tử có 1351 vạch trên một milimét (@sec:spc-prism-grating). Ánh sáng chiếu vuông góc vào đĩa sẽ đi ra dưới những góc lớn. Theo @eq:spc-grating với $m = 1$, vạch lục của thuỷ ngân ở $\qty{546.1}{nm}$ đi ra ở $\qty{47.6}{°}$, còn ánh sáng đỏ $\qty{700}{nm}$ ở $\qty{71.1}{°}$. Camera nhìn thẳng vào đĩa DVD sẽ không thấy chút ánh sáng nào trong số đó.
+Đĩa DVD phải đặt nghiêng vì cách nó tách ánh sáng thành các màu. Đĩa DVD lưu dữ liệu dọc theo một đường xoắn ốc có các vòng cách nhau $d = \qty{740}{nm}$, như ở Q1. Vì thế một mảnh nhỏ của đĩa hoạt động như cách tử có 1351 vạch trên một milimét (@sec:spc-prism-grating). Ánh sáng chiếu vuông góc vào đĩa sẽ đi ra dưới những góc lớn. Theo @eq:spc-grating với $m = 1$, vạch lục của thuỷ ngân ở $\qty{546.1}{nm}$ đi ra ở $\qty{47.6}{°}$, còn ánh sáng đỏ $\qty{700}{nm}$ ở $\qty{71.1}{°}$. Camera nhìn thẳng vào đĩa DVD sẽ không thấy chút ánh sáng nào trong số đó.
 
 Vậy hãy cho ánh sáng của khe tới dưới góc $\alpha$ so với pháp tuyến của đĩa DVD, @fig:spc-lab-setup. Khi đó phương trình cách tử có thêm một số hạng.
 
@@ -26,7 +26,7 @@ Một góc $\theta$ ở phía bên kia pháp tuyến được tính là âm. V�
 Kính quang phổ bằng đĩa DVD nhìn từ trên xuống, hình vẽ không theo tỉ lệ. Ánh sáng của khe đi dọc theo ống và gặp mảnh DVD dưới góc $\alpha = \qty{45}{°}$ so với pháp tuyến của nó. Bậc một đi ra dưới góc $\theta$, @eq:spc-lab-oblique, vẽ đúng góc từ $\qty{405}{nm}$ đến $\qty{700}{nm}$, vào camera của điện thoại, vốn nhìn dọc theo pháp tuyến. Bậc không không tới điện thoại.
 :::
 
-Liệu một bậc khác có làm hỏng ảnh không? Độ nghiêng cũng tạo chỗ cho bậc hai, nơi $d\,(\sin\alpha + \sin\theta) = 2\lambda$. Vì $\sin\theta$ không quá 1, bậc này chỉ có với các bước sóng dưới $d\,(\sin\alpha + 1)/2 = \qty{631.6}{nm}$. Trong ảnh, bậc hai chỉ chứa ánh sáng tím và lam dưới $\qty{466.9}{nm}$, và phần đó nằm ngoài đầu đỏ của bậc một. Bậc không, ở $\qty{-45}{°}$, không vào ảnh. Vì thế trong ảnh không có hai bậc nào chồng lên nhau.
+Liệu một bậc khác có làm hỏng ảnh không? Độ nghiêng cũng tạo chỗ cho bậc hai, nơi $d\,(\sin\alpha + \sin\theta) = 2\lambda$. Vì $\sin\theta$ không quá 1, bậc này chỉ có với các bước sóng dưới $d\,(\sin\alpha + 1)/2 = \qty{631.6}{nm}$. Trong ảnh, bậc hai chỉ chứa ánh sáng tím và lam dưới $\qty{466.9}{nm}$, và phần đó nằm ngoài đầu đỏ của bậc một. Bậc không, ở $\qty{-45}{°}$, không vào ảnh, nên trong ảnh không có hai bậc nào chồng lên nhau.
 
 ## Từ điểm ảnh đến bước sóng
 
@@ -34,7 +34,7 @@ Liệu một bậc khác có làm hỏng ảnh không? Độ nghiêng cũng tạ
 $$ x = x_0 + f\tan\theta , $$ {#eq:spc-lab-pixel}
 đếm dọc theo một hàng của ảnh, trong đó $x_0$ là điểm ảnh của trục và $f$ là tiêu cự của camera tính bằng điểm ảnh. Gần giữa ảnh $\theta$ nhỏ, nên $\sin\theta$ gần bằng $\tan\theta$. Khi đó bậc một của @eq:spc-lab-oblique trở thành một đường thẳng, $\lambda \approx d\sin\alpha + (d/f)(x - x_0)$.
 
-Hệ số góc $d/f$ là bước tăng của bước sóng từ một điểm ảnh sang điểm ảnh kế tiếp. Với đĩa DVD và điện thoại mô hình, có $f = 3000$ điểm ảnh, bước này bằng $\qty{0.2467}{nm}$ trên một điểm ảnh, và khoảng từ $\qty{400}{nm}$ đến $\qty{700}{nm}$ trải trên 1245 điểm ảnh. Nhưng các bước không đều nhau: càng ra xa, chúng càng nhỏ lại. Vì sao? Một góc quay nhỏ $\Delta\theta$ dời vạch đi $f\,\Delta\theta/\cos^2\theta$ điểm ảnh và dời bước sóng đi $d\cos\theta\,\Delta\theta$. Vậy mỗi điểm ảnh ứng với $(d/f)\cos^3\theta$. Ở $\qty{700}{nm}$, nơi $\theta = \qty{13.8}{°}$, giá trị này là $\qty{0.2259}{nm}$, ít hơn 8 phần trăm so với ở giữa.
+Hệ số góc $d/f$ là bước tăng của bước sóng từ một điểm ảnh sang điểm ảnh kế tiếp. Với đĩa DVD và điện thoại mô hình, có $f = 3000$ điểm ảnh, bước này bằng $\qty{0.2467}{nm}$ trên một điểm ảnh, và khoảng từ $\qty{400}{nm}$ đến $\qty{700}{nm}$ trải trên 1245 điểm ảnh. Nhưng các bước không đều nhau: càng ra xa, chúng càng nhỏ lại. Một góc quay nhỏ $\Delta\theta$ dời vạch đi $f\,\Delta\theta/\cos^2\theta$ điểm ảnh và dời bước sóng đi $d\cos\theta\,\Delta\theta$. Vậy mỗi điểm ảnh ứng với $(d/f)\cos^3\theta$. Ở $\qty{700}{nm}$, nơi $\theta = \qty{13.8}{°}$, giá trị này là $\qty{0.2259}{nm}$, ít hơn 8 phần trăm so với ở giữa.
 
 Vì vậy đường thẳng qua các vạch thuỷ ngân chỉ là một mô hình của phép hiệu chuẩn, không phải định luật chính xác. Trong mô hình của thí nghiệm này, nó tốt đến khoảng $\qty{0.5}{nm}$ giữa $\qty{405}{nm}$ và $\qty{579}{nm}$, và kém hơn ra ngoài khoảng đó. Nhưng nó có một cái lợi: bạn không cần biết $d$, $\alpha$, $f$ hay $x_0$, vì các vạch thuỷ ngân đã xác định đường thẳng.
 
@@ -103,7 +103,7 @@ Phép hiệu chuẩn của bản ghi mẫu, từ các số đọc mô phỏng. (
 
 Đèn natri áp suất thấp cho một vạch ở điểm ảnh 2268, cách $\bar{x}$ là $329{,}2$ điểm ảnh. Theo @eq:spc-lab-line nó nằm ở $\qty{508.519}{nm} + \qty{0.24410}{nm} \times 329{,}2 = \qty{588.88}{nm}$. Theo @eq:spc-lab-sigma, với $\sigma_x = 1$ điểm ảnh,
 $$ \sigma_\lambda^2 = (\qty{0.189}{nm})^2 + (329.2 \times \qty{0.000627}{nm})^2 + (\qty{0.244}{nm})^2 = \qty{0.138}{nm^2} , $$
-nên $\lambda = \qty{588.88}{nm} \pm \qty{0.37}{nm}$. Giá trị này phù hợp với D2 ở $\qty{588.995}{nm}$, và hai vạch D nhập vào nó. Vì sao lại viết đường thẳng quanh điểm trung bình? Nếu viết với tung độ gốc tại điểm ảnh 0, cùng đường thẳng đó có tung độ gốc cách số liệu 1939 điểm ảnh. Tung độ gốc ấy tương quan với hệ số góc theo hệ số tương quan $-0{,}988$, nên cần đến số hạng hiệp phương sai. Thiếu số hạng này, độ bất định do phép khớp ở vạch natri sẽ ra $\qty{1.88}{nm}$ thay vì $\qty{0.28}{nm}$.
+nên $\lambda = \qty{588.88}{nm} \pm \qty{0.37}{nm}$. Giá trị này phù hợp với D2 ở $\qty{588.995}{nm}$, và hai vạch D nhập vào nó. Đường thẳng được viết quanh điểm trung bình để tránh số hạng hiệp phương sai. Nếu viết với tung độ gốc tại điểm ảnh 0, cùng đường thẳng đó có tung độ gốc cách số liệu 1939 điểm ảnh. Tung độ gốc ấy tương quan với hệ số góc theo hệ số tương quan $-0{,}988$, nên cần đến số hạng hiệp phương sai. Thiếu số hạng này, độ bất định do phép khớp ở vạch natri sẽ ra $\qty{1.88}{nm}$ thay vì $\qty{0.28}{nm}$.
 
 Các nguồn sáng khác của bản ghi mẫu, với độ bất định của @eq:spc-lab-sigma:
 

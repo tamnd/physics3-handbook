@@ -151,11 +151,13 @@
 - id: self-stability
   term:
     en: self-stability
+    vi: tự ổn định
   home: B1/05-bicycles-and-balance/04-bik-self-stability
   prerequisites: [trail, gyroscope]
 - id: rolling-resistance
   term:
     en: rolling resistance
+    vi: lực cản lăn
   home: B1/05-bicycles-and-balance/05-bik-power-and-braking
   prerequisites: [normal-force, rolling-without-slipping]
 - id: thermal-diffusivity

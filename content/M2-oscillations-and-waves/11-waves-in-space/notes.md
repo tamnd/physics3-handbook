@@ -12,7 +12,7 @@ Christian Doppler proposed the effect in Prague in 1842 [@doppler1842]. In 1845 
 
 ## Uses today
 
-- Doctors measure the speed of blood in the arteries and the heart with ultrasound. The probe sends a wave of a few megahertz, and the moving blood cells send it back with a Doppler shift. The shift is a moving source and a moving observer at once, as in @sec:wsp-both-moving.
+- Doctors measure the speed of blood in the arteries and the heart with ultrasound. The probe sends a wave of a few megahertz, and the moving blood cells send it back with a Doppler shift. Each cell is first a moving observer of the wave and then a moving source, as in @sec:wsp-both-moving.
 - Weather radars measure the speed of the wind inside storms from the Doppler shift of the radio waves that the drops of rain send back. A radar gun measures the speed of a car in the same way.
 - Noise maps of roads and airports use the inverse square law of @eq:wsp-inverse-square, with the corrections of @sec:wsp-inverse-square-limits for the ground, for walls and for the absorption of the air.
 - Makers of violins and guitars tap the free plates of the top and the back, and look at their Chladni patterns, to tune the plates before they glue them.

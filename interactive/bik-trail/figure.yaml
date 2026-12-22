@@ -1,0 +1,60 @@
+# B1, chapter 5, fig:bik-geometry. The front of a bicycle from the side, the front to the right, with a wheel of
+# radius r = 0.34 m (with its tyre). The reader sets the head angle theta and the fork offset d; the trail
+# c = (r cos(theta) - d)/sin(theta) (eq:bik-trail), the normal trail c_n = r cos(theta) - d (eq:bik-normal-trail) and
+# the steer torque tau = F_N,F c_n sin(phi) at a lean of 5 degrees (eq:bik-steer-torque) change with them. The load
+# on the front wheel is F_N,F = 0.40 x 80 kg x g = 314 N, the model values of sec:bik-steering-geometry. At the start
+# values, 66 degrees and 45 mm, it is the still picture, figs/B1/b1-05-geometry.py.
+inputs:
+  - key: th
+    label:
+      en: "Head angle, <var>θ</var> (°)"
+      vi: "Góc cổ lái, <var>θ</var> (°)"
+    min: 60
+    max: 80
+    step: 1
+    start: 66
+  - key: d
+    label:
+      en: "Fork offset, <var>d</var> (mm)"
+      vi: "Độ lệch phuộc, <var>d</var> (mm)"
+    min: 0
+    max: 120
+    step: 1
+    start: 45
+readout:
+  - key: c
+    label: "<var>c</var>"
+    unit: "mm"
+    digits: 1
+  - key: cn
+    label: "<var>c</var><sub>n</sub>"
+    unit: "mm"
+    digits: 1
+  - key: tau
+    label:
+      en: "<var>τ</var> at a lean of 5°"
+      vi: "<var>τ</var> khi nghiêng 5°"
+    unit: "N m"
+    digits: 2
+say:
+  positive:
+    en: "The contact point is {c} mm behind the place where the axis meets the ground. At a lean of 5° the ground turns the wheel into the lean with {tau} N m."
+    vi: "Điểm tiếp xúc nằm sau chỗ trục lái gặp mặt đất {c} mm. Khi xe nghiêng 5°, mặt đất xoay bánh xe vào phía nghiêng với {tau} N m."
+  zero:
+    en: "The contact point is almost on the steering axis. The ground gives almost no steer torque in a lean."
+    vi: "Điểm tiếp xúc gần như nằm trên trục lái. Khi xe nghiêng, mặt đất gần như không cho mômen lái."
+  negative:
+    en: "The offset is larger than r cos θ, so the contact point is ahead of the axis: the trail is negative, and a lean turns the wheel away from the lean."
+    vi: "Độ lệch lớn hơn r cos θ, nên điểm tiếp xúc nằm trước trục lái: khoảng vết âm, và khi xe nghiêng, bánh xe bị xoay ra khỏi phía nghiêng."
+# ex:bik-trail: theta = 73 degrees and d = 45 mm give c_n = 54.4 mm and c = 56.9 mm. sec:bik-steering-geometry: at a
+# lean of 5 degrees, tau = 314 N x 0.0544 m x sin 5 degrees = 1.49 N m. The still picture: 66 degrees and 45 mm.
+# sec:bik-steering-geometry: the trail is negative when d > r cos(theta).
+checks:
+  - in: {th: 73, d: 45}
+    out: {c: 56.89230265402289, cn: 54.406379605730514, tau: 1.4885547790970444, say: positive}
+  - in: {th: 66, d: 45}
+    out: {c: 102.1191204721302, cn: 93.29045864577208, say: positive}
+  - in: {th: 73, d: 110}
+    out: {c: -11.077661517641738, cn: -10.59362039426949, tau: -0.28984072052037124, say: negative}
+  - in: {th: 73, d: 99}
+    out: {say: zero}

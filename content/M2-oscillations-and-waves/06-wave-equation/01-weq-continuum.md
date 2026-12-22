@@ -2,7 +2,7 @@
 title: From the chain to the string
 ---
 
-A string is a chain of beads whose spacing is too small to see. This section takes the equation of the chain from Chapter 5 and lets the spacing go to zero. The equation of each bead becomes one equation for the whole string, and the [dispersion relation]{.idx} of the chain becomes a straight line.
+From close by, the bead chain of a window blind is a row of small balls. From across the room it is a smooth cord. A string is such a chain, with a spacing too small to see from any distance. In this section we take the equation of the chain from Chapter 5 and let the spacing go to zero. The equation of each bead becomes one equation for the whole string, and the [dispersion relation]{.idx} of the chain becomes a straight line.
 
 ## The chain with a small spacing
 

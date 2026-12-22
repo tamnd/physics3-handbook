@@ -94,7 +94,7 @@ Giếng thế của Trái Đất: $U(r) = -GMm/r$ ở bên ngoài bề mặt. M�
 
 ::: derivation der:escape-speed (Tốc độ vũ trụ cấp II)
 Một vật ở cách tâm một khoảng $r$ có tốc độ $v$. Năng lượng @eq:energy-gravity của nó không âm khi và chỉ khi
-$$ \tfrac12 m v^2 \ge \frac{GMm}{r}, \qquad \text{that is} \qquad v^2 \ge \frac{2GM}{r} . $$
+$$ \tfrac12 m v^2 \ge \frac{GMm}{r}, \qquad \text{tức là} \qquad v^2 \ge \frac{2GM}{r} . $$
 Vậy vật thoát ra được khi tốc độ của nó ít nhất bằng
 $$ v_\text{esc} = \sqrt{\frac{2GM}{r}} . $$ {#eq:escape-speed}
 :::

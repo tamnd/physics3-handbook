@@ -1,12 +1,12 @@
 ---
 title: Những sai lầm thường gặp về bầu trời
 source: content/A1-astronomy/01-the-sky-from-your-window/07-sky-misconceptions.md
-source_hash: "beb76d28"
+source_hash: "c6ba7abe"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Ai cũng đã từng ngắm bầu trời, nên ai cũng đến với thiên văn học cùng những ý nghĩ sẵn có về nó. Một số ý nghĩ là đúng, và một số sai theo những cách khó nhận ra khi đứng trên mặt đất. Mỗi khung dưới đây nêu một ý nghĩ thường gặp, nói vì sao nó sai và chỉ ra mục giải quyết nó.
+Ai cũng đã từng ngắm bầu trời, nên ai cũng đến với thiên văn học cùng những ý nghĩ sẵn có về nó. Một số ý nghĩ là đúng, nhưng một số sai theo những cách khó nhận ra khi đứng trên mặt đất. Mỗi khung dưới đây nêu một ý nghĩ thường gặp, nói vì sao nó sai và chỉ ra mục giải quyết nó.
 
 ::: misconception mis:sky-seasons-distance (Các mùa đến từ khoảng cách đến Mặt Trời)
 "Mùa hè nóng vì Trái Đất ở gần Mặt Trời hơn." Trái Đất ở gần Mặt Trời nhất vào đầu tháng 1, trong mùa đông của bán cầu bắc, và xa nhất vào đầu tháng 7. Ánh sáng Mặt Trời chỉ thay đổi 7 phần trăm do khoảng cách. Nếu khoảng cách tạo ra các mùa, cả hai nửa Trái Đất sẽ có mùa hè cùng một lúc; trên thực tế, Sydney có mùa hè khi Hà Nội có mùa đông. Các mùa đến từ độ nghiêng của trục, điều làm thay đổi độ cao của Mặt Trời lúc giữa trưa và độ dài của ngày. Ở Hà Nội, hai yếu tố này cho lượng ánh sáng Mặt Trời vào tháng 6 gấp 1,7 lần vào tháng 12, ở cùng khoảng cách tới Mặt Trời. @sec:sky-sun-year tính điều này, và M1 gặp cùng ý này từ quỹ đạo ở @mis:seasons-distance.
@@ -33,7 +33,7 @@ Ai cũng đã từng ngắm bầu trời, nên ai cũng đến với thiên văn
 :::
 
 ::: misconception mis:sky-day-one-turn (Một ngày là một vòng quay của Trái Đất)
-"Trái Đất quay một vòng trong 24 giờ." Nó quay một vòng so với các ngôi sao trong 23 h 56 min 4 s, tức một ngày sao. 24 giờ của ngày mặt trời dài hơn một chút. Trong một ngày, Trái Đất di chuyển trên quỹ đạo của nó, nên nó phải quay thêm khoảng một độ để đưa Mặt Trời trở lại kinh tuyến trời. Trong một năm, số ngày sao nhiều hơn số ngày mặt trời một ngày. @sec:sky-time tính điều này.
+"Trái Đất quay một vòng trong 24 giờ." Nó quay một vòng so với các ngôi sao trong 23 h 56 min 4 s, tức một ngày sao. 24 giờ của ngày mặt trời dài hơn một chút, vì trong một ngày Trái Đất di chuyển trên quỹ đạo. Vậy nó phải quay thêm khoảng một độ để đưa Mặt Trời trở lại kinh tuyến trời. Trong một năm, số ngày sao nhiều hơn số ngày mặt trời một ngày. @sec:sky-time tính điều này.
 :::
 
 ::: misconception mis:sky-pole-permanent (Sao cực lúc nào cũng là Polaris)

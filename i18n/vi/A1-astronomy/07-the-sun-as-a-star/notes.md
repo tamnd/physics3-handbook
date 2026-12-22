@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/07-the-sun-as-a-star/notes.md
-source_hash: 8c05ebcb
+source_hash: 87b666c2
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -18,6 +18,10 @@ Chỉ trong tám trang, bài báo năm 1956 của Patterson trình bày năm thi
 
 Khối lượng nguyên tử do Aston đo năm 1920 [@aston1920] và bài diễn văn của Eddington ở Cardiff [@eddington1920] ra đời chỉ cách nhau vài tháng. Đến năm 1939, Bethe mới tìm ra cụ thể các phản ứng mà Eddington chỉ đoán được [@bethe1939].
 
+Năm 1928, Gamow giải thích phân rã alpha bằng hiện tượng xuyên hầm [@gamow1928]. Một năm sau, Atkinson và Houtermans dùng cùng ý tưởng ấy cho các proton trong tâm nóng của ngôi sao [@atkinson1929]. Năm 1938, Bethe và Critchfield tính ra tốc độ của bước đầu tiên trong chuỗi proton-proton [@bethe1938].
+
+Davis bắt đầu đếm nguyên tử agon ở Homestake vào những năm 1960. Bài báo cuối cùng trình bày toàn bộ số liệu từ năm 1970, gồm 108 lượt đo, cùng với phương pháp [@cleveland1998]. Năm 2002, SNO giải quyết dứt điểm câu hỏi này nhờ hai phản ứng của nó [@ahmad2002].
+
 ## Ứng dụng ngày nay
 
 Các giá trị danh định năm 2015 của IAU là đơn vị chứ không phải kết quả đo. Prša và cộng sự giải thích lí do. Mỗi tác giả dùng một giá trị riêng cho Mặt Trời, nên bán kính và độ trưng tính theo đơn vị Mặt Trời không so được với nhau ở độ chính xác của phép đo ngày nay [@prsa2016]. Giờ đây, một ngôi sao "2 bán kính Mặt Trời danh định" có cùng một độ dài trong mọi bài báo.
@@ -25,6 +29,10 @@ Các giá trị danh định năm 2015 của IAU là đơn vị chứ không ph�
 Giá trị thấp hơn của TIM cũng kéo theo thay đổi trong các mô hình khí hậu. Kopp và Lean trình bày bằng chứng cho $\qty{1360.8}{W/m^2}$ và cho biết đầu vào của mô hình dịch đi $\qty{4.6}{W/m^2}$ thì có ý nghĩa gì [@kopp2011]. Chuỗi số liệu của TSIS-1 nối tiếp chuỗi của SORCE, có hai năm chồng lên nhau để so hai thiết bị với nhau [@kopp2021].
 
 Khi chưa ai biết vì sao có chênh lệch 0,34 phần trăm, Butler và cộng sự đã liệt kê mọi chỗ khiến các bức xạ kế có thể lệch nhau, từ lỗ chính xác đến hốc thu. Họ đề nghị đem chúng so với nhau trong cùng một phòng thí nghiệm [@butler2008]. Các phép thử sau đó đã phát hiện ánh sáng tán xạ nói ở @sec:str-solar-constant [@kopp2011].
+
+Neutrino của chu trình CNO là loại yếu nhất trong các loại chính. Borexino, một máy dò dùng chất nhấp nháy lỏng đặt dưới núi Gran Sasso ở Ý, đã thấy chúng vào năm 2020. Chúng cho thấy chu trình này tạo ra khoảng 1 phần trăm năng lượng của Mặt Trời [@borexino2020].
+
+Mô hình trong @fig:str-model là mô hình B16-GS98 của Vinyoles và cộng sự [@vinyoles2017]. Các tệp của nó được đọc từ những bản sao đi kèm hai chương trình, SolarAxionFlux [@hoof2021] và PEANUTS [@gonzalo2024]. Phổ của các neutrino lấy từ Bahcall [@bahcall1997], riêng phổ của bo-8 lấy từ Winter và cộng sự [@winter2006]. Bahcall chỉ ra rằng các thông lượng neutrino đo được phải cộng lại khớp với độ trưng của Mặt Trời [@bahcall2002]. Trước B16 là các mô hình của Bahcall và cộng sự [@bahcall2001; @bahcall2006].
 
 Đường đẳng thời chì đến nay vẫn là đồng hồ đo tuổi các vật rắn cổ nhất. Connelly và cộng sự định tuổi các bao thể màu trắng trong thiên thạch bằng phương pháp chì-chì, có hiệu chỉnh theo tỉ số $k$ giữa urani-238 và urani-235 đo riêng cho từng mẫu [@connelly2012]. Các hạt zircon ở Jack Hills, Tây Úc, được định tuổi bằng đồng hồ urani-chì nằm ngay trong mỗi hạt [@wilde2001].
 
@@ -34,6 +42,8 @@ Khi chưa ai biết vì sao có chênh lệch 0,34 phần trăm, Butler và cộ
 - Carroll và Ostlie suy ra thời gian Kelvin-Helmholtz và năng lượng của quả cầu khí ở trình độ giáo trình năm hai [@carroll2007, Mục 10.3].
 - Bài viết của Dalrymple trình bày ngắn gọn về tuổi Trái Đất cho bạn đọc đã biết chút vật lí [@dalrymple2001].
 - Kragh kể lịch sử các ý tưởng về năng lượng Mặt Trời từ năm 1840 đến năm 1910, trước khi có vật lí hạt nhân [@kragh2016].
+- Carroll và Ostlie dựng cấu trúc bên trong của ngôi sao từ cân bằng thủy tĩnh và các phản ứng hạt nhân, và có bàn về neutrino Mặt Trời [@carroll2007, Chương 10 và 11].
+- Giáo trình OpenStax theo dõi chuỗi proton-proton, mô hình bên trong và các neutrino trong ba mục ngắn [@fraknoi2022, Mục 16.2 đến 16.4].
 
 ## Thảo luận
 
@@ -42,6 +52,8 @@ Khi chưa ai biết vì sao có chênh lệch 0,34 phần trăm, Butler và cộ
 - Giá trị danh định được cố định và không bao giờ đổi, còn phép đo thì ngày càng chính xác. Vì sao các nhà thiên văn cần cả hai?
 - Tính trên mỗi kilôgam, Mặt Trời tỏa ra công suất còn ít hơn cơ thể người. Vậy sao ta lại thấy nó nóng đến thế?
 - Kelvin đúng về vật lí nhưng sai về đáp số. Ông đã thiếu hiểu biết gì? Vật lí ngày nay có rút ra được bài học nào không?
+- Suốt ba mươi năm, mô hình Mặt Trời và số neutrino đếm được không khớp nhau. Cuối cùng mô hình đúng, còn vật lí hạt phải sửa. Nếu là bạn, bạn đã cân nhắc hai bên thế nào?
+- Ánh sáng ta thấy đã rời lõi từ rất lâu, còn neutrino mới rời lõi vài phút trước. Nếu hôm nay lõi thay đổi, mỗi thứ có thể cho ta biết điều gì?
 - Darwin và các nhà địa chất không có đồng hồ, chỉ có tốc độ bào mòn và tốc độ bồi tụ. So với một phép tính, nhà vật lí nên tin những ước tính như vậy đến đâu?
 - Đường thẳng của Patterson chỉ có năm điểm và không có thanh sai số. Tuổi tìm từ năm điểm đáng tin đến mức nào?
 - Eddington đoán ra nguồn năng lượng Mặt Trời hai mươi năm trước khi có ai biết các phản ứng. Lập luận của ông có phải là chứng minh không? Điều gì khiến nó thuyết phục?

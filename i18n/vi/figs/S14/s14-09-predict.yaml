@@ -1,0 +1,7 @@
+# The labels of figs/S14/s14-09-predict.py in Vietnamese.
+'reading (kg)': 'số chỉ (kg)'
+'at rest': 'khi đứng yên'
+'starts up': 'bắt đầu đi lên'
+'moves up steadily': 'đi lên đều'
+'stops': 'dừng lại'
+'Empty axes. The horizontal axis is the time t in seconds, with no numbers. The vertical axis is the reading of the scale in kilograms, with one tick marked 60.0. A dashed horizontal line at 60.0 is marked at rest. Two thin vertical lines split the time into three parts, named starts up, moves up steadily and stops.': 'Hệ trục trống. Trục ngang là thời gian t tính bằng giây, không có số. Trục đứng là số chỉ của cân tính bằng kilôgam, với một vạch ghi 60,0. Một đường ngang nét đứt tại 60,0 ghi khi đứng yên. Hai đường đứng mảnh chia thời gian thành ba phần, có tên bắt đầu đi lên, đi lên đều và dừng lại.'

@@ -69,3 +69,45 @@ A block of glass on a page. Seen from above, the print seems to lie at the appar
 ::: exercise exr:rfr-prism-index {level=2 kind=data}
 A student measures the minimum deviation of a prism of an unknown glass on a spectrometer, with the yellow light of a sodium lamp. The apex angle is $60.0^\circ \pm 0.1^\circ$ and the minimum deviation is $46.0^\circ \pm 0.1^\circ$. (a) Find the index. (b) Find the change of $n$ when $\delta_\mathrm{m}$ changes by $0.1^\circ$, and when $A$ changes by $0.1^\circ$. (c) Combine the two to give the uncertainty of $n$. (d) To which kind of glass could the prism belong? Crown glass has $n \approx 1.52$, and dense flint glass has $n \approx 1.6$ to $1.7$.
 :::
+
+## Total internal reflection
+
+::: exercise exr:rfr-critical-angles {level=1 kind=computation}
+Find the critical angle for light that goes (a) from ice, with $n = 1.31$, into air; (b) from glass, with $n = 1.52$, into water. (c) Find it for light that goes from diamond, with $n = 2.42$, into water. (d) Use (c) to explain why a diamond under water sparkles less than in air.
+:::
+
+::: exercise exr:rfr-pool-lamp {level=2 kind=context}
+A small lamp lies on the bottom of a still pool \qty{2.0}{m} deep. (a) Light leaves the surface only inside a circle above the lamp. Find its radius. (b) A round mat floats with its centre above the lamp. What is its smallest diameter if it hides the lamp from every eye in the air? (c) The pool is filled to \qty{3.0}{m}. Find the new radius of the circle. (d) Compare the circle with the window of @fig:rfr-window, and explain why the two have the same size at the same depth.
+:::
+
+::: exercise exr:rfr-prism-water {level=2 kind=context}
+A glass prism with angles of $45^\circ$, $90^\circ$ and $45^\circ$, and $n = 1.52$, turns a beam by $90^\circ$ as in @fig:rfr-tir-prism. (a) Show that the beam is totally reflected at the long face in air. (b) A drop of water, with $n = 1.333$, now covers the long face where the beam meets it (@fig:rfr-exr-prism-water). Find the critical angle at the face, and the angle at which light goes on into the water. (c) Find the least index of a liquid on the face that lets light out at this point. (d) A finger pressed on the face leaves bright and dark lines in the reflected beam. Use (c) to explain why.
+
+::: figure fig:rfr-exr-prism-water {fig=e3-02-exr-prism-water width=0.6}
+A reflecting prism with a drop of water on its long face. Where the drop covers the face, the beam is no longer totally reflected, and a part of it goes on into the water.
+:::
+:::
+
+::: exercise exr:rfr-bent-jet {level=3 kind=derivation}
+A rod of water or glass of radius $a$ and index $n$ is bent into an arc. Its axis has the radius $R$ about the centre $O$ of the bend (@fig:rfr-exr-bend). A ray runs parallel to the axis where the bend starts, at the distance $r_0$ from $O$, with $R - a \le r_0 \le R + a$. (a) Show that the ray meets the outer surface at the angle $\theta$ from its normal with $\sin\theta = r_0/(R + a)$. (b) Which ray meets the outer surface at the smallest angle? (c) Show that all these rays are totally reflected if $R/a \ge (n + 1)/(n - 1)$. (d) Find the least $R$ for a jet of water \qty{4.0}{mm} across, and for a glass rod with $n = 1.52$ of the same size.
+
+::: figure fig:rfr-exr-bend {fig=e3-02-exr-bend width=0.6}
+A rod of radius $a$ bent about the centre $O$, with its axis at the radius $R$. A ray that runs parallel to the axis at the distance $r_0$ from $O$ meets the outer surface at the angle $\theta$ from the normal. The normal points to $O$.
+:::
+:::
+
+## Optical fibres
+
+::: exercise exr:rfr-plastic-fibre {level=2 kind=computation}
+A plastic fibre for short links has a core with $n_1 = 1.49$ and a cladding with $n_2 = 1.40$. (a) Find its numerical aperture and its acceptance angle in air. (b) Find the acceptance angle when the end of the fibre is in water. (c) Find the spread of a short pulse after \qty{50}{m} of this fibre. About how many pulses can it carry in each second? (d) Compare the spread with that of the glass fibre of @ex:rfr-fibre-1km over the same length. Why does a large numerical aperture cost speed?
+:::
+
+::: exercise exr:rfr-fibre-loss {level=1 kind=computation}
+A link \qty{80}{km} long uses a fibre that loses 0.20 dB in each kilometre, and two connectors that lose 0.5 dB each. (a) Find the total loss in decibels. (b) What fraction of the power arrives? (c) The laser sends \qty{2.0}{mW}, and the receiver needs at least \qty{1.0}{\micro W}. Does the link work? (d) Find the greatest length of fibre for which it works.
+:::
+
+## The lab
+
+::: exercise exr:rfr-lab-data {level=2 kind=data}
+Use the simulated readings of the table in @sec:rfr-tank-lab. (a) Find the mean of the eight ratios $\sin\theta_1/\sin\theta_2$, their standard deviation, and the standard error of the mean. (b) Let $\theta_2$ be read $0.5^\circ$ too large. Find the change of the ratio for the row at $10^\circ$ and for the row at $80^\circ$. (c) Explain why the slope of the straight line through the origin is a better way to find $n$ than the plain mean. (d) Use the fitted slope to predict the critical angle, and compare it with the reading of $48.5^\circ \pm 0.5^\circ$.
+:::

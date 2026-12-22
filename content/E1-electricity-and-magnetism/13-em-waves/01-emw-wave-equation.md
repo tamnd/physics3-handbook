@@ -2,9 +2,9 @@
 title: The wave equation
 ---
 
-Chapter 12 ended with the four [equations of Maxwell]{.idx key="Maxwell's equations!in empty space"} (@sec:mxw-equations). In a region of empty space, with no charges and no currents, they are (@eq:mxw-vacuum)
+On a clear night, look at a star. Its light left it years ago, and all that time the light crossed empty space, with no charge near it to make a field. Something must have kept it going. The four [equations of Maxwell]{.idx key="Maxwell's equations!in empty space"} of @sec:mxw-equations can tell us what. In a region with no charges and no currents, they are (@eq:mxw-vacuum)
 $$ \nabla\cdot\mathbf{E} = 0 , \qquad \nabla\cdot\mathbf{B} = 0 , \qquad \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t} , \qquad \nabla\times\mathbf{B} = \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t} . $$ {#eq:emw-vacuum}
-The last two equations tie the two fields together. A magnetic field that changes in time makes an electric field that circles it (Faraday's law, Chapter 10). An electric field that changes in time makes a magnetic field that circles it (the displacement current of @sec:mxw-displacement). So a changing $\mathbf{E}$ makes a changing $\mathbf{B}$, which makes a changing $\mathbf{E}$, and so on. Can the two fields keep each other going, far from any charge? This section shows that they can. The pattern of the fields then moves through space, at a speed that the equations fix.
+The last two equations tie the two fields together. A magnetic field that changes in time makes an electric field that circles it (Faraday's law, Chapter 10). An electric field that changes in time makes a magnetic field that circles it (the displacement current of @sec:mxw-displacement). So a changing $\mathbf{E}$ makes a changing $\mathbf{B}$, which makes a changing $\mathbf{E}$, and so on. This section shows that the two fields can keep each other going in this way, far from any charge. Their pattern then moves through space, at a speed that the equations fix.
 
 ## A step that moves
 
@@ -27,15 +27,15 @@ $$ B = \mu_0\varepsilon_0\,vE . $$ {#eq:emw-step-ampere}
 $$ v = \frac{1}{\sqrt{\mu_0\varepsilon_0}} , \qquad E = vB . $$ {#eq:emw-step-speed}
 :::
 
-The front cannot move at any speed we like. Faraday's law needs a moving $\mathbf{B}$ to make the $\mathbf{E}$, and the Ampère-Maxwell law needs a moving $\mathbf{E}$ to make the $\mathbf{B}$. The two agree at one speed only. And the front cannot stand still: with $v = 0$ both laws give zero fields. The step is the first electromagnetic wave of this chapter.
+So we cannot choose the speed of the front. Faraday's law needs a moving $\mathbf{B}$ to make the $\mathbf{E}$, and the Ampère-Maxwell law needs a moving $\mathbf{E}$ to make the $\mathbf{B}$. The two agree at one speed only. Nor can the front stand still, because with $v = 0$ both laws give zero fields. This step is the first electromagnetic wave of the chapter.
 
 ## The wave equation in one dimension
 
-The step is a special pattern. Now take any pattern of the same kind: $\mathbf{E}$ along $x$ and $\mathbf{B}$ along $y$, with sizes that depend on $z$ and $t$ but not on $x$ or $y$,
+A step is a special pattern, and a radio signal or a flash of light has another shape. Does the speed depend on the shape? To find out, take any pattern of the same kind: $\mathbf{E}$ along $x$ and $\mathbf{B}$ along $y$, with sizes that depend on $z$ and $t$ but not on $x$ or $y$,
 $$ \mathbf{E} = E_x(z, t)\,\hat{\mathbf{x}} , \qquad \mathbf{B} = B_y(z, t)\,\hat{\mathbf{y}} . $$
 The divergences are zero, because $E_x$ does not change along $x$ and $B_y$ does not change along $y$. In the curl of $\mathbf{E}$, written in components as in @eq:mxw-curl-cartesian, the only term that is not zero is $\partial E_x/\partial z$, in the $y$ component. In the curl of $\mathbf{B}$ the only term is $-\partial B_y/\partial z$, in the $x$ component. So the two curl equations of @eq:emw-vacuum become
 $$ \frac{\partial E_x}{\partial z} = -\frac{\partial B_y}{\partial t} , \qquad \frac{\partial B_y}{\partial z} = -\mu_0\varepsilon_0\,\frac{\partial E_x}{\partial t} . $$ {#eq:emw-curl-1d}
-Each equation says how a change in space of one field goes with a change in time of the other. We can remove $B_y$ from the pair.
+Each equation says how a change in space of one field goes with a change in time of the other. But each equation contains both fields. To get an equation for $E_x$ only, we remove $B_y$ from the pair.
 
 ::: derivation der:emw-wave-1d (The wave equation in one dimension)
 Take the derivative of the first equation of @eq:emw-curl-1d with respect to $z$:
@@ -45,7 +45,7 @@ $$ \frac{\partial^2 E_x}{\partial z^2} = \mu_0\varepsilon_0\,\frac{\partial^2 E_
 Take the derivative of the second equation with respect to $z$ and use the first, and you get the same equation for $B_y$.
 :::
 
-An equation of the form $\partial^2 f/\partial z^2 = (1/v^2)\,\partial^2 f/\partial t^2$ is the **wave equation** in one dimension. The waves on a stretched string and the waves of sound in a pipe obey it too, each with its own speed $v$. For the fields, $1/v^2 = \mu_0\varepsilon_0$, the same speed as for the step. We write this speed $c$:
+An equation of the form $\partial^2 f/\partial z^2 = (1/v^2)\,\partial^2 f/\partial t^2$ is the **wave equation** in one dimension. The waves on a stretched string and the waves of sound in a pipe obey it too, each with its own speed $v$. For the fields, $1/v^2 = \mu_0\varepsilon_0$, the same speed as for the step, so the shape does not matter. We write this speed $c$:
 $$ c = \frac{1}{\sqrt{\mu_0\varepsilon_0}} . $$ {#eq:emw-c}
 
 ## Patterns that keep their shape
@@ -71,17 +71,17 @@ at every point and every time. The two fields have the same shape and are at the
 
 ## The speed is the speed of light
 
-With the values of the two constants, $\mu_0 = \const[4]{mu_0}$ and $\varepsilon_0 = \const[4]{epsilon_0}$,
+Now put numbers into the formula for $c$. With the values of the two constants, $\mu_0 = \const[4]{mu_0}$ and $\varepsilon_0 = \const[4]{epsilon_0}$,
 $$ c = \frac{1}{\sqrt{\mu_0\varepsilon_0}} = \const[4]{c} . $$
 Check the unit. The newton is a kg m/s$^2$, the tesla is a N/(A m) (Chapter 7), and $\mu_0$ has the unit $\mathrm{N/A^2}$. The unit of $\varepsilon_0$ is the F/m, which is a $\mathrm{C^2/(N\,m^2)}$ by Coulomb's law, and a coulomb is an A s. So $\mu_0\varepsilon_0$ has the unit $\mathrm{C^2/(A^2\,m^2)} = \mathrm{s^2/m^2}$, and $1/\sqrt{\mu_0\varepsilon_0}$ has the unit m/s, a speed.
 
-This is the measured speed of light. [Fizeau]{.idx key="Fizeau, Hippolyte"} had measured it in 1849 with a turning [toothed wheel]{.idx key="speed of light!toothed wheel"}, and found a value near \qty{3.15e8}{m/s}. The two constants come from experiments with charges and currents: $\varepsilon_0$ from the force between charges at rest, and $\mu_0$ from the force between currents. Neither experiment uses light. So the agreement says that light is a wave of $\mathbf{E}$ and $\mathbf{B}$. Maxwell drew this conclusion in the 1860s, and the section on the spectrum, later in this chapter, shows that light is one part of a much wider family.
+This is the measured speed of light. [Fizeau]{.idx key="Fizeau, Hippolyte"} had measured it in 1849 with a turning [toothed wheel]{.idx key="speed of light!toothed wheel"}, and found a value near \qty{3.15e8}{m/s}. Now look at where the two constants come from: $\varepsilon_0$ from the force between charges at rest, and $\mu_0$ from the force between currents. Neither experiment uses light, and yet together they give its speed. So light must be a wave of $\mathbf{E}$ and $\mathbf{B}$. Maxwell drew this conclusion in the 1860s, and @sec:emw-spectrum shows that light is one part of a much wider family.
 
 An **electromagnetic wave** is a pattern of electric and magnetic fields that obeys the equations of Maxwell with no charges near it, and that moves through space at the speed $c$. The **speed of light** in vacuum is this speed $c$. It is the same for radio waves, light and X-rays. Since 2019 the SI fixes $c$ exactly, and so $\mu_0$ and $\varepsilon_0$ are measured; their product is always $1/c^2$.
 
 ## The wave equation in three dimensions
 
-A wave in space need not have its fields along $x$ and $y$, and they can depend on all three coordinates. The same steps work for any field, with one identity for the curl of a curl. For any smooth vector field,
+A lamp sends its light in every direction. The fields of such a wave cannot all lie along $x$ and $y$, and they depend on all three coordinates. The same steps still work, with one identity for the curl of a curl. For any smooth vector field,
 $$ \nabla\times(\nabla\times\mathbf{E}) = \nabla(\nabla\cdot\mathbf{E}) - \nabla^2\mathbf{E} , $$ {#eq:emw-curl-curl}
 where $\nabla^2\mathbf{E}$ is the [Laplacian]{.idx} of each component, $\partial^2 E_x/\partial x^2 + \partial^2 E_x/\partial y^2 + \partial^2 E_x/\partial z^2$ for the $x$ component and so on. Math 3.0 derives the identity by writing out the components (math3:N2, Chapter 15).
 
@@ -95,7 +95,7 @@ $$ \nabla^2\mathbf{E} = \mu_0\varepsilon_0\frac{\partial^2\mathbf{E}}{\partial t
 The equation for $\mathbf{B}$ comes in the same way from the curl of the Ampère-Maxwell law, with $\nabla\cdot\mathbf{B} = 0$ and Faraday's law.
 :::
 
-@fig:emw-chain shows the steps as a chain. Each Cartesian component of each field obeys the same wave equation, with the same speed $c$. But the six components are not free. The two divergence equations and the two curl equations still hold, and @sec:emw-plane-waves shows what they demand of a wave.
+@fig:emw-chain shows the steps as a chain. Each Cartesian component of each field obeys the same wave equation, with the same speed $c$. But we cannot choose the six components freely. The two divergence equations and the two curl equations still hold, and @sec:emw-plane-waves shows what they demand of a wave.
 
 ::: figure fig:emw-chain {fig=e1-13-chain width=1}
 From the equations of Maxwell to the wave equation for $\mathbf{E}$. Follow the arrows: each one names the law or identity used in that step.

@@ -65,7 +65,7 @@ Các bài thực hành của cuốn sách không dùng điện lưới và khôn
 - Một cuộn dây hoặc một dây dẫn nối thẳng vào pin nóng lên trong vài giây. Mắc nối tiếp một điện trở ít nhất 1 Ω, và ngắt mạch sau mỗi lần đọc số.
 - Không mở, không làm chập và không sạc pin lithium bên ngoài bộ sạc của nó.
 - Tụ điện hóa có cực tính và điện áp định mức. Nối tụ đúng chiều và dưới điện áp định mức.
-- Nam châm neodymium kẹp vào da và vỡ khi chúng hút nhau rồi đập vào nhau. Giữ chúng xa máy tạo nhịp tim, thẻ ngân hàng và trẻ nhỏ, vì trẻ có thể nuốt phải.
+- Nam châm neodymi kẹp vào da và vỡ khi chúng hút nhau rồi đập vào nhau. Giữ chúng xa máy tạo nhịp tim, thẻ ngân hàng và trẻ nhỏ, vì trẻ có thể nuốt phải.
 - Bài thực hành của Chương 13 dùng lò vi sóng đúng như khi sản xuất, đóng kín, có thức ăn bên trong, tối đa 20 giây, và có người lớn. Không bao giờ mở lò, không bao giờ chạy lò khi trống, và không cho kim loại vào lò.
 
 ## Số liệu, đơn vị và hằng số
