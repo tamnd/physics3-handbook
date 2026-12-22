@@ -603,47 +603,55 @@
 - id: colour-index
   term:
     en: colour index
+    vi: chỉ số màu
   forms:
     en: [colour indices]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/01-hrd-colour-temperature
   prerequisites: [apparent-magnitude, photometric-band]
 - id: bolometric-correction
   term:
     en: bolometric correction
-  home: A1/08-hr-diagram
+    vi: hiệu chỉnh toàn phần
+  home: A1/08-hr-diagram/01-hrd-colour-temperature
   prerequisites: [absolute-magnitude, luminosity]
 - id: spectral-class
   term:
     en: spectral class
+    vi: loại quang phổ
   forms:
     en: [spectral classes]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/02-hrd-spectral-classes
   prerequisites: [absorption-spectrum, effective-temperature]
 - id: luminosity-class
   term:
     en: luminosity class
+    vi: lớp độ trưng
   forms:
     en: [luminosity classes]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/02-hrd-spectral-classes
   prerequisites: [spectral-class]
 - id: hertzsprung-russell-diagram
   term:
     en: Hertzsprung-Russell diagram
+    vi: biểu đồ Hertzsprung-Russell
   forms:
     en: [HR diagram]
-  home: A1/08-hr-diagram
+    vi: [biểu đồ HR]
+  home: A1/08-hr-diagram/03-hrd-the-diagram
   prerequisites: [luminosity, effective-temperature]
 - id: main-sequence
   term:
     en: main sequence
-  home: A1/08-hr-diagram
+    vi: dãy chính
+  home: A1/08-hr-diagram/03-hrd-the-diagram
   prerequisites: [hertzsprung-russell-diagram]
 - id: giant-star
   term:
     en: giant star
+    vi: sao khổng lồ
   forms:
     en: [giant stars, giant, giants]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/03-hrd-the-diagram
   prerequisites: [hertzsprung-russell-diagram]
 - id: binary-star
   term:

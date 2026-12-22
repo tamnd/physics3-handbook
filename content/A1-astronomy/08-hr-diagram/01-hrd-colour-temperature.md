@@ -12,20 +12,20 @@ where $F_B$ and $F_V$ are the fluxes of the star in the two bands and $F_{B,0}$ 
 
 The distance drops out of @eq:hrd-colour-index. Both fluxes fall as $1/d^2$ by @eq:tel-inverse-square, so their ratio is the same at any distance. A colour index therefore belongs to the star, like its temperature, and needs no parallax. It carries one condition. Dust between the stars dims blue light more than red, so it makes a star look redder than it is. Chapter 10 returns to this reddening, and this section takes stars near enough to neglect it, with one exception.
 
-@fig:hrd-planck-bands shows why the ratio follows the temperature. It draws three black bodies at the temperatures of Betelgeuse, the Sun and Rigel, each scaled to the same height at $\qty{550}{nm}$, in the middle of the band $V$. Over the band $B$ the three curves part: Rigel's stands at 1.7 times its height at $\qty{550}{nm}$, the Sun's near 1 and Betelgeuse's near 0.5. So the ratio $F_B/F_V$ falls as the temperature falls, and $B - V$ rises.
+@fig:hrd-planck-bands shows why the ratio follows the temperature. It draws three black bodies at the temperatures of Betelgeuse, the Sun and Rigel. Each is scaled to the same height at $\qty{550}{nm}$, in the middle of the band $V$. Over the band $B$ the three curves part: Rigel's stands at 1.7 times its height at $\qty{550}{nm}$, the Sun's near 1 and Betelgeuse's near 0.5. So the ratio $F_B/F_V$ falls as the temperature falls, and $B - V$ rises.
 
 ::: figure fig:hrd-planck-bands {fig=a1-08-planck-bands width=0.8}
 Planck's law, @eq:spc-planck, for black bodies at $\qty{12000}{K}$ (solid), $\qty{5772}{K}$ (dashed) and $\qty{3650}{K}$ (dotted), the temperatures of Rigel [@przybilla2006], the Sun and Betelgeuse [@levesque2005]. Each curve is divided by its value at $\qty{550}{nm}$. The grey shapes are the bands $B$ and $V$ of Bessell [@bessell1990], each drawn to a peak of 0.5. Over the band $B$, near $\qty{440}{nm}$, the curves stand at 1.7, 0.98 and 0.51.
 :::
 
-The Gaia spacecraft of @sec:dst-gaia measures colour in its own way. Two of its instruments spread the light of each star into a short spectrum, one in the blue and one in the red. The summed light of each gives the magnitudes $G_\mathrm{BP}$ and $G_\mathrm{RP}$ [@riello2021]. Their difference, $G_\mathrm{BP} - G_\mathrm{RP}$, is the colour of @fig:hrd-gaia-100pc. The two bands are wider than $B$ and $V$, and the red one reaches into the near infrared, where cool stars send much of their light.
+The Gaia spacecraft of @sec:dst-gaia measures colour in its own way. Two of its instruments spread the light of each star into a short spectrum, one in the blue and one in the red. The summed light of each gives the magnitudes $G_\mathrm{BP}$ and $G_\mathrm{RP}$ [@riello2021]. Their difference, $G_\mathrm{BP} - G_\mathrm{RP}$, is the colour of @fig:hrd-gaia-100pc. The two bands are wider than $B$ and $V$. The red one reaches into the near infrared, where cool stars send much of their light.
 
 ## A thermometer for stars
 
 @fig:hrd-colour-temperature sets both colours against the effective temperature of @eq:str-teff. Each dot is the mean star of one spectral type, from a table of stars like the Sun [@pecaut2013]. @sec:hrd-the-diagram calls these stars the main sequence. $B - V$ falls as the temperature rises: 1.42 at $\qty{3850}{K}$, 0.65 at $\qty{5770}{K}$, 0 at $\qty{9700}{K}$ and $-0.33$ at $\qty{44900}{K}$.
 
 ::: figure fig:hrd-colour-temperature {fig=a1-08-colour-temperature width=0.8}
-Colour against effective temperature, with the temperature on a log scale that grows to the left. Filled dots: $B - V$ of the mean dwarfs from class O3 to M8, and hollow circles: $G_\mathrm{BP} - G_\mathrm{RP}$ of the same dwarfs from class B9 down, from the table of Pecaut and Mamajek [@pecaut2013]. Solid line: $B - V$ of a black body through the bands of @fig:tel-passbands. Dashed line: the fit of @eq:hrd-ballesteros [@ballesteros2012], from 3800 to $\qty{10500}{K}$.
+Colour against effective temperature, with the temperature on a log scale that grows to the left. Filled dots: $B - V$ of the mean dwarfs from class O3 to M8. Hollow circles: $G_\mathrm{BP} - G_\mathrm{RP}$ of the same dwarfs from class B9 down. Both are from the table of Pecaut and Mamajek [@pecaut2013]. Solid line: $B - V$ of a black body through the bands of @fig:tel-passbands. Dashed line: the fit of @eq:hrd-ballesteros [@ballesteros2012], from 3800 to $\qty{10500}{K}$.
 :::
 
 The solid line of @fig:hrd-colour-temperature is a black body seen through the two bands. At $\qty{5772}{K}$ it has $B - V = 0.60$, close to the 0.65 of the Sun. But a star is not a black body. Its lines take light out of some wavelengths, and its atmosphere sends out more at others. Against the black body of the same temperature, the stars are bluer by 0.14 at $\qty{9700}{K}$ and redder by about 0.25 near $\qty{3800}{K}$.
@@ -61,7 +61,7 @@ For the Sun, $M_V = 4.81$ by @ex:dst-sun-absolute, so $BC_{V,\odot} = 4.74 - 4.8
 @fig:hrd-bc shows the correction against the effective temperature. It is close to 0 between about 6000 and $\qty{8000}{K}$, and it falls steeply on both sides. Wien's law, @eq:spc-wien, tells why. A star at $\qty{40000}{K}$ has its peak at $b/T = \qty{72}{nm}$, far in the ultraviolet, and one at $\qty{3000}{K}$ at $\qty{966}{nm}$, in the infrared. Both send most of their light outside the band $V$. Their $M_V$ then counts only a small part of their power, and the correction is large and negative.
 
 ::: figure fig:hrd-bc {fig=a1-08-bc width=0.8}
-The bolometric correction $BC_V = M_\mathrm{bol} - M_V$ against the effective temperature, on a log scale that grows to the left. Filled dots: the mean dwarfs from class O3 to M8 [@pecaut2013]. Hollow circles: models of red supergiants at 3500 to $\qty{4000}{K}$ [@levesque2005]. The Sun has $-0.07$, Rigel $-0.78$ [@przybilla2006] and Betelgeuse $-1.57$ [@levesque2005]. The correction is near 0 for stars of 6000 to $\qty{8000}{K}$, which send much of their light in $V$, and reaches $-4$ for the hottest dwarfs and $-5.7$ for the coolest.
+The bolometric correction $BC_V = M_\mathrm{bol} - M_V$ against the effective temperature, on a log scale that grows to the left. Filled dots: the mean dwarfs from class O3 to M8 [@pecaut2013]. Hollow circles: models of red supergiants at 3500 to $\qty{4000}{K}$ [@levesque2005]. The Sun has $-0.07$, Rigel $-0.78$ [@przybilla2006] and Betelgeuse $-1.57$ [@levesque2005]. The correction is near 0 for stars of 6000 to $\qty{8000}{K}$, which send much of their light in $V$. It reaches $-4$ for the hottest dwarfs and $-5.7$ for the coolest.
 :::
 
 With a parallax, a magnitude and a bolometric correction, we can now weigh the whole light of a star against the Sun. Betelgeuse shows how far the chain reaches.
@@ -103,7 +103,7 @@ Your eye can make the first measure of this section. The lab below compares four
 
 *Analysis.*
 
-1. In each disk, read the red value $R$ and the blue value $B$ of ten pixels that are not saturated, below about 240 of 255, and take their means.
+1. In each disk, read the red value $R$ and the blue value $B$ of ten pixels, and take their means. Use only pixels that are not saturated, below about 240 of 255.
 2. Find the ratio $B/R$ for each star, as the mean of its three photos.
 3. Rank the four stars by $B/R$, from the largest to the smallest, and compare with the order of the eye and of $B - V$.
 
