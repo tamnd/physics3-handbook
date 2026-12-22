@@ -48,6 +48,13 @@ title: Solutions
 4. An orbit measured in metres and seconds gives the product $GM_\odot$, and the tracking of spacecraft measures it to about one part in $10^{10}$. The mass itself needs $G$, which comes from the laboratory with an error of 2 parts in $10^5$.
 :::
 
+::: answer chk:kep-solar-system
+1. Rocky. By @eq:kep-density the density goes as $M/R^3$, so it is $8/2^3 = 1$ times the density of the Earth, $\qty{5500}{kg/m^3}$. A giant would be four times less dense.
+2. By @eq:kep-resonance, $a = \qty{5.203}{au} \times (1/4)^{2/3} = \qty{2.06}{au}$, at the inner edge of the belt.
+3. The gaps are in the semi-major axis. An asteroid on an eccentric orbit moves in and out across the distances of the gaps, so at any moment there are asteroids at every distance from the Sun.
+4. Conditions (a) and (b): it goes around the Sun and is nearly round. It has not cleared the belt, so it is a dwarf planet.
+:::
+
 ## Problems
 
 ::: answer exr:kep-venus-period
@@ -154,4 +161,46 @@ The mass of Phobos is negligible. (b) $a = 9375/(1.496 \times 10^8) = \qty{6.267
 
 ::: solution exr:kep-newton-earth
 (a) The ratio of the radius of the orbit of the Moon to the astronomical unit is $60.27\,\pi_\odot = 60.27 \times 8.794/206\,265 = 0.002\,570$. The period is $27.32/365.26 = \qty{0.07480}{yr}$. Then $M/M_\odot = 0.002\,570^3/0.074\,80^2 = 3.03 \times 10^{-6}$. (b) With $\qty{10.5}{″}$ the ratio is $0.003\,068$, and $M/M_\odot = 0.003\,068^3/0.074\,80^2 = 5.16 \times 10^{-6}$. (c) $5.16/3.03 = 1.70$, and $(10.5/8.794)^3 = 1.70$. Only the radius depends on the parallax, and it enters cubed. (d) The parallax makes the Earth 1.7 times too heavy, and Newton's $1/169\,282$ is 1.97 times the true value. The rest of his error came from his other inputs, and the parallax by itself gives $1/194\,000$, not his value.
+:::
+
+::: answer exr:kep-saturn-density
+(a) $\qty{687}{kg/m^3}$. (b) 0.69 of the density of water: Saturn would float. (c) 95 times the mass and 764 times the volume.
+:::
+
+::: solution exr:kep-saturn-density
+(a) The volume is $\tfrac43\pi(\qty{5.8232e7}{m})^3 = \qty{8.271e23}{m^3}$, so $\rho = \qty{5.683e26}{kg}/\qty{8.271e23}{m^3} = \qty{687}{kg/m^3}$. (b) $687/1000 = 0.69$. In a large enough ocean Saturn would float, though its own gravity would tear it apart first. (c) $5.683 \times 10^{26}/5.972 \times 10^{24} = 95.2$, and $(58\,232/6371)^3 = 9.140^3 = 764$. Saturn holds 764 Earths but weighs only 95, so it is eight times less dense.
+:::
+
+::: answer exr:kep-resonances
+(a) $\qty{2.065}{au}$, $\qty{2.501}{au}$, $\qty{2.825}{au}$, $\qty{2.958}{au}$, $\qty{3.278}{au}$ and $\qty{3.971}{au}$. (b) The ratios 4:1 and 2:1, at about $\qty{2.06}{au}$ and $\qty{3.28}{au}$. (c) $\qty{5.93}{yr}$, half the period of Jupiter.
+:::
+
+::: solution exr:kep-resonances
+(a) By @eq:kep-resonance, $a = \qty{5.203}{au} \times (T/T_\mathrm{J})^{2/3}$ with $T/T_\mathrm{J} = 1/4$, $1/3$, $2/5$, $3/7$, $1/2$ and $2/3$: $(1/4)^{2/3} = 0.3969$ gives $\qty{2.065}{au}$, and in the same way $\qty{2.501}{au}$, $\qty{2.825}{au}$, $\qty{2.958}{au}$, $\qty{3.278}{au}$ and $\qty{3.971}{au}$. (b) The ratios 3:1, 5:2, 7:3 and 2:1 are the gaps of @fig:kep-kirkwood. The belt starts near the ratio 4:1 and ends at the ratio 2:1; beyond it few asteroids remain until the ratio 3:2 near $\qty{4.0}{au}$, where a group of them is held, as Pluto is held by Neptune. (c) The asteroid has $T = 11.862/3 = \qty{3.954}{yr}$. It gains one turn on Jupiter in $T_\mathrm{syn}$ with $1/T_\mathrm{syn} = 1/\qty{3.954}{yr} - 1/\qty{11.862}{yr}$, so $T_\mathrm{syn} = \qty{5.931}{yr}$, half the period of Jupiter. In that time the asteroid goes around 1.5 times, so each conjunction falls half a turn from the one before, and every second conjunction falls at the same point. The pulls of Jupiter at the two points add up from one meeting to the next.
+:::
+
+::: answer exr:kep-oort-comet
+(a) $a = \qty{25000}{au}$, $e = 0.99996$. (b) 4.0 million years. (c) About 1200 times. (d) $\qty{0.84}{m/s}$.
+:::
+
+::: solution exr:kep-oort-comet
+(a) $a = (Q + q)/2 = \qty{25000}{au}$, and $e = 1 - q/a = 1 - 1.0/25\,000 = 0.99996$. (b) By @eq:kep-third-years, $T = 25\,000^{3/2}\ \mathrm{yr} = 3.95 \times 10^6\ \mathrm{yr}$. (c) $4.6 \times 10^9/3.95 \times 10^6 = 1160$, about 1200 times. In fact the passing stars change such an orbit long before it closes, so the comet falls in for the first time. (d) At both ends of the major axis the velocity is at right angles to the radius, so the second law gives $v_Q = v_q\,q/Q = \qty{42.1}{km/s} \times 1.0/50\,000 = \qty{0.84}{m/s}$, slower than a walk.
+:::
+
+::: answer exr:kep-callisto
+(a) 7.32 and 15.70 February, so $T = \qty{16.8}{d}$. (b) $A = 13.2$ diameters. (c) $a = \qty{1.88e6}{km}$ and $M = \qty{1.88e27}{kg}$. (d) 5.53 and 5.48, equal within the errors.
+:::
+
+::: solution exr:kep-callisto
+(a) Callisto crosses from west to east between 7 February ($-1.5$) and 8 February ($3.2$), at $7 + 1.5/4.7 = 7.32$ days of February, and from east to west between 15 February ($3.9$) and 16 February ($-1.7$), at $15 + 3.9/5.6 = 15.70$. The two crossings are half a period apart, so $T = 2 \times 8.38 = \qty{16.8}{d}$. (b) $A = (13.3 + 13.0)/2 = 13.15$ diameters. (c) $a = 13.15 \times \qty{142984}{km} = \qty{1.880e6}{km}$. With $T = 16.75 \times \qty{86400}{s} = \qty{1.447e6}{s}$, @eq:kep-mass gives
+$$ M = \frac{4\pi^2 \times (\qty{1.880e9}{m})^3}{\qty{6.674e-11}{N.m^2/kg^2} \times (\qty{1.447e6}{s})^2} = \qty{1.88e27}{kg} , $$
+1 percent from the value of the spacecraft. The true period is 16.69 days. (d) $(13.15/7.44)^3 = 5.53$ and $(16.75/7.155)^2 = 5.48$. They differ by 1 percent, about the error of the two amplitudes. Both moons go around the same Jupiter, so $a^3/T^2$ is the same for both; $G$ and $M$ cancel in the ratio, and so does the diameter of Jupiter, which is the unit of both amplitudes.
+:::
+
+::: answer exr:kep-galileo-field
+(a) Io $\qty{2.1}{′}$, Europa $\qty{3.0}{′}$, Ganymede $\qty{4.9}{′}$ to the west, Callisto $\qty{10.1}{′}$ to the east. (b) At least $\qty{20}{′}$, two thirds of the Moon. (c) For example a narrow or blurred field, and a fainter moon far from where he looked. (d) $\qty{12}{″}$.
+:::
+
+::: solution exr:kep-galileo-field
+(a) One diameter is $\qty{46.0}{″}$, so the distances are $2.72 \times \qty{46.0}{″} = \qty{125}{″} = \qty{2.1}{′}$, $\qty{182}{″} = \qty{3.0}{′}$, $\qty{297}{″} = \qty{4.9}{′}$ and $\qty{603}{″} = \qty{10.1}{′}$. (b) Callisto is $\qty{10.1}{′}$ from the centre, so the field must be at least $\qty{20}{′}$ wide, about two thirds of the full Moon. (c) The field of an early telescope was narrow, and blurred at its edge. Galileo was looking at the three stars close to Jupiter that he had seen the night before. Callisto, of magnitude 5.6, is the faintest of the four. Any two of these will do. (d) $(3.22 - 2.95) \times \qty{46.1}{″} = \qty{12}{″}$. The poor glass of his telescope blurred two points so close together into one.
 :::

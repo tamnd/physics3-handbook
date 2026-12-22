@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- A1 chapter 3, "Planets and Kepler's laws", part 3 (en, vi), which completes the chapter: the tour of the Solar System (the mean densities of the rocky planets and the giants, the asteroid belt with the gaps of Kirkwood at the ratios of periods with Jupiter, the Kuiper belt, the Oort cloud and the definition of a planet of 2006), the home lab `lab:kep-jupiter-mass` (Jupiter weighed from Ganymede in binoculars over nine nights, with simulated readings marked as such, and Galileo's nights of January 1610 against JPL Horizons) and six misconceptions, with 1 worked example, 1 check, 5 exercises with their solutions, and the summary and symbols of these sections. It has 7 figures with their Vietnamese labels, one of them planned as a moving figure (`jupiter-moons`); the data set `data/A1/sbdb-asteroids` and the moons of Jupiter in 2027 and 1610 in `data/A1/horizons-sky`; the homes of the concepts dwarf-planet, asteroid-belt, kuiper-belt and oort-cloud in `concepts/A.yaml`; the references sbdb2026ast, kirkwood1867, jewitt1993, oort1950, iau2006 and galilei1880; and the Vietnamese translation. The display of the speed of Halley's comet at its perihelion (example 3.9) is broken over two lines, as it ran past the margin in the Vietnamese book. The chapter is complete, and its budget is 46 pages by the rule of #390 (the draft build counts 45 pages); the budget of A1 goes from 714 to 712 pages. Part of #172.
+
 ## [0.1.12] - 2026-12-22
 
 ### Added

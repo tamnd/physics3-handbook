@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/03-planets-and-keplers-laws/solutions.md
-source_hash: "f68ab8c5"
+source_hash: "f0eac96e"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -50,6 +50,13 @@ reviewed_by: ""
 2. Quỹ đạo của Trái Đất cho tổng $M_\odot + M_\oplus$, và Trái Đất chỉ bằng 3 phần triệu của tổng, nhỏ hơn nhiều so với các sai số. Để cân Trái Đất bạn cần một vật đi quanh Trái Đất, như Mặt Trăng hoặc một vệ tinh nhân tạo.
 3. Với Trái Đất, tỉ số $a/a_\mathrm{p}$ là khoảng cách đến Mặt Trăng tính bằng đơn vị thiên văn, $60{,}3\,\pi_\odot$, nên khối lượng Trái Đất tỉ lệ với $\pi_\odot^3$, và $1{,}19^3 = 1{,}7$. Với Sao Mộc, tỉ số là một góc nhìn từ Trái Đất, được hiệu chỉnh bằng các khoảng cách tính theo đơn vị thiên văn: không có độ dài nào tính bằng mét tham gia, và thị sai cũng vậy.
 4. Một quỹ đạo đo bằng mét và giây cho tích $GM_\odot$, và việc theo dõi các tàu vũ trụ đo được tích đó đến khoảng một phần $10^{10}$. Riêng khối lượng thì cần $G$, đến từ phòng thí nghiệm với sai số 2 phần $10^5$.
+:::
+
+::: answer chk:kep-solar-system
+1. Hành tinh đá. Theo @eq:kep-density khối lượng riêng tỉ lệ với $M/R^3$, nên nó bằng $8/2^3 = 1$ lần khối lượng riêng của Trái Đất, $\qty{5500}{kg/m^3}$. Một hành tinh khổng lồ sẽ có khối lượng riêng nhỏ hơn bốn lần.
+2. Theo @eq:kep-resonance, $a = \qty{5.203}{au} \times (1/4)^{2/3} = \qty{2.06}{au}$, ở mép trong của vành đai.
+3. Các khe nằm trong bán trục lớn. Một tiểu hành tinh trên một quỹ đạo có tâm sai lớn đi ra đi vào qua các khoảng cách của các khe, nên vào bất kì lúc nào cũng có tiểu hành tinh ở mọi khoảng cách tới Mặt Trời.
+4. Điều kiện (a) và (b): nó đi quanh Mặt Trời và gần như tròn. Nó chưa dọn sạch vành đai, nên nó là một hành tinh lùn.
 :::
 
 ## Bài tập
@@ -158,4 +165,46 @@ Khối lượng của Phobos không đáng kể. (b) $a = 9375/(1{,}496 \times 1
 
 ::: solution exr:kep-newton-earth
 (a) Tỉ số giữa bán kính quỹ đạo của Mặt Trăng và đơn vị thiên văn là $60{,}27\,\pi_\odot = 60{,}27 \times 8{,}794/206\,265 = 0{,}002\,570$. Chu kì là $27{,}32/365{,}26 = \qty{0.07480}{yr}$. Khi đó $M/M_\odot = 0{,}002\,570^3/0{,}074\,80^2 = 3{,}03 \times 10^{-6}$. (b) Với $\qty{10.5}{″}$ tỉ số là $0{,}003\,068$, và $M/M_\odot = 0{,}003\,068^3/0{,}074\,80^2 = 5{,}16 \times 10^{-6}$. (c) $5{,}16/3{,}03 = 1{,}70$, và $(10{,}5/8{,}794)^3 = 1{,}70$. Chỉ có bán kính phụ thuộc vào thị sai, và nó vào phép tính dưới dạng lập phương. (d) Thị sai làm Trái Đất nặng gấp 1,7 lần giá trị thật, còn giá trị $1/169\,282$ của Newton bằng 1,97 lần giá trị thật. Phần còn lại của sai số đến từ các số liệu khác của ông, và riêng thị sai cho $1/194\,000$, không phải giá trị của ông.
+:::
+
+::: answer exr:kep-saturn-density
+(a) $\qty{687}{kg/m^3}$. (b) Bằng 0,69 khối lượng riêng của nước: Sao Thổ có thể nổi. (c) Gấp 95 lần về khối lượng và 764 lần về thể tích.
+:::
+
+::: solution exr:kep-saturn-density
+(a) Thể tích là $\tfrac43\pi(\qty{5.8232e7}{m})^3 = \qty{8.271e23}{m^3}$, nên $\rho = \qty{5.683e26}{kg}/\qty{8.271e23}{m^3} = \qty{687}{kg/m^3}$. (b) $687/1000 = 0{,}69$. Trong một đại dương đủ lớn Sao Thổ sẽ nổi, dù chính lực hấp dẫn của nó sẽ xé nó ra trước. (c) $5{,}683 \times 10^{26}/5{,}972 \times 10^{24} = 95{,}2$, và $(58\,232/6371)^3 = 9{,}140^3 = 764$. Sao Thổ chứa được 764 Trái Đất nhưng chỉ nặng bằng 95, nên khối lượng riêng của nó nhỏ hơn tám lần.
+:::
+
+::: answer exr:kep-resonances
+(a) $\qty{2.065}{au}$, $\qty{2.501}{au}$, $\qty{2.825}{au}$, $\qty{2.958}{au}$, $\qty{3.278}{au}$ và $\qty{3.971}{au}$. (b) Các tỉ số 4:1 và 2:1, ở khoảng $\qty{2.06}{au}$ và $\qty{3.28}{au}$. (c) $\qty{5.93}{yr}$, một nửa chu kì của Sao Mộc.
+:::
+
+::: solution exr:kep-resonances
+(a) Theo @eq:kep-resonance, $a = \qty{5.203}{au} \times (T/T_\mathrm{J})^{2/3}$ với $T/T_\mathrm{J} = 1/4$, $1/3$, $2/5$, $3/7$, $1/2$ và $2/3$: $(1/4)^{2/3} = 0{,}3969$ cho $\qty{2.065}{au}$, và tương tự $\qty{2.501}{au}$, $\qty{2.825}{au}$, $\qty{2.958}{au}$, $\qty{3.278}{au}$ và $\qty{3.971}{au}$. (b) Các tỉ số 3:1, 5:2, 7:3 và 2:1 là các khe của @fig:kep-kirkwood. Vành đai bắt đầu gần tỉ số 4:1 và kết thúc ở tỉ số 2:1; xa hơn, còn lại rất ít tiểu hành tinh cho đến tỉ số 3:2 gần $\qty{4.0}{au}$, nơi một nhóm tiểu hành tinh được giữ lại, như Sao Diêm Vương được Sao Hải Vương giữ. (c) Tiểu hành tinh có $T = 11{,}862/3 = \qty{3.954}{yr}$. Nó vượt Sao Mộc một vòng trong thời gian $T_\mathrm{syn}$ với $1/T_\mathrm{syn} = 1/\qty{3.954}{yr} - 1/\qty{11.862}{yr}$, nên $T_\mathrm{syn} = \qty{5.931}{yr}$, một nửa chu kì của Sao Mộc. Trong thời gian đó tiểu hành tinh đi 1,5 vòng, nên mỗi lần giao hội rơi cách lần trước nửa vòng, và cứ cách một lần thì giao hội lại rơi vào cùng một điểm. Lực kéo của Sao Mộc ở hai điểm đó cộng dồn từ lần gặp này sang lần gặp sau.
+:::
+
+::: answer exr:kep-oort-comet
+(a) $a = \qty{25000}{au}$, $e = 0{,}99996$. (b) 4,0 triệu năm. (c) Khoảng 1200 lần. (d) $\qty{0.84}{m/s}$.
+:::
+
+::: solution exr:kep-oort-comet
+(a) $a = (Q + q)/2 = \qty{25000}{au}$, và $e = 1 - q/a = 1 - 1{,}0/25\,000 = 0{,}99996$. (b) Theo @eq:kep-third-years, $T = 25\,000^{3/2}\ \mathrm{yr} = 3{,}95 \times 10^6\ \mathrm{yr}$. (c) $4{,}6 \times 10^9/3{,}95 \times 10^6 = 1160$, khoảng 1200 lần. Thực ra các ngôi sao đi ngang qua làm thay đổi một quỹ đạo như thế từ lâu trước khi nó khép lại, nên sao chổi rơi vào lần đầu tiên. (d) Ở cả hai đầu của trục lớn, vận tốc vuông góc với bán kính, nên định luật thứ hai cho $v_Q = v_q\,q/Q = \qty{42.1}{km/s} \times 1{,}0/50\,000 = \qty{0.84}{m/s}$, chậm hơn bước đi bộ.
+:::
+
+::: answer exr:kep-callisto
+(a) Ngày 7,32 và 15,70 tháng 2, nên $T = \qty{16.8}{d}$. (b) $A = 13{,}2$ đường kính. (c) $a = \qty{1.88e6}{km}$ và $M = \qty{1.88e27}{kg}$. (d) 5,53 và 5,48, bằng nhau trong phạm vi sai số.
+:::
+
+::: solution exr:kep-callisto
+(a) Callisto đi ngang từ tây sang đông giữa ngày 7 tháng 2 ($-1{,}5$) và ngày 8 tháng 2 ($3{,}2$), vào ngày $7 + 1{,}5/4{,}7 = 7{,}32$ của tháng 2, và từ đông sang tây giữa ngày 15 tháng 2 ($3{,}9$) và ngày 16 tháng 2 ($-1{,}7$), vào ngày $15 + 3{,}9/5{,}6 = 15{,}70$. Hai lần đi ngang cách nhau nửa chu kì, nên $T = 2 \times 8{,}38 = \qty{16.8}{d}$. (b) $A = (13{,}3 + 13{,}0)/2 = 13{,}15$ đường kính. (c) $a = 13{,}15 \times \qty{142984}{km} = \qty{1.880e6}{km}$. Với $T = 16{,}75 \times \qty{86400}{s} = \qty{1.447e6}{s}$, @eq:kep-mass cho
+$$ M = \frac{4\pi^2 \times (\qty{1.880e9}{m})^3}{\qty{6.674e-11}{N.m^2/kg^2} \times (\qty{1.447e6}{s})^2} = \qty{1.88e27}{kg} , $$
+lệch 1 phần trăm so với giá trị của các tàu vũ trụ. Chu kì thật là 16,69 ngày. (d) $(13{,}15/7{,}44)^3 = 5{,}53$ và $(16{,}75/7{,}155)^2 = 5{,}48$. Chúng khác nhau 1 phần trăm, cỡ sai số của hai biên độ. Cả hai vệ tinh đi quanh cùng một Sao Mộc, nên $a^3/T^2$ như nhau cho cả hai; $G$ và $M$ triệt tiêu trong tỉ số, và đường kính Sao Mộc, đơn vị của cả hai biên độ, cũng vậy.
+:::
+
+::: answer exr:kep-galileo-field
+(a) Io $\qty{2.1}{′}$, Europa $\qty{3.0}{′}$, Ganymede $\qty{4.9}{′}$ về phía tây, Callisto $\qty{10.1}{′}$ về phía đông. (b) Ít nhất $\qty{20}{′}$, hai phần ba Mặt Trăng. (c) Chẳng hạn một thị trường hẹp hoặc mờ, và một vệ tinh mờ hơn ở xa chỗ ông đang nhìn. (d) $\qty{12}{″}$.
+:::
+
+::: solution exr:kep-galileo-field
+(a) Một đường kính là $\qty{46.0}{″}$, nên các khoảng cách là $2{,}72 \times \qty{46.0}{″} = \qty{125}{″} = \qty{2.1}{′}$, $\qty{182}{″} = \qty{3.0}{′}$, $\qty{297}{″} = \qty{4.9}{′}$ và $\qty{603}{″} = \qty{10.1}{′}$. (b) Callisto cách tâm $\qty{10.1}{′}$, nên thị trường phải rộng ít nhất $\qty{20}{′}$, khoảng hai phần ba Mặt Trăng tròn. (c) Thị trường của một kính thiên văn thời đầu hẹp, và mờ ở mép. Galileo đang nhìn ba ngôi sao gần Sao Mộc mà ông đã thấy đêm hôm trước. Callisto, cấp sao 5,6, là vệ tinh mờ nhất trong bốn vệ tinh. Hai lí do bất kì trong số này đều được. (d) $(3{,}22 - 2{,}95) \times \qty{46.1}{″} = \qty{12}{″}$. Thấu kính kém của kính thiên văn đã làm nhòe hai điểm gần nhau như thế thành một.
 :::
