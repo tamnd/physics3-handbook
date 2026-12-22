@@ -69,3 +69,25 @@ The cross-section of the cable of @exr:crv-coax-potential: the inner wire of rad
 ::: exercise exr:crv-polar-laplacian {level=3 kind=derivation}
 Derive the Laplacian in the plane in polar coordinates, $\nabla^2 f = (1/r)\,\partial(r\,\partial f/\partial r)/\partial r + (1/r^2)\,\partial^2 f/\partial\varphi^2$, from $\partial^2 f/\partial x^2 + \partial^2 f/\partial y^2$ with the chain rule, and check that it is @eq:crv-laplacian-cyl without the $z$ term.
 :::
+
+## The field of the Earth and the lab
+
+::: exercise exr:crv-dip-angles {level=1 kind=computation}
+Use the dipole field at the ground, @eq:crv-inclination, with the magnetic latitude in place of $\lambda$. (a) At which magnetic latitude does the field point $45^\circ$ below the horizontal? (b) At which magnetic latitude is the field 1.5 times as strong as on the magnetic equator, and what is its inclination there? (c) At which magnetic latitude is $H$ half its value on the magnetic equator, and what is the inclination there?
+:::
+
+::: exercise exr:crv-orbit-field {level=2 kind=computation}
+The International Space Station flies about \qty{420}{km} above the ground. Take the Earth as a sphere of radius $a = \qty{6371.2}{km}$ and the dipole of @sec:crv-earth-field with $B_0 = \qty{29704.0}{nT}$. (a) Find the field of the dipole at the height of the station above the magnetic equator. (b) The term of degree $n$ in $\mathbf{B}$ falls as $(a/r)^{n+2}$. By what factor is the term of degree 4 smaller, against the dipole, at the station than at the ground? (c) The liquid core has the radius \qty{3480}{km}. Find the field of the dipole at the top of the core on its magnetic equator, and the factor by which the term of degree 12 grows against the dipole from the ground down to the core. What does it say about the field at the core?
+:::
+
+::: exercise exr:crv-dip-go {level=3 kind=computation}
+Write a short program, in Go or in any language, that reads the three coefficients of degree 1 from the file `wmm2025-coefficients.csv` of the data set `wmm2025` and takes them to the start of 2027 with their rates. (a) Find the pole and $B_0$ of the tilted dipole, and the inclination of the dipole rule, @eq:crv-magnetic-latitude and @eq:crv-inclination, at the centres of the cells of a grid of 5 degrees, with the latitude of the map as $\lambda$. Show that the equator of the dipole reaches its northmost point at $90^\circ - \lambda_\mathrm{p}$ and the longitude $\varphi_\mathrm{p} + 180^\circ$. (b) Compute the inclination of the whole model at the same points, with the function `geodetic` of `fetch.py` or with your own sum to degree 12. Find the cell where the two differ most. (c) Weight each cell by the cosine of its latitude, and find the share of the globe where the rule gives the wrong sign of $I$, and where it is off by more than $10^\circ$. (d) Plot the line $I = 0$ of both and compare with @fig:crv-dip-map.
+:::
+
+::: exercise exr:crv-lab-offset {level=2 kind=data}
+A student in London does @lab:crv-field-here at the start of 2027. The means of the readings, in \unit{\mu T}, are $B_y = 23.1$ in A and $-15.9$ in B, and $B_z = -42.3$ in A and $47.9$ in C, each with the error \qty{0.2}{\mu T}. (a) Find $H$, $Z$ and $I$. (b) Find the offsets $o_y$ and $o_z$ of the phone. (c) The model gives $H = \qty{19.55}{\mu T}$, $Z = \qty{45.08}{\mu T}$ and $I = 66.55^\circ$ there. Does the spot agree with it? (d) A compass app reads the phone in position A only. Which inclination would it give, and why?
+:::
+
+::: exercise exr:crv-lab-iron {level=2 kind=data}
+At spot 1 of @lab:crv-field-here, $H$ came out \qty{0.68}{\mu T} above the model and $Z$ \qty{0.97}{\mu T} below it. (a) Find the size and the direction of the extra field in the plane of the magnetic meridian. (b) A steel leg of a table, magnetised by the field of the Earth, acts as a small magnet and gives \qty{4.0}{\mu T} at \qty{0.50}{m}. Its field falls as $1/r^3$ (@eq:crv-dipole-field). How far from it must the phone be for less than \qty{0.3}{\mu T}, and what does it give at \qty{2.5}{m}? (c) If the extra field of spot 1 came from such a leg, how far away was it? (d) Could the field of the crust, which the model leaves out, explain the difference between the two spots?
+:::

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/09-curvilinear/exercises.md
-source_hash: "8c03523d"
+source_hash: "881c0261"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,4 +72,26 @@ Mặt cắt của sợi cáp trong @exr:crv-coax-potential: dây trong bán kín
 
 ::: exercise exr:crv-polar-laplacian {level=3 kind=derivation}
 Rút ra toán tử Laplace trong mặt phẳng ở tọa độ cực, $\nabla^2 f = (1/r)\,\partial(r\,\partial f/\partial r)/\partial r + (1/r^2)\,\partial^2 f/\partial\varphi^2$, từ $\partial^2 f/\partial x^2 + \partial^2 f/\partial y^2$ bằng quy tắc dây chuyền, và kiểm tra rằng nó là @eq:crv-laplacian-cyl không có số hạng $z$.
+:::
+
+## Trường của Trái Đất và bài thực hành
+
+::: exercise exr:crv-dip-angles {level=1 kind=computation}
+Dùng trường lưỡng cực tại mặt đất, @eq:crv-inclination, với vĩ độ từ thay cho $\lambda$. (a) Tại vĩ độ từ nào trường chỉ xuống $45^\circ$ dưới phương ngang? (b) Tại vĩ độ từ nào trường mạnh gấp 1,5 lần trên xích đạo từ, và góc từ khuynh ở đó bằng bao nhiêu? (c) Tại vĩ độ từ nào $H$ bằng một nửa giá trị của nó trên xích đạo từ, và góc từ khuynh ở đó bằng bao nhiêu?
+:::
+
+::: exercise exr:crv-orbit-field {level=2 kind=computation}
+Trạm Vũ trụ Quốc tế bay ở độ cao khoảng \qty{420}{km} so với mặt đất. Coi Trái Đất là một quả cầu bán kính $a = \qty{6371.2}{km}$ và lưỡng cực của @sec:crv-earth-field với $B_0 = \qty{29704.0}{nT}$. (a) Tìm trường của lưỡng cực ở độ cao của trạm phía trên xích đạo từ. (b) Số hạng bậc $n$ trong $\mathbf{B}$ giảm như $(a/r)^{n+2}$. Tại trạm, số hạng bậc 4 nhỏ hơn bao nhiêu lần so với lưỡng cực, so với tại mặt đất? (c) Lõi lỏng có bán kính \qty{3480}{km}. Tìm trường của lưỡng cực ở đỉnh của lõi trên xích đạo từ của nó, và thừa số mà số hạng bậc 12 tăng lên so với lưỡng cực khi đi từ mặt đất xuống lõi. Điều đó nói gì về trường tại lõi?
+:::
+
+::: exercise exr:crv-dip-go {level=3 kind=computation}
+Viết một chương trình ngắn, bằng Go hay bằng một ngôn ngữ bất kì, đọc ba hệ số bậc 1 từ tệp `wmm2025-coefficients.csv` của bộ dữ liệu `wmm2025` và đưa chúng tới đầu năm 2027 bằng các tốc độ của chúng. (a) Tìm cực và $B_0$ của lưỡng cực nghiêng, và góc từ khuynh theo quy tắc lưỡng cực, @eq:crv-magnetic-latitude và @eq:crv-inclination, tại tâm các ô của một lưới 5 độ, với vĩ độ của bản đồ làm $\lambda$. Chứng tỏ rằng xích đạo của lưỡng cực đạt điểm xa nhất về phía bắc tại $90^\circ - \lambda_\mathrm{p}$ và kinh độ $\varphi_\mathrm{p} + 180^\circ$. (b) Tính góc từ khuynh của toàn bộ mô hình tại cùng các điểm đó, bằng hàm `geodetic` của `fetch.py` hay bằng tổng tới bậc 12 của riêng bạn. Tìm ô nơi hai giá trị khác nhau nhiều nhất. (c) Gán cho mỗi ô trọng số bằng cosin của vĩ độ của nó, và tìm phần của địa cầu nơi quy tắc cho sai dấu của $I$, và nơi nó lệch hơn $10^\circ$. (d) Vẽ đường $I = 0$ của cả hai và so sánh với @fig:crv-dip-map.
+:::
+
+::: exercise exr:crv-lab-offset {level=2 kind=data}
+Một học sinh ở London làm @lab:crv-field-here vào đầu năm 2027. Các giá trị trung bình của số đọc, tính bằng \unit{\mu T}, là $B_y = 23{,}1$ ở A và $-15{,}9$ ở B, và $B_z = -42{,}3$ ở A và $47{,}9$ ở C, mỗi giá trị có sai số \qty{0.2}{\mu T}. (a) Tìm $H$, $Z$ và $I$. (b) Tìm các độ lệch $o_y$ và $o_z$ của điện thoại. (c) Mô hình cho $H = \qty{19.55}{\mu T}$, $Z = \qty{45.08}{\mu T}$ và $I = 66{,}55^\circ$ ở đó. Chỗ đo có khớp với nó không? (d) Một ứng dụng la bàn chỉ đọc điện thoại ở vị trí A. Nó sẽ cho góc từ khuynh nào, và vì sao?
+:::
+
+::: exercise exr:crv-lab-iron {level=2 kind=data}
+Tại chỗ 1 của @lab:crv-field-here, $H$ cao hơn mô hình \qty{0.68}{\mu T} và $Z$ thấp hơn nó \qty{0.97}{\mu T}. (a) Tìm độ lớn và hướng của trường thêm vào trong mặt phẳng kinh tuyến từ. (b) Một chân bàn bằng thép, bị từ hóa bởi trường của Trái Đất, hoạt động như một nam châm nhỏ và cho \qty{4.0}{\mu T} tại \qty{0.50}{m}. Trường của nó giảm như $1/r^3$ (@eq:crv-dipole-field). Điện thoại phải cách nó bao xa để trường nhỏ hơn \qty{0.3}{\mu T}, và nó cho bao nhiêu tại \qty{2.5}{m}? (c) Nếu trường thêm vào của chỗ 1 đến từ một chân bàn như thế, thì nó cách bao xa? (d) Trường của vỏ Trái Đất, mà mô hình bỏ qua, có thể giải thích sự khác nhau giữa hai chỗ không?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Gradient
 source: content/F3-mathematical-methods-for-physics-i/09-curvilinear/03-crv-gradient.md
-source_hash: "95ba1eaa"
+source_hash: "62610384"
 translator: agent
 reviewed_by: ""
 ---
@@ -54,7 +54,7 @@ $$ B_r = -\mu_0\frac{\partial\psi}{\partial r} = \frac{\mu_0 m}{4\pi}\,\frac{2\c
 Các đường sức của một nam châm nhỏ ở gốc với mômen dọc theo $+z$. Tại điểm của @ex:crv-dipole, $r = \qty{10}{cm}$ và $\theta = 60^\circ$, trường $\mathbf{B}$ được tách thành các phần $B_r\,\hat{\mathbf{r}}$ và $B_\theta\,\hat{\boldsymbol{\theta}}$.
 :::
 
-Cũng hai dòng đó, với mômen của Trái Đất thay cho $m$, cho trường của Trái Đất ở mọi vĩ độ; phần về trường của Trái Đất ở cuối chương này bắt đầu từ chúng.
+Cũng hai dòng đó, với mômen của Trái Đất thay cho $m$, cho trường của Trái Đất ở mọi vĩ độ; @sec:crv-earth-field bắt đầu từ chúng.
 
 ::: check chk:crv-gradient
 1. Tìm $\nabla f$ với $f = s^2$ từ @eq:crv-gradient-cyl, và so nó với gradient của $x^2 + y^2$ từ @eq:grd-gradient.

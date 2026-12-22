@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.46pt" height="183.67pt" viewBox="0 0 239.46 183.67">
 <!-- figure f3-09-radial-gradient from figs/F3/f3-09-radial-gradient.py, function radial_gradient; fig:crv-radial-gradient -->
-<metadata id="m3-figure">{"name": "f3-09-radial-gradient", "source": "figs/F3/f3-09-radial-gradient.py", "function": "radial_gradient", "labels": ["fig:crv-radial-gradient"], "sha256": "f0d791f6093bf12a8562eabb74d6a0cb27859b9d9018323c3fa320d5d352836a", "alt": "A dot at the centre and five circles round it, the levels of the potential energy at equal steps. The circles crowd together near the centre: the gap between neighbours is widest outside and narrowest inside. On one ray from the centre three arrows point back toward the centre, the force minus grad U. The arrow nearest the centre is the longest, and the arrow farthest out is the shortest."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-radial-gradient", "source": "figs/F3/f3-09-radial-gradient.py", "function": "radial_gradient", "labels": ["fig:crv-radial-gradient"], "sha256": "5aa3142330b78fe7d4a5acf2b906d38aac6c9828ee9dcfb5e517b0ec96082797", "alt": "A dot at the centre and five circles round it, the levels of the potential energy at equal steps. The circles crowd together near the centre: the gap between neighbours is widest outside and narrowest inside. On one ray from the centre three arrows point back toward the centre, the force minus grad U. The arrow nearest the centre is the longest, and the arrow farthest out is the shortest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

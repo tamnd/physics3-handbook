@@ -10,7 +10,11 @@ Gabriel Lamé came to curvilinear coordinates from the steady flow of heat in bo
 
 ## Where it goes
 
-The operators of this chapter come back each time a field has a round shape. Chapter 8 joins the small curved boxes into large ones, and the flux of $\nabla(1/r)$ out of a sphere becomes the divergence theorem applied to a point source. Later in this chapter the potential of a small magnet becomes the field of the Earth, and the phone measures it. Outside this volume, E1 computes the divergence of the electric field in spherical coordinates and the capacitance of coaxial cylinders, and F4 takes up the separation of variables and the special functions that it brings.
+The operators of this chapter come back each time a field has a round shape. Chapter 8 joins the small curved boxes into large ones, and the flux of $\nabla(1/r)$ out of a sphere becomes the divergence theorem applied to a point source. In @sec:crv-earth-field the potential of a small magnet becomes the field of the Earth, and @lab:crv-field-here measures it with a phone. Outside this volume, E1 computes the divergence of the electric field in spherical coordinates and the capacitance of coaxial cylinders, and F4 takes up the separation of variables and the special functions that it brings.
+
+## Data
+
+The World Magnetic Model of 2025, made by NOAA and the British Geological Survey, holds for 2025.0 to 2030.0 and gives the main field of the core as 168 coefficients to the degree 12, each with its rate of change [@chulliat2025]. It leaves out the field of the crust and of the currents above the Earth. The data set `wmm2025` holds the coefficients and a program that checks its sums against the test values of the model.
 
 ## Other books
 

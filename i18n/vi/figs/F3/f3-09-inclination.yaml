@@ -1,0 +1,9 @@
+# The labels of figs/F3/f3-09-inclination.py in Vietnamese.
+'Hanoi': 'Hà Nội'
+'London': 'London'
+'Sydney': 'Sydney'
+'(a)~the dipole rule and eight cities': '(a)~quy tắc lưỡng cực và tám thành phố'
+'$22.86$': '$22{,}86$'
+'$31.93$': '$31{,}93$'
+'(b)~Hanoi, the sum to the degree N': '(b)~Hà Nội, tổng tới bậc N'
+'(a) A graph of the inclination of the field, from -90 to 90 degrees, against the magnetic latitude, from -90 to 90 degrees. A curve rises steeply through zero at the magnetic equator and flattens toward plus and minus 90 degrees at the poles: the dipole rule tan I = 2 tan of the magnetic latitude. Eight dots give the inclination of the whole World Magnetic Model at eight cities; London and Sydney lie near the curve, and Hanoi, at a magnetic latitude of 12 degrees, lies about 9 degrees above it. (b) The inclination at Hanoi against the degree N at which the sum of the model stops, from 1 to 12: it starts at 22.5 degrees, climbs to 30.8 at N = 3 and 32.3 at N = 4, and settles on the dashed level 31.93 from N = 9 on. A dotted level at 22.86 marks the dipole estimate on a sphere.': '(a) Một đồ thị góc từ khuynh của trường, từ -90 đến 90 độ, theo vĩ độ từ, từ -90 đến 90 độ. Một đường cong đi lên dốc qua không tại xích đạo từ và thoải dần về cộng và trừ 90 độ tại các cực: quy tắc lưỡng cực tan I = 2 tan của vĩ độ từ. Tám chấm cho góc từ khuynh của toàn bộ Mô hình Từ trường Thế giới tại tám thành phố; London và Sydney nằm gần đường cong, còn Hà Nội, ở vĩ độ từ 12 độ, nằm cao hơn nó khoảng 9 độ. (b) Góc từ khuynh tại Hà Nội theo bậc N mà tổng của mô hình dừng lại, từ 1 đến 12: nó bắt đầu ở 22,5 độ, tăng lên 30,8 tại N = 3 và 32,3 tại N = 4, và ổn định ở mức nét đứt 31,93 từ N = 9 trở đi. Một mức chấm chấm ở 22,86 đánh dấu ước lượng lưỡng cực trên một mặt cầu.'
