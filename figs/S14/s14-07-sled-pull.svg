@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.75pt" height="102.91pt" viewBox="0 0 362.75 102.91">
 <!-- figure s14-07-sled-pull from figs/S14/s14-07-sled-pull.py, function sled_pull; fig:snd-sled-pull -->
-<metadata id="m3-figure">{"name": "s14-07-sled-pull", "source": "figs/S14/s14-07-sled-pull.py", "function": "sled_pull", "labels": ["fig:snd-sled-pull"], "sha256": "78cb8da1df13103273c2bb98df1b68cbe60249e5ef4ee4dd7379b7f4c516b2e4", "alt": "Two drawings. (a) A stick person walks to the right on snow and pulls a sled behind her with a level rope. (b) The sled as a box with four arrows from its middle: pull of the rope forward, friction of the snow backward and a third as long, weight down, and push of the snow up, as long as the weight."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-sled-pull", "source": "figs/S14/s14-07-sled-pull.py", "function": "sled_pull", "labels": ["fig:snd-sled-pull"], "sha256": "dc68a78df766564bbea68e854ec24d9b7d31e86e0f144d14b3030750e2e2af28", "alt": "Two drawings. (a) A stick person walks to the right on snow and pulls a sled behind her with a level rope. (b) The sled as a box with four arrows from its middle: pull of the rope forward, friction of the snow backward and a third as long, weight down, and push of the snow up, as long as the weight."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

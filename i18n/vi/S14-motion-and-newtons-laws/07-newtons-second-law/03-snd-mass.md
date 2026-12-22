@@ -1,7 +1,7 @@
 ---
 title: Khối lượng là số đo của quán tính
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/03-snd-mass.md
-source_hash: "00000000"
+source_hash: "2f804ff1"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Một khối lượng không phải là một lực. Nó có đơn vị kg, và 
 
 Các nghiên cứu về chế độ ăn và sức khỏe của phi hành đoàn Trạm Vũ trụ Quốc tế cần khối lượng cơ thể của mỗi nhà du hành. Một cái cân sức khỏe không đo được khối lượng đó ở đây, nên một thiết bị trên trạm đo khối lượng bằng định luật 2 Newton. Thiết bị đó là Space Linear Acceleration Mass Measurement Device, SLAMMD [@nlsp2026].
 
-Nhà du hành bám vào một cánh tay dẫn hướng nhô ra từ một ngăn kéo trong một giá thiết bị của trạm. Hai chân quấn quanh một giá đỡ, bụng tựa vào một tấm đệm, và đầu tựa vào một cái tựa đầu. Hai lò xo bên trong ngăn kéo kéo cánh tay vào trong. Một cam làm cho lực kéo như nhau, \qty{23.3}{N}, suốt cả hành trình. Một cảm biến quang ghi lại vị trí của cánh tay theo thời gian, và một máy tính khớp các số đọc này để tìm gia tốc trung bình. Sau đó $m = F/a$ cho khối lượng. Thiết bị đo được các khối lượng từ \qty{41}{kg} tới \qty{109}{kg}, với sai lệch không quá \qty{0.23}{kg} [@nlsp2026]. @fig:snd-slammd là một hình phác họa.
+Nhà du hành bám vào một cánh tay dẫn hướng nhô ra từ một ngăn kéo trong một giá thiết bị của trạm. Hai chân quấn quanh một giá đỡ, bụng tựa vào một tấm đệm, và đầu tựa vào một cái tựa đầu. Hai lò xo bên trong ngăn kéo kéo cánh tay vào trong. Một cam làm cho lực kéo như nhau, \qty{23.3}{N}, suốt cả hành trình. Một cảm biến quang ghi lại vị trí của cánh tay theo thời gian, và một máy tính khớp các số đọc này để tìm gia tốc trung bình. Sau đó $m = F/a$ cho khối lượng. Thiết bị đo được các khối lượng từ \qty{41}{kg} tới \qty{109}{kg}, với sai lệch không quá \qty{0.23}{kg} [@nlsp2026]. @fig:snd-slammd là một hình phác họa. Trong lần kéo ngắn đó, trạm là một hệ quy chiếu tốt cho định luật 2. Trạm và mọi vật trong nó cùng rơi quanh Trái Đất, nên chuyển động của chúng so với trạm do các lực khác quyết định (Chương 9).
 
 ::: figure fig:snd-slammd {fig=s14-07-slammd width=1}
 Hình phác họa SLAMMD trên trạm vũ trụ, không theo tỉ lệ. Nhà du hành bám vào cánh tay dẫn hướng, và các lò xo trong ngăn kéo kéo cánh tay và nhà du hành về phía ngăn kéo với một lực đều. Mũi tên mảnh là gia tốc.

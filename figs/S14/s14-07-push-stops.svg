@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.25pt" height="104.6pt" viewBox="0 0 371.25 104.6">
 <!-- figure s14-07-push-stops from figs/S14/s14-07-push-stops.py, function push_stops; fig:snd-push-stops -->
-<metadata id="m3-figure">{"name": "s14-07-push-stops", "source": "figs/S14/s14-07-push-stops.py", "function": "push_stops", "labels": ["fig:snd-push-stops"], "sha256": "5b0eae5fb3a886200b65dde31a2368e466e509ce56d7c1cbfdfff0f3f132f9cc", "alt": "Three graphs side by side, each against the time t from 0 to 7 s. (a) The net force in newtons is +2 from 0 to 2 s, then -1 from 2 s to 6 s, then 0. (b) The acceleration in metres per second squared has the same shape, +1, then -0.5, then 0. (c) The velocity in metres per second rises in a straight line from 0 to 2 at 2 s, falls in a straight line to 0 at 6 s, and stays at 0."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-push-stops", "source": "figs/S14/s14-07-push-stops.py", "function": "push_stops", "labels": ["fig:snd-push-stops"], "sha256": "8498a6530654f20cb728ae1c4a134dff9432bc8cfda96f46a1690b74f8ca0aca", "alt": "Three graphs side by side, each against the time t from 0 to 7 s. (a) The net force in newtons is +2 from 0 to 2 s, then -1 from 2 s to 6 s, then 0. (b) The acceleration in metres per second squared has the same shape, +1, then -0.5, then 0. (c) The velocity in metres per second rises in a straight line from 0 to 2 at 2 s, falls in a straight line to 0 at 6 s, and stays at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

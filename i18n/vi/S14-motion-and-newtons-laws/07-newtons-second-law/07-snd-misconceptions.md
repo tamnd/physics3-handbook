@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai về lực và gia tốc
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/07-snd-misconceptions.md
-source_hash: "00000000"
+source_hash: "04a0ee05"
 translator: agent
 reviewed_by: ""
 ---

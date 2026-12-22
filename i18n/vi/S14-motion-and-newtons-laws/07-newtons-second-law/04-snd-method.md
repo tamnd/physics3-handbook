@@ -1,7 +1,7 @@
 ---
 title: Dùng định luật 2 Newton
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/04-snd-method.md
-source_hash: "00000000"
+source_hash: "177a60db"
 translator: agent
 reviewed_by: ""
 ---

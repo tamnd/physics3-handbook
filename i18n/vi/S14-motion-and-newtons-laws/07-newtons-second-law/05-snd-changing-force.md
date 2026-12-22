@@ -1,7 +1,7 @@
 ---
 title: Khi lực thay đổi
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/05-snd-changing-force.md
-source_hash: "00000000"
+source_hash: "93d08a1e"
 translator: agent
 reviewed_by: ""
 ---

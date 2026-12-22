@@ -1,7 +1,7 @@
 ---
 title: Định luật 2 Newton
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/index.md
-source_hash: "00000000"
+source_hash: "167c7303"
 translator: agent
 reviewed_by: ""
 ---

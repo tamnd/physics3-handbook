@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một xe đẩy và một sợi dây chun"
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/06-snd-cart-lab.md
-source_hash: "00000000"
+source_hash: "d5968622"
 translator: agent
 reviewed_by: ""
 ---

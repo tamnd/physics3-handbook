@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.61pt" height="148.79pt" viewBox="0 0 360.61 148.79">
 <!-- figure s14-07-class-setup from figs/S14/s14-07-class-setup.py, function setup; fig:snd-class-setup -->
-<metadata id="m3-figure">{"name": "s14-07-class-setup", "source": "figs/S14/s14-07-class-setup.py", "function": "setup", "labels": ["fig:snd-class-setup"], "sha256": "d3045935ce7e919ba098be2d4c8113150d0c65497601676c83fefb8c2d05b04c", "alt": "A bench with a long level track on it, seen from the side. A motion sensor stands at the left end of the track. A cart on the track carries two metal bars and a force sensor. A string runs level from the hook of the force sensor to the hand of a student who stands beyond the right end of the bench. A screen on a stand near the left end shows a wobbly trace."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-class-setup", "source": "figs/S14/s14-07-class-setup.py", "function": "setup", "labels": ["fig:snd-class-setup"], "sha256": "adb6a6925d555b26499d45cc2e313fa1ab550fc1da6a982ceac1336afaa8fd65", "alt": "A bench with a long level track on it, seen from the side. A motion sensor stands at the left end of the track. A cart on the track carries two metal bars and a force sensor. A string runs level from the hook of the force sensor to the hand of a student who stands beyond the right end of the bench. A screen on a stand near the left end shows a wobbly trace."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -323,8 +323,8 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 62.05 -79 L 77.64 -79 " transform="matrix(0.999, 0, 0, -0.999, -6.951, -3.152)"/>
 <path fill="#ffffff" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 96.46 -47.85 L 97.12 -47.77 L 97.74 -47.51 L 98.28 -47.09 L 98.7 -46.55 L 98.96 -45.92 L 99.04 -45.24 L 99.04 -17.97 L 98.96 -17.32 L 98.7 -16.69 L 98.28 -16.16 L 97.74 -15.73 L 97.12 -15.48 L 96.46 -15.39 L 43.23 -15.39 L 42.55 -15.48 L 41.92 -15.73 L 41.38 -16.16 L 40.99 -16.69 L 40.71 -17.32 L 40.62 -17.97 L 40.62 -45.24 L 40.71 -45.92 L 40.99 -46.55 L 41.38 -47.09 L 41.92 -47.51 L 42.55 -47.77 L 43.23 -47.85 Z M 96.46 -47.85 " transform="matrix(0.999, 0, 0, -0.999, -6.951, -3.152)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 45.81 -31.61 L 53.61 -29.68 L 60.09 -34.22 L 67.89 -30.3 L 74.38 -32.91 L 82.18 -29.03 L 88.67 -33.56 L 93.86 -30.95 " transform="matrix(0.999, 0, 0, -0.999, -6.951, -3.152)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 128.27 -50.43 L 115.29 -28.38 " transform="matrix(0.999, 0, 0, -0.999, -6.951, -3.152)"/>
-<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 157.47 -47.85 L 180.2 -28.38 " transform="matrix(0.999, 0, 0, -0.999, -6.951, -3.152)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 128.27 -50.43 L 134.76 -28.38 " transform="matrix(0.999, 0, 0, -0.999, -6.951, -3.152)"/>
+<path fill="none" stroke-width="0.498" stroke="#6b7280" stroke-miterlimit="10" d="M 157.47 -47.85 L 193.18 -28.38 " transform="matrix(0.999, 0, 0, -0.999, -6.951, -3.152)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="202.555" y="91.21"/>
 <use xlink:href="#glyph-0-1" x="205.384" y="91.21"/>
@@ -369,33 +369,33 @@
 <use xlink:href="#glyph-0-8" x="69.695" y="7.438"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="89.208" y="21.403"/>
-<use xlink:href="#glyph-0-10" x="96.282" y="21.403"/>
-<use xlink:href="#glyph-0-0" x="100.284" y="21.403"/>
-<use xlink:href="#glyph-0-2" x="103.113" y="21.403"/>
-<use xlink:href="#glyph-0-12" x="107.205" y="21.403"/>
+<use xlink:href="#glyph-0-5" x="108.655" y="21.403"/>
+<use xlink:href="#glyph-0-10" x="115.728" y="21.403"/>
+<use xlink:href="#glyph-0-0" x="119.731" y="21.403"/>
+<use xlink:href="#glyph-0-2" x="122.56" y="21.403"/>
+<use xlink:href="#glyph-0-12" x="126.652" y="21.403"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="111.808" y="21.403"/>
-<use xlink:href="#glyph-0-2" x="116.222" y="21.403"/>
-<use xlink:href="#glyph-0-1" x="120.314" y="21.403"/>
-<use xlink:href="#glyph-0-9" x="123.644" y="21.403"/>
+<use xlink:href="#glyph-0-13" x="131.254" y="21.403"/>
+<use xlink:href="#glyph-0-2" x="135.668" y="21.403"/>
+<use xlink:href="#glyph-0-1" x="139.76" y="21.403"/>
+<use xlink:href="#glyph-0-9" x="143.091" y="21.403"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-14" x="150.843" y="21.421"/>
-<use xlink:href="#glyph-0-6" x="153.619" y="21.421"/>
-<use xlink:href="#glyph-0-1" x="158.132" y="21.421"/>
+<use xlink:href="#glyph-0-14" x="163.808" y="21.421"/>
+<use xlink:href="#glyph-0-6" x="166.584" y="21.421"/>
+<use xlink:href="#glyph-0-1" x="171.096" y="21.421"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="161.4" y="21.421"/>
-<use xlink:href="#glyph-0-10" x="165.232" y="21.421"/>
+<use xlink:href="#glyph-0-3" x="174.364" y="21.421"/>
+<use xlink:href="#glyph-0-10" x="178.197" y="21.421"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="171.464" y="21.421"/>
-<use xlink:href="#glyph-0-10" x="174.956" y="21.421"/>
-<use xlink:href="#glyph-0-8" x="178.958" y="21.421"/>
-<use xlink:href="#glyph-0-9" x="183.811" y="21.421"/>
-<use xlink:href="#glyph-0-6" x="187.303" y="21.421"/>
-<use xlink:href="#glyph-0-1" x="191.816" y="21.421"/>
+<use xlink:href="#glyph-0-9" x="184.428" y="21.421"/>
+<use xlink:href="#glyph-0-10" x="187.92" y="21.421"/>
+<use xlink:href="#glyph-0-8" x="191.923" y="21.421"/>
+<use xlink:href="#glyph-0-9" x="196.776" y="21.421"/>
+<use xlink:href="#glyph-0-6" x="200.268" y="21.421"/>
+<use xlink:href="#glyph-0-1" x="204.78" y="21.421"/>
 </g>
 </svg>
