@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.53pt" height="131.75pt" viewBox="0 0 293.53 131.75">
-<!-- figure f4-01-log-cut from figs/F4/f4-01-log-cut.py, function log_cut; no label -->
-<metadata id="m3-figure">{"name": "f4-01-log-cut", "source": "figs/F4/f4-01-log-cut.py", "function": "log_cut", "labels": [], "sha256": "6753d8df089c7c1b75d710be50a9d9322cd8ddfb069a34d552c41db85123c1df", "alt": "(a) The z plane with a thick coloured line along the negative real axis, the cut, and the unit circle with an arrow that runs counterclockwise from 1. Two dots sit close above and close below the cut at minus 1, marked as about pi and about minus pi. (b) A graph of the imaginary part of ln z against the angle walked round the circle, from 0 to 2 pi. It rises in a straight line from 0 to pi, drops at a dotted vertical line to minus pi, and rises again to 0 at 2 pi."}</metadata>
+<!-- figure f4-01-log-cut from figs/F4/f4-01-log-cut.py, function log_cut; fig:anf-log-cut -->
+<metadata id="m3-figure">{"name": "f4-01-log-cut", "source": "figs/F4/f4-01-log-cut.py", "function": "log_cut", "labels": ["fig:anf-log-cut"], "sha256": "6753d8df089c7c1b75d710be50a9d9322cd8ddfb069a34d552c41db85123c1df", "alt": "(a) The z plane with a thick coloured line along the negative real axis, the cut, and the unit circle with an arrow that runs counterclockwise from 1. Two dots sit close above and close below the cut at minus 1, marked as about pi and about minus pi. (b) A graph of the imaginary part of ln z against the angle walked round the circle, from 0 to 2 pi. It rises in a straight line from 0 to pi, drops at a dotted vertical line to minus pi, and rises again to 0 at 2 pi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

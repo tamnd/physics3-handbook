@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.51pt" height="133.82pt" viewBox="0 0 290.51 133.82">
-<!-- figure f4-01-sqrt-branches from figs/F4/f4-01-sqrt-branches.py, function sqrt_branches; no label -->
-<metadata id="m3-figure">{"name": "f4-01-sqrt-branches", "source": "figs/F4/f4-01-sqrt-branches.py", "function": "sqrt_branches", "labels": [], "sha256": "38f92a3addb547c56c7e24434a85d1d1c7b1ff76adff171b6d6ce02cba81aed1", "alt": "(a) The z plane with the unit circle, an arrow running counterclockwise from 1, and a thick coloured line, the cut, along the negative real axis. (b) The w plane with its right half shaded. A coloured half circle runs from 1 up through i to minus 1, and a dashed half circle runs from minus 1 down through minus i back to 1. Dots mark the start at 1 and the end of the first round at minus 1."}</metadata>
+<!-- figure f4-01-sqrt-branches from figs/F4/f4-01-sqrt-branches.py, function sqrt_branches; fig:anf-sqrt-branches -->
+<metadata id="m3-figure">{"name": "f4-01-sqrt-branches", "source": "figs/F4/f4-01-sqrt-branches.py", "function": "sqrt_branches", "labels": ["fig:anf-sqrt-branches"], "sha256": "38f92a3addb547c56c7e24434a85d1d1c7b1ff76adff171b6d6ce02cba81aed1", "alt": "(a) The z plane with the unit circle, an arrow running counterclockwise from 1, and a thick coloured line, the cut, along the negative real axis. (b) The w plane with its right half shaded. A coloured half circle runs from 1 up through i to minus 1, and a dashed half circle runs from minus 1 down through minus i back to 1. Dots mark the start at 1 and the end of the first round at minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.55pt" height="131.52pt" viewBox="0 0 278.55 131.52">
-<!-- figure f4-01-exr-grid from figs/F4/f4-01-exr-grid.py, function exr_grid; no label -->
-<metadata id="m3-figure">{"name": "f4-01-exr-grid", "source": "figs/F4/f4-01-exr-grid.py", "function": "exr_grid", "labels": [], "sha256": "7dadade7982bf3256979426c7ea9a04391dff72c1f73a42326c20784e26e67d1", "alt": "(a) A small shaded square on a fine grid, centred on the point 1 + i, with an arrow along its bottom side from left to right. (b) Its image on a finer grid: a shaded shape that is nearly a square of half the size, centred near 0.5 minus 0.5i, with the arrow of the bottom side now pointing up."}</metadata>
+<!-- figure f4-01-exr-grid from figs/F4/f4-01-exr-grid.py, function exr_grid; fig:anf-exr-grid -->
+<metadata id="m3-figure">{"name": "f4-01-exr-grid", "source": "figs/F4/f4-01-exr-grid.py", "function": "exr_grid", "labels": ["fig:anf-exr-grid"], "sha256": "7dadade7982bf3256979426c7ea9a04391dff72c1f73a42326c20784e26e67d1", "alt": "(a) A small shaded square on a fine grid, centred on the point 1 + i, with an arrow along its bottom side from left to right. (b) Its image on a finer grid: a shaded shape that is nearly a square of half the size, centred near 0.5 minus 0.5i, with the arrow of the bottom side now pointing up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

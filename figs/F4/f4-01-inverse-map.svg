@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.4pt" height="141.05pt" viewBox="0 0 282.4 141.05">
-<!-- figure f4-01-inverse-map from figs/F4/f4-01-inverse-map.py, function inverse_map; no label -->
-<metadata id="m3-figure">{"name": "f4-01-inverse-map", "source": "figs/F4/f4-01-inverse-map.py", "function": "inverse_map", "labels": [], "sha256": "cdea0d8c4fa9447d99c9b73e7c95dee11d42034ce4882283307b5ec4e1e5188b", "alt": "(a) The z plane, with three vertical lines in colour at x = 0.5, 1 and 2, three horizontal lines at y = 0.5, 1 and 2, and a dot at 1 + i. (b) The w plane. The vertical lines have become three coloured circles that touch the origin and lie to its right, with centres at 1, 0.5 and 0.25 on the real axis. The horizontal lines have become three circles that touch the origin and lie below it. The dot is now at 0.5 minus 0.5i, where two of the circles cross at a right angle."}</metadata>
+<!-- figure f4-01-inverse-map from figs/F4/f4-01-inverse-map.py, function inverse_map; fig:anf-inverse-map -->
+<metadata id="m3-figure">{"name": "f4-01-inverse-map", "source": "figs/F4/f4-01-inverse-map.py", "function": "inverse_map", "labels": ["fig:anf-inverse-map"], "sha256": "cdea0d8c4fa9447d99c9b73e7c95dee11d42034ce4882283307b5ec4e1e5188b", "alt": "(a) The z plane, with three vertical lines in colour at x = 0.5, 1 and 2, three horizontal lines at y = 0.5, 1 and 2, and a dot at 1 + i. (b) The w plane. The vertical lines have become three coloured circles that touch the origin and lie to its right, with centres at 1, 0.5 and 0.25 on the real axis. The horizontal lines have become three circles that touch the origin and lie below it. The dot is now at 0.5 minus 0.5i, where two of the circles cross at a right angle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

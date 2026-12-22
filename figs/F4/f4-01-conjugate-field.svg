@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.83pt" height="139.68pt" viewBox="0 0 177.83 139.68">
-<!-- figure f4-01-conjugate-field from figs/F4/f4-01-conjugate-field.py, function conjugate_field; no label -->
-<metadata id="m3-figure">{"name": "f4-01-conjugate-field", "source": "figs/F4/f4-01-conjugate-field.py", "function": "conjugate_field", "labels": [], "sha256": "0c2e3e887c37b97346712261fda5a35dc3eb873a7e545e07c16952a244fca4d4", "alt": "A plane of complex numbers, with ticks at minus 20 and 20 across and minus 15 and 15 up. An arrow from the origin to the lower left, to minus 20 minus 15i, is Phi prime. Its mirror image in the real axis, to minus 20 plus 15i, is Phi prime bar, joined to it by a dashed vertical line. A coloured arrow to the lower right, to 20 minus 15i, is the field E, the opposite of the mirror image."}</metadata>
+<!-- figure f4-01-conjugate-field from figs/F4/f4-01-conjugate-field.py, function conjugate_field; fig:anf-conjugate-field -->
+<metadata id="m3-figure">{"name": "f4-01-conjugate-field", "source": "figs/F4/f4-01-conjugate-field.py", "function": "conjugate_field", "labels": ["fig:anf-conjugate-field"], "sha256": "0c2e3e887c37b97346712261fda5a35dc3eb873a7e545e07c16952a244fca4d4", "alt": "A plane of complex numbers, with ticks at minus 20 and 20 across and minus 15 and 15 up. An arrow from the origin to the lower left, to minus 20 minus 15i, is Phi prime. Its mirror image in the real axis, to minus 20 plus 15i, is Phi prime bar, joined to it by a dashed vertical line. A coloured arrow to the lower right, to 20 minus 15i, is the field E, the opposite of the mirror image."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="133.85pt" viewBox="0 0 378.07 133.85">
-<!-- figure f4-01-turn-stretch from figs/F4/f4-01-turn-stretch.py, function turn_stretch; no label -->
-<metadata id="m3-figure">{"name": "f4-01-turn-stretch", "source": "figs/F4/f4-01-turn-stretch.py", "function": "turn_stretch", "labels": [], "sha256": "2c99c52941e8fcb1a61bec841ce18b81e44a1ff0e4b14ab13cc6799dfd46712f", "alt": "(a) A small square in the z plane round the point z0 = 1 + 0.5i, with arrows along its bottom side, h1, and its left side, h2. (b) Its image under z squared: a shaded shape that is almost a square, about twice as large and turned counterclockwise; a dashed square, turned by 26.57 degrees from the horizontal, nearly covers it. The arrows h1 and h2 have turned with it. (c) Its image under z bar: a square of the same size, flipped upside down, with the arrow h2 now pointing down."}</metadata>
+<!-- figure f4-01-turn-stretch from figs/F4/f4-01-turn-stretch.py, function turn_stretch; fig:anf-turn-stretch -->
+<metadata id="m3-figure">{"name": "f4-01-turn-stretch", "source": "figs/F4/f4-01-turn-stretch.py", "function": "turn_stretch", "labels": ["fig:anf-turn-stretch"], "sha256": "2c99c52941e8fcb1a61bec841ce18b81e44a1ff0e4b14ab13cc6799dfd46712f", "alt": "(a) A small square in the z plane round the point z0 = 1 + 0.5i, with arrows along its bottom side, h1, and its left side, h2. (b) Its image under z squared: a shaded shape that is almost a square, about twice as large and turned counterclockwise; a dashed square, turned by 26.57 degrees from the horizontal, nearly covers it. The arrows h1 and h2 have turned with it. (c) Its image under z bar: a square of the same size, flipped upside down, with the arrow h2 now pointing down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

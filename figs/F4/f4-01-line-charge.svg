@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="130.41pt" viewBox="0 0 183.7 130.41">
-<!-- figure f4-01-line-charge from figs/F4/f4-01-line-charge.py, function line_charge; no label -->
-<metadata id="m3-figure">{"name": "f4-01-line-charge", "source": "figs/F4/f4-01-line-charge.py", "function": "line_charge", "labels": [], "sha256": "99b698c0fb78591959ab024a6384b491c58cc97d71424647c2a28243e84f75be", "alt": "A positive line charge at the centre, seen end on. Four dashed circles round it, with radii in the ratios 1, 2, 4 and 8, are the equipotentials. Eight straight field lines leave the charge with arrows pointing out. A thick coloured line runs from the charge to the left along the negative axis: the cut. Above it the stream function is labelled minus lambda over 2 epsilon nought, and below it plus lambda over 2 epsilon nought."}</metadata>
+<!-- figure f4-01-line-charge from figs/F4/f4-01-line-charge.py, function line_charge; fig:anf-line-charge -->
+<metadata id="m3-figure">{"name": "f4-01-line-charge", "source": "figs/F4/f4-01-line-charge.py", "function": "line_charge", "labels": ["fig:anf-line-charge"], "sha256": "99b698c0fb78591959ab024a6384b491c58cc97d71424647c2a28243e84f75be", "alt": "A positive line charge at the centre, seen end on. Four dashed circles round it, with radii in the ratios 1, 2, 4 and 8, are the equipotentials. Eight straight field lines leave the charge with arrows pointing out. A thick coloured line runs from the charge to the left along the negative axis: the cut. Above it the stream function is labelled minus lambda over 2 epsilon nought, and below it plus lambda over 2 epsilon nought."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
