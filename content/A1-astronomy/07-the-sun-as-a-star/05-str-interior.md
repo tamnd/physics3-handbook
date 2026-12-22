@@ -2,16 +2,16 @@
 title: Inside the Sun
 ---
 
-No light reaches us from the centre of the Sun, yet @sec:str-fusion used a central temperature of fifteen million kelvin. That number comes from the weight of the Sun. The gas at each depth must hold up all the gas above it, and this one condition gives the pressure and the temperature of the core to within a factor of a few. Then two messengers test the result: the light, which takes a very long road out, and the neutrinos, which leave at once.
+No light reaches us from the centre of the Sun, yet @sec:str-fusion used a central temperature of fifteen million kelvin. That number comes from the weight of the Sun. The gas at each depth must hold up all the gas above it. This one condition gives the pressure and the temperature of the core to within a factor of a few. Two messengers then test the result: the light, which takes a long and crooked road out, and the neutrinos, which leave at once.
 
 ## Gas that holds itself up
 
-The Sun is not falling in on itself, and it is not blowing apart. Each part of it is at rest under the forces on it. Take a small block of gas at the radius $r$, with area $A$ and thickness $\mathrm{d}r$, @fig:str-shell. The gas below pushes it out with the force $P(r)\,A$, and the gas above pushes it in with $P(r + \mathrm{d}r)\,A$. Gravity pulls it in as well. By the shell theorem, @eq:shell-theorem, only the mass $m$ inside the radius $r$ pulls on it, as if that mass sat at the centre, and the block has the mass $\rho A\,\mathrm{d}r$. The three forces cancel when
+The Sun is not falling in on itself, and it is not blowing apart. Each part of it is at rest under the forces on it. Take a small block of gas at the radius $r$, with area $A$ and thickness $\mathrm{d}r$, @fig:str-shell. The gas below pushes it out with the force $P(r)\,A$, and the gas above pushes it in with $P(r + \mathrm{d}r)\,A$. Gravity pulls it in as well. By the shell theorem, @eq:shell-theorem, only the mass $m$ inside the radius $r$ pulls on it, as if that mass sat at the centre. The block has the mass $\rho A\,\mathrm{d}r$, and the three forces cancel when
 $$ \frac{\mathrm{d}P}{\mathrm{d}r} = -\frac{G m \rho}{r^2} . $$ {#eq:str-hydrostatic}
 This is hydrostatic equilibrium, the balance that holds up the air of the Earth and the water of the sea. Volume A2 builds whole stars from it. Here it says that the pressure must grow all the way down, because each layer carries the weight of every layer above.
 
 ::: figure fig:str-shell {fig=a1-07-shell width=0.6}
-The forces on a small block of gas inside a star. The pressure from below pushes it out, the pressure from above pushes it in, and the mass $m(r)$ inside the shaded sphere pulls it toward the centre. In equilibrium the push from below is the sum of the other two. Not to scale.
+The forces on a small block of gas inside a star. The pressure from below pushes it out and the pressure from above pushes it in. The mass $m(r)$ inside the shaded sphere pulls it toward the centre. In equilibrium the push from below is the sum of the other two. Not to scale.
 :::
 
 ## The pressure and the temperature of the core
@@ -37,16 +37,16 @@ The model gives $\qty{1.56e7}{K}$ [@vinyoles2017]. This is closer than an estima
 A model of the Sun adds to @eq:str-hydrostatic the laws of how energy is made in the core and carried outward. A computer solves them layer by layer and steps the model from the young Sun to today. The model must end with the mass, the radius, the luminosity and the age of the real Sun. @fig:str-model shows one such model, B16-GS98 [@vinyoles2017].
 
 ::: figure fig:str-model {fig=a1-07-model width=1}
-A model of the Sun, B16-GS98 [@vinyoles2017]. The temperature, the density, the mass inside the radius $r$ and the luminosity through the sphere of radius $r$ are each shown as a fraction of their largest value. At the centre $T_\mathrm{c} = \qty{1.56e7}{K}$ and $\rho_\mathrm{c} = \qty{1.51e5}{kg/m^3}$. Outside $0.712\,R_\odot$ the gas is mixed by convection.
+A model of the Sun, B16-GS98 [@vinyoles2017]. Each curve is shown as a fraction of its largest value: the temperature, the density, the mass inside the radius $r$ and the luminosity through the sphere of radius $r$. At the centre $T_\mathrm{c} = \qty{1.56e7}{K}$ and $\rho_\mathrm{c} = \qty{1.51e5}{kg/m^3}$. Outside $0.712\,R_\odot$ the gas is mixed by convection.
 :::
 
-At the centre the density is $\qty{1.51e5}{kg/m^3}$, thirteen times that of lead, but the gas is so hot that it stays a gas. The power is made in a small core: 99 percent of it comes from inside $0.26\,R_\odot$, which holds about half the mass. There the fusion of 4.6 billion years has turned about half of the hydrogen into helium, so the fraction of hydrogen by mass is 0.35 at the centre against 0.74 at the surface.
+At the centre the density is $\qty{1.51e5}{kg/m^3}$, thirteen times that of lead, but the gas is so hot that it stays a gas. The power is made in a small core: 99 percent of it comes from inside $0.26\,R_\odot$, which holds about half the mass. There 4.6 billion years of fusion have turned about half of the hydrogen into helium. Hydrogen makes 0.35 of the mass at the centre, against 0.74 at the surface.
 
 Beyond $0.712\,R_\odot$ the gas boils like water in a pot. Rising and sinking gas carries the energy the last part of the way, and it keeps the outer layers mixed. The Sun rings with sound waves, which travel through its interior. Their frequencies, measured at the surface, put the base of this convection zone at $0.713\,R_\odot$, in close agreement with the model [@vinyoles2017].
 
 ## The slow walk of light
 
-The energy made in the core leaves as light, but not in a straight line. The gas of the interior is dense and fully ionized, and a photon travels only a short way before an electron or an ion scatters or absorbs it. Each new direction is random. The photon makes a random walk, @fig:str-random-walk.
+The energy made in the core leaves as light, but not in a straight line. The gas of the interior is dense and fully ionized. A photon travels only a short way before an electron or an ion scatters or absorbs it, and each time it sets off in a random direction. The photon makes a random walk, @fig:str-random-walk.
 
 ::: figure fig:str-random-walk {fig=a1-07-random-walk width=0.6 interactive=str-random-walk}
 A random walk of $N = 400$ steps of one length $\ell$, each in a random direction. The path ends near the dashed circle of radius $\sqrt{N}\,\ell = 20\,\ell$, far short of the 400 steps laid end to end.
@@ -60,7 +60,7 @@ The step depends on the depth, from well under a millimetre near the centre to m
 
 ## Neutrinos from the core
 
-Each helium nucleus made by fusion gives two neutrinos, @sec:str-fusion. A neutrino hardly interacts with matter, so it leaves the Sun at once, at nearly the speed of light, about two seconds after it is made. These **solar neutrinos** give a picture of the core as it is now.
+Each helium nucleus made by fusion gives two neutrinos, @sec:str-fusion. A neutrino hardly interacts with matter. It leaves the Sun at nearly the speed of light, about two seconds after it is made. These **solar neutrinos** give a picture of the core as it is now.
 
 ::: example ex:str-neutrinos (Neutrinos through a fingernail)
 How many neutrinos from the Sun pass through a fingernail of $\qty{1}{cm^2}$ each second? Each helium nucleus leaves on average $\qty{26.2}{MeV} = \qty{4.20e-12}{J}$ in the Sun as heat and light, and the two neutrinos carry off the rest.
@@ -80,13 +80,13 @@ The predicted spectrum of the neutrinos of the Sun at the Earth, for each reacti
 
 Catching a neutrino needs a huge target. In the 1960s Raymond Davis put about 600 tonnes of cleaning fluid, rich in chlorine, deep in the Homestake gold mine in South Dakota. Now and then a neutrino turns an atom of chlorine-37 into argon-37. Every two months or so Davis swept out the argon and counted its few atoms one by one. Chlorine sees only neutrinos above $\qty{0.814}{MeV}$, mostly those of boron-8 and beryllium-7. Over more than twenty years from 1970, Homestake measured a third of the predicted rate [@cleveland1998].
 
-For thirty years this was the solar neutrino problem. Either the model of the Sun was wrong, or something happened to the neutrinos on the way. Later detectors confirmed the shortfall, @fig:str-nu-experiments. Gallium sees even the neutrinos of the first step, and it found a little over half of them [@altmann2005; @abdurashitov2009]. Kamiokande and Super-Kamiokande, tanks of pure water in Japan, saw the neutrinos of boron-8 come from the direction of the Sun, and also found about half [@fukuda1996; @hosaka2006].
+For thirty years this was the solar neutrino problem. Either the model of the Sun was wrong, or something happened to the neutrinos on the way. Later detectors confirmed the shortfall, @fig:str-nu-experiments. Gallium sees even the neutrinos of the first step, and it found a little over half of them [@altmann2005; @abdurashitov2009]. Kamiokande and Super-Kamiokande are tanks of pure water in Japan. They saw the neutrinos of boron-8 come from the direction of the Sun, and found fewer than half [@fukuda1996; @hosaka2006].
 
 ::: figure fig:str-nu-experiments {fig=a1-07-nu-experiments width=1}
-Measured neutrinos as a fraction of the prediction of the model B16-GS98 [@vinyoles2017], with the errors of each measurement. The grey bands show the error of the prediction. The detectors of electron neutrinos see between a third and a half or so. SNO by the reaction that sees all three kinds of neutrino finds the full flux.
+Measured neutrinos as a fraction of the prediction of the model B16-GS98 [@vinyoles2017], with the errors of each measurement. The grey bands show the error of the prediction. The detectors of electron neutrinos see between a third and a little over half. SNO finds the full flux with the reaction that sees all three kinds of neutrino.
 :::
 
-The answer came in 2002 from SNO, a tank of 1000 tonnes of heavy water in a mine in Canada. Neutrinos come in three kinds, and the Sun makes only electron neutrinos. One reaction of SNO sees only electron neutrinos, and it found a third of the predicted boron-8 neutrinos. Another sees all three kinds equally, and it found the full flux, 0.93 of the prediction and within its errors [@ahmad2002]. So the Sun makes as many neutrinos as the model says, and two thirds of them change kind on their way to us. A neutrino can change kind only if it has mass, so this was also a discovery about particles. Davis and Masatoshi Koshiba of Kamiokande shared the Nobel Prize of 2002, and Takaaki Kajita and Arthur McDonald of SNO that of 2015.
+The answer came in 2002 from SNO, a tank of 1000 tonnes of heavy water in a mine in Canada. Neutrinos come in three kinds, and the Sun makes only electron neutrinos. One reaction of SNO sees only electron neutrinos, and it found a third of the predicted boron-8 neutrinos. Another sees all three kinds equally, and it found the full flux, 0.93 of the prediction and within its errors [@ahmad2002]. So the Sun makes as many neutrinos as the model says, and two thirds of them change kind on their way to us. A neutrino can change kind only if it has mass, so this was also a discovery about particles. Davis and Masatoshi Koshiba of Kamiokande shared the Nobel Prize of 2002. Takaaki Kajita of Super-Kamiokande and Arthur McDonald of SNO shared that of 2015.
 
 ::: check chk:str-interior
 1. Why must the pressure in a star grow from the surface down to the centre?

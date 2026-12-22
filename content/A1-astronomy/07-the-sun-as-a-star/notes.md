@@ -14,7 +14,7 @@ Patterson's paper of 1956 gives the five meteorites, the lead of the ocean floor
 
 Aston's masses of 1920 [@aston1920] and Eddington's address at Cardiff [@eddington1920] came within months of each other. Bethe's paper of 1939 worked out the reactions that Eddington had only guessed at [@bethe1939].
 
-Gamow explained alpha decay by tunnelling in 1928 [@gamow1928], and a year later Atkinson and Houtermans used the same idea for protons in the hot centre of a star [@atkinson1929]. Bethe and Critchfield found the rate of the first step of the proton-proton chain in 1938 [@bethe1938].
+Gamow explained alpha decay by tunnelling in 1928 [@gamow1928]. A year later Atkinson and Houtermans used the same idea for protons in the hot centre of a star [@atkinson1929]. Bethe and Critchfield found the rate of the first step of the proton-proton chain in 1938 [@bethe1938].
 
 Davis began to count argon atoms at Homestake in the 1960s. The final paper gives the whole record from 1970, 108 runs, with its method [@cleveland1998]. SNO settled the question in 2002 with its two reactions [@ahmad2002].
 
@@ -26,7 +26,7 @@ The lower value of the TIM moved the climate models too. Kopp and Lean explain t
 
 Before the cause of the difference of 0.34 percent was found, Butler and his colleagues listed the ways in which radiometers could disagree, from the apertures to the cavities. They proposed to compare them in one laboratory [@butler2008]. The tests that followed found the scattered light of @sec:str-solar-constant [@kopp2011].
 
-The neutrinos of the CNO cycle are the faintest of the main kinds. Borexino, a detector of liquid scintillator under the Gran Sasso in Italy, saw them in 2020 and found that the cycle makes about 1 percent of the energy of the Sun [@borexino2020].
+The neutrinos of the CNO cycle are the faintest of the main kinds. Borexino, a detector of liquid scintillator under the Gran Sasso in Italy, saw them in 2020. They show that the cycle makes about 1 percent of the energy of the Sun [@borexino2020].
 
 The model of @fig:str-model is B16-GS98 of Vinyoles and colleagues [@vinyoles2017]. Its files were read from the copies kept with two programs, SolarAxionFlux [@hoof2021] and PEANUTS [@gonzalo2024]. The spectra of the neutrinos come from Bahcall [@bahcall1997] and, for boron-8, from Winter and colleagues [@winter2006]. Bahcall showed how the measured fluxes of neutrinos must add up to the luminosity of the Sun [@bahcall2002]. The models before B16 were those of Bahcall and his colleagues [@bahcall2001; @bahcall2006].
 
@@ -38,7 +38,7 @@ The lead isochron is still the clock for the oldest solids. Connelly and his col
 - Carroll and Ostlie derive the Kelvin-Helmholtz time and the energy of a ball of gas at the level of a second course [@carroll2007, Section 10.3].
 - Dalrymple's article is a short account of the age of the Earth for readers with some physics [@dalrymple2001].
 - Kragh tells the history of ideas on the energy of the Sun from 1840 to 1910, before nuclear physics [@kragh2016].
-- Carroll and Ostlie build the interior of a star from hydrostatic equilibrium and nuclear reactions, and treat the solar neutrino problem [@carroll2007, Chapters 10 and 11].
+- Carroll and Ostlie build the interior of a star from hydrostatic equilibrium and nuclear reactions, and they treat the solar neutrinos [@carroll2007, Chapters 10 and 11].
 - The OpenStax text follows the proton-proton chain, the model of the interior and the neutrinos in three short sections [@fraknoi2022, Sections 16.2 to 16.4].
 
 ## Talk about it

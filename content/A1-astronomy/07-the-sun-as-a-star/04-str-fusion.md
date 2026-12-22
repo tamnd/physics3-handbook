@@ -35,7 +35,7 @@ $$ \frac{\Delta m}{4 m_\mathrm{p}} = \frac{4 m_\mathrm{p} - m_\alpha}{4 m_\mathr
 So 0.7 percent of the mass of the protons turns into energy, @fig:str-mass-bar. One atomic mass unit is worth $\qty{931.494}{MeV}$, so $\Delta m\, c^2 = \qty{25.71}{MeV}$.
 
 ::: figure fig:str-mass-bar {fig=a1-07-mass-bar width=0.8}
-The mass of four protons against the mass of one helium-4 nucleus, in atomic mass units [@mohr2025]. The helium nucleus is lighter by $\qty{0.0276}{u}$, 0.7 percent of the mass. The difference is too small to see on a bar of this length, so the right side shows only the ends of the bars, from $\qty{3.98}{u}$ to $\qty{4.04}{u}$, drawn about ninety times larger.
+The mass of four protons against the mass of one helium-4 nucleus, in atomic mass units [@mohr2025]. The helium nucleus is lighter by $\qty{0.0276}{u}$, 0.7 percent of the mass. On bars of this length the difference is too small to see. The right side shows only the ends of the bars, from $\qty{3.98}{u}$ to $\qty{4.04}{u}$, drawn about ninety times larger.
 :::
 
 The two positrons add a little more. Each one soon meets an electron of the gas, and the pair turns into gamma rays. Count the two electrons with the protons, and the whole energy is the mass of four hydrogen atoms minus that of one helium atom. That is $\qty{26.73}{MeV}$ for each helium nucleus, 0.71 percent of the mass, the number of @sec:str-energy-source. The neutrinos leave the Sun at once and carry about 2 percent of it with them. The rest heats the core.
@@ -55,14 +55,14 @@ At this rate the Sun has burned $\qty{6.0e11}{kg/s} \times \qty{1.44e17}{s} = \q
 The Sun cannot burn all its hydrogen. Fusion needs the heat and the density of the core, and the gas of the outer layers never comes down to it. Models of the Sun say that its present stage ends when about a tenth of its mass has turned into helium [@carroll2007]. The time that a star spends burning hydrogen in its core is its **main-sequence lifetime**. Chapter 8 shows where the name comes from.
 
 ::: example ex:str-lifetime (The lifetime of the Sun)
-Suppose that the Sun turns a tenth of its mass into helium, at 0.71 percent of the mass to energy, and shines at today's power all the while. Find how long it lasts.
+Suppose that the Sun turns a tenth of its mass into helium, with 0.71 percent of that mass going into energy. How long does it last at today's power?
 
 The energy is $E = 0.1 \times 0.0071 \times M_\odot c^2 = 0.1 \times 0.0071 \times \qty{1.988e30}{kg} \times (\const{c})^2 = \qty{1.27e44}{J}$. At the rate $L_\odot$ it lasts
 $$ t = \frac{E}{L_\odot} = \frac{\qty{1.27e44}{J}}{\qty{3.828e26}{W}} = \qty{3.3e17}{s} , $$
 or $\qty{1.05e10}{yr}$. The Sun is $\qty{4.57e9}{yr}$ old, so it is a little less than halfway through.
 :::
 
-Ten billion years is far longer than coal or gravity can give, and this time fits the age of the rocks. Other stars follow the same rule: the lifetime goes as the fuel over the power, $M/L$. A star of 10 solar masses that is 5000 times as luminous as the Sun lasts $10/5000$ of ten billion years, about 20 million years. A small star of 0.2 solar masses and 0.005 times the luminosity of the Sun lasts hundreds of billions of years, far longer than the age of the Universe.
+Ten billion years is far longer than coal or gravity can give, and this time fits the age of the rocks. Other stars follow the same rule: the lifetime goes as the fuel over the power, $M/L$. A star of 10 solar masses that is 5000 times as luminous as the Sun lasts $10/5000$ of ten billion years, about 20 million years. A small star of 0.2 solar masses shines with 0.005 times the luminosity of the Sun. It lasts hundreds of billions of years, far longer than the age of the Universe.
 
 ## The CNO cycle
 
@@ -72,7 +72,7 @@ Bethe found a second way to make helium in 1939 [@bethe1939]. In the **CNO cycle
 The CNO cycle. A carbon-12 nucleus captures a proton and becomes nitrogen-13, which decays to carbon-13. Two more captures give nitrogen-14 and oxygen-15, which decays to nitrogen-15. The last proton gives carbon-12 and a helium-4 nucleus. The capture by nitrogen-14 is the slowest step. Carbon is shaded red, nitrogen and oxygen grey.
 :::
 
-The protons must now tunnel into a nucleus of charge 6 or 7, through a wall six or seven times higher. So the CNO cycle needs a hotter core, and it depends on the temperature far more strongly. Near the temperature of the solar core, the power of the proton-proton chain grows as about $T^4$, and that of the CNO cycle as about $T^{20}$ [@carroll2007]. In the Sun the CNO cycle gives only about 1 percent of the power, and the Borexino experiment saw its neutrinos in 2020 [@borexino2020]. In stars of more than about 1.3 solar masses the core is hotter, and the CNO cycle gives most of the power.
+Why does the Sun use the chain and not the cycle? In the cycle the protons must tunnel into a nucleus of charge 6 or 7, through a wall six or seven times higher. So the CNO cycle needs a hotter core, and it depends on the temperature far more strongly. Near the temperature of the solar core the proton-proton chain grows as about $T^4$, but the CNO cycle grows as about $T^{20}$ [@carroll2007]. In the Sun the CNO cycle gives only about 1 percent of the power, and the Borexino experiment saw its neutrinos in 2020 [@borexino2020]. In stars of more than about 1.3 solar masses the core is hotter, and the CNO cycle gives most of the power.
 
 ::: check chk:str-fusion
 1. Why does the Coulomb barrier between a proton and a carbon nucleus stand six times higher than between two protons, at the same distance?
