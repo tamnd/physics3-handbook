@@ -45,7 +45,7 @@ The voltage across the capacitor of @exr:sod-ring-trace against the time, on a g
 :::
 
 ::: exercise exr:sod-energy-q {level=3 kind=derivation}
-(a) Show that the energy of a lightly damped oscillator falls as $e^{-2\gamma t}$, if it is averaged over a period. (b) Show that the fraction of its energy that it loses in one period is close to $2\pi/Q$ when $Q$ is large. (c) Find this fraction exactly and from $2\pi/Q$ for the tuning fork of @sec:sod-damped, with $Q = \pi \times 4400$, and for the circuit of @lab:sod-rc-rlc, with $\gamma = \qty{725.7}{s^{-1}}$ and $\omega_\mathrm{d} = \qty{9877}{s^{-1}}$. Where does the rule fail?
+(a) Show that the energy of a lightly damped oscillator falls as $e^{-2\gamma t}$, if it is averaged over a period. (b) Show that the fraction of its energy that it loses in one period is close to $2\pi/Q$ when $Q$ is large. (c) Find this fraction exactly and from $2\pi/Q$ for the tuning fork of @sec:sod-damped, with $Q = \pi \times 4400$, and for an RLC circuit with $\gamma = \qty{725.7}{s^{-1}}$ and $\omega_\mathrm{d} = \qty{9877}{s^{-1}}$. Where does the rule fail?
 :::
 
 ## Driven motion and resonance
@@ -88,16 +88,4 @@ The position of the oscillator of @exr:sod-beats against the time, from rest, on
 
 ::: exercise exr:sod-nine {level=2 kind=computation}
 In Europe, stations on medium wave are \qty{9}{kHz} apart. (a) For the circuit of @ex:sod-width, with $Q = 50$ at \qty{1000}{kHz}, find the fraction of the peak power that it takes from the two stations next to the one it is tuned to. (b) Which $Q$ is needed for both neighbours to give at most a tenth of the peak power? (c) Find the width of that circuit. A station sends its sound on a band about \qty{4.5}{kHz} each side of its carrier: what does the narrow circuit do to the high notes?
-:::
-
-## Superposition and the lab
-
-::: exercise exr:sod-square {level=2 kind=computation}
-A body of \qty{1}{kg} on a spring of \qty{9}{N/m}, so with $\omega_0 = \qty{3}{s^{-1}}$, and with $Q = 20$, is driven by the first three terms of a square wave, $\sin t + \tfrac13\sin 3t + \tfrac15\sin 5t$ in newtons. (a) Find the amplitude and the lag of the response to each term. (b) Which term gives the largest motion, and by how much? (c) What does the motion look like?
-:::
-
-::: exercise exr:sod-lab-resistor {level=3 kind=computation}
-In the RLC circuit of @lab:sod-rc-rlc, with the nominal $L = \qty{100}{mH}$, $C = \qty{0.100}{\micro F}$, a coil of \qty{38}{Ω} and the divider of $R_\mathrm{d} = \qty{94}{kΩ}$ across the capacitor, the voltage obeys a second-order equation with the characteristic equation
-$$ s^2 + \left(\frac{R}{L} + \frac{1}{R_\mathrm{d} C}\right)s + \frac{1 + R/R_\mathrm{d}}{LC} = 0 , $$
-with $R$ the resistance of the loop. (a) The \qty{100}{Ω} resistor is replaced by one of \qty{470}{Ω}. Find $\gamma$, $\omega_0$, $\omega_\mathrm{d}$ and $Q$. (b) By what factor does each extreme of the ring shrink next to the one before? If the first lies \qty{2.1}{V} from the final value, how many lie more than \qty{0.20}{V} from it, as the fit of the lab needs? (c) Which resistor in place of the \qty{100}{Ω} makes the circuit critically damped?
 :::

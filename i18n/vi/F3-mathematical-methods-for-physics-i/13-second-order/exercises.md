@@ -49,7 +49,7 @@ Một tụ điện được nạp rồi nối với một cuộn dây \qty{22}{m
 :::
 
 ::: exercise exr:sod-energy-q {level=3 kind=derivation}
-(a) Chứng tỏ rằng năng lượng của một dao động tử cản nhẹ giảm theo $e^{-2\gamma t}$, nếu lấy trung bình trên một chu kì. (b) Chứng tỏ rằng phần năng lượng nó mất trong một chu kì gần bằng $2\pi/Q$ khi $Q$ lớn. (c) Tìm phần này một cách chính xác và theo $2\pi/Q$ cho âm thoa của @sec:sod-damped, với $Q = \pi \times 4400$, và cho mạch của @lab:sod-rc-rlc, với $\gamma = \qty{725.7}{s^{-1}}$ và $\omega_\mathrm{d} = \qty{9877}{s^{-1}}$. Quy tắc không còn đúng ở đâu?
+(a) Chứng tỏ rằng năng lượng của một dao động tử cản nhẹ giảm theo $e^{-2\gamma t}$, nếu lấy trung bình trên một chu kì. (b) Chứng tỏ rằng phần năng lượng nó mất trong một chu kì gần bằng $2\pi/Q$ khi $Q$ lớn. (c) Tìm phần này một cách chính xác và theo $2\pi/Q$ cho âm thoa của @sec:sod-damped, với $Q = \pi \times 4400$, và cho một mạch RLC, với $\gamma = \qty{725.7}{s^{-1}}$ và $\omega_\mathrm{d} = \qty{9877}{s^{-1}}$. Quy tắc không còn đúng ở đâu?
 :::
 
 ## Chuyển động cưỡng bức và cộng hưởng
@@ -92,16 +92,4 @@ Vị trí của dao động tử của @exr:sod-beats theo thời gian, từ tr�
 
 ::: exercise exr:sod-nine {level=2 kind=computation}
 Ở châu Âu, các đài sóng trung cách nhau \qty{9}{kHz}. (a) Với mạch của @ex:sod-width, có $Q = 50$ ở \qty{1000}{kHz}, tìm phần công suất đỉnh mà nó nhận từ hai đài ở hai bên đài mà nó được chỉnh tới. (b) Cần $Q$ bằng bao nhiêu để cả hai đài bên cạnh cho không quá một phần mười công suất đỉnh? (c) Tìm độ rộng của mạch đó. Một đài phát âm thanh của nó trên một dải rộng khoảng \qty{4.5}{kHz} về mỗi phía của sóng mang: mạch hẹp làm gì với các nốt cao?
-:::
-
-## Chồng chất và bài thực hành
-
-::: exercise exr:sod-square {level=2 kind=computation}
-Một vật \qty{1}{kg} trên một lò xo \qty{9}{N/m}, tức là với $\omega_0 = \qty{3}{s^{-1}}$, và với $Q = 20$, được cưỡng bức bởi ba số hạng đầu tiên của một sóng vuông, $\sin t + \tfrac13\sin 3t + \tfrac15\sin 5t$ tính bằng newton. (a) Tìm biên độ và độ trễ pha của đáp ứng với mỗi số hạng. (b) Số hạng nào cho chuyển động lớn nhất, và lớn hơn bao nhiêu? (c) Chuyển động trông như thế nào?
-:::
-
-::: exercise exr:sod-lab-resistor {level=3 kind=computation}
-Trong mạch RLC của @lab:sod-rc-rlc, với các giá trị danh định $L = \qty{100}{mH}$, $C = \qty{0.100}{\micro F}$, một cuộn dây \qty{38}{Ω} và bộ chia $R_\mathrm{d} = \qty{94}{kΩ}$ song song với tụ, điện áp tuân theo một phương trình cấp hai có phương trình đặc trưng
-$$ s^2 + \left(\frac{R}{L} + \frac{1}{R_\mathrm{d} C}\right)s + \frac{1 + R/R_\mathrm{d}}{LC} = 0 , $$
-với $R$ là điện trở của vòng mạch. (a) Điện trở \qty{100}{Ω} được thay bằng một điện trở \qty{470}{Ω}. Tìm $\gamma$, $\omega_0$, $\omega_\mathrm{d}$ và $Q$. (b) Mỗi cực trị của tiếng ngân co lại bao nhiêu lần so với cực trị trước đó? Nếu cực trị đầu tiên cách giá trị cuối \qty{2.1}{V}, có bao nhiêu cực trị cách nó hơn \qty{0.20}{V}, như phép khớp của bài thực hành cần? (c) Điện trở nào thay cho điện trở \qty{100}{Ω} làm mạch cản tới hạn?
 :::

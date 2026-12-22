@@ -14,7 +14,7 @@ The equation of this chapter comes back wherever a system has a stable rest stat
 
 ## Data
 
-The chapter uses no data set. The readings of @lab:sod-rc-rlc are simulated: a program computes the exact voltages of the two circuits with values of the parts inside their tolerances, stated in the lab, adds a noise of half a count and rounds to a whole count, as the converter of the Arduino does. The fits treat them as a reader would treat a real run, and a reader who builds the circuit can put real readings in their place. A record of a tall building that sways after an earthquake was planned for this chapter, but no public strong-motion record that downloads without registration gave a clean free decay.
+The chapter uses no data set. A record of a tall building that sways after an earthquake was planned for this chapter, but no public strong-motion record that downloads without registration gave a clean free decay.
 
 ## Other books
 

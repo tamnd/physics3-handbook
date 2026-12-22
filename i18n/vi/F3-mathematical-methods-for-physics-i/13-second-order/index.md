@@ -14,7 +14,7 @@ Công suất mà một mạch cộng hưởng với $Q = 50$, chỉnh ở \qty{1
 
 Mạch tuân theo một phương trình nối điện tích với đạo hàm cấp một và cấp hai của nó, cùng phương trình với một vật nặng trên một lò xo có giảm chấn. Một phương trình tuyến tính cấp hai với hệ số hằng mô tả sự nảy của một chiếc ô tô, dao động của một con lắc ở góc nhỏ, tiếng ngân của một chiếc cốc thủy tinh bị gõ và sự đung đưa của một cây cầu đi bộ. Trong mỗi trường hợp hệ có một tần số riêng và một tốc độ tắt dần của dao động, và khi bị kích thích nó đáp lại mạnh nhất ở gần tần số riêng của nó.
 
-Chương này giải phương trình đó. Một phỏng đoán dạng hàm mũ biến nó thành một phương trình bậc hai, mà các nghiệm cho ba loại chuyển động tự do: một dao động tắt dần, một sự trở về chậm không dao động, và trường hợp tới hạn ở giữa. Một lực kích thích thêm một phần ở lại, trạng thái dừng, vào một phần tắt đi, quá trình chuyển tiếp, và số phức tìm trạng thái dừng bằng một phép chia. Đường cong cộng hưởng cho thấy trạng thái dừng phụ thuộc vào tần số kích thích thế nào, và độ rộng của nó do cùng một số $Q$ đếm số dao động của một sự tắt dần tự do quyết định. Phép chồng chất cộng các đáp ứng với nhiều lực kích thích, đó là cách radio tách các đài, và chương nói nó không còn đúng ở đâu. Bài thực hành làm một mạch thật ngân lên với một Arduino và khớp tốc độ tắt dần cùng tần số của nó (@lab:sod-rc-rlc).
+Chương này giải phương trình đó. Một phỏng đoán dạng hàm mũ biến nó thành một phương trình bậc hai, mà các nghiệm cho ba loại chuyển động tự do: một dao động tắt dần, một sự trở về chậm không dao động, và trường hợp tới hạn ở giữa. Một lực kích thích thêm một phần ở lại, trạng thái dừng, vào một phần tắt đi, quá trình chuyển tiếp, và số phức tìm trạng thái dừng bằng một phép chia. Đường cong cộng hưởng cho thấy trạng thái dừng phụ thuộc vào tần số kích thích thế nào, và độ rộng của nó do cùng một số $Q$ đếm số dao động của một sự tắt dần tự do quyết định.
 
 Math 3.0 cho các chứng minh. Phương trình tuyến tính với hệ số hằng có trong math3:N4, Chương 2, với sự tồn tại và duy nhất trong Chương 3; phương trình vi phân nói chung bắt đầu trong math3:N1, Chương 17; và chuỗi của hàm mũ phức có trong math3:N1, Chương 16. Ở đây mỗi phương pháp bắt đầu từ một lò xo hay một mạch điện và kết thúc bằng một con số mà bạn có thể kiểm tra.
 
@@ -26,8 +26,6 @@ Sau chương này bạn có thể:
 - dùng ba trường hợp của dao động tử tắt dần, và đọc tốc độ tắt dần, tần số riêng và $Q$ từ một sự tắt dần đo được;
 - giải dao động tử cưỡng bức bằng một biên độ phức, và tách quá trình chuyển tiếp khỏi trạng thái dừng;
 - vẽ và đọc một đường cong cộng hưởng: đỉnh của nó, độ rộng ở nửa công suất và pha của nó;
-- dùng phép chồng chất cho nhiều lực kích thích, và nói khi nào nó không còn đúng;
-- nạp một mạch RC và làm ngân một mạch RLC với một Arduino, và khớp hằng số thời gian, tốc độ tắt dần và tần số.
 
 ## Bạn đã sẵn sàng chưa?
 
