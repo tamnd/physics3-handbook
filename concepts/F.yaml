@@ -520,21 +520,24 @@
 - id: sensitivity-coefficient
   term:
     en: sensitivity coefficient
+    vi: hệ số độ nhạy
   forms:
     en: [sensitivity coefficients]
-  home: F2/06-propagation
+  home: F2/06-propagation/02-prp-law
   prerequisites: [measurement-model, input-quantity]
 - id: law-of-propagation-of-uncertainty
   term:
     en: law of propagation of uncertainty
-  home: F2/06-propagation
+    vi: định luật lan truyền độ bất định
+  home: F2/06-propagation/02-prp-law
   prerequisites: [sensitivity-coefficient, combined-standard-uncertainty]
 - id: relative-standard-uncertainty
   term:
     en: relative standard uncertainty
+    vi: độ bất định chuẩn tương đối
   forms:
     en: [relative standard uncertainties]
-  home: F2/06-propagation
+  home: F2/06-propagation/03-prp-products
   prerequisites: [standard-uncertainty]
 - id: correlated-inputs
   term:

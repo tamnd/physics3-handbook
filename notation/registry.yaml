@@ -231,6 +231,9 @@ symbols:
     meaning: an angle
     volume: E1
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the angle of sight above the horizontal'
       - scope: E1/07-magnetic-field
         meaning: the angle between the velocity, or the wire, and the magnetic field
       - scope: E1/13-em-waves
@@ -311,6 +314,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the distance along the ground to the point under the top'
       - scope: E1/07-magnetic-field
         meaning: the pitch of a helix
       - scope: M2/07-travelling-waves
@@ -404,6 +410,9 @@ symbols:
     meaning: the horizontal part of the field of the Earth
     volume: E1
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the height of a top above the phone'
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: the depth of the water in a tank
@@ -468,6 +477,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the number of periods timed in one run'
       # F2 chapter 3, Repeated measurements
       - scope: F2/03-repeated-measurements
         meaning: the number of readings
@@ -1710,6 +1722,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the Newtonian constant of gravitation'
       - scope: F3/05-gradient
         meaning: the slope of a trail
   - latex: '\bar{f}'
@@ -1730,6 +1745,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the mean density of the Earth'
       # F2 chapter 3, Repeated measurements
       - scope: F2/03-repeated-measurements
         meaning: the correlation coefficient of two readings
@@ -1827,6 +1845,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # F2 chapter 6, Propagation of uncertainty
+      - scope: F2/06-propagation
+        meaning: 'the mean radius of the Earth'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'a rate of events'
@@ -2385,7 +2406,20 @@ symbols:
     volume: F2
   - latex: 'c_i'
     meaning: 'the change of $y$ per unit change of $x_i$'
+    concept: sensitivity-coefficient
     volume: F2
   - latex: 'u_i(y)'
     meaning: 'the contribution of the input $X_i$ to the uncertainty of $y$'
+    volume: F2
+  # F2 Measurement and Uncertainty, chapter 6
+  - latex: 'u_\mathrm{r}(x)'
+    meaning: 'the relative standard uncertainty of $x$'
+    concept: relative-standard-uncertainty
+    volume: F2
+  - latex: 'p_i'
+    meaning: 'the power of the input $X_i$ in a product of powers'
+    volume: F2
+  - latex: 'h_\mathrm{e}'
+    macro: 'h_\mathrm{e}'
+    meaning: 'the height of the phone at the eye above the ground'
     volume: F2
