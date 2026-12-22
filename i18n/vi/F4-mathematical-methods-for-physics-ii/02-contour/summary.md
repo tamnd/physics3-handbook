@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/summary.md
-source_hash: "1b3c30c9"
+source_hash: "34a6f026"
 translator: agent
 reviewed_by: ""
 ---
@@ -35,9 +35,9 @@ reviewed_by: ""
 | $\operatorname{Res}_{z_0} f$ | thặng dư của $f$ tại $z_0$ | @sec:ctr-laurent |
 | $R$ | bán kính của nửa đường tròn khép đường đi | @sec:ctr-residues |
 | $C_R$ | nửa đường tròn khép đường đi | @sec:ctr-residues |
-| $\chi(\omega)$ | hàm đáp ứng, $\chi' - i\chi''$ | @sec:ctr-response |
+| $\chi$ | hàm đáp ứng, $\chi' - i\chi''$ | @sec:ctr-response |
 | $\chi'$, $\chi''$ | phần cùng pha và phần hấp thụ của $\chi$ | @sec:ctr-response |
-| $G(t)$ | sự đáp lại với một cú hích có xung lượng đơn vị | @sec:ctr-response |
+| $G$ | sự đáp lại với một cú hích có xung lượng đơn vị | @sec:ctr-response |
 | $J$ | xung lượng của một cú hích | @sec:ctr-response |
 | $\omega_\mathrm{d}$ | $\sqrt{\omega_0^2 - \gamma^2}$, phần thực của một cực điểm | @sec:ctr-response |
 | $\bar P$ | công suất trung bình bị hấp thụ | @sec:ctr-kramers-kronig |

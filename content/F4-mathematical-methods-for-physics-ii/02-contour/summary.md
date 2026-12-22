@@ -31,9 +31,9 @@ title: Summary
 | $\operatorname{Res}_{z_0} f$ | the residue of $f$ at $z_0$ | @sec:ctr-laurent |
 | $R$ | the radius of the closing half circle | @sec:ctr-residues |
 | $C_R$ | the closing half circle | @sec:ctr-residues |
-| $\chi(\omega)$ | the response function, $\chi' - i\chi''$ | @sec:ctr-response |
+| $\chi$ | the response function, $\chi' - i\chi''$ | @sec:ctr-response |
 | $\chi'$, $\chi''$ | the in-phase and the absorbing part of $\chi$ | @sec:ctr-response |
-| $G(t)$ | the answer to a kick of unit impulse | @sec:ctr-response |
+| $G$ | the answer to a kick of unit impulse | @sec:ctr-response |
 | $J$ | the impulse of a kick | @sec:ctr-response |
 | $\omega_\mathrm{d}$ | $\sqrt{\omega_0^2 - \gamma^2}$, the real part of a pole | @sec:ctr-response |
 | $\bar P$ | the mean power absorbed | @sec:ctr-kramers-kronig |

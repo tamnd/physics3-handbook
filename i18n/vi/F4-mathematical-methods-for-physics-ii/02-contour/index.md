@@ -1,7 +1,7 @@
 ---
 title: Tích phân chu tuyến
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/index.md
-source_hash: "b982ae22"
+source_hash: "5d806ad8"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ trong đó hằng số $\omega_\mathrm{p}$ đo số điện tích nhiều hay í
 
 Công cụ là tích phân của một hàm giải tích dọc theo một đường đi trong mặt phẳng phức. Quanh một đường đi kín tích phân bằng không, trừ khi đường đi bao quanh một điểm mà hàm tiến ra vô cùng. Khi đó tích phân bằng $2\pi i$ nhân với một số thuộc về điểm đó, thặng dư của nó. Hai sự kiện này tính được các tích phân thực mà các phương pháp của F3 khó giải, và chúng biến câu trả lời của một hệ trước một cú đẩy thành một mệnh đề về chỗ các cực điểm của đáp ứng nằm.
 
-Chương này trước hết lấy tích phân dọc theo các đường đi và tìm khi nào tích phân không phụ thuộc vào đường đi (@sec:ctr-paths). Sau đó công thức Cauchy cho giá trị của một hàm giải tích bên trong một đường đi kín từ các giá trị của nó trên đường đi, và giá trị trung bình của một thế trên một đường tròn (@sec:ctr-cauchy-formula). Tiếp theo là các cực điểm và thặng dư của chúng (@sec:ctr-laurent), rồi định lí thặng dư, công cụ tính các tích phân thực bằng cách khép đường đi ở vô cùng (@sec:ctr-residues). Nửa sau của chương tìm các cực điểm của đáp ứng của một dao động tử (@sec:ctr-response), biến tính nhân quả thành các **hệ thức Kramers-Kronig**, hai tích phân cho chiết suất từ sự hấp thụ và sự hấp thụ từ chiết suất (@sec:ctr-kramers-kronig), và tính chiết suất của nước trong vùng khả kiến từ sự hấp thụ đo được của nó (@sec:ctr-water-lab).
+Chương này trước hết lấy tích phân dọc theo các đường đi và tìm khi nào tích phân không phụ thuộc vào đường đi (@sec:ctr-paths). Sau đó công thức Cauchy cho giá trị của một hàm giải tích bên trong một đường đi kín từ các giá trị của nó trên đường đi, và giá trị trung bình của một thế trên một đường tròn (@sec:ctr-cauchy-formula). Tiếp theo là các cực điểm và thặng dư của chúng (@sec:ctr-laurent), rồi định lí thặng dư, công cụ tính các tích phân thực bằng cách khép đường đi ở vô cùng (@sec:ctr-residues). Nửa sau của chương tìm các cực điểm của đáp ứng của một dao động tử (@sec:ctr-response), biến tính nhân quả thành các hệ thức Kramers-Kronig, hai tích phân cho chiết suất từ sự hấp thụ và sự hấp thụ từ chiết suất (@sec:ctr-kramers-kronig), và tính chiết suất của nước trong vùng khả kiến từ sự hấp thụ đo được của nó (@sec:ctr-water-lab).
 
 Math 3.0 cho các chứng minh. Tích phân chu tuyến, định lí và công thức Cauchy, chuỗi Laurent và thặng dư có trong math3:N5, và phép biến đổi Hilbert, mà các hệ thức Kramers-Kronig dùng đến, có trong math3:N8. Ở đây mỗi kết quả đi kèm một hình hoặc một lập luận ngắn, và mỗi phương pháp kết thúc bằng một con số mà bạn có thể kiểm tra.
 

@@ -12,7 +12,7 @@ A system that only takes energy from the drive has $\chi''(\omega) \ge 0$ for $\
 
 In a medium the field $E$ of a wave $e^{i\omega t}$ makes the polarization $\varepsilon_0\chi E$, with a response $\chi$ of the same form, @eq:ctr-opening-response. The wave goes as $e^{i(\omega t - kz)}$ with $k = (\omega/c)\sqrt{1 + \chi}$. Write
 $$ \sqrt{1 + \chi(\omega)} = n(\omega) - i\kappa(\omega) . $$ {#eq:ctr-index}
-The wave becomes $e^{i\omega(t - nz/c)}\,e^{-\kappa\omega z/c}$: it travels with the speed $c/n$, so $n$ is the refractive index, and its amplitude falls by the factor $e$ in the distance $c/(\kappa\omega) = \lambda/(2\pi\kappa)$, where $\lambda$ is the wavelength in vacuum. The **extinction index** $\kappa$ is positive where $\chi'' > 0$. Panel (b) of @fig:ctr-opening shows $n$ and $\kappa$ of a model medium.
+The wave becomes $e^{i\omega(t - nz/c)}\,e^{-\kappa\omega z/c}$: it travels with the speed $c/n$, so $n$ is the refractive index, and its amplitude falls by the factor $e$ in the distance $c/(\kappa\omega) = \lambda/(2\pi\kappa)$, where $\lambda$ is the wavelength in vacuum. The extinction index $\kappa$ is positive where $\chi'' > 0$. Panel (b) of @fig:ctr-opening shows $n$ and $\kappa$ of a model medium.
 
 ## The Kramers-Kronig relations
 

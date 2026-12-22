@@ -1,7 +1,7 @@
 ---
 title: Tán sắc và hấp thụ
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/06-ctr-kramers-kronig.md
-source_hash: "ba2d5c25"
+source_hash: "577fa178"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Một hệ chỉ nhận năng lượng từ lực kích thích có $\chi''(\omeg
 
 Trong một môi trường, điện trường $E$ của một sóng $e^{i\omega t}$ tạo ra sự phân cực $\varepsilon_0\chi E$, với một đáp ứng $\chi$ có cùng dạng, @eq:ctr-opening-response. Sóng biến thiên như $e^{i(\omega t - kz)}$ với $k = (\omega/c)\sqrt{1 + \chi}$. Viết
 $$ \sqrt{1 + \chi(\omega)} = n(\omega) - i\kappa(\omega) . $$ {#eq:ctr-index}
-Sóng trở thành $e^{i\omega(t - nz/c)}\,e^{-\kappa\omega z/c}$: nó truyền với tốc độ $c/n$, nên $n$ là chiết suất, và biên độ của nó giảm theo thừa số $e$ trên khoảng cách $c/(\kappa\omega) = \lambda/(2\pi\kappa)$, trong đó $\lambda$ là bước sóng trong chân không. **Hệ số tắt** $\kappa$ dương ở nơi $\chi'' > 0$. Hình (b) của @fig:ctr-opening cho thấy $n$ và $\kappa$ của một môi trường mẫu.
+Sóng trở thành $e^{i\omega(t - nz/c)}\,e^{-\kappa\omega z/c}$: nó truyền với tốc độ $c/n$, nên $n$ là chiết suất, và biên độ của nó giảm theo thừa số $e$ trên khoảng cách $c/(\kappa\omega) = \lambda/(2\pi\kappa)$, trong đó $\lambda$ là bước sóng trong chân không. Hệ số tắt $\kappa$ dương ở nơi $\chi'' > 0$. Hình (b) của @fig:ctr-opening cho thấy $n$ và $\kappa$ của một môi trường mẫu.
 
 ## Các hệ thức Kramers-Kronig
 
