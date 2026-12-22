@@ -107,7 +107,7 @@ title: Solutions
 
 (c) $\sqrt{(\qty{81.47}{N})^2 + (\qty{977.6}{N})^2} = \qty{981.0}{N}$, the weight. The two parts and the weight form a right triangle, as in @der:frc-slope-parts. The rounded parts of (b) give \qty{981.4}{N}, and the small difference comes from the rounding.
 
-(d) At a steady speed the net force is zero. Along the ramp, the push balances the part of the weight down the ramp. So the push is \qty{81.5}{N}, about \qty{81}{N}, up the ramp.
+(d) At a steady speed the net force is zero. Along the ramp, the push balances the part of the weight down the ramp. So the push is \qty{81.47}{N}, about \qty{81}{N}, up the ramp.
 
 (e) The old ramp has $L = \sqrt{(\qty{0.50}{m})^2 + (\qty{3.0}{m})^2} = \qty{3.04}{m}$. So $F_\parallel = \qty{981}{N} \times \qty{0.50}{m} / \qty{3.04}{m} = \qty{161}{N}$. This is 1.98 times the push of (d), about twice. Half the base gives about twice the push, so a long, gentle ramp is easier to use.
 :::
@@ -209,11 +209,11 @@ title: Solutions
 ::: solution exr:frc-lab-phone
 (a) For the first slip, $d = \sqrt{(\qty{0.800}{m})^2 - (\qty{0.374}{m})^2} = \qty{0.7072}{m}$, and $h/d = 0.374 / 0.7072 = 0.529$. The other slips give $d$ = 0.7034, 0.7114, 0.7007 and \qty{0.7056}{m}. Their ratios are 0.542, 0.515, 0.551 and 0.534.
 
-(b) The five ratios add to 2.671, so their mean is 0.534. The range is $0.551 - 0.515 = 0.036$. Half of it is 0.018, which rounds to 0.02. So $\mu_s = 0.53 \pm 0.02$.
+(b) The five ratios add to 2.670, so their mean is 0.534. The range is $0.551 - 0.515 = 0.036$. Half of it is 0.018, which rounds to 0.02. So $\mu_s = 0.53 \pm 0.02$.
 
-(c) The true heights are \qty{16}{mm} less: 0.358, 0.365, 0.350, 0.370 and \qty{0.361}{m}. Then $d$ = 0.7154, 0.7119, 0.7194, 0.7093 and \qty{0.7139}{m}. The ratios are 0.500, 0.513, 0.487, 0.522 and 0.506. Their sum is 2.528, so their mean is 0.506. Half the range is $(0.522 - 0.487)/2 = 0.0175$, which rounds to 0.02. So $\mu_s = 0.51 \pm 0.02$.
+(c) The true heights are \qty{16}{mm} less: 0.358, 0.365, 0.350, 0.370 and \qty{0.361}{m}. Then $d$ = 0.7154, 0.7119, 0.7194, 0.7093 and \qty{0.7139}{m}. The ratios are 0.500, 0.513, 0.487, 0.522 and 0.506. Their sum is 2.527, so their mean is 0.505. Half the range is $(0.5216 - 0.4865)/2 = 0.0176$, which rounds to 0.02. So $\mu_s = 0.51 \pm 0.02$.
 
-(d) It is systematic. It makes every reading of $h$ too large by the same amount, so every ratio is too large. Ten more slips would carry the same error, and their mean would stay too large. The two results differ by 0.03, more than the uncertainty, so the error matters. The check of step 4 could not find it, because she found $d$ from $L$. A tape reading of $d$ would have shown it: the first slip would give $\sqrt{(\qty{0.374}{m})^2 + (\qty{0.7154}{m})^2} = \qty{0.807}{m}$, not \qty{0.800}{m}.
+(d) It is systematic. It makes every reading of $h$ too large by the same amount, so every ratio is too large. Ten more slips would carry the same error, and their mean would stay too large. The two means, 0.534 and 0.505, differ by about 0.03, more than the uncertainty, so the error matters. The check of step 4 could not find it, because she found $d$ from $L$. A tape reading of $d$ would have shown it: the first slip would give $\sqrt{(\qty{0.374}{m})^2 + (\qty{0.7154}{m})^2} = \qty{0.807}{m}$, not \qty{0.800}{m}.
 
 (e) The book on wood holds up to $h/d = 0.35 \pm 0.02$, so at most 0.37. The board is at 0.40, above this, so the book slides. The phone holds up to $0.51 \pm 0.02$, so at least 0.49. It stays at rest. Even the wrong result of (b) gives the same answer.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về lực ma sát
 source: content/S14-motion-and-newtons-laws/10-friction-and-slopes/06-frc-misconceptions.md
-source_hash: "35fe5dd3"
+source_hash: "e7788c97"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Lực ma sát trên mặt đường
 source: content/S14-motion-and-newtons-laws/10-friction-and-slopes/04-frc-roads.md
-source_hash: "61e6a42c"
+source_hash: "b9a448bd"
 translator: agent
 reviewed_by: ""
 ---

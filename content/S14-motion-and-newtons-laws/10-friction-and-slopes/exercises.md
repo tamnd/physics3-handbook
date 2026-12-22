@@ -18,7 +18,7 @@ A student pushes a wooden block along a level wooden table with a force probe, @
 | largest push at rest (N) | 2.6 | 4.8 | 7.5 | 9.9 |
 | steady push (N) | 1.4 | 3.0 | 4.4 | 5.8 |
 
-(a) Find the normal force on the block for each load. (b) Find $\mu_s$ and $\mu_k$ for each load. (c) Write $\mu_s$ and $\mu_k$ each with its uncertainty, as in @sec:msr-how-sure. (d) Do the readings agree with the model of @eq:frc-static and @eq:frc-kinetic? Compare your results with the table of @sec:frc-friction. (e) She turns the block onto its narrow side, with a total mass of \qty{1.00}{kg}. The pushes are \qty{4.9}{N} at rest and \qty{2.9}{N} at a steady speed. Does the area of contact change the friction?
+(a) Find the normal force on the block for each value of $m$. (b) Find $\mu_s$ and $\mu_k$ for each value of $m$. (c) Write $\mu_s$ and $\mu_k$ each with its uncertainty, as in @sec:msr-how-sure. (d) Do the readings agree with the model of @eq:frc-static and @eq:frc-kinetic? Compare your results with the table of @sec:frc-friction. (e) She turns the block onto its narrow side, with a total mass of \qty{1.00}{kg}. The pushes are \qty{4.9}{N} at rest and \qty{2.9}{N} at a steady speed. Does the area of contact change the friction?
 :::
 
 ::: figure fig:frc-exr-probe {fig=s14-10-exr-probe width=0.9}

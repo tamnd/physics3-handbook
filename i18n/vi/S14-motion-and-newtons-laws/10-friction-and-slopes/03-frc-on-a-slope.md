@@ -1,7 +1,7 @@
 ---
 title: Khối vật trên mặt dốc
 source: content/S14-motion-and-newtons-laws/10-friction-and-slopes/03-frc-on-a-slope.md
-source_hash: "8613d15d"
+source_hash: "b680150d"
 translator: agent
 reviewed_by: ""
 ---

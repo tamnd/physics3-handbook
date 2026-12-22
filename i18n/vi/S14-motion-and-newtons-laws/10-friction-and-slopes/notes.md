@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S14-motion-and-newtons-laws/10-friction-and-slopes/notes.md
-source_hash: "3c1dc7cf"
+source_hash: "5b2a7c1b"
 translator: agent
 reviewed_by: ""
 ---
