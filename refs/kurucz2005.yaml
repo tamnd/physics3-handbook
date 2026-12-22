@@ -1,0 +1,11 @@
+key: kurucz2005
+type: article
+authors: [Robert L. Kurucz]
+title: "New atlases for solar flux, irradiance, central intensity, and limb intensity"
+journal: Memorie della Società Astronomica Italiana Supplementi
+volume: 8
+year: 2005
+pages: 189-191
+url: "https://adsabs.harvard.edu/abs/2005MSAIS...8..189K"
+open: true
+note: "A new reduction of the Kitt Peak Fourier transform scans of the Sun seen as a star, of 1980 and 1981, with the lines of the Earth's air divided out: the residual flux from 300 to 1000 nm in steps of 0.0005 nm, served at kurucz.harvard.edu/sun/fluxatlas2005. A1 takes 380 to 700 nm of it as data/A1/solar-spectrum."

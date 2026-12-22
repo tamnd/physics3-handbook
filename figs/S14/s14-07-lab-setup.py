@@ -53,4 +53,4 @@ def lab_setup(c):
     # the cushion against the wall
     c.rounded_rect(XC, 0.0, XC + 0.3, 0.42, 0.06, color="ink", width=style.VECTOR, fill="muted!30")
     ph.wall(c, XC + 0.32, 0.0, 0.95, side="right")
-    c.text((XC + 0.15, 0.42), "cushion", pos="above", gap=3)
+    c.text((XC + 0.28, 0.42), "cushion", pos="above left", gap=3)

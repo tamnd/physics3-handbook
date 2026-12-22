@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.59pt" height="103.94pt" viewBox="0 0 351.59 103.94">
 <!-- figure s14-07-lab-setup from figs/S14/s14-07-lab-setup.py, function lab_setup; fig:snd-lab-setup -->
-<metadata id="m3-figure">{"name": "s14-07-lab-setup", "source": "figs/S14/s14-07-lab-setup.py", "function": "lab_setup", "labels": ["fig:snd-lab-setup"], "sha256": "16d1bc7c7c7f742f6cad12d28ac26a3ba30d673369db65258266113030004106", "alt": "A toy cart on a level floor, seen from the side, with a phone lying in an open box on top of it. A rubber band runs level from the front of the cart to a hand, whose arm comes down from above. A ruler fixed to the cart sticks out forward just below the band, with a mark under the hand. Further ahead, a cushion stands on the floor against a wall."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-lab-setup", "source": "figs/S14/s14-07-lab-setup.py", "function": "lab_setup", "labels": ["fig:snd-lab-setup"], "sha256": "faaa56068f21fd605ba22f23bd645f25f1c028e5396a5084dec388d98d7a3e0c", "alt": "A toy cart on a level floor, seen from the side, with a phone lying in an open box on top of it. A rubber band runs level from the front of the cart to a hand, whose arm comes down from above. A ruler fixed to the cart sticks out forward just below the band, with a mark under the hand. Further ahead, a cushion stands on the floor against a wall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -393,12 +393,12 @@
 <use xlink:href="#glyph-0-14" x="226.914" y="30.83"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-15" x="283.693" y="57.751"/>
-<use xlink:href="#glyph-0-10" x="287.526" y="57.751"/>
-<use xlink:href="#glyph-0-16" x="292.282" y="57.751"/>
-<use xlink:href="#glyph-0-1" x="295.774" y="57.751"/>
-<use xlink:href="#glyph-0-5" x="300.593" y="57.751"/>
-<use xlink:href="#glyph-0-2" x="303.02" y="57.751"/>
-<use xlink:href="#glyph-0-3" x="307.534" y="57.751"/>
+<use xlink:href="#glyph-0-15" x="274.958" y="58.629"/>
+<use xlink:href="#glyph-0-10" x="278.792" y="58.629"/>
+<use xlink:href="#glyph-0-16" x="283.547" y="58.629"/>
+<use xlink:href="#glyph-0-1" x="287.04" y="58.629"/>
+<use xlink:href="#glyph-0-5" x="291.858" y="58.629"/>
+<use xlink:href="#glyph-0-2" x="294.285" y="58.629"/>
+<use xlink:href="#glyph-0-3" x="298.799" y="58.629"/>
 </g>
 </svg>
