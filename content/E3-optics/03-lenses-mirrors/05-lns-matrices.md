@@ -28,7 +28,7 @@ The determinant of $\mathsf{S}$ is $n_1/n_2$, and that of a gap or a thin lens i
 
 ## A system and its focal length
 
-In which order do the matrices go? Light meets the parts of a system in order, so their matrices multiply from right to left. For a lens and then a gap, the matrix is $\mathsf{T}(d)\,\mathsf{L}(f)$, not $\mathsf{L}(f)\,\mathsf{T}(d)$. Two parts in the wrong order give the wrong result, because matrices do not commute.
+Light meets the parts of a system in order, so their matrices multiply from right to left. For a lens and then a gap, the matrix is $\mathsf{T}(d)\,\mathsf{L}(f)$, not $\mathsf{L}(f)\,\mathsf{T}(d)$. Two parts in the wrong order give the wrong result, because matrices do not commute.
 
 Send a ray parallel to the axis into a system, with $\alpha_1 = 0$. It leaves with $\alpha_2 = M_{21}h_1$. A thin lens with the focal length $f$ would give $\alpha_2 = -h_1/f$. So the whole system acts as one thin lens with the effective focal length
 $$ \frac{1}{f} = -M_{21} . $$ {#eq:lns-system-focal}
@@ -39,7 +39,7 @@ The screen shows an image when all rays from one point of the object meet at one
 
 ## Two lenses at a distance
 
-Lenses in contact add their powers, but what does a gap between them do? Two thin lenses with the focal lengths $f_1$ and $f_2$ stand at the distance $d$. Their matrix is $\mathsf{L}(f_2)\,\mathsf{T}(d)\,\mathsf{L}(f_1)$:
+Lenses in contact add their powers, and a gap between them changes the sum. Two thin lenses with the focal lengths $f_1$ and $f_2$ stand at the distance $d$. Their matrix is $\mathsf{L}(f_2)\,\mathsf{T}(d)\,\mathsf{L}(f_1)$:
 $$ \begin{pmatrix} 1 - d/f_1 & d \\ -1/f_1 - 1/f_2 + d/(f_1 f_2) & 1 - d/f_2 \end{pmatrix} . $$
 By @eq:lns-system-focal the effective focal length of the pair is
 $$ \frac{1}{f} = \frac{1}{f_1} + \frac{1}{f_2} - \frac{d}{f_1 f_2} . $$ {#eq:lns-two-lenses}

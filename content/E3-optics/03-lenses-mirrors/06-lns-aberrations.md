@@ -6,7 +6,7 @@ Every result so far rests on the paraxial approximation. A real lens takes rays 
 
 ## Spherical aberration of a ball
 
-How short does a ray far from the axis focus? We can trace a glass ball exactly by hand, so it shows the fault well. A ray parallel to the axis at the height $h$ meets the front surface at the angle of incidence $\theta_1$, with $\sin\theta_1 = h/R$. Inside the glass it makes the angle $\theta_2$ with the normal, where $\sin\theta_1 = n\sin\theta_2$. The ball is symmetric, so the ray meets the back surface at $\theta_2$ again and leaves at $\theta_1$. Each surface turns the ray by $\theta_1 - \theta_2$, so the ray crosses the axis at the angle $2(\theta_1 - \theta_2)$. The sine rule in the triangle of the centre, the exit point and the crossing gives its distance from the centre:
+A glass ball shows the fault well, because we can trace it exactly by hand. A ray parallel to the axis at the height $h$ meets the front surface at the angle of incidence $\theta_1$, with $\sin\theta_1 = h/R$. Inside the glass it makes the angle $\theta_2$ with the normal, where $\sin\theta_1 = n\sin\theta_2$. The ball is symmetric, so the ray meets the back surface at $\theta_2$ again and leaves at $\theta_1$. Each surface turns the ray by $\theta_1 - \theta_2$, so the ray crosses the axis at the angle $2(\theta_1 - \theta_2)$. The sine rule in the triangle of the centre, the exit point and the crossing gives its distance from the centre:
 $$ z(h) = \frac{h}{\sin\big(2(\theta_1 - \theta_2)\big)} . $$ {#eq:lns-ball-exact}
 For a small $h$ the sines become angles, $\theta_1 - \theta_2 \approx (h/R)(1 - 1/n)$, and $z$ tends to $nR/\big(2(n - 1)\big)$, the paraxial focus of @ex:lns-ball. For a larger $h$ the ray crosses closer to the ball. This is **spherical aberration**: a spherical surface brings the rays at different heights to different points on the axis. The distance from the paraxial focus to the crossing of a ray is its longitudinal spherical aberration.
 
@@ -36,7 +36,7 @@ A lens designer can also change the shape. A plano-convex lens with its curved f
 
 ## Chromatic aberration
 
-Is the focal length the same for all colours? The index of glass falls from blue to red, as the prism of @sec:rfr-plates-prisms showed. By @eq:lns-lensmaker, $1/f$ is proportional to $n - 1$, so blue light focuses closer than red. This is **chromatic aberration**. A white point gives an image with coloured fringes. On one side of the best focus the fringe is red, and on the other it is blue.
+The focal length also depends on the colour. The index of glass falls from blue to red, as the prism of @sec:rfr-plates-prisms showed. By @eq:lns-lensmaker, $1/f$ is proportional to $n - 1$, so blue light focuses closer than red. This is **chromatic aberration**. A white point gives an image with coloured fringes. On one side of the best focus the fringe is red, and on the other it is blue.
 
 Glass makers measure the spread of the index with the Abbe number,
 $$ V_\mathrm{d} = \frac{n_\mathrm{d} - 1}{n_\mathrm{F} - n_\mathrm{C}} , $$ {#eq:lns-abbe}

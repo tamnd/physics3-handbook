@@ -1,7 +1,7 @@
 ---
 title: Quang sai
 source: content/E3-optics/03-lenses-mirrors/06-lns-aberrations.md
-source_hash: "e3811f70"
+source_hash: "74895a95"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Mọi kết quả cho tới giờ đều dựa trên gần đúng cận trục. 
 
 ## Quang sai cầu của quả cầu thủy tinh
 
-Tia ở xa trục hội tụ ngắn đi bao nhiêu? Ta có thể lần theo tia qua quả cầu thủy tinh một cách chính xác bằng tay, nên nó cho thấy rõ lỗi này. Tia song song với trục ở độ cao $h$ gặp mặt trước với góc tới $\theta_1$, trong đó $\sin\theta_1 = h/R$. Trong thủy tinh, tia hợp với pháp tuyến góc $\theta_2$, với $\sin\theta_1 = n\sin\theta_2$. Quả cầu đối xứng, nên tia gặp mặt sau cũng ở góc $\theta_2$ và ló ra ở góc $\theta_1$. Mỗi mặt làm tia lệch đi $\theta_1 - \theta_2$, nên tia cắt trục ở góc $2(\theta_1 - \theta_2)$. Định lí sin trong tam giác gồm tâm, điểm ló và giao điểm với trục cho khoảng cách từ tâm tới giao điểm:
+Quả cầu thủy tinh cho thấy rõ lỗi này, vì ta lần theo được tia qua nó một cách chính xác bằng tay. Tia song song với trục ở độ cao $h$ gặp mặt trước với góc tới $\theta_1$, trong đó $\sin\theta_1 = h/R$. Trong thủy tinh, tia hợp với pháp tuyến góc $\theta_2$, với $\sin\theta_1 = n\sin\theta_2$. Quả cầu đối xứng, nên tia gặp mặt sau cũng ở góc $\theta_2$ và ló ra ở góc $\theta_1$. Mỗi mặt làm tia lệch đi $\theta_1 - \theta_2$, nên tia cắt trục ở góc $2(\theta_1 - \theta_2)$. Định lí sin trong tam giác gồm tâm, điểm ló và giao điểm với trục cho khoảng cách từ tâm tới giao điểm:
 $$ z(h) = \frac{h}{\sin\big(2(\theta_1 - \theta_2)\big)} . $$ {#eq:lns-ball-exact}
 Với $h$ nhỏ, các sin trở thành góc, $\theta_1 - \theta_2 \approx (h/R)(1 - 1/n)$, và $z$ tiến tới $nR/\big(2(n - 1)\big)$, tiêu điểm cận trục của @ex:lns-ball. Với $h$ lớn hơn, tia cắt trục gần quả cầu hơn. Đó là **quang sai cầu**: mặt cầu đưa các tia ở độ cao khác nhau tới những điểm khác nhau trên trục. Khoảng cách từ tiêu điểm cận trục tới giao điểm của một tia với trục là quang sai cầu dọc của tia đó.
 
@@ -40,7 +40,7 @@ Người thiết kế cũng có thể đổi hình dạng thấu kính. Thấu k
 
 ## Sắc sai
 
-Tiêu cự có như nhau với mọi màu không? Chiết suất của thủy tinh giảm từ lam tới đỏ, như lăng kính của @sec:rfr-plates-prisms đã cho thấy. Theo @eq:lns-lensmaker, $1/f$ tỉ lệ với $n - 1$, nên ánh sáng lam hội tụ gần hơn ánh sáng đỏ. Đó là **sắc sai**. Ảnh của một điểm trắng có viền màu. Ở một phía của chỗ nét nhất, viền có màu đỏ, còn ở phía kia viền có màu lam.
+Tiêu cự còn phụ thuộc vào màu. Chiết suất của thủy tinh giảm từ lam tới đỏ, như lăng kính của @sec:rfr-plates-prisms đã cho thấy. Theo @eq:lns-lensmaker, $1/f$ tỉ lệ với $n - 1$, nên ánh sáng lam hội tụ gần hơn ánh sáng đỏ. Đó là **sắc sai**. Ảnh của một điểm trắng có viền màu. Ở một phía của chỗ nét nhất, viền có màu đỏ, còn ở phía kia viền có màu lam.
 
 Người làm thủy tinh đo độ tán sắc của chiết suất bằng số Abbe,
 $$ V_\mathrm{d} = \frac{n_\mathrm{d} - 1}{n_\mathrm{F} - n_\mathrm{C}} , $$ {#eq:lns-abbe}

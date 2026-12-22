@@ -1,7 +1,7 @@
 ---
 title: Ma trận tia
 source: content/E3-optics/03-lenses-mirrors/05-lns-matrices.md
-source_hash: "017e43a4"
+source_hash: "24d249f0"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ $$ \mathsf{S} = \begin{pmatrix} 1 & 0 \\ -\dfrac{n_2 - n_1}{n_2 R} & \dfrac{n_1}
 
 ## Hệ quang học và tiêu cự của hệ
 
-Các ma trận xếp theo thứ tự nào? Ánh sáng gặp các phần của hệ lần lượt, nên ma trận của chúng nhân từ phải sang trái. Với thấu kính rồi tới khoảng trống, ma trận là $\mathsf{T}(d)\,\mathsf{L}(f)$, không phải $\mathsf{L}(f)\,\mathsf{T}(d)$. Đặt sai thứ tự hai phần sẽ cho kết quả sai, vì phép nhân ma trận không giao hoán.
+Ánh sáng gặp các phần của hệ lần lượt, nên ma trận của chúng nhân từ phải sang trái. Với thấu kính rồi tới khoảng trống, ma trận là $\mathsf{T}(d)\,\mathsf{L}(f)$, không phải $\mathsf{L}(f)\,\mathsf{T}(d)$. Đặt sai thứ tự hai phần sẽ cho kết quả sai, vì phép nhân ma trận không giao hoán.
 
 Chiếu vào hệ một tia song song với trục, với $\alpha_1 = 0$. Tia ló ra với $\alpha_2 = M_{21}h_1$. Thấu kính mỏng tiêu cự $f$ sẽ cho $\alpha_2 = -h_1/f$. Vậy cả hệ tác dụng như một thấu kính mỏng với tiêu cự hiệu dụng
 $$ \frac{1}{f} = -M_{21} . $$ {#eq:lns-system-focal}
@@ -43,7 +43,7 @@ Màn có ảnh khi mọi tia từ một điểm của vật gặp nhau tại m�
 
 ## Hai thấu kính đặt cách nhau
 
-Các thấu kính ghép sát thì độ tụ cộng lại, nhưng khoảng cách giữa chúng gây ra điều gì? Hai thấu kính mỏng tiêu cự $f_1$ và $f_2$ đặt cách nhau $d$. Ma trận của chúng là $\mathsf{L}(f_2)\,\mathsf{T}(d)\,\mathsf{L}(f_1)$:
+Các thấu kính ghép sát thì độ tụ cộng lại, còn khoảng cách giữa chúng làm tổng này thay đổi. Hai thấu kính mỏng tiêu cự $f_1$ và $f_2$ đặt cách nhau $d$. Ma trận của chúng là $\mathsf{L}(f_2)\,\mathsf{T}(d)\,\mathsf{L}(f_1)$:
 $$ \begin{pmatrix} 1 - d/f_1 & d \\ -1/f_1 - 1/f_2 + d/(f_1 f_2) & 1 - d/f_2 \end{pmatrix} . $$
 Theo @eq:lns-system-focal, tiêu cự hiệu dụng của cặp thấu kính là
 $$ \frac{1}{f} = \frac{1}{f_1} + \frac{1}{f_2} - \frac{d}{f_1 f_2} . $$ {#eq:lns-two-lenses}
