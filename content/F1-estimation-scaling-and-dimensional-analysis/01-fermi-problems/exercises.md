@@ -79,3 +79,17 @@ Use the data set `bls-oews-tuners`. (a) For each of the 11 metro areas, find the
 ::: exercise exr:fer-nyc-water {level=2 kind=data}
 Use the data set `city-water`. (a) Find the year in which the use for each person was lowest, and the use in litres. (b) By what factor did the use for each person fall from 1979 to 2024, and by what factor did the total use fall? (c) The population grew in that time. Which change in the tree of @ex:fer-city-water could explain a fall of the total use with more people?
 :::
+
+## The lab
+
+::: exercise exr:fer-meter-feet {level=1 kind=computation}
+A meter in the United States counts cubic feet. In a home of three people it reads 2304.5 at 07:00 and 2318.9 at 07:00 the next day. One cubic foot is \qty{28.3}{L}. Find the water of the home in the day, in litres, and the water of each person. Is the value for each person inside the bounds 100 to 300 litres of the leaf $u$ of @ex:fer-city-water?
+:::
+
+::: exercise exr:fer-shower-jug {level=1 kind=computation}
+A home has no meter that you can read. You hold a jug under the shower for \qty{10}{s}. The jug with the water has a mass of \qty{1.45}{kg} on the kitchen scale, and the empty jug \qty{0.25}{kg}. Each of the three people of the home takes one shower of 6 minutes a day. (a) Find the flow of the shower in litres a second. (b) Find the water of the showers of the home in a day. (c) Each person flushes 5 times a day, and a flush takes \qty{6}{L}. Which uses more water in this home, the showers or the toilet?
+:::
+
+::: exercise exr:fer-water-week {level=2 kind=data}
+The home of @lab:fer-water-day reads its meter at 07:00 on seven more mornings. The readings, in cubic metres, are 1308.276, 1308.902, 1309.581, 1310.150, 1310.874, 1311.462, 1312.303 and 1312.905. The readings are simulated. (a) Find the water of each of the seven days. (b) Find the geometric mean of the days, the water of each person in a mean day, and the standard deviation of the logarithms of the days. (c) The lab gave the leaf "one home on one day" a factor of uncertainty of 1.5. Is that factor large enough for the days of this home? What part of that leaf can a week of one home not test?
+:::

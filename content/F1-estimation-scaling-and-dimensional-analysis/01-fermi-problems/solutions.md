@@ -155,3 +155,27 @@ Draw each logarithm as `rng.normal(0, s)` with NumPy, or as `s * random.gauss(0,
 ::: solution exr:fer-nyc-water
 (a) The lowest value in the data set is 111.42 US gallons in 2020, which is $111.42 \times 3.785 = 422$ litres. (b) The use for each person went from 212.95 to 118.19 gallons, a factor of 1.80. The total went from 1512.4 to 1002.0 million gallons a day, a factor of 1.51. The population grew by a factor of 1.19. (c) In tree A the total is $P u r$. With $P$ up by 1.19 and the total down by 1.51, the product $u r$ fell by a factor of 1.80. Less water at home, such as toilets that take less water for each flush, makes $u$ smaller. Fewer leaks in the pipes make $r$ smaller. The data set does not say which one changed.
 :::
+
+::: answer exr:fer-meter-feet
+408 litres for the home, 136 litres for each person. Yes, it is inside the bounds.
+:::
+
+::: solution exr:fer-meter-feet
+The meter moved $2318.9 - 2304.5 = 14.4$ cubic feet. That is $14.4 \times \qty{28.3}{L} = \qty{408}{L}$ in the day, and $408/3 = \qty{136}{L}$ for each person. The value is inside the bounds 100 to 300 litres, at a ratio of 0.78 to the geometric mean of \qty{173}{L}.
+:::
+
+::: answer exr:fer-shower-jug
+(a) \qty{0.12}{L/s}. (b) \qty{130}{L}. (c) The showers: \qty{130}{L} against \qty{90}{L} for the toilet.
+:::
+
+::: solution exr:fer-shower-jug
+(a) The water in the jug has the mass $\qty{1.45}{kg} - \qty{0.25}{kg} = \qty{1.20}{kg}$, which is \qty{1.20}{L}. In \qty{10}{s} that is a flow of \qty{0.12}{L/s}. (b) A shower of 6 minutes is \qty{360}{s} and takes $\qty{0.12}{L/s} \times \qty{360}{s} = \qty{43.2}{L}$. Three showers take \qty{130}{L}. (c) The toilet takes $3 \times 5 \times \qty{6}{L} = \qty{90}{L}$ a day, so the showers use more. In this home the jug path finds the two largest uses, but it misses the kitchen, the washing machine and the dishwasher.
+:::
+
+::: answer exr:fer-water-week
+(a) 626, 679, 569, 724, 588, 841 and 602 litres. (b) 656 litres, 164 litres for each person, and 0.138. (c) Yes: every day is within a factor of 1.3 of the mean, and the spread is a factor of 1.15. A week of one home cannot test how much the homes of a city differ.
+:::
+
+::: solution exr:fer-water-week
+(a) The water of each day is the difference of two readings: $1308.902 - 1308.276 = \qty{0.626}{m^3}$, or 626 litres, then 679, 569, 724, 588, 841 and 602 litres. The week used 4629 litres. (b) The mean of the logarithms gives the geometric mean of 656 litres, or $656/4 = 164$ litres for each person. The arithmetic mean is 661 litres, close to it, because the days differ by small factors. The standard deviation of the logarithms is 0.138, a factor of 1.15. (c) The day of the lab, 634 litres, is at a ratio of 0.97 to the mean, and the largest day, 841 litres, is at 1.28. Every day lies within a factor of 1.3 of the mean, so the factor of 1.5 is large enough for the days of this home. The leaf also has to hold the differences between the homes of a city: the number of people, the age of the toilets, a garden. One home cannot test that part.
+:::

@@ -1,7 +1,7 @@
 ---
 title: Tách một bài toán thành các thừa số
 source: content/F1-estimation-scaling-and-dimensional-analysis/01-fermi-problems/02-fer-factors.md
-source_hash: "8015879d"
+source_hash: "24fefd03"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ $$ Q_B = n A v \Delta t = \qty{4.7e5}{m^3} . $$
 Hai cây cho lượng nước của một thành phố một triệu người, từ @ex:fer-city-water. (a) Theo người dùng: lượng nước mỗi người dùng ở nhà, nhân với tỉ số giữa lượng nước của thành phố và lượng nước của các hộ. (b) Theo đường ống: số ống lớn, tiết diện của mỗi ống và tốc độ của nước. Hai gốc, màu nhấn, khớp nhau trong phạm vi một hệ số 1,3.
 :::
 
-Hai cây không có lá chung nào. Cây A không biết gì về đường ống, và cây B không biết gì về vòi sen. Đó là lí do sự khớp nhau của chúng có ý nghĩa. @sec:fer-checking so cả hai với lượng nước của New York, và bài thực hành của chương này đo lá thứ nhất của cây A ở nhà bạn.
+Hai cây không có lá chung nào. Cây A không biết gì về đường ống, và cây B không biết gì về vòi sen. Đó là lí do sự khớp nhau của chúng có ý nghĩa. @sec:fer-checking so cả hai với lượng nước của New York, và @lab:fer-water-day đo lá thứ nhất của cây A ở nhà bạn.
 
 Cây B có một bài học thứ hai. Đường kính $d$ đi vào tiết diện dưới dạng $d^2$, nên một giá trị đoán của $d$ sai một hệ số 1,4 làm tiết diện sai một hệ số 2. Một lá đi vào cây hai lần, hoặc với một lũy thừa, có trọng số lớn hơn một lá đi vào một lần. @sec:fer-errors-cancel cho con số cụ thể về điều này.
 

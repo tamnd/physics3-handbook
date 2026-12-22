@@ -1,7 +1,7 @@
 title: Fermi problems
-budget: 20
+budget: 34
 concepts: [fermi-problem, geometric-mean-estimate, uncertainty-factor]
-figures: [f1-01-opening, f1-01-predict, f1-01-steps, f1-01-tuner-tree, f1-01-air-tree, f1-01-water-trees, f1-01-bounds-axes, f1-01-log-sum, f1-01-spread-vs-n, f1-01-monte-carlo, f1-01-shared-error, f1-01-tuners-bls, f1-01-nyc-water, f1-01-exr-crowd, f1-01-exr-bad-tree, f1-01-exr-fuel-tree, f1-01-exr-log-axis, f1-01-exr-class-guesses]
+figures: [f1-01-opening, f1-01-predict, f1-01-steps, f1-01-tuner-tree, f1-01-air-tree, f1-01-water-trees, f1-01-bounds-axes, f1-01-log-sum, f1-01-spread-vs-n, f1-01-monte-carlo, f1-01-shared-error, f1-01-tuners-bls, f1-01-nyc-water, f1-01-lab-tree, f1-01-lab-setup, f1-01-lab-day, f1-01-exr-crowd, f1-01-exr-bad-tree, f1-01-exr-fuel-tree, f1-01-exr-log-axis, f1-01-exr-class-guesses]
 sims: []
 data: [bls-oews-tuners, city-water]
 sources: [weinstein2008, mahajan2010, swartz2003, eastaway2019, fermi1945, selby2021, bls2026, census2025, nycdep2025]

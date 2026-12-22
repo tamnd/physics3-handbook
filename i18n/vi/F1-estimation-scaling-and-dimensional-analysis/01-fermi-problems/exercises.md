@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-estimation-scaling-and-dimensional-analysis/01-fermi-problems/exercises.md
-source_hash: "3fc5f128"
+source_hash: "8c5fc8c0"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -82,4 +82,18 @@ Dùng bộ số liệu `bls-oews-tuners`. (a) Với mỗi vùng trong 11 vùng �
 
 ::: exercise exr:fer-nyc-water {level=2 kind=data}
 Dùng bộ số liệu `city-water`. (a) Tìm năm mà lượng nước dùng cho mỗi người thấp nhất, và lượng nước dùng tính bằng lít. (b) Lượng nước dùng cho mỗi người đã giảm một hệ số bao nhiêu từ 1979 đến 2024, và tổng lượng nước dùng đã giảm một hệ số bao nhiêu? (c) Dân số đã tăng trong thời gian đó. Thay đổi nào trong cây của @ex:fer-city-water có thể giải thích sự giảm của tổng lượng nước dùng khi có nhiều người hơn?
+:::
+
+## Bài thực hành
+
+::: exercise exr:fer-meter-feet {level=1 kind=computation}
+Một đồng hồ nước ở Hoa Kỳ đếm foot khối. Ở một nhà ba người, nó chỉ 2304,5 lúc 07:00 và 2318,9 lúc 07:00 ngày hôm sau. Một foot khối là \qty{28.3}{L}. Tìm lượng nước của nhà trong ngày, bằng lít, và lượng nước của mỗi người. Giá trị cho mỗi người có nằm trong hai cận 100 đến 300 lít của lá $u$ của @ex:fer-city-water không?
+:::
+
+::: exercise exr:fer-shower-jug {level=1 kind=computation}
+Một nhà không có đồng hồ nước mà bạn đọc được. Bạn hứng một cái ca dưới vòi sen trong \qty{10}{s}. Ca cùng với nước có khối lượng \qty{1.45}{kg} trên cân nhà bếp, và ca rỗng \qty{0.25}{kg}. Mỗi người trong ba người của nhà tắm một lần 6 phút mỗi ngày. (a) Tìm lưu lượng của vòi sen bằng lít mỗi giây. (b) Tìm lượng nước của các lần tắm của nhà trong một ngày. (c) Mỗi người xả bồn cầu 5 lần một ngày, và một lần xả tốn \qty{6}{L}. Trong nhà này, các lần tắm hay bồn cầu dùng nhiều nước hơn?
+:::
+
+::: exercise exr:fer-water-week {level=2 kind=data}
+Nhà của @lab:fer-water-day đọc đồng hồ lúc 07:00 thêm bảy buổi sáng nữa. Các số đọc, bằng mét khối, là 1308,276, 1308,902, 1309,581, 1310,150, 1310,874, 1311,462, 1312,303 và 1312,905. Các số đọc là mô phỏng. (a) Tìm lượng nước của mỗi ngày trong bảy ngày. (b) Tìm trung bình nhân của các ngày, lượng nước của mỗi người trong một ngày trung bình, và độ lệch chuẩn của logarit của các ngày. (c) Bài thực hành cho lá "một nhà trong một ngày" một hệ số bất định 1,5. Hệ số đó có đủ lớn cho các ngày của nhà này không? Một tuần của một nhà không kiểm tra được phần nào của lá đó?
 :::

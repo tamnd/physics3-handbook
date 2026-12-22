@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-estimation-scaling-and-dimensional-analysis/01-fermi-problems/summary.md
-source_hash: "c14eccfd"
+source_hash: "4060aa23"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -12,6 +12,8 @@ reviewed_by: ""
 - Độ trải của một giá trị đoán trên thang logarit là $s = \tfrac12 \ln(b/a)$, và hệ số bất định của nó là $\mathrm{e}^{s}$. Với các sai số độc lập, độ trải của các thừa số của một tích cộng theo căn bậc hai của tổng bình phương, $s_N = \sqrt{\sum s_i^2}$, vì logarit của một tích là tổng các logarit. Ước lượng số thợ lên dây bất định một hệ số 2,6, và năm thừa số 3 cho một hệ số khoảng 12, không phải 243.
 - Một giá trị đoán đi vào một tích hai lần, hoặc với một lũy thừa, có một sai số chung: hãy thêm số hạng hiệp phương sai, $s_N^2 = \sum s_i^2 + 2 \sum_{i<j} \rho_{ij} s_i s_j$. Một giá trị đoán dùng $p$ lần có độ trải $p\,s$. Kích thước hạt cát, đi vào dưới dạng lập phương, quyết định phần lớn độ bất định của số hạt cát trên một bãi biển.
 - Hãy kiểm tra một ước lượng với số liệu, và trước hết đọc xem số liệu đo cái gì. Một thợ lên dây cho mỗi 60 000 người khớp với số đếm của BLS cho cả nước trong phạm vi 5 %, và cả 11 vùng đô thị đều nằm trong phạm vi hệ số bất định. New York dùng 447 lít nước cho mỗi người trong một ngày năm 2024, nằm trong khoảng 192 đến 703 lít của ước lượng; trước năm 1992, phần lớn các năm nằm trên khoảng đó. Một lần trượt cho bạn biết lá nào cần sửa.
+- Hãy vẽ cây cho lượng nước của nhà bạn trước khi đọc đồng hồ, rồi đọc đồng hồ trong một ngày và đo từng lá. Với số đọc mô phỏng, một nhà bốn người đã dùng 634 lít, so với 726 lít từ cây, nằm trong hệ số bất định 1,76 của nó. Hai lá có chung một nguyên nhân, số lít mỗi lần xả và tỉ phần của bồn cầu, mỗi lá trượt 25 % và bù trừ nhau. Chuyển lên cỡ một thành phố, số đọc cho 336 lít cho mỗi người, và New York đã dùng 447 lít năm 2024.
+- Sáu ý tưởng về ước lượng là sai. Một giá trị đoán với các cận mà bạn bảo vệ được mang theo điều bạn biết, và thêm thừa số có ích khi mỗi thừa số dễ đoán hơn. Điểm giữa của hai cận là trung bình nhân, và trường hợp xấu nhất rộng hơn nhiều so với hệ số bất định. Nhiều chữ số hơn không có nghĩa là chính xác hơn, và một sự khớp sát có thể là may mắn.
 
 ## Kí hiệu
 
@@ -26,7 +28,7 @@ reviewed_by: ""
 | $L$ | chiều dài của một phòng hay của một bãi biển | @sec:fer-factors |
 | $W$ | chiều rộng của một phòng hay của một bãi biển | @sec:fer-factors |
 | $H$ | chiều cao của một phòng; bề dày của lớp cát của một bãi biển | @sec:fer-factors |
-| $V$ | một thể tích | @sec:fer-factors |
+| $V$ | một thể tích; lượng nước của một nhà trong một ngày | @sec:fer-factors |
 | $\rho$ | khối lượng riêng của không khí | @sec:fer-factors |
 | $u$ | lượng nước mà một người dùng ở nhà trong một ngày | @sec:fer-factors |
 | $r$ | tỉ số giữa lượng nước của một thành phố và lượng nước của các hộ của nó | @sec:fer-factors |
