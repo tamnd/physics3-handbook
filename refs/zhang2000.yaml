@@ -1,0 +1,13 @@
+key: zhang2000
+type: article
+authors: [Z. Zhang]
+title: "A flexible new technique for camera calibration"
+journal: IEEE Transactions on Pattern Analysis and Machine Intelligence
+volume: 22
+number: 11
+year: 2000
+pages: 1330-1334
+doi: 10.1109/34.888718
+url: https://doi.org/10.1109/34.888718
+open: false
+note: The method of calibration that most camera software uses, from photos of a flat pattern of known size taken from a few directions. It finds the focal length in pixels, the middle of the image and the distortion of the lens.

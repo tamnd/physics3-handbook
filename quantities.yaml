@@ -4056,3 +4056,74 @@
   dim: M L^2 T^-3
   unit: W
   home: Q1/02-light-and-fast-particles
+# A1 chapter 6, section 06 (part D)
+- symbol: \Delta n
+  name: shift in pixels between two photos
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: n_\mathrm{A}
+  name: pixels from the hill to the tower in the photo from A
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: n_\mathrm{B}
+  name: pixels from the hill to the tower in the photo from B
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \theta_\mathrm{px}
+  name: angular scale of a camera, the angle of one pixel
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: n_\mathrm{c}
+  name: pixels spanned by an object of known size
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \ell
+  name: length of an object of known size
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{c}
+  name: distance of an object of known size
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{H}
+  name: distance of the far hill
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_0
+  name: distance without the correction for the hill
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: d_\mathrm{map}
+  name: distance read from a map
+  dim: L
+  unit: m
+  home: A1/06-distances-to-the-stars
+- symbol: n_\mathrm{w}
+  name: width of a photo in pixels
+  dim: 1
+  unit: 1
+  home: A1/06-distances-to-the-stars
+- symbol: \theta_\mathrm{w}
+  name: field of view across the width of a photo
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: \alpha
+  name: angle of a baseline from square on
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars
+- symbol: a
+  name: angle of a direction from the axis of a camera
+  dim: 1
+  unit: rad
+  home: A1/06-distances-to-the-stars

@@ -1,0 +1,8 @@
+title: Distances to the stars
+budget: 48
+# A1 chapter 6, section 06 (part D)
+concepts: []
+figures: [a1-06-lab-setup, a1-06-lab-shift, a1-06-lab-scale, a1-06-lab-readers, a1-06-exr-lab-calib]
+sims: []
+data: []
+sources: [fraknoi2022, szeliski2022, zhang2000, taylor1997, jcgm2008gum]
