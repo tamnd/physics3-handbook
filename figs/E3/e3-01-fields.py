@@ -29,8 +29,8 @@ RET_PTR = 1.0e-3 / (math.pi * 15e-6**2)
 assert round(mag(-1.46) * 1e7, 2) == 1.05 and round(mag(-12.7) * 1e3, 1) == 3.3
 assert round(POINTER) == 1273 and round(RET_SUN / 1e5, 1) == 1.5 and round(RET_PTR / 1e6, 1) == 1.4
 
-PTS = [(mag(-1.46), "Sirius", "above left"), (mag(-12.7), "full Moon", "above left"),
-       (0.053, "desk under a lamp", "above left"), (POINTER, "pointer", "above left"),
+PTS = [(mag(-1.46), "Sirius", "below right"), (mag(-12.7), "full Moon", "above left"),
+       (0.053, "desk under a lamp", "below right"), (POINTER, "pointer", "above left"),
        (SUN, "sunlight", "below right"), (RET_SUN, "Sun on the retina", "below right"),
        (RET_PTR, "pointer on the retina", "above left")]
 

@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng là sóng điện từ
 source: content/E3-optics/01-what-light-is/04-lit-em-wave.md
-source_hash: "0b55fc66"
+source_hash: "0d3be3c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Bút laser của @ex:lit-pointer-field phát bao nhiêu photon trong mỗi giây
 *Kiểm tra.* Đơn vị của $P/(h\nu)$ là $\mathrm{J\,s^{-1}}/\mathrm{J} = \mathrm{s^{-1}}$. Một khoảng cách \qty{92}{nm} bằng một phần bảy bước sóng, nên chùm sáng là một dòng dày đặc, và bức tranh sóng mô tả tốt chùm sáng này.
 :::
 
-Năm 1909, Geoffrey Taylor chụp ảnh các vân trong bóng của một cây kim với ánh sáng yếu đến mức lần phơi sáng dài nhất mất khoảng ba tháng [@taylor1909]. Khi đó các photon cách nhau hàng kilômét dọc theo chùm sáng, nên ở mọi lúc có nhiều nhất một photon trong dụng cụ. Các vân sắc nét như với ánh sáng mạnh. @fig:lit-photons cho thấy một bức ảnh như vậy hình thành dần như thế nào. Mỗi photon tạo ra một chấm tại một chỗ, và sóng chỉ quy định xác suất của mỗi chỗ. Chỉ nhiều chấm mới cho thấy hình ảnh của sóng.
+Năm 1909, Geoffrey Taylor chụp ảnh các vân trong bóng của một cây kim với ánh sáng yếu đến mức lần phơi sáng dài nhất mất khoảng ba tháng [@taylor1909]. Khi đó các photon cách nhau hàng trăm mét dọc theo chùm sáng, nên hầu như không bao giờ có hơn một photon trong dụng cụ. Các vân sắc nét như với ánh sáng mạnh. @fig:lit-photons cho thấy một bức ảnh như vậy hình thành dần như thế nào. Mỗi photon tạo ra một chấm tại một chỗ, và sóng chỉ quy định xác suất của mỗi chỗ. Chỉ nhiều chấm mới cho thấy hình ảnh của sóng.
 
 ::: figure fig:lit-photons {fig=e3-01-photons width=1}
 Một bức ảnh mô phỏng các vân hai khe trong ánh sáng yếu, tạo thành từ các photon đơn lẻ: (a) 20 photon, (b) 200 và (c) 2000. (d) 20 000 photon được đếm trong các dải hẹp, cùng với độ rọi năng lượng của hình ảnh sóng (đường cong). Mỗi chấm là một photon. Chương trình đặt mỗi photon tại một chỗ ngẫu nhiên, với xác suất tỉ lệ với độ rọi năng lượng của hình ảnh sóng. Hình ảnh này không phải là một phép đo.

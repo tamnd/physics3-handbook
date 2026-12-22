@@ -43,5 +43,5 @@ def square_law(a, b, c):
     f = frame(c, (0.0, 1.1), "E^2/E_0^2", [0, 0.5, 1])
     f.curve((TS, 0.25 * np.cos(PH) ** 2))
     f.curve(([0.0, T4], [0.125, 0.125]), color="ink", width=style.VECTOR, dash="dashed")
-    c.label(f(T4, 0.125), r"\tfrac{1}{8}", pos="right")
+    c.label(f(T4, 0.125), r"1/8", pos="above right")
     c.caption = "half the amplitude"
