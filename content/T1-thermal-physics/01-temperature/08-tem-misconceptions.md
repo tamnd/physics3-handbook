@@ -20,7 +20,7 @@ A steel table leg feels colder than a wooden chair, but a thermometer taped to e
 Thermometers agree at their fixed points, because they were set there. Between the fixed points each one follows its own property. In one cup at \qty{50.00}{°C} on the gas scale, a platinum sensor on a straight-line scale reads \qty{50.37}{°C} and a type K thermocouple \qty{49.39}{°C} (@sec:tem-thermometers). A thermistor on a straight-line scale of its resistance reads 91.2. The gas at low pressure gives the scale that does not depend on the substance, and a real thermometer is set to it with a standard curve.
 :::
 
-::: misconception mis:tem-zero-coldest (Nothing is colder than zero degrees Celsius, and absolute zero can be reached)
+::: misconception mis:tem-zero-coldest (Zero Celsius is the coldest, and zero kelvin can be reached)
 Zero degrees Celsius is where ice melts, a choice of Celsius. Ice and salt reach about \qty{-20}{°C}, and liquid nitrogen boils at \qty{-196}{°C}. The line of a gas at fixed volume points much lower, to \qty{-273.15}{°C} (@sec:tem-absolute-zero), and the jar of @lab:tem-jar-zero finds \qty{-272.4}{°C} with an uncertainty of \qty{2.3}{K}. That point is a limit. Labs have cooled a gas of atoms to \qty{0.45}{nK} (@fig:tem-ladder), but each step of cooling takes a smaller step down, and no lab reaches zero. Chapter 14 says why.
 :::
 

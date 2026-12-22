@@ -2,7 +2,7 @@
 title: "Lab: absolute zero from a sealed jar"
 ---
 
-@ex:tem-jar-zero found absolute zero from two readings of a sealed jar, $-273 \pm 4$ °C, and @fig:tem-jar-extrapolate showed why the uncertainty is so large: the line runs 273 kelvins past readings that span 100. This lab measures the line at home, with a pressure sensor and a probe inside a jar, at six temperatures from \qty{70}{°C} down to melting ice. It fits a line to the readings, finds its zero with an uncertainty, and tests the jar for a leak with a second run. Two effects that a careless reader misses come out of the readings: the water vapour in the air, and the expansion of the glass.
+@ex:tem-jar-zero found absolute zero from two readings of a sealed jar, $-273 \pm 4$ °C, and @fig:tem-jar-extrapolate showed why the uncertainty is so large: the line runs 273 kelvins past readings that span 100. This lab measures the line at home, with a pressure sensor and a probe inside a jar (@fig:tem-lab-setup), at six temperatures from \qty{70}{°C} down to melting ice. It fits a line to the readings, finds its zero with an uncertainty, and tests the jar for a leak with a second run. Two effects that a careless reader misses come out of the readings: the water vapour in the air, and the expansion of the glass.
 
 ::: figure fig:tem-lab-setup {fig=t1-01-lab-setup width=0.9}
 The jar of @lab:tem-jar-zero, not to scale. A BMP280 pressure sensor and a DS18B20 probe hang inside a glass jar of about \qty{0.5}{L}; their cables pass through a hole in the metal lid, sealed with epoxy, to an Arduino. The jar stands in a pot of water, held down by a weight on the lid, and a second DS18B20 reads the water of the pot.

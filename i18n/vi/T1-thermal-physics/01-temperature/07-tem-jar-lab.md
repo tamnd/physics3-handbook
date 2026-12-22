@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: độ không tuyệt đối từ một bình kín"
 source: content/T1-thermal-physics/01-temperature/07-tem-jar-lab.md
-source_hash: "00000000"
+source_hash: "735a24e5"
 translator: agent
 reviewed_by: ""
 ---
 
-@ex:tem-jar-zero đã tìm độ không tuyệt đối từ hai số đọc của một bình kín, $-273 \pm 4$ °C, và @fig:tem-jar-extrapolate đã cho thấy vì sao độ bất định lớn như vậy: đường thẳng chạy 273 kelvin quá các số đọc chỉ trải trên 100 kelvin. Bài thực hành này đo đường thẳng đó ở nhà, với một cảm biến áp suất và một đầu đo bên trong một cái bình, ở sáu nhiệt độ từ \qty{70}{°C} xuống đến nước đá đang tan. Nó khớp một đường thẳng với các số đọc, tìm điểm không của đường thẳng kèm theo độ bất định, và kiểm tra xem bình có bị rò khí không bằng một lần đo thứ hai. Từ các số đọc lộ ra hai hiệu ứng mà một người đọc thiếu cẩn thận bỏ qua: hơi nước trong không khí, và sự nở của thủy tinh.
+@ex:tem-jar-zero đã tìm độ không tuyệt đối từ hai số đọc của một bình kín, $-273 \pm 4$ °C, và @fig:tem-jar-extrapolate đã cho thấy vì sao độ bất định lớn như vậy: đường thẳng chạy 273 kelvin quá các số đọc chỉ trải trên 100 kelvin. Bài thực hành này đo đường thẳng đó ở nhà, với một cảm biến áp suất và một đầu đo bên trong một cái bình (@fig:tem-lab-setup), ở sáu nhiệt độ từ \qty{70}{°C} xuống đến nước đá đang tan. Nó khớp một đường thẳng với các số đọc, tìm điểm không của đường thẳng kèm theo độ bất định, và kiểm tra xem bình có bị rò khí không bằng một lần đo thứ hai. Từ các số đọc lộ ra hai hiệu ứng mà một người đọc thiếu cẩn thận bỏ qua: hơi nước trong không khí, và sự nở của thủy tinh.
 
 ::: figure fig:tem-lab-setup {fig=t1-01-lab-setup width=0.9}
 Cái bình của @lab:tem-jar-zero, hình vẽ không theo tỉ lệ. Một cảm biến áp suất BMP280 và một đầu đo DS18B20 treo bên trong một bình thủy tinh khoảng \qty{0.5}{L}; dây cáp của chúng đi qua một lỗ trên nắp kim loại, được bịt kín bằng epoxy, đến một Arduino. Bình đứng trong một nồi nước, được giữ xuống bởi một vật nặng đặt trên nắp, và một DS18B20 thứ hai đọc nhiệt độ của nước trong nồi.
