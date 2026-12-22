@@ -2,7 +2,7 @@
 title: The third law
 ---
 
-How large are the two forces of an interaction? Hook two spring scales together and pull them apart, one in each hand, @fig:trd-scales (a). Scale 1 shows the pull of your left hand, through the hooks, on scale 2. Scale 2 shows the pull back on scale 1. Both scales show the same reading. Pull harder, or hook one scale to a wall: the two readings change together, and they stay equal. You can measure this yourself in @lab:trd-two-scales.
+How large are the two forces of an interaction? Hook two spring scales together and pull them apart, one in each hand, @fig:trd-scales (a). Each scale shows the pull on its own hook. So scale 1 shows the pull of scale 2 on scale 1, and scale 2 shows the pull of scale 1 on scale 2. Both scales show the same reading. Pull harder, or hook one scale to a wall: the two readings change together, and they stay equal. You can measure this yourself in @lab:trd-two-scales.
 
 ::: figure fig:trd-scales {fig=s14-08-scales width=1}
 Two spring scales hooked together. (a) Two hands pull the free ends apart. (b) A wall holds one end and a hand pulls the other. (c) The hand pulls harder. In each row the two pointers stand at the same tick. No values are given: @sec:trd-scales-lab measures them.
@@ -24,7 +24,7 @@ The minus sign gives the opposite direction. The size of the two forces is the s
 
 Note what the law does not need. It holds at every instant, while the forces grow or shrink, as the skaters push apart. It holds for bodies at rest and for bodies in motion, fast or slow, light or heavy. It holds for pushes of contact and for pulls at a distance, such as the pull of gravity. You never need to know which body "started" the interaction.
 
-Newton gave two examples [@newton1999, p. 417]. If you press a stone with your finger, the stone presses your finger. If a horse pulls a stone with a rope, the rope pulls the horse back toward the stone, as much as it pulls the stone forward.
+Two of the examples of Newton are these [@newton1999, p. 417]. If you press a stone with your finger, the stone presses your finger. If a horse pulls a stone with a rope, the rope pulls the horse back toward the stone, as much as it pulls the stone forward.
 
 ## The truck and the fly
 
