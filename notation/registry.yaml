@@ -524,6 +524,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2
         meaning: a mass
+      # S14 Motion and Newton's Laws
+      - scope: S14
+        meaning: 'mass of a body; its weight is $mg$'
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the mass of a grain of sand; the magnitude of a star
@@ -2331,6 +2334,19 @@ symbols:
   - latex: '\mathbf{v}_\text{BG}'
     macro: '\mathbf{v}_\text{BG}'
     meaning: velocity of B relative to G; the letters name the body and the observer
+    volume: S14
+  # S14 Motion and Newton's Laws, chapter 6
+  - latex: '\mathbf{F}'
+    macro: '\mathbf{F}'
+    meaning: a force, a vector; bold upright
+    volume: S14
+  - latex: '\mathbf{F}_\text{net}'
+    macro: '\mathbf{F}_\text{net}'
+    meaning: net force, the vector sum of all the forces on one body
+    volume: S14
+  - latex: 'F_\text{net}'
+    macro: 'F_\text{net}'
+    meaning: 'the net force on one line, with a sign; or the size of $\mathbf{F}_\text{net}$'
     volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
