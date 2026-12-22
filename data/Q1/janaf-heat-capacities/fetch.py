@@ -45,7 +45,7 @@ def table(tid: str) -> dict[float, float]:
     path = os.path.join(RAW, f"{tid}.txt")
     if not os.path.exists(path):
         req = urllib.request.Request(f"https://janaf.nist.gov/tables/{tid}.txt",
-                                     headers={"User-Agent": "physics3-handbook data"})
+                                     headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as f:
             f.write(r.read())
     lines = open(path, encoding="utf-8").read().splitlines()

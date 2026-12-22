@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.34pt" height="140.15pt" viewBox="0 0 373.34 140.15">
 <!-- figure m2-09-spectrogram-whistle from figs/M2/m2-09-spectrogram-whistle.py, function specs; fig:fou-spectrogram-whistle -->
-<metadata id="m3-figure">{"name": "m2-09-spectrogram-whistle", "source": "figs/M2/m2-09-spectrogram-whistle.py", "function": "specs", "labels": ["fig:fou-spectrogram-whistle"], "sha256": "a39bc035d28292b1e9e34b51b0c0447a2be90f83f21e1ff79ca45a7e62fee788", "alt": "Two spectrograms of the same second of sound, frequency up to 4 kilohertz against time. The sound is a whistle that rises from 1 to 2 kilohertz with a small wobble, and two short clicks. (a) With a short window the clicks are thin dark vertical lines through all frequencies, and the whistle is a broad blurry band. (b) With a long window the whistle is a thin line whose wobble can be seen, and the clicks are wide grey patches."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-spectrogram-whistle", "source": "figs/M2/m2-09-spectrogram-whistle.py", "function": "specs", "labels": ["fig:fou-spectrogram-whistle"], "sha256": "3071e49660041f49a2f4f8e018278f01f087958d007bcbf5752a27ad68f81ced", "alt": "Two spectrograms of the same second of sound, frequency up to 4 kilohertz against time. The sound is a whistle that rises from 1 to 2 kilohertz with a small wobble, and two short clicks. (a) With a short window the clicks are thin dark vertical lines through all frequencies, and the whistle is a broad blurry band. (b) With a long window the whistle is a thin line whose wobble can be seen, and the clicks are wide grey patches."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -77,7 +77,7 @@ Các tổng riêng của chuỗi của một sợi dây được gảy tại m�
 ## Bước nhảy và độ vọt lố Gibbs {#sec:stw-gibbs}
 
 Một sợi dây không thể có bước nhảy, nhưng một tín hiệu thì có thể, và Chương 9 cần những tín hiệu như vậy. Tín hiệu đơn giản nhất là một hằng số, $y_0(x) = h$ với $0 < x < L$. Chuỗi ở @eq:stw-sine-series bằng không ở cả hai đầu, nên gần mỗi đầu nó phải leo từ $0$ lên $h$ trong một khoảng ngắn. @eq:stw-coefficients cho
-$$ b_n = \frac{2h}{L}\int_0^L \sin\frac{n\pi x}{L}\,\mathrm{d}x = \frac{2h}{n\pi}\left(1 - \cos n\pi\right) = \begin{cases} 4h/(n\pi) & n \text{ odd} , \\ 0 & n \text{ even} . \end{cases} $$ {#eq:stw-square-coefficients}
+$$ b_n = \frac{2h}{L}\int_0^L \sin\frac{n\pi x}{L}\,\mathrm{d}x = \frac{2h}{n\pi}\left(1 - \cos n\pi\right) = \begin{cases} 4h/(n\pi) & n \text{ lẻ} , \\ 0 & n \text{ chẵn} . \end{cases} $$ {#eq:stw-square-coefficients}
 Ngoài khoảng này, chuỗi lặp lại hình dạng theo kiểu lộn ngược: nó bằng $-h$ khi $-L < x < 0$, và cứ thế tiếp tục. Vậy chuỗi là một [sóng vuông]{.idx}, nhảy từ $-h$ lên $h$ tại mỗi đầu dây. Các hệ số của nó chỉ giảm theo $1/n$, chậm hơn các hệ số của lần gảy.
 
 @fig:stw-square-partial vẽ các tổng riêng $S_N(x) = \sum_{n=1}^{N} b_n\sin(n\pi x/L)$ với $N = 1, 3, 9, 27$. Ở giữa, chúng ổn định quanh $h$. Gần mỗi bước nhảy, chúng vọt lố. Khi $N$ tăng, chỗ vọt lố dịch lại gần bước nhảy hơn và hẹp hơn, nhưng không thấp đi. Độ cao của nó tiến tới khoảng 9 phần trăm bước nhảy, tức là cao hơn $h$ một đoạn $0{,}179h$ với bước nhảy $2h$. Đây là **hiện tượng Gibbs**. [Wilbraham]{.idx key="Wilbraham, Henry"} tìm ra nó năm 1848 [@wilbraham1848], và [Gibbs]{.idx key="Gibbs, J. Willard"} mô tả lại nó năm 1899 [@gibbs1899]. @fig:stw-gibbs-zoom nhìn bước nhảy qua một chiếc kính lúp.

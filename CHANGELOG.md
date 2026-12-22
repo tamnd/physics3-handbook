@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Changed
+
+- The programs in data/ that read public sources send a generic User-Agent, and scripts/ci.sh checks it. Words inside the formulas of M1, M2, B1 and F4 in Vietnamese ("for", "and", "that is") are now Vietnamese.
+
 ## [0.1.16] - 2026-12-23
 
 ### Added

@@ -33,7 +33,7 @@ OUT = os.path.join(HERE, "extract", "h2-isobar.csv")
 def fetch() -> list[dict]:
     path = os.path.join(RAW, "h2-isobar-0.001MPa.txt")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as f:
             f.write(r.read())
     lines = open(path, encoding="utf-8").read().splitlines()

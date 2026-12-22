@@ -23,7 +23,7 @@ Một [đồ thị diễn biến theo thời gian]{.idx key="đồ thị diễn 
 :::
 
 Ảnh chụp tức thời và đồ thị diễn biến trông giống nhau, nhưng chúng trả lời những câu hỏi khác nhau. Một bức ảnh của sợi dây cho thấy bước sóng; một cảm biến tại một điểm ghi lại chu kì. Để nối chúng, hãy viết pha là $\omega t - kx = -k(x - (\omega/k)t)$. Hàm côsin là hàm chẵn, nên @eq:weq-harmonic bằng $A\cos(k(x - (\omega/k)t) + \varphi)$, một hình dạng $f(x - vt)$ với tốc độ $\omega/k$. Vậy một sóng điều hòa là nghiệm của phương trình sóng khi
-$$ \omega = vk , \qquad \text{that is,} \qquad v = f\lambda = \frac{\lambda}{T} , $$ {#eq:weq-omega-vk}
+$$ \omega = vk , \qquad \text{tức là} \qquad v = f\lambda = \frac{\lambda}{T} , $$ {#eq:weq-omega-vk}
 trong đó $f = \omega/(2\pi)$ là tần số. Trong một chu kì, sóng đi tiếp được một bước sóng. Trên một sợi dây cho trước, $v$ cố định, nên tần số cao hơn cho bước sóng ngắn hơn.
 
 ## Chuyển động của từng đoạn dây
