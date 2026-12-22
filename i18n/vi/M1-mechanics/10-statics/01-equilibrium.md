@@ -6,7 +6,7 @@ translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Một tấm biển treo trước cửa hiệu, ở đầu một thanh ngang được sợi cáp giữ lại. Không có gì chuyển động, nên tưởng như chẳng có gì xảy ra. Nhưng sợi cáp căng, và thanh ép mạnh vào tường. Các lực ấy lớn bao nhiêu? Tấm biển đứng yên nên gia tốc của nó bằng không, và định luật 2 Newton cho ta các phương trình của các lực. Phần cơ học đi tìm các lực tác dụng lên vật đứng yên là **tĩnh học**. Mục này tìm các phương trình đó, cho thấy chúng có dạng đơn giản trong mặt phẳng, và biến chúng thành một phương pháp.
+Một tấm biển treo trước cửa hiệu, ở đầu một thanh ngang được sợi cáp giữ lại. Không có gì chuyển động, nên tưởng như chẳng có gì xảy ra. Nhưng sợi cáp căng, và thanh ép mạnh vào tường. Các lực ấy lớn bao nhiêu? Tấm biển đứng yên nên gia tốc của nó bằng không, và định luật 2 Newton cho ta các phương trình của các lực. Phần cơ học đi tìm các lực tác dụng lên vật đứng yên là tĩnh học. Mục này tìm các phương trình đó, cho thấy chúng có dạng đơn giản trong mặt phẳng, và biến chúng thành một phương pháp.
 
 ## Hai điều kiện, không phải một
 

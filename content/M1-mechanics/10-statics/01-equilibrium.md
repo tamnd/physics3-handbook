@@ -2,7 +2,7 @@
 title: Equilibrium of a rigid body
 ---
 
-A sign hangs over the door of a shop, at the end of a rod that a cable holds level. Nothing moves, so it seems that nothing happens. But the cable is tight, and the rod presses hard on the wall. How large are these forces? The sign stays at rest, so its acceleration is zero, and Newton's second law gives equations for the forces. The part of mechanics that finds the forces on bodies at rest is **statics**. This section finds those equations, shows that they have a simple form in the plane, and turns them into a method.
+A sign hangs over the door of a shop, at the end of a rod that a cable holds level. Nothing moves, so it seems that nothing happens. But the cable is tight, and the rod presses hard on the wall. How large are these forces? The sign stays at rest, so its acceleration is zero, and Newton's second law gives equations for the forces. The part of mechanics that finds the forces on bodies at rest is statics. This section finds those equations, shows that they have a simple form in the plane, and turns them into a method.
 
 ## Two conditions, not one
 
