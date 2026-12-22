@@ -752,9 +752,10 @@
 - id: local-unit-vectors
   term:
     en: local unit vectors
+    vi: vectơ đơn vị địa phương
   forms:
     en: [local unit vector]
-  home: F3/09-curvilinear
+  home: F3/09-curvilinear/01-crv-local-vectors
   prerequisites: [vector-quantity]
 - id: loop-current-method
   term:
