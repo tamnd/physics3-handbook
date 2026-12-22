@@ -38,7 +38,7 @@ The tilt depends on where you put the origin of $x$. Shift it to the weighted ce
 
 ## The band of the line
 
-A line is often fitted in order to predict. At any $x_0$ it gives $y_0 = A + B x_0$, and since both $A$ and $B$ enter, the law with a covariance (@eq:cov-law) gives
+A line is often fitted to predict a value. At any $x_0$ it gives $y_0 = A + B x_0$, and since both $A$ and $B$ enter, the law with a covariance (@eq:cov-law) gives
 $$ u^2(y_0) = u^2(A) + x_0^2\, u^2(B) + 2 x_0\, u(A, B) = \frac{1}{W} + \frac{(x_0 - \bar{x}_\mathrm{w})^2}{S_{xx}} . $$ {#eq:lsq-band}
 The second form follows from the three formulas above. The band of $\pm u(y_0)$ is narrowest at the centroid, where it equals the uncertainty of the weighted mean, and it widens on both sides (@fig:lsq-band). A line is known best in the middle of its data and worst far outside.
 
