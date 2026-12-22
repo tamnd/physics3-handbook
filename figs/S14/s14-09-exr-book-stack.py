@@ -10,8 +10,8 @@ from phb.figlib import figure
 from phb.figlib import physics as ph
 
 W = (0.86, 0.76, 0.66)        # the widths of A, B and C
-H = (0.15, 0.12, 0.10)        # their thicknesses
-TOP = 0.6                     # the top of the table
+H = (0.21, 0.18, 0.16)        # their thicknesses
+TOP = 0.55                    # the top of the table
 L = 0.42                      # the length of the push arrow
 
 assert STACK_M == (1.2, 0.80, 0.50) and STACK_PUSH == 4.0
