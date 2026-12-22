@@ -700,6 +700,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a correction
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'a path in the complex plane'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -1015,6 +1018,9 @@ symbols:
       # A1 chapter 4, section 05 (part C)
       - scope: A1/04-light-and-telescopes
         meaning: the pressure of the air
+      # F4 chapter 2, Contour integration
+      - scope: F4/02-contour
+        meaning: 'the order of a pole'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -2883,4 +2889,29 @@ symbols:
   - latex: 'C'''
     macro: 'C'''
     meaning: the capacitance per unit length
+    volume: F4
+  # F4 Mathematical Methods for Physics II, chapter 2
+  - latex: '\oint'
+    macro: '\oint'
+    meaning: 'an integral once round a closed path, counterclockwise'
+    volume: F4
+  - latex: 'z_0'
+    macro: 'z_0'
+    meaning: 'a point inside a closed path'
+    volume: F4
+  - latex: 'f^{(n)}'
+    macro: 'f^{(n)}'
+    meaning: 'the derivative of order $n$'
+    volume: F4
+  - latex: 'a_n'
+    macro: 'a_n'
+    meaning: 'the coefficient of $(z - z_0)^n$ in a Laurent series'
+    volume: F4
+  - latex: '\operatorname{Res}_{z_0} f'
+    macro: '\operatorname{Res}_{z_0} f'
+    meaning: 'the residue of $f$ at $z_0$'
+    volume: F4
+  - latex: 'C_R'
+    macro: 'C_R'
+    meaning: 'the closing half circle'
     volume: F4

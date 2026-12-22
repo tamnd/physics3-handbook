@@ -932,6 +932,7 @@
 - id: response-function
   term:
     en: response function
+    vi: hàm đáp ứng
   forms:
     en: [response functions]
   home: F4/02-contour
@@ -939,11 +940,13 @@
 - id: causal-response
   term:
     en: causal response
+    vi: đáp ứng nhân quả
   home: F4/02-contour
   prerequisites: [response-function]
 - id: kramers-kronig-relation
   term:
     en: Kramers-Kronig relation
+    vi: hệ thức Kramers-Kronig
   forms:
     en: [Kramers-Kronig relations]
   home: F4/02-contour
