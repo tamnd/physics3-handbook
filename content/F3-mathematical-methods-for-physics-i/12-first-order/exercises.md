@@ -81,3 +81,18 @@ Take three Euler steps of $h = \qty{0.05}{s}$ for the filter of @ex:fod-filter, 
 ::: exercise exr:fod-stable {level=2 kind=computation}
 A program follows the coffee of @ex:fod-coffee for an hour, and also the reading of a probe in it, which obeys $\mathrm{d}T_\mathrm{p}/\mathrm{d}t = -(T_\mathrm{p} - T)/\tau_\mathrm{p}$ with $\tau_\mathrm{p} = \qty{7.5}{s}$. It uses Euler's method with one step $h$ for both. (a) What is the longest step for which an error in the probe reading does not grow, and the longest for which it does not swing? (b) How many steps does the hour need at the longest stable step? (c) With $h = \qty{1}{min}$, by what factor does an error in the probe reading grow in each step, and in ten steps? (d) The coffee by itself would allow steps of many minutes. What sets the step?
 :::
+
+
+## Limits and the lab
+
+::: exercise exr:fod-convection {level=3 kind=derivation}
+A mug that loses heat only by free convection obeys @eq:fod-convection. (a) Separate the variables and show that $\Delta = \Delta_0\,(1 + t/(4\tau_0))^{-4}$. (b) With $\Delta_0 = \qty{60}{°C}$ and $\tau_0 = \qty{20}{min}$, find the times at which the excess is \qty{30}{°C}, \qty{15}{°C} and \qty{7.5}{°C}, and the three halving times. (c) Show that each halving time is $2^{1/4}$ times the one before. (d) Compare the excess at \qty{60}{min} with that of Newton's law with $\tau = \tau_0$, and explain why the mug of free convection is the warmer at every time after the start.
+:::
+
+::: exercise exr:fod-two-mugs {level=2 kind=data}
+A second mug, the same as in @lab:fod-cooling-mug but with a saucer on it as a lid, in the same room at \qty{21.4}{°C}, gives the simulated readings \qty{78.0}{°C}, \qty{65.5}{°C}, \qty{55.7}{°C}, \qty{48.1}{°C} and \qty{42.2}{°C} at 0, 10, 20, 30 and 40 minutes. (a) Find the time constant from each pair of neighbouring readings. (b) Find the same for the open mug of the lab from its readings at 0 and 10 minutes and at 30 and 40 minutes. (c) What does the lid change, and what does that say about evaporation? (d) When does each mug reach \qty{50}{°C}?
+:::
+
+::: exercise exr:fod-room-error {level=2 kind=computation}
+In @lab:fod-cooling-mug suppose the room had been read as \qty{22.4}{°C}, \qty{1.0}{°C} too high. (a) By how much does that change $\ln(T - T_\mathrm{a})$ at 0, 20 and 40 minutes? (b) From (a), estimate the new slope of the line through the minutes 20 to 40 and its time constant. (c) Which way does the error bend the log plot, and how could you tell it from evaporation?
+:::
