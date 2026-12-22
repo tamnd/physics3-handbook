@@ -2,7 +2,7 @@
 title: "Lab: a DVD spectroscope"
 ---
 
-A box, a piece of a DVD and a phone make a spectroscope that shows the bright lines of @sec:spc-lines and the dark lines of @sec:spc-sun-lines. Q1 builds one in which the light meets the DVD at right angles and the camera turns by $\qty{50}{°}$ (@lab:cri-phone-spectrometer). This lab tilts the DVD instead, so that the phone looks straight at it. You calibrate the pixels on the lines of mercury in a fluorescent lamp, and then read the lines of a sodium street lamp, the peak of a white LED and the dark lines of the sky.
+A box, a piece of a DVD and a phone make a spectroscope that shows the bright lines of @sec:spc-lines and the dark lines of @sec:spc-sun-lines. Q1 builds one in which the light meets the DVD at right angles and the camera turns by $\qty{50}{°}$ (@lab:cri-phone-spectrometer). This lab tilts the DVD instead, so that the phone looks straight at it. You calibrate the pixels on the lines of mercury in a fluorescent lamp. Then you read the lines of a sodium street lamp, the peak of a white LED and the dark lines of the sky.
 
 ## The DVD at a slant
 
@@ -18,7 +18,7 @@ An angle $\theta$ on the other side of the normal counts as negative. For $\alph
 
 In the zero order, $m = 0$, the light goes straight on through the DVD at $\theta = -\alpha$. In the first order, the wavelength $\lambda = d\sin\alpha$ leaves along the normal. For $\alpha = \qty{45}{°}$ this is $\qty{523.3}{nm}$, a green. By @eq:spc-lab-oblique the violet line of mercury at $\qty{404.7}{nm}$ leaves at $\theta = \qty{-9.2}{°}$, the green line at $\qty{1.8}{°}$ and red light of $\qty{700}{nm}$ at $\qty{13.8}{°}$. The model phone of the lab of Chapter 6 takes in $\qty{33.7}{°}$ on each side of its axis, so the whole visible spectrum fits across the middle of its photo.
 
-::: figure fig:spc-lab-setup {fig=a1-05-lab-setup width=0.8}
+::: figure fig:spc-lab-setup {fig=a1-05-lab-setup width=0.9}
 The DVD spectroscope seen from above, a sketch not to scale. The light of the slit comes down the tube and meets the piece of DVD at $\alpha = \qty{45}{°}$ to its normal. The first order leaves at $\theta$, @eq:spc-lab-oblique, drawn at the true angles from $\qty{405}{nm}$ to $\qty{700}{nm}$, into the camera of the phone, which looks along the normal. The zero order misses the phone.
 :::
 
@@ -51,7 +51,7 @@ NIST gives the D lines of sodium at $\qty{588.995}{nm}$ and $\qty{589.592}{nm}$ 
 ## The lab
 
 ::: lab lab:spc-dvd-spectroscope (A DVD spectroscope) {kind=home kit=phone}
-*Goal.* Build a spectroscope from a box, a piece of a DVD and a phone, calibrate its pixels on five lines of mercury, and measure the lines of a sodium street lamp, the blue peak of a white LED and the dark lines of the sky.
+*Goal.* Build a spectroscope from a box, a piece of a DVD and a phone, and calibrate its pixels on five lines of mercury. Then measure the lines of a sodium street lamp, the blue peak of a white LED and the dark lines of the sky.
 
 *Kit.* A phone. A recordable DVD that you no longer need, or a transmission grating of 500 or 1000 lines per millimetre. A box or a tube about $\qty{15}{cm}$ long, black card, a craft knife, scissors, tape and a set square of $\qty{45}{°}$. A compact fluorescent lamp or a fluorescent tube in its fitting. A white LED lamp, a sodium street lamp and a blue sky. A photo editor that shows the position of the pointer in pixels.
 
@@ -119,7 +119,7 @@ The blue peak of the LED agrees with Q1. The dips b and D agree with NIST [@kram
 Simulated spectra as the model phone records them, not measurements, each scaled to its own top. (a) A low-pressure sodium lamp with one line at $\qty{589}{nm}$, and a model of a high-pressure lamp [@nijdam2022], dashed. (b) A white LED. (c) The blue sky: the atlas of the Sun [@kurucz2005] times a blackbody at $\qty{5772}{K}$ and $\lambda^{-4}$ for the scattering by the air, smoothed to $\qty{1}{nm}$, with the dips F, b, D and C.
 :::
 
-*Your record.* Make the same tables from your photos: the pixels of the lines of mercury, the fit with $\bar{x}$, $\bar{\lambda}$, $k$, $s$ and $\sigma_k$, and the wavelength of each light with its uncertainty and the value you compare it with.
+*Your record.* Make the same tables from your photos. Give the pixels of the lines of mercury, and the fit with $\bar{x}$, $\bar{\lambda}$, $k$, $s$ and $\sigma_k$. Give the wavelength of each light with its uncertainty and the value you compare it with.
 
 *What the method cannot do.* A line is about $\qty{1}{nm}$ wide, so the spectroscope cannot split the D lines or measure the Doppler shift of a star (@exr:spc-lab-doppler). The straight line bends away from the true calibration by about $\qty{0.5}{nm}$ between the lines of mercury and by more beyond them. To do better, fit @eq:spc-lab-oblique and @eq:spc-lab-pixel with $\alpha$, $f$ and $x_0$ as unknowns. The camera adds its own response, which shifts the peak of a broad band but not the centre of a narrow line. The sky shows only the strongest dark lines of the Sun. The bands A and B of the oxygen of the air lie at the red end, where the camera records little (@sec:spc-sun-lines).
 

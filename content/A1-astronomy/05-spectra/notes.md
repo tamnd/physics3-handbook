@@ -18,7 +18,7 @@ The dark gap in the light of a high-pressure sodium lamp repeats, inside one tub
 
 Chemists still find metals by their lines, in flames and in hot plasmas, and the lines of mercury and neon calibrate spectrometers. Astronomers read the make-up of the Sun from its lines with models of its outer layers, line by line, and the values of Asplund and co-workers are the standard of the field [@asplund2021]. The atlas of @fig:spc-fraunhofer-solar is a reference for the lines of the Sun [@kurucz2005].
 
-The calibration of @lab:spc-dvd-spectroscope has the steps of any calibration on the lines of a lamp: lines of known wavelength fix the scale, a fit turns pixels into wavelengths, and the residuals show how good the fit is. The fit of a straight line and the uncertainty of what it predicts follow from least squares [@taylor1997, Chapter 8].
+The calibration of @lab:spc-dvd-spectroscope has the steps of any calibration on the lines of a lamp. Lines of known wavelength fix the scale, a fit turns pixels into wavelengths, and the residuals show how good the fit is. The fit of a straight line and the uncertainty of what it predicts follow from least squares [@taylor1997, Chapter 8].
 
 ## Other books
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.72pt" height="128.4pt" viewBox="0 0 375.72 128.4">
-<!-- figure a1-05-exr-lab-helium from figs/A1/a1-05-exr-lab-helium.py, function helium; no label -->
-<metadata id="m3-figure">{"name": "a1-05-exr-lab-helium", "source": "figs/A1/a1-05-exr-lab-helium.py", "function": "helium", "labels": [], "sha256": "4cc251a81f01f0b5b56318e5bee48f569fabd69b1eb0efa8ff55077452633efd", "sidecar": "bc80e59702a9c3a9c9c97f0ee3066311a74f51a0b7ac8518e484516a918a2633", "alt": "A simulated row of a photo, not a measurement: brightness against the pixel x from 1400 to 2800, dark except for four narrow peaks, marked with their pixels: 1690, of medium height; 1912, low; 2262, the highest; and 2598, the lowest."}</metadata>
+<!-- figure a1-05-exr-lab-helium from figs/A1/a1-05-exr-lab-helium.py, function helium; fig:spc-exr-lab-helium -->
+<metadata id="m3-figure">{"name": "a1-05-exr-lab-helium", "source": "figs/A1/a1-05-exr-lab-helium.py", "function": "helium", "labels": ["fig:spc-exr-lab-helium"], "sha256": "4cc251a81f01f0b5b56318e5bee48f569fabd69b1eb0efa8ff55077452633efd", "sidecar": "bc80e59702a9c3a9c9c97f0ee3066311a74f51a0b7ac8518e484516a918a2633", "alt": "A simulated row of a photo, not a measurement: brightness against the pixel x from 1400 to 2800, dark except for four narrow peaks, marked with their pixels: 1690, of medium height; 1912, low; 2262, the highest; and 2598, the lowest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.17pt" height="164.32pt" viewBox="0 0 372.17 164.32">
-<!-- figure a1-05-lab-fit from figs/A1/a1-05-lab-fit.py, function fit; no label -->
-<metadata id="m3-figure">{"name": "a1-05-lab-fit", "source": "figs/A1/a1-05-lab-fit.py", "function": "fit", "labels": [], "sha256": "a3baf33e3e31feff2cbe2dd33fb945cda5e3177c49d83b1dcc73e14307c3bdbd", "sidecar": "c360d7be1aae67bf2042eff3195aa1e3916213fa75c97b414056ab152e38e86d", "alt": "Two graphs of a simulated calibration, not a measurement. Left: the wavelength from 400 to 600 nm against the pixel x from 1450 to 2300, with five dots for the mercury lines at 1512, 1643, 2091, 2220 and 2228 pixels and a straight line through them, which passes through an open circle at the mean point. Right: the residuals of the five dots from the line, between minus 0.5 and plus 0.5 nm, each with an error bar of 0.24 nm, and two dashed lines at plus and minus 0.42 nm."}</metadata>
+<!-- figure a1-05-lab-fit from figs/A1/a1-05-lab-fit.py, function fit; fig:spc-lab-fit -->
+<metadata id="m3-figure">{"name": "a1-05-lab-fit", "source": "figs/A1/a1-05-lab-fit.py", "function": "fit", "labels": ["fig:spc-lab-fit"], "sha256": "a3baf33e3e31feff2cbe2dd33fb945cda5e3177c49d83b1dcc73e14307c3bdbd", "sidecar": "c360d7be1aae67bf2042eff3195aa1e3916213fa75c97b414056ab152e38e86d", "alt": "Two graphs of a simulated calibration, not a measurement. Left: the wavelength from 400 to 600 nm against the pixel x from 1450 to 2300, with five dots for the mercury lines at 1512, 1643, 2091, 2220 and 2228 pixels and a straight line through them, which passes through an open circle at the mean point. Right: the residuals of the five dots from the line, between minus 0.5 and plus 0.5 nm, each with an error bar of 0.24 nm, and two dashed lines at plus and minus 0.42 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
