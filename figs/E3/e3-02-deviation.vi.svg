@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.14pt" height="124.67pt" viewBox="0 0 274.14 124.67">
 <!-- figure e3-02-deviation from figs/E3/e3-02-deviation.py, function dev_curve; fig:rfr-deviation -->
-<metadata id="m3-figure">{"name": "e3-02-deviation", "source": "figs/E3/e3-02-deviation.py", "function": "dev_curve", "labels": ["fig:rfr-deviation"], "sha256": "6e488a66a7554df0dbc1bd176920591de594b7295999b01448ea1232e031ef4c", "sidecar": "ffdd95db0236e711597a4c6530baa9158c10b57cb584d9fdf944edf8683b63e4", "alt": "A graph of the deviation of a prism, from 35 to 60 degrees, against the angle of incidence, from 20 to 90 degrees. The region below 29.4 degrees is shaded and marked no exit. The curve starts at about 59 degrees at 29.4 degrees, falls to a flat lowest point of 38.9 degrees at 49.5 degrees, and rises again to about 59 degrees at 90 degrees. Dashed lines mark the lowest point on the two axes."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-deviation", "source": "figs/E3/e3-02-deviation.py", "function": "dev_curve", "labels": ["fig:rfr-deviation"], "sha256": "9f0617d2e19fb4a610f7db6e5816a6b2ee016fb076627bc35da121c590bdcab7", "sidecar": "40793fc23bd10c9681983ac572a217d6dccf39e1f49eaa209d5b991ce27bf365", "alt": "A graph of the deviation of a prism, from 35 to 60 degrees, against the angle of incidence, from 20 to 90 degrees. The region below 29.4 degrees is shaded and marked no exit. The curve starts at about 59 degrees at 29.4 degrees, falls to a flat lowest point of 38.9 degrees at 49.5 degrees, and rises again to about 59 degrees at 90 degrees. Dashed lines mark the lowest point on the two axes."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -249,18 +249,18 @@
 <use xlink:href="#glyph-3-10" x="173.636" y="106.487"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-11" x="9.269" y="67.561"/>
-<use xlink:href="#glyph-3-5" x="13.845" y="67.561"/>
-<use xlink:href="#glyph-3-12" x="18.654" y="67.561"/>
-<use xlink:href="#glyph-3-13" x="23.159" y="67.561"/>
-<use xlink:href="#glyph-3-0" x="28.004" y="67.561"/>
+<use xlink:href="#glyph-3-11" x="18.641" y="65.273"/>
+<use xlink:href="#glyph-3-5" x="23.217" y="65.273"/>
+<use xlink:href="#glyph-3-12" x="28.026" y="65.273"/>
+<use xlink:href="#glyph-3-13" x="32.531" y="65.273"/>
+<use xlink:href="#glyph-3-0" x="37.376" y="65.273"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="34.707" y="67.561"/>
-<use xlink:href="#glyph-3-1" x="37.067" y="67.561"/>
+<use xlink:href="#glyph-3-3" x="21.988" y="74.741"/>
+<use xlink:href="#glyph-3-1" x="24.348" y="74.741"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-14" x="43.807" y="67.561"/>
-<use xlink:href="#glyph-3-15" x="47.132" y="67.561"/>
+<use xlink:href="#glyph-3-14" x="31.088" y="74.741"/>
+<use xlink:href="#glyph-3-15" x="34.413" y="74.741"/>
 </g>
 </svg>

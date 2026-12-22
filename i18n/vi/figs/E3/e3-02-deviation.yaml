@@ -1,4 +1,5 @@
 # The labels of figs/E3/e3-02-deviation.py in Vietnamese.
 'least deviation': 'góc lệch cực tiểu'
-'no exit': 'không ló ra'
+'no': 'không'
+'exit': 'ló ra'
 'A graph of the deviation of a prism, from 35 to 60 degrees, against the angle of incidence, from 20 to 90 degrees. The region below 29.4 degrees is shaded and marked no exit. The curve starts at about 59 degrees at 29.4 degrees, falls to a flat lowest point of 38.9 degrees at 49.5 degrees, and rises again to about 59 degrees at 90 degrees. Dashed lines mark the lowest point on the two axes.': 'Đồ thị góc lệch của lăng kính, từ 35 tới 60 độ, theo góc tới, từ 20 tới 90 độ. Vùng dưới 29,4 độ được tô và ghi là không ló ra. Đường cong bắt đầu ở khoảng 59 độ tại 29,4 độ, giảm tới điểm thấp nhất bằng phẳng 38,9 độ tại 49,5 độ, rồi tăng lại tới khoảng 59 độ tại 90 độ. Các đường nét đứt đánh dấu điểm thấp nhất trên hai trục.'

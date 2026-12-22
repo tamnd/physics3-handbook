@@ -27,7 +27,7 @@ ALT = ("A vertical glass wall, shaded, with air on the left and water, shaded bl
 
 @figure("e3-02-exr-layers", size=(W(0.7), 1.9), alt=ALT)
 def exr_layers(c):
-    c.view(-1.9, WALL + 2.1, -1.5, 1.6)
+    c.view(-1.9, WALL + 2.1, -1.9, 1.6)
     glass(c, [(0.0, -1.4), (WALL, -1.4), (WALL, 1.5), (0.0, 1.5)])
     water(c, WALL, WALL + 2.0, -1.4, 1.5)
     for x in (0.0, WALL):
@@ -39,5 +39,5 @@ def exr_layers(c):
     ray(c, B, END, width=style.VECTOR)
     mark(c, A, A - (1, 0), START, f"{T1:.0f}^\\circ", r=24)
     c.text((-1.8, 1.5), "air", pos="below right")
-    c.text((WALL / 2, -1.4), "glass", pos="above")
-    c.text((WALL + 2.0, 1.5), "water", pos="below left")
+    c.text((WALL / 2, -1.4), "glass", pos="below")
+    c.text((WALL + 2.0, -1.4), "water", pos="above left")

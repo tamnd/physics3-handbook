@@ -1,5 +1,5 @@
 # The labels of figs/E3/e3-02-ptolemy.py in Vietnamese.
 'Snell''s law': 'định luật Snell'
 'Ptolemy': 'Ptolemy'
-'no bending': 'không bẻ cong'
+'no bending': 'không khúc xạ'
 'A graph of the angle of refraction in water, from 0 to 90 degrees, against the angle of incidence in air, from 0 to 90 degrees. Eight dots show Ptolemy''s values at 10, 20 and so on up to 80 degrees. A curve shows Snell''s law: it rises nearly straight at first and then bends over to about 48 degrees at 80 degrees. The dots lie on the curve up to 60 degrees and above it at 70 and 80 degrees. A dashed diagonal line shows a ray that does not bend.': 'Đồ thị góc khúc xạ trong nước, từ 0 tới 90 độ, theo góc tới trong không khí, từ 0 tới 90 độ. Tám điểm là các giá trị của Ptolemy tại 10, 20 và cứ thế tới 80 độ. Một đường cong là định luật Snell: lúc đầu nó tăng gần như thẳng, rồi uốn xuống tới khoảng 48 độ tại 80 độ. Các điểm nằm trên đường cong tới 60 độ, và ở trên nó tại 70 và 80 độ. Một đường chéo nét đứt là tia sáng không bị bẻ cong.'

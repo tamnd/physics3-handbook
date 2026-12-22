@@ -27,4 +27,4 @@ def time_curve(c):
     f.point(X_STRAIGHT, T_STRAIGHT, r=2.4)
     c.text(f(X_STRAIGHT, T_STRAIGHT), "straight line", pos="below left")
     f.point(X_BEST, T_BEST, r=2.4)
-    c.text(f(X_BEST, T_BEST + 0.7), "least time", pos="above")
+    c.text(f(25.5, T_BEST + 1.4), "least time", pos="above")

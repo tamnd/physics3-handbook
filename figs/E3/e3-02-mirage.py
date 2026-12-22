@@ -48,4 +48,4 @@ def mirage(c):
     c.text((XI, -0.45), "image of the sky", pos="left")
     c.text((0.0, 0.02), "hot air", pos="above right")
     c.text((2.0, 1.3), "cool air", pos="above")
-    c.text((1.0, 0.0), "hot road", pos="below right")
+    c.text((1.0, -0.22), "hot road", pos="below right")

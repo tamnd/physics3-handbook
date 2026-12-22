@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="158.5pt" height="162.07pt" viewBox="0 0 158.5 162.07">
 <!-- figure e3-02-exr-block from figs/E3/e3-02-exr-block.py, function exr_block; fig:rfr-exr-block -->
-<metadata id="m3-figure">{"name": "e3-02-exr-block", "source": "figs/E3/e3-02-exr-block.py", "function": "exr_block", "labels": ["fig:rfr-exr-block"], "sha256": "d5ada46486553ff55cdcb88e9887e1d67bc70aa7c9e6a411ff5aa0016b7629fa", "alt": "A block of glass, shaded, lies on a page. A point P of the print is on the page under the block. Two rays go up from P, one to each side, leave the top face of the block and bend away from the normal. Dashed lines continue them back into the block, where they meet at P', above P. The depth of P' below the top face is marked d prime, and the thickness of the block is 5.0 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-exr-block", "source": "figs/E3/e3-02-exr-block.py", "function": "exr_block", "labels": ["fig:rfr-exr-block"], "sha256": "6129f7dfb6c83f8c39b28610398b2c93203a0e137f572ae2f42bf6f98ebaa693", "alt": "A block of glass, shaded, lies on a page. A point P of the print is on the page under the block. Two rays go up from P, one to each side, leave the top face of the block and bend away from the normal. Dashed lines continue them back into the block, where they meet at P', above P. The depth of P' below the top face is marked d prime, and the thickness of the block is 5.0 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -85,10 +85,10 @@
 <use xlink:href="#glyph-1-0" x="78.128" y="153.434"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="85.747" y="113.017"/>
+<use xlink:href="#glyph-1-0" x="76.745" y="120.938"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="91.078" y="109.674"/>
+<use xlink:href="#glyph-2-0" x="82.076" y="117.595"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="40.312" y="100.989"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.23pt" height="176.47pt" viewBox="0 0 208.23 176.47">
 <!-- figure e3-02-plate from figs/E3/e3-02-plate.py, function plate; fig:rfr-plate -->
-<metadata id="m3-figure">{"name": "e3-02-plate", "source": "figs/E3/e3-02-plate.py", "function": "plate", "labels": ["fig:rfr-plate"], "sha256": "2b5e89065c10bd6f42713537faee59c3eeefae87867b8afd00d8b62afef516ff", "sidecar": "93a7e860d9d5846ff18cb59edd18bc293c0f191b8f8f2f4b2c7ef30fe3ced0be", "alt": "A horizontal glass plate of thickness t, shaded. A ray comes down from the upper left and meets the top face at the angle theta 1 from the normal. Inside the glass it goes on at the smaller angle theta 2. At the bottom face it bends back and leaves at theta 1 again, parallel to the ray that arrived. A dotted line continues the incident ray straight through the plate. The perpendicular distance between the dotted line and the ray that leaves is marked s."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-plate", "source": "figs/E3/e3-02-plate.py", "function": "plate", "labels": ["fig:rfr-plate"], "sha256": "6828d22695b3f88947c1fe36e776a866ebdcce62c0e7b6c52023eca936d9f9fd", "sidecar": "93a7e860d9d5846ff18cb59edd18bc293c0f191b8f8f2f4b2c7ef30fe3ced0be", "alt": "A horizontal glass plate of thickness t, shaded. A ray comes down from the upper left and meets the top face at the angle theta 1 from the normal. Inside the glass it goes on at the smaller angle theta 2. At the bottom face it bends back and leaves at theta 1 again, parallel to the ray that arrived. A dotted line continues the incident ray straight through the plate. The perpendicular distance between the dotted line and the ray that leaves is marked s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -84,7 +84,7 @@
 </g>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 168.12 -90 L 164.24 -93.89 L 168.12 -97.77 " transform="matrix(0.996, 0, 0, -0.996, -47.345, 2.608)"/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="120.21" y="110.341"/>
+<use xlink:href="#glyph-0-1" x="110.53" y="99.877"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="3.475" y="83.018"/>

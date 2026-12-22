@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.73pt" height="125.43pt" viewBox="0 0 278.73 125.43">
 <!-- figure e3-02-time-curve from figs/E3/e3-02-time-curve.py, function time_curve; fig:rfr-time-curve -->
-<metadata id="m3-figure">{"name": "e3-02-time-curve", "source": "figs/E3/e3-02-time-curve.py", "function": "time_curve", "labels": ["fig:rfr-time-curve"], "sha256": "46aba66127cd9f6ca097d25b87dc6f671f7164043dd809497731de27252745de", "alt": "A graph of the time of the lifeguard, from 12 to 26 seconds, against the point where she enters the water, from 0 to 30 metres along the shore. The curve falls from 24.4 seconds at 0 metres to a flat lowest point of 12.53 seconds at 27.9 metres and rises a little to 30 metres. A dot at 20 metres marks the straight line, 14.14 seconds. A dashed horizontal line touches the curve at its lowest point."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-time-curve", "source": "figs/E3/e3-02-time-curve.py", "function": "time_curve", "labels": ["fig:rfr-time-curve"], "sha256": "29bdcf5cd11858be83285ce3b63f23dee8c6ee4c9f7850e06bcd86612657973c", "alt": "A graph of the time of the lifeguard, from 12 to 26 seconds, against the point where she enters the water, from 0 to 30 metres along the shore. The curve falls from 24.4 seconds at 0 metres to a flat lowest point of 12.53 seconds at 27.9 metres and rises a little to 30 metres. A dot at 20 metres marks the straight line, 14.14 seconds. A dashed horizontal line touches the curve at its lowest point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -170,16 +170,16 @@
 <use xlink:href="#glyph-2-10" x="158.692" y="106.902"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-8" x="207.842" y="99.75"/>
-<use xlink:href="#glyph-2-10" x="210.198" y="99.75"/>
-<use xlink:href="#glyph-2-4" x="214.188" y="99.75"/>
-<use xlink:href="#glyph-2-1" x="218.267" y="99.75"/>
-<use xlink:href="#glyph-2-2" x="221.748" y="99.75"/>
+<use xlink:href="#glyph-2-8" x="189.641" y="94.924"/>
+<use xlink:href="#glyph-2-10" x="191.997" y="94.924"/>
+<use xlink:href="#glyph-2-4" x="195.987" y="94.924"/>
+<use xlink:href="#glyph-2-1" x="200.066" y="94.924"/>
+<use xlink:href="#glyph-2-2" x="203.547" y="94.924"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="226.8" y="99.75"/>
-<use xlink:href="#glyph-2-5" x="229.621" y="99.75"/>
-<use xlink:href="#glyph-2-0" x="232.04" y="99.75"/>
-<use xlink:href="#glyph-2-10" x="239.091" y="99.75"/>
+<use xlink:href="#glyph-2-2" x="208.599" y="94.924"/>
+<use xlink:href="#glyph-2-5" x="211.42" y="94.924"/>
+<use xlink:href="#glyph-2-0" x="213.838" y="94.924"/>
+<use xlink:href="#glyph-2-10" x="220.89" y="94.924"/>
 </g>
 </svg>

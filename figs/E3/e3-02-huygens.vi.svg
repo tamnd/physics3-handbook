@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.6pt" height="176.47pt" viewBox="0 0 217.6 176.47">
 <!-- figure e3-02-huygens from figs/E3/e3-02-huygens.py, function huygens; fig:rfr-huygens -->
-<metadata id="m3-figure">{"name": "e3-02-huygens", "source": "figs/E3/e3-02-huygens.py", "function": "huygens", "labels": ["fig:rfr-huygens"], "sha256": "4574dc43ce322906e2edd81ae16fa4d87bcb74d5ed7b302c75404633c91ce79a", "sidecar": "b1bc4674a473196d9a84a98da7be75a66424c47caf09713e2de046678aabdbed", "alt": "A horizontal boundary with air above and water, shaded, below. A plane wavefront AB comes down from the upper left at an angle to the boundary; its end A already touches the boundary at the left, and its other end B is still above it. Parallel rays, at right angles to the wavefront, go through A and B. B reaches the boundary at D. In the same time a circular wavelet from A grows into the water to a smaller radius, to the point E. The new wavefront DE touches the wavelet, and the refracted rays go on through E and D, bent towards the normal."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-huygens", "source": "figs/E3/e3-02-huygens.py", "function": "huygens", "labels": ["fig:rfr-huygens"], "sha256": "a4146c6fa3c9d78e93d6a8f77468cb59675529b9be05329022ebf63177641983", "sidecar": "b1bc4674a473196d9a84a98da7be75a66424c47caf09713e2de046678aabdbed", "alt": "A horizontal boundary with air above and water, shaded, below. A plane wavefront AB comes down from the upper left at an angle to the boundary; its end A already touches the boundary at the left, and its other end B is still above it. Parallel rays, at right angles to the wavefront, go through A and B. B reaches the boundary at D. In the same time a circular wavelet from A grows into the water to a smaller radius, to the point E. The new wavefront DE touches the wavelet, and the refracted rays go on through E and D, bent towards the normal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -114,16 +114,16 @@
 <use xlink:href="#glyph-0-4" x="88.622" y="150.359"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="167.225" y="86.034"/>
-<use xlink:href="#glyph-2-1" x="171.802" y="86.034"/>
-<use xlink:href="#glyph-2-2" x="176.611" y="86.034"/>
-<use xlink:href="#glyph-2-3" x="181.117" y="86.034"/>
-<use xlink:href="#glyph-2-4" x="185.962" y="86.034"/>
+<use xlink:href="#glyph-2-0" x="167.225" y="15.423"/>
+<use xlink:href="#glyph-2-1" x="171.802" y="15.423"/>
+<use xlink:href="#glyph-2-2" x="176.611" y="15.423"/>
+<use xlink:href="#glyph-2-3" x="181.117" y="15.423"/>
+<use xlink:href="#glyph-2-4" x="185.962" y="15.423"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="192.667" y="86.034"/>
-<use xlink:href="#glyph-2-1" x="197.244" y="86.034"/>
-<use xlink:href="#glyph-2-5" x="202.053" y="86.034"/>
+<use xlink:href="#glyph-2-0" x="192.667" y="15.423"/>
+<use xlink:href="#glyph-2-1" x="197.244" y="15.423"/>
+<use xlink:href="#glyph-2-5" x="202.053" y="15.423"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="186.579" y="100.635"/>

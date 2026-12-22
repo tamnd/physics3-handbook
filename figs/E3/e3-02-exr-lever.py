@@ -57,7 +57,12 @@ def exr_lever(c):
     ray(c, M, S0, width=style.CTRL, color="muted", dash="dashed")
     ray(c, M, S1, width=style.VECTOR)
     t0, t1 = np.array([-N0[1], N0[0]]), np.array([-N1[1], N1[0]])
-    mark(c, M, M + t0, M + t1, r"\alpha", r=26)
+    u0, u1 = -t0, -t1
+    c.segment(M + 0.55 * u0, M + 1.2 * u0, color="muted", width=style.CONSTR, dash="dashed")
+    c.segment(M + 0.55 * u1, M + 1.2 * u1, color="muted", width=style.CONSTR)
+    mark(c, M, M + u0, M + u1, None, r=36)
+    bis = (u0 + u1) / np.linalg.norm(u0 + u1)
+    c.label(M + 1.03 * bis + np.array([0.06, 0.0]), r"\alpha", pos="right")
     mark(c, M, M + R0, M + R1, r"2\alpha", r=60)
     c.text(M, "mirror", pos="right")
     ph.dimension(c, (-L, -1.45), (0.0, -1.45), r"1.00\ \mathrm{m}")

@@ -52,6 +52,7 @@ def plate(c):
     mark(c, A, A + (0, 1), START, r"\theta_1", r=22)
     mark(c, A, A - (0, 1), B, r"\theta_2", r=26)
     mark(c, B, B - (0, 1), END, r"\theta_1", r=22)
-    ph.dimension(c, FOOT, B, "s", offset=0.0)
+    ph.dimension(c, FOOT, B, None, offset=0.0)
+    c.label((FOOT + B) / 2, "s", pos="above left")
     c.right_angle(FOOT, A, B)
     ph.dimension(c, (-1.6, 0.0), (-1.6, T), "t", offset=0.25)

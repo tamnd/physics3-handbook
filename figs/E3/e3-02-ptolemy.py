@@ -31,4 +31,4 @@ def ptolemy(c):
         f.point(a, b, r=2.2)
     c.text(f(62, 38), "Snell's law", pos="below right")
     c.text(f(PTOLEMY[-1][0], PTOLEMY[-1][1]), "Ptolemy", pos="above")
-    c.text(f(57, 57), "no bending", pos="left")
+    c.text(f(51, 57), "no bending", pos="left")

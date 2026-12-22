@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.08pt" height="190.87pt" viewBox="0 0 266.08 190.87">
 <!-- figure e3-02-ptolemy from figs/E3/e3-02-ptolemy.py, function ptolemy; fig:rfr-ptolemy -->
-<metadata id="m3-figure">{"name": "e3-02-ptolemy", "source": "figs/E3/e3-02-ptolemy.py", "function": "ptolemy", "labels": ["fig:rfr-ptolemy"], "sha256": "6e3fbf829eebd40a5562b93ee995032fca13f20cce589c42c61130de5252f971", "alt": "A graph of the angle of refraction in water, from 0 to 90 degrees, against the angle of incidence in air, from 0 to 90 degrees. Eight dots show Ptolemy's values at 10, 20 and so on up to 80 degrees. A curve shows Snell's law: it rises nearly straight at first and then bends over to about 48 degrees at 80 degrees. The dots lie on the curve up to 60 degrees and above it at 70 and 80 degrees. A dashed diagonal line shows a ray that does not bend."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-ptolemy", "source": "figs/E3/e3-02-ptolemy.py", "function": "ptolemy", "labels": ["fig:rfr-ptolemy"], "sha256": "e0a4ff8a56ed86906463fb8181d38490b45a5cf115fc852cf626362f51c31377", "alt": "A graph of the angle of refraction in water, from 0 to 90 degrees, against the angle of incidence in air, from 0 to 90 degrees. Eight dots show Ptolemy's values at 10, 20 and so on up to 80 degrees. A curve shows Snell's law: it rises nearly straight at first and then bends over to about 48 degrees at 80 degrees. The dots lie on the curve up to 60 degrees and above it at 70 and 80 degrees. A dashed diagonal line shows a ray that does not bend."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -207,18 +207,18 @@
 <use xlink:href="#glyph-3-12" x="220.188" y="40.944"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="113.994" y="33.511"/>
-<use xlink:href="#glyph-3-10" x="118.837" y="33.511"/>
+<use xlink:href="#glyph-3-1" x="100.773" y="33.511"/>
+<use xlink:href="#glyph-3-10" x="105.616" y="33.511"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-13" x="125.574" y="33.511"/>
+<use xlink:href="#glyph-3-13" x="112.353" y="33.511"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="130.069" y="33.511"/>
-<use xlink:href="#glyph-3-1" x="134.063" y="33.511"/>
-<use xlink:href="#glyph-3-14" x="138.906" y="33.511"/>
-<use xlink:href="#glyph-3-15" x="143.427" y="33.511"/>
-<use xlink:href="#glyph-3-1" x="145.849" y="33.511"/>
-<use xlink:href="#glyph-3-16" x="150.692" y="33.511"/>
+<use xlink:href="#glyph-3-2" x="116.848" y="33.511"/>
+<use xlink:href="#glyph-3-1" x="120.842" y="33.511"/>
+<use xlink:href="#glyph-3-14" x="125.685" y="33.511"/>
+<use xlink:href="#glyph-3-15" x="130.207" y="33.511"/>
+<use xlink:href="#glyph-3-1" x="132.628" y="33.511"/>
+<use xlink:href="#glyph-3-16" x="137.471" y="33.511"/>
 </g>
 </svg>

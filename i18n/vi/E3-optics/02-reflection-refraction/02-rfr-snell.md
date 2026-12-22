@@ -1,7 +1,7 @@
 ---
 title: Định luật Snell
 source: content/E3-optics/02-reflection-refraction/02-rfr-snell.md
-source_hash: "81e697b6"
+source_hash: "9dbd3815"
 translator: agent
 reviewed_by: ""
 ---

@@ -45,7 +45,7 @@ def obl(p):
 
 @figure("e3-02-corner", size=(W(1.0), 2.0), panels=2, alt=ALT)
 def corner(a, b):
-    a.view(-0.5, 3.0, -0.5, 2.9)
+    a.view(-0.5, 3.0, -0.5, 3.25)
     ph.surface(a, (0.0, 2.6), (0.0, 0.0))
     ph.surface(a, (0.0, 0.0), (2.8, 0.0))
     a.right_angle((0.0, 0.0), (1.0, 0.0), (0.0, 1.0))

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.5pt" height="84.49pt" viewBox="0 0 374.5 84.49">
 <!-- figure e3-02-mirage from figs/E3/e3-02-mirage.py, function mirage; fig:rfr-mirage -->
-<metadata id="m3-figure">{"name": "e3-02-mirage", "source": "figs/E3/e3-02-mirage.py", "function": "mirage", "labels": ["fig:rfr-mirage"], "sha256": "8d882725fc0291212c49231c039bc4a52950299f26a97da1aad4da7dfbef3fa1", "sidecar": "bde106111b19db0342c2e880c99d4f0a53f3e1fd0f2b43946f5d60a41f68e90b", "alt": "A long straight road with a person on the right. The air close to the road is hot, drawn as shaded layers that fade upward into cool air. A ray from the sky at the left comes down at a small angle, curves near the road without touching it, and rises to the eye of the person. A dashed line continues the last part of the ray straight back from the eye, below the level of the road, where the eye sees an image of the sky, like a pool of water on the road."}</metadata>
+<metadata id="m3-figure">{"name": "e3-02-mirage", "source": "figs/E3/e3-02-mirage.py", "function": "mirage", "labels": ["fig:rfr-mirage"], "sha256": "d7d35edf2b84aa1d0151aef0021e84664d5bf8c77cc030361b383c77bb5253e0", "sidecar": "bde106111b19db0342c2e880c99d4f0a53f3e1fd0f2b43946f5d60a41f68e90b", "alt": "A long straight road with a person on the right. The air close to the road is hot, drawn as shaded layers that fade upward into cool air. A ray from the sky at the left comes down at a small angle, curves near the road without touching it, and rises to the eye of the person. A dashed line continues the last part of the ray straight back from the eye, below the level of the road, where the eye sees an image of the sky, like a pool of water on the road."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -250,21 +250,21 @@
 <use xlink:href="#glyph-0-0" x="117.445" y="11.053"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-19" x="64.612" y="68.353"/>
-<use xlink:href="#glyph-0-21" x="71.653" y="68.353"/>
-<use xlink:href="#glyph-0-0" x="75.726" y="68.353"/>
+<use xlink:href="#glyph-0-19" x="64.612" y="75.425"/>
+<use xlink:href="#glyph-0-21" x="71.653" y="75.425"/>
+<use xlink:href="#glyph-0-0" x="75.726" y="75.425"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-22" x="80.771" y="68.353"/>
-<use xlink:href="#glyph-0-23" x="85.28" y="68.353"/>
-<use xlink:href="#glyph-0-6" x="90.013" y="68.353"/>
-<use xlink:href="#glyph-0-9" x="94.478" y="68.353"/>
-<use xlink:href="#glyph-0-16" x="99.309" y="68.353"/>
+<use xlink:href="#glyph-0-22" x="80.771" y="75.425"/>
+<use xlink:href="#glyph-0-23" x="85.28" y="75.425"/>
+<use xlink:href="#glyph-0-6" x="90.013" y="75.425"/>
+<use xlink:href="#glyph-0-9" x="94.478" y="75.425"/>
+<use xlink:href="#glyph-0-16" x="99.309" y="75.425"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="105.993" y="68.353"/>
-<use xlink:href="#glyph-0-18" x="110.824" y="68.353"/>
-<use xlink:href="#glyph-0-9" x="115.316" y="68.353"/>
-<use xlink:href="#glyph-0-16" x="120.146" y="68.353"/>
+<use xlink:href="#glyph-0-9" x="105.993" y="75.425"/>
+<use xlink:href="#glyph-0-18" x="110.824" y="75.425"/>
+<use xlink:href="#glyph-0-9" x="115.316" y="75.425"/>
+<use xlink:href="#glyph-0-16" x="120.146" y="75.425"/>
 </g>
 </svg>

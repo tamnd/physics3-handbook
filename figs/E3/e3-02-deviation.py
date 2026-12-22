@@ -27,4 +27,5 @@ def dev_curve(c):
     f.curve(([20, T1_MIN], [D_MIN, D_MIN]), color="ink", width=style.CTRL, dash="dashed")
     f.point(T1_MIN, D_MIN, r=2.4)
     c.text(f(T1_MIN + 1.5, D_MIN), "least deviation", pos="below right")
-    c.text(f((20 + T1_EXIT) / 2, 47), "no exit", pos="center")
+    c.text(f((20 + T1_EXIT) / 2, 47.6), "no", pos="center")
+    c.text(f((20 + T1_EXIT) / 2, 45.4), "exit", pos="center")

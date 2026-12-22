@@ -52,5 +52,5 @@ def huygens(c):
     c.point(B, "B", pos="above")
     c.point(D, "D", pos="above right")
     c.point(E, "E", pos="below")
-    c.text((4.4, 0.0), "air", pos="above left")
+    c.text((4.4, 2.5), "air", pos="below left")
     c.text((4.4, 0.0), "water", pos="below left")

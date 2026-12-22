@@ -46,6 +46,6 @@ def exr_block(c):
         ray(c, q, q + 2.4 * d, width=style.VECTOR)
         c.segment(q, PI, color="muted", width=style.CTRL, dash="dashed")
     c.point(P, "P", pos="below")
-    c.point(PI, "P'", pos="right", hollow=True)
+    c.point(PI, "P'", pos="below", hollow=True)
     ph.dimension(c, (-3.0, 0.0), (-3.0, T), r"5.0\ \mathrm{cm}", offset=-0.5)
     ph.dimension(c, (3.0, T), (3.0, T - DI), "d'", offset=-0.5)
