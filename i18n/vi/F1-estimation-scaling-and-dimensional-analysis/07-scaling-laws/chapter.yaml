@@ -1,9 +1,9 @@
 source: content/F1-estimation-scaling-and-dimensional-analysis/07-scaling-laws/chapter.yaml
-source_hash: "9b91d085"
+source_hash: "5e4c6e8d"
 translator: agent:f1
 reviewed_by: ""
 title: Các định luật tỉ lệ
-budget: 20
+budget: 28
 concepts: [square-cube-law, scaling-exponent, isometric-scaling]
 figures: [f1-07-opening, f1-07-cubes, f1-07-sv, f1-07-stress-size, f1-07-galileo-bones, f1-07-records, f1-07-heat, f1-07-cooling, f1-07-jump, f1-07-modes, f1-07-lab-setup, f1-07-lab-loglog, f1-07-exr-flour, f1-07-exr-column, f1-07-exr-centrifuge, f1-07-exr-fork, f1-07-exr-legs]
 sims: []
