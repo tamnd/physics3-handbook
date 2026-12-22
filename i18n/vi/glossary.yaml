@@ -3573,6 +3573,32 @@ entries:
     home: F1
     source: university textbooks
     note: the factor e^s by which an estimate can be off; hệ số is the word of the textbooks for a multiplying number
+  # F1, chapter 2
+  - en: logarithmic scale
+    vi: thang logarit
+    home: F1
+    source: university textbooks
+    note: a scale on which equal steps are equal ratios
+  - en: Planck units
+    vi: đơn vị Planck
+    home: F1
+    source: university textbooks
+    note: the units of length, time, mass and energy made from G, hbar and c
+  - en: sound level
+    vi: mức cường độ âm
+    home: F1
+    source: GDPT 2018
+    note: Vật lí 11, the lesson on sound; ten times the log of I/I_0, in decibels
+  - en: decibel
+    vi: đêxiben
+    home: F1
+    source: GDPT 2018
+    note: Vật lí 11, the unit dB of the sound level
+  - en: log-log plot
+    vi: đồ thị log-log
+    home: F1
+    source: university textbooks
+    note: a graph with log axes on both sides, on which a power law is a straight line
   # F3, chapter 10
   - en: loop current method
     vi: phương pháp dòng điện vòng
