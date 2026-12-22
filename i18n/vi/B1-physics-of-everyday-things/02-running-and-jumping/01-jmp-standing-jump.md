@@ -1,7 +1,7 @@
 ---
 title: Bật nhảy tại chỗ
 source: content/B1-physics-of-everyday-things/02-running-and-jumping/01-jmp-standing-jump.md
-source_hash: "66fe9b86"
+source_hash: "d945d604"
 translator: agent
 reviewed_by: ""
 ---
@@ -87,7 +87,7 @@ Kết quả đúng cho một lần nhảy thẳng đứng trong đó $F_\mathrm{
 Trên một đồ thị của $F_\mathrm{N}$ theo thời gian, @eq:jmp-impulse là một diện tích. Đó là diện tích giữa đường cong và đường của trọng lượng, với dấu trừ ở chỗ đường cong nằm dưới đường đó. @fig:jmp-impulse-area cho thấy nó với bản ghi mô hình. Pha nhún cho một phần âm. Pha đẩy cho một phần dương, và vài phần trăm giây cuối trước khi rời đất, khi $F_\mathrm{N}$ giảm xuống dưới $mg$, cho một phần âm nhỏ. Với bản ghi từ lúc bắt đầu đứng yên tới lúc rời đất, các phần âm cộng lại bằng $\qty{-91.6}{N s}$ và phần dương bằng $\qty{288.0}{N s}$. Tổng của chúng là $m v_0 = \qty{196.4}{N s}$, nên $v_0 = \qty{196.4}{N s}/\qty{70}{kg} = \qty{2.81}{m/s}$.
 
 ::: figure fig:jmp-impulse-area {fig=b1-02-impulse-area width=0.9 interactive=jmp-force-plate}
-Bản ghi bàn đo lực mô hình của @fig:jmp-opening từ lúc bắt đầu đứng yên tới lúc rời đất, cho một người $\qty{70}{kg}$. Diện tích giữa đường cong và đường của trọng lượng, nhân với $mg$, là xung lượng của hợp lực. Dưới đường đó nó âm, tổng cộng $\qty{-91.6}{N s}$; phía trên, nó bằng $\qty{288.0}{N s}$. Tổng là $m v_0 = \qty{196.4}{N s}$. Trong hình động, người đọc kéo dạng của đường cong lực, và xung lượng, tốc độ rời đất và độ cao thay đổi theo.
+Bản ghi bàn đo lực mô hình của @fig:jmp-opening từ lúc bắt đầu đứng yên tới lúc rời đất, cho một người $\qty{70}{kg}$. Diện tích giữa đường cong và đường của trọng lượng, nhân với $mg$, là xung lượng của hợp lực. Dưới đường đó nó âm, tổng cộng $\qty{-91.6}{N s}$; phía trên, nó bằng $\qty{288.0}{N s}$. Tổng là $m v_0 = \qty{196.4}{N s}$. Trong hình động, các thanh trượt đặt lực nhỏ nhất khi hạ người, lực lớn nhất khi đạp và thời điểm rời đất, và xung lượng, tốc độ rời đất và độ cao thay đổi theo.
 :::
 
 Pha đẩy phải bù lại diện tích âm của pha nhún. Pha nhún làm cơ thể đi xuống, và pha đẩy trước hết phải dừng chuyển động đó rồi mới nâng được cơ thể. Vậy tại sao người ta lại nhún? Một lí do là chân dừng cú rơi bằng một lực lớn, nên pha đẩy bắt đầu với một lực lớn ở đáy của pha nhún, như trong bản ghi mô hình. Một lí do khác là một cơ bị kéo giãn ngay trước khi co lại cho lực lớn hơn. Trong các bài kiểm tra trên cùng một người, bật nhảy có nhún thường cao hơn một chút so với bật nhảy từ tư thế khuỵu gối.

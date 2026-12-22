@@ -1,0 +1,74 @@
+# B1, chapter 1, fig:kck-curve. The path from above of a football (m = 0.43 kg, d = 0.22 m, air of 1.2 kg/m^3) under
+# the Magnus force, as figs/B1/b1-01-curve.py: the circle of eq:kck-curve-radius (solid) and the parabola of
+# eq:kck-shift (dashed), with the wall at 9.15 m and the goal line at 25 m. The reader sets the lift coefficient C_L
+# and the tilt psi of the spin axis from the vertical, in the plane at right angles to the velocity. The sideways
+# part of the force is F_M cos(psi), so the radius in the top view is 2m/(rho C_L A cos(psi)). A drawing of the ball
+# from behind shows the spin axis and the force arrow. At the start values, C_L = 0.25 and a vertical axis, the two
+# curves are those of C_L = 0.25 in the still picture.
+inputs:
+  - key: cl
+    label:
+      en: "Lift coefficient, <var>C</var><sub>L</sub>"
+      vi: "Hệ số nâng, <var>C</var><sub>L</sub>"
+    min: 0.05
+    max: 0.45
+    step: 0.01
+    start: 0.25
+  - key: psi
+    label:
+      en: "Tilt of the spin axis, <var>ψ</var> (°)"
+      vi: "Độ nghiêng của trục quay, <var>ψ</var> (°)"
+    min: 0
+    max: 60
+    step: 5
+    start: 0
+readout:
+  - key: r
+    label:
+      en: "radius from above, <var>R</var>"
+      vi: "bán kính nhìn từ trên, <var>R</var>"
+    unit: "m"
+    digits: 1
+  - key: yw
+    label:
+      en: "shift at the wall"
+      vi: "độ dịch ở hàng rào"
+    unit: "m"
+    digits: 2
+  - key: yg
+    label:
+      en: "shift at the goal line"
+      vi: "độ dịch ở vạch cầu môn"
+    unit: "m"
+    digits: 2
+  - key: fs
+    label:
+      en: "sideways force at 25 m/s"
+      vi: "lực ngang ở 25 m/s"
+    unit: "N"
+    digits: 2
+  - key: fz
+    label:
+      en: "downward force at 25 m/s"
+      vi: "lực hướng xuống ở 25 m/s"
+    unit: "N"
+    digits: 2
+say:
+  more:
+    en: "By the goal line the ball has moved sideways by more than half the width of the goal, 3.66 m."
+    vi: "Tới vạch cầu môn, quả bóng đã dịch ngang hơn một nửa bề rộng cầu môn, 3,66 m."
+  less:
+    en: "By the goal line the ball has moved sideways by less than half the width of the goal, 3.66 m."
+    vi: "Tới vạch cầu môn, quả bóng đã dịch ngang chưa tới một nửa bề rộng cầu môn, 3,66 m."
+# ex:kck-curve-radius: C_L = 0.25 gives R = 75.4 m and, on the circle, 4.26 m at the goal line; the parabola gives
+# 0.555 m at the wall. ex:kck-spin: F_M = 3.56 N at 25 m/s. The still picture: R = 125.7 m for C_L = 0.15 and 53.9 m
+# for C_L = 0.35.
+checks:
+  - in: {cl: 0.25, psi: 0}
+    out: {r: 75.41225953665564, yg: 4.264463446938919, fs: 3.5637441664159217, fz: 0, say: more}
+  - in: {cl: 0.15}
+    out: {r: 125.68709922775942, say: less}
+  - in: {cl: 0.35}
+    out: {r: 53.86589966903975}
+  - in: {cl: 0.25, psi: 40}
+    out: {r: 98.44371330416793, say: less}
