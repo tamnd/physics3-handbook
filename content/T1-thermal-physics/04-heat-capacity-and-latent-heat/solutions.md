@@ -43,7 +43,7 @@ title: Solutions
 ::: answer chk:cal-dulong-petit
 1. $C_\mathrm{m} = 0.02698 \times 897 = \qty{24.2}{J/(mol.K)}$, which is $0.97 \times 3R$.
 2. $c = 3R/M = 24.94/0.19697 = \qty{127}{J/(kg.K)}$. The tables give \qty{129}{J/(kg.K)}.
-3. $c = 24.94/127.6 = \qty{0.195}{J/(g.K)}$, which is $0.195/4.186 = 0.0467$ of water. Their 0.0912 is 1.95 times as high, the same factor by which their weight was too low.
+3. $c = 24.94/127.6 = \qty{0.1955}{J/(g.K)}$, which is $0.1955/4.186 = 0.0467$ of water. Their 0.0912 is 1.95 times as high, the same factor by which their weight was too low.
 4. $0.3740/0.0314 = 11.91$.
 5. Copper takes \qty{16.0}{J}, and lead takes \qty{24.4}{J}, half as much again.
 :::

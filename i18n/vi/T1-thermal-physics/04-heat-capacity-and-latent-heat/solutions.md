@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/solutions.md
-source_hash: "c231399d"
+source_hash: "6044b29e"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:cal-dulong-petit
 1. $C_\mathrm{m} = 0{,}02698 \times 897 = \qty{24.2}{J/(mol.K)}$, tức $0{,}97 \times 3R$.
 2. $c = 3R/M = 24{,}94/0{,}19697 = \qty{127}{J/(kg.K)}$. Các bảng cho \qty{129}{J/(kg.K)}.
-3. $c = 24{,}94/127{,}6 = \qty{0.195}{J/(g.K)}$, tức $0{,}195/4{,}186 = 0{,}0467$ lần của nước. Giá trị 0,0912 của họ cao gấp 1,95 lần, đúng bằng hệ số mà khối lượng của họ bị thấp đi.
+3. $c = 24{,}94/127{,}6 = \qty{0.1955}{J/(g.K)}$, tức $0{,}1955/4{,}186 = 0{,}0467$ lần của nước. Giá trị 0,0912 của họ cao gấp 1,95 lần, đúng bằng hệ số mà khối lượng của họ bị thấp đi.
 4. $0{,}3740/0{,}0314 = 11{,}91$.
 5. Đồng cần \qty{16.0}{J}, còn chì cần \qty{24.4}{J}, nhiều hơn một nửa.
 :::
