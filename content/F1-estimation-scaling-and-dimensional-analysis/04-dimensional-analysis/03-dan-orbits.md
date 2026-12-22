@@ -2,7 +2,7 @@
 title: Orbits and Kepler's third law
 ---
 
-A planet goes round the Sun on a near circle. Its period $T$, the year of the planet, can depend on the size $a$ of the orbit, on the constant of gravitation $G$ and on the mass $M$ of the Sun. For an ellipse, $a$ is the semi-major axis, half of the longest diameter. The list leaves out the mass of the planet. A planet falls toward the Sun as any body falls, with an acceleration that does not depend on its own mass, as the bob of the pendulum does.
+A planet goes round the Sun on a near circle. Its period $T$, the year of the planet, can depend on the size $a$ of the orbit, on the constant of gravitation $G$ and on the mass $M$ of the Sun. For an ellipse, $a$ is the semi-major axis, half of the longest diameter. The list leaves out the mass of the planet, so the law that it gives holds for a body of much smaller mass than the central body. A planet falls toward the Sun as any body falls, with an acceleration that does not depend on its own mass, as the bob of the pendulum does.
 
 ## The exponents
 

@@ -1,12 +1,12 @@
 ---
 title: Quỹ đạo và định luật thứ ba của Kepler
 source: content/F1-estimation-scaling-and-dimensional-analysis/04-dimensional-analysis/03-dan-orbits.md
-source_hash: "0042bddb"
+source_hash: "292cbd87"
 translator: agent:f1
 reviewed_by: ""
 ---
 
-Một hành tinh đi quanh Mặt Trời trên một quỹ đạo gần tròn. Chu kì $T$ của nó, năm của hành tinh, có thể phụ thuộc vào kích thước $a$ của quỹ đạo, vào hằng số hấp dẫn $G$ và vào khối lượng $M$ của Mặt Trời. Với một hình elip, $a$ là bán trục lớn, một nửa đường kính dài nhất. Danh sách bỏ ra ngoài khối lượng của hành tinh. Một hành tinh rơi về phía Mặt Trời như mọi vật rơi, với một gia tốc không phụ thuộc vào khối lượng của chính nó, giống như quả nặng của con lắc.
+Một hành tinh đi quanh Mặt Trời trên một quỹ đạo gần tròn. Chu kì $T$ của nó, năm của hành tinh, có thể phụ thuộc vào kích thước $a$ của quỹ đạo, vào hằng số hấp dẫn $G$ và vào khối lượng $M$ của Mặt Trời. Với một hình elip, $a$ là bán trục lớn, một nửa đường kính dài nhất. Danh sách bỏ ra ngoài khối lượng của hành tinh, nên định luật mà nó cho chỉ đúng với một vật có khối lượng nhỏ hơn nhiều so với vật ở tâm. Một hành tinh rơi về phía Mặt Trời như mọi vật rơi, với một gia tốc không phụ thuộc vào khối lượng của chính nó, giống như quả nặng của con lắc.
 
 ## Các số mũ
 
