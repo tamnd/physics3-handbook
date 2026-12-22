@@ -29,7 +29,8 @@ assert f"{frac_below(XM):.3f}" == "0.250" and f"{frac_below(XM / 1.1) - frac_bel
 ALT = ("A plot of the spectrum over its peak value, from 0 to 1, against the wavelength over the peak "
        "wavelength, from 0 to 5. One curve rises from 0 near 0.3 to 1 at 1 and falls slowly, to 0.41 at 2, 0.14 "
        "at 3 and 0.03 at 5. The area under the curve left of 1 is shaded light and labelled 25 percent; the area "
-       "right of 1 is labelled 75 percent. A darker band from 0.9 to 1.1 is labelled 13 percent.")
+       "right of 1 is labelled 75 percent. A darker band from 0.9 to 1.1 has a leader line to the words 13 "
+       "percent within 10 percent of the peak.")
 
 
 @figure("q1-03-misc-band", size=(FULL, 2.4), alt=ALT)

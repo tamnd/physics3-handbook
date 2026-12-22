@@ -58,6 +58,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the count of heartbeats
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: the reading of a camera at one wavelength, in counts
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -1779,6 +1782,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the rate of a heart at rest
+      # Q1 chapter 3, Heat radiation and Planck's law
+      - scope: Q1/03-heat-radiation
+        meaning: the molar gas constant
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -2158,6 +2164,34 @@ symbols:
   - latex: 'N_\mathrm{A}'
     macro: 'N_\mathrm{A}'
     meaning: 'the Avogadro constant'
+    volume: Q1
+  - latex: '\Theta_\mathrm{E}'
+    macro: '\Theta_\mathrm{E}'
+    meaning: 'the Einstein temperature of a solid, $h\nu_\mathrm{E}/k_\mathrm{B}$'
+    volume: Q1
+  - latex: '\nu_\mathrm{E}'
+    macro: '\nu_\mathrm{E}'
+    meaning: the frequency of the oscillators of the Einstein solid
+    volume: Q1
+  - latex: 'R_\mathrm{f}'
+    macro: 'R_\mathrm{f}'
+    meaning: the resistance of a lamp filament
+    volume: Q1
+  - latex: 'R_{295}'
+    macro: 'R_{295}'
+    meaning: the resistance of a lamp filament at 295 K
+    volume: Q1
+  - latex: 'R_\mathrm{s}'
+    macro: 'R_\mathrm{s}'
+    meaning: the resistor in series with a lamp
+    volume: Q1
+  - latex: 'V_\mathrm{b}'
+    macro: 'V_\mathrm{b}'
+    meaning: the voltage across a lamp
+    volume: Q1
+  - latex: 'V_\mathrm{s}'
+    macro: 'V_\mathrm{s}'
+    meaning: the voltage across a series resistor
     volume: Q1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 1
   - latex: 'D'

@@ -39,7 +39,7 @@ ALT = ("Two panels. Left: a plot of the reading in counts, from 0 to 1600, again
 @figure("q1-03-filament-spectra", size=(FULL, 2.5), alt=ALT)
 def filament_spectra(c):
     g = ph.Frame(c, (400, 700), (0, 1600), box=(0, 0, 4.6, 3.2))
-    g.axes(r"\lambda", "S", "nm", "", xticks=[400, 500, 600, 700], yticks=[0, 400, 800, 1200, 1600])
+    g.axes(r"\lambda", "N", "nm", "", xticks=[400, 500, 600, 700], yticks=[0, 400, 800, 1200, 1600])
     for name, s, t, col in SETS:
         k = scale(s, t)
         g.curve(lambda lam, t=t, k=k: k * model(lam, t), 405, 695, color=col, width=style.VECTOR)
