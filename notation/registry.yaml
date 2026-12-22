@@ -85,6 +85,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the number of stars of a sample, or of photons in an image
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the number of teeth of Fizeau''s wheel'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -412,6 +415,9 @@ symbols:
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: the distance to a star, from the Sun; in an example, the distance to a thumb
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the distance of the object from the hole'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -713,6 +719,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the wavelength
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the wavelength of light in vacuum'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -906,6 +915,9 @@ symbols:
       # F1 chapter 5, The Buckingham pi theorem
       - scope: F1/05-pi-theorem
         meaning: 'the length of a pendulum'
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the distance to the far mirror; the distance to a screen'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1851,6 +1863,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the width of a slit
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the width of a hole or a slit'
       - scope: B1/03-bounces-and-collisions
         meaning: 'the rim speed $R\omega$, positive for topspin'
   - latex: 'y'
@@ -1969,6 +1984,9 @@ symbols:
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the Planck constant'
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the height of an object'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -2032,6 +2050,9 @@ symbols:
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: 'the baseline of a parallax: 1 au for a star, or the distance between the eyes'
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the blur of a pinhole image'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -2456,6 +2477,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the time from opposition to quadrature
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'a light time or a round-trip time'
   - latex: 'v_\text{WG}'
     macro: 'v_\text{WG}'
     meaning: velocity of the walker relative to the ground
@@ -2723,6 +2747,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the relative error of a parallax
+      # E3 chapter 1, What light is
+      - scope: E3/01-what-light-is
+        meaning: 'the rate of the wheel'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -3701,6 +3728,23 @@ symbols:
     macro: 'C'''
     meaning: the capacitance per unit length
     volume: F4
+  # E3 Optics, chapter 1
+  - latex: '\alpha_\odot'
+    macro: '\alpha_\odot'
+    meaning: 'the angle of the Sun''s disc, seen from the Earth'
+    volume: E3
+  - latex: 'h'''
+    macro: 'h'''
+    meaning: 'the height of the image'
+    volume: E3
+  - latex: 'd'''
+    macro: 'd'''
+    meaning: 'the distance of the screen from the hole'
+    volume: E3
+  - latex: 'f_1'
+    macro: 'f_1'
+    meaning: 'the rate of the wheel at the first dark'
+    volume: E3
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'
     macro: '\oint'
