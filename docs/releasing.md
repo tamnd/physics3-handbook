@@ -4,7 +4,7 @@ A release of physics3-handbook is a tag `vX.Y.Z` on main with the PDF and the EP
 
 ## When to release
 
-- **Patch** `v0.x.y`: after about 4 to 6 merged chapter pull requests, or once a day on a day with merged text. A patch has the draft PDF and EPUB of each volume in progress.
+- **Patch** `v0.x.y`: once a day on each day with merged text, and sooner after about 4 to 6 merged chapter pull requests. A patch has the draft PDF and EPUB of each volume in progress. It takes main as it is that day: it does not wait for an open pull request, a chapter in progress or a new phb.
 - **Minor** `v0.x.0`: when the milestone of a volume closes. A minor has the PDF and EPUB of all released volumes, and its notes give the measures of each volume and the open doubts.
 - Do not release from a branch. Do not release when `phb check` gives a fault on main: fix it first. Two kinds of fault do not stop a release, and the notes list them: a page budget (B001, B002), and in a patch release a chapter in progress (S002, a chapter with no notes, summary or problems yet). A minor release needs each chapter whole.
 
@@ -35,6 +35,7 @@ The Vietnamese files come only when every file of the volume is translated and `
 
 ## Rules
 
+- Each chapter pull request adds its own line to `## Unreleased` in `CHANGELOG.md`, with its number. The release then needs only the new heading.
 - Build only on server3 (or server1 for a small job). Never build on a laptop.
 - The server needs no GitHub login and no secret. Only your computer runs `gh`.
 - The server folder is `~/physics3/release/`. The file `~/physics3/release/env.sh` there puts pandoc, Tectonic and uv on PATH. On a loaded server, set `PHB_JOBS=2` there and the builds run one or two at a time.
