@@ -1,7 +1,7 @@
 ---
 title: Đáp án bài kiểm tra
 source: content/F4-mathematical-methods-for-physics-ii/99-back/01-f4-answers.md
-source_hash: "00000000"
+source_hash: "1aded7cb"
 translator: agent
 reviewed_by: ""
 ---

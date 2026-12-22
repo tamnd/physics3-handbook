@@ -1,7 +1,7 @@
 ---
 title: Cách dùng cuốn sách này
 source: content/F4-mathematical-methods-for-physics-ii/00-front/01-f4-how-to-use.md
-source_hash: "00000000"
+source_hash: "717dda16"
 translator: agent
 reviewed_by: ""
 ---

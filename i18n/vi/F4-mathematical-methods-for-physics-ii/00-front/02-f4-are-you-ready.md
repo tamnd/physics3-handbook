@@ -1,7 +1,7 @@
 ---
 title: Bạn đã sẵn sàng chưa?
 source: content/F4-mathematical-methods-for-physics-ii/00-front/02-f4-are-you-ready.md
-source_hash: "00000000"
+source_hash: "d82db603"
 translator: agent
 reviewed_by: ""
 ---
