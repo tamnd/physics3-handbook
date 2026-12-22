@@ -31,7 +31,8 @@ ALT = ("The front wheel of a bicycle from the side, with the front to the right,
        "ground a little ahead of the contact point of the wheel, at the angle theta behind it. The fork comes down "
        "along the axis and bends forward to the axle; the short distance d runs from the axis to the axle. Below "
        "the ground, the distance c runs from the contact point to the place where the axis meets the ground. A "
-       "distance c n runs from the contact point to the axis, at right angles to it.")
+       "short line runs from the contact point to the axis, at right angles to it; a thin line joins it to the name c "
+       "n on the right.")
 
 
 @figure("b1-05-geometry", size=(3.3, 3.3), alt=ALT)

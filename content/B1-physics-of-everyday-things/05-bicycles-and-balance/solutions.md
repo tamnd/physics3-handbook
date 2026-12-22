@@ -27,7 +27,7 @@ title: Solutions
 ::: answer chk:bik-steering-geometry
 1. $r\cos\theta = \qty{340}{mm} \times 0.3420 = \qty{116.3}{mm}$, so $c_\mathrm{n} = \qty{116.3}{mm} - \qty{50}{mm} = \qty{66.3}{mm}$ and $c = \qty{66.3}{mm}/0.9397 = \qty{70.6}{mm}$.
 2. The trail is zero when $d = r\cos\theta = \qty{340}{mm} \times 0.2924 = \qty{99.4}{mm}$.
-3. The vertical force of the ground on the leaning front wheel has a part at right angles to the wheel, out from the lean. It acts at the contact point, behind the steering axis by the normal trail, so it turns the front of the wheel to the left, into the lean.
+3. The vertical force of the ground on the leaning front wheel has a part at right angles to the wheel, out from the lean. It acts at the contact point, the normal trail behind the steering axis. So it turns the front of the wheel to the left, into the lean.
 :::
 
 ## Problems
@@ -70,9 +70,9 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 ::: solution exr:bik-tracks-dir
 (a) Track B swings farther to each side than track A and crosses it. The back wheel is fixed in the frame and follows a smoother curve, so A is the back track and B is the front track.
 
-(b) The frame points along the back track, toward the front wheel, so the tangent drawn forward meets the front track at the same distance $w$ from each point. To the left, the tangents at P and Q both meet track B at the same distance from their points. To the right, the tangent at Q meets track B much closer to Q than the tangent at P does to P. So only the left side gives the same distance at both points, and the bicycle went to the left.
+(b) The frame points along the back track, toward the front wheel. So the tangent drawn forward meets the front track at the same distance $w$ from each point. To the left, the tangents at P and Q both meet track B at the same distance from their points. To the right, the tangent at Q meets track B much closer to Q than the tangent at P does to P. So only the left side gives the same distance at both points, and the bicycle went to the left.
 
-(c) To the left, each tangent meets track B about two grid squares and a little more from its point, so the wheelbase is about $2.2 \times \qty{0.5}{m} = \qty{1.1}{m}$.
+(c) To the left, each tangent meets track B a little more than two grid squares from its point. So the wheelbase is about $2.2 \times \qty{0.5}{m} = \qty{1.1}{m}$.
 :::
 
 ::: answer exr:bik-wet-bend
@@ -84,7 +84,7 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 
 (b) At the limit, $\tan\phi = \mu_s = 0.45$ by @eq:bik-lean-limit, so $\phi = 24.2°$.
 
-(c) The friction on a tyre can be at most $\mu_sF_\mathrm{N}$ in all, along the path and across it together. At the limit speed all of it holds the turn, so any braking force makes the tyres slide. A rider who brakes before the bend, on a straight path, has all the friction for the brakes, and then all of it for the turn.
+(c) The friction on a tyre can be at most $\mu_sF_\mathrm{N}$ in all, along the path and across it together. At the limit speed all of it holds the turn, so any braking force makes the tyres slide. A rider who brakes before the bend, on a straight path, can use all the friction to brake. Then all of it is free for the turn.
 :::
 
 ::: answer exr:bik-countersteer-speed
@@ -102,11 +102,11 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 :::
 
 ::: solution exr:bik-velodrome
-(a) The bicycle stands at right angles to the track when $\phi = \beta$. By @eq:bik-lean, $v^2 = \const{g}R\tan\beta = \const{g} \times \qty{25}{m} \times 0.9004 = \qty{220.7}{m^2/s^2}$, so $v = \qty{14.86}{m/s}$, which is $\qty{53.5}{km/h}$. At this speed the force of the track is at right angles to its surface, and no friction is needed, as on the banked curve of @eq:banked-curve.
+(a) The bicycle stands at right angles to the track when $\phi = \beta$. By @eq:bik-lean, $v^2 = \const{g}R\tan\beta = \const{g} \times \qty{25}{m} \times 0.9004 = \qty{220.7}{m^2/s^2}$, so $v = \qty{14.86}{m/s}$, which is $\qty{53.5}{km/h}$. At this speed the force of the track is at right angles to its surface. No friction is needed, as on the banked curve of @eq:banked-curve.
 
-(b) $v = \qty{40}{km/h} = \qty{11.11}{m/s}$ and $v^2 = \qty{123.5}{m^2/s^2}$. Then $\tan\phi = \qty{123.5}{m^2/s^2}/(\const{g} \times \qty{25}{m}) = 0.504$, and $\phi = 26.7°$. @eq:bik-lean holds on the banked track too, because it uses only the total force of the ground, which must point along the bicycle to the centre of mass.
+(b) $v = \qty{40}{km/h} = \qty{11.11}{m/s}$ and $v^2 = \qty{123.5}{m^2/s^2}$. Then $\tan\phi = \qty{123.5}{m^2/s^2}/(\const{g} \times \qty{25}{m}) = 0.504$, and $\phi = 26.7°$. @eq:bik-lean holds on the banked track too. It uses only the total force of the ground, which must point along the bicycle to the centre of mass.
 
-(c) The force of the track points along the bicycle, $26.7°$ from the vertical. The line at right angles to the track is $42°$ from the vertical, on the same side. The force is turned from that line toward the outer and upper edge of the track, so its part along the surface, the friction, points up the slope. Slower than $\qty{53.5}{km/h}$, the bicycle would slide down the bank without friction.
+(c) The force of the track points along the bicycle, $26.7°$ from the vertical. The line at right angles to the track is $42°$ from the vertical, on the same side. So the force is turned from that line toward the outer and upper edge of the track. Its part along the surface, the friction, points up the slope. Slower than $\qty{53.5}{km/h}$, the bicycle would slide down the bank without friction.
 :::
 
 ::: answer exr:bik-rider-lean
@@ -114,7 +114,7 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 :::
 
 ::: hint exr:bik-rider-lean
-(a) Write the horizontal distance of the combined centre of mass from the contact line, and its height, as means of the two bodies weighted by their masses. (b) Multiply out and use the formula for $\sin(a - b)$ to get $m_\mathrm{b}h_\mathrm{b}\sin(\phi_\mathrm{b} - \phi) = m_\mathrm{r}h_\mathrm{r}\sin(\phi - \phi_\mathrm{r})$. Here $m_\mathrm{r}h_\mathrm{r}/(m_\mathrm{b}h_\mathrm{b}) = 81.6/6.6 = 12.36$ and $\sin 1.5° = 0.02618$. (c) For small differences, $\sin x \approx x$.
+(a) Find the horizontal distance of the combined centre of mass from the contact line, and its height. Each is a mean of the two bodies, weighted by their masses. (b) Multiply out and use the formula for $\sin(a - b)$ to get $m_\mathrm{b}h_\mathrm{b}\sin(\phi_\mathrm{b} - \phi) = m_\mathrm{r}h_\mathrm{r}\sin(\phi - \phi_\mathrm{r})$. Here $m_\mathrm{r}h_\mathrm{r}/(m_\mathrm{b}h_\mathrm{b}) = 81.6/6.6 = 12.36$ and $\sin 1.5° = 0.02618$. (c) For small differences, $\sin x \approx x$.
 :::
 
 ::: answer exr:bik-wide-tyre
@@ -122,7 +122,7 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 :::
 
 ::: hint exr:bik-wide-tyre
-(a) The centre of the cross section is at the height $\rho$ above the contact point. The centre of mass is at the distance $h - \rho$ from it along the plane of the wheel, so it is $(h - \rho)\sin\phi_\mathrm{w}$ to the side of the contact point and $\rho + (h - \rho)\cos\phi_\mathrm{w}$ above it. Set the ratio equal to $\tan\phi$ and use the formula for $\sin(a - b)$. (b) $\sin 17.5° = 0.3007$. (c) $\sin 45° = 0.7071$.
+(a) The centre of the cross section is at the height $\rho$ above the contact point. The centre of mass is at the distance $h - \rho$ from it along the plane of the wheel. So it is $(h - \rho)\sin\phi_\mathrm{w}$ to the side of the contact point and $\rho + (h - \rho)\cos\phi_\mathrm{w}$ above it. Set the ratio equal to $\tan\phi$ and use the formula for $\sin(a - b)$. (b) $\sin 17.5° = 0.3007$. (c) $\sin 45° = 0.7071$.
 :::
 
 ::: answer exr:bik-trail-mtb
@@ -144,7 +144,7 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 
 (b) When the trolley moves backwards, the contact point is ahead of the pivot in the direction of the motion: the trail is negative. Now a small sideways force turns the wheel farther from the motion, not back to it. The wheel swings round by half a turn, until its contact point is again behind the pivot.
 
-(c) A trolley with four free casters has no direction: a sideways push moves it to the side. The fixed back wheels, like the back wheel of a bicycle, can roll only along their planes, so the trolley turns about a point on the line of their axles.
+(c) A trolley with four free casters has no direction: a sideways push moves it to the side. The fixed back wheels, like the back wheel of a bicycle, can roll only along their planes. So the trolley turns about a point on the line of their axles.
 :::
 
 ::: answer exr:bik-trail-rate
