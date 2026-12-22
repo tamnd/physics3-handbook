@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-01-bounds-axes.py in Vietnamese.
+'geometric mean 100': 'trung bình nhân 100'
+'arithmetic mean 505': 'trung bình cộng 505'
+'(a)~linear axis': '(a)~trục tuyến tính'
+'(b)~log axis': '(b)~trục logarit'
+'Two number lines, one above the other. Each has a shaded bar from a = 10 to b = 1000, a dot for the geometric mean 100 in the accent and a hollow dot for the arithmetic mean 505. Line a is linear, with ticks at 0, 200, 400, 600, 800 and 1000: the arithmetic mean is halfway along the bar and the geometric mean is close to its left end. Line b is a log scale, with ticks at 1, 10, 100, 1000 and 10 000 equally spaced: the geometric mean is halfway along the bar and the arithmetic mean is close to its right end.': 'Hai trục số, trục này trên trục kia. Mỗi trục có một thanh tô màu từ a = 10 đến b = 1000, một chấm màu nhấn cho trung bình nhân 100 và một chấm rỗng cho trung bình cộng 505. Trục a là tuyến tính, với các vạch ở 0, 200, 400, 600, 800 và 1000: trung bình cộng nằm ở giữa thanh và trung bình nhân nằm gần đầu trái của thanh. Trục b là thang logarit, với các vạch cách đều ở 1, 10, 100, 1000 và 10 000: trung bình nhân nằm ở giữa thanh và trung bình cộng nằm gần đầu phải của thanh.'

@@ -7,6 +7,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 ### Added
 
 - A1 chapter 2, its four moving figures (en, vi): `ems-eratosthenes` on fig:ems-eratosthenes (two cities on one meridian, their noon shadows, the angle at the centre and the circumference), `ems-phases` on fig:ems-phases-orbit (the Moon at any place on its orbit, its phase seen from the Earth, the lit fraction and the times of moonrise and moonset), `ems-node` on fig:ems-nodes (the Moon through a node at full or new Moon, with the umbra and the penumbra on the Moon or on the Earth) and `ems-aristarchus` on fig:ems-aristarchus-ratio (the angle at half Moon, the ratio of the distances and its sensitivity). Each has checks of its model against the numbers of the text.
+- F1 chapter 1, "Fermi problems", part 1 (en, vi): the opening and five sections on the first estimate (the piano tuners of the Chicago area, about 160), the tree of factors with two trees for the water of a city and the mass of the air in a room, the bounds and the geometric mean, the spreads on the log scale that add in quadrature with the covariance term for a shared guess, and the check against the BLS counts and the water of New York; 18 figures with Vietnamese label files, the data sets `bls-oews-tuners` and `city-water`, 13 exercises with solutions, the summary, notes, symbols and references.
 
 ## [0.1.7] - 2026-12-22
 

@@ -79,6 +79,134 @@
   unit: N
   home: S14
 
+# F1 Estimation, Scaling and Dimensional Analysis, chapter 1, Fermi problems
+
+- symbol: N
+  name: number that an estimate counts
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: P
+  name: number of people of a city or an area
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: h
+  name: homes for each person
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: q
+  name: pianos for each home
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: t
+  name: tunings of a piano in a year
+  dim: T^-1
+  unit: 1/s
+  home: F1/01-fermi-problems
+- symbol: k
+  name: tunings that one tuner does in a year
+  dim: T^-1
+  unit: 1/s
+  home: F1/01-fermi-problems
+- symbol: L
+  name: length
+  dim: L
+  unit: m
+  home: F1/01-fermi-problems
+- symbol: W
+  name: width
+  dim: L
+  unit: m
+  home: F1/01-fermi-problems
+- symbol: H
+  name: height
+  dim: L
+  unit: m
+  home: F1/01-fermi-problems
+- symbol: V
+  name: volume
+  dim: L^3
+  unit: m^3
+  home: F1/01-fermi-problems
+- symbol: m
+  name: mass
+  dim: M
+  unit: kg
+  home: F1/01-fermi-problems
+- symbol: '\rho'
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: F1/01-fermi-problems
+- symbol: '\rho_{ij}'
+  name: correlation of the errors of two guesses
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: u
+  name: water that one person uses at home in a day
+  dim: L^3
+  unit: m^3
+  home: F1/01-fermi-problems
+- symbol: r
+  name: ratio of the water of a city to the water of its homes
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: Q
+  name: water that a city uses in a day
+  dim: L^3
+  unit: m^3
+  home: F1/01-fermi-problems
+- symbol: n
+  name: number of pipes or of factors
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: d
+  name: diameter
+  dim: L
+  unit: m
+  home: F1/01-fermi-problems
+- symbol: v
+  name: speed
+  dim: L T^-1
+  unit: m/s
+  home: F1/01-fermi-problems
+- symbol: A
+  name: area
+  dim: L^2
+  unit: m^2
+  home: F1/01-fermi-problems
+- symbol: R
+  name: rate of a heart at rest
+  dim: T^-1
+  unit: 1/s
+  home: F1/01-fermi-problems
+- symbol: T
+  name: length of a human life
+  dim: T
+  unit: s
+  home: F1/01-fermi-problems
+- symbol: D
+  name: number of hairs on a unit of area
+  dim: L^-2
+  unit: 1/m^2
+  home: F1/01-fermi-problems
+- symbol: s
+  name: spread of a guess on the log scale
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+- symbol: f
+  name: factor of uncertainty
+  dim: 1
+  unit: 1
+  home: F1/01-fermi-problems
+
 # F3 Mathematical Methods for Physics I
 
 - symbol: r

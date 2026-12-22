@@ -14,7 +14,7 @@
     vi: bài toán Fermi
   forms:
     en: [Fermi problems]
-  home: F1/01-fermi-problems
+  home: F1/01-fermi-problems/01-fer-first-estimate
   prerequisites: []
 - id: geometric-mean-estimate
   term:
@@ -22,7 +22,7 @@
     vi: ước lượng bằng trung bình nhân
   forms:
     en: [geometric-mean estimates]
-  home: F1/01-fermi-problems
+  home: F1/01-fermi-problems/03-fer-bounds
   prerequisites: [fermi-problem]
 - id: uncertainty-factor
   term:
@@ -30,7 +30,7 @@
     vi: hệ số bất định
   forms:
     en: [factors of uncertainty]
-  home: F1/01-fermi-problems
+  home: F1/01-fermi-problems/04-fer-errors-cancel
   prerequisites: [fermi-problem]
 - id: order-of-magnitude
   term:

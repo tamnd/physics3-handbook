@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-01-log-sum.py in Vietnamese.
+'$h$, homes per person': '$h$, số hộ mỗi người'
+'$q$, pianos per home': '$q$, số đàn piano mỗi hộ'
+'$t$, tunings of a piano': '$t$, số lần lên dây mỗi đàn'
+'$k$, tunings of a tuner': '$k$, số lần lên dây mỗi thợ'
+'$N$, the answer': '$N$, đáp số'
+'worst case 6.0': 'trường hợp xấu nhất 6,0'
+'natural logarithm of the value': 'logarit tự nhiên của giá trị'
+'A horizontal axis of the natural logarithm from -4 to 8, with five rows of bars above it. The first four rows are the guesses h, homes per person; q, pianos per home; t, tunings of a piano; and k, tunings of a tuner. Each bar runs from the logarithm of the lower bound to that of the upper bound with a dot at the geometric mean: h near -0.9, q near -2.9, t near -0.7 and k near 6.6. The bottom row is the answer N, with a dot at the logarithm of 157, 5.06. Around it a light bar marks the worst case, factor 6.0, and a darker, shorter bar marks the root of the sum of the squares; the labels read worst case 6.0 and f_N = 2.64.': 'Một trục nằm ngang của logarit tự nhiên từ -4 đến 8, với năm hàng thanh phía trên. Bốn hàng đầu là các số đoán h, số hộ trên mỗi người; q, số đàn piano trên mỗi hộ; t, số lần lên dây một đàn; và k, số lần lên dây của một thợ. Mỗi thanh chạy từ logarit của cận dưới đến logarit của cận trên, với một chấm ở trung bình nhân: h gần -0,9, q gần -2,9, t gần -0,7 và k gần 6,6. Hàng dưới cùng là đáp số N, với một chấm ở logarit của 157, tức 5,06. Quanh chấm đó, một thanh nhạt đánh dấu trường hợp xấu nhất, hệ số 6,0, và một thanh đậm hơn, ngắn hơn đánh dấu căn của tổng các bình phương; các nhãn ghi trường hợp xấu nhất 6,0 và f_N = 2,64.'
