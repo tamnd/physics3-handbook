@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-13-exr-beats.py in Vietnamese.
+'$-0.02$': '$-0{,}02$'
+'$0.02$': '$0{,}02$'
+'A graph of the position in metres against the time from 0 to 10 seconds on a grid. A fast swing grows and shrinks in groups: it is zero at 0, about 3.1, 6.3 and 9.4 seconds and reaches about 0.026 metres between them.': 'Đồ thị vị trí, tính bằng mét, theo thời gian từ 0 đến 10 giây trên một lưới. Một dao động nhanh lớn lên rồi nhỏ đi theo từng nhóm: nó bằng không tại 0, khoảng 3,1, 6,3 và 9,4 giây và đạt khoảng 0,026 mét ở giữa các thời điểm đó.'

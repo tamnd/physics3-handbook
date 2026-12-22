@@ -89,6 +89,20 @@ entries:
     vi: phân tích thứ nguyên
     home: F1
     source: university textbooks
+  - en: base quantity
+    vi: đại lượng cơ bản
+    home: F1
+    source: GDPT 2018
+    note: one of the seven quantities of the SI from which the others are made
+  - en: dimensional homogeneity
+    vi: tính đồng nhất thứ nguyên
+    home: F1
+    source: university textbooks
+    note: the rule that each term of an equation has one dimension
+  - en: dimensionless quantity
+    vi: đại lượng không thứ nguyên
+    home: F1
+    source: university textbooks
   # M1, motion and its laws
   - en: particle
     vi: chất điểm
@@ -700,7 +714,7 @@ entries:
     home: M1
     source: university textbooks
   - en: shell theorem
-    vi: định lý vỏ cầu
+    vi: định lí vỏ cầu
     home: M1
     source: university textbooks
   - en: equality of gravitational and inertial mass
@@ -1470,7 +1484,7 @@ entries:
     source: university textbooks
     note: The field at which an insulator breaks down.
   - en: stray capacitance
-    vi: điện dung ký sinh
+    vi: điện dung kí sinh
     home: E1
     source: university textbooks
   - en: residual
@@ -1663,7 +1677,7 @@ entries:
     home: E1
     source: GDPT 2018
   - en: charge quantization
-    vi: sự lượng tử hoá điện tích
+    vi: sự lượng tử hóa điện tích
     home: E1
     source: university textbooks
   - en: conductor
@@ -2177,6 +2191,46 @@ entries:
     home: T1
     source: university textbooks
     note: Specific heat capacity is nhiệt dung riêng.
+  # T1, chapter 1
+  - en: thermal equilibrium
+    vi: cân bằng nhiệt
+    home: T1
+    source: GDPT 2018
+  - en: thermometer
+    vi: nhiệt kế
+    home: T1
+    source: GDPT 2018
+  - en: temperature scale
+    vi: thang nhiệt độ
+    home: T1
+    source: GDPT 2018
+    note: As in thang nhiệt độ Celsius and thang nhiệt độ Kelvin.
+  - en: absolute zero
+    vi: độ không tuyệt đối
+    home: T1
+    source: GDPT 2018
+  - en: constant-volume gas thermometer
+    vi: nhiệt kế khí đẳng tích
+    home: T1
+    source: university textbooks
+  - en: ideal-gas temperature scale
+    vi: thang nhiệt độ khí lí tưởng
+    home: T1
+    source: university textbooks
+  - en: International Temperature Scale
+    vi: Thang nhiệt độ quốc tế
+    home: T1
+    source: TCVN
+    note: ITS-90 is Thang nhiệt độ quốc tế 1990.
+  - en: triple point
+    vi: điểm ba
+    home: T1
+    source: university textbooks
+    note: The triple point of water is điểm ba của nước.
+  - en: thermistor
+    vi: điện trở nhiệt
+    home: T1
+    source: university textbooks
   # Q1 (docs/plan/volumes/Q1.md); Q2 adds its terms with its chapters
   - en: classical physics
     vi: vật lí cổ điển
@@ -2940,6 +2994,424 @@ entries:
     home: A1
     source: university textbooks
     note: the angle that a body covers seen from a point
+  # A1, chapter 3
+  - en: inner planet
+    vi: hành tinh trong
+    home: A1
+    source: university textbooks
+    note: a planet whose orbit lies inside the orbit of the Earth, Mercury or Venus
+  - en: outer planet
+    vi: hành tinh ngoài
+    home: A1
+    source: university textbooks
+    note: a planet whose orbit lies outside the orbit of the Earth
+  - en: elongation
+    vi: ly giác
+    home: A1
+    source: university textbooks
+    note: the angle between a planet and the Sun seen from the Earth; góc ly giác is also used
+  - en: greatest elongation
+    vi: ly giác cực đại
+    home: A1
+    source: university textbooks
+  - en: conjunction
+    vi: giao hội
+    home: A1
+    source: university textbooks
+    note: a planet in the same direction as the Sun seen from the Earth
+  - en: inferior conjunction
+    vi: giao hội dưới
+    home: A1
+    source: university textbooks
+    note: an inner planet between the Earth and the Sun
+  - en: superior conjunction
+    vi: giao hội trên
+    home: A1
+    source: university textbooks
+    note: a planet on the far side of the Sun
+  - en: opposition
+    vi: xung đối
+    home: A1
+    source: university textbooks
+    note: an outer planet opposite the Sun in the sky
+  - en: quadrature
+    vi: vị trí vuông góc
+    home: A1
+    source: university textbooks
+    note: an outer planet 90 degrees from the Sun in the sky; the usage in Vietnamese texts varies
+  - en: retrograde motion
+    vi: chuyển động nghịch hành
+    home: A1
+    source: university textbooks
+    note: the westward motion of a planet among the stars
+  - en: stationary point
+    vi: điểm dừng
+    home: A1
+    source: university textbooks
+    note: where a planet stops before or after its retrograde motion
+  - en: sidereal period
+    vi: chu kì thiên văn
+    home: A1
+    source: university textbooks
+    note: the period of a planet relative to the stars; also chu kì sao
+  - en: synodic period
+    vi: chu kì giao hội
+    home: A1
+    source: university textbooks
+    note: the time between two like configurations, such as two oppositions
+  - en: astronomical unit
+    vi: đơn vị thiên văn
+    home: A1
+    source: university textbooks
+    note: written au in both languages
+  - en: solar parallax
+    vi: thị sai Mặt Trời
+    home: A1
+    source: university textbooks
+    note: the angle of the equatorial radius of the Earth seen from 1 au
+  - en: transit of Venus
+    vi: sự đi qua của Sao Kim
+    home: A1
+    source: Vietnamese Wikipedia
+    note: Venus seen as a black disc crossing the face of the Sun
+  - en: black drop
+    vi: hiệu ứng giọt đen
+    home: A1
+    source: Vietnamese Wikipedia
+    note: the dark band that seems to join Venus to the edge of the Sun at contact
+  - en: comet
+    vi: sao chổi
+    home: A1
+    source: university textbooks
+  - en: radar
+    vi: radar
+    home: A1
+    source: university textbooks
+    note: also written ra-đa
+    kept: true
+  - en: ephemeris
+    vi: lịch thiên văn
+    home: A1
+    source: university textbooks
+    note: a table of the positions of the bodies of the Solar System
+  # A1, chapter 4 (part A)
+  - en: flux
+    vi: thông lượng bức xạ
+    home: A1
+    source: university textbooks
+    note: the power of light on a unit area held square on to it; short form thông lượng when the sense is clear
+  - en: luminosity
+    vi: độ trưng
+    home: A1
+    source: university textbooks
+    note: the whole power that a star sends out as light
+  - en: apparent magnitude
+    vi: cấp sao biểu kiến
+    home: A1
+    source: university textbooks
+  - en: photometric band
+    vi: dải trắc quang
+    home: A1
+    source: university textbooks
+  - en: colour index
+    vi: chỉ số màu
+    home: A1
+    source: university textbooks
+  - en: illuminance
+    vi: độ rọi
+    home: A1
+    source: TCVN
+  - en: ultraviolet
+    vi: tử ngoại
+    home: A1
+    source: GDPT 2018
+  - en: infrared
+    vi: hồng ngoại
+    home: A1
+    source: GDPT 2018
+  - en: radio wave
+    vi: sóng vô tuyến
+    home: A1
+    source: GDPT 2018
+  # A1 chapter 4, sections 03 and 04 (part B)
+  - en: aperture
+    vi: khẩu độ
+    home: A1
+    source: university textbooks
+    note: the opening that collects the light; for a telescope, the diameter of its main lens or mirror
+  - en: light-gathering power
+    vi: khả năng thu ánh sáng
+    home: A1
+    source: university textbooks
+  - en: limiting magnitude
+    vi: cấp sao giới hạn
+    home: A1
+    source: university textbooks
+    note: the faintest magnitude seen with an instrument under a given sky
+  - en: pupil
+    vi: đồng tử
+    home: A1
+    source: university textbooks
+  - en: exit pupil
+    vi: đồng tử ra
+    home: A1
+    source: university textbooks
+    note: the beam that leaves the eyepiece
+  - en: refractor
+    vi: kính thiên văn khúc xạ
+    home: A1
+    source: university textbooks
+  - en: reflector
+    vi: kính thiên văn phản xạ
+    home: A1
+    source: university textbooks
+  - en: objective
+    vi: vật kính
+    home: A1
+    source: university textbooks
+  - en: eyepiece
+    vi: thị kính
+    home: A1
+    source: university textbooks
+  - en: focal length
+    vi: tiêu cự
+    home: A1
+    source: university textbooks
+  - en: focal plane
+    vi: mặt phẳng tiêu
+    home: A1
+    source: university textbooks
+  - en: image scale
+    vi: tỉ lệ ảnh
+    home: A1
+    source: university textbooks
+  - en: chromatic aberration
+    vi: sắc sai
+    home: A1
+    source: university textbooks
+  - en: quantum efficiency
+    vi: hiệu suất lượng tử
+    home: A1
+    source: university textbooks
+  - en: Airy pattern
+    vi: ảnh nhiễu xạ Airy
+    home: A1
+    source: university textbooks
+  - en: angular resolution
+    vi: độ phân giải góc
+    home: A1
+    source: university textbooks
+  - en: Rayleigh criterion
+    vi: tiêu chuẩn Rayleigh
+    home: A1
+    source: university textbooks
+  - en: diffraction limit
+    vi: giới hạn nhiễu xạ
+    home: A1
+    source: university textbooks
+  - en: seeing
+    vi: độ nhòe khí quyển
+    home: A1
+    source: university textbooks
+    note: the blur of the image of a star by the moving air; astronomers in Vietnam also keep the English word seeing
+  - en: Fried parameter
+    vi: tham số Fried
+    home: A1
+    source: university textbooks
+  - en: speckle
+    vi: đốm sáng
+    home: A1
+    source: university textbooks
+  - en: adaptive optics
+    vi: quang học thích ứng
+    home: A1
+    source: university textbooks
+  - en: deformable mirror
+    vi: gương biến dạng
+    home: A1
+    source: university textbooks
+  - en: wavefront sensor
+    vi: cảm biến mặt sóng
+    home: A1
+    source: university textbooks
+  - en: guide star
+    vi: sao dẫn
+    home: A1
+    source: university textbooks
+  - en: interferometer
+    vi: giao thoa kế
+    home: A1
+    source: university textbooks
+  - en: interferometer
+    vi: giao thoa kế
+    home: F2
+    source: university textbooks
+  - en: baseline
+    vi: đường đáy
+    home: A1
+    source: university textbooks
+    note: the distance between the telescopes of an interferometer
+  # A1 chapter 4, lab (part D)
+  - en: airmass
+    vi: khối khí quyển
+    home: A1
+    source: university textbooks
+    note: the length of the path of light through the air, in units of the path straight up
+  - en: civil twilight
+    vi: chạng vạng dân sự
+    home: A1
+    source: university textbooks
+    note: the Sun from 0 to 6 degrees below the horizon; hàng hải for nautical (to 12 degrees), thiên văn for astronomical (to 18 degrees)
+  # A1, chapter 4, section 05 (part C)
+  - en: atmospheric window
+    vi: cửa sổ khí quyển
+    home: A1
+    source: university textbooks
+    note: a band of wavelengths that the air lets through to the ground
+  # A1 chapter 6, sections 05 and 07 (part C)
+  - en: absolute magnitude
+    vi: cấp sao tuyệt đối
+    home: A1
+    source: university textbooks
+    note: the apparent magnitude a star would have at 10 parsecs
+  - en: distance modulus
+    vi: môđun khoảng cách
+    home: A1
+    source: university textbooks
+    note: the difference of the apparent and the absolute magnitude, m - M
+  # A1 chapter 6, sections 03 and 04 (part B)
+  - en: proper motion
+    vi: chuyển động riêng
+    home: A1
+    source: university textbooks
+    note: the angle by which a star moves across the sky in a year
+  - en: tangential velocity
+    vi: vận tốc tiếp tuyến
+    home: A1
+    source: university textbooks
+    note: the velocity of a star across the line of sight
+  - en: space velocity
+    vi: vận tốc không gian
+    home: A1
+    source: university textbooks
+    note: the velocity of a star relative to the Sun, from its radial and tangential parts
+  - en: convergent point
+    vi: điểm hội tụ
+    home: A1
+    source: university textbooks
+    note: the point of the sky towards which the proper motions of the stars of a moving cluster point
+  # A1 chapter 5, sections 03 and 04 (part B)
+  - en: emission spectrum
+    vi: quang phổ phát xạ
+    home: A1
+    source: university textbooks
+    note: the bright lines of a hot thin gas on a dark ground
+  - en: absorption spectrum
+    vi: quang phổ hấp thụ
+    home: A1
+    source: university textbooks
+    note: a continuous spectrum crossed by dark lines
+  - en: "Kirchhoff's laws of spectra"
+    vi: các định luật Kirchhoff về quang phổ
+    home: A1
+    source: university textbooks
+    note: the three rules that say when a spectrum is continuous, bright-line or dark-line
+  - en: Fraunhofer line
+    vi: vạch Fraunhofer
+    home: A1
+    source: university textbooks
+    note: a dark line of the spectrum of the Sun
+  - en: prominence
+    vi: tai lửa
+    home: A1
+    source: university textbooks
+    note: a cloud of hot gas above the edge of the Sun
+  - en: mass fraction
+    vi: tỉ lệ khối lượng
+    home: A1
+    source: university textbooks
+    note: the part of the mass of a body that one element, or a group of elements, makes up
+  # A1 chapter 5, sections 01 and 02 (part A)
+  - en: spectroscope
+    vi: kính quang phổ
+    home: A1
+    source: university textbooks
+    note: an instrument for looking at a spectrum with the eye
+  - en: spectrograph
+    vi: máy chụp phổ
+    home: A1
+    source: university textbooks
+    note: a spectroscope that records the spectrum on a detector; máy quang phổ ghi is also in use
+  - en: prism
+    vi: lăng kính
+    home: A1
+    source: university textbooks
+  - en: collimator
+    vi: ống chuẩn trực
+    home: A1
+    source: university textbooks
+    note: the lens or mirror that makes the light from the slit of a spectrograph parallel
+  - en: resolving power
+    vi: năng suất phân giải
+    home: A1
+    source: university textbooks
+    note: of a grating, R = lambda / delta lambda = m N
+  - en: echelle
+    vi: cách tử echelle
+    home: A1
+    source: university textbooks
+    note: a coarse grating used at large angles in high orders
+  - en: continuous spectrum
+    vi: quang phổ liên tục
+    home: A1
+    source: university textbooks
+    note: a spectrum with no gaps from one colour to the next
+  - en: effective temperature
+    vi: nhiệt độ hiệu dụng
+    home: A1
+    source: university textbooks
+    note: the temperature of the black body that sends out the same power from each square metre
+  # A1 chapter 5, index and sections 05 and 07 (part C)
+  - en: radial velocity
+    vi: vận tốc xuyên tâm
+    home: A1
+    source: university textbooks
+    note: the part of the velocity of a source along the line of sight, positive when it moves away
+  - en: redshift
+    vi: dịch chuyển đỏ
+    home: A1
+    source: university textbooks
+    note: the shift of a line divided by its wavelength at rest, z; positive towards the red
+  - en: blueshift
+    vi: dịch chuyển xanh
+    home: A1
+    source: university textbooks
+    note: a shift of the lines to shorter wavelengths, from a source that comes closer
+  - en: Doppler shift
+    vi: dịch chuyển Doppler
+    home: A1
+    source: university textbooks
+    note: the change of the wavelength of a line from the motion of its source along the line of sight
+  - en: rest wavelength
+    vi: bước sóng khi đứng yên
+    home: A1
+    source: university textbooks
+    note: the wavelength of a line from a source at rest, as measured in the laboratory
+  - en: line spectrum
+    vi: quang phổ vạch
+    home: A1
+    source: GDPT 2018
+    note: a spectrum of separate lines, bright or dark, as against a continuous spectrum
+  - en: abundance
+    vi: độ phổ biến
+    home: A1
+    source: university textbooks
+    note: the number of atoms of an element for each atom of hydrogen, often on a log scale
+  - en: helioseismology
+    vi: nhật chấn học
+    home: A1
+    source: university textbooks
+    note: the study of the sound waves that cross the Sun
   # B2
   - en: greenhouse effect
     vi: hiệu ứng nhà kính
@@ -3215,6 +3687,46 @@ entries:
     home: F2
     source: university textbooks
     note: TCVN 6165:2009 (VIM), 2.30, has độ không đảm bảo đo chuẩn; độ bất định is shorter and in use in textbooks
+  # F2, chapter 2
+  - en: rectangular distribution
+    vi: phân bố chữ nhật
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.7
+    note: the standard has phân bố đều hoặc hình chữ nhật; the uniform distribution of probability books is the same density
+  - en: triangular distribution
+    vi: phân bố tam giác
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.9
+    note: the standard has the long form phân bố hình tam giác
+  - en: U-shaped distribution
+    vi: phân bố hình chữ U
+    home: F2
+    source: translation of the English term
+    note: calibration guides in Vietnam write phân bố hình U; the arcsine distribution of probability books
+  - en: half-width
+    vi: nửa độ rộng
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.5
+    note: the half of the width of the interval in which a quantity lies; bán rộng is also met
+  - en: maximum permissible error
+    vi: sai số cho phép lớn nhất
+    home: F2
+    source: TCVN 6165:2009 (VIM), 4.26
+    note: the full form is sai số đo cho phép lớn nhất; giới hạn sai số is also used
+  - en: calibration certificate
+    vi: giấy chứng nhận hiệu chuẩn
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.3.3
+  - en: sampling rate
+    vi: tần số lấy mẫu
+    home: F2
+    source: university textbooks
+    note: the number of samples a second; tốc độ lấy mẫu is also met
+  - en: sampling interval
+    vi: chu kì lấy mẫu
+    home: F2
+    source: university textbooks
+    note: the time between two samples, the inverse of the sampling rate; khoảng lấy mẫu is also met
   # F3, chapter 3
   - en: mass element
     vi: phần tử khối lượng
@@ -3494,6 +4006,16 @@ entries:
     home: F3
     source: university textbooks
     note: the mass per unit time and unit area, rho v
+  - en: mode shape
+    vi: dạng mode
+    home: F3
+    source: university textbooks
+    note: the pattern of the sizes of the shifts in a normal mode (mode chuẩn of M2); dạng dao động is also in use
+  - en: zero mode
+    vi: mode không
+    home: F3
+    source: university textbooks
+    note: a mode of zero frequency, a motion of the whole body with no restoring force
   - en: steady flow
     vi: dòng chảy ổn định
     home: F3
@@ -3558,6 +4080,117 @@ entries:
     source: translation of the English term
     note: the dimensionless coefficient C_S of the side force on a cricket ball with no Magnus force
   # F1, chapter 1
+  - en: ground reaction force
+    vi: phản lực của mặt đất
+    home: B1
+    source: Vietnamese sports science texts
+    note: the force of the ground on the feet; a force plate measures its vertical part
+  - en: flight time
+    vi: thời gian bay
+    home: B1
+    source: university textbooks
+    note: of a jump, from take-off to landing; the same Vietnamese term as time of flight in M1
+  - en: spring-mass model
+    vi: mô hình lò xo khối lượng
+    home: B1
+    source: translation of the English term
+    note: a point mass on a massless linear spring leg, the model of running and hopping
+  - en: leg stiffness
+    vi: độ cứng của chân
+    home: B1
+    source: translation of the English term
+    note: the peak force over the shortening of the leg spring; độ cứng thẳng đứng is the vertical stiffness
+  - en: contact time
+    vi: thời gian tiếp xúc
+    home: B1
+    source: university textbooks
+    note: of a bounce or a step, from the first touch to the moment the body leaves the surface
+  - en: centre of percussion
+    vi: tâm va chạm
+    home: B1
+    source: Vietnamese texts of theoretical mechanics
+    note: the point of a body held at a pivot where a blow gives no impulse at the pivot
+  - en: sweet spot
+    vi: điểm ngọt
+    home: B1
+    source: Vietnamese sports press
+    note: the region of a bat or a racket where a hit feels best and sends the ball well
+  - en: food energy
+    vi: năng lượng thức ăn
+    home: B1
+    source: translation of the English term
+    note: the energy that the body can get from a food, given on a label in kJ and kcal
+  - en: basal metabolic rate
+    vi: tốc độ chuyển hoá cơ bản
+    home: B1
+    source: translation of the English term
+    note: the power of the body at rest, awake, after a night of fast, in a warm room
+  - en: metabolic equivalent
+    vi: đương lượng chuyển hoá
+    home: B1
+    source: translation of the English term
+    note: the MET, the metabolic power of an activity as a multiple of a resting rate
+  - en: muscle efficiency
+    vi: hiệu suất của cơ
+    home: B1
+    source: translation of the English term
+    note: the mechanical work out of the muscles over the energy that they use for it
+  - en: evaporative cooling
+    vi: làm mát bằng bay hơi
+    home: B1
+    source: university textbooks
+    note: the heat taken from the skin by the evaporation of sweat
+  # B1, chapter 5
+  - en: countersteering
+    vi: đánh lái ngược
+    home: B1
+    source: Vietnamese motorcycle press
+    note: the first steer away from a turn, which makes the bicycle lean into the turn
+  - en: trail
+    vi: khoảng vết
+    home: B1
+    source: translation of the English term
+    note: the distance on the ground from the point where the steering axis meets the ground back to the contact point of the front wheel; the motorcycle press often keeps the English word
+  - en: normal trail
+    vi: khoảng vết pháp tuyến
+    home: B1
+    source: translation of the English term
+    note: the distance of the contact point of the front wheel from the steering axis, at right angles to the axis; also called the mechanical trail
+  - en: head angle
+    vi: góc cổ lái
+    home: B1
+    source: Vietnamese motorcycle press
+    note: the angle between the steering axis and the ground
+  - en: fork offset
+    vi: độ lệch phuộc
+    home: B1
+    source: Vietnamese motorcycle press
+    note: the distance of the front axle ahead of the steering axis, at right angles to the axis
+  - en: wheelbase
+    vi: chiều dài cơ sở
+    home: B1
+    source: Vietnamese vehicle standards
+    note: the distance between the contact points of the front and the back wheel
+  - en: self-stability
+    vi: tự ổn định
+    home: B1
+    source: translation of the English term
+    note: a bicycle with no rider whose small lean or steer dies out by itself
+  - en: weave
+    vi: dao động lắc
+    home: B1
+    source: translation of the English term
+    note: the swing of the lean and the steer together of a moving bicycle; the dynamics literature often keeps the English word
+  - en: capsize
+    vi: lật nghiêng
+    home: B1
+    source: translation of the English term
+    note: the slow fall to one side of a bicycle above the capsize speed
+  - en: eigenvalue
+    vi: giá trị riêng
+    home: B1
+    source: university textbooks
+    note: here the rate of a motion of the linear equations of the bicycle
   - en: Fermi problem
     vi: bài toán Fermi
     home: F1
@@ -3573,6 +4206,32 @@ entries:
     home: F1
     source: university textbooks
     note: the factor e^s by which an estimate can be off; hệ số is the word of the textbooks for a multiplying number
+  # F1, chapter 2
+  - en: logarithmic scale
+    vi: thang logarit
+    home: F1
+    source: university textbooks
+    note: a scale on which equal steps are equal ratios
+  - en: Planck units
+    vi: đơn vị Planck
+    home: F1
+    source: university textbooks
+    note: the units of length, time, mass and energy made from G, hbar and c
+  - en: sound level
+    vi: mức cường độ âm
+    home: F1
+    source: GDPT 2018
+    note: Vật lí 11, the lesson on sound; ten times the log of I/I_0, in decibels
+  - en: decibel
+    vi: đêxiben
+    home: F1
+    source: GDPT 2018
+    note: Vật lí 11, the unit dB of the sound level
+  - en: log-log plot
+    vi: đồ thị log-log
+    home: F1
+    source: university textbooks
+    note: a graph with log axes on both sides, on which a power law is a straight line
   # F3, chapter 10
   - en: loop current method
     vi: phương pháp dòng điện vòng
@@ -3599,6 +4258,45 @@ entries:
     home: F3
     source: university textbooks
     note: a support that gives a force in any direction and no torque
+  # F3, chapter 14
+  - en: harmonic amplitude
+    vi: biên độ hoạ âm
+    home: F3
+    source: university textbooks
+    note: the size of one harmonic of a periodic signal; hoạ âm as in M2, also called thành phần điều hoà bậc n in the books of signals
+  - en: square-wave series
+    vi: chuỗi sóng vuông
+    home: F3
+    source: university textbooks
+    note: the Fourier series of a square wave, with the odd harmonics only
+  - en: Gibbs overshoot
+    vi: độ vọt lố Gibbs
+    home: F3
+    source: university textbooks
+    note: the overshoot of a partial sum near a jump, about 9 percent of the jump; vọt lố is the word of the books of signals and control
+  - en: harmonic power
+    vi: công suất hoạ âm
+    home: F3
+    source: university textbooks
+    note: the share of one harmonic in the mean square of a signal
+  - en: "Parseval's identity"
+    vi: đẳng thức Parseval
+    home: F3
+    source: university textbooks
+    note: the mean square of a signal is the sum of the shares of its harmonics
+  - en: orthogonal functions
+    vi: các hàm trực giao
+    home: F3
+    source: university textbooks
+    note: functions whose product has zero integral over one period
+  - en: triangle wave
+    vi: sóng tam giác
+    home: F3
+    source: university textbooks
+  - en: sawtooth wave
+    vi: sóng răng cưa
+    home: F3
+    source: university textbooks
   # F3, chapter 8
   - en: point dipole
     vi: lưỡng cực điểm
@@ -3623,3 +4321,676 @@ entries:
     home: F3
     source: university textbooks
     note: to combine independent uncertainties as the square root of the sum of their squares
+  - en: experimental standard deviation
+    vi: độ lệch chuẩn thực nghiệm
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.2.2
+    note: the standard deviation s(q_k) of a set of readings, with the divisor n - 1
+  - en: experimental standard deviation of the mean
+    vi: độ lệch chuẩn thực nghiệm của giá trị trung bình
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 4.2.3
+    note: s(q̄) = s(q_k)/√n; the text also says độ lệch chuẩn của giá trị trung bình
+  - en: standard error
+    vi: sai số chuẩn
+    home: F2
+    source: university textbooks
+    note: the GUM name is experimental standard deviation of the mean
+  # F2, chapter 4
+  - en: histogram
+    vi: biểu đồ tần số
+    home: F2
+    source: GDPT 2018
+    note: the bars of the counts of readings in bins; Toán 11 has biểu đồ tần số ghép nhóm for grouped data
+  - en: bin
+    vi: khoảng
+    home: F2
+    source: translation of the English term
+    note: one interval of a histogram; Toán 11 (GDPT 2018) calls the class of grouped data a nhóm
+  - en: probability density
+    vi: mật độ xác suất
+    home: F2
+    source: university textbooks
+  - en: Gaussian distribution
+    vi: phân bố Gauss
+    home: F2
+    source: university textbooks
+    note: the same density as the normal distribution, phân bố chuẩn
+  - en: standard normal distribution
+    vi: phân bố chuẩn tắc
+    home: F2
+    source: university textbooks
+    note: the Gaussian with mean 0 and standard deviation 1
+  - en: central limit theorem
+    vi: định lí giới hạn trung tâm
+    home: F2
+    source: university textbooks
+  - en: Poisson distribution
+    vi: phân bố Poisson
+    home: F2
+    source: university textbooks
+  - en: Student t distribution
+    vi: phân bố t Student
+    home: F2
+    source: university textbooks
+    note: the distribution of the mean of a few readings with an estimated standard deviation; phân bố Student is also met
+  - en: heavy tail
+    vi: đuôi nặng
+    home: F2
+    source: translation of the English term
+    note: a distribution whose tails fall more slowly than the Gaussian; short tail is đuôi ngắn
+  - en: normal probability plot
+    vi: đồ thị xác suất chuẩn
+    home: F2
+    source: translation of the English term
+    note: the readings in order against the Gaussian quantiles
+  - en: quantile
+    vi: phân vị
+    home: F2
+    source: university textbooks
+    note: Toán 10 (GDPT 2018) has tứ phân vị for the quartiles
+  - en: skewness
+    vi: độ xiên
+    home: F2
+    source: university textbooks
+    note: the mean of (x - μ)³/σ³; hệ số bất đối xứng is also met
+  - en: full width at half maximum
+    vi: độ rộng toàn phần tại nửa chiều cao đỉnh
+    home: F2
+    source: translation of the English term
+    note: the width of a peak at half its height, 2.355σ for a Gaussian
+  - en: background count
+    vi: số đếm phông
+    home: F2
+    source: university textbooks
+    note: the counts with no source present, from cosmic rays and the rocks and air around
+  - en: count rate
+    vi: tốc độ đếm
+    home: F2
+    source: university textbooks
+  - en: net count rate
+    vi: tốc độ ròng
+    home: F2
+    source: translation of the English term
+    note: the count rate with the background rate subtracted; tốc độ đếm ròng in full
+  - en: dead time
+    vi: thời gian chết
+    home: F2
+    source: university textbooks
+    note: the time after each count in which a counter cannot record another event
+  - en: scintillation
+    vi: sự nhấp nháy
+    home: F2
+    source: university textbooks
+    note: the flash of light that a particle makes in a phosphor such as zinc sulfide
+  # F2, chapter 5
+  - en: input quantity
+    vi: đại lượng đầu vào
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.50
+    note: TCVN 6165 has đại lượng đầu vào trong mô hình đo in full
+  - en: output quantity
+    vi: đại lượng đầu ra
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.51
+    note: TCVN 6165 has đại lượng đầu ra trong mô hình đo in full
+  - en: combined standard uncertainty
+    vi: độ bất định chuẩn tổng hợp
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.31
+    note: TCVN 6165 has độ không đảm bảo đo chuẩn tổng hợp
+  - en: uncertainty budget
+    vi: bảng tổng hợp độ bất định
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.33
+    note: TCVN 6165 has bảng tổng hợp độ không đảm bảo đo
+  - en: uncertainty contribution
+    vi: thành phần độ bất định
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 5.1.3
+    note: the part u_i(y) of the uncertainty of the output that comes from one input
+  - en: relative standard uncertainty
+    vi: độ bất định chuẩn tương đối
+    home: F2
+    source: TCVN 6165:2009 (VIM), 2.32
+    note: TCVN 6165 has độ không đảm bảo đo chuẩn tương đối
+  - en: sensitivity coefficient
+    vi: hệ số độ nhạy
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 5.1.3
+  - en: law of propagation of uncertainty
+    vi: định luật lan truyền độ bất định
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), 5.1.2
+    note: the rule u_c^2(y) = sum of c_i^2 u^2(x_i) for independent inputs; độ bất định as in the other F2 terms
+  - en: correlated input quantities
+    vi: đại lượng đầu vào tương quan
+    home: F2
+    source: university textbooks
+    note: GUM 5.2; input quantities whose estimates share a cause of error; đại lượng đầu vào as in TCVN 6165:2009 (VIM), 2.50
+  - en: estimated covariance
+    vi: hiệp phương sai ước lượng
+    home: F2
+    source: university textbooks
+    note: GUM 5.2.2; u(x_i, x_j), the covariance of the errors of two estimates
+  - en: correlation coefficient
+    vi: hệ số tương quan
+    home: F2
+    source: university textbooks
+    note: GUM 5.2.2; r(x_i, x_j) = u(x_i, x_j)/[u(x_i) u(x_j)]
+  - en: uncertainty matrix
+    vi: ma trận độ bất định
+    home: F2
+    source: university textbooks
+    note: JCGM 102:2011 (GUM Supplement 2); the covariance matrix of the estimates of the inputs; ma trận hiệp phương sai is the general term
+  - en: correction factor
+    vi: hệ số hiệu chính
+    home: F2
+    source: TCVN 9595-3:2013 (GUM), B.2.24
+  - en: cause-and-effect diagram
+    vi: sơ đồ nhân quả
+    home: F2
+    source: university textbooks
+    note: also called sơ đồ xương cá (fishbone diagram) or biểu đồ Ishikawa
+  - en: physical pendulum
+    vi: con lắc vật lí
+    home: F2
+    source: university textbooks
+  - en: absolute gravimeter
+    vi: trọng lực kế tuyệt đối
+    home: F2
+    source: translation of the English term
+    note: measures g from the free fall of a body, with no calibration against another site
+  - en: corner cube
+    vi: gương góc
+    home: F2
+    source: translation of the English term
+    note: three mirrors at right angles that send light back the way it came
+  # F3, chapter 12
+  - en: "Newton's law of cooling"
+    vi: định luật làm nguội Newton
+    home: F3
+    source: university textbooks
+    note: the rate of cooling of a body in proportion to its excess of temperature over its surroundings
+  - en: exponential relaxation
+    vi: hồi phục hàm mũ
+    home: F3
+    source: university textbooks
+    note: the approach of a quantity to a steady value along an exponential with one time constant
+  - en: direction field
+    vi: trường hướng
+    home: F3
+    source: university textbooks
+    note: the short segments with the slope that a first-order equation gives at the points of a grid
+  # A1 chapter 6, sections 01 and 02 and index (part A)
+  - en: parsec
+    vi: parsec
+    home: A1
+    source: university textbooks
+    note: the distance at which 1 au, square to the line of sight, covers one arcsecond; symbol pc
+  - en: light-year
+    vi: năm ánh sáng
+    home: A1
+    source: university textbooks
+    note: the distance that light travels in a vacuum in one Julian year; symbol ly
+  - en: aberration of light
+    vi: quang sai
+    home: A1
+    source: university textbooks
+    note: the shift of a star towards the direction of motion of the observer, at most v/c
+  - en: arcsecond
+    vi: giây cung
+    home: A1
+    source: university textbooks
+  - en: milliarcsecond
+    vi: mili giây cung
+    home: A1
+    source: university textbooks
+    note: a thousandth of an arcsecond; symbol mas
+  # E3, the terms of optics (docs/plan/volumes/E3.md)
+  - en: ray model
+    vi: mô hình tia sáng
+    home: E3
+    source: university textbooks
+  - en: pinhole camera
+    vi: máy ảnh lỗ kim
+    home: E3
+    source: university textbooks
+  - en: light time
+    vi: thời gian truyền sáng
+    home: E3
+    source: university textbooks
+  - en: time-of-flight ranging
+    vi: đo khoảng cách bằng thời gian bay
+    home: E3
+    source: university textbooks
+  - en: wave model
+    vi: mô hình sóng
+    home: E3
+    source: university textbooks
+  - en: irradiance
+    vi: độ rọi năng lượng
+    home: E3
+    source: university textbooks
+  - en: refractive index
+    vi: chiết suất
+    home: E3
+    source: GDPT 2018
+  - en: optical path length
+    vi: quang lộ
+    home: E3
+    source: university textbooks
+  - en: luminous efficacy
+    vi: hiệu suất phát sáng
+    home: E3
+    source: university textbooks
+  - en: square-law detector
+    vi: đầu thu bậc hai
+    home: E3
+    source: university textbooks
+  - en: luminous flux
+    vi: quang thông
+    home: E3
+    source: university textbooks
+  - en: luminous intensity
+    vi: cường độ sáng
+    home: E3
+    source: university textbooks
+  - en: luminous efficiency function
+    vi: hàm hiệu suất sáng
+    home: E3
+    source: university textbooks
+  - en: law of reflection
+    vi: định luật phản xạ ánh sáng
+    home: E3
+    source: GDPT 2018
+  - en: refraction
+    vi: sự khúc xạ ánh sáng
+    home: E3
+    source: GDPT 2018
+  - en: "Snell's law"
+    vi: định luật khúc xạ ánh sáng
+    home: E3
+    source: GDPT 2018
+  - en: principle of least time
+    vi: nguyên lí Fermat
+    home: E3
+    source: university textbooks
+  - en: apparent depth
+    vi: độ sâu biểu kiến
+    home: E3
+    source: university textbooks
+  - en: angle of minimum deviation
+    vi: góc lệch cực tiểu
+    home: E3
+    source: university textbooks
+  - en: total internal reflection
+    vi: phản xạ toàn phần
+    home: E3
+    source: GDPT 2018
+  - en: critical angle
+    vi: góc giới hạn phản xạ toàn phần
+    home: E3
+    source: GDPT 2018
+  - en: optical fibre
+    vi: sợi quang
+    home: E3
+    source: GDPT 2018
+  - en: numerical aperture
+    vi: khẩu độ số
+    home: E3
+    source: university textbooks
+  - en: paraxial approximation
+    vi: gần đúng cận trục
+    home: E3
+    source: university textbooks
+  - en: optical power
+    vi: độ tụ
+    home: E3
+    source: GDPT 2018
+  - en: thin lens equation
+    vi: công thức thấu kính mỏng
+    home: E3
+    source: university textbooks
+  - en: real image
+    vi: ảnh thật
+    home: E3
+    source: GDPT 2018
+  - en: virtual image
+    vi: ảnh ảo
+    home: E3
+    source: GDPT 2018
+  - en: lateral magnification
+    vi: số phóng đại ảnh
+    home: E3
+    source: GDPT 2018
+  - en: ray transfer matrix
+    vi: ma trận truyền tia
+    home: E3
+    source: university textbooks
+  - en: principal planes
+    vi: mặt phẳng chính
+    home: E3
+    source: university textbooks
+  - en: spherical aberration
+    vi: quang sai cầu
+    home: E3
+    source: university textbooks
+  - en: accommodation
+    vi: sự điều tiết của mắt
+    home: E3
+    source: GDPT 2018
+  - en: near point
+    vi: điểm cực cận
+    home: E3
+    source: GDPT 2018
+  - en: angular magnification
+    vi: số bội giác
+    home: E3
+    source: GDPT 2018
+  - en: depth of field
+    vi: độ sâu trường ảnh
+    home: E3
+    source: university textbooks
+  - en: field of view
+    vi: thị trường
+    home: E3
+    source: university textbooks
+  - en: linear polarization
+    vi: phân cực thẳng
+    home: E3
+    source: university textbooks
+  - en: circular polarization
+    vi: phân cực tròn
+    home: E3
+    source: university textbooks
+  - en: elliptical polarization
+    vi: phân cực elip
+    home: E3
+    source: university textbooks
+  - en: unpolarized light
+    vi: ánh sáng không phân cực
+    home: E3
+    source: university textbooks
+  - en: polarizer
+    vi: kính phân cực
+    home: E3
+    source: university textbooks
+  - en: "Malus's law"
+    vi: định luật Malus
+    home: E3
+    source: university textbooks
+  - en: Jones vector
+    vi: vectơ Jones
+    home: E3
+    source: university textbooks
+  - en: Jones matrix
+    vi: ma trận Jones
+    home: E3
+    source: university textbooks
+  - en: birefringence
+    vi: lưỡng chiết
+    home: E3
+    source: university textbooks
+  - en: optic axis
+    vi: quang trục của tinh thể
+    home: E3
+    source: university textbooks
+  - en: s-polarization
+    vi: phân cực s
+    home: E3
+    source: university textbooks
+  - en: p-polarization
+    vi: phân cực p
+    home: E3
+    source: university textbooks
+  - en: Fresnel equations
+    vi: công thức Fresnel
+    home: E3
+    source: university textbooks
+  - en: reflectance
+    vi: độ phản xạ
+    home: E3
+    source: university textbooks
+  - en: transmittance
+    vi: độ truyền qua
+    home: E3
+    source: university textbooks
+  - en: Brewster angle
+    vi: góc Brewster
+    home: E3
+    source: university textbooks
+  - en: two-beam interference
+    vi: giao thoa hai chùm
+    home: E3
+    source: university textbooks
+  - en: fringe visibility
+    vi: độ rõ của vân
+    home: E3
+    source: university textbooks
+  - en: wavefront division
+    vi: chia mặt sóng
+    home: E3
+    source: university textbooks
+  - en: amplitude division
+    vi: chia biên độ
+    home: E3
+    source: university textbooks
+  - en: thin-film interference
+    vi: giao thoa trên bản mỏng
+    home: E3
+    source: university textbooks
+  - en: "Newton's rings"
+    vi: vân tròn Newton
+    home: E3
+    source: university textbooks
+  - en: anti-reflection coating
+    vi: lớp chống phản xạ
+    home: E3
+    source: university textbooks
+  - en: Michelson interferometer
+    vi: giao thoa kế Michelson
+    home: E3
+    source: university textbooks
+  - en: wave train
+    vi: đoàn sóng
+    home: E3
+    source: university textbooks
+  - en: coherence time
+    vi: thời gian kết hợp
+    home: E3
+    source: university textbooks
+  - en: coherence length
+    vi: độ dài kết hợp
+    home: E3
+    source: university textbooks
+  - en: temporal coherence
+    vi: tính kết hợp theo thời gian
+    home: E3
+    source: university textbooks
+  - en: degree of coherence
+    vi: độ kết hợp
+    home: E3
+    source: university textbooks
+  - en: Fourier transform spectroscopy
+    vi: phổ học biến đổi Fourier
+    home: E3
+    source: university textbooks
+  - en: spatial coherence
+    vi: tính kết hợp theo không gian
+    home: E3
+    source: university textbooks
+  - en: Fabry-Pérot interferometer
+    vi: giao thoa kế Fabry-Pérot
+    home: E3
+    source: university textbooks
+  - en: dielectric mirror
+    vi: gương điện môi
+    home: E3
+    source: university textbooks
+  - en: interference filter
+    vi: kính lọc giao thoa
+    home: E3
+    source: university textbooks
+  - en: optical cavity
+    vi: hốc cộng hưởng quang học
+    home: E3
+    source: university textbooks
+  - en: Huygens-Fresnel principle
+    vi: nguyên lí Huygens-Fresnel
+    home: E3
+    source: university textbooks
+  - en: Fresnel number
+    vi: số Fresnel
+    home: E3
+    source: university textbooks
+  - en: Fraunhofer diffraction
+    vi: nhiễu xạ Fraunhofer
+    home: E3
+    source: university textbooks
+  - en: single-slit pattern
+    vi: ảnh nhiễu xạ qua một khe
+    home: E3
+    source: university textbooks
+  - en: "Babinet's principle"
+    vi: nguyên lí Babinet
+    home: E3
+    source: university textbooks
+  - en: Fresnel diffraction
+    vi: nhiễu xạ Fresnel
+    home: E3
+    source: university textbooks
+  - en: Fresnel zone
+    vi: đới Fresnel
+    home: E3
+    source: university textbooks
+  - en: zone plate
+    vi: bản đới Fresnel
+    home: E3
+    source: university textbooks
+  - en: spatial frequency
+    vi: tần số không gian
+    home: E3
+    source: university textbooks
+  - en: Fourier plane
+    vi: mặt phẳng Fourier
+    home: E3
+    source: university textbooks
+  - en: 4f system
+    vi: hệ 4f
+    home: E3
+    source: university textbooks
+  - en: spatial filtering
+    vi: lọc không gian
+    home: E3
+    source: university textbooks
+  - en: Abbe theory of imaging
+    vi: lý thuyết tạo ảnh Abbe
+    home: E3
+    source: university textbooks
+  - en: optical transfer function
+    vi: hàm truyền quang học
+    home: E3
+    source: university textbooks
+  - en: grating equation
+    vi: phương trình cách tử
+    home: E3
+    source: university textbooks
+  - en: diffraction order
+    vi: bậc nhiễu xạ
+    home: E3
+    source: university textbooks
+  - en: angular dispersion
+    vi: độ tán sắc góc
+    home: E3
+    source: university textbooks
+  - en: chromatic resolving power
+    vi: năng suất phân giải của cách tử
+    home: E3
+    source: university textbooks
+  - en: spectrometer calibration
+    vi: hiệu chuẩn máy quang phổ
+    home: E3
+    source: university textbooks
+  - en: Lorentz oscillator model
+    vi: mẫu dao động tử Lorentz
+    home: E3
+    source: university textbooks
+  - en: complex refractive index
+    vi: chiết suất phức
+    home: E3
+    source: university textbooks
+  - en: normal dispersion
+    vi: tán sắc thường
+    home: E3
+    source: university textbooks
+  - en: anomalous dispersion
+    vi: tán sắc dị thường
+    home: E3
+    source: university textbooks
+  - en: Sellmeier equation
+    vi: công thức Sellmeier
+    home: E3
+    source: university textbooks
+  - en: Abbe number
+    vi: số Abbe
+    home: E3
+    source: university textbooks
+  - en: Beer-Lambert law
+    vi: định luật Beer-Lambert
+    home: E3
+    source: university textbooks
+  - en: group index
+    vi: chiết suất nhóm
+    home: E3
+    source: university textbooks
+  - en: plasma frequency
+    vi: tần số plasma
+    home: E3
+    source: university textbooks
+  # F4, chapter 1
+  - en: analytic function
+    vi: hàm giải tích
+    home: F4
+    source: university textbooks
+    note: a complex function with a derivative at every point of a region; also called hàm chỉnh hình, holomorphic function
+  - en: Cauchy-Riemann equations
+    vi: phương trình Cauchy-Riemann
+    home: F4
+    source: university textbooks
+    note: the two conditions on the partial derivatives of the real and imaginary parts of an analytic function
+  - en: harmonic function
+    vi: hàm điều hòa
+    home: F4
+    source: university textbooks
+    note: a function that satisfies the Laplace equation
+  - en: conformal map
+    vi: ánh xạ bảo giác
+    home: F4
+    source: university textbooks
+    note: a map of the plane that keeps the angles between curves
+  - en: branch cut
+    vi: lát cắt
+    home: F4
+    source: university textbooks
+    note: a line in the plane that a many-valued function such as ln z may not cross, so that it has one value at each point
+  - en: branch point
+    vi: điểm rẽ nhánh
+    home: F4
+    source: university textbooks
+    note: a point such as z = 0 for the square root, where the values of a many-valued function meet
+  - en: principal value
+    vi: giá trị chính
+    home: F4
+    source: university textbooks
+    note: the value of a many-valued function such as the logarithm that the branch cut picks
+  - en: complex potential
+    vi: thế phức
+    home: F4
+    source: university textbooks
+    note: the analytic function whose real part is the potential and whose imaginary part is the stream function of a plane field
+  - en: stream function
+    vi: hàm dòng
+    home: F4
+    source: university textbooks
+    note: the function that is constant along the field lines or streamlines of a plane field

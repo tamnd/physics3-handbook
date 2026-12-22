@@ -1,0 +1,7 @@
+# The labels of figs/B1/b1-03-stack.py in Vietnamese.
+'(a)~falling': '(a)~đang rơi'
+'(b)~after the floor': '(b)~sau khi chạm sàn'
+'(c)~after the collision': '(c)~sau va chạm'
+'$v_\mathrm{top}$': '$v_\mathrm{top}$'
+? 'Three frames side by side, each with a large ball on or above a hatched floor and a small ball on top of it. Arrows for the large ball are on its left, and arrows for the small ball on the right. (a) Both balls a little above the floor, each with an arrow labelled v pointing down. (b) The large ball touches the floor, with an arrow labelled e v pointing up; the small ball, a little above it, has an arrow labelled v pointing down. (c) Both balls above the floor; the small ball, higher up, has a long arrow labelled v top pointing up, and the large ball a short arrow pointing up.'
+: 'Ba hình cạnh nhau, mỗi hình có một quả bóng lớn trên hoặc phía trên một mặt sàn có gạch chéo và một quả bóng nhỏ ở trên nó. Các mũi tên của quả bóng lớn ở bên trái nó, và các mũi tên của quả bóng nhỏ ở bên phải. (a) Cả hai quả bóng ở cao hơn mặt sàn một chút, mỗi quả có một mũi tên ghi v hướng xuống. (b) Quả bóng lớn chạm mặt sàn, với một mũi tên ghi e v hướng lên; quả bóng nhỏ, cao hơn nó một chút, có một mũi tên ghi v hướng xuống. (c) Cả hai quả bóng ở trên mặt sàn; quả bóng nhỏ, ở cao hơn, có một mũi tên dài ghi v top hướng lên, và quả bóng lớn có một mũi tên ngắn hướng lên.'

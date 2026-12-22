@@ -1,7 +1,7 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/06-current/07-cur-misconceptions.md
-source_hash: "46dacb37"
+source_hash: "f2df29a2"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,11 +13,11 @@ Dòng điện đi ra khỏi một bóng đèn bằng dòng điện đi vào nó.
 :::
 
 ::: misconception mis:cur-fast-electrons (Các electron chạy rất nhanh quanh mạch)
-Các electron trong một dây đồng trôi với tốc độ chưa tới một milimét mỗi giây (@ex:cur-drift-copper). Bóng đèn sáng ngay lập tức vì dây dẫn chứa đầy electron tự do từ đầu này đến đầu kia, và điện trường đẩy chúng được thiết lập trong toàn mạch với tốc độ gần bằng tốc độ ánh sáng (@fig:cur-speeds). Các electron quả thật chuyển động nhanh, khoảng $\qty{1e6}{m/s}$, nhưng theo các hướng ngẫu nhiên, và chuyển động này không mang điện tích toàn phần nào dọc theo dây (@sec:cur-ohm).
+Trong một dây đồng, các electron trôi với tốc độ chưa tới một milimét mỗi giây (@ex:cur-drift-copper). Bóng đèn sáng ngay lập tức vì dây dẫn chứa đầy electron tự do từ đầu này đến đầu kia, và điện trường đẩy chúng được thiết lập trong toàn mạch với tốc độ gần bằng tốc độ ánh sáng (@fig:cur-speeds). Các electron quả thật chuyển động nhanh, khoảng $\qty{1e6}{m/s}$, nhưng theo các hướng ngẫu nhiên, và chuyển động này không đưa điện tích nào đi dọc theo dây, tính tổng lại (@sec:cur-ohm).
 :::
 
 ::: misconception mis:cur-battery-charge (Pin tích trữ điện tích và nhả nó ra)
-Pin cho năng lượng, không cho điện tích. Với mỗi electron rời cực âm của nó, có một electron đi vào cực dương, nên điện tích toàn phần của nó vẫn bằng không (@sec:cur-emf). Các phản ứng hoá học của nó sinh công $\mathcal{E}$ lên mỗi đơn vị điện tích đi qua nó. Một viên pin đã hết có số electron bằng một viên pin mới; thứ nó mất đi là các hoá chất cho năng lượng. Con số "mA h" trên một viên pin là điện tích có thể đi qua nó trước khi các phản ứng dừng lại.
+Pin cho năng lượng, không cho điện tích. Với mỗi electron rời cực âm của nó, có một electron đi vào cực dương, nên điện tích tổng của nó vẫn bằng không (@sec:cur-emf). Các phản ứng hóa học của nó sinh công $\mathcal{E}$ lên mỗi đơn vị điện tích đi qua nó. Một viên pin đã hết có số electron bằng một viên pin mới; thứ nó mất đi là các hóa chất cho năng lượng. Con số "mA h" trên một viên pin là điện tích có thể đi qua nó trước khi các phản ứng dừng lại.
 :::
 
 ::: misconception mis:cur-constant-current (Pin luôn cho cùng một dòng điện)

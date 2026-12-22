@@ -1,0 +1,16 @@
+term,description,u_uGal,u_nm_s2,comment
+Residual air pressure,drag of the gas left in the vacuum chamber on the falling corner cube,0.1,1,Pressure dependent
+Differential temperature,gas forces on the falling cart from a difference of temperature across the chamber,0.1,1,Temperature and pressure dependent
+Magnetic field gradient,force of a non-uniform magnetic field on the falling cart,0.1,1,Difficult to estimate
+Electrostatics,electric forces between charges on the falling cart and the chamber,0.1,1,Difficult to estimate
+Atraction of apparatus,the gravitational pull of the gravimeter's own mass on the falling corner cube,0.1,1,Fixed bias in instrument design
+Verticality,"tilt of the laser beam from the vertical, so the beam measures g times the cosine of the tilt",0.1,1,"Operator-dependent, always negative"
+Air gap modulation,change of the light path in the air between the chamber and the interferometer as the instrument moves,0.6,6,Set-up dependent
+Laser wavelentgh,"error of the wavelength of the laser, the standard of length",0.1,1,Iodine-stabilized laser
+Corner-cube rotation,rotation of the falling corner cube about a point that is not its optical centre,0.3,3,Can degrade with time
+Coriolis effect,vertical Coriolis acceleration of a corner cube that also moves east or west,0.4,4,strong latitude and set-up dependence
+Floor recoil and tilt,motion and tilt of the floor under the kick of the dropping mechanism,0.1,1,site dependent
+electronic phase shift,delay of the fringe signal in the electronics that changes as the fringe rate rises during the drop,0.6,6,
+Frequency standard,"error of the frequency of the rubidium clock, the standard of time",0.2,2,
+Glass wedges,errors of the light path in the wedged glass windows and beam splitters,0.3,3,
+Difraction limit,"the laser beam is not a plane wave, so its fringes are spaced slightly more than half a wavelength apart",0.2,2,Laser-system dependent

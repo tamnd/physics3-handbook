@@ -2,7 +2,7 @@
 title: Weak, critical and strong damping
 ---
 
-The roots of @eq:dmp-roots give three kinds of motion. They have names, and each one has its uses: a guitar string should ring, a car should not bounce, and a door should close without a slam.
+A guitar string should ring, a car should not bounce, and a door should close without a slam. Each of them needs its own amount of damping. The roots of @eq:dmp-roots give three kinds of motion, and this section names them and finds what each is good for.
 
 ## Three regimes
 
@@ -41,7 +41,7 @@ The motion released from rest at $x_0$ for weak damping ($\gamma = 0.5\,\omega_0
 
 Why does more damping make the return slower? For strong damping the product of the roots is $s_+s_- = \omega_0^2$, by @eq:dmp-characteristic, and $s_- \approx -\gamma$ when $\gamma \gg \omega_0$. So the slow root is
 $$ s_+ \approx -\frac{\omega_0^2}{\gamma} . $$
-The fast exponential dies at once, and the motion creeps home at the rate $\omega_0^2/\gamma$, which falls as the damping grows. At $\gamma = 4\omega_0$ the exact slow root is $-0.268\,\omega_0$, and the rule gives $-0.25\,\omega_0$. The spring pushes the block back with the force $-kx$, and the dashpot lets it move only at the speed $kx/b$. A stronger dashpot is a slower return.
+The fast exponential dies at once, and the motion creeps back at the rate $\omega_0^2/\gamma$, which falls as the damping grows. At $\gamma = 4\omega_0$ the exact slow root is $-0.268\,\omega_0$, and the rule gives $-0.25\,\omega_0$. You can see the reason in the forces. The spring pushes the block back with the force $-kx$, and the dashpot lets it move only at the speed $kx/b$. The stronger the dashpot, the slower the return.
 
 ## The fastest return
 

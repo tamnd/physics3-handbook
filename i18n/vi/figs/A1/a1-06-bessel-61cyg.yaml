@@ -1,0 +1,9 @@
+# The labels of figs/A1/a1-06-bessel-61cyg.py in Vietnamese.
+'Bessel 1838, from a': 'Bessel 1838, từ a'
+'Bessel 1838, from b': 'Bessel 1838, từ b'
+'Bessel 1838, a and b': 'Bessel 1838, a và b'
+'Bessel 1840': 'Bessel 1840'
+'Gaia DR3, 61 Cyg A': 'Gaia DR3, 61 Cyg A'
+'Gaia DR3, 61 Cyg B': 'Gaia DR3, 61 Cyg B'
+'parallax (″)': 'thị sai (″)'
+'A plot of the parallax of 61 Cygni in arcseconds, from 0.22 to 0.42, with one row for each value and a dot with a horizontal error bar. Bessel in 1838: 0.369 plus or minus 0.028 from his star a, 0.261 plus or minus 0.028 from star b, and 0.314 plus or minus 0.020 from the two together. Bessel in 1840: 0.348 plus or minus 0.014. Gaia DR3: 0.286 for star A and 0.286 for star B, with error bars too small to see. A dashed vertical line marks the value of Gaia.': 'Biểu đồ thị sai của 61 Cygni theo giây cung, từ 0,22 đến 0,42, với một hàng cho mỗi giá trị và một chấm có thanh sai số nằm ngang. Bessel năm 1838: 0,369 cộng trừ 0,028 từ sao a của ông, 0,261 cộng trừ 0,028 từ sao b, và 0,314 cộng trừ 0,020 từ cả hai sao. Bessel năm 1840: 0,348 cộng trừ 0,014. Gaia DR3: 0,286 cho sao A và 0,286 cho sao B, với thanh sai số quá nhỏ để nhìn thấy. Một đường đứt nét thẳng đứng đánh dấu giá trị của Gaia.'

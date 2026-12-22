@@ -1,7 +1,7 @@
 ---
 title: Các phương trình Maxwell
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/index.md
-source_hash: "a1c11690"
+source_hash: "8010abfb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ reviewed_by: ""
 Một tụ điện có bản tròn trong khi một dòng điện $I$ nạp cho nó. Một vòng $C$ bao quanh dây dẫn. Hai mặt có $C$ làm bờ. $S_1$ là một đĩa phẳng, và dây đi xuyên qua nó. $S_2$ là một cái túi đi vào khe giữa hai bản, và không có dây nào đi qua nó. Định luật Ampère cho từ trường trên $C$ từ dòng điện qua một mặt có bờ $C$: qua $S_1$ dòng điện là $I$, qua $S_2$ nó bằng không.
 :::
 
-Một dòng điện $I$ chạy trong một dây dẫn và nạp cho một tụ điện. Đặt một vòng $C$ quanh dây, như trong @fig:mxw-opening. Định luật Ampère của Chương 8 nói rằng lưu số của từ trường quanh $C$ bằng $\mu_0$ nhân với dòng điện qua một mặt có bờ là $C$. Định luật không nói mặt nào, vì với một dòng điện không đổi, mọi mặt cho cùng một dòng điện. Ở đây hai mặt cho hai đáp số. Đĩa phẳng $S_1$ bị dây cắt qua, và dòng điện qua nó là $I$. Túi $S_2$ đi qua giữa hai bản, nơi không có điện tích nào chạy, và dòng điện qua nó bằng không. Từ trường trên $C$ không thể bằng cả hai.
+Hãy nối một tụ điện với pin. Trong khi tụ nạp, có dòng điện $I$ chạy trong dây, dù không có điện tích nào đi qua khe giữa hai bản. Đặt một vòng $C$ quanh dây, như trong @fig:mxw-opening. Định luật Ampère của Chương 8 nói rằng lưu số của từ trường quanh $C$ bằng $\mu_0$ nhân với dòng điện qua một mặt có bờ là $C$. Định luật không nói mặt nào, vì khi dòng điện không đổi, mặt nào cũng cho cùng một dòng điện. Nhưng ở đây hai mặt cho hai đáp số. Đĩa phẳng $S_1$ bị dây cắt qua, và dòng điện qua nó là $I$. Túi $S_2$ đi qua giữa hai bản, nơi không có điện tích nào chạy, và dòng điện qua nó bằng không. Từ trường trên $C$ không thể bằng cả hai.
 
-Câu hỏi của chương này là: định luật Ampère sai với một tụ điện đang nạp, vậy chúng ta phải thêm gì? Đáp số là một nguồn mới của từ trường. Giữa hai bản, điện trường tăng trong khi tụ điện nạp, và vào những năm 1860 Maxwell thấy rằng một điện trường biến thiên phải tạo ra một từ trường, như một dòng điện. Với số hạng này, các định luật của điện trường và từ trường ở Chương 1 đến 11 trở thành bốn phương trình, các phương trình Maxwell. Chúng đúng cho mọi trường trong chân không và, với hai trường mới, trong vật chất. Ở chương sau, chúng tiên đoán các sóng truyền với tốc độ ánh sáng.
+Vậy định luật Ampère sai khi tụ điện đang nạp: nó còn thiếu một thứ gì đó. Hãy nhìn vào khe: ở đó không có điện tích nào chuyển động, nhưng điện trường tăng dần khi hai bản tích thêm điện. Vào những năm 1860, Maxwell nhận ra rằng điện trường biến thiên cũng phải sinh ra từ trường, giống như dòng điện. Với nguồn mới này của từ trường, các định luật của điện trường và từ trường ở Chương 1 đến 11 trở thành bốn phương trình, các phương trình Maxwell. Chúng đúng cho mọi trường trong chân không và, với hai trường mới, trong vật chất. Ở chương sau, chúng tiên đoán các sóng truyền với tốc độ ánh sáng.
 
 ## Mục tiêu
 
@@ -45,4 +45,4 @@ Chương này dùng định luật Gauss của Chương 3, điện trường c�
 Một tụ điện có bản tròn bán kính $R$ được nạp bởi một dòng điện $I$ trong một dây thẳng dài. $P_1$ ở giữa hai bản, cách trục một khoảng $R/2$. $P_2$ ở trong mặt phẳng của khe, cách trục $2R$. $P_3$ ở cạnh dây, cách dây $2R$.
 :::
 
-Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. Từ kế có chỉ một từ trường ở $P_1$, nơi không có điện tích nào chạy ở gần không? Từ trường ở $P_2$ lớn hơn, nhỏ hơn hay bằng từ trường ở $P_3$? @sec:mxw-displacement trả lời cả hai câu hỏi.
+Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn. Đặt ở $P_1$, nơi xung quanh không có điện tích nào chạy, từ kế có đo được từ trường không? Từ trường ở $P_2$ lớn hơn, nhỏ hơn hay bằng từ trường ở $P_3$? @sec:mxw-displacement trả lời cả hai câu hỏi.

@@ -1,0 +1,103 @@
+# A1, chapter 5, fig:spc-planck-linear. The power that one square metre of a black body sends out per nanometre,
+# pi B_lambda (eq:spc-planck), from 0 to 2000 nm on linear axes, as the still program
+# figs/A1/a1-05-planck-linear.py with the constants and functions of figs/A1/_a1_05.py. The reader sets the
+# temperature T from 1000 K to 12 000 K. The curve of T moves over the three grey curves of the still (3000, 5800 and
+# 10 000 K); its peak sits at b/T (eq:spc-wien), the shaded area under it stands for sigma T^4 (eq:spc-stefan), and a
+# disc shows the colour of the body (blackbody_colour of _a1_05.py). A cool curve that hugs the axis gets a dashed
+# copy times a power of ten, and the vertical scale grows when the peak no longer fits. The model gives the peak,
+# its height, sigma T^4, the share of it from 400 to 700 nm and the colour. At the start value, 5800 K, the curve is
+# the middle curve of the still.
+inputs:
+  - key: T
+    label:
+      en: "Temperature, <var>T</var> (K)"
+      vi: "Nhiệt độ, <var>T</var> (K)"
+    min: 1000
+    max: 12000
+    step: 1
+    start: 5800
+readout:
+  - key: lam
+    label:
+      en: "Peak, <var>λ</var><sub>max</sub> = <var>b</var>/<var>T</var>"
+      vi: "Đỉnh, <var>λ</var><sub>max</sub> = <var>b</var>/<var>T</var>"
+    unit: "nm"
+    digits: 0
+  - key: pk
+    label:
+      en: "Height of the peak, π<var>B</var><sub><var>λ</var></sub>"
+      vi: "Độ cao của đỉnh, π<var>B</var><sub><var>λ</var></sub>"
+    unit: "MW m⁻² nm⁻¹"
+    digits: 4
+  - key: M
+    label:
+      en: "Power of one square metre, <var>σT</var><sup>4</sup>"
+      vi: "Công suất của một mét vuông, <var>σT</var><sup>4</sup>"
+    unit: "MW/m²"
+    digits: 2
+  - key: vis
+    label:
+      en: "Share from 400 nm to 700 nm"
+      vi: "Phần từ 400 nm đến 700 nm"
+    unit: ""
+    digits: 3
+say:
+  ir:
+    en: "At T = {T_en} K the curve peaks at λmax = b/T = {lam} nm, in the infrared. Across the visible band it rises, so red dominates and the light looks orange or red. One square metre sends out σT⁴ = {M} MW, and a share of {vis} lies between 400 and 700 nm."
+    vi: "Ở T = {T_vi} K, đường cong đạt đỉnh tại λmax = b/T = {lam} nanômét, trong vùng hồng ngoại. Qua vùng nhìn thấy nó đi lên, nên màu đỏ trội hơn và ánh sáng trông có màu cam hoặc đỏ. Mỗi mét vuông phát ra σT⁴ = {M} megaoát, và phần {vis} trong đó nằm giữa 400 và 700 nanômét."
+  vis:
+    en: "At T = {T_en} K the curve peaks at λmax = b/T = {lam} nm, inside the visible band. The curve is nearly flat across the band, and the light looks white. One square metre sends out σT⁴ = {M} MW, and a share of {vis} lies between 400 and 700 nm."
+    vi: "Ở T = {T_vi} K, đường cong đạt đỉnh tại λmax = b/T = {lam} nanômét, trong vùng nhìn thấy. Đường cong gần như phẳng qua vùng này và ánh sáng trông trắng. Mỗi mét vuông phát ra σT⁴ = {M} megaoát, và phần {vis} trong đó nằm giữa 400 và 700 nanômét."
+  uv:
+    en: "At T = {T_en} K the curve peaks at λmax = b/T = {lam} nm, in the ultraviolet. Across the visible band the curve falls, and the light looks bluish. One square metre sends out σT⁴ = {M} MW, and a share of {vis} lies between 400 and 700 nm."
+    vi: "Ở T = {T_vi} K, đường cong đạt đỉnh tại λmax = b/T = {lam} nanômét, trong vùng tử ngoại. Qua vùng nhìn thấy đường cong đi xuống, và ánh sáng trông ngả xanh. Mỗi mét vuông phát ra σT⁴ = {M} megaoát, và phần {vis} trong đó nằm giữa 400 và 700 nanômét."
+checks:
+  # The start value is the middle curve of the still and of the caption of fig:spc-planck-linear: 5800 K peaks at
+  # 500 nm with the height 0.0845 MW m^-2 nm^-1 that the still program asserts. The text before eq:spc-wien: at
+  # 5800 K the curve is nearly flat across the visible band and the light looks white.
+  - in: {}
+    out: {lam: 499.6158543103448, pk: 0.08445304119323518, M: 64.16876943111582, vis: 0.3676585189088389, col: "#FFF1EB", say: vis}
+  # The caption of fig:spc-planck-linear: 3000 K peaks at 966 nm, in the infrared, and the light looks orange.
+  - in: {T: 3000}
+    out: {lam: 965.923985, pk: 0.0031266667779612416, r3000: 1, col: "#FFB96E", say: ir}
+  # The caption of fig:spc-planck-linear and the text before it: 10 000 K peaks at 290 nm with the height 1.287,
+  # (10000/3000)^5 = 412 times the peak of 3000 K; the light looks bluish. The text after eq:spc-wien also gives
+  # 290 nm for 10 000 K.
+  - in: {T: 10000}
+    out: {lam: 289.7771955, pk: 1.2866941473091522, r3000: 411.52263374485574, col: "#CDD9FF", say: uv}
+  # The text after eq:spc-wien: a body at 1000 K peaks at 2.90 micrometres. This is the low end of the slider.
+  - in: {T: 1000}
+    out: {lam: 2897.771955, M: 0.056703744189999995, say: ir}
+  # ex:spc-sun-peak: a peak at 502 nm gives 5.77e3 K. ex:spc-sun-power: sigma (5772 K)^4 = 6.294e7 W/m^2.
+  # exr:spc-stefan-program and its solution: the strips from 400 to 700 nm hold 0.366 of the total at 5772 K.
+  - in: {T: 5772}
+    out: {lam: 502.0394932432432, M: 62.93859246828887, vis: 0.36638340178998735, say: vis}
+  # exr:spc-stefan-program, (c) and (d): at 2800 K the same strips give 0.060 of the total, and the peak of the
+  # filament lies at 1.03 micrometres, in the infrared.
+  - in: {T: 2800}
+    out: {lam: 1034.9185553571428, vis: 0.059572213933124514, say: ir}
+  # chk:spc-blackbody, item 2: a peak at 1.0 micrometre gives 2.9e3 K.
+  - in: {T: 2898}
+    out: {lam: 999.9213095238094, say: ir}
+  # ex:spc-betelgeuse-rigel: Betelgeuse at 3650 K peaks near 0.80 micrometres, in the near infrared; Rigel at
+  # 12 000 K near 0.24 micrometres, in the ultraviolet (also chk:spc-blackbody, item 4: near 240 nm). The text after
+  # eq:spc-stefan: a square metre of Rigel sends out (12000/3650)^4 = 117 times as much, 1175.8/10.064. Rigel is the
+  # high end of the slider.
+  - in: {T: 3650}
+    out: {lam: 793.9101246575342, M: 10.06429120693731, say: ir}
+  - in: {T: 12000}
+    out: {lam: 241.48099625, pk: 3.2017067806323114, M: 1175.8088395238399, col: "#C0D1FF", say: uv}
+  # chk:spc-blackbody, item 3, and the text after eq:spc-stefan: double the temperature, from 3000 K to 6000 K, and
+  # the power per square metre grows 16 times (73.488/4.5930), while the peak halves, from 966 nm to 483 nm.
+  - in: {T: 6000}
+    out: {lam: 482.9619925, M: 73.48805247023999, r3000: 32, say: vis}
+  # The text after fig:spc-sunlight and chk:spc-blackbody, item 5: Wien's law turns the peak of the measured
+  # sunlight at 0.4505 micrometres into 6432 K.
+  - in: {T: 6432}
+    out: {lam: 450.52424673507466, say: vis}
+  # exr:spc-three-curves and its solution: peaks near 320, 480 and 720 nm give 9.1e3, 6.0e3 and 4.0e3 K. A looks
+  # bluish, B white and C reddish or orange, and A sends out (9.1/4.0)^4 = 27 times as much as C (388.85/14.516).
+  - in: {T: 9100}
+    out: {lam: 318.43647857142855, M: 388.8457046383227, say: uv}
+  - in: {T: 4000}
+    out: {lam: 724.44298875, M: 14.516158512639999, say: ir}

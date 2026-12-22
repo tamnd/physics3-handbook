@@ -2,7 +2,7 @@
 title: Circuits of resistors
 ---
 
-A torch has one cell and one lamp. A car, a phone and a house have many sources and many loads, joined by wires into a network. In this section the wires have no resistance, each source is an emf with an internal resistance, and each load is a resistor. Two rules then give every current in the network. Gustav Kirchhoff stated them in 1845, when he was a student in Königsberg [@kirchhoff1845].
+Switch on a second lamp at home, and the first stays as bright as it was. But put two lamps one after the other across one cell, and both are dim. The same parts, joined in another way, carry other currents. A torch has one cell and one lamp. A car, a phone and a house have many sources and many loads, joined by wires into a network. In this section the wires have no resistance, each source is an emf with an internal resistance, and each load is a resistor. Two rules then give every current in the network. Gustav Kirchhoff stated them in 1845, when he was a student in Königsberg [@kirchhoff1845].
 
 ## The two rules of Kirchhoff
 

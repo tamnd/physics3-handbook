@@ -24,7 +24,7 @@ reviewed_by: ""
 
 ::: answer chk:bsv-parallel-wires
 1. $F/L = \mu_0 I^2/(2\pi d) = \qty{2.0e-3}{N/m}$. Chúng hút nhau.
-2. Cả hai lực đều tăng gấp đôi. Chúng là một cặp lực theo định luật thứ ba của Newton, nên chúng luôn bằng nhau và ngược chiều.
+2. Cả hai lực đều tăng gấp đôi. Chúng là một cặp lực theo định luật 3 Newton, nên chúng luôn bằng nhau và ngược chiều.
 3. Hướng về phía dây. Cạnh gần, ở khoảng cách $a$, có dòng điện cùng chiều với dây và bị hút với lực $\mu_0 I^2 a/(2\pi a)$. Cạnh xa, ở $2a$, có dòng điện ngược chiều và bị đẩy ra với lực bằng một nửa lực đó. Các lực lên hai cạnh còn lại triệt tiêu nhau. Lực hút tổng là $\mu_0 I^2/(4\pi)$.
 4. Không. Nó là một số đo được, bằng $1{,}00000000055$ lần giá trị đó, với độ bất định cỡ một phần $10^{10}$. Điện tích nguyên tố $e$ là chính xác.
 :::
@@ -39,7 +39,7 @@ reviewed_by: ""
 ::: answer chk:bsv-differential
 1. $\nabla\times\mathbf{F} = (0, 0, -1)$. Bánh xe quay theo chiều kim đồng hồ, khi nhìn từ phía $+z$.
 2. Không. Đive của nó là $2B_0/L$, không bằng không.
-3. Có. Lưu số quanh mỗi đường tròn khác không, nên theo định lý Stokes rôta khác không ở đâu đó bên trong mỗi đường tròn. Nó có thể chỉ khác không trên trục, như với một dây dài.
+3. Có. Lưu số quanh mỗi đường tròn khác không, nên theo định lí Stokes rôta khác không ở đâu đó bên trong mỗi đường tròn. Nó có thể chỉ khác không trên trục, như với một dây dài.
 4. Các đường sức không thể kết thúc. Mỗi đường đi ra khỏi đầu bắc của ống dây phải quay trở lại, và bên ngoài ống dây là đường duy nhất để trở về đầu nam.
 :::
 

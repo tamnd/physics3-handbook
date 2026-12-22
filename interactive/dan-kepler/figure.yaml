@@ -1,0 +1,63 @@
+# F1, chapter 4, fig:dan-kepler. The periods of the eight planets and of the four large moons of Jupiter against the
+# sizes of their orbits (data/F1/nasa-planets), on log-log axes as figs/F1/f1-04-kepler.py, with the two lines of the
+# fits. The reader sets the size a of an orbit through lg(a/1 au) and the centre, the Sun or Jupiter. A ring moves
+# along a line of slope 3/2, T proportional to a^(3/2) (eq:dan-kepler), with the year of the Earth round the Sun and
+# 32.36 times that constant round Jupiter. At the start values, the Earth round the Sun, the graph is the still
+# picture with the ring on the Earth.
+inputs:
+  - key: e
+    label:
+      en: "Size of the orbit, lg(<var>a</var>/1 au)"
+      vi: "Kích thước quỹ đạo, lg(<var>a</var>/1 au)"
+    min: -3.15
+    max: 1.8
+    step: 0.01
+    start: 0
+  - key: c
+    label:
+      en: "Centre: 0 the Sun, 1 Jupiter"
+      vi: "Tâm: 0 Mặt Trời, 1 Sao Mộc"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: a
+    label:
+      en: "size of the orbit, <var>a</var>"
+      vi: "kích thước quỹ đạo, <var>a</var>"
+    unit: {en: "million km", vi: "triệu km"}
+    digits: 3
+  - key: T
+    label:
+      en: "period, <var>T</var>"
+      vi: "chu kì, <var>T</var>"
+    unit: {en: "days", vi: "ngày"}
+    digits: 2
+  - key: ty
+    label:
+      en: "period in years of the Earth"
+      vi: "chu kì theo năm của Trái Đất"
+    unit: ""
+    digits: 3
+say:
+  sun:
+    en: "Round the Sun, an orbit of {a} million km takes {T} days. An orbit 4 times larger takes 8 times longer, since T grows as a to the power 3/2."
+    vi: "Quanh Mặt Trời, một quỹ đạo {a} triệu kilômét mất {T} ngày. Một quỹ đạo lớn gấp 4 lần mất thời gian dài gấp 8 lần, vì T tăng theo a mũ 3/2."
+  jupiter:
+    en: "Round Jupiter, an orbit of {a} million km takes {T} days, {ratio} times longer than round the Sun. The Sun has {mass} times the mass of Jupiter."
+    vi: "Quanh Sao Mộc, một quỹ đạo {a} triệu kilômét mất {T} ngày, dài gấp {ratio} lần so với quanh Mặt Trời. Mặt Trời có khối lượng gấp {mass} lần Sao Mộc."
+checks:
+  # The start values: the Earth round the Sun, 365.2 days at 1 au
+  - in: {}
+    out: {a: 149.5978707, T: 365.192203032156, ty: 0.9999786501428148, say: sun}
+  # chk:dan-orbits, item 1: Mars at 1.52 times the distance of the Earth has the year 1.52^(3/2) = 1.87 Earth years
+  - in: {e: 0.18184358794477254}
+    out: {a: 227.388763464, T: 684.3635627645397, ty: 1.8739418476575567, say: sun}
+  # sec The test on the planets: the fits have the slopes 1.498 and 1.5002, and T/a^(3/2) of the moons is 32.36 times
+  # that of the Earth, so the Sun has 32.36^2 = 1047 times the mass of Jupiter. Io, at 421800 km, has 1.769 days.
+  - in: {e: -2.549818836642211, c: 1}
+    out: {a: 0.42180000000000006, T: 1.7695544249935895, ty: 0.004845439279829106, say: jupiter}
+  # Neptune, at 4.515e9 km: the law of the Earth gives 60600 days, near the 59800 days of the data
+  - in: {e: 1.4797323426038458}
+    out: {a: 4515, T: 60550.817442969215, ty: 165.80180022718844, say: sun}

@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-02-top-speed.py in Vietnamese.
+'uphill': 'lên dốc'
+'downhill': 'xuống dốc'
+'Bolt': 'Bolt'
+? 'A graph of the top speed in metres per second, from 4 to 14, against the mean force over the contact divided by the weight, from 1.4 to 2.8. Two straight rising lines: the lower for a contact length of 1.0 metre, the upper, steeper, for 1.2 metres. Two dashed level lines mark 6.2 and 11.1 metres per second. Two black dots lie near the lower line, at 1.76 and 7.1, labelled uphill, and at 2.30 and 10.0, labelled downhill. A dot on the upper line at 2.25 and 12.35 is labelled Bolt.'
+: 'Một đồ thị của tốc độ cao nhất tính bằng mét trên giây, từ 4 tới 14, theo lực trung bình trong pha tiếp xúc chia cho trọng lượng, từ 1,4 tới 2,8. Hai đường thẳng đi lên: đường dưới cho độ dài tiếp xúc 1,0 mét, đường trên, dốc hơn, cho 1,2 mét. Hai đường nằm ngang nét đứt đánh dấu 6,2 và 11,1 mét trên giây. Hai chấm đen nằm gần đường dưới, ở 1,76 và 7,1, ghi lên dốc, và ở 2,30 và 10,0, ghi xuống dốc. Một chấm trên đường trên ở 2,25 và 12,35 ghi Bolt.'

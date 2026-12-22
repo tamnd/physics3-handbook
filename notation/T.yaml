@@ -1,0 +1,223 @@
+# The notation of shelf T, Thermal and statistical physics (docs/content-format.md, section 1, and docs/plan/40-the-chapter.md).
+#
+# Each symbol has the fields of notation/M.yaml and notation/F.yaml: latex, macro, meaning (in the words of the name of
+# its entry in quantities.yaml), concept (an id of concepts/T.yaml, or ""), volume (the volume and the chapter folder
+# where the symbol is first used) and local (true when the meaning holds only in that chapter).
+#
+# The source of the T1 entries is the notation table of docs/plan/volumes/T1.md, section 1. The symbols of each chapter
+# come in the pull request of the chapter. T is the thermodynamic temperature in the whole shelf; a period, which M1
+# writes T, is tau or words in T1. p is a pressure; the momentum of a molecule is m v_x.
+
+conventions:
+  - Every temperature in a formula is the thermodynamic temperature T in kelvins. The Celsius temperature theta, in degrees Celsius, is only for readings and for the scales of T1 chapter 1, with theta = T - 273.15 K.
+  - Heat Q and work W count positive when the energy goes into the system, so the first law is Delta U = Q + W.
+  - Numbers use SI units with a space between the number and the unit. A constant comes from constants.yaml.
+  - Readings that a lab did not measure are marked as simulated readings, in the text and in the caption.
+
+symbols:
+  # T1 Thermal Physics, chapter 1
+  - latex: 'T'
+    macro: ""
+    meaning: thermodynamic temperature
+    concept: temperature
+    volume: T1/01-temperature
+    local: false
+  - latex: '\theta'
+    macro: ""
+    meaning: Celsius temperature
+    concept: ""
+    volume: T1/01-temperature
+    local: false
+  - latex: 'p'
+    macro: ""
+    meaning: pressure
+    concept: ""
+    volume: T1/01-temperature
+    local: false
+  - latex: 'V'
+    macro: ""
+    meaning: volume
+    concept: ""
+    volume: T1/01-temperature
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: time constant
+    concept: ""
+    volume: T1/01-temperature
+    local: false
+  - latex: 'X'
+    macro: ""
+    meaning: thermometric property, as a number in its own unit
+    concept: thermometric-property
+    volume: T1/01-temperature
+    local: true
+  - latex: 'X_0'
+    macro: ""
+    meaning: value of a thermometric property in melting ice
+    concept: thermometric-property
+    volume: T1/01-temperature
+    local: true
+  - latex: 'X_{100}'
+    macro: ""
+    meaning: value of a thermometric property in boiling water
+    concept: thermometric-property
+    volume: T1/01-temperature
+    local: true
+  - latex: '\theta_X'
+    macro: ""
+    meaning: reading on the two-point scale of a thermometric property
+    concept: temperature-scale
+    volume: T1/01-temperature
+    local: true
+  - latex: 'R'
+    macro: ""
+    meaning: resistance of a sensor
+    concept: ""
+    volume: T1/01-temperature
+    local: true
+  - latex: 'A'
+    macro: ""
+    meaning: first coefficient of the curve of a platinum sensor
+    concept: ""
+    volume: T1/01-temperature
+    local: true
+  - latex: 'B'
+    macro: ""
+    meaning: second coefficient of the curve of a platinum sensor
+    concept: ""
+    volume: T1/01-temperature
+    local: true
+  - latex: 'T^*'
+    macro: ""
+    meaning: reading of a constant-volume gas thermometer
+    concept: constant-volume-gas-thermometer
+    volume: T1/01-temperature
+    local: true
+  - latex: 'p_\mathrm{tp}'
+    macro: ""
+    meaning: pressure of a gas thermometer at the triple point of water
+    concept: constant-volume-gas-thermometer
+    volume: T1/01-temperature
+    local: true
+  - latex: 'T_\mathrm{tp}'
+    macro: ""
+    meaning: temperature of the triple point of water
+    concept: ""
+    volume: T1/01-temperature
+    local: false
+  - latex: '\theta_0'
+    macro: ""
+    meaning: Celsius temperature where the line of a gas meets zero pressure
+    concept: absolute-zero
+    volume: T1/01-temperature
+    local: true
+  - latex: 'k_\mathrm{B}'
+    macro: ""
+    meaning: Boltzmann constant
+    concept: ""
+    volume: T1/01-temperature
+    local: false
+  # T1 Thermal Physics, chapter 2
+  - latex: 'n'
+    macro: ""
+    meaning: amount of substance
+    concept: amount-of-substance
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'N'
+    macro: ""
+    meaning: number of molecules
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'N_\mathrm{A}'
+    macro: ""
+    meaning: Avogadro constant
+    concept: amount-of-substance
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'M'
+    macro: ""
+    meaning: molar mass
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'm'
+    macro: ""
+    meaning: mass of a molecule
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'R'
+    macro: ""
+    meaning: molar gas constant
+    concept: ideal-gas-law
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: '\rho'
+    macro: ""
+    meaning: density, mass per unit volume
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'L'
+    macro: ""
+    meaning: side of a cubic box
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'v_x'
+    macro: ""
+    meaning: component of the velocity of a molecule along x
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: '\overline{v^2}'
+    macro: ""
+    meaning: mean of the square of the speed of the molecules
+    concept: kinetic-theory-of-gases
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'v_\mathrm{rms}'
+    macro: ""
+    meaning: root-mean-square speed of the molecules
+    concept: rms-speed
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'p_i'
+    macro: ""
+    meaning: partial pressure of gas i of a mixture
+    concept: partial-pressure
+    volume: T1/02-the-ideal-gas
+    local: false
+  - latex: 'x_i'
+    macro: ""
+    meaning: mole fraction of gas i of a mixture
+    concept: partial-pressure
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'Z'
+    macro: ""
+    meaning: compressibility factor of a gas
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'B'
+    macro: ""
+    meaning: second virial coefficient of a gas
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'V_\mathrm{s}'
+    macro: ""
+    meaning: reading of the scale of a syringe
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true
+  - latex: 'V_\mathrm{d}'
+    macro: ""
+    meaning: hidden volume of the bottle and the tube of a syringe
+    concept: ""
+    volume: T1/02-the-ideal-gas
+    local: true

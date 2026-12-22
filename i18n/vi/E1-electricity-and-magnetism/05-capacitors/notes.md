@@ -14,7 +14,7 @@ Benjamin Franklin nghiên cứu chiếc bình ở Philadelphia, và nhận thấ
 
 Trong những năm 1840, William Thomson, về sau là Lord Kelvin, khi ấy mới ngoài hai mươi tuổi, tìm ra phương pháp ảnh điện. Ông dùng nó cho một điện tích ở gần một mặt phẳng và ở gần một quả cầu, và về sau cho hai quả cầu tích điện, một bài toán mà Poisson đã giải năm 1812 bằng những chuỗi dài.
 
-Faraday đặt tên cho các khái niệm của @sec:cap-dielectrics. Trong bài báo năm 1838 về các thí nghiệm với cánh kiến, thủy tinh và lưu huỳnh, ông dùng từ *dielectric* (điện môi) cho chất mà lực điện tác dụng xuyên qua, và gọi $\kappa$ là khả năng cảm ứng riêng [@faraday1838]. Phần lớn các nhà vật lí thời ông coi lực giữa các điện tích là tác dụng từ xa. Faraday cho rằng chất cách điện tham gia vào tác dụng đó: các hạt của nó bị phân cực, mỗi hạt truyền tác dụng sang hạt bên cạnh, và vì vậy chất làm thay đổi lực. Ý tưởng về một môi trường truyền tác dụng này phát triển thành điện trường của Maxwell, Chương 12.
+Faraday đặt tên cho các khái niệm của @sec:cap-dielectrics. Trong bài báo năm 1838 về các thí nghiệm với sen-lắc, thủy tinh và lưu huỳnh, ông dùng từ *dielectric* (điện môi) cho chất mà lực điện tác dụng xuyên qua, và gọi $\kappa$ là khả năng cảm ứng riêng [@faraday1838]. Phần lớn các nhà vật lí thời ông coi lực giữa các điện tích là tác dụng từ xa. Faraday cho rằng chất cách điện tham gia vào tác dụng đó: các hạt của nó bị phân cực, mỗi hạt truyền tác dụng sang hạt bên cạnh, và vì vậy chất làm thay đổi lực. Ý tưởng về một môi trường truyền tác dụng này phát triển thành điện trường của Maxwell, Chương 12.
 
 ## Ứng dụng ngày nay
 
@@ -32,7 +32,7 @@ Purcell và Morin dành trọn một chương cho vật dẫn và tụ điện, 
 - Phương pháp ảnh điện cho điện trường phía trên một mặt phẳng, và không nói điều gì đúng về không gian phía dưới nó. Ảnh có phải là một điện tích thật không? Nó thật hơn hay kém thật hơn một đường sức điện?
 - Một nguồn điện trong mạch đẩy điện tích qua dây dẫn, nhưng không có điện tích nào đi qua khe hở của một tụ điện. Vậy làm sao dòng điện trong dây đi vào một bản lại bằng dòng điện trong dây đi ra từ bản kia?
 - Năng lượng của tụ điện có thể viết theo điện tích và hiệu điện thế, $\tfrac12 QV$, hoặc theo điện trường trong khe hở, $\tfrac12\varepsilon_0E^2$ nhân với thể tích. Cả hai cho cùng một số. Năng lượng nằm trong các điện tích hay trong điện trường? Có thí nghiệm nào phân biệt được không?
-- Nước có $\kappa$ lớn, và muối tan trong nước. Những tính chất nào khác của nước có thể đến từ các phân tử phân cực của nó?
+- Nước có $\kappa$ lớn, và muối tan trong nước. Những tính chất nào khác của nước có thể là do các phân tử phân cực của nó?
 
 ## Đi tiếp đến đâu
 

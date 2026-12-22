@@ -2,7 +2,7 @@
 title: Forces in circular motion
 ---
 
-A body that moves on a circle at a constant speed is not in equilibrium. Its velocity turns all the time, so it has an acceleration, and Newton's second law says that a net force must cause it. This section asks which of the forces of this chapter gives that net force. It is friction for a car on a flat road and the normal force on a banked road. It is a tension for a ball on a string, and the weight at the top of a loop.
+Swing a soft ball on a string in a circle at a steady speed. You must pull on the string all the time, although the ball goes no faster and no slower. The ball is not in equilibrium. Its velocity turns all the time, so it has an acceleration, and Newton's second law says that a net force must cause it. This section asks which of the forces of this chapter gives that net force. For the ball it is the tension of the string. For a car on a flat road it is friction, and a banked road adds a part of the normal force. At the top of a loop the weight takes its share.
 
 ## The net force toward the centre
 

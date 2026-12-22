@@ -1,0 +1,11 @@
+key: schott2014nbk7
+type: report
+authors: [SCHOTT AG]
+title: "SCHOTT N-BK 7: optical glass data sheet"
+publisher: SCHOTT AG, Mainz
+year: 2014
+number: page 13 of the optical glass data sheets of 2017-01-20
+url: https://refractiveindex.info/download/data/2017/schott_2017-01-20.pdf
+accessed: 2026-12-23
+open: true
+note: The data sheet of the borosilicate crown glass N-BK7. It gives n_d = 1.51680, the Abbe number 64.17, the indices at the main spectral lines and the Sellmeier coefficients, with wavelengths in air. The data set refractive-index of E3 takes the formula through the refractiveindex.info database.

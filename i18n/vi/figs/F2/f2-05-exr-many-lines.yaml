@@ -1,0 +1,12 @@
+# The labels of figs/F2/f2-05-exr-many-lines.py in Vietnamese.
+'$\text{the class of the tape}$': '$\text{cấp của thước dây}$'
+'$\text{the reading at the top}$': '$\text{số đọc ở đầu trên}$'
+'$\text{the reading at the bottom}$': '$\text{số đọc ở đầu dưới}$'
+'$\text{the temperature of the tape}$': '$\text{nhiệt độ của thước dây}$'
+'$\text{the clock}$': '$\text{đồng hồ}$'
+'$\text{the sampling}$': '$\text{việc lấy mẫu}$'
+'$\text{the scatter of the runs}$': '$\text{độ phân tán của các lần chạy}$'
+'$\text{the mass of the thread}$': '$\text{khối lượng của sợi chỉ}$'
+'$\text{the damping}$': '$\text{sự tắt dần}$'
+'$\text{the tides}$': '$\text{thủy triều}$'
+'Ten horizontal bars on an axis of contribution to g in metres per second squared, from 0 to 0.004. From the top: the class of the tape, the reading at the top and the reading at the bottom, each reaching 0.0035; the temperature of the tape, the clock, the sampling, the scatter of the runs and the mass of the thread, all shorter than 0.0013; the damping and the tides, with no visible bar. Below the bars the student has written u_c = 0.0064.': 'Mười cột nằm ngang trên một trục thành phần của g tính bằng mét trên giây bình phương, từ 0 đến 0,004. Từ trên xuống: cấp của thước dây, số đọc ở đầu trên và số đọc ở đầu dưới, mỗi cột dài tới 0,0035; nhiệt độ của thước dây, đồng hồ, việc lấy mẫu, độ phân tán của các lần chạy và khối lượng của sợi chỉ, tất cả ngắn hơn 0,0013; sự tắt dần và thủy triều, không có cột nhìn thấy được. Bên dưới các cột, học sinh đã viết u_c = 0,0064.'

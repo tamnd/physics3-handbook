@@ -1,0 +1,10 @@
+# The labels of figs/F1/f1-02-opening.py in Vietnamese.
+'proton': 'proton'
+'atom': 'nguyên tử'
+'cell': 'tế bào'
+'you': 'bạn'
+'Earth': 'Trái Đất'
+'Sun': 'Mặt Trời'
+'Milky Way': 'Dải Ngân Hà'
+'observable universe': 'vũ trụ quan sát được'
+'A horizontal log axis of lengths in metres, with a tick at each power of ten and the numbers 10 to the minus 15, minus 10, minus 5, 0, 5, 10, 15, 20 and 25 below it. Eight dots on the axis carry stems up to small pictures with names: a proton of three dots near 10 to the minus 15, an atom with an orbit near 10 to the minus 10, a cell with a nucleus near 10 to the minus 5, a person in the accent colour near 1, the Earth near 10 to the 7, the Sun with rays near 10 to the 9, on a higher stem, a spiral galaxy marked Milky Way near 10 to the 21, and a dotted circle marked observable universe near 10 to the 27, on a higher stem.': 'Một trục logarit nằm ngang của độ dài tính bằng mét, có một vạch ở mỗi lũy thừa của mười và các số 10 mũ trừ 15, trừ 10, trừ 5, 0, 5, 10, 15, 20 và 25 ở dưới. Tám chấm trên trục có các thân đi lên tới các hình nhỏ có tên: một proton gồm ba chấm gần 10 mũ trừ 15, một nguyên tử có quỹ đạo gần 10 mũ trừ 10, một tế bào có nhân gần 10 mũ trừ 5, một người màu nhấn gần 1, Trái Đất gần 10 mũ 7, Mặt Trời có các tia gần 10 mũ 9, trên một thân cao hơn, một thiên hà xoắn ốc ghi Dải Ngân Hà gần 10 mũ 21, và một vòng tròn chấm ghi vũ trụ quan sát được gần 10 mũ 27, trên một thân cao hơn.'

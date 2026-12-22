@@ -1,0 +1,63 @@
+# F1, chapter 4, fig:dan-water-waves. The speed of waves on water deeper than half a wavelength against the
+# wavelength, eq:dan-water, on log-log axes as figs/F1/f1-04-water-waves.py. The reader sets the wavelength lambda
+# through lg(lambda/1 m), from 1 mm to 100 m. A ring moves on the curve, two dots move on the dashed lines of the two
+# terms, and a bar shows how v^2 splits into the gravity term and the ripple term: the two terms trade places at the
+# lowest point. At the start value, lambda = 1 m, the graph is the still picture with the ring at 1 m.
+inputs:
+  - key: e
+    label:
+      en: "Wavelength, lg(<var>λ</var>/1 m)"
+      vi: "Bước sóng, lg(<var>λ</var>/1 m)"
+    min: -3
+    max: 2
+    step: 0.01
+    start: 0
+readout:
+  - key: v
+    label:
+      en: "speed, <var>v</var>"
+      vi: "tốc độ, <var>v</var>"
+    unit: "m/s"
+    digits: 3
+  - key: vg
+    label:
+      en: "gravity term, √(<var>gλ</var>/(2π))"
+      vi: "số hạng trọng lực, √(<var>gλ</var>/(2π))"
+    unit: "m/s"
+    digits: 3
+  - key: vr
+    label:
+      en: "ripple term, √(2π<var>γ</var><sub>s</sub>/(<var>ρλ</var>))"
+      vi: "số hạng gợn sóng, √(2π<var>γ</var><sub>s</sub>/(<var>ρλ</var>))"
+    unit: "m/s"
+    digits: 3
+  - key: pg
+    label:
+      en: "share of the gravity term in <var>v</var><sup>2</sup>"
+      vi: "phần của số hạng trọng lực trong <var>v</var><sup>2</sup>"
+    unit: "%"
+    digits: 0
+say:
+  gravity:
+    en: "A gravity wave: the term of g gives {pg} % of v squared. Longer waves move faster, as the square root of the wavelength."
+    vi: "Một sóng trọng lực: số hạng của g cho {pg} % của v bình phương. Các sóng dài hơn chạy nhanh hơn, theo căn bậc hai của bước sóng."
+  ripple:
+    en: "A ripple: surface tension gives the larger part of v squared, and the term of g only {pg} %. Shorter ripples move faster, as one over the square root of the wavelength."
+    vi: "Một gợn sóng: sức căng mặt ngoài cho phần lớn hơn của v bình phương, và số hạng của g chỉ {pg} %. Các gợn sóng ngắn hơn chạy nhanh hơn, theo một chia cho căn bậc hai của bước sóng."
+  equal:
+    en: "The lowest point: the two terms are equal, and each gives half of v squared. Here the ripple term and the gravity term trade places."
+    vi: "Điểm thấp nhất: hai số hạng bằng nhau, và mỗi số hạng cho một nửa của v bình phương. Ở đây số hạng gợn sóng và số hạng trọng lực đổi chỗ cho nhau."
+checks:
+  # The start value, the wavelength of 1 m: a gravity wave at 1.25 m/s
+  - in: {}
+    out: {v: 1.2494939596603134, vg: 1.2493105389262253, vr: 0.021408702797545233, pg: 99.97064295190006, say: gravity}
+  # ex:dan-ocean-wave: v(100 m) = 0.399 x 31.3 = 12.5 m/s; the ripple term adds less than one part in a million
+  - in: {e: 2}
+    out: {v: 12.49310557269645, vg: 12.493105389262253, vr: 0.0021408702797545234, pg: 99.99999706343318, say: gravity}
+  # sec Where the two kinds meet, ex:dan-ripples: the two terms are equal at lambda = 2 pi sqrt(gamma_s/(rho g)) = 17.1 mm,
+  # the lowest point of the curve, v = 0.231 m/s, each term giving half of v^2
+  - in: {e: -1.7660800504176863}
+    out: {v: 0.23128388629436605, vg: 0.16354240437792464, vr: 0.16354240437792464, pg: 49.99999999999999, say: equal}
+  # The left end, 1 mm: a ripple
+  - in: {e: -3}
+    out: {v: 0.6781543572788523, vg: 0.03950666807859321, vr: 0.6770026258986158, pg: 0.3393780063909649, say: ripple}

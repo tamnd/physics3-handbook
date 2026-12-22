@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-07-random-walk.py in Vietnamese.
+'start': 'xuất phát'
+'end': 'kết thúc'
+'A tangled path of 400 short steps of the same length, each in a random direction, starting at a dot in the middle. The path wanders back over itself many times and ends close to a dashed circle around the start of radius square root of N times the step, 20 steps. The circle is far smaller than the 400 steps laid end to end.': 'Một đường đi rối gồm 400 bước ngắn dài bằng nhau, mỗi bước theo một hướng ngẫu nhiên, bắt đầu từ một chấm ở giữa. Đường đi nhiều lần quay lại đè lên chính nó và kết thúc gần một đường tròn nét đứt quanh điểm xuất phát. Bán kính đường tròn bằng căn bậc hai của N nhân độ dài một bước, tức 20 bước. Đường tròn này nhỏ hơn rất nhiều so với 400 bước nối liền thành một đường thẳng.'

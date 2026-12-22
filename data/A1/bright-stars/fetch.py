@@ -14,6 +14,12 @@ Each row has the number in the catalogue (HR), the Bayer name, the proper name, 
 of J2000 in degrees, the proper motion in arcseconds per year (in right ascension times cos(dec), and in
 declination), the V magnitude and the colour B-V.
 
+A second extract, extract/lab-fields.csv (A1 chapter 4, lab, part D), keeps every star of the catalogue to V magnitude
+6.5 in three fields of the lab "how dark is your sky?": Orion (right ascension 70 to 98 degrees, declination -14 to
++14), the Little Dipper (declination +65 or more) and the Southern Cross (right ascension 175 to 200 degrees,
+declination -66 to -54). It keeps the stars of a pair as the catalogue gives them, one row each. Each row has the field,
+the HR, the Bayer name, the right ascension and declination of J2000 in degrees and the V magnitude.
+
 Run: python fetch.py  (standard library only). The cache is $XDG_CACHE_HOME/physics3/bright-stars.
 """
 import csv
@@ -27,6 +33,13 @@ URL = "https://heasarc.gsfc.nasa.gov/FTP/heasarc/dbase/tdat_files/heasarc_bsc5p.
 HERE = os.path.dirname(os.path.abspath(__file__))
 RAW = os.path.join(os.environ.get("XDG_CACHE_HOME", os.path.expanduser("~/.cache")), "physics3", "bright-stars")
 OUT = os.path.join(HERE, "extract", "bright-stars.csv")
+
+# A1 chapter 4, lab (part D): the fields of the star counts, to V = 6.5.
+LAB_OUT = os.path.join(HERE, "extract", "lab-fields.csv")
+LAB_VMAX = 6.5
+LAB_FIELDS = {"orion": lambda ra, dec: 70 <= ra <= 98 and -14 <= dec <= 14,
+              "umi": lambda ra, dec: dec >= 65,
+              "crux": lambda ra, dec: 175 <= ra <= 200 and -66 <= dec <= -54}
 
 VMAX = 2.1
 EXTRA = {"4656", "7228"}
@@ -49,7 +62,7 @@ NAMES = {
 def fetch() -> list[dict]:
     path = os.path.join(RAW, "heasarc_bsc5p.tdat.gz")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as f:
             f.write(r.read())
     text = gzip.open(path, "rt", encoding="utf-8").read()
@@ -63,6 +76,38 @@ def fetch() -> list[dict]:
 def bayer(alt: str) -> str:
     """'9Alp CMa' -> 'Alp CMa': the Bayer name without the Flamsteed number."""
     return alt.lstrip("0123456789").strip()
+
+
+def lab_fields(stars: dict):
+    """A1 chapter 4, lab (part D): write extract/lab-fields.csv and check its line of SHA256SUMS."""
+    rows = []
+    for field, inside in LAB_FIELDS.items():
+        part = []
+        for h, r in stars.items():
+            if not r["vmag"] or float(r["vmag"]) > LAB_VMAX:
+                continue
+            ra, dec = float(r["ra"]), float(r["dec"])
+            if inside(ra, dec):
+                part.append((field, h, bayer(r["alt_name"]), f"{ra:.4f}", f"{dec:.4f}", f"{float(r['vmag']):.2f}"))
+        rows += sorted(part, key=lambda t: (float(t[5]), int(t[1])))
+    with open(LAB_OUT, "w", newline="") as f:
+        f.write("# Bright Star Catalogue, 5th revised edition (Hoffleit and Warren 1991; HEASARC bsc5p),"
+                " by data/A1/bright-stars/fetch.py; the fields of the lab of A1 chapter 4 to V = 6.5, J2000\n")
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(["field", "hr", "bayer", "ra_deg", "dec_deg", "vmag"])
+        w.writerows(rows)
+    digest = hashlib.sha256(open(LAB_OUT, "rb").read()).hexdigest()
+    sums = os.path.join(HERE, "SHA256SUMS")
+    lines = open(sums).read().splitlines()
+    old = [ln.split()[0] for ln in lines if ln.endswith("extract/lab-fields.csv")]
+    if old:
+        print("the lab fields are as before" if old[0] == digest else
+              f"the lab fields changed: SHA-256 {digest}, before {old[0]}; check the catalogue")
+    else:
+        with open(sums, "a") as f:
+            f.write(f"{digest}  extract/lab-fields.csv\n")
+    for field in LAB_FIELDS:
+        print(f"{field}: {sum(r[0] == field for r in rows)} stars to V = {LAB_VMAX}")
 
 
 def main():
@@ -98,6 +143,7 @@ def main():
         with open(sums, "w") as f:
             f.write(f"{digest}  extract/bright-stars.csv\n")
     print(f"{len(rows)} stars, from {rows[0][2]} (V = {rows[0][7]}) to {rows[-1][2]} (V = {rows[-1][7]})")
+    lab_fields(stars)
 
 
 if __name__ == "__main__":

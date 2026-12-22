@@ -5,22 +5,145 @@
 # These are the first core concepts of the shelf. A volume adds the rest in a pull request before its chapters start.
 
 # T1 Thermal Physics
+# Chapter 1, 01-temperature
+- id: thermal-equilibrium
+  term:
+    en: thermal equilibrium
+    vi: cân bằng nhiệt
+  home: T1/01-temperature/01-tem-equilibrium
+  prerequisites: []
+- id: zeroth-law
+  term:
+    en: zeroth law
+  forms:
+    en: [zeroth law of thermodynamics]
+  home: T1/01-temperature/02-tem-zeroth-law
+  prerequisites: [thermal-equilibrium]
 - id: temperature
   term:
     en: temperature
     vi: nhiệt độ
   forms:
     en: [temperatures]
-  home: T1/01-temperature
+  home: T1/01-temperature/02-tem-zeroth-law
+  prerequisites: [thermal-equilibrium, zeroth-law]
+- id: thermometric-property
+  term:
+    en: thermometric property
+  forms:
+    en: [thermometric properties]
+  home: T1/01-temperature/03-tem-thermometers
+  prerequisites: [temperature]
+- id: temperature-scale
+  term:
+    en: temperature scale
+    vi: thang nhiệt độ
+  forms:
+    en: [temperature scales]
+  home: T1/01-temperature/03-tem-thermometers
+  prerequisites: [thermometric-property]
+- id: constant-volume-gas-thermometer
+  term:
+    en: constant-volume gas thermometer
+    vi: nhiệt kế khí đẳng tích
+  forms:
+    en: [constant-volume gas thermometers, gas thermometer]
+  home: T1/01-temperature/04-tem-gas-thermometer
+  prerequisites: [temperature-scale]
+- id: ideal-gas-temperature-scale
+  term:
+    en: ideal-gas temperature scale
+    vi: thang nhiệt độ khí lí tưởng
+  forms:
+    en: [ideal-gas scale]
+  home: T1/01-temperature/04-tem-gas-thermometer
+  prerequisites: [constant-volume-gas-thermometer]
+- id: absolute-zero
+  term:
+    en: absolute zero
+    vi: độ không tuyệt đối
+  home: T1/01-temperature/05-tem-absolute-zero
+  prerequisites: [ideal-gas-temperature-scale]
+- id: international-temperature-scale
+  term:
+    en: International Temperature Scale
+    vi: Thang nhiệt độ quốc tế
+  forms:
+    en: [ITS-90]
+  home: T1/01-temperature/05-tem-absolute-zero
+  prerequisites: [ideal-gas-temperature-scale]
+# Chapter 2, 02-the-ideal-gas
+- id: pressure
+  term:
+    en: pressure
+    vi: áp suất
+  home: T1/02-the-ideal-gas/01-gas-laws
+  prerequisites: [force]
+- id: amount-of-substance
+  term:
+    en: amount of substance
+    vi: lượng chất
+  home: T1/02-the-ideal-gas/02-gas-ideal-law
   prerequisites: []
+- id: equation-of-state
+  term:
+    en: equation of state
+    vi: phương trình trạng thái
+  forms:
+    en: [equations of state]
+  home: T1/02-the-ideal-gas/01-gas-laws
+  prerequisites: [temperature, pressure]
+- id: boyles-law
+  term:
+    en: "Boyle's law"
+    vi: định luật Boyle
+  home: T1/02-the-ideal-gas/01-gas-laws
+  prerequisites: [pressure]
+- id: charles-law
+  term:
+    en: "Charles's law"
+    vi: định luật Charles
+  home: T1/02-the-ideal-gas/01-gas-laws
+  prerequisites: [temperature]
 - id: ideal-gas
   term:
     en: ideal gas
     vi: khí lí tưởng
   forms:
     en: [ideal gases]
-  home: T1/02-the-ideal-gas
+  home: T1/02-the-ideal-gas/02-gas-ideal-law
   prerequisites: [temperature]
+- id: ideal-gas-law
+  term:
+    en: ideal gas law
+    vi: định luật khí lí tưởng
+  forms:
+    en: [ideal-gas law]
+  home: T1/02-the-ideal-gas/02-gas-ideal-law
+  prerequisites: [ideal-gas, amount-of-substance, equation-of-state]
+- id: kinetic-theory-of-gases
+  term:
+    en: kinetic theory of gases
+    vi: thuyết động học chất khí
+  forms:
+    en: [kinetic theory]
+  home: T1/02-the-ideal-gas/03-gas-kinetic-pressure
+  prerequisites: [ideal-gas, momentum, kinetic-energy]
+- id: rms-speed
+  term:
+    en: root-mean-square speed
+  forms:
+    en: [rms speed]
+  home: T1/02-the-ideal-gas/04-gas-kinetic-temperature
+  prerequisites: [kinetic-theory-of-gases]
+- id: partial-pressure
+  term:
+    en: partial pressure
+  forms:
+    en: [partial pressures]
+  home: T1/02-the-ideal-gas/05-gas-mixtures
+  prerequisites: [pressure, ideal-gas-law]
+# Chapter 3, 03-heat-and-work
 - id: internal-energy
   term:
     en: internal energy
@@ -33,6 +156,45 @@
     vi: nhiệt lượng
   home: T1/03-heat-and-work
   prerequisites: [internal-energy, work]
+- id: first-law-of-thermodynamics
+  term:
+    en: first law of thermodynamics
+  home: T1/03-heat-and-work
+  prerequisites: [internal-energy, heat, work]
+- id: function-of-state
+  term:
+    en: function of state
+  forms:
+    en: [functions of state, state function]
+  home: T1/03-heat-and-work
+  prerequisites: [internal-energy]
+- id: quasi-static-process
+  term:
+    en: quasi-static process
+  forms:
+    en: [quasi-static processes]
+  home: T1/03-heat-and-work
+  prerequisites: [thermal-equilibrium]
+- id: isothermal-process
+  term:
+    en: isothermal process
+  forms:
+    en: [isothermal processes]
+  home: T1/03-heat-and-work
+  prerequisites: [quasi-static-process, temperature]
+- id: adiabatic-process
+  term:
+    en: adiabatic process
+  forms:
+    en: [adiabatic processes]
+  home: T1/03-heat-and-work
+  prerequisites: [quasi-static-process, heat]
+- id: mechanical-equivalent-of-heat
+  term:
+    en: mechanical equivalent of heat
+  home: T1/03-heat-and-work
+  prerequisites: [heat, work]
+# Chapter 4, 04-heat-capacity-and-latent-heat
 - id: heat-capacity
   term:
     en: heat capacity
@@ -41,8 +203,412 @@
     en: [heat capacities]
   home: T1/04-heat-capacity-and-latent-heat
   prerequisites: [heat, temperature]
+- id: specific-heat-capacity
+  term:
+    en: specific heat capacity
+  forms:
+    en: [specific heat capacities]
+  home: T1/04-heat-capacity-and-latent-heat
+  prerequisites: [heat-capacity]
+- id: molar-heat-capacity
+  term:
+    en: molar heat capacity
+  forms:
+    en: [molar heat capacities]
+  home: T1/04-heat-capacity-and-latent-heat
+  prerequisites: [heat-capacity, amount-of-substance]
+- id: calorimetry
+  term:
+    en: calorimetry
+  home: T1/04-heat-capacity-and-latent-heat
+  prerequisites: [heat-capacity]
+- id: enthalpy
+  term:
+    en: enthalpy
+  home: T1/04-heat-capacity-and-latent-heat
+  prerequisites: [internal-energy, pressure]
+- id: heat-capacity-ratio
+  term:
+    en: heat capacity ratio
+  forms:
+    en: [ratio of the heat capacities]
+  home: T1/04-heat-capacity-and-latent-heat
+  prerequisites: [heat-capacity]
+- id: latent-heat
+  term:
+    en: latent heat
+  forms:
+    en: [latent heats]
+  home: T1/04-heat-capacity-and-latent-heat
+  prerequisites: [heat]
+# Chapter 5, 05-heat-transfer
+- id: thermal-conduction
+  term:
+    en: thermal conduction
+  forms:
+    en: [conduction of heat]
+  home: T1/05-heat-transfer
+  prerequisites: [heat]
+- id: thermal-conductivity
+  term:
+    en: thermal conductivity
+  forms:
+    en: [thermal conductivities]
+  home: T1/05-heat-transfer
+  prerequisites: [thermal-conduction]
+- id: fouriers-law
+  term:
+    en: "Fourier's law"
+  forms:
+    en: ["Fourier's law of conduction"]
+  home: T1/05-heat-transfer
+  prerequisites: [thermal-conductivity]
+- id: thermal-resistance
+  term:
+    en: thermal resistance
+  forms:
+    en: [thermal resistances]
+  home: T1/05-heat-transfer
+  prerequisites: [fouriers-law]
+- id: convection
+  term:
+    en: convection
+  home: T1/05-heat-transfer
+  prerequisites: [heat]
+- id: heat-transfer-coefficient
+  term:
+    en: heat transfer coefficient
+  forms:
+    en: [heat transfer coefficients]
+  home: T1/05-heat-transfer
+  prerequisites: [convection]
+- id: thermal-radiation
+  term:
+    en: thermal radiation
+  home: T1/05-heat-transfer
+  prerequisites: [heat, temperature]
+- id: heat-equation
+  term:
+    en: heat equation
+  home: T1/05-heat-transfer
+  prerequisites: [fouriers-law, heat-capacity]
+# Chapter 6, 06-engines
+- id: heat-reservoir
+  term:
+    en: heat reservoir
+  forms:
+    en: [heat reservoirs]
+  home: T1/06-engines
+  prerequisites: [temperature, heat]
+- id: heat-engine
+  term:
+    en: heat engine
+  forms:
+    en: [heat engines]
+  home: T1/06-engines
+  prerequisites: [heat, work]
+- id: thermodynamic-cycle
+  term:
+    en: thermodynamic cycle
+  forms:
+    en: [thermodynamic cycles]
+  home: T1/06-engines
+  prerequisites: [function-of-state]
+- id: thermal-efficiency
+  term:
+    en: thermal efficiency
+  forms:
+    en: [efficiency of an engine]
+  home: T1/06-engines
+  prerequisites: [heat-engine]
+- id: otto-cycle
+  term:
+    en: Otto cycle
+  home: T1/06-engines
+  prerequisites: [thermodynamic-cycle, adiabatic-process]
+- id: stirling-cycle
+  term:
+    en: Stirling cycle
+  home: T1/06-engines
+  prerequisites: [thermodynamic-cycle, isothermal-process]
+- id: carnot-cycle
+  term:
+    en: Carnot cycle
+  forms:
+    en: [Carnot cycles]
+  home: T1/06-engines
+  prerequisites: [thermodynamic-cycle, isothermal-process, adiabatic-process]
+- id: carnot-efficiency
+  term:
+    en: Carnot efficiency
+  home: T1/06-engines
+  prerequisites: [carnot-cycle, thermal-efficiency]
+# Chapter 7, 07-the-second-law
+- id: reversible-process
+  term:
+    en: reversible process
+  forms:
+    en: [reversible processes]
+  home: T1/07-the-second-law
+  prerequisites: [quasi-static-process]
+- id: irreversible-process
+  term:
+    en: irreversible process
+  forms:
+    en: [irreversible processes]
+  home: T1/07-the-second-law
+  prerequisites: [reversible-process]
+- id: second-law-of-thermodynamics
+  term:
+    en: second law of thermodynamics
+  forms:
+    en: [second law]
+  home: T1/07-the-second-law
+  prerequisites: [heat-engine]
+- id: kelvin-statement
+  term:
+    en: Kelvin statement
+  forms:
+    en: [Kelvin statement of the second law]
+  home: T1/07-the-second-law
+  prerequisites: [second-law-of-thermodynamics, heat-reservoir]
+- id: clausius-statement
+  term:
+    en: Clausius statement
+  forms:
+    en: [Clausius statement of the second law]
+  home: T1/07-the-second-law
+  prerequisites: [second-law-of-thermodynamics]
+- id: carnot-theorem
+  term:
+    en: "Carnot's theorem"
+  home: T1/07-the-second-law
+  prerequisites: [carnot-efficiency, second-law-of-thermodynamics]
+- id: thermodynamic-temperature
+  term:
+    en: thermodynamic temperature
+  forms:
+    en: [thermodynamic temperature scale]
+  home: T1/07-the-second-law
+  prerequisites: [carnot-theorem, temperature]
+# Chapter 8, 08-entropy
 - id: entropy
   term:
     en: entropy
   home: T1/08-entropy
   prerequisites: [heat, temperature]
+- id: clausius-inequality
+  term:
+    en: Clausius inequality
+  home: T1/08-entropy
+  prerequisites: [carnot-theorem]
+- id: principle-of-entropy-increase
+  term:
+    en: principle of entropy increase
+  home: T1/08-entropy
+  prerequisites: [entropy, irreversible-process]
+- id: ts-diagram
+  term:
+    en: temperature-entropy diagram
+  forms:
+    en: [T-S diagram]
+  home: T1/08-entropy
+  prerequisites: [entropy]
+- id: caratheodory-principle
+  term:
+    en: "Carathéodory's principle"
+  home: T1/08-entropy
+  prerequisites: [adiabatic-process, entropy]
+- id: arrow-of-time
+  term:
+    en: arrow of time
+  home: T1/08-entropy
+  prerequisites: [principle-of-entropy-increase]
+# Chapter 9, 09-fridges-and-heat-pumps
+- id: refrigerator
+  term:
+    en: refrigerator
+  forms:
+    en: [refrigerators, fridge]
+  home: T1/09-fridges-and-heat-pumps
+  prerequisites: [heat-engine]
+- id: heat-pump
+  term:
+    en: heat pump
+  forms:
+    en: [heat pumps]
+  home: T1/09-fridges-and-heat-pumps
+  prerequisites: [refrigerator]
+- id: vapour-compression-cycle
+  term:
+    en: vapour-compression cycle
+  home: T1/09-fridges-and-heat-pumps
+  prerequisites: [refrigerator, latent-heat]
+# Chapter 10, 10-free-energies
+- id: available-work
+  term:
+    en: available work
+  home: T1/10-free-energies
+  prerequisites: [entropy]
+- id: helmholtz-free-energy
+  term:
+    en: Helmholtz free energy
+  forms:
+    en: [Helmholtz energy]
+  home: T1/10-free-energies
+  prerequisites: [internal-energy, entropy]
+- id: gibbs-free-energy
+  term:
+    en: Gibbs free energy
+  forms:
+    en: [Gibbs energy]
+  home: T1/10-free-energies
+  prerequisites: [enthalpy, entropy]
+- id: thermodynamic-potential
+  term:
+    en: thermodynamic potential
+  forms:
+    en: [thermodynamic potentials]
+  home: T1/10-free-energies
+  prerequisites: [helmholtz-free-energy, gibbs-free-energy]
+# Chapter 11, 11-maxwell-relations
+- id: maxwell-relations
+  term:
+    en: Maxwell relations
+  forms:
+    en: [Maxwell relation]
+  home: T1/11-maxwell-relations
+  prerequisites: [thermodynamic-potential]
+- id: volume-expansivity
+  term:
+    en: volume expansivity
+  forms:
+    en: [coefficient of volume expansion]
+  home: T1/11-maxwell-relations
+  prerequisites: [temperature]
+- id: isothermal-compressibility
+  term:
+    en: isothermal compressibility
+  home: T1/11-maxwell-relations
+  prerequisites: [pressure]
+- id: entropic-elasticity
+  term:
+    en: entropic elasticity
+  home: T1/11-maxwell-relations
+  prerequisites: [entropy, helmholtz-free-energy]
+# Chapter 12, 12-phase-equilibria
+- id: phase
+  term:
+    en: phase
+  forms:
+    en: [phases]
+  home: T1/12-phase-equilibria
+  prerequisites: [thermal-equilibrium]
+- id: phase-diagram
+  term:
+    en: phase diagram
+  forms:
+    en: [phase diagrams]
+  home: T1/12-phase-equilibria
+  prerequisites: [phase, pressure, temperature]
+- id: triple-point
+  term:
+    en: triple point
+  forms:
+    en: [triple points]
+  home: T1/12-phase-equilibria
+  prerequisites: [phase-diagram]
+- id: critical-point
+  term:
+    en: critical point
+  forms:
+    en: [critical points]
+  home: T1/12-phase-equilibria
+  prerequisites: [phase-diagram]
+- id: chemical-potential
+  term:
+    en: chemical potential
+  forms:
+    en: [chemical potentials]
+  home: T1/12-phase-equilibria
+  prerequisites: [gibbs-free-energy]
+- id: phase-equilibrium
+  term:
+    en: phase equilibrium
+  home: T1/12-phase-equilibria
+  prerequisites: [chemical-potential, phase]
+- id: clausius-clapeyron-equation
+  term:
+    en: Clausius-Clapeyron equation
+  home: T1/12-phase-equilibria
+  prerequisites: [phase-equilibrium, latent-heat]
+# Chapter 13, 13-real-gases
+- id: virial-expansion
+  term:
+    en: virial expansion
+  home: T1/13-real-gases
+  prerequisites: [ideal-gas-law]
+- id: compressibility-factor
+  term:
+    en: compressibility factor
+  home: T1/13-real-gases
+  prerequisites: [ideal-gas-law]
+- id: van-der-waals-equation
+  term:
+    en: van der Waals equation
+  home: T1/13-real-gases
+  prerequisites: [equation-of-state]
+- id: maxwell-construction
+  term:
+    en: Maxwell construction
+  home: T1/13-real-gases
+  prerequisites: [van-der-waals-equation, gibbs-free-energy]
+- id: law-of-corresponding-states
+  term:
+    en: law of corresponding states
+  home: T1/13-real-gases
+  prerequisites: [critical-point, van-der-waals-equation]
+- id: joule-thomson-effect
+  term:
+    en: Joule-Thomson effect
+  home: T1/13-real-gases
+  prerequisites: [enthalpy]
+- id: inversion-temperature
+  term:
+    en: inversion temperature
+  home: T1/13-real-gases
+  prerequisites: [joule-thomson-effect]
+# Chapter 14, 14-statistics
+- id: microstate
+  term:
+    en: microstate
+  forms:
+    en: [microstates]
+  home: T1/14-statistics
+  prerequisites: []
+- id: macrostate
+  term:
+    en: macrostate
+  forms:
+    en: [macrostates]
+  home: T1/14-statistics
+  prerequisites: [microstate]
+- id: multiplicity
+  term:
+    en: multiplicity
+  home: T1/14-statistics
+  prerequisites: [microstate, macrostate]
+- id: boltzmann-entropy
+  term:
+    en: Boltzmann entropy
+  forms:
+    en: ["Boltzmann's entropy formula"]
+  home: T1/14-statistics
+  prerequisites: [multiplicity, entropy]
+- id: maxwell-boltzmann-distribution
+  term:
+    en: Maxwell-Boltzmann distribution
+  forms:
+    en: [Maxwell distribution]
+  home: T1/14-statistics
+  prerequisites: [kinetic-theory-of-gases]

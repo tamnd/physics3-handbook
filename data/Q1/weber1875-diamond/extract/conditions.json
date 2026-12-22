@@ -1,0 +1,21 @@
+{
+  "source": "Einstein 1907, Ann. Phys. 327, 180-190, table on page 190 (doi:10.1002/andp.19063270110), from the measurements of H. F. Weber 1875 (doi:10.1002/andp.18752300307)",
+  "substance": "diamond",
+  "quantity": "heat capacity of one gram-atom (12 g) at the temperature T",
+  "einstein_lambda_um": 11.0,
+  "einstein_beta_s_K": 4.86e-11,
+  "einstein_beta_nu_K": 1325,
+  "einstein_3R_cal": 5.94,
+  "einstein_fit_point": {
+    "T_K": 331.3,
+    "c_cal_mol_K": 1.838
+  },
+  "calorie_J": 4.184,
+  "columns": {
+    "T_K": "absolute temperature, as printed",
+    "c_cal_mol_K": "heat capacity in cal/(mol K), as printed",
+    "x_einstein": "T/(beta nu), as printed",
+    "C_J_mol_K": "c times 4.184, in J/(mol K)"
+  },
+  "rows": 12
+}

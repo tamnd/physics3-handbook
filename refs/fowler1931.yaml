@@ -1,0 +1,12 @@
+key: fowler1931
+type: article
+authors: [R. H. Fowler]
+title: "The Analysis of Photoelectric Sensitivity Curves for Clean Metals at Various Temperatures"
+journal: Physical Review
+volume: 38
+number: 1
+year: 1931
+pages: 45-56
+doi: 10.1103/PhysRev.38.45
+open: false
+note: Fowler counts the electrons of a metal at the temperature T that a photon can lift over the surface barrier, and gives the shape of the photocurrent near the threshold. A fit of this shape gives the work function without the rounding by the temperature.

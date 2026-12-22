@@ -1,17 +1,17 @@
 ---
 title: Lực trong chuyển động tròn
 source: content/M1-mechanics/04-everyday-forces/07-forces-in-circles.md
-source_hash: "63729648"
+source_hash: "37f4f4e1"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
-Một vật chuyển động trên đường tròn với tốc độ không đổi thì không ở trạng thái cân bằng. Vận tốc của nó luôn đổi hướng, nên nó có gia tốc, và định luật 2 Newton nói rằng phải có một hợp lực gây ra gia tốc đó. Mục này hỏi lực nào trong các lực của chương này cho hợp lực đó. Với ô tô trên đường phẳng, đó là lực ma sát. Trên đường nghiêng, đó là phản lực pháp tuyến. Với quả bóng buộc vào sợi dây, đó là lực căng. Ở đỉnh một vòng nhào lộn, đó là trọng lượng.
+Buộc một quả bóng mềm vào sợi dây rồi quay nó đều theo một vòng tròn. Tay bạn phải kéo dây liên tục, dù quả bóng không nhanh lên cũng không chậm lại. Quả bóng không ở trạng thái cân bằng. Vận tốc của nó đổi hướng liên tục, nên nó có gia tốc, và định luật 2 Newton nói rằng phải có hợp lực gây ra gia tốc đó. Mục này tìm xem lực nào trong chương đóng vai trò hợp lực ấy. Với quả bóng, đó là lực căng của dây. Với ô tô trên đường phẳng, đó là lực ma sát; trên đường nghiêng, có thêm một phần của phản lực pháp tuyến. Ở đỉnh vòng nhào lộn, trọng lượng cũng góp phần.
 
 ## Hợp lực hướng vào tâm
 
 Trong @sec:circular-motion bạn đã tìm gia tốc của một vật chuyển động với tốc độ $v$ trên đường tròn bán kính $r$. Gia tốc này hướng vào tâm đường tròn và có độ lớn $a = v^2/r$. Khi đó định luật 2 Newton cho độ lớn của hợp lực tác dụng lên vật:
-$$ F_\text{net} = \frac{mv^2}{r}, \qquad \text{toward the centre}. $$ {#eq:centripetal-force}
+$$ F_\text{net} = \frac{mv^2}{r}, \qquad \text{hướng vào tâm}. $$ {#eq:centripetal-force}
 Hợp lực giữ một vật trên đường tròn là **lực hướng tâm**. Cái tên này nói lực hướng về đâu, không nói lực đó là gì. Nó không phải một loại lực mới, và không bao giờ được vẽ thêm thành một mũi tên riêng trên giản đồ lực. Bạn vẽ các lực thật (trọng lượng, phản lực pháp tuyến, lực ma sát, lực căng), rồi hỏi lực nào, hay thành phần nào của chúng, hướng vào tâm. Tổng của chúng phải bằng $mv^2/r$.
 
 Với một vật chuyển động trên đường tròn nằm ngang, phương pháp vẫn là phương pháp của Chương 3, với một trục hướng vào tâm, dọc theo gia tốc, và một trục hướng lên. Theo trục hướng vào tâm, tổng các thành phần bằng $mv^2/r$. Theo trục thẳng đứng, tổng các thành phần bằng không, vì vật không đi lên hay đi xuống.

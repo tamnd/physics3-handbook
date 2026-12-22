@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-04-resolution-bands.py in Vietnamese.
+'Hubble': 'Hubble'
+'JWST': 'JWST'
+'Herschel': 'Herschel'
+'ALMA': 'ALMA'
+'FAST': 'FAST'
+'A graph of the smallest angle a telescope can split, in arcseconds, from 0.003 to 3000 on a log scale, against the wavelength from 100 nanometres to 1 metre on a log scale. Three parallel straight lines rise to the right: an aperture of 2.4 metres (solid), 500 metres (dashed) and 16 kilometres (dotted). Five points: Hubble at 500 nanometres, 0.05 arcseconds, on the solid line; JWST at 2 micrometres, 0.08 arcseconds, a little above Hubble; Herschel at 250 micrometres, 18 arcseconds; ALMA at 1 millimetre over 16 kilometres, 0.016 arcseconds, on the dotted line; and FAST at 21 centimetres, 1.8 arcminutes, on the dashed line, about 2000 times the angle of Hubble although its dish is 200 times as wide.': 'Đồ thị của góc nhỏ nhất mà một kính thiên văn phân giải được, tính bằng giây cung, từ 0,003 đến 3000 trên thang lôgarit, theo bước sóng từ 100 nanômét đến 1 mét trên thang lôgarit. Ba đường thẳng song song đi lên về bên phải: khẩu độ 2,4 mét (nét liền), 500 mét (nét đứt) và 16 kilômét (nét chấm). Năm điểm: Hubble ở 500 nanômét, 0,05 giây cung, trên đường nét liền; JWST ở 2 micrômét, 0,08 giây cung, cao hơn Hubble một chút; Herschel ở 250 micrômét, 18 giây cung; ALMA ở 1 milimét trên 16 kilômét, 0,016 giây cung, trên đường nét chấm; và FAST ở 21 xentimét, 1,8 phút cung, trên đường nét đứt, khoảng 2000 lần góc của Hubble dù chảo của nó rộng gấp 200 lần.'

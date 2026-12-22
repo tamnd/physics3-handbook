@@ -68,7 +68,7 @@ def fetch():
     os.makedirs(RAW, exist_ok=True)
     path = os.path.join(RAW, "harrison2013.pdf")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-data-fetch"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
             f.write(r.read())
     # The repository stamps the date of the download on a cover page, so the hash of the PDF changes from one

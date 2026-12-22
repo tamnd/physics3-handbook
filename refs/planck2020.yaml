@@ -1,0 +1,11 @@
+key: planck2020
+type: article
+authors: [Planck Collaboration, N. Aghanim, Y. Akrami]
+title: "Planck 2018 results. VI. Cosmological parameters"
+journal: Astronomy & Astrophysics
+volume: 641
+year: 2020
+pages: A6
+doi: 10.1051/0004-6361/201833910
+open: true
+note: The parameters of the standard model of cosmology from the Planck satellite. F1 takes from it the age of the universe, 13.787 ± 0.020 billion years (Table 2, the column TT,TE,EE+lowE+lensing+BAO).

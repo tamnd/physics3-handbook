@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-05-lab-lamps.py in Vietnamese.
+'(a) sodium street lamps': '(a) đèn đường natri'
+'low pressure': 'áp suất thấp'
+'high pressure (model)': 'áp suất cao (mô hình)'
+'(b) white LED': '(b) LED trắng'
+'(c) blue sky': '(c) bầu trời xanh'
+'Three simulated spectra, not measurements, each against the wavelength from 400 to 700 nm with a colour strip from violet to red along the bottom. Top: a low-pressure sodium lamp gives one narrow line at 589 nm; a high-pressure sodium lamp, dashed, gives a broad hump from about 570 to 610 nm with a dip in the middle at 589 nm between two peaks near 584 and 596 nm, the red one higher, and small lines near 569 and 616 nm. Middle: a white LED gives a narrow blue peak at 452 nm and a broad yellow band. Bottom: the blue sky gives a continuous spectrum, highest near 450 nm and falling to the red, with dark dips marked F at 486, b at 517, D at 589 and C at 656 nm.': 'Ba phổ mô phỏng, không phải số đo, mỗi phổ theo bước sóng từ 400 đến 700 nm, với một dải màu từ tím đến đỏ dọc theo trục dưới. Trên: một đèn natri áp suất thấp cho một vạch hẹp tại 589 nm; một đèn natri áp suất cao, nét đứt, cho một bướu rộng từ khoảng 570 đến 610 nm với một chỗ lõm ở giữa tại 589 nm, giữa hai đỉnh gần 584 và 596 nm, đỉnh đỏ cao hơn, và các vạch nhỏ gần 569 và 616 nm. Giữa: một LED trắng cho một đỉnh lam hẹp tại 452 nm và một dải vàng rộng. Dưới: bầu trời xanh cho một phổ liên tục, cao nhất gần 450 nm và giảm dần về phía đỏ, với các chỗ lõm tối ghi F tại 486, b tại 517, D tại 589 và C tại 656 nm.'

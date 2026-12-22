@@ -1,0 +1,9 @@
+# The labels of figs/B1/b1-04-food-climb.py in Vietnamese.
+'apple': 'táo'
+'banana': 'chuối'
+'rice, cooked': 'cơm'
+'egg': 'trứng'
+'almonds': 'hạnh nhân'
+'butter': 'bơ'
+? 'A horizontal bar chart of the energy in 100 grams of six foods, in kilojoules, from 0 to 3000. From the top: apple 200, banana 371, cooked rice 544, egg 599, almonds 2420 and butter 3000. At the end of each bar is the height a person of 60 kilograms could climb with it at an efficiency of 0.25: 85, 158, 231, 254, 1028 and 1274 metres.'
+: 'Một biểu đồ thanh nằm ngang của năng lượng trong 100 gam của sáu món ăn, tính bằng kilôjun, từ 0 tới 3000. Từ trên xuống: táo 200, chuối 371, cơm 544, trứng 599, hạnh nhân 2420 và bơ 3000. Ở cuối mỗi thanh là độ cao mà một người 60 kilôgam có thể leo với năng lượng đó ở hiệu suất 0,25: 85, 158, 231, 254, 1028 và 1274 mét.'

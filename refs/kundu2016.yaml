@@ -1,0 +1,11 @@
+key: kundu2016
+type: book
+authors: [Pijush K. Kundu, Ira M. Cohen, David R. Dowling]
+title: Fluid Mechanics
+edition: 6
+publisher: Academic Press
+address: Amsterdam
+year: 2016
+isbn: 978-0-12-405935-1
+open: false
+note: A standard text on fluid mechanics. Its chapter on ideal flow builds plane flows from a complex potential, with the stream function, the corner flow and the flow past a cylinder.
