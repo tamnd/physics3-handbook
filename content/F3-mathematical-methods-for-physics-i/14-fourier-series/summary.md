@@ -11,6 +11,7 @@ title: Summary
 - By Parseval's identity, the mean of $s^2$ is $(a_0/2)^2$ plus the sum of the harmonic powers $A_n^2/2$, and the phases do not come in. The fundamental of a square wave carries $8/\pi^2 = 81.1$ percent of the power, and the sum gives $1 + 1/9 + 1/25 + \dots = \pi^2/8$. Two signals with the same amplitudes and different phases have the same power, but different peaks, and they sound almost the same.
 - A level in decibels is $L_n = 20\log_{10}(A_n/A_1)$. The harmonic 3 of a square wave is at $-9.5$ dB, and that of a triangle at $-19.1$ dB.
 - The monthly carbon dioxide at Mauna Loa from 2015 to 2024 rises by \qty{2.46}{µmol/mol} per year. After the line is removed, the harmonic 1 of the yearly cycle has the amplitude \qty{2.93}{µmol/mol} and 85 percent of the power, and the harmonic 2 has \qty{0.96}{µmol/mol}. The cycle peaks in May and is lowest at the end of September. The residuals, \qty{0.53}{µmol/mol} rms, are more than twice the uncertainty and show how the rise changes from year to year.
+- In the lab a phone plays a square wave of \qty{200}{Hz}, and a second phone shows its spectrum. The raw lines give $P_3/P_1 = 3.2$, because the speaker passes \qty{200}{Hz} 21 dB below \qty{1000}{Hz}. Sines of the same setting measure the chain, and with it divided out the simulated readings give 0.327(7), 0.202(3) and 0.141(3), in agreement with $1/n$. A spectrum is the source times the response of the chain.
 
 ## Symbols
 
