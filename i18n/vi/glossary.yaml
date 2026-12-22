@@ -2709,6 +2709,65 @@ entries:
     vi: mô hình electron tự do của chất màu
     home: Q1
     source: university textbooks
+  - en: kinetic theory of gases
+    vi: thuyết động học chất khí
+    home: Q1
+    source: university textbooks
+  - en: root-mean-square speed
+    vi: tốc độ căn quân phương
+    home: Q1
+    source: university textbooks
+  - en: molar heat capacity
+    vi: nhiệt dung mol
+    home: Q1
+    source: university textbooks
+    note: At constant volume nhiệt dung mol đẳng tích, at constant pressure nhiệt dung mol đẳng áp.
+  - en: molar gas constant
+    vi: hằng số khí mol
+    home: Q1
+    source: university textbooks
+  - en: molar mass
+    vi: khối lượng mol
+    home: Q1
+    source: university textbooks
+  - en: Boltzmann factor
+    vi: thừa số Boltzmann
+    home: Q1
+    source: university textbooks
+  - en: ether
+    vi: ête
+    home: Q1
+    source: university textbooks
+    note: The medium once thought to carry light, not the chemical.
+  - en: spectral line
+    vi: vạch phổ
+    home: Q1
+    source: university textbooks
+  - en: Balmer series
+    vi: dãy Balmer
+    home: Q1
+    source: university textbooks
+  - en: cathode ray
+    vi: tia âm cực
+    home: Q1
+    source: university textbooks
+    note: As in E1 chapter 2; the electrode is catốt.
+  - en: alpha ray
+    vi: tia alpha
+    home: Q1
+    source: university textbooks
+  - en: beta ray
+    vi: tia beta
+    home: Q1
+    source: university textbooks
+  - en: gamma ray
+    vi: tia gamma
+    home: Q1
+    source: university textbooks
+  - en: cosmic microwave background
+    vi: bức xạ phông vi sóng vũ trụ
+    home: Q1
+    source: university textbooks
   # C1
   - en: crystal lattice
     vi: mạng tinh thể

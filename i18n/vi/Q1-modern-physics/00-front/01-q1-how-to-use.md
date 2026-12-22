@@ -8,7 +8,7 @@ reviewed_by: ""
 
 Hãy nung một cây đinh trong ngọn lửa, và nó phát sáng đỏ sẫm, rồi da cam, rồi vàng. Hãy chiếu một LED tím lên một miếng dán dạ quang, và miếng dán phát sáng trong nhiều phút; hãy chiếu một LED đỏ lên nó, sáng bao nhiêu cũng được, và không có gì xảy ra. Hãy nhìn một ngọn đèn đường qua một mảnh đĩa DVD, và bạn thấy vài vạch màu sáng, không phải một cầu vồng. Năm 1900 vật lí của Newton và Maxwell không giải thích được điều nào trong số này. Cuốn sách này bắt đầu từ những thí nghiệm như vậy, nhiều thí nghiệm bạn làm được ở nhà, và theo các phép đo đã buộc phải có những ý tưởng mới: lượng tử năng lượng, photon, hạt nhân nguyên tử, các mức năng lượng của nguyên tử và sóng vật chất. Sách kết thúc bằng phương trình Schrödinger, điểm bắt đầu của cơ học lượng tử. @fig:q1-chapter-graph cho thấy ba phần của cuốn sách và cách chúng phụ thuộc vào nhau.
 
-::: figure fig:q1-chapter-graph {fig=q1-front-chapter-graph width=1 alt="Three rounded boxes in a row, one for each part of the book, with the numbers and titles of its chapters. Part I Light and heat is on the left, Part II Atoms and nuclei in the middle, Part III Matter waves on the right. Arrows go from Part I to Part II, from Part II to Part III, and over the top from Part I to Part III."}
+::: figure fig:q1-chapter-graph {fig=q1-front-chapter-graph width=1}
 Mười ba chương của cuốn sách này trong ba phần. Một mũi tên từ một phần đến một phần khác nói rằng một chương của phần thứ hai dùng một chương của phần thứ nhất. Phần II dùng năng lượng và động lượng của các hạt nhanh ở Chương 2 và photon ở Chương 4. Phần III cũng dùng chúng, cùng với các mức năng lượng của nguyên tử ở Chương 8.
 :::
 
@@ -87,7 +87,7 @@ Bạn làm phần lớn các bài thực hành ở nhà, với một điện tho
 | Các viên bi, một tấm ván, các hình cắt từ bìa | 6 | 0 |
 | Cà rốt, một cái nạo, dầu ăn, một cốc thuỷ tinh trong, giấy trắng | 13 | 1 |
 
-::: figure fig:q1-kit-map {fig=q1-front-kit-map width=1 alt="A grid with the thirteen items of the kit in rows and the thirteen chapters in columns. A dot marks each chapter that uses an item. The phone is used in Chapters 1, 3, 4, 8, 10, 12 and 13. The piece of a DVD is used in Chapters 1, 4, 5, 8 and 13. The column of Chapter 2 has no dot."}
+::: figure fig:q1-kit-map {fig=q1-front-kit-map width=1}
 Bộ dụng cụ của cuốn sách và các chương dùng từng món. Hãy nhìn hai hàng đầu: điện thoại và một mảnh đĩa DVD làm thành kính quang phổ của Chương 1, và năm chương dùng lại nó. Cột của Chương 2 trống, vì bài thực hành của nó là thực hành với dữ liệu.
 :::
 
@@ -133,7 +133,7 @@ Bảng kí hiệu ở cuối mỗi chương liệt kê các kí hiệu mà chư�
 
 Các thí nghiệm của cuốn sách này trải dài hơn một thế kỉ một chút, nhưng phần lớn rơi vào khoảng 1895 đến 1932. @fig:q1-timeline đặt chúng trên một trục, cùng chương nghiên cứu từng thí nghiệm. Các mục muộn hơn là những phép kiểm tra hiện đại của các kết quả cũ: các electron nhanh năm 1964, bức xạ phông vi sóng vũ trụ từ năm 1965, sự nhiễu xạ neutron qua một khe năm 1969 và của các phân tử lớn năm 1999.
 
-::: figure fig:q1-timeline {fig=q1-front-timeline width=1 alt="A vertical time line from 1880 at the top to 2000 at the bottom, with a break in the axis after 1935. Dots on the axis mark the years of 28 experiments and ideas, each labelled with its year, the names of the people and the chapter in brackets, on the left and the right of the axis in turn. They go from Balmer in 1885 to Chadwick and Urey in 1932 above the break, and from Bertozzi in 1964 to Arndt in 1999 below it. Most dots above the break fall between 1910 and 1927."}
+::: figure fig:q1-timeline {fig=q1-front-timeline width=1}
 Các thí nghiệm và các ý tưởng của cuốn sách, với chương của từng mục trong ngoặc. Hãy nhìn các năm 1910 đến 1927: mười ba mục trong mười tám năm. Dưới chỗ ngắt sau năm 1935, một năm chiếm một nửa độ dài.
 :::
 

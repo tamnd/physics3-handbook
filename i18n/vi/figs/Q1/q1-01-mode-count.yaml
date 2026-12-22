@@ -1,0 +1,3 @@
+# The labels of figs/Q1/q1-01-mode-count.py in Vietnamese.
+'$\text{number of points}$': '$\text{số điểm}$'
+'A log-log plot of the number of lattice points with positive whole coordinates inside a sphere of radius R, against R from 2 to 50. Dots from the exact count lie a little below a straight line of slope 3, the formula pi R cubed over 6, and come closer to it as R grows.': 'Đồ thị lôga-lôga của số điểm mạng có toạ độ nguyên dương nằm trong một mặt cầu bán kính R, theo R từ 2 đến 50. Các chấm lấy từ phép đếm chính xác nằm hơi thấp hơn một đường thẳng có hệ số góc 3, công thức pi R mũ ba chia cho 6, và tiến gần đường đó khi R tăng.'

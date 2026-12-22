@@ -729,6 +729,9 @@ symbols:
     local:
       - scope: E1/06-current
         meaning: the power
+      # Q1 chapter 1, The problems of 1900
+      - scope: Q1/01-problems-of-1900
+        meaning: the power sent out by an accelerated charge
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -1470,6 +1473,9 @@ symbols:
     local:
       - scope: E1/06-current
         meaning: the resistance of a body or a load
+      # Q1 chapter 1, The problems of 1900
+      - scope: Q1/01-problems-of-1900
+        meaning: the molar gas constant
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -1668,3 +1674,50 @@ symbols:
     meaning: the Magnus force
     concept: magnus-force
     volume: B1
+  # Q1 Modern Physics, chapter 1
+  - latex: 'v_\mathrm{rms}'
+    macro: 'v_\mathrm{rms}'
+    meaning: the root-mean-square speed of a molecule
+    volume: Q1
+  - latex: 'C_V'
+    macro: 'C_V'
+    meaning: the molar heat capacity at constant volume
+    volume: Q1
+  - latex: 'C_p'
+    macro: 'C_p'
+    meaning: the molar heat capacity at constant pressure
+    volume: Q1
+  - latex: 'N(\nu)'
+    macro: 'N(\nu)'
+    meaning: the number of modes of a cavity below the frequency $\nu$
+    concept: mode-counting
+    volume: Q1
+  - latex: 'g(\nu)'
+    macro: 'g(\nu)'
+    meaning: the density of modes, per unit volume and unit frequency
+    volume: Q1
+  - latex: 'u_\nu'
+    macro: 'u_\nu'
+    meaning: the energy of radiation per unit volume and unit frequency
+    concept: cavity-radiation
+    volume: Q1
+  - latex: 'u_\lambda'
+    macro: 'u_\lambda'
+    meaning: the energy of radiation per unit volume and unit wavelength
+    volume: Q1
+  - latex: 'B_\nu'
+    macro: 'B_\nu'
+    meaning: the power per unit area, unit frequency and unit solid angle
+    volume: Q1
+  - latex: 'B'
+    macro: 'B'
+    meaning: Balmer's constant
+    volume: Q1
+  - latex: 'r_e'
+    macro: 'r_e'
+    meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
+    volume: Q1
+  - latex: 'K_\mathrm{max}'
+    macro: 'K_\mathrm{max}'
+    meaning: the largest kinetic energy of the electrons freed by light
+    volume: Q1

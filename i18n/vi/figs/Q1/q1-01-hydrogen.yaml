@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-01-hydrogen.py in Vietnamese.
+'translation only': 'chỉ có tịnh tiến'
+'plus rotation': 'thêm quay'
+'plus vibration': 'thêm dao động'
+'NIST WebBook': 'NIST WebBook'
+'JANAF': 'JANAF'
+'A plot of C V over R of hydrogen gas against the temperature on a log axis from 10 K to 3000 K. Dashed horizontal lines mark 3 halves, 5 halves and 7 halves. Points from the NIST WebBook below 300 K and from the JANAF tables above 300 K. The curve is flat at 1.5 up to about 60 K, rises to near 2.5 between 100 K and 400 K, stays near 2.5 to about 1000 K, and rises towards 3.5 at 3000 K. Labels name the plateaus: translation only, plus rotation, plus vibration.': 'Đồ thị C V chia cho R của khí hiđrô theo nhiệt độ trên một trục lôga từ 10 K đến 3000 K. Các đường nằm ngang nét đứt đánh dấu 3 phần 2, 5 phần 2 và 7 phần 2. Các điểm lấy từ NIST WebBook dưới 300 K và từ các bảng JANAF trên 300 K. Đường cong phẳng ở 1,5 cho tới khoảng 60 K, tăng tới gần 2,5 giữa 100 K và 400 K, giữ gần 2,5 tới khoảng 1000 K, và tăng về phía 3,5 tại 3000 K. Các nhãn ghi tên các bậc: chỉ có tịnh tiến, thêm quay, thêm dao động.'

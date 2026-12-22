@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-01-iv-sketch.py in Vietnamese.
+'bright': 'sáng mạnh'
+'dim': 'sáng yếu'
+'shorter wavelength': 'bước sóng ngắn hơn'
+'A sketch of the current against the voltage that slows the electrons. Two curves for bright and dim light of the same colour: both are flat at large negative voltage, where every electron reaches the collector, with the bright curve higher, and both fall to zero at the same voltage. A third curve for light of a shorter wavelength falls to zero at a larger voltage.': 'Một hình phác của dòng điện theo hiệu điện thế làm chậm các electron. Hai đường cong cho ánh sáng mạnh và ánh sáng yếu cùng một màu: cả hai phẳng ở hiệu điện thế âm lớn, nơi mọi electron tới được cực thu, với đường của ánh sáng mạnh cao hơn, và cả hai giảm về không tại cùng một hiệu điện thế. Một đường thứ ba cho ánh sáng có bước sóng ngắn hơn giảm về không tại một hiệu điện thế lớn hơn.'

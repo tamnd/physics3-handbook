@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-01-spectra.py in Vietnamese.
+'hydrogen': 'hiđrô'
+'mercury': 'thuỷ ngân'
+'Two horizontal strips of line spectra against the wavelength from 380 nm to 700 nm. The upper strip, hydrogen, has lines at 656, 486, 434 and 410 nm and more lines crowding together towards 380 nm. The lower strip, mercury, has lines at 405, 408, 436, 546, 577 and 579 nm and a few weaker lines. The height of each line shows its relative intensity on a log scale.': 'Hai dải nằm ngang của quang phổ vạch theo bước sóng từ 380 nm đến 700 nm. Dải trên, hiđrô, có các vạch tại 656, 486, 434 và 410 nm và nhiều vạch nữa dồn lại gần nhau về phía 380 nm. Dải dưới, thuỷ ngân, có các vạch tại 405, 408, 436, 546, 577 và 579 nm và vài vạch yếu hơn. Chiều cao của mỗi vạch cho biết cường độ tương đối của nó trên một thang lôga.'

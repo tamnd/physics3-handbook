@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-01-catastrophe.py in Vietnamese.
+'finite area': 'diện tích hữu hạn'
+'infinite area': 'diện tích vô hạn'
+'A plot of the energy per unit volume per unit wavelength in a cavity at 1500 K against the wavelength from 0 to 10 micrometres. The Rayleigh-Jeans curve, 8 pi k T over lambda to the fourth, rises without limit towards short wavelengths. A shaded area under it from 1 micrometre to 10 micrometres is labelled finite, and the region towards zero wavelength is labelled infinite area.': 'Đồ thị năng lượng trên một đơn vị thể tích và trên một đơn vị bước sóng trong một hốc ở 1500 K theo bước sóng từ 0 đến 10 micrômét. Đường cong Rayleigh-Jeans, 8 pi k T chia cho lambda mũ bốn, tăng không giới hạn về phía bước sóng ngắn. Một diện tích tô màu dưới đường cong từ 1 micrômét đến 10 micrômét được ghi là hữu hạn, và vùng về phía bước sóng bằng không được ghi là diện tích vô hạn.'
