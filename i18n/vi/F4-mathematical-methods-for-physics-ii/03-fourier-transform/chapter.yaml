@@ -1,10 +1,10 @@
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/chapter.yaml
-source_hash: "f52fdec0"
+source_hash: "a0110741"
 translator: agent
 reviewed_by: ""
 title: Phép biến đổi Fourier
 budget: 35
-concepts: [pulse-spectrum, time-bandwidth-product]
+concepts: [pulse-spectrum, time-bandwidth-product, diffraction-as-a-transform]
 figures: [f4-03-opening, f4-03-predict, f4-03-series-transform, f4-03-rect-sinc, f4-03-gauss-path, f4-03-exp-lorentz, f4-03-shift, f4-03-scaling, f4-03-tails, f4-03-convolution, f4-03-parseval, f4-03-gauss-widths, f4-03-width-products, f4-03-laser-pulse, f4-03-exr-sinc-path, f4-03-exr-filter, f4-03-exr-main-lobe, f4-03-exr-two-pulses, f4-03-exr-triangle, f4-03-exr-wave-packet]
 sims: []
 data: []

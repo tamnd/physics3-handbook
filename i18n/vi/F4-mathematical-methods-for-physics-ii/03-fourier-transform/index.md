@@ -1,12 +1,12 @@
 ---
 title: Phép biến đổi Fourier
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/index.md
-source_hash: "ae9c25d4"
+source_hash: "7e5e4076"
 translator: agent
 reviewed_by: ""
 ---
 
-Dán một sợi tóc ngang qua chùm tia của một bút laser đỏ và nhìn lên bức tường cách đó hai hoặc ba mét. Vết sáng của chùm tia vẫn còn đó, nhưng ở hai bên nó, theo phương vuông góc với sợi tóc, trải ra một hàng vết sáng và vết tối (@fig:ftr-opening). Các vết tối cách đều nhau, cách nhau khoảng hai xentimét với một sợi tóc \qty{80}{\mu m}, và một sợi tóc mảnh hơn đẩy chúng ra xa nhau hơn. Hàng vết này là hình ảnh của một tổng các sóng. Mỗi dải của chùm tia bên cạnh sợi tóc gửi sóng riêng của nó tới bức tường, và tại mỗi điểm của bức tường các sóng cộng lại với các pha do nơi xuất phát của chúng quyết định. Tổng làm việc này là một biến đổi Fourier, công cụ của chương này: ánh sáng trên bức tường ở xa là biến đổi của ánh sáng mà sợi tóc để lại trong chùm tia.
+Dán một sợi tóc ngang qua chùm tia của một bút laser đỏ và nhìn lên bức tường cách đó hai hoặc ba mét. Vết sáng của chùm tia vẫn còn đó, nhưng ở hai bên nó, theo phương vuông góc với sợi tóc, trải ra một hàng vết sáng và vết tối (@fig:ftr-opening). Các vết tối cách đều nhau, cách nhau khoảng hai xentimét với một sợi tóc \qty{80}{\mu m}, và một sợi tóc mảnh hơn đẩy chúng ra xa nhau hơn. Hàng vết này là hình ảnh của một tổng các sóng. Mỗi dải của chùm tia bên cạnh sợi tóc gửi sóng riêng của nó tới bức tường, và tại mỗi điểm của bức tường các sóng cộng lại với các pha do nơi xuất phát của chúng quyết định. Tổng làm việc này là một biến đổi Fourier, công cụ của chương này: ánh sáng trên bức tường ở xa là biến đổi của ánh sáng mà sợi tóc để lại trong chùm tia. Cách đọc hình ảnh này được gọi là **nhiễu xạ như một phép biến đổi**.
 
 ::: figure fig:ftr-opening {fig=f4-03-opening width=1}
 (a) Một bút laser đỏ, một sợi tóc ngang qua chùm tia của nó, và bức tường ở khoảng cách $L = \qty{2.5}{m}$, với một hàng vết sáng theo phương vuông góc với sợi tóc. (b) Ánh sáng trên bức tường tính cho một dải có bề rộng $d = \qty{80}{\mu m}$ trong ánh sáng có bước sóng $\lambda = \qty{650}{nm}$, tính theo phần của ánh sáng tại tâm, theo vị trí $y$ trên bức tường. Các vết tối (các chấm) nằm ở các bước $\lambda L/d = \qty{20.3}{mm}$ ở hai bên tâm. Một sợi tóc có cùng bề rộng cho cùng hàng vết đó ở xa tâm, nơi chính chùm tia thêm vào vết sáng của nó.

@@ -991,6 +991,7 @@
 - id: diffraction-as-a-transform
   term:
     en: diffraction as a transform
+    vi: nhiễu xạ như một phép biến đổi
   home: F4/03-fourier-transform
   prerequisites: [pulse-spectrum]
 - id: impulse-response

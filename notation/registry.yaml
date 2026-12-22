@@ -3913,6 +3913,10 @@ symbols:
     macro: 'c_n'
     meaning: 'the complex Fourier coefficient of $e^{in\omega t}$'
     volume: F3
+    local:
+      # F4 chapter 3, The Fourier transform
+      - scope: F4/03-fourier-transform
+        meaning: 'the coefficient of the line at $\omega_n$'
   - latex: '\sigma_n'
     macro: '\sigma_n'
     meaning: 'the factor of the harmonic $n$ in a smooth filter'
@@ -4137,10 +4141,6 @@ symbols:
   - latex: '\tilde{f}'
     macro: '\tilde{f}'
     meaning: 'the Fourier transform of $f$'
-    volume: F4
-  - latex: 'c_n'
-    macro: 'c_n'
-    meaning: 'the coefficient of the line at $\omega_n$'
     volume: F4
   - latex: '\operatorname{sinc}'
     macro: '\operatorname{sinc}'

@@ -1,7 +1,7 @@
 ---
 title: Xung và vạch
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/02-ftr-pulses.md
-source_hash: "f42ad63f"
+source_hash: "06f820cd"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Một điện áp \qty{1.0}{V} được bật trong \qty{1.0}{ms}. Tìm biến �
 
 *Ước lượng.* Diện tích của xung là $\qty{1.0}{V} \times \qty{1.0}{ms} = \qty{1.0e-3}{V s}$, đó là $\tilde{f}(0)$. Phổ sẽ trải tới một tần số cỡ $1/\tau = \qty{1}{kHz}$.
 
-*Lời giải.* Theo @eq:ftr-rect với $\tau = \qty{1.0}{ms}$, $\tilde{f}(0) = \qty{1.0e-3}{V s}$. Các không điểm nằm tại $\omega\tau/2 = n\pi$, tức tại các tần số $\omega/2\pi = n/\tau$: \qty{1}{kHz}, \qty{2}{kHz}, \qty{3}{kHz} và cứ thế, với $n \ne 0$. Các cực trị của $\sin x/x$ nằm ở nơi đạo hàm $(x\cos x - \sin x)/x^2$ của nó bằng không, tại $\tan x = x$. Nghiệm đầu tiên sau $0$ là $x = 4{,}493409$, tại đó $\sin x/x = -0{,}217234$. Vậy thùy bên thứ nhất nằm tại $\omega/2\pi = x/(\pi\tau) = \qty{1.430}{kHz}$, giữa hai không điểm đầu tiên nhưng không ở chính giữa, và giá trị của nó bằng $-0{,}217234$ lần đỉnh, $\qty{-2.17e-4}{V s}$. Trong $|\tilde{f}|^2$, đại lượng đo năng lượng trong một dải, thùy này chứa $0{,}047190$ của đỉnh, thấp hơn đỉnh \qty{13.3}{dB}.
+*Lời giải.* Theo @eq:ftr-rect với $\tau = \qty{1.0}{ms}$, $\tilde{f}(0) = \qty{1.0e-3}{V s}$. Các không điểm nằm tại $\omega\tau/2 = n\pi$, tức tại các tần số $\omega/2\pi = n/\tau$: \qty{1}{kHz}, \qty{2}{kHz}, \qty{3}{kHz} và cứ thế, với $n \ne 0$. Các cực trị của $\sin x/x$ nằm ở nơi đạo hàm $(x\cos x - \sin x)/x^2$ của nó bằng không, tại $\tan x = x$. Nghiệm đầu tiên sau $0$ là $x = 4{,}493409$, tại đó $\sin x/x = -0{,}217234$. Vậy thùy bên thứ nhất nằm tại $\omega/2\pi = x/(\pi\tau) = \qty{1.430}{kHz}$, giữa hai không điểm đầu tiên nhưng không ở chính giữa, và giá trị của nó bằng $-0{,}217234$ lần đỉnh, $\qty{-2.17e-4}{V s}$. Trong $|\tilde{f}|^2$, đại lượng đo năng lượng trong một dải, thùy này chứa $0{,}047190$ của đỉnh, thấp hơn đỉnh $13{,}3$ đêxiben.
 
 *Kiểm tra.* Theo phép nghịch đảo @eq:ftr-inverse tại $t = 0$, $(1/2\pi)\int\tau\operatorname{sinc}(\omega\tau/2)\,\mathrm{d}\omega$ phải cho độ cao $1$. Với $x = \omega\tau/2$ nó bằng $(1/2\pi)\,\tau\,(2/\tau)\int\sin x/x\,\mathrm{d}x = (1/\pi) \times \pi = 1$, với $\int_{-\infty}^{\infty}\sin x/x\,\mathrm{d}x = \pi$ (@exr:ftr-sinc-integral).
 :::
