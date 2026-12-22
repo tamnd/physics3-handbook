@@ -60,7 +60,7 @@
     vi: đại lượng cơ bản
   forms:
     en: [base quantities]
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/01-dim-si
   prerequisites: []
 - id: dimension
   term:
@@ -68,13 +68,13 @@
     vi: thứ nguyên
   forms:
     en: [dimensions]
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/02-dim-dimensions
   prerequisites: []
 - id: dimensional-homogeneity
   term:
     en: dimensional homogeneity
     vi: tính đồng nhất thứ nguyên
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/03-dim-homogeneity
   prerequisites: [dimension]
 - id: dimensionless-quantity
   term:
@@ -82,7 +82,7 @@
     vi: đại lượng không thứ nguyên
   forms:
     en: [dimensionless quantities]
-  home: F1/03-units-and-dimensions
+  home: F1/03-units-and-dimensions/04-dim-dimensionless
   prerequisites: [dimension]
 - id: dimensional-analysis
   term:
@@ -318,75 +318,134 @@
 - id: instrument-resolution
   term:
     en: resolution
+    vi: độ phân giải
   forms:
     en: [resolution of an instrument]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/01-ins-resolution
   prerequisites: []
 - id: standard-uncertainty
   term:
     en: standard uncertainty
+    vi: độ bất định chuẩn
   forms:
     en: [standard uncertainties]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/02-ins-rectangular
   prerequisites: [measurement-uncertainty-f2]
 - id: type-b-evaluation
   term:
     en: Type B evaluation
+    vi: đánh giá loại B
   forms:
     en: [Type B evaluations, Type B evaluation of measurement uncertainty]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/05-ins-type-b
   prerequisites: [standard-uncertainty]
 - id: rectangular-distribution
   term:
     en: rectangular distribution
+    vi: phân bố chữ nhật
   forms:
     en: [rectangular distributions]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/02-ins-rectangular
   prerequisites: [type-b-evaluation]
 - id: calibration
   term:
     en: calibration
+    vi: hiệu chuẩn
   forms:
     en: [calibrations]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/04-ins-calibration
   prerequisites: [metrological-traceability]
 - id: measurement-correction
   term:
     en: correction
+    vi: hiệu chính
   forms:
     en: [corrections]
-  home: F2/02-reading-an-instrument
+  home: F2/02-reading-an-instrument/04-ins-calibration
   prerequisites: [measurement-error, calibration]
+- id: half-width
+  term:
+    en: half-width
+    vi: nửa độ rộng
+  forms:
+    en: [half-widths]
+  home: F2/02-reading-an-instrument/01-ins-resolution
+  prerequisites: [instrument-resolution]
+- id: triangular-distribution
+  term:
+    en: triangular distribution
+    vi: phân bố tam giác
+  forms:
+    en: [triangular distributions]
+  home: F2/02-reading-an-instrument/03-ins-other-shapes
+  prerequisites: [rectangular-distribution]
+- id: u-shaped-distribution
+  term:
+    en: U-shaped distribution
+    vi: phân bố hình chữ U
+  forms:
+    en: [U-shaped distributions, arcsine distribution]
+  home: F2/02-reading-an-instrument/03-ins-other-shapes
+  prerequisites: [rectangular-distribution]
+- id: maximum-permissible-error
+  term:
+    en: maximum permissible error
+    vi: sai số cho phép lớn nhất
+  forms:
+    en: [maximum permissible errors]
+  home: F2/02-reading-an-instrument/04-ins-calibration
+  prerequisites: [calibration]
+- id: sampling-rate
+  term:
+    en: sampling rate
+    vi: tần số lấy mẫu
+  forms:
+    en: [sampling rates]
+  home: F2/02-reading-an-instrument/06-ins-clock-sampling
+  prerequisites: []
+- id: sampling-interval
+  term:
+    en: sampling interval
+    vi: chu kì lấy mẫu
+  forms:
+    en: [sampling intervals]
+  home: F2/02-reading-an-instrument/06-ins-clock-sampling
+  prerequisites: [sampling-rate]
 - id: repeatability-condition
   term:
     en: repeatability condition
+    vi: điều kiện lặp lại
   forms:
     en: [repeatability conditions]
-  home: F2/03-repeated-measurements
+  home: F2/03-repeated-measurements/01-rep-scatter
   prerequisites: [measurand]
 - id: reproducibility-condition
   term:
     en: reproducibility condition
+    vi: điều kiện tái lập
   forms:
     en: [reproducibility conditions]
-  home: F2/03-repeated-measurements
+  home: F2/03-repeated-measurements/01-rep-scatter
   prerequisites: [repeatability-condition]
 - id: experimental-standard-deviation
   term:
     en: experimental standard deviation
-  home: F2/03-repeated-measurements
+    vi: độ lệch chuẩn thực nghiệm
+  home: F2/03-repeated-measurements/03-rep-standard-deviation
   prerequisites: [repeatability-condition]
 - id: standard-error
   term:
     en: standard error
-  home: F2/03-repeated-measurements
+    vi: sai số chuẩn
+  home: F2/03-repeated-measurements/04-rep-standard-error
   prerequisites: [standard-uncertainty, experimental-standard-deviation]
 - id: type-a-evaluation
   term:
     en: Type A evaluation
+    vi: đánh giá loại A
   forms:
     en: [Type A evaluations, Type A evaluation of measurement uncertainty]
-  home: F2/03-repeated-measurements
+  home: F2/03-repeated-measurements/05-rep-type-a
   prerequisites: [standard-error]
 - id: random-error
   term:
@@ -776,48 +835,53 @@
     en: mode shape
   forms:
     en: [mode shapes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/02-eig-two-masses
   prerequisites: []
 - id: zero-mode
   term:
     en: zero mode
   forms:
     en: [zero modes]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: [mode-shape]
 - id: principal-axes-of-inertia
   term:
     en: principal axes of inertia
   forms:
     en: [principal axis of inertia]
-  home: F3/11-eigenvalues
+  home: F3/11-eigenvalues/05-eig-molecules
   prerequisites: []
 - id: newtons-law-of-cooling
   term:
     en: "Newton's law of cooling"
-  home: F3/12-first-order
+    vi: định luật làm nguội Newton
+  home: F3/12-first-order/01-fod-rates
   prerequisites: []
 - id: exponential-relaxation
   term:
     en: exponential relaxation
-  home: F3/12-first-order
+    vi: hồi phục hàm mũ
+  home: F3/12-first-order/02-fod-separable
   prerequisites: [newtons-law-of-cooling]
 - id: transient-response
   term:
     en: transient response
-  home: F3/13-second-order
+    vi: đáp ứng chuyển tiếp
+  home: F3/13-second-order/03-sod-driven
   prerequisites: []
 - id: steady-state-response
   term:
     en: steady-state response
-  home: F3/13-second-order
+    vi: đáp ứng ổn định
+  home: F3/13-second-order/03-sod-driven
   prerequisites: [complex-representation]
 - id: resonance-curve
   term:
     en: resonance curve
+    vi: đường cong cộng hưởng
   forms:
     en: [resonance curves]
-  home: F3/13-second-order
+  home: F3/13-second-order/04-sod-resonance
   prerequisites: [steady-state-response]
 - id: harmonic-amplitude
   term:

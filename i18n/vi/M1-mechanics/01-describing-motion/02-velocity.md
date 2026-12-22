@@ -1,7 +1,7 @@
 ---
 title: Vận tốc
 source: content/M1-mechanics/01-describing-motion/02-velocity.md
-source_hash: "a8fe0707"
+source_hash: "f61191bf"
 translator: agent:m1ch01
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Các cát tuyến từ $P$, tại $t = \qty{0.30}{s}$, đến các điểm muộ
 
 Với một danh sách số liệu, bạn không thể cho $\Delta t$ dần về không. Khoảng thời gian nhỏ nhất là bước thời gian của bản ghi, và một khoảng ngắn làm sai số lớn lên. Trong @ex:bolt-intervals, sai số \qty{0.028}{s} trên khoảng \qty{0.81}{s} cho 3,5 phần trăm. Trên một đoạn \qty{1}{m}, khoảng \qty{0.08}{s} với Bolt, cùng sai số đó sẽ cho khoảng 35 phần trăm. Có hai ý tưởng giúp ích. Ý tưởng thứ nhất là [sai phân trung tâm]{.idx}, giá trị trung bình trên khoảng từ $t - \Delta t$ đến $t + \Delta t$:
 $$ v(t) \approx \frac{x(t + \Delta t) - x(t - \Delta t)}{2\,\Delta t}. $$ {#eq:central-difference}
-Với quả bóng rơi, nó cho đúng $g t$ với mọi $\Delta t$, không có sai số nào, vì các số hạng chứa $\Delta t^2$ triệt tiêu nhau. Với các chuyển động khác, sai số của nó giảm theo $\Delta t^2$, nhanh hơn nhiều so với sai số của cát tuyến về phía trước. Ý tưởng thứ hai là khớp một mô hình trơn với nhiều điểm, và @sec:measuring-g dùng ý tưởng đó.
+Với quả bóng rơi, nó cho đúng $g t$ với mọi $\Delta t$, không có sai số nào, vì các số hạng chứa $\Delta t^2$ triệt tiêu nhau. Với các chuyển động khác, sai số của nó giảm theo $\Delta t^2$, nhanh hơn nhiều so với sai số của cát tuyến về phía trước, vốn chỉ giảm theo $\Delta t$ (số hạng $\tfrac12 g\,\Delta t$ ở trên). Ý tưởng thứ hai là khớp một mô hình trơn với nhiều điểm, và @sec:measuring-g dùng ý tưởng đó.
 
 ## Tốc độ {#sec:speed}
 

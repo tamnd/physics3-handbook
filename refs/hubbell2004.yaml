@@ -1,0 +1,11 @@
+key: hubbell2004
+type: web
+authors: [J. H. Hubbell, S. M. Seltzer]
+title: "X-Ray Mass Attenuation Coefficients, NIST Standard Reference Database 126, version 1.4"
+publisher: National Institute of Standards and Technology
+url: https://physics.nist.gov/PhysRefData/XrayMassCoef/ComTab/air.html
+doi: 10.18434/T4D01F
+year: 2004
+accessed: 2026-12-22
+open: true
+note: The mass attenuation coefficients of the elements and of 48 materials from 1 keV to 20 MeV. A1 Chapter 4 uses Table 4, dry air near sea level, for the depth that X-rays and gamma rays reach in the air; the data set nist-xray-air holds the table. NIST data are facts and free to use.

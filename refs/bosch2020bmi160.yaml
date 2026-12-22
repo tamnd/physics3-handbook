@@ -1,0 +1,11 @@
+key: bosch2020bmi160
+type: report
+authors: [Bosch Sensortec]
+title: "BMI160: small, low power inertial measurement unit, data sheet"
+publisher: Bosch Sensortec GmbH
+year: 2020
+number: BST-BMI160-DS000-09, revision 1.0
+url: https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmi160-ds000.pdf
+accessed: 2026-12-22
+open: true
+note: The data sheet of an accelerometer and gyroscope used in many phones. Its Table 1 gives the output data rate from 12.5 Hz to 1600 Hz, with a typical accuracy of ±1 percent, and the noise density; its Tables 12 and 13 give the 3 dB cutoff frequency and the RMS noise for each output data rate. The data set data/F2/accelerometer-specs holds these values.

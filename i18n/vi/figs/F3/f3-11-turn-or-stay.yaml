@@ -1,0 +1,5 @@
+# The labels of figs/F3/f3-11-turn-or-stay.py in Vietnamese.
+'$\mathrm{turn}\;(^\circ)$': '$\text{góc quay}\;(^\circ)$'
+'(a)~the turn': '(a)~góc quay'
+'(b)~the stretch': '(b)~độ giãn'
+'Two graphs against the angle of a unit vector from 0 to 180 degrees. (a) The angle by which the map turns the vector: plus 27 degrees at 0, falling through zero at 45 degrees to its lowest, minus 30, near 105 degrees, rising through zero at 135 degrees to plus 30 near 165 and back to plus 27 at 180. Accent dots mark the two zeros. (b) The length of the image: 3 at 45 degrees, the largest, and 1 at 135 degrees, the smallest, with accent dots at both.': 'Hai đồ thị theo góc của một vectơ đơn vị từ 0 đến 180 độ. (a) Góc mà phép biến đổi quay vectơ đó: cộng 27 độ tại 0, giảm qua không tại 45 độ đến giá trị nhỏ nhất trừ 30 gần 105 độ, tăng qua không tại 135 độ đến cộng 30 gần 165 rồi trở về cộng 27 tại 180. Các chấm màu nhấn đánh dấu hai điểm không. (b) Độ dài của ảnh: 3 tại 45 độ, lớn nhất, và 1 tại 135 độ, nhỏ nhất, có chấm màu nhấn ở cả hai.'
