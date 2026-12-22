@@ -211,6 +211,8 @@ GRAV_G = [(name, h, G * (R_E_MEAN / (R_E_MEAN + h)) ** 2) for name, h in GRAV]
 MOON_D = 384400e3        # m, from the centre of the Earth
 G_AT_MOON = G * (R_E_MEAN / MOON_D) ** 2
 MASS_READ = [("Earth", M * G / G), ("Moon", M * G_MOON / G), ("lift", FN_UP / G)]
+CHK_BOX = 5.0 * (G - 2.0)      # chk:wgt-misconceptions 1: a box of 5.0 kg in a lift that slows on the way up at 2.0
+CHK_MOON = 70.0 * G_MOON / G    # chk:wgt-misconceptions 4: a scale in kilograms under 70 kg on the Moon
 assert f"{MASS_READ[1][1]:.1f} {MASS_READ[2][1]:.1f}" == "9.9 67.3"
 assert f"{G_AT_MOON * 1000:.2f}" == "2.69", G_AT_MOON
 
@@ -232,7 +234,7 @@ if __name__ == "__main__":
     print(f"  p start {P_START:.2f} end {P_END:.2f} dp {LAB_DP:.2f} dh {LAB_DH:.3f} (true {LAB_H}); "
           f"app dh {np.mean(LAB_HAPP[-3:]) - np.mean(LAB_HAPP[:3]):.3f}; v from h {LAB_VH:.3f}")
     print("grav:", [(n, h, round(g, 4), round(g / G, 4)) for n, h, g in GRAV_G], f"moon {G_AT_MOON:.5f}")
-    print("mass:", [(n, round(k, 3)) for n, k in MASS_READ])
+    print("mass:", [(n, round(k, 3)) for n, k in MASS_READ], f"check: box {CHK_BOX:.2f} N, moon {CHK_MOON:.2f} kg")
 
 
 # ------------------------------------------------------------------------------------------------ drawing helpers
