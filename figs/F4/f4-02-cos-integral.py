@@ -36,7 +36,7 @@ ALT = ("(a) A graph from minus 6 to 6 of a coloured wave that swings between two
 @figure("f4-02-cos-integral", size=(FULL, 2.0), panels=2, ratios=(1.2, 1.0), share=False, alt=ALT)
 def cos_integral(a, b):
     f = ph.Frame(a, (-6, 6), (-1.1, 1.1), box=(0, 0, 2.9, 1.8))
-    f.axes("x", "", xticks=[-6, -4, -2, 0, 2, 4, 6], yticks=[-1, 0, 1], grid=False, xat=0.0, yat=0.0)
+    f.axes("x", "", xticks=[-6, -4, -2, 0, 2, 4, 6], yticks=[-1, 0, 1], grid=False, xat=0.0)
     xs = np.linspace(-6, 6, 1201)
     f.curve((xs, 1 / (xs * xs + 1)), color="ink", width=style.CTRL, dash="dashed")
     f.curve((xs, -1 / (xs * xs + 1)), color="ink", width=style.CTRL, dash="dashed")

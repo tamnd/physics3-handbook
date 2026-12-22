@@ -45,7 +45,7 @@ ALT = ("(a) A plane with axes x and y. A coloured closed path: the x axis from m
 @figure("f4-02-closing", size=(FULL, 2.1), panels=2, ratios=(1.2, 1.0), share=False, alt=ALT)
 def closing(a, b):
     a.view(-5.8, 6.2, -1.9, 5.7)
-    zaxes(a, -5.5, 5.5, -1.6, 5.4, xticks=[-5, -2, 2, 5], yticks=[1, 2, 5])
+    zaxes(a, -5.5, 5.5, -1.6, 5.4, xticks=[-5, -2, 2, 5], yticks=[])
     loop = np.concatenate([np.linspace(-R, R, 100), ARC[1:]])
     a.path(xy(loop), color="accent", width=style.CURVE)
     along(a, xy(loop), 0.25, color="accent", width=style.CURVE)

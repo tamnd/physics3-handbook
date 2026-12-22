@@ -54,12 +54,12 @@ def paths(a, b):
     a.point((1.0, 1.0), "1 + i", pos="above", r=1.8)
     a.caption = "two paths"
 
-    b.view(-0.3, 1.45, -0.3, 1.4)
-    zaxes(b, -0.15, 1.2, -0.15, 1.2, xticks=[0.5, 1], yticks=[1], names=("\\mathrm{Re}\\,F", "\\mathrm{Im}\\,F"))
+    b.view(-0.3, 1.75, -0.3, 1.4)
+    zaxes(b, -0.15, 1.35, -0.15, 1.2, xticks=[0.5], yticks=[], names=("\\mathrm{Re}\\,F", "\\mathrm{Im}\\,F"))
     for (p, k), r in RUNS.items():
         b.path(xy(r), color="accent" if p == "s" else "ink", width=style.CURVE,
                dash="solid" if k == "z" else "dashed")
     b.point((0.0, 1.0), "i", pos="left", r=1.8)
-    b.point((1.0, 0.0), r=1.8)
+    b.point((1.0, 0.0), "1", pos="below", r=1.8)
     b.point((1.0, 1.0), "1 + i", pos="above", r=1.8)
     b.caption = "the integrals"

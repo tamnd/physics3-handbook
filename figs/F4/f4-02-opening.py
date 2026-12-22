@@ -80,12 +80,12 @@ def trace(n):
     t3 = math.asin(n * math.sin(math.acos(float(dg @ nr))))
     sign = 1.0 if nr[0] * dg[1] - nr[1] * dg[0] > 0 else -1.0
     dout = rot(nr, sign * t3)
-    return p - 1.3 * din, p, q, q + 1.5 * dout
+    return p - 1.2 * din, p, q, q + 2.4 * dout
 
 
-@figure("f4-02-opening", size=(FULL, 2.0), panels=3, ratios=(0.95, 1.15, 0.9), share=False, alt=ALT)
+@figure("f4-02-opening", size=(FULL, 2.0), panels=3, ratios=(1.15, 1.1, 0.8), share=False, alt=ALT)
 def opening(a, b, c):
-    a.view(-2.1, 2.5, -0.5, 2.3)
+    a.view(-2.3, 3.4, -0.3, 2.1)
     a.region([LEFT, RIGHT, TOP], color="muted", k=0.8, edge="ink")
     for n, col in ((1.50, "ink"), (1.56, "accent")):
         p0, p, q, r = trace(n)
@@ -93,8 +93,8 @@ def opening(a, b, c):
         a.path([p, q], color=col, width=style.VECTOR)
         a.arrow(q, r, color=col, width=style.CURVE)
     a.text(trace(1.50)[0], "white", pos="left")
-    a.text(trace(1.50)[3], "red", pos="right")
-    a.text(trace(1.56)[3], "blue", pos="right")
+    a.text(trace(1.50)[3], "red", pos="above")
+    a.text(trace(1.56)[3], "blue", pos="below")
     a.caption = "a prism"
 
     f = ph.Frame(b, (0, 2), (0, 2), box=(0, 0, 2.6, 1.9))

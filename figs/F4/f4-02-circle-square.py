@@ -50,13 +50,13 @@ ALT = ("(a) A plane with axes x and y: a circle of radius 1 round the origin, a 
 @figure("f4-02-circle-square", size=(FULL, 2.2), panels=2, ratios=(1.25, 1.0), share=False, alt=ALT)
 def circle_square(a, b):
     a.view(-1.6, 4.9, -1.5, 1.6)
-    zaxes(a, -1.4, 4.5, -1.3, 1.3, xticks=[-1, 1, 2, 3, 4], yticks=[-1, 1])
+    zaxes(a, -1.4, 4.5, -1.3, 1.3, xticks=[2, 3, 4], yticks=[])
     a.path(xy(CIRCLE), color="ink", width=style.CURVE)
     a.path(xy(SQ0), color="accent", width=style.CURVE)
     a.path(xy(SQ2), color="ink", width=style.CURVE, dash="dashed")
     along(a, xy(CIRCLE), 0.17, color="ink", width=style.CURVE)
-    along(a, xy(SQ0), 0.5, color="accent", width=style.CURVE)
-    for t in (0.375, 0.875):
+    along(a, xy(SQ0), 0.625, color="accent", width=style.CURVE)
+    for t in (0.125, 0.625):
         along(a, xy(SQ2), t, color="ink", width=style.CURVE)
     a.point((0.0, 0.0), r=2.0)
     a.caption = "three closed paths"

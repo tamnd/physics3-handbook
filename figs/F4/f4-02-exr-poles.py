@@ -40,7 +40,7 @@ ALT = ("(a) A plane with axes x and y. Families of closed level curves surround 
 def exr_poles(a, b):
     box = (-3.0, 3.0, -2.0, 2.0)
     a.view(-3.3, 3.6, -2.3, 2.5)
-    zaxes(a, -3.1, 3.1, -2.1, 2.1, xticks=[-3, -2, -1, 1, 2, 3], yticks=[-2, -1, 1, 2])
+    zaxes(a, -3.1, 3.1, -2.1, 2.1, xticks=[-3, -2, -1, 1, 3], yticks=[-2, -1, 1, 2])
     for lev in LEVELS:
         for pts in ph.contour(mod, box, 1 / lev, n=300):
             a.path(pts, color="ink", width=style.VECTOR)

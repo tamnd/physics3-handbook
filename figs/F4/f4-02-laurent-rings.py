@@ -44,10 +44,10 @@ def laurent_rings(a, b):
     a.view(-3.4, 3.7, -3.2, 3.3)
     t = np.linspace(0, 2 * np.pi, 181)
     a.region(np.stack([2 * np.cos(t), 2 * np.sin(t)], 1), color="accent", k=0.85)
-    zaxes(a, -3.1, 3.1, -3.0, 3.0, xticks=[-2, 2], yticks=[-2, 2])
+    zaxes(a, -3.1, 3.1, -3.0, 3.0, xticks=[], yticks=[])
     a.circle((0.0, 0.0), 2.0, color="ink", width=style.CTRL, dash="dashed")
     a.point((0.0, 0.0), r=2.0)
-    a.point((2.0, 0.0), r=2.0)
+    a.point((2.0, 0.0), "2", pos="below right", r=2.0)
     a.caption = "the two rings"
 
     fr = ph.Frame(b, (0, 5), (-3, 2), box=(0, 0, 2.9, 1.9))
