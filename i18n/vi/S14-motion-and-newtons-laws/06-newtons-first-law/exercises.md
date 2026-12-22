@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S14-motion-and-newtons-laws/06-newtons-first-law/exercises.md
-source_hash: "1490dc0a"
+source_hash: "6568d2a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -107,7 +107,7 @@ Một học sinh làm lại bài thực hành của @sec:inr-coasting-lab trên 
 :::
 
 ::: exercise exr:inr-air-track (Một con trượt trên máng đệm khí) {level=2 kind=data}
-Một con trượt chuyển động theo quán tính dọc theo một máng đệm khí nằm ngang. Không khí thổi ra từ các lỗ nhỏ trên máng, nên con trượt nổi trên một lớp không khí mỏng. Một cảm biến chuyển động đọc vận tốc của con trượt sau mỗi \qty{0.25}{s}, @fig:inr-exr-air-track. Từ $t = 0$ tới \qty{2.0}{s}, các số đọc là 0,451; 0,446; 0,449; 0,443; 0,440; 0,438; 0,431; 0,429 và \qty{0.429}{m/s}, mỗi số đọc có độ bất định \qty{0.003}{m/s} (số đọc mô phỏng). (a) Tìm gia tốc từ số đọc đầu tiên và số đọc cuối cùng. (b) Một đường thẳng khớp với cả chín số đọc có độ dốc \qty{-0.0120}{m/s^2}. Hãy đặt một cây thước dọc theo các chấm của đồ thị, và kiểm tra rằng độ dốc này là hợp lí. Vì sao độ dốc của đường khớp tốt hơn (a)? (c) Hãy so sánh nó với gia tốc trung bình của xe đẩy trên mặt bàn nhẵn ở @sec:inr-coasting-lab. Nó nhỏ hơn bao nhiêu lần? (d) Hãy kể tên hai nguyên nhân vẫn có thể làm con trượt chậm lại. Hãy nói bạn sẽ kiểm tra một trong hai nguyên nhân đó như thế nào. (e) Xe đẩy và con trượt cùng nhau ủng hộ @law:inr-first-law như thế nào?
+Một con trượt chuyển động theo quán tính dọc theo một máng đệm khí nằm ngang. Không khí thổi ra từ các lỗ nhỏ trên máng, nên con trượt nổi trên một lớp không khí mỏng. Một cảm biến chuyển động đọc vận tốc của con trượt sau mỗi \qty{0.25}{s}, @fig:inr-exr-air-track. Từ $t = 0$ tới \qty{2.0}{s}, các số đọc là 0,451; 0,446; 0,449; 0,443; 0,440; 0,438; 0,431; 0,429 và \qty{0.429}{m/s} (số đọc mô phỏng). Mỗi số đọc có độ bất định \qty{0.003}{m/s}. (a) Tìm gia tốc từ số đọc đầu tiên và số đọc cuối cùng. (b) Một đường thẳng khớp với cả chín số đọc có độ dốc \qty{-0.0120}{m/s^2}. Hãy đặt một cây thước dọc theo các chấm của đồ thị, và kiểm tra rằng độ dốc này là hợp lí. Vì sao độ dốc của đường khớp tốt hơn (a)? (c) Hãy so sánh nó với gia tốc trung bình của xe đẩy trên mặt bàn nhẵn ở @sec:inr-coasting-lab. Nó nhỏ hơn bao nhiêu lần? (d) Hãy kể tên hai nguyên nhân vẫn có thể làm con trượt chậm lại. Hãy nói bạn sẽ kiểm tra một trong hai nguyên nhân đó như thế nào. (e) Xe đẩy và con trượt cùng nhau ủng hộ @law:inr-first-law như thế nào?
 :::
 
 ::: figure fig:inr-exr-air-track {fig=s14-06-exr-air-track width=0.9}

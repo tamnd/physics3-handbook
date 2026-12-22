@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-motion-and-newtons-laws/06-newtons-first-law/solutions.md
-source_hash: "b41fa90a"
+source_hash: "4657af47"
 translator: agent
 reviewed_by: ""
 ---
@@ -159,9 +159,9 @@ Các thành phần là 500 về phía bắc ứng với 1200 về phía đông, 
 (a) Trong hệ quy chiếu gắn với mặt đường, cây bút rời tay với vận tốc của ô tô. Bỏ qua không khí: khi đó không có lực nào tác dụng lên cây bút dọc theo mặt đường, nên nó giữ nguyên vận tốc này trong khi rơi. Ô tô chậm lại bên dưới nó. Vì vậy cây bút rơi xuống phía trước điểm nằm dưới bàn tay.
 
 (b) Lấy bàn tay ở độ cao \qty{0.80}{m} so với sàn xe, và một lần phanh mạnh với độ hãm \qty{6.0}{m/s^2} từ một tốc độ trong phố \qty{50}{km/h}, tức là \qty{13.9}{m/s}. Cây bút rơi từ trạng thái đứng yên với gia tốc $g$, nên theo @eq:acc-x, $\qty{0.80}{m} = \tfrac12 g t^2$ và
-$$ t = \sqrt{\frac{2 \times \qty{0.80}{m}}{\const{g}}} = \qty{0.40}{s} . $$
-Trong thời gian này ô tô chậm đi $\qty{6.0}{m/s^2} \times \qty{0.40}{s} = \qty{2.4}{m/s}$, nên nó vẫn còn chuyển động. Cây bút đi được $v_0 t$ dọc theo mặt đường và ô tô đi được $v_0 t - \tfrac12 a t^2$, với $a = \qty{6.0}{m/s^2}$ là độ hãm. Cây bút rơi xuống phía trước một đoạn
-$$ \tfrac12 a t^2 = \tfrac12 \times \qty{6.0}{m/s^2} \times (\qty{0.40}{s})^2 = \qty{0.49}{m} , $$
+$$ t = \sqrt{\frac{2 \times \qty{0.80}{m}}{\const{g}}} = \qty{0.404}{s} . $$
+Trong thời gian này ô tô chậm đi $\qty{6.0}{m/s^2} \times \qty{0.404}{s} = \qty{2.4}{m/s}$, nên nó vẫn còn chuyển động. Cây bút đi được $v_0 t$ dọc theo mặt đường và ô tô đi được $v_0 t - \tfrac12 a t^2$, với $a = \qty{6.0}{m/s^2}$ là độ hãm. Cây bút rơi xuống phía trước một đoạn
+$$ \tfrac12 a t^2 = \tfrac12 \times \qty{6.0}{m/s^2} \times (\qty{0.404}{s})^2 = \qty{0.49}{m} , $$
 khoảng nửa mét. Với bàn tay cao từ \qty{0.5}{m} tới \qty{1.0}{m} và độ hãm từ \qty{4}{m/s^2} tới \qty{8}{m/s^2}, đáp số nằm trong khoảng từ \qty{0.2}{m} tới \qty{0.8}{m}.
 
 (c) Sự rơi cho $t^2 = 2h/g$, với $h$ là độ cao của bàn tay. Vậy khoảng cách là $\tfrac12 a t^2 = \tfrac12 a \times 2h/g = h a / g$. Điều này đúng khi ô tô vẫn còn chuyển động lúc cây bút chạm sàn. Một ô tô đã dừng thì không còn chậm lại nữa.

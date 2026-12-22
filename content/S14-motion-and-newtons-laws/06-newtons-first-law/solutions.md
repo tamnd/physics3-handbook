@@ -40,7 +40,7 @@ title: Solutions
 1. The weight of the lamp, down, and the pull of the cord, up. They have the same size.
 2. No. At the top only the weight acts on the ball, so the net force is the weight, not zero. The velocity is zero for an instant, but it keeps changing: from up to down.
 3. Yes, the net force is zero, because her velocity stays the same. No, the forward push of the road is not zero: it balances the drag of the air and the rolling resistance.
-4. Not quite. In 35 years the speed fell from \qty{17.896}{km/s} to \qty{16.921}{km/s}, so a small net force acts: the pull of the Sun back toward it. From 2015 to 2025 the speed fell by only about \qty{0.01}{km/s} in each year, so the probe is close to equilibrium.
+4. Not exactly. In 35 years the speed fell from \qty{17.896}{km/s} to \qty{16.921}{km/s}, so a small net force acts: the pull of the Sun back toward it. From 2015 to 2025 the speed fell by only about \qty{0.01}{km/s} in each year, so the probe is close to equilibrium.
 :::
 
 ::: answer chk:inr-coasting-lab
@@ -155,9 +155,9 @@ The parts are 500 north for 1200 east, that is 5 north for 12 east.
 (a) In the frame of the road, the pen leaves the hand with the velocity of the car. Leave out the air: then no force acts on the pen along the road, so it keeps this velocity while it falls. The car slows down under it. So the pen lands ahead of the point below the hand.
 
 (b) Take the hand \qty{0.80}{m} above the floor, and a firm braking of \qty{6.0}{m/s^2} from a town speed of \qty{50}{km/h}, which is \qty{13.9}{m/s}. The pen falls from rest with the acceleration $g$, so by @eq:acc-x, $\qty{0.80}{m} = \tfrac12 g t^2$ and
-$$ t = \sqrt{\frac{2 \times \qty{0.80}{m}}{\const{g}}} = \qty{0.40}{s} . $$
-In this time the car slows by $\qty{6.0}{m/s^2} \times \qty{0.40}{s} = \qty{2.4}{m/s}$, so it still moves. The pen moves $v_0 t$ along the road and the car moves $v_0 t - \tfrac12 a t^2$, where $a = \qty{6.0}{m/s^2}$ is the braking. The pen lands ahead by
-$$ \tfrac12 a t^2 = \tfrac12 \times \qty{6.0}{m/s^2} \times (\qty{0.40}{s})^2 = \qty{0.49}{m} , $$
+$$ t = \sqrt{\frac{2 \times \qty{0.80}{m}}{\const{g}}} = \qty{0.404}{s} . $$
+In this time the car slows by $\qty{6.0}{m/s^2} \times \qty{0.404}{s} = \qty{2.4}{m/s}$, so it still moves. The pen moves $v_0 t$ along the road and the car moves $v_0 t - \tfrac12 a t^2$, where $a = \qty{6.0}{m/s^2}$ is the braking. The pen lands ahead by
+$$ \tfrac12 a t^2 = \tfrac12 \times \qty{6.0}{m/s^2} \times (\qty{0.404}{s})^2 = \qty{0.49}{m} , $$
 about half a metre. With a hand from \qty{0.5}{m} to \qty{1.0}{m} high and a braking from \qty{4}{m/s^2} to \qty{8}{m/s^2}, the answer lies between about \qty{0.2}{m} and \qty{0.8}{m}.
 
 (c) The fall gives $t^2 = 2h/g$, where $h$ is the height of the hand. So the distance is $\tfrac12 a t^2 = \tfrac12 a \times 2h/g = h a / g$. This holds while the car still moves when the pen lands. A car that has stopped no longer slows down.
