@@ -17,7 +17,7 @@ Các electron trong một dây đồng trôi với tốc độ chưa tới một
 :::
 
 ::: misconception mis:cur-battery-charge (Pin tích trữ điện tích và nhả nó ra)
-Pin cho năng lượng, không cho điện tích. Với mỗi electron rời cực âm của nó, có một electron đi vào cực dương, nên điện tích toàn phần của nó vẫn bằng không (@sec:cur-emf). Các phản ứng hoá học của nó sinh công $\mathcal{E}$ lên mỗi đơn vị điện tích đi qua nó. Một viên pin đã hết có số electron bằng một viên pin mới; thứ nó mất đi là các hoá chất cho năng lượng. Con số "mA h" trên một viên pin là điện tích có thể đi qua nó trước khi các phản ứng dừng lại.
+Pin cho năng lượng, không cho điện tích. Với mỗi electron rời cực âm của nó, có một electron đi vào cực dương, nên điện tích toàn phần của nó vẫn bằng không (@sec:cur-emf). Các phản ứng hóa học của nó sinh công $\mathcal{E}$ lên mỗi đơn vị điện tích đi qua nó. Một viên pin đã hết có số electron bằng một viên pin mới; thứ nó mất đi là các hóa chất cho năng lượng. Con số "mA h" trên một viên pin là điện tích có thể đi qua nó trước khi các phản ứng dừng lại.
 :::
 
 ::: misconception mis:cur-constant-current (Pin luôn cho cùng một dòng điện)

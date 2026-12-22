@@ -16,7 +16,7 @@ Bản chất của các hạt tải điện được biết đến muộn hơn n
 
 Kirchhoff công bố hai quy tắc của mình năm 1845, khi 21 tuổi, lúc ông còn là sinh viên của Franz Neumann ở Königsberg; tạp chí in tên ông là "Studiosus Kirchhoff" [@kirchhoff1845]. Hai năm sau, ông chứng minh rằng các phương trình của một mạng bất kì có đúng một nghiệm, và ông viết nghiệm đó bằng các tổng lấy trên các cây của mạng, tức là các đường nối tất cả các nút mà không tạo thành mạch vòng nào [@kirchhoff1847]. Đây là một trong những kết quả đầu tiên của lí thuyết đồ thị. Kirchhoff được biết đến nhiều hơn nhờ công trình sau này của ông cùng Bunsen về quang phổ của các nguyên tố, và nhờ định luật bức xạ nhiệt của ông.
 
-Kamerlingh Onnes phát hiện ra hiện tượng siêu dẫn năm 1911, ba năm sau khi phòng thí nghiệm của ông ở Leiden là nơi đầu tiên hoá lỏng được heli [@kamerlinghonnes1911; @kamerlinghonnes1912]. Ông nhận giải Nobel năm 1913. Phải tới năm 1957 mới có một lí thuyết về hiện tượng siêu dẫn, của Bardeen, Cooper và Schrieffer.
+Kamerlingh Onnes phát hiện ra hiện tượng siêu dẫn năm 1911, ba năm sau khi phòng thí nghiệm của ông ở Leiden là nơi đầu tiên hóa lỏng được heli [@kamerlinghonnes1911; @kamerlinghonnes1912]. Ông nhận giải Nobel năm 1913. Phải tới năm 1957 mới có một lí thuyết về hiện tượng siêu dẫn, của Bardeen, Cooper và Schrieffer.
 
 ## Đi tiếp về đâu
 

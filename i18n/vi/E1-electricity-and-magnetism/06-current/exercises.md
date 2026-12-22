@@ -59,7 +59,7 @@ Một dây nối dài dài $\qty{20}{m}$. Nó có hai lõi đồng, mỗi lõi c
 :::
 
 ::: exercise exr:cur-ohm-formula {level=2 kind=derivation}
-Ohm thấy rằng số đọc $X$ của kim la bàn trong thí nghiệm của ông khớp với $X = a/(b + x)$ cho một dây thử có chiều dài $x$ (@xp:cur-ohm). Hãy mô hình hoá cặp nhiệt điện của ông bằng một suất điện động $\mathcal{E}$ có điện trở trong $r$, lấy dây thử có tiết diện $A$ và điện trở suất $\rho$, và coi $X = kI$ với $k$ là một hằng số. (a) Chứng minh rằng mô hình này cho công thức của Ohm, và tìm $a$ và $b$. (b) Giải thích vì sao $a$ thay đổi khi Ohm thay đổi nhiệt độ của các mối hàn, còn $b$ thì không.
+Ohm thấy rằng số đọc $X$ của kim la bàn trong thí nghiệm của ông khớp với $X = a/(b + x)$ cho một dây thử có chiều dài $x$ (@xp:cur-ohm). Hãy mô hình hóa cặp nhiệt điện của ông bằng một suất điện động $\mathcal{E}$ có điện trở trong $r$, lấy dây thử có tiết diện $A$ và điện trở suất $\rho$, và coi $X = kI$ với $k$ là một hằng số. (a) Chứng minh rằng mô hình này cho công thức của Ohm, và tìm $a$ và $b$. (b) Giải thích vì sao $a$ thay đổi khi Ohm thay đổi nhiệt độ của các mối hàn, còn $b$ thì không.
 :::
 
 ::: exercise exr:cur-cell-record {level=2 kind=data}
@@ -99,7 +99,7 @@ Dùng bản ghi mẫu của @lab:cur-rc-discharge, với $C = \qty{107}{\mu F}$.
 :::
 
 ::: exercise exr:cur-rc-steps {level=3 kind=derivation}
-(a) Một tụ điện $C$ có hiệu điện thế $V_a$. Tại $t = 0$, nó được nối qua một điện trở $R$ với một nguồn có suất điện động $V_b$. Chứng minh rằng nhiệt lượng toả ra trong điện trở, cho tới khi tụ điện đạt tới $V_b$, bằng $\frac12 C(V_b - V_a)^2$. (b) Một tụ điện được nạp từ không tới $\mathcal{E}$ theo hai bước: trước hết với một nguồn $\mathcal{E}/2$, sau đó với một nguồn $\mathcal{E}$. Tìm tổng nhiệt lượng, và so sánh nó với @eq:cur-rc-heat. (c) Chứng minh rằng với $N$ bước bằng nhau, nhiệt lượng bằng $\frac12 C\mathcal{E}^2/N$. Điều này cho biết gì về một cách nạp điện cho tụ điện với ít hao phí?
+(a) Một tụ điện $C$ có hiệu điện thế $V_a$. Tại $t = 0$, nó được nối qua một điện trở $R$ với một nguồn có suất điện động $V_b$. Chứng minh rằng nhiệt lượng tỏa ra trong điện trở, cho tới khi tụ điện đạt tới $V_b$, bằng $\frac12 C(V_b - V_a)^2$. (b) Một tụ điện được nạp từ không tới $\mathcal{E}$ theo hai bước: trước hết với một nguồn $\mathcal{E}/2$, sau đó với một nguồn $\mathcal{E}$. Tìm tổng nhiệt lượng, và so sánh nó với @eq:cur-rc-heat. (c) Chứng minh rằng với $N$ bước bằng nhau, nhiệt lượng bằng $\frac12 C\mathcal{E}^2/N$. Điều này cho biết gì về một cách nạp điện cho tụ điện với ít hao phí?
 :::
 
 ::: exercise exr:cur-pwm {level=2 kind=computation}

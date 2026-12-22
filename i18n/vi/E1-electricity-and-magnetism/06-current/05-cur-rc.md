@@ -10,14 +10,14 @@ Cho đến đây, mọi dòng điện đều không đổi. Bây giờ ta đặt
 
 ## Nạp điện
 
-Trong @fig:cur-rc-circuit, khoá nối một tụ điện $C$ và một điện trở $R$ mắc nối tiếp với một nguồn có suất điện động $\mathcal{E}$. Điện trở này có thể là một điện trở, điện trở trong của nguồn, dây dẫn, hoặc cả ba gộp lại. Tại $t = 0$, tụ điện chưa có điện tích và khoá đóng lại.
+Trong @fig:cur-rc-circuit, khóa nối một tụ điện $C$ và một điện trở $R$ mắc nối tiếp với một nguồn có suất điện động $\mathcal{E}$. Điện trở này có thể là một điện trở, điện trở trong của nguồn, dây dẫn, hoặc cả ba gộp lại. Tại $t = 0$, tụ điện chưa có điện tích và khóa đóng lại.
 
 ::: figure fig:cur-rc-circuit {fig=e1-06-rc-circuit width=1 interactive=rc}
-Một nguồn $\mathcal{E}$, một điện trở $R$ và một tụ điện $C$. Khi khoá ở $a$, nguồn nạp điện cho tụ qua $R$. Khi khoá ở $b$, nguồn ra khỏi mạch và tụ điện phóng điện qua $R$. Dòng điện $I$ dương theo chiều mũi tên, và $Q$ là điện tích trên bản phía trên.
+Một nguồn $\mathcal{E}$, một điện trở $R$ và một tụ điện $C$. Khi khóa ở $a$, nguồn nạp điện cho tụ qua $R$. Khi khóa ở $b$, nguồn ra khỏi mạch và tụ điện phóng điện qua $R$. Dòng điện $I$ dương theo chiều mũi tên, và $Q$ là điện tích trên bản phía trên.
 :::
 
 ::: derivation der:cur-rc-charge (Nạp điện cho tụ điện qua một điện trở) {lean="none: physics3-lean does not state the solution of the RC equation yet; it is asked for"}
-Gọi $Q$ là điện tích trên tụ điện tại thời điểm $t$ và $I = \mathrm{d}Q/\mathrm{d}t$ là dòng điện. Tụ điện có hiệu điện thế $Q/C$ (@eq:cap-capacitance). Đi một vòng quanh mạch khi khoá ở $a$. Quy tắc vòng @eq:cur-loop-rule cho, tại mỗi thời điểm,
+Gọi $Q$ là điện tích trên tụ điện tại thời điểm $t$ và $I = \mathrm{d}Q/\mathrm{d}t$ là dòng điện. Tụ điện có hiệu điện thế $Q/C$ (@eq:cap-capacitance). Đi một vòng quanh mạch khi khóa ở $a$. Quy tắc vòng @eq:cur-loop-rule cho, tại mỗi thời điểm,
 $$ \mathcal{E} = IR + \frac{Q}{C} , \qquad\text{nên}\qquad \frac{\mathrm{d}Q}{\mathrm{d}t} = \frac{C\mathcal{E} - Q}{RC} . $$ {#eq:cur-rc-equation}
 Đặt $Q' = C\mathcal{E} - Q$. Khi đó $\mathrm{d}Q'/\mathrm{d}t = -Q'/RC$, có nghiệm là $Q' = Q'_0\,e^{-t/RC}$, như bạn có thể kiểm tra bằng cách lấy đạo hàm. Tại $t = 0$, $Q = 0$, nên $Q'_0 = C\mathcal{E}$. Vì vậy
 $$ Q = C\mathcal{E}\left(1 - e^{-t/RC}\right) , \qquad V_C = \mathcal{E}\left(1 - e^{-t/RC}\right) , \qquad I = \frac{\mathcal{E}}{R}\,e^{-t/RC} , $$ {#eq:cur-rc-charge}
@@ -34,10 +34,10 @@ Nạp điện cho một tụ điện $\qty{100}{\mu F}$ qua $\qty{10}{kΩ}$ từ
 
 ## Phóng điện
 
-Bây giờ chuyển khoá sang $b$ trong @fig:cur-rc-circuit. Nguồn ra khỏi mạch vòng, và tụ điện, với điện tích $Q_0$ và hiệu điện thế $V_0 = Q_0/C$, đẩy một dòng điện qua $R$.
+Bây giờ chuyển khóa sang $b$ trong @fig:cur-rc-circuit. Nguồn ra khỏi mạch vòng, và tụ điện, với điện tích $Q_0$ và hiệu điện thế $V_0 = Q_0/C$, đẩy một dòng điện qua $R$.
 
 ::: derivation der:cur-rc-discharge (Phóng điện của tụ điện qua một điện trở) {lean="none: physics3-lean does not state the solution of the RC equation yet; it is asked for"}
-Khi khoá ở $b$, quy tắc vòng cho $0 = IR + Q/C$, với $I = \mathrm{d}Q/\mathrm{d}t$. Vì vậy $\mathrm{d}Q/\mathrm{d}t = -Q/RC$, và
+Khi khóa ở $b$, quy tắc vòng cho $0 = IR + Q/C$, với $I = \mathrm{d}Q/\mathrm{d}t$. Vì vậy $\mathrm{d}Q/\mathrm{d}t = -Q/RC$, và
 $$ Q = Q_0\,e^{-t/RC} , \qquad V_C = V_0\,e^{-t/RC} , \qquad I = -\frac{V_0}{R}\,e^{-t/RC} . $$ {#eq:cur-rc-discharge}
 Dòng điện âm: nó chạy quanh mạch vòng ngược chiều mũi tên của @fig:cur-rc-circuit, ra khỏi bản dương, qua $R$ tới bản âm.
 :::
@@ -55,7 +55,7 @@ Năng lượng là $\frac12 CV^2 = \frac12 \times \qty{120e-6}{F} \times (\qty{3
 ::: derivation der:cur-rc-energy (Năng lượng trong quá trình nạp điện cho tụ điện) {lean="none: physics3-lean does not state the energy of the RC circuit yet; it is asked for"}
 Trong lúc tụ điện được nạp, nguồn sinh công $\mathcal{E}\,\mathrm{d}Q$ khi điện tích $\mathrm{d}Q$ đi qua nó. Trong cả quá trình nạp, từ $Q = 0$ đến $Q = C\mathcal{E}$, công của nguồn là
 $$ W = \mathcal{E} \times C\mathcal{E} = C\mathcal{E}^2 . $$
-Nhiệt toả ra trên điện trở là tích phân của $I^2R$ (@eq:cur-joule). Với dòng điện của @eq:cur-rc-charge,
+Nhiệt tỏa ra trên điện trở là tích phân của $I^2R$ (@eq:cur-joule). Với dòng điện của @eq:cur-rc-charge,
 $$ W_R = \int_0^\infty \frac{\mathcal{E}^2}{R^2}\,e^{-2t/RC}\,R\,\mathrm{d}t = \frac{\mathcal{E}^2}{R} \times \frac{RC}{2} = \frac12 C\mathcal{E}^2 . $$ {#eq:cur-rc-heat}
 Tụ điện tích trữ $\frac12 C\mathcal{E}^2$ (@eq:cap-energy). Vì vậy nguồn cho $C\mathcal{E}^2$, một nửa đi vào tụ điện và một nửa biến thành nhiệt trên điện trở:
 $$ C\mathcal{E}^2 = \frac12 C\mathcal{E}^2 + \frac12 C\mathcal{E}^2 . $$
@@ -81,7 +81,7 @@ Sai số của $V_C$ tính được tại $t = 3RC$, theo số bước trong m�
 
 ## Sóng vuông
 
-Bây giờ cho khoá chuyển qua lại giữa $a$ và $b$ nhiều lần. Khi đó tụ điện nhận một sóng vuông: hiệu điện thế $V_0$ trong một nửa mỗi chu kì $T_\mathrm{p}$, và bằng không trong nửa còn lại. Một chân của vi điều khiển bật và tắt liên tục cho sóng này. Sau vài chu kì, hiệu điện thế của tụ điện lặp lại trong mỗi chu kì, giữa một giá trị thấp nhất $V_\text{min}$ và một giá trị cao nhất $V_\text{max}$.
+Bây giờ cho khóa chuyển qua lại giữa $a$ và $b$ nhiều lần. Khi đó tụ điện nhận một sóng vuông: hiệu điện thế $V_0$ trong một nửa mỗi chu kì $T_\mathrm{p}$, và bằng không trong nửa còn lại. Một chân của vi điều khiển bật và tắt liên tục cho sóng này. Sau vài chu kì, hiệu điện thế của tụ điện lặp lại trong mỗi chu kì, giữa một giá trị thấp nhất $V_\text{min}$ và một giá trị cao nhất $V_\text{max}$.
 
 ::: derivation der:cur-rc-square (Tụ điện với một sóng vuông) {lean="none: physics3-lean does not state the periodic solution of the RC equation yet; it is asked for"}
 Đặt $\beta = e^{-T_\mathrm{p}/(2RC)}$, hệ số mà một hàm mũ giảm đi trong nửa chu kì. Trong nửa có nguồn, $V_C$ tăng từ $V_\text{min}$ về phía $V_0$. Theo @eq:cur-rc-charge với điểm bắt đầu tại $V_\text{min}$, khoảng cách $V_0 - V_C$ giảm theo hệ số $\beta$, nên $V_0 - V_\text{max} = (V_0 - V_\text{min})\,\beta$. Trong nửa không có nguồn, $V_C$ giảm theo hệ số $\beta$ (@eq:cur-rc-discharge), nên $V_\text{min} = V_\text{max}\,\beta$. Giải hai phương trình:
@@ -97,5 +97,5 @@ Hiệu điện thế của tụ điện (đường liền) với một sóng vu�
 ::: check chk:cur-rc
 1. Một tụ điện $\qty{47}{\mu F}$ được nạp điện qua $\qty{22}{kΩ}$. Tìm hằng số thời gian, và thời gian để đạt 90 % hiệu điện thế cuối cùng.
 2. Một tụ điện $\qty{10}{\mu F}$ được nạp tới $\qty{100}{V}$ rồi phóng điện qua một điện trở. Điện trở nhận bao nhiêu nhiệt lượng? Đáp số có phụ thuộc vào điện trở không?
-3. Trong mạch của @fig:cur-rc-circuit, khoá đã ở $a$ trong một thời gian dài. Dòng điện là bao nhiêu, và hiệu điện thế trên $R$ và trên $C$ là bao nhiêu?
+3. Trong mạch của @fig:cur-rc-circuit, khóa đã ở $a$ trong một thời gian dài. Dòng điện là bao nhiêu, và hiệu điện thế trên $R$ và trên $C$ là bao nhiêu?
 :::

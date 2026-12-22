@@ -1,12 +1,12 @@
 ---
 title: Điện thế của điện tích phân bố liên tục
 source: content/E1-electricity-and-magnetism/04-potential/04-pot-continuous.md
-source_hash: "dd451011"
+source_hash: "c34a0bd2"
 translator: agent
 reviewed_by: ""
 ---
 
-Trong Chương 2 ta đã tìm điện trường của một thanh, một vòng và một đĩa bằng cách cộng các vectơ, từng phần một, và phần lớn công việc là tìm những thành phần triệt tiêu nhau. Điện thế là một con số, nên các tổng ấy ngắn hơn: không có gì triệt tiêu theo hướng, và cuối cùng điện trường suy ra từ độ dốc của $V$.
+Hãy nhớ lại vòng tích điện của Chương 2. Mỗi phần nhỏ của vòng cho một mũi tên điện trường, và phần lớn công việc là tìm những thành phần triệt tiêu nhau. Điện thế của một phần nhỏ thì là một con số, không phải một mũi tên. Vì vậy các tổng cho thanh, vòng và đĩa ngắn hơn: không có gì triệt tiêu theo hướng, và cuối cùng điện trường suy ra từ hệ số góc của $V$.
 
 ## Tích phân
 
@@ -41,10 +41,10 @@ $$ v = \sqrt{\frac{2K}{m_\mathrm{p}}} = \sqrt{\frac{2 \times \qty{2.88e-16}{J}}{
 Tại tâm điện trường bằng không, và proton nằm yên ở đó. Nhưng dọc theo trục, tâm là đỉnh của một ngọn đồi của $V$, nên trạng thái nằm yên đó không bền.
 :::
 
-@fig:pot-ring-disc (a) vẽ $V$ dọc theo trục, và (b) vẽ điện trường suy ra từ độ dốc của nó. @fig:pot-ring-map vẽ các đường đẳng thế của vòng trong một mặt phẳng chứa trục. Tâm là một điểm yên ngựa, như trong @ex:pot-saddle: dọc theo trục, $V$ có giá trị lớn nhất tại đó, còn trong mặt phẳng của vòng thì có giá trị nhỏ nhất. Vì thế đường đẳng thế đi qua tâm tự cắt chính nó.
+@fig:pot-ring-disc (a) vẽ $V$ dọc theo trục, và (b) vẽ điện trường suy ra từ hệ số góc của nó. @fig:pot-ring-map vẽ các đường đẳng thế của vòng trong một mặt phẳng chứa trục. Tâm là một điểm yên ngựa, như trong @ex:pot-saddle: dọc theo trục, $V$ có giá trị lớn nhất tại đó, còn trong mặt phẳng của vòng thì có giá trị nhỏ nhất. Vì thế đường đẳng thế đi qua tâm tự cắt chính nó.
 
 ::: figure fig:pot-ring-disc {fig=e1-04-ring-disc width=1 interactive=ring-disc-potential}
-(a) Điện thế trên trục của vòng trong @ex:pot-ring ($R = \qty{5.0}{cm}$) và của đĩa trong @ex:pot-disc ($R = \qty{10}{cm}$), cả hai với $Q = \qty{10}{nC}$. Cả hai bắt đầu từ $\qty{1.80}{kV}$ tại tâm và tiến tới $kQ/z$ (nét đứt) ở xa. Các chấm đánh dấu $z = \qty{10}{cm}$. (b) Điện trường $E_z = -\mathrm{d}V/\mathrm{d}z$, tính từ độ dốc của các đường cong trong (a). Nó khớp với @eq:efl-ring và @eq:efl-disc.
+(a) Điện thế trên trục của vòng trong @ex:pot-ring ($R = \qty{5.0}{cm}$) và của đĩa trong @ex:pot-disc ($R = \qty{10}{cm}$), cả hai với $Q = \qty{10}{nC}$. Cả hai bắt đầu từ $\qty{1.80}{kV}$ tại tâm và tiến tới $kQ/z$ (nét đứt) ở xa. Các chấm đánh dấu $z = \qty{10}{cm}$. (b) Điện trường $E_z = -\mathrm{d}V/\mathrm{d}z$, tính từ hệ số góc của các đường cong trong (a). Nó khớp với @eq:efl-ring và @eq:efl-disc.
 :::
 
 ::: figure fig:pot-ring-map {fig=e1-04-ring-map width=1}
@@ -72,9 +72,9 @@ Tại $z = \qty{0.10}{m}$, biểu thức trong ngoặc bằng $(\sqrt{0{,}020} -
 Đĩa có bán kính gấp đôi vòng của @ex:pot-ring và cùng điện tích, vậy mà tâm của chúng có cùng điện thế, $\qty{1.80}{kV}$. Trên đĩa, giá trị trung bình của $1/s$ theo điện tích là $2/R$, nên tâm của đĩa có $V = 2kQ/R$.
 :::
 
-## Một mặt cầu
+## Quả cầu
 
-Với một mặt cầu, ta đã biết điện trường từ Chương 3, nên ta lấy tích phân của điện trường thay vì của điện tích, theo @eq:pot-difference và với $V = 0$ ở rất xa. Một [vỏ cầu mỏng]{.idx key="điện thế!của một vỏ cầu"} bán kính $R$ mang điện tích $Q$ có điện trường $kQ/r^2$ bên ngoài và không có điện trường bên trong (@der:gau-shell). Bên ngoài, tích phân từ rất xa giống như của một điện tích điểm, $V = kQ/r$. Bên trong $\mathbf{E} = \mathbf{0}$, nên $V$ giữ nguyên giá trị của nó tại mặt vỏ:
+Với một quả cầu, ta đã biết điện trường từ Chương 3, nên ta lấy tích phân của điện trường thay vì của điện tích, theo @eq:pot-difference và với $V = 0$ ở rất xa. Một [vỏ cầu mỏng]{.idx key="điện thế!của một vỏ cầu"} bán kính $R$ mang điện tích $Q$ có điện trường $kQ/r^2$ bên ngoài và không có điện trường bên trong (@der:gau-shell). Bên ngoài, tích phân từ rất xa giống như của một điện tích điểm, $V = kQ/r$. Bên trong $\mathbf{E} = \mathbf{0}$, nên $V$ giữ nguyên giá trị của nó tại mặt vỏ:
 $$ V = \frac{kQ}{R} \quad (r \le R) , \qquad V = \frac{kQ}{r} \quad (r \ge R) . $$ {#eq:pot-shell}
 Bên trong vỏ điện trường bằng không, nhưng điện thế thì không. Một điện tích ở bên trong không chịu lực nào, nhưng phải tốn công mới đưa được nó vào. Toàn bộ công đó đã được thực hiện trên đường tới mặt vỏ.
 
@@ -98,7 +98,7 @@ Một vỏ cầu (nét đứt) và một quả cầu đặc (nét liền) bán k
 
 Một [đường thẳng dài]{.idx key="điện thế!của một đường thẳng tích điện"} mang điện tích $\lambda$ trên một đơn vị chiều dài có điện trường $E = 2k\lambda/r$, @eq:gau-line. Giữa hai khoảng cách $a$ và $b$ tính từ đường thẳng, @eq:pot-difference cho
 $$ V_a - V_b = \int_a^b \frac{2k\lambda}{r}\,\mathrm{d}r = 2k\lambda\ln\frac{b}{a} = \frac{\lambda}{2\pi\varepsilon_0}\ln\frac{b}{a} . $$ {#eq:pot-line}
-Ở đây ta không thể chọn $V = 0$ ở rất xa. Khi $b$ tăng, $\ln b$ tăng không giới hạn, vì một đường thẳng không có đầu mang điện tích không giới hạn. Vì vậy với một đường thẳng, ta chọn gốc ở một khoảng cách nào đó, chẳng hạn tại ống ngoài của một sợi cáp.
+Ở đây ta không thể chọn $V = 0$ ở rất xa. Khi $b$ tăng, $\ln b$ tăng không giới hạn, vì một đường thẳng dài vô hạn mang điện tích không giới hạn. Vì vậy với một đường thẳng, ta chọn gốc ở một khoảng cách nào đó, chẳng hạn tại ống ngoài của một sợi cáp.
 
 ::: example ex:pot-coax (Điện áp của một cáp đồng trục)
 Lấy cáp đồng trục của @ex:gau-coax: một lõi dây bán kính $a = \qty{1.0}{mm}$ bên trong một ống bán kính $b = \qty{3.5}{mm}$, với $\lambda = \qty{5.0}{nC/m}$ trên lõi dây và $-\lambda$ trên ống. Tìm hiệu điện thế giữa lõi dây và ống.

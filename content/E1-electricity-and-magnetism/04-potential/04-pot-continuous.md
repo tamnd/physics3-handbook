@@ -2,7 +2,7 @@
 title: The potential of continuous charges
 ---
 
-In Chapter 2 we found the fields of a rod, a ring and a disc by adding vectors, piece by piece, and much of the work was to find the parts that cancel. The potential is a number, so the same sums are shorter: nothing cancels by direction, and the field follows from the slope of $V$ at the end.
+Think back to the charged ring of Chapter 2. Each piece of it gave an arrow of field, and much of the work was to find the parts of the arrows that cancel. The potential of a piece is a number, not an arrow. So the sums for a rod, a ring and a disc become shorter: nothing cancels by direction, and at the end the field follows from the slope of $V$.
 
 ## The integral
 
@@ -101,7 +101,7 @@ Take the coaxial cable of @ex:gau-coax: a wire of radius $a = \qty{1.0}{mm}$ ins
 
 Between them the field is that of the wire, so by @eq:pot-line
 $$ V_a - V_b = 2 \times \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-9}{C/m} \times \ln 3.5 = \qty{113}{V} . $$
-The wire is $\qty{113}{V}$ above the tube. The charge per length grows in proportion to the voltage, a relation that Chapter 5 calls the capacitance of the cable. @fig:pot-coax shows the equipotentials and the potential.
+So the wire is $\qty{113}{V}$ above the tube. Its charge per length grows in proportion to the voltage, a relation that Chapter 5 calls the capacitance of the cable. @fig:pot-coax shows the equipotentials and the potential.
 :::
 
 ::: figure fig:pot-coax {fig=e1-04-coax width=1}
@@ -110,7 +110,7 @@ The coaxial cable of @ex:pot-coax, with $a = \qty{1.0}{mm}$, $b = \qty{3.5}{mm}$
 
 A [rod]{.idx key="electric potential!of a rod"} of finite length $L$ with the charge $\lambda$ per length has a potential in closed form (@exr:pot-rod-ellipse). At a point at the distances $r_1$ and $r_2$ from the two ends,
 $$ V = k\lambda\ln\frac{r_1 + r_2 + L}{r_1 + r_2 - L} . $$ {#eq:pot-rod}
-The potential depends only on the sum $r_1 + r_2$. The points with one value of $r_1 + r_2$ make an ellipse with its foci at the ends of the rod. So the equipotentials of a rod are ellipses in a plane through the rod, @fig:pot-rod-map, and the field lines are the hyperbolas with the same foci. Close to the rod the ellipses are long and thin, like the cylinders round a line. Far away they become circles, as round a point charge.
+In this result $V$ depends only on the sum $r_1 + r_2$. All points with one value of $r_1 + r_2$ make an ellipse with its foci at the ends of the rod. So the equipotentials of a rod are ellipses in a plane through the rod, @fig:pot-rod-map, and the field lines are the hyperbolas with the same foci. Close to the rod the ellipses are long and thin, like the cylinders round a line. Far away they become circles, as round a point charge.
 
 ::: figure fig:pot-rod-map {fig=e1-04-rod-map width=1}
 The rod of @ex:efl-rod, $\qty{20}{cm}$ long with $\qty{10}{nC}$. The equipotentials (dashed) from @eq:pot-rod are ellipses with their foci at the ends of the rod, here at 0.4 to 2.5 kV. The field lines (solid) are hyperbolas with the same foci. At the point P, $\qty{5.0}{cm}$ from the middle of the rod, $V = \qty{1.30}{kV}$, and the slope of $V$ there gives the field $\qty{1.6e4}{V/m}$ of @ex:efl-rod.

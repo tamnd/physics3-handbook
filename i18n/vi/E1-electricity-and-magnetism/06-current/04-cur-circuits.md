@@ -27,7 +27,7 @@ trong đó một suất điện động được tính là dương nếu đườ
 (a) Quy tắc nút: các dòng điện $I_1$ và $I_2$ đi vào nút và $I_3$ đi ra khỏi nút, nên $I_1 + I_2 = I_3$. (b) Các dấu của quy tắc vòng. Khi đường đi qua một nguồn từ $-$ sang $+$, điện thế tăng một lượng $\mathcal{E}$; từ $+$ sang $-$, điện thế giảm một lượng $\mathcal{E}$. Khi đường đi qua một điện trở theo chiều dòng điện, điện thế giảm một lượng $IR$; ngược chiều dòng điện, điện thế tăng một lượng $IR$.
 :::
 
-Bạn không cần biết chiều của các dòng điện trước khi bắt đầu. Hãy cho mỗi nhánh một dòng điện với chiều tuỳ ý. Nếu đáp số của một dòng điện là âm, thì dòng điện đó chạy theo chiều ngược lại. Phương pháp như sau:
+Bạn không cần biết chiều của các dòng điện trước khi bắt đầu. Hãy cho mỗi nhánh một dòng điện với chiều tùy ý. Nếu đáp số của một dòng điện là âm, thì dòng điện đó chạy theo chiều ngược lại. Phương pháp như sau:
 
 1. Vẽ mạch điện, và cho mỗi nhánh một dòng điện có mũi tên.
 2. Viết quy tắc nút cho mọi nút trừ một nút. Nút cuối cùng không cho phương trình mới.
@@ -109,11 +109,11 @@ Một cách giải ngắn: gọi $V$ là điện thế của $a$ so với $b$, n
 $$ \frac{\mathcal{E}_1 - V}{R_1} + \frac{\mathcal{E}_2 - V}{R_2} = \frac{V}{R_3} . $$
 Thay số, $(\qty{12}{V} - V)/\qty{2.0}{Ω} + (\qty{6.0}{V} - V)/\qty{3.0}{Ω} = V/\qty{6.0}{Ω}$. Nhân với $\qty{6.0}{Ω}$: $\qty{36}{V} - 3V + \qty{12}{V} - 2V = V$, nên $V = \qty{8.0}{V}$. Khi đó $I_1 = \qty{4.0}{V}/\qty{2.0}{Ω} = \qty{2.0}{A}$, $I_2 = \qty{-2.0}{V}/\qty{3.0}{Ω} = \qty{-0.67}{A}$, và $I_3 = \qty{8.0}{V}/\qty{6.0}{Ω} = \qty{1.33}{A}$. Kiểm tra quy tắc nút: $2{,}0 - 0{,}67 = 1{,}33$.
 
-Dòng điện $I_2$ âm, nên $\qty{0.67}{A}$ chạy xuống qua nhánh bên phải, đi vào cực dương của $\mathcal{E}_2$. Nguồn $\mathcal{E}_1$ cho công suất $\mathcal{E}_1I_1 = \qty{24}{W}$. Nguồn $\mathcal{E}_2$ nhận $\qty{6.0}{V} \times \qty{0.67}{A} = \qty{4.0}{W}$: nếu đó là một ắc quy nạp lại được, công suất này đi vào năng lượng hoá học của nó. Các điện trở nhận $I_1^2R_1 = \qty{8.0}{W}$, $I_2^2R_2 = \qty{1.3}{W}$ và $I_3^2R_3 = \qty{10.7}{W}$. Tổng cộng, $\qty{4.0}{W} + \qty{8.0}{W} + \qty{1.3}{W} + \qty{10.7}{W} = \qty{24}{W}$, bằng công suất của $\mathcal{E}_1$, đúng như định luật bảo toàn năng lượng đòi hỏi. Một chiếc ô tô hoạt động theo cách này: khi động cơ chạy, máy phát điện của nó vừa nạp ắc quy vừa cấp điện cho các bóng đèn.
+Dòng điện $I_2$ âm, nên $\qty{0.67}{A}$ chạy xuống qua nhánh bên phải, đi vào cực dương của $\mathcal{E}_2$. Nguồn $\mathcal{E}_1$ cho công suất $\mathcal{E}_1I_1 = \qty{24}{W}$. Nguồn $\mathcal{E}_2$ nhận $\qty{6.0}{V} \times \qty{0.67}{A} = \qty{4.0}{W}$: nếu đó là một ắc quy nạp lại được, công suất này đi vào năng lượng hóa học của nó. Các điện trở nhận $I_1^2R_1 = \qty{8.0}{W}$, $I_2^2R_2 = \qty{1.3}{W}$ và $I_3^2R_3 = \qty{10.7}{W}$. Tổng cộng, $\qty{4.0}{W} + \qty{8.0}{W} + \qty{1.3}{W} + \qty{10.7}{W} = \qty{24}{W}$, bằng công suất của $\mathcal{E}_1$, đúng như định luật bảo toàn năng lượng đòi hỏi. Một chiếc ô tô hoạt động theo cách này: khi động cơ chạy, máy phát điện của nó vừa nạp ắc quy vừa cấp điện cho các bóng đèn.
 :::
 
 ::: remark rem:cur-unique (Chỉ một đáp số)
-Các quy tắc có luôn cho một đáp số duy nhất không? Với mọi mạng gồm các nguồn và các điện trở mà mỗi nhánh có điện trở $R > 0$, câu trả lời là có. Các phương trình là tuyến tính, và chúng có đúng một nghiệm. Giả sử hai bộ dòng điện đều thoả mãn các quy tắc. Hiệu của chúng thoả mãn quy tắc nút và quy tắc vòng với mọi suất điện động bằng không. Khi đó công suất tổng $\sum I^2R$ trên các điện trở bằng công suất của các nguồn, tức là bằng không, nên mọi dòng điện hiệu đều bằng không. Kirchhoff chứng minh điều này năm 1847, bằng một cách đếm các mạch vòng độc lập mà ngày nay là một khởi đầu của lí thuyết đồ thị [@kirchhoff1847].
+Các quy tắc có luôn cho một đáp số duy nhất không? Với mọi mạng gồm các nguồn và các điện trở mà mỗi nhánh có điện trở $R > 0$, câu trả lời là có. Các phương trình là tuyến tính, và chúng có đúng một nghiệm. Giả sử hai bộ dòng điện đều thỏa mãn các quy tắc. Hiệu của chúng thỏa mãn quy tắc nút và quy tắc vòng với mọi suất điện động bằng không. Khi đó công suất tổng $\sum I^2R$ trên các điện trở bằng công suất của các nguồn, tức là bằng không, nên mọi dòng điện hiệu đều bằng không. Kirchhoff chứng minh điều này năm 1847, bằng một cách đếm các mạch vòng độc lập mà ngày nay là một khởi đầu của lí thuyết đồ thị [@kirchhoff1847].
 :::
 
 ::: check chk:cur-circuits

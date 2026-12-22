@@ -13,7 +13,7 @@ Một tụ điện đã tích điện có $+Q$ trên một bản và $-Q$ trên 
 :::
 
 ::: figure fig:cap-mis-net-zero {fig=e1-05-net-zero width=1}
-Tích điện không làm thay đổi điện tích tổng của tụ điện. Mỗi bản là kim loại trung hoà: một hàng dấu cộng (các hạt nhân) và một hàng dấu trừ (các electron). (a) Khi công tắc mở, mỗi bản có sáu dấu mỗi loại, và điện tích tổng bằng không. (b) Khi công tắc đóng, nguồn điện đã chuyển ba electron từ bản trên, vòng qua mạch, đến bản dưới. Bản trên có $+Q$ và bản dưới có $-Q$, nên điện tích tổng vẫn bằng không. Cái mới là điện trường $\mathbf{E}$ giữa hai bản, nơi chứa năng lượng. Số dấu chỉ để minh họa.
+Tích điện không làm thay đổi điện tích tổng của tụ điện. Mỗi bản là kim loại trung hòa: một hàng dấu cộng (các hạt nhân) và một hàng dấu trừ (các electron). (a) Khi công tắc mở, mỗi bản có sáu dấu mỗi loại, và điện tích tổng bằng không. (b) Khi công tắc đóng, nguồn điện đã chuyển ba electron từ bản trên, vòng qua mạch, đến bản dưới. Bản trên có $+Q$ và bản dưới có $-Q$, nên điện tích tổng vẫn bằng không. Cái mới là điện trường $\mathbf{E}$ giữa hai bản, nơi chứa năng lượng. Số dấu chỉ để minh họa.
 :::
 
 ::: misconception mis:cap-dielectric-conducts (Điện môi cho một ít điện tích đi qua)
