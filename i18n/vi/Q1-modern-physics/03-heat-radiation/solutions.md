@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/03-heat-radiation/solutions.md
-source_hash: "dcf8c70b"
+source_hash: "804ca403"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,24 @@ reviewed_by: ""
 1. Theo Rayleigh-Jeans, độ chói tăng theo $T$, không giới hạn. Theo Wien, nó tăng theo $\mathrm{e}^{-c_2/(\lambda T)}$, tiến về một giá trị cố định khi $T$ tăng.
 2. Pin nhiệt điện ở $\qty{293}{K}$, và nó phát bức xạ ngược về vật đen. Số đọc là hiệu của hai độ chói, và hiệu này âm khi vật đen lạnh hơn pin nhiệt điện.
 3. Rayleigh-Jeans khớp khi $x$ nhỏ: sai lệch dưới 10 phần trăm khi $x$ nhỏ hơn khoảng 0,19. Wien khớp khi $x$ lớn: sai lệch dưới 10 phần trăm khi $x$ lớn hơn khoảng 2,3.
+:::
+
+::: answer chk:bbr-planck
+1. $1/(e - 1) = 0{,}582$.
+2. Khi $x = hc/(\lambda k_\mathrm{B}T)$ nhỏ, $e^{x} - 1 \approx x$, nên $B_\lambda \approx (2hc^2/\lambda^5)(\lambda k_\mathrm{B}T/(hc)) = 2ck_\mathrm{B}T/\lambda^4$.
+3. Hằng số của định luật dịch chuyển Wien của Lummer và Pringsheim, $\lambda_\mathrm{max}T = \qty{0.294}{cm K}$, và hằng số $a$ của mật độ năng lượng của hốc từ các phép đo của Kurlbaum.
+:::
+
+::: answer chk:bbr-integrals
+1. Tăng 8 lần: $n$ tăng theo $T^3$ (@eq:bbr-photon-number).
+2. Ở một $T$ cố định, $B_\lambda$ là một hằng số nhân với $x^5/(e^{x} - 1)$ và $B_\nu$ là một hằng số nhân với $x^3/(e^{x} - 1)$. Đạo hàm của $x^m/(e^{x} - 1)$ bằng 0 khi $m(e^{x} - 1) = xe^{x}$, hay $x = m(1 - e^{-x})$, với $m = 5$ hay 3.
+3. $\sigma = 2\pi^5k_\mathrm{B}^4/(15h^3c^2)$. Đơn vị là $\unit{J^4 K^-4}$ chia cho $\unit{J^3 s^3}$ và cho $\unit{m^2 s^-2}$, tức là $\unit{J s^-1 m^-2 K^-4}$, hay $\unit{W m^-2 K^-4}$.
+:::
+
+::: answer chk:bbr-cmb
+1. Hiệu của hai phổ gần bằng nhau gần như không phụ thuộc vào sự hiệu chuẩn của đầu thu. Một phép đo chỉ riêng bầu trời sẽ cần độ nhạy tuyệt đối của đầu thu ở mỗi tần số, một đại lượng khó biết chính xác.
+2. $\qty{7.6}{\micro K}$ là độ bất định thống kê của phép khớp trên thang của tệp. $\qty{0.57}{mK}$ bao gồm sai số hệ thống của sự hiệu chuẩn các nhiệt kế, vốn chung cho mọi điểm và không lộ ra trong độ phân tán của chúng.
+3. Kéo dài các bước sóng và tăng thể tích biến một phổ Planck ở $T$ thành một phổ Planck ở $T/s$ (@ex:bbr-redshift-shape). Một bóng đèn phát ra hệ số phát xạ của nó nhân với phổ Planck, và hệ số phát xạ là một tính chất của vật liệu ở mỗi bước sóng. Phổ bị kéo dài mang hệ số phát xạ sang các bước sóng khác, nên nó không phải là phổ của cùng bóng đèn đó ở bất kì nhiệt độ nào.
 :::
 
 ## Bài tập
@@ -146,4 +164,84 @@ $\lambda_\mathrm{max} = b/T = \qty{9.439}{\micro m}$. $\nu_\mathrm{max} = \qty{5
 
 ::: solution exr:bbr-rubens-line
 (a) Với sáu điểm từ $\qty{523}{K}$ đến $\qty{1773}{K}$, phương pháp bình phương tối thiểu cho hệ số góc $\qty{0.13290}{K^-1}$ và giá trị $-38{,}09$ tại $T = 0$, nên đường thẳng cho 0 ở $38{,}09/\qty{0.13290}{K^-1} = \qty{286.6}{K}$. Các phần dư, số đọc trừ đường thẳng, là $-0{,}42$, $-0{,}14$, $0{,}23$, $0{,}90$, $0{,}18$ và $-0{,}75$. (b) Định luật Rayleigh-Jeans có hệ số góc $132/(\qty{980}{K}) = \qty{0.13469}{K^-1}$. Hệ số góc của các số đọc nhỏ hơn 1,3 phần trăm. Đường thẳng qua các số đọc thẳng với sai lệch dưới 1 đơn vị, như định luật Rayleigh-Jeans tiên đoán, nhưng hơi kém dốc hơn. (c) Dời điểm không đi $\qty{6.4}{K}$ với cùng hệ số góc làm thay đổi mỗi giá trị của đường thẳng $0{,}13290 \times 6{,}4 = 0{,}85$. Con số này cỡ phần dư lớn nhất, nên sáu số đọc này không thể phân biệt một điểm không ở $\qty{286.6}{K}$ với một điểm không ở $\qty{293}{K}$.
+:::
+
+::: answer exr:bbr-mean-energy-values
+$0{,}951$ với $y = 0{,}1$, $0{,}582$ với $y = 1$ và $4{,}54 \times 10^{-4}$ với $y = 10$, so với 1 của dao động tử cổ điển.
+:::
+
+::: solution exr:bbr-mean-energy-values
+Theo @eq:bbr-mean-energy, $\bar{\varepsilon}/(k_\mathrm{B}T) = y/(e^{y} - 1)$. Với $y = 0{,}1$ giá trị này là $0{,}1/0{,}10517 = 0{,}951$, thấp hơn giá trị cổ điển 5 phần trăm. Với $y = 1$ nó là $1/1{,}71828 = 0{,}582$. Với $y = 10$ nó là $10/22025 = 4{,}54 \times 10^{-4}$: một mode có bậc gấp mười lần $k_\mathrm{B}T$ gần như không chứa năng lượng.
+:::
+
+::: answer exr:bbr-planck-limits
+(b) $x = 0{,}1877$, tức là $\lambda T = \qty{0.0767}{m K}$. (c) Chuỗi cho $0{,}90801$, trùng với giá trị chính xác đến năm chữ số.
+:::
+
+::: solution exr:bbr-planck-limits
+(a) Tỉ số là $(2hc^2/\lambda^5)/(e^{x} - 1)$ chia cho $2ck_\mathrm{B}T/\lambda^4$, tức là $(hc/(\lambda k_\mathrm{B}T))/(e^{x} - 1) = x/(e^{x} - 1)$. Khi $x$ nhỏ, $e^{x} - 1 = x(1 + x/2 + x^2/6 + \ldots)$, nên $x/(e^{x} - 1) = 1/(1 + x/2 + x^2/6 + \ldots) = 1 - x/2 - x^2/6 + x^2/4 + \ldots = 1 - x/2 + x^2/12 + \ldots$. (b) Định luật Rayleigh-Jeans cao quá 10 phần trăm khi $(e^{x} - 1)/x = 1{,}10$. Chuỗi cho $x/2 + x^2/6 = 0{,}10$, hay $x = 0{,}188$ làm giá trị đầu, và vài bước chia đôi trên phương trình chính xác cho $x = 0{,}1877$. Khi đó $\lambda T = c_2/x = \qty{0.0767}{m K}$: ở $\qty{300}{K}$ định luật chỉ đúng đến 10 phần trăm khi bước sóng trên $\qty{256}{\micro m}$. (c) $1 - 0{,}095 + 0{,}0030083 = 0{,}90801$, và $0{,}19/(e^{0{,}19} - 1) = 0{,}90801$. Số hạng tiếp theo của chuỗi, $-x^4/720$, vào khoảng $2 \times 10^{-6}$.
+:::
+
+::: answer exr:bbr-planck-constants
+$h/k_\mathrm{B} = \qty{4.79924e-11}{s K}$, $k_\mathrm{B} = \qty{1.38065e-23}{J/K}$ và $h = \qty{6.62607e-34}{J s}$, các giá trị chính xác.
+:::
+
+::: solution exr:bbr-planck-constants
+Từ $\lambda_\mathrm{max}T = hc/(4{,}9651142\,k_\mathrm{B})$, $h/k_\mathrm{B} = 4{,}9651142\,b/c = \qty{4.79924e-11}{s K}$. @eq:bbr-sigma là $\sigma = 2\pi^5k_\mathrm{B}/(15c^2(h/k_\mathrm{B})^3)$, nên $k_\mathrm{B} = 15\sigma c^2(h/k_\mathrm{B})^3/(2\pi^5) = \qty{1.38065e-23}{J/K}$, và $h = k_\mathrm{B} \times (h/k_\mathrm{B}) = \qty{6.62607e-34}{J s}$. Từ năm 2019 hệ SI cố định $h$, $k_\mathrm{B}$ và $c$, và các giá trị của $b$ và $\sigma$ được tính từ chúng theo @eq:bbr-sigma và @eq:bbr-root-five. Phép tính đi ngược lại cùng các hệ thức đó, nên nó trả lại đúng các giá trị chính xác. Năm 1901 chiều đi ngược lại: $b$ và $a$ được đo, và $h$ và $k_\mathrm{B}$ ra đời cùng các sai số của các phép đo.
+:::
+
+::: answer exr:bbr-rk-planck
+(a) Định luật Planck cho $-22{,}47$; $-12{,}22$; 0; $30{,}21$; $63{,}92$; $97{,}91$; 132; $166{,}15$ và $200{,}33$. Các phần dư của nó là $1{,}87$; $0{,}42$; 0; $0{,}79$; $0{,}58$; $0{,}19$; 0; $-1{,}65$ và $-3{,}53$. Các phần dư của đường thẳng Rayleigh-Jeans là $7{,}42$; $1{,}67$; 0; $0{,}02$; $-0{,}15$; $-0{,}23$; 0; $-1{,}17$ và $-2{,}55$. (b) $1{,}49$ cho định luật Planck và $2{,}70$ cho đường thẳng Rayleigh-Jeans. (c) Số đọc tại $\qty{85}{K}$: định luật Planck lệch khỏi nó $1{,}87$, đường thẳng lệch $7{,}42$.
+:::
+
+::: hint exr:bbr-rk-planck
+(a) Ở một bước sóng cố định, $B_\lambda(T)$ là một hằng số nhân với $1/(e^{\theta/T} - 1)$, và hằng số triệt tiêu trong @eq:bbr-isochromat. Đường thẳng Rayleigh-Jeans là $132(T - \qty{293}{K})/(\qty{980}{K})$ (@exr:bbr-fluorspar). (b) Cả hai định luật cho 0 tại $\qty{293}{K}$ và 132 tại $\qty{1273}{K}$ do cách chọn thang, nên hai trong chín phần dư bằng 0 với cả hai.
+:::
+
+::: solution exr:bbr-rk-planck
+(a) Với $P(T) = 1/(e^{\theta/T} - 1)$ và $\theta = \qty{281.0}{K}$, định luật Planck trên thang của @eq:bbr-isochromat là $E(T) = 132(P(T) - P(\qty{293}{K}))/(P(\qty{1273}{K}) - P(\qty{293}{K}))$. Nó cho các giá trị trong đáp số. Đường thẳng Rayleigh-Jeans cho $-28{,}02$; $-13{,}47$; 0; $30{,}98$; $64{,}65$; $98{,}33$; 132; $165{,}67$ và $199{,}35$, và từ đó có các phần dư. (b) Tổng bình phương của chín phần dư là $19{,}9$ với định luật Planck và $65{,}7$ với đường thẳng. Chia cho 9 rồi lấy căn bậc hai, ta được $1{,}49$ và $2{,}70$. (c) Trên $\qty{293}{K}$, $x = \theta/T$ nhỏ hơn 1, và hai định luật khác nhau ít hơn 1. Các phần dư của chúng ở đó đều nhỏ hơn $3{,}6$ về độ lớn, và các phần dư của đường thẳng nhỏ hơn một chút. Tại $\qty{85}{K}$, $x = 3{,}31$, và hai định luật khác nhau $5{,}5$. Số đọc $-20{,}6$ cao hơn định luật Planck $1{,}87$ và cao hơn đường thẳng $7{,}42$. Phần lớn sự khác nhau của hai căn quân phương đến từ số đọc này. Phần dư lớn nhất của định luật Planck, $-3{,}53$ tại $\qty{1773}{K}$, gần với con số $3{,}2$ mà Rubens và Kurlbaum tìm được với công thức của Planck năm 1900.
+:::
+
+::: answer exr:bbr-band-fraction
+(c) $0{,}122$ dưới $\qty{400}{nm}$ và $0{,}512$ trên $\qty{700}{nm}$, nên $0{,}366$ trong vùng nhìn thấy. Số hạng đầu cho $0{,}1217$, so với tổng $0{,}1218$.
+:::
+
+::: solution exr:bbr-band-fraction
+(a) Các bước sóng dưới $\lambda$ là các tần số trên $c/\lambda$, tức là các giá trị của $x = h\nu/(k_\mathrm{B}T)$ trên $x_0 = hc/(\lambda k_\mathrm{B}T) = c_2/(\lambda T)$. Theo @eq:bbr-total, độ trưng trong dải này là cùng thừa số đó nhân với $\int_{x_0}^{\infty}x^3\,\mathrm{d}x/(e^{x} - 1)$. Toàn bộ độ trưng có tích phân $\pi^4/15$, nên phần đó là $F(x_0)$. (b) Với $x > 0$, $1/(e^{x} - 1) = \sum_{n \ge 1}e^{-nx}$, và mọi số hạng đều dương, nên tổng và tích phân có thể đổi chỗ. Ba lần tích phân từng phần cho $\int_{x_0}^{\infty}x^3e^{-nx}\,\mathrm{d}x = e^{-nx_0}(x_0^3/n + 3x_0^2/n^2 + 6x_0/n^3 + 6/n^4)$. (c) Tại $\qty{400}{nm}$, $x_0 = c_2/(\qty{400e-9}{m} \times \qty{5772}{K}) = 6{,}232$, và tổng cho $F = 0{,}1218$. Số hạng $n = 1$ cho $0{,}1217$; số hạng $n = 2$ nhỏ hơn hơn 1000 lần. Tại $\qty{700}{nm}$, $x_0 = 3{,}561$, và $F = 0{,}4882$, nên phần trên $\qty{700}{nm}$ là $0{,}512$. Vùng nhìn thấy có $0{,}4882 - 0{,}1218 = 0{,}366$. Đây là các phần của vật đen trong @exr:bbr-solar-fractions.
+:::
+
+::: answer exr:bbr-wien-iteration
+$4{,}966310$; $4{,}965156$; $4{,}965116$; $4{,}9651143$ và $4{,}96511423$: sáu chữ số đúng sau bốn bước. Phương pháp Newton có mười chữ số sau hai bước.
+:::
+
+::: solution exr:bbr-wien-iteration
+Với $g(x) = 5(1 - e^{-x})$, các bước là $4{,}966310$; $4{,}965156$; $4{,}965116$; $4{,}9651143$ và $4{,}96511423$, so với nghiệm $4{,}965114232$. Bước thứ tư là bước đầu tiên có sáu chữ số đúng. Gần nghiệm $x^*$, $x_{k+1} - x^* = g(x_k) - g(x^*) \approx g'(x^*)(x_k - x^*)$, và $g'(x) = 5e^{-x}$. Tại nghiệm $5e^{-x^*} = 5 - x^* = 0{,}0349$, vì $x^* = 5 - 5e^{-x^*}$. Vậy mỗi bước làm sai số nhỏ đi khoảng 29 lần, và thêm khoảng một chữ số rưỡi. Phương pháp Newton nhân đôi số chữ số đúng sau mỗi bước (@ex:bbr-newton-root), nhưng nó cần đạo hàm. Phép lặp hội tụ vì $\lvert g'(x^*)\rvert < 1$.
+:::
+
+::: answer exr:bbr-penzias
+(a) $\qty{7.35}{cm}$ và $y = 0{,}05595$. (b) $0{,}9723$, thấp hơn $2{,}8$ phần trăm. (c) $\qty{205.8}{GHz}$. Một điểm ở $\qty{4.08}{GHz}$ khớp với một vật đen ở một nhiệt độ nào đó, nhưng nó cũng khớp với nhiều phổ khác.
+:::
+
+::: solution exr:bbr-penzias
+(a) $\lambda = c/\nu = \qty{7.35}{cm}$, và $y = h\nu/(k_\mathrm{B}T) = 0{,}05595$. (b) Theo @exr:bbr-planck-limits tỉ số là $y/(e^{y} - 1) = 0{,}9723$, nên ở tần số này định luật Planck gần định luật Rayleigh-Jeans. (c) Đỉnh của $B_\nu$ ở $2{,}821439\,k_\mathrm{B}T/h = \qty{205.8}{GHz}$, gấp năm mươi lần tần số của phép đo. Một điểm cho một con số, và luôn có một vật đen ở một nhiệt độ nào đó đi qua một điểm. Hình dạng, đỉnh và sự giảm ở tần số cao mới cho thấy một vật đen. Chúng nằm ở nơi không khí hấp thụ, và chúng phải chờ các phép đo ở trên tầng khí quyển.
+:::
+
+::: answer exr:bbr-firas-three
+(a) $T = \qty{2.725019}{K}$, $\sigma_T = \qty{2.32e-5}{K}$ và $\chi^2 = 6{,}96$ với 2 bậc tự do. (b) Tỉ số là $3{,}06$: ba điểm mang $10{,}7$ phần trăm trọng số, chứ không phải $7{,}0$ phần trăm. (c) Một $\chi^2$ lớn bằng hay lớn hơn giá trị này xuất hiện do ngẫu nhiên trong 3 phần trăm số phép khớp.
+:::
+
+::: solution exr:bbr-firas-three
+(a) Các điểm có $\sigma_i = 18$, 18 và 16 kJy/sr. Hai bước của @eq:bbr-fit-t cho $T = \qty{2.725019}{K}$, với $\sigma_T = (\sum J_i^2/\sigma_i^2)^{-1/2} = \qty{2.32e-5}{K}$ và $\chi^2 = 6{,}96$. (b) Tỉ số là $2{,}32/0{,}7578 = 3{,}06$. Trọng số của ba điểm trong $\sum J_i^2/\sigma_i^2$ là $1/3{,}06^2 = 0{,}107$ trọng số của cả 43 điểm, lớn hơn $3/43 = 0{,}070$. Các điểm này có $\sigma_i$ nhỏ nhất trong tệp, và $J_i = \partial B_\nu/\partial T$ lớn gần đỉnh. (c) Với 2 bậc tự do, xác suất của một $\chi^2$ trên $c$ là $e^{-c/2}$, bằng $0{,}031$ với $c = 6{,}96$. Giá trị này cao nhưng không phải không thể; với ba điểm nó nói lên ít điều.
+:::
+
+::: answer exr:bbr-firas-chi2
+(a) $(15{,}33/7{,}578)^2 = 4{,}09$, và $49{,}19 - 45{,}10 = 4{,}09$. (b) $T_\mathrm{best}$ giữ nguyên, $\sigma_T = \qty{15.16}{\micro K}$ và $\chi^2_\mathrm{min} = 11{,}3$, nhỏ hơn 42 nhiều: các độ bất định sẽ là quá lớn. (c) $T = \qty{2.7250003}{K}$ và $\chi^2 = 45{,}02$: nhiệt độ dịch lùi $\qty{15}{\micro K}$, và $\chi^2$ thay đổi ít hơn $0{,}1$.
+:::
+
+::: hint exr:bbr-firas-chi2
+(a) Với $\Delta = T - T_0$, $\chi^2 = \sum(r_i - J_i\Delta)^2/\sigma_i^2$ là một đa thức bậc 2 theo $\Delta$. (c) Tệp cho các phần dư theo kJy/sr, và 1 MJy/sr là $\qty{1e-20}{W m^-2 sr^-1 Hz^-1}$.
+:::
+
+::: solution exr:bbr-firas-chi2
+(a) Với mô hình tuyến tính, $\chi^2(\Delta) = \sum r_i^2/\sigma_i^2 - 2\Delta\sum J_ir_i/\sigma_i^2 + \Delta^2\sum J_i^2/\sigma_i^2$. Cực tiểu của nó ở $\Delta^* = \sum J_ir_i/\sigma_i^2 / \sum J_i^2/\sigma_i^2$, chính là @eq:bbr-fit-t, và phép bổ sung bình phương cho $\chi^2 = \chi^2_\mathrm{min} + (\Delta - \Delta^*)^2\sum J_i^2/\sigma_i^2$. Tổng cuối là $1/\sigma_T^2$. Tại $\qty{2.725}{K}$, $(15{,}33/7{,}578)^2 = 4{,}09$, bằng $49{,}19 - 45{,}10$. Đây là quy tắc của @fig:bbr-firas-fit: $\chi^2$ tăng 1 khi cách cực tiểu một $\sigma_T$. (b) Khi mọi $\sigma_i$ tăng gấp đôi, mọi trọng số nhân với $1/4$. $T$ tốt nhất là tỉ số của hai tổng có trọng số và giữ nguyên. $\sigma_T$ tăng gấp đôi thành $\qty{15.16}{\micro K}$, và $\chi^2_\mathrm{min}$ thành $45{,}10/4 = 11{,}3$. Với 42 bậc tự do, một $\chi^2$ gần 11 nói rằng các điểm phân tán ít hơn nhiều so với độ bất định của chúng, và các độ bất định khi đó là quá lớn. (c) Phép khớp cho $T = \qty{2.7250003}{K}$ và $\chi^2 = 45{,}02$. Sự thay đổi của $c_2$ thay đổi mọi giá trị của mô hình giống như một thay đổi $\qty{15}{\micro K}$ của $T$, nên phép khớp đưa thay đổi đó vào $T$, và các phần dư gần như giữ nguyên. Một sai số tác động như một độ dịch của tham số của phép khớp không lộ ra trong $\chi^2$. Chỉ một phép so sánh với một thang độc lập, ở đây là các hằng số ngày nay, mới tìm ra nó.
 :::

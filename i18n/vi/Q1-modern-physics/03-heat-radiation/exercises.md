@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/03-heat-radiation/exercises.md
-source_hash: "21f41075"
+source_hash: "db70683e"
 translator: agent
 reviewed_by: ""
 ---
 
-Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu. Lấy $\sigma = \const{sigma}$, $b = \const{b}$ và $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. Số liệu của Rubens và Kurlbaum nằm trong `data/Q1/rubens-kurlbaum1901/`, và phổ của Mặt Trời nằm trong `data/Q1/solar-am0/`.
+Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu. Lấy $\sigma = \const{sigma}$, $b = \const{b}$ và $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. Số liệu của Rubens và Kurlbaum nằm trong `data/Q1/rubens-kurlbaum1901/`, phổ của Mặt Trời nằm trong `data/Q1/solar-am0/`, và phổ của FIRAS nằm trong `data/Q1/cobe-firas/`.
 
 ## Vật đen và hốc
 
@@ -68,4 +68,46 @@ Dùng `rubens-kurlbaum1901/extract/fluorspar.csv`. (a) Chứng tỏ rằng trên
 
 ::: exercise exr:bbr-rubens-line (Một đường thẳng qua các số đọc nóng) {level=3 kind=data}
 Dùng `rubens-kurlbaum1901/extract/rocksalt.csv`. (a) Làm khớp một đường thẳng bằng phương pháp bình phương tối thiểu với sáu số đọc từ $\qty{523}{K}$ đến $\qty{1773}{K}$, với trọng số bằng nhau. Cho hệ số góc, nhiệt độ mà ở đó đường thẳng cho 0, và phần dư lớn nhất. (b) So sánh hệ số góc với hệ số góc $132/(\qty{980}{K})$ của định luật Rayleigh-Jeans. (c) Đường thẳng cho 0 ở một nhiệt độ thấp hơn $\qty{293}{K}$ vài kelvin. Nếu dời điểm không về $\qty{293}{K}$, giữ nguyên hệ số góc, thì đường thẳng thay đổi bao nhiêu? So sánh điều này với các phần dư.
+:::
+
+## Các lượng tử của Planck
+
+::: exercise exr:bbr-mean-energy-values (Năng lượng trung bình với ba cỡ bậc) {level=1 kind=computation}
+Tìm năng lượng trung bình @eq:bbr-mean-energy của một dao động tử, theo đơn vị $k_\mathrm{B}T$, với $y = h\nu/(k_\mathrm{B}T) = 0{,}1$, 1 và 10. So sánh mỗi giá trị với giá trị cổ điển.
+:::
+
+::: exercise exr:bbr-planck-limits (Giới hạn cổ điển đến nhanh đến đâu) {level=2 kind=derivation}
+(a) Chứng tỏ rằng @eq:bbr-planck-lambda chia cho @eq:bbr-rj-lambda bằng $x/(e^{x} - 1)$ với $x = c_2/(\lambda T)$, và rằng $x/(e^{x} - 1) = 1 - x/2 + x^2/12 + \ldots$ khi $x$ nhỏ. (b) Tìm giá trị của $x$ tại đó định luật Rayleigh-Jeans cao quá 10 phần trăm, và tích $\lambda T$ ở đó. (c) So sánh ba số hạng của chuỗi trong (a) tại $x = 0{,}19$ với giá trị chính xác.
+:::
+
+::: exercise exr:bbr-planck-constants (Phép tính của Planck với các con số ngày nay) {level=2 kind=computation}
+Làm phép tính của @ex:bbr-planck-numbers với $b = \const{b}$, $\sigma = \const{sigma}$ và nghiệm $4{,}9651142$ của @eq:bbr-root-five. Dùng @eq:bbr-sigma thay cho hằng số $a$. Cho $h/k_\mathrm{B}$, $k_\mathrm{B}$ và $h$ với sáu chữ số, và giải thích vì sao bạn nhận lại đúng các giá trị chính xác của $h$ và $k_\mathrm{B}$.
+:::
+
+::: exercise exr:bbr-rk-planck (Định luật Planck so với các số đọc của muối mỏ) {level=3 kind=data}
+Dùng `rubens-kurlbaum1901/extract/rocksalt.csv` và $\theta = c_2/\lambda = \qty{281.0}{K}$. (a) Tính định luật Planck trên thang của @eq:bbr-isochromat tại chín nhiệt độ của các số đọc, và các phần dư, số đọc trừ định luật. Làm tương tự cho đường thẳng Rayleigh-Jeans. (b) Cho căn quân phương của chín phần dư của mỗi định luật. (c) Số đọc nào phân biệt được hai định luật, và mỗi định luật lệch khỏi nó bao nhiêu?
+:::
+
+## Hằng số Stefan từ định luật Planck
+
+::: exercise exr:bbr-band-fraction (Phần công suất dưới một bước sóng) {level=2 kind=derivation}
+(a) Chứng tỏ rằng phần độ trưng của một vật đen ở các bước sóng dưới $\lambda$ là $F(x_0) = (15/\pi^4)\int_{x_0}^{\infty}x^3\,\mathrm{d}x/(e^{x} - 1)$ với $x_0 = c_2/(\lambda T)$. (b) Khai triển $1/(e^{x} - 1)$ như trong @der:bbr-zeta-four, và chứng tỏ rằng $F(x_0) = (15/\pi^4)\sum_{n=1}^{\infty}e^{-nx_0}(x_0^3/n + 3x_0^2/n^2 + 6x_0/n^3 + 6/n^4)$. (c) Với một vật đen ở $\qty{5772}{K}$, tìm các phần công suất dưới $\qty{400}{nm}$ và trên $\qty{700}{nm}$. Tại $\qty{400}{nm}$, số hạng đầu gần tổng đến đâu?
+:::
+
+::: exercise exr:bbr-wien-iteration (Một nghiệm không cần đạo hàm) {level=2 kind=computation}
+Giải @eq:bbr-root-five bằng phép lặp $x_{k+1} = 5(1 - e^{-x_k})$ từ $x_0 = 5$. Sau bao nhiêu bước thì sáu chữ số là đúng? Chứng tỏ rằng sau mỗi bước sai số nhỏ đi theo thừa số $5e^{-x}$ tại nghiệm, khoảng $0{,}035$, và so sánh với phương pháp Newton trong @ex:bbr-newton-root.
+:::
+
+## Bức xạ phông vi sóng vũ trụ
+
+::: exercise exr:bbr-penzias (Điểm đo của Penzias và Wilson) {level=1 kind=computation}
+Penzias và Wilson đo được $\qty{3.5}{K}$ ở $\qty{4.08}{GHz}$. Coi bầu trời là một vật đen ở $\qty{3.5}{K}$. (a) Tìm bước sóng và $y = h\nu/(k_\mathrm{B}T)$ ở tần số này. (b) Định luật Planck thấp hơn định luật Rayleigh-Jeans ở đó theo thừa số nào? (c) Tìm tần số của đỉnh của $B_\nu$. Vì sao một điểm đo duy nhất của họ không thể cho thấy bức xạ có phổ của một vật đen?
+:::
+
+::: exercise exr:bbr-firas-three (Ba điểm gần đỉnh) {level=2 kind=data}
+Dùng ba điểm của `cobe-firas/extract/firas-monopole.csv` tại $\qty{4.99}{cm^-1}$, $\qty{5.45}{cm^-1}$ và $\qty{5.90}{cm^-1}$. (a) Làm khớp $T$ bằng @eq:bbr-fit-t từ $T_0 = \qty{2.725}{K}$, và cho $\sigma_T$ và $\chi^2$. (b) 43 điểm cho $\sigma_T = \qty{7.578e-6}{K}$. Nếu mọi điểm có cùng trọng số, ba điểm sẽ cho một $\sigma_T$ lớn hơn $\sqrt{43/3} = 3{,}79$ lần. Vì sao tỉ số nhỏ hơn? (c) $\chi^2$ của ba điểm có hợp lí không?
+:::
+
+::: exercise exr:bbr-firas-chi2 (Điều chi bình phương cho thấy và điều nó không cho thấy) {level=3 kind=data}
+(a) Dùng mô hình tuyến tính của @lab:bbr-firas-fit để chứng tỏ rằng gần cực tiểu $\chi^2(T) = \chi^2_\mathrm{min} + ((T - T_\mathrm{best})/\sigma_T)^2$. Kiểm tra điều đó tại $T = \qty{2.725}{K}$, với $T_\mathrm{best} - \qty{2.725}{K} = \qty{15.33}{\micro K}$, $\sigma_T = \qty{7.578}{\micro K}$, $\chi^2_\mathrm{min} = 45{,}10$ và $\chi^2(\qty{2.725}{K}) = 49{,}19$. (b) Nếu mọi $\sigma_i$ lớn gấp đôi, thì $T_\mathrm{best}$, $\sigma_T$ và $\chi^2_\mathrm{min}$ sẽ là bao nhiêu, và bạn sẽ kết luận gì từ $\chi^2$ này? (c) Lập lại các cường độ dưới dạng $B_\nu(\nu_i, \qty{2.725}{K})$ với $h$ và $k_\mathrm{B}$ ngày nay, cộng với các phần dư của tệp, và làm khớp chúng. So sánh $T$ và $\chi^2$ với bài thực hành, và giải thích vì sao $\chi^2$ không cho thấy độ dịch $\qty{15}{\micro K}$.
 :::
