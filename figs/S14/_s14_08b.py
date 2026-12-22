@@ -17,7 +17,12 @@ is a smooth made-up curve for each run, the same for both scales (the third law)
 of 0.3 N (the needle shakes, the frame blurs) and is rounded to 0.5 N. numpy default_rng(808). For each run: the slope
 of the line through the origin that fits the readings of B against those of A, and the mean and the range of B - A.
 
-SKATERS (mis:trd-bigger-pushes): skaters of 80 kg and 40 kg push each other apart with 120 N: 1.5 and 3.0 m/s^2.
+CRASH (mis:trd-bigger-pushes, fig:trd-mis-crash, a MODEL, not a measurement): cart A of 1.0 kg at 0.50 m/s runs into
+cart B of 0.25 kg at rest. A light spring bumper, no losses: while they touch, the force between them is a half
+sine of 0.050 s, from 10 ms to 60 ms. The area is 2 m v0 with the reduced mass m = 0.20 kg: 0.20 N s, so the largest
+force is pi 0.20 / (2 0.050) = 6.3 N. A slows from 0.50 to 0.30 m/s, B speeds up from 0 to 0.80 m/s.
+BOOK (mis:trd-weight-normal-pair, fig:trd-mis-book): a book of weight 10 N on a table: the push of the table is 10 N;
+a hand presses down with 15 N: 25 N; the table is gone: 0 N. The weight stays 10 N.
 """
 
 import csv
@@ -149,10 +154,34 @@ assert " ".join(f"{a:g}/{b:g}" for _, a, b in LAB_TAB) == \
 assert sum(b - a for _, a, b in LAB_TAB) == 0.0
 
 
-# ------------------------------------------------------------------------------------------------ section 7
-SK_M1, SK_M2, SK_F = 80.0, 40.0, 120.0
-SK_A1, SK_A2 = SK_F / SK_M1, SK_F / SK_M2
-assert (SK_A1, SK_A2) == (1.5, 3.0)
+# ------------------------------------------------------------------------------------------------ section 7 (a model)
+CR_MA, CR_MB, CR_V0 = 1.0, 0.25, 0.50          # kg, kg, m/s
+CR_T0, CR_T = 0.010, 0.050                     # s: the bumpers touch from CR_T0 for CR_T
+CR_MU = CR_MA * CR_MB / (CR_MA + CR_MB)        # the reduced mass
+CR_J = 2 * CR_MU * CR_V0                       # the area of each force graph (N s)
+CR_FMAX = math.pi * CR_J / (2 * CR_T)
+CR_DVA, CR_DVB = -CR_J / CR_MA, CR_J / CR_MB
+
+
+def crash_force(t):
+    """The push of cart A on cart B (N) at the time t (s); the push of B on A is the same with a minus sign."""
+    return CR_FMAX * math.sin(math.pi * (t - CR_T0) / CR_T) if CR_T0 <= t <= CR_T0 + CR_T else 0.0
+
+
+def crash_area(t):
+    """The area under the graph of crash_force from 0 to t (N s)."""
+    x = min(max(t - CR_T0, 0.0), CR_T)
+    return CR_FMAX * CR_T / math.pi * (1 - math.cos(math.pi * x / CR_T))
+
+
+assert f"{CR_MU:.2f} {CR_J:.2f} {CR_FMAX:.2f} {CR_DVA:.2f} {CR_DVB:.2f}" == "0.20 0.20 6.28 -0.20 0.80"
+assert f"{CR_V0 + CR_DVA:.2f} {CR_DVB:.2f} {crash_area(1.0):.3f}" == "0.30 0.80 0.200"
+assert abs(CR_MA * CR_V0 - (CR_MA * (CR_V0 + CR_DVA) + CR_MB * CR_DVB)) < 1e-12        # the momentum stays the same
+assert abs(0.5 * CR_MA * CR_V0 ** 2 - 0.5 * CR_MA * (CR_V0 + CR_DVA) ** 2 - 0.5 * CR_MB * CR_DVB ** 2) < 1e-12  # no losses
+assert f"{1.0 * 0.20:.2f} {0.25 * 0.80:.2f}" == "0.20 0.20"     # the products m dv of the text
+# the book of fig:trd-mis-book: weight, push of the hand, push of the table (N)
+BOOK = [(10.0, 0.0, 10.0), (10.0, 15.0, 25.0), (10.0, 0.0, 0.0)]
+assert all(w + h == t for w, h, t in BOOK[:2])
 
 
 if __name__ == "__main__":
@@ -173,7 +202,7 @@ if __name__ == "__main__":
         print("   B:", " ".join(f"{x:g}" for x in b))
     print(f"lab all: n {LAB_N}, slope {LAB_ALL[0]:.4f}, mean diff {LAB_ALL[1]:.3f}, range {LAB_ALL[2]} {LAB_ALL[3]}; "
           f"max reading {LAB_MAXREAD}")
-    print(f"skaters: a1 {SK_A1} a2 {SK_A2}")
+    print(f"crash: mu {CR_MU:.3f} J {CR_J:.3f} Fmax {CR_FMAX:.3f} dvA {CR_DVA:.3f} dvB {CR_DVB:.3f}")
 
 
 # ------------------------------------------------------------------------------------------------ drawing helpers
