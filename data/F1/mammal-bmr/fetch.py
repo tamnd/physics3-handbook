@@ -36,7 +36,7 @@ def sha(path):
 
 
 def rows():
-    req = urllib.request.Request(URL, headers={"User-Agent": "physics3-handbook data fetch"})
+    req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
     with urllib.request.urlopen(req, timeout=300) as r:
         raw = r.read()
     z = zipfile.ZipFile(io.BytesIO(raw))

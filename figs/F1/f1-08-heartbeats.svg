@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.69pt" height="180.54pt" viewBox="0 0 253.69 180.54">
 <!-- figure f1-08-heartbeats from figs/F1/f1-08-heartbeats.py, function heartbeats; fig:bio-heartbeats -->
-<metadata id="m3-figure">{"name": "f1-08-heartbeats", "source": "figs/F1/f1-08-heartbeats.py", "function": "heartbeats", "labels": ["fig:bio-heartbeats"], "sha256": "6d879c7871ee1dd0da37d44b53223f270d329553258f66ec337159190e6d16be", "alt": "A graph on log axes of the number of heartbeats in a life, from one hundred million to 30 billion up, against the mass m in kilograms, from 0.001 to 10 000 across. About nine hundred grey dots form a flat band, mostly between about 500 million and 3 billion. A straight line in the accent falls slowly across the band, and a dashed grey line marks its middle, a little above one billion. Dots marked mouse and elephant lie near the band; a dot marked person lies above it, near 5 billion."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-heartbeats", "source": "figs/F1/f1-08-heartbeats.py", "function": "heartbeats", "labels": ["fig:bio-heartbeats"], "sha256": "aeaa5551da66ad25298cc6115fb4362acca5cce0cecccad6227d596f597229d7", "alt": "A graph on log axes of the number of heartbeats in a life, from one hundred million to 30 billion up, against the mass m in kilograms, from 0.001 to 10 000 across. About nine hundred grey dots form a flat band, mostly between about 500 million and 3 billion. A straight line in the accent falls slowly across the band, and a dashed grey line marks its middle, a little above one billion. Dots marked mouse and elephant lie near the band; a dot marked person lies above it, near 5 billion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1126,13 +1126,13 @@
 <use xlink:href="#glyph-2-12" x="73.199" y="9.724"/>
 <use xlink:href="#glyph-2-5" x="75.972" y="9.724"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 75.67 80.89 L 50.87 80.89 C 50.32 80.89 49.87 81.34 49.87 81.89 L 49.87 86.95 C 49.87 87.5 50.32 87.95 50.87 87.95 L 75.67 87.95 C 76.21 87.95 76.66 87.5 76.66 86.95 L 76.66 81.89 C 76.66 81.34 76.21 80.89 75.67 80.89 Z M 75.67 80.89 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 75.67 114.19 L 50.87 114.19 C 50.32 114.19 49.87 114.63 49.87 115.18 L 49.87 120.24 C 49.87 120.79 50.32 121.24 50.87 121.24 L 75.67 121.24 C 76.21 121.24 76.66 120.79 76.66 120.24 L 76.66 115.18 C 76.66 114.63 76.21 114.19 75.67 114.19 Z M 75.67 114.19 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="51.363" y="86.339"/>
-<use xlink:href="#glyph-2-14" x="58.428" y="86.339"/>
-<use xlink:href="#glyph-2-15" x="62.936" y="86.339"/>
-<use xlink:href="#glyph-2-8" x="67.685" y="86.339"/>
-<use xlink:href="#glyph-2-5" x="71.173" y="86.339"/>
+<use xlink:href="#glyph-2-13" x="51.363" y="119.63"/>
+<use xlink:href="#glyph-2-14" x="58.428" y="119.63"/>
+<use xlink:href="#glyph-2-15" x="62.936" y="119.63"/>
+<use xlink:href="#glyph-2-8" x="67.685" y="119.63"/>
+<use xlink:href="#glyph-2-5" x="71.173" y="119.63"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-16" x="159.632" y="53.684"/>
@@ -1144,15 +1144,15 @@
 <use xlink:href="#glyph-2-14" x="175.149" y="53.684"/>
 <use xlink:href="#glyph-2-10" x="179.657" y="53.684"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 247.36 90.06 L 214.79 90.06 C 214.25 90.06 213.8 90.5 213.8 91.05 L 213.8 100.38 C 213.8 100.93 214.25 101.38 214.79 101.38 L 247.36 101.38 C 247.91 101.38 248.36 100.93 248.36 100.38 L 248.36 91.05 C 248.36 90.5 247.91 90.06 247.36 90.06 Z M 247.36 90.06 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 247.36 80.13 L 214.79 80.13 C 214.25 80.13 213.8 80.58 213.8 81.13 L 213.8 90.46 C 213.8 91.01 214.25 91.45 214.79 91.45 L 247.36 91.45 C 247.91 91.45 248.36 91.01 248.36 90.46 L 248.36 81.13 C 248.36 80.58 247.91 80.13 247.36 80.13 Z M 247.36 80.13 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="215.292" y="97.792"/>
-<use xlink:href="#glyph-2-11" x="219.289" y="97.792"/>
-<use xlink:href="#glyph-2-5" x="221.651" y="97.792"/>
-<use xlink:href="#glyph-2-16" x="225.648" y="97.792"/>
-<use xlink:href="#glyph-2-18" x="230.29" y="97.792"/>
-<use xlink:href="#glyph-2-6" x="235.102" y="97.792"/>
-<use xlink:href="#glyph-2-10" x="239.189" y="97.792"/>
-<use xlink:href="#glyph-2-7" x="244.036" y="97.792"/>
+<use xlink:href="#glyph-2-5" x="215.292" y="87.868"/>
+<use xlink:href="#glyph-2-11" x="219.289" y="87.868"/>
+<use xlink:href="#glyph-2-5" x="221.651" y="87.868"/>
+<use xlink:href="#glyph-2-16" x="225.648" y="87.868"/>
+<use xlink:href="#glyph-2-18" x="230.29" y="87.868"/>
+<use xlink:href="#glyph-2-6" x="235.102" y="87.868"/>
+<use xlink:href="#glyph-2-10" x="239.189" y="87.868"/>
+<use xlink:href="#glyph-2-7" x="244.036" y="87.868"/>
 </g>
 </svg>

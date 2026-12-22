@@ -99,7 +99,7 @@ symbols:
         meaning: the number of molecules
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
-        meaning: 'the number of levels of a network'
+        meaning: 'the number of the last level of a network'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1

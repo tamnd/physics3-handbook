@@ -20,8 +20,8 @@ ALT = ("A graph on log axes of the longest life in years, from 1 to 300 up, agai
        "0.001 to one million across. About nine hundred grey dots form a wide band that rises slowly from about 3 "
        "years at a few grams to about 60 years at a few tonnes, with a straight line in the accent through it. "
        "Black hollow dots, marked bats, lie at masses below 1 kg but mostly well above the band, at 10 to 40 years. "
-       "Black crosses, marked whales, lie at the right, from 100 kg to more than 100 000 kg, at 20 to 200 years. A "
-       "dot marked person lies above the band at about 120 years.")
+       "Black crosses, marked whales, lie from about 30 kg to more than 100 000 kg, at 17 to about 200 years, around "
+       "the line. A dot marked person lies above the band at about 120 years.")
 
 
 @figure("f1-08-lifespan", size=(FULL, 3.0), alt=ALT)
@@ -44,4 +44,4 @@ def lifespan(c):
     f.mark(HUMAN[3], HUMAN[4], color="accent", r=2.2)
     c.text(f(HUMAN[3], HUMAN[4]), "person", pos="above left", gap=5)
     c.text(f(2e-3, 60), "bats", pos="right", gap=0)
-    c.text(f(8e5, 12), "whales", pos="left", gap=0)
+    c.text(f(5e4, 50), "whales", pos="below", gap=2)

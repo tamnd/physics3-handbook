@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/summary.md
-source_hash: "333f2ed8"
+source_hash: "ff8b03f0"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ reviewed_by: ""
 | $k$ | cấp của một ống trong mạng | @sec:bio-models |
 | $r_k, l_k$ | bán kính và chiều dài của ống ở cấp $k$ | @sec:bio-models |
 | $\beta, \gamma$ | hệ số của bán kính và của chiều dài từ cấp này sang cấp sau | @sec:bio-models |
-| $N$ | số cấp của mạng | @sec:bio-models |
+| $N$ | số thứ tự của cấp cuối cùng trong mạng | @sec:bio-models |
 | $N_\mathrm{c}$ | số mao mạch | @sec:bio-models |
 | $V_\mathrm{b}$ | thể tích máu | @sec:bio-models |
 | $f$ | nhịp tim lúc nghỉ | @sec:bio-life-times |

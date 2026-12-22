@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="334.59pt" height="239.04pt" viewBox="0 0 334.59 239.04">
 <!-- figure f1-08-opening from figs/F1/f1-08-opening.py, function opening; fig:bio-opening -->
-<metadata id="m3-figure">{"name": "f1-08-opening", "source": "figs/F1/f1-08-opening.py", "function": "opening", "labels": ["fig:bio-opening"], "sha256": "15630641e05a8123a9376d20ede912cac1306875b20fba288c829f9e9648a805", "sidecar": "6ae4176ebbd9c02710b5ceb711203d32a9b0a513bf7316aeb7c6b50b4ec30145", "alt": "A graph on log axes of the resting power P in watts, from 0.01 to 10 000 up, against the mass m in kilograms, from 0.001 to 10 000 across. About four hundred small grey dots form a band that rises from the lower left to the upper right. Four dots in the accent are marked shrew, mouse, person and elephant. A straight line in the accent, marked slope 3/4, runs through the middle of the band. A dotted grey line, marked slope 1, passes through the person and is steeper than the band."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-opening", "source": "figs/F1/f1-08-opening.py", "function": "opening", "labels": ["fig:bio-opening"], "sha256": "668e5b5190f069843bb14c3e3e46646bc44b0e88715ac7d97b202b2c98263490", "sidecar": "6ae4176ebbd9c02710b5ceb711203d32a9b0a513bf7316aeb7c6b50b4ec30145", "alt": "A graph on log axes of the resting power P in watts, from 0.01 to 10 000 up, against the mass m in kilograms, from 0.001 to 10 000 across. About four hundred small grey dots form a band that rises from the lower left to the upper right. Four dots in the accent are marked shrew, mouse, person and elephant. A straight line in the accent, marked slope 3/4, runs through the middle of the band. A dotted grey line, marked slope 1, passes through the person and is steeper than the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -695,19 +695,19 @@
 <use xlink:href="#glyph-2-6" x="57.66" y="164.111"/>
 <use xlink:href="#glyph-2-10" x="62.465" y="164.111"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 70.99 151.56 L 30.53 151.56 C 29.98 151.56 29.54 152.01 29.54 152.55 L 29.54 162.03 C 29.54 162.58 29.98 163.02 30.53 163.02 L 70.99 163.02 C 71.54 163.02 71.98 162.58 71.98 162.03 L 71.98 152.55 C 71.98 152.01 71.54 151.56 70.99 151.56 Z M 70.99 151.56 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 95.95 140.18 L 55.48 140.18 C 54.93 140.18 54.49 140.63 54.49 141.18 L 54.49 150.65 C 54.49 151.2 54.93 151.64 55.48 151.64 L 95.95 151.64 C 96.49 151.64 96.94 151.2 96.94 150.65 L 96.94 141.18 C 96.94 140.63 96.49 140.18 95.95 140.18 Z M 95.95 140.18 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-5" x="31.024" y="159.678"/>
-<use xlink:href="#glyph-2-6" x="34.846" y="159.678"/>
-<use xlink:href="#glyph-2-7" x="39.65" y="159.678"/>
-<use xlink:href="#glyph-2-8" x="44.392" y="159.678"/>
-<use xlink:href="#glyph-2-9" x="48.893" y="159.678"/>
+<use xlink:href="#glyph-2-5" x="55.976" y="148.299"/>
+<use xlink:href="#glyph-2-6" x="59.799" y="148.299"/>
+<use xlink:href="#glyph-2-7" x="64.603" y="148.299"/>
+<use xlink:href="#glyph-2-8" x="69.345" y="148.299"/>
+<use xlink:href="#glyph-2-9" x="73.846" y="148.299"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-11" x="53.948" y="159.678"/>
-<use xlink:href="#glyph-2-6" x="58.788" y="159.678"/>
-<use xlink:href="#glyph-2-12" x="63.593" y="159.678"/>
-<use xlink:href="#glyph-2-9" x="67.674" y="159.678"/>
+<use xlink:href="#glyph-2-11" x="78.901" y="148.299"/>
+<use xlink:href="#glyph-2-6" x="83.741" y="148.299"/>
+<use xlink:href="#glyph-2-12" x="88.546" y="148.299"/>
+<use xlink:href="#glyph-2-9" x="92.627" y="148.299"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 219.93 70.8 L 197.99 70.8 C 197.44 70.8 197 71.24 197 71.79 L 197 80.92 C 197 81.46 197.44 81.91 197.99 81.91 L 219.93 81.91 C 220.47 81.91 220.92 81.46 220.92 80.92 L 220.92 71.79 C 220.92 71.24 220.47 70.8 219.93 70.8 Z M 219.93 70.8 "/>
 <g fill="#1f2328">
@@ -717,15 +717,15 @@
 <use xlink:href="#glyph-2-14" x="212.534" y="78.295"/>
 <use xlink:href="#glyph-2-15" x="217.008" y="78.295"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 291.27 25.7 L 278.99 25.7 C 278.44 25.7 278 26.14 278 26.69 L 278 33.57 C 278 34.12 278.44 34.56 278.99 34.56 L 291.27 34.56 C 291.82 34.56 292.26 34.12 292.26 33.57 L 292.26 26.69 C 292.26 26.14 291.82 25.7 291.27 25.7 Z M 291.27 25.7 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 289.18 23.61 L 276.9 23.61 C 276.35 23.61 275.91 24.05 275.91 24.6 L 275.91 31.48 C 275.91 32.03 276.35 32.47 276.9 32.47 L 289.18 32.47 C 289.73 32.47 290.17 32.03 290.17 31.48 L 290.17 24.6 C 290.17 24.05 289.73 23.61 289.18 23.61 Z M 289.18 23.61 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-16" x="279.486" y="32.966"/>
+<use xlink:href="#glyph-2-16" x="277.397" y="30.877"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-17" x="283.862" y="32.966"/>
+<use xlink:href="#glyph-2-17" x="281.773" y="30.877"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-15" x="288.354" y="32.966"/>
+<use xlink:href="#glyph-2-15" x="286.265" y="30.877"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-2-18" x="290.929" y="62.156"/>

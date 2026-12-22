@@ -10,8 +10,8 @@ from _f1_01 import Frame, log_ticks
 from _f1_08 import BMR, KL_C34
 
 XR, YR = (1e-3, 1e4), (1e-2, 1e4)
-MARKS = [("Sorex minutus", "shrew", "above"), ("Mus musculus", "mouse", "above left"),
-         ("Homo sapiens", "person", "above left"), ("Elephas maximus", "elephant", "above left")]
+MARKS = [("Sorex minutus", "shrew", "above", 5), ("Mus musculus", "mouse", "above", 15),
+         ("Homo sapiens", "person", "above left", 5), ("Elephas maximus", "elephant", "above left", 8)]
 ROW = {s: (m, p) for s, _, _, m, p in BMR}
 M_P, P_P = ROW["Homo sapiens"]
 
@@ -38,9 +38,9 @@ def opening(c):
     c.path([f(1.2e-3, KL_C34 * 1.2e-3**0.75), f(9e3, KL_C34 * 9e3**0.75)], color="accent", width=1.1)
     m0, m1 = 1.0e-2 * M_P / P_P * 1.1, 1e4 * M_P / P_P * 0.9
     c.path([f(m0, slope1(m0)), f(m1, slope1(m1))], color="muted", width=0.8, dash="dotted")
-    for sp, name, pos in MARKS:
+    for sp, name, pos, gap in MARKS:
         m, p = ROW[sp]
         f.mark(m, p, color="accent", r=2.2)
-        c.text(f(m, p), name, pos=pos, gap=5, halo=True)
+        c.text(f(m, p), name, pos=pos, gap=gap, halo=True)
     c.text(f(2e3, KL_C34 * 2e3**0.75), "slope $3/4$", pos="below right", gap=6, color="accent")
     c.text(f(0.03, slope1(0.03)), "slope $1$", pos="below right", gap=5, color="mutedtext")

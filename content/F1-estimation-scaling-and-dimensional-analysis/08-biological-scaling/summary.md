@@ -28,7 +28,7 @@ title: Summary
 | $k$ | the level of a tube in a network | @sec:bio-models |
 | $r_k, l_k$ | the radius and the length of a tube of level $k$ | @sec:bio-models |
 | $\beta, \gamma$ | the factors of the radius and of the length from one level to the next | @sec:bio-models |
-| $N$ | the number of levels of a network | @sec:bio-models |
+| $N$ | the number of the last level of a network | @sec:bio-models |
 | $N_\mathrm{c}$ | the number of capillaries | @sec:bio-models |
 | $V_\mathrm{b}$ | the volume of the blood | @sec:bio-models |
 | $f$ | the heart rate at rest | @sec:bio-life-times |

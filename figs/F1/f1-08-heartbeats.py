@@ -12,6 +12,7 @@ from _f1_08 import BATS_WHALES, BEATS, BT_REST, ELEPHANT, HUMAN, MOUSE, beats, l
 XR, YR = (1e-3, 1e4), (1e8, 3e10)
 REST = sorted(b for _, _, o, _, b in BEATS if o not in BATS_WHALES)
 MEDIAN = REST[len(REST) // 2]
+GAP = {"mouse": 21, "person": 5, "elephant": 15}                    # the labels clear the fit line and the dots
 
 
 def fitb(m):
@@ -39,4 +40,5 @@ def heartbeats(c):
     for row, name in ((MOUSE, "mouse"), (HUMAN, "person"), (ELEPHANT, "elephant")):
         b = beats(row[3], row[4])
         f.mark(row[3], b, color="ink", r=2.2)
-        c.text(f(row[3], b), name, pos="above", gap=5, halo=(name != "person"))
+        pos = "below" if name == "mouse" else "above"
+        c.text(f(row[3], b), name, pos=pos, gap=GAP[name], halo=(name != "person"))

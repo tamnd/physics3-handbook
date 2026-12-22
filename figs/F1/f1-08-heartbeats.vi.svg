@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.69pt" height="181.63pt" viewBox="0 0 253.69 181.63">
 <!-- figure f1-08-heartbeats from figs/F1/f1-08-heartbeats.py, function heartbeats; fig:bio-heartbeats -->
-<metadata id="m3-figure">{"name": "f1-08-heartbeats", "source": "figs/F1/f1-08-heartbeats.py", "function": "heartbeats", "labels": ["fig:bio-heartbeats"], "sha256": "6d879c7871ee1dd0da37d44b53223f270d329553258f66ec337159190e6d16be", "sidecar": "0b9cc7d7d304e0fe8e2b59d4824a62cefa4ed946a017909507f81989a9b5a130", "alt": "A graph on log axes of the number of heartbeats in a life, from one hundred million to 30 billion up, against the mass m in kilograms, from 0.001 to 10 000 across. About nine hundred grey dots form a flat band, mostly between about 500 million and 3 billion. A straight line in the accent falls slowly across the band, and a dashed grey line marks its middle, a little above one billion. Dots marked mouse and elephant lie near the band; a dot marked person lies above it, near 5 billion."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-heartbeats", "source": "figs/F1/f1-08-heartbeats.py", "function": "heartbeats", "labels": ["fig:bio-heartbeats"], "sha256": "aeaa5551da66ad25298cc6115fb4362acca5cce0cecccad6227d596f597229d7", "sidecar": "0b9cc7d7d304e0fe8e2b59d4824a62cefa4ed946a017909507f81989a9b5a130", "alt": "A graph on log axes of the number of heartbeats in a life, from one hundred million to 30 billion up, against the mass m in kilograms, from 0.001 to 10 000 across. About nine hundred grey dots form a flat band, mostly between about 500 million and 3 billion. A straight line in the accent falls slowly across the band, and a dashed grey line marks its middle, a little above one billion. Dots marked mouse and elephant lie near the band; a dot marked person lies above it, near 5 billion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1135,19 +1135,19 @@
 <use xlink:href="#glyph-2-14" x="87.292" y="9.882"/>
 <use xlink:href="#glyph-2-15" x="91.775" y="9.882"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 83.51 77.59 L 42.96 77.59 C 42.41 77.59 41.97 78.04 41.97 78.59 L 41.97 88.08 C 41.97 88.63 42.41 89.08 42.96 89.08 L 83.51 89.08 C 84.05 89.08 84.5 88.63 84.5 88.08 L 84.5 78.59 C 84.5 78.04 84.05 77.59 83.51 77.59 Z M 83.51 77.59 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 83.51 115.33 L 42.96 115.33 C 42.41 115.33 41.97 115.78 41.97 116.33 L 41.97 125.82 C 41.97 126.37 42.41 126.82 42.96 126.82 L 83.51 126.82 C 84.05 126.82 84.5 126.37 84.5 125.82 L 84.5 116.33 C 84.5 115.78 84.05 115.33 83.51 115.33 Z M 83.51 115.33 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-16" x="43.459" y="85.726"/>
-<use xlink:href="#glyph-2-7" x="47.288" y="85.726"/>
-<use xlink:href="#glyph-2-17" x="52.102" y="85.726"/>
-<use xlink:href="#glyph-2-18" x="56.854" y="85.726"/>
-<use xlink:href="#glyph-2-10" x="61.364" y="85.726"/>
+<use xlink:href="#glyph-2-16" x="43.459" y="123.463"/>
+<use xlink:href="#glyph-2-7" x="47.288" y="123.463"/>
+<use xlink:href="#glyph-2-17" x="52.102" y="123.463"/>
+<use xlink:href="#glyph-2-18" x="56.854" y="123.463"/>
+<use xlink:href="#glyph-2-10" x="61.364" y="123.463"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-6" x="66.428" y="85.726"/>
-<use xlink:href="#glyph-2-7" x="71.278" y="85.726"/>
-<use xlink:href="#glyph-2-19" x="76.092" y="85.726"/>
-<use xlink:href="#glyph-2-10" x="80.182" y="85.726"/>
+<use xlink:href="#glyph-2-6" x="66.428" y="123.463"/>
+<use xlink:href="#glyph-2-7" x="71.278" y="123.463"/>
+<use xlink:href="#glyph-2-19" x="76.092" y="123.463"/>
+<use xlink:href="#glyph-2-10" x="80.182" y="123.463"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-6" x="161.599" y="54.763"/>
@@ -1156,14 +1156,14 @@
 <use xlink:href="#glyph-2-14" x="175.675" y="54.763"/>
 <use xlink:href="#glyph-2-15" x="180.158" y="54.763"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 237.28 93.64 L 224.98 93.64 C 224.43 93.64 223.98 94.08 223.98 94.63 L 223.98 101.52 C 223.98 102.07 224.43 102.52 224.98 102.52 L 237.28 102.52 C 237.83 102.52 238.28 102.07 238.28 101.52 L 238.28 94.63 C 238.28 94.08 237.83 93.64 237.28 93.64 Z M 237.28 93.64 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 237.28 83.71 L 224.98 83.71 C 224.43 83.71 223.98 84.15 223.98 84.7 L 223.98 91.59 C 223.98 92.14 224.43 92.59 224.98 92.59 L 237.28 92.59 C 237.83 92.59 238.28 92.14 238.28 91.59 L 238.28 84.7 C 238.28 84.15 237.83 83.71 237.28 83.71 Z M 237.28 83.71 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-21" x="225.475" y="100.917"/>
+<use xlink:href="#glyph-2-21" x="225.475" y="90.987"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-12" x="229.86" y="100.917"/>
+<use xlink:href="#glyph-2-12" x="229.86" y="90.987"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-15" x="234.361" y="100.917"/>
+<use xlink:href="#glyph-2-15" x="234.361" y="90.987"/>
 </g>
 </svg>

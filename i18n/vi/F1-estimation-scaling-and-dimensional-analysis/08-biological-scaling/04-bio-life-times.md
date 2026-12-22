@@ -1,7 +1,7 @@
 ---
 title: Nhịp tim và tuổi thọ
 source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/04-bio-life-times.md
-source_hash: "96978d85"
+source_hash: "b892563c"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -46,13 +46,13 @@ Vì sao lại là $-1/4$? Giả sử tim chiếm cùng một tỉ phần khối 
 
 ## Tuổi thọ
 
-Con vật lớn còn sống lâu hơn. Bộ dữ liệu `mammal-bmr` cho tuổi thọ dài nhất được ghi nhận của 1023 loài thú. @fig:bio-lifespan vẽ chúng theo khối lượng. Có hai nhóm nằm tách khỏi phần còn lại. Dơi sống lâu hơn hẳn các loài thú khác cùng cỡ, còn cá voi cũng không nằm trong dải.
+Con vật lớn còn sống lâu hơn. Bộ dữ liệu `mammal-bmr` cho tuổi thọ dài nhất được ghi nhận của 1023 loài thú. @fig:bio-lifespan vẽ chúng theo khối lượng. Dơi nằm tách khỏi phần còn lại, vì chúng sống lâu hơn hẳn các loài thú khác cùng cỡ. Cá voi và cá heo có khối lượng lớn nhất và sống lâu nhất, nhưng vẫn nằm gần đường của các loài khác.
 
 ::: figure fig:bio-lifespan {fig=f1-08-lifespan width=1}
-Tuổi thọ dài nhất được ghi nhận của 1023 loài thú trong `mammal-bmr` theo khối lượng trưởng thành, trên các trục logarit. Dơi và cá voi được đánh dấu riêng. Đường màu nhấn là đường khớp với 884 loài thú còn lại. Điểm của con người được đánh dấu.
+Tuổi thọ dài nhất được ghi nhận của 1023 loài thú trong `mammal-bmr` theo khối lượng trưởng thành, trên các trục logarit. Các chấm rỗng là dơi, còn các dấu nhân là cá voi và cá heo. Đường màu nhấn là đường khớp với 884 loài thú còn lại. Điểm của con người được đánh dấu.
 :::
 
-Bỏ dơi và cá voi ra, phép khớp cho $t_\text{life} \propto m^{0.196 \pm 0.006}$. De Magalhães và các đồng nghiệp tìm được 0,193 trên một phiên bản trước của cùng cơ sở dữ liệu, cũng bỏ ra hai nhóm ấy [@demagalhaes2007]. Số mũ gần $1/4$ nhưng thấp hơn một chút. Tuổi thọ dài nhất là một kỉ lục chứ không phải giá trị trung bình. Nó tăng theo số con vật mà người ta đã theo dõi, nên độ tản mát lớn.
+Bỏ dơi và cá voi ra, phép khớp cho $t_\text{life} \propto m^{0.196 \pm 0.006}$. So với đường khớp này, 102 loài dơi nằm cao hơn trung bình 0,37 theo $\log_{10}$, nên chúng sống lâu hơn gấp đôi. Còn 37 loài cá voi và cá heo thì nằm thấp hơn trung bình 0,02, với độ lệch chuẩn 0,14, nên chúng nằm trên đường thẳng. Ta bỏ chúng ra khỏi phép khớp chỉ để so với phép khớp của De Magalhães và các đồng nghiệp. Các tác giả này bỏ cá voi vì phần lớn số liệu của chúng lấy từ con vật ngoài tự nhiên, thường bằng phương pháp gián tiếp [@demagalhaes2007]. Khi bỏ cả dơi, họ tìm được 0,193 trên một phiên bản trước của cùng cơ sở dữ liệu. Số mũ gần $1/4$ nhưng thấp hơn một chút. Tuổi thọ dài nhất là một kỉ lục chứ không phải giá trị trung bình. Nó tăng theo số con vật mà người ta đã theo dõi, nên độ tản mát lớn.
 
 ## Số nhịp tim trong một đời
 

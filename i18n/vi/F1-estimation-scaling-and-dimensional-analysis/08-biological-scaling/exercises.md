@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/exercises.md
-source_hash: "e712752e"
+source_hash: "7cc5d088"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Khớp đường thẳng $Y = a + \alpha X$ có độ dốc cố định $\alpha
 ## Các mô hình và những chiếc đồng hồ của cơ thể
 
 ::: exercise exr:bio-network-count {level=1 kind=computation}
-Một mạng tách mỗi ống làm ba (@fig:bio-exr-network). (a) Cấp 2 có bao nhiêu ống? (b) Tìm $\beta$ và $\gamma$ theo các quy tắc ở @sec:bio-models. (c) Một mạng như thế có 10 cấp. Nó có bao nhiêu mao mạch? (d) Chứng tỏ rằng tổng tiết diện các ống như nhau ở mọi cấp.
+Một mạng tách mỗi ống làm ba (@fig:bio-exr-network). (a) Cấp 2 có bao nhiêu ống? (b) Tìm $\beta$ và $\gamma$ theo các quy tắc ở @sec:bio-models. (c) Cấp cuối cùng của một mạng như thế là $k = 10$. Nó có bao nhiêu mao mạch? (d) Chứng tỏ rằng tổng tiết diện các ống như nhau ở mọi cấp.
 :::
 
 ::: figure fig:bio-exr-network {fig=f1-08-exr-network width=0.5}

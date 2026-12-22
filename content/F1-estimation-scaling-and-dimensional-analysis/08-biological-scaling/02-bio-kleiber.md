@@ -32,8 +32,8 @@ On log axes the 13 groups lie on a line. Its slope, from the fit of @sec:bio-kle
 The basal metabolic rate of a grown mammal or bird is about proportional to the 3/4 power of its mass. Kleiber found it for masses from 0.15 kg to 679 kg.
 :::
 
-With the constant from Kleiber's table, the law is
-$$ P = C m^{3/4} , \qquad C = \qty{3.48}{W} \text{ for } m \text{ in kg} . $$ {#eq:bio-kleiber}
+With the constant from Kleiber's table, and with the mass $m$ in kilograms, the law is
+$$ P = C m^{3/4} , \qquad C = \qty{3.48}{W} . $$ {#eq:bio-kleiber}
 This is **Kleiber's law**. It is a fit to data, not a result of theory. It holds for grown animals at rest, compared across species, and only on average.
 
 ::: example ex:bio-person (The power of a person at rest)

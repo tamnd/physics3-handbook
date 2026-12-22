@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.68pt" height="210.27pt" viewBox="0 0 321.68 210.27">
 <!-- figure f1-08-lifespan from figs/F1/f1-08-lifespan.py, function lifespan; fig:bio-lifespan -->
-<metadata id="m3-figure">{"name": "f1-08-lifespan", "source": "figs/F1/f1-08-lifespan.py", "function": "lifespan", "labels": ["fig:bio-lifespan"], "sha256": "14d5e575c2d774764b3c365dbbdf0a8253a9e16de34d3103cccc6c4b11f43844", "sidecar": "051ac0df673a750a9ad2440c7efd7a0da9abef6967a526f5a26009752660417e", "alt": "A graph on log axes of the longest life in years, from 1 to 300 up, against the mass m in kilograms, from 0.001 to one million across. About nine hundred grey dots form a wide band that rises slowly from about 3 years at a few grams to about 60 years at a few tonnes, with a straight line in the accent through it. Black hollow dots, marked bats, lie at masses below 1 kg but mostly well above the band, at 10 to 40 years. Black crosses, marked whales, lie at the right, from 100 kg to more than 100 000 kg, at 20 to 200 years. A dot marked person lies above the band at about 120 years."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-lifespan", "source": "figs/F1/f1-08-lifespan.py", "function": "lifespan", "labels": ["fig:bio-lifespan"], "sha256": "e75556e9f19745e7f7d3c2429161329aea90c40413d0b1329cd1313c5ae6698c", "sidecar": "ff8fb5d607ce4dad77b02611a812b552d8e4a9ace4d3c4037b1c63421bacc072", "alt": "A graph on log axes of the longest life in years, from 1 to 300 up, against the mass m in kilograms, from 0.001 to one million across. About nine hundred grey dots form a wide band that rises slowly from about 3 years at a few grams to about 60 years at a few tonnes, with a straight line in the accent through it. Black hollow dots, marked bats, lie at masses below 1 kg but mostly well above the band, at 10 to 40 years. Black crosses, marked whales, lie from about 30 kg to more than 100 000 kg, at 17 to about 200 years, around the line. A dot marked person lies above the band at about 120 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1343,14 +1343,14 @@
 <use xlink:href="#glyph-2-6" x="40.914" y="67.926"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-17" x="282.445" y="115.079"/>
-<use xlink:href="#glyph-2-18" x="286.269" y="115.079"/>
+<use xlink:href="#glyph-2-17" x="256.32" y="79.912"/>
+<use xlink:href="#glyph-2-18" x="260.144" y="79.912"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-19" x="292.587" y="115.079"/>
+<use xlink:href="#glyph-2-19" x="266.461" y="79.912"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-20" x="296.965" y="115.079"/>
-<use xlink:href="#glyph-2-6" x="301.468" y="115.079"/>
+<use xlink:href="#glyph-2-20" x="270.84" y="79.912"/>
+<use xlink:href="#glyph-2-6" x="275.343" y="79.912"/>
 </g>
 </svg>

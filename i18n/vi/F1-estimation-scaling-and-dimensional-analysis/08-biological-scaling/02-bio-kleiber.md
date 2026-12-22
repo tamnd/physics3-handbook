@@ -1,7 +1,7 @@
 ---
 title: Định luật Kleiber
 source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/02-bio-kleiber.md
-source_hash: "235ffc21"
+source_hash: "8a4a631d"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -36,8 +36,8 @@ Trên các trục logarit, 13 nhóm nằm trên một đường thẳng. Độ d
 Tốc độ trao đổi chất cơ bản của thú hay chim trưởng thành xấp xỉ tỉ lệ với lũy thừa 3/4 của khối lượng. Kleiber tìm ra nó với khối lượng từ 0,15 kg đến 679 kg.
 :::
 
-Với hằng số lấy từ bảng của Kleiber, định luật là
-$$ P = C m^{3/4} , \qquad C = \qty{3.48}{W} \text{ for } m \text{ in kg} . $$ {#eq:bio-kleiber}
+Với hằng số lấy từ bảng của Kleiber, và khối lượng $m$ tính bằng kilôgam, định luật là
+$$ P = C m^{3/4} , \qquad C = \qty{3.48}{W} . $$ {#eq:bio-kleiber}
 Đây là **định luật Kleiber**. Nó là một phép khớp dữ liệu, không phải kết quả của lí thuyết. Nó đúng cho động vật trưởng thành lúc nghỉ, khi so giữa các loài, và chỉ đúng tính trung bình.
 
 ::: example ex:bio-person (Công suất của một người lúc nghỉ)

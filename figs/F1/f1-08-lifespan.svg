@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.68pt" height="210.39pt" viewBox="0 0 321.68 210.39">
 <!-- figure f1-08-lifespan from figs/F1/f1-08-lifespan.py, function lifespan; fig:bio-lifespan -->
-<metadata id="m3-figure">{"name": "f1-08-lifespan", "source": "figs/F1/f1-08-lifespan.py", "function": "lifespan", "labels": ["fig:bio-lifespan"], "sha256": "14d5e575c2d774764b3c365dbbdf0a8253a9e16de34d3103cccc6c4b11f43844", "alt": "A graph on log axes of the longest life in years, from 1 to 300 up, against the mass m in kilograms, from 0.001 to one million across. About nine hundred grey dots form a wide band that rises slowly from about 3 years at a few grams to about 60 years at a few tonnes, with a straight line in the accent through it. Black hollow dots, marked bats, lie at masses below 1 kg but mostly well above the band, at 10 to 40 years. Black crosses, marked whales, lie at the right, from 100 kg to more than 100 000 kg, at 20 to 200 years. A dot marked person lies above the band at about 120 years."}</metadata>
+<metadata id="m3-figure">{"name": "f1-08-lifespan", "source": "figs/F1/f1-08-lifespan.py", "function": "lifespan", "labels": ["fig:bio-lifespan"], "sha256": "e75556e9f19745e7f7d3c2429161329aea90c40413d0b1329cd1313c5ae6698c", "alt": "A graph on log axes of the longest life in years, from 1 to 300 up, against the mass m in kilograms, from 0.001 to one million across. About nine hundred grey dots form a wide band that rises slowly from about 3 years at a few grams to about 60 years at a few tonnes, with a straight line in the accent through it. Black hollow dots, marked bats, lie at masses below 1 kg but mostly well above the band, at 10 to 40 years. Black crosses, marked whales, lie from about 30 kg to more than 100 000 kg, at 17 to about 200 years, around the line. A dot marked person lies above the band at about 120 years."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -1343,11 +1343,11 @@
 <use xlink:href="#glyph-2-8" x="43.162" y="68.089"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-17" x="278.545" y="115.376"/>
-<use xlink:href="#glyph-2-18" x="285.223" y="115.376"/>
-<use xlink:href="#glyph-2-16" x="290.033" y="115.376"/>
-<use xlink:href="#glyph-2-4" x="294.119" y="115.376"/>
-<use xlink:href="#glyph-2-7" x="296.479" y="115.376"/>
-<use xlink:href="#glyph-2-8" x="300.476" y="115.376"/>
+<use xlink:href="#glyph-2-17" x="254.389" y="80.3"/>
+<use xlink:href="#glyph-2-18" x="261.068" y="80.3"/>
+<use xlink:href="#glyph-2-16" x="265.878" y="80.3"/>
+<use xlink:href="#glyph-2-4" x="269.964" y="80.3"/>
+<use xlink:href="#glyph-2-7" x="272.324" y="80.3"/>
+<use xlink:href="#glyph-2-8" x="276.32" y="80.3"/>
 </g>
 </svg>

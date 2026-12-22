@@ -42,13 +42,13 @@ Why $-1/4$? Suppose that the heart is the same share of the mass in small and la
 
 ## The length of life
 
-Large animals also live longer. The data set `mammal-bmr` gives the longest recorded life of 1023 mammals. @fig:bio-lifespan plots them against the mass. Two groups lie apart from the rest. The bats live much longer than other mammals of their size, and the whales do not fit the band either.
+Large animals also live longer. The data set `mammal-bmr` gives the longest recorded life of 1023 mammals. @fig:bio-lifespan plots them against the mass. The bats lie apart from the rest, because they live much longer than other mammals of their size. The whales and dolphins reach the largest masses and the longest lives, but they lie close to the line of the others.
 
 ::: figure fig:bio-lifespan {fig=f1-08-lifespan width=1}
-The longest recorded life of 1023 mammals of `mammal-bmr` against the adult mass, on log axes. The bats and the whales are marked apart. The line in the accent is the fit to the other 884 mammals. The person is marked.
+The longest recorded life of 1023 mammals of `mammal-bmr` against the adult mass, on log axes. The hollow dots are the bats, and the crosses are the whales and dolphins. The line in the accent is the fit to the other 884 mammals. The person is marked.
 :::
 
-Without the bats and the whales, the fit gives $t_\text{life} \propto m^{0.196 \pm 0.006}$. De Magalhães and colleagues found 0.193 in an earlier build of the same database, with the same two groups left out [@demagalhaes2007]. The exponent is close to $1/4$ but a little below it. The longest life is a record, not a mean. It grows with the number of animals that someone has watched, so the scatter is large.
+Without the bats and the whales, the fit gives $t_\text{life} \propto m^{0.196 \pm 0.006}$. Against this fit, the 102 bats lie on average 0.37 above the line in $\log_{10}$, so they live more than twice as long. The 37 whales and dolphins lie on average 0.02 below it, with a standard deviation of 0.14, so they sit on the line. They are left out of the fit only to compare it with the fit of De Magalhães and colleagues. Those authors left out the whales because most of their records come from animals in the wild, often found by indirect methods [@demagalhaes2007]. With the bats also left out, they found 0.193 in an earlier build of the same database. The exponent is close to $1/4$ but a little below it. The longest life is a record, not a mean. It grows with the number of animals that someone has watched, so the scatter is large.
 
 ## Heartbeats in a life
 

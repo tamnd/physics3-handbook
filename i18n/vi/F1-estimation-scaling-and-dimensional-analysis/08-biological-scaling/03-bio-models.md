@@ -1,7 +1,7 @@
 ---
 title: Vì sao là 3/4?
 source: content/F1-estimation-scaling-and-dimensional-analysis/08-biological-scaling/03-bio-models.md
-source_hash: "97cbdb21"
+source_hash: "504a4071"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -24,6 +24,8 @@ Năm 1973 Thomas McMahon nhìn cơ thể động vật như các cột và các 
 $$ l \propto d^{2/3} . $$ {#eq:bio-elastic}
 Đây là sự đồng dạng đàn hồi theo nghĩa của McMahon. Khối lượng tăng theo $l d^{2}$, tức theo $d^{8/3}$. Thế thì $d \propto m^{3/8}$, và tiết diện của chân tăng theo $d^{2} \propto m^{3/4}$.
 
+Hệ thức này chính là quy tắc $d \propto L^{3/2}$ của Galileo ở Chương 7, nhưng hai mô hình khác nhau ở khối lượng. Con vật của Galileo giữ nguyên hình dạng cơ thể, nên $m \propto L^{3}$ và $d/L \propto m^{1/6}$. Ở con vật của McMahon thì thân và chân cùng to ra, nên $m \propto l d^{2}$ và $d/l \propto m^{1/8}$. Khi khối lượng gấp một triệu lần, tỉ số đường kính trên chiều dài của xương tăng 10 lần theo mô hình đầu và 5,6 lần theo mô hình sau (@fig:bio-bones).
+
 Giả thiết thứ hai nối hình dạng với công suất. Lực của cơ tăng theo tiết diện của nó, và McMahon cho rằng công suất của cơ cũng tăng theo tiết diện. Vậy công suất tăng theo $m^{3/4}$. Mô hình còn dự đoán các thời gian, chẳng hạn chu kì của một bước chân, tăng theo $m^{1/4}$.
 
 Mô hình đứng vững đến đâu? Xương của phần lớn các loài thú dài ra khoảng theo $m^{0.35}$, chứ không theo $m^{1/4}$ của mô hình (@sec:bio-allometry). Chỉ trâu bò và linh dương là gần với nó. Vậy hình dạng mà mô hình giả thiết không phải hình dạng của phần lớn các loài thú, dù công suất của chúng theo gần đúng $m^{3/4}$. Mà tốc độ cơ bản chủ yếu là công suất của các cơ quan bên trong lúc nghỉ, chứ không phải của cơ.
@@ -44,7 +46,7 @@ Một mạng ống mà ở mỗi cấp mỗi ống tách làm hai. Bán kính v�
 
 Các giả thiết xác định $\beta$ và $\gamma$. Mạng lấp đầy không gian thì mỗi ống nuôi một vùng có cỡ chừng $l_k$ quanh nó. $n^{k}$ ống ở cấp $k$ lấp cùng một thể tích ở mọi cấp, nên $n^{k} l_k^{3}$ như nhau với mọi $k$, và $\gamma = n^{-1/3}$. Ở các động mạch lớn, muốn tốn ít năng lượng nhất thì tổng tiết diện phải giữ nguyên tại mỗi chỗ phân nhánh. Nếu không, xung của tim sẽ phản xạ ở mỗi chỗ phân nhánh. Vậy $n r_{k+1}^{2} = r_k^{2}$, và $\beta = n^{-1/2}$.
 
-Bây giờ hãy đếm máu. Các ống ở cấp $k$ chứa thể tích $n^{k} \pi r_k^{2} l_k$. Từ cấp này sang cấp sau, thể tích ấy đổi theo hệ số $n \beta^{2} \gamma = n^{-1/3}$, nên các ống lớn nhất chứa nhiều máu nhất. Với $N$ cấp thì có $N_\mathrm{c} = n^{N}$ mao mạch, và bán kính, chiều dài của ống lớn nhất là $r_0 = r_N \beta^{-N}$ và $l_0 = l_N \gamma^{-N}$. Thể tích của ống lớn nhất khi đó là $\pi r_N^{2} l_N\, n^{N} n^{N/3}$. Tổng theo mọi cấp là một bội cố định của nó, nên thể tích máu là
+Bây giờ hãy đếm máu. Các ống ở cấp $k$ chứa thể tích $n^{k} \pi r_k^{2} l_k$. Từ cấp này sang cấp sau, thể tích ấy đổi theo hệ số $n \beta^{2} \gamma = n^{-1/3}$, nên các ống lớn nhất chứa nhiều máu nhất. Các cấp được đếm từ $k = 0$, ống lớn nhất, tới $k = N$, các mao mạch. Vậy có $N_\mathrm{c} = n^{N}$ mao mạch, và bán kính, chiều dài của ống lớn nhất là $r_0 = r_N \beta^{-N}$ và $l_0 = l_N \gamma^{-N}$. Thể tích của ống lớn nhất khi đó là $\pi r_N^{2} l_N\, n^{N} n^{N/3}$. Tổng theo mọi cấp là một bội cố định của nó, nên thể tích máu là
 $$ V_\mathrm{b} \propto N_\mathrm{c}^{4/3} . $$ {#eq:bio-network}
 Mô hình lấy thể tích máu tăng theo khối lượng, đúng như ở thú [@west1997]. Vậy $N_\mathrm{c} \propto m^{3/4}$. Mỗi mao mạch dẫn cùng một dòng ôxi, nên công suất tăng theo $N_\mathrm{c}$, tức theo $m^{3/4}$. @exr:bio-network-volume kiểm tra phép tính tổng này.
 

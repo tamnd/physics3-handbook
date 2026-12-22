@@ -59,7 +59,7 @@ A line $Y = a + \alpha X$ with a fixed slope $\alpha$ is fitted to $n$ points. (
 ## Models and clocks of the body
 
 ::: exercise exr:bio-network-count {level=1 kind=computation}
-A network splits each tube into three (@fig:bio-exr-network). (a) How many tubes has level 2? (b) Find $\beta$ and $\gamma$ by the rules of @sec:bio-models. (c) A network of this kind has 10 levels. How many capillaries has it? (d) Show that the total cross-section of the tubes is the same at each level.
+A network splits each tube into three (@fig:bio-exr-network). (a) How many tubes has level 2? (b) Find $\beta$ and $\gamma$ by the rules of @sec:bio-models. (c) The last level of a network of this kind is $k = 10$. How many capillaries has it? (d) Show that the total cross-section of the tubes is the same at each level.
 :::
 
 ::: figure fig:bio-exr-network {fig=f1-08-exr-network width=0.5}

@@ -20,6 +20,8 @@ In 1973 Thomas McMahon looked at the bodies of animals as columns and beams [@mc
 $$ l \propto d^{2/3} . $$ {#eq:bio-elastic}
 This is elastic similarity, in the sense of McMahon. The mass grows as $l d^{2}$, so as $d^{8/3}$. Then $d \propto m^{3/8}$, and the cross-section of a limb grows as $d^{2} \propto m^{3/4}$.
 
+The relation is the same as the rule $d \propto L^{3/2}$ of Galileo in Chapter 7, but the two models differ in the mass. Galileo's animal keeps the shape of its body, so $m \propto L^{3}$ and $d/L \propto m^{1/6}$. In McMahon's animal the trunk and the limbs thicken together, so $m \propto l d^{2}$ and $d/l \propto m^{1/8}$. A million times the mass makes the bone 10 times thicker for its length in the first model and 5.6 times in the second (@fig:bio-bones).
+
 The second assumption joins the shape to the power. The force of a muscle grows as its cross-section, and McMahon took the power of the muscles to grow as the cross-section too. So the power grows as $m^{3/4}$. The model also predicts that times, such as the period of a step, grow as $m^{1/4}$.
 
 How does it fare? The bones of most mammals grow in length as about $m^{0.35}$, not as the $m^{1/4}$ of the model (@sec:bio-allometry). Only the cattle and the antelopes come near it. So the shape that the model assumes is not the shape of most mammals, even though their power follows something close to $m^{3/4}$. And the basal rate is mostly the power of the inner organs at rest, not of the muscles.
@@ -40,7 +42,7 @@ A network of tubes that splits each tube into two at each level. The radius and 
 
 The assumptions fix $\beta$ and $\gamma$. A network that fills space gives each tube a region of size about $l_k$ around it. The $n^{k}$ tubes of level $k$ fill the same volume at each level, so $n^{k} l_k^{3}$ is the same for all $k$, and $\gamma = n^{-1/3}$. In the large arteries, the least loss of energy needs that the total cross-section stays the same at a branch. Otherwise the pulse of the heart reflects at each branch. So $n r_{k+1}^{2} = r_k^{2}$, and $\beta = n^{-1/2}$.
 
-Now count the blood. The tubes of level $k$ hold the volume $n^{k} \pi r_k^{2} l_k$. From one level to the next this changes by the factor $n \beta^{2} \gamma = n^{-1/3}$, so the largest tubes hold the most. With $N$ levels, there are $N_\mathrm{c} = n^{N}$ capillaries, and the radius and length of the largest tube are $r_0 = r_N \beta^{-N}$ and $l_0 = l_N \gamma^{-N}$. The volume of the largest tube is then $\pi r_N^{2} l_N\, n^{N} n^{N/3}$. The sum over all the levels is a fixed multiple of it, so the volume of the blood is
+Now count the blood. The tubes of level $k$ hold the volume $n^{k} \pi r_k^{2} l_k$. From one level to the next this changes by the factor $n \beta^{2} \gamma = n^{-1/3}$, so the largest tubes hold the most. The levels are counted from $k = 0$, the largest tube, to $k = N$, the capillaries. So there are $N_\mathrm{c} = n^{N}$ capillaries, and the radius and length of the largest tube are $r_0 = r_N \beta^{-N}$ and $l_0 = l_N \gamma^{-N}$. The volume of the largest tube is then $\pi r_N^{2} l_N\, n^{N} n^{N/3}$. The sum over all the levels is a fixed multiple of it, so the volume of the blood is
 $$ V_\mathrm{b} \propto N_\mathrm{c}^{4/3} . $$ {#eq:bio-network}
 The model takes the volume of the blood to grow as the mass, as it does in mammals [@west1997]. So $N_\mathrm{c} \propto m^{3/4}$. Each capillary delivers the same flow of oxygen, so the power grows as $N_\mathrm{c}$, that is as $m^{3/4}$. @exr:bio-network-volume checks the sum.
 

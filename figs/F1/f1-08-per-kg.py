@@ -38,4 +38,4 @@ def per_kg(c):
     c.path([f(1.3e-3, law(1.3e-3)), f(8e3, law(8e3))], color="muted", width=0.8, dash="dashed")
     for m, name in ((SHREW, "shrew"), (ELEPH_M, "elephant")):
         f.mark(m, law(m), color="ink", r=2.2)
-        c.text(f(m, law(m)), name, pos="below left", gap=6, halo=True)
+        c.text(f(m, law(m)), name, pos="above right", gap=(19 if name == "shrew" else 5), halo=True)

@@ -145,6 +145,16 @@ LG_REST = fit([lg(m) for _, _, o, m, _ in LONG if o not in BATS_WHALES],
               [lg(t) for _, _, o, _, t in LONG if o not in BATS_WHALES])
 N_REST = sum(1 for r in LONG if r[2] not in BATS_WHALES)
 
+
+def _group_res(order):
+    """The number, the mean and the standard deviation of the residuals of one order against the fit LG_REST."""
+    r = [lg(t) - LG_REST[2] - LG_REST[0] * lg(m) for _, _, o, m, t in LONG if o == order]
+    mu = sum(r) / len(r)
+    return len(r), mu, math.sqrt(sum((x - mu) ** 2 for x in r) / (len(r) - 1))
+
+
+RES_BATS, RES_WHALES = _group_res("Chiroptera"), _group_res("Cetacea")
+
 # ------------------------------------------------------------------------------------------ heart rate and heartbeats
 BRODY_F, BRODY_B = 217.0, -0.27                                      # per minute, kg: f = 217 m^-0.27 (Brody 1945)
 
@@ -235,6 +245,8 @@ _near(BMR_B, 0.709, 5e-4); _near(BMR_UB, 0.0079, 5e-5); _near(BMR_Q[2], 0.0365, 
 _near(local_exponent(100)[0], 0.864, 5e-4); _near(local_exponent(100)[1], 0.024, 5e-4)
 _near(local_exponent(0.01)[0], 0.572, 5e-4); _near(local_exponent(0.01)[1], 0.022, 5e-4)
 _near(LG_REST[0], 0.196, 5e-4); _near(BT_REST[0], -0.074, 5e-4)
+assert RES_BATS[0] == 102 and RES_WHALES[0] == 37 and N_REST == 884
+_near(RES_BATS[1], 0.37, 5e-3); _near(RES_WHALES[1], -0.02, 5e-3); _near(RES_WHALES[2], 0.14, 5e-3)
 _near(sorted(b for _, _, o, _, b in BEATS if o not in BATS_WHALES)[len([1 for _, _, o, _, _ in BEATS if o not in BATS_WHALES]) // 2] / 1e9, 1.35, 5e-3)
 _near(MEEH_MAN * 70 ** (2 / 3) / 100, 2.09, 5e-3)
 
@@ -263,6 +275,7 @@ if __name__ == "__main__":
     print("  bins", [(round(x, 2), round(mu, 4), round(u, 4), n) for x, mu, u, n in bmr_bins([-3, -2, -1, 0, 1, 2, 4])])
     print("Longevity n=%d: b=%.4f +- %.4f a=%.4f; rest n=%d b=%.4f +- %.4f a=%.4f" % (
         len(LONG), LG_ALL[0], LG_ALL[1], LG_ALL[2], N_REST, LG_REST[0], LG_REST[1], LG_REST[2]))
+    print("residuals: bats n=%d mean %.4f sd %.4f; whales n=%d mean %.4f sd %.4f" % (RES_BATS + RES_WHALES))
     print("Beats rest: b=%.4f +- %.4f, 10^a=%.3g" % (BT_REST[0], BT_REST[1], 10 ** BT_REST[2]))
     bs = sorted(b for _, _, o, _, b in BEATS if o not in BATS_WHALES)
     print("  median %.3g, 10%% %.3g, 90%% %.3g" % (bs[len(bs) // 2], bs[len(bs) // 10], bs[9 * len(bs) // 10]))
