@@ -1,7 +1,7 @@
 ---
 title: Cân bằng của vật rắn
 source: content/M1-mechanics/10-statics/01-equilibrium.md
-source_hash: "79e59a10"
+source_hash: "8653235e"
 translator: agent:m1ch10
 reviewed_by: ""
 ---

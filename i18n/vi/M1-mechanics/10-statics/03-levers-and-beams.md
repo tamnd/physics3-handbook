@@ -1,7 +1,7 @@
 ---
 title: Đòn bẩy, dầm và gối đỡ
 source: content/M1-mechanics/10-statics/03-levers-and-beams.md
-source_hash: "637ab058"
+source_hash: "c91ac5c7"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
