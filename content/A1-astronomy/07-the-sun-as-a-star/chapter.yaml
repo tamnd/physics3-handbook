@@ -1,5 +1,5 @@
 title: The Sun as a star
-budget: 52
+budget: 60
 concepts: [solar-constant, effective-temperature, kelvin-helmholtz-time, proton-proton-chain, cno-cycle, main-sequence-lifetime, solar-neutrino, photosphere, limb-darkening, sunspot, solar-cycle, corona, solar-wind]
 figures: [a1-07-opening, a1-07-predict, a1-07-tim, a1-07-tsi, a1-07-sphere, a1-07-exr-langley, a1-07-exr-year, a1-07-radius, a1-07-planets, a1-07-spectrum, a1-07-isochron, a1-07-age-history, a1-07-timescales, a1-07-pp-chain, a1-07-mass-bar, a1-07-cno, a1-07-shell, a1-07-model, a1-07-random-walk, a1-07-nu-spectrum, a1-07-nu-experiments, a1-07-limb, a1-07-granulation, a1-07-sunspot, a1-07-sunspot-number, a1-07-butterfly, a1-07-atmosphere, a1-07-lab-images, a1-07-lab-coords, a1-07-lab-fit, a1-07-lab-pinhole, a1-07-exr-cycle, a1-07-exr-foreshorten]
 sims: []

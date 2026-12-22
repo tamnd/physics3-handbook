@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: Mặt Trời quay"
 source: content/A1-astronomy/07-the-sun-as-a-star/07-str-sunspot-lab.md
-source_hash: 7e2a990c
+source_hash: f2b1f1df
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Làm sao ta biết Mặt Trời quay, khi ngày nào đĩa của nó trông cũng như nhau? Năm 1612, Galileo theo dõi các vết đen đi ngang qua đĩa và thấy Mặt Trời quay khoảng một vòng mỗi tháng [@fraknoi2022, Mục 15.2]. Bài thí nghiệm này lặp lại phép đo của ông trên năm ảnh SDO chụp vào tháng 5 năm 2024, @fig:str-lab-images. Bạn đánh dấu một nhóm vết đen trên mỗi ảnh, đọc kinh độ của nhóm trên Mặt Trời, rồi khớp một đường thẳng cho kinh độ theo thời gian. Độ dốc cho chu kì quay nhìn từ Trái Đất, và chuyển động của Trái Đất đổi nó thành chu kì thật.
 
 ::: figure fig:str-lab-images {fig=a1-07-lab-images width=1}
-Năm ảnh của bài thí nghiệm: Mặt Trời trong ánh sáng khả kiến qua thiết bị HMI của SDO lúc 0 h UT các ngày 4, 6, 8, 10 và 12 tháng 5 năm 2024 (ngày 4 tháng 5 lúc 0 h 30), phía bắc ở trên và phía tây ở bên phải [@sdo2026]. Vòng tròn đánh dấu nhóm 13664 khi Mặt Trời mang nó đi ngang qua đĩa. Mỗi đĩa được vẽ bằng một sắc xám, với ba mức đậm hơn cho các vết. Ảnh do NASA/SDO và các nhóm khoa học AIA, EVE và HMI cung cấp.
+Năm ảnh của bài thí nghiệm, phía bắc ở trên và phía tây ở bên phải [@sdo2026]. Đó là Mặt Trời trong ánh sáng khả kiến qua thiết bị HMI của SDO lúc 0 h UT các ngày 4, 6, 8, 10 và 12 tháng 5 năm 2024 (ngày 4 tháng 5 lúc 0 h 30). Vòng tròn đánh dấu nhóm 13664 khi Mặt Trời mang nó đi ngang qua đĩa. Mỗi đĩa được vẽ bằng một sắc xám, với ba mức đậm hơn cho các vết. Ảnh do NASA/SDO và các nhóm khoa học AIA, EVE và HMI cung cấp.
 :::
 
 ## Từ đĩa đến Mặt Trời

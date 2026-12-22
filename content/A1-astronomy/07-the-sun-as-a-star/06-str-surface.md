@@ -10,7 +10,7 @@ Why does a ball of gas show a surface at all? The light we see leaves the Sun fr
 
 ## Darker at the edge
 
-Look closely at an image of the Sun that keeps its true brightness. The disk is not evenly bright: it fades towards the edge, @fig:str-limb. This **limb darkening** shows that the temperature falls with height in the photosphere. At the centre of the disk we look straight down, and the light that reaches us comes from deep, hot gas. Near the edge, or limb, we look in at a slant. Our line of sight then reaches the same thickness of gas higher up, where the gas is cooler and sends out less light.
+Look closely at an image of the Sun that keeps its true brightness. The disk is not evenly bright: it fades towards the edge, @fig:str-limb. This **limb darkening** shows that the temperature falls with height in the photosphere. At the centre of the disk we look straight down, and the light that reaches us comes from low, hot gas. Near the edge, or limb, we look in at a slant. Our line of sight then reaches the same thickness of gas higher up, where the gas is cooler and sends out less light.
 
 ::: figure fig:str-limb {fig=a1-07-limb width=1}
 (a) The Sun on 8 May 2024 by the HMI of SDO, with the darkening towards the edge kept, in eight shades of grey [@jsoc2026]. The shades show only the order of brightness, as the grey values of this image are not a calibrated intensity. (b) The brightness across the disk by the Eddington approximation, @eq:str-limb, as a fraction of the brightness at the centre. Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.

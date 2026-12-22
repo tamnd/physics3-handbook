@@ -1,7 +1,7 @@
 ---
 title: Bề mặt và chu kì
 source: content/A1-astronomy/07-the-sun-as-a-star/06-str-surface.md
-source_hash: f76d6148
+source_hash: 199c4178
 translator: agent:m1ch08
 reviewed_by: ""
 ---

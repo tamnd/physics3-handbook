@@ -5,7 +5,7 @@ title: "Lab: the Sun turns"
 How do we know that the Sun turns, when its disk looks the same every day? In 1612 Galileo watched the spots cross the disk and found that the Sun turns about once a month [@fraknoi2022, Section 15.2]. This lab repeats his measurement on five images of SDO from May 2024, @fig:str-lab-images. You mark one group of spots on each image, read its longitude on the Sun, and fit a line to the longitudes against the time. The slope gives the period of rotation as seen from the Earth, and the motion of the Earth turns it into the true period.
 
 ::: figure fig:str-lab-images {fig=a1-07-lab-images width=1}
-The five images of the lab: the Sun in visible light by the HMI of SDO at 0 h UT on 4, 6, 8, 10 and 12 May 2024 (on 4 May at 0 h 30), north up and west to the right [@sdo2026]. The ring marks the group 13664 as the Sun carries it across the disk. Each disk is drawn in one grey, with three darker levels for the spots. Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.
+The five images of the lab, north up and west to the right [@sdo2026]. They show the Sun in visible light by the HMI of SDO at 0 h UT on 4, 6, 8, 10 and 12 May 2024 (on 4 May at 0 h 30). The ring marks the group 13664 as the Sun carries it across the disk. Each disk is drawn in one grey, with three darker levels for the spots. Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams.
 :::
 
 ## From the disk to the Sun
