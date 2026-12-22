@@ -11,6 +11,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - F2 chapter 6, "Propagation of uncertainty" (en, vi): eight sections on one input and the tangent line with the three conditions of the rule, the law of propagation of uncertainty for independent inputs with sensitivity coefficients, products of powers and relative standard uncertainties, design (timing n periods, the best angle for the height of a tree, the best length of a pendulum), when the linear law fails (second-order terms and a simulated check at 85 degrees), $G$ from the density of the Earth of Cavendish against CODATA, the lab `lab:prp-tree-height` (the height of a tree with a phone, with simulated readings marked as such) and the misconceptions, with 14 exercises and their solutions, a summary and notes. It has 24 figures with their Vietnamese labels, four moving figures (tangent-line, contributions, power-rule and tree-height), the homes of 3 concepts at their sections, the symbols of the chapter in `notation/registry.yaml`, and a new term in the Vietnamese glossary. Its budget is 32 pages, from the 31 pages of the draft build, by the rule of #390; the volume goes from 346 to 356 pages. Part of #57 (#696).
 - F4 chapter 2, "Contour integration", part 2 (en, vi) (#692), which completes the chapter: the response of a damped oscillator with its poles at $\pm\omega_\mathrm{d} + i\gamma$ and the answer to a kick from the residues, causality and the lower half plane, the Kramers-Kronig relations by a detour round a real frequency, a narrow line and its strength, the sum rule, a lab that computes the index of water in the visible from its measured extinction index (data set `water-optical`, direct and subtracted relations), misconceptions, eight exercises with answers and solutions, nine figures, and the notation of the second half.
 
+### Fixed
+
+- F2 chapter 6, the labels of seven figures (en, vi) (#698): the labels of cavendish, lab-setup, pendulum-g, second-order, tangent, best-angle and sphere are moved clear of the lines and ticks they touched; the numbers and the text are unchanged.
+
 ## [0.1.13] - 2026-12-22
 
 ### Added
