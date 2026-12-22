@@ -55,7 +55,7 @@ $$ \tau = F_\mathrm{N,F}\,c_\mathrm{n}\sin\phi . $$ {#eq:bik-steer-torque}
 @eq:bik-steer-torque holds for a thin tyre, with the wheel straight ahead. The weight of the fork and the handlebars, which is ahead of the axis, adds a torque in the same direction, which we leave out. @fig:bik-steer-torque shows the two views.
 
 ::: figure fig:bik-steer-torque {fig=b1-05-steer-torque width=0.85}
-The torque of the ground on the front wheel of a leaning bicycle. (a) The front wheel from the front, leaning to the left by $\phi$. The vertical force $F_\mathrm{N,F}$ of the ground has the part $F_\mathrm{N,F}\sin\phi$ at right angles to the wheel, to the right. (b) The front wheel from above. The contact point is the normal trail $c_\mathrm{n}$ behind the steering axis, so the push to the right turns the front of the wheel to the left, into the lean.
+The torque of the ground on the front wheel of a leaning bicycle. (a) The front wheel from behind, leaning to the left by $\phi$. The vertical force $F_\mathrm{N,F}$ of the ground has the part $F_\mathrm{N,F}\sin\phi$ at right angles to the wheel, to the right. (b) The front wheel from above. The contact point is the normal trail $c_\mathrm{n}$ behind the steering axis, so the push to the right turns the front of the wheel to the left, into the lean.
 :::
 
 So a leaning bicycle steers itself into the lean. You can see it beside a bicycle at rest: lean it to one side, and the front wheel turns to that side [@fajans2000]. Steering into the lean is the balance of @sec:bik-balance-by-steering, done by the bicycle instead of the rider.

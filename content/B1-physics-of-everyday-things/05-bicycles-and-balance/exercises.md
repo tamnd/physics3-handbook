@@ -19,11 +19,11 @@ A rider at the speed $v$ steers in proportion to the lean, $\delta = K\phi$, wit
 :::
 
 ::: exercise exr:bik-tracks-dir (Which way did it go?) {level=2 kind=data}
-@fig:bik-exr-tracks shows two tracks of a bicycle on wet ground, A and B, on a grid of $\qty{0.5}{m}$, and the straight line that touches track A at the point P. (a) Which track is the track of the front wheel? Give your reason. (b) Use the rule of the tangent from @sec:bik-balance-by-steering to find which way the bicycle went. (c) Read the wheelbase of the bicycle from the figure.
+@fig:bik-exr-tracks shows two tracks of a bicycle on wet ground, A and B, on a grid of $\qty{0.5}{m}$, and the two straight lines that touch track A at the points P and Q. (a) Which track is the track of the front wheel? Give your reason. (b) Use the rule of the tangent from @sec:bik-balance-by-steering to find which way the bicycle went. (c) Read the wheelbase of the bicycle from the figure.
 :::
 
 ::: figure fig:bik-exr-tracks {fig=b1-05-exr-tracks width=0.85}
-Two tracks of one bicycle on wet ground, seen from above, from a model of the motion. The grid lines are $\qty{0.5}{m}$ apart. The dashed line touches track A at the point P and goes on to both sides.
+Two tracks of one bicycle on wet ground, seen from above, from a model of the motion. The grid lines are $\qty{0.5}{m}$ apart. The two dashed lines touch track A at the points P and Q and go on to both sides.
 :::
 
 ## Turning and leaning
@@ -82,6 +82,6 @@ $$ \frac{\mathrm{d}c}{\mathrm{d}\theta} = -\frac{r - d\cos\theta}{\sin^2\theta} 
 After a crash into a wall, the fork of the road bicycle of @ex:bik-trail is bent back, and the offset falls from $\qty{45}{mm}$ to $\qty{30}{mm}$ (@fig:bik-exr-fork). Take the head angle and the wheel to be the same. (a) Find the new normal trail and trail. (b) Find the steer torque of @eq:bik-steer-torque at a lean of $5°$, with $F_\mathrm{N,F} = \qty{314}{N}$, and compare with the straight fork. (c) What does the rider notice?
 :::
 
-::: figure fig:bik-exr-fork {fig=b1-05-exr-fork width=0.7}
-The front of a road bicycle from the side, with the front of the bicycle to the right. The straight fork (solid) and the fork after the crash (dashed) hold the axle at the offsets $\qty{45}{mm}$ and $\qty{30}{mm}$ from the steering axis. The contact point of the wheel on the bent fork is farther behind the place where the axis meets the ground.
+::: figure fig:bik-exr-fork {fig=b1-05-exr-fork width=0.85}
+The front of a road bicycle from the side, with the front of the bicycle to the right. (a) The straight fork holds the axle at the offset $\qty{45}{mm}$ from the steering axis. (b) After the crash, the bent fork holds it at $\qty{30}{mm}$, and the contact point of the wheel is farther behind the place where the axis meets the ground. Not to scale: the head angle is drawn smaller and the offsets larger.
 :::

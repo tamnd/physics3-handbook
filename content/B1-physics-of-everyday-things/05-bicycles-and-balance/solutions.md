@@ -70,9 +70,9 @@ $$ m(h^2 + k^2)\,\ddot\phi = m\const{g}h\phi , \qquad T_\mathrm{f} = \sqrt{\frac
 ::: solution exr:bik-tracks-dir
 (a) Track B swings farther to each side than track A and crosses it. The back wheel is fixed in the frame and follows a smoother curve, so A is the back track and B is the front track.
 
-(b) The frame points along the back track, toward the front wheel. The tangent at P drawn to the left meets track B; the tangent drawn to the right does not come near B. So the front wheel was to the left of P, and the bicycle went to the left.
+(b) The frame points along the back track, toward the front wheel, so the tangent drawn forward meets the front track at the same distance $w$ from each point. To the left, the tangents at P and Q both meet track B at the same distance from their points. To the right, the tangent at Q meets track B much closer to Q than the tangent at P does to P. So only the left side gives the same distance at both points, and the bicycle went to the left.
 
-(c) The tangent meets track B about two grid squares and a little more from P, so the wheelbase is about $2.2 \times \qty{0.5}{m} = \qty{1.1}{m}$.
+(c) To the left, each tangent meets track B about two grid squares and a little more from its point, so the wheelbase is about $2.2 \times \qty{0.5}{m} = \qty{1.1}{m}$.
 :::
 
 ::: answer exr:bik-wet-bend
