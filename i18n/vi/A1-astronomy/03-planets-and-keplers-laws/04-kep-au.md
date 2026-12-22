@@ -1,12 +1,12 @@
 ---
 title: Đơn vị thiên văn
 source: content/A1-astronomy/03-planets-and-keplers-laws/04-kep-au.md
-source_hash: "47363cd7"
+source_hash: "b65b968d"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Hệ Mặt Trời lớn bao nhiêu, tính bằng mét? Copernicus và Kepler cho toàn bộ sơ đồ của hệ theo một đơn vị, bán kính quỹ đạo Trái Đất. Sao Hỏa cách Mặt Trời 1,524 đơn vị đó và Sao Mộc 5,203. Định luật thứ ba của Kepler gắn mỗi chu kì với một khoảng cách theo cùng đơn vị. Vậy sơ đồ đúng về hình dạng nhưng chưa biết kích thước, và chỉ cần một khoảng cách tính bằng mét, bất kì khoảng cách nào, là xác định được mọi khoảng cách khác. Mục này theo dõi cuộc tìm kiếm khoảng cách đó, từ các lần đi qua của Sao Kim đến radar và đến quyết định năm 2012 đã khép lại cuộc tìm kiếm.
+Copernicus và Kepler cho toàn bộ sơ đồ của hệ theo một đơn vị, bán kính quỹ đạo Trái Đất. Sao Hỏa cách Mặt Trời 1,524 đơn vị đó và Sao Mộc 5,203. Định luật thứ ba của Kepler gắn mỗi chu kì với một khoảng cách theo cùng đơn vị. Sơ đồ đúng về hình dạng nhưng chưa biết kích thước, và chỉ cần một khoảng cách tính bằng mét, bất kì khoảng cách nào, là xác định được mọi khoảng cách khác. Mục này theo dõi cuộc tìm kiếm khoảng cách đó, từ các lần đi qua của Sao Kim đến radar và đến quyết định năm 2012 đã khép lại cuộc tìm kiếm.
 
 ## Bài toán thang đo
 
@@ -44,7 +44,7 @@ Halley mất năm 1742, trước các lần đi qua năm 1761 và 1769. Cho các
 
 ## Radar
 
-Vì sao phải đo góc, khi một chiếc đồng hồ có thể làm tốt hơn? Năm 1961 radar thay các góc bằng một khoảng thời gian. Một máy phát gửi một xung sóng vô tuyến tới Sao Kim, và xung quay về dưới dạng một tiếng vọng yếu. Thời gian $\tau$ giữa xung và tiếng vọng là thời gian ánh sáng đi tới Sao Kim và quay về. Khi đó khoảng cách đến Sao Kim là $d = c\tau/2$, tính bằng mét. Các định luật Kepler cho cùng khoảng cách đó vào cùng ngày tính bằng đơn vị thiên văn, $d/\qty{1}{au}$, từ quỹ đạo của Trái Đất và Sao Kim. Tỉ số của hai giá trị là đơn vị thiên văn tính bằng mét.
+Năm 1961 radar thay các góc bằng một khoảng thời gian. Một máy phát gửi một xung sóng vô tuyến tới Sao Kim, và xung quay về dưới dạng một tiếng vọng yếu. Thời gian $\tau$ giữa xung và tiếng vọng là thời gian ánh sáng đi tới Sao Kim và quay về. Khi đó khoảng cách đến Sao Kim là $d = c\tau/2$, tính bằng mét. Các định luật Kepler cho cùng khoảng cách đó vào cùng ngày tính bằng đơn vị thiên văn, $d/\qty{1}{au}$, từ quỹ đạo của Trái Đất và Sao Kim. Tỉ số của hai giá trị là đơn vị thiên văn tính bằng mét.
 
 ::: example ex:kep-radar-echo (Một tiếng vọng radar từ Sao Kim)
 Ở lần giao hội dưới ngày 23 tháng 3 năm 2025, Sao Kim cách Trái Đất $\qty{0.2806}{au}$ [@horizons2026]. Một tiếng vọng radar cần bao lâu? Lấy $\qty{1}{au} = \qty{1.496e11}{m}$ và $c = \qty{2.998e8}{m/s}$.
@@ -70,7 +70,7 @@ Bảng dưới đây cho các bước chính.
 | 2009 | Pitjeva và Standish | radar và tàu vũ trụ | 149 597 870,700 $\pm$ 0,003 | 1 |
 | 2012 | Hiệp hội Thiên văn Quốc tế | định nghĩa | đúng bằng 149 597 870,700 | 1 |
 
-Trước năm 2012 đơn vị thiên văn được định nghĩa thông qua Mặt Trời. Nó là độ dài mà với nó khối lượng Mặt Trời cho một chu kì định sẵn đối với một vật trên quỹ đạo tròn. Vì vậy giá trị của nó tính bằng mét phải được đo. Về nguyên tắc nó còn thay đổi khi Mặt Trời mất khối lượng và khi lí thuyết về các quỹ đạo được cải thiện. Năm 2012 Hiệp hội Thiên văn Quốc tế biến nó thành một độ dài cố định [@iau2012]:
+Trước năm 2012 đơn vị thiên văn được định nghĩa thông qua Mặt Trời. Nó là độ dài mà với nó khối lượng Mặt Trời cho một chu kì định sẵn đối với một vật trên quỹ đạo tròn. Giá trị của nó tính bằng mét phải được đo, và về nguyên tắc nó thay đổi khi Mặt Trời mất khối lượng và khi lí thuyết về các quỹ đạo được cải thiện. Năm 2012 Hiệp hội Thiên văn Quốc tế biến nó thành một độ dài cố định [@iau2012]:
 $$ \qty{1}{au} = \qty{149597870700}{m} \quad \text{chính xác} . $$
 Ánh sáng đi hết độ dài đó trong 499,005 giây. Đơn vị thiên văn bây giờ là một đơn vị, như mét, chứ không phải một khoảng cách đo được. Điều được đo là khoảng cách đến từng hành tinh, tính bằng mét, bằng radar và tàu vũ trụ. Khoảng cách trung bình từ Trái Đất đến Mặt Trời gần bằng $\qty{1}{au}$ nhưng không đúng bằng nó. Không có gì trong Hệ Mặt Trời phải thay đổi để đơn vị giữ nguyên.
 

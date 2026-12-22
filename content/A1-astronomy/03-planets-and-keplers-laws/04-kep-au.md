@@ -2,7 +2,7 @@
 title: The astronomical unit
 ---
 
-How large is the Solar System in metres? Copernicus and Kepler gave its whole plan in one unit, the radius of the orbit of the Earth. Mars is 1.524 of these units from the Sun and Jupiter 5.203. Kepler's third law ties every period to a distance in the same unit. So the plan was exact in shape but unknown in size, and one distance in metres, any one, would fix all the others. This section follows the search for that distance, from the transits of Venus to radar and to the decision of 2012 that ended it.
+Copernicus and Kepler gave the whole plan of the Solar System in one unit, the radius of the orbit of the Earth. Mars is 1.524 of these units from the Sun and Jupiter 5.203. Kepler's third law ties every period to a distance in the same unit. The plan was exact in shape but unknown in size, and one distance in metres, any one, would fix all the others. This section follows the search for that distance, from the transits of Venus to radar and to the decision of 2012 that ended it.
 
 ## The scale problem
 
@@ -40,7 +40,7 @@ Halley died in 1742, before the transits of 1761 and 1769. For them the governme
 
 ## Radar
 
-Why measure an angle at all, when a clock can do better? In 1961 radar replaced the angles with a time. A transmitter sends a pulse of radio waves to Venus, and the pulse comes back as a faint echo. The time $\tau$ between the pulse and the echo is the time that light takes to go to Venus and back. The distance of Venus is then $d = c\tau/2$, in metres. Kepler's laws give the same distance on the same day in astronomical units, $d/\qty{1}{au}$, from the orbits of the Earth and Venus. The ratio of the two is the astronomical unit in metres.
+In 1961 radar replaced the angles with a time. A transmitter sends a pulse of radio waves to Venus, and the pulse comes back as a faint echo. The time $\tau$ between the pulse and the echo is the time that light takes to go to Venus and back. The distance of Venus is then $d = c\tau/2$, in metres. Kepler's laws give the same distance on the same day in astronomical units, $d/\qty{1}{au}$, from the orbits of the Earth and Venus. The ratio of the two is the astronomical unit in metres.
 
 ::: example ex:kep-radar-echo (A radar echo from Venus)
 At the inferior conjunction of 23 March 2025 Venus was $\qty{0.2806}{au}$ from the Earth [@horizons2026]. How long would a radar echo take? Take $\qty{1}{au} = \qty{1.496e11}{m}$ and $c = \qty{2.998e8}{m/s}$.
@@ -66,7 +66,7 @@ The table gives the main steps.
 | 2009 | Pitjeva and Standish | radar and spacecraft | 149 597 870.700 $\pm$ 0.003 | 1 |
 | 2012 | International Astronomical Union | definition | 149 597 870.700 exactly | 1 |
 
-Until 2012 the astronomical unit was defined through the Sun. It was the length for which the mass of the Sun gives a set period to a body on a circular orbit. So its value in metres had to be measured. In principle it even changed as the Sun lost mass and as the theory of the orbits improved. In 2012 the International Astronomical Union made it a fixed length [@iau2012]:
+Until 2012 the astronomical unit was defined through the Sun. It was the length for which the mass of the Sun gives a set period to a body on a circular orbit. It had to be measured in metres, and in principle it changed as the Sun lost mass and as the theory of the orbits improved. In 2012 the International Astronomical Union made it a fixed length [@iau2012]:
 $$ \qty{1}{au} = \qty{149597870700}{m} \quad \text{exactly} . $$
 Light crosses it in 499.005 seconds. The astronomical unit is now a unit, as the metre is, and not a measured distance. What is measured is the distance of each planet, in metres, by radar and spacecraft. The mean distance of the Earth from the Sun is close to $\qty{1}{au}$ but not exactly equal to it. Nothing in the Solar System has to change for the unit to stay the same.
 

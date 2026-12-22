@@ -1,16 +1,16 @@
 ---
 title: "Thí nghiệm: cân Sao Mộc"
 source: content/A1-astronomy/03-planets-and-keplers-laws/07-kep-jupiter-lab.md
-source_hash: "855aa1ea"
+source_hash: "12ecca09"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Bạn có thể tự cân Sao Mộc không? Tháng 1 năm 1610, Galileo hướng kính thiên văn của mình vào Sao Mộc và thấy ba ngôi sao nhỏ thẳng hàng bên cạnh nó. Đêm hôm sau chúng đã dịch chuyển, và chỉ trong một tuần ông biết rằng có bốn vệ tinh đi quanh Sao Mộc. Một ống nhòm trên chân máy cho thấy chính bốn vệ tinh ấy. Trong thí nghiệm này bạn theo dõi một trong số chúng trong một tuần và khớp chuyển động của nó bằng một hàm sin. Sau đó bạn cân Sao Mộc bằng @eq:kep-mass, như M1 làm từ các quỹ đạo đã công bố (M1, @sec:weighing).
+Tháng 1 năm 1610, Galileo hướng kính thiên văn của mình vào Sao Mộc và thấy ba ngôi sao nhỏ thẳng hàng bên cạnh nó. Đêm hôm sau chúng đã dịch chuyển, và chỉ trong một tuần ông biết rằng có bốn vệ tinh đi quanh Sao Mộc. Một ống nhòm trên chân máy cho thấy chính bốn vệ tinh ấy. Trong thí nghiệm này bạn theo dõi một trong số chúng trong một tuần và khớp chuyển động của nó bằng một hàm sin. Sau đó bạn cân Sao Mộc bằng @eq:kep-mass, như M1 làm từ các quỹ đạo đã công bố (M1, @sec:weighing).
 
 ## Các vệ tinh trong ống nhòm
 
-Bốn vệ tinh lớn là Io, Europa, Ganymede và Callisto. Nhìn từ Trái Đất, quỹ đạo của chúng gần như nằm nghiêng hẳn về phía ta, vì Trái Đất luôn ở gần mặt phẳng xích đạo của Sao Mộc. Mỗi vệ tinh đi tới đi lui dọc theo một đường thẳng qua Sao Mộc. Một vệ tinh trên đường tròn bán kính $a$, nhìn nghiêng như vậy, ở khoảng cách $a\sin(2\pi t/T + \varphi)$ tính từ tâm Sao Mộc. Ở đây $\varphi$ xác định điểm xuất phát. Khoảng cách dao động như bóng của một quả bóng gắn trên một bánh xe đang quay. Khoảng cách lớn nhất chính là $a$, và thời gian cho một dao động trọn vẹn là chu kì $T$.
+Bốn vệ tinh lớn là Io, Europa, Ganymede và Callisto. Nhìn từ Trái Đất, quỹ đạo của chúng gần như nằm nghiêng hẳn về phía ta, vì Trái Đất luôn ở gần mặt phẳng xích đạo của Sao Mộc. Mỗi vệ tinh đi tới đi lui dọc theo một đường thẳng qua Sao Mộc. Một vệ tinh trên đường tròn bán kính $a$, nhìn nghiêng như vậy, ở khoảng cách $a\sin(2\pi t/T + \varphi)$ tính từ tâm Sao Mộc, với $\varphi$ xác định điểm xuất phát. Khoảng cách dao động như bóng của một quả bóng gắn trên một bánh xe đang quay. Khoảng cách lớn nhất chính là $a$, và thời gian cho một dao động trọn vẹn là chu kì $T$.
 
 Bạn đo khoảng cách không phải bằng kilômét mà bằng đường kính Sao Mộc. Đĩa Sao Mộc có mặt trong mọi hình vẽ và mọi bức ảnh, nên nó là một cây thước đi kèm với bức hình. Đường kính xích đạo của Sao Mộc, $D_\mathrm{J} = \qty{142984}{km}$, do các tàu vũ trụ đo [@jplplanphys2026], đổi cây thước đó ra kilômét.
 
@@ -82,6 +82,6 @@ Galileo thấy các vệ tinh vào ngày 7 tháng 1 năm 1610 bằng một kính
 Bốn vệ tinh lớn trong bảy đêm tháng 1 năm 1610. Bên trái là vị trí của chúng theo JPL Horizons lúc 16:00 UT, khoảng giờ đầu tiên của đêm ở Padua. Bên phải là những gì Galileo ghi lại [@galilei1880]. Phía đông ở bên trái, như Galileo đã vẽ. Các vòng tròn rỗng đánh dấu những vệ tinh ở trong phạm vi 1,5 đường kính Sao Mộc, khó nhìn thấy trong ánh chói của nó. Ngày 8 tháng 1 Callisto ở cách Sao Mộc 10 phút cung về phía đông, xa các vệ tinh khác, và Galileo không ghi lại nó. Các đêm 9 và 14 tháng 1 trời nhiều mây.
 :::
 
-Galileo ghi khoảng cách bằng phút cung, không phải bằng đường kính Sao Mộc. Trong *Sidereus Nuncius* ông chỉ cho một chu kì thô cho vệ tinh ngoài cùng, khoảng nửa tháng. Ông công bố chu kì của cả bốn vệ tinh hai năm sau đó. Những đêm của ông cũng có trong bộ dữ liệu: `horizons-sky` chứa vị trí các vệ tinh cho mọi đêm từ ngày 7 tháng 1 đến ngày 2 tháng 3 năm 1610. Vì vậy bạn có thể khớp Ganymede trong những đêm của Galileo và cân Sao Mộc như ông đã có thể làm.
+Galileo ghi khoảng cách bằng phút cung, không phải bằng đường kính Sao Mộc. Trong *Sidereus Nuncius* ông chỉ cho một chu kì thô cho vệ tinh ngoài cùng, khoảng nửa tháng. Ông công bố chu kì của cả bốn vệ tinh hai năm sau đó. Những đêm của ông cũng có trong bộ dữ liệu: `horizons-sky` chứa vị trí các vệ tinh cho mọi đêm từ ngày 7 tháng 1 đến ngày 2 tháng 3 năm 1610. Bạn có thể khớp Ganymede trong những đêm của Galileo và cân Sao Mộc như ông đã có thể làm.
 
 Với Galileo, các vệ tinh còn có ý nghĩa hơn khối lượng của Sao Mộc. Những người phản bác Copernicus hỏi làm sao một Trái Đất chuyển động có thể giữ được Mặt Trăng của nó. Galileo trả lời trong cùng cuốn sách: Sao Mộc, vật chuyển động trong mọi hệ thống thế giới, rõ ràng giữ được bốn vệ tinh [@galilei1880].

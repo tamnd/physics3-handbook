@@ -2,11 +2,11 @@
 title: "Lab: weighing Jupiter"
 ---
 
-Can you weigh Jupiter yourself? In January 1610 Galileo turned his telescope on Jupiter and saw three small stars in a line beside it. The next night they had moved, and within a week he knew that four moons go around Jupiter. Binoculars on a tripod show the same four moons. In this lab you follow one of them for a week and fit its motion with a sine. Then you weigh Jupiter with @eq:kep-mass, as M1 does from the published orbits (M1, @sec:weighing).
+In January 1610 Galileo turned his telescope on Jupiter and saw three small stars in a line beside it. The next night they had moved, and within a week he knew that four moons go around Jupiter. Binoculars on a tripod show the same four moons. In this lab you follow one of them for a week and fit its motion with a sine. Then you weigh Jupiter with @eq:kep-mass, as M1 does from the published orbits (M1, @sec:weighing).
 
 ## The moons in binoculars
 
-The four large moons are Io, Europa, Ganymede and Callisto. Seen from the Earth their orbits are almost edge-on, because the Earth stays near the plane of Jupiter's equator. Each moon goes back and forth along one line through Jupiter. A moon on a circle of radius $a$, seen edge-on, is at the distance $a\sin(2\pi t/T + \varphi)$ from the centre of Jupiter. Here $\varphi$ sets the starting point. The distance swings like the shadow of a ball on a turning wheel. The largest distance is $a$ itself, and the time for a full swing is the period $T$.
+The four large moons are Io, Europa, Ganymede and Callisto. Seen from the Earth their orbits are almost edge-on, because the Earth stays near the plane of Jupiter's equator. Each moon goes back and forth along one line through Jupiter. A moon on a circle of radius $a$, seen edge-on, is at $a\sin(2\pi t/T + \varphi)$ from the centre of Jupiter, where $\varphi$ sets the starting point. The distance swings like the shadow of a ball on a turning wheel. The largest distance is $a$ itself, and the time for a full swing is the period $T$.
 
 You measure the distance not in kilometres but in diameters of Jupiter. The disk of Jupiter is in every sketch and every photo, so it is a ruler that comes with the picture. The equatorial diameter of Jupiter, $D_\mathrm{J} = \qty{142984}{km}$, measured by spacecraft [@jplplanphys2026], turns the ruler into kilometres.
 
@@ -78,6 +78,6 @@ Galileo saw the moons on 7 January 1610 with a small telescope that, by his own 
 The four large moons on seven nights of January 1610. On the left are their places from JPL Horizons at 16:00 UT, about the first hour of the night at Padua. On the right is what Galileo recorded [@galilei1880]. East is on the left, as Galileo drew it. Open circles mark moons within 1.5 diameters of Jupiter, which are hard to see in its glare. On 8 January Callisto was 10 minutes of arc east of Jupiter, far from the others, and Galileo did not record it. The nights of 9 and 14 January were cloudy.
 :::
 
-Galileo gave his distances in minutes of arc, not in diameters of Jupiter. In *Sidereus Nuncius* he gave only a rough period for the outer moon, about half a month. He published the periods of all four two years later. His nights are in the data set too: `horizons-sky` holds the places of the moons for every night from 7 January to 2 March 1610. So you can fit Ganymede on Galileo's nights and weigh Jupiter as he could have.
+Galileo gave his distances in minutes of arc, not in diameters of Jupiter. In *Sidereus Nuncius* he gave only a rough period for the outer moon, about half a month. He published the periods of all four two years later. His nights are in the data set too: `horizons-sky` holds the places of the moons for every night from 7 January to 2 March 1610. You can fit Ganymede on Galileo's nights and weigh Jupiter as he could have.
 
 For Galileo the moons mattered for more than the mass of Jupiter. The critics of Copernicus asked how a moving Earth could keep its Moon. Galileo answered in the same book: Jupiter, which moves in every system of the world, plainly keeps four [@galilei1880].

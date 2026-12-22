@@ -1,19 +1,19 @@
 ---
 title: Cân Mặt Trời và các hành tinh
 source: content/A1-astronomy/03-planets-and-keplers-laws/05-kep-weighing.md
-source_hash: "91f43841"
+source_hash: "5ac1ce06"
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Làm sao cân được một ngôi sao hay một hành tinh? Một quỹ đạo là một chiếc cân. Kích thước và chu kì của nó cho khối lượng giữ vật trên quỹ đạo, qua định luật thứ ba có chứa khối lượng, @eq:kepler-third-law. M1 dùng nó để cân Mặt Trời bằng Trái Đất và cân Sao Mộc bằng các vệ tinh của nó, tính bằng kilôgam (M1, @sec:weighing). Một nhà thiên văn cần gì để làm việc đó? Câu trả lời có hai bước. Các góc và các khoảng thời gian cho khối lượng của các hành tinh dưới dạng phân số của khối lượng Mặt Trời. Chỉ có đơn vị thiên văn tính bằng mét và hằng số $G$ mới biến các phân số đó thành kilôgam.
+Một quỹ đạo là một chiếc cân. Kích thước và chu kì của nó cho khối lượng giữ vật trên quỹ đạo, qua định luật thứ ba có chứa khối lượng, @eq:kepler-third-law. M1 dùng nó để cân Mặt Trời bằng Trái Đất và cân Sao Mộc bằng các vệ tinh của nó, tính bằng kilôgam (M1, @sec:weighing). Mục này hỏi một nhà thiên văn cần gì để làm việc đó, và câu trả lời có hai bước. Các góc và các khoảng thời gian cho khối lượng của các hành tinh dưới dạng phân số của khối lượng Mặt Trời. Chỉ có đơn vị thiên văn tính bằng mét và hằng số $G$ mới biến các phân số đó thành kilôgam.
 
 ## Khối lượng theo đơn vị Mặt Trời
 
-Làm sao một vệ tinh cân được hành tinh của nó so với Mặt Trời? Áp dụng @eq:kepler-third-law hai lần. Một hành tinh đi quanh Mặt Trời với $a_\mathrm{p}$ và $T_\mathrm{p}$, và một vệ tinh đi quanh hành tinh với $a$ và $T$.
+Một vệ tinh có thể cân hành tinh của nó so với Mặt Trời, qua @eq:kepler-third-law áp dụng hai lần. Hành tinh đi quanh Mặt Trời với $a_\mathrm{p}$ và $T_\mathrm{p}$, và vệ tinh đi quanh hành tinh với $a$ và $T$.
 
 ::: derivation der:kep-mass-ratio (Khối lượng của một hành tinh từ vệ tinh của nó)
-Coi vệ tinh nhẹ hơn hành tinh rất nhiều, và hành tinh nhẹ hơn Mặt Trời rất nhiều. Khi đó @eq:kepler-third-law cho $GM_\odot = 4\pi^2a_\mathrm{p}^3/T_\mathrm{p}^2$ với hành tinh và $GM = 4\pi^2a^3/T^2$ với vệ tinh. Chia đẳng thức thứ hai cho đẳng thức thứ nhất. Các hằng số $G$ và $4\pi^2$ triệt tiêu:
+Coi vệ tinh nhẹ hơn hành tinh rất nhiều, và hành tinh nhẹ hơn Mặt Trời rất nhiều. Khi đó @eq:kepler-third-law cho $GM_\odot = 4\pi^2a_\mathrm{p}^3/T_\mathrm{p}^2$ với hành tinh và $GM = 4\pi^2a^3/T^2$ với vệ tinh. Chia đẳng thức thứ hai cho đẳng thức thứ nhất, thì các hằng số $G$ và $4\pi^2$ triệt tiêu:
 $$ \frac{M}{M_\odot} = \left(\frac{a}{a_\mathrm{p}}\right)^3 \left(\frac{T_\mathrm{p}}{T}\right)^2 . $$ {#eq:kep-mass-ratio}
 Bản thân Trái Đất có $a_\mathrm{p} = \qty{1}{au}$ và $T_\mathrm{p} = \qty{1}{yr}$. Vậy với $a$ tính bằng đơn vị thiên văn và $T$ tính bằng năm, hành tinh biến mất khỏi @eq:kep-mass-ratio. Khi đó $M/M_\odot = a^3/T^2$ chỉ với các số liệu của vệ tinh, như trong M1, @ex:binary-masses.
 :::
@@ -32,7 +32,7 @@ Newton đã làm phép tính này trong cuốn Principia, từ các ly giác c�
 
 ## Trái Đất cần đơn vị thiên văn
 
-Vì sao Trái Đất là trường hợp lạ? Với Trái Đất, vệ tinh là Mặt Trăng của chúng ta, và tỉ số $a/a_\mathrm{p}$ là khoảng cách đến Mặt Trăng tính bằng đơn vị thiên văn. Khoảng cách đến Mặt Trăng đã được biết rõ từ thị sai của nó: 60,3 bán kính Trái Đất. Theo @eq:kep-solar-parallax, bán kính Trái Đất tính bằng đơn vị thiên văn chính là thị sai Mặt Trời. Vậy $a/a_\mathrm{p} = 60{,}3\,\pi_\odot$, và theo @eq:kep-mass-ratio khối lượng Trái Đất tỉ lệ với lập phương của thị sai Mặt Trời. Newton thấy điều đó. Ông lấy thị sai bằng $\qty{10.5}{″}$. Ông viết rằng nếu nó lớn hơn hay nhỏ hơn thì khối lượng Trái Đất phải thay đổi theo lập phương của tỉ số [@newton1999]. Thị sai thật là $\qty{8.794}{″}$. Lập phương của $10{,}5/8{,}794$ là 1,7, nên thị sai đã làm Trái Đất của ông nặng gấp 1,7 lần giá trị thật. Đó là sai số lớn nhất trong bảng khối lượng của ông, và phải cần đến các lần đi qua của Sao Kim ở thế kỉ sau mới loại bỏ được nó.
+Vì sao Trái Đất là trường hợp lạ? Với Trái Đất, vệ tinh là Mặt Trăng của chúng ta, và tỉ số $a/a_\mathrm{p}$ là khoảng cách đến Mặt Trăng tính bằng đơn vị thiên văn. Khoảng cách đến Mặt Trăng đã được biết rõ từ thị sai của nó: 60,3 bán kính Trái Đất. Theo @eq:kep-solar-parallax, bán kính Trái Đất tính bằng đơn vị thiên văn chính là thị sai Mặt Trời. Vậy $a/a_\mathrm{p} = 60{,}3\,\pi_\odot$, và theo @eq:kep-mass-ratio khối lượng Trái Đất tỉ lệ với lập phương của thị sai Mặt Trời. Newton thấy điều đó và lấy thị sai bằng $\qty{10.5}{″}$. Ông viết rằng nếu nó lớn hơn hay nhỏ hơn thì khối lượng Trái Đất phải thay đổi theo lập phương của tỉ số [@newton1999]. Thị sai thật là $\qty{8.794}{″}$. Lập phương của $10{,}5/8{,}794$ là 1,7, nên thị sai đã làm Trái Đất của ông nặng gấp 1,7 lần giá trị thật. Đó là sai số lớn nhất trong bảng khối lượng của ông, và phải cần đến các lần đi qua của Sao Kim ở thế kỉ sau mới loại bỏ được nó.
 
 ::: figure fig:kep-masses {fig=a1-03-masses width=1}
 Khối lượng dưới dạng phân số của khối lượng Mặt Trời, trên một thang logarit. Các giá trị của Newton năm 1726 là vòng tròn rỗng [@newton1999], còn các giá trị ngày nay là chấm đặc [@jplplanphys2026; @jplsatphys2026; @prsa2016]. Giá trị của Pluto gồm cả Charon. Newton không có giá trị nào cho Pluto.
