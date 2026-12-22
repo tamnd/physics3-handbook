@@ -1,0 +1,7 @@
+title: Correlation
+budget: 30  # set from the draft build of phb v0.1.7
+concepts: [correlated-inputs, covariance-of-estimates, covariance-matrix-of-estimates]
+figures: [f2-07-opening, f2-07-shared-causes, f2-07-shared-input, f2-07-clouds, f2-07-thermometers, f2-07-sum-difference, f2-07-histograms, f2-07-ratio, f2-07-coin, f2-07-matrix, f2-07-pendulum, f2-07-codata, f2-07-lab-setup, f2-07-lab-results, f2-07-r-zero, f2-07-exr-paired, f2-07-exr-resistors, f2-07-exr-matrix, f2-07-exr-rectangle, f2-07-exr-tare, f2-07-exr-tree]
+sims: []
+data: [codata-correlations]
+sources: [jcgm2008gum, jcgm2012vim, jcgm2011gum2, mohr2025, taylor1997, hughes2010]

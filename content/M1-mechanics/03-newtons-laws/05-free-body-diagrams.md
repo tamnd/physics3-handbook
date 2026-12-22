@@ -2,7 +2,7 @@
 title: Free-body diagrams and systems
 ---
 
-The second law needs the net force on one body, and the third law gives forces in pairs on two bodies. Most errors in force problems come from a force that is put on the wrong body, a force that is missing, or a force that is not there at all. A **free-body diagram** prevents these errors. It is a drawing of only one body, as a dot or a box, with one arrow for each force that another body exerts on it. This section gives the method in five steps and uses it for systems of connected bodies.
+The second law needs the net force on one body, and the third law gives forces in pairs on two bodies. So it is easy to put a force on the wrong body, to forget one, or to draw one that is not there at all. Most errors in force problems are one of these three. A **free-body diagram** prevents these errors. It is a drawing of only one body, as a dot or a box, with one arrow for each force that another body exerts on it. This section gives the method in five steps and uses it for systems of connected bodies.
 
 ## The method in five steps
 
@@ -26,7 +26,7 @@ A block of \qty{2.0}{kg} pulled along a table by a string with \qty{10}{N}, with
 
 ## Internal and external forces
 
-A system is a set of bodies that you choose to treat together. For example, a train of three wagons, or the two masses and the string of a machine. A force between two bodies of the system is an **internal force**. A force on a body of the system from a body outside it is an **external force**.
+Sit in a car and push on the dashboard as hard as you can: the car does not drive off. Your push acts inside the car, and so does its pair. To use this idea we need a name for "the car and all that is in it". A system is a set of bodies that you choose to treat together, for example a train of three wagons. A force between two bodies of the system is an **internal force**. A force on a body of the system from a body outside it is an **external force**.
 
 Add the second law for all the bodies of a system. Each internal force has its pair inside the system, and by the third law the two forces of the pair add to zero. Only the external forces are left:
 $$ \mathbf{F}_\text{ext} = m_1\mathbf{a}_1 + m_2\mathbf{a}_2 + \dots + m_N\mathbf{a}_N. $$ {#eq:system-force}
@@ -48,7 +48,7 @@ Two blocks pushed together with \qty{8.0}{N}. (a) The set-up. (b) Block 1: the h
 
 ## Constraints
 
-Connected bodies do not move freely. A string, a rod or a surface links their motions, and the links are **constraints**. Each constraint gives one equation between the accelerations, and the equations of the second law are not enough without them. Three constraints come up often:
+When the engine of a train moves by one metre, each wagon behind it must move by one metre too. Connected bodies do not move freely. A string, a rod or a surface links their motions, and the links are **constraints**. Each constraint gives one equation between the accelerations, and the equations of the second law are not enough without them. Three constraints come up often:
 
 - a body on a fixed level table has $a_y = 0$;
 - two bodies that touch and move together have the same acceleration;

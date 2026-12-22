@@ -2,7 +2,7 @@
 title: Angular momentum of a particle
 ---
 
-Tie a ball to a string and swing it round your head. Your hand pulls the ball toward the centre, and the ball keeps going round. Now slide a puck on ice past a post at a distance $d$. Nothing turns it, and it moves on a straight line. The two motions look different, but the post sees the same thing in both: a body that goes past it on one side, at some distance and with some momentum. This section builds a quantity from the distance and the momentum. It is the angular momentum, and a torque changes it as a force changes the momentum.
+Tie a ball to a string and swing it round your head. Your hand pulls the ball toward the centre, and the ball keeps going round. Now slide a puck on ice past a post at a distance $d$. Nothing turns it, and it moves on a straight line. The two motions look different, but seen from your hand and from the post they have something in common. A body goes past on one side, at some distance and with some momentum. This section builds one quantity from the distance and the momentum, the angular momentum. We shall see that a torque changes it as a force changes the momentum.
 
 ## The definition
 
@@ -22,7 +22,7 @@ The cross product (math3:A1, Chapter 1) gives $\mathbf{L}$ a size and a directio
 $$ L = r p \sin\phi = r_\perp\, p , $$ {#eq:l-lever-arm}
 where $\phi$ is the angle between $\mathbf{r}$ and $\mathbf{p}$. The length $r_\perp = r\sin\phi$ is the [[lever-arm]] of the momentum: the distance from $O$ to the line along which the particle moves. It is the same lever arm as that of a force in Chapter 8, with the momentum in the place of the force. Curl the fingers of your right hand from $\mathbf{r}$ to $\mathbf{p}$. Your thumb then points along $\mathbf{L}$, at right angles to both. A particle that goes round $O$ counterclockwise, seen from above, has $\mathbf{L}$ up.
 
-The definition always names a point. The angular momentum about one point is not the same as the angular momentum about another point. When the particle moves in the $x$-$y$ plane, $\mathbf{r} = (x, y, 0)$ and $\mathbf{p} = (p_x, p_y, 0)$. Then $\mathbf{L}$ has only a $z$ part:
+The definition always names a point, because the angular momentum about one point is not the same as that about another. When the particle moves in the $x$-$y$ plane, $\mathbf{r} = (x, y, 0)$ and $\mathbf{p} = (p_x, p_y, 0)$. Then $\mathbf{L}$ has only a $z$ part:
 $$ L_z = x\,p_y - y\,p_x . $$ {#eq:l-plane}
 A positive $L_z$ means a motion counterclockwise about $O$, and a negative $L_z$ a motion clockwise.
 

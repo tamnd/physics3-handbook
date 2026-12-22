@@ -2,7 +2,7 @@
 title: "Labs: a swivel chair, and the length of the day"
 ---
 
-Two labs test the conservation of angular momentum. The first is a home lab: you sit on a [swivel chair]{.idx} with two bottles of water in your hands, and you pull your arms in. The gyroscope of your phone records the rate of turning. You find the moment of inertia of your body from two runs, and then you predict a third run before you make it. The second is a data lab: you read the record of the length of the day. You find how much angular momentum the air takes from the Earth in a year, and how fast the Earth slows down.
+In the first lab of this section the turning body is you. You sit on a [swivel chair]{.idx} with two bottles of water in your hands, and you pull your arms in. The gyroscope of your phone records the rate of turning. You find the moment of inertia of your body from two runs, and then you predict a third run before you make it. In the second lab the turning body is the Earth, and you read the record of the length of the day. You find how much angular momentum the air takes from the Earth in a year, and how fast the Earth slows down.
 
 ::: lab lab:swivel-chair (A swivel chair and two bottles) {kind=home kit=phone}
 *Goal.* Measure the angular velocity of a person on a swivel chair before and after the person pulls in the arms. Use two runs to find the moment of inertia of the chair and the person. Predict the ratio of the angular velocities of a third run, and test the prediction.

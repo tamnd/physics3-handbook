@@ -10,7 +10,7 @@ We take a rigid body that moves in a plane: each particle moves parallel to one 
 
 **The motion of the centre.** The centre of mass moves as a particle of mass $M$ under the sum of the external forces, @eq:cm-motion:
 $$ M\mathbf{a}_\mathrm{cm} = \mathbf{F}_\text{ext} . $$
-This law does not care where the forces act on the body. A force at the rim and the same force at the centre give the centre of mass the same acceleration.
+In this law it does not matter where the forces act on the body. A force at the rim and the same force at the centre give the centre of mass the same acceleration.
 
 **The kinetic energy.** @eq:k-cm-rel of Chapter 6 splits the kinetic energy of any system into two parts. They are the energy $\tfrac12Mv_\mathrm{cm}^2$ of the motion of the centre of mass and the energy $K_\text{rel}$ of the motion relative to it. For a rigid body, the motion relative to the centre of mass is a turn about it, so $K_\text{rel} = \sum_i \tfrac12m_i\omega^2r_{\perp i}'^2 = \tfrac12I_\mathrm{cm}\omega^2$. So
 $$ K = \tfrac12Mv_\mathrm{cm}^2 + \tfrac12I_\mathrm{cm}\omega^2 . $$ {#eq:kinetic-energy-split}

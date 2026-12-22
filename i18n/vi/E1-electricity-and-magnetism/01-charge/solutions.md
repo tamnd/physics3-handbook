@@ -9,9 +9,9 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:chg-two-kinds
-1. Dương. Thuỷ tinh cọ với lụa mang điện dương, và chỉ một điện tích cùng dấu mới đẩy nó.
+1. Dương. Thủy tinh cọ với lụa mang điện dương, và chỉ một điện tích cùng dấu mới đẩy nó.
 2. Ống PVC trở thành âm: nó đứng thấp hơn len trong dãy.
-3. Không. Một vật tích điện cũng hút một vật trung hoà (@sec:chg-conductors). Chỉ lực đẩy mới cho thấy dải băng dính tích điện.
+3. Không. Một vật tích điện cũng hút một vật trung hòa (@sec:chg-conductors). Chỉ lực đẩy mới cho thấy dải băng dính tích điện.
 :::
 
 ::: answer chk:chg-conservation
@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:chg-conductors
 1. Âm, trái dấu với thanh.
 2. Có. Khi đó các phân tử của bức tường dịch chuyển theo chiều ngược lại, với đầu âm nằm gần hơn, và các điện tích ở gần vẫn hút mạnh hơn các điện tích ở xa đẩy.
-3. Nếu thanh rời đi trước, các electron đã rời quả cầu sẽ chạy ngược từ đất trở về, và cuối cùng quả cầu trung hoà.
+3. Nếu thanh rời đi trước, các electron đã rời quả cầu sẽ chạy ngược từ đất trở về, và cuối cùng quả cầu trung hòa.
 :::
 
 ::: answer chk:chg-coulomb-law
@@ -49,7 +49,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:chg-misconceptions
-1. Không. Một quả cầu trung hoà cũng bị hút. Hãy đưa lại gần một vật biết chắc mang điện âm: nếu quả cầu bị đẩy, nó mang điện âm.
+1. Không. Một quả cầu trung hòa cũng bị hút. Hãy đưa lại gần một vật biết chắc mang điện âm: nếu quả cầu bị đẩy, nó mang điện âm.
 2. Cả hai chịu những lực có cùng độ lớn.
 :::
 
@@ -88,11 +88,11 @@ Các tích là $36 \times 36^2 = 46656$, $144 \times 18^2 = 46656$ và $575{,}5 
 :::
 
 ::: answer exr:chg-electroscope-sign
-Thanh mang điện âm hoặc trung hoà. Có, thanh có thể trung hoà.
+Thanh mang điện âm hoặc trung hòa. Có, thanh có thể trung hòa.
 :::
 
 ::: solution exr:chg-electroscope-sign
-Điện tích dương trên hai lá đã giảm, nên một số electron đã đi từ quả cầu xuống hai lá. Một thanh mang điện âm làm được điều này: nó đẩy electron xuống. Nhưng một thanh trung hoà, hay bàn tay của bạn, cũng làm được: điện nghiệm làm nó phân cực, đầu gần của nó trở thành âm, và đầu đó đẩy electron của điện nghiệm xuống. Vậy thanh mang điện âm hoặc trung hoà. Chỉ khi hai lá xoè rộng hơn mới chứng tỏ được một dấu: dương.
+Điện tích dương trên hai lá đã giảm, nên một số electron đã đi từ quả cầu xuống hai lá. Một thanh mang điện âm làm được điều này: nó đẩy electron xuống. Nhưng một thanh trung hòa, hay bàn tay của bạn, cũng làm được: điện nghiệm làm nó phân cực, đầu gần của nó trở thành âm, và đầu đó đẩy electron của điện nghiệm xuống. Vậy thanh mang điện âm hoặc trung hòa. Chỉ khi hai lá xòe rộng hơn mới chứng tỏ được một dấu: dương.
 :::
 
 ::: answer exr:chg-triangle
@@ -132,7 +132,7 @@ $F \approx \qty{1.3e25}{N}$, cỡ $2 \times 10^{22}$ lần trọng lượng củ
 :::
 
 ::: solution exr:chg-people
-Một người nặng $\qty{70}{kg}$ có $(70000/18) \times 10 \times \const[full]{N_A} = 2{,}34 \times 10^{28}$ electron. Một phần trăm số đó mang $q = 0{,}01 \times 2{,}34 \times 10^{28} \times e = \qty{3.75e7}{C}$. Lực là $F = k q^2 / r^2 = \qty{1.3e25}{N}$. Trọng lượng của một người là $\qty{690}{N}$, nên lực này khoảng $2 \times 10^{22}$ lần trọng lượng. Vật chất trung hoà với độ chính xác vượt xa mức một phần trăm.
+Một người nặng $\qty{70}{kg}$ có $(70000/18) \times 10 \times \const[full]{N_A} = 2{,}34 \times 10^{28}$ electron. Một phần trăm số đó mang $q = 0{,}01 \times 2{,}34 \times 10^{28} \times e = \qty{3.75e7}{C}$. Lực là $F = k q^2 / r^2 = \qty{1.3e25}{N}$. Trọng lượng của một người là $\qty{690}{N}$, nên lực này khoảng $2 \times 10^{22}$ lần trọng lượng. Vật chất trung hòa với độ chính xác vượt xa mức một phần trăm.
 :::
 
 ::: answer exr:chg-square-alternating
@@ -156,7 +156,7 @@ Ngày ẩm, một lớp nước mỏng dẫn điện tích đi mất. Chiếc th
 :::
 
 ::: solution exr:chg-humid-day
-Vào ngày ẩm, một lớp nước mỏng phủ lên quả bóng, bức tường và bụi trong không khí. Nước có muối hoà tan dẫn điện, nên các electron thừa thoát đi trong thời gian ngắn, và lực do sự phân cực cũng mất theo. Cái thìa kim loại là vật dẫn, cơ thể bạn cũng vậy: điện tích mà việc cọ xát chuyển lên thìa chạy ngay qua tay bạn xuống đất. Cầm thìa bằng một cán nhựa, nó sẽ giữ được điện tích.
+Vào ngày ẩm, một lớp nước mỏng phủ lên quả bóng, bức tường và bụi trong không khí. Nước có muối hòa tan dẫn điện, nên các electron thừa thoát đi trong thời gian ngắn, và lực do sự phân cực cũng mất theo. Cái thìa kim loại là vật dẫn, cơ thể bạn cũng vậy: điện tích mà việc cọ xát chuyển lên thìa chạy ngay qua tay bạn xuống đất. Cầm thìa bằng một cán nhựa, nó sẽ giữ được điện tích.
 :::
 
 ::: answer exr:chg-hydrogen-speed

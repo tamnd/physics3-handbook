@@ -1,7 +1,7 @@
 ---
 title: Hai loại điện tích
 source: content/E1-electricity-and-magnetism/01-charge/01-chg-two-kinds.md
-source_hash: "608cdbee"
+source_hash: "2f7cd91d"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,19 +22,19 @@ Có thể có loại thứ ba không? Nếu có, sẽ có một dải mới nào
 
 ## Tên gọi và dấu
 
-Tính chất gây ra các lực đẩy và lực hút này là điện tích. [Benjamin Franklin]{.idx key="Franklin, Benjamin"} gọi hai loại là dương và âm [@purcell2013, Chapter 1]. Dấu không chỉ là tên gọi: khi bạn đặt hai lượng bằng nhau của hai loại lên một vật, tác dụng của chúng triệt tiêu và vật xử sự như không có điện tích. Một dấu cộng và một dấu trừ triệt tiêu nhau là cách đếm đúng cho điều đó.
+Tính chất gây ra các lực đẩy và lực hút này là điện tích. [Benjamin Franklin]{.idx key="Franklin, Benjamin"} gọi hai loại là dương và âm [@purcell2013, Chapter 1]. Dấu không chỉ là tên gọi: khi bạn đặt hai lượng bằng nhau của hai loại lên một vật, tác dụng của chúng triệt tiêu và vật xử sự như không có điện tích. Các số mang dấu cộng và dấu trừ cũng triệt tiêu nhau như vậy khi ta cộng chúng.
 
 ::: definition def:chg-charge (Điện tích)
-Ta gọi **điện tích** $q$ của một vật là tính chất gây ra lực điện giữa các vật. Nó dương hoặc âm. Hai điện tích cùng dấu đẩy nhau, và hai điện tích trái dấu hút nhau. Một vật có lượng điện tích dương và âm bằng nhau là vật *trung hoà*: tổng điện tích của nó bằng không. Đơn vị SI của điện tích là [culông]{.idx} (C).
+Ta gọi **điện tích** $q$ của một vật là tính chất gây ra lực điện giữa các vật. Nó dương hoặc âm. Hai điện tích cùng dấu đẩy nhau, và hai điện tích trái dấu hút nhau. Một vật có lượng điện tích dương và âm bằng nhau là vật *trung hòa*: tổng điện tích của nó bằng không. Đơn vị SI của điện tích là [culông]{.idx} (C).
 :::
 
-Loại nào là dương là một sự lựa chọn. Franklin chọn thuỷ tinh cọ xát với lụa là dương. Với lựa chọn đó, một quả bóng cao su cọ lên tóc trở thành âm, và electron, được tìm ra hơn một thế kỉ sau, có điện tích âm. Lựa chọn này hơi kém may, vì điện tích di chuyển trong dây kim loại là điện tích âm của electron. Đã quá muộn để đổi, và không điều gì trong vật lí phụ thuộc vào nó.
+Loại nào là dương là một sự lựa chọn. Franklin chọn thủy tinh cọ xát với lụa là dương. Với lựa chọn đó, một quả bóng cao su cọ lên tóc trở thành âm, và electron, được tìm ra hơn một thế kỉ sau, có điện tích âm. Lựa chọn này hơi kém may, vì điện tích di chuyển trong dây kim loại là điện tích âm của electron. Đã quá muộn để đổi, và không điều gì trong vật lí phụ thuộc vào nó.
 
-Coulomb là một điện tích lớn so với một vật cọ xát. Một quả bóng bay cọ lên tóc mang vài phần mười micrôculông, khoảng $\qty{3e-7}{C}$, như bạn sẽ đo ở @sec:chg-balloon-lab. Từ năm 2019, SI định nghĩa culông thông qua điện tích nguyên tố của @sec:chg-conservation.
+Culông là một điện tích lớn so với điện tích của một vật cọ xát. Một quả bóng bay cọ lên tóc mang vài phần mười micrôculông, khoảng $\qty{3e-7}{C}$, như bạn sẽ đo ở @sec:chg-balloon-lab. Từ năm 2019, SI định nghĩa culông thông qua điện tích nguyên tố của @sec:chg-conservation.
 
 ## Dãy ma sát điện
 
-Cọ xát, hoặc chỉ cần tiếp xúc chặt rồi tách ra, hai vật liệu khác nhau làm một vật trở thành dương và vật kia trở thành âm. Đây là **hiệu ứng ma sát điện** (từ tiếng Hi Lạp *tribein*, nghĩa là cọ xát). Các dải băng dính tích điện theo cùng cách đó: lớp keo của dải trên chạm vào mặt lưng của dải dưới, và hai dải tách ra với điện tích trái dấu.
+Bạn không hề cọ xát các dải băng dính, vậy mà chúng vẫn tích điện. Chỉ cần cho hai vật liệu khác nhau tiếp xúc chặt rồi tách ra, một vật sẽ trở thành dương và vật kia trở thành âm. Trong cặp băng dính, lớp keo của dải trên chạm vào mặt lưng của dải dưới, và hai dải tách ra với điện tích trái dấu. Cọ xát cũng có tác dụng như vậy. Đây là **hiệu ứng ma sát điện** (từ tiếng Hi Lạp *tribein*, nghĩa là cọ xát).
 
 Các nhà thực nghiệm xếp vật liệu thành một [dãy ma sát điện]{.idx}, @fig:chg-triboelectric. Khi hai vật liệu tiếp xúc rồi tách ra, vật liệu đứng cao hơn trong dãy thường nhận điện tích dương. Hãy dùng dãy này cẩn thận. Những thay đổi nhỏ ở bề mặt, ở độ ẩm và ở cách cọ có thể đổi thứ tự của hai vật liệu đứng cạnh nhau, và hai mẩu của cùng một vật liệu có thể làm nhau tích điện. Vật lí của sự [nhiễm điện do tiếp xúc]{.idx key="nhiễm điện!do tiếp xúc"} vẫn là một câu hỏi mở [@lacks2019].
 
@@ -44,16 +44,16 @@ Một dãy ma sát điện. Khi hai vật liệu tiếp xúc rồi tách ra, v�
 
 ## Cái gì di chuyển
 
-Mọi vật chất thông thường đều được tạo nên từ nguyên tử. Mỗi nguyên tử có một hạt nhân nhỏ mang điện tích dương và một đám mây electron mang điện âm bao quanh. Trong một nguyên tử trung hoà, điện tích của các electron và của hạt nhân triệt tiêu nhau. Hạt nhân chiếm hơn 99,9 phần trăm khối lượng nguyên tử, và nó nằm ở tâm nguyên tử, được các nguyên tử khác của chất rắn giữ cố định. Các electron ngoài cùng nằm ở mặt ngoài của nguyên tử, và một vài electron trong số đó có thể sang vật khác khi hai bề mặt tiếp xúc nhau.
+Mọi vật chất thông thường đều được tạo nên từ nguyên tử. Mỗi nguyên tử có một hạt nhân nhỏ mang điện tích dương và một đám mây electron mang điện âm bao quanh. Trong một nguyên tử trung hòa, điện tích của các electron và của hạt nhân triệt tiêu nhau. Hạt nhân chiếm hơn 99,9 phần trăm khối lượng nguyên tử, và nó nằm ở tâm nguyên tử, được các nguyên tử khác của chất rắn giữ cố định. Các electron ngoài cùng nằm ở mặt ngoài của nguyên tử, và một vài electron trong số đó có thể sang vật khác khi hai bề mặt tiếp xúc nhau.
 
-Vậy khi bạn cọ một quả bóng bay lên tóc, các electron đi từ tóc sang cao su, @fig:chg-atom-rub. Quả bóng nhận thêm electron và trở thành âm. Tóc bạn mất đúng số electron đó và trở thành dương. Cọ xát không tạo ra điện tích. Nó chuyển điện tích đã có sẵn, như @sec:chg-conservation cho thấy ở dạng chặt chẽ. Một vật dương là một vật thiếu một số electron, và một vật âm là một vật thừa một số electron.
+Vậy khi bạn cọ một quả bóng bay lên tóc, các electron đi từ tóc sang cao su, @fig:chg-atom-rub. Quả bóng nhận thêm electron và trở thành âm. Tóc bạn mất đúng số electron đó và trở thành dương. Cọ xát không tạo ra điện tích. Nó chuyển điện tích đã có sẵn, như @sec:chg-conservation cho thấy ở dạng chặt chẽ. Vật mang điện dương là vật thiếu một số electron, và vật mang điện âm là vật thừa một số electron. Đây là cách mô tả mà ta dùng trong cuốn sách này. Với hai vật cách điện, các ion và những mẩu vật liệu nhỏ xíu cũng có thể đi sang và mang theo điện tích, và mỗi thứ góp bao nhiêu là một phần của câu hỏi mở nói trên [@lacks2019].
 
 ::: figure fig:chg-atom-rub {fig=e1-01-atom-rub width=1 alt="Two panels. In the first, a hair atom and a balloon atom are each drawn as a nucleus with plus signs and electrons around it, both neutral. In the second, after contact, one electron has moved from the hair atom to the balloon atom. The hair atom now has a net charge of plus one and the balloon atom minus one."}
-Cọ xát làm electron di chuyển. Trước khi tiếp xúc (a), mỗi nguyên tử đều trung hoà. Sau khi tiếp xúc (b), một electron đã đi từ tóc sang cao su. Tóc còn lại mang điện dương, và quả bóng trở thành âm với cùng độ lớn điện tích. Hình vẽ không theo tỉ lệ: hạt nhân nhỏ hơn nguyên tử khoảng một trăm nghìn lần.
+Cọ xát làm electron di chuyển. Trước khi tiếp xúc (a), mỗi nguyên tử đều trung hòa. Sau khi tiếp xúc (b), một electron đã đi từ tóc sang cao su. Tóc còn lại mang điện dương, và quả bóng trở thành âm với cùng độ lớn điện tích. Hình vẽ không theo tỉ lệ: hạt nhân nhỏ hơn nguyên tử khoảng một trăm nghìn lần.
 :::
 
 ::: check chk:chg-two-kinds
-1. Một thanh thuỷ tinh cọ với lụa đẩy một dải băng dính đang treo. Điện tích của dải đó mang dấu gì?
+1. Một thanh thủy tinh cọ với lụa đẩy một dải băng dính đang treo. Điện tích của dải đó mang dấu gì?
 2. Bạn cọ một ống PVC bằng len. Vật nào trở thành âm? Dùng @fig:chg-triboelectric.
 3. Một vật tích điện hút một dải băng dính đang treo. Điều đó có chứng tỏ dải băng dính tích điện không?
 :::

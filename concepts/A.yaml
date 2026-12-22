@@ -376,61 +376,77 @@
 - id: continuous-spectrum
   term:
     en: continuous spectrum
+    vi: quang phổ liên tục
   forms:
     en: [continuous spectra]
-  home: A1/05-spectra
+    vi: [các quang phổ liên tục]
+  home: A1/05-spectra/02-spc-blackbody
   prerequisites: [spectrum]
 - id: emission-spectrum
   term:
     en: emission spectrum
+    vi: quang phổ phát xạ
   forms:
     en: [emission spectra]
-  home: A1/05-spectra
+    vi: [các quang phổ phát xạ]
+  home: A1/05-spectra/03-spc-lines
   prerequisites: [spectrum]
 - id: absorption-spectrum
   term:
     en: absorption spectrum
+    vi: quang phổ hấp thụ
   forms:
     en: [absorption spectra]
-  home: A1/05-spectra
+    vi: [các quang phổ hấp thụ]
+  home: A1/05-spectra/03-spc-lines
   prerequisites: [continuous-spectrum]
 - id: kirchhoffs-laws-of-spectra
   term:
     en: "Kirchhoff's laws of spectra"
-  home: A1/05-spectra
+    vi: các định luật Kirchhoff về quang phổ
+  home: A1/05-spectra/03-spc-lines
   prerequisites: [continuous-spectrum, emission-spectrum, absorption-spectrum]
 - id: spectroscope
   term:
     en: spectroscope
+    vi: kính quang phổ
   forms:
     en: [spectroscopes]
-  home: A1/05-spectra
+    vi: [các kính quang phổ]
+  home: A1/05-spectra/01-spc-prism-grating
   prerequisites: [diffraction]
 - id: fraunhofer-line
   term:
     en: Fraunhofer line
+    vi: vạch Fraunhofer
   forms:
     en: [Fraunhofer lines]
-  home: A1/05-spectra
+    vi: [các vạch Fraunhofer]
+  home: A1/05-spectra/04-spc-sun-lines
   prerequisites: [absorption-spectrum]
 - id: balmer-series
   term:
     en: Balmer series
-  home: A1/05-spectra
+    vi: dãy Balmer
+  home: A1/05-spectra/03-spc-lines
   prerequisites: [emission-spectrum, wavelength]
 - id: radial-velocity
   term:
     en: radial velocity
+    vi: vận tốc xuyên tâm
   forms:
     en: [radial velocities]
-  home: A1/05-spectra
+    vi: [các vận tốc xuyên tâm]
+  home: A1/05-spectra/05-spc-doppler
   prerequisites: [velocity, doppler-effect]
 - id: redshift
   term:
     en: redshift
+    vi: dịch chuyển đỏ
   forms:
     en: [redshifts]
-  home: A1/05-spectra
+    vi: [các dịch chuyển đỏ]
+  home: A1/05-spectra/05-spc-doppler
   prerequisites: [wavelength, doppler-effect]
 - id: parallax
   term:
@@ -505,71 +521,74 @@
 - id: solar-constant
   term:
     en: solar constant
-  home: A1/07-the-sun-as-a-star
+    vi: hằng số mặt trời
+  home: A1/07-the-sun-as-a-star/01-str-solar-constant
   prerequisites: [radiative-flux, astronomical-unit]
 - id: effective-temperature
   term:
     en: effective temperature
-  home: A1/07-the-sun-as-a-star
+    vi: nhiệt độ hiệu dụng
+  home: A1/07-the-sun-as-a-star/02-str-size-mass-temp
   prerequisites: [luminosity, temperature]
 - id: kelvin-helmholtz-time
   term:
     en: Kelvin-Helmholtz time
-  home: A1/07-the-sun-as-a-star
+    vi: thời gian Kelvin-Helmholtz
+  home: A1/07-the-sun-as-a-star/03-str-energy-source
   prerequisites: [luminosity, gravitational-potential-energy]
 - id: proton-proton-chain
   term:
     en: proton-proton chain
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [nuclear-fusion]
 - id: cno-cycle
   term:
     en: CNO cycle
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [nuclear-fusion]
 - id: main-sequence-lifetime
   term:
     en: main-sequence lifetime
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [luminosity, proton-proton-chain]
 - id: solar-neutrino
   term:
     en: solar neutrino
   forms:
     en: [solar neutrinos]
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/05-str-interior
   prerequisites: [proton-proton-chain]
 - id: photosphere
   term:
     en: photosphere
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [effective-temperature]
 - id: limb-darkening
   term:
     en: limb darkening
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: sunspot
   term:
     en: sunspot
   forms:
     en: [sunspots]
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: solar-cycle
   term:
     en: solar cycle
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [sunspot]
 - id: corona
   term:
     en: corona
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: solar-wind
   term:
     en: solar wind
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [corona]
 - id: colour-index
   term:

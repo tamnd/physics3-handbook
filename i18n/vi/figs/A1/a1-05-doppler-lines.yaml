@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-05-doppler-lines.py in Vietnamese.
+'coming closer': 'đang lại gần'
+'at rest': 'đứng yên'
+'moving away': 'đang ra xa'
+? 'Three horizontal strips of a red spectrum, one above the other, each with one dark line, over a wavelength axis from 655.6 to 657.0 nm. The middle strip, at rest, has the line at 656.28 nm, and a dashed vertical line carries this place through all three strips. In the top strip, a star coming closer at 100 km/s, the line sits 0.22 nm to the left, towards the blue. In the bottom strip, a star moving away at 100 km/s, it sits 0.22 nm to the right, towards the red. Arrows marked delta lambda show the two shifts.'
+: 'Ba dải ngang của một phổ màu đỏ, dải này trên dải kia, mỗi dải có một vạch tối, trên một trục bước sóng từ 655,6 đến 657,0 nm. Dải giữa, đứng yên, có vạch tại 656,28 nm, và một đường thẳng đứng nét đứt mang vị trí này qua cả ba dải. Ở dải trên, một ngôi sao đang lại gần với 100 km/s, vạch nằm lệch 0,22 nm sang trái, về phía xanh. Ở dải dưới, một ngôi sao đang ra xa với 100 km/s, vạch nằm lệch 0,22 nm sang phải, về phía đỏ. Các mũi tên ghi delta lambda chỉ hai độ dịch.'

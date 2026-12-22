@@ -2,7 +2,7 @@
 title: Rotating frames
 ---
 
-The ground under your feet turns. The Earth makes one turn relative to the stars in a sidereal day of 86164 s, so it turns at $\Omega = 2\pi/\qty{86164}{s} = \qty{7.292e-5}{rad/s}$. A [merry-go-round]{.idx}, a turntable and the drum of a washing machine turn much faster. In each of them the instruments, the people and the weather maps turn with the frame. This section finds the equation of motion in a frame that turns. The frame of Section 13.1 accelerated in a line and its axes kept their directions. Now the axes turn, and the rule for a derivative changes.
+The ground under your feet turns. The Earth makes one turn relative to the stars in a sidereal day of 86164 s, so it turns at $\Omega = 2\pi/\qty{86164}{s} = \qty{7.292e-5}{rad/s}$. A [merry-go-round]{.idx}, a turntable and the drum of a washing machine turn much faster. Whoever measures from such a frame turns with it, and so do the instruments. In Section 13.1 the frame accelerated in a line and its axes kept their directions. Now the axes turn, so the rule for a derivative changes. This section finds the new rule, and from it the equation of motion.
 
 ## The derivative in a turning frame {#sec:rotating-derivative}
 
@@ -98,10 +98,10 @@ which is 0.35 percent of $g$.
 
 ## A ball on a merry-go-round
 
-The Coriolis force is the one that most surprises people. @fig:turntable-paths shows a throw on a merry-go-round in both frames.
+Stand at the centre of a merry-go-round and throw a ball straight at a friend on the rim. You miss, though your aim was good. @fig:turntable-paths shows such a throw in both frames.
 
 ::: figure fig:turntable-paths {fig=m1-13-turntable-paths width=1.0 interactive=turntable-paths}
-A ball thrown from the centre of a merry-go-round of radius 2.0 m that turns at 1.0 rad/s anticlockwise. It leaves at 3.0 m/s toward a friend on the rim. The dots are at equal times. (a) In the frame of the ground, the ball moves on a straight line, and the friend moves 38.2 degrees round the rim before the ball arrives. (b) In the frame of the merry-go-round, the friend is still and the path of the ball bends to the right. It reaches the rim 1.33 m from the friend. On the web page you set the rate of the turn and launch the ball.
+A ball thrown from the centre of a merry-go-round of radius 2.0 m that turns at 1.0 rad/s anticlockwise. It leaves at 3.0 m/s toward a friend on the rim. The dots are at equal times. (a) In the frame of the ground, the ball moves on a straight line, and the friend moves 38.2 degrees round the rim before the ball arrives. (b) In the frame of the merry-go-round, the friend is still and the path of the ball bends to the right. It reaches the rim 1.33 m from the friend. On the site you set the rate of the turn and launch the ball.
 :::
 
 ::: example ex:merry-go-round-throw (A throw that misses)
@@ -120,7 +120,7 @@ the same 1.33 m.
 *Check.* The two frames agree, as they must. The sideways shift in the second frame is $\Omega v t^2 = \Omega t \cdot vt = \Omega t \cdot R$, the arc of the first frame. The child must aim ahead of the friend: @exr:merry-go-round-aim finds by how much.
 :::
 
-The centrifugal force does not change the time of the flight. In the frame of the merry-go-round it pushes the ball outward, and the Coriolis force on the sideways part of the velocity pulls it inward. With the curve of the path, the two leave the outward speed at 3.0 m/s. In the frame of the ground this is plain: the ball moves at 3.0 m/s on a line from the centre.
+The example did not use the centrifugal force. It acts too, but it does not change the time of the flight. In the frame of the merry-go-round it pushes the ball outward, and the Coriolis force on the sideways part of the velocity pulls it inward. With the curve of the path, the two leave the outward speed at 3.0 m/s. In the frame of the ground this is plain: the ball moves at 3.0 m/s on a line from the centre.
 
 A second example, with @fig:fixed-point-rotating, shows how the two forces work together on a body that is at rest in the frame of the ground.
 
