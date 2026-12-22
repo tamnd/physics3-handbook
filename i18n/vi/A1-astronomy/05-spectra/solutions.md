@@ -8,6 +8,14 @@ reviewed_by: ""
 
 ## Tự kiểm tra
 
+::: answer chk:spc-ready
+1. $f = c/\lambda = \const[4]{c}/(\qty{656e-9}{m}) = \qty{4.57e14}{Hz}$.
+2. Nguồn đi ra xa, nên $v_\mathrm{src} = -v/20$ trong @eq:wsp-doppler, và $f' = \qty{1000}{Hz}/(1 + 1/20) = \qty{952}{Hz}$.
+3. $\qty{30}{km/s}/\const[4]{c} = 1{,}0 \times 10^{-4}$. Mọi bước sóng tăng thêm một phần mười nghìn, quá nhỏ để mắt thấy được. Ánh sáng ra khỏi vùng đỏ ở một đầu được thay bằng ánh sáng hồng ngoại đi vào.
+4. Trong một năm $\qty{365.26}{d}$, Trái Đất đi được $2\pi \times \qty{1}{au}$, nên tốc độ của nó là $\qty{29.8}{km/s}$.
+5. Dọc theo đường đó, $\qty{50}{km/s} \times \cos\qty{60}{°} = \qty{25}{km/s}$. Vuông góc với nó, $\qty{50}{km/s} \times \sin\qty{60}{°} = \qty{43}{km/s}$.
+:::
+
 ::: answer chk:spc-prism-grating
 1. Lăng kính làm lệch ánh sáng tím nhiều nhất. Cách tử gửi ánh sáng đỏ ra xa chùm tia đi thẳng nhất, vì ở mỗi bậc góc tăng theo bước sóng.
 2. Chu kì là $d = (1/300)\,\mathrm{mm} = \qty{3333}{nm}$, nên $\sin\theta = \qty{500}{nm}/\qty{3333}{nm} = 0{,}1500$ và $\theta = \qty{8.63}{°}$.
@@ -22,6 +30,30 @@ reviewed_by: ""
 3. Công suất từ mỗi mét vuông tăng $2^4 = 16$ lần, và bước sóng của đỉnh giảm một nửa.
 4. Không. Đỉnh của Rigel nằm gần $\qty{240}{nm}$, trong vùng tử ngoại, mà không khí hấp thụ. Chỉ một kính thiên văn ở trên lớp không khí mới đo được nó.
 5. Điểm cao nhất của phổ đo được nằm ở chỗ các vạch tối và các lớp của Mặt Trời làm thay đổi đường cong nhiều nhất; định luật Wien biến nó thành $\qty{6432}{K}$, xa giá trị đúng. Tổng công suất là một tổng trên mọi bước sóng, và nhiệt độ hiệu dụng được định nghĩa từ nó.
+:::
+
+::: answer chk:spc-lines
+1. Ống neon cho một quang phổ phát xạ, gồm các vạch sáng trên nền tối, phần lớn là vạch đỏ. Dây tóc nóng là một vật nóng và đặc, và cho một quang phổ liên tục.
+2. Ở bước sóng của các vạch sáng của natri, tức cặp vạch vàng ở $\qty{589.0}{nm}$ và $\qty{589.6}{nm}$.
+3. $\lambda = \qty{364.56}{nm} \times 25/21 = \qty{434.00}{nm}$, vạch H$\gamma$. NIST cho $\qty{434.047}{nm}$ trong không khí.
+4. $E_4 = -\qty{13.6}{eV}/16 = \qty{-0.850}{eV}$. Photon mang $\qty{-0.850}{eV} - (\qty{-3.40}{eV}) = \qty{2.55}{eV}$, nên $\lambda = \qty{1239.84}{eV nm}/\qty{2.55}{eV} = \qty{486}{nm}$. Đó là H$\beta$.
+5. Photon lam. Năng lượng tỉ lệ với $1/\lambda$, nên nó mang năng lượng gấp $650/450 = 1{,}44$ lần photon đỏ.
+:::
+
+::: answer chk:spc-sun-lines
+1. C và F là hiđrô, H$\alpha$ và H$\beta$. D là natri.
+2. Dải B do oxi trong không khí của Trái Đất gây ra, lớp không khí mà ánh sáng Mặt Trời đi qua trước khi tới một kính quang phổ trên mặt đất. Mọi ngôi sao nhìn từ mặt đất đều cho thấy dải này.
+3. Trong chân không, vạch ở $1{,}000277 \times \qty{587.562}{nm} = \qty{587.725}{nm}$, nên $E = \qty{1239.84}{eV nm}/\qty{587.725}{nm} = \qty{2.11}{eV}$, hơi lớn hơn D2, vì bước sóng của nó hơi ngắn hơn.
+4. Năm 1868, vạch vàng D3 của nó không khớp với nguyên tố nào đã biết trên Trái Đất, nên nguyên tố được đặt tên theo Mặt Trời, nơi người ta thấy vạch của nó. Mãi đến năm 1895 Ramsay mới tìm thấy cùng vạch đó trong một chất khí lấy từ một khoáng vật.
+5. $Z = 0{,}0139$, tức 1,4 phần trăm. Oxi có phần lớn nhất, 0,6 phần trăm khối lượng của Mặt Trời, khoảng 40 phần trăm của $Z$.
+:::
+
+::: answer chk:spc-doppler
+1. Vạch dời về phía bước sóng ngắn hơn, nên nguồn lại gần. $v_\mathrm{r} = \const[4]{c} \times (\qty{-0.12}{nm})/(\qty{500.00}{nm}) = \qty{-72}{km/s}$.
+2. Ở $z = 0{,}5$, tốc độ gần bằng nửa tốc độ ánh sáng, không nhỏ so với $c$. Công thức chỉ giữ số hạng đầu theo $v/c$, và các số hạng nó bỏ đi không còn nhỏ nữa.
+3. H$\beta$ dịch đi $0{,}01 \times \qty{486.14}{nm} = \qty{4.86}{nm}$, và H$\alpha$ dịch đi $\qty{6.56}{nm}$. Độ dịch tăng theo bước sóng; dịch chuyển đỏ như nhau cho cả hai.
+4. Không dịch chút nào. Chỉ thành phần vận tốc dọc theo đường ngắm làm dịch các vạch, và ở đây nó bằng không.
+5. Một chuyển động dọc theo đường đến Mặt Trời làm các vạch của cả hai mép dịch đi cùng một lượng. Hiệu của hai độ dịch không chứa nó.
 :::
 
 ::: answer chk:spc-lab
@@ -94,6 +126,98 @@ Trong Python, tính $\pi B_\lambda$ ở $\lambda = (i + 0{,}5)\,\qty{1}{nm}$ the
 
 ::: solution exr:spc-stefan-program
 (a) Với các dải rộng $\qty{1}{nm}$, tổng là $\qty{6.294e7}{W/m^2}$, và $\sigma T^4 = \const{sigma} \times (\qty{5772}{K})^4 = \qty{6.294e7}{W/m^2}$. Hai giá trị khớp nhau với sai khác nhỏ hơn một phần $10^5$. Các phần của đường cong quá $\qty{100}{\mu m}$ và dưới $\qty{10}{nm}$ thêm ít hơn một phần $10^6$ ở nhiệt độ này. (b) Các dải từ $\qty{400}{nm}$ đến $\qty{700}{nm}$ cộng lại được 0,366 của tổng, khoảng 37 phần trăm. (c) Ở $\qty{2800}{K}$, cùng các dải đó cho 0,060 của tổng, khoảng 6 phần trăm. (d) Đỉnh của một dây tóc ở $\qty{2800}{K}$ nằm ở $\const{b}/\qty{2800}{K} = \qty{1.03}{\mu m}$, trong vùng hồng ngoại. Phần lớn công suất của nó đi ra dưới dạng ánh sáng hồng ngoại mà mắt không thấy được, và chỉ khoảng 6 phần trăm là ánh sáng nhìn thấy. Mặt Trời đặt đỉnh của nó trong vùng nhìn thấy và gửi tới đó một phần lớn gấp sáu lần. Một dây tóc nóng hơn sẽ tốt hơn, nhưng nó sẽ chảy hoặc hỏng nhanh hơn.
+:::
+
+::: answer exr:spc-paschen
+(a) $\qty{0.661}{eV}$. (b) $\qty{1875}{nm}$. (c) Có. (d) Không, nó ở trong vùng hồng ngoại.
+:::
+
+::: solution exr:spc-paschen
+(a) $E_4 = -\qty{13.6}{eV}/16 = \qty{-0.850}{eV}$ và $E_3 = -\qty{13.6}{eV}/9 = \qty{-1.511}{eV}$. Photon mang $\qty{-0.850}{eV} - (\qty{-1.511}{eV}) = \qty{0.661}{eV}$. (b) Với năng lượng lấy đến bốn chữ số, $\qty{13.6}{eV} \times (1/9 - 1/16) = \qty{0.6611}{eV}$, bước sóng là $\lambda = \qty{1239.84}{eV nm}/\qty{0.6611}{eV} = \qty{1875}{nm}$. (c) Vạch ở $\qty{1875.13}{nm}$ trong không khí dài hơn khoảng $\qty{0.5}{nm}$ trong chân không. Mô hình và phép đo phù hợp đến ba chữ số, $\qty{1.88}{µm}$, trong chừng mực mà $\qty{13.6}{eV}$ cho phép. (d) Mắt nhìn thấy từ khoảng $\qty{380}{nm}$ đến $\qty{700}{nm}$. Vạch này, gần $\qty{1.9}{µm}$, nằm trong vùng hồng ngoại và không nhìn thấy được.
+:::
+
+::: answer exr:spc-ionization
+(a) $\qty{91.2}{nm}$. (b) Có, với $\qty{1.9}{eV}$. (c) Xem lời giải. (d) $\qty{10.2}{eV}$.
+:::
+
+::: solution exr:spc-ionization
+(a) Photon mang $0 - (\qty{-13.6}{eV}) = \qty{13.6}{eV}$, nên $\lambda = \qty{1239.84}{eV nm}/\qty{13.6}{eV} = \qty{91.2}{nm}$, trong vùng tử ngoại. (b) Photon mang $\qty{1239.84}{eV nm}/\qty{80}{nm} = \qty{15.5}{eV}$, nhiều hơn $\qty{13.6}{eV}$ cần để giải phóng electron. Electron rời đi với phần còn lại, $\qty{15.5}{eV} - \qty{13.6}{eV} = \qty{1.9}{eV}$ động năng. (c) Một nguyên tử chỉ hấp thụ một vạch nếu nó ở mức dưới của vạch đó. Các vạch Lyman bắt đầu từ mức 1, nơi mọi nguyên tử của đám mây đang ở, nên đám mây lấy chúng ra khỏi ánh sáng của ngôi sao. Các vạch Balmer bắt đầu từ mức 2, và không có nguyên tử nào ở đó để hấp thụ chúng. Các vạch Lyman tối nằm trong vùng tử ngoại, và không khí của Trái Đất che chúng khỏi một kính quang phổ trên mặt đất. (d) Trước hết nguyên tử phải lên tới mức 2, việc này cần $\qty{-3.40}{eV} - (\qty{-13.6}{eV}) = \qty{10.2}{eV}$. Chỉ một khí nóng mới có nhiều nguyên tử ở mức 2, vì thế độ mạnh của các vạch Balmer phụ thuộc vào nhiệt độ.
+:::
+
+::: answer exr:spc-mystery-lamp
+(a) Gần 389, 403, 405, 408, 436, 447, 502, 546, 568, 577, 579, 580, 588, 668, 672 và $\qty{691}{nm}$. (b) Thuỷ ngân và heli. (c) Vạch đó là của heli.
+:::
+
+::: solution exr:spc-mystery-lamp
+(a) Mười sáu vạch nằm gần 389, 403, 405, 408, 436, 447, 502, 546, 568, 577, 579, 580, 588, 668, 672 và $\qty{691}{nm}$. (b) Vạch lục mạnh ở $\qty{546}{nm}$, cặp vạch tím ở 405 và $\qty{408}{nm}$ và cặp vạch vàng ở 577 và $\qty{579}{nm}$ là của thuỷ ngân. Các vạch ở 447, 502 và $\qty{668}{nm}$ là của heli, và các vạch 389, 403 và 588 cũng vậy. Không có vạch đỏ ở $\qty{656}{nm}$ và không có vạch ở $\qty{486}{nm}$, nên không có hiđrô. (c) Natri có cặp vạch ở 589,0 và $\qty{589.6}{nm}$ và không có vạch mạnh nào khác trong vùng nhìn thấy. Một số đọc với sai số $\qty{2}{nm}$ tự nó không phân biệt được 587,6 với 589,0, nhưng các vạch heli ở 447, 502 và $\qty{668}{nm}$ đi cùng với vạch vàng, và heli có một vạch ở $\qty{587.56}{nm}$. Vạch vàng là của heli, tức vạch D3 của @sec:spc-sun-lines.
+:::
+
+::: answer exr:spc-kirchhoff-cloud
+1: một quang phổ hấp thụ. 2: một quang phổ phát xạ. 3: một quang phổ liên tục.
+:::
+
+::: solution exr:spc-kirchhoff-cloud
+Người quan sát 1 thấy ngôi sao nóng qua lớp khí nguội hơn: quang phổ liên tục của ngôi sao với các vạch tối của khí, tức một quang phổ hấp thụ, theo định luật thứ ba. Người quan sát 2 thấy khí trên nền trời tối. Ánh sáng của ngôi sao nung nóng khí, nên khí nóng hơn nền trời tối phía sau nó, và cho các vạch sáng, tức một quang phổ phát xạ, theo định luật thứ hai. Người quan sát 3 thấy ngôi sao mà không có khí chắn đường: một quang phổ liên tục, theo định luật thứ nhất, chỉ với các vạch do chính các lớp ngoài của ngôi sao thêm vào.
+:::
+
+::: answer exr:spc-sodium-lamp
+(a) $\qty{5.34e19}{}$ photon mỗi giây. (b) Khoảng $\qty{8.3e11}{}$ photon mỗi giây. (c) Xem lời giải.
+:::
+
+::: solution exr:spc-sodium-lamp
+(a) Mỗi photon mang $\qty{3.372e-19}{J}$, nên mỗi giây đèn phát ra $\qty{18}{J}/\qty{3.372e-19}{J} = \qty{5.34e19}{}$ photon. (b) Ở khoảng cách $\qty{10}{m}$, các photon trải trên một mặt cầu có diện tích $4\pi \times (\qty{10}{m})^2 = \qty{1257}{m^2}$, nên mỗi giây mỗi mét vuông nhận $\qty{5.34e19}{}/1257 = \qty{4.25e16}{}$ photon. Đồng tử có diện tích $\pi \times (\qty{2.5e-3}{m})^2 = \qty{1.96e-5}{m^2}$, và mỗi giây có $\qty{4.25e16}{} \times 1{,}96 \times 10^{-5} = \qty{8.3e11}{}$ photon đi vào nó. (c) Mỗi giây có gần một triệu triệu photon tới mắt. Mắt không tách riêng được từng photon, và số photon thay đổi quá ít từ lúc này sang lúc khác nên sự thay đổi không hiện ra.
+:::
+
+::: hint exr:spc-helium-mass
+(a) Heli có $10^{10{,}914 - 12} = 10^{-1{,}086}$ nguyên tử trên mỗi nguyên tử hiđrô. (b) Tỉ số khối lượng bằng tỉ số số nguyên tử nhân với tỉ số khối lượng của một nguyên tử. (c) Viết $Y = (Y/X)\,X$, để có $X\,(1 + Y/X) = 1 - Z$.
+:::
+
+::: solution exr:spc-helium-mass
+(a) $10^{-1{,}086} = 0{,}08204$ nguyên tử heli trên mỗi nguyên tử hiđrô, hay $1/0{,}08204 = 12{,}2$ nguyên tử hiđrô trên mỗi nguyên tử heli. (b) $Y/X = 0{,}08204 \times 3{,}971 = 0{,}3258$. (c) $X = (1 - 0{,}0139)/(1 + 0{,}3258) = 0{,}9861/1{,}3258 = 0{,}7438$, và $Y = 0{,}9861 - 0{,}7438 = 0{,}2423$. Đây là các giá trị của @sec:spc-sun-lines, đúng như phải thế: Asplund và các cộng sự đã tìm độ phổ biến của heli từ $Y$ theo cùng cách này. (d) Trong mỗi $1 + 0{,}08204 = 1{,}08204$ nguyên tử, có 1 nguyên tử là hiđrô, nên $1/1{,}08204 = 0{,}924$, tức 92,4 phần trăm. Heli chiếm 7,6 phần trăm số nguyên tử nhưng 24 phần trăm khối lượng, vì mỗi nguyên tử heli nặng gấp bốn lần.
+:::
+
+::: answer exr:spc-earth-orbit
+(a) Về phía ngôi sao ở D, ra xa nó ở B. (b) $\qty{0.0652}{nm}$, về phía lam ở D và về phía đỏ ở B. (c) $\qty{20.0}{km/s}$ ở A, $\qty{49.8}{km/s}$ ở B, $\qty{20.0}{km/s}$ ở C và $\qty{-9.8}{km/s}$ ở D.
+:::
+
+::: solution exr:spc-earth-orbit
+(a) Ngôi sao ở xa, nên đường đến nó có cùng một hướng từ mọi chỗ trên quỹ đạo. Ở A và ở C, Trái Đất chuyển động vuông góc với đường đó. Ở D nó chuyển động dọc theo mũi tên, thẳng về phía ngôi sao, và ở B thẳng ra xa nó. (b) Theo @eq:spc-radial-velocity độ dịch là $\Delta\lambda = \lambda_0 v/c = \qty{656.28}{nm} \times \qty{29.8}{km/s}/\const[4]{c} = \qty{0.0652}{nm}$. (c) Vận tốc xuyên tâm đo được là tốc độ tăng của khoảng cách từ Trái Đất đến ngôi sao. Ở A và C Trái Đất không thêm gì, nên nó là $\qty{20.0}{km/s}$. Ở B Trái Đất đi ra xa ngôi sao và cộng thêm tốc độ của nó: $\qty{20.0}{km/s} + \qty{29.8}{km/s} = \qty{49.8}{km/s}$. Ở D nó trừ đi tốc độ đó: $\qty{20.0}{km/s} - \qty{29.8}{km/s} = \qty{-9.8}{km/s}$. Ở D ngôi sao thậm chí có vẻ lại gần. (d) Chuyển động của Trái Đất làm giá trị đo được thay đổi đến $\qty{29.8}{km/s}$ trong một năm, nhiều hơn vận tốc xuyên tâm của nhiều ngôi sao. Khi đã hiệu chỉnh về Mặt Trời, hai số đo lấy cách nhau nhiều tháng có thể so sánh được với nhau.
+:::
+
+::: answer exr:spc-resolving-speed
+(a) $v = c/R$. (b) $\qty{3.0e2}{km/s}$ và $\qty{3.0}{km/s}$. (c) Khoảng $7{,}5 \times 10^4$.
+:::
+
+::: solution exr:spc-resolving-speed
+(a) Theo @eq:spc-radial-velocity một độ dịch $\Delta\lambda = \lambda/R$ cần $v = c\,\Delta\lambda/\lambda = c/R$. Bước sóng bị triệt tiêu. (b) $\const[4]{c}/1000 = \qty{3.0e2}{km/s}$, và $\const[4]{c}/100\,000 = \qty{3.0}{km/s}$. (c) Hai vạch phải khác nhau ít nhất $\lambda/R$, nên $R \ge \qty{656.28}{nm}/\qty{0.0088}{nm} = 7{,}5 \times 10^4$. Trong thực tế các nhà thiên văn tìm tâm của một vạch đến một phần nhỏ độ rộng của nó, nên họ đo được những tốc độ nhỏ hơn $c/R$ nhiều.
+:::
+
+::: answer exr:spc-galaxy-lines
+(a) $z = 0{,}01501$ từ K và $0{,}01500$ từ H. (b) $\qty{4.50e3}{km/s}$ từ mỗi vạch. (c) Khoảng $\qty{8}{km/s}$ cho mỗi vạch; hai vạch phù hợp nhau. (d) Ở $\qty{666.12}{nm}$.
+:::
+
+::: solution exr:spc-galaxy-lines
+(a) Theo @eq:spc-redshift, $z = (\qty{399.27}{nm} - \qty{393.366}{nm})/\qty{393.366}{nm} = 0{,}01501$ với K, và $z = (\qty{402.80}{nm} - \qty{396.847}{nm})/\qty{396.847}{nm} = 0{,}01500$ với H. (b) $v_\mathrm{r} = c z$ cho $\qty{4499.6}{km/s}$ từ K và $\qty{4497.1}{km/s}$ từ H, cả hai đều là $\qty{4.50e3}{km/s}$. (c) Một số đọc lệch $\qty{0.01}{nm}$ làm tốc độ thay đổi $\const[4]{c} \times \qty{0.01}{nm}/\qty{393.4}{nm} = \qty{7.6}{km/s}$, và gần như vậy với H. Hai tốc độ khác nhau $\qty{2.5}{km/s}$, nhỏ hơn mức đó, nên chúng phù hợp nhau. (d) Với $z$ trung bình $= 0{,}01500$, H$\alpha$ ở $\qty{656.28}{nm} \times 1{,}01500 = \qty{666.12}{nm}$, trong vùng đỏ, cách chỗ của nó khi đứng yên $\qty{9.84}{nm}$.
+:::
+
+::: answer exr:spc-binary
+(a) $P = \qty{4.0}{d}$, $\gamma = \qty{+12}{km/s}$, $K_\mathrm{A} = \qty{55}{km/s}$, $K_\mathrm{B} = \qty{110}{km/s}$. (b) Sao A, nặng gấp đôi sao B. (c) $a = \qty{0.0607}{au}$. (d) $M_\mathrm{A} = 1{,}24\,M_\odot$ và $M_\mathrm{B} = 0{,}62\,M_\odot$. (e) $\qty{0.361}{nm}$.
+:::
+
+::: solution exr:spc-binary
+(a) Hai đường cong lặp lại sau mỗi $\qty{4.0}{d}$ và dao động quanh đường đứt nét ở $\qty{+12}{km/s}$. Sao A dao động từ khoảng $\qty{-43}{km/s}$ đến $\qty{+67}{km/s}$, nên $K_\mathrm{A} = \qty{55}{km/s}$; sao B từ khoảng $\qty{-98}{km/s}$ đến $\qty{+122}{km/s}$, nên $K_\mathrm{B} = \qty{110}{km/s}$. Đây là các giá trị của mô phỏng; số đọc từ hình sai khác trong vòng vài km/s. (b) Sao nặng hơn ở gần khối tâm hơn và chuyển động chậm hơn, nên $M_\mathrm{A}/M_\mathrm{B} = K_\mathrm{B}/K_\mathrm{A} = 2$. (c) Hai bán kính cộng lại bằng khoảng cách giữa hai sao: $a = (K_\mathrm{A} + K_\mathrm{B}) P/(2\pi) = \qty{165}{km/s} \times \qty{3.456e5}{s}/(2\pi) = \qty{9.076e6}{km} = \qty{0.06067}{au}$. (d) Với $P = 4{,}0/365{,}25 = \qty{0.010951}{yr}$, định luật của @ex:binary-masses cho $(M_\mathrm{A} + M_\mathrm{B})/M_\odot = 0{,}06067^3/0{,}010951^2 = 1{,}86$. Hai phần ba trong đó là A: $M_\mathrm{A} = 1{,}24\,M_\odot$ và $M_\mathrm{B} = 0{,}62\,M_\odot$. Nếu quỹ đạo nghiêng so với đường ngắm, các vận tốc xuyên tâm nhỏ hơn tốc độ thật, và khối lượng thật lớn hơn. (e) Khi đó hai vận tốc xuyên tâm khác nhau $K_\mathrm{A} + K_\mathrm{B} = \qty{165}{km/s}$, nên hai vạch cách nhau $\qty{656.28}{nm} \times \qty{165}{km/s}/\const[4]{c} = \qty{0.361}{nm}$.
+:::
+
+::: answer exr:spc-sun-synodic
+(b) $\qty{0.139}{km/s}$. (d) $T_\mathrm{sid} = \qty{23.6}{d}$, ngắn hơn $\qty{1.6}{d}$.
+:::
+
+::: hint exr:spc-sun-synodic
+(a) Các đường từ Trái Đất đến hai mép hợp với đường đến tâm các góc nhỏ $+R_\odot/d$ và $-R_\odot/d$. Tìm thành phần vận tốc của Trái Đất dọc theo mỗi đường. (c) Nhìn Mặt Trời và Trái Đất trong một hệ quy chiếu quay cùng với đường từ Mặt Trời đến Trái Đất.
+:::
+
+::: solution exr:spc-sun-synodic
+(a) Vận tốc của Trái Đất vuông góc với đường đến tâm Mặt Trời. Đường đến một mép lệch khỏi nó một góc nhỏ $R_\odot/d$, nên thành phần của $v_\mathrm{E}$ dọc theo nó là $v_\mathrm{E} \sin(R_\odot/d) = v_\mathrm{E} R_\odot/d$. Trái Đất tiến về phía một mép và ra xa mép kia, điều này cộng thêm $\mp v_\mathrm{E} R_\odot/d$ vào vận tốc xuyên tâm của chúng. Nhìn từ phía bắc, cả quỹ đạo lẫn sự quay của Mặt Trời đều ngược chiều kim đồng hồ. Khi đó Trái Đất tiến về phía mép đang đi ra xa nó, nên cả hai mép có vẻ chậm hơn một lượng $v_\mathrm{E} R_\odot/d$. (b) Trái Đất đi được $2\pi d$ trong một năm, nên $v_\mathrm{E} = 2\pi d/(\qty{1}{yr})$ và $v_\mathrm{E} R_\odot/d = 2\pi R_\odot/(\qty{1}{yr}) = 2\pi \times \const{R_sun}/(\qty{3.156e7}{s}) = \qty{0.139}{km/s}$. (c) Hai mép cho tốc độ $v - 2\pi R_\odot/(\qty{1}{yr})$, trong đó $v = 2\pi R_\odot/T_\mathrm{sid}$ là tốc độ so với các sao. Chia $2\pi R_\odot$ cho tốc độ đó: $1/T_\mathrm{syn} = 1/T_\mathrm{sid} - 1/(\qty{1}{yr})$. Đó là chu kì trong hệ quy chiếu quay cùng Trái Đất, cũng là hệ thức giữa ngày mặt trời và ngày sao. (d) $1/T_\mathrm{sid} = 1/\qty{25.2}{d} + 1/\qty{365.25}{d}$ cho $T_\mathrm{sid} = \qty{23.6}{d}$.
 :::
 
 ## Thí nghiệm: một kính quang phổ bằng đĩa DVD

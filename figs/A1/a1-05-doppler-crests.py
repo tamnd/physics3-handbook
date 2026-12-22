@@ -44,4 +44,4 @@ def doppler_crests(c):
     c.brace((XS[1], -0.12), (XS[0], -0.12), r"v_\mathrm{r} T_0", amplitude=3.0)
     c.brace((LEFT[1], -0.12), (LEFT[0], -0.12), r"\lambda", amplitude=3.0)
     c.brace((RIGHT[0], -0.12), (RIGHT[1], -0.12), "", amplitude=3.0)
-    k.not_to_scale(c, (RIGHT[0] - 0.2, 2.3), pos="right")
+    k.not_to_scale(c, (RIGHT[0] + 0.2, 2.3), pos="left")

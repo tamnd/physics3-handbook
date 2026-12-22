@@ -428,16 +428,20 @@
 - id: radial-velocity
   term:
     en: radial velocity
+    vi: vận tốc xuyên tâm
   forms:
     en: [radial velocities]
-  home: A1/05-spectra
+    vi: [các vận tốc xuyên tâm]
+  home: A1/05-spectra/05-spc-doppler
   prerequisites: [velocity, doppler-effect]
 - id: redshift
   term:
     en: redshift
+    vi: dịch chuyển đỏ
   forms:
     en: [redshifts]
-  home: A1/05-spectra
+    vi: [các dịch chuyển đỏ]
+  home: A1/05-spectra/05-spc-doppler
   prerequisites: [wavelength, doppler-effect]
 - id: parallax
   term:

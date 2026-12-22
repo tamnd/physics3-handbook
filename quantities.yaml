@@ -3977,6 +3977,37 @@
   dim: 1
   unit: rad
   home: A1/05-spectra
+# A1 chapter 5, index and sections 05 and 07 (part C)
+- symbol: \lambda_0
+  name: wavelength of a line at rest
+  dim: L
+  unit: m
+  home: A1/05-spectra
+- symbol: z
+  name: redshift
+  dim: 1
+  unit: 1
+  home: A1/05-spectra
+- symbol: v_\mathrm{r}
+  name: radial velocity
+  dim: L T^-1
+  unit: m/s
+  home: A1/05-spectra
+- symbol: T_0
+  name: period of the light that a star sends out
+  dim: T
+  unit: s
+  home: A1/05-spectra
+- symbol: P
+  name: period of a turn or of an orbit
+  dim: T
+  unit: s
+  home: A1/05-spectra
+- symbol: R_\odot
+  name: radius of the Sun
+  dim: L
+  unit: m
+  home: A1/05-spectra
 # A1 chapter 6, sections 05 and 07 (part C)
 - symbol: m_X
   name: apparent magnitude in the band X

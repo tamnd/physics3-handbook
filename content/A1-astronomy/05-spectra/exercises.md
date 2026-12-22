@@ -82,6 +82,36 @@ A sodium street lamp sends out light with the power $\qty{18}{W}$, nearly all of
 Astronomers give the abundance of an element on a log scale: 12 plus the logarithm to base 10 of the number of its atoms for each atom of hydrogen. Hydrogen itself has 12. Asplund and co-workers give helium the abundance 10.914 [@asplund2021]. (a) How many helium atoms are there for each hydrogen atom? How many hydrogen atoms for each helium atom? (b) An atom of helium has 3.971 times the mass of an atom of hydrogen. Find the ratio $Y/X$ of the mass fractions. (c) With $Z = 0.0139$ and $X + Y + Z = 1$, find $X$ and $Y$, and compare them with the values of @sec:spc-sun-lines. (d) What fraction of the atoms of the Sun is hydrogen, if you leave out the heavier elements?
 :::
 
+## The Doppler shift
+
+::: exercise exr:spc-earth-orbit (The Earth moves too) {level=1 kind=computation}
+The Earth goes around the Sun at $\qty{29.8}{km/s}$ (@ex:sky-orbit-speed). A far star lies in the plane of the orbit, in the direction of the long arrow of @fig:spc-exr-earth-orbit. (a) At which of the places A to D does the Earth move straight towards the star, and at which straight away from it? (b) By how much does the motion of the Earth shift the line H$\alpha$ of the star, at $\qty{656.28}{nm}$, at those two places? (c) The star moves away from the Sun at $\qty{20.0}{km/s}$. What radial velocity does an observer on the Earth measure at A, B, C and D? (d) Why must astronomers correct every measured radial velocity for the motion of the Earth?
+:::
+
+::: figure fig:spc-exr-earth-orbit {fig=a1-05-exr-earth-orbit width=0.5}
+The orbit of the Earth around the Sun, seen from the north, with the Earth at four places a quarter of a year apart and the arrow of its velocity at each. The long arrow points to a far star in the plane of the orbit. Not to scale (@exr:spc-earth-orbit).
+:::
+
+::: exercise exr:spc-resolving-speed (The smallest speed a spectrograph sees) {level=1 kind=computation}
+A spectrograph of resolving power $R$ separates two lines whose wavelengths differ by $\lambda/R$ (@sec:spc-prism-grating). (a) Show that the radial velocity that shifts a line by $\lambda/R$ is $c/R$, the same for every line. (b) Find it for $R = 1000$ and for $R = 100\,000$. (c) What resolving power does it take to separate the two edges of the Sun in @ex:spc-sun-edge, whose lines H$\alpha$ differ by $\qty{0.0088}{nm}$?
+:::
+
+::: exercise exr:spc-galaxy-lines (Two lines of a galaxy) {level=2 kind=computation}
+The lines K and H of ionized calcium are at $\qty{393.366}{nm}$ and $\qty{396.847}{nm}$ in air at rest [@kramida2026]. In the spectrum of a galaxy they are at $\qty{399.27}{nm}$ and $\qty{402.80}{nm}$, read to $\qty{0.01}{nm}$. (a) Find the redshift from each line. (b) Find the radial velocity from each line by @eq:spc-radial-velocity. (c) What uncertainty in the speed does the reading to $\qty{0.01}{nm}$ give? Do the two lines agree? (d) Where do you expect the line H$\alpha$ of this galaxy, at rest at $\qty{656.28}{nm}$?
+:::
+
+::: exercise exr:spc-binary (Weighing a double star by its lines) {level=2 kind=data}
+@fig:spc-exr-binary gives the radial velocities of the two stars of a double star, from the shifts of their lines over eight days. The readings are simulated. (a) Read the period $P$, the radial velocity $\gamma$ of the pair as a whole, and the half swings $K_\mathrm{A}$ and $K_\mathrm{B}$ of the two stars. (b) Both stars go around their common centre of mass. Which star is heavier, and by what factor (@ex:binary-masses)? (c) Take the orbits to be circles seen edge on. Each star moves on a circle of radius $K P/(2\pi)$. Find the distance $a$ between the two stars in au. (d) Find the two masses by Kepler's third law in the form of @ex:binary-masses. (e) How far apart, in nanometres, are the two lines H$\alpha$ when the two stars move fastest along the line of sight?
+:::
+
+::: figure fig:spc-exr-binary {fig=a1-05-exr-binary width=1}
+The radial velocities of the two stars A and B of a double star against the time, simulated with an uncertainty of $\qty{3}{km/s}$ for each reading, with the curves that fit them. The dashed horizontal line is the radial velocity of the pair as a whole (@exr:spc-binary).
+:::
+
+::: exercise exr:spc-sun-synodic (The Earth follows the edge of the Sun) {level=3 kind=derivation}
+@ex:spc-sun-edge finds the period of the Sun from the shifts of its two edges. The Earth goes around the Sun in the same sense as the Sun turns. Take the axis of the Sun at right angles to the line of sight. (a) The Earth moves at $v_\mathrm{E}$ across the line to the Sun, at the distance $d = \qty{1}{au}$. Show that this motion adds $+v_\mathrm{E} R_\odot/d$ to the radial velocity of one edge and $-v_\mathrm{E} R_\odot/d$ to the other. (b) Show that $v_\mathrm{E} R_\odot/d = 2\pi R_\odot/(\qty{1}{yr})$, and find it in km/s. (c) Show that the edges give the period $T_\mathrm{syn}$ of the turn of the Sun as seen from the moving Earth, and that the period $T_\mathrm{sid}$ against the stars follows from $1/T_\mathrm{sid} = 1/T_\mathrm{syn} + 1/(\qty{1}{yr})$. (d) Take $T_\mathrm{syn} = \qty{25.2}{d}$. Find $T_\mathrm{sid}$.
+:::
+
 ## Lab: a DVD spectroscope
 
 ::: exercise exr:spc-lab-grating (A grating of 1000 lines) {level=1 kind=computation}

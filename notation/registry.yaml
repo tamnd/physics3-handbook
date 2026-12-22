@@ -376,9 +376,9 @@ symbols:
       # A1 chapter 6, sections 01 and 02 and index (part A)
       - scope: A1/06-distances-to-the-stars
         meaning: the distance to a star, from the Sun; in an example, the distance to a thumb
-      # A1 chapter 5, sections 01 and 02 (part A)
+      # A1 chapter 5, sections 01 and 02 (part A) and section 05 (part C)
       - scope: A1/05-spectra
-        meaning: the spacing of the lines of a grating
+        meaning: the spacing of the lines of a grating; in section 05, the distance from the Earth to the Sun
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -906,6 +906,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1
         meaning: the Lorentz factor 1/\sqrt{1 - v^2/c^2}
+      # A1 chapter 5, index and sections 05 and 07 (part C)
+      - scope: A1/05-spectra
+        meaning: the radial velocity of the centre of mass of a double star
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -1070,6 +1073,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the power that an aperture collects
+      # A1 chapter 5, index and sections 05 and 07 (part C)
+      - scope: A1/05-spectra
+        meaning: the period of the turn of the Sun, or of the orbit of a double star
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -1103,6 +1109,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the sidereal period of a planet
+      # A1 chapter 5, index and sections 05 and 07 (part C)
+      - scope: A1/05-spectra
+        meaning: the sidereal period of the turn of the Sun
   - latex: '\theta_\mathrm{L}'
     macro: '\theta_\mathrm{L}'
     meaning: the local sidereal time
@@ -1127,6 +1136,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the synodic period of a planet
+      # A1 chapter 5, index and sections 05 and 07 (part C)
+      - scope: A1/05-spectra
+        meaning: the synodic period of the turn of the Sun, seen from the Earth
   - latex: 'r_u'
     macro: 'r_u'
     meaning: the radius of the umbra
@@ -1180,9 +1192,9 @@ symbols:
     concept: elongation
     volume: A1
     local:
-      # A1 chapter 5, sections 01 and 02 (part A)
+      # A1 chapter 5, sections 01 and 02 (part A) and section 05 (part C)
       - scope: A1/05-spectra
-        meaning: the smallest difference of wavelength that a grating separates
+        meaning: the smallest difference of wavelength that a grating separates; in section 05, the shift of a line from its wavelength at rest
   - latex: 'M_\odot'
     macro: 'M_\odot'
     meaning: the mass of the Sun
@@ -1272,6 +1284,36 @@ symbols:
     macro: 'v_\mathrm{r}'
     meaning: the radial velocity of a star, along the line of sight
     concept: radial-velocity
+    volume: A1
+  # A1 chapter 5, index and sections 05 and 07 (part C)
+  - latex: '\lambda_0'
+    macro: '\lambda_0'
+    meaning: the wavelength of a line at rest
+    concept: radial-velocity
+    volume: A1
+  - latex: 'v_\mathrm{E}'
+    macro: 'v_\mathrm{E}'
+    meaning: the speed of the Earth on its orbit
+    volume: A1
+  - latex: 'R_\odot'
+    macro: 'R_\odot'
+    meaning: the radius of the Sun
+    volume: A1
+  - latex: 'K_\mathrm{A}'
+    macro: 'K_\mathrm{A}'
+    meaning: the half swing of the radial velocity of the star A of a double star
+    volume: A1
+  - latex: 'K_\mathrm{B}'
+    macro: 'K_\mathrm{B}'
+    meaning: the half swing of the radial velocity of the star B of a double star
+    volume: A1
+  - latex: 'M_\mathrm{A}'
+    macro: 'M_\mathrm{A}'
+    meaning: the mass of the star A of a double star
+    volume: A1
+  - latex: 'M_\mathrm{B}'
+    macro: 'M_\mathrm{B}'
+    meaning: the mass of the star B of a double star
     volume: A1
   - latex: '\sigma_\varpi'
     macro: '\sigma_\varpi'
@@ -1373,6 +1415,10 @@ symbols:
     macro: 'T_0'
     meaning: the period of a pendulum at small amplitude
     volume: M2
+    local:
+      # A1 chapter 5, index and sections 05 and 07 (part C)
+      - scope: A1/05-spectra
+        meaning: the period of the light that a star sends out, in the frame of the star
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -1569,6 +1615,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the width of a slit
+      # A1 chapter 5, index and sections 05 and 07 (part C)
+      - scope: A1/05-spectra
+        meaning: the distance between the two stars of a double star
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -1601,6 +1650,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the space velocity of a star relative to the Sun
+      # A1 chapter 5, index and sections 05 and 07 (part C)
+      - scope: A1/05-spectra
+        meaning: the speed of the edge of the Sun
   - latex: 'F_\mathrm{T}'
     macro: 'F_\mathrm{T}'
     meaning: the tension of a string
@@ -1992,6 +2044,9 @@ symbols:
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the angle of the noon Sun from the zenith
+      # A1 chapter 5, index and sections 05 and 07 (part C)
+      - scope: A1/05-spectra
+        meaning: the redshift of a line
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
