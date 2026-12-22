@@ -26,7 +26,7 @@ HIP = 1.0
 ALT = ("A graph of the median uncertainty of the parallax in Gaia DR3, in milliarcseconds on a log axis from 0.01 to "
        "3, against the magnitude G from 5 to 21. The dots stay near 0.02 mas from G = 5 to 14, with a dip to 0.015 mas "
        "near G = 12 and 13, then rise ever faster: 0.03 mas at G = 15, 0.15 mas at G = 18, 0.7 mas at G = 20 and "
-       "1.2 mas at G = 20.5. A dashed line for the photons of the star alone rises more slowly, by a factor of 10 over "
+       "1.2 mas at G = 20.5. A dashed line for the photons of the star only rises more slowly, by a factor of 10 over "
        "5 magnitudes from the dot at G = 15. A dotted line at 1 mas marks the median of Hipparcos.")
 
 

@@ -1,0 +1,3 @@
+# The labels of figs/A1/a1-06-exr-hyades-data.py in Vietnamese.
+'star': 'ngôi sao'
+'A graph of 12 parallaxes in milliarcseconds, from 18 to 23, against the number of the star from 1 to 12. Each dot has an error bar of 0.06 to 0.2 mas, so short that most are hidden by the dot. The dots scatter between 18.4 and 22.5 mas, most of them between 20.6 and 22.0 mas, with three lower ones near 18.4, 18.8 and 19.4 mas.': 'Đồ thị của 12 thị sai tính bằng mili giây cung, từ 18 đến 23, theo số thứ tự của ngôi sao từ 1 đến 12. Mỗi chấm có một thanh sai số từ 0,06 đến 0,2 mas, ngắn đến mức hầu hết bị chấm che khuất. Các chấm rải từ 18,4 đến 22,5 mas, phần lớn từ 20,6 đến 22,0 mas, với ba chấm thấp hơn gần 18,4, 18,8 và 19,4 mas.'

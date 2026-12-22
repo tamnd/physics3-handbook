@@ -48,7 +48,7 @@ def exr_barnard_path(c):
     c.path([STAR, end], color="accent", width=0.8, dash="dashed")
     c.text(end, "path", pos="left", gap=3, color="accent")
     c.point(STAR, color="ink", r=2.2)
-    c.text(STAR, "Barnard's star now", pos="below right", gap=4)
+    c.text(STAR, "Barnard's star now", pos="below", gap=6)
     c.arrow(STAR, STAR + (VR * s, 0), color="ink", width=0.9, label=r"v_\mathrm{r}", pos="above")
     c.arrow(STAR, STAR + (0, VT * s), color="ink", width=0.9, label=r"v_\mathrm{t}", pos="right")
     c.arrow(STAR, STAR + (VR * s, VT * s), color="accent", width=1.3, label="v", pos="above left")
