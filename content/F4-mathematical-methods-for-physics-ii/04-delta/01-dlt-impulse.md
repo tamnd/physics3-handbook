@@ -35,7 +35,7 @@ $$ \delta_\varepsilon(x) = \frac{1}{\varepsilon\sqrt{2\pi}}\,e^{-x^2/2\varepsilo
 the Gaussian, the rectangle and the Lorentzian, each with the area $1$ for every width $\varepsilon$. As $\varepsilon$ shrinks, each one is taller and narrower (@fig:dlt-narrow-pulses). At any fixed $x \ne 0$ each one falls to zero, while at $x = 0$ each one grows without bound.
 
 ::: figure fig:dlt-narrow-pulses {fig=f4-04-narrow-pulses width=1}
-Narrow pulses of fixed area. (a) The Gaussian $\delta_\varepsilon$ of @eq:dlt-families for $\varepsilon = 1$, $0.5$, $0.25$ and $0.125$, with the peaks $0.399$, $0.798$, $1.596$ and $3.191$. (b) The same pulses with their areas shaded up to $x$: each curve of the running area rises from $0$ to $1$, and the rise is steeper for the narrower pulse.
+Narrow pulses of fixed area. (a) The Gaussian $\delta_\varepsilon$ of @eq:dlt-families for $\varepsilon = 1$, $0.5$, $0.25$ and $0.125$, with the peaks $0.399$, $0.798$, $1.596$ and $3.191$. (b) Their running areas from $-\infty$ to $x$: each curve rises from $0$ to $1$, and the rise is steeper for the narrower pulse.
 :::
 
 The limit is not a function: no function is zero everywhere but at one point and still has the area $1$. What the family does have is a limit of its integrals against any smooth function $f$. Over the width of a narrow pulse, $f$ hardly changes, so
@@ -55,7 +55,7 @@ Compute $\int\cos x\,\delta_\varepsilon(x)\,\mathrm{d}x$ for the three families 
 :::
 
 ::: figure fig:dlt-sifting {fig=f4-04-sifting width=1}
-The sifting rule as an area. (a) The function $f(x) = \cos x$ (ink) and the Gaussian pulse $\delta_\varepsilon(x - 1)$ with $\varepsilon = 0.3$ (accent). (b) Their product, whose area (shaded) is $0.5168$, against $f(1) = \cos 1 = 0.5403$ (dot). With $\varepsilon = 0.1$ the area is $0.5376$.
+The sifting rule as an area. (a) The function $f(x) = \cos x$ (ink), with the value $f(1) = \cos 1 = 0.5403$ (dot), and the Gaussian pulse $\delta_\varepsilon(x - 1)$ with $\varepsilon = 0.3$ (accent). (b) Their product, whose area (shaded) is $0.5165$, near $f(1)$. With $\varepsilon = 0.1$ the area is $0.5376$.
 :::
 
 ## The units of the delta
