@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.06pt" height="154.04pt" viewBox="0 0 373.06 154.04">
 <!-- figure q1-04-wave-vs-data from figs/Q1/q1-04-wave-vs-data.py, function wave_vs_data; fig:pho-wave-vs-data -->
-<metadata id="m3-figure">{"name": "q1-04-wave-vs-data", "source": "figs/Q1/q1-04-wave-vs-data.py", "function": "wave_vs_data", "labels": ["fig:pho-wave-vs-data"], "sha256": "44dd8157a53f8b6f815903877834eb0a06effd5b036ee000178365ee1a5b14e3", "alt": "Two panels without numbers on the axes. Left panel: K max against the intensity I. A dashed line labelled wave rises from the origin; a solid horizontal line labelled measured stays at one height. Right panel: K max against the frequency nu. A dashed curve labelled wave starts high at low frequency and falls toward zero; a solid line labelled measured is zero up to the frequency nu0 and then rises as a straight line."}</metadata>
+<metadata id="m3-figure">{"name": "q1-04-wave-vs-data", "source": "figs/Q1/q1-04-wave-vs-data.py", "function": "wave_vs_data", "labels": ["fig:pho-wave-vs-data"], "sha256": "40e52815946a5874dcbd276e4d29bb8fd980b37f926b7773fdf6bcf359b730f8", "alt": "Two panels without numbers on the axes. Left panel: K max against the intensity I. A dashed line labelled wave rises from the origin; a solid horizontal line labelled measured stays at one height. Right panel: K max against the frequency nu. A dashed curve labelled wave starts high at low frequency and falls toward zero; a solid line labelled measured is zero up to the frequency nu0 and then rises as a straight line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -122,12 +122,12 @@
 <use xlink:href="#glyph-1-2" x="22.897" y="11.493"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="125.746" y="35.834"/>
-<use xlink:href="#glyph-2-1" x="132.402" y="35.834"/>
-<use xlink:href="#glyph-2-2" x="136.474" y="35.834"/>
+<use xlink:href="#glyph-2-0" x="75.544" y="50.849"/>
+<use xlink:href="#glyph-2-1" x="82.201" y="50.849"/>
+<use xlink:href="#glyph-2-2" x="86.273" y="50.849"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-3" x="140.841" y="35.834"/>
+<use xlink:href="#glyph-2-3" x="90.639" y="50.849"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-2-4" x="117.969" y="87.387"/>
@@ -208,18 +208,18 @@
 <use xlink:href="#glyph-2-3" x="267.622" y="75.358"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-4" x="274.178" y="69.437"/>
-<use xlink:href="#glyph-2-3" x="281.218" y="69.437"/>
-<use xlink:href="#glyph-2-1" x="285.201" y="69.437"/>
-<use xlink:href="#glyph-2-5" x="289.273" y="69.437"/>
-<use xlink:href="#glyph-2-6" x="292.749" y="69.437"/>
-<use xlink:href="#glyph-2-7" x="297.48" y="69.437"/>
+<use xlink:href="#glyph-2-4" x="294.869" y="100.093"/>
+<use xlink:href="#glyph-2-3" x="301.909" y="100.093"/>
+<use xlink:href="#glyph-2-1" x="305.892" y="100.093"/>
+<use xlink:href="#glyph-2-5" x="309.964" y="100.093"/>
+<use xlink:href="#glyph-2-6" x="313.439" y="100.093"/>
+<use xlink:href="#glyph-2-7" x="318.171" y="100.093"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-3" x="300.733" y="69.437"/>
+<use xlink:href="#glyph-2-3" x="321.423" y="100.093"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-8" x="304.769" y="69.437"/>
+<use xlink:href="#glyph-2-8" x="325.46" y="100.093"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-9" x="242.537" y="145.687"/>
