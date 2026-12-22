@@ -6,7 +6,7 @@ peaks, omega_p^2/(2 gamma omega_0) = 9.0, 3.6 and 1.2 (asserted to 0.01), are cu
 area int_0^omega omega' chi'' d omega' as a fraction of (pi/2) omega_p^2, by the trapezoid rule on a grid of step
 1e-4: at omega = omega_0 it is 0.4715, 0.4415 and 0.3753, at 1.5 omega_0 0.9745, 0.9365 and 0.8155, and at
 3 omega_0 0.9908, 0.9770 and 0.9314 (asserted to 1e-3); on a grid that goes on to 2000 omega_0 the totals are 1 to
-1e-3 (asserted).
+1e-3 (asserted). The curves are drawn through every tenth point of the grid.
 """
 
 import math
@@ -53,7 +53,7 @@ def sum_rule(a, b):
     f = ph.Frame(a, (0, 3), (0, 4), box=(0, 0, 2.4, 1.8))
     f.axes("\\omega/\\omega_0", "\\chi''", xticks=[0, 1, 2, 3], yticks=[0, 1, 2, 3, 4], grid=False)
     for g, dash in LINES:
-        for q in clip(f, W, chi2(W, g)):
+        for q in clip(f, W[::10], chi2(W[::10], g)):
             a.path(q, color="ink", width=style.CURVE, dash=dash)
     a.caption = "three widths"
 
@@ -61,5 +61,5 @@ def sum_rule(a, b):
     h.axes("\\omega/\\omega_0", "", xticks=[0, 1, 2, 3], yticks=[0, 0.5, 1], grid=False)
     b.path([h(0, 1), h(3, 1)], color="light", width=style.GRID)
     for g, dash in LINES:
-        h.curve((W, RUN[g]), color="ink", width=style.CURVE, dash=dash)
+        h.curve((W[::10], RUN[g][::10]), color="ink", width=style.CURVE, dash=dash)
     b.caption = "the weighted area"
