@@ -1,7 +1,7 @@
 ---
 title: Phương trình Poisson và phương trình Laplace
 source: content/E1-electricity-and-magnetism/04-potential/06-pot-laplace.md
-source_hash: "d7a2f3b6"
+source_hash: "971e060e"
 translator: agent
 reviewed_by: ""
 ---

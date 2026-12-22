@@ -1,19 +1,19 @@
 ---
 title: Mạch điện gồm các điện trở
 source: content/E1-electricity-and-magnetism/06-current/04-cur-circuits.md
-source_hash: "7746e92d"
+source_hash: "1ca9e83e"
 translator: agent
 reviewed_by: ""
 ---
 
-Một chiếc đèn pin có một viên pin và một bóng đèn. Một chiếc ô tô, một chiếc điện thoại và một ngôi nhà có nhiều nguồn và nhiều tải, được dây dẫn nối với nhau thành một mạng. Trong mục này, dây dẫn không có điện trở, mỗi nguồn là một suất điện động có điện trở trong, và mỗi tải là một điện trở. Khi đó, hai quy tắc cho ta mọi dòng điện trong mạng. Gustav Kirchhoff phát biểu chúng năm 1845, khi ông còn là sinh viên ở Königsberg [@kirchhoff1845].
+Bật thêm một bóng đèn trong nhà, và bóng thứ nhất vẫn sáng như cũ. Nhưng mắc hai bóng đèn nối đuôi nhau vào một viên pin, và cả hai đều sáng yếu. Cũng những linh kiện ấy, mắc theo cách khác, lại có những dòng điện khác. Một chiếc đèn pin có một viên pin và một bóng đèn. Một chiếc ô tô, một chiếc điện thoại và một ngôi nhà có nhiều nguồn và nhiều tải, được dây dẫn nối với nhau thành một mạng. Trong mục này, dây dẫn không có điện trở, mỗi nguồn là một suất điện động có điện trở trong, và mỗi tải là một điện trở. Khi đó, hai quy tắc cho ta mọi dòng điện trong mạng. Gustav Kirchhoff phát biểu chúng năm 1845, khi ông còn là sinh viên ở Königsberg [@kirchhoff1845].
 
 ## Hai quy tắc của Kirchhoff
 
 Một *nút* là một điểm nơi ba dây dẫn trở lên gặp nhau. Một *nhánh* là một đường đi giữa hai nút, và khi dòng điện không đổi thì trên cả nhánh có cùng một dòng điện. Một **mạch vòng** là một đường kín bất kì trong mạng.
 
 ::: derivation der:cur-kirchhoff (Quy tắc nút và quy tắc vòng) {lean="none: physics3-lean does not state a network of resistors yet; it is asked for"}
-*Quy tắc nút.* Đặt một mặt kín nhỏ bao quanh một nút. Với dòng điện không đổi, không có điện tích nào tích tụ bên trong mặt đó, nên theo @eq:cur-continuity, dòng điện toàn phần đi ra khỏi mặt bằng không. Tổng các dòng điện đi vào một nút bằng tổng các dòng điện đi ra khỏi nút đó:
+*Quy tắc nút.* Đặt một mặt kín nhỏ bao quanh một nút. Với dòng điện không đổi, không có điện tích nào tích tụ bên trong mặt đó, nên theo @eq:cur-continuity, dòng điện tổng đi ra khỏi mặt bằng không. Tổng các dòng điện đi vào một nút bằng tổng các dòng điện đi ra khỏi nút đó:
 $$ \sum_\text{in} I = \sum_\text{out} I . $$ {#eq:cur-junction}
 
 *Quy tắc vòng.* Đi một vòng quanh một mạch vòng và cộng các độ biến thiên của điện thế. Điện thế là một hàm của điểm (Chương 4), nên khi bạn trở về điểm xuất phát, các độ biến thiên cộng lại bằng không. Điều này đúng khi từ trường không thay đổi; Chương 10 cho thấy điều gì thay đổi khi từ trường thay đổi. Khi bạn đi qua một nguồn từ cực âm sang cực dương, điện thế tăng một lượng $\mathcal{E}$, như ở @sec:cur-emf. Khi bạn đi qua một điện trở $R$ theo chiều dòng điện $I$ của nó, điện thế giảm một lượng $IR$, theo @eq:cur-ohm. Vì vậy, trên mọi mạch vòng
@@ -65,11 +65,11 @@ Mạch này là một **mạch chia điện áp**. Một chiết áp, cái núm 
 :::
 
 ::: example ex:cur-divider (Một mạch chia cho vi điều khiển)
-Lối vào tương tự của một bo mạch vi điều khiển đọc được các hiệu điện thế từ $\qty{0}{V}$ đến $\qty{5}{V}$. Để đọc hiệu điện thế của một viên pin $\qty{9}{V}$, người ta mắc một mạch chia gồm $R_1 = R_2 = \qty{10}{kΩ}$ vào pin, và nối lối vào với đầu ra. Lấy $V_\text{in} = \qty{9.0}{V}$. (a) Tìm hiệu điện thế ra khi không có tải. (b) Lối vào của bo mạch hầu như không lấy dòng điện; điện trở của nó khoảng $\qty{100}{MΩ}$. Nó đọc được bao nhiêu? (c) Một học sinh nối một động cơ nhỏ $\qty{10}{kΩ}$ vào đầu ra thay cho bo mạch. Bây giờ hiệu điện thế là bao nhiêu?
+Lối vào tương tự của một bo mạch vi điều khiển đo được các hiệu điện thế từ $\qty{0}{V}$ đến $\qty{5}{V}$. Để đo hiệu điện thế của một viên pin $\qty{9}{V}$, người ta mắc một mạch chia gồm $R_1 = R_2 = \qty{10}{kΩ}$ vào pin, và nối lối vào với đầu ra. Lấy $V_\text{in} = \qty{9.0}{V}$. (a) Tìm hiệu điện thế ra khi không có tải. (b) Lối vào của bo mạch hầu như không lấy dòng điện; điện trở của nó khoảng $\qty{100}{MΩ}$. Bo mạch cho giá trị bao nhiêu? (c) Một học sinh nối một động cơ nhỏ $\qty{10}{kΩ}$ vào đầu ra thay cho bo mạch. Bây giờ hiệu điện thế là bao nhiêu?
 
 (a) Theo @eq:cur-divider, $V_\text{out} = \qty{9.0}{V} \times \qty{10}{kΩ}/\qty{20}{kΩ} = \qty{4.5}{V}$.
 
-(b) Lối vào mắc song song với $R_2$. Theo @eq:cur-parallel, $\qty{10}{kΩ}$ và $\qty{100}{MΩ}$ cho $\qty{9.999}{kΩ}$, nên hiệu điện thế ra giảm chưa tới $\qty{1}{mV}$. Bo mạch đọc được $\qty{4.5}{V}$, và chương trình nhân nó với 2 để có hiệu điện thế của pin.
+(b) Lối vào mắc song song với $R_2$. Theo @eq:cur-parallel, $\qty{10}{kΩ}$ và $\qty{100}{MΩ}$ cho $\qty{9.999}{kΩ}$, nên hiệu điện thế ra giảm chưa tới $\qty{1}{mV}$. Bo mạch cho giá trị $\qty{4.5}{V}$, và chương trình nhân nó với 2 để có hiệu điện thế của pin.
 
 (c) Bây giờ $R_2$ và động cơ mắc song song cho $\qty{5.0}{kΩ}$, và $V_\text{out} = \qty{9.0}{V} \times \qty{5.0}{kΩ}/\qty{15}{kΩ} = \qty{3.0}{V}$. Một mạch chia là một nguồn hiệu điện thế tốt cho một tải có điện trở lớn, và là một nguồn tồi cho một tải lấy dòng điện. Dòng điện trong mạch chia cũng làm pin hao liên tục: ở đây là $\qty{9.0}{V}/\qty{20}{kΩ} = \qty{0.45}{mA}$.
 :::
@@ -113,7 +113,7 @@ Dòng điện $I_2$ âm, nên $\qty{0.67}{A}$ chạy xuống qua nhánh bên ph�
 :::
 
 ::: remark rem:cur-unique (Chỉ một đáp số)
-Các quy tắc có luôn cho một đáp số duy nhất không? Với mọi mạng gồm các nguồn và các điện trở mà mỗi nhánh có điện trở $R > 0$, câu trả lời là có. Các phương trình là tuyến tính, và chúng có đúng một nghiệm. Giả sử hai bộ dòng điện đều thỏa mãn các quy tắc. Hiệu của chúng thỏa mãn quy tắc nút và quy tắc vòng với mọi suất điện động bằng không. Khi đó công suất tổng $\sum I^2R$ trên các điện trở bằng công suất của các nguồn, tức là bằng không, nên mọi dòng điện hiệu đều bằng không. Kirchhoff chứng minh điều này năm 1847, bằng một cách đếm các mạch vòng độc lập mà ngày nay là một khởi đầu của lí thuyết đồ thị [@kirchhoff1847].
+Các quy tắc có luôn cho một đáp số duy nhất không? Với mọi mạng gồm các nguồn và các điện trở mà mỗi nhánh có điện trở $R > 0$, câu trả lời là có. Các phương trình là tuyến tính, và chúng có đúng một nghiệm. Giả sử hai bộ dòng điện đều thỏa mãn các quy tắc. Hiệu của chúng thỏa mãn quy tắc nút và quy tắc vòng với mọi suất điện động bằng không. Khi đó công suất tổng $\sum I^2R$ trên các điện trở bằng công suất của các nguồn, tức là bằng không, nên mọi dòng điện hiệu đều bằng không. Kirchhoff chứng minh điều này năm 1847, bằng một cách đếm các mạch vòng độc lập mà ngày nay được xem là một khởi đầu của lí thuyết đồ thị [@kirchhoff1847].
 :::
 
 ::: check chk:cur-circuits

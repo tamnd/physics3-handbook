@@ -1,7 +1,7 @@
 ---
 title: Điện thế của điện tích phân bố liên tục
 source: content/E1-electricity-and-magnetism/04-potential/04-pot-continuous.md
-source_hash: "c34a0bd2"
+source_hash: "9ddb4c76"
 translator: agent
 reviewed_by: ""
 ---

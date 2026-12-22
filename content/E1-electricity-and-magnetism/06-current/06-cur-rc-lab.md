@@ -2,7 +2,7 @@
 title: "Lab: the discharge of a capacitor"
 ---
 
-The time constant of an RC circuit is easy to measure with a microcontroller board. One pin of the board charges the capacitor through the resistor and then discharges it, and an analog input records the voltage many times each second. A plot of the logarithm of the voltage against the time is a straight line, and its slope gives $RC$.
+The capacitor of this lab loses most of its voltage in two seconds. That is too fast to write down from a meter, but slow for a microcontroller board. One pin of the board charges the capacitor through the resistor and then discharges it. An analog input records the voltage many times each second. A plot of the logarithm of the voltage against the time is a straight line, and its slope gives $RC$.
 
 ::: lab lab:cur-rc-discharge (The time constant of an RC circuit) {kind=home kit=maker}
 *Goal.* Record the discharge of a capacitor through a resistor, test that it is exponential, and measure its time constant and the capacitance.

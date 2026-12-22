@@ -27,7 +27,7 @@ Mỗi nguyên tử nhôm góp ba electron tự do cho kim loại. Nhôm có kh�
 :::
 
 ::: exercise exr:cur-leaky-sphere {level=3 kind=derivation}
-Một quả cầu kim loại tích điện đặt trong không khí, mà không khí dẫn điện một chút: ở gần mặt đất, khi trời quang, không khí có độ dẫn điện vào khoảng $\sigma = \qty{1e-14}{S/m}$. Hằng số điện môi của nó bằng của chân không. (a) Quả cầu có điện tích $Q$. Dùng định luật Gauss (Chương 3) và $\mathbf{J} = \sigma\mathbf{E}$ để tìm dòng điện rời quả cầu qua một mặt cầu bán kính bất kì bao quanh nó. (b) Dùng @eq:cur-continuity để chỉ ra rằng $\mathrm{d}Q/\mathrm{d}t = -Q/\tau$, với $\tau = \epsilon_0/\sigma$. (c) Giải phương trình này, và tìm $\tau$ đối với không khí. (d) Vì sao một điện nghiệm tích điện ở Chương 1 mất điện tích trong vài phút vào một ngày ẩm?
+Một quả cầu kim loại tích điện đặt trong không khí, mà không khí dẫn điện một chút: ở gần mặt đất, khi trời quang, không khí có độ dẫn điện vào khoảng $\sigma = \qty{1e-14}{S/m}$. Độ điện thẩm của nó bằng độ điện thẩm của chân không. (a) Quả cầu có điện tích $Q$. Dùng định luật Gauss (Chương 3) và $\mathbf{J} = \sigma\mathbf{E}$ để tìm dòng điện rời quả cầu qua một mặt cầu bán kính bất kì bao quanh nó. (b) Dùng @eq:cur-continuity để chỉ ra rằng $\mathrm{d}Q/\mathrm{d}t = -Q/\tau$, với $\tau = \epsilon_0/\sigma$. (c) Giải phương trình này, và tìm $\tau$ đối với không khí. (d) Vì sao một điện nghiệm tích điện ở Chương 1 mất điện tích trong vài phút vào một ngày ẩm?
 :::
 
 ## Điện trở và điện trở suất
@@ -59,7 +59,7 @@ Một dây nối dài dài $\qty{20}{m}$. Nó có hai lõi đồng, mỗi lõi c
 :::
 
 ::: exercise exr:cur-ohm-formula {level=2 kind=derivation}
-Ohm thấy rằng số đọc $X$ của kim la bàn trong thí nghiệm của ông khớp với $X = a/(b + x)$ cho một dây thử có chiều dài $x$ (@xp:cur-ohm). Hãy mô hình hóa cặp nhiệt điện của ông bằng một suất điện động $\mathcal{E}$ có điện trở trong $r$, lấy dây thử có tiết diện $A$ và điện trở suất $\rho$, và coi $X = kI$ với $k$ là một hằng số. (a) Chứng minh rằng mô hình này cho công thức của Ohm, và tìm $a$ và $b$. (b) Giải thích vì sao $a$ thay đổi khi Ohm thay đổi nhiệt độ của các mối hàn, còn $b$ thì không.
+Ohm thấy rằng số đọc $X$ ứng với kim nam châm trong thí nghiệm của ông khớp với $X = a/(b + x)$ cho một dây thử có chiều dài $x$ (@xp:cur-ohm). Hãy mô hình hóa cặp nhiệt điện của ông bằng một suất điện động $\mathcal{E}$ có điện trở trong $r$, lấy dây thử có tiết diện $A$ và điện trở suất $\rho$, và coi $X = kI$ với $k$ là một hằng số. (a) Chứng minh rằng mô hình này cho công thức của Ohm, và tìm $a$ và $b$. (b) Giải thích vì sao $a$ thay đổi khi Ohm thay đổi nhiệt độ của các mối hàn, còn $b$ thì không.
 :::
 
 ::: exercise exr:cur-cell-record {level=2 kind=data}

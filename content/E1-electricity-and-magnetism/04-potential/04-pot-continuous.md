@@ -2,7 +2,7 @@
 title: The potential of continuous charges
 ---
 
-Think back to the charged ring of Chapter 2. Each piece of it gave an arrow of field, and much of the work was to find the parts of the arrows that cancel. The potential of a piece is a number, not an arrow. So the sums for a rod, a ring and a disc become shorter: nothing cancels by direction, and at the end the field follows from the slope of $V$.
+Think back to the charged ring of Chapter 2. Each piece of it gave an arrow of field, and much of the work was to find the parts of the arrows that cancel. The potential of a piece is a number, not an arrow. So the sums for a rod, a ring and a disc become shorter, because nothing cancels by direction. At the end the field follows from the slope of $V$.
 
 ## The integral
 

@@ -1,12 +1,12 @@
 ---
 title: Vật dẫn ở trạng thái cân bằng
 source: content/E1-electricity-and-magnetism/05-capacitors/01-cap-conductors.md
-source_hash: "2a5775fa"
+source_hash: "36588de4"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Trong một vật dẫn điện có một số điện tích chuyển động tự do (Chương 1). Hãy đặt điện tích lên một vật bằng kim loại, hoặc đưa một điện tích lại gần nó, thì các electron tự do sẽ chuyển động. Trong kim loại, chúng dừng lại sau một thời gian ngắn hơn nhiều so với một micrô giây, và sau đó không có gì chuyển động nữa.
+Hãy chạm một ngón tay vào một quả cầu kim loại tích điện: cả quả cầu mất điện tích. Một quả cầu nhựa tích điện chỉ mất điện tích ở chỗ bạn chạm vào, vì trong vật dẫn có một số điện tích chuyển động tự do (Chương 1). Khi ta đặt điện tích lên một vật bằng kim loại, hoặc đưa một điện tích lại gần nó, các electron tự do chuyển động. Chúng dừng lại sau chưa đến một micrô giây, và từ đó không còn gì chuyển động nữa.
 
 ::: definition def:cap-equilibrium (Cân bằng tĩnh điện)
 Một vật dẫn ở trạng thái **cân bằng tĩnh điện** khi không có điện tích nào trong nó chuyển động.
@@ -16,7 +16,7 @@ Một vật dẫn ở trạng thái **cân bằng tĩnh điện** khi không có
 
 1. Điện trường bên trong chất liệu của vật dẫn bằng không. Nếu có điện trường ở đó, nó sẽ đẩy các điện tích tự do, và chúng sẽ chuyển động. Các điện tích chuyển động cho đến khi điện trường của chính chúng triệt tiêu điện trường bên ngoài tại mỗi điểm bên trong (@eq:gau-conductor-zero).
 2. Mọi điện tích thừa đều nằm trên bề mặt. Điện trường bằng không trên mỗi mặt kín nằm bên trong chất liệu, nên theo định luật Gauss điện tích bên trong mỗi mặt như vậy bằng không (@der:gau-conductor-charge).
-3. Toàn bộ vật dẫn có một điện thế. Giữa hai điểm của nó, hiệu điện thế là tích phân của điện trường dọc theo một đường đi bên trong, và điện trường ở đó bằng không (Chương 4).
+3. Toàn bộ vật dẫn có cùng một điện thế. Giữa hai điểm của nó, hiệu điện thế là tích phân của điện trường dọc theo một đường đi bên trong, và điện trường ở đó bằng không (Chương 4).
 4. Ngay bên ngoài bề mặt, điện trường vuông góc với bề mặt. Một thành phần của điện trường dọc theo bề mặt sẽ làm các điện tích mặt chuyển động. Định luật Gauss với một hộp nhỏ cắt qua bề mặt cho độ lớn của điện trường (@der:gau-conductor-surface):
 $$ \mathbf{E} = \frac{\sigma}{\varepsilon_0}\,\hat{\mathbf{n}} , $$ {#eq:cap-surface-field}
 trong đó $\sigma$ là điện tích trên mỗi đơn vị diện tích của bề mặt và $\hat{\mathbf{n}}$ hướng ra ngoài vật dẫn. @fig:cap-boundary cho thấy điện trường tại bề mặt.
@@ -25,7 +25,7 @@ trong đó $\sigma$ là điện tích trên mỗi đơn vị diện tích của 
 Một phần nhỏ của bề mặt một vật dẫn tích điện. Bên trong kim loại, điện trường bằng không. Ngay bên ngoài, điện trường hướng thẳng ra khỏi bề mặt, với độ lớn $\sigma/\varepsilon_0$. Một điện trường dọc theo bề mặt, bị gạch chéo, không thể tồn tại ở trạng thái cân bằng, vì nó sẽ làm các điện tích mặt chuyển động.
 :::
 
-Đây là các [điều kiện biên]{.idx key="điều kiện biên!của một vật dẫn"} của một vật dẫn. Hãy chú ý lí do của tính chất 1. Điện trường bên trong bằng không không phải vì ở đó không có điện tích. Các điện tích tự do của kim loại có ở đó, và điện trường của chúng triệt tiêu điện trường của các điện tích bên ngoài.
+Đây là các [điều kiện biên]{.idx key="điều kiện biên!của một vật dẫn"} của một vật dẫn. Hãy chú ý lí do của tính chất 1. Không phải vì bên trong không có điện tích: các điện tích tự do của kim loại vẫn ở đó, và điện trường của chúng triệt tiêu điện trường của các điện tích bên ngoài.
 
 ## Điện tích tập trung ở các mũi nhọn
 
@@ -47,18 +47,18 @@ Hai quả cầu có bán kính $R_1 = R$ và $R_2 = 3R$, ở xa nhau và nối v
 :::
 
 ::: figure fig:cap-sharp-point {fig=e1-05-sharp-point width=0.8}
-Điện trường bên ngoài một vật dẫn dài tích điện có một đầu tròn và một đầu hẹp, được tính từ điều kiện toàn bộ bề mặt có một điện thế. Các đường sức điện, màu mực, rời bề mặt theo phương vuông góc, và mỗi đường ứng với cùng một phần điện tích. Vì vậy các đường bắt đầu sít nhau hơn ở chỗ mật độ điện mặt lớn hơn: chúng dồn lại ở đầu hẹp, nơi điện trường mạnh nhất. Các đường cong nét đứt màu xám là các đường đẳng thế.
+Điện trường bên ngoài một vật dẫn dài tích điện có một đầu tròn và một đầu hẹp, được tính từ điều kiện toàn bộ bề mặt có cùng một điện thế. Các đường sức điện, màu mực, rời bề mặt theo phương vuông góc, và mỗi đường ứng với cùng một phần điện tích. Vì vậy các đường bắt đầu sít nhau hơn ở chỗ mật độ điện mặt lớn hơn: chúng dồn lại ở đầu hẹp, nơi điện trường mạnh nhất. Các đường cong nét đứt màu xám là các đường đẳng thế.
 :::
 
 ::: example ex:cap-sphere-max (Điện thế lớn nhất của một quả cầu trong không khí)
 Không khí bị đánh thủng khi điện trường đạt khoảng \qty{3e6}{V/m} (Chương 2). Điện thế lớn nhất của một quả cầu kim loại trong không khí bằng bao nhiêu, với bán kính \qty{10}{cm} và với bán kính \qty{1}{mm}?
 
-Theo @eq:cap-two-spheres, điện trường tại bề mặt là $E = V/R$. Không khí bị đánh thủng khi $E$ đạt \qty{3e6}{V/m}, nên điện thế lớn nhất là $V = ER$. Với $R = \qty{0.10}{m}$, $V = \qty{3e5}{V}$. Với $R = \qty{1e-3}{m}$, $V = \qty{3e3}{V}$. Với bán kính nhỏ như vậy, điện trường bắt đầu phóng điện thật ra lớn hơn khoảng hai lần rưỡi (@sec:pot-laplace). Vì vậy mũi nhọn phóng điện tích vào không khí ở vài kilôvôn, trong khi quả cầu lớn giữ được hàng trăm kilôvôn. Đây là lí do đầu cực của một máy cao áp là một quả cầu lớn và nhẵn.
+Theo @eq:cap-two-spheres, điện trường tại bề mặt là $E = V/R$. Không khí bị đánh thủng khi $E$ đạt \qty{3e6}{V/m}, nên điện thế lớn nhất là $V = ER$. Với $R = \qty{0.10}{m}$, $V = \qty{3e5}{V}$. Với $R = \qty{1e-3}{m}$, $V = \qty{3e3}{V}$. Với bán kính nhỏ như vậy, điện trường cần để bắt đầu phóng điện thật ra lớn gấp khoảng hai lần rưỡi (@sec:pot-laplace). Vì vậy mũi nhọn phóng điện tích vào không khí ở vài kilôvôn, trong khi quả cầu lớn giữ được hàng trăm kilôvôn. Đây là lí do đầu cực của một máy cao áp là một quả cầu lớn và nhẵn.
 :::
 
 ## Cột thu lôi
 
-Dưới một đám mây dông, mặt dưới của đám mây thường mang điện âm, và mặt đất bên dưới trở nên mang điện dương do hưởng ứng. Một [thanh kim loại trên mái nhà]{.idx key="cột thu lôi"}, nối với đất bằng một dây dẫn dày, là một phần của vật dẫn mặt đất. Đầu của nó là một mũi nhọn, nên điện trường gần đầu thanh lớn gấp nhiều lần điện trường trên mặt đất phẳng (@fig:cap-lightning-rod). Không khí ở đầu thanh bị đánh thủng trước, và một luồng phóng điện đi lên từ đầu thanh thường gặp tia sét đi xuống từ đám mây. Cột thu lôi không ngăn được sét. Nó cho dòng điện một đường đi xuống đất qua dây dẫn, ở bên ngoài các bức tường của tòa nhà.
+Dưới một đám mây dông, mặt dưới của đám mây thường mang điện âm, và mặt đất bên dưới nhiễm điện dương do hưởng ứng. Một [thanh kim loại trên mái nhà]{.idx key="cột thu lôi"}, nối với đất bằng một dây dẫn dày, cùng với mặt đất tạo thành một vật dẫn. Đầu của nó là một mũi nhọn, nên điện trường gần đầu thanh lớn gấp nhiều lần điện trường trên mặt đất phẳng (@fig:cap-lightning-rod). Không khí ở đầu thanh bị đánh thủng trước, và một luồng phóng điện đi lên từ đầu thanh thường gặp tia sét đi xuống từ đám mây. Cột thu lôi không ngăn được sét. Nó cho dòng điện một đường đi xuống đất qua dây dẫn, ở bên ngoài các bức tường của tòa nhà.
 
 ::: figure fig:cap-lightning-rod {fig=e1-05-lightning-rod width=0.8}
 Điện trường được tính gần một thanh nối đất dưới một đám mây mang điện âm, trong một mặt phẳng đi qua thanh. Ở xa thanh, điện trường là điện trường đều và hướng lên, từ mặt đất mang điện dương đến đám mây. Các đường sức điện, màu mực, uốn cong về phía thanh và dồn lại ở đầu thanh. Các đường đẳng thế nét đứt màu xám nằm sít nhau phía trên đầu thanh, nơi điện trường mạnh nhất.
@@ -66,7 +66,7 @@ Dưới một đám mây dông, mặt dưới của đám mây thường mang đ
 
 ## Chỉ có một nghiệm
 
-Giả sử bạn biết tất cả các điện tích bên ngoài các vật dẫn, và điện thế hoặc điện tích của mỗi vật dẫn. Khi đó chỉ có một điện trường thỏa mãn các điều kiện của mục này. Nói bằng lời: nếu có hai điện trường thỏa mãn chúng, thì hiệu của hai điện trường đó là điện trường của các vật dẫn mà mỗi vật có điện thế bằng không hoặc điện tích tổng bằng không, không có điện tích nào khác ở đâu cả, và điện trường đó bằng không. Chương 4 phát biểu điều này cho phương trình của điện thế, và math3:N9 đưa ra một chứng minh. Kết quả này rất có ích: nếu bạn đoán được một điện trường thỏa mãn mọi điều kiện, thì đó chính là đáp số. Mục tiếp theo dùng ý tưởng này.
+Giả sử bạn biết tất cả các điện tích bên ngoài các vật dẫn, và điện thế hoặc điện tích của mỗi vật dẫn. Khi đó chỉ có một điện trường thỏa mãn các điều kiện của mục này. Nói bằng lời: nếu có hai điện trường thỏa mãn chúng, thì hiệu của chúng là điện trường của những vật dẫn mà mỗi vật có điện thế bằng không hoặc điện tích tổng bằng không, trong khi không có điện tích nào khác ở bất kì đâu; điện trường đó bằng không. Chương 4 phát biểu điều này cho phương trình của điện thế, và math3:N9 đưa ra một chứng minh. Điều này có ích khi làm bài: nếu bạn đoán được một điện trường thỏa mãn mọi điều kiện, thì đó chính là đáp số. Ta dùng ý tưởng này ở mục tiếp theo.
 
 ::: check chk:cap-conductors
 1. Một quả cầu kim loại bán kính \qty{5.0}{cm} mang \qty{10}{nC}. Tìm mật độ điện mặt $\sigma$ và điện trường ngay bên ngoài.

@@ -1,12 +1,12 @@
 ---
 title: Quan niệm sai
 source: content/E1-electricity-and-magnetism/05-capacitors/08-cap-misconceptions.md
-source_hash: "e2599170"
+source_hash: "8fcbad57"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Năm quan niệm sai về vật dẫn và tụ điện rất phổ biến. Mỗi quan niệm dưới đây đi kèm bằng chứng chống lại nó.
+Năm quan niệm sai về vật dẫn và tụ điện rất phổ biến. Với mỗi quan niệm, trước hết bạn hãy tự hỏi nó sai ở đâu, rồi đọc bằng chứng.
 
 ::: misconception mis:cap-stores-charge (Tụ điện tích trữ điện tích)
 Một tụ điện đã tích điện có $+Q$ trên một bản và $-Q$ trên bản kia, nên điện tích tổng của nó bằng không, như trước khi tích điện. Nguồn điện chỉ chuyển điện tích từ bản này sang bản kia. @fig:cap-mis-net-zero cho thấy điều này bằng các dấu: nguồn điện chuyển ba electron từ bản trên sang bản dưới, và điện tích tổng vẫn bằng không. Thứ mà tụ điện tích trữ là năng lượng, $Q^2/(2C)$ (@eq:cap-energy), và năng lượng ấy nằm trong điện trường giữa hai bản (@sec:cap-energy). "Điện tích của tụ điện" là cách gọi tắt của $Q$, điện tích trên một bản.
@@ -17,7 +17,7 @@ Tích điện không làm thay đổi điện tích tổng của tụ điện. M
 :::
 
 ::: misconception mis:cap-dielectric-conducts (Điện môi cho một ít điện tích đi qua)
-Các điện tích của điện môi ở yên trong phân tử của chúng: chúng dịch đi hoặc quay, nhưng không có điện tích nào đi từ mặt này sang mặt kia (@sec:cap-dielectrics). Điện tích liên kết trên các mặt của một tấm điện môi là đầu mút của một chuỗi lưỡng cực nhỏ, không phải điện tích đến từ các bản. [Dòng điện rò]{.idx key="tụ điện!dòng điện rò của"} của một tụ điện thật là khuyết tật của lớp cách điện, và một màng tốt giữ được điện tích của tụ trong nhiều giờ.
+Các điện tích của điện môi ở yên trong phân tử của chúng: chúng dịch đi hoặc quay, nhưng không có điện tích nào đi từ mặt này sang mặt kia (@sec:cap-dielectrics). Điện tích liên kết trên các mặt của một tấm điện môi là đầu mút của một chuỗi lưỡng cực nhỏ, không phải điện tích từ các bản sang. [Dòng điện rò]{.idx key="tụ điện!dòng điện rò của"} của một tụ điện thật là khuyết tật của lớp cách điện, và một màng tốt giữ được điện tích của tụ trong nhiều giờ.
 :::
 
 ::: misconception mis:cap-no-charges-inside (Điện trường trong kim loại bằng không vì bên trong không có điện tích)
@@ -25,7 +25,7 @@ Kim loại chứa đầy điện tích: mỗi nguyên tử có hạt nhân và c
 :::
 
 ::: misconception mis:cap-larger-voltage (Tụ điện lớn hơn chịu được hiệu điện thế lớn hơn)
-Điện dung cho biết tụ điện nhận bao nhiêu điện tích cho mỗi vôn, chứ không cho biết nó chịu được bao nhiêu vôn. Hiệu điện thế lớn nhất phụ thuộc vào điện trường mà ở đó lớp cách điện bị đánh thủng và vào độ dày của lớp cách điện (@sec:cap-dielectrics). Màng mỏng hơn cho điện dung lớn hơn và hiệu điện thế định mức thấp hơn. Trong cửa hàng, một tụ \qty{1000}{µF} định mức \qty{16}{V} nằm cạnh một tụ \qty{1}{µF} định mức \qty{50}{V}.
+Điện dung cho biết tụ điện nhận bao nhiêu điện tích cho mỗi vôn, chứ không cho biết nó chịu được bao nhiêu vôn. Số vôn đó phụ thuộc vào điện trường mà ở đó lớp cách điện bị đánh thủng và vào độ dày của lớp cách điện (@sec:cap-dielectrics). Màng mỏng hơn cho điện dung lớn hơn và hiệu điện thế định mức thấp hơn. Trong cửa hàng, một tụ \qty{1000}{µF} định mức \qty{16}{V} nằm cạnh một tụ \qty{1}{µF} định mức \qty{50}{V}.
 :::
 
 ::: misconception mis:cap-series-add (Tụ điện ghép nối tiếp thì cộng lại, như điện trở ghép nối tiếp)
