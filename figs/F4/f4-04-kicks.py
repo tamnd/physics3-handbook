@@ -44,9 +44,9 @@ ALT = ("(a) Three arrows standing on the time axis at 0, 1 and 2.5 periods, and 
 @figure("f4-04-kicks", size=(FULL, 1.9), panels=2, share=False, alt=ALT)
 def kicks(a, b):
     f = ph.Frame(a, (-0.2, 4.0), (-1.2, 1.2), box=(0, 0, 2.3, 1.6))
-    f.axes("t/T_0", "", xticks=[0, 1, 2, 3, 4], yticks=[-1, 0, 1], grid=False, xat=-1.2)
+    f.axes("t/T_0", "x", xticks=[0, 1, 2, 3, 4], yticks=[-1, 0, 1], grid=False, xat=-1.2)
     g = ph.Frame(b, (-0.2, 4.0), (-1.8, 1.8), box=(0, 0, 2.3, 1.6))
-    g.axes("t/T_0", "", xticks=[0, 1, 2, 3, 4], yticks=[-1.5, -1, -0.5, 0, 0.5, 1, 1.5],
+    g.axes("t/T_0", "x", xticks=[0, 1, 2, 3, 4], yticks=[-1.5, -1, -0.5, 0, 0.5, 1, 1.5],
            yticklabels=["", "-1", "", "0", "", "1", ""], grid=False, xat=-1.8)
     for c, fr in ((a, f), (b, g)):
         c.path([fr(-0.2, 0.0), fr(4.0, 0.0)], color="muted", width=style.GRID)

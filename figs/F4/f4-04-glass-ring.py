@@ -52,15 +52,15 @@ ALT = ("(a) A band around the time axis that is widest at the tap, about 1.7 eac
 @figure("f4-04-glass-ring", size=(FULL, 1.8), panels=3, share=False, alt=ALT)
 def glass_ring(a, b, c):
     f = ph.Frame(a, (0, 1), (-2, 2), box=(0, 0, 1.9, 1.5))
-    f.axes("t", "", xunit="s", xticks=[0, 0.5, 1], yticks=[-2, -1, 0, 1, 2], grid=False, xat=-2)
-    a.region([f(t, y) for t, y in zip(TB, HI, strict=True)] + [f(t, y) for t, y in zip(TB[::-1], LO[::-1], strict=True)],
-             color="accent", k=0.75)
+    f.axes("t", "\\text{signal}", xunit="s", xticks=[0, 0.5, 1], yticks=[-2, -1, 0, 1, 2], grid=False, xat=-2)
+    band = [f(t, y) for t, y in zip(TB, HI, strict=True)] + [f(t, y) for t, y in zip(TB[::-1], LO[::-1], strict=True)]
+    a.region(band, color="accent", k=0.75)
     f.curve((TB, HI), color="accent", width=style.VECTOR)
     f.curve((TB, LO), color="accent", width=style.VECTOR)
     a.caption = "one second"
 
     g = ph.Frame(b, (0, 10), (-2, 2), box=(0, 0, 1.9, 1.5))
-    g.axes("t", "", xunit="ms", xticks=[0, 5, 10], yticks=[-2, -1, 0, 1, 2], grid=False, xat=-2)
+    g.axes("t", "\\text{signal}", xunit="ms", xticks=[0, 5, 10], yticks=[-2, -1, 0, 1, 2], grid=False, xat=-2)
     b.path([g(0, 0.0), g(10, 0.0)], color="muted", width=style.GRID)
     g.curve((TF * 1000, FINE), color="accent", width=style.VECTOR)
     b.caption = "the first \\qty{10}{ms}"

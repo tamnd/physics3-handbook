@@ -37,7 +37,7 @@ ALT = ("(a) Pairs of narrow spikes, one up at plus half the spacing and one down
 @figure("f4-04-dipole", size=(FULL, 1.9), panels=2, share=False, alt=ALT)
 def dipole(a, b):
     f = ph.Frame(a, (-0.5, 0.5), (-110, 110), box=(0, 0, 2.3, 1.6))
-    f.axes("x", "", xticks=[-0.4, -0.2, 0, 0.2, 0.4], xticklabels=["-0.4", "", "0", "", "0.4"],
+    f.axes("x", "\\rho", xticks=[-0.4, -0.2, 0, 0.2, 0.4], xticklabels=["-0.4", "", "0", "", "0.4"],
            yticks=[-100, -50, 0, 50, 100], grid=False, xat=-110)
     a.path([f(-0.5, 0.0), f(0.5, 0.0)], color="muted", width=style.GRID)
     for i, r in enumerate(PAIRS):

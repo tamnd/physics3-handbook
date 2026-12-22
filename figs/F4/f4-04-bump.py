@@ -59,7 +59,8 @@ ALT = ("(a) A smooth hump that is zero left of minus 0.5 and right of 1.5 and pe
 @figure("f4-04-bump", size=(FULL, 1.9), panels=2, share=False, alt=ALT)
 def bump_fig(a, b):
     f = ph.Frame(a, (-1, 2), (-1.2, 1.2), box=(0, 0, 2.3, 1.6))
-    f.axes("x", "", xticks=[-1, -0.5, 0, 0.5, 1, 1.5, 2], xticklabels=["-1", "", "0", "", "1", "", "2"],
+    f.axes("x", "\\varphi,\\ \\varphi'", xticks=[-1, -0.5, 0, 0.5, 1, 1.5, 2],
+           xticklabels=["-1", "", "0", "", "1", "", "2"],
            yticks=[-1, 0, 1], grid=False, xat=-1.2)
     a.path([f(-1, 0.0), f(2, 0.0)], color="muted", width=style.GRID)
     a.path([f(0.0, -1.2), f(0.0, 1.2)], color="muted", width=style.GRID)
@@ -71,7 +72,8 @@ def bump_fig(a, b):
     a.caption = "a test function"
 
     g = ph.Frame(b, (-2, 0), (-0.6, 0.4), box=(0, 0, 2.3, 1.6))
-    g.axes("\\varepsilon", "", xticks=[-2, -1, 0], xticklabels=["0.01", "0.1", "1"],
+    g.axes("\\varepsilon", "\\langle T, \\varphi\\rangle", xticks=[-2, -1, 0],
+           xticklabels=["0.01", "0.1", "1"],
            yticks=[-0.6, -0.4, -0.2, 0, 0.2, 0.4], grid=False, xat=-0.6)
     b.path([g(-2, 0.0), g(0, 0.0)], color="muted", width=style.GRID)
     for y in (P0, -D0):
