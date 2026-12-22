@@ -1,0 +1,12 @@
+key: kao1966
+type: article
+authors: [K.C. Kao, G.A. Hockham]
+title: Dielectric-fibre surface waveguides for optical frequencies
+journal: Proceedings of the Institution of Electrical Engineers
+volume: 113
+number: 7
+year: 1966
+pages: "1151-1158"
+doi: 10.1049/piee.1966.0189
+open: false
+note: The paper that proposes a glass fibre with a cladding as a medium for optical communication. It finds that the high loss of the glass of the day comes from impurities and not from the glass itself, and sets a loss of about 20 dB/km as the goal for a useful fibre.

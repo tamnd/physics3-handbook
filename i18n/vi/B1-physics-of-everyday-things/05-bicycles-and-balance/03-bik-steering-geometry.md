@@ -1,7 +1,7 @@
 ---
 title: Hình học của bộ lái
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/03-bik-steering-geometry.md
-source_hash: "33c2a309"
+source_hash: "82ffb95e"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Khi rẽ đều, người đi xe không cần ghì tay lái chống lại mômen
 
 Khi khoảng vết âm, điểm tiếp xúc nằm trước trục lái. Xe nghiêng thì bánh trước quay ra khỏi phía nghiêng, và cú đẩy ngang làm bánh quay lệch khỏi hướng chuyển động. Trong các thí nghiệm năm 1970, Jones thấy người đi xe có thể giữ thăng bằng hầu hết mọi xe đạp bằng cách lái bằng tay. Nhưng ông không học được cách buông tay lái trên xe có khoảng vết âm [@meijaard2007; @jones1970]. Xe đạp chuẩn, với khoảng vết $\qty{80}{mm}$, tự chạy vững trong một khoảng tốc độ [@meijaard2007]. Dời trục lái của nó về sau cho tới khi khoảng vết âm, giữ nguyên mọi thứ khác, thì mô hình mất khoảng tốc độ này [@kooijman2011].
 
-Vậy có phải khoảng vết giữ cho xe đạp đứng được? Tự nó thì không. Năm 2011, Kooijman và các đồng nghiệp chế tạo một xe đạp có khoảng vết $\qty{-4}{mm}$. Cạnh mỗi bánh xe có thêm một bánh phụ quay ngược chiều, để triệt tiêu chuyển động quay của các bánh. Xe vẫn tự chạy vững khi được đẩy đi, nhờ cách phân bố khối lượng [@kooijman2011]. Vậy khoảng vết có giúp, nhưng nó phối hợp với khối lượng phần đầu xe và các chi tiết thiết kế khác. Một mục sau của chương sẽ bàn về chiếc xe này và các tốc độ mà xe đạp tự chạy vững.
+Vậy có phải khoảng vết giữ cho xe đạp đứng được? Tự nó thì không. Năm 2011, Kooijman và các đồng nghiệp chế tạo một xe đạp có khoảng vết $\qty{-4}{mm}$. Cạnh mỗi bánh xe có thêm một bánh phụ quay ngược chiều, để triệt tiêu chuyển động quay của các bánh. Xe vẫn tự chạy vững khi được đẩy đi, nhờ cách phân bố khối lượng [@kooijman2011]. Vậy khoảng vết có giúp, nhưng nó phối hợp với khối lượng phần đầu xe và các chi tiết thiết kế khác. @sec:bik-self-stability bàn về chiếc xe này và các tốc độ mà xe đạp tự chạy vững.
 
 ::: check chk:bik-steering-geometry
 1. Xe đạp thành phố có góc cổ lái $70°$, độ lệch phuộc $\qty{50}{mm}$ và bánh xe bán kính $\qty{0.34}{m}$. Hãy tìm khoảng vết.

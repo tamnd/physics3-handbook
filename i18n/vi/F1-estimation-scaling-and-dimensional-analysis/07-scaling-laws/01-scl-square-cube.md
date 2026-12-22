@@ -1,30 +1,30 @@
 ---
 title: Định luật bình phương-lập phương
 source: content/F1-estimation-scaling-and-dimensional-analysis/07-scaling-laws/01-scl-square-cube.md
-source_hash: "c9b03c55"
+source_hash: "103efd38"
 translator: agent:f1
 reviewed_by: ""
 ---
 
-Năm 1638 Galileo xuất bản cuốn *Hai khoa học mới* (*Two New Sciences*). Khoa học thứ nhất trong hai khoa học đó là sức bền của vật liệu. Trong Ngày thứ hai của cuốn sách, ông lập luận về cây cối và động vật. Tự nhiên không thể làm chúng có kích thước bất kì từ cùng một vật liệu và với cùng một hình dạng. Một động vật lớn cần những chiếc xương dày hơn theo tỉ lệ so với xương của một động vật nhỏ [@galilei1914]. Mục này cho quy tắc hình học nằm sau lập luận của ông.
+Vì sao không thể làm một cái cây hay một con ngựa lớn gấp đôi theo mọi chiều? Galileo đặt câu hỏi này năm 1638 trong cuốn *Hai khoa học mới* (*Two New Sciences*), mà khoa học thứ nhất là sức bền vật liệu. Ở Ngày thứ hai, ông lập luận rằng tự nhiên không thể làm cây cối hay động vật to bao nhiêu cũng được từ cùng vật liệu và cùng hình dạng. Con vật lớn cần xương dày hơn theo tỉ lệ so với con vật nhỏ [@galilei1914]. Đằng sau lập luận ấy là một quy tắc hình học, và mục này trình bày quy tắc đó.
 
 ## Diện tích và thể tích
 
-Lấy một vật và làm cho mọi độ dài của nó lớn hơn cùng một hệ số $\lambda$, với các góc giữ nguyên. Sự thay đổi kích thước này là **tỉ lệ đẳng cự**: vật giữ nguyên hình dạng của nó. Một hình lập phương cạnh $s$ có diện tích $6s^{2}$ và thể tích $s^{3}$. Các hình lập phương cạnh 1, 2 và 3 có diện tích 6, 24 và 54, và thể tích 1, 8 và 27 (@fig:scl-cubes).
+Hãy làm mọi độ dài của một vật lớn lên cùng hệ số $\lambda$ mà giữ nguyên các góc. Vật vẫn giữ hình dạng, và cách đổi kích thước này gọi là **tỉ lệ đẳng cự**. Ta bắt đầu với hình lập phương vì tính toán dễ. Hình lập phương cạnh $s$ có diện tích $6s^{2}$ và thể tích $s^{3}$. Thế nên các hình lập phương cạnh 1, 2 và 3 có diện tích 6, 24 và 54, còn thể tích là 1, 8 và 27 (@fig:scl-cubes).
 
 ::: figure fig:scl-cubes {fig=f1-07-cubes width=1 interactive=scl-square-cube}
 Các hình lập phương cạnh 1, 2 và 3, mỗi hình làm từ các hình lập phương cạnh 1. Dưới mỗi hình lập phương: diện tích, thể tích và diện tích chia cho thể tích của nó.
 :::
 
-Điều này đúng cho mọi hình dạng, không chỉ cho các hình lập phương. Cắt vật thành các hình lập phương nhỏ. Với tỉ lệ đẳng cự, mỗi hình lập phương nhỏ trở thành một hình lập phương lớn hơn $\lambda$ lần. Vậy mỗi phần của bề mặt tăng $\lambda^{2}$ lần và mỗi phần của thể tích tăng $\lambda^{3}$ lần. Với một vật có kích thước $L$ và một hình dạng cố định, diện tích $A$ và thể tích $V$ của nó tuân theo **định luật bình phương-lập phương**:
+Điều này chỉ đúng với hình lập phương thôi sao? Không. Hãy cắt một vật bất kì thành những hình lập phương nhỏ rồi phóng to vật. Mỗi hình lập phương nhỏ thành hình lập phương lớn hơn $\lambda$ lần. Vậy mỗi mẩu bề mặt tăng $\lambda^{2}$ lần, còn mỗi mẩu thể tích tăng $\lambda^{3}$ lần. Với vật kích thước $L$ có hình dạng cố định, ta được **định luật bình phương-lập phương** cho diện tích $A$ và thể tích $V$:
 $$ A \propto L^{2} , \qquad V \propto L^{3} , \qquad \frac{A}{V} \propto \frac{1}{L} . $$ {#eq:scl-square-cube}
-Kích thước $L$ có thể là bất kì độ dài nào của vật, như chiều cao hay chiều rộng của nó. Lí do là với tỉ lệ đẳng cự mọi độ dài thay đổi cùng một hệ số. Định luật có hai điều kiện. Hình dạng giữ nguyên, và diện tích và thể tích là của một vật, không phải của một vật lớn lên bằng các phần mới. Với một vật làm từ một vật liệu, khối lượng $M$ và trọng lượng $Mg$ tăng theo $V$, nên $L \propto M^{1/3}$ và $A \propto M^{2/3}$.
+Có thể lấy $L$ là bất kì độ dài nào của vật, chiều cao hay chiều rộng đều được, vì mọi độ dài đổi cùng một hệ số. Định luật đúng khi hình dạng giữ nguyên. Nó áp dụng cho diện tích và thể tích của một vật, chứ không cho vật lớn lên nhờ thêm phần mới. Nếu vật làm từ một vật liệu thì khối lượng $M$ và trọng lượng $Mg$ tăng theo $V$. Khi đó $L \propto M^{1/3}$ và $A \propto M^{2/3}$.
 
 ## Bề mặt chia cho thể tích
 
-Phần cuối của @eq:scl-square-cube là phần có nhiều hệ quả nhất. Một vật nhỏ có nhiều bề mặt so với thể tích của nó, và một vật lớn có ít. Nhiều quá trình đi qua một bề mặt nhưng tác dụng lên một thể tích. Nhiệt rời một vật qua da của nó, thức ăn và ôxi vào một tế bào qua màng của nó, và không khí đẩy lên bề mặt của một vật đang rơi. Với mỗi quá trình, tỉ số $A/V$ quyết định quá trình nhanh đến đâu cho mỗi đơn vị thể tích.
+Trong ba phần của @eq:scl-square-cube, phần cuối có nhiều hệ quả nhất. Vật nhỏ có nhiều bề mặt so với thể tích, còn vật lớn thì có ít. Điều đó quan trọng vì nhiều quá trình đi qua bề mặt nhưng tác dụng lên thể tích. Nhiệt thoát ra qua da, thức ăn và ôxi vào tế bào qua màng, còn không khí đẩy lên bề mặt vật đang rơi. Trong mỗi trường hợp, tỉ số $A/V$ quyết định quá trình nhanh đến đâu trên mỗi đơn vị thể tích.
 
-@fig:scl-sv cho $A/V$ của một hình lập phương theo cạnh của nó, từ kích thước của một vi khuẩn đến kích thước của một con cá voi. Đường thẳng có độ dốc $-1$ trên các trục logarit. Giữa vi khuẩn và cá voi, $A/V$ thay đổi hơn $10^{7}$ lần.
+Hiệu ứng này lớn cỡ nào? @fig:scl-sv vẽ $A/V$ của hình lập phương theo cạnh, từ cỡ vi khuẩn đến cỡ cá voi. Trên các trục logarit, đường thẳng có độ dốc $-1$, và giữa hai đầu $A/V$ thay đổi hơn $10^{7}$ lần.
 
 ::: figure fig:scl-sv {fig=f1-07-sv width=1}
 Diện tích chia cho thể tích của một hình lập phương theo cạnh của nó, trên các trục logarit. Các dấu nằm ở kích thước của bốn vật trên thang Reynolds của Chương 6.
@@ -42,13 +42,13 @@ Một cốc nước cần 1 lít đá. Bạn có thể dùng một viên đá l�
 
 ## Một số mũ tỉ lệ
 
-Khi một đại lượng $Y$ của một vật thay đổi theo kích thước của nó như một lũy thừa,
+Diện tích và thể tích là hai trường hợp của một quy luật chung. Khi đại lượng $Y$ của vật thay đổi theo kích thước dưới dạng lũy thừa,
 $$ Y \propto L^{\alpha} , $$ {#eq:scl-exponent}
-lũy thừa $\alpha$ là **số mũ tỉ lệ** của $Y$ theo $L$. Với tỉ lệ đẳng cự, diện tích có $\alpha = 2$, thể tích và khối lượng có $\alpha = 3$, và $A/V$ có $\alpha = -1$. Từ hai vật có kích thước $L_1$ và $L_2$, số mũ là
+thì lũy thừa $\alpha$ là **số mũ tỉ lệ** của $Y$ theo $L$. Với tỉ lệ đẳng cự, diện tích có $\alpha = 2$, thể tích và khối lượng có $\alpha = 3$, còn $A/V$ có $\alpha = -1$. Chỉ cần hai vật có kích thước $L_1$ và $L_2$ là tìm được nó:
 $$ \alpha = \frac{\log(Y_2/Y_1)}{\log(L_2/L_1)} . $$ {#eq:scl-exponent-two}
-Từ nhiều vật, $\alpha$ là độ dốc của đường thẳng của $\log Y$ theo $\log L$, tìm bằng bình phương tối thiểu như ở Chương 4. Một số mũ theo khối lượng bằng một phần ba số mũ theo độ dài, vì $L \propto M^{1/3}$. Vậy diện tích có số mũ $\frac{2}{3}$ theo khối lượng.
+Khi có nhiều vật, $\alpha$ là độ dốc của đường thẳng $\log Y$ theo $\log L$, tìm bằng bình phương tối thiểu như ở Chương 4. Vì $L \propto M^{1/3}$ nên số mũ theo khối lượng bằng một phần ba số mũ theo độ dài. Vậy diện tích có số mũ $\frac{2}{3}$ theo khối lượng.
 
-Các vật thật ít khi giữ hình dạng của chúng trên một khoảng kích thước lớn. Khi đó số mũ đo được khác số mũ của tỉ lệ đẳng cự, và hiệu của chúng cho thấy hình dạng thay đổi như thế nào. Chương 8 xét trường hợp này cho các động vật.
+Vật thật ít khi giữ được hình dạng trên một khoảng kích thước lớn. Khi đó số mũ đo được khác với số mũ của tỉ lệ đẳng cự, và độ chênh cho biết hình dạng thay đổi ra sao. Chương 8 lần theo manh mối này ở động vật.
 
 ::: check chk:scl-square-cube
 1. Một mô hình của một bức tượng nhỏ hơn bức tượng 5 lần theo mỗi độ dài. Mô hình cần 0,20 lít sơn. Bức tượng cần bao nhiêu sơn?

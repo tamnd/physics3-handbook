@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/05-bicycles-and-balance/exercises.md
-source_hash: "465a0931"
+source_hash: "76ce3201"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,4 +88,44 @@ Xe đạp đường trường ở @ex:bik-trail đâm vào tường. Phuộc b�
 
 ::: figure fig:bik-exr-fork {fig=b1-05-exr-fork width=0.85}
 Đầu trước xe đạp đường trường nhìn từ bên cạnh, mũi xe quay sang phải. (a) Phuộc thẳng giữ trục bánh cách trục lái một độ lệch $\qty{45}{mm}$. (b) Sau va chạm, phuộc cong chỉ giữ trục bánh cách $\qty{30}{mm}$. Điểm tiếp xúc giờ lùi xa hơn về phía sau chỗ trục lái gặp mặt đất. Hình không theo tỉ lệ: góc cổ lái vẽ nhỏ hơn, còn độ lệch vẽ lớn hơn.
+:::
+
+## Tự ổn định
+
+::: exercise exr:bik-weave-6 (Dao động lắc ở 6 m/s) {level=1 kind=computation}
+Ở $\qty{6.0}{m/s}$, dao động lắc của xe đạp chuẩn có các giá trị riêng $-1{,}526 \pm 5{,}877i$ tính bằng $\unit{s^{-1}}$ [@meijaard2007]. (a) Tìm thời gian của một lần lắc và quãng đường xe lăn được trong thời gian đó. (b) Sau bao lâu biên độ lắc giảm còn một phần mười? (c) Ở $\qty{7.0}{m/s}$, giá trị riêng lật nghiêng là $\qty{0.103}{s^{-1}}$. Sau bao lâu một góc nghiêng nhỏ tăng gấp đôi? So với xe đạp đứng yên có $h = \qty{1.1}{m}$, mà góc nghiêng tăng gấp đôi sau $T_\mathrm{f}\operatorname{arcosh} 2$ (@eq:bik-fall-time).
+:::
+
+::: exercise exr:bik-still-eigen (Xe đạp chuẩn khi đứng yên) {level=2 kind=derivation}
+Khi đứng yên, xe đạp chuẩn có giá trị riêng $\qty{3.13}{s^{-1}}$ với chuyển động chủ yếu là nghiêng. (a) Thay $\phi = \phi_0 e^{\lambda t}$ vào phương trình của cú đổ, @eq:bik-fall, và chứng tỏ $\lambda = \pm 1/T_\mathrm{f} = \pm\sqrt{\const{g}/h}$. (b) Với $h$ bằng bao nhiêu thì $\lambda = \qty{3.13}{s^{-1}}$? (c) Các khối lượng trong bảng ở @sec:bik-self-stability đặt khối tâm của cả xe ở độ cao $\qty{0.861}{m}$. Tìm $\sqrt{\const{g}/h}$ với độ cao này. Nêu hai lí do khiến giá trị riêng của xe đạp chuẩn nhỏ hơn.
+:::
+
+::: exercise exr:bik-gyro-child (Con quay hồi chuyển của bánh xe nhỏ) {level=2 kind=estimation}
+Xe đạp trẻ em có bánh trước bán kính $\qty{0.20}{m}$ và khối lượng $\qty{0.8}{kg}$, phần lớn dồn gần vành. Em bé đi ở $\qty{3}{m/s}$. Tất cả đều là giá trị mô hình. (a) Ước tính mômen quán tính của bánh xe quanh trục và mômen động lượng riêng của nó. (b) Tìm mômen $L\dot\phi$ xoay bánh xe vào chiều nghiêng khi tốc độ nghiêng là $\qty{0.2}{rad/s}$. So với $\qty{0.8}{N m}$ của xe đạp chuẩn ở $\qty{5}{m/s}$ trong @sec:bik-self-stability. (c) Trẻ em vẫn học đi được những chiếc xe như vậy. Điều đó cho biết gì về vai trò của con quay hồi chuyển?
+:::
+
+## Công suất và phanh
+
+::: exercise exr:bik-tuck (Đạp xe khom người) {level=1 kind=computation}
+Người đi xe mô hình ở @sec:bik-power-and-braking đạp với $\qty{200}{W}$ trên đường bằng, không có gió. Khi khom người, $C_\mathrm{D}A$ giảm từ $\qty{0.40}{m^2}$ xuống $\qty{0.30}{m^2}$, một giá trị mô hình. (a) Kiểm tra rằng ở tư thế ngồi thẳng, $\qty{31.8}{km/h}$ cần $\qty{200}{W}$. (b) Tìm tốc độ khi khom người bằng cách thử các tốc độ trong @eq:bik-power. (c) Khom người làm tốc độ tăng bao nhiêu phần trăm?
+:::
+
+::: exercise exr:bik-hill (Leo dốc) {level=1 kind=computation}
+Người đi xe mô hình leo một con dốc cao thêm $\qty{4}{m}$ sau mỗi $\qty{100}{m}$ dọc đường, ở $\qty{15}{km/h}$, không có gió. (a) Tìm phần trọng lực hướng xuống dốc. (b) Tìm công suất, với lực cản lăn và lực cản không khí ở @sec:bik-power-and-braking. Lấy lực cản lăn như trên đường bằng. (c) Bao nhiêu phần công suất dùng để nâng người và xe lên?
+:::
+
+::: exercise exr:bik-headwind (Đi và về trong gió) {level=2 kind=computation}
+Lực cản ở @eq:drag-quadratic phụ thuộc vào tốc độ của người đi xe so với không khí. Người đi xe mô hình đạp ở $\qty{25}{km/h}$ trên đường bằng, lượt đi ngược gió $\qty{15}{km/h}$ và lượt về xuôi gió. (a) Tìm công suất ở lượt đi và lượt về. (b) Hai lượt mất cùng thời gian. Tìm công suất trung bình và so với $\qty{107.6}{W}$ của @ex:bik-power-25 khi không có gió. (c) Vì sao gió lấy đi ở lượt đi nhiều hơn phần nó trả lại ở lượt về?
+:::
+
+::: exercise exr:bik-rear-brake (Phanh sau) {level=2 kind=derivation}
+Xe đạp mô hình ở @ex:bik-brake-limit chỉ phanh bằng phanh sau, trên đường có $\mu_s = 0{,}8$. (a) Lực ma sát lên lốp sau lớn nhất bằng $\mu_s F_\mathrm{N,R}$. Dùng @eq:bik-rear-load để chứng tỏ gia tốc hãm lớn nhất là
+$$ a = \frac{\mu_s\const{g}b}{w + \mu_s h} . $$
+(b) Tìm $a$ và so với $a_\mathrm{max}$ của phanh trước. (c) Người đi xe phanh gấp bằng phanh sau. Vì sao xe hãm càng mạnh thì bánh sau càng dễ trượt?
+:::
+
+## Bài thực hành
+
+::: exercise exr:bik-lab-weave (Tốc độ lắc từ bài thực hành) {level=2 kind=data}
+Dùng bản ghi mẫu ở @lab:bik-riderless. (a) Dao động lắc lớn dần với $\sigma = \qty{0.673}{s^{-1}}$ ở $\qty{3.79}{m/s}$ và tắt dần với $\sigma = \qty{-0.641}{s^{-1}}$ ở $\qty{4.86}{m/s}$. Kẻ đường thẳng qua hai điểm này và tìm tốc độ tại đó $\sigma = 0$. So với $v_\mathrm{w} = \qty{4.29}{m/s}$. (b) Làm lại với các tốc độ lúc thả, $\qty{4.0}{m/s}$ và $\qty{5.0}{m/s}$. Vì sao ước tính này kém hơn? (c) Lượt đẩy ở $\qty{5.0}{m/s}$ chậm dần với $\qty{0.10}{m/s^2}$. Xe lăn bao xa trước khi tốc độ giảm tới $v_\mathrm{w}$? Kết quả có khớp với bản ghi không?
 :::

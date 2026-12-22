@@ -15,7 +15,7 @@ Trang giấy và tấm gương chỉ khác nhau ở độ nhẵn. Bề mặt nh�
 Vậy ta cần quy tắc cho một mặt nhẵn. Quy tắc này dùng ba đường: tia tới, tia phản xạ, và pháp tuyến của bề mặt tại điểm tia sáng gặp nó. Ta đo các góc từ pháp tuyến, không phải từ bề mặt.
 
 ::: definition def:rfr-law-of-reflection (Định luật phản xạ)
-Theo **định luật phản xạ ánh sáng**, tia phản xạ nằm trong mặt phẳng chứa tia tới và pháp tuyến, ở phía bên kia pháp tuyến. Góc phản xạ bằng góc tới,
+Theo **định luật phản xạ ánh sáng**, tia phản xạ nằm trong mặt phẳng chứa tia tới và pháp tuyến. Nó ở phía bên kia pháp tuyến. Góc phản xạ bằng góc tới,
 $$ \theta_\mathrm{r} = \theta_\mathrm{i} . $$ {#eq:rfr-reflection}
 :::
 
