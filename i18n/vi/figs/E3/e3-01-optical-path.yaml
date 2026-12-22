@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-01-optical-path.py in Vietnamese.
+'glass, 1.0 mm': 'thủy tinh, 1,0 mm'
+'air': 'không khí'
+'$n = 1.517$': '$n = 1{,}517$'
+'$1.72\ \mathrm{ps}$': '$1{,}72\ \mathrm{ps}$'
+'Two horizontal beams, one above the other. In the lower one sits a glass plate 1.0 millimetre long, with n equal to 1.517. Two short pulses, drawn faint, start together at the left. Later, the upper pulse, which went through air, is near the right end; the lower pulse, which went through the plate, is behind it by 0.517 millimetres, a delay of 1.72 picoseconds.': 'Hai chùm tia nằm ngang, chùm này trên chùm kia. Trong chùm dưới có một tấm thủy tinh dài 1,0 milimét, với n bằng 1,517. Hai xung ngắn, vẽ mờ, cùng xuất phát ở bên trái. Sau đó, xung trên, đi qua không khí, ở gần đầu bên phải; xung dưới, đi qua tấm thủy tinh, ở sau nó 0,517 milimét, một độ trễ 1,72 picô giây.'

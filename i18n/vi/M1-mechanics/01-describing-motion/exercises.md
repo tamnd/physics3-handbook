@@ -19,7 +19,7 @@ Một ô tô chạy với tốc độ \qty{50}{km/h} trên đường ướt. Ng�
 :::
 
 ::: exercise exr:integrate-6t (Từ gia tốc đến vị trí) {level=1 kind=derivation}
-Một hạt có gia tốc $a = 6t$, với $a$ tính bằng $\mathrm{m/s^2}$ và $t$ tính bằng giây. Tại $t = 0$ hạt ở $x = 0$ với $v = -\qty{3}{m/s}$. Tìm $v(t)$ và $x(t)$. Hạt đổi chiều chuyển động khi nào và ở đâu?
+Một chất điểm có gia tốc $a = 6t$, với $a$ tính bằng $\mathrm{m/s^2}$ và $t$ tính bằng giây. Tại $t = 0$ chất điểm ở $x = 0$ với $v = -\qty{3}{m/s}$. Tìm $v(t)$ và $x(t)$. Chất điểm đổi chiều chuyển động khi nào và ở đâu?
 :::
 
 ::: exercise exr:dimensions (Công thức nào có thể đúng?) {level=1 kind=derivation}
@@ -66,12 +66,12 @@ Một người bạn cầm đầu trên của một cây thước, vạch số 0
 Cây thước rơi dùng để đo thời gian phản ứng. Lúc đầu vạch số 0 nằm giữa ngón cái và ngón trỏ, và thước rơi được một đoạn $d$ trước khi các ngón tay khép lại.
 :::
 
-::: exercise exr:central-difference-exact (Khi nào hiệu trung tâm cho kết quả đúng) {level=2 kind=derivation}
-Cho $x(t) = x_0 + v_0 t + \tfrac12 a t^2$. Chứng tỏ rằng hiệu trung tâm $[x(t + \Delta t) - x(t - \Delta t)]/(2\,\Delta t)$ bằng $v(t)$ với mọi $\Delta t$, và hiệu tiến $[x(t + \Delta t) - x(t)]/\Delta t$ lớn hơn $v(t)$ một lượng $\tfrac12 a\,\Delta t$. Hiệu tiến cho đúng vận tốc tại thời điểm nào?
+::: exercise exr:central-difference-exact (Khi nào sai phân trung tâm cho kết quả đúng) {level=2 kind=derivation}
+Cho $x(t) = x_0 + v_0 t + \tfrac12 a t^2$. Chứng tỏ rằng sai phân trung tâm $[x(t + \Delta t) - x(t - \Delta t)]/(2\,\Delta t)$ bằng $v(t)$ với mọi $\Delta t$, và sai phân tiến $[x(t + \Delta t) - x(t)]/\Delta t$ lớn hơn $v(t)$ một lượng $\tfrac12 a\,\Delta t$. Sai phân tiến cho đúng vận tốc tại thời điểm nào?
 :::
 
 ::: exercise exr:galileo-odd (Các số lẻ của Galileo) {level=2 kind=data}
-Trên một trang ghi chép, tờ 107v, Galileo ghi lại quãng đường mà một quả cầu lăn xuống một mặt dốc từ trạng thái nghỉ đi được trong tám khoảng thời gian bằng nhau. Các quãng đường tính từ điểm xuất phát, theo đơn vị riêng của ông là punto, là 33, 130, 298, 526, 824, 1192, 1620 và 2104 [@drake1978]. (a) Tìm quãng đường đi được trong từng khoảng và chia cho quãng đường của khoảng đầu tiên. Bạn được những số nào? (b) Chia mỗi quãng đường tính từ điểm xuất phát cho $n^2$, với $n$ là số khoảng thời gian. (c) Các số liệu này ủng hộ quy luật chuyển động nào?
+Trên một trang ghi chép, tờ 107v, Galileo ghi lại các quãng đường của một quả cầu lăn từ trạng thái nghỉ xuống một mặt dốc, trong tám khoảng thời gian bằng nhau. Các quãng đường tính từ điểm xuất phát, theo đơn vị riêng của ông là punto, là 33, 130, 298, 526, 824, 1192, 1620 và 2104 [@drake1978]. (a) Tìm quãng đường đi được trong từng khoảng và chia cho quãng đường của khoảng đầu tiên. Bạn được những số nào? (b) Chia mỗi quãng đường tính từ điểm xuất phát cho $n^2$, với $n$ là số khoảng thời gian. (c) Các số liệu này ủng hộ quy luật chuyển động nào?
 :::
 
 ::: exercise exr:trapezoid-program (Tích phân một bản ghi bằng Go) {level=2 kind=computation}
@@ -97,11 +97,11 @@ Một hòn đá rơi từ trạng thái nghỉ qua độ cao $h$ và đạt tố
 :::
 
 ::: exercise exr:best-step (Bước tốt nhất cho một đạo hàm) {level=3 kind=computation}
-Một xe lăn chuyển động theo $x(t) = A \sin \omega t$, với $A = \qty{0.10}{m}$ và $\omega = 2\pi\ \mathrm{rad/s}$. Một video cho vị trí của xe ở 240 khung hình mỗi giây với sai số ngẫu nhiên \qty{1}{mm}. Bạn tìm vận tốc bằng hiệu trung tâm với bước $\pm m$ khung hình. (a) Viết một chương trình Go tìm sai số căn quân phương của vận tốc với $m = 1, 2, \dots, 40$, trong một chu kì. (b) Tìm $m$ tốt nhất. (c) Giải thích kết quả: một phần của sai số tăng theo bước và một phần giảm.
+Một xe lăn chuyển động theo $x(t) = A \sin \omega t$, với $A = \qty{0.10}{m}$ và $\omega = 2\pi\ \mathrm{rad/s}$. Một video cho vị trí của xe ở 240 khung hình mỗi giây với sai số ngẫu nhiên \qty{1}{mm}. Bạn tìm vận tốc bằng sai phân trung tâm với bước $\pm m$ khung hình. (a) Viết một chương trình Go tìm sai số căn quân phương của vận tốc với $m = 1, 2, \dots, 40$, trong một chu kì. (b) Tìm $m$ tốt nhất. (c) Giải thích kết quả: một phần của sai số tăng theo bước và một phần giảm.
 :::
 
 ::: exercise exr:window (Quả bóng đi qua cửa sổ) {level=3 kind=context}
-Một quả bóng được ném thẳng đứng lên trên và đi qua một cửa sổ cao \qty{1.5}{m} trong \qty{0.20}{s} trên đường đi lên, như trên @fig:exr-window. Quả bóng lên cao hơn mép trên của cửa sổ bao nhiêu?
+Một quả bóng được ném thẳng đứng lên trên và đi qua một cửa sổ cao \qty{1.5}{m} trong \qty{0.20}{s} trên đường đi lên, như trên @fig:exr-window. Điểm cao nhất mà quả bóng đạt tới cao hơn mép trên của cửa sổ bao nhiêu?
 :::
 
 ::: figure fig:exr-window {fig=m1-01-exr-window width=0.45}

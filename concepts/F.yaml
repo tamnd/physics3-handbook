@@ -147,7 +147,8 @@
 - id: square-cube-law
   term:
     en: square-cube law
-  home: F1/07-scaling-laws
+    vi: định luật bình phương-lập phương
+  home: F1/07-scaling-laws/01-scl-square-cube
   prerequisites: [dimension]
 - id: scaling-exponent
   term:
@@ -155,12 +156,13 @@
     vi: số mũ tỉ lệ
   forms:
     en: [scaling exponents]
-  home: F1/07-scaling-laws
+  home: F1/07-scaling-laws/01-scl-square-cube
   prerequisites: [dimensional-analysis]
 - id: isometric-scaling
   term:
     en: isometric scaling
-  home: F1/07-scaling-laws
+    vi: tỉ lệ đẳng cự
+  home: F1/07-scaling-laws/01-scl-square-cube
   prerequisites: [scaling-exponent]
 - id: allometric-scaling
   term:

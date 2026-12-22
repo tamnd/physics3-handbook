@@ -8,6 +8,7 @@ This file gives how Physics 3.0 is written in English and Vietnamese. English is
 - **Structure is shared, prose is translated.** Labels, numbers, math, units, figures, citations, problem levels, the concept graph and the Lean ties are the same in both languages.
 - **A translation is never silently out of date.** Each translated file records the English file and its hash. The toolchain knows which files are current, stale or missing.
 - **One term for each concept.** The glossary fixes one Vietnamese term for each physics term (section 4).
+- **The translation reads as if a teacher of that language wrote it.** Translate the meaning of a paragraph, not its words one by one. In Vietnamese, leave out "một" where English only needs its article, and leave out "của nó" where the owner is plain. Use the connecting words of the language ("nên", "thì", "mà", "còn", "nhờ"). Read the text aloud without the English beside it. [writing.md](writing.md), section 1.1, holds for both languages.
 - **Each language has its own style guide** in the spirit of [writing.md](writing.md): short sentences, one term for each concept, no filler.
 
 ## 2. Languages and their tags

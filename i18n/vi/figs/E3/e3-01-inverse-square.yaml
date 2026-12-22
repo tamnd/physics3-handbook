@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-01-inverse-square.py in Vietnamese.
+'lamp': 'đèn'
+'(a)~the inverse square': '(a)~định luật nghịch đảo bình phương'
+'(b)~the cosine law': '(b)~định luật cosin'
+'(a) A small lamp at the left sends a cone of light to the right. At the distance r the cone passes through a small square of area A; at twice the distance it fills a square of area 4 A. (b) A parallel beam of width w comes from the left and falls on a tilted surface, whose normal makes the angle theta with the beam. On the surface the beam covers the length w over cos theta.': '(a) Một đèn nhỏ ở bên trái chiếu một hình nón ánh sáng sang phải. Tại khoảng cách r hình nón đi qua một hình vuông nhỏ có diện tích A; tại khoảng cách gấp đôi nó phủ kín một hình vuông có diện tích 4 A. (b) Một chùm tia song song có độ rộng w đi tới từ bên trái và rơi trên một mặt nghiêng, pháp tuyến của mặt này hợp với chùm tia góc theta. Trên mặt đó chùm tia phủ một độ dài w chia cos theta.'
