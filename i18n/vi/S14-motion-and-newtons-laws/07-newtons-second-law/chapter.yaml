@@ -1,0 +1,11 @@
+title: Định luật 2 Newton
+budget: 38
+concepts: [newtons-second-law-s14, newton-unit-s14, mass-s14]
+figures: [s14-07-opening, s14-07-predict, s14-07-class-setup, s14-07-one-run, s14-07-a-against-f, s14-07-a-against-m, s14-07-cart, s14-07-law-picture, s14-07-newton, s14-07-law-car, s14-07-balance-push, s14-07-slammd, s14-07-method, s14-07-car, s14-07-bolt-speed, s14-07-skater, s14-07-sled-pull, s14-07-force-graph, s14-07-push-stops, s14-07-push-area, s14-07-lab-setup, s14-07-lab-trace, s14-07-lab-fit, s14-07-mis-kick, s14-07-exr-two-carts, s14-07-exr-sailboard, s14-07-exr-cyclist, s14-07-exr-crane, s14-07-exr-step-push, s14-07-exr-trolley]
+sims: []
+data: [berlin-2009-100m]
+sources: [newton1999, bipm2019, touboul2022, nlsp2026, graubner2011, staacks2018, clement1982, halloun1985, hestenes1992, sokoloff1997, feynman1963, ling2016]
+source: content/S14-motion-and-newtons-laws/07-newtons-second-law/chapter.yaml
+source_hash: "0ef4753c"
+translator: agent
+reviewed_by: ""

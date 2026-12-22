@@ -334,7 +334,7 @@
   term:
     en: "Newton's second law"
     vi: định luật 2 Newton
-  home: S14/07-newtons-second-law
+  home: S14/07-newtons-second-law/02-snd-law
   prerequisites: [net-force-s14, acceleration-s14]
 - id: newton-unit-s14
   term:
@@ -342,7 +342,7 @@
     vi: niutơn
   forms:
     en: [newtons]
-  home: S14/07-newtons-second-law
+  home: S14/07-newtons-second-law/02-snd-law
   prerequisites: [newtons-second-law-s14]
 - id: mass-s14
   term:
@@ -350,7 +350,7 @@
     vi: khối lượng
   forms:
     en: [masses]
-  home: S14/07-newtons-second-law
+  home: S14/07-newtons-second-law/03-snd-mass
   prerequisites: [newtons-second-law-s14, inertia-s14]
 - id: interaction
   term:
