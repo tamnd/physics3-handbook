@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="116.27pt" height="116.9pt" viewBox="0 0 116.27 116.9">
 <!-- figure m2-12-exr-three-phasors from figs/M2/m2-12-exr-three-phasors.py, function three; fig:itf-exr-three-phasors -->
-<metadata id="m3-figure">{"name": "m2-12-exr-three-phasors", "source": "figs/M2/m2-12-exr-three-phasors.py", "function": "three", "labels": ["fig:itf-exr-three-phasors"], "sha256": "29e8f0e6b5a2999012ebeed820f402001e4c6ff2adb8610d30a2b04b0f75abc3", "alt": "Three arrows of the same length placed head to tail. The first points to the right; the second is turned counterclockwise by an angle marked phi; the third is turned by phi again. A red arrow, the sum, goes from the tail of the first to the head of the third."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-exr-three-phasors", "source": "figs/M2/m2-12-exr-three-phasors.py", "function": "three", "labels": ["fig:itf-exr-three-phasors"], "sha256": "29e8f0e6b5a2999012ebeed820f402001e4c6ff2adb8610d30a2b04b0f75abc3", "sidecar": "d4fba8202c8f7d6331805226965930e7738087b0443a60a8fb52904c1ba07198", "alt": "Three arrows of the same length placed head to tail. The first points to the right; the second is turned counterclockwise by an angle marked phi; the third is turned by phi again. A red arrow, the sum, goes from the tail of the first to the head of the third."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

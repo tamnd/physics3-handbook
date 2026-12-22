@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="148.21pt" height="138.23pt" viewBox="0 0 148.21 138.23">
 <!-- figure e1-05-exr-image-ball from figs/E1/e1-05-exr-image-ball.py, function exr_image_ball; fig:cap-exr-image-ball -->
-<metadata id="m3-figure">{"name": "e1-05-exr-image-ball", "source": "figs/E1/e1-05-exr-image-ball.py", "function": "exr_image_ball", "labels": ["fig:cap-exr-image-ball"], "sha256": "1ec477f3ab2eeb5197258e8efdb913e234abe423924b48433a2c7a30b0dc2674", "alt": "A large horizontal metal plate. A small charged ball q is at the distance a below it. The dashed image charge minus q is drawn the same distance a above the plate. The weight mg of the ball points down."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-exr-image-ball", "source": "figs/E1/e1-05-exr-image-ball.py", "function": "exr_image_ball", "labels": ["fig:cap-exr-image-ball"], "sha256": "1ec477f3ab2eeb5197258e8efdb913e234abe423924b48433a2c7a30b0dc2674", "sidecar": "92febc4d93983c5f5c181100c5f0791c398f6666886bfc145678918de7d5ed7f", "alt": "A large horizontal metal plate. A small charged ball q is at the distance a below it. The dashed image charge minus q is drawn the same distance a above the plate. The weight mg of the ball points down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.49pt" height="130.14pt" viewBox="0 0 376.49 130.14">
 <!-- figure m1-05-summary-momentum from figs/M1/m1-05-summary-momentum.py, function summary; fig:summary-momentum -->
-<metadata id="m3-figure">{"name": "m1-05-summary-momentum", "source": "figs/M1/m1-05-summary-momentum.py", "function": "summary", "labels": ["fig:summary-momentum"], "sha256": "ea81d9e8bedb35448a5978575d515c20f4f04c5b7d75cc62aed3fda482586bda", "alt": "Three panels. Left: a force pulse against time; its shaded area is the impulse J, equal to the change of momentum. Middle: the momentum arrows of two bodies before and after a collision; head to tail they give the same total momentum p_tot. Right: a shell bursts in flight; the pieces fly apart but their centre of mass stays on the dashed parabola."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-summary-momentum", "source": "figs/M1/m1-05-summary-momentum.py", "function": "summary", "labels": ["fig:summary-momentum"], "sha256": "ea81d9e8bedb35448a5978575d515c20f4f04c5b7d75cc62aed3fda482586bda", "sidecar": "09916117f09b442cf25b0fc8255183ab951f838296a83561b71fdccdad8d1209", "alt": "Three panels. Left: a force pulse against time; its shaded area is the impulse J, equal to the change of momentum. Middle: the momentum arrows of two bodies before and after a collision; head to tail they give the same total momentum p_tot. Right: a shell bursts in flight; the pieces fly apart but their centre of mass stays on the dashed parabola."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.4pt" height="153.55pt" viewBox="0 0 365.4 153.55">
 <!-- figure e1-01-drop46 from figs/E1/e1-01-drop46.py, function drop; fig:chg-drop46 -->
-<metadata id="m3-figure">{"name": "e1-01-drop46", "source": "figs/E1/e1-01-drop46.py", "function": "drop", "labels": ["fig:chg-drop46"], "sha256": "f9fa346e07f680f2eb9c695a5cb1f02ee1881d745efcd689bece229ff62a28ea", "alt": "Two plots from drop 46 of Millikan. On the left, the sum 1/tg plus 1/tF in inverse seconds is plotted against the whole number n from 5 to 20. The 19 points lie on a straight line through the origin. On the right, the same sum divided by n is plotted against n, with error bars. Fifteen of the 19 points lie within one error bar of a horizontal line at 0.00717 per second."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-drop46", "source": "figs/E1/e1-01-drop46.py", "function": "drop", "labels": ["fig:chg-drop46"], "sha256": "90c7bced6237232b14e9dd57730000fc77960ff47dadf53fb8aa282211ce7916", "sidecar": "97d095de40a7af487f65fd6e3b5d6f50d839ceb6301da959203f29538b5122af", "alt": "Two plots from drop 46 of Millikan. On the left, the sum 1/tg plus 1/tF in inverse seconds is plotted against the whole number n from 5 to 20. The 19 points lie on a straight line through the origin. On the right, the same sum divided by n is plotted against n, with error bars. Fifteen of the 19 points lie within one error bar of a horizontal line at 0.00717 per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

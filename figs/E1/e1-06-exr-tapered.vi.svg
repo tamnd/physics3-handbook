@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="193.24pt" height="118.73pt" viewBox="0 0 193.24 118.73">
 <!-- figure e1-06-exr-tapered from figs/E1/e1-06-exr-tapered.py, function tapered; fig:cur-exr-tapered -->
-<metadata id="m3-figure">{"name": "e1-06-exr-tapered", "source": "figs/E1/e1-06-exr-tapered.py", "function": "tapered", "labels": ["fig:cur-exr-tapered"], "sha256": "1c90c43d0d3f571171793812caff3d8b2f575dafd6d0140d6a76b66cd93f940d", "alt": "A rod lying along the page, narrow at the left end and wide at the right end. The radius at the left end is marked a and at the right end b. An arrow under the rod marks its length L. A thin slice of the rod, of thickness dx, is shaded at the distance x from the left end."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-exr-tapered", "source": "figs/E1/e1-06-exr-tapered.py", "function": "tapered", "labels": ["fig:cur-exr-tapered"], "sha256": "1c90c43d0d3f571171793812caff3d8b2f575dafd6d0140d6a76b66cd93f940d", "sidecar": "7006d7e81da5569b44ff6889269b186baf97fafd123159ff7e593ae71040e8a8", "alt": "A rod lying along the page, narrow at the left end and wide at the right end. The radius at the left end is marked a and at the right end b. An arrow under the rod marks its length L. A thin slice of the rod, of thickness dx, is shaded at the distance x from the left end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

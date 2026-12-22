@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.61pt" height="171.51pt" viewBox="0 0 367.61 171.51">
 <!-- figure m2-08-chain-string from figs/M2/m2-08-chain-string.py, function chain_string; fig:stw-chain-string -->
-<metadata id="m3-figure">{"name": "m2-08-chain-string", "source": "figs/M2/m2-08-chain-string.py", "function": "chain_string", "labels": ["fig:stw-chain-string"], "sha256": "07d9381a00d56584a41e73aa96d2ad8a1819975c969c855608e50ea22f9905e5", "alt": "Three rows for the first three modes. In each row a smooth sine curve is the mode of a string, and five beads sit exactly on the curve, joined by straight pieces of string. Beside each row are the two frequencies: for the string f_1, 2 f_1 and 3 f_1; for the chain 0.989 f_1, 1.91 f_1 and 2.70 f_1."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-chain-string", "source": "figs/M2/m2-08-chain-string.py", "function": "chain_string", "labels": ["fig:stw-chain-string"], "sha256": "07d9381a00d56584a41e73aa96d2ad8a1819975c969c855608e50ea22f9905e5", "sidecar": "8e4599a0a7108e9458c5b9436ece235be2f87d05f59c219a9bebe593ff11d2bd", "alt": "Three rows for the first three modes. In each row a smooth sine curve is the mode of a string, and five beads sit exactly on the curve, joined by straight pieces of string. Beside each row are the two frequencies: for the string f_1, 2 f_1 and 3 f_1; for the chain 0.989 f_1, 1.91 f_1 and 2.70 f_1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

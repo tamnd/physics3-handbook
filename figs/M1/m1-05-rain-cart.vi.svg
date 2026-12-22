@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.87pt" height="140.49pt" viewBox="0 0 372.87 140.49">
 <!-- figure m1-05-rain-cart from figs/M1/m1-05-rain-cart.py, function rain; fig:rain-cart -->
-<metadata id="m3-figure">{"name": "m1-05-rain-cart", "source": "figs/M1/m1-05-rain-cart.py", "function": "rain", "labels": ["fig:rain-cart"], "sha256": "36f28ec312156f30b9b65b87b9b08344e607a1eb2e5964d3223d5e730e6fdd71", "alt": "Left: an open cart of 2.0 kg rolls to the right at 0.50 m/s through rain that falls straight down. Right: its speed against time over 600 s. The speed falls along a smooth curve and reaches half, 0.25 m/s, after 200 s, when the cart holds 2.0 kg of water."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-rain-cart", "source": "figs/M1/m1-05-rain-cart.py", "function": "rain", "labels": ["fig:rain-cart"], "sha256": "36f28ec312156f30b9b65b87b9b08344e607a1eb2e5964d3223d5e730e6fdd71", "sidecar": "15d0de7e0e92d2f514fd322480106bfc3ea10f5aba79f02fb16d80eb23cecf84", "alt": "Left: an open cart of 2.0 kg rolls to the right at 0.50 m/s through rain that falls straight down. Right: its speed against time over 600 s. The speed falls along a smooth curve and reaches half, 0.25 m/s, after 200 s, when the cart holds 2.0 kg of water."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="128.76pt" height="138.54pt" viewBox="0 0 128.76 138.54">
 <!-- figure e1-04-exr-square from figs/E1/e1-04-exr-square.py, function square; fig:pot-exr-square -->
-<metadata id="m3-figure">{"name": "e1-04-exr-square", "source": "figs/E1/e1-04-exr-square.py", "function": "square", "labels": ["fig:pot-exr-square"], "sha256": "c013c15324700dbf4a8f1a8c4bded96fef75b2d445544f2cc1782df3398904c9", "alt": "A square with a positive charge plus q on each of its four corners, the side marked a, and the centre of the square marked O."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-exr-square", "source": "figs/E1/e1-04-exr-square.py", "function": "square", "labels": ["fig:pot-exr-square"], "sha256": "c013c15324700dbf4a8f1a8c4bded96fef75b2d445544f2cc1782df3398904c9", "sidecar": "4fe65529aee9139da2970472cbf3f5418c1b3ff4546bee6b1587ebba5fbe026d", "alt": "A square with a positive charge plus q on each of its four corners, the side marked a, and the centre of the square marked O."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

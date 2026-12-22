@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.62pt" height="166.65pt" viewBox="0 0 298.62 166.65">
 <!-- figure m1-05-airbag-curves from figs/M1/m1-05-airbag-curves.py, function airbag; fig:airbag-curves -->
-<metadata id="m3-figure">{"name": "m1-05-airbag-curves", "source": "figs/M1/m1-05-airbag-curves.py", "function": "airbag", "labels": ["fig:airbag-curves"], "sha256": "5e466bce602d7de0a84540105b4886489c9bbecc971e2c4e86f89b92f44b1adf", "alt": "Two force-time curves that stop the same head. The steering wheel gives a tall narrow pulse, up to about 18 kN in 6 ms. The airbag gives a low wide pulse, up to about 1.8 kN over 60 ms. The two shaded areas are equal: both are the same impulse, 69 N s."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-airbag-curves", "source": "figs/M1/m1-05-airbag-curves.py", "function": "airbag", "labels": ["fig:airbag-curves"], "sha256": "5e466bce602d7de0a84540105b4886489c9bbecc971e2c4e86f89b92f44b1adf", "sidecar": "a3812a729016ddaf96ef64dcb058d3751c9df57520cb0ea881bce1d68efe899c", "alt": "Two force-time curves that stop the same head. The steering wheel gives a tall narrow pulse, up to about 18 kN in 6 ms. The airbag gives a low wide pulse, up to about 1.8 kN over 60 ms. The two shaded areas are equal: both are the same impulse, 69 N s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

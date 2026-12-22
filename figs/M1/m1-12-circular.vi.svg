@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="145.33pt" height="159.75pt" viewBox="0 0 145.33 159.75">
 <!-- figure m1-12-circular from figs/M1/m1-12-circular.py, function circular; fig:circular -->
-<metadata id="m3-figure">{"name": "m1-12-circular", "source": "figs/M1/m1-12-circular.py", "function": "circular", "labels": ["fig:circular"], "sha256": "7ee1497f5a422e6fba57ce491f61ac4bef3c286d0c839029cc6c866d35fa084c", "alt": "A circle around a central dot. A body on the circle has an arrow F pointing to the centre and an arrow v_c along the circle. The radius r0 is marked from the centre to the body."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-circular", "source": "figs/M1/m1-12-circular.py", "function": "circular", "labels": ["fig:circular"], "sha256": "7ee1497f5a422e6fba57ce491f61ac4bef3c286d0c839029cc6c866d35fa084c", "sidecar": "56509bb7161d09b77c9c15de263fc34412c2e034a62260eb04a41430fe011337", "alt": "A circle around a central dot. A body on the circle has an arrow F pointing to the centre and an arrow v_c along the circle. The radius r0 is marked from the centre to the body."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

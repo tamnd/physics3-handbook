@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="184.38pt" height="182.94pt" viewBox="0 0 184.38 182.94">
 <!-- figure f3-10-exr-planes from figs/F3/f3-10-exr-planes.py, function planes; fig:mtx-exr-planes -->
-<metadata id="m3-figure">{"name": "f3-10-exr-planes", "source": "figs/F3/f3-10-exr-planes.py", "function": "planes", "labels": ["fig:mtx-exr-planes"], "sha256": "8de930f9e2961d191297cbda6a57583319b70ba192db677aa6be06fd936666ea", "alt": "A drawing in space of three flat planes inside a light box. The three planes all pass through one straight line, like the pages of a book that is open, and that line is drawn thick in the accent colour."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-exr-planes", "source": "figs/F3/f3-10-exr-planes.py", "function": "planes", "labels": ["fig:mtx-exr-planes"], "sha256": "8de930f9e2961d191297cbda6a57583319b70ba192db677aa6be06fd936666ea", "sidecar": "2cb42538b7bbb1fbd3c81957afc75607e1de34983b4f282bf5fee5dbc8a7304b", "alt": "A drawing in space of three flat planes inside a light box. The three planes all pass through one straight line, like the pages of a book that is open, and that line is drawn thick in the accent colour."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 33 158 L 82 158 L 82 182.61 L 33 182.61 Z M 33 158 "/>

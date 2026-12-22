@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.79pt" height="165.08pt" viewBox="0 0 303.79 165.08">
 <!-- figure m2-10-spreading from figs/M2/m2-10-spreading.py, function spreading; fig:dsp-spreading -->
-<metadata id="m3-figure">{"name": "m2-10-spreading", "source": "figs/M2/m2-10-spreading.py", "function": "spreading", "labels": ["fig:dsp-spreading"], "sha256": "0e942420647afa72fc1976bb6f076166b8e04153877acfb740d9f4f0978e1ab0", "alt": "A graph of the width of a group of swell, in kilometres, against the time in hours, for three groups that start 0.5, 1 and 2 kilometres wide. Each width first grows slowly and then grows in proportion to the time. The narrowest group grows fastest: after 10 hours it is 14 kilometres wide, while the widest group is 4 kilometres wide."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-spreading", "source": "figs/M2/m2-10-spreading.py", "function": "spreading", "labels": ["fig:dsp-spreading"], "sha256": "0e942420647afa72fc1976bb6f076166b8e04153877acfb740d9f4f0978e1ab0", "sidecar": "6d060e6233ab446cf203dd4f885b582a00cf9dfedba5b0cbc85135c48f7773cc", "alt": "A graph of the width of a group of swell, in kilometres, against the time in hours, for three groups that start 0.5, 1 and 2 kilometres wide. Each width first grows slowly and then grows in proportion to the time. The narrowest group grows fastest: after 10 hours it is 14 kilometres wide, while the widest group is 4 kilometres wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

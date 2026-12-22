@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="311.44pt" height="128.31pt" viewBox="0 0 311.44 128.31">
 <!-- figure b1-01-exr-net from figs/B1/b1-01-exr-net.py, function net; fig:kck-exr-net -->
-<metadata id="m3-figure">{"name": "b1-01-exr-net", "source": "figs/B1/b1-01-exr-net.py", "function": "net", "labels": ["fig:kck-exr-net"], "sha256": "34335fce923be90d8eddafeb466d8888a404f037477a40b42854513c8cb9cd4a", "alt": "A side view of a tennis court, with the distance x in metres from 0 to 25 and the height z in metres from 0 to 1.2. The net stands at 11.89 metres, 0.914 metres high, and a short post marks the far baseline at 23.77 metres. A curve starts level at 1 metre above the baseline at 0, falls slowly, and meets the net about 0.57 metres up."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-exr-net", "source": "figs/B1/b1-01-exr-net.py", "function": "net", "labels": ["fig:kck-exr-net"], "sha256": "34335fce923be90d8eddafeb466d8888a404f037477a40b42854513c8cb9cd4a", "sidecar": "806af1f2265634ffe4a30d5819d1bf4c67cc17401d01cefa883289cd06d0f63e", "alt": "A side view of a tennis court, with the distance x in metres from 0 to 25 and the height z in metres from 0 to 1.2. The net stands at 11.89 metres, 0.914 metres high, and a short post marks the far baseline at 23.77 metres. A curve starts level at 1 metre above the baseline at 0, falls slowly, and meets the net about 0.57 metres up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

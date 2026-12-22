@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.76pt" height="148.57pt" viewBox="0 0 245.76 148.57">
 <!-- figure e1-04-exr-alpha from figs/E1/e1-04-exr-alpha.py, function alpha; fig:pot-exr-alpha -->
-<metadata id="m3-figure">{"name": "e1-04-exr-alpha", "source": "figs/E1/e1-04-exr-alpha.py", "function": "alpha", "labels": ["fig:pot-exr-alpha"], "sha256": "41faccfc82dd9560b7e2531e5684a4b41ff9bb9ba2ca79ae162bdacdd74d4756", "alt": "A graph of energy against the distance r from a gold nucleus. The potential energy U falls along a curve like one over r. A horizontal dashed line is the total energy of the alpha particle, which is its kinetic energy far away. The curve meets the line at the distance r min, where the particle stops and turns back. An arrow along the line shows the particle coming in from the right."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-exr-alpha", "source": "figs/E1/e1-04-exr-alpha.py", "function": "alpha", "labels": ["fig:pot-exr-alpha"], "sha256": "41faccfc82dd9560b7e2531e5684a4b41ff9bb9ba2ca79ae162bdacdd74d4756", "sidecar": "c01bfc31d2efdbeacba9123ad3ece78b8928aa49c822b52076d7663e4b08ed54", "alt": "A graph of energy against the distance r from a gold nucleus. The potential energy U falls along a curve like one over r. A horizontal dashed line is the total energy of the alpha particle, which is its kinetic energy far away. The curve meets the line at the distance r min, where the particle stops and turns back. An arrow along the line shows the particle coming in from the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

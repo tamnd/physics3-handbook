@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.63pt" height="212.64pt" viewBox="0 0 380.63 212.64">
 <!-- figure e1-09-exr-loop-area from figs/E1/e1-09-exr-loop-area.py, function loop_area; fig:mmt-exr-loop-area -->
-<metadata id="m3-figure">{"name": "e1-09-exr-loop-area", "source": "figs/E1/e1-09-exr-loop-area.py", "function": "loop_area", "labels": ["fig:mmt-exr-loop-area"], "sha256": "0f0600abf7c221034f05e706e6d4533c4ba5106b13b82d0277f160840d37d1d0", "alt": "A hysteresis loop of B against H on a grid of squares 20 amperes per metre wide and 0.25 tesla high. The loop runs from minus 160 to plus 160 amperes per metre and from minus 1.5 to plus 1.5 tesla. It crosses the H axis at about plus and minus 40 amperes per metre."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-exr-loop-area", "source": "figs/E1/e1-09-exr-loop-area.py", "function": "loop_area", "labels": ["fig:mmt-exr-loop-area"], "sha256": "a3ae9dca9a676783a4e19ac1f83fb2af12cc3f11f2ac6a979b371ef3caa1d330", "alt": "A hysteresis loop of B against H on a grid of squares 20 amperes per metre wide and 0.25 tesla high. The loop runs from minus 160 to plus 160 amperes per metre and from minus 1.5 to plus 1.5 tesla. It crosses the H axis at about plus and minus 40 amperes per metre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

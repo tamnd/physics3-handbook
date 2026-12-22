@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.04pt" height="170.6pt" viewBox="0 0 306.04 170.6">
 <!-- figure m1-04-capstan-curve from figs/M1/m1-04-capstan-curve.py, function capstan_curve; fig:capstan-curve -->
-<metadata id="m3-figure">{"name": "m1-04-capstan-curve", "source": "figs/M1/m1-04-capstan-curve.py", "function": "capstan_curve", "labels": ["fig:capstan-curve"], "sha256": "c2e6a64d1c8078d8c7eabff1749e917f62cc14a9b7d1689bbdea25f1d85ca2c0", "alt": "A graph of the largest ratio of the load to the holding pull, on a logarithmic scale from 1 to 10000, against the number of turns from 0 to 3. Three straight lines start at 1 with no turns: the steepest for a coefficient of 0.50 reaches about 12000 at three turns, the middle one for 0.30 passes 6.6 at one turn and 286 at three turns, and the lowest one for 0.20 reaches about 43 at three turns."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-capstan-curve", "source": "figs/M1/m1-04-capstan-curve.py", "function": "capstan_curve", "labels": ["fig:capstan-curve"], "sha256": "c2e6a64d1c8078d8c7eabff1749e917f62cc14a9b7d1689bbdea25f1d85ca2c0", "sidecar": "82b9f230086de3032a878844376458321677a8dec3d931810e551c409ef99ea0", "alt": "A graph of the largest ratio of the load to the holding pull, on a logarithmic scale from 1 to 10000, against the number of turns from 0 to 3. Three straight lines start at 1 with no turns: the steepest for a coefficient of 0.50 reaches about 12000 at three turns, the middle one for 0.30 passes 6.6 at one turn and 286 at three turns, and the lowest one for 0.20 reaches about 43 at three turns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.02pt" height="145.12pt" viewBox="0 0 251.02 145.12">
 <!-- figure e1-11-predict from figs/E1/e1-11-predict.py, function predict; fig:lac-predict -->
-<metadata id="m3-figure">{"name": "e1-11-predict", "source": "figs/E1/e1-11-predict.py", "function": "predict", "labels": ["fig:lac-predict"], "sha256": "eab9e720960a07cf4a120754f4f8523101a084e9552a14eca4936eb5f64016bd", "alt": "A circuit. A battery and a switch on the left feed two branches side by side. Branch A has a coil with an iron core above a lamp. Branch B has a resistor above an equal lamp. The coil and the resistor have the same resistance."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-predict", "source": "figs/E1/e1-11-predict.py", "function": "predict", "labels": ["fig:lac-predict"], "sha256": "eab9e720960a07cf4a120754f4f8523101a084e9552a14eca4936eb5f64016bd", "sidecar": "8a21985ac2e8b478b290f9dc077bce04edde52b6e9f2f9fc82fc3ff95973a76e", "alt": "A circuit. A battery and a switch on the left feed two branches side by side. Branch A has a coil with an iron core above a lamp. Branch B has a resistor above an equal lamp. The coil and the resistor have the same resistance."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

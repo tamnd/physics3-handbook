@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.22pt" height="183.67pt" viewBox="0 0 277.22 183.67">
 <!-- figure e1-11-self-flux from figs/E1/e1-11-self-flux.py, function self_flux; fig:lac-self-flux -->
-<metadata id="m3-figure">{"name": "e1-11-self-flux", "source": "figs/E1/e1-11-self-flux.py", "function": "self_flux", "labels": ["fig:lac-self-flux"], "sha256": "5fc898135ae038930b862fe91cba91591f8d94248b89f68d31f29356c418e3fd", "alt": "A coil of eight turns cut along its axis. The wires on the top row carry current toward you, drawn as dots, and those on the bottom row carry it away, drawn as crosses. Field lines run through the coil from left to right, close together inside, and spread out and loop back outside, from the right end to the left end."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-self-flux", "source": "figs/E1/e1-11-self-flux.py", "function": "self_flux", "labels": ["fig:lac-self-flux"], "sha256": "5fc898135ae038930b862fe91cba91591f8d94248b89f68d31f29356c418e3fd", "sidecar": "934d09bc2e76a28972ba6bc0186a37713523dc17952119e0e6e85e3997953432", "alt": "A coil of eight turns cut along its axis. The wires on the top row carry current toward you, drawn as dots, and those on the bottom row carry it away, drawn as crosses. Field lines run through the coil from left to right, close together inside, and spread out and loop back outside, from the right end to the left end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

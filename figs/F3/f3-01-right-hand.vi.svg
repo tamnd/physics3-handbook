@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.37pt" height="159.2pt" viewBox="0 0 303.37 159.2">
 <!-- figure f3-01-right-hand from figs/F3/f3-01-right-hand.py, function hand; fig:vec-right-hand -->
-<metadata id="m3-figure">{"name": "f3-01-right-hand", "source": "figs/F3/f3-01-right-hand.py", "function": "hand", "labels": ["fig:vec-right-hand"], "sha256": "ebbc9d6f1b095687c304f07229d2e2ebc09cf60ed4bcb8352398d9ef5488aa16", "alt": "(a) Two arrows a and b from one point in a horizontal plane, and an arrow a cross b straight up from the same point. Three curved strokes, the fingers of a right hand, start along a and curl round the upright arrow toward b; the upright arrow is the thumb. (b) Three axes from one point, x hat, y hat and z hat, with a curved arrow from x hat to y hat round z hat."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-right-hand", "source": "figs/F3/f3-01-right-hand.py", "function": "hand", "labels": ["fig:vec-right-hand"], "sha256": "ebbc9d6f1b095687c304f07229d2e2ebc09cf60ed4bcb8352398d9ef5488aa16", "sidecar": "db2b455175f31573672d85aa9ded501702effb806742d5a86374cd3e28ce48b2", "alt": "(a) Two arrows a and b from one point in a horizontal plane, and an arrow a cross b straight up from the same point. Three curved strokes, the fingers of a right hand, start along a and curl round the upright arrow toward b; the upright arrow is the thumb. (b) Three axes from one point, x hat, y hat and z hat, with a curved arrow from x hat to y hat round z hat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

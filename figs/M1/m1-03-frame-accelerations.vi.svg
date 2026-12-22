@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.92pt" height="146.11pt" viewBox="0 0 377.92 146.11">
 <!-- figure m1-03-frame-accelerations from figs/M1/m1-03-first-law.py, function frame_accelerations; fig:frame-accelerations -->
-<metadata id="m3-figure">{"name": "m1-03-frame-accelerations", "source": "figs/M1/m1-03-first-law.py", "function": "frame_accelerations", "labels": ["fig:frame-accelerations"], "sha256": "3b510691a3e748cc1291ff51c3e36addcf2366a1f48773402bb99845df9266ed", "alt": "A bar chart on a scale of powers of ten: the acceleration of free fall, 9.81 metres per second squared, against the much smaller accelerations of a point on the equator, of the Earth round the Sun and of the Sun round the Galaxy."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-frame-accelerations", "source": "figs/M1/m1-03-first-law.py", "function": "frame_accelerations", "labels": ["fig:frame-accelerations"], "sha256": "3b510691a3e748cc1291ff51c3e36addcf2366a1f48773402bb99845df9266ed", "sidecar": "29944a6c91848d0c0c497deb68c35e3d0d531e0eb21fbb96c8cdcd88f7018b85", "alt": "A bar chart on a scale of powers of ten: the acceleration of free fall, 9.81 metres per second squared, against the much smaller accelerations of a point on the equator, of the Earth round the Sun and of the Sun round the Galaxy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.32pt" height="146.62pt" viewBox="0 0 375.32 146.62">
 <!-- figure m2-02-exr-roots from figs/M2/m2-02-exr-roots.py, function exr_roots; fig:dmp-exr-roots -->
-<metadata id="m3-figure">{"name": "m2-02-exr-roots", "source": "figs/M2/m2-02-exr-roots.py", "function": "exr_roots", "labels": ["fig:dmp-exr-roots"], "sha256": "3a1d300150e104e074f970fc539e9d40fe0d5419784f24839d92821b362ff985", "alt": "The complex plane of the root s in units of one per second, real part from minus 18 to 2 and imaginary part from minus 8 to 8. Two points A sit at minus 1 plus and minus 6 i. One point B, marked as a double root, sits at minus 4 on the real axis. Two points C sit on the real axis at minus 1 and minus 16."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-exr-roots", "source": "figs/M2/m2-02-exr-roots.py", "function": "exr_roots", "labels": ["fig:dmp-exr-roots"], "sha256": "3a1d300150e104e074f970fc539e9d40fe0d5419784f24839d92821b362ff985", "sidecar": "a6058d0ad27e04b7f09f46297f1527c11ef2f6e75b2c0f56f0f619253e7cae1b", "alt": "The complex plane of the root s in units of one per second, real part from minus 18 to 2 and imaginary part from minus 8 to 8. Two points A sit at minus 1 plus and minus 6 i. One point B, marked as a double root, sits at minus 4 on the real axis. Two points C sit on the real axis at minus 1 and minus 16."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

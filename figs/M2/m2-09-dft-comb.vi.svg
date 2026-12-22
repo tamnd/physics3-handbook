@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.93pt" height="120.32pt" viewBox="0 0 371.93 120.32">
 <!-- figure m2-09-dft-comb from figs/M2/m2-09-dft-comb.py, function comb; fig:fou-dft-comb -->
-<metadata id="m3-figure">{"name": "m2-09-dft-comb", "source": "figs/M2/m2-09-dft-comb.py", "function": "comb", "labels": ["fig:fou-dft-comb"], "sha256": "02e7c4b37c419b927136c186b194b6fa51a8df022ab1db679cd5164446d91a47", "alt": "Sixteen bars for the bins 0 to 15 of a DFT of 16 samples. There are bars of height 0.5 at bins 3 and 13 and bars of height 0.25 at bins 5 and 11, and nothing elsewhere. A dashed line at bin 8 marks the Nyquist frequency, half the sampling rate. The bins above 8 mirror the bins below it and stand for negative frequencies."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-dft-comb", "source": "figs/M2/m2-09-dft-comb.py", "function": "comb", "labels": ["fig:fou-dft-comb"], "sha256": "02e7c4b37c419b927136c186b194b6fa51a8df022ab1db679cd5164446d91a47", "sidecar": "69700f1885ea96eedb7190eab37a6569f906429e1a77ce945db3f4814658ce42", "alt": "Sixteen bars for the bins 0 to 15 of a DFT of 16 samples. There are bars of height 0.5 at bins 3 and 13 and bars of height 0.25 at bins 5 and 11, and nothing elsewhere. A dashed line at bin 8 marks the Nyquist frequency, half the sampling rate. The bins above 8 mirror the bins below it and stand for negative frequencies."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

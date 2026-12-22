@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.38pt" height="120.69pt" viewBox="0 0 378.38 120.69">
 <!-- figure m2-08-exr-sawtooth from figs/M2/m2-08-exr-sawtooth.py, function exr_sawtooth; fig:stw-exr-sawtooth -->
-<metadata id="m3-figure">{"name": "m2-08-exr-sawtooth", "source": "figs/M2/m2-08-exr-sawtooth.py", "function": "exr_sawtooth", "labels": ["fig:stw-exr-sawtooth"], "sha256": "045de00c1acd54b8b22339ffb897c2b568b9423fcc2a2bff62cf85d8ca759092", "alt": "A graph from minus L to 2L. On 0 to L a straight ramp rises from 0 to h. Outside, dashed copies continue the pattern: the ramp from minus h to 0 on minus L to 0, and on L to 2L a ramp from minus h back up toward 0, so the whole is a sawtooth that jumps from h to minus h at x = L. The sum of 10 modes follows the sawtooth, wiggles next to the jump and passes through zero at x = L."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-exr-sawtooth", "source": "figs/M2/m2-08-exr-sawtooth.py", "function": "exr_sawtooth", "labels": ["fig:stw-exr-sawtooth"], "sha256": "045de00c1acd54b8b22339ffb897c2b568b9423fcc2a2bff62cf85d8ca759092", "sidecar": "a603135f73b73a464c40a00a8a83b73d0adaab83385a92f1b4d2596cff527225", "alt": "A graph from minus L to 2L. On 0 to L a straight ramp rises from 0 to h. Outside, dashed copies continue the pattern: the ramp from minus h to 0 on minus L to 0, and on L to 2L a ramp from minus h back up toward 0, so the whole is a sawtooth that jumps from h to minus h at x = L. The sum of 10 modes follows the sawtooth, wiggles next to the jump and passes through zero at x = L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.97pt" height="135.35pt" viewBox="0 0 301.97 135.35">
 <!-- figure f1-01-exr-fuel-tree from figs/F1/f1-01-exr-fuel-tree.py, function fuel_tree; fig:fer-exr-fuel-tree -->
-<metadata id="m3-figure">{"name": "f1-01-exr-fuel-tree", "source": "figs/F1/f1-01-exr-fuel-tree.py", "function": "fuel_tree", "labels": ["fig:fer-exr-fuel-tree"], "sha256": "7a57a7e810ac5ca367b4c7820308acb7a62d7e54eaa5d12b21d7f110dc2f0199", "alt": "A tree of four boxes. The top box, in the accent, reads: petrol in a year. Three boxes below it read: cars for each person; distance of a car in a year; petrol for each 100 km. Each box has two empty lines, marked value and unit. A line joins each lower box to the top box."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-exr-fuel-tree", "source": "figs/F1/f1-01-exr-fuel-tree.py", "function": "fuel_tree", "labels": ["fig:fer-exr-fuel-tree"], "sha256": "f2c7aaf4f9e769eefb25263385cf758551318d7357b4473e9a598b1438925588", "sidecar": "dd4ca15486f019b771005a18ec6d1d33d39b771feacbccae5bda5a358bcd7295", "alt": "A tree of four boxes. The top box, in the accent, reads: petrol in a year. Three boxes below it read: cars for each person; distance of a car in a year; petrol for each 100 km. Each box has two empty lines, marked value and unit. A line joins each lower box to the top box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

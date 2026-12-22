@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.97pt" height="151.22pt" viewBox="0 0 301.97 151.22">
 <!-- figure f1-01-air-tree from figs/F1/f1-01-air-tree.py, function air_tree; fig:fer-air-tree -->
-<metadata id="m3-figure">{"name": "f1-01-air-tree", "source": "figs/F1/f1-01-air-tree.py", "function": "air_tree", "labels": ["fig:fer-air-tree"], "sha256": "3d6ba446eb5477da755f4dda3c70c1f91a273e7f283e7947d8dae0f4db15d605", "alt": "A tree of boxes in three rows. The top box, in the accent, reads: mass of the air, m = V rho = 208 kg. Below it, one box reads: volume, V = L W H = 173 cubic metres, and a second box reads: density, of air, known, rho = 1.2 kg per cubic metre. Under the volume, three boxes read: length, 7 to 10 m, L = 8.37 m; width, 6 to 8 m, W = 6.93 m; height, 2.7 to 3.3 m, H = 2.98 m. Lines join each box to the box above it."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-air-tree", "source": "figs/F1/f1-01-air-tree.py", "function": "air_tree", "labels": ["fig:fer-air-tree"], "sha256": "467340fc0c73151841eaea98704b29f74feb5b6001e556e1a91f4d524b0514d3", "alt": "A tree of boxes in three rows. The top box, in the accent, reads: mass of the air, m = V rho = 208 kg. Below it, one box reads: volume, V = L W H = 173 cubic metres, and a second box reads: density, of air, known, rho = 1.2 kg per cubic metre. Under the volume, three boxes read: length, 7 to 10 m, L = 8.37 m; width, 6 to 8 m, W = 6.93 m; height, 2.7 to 3.3 m, H = 2.98 m. Lines join each box to the box above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

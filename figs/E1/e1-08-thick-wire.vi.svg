@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.87pt" height="155.13pt" viewBox="0 0 371.87 155.13">
 <!-- figure e1-08-thick-wire from figs/E1/e1-08-thick-wire.py, function thick; fig:bsv-thick-wire -->
-<metadata id="m3-figure">{"name": "e1-08-thick-wire", "source": "figs/E1/e1-08-thick-wire.py", "function": "thick", "labels": ["fig:bsv-thick-wire"], "sha256": "b72b99227cce36b838b171c1a819aa25e98fceed7a504631393bf86c0a56d46c", "alt": "(a) A disc for the cross-section of a thick wire, filled with small dots for the current out of the page. A dashed circle of radius r inside the disc encloses a shaded part of it; a second dashed circle lies outside the disc. (b) A graph of the field against r over a: a straight line up from zero to 1 at the surface, then a curve that falls as one over r."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-thick-wire", "source": "figs/E1/e1-08-thick-wire.py", "function": "thick", "labels": ["fig:bsv-thick-wire"], "sha256": "b72b99227cce36b838b171c1a819aa25e98fceed7a504631393bf86c0a56d46c", "sidecar": "74b25ba4ddbb55737a795260ec6e8706f68ed3d732e306fb7d05935b90cf3c96", "alt": "(a) A disc for the cross-section of a thick wire, filled with small dots for the current out of the page. A dashed circle of radius r inside the disc encloses a shaded part of it; a second dashed circle lies outside the disc. (b) A graph of the field against r over a: a straight line up from zero to 1 at the surface, then a curve that falls as one over r."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

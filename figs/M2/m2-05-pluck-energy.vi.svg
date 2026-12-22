@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.02pt" height="171.72pt" viewBox="0 0 297.02 171.72">
 <!-- figure m2-05-pluck-energy from figs/M2/m2-05-pluck-energy.py, function pluck_energy; fig:chn-pluck-energy -->
-<metadata id="m3-figure">{"name": "m2-05-pluck-energy", "source": "figs/M2/m2-05-pluck-energy.py", "function": "pluck_energy", "labels": ["fig:chn-pluck-energy"], "sha256": "57d87ef06fc6ee83084d678824b2fc57de0b45ad967a90f74ab18577c888cb38", "alt": "A bar chart of the share of the energy, on a logarithmic scale from 10 to the minus 4 to 1, for the modes 1 to 20. Mode 1 has about one half, mode 2 about 0.28 and mode 3 about 0.08. The other modes have between 0.001 and 0.03, with deep dips at the modes 4, 8, 13 and 17, which have the least."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-pluck-energy", "source": "figs/M2/m2-05-pluck-energy.py", "function": "pluck_energy", "labels": ["fig:chn-pluck-energy"], "sha256": "fdddda99a45e3dee8e0e76bca0d6d8517436621ed3c55d5972c8424b4674459a", "sidecar": "e4d66b74a5138eb64279e8129c1f57368d12d7eb05298fe797d34c2f270c380c", "alt": "A bar chart of the share of the energy, on a logarithmic scale from 10 to the minus 4 to 1, for the modes 1 to 20. Mode 1 has about one half, mode 2 about 0.28 and mode 3 about 0.08. The other modes have between 0.001 and 0.03, with deep dips at the modes 4, 8, 13 and 17, which have the least."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

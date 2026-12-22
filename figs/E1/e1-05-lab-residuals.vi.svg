@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.33pt" height="121.42pt" viewBox="0 0 277.33 121.42">
 <!-- figure e1-05-lab-residuals from figs/E1/e1-05-lab-residuals.py, function lab_residuals; fig:cap-lab-residuals -->
-<metadata id="m3-figure">{"name": "e1-05-lab-residuals", "source": "figs/E1/e1-05-lab-residuals.py", "function": "lab_residuals", "labels": ["fig:cap-lab-residuals"], "sha256": "44d75489fa9924e5b49aa96201be2281e8bc910ef79cc5dec44b339bc6f8aa70", "alt": "A graph of the residuals, the reading minus the fitted line in picofarads, against A over d in metres. Five points with error bars scatter about a dashed line at zero, between minus 6 and plus 3 picofarads, with no trend. The error bars are largest on the right. Four of the bars cross zero; the point at 13.3 metres, at plus 3.3, misses it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-lab-residuals", "source": "figs/E1/e1-05-lab-residuals.py", "function": "lab_residuals", "labels": ["fig:cap-lab-residuals"], "sha256": "44d75489fa9924e5b49aa96201be2281e8bc910ef79cc5dec44b339bc6f8aa70", "sidecar": "a02819441cbdf9a6dae6c49505fe036ffc81340c33819e01560e20227fb735dd", "alt": "A graph of the residuals, the reading minus the fitted line in picofarads, against A over d in metres. Five points with error bars scatter about a dashed line at zero, between minus 6 and plus 3 picofarads, with no trend. The error bars are largest on the right. Four of the bars cross zero; the point at 13.3 metres, at plus 3.3, misses it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

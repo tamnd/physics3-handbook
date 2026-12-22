@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.88pt" height="223.56pt" viewBox="0 0 362.88 223.56">
 <!-- figure m2-02-opening from figs/M2/m2-02-opening.py, function opening; fig:dmp-opening -->
-<metadata id="m3-figure">{"name": "m2-02-opening", "source": "figs/M2/m2-02-opening.py", "function": "opening", "labels": ["fig:dmp-opening"], "sha256": "a40ea24d7791964828c527228cc2dfb5504f4950ce6a09e1d666c2cf56522335", "alt": "Three graphs, one above the other, with one time axis from 0 to 20 seconds. Top: a swing oscillates with a period of about 3 seconds, and its swings shrink slowly, to about two thirds after 20 seconds. Middle: a guitar string at 196 hertz, drawn as a shaded band between two curves that close in; the band is almost gone after 5 seconds. Bottom: a car body after a bump bounces once or twice and is still after about 1.5 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-opening", "source": "figs/M2/m2-02-opening.py", "function": "opening", "labels": ["fig:dmp-opening"], "sha256": "a40ea24d7791964828c527228cc2dfb5504f4950ce6a09e1d666c2cf56522335", "sidecar": "9d910b5e07e4fea753ea0991729da819e7d0a94bb4d37f859abea38b04268530", "alt": "Three graphs, one above the other, with one time axis from 0 to 20 seconds. Top: a swing oscillates with a period of about 3 seconds, and its swings shrink slowly, to about two thirds after 20 seconds. Middle: a guitar string at 196 hertz, drawn as a shaded band between two curves that close in; the band is almost gone after 5 seconds. Bottom: a car body after a bump bounces once or twice and is still after about 1.5 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

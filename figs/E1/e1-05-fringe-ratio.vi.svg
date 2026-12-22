@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.98pt" height="147pt" viewBox="0 0 299.98 147">
 <!-- figure e1-05-fringe-ratio from figs/E1/e1-05-fringe-ratio.py, function fringe_ratio; fig:cap-fringe-ratio -->
-<metadata id="m3-figure">{"name": "e1-05-fringe-ratio", "source": "figs/E1/e1-05-fringe-ratio.py", "function": "fringe_ratio", "labels": ["fig:cap-fringe-ratio"], "sha256": "81145683a0bf9d8efd3f7e1b5efbb13c61075217e8fd60f995d1453fde014453", "alt": "A graph of the capacitance of two strips divided by epsilon zero A over d, against the width over the gap on a log scale from 1 to 100. Seven dots joined by straight lines fall from about 2.1 at a width of one gap to 1.17 at ten gaps and 1.02 at a hundred gaps, close to the dashed line at 1."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-fringe-ratio", "source": "figs/E1/e1-05-fringe-ratio.py", "function": "fringe_ratio", "labels": ["fig:cap-fringe-ratio"], "sha256": "81145683a0bf9d8efd3f7e1b5efbb13c61075217e8fd60f995d1453fde014453", "sidecar": "04d2d7b677766326a77ca2bf12196e0fedec33ed20e7927e56b7259275cab9ec", "alt": "A graph of the capacitance of two strips divided by epsilon zero A over d, against the width over the gap on a log scale from 1 to 100. Seven dots joined by straight lines fall from about 2.1 at a width of one gap to 1.17 at ten gaps and 1.02 at a hundred gaps, close to the dashed line at 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

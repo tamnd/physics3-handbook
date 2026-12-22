@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293pt" height="164.22pt" viewBox="0 0 293 164.22">
 <!-- figure m1-01-braking-vt from figs/M1/m1-01-braking-vt.py, function braking; fig:braking-vt -->
-<metadata id="m3-figure">{"name": "m1-01-braking-vt", "source": "figs/M1/m1-01-braking-vt.py", "function": "braking", "labels": ["fig:braking-vt"], "sha256": "614b72d66fd1006d81e50fb56cc2c802f692347c89402fd15ef1f36231260f1b", "alt": "A velocity graph from 0 to 3.5 seconds. A solid line stays at 13.9 metres per second for 1 second, then falls straight to zero at 2.98 seconds. The rectangle under the flat part is marked 13.9 metres, the triangle under the falling part 13.8 metres. A dashed line for 60 kilometres per hour stays at 16.7 for 1 second and reaches zero at 3.38 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-braking-vt", "source": "figs/M1/m1-01-braking-vt.py", "function": "braking", "labels": ["fig:braking-vt"], "sha256": "614b72d66fd1006d81e50fb56cc2c802f692347c89402fd15ef1f36231260f1b", "sidecar": "731cb7cfb63251a44944c8bc9a39cf23375b4827e80f6bebbe142d5c4154fd6e", "alt": "A velocity graph from 0 to 3.5 seconds. A solid line stays at 13.9 metres per second for 1 second, then falls straight to zero at 2.98 seconds. The rectangle under the flat part is marked 13.9 metres, the triangle under the falling part 13.8 metres. A dashed line for 60 kilometres per hour stays at 16.7 for 1 second and reaches zero at 3.38 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

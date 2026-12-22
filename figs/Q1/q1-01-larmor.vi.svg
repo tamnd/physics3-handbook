@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.96pt" height="154.24pt" viewBox="0 0 154.96 154.24">
 <!-- figure q1-01-larmor from figs/Q1/q1-01-larmor.py, function larmor; fig:cri-larmor -->
-<metadata id="m3-figure">{"name": "q1-01-larmor", "source": "figs/Q1/q1-01-larmor.py", "function": "larmor", "labels": ["fig:cri-larmor"], "sha256": "68382af258f539d849ad10edeedb82aee1301d10c5d852d5fa9b4a83066bc379", "alt": "A polar plot about a charge at the centre. An arrow up marks the acceleration a. The curve of the power against the angle is two round lobes to the left and to the right, the shape of sine squared theta, with zero power along the arrow and the most power at right angles to it."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-larmor", "source": "figs/Q1/q1-01-larmor.py", "function": "larmor", "labels": ["fig:cri-larmor"], "sha256": "68382af258f539d849ad10edeedb82aee1301d10c5d852d5fa9b4a83066bc379", "sidecar": "deffc75e411bc6cc2dd22c842bac8ccfa866c10b15f3b5935eed02e7cd03473f", "alt": "A polar plot about a charge at the centre. An arrow up marks the acceleration a. The curve of the power against the angle is two round lobes to the left and to the right, the shape of sine squared theta, with zero power along the arrow and the most power at right angles to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

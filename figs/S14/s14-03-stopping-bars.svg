@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.52pt" height="165.17pt" viewBox="0 0 366.52 165.17">
 <!-- figure s14-03-stopping-bars from figs/S14/s14-03-stopping-bars.py, function bars; fig:acc-stopping-bars -->
-<metadata id="m3-figure">{"name": "s14-03-stopping-bars", "source": "figs/S14/s14-03-stopping-bars.py", "function": "bars", "labels": ["fig:acc-stopping-bars"], "sha256": "8bf889c8c50132de8bf3c42b9ed4a305908042ee90259597a7856c01901fd2c8", "alt": "A bar chart of the stopping distances of a car at six speeds, 20, 30, 40, 50, 60 and 70 mph, one bar under the other. Each bar has a grey part, the thinking distance, and a shaded part, the braking distance, and its total is written at its end: 12, 23, 36, 53, 73 and 96 m. The grey parts grow from 6 m to 21 m, and the shaded parts grow faster, from 6 m to 75 m. An axis under the bars gives the distance d from 0 to 100 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-stopping-bars", "source": "figs/S14/s14-03-stopping-bars.py", "function": "bars", "labels": ["fig:acc-stopping-bars"], "sha256": "49ef12cca729ef2dffad4508f2f904f26a42c76f9fb513296b82e0a8ea24227c", "alt": "A bar chart of the stopping distances of a car at six speeds, 20, 30, 40, 50, 60 and 70 mph, one bar under the other. Each bar has a grey part, the thinking distance, and a shaded part, the braking distance, and its total is written at its end: 12, 23, 36, 53, 73 and 96 m. The grey parts grow from 6 m to 21 m, and the shaded parts grow faster, from 6 m to 75 m. An axis under the bars gives the distance d from 0 to 100 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

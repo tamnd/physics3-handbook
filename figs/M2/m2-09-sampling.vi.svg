@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.84pt" height="125.69pt" viewBox="0 0 365.84 125.69">
 <!-- figure m2-09-sampling from figs/M2/m2-09-sampling.py, function sampling; fig:fou-sampling -->
-<metadata id="m3-figure">{"name": "m2-09-sampling", "source": "figs/M2/m2-09-sampling.py", "function": "sampling", "labels": ["fig:fou-sampling"], "sha256": "afb50eefb8441b5f9983f03d9445ceb397bdd141a4977ae1beac7ec19a2eac0f", "alt": "A smooth wavy curve over a record, and 16 dots on it at equal steps in time. Vertical lines join each dot to the axis. The step between two dots is marked Delta t, and the length of the whole record, 16 steps, is marked N Delta t."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-sampling", "source": "figs/M2/m2-09-sampling.py", "function": "sampling", "labels": ["fig:fou-sampling"], "sha256": "afb50eefb8441b5f9983f03d9445ceb397bdd141a4977ae1beac7ec19a2eac0f", "sidecar": "b5e23c77606930dab44092490b23fdbda1817b0308f1ccfcc21213c25398ac92", "alt": "A smooth wavy curve over a record, and 16 dots on it at equal steps in time. Vertical lines join each dot to the axis. The step between two dots is marked Delta t, and the length of the whole record, 16 steps, is marked N Delta t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

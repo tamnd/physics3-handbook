@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.91pt" height="154.08pt" viewBox="0 0 372.91 154.08">
 <!-- figure s14-03-parabola from figs/S14/s14-03-parabola.py, function parabola; fig:acc-parabola -->
-<metadata id="m3-figure">{"name": "s14-03-parabola", "source": "figs/S14/s14-03-parabola.py", "function": "parabola", "labels": ["fig:acc-parabola"], "sha256": "26090fdfa4316727c80f5e7e4f218c861333170f0e7efed2328564d0d6d25216", "alt": "Two graphs side by side, both with time t from 0 to 8 s. Left: velocity v from 0 to 16 m/s, a straight line from 0 at 0 s to 16 m/s at 8 s, with dots at 2, 4 and 6 s. Right: position x from 0 to 64 m, a curve that bends upward from 0 at 0 s to 64 m at 8 s, with short dashed tangent lines at 2, 4 and 6 s that get steeper. A dashed line at 50 m meets the curve, and a dashed line goes down from there to the time axis at 7.07 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-parabola", "source": "figs/S14/s14-03-parabola.py", "function": "parabola", "labels": ["fig:acc-parabola"], "sha256": "26090fdfa4316727c80f5e7e4f218c861333170f0e7efed2328564d0d6d25216", "sidecar": "a16e04e3cb8563c75c43910fc2308328066b7197815d67c9c6f5dd8ed72c5cb7", "alt": "Two graphs side by side, both with time t from 0 to 8 s. Left: velocity v from 0 to 16 m/s, a straight line from 0 at 0 s to 16 m/s at 8 s, with dots at 2, 4 and 6 s. Right: position x from 0 to 64 m, a curve that bends upward from 0 at 0 s to 64 m at 8 s, with short dashed tangent lines at 2, 4 and 6 s that get steeper. A dashed line at 50 m meets the curve, and a dashed line goes down from there to the time axis at 7.07 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

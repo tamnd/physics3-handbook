@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.92pt" height="130.35pt" viewBox="0 0 368.92 130.35">
 <!-- figure m1-00-phone-axes from figs/M1/m1-00-phone-axes.py, function axes; fig:m1-phone-axes -->
-<metadata id="m3-figure">{"name": "m1-00-phone-axes", "source": "figs/M1/m1-00-phone-axes.py", "function": "axes", "labels": ["fig:m1-phone-axes"], "sha256": "83268b75ce0ffc4eedf9705411d59d4d556d79d4801f8a26e52984850486f5e3", "alt": "Three panels. (a) A phone seen from the front, with the x axis to the right, the y axis to the top of the screen, and the z axis out of the screen, drawn as a dot in a circle. (b) A phone face up on a table, seen from the side, with an arrow up labelled 9.8 metres per second squared on z. (c) A falling phone, seen from the side, with the reading 0 on every axis."}</metadata>
+<metadata id="m3-figure">{"name": "m1-00-phone-axes", "source": "figs/M1/m1-00-phone-axes.py", "function": "axes", "labels": ["fig:m1-phone-axes"], "sha256": "83268b75ce0ffc4eedf9705411d59d4d556d79d4801f8a26e52984850486f5e3", "sidecar": "54c83fa53c4c443f987257f6e24d03743e28a8bd41c20a11baa6439fcda7ea21", "alt": "Three panels. (a) A phone seen from the front, with the x axis to the right, the y axis to the top of the screen, and the z axis out of the screen, drawn as a dot in a circle. (b) A phone face up on a table, seen from the side, with an arrow up labelled 9.8 metres per second squared on z. (c) A falling phone, seen from the side, with the reading 0 on every axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

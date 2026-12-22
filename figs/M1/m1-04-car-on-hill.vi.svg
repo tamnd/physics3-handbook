@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.61pt" height="139.35pt" viewBox="0 0 287.61 139.35">
 <!-- figure m1-04-car-on-hill from figs/M1/m1-04-car-on-hill.py, function car_hill; fig:car-on-hill -->
-<metadata id="m3-figure">{"name": "m1-04-car-on-hill", "source": "figs/M1/m1-04-car-on-hill.py", "function": "car_hill", "labels": ["fig:car-on-hill"], "sha256": "d314a8110672d655b51fc3251ba01fe3f1ddb459556f8ab503d22fa2e6ab7925", "alt": "A car parked on a road that rises at 12 degrees to the right. In the drawing, two arrows act on the car: the weight straight down from its middle and the normal force out of the road. A free-body diagram beside it adds the static friction up the road."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-car-on-hill", "source": "figs/M1/m1-04-car-on-hill.py", "function": "car_hill", "labels": ["fig:car-on-hill"], "sha256": "d314a8110672d655b51fc3251ba01fe3f1ddb459556f8ab503d22fa2e6ab7925", "sidecar": "2c5a69f03192c70a800b6beb5329f6dbbea4c5493ce5017baad82ac5a90d3816", "alt": "A car parked on a road that rises at 12 degrees to the right. In the drawing, two arrows act on the car: the weight straight down from its middle and the normal force out of the road. A free-body diagram beside it adds the static friction up the road."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

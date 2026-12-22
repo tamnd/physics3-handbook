@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.95pt" height="98.44pt" viewBox="0 0 305.95 98.44">
 <!-- figure e1-12-mis-charges from figs/E1/e1-12-mis-charges.py, function mis_charges; fig:mxw-mis-charges -->
-<metadata id="m3-figure">{"name": "e1-12-mis-charges", "source": "figs/E1/e1-12-mis-charges.py", "function": "mis_charges", "labels": ["fig:mxw-mis-charges"], "sha256": "979e2f4cc1f6bdda96d10f821f8b2cb426da37440839dd0146ac5f3f1645e842", "alt": "Three horizontal bars of 100 percent each, split into the part carried by moving charges, in grey, and the part that is a changing electric field, in the accent colour. The copper wire is all moving charges. The air gap of a capacitor is all changing field. The paper gap is 63 percent moving bound charges and 37 percent changing field."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-mis-charges", "source": "figs/E1/e1-12-mis-charges.py", "function": "mis_charges", "labels": ["fig:mxw-mis-charges"], "sha256": "979e2f4cc1f6bdda96d10f821f8b2cb426da37440839dd0146ac5f3f1645e842", "sidecar": "db55fb6d84ce0df3006097a2cdc11134f4c3770be7e2429176eda90c47ef4d1d", "alt": "Three horizontal bars of 100 percent each, split into the part carried by moving charges, in grey, and the part that is a changing electric field, in the accent colour. The copper wire is all moving charges. The air gap of a capacitor is all changing field. The paper gap is 63 percent moving bound charges and 37 percent changing field."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.49pt" height="169.11pt" viewBox="0 0 255.49 169.11">
 <!-- figure e1-03-closed-sign from figs/E1/e1-03-closed-sign.py, function closed; fig:gau-closed-sign -->
-<metadata id="m3-figure">{"name": "e1-03-closed-sign", "source": "figs/E1/e1-03-closed-sign.py", "function": "closed", "labels": ["fig:gau-closed-sign"], "sha256": "2e18ed6d5bfc9a34fd0c298e7f2f93ac50a6dbd13c4e7afccc62fb09d605ae7f", "alt": "The cross-section of a closed surface in a uniform field that points to the right. Arrows of the outward normal stand on the curve. On the right side the field leaves and the flux is positive; on the left side it enters and the flux is negative. Each field line enters once and leaves once, so the total flux is zero."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-closed-sign", "source": "figs/E1/e1-03-closed-sign.py", "function": "closed", "labels": ["fig:gau-closed-sign"], "sha256": "9f3afd9f6404aee8f5ed64a22f1953c5e9a1f2f3d31bd0d8843d9b893f02e8e2", "sidecar": "5ae1a9593faa74fefda7dcf3bbb6eb0b79138d75a413535b42f7fd43d4384c4a", "alt": "The cross-section of a closed surface in a uniform field that points to the right. Arrows of the outward normal stand on the curve. On the right side the field leaves and the flux is positive; on the left side it enters and the flux is negative. Each field line enters once and leaves once, so the total flux is zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

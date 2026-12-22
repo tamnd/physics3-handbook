@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.47pt" height="149.68pt" viewBox="0 0 258.47 149.68">
 <!-- figure m1-08-skid-to-roll from figs/M1/m1-08-skid-to-roll.py, function skid; fig:skid-to-roll -->
-<metadata id="m3-figure">{"name": "m1-08-skid-to-roll", "source": "figs/M1/m1-08-skid-to-roll.py", "function": "skid", "labels": ["fig:skid-to-roll"], "sha256": "44a130045529a531ea67f869e38fb00812c108d103411d4272abe028ebc43236", "alt": "A graph of speed in metres per second against time in seconds, from 0 to 4 s. The speed v of the centre of the ball starts at 8 and falls on a straight line. The speed omega R of the rim about the centre starts at zero and rises on a steeper straight line. The two lines meet at t 1, 2.33 s, at 5.7 metres per second. After that one flat line at 5.7 shows that the ball rolls without slipping."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-skid-to-roll", "source": "figs/M1/m1-08-skid-to-roll.py", "function": "skid", "labels": ["fig:skid-to-roll"], "sha256": "df2bc29c989e2e9a94ac4da9026ea30b0137231751363673708824bcef170211", "alt": "A graph of speed in metres per second against time in seconds, from 0 to 4 s. The speed v of the centre of the ball starts at 8 and falls on a straight line. The speed omega R of the rim about the centre starts at zero and rises on a steeper straight line. The two lines meet at t 1, 2.33 s, at 5.7 metres per second. After that one flat line at 5.7 shows that the ball rolls without slipping."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

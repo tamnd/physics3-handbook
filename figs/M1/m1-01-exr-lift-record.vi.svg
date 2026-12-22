@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.64pt" height="106.55pt" viewBox="0 0 294.64 106.55">
 <!-- figure m1-01-exr-lift-record from figs/M1/m1-01-exr-lift-record.py, function lift; fig:exr-lift-record -->
-<metadata id="m3-figure">{"name": "m1-01-exr-lift-record", "source": "figs/M1/m1-01-exr-lift-record.py", "function": "lift", "labels": ["fig:exr-lift-record"], "sha256": "b897b0582d212c45492831fba318e7e6de109aa30356c2de0e978db527639058", "alt": "An acceleration graph against time from 0 to 15 seconds: 0.8 metres per second squared from 0 to 2.5 seconds, zero from 2.5 to 12.5 seconds, and minus 0.8 from 12.5 to 15 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-exr-lift-record", "source": "figs/M1/m1-01-exr-lift-record.py", "function": "lift", "labels": ["fig:exr-lift-record"], "sha256": "b897b0582d212c45492831fba318e7e6de109aa30356c2de0e978db527639058", "sidecar": "a34ae4c6d66509980889ca664287ad932fb5bf4e3ab2a6fbe619aa70f669320f", "alt": "An acceleration graph against time from 0 to 15 seconds: 0.8 metres per second squared from 0 to 2.5 seconds, zero from 2.5 to 12.5 seconds, and minus 0.8 from 12.5 to 15 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.92pt" height="161.44pt" viewBox="0 0 378.92 161.44">
 <!-- figure e1-03-coax from figs/E1/e1-03-coax.py, function coax; fig:gau-coax -->
-<metadata id="m3-figure">{"name": "e1-03-coax", "source": "figs/E1/e1-03-coax.py", "function": "coax", "labels": ["fig:gau-coax"], "sha256": "6d9a7deebc4c33ebc1021190c86078628c617cdb1dc62fbd85f0f1113e5e36fb", "alt": "(a) The end view of a coaxial cable: a positive inner wire, a negative outer tube, two dashed circles, one between the conductors and one outside the tube, and field arrows that point outward from the wire to the tube and get shorter with distance. (b) A graph of the field against r from 0 to 5 millimetres: zero in the wire, about 90 kilonewtons per coulomb at its surface, falling as one over r to the tube, and zero outside."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-coax", "source": "figs/E1/e1-03-coax.py", "function": "coax", "labels": ["fig:gau-coax"], "sha256": "57455dd516ff85f0633db47446ffdfddeb321f0df3932abed961946d40e40eb9", "alt": "(a) The end view of a coaxial cable: a positive inner wire, a negative outer tube, two dashed circles, one between the conductors and one outside the tube, and field arrows that point outward from the wire to the tube and get shorter with distance. (b) A graph of the field against r from 0 to 5 millimetres: zero in the wire, about 90 kilonewtons per coulomb at its surface, falling as one over r to the tube, and zero outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

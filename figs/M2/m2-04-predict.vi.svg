@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.45pt" height="154.87pt" viewBox="0 0 294.45 154.87">
 <!-- figure m2-04-predict from figs/M2/m2-04-predict.py, function predict; fig:cpl-predict -->
-<metadata id="m3-figure">{"name": "m2-04-predict", "source": "figs/M2/m2-04-predict.py", "function": "predict", "labels": ["fig:cpl-predict"], "sha256": "aad7aae613f4db75d1b24d5364c62ae7b4e80549bb862964e71456e01d705d75", "alt": "Two chairs stand back to back, with a slack string between the tops of their backs. Two bottles hang on equal threads from the string. Bottle 1, on the left, is pulled aside to the left, so its thread is tilted. Bottle 2 hangs straight down at rest."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-predict", "source": "figs/M2/m2-04-predict.py", "function": "predict", "labels": ["fig:cpl-predict"], "sha256": "aad7aae613f4db75d1b24d5364c62ae7b4e80549bb862964e71456e01d705d75", "sidecar": "6fbae538b255984d451709543ddcd788f6db9b50cd7574aebb312b7e25946aa0", "alt": "Two chairs stand back to back, with a slack string between the tops of their backs. Two bottles hang on equal threads from the string. Bottle 1, on the left, is pulled aside to the left, so its thread is tilted. Bottle 2 hangs straight down at rest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

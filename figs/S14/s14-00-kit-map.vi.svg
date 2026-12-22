@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.72pt" height="192.65pt" viewBox="0 0 346.72 192.65">
 <!-- figure s14-00-kit-map from figs/S14/s14-00-kit-map.py, function kit_map; fig:s14-kit-map -->
-<metadata id="m3-figure">{"name": "s14-00-kit-map", "source": "figs/S14/s14-00-kit-map.py", "function": "kit_map", "labels": ["fig:s14-kit-map"], "sha256": "7e464081edd9cd1417c2f08f3b33b128ed5c374aa830d58da8a75f29a52cc120", "alt": "A grid with the thirteen items of the kit in rows and the thirteen chapters in columns. A dot marks each chapter that uses an item. The tape measure is used in every chapter. The phone with phyphox is used in Chapters 1, 4, 7 and 9, and the computer with Tracker in Chapters 2, 3, 5, 6, 11 and 13."}</metadata>
+<metadata id="m3-figure">{"name": "s14-00-kit-map", "source": "figs/S14/s14-00-kit-map.py", "function": "kit_map", "labels": ["fig:s14-kit-map"], "sha256": "7e464081edd9cd1417c2f08f3b33b128ed5c374aa830d58da8a75f29a52cc120", "sidecar": "c60bb3c4369d716abeaa212b6dcf7b28ebe8efc0a4e91ec31ab5127de753ffcd", "alt": "A grid with the thirteen items of the kit in rows and the thirteen chapters in columns. A dot marks each chapter that uses an item. The tape measure is used in every chapter. The phone with phyphox is used in Chapters 1, 4, 7 and 9, and the computer with Tracker in Chapters 2, 3, 5, 6, 11 and 13."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

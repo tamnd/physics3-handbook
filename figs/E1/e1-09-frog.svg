@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.65pt" height="140.77pt" viewBox="0 0 376.65 140.77">
 <!-- figure e1-09-frog from figs/E1/e1-09-frog.py, function frog; fig:mmt-frog -->
-<metadata id="m3-figure">{"name": "e1-09-frog", "source": "figs/E1/e1-09-frog.py", "function": "frog", "labels": ["fig:mmt-frog"], "sha256": "769c23d9c3e5d3687f1ec56ba571adb2065ae1f6a7bfe7ce1dac08b606af47b3", "alt": "(a) The field on the axis of a model coil, 16 tesla at the centre, falling to about 1 tesla at 15 centimetres above it. (b) The product of the field and its fall with height, which rises from zero at the centre to a peak near the top end of the coil and then falls. A dashed horizontal line marks the level at which the magnetic push on water equals its weight. A dot marks where the curve crosses the line on its falling side, at about 7 centimetres: there the frog floats."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-frog", "source": "figs/E1/e1-09-frog.py", "function": "frog", "labels": ["fig:mmt-frog"], "sha256": "576d5581e489fd8e65123933190e25fc61aeebc1dae774acd380b6deb3181316", "alt": "(a) The field on the axis of a model coil, 16 tesla at the centre, falling to about 1 tesla at 15 centimetres above it. (b) The product of the field and its fall with height, which rises from zero at the centre to a peak near the top end of the coil and then falls. A dashed horizontal line marks the level at which the magnetic push on water equals its weight. A dot marks where the curve crosses the line on its falling side, at about 7 centimetres: there the frog floats."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

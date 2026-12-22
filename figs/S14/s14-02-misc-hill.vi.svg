@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.75pt" height="107pt" viewBox="0 0 359.75 107">
 <!-- figure s14-02-misc-hill from figs/S14/s14-02-misc-hill.py, function hill; fig:vel-misc-hill -->
-<metadata id="m3-figure">{"name": "s14-02-misc-hill", "source": "figs/S14/s14-02-misc-hill.py", "function": "hill", "labels": ["fig:vel-misc-hill"], "sha256": "675f7cd48bea80d362091cc2010ea58135d7cef6a1b4f643f230e17d1ff23219", "alt": "Two panels. (a) A side view of a road that rises in a smooth hump and falls again. A simple cyclist stands at the foot of the hill on the left, with an arrow along the road to the right. (b) A graph of position x from 0 to 400 metres against time t from 0 to 80 seconds. A straight line rises gently from 0 m at 0 s to 200 m at 50 s, then more steeply to 400 m at 70 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-misc-hill", "source": "figs/S14/s14-02-misc-hill.py", "function": "hill", "labels": ["fig:vel-misc-hill"], "sha256": "675f7cd48bea80d362091cc2010ea58135d7cef6a1b4f643f230e17d1ff23219", "sidecar": "da5bb2c493d7e8ababf9d91fbe7967b647fa839adfd41ab0814322194c74cca1", "alt": "Two panels. (a) A side view of a road that rises in a smooth hump and falls again. A simple cyclist stands at the foot of the hill on the left, with an arrow along the road to the right. (b) A graph of position x from 0 to 400 metres against time t from 0 to 80 seconds. A straight line rises gently from 0 m at 0 s to 200 m at 50 s, then more steeply to 400 m at 70 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.6pt" height="169.85pt" viewBox="0 0 367.6 169.85">
 <!-- figure e1-09-grape-force from figs/E1/e1-09-grape-force.py, function grape; fig:mmt-grape-force -->
-<metadata id="m3-figure">{"name": "e1-09-grape-force", "source": "figs/E1/e1-09-grape-force.py", "function": "grape", "labels": ["fig:mmt-grape-force"], "sha256": "375850ccee1702a45f6b1742d521a62e2d697911e9efdcdd6101691328529cd7", "alt": "(a) A side view, to scale, of a stack of four disc magnets with a grape just above it. (b) A graph of the field of the stack along its axis against the height above its top face, from 0 to 30 millimetres. The field is 0.3 tesla at the bottom of the grape and falls quickly with height; a band marks the heights that the grape fills."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-grape-force", "source": "figs/E1/e1-09-grape-force.py", "function": "grape", "labels": ["fig:mmt-grape-force"], "sha256": "b0b1e25a3d2d2c2d341e700ac0d9df4d040a2f518b9c2486a9a657f2210feed2", "sidecar": "957be7782e7203c2ff7396e04df0d90b77dee755007d2f8bb548f2eaf9290dbe", "alt": "(a) A side view, to scale, of a stack of four disc magnets with a grape just above it. (b) A graph of the field of the stack along its axis against the height above its top face, from 0 to 30 millimetres. The field is 0.3 tesla at the bottom of the grape and falls quickly with height; a band marks the heights that the grape fills."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.34pt" height="132.78pt" viewBox="0 0 209.34 132.78">
 <!-- figure m1-13-inertial-force-vector from figs/M1/m1-13-inertial-force-vector.py, function vectors; fig:inertial-force-vector -->
-<metadata id="m3-figure">{"name": "m1-13-inertial-force-vector", "source": "figs/M1/m1-13-inertial-force-vector.py", "function": "vectors", "labels": ["fig:inertial-force-vector"], "sha256": "bcc50f1cee1eca2d74e02c65a6544eda621dd532bfa0e9883800b2a2760b93be", "alt": "Two sets of axes. The axes of S have their origin O at the lower left. The axes of S' are parallel to them, with the origin O' up and to the right. An arrow R goes from O to O', an arrow r from O to a body P, and an arrow r' from O' to P, so that r is R plus r'. An arrow A at O' shows the acceleration of the frame S'."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-inertial-force-vector", "source": "figs/M1/m1-13-inertial-force-vector.py", "function": "vectors", "labels": ["fig:inertial-force-vector"], "sha256": "bcc50f1cee1eca2d74e02c65a6544eda621dd532bfa0e9883800b2a2760b93be", "sidecar": "6c9da34e7ae2dd17e2e579eef5ba6a3f8bfe059eebeee53cbacd97947c6330c5", "alt": "Two sets of axes. The axes of S have their origin O at the lower left. The axes of S' are parallel to them, with the origin O' up and to the right. An arrow R goes from O to O', an arrow r from O to a body P, and an arrow r' from O' to P, so that r is R plus r'. An arrow A at O' shows the acceleration of the frame S'."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

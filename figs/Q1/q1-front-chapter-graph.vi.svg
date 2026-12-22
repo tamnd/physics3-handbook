@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="110.03pt" viewBox="0 0 377.57 110.03">
 <!-- figure q1-front-chapter-graph from figs/Q1/q1-front-chapter-graph.py, function chapter_graph; fig:q1-chapter-graph -->
-<metadata id="m3-figure">{"name": "q1-front-chapter-graph", "source": "figs/Q1/q1-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:q1-chapter-graph"], "sha256": "26ba55a8ef650957e8352b2a10018dcd1c9f936bb6fd1e4de9115813c33b40da", "alt": "Three rounded boxes in a row, one for each part of the book, with the numbers and titles of its chapters. Part I Light and heat is on the left, Part II Atoms and nuclei in the middle, Part III Matter waves on the right. Arrows go from Part I to Part II, from Part II to Part III, and over the top from Part I to Part III."}</metadata>
+<metadata id="m3-figure">{"name": "q1-front-chapter-graph", "source": "figs/Q1/q1-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:q1-chapter-graph"], "sha256": "26ba55a8ef650957e8352b2a10018dcd1c9f936bb6fd1e4de9115813c33b40da", "sidecar": "c2476236808a86bda596a990650d43e84e4d58497d3b14df6306e53bc5b7e7cc", "alt": "Three rounded boxes in a row, one for each part of the book, with the numbers and titles of its chapters. Part I Light and heat is on the left, Part II Atoms and nuclei in the middle, Part III Matter waves on the right. Arrows go from Part I to Part II, from Part II to Part III, and over the top from Part I to Part III."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

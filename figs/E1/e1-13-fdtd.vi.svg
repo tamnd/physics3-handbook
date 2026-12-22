@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.93pt" height="202.7pt" viewBox="0 0 376.93 202.7">
 <!-- figure e1-13-fdtd from figs/E1/e1-13-fdtd.py, function fdtd; fig:emw-fdtd -->
-<metadata id="m3-figure">{"name": "e1-13-fdtd", "source": "figs/E1/e1-13-fdtd.py", "function": "fdtd", "labels": ["fig:emw-fdtd"], "sha256": "97edb76688246517a2b06758f252225fe93d382e65e12d6d3144e38101ab7c99", "alt": "Three graphs, one above the other, of the field E x against z. On the right of each graph a grey band marks a slab with epsilon equal to 4 epsilon 0. In the first graph a bump of height 1 moves toward the slab. In the second the bump has reached the face of the slab. In the third, a bump of height minus one third, upside down, moves back to the left, and a narrower bump of height two thirds moves on inside the slab."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-fdtd", "source": "figs/E1/e1-13-fdtd.py", "function": "fdtd", "labels": ["fig:emw-fdtd"], "sha256": "97edb76688246517a2b06758f252225fe93d382e65e12d6d3144e38101ab7c99", "sidecar": "36f8980d4b67e7b65f1a170c4917ba5da6b1b4f30c65dabf6b1eb9cce6761abb", "alt": "Three graphs, one above the other, of the field E x against z. On the right of each graph a grey band marks a slab with epsilon equal to 4 epsilon 0. In the first graph a bump of height 1 moves toward the slab. In the second the bump has reached the face of the slab. In the third, a bump of height minus one third, upside down, moves back to the left, and a narrower bump of height two thirds moves on inside the slab."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

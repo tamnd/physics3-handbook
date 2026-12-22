@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.65pt" height="129.69pt" viewBox="0 0 300.65 129.69">
 <!-- figure q1-01-lab-spectra from figs/Q1/q1-01-lab-spectra.py, function spectra; fig:cri-lab-spectra -->
-<metadata id="m3-figure">{"name": "q1-01-lab-spectra", "source": "figs/Q1/q1-01-lab-spectra.py", "function": "spectra", "labels": ["fig:cri-lab-spectra"], "sha256": "60a57b92f281661ea262272fc27d86c82608e86156e4837247ba87ebf7c0d387", "alt": "Two curves of relative brightness against the wavelength from 400 to 700 nm. The white LED curve has a narrow tall peak at 452 nm and a broad lower hump with its top near 560 nm. The filament bulb curve rises from near zero at about 420 nm to a broad maximum near 628 nm and falls steeply near 680 nm. The region beyond 579 nm is shaded as outside the calibration."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-lab-spectra", "source": "figs/Q1/q1-01-lab-spectra.py", "function": "spectra", "labels": ["fig:cri-lab-spectra"], "sha256": "14b0478cfa4630d7a2fd412c22fd55ebfa4a8395d44e2a774a77b2cddb06e770", "sidecar": "6b854f744316f5fc8c4d79aa7dd09d2b02bc3577ee3fcc5fa264b68abd862caa", "alt": "Two curves of relative brightness against the wavelength from 400 to 700 nm. The white LED curve has a narrow tall peak at 452 nm and a broad lower hump with its top near 560 nm. The filament bulb curve rises from near zero at about 420 nm to a broad maximum near 628 nm and falls steeply near 680 nm. The region beyond 579 nm is shaded as outside the calibration."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

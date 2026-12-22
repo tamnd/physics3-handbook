@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.81pt" height="233.24pt" viewBox="0 0 375.81 233.24">
 <!-- figure s14-00-chapter-graph from figs/S14/s14-00-chapter-graph.py, function chapter_graph; fig:s14-chapter-graph -->
-<metadata id="m3-figure">{"name": "s14-00-chapter-graph", "source": "figs/S14/s14-00-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:s14-chapter-graph"], "sha256": "142d1a7fcaabf2254377cf093c6fcb0203e17dd466367b8b0a995ae9122ed472", "alt": "Two rounded boxes side by side, with the numbers and titles of the chapters of each part. Part I Describing motion is on the left with Chapters 1 to 5, and Part II Newton's laws is on the right with Chapters 6 to 13. An arrow goes from Part I to Part II. Below the boxes is a grid with three reading paths in rows and the thirteen chapters in columns, with a dot for each chapter on a path."}</metadata>
+<metadata id="m3-figure">{"name": "s14-00-chapter-graph", "source": "figs/S14/s14-00-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:s14-chapter-graph"], "sha256": "142d1a7fcaabf2254377cf093c6fcb0203e17dd466367b8b0a995ae9122ed472", "sidecar": "b096ac99ab2d7fc258f7507bc08034eba0e18b55ae7b302a3f2d28283af6a349", "alt": "Two rounded boxes side by side, with the numbers and titles of the chapters of each part. Part I Describing motion is on the left with Chapters 1 to 5, and Part II Newton's laws is on the right with Chapters 6 to 13. An arrow goes from Part I to Part II. Below the boxes is a grid with three reading paths in rows and the thirteen chapters in columns, with a dot for each chapter on a path."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

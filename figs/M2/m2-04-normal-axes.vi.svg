@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.87pt" height="212.47pt" viewBox="0 0 298.87 212.47">
 <!-- figure m2-04-normal-axes from figs/M2/m2-04-normal-axes.py, function normal_axes; fig:cpl-normal-axes -->
-<metadata id="m3-figure">{"name": "m2-04-normal-axes", "source": "figs/M2/m2-04-normal-axes.py", "function": "normal_axes", "labels": ["fig:cpl-normal-axes"], "sha256": "b33fc9b49a0a36e1883182132e059553024e7e9d71aaf7a0f0a2c1b8a2fcfeb7", "alt": "Two perpendicular axes x 1 and x 2. Two more axes, q 1 and q 2, run along the diagonals: q 1 up and to the right, and q 2 down and to the right. A point P in the first quadrant has dashed lines to both pairs of axes. Its feet on the x axes are marked x 1 and x 2, and its feet on the diagonal axes are marked q 1 over root 2 and q 2 over root 2."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-normal-axes", "source": "figs/M2/m2-04-normal-axes.py", "function": "normal_axes", "labels": ["fig:cpl-normal-axes"], "sha256": "b33fc9b49a0a36e1883182132e059553024e7e9d71aaf7a0f0a2c1b8a2fcfeb7", "sidecar": "3a3688dcbee5c4e57cd5477c05e7ac71cf5ea3f0392c45b402f9fbf430ef26aa", "alt": "Two perpendicular axes x 1 and x 2. Two more axes, q 1 and q 2, run along the diagonals: q 1 up and to the right, and q 2 down and to the right. A point P in the first quadrant has dashed lines to both pairs of axes. Its feet on the x axes are marked x 1 and x 2, and its feet on the diagonal axes are marked q 1 over root 2 and q 2 over root 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

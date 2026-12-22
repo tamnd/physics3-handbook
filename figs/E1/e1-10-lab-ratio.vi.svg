@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.47pt" height="131.03pt" viewBox="0 0 293.47 131.03">
 <!-- figure e1-10-lab-ratio from figs/E1/e1-10-lab-ratio.py, function lab_ratio; fig:far-lab-ratio -->
-<metadata id="m3-figure">{"name": "e1-10-lab-ratio", "source": "figs/E1/e1-10-lab-ratio.py", "function": "lab_ratio", "labels": ["fig:far-lab-ratio"], "sha256": "4bf29297203f50d5c6ee07b26a5fce859826d604f1238b62c976b2036b826f1a", "alt": "A graph of the terminal speed of the magnet, 0 to 0.25 metres per second, against 1 over sigma w, 0 to 5 in units of 10 to the minus 5 per siemens. A straight line rises from the origin. Three points lie on it: copper at 0.11 metres per second, aluminium 6063 at 0.17 and aluminium 6061 at 0.21."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-lab-ratio", "source": "figs/E1/e1-10-lab-ratio.py", "function": "lab_ratio", "labels": ["fig:far-lab-ratio"], "sha256": "4bf29297203f50d5c6ee07b26a5fce859826d604f1238b62c976b2036b826f1a", "sidecar": "94c138aa0ae7edcf588234a9c12c2147bc169b22e991a05b1eb41887b07f351d", "alt": "A graph of the terminal speed of the magnet, 0 to 0.25 metres per second, against 1 over sigma w, 0 to 5 in units of 10 to the minus 5 per siemens. A straight line rises from the origin. Three points lie on it: copper at 0.11 metres per second, aluminium 6063 at 0.17 and aluminium 6061 at 0.21."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.83pt" height="124.3pt" viewBox="0 0 361.83 124.3">
 <!-- figure e1-03-gauss-surfaces from figs/E1/e1-03-gauss-surfaces.py, function surfaces; fig:gau-gauss-surfaces -->
-<metadata id="m3-figure">{"name": "e1-03-gauss-surfaces", "source": "figs/E1/e1-03-gauss-surfaces.py", "function": "surfaces", "labels": ["fig:gau-gauss-surfaces"], "sha256": "094d293c0bb66463032f6b3fb1f43f4101ed205584295106ec5e1cf81a0d6367", "alt": "(a) A small charged ball inside a larger dashed sphere of radius r, with field arrows pointing out through the sphere. (b) A long vertical line of charge inside a dashed cylinder of radius r and length L, with field arrows pointing straight out through its side. (c) A flat sheet of charge with a short dashed cylinder across it; field arrows point up through its top face and down through its bottom face."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-gauss-surfaces", "source": "figs/E1/e1-03-gauss-surfaces.py", "function": "surfaces", "labels": ["fig:gau-gauss-surfaces"], "sha256": "76eb2b6b3d4714dbc12bb1dcbf3f46679634335a22c9d54c4e0f6991846a05af", "sidecar": "4e7d55f74e2c66400886f5416d178d300d4231b3f047d9059f3090da7e9281e3", "alt": "(a) A small charged ball inside a larger dashed sphere of radius r, with field arrows pointing out through the sphere. (b) A long vertical line of charge inside a dashed cylinder of radius r and length L, with field arrows pointing straight out through its side. (c) A flat sheet of charge with a short dashed cylinder across it; field arrows point up through its top face and down through its bottom face."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

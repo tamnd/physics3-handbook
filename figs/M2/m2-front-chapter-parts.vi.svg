@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="45.71pt" viewBox="0 0 377.57 45.71">
 <!-- figure m2-front-chapter-parts from figs/M2/m2-front-chapter-parts.py, function chapter_parts; fig:m2-chapter-parts -->
-<metadata id="m3-figure">{"name": "m2-front-chapter-parts", "source": "figs/M2/m2-front-chapter-parts.py", "function": "chapter_parts", "labels": ["fig:m2-chapter-parts"], "sha256": "e6001f45a434ef9767a770f11e74f9fa2daed238272de52084bc61c86cd2ee22", "alt": "Ten boxes in two rows of five, joined by arrows in reading order. The first row is Opening, Goals, Are you ready?, Predict and Sections. An arrow goes down from Sections to the second row: Lab, Misconceptions, Summary, Problems and Notes. The boxes Sections and Lab are tinted."}</metadata>
+<metadata id="m3-figure">{"name": "m2-front-chapter-parts", "source": "figs/M2/m2-front-chapter-parts.py", "function": "chapter_parts", "labels": ["fig:m2-chapter-parts"], "sha256": "e6001f45a434ef9767a770f11e74f9fa2daed238272de52084bc61c86cd2ee22", "sidecar": "32bea8538803586ac859262fd6de76ee945e32fb298eba819913dc4ea8b129a0", "alt": "Ten boxes in two rows of five, joined by arrows in reading order. The first row is Opening, Goals, Are you ready?, Predict and Sections. An arrow goes down from Sections to the second row: Lab, Misconceptions, Summary, Problems and Notes. The boxes Sections and Lab are tinted."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

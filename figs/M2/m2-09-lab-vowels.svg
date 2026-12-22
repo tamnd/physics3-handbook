@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.16pt" height="236.2pt" viewBox="0 0 375.16 236.2">
 <!-- figure m2-09-lab-vowels from figs/M2/m2-09-lab-vowels.py, function lab_vowels; fig:fou-lab-vowels -->
-<metadata id="m3-figure">{"name": "m2-09-lab-vowels", "source": "figs/M2/m2-09-lab-vowels.py", "function": "lab_vowels", "labels": ["fig:fou-lab-vowels"], "sha256": "7647b266c4e82e1c1795d4b9fa36c2c274665692435a973135ba2e3ce3b28d3f", "alt": "Three line spectra, one above the other, for the vowels of hod, heed and who'd, from 0 to 3.5 kilohertz and from minus 50 to 0 decibels. The lines are evenly spaced, about 125 hertz apart. In each spectrum the tenth line, near 1.2 to 1.3 kilohertz, has a small open circle, and two lines are coloured: for hod at 0.73 and 1.10 kilohertz, for heed at 0.26 and 2.33 kilohertz, and for who'd at 0.26 and 0.89 kilohertz."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-lab-vowels", "source": "figs/M2/m2-09-lab-vowels.py", "function": "lab_vowels", "labels": ["fig:fou-lab-vowels"], "sha256": "77f24f98601aaa518ec503a552af0558ef7ccf70e05309d9ab06414f8ae6fd44", "alt": "Three line spectra, one above the other, for the vowels of hod, heed and who'd, from 0 to 3.5 kilohertz and from minus 50 to 0 decibels. The lines are evenly spaced, about 125 hertz apart. In each spectrum the tenth line, near 1.2 to 1.3 kilohertz, has a small open circle, and two lines are coloured: for hod at 0.73 and 1.10 kilohertz, for heed at 0.26 and 2.33 kilohertz, and for who'd at 0.26 and 0.89 kilohertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

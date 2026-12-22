@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.43pt" height="129.15pt" viewBox="0 0 260.43 129.15">
 <!-- figure f3-03-gaussian from figs/F3/f3-03-gaussian.py, function gauss; fig:itg-gaussian -->
-<metadata id="m3-figure">{"name": "f3-03-gaussian", "source": "figs/F3/f3-03-gaussian.py", "function": "gauss", "labels": ["fig:itg-gaussian"], "sha256": "c13b5ed6fc401e10c5d1cf1a2b2ee99c0cd47599d6685eda499a5277e76251d8", "alt": "A graph of e to the minus x squared against x from -3 to 3: a bell with its peak 1 at x = 0, falling to almost zero by x = 2 on each side. The area under the bell from x = 0 to x = 2 is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-gaussian", "source": "figs/F3/f3-03-gaussian.py", "function": "gauss", "labels": ["fig:itg-gaussian"], "sha256": "c13b5ed6fc401e10c5d1cf1a2b2ee99c0cd47599d6685eda499a5277e76251d8", "sidecar": "1e36d512ea9c283938377b3c0dd1b9a67d1cb6cf771db3cfe62fb02db5f0722f", "alt": "A graph of e to the minus x squared against x from -3 to 3: a bell with its peak 1 at x = 0, falling to almost zero by x = 2 on each side. The area under the bell from x = 0 to x = 2 is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

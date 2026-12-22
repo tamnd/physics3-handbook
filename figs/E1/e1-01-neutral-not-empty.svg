@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.44pt" height="89.09pt" viewBox="0 0 377.44 89.09">
 <!-- figure e1-01-neutral-not-empty from figs/E1/e1-01-neutral-not-empty.py, function neutral; fig:chg-neutral-not-empty -->
-<metadata id="m3-figure">{"name": "e1-01-neutral-not-empty", "source": "figs/E1/e1-01-neutral-not-empty.py", "function": "neutral", "labels": ["fig:chg-neutral-not-empty"], "sha256": "609f9887547d8b0fa1a2b0b7e575afb6fb8cb8fc18e5231ad98627e660b44524", "alt": "Three boxes of the same size, each filled with many plus and minus signs. The first, labelled neutral, has 24 plus signs and 24 minus signs. The second, labelled negative, has 24 plus signs and 27 minus signs. The third, labelled positive, has 24 plus signs and 21 minus signs."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-neutral-not-empty", "source": "figs/E1/e1-01-neutral-not-empty.py", "function": "neutral", "labels": ["fig:chg-neutral-not-empty"], "sha256": "bb6b780c9871967583821cb47c0c71862def7ddd642f3a1cb33167c930b17d49", "alt": "Three boxes of the same size, each filled with many plus and minus signs. The first, labelled neutral, has 24 plus signs and 24 minus signs. The second, labelled negative, has 24 plus signs and 27 minus signs. The third, labelled positive, has 24 plus signs and 21 minus signs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="107.74pt" viewBox="0 0 374.36 107.74">
 <!-- figure m2-02-exr-trace from figs/M2/m2-02-exr-trace.py, function exr_trace; fig:dmp-exr-trace -->
-<metadata id="m3-figure">{"name": "m2-02-exr-trace", "source": "figs/M2/m2-02-exr-trace.py", "function": "exr_trace", "labels": ["fig:dmp-exr-trace"], "sha256": "5082a70b8afc31fc46f60e3c665e81ff9ac8335aac0f52eb49720530fe15ca12", "alt": "A graph of displacement in centimetres against time in seconds, from 0 to 4 seconds, on a fine grid. The curve starts at 4 centimetres and oscillates with a period of half a second, its maxima shrinking. Dots mark the maxima. The maximum at 2 seconds is at 1.4 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-exr-trace", "source": "figs/M2/m2-02-exr-trace.py", "function": "exr_trace", "labels": ["fig:dmp-exr-trace"], "sha256": "5082a70b8afc31fc46f60e3c665e81ff9ac8335aac0f52eb49720530fe15ca12", "sidecar": "a1636f04289b47c19a2142ebdbca0aa470c74a325152520699a755032e26e3be", "alt": "A graph of displacement in centimetres against time in seconds, from 0 to 4 seconds, on a fine grid. The curve starts at 4 centimetres and oscillates with a period of half a second, its maxima shrinking. Dots mark the maxima. The maximum at 2 seconds is at 1.4 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

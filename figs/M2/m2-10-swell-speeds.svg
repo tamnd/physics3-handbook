@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.43pt" height="137.32pt" viewBox="0 0 375.43 137.32">
 <!-- figure m2-10-swell-speeds from figs/M2/m2-10-swell-speeds.py, function speeds; fig:dsp-swell-speeds -->
-<metadata id="m3-figure">{"name": "m2-10-swell-speeds", "source": "figs/M2/m2-10-swell-speeds.py", "function": "speeds", "labels": ["fig:dsp-swell-speeds"], "sha256": "07d50761c82c3824e1a6345fe4ae6895cb51f3fb300336f05050327071d10d7c", "alt": "Left: two straight lines through the origin against the period of the waves, from 0 to 25 seconds. The upper line is the phase velocity and the lower line, half as steep, is the group velocity. At a period of 10 seconds the crests move at 15.6 metres per second and the energy at 7.8 metres per second. Right: the wavelength grows as the square of the period, from 156 metres at 10 seconds to 625 metres at 20 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-10-swell-speeds", "source": "figs/M2/m2-10-swell-speeds.py", "function": "speeds", "labels": ["fig:dsp-swell-speeds"], "sha256": "3fe5f762dfadba1ee5bd92f48afa64d2c43f83f0373479b33ef6e00526344b28", "alt": "Left: two straight lines through the origin against the period of the waves, from 0 to 25 seconds. The upper line is the phase velocity and the lower line, half as steep, is the group velocity. At a period of 10 seconds the crests move at 15.6 metres per second and the energy at 7.8 metres per second. Right: the wavelength grows as the square of the period, from 156 metres at 10 seconds to 625 metres at 20 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

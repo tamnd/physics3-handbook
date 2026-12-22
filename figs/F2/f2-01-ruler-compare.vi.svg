@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.19pt" height="142.16pt" viewBox="0 0 321.19 142.16">
 <!-- figure f2-01-ruler-compare from figs/F2/f2-01-ruler-compare.py, function ruler_compare; fig:msr-ruler-compare -->
-<metadata id="m3-figure">{"name": "f2-01-ruler-compare", "source": "figs/F2/f2-01-ruler-compare.py", "function": "ruler_compare", "labels": ["fig:msr-ruler-compare"], "sha256": "b20d7bc2932bb9f0143b7d8b4e72dfbf59075eb81ffb52088ed50a15837dcb11", "alt": "A ruler with a mark at each millimetre and numbers at 135, 140, 145 and 150 mm, and a pencil lying along it whose sharpened end is between the marks for 143 mm and 144 mm, nearer to 144. Below, a zoom of that part of the ruler shows the marks for 143 mm and 144 mm far apart and the end of the pencil between them, nearer to the mark for 144 mm."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-ruler-compare", "source": "figs/F2/f2-01-ruler-compare.py", "function": "ruler_compare", "labels": ["fig:msr-ruler-compare"], "sha256": "b20d7bc2932bb9f0143b7d8b4e72dfbf59075eb81ffb52088ed50a15837dcb11", "sidecar": "228943772e8c57b5e73d330da6cb5969eb679b0797c6e0d24f3447af01d6c448", "alt": "A ruler with a mark at each millimetre and numbers at 135, 140, 145 and 150 mm, and a pencil lying along it whose sharpened end is between the marks for 143 mm and 144 mm, nearer to 144. Below, a zoom of that part of the ruler shows the marks for 143 mm and 144 mm far apart and the end of the pencil between them, nearer to the mark for 144 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

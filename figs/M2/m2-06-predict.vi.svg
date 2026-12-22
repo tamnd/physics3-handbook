@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="94.79pt" viewBox="0 0 378.1 94.79">
 <!-- figure m2-06-predict from figs/M2/m2-06-predict.py, function predict; fig:weq-predict -->
-<metadata id="m3-figure">{"name": "m2-06-predict", "source": "figs/M2/m2-06-predict.py", "function": "predict", "labels": ["fig:weq-predict"], "sha256": "136da0b045757c2a0d191dd0696299e157f55743e69925882b8039670cebeb19", "alt": "Two drawings of a rope that ends at a wall on the right. (a) A tall pulse and a low pulse of the same width on the same rope, both moving to the right. (b) Two ropes whose left ends were moved up and down once, one slowly and one quickly; the slow motion made a wide pulse and the quick motion a narrow one."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-predict", "source": "figs/M2/m2-06-predict.py", "function": "predict", "labels": ["fig:weq-predict"], "sha256": "136da0b045757c2a0d191dd0696299e157f55743e69925882b8039670cebeb19", "sidecar": "720e1fd1b54ef90b4609ef303d5bb79ac4e3c01a0767f6c6f01c691510c7ad76", "alt": "Two drawings of a rope that ends at a wall on the right. (a) A tall pulse and a low pulse of the same width on the same rope, both moving to the right. (b) Two ropes whose left ends were moved up and down once, one slowly and one quickly; the slow motion made a wide pulse and the quick motion a narrow one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

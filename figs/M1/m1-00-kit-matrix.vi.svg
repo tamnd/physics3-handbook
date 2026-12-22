@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="220.51pt" viewBox="0 0 378.1 220.51">
 <!-- figure m1-00-kit-matrix from figs/M1/m1-00-kit-matrix.py, function matrix; fig:m1-kit-matrix -->
-<metadata id="m3-figure">{"name": "m1-00-kit-matrix", "source": "figs/M1/m1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:m1-kit-matrix"], "sha256": "0faf435437d5a3470be8b2c6324103b2a2c0ccdc12b7f0edf0cc4c3c3003ccd3", "alt": "A table of dots. The rows are eighteen items of the kit, from a phone with phyphox to a turntable; the columns are the thirteen chapters. The phone row has a dot in every column. Most other items have one, two or three dots."}</metadata>
+<metadata id="m3-figure">{"name": "m1-00-kit-matrix", "source": "figs/M1/m1-00-kit-matrix.py", "function": "matrix", "labels": ["fig:m1-kit-matrix"], "sha256": "0faf435437d5a3470be8b2c6324103b2a2c0ccdc12b7f0edf0cc4c3c3003ccd3", "sidecar": "be030a7e75579edcc42e41602fc056e894612ea1de5ea3fe4c5b02246209602b", "alt": "A table of dots. The rows are eighteen items of the kit, from a phone with phyphox to a turntable; the columns are the thirteen chapters. The phone row has a dot in every column. Most other items have one, two or three dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.31pt" height="95.4pt" viewBox="0 0 226.31 95.4">
 <!-- figure e1-05-exr-constant-v from figs/E1/e1-05-exr-constant-v.py, function exr_constant_v; fig:cap-exr-constant-v -->
-<metadata id="m3-figure">{"name": "e1-05-exr-constant-v", "source": "figs/E1/e1-05-exr-constant-v.py", "function": "exr_constant_v", "labels": ["fig:cap-exr-constant-v"], "sha256": "57d937539d1aa68776a655ecd0065b42e493ec4963ac6da347c7232f6dbfe405", "alt": "Two circuits side by side. Left: a battery V joined to two horizontal plates a gap d apart. Right: the same battery joined to the same plates, now a gap 2 d apart; the upper plate has an arrow pointing up. An arrow leads from the left circuit to the right one."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-exr-constant-v", "source": "figs/E1/e1-05-exr-constant-v.py", "function": "exr_constant_v", "labels": ["fig:cap-exr-constant-v"], "sha256": "57d937539d1aa68776a655ecd0065b42e493ec4963ac6da347c7232f6dbfe405", "sidecar": "2fd13c713a0729753dd4012e62ee3c9b903dd322f4a1ba8d5a41e78326006c8d", "alt": "Two circuits side by side. Left: a battery V joined to two horizontal plates a gap d apart. Right: the same battery joined to the same plates, now a gap 2 d apart; the upper plate has an arrow pointing up. An arrow leads from the left circuit to the right one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

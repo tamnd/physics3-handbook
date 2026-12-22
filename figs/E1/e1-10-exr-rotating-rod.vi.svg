@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="150.76pt" height="161.74pt" viewBox="0 0 150.76 161.74">
 <!-- figure e1-10-exr-rotating-rod from figs/E1/e1-10-exr-rotating-rod.py, function rotating_rod; fig:far-exr-rotating-rod -->
-<metadata id="m3-figure">{"name": "e1-10-exr-rotating-rod", "source": "figs/E1/e1-10-exr-rotating-rod.py", "function": "rotating_rod", "labels": ["fig:far-exr-rotating-rod"], "sha256": "db4753f8ccbcf83e623ef68e54507b16ed5b47ee4e9fe741161cf9e19da0d9f4", "alt": "A view from above. A metal rod turns counterclockwise about its end O, at the centre of a circular rail. Its other end touches the rail at the distance L from O. A curved arrow omega shows the turn, and crosses for a uniform field into the page fill the space round it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-exr-rotating-rod", "source": "figs/E1/e1-10-exr-rotating-rod.py", "function": "rotating_rod", "labels": ["fig:far-exr-rotating-rod"], "sha256": "db4753f8ccbcf83e623ef68e54507b16ed5b47ee4e9fe741161cf9e19da0d9f4", "sidecar": "ed4eb95361d7667846d5bfa07187065e0ccfdffff3831ae15dfabff4e384e8df", "alt": "A view from above. A metal rod turns counterclockwise about its end O, at the centre of a circular rail. Its other end touches the rail at the distance L from O. A curved arrow omega shows the turn, and crosses for a uniform field into the page fill the space round it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.17pt" height="62.21pt" viewBox="0 0 183.17 62.21">
 <!-- figure m1-04-exr-box-push from figs/M1/m1-04-exr-box-push.py, function box_push; fig:exr-box-push -->
-<metadata id="m3-figure">{"name": "m1-04-exr-box-push", "source": "figs/M1/m1-04-exr-box-push.py", "function": "box_push", "labels": ["fig:exr-box-push"], "sha256": "27bf3c056a91ce573b861d2cc7c634a608f43ea23f9355d98af5765e27e35ce7", "alt": "A box on a level floor. An arrow labelled F pushes it horizontally to the right from its left side. The box is marked 25 kilograms."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-exr-box-push", "source": "figs/M1/m1-04-exr-box-push.py", "function": "box_push", "labels": ["fig:exr-box-push"], "sha256": "27bf3c056a91ce573b861d2cc7c634a608f43ea23f9355d98af5765e27e35ce7", "sidecar": "ad57e09562ef74eaaa82b2421a7c9acdf57227457e5ab4ea24cb8a0be6c102a8", "alt": "A box on a level floor. An arrow labelled F pushes it horizontally to the right from its left side. The box is marked 25 kilograms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

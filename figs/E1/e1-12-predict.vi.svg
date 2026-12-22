@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.42pt" height="154.87pt" viewBox="0 0 284.42 154.87">
 <!-- figure e1-12-predict from figs/E1/e1-12-predict.py, function predict; fig:mxw-predict -->
-<metadata id="m3-figure">{"name": "e1-12-predict", "source": "figs/E1/e1-12-predict.py", "function": "predict", "labels": ["fig:mxw-predict"], "sha256": "ab5b4acbc9db0ab5391d11ec771daff85978e3b7139024b1b4b07bf011910508", "alt": "A side view of a capacitor: two vertical plates of half height R with a narrow gap, and a horizontal wire that enters the left plate and leaves the right plate, with the current I. Three points are marked: P1 in the gap at half the radius above the axis, P2 in the plane of the gap at twice the radius above the axis, and P3 above the wire, far to the left of the capacitor, also at twice the radius."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-predict", "source": "figs/E1/e1-12-predict.py", "function": "predict", "labels": ["fig:mxw-predict"], "sha256": "ab5b4acbc9db0ab5391d11ec771daff85978e3b7139024b1b4b07bf011910508", "sidecar": "6bc2d318accaa8954f9676c975ac9348a5e75d41be2fe0aceab4abb0017c8c28", "alt": "A side view of a capacitor: two vertical plates of half height R with a narrow gap, and a horizontal wire that enters the left plate and leaves the right plate, with the current I. Three points are marked: P1 in the gap at half the radius above the axis, P2 in the plane of the gap at twice the radius above the axis, and P3 above the wire, far to the left of the capacitor, also at twice the radius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

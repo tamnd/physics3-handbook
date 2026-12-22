@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.67pt" height="199.68pt" viewBox="0 0 368.67 199.68">
 <!-- figure b1-01-opening from figs/B1/b1-01-opening.py, function opening; fig:kck-opening -->
-<metadata id="m3-figure">{"name": "b1-01-opening", "source": "figs/B1/b1-01-opening.py", "function": "opening", "labels": ["fig:kck-opening"], "sha256": "bbc3faa0a9ff6a69f000687651fb0df566b339455bf2369ac96390228a525ae8", "alt": "A view from above of a free kick. A ball at the left starts 25 metres from a goal at the right. A dashed straight line goes from the ball to a point outside the lower post. A row of four players stands 9.15 metres from the ball. The solid path of the ball passes close below the row of players and bends upward into the goal, inside the lower post."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-opening", "source": "figs/B1/b1-01-opening.py", "function": "opening", "labels": ["fig:kck-opening"], "sha256": "bbc3faa0a9ff6a69f000687651fb0df566b339455bf2369ac96390228a525ae8", "sidecar": "4da84baf9768e69cc177311ff8b2a345f1aeefcc4a1c6ce4a9a930c715dc3c2f", "alt": "A view from above of a free kick. A ball at the left starts 25 metres from a goal at the right. A dashed straight line goes from the ball to a point outside the lower post. A row of four players stands 9.15 metres from the ball. The solid path of the ball passes close below the row of players and bends upward into the goal, inside the lower post."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

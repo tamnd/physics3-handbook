@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="290.74pt" height="179.38pt" viewBox="0 0 290.74 179.38">
 <!-- figure m1-03-initial-state from figs/M1/m1-03-second-law.py, function initial_state; fig:initial-state -->
-<metadata id="m3-figure">{"name": "m1-03-initial-state", "source": "figs/M1/m1-03-second-law.py", "function": "initial_state", "labels": ["fig:initial-state"], "sha256": "02d6ca62a6a137b73f3c63a32f64c51926547bd5e8c66f3af50fb987ebd6c98f", "alt": "Height against time for three balls thrown up from 1.5 metres with speeds of 0, 4 and 8 metres per second; the three curves start at the same point with different slopes, shown by dashed tangents."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-initial-state", "source": "figs/M1/m1-03-second-law.py", "function": "initial_state", "labels": ["fig:initial-state"], "sha256": "02d6ca62a6a137b73f3c63a32f64c51926547bd5e8c66f3af50fb987ebd6c98f", "sidecar": "8514426348ddf00bdafe0707f54686744b747745ab350026a2b75480aaf0f09b", "alt": "Height against time for three balls thrown up from 1.5 metres with speeds of 0, 4 and 8 metres per second; the three curves start at the same point with different slopes, shown by dashed tangents."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

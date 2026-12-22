@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.23pt" height="143.35pt" viewBox="0 0 270.23 143.35">
 <!-- figure m1-10-torque-any-point from figs/M1/m1-10-torque-any-point.py, function any_point; fig:torque-any-point -->
-<metadata id="m3-figure">{"name": "m1-10-torque-any-point", "source": "figs/M1/m1-10-torque-any-point.py", "function": "any_point", "labels": ["fig:torque-any-point"], "sha256": "b27abd0e88b5b86d26b7487251afa6f6a9b68706791005ced6a906a05217ff8e", "alt": "A plank on two supports, at its left end O and 1.6 metres to the right. Two arrows push up at the supports, 75 newtons and 125 newtons, and the weight of 200 newtons points down at the centre of the plank, 1.0 metre from O. A point P lies 0.5 metres to the left of the plank, and a point Q lies 0.8 metres above the plank, 1.3 metres from O. Dashed lines from P to each force show the lever arms about P."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-torque-any-point", "source": "figs/M1/m1-10-torque-any-point.py", "function": "any_point", "labels": ["fig:torque-any-point"], "sha256": "b27abd0e88b5b86d26b7487251afa6f6a9b68706791005ced6a906a05217ff8e", "sidecar": "9149ecaaeeb72e6c4fdfaffe7c97cc6eff4c3c98e5309628af263fcec09b6a07", "alt": "A plank on two supports, at its left end O and 1.6 metres to the right. Two arrows push up at the supports, 75 newtons and 125 newtons, and the weight of 200 newtons points down at the centre of the plank, 1.0 metre from O. A point P lies 0.5 metres to the left of the plank, and a point Q lies 0.8 metres above the plank, 1.3 metres from O. Dashed lines from P to each force show the lever arms about P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

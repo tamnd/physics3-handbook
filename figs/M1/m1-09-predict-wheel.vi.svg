@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="223.28pt" height="168.74pt" viewBox="0 0 223.28 168.74">
 <!-- figure m1-09-predict-wheel from figs/M1/m1-09-predict-wheel.py, function wheel; fig:predict-wheel -->
-<metadata id="m3-figure">{"name": "m1-09-predict-wheel", "source": "figs/M1/m1-09-predict-wheel.py", "function": "wheel", "labels": ["fig:predict-wheel"], "sha256": "b9c310943279387c697322f31e522f075353f43195145a8b3973e1d07a2342db", "alt": "A hook at the top holds a vertical string. The string is tied to the left end of a level axle. A bicycle wheel turns fast on the axle, seen almost edge on, with a curved arrow for its spin. A hand holds the right end of the axle. A question mark sits beside the hand."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-predict-wheel", "source": "figs/M1/m1-09-predict-wheel.py", "function": "wheel", "labels": ["fig:predict-wheel"], "sha256": "b9c310943279387c697322f31e522f075353f43195145a8b3973e1d07a2342db", "sidecar": "cb4376ef89dce3d7c0bcad1e00dd8dfb815f7d4cfeb05d4bc749748418b801c0", "alt": "A hook at the top holds a vertical string. The string is tied to the left end of a level axle. A bicycle wheel turns fast on the axle, seen almost edge on, with a curved arrow for its spin. A hand holds the right end of the axle. A question mark sits beside the hand."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

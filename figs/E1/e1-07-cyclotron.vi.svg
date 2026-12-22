@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="266.66pt" height="190.54pt" viewBox="0 0 266.66 190.54">
 <!-- figure e1-07-cyclotron from figs/E1/e1-07-cyclotron.py, function cyclotron; fig:mag-cyclotron -->
-<metadata id="m3-figure">{"name": "e1-07-cyclotron", "source": "figs/E1/e1-07-cyclotron.py", "function": "cyclotron", "labels": ["fig:mag-cyclotron"], "sha256": "654b8af8f71a9afcd57d21878b80a56f527ed6d31292daff997671aa6bd6ffbf", "alt": "A cyclotron seen from above: two hollow half discs, the D's, with a narrow gap between them, in a field B into the page shown by crosses. An alternating voltage source is joined to the two D's. A proton starts at S near the centre and moves on half circles that grow larger each time it crosses the gap, in a spiral against the turn of a clock, until it leaves at the edge."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-cyclotron", "source": "figs/E1/e1-07-cyclotron.py", "function": "cyclotron", "labels": ["fig:mag-cyclotron"], "sha256": "654b8af8f71a9afcd57d21878b80a56f527ed6d31292daff997671aa6bd6ffbf", "sidecar": "4496bbad2dae913e4e776ae2dd249d71e8f6ba6ca4a17608265019c7bb7cd8cd", "alt": "A cyclotron seen from above: two hollow half discs, the D's, with a narrow gap between them, in a field B into the page shown by crosses. An alternating voltage source is joined to the two D's. A proton starts at S near the centre and moves on half circles that grow larger each time it crosses the gap, in a spiral against the turn of a clock, until it leaves at the edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

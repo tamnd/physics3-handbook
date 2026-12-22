@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.3pt" height="178.6pt" viewBox="0 0 287.3 178.6">
 <!-- figure e1-02-summary-laws from figs/E1/e1-02-summary-laws.py, function laws; fig:efl-summary-laws -->
-<metadata id="m3-figure">{"name": "e1-02-summary-laws", "source": "figs/E1/e1-02-summary-laws.py", "function": "laws", "labels": ["fig:efl-summary-laws"], "sha256": "fc54a39728d4c38b8cfc6b9151b58058109329655d961e95accb2e49ce62c0b8", "alt": "A log-log graph of field strength against distance, from 0.1 to 10, with four straight lines through the point 1, 1: a flat line for a plane, a line of slope -1 for a long line of charge, a line of slope -2 for a point charge, and a line of slope -3 for a dipole far away."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-summary-laws", "source": "figs/E1/e1-02-summary-laws.py", "function": "laws", "labels": ["fig:efl-summary-laws"], "sha256": "fc54a39728d4c38b8cfc6b9151b58058109329655d961e95accb2e49ce62c0b8", "sidecar": "4380b9ae381500bc85f1f08206094787392ffbfcbc9083cd4eb9910f6f7dcef7", "alt": "A log-log graph of field strength against distance, from 0.1 to 10, with four straight lines through the point 1, 1: a flat line for a plane, a line of slope -1 for a long line of charge, a line of slope -2 for a point charge, and a line of slope -3 for a dipole far away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

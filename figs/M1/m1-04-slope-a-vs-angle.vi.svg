@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.07pt" height="163.81pt" viewBox="0 0 298.07 163.81">
 <!-- figure m1-04-slope-a-vs-angle from figs/M1/m1-04-slope-a-vs-angle.py, function slope_a; fig:slope-a-vs-angle -->
-<metadata id="m3-figure">{"name": "m1-04-slope-a-vs-angle", "source": "figs/M1/m1-04-slope-a-vs-angle.py", "function": "slope_a", "labels": ["fig:slope-a-vs-angle"], "sha256": "5a549c141a68b3e9f79247fb97ce06ef3c63f6895194585e8b720e1ad7ad678d", "alt": "A graph of the acceleration of a block on a slope against the angle of the slope, from 0 to 90 degrees. A dashed curve, without friction, rises from 0 to 9.81 metres per second squared at 90 degrees. A solid curve, with friction, stays at 0 up to 26.6 degrees, jumps to about 0.9, and then rises to 9.81 at 90 degrees, below the dashed curve."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-slope-a-vs-angle", "source": "figs/M1/m1-04-slope-a-vs-angle.py", "function": "slope_a", "labels": ["fig:slope-a-vs-angle"], "sha256": "5a549c141a68b3e9f79247fb97ce06ef3c63f6895194585e8b720e1ad7ad678d", "sidecar": "942adc4c435db928edc691fff836b75ea8f8665bbd83ca2939b0ff01f69ed35a", "alt": "A graph of the acceleration of a block on a slope against the angle of the slope, from 0 to 90 degrees. A dashed curve, without friction, rises from 0 to 9.81 metres per second squared at 90 degrees. A solid curve, with friction, stays at 0 up to 26.6 degrees, jumps to about 0.9, and then rises to 9.81 at 90 degrees, below the dashed curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

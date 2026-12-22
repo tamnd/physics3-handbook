@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.77pt" height="159.84pt" viewBox="0 0 301.77 159.84">
 <!-- figure m1-08-torque-cross-product from figs/M1/m1-08-torque-cross-product.py, function cross; fig:torque-cross-product -->
-<metadata id="m3-figure">{"name": "m1-08-torque-cross-product", "source": "figs/M1/m1-08-torque-cross-product.py", "function": "cross", "labels": ["fig:torque-cross-product"], "sha256": "7e5d0df2f0a1ee8a312efa6816f58241c8a1d2d051a5a00e33d0fd50e77ab8f4", "alt": "A view in space of a horizontal plane through a point O. The vector r goes from O to a point P in the plane, and a force F acts at P, also in the plane, at an angle phi to r. The torque vector tau stands up from O at right angles to the plane, so at right angles to both r and F."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-torque-cross-product", "source": "figs/M1/m1-08-torque-cross-product.py", "function": "cross", "labels": ["fig:torque-cross-product"], "sha256": "7e5d0df2f0a1ee8a312efa6816f58241c8a1d2d051a5a00e33d0fd50e77ab8f4", "sidecar": "273a6bf69bcb9d2dd6fd8605d59caf661ce15c215d4e79800d8d2b48a21f9885", "alt": "A view in space of a horizontal plane through a point O. The vector r goes from O to a point P in the plane, and a force F acts at P, also in the plane, at an angle phi to r. The torque vector tau stands up from O at right angles to the plane, so at right angles to both r and F."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

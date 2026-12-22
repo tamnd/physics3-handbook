@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.47pt" height="210.37pt" viewBox="0 0 377.47 210.37">
 <!-- figure m1-05-skater-throws-ball from figs/M1/m1-05-skater-throws-ball.py, function skater; fig:skater-throws-ball -->
-<metadata id="m3-figure">{"name": "m1-05-skater-throws-ball", "source": "figs/M1/m1-05-skater-throws-ball.py", "function": "skater", "labels": ["fig:skater-throws-ball"], "sha256": "9b7f979113b95fbfe225356ad161ef9c6d1303e5dfef04c12621eec6a6eb127f", "alt": "Three rows, one for each mass of the ball: 2 kg, 10 kg and 30 kg, thrown at 3 m/s by a person of 60 kg. One second after the throw the ball is 3 m to the right of where it left the hand, and the person has rolled left by 0.1 m, 0.5 m and 1.5 m. A dashed vertical line marks the centre of mass, which stays at its place before the throw."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-skater-throws-ball", "source": "figs/M1/m1-05-skater-throws-ball.py", "function": "skater", "labels": ["fig:skater-throws-ball"], "sha256": "9b7f979113b95fbfe225356ad161ef9c6d1303e5dfef04c12621eec6a6eb127f", "sidecar": "d485053546e9ffe5a76eb94f34e97c40888b7d50482ef6e60351c406114ad5b6", "alt": "Three rows, one for each mass of the ball: 2 kg, 10 kg and 30 kg, thrown at 3 m/s by a person of 60 kg. One second after the throw the ball is 3 m to the right of where it left the hand, and the person has rolled left by 0.1 m, 0.5 m and 1.5 m. A dashed vertical line marks the centre of mass, which stays at its place before the throw."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

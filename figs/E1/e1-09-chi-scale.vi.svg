@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.6pt" height="118.19pt" viewBox="0 0 373.6 118.19">
 <!-- figure e1-09-chi-scale from figs/E1/e1-09-chi-scale.py, function chi; fig:mmt-chi-scale -->
-<metadata id="m3-figure">{"name": "e1-09-chi-scale", "source": "figs/E1/e1-09-chi-scale.py", "function": "chi", "labels": ["fig:mmt-chi-scale"], "sha256": "f0cad95bb4d4683a55f32f91201626e8a6b1a3c8a1ad67ec6f874eaaabfc67b4", "alt": "A horizontal scale of the size of the magnetic susceptibility, from ten to the minus nine at the left to one at the right. Above the line, the paramagnetic materials: oxygen gas, sodium, aluminium, tungsten, platinum, liquid oxygen and gadolinium. Below the line, the diamagnetic materials: hydrogen gas, carbon dioxide, water, copper, silver, gold and bismuth. An arrow at the right end says that iron is far beyond the scale."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-chi-scale", "source": "figs/E1/e1-09-chi-scale.py", "function": "chi", "labels": ["fig:mmt-chi-scale"], "sha256": "f0cad95bb4d4683a55f32f91201626e8a6b1a3c8a1ad67ec6f874eaaabfc67b4", "sidecar": "4f64302c0eb7bdefee3b470a6cc6dad6d87db255738826b230cd7866b23f8dca", "alt": "A horizontal scale of the size of the magnetic susceptibility, from ten to the minus nine at the left to one at the right. Above the line, the paramagnetic materials: oxygen gas, sodium, aluminium, tungsten, platinum, liquid oxygen and gadolinium. Below the line, the diamagnetic materials: hydrogen gas, carbon dioxide, water, copper, silver, gold and bismuth. An arrow at the right end says that iron is far beyond the scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

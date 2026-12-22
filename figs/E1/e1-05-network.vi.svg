@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="365.29pt" height="84.74pt" viewBox="0 0 365.29 84.74">
 <!-- figure e1-05-network from figs/E1/e1-05-network.py, function network; fig:cap-network -->
-<metadata id="m3-figure">{"name": "e1-05-network", "source": "figs/E1/e1-05-network.py", "function": "network", "labels": ["fig:cap-network"], "sha256": "78a2edce95e390c0c3f96c94f113f8240973f77fa835f2ae74ce154734392697", "alt": "Three circuits in a row, joined by arrows. First: a 12 volt battery; on the top wire two capacitors, C1 of 2.0 microfarads and C2 of 4.0 microfarads, side by side in parallel; then C3 of 3.0 microfarads down the right side. Second: the pair is replaced by one capacitor C12 of 6.0 microfarads, in series with C3. Third: a single capacitor C eq of 2.0 microfarads across the battery."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-network", "source": "figs/E1/e1-05-network.py", "function": "network", "labels": ["fig:cap-network"], "sha256": "78a2edce95e390c0c3f96c94f113f8240973f77fa835f2ae74ce154734392697", "sidecar": "e27a0dec6935eb2be794794e95c7e071384601be9e2659f6f08f2cf4ffa59cc6", "alt": "Three circuits in a row, joined by arrows. First: a 12 volt battery; on the top wire two capacitors, C1 of 2.0 microfarads and C2 of 4.0 microfarads, side by side in parallel; then C3 of 3.0 microfarads down the right side. Second: the pair is replaced by one capacitor C12 of 6.0 microfarads, in series with C3. Third: a single capacitor C eq of 2.0 microfarads across the battery."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

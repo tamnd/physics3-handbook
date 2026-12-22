@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.29pt" height="162.49pt" viewBox="0 0 374.29 162.49">
 <!-- figure f3-front-kit-map from figs/F3/f3-front-kit-map.py, function kit_map; fig:f3-kit-map -->
-<metadata id="m3-figure">{"name": "f3-front-kit-map", "source": "figs/F3/f3-front-kit-map.py", "function": "kit_map", "labels": ["fig:f3-kit-map"], "sha256": "eac1cacff100d014c0d1d823dff8f7b6a22467881aaea9d5fe18818055335399", "alt": "A grid with the thirteen items of the kit in rows and the fourteen chapters in columns. A dot marks each chapter that uses an item. The phone with phyphox is used in Chapters 1, 2, 5, 7, 8, 9, 11 and 14. The multimeter is used in Chapters 10 and 13, and the Arduino board in Chapter 13. Every chapter uses at least one item."}</metadata>
+<metadata id="m3-figure">{"name": "f3-front-kit-map", "source": "figs/F3/f3-front-kit-map.py", "function": "kit_map", "labels": ["fig:f3-kit-map"], "sha256": "eac1cacff100d014c0d1d823dff8f7b6a22467881aaea9d5fe18818055335399", "sidecar": "6585659e8ef1902f41608b0c6659fa4399d09170ff32efc50d8f8d799ca6f2fe", "alt": "A grid with the thirteen items of the kit in rows and the fourteen chapters in columns. A dot marks each chapter that uses an item. The phone with phyphox is used in Chapters 1, 2, 5, 7, 8, 9, 11 and 14. The multimeter is used in Chapters 10 and 13, and the Arduino board in Chapter 13. Every chapter uses at least one item."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

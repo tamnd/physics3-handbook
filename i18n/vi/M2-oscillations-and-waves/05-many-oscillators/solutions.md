@@ -58,7 +58,7 @@ $\kappa = \qty{20}{N}/\qty{0.10}{m} = \qty{200}{N/m}$, và $\omega_0 = \sqrt{\qt
 :::
 
 ::: answer exr:chn-four
-(b) $(0.951, 0.588, -0.588, -0.951)$, với trị riêng $1.382\,\kappa/m$. (c) $\omega_n/\omega_0 = 0.618$, 1.176, 1.618 và 1.902. Mode 3 là tỉ lệ vàng, và mode 1 là tỉ lệ vàng trừ 1.
+(b) $(0.951, 0.588, -0.588, -0.951)$, với trị riêng $1.382\,\kappa/m$. (c) $\omega_n/\omega_0 = 0.618$, $1.176$, $1.618$ và $1.902$. Mode 3 là tỉ lệ vàng, và mode 1 là tỉ lệ vàng trừ 1.
 :::
 
 ::: solution exr:chn-four

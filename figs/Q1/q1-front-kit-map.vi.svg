@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.76pt" height="191.6pt" viewBox="0 0 382.76 191.6">
 <!-- figure q1-front-kit-map from figs/Q1/q1-front-kit-map.py, function kit_map; fig:q1-kit-map -->
-<metadata id="m3-figure">{"name": "q1-front-kit-map", "source": "figs/Q1/q1-front-kit-map.py", "function": "kit_map", "labels": ["fig:q1-kit-map"], "sha256": "ccb7b54fc7aab57d933e19fcd8165b87aac10fc785abeb654bce917e42daadcd", "alt": "A grid with the thirteen items of the kit in rows and the thirteen chapters in columns. A dot marks each chapter that uses an item. The phone is used in Chapters 1, 3, 4, 8, 10, 12 and 13. The piece of a DVD is used in Chapters 1, 4, 5, 8 and 13. The column of Chapter 2 has no dot."}</metadata>
+<metadata id="m3-figure">{"name": "q1-front-kit-map", "source": "figs/Q1/q1-front-kit-map.py", "function": "kit_map", "labels": ["fig:q1-kit-map"], "sha256": "ccb7b54fc7aab57d933e19fcd8165b87aac10fc785abeb654bce917e42daadcd", "sidecar": "9aa9ab7707694fa07ec2cd27bf54d1cb89895c86c4bf396b858359e7e05ff9e6", "alt": "A grid with the thirteen items of the kit in rows and the thirteen chapters in columns. A dot marks each chapter that uses an item. The phone is used in Chapters 1, 3, 4, 8, 10, 12 and 13. The piece of a DVD is used in Chapters 1, 4, 5, 8 and 13. The column of Chapter 2 has no dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

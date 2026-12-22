@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="383.04pt" height="79.83pt" viewBox="0 0 383.04 79.83">
 <!-- figure m1-03-fbd-method from figs/M1/m1-03-free-body-diagrams.py, function fbd_method; fig:fbd-method -->
-<metadata id="m3-figure">{"name": "m1-03-fbd-method", "source": "figs/M1/m1-03-free-body-diagrams.py", "function": "fbd_method", "labels": ["fig:fbd-method"], "sha256": "f2d75bbed681735e655eb0da6c608fc52148c3b97b4fda717d025aa7454a1506", "alt": "Five small panels for the five steps of a free-body diagram of a block pulled along a table by a string."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-fbd-method", "source": "figs/M1/m1-03-free-body-diagrams.py", "function": "fbd_method", "labels": ["fig:fbd-method"], "sha256": "f2d75bbed681735e655eb0da6c608fc52148c3b97b4fda717d025aa7454a1506", "sidecar": "5fdb7c31de971f2b536672c8d2e893eba0ec990357db5c72b82da7e4fa667d07", "alt": "Five small panels for the five steps of a free-body diagram of a block pulled along a table by a string."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

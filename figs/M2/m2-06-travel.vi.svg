@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="114.83pt" viewBox="0 0 378.1 114.83">
 <!-- figure m2-06-travel from figs/M2/m2-06-travel.py, function travel; fig:weq-travel -->
-<metadata id="m3-figure">{"name": "m2-06-travel", "source": "figs/M2/m2-06-travel.py", "function": "travel", "labels": ["fig:weq-travel"], "sha256": "4e8d359943834ceb5df35b55bf3d4c8884dc15c6844917500a2697d278159303", "alt": "(a) Three copies of a lopsided bump in three rows, for three times growing downward. Each copy is the one above it moved to the right by the same distance, v t 1, with no change of shape. A dashed line joins the crests. (b) The same for a bump that moves to the left."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-travel", "source": "figs/M2/m2-06-travel.py", "function": "travel", "labels": ["fig:weq-travel"], "sha256": "4e8d359943834ceb5df35b55bf3d4c8884dc15c6844917500a2697d278159303", "sidecar": "f2675782f375dc2291678487873453421a496ee2e39439f593440ee9095202c1", "alt": "(a) Three copies of a lopsided bump in three rows, for three times growing downward. Each copy is the one above it moved to the right by the same distance, v t 1, with no change of shape. A dashed line joins the crests. (b) The same for a bump that moves to the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.96pt" height="93.08pt" viewBox="0 0 363.96 93.08">
 <!-- figure m2-02-dashpot-fbd from figs/M2/m2-02-dashpot-fbd.py, function dashpot_fbd; fig:dmp-dashpot-fbd -->
-<metadata id="m3-figure">{"name": "m2-02-dashpot-fbd", "source": "figs/M2/m2-02-dashpot-fbd.py", "function": "dashpot_fbd", "labels": ["fig:dmp-dashpot-fbd"], "sha256": "b3a3e785eb710bd39fed1289280f4804334ccc6943a2e7f582cd0f3c744422c2", "alt": "Two drawings. The first shows a block on a table, joined to a wall on the left by a spring above and a dashpot below, a piston in a cylinder of oil. A dashed line marks the position of equilibrium, and an arrow marks the displacement x of the block to the right of it. The second shows the block alone with its velocity v to the right and two forces to the left: the spring force minus k x and the drag force minus b v."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-dashpot-fbd", "source": "figs/M2/m2-02-dashpot-fbd.py", "function": "dashpot_fbd", "labels": ["fig:dmp-dashpot-fbd"], "sha256": "b3a3e785eb710bd39fed1289280f4804334ccc6943a2e7f582cd0f3c744422c2", "sidecar": "67b8e693282f50750d00511ff500bd3dc9461c0df97b251766e1d65c3738388a", "alt": "Two drawings. The first shows a block on a table, joined to a wall on the left by a spring above and a dashpot below, a piston in a cylinder of oil. A dashed line marks the position of equilibrium, and an arrow marks the displacement x of the block to the right of it. The second shows the block alone with its velocity v to the right and two forces to the left: the spring force minus k x and the drag force minus b v."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

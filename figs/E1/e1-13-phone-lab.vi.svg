@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.44pt" height="118.19pt" viewBox="0 0 313.44 118.19">
 <!-- figure e1-13-phone-lab from figs/E1/e1-13-phone-lab.py, function phone_lab; fig:emw-phone-lab -->
-<metadata id="m3-figure">{"name": "e1-13-phone-lab", "source": "figs/E1/e1-13-phone-lab.py", "function": "phone_lab", "labels": ["fig:emw-phone-lab"], "sha256": "d4c912518bbf6f7f27bad69f12278d4e0d95cbb00b6b5765ec1274245f1096b3", "alt": "A side view of the set-up. On a table, phone A lies flat on a paper protractor, screen up. On each side stands a stack of books. A thin lens from the sunglasses bridges the gap on top of the stacks, about 10 centimetres above the screen. Phone B lies face down on the lens, with a dot for its light sensor over the middle. Three arrows go up from the screen of phone A through the lens. The heights are not to scale."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-phone-lab", "source": "figs/E1/e1-13-phone-lab.py", "function": "phone_lab", "labels": ["fig:emw-phone-lab"], "sha256": "d4c912518bbf6f7f27bad69f12278d4e0d95cbb00b6b5765ec1274245f1096b3", "sidecar": "0c903ec597837253054e8559d3051ca522ab40fd69445915d8b75e23e5a726ea", "alt": "A side view of the set-up. On a table, phone A lies flat on a paper protractor, screen up. On each side stands a stack of books. A thin lens from the sunglasses bridges the gap on top of the stacks, about 10 centimetres above the screen. Phone B lies face down on the lens, with a dot for its light sensor over the middle. Three arrows go up from the screen of phone A through the lens. The heights are not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

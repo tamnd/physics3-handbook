@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.29pt" height="177.36pt" viewBox="0 0 281.29 177.36">
 <!-- figure e1-02-can-loglog from figs/E1/e1-02-can-loglog.py, function loglog; fig:efl-can-loglog -->
-<metadata id="m3-figure">{"name": "e1-02-can-loglog", "source": "figs/E1/e1-02-can-loglog.py", "function": "loglog", "labels": ["fig:efl-can-loglog"], "sha256": "1721146cf00113af2b5b4f5cc23f4908a5749b0c833199b2b834ea02d9d1a6ad", "alt": "A log-log graph of the sine of the leaf angle against the distance r of the balloon, from 15 to 30 cm. Seven points with vertical error bars fall from about 0.84 at 16 cm to 0.10 at 28 cm. The error bars are short at the near points and long at the far points. A straight fitted line of slope -3.9 passes through the points."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-can-loglog", "source": "figs/E1/e1-02-can-loglog.py", "function": "loglog", "labels": ["fig:efl-can-loglog"], "sha256": "1721146cf00113af2b5b4f5cc23f4908a5749b0c833199b2b834ea02d9d1a6ad", "sidecar": "238beb641135636ea8759a8279bf19ee654147ce47bd86171d80eb34cc59323d", "alt": "A log-log graph of the sine of the leaf angle against the distance r of the balloon, from 15 to 30 cm. Seven points with vertical error bars fall from about 0.84 at 16 cm to 0.10 at 28 cm. The error bars are short at the near points and long at the far points. A straight fitted line of slope -3.9 passes through the points."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="248.7pt" height="139.05pt" viewBox="0 0 248.7 139.05">
 <!-- figure e1-05-two-spheres from figs/E1/e1-05-two-spheres.py, function two_spheres; fig:cap-two-spheres -->
-<metadata id="m3-figure">{"name": "e1-05-two-spheres", "source": "figs/E1/e1-05-two-spheres.py", "function": "two_spheres", "labels": ["fig:cap-two-spheres"], "sha256": "5f5960d8ff765beeee19cd981900f809701294235441309410f3e2771679e2ad", "alt": "A small sphere of radius R on the left and a large sphere of radius 3R on the right, joined by a thin wire. Both carry plus signs, twelve each, so the signs are packed three times closer on the small sphere. Short arrows of the field point out of the large sphere; the arrows on the small sphere are three times as long."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-two-spheres", "source": "figs/E1/e1-05-two-spheres.py", "function": "two_spheres", "labels": ["fig:cap-two-spheres"], "sha256": "5f5960d8ff765beeee19cd981900f809701294235441309410f3e2771679e2ad", "sidecar": "b17283e87776e27e452ce245e5712e1951c3bcf2fc4674ea56af3b0b34d056ed", "alt": "A small sphere of radius R on the left and a large sphere of radius 3R on the right, joined by a thin wire. Both carry plus signs, twelve each, so the signs are packed three times closer on the small sphere. Short arrows of the field point out of the large sphere; the arrows on the small sphere are three times as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="382.83pt" height="194.06pt" viewBox="0 0 382.83 194.06">
 <!-- figure m1-05-misconception-heavier-wins from figs/M1/m1-05-misconception-heavier-wins.py, function heavier; fig:misconception-heavier-wins -->
-<metadata id="m3-figure">{"name": "m1-05-misconception-heavier-wins", "source": "figs/M1/m1-05-misconception-heavier-wins.py", "function": "heavier", "labels": ["fig:misconception-heavier-wins"], "sha256": "15153cb0988d62ac5639a8ff4f5900362a9e7f9493ee2f71f08faed1b0710df2", "alt": "Top: a truck of 10 000 kg and a car of 1000 kg touch in a head-on collision; the force of the car on the truck and the force of the truck on the car have the same size and opposite directions. Bottom: their changes of momentum are equal and opposite, but the arrow of the change of velocity of the car is ten times as long as that of the truck."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-misconception-heavier-wins", "source": "figs/M1/m1-05-misconception-heavier-wins.py", "function": "heavier", "labels": ["fig:misconception-heavier-wins"], "sha256": "15153cb0988d62ac5639a8ff4f5900362a9e7f9493ee2f71f08faed1b0710df2", "sidecar": "d0df4f732edd5ea0dc86d1bc92cfea5eb176114b577921a7c0fae66b76ebc09c", "alt": "Top: a truck of 10 000 kg and a car of 1000 kg touch in a head-on collision; the force of the car on the truck and the force of the truck on the car have the same size and opposite directions. Bottom: their changes of momentum are equal and opposite, but the arrow of the change of velocity of the car is ten times as long as that of the truck."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

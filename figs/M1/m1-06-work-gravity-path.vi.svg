@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.6pt" height="159.98pt" viewBox="0 0 317.6 159.98">
 <!-- figure m1-06-work-gravity-path from figs/M1/m1-06-work-gravity-path.py, function paths; fig:work-gravity-path -->
-<metadata id="m3-figure">{"name": "m1-06-work-gravity-path", "source": "figs/M1/m1-06-work-gravity-path.py", "function": "paths", "labels": ["fig:work-gravity-path"], "sha256": "e19ad97677af49b25989b8f05fdfb1aeb4eafb21d50b50c1234d4187352d042a", "alt": "Two paths from a high point A to a lower point B. One is straight. The other rises, falls below the straight path and climbs back to B. On the second path a short piece d r is drawn with its parts d x and d y, and the weight m g points down. A brace on the right shows the drop of height from A to B."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-work-gravity-path", "source": "figs/M1/m1-06-work-gravity-path.py", "function": "paths", "labels": ["fig:work-gravity-path"], "sha256": "6344bd8100156a9dbe1988a19b58e2400416a3a8775b43e7af685012b3f803d8", "sidecar": "bff3969501bff67631bc03e2ea52cced1948a6103753f3877926af5b9e1103b2", "alt": "Two paths from a high point A to a lower point B. One is straight. The other rises, falls below the straight path and climbs back to B. On the second path a short piece d r is drawn with its parts d x and d y, and the weight m g points down. A brace on the right shows the drop of height from A to B."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

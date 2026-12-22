@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.46pt" height="139.35pt" viewBox="0 0 369.46 139.35">
 <!-- figure m1-04-weight-and-normal from figs/M1/m1-04-weight-and-normal.py, function weight_normal; fig:weight-and-normal -->
-<metadata id="m3-figure">{"name": "m1-04-weight-and-normal", "source": "figs/M1/m1-04-weight-and-normal.py", "function": "weight_normal", "labels": ["fig:weight-and-normal"], "sha256": "3f5edee339c69d158f28252cb29ac41f45a21a46217e290ea68747c5e9e17582", "alt": "Three panels. Left: a book lying on a table. Middle: the book as a dot with two arrows of equal length, the weight F sub g pointing down and the normal force F sub N pointing up. Right: the top of the table with an arrow pointing down at the place where the book lies, the force of the book on the table, labelled minus F sub N."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-weight-and-normal", "source": "figs/M1/m1-04-weight-and-normal.py", "function": "weight_normal", "labels": ["fig:weight-and-normal"], "sha256": "3f5edee339c69d158f28252cb29ac41f45a21a46217e290ea68747c5e9e17582", "sidecar": "eb4a794aeddf93da8a332e571b2fc2cd6c7ce526b2c9a9455e47d3cd4b89b9c3", "alt": "Three panels. Left: a book lying on a table. Middle: the book as a dot with two arrows of equal length, the weight F sub g pointing down and the normal force F sub N pointing up. Right: the top of the table with an arrow pointing down at the place where the book lies, the force of the book on the table, labelled minus F sub N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

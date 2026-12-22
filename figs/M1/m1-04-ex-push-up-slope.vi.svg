@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="274.75pt" height="109.06pt" viewBox="0 0 274.75 109.06">
 <!-- figure m1-04-ex-push-up-slope from figs/M1/m1-04-ex-push-up-slope.py, function push_up; fig:ex-push-up-slope -->
-<metadata id="m3-figure">{"name": "m1-04-ex-push-up-slope", "source": "figs/M1/m1-04-ex-push-up-slope.py", "function": "push_up", "labels": ["fig:ex-push-up-slope"], "sha256": "58a979bdce96f810f047413dffaef7b98c6cba803bf99b22ae14912a4fc1b31b", "alt": "Left: a block on a slope at 25 degrees, pushed up the slope by a force F; an arrow shows the velocity up the slope. Right: the free-body diagram with four forces: the push of 40 newtons up the slope, the kinetic friction of 13.3 newtons down the slope, the normal force of 44.5 newtons out of the slope, and the weight of 49.1 newtons straight down."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-ex-push-up-slope", "source": "figs/M1/m1-04-ex-push-up-slope.py", "function": "push_up", "labels": ["fig:ex-push-up-slope"], "sha256": "58a979bdce96f810f047413dffaef7b98c6cba803bf99b22ae14912a4fc1b31b", "sidecar": "c0c01afabb70eed8f11415885e14dcb014f8884682f08930ea13f8b12505098e", "alt": "Left: a block on a slope at 25 degrees, pushed up the slope by a force F; an arrow shows the velocity up the slope. Right: the free-body diagram with four forces: the push of 40 newtons up the slope, the kinetic friction of 13.3 newtons down the slope, the normal force of 44.5 newtons out of the slope, and the weight of 49.1 newtons straight down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

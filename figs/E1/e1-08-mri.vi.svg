@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.96pt" height="154.69pt" viewBox="0 0 375.96 154.69">
 <!-- figure e1-08-mri from figs/E1/e1-08-mri.py, function mri; fig:bsv-mri -->
-<metadata id="m3-figure">{"name": "e1-08-mri", "source": "figs/E1/e1-08-mri.py", "function": "mri", "labels": ["fig:bsv-mri"], "sha256": "ee99be9f290a377c1857186bda4319516e9ef13dab2ce085764b94110380f539", "alt": "(a) A cylinder cut along its axis, with six blocks of turns on each side of the axis: a small pair near the centre, a middle pair, and the largest pair at the two ends. A patient lies along the axis. (b) A graph of the field on the axis, as a fraction of its centre value, against z over R. The curve of the six groups is flat over the middle and falls near the ends. The curve of one solenoid of the same length is rounded at the top."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-mri", "source": "figs/E1/e1-08-mri.py", "function": "mri", "labels": ["fig:bsv-mri"], "sha256": "ee99be9f290a377c1857186bda4319516e9ef13dab2ce085764b94110380f539", "sidecar": "0d24a5dbbaef6364d15d8ca99fb7a14654998f338fa5ca4979fa0fbd8050bf52", "alt": "(a) A cylinder cut along its axis, with six blocks of turns on each side of the axis: a small pair near the centre, a middle pair, and the largest pair at the two ends. A patient lies along the axis. (b) A graph of the field on the axis, as a fraction of its centre value, against z over R. The curve of the six groups is flat over the middle and falls near the ends. The curve of one solenoid of the same length is rounded at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

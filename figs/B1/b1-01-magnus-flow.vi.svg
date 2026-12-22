@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.98pt" height="154.7pt" viewBox="0 0 244.98 154.7">
 <!-- figure b1-01-magnus-flow from figs/B1/b1-01-magnus-flow.py, function magnus_flow; fig:kck-magnus-flow -->
-<metadata id="m3-figure">{"name": "b1-01-magnus-flow", "source": "figs/B1/b1-01-magnus-flow.py", "function": "magnus_flow", "labels": ["fig:kck-magnus-flow"], "sha256": "810b119d689f9d074ca5cd84a6a689e45e904ac7b6787615f99db948f79b152f", "alt": "A ball in a stream of air that comes from the right. A curved arrow round the ball shows backspin: the top of the ball moves to the left. The flow leaves the top of the ball far round on the back and leaves the bottom early, near the lowest point, so the shaded wake behind the ball points down and to the left. An arrow up from the ball is the Magnus force."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-magnus-flow", "source": "figs/B1/b1-01-magnus-flow.py", "function": "magnus_flow", "labels": ["fig:kck-magnus-flow"], "sha256": "810b119d689f9d074ca5cd84a6a689e45e904ac7b6787615f99db948f79b152f", "sidecar": "e0e8ceaeb038d7b5562b339eba7c8502ef78f750fee03e19be8aaa70e23d6df0", "alt": "A ball in a stream of air that comes from the right. A curved arrow round the ball shows backspin: the top of the ball moves to the left. The flow leaves the top of the ball far round on the back and leaves the bottom early, near the lowest point, so the shaded wake behind the ball points down and to the left. An arrow up from the ball is the Magnus force."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

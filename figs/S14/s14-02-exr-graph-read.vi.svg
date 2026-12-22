@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="171.55pt" viewBox="0 0 322.51 171.55">
 <!-- figure s14-02-exr-graph-read from figs/S14/s14-02-exr-graph-read.py, function graph_read; fig:vel-exr-graph-read -->
-<metadata id="m3-figure">{"name": "s14-02-exr-graph-read", "source": "figs/S14/s14-02-exr-graph-read.py", "function": "graph_read", "labels": ["fig:vel-exr-graph-read"], "sha256": "6b02388178a2ac31872c7b1b07beb89d453c030ace6a8aefbd75550d75b0f60e", "alt": "A graph of position x from 0 to 50 metres against time t from 0 to 10 seconds, with a light grid every second and every 5 metres. The line rises straight from 10 m at 0 s to 40 m at 5 s, stays flat at 40 m to 8 s, and falls straight to 30 m at 10 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-exr-graph-read", "source": "figs/S14/s14-02-exr-graph-read.py", "function": "graph_read", "labels": ["fig:vel-exr-graph-read"], "sha256": "6b02388178a2ac31872c7b1b07beb89d453c030ace6a8aefbd75550d75b0f60e", "sidecar": "180e3a99d880cab86473bcb6a2ddd8154f3a6ec7ab8e9adf2b4a17ba4eea9d83", "alt": "A graph of position x from 0 to 50 metres against time t from 0 to 10 seconds, with a light grid every second and every 5 metres. The line rises straight from 10 m at 0 s to 40 m at 5 s, stays flat at 40 m to 8 s, and falls straight to 30 m at 10 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

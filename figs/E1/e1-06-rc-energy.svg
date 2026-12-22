@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.45pt" height="150.14pt" viewBox="0 0 250.45 150.14">
 <!-- figure e1-06-rc-energy from figs/E1/e1-06-rc-energy.py, function rc_energy; fig:cur-rc-energy -->
-<metadata id="m3-figure">{"name": "e1-06-rc-energy", "source": "figs/E1/e1-06-rc-energy.py", "function": "rc_energy", "labels": ["fig:cur-rc-energy"], "sha256": "624b33586a1c9427b3153cf5698729719addcaa2b2a7fc76aa2c137881ba021c", "alt": "A graph of three energies, in millijoules, against the time from 0 to 6 seconds. The work of the source rises from zero towards a dashed line at 2.5 millijoules. The heat in the resistor and the energy in the capacitor both rise towards a dashed line at 1.25 millijoules, but the heat rises faster at first. At t equal to RC, 1 second, dots mark 1.08 millijoules for the heat and 0.50 millijoules for the capacitor."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-rc-energy", "source": "figs/E1/e1-06-rc-energy.py", "function": "rc_energy", "labels": ["fig:cur-rc-energy"], "sha256": "dae294b348f4a922f3ccdc434ef70bfe142b395e5ca3d5189d57bf6dfde32673", "alt": "A graph of three energies, in millijoules, against the time from 0 to 6 seconds. The work of the source rises from zero towards a dashed line at 2.5 millijoules. The heat in the resistor and the energy in the capacitor both rise towards a dashed line at 1.25 millijoules, but the heat rises faster at first. At t equal to RC, 1 second, dots mark 1.08 millijoules for the heat and 0.50 millijoules for the capacitor."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

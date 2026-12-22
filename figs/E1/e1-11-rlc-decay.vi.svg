@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.8pt" height="132.99pt" viewBox="0 0 376.8 132.99">
 <!-- figure e1-11-rlc-decay from figs/E1/e1-11-rlc-decay.py, function rlc_decay; fig:lac-rlc-decay -->
-<metadata id="m3-figure">{"name": "e1-11-rlc-decay", "source": "figs/E1/e1-11-rlc-decay.py", "function": "rlc_decay", "labels": ["fig:lac-rlc-decay"], "sha256": "8c5c7db55af4af1f05503cda82856563a27c4dc55e9867a7f7035e11c3b5f73c", "alt": "Two graphs of the charge over its first value against time in milliseconds. In the first, for a quality factor of 50, the charge swings up and down about sixteen times in 10 milliseconds, inside a dashed envelope that falls slowly to about 0.37. In the second, for a quality factor of 5, the swings die away within about 3 milliseconds."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-rlc-decay", "source": "figs/E1/e1-11-rlc-decay.py", "function": "rlc_decay", "labels": ["fig:lac-rlc-decay"], "sha256": "8c5c7db55af4af1f05503cda82856563a27c4dc55e9867a7f7035e11c3b5f73c", "sidecar": "b8c61c24b94670bcbee8c2096a284c5036b4188696eb386f3773b3f784a64341", "alt": "Two graphs of the charge over its first value against time in milliseconds. In the first, for a quality factor of 50, the charge swings up and down about sixteen times in 10 milliseconds, inside a dashed envelope that falls slowly to about 0.37. In the second, for a quality factor of 5, the swings die away within about 3 milliseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

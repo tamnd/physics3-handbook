@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.66pt" height="153.54pt" viewBox="0 0 292.66 153.54">
 <!-- figure e1-10-transformer from figs/E1/e1-10-transformer.py, function transformer; fig:far-transformer -->
-<metadata id="m3-figure">{"name": "e1-10-transformer", "source": "figs/E1/e1-10-transformer.py", "function": "transformer", "labels": ["fig:far-transformer"], "sha256": "b4f8c3a0801ba578a0de0a429a2b5e305c0eec1c8ef6fa315f58c8baf1ebe4b8", "alt": "A square ring of iron. A primary coil of many turns on its left side joins an AC supply V p. A secondary coil of fewer turns on its right side joins a load V s. A dashed loop with arrows, labelled Phi B, goes round inside the iron through both coils."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-transformer", "source": "figs/E1/e1-10-transformer.py", "function": "transformer", "labels": ["fig:far-transformer"], "sha256": "b4f8c3a0801ba578a0de0a429a2b5e305c0eec1c8ef6fa315f58c8baf1ebe4b8", "sidecar": "5dbcab708f216620c905406151bc92b7b834640801462a8cd33167665c18c977", "alt": "A square ring of iron. A primary coil of many turns on its left side joins an AC supply V p. A secondary coil of fewer turns on its right side joins a load V s. A dashed loop with arrows, labelled Phi B, goes round inside the iron through both coils."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

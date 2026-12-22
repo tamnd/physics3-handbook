@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.83pt" height="106.96pt" viewBox="0 0 374.83 106.96">
 <!-- figure m1-07-exr-click-times from figs/M1/m1-07-exr-click-times.py, function clicks; fig:exr-click-times -->
-<metadata id="m3-figure">{"name": "m1-07-exr-click-times", "source": "figs/M1/m1-07-exr-click-times.py", "function": "clicks", "labels": ["fig:exr-click-times"], "sha256": "e0de3aaa6282ce750fb9cd044f1cf3379220344767bfc5f67dfce46eb88d2e5d", "alt": "A sound record against time in seconds from minus 0.2 to 2.5. Seven sharp clicks, each weaker than the one before, stand at the times 0.000, 0.521, 0.969, 1.354, 1.686, 1.971 and 2.215 seconds, which are written above them."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-exr-click-times", "source": "figs/M1/m1-07-exr-click-times.py", "function": "clicks", "labels": ["fig:exr-click-times"], "sha256": "a8b5b0bbdaaee15d21e3418bda67ec7ae8d61baf05d9e88526d18989e168f1eb", "sidecar": "251a9067a6179b1f23c78c320ee9cdafb829670e87b6537eff975b1b0e90a4cd", "alt": "A sound record against time in seconds from minus 0.2 to 2.5. Seven sharp clicks, each weaker than the one before, stand at the times 0.000, 0.521, 0.969, 1.354, 1.686, 1.971 and 2.215 seconds, which are written above them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.26pt" height="211.25pt" viewBox="0 0 369.26 211.25">
 <!-- figure m2-04-sound-beats from figs/M2/m2-04-sound-beats.py, function sound_beats; fig:cpl-sound-beats -->
-<metadata id="m3-figure">{"name": "m2-04-sound-beats", "source": "figs/M2/m2-04-sound-beats.py", "function": "sound_beats", "labels": ["fig:cpl-sound-beats"], "sha256": "b10cf5dcee5b16f28429ecee4cfa0d86b76210fbbd20774afc66552da4f420a3", "alt": "Two graphs of the sum of two tones against time. Top: the first 10 milliseconds, a cosine of amplitude nearly 2 with about four and a half cycles. Bottom: the first second, a dense band of oscillation whose width swells to 2 and shrinks to zero four times, inside a dashed envelope; a double arrow marks one beat period of 0.25 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-sound-beats", "source": "figs/M2/m2-04-sound-beats.py", "function": "sound_beats", "labels": ["fig:cpl-sound-beats"], "sha256": "b10cf5dcee5b16f28429ecee4cfa0d86b76210fbbd20774afc66552da4f420a3", "sidecar": "11b7fad3324c259b0dde3906bdfff9d5e328cf5804b21131baf2cea33657c5f4", "alt": "Two graphs of the sum of two tones against time. Top: the first 10 milliseconds, a cosine of amplitude nearly 2 with about four and a half cycles. Bottom: the first second, a dense band of oscillation whose width swells to 2 and shrinks to zero four times, inside a dashed envelope; a double arrow marks one beat period of 0.25 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

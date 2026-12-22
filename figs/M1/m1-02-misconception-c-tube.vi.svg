@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="177.08pt" height="173.97pt" viewBox="0 0 177.08 173.97">
 <!-- figure m1-02-misconception-c-tube from figs/M1/m1-02-misconception-c-tube.py, function tube; fig:misconception-c-tube -->
-<metadata id="m3-figure">{"name": "m1-02-misconception-c-tube", "source": "figs/M1/m1-02-misconception-c-tube.py", "function": "tube", "labels": ["fig:misconception-c-tube"], "sha256": "838bbaded2c0e4dcc590e9529a1fb2034f830958851b7fb7ad9c663ed6cdd595", "alt": "A half-circle tube lies flat, open at the top, seen from above. A ball leaves its right end moving up the page. A solid straight line continues straight up from the end of the tube. A dashed line bends to the left, continuing the curve of the tube."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-misconception-c-tube", "source": "figs/M1/m1-02-misconception-c-tube.py", "function": "tube", "labels": ["fig:misconception-c-tube"], "sha256": "838bbaded2c0e4dcc590e9529a1fb2034f830958851b7fb7ad9c663ed6cdd595", "sidecar": "97a809bb90c4a3c600ae2d7117fae2f05c302f4769392393b9bc6ed3dcbcae5b", "alt": "A half-circle tube lies flat, open at the top, seen from above. A ball leaves its right end moving up the page. A solid straight line continues straight up from the end of the tube. A dashed line bends to the left, continuing the curve of the tube."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

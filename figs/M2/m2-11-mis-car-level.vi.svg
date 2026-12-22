@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.47pt" height="143.47pt" viewBox="0 0 372.47 143.47">
 <!-- figure m2-11-mis-car-level from figs/M2/m2-11-mis-car-level.py, function level; fig:wsp-mis-car-level -->
-<metadata id="m3-figure">{"name": "m2-11-mis-car-level", "source": "figs/M2/m2-11-mis-car-level.py", "function": "level", "labels": ["fig:wsp-mis-car-level"], "sha256": "1b22e84127c8dbba292725606318601ade4598f7c7c40ac2ee832e97ed7b13ac", "alt": "Two graphs against time from minus 6 to 3 seconds, for a car that passes at 10 metres. Left: the frequency heard stays near 438 hertz while the car comes, falls a little, then drops to about 370 hertz in about a second around the pass. It never rises. Right: the level of the sound rises steadily by about 26 decibels while the car comes, peaks at the pass and falls after it."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-mis-car-level", "source": "figs/M2/m2-11-mis-car-level.py", "function": "level", "labels": ["fig:wsp-mis-car-level"], "sha256": "1b22e84127c8dbba292725606318601ade4598f7c7c40ac2ee832e97ed7b13ac", "sidecar": "0574d69041794948164c73f89fb7c64164609f856e4833dfe02616221d49678e", "alt": "Two graphs against time from minus 6 to 3 seconds, for a car that passes at 10 metres. Left: the frequency heard stays near 438 hertz while the car comes, falls a little, then drops to about 370 hertz in about a second around the pass. It never rises. Right: the level of the sound rises steadily by about 26 decibels while the car comes, peaks at the pass and falls after it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.31pt" height="222.79pt" viewBox="0 0 289.31 222.79">
 <!-- figure e1-02-midway from figs/E1/e1-02-midway.py, function midway; fig:efl-midway -->
-<metadata id="m3-figure">{"name": "e1-02-midway", "source": "figs/E1/e1-02-midway.py", "function": "midway", "labels": ["fig:efl-midway"], "sha256": "e16a649119b07c7a265aac6e125c727603eea154487c67d521a94319804be994", "alt": "Top: a positive charge on the left and a negative charge on the right, 10 cm apart, with two equal arrows at the midpoint, both pointing right, toward the negative charge. Bottom: a graph of the field component along the axis against position. It is positive between the charges, with its least value, 3.6 times ten to the fourth newtons per coulomb, at the midpoint, and negative outside them."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-midway", "source": "figs/E1/e1-02-midway.py", "function": "midway", "labels": ["fig:efl-midway"], "sha256": "e16a649119b07c7a265aac6e125c727603eea154487c67d521a94319804be994", "sidecar": "9aea2fcc2adb07e348c4df6d850a07f9e9199ab34774efd31fcfc9b571576196", "alt": "Top: a positive charge on the left and a negative charge on the right, 10 cm apart, with two equal arrows at the midpoint, both pointing right, toward the negative charge. Bottom: a graph of the field component along the axis against position. It is positive between the charges, with its least value, 3.6 times ten to the fourth newtons per coulomb, at the midpoint, and negative outside them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

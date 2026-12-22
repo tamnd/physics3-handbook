@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="150.88pt" viewBox="0 0 183.7 150.88">
 <!-- figure f3-07-exr-helix from figs/F3/f3-07-exr-helix.py, function exr_helix; fig:lsi-exr-helix -->
-<metadata id="m3-figure">{"name": "f3-07-exr-helix", "source": "figs/F3/f3-07-exr-helix.py", "function": "exr_helix", "labels": ["fig:lsi-exr-helix"], "sha256": "9e34770db519d3ebd6602b5bdb5ecb9357958e019955a3f6510de25e2cbaa62e", "alt": "A spiral ramp that winds four times round a dashed vertical axis, like a spring, seen from a little above. Its radius r is 3.0 metres and it rises 16 metres from the bottom to the top. A dot marks the start at the bottom and an arrow shows the way up. The parts of the ramp at the back are dashed."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-exr-helix", "source": "figs/F3/f3-07-exr-helix.py", "function": "exr_helix", "labels": ["fig:lsi-exr-helix"], "sha256": "9e34770db519d3ebd6602b5bdb5ecb9357958e019955a3f6510de25e2cbaa62e", "sidecar": "7672392485c680ae4e47cd33718192ba5277deb4359ef5ab36273d6e43cb2ca3", "alt": "A spiral ramp that winds four times round a dashed vertical axis, like a spring, seen from a little above. Its radius r is 3.0 metres and it rises 16 metres from the bottom to the top. A dot marks the start at the bottom and an arrow shows the way up. The parts of the ramp at the back are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

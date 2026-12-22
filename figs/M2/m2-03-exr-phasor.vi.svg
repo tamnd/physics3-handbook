@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="126.33pt" viewBox="0 0 378.1 126.33">
 <!-- figure m2-03-exr-phasor from figs/M2/m2-03-exr-phasor.py, function exr_phasor; fig:rsn-exr-phasor -->
-<metadata id="m3-figure">{"name": "m2-03-exr-phasor", "source": "figs/M2/m2-03-exr-phasor.py", "function": "exr_phasor", "labels": ["fig:rsn-exr-phasor"], "sha256": "e611c53d0e4e4f7d6ca417e243fcc3de193eff0aa5e2f5833be041c11f886e98", "alt": "Three arrows tip to tail on a square grid of 0.1 units, with a fourth arrow closing the triangle. The first arrow runs from the origin along the real axis to 1. The second runs back from 1 to minus 0.44. The third runs up from there to a height of 0.24. The closing arrow runs from the origin to that last tip, up and to the left. The arrows are named spring, inertia, drag and force."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-exr-phasor", "source": "figs/M2/m2-03-exr-phasor.py", "function": "exr_phasor", "labels": ["fig:rsn-exr-phasor"], "sha256": "e611c53d0e4e4f7d6ca417e243fcc3de193eff0aa5e2f5833be041c11f886e98", "sidecar": "cce0505600557c3dc86f3f7df8b6f17341318b380e2106b96d38c481a4862d8e", "alt": "Three arrows tip to tail on a square grid of 0.1 units, with a fourth arrow closing the triangle. The first arrow runs from the origin along the real axis to 1. The second runs back from 1 to minus 0.44. The third runs up from there to a height of 0.24. The closing arrow runs from the origin to that last tip, up and to the left. The arrows are named spring, inertia, drag and force."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

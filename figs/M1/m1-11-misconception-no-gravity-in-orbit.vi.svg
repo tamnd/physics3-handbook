@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.27pt" height="168.96pt" viewBox="0 0 256.27 168.96">
 <!-- figure m1-11-misconception-no-gravity-in-orbit from figs/M1/m1-11-misconception-no-gravity-in-orbit.py, function orbit; fig:misconception-no-gravity-in-orbit -->
-<metadata id="m3-figure">{"name": "m1-11-misconception-no-gravity-in-orbit", "source": "figs/M1/m1-11-misconception-no-gravity-in-orbit.py", "function": "orbit", "labels": ["fig:misconception-no-gravity-in-orbit"], "sha256": "d58afa5dc2089d8eb73db52d5e1c1af3414fa7a4710bc6ba64af0598ffe1d040", "alt": "The Earth as a disc, with a thin ring just outside it: the orbit of the space station, 420 kilometres above the ground, drawn to scale. Two arrows point to the centre of the Earth, one at the ground, labelled 9.81 metres per second squared, and one at the station, labelled 8.63. The second arrow is almost as long as the first."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-misconception-no-gravity-in-orbit", "source": "figs/M1/m1-11-misconception-no-gravity-in-orbit.py", "function": "orbit", "labels": ["fig:misconception-no-gravity-in-orbit"], "sha256": "d58afa5dc2089d8eb73db52d5e1c1af3414fa7a4710bc6ba64af0598ffe1d040", "sidecar": "29f001a8a7da714f55118adf56b22d7ea994553bf56d4b52d8fc1b9cfc419d7e", "alt": "The Earth as a disc, with a thin ring just outside it: the orbit of the space station, 420 kilometres above the ground, drawn to scale. Two arrows point to the centre of the Earth, one at the ground, labelled 9.81 metres per second squared, and one at the station, labelled 8.63. The second arrow is almost as long as the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

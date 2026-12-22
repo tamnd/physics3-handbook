@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.92pt" height="184.25pt" viewBox="0 0 375.92 184.25">
 <!-- figure e1-08-loop-dipole from figs/E1/e1-08-loop-dipole.py, function dipole; fig:bsv-loop-dipole -->
-<metadata id="m3-figure">{"name": "e1-08-loop-dipole", "source": "figs/E1/e1-08-loop-dipole.py", "function": "dipole", "labels": ["fig:bsv-loop-dipole"], "sha256": "fbc64378c5dd1b0ce5356c4552063a3c155a44f17e68bcdb6c6199ba9b40f66d", "alt": "(a) A loop seen edge on, as a dot in a circle on the right and a cross in a circle on the left, with field lines that pass up through the loop and loop round outside back to the bottom; near each wire the lines are nearly circles. (b) The field lines of a point dipole at the centre: loops of the same shape far away, which all meet at the centre point."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-loop-dipole", "source": "figs/E1/e1-08-loop-dipole.py", "function": "dipole", "labels": ["fig:bsv-loop-dipole"], "sha256": "fbc64378c5dd1b0ce5356c4552063a3c155a44f17e68bcdb6c6199ba9b40f66d", "sidecar": "901a8168d2e926e079a8b80d838acaae82f13ce5974529d7d17d179b8647a983", "alt": "(a) A loop seen edge on, as a dot in a circle on the right and a cross in a circle on the left, with field lines that pass up through the loop and loop round outside back to the bottom; near each wire the lines are nearly circles. (b) The field lines of a point dipole at the centre: loops of the same shape far away, which all meet at the centre point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

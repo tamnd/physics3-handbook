@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="220.09pt" height="154.64pt" viewBox="0 0 220.09 154.64">
 <!-- figure m1-07-exr-pucks-90 from figs/M1/m1-07-exr-pucks-90.py, function pucks; fig:exr-pucks-90 -->
-<metadata id="m3-figure">{"name": "m1-07-exr-pucks-90", "source": "figs/M1/m1-07-exr-pucks-90.py", "function": "pucks", "labels": ["fig:exr-pucks-90"], "sha256": "3f407a13723d4fbc3024fd82d4238436aea1801653f93b0c0b4d71c9d2dcbc5d", "alt": "A view from above of an air table. Puck 1 moves right at 4.0 metres per second toward puck 2, which is at rest. A dashed line continues the first path. After the collision puck 1 moves off at 30 degrees above the dashed line and puck 2 at 45 degrees below it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-exr-pucks-90", "source": "figs/M1/m1-07-exr-pucks-90.py", "function": "pucks", "labels": ["fig:exr-pucks-90"], "sha256": "3f407a13723d4fbc3024fd82d4238436aea1801653f93b0c0b4d71c9d2dcbc5d", "sidecar": "24ffff89eff93fa3c44f943298e606b14d15b53f67bd9a3fd0bc23bb7a80c9b5", "alt": "A view from above of an air table. Puck 1 moves right at 4.0 metres per second toward puck 2, which is at rest. A dashed line continues the first path. After the collision puck 1 moves off at 30 degrees above the dashed line and puck 2 at 45 degrees below it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

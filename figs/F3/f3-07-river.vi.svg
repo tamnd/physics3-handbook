@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.3pt" height="92.62pt" viewBox="0 0 379.3 92.62">
 <!-- figure f3-07-river from figs/F3/f3-07-river.py, function river; fig:lsi-river -->
-<metadata id="m3-figure">{"name": "f3-07-river", "source": "figs/F3/f3-07-river.py", "function": "river", "labels": ["fig:lsi-river"], "sha256": "92f5a31db1350cb1374675032d94109364b8dc68cd37f42c2123f1a09f32a235", "alt": "A cross-section of a river seen along the flow, a rectangle 10 metres wide and 2 metres deep, shaded in grey: light near the bed and the banks, where the water is slow, and dark near the middle of the surface, where it is fastest. Thin lines join points of equal speed. A grid cuts the rectangle into 10 by 4 patches, and one patch is marked delta A."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-river", "source": "figs/F3/f3-07-river.py", "function": "river", "labels": ["fig:lsi-river"], "sha256": "76ddf3b6c014142082cff90b0206c055ac9102c722d665bd495186c470e9743a", "sidecar": "511768609452926cd9142432e95524e7f75c5e9a2b48402ae57560ce35c7856a", "alt": "A cross-section of a river seen along the flow, a rectangle 10 metres wide and 2 metres deep, shaded in grey: light near the bed and the banks, where the water is slow, and dark near the middle of the surface, where it is fastest. Thin lines join points of equal speed. A grid cuts the rectangle into 10 by 4 patches, and one patch is marked delta A."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.9pt" height="235.41pt" viewBox="0 0 212.9 235.41">
 <!-- figure e1-01-square from figs/E1/e1-01-square.py, function square; fig:chg-square -->
-<metadata id="m3-figure">{"name": "e1-01-square", "source": "figs/E1/e1-01-square.py", "function": "square", "labels": ["fig:chg-square"], "sha256": "95968890ebf4396ce9559855ce348fed34e35d0cc090f894ae3f2157cec50fdd", "alt": "A square with four positive charges at its corners. At the upper right corner, two arrows of 0.899 N point right and up along the sides, and an arrow of 0.449 N points along the diagonal away from the centre. The sum of 1.72 N points along the diagonal, outward."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-square", "source": "figs/E1/e1-01-square.py", "function": "square", "labels": ["fig:chg-square"], "sha256": "d1ca3a46c001ffb9917f0ef9c70aecb756353c3c985040e46a5a19b086adf1ed", "sidecar": "c070ec41708c4127b51603bde11ee6fae38a1ea9c7acd30d460a3082cc5a6c96", "alt": "A square with four positive charges at its corners. At the upper right corner, two arrows of 0.899 N point right and up along the sides, and an arrow of 0.449 N points along the diagonal away from the centre. The sum of 1.72 N points along the diagonal, outward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.45pt" height="168.21pt" viewBox="0 0 302.45 168.21">
 <!-- figure m1-06-exr-read-energy-diagram from figs/M1/m1-06-exr-read-energy-diagram.py, function diagram; fig:exr-read-energy-diagram -->
-<metadata id="m3-figure">{"name": "m1-06-exr-read-energy-diagram", "source": "figs/M1/m1-06-exr-read-energy-diagram.py", "function": "diagram", "labels": ["fig:exr-read-energy-diagram"], "sha256": "0aabd88c44787441faa2d6e6ea8b7c3a2fef9112c569041bc7c0657b62a0c0a5", "alt": "A graph of potential energy in joules, 0 to 5, against x in metres, 0 to 8. The curve starts at 5 J at x = 0, falls to a well with its bottom at 1 J at x = 1.5 m, rises to a hill of 3 J at 3 m, falls to a deeper well at 0 J at 4.5 m, rises to 4 J at 6.5 m and stays flat at 4 J to the right. Two dashed horizontal lines mark 2.0 J and 3.5 J."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-exr-read-energy-diagram", "source": "figs/M1/m1-06-exr-read-energy-diagram.py", "function": "diagram", "labels": ["fig:exr-read-energy-diagram"], "sha256": "b272dd1c33d9315b1deb3ba07c24126c84cfa77d10eebbe41d1850a00ba05c8a", "alt": "A graph of potential energy in joules, 0 to 5, against x in metres, 0 to 8. The curve starts at 5 J at x = 0, falls to a well with its bottom at 1 J at x = 1.5 m, rises to a hill of 3 J at 3 m, falls to a deeper well at 0 J at 4.5 m, rises to 4 J at 6.5 m and stays flat at 4 J to the right. Two dashed horizontal lines mark 2.0 J and 3.5 J."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

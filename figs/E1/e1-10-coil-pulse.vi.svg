@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.77pt" height="146pt" viewBox="0 0 375.77 146">
 <!-- figure e1-10-coil-pulse from figs/E1/e1-10-coil-pulse.py, function coil_pulse; fig:far-coil-pulse -->
-<metadata id="m3-figure">{"name": "e1-10-coil-pulse", "source": "figs/E1/e1-10-coil-pulse.py", "function": "coil_pulse", "labels": ["fig:far-coil-pulse"], "sha256": "93b676487b0bbbe5f4cb6c5ddff7f28e1116124297e57e9a5b6c78a83649aaa6", "alt": "Two graphs against the time t from minus 40 to 40 ms, with t = 0 when the magnet is in the middle of the coil. (a) The flux linkage N Phi B is a single bump that peaks at 5.0 mWb at t = 0. (b) The emf is a negative pulse with a peak of minus 0.43 V at minus 5 ms, then a positive pulse with a peak of 0.43 V at 5 ms."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-coil-pulse", "source": "figs/E1/e1-10-coil-pulse.py", "function": "coil_pulse", "labels": ["fig:far-coil-pulse"], "sha256": "93b676487b0bbbe5f4cb6c5ddff7f28e1116124297e57e9a5b6c78a83649aaa6", "sidecar": "b0f90ccd8bddd3112afa64f59395cac7c267132b79eaa24ca3efd1a40fbbfdcd", "alt": "Two graphs against the time t from minus 40 to 40 ms, with t = 0 when the magnet is in the middle of the coil. (a) The flux linkage N Phi B is a single bump that peaks at 5.0 mWb at t = 0. (b) The emf is a negative pulse with a peak of minus 0.43 V at minus 5 ms, then a positive pulse with a peak of 0.43 V at 5 ms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

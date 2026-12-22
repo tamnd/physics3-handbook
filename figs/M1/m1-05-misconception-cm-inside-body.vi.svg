@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.51pt" height="116.68pt" viewBox="0 0 280.51 116.68">
 <!-- figure m1-05-misconception-cm-inside-body from figs/M1/m1-05-misconception-cm-inside-body.py, function outside; fig:misconception-cm-inside-body -->
-<metadata id="m3-figure">{"name": "m1-05-misconception-cm-inside-body", "source": "figs/M1/m1-05-misconception-cm-inside-body.py", "function": "outside", "labels": ["fig:misconception-cm-inside-body"], "sha256": "6526517096dbef61acb3c2ef58e7ae47ba7d5a53281441e018eeb9f919185c2e", "alt": "Left: a flat ring, with its centre of mass marked at the centre of the hole. Right: a boomerang shaped like a wide V, with its centre of mass marked in the empty space between its two arms."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-misconception-cm-inside-body", "source": "figs/M1/m1-05-misconception-cm-inside-body.py", "function": "outside", "labels": ["fig:misconception-cm-inside-body"], "sha256": "6526517096dbef61acb3c2ef58e7ae47ba7d5a53281441e018eeb9f919185c2e", "sidecar": "939653583570dbe677436ac0b01ce48190db67ae40dadad70aca3f34f1842bed", "alt": "Left: a flat ring, with its centre of mass marked at the centre of the hole. Right: a boomerang shaped like a wide V, with its centre of mass marked in the empty space between its two arms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

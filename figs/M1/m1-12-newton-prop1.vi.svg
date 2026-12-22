@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="335.76pt" height="145.33pt" viewBox="0 0 335.76 145.33">
 <!-- figure m1-12-newton-prop1 from figs/M1/m1-12-newton-prop1.py, function newton_prop1; fig:newton-prop1 -->
-<metadata id="m3-figure">{"name": "m1-12-newton-prop1", "source": "figs/M1/m1-12-newton-prop1.py", "function": "newton_prop1", "labels": ["fig:newton-prop1"], "sha256": "8d39eda9e744e0589e5c49e496f3a4e03103b23089c807566b7651e20aa5f136", "alt": "A point S near the bottom. A broken path of three straight steps, A to B, B to C and C to D, bends toward S at B and at C. Dashed lines continue each step straight on to points c and d, and dotted lines from c to C and from d to D are parallel to the lines from B and from C to S. The three triangles SAB, SBC and SCD are shaded and have equal areas."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-newton-prop1", "source": "figs/M1/m1-12-newton-prop1.py", "function": "newton_prop1", "labels": ["fig:newton-prop1"], "sha256": "8d39eda9e744e0589e5c49e496f3a4e03103b23089c807566b7651e20aa5f136", "sidecar": "a1ac00af5beab2b9efce93167b9e78515944701147b44c4e15cca457e61d8478", "alt": "A point S near the bottom. A broken path of three straight steps, A to B, B to C and C to D, bends toward S at B and at C. Dashed lines continue each step straight on to points c and d, and dotted lines from c to C and from d to D are parallel to the lines from B and from C to S. The three triangles SAB, SBC and SCD are shaded and have equal areas."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

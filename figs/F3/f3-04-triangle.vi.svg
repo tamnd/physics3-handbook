@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.58pt" height="160.31pt" viewBox="0 0 296.58 160.31">
 <!-- figure f3-04-triangle from figs/F3/f3-04-triangle.py, function triangle; fig:mul-triangle -->
-<metadata id="m3-figure">{"name": "f3-04-triangle", "source": "figs/F3/f3-04-triangle.py", "function": "triangle", "labels": ["fig:mul-triangle"], "sha256": "a6b4cb4508ad360a8c0bb181658e181c26ed2b63d45a0e29478b7928ca379053", "alt": "A graph with x and y in metres, x from 0 to 0.20 and y from 0 to 0.10, drawn to the same scale. A right triangle, shaded light grey, has its right angle at the origin and its other corners at x = 0.20 m and y = 0.10 m. Three dashed lines run from the corners to the middles of the opposite sides and cross at one point, a dot labelled 0.0667, 0.0333 metres."}</metadata>
+<metadata id="m3-figure">{"name": "f3-04-triangle", "source": "figs/F3/f3-04-triangle.py", "function": "triangle", "labels": ["fig:mul-triangle"], "sha256": "a6b4cb4508ad360a8c0bb181658e181c26ed2b63d45a0e29478b7928ca379053", "sidecar": "d2d7cdb77e91eef0cf97b5f5d5f0518a5cca5c11d18e7dcb42cb665434a03b4c", "alt": "A graph with x and y in metres, x from 0 to 0.20 and y from 0 to 0.10, drawn to the same scale. A right triangle, shaded light grey, has its right angle at the origin and its other corners at x = 0.20 m and y = 0.10 m. Three dashed lines run from the corners to the middles of the opposite sides and cross at one point, a dot labelled 0.0667, 0.0333 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

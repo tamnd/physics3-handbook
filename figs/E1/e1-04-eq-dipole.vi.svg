@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.18pt" height="205.27pt" viewBox="0 0 329.18 205.27">
 <!-- figure e1-04-eq-dipole from figs/E1/e1-04-eq-dipole.py, function eq_dipole; fig:pot-eq-dipole -->
-<metadata id="m3-figure">{"name": "e1-04-eq-dipole", "source": "figs/E1/e1-04-eq-dipole.py", "function": "eq_dipole", "labels": ["fig:pot-eq-dipole"], "sha256": "234145edefc196f3db29f1677831f0bed2189a6f334ea4b6f01295780e75544a", "alt": "A dipole: a positive charge on the right and a negative charge on the left. Field lines leave the positive charge and curve round to end on the negative charge. Dashed equipotentials are small near-circles round each charge and larger egg-shaped curves farther out; the vertical line midway between the charges is the equipotential of zero potential. Each field line crosses the dashed curves at right angles."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-eq-dipole", "source": "figs/E1/e1-04-eq-dipole.py", "function": "eq_dipole", "labels": ["fig:pot-eq-dipole"], "sha256": "234145edefc196f3db29f1677831f0bed2189a6f334ea4b6f01295780e75544a", "sidecar": "ca184366d74f1b3ff78d1551202d6d5e6568a778ac3a2a33cb01ed8f7c9f64b2", "alt": "A dipole: a positive charge on the right and a negative charge on the left. Field lines leave the positive charge and curve round to end on the negative charge. Dashed equipotentials are small near-circles round each charge and larger egg-shaped curves farther out; the vertical line midway between the charges is the equipotential of zero potential. Each field line crosses the dashed curves at right angles."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

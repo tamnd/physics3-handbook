@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.31pt" height="149.91pt" viewBox="0 0 299.31 149.91">
 <!-- figure e1-11-exr-lr-record from figs/E1/e1-11-exr-lr-record.py, function exr_lr_record; fig:lac-exr-lr-record -->
-<metadata id="m3-figure">{"name": "e1-11-exr-lr-record", "source": "figs/E1/e1-11-exr-lr-record.py", "function": "exr_lr_record", "labels": ["fig:lac-exr-lr-record"], "sha256": "8fd5664341bd8a4dbd4fbc91c33e3d6e58f4be4bad4aa935550ee09fb9636a37", "alt": "A graph of current in milliamperes against time in milliseconds. Eleven dots, one every 2 milliseconds from 0 to 20, fall from about 100 milliamperes along a curve that flattens toward zero, to about 4 milliamperes at 20 milliseconds."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-exr-lr-record", "source": "figs/E1/e1-11-exr-lr-record.py", "function": "exr_lr_record", "labels": ["fig:lac-exr-lr-record"], "sha256": "8fd5664341bd8a4dbd4fbc91c33e3d6e58f4be4bad4aa935550ee09fb9636a37", "sidecar": "739fa1ee201f3491bceb9f90cb841ad189ee2223960f180d57c08347aba5dabe", "alt": "A graph of current in milliamperes against time in milliseconds. Eleven dots, one every 2 milliseconds from 0 to 20, fall from about 100 milliamperes along a curve that flattens toward zero, to about 4 milliamperes at 20 milliseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

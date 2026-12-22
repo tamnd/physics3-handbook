@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.29pt" height="145.67pt" viewBox="0 0 336.29 145.67">
 <!-- figure m1-12-radial-motion from figs/M1/m1-12-radial-motion.py, function radial_motion; fig:radial-motion -->
-<metadata id="m3-figure">{"name": "m1-12-radial-motion", "source": "figs/M1/m1-12-radial-motion.py", "function": "radial_motion", "labels": ["fig:radial-motion"], "sha256": "b12275f331eabf667a3ae4ec40adaa631d9e6b35170d9582219ff7c663437a58", "alt": "Two panels. Left: a graph of r against t, a wave that stays between two dashed lines r_p and r_a; its dips are sharp and its tops are broad. Right: an ellipse between two dashed circles centred on the attracting body, touching the inner circle at one point and the outer circle at the opposite point."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-radial-motion", "source": "figs/M1/m1-12-radial-motion.py", "function": "radial_motion", "labels": ["fig:radial-motion"], "sha256": "b12275f331eabf667a3ae4ec40adaa631d9e6b35170d9582219ff7c663437a58", "sidecar": "d7f2a1f2c3b00dbba32fdfd12e66dc96839a349fa142f3526c9fe33d90b5dc06", "alt": "Two panels. Left: a graph of r against t, a wave that stays between two dashed lines r_p and r_a; its dips are sharp and its tops are broad. Right: an ellipse between two dashed circles centred on the attracting body, touching the inner circle at one point and the outer circle at the opposite point."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

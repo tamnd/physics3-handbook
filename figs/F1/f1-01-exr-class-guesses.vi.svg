@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.79pt" height="158.91pt" viewBox="0 0 273.79 158.91">
 <!-- figure f1-01-exr-class-guesses from figs/F1/f1-01-exr-class-guesses.py, function class_guesses; fig:fer-exr-class-guesses -->
-<metadata id="m3-figure">{"name": "f1-01-exr-class-guesses", "source": "figs/F1/f1-01-exr-class-guesses.py", "function": "class_guesses", "labels": ["fig:fer-exr-class-guesses"], "sha256": "6b6e835edabe2bbe6fe010d244b46948067adb057d740682594dd79ab99d7d5b", "alt": "A histogram on a log axis from 1 to 100 000, with bins of half a power of ten and the number of students up, from 0 to 10. From left to right the bins hold 1, 5, 4, 10, 2, 4, 1, 2, 1 guesses. A dashed vertical line at 150 is marked BLS count 150."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-exr-class-guesses", "source": "figs/F1/f1-01-exr-class-guesses.py", "function": "class_guesses", "labels": ["fig:fer-exr-class-guesses"], "sha256": "a428f1faa4c4b1d14eae550c2cfe9c7bf2483a24fa04698e2463fb756c0085fa", "sidecar": "558dce6b014ea24ad401f0d3b91e2b839093b51257b8cf332cbec49a3b61ea81", "alt": "A histogram on a log axis from 1 to 100 000, with bins of half a power of ten and the number of students up, from 0 to 10. From left to right the bins hold 1, 5, 4, 10, 2, 4, 1, 2, 1 guesses. A dashed vertical line at 150 is marked BLS count 150."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

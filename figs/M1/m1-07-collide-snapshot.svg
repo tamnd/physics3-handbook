@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="197.61pt" viewBox="0 0 378.1 197.61">
 <!-- figure m1-07-collide-snapshot from figs/M1/m1-07-collide-snapshot.py, function snapshot; fig:collide-snapshot -->
-<metadata id="m3-figure">{"name": "m1-07-collide-snapshot", "source": "figs/M1/m1-07-collide-snapshot.py", "function": "snapshot", "labels": ["fig:collide-snapshot"], "sha256": "fde358067d43625d6a24d6d6ddaf5e39f68c7051ac376041eeddb6faecee426c", "alt": "Two square boxes, each with 30 small discs and an arrow on each disc for its velocity. (a) At the start all arrows have the same length and point in random directions. (b) After 200 elastic collisions the arrows have many different lengths. The fastest disc moves at about 2.2 times the first speed, and the slowest at less than 0.1 times it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-collide-snapshot", "source": "figs/M1/m1-07-collide-snapshot.py", "function": "snapshot", "labels": ["fig:collide-snapshot"], "sha256": "9631dd47e55c8e168eac33b133e8294b4b4a49ac86a28d9523c78da5f347bf54", "alt": "Two square boxes, each with 30 small discs and an arrow on each disc for its velocity. (a) At the start all arrows have the same length and point in random directions. (b) After 200 elastic collisions the arrows have many different lengths. The fastest disc moves at about 2.2 times the first speed, and the slowest at less than 0.1 times it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

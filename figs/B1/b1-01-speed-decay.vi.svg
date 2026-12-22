@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="323.17pt" height="164.44pt" viewBox="0 0 323.17 164.44">
 <!-- figure b1-01-speed-decay from figs/B1/b1-01-speed-decay.py, function speed_decay; fig:kck-speed-decay -->
-<metadata id="m3-figure">{"name": "b1-01-speed-decay", "source": "figs/B1/b1-01-speed-decay.py", "function": "speed_decay", "labels": ["fig:kck-speed-decay"], "sha256": "012e0a6897832ad51f27a5c300708284fdaa48c2c51124ba2c01f5df55ef65cf", "alt": "A graph of the speed as a fraction of the first speed, from 0 to 1, against the distance in metres, from 0 to 20. The shot stays at 1. The football falls slowly to about 0.77. The ping-pong ball falls to about 0.06. The beach ball falls fastest, to near zero by 10 metres. A dashed horizontal line at 0.37 is the level one over e."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-speed-decay", "source": "figs/B1/b1-01-speed-decay.py", "function": "speed_decay", "labels": ["fig:kck-speed-decay"], "sha256": "012e0a6897832ad51f27a5c300708284fdaa48c2c51124ba2c01f5df55ef65cf", "sidecar": "d6591d48416d958dbb6d080e904de113d31ac5a2b19306f522eb11cdc6dad5ce", "alt": "A graph of the speed as a fraction of the first speed, from 0 to 1, against the distance in metres, from 0 to 20. The shot stays at 1. The football falls slowly to about 0.77. The ping-pong ball falls to about 0.06. The beach ball falls fastest, to near zero by 10 metres. A dashed horizontal line at 0.37 is the level one over e."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

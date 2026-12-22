@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="293.49pt" height="133.27pt" viewBox="0 0 293.49 133.27">
 <!-- figure e1-05-rolled from figs/E1/e1-05-rolled.py, function rolled; fig:cap-rolled -->
-<metadata id="m3-figure">{"name": "e1-05-rolled", "source": "figs/E1/e1-05-rolled.py", "function": "rolled", "labels": ["fig:cap-rolled"], "sha256": "ef9b8260f5157ed97c6301368ccd66c224423606cb44de2a4f10d66f72b066fe", "alt": "The end of a roll made of four long strips: two metal foils, one drawn in colour and one in black, with two grey plastic films between them. The strips wind round in a spiral, and their outer ends run out flat to the right as four parallel layers. A brace marks the length l of the strips. A wire is joined to each foil."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-rolled", "source": "figs/E1/e1-05-rolled.py", "function": "rolled", "labels": ["fig:cap-rolled"], "sha256": "ef9b8260f5157ed97c6301368ccd66c224423606cb44de2a4f10d66f72b066fe", "sidecar": "496da04fddd408893271f0abb03892b8f783ce7651c72f70a9cf91e892512545", "alt": "The end of a roll made of four long strips: two metal foils, one drawn in colour and one in black, with two grey plastic films between them. The strips wind round in a spiral, and their outer ends run out flat to the right as four parallel layers. A brace marks the length l of the strips. A wire is joined to each foil."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

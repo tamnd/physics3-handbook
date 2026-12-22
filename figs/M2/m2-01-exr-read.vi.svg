@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.94pt" height="150.88pt" viewBox="0 0 305.94 150.88">
 <!-- figure m2-01-exr-read from figs/M2/m2-01-exr-read.py, function read; fig:sho-exr-read -->
-<metadata id="m3-figure">{"name": "m2-01-exr-read", "source": "figs/M2/m2-01-exr-read.py", "function": "read", "labels": ["fig:sho-exr-read"], "sha256": "82100eaab8823eee93b9e0ef331e39132e8cb5737025fd0d2d09fcc693d2dc9a", "alt": "A graph of the position x in centimetres against the time t in seconds, from 0 to 2 seconds, with a fine grid. A cosine curve starts at zero and rises, reaches its first crest at 4 centimetres at 0.2 seconds, and repeats every 0.8 seconds between plus and minus 4 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-exr-read", "source": "figs/M2/m2-01-exr-read.py", "function": "read", "labels": ["fig:sho-exr-read"], "sha256": "82100eaab8823eee93b9e0ef331e39132e8cb5737025fd0d2d09fcc693d2dc9a", "sidecar": "d7b8084c651a1d8fe554452ef9aefa6f130b68a5702eeebc38a6d1937e7b30a4", "alt": "A graph of the position x in centimetres against the time t in seconds, from 0 to 2 seconds, with a fine grid. A cosine curve starts at zero and rises, reaches its first crest at 4 centimetres at 0.2 seconds, and repeats every 0.8 seconds between plus and minus 4 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

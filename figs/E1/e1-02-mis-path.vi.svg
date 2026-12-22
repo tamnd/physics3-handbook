@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="228.52pt" height="175.04pt" viewBox="0 0 228.52 175.04">
 <!-- figure e1-02-mis-path from figs/E1/e1-02-mis-path.py, function mis_path; fig:efl-mis-path -->
-<metadata id="m3-figure">{"name": "e1-02-mis-path", "source": "figs/E1/e1-02-mis-path.py", "function": "mis_path", "labels": ["fig:efl-mis-path"], "sha256": "e2ddf425454e81abc6f6f54246f14b81bd5246a469391b4057f22f0eeb1ffd43", "alt": "The field lines of a dipole in grey, with +q above -q. A point S lies near +q, to its right. A dark field line through S curves out to the right and back down to -q. The path of a small positive charge that starts at rest at S, drawn in colour with dots at equal steps of time, leaves along the line at first but then swings wide, outside the line, and goes off to the right."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-mis-path", "source": "figs/E1/e1-02-mis-path.py", "function": "mis_path", "labels": ["fig:efl-mis-path"], "sha256": "e2ddf425454e81abc6f6f54246f14b81bd5246a469391b4057f22f0eeb1ffd43", "sidecar": "82dcc453e85b90069e1dbe7536227fa18323f09106dd4d16a5c2fcf24cb56212", "alt": "The field lines of a dipole in grey, with +q above -q. A point S lies near +q, to its right. A dark field line through S curves out to the right and back down to -q. The path of a small positive charge that starts at rest at S, drawn in colour with dots at equal steps of time, leaves along the line at first but then swings wide, outside the line, and goes off to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

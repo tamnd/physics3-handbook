@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.7pt" height="146.1pt" viewBox="0 0 360.7 146.1">
 <!-- figure m2-04-exr-trace from figs/M2/m2-04-exr-trace.py, function exr_trace; fig:cpl-exr-trace -->
-<metadata id="m3-figure">{"name": "m2-04-exr-trace", "source": "figs/M2/m2-04-exr-trace.py", "function": "exr_trace", "labels": ["fig:cpl-exr-trace"], "sha256": "7a9c7a2164690db3843a00338d209996e703cfda52a2749b90431c011c3b7d46", "alt": "A graph of the displacement x 1 in centimetres against time from 0 to 90 seconds. Fast swings of 4 centimetres at the start shrink to zero near 20 seconds, grow back to 4 centimetres near 41 seconds, shrink to zero near 61 seconds, and grow again toward 82 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-exr-trace", "source": "figs/M2/m2-04-exr-trace.py", "function": "exr_trace", "labels": ["fig:cpl-exr-trace"], "sha256": "7a9c7a2164690db3843a00338d209996e703cfda52a2749b90431c011c3b7d46", "sidecar": "f67fd6eb84ab35068b7fe726448e172b62d8626c323403333037622afd01abb2", "alt": "A graph of the displacement x 1 in centimetres against time from 0 to 90 seconds. Fast swings of 4 centimetres at the start shrink to zero near 20 seconds, grow back to 4 centimetres near 41 seconds, shrink to zero near 61 seconds, and grow again toward 82 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

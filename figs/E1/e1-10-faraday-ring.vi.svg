@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.59pt" height="120.45pt" viewBox="0 0 321.59 120.45">
 <!-- figure e1-10-faraday-ring from figs/E1/e1-10-faraday-ring.py, function faraday_ring; fig:far-faraday-ring -->
-<metadata id="m3-figure">{"name": "e1-10-faraday-ring", "source": "figs/E1/e1-10-faraday-ring.py", "function": "faraday_ring", "labels": ["fig:far-faraday-ring"], "sha256": "60f40a481be88e0cf6ca1c117adbef15a32f9a59d9e1f0e41ae8217542cb7541", "alt": "A thick ring of soft iron with two coils of wire wound on opposite sides, A on the left and B on the right. The ends of coil A go to a battery and an open key. The ends of coil B go to a long loop of wire, whose far side runs over a magnetic needle on a pivot."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-faraday-ring", "source": "figs/E1/e1-10-faraday-ring.py", "function": "faraday_ring", "labels": ["fig:far-faraday-ring"], "sha256": "60f40a481be88e0cf6ca1c117adbef15a32f9a59d9e1f0e41ae8217542cb7541", "sidecar": "65f9cdde59269222c4fe4741ea29aa1d79bf58b1d734fecdae4fcf63d736070a", "alt": "A thick ring of soft iron with two coils of wire wound on opposite sides, A on the left and B on the right. The ends of coil A go to a battery and an open key. The ends of coil B go to a long loop of wire, whose far side runs over a magnetic needle on a pivot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

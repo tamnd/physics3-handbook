@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="142.81pt" viewBox="0 0 322.51 142.81">
 <!-- figure s14-03-exr-graph-read from figs/S14/s14-03-exr-graph-read.py, function graph; fig:acc-exr-graph-read -->
-<metadata id="m3-figure">{"name": "s14-03-exr-graph-read", "source": "figs/S14/s14-03-exr-graph-read.py", "function": "graph", "labels": ["fig:acc-exr-graph-read"], "sha256": "dd945b660c155d9b4e3f66dc908a7b32d567a5c294f44b6a1cd0fddf12dca179", "alt": "A graph of velocity v from 0 to 12 m/s against time t from 0 to 16 s, with a grid. A straight line rises from 2 m/s at 0 s to 10 m/s at 4 s, stays at 10 m/s to 9 s, falls in a straight line to 4 m/s at 11 s, and stays at 4 m/s to 16 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-exr-graph-read", "source": "figs/S14/s14-03-exr-graph-read.py", "function": "graph", "labels": ["fig:acc-exr-graph-read"], "sha256": "dd945b660c155d9b4e3f66dc908a7b32d567a5c294f44b6a1cd0fddf12dca179", "sidecar": "dbe3385c93222bc6374201d32b227633e95724e89945c7383ac36f3670fcb2fb", "alt": "A graph of velocity v from 0 to 12 m/s against time t from 0 to 16 s, with a grid. A straight line rises from 2 m/s at 0 s to 10 m/s at 4 s, stays at 10 m/s to 9 s, falls in a straight line to 4 m/s at 11 s, and stays at 4 m/s to 16 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

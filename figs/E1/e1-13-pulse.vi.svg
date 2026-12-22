@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="340.65pt" height="128.13pt" viewBox="0 0 340.65 128.13">
 <!-- figure e1-13-pulse from figs/E1/e1-13-pulse.py, function pulse; fig:emw-pulse -->
-<metadata id="m3-figure">{"name": "e1-13-pulse", "source": "figs/E1/e1-13-pulse.py", "function": "pulse", "labels": ["fig:emw-pulse"], "sha256": "e6ae81883be7a8b9167d42e765250ad52c94ebbade50c069287816ac4aebd550", "alt": "A graph of the field E x against z, from minus 2 to 9 metres. Three copies of the same lopsided bump, steep on its right side and long on its left, labelled t equals 0, t equals 10 nanoseconds and t equals 20 nanoseconds. Their peaks are at 0, 3 and 6 metres. A dot on the back of each bump, at half its height, marks the same point of the shape on each copy."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-pulse", "source": "figs/E1/e1-13-pulse.py", "function": "pulse", "labels": ["fig:emw-pulse"], "sha256": "e6ae81883be7a8b9167d42e765250ad52c94ebbade50c069287816ac4aebd550", "sidecar": "f8e11dc5b5b75969601ffdf1f0ef292e835caa76f32455a0ade44cb450ed1295", "alt": "A graph of the field E x against z, from minus 2 to 9 metres. Three copies of the same lopsided bump, steep on its right side and long on its left, labelled t equals 0, t equals 10 nanoseconds and t equals 20 nanoseconds. Their peaks are at 0, 3 and 6 metres. A dot on the back of each bump, at half its height, marks the same point of the shape on each copy."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

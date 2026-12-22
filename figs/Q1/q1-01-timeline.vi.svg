@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.95pt" height="117.1pt" viewBox="0 0 346.95 117.1">
 <!-- figure q1-01-timeline from figs/Q1/q1-01-timeline.py, function timeline; fig:cri-timeline -->
-<metadata id="m3-figure">{"name": "q1-01-timeline", "source": "figs/Q1/q1-01-timeline.py", "function": "timeline", "labels": ["fig:cri-timeline"], "sha256": "e66e7a9420cb366a4492988f418a5ed3bd43a59e2fffe76ac523c71c301ff5bc", "alt": "A time line from 1840 to 1905 with three rows. The row for mechanics has the discovery of Neptune in 1846. The row for electromagnetism has Weber and Kohlrausch measuring the ratio of the units in 1856, Maxwell's equations in 1865 and Hertz's radio waves in 1888. The row for heat has Maxwell's distribution of speeds in 1860, Boltzmann's work in 1877, and Kelvin's lecture on the two clouds in 1900."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-timeline", "source": "figs/Q1/q1-01-timeline.py", "function": "timeline", "labels": ["fig:cri-timeline"], "sha256": "e66e7a9420cb366a4492988f418a5ed3bd43a59e2fffe76ac523c71c301ff5bc", "sidecar": "4a668b317271d2ab9f431b96c1f56ab726359973c832de66bcc9e8a8836783fe", "alt": "A time line from 1840 to 1905 with three rows. The row for mechanics has the discovery of Neptune in 1846. The row for electromagnetism has Weber and Kohlrausch measuring the ratio of the units in 1856, Maxwell's equations in 1865 and Hertz's radio waves in 1888. The row for heat has Maxwell's distribution of speeds in 1860, Boltzmann's work in 1877, and Kelvin's lecture on the two clouds in 1900."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

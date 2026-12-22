@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.66pt" height="133.65pt" viewBox="0 0 256.66 133.65">
 <!-- figure f3-08-small-box from figs/F3/f3-08-small-box.py, function small_box; fig:ith-small-box -->
-<metadata id="m3-figure">{"name": "f3-08-small-box", "source": "figs/F3/f3-08-small-box.py", "function": "small_box", "labels": ["fig:ith-small-box"], "sha256": "0eb9a31a966218f546bffb509e846dab2708741b28e7f180a34aef6bfdb2d409", "alt": "A small box drawn in perspective, with its edges marked Delta x, Delta y and Delta z, among scattered grey dots that stand for the charge of the region. Arrows of the field point along x: short arrows enter the left face and longer arrows leave the right face. The box is drawn in the accent, and an accent label under it reads: the divergence of E times Delta V equals rho q Delta V over epsilon 0."}</metadata>
+<metadata id="m3-figure">{"name": "f3-08-small-box", "source": "figs/F3/f3-08-small-box.py", "function": "small_box", "labels": ["fig:ith-small-box"], "sha256": "0eb9a31a966218f546bffb509e846dab2708741b28e7f180a34aef6bfdb2d409", "sidecar": "b48f6e8c74deb19a0475789767eec2812f3b2d04840747cb74d66948ee7a331e", "alt": "A small box drawn in perspective, with its edges marked Delta x, Delta y and Delta z, among scattered grey dots that stand for the charge of the region. Arrows of the field point along x: short arrows enter the left face and longer arrows leave the right face. The box is drawn in the accent, and an accent label under it reads: the divergence of E times Delta V equals rho q Delta V over epsilon 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

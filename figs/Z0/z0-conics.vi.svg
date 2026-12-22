@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.56pt" height="126.34pt" viewBox="0 0 353.56 126.34">
 <!-- figure z0-conics from figs/Z0/z0-conics.py, function conics; no label -->
-<metadata id="m3-figure">{"name": "z0-conics", "source": "figs/Z0/z0-conics.py", "function": "conics", "labels": [], "sha256": "c1cbb0335842f8241495229a2d38b0e046a54944d7721979af81275107084922", "alt": "Left: a circle, an ellipse, a parabola and a hyperbola about one focus, labelled with their eccentricities 0, 0.5, 1 and 1.6. Right: three paths of a ball thrown at 30, 45 and 60 degrees; the path at 45 degrees goes furthest."}</metadata>
+<metadata id="m3-figure">{"name": "z0-conics", "source": "figs/Z0/z0-conics.py", "function": "conics", "labels": [], "sha256": "c1cbb0335842f8241495229a2d38b0e046a54944d7721979af81275107084922", "sidecar": "6f9ed6e64ad016d5ea2a8003a1278d5e05c5946530af0c084b9fae8cee736241", "alt": "Left: a circle, an ellipse, a parabola and a hyperbola about one focus, labelled with their eccentricities 0, 0.5, 1 and 1.6. Right: three paths of a ball thrown at 30, 45 and 60 degrees; the path at 45 degrees goes furthest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

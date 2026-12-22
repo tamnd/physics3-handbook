@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="174.32pt" height="140.47pt" viewBox="0 0 174.32 140.47">
 <!-- figure e1-12-exr-dielectric from figs/E1/e1-12-exr-dielectric.py, function exr_dielectric; fig:mxw-exr-dielectric -->
-<metadata id="m3-figure">{"name": "e1-12-exr-dielectric", "source": "figs/E1/e1-12-exr-dielectric.py", "function": "exr_dielectric", "labels": ["fig:mxw-exr-dielectric"], "sha256": "332fa913271c93acc35d80a94bb79b62e563d9f6fbdcb9f93334783fea05ef1a", "alt": "A capacitor with a shaded plastic film between its plates, joined in a loop to an alternating source drawn as a circle with a wave. A current I flows in the wires. In the film two arrows point from the left plate to the right plate: a shorter one in ink for epsilon nought times the rate of change of E, and a slightly longer one in the accent for the rate of change of P."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-exr-dielectric", "source": "figs/E1/e1-12-exr-dielectric.py", "function": "exr_dielectric", "labels": ["fig:mxw-exr-dielectric"], "sha256": "332fa913271c93acc35d80a94bb79b62e563d9f6fbdcb9f93334783fea05ef1a", "sidecar": "226dd5c41ed5be08113c58f6599d99c2645d55508b7722f0bf1fbe14dc2beef9", "alt": "A capacitor with a shaded plastic film between its plates, joined in a loop to an alternating source drawn as a circle with a wave. A current I flows in the wires. In the film two arrows point from the left plate to the right plate: a shorter one in ink for epsilon nought times the rate of change of E, and a slightly longer one in the accent for the rate of change of P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

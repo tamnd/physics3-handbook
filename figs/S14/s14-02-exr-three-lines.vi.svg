@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="164.31pt" viewBox="0 0 322.51 164.31">
 <!-- figure s14-02-exr-three-lines from figs/S14/s14-02-exr-three-lines.py, function three; fig:vel-exr-three-lines -->
-<metadata id="m3-figure">{"name": "s14-02-exr-three-lines", "source": "figs/S14/s14-02-exr-three-lines.py", "function": "three", "labels": ["fig:vel-exr-three-lines"], "sha256": "7b2282f17697ac01cfc6a2d57c52e73e0941ad8dadd8dd16f9547d558a52af3e", "alt": "A graph of position x from 0 to 40 metres against time t from 0 to 10 seconds, with a light grid. Line A rises from 0 m to 20 m. Line B stays at 30 m. Line C falls from 40 m to 10 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-exr-three-lines", "source": "figs/S14/s14-02-exr-three-lines.py", "function": "three", "labels": ["fig:vel-exr-three-lines"], "sha256": "7b2282f17697ac01cfc6a2d57c52e73e0941ad8dadd8dd16f9547d558a52af3e", "sidecar": "1861f1c3646b1965e276556590dcd673e19cebb1d04d2342881629aa1d40ae8f", "alt": "A graph of position x from 0 to 40 metres against time t from 0 to 10 seconds, with a light grid. Line A rises from 0 m to 20 m. Line B stays at 30 m. Line C falls from 40 m to 10 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

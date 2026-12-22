@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.5pt" height="125.18pt" viewBox="0 0 299.5 125.18">
 <!-- figure e1-02-rod-element from figs/E1/e1-02-rod-element.py, function rodfig; fig:efl-rod-element -->
-<metadata id="m3-figure">{"name": "e1-02-rod-element", "source": "figs/E1/e1-02-rod-element.py", "function": "rodfig", "labels": ["fig:efl-rod-element"], "sha256": "4e5818eaa74d8de17e1409e4934b575b3ddf5041f400755a6202271ccc56a5c1", "alt": "Two panels with a vertical charged rod and a point P at a distance x to its right, level with the middle of the rod. In the first panel a short piece dq of the rod at height y sends an arrow dE to P, pointing away from the piece, with its horizontal and vertical parts drawn. In the second panel a second piece at -y sends a mirror image arrow; the vertical parts cancel and the horizontal parts add."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-rod-element", "source": "figs/E1/e1-02-rod-element.py", "function": "rodfig", "labels": ["fig:efl-rod-element"], "sha256": "4e5818eaa74d8de17e1409e4934b575b3ddf5041f400755a6202271ccc56a5c1", "sidecar": "2cc40ed5baf1fb865a0531d3e153ae488c46d1181fdb41c623a55afa334ebff2", "alt": "Two panels with a vertical charged rod and a point P at a distance x to its right, level with the middle of the rod. In the first panel a short piece dq of the rod at height y sends an arrow dE to P, pointing away from the piece, with its horizontal and vertical parts drawn. In the second panel a second piece at -y sends a mirror image arrow; the vertical parts cancel and the horizontal parts add."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

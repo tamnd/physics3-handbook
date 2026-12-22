@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.91pt" height="180.31pt" viewBox="0 0 324.91 180.31">
 <!-- figure f1-01-nyc-water from figs/F1/f1-01-nyc-water.py, function nyc_water; fig:fer-nyc-water -->
-<metadata id="m3-figure">{"name": "f1-01-nyc-water", "source": "figs/F1/f1-01-nyc-water.py", "function": "nyc_water", "labels": ["fig:fer-nyc-water"], "sha256": "f82b03f565af103a45e060f01fa647b38c12f20d7d4961c88ba6bd24d0215883", "alt": "A graph of the water use for each person in a day, in litres, from 0 to 900 up, against the year from 1979 to 2024 across. A shaded band runs from 192 to 703 litres, with a line at 367 litres, the estimate of tree A. The dots of the data start near 806 litres in 1979, stay between about 690 and 810 until 1991, fall to about 590 by 1997, and then fall slowly to 447 litres in 2024. From 1992 on, all dots are inside the band."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-nyc-water", "source": "figs/F1/f1-01-nyc-water.py", "function": "nyc_water", "labels": ["fig:fer-nyc-water"], "sha256": "2493e947b480477da7e9af100450756d4a9736da76c6ebba3ffe5a43ad694f55", "alt": "A graph of the water use for each person in a day, in litres, from 0 to 900 up, against the year from 1979 to 2024 across. A shaded band runs from 192 to 703 litres, with a line at 367 litres, the estimate of tree A. The dots of the data start near 806 litres in 1979, stay between about 690 and 810 until 1991, fall to about 590 by 1997, and then fall slowly to 447 litres in 2024. From 1992 on, all dots are inside the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

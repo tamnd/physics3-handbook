@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="110.03pt" viewBox="0 0 377.57 110.03">
 <!-- figure a1-front-chapter-graph from figs/A1/a1-front-chapter-graph.py, function chapter_graph; fig:a1-chapter-graph -->
-<metadata id="m3-figure">{"name": "a1-front-chapter-graph", "source": "figs/A1/a1-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:a1-chapter-graph"], "sha256": "ff35650bddefe4da0fc9bab64b17689236001ad794bfe98e66b0e2fc8fdda576", "alt": "Three rounded boxes in a row, one for each part of the book, with the numbers and titles of its chapters. Part I The Solar System is on the left, Part II Stars in the middle, Part III The universe on the right. Arrows go from Part I to Part II, from Part II to Part III, and over the top from Part I to Part III."}</metadata>
+<metadata id="m3-figure">{"name": "a1-front-chapter-graph", "source": "figs/A1/a1-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:a1-chapter-graph"], "sha256": "ff35650bddefe4da0fc9bab64b17689236001ad794bfe98e66b0e2fc8fdda576", "sidecar": "392656178e359e674da2678e7e5fcad18995b38715adc011a79013a658d502fa", "alt": "Three rounded boxes in a row, one for each part of the book, with the numbers and titles of its chapters. Part I The Solar System is on the left, Part II Stars in the middle, Part III The universe on the right. Arrows go from Part I to Part II, from Part II to Part III, and over the top from Part I to Part III."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

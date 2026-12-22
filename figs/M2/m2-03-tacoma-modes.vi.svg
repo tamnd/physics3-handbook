@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="133.79pt" viewBox="0 0 378.1 133.79">
 <!-- figure m2-03-tacoma-modes from figs/M2/m2-03-tacoma-modes.py, function tacoma_modes; fig:rsn-tacoma-modes -->
-<metadata id="m3-figure">{"name": "m2-03-tacoma-modes", "source": "figs/M2/m2-03-tacoma-modes.py", "function": "tacoma_modes", "labels": ["fig:rsn-tacoma-modes"], "sha256": "2b19bbbd9ff14882340cf96fc5c28be7e43893af9d184868fe03a2e904b05639", "alt": "Two side views of the main span between its two towers, not to scale. Top: the deck moves up and down in nine segments, drawn as a wave with nine half waves over a dashed line at rest; 0.60 hertz. Bottom: the deck twists in two segments. Its near edge is drawn as one full wave, up in the first half and down in the second, and its far edge as the opposite wave, so the two edges cross at a node at mid-span; 0.20 hertz."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-tacoma-modes", "source": "figs/M2/m2-03-tacoma-modes.py", "function": "tacoma_modes", "labels": ["fig:rsn-tacoma-modes"], "sha256": "2b19bbbd9ff14882340cf96fc5c28be7e43893af9d184868fe03a2e904b05639", "sidecar": "56e20c7a720959f6140c9721bbd9e0664ab320156f5fb20e29095af45832157e", "alt": "Two side views of the main span between its two towers, not to scale. Top: the deck moves up and down in nine segments, drawn as a wave with nine half waves over a dashed line at rest; 0.60 hertz. Bottom: the deck twists in two segments. Its near edge is drawn as one full wave, up in the first half and down in the second, and its far edge as the opposite wave, so the two edges cross at a node at mid-span; 0.20 hertz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

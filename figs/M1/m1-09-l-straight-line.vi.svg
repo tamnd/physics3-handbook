@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.1pt" height="85.63pt" viewBox="0 0 379.1 85.63">
 <!-- figure m1-09-l-straight-line from figs/M1/m1-09-l-straight-line.py, function line; fig:l-straight-line -->
-<metadata id="m3-figure">{"name": "m1-09-l-straight-line", "source": "figs/M1/m1-09-l-straight-line.py", "function": "line", "labels": ["fig:l-straight-line"], "sha256": "a2a01f0fd4d68a970c350606465d5c554f3a582ba5d96d16a250ef1ec5d383e5", "alt": "A point O below a horizontal straight line, at the distance d from it. A puck moves to the right along the line; five dots mark its positions at equal steps of time, equally spaced. Lines from O to the dots cut four triangles, shaded in turn, with the same base and the same height d. An arrow p at the last dot points along the line."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-l-straight-line", "source": "figs/M1/m1-09-l-straight-line.py", "function": "line", "labels": ["fig:l-straight-line"], "sha256": "a2a01f0fd4d68a970c350606465d5c554f3a582ba5d96d16a250ef1ec5d383e5", "sidecar": "cb2fe05cb45ac673f391b0d52070704cf1654412d215e51da03f3b235b959234", "alt": "A point O below a horizontal straight line, at the distance d from it. A puck moves to the right along the line; five dots mark its positions at equal steps of time, equally spaced. Lines from O to the dots cut four triangles, shaded in turn, with the same base and the same height d. An arrow p at the last dot points along the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

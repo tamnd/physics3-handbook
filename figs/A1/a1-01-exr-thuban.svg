@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="224.96pt" height="226.87pt" viewBox="0 0 224.96 226.87">
 <!-- figure a1-01-exr-thuban from figs/A1/a1-01-exr-thuban.py, function exr_thuban; fig:sky-exr-thuban -->
-<metadata id="m3-figure">{"name": "a1-01-exr-thuban", "source": "figs/A1/a1-01-exr-thuban.py", "function": "exr_thuban", "labels": ["fig:sky-exr-thuban"], "sha256": "46251017bdc934797a4f1ec0cae06d2eda6426e8c0cf272bb2f398b0fe2b3385", "alt": "A round map of the sky about the north pole of the ecliptic, marked with a cross. A circle of radius 23.44 degrees, epsilon, is the path of the north celestial pole, which is at the top of the circle today, near Polaris, and moves round the circle anticlockwise on the map. Thuban lies 23.64 degrees from the pole of the ecliptic, a little outside the circle at the upper right, and Vega lies 28.27 degrees from it, outside the circle at the bottom."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-exr-thuban", "source": "figs/A1/a1-01-exr-thuban.py", "function": "exr_thuban", "labels": ["fig:sky-exr-thuban"], "sha256": "5e72460ec5ee52997ee4c8242efe4615ad8e110f59678f45912c81fb31eae1b7", "alt": "A round map of the sky about the north pole of the ecliptic, marked with a cross. A circle of radius 23.44 degrees, epsilon, is the path of the north celestial pole, which is at the top of the circle today, near Polaris, and moves round the circle anticlockwise on the map. Thuban lies 23.64 degrees from the pole of the ecliptic, a little outside the circle at the upper right, and Vega lies 28.27 degrees from it, outside the circle at the bottom."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.82pt" height="119.9pt" viewBox="0 0 369.82 119.9">
 <!-- figure s14-01-opening from figs/S14/s14-01-opening.py, function opening; fig:msr-opening -->
-<metadata id="m3-figure">{"name": "s14-01-opening", "source": "figs/S14/s14-01-opening.py", "function": "opening", "labels": ["fig:msr-opening"], "sha256": "955b3eb420b0147e42dd14d3c6556c7cf6d3c85a05c29c137b4c5ca39a49d7f6", "alt": "A running track seen from above, with eight lanes from a start line on the left to a finish line on the right. Each lane has a starting block at the start. A dot in lane 4 is at the finish line. To the right a timing screen shows 9.58. A dimension line under the track gives 100 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-opening", "source": "figs/S14/s14-01-opening.py", "function": "opening", "labels": ["fig:msr-opening"], "sha256": "955b3eb420b0147e42dd14d3c6556c7cf6d3c85a05c29c137b4c5ca39a49d7f6", "sidecar": "4d7f5269f405e5c8656c9928382319d7cef622a119602d92f1fc4efe3c3299ff", "alt": "A running track seen from above, with eight lanes from a start line on the left to a finish line on the right. Each lane has a starting block at the start. A dot in lane 4 is at the finish line. To the right a timing screen shows 9.58. A dimension line under the track gives 100 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

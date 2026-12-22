@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210.88pt" height="153.35pt" viewBox="0 0 210.88 153.35">
 <!-- figure e1-06-cell-lab from figs/E1/e1-06-cell-lab.py, function cell_lab; fig:cur-cell-lab -->
-<metadata id="m3-figure">{"name": "e1-06-cell-lab", "source": "figs/E1/e1-06-cell-lab.py", "function": "cell_lab", "labels": ["fig:cur-cell-lab"], "sha256": "9d87505d538fa18bbcbc9cfde25b6b5b98b1de1da89914b0434b3704ae8f6271", "alt": "A circuit. An AA cell, drawn as a cell symbol, has a voltmeter V joined across its two ends. A second loop from the same two ends holds a push switch and a resistor R. A note says to close the switch only for a few seconds."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-cell-lab", "source": "figs/E1/e1-06-cell-lab.py", "function": "cell_lab", "labels": ["fig:cur-cell-lab"], "sha256": "9d87505d538fa18bbcbc9cfde25b6b5b98b1de1da89914b0434b3704ae8f6271", "sidecar": "0de8f96268446683bc4bb12bdef2986d2b4cc5df732b7c33349aca9efdc275e0", "alt": "A circuit. An AA cell, drawn as a cell symbol, has a voltmeter V joined across its two ends. A second loop from the same two ends holds a push switch and a resistor R. A note says to close the switch only for a few seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

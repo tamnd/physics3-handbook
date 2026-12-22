@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.52pt" height="130.27pt" viewBox="0 0 369.52 130.27">
 <!-- figure m2-03-sharp-slow from figs/M2/m2-03-sharp-slow.py, function sharp_slow; fig:rsn-sharp-slow -->
-<metadata id="m3-figure">{"name": "m2-03-sharp-slow", "source": "figs/M2/m2-03-sharp-slow.py", "function": "sharp_slow", "labels": ["fig:rsn-sharp-slow"], "sha256": "904942880f0e56e82795ebb4c2d3518a39f56d853abe484e92722f2fe19c19f2", "alt": "Two graphs. The first shows the power curves of two oscillators with the same natural frequency, a broad one for Q equal to 5 and a narrow one, four times narrower, for Q equal to 20. The second shows how the amplitude of each grows toward its steady value after the drive is switched on at resonance. The broad one reaches 63 per cent after 1.6 periods, the narrow one only after 6.4 periods."}</metadata>
+<metadata id="m3-figure">{"name": "m2-03-sharp-slow", "source": "figs/M2/m2-03-sharp-slow.py", "function": "sharp_slow", "labels": ["fig:rsn-sharp-slow"], "sha256": "904942880f0e56e82795ebb4c2d3518a39f56d853abe484e92722f2fe19c19f2", "sidecar": "1fb95c28f72a8c9c0931929eeb3e8db89f5aa2f3975418b2a8e97e11dbb1ef3f", "alt": "Two graphs. The first shows the power curves of two oscillators with the same natural frequency, a broad one for Q equal to 5 and a narrow one, four times narrower, for Q equal to 20. The second shows how the amplitude of each grows toward its steady value after the drive is switched on at resonance. The broad one reaches 63 per cent after 1.6 periods, the narrow one only after 6.4 periods."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

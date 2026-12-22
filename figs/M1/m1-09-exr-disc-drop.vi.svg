@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="164.38pt" height="123.9pt" viewBox="0 0 164.38 123.9">
 <!-- figure m1-09-exr-disc-drop from figs/M1/m1-09-exr-disc-drop.py, function disc; fig:exr-disc-drop -->
-<metadata id="m3-figure">{"name": "m1-09-exr-disc-drop", "source": "figs/M1/m1-09-exr-disc-drop.py", "function": "disc", "labels": ["fig:exr-disc-drop"], "sha256": "f1b8ba2104d2cbfe07d7d81092bf44d41231e11206eee4fba43c7986b634c0fd", "alt": "A potter's wheel seen from the side: a flat disc on a vertical shaft, with a curved arrow below it for its turn. A lump of clay falls straight down toward the disc, at a distance of 0.10 metres from the axis."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-exr-disc-drop", "source": "figs/M1/m1-09-exr-disc-drop.py", "function": "disc", "labels": ["fig:exr-disc-drop"], "sha256": "f1b8ba2104d2cbfe07d7d81092bf44d41231e11206eee4fba43c7986b634c0fd", "sidecar": "d106aac56ca749c53f82512d161a1fa10d082e48d6a2da6cb48dfa92dbb37729", "alt": "A potter's wheel seen from the side: a flat disc on a vertical shaft, with a curved arrow below it for its turn. A lump of clay falls straight down toward the disc, at a distance of 0.10 metres from the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

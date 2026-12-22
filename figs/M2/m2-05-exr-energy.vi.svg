@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.34pt" height="157.38pt" viewBox="0 0 237.34 157.38">
 <!-- figure m2-05-exr-energy from figs/M2/m2-05-exr-energy.py, function exr_energy; fig:chn-exr-energy -->
-<metadata id="m3-figure">{"name": "m2-05-exr-energy", "source": "figs/M2/m2-05-exr-energy.py", "function": "exr_energy", "labels": ["fig:chn-exr-energy"], "sha256": "111ee786c37342468d0ea31d2677abb4e48cb386727f4da5f9b6c18a9bb1282c", "alt": "A bar chart of the share of the energy in percent, for the modes 1 to 7 of a chain of seven masses: 1.0, 7.3, 7.7, 0, 17.3, 42.7 and 24.0 percent. Mode 4 has no bar."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-exr-energy", "source": "figs/M2/m2-05-exr-energy.py", "function": "exr_energy", "labels": ["fig:chn-exr-energy"], "sha256": "111ee786c37342468d0ea31d2677abb4e48cb386727f4da5f9b6c18a9bb1282c", "sidecar": "8a0d2c2e1a61f73ce2c5b0958b7f1e5225131c136d882bfde109bf1d5b4e1f8b", "alt": "A bar chart of the share of the energy in percent, for the modes 1 to 7 of a chain of seven masses: 1.0, 7.3, 7.7, 0, 17.3, 42.7 and 24.0 percent. Mode 4 has no bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

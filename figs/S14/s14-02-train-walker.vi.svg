@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.14pt" height="152.28pt" viewBox="0 0 279.14 152.28">
 <!-- figure s14-02-train-walker from figs/S14/s14-02-train-walker.py, function train; fig:vel-train-walker -->
-<metadata id="m3-figure">{"name": "s14-02-train-walker", "source": "figs/S14/s14-02-train-walker.py", "function": "train", "labels": ["fig:vel-train-walker"], "sha256": "5993f5c794dc92ade6942e0e60edb8e717e1cfafccf59b9bcea4830f8fe9b5a9", "alt": "A train car seen from the side on a track, with windows and a person standing inside. A long arrow above the train points to the right and is marked v_TG = 20 m/s. A short arrow at the person points to the left and is marked v_WT = -1.5 m/s. An arrow under the track points to the right, a little shorter than the top one, and is marked v_WG = 18.5 m/s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-train-walker", "source": "figs/S14/s14-02-train-walker.py", "function": "train", "labels": ["fig:vel-train-walker"], "sha256": "5993f5c794dc92ade6942e0e60edb8e717e1cfafccf59b9bcea4830f8fe9b5a9", "sidecar": "4be8ff6c7efcbd2eb380eee1765ec7f6bf732840833bace9aeaf868c9ab4dbcb", "alt": "A train car seen from the side on a track, with windows and a person standing inside. A long arrow above the train points to the right and is marked v_TG = 20 m/s. A short arrow at the person points to the left and is marked v_WT = -1.5 m/s. An arrow under the track points to the right, a little shorter than the top one, and is marked v_WG = 18.5 m/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

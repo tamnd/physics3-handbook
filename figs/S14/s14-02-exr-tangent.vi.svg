@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="164.35pt" viewBox="0 0 322.51 164.35">
 <!-- figure s14-02-exr-tangent from figs/S14/s14-02-exr-tangent.py, function tan; fig:vel-exr-tangent -->
-<metadata id="m3-figure">{"name": "s14-02-exr-tangent", "source": "figs/S14/s14-02-exr-tangent.py", "function": "tan", "labels": ["fig:vel-exr-tangent"], "sha256": "375e834dd8bee309481196cb640983635932fa1d7cfc2643158ed0828089f8da", "alt": "A graph of position x from 0 to 20 metres against time t from 0 to 10 seconds, with a light grid. A curve rises from the origin, more and more steeply, to 20 m at 10 s. A dot marks the curve at 5 s and 5 m. A dashed straight line touches the curve at the dot; it crosses the time axis at 2.5 s and reaches 15 m at 10 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-exr-tangent", "source": "figs/S14/s14-02-exr-tangent.py", "function": "tan", "labels": ["fig:vel-exr-tangent"], "sha256": "375e834dd8bee309481196cb640983635932fa1d7cfc2643158ed0828089f8da", "sidecar": "b1e1b21a7648e6b5dfef200bfada29f89a23eadc62158ebf1e07d9553725a0fb", "alt": "A graph of position x from 0 to 20 metres against time t from 0 to 10 seconds, with a light grid. A curve rises from the origin, more and more steeply, to 20 m at 10 s. A dot marks the curve at 5 s and 5 m. A dashed straight line touches the curve at the dot; it crosses the time axis at 2.5 s and reaches 15 m at 10 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

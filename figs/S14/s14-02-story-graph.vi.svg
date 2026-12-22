@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="164.31pt" viewBox="0 0 322.51 164.31">
 <!-- figure s14-02-story-graph from figs/S14/s14-02-story-graph.py, function story; fig:vel-story-graph -->
-<metadata id="m3-figure">{"name": "s14-02-story-graph", "source": "figs/S14/s14-02-story-graph.py", "function": "story", "labels": ["fig:vel-story-graph"], "sha256": "fd499aae189625e0ea78b0ff3a97048c6d93a610d2ddaede3e91e3f9a1338d39", "alt": "A graph of position x from 0 to 35 metres against time t from 0 to 50 seconds. A straight line rises from 0 m at 0 s to 30 m at 20 s and is marked v = 1.5 m/s. A flat line at 30 m runs from 20 s to 30 s and is marked v = 0. A straight line falls from 30 m at 30 s to 0 m at 45 s and is marked v = -2.0 m/s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-story-graph", "source": "figs/S14/s14-02-story-graph.py", "function": "story", "labels": ["fig:vel-story-graph"], "sha256": "fd499aae189625e0ea78b0ff3a97048c6d93a610d2ddaede3e91e3f9a1338d39", "sidecar": "01f0aeb9dceed023b0b62784488cac2be5423c47c403ad786460c5ef8ac341d3", "alt": "A graph of position x from 0 to 35 metres against time t from 0 to 50 seconds. A straight line rises from 0 m at 0 s to 30 m at 20 s and is marked v = 1.5 m/s. A flat line at 30 m runs from 20 s to 30 s and is marked v = 0. A straight line falls from 30 m at 30 s to 0 m at 45 s and is marked v = -2.0 m/s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

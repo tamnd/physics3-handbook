@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="291.16pt" height="172.62pt" viewBox="0 0 291.16 172.62">
 <!-- figure m2-08-gibbs-zoom from figs/M2/m2-08-gibbs-zoom.py, function gibbs_zoom; fig:stw-gibbs-zoom -->
-<metadata id="m3-figure">{"name": "m2-08-gibbs-zoom", "source": "figs/M2/m2-08-gibbs-zoom.py", "function": "gibbs_zoom", "labels": ["fig:stw-gibbs-zoom"], "sha256": "cc8e2b5de7d713e69cfe8c2dc60ed8b9c787e21cc44e5f912b27e45ee58c445b", "alt": "A graph of the part of the string next to the jump at x = 0, up to 0.15 L. Three curves, for 9, 27 and 81 terms, rise from zero, overshoot h and wiggle about it. Their first peaks reach the same height, a dotted line at 1.179 h, but the peak for 81 terms is nine times closer to the jump than the peak for 9 terms."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-gibbs-zoom", "source": "figs/M2/m2-08-gibbs-zoom.py", "function": "gibbs_zoom", "labels": ["fig:stw-gibbs-zoom"], "sha256": "cc8e2b5de7d713e69cfe8c2dc60ed8b9c787e21cc44e5f912b27e45ee58c445b", "sidecar": "e95f172f0445d01e754350b12a0525a2de828707fc1109f38cffcf3d554cb3d4", "alt": "A graph of the part of the string next to the jump at x = 0, up to 0.15 L. Three curves, for 9, 27 and 81 terms, rise from zero, overshoot h and wiggle about it. Their first peaks reach the same height, a dotted line at 1.179 h, but the peak for 81 terms is nine times closer to the jump than the peak for 9 terms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

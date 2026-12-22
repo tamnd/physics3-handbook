@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.12pt" height="157.97pt" viewBox="0 0 280.12 157.97">
 <!-- figure f3-03-log-potential from figs/F3/f3-03-log-potential.py, function logpot; fig:itg-log-potential -->
-<metadata id="m3-figure">{"name": "f3-03-log-potential", "source": "figs/F3/f3-03-log-potential.py", "function": "logpot", "labels": ["fig:itg-log-potential"], "sha256": "f8af4cc0c04086d0feb1fc54ab2b9f406d28b37dad78efc247b0b216da56e946", "alt": "A graph against x over d 1 from 0 to 10. Two curves fall slowly toward zero: the integrand at d 1, which starts at 1, and the integrand at d 2, which starts at 0.5 and lies below it. Both fall as one over x, and far out they are almost equal. A third curve, their difference, starts at 0.5 and falls fast to almost zero by x = 4; the area under it is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-log-potential", "source": "figs/F3/f3-03-log-potential.py", "function": "logpot", "labels": ["fig:itg-log-potential"], "sha256": "f8af4cc0c04086d0feb1fc54ab2b9f406d28b37dad78efc247b0b216da56e946", "sidecar": "2df11a35ce5a0d9ce4f5e0a17304ec9350405b3dd3d9b6f9883224d6f9589840", "alt": "A graph against x over d 1 from 0 to 10. Two curves fall slowly toward zero: the integrand at d 1, which starts at 1, and the integrand at d 2, which starts at 0.5 and lies below it. Both fall as one over x, and far out they are almost equal. A third curve, their difference, starts at 0.5 and falls fast to almost zero by x = 4; the area under it is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

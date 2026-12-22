@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.02pt" height="45.86pt" viewBox="0 0 326.02 45.86">
 <!-- figure s14-03-exr-flash from figs/S14/s14-03-exr-flash.py, function flash; fig:acc-exr-flash -->
-<metadata id="m3-figure">{"name": "s14-03-exr-flash", "source": "figs/S14/s14-03-exr-flash.py", "function": "flash", "labels": ["fig:acc-exr-flash"], "sha256": "146561005b7aac8fe684fa1d824c35ec3cfff9649d98a10bdd1ab085c718455d", "alt": "Five images of a ball on a straight line, above a scale in metres from 0 to 1.8 with a mark each 0.1 m. The balls are at 0, 0.10, 0.40, 0.90 and 1.60 m, and are marked 0 s, 0.5 s, 1.0 s, 1.5 s and 2.0 s above them."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-exr-flash", "source": "figs/S14/s14-03-exr-flash.py", "function": "flash", "labels": ["fig:acc-exr-flash"], "sha256": "76deeafcaa62e94542e843cce6bc00d851ba0de67a43324a93e13edef01a0647", "alt": "Five images of a ball on a straight line, above a scale in metres from 0 to 1.8 with a mark each 0.1 m. The balls are at 0, 0.10, 0.40, 0.90 and 1.60 m, and are marked 0 s, 0.5 s, 1.0 s, 1.5 s and 2.0 s above them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

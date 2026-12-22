@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="337.84pt" height="33.42pt" viewBox="0 0 337.84 33.42">
 <!-- figure s14-01-exr-log-scale from figs/S14/s14-01-exr-log-scale.py, function scale; fig:msr-exr-log-scale -->
-<metadata id="m3-figure">{"name": "s14-01-exr-log-scale", "source": "figs/S14/s14-01-exr-log-scale.py", "function": "scale", "labels": ["fig:msr-exr-log-scale"], "sha256": "16f74c9577d8f930fd675088f6395e12696652c5972b00df1c814d1b139fb61c", "alt": "A horizontal time axis on a log scale from 10 to the minus 2 seconds to 10 to the 5 seconds, with a tick at each power of ten. Five letters above the axis: P at 10 to the minus 1, Q at 10 to the 0, R at 10 to the 2, S at 10 to the 3 and T at 10 to the 4."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-exr-log-scale", "source": "figs/S14/s14-01-exr-log-scale.py", "function": "scale", "labels": ["fig:msr-exr-log-scale"], "sha256": "16f74c9577d8f930fd675088f6395e12696652c5972b00df1c814d1b139fb61c", "sidecar": "f6fe09f5fb929abe3b331689f79f77f345a0624ff3308361b22b5adec9abf71b", "alt": "A horizontal time axis on a log scale from 10 to the minus 2 seconds to 10 to the 5 seconds, with a tick at each power of ten. Five letters above the axis: P at 10 to the minus 1, Q at 10 to the 0, R at 10 to the 2, S at 10 to the 3 and T at 10 to the 4."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="247.28pt" height="61.27pt" viewBox="0 0 247.28 61.27">
 <!-- figure e1-02-exr-rod-axis from figs/E1/e1-02-exr-rod-axis.py, function rodaxis; fig:efl-exr-rod-axis -->
-<metadata id="m3-figure">{"name": "e1-02-exr-rod-axis", "source": "figs/E1/e1-02-exr-rod-axis.py", "function": "rodaxis", "labels": ["fig:efl-exr-rod-axis"], "sha256": "d11c61dfbb9d28752bffb7281fce794b834b6505dbff761738975da8648acf19", "alt": "A horizontal rod of length L carries the charge Q. A point P lies on the same line, to the right of the rod, at a distance a from its right end."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-exr-rod-axis", "source": "figs/E1/e1-02-exr-rod-axis.py", "function": "rodaxis", "labels": ["fig:efl-exr-rod-axis"], "sha256": "d11c61dfbb9d28752bffb7281fce794b834b6505dbff761738975da8648acf19", "sidecar": "5885cfe393c61ae90b470a525069781e2a4077234c43abcec3c52e65f675dbb8", "alt": "A horizontal rod of length L carries the charge Q. A point P lies on the same line, to the right of the rod, at a distance a from its right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

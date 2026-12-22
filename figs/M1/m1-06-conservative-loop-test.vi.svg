@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.74pt" height="102.55pt" viewBox="0 0 375.74 102.55">
 <!-- figure m1-06-conservative-loop-test from figs/M1/m1-06-conservative-loop-test.py, function loop; fig:conservative-loop-test -->
-<metadata id="m3-figure">{"name": "m1-06-conservative-loop-test", "source": "figs/M1/m1-06-conservative-loop-test.py", "function": "loop", "labels": ["fig:conservative-loop-test"], "sha256": "1c3f06f3216a891f5edab367bf47f6b5dd2b9e9197ff182f20c83a6d10e68f94", "alt": "Left: two curved paths from A to B, one above and one below, with arrows that run out along the upper path and back along the lower path, making a loop. Right: an oval loop with arrows for the motion around it, and short friction arrows at six points that point back against the motion."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-conservative-loop-test", "source": "figs/M1/m1-06-conservative-loop-test.py", "function": "loop", "labels": ["fig:conservative-loop-test"], "sha256": "1c3f06f3216a891f5edab367bf47f6b5dd2b9e9197ff182f20c83a6d10e68f94", "sidecar": "c569503d4fcc9dd5f5c601ddb8bc5e0c6f9026b31aca4fb226d8d85e18383ffc", "alt": "Left: two curved paths from A to B, one above and one below, with arrows that run out along the upper path and back along the lower path, making a loop. Right: an oval loop with arrows for the motion around it, and short friction arrows at six points that point back against the motion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

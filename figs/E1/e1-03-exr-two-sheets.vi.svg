@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="124.43pt" height="138.72pt" viewBox="0 0 124.43 138.72">
 <!-- figure e1-03-exr-two-sheets from figs/E1/e1-03-exr-two-sheets.py, function sheets; fig:gau-exr-two-sheets -->
-<metadata id="m3-figure">{"name": "e1-03-exr-two-sheets", "source": "figs/E1/e1-03-exr-two-sheets.py", "function": "sheets", "labels": ["fig:gau-exr-two-sheets"], "sha256": "c79f1bec0d87d1c89d28767a9899c88207b6248bdcc7ab88f57b94f0ba37117c", "alt": "Two parallel sheets seen edge on, the left one with many plus signs and the right one with a third as many minus signs. The space is divided into region I on the left, region II between the sheets and region III on the right."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-exr-two-sheets", "source": "figs/E1/e1-03-exr-two-sheets.py", "function": "sheets", "labels": ["fig:gau-exr-two-sheets"], "sha256": "c79f1bec0d87d1c89d28767a9899c88207b6248bdcc7ab88f57b94f0ba37117c", "sidecar": "e020ea7893e511709133721f145fc254a56827255fafab40fb0bfc4a0fba0d1d", "alt": "Two parallel sheets seen edge on, the left one with many plus signs and the right one with a third as many minus signs. The space is divided into region I on the left, region II between the sheets and region III on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

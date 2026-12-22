@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="384.34pt" height="114.58pt" viewBox="0 0 384.34 114.58">
 <!-- figure e1-09-soft-hard from figs/E1/e1-09-soft-hard.py, function soft_hard; fig:mmt-soft-hard -->
-<metadata id="m3-figure">{"name": "e1-09-soft-hard", "source": "figs/E1/e1-09-soft-hard.py", "function": "soft_hard", "labels": ["fig:mmt-soft-hard"], "sha256": "c7f0d468bd3ed7300822b12f155a7f933f8072e6a9ed3f82d62b45eb222125c4", "alt": "(a) Two loops of mu 0 M against H, with H from minus 2 to plus 2 million amperes per metre. The hard loop is almost a rectangle that crosses the H axis at plus and minus one million. The soft loop looks like a vertical step at H = 0. (b) The soft loop on its own, with H from minus 2000 to plus 2000 amperes per metre: a narrow loop that crosses the H axis at plus and minus 100."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-soft-hard", "source": "figs/E1/e1-09-soft-hard.py", "function": "soft_hard", "labels": ["fig:mmt-soft-hard"], "sha256": "cb9b8cd38ba53e9235c17222a80ca5223c52070ce758b22360e7f8db538e9e81", "alt": "(a) Two loops of mu 0 M against H, with H from minus 2 to plus 2 million amperes per metre. The hard loop is almost a rectangle that crosses the H axis at plus and minus one million. The soft loop looks like a vertical step at H = 0. (b) The soft loop on its own, with H from minus 2000 to plus 2000 amperes per metre: a narrow loop that crosses the H axis at plus and minus 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

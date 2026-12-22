@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="107.74pt" viewBox="0 0 374.36 107.74">
 <!-- figure m2-02-exr-coulomb from figs/M2/m2-02-exr-coulomb.py, function exr_coulomb; fig:dmp-exr-coulomb -->
-<metadata id="m3-figure">{"name": "m2-02-exr-coulomb", "source": "figs/M2/m2-02-exr-coulomb.py", "function": "exr_coulomb", "labels": ["fig:dmp-exr-coulomb"], "sha256": "b21f49f3d2fe8fa7afedede0a0681542e7c5b3172fe93910a27cebee1fb041e6", "alt": "A graph of position in centimetres, from minus 8 to 8, against time in seconds, from 0 to 4, on a fine grid. The curve starts at 8 centimetres and swings to minus 6.5, then to 5.1, minus 3.6 and 2.1, with a dot at each turning point. At about 2.5 seconds it reaches minus 0.64 centimetres and stays there."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-exr-coulomb", "source": "figs/M2/m2-02-exr-coulomb.py", "function": "exr_coulomb", "labels": ["fig:dmp-exr-coulomb"], "sha256": "b21f49f3d2fe8fa7afedede0a0681542e7c5b3172fe93910a27cebee1fb041e6", "sidecar": "bdb73e69175ebfcba005a58f938503599d6d758e679106779ab433e6e36c39bd", "alt": "A graph of position in centimetres, from minus 8 to 8, against time in seconds, from 0 to 4, on a fine grid. The curve starts at 8 centimetres and swings to minus 6.5, then to 5.1, minus 3.6 and 2.1, with a dot at each turning point. At about 2.5 seconds it reaches minus 0.64 centimetres and stays there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.23pt" height="115.62pt" viewBox="0 0 378.23 115.62">
 <!-- figure m2-07-exr-whip from figs/M2/m2-07-exr-whip.py, function whip; fig:trw-exr-whip -->
-<metadata id="m3-figure">{"name": "m2-07-exr-whip", "source": "figs/M2/m2-07-exr-whip.py", "function": "whip", "labels": ["fig:trw-exr-whip"], "sha256": "29288861c0ba850452c0ef9d6eff858af54b10846d12f6fe1d26d7e1b2216798", "alt": "(a) A whip drawn from a handle on the left to a fine tip on the right, 2 metres long. It is thick at the handle and thins smoothly toward the tip. A small bump on the whip near the handle has an arrow toward the tip. (b) A graph of the mass per length, on a log scale from 0.001 to 0.1 kilograms per metre, against the distance from the handle, from 0 to 2 metres: a straight line that falls from 0.1 at the handle to 0.001 at the tip."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-exr-whip", "source": "figs/M2/m2-07-exr-whip.py", "function": "whip", "labels": ["fig:trw-exr-whip"], "sha256": "29288861c0ba850452c0ef9d6eff858af54b10846d12f6fe1d26d7e1b2216798", "sidecar": "1db282980cb94b57cd4158d9af219d1c2fd33e8b2bd0a0aa6577d791a86f90e5", "alt": "(a) A whip drawn from a handle on the left to a fine tip on the right, 2 metres long. It is thick at the handle and thins smoothly toward the tip. A small bump on the whip near the handle has an arrow toward the tip. (b) A graph of the mass per length, on a log scale from 0.001 to 0.1 kilograms per metre, against the distance from the handle, from 0 to 2 metres: a straight line that falls from 0.1 at the handle to 0.001 at the tip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

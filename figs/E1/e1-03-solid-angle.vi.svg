@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.79pt" height="148.04pt" viewBox="0 0 269.79 148.04">
 <!-- figure e1-03-solid-angle from figs/E1/e1-03-solid-angle.py, function solid; fig:gau-solid-angle -->
-<metadata id="m3-figure">{"name": "e1-03-solid-angle", "source": "figs/E1/e1-03-solid-angle.py", "function": "solid", "labels": ["fig:gau-solid-angle"], "sha256": "af4324b350a2f798010f17c92654349e34e723ed0c6e31f775cf72a2d48ea110", "alt": "A thin cone from a point charge q. Near the charge it cuts a short arc of the unit circle, the solid angle d Omega. Further out it cuts an arc of radius r, of size r squared d Omega, and a tilted patch dA whose normal makes the angle alpha with the radial direction."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-solid-angle", "source": "figs/E1/e1-03-solid-angle.py", "function": "solid", "labels": ["fig:gau-solid-angle"], "sha256": "dd5f9bfc8e2c4f6a230eed49c489bdeb277663e50e0a3072c8b303984240f2af", "sidecar": "58ff7d0b979f472598186d6509dd3bde916a330ce32746327b5e4fb80393004d", "alt": "A thin cone from a point charge q. Near the charge it cuts a short arc of the unit circle, the solid angle d Omega. Further out it cuts an arc of radius r, of size r squared d Omega, and a tilted patch dA whose normal makes the angle alpha with the radial direction."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

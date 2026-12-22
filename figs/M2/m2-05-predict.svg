@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="69.06pt" viewBox="0 0 301.76 69.06">
 <!-- figure m2-05-predict from figs/M2/m2-05-predict.py, function predict; fig:chn-predict -->
-<metadata id="m3-figure">{"name": "m2-05-predict", "source": "figs/M2/m2-05-predict.py", "function": "predict", "labels": ["fig:chn-predict"], "sha256": "2abd51d29ee3184aaa6443b53b0f40a4541f2c953170aa0967f294a21236eff6", "alt": "Three drawings, a, b and c, each of a string between two posts with three beads on it, equally spaced, and a dotted line for the straight string. In a, all three beads are pulled up, the middle one furthest. In b, the left bead is up, the right bead is down by the same amount, and the middle bead is on the line. In c, the two outer beads are up and the middle bead is down, further than the outer beads are up."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-predict", "source": "figs/M2/m2-05-predict.py", "function": "predict", "labels": ["fig:chn-predict"], "sha256": "a1bf53fcd61c35f1652cafe8638f84edb1e44717d9945033a9879dd1ad97c865", "alt": "Three drawings, a, b and c, each of a string between two posts with three beads on it, equally spaced, and a dotted line for the straight string. In a, all three beads are pulled up, the middle one furthest. In b, the left bead is up, the right bead is down by the same amount, and the middle bead is on the line. In c, the two outer beads are up and the middle bead is down, further than the outer beads are up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

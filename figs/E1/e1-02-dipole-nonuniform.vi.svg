@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.81pt" height="111.67pt" viewBox="0 0 273.81 111.67">
 <!-- figure e1-02-dipole-nonuniform from figs/E1/e1-02-dipole-nonuniform.py, function nonuniform; fig:efl-dipole-nonuniform -->
-<metadata id="m3-figure">{"name": "e1-02-dipole-nonuniform", "source": "figs/E1/e1-02-dipole-nonuniform.py", "function": "nonuniform", "labels": ["fig:efl-dipole-nonuniform"], "sha256": "38efeadda68a0608befe44a839da01242a3fd0d04be1522cfa4099ba339c06df", "alt": "A positive charge Q on the left, with straight field lines going out from it in all directions. To its right a dipole lies along a field line, with -q nearer to Q and +q farther away, so that p points away from Q. A long force arrow on -q points toward Q, and a shorter force arrow on +q points away from Q. Below the dipole, a net force arrow points toward Q."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-dipole-nonuniform", "source": "figs/E1/e1-02-dipole-nonuniform.py", "function": "nonuniform", "labels": ["fig:efl-dipole-nonuniform"], "sha256": "38efeadda68a0608befe44a839da01242a3fd0d04be1522cfa4099ba339c06df", "sidecar": "8ed201ef54a80ce59cb3f09a22f389bd37dcbc460db21316946f4afa4437683d", "alt": "A positive charge Q on the left, with straight field lines going out from it in all directions. To its right a dipole lies along a field line, with -q nearer to Q and +q farther away, so that p points away from Q. A long force arrow on -q points toward Q, and a shorter force arrow on +q points away from Q. Below the dipole, a net force arrow points toward Q."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.01pt" height="168.37pt" viewBox="0 0 358.01 168.37">
 <!-- figure s14-02-lab-graph from figs/S14/s14-02-lab-graph.py, function graph; fig:vel-lab-graph -->
-<metadata id="m3-figure">{"name": "s14-02-lab-graph", "source": "figs/S14/s14-02-lab-graph.py", "function": "graph", "labels": ["fig:vel-lab-graph"], "sha256": "dbceaf4123455f16b34ce5dbe38d63dae530da9963482cdc66e28708370e1b3e", "alt": "Two graphs of position x in metres against time t in seconds. (a) x from 0 to 1.0 against t from 0 to 2.2: eleven points with short error bars, one each 0.2 s from 0.15 m to 0.87 m, lie on a straight rising line marked 0.360 m/s. (b) The part from 1.4 to 2.0 seconds at a larger scale: four points with error bars, the solid line, and two dashed lines that spread apart to the right, marked 0.369 m/s above and 0.353 m/s below."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-lab-graph", "source": "figs/S14/s14-02-lab-graph.py", "function": "graph", "labels": ["fig:vel-lab-graph"], "sha256": "dbceaf4123455f16b34ce5dbe38d63dae530da9963482cdc66e28708370e1b3e", "sidecar": "a70a1d6889ddca379961d2636cc804dcd8abdce0bb73157fc2605a85b06316ac", "alt": "Two graphs of position x in metres against time t in seconds. (a) x from 0 to 1.0 against t from 0 to 2.2: eleven points with short error bars, one each 0.2 s from 0.15 m to 0.87 m, lie on a straight rising line marked 0.360 m/s. (b) The part from 1.4 to 2.0 seconds at a larger scale: four points with error bars, the solid line, and two dashed lines that spread apart to the right, marked 0.369 m/s above and 0.353 m/s below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

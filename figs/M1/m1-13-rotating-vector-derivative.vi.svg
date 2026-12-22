@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.24pt" height="130.51pt" viewBox="0 0 183.24 130.51">
 <!-- figure m1-13-rotating-vector-derivative from figs/M1/m1-13-rotating-vector-derivative.py, function derivative; fig:rotating-vector-derivative -->
-<metadata id="m3-figure">{"name": "m1-13-rotating-vector-derivative", "source": "figs/M1/m1-13-rotating-vector-derivative.py", "function": "derivative", "labels": ["fig:rotating-vector-derivative"], "sha256": "8473b38e08042074bb8d99e39ba4d614278575a8e835bb23219d4557503fc3ea", "alt": "A vertical arrow Omega is the axis of the turn. A vector Q leaves the same origin, tilted from the axis by the angle alpha. Its tip lies on a dashed horizontal circle round the axis. A second copy of Q, a little further round, and a short arrow from the first tip to the second, labelled Omega cross Q dt, along the circle."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-rotating-vector-derivative", "source": "figs/M1/m1-13-rotating-vector-derivative.py", "function": "derivative", "labels": ["fig:rotating-vector-derivative"], "sha256": "8473b38e08042074bb8d99e39ba4d614278575a8e835bb23219d4557503fc3ea", "sidecar": "8ceecadd8ce35f682e98a787f3a415a89f125d681aba832ffa0decf2071b3109", "alt": "A vertical arrow Omega is the axis of the turn. A vector Q leaves the same origin, tilted from the axis by the angle alpha. Its tip lies on a dashed horizontal circle round the axis. A second copy of Q, a little further round, and a short arrow from the first tip to the second, labelled Omega cross Q dt, along the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

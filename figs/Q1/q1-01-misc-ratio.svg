@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.24pt" height="133.23pt" viewBox="0 0 301.24 133.23">
 <!-- figure q1-01-misc-ratio from figs/Q1/q1-01-misc-ratio.py, function misc_ratio; fig:cri-misc-ratio -->
-<metadata id="m3-figure">{"name": "q1-01-misc-ratio", "source": "figs/Q1/q1-01-misc-ratio.py", "function": "misc_ratio", "labels": ["fig:cri-misc-ratio"], "sha256": "120185117db98749d53270d7c1c150837caca53f3b59c95ec6232fa9f65fe513", "alt": "A plot of the ratio of the Rayleigh-Jeans law at 2.725 K to the spectrum of the cosmic microwave background, on a log scale from 1 to 10 000, against the frequency on a log scale from 1 to 1000 GHz. A curve rises from near 1 at 1 GHz, through 1.04 at 4.08 GHz and 1.93 at 68 GHz, and grows fast above 100 GHz. The FIRAS points lie on the curve from 68 to about 640 GHz. Two marks show 1.42 and 4.08 GHz."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-misc-ratio", "source": "figs/Q1/q1-01-misc-ratio.py", "function": "misc_ratio", "labels": ["fig:cri-misc-ratio"], "sha256": "e0290d3de5df4fb678be4bd2a94af98a9718aff08f68ae5e01d21dd99f261973", "alt": "A plot of the ratio of the Rayleigh-Jeans law at 2.725 K to the spectrum of the cosmic microwave background, on a log scale from 1 to 10 000, against the frequency on a log scale from 1 to 1000 GHz. A curve rises from near 1 at 1 GHz, through 1.04 at 4.08 GHz and 1.93 at 68 GHz, and grows fast above 100 GHz. The FIRAS points lie on the curve from 68 to about 640 GHz. Two marks show 1.42 and 4.08 GHz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

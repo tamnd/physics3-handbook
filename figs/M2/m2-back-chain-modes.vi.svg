@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="67.67pt" viewBox="0 0 378.07 67.67">
 <!-- figure m2-back-chain-modes from figs/M2/m2-back-chain-modes.py, function chain_modes; fig:m2-back-chain-modes -->
-<metadata id="m3-figure">{"name": "m2-back-chain-modes", "source": "figs/M2/m2-back-chain-modes.py", "function": "chain_modes", "labels": ["fig:m2-back-chain-modes"], "sha256": "0463c3b9856ca3c0cbcce65f85764af977cb75133f1ee8bde80b8b239e84c7ed", "alt": "Three drawings of a string fixed at both ends with three beads. In the first, all three beads are pushed up, the middle one most, on one arch of a dashed sine curve. In the second, the first bead is up, the middle one is on the axis and the third is down, on a full wave. In the third, the outer beads are up and the middle one is down, on one and a half waves."}</metadata>
+<metadata id="m3-figure">{"name": "m2-back-chain-modes", "source": "figs/M2/m2-back-chain-modes.py", "function": "chain_modes", "labels": ["fig:m2-back-chain-modes"], "sha256": "0463c3b9856ca3c0cbcce65f85764af977cb75133f1ee8bde80b8b239e84c7ed", "sidecar": "bdc56e77bab24ed735c7cc8a94492acf9021463c014b7a0df16fb05f936ce621", "alt": "Three drawings of a string fixed at both ends with three beads. In the first, all three beads are pushed up, the middle one most, on one arch of a dashed sine curve. In the second, the first bead is up, the middle one is on the axis and the third is down, on a full wave. In the third, the outer beads are up and the middle one is down, on one and a half waves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

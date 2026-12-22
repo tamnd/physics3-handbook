@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.02pt" height="163.13pt" viewBox="0 0 303.02 163.13">
 <!-- figure q1-02-sail from figs/Q1/q1-02-sail.py, function sail; fig:fst-sail -->
-<metadata id="m3-figure">{"name": "q1-02-sail", "source": "figs/Q1/q1-02-sail.py", "function": "sail", "labels": ["fig:fst-sail"], "sha256": "f21a4f5b11e86df1d36a01126d70e1f33c2f9d71bdc1569ffbc61259321fdb8c", "alt": "A square sail seen from the side, tilted, with sunlight coming from the left as parallel rays. An arrow at right angles to the sail shows the force of the light on it. A small arrow on the left of the sail shows the momentum of the light that comes in, and a small arrow up and to the left shows the momentum of the light that is reflected."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-sail", "source": "figs/Q1/q1-02-sail.py", "function": "sail", "labels": ["fig:fst-sail"], "sha256": "f21a4f5b11e86df1d36a01126d70e1f33c2f9d71bdc1569ffbc61259321fdb8c", "sidecar": "31e68a73730419c37e164f34f132f0e1331e266b05f39af6e7bbf3cd93fd7e82", "alt": "A square sail seen from the side, tilted, with sunlight coming from the left as parallel rays. An arrow at right angles to the sail shows the force of the light on it. A small arrow on the left of the sail shows the momentum of the light that comes in, and a small arrow up and to the left shows the momentum of the light that is reflected."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.12pt" height="130.62pt" viewBox="0 0 260.12 130.62">
 <!-- figure m1-08-wrench-30 from figs/M1/m1-08-wrench-30.py, function wrench; fig:wrench-30 -->
-<metadata id="m3-figure">{"name": "m1-08-wrench-30", "source": "figs/M1/m1-08-wrench-30.py", "function": "wrench", "labels": ["fig:wrench-30"], "sha256": "295ce9d1ecdbcac87876e26c2e9e742ec3b124048e9511653edb5eca1ac69814", "alt": "A spanner seen from above, its head on a hexagonal bolt O at the left and its handle along a horizontal line to the right, 0.25 m long. At the end of the handle a force of 50 N pulls up and to the right at 30 degrees to the handle. The dashed line of action of the force and the lever arm from O to it are shown."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-wrench-30", "source": "figs/M1/m1-08-wrench-30.py", "function": "wrench", "labels": ["fig:wrench-30"], "sha256": "295ce9d1ecdbcac87876e26c2e9e742ec3b124048e9511653edb5eca1ac69814", "sidecar": "9008a6724d91b572c6a40567206b33500cfffae76c7527d43b371b15554c44bc", "alt": "A spanner seen from above, its head on a hexagonal bolt O at the left and its handle along a horizontal line to the right, 0.25 m long. At the end of the handle a force of 50 N pulls up and to the right at 30 degrees to the handle. The dashed line of action of the force and the lever arm from O to it are shown."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

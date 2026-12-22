@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="364.46pt" height="230.52pt" viewBox="0 0 364.46 230.52">
 <!-- figure e1-01-millikan-fit from figs/E1/e1-01-millikan-fit.py, function fit; fig:chg-millikan-fit -->
-<metadata id="m3-figure">{"name": "e1-01-millikan-fit", "source": "figs/E1/e1-01-millikan-fit.py", "function": "fit", "labels": ["fig:chg-millikan-fit"], "sha256": "642a7c48650f490baca52c69b823a747346fc45a8fc2315b665ab083af246352", "alt": "Two stacked plots. The upper plot shows e1 to the power 2/3, in units of 10 to the minus 19 coulomb to the power 2/3, against 1 over p a, from 0 to 50 per pascal metre, for 58 drops. The points lie on a rising straight line. The line, drawn back to zero, meets the axis near 1.365. The lower plot shows the residuals of the points from the line. They scatter between about minus 0.5 and plus 0.4 percent with no pattern."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-millikan-fit", "source": "figs/E1/e1-01-millikan-fit.py", "function": "fit", "labels": ["fig:chg-millikan-fit"], "sha256": "6efee7c820cab42da3f37b7cf196af5c84e034bcae2ac56ac9440ed8b8343b2e", "alt": "Two stacked plots. The upper plot shows e1 to the power 2/3, in units of 10 to the minus 19 coulomb to the power 2/3, against 1 over p a, from 0 to 50 per pascal metre, for 58 drops. The points lie on a rising straight line. The line, drawn back to zero, meets the axis near 1.365. The lower plot shows the residuals of the points from the line. They scatter between about minus 0.5 and plus 0.4 percent with no pattern."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

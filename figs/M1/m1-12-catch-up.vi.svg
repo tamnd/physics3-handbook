@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="205.42pt" height="163.09pt" viewBox="0 0 205.42 163.09">
 <!-- figure m1-12-catch-up from figs/M1/m1-12-catch-up.py, function catch_up; fig:catch-up -->
-<metadata id="m3-figure">{"name": "m1-12-catch-up", "source": "figs/M1/m1-12-catch-up.py", "function": "catch_up", "labels": ["fig:catch-up"], "sha256": "149a3c3c124bab97fe985180ec4ef5b3b702902fbab21381b2cc161c17a56808", "alt": "A circle, the common orbit, with a dot A on its right side and a dot B a little farther along it, counterclockwise. A coloured ellipse touches the circle at A from inside and dips below it on the left. A short arrow at A points backward, against the motion. A small mark on the left shows the dip of the ellipse below the circle."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-catch-up", "source": "figs/M1/m1-12-catch-up.py", "function": "catch_up", "labels": ["fig:catch-up"], "sha256": "149a3c3c124bab97fe985180ec4ef5b3b702902fbab21381b2cc161c17a56808", "sidecar": "70d85f4cd0ab9f561f6b4fd73a3650681ce020daa9bfac177668bf6361ee3828", "alt": "A circle, the common orbit, with a dot A on its right side and a dot B a little farther along it, counterclockwise. A coloured ellipse touches the circle at A from inside and dips below it on the left. A short arrow at A points backward, against the motion. A small mark on the left shows the dip of the ellipse below the circle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

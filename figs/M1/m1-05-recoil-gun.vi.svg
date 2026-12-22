@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.28pt" height="97.7pt" viewBox="0 0 302.28 97.7">
 <!-- figure m1-05-recoil-gun from figs/M1/m1-05-recoil-gun.py, function recoil; fig:recoil-gun -->
-<metadata id="m3-figure">{"name": "m1-05-recoil-gun", "source": "figs/M1/m1-05-recoil-gun.py", "function": "recoil", "labels": ["fig:recoil-gun"], "sha256": "5a29ded9c56e6e0aaa180520dfa7e04a3565b2b632275b30ec215af51010c9c4", "alt": "Top: a rifle and its bullet at rest, total momentum zero. Bottom: after the shot the bullet moves right at 800 m/s and the rifle moves left at 2 m/s. Their momentum arrows have the same length, 8 kg m/s, and point in opposite directions."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-recoil-gun", "source": "figs/M1/m1-05-recoil-gun.py", "function": "recoil", "labels": ["fig:recoil-gun"], "sha256": "5a29ded9c56e6e0aaa180520dfa7e04a3565b2b632275b30ec215af51010c9c4", "sidecar": "e55c3eb35df6918a8408057439bdbdef16d2efc93bba1055b9eb07a6852f1d8a", "alt": "Top: a rifle and its bullet at rest, total momentum zero. Bottom: after the shot the bullet moves right at 800 m/s and the rifle moves left at 2 m/s. Their momentum arrows have the same length, 8 kg m/s, and point in opposite directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

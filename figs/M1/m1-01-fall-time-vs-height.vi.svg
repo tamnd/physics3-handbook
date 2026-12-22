@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.84pt" height="167.9pt" viewBox="0 0 298.84 167.9">
 <!-- figure m1-01-fall-time-vs-height from figs/M1/m1-01-fall-time-vs-height.py, function falltime; fig:fall-time-vs-height -->
-<metadata id="m3-figure">{"name": "m1-01-fall-time-vs-height", "source": "figs/M1/m1-01-fall-time-vs-height.py", "function": "falltime", "labels": ["fig:fall-time-vs-height"], "sha256": "a01e3eead4b84291855069d140b12306ce83abd87cc46f86af9503d3cccfe702", "alt": "A graph of the time of a fall in seconds against the height in metres, from 0 to 1.6 metres. The curve for the Moon rises to 1.4 seconds; the curve for the Earth, below it, rises to 0.57 seconds. Five measured points lie on the Earth curve between 0.6 and 1.4 metres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-fall-time-vs-height", "source": "figs/M1/m1-01-fall-time-vs-height.py", "function": "falltime", "labels": ["fig:fall-time-vs-height"], "sha256": "a01e3eead4b84291855069d140b12306ce83abd87cc46f86af9503d3cccfe702", "sidecar": "d8ebe62054eab92ad1c9b909bdd3d175afe3db511aab75a17799288c5d9932eb", "alt": "A graph of the time of a fall in seconds against the height in metres, from 0 to 1.6 metres. The curve for the Moon rises to 1.4 seconds; the curve for the Earth, below it, rises to 0.57 seconds. Five measured points lie on the Earth curve between 0.6 and 1.4 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

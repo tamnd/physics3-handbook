@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.19pt" height="149.88pt" viewBox="0 0 324.19 149.88">
 <!-- figure f2-01-silicon-sphere from figs/F2/f2-01-silicon-sphere.py, function silicon_sphere; fig:msr-silicon-sphere -->
-<metadata id="m3-figure">{"name": "f2-01-silicon-sphere", "source": "figs/F2/f2-01-silicon-sphere.py", "function": "silicon_sphere", "labels": ["fig:msr-silicon-sphere"], "sha256": "e7c6c9ea1db468b2cdebd7dee9353095ea263553ef70a14f28fa9e944c2b0b11", "alt": "Two panels. (a) A sphere drawn as a shaded circle crossed by six diameters in different directions, one of them labelled d about 93.6 mm. (b) A cube in an oblique view with an edge labelled a about 0.543 nm, with atoms at its eight corners and at the centres of its six faces, and four more atoms inside, each joined by short bonds to a corner and to three face centres."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-silicon-sphere", "source": "figs/F2/f2-01-silicon-sphere.py", "function": "silicon_sphere", "labels": ["fig:msr-silicon-sphere"], "sha256": "e7c6c9ea1db468b2cdebd7dee9353095ea263553ef70a14f28fa9e944c2b0b11", "sidecar": "73e50ca389ed6f6b4c2f85a0a08f741f3ad13d01b3cf30da8470185616092629", "alt": "Two panels. (a) A sphere drawn as a shaded circle crossed by six diameters in different directions, one of them labelled d about 93.6 mm. (b) A cube in an oblique view with an edge labelled a about 0.543 nm, with atoms at its eight corners and at the centres of its six faces, and four more atoms inside, each joined by short bonds to a corner and to three face centres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="206.85pt" height="136.1pt" viewBox="0 0 206.85 136.1">
 <!-- figure m1-02-range-vs-angle from figs/M1/m1-02-range-vs-angle.py, function range_angle; fig:range-vs-angle -->
-<metadata id="m3-figure">{"name": "m1-02-range-vs-angle", "source": "figs/M1/m1-02-range-vs-angle.py", "function": "range_angle", "labels": ["fig:range-vs-angle"], "sha256": "71b4ca1a8b308f3ca785bc5d5369aa6da1c0ba607ef4682ff6a2574a9188c0b2", "alt": "A curve rises from zero at 0 degrees to 1 at 45 degrees and falls back to zero at 90 degrees. It is symmetric about 45 degrees. Dashed lines show that 30 and 60 degrees give the same range, 0.87."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-range-vs-angle", "source": "figs/M1/m1-02-range-vs-angle.py", "function": "range_angle", "labels": ["fig:range-vs-angle"], "sha256": "71b4ca1a8b308f3ca785bc5d5369aa6da1c0ba607ef4682ff6a2574a9188c0b2", "sidecar": "a04a424d2a1ed47e2a1f54af9ac9fc80977f1a3ffd7cae24952d8203b76ed9f2", "alt": "A curve rises from zero at 0 degrees to 1 at 45 degrees and falls back to zero at 90 degrees. It is symmetric about 45 degrees. Dashed lines show that 30 and 60 degrees give the same range, 0.87."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

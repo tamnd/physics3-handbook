@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.12pt" height="137.37pt" viewBox="0 0 303.12 137.37">
 <!-- figure q1-01-misc-colour from figs/Q1/q1-01-misc-colour.py, function misc_colour; fig:cri-misc-colour -->
-<metadata id="m3-figure">{"name": "q1-01-misc-colour", "source": "figs/Q1/q1-01-misc-colour.py", "function": "misc_colour", "labels": ["fig:cri-misc-colour"], "sha256": "ce4e35fc501ad41d1d820ed2fc2809191e9e3c2183c45caa1893b1656b45bb1e", "alt": "A plot of the brightness of a hot body per unit wavelength, divided by its value at 700 nm, on a log scale from 0.000001 to 10, against the wavelength from 400 to 700 nm. Four curves for 1000, 1500, 3000 and 5800 K all span the whole range. The 1000 K curve rises steeply from about 0.000003 at 400 nm to 1 at 700 nm; the 3000 K curve rises gently; the 5800 K curve lies a little above 1, at about 1.2 at 450 nm."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-misc-colour", "source": "figs/Q1/q1-01-misc-colour.py", "function": "misc_colour", "labels": ["fig:cri-misc-colour"], "sha256": "8e3d75d8500e3d09d4a77511bf91be3dea024f0eaf84764d494c8478c8bfea84", "alt": "A plot of the brightness of a hot body per unit wavelength, divided by its value at 700 nm, on a log scale from 0.000001 to 10, against the wavelength from 400 to 700 nm. Four curves for 1000, 1500, 3000 and 5800 K all span the whole range. The 1000 K curve rises steeply from about 0.000003 at 400 nm to 1 at 700 nm; the 3000 K curve rises gently; the 5800 K curve lies a little above 1, at about 1.2 at 450 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.81pt" height="171.16pt" viewBox="0 0 374.81 171.16">
 <!-- figure m1-06-km-and-krel from figs/M1/m1-06-km-and-krel.py, function frames; fig:km-and-krel -->
-<metadata id="m3-figure">{"name": "m1-06-km-and-krel", "source": "figs/M1/m1-06-km-and-krel.py", "function": "frames", "labels": ["fig:km-and-krel"], "sha256": "943246ec8446ad11a11c9447e0ade1e76d6c17395b1e132b14f8ea3651837d2f", "alt": "(a) Two carts on a track: a small cart of 1.0 kg on the left with an arrow of 4.0 m/s to the right, and a large cart of 3.0 kg on the right at rest. A mark between them, nearer the large cart, is the centre of mass, with an arrow of 1.0 m/s. (b) The same carts seen from the centre of mass: the small cart moves right at 3.0 m/s and the large cart left at 1.0 m/s. (c) Three energy bars: K of 8.0 J equals K_cm of 2.0 J plus K_rel of 6.0 J."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-km-and-krel", "source": "figs/M1/m1-06-km-and-krel.py", "function": "frames", "labels": ["fig:km-and-krel"], "sha256": "6a68faf439823b9cbacad196b18ad249f0cf4ee9fefd5e0121c4276787d16e63", "alt": "(a) Two carts on a track: a small cart of 1.0 kg on the left with an arrow of 4.0 m/s to the right, and a large cart of 3.0 kg on the right at rest. A mark between them, nearer the large cart, is the centre of mass, with an arrow of 1.0 m/s. (b) The same carts seen from the centre of mass: the small cart moves right at 3.0 m/s and the large cart left at 1.0 m/s. (c) Three energy bars: K of 8.0 J equals K_cm of 2.0 J plus K_rel of 6.0 J."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

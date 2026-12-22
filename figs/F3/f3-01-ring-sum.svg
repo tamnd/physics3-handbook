@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.52pt" height="211.84pt" viewBox="0 0 255.52 211.84">
 <!-- figure f3-01-ring-sum from figs/F3/f3-01-ring-sum.py, function ringsum; fig:vec-ring-sum -->
-<metadata id="m3-figure">{"name": "f3-01-ring-sum", "source": "figs/F3/f3-01-ring-sum.py", "function": "ringsum", "labels": ["fig:vec-ring-sum"], "sha256": "4018a81dc26d0bd90e8b09565950bec5e277b669e3c15df06400e7251ff8600d", "alt": "Axes x and y with the ring at the origin. The arrow F 1 goes to the right, F 2 goes up to the left, and a thin arrow F 1 + F 2 goes up to the right. Dashed lines from its tip meet the x axis at 25.0 N and the y axis at 25.98 N. The arrow F 3 goes down to the left, as long as the sum and opposite to it."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-ring-sum", "source": "figs/F3/f3-01-ring-sum.py", "function": "ringsum", "labels": ["fig:vec-ring-sum"], "sha256": "128f3b490cff7a3a72350bde67f49c3adabf40ef9fd80d6030cc66c99526900f", "alt": "Axes x and y with the ring at the origin. The arrow F 1 goes to the right, F 2 goes up to the left, and a thin arrow F 1 + F 2 goes up to the right. Dashed lines from its tip meet the x axis at 25.0 N and the y axis at 25.98 N. The arrow F 3 goes down to the left, as long as the sum and opposite to it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

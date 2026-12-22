@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.11pt" height="133.94pt" viewBox="0 0 289.11 133.94">
 <!-- figure s14-03-cyclist from figs/S14/s14-03-cyclist.py, function cyclist; fig:acc-cyclist -->
-<metadata id="m3-figure">{"name": "s14-03-cyclist", "source": "figs/S14/s14-03-cyclist.py", "function": "cyclist", "labels": ["fig:acc-cyclist"], "sha256": "84abef0f7e68e8e2cc993b7c45ca3750e84ed4da32d19305e8668892551fa877", "alt": "A cyclist drawn three times along a straight road, at 0 m, 6 m and 8 m, with the times t = 0, t = 1 s and t = 2 s under them. Above the first an open arrow to the right is marked v = 8 m/s; above the second a shorter open arrow is marked v = 4 m/s; the third is marked v = 0. Above the first two cyclists a thin solid arrow of the same length points to the left and is marked a. An axis x under the road points right."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-cyclist", "source": "figs/S14/s14-03-cyclist.py", "function": "cyclist", "labels": ["fig:acc-cyclist"], "sha256": "84abef0f7e68e8e2cc993b7c45ca3750e84ed4da32d19305e8668892551fa877", "sidecar": "79e4f977c7224dd126bce9039e618af993bebab236a8a5bfd182920f211b75ee", "alt": "A cyclist drawn three times along a straight road, at 0 m, 6 m and 8 m, with the times t = 0, t = 1 s and t = 2 s under them. Above the first an open arrow to the right is marked v = 8 m/s; above the second a shorter open arrow is marked v = 4 m/s; the third is marked v = 0. Above the first two cyclists a thin solid arrow of the same length points to the left and is marked a. An axis x under the road points right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.87pt" height="212.47pt" viewBox="0 0 298.87 212.47">
 <!-- figure m2-04-lab-frame from figs/M2/m2-04-lab-frame.py, function lab_frame; fig:cpl-lab-frame -->
-<metadata id="m3-figure">{"name": "m2-04-lab-frame", "source": "figs/M2/m2-04-lab-frame.py", "function": "lab_frame", "labels": ["fig:cpl-lab-frame"], "sha256": "5055278c2d4eafbd0431eb206b90e5e26f8ab58c7c92a19afc001ad2c94eeb8a", "alt": "A frame of a simulated video, not a measurement, seen at an angle: the backs of two chairs, the near one on the left and larger, the far one on the right and smaller, with a cord between their tops. Two bottles hang on threads from the cord. Behind the cap of each bottle runs a curved line of dots. The line of bottle 1, the nearer one, is long; the line of bottle 2 is short. A small time stamp in a corner reads 4.00 s."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-lab-frame", "source": "figs/M2/m2-04-lab-frame.py", "function": "lab_frame", "labels": ["fig:cpl-lab-frame"], "sha256": "01c3ddbb3092cde98a7b7614369faff9d61427bd62df239f8dcb5d04b6ab39be", "alt": "A frame of a simulated video, not a measurement, seen at an angle: the backs of two chairs, the near one on the left and larger, the far one on the right and smaller, with a cord between their tops. Two bottles hang on threads from the cord. Behind the cap of each bottle runs a curved line of dots. The line of bottle 1, the nearer one, is long; the line of bottle 2 is short. A small time stamp in a corner reads 4.00 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

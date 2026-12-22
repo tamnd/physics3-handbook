@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.43pt" height="135.9pt" viewBox="0 0 350.43 135.9">
 <!-- figure m2-08-natural from figs/M2/m2-08-natural.py, function natural; fig:stw-natural -->
-<metadata id="m3-figure">{"name": "m2-08-natural", "source": "figs/M2/m2-08-natural.py", "function": "natural", "labels": ["fig:stw-natural"], "sha256": "6f0e0026cd1224b9e45d32ddf53b5685928c3cc5d538af8dd2fa6c1e84c8251e", "alt": "Three rows with the same string and a finger mark at one third of its length. Top: the first mode, drawn dashed and grey, would have to move under the finger, so it is stopped. Middle: the third mode has a node under the finger and keeps swinging. Bottom: the sixth mode also has a node there."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-natural", "source": "figs/M2/m2-08-natural.py", "function": "natural", "labels": ["fig:stw-natural"], "sha256": "6f0e0026cd1224b9e45d32ddf53b5685928c3cc5d538af8dd2fa6c1e84c8251e", "sidecar": "ae1c671ba3bc06dd13af364d33f9a6a5b68da37e26c70315798c500d2dea79a8", "alt": "Three rows with the same string and a finger mark at one third of its length. Top: the first mode, drawn dashed and grey, would have to move under the finger, so it is stopped. Middle: the third mode has a node under the finger and keeps swinging. Bottom: the sixth mode also has a node there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

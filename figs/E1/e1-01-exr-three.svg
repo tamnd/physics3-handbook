@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.35pt" height="54.76pt" viewBox="0 0 262.35 54.76">
 <!-- figure e1-01-exr-three from figs/E1/e1-01-exr-three.py, function three; fig:chg-exr-three -->
-<metadata id="m3-figure">{"name": "e1-01-exr-three", "source": "figs/E1/e1-01-exr-three.py", "function": "three", "labels": ["fig:chg-exr-three"], "sha256": "29a2facf51609d852d6b402e1b20b953babeda5cdee0d730b264d59f371baa57", "alt": "Three charges on a line: plus q at minus a, Q at the origin, and plus q at plus a."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-exr-three", "source": "figs/E1/e1-01-exr-three.py", "function": "three", "labels": ["fig:chg-exr-three"], "sha256": "429791e43e3e465ab18fc294137d9223468e0f0148bdcee8606010eb0b4164b6", "alt": "Three charges on a line: plus q at minus a, Q at the origin, and plus q at plus a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

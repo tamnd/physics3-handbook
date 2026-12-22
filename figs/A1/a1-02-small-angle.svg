@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="199.15pt" height="175.74pt" viewBox="0 0 199.15 175.74">
 <!-- figure a1-02-small-angle from figs/A1/a1-02-small-angle.py, function small_angle; fig:ems-small-angle -->
-<metadata id="m3-figure">{"name": "a1-02-small-angle", "source": "figs/A1/a1-02-small-angle.py", "function": "small_angle", "labels": ["fig:ems-small-angle"], "sha256": "11a882616d465d7c08bd19515e9deafa4a3d8b2061572b16b62c401169440dfa", "alt": "An eye at the left looks at a body of diameter D, drawn as an upright bar, at the distance d. Two lines from the eye to the ends of the bar make the angle theta. An arc of the circle of radius d about the eye joins the same two ends; its length is d theta. The straight bar D and the arc d theta are nearly equal, so theta is D divided by d in radians. The angle is drawn large, at 36 degrees, and the drawing is not to scale."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-small-angle", "source": "figs/A1/a1-02-small-angle.py", "function": "small_angle", "labels": ["fig:ems-small-angle"], "sha256": "f8e2aaf36fa356c81b90573615e26bf849342962fab6834848e219c9bf69f343", "alt": "An eye at the left looks at a body of diameter D, drawn as an upright bar, at the distance d. Two lines from the eye to the ends of the bar make the angle theta. An arc of the circle of radius d about the eye joins the same two ends; its length is d theta. The straight bar D and the arc d theta are nearly equal, so theta is D divided by d in radians. The angle is drawn large, at 36 degrees, and the drawing is not to scale."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

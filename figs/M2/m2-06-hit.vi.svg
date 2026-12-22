@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.31pt" height="180.59pt" viewBox="0 0 325.31 180.59">
 <!-- figure m2-06-hit from figs/M2/m2-06-hit.py, function hit_fig; fig:weq-hit -->
-<metadata id="m3-figure">{"name": "m2-06-hit", "source": "figs/M2/m2-06-hit.py", "function": "hit_fig", "labels": ["fig:weq-hit"], "sha256": "47bcbe21901669f46010e4e24aee3471364a7623faea3e1075045ebb8236b3cc", "alt": "Four rows for four times, growing downward. Top: a straight string with upward arrows of the same length over its middle part, from minus ell to ell, for the speed given by a hammer. Second row: the middle has risen and the string has a flat top with sloping ends. Third row: the string has a flat top with two ramps. Bottom: the flat top is wider and at the same height, u ell over v, and its ramps move outward."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-hit", "source": "figs/M2/m2-06-hit.py", "function": "hit_fig", "labels": ["fig:weq-hit"], "sha256": "47bcbe21901669f46010e4e24aee3471364a7623faea3e1075045ebb8236b3cc", "sidecar": "ebefdc5e704fb39d56206d919ffc926f602b6564b562cca8f848c15a3bd19104", "alt": "Four rows for four times, growing downward. Top: a straight string with upward arrows of the same length over its middle part, from minus ell to ell, for the speed given by a hammer. Second row: the middle has risen and the string has a flat top with sloping ends. Third row: the string has a flat top with two ramps. Bottom: the flat top is wider and at the same height, u ell over v, and its ramps move outward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

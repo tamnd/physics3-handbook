@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.17pt" height="55.13pt" viewBox="0 0 312.17 55.13">
 <!-- figure s14-03-exr-hazard from figs/S14/s14-03-exr-hazard.py, function hazard; fig:acc-exr-hazard -->
-<metadata id="m3-figure">{"name": "s14-03-exr-hazard", "source": "figs/S14/s14-03-exr-hazard.py", "function": "hazard", "labels": ["fig:acc-exr-hazard"], "sha256": "8aebd9a649b75937198dcb54db0574b28e2230de493b2296a263cdbcc6dfdcd2", "alt": "A road seen from the side, with a car on the left that faces right. Ahead of the car a ball lies on the road. A dimension line from the front of the car to the ball is marked 25 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-exr-hazard", "source": "figs/S14/s14-03-exr-hazard.py", "function": "hazard", "labels": ["fig:acc-exr-hazard"], "sha256": "8aebd9a649b75937198dcb54db0574b28e2230de493b2296a263cdbcc6dfdcd2", "sidecar": "0b147388875b441c1563bcde90623a2eaa3c7dc7edbc8c16d9510d91a0918be7", "alt": "A road seen from the side, with a car on the left that faces right. Ahead of the car a ball lies on the road. A dimension line from the front of the car to the ball is marked 25 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

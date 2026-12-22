@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.78pt" height="128.57pt" viewBox="0 0 366.78 128.57">
 <!-- figure m2-09-predict from figs/M2/m2-09-predict.py, function predict; fig:fou-predict -->
-<metadata id="m3-figure">{"name": "m2-09-predict", "source": "figs/M2/m2-09-predict.py", "function": "predict", "labels": ["fig:fou-predict"], "sha256": "d99430b76eae2b7a36e47938ead93b471a0f7a162806c30ad16c481d270e002e", "alt": "Two short sounds drawn on the same time axis, from 0 to 100 milliseconds. (a) A burst of four cycles of a tone, about 9 milliseconds long, at the start of the axis. (b) A burst of forty cycles of the same tone, about 91 milliseconds long, that fills most of the axis."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-predict", "source": "figs/M2/m2-09-predict.py", "function": "predict", "labels": ["fig:fou-predict"], "sha256": "d99430b76eae2b7a36e47938ead93b471a0f7a162806c30ad16c481d270e002e", "sidecar": "adf005f9323098bcd983baee3f332e674a663ce817f8752b983f7bf874712915", "alt": "Two short sounds drawn on the same time axis, from 0 to 100 milliseconds. (a) A burst of four cycles of a tone, about 9 milliseconds long, at the start of the axis. (b) A burst of forty cycles of the same tone, about 91 milliseconds long, that fills most of the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

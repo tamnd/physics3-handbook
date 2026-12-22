@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="218.91pt" height="169.27pt" viewBox="0 0 218.91 169.27">
 <!-- figure f3-07-friction-paths from figs/F3/f3-07-friction-paths.py, function friction_paths; fig:lsi-friction-paths -->
-<metadata id="m3-figure">{"name": "f3-07-friction-paths", "source": "figs/F3/f3-07-friction-paths.py", "function": "friction_paths", "labels": ["fig:lsi-friction-paths"], "sha256": "ad83b2b272d126a80459fc5e0fef7a7dbd0dc2be98e7bdfc6e73e557592a075f", "alt": "A top view of a floor. A box goes from the point A at the lower left to the point B at the upper right by two paths: straight, 5.0 metres along the diagonal, or first 4.0 metres along the bottom and then 3.0 metres up. Along each path short arrows of the friction force point backward, against the motion."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-friction-paths", "source": "figs/F3/f3-07-friction-paths.py", "function": "friction_paths", "labels": ["fig:lsi-friction-paths"], "sha256": "ad83b2b272d126a80459fc5e0fef7a7dbd0dc2be98e7bdfc6e73e557592a075f", "sidecar": "892a5c410b918419e57bbdeb24f94219def29d0fd05f04871608067141f6b3e3", "alt": "A top view of a floor. A box goes from the point A at the lower left to the point B at the upper right by two paths: straight, 5.0 metres along the diagonal, or first 4.0 metres along the bottom and then 3.0 metres up. Along each path short arrows of the friction force point backward, against the motion."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.9pt" height="201.18pt" viewBox="0 0 358.9 201.18">
 <!-- figure m1-07-dart-geometry from figs/M1/m1-07-dart-geometry.py, function geometry; fig:dart-geometry -->
-<metadata id="m3-figure">{"name": "m1-07-dart-geometry", "source": "figs/M1/m1-07-dart-geometry.py", "function": "geometry", "labels": ["fig:dart-geometry"], "sha256": "6b03d014cbc5bb8eda489b75f6342d7d28e80131430dbbfc4c5c0af2dce52703", "alt": "A sketch, not to scale, of the DART impact seen from above. Dimorphos moves on a circular orbit of radius 1.206 kilometres around the larger asteroid Didymos, once in 11.92 hours. At the top of the orbit it moves to the right with the velocity v. DART comes in from the right, against this motion, at 14 degrees to the direction of the orbit. A cone of ejecta flies from the crater back toward DART. An arrow delta v to the left shows that the push slows Dimorphos."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-dart-geometry", "source": "figs/M1/m1-07-dart-geometry.py", "function": "geometry", "labels": ["fig:dart-geometry"], "sha256": "c88682d9cb7be3e48ca26cc6b210f03aa30248db8714c0495166cba18a47d5ad", "alt": "A sketch, not to scale, of the DART impact seen from above. Dimorphos moves on a circular orbit of radius 1.206 kilometres around the larger asteroid Didymos, once in 11.92 hours. At the top of the orbit it moves to the right with the velocity v. DART comes in from the right, against this motion, at 14 degrees to the direction of the orbit. A cone of ejecta flies from the crater back toward DART. An arrow delta v to the left shows that the push slows Dimorphos."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

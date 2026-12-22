@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="80.61pt" viewBox="0 0 378.1 80.61">
 <!-- figure m2-07-exr-middle from figs/M2/m2-07-exr-middle.py, function middle; fig:trw-exr-middle -->
-<metadata id="m3-figure">{"name": "m2-07-exr-middle", "source": "figs/M2/m2-07-exr-middle.py", "function": "middle", "labels": ["fig:trw-exr-middle"], "sha256": "333d240e80de5239085a858c3b7a4d03e09bea1a9d628fdf7b57816c4de632a8", "alt": "A long thin string with a short thick piece of length L in its middle. The thin parts are marked mu and the thick piece 9 mu. On the thin string at the left an upward pulse moves to the right, toward the thick piece."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-exr-middle", "source": "figs/M2/m2-07-exr-middle.py", "function": "middle", "labels": ["fig:trw-exr-middle"], "sha256": "333d240e80de5239085a858c3b7a4d03e09bea1a9d628fdf7b57816c4de632a8", "sidecar": "c252ce36c1af8713ca868620de87dd850d71db1b0493cf1e50d507f2e03468db", "alt": "A long thin string with a short thick piece of length L in its middle. The thin parts are marked mu and the thick piece 9 mu. On the thin string at the left an upward pulse moves to the right, toward the thick piece."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

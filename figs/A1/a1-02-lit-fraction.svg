@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.71pt" height="163.38pt" viewBox="0 0 297.71 163.38">
 <!-- figure a1-02-lit-fraction from figs/A1/a1-02-lit-fraction.py, function lit_fraction; fig:ems-lit-fraction -->
-<metadata id="m3-figure">{"name": "a1-02-lit-fraction", "source": "figs/A1/a1-02-lit-fraction.py", "function": "lit_fraction", "labels": ["fig:ems-lit-fraction"], "sha256": "73a5b748961df3ebc280d2bd746327b1f8798adb90f3e65ba18ca7b45c073bac", "alt": "A graph of the lit fraction of the disc of the Moon, from 0 to 1, against the phase angle, from 0 to 180 degrees. The 2921 dots are the Moon every 6 hours of 2026 and 2027 from JPL Horizons, and the line is the formula, one half of 1 plus the cosine of the phase angle. The line falls from 1 at full Moon, phase angle 0, through one half at 90 degrees to 0 at new Moon, 180 degrees, and the dots lie on it: the largest difference is 0.003 percent of the disc."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-lit-fraction", "source": "figs/A1/a1-02-lit-fraction.py", "function": "lit_fraction", "labels": ["fig:ems-lit-fraction"], "sha256": "e49b86e077c06bbd8d68d99aa32b27c57c7d6a3b7daef39c54bdac82299503df", "alt": "A graph of the lit fraction of the disc of the Moon, from 0 to 1, against the phase angle, from 0 to 180 degrees. The 2921 dots are the Moon every 6 hours of 2026 and 2027 from JPL Horizons, and the line is the formula, one half of 1 plus the cosine of the phase angle. The line falls from 1 at full Moon, phase angle 0, through one half at 90 degrees to 0 at new Moon, 180 degrees, and the dots lie on it: the largest difference is 0.003 percent of the disc."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

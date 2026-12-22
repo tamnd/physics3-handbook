@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.64pt" height="133.27pt" viewBox="0 0 362.64 133.27">
 <!-- figure m1-00-compare from figs/M1/m1-00-compare.py, function compare; fig:m1-compare -->
-<metadata id="m3-figure">{"name": "m1-00-compare", "source": "figs/M1/m1-00-compare.py", "function": "compare", "labels": ["fig:m1-compare"], "sha256": "c9440e20bedefee428104cd6f52fc56c6f082201048bbffadf8759a1dbb41c54", "alt": "Three horizontal error bars against a vertical line at 9.787 metres per second squared, the accepted value for Hanoi. Bar A, 9.79 plus or minus 0.02, crosses the line. Bar B, 9.812 plus or minus 0.004, is short and lies to the right of the line, six of its uncertainties away. Bar C, 9.7 plus or minus 0.2, is long and crosses the line."}</metadata>
+<metadata id="m3-figure">{"name": "m1-00-compare", "source": "figs/M1/m1-00-compare.py", "function": "compare", "labels": ["fig:m1-compare"], "sha256": "c9440e20bedefee428104cd6f52fc56c6f082201048bbffadf8759a1dbb41c54", "sidecar": "941b39d1810b4ccaf7b3c9923318b2eb7750553a3b87fa5cb72dc1963c9f5084", "alt": "Three horizontal error bars against a vertical line at 9.787 metres per second squared, the accepted value for Hanoi. Bar A, 9.79 plus or minus 0.02, crosses the line. Bar B, 9.812 plus or minus 0.004, is short and lies to the right of the line, six of its uncertainties away. Bar C, 9.7 plus or minus 0.2, is long and crosses the line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

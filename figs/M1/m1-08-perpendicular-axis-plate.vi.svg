@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="277.39pt" height="165.67pt" viewBox="0 0 277.39 165.67">
 <!-- figure m1-08-perpendicular-axis-plate from figs/M1/m1-08-perpendicular-axis-plate.py, function plate; fig:perpendicular-axis-plate -->
-<metadata id="m3-figure">{"name": "m1-08-perpendicular-axis-plate", "source": "figs/M1/m1-08-perpendicular-axis-plate.py", "function": "plate", "labels": ["fig:perpendicular-axis-plate"], "sha256": "9e751f1376dd1e8c5fdfb486f46dc12ae154c27f7833a8d133994cf7dc00dc9c", "alt": "A flat plate in a horizontal plane, seen in perspective, with three axes x, y and z through a point O of the plate; z stands at right angles to the plate. A small piece dm of the plate sits at the point with coordinates x and y. Dashed lines show its distances x and y to the two axes in the plate, and a line from O shows its distance rho to the z axis."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-perpendicular-axis-plate", "source": "figs/M1/m1-08-perpendicular-axis-plate.py", "function": "plate", "labels": ["fig:perpendicular-axis-plate"], "sha256": "9e751f1376dd1e8c5fdfb486f46dc12ae154c27f7833a8d133994cf7dc00dc9c", "sidecar": "c2fe734b9baae287fbb4062616704431637e59a938f768f4bd037e56d6c87353", "alt": "A flat plate in a horizontal plane, seen in perspective, with three axes x, y and z through a point O of the plate; z stands at right angles to the plate. A small piece dm of the plate sits at the point with coordinates x and y. Dashed lines show its distances x and y to the two axes in the plate, and a line from O shows its distance rho to the z axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

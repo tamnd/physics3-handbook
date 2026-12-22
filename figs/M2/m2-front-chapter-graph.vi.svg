@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="122.14pt" viewBox="0 0 377.57 122.14">
 <!-- figure m2-front-chapter-graph from figs/M2/m2-front-chapter-graph.py, function chapter_graph; fig:m2-chapter-graph -->
-<metadata id="m3-figure">{"name": "m2-front-chapter-graph", "source": "figs/M2/m2-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:m2-chapter-graph"], "sha256": "f435a523587441ad48d998888be1667cdcef851b4768a20ca5e3093bf2e3f24c", "alt": "Three rounded boxes in a row, one for each part of the book, with the numbers and titles of its chapters. Part I Oscillators, with Chapters 1 to 3, is on the left, Part II Normal modes, with Chapters 4 to 6, in the middle, and Part III Waves, with Chapters 7 to 12, on the right. Arrows go from Part I to Part II, from Part II to Part III, and over the top from Part I to Part III."}</metadata>
+<metadata id="m3-figure">{"name": "m2-front-chapter-graph", "source": "figs/M2/m2-front-chapter-graph.py", "function": "chapter_graph", "labels": ["fig:m2-chapter-graph"], "sha256": "f435a523587441ad48d998888be1667cdcef851b4768a20ca5e3093bf2e3f24c", "sidecar": "666907f093706db990d64e6cab63b7957cc9fd56c94761333bc655051615095d", "alt": "Three rounded boxes in a row, one for each part of the book, with the numbers and titles of its chapters. Part I Oscillators, with Chapters 1 to 3, is on the left, Part II Normal modes, with Chapters 4 to 6, in the middle, and Part III Waves, with Chapters 7 to 12, on the right. Arrows go from Part I to Part II, from Part II to Part III, and over the top from Part I to Part III."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.71pt" height="168.3pt" viewBox="0 0 361.71 168.3">
 <!-- figure m1-11-pendulum-lab from figs/M1/m1-11-pendulum-lab.py, function lab; fig:pendulum-lab -->
-<metadata id="m3-figure">{"name": "m1-11-pendulum-lab", "source": "figs/M1/m1-11-pendulum-lab.py", "function": "lab", "labels": ["fig:pendulum-lab"], "sha256": "6c22ca9cc352963902a2b8c588a4759eff2ab2932c3f3c0c953356729b940a64", "alt": "(a) A drawing of the set-up: a bar fixed at the top, two strings that go down in a V to a phone, and a cushion on the floor below. L is the height from the bar down to the centre of the phone. (b) A graph of T squared times L against L squared, with five points on a straight line from L squared 0.16 to 1 square metre. The slope of the line is 4 pi squared over g. The points are simulated, not measured."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-pendulum-lab", "source": "figs/M1/m1-11-pendulum-lab.py", "function": "lab", "labels": ["fig:pendulum-lab"], "sha256": "6c22ca9cc352963902a2b8c588a4759eff2ab2932c3f3c0c953356729b940a64", "sidecar": "fb68cb140edb2b47a5b840132d6aa9eba49750e1fddaea69ddad121850026e49", "alt": "(a) A drawing of the set-up: a bar fixed at the top, two strings that go down in a V to a phone, and a cushion on the floor below. L is the height from the bar down to the centre of the phone. (b) A graph of T squared times L against L squared, with five points on a straight line from L squared 0.16 to 1 square metre. The slope of the line is 4 pi squared over g. The points are simulated, not measured."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

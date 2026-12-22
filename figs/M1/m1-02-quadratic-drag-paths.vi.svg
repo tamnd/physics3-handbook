@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.38pt" height="114.09pt" viewBox="0 0 342.38 114.09">
 <!-- figure m1-02-quadratic-drag-paths from figs/M1/m1-02-quadratic-drag-paths.py, function quadratic_paths; fig:quadratic-drag-paths -->
-<metadata id="m3-figure">{"name": "m1-02-quadratic-drag-paths", "source": "figs/M1/m1-02-quadratic-drag-paths.py", "function": "quadratic_paths", "labels": ["fig:quadratic-drag-paths"], "sha256": "3d0a78c2027e88bbd4269887d417404c0d339871a9d0ad927d4e6a12ddd68cec", "alt": "A dashed parabola from the origin lands near 41 m. Three solid paths start in the same direction. The path for a golf ball lands near 32 m, a middle one near 20 m, and the path for a table tennis ball lands near 10 m. A dot marks the top of each; the stronger the drag, the larger the fraction of the range before the top and the steeper the fall."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-quadratic-drag-paths", "source": "figs/M1/m1-02-quadratic-drag-paths.py", "function": "quadratic_paths", "labels": ["fig:quadratic-drag-paths"], "sha256": "3d0a78c2027e88bbd4269887d417404c0d339871a9d0ad927d4e6a12ddd68cec", "sidecar": "dc8cad68f4d27421c021e02a6baf0afddb4a1c88a854a0d358c941c03eb9dc43", "alt": "A dashed parabola from the origin lands near 41 m. Three solid paths start in the same direction. The path for a golf ball lands near 32 m, a middle one near 20 m, and the path for a table tennis ball lands near 10 m. A dot marks the top of each; the stronger the drag, the larger the fraction of the range before the top and the steeper the fall."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.5pt" height="140.79pt" viewBox="0 0 377.5 140.79">
 <!-- figure m2-02-log-decrement from figs/M2/m2-02-log-decrement.py, function log_decrement; fig:dmp-log-decrement -->
-<metadata id="m3-figure">{"name": "m2-02-log-decrement", "source": "figs/M2/m2-02-log-decrement.py", "function": "log_decrement", "labels": ["fig:dmp-log-decrement"], "sha256": "7b3d9fba091cd4dcf96f29b7b1d9fe7460f6c39c361e23c3f6b7813adad5e7ce", "alt": "Two graphs. The first shows a damped oscillation over five periods with a dot on each maximum, the first ones labelled x 1 and x 2, each smaller than the one before by the same factor. The second shows the logarithm of each maximum against its number n: the dots lie on a straight line that falls by 0.39 for each step."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-log-decrement", "source": "figs/M2/m2-02-log-decrement.py", "function": "log_decrement", "labels": ["fig:dmp-log-decrement"], "sha256": "7b3d9fba091cd4dcf96f29b7b1d9fe7460f6c39c361e23c3f6b7813adad5e7ce", "sidecar": "37cf537c825c2386ff2a4b6c8ed2bcd8190c2bf235014f014b8354b9784b2c3b", "alt": "Two graphs. The first shows a damped oscillation over five periods with a dot on each maximum, the first ones labelled x 1 and x 2, each smaller than the one before by the same factor. The second shows the logarithm of each maximum against its number n: the dots lie on a straight line that falls by 0.39 for each step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.07pt" height="144.81pt" viewBox="0 0 322.07 144.81">
 <!-- figure f3-10-matvec from figs/F3/f3-10-matvec.py, function matvec; fig:mtx-matvec -->
-<metadata id="m3-figure">{"name": "f3-10-matvec", "source": "figs/F3/f3-10-matvec.py", "function": "matvec", "labels": ["fig:mtx-matvec"], "sha256": "6b2e845dacdde0ae1ee37781323e618d873f6d6b218e117e3b48cbec36cc4ae0", "alt": "Two panels. (a) A slanted grid made by the two arrows a1, from the origin to 2, 1, and a2, from the origin to minus 1, 1. A path goes once along a1 and then twice along a2, and an accent arrow from the origin to 0, 3 marks A x, equal to a1 plus 2 a2. (b) The square grid of the unit vectors e1 and e2, with a path once along e1 and twice along e2, and an arrow x from the origin to 1, 2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-matvec", "source": "figs/F3/f3-10-matvec.py", "function": "matvec", "labels": ["fig:mtx-matvec"], "sha256": "6b2e845dacdde0ae1ee37781323e618d873f6d6b218e117e3b48cbec36cc4ae0", "sidecar": "45d06a7b7011dd92fcdc788b89a7c34647ef27cc91617a49c4e0d44a17c4657f", "alt": "Two panels. (a) A slanted grid made by the two arrows a1, from the origin to 2, 1, and a2, from the origin to minus 1, 1. A path goes once along a1 and then twice along a2, and an accent arrow from the origin to 0, 3 marks A x, equal to a1 plus 2 a2. (b) The square grid of the unit vectors e1 and e2, with a path once along e1 and twice along e2, and an arrow x from the origin to 1, 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

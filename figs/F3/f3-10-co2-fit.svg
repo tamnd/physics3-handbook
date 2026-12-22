@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.37pt" height="145.52pt" viewBox="0 0 373.37 145.52">
 <!-- figure f3-10-co2-fit from figs/F3/f3-10-co2-fit.py, function co2_fit; fig:mtx-co2-fit -->
-<metadata id="m3-figure">{"name": "f3-10-co2-fit", "source": "figs/F3/f3-10-co2-fit.py", "function": "co2_fit", "labels": ["fig:mtx-co2-fit"], "sha256": "bb3a1e73b085c3963f4cc4ea3566d31427b75bc4a4317c2511498a902306a9cf", "alt": "Two graphs against the year, from 1990 to 2020. (a) Dots for the yearly mean of carbon dioxide at Mauna Loa, in micromoles per mole, rising from 354 in 1990 to 414 in 2020, and the straight line of least squares through them in the accent colour, with a slope of 2.01 per year. (b) The residuals, the dots minus the line, between minus 2 and 4: they start above zero, fall below it in the middle years, and rise above it again at the end, in the shape of a bowl."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-co2-fit", "source": "figs/F3/f3-10-co2-fit.py", "function": "co2_fit", "labels": ["fig:mtx-co2-fit"], "sha256": "7011719e38f9fad2d056868afc73fcb0c758577e5b4642f51fa95c234ee04547", "alt": "Two graphs against the year, from 1990 to 2020. (a) Dots for the yearly mean of carbon dioxide at Mauna Loa, in micromoles per mole, rising from 354 in 1990 to 414 in 2020, and the straight line of least squares through them in the accent colour, with a slope of 2.01 per year. (b) The residuals, the dots minus the line, between minus 2 and 4: they start above zero, fall below it in the middle years, and rise above it again at the end, in the shape of a bowl."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

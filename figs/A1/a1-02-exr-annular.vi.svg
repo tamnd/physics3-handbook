@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="155.63pt" height="166.39pt" viewBox="0 0 155.63 166.39">
 <!-- figure a1-02-exr-annular from figs/A1/a1-02-exr-annular.py, function exr_annular; fig:ems-exr-annular -->
-<metadata id="m3-figure">{"name": "a1-02-exr-annular", "source": "figs/A1/a1-02-exr-annular.py", "function": "exr_annular", "labels": ["fig:ems-exr-annular"], "sha256": "6809ddec45a8ce1cc9154ac5497277a66ffac5b9ed2439366f428b52492c5cc9", "alt": "The annular eclipse of 6 February 2027 at its middle, seen from the point of the Earth right under the Moon, drawn to scale. A dark disc, the Moon, sits in the middle of the bright disc of the Sun and leaves a thin bright ring all round. A double arrow above marks the angular diameter of the Moon, theta M, and one below the angular diameter of the Sun, theta Sun, a little larger."}</metadata>
+<metadata id="m3-figure">{"name": "a1-02-exr-annular", "source": "figs/A1/a1-02-exr-annular.py", "function": "exr_annular", "labels": ["fig:ems-exr-annular"], "sha256": "2d6ad31bc04005628f29b21d913694ff489f31c89d8c3a86ea75a27cbbcabca5", "sidecar": "fc04f683ecf495ac1ca4a6a99fc082f45d8f205dbf6f9fdedae91b83836979eb", "alt": "The annular eclipse of 6 February 2027 at its middle, seen from the point of the Earth right under the Moon, drawn to scale. A dark disc, the Moon, sits in the middle of the bright disc of the Sun and leaves a thin bright ring all round. A double arrow above marks the angular diameter of the Moon, theta M, and one below the angular diameter of the Sun, theta Sun, a little larger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

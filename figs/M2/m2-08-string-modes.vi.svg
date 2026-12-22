@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.98pt" height="200.9pt" viewBox="0 0 376.98 200.9">
 <!-- figure m2-08-string-modes from figs/M2/m2-08-string-modes.py, function string_modes; fig:stw-string-modes -->
-<metadata id="m3-figure">{"name": "m2-08-string-modes", "source": "figs/M2/m2-08-string-modes.py", "function": "string_modes", "labels": ["fig:stw-string-modes"], "sha256": "43331f2df459644376ede7fe91417178db4d121195393a028ec0fd934e74bfac", "alt": "Four rows, one for each of the first four modes of a string held at both ends. Each mode is drawn at its two extreme positions, which form loops. The first mode has one loop, the second two, the third three and the fourth four. Open circles mark the nodes, including the two ends, and filled circles mark the middle of each loop. Beside the rows are the frequencies f_1, 2 f_1, 3 f_1 and 4 f_1."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-string-modes", "source": "figs/M2/m2-08-string-modes.py", "function": "string_modes", "labels": ["fig:stw-string-modes"], "sha256": "43331f2df459644376ede7fe91417178db4d121195393a028ec0fd934e74bfac", "sidecar": "4bd8b92417f01cf7f024cf46ab6b1a3d916b42f29ef62aa4d1581218e6999719", "alt": "Four rows, one for each of the first four modes of a string held at both ends. Each mode is drawn at its two extreme positions, which form loops. The first mode has one loop, the second two, the third three and the fourth four. Open circles mark the nodes, including the two ends, and filled circles mark the middle of each loop. Beside the rows are the frequencies f_1, 2 f_1, 3 f_1 and 4 f_1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

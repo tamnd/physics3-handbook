@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.16pt" height="168.37pt" viewBox="0 0 356.16 168.37">
 <!-- figure s14-03-ramp-graph from figs/S14/s14-03-ramp-graph.py, function graph; fig:acc-ramp-graph -->
-<metadata id="m3-figure">{"name": "s14-03-ramp-graph", "source": "figs/S14/s14-03-ramp-graph.py", "function": "graph", "labels": ["fig:acc-ramp-graph"], "sha256": "dfe19adcb01c45d458ebf0515e41764dc147fd91cb7b263d26c0e0874b6fbc25", "alt": "Two graphs of the distance Δx in metres, from 0 to 1.6, with five points at 0.30, 0.60, 0.90, 1.20 and 1.50 m, each with a horizontal error bar. (a) Δx against the time t from 0 to 3 s: the points lie on a curve that bends upward. (b) Δx against t squared from 0 to 8 s squared: the points lie on a straight line from near the origin, marked 0.200 m/s squared. Two dashed lines cross it, marked 0.214 above and 0.188 below at the right."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-ramp-graph", "source": "figs/S14/s14-03-ramp-graph.py", "function": "graph", "labels": ["fig:acc-ramp-graph"], "sha256": "60b23d55df0495112f99b0c6ad18baf33107a55c4b480fd6c803ce50eb31916d", "alt": "Two graphs of the distance Δx in metres, from 0 to 1.6, with five points at 0.30, 0.60, 0.90, 1.20 and 1.50 m, each with a horizontal error bar. (a) Δx against the time t from 0 to 3 s: the points lie on a curve that bends upward. (b) Δx against t squared from 0 to 8 s squared: the points lie on a straight line from near the origin, marked 0.200 m/s squared. Two dashed lines cross it, marked 0.214 above and 0.188 below at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

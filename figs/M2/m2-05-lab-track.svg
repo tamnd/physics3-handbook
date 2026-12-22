@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.51pt" height="157.33pt" viewBox="0 0 348.51 157.33">
 <!-- figure m2-05-lab-track from figs/M2/m2-05-lab-track.py, function lab_track; fig:chn-lab-track -->
-<metadata id="m3-figure">{"name": "m2-05-lab-track", "source": "figs/M2/m2-05-lab-track.py", "function": "lab_track", "labels": ["fig:chn-lab-track"], "sha256": "93181e3b028d836f367f0c237468dc3d2de6f2e894d86d923d653a9c70174562", "alt": "A graph of simulated position, not a measurement: the displacement y 1 of bead 1 in millimetres, from minus 10 to 10, against the time in seconds, from 0 to 2.2. A row of close dots forms a sine wave with about 12 swings, whose height shrinks slowly from about 7.8 to about 5.4 millimetres. Two dashed vertical lines mark two maxima, at 0.10 and 1.92 seconds, ten swings apart, and a double arrow between them is marked t 10 equals 1.815 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-lab-track", "source": "figs/M2/m2-05-lab-track.py", "function": "lab_track", "labels": ["fig:chn-lab-track"], "sha256": "1d8b6b490e15a74f7d72b01837ac38ac0f3aab44c709c81d7a95162053e15567", "alt": "A graph of simulated position, not a measurement: the displacement y 1 of bead 1 in millimetres, from minus 10 to 10, against the time in seconds, from 0 to 2.2. A row of close dots forms a sine wave with about 12 swings, whose height shrinks slowly from about 7.8 to about 5.4 millimetres. Two dashed vertical lines mark two maxima, at 0.10 and 1.92 seconds, ten swings apart, and a double arrow between them is marked t 10 equals 1.815 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

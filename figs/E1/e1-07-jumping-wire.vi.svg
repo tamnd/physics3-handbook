@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="292.37pt" height="170.28pt" viewBox="0 0 292.37 170.28">
 <!-- figure e1-07-jumping-wire from figs/E1/e1-07-jumping-wire.py, function jumping; fig:mag-jumping-wire -->
-<metadata id="m3-figure">{"name": "e1-07-jumping-wire", "source": "figs/E1/e1-07-jumping-wire.py", "function": "jumping", "labels": ["fig:mag-jumping-wire"], "sha256": "0f78e414941c980982198a94488df9e555f0de05c3ea8c4880297b4b87023d88", "alt": "Two panels, each a view along a wire hung on a swing between the poles of a magnet, N above and S below. Arrows of the field B point down from N to S. In the first panel there is no current and the wire hangs straight down. In the second, a current flows out of the page, shown by a dot in a circle, and the swing has turned to the right; an arrow F to the right shows the force on the wire."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-jumping-wire", "source": "figs/E1/e1-07-jumping-wire.py", "function": "jumping", "labels": ["fig:mag-jumping-wire"], "sha256": "0f78e414941c980982198a94488df9e555f0de05c3ea8c4880297b4b87023d88", "sidecar": "1581ec20725962803ad15d3a17a24452fdef4abbbcd4f28c04b165eab61c5cf3", "alt": "Two panels, each a view along a wire hung on a swing between the poles of a magnet, N above and S below. Arrows of the field B point down from N to S. In the first panel there is no current and the wire hangs straight down. In the second, a current flows out of the page, shown by a dot in a circle, and the swing has turned to the right; an arrow F to the right shows the force on the wire."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

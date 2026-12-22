@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.18pt" height="150.07pt" viewBox="0 0 162.18 150.07">
 <!-- figure m2-06-string-piece from figs/M2/m2-06-string-piece.py, function string_piece; fig:weq-string-piece -->
-<metadata id="m3-figure">{"name": "m2-06-string-piece", "source": "figs/M2/m2-06-string-piece.py", "function": "string_piece", "labels": ["fig:weq-string-piece"], "sha256": "bcd369381c83381b068b5127d1112942640d1b99ae88b5926d60815127f6ad14", "alt": "A short piece of a string that bends upward, between x and x plus d x. At the left end an arrow F T pulls along the string to the left and down, at the angle theta 1 below a dashed horizontal line. At the right end an arrow F T pulls along the string to the right and up, at the larger angle theta 2 above a dashed horizontal line. Below, the two ends are marked on an x axis."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-string-piece", "source": "figs/M2/m2-06-string-piece.py", "function": "string_piece", "labels": ["fig:weq-string-piece"], "sha256": "bcd369381c83381b068b5127d1112942640d1b99ae88b5926d60815127f6ad14", "sidecar": "ab9dcfe2f211901e3f5ebbb3c6d1fc265e6c1366294897ad294adab8ad3c240b", "alt": "A short piece of a string that bends upward, between x and x plus d x. At the left end an arrow F T pulls along the string to the left and down, at the angle theta 1 below a dashed horizontal line. At the right end an arrow F T pulls along the string to the right and up, at the larger angle theta 2 above a dashed horizontal line. Below, the two ends are marked on an x axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

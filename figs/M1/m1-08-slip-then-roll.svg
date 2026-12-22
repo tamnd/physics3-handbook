@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.34pt" height="152.96pt" viewBox="0 0 373.34 152.96">
 <!-- figure m1-08-slip-then-roll from figs/M1/m1-08-slip-then-roll.py, function slip_then_roll; fig:slip-then-roll -->
-<metadata id="m3-figure">{"name": "m1-08-slip-then-roll", "source": "figs/M1/m1-08-slip-then-roll.py", "function": "slip_then_roll", "labels": ["fig:slip-then-roll"], "sha256": "8f452a3daff5e332bb34d2d706b47cae2153150600262235b74ba6fba3777a58", "alt": "Two graphs against the time from 0 to 3 s, with a dotted line at t1 = 1.79 s. Left: the speed v starts at 3 m/s and rises slowly, the line omega R starts at 0 and rises fast; they meet at t1, and after t1 they are one line that rises at a slope between the two. Right: the kinetic energy of translation rises from 31.5 J, the kinetic energy of rotation rises from zero, and the energy lost to friction rises to 18.1 J at t1 and then stays level."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-slip-then-roll", "source": "figs/M1/m1-08-slip-then-roll.py", "function": "slip_then_roll", "labels": ["fig:slip-then-roll"], "sha256": "2b58306f2ff43f0f8dad997797c3bbaa9f35e7a5de97ea8ebc47f8d49654e7ec", "alt": "Two graphs against the time from 0 to 3 s, with a dotted line at t1 = 1.79 s. Left: the speed v starts at 3 m/s and rises slowly, the line omega R starts at 0 and rises fast; they meet at t1, and after t1 they are one line that rises at a slope between the two. Right: the kinetic energy of translation rises from 31.5 J, the kinetic energy of rotation rises from zero, and the energy lost to friction rises to 18.1 J at t1 and then stays level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

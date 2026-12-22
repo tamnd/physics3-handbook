@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.77pt" height="130.5pt" viewBox="0 0 377.77 130.5">
 <!-- figure q1-01-lab-lamp from figs/Q1/q1-01-lab-lamp.py, function lamp; fig:cri-lab-lamp -->
-<metadata id="m3-figure">{"name": "q1-01-lab-lamp", "source": "figs/Q1/q1-01-lab-lamp.py", "function": "lamp", "labels": ["fig:cri-lab-lamp"], "sha256": "529e025e9a562e737fdf3dcf8926d08ee606d707d454e6da63954d2c296f13f7", "alt": "A plot of brightness against the pixel position from 1000 to 3000 px. Five narrow peaks are marked with their wavelengths: 404.7 nm at 1120 px, 435.8 nm at 1282 px, 546.1 nm at 1876 px, the highest, and the pair 577.0 and 579.1 nm at 2063 and 2074 px. Unmarked peaks of the phosphor stand at about 1549, 1861, 2126 and 2291 px, the last one tall, with a low broad band near 1355 px."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-lab-lamp", "source": "figs/Q1/q1-01-lab-lamp.py", "function": "lamp", "labels": ["fig:cri-lab-lamp"], "sha256": "3b48e6744935ea4fabf59366f4281a8237abc4e73437158d490b091cf47dc1ea", "sidecar": "86153887e9e6390b8aecb613cce49dc822291bfdfc5e3737da1c0d9c9cca9910", "alt": "A plot of brightness against the pixel position from 1000 to 3000 px. Five narrow peaks are marked with their wavelengths: 404.7 nm at 1120 px, 435.8 nm at 1282 px, 546.1 nm at 1876 px, the highest, and the pair 577.0 and 579.1 nm at 2063 and 2074 px. Unmarked peaks of the phosphor stand at about 1549, 1861, 2126 and 2291 px, the last one tall, with a low broad band near 1355 px."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

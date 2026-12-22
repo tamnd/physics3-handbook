@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210.95pt" height="157.25pt" viewBox="0 0 210.95 157.25">
 <!-- figure e1-07-exr-any-loop from figs/E1/e1-07-exr-any-loop.py, function any_loop; fig:mag-exr-any-loop -->
-<metadata id="m3-figure">{"name": "e1-07-exr-any-loop", "source": "figs/E1/e1-07-exr-any-loop.py", "function": "any_loop", "labels": ["fig:mag-exr-any-loop"], "sha256": "6a3cdfe2b6ff665444e2b9e15c71d8ddb64d82d2f1af1cf1566f56c8903ba439", "alt": "A flat loop of a curved shape, cut into seven thin vertical rectangles side by side. Each rectangle has a small arrow that goes round it anticlockwise. On the side that two neighbouring rectangles share, one arrow points up and the other points down, so the two currents cancel. Only the currents on the outer edge are left, and they go round the loop."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-exr-any-loop", "source": "figs/E1/e1-07-exr-any-loop.py", "function": "any_loop", "labels": ["fig:mag-exr-any-loop"], "sha256": "6a3cdfe2b6ff665444e2b9e15c71d8ddb64d82d2f1af1cf1566f56c8903ba439", "sidecar": "3db9c82e7264f9fbbf98d2fe08e474c6517d1bd92f5c5304763ca467e3dbd6df", "alt": "A flat loop of a curved shape, cut into seven thin vertical rectangles side by side. Each rectangle has a small arrow that goes round it anticlockwise. On the side that two neighbouring rectangles share, one arrow points up and the other points down, so the two currents cancel. Only the currents on the outer edge are left, and they go round the loop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

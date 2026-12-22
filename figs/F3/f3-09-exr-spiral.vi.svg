@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="144.39pt" viewBox="0 0 183.7 144.39">
 <!-- figure f3-09-exr-spiral from figs/F3/f3-09-exr-spiral.py, function exr_spiral; fig:crv-exr-spiral -->
-<metadata id="m3-figure">{"name": "f3-09-exr-spiral", "source": "figs/F3/f3-09-exr-spiral.py", "function": "exr_spiral", "labels": ["fig:crv-exr-spiral"], "sha256": "341cb80a5a33a31c337d3e5411cef47a8d1d0ffe016af146d424388682d572ad", "alt": "A spiral that starts at the centre and winds outward counterclockwise for two turns, its loops evenly spaced. At the end of the second turn, on the right, a dot marks the robot, with two arrows: r hat pointing away from the centre and phi hat pointing up, along the direction of its turning."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-exr-spiral", "source": "figs/F3/f3-09-exr-spiral.py", "function": "exr_spiral", "labels": ["fig:crv-exr-spiral"], "sha256": "a40bf5616986ce0ba9f5d90a7cd58794790d1fbbccbb7c23d23905d25479d627", "sidecar": "09f946fbe000b6657aa104107a6e282e816de7ec2a7deee49d7251e39a146fcf", "alt": "A spiral that starts at the centre and winds outward counterclockwise for two turns, its loops evenly spaced. At the end of the second turn, on the right, a dot marks the robot, with two arrows: r hat pointing away from the centre and phi hat pointing up, along the direction of its turning."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

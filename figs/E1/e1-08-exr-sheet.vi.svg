@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.76pt" height="105.71pt" viewBox="0 0 226.76 105.71">
 <!-- figure e1-08-exr-sheet from figs/E1/e1-08-exr-sheet.py, function sheet; fig:bsv-exr-sheet -->
-<metadata id="m3-figure">{"name": "e1-08-exr-sheet", "source": "figs/E1/e1-08-exr-sheet.py", "function": "sheet", "labels": ["fig:bsv-exr-sheet"], "sha256": "2477f6bc46582d0aceebc7a26d213813efc7552403ddf8d29f5d9fdbc66ee700", "alt": "A horizontal sheet seen edge on, with a row of dots for a current out of the page. Above the sheet the field arrows point left, and below it they point right. A rectangle crosses the sheet, with one long side of length w above and one below, and arrows round it counterclockwise."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-exr-sheet", "source": "figs/E1/e1-08-exr-sheet.py", "function": "sheet", "labels": ["fig:bsv-exr-sheet"], "sha256": "2477f6bc46582d0aceebc7a26d213813efc7552403ddf8d29f5d9fdbc66ee700", "sidecar": "e581f6dbcc725244e340d1884eeb7cbed99668223bdcf78ccc21ff99d1f998d9", "alt": "A horizontal sheet seen edge on, with a row of dots for a current out of the page. Above the sheet the field arrows point left, and below it they point right. A rectangle crosses the sheet, with one long side of length w above and one below, and arrows round it counterclockwise."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

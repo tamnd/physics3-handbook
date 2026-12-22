@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.67pt" height="169.48pt" viewBox="0 0 356.67 169.48">
 <!-- figure m2-01-exr-springs from figs/M2/m2-01-exr-springs.py, function springs; fig:sho-exr-springs -->
-<metadata id="m3-figure">{"name": "m2-01-exr-springs", "source": "figs/M2/m2-01-exr-springs.py", "function": "springs", "labels": ["fig:sho-exr-springs"], "sha256": "621b8d4a137d049bf0aa66a900c4382c6bfc35ebf77a81cbcc7e8e35ce806288", "alt": "(a) A block labelled m on a floor between two walls. A spring labelled k 1 joins the left wall to the block, and a spring labelled k 2 joins the block to the right wall. (b) A block labelled m hangs from two springs joined end to end below a ceiling: the upper spring is labelled k 1 and the lower one k 2."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-exr-springs", "source": "figs/M2/m2-01-exr-springs.py", "function": "springs", "labels": ["fig:sho-exr-springs"], "sha256": "621b8d4a137d049bf0aa66a900c4382c6bfc35ebf77a81cbcc7e8e35ce806288", "sidecar": "10d904c56faaa250fbaa34a25f6d41f50f528ea14e0134cce699fca84bba1885", "alt": "(a) A block labelled m on a floor between two walls. A spring labelled k 1 joins the left wall to the block, and a spring labelled k 2 joins the block to the right wall. (b) A block labelled m hangs from two springs joined end to end below a ceiling: the upper spring is labelled k 1 and the lower one k 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

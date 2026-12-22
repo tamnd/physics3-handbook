@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.54pt" height="171.5pt" viewBox="0 0 308.54 171.5">
 <!-- figure s14-02-exr-chord from figs/S14/s14-02-exr-chord.py, function chord; fig:vel-exr-chord -->
-<metadata id="m3-figure">{"name": "s14-02-exr-chord", "source": "figs/S14/s14-02-exr-chord.py", "function": "chord", "labels": ["fig:vel-exr-chord"], "sha256": "50632fc6b7e05b5b23486a60709d3e94533a27192b4ea1e7ea604fe0ac0e873e", "alt": "A graph of position x from 0 to 9 metres against time t from 0 to 4.5 seconds, with a light grid every half second and every metre. A curve rises steeply from the origin and bends over until it is flat at 8 m and 4 s. Three dots on the curve are at 0 s, 2 s and 4 s."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-exr-chord", "source": "figs/S14/s14-02-exr-chord.py", "function": "chord", "labels": ["fig:vel-exr-chord"], "sha256": "50632fc6b7e05b5b23486a60709d3e94533a27192b4ea1e7ea604fe0ac0e873e", "sidecar": "f6f71ed14db6636e4b6cd5f2767f2d4819646e02b102f7040de64ffa276ed73e", "alt": "A graph of position x from 0 to 9 metres against time t from 0 to 4.5 seconds, with a light grid every half second and every metre. A curve rises steeply from the origin and bends over until it is flat at 8 m and 4 s. Three dots on the curve are at 0 s, 2 s and 4 s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

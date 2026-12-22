@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.56pt" height="165.11pt" viewBox="0 0 289.56 165.11">
 <!-- figure e1-02-disc-field from figs/E1/e1-02-disc-field.py, function discfield; fig:efl-disc-field -->
-<metadata id="m3-figure">{"name": "e1-02-disc-field", "source": "figs/E1/e1-02-disc-field.py", "function": "discfield", "labels": ["fig:efl-disc-field"], "sha256": "bcba32d84e27d8df6f7bf07e6f5a91d95ec5906db308480074506ba6ca4fe679", "alt": "A graph of the field on the axis of a charged disc against the distance in units of its radius, from 0 to 3. The curve starts at 1, the field of an infinite plane, drawn as a dashed line, and falls; at z = R/10 it is 0.900. A dotted curve, the field of a point charge with the same charge, comes down from above and joins the disc curve far away."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-disc-field", "source": "figs/E1/e1-02-disc-field.py", "function": "discfield", "labels": ["fig:efl-disc-field"], "sha256": "bcba32d84e27d8df6f7bf07e6f5a91d95ec5906db308480074506ba6ca4fe679", "sidecar": "c10ac8ef4938f68f9fb5881d79b996dc14185787fd20824b673f5ad2253a50ac", "alt": "A graph of the field on the axis of a charged disc against the distance in units of its radius, from 0 to 3. The curve starts at 1, the field of an infinite plane, drawn as a dashed line, and falls; at z = R/10 it is 0.900. A dotted curve, the field of a point charge with the same charge, comes down from above and joins the disc curve far away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

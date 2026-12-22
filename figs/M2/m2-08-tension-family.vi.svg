@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.9pt" height="159.36pt" viewBox="0 0 301.9 159.36">
 <!-- figure m2-08-tension-family from figs/M2/m2-08-tension-family.py, function tension_family; fig:stw-tension-family -->
-<metadata id="m3-figure">{"name": "m2-08-tension-family", "source": "figs/M2/m2-08-tension-family.py", "function": "tension_family", "labels": ["fig:stw-tension-family"], "sha256": "efbd09020e4449775276953de6ed708120156498bc2835ce4d0a71f20f609fbe", "alt": "A graph of the fundamental frequency, from 0 to 400 hertz, against the tension, from 0 to 100 newtons, for three strings 0.65 metres long. Each curve rises steeply at first and then more slowly, as a square root. The lightest string is highest. A dashed vertical line at 70 newtons meets the curves at about 322, 161 and 80 hertz: each heavier string, four times the mass per length, gives half the frequency."}</metadata>
+<metadata id="m3-figure">{"name": "m2-08-tension-family", "source": "figs/M2/m2-08-tension-family.py", "function": "tension_family", "labels": ["fig:stw-tension-family"], "sha256": "efbd09020e4449775276953de6ed708120156498bc2835ce4d0a71f20f609fbe", "sidecar": "7f4b0485d4de36e5e423344c9ae7d29a4d73be516cec90598bd22a9cc9b722da", "alt": "A graph of the fundamental frequency, from 0 to 400 hertz, against the tension, from 0 to 100 newtons, for three strings 0.65 metres long. Each curve rises steeply at first and then more slowly, as a square root. The lightest string is highest. A dashed vertical line at 70 newtons meets the curves at about 322, 161 and 80 hertz: each heavier string, four times the mass per length, gives half the frequency."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="346.75pt" height="130.18pt" viewBox="0 0 346.75 130.18">
 <!-- figure e1-06-continuity from figs/E1/e1-06-continuity.py, function cont; fig:cur-continuity -->
-<metadata id="m3-figure">{"name": "e1-06-continuity", "source": "figs/E1/e1-06-continuity.py", "function": "cont", "labels": ["fig:cur-continuity"], "sha256": "2791433a38c5c4c0e54a671ef06a533129fe78057d8d5109bb5899f0ef624b91", "alt": "Two panels. The first shows a closed blob-shaped surface S with the charge Q inside. Arrows of the current density J cross the surface: some point in and more point out. A note says that the current out of S equals minus dQ by dt. The second panel shows a small box with sides dx, dy and dz. An arrow J_x at x enters through the left face, and an arrow J_x at x plus dx leaves through the right face."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-continuity", "source": "figs/E1/e1-06-continuity.py", "function": "cont", "labels": ["fig:cur-continuity"], "sha256": "2791433a38c5c4c0e54a671ef06a533129fe78057d8d5109bb5899f0ef624b91", "sidecar": "83b828ebb52106c2f877371be50223ccf188b764dc1a52034ff3c5a52cf9fe8f", "alt": "Two panels. The first shows a closed blob-shaped surface S with the charge Q inside. Arrows of the current density J cross the surface: some point in and more point out. A note says that the current out of S equals minus dQ by dt. The second panel shows a small box with sides dx, dy and dz. An arrow J_x at x enters through the left face, and an arrow J_x at x plus dx leaves through the right face."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

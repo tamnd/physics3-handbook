@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.31pt" height="140.25pt" viewBox="0 0 377.31 140.25">
 <!-- figure q1-01-firas from figs/Q1/q1-01-firas.py, function firas_plot; fig:cri-firas -->
-<metadata id="m3-figure">{"name": "q1-01-firas", "source": "figs/Q1/q1-01-firas.py", "function": "firas_plot", "labels": ["fig:cri-firas"], "sha256": "68d697e9cfbb0ba89b52f5e6c16887891f5423e6acb3b30ee34fe8f41b685deb", "alt": "A plot of brightness in MJy per steradian against frequency from 0 to 650 GHz. The FIRAS points rise from about 200 at 68 GHz to a peak of about 384 near 160 GHz and fall to near zero at 640 GHz. The Rayleigh-Jeans curve for 2.725 K is a parabola that starts at about 388 at 68 GHz, already above the points, and leaves the top of the plot near 100 GHz."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-firas", "source": "figs/Q1/q1-01-firas.py", "function": "firas_plot", "labels": ["fig:cri-firas"], "sha256": "6c219a59f518c10e569cd31831df396f766182458e83538d741f5511cb7553e0", "alt": "A plot of brightness in MJy per steradian against frequency from 0 to 650 GHz. The FIRAS points rise from about 200 at 68 GHz to a peak of about 384 near 160 GHz and fall to near zero at 640 GHz. The Rayleigh-Jeans curve for 2.725 K is a parabola that starts at about 388 at 68 GHz, already above the points, and leaves the top of the plot near 100 GHz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

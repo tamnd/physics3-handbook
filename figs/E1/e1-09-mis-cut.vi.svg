@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="85.59pt" viewBox="0 0 302.5 85.59">
 <!-- figure e1-09-mis-cut from figs/E1/e1-09-mis-cut.py, function mis_cut; fig:mmt-mis-cut -->
-<metadata id="m3-figure">{"name": "e1-09-mis-cut", "source": "figs/E1/e1-09-mis-cut.py", "function": "mis_cut", "labels": ["fig:mmt-mis-cut"], "sha256": "c7799036c1b60a6519307f0aad7eb0013256eed7b18cfca3d4d90e1930a9682d", "alt": "(a) A bar magnet lying along the page, south end at the left and north end at the right, with dots in circles along its top face and crosses in circles along its bottom face. (b) The same magnet cut in two halves with a small space between them. Each half has its own south end at the left and north end at the right, and its own dots on top and crosses below. Two arrows show that the halves pull each other together."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-mis-cut", "source": "figs/E1/e1-09-mis-cut.py", "function": "mis_cut", "labels": ["fig:mmt-mis-cut"], "sha256": "c7799036c1b60a6519307f0aad7eb0013256eed7b18cfca3d4d90e1930a9682d", "sidecar": "92855bb804900b4628d61a66fdfc1e2680cd06e364f9665e4a13fd46fe80fb86", "alt": "(a) A bar magnet lying along the page, south end at the left and north end at the right, with dots in circles along its top face and crosses in circles along its bottom face. (b) The same magnet cut in two halves with a small space between them. Each half has its own south end at the left and north end at the right, and its own dots on top and crosses below. Two arrows show that the halves pull each other together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

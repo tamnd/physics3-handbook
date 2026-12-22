@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.14pt" height="151.86pt" viewBox="0 0 344.14 151.86">
 <!-- figure m1-12-polar-velocity from figs/M1/m1-12-polar-velocity.py, function polar_velocity; fig:polar-velocity -->
-<metadata id="m3-figure">{"name": "m1-12-polar-velocity", "source": "figs/M1/m1-12-polar-velocity.py", "function": "polar_velocity", "labels": ["fig:polar-velocity"], "sha256": "e82496e4688f317e251dfcd5d164165ca605bf3bd5882973f7f25242239736bf", "alt": "Two panels. Left: an arrow r from the centre O to the body at angle theta, two short arrows at the body, the radial part and the transverse part of the velocity v, and v as the diagonal of the dashed rectangle that they make; a force arrow F points back to O. Right: a thin shaded triangle with its tip at O, sides of length r, and a small angle d theta; the far side has length r d theta."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-polar-velocity", "source": "figs/M1/m1-12-polar-velocity.py", "function": "polar_velocity", "labels": ["fig:polar-velocity"], "sha256": "e82496e4688f317e251dfcd5d164165ca605bf3bd5882973f7f25242239736bf", "sidecar": "c814d1a17d7a94e5cf92a93a95b6b0cce855bae093fb3576ccf54710c673730b", "alt": "Two panels. Left: an arrow r from the centre O to the body at angle theta, two short arrows at the body, the radial part and the transverse part of the velocity v, and v as the diagonal of the dashed rectangle that they make; a force arrow F points back to O. Right: a thin shaded triangle with its tip at O, sides of length r, and a small angle d theta; the far side has length r d theta."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

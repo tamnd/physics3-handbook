@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="181.72pt" height="162.07pt" viewBox="0 0 181.72 162.07">
 <!-- figure e1-13-exr-coax from figs/E1/e1-13-exr-coax.py, function coax; fig:emw-exr-coax -->
-<metadata id="m3-figure">{"name": "e1-13-exr-coax", "source": "figs/E1/e1-13-exr-coax.py", "function": "coax", "labels": ["fig:emw-exr-coax"], "sha256": "9de69b5b5009b52e54df0a27c70412d2aa83b7bb27c83dceffae9de18b512c56", "alt": "A coaxial cable seen end on: a small filled circle of radius a in the middle and a thick ring of radius b around it. A dot in a circle on the inner wire shows the current I out of the page; crosses in circles on the ring show the current into the page. A point P lies between the wire and the ring, at the distance r from the centre."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-exr-coax", "source": "figs/E1/e1-13-exr-coax.py", "function": "coax", "labels": ["fig:emw-exr-coax"], "sha256": "9de69b5b5009b52e54df0a27c70412d2aa83b7bb27c83dceffae9de18b512c56", "sidecar": "93ba646648198c643462f13281de840ab92a1c03350bb5f6e49897fd1ebd17e5", "alt": "A coaxial cable seen end on: a small filled circle of radius a in the middle and a thick ring of radius b around it. A dot in a circle on the inner wire shows the current I out of the page; crosses in circles on the ring show the current into the page. A point P lies between the wire and the ring, at the distance r from the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

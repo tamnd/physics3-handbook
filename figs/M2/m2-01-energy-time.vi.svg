@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.63pt" height="183.19pt" viewBox="0 0 348.63 183.19">
 <!-- figure m2-01-energy-time from figs/M2/m2-01-energy-time.py, function energy_time; fig:sho-energy-time -->
-<metadata id="m3-figure">{"name": "m2-01-energy-time", "source": "figs/M2/m2-01-energy-time.py", "function": "energy_time", "labels": ["fig:sho-energy-time"], "sha256": "8366da8d13a96c6c327de9b9e02abaa54b2e9e9638bb23898f0ffab9c15c286d", "alt": "Top: a graph of energy against time from 0 to 2 periods. A dashed horizontal line at E is the total. The potential energy U starts at E, falls to zero at a quarter period and rises to E again at half a period. The kinetic energy K is its mirror image, starting at zero. Each repeats twice in each period. Bottom: a thin cosine for the position x on the same time axis, with one crest at 0, T and 2T."}</metadata>
+<metadata id="m3-figure">{"name": "m2-01-energy-time", "source": "figs/M2/m2-01-energy-time.py", "function": "energy_time", "labels": ["fig:sho-energy-time"], "sha256": "8366da8d13a96c6c327de9b9e02abaa54b2e9e9638bb23898f0ffab9c15c286d", "sidecar": "b2409156ac228941d4d88ebf6627182c51b5a9d7750c27ab6bfeba92f2bf8e39", "alt": "Top: a graph of energy against time from 0 to 2 periods. A dashed horizontal line at E is the total. The potential energy U starts at E, falls to zero at a quarter period and rises to E again at half a period. The kinetic energy K is its mirror image, starting at zero. Each repeats twice in each period. Bottom: a thin cosine for the position x on the same time axis, with one crest at 0, T and 2T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

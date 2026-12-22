@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="325.14pt" height="169.89pt" viewBox="0 0 325.14 169.89">
 <!-- figure f3-10-rotation-cube from figs/F3/f3-10-rotation-cube.py, function rotation_cube; fig:mtx-rotation-cube -->
-<metadata id="m3-figure">{"name": "f3-10-rotation-cube", "source": "figs/F3/f3-10-rotation-cube.py", "function": "rotation_cube", "labels": ["fig:mtx-rotation-cube"], "sha256": "a5fc72895e731d054273b59b459fb20087918f66910ca72e49c933235804aa4c", "alt": "Two drawings in space, each with the axes x, y and z and a grey wire cube of side 1 with one corner at the origin. (a) A solid cube in the accent colour, the grey cube turned first by 40 degrees about z and then by 30 degrees about x. (b) The grey cube turned by the same two turns in the other order, first about x and then about z. The accent cubes in the two drawings point in different directions."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-rotation-cube", "source": "figs/F3/f3-10-rotation-cube.py", "function": "rotation_cube", "labels": ["fig:mtx-rotation-cube"], "sha256": "11a1d339c5d5bc24907b126b6b2bc6a62681a3f87055684045a4b046ac8a4430", "alt": "Two drawings in space, each with the axes x, y and z and a grey wire cube of side 1 with one corner at the origin. (a) A solid cube in the accent colour, the grey cube turned first by 40 degrees about z and then by 30 degrees about x. (b) The grey cube turned by the same two turns in the other order, first about x and then about z. The accent cubes in the two drawings point in different directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

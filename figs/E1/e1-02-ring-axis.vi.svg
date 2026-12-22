@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.92pt" height="169.27pt" viewBox="0 0 270.92 169.27">
 <!-- figure e1-02-ring-axis from figs/E1/e1-02-ring-axis.py, function ring; fig:efl-ring-axis -->
-<metadata id="m3-figure">{"name": "e1-02-ring-axis", "source": "figs/E1/e1-02-ring-axis.py", "function": "ring", "labels": ["fig:efl-ring-axis"], "sha256": "fd7ea0b7d599ab385ba4f18d46e1475783b82dd0c3989927f04226061d9ffa6f", "alt": "A ring of charge seen at a slant, with its axis drawn horizontally through its centre. A point P lies on the axis at a distance z to the right. A piece dq at the top of the ring and a piece at the bottom each send an arrow dE to P, one pointing down and to the right and one up and to the right. Their parts across the axis cancel, and their parts along the axis add."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-ring-axis", "source": "figs/E1/e1-02-ring-axis.py", "function": "ring", "labels": ["fig:efl-ring-axis"], "sha256": "fd7ea0b7d599ab385ba4f18d46e1475783b82dd0c3989927f04226061d9ffa6f", "sidecar": "47c56e018fd9a60c1754ed13651a3b1ea499bae5f5a22768f43713ae3afd5d97", "alt": "A ring of charge seen at a slant, with its axis drawn horizontally through its centre. A point P lies on the axis at a distance z to the right. A piece dq at the top of the ring and a piece at the bottom each send an arrow dE to P, one pointing down and to the right and one up and to the right. Their parts across the axis cancel, and their parts along the axis add."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

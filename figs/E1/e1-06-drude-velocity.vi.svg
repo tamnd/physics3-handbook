@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.48pt" height="117.05pt" viewBox="0 0 380.48 117.05">
 <!-- figure e1-06-drude-velocity from figs/E1/e1-06-drude-velocity.py, function vel; fig:cur-drude-velocity -->
-<metadata id="m3-figure">{"name": "e1-06-drude-velocity", "source": "figs/E1/e1-06-drude-velocity.py", "function": "vel", "labels": ["fig:cur-drude-velocity"], "sha256": "4d3b119f714acb2046905d079acadb280795a8d142cc49da2f7cc6e74b436380", "alt": "A graph of the velocity v_x of one electron against time. The curve is a saw: it falls along straight lines of one slope, minus e E over m, and at each collision jumps to a new random value, up or down. The times between jumps are random, with a mean tau. A dashed horizontal line below zero marks the mean of v_x, the drift velocity, minus e E tau over m."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-drude-velocity", "source": "figs/E1/e1-06-drude-velocity.py", "function": "vel", "labels": ["fig:cur-drude-velocity"], "sha256": "4d3b119f714acb2046905d079acadb280795a8d142cc49da2f7cc6e74b436380", "sidecar": "55d9f58f248c07ce3f2ad6b11111c9add4dfe0cf1f9752fa0ab9ac1063e9c8f7", "alt": "A graph of the velocity v_x of one electron against time. The curve is a saw: it falls along straight lines of one slope, minus e E over m, and at each collision jumps to a new random value, up or down. The times between jumps are random, with a mean tau. A dashed horizontal line below zero marks the mean of v_x, the drift velocity, minus e E tau over m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

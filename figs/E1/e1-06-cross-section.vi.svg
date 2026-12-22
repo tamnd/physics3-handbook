@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.46pt" height="125.25pt" viewBox="0 0 373.46 125.25">
 <!-- figure e1-06-cross-section from figs/E1/e1-06-cross-section.py, function cross; fig:cur-cross-section -->
-<metadata id="m3-figure">{"name": "e1-06-cross-section", "source": "figs/E1/e1-06-cross-section.py", "function": "cross", "labels": ["fig:cur-cross-section"], "sha256": "84c35ccc26d2eead4a6c705b781ddfa0f58294be1ba1d389aae68fe2858569a3", "alt": "Two panels. The first shows a piece of wire as a long tube with one cross section S drawn as an ellipse across it. Small charges cross the section from left to right, and an arrow marks the current I. The second panel shows two tubes. In the upper tube, positive charges move to the right; in the lower tube, negative charges move to the left. Both tubes have an arrow of the current I that points to the right."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-cross-section", "source": "figs/E1/e1-06-cross-section.py", "function": "cross", "labels": ["fig:cur-cross-section"], "sha256": "0b85db20c22e80dd25ee63d421dafd8dec9a8a4bb71e57dcdbf0305664e6ee6a", "sidecar": "0a78cce13aa5c7496073099f3f1be342cf9aad6db48a3de1dd4b50141ebd11a9", "alt": "Two panels. The first shows a piece of wire as a long tube with one cross section S drawn as an ellipse across it. Small charges cross the section from left to right, and an arrow marks the current I. The second panel shows two tubes. In the upper tube, positive charges move to the right; in the lower tube, negative charges move to the left. Both tubes have an arrow of the current I that points to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

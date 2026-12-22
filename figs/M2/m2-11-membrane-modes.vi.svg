@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.76pt" height="110.16pt" viewBox="0 0 377.76 110.16">
 <!-- figure m2-11-membrane-modes from figs/M2/m2-11-membrane-modes.py, function modes; fig:wsp-membrane-modes -->
-<metadata id="m3-figure">{"name": "m2-11-membrane-modes", "source": "figs/M2/m2-11-membrane-modes.py", "function": "modes", "labels": ["fig:wsp-membrane-modes"], "sha256": "35203ca0300486fe091e11a2f07a68089bcbe8ef643986471f960ef286265675", "alt": "Two membranes drawn in space at the moment of largest displacement. Left: a rectangle in the mode (2, 1). One half bulges up and is tinted red, the other half dips down and is grey, and the line between them, across the middle of the long side, stays still. Right: a circular membrane in the mode (1, 1). One half bulges up and the other dips down, and the diameter between them stays still."}</metadata>
+<metadata id="m3-figure">{"name": "m2-11-membrane-modes", "source": "figs/M2/m2-11-membrane-modes.py", "function": "modes", "labels": ["fig:wsp-membrane-modes"], "sha256": "35203ca0300486fe091e11a2f07a68089bcbe8ef643986471f960ef286265675", "sidecar": "b52dbc059755c4ffe127f1f1cf6f1f5332ac1c5e9a8468a8ad6c6f04f83ca83b", "alt": "Two membranes drawn in space at the moment of largest displacement. Left: a rectangle in the mode (2, 1). One half bulges up and is tinted red, the other half dips down and is grey, and the line between them, across the middle of the long side, stays still. Right: a circular membrane in the mode (1, 1). One half bulges up and the other dips down, and the diameter between them stays still."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.58pt" height="100.46pt" viewBox="0 0 276.58 100.46">
 <!-- figure m1-08-exr-three-masses-rod from figs/M1/m1-08-exr-three-masses-rod.py, function rod; fig:exr-three-masses-rod -->
-<metadata id="m3-figure">{"name": "m1-08-exr-three-masses-rod", "source": "figs/M1/m1-08-exr-three-masses-rod.py", "function": "rod", "labels": ["fig:exr-three-masses-rod"], "sha256": "cbf2f31bc29a1f81006f69b37984954de78fc112f84e4d056d89fd2b1a115bb6", "alt": "A light horizontal rod 1.0 m long with three small balls on it: 1.0 kg at the left end, 2.0 kg at the middle and 3.0 kg at the right end. A dashed vertical axis A passes through the left end, and a dashed vertical axis B passes through the middle."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-exr-three-masses-rod", "source": "figs/M1/m1-08-exr-three-masses-rod.py", "function": "rod", "labels": ["fig:exr-three-masses-rod"], "sha256": "cbf2f31bc29a1f81006f69b37984954de78fc112f84e4d056d89fd2b1a115bb6", "sidecar": "866b65e1e94ed31621d9da21783b0810cb2562e6322373b263e3653184ba165b", "alt": "A light horizontal rod 1.0 m long with three small balls on it: 1.0 kg at the left end, 2.0 kg at the middle and 3.0 kg at the right end. A dashed vertical axis A passes through the left end, and a dashed vertical axis B passes through the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="282.72pt" height="171.48pt" viewBox="0 0 282.72 171.48">
 <!-- figure m1-11-field-arrows-earth from figs/M1/m1-11-field-arrows-earth.py, function arrows; fig:field-arrows-earth -->
-<metadata id="m3-figure">{"name": "m1-11-field-arrows-earth", "source": "figs/M1/m1-11-field-arrows-earth.py", "function": "arrows", "labels": ["fig:field-arrows-earth"], "sha256": "2b34a3761bdd083f68e721d39b5e513da4d263ca93e01bed185ae7af1505de34", "alt": "(a) The Earth as a disc, with field arrows on a grid of points outside it. Each arrow points to the centre of the Earth; the arrows near the Earth are long and those far away are short, as the inverse square of the distance. (b) A box 10 kilometres wide at the ground, with arrows of the same length that all point down: near the ground the field is almost uniform."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-field-arrows-earth", "source": "figs/M1/m1-11-field-arrows-earth.py", "function": "arrows", "labels": ["fig:field-arrows-earth"], "sha256": "2b34a3761bdd083f68e721d39b5e513da4d263ca93e01bed185ae7af1505de34", "sidecar": "c6da5504f14142f92d08f00e86d75d96283aa7884f6567f5153f08f9a67966f3", "alt": "(a) The Earth as a disc, with field arrows on a grid of points outside it. Each arrow points to the centre of the Earth; the arrows near the Earth are long and those far away are short, as the inverse square of the distance. (b) A box 10 kilometres wide at the ground, with arrows of the same length that all point down: near the ground the field is almost uniform."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

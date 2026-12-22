@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.81pt" height="148.38pt" viewBox="0 0 376.81 148.38">
 <!-- figure e1-03-area-vector from figs/E1/e1-03-area-vector.py, function area; fig:gau-area-vector -->
-<metadata id="m3-figure">{"name": "e1-03-area-vector", "source": "figs/E1/e1-03-area-vector.py", "function": "area", "labels": ["fig:gau-area-vector"], "sha256": "96bad15094e66470aa6ca58aff484b698a9606f00e6388a0fe032df4e57861f8", "alt": "(a) A square patch in space with an arrow n-hat at right angles to it, and parallel arrows of a uniform field E that cross the patch at the angle theta to n-hat. (b) A graph of the flux over E A against theta from 0 to 180 degrees: a cosine curve, 1 at 0 degrees, 0.5 at 60, 0 at 90, minus 0.5 at 120 and minus 1 at 180."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-area-vector", "source": "figs/E1/e1-03-area-vector.py", "function": "area", "labels": ["fig:gau-area-vector"], "sha256": "ca522df17c22f937c61c8282fe540025efc85282ab76edd9c312dcb388315202", "alt": "(a) A square patch in space with an arrow n-hat at right angles to it, and parallel arrows of a uniform field E that cross the patch at the angle theta to n-hat. (b) A graph of the flux over E A against theta from 0 to 180 degrees: a cosine curve, 1 at 0 degrees, 0.5 at 60, 0 at 90, minus 0.5 at 120 and minus 1 at 180."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

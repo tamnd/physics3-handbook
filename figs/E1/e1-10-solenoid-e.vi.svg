@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.6pt" height="197.37pt" viewBox="0 0 263.6 197.37">
 <!-- figure e1-10-solenoid-e from figs/E1/e1-10-solenoid-e.py, function solenoid; fig:far-solenoid-e -->
-<metadata id="m3-figure">{"name": "e1-10-solenoid-e", "source": "figs/E1/e1-10-solenoid-e.py", "function": "solenoid", "labels": ["fig:far-solenoid-e"], "sha256": "f0c8ea7b170a2611b3caa5399665ec770a36aa588c3c6755b4048a9cb49b17f4", "alt": "The end of a long solenoid seen along its axis: a circle of radius R with dots inside for a field out of the page that grows. Thin grey circles at 0.4, 0.8, 1.4 and 2 times R carry eight arrows each, all clockwise. The arrows grow from the centre out to the winding and get shorter outside it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-10-solenoid-e", "source": "figs/E1/e1-10-solenoid-e.py", "function": "solenoid", "labels": ["fig:far-solenoid-e"], "sha256": "f0c8ea7b170a2611b3caa5399665ec770a36aa588c3c6755b4048a9cb49b17f4", "sidecar": "c79fd6fb7e3c475a58114b4d0f24bd8761e57c8820044b48654d792b6467dc70", "alt": "The end of a long solenoid seen along its axis: a circle of radius R with dots inside for a field out of the page that grows. Thin grey circles at 0.4, 0.8, 1.4 and 2 times R carry eight arrows each, all clockwise. The arrows grow from the centre out to the winding and get shorter outside it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

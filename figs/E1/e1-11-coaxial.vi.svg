@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.21pt" height="126.29pt" viewBox="0 0 303.21 126.29">
 <!-- figure e1-11-coaxial from figs/E1/e1-11-coaxial.py, function coaxial; fig:lac-coaxial -->
-<metadata id="m3-figure">{"name": "e1-11-coaxial", "source": "figs/E1/e1-11-coaxial.py", "function": "coaxial", "labels": ["fig:lac-coaxial"], "sha256": "c13258df7a5fabf8f54253337c2be769ac5cda800b4039712fce6f32d4bb9c2e", "alt": "A long coil cut along its axis, with a row of wire cuts on top and on the bottom, and a short coil of small radius at its middle. Straight field lines with arrows run along the axis inside the long coil, and some pass through the short coil. The length of the long coil is l and the radius of the short coil is r 2."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-coaxial", "source": "figs/E1/e1-11-coaxial.py", "function": "coaxial", "labels": ["fig:lac-coaxial"], "sha256": "c13258df7a5fabf8f54253337c2be769ac5cda800b4039712fce6f32d4bb9c2e", "sidecar": "10996b4643f57f776c29310095a1d17180e16f090ab82438f75448c98d2b35d0", "alt": "A long coil cut along its axis, with a row of wire cuts on top and on the bottom, and a short coil of small radius at its middle. Straight field lines with arrows run along the axis inside the long coil, and some pass through the short coil. The length of the long coil is l and the radius of the short coil is r 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

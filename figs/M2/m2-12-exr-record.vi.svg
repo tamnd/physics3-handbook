@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="318.74pt" height="135.51pt" viewBox="0 0 318.74 135.51">
 <!-- figure m2-12-exr-record from figs/M2/m2-12-exr-record.py, function record; fig:itf-exr-record -->
-<metadata id="m3-figure">{"name": "m2-12-exr-record", "source": "figs/M2/m2-12-exr-record.py", "function": "record", "labels": ["fig:itf-exr-record"], "sha256": "aa867942baa89d30c709d8cd94fd82769de162a45a487980f7a90619788da4b5", "alt": "A graph of the recorded amplitude in millipascals against the time from 0 to 60 seconds. The curve rises and falls six times. It drops to a sharp low of 2 millipascals at 4, 14, 24, 34, 44 and 54 seconds, and it reaches broad highs of 18 millipascals half way between. A grid helps to read the values."}</metadata>
+<metadata id="m3-figure">{"name": "m2-12-exr-record", "source": "figs/M2/m2-12-exr-record.py", "function": "record", "labels": ["fig:itf-exr-record"], "sha256": "aa867942baa89d30c709d8cd94fd82769de162a45a487980f7a90619788da4b5", "sidecar": "c9b3cf4e7c3c5071e778f06e281e8d92799b44bf8c1c98fadae4990a17175ed1", "alt": "A graph of the recorded amplitude in millipascals against the time from 0 to 60 seconds. The curve rises and falls six times. It drops to a sharp low of 2 millipascals at 4, 14, 24, 34, 44 and 54 seconds, and it reaches broad highs of 18 millipascals half way between. A grid helps to read the values."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.92pt" height="90.07pt" viewBox="0 0 180.92 90.07">
 <!-- figure e1-05-exr-two-spheres from figs/E1/e1-05-exr-two-spheres.py, function exr_two_spheres; fig:cap-exr-two-spheres -->
-<metadata id="m3-figure">{"name": "e1-05-exr-two-spheres", "source": "figs/E1/e1-05-exr-two-spheres.py", "function": "exr_two_spheres", "labels": ["fig:cap-exr-two-spheres"], "sha256": "75021cc20591a202acbc12326411dd0666a804a9145a0fdc9114391835ebfd48", "alt": "A small metal sphere of radius 1.0 centimetre on the left and a large one of radius 4.0 centimetres on the right, joined by a thin wire with a break in it to show that it is long. Together they carry 50 nanocoulombs."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-exr-two-spheres", "source": "figs/E1/e1-05-exr-two-spheres.py", "function": "exr_two_spheres", "labels": ["fig:cap-exr-two-spheres"], "sha256": "75021cc20591a202acbc12326411dd0666a804a9145a0fdc9114391835ebfd48", "sidecar": "8023a94210cd43994be37a53107b21ac54803c3d4b844e1f02f1682391f17148", "alt": "A small metal sphere of radius 1.0 centimetre on the left and a large one of radius 4.0 centimetres on the right, joined by a thin wire with a break in it to show that it is long. Together they carry 50 nanocoulombs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

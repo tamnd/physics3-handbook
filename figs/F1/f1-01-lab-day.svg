@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.08pt" height="180.47pt" viewBox="0 0 329.08 180.47">
 <!-- figure f1-01-lab-day from figs/F1/f1-01-lab-day.py, function lab_day; fig:fer-lab-day -->
-<metadata id="m3-figure">{"name": "f1-01-lab-day", "source": "figs/F1/f1-01-lab-day.py", "function": "lab_day", "labels": ["fig:fer-lab-day"], "sha256": "94769d577a4dbdc97dd702024787ce4bd6fa317e71fb45adcb688ae78011b97d", "alt": "A graph of the litres used since 07:00, from 0 to 1400 up, against the time of day from 07:00 to 07:00 the next day across. The words simulated readings are at the top left. Eight dots joined by a line climb to 210 litres at 09:00, rise slowly to 333 litres at 18:00, climb to 617 litres at 23:00 and end at 634 litres at 07:00. A dashed line at 726 litres is marked tree. At the right end, a shaded bar runs from 413 to 1276 litres."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-lab-day", "source": "figs/F1/f1-01-lab-day.py", "function": "lab_day", "labels": ["fig:fer-lab-day"], "sha256": "e79c7453e43c72c9bccc49d9f02f2493163269948e9a0c948bcbf1060dce7f82", "alt": "A graph of the litres used since 07:00, from 0 to 1400 up, against the time of day from 07:00 to 07:00 the next day across. The words simulated readings are at the top left. Eight dots joined by a line climb to 210 litres at 09:00, rise slowly to 333 litres at 18:00, climb to 617 litres at 23:00 and end at 634 litres at 07:00. A dashed line at 726 litres is marked tree. At the right end, a shaded bar runs from 413 to 1276 litres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.92pt" viewBox="0 0 378.07 131.92">
 <!-- figure f3-06-source-sink from figs/F3/f3-06-source-sink.py, function sources; fig:dvc-source-sink -->
-<metadata id="m3-figure">{"name": "f3-06-source-sink", "source": "figs/F3/f3-06-source-sink.py", "function": "sources", "labels": ["fig:dvc-source-sink"], "sha256": "2bc5cf0534936d16c326edf6e72c8619e3cec3b7cb2a7b7f57e651bf07c1993b", "alt": "Three square panels of arrows, each with two small dashed square boxes, one at the centre and one to the upper right. (a) The arrows point away from the centre and grow longer farther out. (b) The arrows point toward the centre and grow longer farther out. (c) All the arrows are the same, pointing to the right."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-source-sink", "source": "figs/F3/f3-06-source-sink.py", "function": "sources", "labels": ["fig:dvc-source-sink"], "sha256": "b4ee2556831385e99be572772ca9a4b64e4db6e2689c0d57517530606d55d536", "sidecar": "1462c8b8189508d3998723a5f865cb38e50890c819231aeb176e8fcad4c35fb4", "alt": "Three square panels of arrows, each with two small dashed square boxes, one at the centre and one to the upper right. (a) The arrows point away from the centre and grow longer farther out. (b) The arrows point toward the centre and grow longer farther out. (c) All the arrows are the same, pointing to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

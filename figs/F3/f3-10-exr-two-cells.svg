@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="245.25pt" height="110.55pt" viewBox="0 0 245.25 110.55">
 <!-- figure f3-10-exr-two-cells from figs/F3/f3-10-exr-two-cells.py, function two_cells; fig:mtx-exr-two-cells -->
-<metadata id="m3-figure">{"name": "f3-10-exr-two-cells", "source": "figs/F3/f3-10-exr-two-cells.py", "function": "two_cells", "labels": ["fig:mtx-exr-two-cells"], "sha256": "ff393bd27ef23b226aa695ef9180ab96e3c5301b92e203f6f17f22b49484fdcf", "alt": "A circuit of two rectangular loops side by side. The left side has a battery of 12.0 volts and the right side a battery of 6.0 volts, both with the plus terminal at the top. The top wire of the left loop has R1, the middle wire R3 and the top wire of the right loop R2. Curved arrows in the accent colour mark the clockwise loop currents I1 and I2."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-exr-two-cells", "source": "figs/F3/f3-10-exr-two-cells.py", "function": "two_cells", "labels": ["fig:mtx-exr-two-cells"], "sha256": "631b470b85afcbb9198f9b20c8ad66bf11ef9b0ca584fd4b05c2ea2b49900abf", "alt": "A circuit of two rectangular loops side by side. The left side has a battery of 12.0 volts and the right side a battery of 6.0 volts, both with the plus terminal at the top. The top wire of the left loop has R1, the middle wire R3 and the top wire of the right loop R2. Curved arrows in the accent colour mark the clockwise loop currents I1 and I2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

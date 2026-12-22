@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="135.72pt" viewBox="0 0 378.1 135.72">
 <!-- figure e1-12-closed from figs/E1/e1-12-closed.py, function closed; fig:mxw-closed -->
-<metadata id="m3-figure">{"name": "e1-12-closed", "source": "figs/E1/e1-12-closed.py", "function": "closed", "labels": ["fig:mxw-closed"], "sha256": "537b118d657e85f2c39346ae6e12965e2848f8acf28e49a125e901b8bff3d1fa", "alt": "Two panels, each with a grey region closed by a flat surface S1 on the left and a bag S2 on the right, which share the edge C. (a) A wire crosses the region from left to right: the current I enters through S1 and leaves through S2. (b) The wire enters through S1 and ends on a capacitor plate with the charge Q inside the region. The end of the bag passes through the gap between the two plates, and the second plate is outside. Nothing leaves through S2."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-closed", "source": "figs/E1/e1-12-closed.py", "function": "closed", "labels": ["fig:mxw-closed"], "sha256": "537b118d657e85f2c39346ae6e12965e2848f8acf28e49a125e901b8bff3d1fa", "sidecar": "2b7e9d87e950026d7400b4e115d0b9b493af5d4dd29d6c8b1bf917cdfcd428e4", "alt": "Two panels, each with a grey region closed by a flat surface S1 on the left and a bag S2 on the right, which share the edge C. (a) A wire crosses the region from left to right: the current I enters through S1 and leaves through S2. (b) The wire enters through S1 and ends on a capacitor plate with the charge Q inside the region. The end of the bag passes through the gap between the two plates, and the second plate is outside. Nothing leaves through S2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

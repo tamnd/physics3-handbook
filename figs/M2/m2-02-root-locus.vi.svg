@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="359.57pt" height="189.51pt" viewBox="0 0 359.57 189.51">
 <!-- figure m2-02-root-locus from figs/M2/m2-02-root-locus.py, function root_locus; fig:dmp-root-locus -->
-<metadata id="m3-figure">{"name": "m2-02-root-locus", "source": "figs/M2/m2-02-root-locus.py", "function": "root_locus", "labels": ["fig:dmp-root-locus"], "sha256": "6af7cf519514aed569478fbc69edfde00d4e992a0c410fee4217a3c43ca7875f", "alt": "The complex plane of the root s, in units of omega zero. With no damping the two roots sit on the imaginary axis at plus and minus i. As the damping grows they move along a circle of radius 1 into the left half of the plane, and meet on the real axis at minus 1 at critical damping. With more damping they split along the real axis: one moves toward 0 and the other toward the left."}</metadata>
+<metadata id="m3-figure">{"name": "m2-02-root-locus", "source": "figs/M2/m2-02-root-locus.py", "function": "root_locus", "labels": ["fig:dmp-root-locus"], "sha256": "6af7cf519514aed569478fbc69edfde00d4e992a0c410fee4217a3c43ca7875f", "sidecar": "739c0887e131fdf4fb06cb87254ba4dbbd46c07f1b12230cfd74851688554737", "alt": "The complex plane of the root s, in units of omega zero. With no damping the two roots sit on the imaginary axis at plus and minus i. As the damping grows they move along a circle of radius 1 into the left half of the plane, and meet on the real axis at minus 1 at critical damping. With more damping they split along the real axis: one moves toward 0 and the other toward the left."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

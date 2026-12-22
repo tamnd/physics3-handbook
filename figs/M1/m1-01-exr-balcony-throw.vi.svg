@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="146.14pt" height="207.71pt" viewBox="0 0 146.14 207.71">
 <!-- figure m1-01-exr-balcony-throw from figs/M1/m1-01-exr-balcony-throw.py, function balcony; fig:exr-balcony-throw -->
-<metadata id="m3-figure">{"name": "m1-01-exr-balcony-throw", "source": "figs/M1/m1-01-exr-balcony-throw.py", "function": "balcony", "labels": ["fig:exr-balcony-throw"], "sha256": "d6b52d0fbe40f5c13c060033b149e1e3cfa4c4f26d44eabb85265bafa764a788", "alt": "A side view of a building with a balcony 15 metres above the ground. A ball beside the edge of the balcony has an arrow up marked v nought equals 10 metres per second. A dotted line goes up from the ball and down to the ground. A vertical y axis on the right starts at the ground, with marks at 0 and 15 metres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-exr-balcony-throw", "source": "figs/M1/m1-01-exr-balcony-throw.py", "function": "balcony", "labels": ["fig:exr-balcony-throw"], "sha256": "d6b52d0fbe40f5c13c060033b149e1e3cfa4c4f26d44eabb85265bafa764a788", "sidecar": "dd049700b4ed63f18ec13117bffdacebc4e9ab5c4450d228df6ca33fe966e469", "alt": "A side view of a building with a balcony 15 metres above the ground. A ball beside the edge of the balcony has an arrow up marked v nought equals 10 metres per second. A dotted line goes up from the ball and down to the ground. A vertical y axis on the right starts at the ground, with marks at 0 and 15 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

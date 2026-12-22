@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.36pt" height="142.34pt" viewBox="0 0 299.36 142.34">
 <!-- figure m1-08-i-sphere-shells from figs/M1/m1-08-i-sphere-shells.py, function shells; fig:i-sphere-shells -->
-<metadata id="m3-figure">{"name": "m1-08-i-sphere-shells", "source": "figs/M1/m1-08-i-sphere-shells.py", "function": "shells", "labels": ["fig:i-sphere-shells"], "sha256": "cc9f9228aeac6c64ab597d5115bc234153375223f392a944d99d6709cec05a19", "alt": "(a) A thin spherical shell of radius R with three axes x, y and z through its centre. A piece of the shell is marked, with its distance rho from the z axis. (b) A solid ball of radius R, cut into thin shells; one shell of radius r and thickness dr is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-i-sphere-shells", "source": "figs/M1/m1-08-i-sphere-shells.py", "function": "shells", "labels": ["fig:i-sphere-shells"], "sha256": "cc9f9228aeac6c64ab597d5115bc234153375223f392a944d99d6709cec05a19", "sidecar": "1e749a5393d44e7c18f421685f4f2463b41348cf04f914c5e3234d9ecad7a265", "alt": "(a) A thin spherical shell of radius R with three axes x, y and z through its centre. A piece of the shell is marked, with its distance rho from the z axis. (b) A solid ball of radius R, cut into thin shells; one shell of radius r and thickness dr is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

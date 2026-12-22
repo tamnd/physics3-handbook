@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.76pt" height="159.95pt" viewBox="0 0 299.76 159.95">
 <!-- figure e1-12-wk-runs from figs/E1/e1-12-wk-runs.py, function wk_runs; fig:mxw-wk-runs -->
-<metadata id="m3-figure">{"name": "e1-12-wk-runs", "source": "figs/E1/e1-12-wk-runs.py", "function": "wk_runs", "labels": ["fig:mxw-wk-runs"], "sha256": "53df072bffefa70ab53d39b406d4b6e7cca2edba642c37b013963008e0482ec9", "alt": "A graph of the ratio of the units, in units of 10 to the 8 metres per second, for the five runs of Weber and Kohlrausch. The five dots lie between 3.0 and 3.23 and scatter by a few percent. At the right a dot for the mean, 3.11, has an error bar of 0.04 each way. A dashed horizontal line at 3.00 marks today's speed of light; it lies below the error bar of the mean, and only run 4 sits on it."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-wk-runs", "source": "figs/E1/e1-12-wk-runs.py", "function": "wk_runs", "labels": ["fig:mxw-wk-runs"], "sha256": "2338abee501850aee65b15d60f6e4706cc779c1678f791be68d7f2f648861ef0", "sidecar": "10b0db990c97555119e23f3296c4acb953f12806f3ccd2829748a412dc40dce0", "alt": "A graph of the ratio of the units, in units of 10 to the 8 metres per second, for the five runs of Weber and Kohlrausch. The five dots lie between 3.0 and 3.23 and scatter by a few percent. At the right a dot for the mean, 3.11, has an error bar of 0.04 each way. A dashed horizontal line at 3.00 marks today's speed of light; it lies below the error bar of the mean, and only run 4 sits on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="142.81pt" viewBox="0 0 322.51 142.81">
 <!-- figure s14-03-trip-areas from figs/S14/s14-03-trip-areas.py, function areas; fig:acc-trip-areas -->
-<metadata id="m3-figure">{"name": "s14-03-trip-areas", "source": "figs/S14/s14-03-trip-areas.py", "function": "areas", "labels": ["fig:acc-trip-areas"], "sha256": "ff357c7ff74e41385cd12b3814f35e3302890940654d6b37d5397440846e1919", "alt": "The graph of velocity v against time t of the trip that rises in a straight line to 12 m/s at 6 s, stays at 12 m/s to 16 s and falls in a straight line to 0 at 20 s. The area under it is split by two dashed lines at 6 s and 16 s into a triangle marked 36 m, a rectangle marked 120 m and a triangle marked 24 m, shaded in two tints."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-trip-areas", "source": "figs/S14/s14-03-trip-areas.py", "function": "areas", "labels": ["fig:acc-trip-areas"], "sha256": "ff357c7ff74e41385cd12b3814f35e3302890940654d6b37d5397440846e1919", "sidecar": "e7e85b42b430d196214201da1500ac219d69306fffa4ca7cd4d4fe857052f666", "alt": "The graph of velocity v against time t of the trip that rises in a straight line to 12 m/s at 6 s, stays at 12 m/s to 16 s and falls in a straight line to 0 at 20 s. The area under it is split by two dashed lines at 6 s and 16 s into a triangle marked 36 m, a rectangle marked 120 m and a triangle marked 24 m, shaded in two tints."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

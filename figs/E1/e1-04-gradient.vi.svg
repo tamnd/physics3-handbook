@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.04pt" height="194.47pt" viewBox="0 0 299.04 194.47">
 <!-- figure e1-04-gradient from figs/E1/e1-04-gradient.py, function gradient; fig:pot-gradient -->
-<metadata id="m3-figure">{"name": "e1-04-gradient", "source": "figs/E1/e1-04-gradient.py", "function": "gradient", "labels": ["fig:pot-gradient"], "sha256": "efbd98f933454fce315162c264d268598743eb75788076a6248d3362d9304376", "alt": "A contour map of the potential of a dipole, with a positive charge on the right and a negative charge on the left, drawn with dashed lines. Two contour lines above the positive charge are solid. At a point P on the inner one, an arrow labelled minus grad V points across the line at a right angle, toward the outer line, which has the lower potential. The step between the two lines along the arrow is marked delta s."}</metadata>
+<metadata id="m3-figure">{"name": "e1-04-gradient", "source": "figs/E1/e1-04-gradient.py", "function": "gradient", "labels": ["fig:pot-gradient"], "sha256": "efbd98f933454fce315162c264d268598743eb75788076a6248d3362d9304376", "sidecar": "a52fadc1c55425013bba4a4c4aba36f1c5f0b0edd7653393bbd4f9b5267b0084", "alt": "A contour map of the potential of a dipole, with a positive charge on the right and a negative charge on the left, drawn with dashed lines. Two contour lines above the positive charge are solid. At a point P on the inner one, an arrow labelled minus grad V points across the line at a right angle, toward the outer line, which has the lower potential. The step between the two lines along the arrow is marked delta s."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.61pt" height="131.74pt" viewBox="0 0 378.61 131.74">
 <!-- figure m2-09-exr-soprano from figs/M2/m2-09-exr-soprano.py, function exr_soprano; fig:fou-exr-soprano -->
-<metadata id="m3-figure">{"name": "m2-09-exr-soprano", "source": "figs/M2/m2-09-exr-soprano.py", "function": "exr_soprano", "labels": ["fig:fou-exr-soprano"], "sha256": "6667c3b9439b0343c685770b61b3be209e9bc36951c964786aa8104f0c0bcc1d", "alt": "Two plots of level in decibels against frequency from 0 to 3.5 kilohertz, each with the same dashed curve: a peak near 0.27 kilohertz, a broad dip, and two peaks near 2.3 and 3 kilohertz. (a) Many lines 125 hertz apart follow the curve. (b) Only four lines, at 0.88, 1.76, 2.64 and 3.52 kilohertz; the first lies far to the right of the first peak of the curve."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-exr-soprano", "source": "figs/M2/m2-09-exr-soprano.py", "function": "exr_soprano", "labels": ["fig:fou-exr-soprano"], "sha256": "ddf9ba82a872da3a4e9d371b8795e1b52bf012f966a8b2d9805ddc28c77d52c0", "alt": "Two plots of level in decibels against frequency from 0 to 3.5 kilohertz, each with the same dashed curve: a peak near 0.27 kilohertz, a broad dip, and two peaks near 2.3 and 3 kilohertz. (a) Many lines 125 hertz apart follow the curve. (b) Only four lines, at 0.88, 1.76, 2.64 and 3.52 kilohertz; the first lies far to the right of the first peak of the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

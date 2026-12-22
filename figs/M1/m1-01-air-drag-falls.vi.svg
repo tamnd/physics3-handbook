@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.19pt" height="170.69pt" viewBox="0 0 296.19 170.69">
 <!-- figure m1-01-air-drag-falls from figs/M1/m1-01-air-drag-falls.py, function drag; fig:air-drag-falls -->
-<metadata id="m3-figure">{"name": "m1-01-air-drag-falls", "source": "figs/M1/m1-01-air-drag-falls.py", "function": "drag", "labels": ["fig:air-drag-falls"], "sha256": "4c82b1a48d2fd8cf7d3153dd94b6ea1912ae36d9a7f3db736a9a37d9c172b3af", "alt": "A graph of speed against time from 0 to 2.5 seconds. A straight line from the origin to 24.5 metres per second is free fall. The steel ball curve stays close to it. The flower pot curve bends below it and reaches about 21 metres per second. The paper curve rises at once to 1 metre per second and stays flat."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-air-drag-falls", "source": "figs/M1/m1-01-air-drag-falls.py", "function": "drag", "labels": ["fig:air-drag-falls"], "sha256": "4c82b1a48d2fd8cf7d3153dd94b6ea1912ae36d9a7f3db736a9a37d9c172b3af", "sidecar": "8e1c459a13c427166e29bbbaa30687a1c59a3e2b3c3af0d4651c8a1f695a3fee", "alt": "A graph of speed against time from 0 to 2.5 seconds. A straight line from the origin to 24.5 metres per second is free fall. The steel ball curve stays close to it. The flower pot curve bends below it and reaches about 21 metres per second. The paper curve rises at once to 1 metre per second and stays flat."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

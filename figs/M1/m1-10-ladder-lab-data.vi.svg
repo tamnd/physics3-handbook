@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.25pt" height="178.56pt" viewBox="0 0 278.25 178.56">
 <!-- figure m1-10-ladder-lab-data from figs/M1/m1-10-ladder-lab-data.py, function data; fig:ladder-lab-data -->
-<metadata id="m3-figure">{"name": "m1-10-ladder-lab-data", "source": "figs/M1/m1-10-ladder-lab-data.py", "function": "data", "labels": ["fig:ladder-lab-data"], "sha256": "7ffddeec9e0c46294931bce428566966c96b85faa9ce65565cc3eea8b22f6e2f", "alt": "A simulated run, not a measurement. A graph of the simulated slip angle, from 34 to 56 degrees, against the predicted slip angle on the same scale. A diagonal line marks where the two agree. Three points with error bars in both directions: cloth on box near 37 predicted and 36 simulated, paper on box near 52 and 51, and paper on plastic near 53.5 and 52.7. All three lie about one degree below the diagonal."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-ladder-lab-data", "source": "figs/M1/m1-10-ladder-lab-data.py", "function": "data", "labels": ["fig:ladder-lab-data"], "sha256": "7ffddeec9e0c46294931bce428566966c96b85faa9ce65565cc3eea8b22f6e2f", "sidecar": "da81441a4292127d8e8525a74dad435aa0a513cc58f3998a9a0e0e9fcb271fe6", "alt": "A simulated run, not a measurement. A graph of the simulated slip angle, from 34 to 56 degrees, against the predicted slip angle on the same scale. A diagonal line marks where the two agree. Three points with error bars in both directions: cloth on box near 37 predicted and 36 simulated, paper on box near 52 and 51, and paper on plastic near 53.5 and 52.7. All three lie about one degree below the diagonal."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

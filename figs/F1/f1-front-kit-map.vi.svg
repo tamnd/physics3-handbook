@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="350.19pt" height="174.48pt" viewBox="0 0 350.19 174.48">
 <!-- figure f1-front-kit-map from figs/F1/f1-front-kit-map.py, function kit_map; fig:f1-kit-map -->
-<metadata id="m3-figure">{"name": "f1-front-kit-map", "source": "figs/F1/f1-front-kit-map.py", "function": "kit_map", "labels": ["fig:f1-kit-map"], "sha256": "a3914dde401618056db8fd08ba23b3d66f0d428c2c7bdb92e443c936f822a9a5", "alt": "A grid with the thirteen items of the kit in rows and the twelve chapters in columns. A dot marks each chapter that uses an item. The calculator or spreadsheet is used in every chapter. The ruler, tape measure and squared paper are used in Chapters 2, 4, 5, 6, 7, 9, 10 and 11. The phone with phyphox is used in Chapters 4, 5, 6, 7 and 10, and the kitchen scale in Chapters 1, 9 and 11. Each of the other nine items is used in one chapter."}</metadata>
+<metadata id="m3-figure">{"name": "f1-front-kit-map", "source": "figs/F1/f1-front-kit-map.py", "function": "kit_map", "labels": ["fig:f1-kit-map"], "sha256": "a3914dde401618056db8fd08ba23b3d66f0d428c2c7bdb92e443c936f822a9a5", "sidecar": "ba1e6ed530ed15353083f52b92dd6507f68c1bd6352f0ef38f4d2ecc29b35009", "alt": "A grid with the thirteen items of the kit in rows and the twelve chapters in columns. A dot marks each chapter that uses an item. The calculator or spreadsheet is used in every chapter. The ruler, tape measure and squared paper are used in Chapters 2, 4, 5, 6, 7, 9, 10 and 11. The phone with phyphox is used in Chapters 4, 5, 6, 7 and 10, and the kitchen scale in Chapters 1, 9 and 11. Each of the other nine items is used in one chapter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

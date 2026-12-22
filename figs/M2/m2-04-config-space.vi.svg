@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.36pt" height="174.52pt" viewBox="0 0 378.36 174.52">
 <!-- figure m2-04-config-space from figs/M2/m2-04-config-space.py, function config_space; fig:cpl-config-space -->
-<metadata id="m3-figure">{"name": "m2-04-config-space", "source": "figs/M2/m2-04-config-space.py", "function": "config_space", "labels": ["fig:cpl-config-space"], "sha256": "e4eb21ce3776118475f2d78805392d0eaab1512312c92d29ea4f26e26b37cd53", "alt": "Two square plots of x 2 against x 1, in centimetres, each with a dashed square turned by 45 degrees whose corners are at 2 centimetres on the axes. Left: a path that starts at the corner on the x 1 axis, goes round in about three loops that turn from the x 1 axis toward the x 2 axis, and ends on the x 2 axis. Right: after 20 seconds the path fills the dashed square."}</metadata>
+<metadata id="m3-figure">{"name": "m2-04-config-space", "source": "figs/M2/m2-04-config-space.py", "function": "config_space", "labels": ["fig:cpl-config-space"], "sha256": "e4eb21ce3776118475f2d78805392d0eaab1512312c92d29ea4f26e26b37cd53", "sidecar": "0825e0d9049081a7c7e6c790112dddb1e7e41a7ccd2dc2b648483d1d2fbcf6ec", "alt": "Two square plots of x 2 against x 1, in centimetres, each with a dashed square turned by 45 degrees whose corners are at 2 centimetres on the axes. Left: a path that starts at the corner on the x 1 axis, goes round in about three loops that turn from the x 1 axis toward the x 2 axis, and ends on the x 2 axis. Right: after 20 seconds the path fills the dashed square."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

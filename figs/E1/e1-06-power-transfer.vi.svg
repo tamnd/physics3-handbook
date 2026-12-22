@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.2pt" height="139.88pt" viewBox="0 0 370.2 139.88">
 <!-- figure e1-06-power-transfer from figs/E1/e1-06-power-transfer.py, function power; fig:cur-power-transfer -->
-<metadata id="m3-figure">{"name": "e1-06-power-transfer", "source": "figs/E1/e1-06-power-transfer.py", "function": "power", "labels": ["fig:cur-power-transfer"], "sha256": "bdd46905b4031c2e40fec5619d01817515470cb34da16b641812eff4a718f167", "alt": "Two graphs against the load resistance R, from 0 to 5 ohms. The first shows the power in the load: it rises from zero, has a peak of 1.125 watts at R equal to r, 0.5 ohms, and then falls slowly. The second shows the efficiency R over R plus r: it rises from zero, passes 50 percent at R equal to r and 83 percent at 2.5 ohms, and comes near 100 percent for large R."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-power-transfer", "source": "figs/E1/e1-06-power-transfer.py", "function": "power", "labels": ["fig:cur-power-transfer"], "sha256": "bdd46905b4031c2e40fec5619d01817515470cb34da16b641812eff4a718f167", "sidecar": "fa12d3cfd3b8ab1c4a674a2c0c712efd80ec68ee6ac9f50119f40843cc4091a2", "alt": "Two graphs against the load resistance R, from 0 to 5 ohms. The first shows the power in the load: it rises from zero, has a peak of 1.125 watts at R equal to r, 0.5 ohms, and then falls slowly. The second shows the efficiency R over R plus r: it rises from zero, passes 50 percent at R equal to r and 83 percent at 2.5 ohms, and comes near 100 percent for large R."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

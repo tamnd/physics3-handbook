@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="307.84pt" height="105.73pt" viewBox="0 0 307.84 105.73">
 <!-- figure f2-01-exr-ladder from figs/F2/f2-01-exr-ladder.py, function exr_ladder; fig:msr-exr-ladder -->
-<metadata id="m3-figure">{"name": "f2-01-exr-ladder", "source": "figs/F2/f2-01-exr-ladder.py", "function": "exr_ladder", "labels": ["fig:msr-exr-ladder"], "sha256": "4641f63a75be419843df623b3dc52cb47616677f3f7b01357d69475a4d535d60", "alt": "Four horizontal bars, one per row, on a scale of powers of ten from 1 microgram to 100 mg, each starting at 1 microgram. The national laboratory ends at 10 micrograms, the second national standard at 30 micrograms, the calibration laboratory at 0.5 mg and the factory balance at 20 mg."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-exr-ladder", "source": "figs/F2/f2-01-exr-ladder.py", "function": "exr_ladder", "labels": ["fig:msr-exr-ladder"], "sha256": "4641f63a75be419843df623b3dc52cb47616677f3f7b01357d69475a4d535d60", "sidecar": "4fe8e41bfcdbca53e69f501795bd1c70c5b6883dcd92397ff20770dfff5b3521", "alt": "Four horizontal bars, one per row, on a scale of powers of ten from 1 microgram to 100 mg, each starting at 1 microgram. The national laboratory ends at 10 micrograms, the second national standard at 30 micrograms, the calibration laboratory at 0.5 mg and the factory balance at 20 mg."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.54pt" height="89.59pt" viewBox="0 0 258.54 89.59">
 <!-- figure f3-06-pump from figs/F3/f3-06-pump.py, function pump; fig:dvc-pump -->
-<metadata id="m3-figure">{"name": "f3-06-pump", "source": "figs/F3/f3-06-pump.py", "function": "pump", "labels": ["fig:dvc-pump"], "sha256": "fce5cc470d0e184c88a70fdbe1a48cf8aa0ab33d1a62ac5a10ea8eb3ded48365", "alt": "A bicycle pump drawn as a long tube lying on its side, closed at the left end, with a piston near the right end pushed in by a rod. An arrow on the rod, marked u, points to the left. Inside the tube, arrows of the air point to the left; they are short near the closed end and grow longer toward the piston. An axis x runs along the tube from the closed end, with the piston at x equals L."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-pump", "source": "figs/F3/f3-06-pump.py", "function": "pump", "labels": ["fig:dvc-pump"], "sha256": "fce5cc470d0e184c88a70fdbe1a48cf8aa0ab33d1a62ac5a10ea8eb3ded48365", "sidecar": "38c2571ccd7e7109cac4b7aad4631f71c09c87a69c5608629c1e7c0ac4fc49dd", "alt": "A bicycle pump drawn as a long tube lying on its side, closed at the left end, with a piston near the right end pushed in by a rod. An arrow on the rod, marked u, points to the left. Inside the tube, arrows of the air point to the left; they are short near the closed end and grow longer toward the piston. An axis x runs along the tube from the closed end, with the piston at x equals L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

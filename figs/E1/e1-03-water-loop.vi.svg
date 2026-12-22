@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.41pt" height="161.47pt" viewBox="0 0 377.41 161.47">
 <!-- figure e1-03-water-loop from figs/E1/e1-03-water-loop.py, function water; fig:gau-water-loop -->
-<metadata id="m3-figure">{"name": "e1-03-water-loop", "source": "figs/E1/e1-03-water-loop.py", "function": "water", "labels": ["fig:gau-water-loop"], "sha256": "787347992261fd2cea1e3a852152083560a94265061ed8d6e7acc25f72cb0798", "alt": "Two side views of water flowing to the right through a loop seen edge on. (a) The loop stands across the flow, its normal along the flow, and ten flow lines pass through it. (b) The loop is tilted so that its normal makes an angle theta with the flow; only six lines pass through it, as many as pass through its shadow, of size A cos theta, on a plane across the flow."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-water-loop", "source": "figs/E1/e1-03-water-loop.py", "function": "water", "labels": ["fig:gau-water-loop"], "sha256": "787347992261fd2cea1e3a852152083560a94265061ed8d6e7acc25f72cb0798", "sidecar": "eda8b1191555dc523e22c801c9f65f98132c907cf96bc7ec22fca839cfae16b3", "alt": "Two side views of water flowing to the right through a loop seen edge on. (a) The loop stands across the flow, its normal along the flow, and ten flow lines pass through it. (b) The loop is tilted so that its normal makes an angle theta with the flow; only six lines pass through it, as many as pass through its shadow, of size A cos theta, on a plane across the flow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

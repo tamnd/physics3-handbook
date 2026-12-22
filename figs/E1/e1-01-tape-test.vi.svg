@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.12pt" height="133.48pt" viewBox="0 0 371.12 133.48">
 <!-- figure e1-01-tape-test from figs/E1/e1-01-tape-test.py, function tape; fig:chg-tape-test -->
-<metadata id="m3-figure">{"name": "e1-01-tape-test", "source": "figs/E1/e1-01-tape-test.py", "function": "tape", "labels": ["fig:chg-tape-test"], "sha256": "6796502f84aa62b0e63eb371cfeaec8ece6daa1e269bb01c884519870a63efb0", "alt": "Three panels of hanging tape strips. In the first panel two T strips bend away from each other. In the second panel two B strips bend away from each other. In the third panel a T strip and a B strip bend towards each other. Arrows show the force on each strip."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-tape-test", "source": "figs/E1/e1-01-tape-test.py", "function": "tape", "labels": ["fig:chg-tape-test"], "sha256": "421ba4915c70cb1a4201bc9757e06586b9fbca1a4014035fb6bfe0653b504686", "sidecar": "a4e4ff9a292804d7b8b3b7f9a3c384eb6b91945ceb22990e85111828ac8c4bec", "alt": "Three panels of hanging tape strips. In the first panel two T strips bend away from each other. In the second panel two B strips bend away from each other. In the third panel a T strip and a B strip bend towards each other. Arrows show the force on each strip."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

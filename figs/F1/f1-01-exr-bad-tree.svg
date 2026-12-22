@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.4pt" height="116.95pt" viewBox="0 0 377.4 116.95">
 <!-- figure f1-01-exr-bad-tree from figs/F1/f1-01-exr-bad-tree.py, function bad_tree; fig:fer-exr-bad-tree -->
-<metadata id="m3-figure">{"name": "f1-01-exr-bad-tree", "source": "figs/F1/f1-01-exr-bad-tree.py", "function": "bad_tree", "labels": ["fig:fer-exr-bad-tree"], "sha256": "808b41fd3b971ece17b97d193b089197f9858d84de2cc3ec96dd9f0a2b93a66b", "alt": "A tree of boxes. The top box, in the accent, reads: teachers in the city, the product of the four boxes. Four boxes below it read: people, known, 10 to the 6, unit person; pupils per person, 0.15 to 0.2, unit pupil per person; pupils in a class, 25 to 40, unit pupil per class; teachers per class, 1 to 1.5, unit teacher per class. A line joins each of the four boxes to the top box."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-exr-bad-tree", "source": "figs/F1/f1-01-exr-bad-tree.py", "function": "bad_tree", "labels": ["fig:fer-exr-bad-tree"], "sha256": "b0a38567c75bbf8c9ef7803173e3f3c19aa36832c5b8ddb71a8129f3a83dccc6", "alt": "A tree of boxes. The top box, in the accent, reads: teachers in the city, the product of the four boxes. Four boxes below it read: people, known, 10 to the 6, unit person; pupils per person, 0.15 to 0.2, unit pupil per person; pupils in a class, 25 to 40, unit pupil per class; teachers per class, 1 to 1.5, unit teacher per class. A line joins each of the four boxes to the top box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

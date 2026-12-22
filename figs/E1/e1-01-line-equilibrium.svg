@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.99pt" height="221.28pt" viewBox="0 0 376.99 221.28">
 <!-- figure e1-01-line-equilibrium from figs/E1/e1-01-line-equilibrium.py, function line_equilibrium; fig:chg-line-equilibrium -->
-<metadata id="m3-figure">{"name": "e1-01-line-equilibrium", "source": "figs/E1/e1-01-line-equilibrium.py", "function": "line_equilibrium", "labels": ["fig:chg-line-equilibrium"], "sha256": "e1886f45442d62089316e3c5bf6e83314635bde854f6ae4975ee88661ffa54b3", "alt": "Upper panel: q1 of 4 microcoulombs at x equal 0 and q2 of 1 microcoulomb at x equal 0.30 m, with a small positive test charge at 0.20 m where two equal and opposite arrows meet. Lower panel: the x component of the force on a positive test charge of 1 microcoulomb against x from 0.03 to 0.27 m. The curve falls from large positive values, crosses zero at x equal 0.20 m, and goes to large negative values near q2."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-line-equilibrium", "source": "figs/E1/e1-01-line-equilibrium.py", "function": "line_equilibrium", "labels": ["fig:chg-line-equilibrium"], "sha256": "315ced5f28973eb4484e4df462c8eed70b266245af3cfd64bf2d7b6f5f8142d1", "alt": "Upper panel: q1 of 4 microcoulombs at x equal 0 and q2 of 1 microcoulomb at x equal 0.30 m, with a small positive test charge at 0.20 m where two equal and opposite arrows meet. Lower panel: the x component of the force on a positive test charge of 1 microcoulomb against x from 0.03 to 0.27 m. The curve falls from large positive values, crosses zero at x equal 0.20 m, and goes to large negative values near q2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

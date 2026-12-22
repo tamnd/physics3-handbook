@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.21pt" height="152.7pt" viewBox="0 0 296.21 152.7">
 <!-- figure m1-06-work-energy-derivation from figs/M1/m1-06-work-energy-derivation.py, function split; fig:work-energy-derivation -->
-<metadata id="m3-figure">{"name": "m1-06-work-energy-derivation", "source": "figs/M1/m1-06-work-energy-derivation.py", "function": "split", "labels": ["fig:work-energy-derivation"], "sha256": "170bda8a846abefdd34a2cac268a87e2da227830b2cfc959311b7cffc4e7d12f", "alt": "A curved path rising to the right. At one point a body has its velocity v along the path. The net force points up and back at an angle. Dashed arrows split it into a part along the velocity and a part at a right angle to it. The part along v is labelled: changes the speed. The part at a right angle is labelled: bends the path."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-work-energy-derivation", "source": "figs/M1/m1-06-work-energy-derivation.py", "function": "split", "labels": ["fig:work-energy-derivation"], "sha256": "1f0f0d62ffc3c1bc9fb9ebc1ccdcf6a465687b94244a722e9715cc483ffc7687", "alt": "A curved path rising to the right. At one point a body has its velocity v along the path. The net force points up and back at an angle. Dashed arrows split it into a part along the velocity and a part at a right angle to it. The part along v is labelled: changes the speed. The part at a right angle is labelled: bends the path."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

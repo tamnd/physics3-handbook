@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="182.55pt" height="99.43pt" viewBox="0 0 182.55 99.43">
 <!-- figure m1-06-joule-1845 from figs/M1/m1-06-joule-1845.py, function joule; fig:joule-1845 -->
-<metadata id="m3-figure">{"name": "m1-06-joule-1845", "source": "figs/M1/m1-06-joule-1845.py", "function": "joule", "labels": ["fig:joule-1845"], "sha256": "b5ea00da557c9452da03093e494ece055a3679e407c2730642a7791c6b731848", "alt": "A closed vessel of water with a vertical axle in its middle. Paddles on the axle sit in the water. A drum at the top of the axle carries two cords that run over two pulleys, one on each side, to two hanging weights m. Arrows show that the weights fall through the height h. A thermometer goes into the water through the lid."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-joule-1845", "source": "figs/M1/m1-06-joule-1845.py", "function": "joule", "labels": ["fig:joule-1845"], "sha256": "b0b7f2cc9ff8312e0c1ec2c23b64f40c0362e7f7d504e687a3e4ffdf6e39830b", "sidecar": "3efb9f56016a88a8d3fbb48f911475575c1572edb49c9546cc914752d82ce669", "alt": "A closed vessel of water with a vertical axle in its middle. Paddles on the axle sit in the water. A drum at the top of the axle carries two cords that run over two pulleys, one on each side, to two hanging weights m. Arrows show that the weights fall through the height h. A thermometer goes into the water through the lid."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

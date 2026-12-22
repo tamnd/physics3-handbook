@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.73pt" height="146.57pt" viewBox="0 0 353.73 146.57">
 <!-- figure e1-01-conductor-insulator from figs/E1/e1-01-conductor-insulator.py, function conductor_insulator; fig:chg-conductor-insulator -->
-<metadata id="m3-figure">{"name": "e1-01-conductor-insulator", "source": "figs/E1/e1-01-conductor-insulator.py", "function": "conductor_insulator", "labels": ["fig:chg-conductor-insulator"], "sha256": "5d37dafbed302d16e88d0e32a3fe90b10c4eaf8dee9a1f1f031d98632b3fce12", "alt": "Two panels at the scale of atoms. In the first, a metal: a square grid of positive ions with free electrons spread among them, and three extra electrons added on the left end that spread to the whole surface. In the second, an insulator: a grid of neutral molecules, each with its electrons bound to it, and three extra electrons added on the left end that stay there."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-conductor-insulator", "source": "figs/E1/e1-01-conductor-insulator.py", "function": "conductor_insulator", "labels": ["fig:chg-conductor-insulator"], "sha256": "0cc29532106f51c754e391f68706229c575b91a35c6ae6e0135bcd4dbcf0b4a9", "sidecar": "b22c68cd127ded387fe3674e57ce0065f3e7238c681b1ba7b5400a285eef82ef", "alt": "Two panels at the scale of atoms. In the first, a metal: a square grid of positive ions with free electrons spread among them, and three extra electrons added on the left end that spread to the whole surface. In the second, an insulator: a grid of neutral molecules, each with its electrons bound to it, and three extra electrons added on the left end that stay there."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

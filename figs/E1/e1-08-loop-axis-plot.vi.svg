@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.27pt" height="149.61pt" viewBox="0 0 279.27 149.61">
 <!-- figure e1-08-loop-axis-plot from figs/E1/e1-08-loop-axis-plot.py, function plot; fig:bsv-loop-axis-plot -->
-<metadata id="m3-figure">{"name": "e1-08-loop-axis-plot", "source": "figs/E1/e1-08-loop-axis-plot.py", "function": "plot", "labels": ["fig:bsv-loop-axis-plot"], "sha256": "a0042eda0c4b570ef04a3933bc7a65c38cacf714d0550643e683ab586655f9b6", "alt": "A graph of the field on the axis of a loop against z over R from minus 5 to 5. The curve is a bell, 1 at the centre, one third of that at z = R, and close to zero beyond 3R. Dots computed from a polygon of 48 straight sides lie on the curve. Thin dashed lines on both sides show the far field, which falls as one over z cubed and joins the curve far out."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-loop-axis-plot", "source": "figs/E1/e1-08-loop-axis-plot.py", "function": "plot", "labels": ["fig:bsv-loop-axis-plot"], "sha256": "a0042eda0c4b570ef04a3933bc7a65c38cacf714d0550643e683ab586655f9b6", "sidecar": "aafacaf29d64660c78ac9ab0361459d5cb52c0df9d7d4277cb94b03b05dc7029", "alt": "A graph of the field on the axis of a loop against z over R from minus 5 to 5. The curve is a bell, 1 at the centre, one third of that at z = R, and close to zero beyond 3R. Dots computed from a polygon of 48 straight sides lie on the curve. Thin dashed lines on both sides show the far field, which falls as one over z cubed and joins the curve far out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

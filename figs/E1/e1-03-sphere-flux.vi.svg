@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.52pt" height="161.75pt" viewBox="0 0 376.52 161.75">
 <!-- figure e1-03-sphere-flux from figs/E1/e1-03-sphere-flux.py, function sphere; fig:gau-sphere-flux -->
-<metadata id="m3-figure">{"name": "e1-03-sphere-flux", "source": "figs/E1/e1-03-sphere-flux.py", "function": "sphere", "labels": ["fig:gau-sphere-flux"], "sha256": "14f267dca87e4b22315f597ce39f794a739918a5bfb03c0c3bc40477fc0f6c9a", "alt": "(a) A positive point charge at the centre of two dashed circles, the cross-sections of two spheres of radii r and 2r. Field arrows point out along the normal; on the larger sphere they are a quarter as long. (b) A graph against r: the field falls as one over r squared, the area grows as r squared, and their product, the flux, is a flat line."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-sphere-flux", "source": "figs/E1/e1-03-sphere-flux.py", "function": "sphere", "labels": ["fig:gau-sphere-flux"], "sha256": "118bd6b7b090fab533eee604e849583b62810680cc971c19dfe985cf5ba2e583", "sidecar": "84322879f99a387e6bc354ff8ab5d8dd9097cb9c72a20f687b942db0c2a717e4", "alt": "(a) A positive point charge at the centre of two dashed circles, the cross-sections of two spheres of radii r and 2r. Field arrows point out along the normal; on the larger sphere they are a quarter as long. (b) A graph against r: the field falls as one over r squared, the area grows as r squared, and their product, the flux, is a flat line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="120.99pt" viewBox="0 0 378.1 120.99">
 <!-- figure m2-05-modes-n10 from figs/M2/m2-05-modes-n10.py, function modes_n10; fig:chn-modes-n10 -->
-<metadata id="m3-figure">{"name": "m2-05-modes-n10", "source": "figs/M2/m2-05-modes-n10.py", "function": "modes_n10", "labels": ["fig:chn-modes-n10"], "sha256": "25f64333aca04e0e3e527f6b7e83ec0daf016f38e40688cfccb7ee3ef9f014ca", "alt": "Four panels, modes 1, 2, 5 and 10 of a chain of ten masses between two walls, each with ten dots and a thin sine curve through them. Mode 1 is one arch, mode 2 one arch up and one down, mode 5 five half waves. In mode 10 the thin curve has ten half waves and crosses the axis between every two dots, and the dots lie alternately on a dashed arch above and its mirror below, the shape of mode 1."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-modes-n10", "source": "figs/M2/m2-05-modes-n10.py", "function": "modes_n10", "labels": ["fig:chn-modes-n10"], "sha256": "8b298b5cd1f61238da1d0da5bff4c6ff8a98e8b6c129c54bc917cc78de534c9f", "alt": "Four panels, modes 1, 2, 5 and 10 of a chain of ten masses between two walls, each with ten dots and a thin sine curve through them. Mode 1 is one arch, mode 2 one arch up and one down, mode 5 five half waves. In mode 10 the thin curve has ten half waves and crosses the axis between every two dots, and the dots lie alternately on a dashed arch above and its mirror below, the shape of mode 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

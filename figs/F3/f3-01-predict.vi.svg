@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.98pt" height="71.44pt" viewBox="0 0 378.98 71.44">
 <!-- figure f3-01-predict from figs/F3/f3-01-predict.py, function predict; fig:vec-predict -->
-<metadata id="m3-figure">{"name": "f3-01-predict", "source": "figs/F3/f3-01-predict.py", "function": "predict", "labels": ["fig:vec-predict"], "sha256": "f84544958785a240dff126db092352c4d6341e37485ca6f429fb973fafb22816", "alt": "Four small drawings of a ring with two arrows of 30 N each. In the first the two arrows point the same way, to the right. In the second they are at a right angle. In the third they are at 120 degrees. In the fourth they point in opposite directions."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-predict", "source": "figs/F3/f3-01-predict.py", "function": "predict", "labels": ["fig:vec-predict"], "sha256": "0f6ab58275e27df1f1a4e1e53631fd79f73a89e9ba0e9a6ff0f547eda3a33bfc", "sidecar": "2e116bc75c4dec432c65700e27735e45f302e6e98b00787534c66fb7571918a5", "alt": "Four small drawings of a ring with two arrows of 30 N each. In the first the two arrows point the same way, to the right. In the second they are at a right angle. In the third they are at 120 degrees. In the fourth they point in opposite directions."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

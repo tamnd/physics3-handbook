@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="102.92pt" height="168.54pt" viewBox="0 0 102.92 168.54">
 <!-- figure e1-01-exr-pith from figs/E1/e1-01-exr-pith.py, function exr_pith; fig:chg-exr-pith -->
-<metadata id="m3-figure">{"name": "e1-01-exr-pith", "source": "figs/E1/e1-01-exr-pith.py", "function": "exr_pith", "labels": ["fig:chg-exr-pith"], "sha256": "ce150e64355f845b4c86e3c5be36253d84e6f39b70980d157143037bab0a00f6", "alt": "Two small balls hang from one point on threads of length 0.30 m. Each thread makes an angle of 10 degrees with the vertical."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-exr-pith", "source": "figs/E1/e1-01-exr-pith.py", "function": "exr_pith", "labels": ["fig:chg-exr-pith"], "sha256": "ce150e64355f845b4c86e3c5be36253d84e6f39b70980d157143037bab0a00f6", "sidecar": "96ff16a2e16735cb164d8db091d1a558722e037c3badff4b4308aec24dd71122", "alt": "Two small balls hang from one point on threads of length 0.30 m. Each thread makes an angle of 10 degrees with the vertical."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

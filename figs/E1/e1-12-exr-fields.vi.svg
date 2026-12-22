@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.77pt" height="126.62pt" viewBox="0 0 372.77 126.62">
 <!-- figure e1-12-exr-fields from figs/E1/e1-12-exr-fields.py, function exr_fields; fig:mxw-exr-fields -->
-<metadata id="m3-figure">{"name": "e1-12-exr-fields", "source": "figs/E1/e1-12-exr-fields.py", "function": "exr_fields", "labels": ["fig:mxw-exr-fields"], "sha256": "9fdaea08e81a4e9650ef9b24cdf7f69c21021245f04ec2f8616005b3ba728dd3", "alt": "Three panels of arrows on a square grid. (a) The field x, minus y: arrows come in along the y axis and go out along the x axis, like a saddle. (b) The field minus y, x: arrows go round the origin anticlockwise. (c) The field x, y: arrows point straight out from the origin. In each panel the arrows grow with the distance from the origin."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-exr-fields", "source": "figs/E1/e1-12-exr-fields.py", "function": "exr_fields", "labels": ["fig:mxw-exr-fields"], "sha256": "9fdaea08e81a4e9650ef9b24cdf7f69c21021245f04ec2f8616005b3ba728dd3", "sidecar": "f954996b4df3b3dc41d1a5f8893922a479f65ac3004976de959715f731f00dfe", "alt": "Three panels of arrows on a square grid. (a) The field x, minus y: arrows come in along the y axis and go out along the x axis, like a saddle. (b) The field minus y, x: arrows go round the origin anticlockwise. (c) The field x, y: arrows point straight out from the origin. In each panel the arrows grow with the distance from the origin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

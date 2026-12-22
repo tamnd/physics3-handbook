@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.89pt" height="115.27pt" viewBox="0 0 296.89 115.27">
 <!-- figure e1-09-shells from figs/E1/e1-09-shells.py, function shells; fig:mmt-shells -->
-<metadata id="m3-figure">{"name": "e1-09-shells", "source": "figs/E1/e1-09-shells.py", "function": "shells", "labels": ["fig:mmt-shells"], "sha256": "55279918f7d7dfce20137895e5d504e7a9e4c697904e64fd59681b2e49dfa29a", "alt": "Three rows of boxes, one row for each atom, with an arrow for each electron. Helium has one box with one up and one down arrow, so its moment is zero. Sodium has one box with one up arrow, so its moment is about one Bohr magneton. Iron has five boxes: one with an up and a down arrow, and four with one up arrow each, so it has four unpaired electrons."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-shells", "source": "figs/E1/e1-09-shells.py", "function": "shells", "labels": ["fig:mmt-shells"], "sha256": "55279918f7d7dfce20137895e5d504e7a9e4c697904e64fd59681b2e49dfa29a", "sidecar": "cc2dfce0f9c41cd283ea9b97ea7689545c2e8074aa37c9ae3020749a817703bb", "alt": "Three rows of boxes, one row for each atom, with an arrow for each electron. Helium has one box with one up and one down arrow, so its moment is zero. Sodium has one box with one up arrow, so its moment is about one Bohr magneton. Iron has five boxes: one with an up and a down arrow, and four with one up arrow each, so it has four unpaired electrons."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

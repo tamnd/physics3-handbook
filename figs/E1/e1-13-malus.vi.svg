@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.99pt" height="128.44pt" viewBox="0 0 233.99 128.44">
 <!-- figure e1-13-malus from figs/E1/e1-13-malus.py, function malus; fig:emw-malus -->
-<metadata id="m3-figure">{"name": "e1-13-malus", "source": "figs/E1/e1-13-malus.py", "function": "malus", "labels": ["fig:emw-malus"], "sha256": "cea5c85b6c159e2349d78cca2f7844d67d4139344f6d61211fe2cbaa1b9598f4", "alt": "A graph of the intensity ratio I over I 0 against the angle theta from 0 to 180 degrees. The curve cos squared theta starts at 1, falls to 0 at 90 degrees and rises to 1 again at 180 degrees. Dots mark the curve every 15 degrees. A dashed horizontal line marks the value one half."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-malus", "source": "figs/E1/e1-13-malus.py", "function": "malus", "labels": ["fig:emw-malus"], "sha256": "cea5c85b6c159e2349d78cca2f7844d67d4139344f6d61211fe2cbaa1b9598f4", "sidecar": "f55afed190d9cd17a1ea4f32f6c7a9939e821fd25a9e484fe53647b76380a518", "alt": "A graph of the intensity ratio I over I 0 against the angle theta from 0 to 180 degrees. The curve cos squared theta starts at 1, falls to 0 at 90 degrees and rises to 1 again at 180 degrees. Dots mark the curve every 15 degrees. A dashed horizontal line marks the value one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

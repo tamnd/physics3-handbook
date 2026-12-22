@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.11pt" height="172.59pt" viewBox="0 0 308.11 172.59">
 <!-- figure b1-01-rk4-slopes from figs/B1/b1-01-rk4-slopes.py, function rk4_slopes; fig:kck-rk4-slopes -->
-<metadata id="m3-figure">{"name": "b1-01-rk4-slopes", "source": "figs/B1/b1-01-rk4-slopes.py", "function": "rk4_slopes", "labels": ["fig:kck-rk4-slopes"], "sha256": "ccbecce4572f9fc52ae4969c48619ba91cf035842ded6413c73dd8b44125f3e5", "alt": "A graph of the speed in metres per second, from 21 to 25.5, against the time in seconds, from 0 to 0.5. A curve falls from 25 at time 0 to about 21.4 at 0.5. Four short straight lines show the slopes: a1 at the start on the curve, a2 and a3 at the middle of the step, a2 lower than a3, and a4 at the end, a little below the curve. A dot at 0.5 seconds marks the result of the step, on the curve."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-rk4-slopes", "source": "figs/B1/b1-01-rk4-slopes.py", "function": "rk4_slopes", "labels": ["fig:kck-rk4-slopes"], "sha256": "ccbecce4572f9fc52ae4969c48619ba91cf035842ded6413c73dd8b44125f3e5", "sidecar": "3d613b9ac32c10456121e3fbbe7536419a2a39946a4db8ff66a8e9f1bdb950fd", "alt": "A graph of the speed in metres per second, from 21 to 25.5, against the time in seconds, from 0 to 0.5. A curve falls from 25 at time 0 to about 21.4 at 0.5. Four short straight lines show the slopes: a1 at the start on the curve, a2 and a3 at the middle of the step, a2 lower than a3, and a4 at the end, a little below the curve. A dot at 0.5 seconds marks the result of the step, on the curve."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

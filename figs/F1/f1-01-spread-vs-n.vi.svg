@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256.75pt" height="173.31pt" viewBox="0 0 256.75 173.31">
 <!-- figure f1-01-spread-vs-n from figs/F1/f1-01-spread-vs-n.py, function spread_vs_n; fig:fer-spread-vs-n -->
-<metadata id="m3-figure">{"name": "f1-01-spread-vs-n", "source": "figs/F1/f1-01-spread-vs-n.py", "function": "spread_vs_n", "labels": ["fig:fer-spread-vs-n"], "sha256": "7540af357e8f751daafe2af9c84d744cc85b7e8f31ac703a64dc51082e1ae7b4", "alt": "A graph with the number of factors n from 1 to 8 across and the factor of uncertainty up, on a log axis from 1 to 10 000. Two lines of dots start together at 3 for n = 1. The upper one, the worst case 3 to the n, rises in a straight line to 6561 at n = 8. The lower one, 3 to the root of n, rises slowly to about 22 at n = 8. At n = 5 the dots are marked 243 and 11.7."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-spread-vs-n", "source": "figs/F1/f1-01-spread-vs-n.py", "function": "spread_vs_n", "labels": ["fig:fer-spread-vs-n"], "sha256": "22ae6f6a04952892d03c7d3a814251448c187d14410275b1e68955cebbf5aff8", "sidecar": "9adb93b1638a25ed74bb5d492b4d20d39b6e44ff931ea6dc68ab7f60307a3316", "alt": "A graph with the number of factors n from 1 to 8 across and the factor of uncertainty up, on a log axis from 1 to 10 000. Two lines of dots start together at 3 for n = 1. The upper one, the worst case 3 to the n, rises in a straight line to 6561 at n = 8. The lower one, 3 to the root of n, rises slowly to about 22 at n = 8. At n = 5 the dots are marked 243 and 11.7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

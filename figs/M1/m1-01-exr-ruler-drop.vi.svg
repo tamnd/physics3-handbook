@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="88.21pt" height="181.74pt" viewBox="0 0 88.21 181.74">
 <!-- figure m1-01-exr-ruler-drop from figs/M1/m1-01-exr-ruler-drop.py, function rulers; fig:exr-ruler-drop -->
-<metadata id="m3-figure">{"name": "m1-01-exr-ruler-drop", "source": "figs/M1/m1-01-exr-ruler-drop.py", "function": "rulers", "labels": ["fig:exr-ruler-drop"], "sha256": "02bd7f885cca3454a298cc934c51317d8b16aca3bfff080684b87e69f94c2e63", "alt": "Two drawings of a vertical ruler. Left: the bottom end of the ruler, its zero mark, is between an open thumb and finger. Right: the ruler has fallen, and the closed fingers hold it at a mark a distance d above its bottom end. A brace shows d."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-exr-ruler-drop", "source": "figs/M1/m1-01-exr-ruler-drop.py", "function": "rulers", "labels": ["fig:exr-ruler-drop"], "sha256": "02bd7f885cca3454a298cc934c51317d8b16aca3bfff080684b87e69f94c2e63", "sidecar": "eda5f7d1771c08aa6a394ffd0864267b78830056a3a4e720f1b593dd85373ce7", "alt": "Two drawings of a vertical ruler. Left: the bottom end of the ruler, its zero mark, is between an open thumb and finger. Right: the ruler has fallen, and the closed fingers hold it at a mark a distance d above its bottom end. A brace shows d."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

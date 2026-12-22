@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.95pt" height="155.52pt" viewBox="0 0 303.95 155.52">
 <!-- figure q1-02-nichols-hull from figs/Q1/q1-02-nichols-hull.py, function nichols_hull; fig:fst-nichols-hull -->
-<metadata id="m3-figure">{"name": "q1-02-nichols-hull", "source": "figs/Q1/q1-02-nichols-hull.py", "function": "nichols_hull", "labels": ["fig:fst-nichols-hull"], "sha256": "ddb88d6ba84e0f6b698da25fe730a610b31eaeb71d7bf2bdc2b240e1cececb44", "alt": "A sketch of a torsion balance. A thin vertical fibre holds a horizontal bar with a small vane at each end, inside a closed glass vessel. A small mirror is fixed to the fibre. A beam of light from a lamp on the left falls on one vane. A second, thin beam reflects from the small mirror onto a scale on the right. The vane that the light hits moves back, and the balance turns."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-nichols-hull", "source": "figs/Q1/q1-02-nichols-hull.py", "function": "nichols_hull", "labels": ["fig:fst-nichols-hull"], "sha256": "ddb88d6ba84e0f6b698da25fe730a610b31eaeb71d7bf2bdc2b240e1cececb44", "sidecar": "5993a589d2aff9735a9e3a22762920e6f8fbf32790560bc4530a7564ed576429", "alt": "A sketch of a torsion balance. A thin vertical fibre holds a horizontal bar with a small vane at each end, inside a closed glass vessel. A small mirror is fixed to the fibre. A beam of light from a lamp on the left falls on one vane. A second, thin beam reflects from the small mirror onto a scale on the right. The vane that the light hits moves back, and the balance turns."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

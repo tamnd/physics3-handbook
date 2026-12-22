@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="95.39pt" viewBox="0 0 378.07 95.39">
 <!-- figure m2-05-modes-n3 from figs/M2/m2-05-modes-n3.py, function modes_n3; fig:chn-modes-n3 -->
-<metadata id="m3-figure">{"name": "m2-05-modes-n3", "source": "figs/M2/m2-05-modes-n3.py", "function": "modes_n3", "labels": ["fig:chn-modes-n3"], "sha256": "e54ff88735fc3bae3d7a4bf44d2d7aa565b48165d1faff01ac72f2453245b06d", "alt": "Three bar charts, one for each mode of a chain of three blocks, with a short wall mark at each end. Mode 1, at 0.765 omega 0: three bars up, the middle one 1.41 times as tall as the outer ones. Mode 2, at 1.414 omega 0: the left bar up, the middle bar zero, the right bar down. Mode 3, at 1.848 omega 0: the outer bars up and the middle bar down, 1.41 times as long."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-modes-n3", "source": "figs/M2/m2-05-modes-n3.py", "function": "modes_n3", "labels": ["fig:chn-modes-n3"], "sha256": "dc9156812513e61904cb0fded0626f83c8e4445acd6601287a28088ae9a8ace6", "sidecar": "090fb16c6ab04d4d3c9bf3fc99e44b57209266a834dae679800cd4a08083e008", "alt": "Three bar charts, one for each mode of a chain of three blocks, with a short wall mark at each end. Mode 1, at 0.765 omega 0: three bars up, the middle one 1.41 times as tall as the outer ones. Mode 2, at 1.414 omega 0: the left bar up, the middle bar zero, the right bar down. Mode 3, at 1.848 omega 0: the outer bars up and the middle bar down, 1.41 times as long."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

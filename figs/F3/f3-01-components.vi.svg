@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.24pt" height="161.44pt" viewBox="0 0 269.24 161.44">
 <!-- figure f3-01-components from figs/F3/f3-01-components.py, function comps; fig:vec-components -->
-<metadata id="m3-figure">{"name": "f3-01-components", "source": "figs/F3/f3-01-components.py", "function": "comps", "labels": ["fig:vec-components"], "sha256": "e6ad8998055a56448020692d20d3c4aed40ebb224f1b1d70804792df508dfc45", "alt": "Axes x and y. An arrow a from the origin up to the right, at the angle theta to the x axis. Along the x axis, an arrow a x from the origin to below the tip of a; from there an arrow a y straight up to the tip of a. A dashed line goes from the tip of a across to the y axis, where a y is marked. At the right, two short arrows x hat and y hat, along x and along y, are marked length 1."}</metadata>
+<metadata id="m3-figure">{"name": "f3-01-components", "source": "figs/F3/f3-01-components.py", "function": "comps", "labels": ["fig:vec-components"], "sha256": "e6ad8998055a56448020692d20d3c4aed40ebb224f1b1d70804792df508dfc45", "sidecar": "be0ed9de17dffc5dd76d2f2be1fa112e0e54120d2278c2569e85015e8b97862e", "alt": "Axes x and y. An arrow a from the origin up to the right, at the angle theta to the x axis. Along the x axis, an arrow a x from the origin to below the tip of a; from there an arrow a y straight up to the tip of a. A dashed line goes from the tip of a across to the y axis, where a y is marked. At the right, two short arrows x hat and y hat, along x and along y, are marked length 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

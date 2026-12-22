@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="380.77pt" height="118.95pt" viewBox="0 0 380.77 118.95">
 <!-- figure m1-10-beam-two-loads from figs/M1/m1-10-beam-two-loads.py, function beam_loads; fig:beam-two-loads -->
-<metadata id="m3-figure">{"name": "m1-10-beam-two-loads", "source": "figs/M1/m1-10-beam-two-loads.py", "function": "beam_loads", "labels": ["fig:beam-two-loads"], "sha256": "546671913345a6331c3e3b2302655c6a6d0a99d55a0e5311d176ecbc7d6c72cd", "alt": "(a) A long beam rests on two supports, A at its left end and B at its right end. A cart stands on it a quarter of the way from A, and a person stands two thirds of the way along. (b) The free-body diagram of the beam: arrows up at A and B, the one at A longer, and three arrows down, the weight of the beam at its middle, the long arrow of the cart and the shorter arrow of the person."}</metadata>
+<metadata id="m3-figure">{"name": "m1-10-beam-two-loads", "source": "figs/M1/m1-10-beam-two-loads.py", "function": "beam_loads", "labels": ["fig:beam-two-loads"], "sha256": "546671913345a6331c3e3b2302655c6a6d0a99d55a0e5311d176ecbc7d6c72cd", "sidecar": "f5004c854982cc58fc8856bf71c93ee7b38b10422e617792fb7f3b8735ee1c88", "alt": "(a) A long beam rests on two supports, A at its left end and B at its right end. A cart stands on it a quarter of the way from A, and a person stands two thirds of the way along. (b) The free-body diagram of the beam: arrows up at A and B, the one at A longer, and three arrows down, the weight of the beam at its middle, the long arrow of the cart and the shorter arrow of the person."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

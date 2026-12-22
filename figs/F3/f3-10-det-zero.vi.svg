@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="328.48pt" height="169.85pt" viewBox="0 0 328.48 169.85">
 <!-- figure f3-10-det-zero from figs/F3/f3-10-det-zero.py, function det_zero; fig:mtx-det-zero -->
-<metadata id="m3-figure">{"name": "f3-10-det-zero", "source": "figs/F3/f3-10-det-zero.py", "function": "det_zero", "labels": ["fig:mtx-det-zero"], "sha256": "484ec6b0ad9d79b4e9ff480d7003e5d498f53ab3a146275e2521d9144671e313", "alt": "Two panels. (a) A grey unit square at the origin, and the arrows A e1, to the point 2, 4, and A e2, to the point 1, 2, both along one line through the origin. The image of the square is a thick accent segment of the line y equals 2 x, from the origin to the point 3, 6. (b) Two parallel falling lines, 2 x plus y equals 3 and 4 x plus 2 y equals 5, that never meet."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-det-zero", "source": "figs/F3/f3-10-det-zero.py", "function": "det_zero", "labels": ["fig:mtx-det-zero"], "sha256": "484ec6b0ad9d79b4e9ff480d7003e5d498f53ab3a146275e2521d9144671e313", "sidecar": "40065732ad3a006427e5f2e5e1e1fc1603d5e878dfad3a91ded5dd24f51cb793", "alt": "Two panels. (a) A grey unit square at the origin, and the arrows A e1, to the point 2, 4, and A e2, to the point 1, 2, both along one line through the origin. The image of the square is a thick accent segment of the line y equals 2 x, from the origin to the point 3, 6. (b) Two parallel falling lines, 2 x plus y equals 3 and 4 x plus 2 y equals 5, that never meet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

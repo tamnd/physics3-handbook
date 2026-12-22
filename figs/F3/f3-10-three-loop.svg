@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.58pt" height="115.26pt" viewBox="0 0 326.58 115.26">
 <!-- figure f3-10-three-loop from figs/F3/f3-10-three-loop.py, function three_loop; fig:mtx-three-loop -->
-<metadata id="m3-figure">{"name": "f3-10-three-loop", "source": "figs/F3/f3-10-three-loop.py", "function": "three_loop", "labels": ["fig:mtx-three-loop"], "sha256": "a0cf865ef7522a34c15a5ae8241c55503192c62fae3ec830c4c99e49f6cc10ff", "alt": "A ladder of three square loops side by side. The left side has a battery of 9.0 volts with its plus terminal at the top. The top wire of the first loop has R1, the rung between the first and second loops has R a, the top wire of the second loop has R2, the rung between the second and third loops has R b, and the right side of the third loop has R3. Curved arrows in the accent colour mark the clockwise loop currents I1, I2 and I3."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-three-loop", "source": "figs/F3/f3-10-three-loop.py", "function": "three_loop", "labels": ["fig:mtx-three-loop"], "sha256": "5f1cb03edc4250a6da81f5def15e689960f6de4f4b370252d4683a51e1ea59ab", "alt": "A ladder of three square loops side by side. The left side has a battery of 9.0 volts with its plus terminal at the top. The top wire of the first loop has R1, the rung between the first and second loops has R a, the top wire of the second loop has R2, the rung between the second and third loops has R b, and the right side of the third loop has R3. Curved arrows in the accent colour mark the clockwise loop currents I1, I2 and I3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

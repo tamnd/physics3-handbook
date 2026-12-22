@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="233.24pt" height="158.7pt" viewBox="0 0 233.24 158.7">
 <!-- figure f3-10-det-volume from figs/F3/f3-10-det-volume.py, function det_volume; fig:mtx-det-volume -->
-<metadata id="m3-figure">{"name": "f3-10-det-volume", "source": "figs/F3/f3-10-det-volume.py", "function": "det_volume", "labels": ["fig:mtx-det-volume"], "sha256": "8500bef026dac31407092851f9321d9114efb30ca47e86d7b5f014543bdbbc97", "alt": "A drawing in space with the axes x, y and z. A grey dashed unit cube sits at the origin. Around it, a larger box with slanted sides in the accent colour stands on three arrows from the origin: a1 along x, 2 long; a2 in the floor, leaning toward x; and a3 up, leaning toward x and y. The box is marked with its volume, det A equals 3.6."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-det-volume", "source": "figs/F3/f3-10-det-volume.py", "function": "det_volume", "labels": ["fig:mtx-det-volume"], "sha256": "1b79fb5dac7d40b4e75d9d3ce2374910e3c71d3f745b2ba4d164516278cd7f88", "sidecar": "c8183a7534082a3928043dff29a9207aa2f6a4712682a581ee5ca0cd025293cf", "alt": "A drawing in space with the axes x, y and z. A grey dashed unit cube sits at the origin. Around it, a larger box with slanted sides in the accent colour stands on three arrows from the origin: a1 along x, 2 long; a2 in the floor, leaning toward x; and a3 up, leaning toward x and y. The box is marked with its volume, det A equals 3.6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

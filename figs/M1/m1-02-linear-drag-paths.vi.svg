@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.38pt" height="114.09pt" viewBox="0 0 342.38 114.09">
 <!-- figure m1-02-linear-drag-paths from figs/M1/m1-02-linear-drag-paths.py, function linear_paths; fig:linear-drag-paths -->
-<metadata id="m3-figure">{"name": "m1-02-linear-drag-paths", "source": "figs/M1/m1-02-linear-drag-paths.py", "function": "linear_paths", "labels": ["fig:linear-drag-paths"], "sha256": "ccda1b1f8818dcfeb762835cb8fa7414a2bda338c0985f615dd2e83ddde5c581", "alt": "A dashed parabola from the origin lands near 41 m. Three solid paths start in the same direction but land shorter, near 27 m, 20 m and 13 m, as the terminal speed drops from 40 to 10 m/s. Each bends down steeply near its end. Two vertical dotted lines mark the limits that the two shortest paths approach."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-linear-drag-paths", "source": "figs/M1/m1-02-linear-drag-paths.py", "function": "linear_paths", "labels": ["fig:linear-drag-paths"], "sha256": "ccda1b1f8818dcfeb762835cb8fa7414a2bda338c0985f615dd2e83ddde5c581", "sidecar": "17b6baed2f5f589293ae05aa13e24a5c0ed9284388f68c5aab74aed62d5d8f4d", "alt": "A dashed parabola from the origin lands near 41 m. Three solid paths start in the same direction but land shorter, near 27 m, 20 m and 13 m, as the terminal speed drops from 40 to 10 m/s. Each bends down steeply near its end. Two vertical dotted lines mark the limits that the two shortest paths approach."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

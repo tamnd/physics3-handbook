@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.9pt" height="131.86pt" viewBox="0 0 376.9 131.86">
 <!-- figure m1-08-lever-arm from figs/M1/m1-08-lever-arm.py, function lever; fig:lever-arm -->
-<metadata id="m3-figure">{"name": "m1-08-lever-arm", "source": "figs/M1/m1-08-lever-arm.py", "function": "lever", "labels": ["fig:lever-arm"], "sha256": "2f5df604018bb97f03e68d39470e1a8a2577b206f1d05da5cb9a9ed9e87a1c71", "alt": "Three copies of a bar pivoted at O, with a force F at its end P that makes the angle phi with the bar. (a) The bar is the vector r and the angle phi is marked between r and F. (b) The line of action of F is drawn dashed, and a short line from O meets it at a right angle: its length is the lever arm r perp. (c) The force is split into a part along the bar and a part F perp at right angles to the bar."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-lever-arm", "source": "figs/M1/m1-08-lever-arm.py", "function": "lever", "labels": ["fig:lever-arm"], "sha256": "97fed2fc577d97123aac1aed2cdb6c88a4ebdb5f6df7e28d50df4aa04953afe4", "alt": "Three copies of a bar pivoted at O, with a force F at its end P that makes the angle phi with the bar. (a) The bar is the vector r and the angle phi is marked between r and F. (b) The line of action of F is drawn dashed, and a short line from O meets it at a right angle: its length is the lever arm r perp. (c) The force is split into a part along the bar and a part F perp at right angles to the bar."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

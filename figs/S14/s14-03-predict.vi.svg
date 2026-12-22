@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.06pt" height="109.35pt" viewBox="0 0 320.06 109.35">
 <!-- figure s14-03-predict from figs/S14/s14-03-predict.py, function predict; fig:acc-predict -->
-<metadata id="m3-figure">{"name": "s14-03-predict", "source": "figs/S14/s14-03-predict.py", "function": "predict", "labels": ["fig:acc-predict"], "sha256": "f93251295cf4f91a3b12b30e556b0ca54041f08b34d10cd4db2cc5337c87ce1e", "alt": "A straight road seen from the side. Car A on the left faces right, with an open arrow to the right above it marked v and the word braking. Car B on the right faces left, with an open arrow to the left above it marked v and the word braking. Under the road an axis x points right, with west at the left end and east at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-predict", "source": "figs/S14/s14-03-predict.py", "function": "predict", "labels": ["fig:acc-predict"], "sha256": "f93251295cf4f91a3b12b30e556b0ca54041f08b34d10cd4db2cc5337c87ce1e", "sidecar": "9029d678d016dd1254564a63fc3b0e8b367c9532d8f58238cd2c81951074ca24", "alt": "A straight road seen from the side. Car A on the left faces right, with an open arrow to the right above it marked v and the word braking. Car B on the right faces left, with an open arrow to the left above it marked v and the word braking. Under the road an axis x points right, with west at the left end and east at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

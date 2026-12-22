@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.5pt" height="151.25pt" viewBox="0 0 373.5 151.25">
 <!-- figure m1-08-v-equals-omega-r from figs/M1/m1-08-v-equals-omega-r.py, function vor; fig:v-equals-omega-r -->
-<metadata id="m3-figure">{"name": "m1-08-v-equals-omega-r", "source": "figs/M1/m1-08-v-equals-omega-r.py", "function": "vor", "labels": ["fig:v-equals-omega-r"], "sha256": "d7ae56bb235e150fb04b98357893f44c2d45e68f526ad342ed44521a5dcd008a", "alt": "(a) A disc seen face on, turning counterclockwise about its centre. On two radii, points at a quarter, a half, three quarters and all of the radius carry velocity arrows at right angles to the radius; the arrows grow in proportion to the distance from the centre. (b) A graph of speed v against the distance r from the axis: a straight line through the origin, with the four points of one radius on it."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-v-equals-omega-r", "source": "figs/M1/m1-08-v-equals-omega-r.py", "function": "vor", "labels": ["fig:v-equals-omega-r"], "sha256": "6804d58a0d3dbffd15de110c5e71e93bd911ac424ac775c6c3346e7942fa3e79", "sidecar": "f4f184b5653347e17068b49190d0641156bd7e84077bc0882ad6dc16dd7a8e20", "alt": "(a) A disc seen face on, turning counterclockwise about its centre. On two radii, points at a quarter, a half, three quarters and all of the radius carry velocity arrows at right angles to the radius; the arrows grow in proportion to the distance from the centre. (b) A graph of speed v against the distance r from the axis: a straight line through the origin, with the four points of one radius on it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

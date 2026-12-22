@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="280.4pt" height="131.55pt" viewBox="0 0 280.4 131.55">
 <!-- figure m1-07-exr-three-ball-cradle from figs/M1/m1-07-exr-three-ball-cradle.py, function cradle; fig:exr-three-ball-cradle -->
-<metadata id="m3-figure">{"name": "m1-07-exr-three-ball-cradle", "source": "figs/M1/m1-07-exr-three-ball-cradle.py", "function": "cradle", "labels": ["fig:exr-three-ball-cradle"], "sha256": "d893f9d7a6224fafaaa80849944278962b9801fa929aa50ad9b8b44876f2477c", "alt": "A beam at the top with three strings. Three balls hang in a row with small gaps: A and B of 0.10 kilograms and a larger ball C of 0.20 kilograms on the right. Ball A moves right toward B at 2.0 metres per second."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-exr-three-ball-cradle", "source": "figs/M1/m1-07-exr-three-ball-cradle.py", "function": "cradle", "labels": ["fig:exr-three-ball-cradle"], "sha256": "e08af03aa64d2c3aef8718d00c99b70c5ce779534b4d500b6207fa4dac088698", "sidecar": "4d3dbbfeb3efa2d1039933a6c4a3ed4c7622d1eb9574f8e0947cf615a04545c4", "alt": "A beam at the top with three strings. Three balls hang in a row with small gaps: A and B of 0.10 kilograms and a larger ball C of 0.20 kilograms on the right. Ball A moves right toward B at 2.0 metres per second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

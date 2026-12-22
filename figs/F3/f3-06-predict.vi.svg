@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.07pt" height="131.62pt" viewBox="0 0 378.07 131.62">
 <!-- figure f3-06-predict from figs/F3/f3-06-predict.py, function predict; fig:dvc-predict -->
-<metadata id="m3-figure">{"name": "f3-06-predict", "source": "figs/F3/f3-06-predict.py", "function": "predict", "labels": ["fig:dvc-predict"], "sha256": "aacc5dbfebaa67061aaf35a389b8fae505ce5fcd8ef34e79c84aa12be3b4d0b3", "alt": "Three square panels of arrows. (a) Every arrow points straight up; the arrows are shorter at the left and longer at the right. (b) The arrows go round the centre counterclockwise; they are long near the centre and short far from it. (c) The arrows go round the centre counterclockwise; they are short near the centre and long far from it. In each panel a small paddle wheel sits at a point P, one metre to the right of the middle."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-predict", "source": "figs/F3/f3-06-predict.py", "function": "predict", "labels": ["fig:dvc-predict"], "sha256": "85463bed0113bee44ff6538d07340dd4b4989929791c1a8529b04cea83d3f597", "sidecar": "6993aefd5ea21819e0b73b1c79a94473821ea83e7bf03899ab31a3e4e5a54e98", "alt": "Three square panels of arrows. (a) Every arrow points straight up; the arrows are shorter at the left and longer at the right. (b) The arrows go round the centre counterclockwise; they are long near the centre and short far from it. (c) The arrows go round the centre counterclockwise; they are short near the centre and long far from it. In each panel a small paddle wheel sits at a point P, one metre to the right of the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

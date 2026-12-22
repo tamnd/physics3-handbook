@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="138.96pt" height="179.74pt" viewBox="0 0 138.96 179.74">
 <!-- figure m1-13-predict-tower-drop from figs/M1/m1-13-predict-tower-drop.py, function predict; fig:predict-tower-drop -->
-<metadata id="m3-figure">{"name": "m1-13-predict-tower-drop", "source": "figs/M1/m1-13-predict-tower-drop.py", "function": "predict", "labels": ["fig:predict-tower-drop"], "sha256": "f4a103a72793c77c9b15b53a7dacaf769133bdc15915e47b3d163d9221372727", "alt": "A tall tower on level ground, with west on the left and east on the right. A stone is let go from rest at the top. Three marks on the ground at the foot of the tower ask where it lands: a little to the west, straight below, or a little to the east."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-predict-tower-drop", "source": "figs/M1/m1-13-predict-tower-drop.py", "function": "predict", "labels": ["fig:predict-tower-drop"], "sha256": "b8d0039e7dc03dcfc89869a2bde6f0f258eff392784c4baf993b34eea2f273ea", "sidecar": "4e7e0cdd0c41752039ca5f31d3c7695d54401aeb646c53ef3b93d5ddb422398e", "alt": "A tall tower on level ground, with west on the left and east on the right. A stone is let go from rest at the top. Three marks on the ground at the foot of the tower ask where it lands: a little to the west, straight below, or a little to the east."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.04pt" height="102.85pt" viewBox="0 0 376.04 102.85">
 <!-- figure e1-06-iv-curves from figs/E1/e1-06-iv-curves.py, function iv; fig:cur-iv-curves -->
-<metadata id="m3-figure">{"name": "e1-06-iv-curves", "source": "figs/E1/e1-06-iv-curves.py", "function": "iv", "labels": ["fig:cur-iv-curves"], "sha256": "ae6bdff3dbdd86340217025de45bf50ab6ed9760ac077727adaa69c8efceec94", "alt": "Three graphs of current against voltage. The first, for a resistor of 20 ohms, is a straight line through the origin up to 0.3 amperes at 6 volts. The second, for a lamp, starts steeper than the line of the resistor and bends over, to reach 0.3 amperes at 6 volts; the line of 20 ohms is drawn dashed for comparison. The third, for a red LED, is flat at zero up to about 1.6 volts and then rises fast to 20 milliamperes at 2 volts."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-iv-curves", "source": "figs/E1/e1-06-iv-curves.py", "function": "iv", "labels": ["fig:cur-iv-curves"], "sha256": "38c5e31c365e0355ab3b09398fec1f1c70ac3b8450241b656b639a836a473c9c", "alt": "Three graphs of current against voltage. The first, for a resistor of 20 ohms, is a straight line through the origin up to 0.3 amperes at 6 volts. The second, for a lamp, starts steeper than the line of the resistor and bends over, to reach 0.3 amperes at 6 volts; the line of 20 ohms is drawn dashed for comparison. The third, for a red LED, is flat at zero up to about 1.6 volts and then rises fast to 20 milliamperes at 2 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

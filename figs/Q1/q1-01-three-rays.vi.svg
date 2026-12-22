@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="190.74pt" height="151.76pt" viewBox="0 0 190.74 151.76">
 <!-- figure q1-01-three-rays from figs/Q1/q1-01-three-rays.py, function rays; fig:cri-three-rays -->
-<metadata id="m3-figure">{"name": "q1-01-three-rays", "source": "figs/Q1/q1-01-three-rays.py", "function": "rays", "labels": ["fig:cri-three-rays"], "sha256": "9ac03dc4777c360797595fa9835a9ff362cd9e78b65d9ab0673b9710789dbd36", "alt": "A sketch of a lead block with a narrow hole and a radioactive sample at the bottom. Rays come up out of the hole into a magnetic field drawn as crosses, pointing into the page. One beam bends a little to the left, labelled alpha, positive. One beam bends strongly to the right, labelled beta, negative. One beam goes straight up, labelled gamma, no charge."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-three-rays", "source": "figs/Q1/q1-01-three-rays.py", "function": "rays", "labels": ["fig:cri-three-rays"], "sha256": "9ac03dc4777c360797595fa9835a9ff362cd9e78b65d9ab0673b9710789dbd36", "sidecar": "06551b0163ca72e6f59a5ffb7c523471fc816ae56553235171228fc3c8c67dee", "alt": "A sketch of a lead block with a narrow hole and a radioactive sample at the bottom. Rays come up out of the hole into a magnetic field drawn as crosses, pointing into the page. One beam bends a little to the left, labelled alpha, positive. One beam bends strongly to the right, labelled beta, negative. One beam goes straight up, labelled gamma, no charge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

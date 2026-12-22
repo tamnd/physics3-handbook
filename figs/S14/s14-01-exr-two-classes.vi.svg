@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="339.43pt" height="117.32pt" viewBox="0 0 339.43 117.32">
 <!-- figure s14-01-exr-two-classes from figs/S14/s14-01-exr-two-classes.py, function classes; fig:msr-exr-two-classes -->
-<metadata id="m3-figure">{"name": "s14-01-exr-two-classes", "source": "figs/S14/s14-01-exr-two-classes.py", "function": "classes", "labels": ["fig:msr-exr-two-classes"], "sha256": "cbeea52e1dbb6e055dcc674fc45da953972309707af71a641f67d3a2ba39d1a0", "alt": "Two dot plots one above the other on time axes from 2.10 to 2.55 seconds. Row A: ten dots close together from 2.41 to 2.51 seconds. Row B: ten dots spread from 2.14 to 2.45 seconds. A dashed vertical line through both rows at 2.31 seconds is marked acoustic."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-exr-two-classes", "source": "figs/S14/s14-01-exr-two-classes.py", "function": "classes", "labels": ["fig:msr-exr-two-classes"], "sha256": "cbeea52e1dbb6e055dcc674fc45da953972309707af71a641f67d3a2ba39d1a0", "sidecar": "88f830454075f6c2d5a75d8f11388318a6957cd9259e6f391d7ed3dc1cf09eac", "alt": "Two dot plots one above the other on time axes from 2.10 to 2.55 seconds. Row A: ten dots close together from 2.41 to 2.51 seconds. Row B: ten dots spread from 2.14 to 2.45 seconds. A dashed vertical line through both rows at 2.31 seconds is marked acoustic."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="208.24pt" height="156.99pt" viewBox="0 0 208.24 156.99">
 <!-- figure m1-02-exr-fire-hose from figs/M1/m1-02-exr-fire-hose.py, function hose; fig:exr-fire-hose -->
-<metadata id="m3-figure">{"name": "m1-02-exr-fire-hose", "source": "figs/M1/m1-02-exr-fire-hose.py", "function": "hose", "labels": ["fig:exr-fire-hose"], "sha256": "7d5daab547e1191759593b424183e3a68957f0493fa1265b033f060a3b478c52", "alt": "A firefighter at the left holds a nozzle 1.0 m above the ground. A wall stands 15 m to the right with an open window whose sill is 10 m up. A dashed jet of water rises from the nozzle toward the window."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-exr-fire-hose", "source": "figs/M1/m1-02-exr-fire-hose.py", "function": "hose", "labels": ["fig:exr-fire-hose"], "sha256": "7d5daab547e1191759593b424183e3a68957f0493fa1265b033f060a3b478c52", "sidecar": "471239abfe173ee33bf79c104fcd5dde8f46293d1ff7b84f184c9e2f8a1ce0f9", "alt": "A firefighter at the left holds a nozzle 1.0 m above the ground. A wall stands 15 m to the right with an open window whose sill is 10 m up. A dashed jet of water rises from the nozzle toward the window."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

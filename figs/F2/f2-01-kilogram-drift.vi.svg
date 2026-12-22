@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.81pt" height="157.35pt" viewBox="0 0 320.81 157.35">
 <!-- figure f2-01-kilogram-drift from figs/F2/f2-01-kilogram-drift.py, function kilogram_drift; fig:msr-kilogram-drift -->
-<metadata id="m3-figure">{"name": "f2-01-kilogram-drift", "source": "figs/F2/f2-01-kilogram-drift.py", "function": "kilogram_drift", "labels": ["fig:msr-kilogram-drift"], "sha256": "965dfa67cd51392fc0e1ef8c326fb2f4c3eee08dac243999d0983c236b461f19", "alt": "A sketch, not data. A plot of the mass of the copies of the kilogram minus the mass of the prototype, in micrograms, against the year, from 1880 to 2000, with ticks at the comparisons of 1889, 1946 and 1991. A dashed line at zero is the prototype. A line rises from zero in 1889 to about 50 micrograms in 1991, inside a grey band that widens from nothing in 1889 to about 25 micrograms on each side in 1991."}</metadata>
+<metadata id="m3-figure">{"name": "f2-01-kilogram-drift", "source": "figs/F2/f2-01-kilogram-drift.py", "function": "kilogram_drift", "labels": ["fig:msr-kilogram-drift"], "sha256": "965dfa67cd51392fc0e1ef8c326fb2f4c3eee08dac243999d0983c236b461f19", "sidecar": "33a67c1b361d375b4fbb9b10bb02e205e2f590b50fc72d16681c37933e2601c7", "alt": "A sketch, not data. A plot of the mass of the copies of the kilogram minus the mass of the prototype, in micrograms, against the year, from 1880 to 2000, with ticks at the comparisons of 1889, 1946 and 1991. A dashed line at zero is the prototype. A line rises from zero in 1889 to about 50 micrograms in 1991, inside a grey band that widens from nothing in 1889 to about 25 micrograms on each side in 1991."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

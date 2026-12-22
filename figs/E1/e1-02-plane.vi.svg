@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.41pt" height="154pt" viewBox="0 0 285.41 154">
 <!-- figure e1-02-plane from figs/E1/e1-02-plane.py, function plane; fig:efl-plane -->
-<metadata id="m3-figure">{"name": "e1-02-plane", "source": "figs/E1/e1-02-plane.py", "function": "plane", "labels": ["fig:efl-plane"], "sha256": "11aef7eac514f1fb3cda3e44dd405a14c5fbd6d44ace9f04b5e473049e192d02", "alt": "Two panels. In the first, a positively charged plane is seen edge on as a vertical line; evenly spaced arrows leave it at right angles to the left and to the right, all of the same length. In the second, two parallel planes, positive on the left and negative on the right, have evenly spaced arrows from the positive to the negative plane between them, twice as close as in the first panel, and no arrows outside."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-plane", "source": "figs/E1/e1-02-plane.py", "function": "plane", "labels": ["fig:efl-plane"], "sha256": "11aef7eac514f1fb3cda3e44dd405a14c5fbd6d44ace9f04b5e473049e192d02", "sidecar": "872a3667299549b8342bba74634561269deb00e39b35f9f6053c98a3b2639c9e", "alt": "Two panels. In the first, a positively charged plane is seen edge on as a vertical line; evenly spaced arrows leave it at right angles to the left and to the right, all of the same length. In the second, two parallel planes, positive on the left and negative on the right, have evenly spaced arrows from the positive to the negative plane between them, twice as close as in the first panel, and no arrows outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="165.22pt" height="154.87pt" viewBox="0 0 165.22 154.87">
 <!-- figure f3-07-exr-wire-square from figs/F3/f3-07-exr-wire-square.py, function exr_wire_square; fig:lsi-exr-wire-square -->
-<metadata id="m3-figure">{"name": "f3-07-exr-wire-square", "source": "figs/F3/f3-07-exr-wire-square.py", "function": "exr_wire_square", "labels": ["fig:lsi-exr-wire-square"], "sha256": "856ba5181e0c0876e80643ab3cbea048be582696570f6b3af73fc48d42243691", "alt": "A square loop drawn round a dot in a circle, a wire that carries a current out of the page at the centre of the square. Grey circles round the wire show the field lines. The half side d of the square is marked. Arrows on the square show the way round, anticlockwise, and arrows on the circles show the field going anticlockwise too."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-exr-wire-square", "source": "figs/F3/f3-07-exr-wire-square.py", "function": "exr_wire_square", "labels": ["fig:lsi-exr-wire-square"], "sha256": "ec1a0d26d0101ed641891975b573844e1a02a9ff6903134146bf51f480ab958d", "sidecar": "101094fbde5d6ee3e5f47fead41314a038594755edfedfb0c40463d14e008f5f", "alt": "A square loop drawn round a dot in a circle, a wire that carries a current out of the page at the centre of the square. Grey circles round the wire show the field lines. The half side d of the square is marked. Arrows on the square show the way round, anticlockwise, and arrows on the circles show the field going anticlockwise too."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

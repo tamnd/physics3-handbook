@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="249.92pt" height="162.07pt" viewBox="0 0 249.92 162.07">
 <!-- figure m1-12-conic-family from figs/M1/m1-12-conic-family.py, function conic_family; fig:conic-family -->
-<metadata id="m3-figure">{"name": "m1-12-conic-family", "source": "figs/M1/m1-12-conic-family.py", "function": "conic_family", "labels": ["fig:conic-family"], "sha256": "fd150cc23284a1ca5f8754049924facc8107ac6f0724876ae144ee539c3f26d5", "alt": "Five curves around one dot, the focus: a circle, two ellipses that reach farther and farther to the left, an open parabola, and a more open hyperbola branch. All of them pass through the two points straight above and below the focus, at the distance p."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-conic-family", "source": "figs/M1/m1-12-conic-family.py", "function": "conic_family", "labels": ["fig:conic-family"], "sha256": "fd150cc23284a1ca5f8754049924facc8107ac6f0724876ae144ee539c3f26d5", "sidecar": "1a3157007481ef56225ad7e9e807065ccffa6d2aa8b15b361153358b2d812080", "alt": "Five curves around one dot, the focus: a circle, two ellipses that reach farther and farther to the left, an open parabola, and a more open hyperbola branch. All of them pass through the two points straight above and below the focus, at the distance p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

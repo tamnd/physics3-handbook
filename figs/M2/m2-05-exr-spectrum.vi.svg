@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="238.99pt" height="164.54pt" viewBox="0 0 238.99 164.54">
 <!-- figure m2-05-exr-spectrum from figs/M2/m2-05-exr-spectrum.py, function exr_spectrum; fig:chn-exr-spectrum -->
-<metadata id="m3-figure">{"name": "m2-05-exr-spectrum", "source": "figs/M2/m2-05-exr-spectrum.py", "function": "exr_spectrum", "labels": ["fig:chn-exr-spectrum"], "sha256": "0364af761365dfec7e6286e07f9265d285635338ec326201a0b717d940863219", "alt": "A graph of the frequency in hertz, from 0 to 25, against the mode number from 1 to 6. Six points with short error bars: 4.6, 8.9, 12.7, 16.2, 18.4 and 20.1 hertz. They rise in nearly equal steps at first, and the steps get smaller toward mode 6."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-exr-spectrum", "source": "figs/M2/m2-05-exr-spectrum.py", "function": "exr_spectrum", "labels": ["fig:chn-exr-spectrum"], "sha256": "0364af761365dfec7e6286e07f9265d285635338ec326201a0b717d940863219", "sidecar": "f3e0ffa8bcd39d9535712427b17fad88bd96cc1e287d50eefb0db2f3906c74a1", "alt": "A graph of the frequency in hertz, from 0 to 25, against the mode number from 1 to 6. Six points with short error bars: 4.6, 8.9, 12.7, 16.2, 18.4 and 20.1 hertz. They rise in nearly equal steps at first, and the steps get smaller toward mode 6."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

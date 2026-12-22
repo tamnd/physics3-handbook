@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="162.1pt" height="162.07pt" viewBox="0 0 162.1 162.07">
 <!-- figure f3-09-exr-coax from figs/F3/f3-09-exr-coax.py, function exr_coax; fig:crv-exr-coax -->
-<metadata id="m3-figure">{"name": "f3-09-exr-coax", "source": "figs/F3/f3-09-exr-coax.py", "function": "exr_coax", "labels": ["fig:crv-exr-coax"], "sha256": "2ecdcf7b1dfb16acb1a3bdb6f97418777ed5107b9ebc984b8f94c3852aec359a", "alt": "The round cross-section of a cable. A small shaded disc at the centre, the inner wire at 10 volts, is surrounded by a wide gap and then a shaded ring, the outer conductor at 0 volts. Twelve straight arrows cross the gap from the wire to the ring, pointing outward. Two segments from the centre mark the radii a and b."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-exr-coax", "source": "figs/F3/f3-09-exr-coax.py", "function": "exr_coax", "labels": ["fig:crv-exr-coax"], "sha256": "839fb3518574119add5627f4b02cd69024ce84b712db2f06d1131906e5c7d696", "alt": "The round cross-section of a cable. A small shaded disc at the centre, the inner wire at 10 volts, is surrounded by a wide gap and then a shaded ring, the outer conductor at 0 volts. Twelve straight arrows cross the gap from the wire to the ring, pointing outward. Two segments from the centre mark the radii a and b."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

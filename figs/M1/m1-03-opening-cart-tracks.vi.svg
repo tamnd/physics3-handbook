@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.11pt" height="160.77pt" viewBox="0 0 369.11 160.77">
 <!-- figure m1-03-opening-cart-tracks from figs/M1/m1-03-first-law.py, function opening_cart_tracks; fig:opening-cart-tracks -->
-<metadata id="m3-figure">{"name": "m1-03-opening-cart-tracks", "source": "figs/M1/m1-03-first-law.py", "function": "opening_cart_tracks", "labels": ["fig:opening-cart-tracks"], "sha256": "3b510691a3e748cc1291ff51c3e36addcf2366a1f48773402bb99845df9266ed", "alt": "Speed against time for one cart after one push to 1 metre per second, on carpet, on a smooth floor and on an air track."}</metadata>
+<metadata id="m3-figure">{"name": "m1-03-opening-cart-tracks", "source": "figs/M1/m1-03-first-law.py", "function": "opening_cart_tracks", "labels": ["fig:opening-cart-tracks"], "sha256": "3b510691a3e748cc1291ff51c3e36addcf2366a1f48773402bb99845df9266ed", "sidecar": "29944a6c91848d0c0c497deb68c35e3d0d531e0eb21fbb96c8cdcd88f7018b85", "alt": "Speed against time for one cart after one push to 1 metre per second, on carpet, on a smooth floor and on an air track."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

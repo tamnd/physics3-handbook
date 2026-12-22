@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="122.3pt" viewBox="0 0 183.7 122.3">
 <!-- figure f3-07-exr-dome from figs/F3/f3-07-exr-dome.py, function exr_dome; fig:lsi-exr-dome -->
-<metadata id="m3-figure">{"name": "f3-07-exr-dome", "source": "figs/F3/f3-07-exr-dome.py", "function": "exr_dome", "labels": ["fig:lsi-exr-dome"], "sha256": "4a03e18e77191e1b04c491b32c2a5386f26a07197964fb57ac943b0088e0fd55", "alt": "A half circle on a flat base, the cut of a dome, in a field of parallel arrows that point straight up. Short arrows of the unit normal point outward from the dome at three places, and one points down from the middle of the base. The radius R is marked."}</metadata>
+<metadata id="m3-figure">{"name": "f3-07-exr-dome", "source": "figs/F3/f3-07-exr-dome.py", "function": "exr_dome", "labels": ["fig:lsi-exr-dome"], "sha256": "4a03e18e77191e1b04c491b32c2a5386f26a07197964fb57ac943b0088e0fd55", "sidecar": "122e922277fb5196a61b6394d1fd998bdc9a3efb9e0f2c5a02aaa58f25ccbc3f", "alt": "A half circle on a flat base, the cut of a dome, in a field of parallel arrows that point straight up. Short arrows of the unit normal point outward from the dome at three places, and one points down from the middle of the base. The radius R is marked."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

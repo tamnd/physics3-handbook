@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.01pt" height="178.57pt" viewBox="0 0 305.01 178.57">
 <!-- figure f3-02-alternating from figs/F3/f3-02-alternating.py, function alternating; fig:ser-alternating -->
-<metadata id="m3-figure">{"name": "f3-02-alternating", "source": "figs/F3/f3-02-alternating.py", "function": "alternating", "labels": ["fig:ser-alternating"], "sha256": "b499b00fa5f037dde0dfaeb7f79ae472fbad8dd47a18801083ea0abba54a3217", "alt": "A graph of the partial sums of the series of the logarithm of 1 + x at x = 0.5, against the number of terms from 1 to 10. The dots, joined by a thin line, zigzag: 0.5, then 0.375, then 0.417, then 0.401, and so on, above and below a horizontal line at ln 1.5 = 0.405465. A grey bar joins each dot to the line, and the bars get shorter at each step."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-alternating", "source": "figs/F3/f3-02-alternating.py", "function": "alternating", "labels": ["fig:ser-alternating"], "sha256": "b499b00fa5f037dde0dfaeb7f79ae472fbad8dd47a18801083ea0abba54a3217", "sidecar": "d927d4eb4f1218d7cf9aaf8bafe907338ddabccbc8e2de5c64b5bb7538c76f3f", "alt": "A graph of the partial sums of the series of the logarithm of 1 + x at x = 0.5, against the number of terms from 1 to 10. The dots, joined by a thin line, zigzag: 0.5, then 0.375, then 0.417, then 0.401, and so on, above and below a horizontal line at ln 1.5 = 0.405465. A grey bar joins each dot to the line, and the bars get shorter at each step."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

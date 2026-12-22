@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.06pt" height="131.87pt" viewBox="0 0 362.06 131.87">
 <!-- figure q1-02-wave-push from figs/Q1/q1-02-wave-push.py, function wave_push; fig:fst-wave-push -->
-<metadata id="m3-figure">{"name": "q1-02-wave-push", "source": "figs/Q1/q1-02-wave-push.py", "function": "wave_push", "labels": ["fig:fst-wave-push"], "sha256": "d6a704f33db714877ac1f8ff062522b176e7d2ea62a2f1e851d27344bdd2dde5", "alt": "Two panels. Left: a pulse of light, drawn as a short wave train with an arrow p, moves to the right toward a black plate; after it is absorbed, the plate moves to the right with an arrow p. Right: the same pulse moves toward a mirror; after it is reflected, the pulse moves to the left with an arrow p pointing left, and the mirror moves to the right with an arrow 2 p."}</metadata>
+<metadata id="m3-figure">{"name": "q1-02-wave-push", "source": "figs/Q1/q1-02-wave-push.py", "function": "wave_push", "labels": ["fig:fst-wave-push"], "sha256": "d6a704f33db714877ac1f8ff062522b176e7d2ea62a2f1e851d27344bdd2dde5", "sidecar": "86a35a8cbe0e695fdb416bd7265b9d04d85a3da4ca8606f2055c3e7486ae80a0", "alt": "Two panels. Left: a pulse of light, drawn as a short wave train with an arrow p, moves to the right toward a black plate; after it is absorbed, the plate moves to the right with an arrow p. Right: the same pulse moves toward a mirror; after it is reflected, the pulse moves to the left with an arrow p pointing left, and the mirror moves to the right with an arrow 2 p."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

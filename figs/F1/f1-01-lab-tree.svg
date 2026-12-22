@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="287.48pt" height="211.94pt" viewBox="0 0 287.48 211.94">
 <!-- figure f1-01-lab-tree from figs/F1/f1-01-lab-tree.py, function lab_tree; fig:fer-lab-tree -->
-<metadata id="m3-figure">{"name": "f1-01-lab-tree", "source": "figs/F1/f1-01-lab-tree.py", "function": "lab_tree", "labels": ["fig:fer-lab-tree"], "sha256": "a412b5caf93748aceaf632f30b9bfc16bf4f25ed4c372fb07f9fd8620261970b", "alt": "A tree of boxes. The top box, in the accent, reads: water of the home in a day, V = 4u = 726 L, 413 to 1276 L. Below it, two boxes read: people, 4; and water of one person, toilet / share, u = 181 L. Below the box of one person, two boxes read: water of the toilet, flushes times litres, 48 L; and share of the toilet, 0.20 to 0.35, 0.265. Below the box of the toilet, two boxes read: flushes in a day, 4 to 8, 5.66; and litres of a flush, 6 to 12 L, 8.49 L."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-lab-tree", "source": "figs/F1/f1-01-lab-tree.py", "function": "lab_tree", "labels": ["fig:fer-lab-tree"], "sha256": "3b7f5216ce64a480d7cac352d16788818b5e5b596bec2747614daf0956420679", "alt": "A tree of boxes. The top box, in the accent, reads: water of the home in a day, V = 4u = 726 L, 413 to 1276 L. Below it, two boxes read: people, 4; and water of one person, toilet / share, u = 181 L. Below the box of one person, two boxes read: water of the toilet, flushes times litres, 48 L; and share of the toilet, 0.20 to 0.35, 0.265. Below the box of the toilet, two boxes read: flushes in a day, 4 to 8, 5.66; and litres of a flush, 6 to 12 L, 8.49 L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

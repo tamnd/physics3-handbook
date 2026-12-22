@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209.1pt" height="166.41pt" viewBox="0 0 209.1 166.41">
 <!-- figure m1-02-acceleration-split from figs/M1/m1-02-acceleration-split.py, function acceleration_split; fig:acceleration-split -->
-<metadata id="m3-figure">{"name": "m1-02-acceleration-split", "source": "figs/M1/m1-02-acceleration-split.py", "function": "acceleration_split", "labels": ["fig:acceleration-split"], "sha256": "6138c2f24d81c65d616cc0711b10501bd691851fc534df30b721c802efd3134e", "alt": "A car moves on a bend that curves to the left. At the car the velocity points along the road. The acceleration arrow points forward and toward the inside of the bend; dashed lines split it into a short part along the velocity and a longer part across it, toward the centre of the bend."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-acceleration-split", "source": "figs/M1/m1-02-acceleration-split.py", "function": "acceleration_split", "labels": ["fig:acceleration-split"], "sha256": "6138c2f24d81c65d616cc0711b10501bd691851fc534df30b721c802efd3134e", "sidecar": "fec920ac4e179dda35b822c75afe3dc28a5cd909637015414556e96137f16707", "alt": "A car moves on a bend that curves to the left. At the car the velocity points along the road. The acceleration arrow points forward and toward the inside of the bend; dashed lines split it into a short part along the velocity and a longer part across it, toward the centre of the bend."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="201.62pt" height="176.47pt" viewBox="0 0 201.62 176.47">
 <!-- figure f3-06-exr-grid from figs/F3/f3-06-exr-grid.py, function grid; fig:dvc-exr-grid -->
-<metadata id="m3-figure">{"name": "f3-06-exr-grid", "source": "figs/F3/f3-06-exr-grid.py", "function": "grid", "labels": ["fig:dvc-exr-grid"], "sha256": "4aff92d321a8dbe33e77d4720ecd84d2b89f4635c194c0c0eac6bf27dceac2a7", "alt": "A town at the centre and four weather stations 50 kilometres from it, to the east, west, north and south, each with an arrow of its wind. The east station has a wind toward the north, the west station toward the south, the north station toward the west and the south station toward the east and a little north, so the winds go round the town counterclockwise and lean a little inward."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-exr-grid", "source": "figs/F3/f3-06-exr-grid.py", "function": "grid", "labels": ["fig:dvc-exr-grid"], "sha256": "4aff92d321a8dbe33e77d4720ecd84d2b89f4635c194c0c0eac6bf27dceac2a7", "sidecar": "ffcc9796deb1c2a50692f7b688378480b5813cae01ccb35232e3495e8d3f54f1", "alt": "A town at the centre and four weather stations 50 kilometres from it, to the east, west, north and south, each with an arrow of its wind. The east station has a wind toward the north, the west station toward the south, the north station toward the west and the south station toward the east and a little north, so the winds go round the town counterclockwise and lean a little inward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

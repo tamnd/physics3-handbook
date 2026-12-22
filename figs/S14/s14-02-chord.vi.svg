@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.11pt" height="185.91pt" viewBox="0 0 308.11 185.91">
 <!-- figure s14-02-chord from figs/S14/s14-02-chord.py, function chord; fig:vel-chord -->
-<metadata id="m3-figure">{"name": "s14-02-chord", "source": "figs/S14/s14-02-chord.py", "function": "chord", "labels": ["fig:vel-chord"], "sha256": "678fd0b3983b8650a9476c169ca53324340feb43b4e7a55862ec6aaf8151b932", "alt": "A graph of position x from 0 to 18 metres against time t from 0 to 6 seconds, with a light grid. A curve starts flat at the origin and bends up more and more steeply. A straight accent line, the chord, joins two points of the curve at 2 s and 5 s. Under the chord a shaded right triangle has a horizontal side marked Delta t = 3.0 s and a vertical side marked Delta x = 10.5 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-chord", "source": "figs/S14/s14-02-chord.py", "function": "chord", "labels": ["fig:vel-chord"], "sha256": "678fd0b3983b8650a9476c169ca53324340feb43b4e7a55862ec6aaf8151b932", "sidecar": "d01eb8276436869ef3a17dfe82ec460c49cec99b9b77b4fbe3d15c4bbfce5ac2", "alt": "A graph of position x from 0 to 18 metres against time t from 0 to 6 seconds, with a light grid. A curve starts flat at the origin and bends up more and more steeply. A straight accent line, the chord, joins two points of the curve at 2 s and 5 s. Under the chord a shaded right triangle has a horizontal side marked Delta t = 3.0 s and a vertical side marked Delta x = 10.5 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

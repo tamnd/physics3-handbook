@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.55pt" height="133.41pt" viewBox="0 0 329.55 133.41">
 <!-- figure m1-09-bullet-rod from figs/M1/m1-09-bullet-rod.py, function bullet; fig:bullet-rod -->
-<metadata id="m3-figure">{"name": "m1-09-bullet-rod", "source": "figs/M1/m1-09-bullet-rod.py", "function": "bullet", "labels": ["fig:bullet-rod"], "sha256": "10e82ac072531b8f62a89c19319bd155b8f4e0f825fac103c3e72e7b813a6a6f", "alt": "Two panels, a door seen from above with its hinge at O on a wall at the left. Left: the door sticks out to the right from the hinge, at right angles to the wall; a small bullet below it moves up toward it, with an arrow v, and will hit at the distance d from the hinge. Right: the door has turned up by an angle with the bullet stuck in it; a curved arrow omega shows the turn, and an arrow F h at the hinge shows the push of the hinge."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-bullet-rod", "source": "figs/M1/m1-09-bullet-rod.py", "function": "bullet", "labels": ["fig:bullet-rod"], "sha256": "093ad71186b39b420d3fe88e0d5b9e33d59a5b51e43864f303571a2a37ae2d75", "sidecar": "e4eda002ab3aaca8ba6511a97384ef1dc2cd295221c5a98159ef3b412e721f37", "alt": "Two panels, a door seen from above with its hinge at O on a wall at the left. Left: the door sticks out to the right from the hinge, at right angles to the wall; a small bullet below it moves up toward it, with an arrow v, and will hit at the distance d from the hinge. Right: the door has turned up by an angle with the bullet stuck in it; a curved arrow omega shows the turn, and an arrow F h at the hinge shows the push of the hinge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

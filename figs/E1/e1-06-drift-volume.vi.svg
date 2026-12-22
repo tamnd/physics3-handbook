@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.62pt" height="108.58pt" viewBox="0 0 262.62 108.58">
 <!-- figure e1-06-drift-volume from figs/E1/e1-06-drift-volume.py, function volume; fig:cur-drift-volume -->
-<metadata id="m3-figure">{"name": "e1-06-drift-volume", "source": "figs/E1/e1-06-drift-volume.py", "function": "volume", "labels": ["fig:cur-drift-volume"], "sha256": "e0391a3f13293d0a9a1fddb2e6ea6c65642b96b1cabd177f05ef5a125d4b16af", "alt": "A wire drawn as a cylinder seen from the side, with the cross section A at its right end S drawn as an ellipse. A shaded part of the cylinder, of length v_d dt, lies just behind S. Positive carriers inside it have short arrows to the right. A dimension line marks the length v_d dt, and a note says that the number of carriers in the shaded part is n A v_d dt."}</metadata>
+<metadata id="m3-figure">{"name": "e1-06-drift-volume", "source": "figs/E1/e1-06-drift-volume.py", "function": "volume", "labels": ["fig:cur-drift-volume"], "sha256": "e0391a3f13293d0a9a1fddb2e6ea6c65642b96b1cabd177f05ef5a125d4b16af", "sidecar": "59eee442b8e5c4525b2aeb8108121f084700f0286858318d4bbb921709372d64", "alt": "A wire drawn as a cylinder seen from the side, with the cross section A at its right end S drawn as an ellipse. A shaded part of the cylinder, of length v_d dt, lies just behind S. Positive carriers inside it have short arrows to the right. A dimension line marks the length v_d dt, and a note says that the number of carriers in the shaded part is n A v_d dt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

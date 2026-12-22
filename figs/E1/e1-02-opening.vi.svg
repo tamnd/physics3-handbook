@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="204.68pt" viewBox="0 0 378.1 204.68">
 <!-- figure e1-02-opening from figs/E1/e1-02-opening.py, function opening; fig:efl-opening -->
-<metadata id="m3-figure">{"name": "e1-02-opening", "source": "figs/E1/e1-02-opening.py", "function": "opening", "labels": ["fig:efl-opening"], "sha256": "3ef1c0686b8e60d994dd17da44e0c6c09d9b8dd4c03ae50ea491e5be1bf08253", "alt": "The field lines of a charge +2q on the left and a charge -q on the right, two units apart. Twenty-four lines leave +2q. Twelve of them curve round and end on -q; the other twelve go out of the picture. On the axis to the right of -q a point marks where the field is zero. A dashed grey curve through this point comes from +2q above and below and divides the lines that end on -q from those that go away."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-opening", "source": "figs/E1/e1-02-opening.py", "function": "opening", "labels": ["fig:efl-opening"], "sha256": "3ef1c0686b8e60d994dd17da44e0c6c09d9b8dd4c03ae50ea491e5be1bf08253", "sidecar": "c508d35af5647786b0b67904fb1d4b62df6bdbc91086eb6ad4cb8869152dc841", "alt": "The field lines of a charge +2q on the left and a charge -q on the right, two units apart. Twenty-four lines leave +2q. Twelve of them curve round and end on -q; the other twelve go out of the picture. On the axis to the right of -q a point marks where the field is zero. A dashed grey curve through this point comes from +2q above and below and divides the lines that end on -q from those that go away."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

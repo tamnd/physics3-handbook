@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.29pt" height="132.55pt" viewBox="0 0 371.29 132.55">
 <!-- figure f3-06-rankine from figs/F3/f3-06-rankine.py, function rankine; fig:dvc-rankine -->
-<metadata id="m3-figure">{"name": "f3-06-rankine", "source": "figs/F3/f3-06-rankine.py", "function": "rankine", "labels": ["fig:dvc-rankine"], "sha256": "f4b7b9c3de096216f801e506117cc0a8d94c9b88ac9c6bfc2a3594b6fd020c15", "alt": "Two graphs against the distance r from the axis, from 0 to 4 a. (a) The speed: a straight line rising from zero to Omega a at r equals a, then a curve falling as one over r, to a quarter of that at 4 a. (b) The curl: a flat line at 2 Omega from zero to a, and zero beyond a. A dotted line marks r equals a in both."}</metadata>
+<metadata id="m3-figure">{"name": "f3-06-rankine", "source": "figs/F3/f3-06-rankine.py", "function": "rankine", "labels": ["fig:dvc-rankine"], "sha256": "ec5fc1bcaa892f58aab2f5b799e1bd3238212f49af9908ab07de85c74f64346f", "sidecar": "9cabedf45db918b629256ecc8465ae76f19b2fbf6af7742290057076c770ce22", "alt": "Two graphs against the distance r from the axis, from 0 to 4 a. (a) The speed: a straight line rising from zero to Omega a at r equals a, then a curve falling as one over r, to a quarter of that at 4 a. (b) The curl: a flat line at 2 Omega from zero to a, and zero beyond a. A dotted line marks r equals a in both."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

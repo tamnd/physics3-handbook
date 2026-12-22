@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.04pt" height="149.52pt" viewBox="0 0 370.04 149.52">
 <!-- figure m1-00-newtons-cannon from figs/M1/m1-00-newtons-cannon.py, function cannon; fig:m1-newtons-cannon -->
-<metadata id="m3-figure">{"name": "m1-00-newtons-cannon", "source": "figs/M1/m1-00-newtons-cannon.py", "function": "cannon", "labels": ["fig:m1-newtons-cannon"], "sha256": "53b0773f93028a94f5910d178eeda2e1e08ead8172f8a7b951d2db3b4d8ce9ad", "alt": "A round planet with a tall mountain on top. Five paths start level from the top of the mountain and go to the right. The three slower paths curve down and hit the ground further and further around the planet. The fourth path is a circle around the planet. The fifth is an ellipse that goes out beyond the circle and comes back to the mountain."}</metadata>
+<metadata id="m3-figure">{"name": "m1-00-newtons-cannon", "source": "figs/M1/m1-00-newtons-cannon.py", "function": "cannon", "labels": ["fig:m1-newtons-cannon"], "sha256": "53b0773f93028a94f5910d178eeda2e1e08ead8172f8a7b951d2db3b4d8ce9ad", "sidecar": "459d47a2a51bc7b7f1ca12db755e7cd84f72f02eb0ee152adbc0e281c4a25c9c", "alt": "A round planet with a tall mountain on top. Five paths start level from the top of the mountain and go to the right. The three slower paths curve down and hit the ground further and further around the planet. The fourth path is a circle around the planet. The fifth is an ellipse that goes out beyond the circle and comes back to the mountain."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

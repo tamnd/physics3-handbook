@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234.1pt" height="132.64pt" viewBox="0 0 234.1 132.64">
 <!-- figure e1-07-predict from figs/E1/e1-07-predict.py, function predict; fig:mag-predict -->
-<metadata id="m3-figure">{"name": "e1-07-predict", "source": "figs/E1/e1-07-predict.py", "function": "predict", "labels": ["fig:mag-predict"], "sha256": "4aacb0aab5228a5548850f143b791dd91f69c10f0ebee9cd80e7222b5ec113c9", "alt": "A region of crosses, a magnetic field into the page, fills the right part of the drawing. A proton on the left moves to the right toward the edge of the region, with the velocity v. Below it, a dashed arrow twice as long is labelled 2v: a second proton with twice the speed. The entry point is marked P."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-predict", "source": "figs/E1/e1-07-predict.py", "function": "predict", "labels": ["fig:mag-predict"], "sha256": "4aacb0aab5228a5548850f143b791dd91f69c10f0ebee9cd80e7222b5ec113c9", "sidecar": "4ba45f65504c8206b05d0f6b9c9ff5efde3eb37bba44563469d408b081a0dcbc", "alt": "A region of crosses, a magnetic field into the page, fills the right part of the drawing. A proton on the left moves to the right toward the edge of the region, with the velocity v. Below it, a dashed arrow twice as long is labelled 2v: a second proton with twice the speed. The entry point is marked P."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

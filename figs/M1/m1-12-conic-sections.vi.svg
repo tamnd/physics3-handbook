@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.27pt" height="101.06pt" viewBox="0 0 363.27 101.06">
 <!-- figure m1-12-conic-sections from figs/M1/m1-12-conic-sections.py, function conic_sections; fig:conic-sections -->
-<metadata id="m3-figure">{"name": "m1-12-conic-sections", "source": "figs/M1/m1-12-conic-sections.py", "function": "conic_sections", "labels": ["fig:conic-sections"], "sha256": "04ce1510c5b1b32af1b071f86e8353354c7a3ba47a878c27de648150ad92220e", "alt": "Four drawings of the same double cone, two cones joined tip to tip. In each a plane cuts the cone. A flat plane gives a circle, a tilted plane gives an ellipse, a plane as steep as the side of the cone gives a parabola, and an upright plane gives a hyperbola with one part on the upper cone and one on the lower cone."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-conic-sections", "source": "figs/M1/m1-12-conic-sections.py", "function": "conic_sections", "labels": ["fig:conic-sections"], "sha256": "04ce1510c5b1b32af1b071f86e8353354c7a3ba47a878c27de648150ad92220e", "sidecar": "b5a161628dee6ae0ed5f2fc3adb2bdcca2311b5ca512c16461798a6a9d7e5947", "alt": "Four drawings of the same double cone, two cones joined tip to tip. In each a plane cuts the cone. A flat plane gives a circle, a tilted plane gives an ellipse, a plane as steep as the side of the cone gives a parabola, and an upright plane gives a hyperbola with one part on the upper cone and one on the lower cone."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

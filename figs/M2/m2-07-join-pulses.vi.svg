@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.04pt" height="171.69pt" viewBox="0 0 374.04 171.69">
 <!-- figure m2-07-join-pulses from figs/M2/m2-07-join-pulses.py, function join_pulses; fig:trw-join-pulses -->
-<metadata id="m3-figure">{"name": "m2-07-join-pulses", "source": "figs/M2/m2-07-join-pulses.py", "function": "join_pulses", "labels": ["fig:trw-join-pulses"], "sha256": "eeccac3494a5a6e208e0ae427c0eceec4003f7cc3c72c36bbee683ac6c78f589", "alt": "Two rows. Top, before: a light string on the left and a heavier string on the right meet at a knot. An upward pulse of height 1 on the light string moves right toward the knot. Bottom, after: on the light string a pulse upside down, a third as high, moves left; on the heavy string a pulse two thirds as high and half as wide moves right."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-join-pulses", "source": "figs/M2/m2-07-join-pulses.py", "function": "join_pulses", "labels": ["fig:trw-join-pulses"], "sha256": "eeccac3494a5a6e208e0ae427c0eceec4003f7cc3c72c36bbee683ac6c78f589", "sidecar": "8dc179c7cd5581deb7a9b3f1286b830020c502989a96245c71d7941f01ece25a", "alt": "Two rows. Top, before: a light string on the left and a heavier string on the right meet at a knot. An upward pulse of height 1 on the light string moves right toward the knot. Bottom, after: on the light string a pulse upside down, a third as high, moves left; on the heavy string a pulse two thirds as high and half as wide moves right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

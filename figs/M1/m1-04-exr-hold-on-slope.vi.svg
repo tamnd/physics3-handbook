@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.17pt" height="111.65pt" viewBox="0 0 183.17 111.65">
 <!-- figure m1-04-exr-hold-on-slope from figs/M1/m1-04-exr-hold-on-slope.py, function hold; fig:exr-hold-on-slope -->
-<metadata id="m3-figure">{"name": "m1-04-exr-hold-on-slope", "source": "figs/M1/m1-04-exr-hold-on-slope.py", "function": "hold", "labels": ["fig:exr-hold-on-slope"], "sha256": "edf2a22ce6c6d993c6bd58a1ab2c5809df8f3c1a26b43b3f79a41810d949f77d", "alt": "A block on a rough slope that rises at 35 degrees to the right. An arrow labelled F pushes the block up the slope, parallel to the slope, from its lower side."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-exr-hold-on-slope", "source": "figs/M1/m1-04-exr-hold-on-slope.py", "function": "hold", "labels": ["fig:exr-hold-on-slope"], "sha256": "edf2a22ce6c6d993c6bd58a1ab2c5809df8f3c1a26b43b3f79a41810d949f77d", "sidecar": "b8d10b194ed8c9cdc21c63450c5bb86a4be58d5428c90c653786979403ccea93", "alt": "A block on a rough slope that rises at 35 degrees to the right. An arrow labelled F pushes the block up the slope, parallel to the slope, from its lower side."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

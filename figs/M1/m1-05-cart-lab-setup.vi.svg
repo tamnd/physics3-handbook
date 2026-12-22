@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="331.32pt" height="179.17pt" viewBox="0 0 331.32 179.17">
 <!-- figure m1-05-cart-lab-setup from figs/M1/m1-05-cart-lab-setup.py, function setup; fig:cart-lab-setup -->
-<metadata id="m3-figure">{"name": "m1-05-cart-lab-setup", "source": "figs/M1/m1-05-cart-lab-setup.py", "function": "setup", "labels": ["fig:cart-lab-setup"], "sha256": "79697ce8bf77d71c77e638aec7f2140011f39c5e2097f7d53d6afbc712b0de27", "alt": "A side view of the lab. A phone on a stand looks straight down on a metre rule that lies on the floor. Car A rolls to the right toward car B, which stands still. Clay on the front of the cars makes them stick, and a mark of tape on each car gives the program a point to follow."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-cart-lab-setup", "source": "figs/M1/m1-05-cart-lab-setup.py", "function": "setup", "labels": ["fig:cart-lab-setup"], "sha256": "79697ce8bf77d71c77e638aec7f2140011f39c5e2097f7d53d6afbc712b0de27", "sidecar": "8853a0e396b17d136d08785ff2f00a80ea403f42153598bab8860d2336d84cec", "alt": "A side view of the lab. A phone on a stand looks straight down on a metre rule that lies on the floor. Car A rolls to the right toward car B, which stands still. Clay on the front of the cars makes them stick, and a mark of tape on each car gives the program a point to follow."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

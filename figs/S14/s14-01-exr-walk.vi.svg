@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="336.91pt" height="164.38pt" viewBox="0 0 336.91 164.38">
 <!-- figure s14-01-exr-walk from figs/S14/s14-01-exr-walk.py, function walk; fig:msr-exr-walk -->
-<metadata id="m3-figure">{"name": "s14-01-exr-walk", "source": "figs/S14/s14-01-exr-walk.py", "function": "walk", "labels": ["fig:msr-exr-walk"], "sha256": "5af8a0502048a480dc0824eb87400196746727fb408505b73390efc3ec3f8d04", "alt": "A graph of position x from 0 to 14 metres against time t from 0 to 9 seconds, with a light grid. Five points with error bars at 0, 2, 4, 6 and 8 seconds rise from about 0 to about 12 metres."}</metadata>
+<metadata id="m3-figure">{"name": "s14-01-exr-walk", "source": "figs/S14/s14-01-exr-walk.py", "function": "walk", "labels": ["fig:msr-exr-walk"], "sha256": "5af8a0502048a480dc0824eb87400196746727fb408505b73390efc3ec3f8d04", "sidecar": "093f10fe19e353298bbf57239a9a5c4ebe69fc07b2d23ea0c0138493ac662cf6", "alt": "A graph of position x from 0 to 14 metres against time t from 0 to 9 seconds, with a light grid. Five points with error bars at 0, 2, 4, 6 and 8 seconds rise from about 0 to about 12 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

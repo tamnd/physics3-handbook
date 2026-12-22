@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="176.16pt" height="176.16pt" viewBox="0 0 176.16 176.16">
 <!-- figure f3-09-exr-earth-cell from figs/F3/f3-09-exr-earth-cell.py, function exr_earth_cell; fig:crv-exr-earth-cell -->
-<metadata id="m3-figure">{"name": "f3-09-exr-earth-cell", "source": "figs/F3/f3-09-exr-earth-cell.py", "function": "exr_earth_cell", "labels": ["fig:crv-exr-earth-cell"], "sha256": "2bbe442cb2f16e92f3ac0787dcf6520cf2de9ca9105a69e044267ad5c9c767a5", "alt": "A globe with lines of latitude and longitude every 30 degrees. Two shaded cells sit on the same pair of meridians: one on the equator and one far to the north. Both span the same angles, but the northern cell is much narrower east to west. Its side along the meridian is labelled R d theta, and its side along the circle of latitude is labelled R sin theta d phi."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-exr-earth-cell", "source": "figs/F3/f3-09-exr-earth-cell.py", "function": "exr_earth_cell", "labels": ["fig:crv-exr-earth-cell"], "sha256": "a657fe0da5dc8676dbdfb3b94db7ec2f38d0a2fe289c96544053df5ff3449159", "alt": "A globe with lines of latitude and longitude every 30 degrees. Two shaded cells sit on the same pair of meridians: one on the equator and one far to the north. Both span the same angles, but the northern cell is much narrower east to west. Its side along the meridian is labelled R d theta, and its side along the circle of latitude is labelled R sin theta d phi."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

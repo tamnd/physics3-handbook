@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="139.87pt" height="139.87pt" viewBox="0 0 139.87 139.87">
 <!-- figure e1-08-exr-square-loop from figs/E1/e1-08-exr-square-loop.py, function squareloop; fig:bsv-exr-square-loop -->
-<metadata id="m3-figure">{"name": "e1-08-exr-square-loop", "source": "figs/E1/e1-08-exr-square-loop.py", "function": "squareloop", "labels": ["fig:bsv-exr-square-loop"], "sha256": "38f1227f1f463cd3e1505f3f4233064ba47fc15ac225c78ca812917b34322667", "alt": "A square loop of wire with an arrow for the current I counterclockwise. A dashed circle just fits inside the square and touches the middle of each side; a second dashed circle passes through the four corners. The centre O is marked, and the side is marked a."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-exr-square-loop", "source": "figs/E1/e1-08-exr-square-loop.py", "function": "squareloop", "labels": ["fig:bsv-exr-square-loop"], "sha256": "38f1227f1f463cd3e1505f3f4233064ba47fc15ac225c78ca812917b34322667", "sidecar": "756756d38632ff564d6621961eaa5a22468ba3f5b28bd2b09542aa112eed337f", "alt": "A square loop of wire with an arrow for the current I counterclockwise. A dashed circle just fits inside the square and touches the middle of each side; a second dashed circle passes through the four corners. The centre O is marked, and the side is marked a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

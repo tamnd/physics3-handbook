@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.44pt" height="152.59pt" viewBox="0 0 237.44 152.59">
 <!-- figure b1-01-exr-simpson from figs/B1/b1-01-exr-simpson.py, function simpson; fig:kck-exr-simpson -->
-<metadata id="m3-figure">{"name": "b1-01-exr-simpson", "source": "figs/B1/b1-01-exr-simpson.py", "function": "simpson", "labels": ["fig:kck-exr-simpson"], "sha256": "83685d2c3d5070ef17c93dededea5b0de4859ff2ae66106c123e75f34027195c", "alt": "A graph of a slope f against the time t over one step, with the ticks t0, t0 plus h over 2, and t0 plus h. A solid curve starts at a middle height, rises a little, falls a little after the middle, and ends higher than it started. Three dots mark its values at the start, the middle and the end. A dashed parabola passes through the three dots; it lies below the curve in the first half of the step and above it in the second half."}</metadata>
+<metadata id="m3-figure">{"name": "b1-01-exr-simpson", "source": "figs/B1/b1-01-exr-simpson.py", "function": "simpson", "labels": ["fig:kck-exr-simpson"], "sha256": "83685d2c3d5070ef17c93dededea5b0de4859ff2ae66106c123e75f34027195c", "sidecar": "48322cb7dace2b9076230236d691cb5bc87a8b701fb6409722e0bdfba4efaafc", "alt": "A graph of a slope f against the time t over one step, with the ticks t0, t0 plus h over 2, and t0 plus h. A solid curve starts at a middle height, rises a little, falls a little after the middle, and ends higher than it started. Three dots mark its values at the start, the middle and the end. A dashed parabola passes through the three dots; it lies below the curve in the first half of the step and above it in the second half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

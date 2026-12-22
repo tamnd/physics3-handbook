@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.97pt" height="125.21pt" viewBox="0 0 326.97 125.21">
 <!-- figure s14-03-equation-chart from figs/S14/s14-03-equation-chart.py, function chart; fig:acc-equation-chart -->
-<metadata id="m3-figure">{"name": "s14-03-equation-chart", "source": "figs/S14/s14-03-equation-chart.py", "function": "chart", "labels": ["fig:acc-equation-chart"], "sha256": "9fe7e061ecd34ac4de549eee3f21645b0bc7b8e50e77e41f46fe5b90ce003d7d", "alt": "A chart with four rows and five columns. The columns are headed v0, v, a, t and Δx. The rows are the equations v = v0 + at, Δx = (v0 + v) t / 2, Δx = v0 t + a t² / 2 and v² = v0² + 2a Δx, written at the left. Each row has four dots and one empty cell: the first row has no dot under Δx, the second none under a, the third none under v and the fourth none under t."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-equation-chart", "source": "figs/S14/s14-03-equation-chart.py", "function": "chart", "labels": ["fig:acc-equation-chart"], "sha256": "9fe7e061ecd34ac4de549eee3f21645b0bc7b8e50e77e41f46fe5b90ce003d7d", "sidecar": "17afbf3a98d79f6aa6e9f5f43b2150007ef7196eb951303cdf2ddc515e0a8ffb", "alt": "A chart with four rows and five columns. The columns are headed v0, v, a, t and Δx. The rows are the equations v = v0 + at, Δx = (v0 + v) t / 2, Δx = v0 t + a t² / 2 and v² = v0² + 2a Δx, written at the left. Each row has four dots and one empty cell: the first row has no dot under Δx, the second none under a, the third none under v and the fourth none under t."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

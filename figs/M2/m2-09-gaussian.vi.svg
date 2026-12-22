@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.29pt" height="125.25pt" viewBox="0 0 375.29 125.25">
 <!-- figure m2-09-gaussian from figs/M2/m2-09-gaussian.py, function gaussian; fig:fou-gaussian -->
-<metadata id="m3-figure">{"name": "m2-09-gaussian", "source": "figs/M2/m2-09-gaussian.py", "function": "gaussian", "labels": ["fig:fou-gaussian"], "sha256": "ab236a9fd026c54194b8205442e3ea8d2caa030fc968d95781597910372b7e61", "alt": "(a) Two bell-shaped pulses of height 1 centred on t = 0: a narrow one with t_0 = 2 milliseconds and a wide one with t_0 = 6 milliseconds. (b) Their Fourier transforms, also bell shaped and centred on f = 0. The narrow pulse gives a low, wide bell of height 2 milliseconds that reaches past 500 hertz; the wide pulse gives a tall, narrow bell of height 6 milliseconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-gaussian", "source": "figs/M2/m2-09-gaussian.py", "function": "gaussian", "labels": ["fig:fou-gaussian"], "sha256": "ab236a9fd026c54194b8205442e3ea8d2caa030fc968d95781597910372b7e61", "sidecar": "e7d5ff5ca2928c9c86b4b3cd8b7ef56626640a7950360fc3156488878788eec4", "alt": "(a) Two bell-shaped pulses of height 1 centred on t = 0: a narrow one with t_0 = 2 milliseconds and a wide one with t_0 = 6 milliseconds. (b) Their Fourier transforms, also bell shaped and centred on f = 0. The narrow pulse gives a low, wide bell of height 2 milliseconds that reaches past 500 hertz; the wide pulse gives a tall, narrow bell of height 6 milliseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

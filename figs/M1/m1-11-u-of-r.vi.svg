@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.78pt" height="157.38pt" viewBox="0 0 279.78 157.38">
 <!-- figure m1-11-u-of-r from figs/M1/m1-11-u-of-r.py, function u_of_r; fig:u-of-r -->
-<metadata id="m3-figure">{"name": "m1-11-u-of-r", "source": "figs/M1/m1-11-u-of-r.py", "function": "u_of_r", "labels": ["fig:u-of-r"], "sha256": "2cf3496afcde2c5b45d6812a7598e7042db9dd5a8d6106763a7a437d8a74147b", "alt": "A graph of the potential energy of a body and the Earth against the distance from the centre, in Earth radii from 1 to 5, in units of m g s R. The curve starts at minus 1 at the surface and rises toward zero, slower and slower. A straight line touches the curve at the surface and rises with the slope m g s. At 2 Earth radii the line has risen by 1, twice the true rise of one half."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-u-of-r", "source": "figs/M1/m1-11-u-of-r.py", "function": "u_of_r", "labels": ["fig:u-of-r"], "sha256": "2cf3496afcde2c5b45d6812a7598e7042db9dd5a8d6106763a7a437d8a74147b", "sidecar": "696cfbe00b0cc5e0fda16695a5271516579f72ca0c9087048d749aed1196c687", "alt": "A graph of the potential energy of a body and the Earth against the distance from the centre, in Earth radii from 1 to 5, in units of m g s R. The curve starts at minus 1 at the surface and rises toward zero, slower and slower. A straight line touches the curve at the surface and rises with the slope m g s. At 2 Earth radii the line has risen by 1, twice the true rise of one half."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.73pt" height="142.93pt" viewBox="0 0 297.73 142.93">
 <!-- figure q1-01-gaussian from figs/Q1/q1-01-gaussian.py, function gaussian; fig:cri-gaussian -->
-<metadata id="m3-figure">{"name": "q1-01-gaussian", "source": "figs/Q1/q1-01-gaussian.py", "function": "gaussian", "labels": ["fig:cri-gaussian"], "sha256": "ae7501dd0e8fdb8841ef945b8b3a077d8b7fc6ac1db0b86d56cccfcc089f4c5f", "alt": "Two bell-shaped curves of the probability of a variable q against q, centred on zero. The tall narrow curve is for a stiff term and the low wide curve for a soft term. On each curve two marks show where the energy a q squared equals one half k T."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-gaussian", "source": "figs/Q1/q1-01-gaussian.py", "function": "gaussian", "labels": ["fig:cri-gaussian"], "sha256": "ae7501dd0e8fdb8841ef945b8b3a077d8b7fc6ac1db0b86d56cccfcc089f4c5f", "sidecar": "f5b0fb4ede772096f4654715bfce96712e46f066836f0680450c5c27e5bb9030", "alt": "Two bell-shaped curves of the probability of a variable q against q, centred on zero. The tall narrow curve is for a stiff term and the low wide curve for a soft term. On each curve two marks show where the energy a q squared equals one half k T."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

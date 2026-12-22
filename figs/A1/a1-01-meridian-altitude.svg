@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.02pt" height="120.42pt" viewBox="0 0 255.02 120.42">
 <!-- figure a1-01-meridian-altitude from figs/A1/a1-01-meridian-altitude.py, function meridian_altitude; fig:sky-meridian-altitude -->
-<metadata id="m3-figure">{"name": "a1-01-meridian-altitude", "source": "figs/A1/a1-01-meridian-altitude.py", "function": "meridian_altitude", "labels": ["fig:sky-meridian-altitude"], "sha256": "5e88b5535487c95e9582f925d23f9cdffab304ff3fa223ea38212fb766396425", "alt": "A half circle is the meridian above the horizon, seen from the east, with the south point S on the left, the north point N on the right and the zenith Z at the top. A dashed line from the centre O goes to the celestial equator, at 90 degrees minus phi above S. A star X is delta above the equator, at the altitude h equal to 90 degrees minus phi plus delta. The pole P is at phi above N, at right angles to the equator."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-meridian-altitude", "source": "figs/A1/a1-01-meridian-altitude.py", "function": "meridian_altitude", "labels": ["fig:sky-meridian-altitude"], "sha256": "e0e1b91ee79873a45bd1b7e60f6d755a59eae6fbd0d9f5158c2e83ca406e1b68", "alt": "A half circle is the meridian above the horizon, seen from the east, with the south point S on the left, the north point N on the right and the zenith Z at the top. A dashed line from the centre O goes to the celestial equator, at 90 degrees minus phi above S. A star X is delta above the equator, at the altitude h equal to 90 degrees minus phi plus delta. The pole P is at phi above N, at right angles to the equator."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

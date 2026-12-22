@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232.23pt" height="116.86pt" viewBox="0 0 232.23 116.86">
 <!-- figure f3-02-exr-charges from figs/F3/f3-02-exr-charges.py, function charges; fig:ser-exr-charges -->
-<metadata id="m3-figure">{"name": "f3-02-exr-charges", "source": "figs/F3/f3-02-exr-charges.py", "function": "charges", "labels": ["fig:ser-exr-charges"], "sha256": "1af9687b841d0326282e3e74b7154479f853ab6c5b684f8eead0c29968c33943", "alt": "A horizontal wire with a fixed charge Q at each end, at x = minus d and x = plus d, and the origin O marked in the middle. A bead q on the wire sits at the distance x to the right of O. Above the bead, a short arrow points to the right, the push of the far charge, and a longer arrow points to the left, the push of the near charge. Above them an arrow in the accent colour, their sum, points to the left, back to the middle."}</metadata>
+<metadata id="m3-figure">{"name": "f3-02-exr-charges", "source": "figs/F3/f3-02-exr-charges.py", "function": "charges", "labels": ["fig:ser-exr-charges"], "sha256": "1af9687b841d0326282e3e74b7154479f853ab6c5b684f8eead0c29968c33943", "sidecar": "a7b6d13cfb743cfbace6d39b961b5af1681207e489e2d1e4ecf6703e2fd060cf", "alt": "A horizontal wire with a fixed charge Q at each end, at x = minus d and x = plus d, and the origin O marked in the middle. A bead q on the wire sits at the distance x to the right of O. Above the bead, a short arrow points to the right, the push of the far charge, and a longer arrow points to the left, the push of the near charge. Above them an arrow in the accent colour, their sum, points to the left, back to the middle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

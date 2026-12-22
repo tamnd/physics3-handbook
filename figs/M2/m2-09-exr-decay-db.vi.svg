@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.93pt" height="151.42pt" viewBox="0 0 373.93 151.42">
 <!-- figure m2-09-exr-decay-db from figs/M2/m2-09-exr-decay-db.py, function exr_decay_db; fig:fou-exr-decay-db -->
-<metadata id="m3-figure">{"name": "m2-09-exr-decay-db", "source": "figs/M2/m2-09-exr-decay-db.py", "function": "exr_decay_db", "labels": ["fig:fou-exr-decay-db"], "sha256": "3850c4a1cb044e2494ac98a7b3bf6faf1bc8832464a85b8cad674d4c3b9a3f5f", "alt": "Dots of the level of a note from 0 to 3 seconds, falling along a straight line from 0 decibels at the start to minus 60 decibels at 3 seconds, with a little scatter. Two marked points on the line are at 0.5 seconds and minus 10 decibels, and at 2.5 seconds and minus 50 decibels."}</metadata>
+<metadata id="m3-figure">{"name": "m2-09-exr-decay-db", "source": "figs/M2/m2-09-exr-decay-db.py", "function": "exr_decay_db", "labels": ["fig:fou-exr-decay-db"], "sha256": "3850c4a1cb044e2494ac98a7b3bf6faf1bc8832464a85b8cad674d4c3b9a3f5f", "sidecar": "2e4d88779ffd270f61d6bd59eb074faf45905066854d454bb500d3a5e282c4b2", "alt": "Dots of the level of a note from 0 to 3 seconds, falling along a straight line from 0 decibels at the start to minus 60 decibels at 3 seconds, with a little scatter. Two marked points on the line are at 0.5 seconds and minus 10 decibels, and at 2.5 seconds and minus 50 decibels."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

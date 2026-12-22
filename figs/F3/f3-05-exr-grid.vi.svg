@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="172.61pt" height="135.43pt" viewBox="0 0 172.61 135.43">
 <!-- figure f3-05-exr-grid from figs/F3/f3-05-exr-grid.py, function grid; fig:grd-exr-grid -->
-<metadata id="m3-figure">{"name": "f3-05-exr-grid", "source": "figs/F3/f3-05-exr-grid.py", "function": "grid", "labels": ["fig:grd-exr-grid"], "sha256": "2db20a8ce50f6aed7e6f2b2d542077b4cb23509d827c1cd42840000bd2a4be4d", "alt": "A grid of nine points, three by three, seen from above with north up, 25 metres apart, each with its height in metres. The north row reads 142, 148 and 151; the middle row 130, 137 and 141; the south row 118, 125 and 131, each from west to east. The middle point, 137, is a ring, and its four neighbours, 148, 130, 141 and 125, are coloured dots. A double arrow marks the step of 25 metres, and small axes show x to the east and y to the north."}</metadata>
+<metadata id="m3-figure">{"name": "f3-05-exr-grid", "source": "figs/F3/f3-05-exr-grid.py", "function": "grid", "labels": ["fig:grd-exr-grid"], "sha256": "2db20a8ce50f6aed7e6f2b2d542077b4cb23509d827c1cd42840000bd2a4be4d", "sidecar": "3c2d0207bebd01a870da650f93563d607ef35003b0bcb6ca4eae3e8a9e7c5d37", "alt": "A grid of nine points, three by three, seen from above with north up, 25 metres apart, each with its height in metres. The north row reads 142, 148 and 151; the middle row 130, 137 and 141; the south row 118, 125 and 131, each from west to east. The middle point, 137, is a ring, and its four neighbours, 148, 130, 141 and 125, are coloured dots. A double arrow marks the step of 25 metres, and small axes show x to the east and y to the north."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

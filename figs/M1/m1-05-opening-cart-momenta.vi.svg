@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.02pt" height="243.14pt" viewBox="0 0 348.02 243.14">
 <!-- figure m1-05-opening-cart-momenta from figs/M1/m1-05-opening-cart-momenta.py, function opening; fig:opening-cart-momenta -->
-<metadata id="m3-figure">{"name": "m1-05-opening-cart-momenta", "source": "figs/M1/m1-05-opening-cart-momenta.py", "function": "opening", "labels": ["fig:opening-cart-momenta"], "sha256": "a88e8c1fb165f4915da256cd2ff61e31504f26aa690c22be1f9bac8571bb52ca", "alt": "A graph of momentum against time for two toy cars. Car A starts with 0.12 kg m/s and car B with zero. At 0.3 s they collide and stick; after that each carries about 0.06 kg m/s. The sum of the two momenta stays near 0.12 kg m/s at all times, flat within its error bars."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-opening-cart-momenta", "source": "figs/M1/m1-05-opening-cart-momenta.py", "function": "opening", "labels": ["fig:opening-cart-momenta"], "sha256": "a88e8c1fb165f4915da256cd2ff61e31504f26aa690c22be1f9bac8571bb52ca", "sidecar": "dd56c09aea2f5823d658abd9ad850fb07ba33955205d17356f32af767010ec5e", "alt": "A graph of momentum against time for two toy cars. Car A starts with 0.12 kg m/s and car B with zero. At 0.3 s they collide and stick; after that each carries about 0.06 kg m/s. The sum of the two momenta stays near 0.12 kg m/s at all times, flat within its error bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

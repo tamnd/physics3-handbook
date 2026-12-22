@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.53pt" height="185.87pt" viewBox="0 0 270.53 185.87">
 <!-- figure m2-05-above-cutoff from figs/M2/m2-05-above-cutoff.py, function above_cutoff; fig:chn-above-cutoff -->
-<metadata id="m3-figure">{"name": "m2-05-above-cutoff", "source": "figs/M2/m2-05-above-cutoff.py", "function": "above_cutoff", "labels": ["fig:chn-above-cutoff"], "sha256": "ec0e80e40eda73f68d11cfc31a06e6feac3a8732ae13e173b98ec0162c11cb11", "alt": "A graph of the amplitude on a logarithmic scale, from 10 to the minus 5 to 1, against the block number from 1 to 12. At omega 0 and at 1.8 omega 0 the points lie on a horizontal row at 1 for all twelve blocks. At 2.5 omega 0 the points fall on a straight line, by a factor 4 from each block to the next, from 0.25 at block 1 to about 6 times 10 to the minus 5 at block 7."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-above-cutoff", "source": "figs/M2/m2-05-above-cutoff.py", "function": "above_cutoff", "labels": ["fig:chn-above-cutoff"], "sha256": "ece3f3810858350add2151344c37c04741689d1c463fa1db36414208b8305b6a", "sidecar": "5e40e02e78be1929f1aae72422d618d4ca68a53c9c4ea93293d14c2ce86b8353", "alt": "A graph of the amplitude on a logarithmic scale, from 10 to the minus 5 to 1, against the block number from 1 to 12. At omega 0 and at 1.8 omega 0 the points lie on a horizontal row at 1 for all twelve blocks. At 2.5 omega 0 the points fall on a straight line, by a factor 4 from each block to the next, from 0.25 at block 1 to about 6 times 10 to the minus 5 at block 7."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

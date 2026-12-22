@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.87pt" height="173.34pt" viewBox="0 0 283.87 173.34">
 <!-- figure m2-07-rt-ratio from figs/M2/m2-07-rt-ratio.py, function rt_ratio; fig:trw-rt-ratio -->
-<metadata id="m3-figure">{"name": "m2-07-rt-ratio", "source": "figs/M2/m2-07-rt-ratio.py", "function": "rt_ratio", "labels": ["fig:trw-rt-ratio"], "sha256": "3dbca4daa8da054ef1f40957b68d7df579af5a4220020d70f90396c6cae5c2ba", "alt": "A graph of two curves against the impedance ratio Z2 over Z1 on a log scale from 0.1 to 10. The transmission coefficient falls from about 1.8 at 0.1 through 1 at a ratio of 1 to about 0.2 at 10. The reflection coefficient falls from about 0.8 at 0.1 through 0 at a ratio of 1 to about minus 0.8 at 10. Two dots at a ratio of 2 mark minus one third and two thirds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-07-rt-ratio", "source": "figs/M2/m2-07-rt-ratio.py", "function": "rt_ratio", "labels": ["fig:trw-rt-ratio"], "sha256": "3dbca4daa8da054ef1f40957b68d7df579af5a4220020d70f90396c6cae5c2ba", "sidecar": "2059da0a69fe9c89c2a4e08d3ea91cc00c1d6204f27fd73e134ac2f06d9d9c40", "alt": "A graph of two curves against the impedance ratio Z2 over Z1 on a log scale from 0.1 to 10. The transmission coefficient falls from about 1.8 at 0.1 through 1 at a ratio of 1 to about 0.2 at 10. The reflection coefficient falls from about 0.8 at 0.1 through 0 at a ratio of 1 to about minus 0.8 at 10. Two dots at a ratio of 2 mark minus one third and two thirds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

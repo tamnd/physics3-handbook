@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.12pt" height="165.56pt" viewBox="0 0 298.12 165.56">
 <!-- figure a1-01-alt-night from figs/A1/a1-01-alt-night.py, function alt_night; fig:sky-alt-night -->
-<metadata id="m3-figure">{"name": "a1-01-alt-night", "source": "figs/A1/a1-01-alt-night.py", "function": "alt_night", "labels": ["fig:sky-alt-night"], "sha256": "ac53e4dc6fb3d76d1fe6f8a06104aa8b71ea3768789f1cbaa786e5ef2b526d5d", "alt": "A graph of altitude in degrees against clock time from 18:00 on 1 January to 06:00 on 2 January 2027 in Hanoi. Polaris, a solid line, stays between 20.5 and 21.7 degrees all night. Sirius, a dashed line, rises at 18:26, climbs to 52.2 degrees at 23:58, when it crosses the meridian, and sets at 05:31. Canopus, a dotted line, rises at 19:39, climbs to 16 degrees and sets at 03:35, so it is up for 7.9 hours."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-alt-night", "source": "figs/A1/a1-01-alt-night.py", "function": "alt_night", "labels": ["fig:sky-alt-night"], "sha256": "1ff1ad7bfd01f4906f7051efc49f7702866f613a8ad1654e3d59fccfdaddecc3", "alt": "A graph of altitude in degrees against clock time from 18:00 on 1 January to 06:00 on 2 January 2027 in Hanoi. Polaris, a solid line, stays between 20.5 and 21.7 degrees all night. Sirius, a dashed line, rises at 18:26, climbs to 52.2 degrees at 23:58, when it crosses the meridian, and sets at 05:31. Canopus, a dotted line, rises at 19:39, climbs to 16 degrees and sets at 03:35, so it is up for 7.9 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

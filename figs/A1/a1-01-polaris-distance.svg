@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.58pt" height="164.54pt" viewBox="0 0 298.58 164.54">
 <!-- figure a1-01-polaris-distance from figs/A1/a1-01-polaris-distance.py, function polaris_distance; fig:sky-polaris-distance -->
-<metadata id="m3-figure">{"name": "a1-01-polaris-distance", "source": "figs/A1/a1-01-polaris-distance.py", "function": "polaris_distance", "labels": ["fig:sky-polaris-distance"], "sha256": "85ac891592b3efb901be945d4602fcdf2e09bcc7c89aaac1b701fc104b743a69", "alt": "A graph of the angle between Polaris and the north celestial pole, in degrees, against the year from 1000 to 3000. The curve falls from 6.2 degrees in 1000 to 0.62 degrees in 2027 and to its least value, 0.46 degrees, about 2100. Then it rises again, to 2.3 degrees in 2500 and 5.0 degrees in 3000."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-polaris-distance", "source": "figs/A1/a1-01-polaris-distance.py", "function": "polaris_distance", "labels": ["fig:sky-polaris-distance"], "sha256": "295ba63261b97757df4ce034f83bc3135e7011186d8d1008c051637d766d83fc", "alt": "A graph of the angle between Polaris and the north celestial pole, in degrees, against the year from 1000 to 3000. The curve falls from 6.2 degrees in 1000 to 0.62 degrees in 2027 and to its least value, 0.46 degrees, about 2100. Then it rises again, to 2.3 degrees in 2500 and 5.0 degrees in 3000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

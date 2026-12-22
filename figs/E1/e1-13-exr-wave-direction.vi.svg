@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="320.84pt" height="105.06pt" viewBox="0 0 320.84 105.06">
 <!-- figure e1-13-exr-wave-direction from figs/E1/e1-13-exr-wave-direction.py, function wave_direction; fig:emw-exr-wave-direction -->
-<metadata id="m3-figure">{"name": "e1-13-exr-wave-direction", "source": "figs/E1/e1-13-exr-wave-direction.py", "function": "wave_direction", "labels": ["fig:emw-exr-wave-direction"], "sha256": "1da8176f91c9f37d74a02b175c99f3480c83e6d2f51d03ac419453963869e547", "alt": "Three panels, each with a point. In the first, an ink arrow E points up and an accent arrow B points to the right. In the second, an ink arrow E points to the right and an accent circle with a dot shows B out of the page. In the third, an ink circle with a cross shows E into the page and an accent arrow B points up."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-exr-wave-direction", "source": "figs/E1/e1-13-exr-wave-direction.py", "function": "wave_direction", "labels": ["fig:emw-exr-wave-direction"], "sha256": "1da8176f91c9f37d74a02b175c99f3480c83e6d2f51d03ac419453963869e547", "sidecar": "3bc1931da222907fa72c185144e726689ddd1ccf6588bca010e94b83ce56f242", "alt": "Three panels, each with a point. In the first, an ink arrow E points up and an accent arrow B points to the right. In the second, an ink arrow E points to the right and an accent circle with a dot shows B out of the page. In the third, an ink circle with a cross shows E into the page and an accent arrow B points up."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

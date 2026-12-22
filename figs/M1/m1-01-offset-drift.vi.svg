@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.22pt" height="164.9pt" viewBox="0 0 299.22 164.9">
 <!-- figure m1-01-offset-drift from figs/M1/m1-01-offset-drift.py, function drift; fig:offset-drift -->
-<metadata id="m3-figure">{"name": "m1-01-offset-drift", "source": "figs/M1/m1-01-offset-drift.py", "function": "drift", "labels": ["fig:offset-drift"], "sha256": "181742a2bb4bbea6b85f71a668f6d09faf1679769c178c18c5f48bc301011d0f", "alt": "A graph of the position error in metres against time from 0 to 10 seconds. Three parabolas start at zero. For an offset of 0.01 metres per second squared the error reaches 0.5 metres at 10 seconds, for 0.05 it reaches 2.5 metres and for 0.10 it reaches 5 metres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-01-offset-drift", "source": "figs/M1/m1-01-offset-drift.py", "function": "drift", "labels": ["fig:offset-drift"], "sha256": "181742a2bb4bbea6b85f71a668f6d09faf1679769c178c18c5f48bc301011d0f", "sidecar": "bcf25108425eb2c375de032dc6868bdb211dc405cf6513f4159f9e576c0f468c", "alt": "A graph of the position error in metres against time from 0 to 10 seconds. Three parabolas start at zero. For an offset of 0.01 metres per second squared the error reaches 0.5 metres at 10 seconds, for 0.05 it reaches 2.5 metres and for 0.10 it reaches 5 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.64pt" height="235.77pt" viewBox="0 0 180.64 235.77">
 <!-- figure e1-01-right-angle from figs/E1/e1-01-right-angle.py, function right_angle; fig:chg-right-angle -->
-<metadata id="m3-figure">{"name": "e1-01-right-angle", "source": "figs/E1/e1-01-right-angle.py", "function": "right_angle", "labels": ["fig:chg-right-angle"], "sha256": "d0e0e3d2653c79fed13b7e45b3b8c9881c1e1ca56e59047b052b8f6c2aafa8dc", "alt": "Axes with q1 at the origin, q2 negative on the x axis at 0.30 m and q3 positive on the y axis at 0.40 m. On q1, F2 of 0.60 N points along plus x and F3 of 0.56 N points along minus y. Their sum F of 0.82 N points 43 degrees below the x axis, with a dashed rectangle."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-right-angle", "source": "figs/E1/e1-01-right-angle.py", "function": "right_angle", "labels": ["fig:chg-right-angle"], "sha256": "9f5346a350e140705abbf6b06794f9ab3408917af31c708c62fd6b0ebac30318", "sidecar": "223aa22346c48fb494607ba4242f8d9d32a6da633dec6af6eda6c8b3ddcd02b4", "alt": "Axes with q1 at the origin, q2 negative on the x axis at 0.30 m and q3 positive on the y axis at 0.40 m. On q1, F2 of 0.60 N points along plus x and F3 of 0.56 N points along minus y. Their sum F of 0.82 N points 43 degrees below the x axis, with a dashed rectangle."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.4pt" height="152.34pt" viewBox="0 0 268.4 152.34">
 <!-- figure q1-01-gases from figs/Q1/q1-01-gases.py, function gases; fig:cri-gases -->
-<metadata id="m3-figure">{"name": "q1-01-gases", "source": "figs/Q1/q1-01-gases.py", "function": "gases", "labels": ["fig:cri-gases"], "sha256": "f25d300cc866b29a5c65a58d0e7eec317585998efbf763a60ba9ce5a6a98ea45", "alt": "Five dots for C V over R of helium, argon, nitrogen, oxygen and chlorine at 298 K, from the JANAF tables. Horizontal dashed lines mark 3 halves, 5 halves and 7 halves. Helium and argon lie on 1.5, nitrogen at 2.50 and oxygen at 2.53, chlorine at 3.08, between the lines for 5 halves and 7 halves."}</metadata>
+<metadata id="m3-figure">{"name": "q1-01-gases", "source": "figs/Q1/q1-01-gases.py", "function": "gases", "labels": ["fig:cri-gases"], "sha256": "455568e13e41213987a39333703999ad60521a8e7244b0460c25249710442271", "alt": "Five dots for C V over R of helium, argon, nitrogen, oxygen and chlorine at 298 K, from the JANAF tables. Horizontal dashed lines mark 3 halves, 5 halves and 7 halves. Helium and argon lie on 1.5, nitrogen at 2.50 and oxygen at 2.53, chlorine at 3.08, between the lines for 5 halves and 7 halves."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

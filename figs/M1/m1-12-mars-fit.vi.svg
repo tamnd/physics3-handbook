@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.84pt" height="177.63pt" viewBox="0 0 372.84 177.63">
 <!-- figure m1-12-mars-fit from figs/M1/m1-12-mars-fit.py, function mars_fit; fig:mars-fit -->
-<metadata id="m3-figure">{"name": "m1-12-mars-fit", "source": "figs/M1/m1-12-mars-fit.py", "function": "mars_fit", "labels": ["fig:mars-fit"], "sha256": "684dc632753417b538905dcfad38e0070a0c8eee9c2a663278da32eb2741f5b9", "alt": "Two graphs. Left: one over r against the angle theta from 0 to 360 degrees. The dots of three orbits of Mars lie on one smooth wave, highest near 336 degrees, and a thin line through them is the fit. Right: what is left after the fit, in thousands of kilometres, against the year from 2019 to 2025. The dots follow smooth waves between about minus 18 and plus 19 thousand kilometres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-mars-fit", "source": "figs/M1/m1-12-mars-fit.py", "function": "mars_fit", "labels": ["fig:mars-fit"], "sha256": "9ae06fca9feb1902dff0dccf18128bc567a5a2082c5d0d0a900c745bc74eeaba", "sidecar": "53270fea1ca8bf2d9a5859a5cacb7de2a2f30ec5e72ab14f55f701a54bd56f0e", "alt": "Two graphs. Left: one over r against the angle theta from 0 to 360 degrees. The dots of three orbits of Mars lie on one smooth wave, highest near 336 degrees, and a thin line through them is the fit. Right: what is left after the fit, in thousands of kilometres, against the year from 2019 to 2025. The dots follow smooth waves between about minus 18 and plus 19 thousand kilometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

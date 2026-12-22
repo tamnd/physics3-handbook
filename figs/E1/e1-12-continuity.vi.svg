@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.5pt" height="126.75pt" viewBox="0 0 302.5 126.75">
 <!-- figure e1-12-continuity from figs/E1/e1-12-continuity.py, function continuity; fig:mxw-continuity -->
-<metadata id="m3-figure">{"name": "e1-12-continuity", "source": "figs/E1/e1-12-continuity.py", "function": "continuity", "labels": ["fig:mxw-continuity"], "sha256": "2202fc301bdf46982c5738928c7875ed7f88073f31c3f9eb87087664542b42af", "alt": "A small box in an oblique view, shaded. Short arrows of the current density enter its left face, and longer arrows leave its right face. The left face is at x and the right face at x plus dx. A label inside says the charge density falls."}</metadata>
+<metadata id="m3-figure">{"name": "e1-12-continuity", "source": "figs/E1/e1-12-continuity.py", "function": "continuity", "labels": ["fig:mxw-continuity"], "sha256": "2202fc301bdf46982c5738928c7875ed7f88073f31c3f9eb87087664542b42af", "sidecar": "caad2686ce3182182c7c41aece44e3ff300c316a311d5aa157c0e9484414aa01", "alt": "A small box in an oblique view, shaded. Short arrows of the current density enter its left face, and longer arrows leave its right face. The left face is at x and the right face at x plus dx. A label inside says the charge density falls."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

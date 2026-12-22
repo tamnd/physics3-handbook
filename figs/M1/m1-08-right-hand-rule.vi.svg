@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.61pt" height="174.27pt" viewBox="0 0 253.61 174.27">
 <!-- figure m1-08-right-hand-rule from figs/M1/m1-08-right-hand-rule.py, function rhr; fig:right-hand-rule -->
-<metadata id="m3-figure">{"name": "m1-08-right-hand-rule", "source": "figs/M1/m1-08-right-hand-rule.py", "function": "rhr", "labels": ["fig:right-hand-rule"], "sha256": "07548720b8d4f78773782c319fd98d7d3b67f31cee15933235a888b08a7f21ff", "alt": "Two discs in perspective on vertical axes. (a) The disc turns counterclockwise seen from above, and the arrow omega on the axis points up. (b) The disc turns clockwise seen from above, and omega points down. A note says: with the right hand, the fingers curl with the turn and the thumb points along omega."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-right-hand-rule", "source": "figs/M1/m1-08-right-hand-rule.py", "function": "rhr", "labels": ["fig:right-hand-rule"], "sha256": "07548720b8d4f78773782c319fd98d7d3b67f31cee15933235a888b08a7f21ff", "sidecar": "d7d3f2602d027413c33f7e53b28765479618c43e0e6a53a1cf9e4e8ba9ca6590", "alt": "Two discs in perspective on vertical axes. (a) The disc turns counterclockwise seen from above, and the arrow omega on the axis points up. (b) The disc turns clockwise seen from above, and omega points down. A note says: with the right hand, the fingers curl with the turn and the thumb points along omega."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

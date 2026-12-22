@@ -2,8 +2,8 @@
 # each with the start of the sha256 in its record and the size of its labels in print. An entry holds until
 # the program of its figure changes and the figure is drawn again: then draw the figure at the width of its
 # place (docs/figures.md of physics3-agent), and remove the line. Add no line.
-e1-05-capacitor-fringe: faa297ba0014 7.3
-e1-05-capacitor-fringe.vi: faa297ba0014 7.3
+e1-05-capacitor-fringe: 43d929fb67c1 7.3
+e1-05-capacitor-fringe.vi: 43d929fb67c1 7.3
 e1-08-element: 46a977600882 8.2
 e1-08-element.vi: 46a977600882 8.2
 e1-08-wire-compass: 7a8773e3eec1 8.5

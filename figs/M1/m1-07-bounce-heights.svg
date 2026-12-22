@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.65pt" height="149.68pt" viewBox="0 0 367.65 149.68">
 <!-- figure m1-07-bounce-heights from figs/M1/m1-07-bounce-heights.py, function heights; fig:bounce-heights -->
-<metadata id="m3-figure">{"name": "m1-07-bounce-heights", "source": "figs/M1/m1-07-bounce-heights.py", "function": "heights", "labels": ["fig:bounce-heights"], "sha256": "f02b8a33f672e32b53e49f1bf082de1e93642d3575bc236581d5f287d0fdcb02", "alt": "A graph of the height of a ball in metres against time in seconds, from 0 to 4.5 seconds. The ball falls from 1.00 metre and bounces again and again. Each arc is a parabola, lower and shorter than the one before. The first bounce heights, 0.64, 0.41 and 0.26 metres, are written above the arcs. A vertical line at 4.06 seconds marks the time T at which the bounces stop."}</metadata>
+<metadata id="m3-figure">{"name": "m1-07-bounce-heights", "source": "figs/M1/m1-07-bounce-heights.py", "function": "heights", "labels": ["fig:bounce-heights"], "sha256": "aa6532a2d0f74b963d391d24514bd578fb7f37034bd2faf202f3d9446e63efc6", "alt": "A graph of the height of a ball in metres against time in seconds, from 0 to 4.5 seconds. The ball falls from 1.00 metre and bounces again and again. Each arc is a parabola, lower and shorter than the one before. The first bounce heights, 0.64, 0.41 and 0.26 metres, are written above the arcs. A vertical line at 4.06 seconds marks the time T at which the bounces stop."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

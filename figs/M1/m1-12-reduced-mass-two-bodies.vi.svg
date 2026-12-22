@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="348.82pt" height="162.68pt" viewBox="0 0 348.82 162.68">
 <!-- figure m1-12-reduced-mass-two-bodies from figs/M1/m1-12-reduced-mass-two-bodies.py, function reduced; fig:reduced-mass-two-bodies -->
-<metadata id="m3-figure">{"name": "m1-12-reduced-mass-two-bodies", "source": "figs/M1/m1-12-reduced-mass-two-bodies.py", "function": "reduced", "labels": ["fig:reduced-mass-two-bodies"], "sha256": "5f483b79d3d7021bf852ecc38a375d266382322963a62d9a580d4a7353c7996c", "alt": "Two panels. Left: a small ellipse and a larger ellipse of the same shape that share the point C, on opposite sides; pairs of dots joined by lines through C show where the two bodies are at the same instant. Right: one ellipse, the sum of the two, with a fixed dot at its focus and one moving body of mass mu."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-reduced-mass-two-bodies", "source": "figs/M1/m1-12-reduced-mass-two-bodies.py", "function": "reduced", "labels": ["fig:reduced-mass-two-bodies"], "sha256": "5f483b79d3d7021bf852ecc38a375d266382322963a62d9a580d4a7353c7996c", "sidecar": "ee35f63039959f925b2728bc27ad37dba79108779354196c0bffae87181ab807", "alt": "Two panels. Left: a small ellipse and a larger ellipse of the same shape that share the point C, on opposite sides; pairs of dots joined by lines through C show where the two bodies are at the same instant. Right: one ellipse, the sum of the two, with a fixed dot at its focus and one moving body of mass mu."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

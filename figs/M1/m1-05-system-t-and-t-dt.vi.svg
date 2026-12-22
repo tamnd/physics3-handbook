@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.63pt" height="178.71pt" viewBox="0 0 296.63 178.71">
 <!-- figure m1-05-system-t-and-t-dt from figs/M1/m1-05-system-t-and-t-dt.py, function system; fig:system-t-and-t-dt -->
-<metadata id="m3-figure">{"name": "m1-05-system-t-and-t-dt", "source": "figs/M1/m1-05-system-t-and-t-dt.py", "function": "system", "labels": ["fig:system-t-and-t-dt"], "sha256": "afb8dabb64846761f714622bd17a45b88aace93fcc7e24cbe8a829bfd26a36bd", "alt": "Top, at time t: a body of mass m with velocity v, and a small mass dm with velocity w, both inside one dashed boundary. Bottom, at time t plus dt: the same particles form one body of mass m plus dm with velocity v plus dv, inside the same kind of boundary. An external force acts on the system."}</metadata>
+<metadata id="m3-figure">{"name": "m1-05-system-t-and-t-dt", "source": "figs/M1/m1-05-system-t-and-t-dt.py", "function": "system", "labels": ["fig:system-t-and-t-dt"], "sha256": "afb8dabb64846761f714622bd17a45b88aace93fcc7e24cbe8a829bfd26a36bd", "sidecar": "b64e6d28dfc9888d19f44c3e74cc0232435bb0807db8c054086acded85abc11a", "alt": "Top, at time t: a body of mass m with velocity v, and a small mass dm with velocity w, both inside one dashed boundary. Bottom, at time t plus dt: the same particles form one body of mass m plus dm with velocity v plus dv, inside the same kind of boundary. An external force acts on the system."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

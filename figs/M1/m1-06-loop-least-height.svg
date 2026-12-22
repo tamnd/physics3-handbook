@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="379.7pt" height="148.6pt" viewBox="0 0 379.7 148.6">
 <!-- figure m1-06-loop-least-height from figs/M1/m1-06-loop-least-height.py, function loop; fig:loop-least-height -->
-<metadata id="m3-figure">{"name": "m1-06-loop-least-height", "source": "figs/M1/m1-06-loop-least-height.py", "function": "loop", "labels": ["fig:loop-least-height"], "sha256": "0c54f592312de7bb56417b014ae5ceb10b8ce71e49da318f5d0b10072674e404", "alt": "Left: a ramp starts at the height h at the left and curves down to the floor, where the track runs into a vertical circular loop of radius R and then out to the right. A block sits at rest at the top of the ramp. Right: the free-body diagram of the block at the top of the loop: a dot with two arrows that point down, the weight F_g and the normal force F_N, and the word centre below."}</metadata>
+<metadata id="m3-figure">{"name": "m1-06-loop-least-height", "source": "figs/M1/m1-06-loop-least-height.py", "function": "loop", "labels": ["fig:loop-least-height"], "sha256": "a1f722a8d8b356c05f33f312997629ec8da992663e13f4bc80016ddbf3088fd9", "alt": "Left: a ramp starts at the height h at the left and curves down to the floor, where the track runs into a vertical circular loop of radius R and then out to the right. A block sits at rest at the top of the ramp. Right: the free-body diagram of the block at the top of the loop: a dot with two arrows that point down, the weight F_g and the normal force F_N, and the word centre below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

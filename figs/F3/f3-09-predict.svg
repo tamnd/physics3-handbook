@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.93pt" height="208.87pt" viewBox="0 0 298.93 208.87">
 <!-- figure f3-09-predict from figs/F3/f3-09-predict.py, function predict; fig:crv-predict -->
-<metadata id="m3-figure">{"name": "f3-09-predict", "source": "figs/F3/f3-09-predict.py", "function": "predict", "labels": ["fig:crv-predict"], "sha256": "a3ccc300c9735d9d78be19bc05b386dba14b2587305d583e2765aac439d1e5cc", "alt": "A plane with a dot at its centre and arrows all around it. Every arrow points straight away from the centre, and all the arrows have the same length, on three rings round the centre. Up and to the right of the centre a small shaded box with curved inner and outer sides sits between two dashed circles. One arrow enters the box through its short inner side, and an arrow of the same length leaves through its longer outer side."}</metadata>
+<metadata id="m3-figure">{"name": "f3-09-predict", "source": "figs/F3/f3-09-predict.py", "function": "predict", "labels": ["fig:crv-predict"], "sha256": "e105b937ac7bca3e17d183f374c3da5aeaf550d76f76f73d3f0b1db3c408e270", "alt": "A plane with a dot at its centre and arrows all around it. Every arrow points straight away from the centre, and all the arrows have the same length, on three rings round the centre. Up and to the right of the centre a small shaded box with curved inner and outer sides sits between two dashed circles. One arrow enters the box through its short inner side, and an arrow of the same length leaves through its longer outer side."}</metadata>
 <defs>
 <clipPath id="clip-0">
 <path clip-rule="nonzero" d="M 206 1.99 L 241 1.99 L 241 35 L 206 35 Z M 206 1.99 "/>

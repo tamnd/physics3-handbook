@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="180.71pt" height="163.17pt" viewBox="0 0 180.71 163.17">
 <!-- figure m1-12-hohmann-geo from figs/M1/m1-12-hohmann-geo.py, function hohmann_geo; fig:hohmann-geo -->
-<metadata id="m3-figure">{"name": "m1-12-hohmann-geo", "source": "figs/M1/m1-12-hohmann-geo.py", "function": "hohmann_geo", "labels": ["fig:hohmann-geo"], "sha256": "41e416a6cbda3f41192f03993168cd9a32688f60326b1eaff2af847712453202", "alt": "The Earth to scale at the centre, with a circle close outside it for the low orbit 300 km up and a large circle, more than six times as wide, for the geostationary orbit. A half ellipse in colour goes from the right side of the low orbit, over the top, to the left side of the large circle. An arrow along the orbit at the start of the half ellipse is the first burn, Delta v_1, and a shorter arrow at its end is the second burn, Delta v_2."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-hohmann-geo", "source": "figs/M1/m1-12-hohmann-geo.py", "function": "hohmann_geo", "labels": ["fig:hohmann-geo"], "sha256": "0ecddac8a5547004cfe909bf9f7155f5de4d2a5a7552c2a70ef04b9d2814a6b3", "alt": "The Earth to scale at the centre, with a circle close outside it for the low orbit 300 km up and a large circle, more than six times as wide, for the geostationary orbit. A half ellipse in colour goes from the right side of the low orbit, over the top, to the left side of the large circle. An arrow along the orbit at the start of the half ellipse is the first burn, Delta v_1, and a shorter arrow at its end is the second burn, Delta v_2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

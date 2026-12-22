@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.69pt" height="133.85pt" viewBox="0 0 356.69 133.85">
 <!-- figure e1-09-domains from figs/E1/e1-09-domains.py, function domains_fig; fig:mmt-domains -->
-<metadata id="m3-figure">{"name": "e1-09-domains", "source": "figs/E1/e1-09-domains.py", "function": "domains_fig", "labels": ["fig:mmt-domains"], "sha256": "66ea93c631748b705eb59defe74d237d3cd3552414ee8b3a7f00bd7f5937d2cf", "alt": "Three squares, the same crystal in a field H to the right that grows from left to right. (a) No field: four triangular domains with arrows that run round the square. (b) A weak field: the point where the walls meet has moved up, the bottom domain with its arrow to the right is larger and the top domain with its arrow to the left is smaller. (c) A strong field: one domain with all arrows to the right."}</metadata>
+<metadata id="m3-figure">{"name": "e1-09-domains", "source": "figs/E1/e1-09-domains.py", "function": "domains_fig", "labels": ["fig:mmt-domains"], "sha256": "66ea93c631748b705eb59defe74d237d3cd3552414ee8b3a7f00bd7f5937d2cf", "sidecar": "aedd426e60fbdc4c46bd5f40b2b2d564481fc3e187e7e08021c2632298c18c59", "alt": "Three squares, the same crystal in a field H to the right that grows from left to right. (a) No field: four triangular domains with arrows that run round the square. (b) A weak field: the point where the walls meet has moved up, the bottom domain with its arrow to the right is larger and the top domain with its arrow to the left is smaller. (c) A strong field: one domain with all arrows to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

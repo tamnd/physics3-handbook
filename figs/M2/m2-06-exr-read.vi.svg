@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.36pt" height="118.54pt" viewBox="0 0 374.36 118.54">
 <!-- figure m2-06-exr-read from figs/M2/m2-06-exr-read.py, function read; fig:weq-exr-read -->
-<metadata id="m3-figure">{"name": "m2-06-exr-read", "source": "figs/M2/m2-06-exr-read.py", "function": "read", "labels": ["fig:weq-exr-read"], "sha256": "e05c71d4bd6cf91a91a09e151c33d06acfa3a44b9ace96a3e9fe8ec19cc9707b", "alt": "(a) The displacement y in centimetres against the place x in metres at the time zero, from 0 to 1.6 metres, with a fine grid. A sine curve starts at zero, rises to 1.5 centimetres at 0.2 metres, and repeats every 0.8 metres. (b) The displacement at the place zero against the time t in seconds, from 0 to 0.4 seconds. A sine curve starts at zero, rises to 1.5 centimetres at 0.05 seconds, and repeats every 0.2 seconds."}</metadata>
+<metadata id="m3-figure">{"name": "m2-06-exr-read", "source": "figs/M2/m2-06-exr-read.py", "function": "read", "labels": ["fig:weq-exr-read"], "sha256": "e05c71d4bd6cf91a91a09e151c33d06acfa3a44b9ace96a3e9fe8ec19cc9707b", "sidecar": "350e9d3a435895bae0e370fd4614fc54226d1454ad1a7eef34387dbfe05dc4c9", "alt": "(a) The displacement y in centimetres against the place x in metres at the time zero, from 0 to 1.6 metres, with a fine grid. A sine curve starts at zero, rises to 1.5 centimetres at 0.2 metres, and repeats every 0.8 metres. (b) The displacement at the place zero against the time t in seconds, from 0 to 0.4 seconds. A sine curve starts at zero, rises to 1.5 centimetres at 0.05 seconds, and repeats every 0.2 seconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.78pt" height="157.45pt" viewBox="0 0 254.78 157.45">
 <!-- figure f3-03-escape from figs/F3/f3-03-escape.py, function escape; fig:itg-escape -->
-<metadata id="m3-figure">{"name": "f3-03-escape", "source": "figs/F3/f3-03-escape.py", "function": "escape", "labels": ["fig:itg-escape"], "sha256": "96f848a87bc98d60a27ac197adc9602f9cd9fd4271f949c8cca688b3fd412266", "alt": "A graph of the pull F of the Earth in kilonewtons, from 0 to 10, on a payload of 1000 kilograms, against the distance r from the centre of the Earth, from 0 to 10 times its radius R. The curve starts at about 9.8 kilonewtons at r = R and falls as one over r squared toward zero. The area under it from R to the right edge is shaded; the part beyond r 1 = 2 R is shaded darker, and it goes on past the edge of the graph."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-escape", "source": "figs/F3/f3-03-escape.py", "function": "escape", "labels": ["fig:itg-escape"], "sha256": "96f848a87bc98d60a27ac197adc9602f9cd9fd4271f949c8cca688b3fd412266", "sidecar": "4b4dbd594e919bac9264ce85a57236bee31cd4e926e92f1ee2be4a4a9924d3b6", "alt": "A graph of the pull F of the Earth in kilonewtons, from 0 to 10, on a payload of 1000 kilograms, against the distance r from the centre of the Earth, from 0 to 10 times its radius R. The curve starts at about 9.8 kilonewtons at r = R and falls as one over r squared toward zero. The area under it from R to the right edge is shaded; the part beyond r 1 = 2 R is shaded darker, and it goes on past the edge of the graph."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

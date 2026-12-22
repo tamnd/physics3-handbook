@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="154.9pt" height="154.87pt" viewBox="0 0 154.9 154.87">
 <!-- figure e1-05-exr-corner from figs/E1/e1-05-exr-corner.py, function exr_corner; fig:cap-exr-corner -->
-<metadata id="m3-figure">{"name": "e1-05-exr-corner", "source": "figs/E1/e1-05-exr-corner.py", "function": "exr_corner", "labels": ["fig:cap-exr-corner"], "sha256": "c38a0e8c4d0cf472f1c6f38e07704362d90c0f4d5908b344606e85677a3a823f", "alt": "Two metal walls meet at a right angle at the origin, one along the positive x axis and one along the positive y axis. A positive charge q sits at the distance a from each wall. Three dashed image charges sit at the mirror places: minus q to the left of the vertical wall, minus q below the horizontal wall, and plus q in the opposite corner."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-exr-corner", "source": "figs/E1/e1-05-exr-corner.py", "function": "exr_corner", "labels": ["fig:cap-exr-corner"], "sha256": "c38a0e8c4d0cf472f1c6f38e07704362d90c0f4d5908b344606e85677a3a823f", "sidecar": "f63ddb59d4e48703e1e7588e3d265760f80482066f7e19728c29efced8d4a127", "alt": "Two metal walls meet at a right angle at the origin, one along the positive x axis and one along the positive y axis. A positive charge q sits at the distance a from each wall. Three dashed image charges sit at the mirror places: minus q to the left of the vertical wall, minus q below the horizontal wall, and plus q in the opposite corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

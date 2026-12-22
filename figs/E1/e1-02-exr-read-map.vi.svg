@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="294.56pt" height="198.07pt" viewBox="0 0 294.56 198.07">
 <!-- figure e1-02-exr-read-map from figs/E1/e1-02-exr-read-map.py, function readmap; fig:efl-exr-read-map -->
-<metadata id="m3-figure">{"name": "e1-02-exr-read-map", "source": "figs/E1/e1-02-exr-read-map.py", "function": "readmap", "labels": ["fig:efl-exr-read-map"], "sha256": "c3f734f3c099e7ef15a7cccae2221e3d8d8ffb445758227231663c463f1cde02", "alt": "A field-line map of two charges, A on the left and B on the right, drawn as plain grey discs without signs. Eighteen lines leave A and six lines leave B, all with arrows pointing away from the charges. Between the charges, nearer to B, the lines turn away from each other."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-exr-read-map", "source": "figs/E1/e1-02-exr-read-map.py", "function": "readmap", "labels": ["fig:efl-exr-read-map"], "sha256": "c3f734f3c099e7ef15a7cccae2221e3d8d8ffb445758227231663c463f1cde02", "sidecar": "8f1f42290792ea9cd163c2d7ea0a907f6f31bf40446d48c18d4144cd35773cc4", "alt": "A field-line map of two charges, A on the left and B on the right, drawn as plain grey discs without signs. Eighteen lines leave A and six lines leave B, all with arrows pointing away from the charges. Between the charges, nearer to B, the lines turn away from each other."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

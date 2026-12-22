@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="317.27pt" height="255.67pt" viewBox="0 0 317.27 255.67">
 <!-- figure m1-00-chapter-graph from figs/M1/m1-00-chapter-graph.py, function graph; fig:m1-chapter-graph -->
-<metadata id="m3-figure">{"name": "m1-00-chapter-graph", "source": "figs/M1/m1-00-chapter-graph.py", "function": "graph", "labels": ["fig:m1-chapter-graph"], "sha256": "ac3f693f6407b7c11f39d33eb393b34ad4717ebf4406d76395e9f12531bcee48", "alt": "A list of the thirteen chapters in four parts, with a dot for each chapter on a vertical line. Arcs on the left join each chapter to the later chapters that use it, for example Chapter 2 to Chapters 8, 11 and 13, and Chapter 6 to Chapters 8, 10, 11 and 12. Three columns on the right mark three reading paths: the core, the shortest way to Kepler's laws, and a course of one term."}</metadata>
+<metadata id="m3-figure">{"name": "m1-00-chapter-graph", "source": "figs/M1/m1-00-chapter-graph.py", "function": "graph", "labels": ["fig:m1-chapter-graph"], "sha256": "ac3f693f6407b7c11f39d33eb393b34ad4717ebf4406d76395e9f12531bcee48", "sidecar": "2007b9ed377217bb6f22b2241d17b6f55831fe6048155bb446b3f2ed9aeba2d1", "alt": "A list of the thirteen chapters in four parts, with a dot for each chapter on a vertical line. Arcs on the left join each chapter to the later chapters that use it, for example Chapter 2 to Chapters 8, 11 and 13, and Chapter 6 to Chapters 8, 10, 11 and 12. Three columns on the right mark three reading paths: the core, the shortest way to Kepler's laws, and a course of one term."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

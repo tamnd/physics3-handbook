@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.1pt" height="118.2pt" viewBox="0 0 377.1 118.2">
 <!-- figure f3-03-rules from figs/F3/f3-03-rules.py, function rules; fig:itg-rules -->
-<metadata id="m3-figure">{"name": "f3-03-rules", "source": "figs/F3/f3-03-rules.py", "function": "rules", "labels": ["fig:itg-rules"], "sha256": "3bf21422a3cc85c4e8c21135a8b7155fdd4607863f7988229dbec70155cdc907", "alt": "Three graphs side by side of the same wavy curve over two strips, from x = 0 to 2. (a) Two shaded rectangles, each as tall as the curve at the middle of its strip, marked by a dot. (b) Two shaded trapezoids whose tops are straight lines between the dots on the curve at 0, 1 and 2. (c) A shaded region under one dashed parabola through the same three dots, which follows the curve closely."}</metadata>
+<metadata id="m3-figure">{"name": "f3-03-rules", "source": "figs/F3/f3-03-rules.py", "function": "rules", "labels": ["fig:itg-rules"], "sha256": "3bf21422a3cc85c4e8c21135a8b7155fdd4607863f7988229dbec70155cdc907", "sidecar": "73bba8d594a7894513d4afbdc0f226ab62c0d52578ac44e621e79501888eca0f", "alt": "Three graphs side by side of the same wavy curve over two strips, from x = 0 to 2. (a) Two shaded rectangles, each as tall as the curve at the middle of its strip, marked by a dot. (b) Two shaded trapezoids whose tops are straight lines between the dots on the curve at 0, 1 and 2. (c) A shaded region under one dashed parabola through the same three dots, which follows the curve closely."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

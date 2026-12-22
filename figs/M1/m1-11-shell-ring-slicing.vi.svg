@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.5pt" height="171.13pt" viewBox="0 0 276.5 171.13">
 <!-- figure m1-11-shell-ring-slicing from figs/M1/m1-11-shell-ring-slicing.py, function rings; fig:shell-ring-slicing -->
-<metadata id="m3-figure">{"name": "m1-11-shell-ring-slicing", "source": "figs/M1/m1-11-shell-ring-slicing.py", "function": "rings", "labels": ["fig:shell-ring-slicing"], "sha256": "a7ebedaa86aae678f2c466adceefa6c3fa82acb82b369bda5ca59a6789d558c9", "alt": "A circle of radius R, the side view of a thin spherical shell with centre O, and a point P outside it on a line through O, at the distance r. A thin ring of the shell is shaded: it lies at the angle theta from the line OP and has the width R d-theta. A line joins a point of the ring to P; it has the length s and makes the angle alpha with OP."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-shell-ring-slicing", "source": "figs/M1/m1-11-shell-ring-slicing.py", "function": "rings", "labels": ["fig:shell-ring-slicing"], "sha256": "a7ebedaa86aae678f2c466adceefa6c3fa82acb82b369bda5ca59a6789d558c9", "sidecar": "86c52840b06349d3b46574139e7e35acca06456bb9d98dadf79ea52a9bcb760b", "alt": "A circle of radius R, the side view of a thin spherical shell with centre O, and a point P outside it on a line through O, at the distance r. A thin ring of the shell is shaded: it lies at the angle theta from the line OP and has the width R d-theta. A line joins a point of the ring to P; it has the length s and makes the angle alpha with OP."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

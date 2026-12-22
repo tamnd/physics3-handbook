@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.47pt" height="165.75pt" viewBox="0 0 297.47 165.75">
 <!-- figure e1-11-lab-lc from figs/E1/e1-11-lab-lc.py, function lab_lc; fig:lac-lab-lc -->
-<metadata id="m3-figure">{"name": "e1-11-lab-lc", "source": "figs/E1/e1-11-lab-lc.py", "function": "lab_lc", "labels": ["fig:lac-lab-lc"], "sha256": "a57bd5b2aa79a1125b436e394c03d07c0ee8273d5016785158089f48f6888240", "alt": "A graph of the square of the peak frequency in kilohertz squared, from 0 to 1.4, against one over the capacitance in inverse microfarads, from 0 to 0.25. Four points with small error bars lie on a straight line through the origin of slope 5.35."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-lab-lc", "source": "figs/E1/e1-11-lab-lc.py", "function": "lab_lc", "labels": ["fig:lac-lab-lc"], "sha256": "a57bd5b2aa79a1125b436e394c03d07c0ee8273d5016785158089f48f6888240", "sidecar": "e7f343f8ad524675f3aefbbc2c6f6b07f61528d8dc2dfbf59330d12a6e8c81f2", "alt": "A graph of the square of the peak frequency in kilohertz squared, from 0 to 1.4, against one over the capacitance in inverse microfarads, from 0 to 0.25. Four points with small error bars lie on a straight line through the origin of slope 5.35."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

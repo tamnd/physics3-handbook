@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.71pt" height="97.88pt" viewBox="0 0 376.71 97.88">
 <!-- figure s14-02-predict-graphs from figs/S14/s14-02-predict-graphs.py, function predict; fig:vel-predict-graphs -->
-<metadata id="m3-figure">{"name": "s14-02-predict-graphs", "source": "figs/S14/s14-02-predict-graphs.py", "function": "predict", "labels": ["fig:vel-predict-graphs"], "sha256": "4a7d788f4b6ae10b7ce3d910bf33c31e5166b47eab532b923902f4d8695a8ac6", "alt": "Four small graphs of position x against time t, with no numbers. First: a rising line, a flat part, and a rising line again. Second: a rising line and then a falling line back to the time axis, with no flat part. Third: a rising line, a flat part, and a falling line back to the time axis. Fourth: a rising line, a flat part, a vertical drop to the time axis, and a flat part along the axis."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-predict-graphs", "source": "figs/S14/s14-02-predict-graphs.py", "function": "predict", "labels": ["fig:vel-predict-graphs"], "sha256": "4a7d788f4b6ae10b7ce3d910bf33c31e5166b47eab532b923902f4d8695a8ac6", "sidecar": "03c30c3e3102dead393457e98a6185d019d953812a34ea6822724df99cdcc39c", "alt": "Four small graphs of position x against time t, with no numbers. First: a rising line, a flat part, and a rising line again. Second: a rising line and then a falling line back to the time axis, with no flat part. Third: a rising line, a flat part, and a falling line back to the time axis. Fourth: a rising line, a flat part, a vertical drop to the time axis, and a flat part along the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

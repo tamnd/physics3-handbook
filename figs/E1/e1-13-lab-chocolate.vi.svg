@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="225.25pt" height="97.77pt" viewBox="0 0 225.25 97.77">
 <!-- figure e1-13-lab-chocolate from figs/E1/e1-13-lab-chocolate.py, function lab_chocolate; fig:emw-lab-chocolate -->
-<metadata id="m3-figure">{"name": "e1-13-lab-chocolate", "source": "figs/E1/e1-13-lab-chocolate.py", "function": "lab_chocolate", "labels": ["fig:emw-lab-chocolate"], "sha256": "c164d54b157d757591335f77bf10738ef0277489f52fb01ec13fe0786e560a31", "alt": "A long bar of chocolate seen from above, 23 centimetres long, with four shaded oval soft spots along it. A tick marks the middle of each spot. Under the bar is a ruler from 0 to 23 centimetres, and the ticks of the spots line up with 2.1, 8.4, 14.3 and 20.9 centimetres."}</metadata>
+<metadata id="m3-figure">{"name": "e1-13-lab-chocolate", "source": "figs/E1/e1-13-lab-chocolate.py", "function": "lab_chocolate", "labels": ["fig:emw-lab-chocolate"], "sha256": "c164d54b157d757591335f77bf10738ef0277489f52fb01ec13fe0786e560a31", "sidecar": "ecdda01d374894db86d58b7e5ea3f4d49c8cf4d7da4376249de43825edb4b09a", "alt": "A long bar of chocolate seen from above, 23 centimetres long, with four shaded oval soft spots along it. A tick marks the middle of each spot. Under the bar is a ruler from 0 to 23 centimetres, and the ticks of the spots line up with 2.1, 8.4, 14.3 and 20.9 centimetres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

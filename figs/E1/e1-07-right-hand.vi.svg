@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240.57pt" height="142.83pt" viewBox="0 0 240.57 142.83">
 <!-- figure e1-07-right-hand from figs/E1/e1-07-right-hand.py, function right_hand; fig:mag-right-hand -->
-<metadata id="m3-figure">{"name": "e1-07-right-hand", "source": "figs/E1/e1-07-right-hand.py", "function": "right_hand", "labels": ["fig:mag-right-hand"], "sha256": "d6afefe3768e352e99f302587e87e08d82b64480890434795714037828d47eaf", "alt": "A drawing in space. From a positive charge at the origin, the velocity v points along the x axis and the field B points in the same horizontal plane at the angle theta from v. The plane of v and B is shaded. The force F = q v cross B points straight up from the charge, at a right angle to the shaded plane."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-right-hand", "source": "figs/E1/e1-07-right-hand.py", "function": "right_hand", "labels": ["fig:mag-right-hand"], "sha256": "d6afefe3768e352e99f302587e87e08d82b64480890434795714037828d47eaf", "sidecar": "f50fbe5a5bb015c4386957c13e0c6ac8259fe8ddf404e6d52d08627ce2222f5c", "alt": "A drawing in space. From a positive charge at the origin, the velocity v points along the x axis and the field B points in the same horizontal plane at the angle theta from v. The plane of v and B is shaded. The force F = q v cross B points straight up from the charge, at a right angle to the shaded plane."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

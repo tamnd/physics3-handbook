@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="385.67pt" height="189.87pt" viewBox="0 0 385.67 189.87">
 <!-- figure e1-front-kit-map from figs/E1/e1-front-kit-map.py, function kit_map; fig:e1-kit-map -->
-<metadata id="m3-figure">{"name": "e1-front-kit-map", "source": "figs/E1/e1-front-kit-map.py", "function": "kit_map", "labels": ["fig:e1-kit-map"], "sha256": "8dfd85a6e95f456d3542706c071edfccafa92377bb6b4e4a4a1c38cdd9dbd440", "alt": "A grid with the twelve items of the kit in rows and the thirteen chapters in columns. A dot marks each chapter that uses an item. The phone is used in Chapters 1, 7, 8, 9, 10, 11 and 13. Balloons, tape and foil are used in Chapters 1, 2, 3 and 5. Chapter 12 uses no item, because its lab uses the results of Chapters 5 and 8."}</metadata>
+<metadata id="m3-figure">{"name": "e1-front-kit-map", "source": "figs/E1/e1-front-kit-map.py", "function": "kit_map", "labels": ["fig:e1-kit-map"], "sha256": "8dfd85a6e95f456d3542706c071edfccafa92377bb6b4e4a4a1c38cdd9dbd440", "sidecar": "0ab244bf93158ce226ff2ee722883d745671910919c1143c6bd3d167fac3651f", "alt": "A grid with the twelve items of the kit in rows and the thirteen chapters in columns. A dot marks each chapter that uses an item. The phone is used in Chapters 1, 7, 8, 9, 10, 11 and 13. Balloons, tape and foil are used in Chapters 1, 2, 3 and 5. Chapter 12 uses no item, because its lab uses the results of Chapters 5 and 8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

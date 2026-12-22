@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="285.72pt" height="110.83pt" viewBox="0 0 285.72 110.83">
 <!-- figure e1-02-exr-inkjet from figs/E1/e1-02-exr-inkjet.py, function inkjet; fig:efl-exr-inkjet -->
-<metadata id="m3-figure">{"name": "e1-02-exr-inkjet", "source": "figs/E1/e1-02-exr-inkjet.py", "function": "inkjet", "labels": ["fig:efl-exr-inkjet"], "sha256": "685714212774c54083a5a2f056f447950f8da3bd61880bd899be56589b10e2d7", "alt": "A nozzle on the left sends a row of ink drops to the right through a ring that charges them. The drops then pass between two horizontal plates of length 1.0 cm with a field E between them, bend down on a curve, and go on in a straight line to a vertical sheet of paper 1.0 cm beyond the plates."}</metadata>
+<metadata id="m3-figure">{"name": "e1-02-exr-inkjet", "source": "figs/E1/e1-02-exr-inkjet.py", "function": "inkjet", "labels": ["fig:efl-exr-inkjet"], "sha256": "685714212774c54083a5a2f056f447950f8da3bd61880bd899be56589b10e2d7", "sidecar": "3896dcc87a49d6a0d189bfc7012f971a76b0045a652b61b63ace4cf713bf6254", "alt": "A nozzle on the left sends a row of ink drops to the right through a ring that charges them. The drops then pass between two horizontal plates of length 1.0 cm with a field E between them, bend down on a curve, and go on in a straight line to a vertical sheet of paper 1.0 cm beyond the plates."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

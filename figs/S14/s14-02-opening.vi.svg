@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.28pt" height="108.5pt" viewBox="0 0 370.28 108.5">
 <!-- figure s14-02-opening from figs/S14/s14-02-opening.py, function opening; fig:vel-opening -->
-<metadata id="m3-figure">{"name": "s14-02-opening", "source": "figs/S14/s14-02-opening.py", "function": "opening", "labels": ["fig:vel-opening"], "sha256": "f32cf0729f803b35b3c92d780b098ad43a3c1e91bf830b0567dae564e255a906", "alt": "A straight road seen from the side, with a car on the left that faces right and a car on the right that faces left. Above each car is an open arrow of the same length: the left one points right and is marked v = +50 km/h, the right one points left and is marked v = -50 km/h. Under the road a thin axis x points right, with the origin 0 at its left end, the word south at the left and the word north at the right."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-opening", "source": "figs/S14/s14-02-opening.py", "function": "opening", "labels": ["fig:vel-opening"], "sha256": "f32cf0729f803b35b3c92d780b098ad43a3c1e91bf830b0567dae564e255a906", "sidecar": "4c7028661b747e6321a48fb3fbc69c5804ead734a992ea2b623d7e1b57336d06", "alt": "A straight road seen from the side, with a car on the left that faces right and a car on the right that faces left. Above each car is an open arrow of the same length: the left one points right and is marked v = +50 km/h, the right one points left and is marked v = -50 km/h. Under the road a thin axis x points right, with the origin 0 at its left end, the word south at the left and the word north at the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

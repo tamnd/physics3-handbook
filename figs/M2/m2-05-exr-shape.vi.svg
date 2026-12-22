@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.74pt" height="144.64pt" viewBox="0 0 304.74 144.64">
 <!-- figure m2-05-exr-shape from figs/M2/m2-05-exr-shape.py, function exr_shape; fig:chn-exr-shape -->
-<metadata id="m3-figure">{"name": "m2-05-exr-shape", "source": "figs/M2/m2-05-exr-shape.py", "function": "exr_shape", "labels": ["fig:chn-exr-shape"], "sha256": "3325fa23c71cecfbd077b49d80873f1ee8fbb91a800438ed7bb32f366fe9a4cd", "alt": "Seven beads on a cord between two posts, in front of horizontal grid lines 1 centimetre apart. The cord runs straight from bead to bead. Counting the grid lines from the line of the posts, the beads are at about 2.8 above, 2.1 above, 1.2 below, 3.0 below, 1.2 below, 2.1 above and 2.8 above."}</metadata>
+<metadata id="m3-figure">{"name": "m2-05-exr-shape", "source": "figs/M2/m2-05-exr-shape.py", "function": "exr_shape", "labels": ["fig:chn-exr-shape"], "sha256": "346228ccc2a3c6ab33ad49bdd85a0530e4eede9a7f502db7f0eef94bc8f01ac1", "sidecar": "8b3a4bc3cf0ff2684513d88301e2b9659ea7c1222a286be58a3999443ba54b01", "alt": "Seven beads on a cord between two posts, in front of horizontal grid lines 1 centimetre apart. The cord runs straight from bead to bead. Counting the grid lines from the line of the posts, the beads are at about 2.8 above, 2.1 above, 1.2 below, 3.0 below, 1.2 below, 2.1 above and 2.8 above."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

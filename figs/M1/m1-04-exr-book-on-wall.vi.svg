@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="121.99pt" height="139.94pt" viewBox="0 0 121.99 139.94">
 <!-- figure m1-04-exr-book-on-wall from figs/M1/m1-04-exr-book-on-wall.py, function book_wall; fig:exr-book-on-wall -->
-<metadata id="m3-figure">{"name": "m1-04-exr-book-on-wall", "source": "figs/M1/m1-04-exr-book-on-wall.py", "function": "book_wall", "labels": ["fig:exr-book-on-wall"], "sha256": "cbe26f1b5d52185afdf6cff50da07c247fc3e7be2c237831ac2292062a48d1cc", "alt": "A book held against a vertical wall at the left. An arrow labelled F pushes the book horizontally into the wall from the right. The floor is far below."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-exr-book-on-wall", "source": "figs/M1/m1-04-exr-book-on-wall.py", "function": "book_wall", "labels": ["fig:exr-book-on-wall"], "sha256": "cbe26f1b5d52185afdf6cff50da07c247fc3e7be2c237831ac2292062a48d1cc", "sidecar": "4fafba1746120e5b169c98a09769545952c74900cb8d5ce38c7d0349755f9212", "alt": "A book held against a vertical wall at the left. An arrow labelled F pushes the book horizontally into the wall from the right. The floor is far below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="207.54pt" height="152.83pt" viewBox="0 0 207.54 152.83">
 <!-- figure e1-07-curved-wire from figs/E1/e1-07-curved-wire.py, function curved; fig:mag-curved-wire -->
-<metadata id="m3-figure">{"name": "e1-07-curved-wire", "source": "figs/E1/e1-07-curved-wire.py", "function": "curved", "labels": ["fig:mag-curved-wire"], "sha256": "898c29d9b385a091e27f2838ed5431642bbd7ee5c81091a672663ea8cbd38b7d", "alt": "A field B out of the page, shown by dots. A curved wire with bumps and a straight wire both go from the point a on the left to the point b on the right, with the current I. Short arrows on the curved wire show the forces on its small pieces, each at a right angle to the wire, in many directions. Below the straight wire one arrow shows the force I l_ab cross B, which points down the page; it is the sum of the small forces."}</metadata>
+<metadata id="m3-figure">{"name": "e1-07-curved-wire", "source": "figs/E1/e1-07-curved-wire.py", "function": "curved", "labels": ["fig:mag-curved-wire"], "sha256": "898c29d9b385a091e27f2838ed5431642bbd7ee5c81091a672663ea8cbd38b7d", "sidecar": "6d6a9af03fbe26c0b3333dfb2440ae66784712b845ed05f206f1ffae98076415", "alt": "A field B out of the page, shown by dots. A curved wire with bumps and a straight wire both go from the point a on the left to the point b on the right, with the current I. Short arrows on the curved wire show the forces on its small pieces, each at a right angle to the wire, in many directions. Below the straight wire one arrow shows the force I l_ab cross B, which points down the page; it is the sum of the small forces."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

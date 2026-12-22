@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.38pt" height="76.14pt" viewBox="0 0 303.38 76.14">
 <!-- figure e1-11-exr-series-coils from figs/E1/e1-11-exr-series-coils.py, function exr_series_coils; fig:lac-exr-series-coils -->
-<metadata id="m3-figure">{"name": "e1-11-exr-series-coils", "source": "figs/E1/e1-11-exr-series-coils.py", "function": "exr_series_coils", "labels": ["fig:lac-exr-series-coils"], "sha256": "8a821ffd0fcc7573fae196677f5517ae1c04db44a082da7deac5ce9e7d1b5642", "alt": "Two circuits, each with two inductors in series between terminals A and B along a straight line, labelled L 1 and L 2, with a double-headed arrow labelled M between them. In the first each coil has a dot at its left end, where the current goes in. In the second the second coil has its dot at the right end."}</metadata>
+<metadata id="m3-figure">{"name": "e1-11-exr-series-coils", "source": "figs/E1/e1-11-exr-series-coils.py", "function": "exr_series_coils", "labels": ["fig:lac-exr-series-coils"], "sha256": "8a821ffd0fcc7573fae196677f5517ae1c04db44a082da7deac5ce9e7d1b5642", "sidecar": "a828b0f4bfa2bfa372c03ec5c55253a5c8c11289803be3b530feeca0b074b7f9", "alt": "Two circuits, each with two inductors in series between terminals A and B along a straight line, labelled L 1 and L 2, with a double-headed arrow labelled M between them. In the first each coil has a dot at its left end, where the current goes in. In the second the second coil has its dot at the right end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

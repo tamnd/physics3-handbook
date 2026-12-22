@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.57pt" height="80.71pt" viewBox="0 0 377.57 80.71">
 <!-- figure f1-01-steps from figs/F1/f1-01-steps.py, function steps; fig:fer-steps -->
-<metadata id="m3-figure">{"name": "f1-01-steps", "source": "figs/F1/f1-01-steps.py", "function": "steps", "labels": ["fig:fer-steps"], "sha256": "b3b91b65ebc7c9224c048987c8d500272ed39b95b63f429a8c62f40722fd0e46", "alt": "Five boxes in a row, joined by arrows from left to right. They read: 1 Define, the quantity, and its unit; 2 Break, it into, factors; 3 Guess, each factor, from two bounds; 4 Multiply, and find, the factor; 5 Check, against, data. A dashed arrow runs under the boxes from box 5 back to box 2, with the words: if the check fails."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-steps", "source": "figs/F1/f1-01-steps.py", "function": "steps", "labels": ["fig:fer-steps"], "sha256": "7052b30ee08d9261d69b618a6b5f65333de1bc49895f0c48e3b8311731a03743", "sidecar": "e83aa8e8284c176bd9c665ffa8404ed7b1843ff92ce10a0dcb31851503bf395e", "alt": "Five boxes in a row, joined by arrows from left to right. They read: 1 Define, the quantity, and its unit; 2 Break, it into, factors; 3 Guess, each factor, from two bounds; 4 Multiply, and find, the factor; 5 Check, against, data. A dashed arrow runs under the boxes from box 5 back to box 2, with the words: if the check fails."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

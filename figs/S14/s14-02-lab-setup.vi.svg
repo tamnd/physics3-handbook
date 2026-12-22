@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="356.16pt" height="162.23pt" viewBox="0 0 356.16 162.23">
 <!-- figure s14-02-lab-setup from figs/S14/s14-02-lab-setup.py, function setup; fig:vel-lab-setup -->
-<metadata id="m3-figure">{"name": "s14-02-lab-setup", "source": "figs/S14/s14-02-lab-setup.py", "function": "setup", "labels": ["fig:vel-lab-setup"], "sha256": "03ec40398eef015cd1261f16a0db695b9e6bc1caccb20955b3ec0986f5ec2417", "alt": "A plan view of a floor. Across the top runs a metre stick with marks, and just above it a dashed taped line. A toy car seen from above sits on the taped line at the left, with an arrow to the right. At the bottom middle a phone lies on a stack of books, facing up the page, and two dashed lines spread from it to the two ends of the stick. A dimension line between the phone and the stick is marked about 1.5 m."}</metadata>
+<metadata id="m3-figure">{"name": "s14-02-lab-setup", "source": "figs/S14/s14-02-lab-setup.py", "function": "setup", "labels": ["fig:vel-lab-setup"], "sha256": "03ec40398eef015cd1261f16a0db695b9e6bc1caccb20955b3ec0986f5ec2417", "sidecar": "e180640f484d417ce59b00f57663dd7c8dcf938521d8b45ac8fb491f6b9ae06c", "alt": "A plan view of a floor. Across the top runs a metre stick with marks, and just above it a dashed taped line. A toy car seen from above sits on the taped line at the left, with an arrow to the right. At the bottom middle a phone lies on a stack of books, facing up the page, and two dashed lines spread from it to the two ends of the stick. A dimension line between the phone and the stick is marked about 1.5 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

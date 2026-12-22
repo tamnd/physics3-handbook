@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="204.77pt" height="115.03pt" viewBox="0 0 204.77 115.03">
 <!-- figure m1-02-exr-curvature-top from figs/M1/m1-02-exr-curvature-top.py, function curvature_top; fig:exr-curvature-top -->
-<metadata id="m3-figure">{"name": "m1-02-exr-curvature-top", "source": "figs/M1/m1-02-exr-curvature-top.py", "function": "curvature_top", "labels": ["fig:exr-curvature-top"], "sha256": "36091cd84da496357fd77d6a0b3b0c516eea306bf4d3efe728d0294f86b3f443", "alt": "A tall parabolic path. At its top a dashed circle fits the path, with its centre below the top. A radius of the circle is marked rho. At the top the velocity points to the right and g points down, toward the centre."}</metadata>
+<metadata id="m3-figure">{"name": "m1-02-exr-curvature-top", "source": "figs/M1/m1-02-exr-curvature-top.py", "function": "curvature_top", "labels": ["fig:exr-curvature-top"], "sha256": "36091cd84da496357fd77d6a0b3b0c516eea306bf4d3efe728d0294f86b3f443", "sidecar": "b965ccc89bd00db8bba9743d76c0039ecc774554a02d0e32a80008a95ae36efe", "alt": "A tall parabolic path. At its top a dashed circle fits the path, with its centre below the top. A radius of the circle is marked rho. At the top the velocity points to the right and g points down, toward the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

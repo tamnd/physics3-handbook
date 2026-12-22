@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="284.38pt" height="155.03pt" viewBox="0 0 284.38 155.03">
 <!-- figure s14-03-exr-dots from figs/S14/s14-03-exr-dots.py, function dots; fig:acc-exr-dots -->
-<metadata id="m3-figure">{"name": "s14-03-exr-dots", "source": "figs/S14/s14-03-exr-dots.py", "function": "dots", "labels": ["fig:acc-exr-dots"], "sha256": "68ac08e767f3aec208d84dc010034b8939eb8bd50a4bf92fc20ed5d44ce2d0c7", "alt": "Four rows of five dots, marked A, B, C and D, with an axis x that points right under them. Over each dot is its time, 0 to 4. Row A: the dots go to the right from 0 to 4 and the gaps between them grow. Row B: the dots go to the right and the gaps shrink. Row C: the dots go to the left from 0 to 4 and the gaps grow. Row D: the dots go to the left and the gaps shrink."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-exr-dots", "source": "figs/S14/s14-03-exr-dots.py", "function": "dots", "labels": ["fig:acc-exr-dots"], "sha256": "68ac08e767f3aec208d84dc010034b8939eb8bd50a4bf92fc20ed5d44ce2d0c7", "sidecar": "e7d24b854ca237722c3cdc3580a8857ca2157a59994e0845fdce23ff12b6db7d", "alt": "Four rows of five dots, marked A, B, C and D, with an axis x that points right under them. Over each dot is its time, 0 to 4. Row A: the dots go to the right from 0 to 4 and the gaps between them grow. Row B: the dots go to the right and the gaps shrink. Row C: the dots go to the left from 0 to 4 and the gaps grow. Row D: the dots go to the left and the gaps shrink."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

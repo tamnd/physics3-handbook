@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.45pt" height="197.62pt" viewBox="0 0 279.45 197.62">
 <!-- figure a1-01-radec from figs/A1/a1-01-radec.py, function radec; fig:sky-radec -->
-<metadata id="m3-figure">{"name": "a1-01-radec", "source": "figs/A1/a1-01-radec.py", "function": "radec", "labels": ["fig:sky-radec"], "sha256": "43ff5059510a6ac9a1cf182cdb7e4db96e025357777fc6bfcd75b415fdf5b067", "alt": "A sphere seen from outside, with the north celestial pole P at the top and the south celestial pole P' at the bottom, joined by the axis. The celestial equator is a dashed circle round the middle, with the vernal equinox V on it. A star X is in the upper half. The great circle from P through X meets the equator at F. The arc from F up to X is the declination delta. The arc along the equator from V east to F is the right ascension alpha, here 60 degrees, or 4 hours."}</metadata>
+<metadata id="m3-figure">{"name": "a1-01-radec", "source": "figs/A1/a1-01-radec.py", "function": "radec", "labels": ["fig:sky-radec"], "sha256": "2a51e07670c0d73df20fba92b5f4d794f4aa8f27b0d01ac39954a3fc19a48414", "alt": "A sphere seen from outside, with the north celestial pole P at the top and the south celestial pole P' at the bottom, joined by the axis. The celestial equator is a dashed circle round the middle, with the vernal equinox V on it. A star X is in the upper half. The great circle from P through X meets the equator at F. The arc from F up to X is the declination delta. The arc along the equator from V east to F is the right ascension alpha, here 60 degrees, or 4 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="212.73pt" height="169.27pt" viewBox="0 0 212.73 169.27">
 <!-- figure m1-12-kepler-ellipse from figs/M1/m1-12-kepler-ellipse.py, function equal_areas; fig:kepler-ellipse -->
-<metadata id="m3-figure">{"name": "m1-12-kepler-ellipse", "source": "figs/M1/m1-12-kepler-ellipse.py", "function": "equal_areas", "labels": ["fig:kepler-ellipse"], "sha256": "48658ec6b427910cc70eaeb93982b5bc395ed09ec84bf22643d0f6e078359d5f", "alt": "An ellipse with the attracting body at the right-hand focus. Three shaded slices start at the focus: a short wide one at the near end, one on the upper side, and a long thin one at the far end. Each slice is swept in the same time and has the same area. Dots on the ellipse at equal steps of time are far apart near the focus and close together at the far end."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-kepler-ellipse", "source": "figs/M1/m1-12-kepler-ellipse.py", "function": "equal_areas", "labels": ["fig:kepler-ellipse"], "sha256": "48658ec6b427910cc70eaeb93982b5bc395ed09ec84bf22643d0f6e078359d5f", "sidecar": "2384c1371154d3c5919d18df385c4b6b7ff79982565b3d57c87eb3666f30209d", "alt": "An ellipse with the attracting body at the right-hand focus. Three shaded slices start at the focus: a short wide one at the near end, one on the upper side, and a long thin one at the far end. Each slice is swept in the same time and has the same area. Dots on the ellipse at equal steps of time are far apart near the focus and close together at the far end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

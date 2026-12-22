@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="183.7pt" height="149.98pt" viewBox="0 0 183.7 149.98">
 <!-- figure m1-12-exr-spring-orbit from figs/M1/m1-12-exr-spring-orbit.py, function spring_orbit; fig:exr-spring-orbit -->
-<metadata id="m3-figure">{"name": "m1-12-exr-spring-orbit", "source": "figs/M1/m1-12-exr-spring-orbit.py", "function": "spring_orbit", "labels": ["fig:exr-spring-orbit"], "sha256": "dd4f2357569ad03bc5e4017c090e8b36ff7683cd728faacc156818994c1d631f", "alt": "A graph of energy against r. A dashed curve falls from the top near r = 0, a dashed parabola rises from zero, and their sum is a solid U-shaped well with its lowest point at r_c. A horizontal line E cuts the well at two points, r_1 and r_2."}</metadata>
+<metadata id="m3-figure">{"name": "m1-12-exr-spring-orbit", "source": "figs/M1/m1-12-exr-spring-orbit.py", "function": "spring_orbit", "labels": ["fig:exr-spring-orbit"], "sha256": "dd4f2357569ad03bc5e4017c090e8b36ff7683cd728faacc156818994c1d631f", "sidecar": "83cf4ef439685cd2de937931807cd163f2b25a0d03926ab72991b37f290b6cb1", "alt": "A graph of energy against r. A dashed curve falls from the top near r = 0, a dashed parabola rises from zero, and their sum is a solid U-shaped well with its lowest point at r_c. A horizontal line E cuts the well at two points, r_1 and r_2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.69pt" height="133.27pt" viewBox="0 0 253.69 133.27">
 <!-- figure e1-05-boundary from figs/E1/e1-05-boundary.py, function boundary; fig:cap-boundary -->
-<metadata id="m3-figure">{"name": "e1-05-boundary", "source": "figs/E1/e1-05-boundary.py", "function": "boundary", "labels": ["fig:cap-boundary"], "sha256": "e6dbce22308800649e0a25eeadd61aace3ddd1f2ae2b5dbd6ba03074999e5283", "alt": "A gently curved surface of a metal, with the metal tinted below it and plus signs along the surface. Inside the metal a label says E equals zero. At a point on the right, an arrow E points straight out of the surface, along the unit normal n, with the size sigma over epsilon zero. At a point on the left, a dashed arrow along the surface is crossed out."}</metadata>
+<metadata id="m3-figure">{"name": "e1-05-boundary", "source": "figs/E1/e1-05-boundary.py", "function": "boundary", "labels": ["fig:cap-boundary"], "sha256": "e6dbce22308800649e0a25eeadd61aace3ddd1f2ae2b5dbd6ba03074999e5283", "sidecar": "14c5c37238ede6ba68e75c1673125461f388389bd24137ca27fa813c173cae8f", "alt": "A gently curved surface of a metal, with the metal tinted below it and plus signs along the surface. Inside the metal a label says E equals zero. At a point on the right, an arrow E points straight out of the surface, along the unit normal n, with the size sigma over epsilon zero. At a point on the left, a dashed arrow along the surface is crossed out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

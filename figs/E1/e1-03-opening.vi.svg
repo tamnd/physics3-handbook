@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.56pt" height="145.17pt" viewBox="0 0 377.56 145.17">
 <!-- figure e1-03-opening from figs/E1/e1-03-opening.py, function opening; fig:gau-opening -->
-<metadata id="m3-figure">{"name": "e1-03-opening", "source": "figs/E1/e1-03-opening.py", "function": "opening", "labels": ["fig:gau-opening"], "sha256": "35b841ed896eb535a6f074e04ea44a7a2947d2af5ea9646388140f73d537b33c", "alt": "(a) A sphere covered with many small positive charges, and a point P at distance r from its centre. (b) A graph of the field against r over R from 0 to 3. Dots computed from the 2000 charges are zero inside the sphere. Outside, they lie on the curve of a single point charge at the centre, which falls as one over r squared."}</metadata>
+<metadata id="m3-figure">{"name": "e1-03-opening", "source": "figs/E1/e1-03-opening.py", "function": "opening", "labels": ["fig:gau-opening"], "sha256": "0c6af8297f8d567a5a2839d5a3f4d1e1c67172791fcdf2982562411aed0f6904", "sidecar": "9ef55909bf77989b111363f29942b29ebc61ee5b39b743f2b886e12ade1f89d8", "alt": "(a) A sphere covered with many small positive charges, and a point P at distance r from its centre. (b) A graph of the field against r over R from 0 to 3. Dots computed from the 2000 charges are zero inside the sphere. Outside, they lie on the curve of a single point charge at the centre, which falls as one over r squared."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

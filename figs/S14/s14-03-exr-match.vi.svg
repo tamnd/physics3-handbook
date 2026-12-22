@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="326.31pt" height="154.78pt" viewBox="0 0 326.31 154.78">
 <!-- figure s14-03-exr-match from figs/S14/s14-03-exr-match.py, function match; fig:acc-exr-match -->
-<metadata id="m3-figure">{"name": "s14-03-exr-match", "source": "figs/S14/s14-03-exr-match.py", "function": "match", "labels": ["fig:acc-exr-match"], "sha256": "d14d62cc3447e95d696e1ac5c6827875ea2d63221dee055eba8c00f8c7c11e26", "alt": "Six small graphs with no numbers. Top row, velocity v against time t: (a) a flat line above the time axis; (b) a straight line that rises from 0; (c) a straight line that falls to 0 at the end. Bottom row, position x against time t, each starting at 0: (d) a curve that rises and flattens at the end; (e) a straight line that rises; (f) a curve that starts flat and bends upward."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-exr-match", "source": "figs/S14/s14-03-exr-match.py", "function": "match", "labels": ["fig:acc-exr-match"], "sha256": "d14d62cc3447e95d696e1ac5c6827875ea2d63221dee055eba8c00f8c7c11e26", "sidecar": "8ba76a4008523760e6c39cead411a7961983052a60bf145855c357aaa87966cf", "alt": "Six small graphs with no numbers. Top row, velocity v against time t: (a) a flat line above the time axis; (b) a straight line that rises from 0; (c) a straight line that falls to 0 at the end. Bottom row, position x against time t, each starting at 0: (d) a curve that rises and flattens at the end; (e) a straight line that rises; (f) a curve that starts flat and bends upward."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

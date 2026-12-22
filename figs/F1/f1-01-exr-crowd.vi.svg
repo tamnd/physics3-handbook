@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="299.01pt" height="152.18pt" viewBox="0 0 299.01 152.18">
 <!-- figure f1-01-exr-crowd from figs/F1/f1-01-exr-crowd.py, function crowd; fig:fer-exr-crowd -->
-<metadata id="m3-figure">{"name": "f1-01-exr-crowd", "source": "figs/F1/f1-01-exr-crowd.py", "function": "crowd", "labels": ["fig:fer-exr-crowd"], "sha256": "7ccc67d6da89262d1705404eb442341b09ba351f667f2952fb5c1745f4fdcad1", "alt": "Two panels. Panel a: a rectangle 100 m wide and 80 m from front to back, with a dark bar marked stage along the top side and a small square inside marked sample. Panel b: a square 5 m by 5 m, seen from above, with 50 dots spread over it, one for each head."}</metadata>
+<metadata id="m3-figure">{"name": "f1-01-exr-crowd", "source": "figs/F1/f1-01-exr-crowd.py", "function": "crowd", "labels": ["fig:fer-exr-crowd"], "sha256": "7ccc67d6da89262d1705404eb442341b09ba351f667f2952fb5c1745f4fdcad1", "sidecar": "30d755b0b0120ba474eefecbce8b81d77661f152ee4117e45f727461cd753874", "alt": "Two panels. Panel a: a rectangle 100 m wide and 80 m from front to back, with a dark bar marked stage along the top side and a small square inside marked sample. Panel b: a square 5 m by 5 m, seen from above, with 50 dots spread over it, one for each head."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

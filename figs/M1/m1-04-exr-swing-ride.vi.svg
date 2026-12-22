@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="195.27pt" height="180.2pt" viewBox="0 0 195.27 180.2">
 <!-- figure m1-04-exr-swing-ride from figs/M1/m1-04-exr-swing-ride.py, function swing; fig:exr-swing-ride -->
-<metadata id="m3-figure">{"name": "m1-04-exr-swing-ride", "source": "figs/M1/m1-04-exr-swing-ride.py", "function": "swing", "labels": ["fig:exr-swing-ride"], "sha256": "3ee19be7a249bcf7d7c36373e9e25ab6554f9122eece8a108e72ee5b772f15ad", "alt": "A swing ride seen from the side. A tall mast stands on the ground and carries a turning top. A chain of length 5.0 metres hangs from the rim of the top, 3.0 metres from the axis of the mast, and holds a seat. The chain makes the angle 35 degrees with the vertical."}</metadata>
+<metadata id="m3-figure">{"name": "m1-04-exr-swing-ride", "source": "figs/M1/m1-04-exr-swing-ride.py", "function": "swing", "labels": ["fig:exr-swing-ride"], "sha256": "3ee19be7a249bcf7d7c36373e9e25ab6554f9122eece8a108e72ee5b772f15ad", "sidecar": "9435be97dcd65aebb7d5dd3fa530b28ec80b2c1e56596c2bf03ca6a4171e16d1", "alt": "A swing ride seen from the side. A tall mast stands on the ground and carries a turning top. A chain of length 5.0 metres hangs from the rim of the top, 3.0 metres from the axis of the mast, and holds a seat. The chain makes the angle 35 degrees with the vertical."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

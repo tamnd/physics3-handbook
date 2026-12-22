@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="322.51pt" height="142.81pt" viewBox="0 0 322.51 142.81">
 <!-- figure s14-03-strips from figs/S14/s14-03-strips.py, function strips; fig:acc-strips -->
-<metadata id="m3-figure">{"name": "s14-03-strips", "source": "figs/S14/s14-03-strips.py", "function": "strips", "labels": ["fig:acc-strips"], "sha256": "c2fb6d5801f6b176a99aab3c9b35b0baa9ec0d6297dc8a042d0faee7a0725fa5", "alt": "A graph of velocity v from 0 to 25 m/s against time t from 0 to 12 s, with a curve that rises steeply at first and then less steeply. Under the curve are twelve thin shaded strips, each 1 s wide, whose tops are close to the curve. The strip from 7 s to 8 s is darker and is marked v Δt."}</metadata>
+<metadata id="m3-figure">{"name": "s14-03-strips", "source": "figs/S14/s14-03-strips.py", "function": "strips", "labels": ["fig:acc-strips"], "sha256": "c2fb6d5801f6b176a99aab3c9b35b0baa9ec0d6297dc8a042d0faee7a0725fa5", "sidecar": "f5387704563fcb3142682372bf8b11de339b26081348b79e5fdef18cff5249df", "alt": "A graph of velocity v from 0 to 25 m/s against time t from 0 to 12 s, with a curve that rises steeply at first and then less steeply. Under the curve are twelve thin shaded strips, each 1 s wide, whose tops are close to the curve. The strip from 7 s to 8 s is darker and is marked v Δt."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

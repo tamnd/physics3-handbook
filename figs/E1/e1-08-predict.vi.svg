@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.25pt" height="140.83pt" viewBox="0 0 289.25 140.83">
 <!-- figure e1-08-predict from figs/E1/e1-08-predict.py, function predict; fig:bsv-predict -->
-<metadata id="m3-figure">{"name": "e1-08-predict", "source": "figs/E1/e1-08-predict.py", "function": "predict", "labels": ["fig:bsv-predict"], "sha256": "24e55b3c46b1b9937ea3f8a9a6eef82af4f789546469804f8d8625d840269bb2", "alt": "(a) Two long vertical wires side by side, each with an arrow up for the current I, and a question mark between them. (b) Two coils seen from the side, drawn as rows of turns with the same spacing: a thin coil of radius R and a coil three times as wide, of radius 3R, each with the current I, and a question mark between them."}</metadata>
+<metadata id="m3-figure">{"name": "e1-08-predict", "source": "figs/E1/e1-08-predict.py", "function": "predict", "labels": ["fig:bsv-predict"], "sha256": "24e55b3c46b1b9937ea3f8a9a6eef82af4f789546469804f8d8625d840269bb2", "sidecar": "66fdf2532e1803d162bf2c118a9caa8657d778740f0747342a388e8b4dc23116", "alt": "(a) Two long vertical wires side by side, each with an arrow up for the current I, and a question mark between them. (b) Two coils seen from the side, drawn as rows of turns with the same spacing: a thin coil of radius R and a coil three times as wide, of radius 3R, each with the current I, and a question mark between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

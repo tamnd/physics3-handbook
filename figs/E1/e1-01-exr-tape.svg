@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.72pt" height="148.58pt" viewBox="0 0 250.72 148.58">
 <!-- figure e1-01-exr-tape from figs/E1/e1-01-exr-tape.py, function exr_tape; fig:chg-exr-tape -->
-<metadata id="m3-figure">{"name": "e1-01-exr-tape", "source": "figs/E1/e1-01-exr-tape.py", "function": "exr_tape", "labels": ["fig:chg-exr-tape"], "sha256": "cdec1a9c340fed062667ed18119d68ee881f1bac4e082b557aad359ad4f794da", "alt": "Three strips of tape hang from a shelf: T, X and B. T and X bend away from each other. Question marks are drawn between X and B, and between X and a finger."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-exr-tape", "source": "figs/E1/e1-01-exr-tape.py", "function": "exr_tape", "labels": ["fig:chg-exr-tape"], "sha256": "b9f078c60d07790927c3bb66863fddec1be9aa781622ec0280d8cadaff5280e2", "alt": "Three strips of tape hang from a shelf: T, X and B. T and X bend away from each other. Question marks are drawn between X and B, and between X and a finger."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

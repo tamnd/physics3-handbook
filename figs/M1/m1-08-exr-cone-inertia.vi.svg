@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="157.48pt" height="197.44pt" viewBox="0 0 157.48 197.44">
 <!-- figure m1-08-exr-cone-inertia from figs/M1/m1-08-exr-cone-inertia.py, function cone; fig:exr-cone-inertia -->
-<metadata id="m3-figure">{"name": "m1-08-exr-cone-inertia", "source": "figs/M1/m1-08-exr-cone-inertia.py", "function": "cone", "labels": ["fig:exr-cone-inertia"], "sha256": "55370f58eee6eac5792c38ff168bbe9143fce8c36a8956f66409952c43f9cde3", "alt": "A solid cone with its tip down and its round base up, seen from the side, with its axis drawn dashed and vertical. A thin horizontal slice at the height z above the tip is shaded; its radius rho and its thickness dz are marked. The base has the radius R, and the height of the cone is H."}</metadata>
+<metadata id="m3-figure">{"name": "m1-08-exr-cone-inertia", "source": "figs/M1/m1-08-exr-cone-inertia.py", "function": "cone", "labels": ["fig:exr-cone-inertia"], "sha256": "55370f58eee6eac5792c38ff168bbe9143fce8c36a8956f66409952c43f9cde3", "sidecar": "20d8755d7b346e9ab35c7ba3fe466c5831dab2def6a363e432d781c12ea75d6b", "alt": "A solid cone with its tip down and its round base up, seen from the side, with its axis drawn dashed and vertical. A thin horizontal slice at the height z above the tip is shaded; its radius rho and its thickness dz are marked. The base has the radius R, and the height of the cone is H."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

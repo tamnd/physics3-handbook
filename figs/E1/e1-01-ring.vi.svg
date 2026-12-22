@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.74pt" height="178.55pt" viewBox="0 0 369.74 178.55">
 <!-- figure e1-01-ring from figs/E1/e1-01-ring.py, function ring; fig:chg-ring -->
-<metadata id="m3-figure">{"name": "e1-01-ring", "source": "figs/E1/e1-01-ring.py", "function": "ring", "labels": ["fig:chg-ring"], "sha256": "c4f8418d556d7d928b7f74df149b9d0ae0cf203f794f96df13a00cefa5698674", "alt": "Left: a ring of eight positive charges seen at a slant, with a charge Q on the axis above the centre. The forces from two opposite ring charges are drawn, each split into an axial part and a sideways part; the sideways parts cancel. Right: the axial force on Q against z over R, from 0 to 4. It rises from zero, peaks at z equal R over the square root of 2, and falls; a dashed curve shows the point charge law, which it meets at large z."}</metadata>
+<metadata id="m3-figure">{"name": "e1-01-ring", "source": "figs/E1/e1-01-ring.py", "function": "ring", "labels": ["fig:chg-ring"], "sha256": "aec689b27ff2a3392727480a136616ef142a3a7e6f312f3a95fcf6e0e11a4d28", "sidecar": "bc13a33f3ad1c7fb843826cc8a97b31cf5edcb617dd18968d61d40499f54cf72", "alt": "Left: a ring of eight positive charges seen at a slant, with a charge Q on the axis above the centre. The forces from two opposite ring charges are drawn, each split into an axial part and a sideways part; the sideways parts cancel. Right: the axial force on Q against z over R, from 0 to 4. It rises from zero, peaks at z equal R over the square root of 2, and falls; a dashed curve shows the point charge law, which it meets at large z."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185.45pt" height="124.48pt" viewBox="0 0 185.45 124.48">
 <!-- figure m1-09-exr-helicopter-tail from figs/M1/m1-09-exr-helicopter-tail.py, function heli; fig:exr-helicopter-tail -->
-<metadata id="m3-figure">{"name": "m1-09-exr-helicopter-tail", "source": "figs/M1/m1-09-exr-helicopter-tail.py", "function": "heli", "labels": ["fig:exr-helicopter-tail"], "sha256": "f66b0e9438aa5893017aae61e66d5e03cc0d5fa3fd52b8c2072f5d5f23559a41", "alt": "A helicopter seen from above. The main rotor blades turn counterclockwise round the shaft, with a curved arrow. A long tail goes to the right; at its end, 7.5 metres from the shaft, the tail rotor pushes with a force arrow F at right angles to the tail."}</metadata>
+<metadata id="m3-figure">{"name": "m1-09-exr-helicopter-tail", "source": "figs/M1/m1-09-exr-helicopter-tail.py", "function": "heli", "labels": ["fig:exr-helicopter-tail"], "sha256": "f66b0e9438aa5893017aae61e66d5e03cc0d5fa3fd52b8c2072f5d5f23559a41", "sidecar": "9db2e04d5293597fb74fc553788771f35805dfb85b39e6395cde2c01a2d44592", "alt": "A helicopter seen from above. The main rotor blades turn counterclockwise round the shaft, with a curved arrow. A long tail goes to the right; at its end, 7.5 metres from the shaft, the tail rotor pushes with a force arrow F at right angles to the tail."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

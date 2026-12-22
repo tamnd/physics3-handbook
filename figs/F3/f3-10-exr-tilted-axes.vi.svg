@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="239.1pt" height="131.61pt" viewBox="0 0 239.1 131.61">
 <!-- figure f3-10-exr-tilted-axes from figs/F3/f3-10-exr-tilted-axes.py, function tilted; fig:mtx-exr-tilted-axes -->
-<metadata id="m3-figure">{"name": "f3-10-exr-tilted-axes", "source": "figs/F3/f3-10-exr-tilted-axes.py", "function": "tilted", "labels": ["fig:mtx-exr-tilted-axes"], "sha256": "0e200821f2520c4f52d3cc2d11effc854e62d0c0b777c5a6162ada8e00769b32", "alt": "A ramp rising to the right at 25 degrees, with a box on its slope. From a corner of the drawing, the axes x across and y up are drawn in ink, and the axes x prime, up the slope, and y prime, out of the slope, in the accent colour. From the middle of the box an arrow points straight down, the weight m g."}</metadata>
+<metadata id="m3-figure">{"name": "f3-10-exr-tilted-axes", "source": "figs/F3/f3-10-exr-tilted-axes.py", "function": "tilted", "labels": ["fig:mtx-exr-tilted-axes"], "sha256": "aafe9831eaeb8041ce0cb793d7af33e1d2c8ab63f4f17a73a72a96b5d46a7be0", "sidecar": "873d57574ff0f2ed6d6357a47756fb03cde3b98680ccca2867bd9fca484aa1c8", "alt": "A ramp rising to the right at 25 degrees, with a box on its slope. From a corner of the drawing, the axes x across and y up are drawn in ink, and the axes x prime, up the slope, and y prime, out of the slope, in the accent colour. From the middle of the box an arrow points straight down, the weight m g."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

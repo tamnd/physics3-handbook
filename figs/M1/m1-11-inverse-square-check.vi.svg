@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.51pt" height="203.05pt" viewBox="0 0 264.51 203.05">
 <!-- figure m1-11-inverse-square-check from figs/M1/m1-11-inverse-square-check.py, function check; fig:inverse-square-check -->
-<metadata id="m3-figure">{"name": "m1-11-inverse-square-check", "source": "figs/M1/m1-11-inverse-square-check.py", "function": "check", "labels": ["fig:inverse-square-check"], "sha256": "ddcd9d8e8fa46866503301c24bb5f0c7cee05880e0231d8e250c9cf014ed1f0e", "alt": "A log-log graph of the acceleration toward the centre against the distance from the centre, from one million to ten billion metres. For the Earth, a line of slope minus 2 starts at the apple at the ground, 9.81 metres per second squared, and passes through the point of the Moon. For Jupiter, the four large moons lie on a second straight line; its fitted slope is minus 2.000."}</metadata>
+<metadata id="m3-figure">{"name": "m1-11-inverse-square-check", "source": "figs/M1/m1-11-inverse-square-check.py", "function": "check", "labels": ["fig:inverse-square-check"], "sha256": "ddcd9d8e8fa46866503301c24bb5f0c7cee05880e0231d8e250c9cf014ed1f0e", "sidecar": "07e5c01fe1d159e8a473fb23abe3ada5566ad029a8126ca136c4672d99dfa137", "alt": "A log-log graph of the acceleration toward the centre against the distance from the centre, from one million to ten billion metres. For the Earth, a line of slope minus 2 starts at the apple at the ground, 9.81 metres per second squared, and passes through the point of the Moon. For Jupiter, the four large moons lie on a second straight line; its fitted slope is minus 2.000."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
