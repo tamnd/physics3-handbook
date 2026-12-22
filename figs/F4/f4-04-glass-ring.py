@@ -63,10 +63,10 @@ def glass_ring(a, b, c):
     g.axes("t", "\\text{signal}", xunit="ms", xticks=[0, 5, 10], yticks=[-2, -1, 0, 1, 2], grid=False, xat=-2)
     b.path([g(0, 0.0), g(10, 0.0)], color="muted", width=style.GRID)
     g.curve((TF * 1000, FINE), color="accent", width=style.VECTOR)
-    b.caption = "the first \\qty{10}{ms}"
+    b.caption = "the first 10 ms"
 
     h = ph.Frame(c, (0, 3000), (-80, 0), box=(0, 0, 1.9, 1.5))
-    h.axes("\\nu", "", xunit="Hz", yunit="dB", xticks=[0, 1000, 2000, 3000], xticklabels=["0", "1000", "", "3000"],
-           yticks=[-80, -60, -40, -20, 0], grid=False, xat=-80)
+    h.axes("\\nu", "\\text{level}", xunit="Hz", yunit="dB", xticks=[0, 1000, 2000, 3000],
+           xticklabels=["0", "1000", "", "3000"], yticks=[-80, -60, -40, -20, 0], grid=False, xat=-80)
     h.curve((NU[KEEP], np.clip(DB[KEEP], -80, 0)), color="accent", width=style.CTRL)
     c.caption = "the spectrum"

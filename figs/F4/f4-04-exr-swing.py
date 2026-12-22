@@ -34,4 +34,4 @@ def exr_swing(c):
     c.path([f(0, LIM), f(41, LIM)], color="ink", width=style.CTRL, dash="dashed")
     for n, a in zip(N, AN, strict=True):
         f.point(float(n), float(a), r=1.6, hollow=False, color="accent")
-    c.label(f(30, LIM), "38.4\\ \\mathrm{cm}", pos="below", size="small")
+    c.label(f(10, LIM), "38.4\\ \\mathrm{cm}", pos="above", size="small")

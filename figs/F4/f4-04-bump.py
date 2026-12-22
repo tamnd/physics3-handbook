@@ -68,18 +68,18 @@ def bump_fig(a, b):
     f.curve((X, dbump(X)), color="ink", width=style.VECTOR, dash="dashed")
     f.point(0.0, P0, r=1.6)
     a.label(f(0.55, 0.4), "\\varphi", pos="above", size="small")
-    a.label(f(1.2, -0.8), "\\varphi'", pos="right", size="small")
+    a.label(f(1.45, -0.85), "\\varphi'", pos="right", size="small")
     a.caption = "a test function"
 
-    g = ph.Frame(b, (-2, 0), (-0.6, 0.4), box=(0, 0, 2.3, 1.6))
+    g = ph.Frame(b, (-2, 0), (-0.8, 0.4), box=(0, 0, 2.3, 1.6))
     g.axes("\\varepsilon", "\\langle T, \\varphi\\rangle", xticks=[-2, -1, 0],
            xticklabels=["0.01", "0.1", "1"],
-           yticks=[-0.6, -0.4, -0.2, 0, 0.2, 0.4], grid=False, xat=-0.6)
+           yticks=[-0.8, -0.6, -0.4, -0.2, 0, 0.2, 0.4], grid=False, xat=-0.8)
     b.path([g(-2, 0.0), g(0, 0.0)], color="muted", width=style.GRID)
     for y in (P0, -D0):
         b.path([g(-2, y), g(0, y)], color="ink", width=style.CTRL, dash="dashed")
     g.curve((LE, VALS[:, 0]), color="series1", width=style.CURVE, dash=style.SERIES_DASH[0])
     g.curve((LE, VALS[:, 1]), color="series2", width=style.CURVE, dash=style.SERIES_DASH[1])
-    b.label(g(-1.95, P0), "\\varphi(0)", pos="above", size="small")
-    b.label(g(-1.95, -D0), "-\\varphi'(0)", pos="below", size="small")
+    b.label(g(-1.5, P0), "\\varphi(0)", pos="above", size="small")
+    b.label(g(-1.5, -D0), "-\\varphi'(0)", pos="below", size="small")
     b.caption = "the rules on $\\varphi$"

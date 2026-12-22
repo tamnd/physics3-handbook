@@ -1,3 +1,3 @@
 # The labels of figs/F4/f4-04-exr-rc.py in Vietnamese.
-'$\text{voltage}$': '$\text{điện áp}$'
+'$\text{voltage}\;(\mathrm{V})$': '$\text{điện áp}\;(\mathrm{V})$'
 'A rectangle of height 1 from 0 to 2 milliseconds, drawn as the input, and the output, which starts at 0, climbs with a bending curve to 0.86 at the end of the pulse, then falls smoothly towards zero, to about 0.12 at 4 milliseconds.': 'Hình chữ nhật cao 1 từ 0 tới 2 mili giây, là tín hiệu vào, và tín hiệu ra: bắt đầu tại 0, tăng theo đường cong lên 0,86 ở cuối xung, rồi giảm trơn về không, còn khoảng 0,12 tại 4 mili giây.'

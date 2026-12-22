@@ -40,11 +40,11 @@ def glass_decay(a, b):
     g.axes("t", "\\text{residual}", xunit="s", xticks=[0, 0.25, 0.5, 0.75, 1], xticklabels=["0", "", "0.5", "", "1"],
            yticks=[-0.1, -0.05, 0, 0.05, 0.1], yticklabels=["-0.1", "", "0", "", "0.1"], grid=False, xat=-0.1)
     b.path([g(0, 0.0), g(1, 0.0)], color="muted", width=style.GRID)
-    for i, (fit, t, a, r, end) in enumerate(zip(FITS, (T1, T2), (A1, A2), RES, (1.0, 0.6), strict=True)):
+    for i, (fit, t, amp, r, end) in enumerate(zip(FITS, (T1, T2), (A1, A2), RES, (1.0, 0.6), strict=True)):
         col, hollow = f"series{i + 1}", i == 1
         xs = np.linspace(0, end, 121)
         f.curve((xs, fit(xs)), color=col, width=style.VECTOR, dash=style.SERIES_DASH[i])
-        for tk, ak, rk in zip(t, a, r, strict=True):
+        for tk, ak, rk in zip(t, amp, r, strict=True):
             f.point(float(tk), math.log(ak), r=1.8, hollow=hollow, color=col)
             g.point(float(tk), float(rk), r=1.8, hollow=hollow, color=col)
     a.label(f(0.65, -0.9), "880\\ \\mathrm{Hz}", pos="right", size="small")
