@@ -5033,3 +5033,34 @@ entries:
     home: F4
     source: university textbooks
     note: the function that is constant along the field lines or streamlines of a plane field
+  # F4, chapter 4
+  - en: Dirac delta
+    vi: hàm delta Dirac
+    home: F4
+    source: university textbooks
+    note: the limit of narrow pulses of area 1; as a generalized function, the rule that gives each test function its value at 0
+  - en: point-source density
+    vi: mật độ của nguồn điểm
+    home: F4
+    source: translation of the English term
+    note: the density of a point, line or surface charge written with deltas
+  - en: impulse response
+    vi: đáp ứng xung
+    home: F4
+    source: university textbooks
+    note: the answer of a linear system at rest to a unit kick
+  - en: response by convolution
+    vi: đáp ứng bằng tích chập
+    home: F4
+    source: translation of the English term
+    note: the answer to any force as the convolution of the force with the impulse response
+  - en: distribution
+    vi: hàm suy rộng
+    home: F4
+    source: university textbooks
+    note: the distribution of Schwartz, a rule on test functions; not phân bố, which is kept for distributions of probability
+  - en: test function
+    vi: hàm thử
+    home: F4
+    source: university textbooks
+    note: a smooth function that is zero outside a bounded interval

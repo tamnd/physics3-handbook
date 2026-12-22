@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-04-exr-quadrupole.py in Vietnamese.
+'(a)~three charges, $qd^2 = 1$': '(a)~ba điện tích, $qd^2 = 1$'
+'(b)~the limit, $\varepsilon = 0.1$': '(b)~giới hạn, $\varepsilon = 0.1$'
+'(a) Two sets of three narrow spikes against x: for the wider spacing, small spikes up at minus 0.5 and 0.5 and a spike down twice as deep at 0; for the closer spacing, the same pattern four times as tall, with the spike down reaching about minus 255. (b) One smooth curve: a deep dip to about minus 400 at 0 between two bumps up of about 178 on either side.': '(a) Hai bộ ba gai hẹp theo x: với khoảng cách rộng hơn, các gai nhỏ hướng lên tại âm 0,5 và 0,5 và một gai hướng xuống sâu gấp đôi tại 0; với khoảng cách hẹp hơn, cùng dạng ấy nhưng cao gấp bốn, gai xuống tới khoảng âm 255. (b) Một đường trơn: chỗ lõm sâu tới khoảng âm 400 tại 0 giữa hai bướu lên cao khoảng 178 ở hai bên.'

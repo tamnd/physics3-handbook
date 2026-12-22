@@ -36,6 +36,24 @@ title: Solutions
 3. $1/\qty{0.50}{ms} = \qty{2.0}{kHz}$.
 :::
 
+::: answer chk:dlt-response
+1. The position is still $0$, and the velocity is $\qty{0.050}{N s}/\qty{0.20}{kg} = \qty{0.25}{m/s}$.
+2. The step in $h(t - t')$ is zero for $t' > t$. A kick that comes later than $t$ has not yet acted.
+3. Almost none. The second ring starts half a period later, opposite to the first, and cancels it. What is left is the part $1 - e^{-\gamma T_0/2}$ that the damping took from the first.
+:::
+
+::: answer chk:dlt-distributions
+1. A function that is zero at every $x \ne 0$ has the integral $0$ against any $f$, whatever its value at $0$. The sifting rule asks for $f(0)$, which need not be $0$.
+2. $\langle\delta', \varphi\rangle = -\varphi'(0)$. Here $\varphi'(0)$ is the bump at $0$, $e^{-1}$, so the number is $-0.367879$.
+3. $\langle x\,\delta', \varphi\rangle = \langle\delta', x\varphi\rangle = -(x\varphi)'(0) = -\varphi(0) = \langle -\delta, \varphi\rangle$ for every $\varphi$.
+:::
+
+::: answer chk:dlt-glass-lab
+1. The decay time is $\tau = Q/\pi f$. With the same $Q$ the higher mode has the shorter $\tau$, so the lowest note is the last one left.
+2. The line is \qty{0.80}{Hz} wide, so the steps $1/T$ of the transform must be several times finer. Four points across it need steps of \qty{0.20}{Hz}, a record of \qty{5}{s}.
+3. Yes. The weights become $0.936$ at \qty{880}{Hz} and $0.618$ at \qty{2311}{Hz}, so the ratio falls by the factor $0.690$, from $0.515$ to $0.355$.
+:::
+
 ## Exercises
 
 ::: answer exr:dlt-predict-check
@@ -208,4 +226,145 @@ $$ \sum_n f(n) = \sum_m\tilde{f}(2\pi m) . $$
 (c) The term $m = 0$ is $\sigma\sqrt{2\pi}$, the area of the Gaussian, and the terms $m = \pm 1$ add $2\sigma\sqrt{2\pi}\,e^{-2\pi^2\sigma^2}$. For $\sigma = 1$ they add $2\times 2.5066\times e^{-19.74} = 1.3\times 10^{-8}$, so the sum $2.506628288$ is larger than $\sqrt{2\pi} = 2.506628275$ by that much. For $\sigma = 0.5$ they add $2\times 1.2533\times e^{-4.935} = 0.018027$, so the sum is $1.271342$, larger than $1.253314$ by $1.44\,\%$.
 
 (d) The sum of the samples is an estimate of the area, and the copies of the spectrum at $2\pi m$ are its error. This is @eq:ftr-copies of Chapter 3 at $\omega = 0$. Sampling once per unit is good when the transform is small at $2\pi$, so for a Gaussian of $\sigma$ near $1$ the error is tiny. For $\sigma = 0.5$ the samples are too sparse, and @fig:dlt-exr-poisson shows the copies that overlap.
+:::
+
+::: answer exr:dlt-kick-spring
+(a) \qty{0.60}{m/s}. (b) $h(t) = \Theta(t)\,\sin(20t)/10$ in metres per newton second, with $t$ in seconds. (c) \qty{3.0}{cm}.
+:::
+
+::: solution exr:dlt-kick-spring
+(a) The kick changes the momentum by $J$ and leaves the position at $0$, by @eq:dlt-jump. The speed is $J/m = \qty{0.30}{N s}/\qty{0.50}{kg} = \qty{0.60}{m/s}$.
+
+(b) With no damping, $\gamma = 0$ and $\omega_\mathrm{d} = \omega_0 = \sqrt{k/m} = \sqrt{\qty{200}{N/m}/\qty{0.50}{kg}} = \qty{20}{rad/s}$. Then @eq:dlt-impulse-response gives $h(t) = \Theta(t)\,\sin(\omega_0 t)/m\omega_0$, and $m\omega_0 = \qty{10}{kg/s}$.
+
+(c) The motion is $J\,h(t) = (\qty{0.30}{N s}/\qty{10}{kg/s})\,\sin 20t$, so the amplitude is \qty{0.030}{m}. The same follows from $v/\omega_0 = 0.60/20$.
+:::
+
+::: hint exr:dlt-half-sine-ring
+In (a), write $h$ with $\operatorname{Im}\,e^{(-\gamma + i\omega_\mathrm{d})(t - t')}$, and take $e^{(-\gamma + i\omega_\mathrm{d})(t - \tau/2)}$ out of the integral. In (b), write $\sin(\pi t/\tau)$ with two exponentials.
+:::
+
+::: answer exr:dlt-half-sine-ring
+(c) $0.993$, $0.936$ and $0.443$. (d) When $\omega_0\tau/2 = 3\pi/2$, so $\tau = 3/2f_0 = \qty{1.705}{ms}$.
+:::
+
+::: solution exr:dlt-half-sine-ring
+(a) After the push, $t > \tau$ and the whole push lies inside the integral of @eq:dlt-convolution. With $h(t) = \operatorname{Im}\,e^{(-\gamma + i\omega_\mathrm{d})t}/m\omega_\mathrm{d}$ for $t > 0$,
+$$ x(t) = \frac{1}{m\omega_\mathrm{d}}\operatorname{Im}\left[e^{(-\gamma + i\omega_\mathrm{d})(t - \tau/2)}\,C\right] , \qquad C = \int_0^\tau F(t')\,e^{(\gamma - i\omega_\mathrm{d})(t' - \tau/2)}\,\mathrm{d}t' . $$
+A kick $J$ at $\tau/2$ gives the same with $C = J$. A complex $C$ shifts the phase of the ring and scales its size by $\lvert C\rvert/J$.
+
+(b) For the mode of @ex:dlt-kick-ring, $\gamma\tau$ is at most $0.055$ for the pushes here, so $e^{\gamma(t' - \tau/2)}$ stays within $3\,\%$ of $1$. Also $\omega_\mathrm{d} \approx \omega_0$. Then $\lvert C\rvert = \lvert\int F\,e^{-i\omega_0 t'}\,\mathrm{d}t'\rvert = \lvert\tilde{F}(\omega_0)\rvert$, since a factor $e^{i\omega_0\tau/2}$ has the size $1$. The half sine is $F = (\pi J/2\tau)\sin(\pi t/\tau)$ on $0 < t < \tau$. Writing the sine with exponentials and integrating,
+$$ \int_0^\tau\sin\frac{\pi t}{\tau}\,e^{i\omega t}\,\mathrm{d}t = \frac{(\pi/\tau)(1 + e^{i\omega\tau})}{(\pi/\tau)^2 - \omega^2} , $$
+whose size is $(\pi/\tau)\,2\lvert\cos(\omega\tau/2)\rvert/\lvert(\pi/\tau)^2 - \omega^2\rvert$. Times $\pi J/2\tau$, this gives $\lvert\tilde{F}(\omega)\rvert/J = \lvert\cos(\omega\tau/2)\rvert/\lvert 1 - (\omega\tau/\pi)^2\rvert$.
+
+(c) At \qty{880}{Hz}, $\omega_0\tau = 0.5529$, $1.6588$ and $5.5292$ for the three lengths. The factor is $0.99278$, $0.93638$ and $0.44326$. The damping changes these by less than one part in $3000$: the integral $C$ computed in full gives $0.99278$, $0.93639$ and $0.44337$.
+
+(d) The factor is zero where the cosine is zero and the denominator is not, first at $\omega_0\tau/2 = 3\pi/2$. At $\omega_0\tau = \pi$ the cosine and the denominator vanish together, and the factor is $\pi/4$ there. So the first push that leaves no ring lasts $\tau = 3\pi/\omega_0 = 3/2f_0 = \qty{1.705}{ms}$, one and a half periods. Such a push speeds the mass up and slows it down in equal parts.
+:::
+
+::: answer exr:dlt-swing-kicks
+(a) \qty{3.82}{cm}. (c) \qty{38.4}{cm}. (d) After 22 kicks.
+:::
+
+::: solution exr:dlt-swing-kicks
+(a) As in @exr:dlt-predict-check, the kick gives $J/m = \qty{0.080}{m/s}$, and with $\omega_0 = \qty{2.094}{rad/s}$ the amplitude is $A_1 = J/m\omega_0 = \qty{0.0382}{m}$.
+
+(b) The damping rate is $\gamma = \omega_0/2Q$, so in one period $\gamma T = \pi/Q = 0.10472$. Each kick starts a ring $J\,h(t - nT)$. At the moment of a kick, every earlier ring passes the bottom moving forward, in step with the new one. For $Q = 30$ the damped period differs from $T$ by one part in $7000$, which does not matter over 40 swings. So the rings add their amplitudes, each shrunk by $e^{-\gamma T}$ for each period of its age:
+$$ A_n = A_1\left(1 + e^{-\gamma T} + \dots + e^{-(n - 1)\gamma T}\right) = A_1\,\frac{1 - e^{-n\gamma T}}{1 - e^{-\gamma T}} . $$
+
+(c) As $n$ grows, $A_n \to A_1/(1 - e^{-\gamma T}) = 10.058\,A_1 = \qty{0.384}{m}$. Each kick then puts back what the damping takes in one period.
+
+(d) $A_n$ reaches $90\,\%$ of the limit when $e^{-n\gamma T} = 0.1$, so $n = \ln 10/\gamma T = 21.99$, at the 22nd kick.
+:::
+
+::: answer exr:dlt-step-response
+(a) $s(t) = (1/m\omega_0^2)[1 - e^{-\gamma t}(\cos\omega_\mathrm{d}t + (\gamma/\omega_\mathrm{d})\sin\omega_\mathrm{d}t)]$. (b) The bracket tends to $1$. (c) A step has no area at a single instant, so it gives no jump of momentum.
+:::
+
+::: solution exr:dlt-step-response
+(a) The answer to the unit step $\Theta(t)$ is, by @eq:dlt-convolution, $s(t) = \int_0^t h(u)\,\mathrm{d}u$ for $t > 0$. With
+$$ \int_0^t e^{-\gamma u}\sin\omega_\mathrm{d}u\,\mathrm{d}u = \frac{\omega_\mathrm{d} - e^{-\gamma t}(\gamma\sin\omega_\mathrm{d}t + \omega_\mathrm{d}\cos\omega_\mathrm{d}t)}{\gamma^2 + \omega_\mathrm{d}^2} $$
+and $\gamma^2 + \omega_\mathrm{d}^2 = \omega_0^2$, dividing by $m\omega_\mathrm{d}$ gives the $s(t)$ of @ex:dlt-square-push.
+
+(b) The factor $e^{-\gamma t}$ tends to $0$, so $s \to 1/m\omega_0^2 = 1/k$. A spring of stiffness $k$ under a steady force of \qty{1}{N} stretches by $1/k$ metres, as it should.
+
+(c) At $t = 0$ the bracket is $1 - 1 = 0$. Its derivative is $s' = h$, and $h(0^+) = 0$, so the velocity starts at $0$ too. A step of force has a finite size at each instant, and its impulse over a short interval shrinks with the interval. Only a delta in the force carries a finite impulse in no time, and only that makes the velocity jump.
+:::
+
+::: answer exr:dlt-transfer-peak
+(c) The peak is \qty{16.35}{\mu m/N} and the width \qty{17.6}{Hz}. (d) \qty{16.35}{\mu m}.
+:::
+
+::: solution exr:dlt-transfer-peak
+(a) At $\omega = \omega_0$ the real part of the bracket in @eq:dlt-transfer vanishes, and $\lvert\tilde{h}(\omega_0)\rvert = 1/2m\gamma\omega_0$. With $2\gamma = \omega_0/Q$ this is $Q/m\omega_0^2$.
+
+(b) Near the peak $\omega_0^2 - \omega^2 = (\omega_0 + \omega)(\omega_0 - \omega) \approx 2\omega_0(\omega_0 - \omega)$, and $2\gamma\omega \approx 2\gamma\omega_0$. So
+$$ \lvert\tilde{h}\rvert^2 \approx \frac{1}{4m^2\omega_0^2\left[(\omega_0 - \omega)^2 + \gamma^2\right]} , $$
+which is half its peak where $(\omega_0 - \omega)^2 = \gamma^2$.
+
+(c) With $m = \qty{0.10}{kg}$, $\omega_0 = \qty{5529.2}{rad/s}$ and $Q = 50$, the peak is $50/(0.10\times 5529.2^2) = \qty{1.6355e-5}{m/N}$, or \qty{16.35}{\mu m/N}. The full width is $2\gamma$ in angular frequency, so $2\gamma/2\pi = \gamma/\pi = \qty{17.6}{Hz}$ in hertz.
+
+(d) A steady force $F_0\cos\omega_0 t$ gives the steady motion of the amplitude $\lvert\tilde{h}(\omega_0)\rvert F_0 = \qty{16.35}{\mu m}$. It is $Q = 50$ times the stretch $F_0/k = \qty{0.327}{\mu m}$ under a steady force of the same size.
+:::
+
+::: answer exr:dlt-rc-pulse
+(a) $1 - e^{-t/\tau}$ volts during the pulse, and $(1 - e^{-2})\,e^{-(t - T)/\tau}$ volts after it, with $T = \qty{2.0}{ms}$. (b) \qty{0.865}{V} and \qty{0.117}{V}. (c) Both areas are \qty{2.0}{V.ms}.
+:::
+
+::: solution exr:dlt-rc-pulse
+(a) For $0 < t < T$, @eq:dlt-convolution gives $y(t) = \int_0^t e^{-(t - t')/\tau}\,\mathrm{d}t'/\tau \times \qty{1.0}{V} = 1 - e^{-t/\tau}$ in volts. For $t > T$ the integral stops at $T$, and $y(t) = e^{-t/\tau}(e^{T/\tau} - 1) = (1 - e^{-T/\tau})\,e^{-(t - T)/\tau}$.
+
+(b) At $t = T = 2\tau$, $y = 1 - e^{-2} = \qty{0.8647}{V}$. At \qty{4.0}{ms}, two time constants later, $y = 0.8647\,e^{-2} = \qty{0.1170}{V}$.
+
+(c) The area of a convolution is the product of the areas, since $\int\!\!\int h(t - t')\,x(t')\,\mathrm{d}t'\,\mathrm{d}t = \int h\,\mathrm{d}t \int x\,\mathrm{d}t'$. Here $\int h\,\mathrm{d}t = 1$, so the output keeps the area $\qty{1.0}{V}\times\qty{2.0}{ms}$ of the input. The filter only spreads the pulse in time.
+:::
+
+::: answer exr:dlt-distribution-rules
+(a) $-1$. (b) $2$. (c) $\langle\delta'(-x), \varphi\rangle = \varphi'(0) = -\langle\delta', \varphi\rangle$.
+:::
+
+::: solution exr:dlt-distribution-rules
+(a) With $\varphi = e^{x}\cos x$, $\varphi' = e^{x}(\cos x - \sin x)$ and $\varphi'(0) = 1$, so the integral is $-1$.
+
+(b) The second derivative of $x^2 + 3x$ is $2$ everywhere, so the integral is $2$.
+
+(c) A change of variable $u = -x$ moves the reflection onto the test function: $\langle T(-x), \varphi\rangle = \langle T, \psi\rangle$ with $\psi(x) = \varphi(-x)$. For $T = \delta'$ this is $-\psi'(0) = \varphi'(0) = -\langle\delta', \varphi\rangle$. So $\delta'(-x) = -\delta'(x)$, as the slope of an even pulse is odd.
+:::
+
+::: answer exr:dlt-bump-smooth
+(a) By induction, with $P_{n+1}(u) = u^2[P_n(u) - P_n'(u)]$ and $P_0 = 1$. (b) $u^k e^{-u} \to 0$ as $u = 1/x \to \infty$. (c) The bump is $g(1 - x^2)$.
+:::
+
+::: solution exr:dlt-bump-smooth
+(a) For $n = 0$, $P_0 = 1$. If $g^{(n)} = P_n(1/x)\,e^{-1/x}$, the chain rule with $\mathrm{d}(1/x)/\mathrm{d}x = -1/x^2$ gives
+$$ g^{(n+1)}(x) = \frac{1}{x^2}\left[P_n(1/x) - P_n'(1/x)\right]e^{-1/x} , $$
+which is again a polynomial in $1/x$ times $e^{-1/x}$.
+
+(b) Put $u = 1/x$. Each term of $P_n(u)\,e^{-u}$ is a constant times $u^k e^{-u}$, which tends to $0$ as $u \to \infty$ because the exponential grows faster than any power. So $g^{(n)}(x) \to 0$ as $x \to 0^+$. To the left every derivative is $0$. The difference quotient $[g^{(n)}(x) - 0]/x = u\,P_n(u)\,e^{-u}$ also tends to $0$, so $g^{(n+1)}(0)$ exists and is $0$. By induction $g$ has every derivative everywhere.
+
+(c) The bump is $\varphi(x) = g(1 - x^2)$, a smooth function of a polynomial, so it is smooth. Where $\lvert x\rvert \ge 1$, $1 - x^2 \le 0$ and $g$ is zero. So $\varphi$ is smooth and zero outside $(-1, 1)$, a test function.
+:::
+
+::: answer exr:dlt-quadrupole
+(c) The exact energy is \qty{-3.98668e-9}{J}, against \qty{-4.0e-9}{J} for the limit, a difference of $0.33\,\%$.
+:::
+
+::: solution exr:dlt-quadrupole
+(a) On a test function the three charges give $q[\varphi(d) + \varphi(-d) - 2\varphi(0)]$. The Taylor series makes this $q[d^2\varphi''(0) + d^4\varphi''''(0)/12 + \dots]$, which tends to $qd^2\,\varphi''(0) = \langle qd^2\,\delta'', \varphi\rangle$ as $d$ shrinks with $qd^2$ fixed.
+
+(b) The energy is $\int\rho V\,\mathrm{d}x$, and with $\rho = qd^2\,\delta''$ it is $qd^2\,V''(0)$. Moving the derivatives onto $V$ twice gives two minus signs, so the sign stays.
+
+(c) The exact energy is $qV_0[2\cos(d/a) - 2] = -2qV_0(1 - \cos 0.2) = -2\times\qty{1.0e-9}{C}\times\qty{100}{V}\times 0.0199334 = \qty{-3.98668e-9}{J}$. The limit gives $qd^2 V''(0) = -qd^2V_0/a^2 = \qty{-4.0e-9}{J}$. With $u = d/a$, the series $2(1 - \cos u) = u^2 - u^4/12$ gives the relative difference $u^2/12 = 0.33\,\%$, twice that of the dipole of @ex:dlt-dipole.
+:::
+
+::: answer exr:dlt-glass-lab-q
+(a) $1612$ cycles. (b) \qty{0.800}{Hz}, and a record of \qty{5.0}{s}. (c) \qty{0.500}{s}.
+:::
+
+::: solution exr:dlt-glass-lab-q
+(a) The amplitude falls to $1\,\%$ in the time $\tau\ln 100$, and $\tau = Q/\pi f$. The number of cycles is $f\tau\ln 100 = Q\ln 100/\pi = 1100\times 4.6052/\pi = 1612$.
+
+(b) The full width is $\gamma/\pi = 1/\pi\tau = f/Q = 880.4/1100 = \qty{0.800}{Hz}$. Four points across it need the step $1/T = \qty{0.200}{Hz}$, so a record of \qty{5.0}{s}. The ring has faded to $e^{-12.6}$ of its start by then. The rest of the record is quiet, but the long window still sets the fine step.
+
+(c) With the same $Q$, $\tau = Q/\pi f = 1100/(\pi\times\qty{700}{Hz}) = \qty{0.500}{s}$. The lower note rings longer, in proportion to its period.
 :::

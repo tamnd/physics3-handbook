@@ -1,7 +1,7 @@
 ---
 title: Công dọc theo một đường đi
 source: content/F3-mathematical-methods-for-physics-i/07-line-surface/01-lsi-work.md
-source_hash: "460bf790"
+source_hash: "08c5fc36"
 translator: agent
 reviewed_by: ""
 ---

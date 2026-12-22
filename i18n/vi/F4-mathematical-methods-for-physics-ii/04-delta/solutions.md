@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/solutions.md
-source_hash: "38aaccba"
+source_hash: "eb706064"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,24 @@ reviewed_by: ""
 1. $e^{-i\omega\times\qty{2}{ms}}$, có độ lớn $1$ ở mọi tần số, kể cả \qty{1}{kHz}.
 2. $\sin\omega_0 t = (e^{i\omega_0 t} - e^{-i\omega_0 t})/2i$ cho $-i\pi\,\delta(\omega - \omega_0) + i\pi\,\delta(\omega + \omega_0)$.
 3. $1/\qty{0.50}{ms} = \qty{2.0}{kHz}$.
+:::
+
+::: answer chk:dlt-response
+1. Vị trí vẫn là $0$, còn vận tốc là $\qty{0.050}{N s}/\qty{0.20}{kg} = \qty{0.25}{m/s}$.
+2. Hàm bậc thang trong $h(t - t')$ bằng không khi $t' > t$. Cú hích đến sau thời điểm $t$ chưa tác dụng.
+3. Gần như không còn gì. Tiếng ngân thứ hai bắt đầu chậm nửa chu kì, ngược pha với tiếng thứ nhất, nên triệt tiêu nó. Phần còn lại là $1 - e^{-\gamma T_0/2}$, phần mà tắt dần đã lấy đi khỏi tiếng thứ nhất.
+:::
+
+::: answer chk:dlt-distributions
+1. Hàm bằng không tại mọi $x \ne 0$ có tích phân với mọi $f$ bằng $0$, bất kể giá trị tại $0$. Quy tắc chọn lọc lại đòi $f(0)$, mà $f(0)$ không nhất thiết bằng $0$.
+2. $\langle\delta', \varphi\rangle = -\varphi'(0)$. Ở đây $\varphi'(0)$ bằng giá trị của hàm bướu tại $0$, tức $e^{-1}$, nên con số là $-0{,}367879$.
+3. $\langle x\,\delta', \varphi\rangle = \langle\delta', x\varphi\rangle = -(x\varphi)'(0) = -\varphi(0) = \langle -\delta, \varphi\rangle$ với mọi $\varphi$.
+:::
+
+::: answer chk:dlt-glass-lab
+1. Thời gian tắt dần là $\tau = Q/\pi f$. Với cùng $Q$, mode cao hơn có $\tau$ ngắn hơn, nên nốt thấp nhất là nốt còn lại sau cùng.
+2. Vạch rộng \qty{0.80}{Hz}, nên bước $1/T$ của biến đổi phải mịn hơn vài lần. Muốn có bốn điểm trên vạch thì cần bước \qty{0.20}{Hz}, tức bản ghi dài \qty{5}{s}.
+3. Có. Các trọng số thành $0{,}936$ tại \qty{880}{Hz} và $0{,}618$ tại \qty{2311}{Hz}, nên tỉ số giảm theo thừa số $0{,}690$, từ $0{,}515$ xuống $0{,}355$.
 :::
 
 ## Bài tập
@@ -212,4 +230,145 @@ $$ \sum_n f(n) = \sum_m\tilde{f}(2\pi m) . $$
 (c) Số hạng $m = 0$ là $\sigma\sqrt{2\pi}$, diện tích của hàm Gauss, còn các số hạng $m = \pm 1$ thêm vào $2\sigma\sqrt{2\pi}\,e^{-2\pi^2\sigma^2}$. Với $\sigma = 1$ chúng thêm $2\times 2{,}5066\times e^{-19{,}74} = 1{,}3\times 10^{-8}$, nên tổng $2{,}506628288$ lớn hơn $\sqrt{2\pi} = 2{,}506628275$ chừng ấy. Với $\sigma = 0{,}5$ chúng thêm $2\times 1{,}2533\times e^{-4{,}935} = 0{,}018027$, nên tổng là $1{,}271342$, lớn hơn $1{,}253314$ một lượng $1{,}44\,\%$.
 
 (d) Tổng các mẫu là ước lượng của diện tích, còn các bản sao của phổ tại $2\pi m$ là sai số của nó. Đây là @eq:ftr-copies của Chương 3 tại $\omega = 0$. Lấy mẫu mỗi đơn vị một lần là tốt khi biến đổi nhỏ tại $2\pi$, nên với hàm Gauss có $\sigma$ gần $1$ sai số nhỏ không đáng kể. Với $\sigma = 0{,}5$ các mẫu quá thưa, và @fig:dlt-exr-poisson cho thấy các bản sao chồng lên nhau.
+:::
+
+::: answer exr:dlt-kick-spring
+(a) \qty{0.60}{m/s}. (b) $h(t) = \Theta(t)\,\sin(20t)/10$ tính bằng mét trên niutơn giây, với $t$ tính bằng giây. (c) \qty{3.0}{cm}.
+:::
+
+::: solution exr:dlt-kick-spring
+(a) Theo @eq:dlt-jump, cú hích đổi động lượng một lượng $J$ và giữ vị trí ở $0$. Tốc độ là $J/m = \qty{0.30}{N s}/\qty{0.50}{kg} = \qty{0.60}{m/s}$.
+
+(b) Không có tắt dần nên $\gamma = 0$ và $\omega_\mathrm{d} = \omega_0 = \sqrt{k/m} = \sqrt{\qty{200}{N/m}/\qty{0.50}{kg}} = \qty{20}{rad/s}$. Khi đó @eq:dlt-impulse-response cho $h(t) = \Theta(t)\,\sin(\omega_0 t)/m\omega_0$, với $m\omega_0 = \qty{10}{kg/s}$.
+
+(c) Chuyển động là $J\,h(t) = (\qty{0.30}{N s}/\qty{10}{kg/s})\,\sin 20t$, nên biên độ là \qty{0.030}{m}. Công thức $v/\omega_0 = 0{,}60/20$ cho cùng kết quả.
+:::
+
+::: hint exr:dlt-half-sine-ring
+Ở (a), viết $h$ qua $\operatorname{Im}\,e^{(-\gamma + i\omega_\mathrm{d})(t - t')}$, rồi đưa $e^{(-\gamma + i\omega_\mathrm{d})(t - \tau/2)}$ ra ngoài tích phân. Ở (b), viết $\sin(\pi t/\tau)$ bằng hai hàm mũ.
+:::
+
+::: answer exr:dlt-half-sine-ring
+(c) $0{,}993$, $0{,}936$ và $0{,}443$. (d) Khi $\omega_0\tau/2 = 3\pi/2$, tức $\tau = 3/2f_0 = \qty{1.705}{ms}$.
+:::
+
+::: solution exr:dlt-half-sine-ring
+(a) Sau cú đẩy thì $t > \tau$, và cả cú đẩy nằm trong tích phân của @eq:dlt-convolution. Với $h(t) = \operatorname{Im}\,e^{(-\gamma + i\omega_\mathrm{d})t}/m\omega_\mathrm{d}$ khi $t > 0$,
+$$ x(t) = \frac{1}{m\omega_\mathrm{d}}\operatorname{Im}\left[e^{(-\gamma + i\omega_\mathrm{d})(t - \tau/2)}\,C\right] , \qquad C = \int_0^\tau F(t')\,e^{(\gamma - i\omega_\mathrm{d})(t' - \tau/2)}\,\mathrm{d}t' . $$
+Cú hích $J$ tại $\tau/2$ cho cùng biểu thức với $C = J$. Khi $C$ là số phức, pha của tiếng ngân bị dịch và độ lớn nhân với $\lvert C\rvert/J$.
+
+(b) Với mode của @ex:dlt-kick-ring, $\gamma\tau$ không quá $0{,}055$ cho các cú đẩy ở đây, nên $e^{\gamma(t' - \tau/2)}$ lệch khỏi $1$ không quá $3\,\%$. Ngoài ra $\omega_\mathrm{d} \approx \omega_0$. Khi đó $\lvert C\rvert = \lvert\int F\,e^{-i\omega_0 t'}\,\mathrm{d}t'\rvert = \lvert\tilde{F}(\omega_0)\rvert$, vì thừa số $e^{i\omega_0\tau/2}$ có độ lớn $1$. Nửa hình sin là $F = (\pi J/2\tau)\sin(\pi t/\tau)$ trên $0 < t < \tau$. Viết hàm sin bằng các hàm mũ rồi tích phân,
+$$ \int_0^\tau\sin\frac{\pi t}{\tau}\,e^{i\omega t}\,\mathrm{d}t = \frac{(\pi/\tau)(1 + e^{i\omega\tau})}{(\pi/\tau)^2 - \omega^2} , $$
+có độ lớn $(\pi/\tau)\,2\lvert\cos(\omega\tau/2)\rvert/\lvert(\pi/\tau)^2 - \omega^2\rvert$. Nhân với $\pi J/2\tau$ ta được $\lvert\tilde{F}(\omega)\rvert/J = \lvert\cos(\omega\tau/2)\rvert/\lvert 1 - (\omega\tau/\pi)^2\rvert$.
+
+(c) Tại \qty{880}{Hz}, ba độ dài cho $\omega_0\tau = 0{,}5529$, $1{,}6588$ và $5{,}5292$. Thừa số bằng $0{,}99278$, $0{,}93638$ và $0{,}44326$. Tắt dần làm các số này đổi chưa tới một phần $3000$: tính đủ tích phân $C$ cho $0{,}99278$, $0{,}93639$ và $0{,}44337$.
+
+(d) Thừa số bằng không khi hàm cos bằng không mà mẫu số khác không, lần đầu tại $\omega_0\tau/2 = 3\pi/2$. Tại $\omega_0\tau = \pi$, hàm cos và mẫu số cùng triệt tiêu, và thừa số ở đó bằng $\pi/4$. Vậy cú đẩy đầu tiên không để lại tiếng ngân kéo dài $\tau = 3\pi/\omega_0 = 3/2f_0 = \qty{1.705}{ms}$, một chu kì rưỡi. Cú đẩy như thế làm vật nhanh lên rồi chậm lại một lượng bằng nhau.
+:::
+
+::: answer exr:dlt-swing-kicks
+(a) \qty{3.82}{cm}. (c) \qty{38.4}{cm}. (d) Sau 22 cú hích.
+:::
+
+::: solution exr:dlt-swing-kicks
+(a) Như trong @exr:dlt-predict-check, cú hích cho $J/m = \qty{0.080}{m/s}$, và với $\omega_0 = \qty{2.094}{rad/s}$ biên độ là $A_1 = J/m\omega_0 = \qty{0.0382}{m}$.
+
+(b) Hệ số tắt dần là $\gamma = \omega_0/2Q$, nên trong một chu kì $\gamma T = \pi/Q = 0{,}10472$. Mỗi cú hích khởi tiếng ngân $J\,h(t - nT)$. Vào lúc có cú hích, mọi tiếng ngân trước đó đều đang qua điểm thấp nhất theo chiều tiến, cùng nhịp với tiếng mới. Với $Q = 30$, chu kì tắt dần lệch khỏi $T$ một phần $7000$, không đáng kể trong 40 lần đu. Vậy các tiếng ngân cộng biên độ, mỗi tiếng bị thu nhỏ $e^{-\gamma T}$ lần cho mỗi chu kì tuổi:
+$$ A_n = A_1\left(1 + e^{-\gamma T} + \dots + e^{-(n - 1)\gamma T}\right) = A_1\,\frac{1 - e^{-n\gamma T}}{1 - e^{-\gamma T}} . $$
+
+(c) Khi $n$ tăng, $A_n \to A_1/(1 - e^{-\gamma T}) = 10{,}058\,A_1 = \qty{0.384}{m}$. Khi đó mỗi cú hích bù lại đúng phần tắt dần lấy đi trong một chu kì.
+
+(d) $A_n$ đạt $90\,\%$ giới hạn khi $e^{-n\gamma T} = 0{,}1$, tức $n = \ln 10/\gamma T = 21{,}99$, ở cú hích thứ 22.
+:::
+
+::: answer exr:dlt-step-response
+(a) $s(t) = (1/m\omega_0^2)[1 - e^{-\gamma t}(\cos\omega_\mathrm{d}t + (\gamma/\omega_\mathrm{d})\sin\omega_\mathrm{d}t)]$. (b) Biểu thức trong ngoặc tiến về $1$. (c) Bậc thang không có diện tích tại một thời điểm, nên không làm động lượng nhảy.
+:::
+
+::: solution exr:dlt-step-response
+(a) Theo @eq:dlt-convolution, đáp ứng với bậc thang đơn vị $\Theta(t)$ là $s(t) = \int_0^t h(u)\,\mathrm{d}u$ khi $t > 0$. Với
+$$ \int_0^t e^{-\gamma u}\sin\omega_\mathrm{d}u\,\mathrm{d}u = \frac{\omega_\mathrm{d} - e^{-\gamma t}(\gamma\sin\omega_\mathrm{d}t + \omega_\mathrm{d}\cos\omega_\mathrm{d}t)}{\gamma^2 + \omega_\mathrm{d}^2} $$
+và $\gamma^2 + \omega_\mathrm{d}^2 = \omega_0^2$, chia cho $m\omega_\mathrm{d}$ ta được hàm $s(t)$ của @ex:dlt-square-push.
+
+(b) Thừa số $e^{-\gamma t}$ tiến về $0$, nên $s \to 1/m\omega_0^2 = 1/k$. Lò xo độ cứng $k$ dưới lực không đổi \qty{1}{N} giãn $1/k$ mét, đúng như mong đợi.
+
+(c) Tại $t = 0$ biểu thức trong ngoặc bằng $1 - 1 = 0$. Đạo hàm là $s' = h$, mà $h(0^+) = 0$, nên vận tốc cũng bắt đầu từ $0$. Bậc thang lực có độ lớn hữu hạn tại mỗi thời điểm, nên xung lượng của nó trên khoảng ngắn co lại theo khoảng đó. Chỉ hàm delta trong lực mới mang xung lượng hữu hạn trong thời gian bằng không, và chỉ nó làm vận tốc nhảy.
+:::
+
+::: answer exr:dlt-transfer-peak
+(c) Đỉnh là \qty{16.35}{\mu m/N} và bề rộng \qty{17.6}{Hz}. (d) \qty{16.35}{\mu m}.
+:::
+
+::: solution exr:dlt-transfer-peak
+(a) Tại $\omega = \omega_0$ phần thực của ngoặc trong @eq:dlt-transfer triệt tiêu, và $\lvert\tilde{h}(\omega_0)\rvert = 1/2m\gamma\omega_0$. Với $2\gamma = \omega_0/Q$ kết quả là $Q/m\omega_0^2$.
+
+(b) Gần đỉnh $\omega_0^2 - \omega^2 = (\omega_0 + \omega)(\omega_0 - \omega) \approx 2\omega_0(\omega_0 - \omega)$, và $2\gamma\omega \approx 2\gamma\omega_0$. Vậy
+$$ \lvert\tilde{h}\rvert^2 \approx \frac{1}{4m^2\omega_0^2\left[(\omega_0 - \omega)^2 + \gamma^2\right]} , $$
+bằng nửa đỉnh khi $(\omega_0 - \omega)^2 = \gamma^2$.
+
+(c) Với $m = \qty{0.10}{kg}$, $\omega_0 = \qty{5529.2}{rad/s}$ và $Q = 50$, đỉnh là $50/(0{,}10\times 5529{,}2^2) = \qty{1.6355e-5}{m/N}$, tức \qty{16.35}{\mu m/N}. Toàn bề rộng theo tần số góc là $2\gamma$, nên theo héc là $2\gamma/2\pi = \gamma/\pi = \qty{17.6}{Hz}$.
+
+(d) Lực điều hòa $F_0\cos\omega_0 t$ cho dao động dừng có biên độ $\lvert\tilde{h}(\omega_0)\rvert F_0 = \qty{16.35}{\mu m}$. Con số này gấp $Q = 50$ lần độ giãn $F_0/k = \qty{0.327}{\mu m}$ dưới lực không đổi cùng độ lớn.
+:::
+
+::: answer exr:dlt-rc-pulse
+(a) $1 - e^{-t/\tau}$ vôn trong lúc có xung, và $(1 - e^{-2})\,e^{-(t - T)/\tau}$ vôn sau xung, với $T = \qty{2.0}{ms}$. (b) \qty{0.865}{V} và \qty{0.117}{V}. (c) Cả hai diện tích đều bằng \qty{2.0}{V.ms}.
+:::
+
+::: solution exr:dlt-rc-pulse
+(a) Khi $0 < t < T$, @eq:dlt-convolution cho $y(t) = \int_0^t e^{-(t - t')/\tau}\,\mathrm{d}t'/\tau \times \qty{1.0}{V} = 1 - e^{-t/\tau}$ tính bằng vôn. Khi $t > T$ tích phân dừng ở $T$, và $y(t) = e^{-t/\tau}(e^{T/\tau} - 1) = (1 - e^{-T/\tau})\,e^{-(t - T)/\tau}$.
+
+(b) Tại $t = T = 2\tau$, $y = 1 - e^{-2} = \qty{0.8647}{V}$. Tại \qty{4.0}{ms}, sau thêm hai hằng số thời gian, $y = 0{,}8647\,e^{-2} = \qty{0.1170}{V}$.
+
+(c) Diện tích của tích chập bằng tích các diện tích, vì $\int\!\!\int h(t - t')\,x(t')\,\mathrm{d}t'\,\mathrm{d}t = \int h\,\mathrm{d}t \int x\,\mathrm{d}t'$. Ở đây $\int h\,\mathrm{d}t = 1$, nên lối ra giữ diện tích $\qty{1.0}{V}\times\qty{2.0}{ms}$ của lối vào. Mạch lọc chỉ trải xung ra theo thời gian.
+:::
+
+::: answer exr:dlt-distribution-rules
+(a) $-1$. (b) $2$. (c) $\langle\delta'(-x), \varphi\rangle = \varphi'(0) = -\langle\delta', \varphi\rangle$.
+:::
+
+::: solution exr:dlt-distribution-rules
+(a) Với $\varphi = e^{x}\cos x$ thì $\varphi' = e^{x}(\cos x - \sin x)$ và $\varphi'(0) = 1$, nên tích phân bằng $-1$.
+
+(b) Đạo hàm cấp hai của $x^2 + 3x$ bằng $2$ ở mọi nơi, nên tích phân bằng $2$.
+
+(c) Đổi biến $u = -x$ chuyển phép lật sang hàm thử: $\langle T(-x), \varphi\rangle = \langle T, \psi\rangle$ với $\psi(x) = \varphi(-x)$. Với $T = \delta'$ ta được $-\psi'(0) = \varphi'(0) = -\langle\delta', \varphi\rangle$. Vậy $\delta'(-x) = -\delta'(x)$, giống như độ dốc của xung chẵn là hàm lẻ.
+:::
+
+::: answer exr:dlt-bump-smooth
+(a) Quy nạp, với $P_{n+1}(u) = u^2[P_n(u) - P_n'(u)]$ và $P_0 = 1$. (b) $u^k e^{-u} \to 0$ khi $u = 1/x \to \infty$. (c) Hàm bướu là $g(1 - x^2)$.
+:::
+
+::: solution exr:dlt-bump-smooth
+(a) Với $n = 0$, $P_0 = 1$. Nếu $g^{(n)} = P_n(1/x)\,e^{-1/x}$ thì quy tắc đạo hàm hàm hợp với $\mathrm{d}(1/x)/\mathrm{d}x = -1/x^2$ cho
+$$ g^{(n+1)}(x) = \frac{1}{x^2}\left[P_n(1/x) - P_n'(1/x)\right]e^{-1/x} , $$
+lại là đa thức theo $1/x$ nhân với $e^{-1/x}$.
+
+(b) Đặt $u = 1/x$. Mỗi số hạng của $P_n(u)\,e^{-u}$ là hằng số nhân $u^k e^{-u}$, tiến về $0$ khi $u \to \infty$ vì hàm mũ tăng nhanh hơn mọi lũy thừa. Vậy $g^{(n)}(x) \to 0$ khi $x \to 0^+$. Bên trái mọi đạo hàm đều bằng $0$. Tỉ sai phân $[g^{(n)}(x) - 0]/x = u\,P_n(u)\,e^{-u}$ cũng tiến về $0$, nên $g^{(n+1)}(0)$ tồn tại và bằng $0$. Theo quy nạp, $g$ có mọi đạo hàm ở mọi nơi.
+
+(c) Hàm bướu là $\varphi(x) = g(1 - x^2)$, hàm trơn của một đa thức, nên trơn. Khi $\lvert x\rvert \ge 1$ thì $1 - x^2 \le 0$ và $g$ bằng không. Vậy $\varphi$ trơn và bằng không ngoài $(-1, 1)$, tức là hàm thử.
+:::
+
+::: answer exr:dlt-quadrupole
+(c) Năng lượng chính xác là \qty{-3.98668e-9}{J}, so với \qty{-4.0e-9}{J} của giới hạn, chênh nhau $0{,}33\,\%$.
+:::
+
+::: solution exr:dlt-quadrupole
+(a) Trên hàm thử, ba điện tích cho $q[\varphi(d) + \varphi(-d) - 2\varphi(0)]$. Chuỗi Taylor biến biểu thức này thành $q[d^2\varphi''(0) + d^4\varphi''''(0)/12 + \dots]$, tiến tới $qd^2\,\varphi''(0) = \langle qd^2\,\delta'', \varphi\rangle$ khi $d$ co lại mà $qd^2$ giữ nguyên.
+
+(b) Năng lượng là $\int\rho V\,\mathrm{d}x$, và với $\rho = qd^2\,\delta''$ nó bằng $qd^2\,V''(0)$. Chuyển đạo hàm sang $V$ hai lần cho hai dấu trừ, nên dấu không đổi.
+
+(c) Năng lượng chính xác là $qV_0[2\cos(d/a) - 2] = -2qV_0(1 - \cos 0{,}2) = -2\times\qty{1.0e-9}{C}\times\qty{100}{V}\times 0{,}0199334 = \qty{-3.98668e-9}{J}$. Giới hạn cho $qd^2 V''(0) = -qd^2V_0/a^2 = \qty{-4.0e-9}{J}$. Với $u = d/a$, chuỗi $2(1 - \cos u) = u^2 - u^4/12$ cho độ chênh tương đối $u^2/12 = 0{,}33\,\%$, gấp đôi của lưỡng cực trong @ex:dlt-dipole.
+:::
+
+::: answer exr:dlt-glass-lab-q
+(a) $1612$ chu kì. (b) \qty{0.800}{Hz}, và bản ghi \qty{5.0}{s}. (c) \qty{0.500}{s}.
+:::
+
+::: solution exr:dlt-glass-lab-q
+(a) Biên độ giảm còn $1\,\%$ sau thời gian $\tau\ln 100$, với $\tau = Q/\pi f$. Số chu kì là $f\tau\ln 100 = Q\ln 100/\pi = 1100\times 4{,}6052/\pi = 1612$.
+
+(b) Toàn bề rộng là $\gamma/\pi = 1/\pi\tau = f/Q = 880{,}4/1100 = \qty{0.800}{Hz}$. Muốn có bốn điểm trên bề rộng đó thì cần bước $1/T = \qty{0.200}{Hz}$, tức bản ghi \qty{5.0}{s}. Đến lúc đó tiếng ngân đã nhỏ còn $e^{-12{,}6}$ so với lúc đầu. Phần còn lại của bản ghi im lặng, nhưng cửa sổ dài vẫn quyết định bước mịn.
+
+(c) Với cùng $Q$, $\tau = Q/\pi f = 1100/(\pi\times\qty{700}{Hz}) = \qty{0.500}{s}$. Nốt thấp hơn ngân lâu hơn, tỉ lệ với chu kì của nó.
 :::

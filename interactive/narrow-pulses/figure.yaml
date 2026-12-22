@@ -1,0 +1,39 @@
+# F4, chapter 4, fig:dlt-narrow-pulses. The Gaussian pulse delta_eps of eq:dlt-families for a width eps that the
+# reader sets, with its running area, computed from a formula, not simulated. The peak is 1/(eps sqrt(2 pi)) and the
+# area is 1 for every eps; the integral against cos x is exp(-eps^2/2), which tends to cos 0 = 1 (the sifting rule).
+# At eps = 0.25, the start, the pulse is the third curve of the still picture figs/F4/f4-04-narrow-pulses.py, with
+# the peak 1.596 of its caption; the muted curves are its widest pulse, eps = 1.
+inputs:
+  - key: eps
+    label:
+      en: "Width of the pulse, <var>ε</var>"
+      vi: "Độ rộng của xung, <var>ε</var>"
+    min: 0.1
+    max: 1
+    step: 0.005
+    start: 0.25
+readout:
+  - key: peak
+    label:
+      en: "peak"
+      vi: "đỉnh"
+    unit: ""
+    digits: 3
+  - key: cosint
+    label: "∫ <var>δ</var><sub><var>ε</var></sub>(<var>x</var>) cos <var>x</var> d<var>x</var>"
+    unit: ""
+    digits: 4
+say:
+  wide:
+    en: "Computed from a formula. With ε = {eps} the pulse has the peak {peak} and the area 1. Against cos x it gives {cosint}, still short of cos 0 = 1."
+    vi: "Tính từ công thức. Với ε = {eps} xung có đỉnh {peak} và diện tích 1. Tích phân với cos x cho {cosint}, còn kém cos 0 = 1."
+  narrow:
+    en: "Computed from a formula. With ε = {eps} the pulse is tall and narrow, with the peak {peak}, and its area is still 1. Against cos x it gives {cosint}, close to cos 0 = 1."
+    vi: "Tính từ công thức. Với ε = {eps} xung cao và hẹp, đỉnh {peak}, mà diện tích vẫn bằng 1. Tích phân với cos x cho {cosint}, gần cos 0 = 1."
+checks:
+  - in: {eps: 0.25}
+    out: {peak: 1.5957691216057308, cosint: 0.9692332344763441, say: wide}
+  - in: {eps: 1}
+    out: {peak: 0.3989422804014327, cosint: 0.6065306597126334, say: wide}
+  - in: {eps: 0.1}
+    out: {peak: 3.989422804014327, cosint: 0.9950124791926823, say: narrow}
