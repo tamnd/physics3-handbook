@@ -1,12 +1,12 @@
 ---
 title: Hình dạng của quỹ đạo
 source: content/M1-mechanics/12-orbits/04-orbit-shape.md
-source_hash: "46acdbf0"
+source_hash: "ed6f8dbe"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Thế năng hiệu dụng cho bạn biết vật vào gần đến đâu và ra xa đến đâu. Nó không cho biết hình dạng của đường đi giữa hai điểm quay lui. Để có hình dạng, ta cần $r$ là hàm của góc $\theta$, không phải của thời gian. Một phép đổi biến biến phương trình xuyên tâm thành phương trình của một dao động tử, mà bạn đã biết cách giải, và nghiệm là một đường conic có tâm lực ở một tiêu điểm. Đó là định luật I Kepler.
+Hãy vẽ hai đường tròn cùng tâm, rồi vẽ một đường đi chạm mỗi đường tròn một lần trong mỗi vòng. Hình quả trứng làm được điều đó. Elip cũng được, và cả một hình bầu dục chưa ai đặt tên cũng được. Thế năng hiệu dụng cho bạn hai đường tròn, nhưng không cho hình dạng của đường đi ở giữa. Để có hình dạng, ta cần $r$ là hàm của góc $\theta$, không phải của thời gian. Một phép đổi biến biến phương trình xuyên tâm thành phương trình của một dao động tử, mà bạn đã biết cách giải. Nghiệm là một đường conic có tâm lực ở một tiêu điểm. Đó là định luật 1 Kepler.
 
 ## Phương trình Binet {#sec:binet}
 
@@ -36,15 +36,15 @@ Quỹ đạo theo biến $u = 1/r$. (a) $u$ theo $\theta$ với $e = 0{,}5$: m�
 $$ r\left( 1 + e\cos(\theta - \varpi) \right) = p, \qquad p = \frac{L^2}{GMm^2}. $$ {#eq:orbit}
 :::
 
-So sánh @eq:orbit với @eq:ellipse-polar. Chúng là cùng một đường cong, với góc được đo từ hướng $\varpi$. Với $e < 1$, quỹ đạo là một elip có tâm lực ở một tiêu điểm, với [tham số tiêu]{.idx} $p$ và tâm sai $e$. Điểm cận tâm nằm theo hướng $\theta = \varpi$, nơi côsin bằng 1. Vậy các quỹ đạo liên kết của bài toán Kepler là những elip có Mặt Trời ở một tiêu điểm. Đó là định luật I Kepler, @law:kepler-first, giờ được suy ra từ định luật II Newton và định luật vạn vật hấp dẫn.
+So sánh @eq:orbit với @eq:ellipse-polar. Chúng là cùng một đường cong, với góc được đo từ hướng $\varpi$. Với $e < 1$, quỹ đạo là một elip có tâm lực ở một tiêu điểm, với [tham số tiêu]{.idx} $p$ và tâm sai $e$. Điểm cận tâm nằm theo hướng $\theta = \varpi$, nơi côsin bằng 1. Vậy các quỹ đạo liên kết của bài toán Kepler là những elip có Mặt Trời ở một tiêu điểm. Đó là định luật 1 Kepler, @law:kepler-first, giờ được suy ra từ định luật 2 Newton và định luật vạn vật hấp dẫn.
 
-Hằng số $p$ chỉ được xác định bởi động lượng góc. Các hằng số $e$ và $\varpi$ được xác định bởi điều kiện ban đầu: $e$ quyết định hình dạng, còn $\varpi$ xoay quỹ đạo trong mặt phẳng của nó.
+Trong ba hằng số, $p$ chỉ do động lượng góc quyết định. Hai hằng số còn lại, $e$ và $\varpi$, do điều kiện ban đầu quyết định: $e$ quyết định hình dạng, còn $\varpi$ xoay quỹ đạo trong mặt phẳng của nó.
 
 ::: lean der:kepler-first-law
 Lean kiểm tra @eq:orbit cho một đơn vị khối lượng, dưới dạng $r(1 + e\cos(\theta - \varpi)) = h^2/\mu$ với $h = L/m$ và $\mu = G(M + m)$. Nó không đi qua phương trình Binet. Nó lấy $e$ và $\varpi$ là độ lớn và hướng của vectơ tâm sai của @der:eccentricity-vector, và suy ra phương trình từ tính không đổi của vectơ đó, theo con đường của phép suy luận tiếp theo. Chuyển động được giả thiết là nằm trong một mặt phẳng, và vật không bao giờ ở tại tâm.
 :::
 
-Có một con đường thứ hai dẫn đến quỹ đạo, hoàn toàn không cần phương trình vi phân. Nó dùng một vectơ bảo toàn thứ ba, hướng về điểm cận tâm.
+Có một cách thứ hai để tìm quỹ đạo, hoàn toàn không cần phương trình vi phân. Quỹ đạo liên kết khép kín, nên điểm cận tâm luôn nằm theo cùng một hướng. Điều đó gợi ý rằng còn một vectơ bảo toàn nữa, hướng về điểm cận tâm.
 
 ::: derivation der:eccentricity-vector (Vectơ tâm sai không đổi)
 Định nghĩa vectơ
@@ -68,13 +68,13 @@ Một quỹ đạo không khép kín. Lực là lực tỉ lệ nghịch với b
 Các quỹ đạo $r = p/(1 + e\cos\theta)$ có cùng $p$ và tiêu điểm $F$: đường tròn $e = 0$, các elip $e = 0{,}5$ và $e = 0{,}8$, parabol $e = 1$ và hypebol $e = 1{,}5$. Tất cả đều đi qua hai điểm cách $F$ một khoảng $p$ ở phía trên và phía dưới. Trên trang web, bạn chọn $e$ bằng một thanh trượt và quan sát quỹ đạo chuyển qua cả bốn loại.
 :::
 
-Người Hi Lạp biết bốn đường cong này là giao tuyến của một mặt nón với một mặt phẳng, @fig:conic-sections, và đó là nguồn gốc của tên gọi conic. Apollonius viết một cuốn sách về chúng vào khoảng năm 200 trước Công nguyên. Mười tám thế kỉ sau, người ta thấy chúng chính là quỹ đạo của các hành tinh và sao chổi.
+Cắt một mặt nón bằng một mặt phẳng như trong @fig:conic-sections, bạn được bốn đường cong này. Người Hi Lạp nghiên cứu chúng như những giao tuyến như thế, và đó là nguồn gốc của tên gọi conic. Apollonius viết một cuốn sách về chúng vào khoảng năm 200 trước Công nguyên. Mười tám thế kỉ sau, người ta thấy chúng chính là quỹ đạo của các hành tinh và sao chổi.
 
 ::: figure fig:conic-sections {fig=m1-12-conic-sections width=1.0 alt="Bốn hình vẽ cùng một mặt nón kép, hai mặt nón nối với nhau đỉnh chạm đỉnh. Trong mỗi hình, một mặt phẳng cắt mặt nón. Một mặt phẳng nằm ngang cho một đường tròn, một mặt phẳng nghiêng cho một elip, một mặt phẳng dốc bằng sườn của mặt nón cho một parabol, và một mặt phẳng thẳng đứng cho một hypebol có một phần trên nửa nón trên và một phần trên nửa nón dưới."}
 Bốn đường conic là giao tuyến của một mặt nón kép với một mặt phẳng. (a) Một mặt phẳng vuông góc với trục cho một đường tròn. (b) Một mặt phẳng nghiêng ít hơn đường sinh của mặt nón cho một elip. (c) Một mặt phẳng song song với một đường sinh cho một parabol. (d) Một mặt phẳng dốc hơn cắt cả hai nửa của mặt nón và cho hai nhánh của một hypebol.
 :::
 
-Một vật đi theo loại quỹ đạo nào? Mục 12.3 nói rằng năng lượng quyết định vật có bị giữ lại hay không. Vậy $e$ phải phụ thuộc vào $E$.
+Một vật đi theo loại nào trong bốn loại? Theo Mục 12.3, năng lượng quyết định vật có bị giữ lại hay không. Vậy $e$ phải phụ thuộc vào $E$.
 
 ::: derivation der:eccentricity-energy (Tâm sai từ năng lượng và động lượng góc)
 Tại điểm cận tâm, $r_p = p/(1 + e)$ và vận tốc vuông góc với bán kính, nên $\dot r = 0$ và $E = U_\text{eff}(r_p)$. Với $L^2/m = GMm\,p$ từ @eq:orbit,
@@ -89,7 +89,7 @@ Vậy $e < 1$ khi $E < 0$, $e = 1$ khi $E = 0$, và $e > 1$ khi $E > 0$, như @f
 Tâm sai theo năng lượng với một giá trị của động lượng góc, $e = \sqrt{1 + E/\lvert E_\text{min}\rvert}$. Đường tròn ở $E = E_\text{min}$. Các elip lấp đầy khoảng $E_\text{min} < E < 0$, parabol ở $E = 0$, và các hypebol có $E > 0$.
 :::
 
-Các sao chổi cho thấy toàn bộ khoảng giá trị này. [Sao chổi Halley]{.idx key="sao chổi!Halley"} có $e = 0{,}968$: nó vào gần Mặt Trời đến $q = 0{,}575\ \mathrm{au}$, bên trong quỹ đạo của Sao Kim, và ra xa đến $Q = 35{,}3\ \mathrm{au}$, bên ngoài Sao Hải Vương [@sbdb2026]. @fig:halley vẽ quỹ đạo của nó theo đúng tỉ lệ. Thiên thể 1I/'Oumuamua, được phát hiện năm 2017, có $e = 1{,}20$: nó đến từ một ngôi sao khác, đi qua Mặt Trời một lần trên một hypebol, rồi rời đi.
+Các sao chổi cho thấy toàn bộ khoảng giá trị này. [Sao chổi Halley]{.idx key="sao chổi!Halley"} có $e = 0{,}968$: nó vào gần Mặt Trời đến $q = 0{,}575\ \mathrm{au}$, bên trong quỹ đạo của Sao Kim, và ra xa đến $Q = 35{,}3\ \mathrm{au}$, bên ngoài Sao Hải Vương [@sbdb2026]. @fig:halley vẽ quỹ đạo của nó theo đúng tỉ lệ. Thiên thể 1I/'Oumuamua, được phát hiện năm 2017, có $e = 1{,}20$: nó đến từ bên ngoài Hệ Mặt Trời, đi qua Mặt Trời một lần trên một hypebol, rồi rời đi.
 
 ::: figure fig:halley {fig=m1-12-halley width=0.85 alt="Một elip dài và hẹp, trải từ hơi bên trong quỹ đạo của Trái Đất, ở bên phải, đến bên ngoài quỹ đạo của Sao Hải Vương, ở bên trái. Các đường tròn cho quỹ đạo của Trái Đất, Sao Hỏa, Sao Mộc, Sao Thổ, Sao Thiên Vương và Sao Hải Vương có tâm tại Mặt Trời, gần đầu bên phải của elip."}
 Quỹ đạo của sao chổi 1P/Halley, $e = 0{,}968$, từ các yếu tố quỹ đạo của Cơ sở dữ liệu Thiên thể nhỏ của JPL [@sbdb2026], cùng với quỹ đạo của các hành tinh từ Trái Đất đến Sao Hải Vương để so sánh kích thước. Khoảng cách cận nhật là $q = 0{,}575\ \mathrm{au}$ và khoảng cách viễn nhật là $Q = 35{,}3\ \mathrm{au}$. Quỹ đạo của Halley nghiêng $162^\circ$ so với mặt phẳng quỹ đạo của Trái Đất, nên hình vẽ thể hiện đúng kích thước, nhưng không thể hiện đúng các chỗ giao nhau.
@@ -97,7 +97,7 @@ Quỹ đạo của sao chổi 1P/Halley, $e = 0{,}968$, từ các yếu tố qu�
 
 ## Phóng vào quỹ đạo {#sec:launch}
 
-Đặt một vật ở khoảng cách $r_0$ tính từ tâm và phóng nó theo phương ngang, vuông góc với bán kính, với tốc độ $k v_c$. Ở đây $v_c = \sqrt{GM/r_0}$ là tốc độ quỹ đạo tròn của @eq:circular-speed, và số $k$ cho biết tốc độ phóng nhanh hơn hay chậm hơn tốc độ quỹ đạo tròn bao nhiêu lần. Newton đã vẽ thí nghiệm này dưới dạng một khẩu đại bác trên một ngọn núi cao. Động lượng góc là $L = m r_0 k v_c$, nên $p = L^2/(GMm^2) = k^2r_0$. Năng lượng là $E = \tfrac12 m k^2 v_c^2 - GMm/r_0 = (GMm/r_0)(k^2/2 - 1)$. Khi đó @eq:eccentricity-energy cho $e^2 = 1 + (k^2 - 2)k^2 = (k^2 - 1)^2$, và do đó
+Newton tưởng tượng một khẩu đại bác trên ngọn núi cao bắn theo phương ngang, mỗi phát một mạnh hơn, cho đến khi viên đạn không rơi xuống đất nữa. Giờ đây bạn tính được từng phát bắn. Đặt một vật ở khoảng cách $r_0$ tính từ tâm và phóng nó vuông góc với bán kính với tốc độ $k v_c$. Ở đây $v_c = \sqrt{GM/r_0}$ là tốc độ quỹ đạo tròn của @eq:circular-speed, và số $k$ cho biết tốc độ phóng bằng bao nhiêu lần tốc độ quỹ đạo tròn. Động lượng góc là $L = m r_0 k v_c$, nên $p = L^2/(GMm^2) = k^2r_0$. Năng lượng là $E = \tfrac12 m k^2 v_c^2 - GMm/r_0 = (GMm/r_0)(k^2/2 - 1)$. Khi đó @eq:eccentricity-energy cho $e^2 = 1 + (k^2 - 2)k^2 = (k^2 - 1)^2$, và do đó
 $$ e = \lvert k^2 - 1 \rvert, \qquad a = \frac{p}{1 - e^2} = \frac{r_0}{2 - k^2}. $$ {#eq:launch-orbit}
 Với $k < 1$, điểm phóng là điểm viễn tâm, và vật rơi vào bên trong đường tròn. Với $k = 1$, quỹ đạo là đường tròn. Với $1 < k < \sqrt2$, điểm phóng là điểm cận tâm, và elip vươn ra xa ở phía bên kia. Tại $k = \sqrt2$, tức là với tốc độ phóng $\sqrt2\,v_c$, năng lượng bằng không và quỹ đạo là một parabol: đây là tốc độ thoát của Chương 11. @fig:launch-family vẽ năm lần phóng.
 
@@ -108,7 +108,7 @@ Các quỹ đạo được phóng theo phương ngang tại khoảng cách $r_0$
 ::: example ex:launch-orbit (Một vệ tinh được phóng quá nhanh)
 Tầng trên của một tên lửa đưa một vệ tinh đến độ cao 300 km so với mặt đất, chuyển động theo phương ngang với tốc độ 8,5 km/s. Tìm tâm sai của quỹ đạo, độ cao của điểm viễn tâm và chu kì của nó. Dùng $GM_\oplus = \const{GM_E}$ và $R_\oplus = \const[5]{R_E}$.
 
-Khoảng cách phóng là $r_0 = 6678{,}1\ \mathrm{km}$, và tốc độ quỹ đạo tròn ở đó là $v_c = \sqrt{GM_\oplus/r_0} = 7{,}7258\ \mathrm{km/s}$. Vậy $k = 8{,}5/7{,}7258 = 1{,}1002$ và $k^2 = 1{,}2105$. Theo @eq:launch-orbit, $e = k^2 - 1 = 0{,}2105$ và $a = r_0/(2 - k^2) = 6678{,}1\ \mathrm{km}/0{,}789\,53 = 8458\ \mathrm{km}$. Điểm phóng là điểm cận tâm. Điểm viễn tâm ở $r_a = a(1 + e) = 10\,238\ \mathrm{km}$, tức là ở độ cao 3860 km so với mặt đất. Thay $r$ bằng $a$ trong @law:kepler-third-circular, chu kì là $T = 2\pi\sqrt{a^3/GM_\oplus} = 7741\ \mathrm{s} = 129{,}0\ \mathrm{min}$, so với 90,5 phút của quỹ đạo tròn ở độ cao 300 km. Tốc độ thừa mười phần trăm nâng phía xa của quỹ đạo lên hơn 3500 km.
+Khoảng cách phóng là $r_0 = 6678{,}1\ \mathrm{km}$, và tốc độ quỹ đạo tròn ở đó là $v_c = \sqrt{GM_\oplus/r_0} = 7{,}7258\ \mathrm{km/s}$. Vậy $k = 8{,}5/7{,}7258 = 1{,}1002$ và $k^2 = 1{,}2105$. Theo @eq:launch-orbit, $e = k^2 - 1 = 0{,}2105$ và $a = r_0/(2 - k^2) = 6678{,}1\ \mathrm{km}/0{,}789\,53 = 8458\ \mathrm{km}$. Điểm phóng là điểm cận tâm. Điểm viễn tâm ở $r_a = a(1 + e) = 10\,238\ \mathrm{km}$, tức là ở độ cao 3860 km so với mặt đất. Thay $r$ bằng $a$ trong @law:kepler-third-circular, chu kì là $T = 2\pi\sqrt{a^3/GM_\oplus} = 7741\ \mathrm{s} = 129{,}0\ \mathrm{min}$, so với 90,5 phút của quỹ đạo tròn ở độ cao 300 km. Vậy tốc độ thừa mười phần trăm nâng phía xa của quỹ đạo lên hơn 3500 km.
 :::
 
 ::: check chk:orbit-shape

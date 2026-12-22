@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-02-exr-layers.py in Vietnamese.
+'air': 'không khí'
+'glass': 'thủy tinh'
+'water': 'nước'
+'A vertical glass wall, shaded, with air on the left and water, shaded blue, on the right. A ray in the air rises to the right and meets the wall at 40 degrees from the normal. It bends in the glass, goes on into the water and bends again. The normals at the two faces of the wall are dashed and horizontal.': 'Thành kính thẳng đứng, được tô, với không khí ở bên trái và nước, tô màu xanh, ở bên phải. Một tia sáng trong không khí đi lên về bên phải và gặp thành kính ở 40 độ so với pháp tuyến. Nó bị bẻ cong trong thủy tinh, đi tiếp vào nước và lại bị bẻ cong. Pháp tuyến ở hai mặt của thành kính là các đường nét đứt nằm ngang.'
