@@ -43,7 +43,7 @@ Hai lực tác dụng lên một cái hộp, trên một đường thẳng, vớ
 Các lực có hợp lực bằng không là **các lực cân bằng**. Một sợi dây trong trò kéo co không chuyển động có các lực cân bằng tác dụng lên nó: hai đội kéo mạnh như nhau theo hai chiều ngược nhau. Các lực cân bằng không giống như không có lực nào. Ở @fig:inr-one-line (c) hai lực \qty{30}{N} tác dụng lên cái hộp, nhưng chúng triệt tiêu nhau.
 
 ::: example ex:inr-sled (Ba lực trên một đường thẳng)
-Ba đứa trẻ dùng dây kéo một chiếc xe trượt trên băng (bịa ra). Hai đứa kéo sang phải với \qty{60}{N} và \qty{45}{N}, và một đứa kéo sang trái với \qty{80}{N}, @fig:inr-sled. Tìm hợp lực tác dụng lên xe trượt dọc theo mặt băng. Bỏ qua lực ma sát của mặt băng; nó nhỏ.
+Ba đứa trẻ dùng dây kéo một chiếc xe trượt trên băng (số liệu giả định). Hai đứa kéo sang phải với \qty{60}{N} và \qty{45}{N}, và một đứa kéo sang trái với \qty{80}{N}, @fig:inr-sled. Tìm hợp lực tác dụng lên xe trượt dọc theo mặt băng. Bỏ qua lực ma sát của mặt băng; nó nhỏ.
 
 Chọn chiều dương hướng sang phải. Các lực kéo của dây là $F_1 = \qty{60}{N}$, $F_2 = \qty{45}{N}$ và $F_3 = \qty{-80}{N}$. Theo @eq:inr-net-line,
 $$ F_\text{net} = F_1 + F_2 + F_3 = \qty{25}{N}. $$
@@ -69,7 +69,7 @@ $$ F_\text{net} = \sqrt{F_1^2 + F_2^2}. $$ {#eq:inr-net-right}
 Hướng có được từ tỉ số của hai lực, hoặc từ một thước đo góc trên một hình vẽ theo tỉ lệ.
 
 ::: example ex:inr-right-angle (Hai lực vuông góc với nhau)
-Hai sợi dây kéo một cái hộp trên một sàn nhà nhẵn (bịa ra). Một sợi kéo với \qty{30}{N} về phía đông và sợi kia với \qty{40}{N} về phía bắc, @fig:inr-right-angle. Tìm hợp lực tác dụng lên cái hộp dọc theo sàn nhà.
+Hai sợi dây kéo một cái hộp trên một sàn nhà nhẵn (số liệu giả định). Một sợi kéo với \qty{30}{N} về phía đông và sợi kia với \qty{40}{N} về phía bắc, @fig:inr-right-angle. Tìm hợp lực tác dụng lên cái hộp dọc theo sàn nhà.
 
 Bằng hình vẽ: chọn một ô ứng với \qty{10}{N}. Vẽ một mũi tên dài 3 ô về phía đông. Từ đầu của nó, vẽ một mũi tên dài 4 ô về phía bắc. Hợp lực là mũi tên từ gốc của mũi tên thứ nhất tới đầu của mũi tên thứ hai. Một cây thước cho 5 ô, nên hợp lực là \qty{50}{N}.
 

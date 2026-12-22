@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/07-the-sun-as-a-star/exercises.md
-source_hash: 2abaf1aa
+source_hash: a0a9e135
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -114,4 +114,57 @@ Bể ở Homestake chứa $\qty{615}{t}$ tetracloetylen, $\mathrm{C_2Cl_4}$, có
 
 ::: exercise exr:str-sno (SNO đếm được gì) {level=1 kind=computation}
 Bằng phản ứng chỉ thấy neutrino electron, SNO đo được thông lượng neutrino bo-8 là $\qty{1.76e6}{cm^-2 s^-1}$, còn bằng phản ứng thấy mọi loại, SNO đo được $\qty{5.09e6}{cm^-2 s^-1}$ [@ahmad2002]. (a) Bao nhiêu phần neutrino đến Trái Đất dưới dạng neutrino electron? (b) Thông lượng đến dưới dạng hai loại kia là bao nhiêu? (c) Mô hình dự đoán $\qty{5.46e6}{cm^-2 s^-1}$ với sai số 12 phần trăm. Mặt Trời có tạo ra đúng số neutrino mà mô hình nói không?
+:::
+
+## Bề mặt và chu kì
+
+::: exercise exr:str-limb-mean (Độ sáng trung bình của đĩa) {level=3 kind=derivation}
+Theo @eq:str-limb, đĩa mờ dần từ tâm ra mép. (a) Một vành mỏng của đĩa, cách tâm khoảng $r$, có diện tích $2\pi r\,\mathrm{d}r$. Viết $r$ theo $\mu = \cos\theta$, và chứng tỏ rằng $2\pi r\,\mathrm{d}r = -2\pi R_\odot^2\,\mu\,\mathrm{d}\mu$. (b) Chứng tỏ rằng độ sáng trung bình trên cả đĩa là $0.8\,I_\mathrm{c}$. (c) Một ảnh Mặt Trời chỉ được đọc ở tâm, và kết quả được lấy cho cả đĩa. Khi đó ánh sáng của đĩa bị tính cao lên bao nhiêu phần trăm?
+:::
+
+::: exercise exr:str-umbra-share (Phần của một vết) {level=2 kind=computation}
+Một nhóm lớn phủ 0,2 phần trăm đĩa nhìn thấy. Coi toàn bộ nhóm là vùng tối ở $\qty{3800}{K}$, trên quang quyển ở $\qty{5800}{K}$, và bỏ qua sự tối dần về phía mép. (a) So với quang quyển, mỗi mét vuông vùng tối phát ra bao nhiêu phần công suất? (b) Nhóm làm thông lượng ở Trái Đất giảm đi bao nhiêu phần, và bao nhiêu oát trên mét vuông trong $F_\oplus$? (c) So sánh với mức giảm lớn nhất ở @sec:str-solar-constant. Vì sao một nhóm thật làm thông lượng giảm ít hơn thế?
+:::
+
+::: exercise exr:str-cycle-read (Đọc các chu kì) {level=2 kind=data}
+@fig:str-exr-cycle cho thấy số vết đen từ năm 1950, đã làm trơn trên 13 tháng. (a) Đọc năm và độ cao của mỗi cực đại. (b) Tìm khoảng thời gian trung bình từ một cực đại đến cực đại kế tiếp. (c) Bạn đoán cực đại kế tiếp sau cực đại của chu kì 25 sẽ đến khi nào? Vì sao dự đoán này có thể lệch một năm hoặc hơn?
+:::
+
+::: figure fig:str-exr-cycle {fig=a1-07-exr-cycle width=0.8}
+Số vết đen từ năm 1950 đến năm 2026, làm trơn trên 13 tháng, kèm lưới để đọc (@exr:str-cycle-read). Số liệu: WDC-SILSO, Đài quan sát Hoàng gia Bỉ, Brussels [@silso2026].
+:::
+
+::: exercise exr:str-granule-count (Có bao nhiêu hạt?) {level=1 kind=estimation}
+Coi mỗi hạt phủ một hình vuông cạnh $\qty{1000}{km}$. (a) Vào mỗi lúc, có khoảng bao nhiêu hạt phủ kín quang quyển? (b) Nhìn từ Trái Đất, một hạt trải ra một góc bao nhiêu giây cung? (c) Một hạt tồn tại khoảng 8 phút. Mỗi ngày có khoảng bao nhiêu hạt hình thành trên Mặt Trời?
+:::
+
+::: exercise exr:str-wind-loss (Gió mang đi những gì) {level=2 kind=estimation}
+Gió Mặt Trời mang đi khoảng $\qty{1.5e9}{kg}$ mỗi giây, còn ánh sáng khoảng $\qty{4.26e9}{kg}$ mỗi giây (@ex:str-mass-loss). (a) Với tốc độ này, trong mười tỉ năm Mặt Trời mất bao nhiêu phần khối lượng vì gió? (b) Và vì ánh sáng? (c) Với tốc độ $\qty{400}{km/s}$, gió mất bao lâu để đến Trái Đất, và lâu gấp bao nhiêu lần thời gian ánh sáng đi?
+:::
+
+## Thí nghiệm: Mặt Trời quay
+
+::: exercise exr:str-foreshorten (Bị ép lại gần mép) {level=2 kind=computation}
+Một vết tròn trên xích đạo Mặt Trời được mang từ kinh tuyến trung tâm ra rìa đĩa, @fig:str-exr-foreshorten. Lấy $B_0 = 0$. (a) Nhìn từ Trái Đất, bề rộng theo chiều đông tây của vết co lại theo thừa số $\cos\psi$. Ở $\psi = \qty{30}{°}$, $\qty{60}{°}$ và $\qty{80}{°}$, vết trông rộng bao nhiêu, tính theo tỉ số với bề rộng khi ở tâm? (b) Trên xích đạo, $X = \sin\psi$. Một số đọc $X$ có độ bất định 0,005. Tìm sai số của $\psi$, tính bằng độ, ở $\qty{0}{°}$, $\qty{60}{°}$ và $\qty{80}{°}$. (c) Vì sao bài thí nghiệm nên bỏ qua các vết ở xa hơn khoảng $\qty{70}{°}$?
+:::
+
+::: figure fig:str-exr-foreshorten {fig=a1-07-exr-foreshorten width=0.8}
+Một vết tròn trên xích đạo, vẽ ở các kinh độ $\qty{0}{°}$, $\qty{30}{°}$, $\qty{60}{°}$ và $\qty{80}{°}$ tính từ kinh tuyến trung tâm, với trục Mặt Trời nằm trong mặt phẳng bầu trời (@exr:str-foreshorten). Vết được vẽ lớn hơn nhiều so với một vết thật.
+:::
+
+::: exercise exr:str-north-group (Nhóm phía bắc) {level=2 kind=data}
+Nhóm 13667, ở phía bắc xích đạo, nằm ở các vị trí sau trên các ảnh từ ngày 6 đến ngày 12 tháng 5 năm 2024, với $t$ tính bằng ngày kể từ 0 h UT ngày 4 tháng 5 [@sdo2026]:
+
+| $t$ (ngày) | 2,00 | 4,00 | 6,00 | 8,00 |
+| --- | --- | --- | --- | --- |
+| $X$ | $-0.765$ | $-0.492$ | $-0.125$ | 0,268 |
+| $Y$ | 0,478 | 0,493 | 0,500 | 0,499 |
+
+(a) Tìm $\phi$ và $\psi$ cho mỗi ảnh theo @eq:str-lab-lat và @eq:str-lab-lon. (b) Khớp một đường thẳng rồi tìm $\omega$, $T_\mathrm{syn}$ và $T_\mathrm{sid}$. (c) Các kinh độ trong bộ dữ liệu, tính có kể đến độ nghiêng của trục, cho $\qty{26.4}{d}$ với nhóm 13667 và $\qty{26.2}{d}$ với nhóm 13664. Phương pháp đơn giản có xếp đúng thứ tự của hai nhóm không? Độ nghiêng đẩy mỗi nhóm theo chiều nào?
+:::
+
+::: exercise exr:str-tilt (Độ nghiêng của trục) {level=3 kind=derivation}
+Giả sử cực bắc của Mặt Trời nghiêng ra xa ta, sao cho giữa đĩa nằm ở vĩ độ $B_0 < 0$ trên Mặt Trời. Khi đó một vết ở vĩ độ $\phi$ và kinh độ $\psi$ có
+$$ Y = \sin\phi\,\cos B_0 - \cos\phi\,\cos\psi\,\sin B_0 . $$
+(a) Chứng tỏ rằng trên kinh tuyến trung tâm, $\psi = 0$, vĩ độ đơn giản $\arcsin Y$ bằng $\phi - B_0$. (b) Ngày 8 tháng 5 năm 2024, nhóm 13664 nằm ở $\phi = \qty{-21.1}{°}$ và $\psi = \qty{9.6}{°}$, với $B_0 = \qty{-3.4}{°}$. Tìm $Y$ và vĩ độ đơn giản, rồi so sánh với bản ghi mẫu. (c) Độ nghiêng làm một vết ở bán cầu bắc trông gần xích đạo hơn hay xa xích đạo hơn?
 :::

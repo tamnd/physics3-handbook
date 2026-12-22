@@ -1,7 +1,7 @@
 ---
 title: Công thức tích phân Cauchy
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/02-ctr-cauchy-formula.md
-source_hash: "a37bfa68"
+source_hash: "40e4a00b"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Bán kính và kim loại không đóng vai trò gì. Nhiệt độ không có c
 :::
 
 ::: figure fig:ctr-mean-value {fig=f4-02-mean-value width=1 interactive=mean-value}
-Đĩa của @ex:ctr-disc-centre. (a) Cung được đốt nóng từ $0$ tới $90^\circ$ (màu nhấn) và các đường đẳng nhiệt của nhiệt độ dừng tại 25, 30, 35, 40, 50 và \qty{60}{°C}, tính từ các giá trị trên mép (đường đẳng nhiệt \qty{35}{°C} đi qua tâm); đường tròn bán kính \qty{5}{cm} vẽ nét đứt. (b) Nhiệt độ theo góc trên mép (màu nhấn) và trên đường tròn bán kính \qty{5}{cm} (màu mực). Cả hai có trung bình \qty{35}{°C} (nét đứt), nhiệt độ tại tâm. Trong hình động, hãy kéo cung được đốt nóng và đổi độ dài của nó: tâm đi theo trung bình của mép.
+Đĩa của @ex:ctr-disc-centre. (a) Cung được đốt nóng từ $0$ tới $90^\circ$ (màu nhấn) và các đường đẳng nhiệt của nhiệt độ dừng tại 25, 30, 35, 40, 50 và \qty{60}{°C}, tính từ các giá trị trên mép (đường đẳng nhiệt \qty{35}{°C} đi qua tâm); đường tròn bán kính \qty{5}{cm} vẽ nét đứt. (b) Nhiệt độ theo góc trên mép (màu nhấn) và trên đường tròn bán kính \qty{5}{cm} (màu mực). Cả hai có trung bình \qty{35}{°C} (nét đứt), nhiệt độ tại tâm. Trong hình động, các thanh trượt đặt điểm đầu và độ dài của cung được đốt nóng, và nhiệt độ ở tâm luôn bằng trung bình trên mép.
 :::
 
 ## Các đạo hàm và định lí Liouville

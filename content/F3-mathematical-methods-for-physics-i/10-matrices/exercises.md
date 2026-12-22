@@ -45,7 +45,7 @@ Three planes that go through one line, as in part (b) of @exr:mtx-planes. The co
 ## Matrices as maps
 
 ::: exercise exr:mtx-rotate {level=1 kind=computation}
-(a) Turn the vector $(2, 1)$ by $90^\circ$ and by $45^\circ$ anticlockwise, and check the lengths. (b) The matrix with the rows $(0.8, -0.6)$ and $(0.6, 0.8)$ is a rotation. Find its angle. (c) Show that $\mathsf{R}(\theta)\,\mathsf{R}(-\theta) = \mathsf{I}$.
+(a) Turn the vector $(2, 1)$ by $90^\circ$ and by $45^\circ$ counterclockwise, and check the lengths. (b) The matrix with the rows $(0.8, -0.6)$ and $(0.6, 0.8)$ is a rotation. Find its angle. (c) Show that $\mathsf{R}(\theta)\,\mathsf{R}(-\theta) = \mathsf{I}$.
 :::
 
 ::: exercise exr:mtx-order {level=1 kind=computation}

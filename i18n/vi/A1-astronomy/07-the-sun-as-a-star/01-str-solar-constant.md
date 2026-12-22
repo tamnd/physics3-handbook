@@ -1,7 +1,7 @@
 ---
 title: Hằng số mặt trời
 source: content/A1-astronomy/07-the-sun-as-a-star/01-str-solar-constant.md
-source_hash: 97f6ec40
+source_hash: fb584c15
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Không bức xạ kế nào hoạt động suốt từ năm 1978 đến nay. M�
 
 Thông lượng tăng giảm theo chu kì vết đen mười một năm. Trung bình năm là từ $\qty{1361.1}{W/m^2}$ đến $\qty{1361.4}{W/m^2}$ ở bốn lần cực tiểu 1986, 1996, 2008 và 2019. Ở bốn lần cực đại, nó là từ $\qty{1362.0}{W/m^2}$ đến $\qty{1362.4}{W/m^2}$, nên thay đổi khoảng $\qty{0.9}{W/m^2}$, tức 0,07 phần trăm. Như vậy Mặt Trời sáng nhất khi có nhiều vết đen nhất. Vết đen thì tối, nhưng các mảng sáng quanh nhóm vết đen còn bù lại nhiều hơn thế. Trong vài ngày, thông lượng thay đổi nhiều hơn. Khi một nhóm vết đen lớn đi qua đĩa Mặt Trời, thông lượng giảm tới vài phần mười phần trăm. Ngày thấp nhất trong bản ghi, ngày 29 tháng 10 năm 2003, cho $\qty{1358.3}{W/m^2}$, thấp hơn trung bình của năm quanh ngày đó $\qty{3.5}{W/m^2}$, tức 0,26 phần trăm.
 
-Bản ghi đáng tin đến đâu? Các thanh sai số trong @fig:str-tsi là vài phần mười oát trên mét vuông trong những năm đầu, và dưới một phần mười sau năm 2003. Nhưng chúng chỉ cho độ tản mát từ ngày này sang ngày khác. Mức chung thì kém chắc chắn hơn. Năm 2008, chuỗi tổng hợp nằm cao hơn giá trị của TIM khoảng $\qty{0.5}{W/m^2}$. Một chuỗi tổng hợp khác, lập từ các thiết bị khác tại Đài Thiên văn Hoàng gia Bỉ, nằm cao hơn chuỗi này $\qty{1.6}{W/m^2}$ trong suốt giai đoạn từ năm 2003 đến năm 2025 [@dewitte2016]. Ta biết các thay đổi của Mặt Trời rõ hơn nhiều so với mức chung của nó.
+Bản ghi có hai loại sai số. Các thanh sai số trong @fig:str-tsi là vài phần mười oát trên mét vuông trong những năm đầu, và dưới một phần mười sau năm 2003. Nhưng chúng chỉ cho độ tản mát từ ngày này sang ngày khác. Mức chung thì kém chắc chắn hơn. Năm 2008, chuỗi tổng hợp nằm cao hơn giá trị của TIM khoảng $\qty{0.5}{W/m^2}$. Một chuỗi tổng hợp khác, lập từ các thiết bị khác tại Đài Thiên văn Hoàng gia Bỉ, nằm cao hơn chuỗi này $\qty{1.6}{W/m^2}$ trong suốt giai đoạn từ năm 2003 đến năm 2025 [@dewitte2016]. Ta biết các thay đổi của Mặt Trời rõ hơn nhiều so với mức chung của nó.
 
 ::: figure fig:str-tsi {fig=a1-07-tsi width=1}
 Tổng độ rọi Mặt Trời từ năm 1978 đến năm 2025, theo chuỗi tổng hợp Community-Consensus của mọi bức xạ kế trong không gian [@kopp2025tsi]. Đường mảnh màu xám: trung bình mỗi 27 ngày, tức một vòng quay của Mặt Trời. Đường đậm: trung bình năm. Điểm có thanh: một số giá trị trung bình 27 ngày, cứ bốn năm lấy một, kèm độ bất định từ ngày này sang ngày khác ($1\sigma$). Vòng tròn rỗng: ngày thấp nhất, ngày 29 tháng 10 năm 2003. Các chu kì vết đen được đánh số tại cực đại của số vết đen (nguồn: WDC-SILSO, Đài Thiên văn Hoàng gia Bỉ, Brussels) [@silso2026].
@@ -81,7 +81,7 @@ Mục sau giải thích bán kính, nhiệt độ và tham số khối lượng.
 
 ## Công suất yếu so với khối lượng
 
-Độ trưng thì khổng lồ, nhưng Mặt Trời cũng vậy. Nó có phải là nguồn mãnh liệt không? Chia cho khối lượng, ta thấy mỗi kilôgam phát ra
+Độ trưng thì khổng lồ, nhưng Mặt Trời cũng vậy. Chia cho khối lượng, ta thấy mỗi kilôgam phát ra
 $$ \frac{L_\odot}{M_\odot} = \frac{\qty{3.828e26}{W}}{\qty{1.988e30}{kg}} = \qty{1.9e-4}{W/kg} . $$
 Một người ngồi nghỉ tạo ra khoảng $\qty{100}{W}$ từ $\qty{70}{kg}$, tức $\qty{1.4}{W/kg}$, gấp bảy nghìn lần trên mỗi kilôgam. Ngay cả đống phân ủ cũng tỏa nhiều nhiệt hơn Mặt Trời nếu tính theo khối lượng. Vậy Mặt Trời sáng rực chỉ vì nó chứa rất nhiều khối lượng. Nó không cần nguồn mãnh liệt trong từng kilôgam, nhưng cần một nguồn bền lâu. @sec:str-energy-source hỏi mỗi loại nguồn có thể kéo dài bao lâu.
 

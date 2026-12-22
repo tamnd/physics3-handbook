@@ -15,17 +15,17 @@ Em bé kéo xe đồ chơi với tốc độ không đổi trên sàn nằm ngan
 :::
 
 ::: figure fig:trd-exr-toy-cart {fig=s14-08-exr-toy-cart width=1}
-Em bé kéo xe đồ chơi với tốc độ không đổi (bịa ra, @exr:trd-toy-cart). (a) Toàn cảnh. (b) Các lực tác dụng lên xe. Hãy so sánh độ dài hai mũi tên dọc theo sàn.
+Em bé kéo xe đồ chơi với tốc độ không đổi (tình huống giả định, @exr:trd-toy-cart). (a) Toàn cảnh. (b) Các lực tác dụng lên xe. Hãy so sánh độ dài hai mũi tên dọc theo sàn.
 :::
 
 ## Định luật 3 Newton
 
 ::: exercise exr:trd-skateboard (Đẩy vào tường) {level=1 kind=computation}
-Cậu bé đứng yên trên ván trượt cạnh bức tường, @fig:trd-exr-skateboard. Cậu và ván có tổng khối lượng \qty{52}{kg}. Cậu đẩy tường bằng lực không đổi \qty{78}{N} trong \qty{0.40}{s} (bịa ra). Bỏ qua ma sát ở bánh xe. (a) Tìm lực của tường lên cậu bé, kèm hướng. (b) Tìm gia tốc của cậu, và tốc độ lúc tay cậu rời tường. (c) Cậu đẩy tường mạnh đúng bằng tường đẩy cậu. Vì sao tường không chuyển động? (d) Cậu trở lại đứng yên. Giờ cậu đẩy một bạn gái đứng trên ván trượt thứ hai, cùng lực và cùng thời gian như trước. Bạn ấy và ván có tổng khối lượng \qty{39}{kg}. Tìm tốc độ của mỗi người sau cú đẩy.
+Cậu bé đứng yên trên ván trượt cạnh bức tường, @fig:trd-exr-skateboard. Cậu và ván có tổng khối lượng \qty{52}{kg}. Cậu đẩy tường bằng lực không đổi \qty{78}{N} trong \qty{0.40}{s} (số liệu giả định). Bỏ qua ma sát ở bánh xe. (a) Tìm lực của tường lên cậu bé, kèm hướng. (b) Tìm gia tốc của cậu, và tốc độ lúc tay cậu rời tường. (c) Cậu đẩy tường mạnh đúng bằng tường đẩy cậu. Vì sao tường không chuyển động? (d) Cậu trở lại đứng yên. Giờ cậu đẩy một bạn gái đứng trên ván trượt thứ hai, cùng lực và cùng thời gian như trước. Bạn ấy và ván có tổng khối lượng \qty{39}{kg}. Tìm tốc độ của mỗi người sau cú đẩy.
 :::
 
 ::: figure fig:trd-exr-skateboard {fig=s14-08-exr-skateboard width=0.9}
-Cậu bé trên ván trượt đẩy tường (bịa ra, @exr:trd-skateboard). B là cậu bé và W là bức tường. Hai mũi tên ở bàn tay cậu là một cặp lực tương tác. Hãy so sánh độ dài của chúng.
+Cậu bé trên ván trượt đẩy tường (tình huống giả định, @exr:trd-skateboard). B là cậu bé và W là bức tường. Hai mũi tên ở bàn tay cậu là một cặp lực tương tác. Hãy so sánh độ dài của chúng.
 :::
 
 ::: exercise exr:trd-moon (Trái Đất và Mặt Trăng) {level=2 kind=computation}
@@ -47,7 +47,7 @@ Quyển sách có trọng lượng \qty{6.0}{N} nằm trên cái thùng có tr�
 :::
 
 ::: figure fig:trd-exr-stack {fig=s14-08-exr-stack width=0.9}
-Quyển sách trên cái thùng đặt trên sàn (bịa ra, @exr:trd-stack). (a) Toàn cảnh. (b) Sách, thùng và sàn vẽ tách rời nhau, mỗi vật nằm trong đường nét đứt riêng. Bạn hãy tự vẽ các lực tác dụng lên từng vật.
+Quyển sách trên cái thùng đặt trên sàn (tình huống giả định, @exr:trd-stack). (a) Toàn cảnh. (b) Sách, thùng và sàn vẽ tách rời nhau, mỗi vật nằm trong đường nét đứt riêng. Bạn hãy tự vẽ các lực tác dụng lên từng vật.
 :::
 
 ## Hệ
@@ -57,15 +57,15 @@ Ba thùng hàng xếp thành hàng trên sàn nhẵn: thùng 1 có khối lượ
 :::
 
 ::: figure fig:trd-exr-crates {fig=s14-08-exr-crates width=0.9}
-Công nhân đẩy ba thùng hàng trên sàn nhẵn (bịa ra, @exr:trd-crates). Hãy so sánh khối lượng của ba thùng.
+Công nhân đẩy ba thùng hàng trên sàn nhẵn (tình huống giả định, @exr:trd-crates). Hãy so sánh khối lượng của ba thùng.
 :::
 
 ::: exercise exr:trd-sleds (Hai xe trượt tuyết nối bằng dây) {level=2 kind=computation}
-Cô bé kéo hai xe trượt tuyết trên tuyết bằng phẳng, @fig:trd-exr-sleds. Xe trước có khối lượng \qty{8.0}{kg}, và sợi dây thứ hai buộc xe sau, khối lượng \qty{12}{kg}, vào xe trước. Cô kéo sợi dây phía trước với lực \qty{60}{N}. Lực ma sát của tuyết là \qty{4.0}{N} lên xe trước và \qty{6.0}{N} lên xe sau (bịa ra). Coi cả hai sợi dây là nhẹ và nằm ngang. (a) Tìm gia tốc của hai xe. (b) Tìm lực kéo của sợi dây giữa hai xe. (c) Kiểm tra (b) bằng hệ là xe trước. (d) Dây giữa hai xe đứt khi lực kéo của nó vượt quá \qty{45}{N}. Với các lực ma sát như cũ, tìm lực kéo lớn nhất của cô bé mà dây vẫn chịu được.
+Cô bé kéo hai xe trượt tuyết trên tuyết bằng phẳng, @fig:trd-exr-sleds. Xe trước có khối lượng \qty{8.0}{kg}, và sợi dây thứ hai buộc xe sau, khối lượng \qty{12}{kg}, vào xe trước. Cô kéo sợi dây phía trước với lực \qty{60}{N}. Lực ma sát của tuyết là \qty{4.0}{N} lên xe trước và \qty{6.0}{N} lên xe sau (số liệu giả định). Coi cả hai sợi dây là nhẹ và nằm ngang. (a) Tìm gia tốc của hai xe. (b) Tìm lực kéo của sợi dây giữa hai xe. (c) Kiểm tra (b) bằng hệ là xe trước. (d) Dây giữa hai xe đứt khi lực kéo của nó vượt quá \qty{45}{N}. Với các lực ma sát như cũ, tìm lực kéo lớn nhất của cô bé mà dây vẫn chịu được.
 :::
 
 ::: figure fig:trd-exr-sleds {fig=s14-08-exr-sleds width=1}
-Cô bé kéo hai xe trượt tuyết trên tuyết bằng phẳng (bịa ra, @exr:trd-sleds). Sợi dây thứ hai buộc xe sau vào xe trước.
+Cô bé kéo hai xe trượt tuyết trên tuyết bằng phẳng (tình huống giả định, @exr:trd-sleds). Sợi dây thứ hai buộc xe sau vào xe trước.
 :::
 
 ::: exercise exr:trd-heavy-rope (Sợi dây không nhẹ) {level=3 kind=derivation}
@@ -90,11 +90,11 @@ Người chèo ngồi trên thuyền giữa hồ và kéo mái chèo. Bản củ
 :::
 
 ::: exercise exr:trd-rocket (Tên lửa mô hình) {level=2 kind=computation}
-Tên lửa mô hình có khối lượng \qty{0.12}{kg} và trọng lượng \qty{1.18}{N}. Không lâu sau khi rời bệ phóng, động cơ cho lực đẩy phản lực \qty{6.0}{N} hướng thẳng lên, @fig:trd-exr-rocket (bịa ra). Bỏ qua không khí và sự hao hụt khối lượng khi nhiên liệu cháy. (a) Vẽ giản đồ lực của tên lửa. Nêu lực cùng cặp với mỗi lực, và vật mà nó tác dụng lên. (b) Tìm gia tốc của tên lửa. (c) Ở xa mọi hành tinh, cũng tên lửa này bật động cơ với lực đẩy phản lực như trước. Tìm gia tốc của nó. (d) Một người bạn nói: "Khí nóng đẩy vào mặt đất, và mặt đất đẩy tên lửa lên." Hãy dùng (a) và (c) để sửa lời anh ấy.
+Tên lửa mô hình có khối lượng \qty{0.12}{kg} và trọng lượng \qty{1.18}{N}. Không lâu sau khi rời bệ phóng, động cơ cho lực đẩy phản lực \qty{6.0}{N} hướng thẳng lên, @fig:trd-exr-rocket (số liệu giả định). Bỏ qua không khí và sự hao hụt khối lượng khi nhiên liệu cháy. (a) Vẽ giản đồ lực của tên lửa. Nêu lực cùng cặp với mỗi lực, và vật mà nó tác dụng lên. (b) Tìm gia tốc của tên lửa. (c) Ở xa mọi hành tinh, cũng tên lửa này bật động cơ với lực đẩy phản lực như trước. Tìm gia tốc của nó. (d) Một người bạn nói: "Khí nóng đẩy vào mặt đất, và mặt đất đẩy tên lửa lên." Hãy dùng (a) và (c) để sửa lời anh ấy.
 :::
 
 ::: figure fig:trd-exr-rocket {fig=s14-08-exr-rocket width=0.9}
-Tên lửa mô hình không lâu sau khi rời bệ phóng (bịa ra, @exr:trd-rocket). (a) Tên lửa đẩy khí xuống. (b) Giản đồ lực của tên lửa, vẽ theo tỉ lệ. Hai mũi tên có một vạch là một cặp lực tương tác.
+Tên lửa mô hình không lâu sau khi rời bệ phóng (tình huống giả định, @exr:trd-rocket). (a) Tên lửa đẩy khí xuống. (b) Giản đồ lực của tên lửa, vẽ theo tỉ lệ. Hai mũi tên có một vạch là một cặp lực tương tác.
 :::
 
 ::: exercise exr:trd-jump (Bật nhảy khỏi sàn) {level=3 kind=estimation}
@@ -127,9 +127,9 @@ Thùng hàng \qty{50}{kg} đặt trên sàn phẳng của xe tải. Xe tải nha
 :::
 
 ::: exercise exr:trd-tug-of-war (Ai thắng trong kéo co) {level=3 kind=context}
-Đội A và đội B kéo hai đầu một sợi dây nhẹ, nằm ngang, trên mặt đất bằng phẳng, @fig:trd-exr-tug-of-war. Đội A có khối lượng \qty{300}{kg}, đội B có khối lượng \qty{200}{kg}. Mặt đất đẩy chân đội A với \qty{1350}{N} dọc theo mặt đất, hướng ra xa đội B. Nó đẩy chân đội B với \qty{1250}{N}, hướng ra xa đội A (bịa ra). Coi mỗi đội là một vật chuyển động như một khối. (a) Chọn hệ gồm cả hai đội và sợi dây. Tìm gia tốc, kèm hướng. (b) Tìm lực kéo của sợi dây lên mỗi đội. (c) Một khán giả nói: "Đội A thắng vì kéo dây mạnh hơn đội B." Hãy dùng (b) để sửa lời người này, và nêu tên quan niệm sai tương ứng ở @sec:trd-misconceptions. (d) Một đội phải làm gì để thắng?
+Đội A và đội B kéo hai đầu một sợi dây nhẹ, nằm ngang, trên mặt đất bằng phẳng, @fig:trd-exr-tug-of-war. Đội A có khối lượng \qty{300}{kg}, đội B có khối lượng \qty{200}{kg}. Mặt đất đẩy chân đội A với \qty{1350}{N} dọc theo mặt đất, hướng ra xa đội B. Nó đẩy chân đội B với \qty{1250}{N}, hướng ra xa đội A (số liệu giả định). Coi mỗi đội là một vật chuyển động như một khối. (a) Chọn hệ gồm cả hai đội và sợi dây. Tìm gia tốc, kèm hướng. (b) Tìm lực kéo của sợi dây lên mỗi đội. (c) Một khán giả nói: "Đội A thắng vì kéo dây mạnh hơn đội B." Hãy dùng (b) để sửa lời người này, và nêu tên quan niệm sai tương ứng ở @sec:trd-misconceptions. (d) Một đội phải làm gì để thắng?
 :::
 
 ::: figure fig:trd-exr-tug-of-war {fig=s14-08-exr-tug-of-war width=1}
-Kéo co trên mặt đất bằng phẳng (bịa ra, @exr:trd-tug-of-war). Các mũi tên ở bàn chân là lực đẩy của mặt đất lên hai đội. Hãy so sánh độ lớn của chúng.
+Kéo co trên mặt đất bằng phẳng (tình huống giả định, @exr:trd-tug-of-war). Các mũi tên ở bàn chân là lực đẩy của mặt đất lên hai đội. Hãy so sánh độ lớn của chúng.
 :::

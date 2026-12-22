@@ -1,0 +1,61 @@
+# F4, chapter 2, fig:ctr-mean-value. The disc of ex:ctr-disc-centre, radius 10 cm, its edge at 80 C on a heated arc
+# and at 20 C elsewhere, with the isotherms of the steady temperature. The reader sets where the arc starts and its
+# length. At the start, the arc from 0 to 90 degrees, the figure is the still picture figs/F4/f4-02-mean-value.py: the
+# centre is at 35 C, and on the circle of radius 5 cm the temperature runs from 25.24 to 54.12 C with the mean 35 C.
+inputs:
+  - key: a
+    label:
+      en: "Start of the heated arc"
+      vi: "Điểm đầu của cung được đốt nóng"
+    min: 0
+    max: 355
+    step: 5
+    start: 0
+  - key: L
+    label:
+      en: "Length of the heated arc"
+      vi: "Độ dài của cung được đốt nóng"
+    min: 10
+    max: 350
+    step: 5
+    start: 90
+readout:
+  - key: Tc
+    label:
+      en: "centre"
+      vi: "tâm"
+    unit: "°C"
+    digits: 2
+  - key: mean
+    label:
+      en: "mean on the circle of 5 cm"
+      vi: "trung bình trên đường tròn 5 cm"
+    unit: "°C"
+    digits: 2
+  - key: lo
+    label:
+      en: "lowest on it"
+      vi: "thấp nhất trên đó"
+    unit: "°C"
+    digits: 2
+  - key: hi
+    label:
+      en: "highest on it"
+      vi: "cao nhất trên đó"
+    unit: "°C"
+    digits: 2
+say:
+  mean:
+    en: "The centre is at {Tc} °C, the mean of the edge: 80 °C on the heated arc and 20 °C on the rest, weighted by their lengths. Turning the arc swings the isotherms round but leaves the centre where it is. On the circle of radius 5 cm the temperature runs from {lo} to {hi} °C, with the same mean, {mean} °C."
+    vi: "Tâm ở {Tc} °C, trung bình của mép: 80 °C trên cung được đốt nóng và 20 °C trên phần còn lại, có trọng số theo độ dài của chúng. Xoay cung thì các đường đẳng nhiệt quay theo, nhưng tâm vẫn giữ nguyên nhiệt độ. Trên đường tròn bán kính 5 cm, nhiệt độ chạy từ {lo} tới {hi} °C, với cùng trung bình {mean} °C."
+# The still program and ex:ctr-disc-centre: T(0) = 20 + 60/4 = 35 C, and on the circle of radius 5 cm T runs from 25.24
+# to 54.12 C. Turned by 120 degrees nothing but the place of the isotherms changes; half the edge heated gives 50 C.
+checks:
+  - in: {a: 0, L: 90}
+    out: {Tc: 35, mean: 34.999999999999986, hi: 54.116700042069844, lo: 25.24079560321448, say: mean}
+  - in: {a: 120, L: 90}
+    out: {Tc: 35, mean: 34.99999999999996, hi: 54.116700042069844, lo: 25.240795603214472}
+  - in: {a: 0, L: 180}
+    out: {Tc: 50, mean: 49.99999999999999, hi: 67.710034118052, lo: 32.28996588194801}
+  - in: {a: 300, L: 120}
+    out: {Tc: 40.00000000000001, hi: 60.00000000000001, lo: 27.262263099420608}

@@ -1,0 +1,9 @@
+key: schwartz1950
+type: book
+authors: [Laurent Schwartz]
+title: Théorie des distributions
+publisher: Hermann
+address: Paris
+year: 1950
+open: false
+note: The first volume of the book, of 1950, with the second in 1951. It defines a distribution as a continuous linear rule on test functions, with the derivative by parts, and gives the delta its exact meaning. F4 Chapter 4 uses it for the history of distributions.

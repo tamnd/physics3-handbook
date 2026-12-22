@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/07-the-sun-as-a-star/notes.md
-source_hash: 87b666c2
+source_hash: 19fe9da1
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -22,6 +22,8 @@ Năm 1928, Gamow giải thích phân rã alpha bằng hiện tượng xuyên h�
 
 Davis bắt đầu đếm nguyên tử agon ở Homestake vào những năm 1960. Bài báo cuối cùng trình bày toàn bộ số liệu từ năm 1970, gồm 108 lượt đo, cùng với phương pháp [@cleveland1998]. Năm 2002, SNO giải quyết dứt điểm câu hỏi này nhờ hai phản ứng của nó [@ahmad2002].
 
+Bài tổng quan của Hathaway về chu kì Mặt Trời mở đầu bằng lịch sử của nó: các lần đếm của Schwabe, số vết đen của Wolf, và biểu đồ cánh bướm mà Maunder vẽ năm 1904 [@hathaway2015].
+
 ## Ứng dụng ngày nay
 
 Các giá trị danh định năm 2015 của IAU là đơn vị chứ không phải kết quả đo. Prša và cộng sự giải thích lí do. Mỗi tác giả dùng một giá trị riêng cho Mặt Trời, nên bán kính và độ trưng tính theo đơn vị Mặt Trời không so được với nhau ở độ chính xác của phép đo ngày nay [@prsa2016]. Giờ đây, một ngôi sao "2 bán kính Mặt Trời danh định" có cùng một độ dài trong mọi bài báo.
@@ -36,6 +38,8 @@ Mô hình trong @fig:str-model là mô hình B16-GS98 của Vinyoles và cộng 
 
 Đường đẳng thời chì đến nay vẫn là đồng hồ đo tuổi các vật rắn cổ nhất. Connelly và cộng sự định tuổi các bao thể màu trắng trong thiên thạch bằng phương pháp chì-chì, có hiệu chỉnh theo tỉ số $k$ giữa urani-238 và urani-235 đo riêng cho từng mẫu [@connelly2012]. Các hạt zircon ở Jack Hills, Tây Úc, được định tuổi bằng đồng hồ urani-chì nằm ngay trong mỗi hạt [@wilde2001].
 
+Năm 2015, SILSO hiệu chỉnh lại toàn bộ chuỗi số vết đen, sau khi phát hiện những bước nhảy ở những chỗ người quan sát chính thay đổi. Clette và cộng sự trình bày các hiệu chỉnh và thang mới [@clette2016]. Thiết bị HMI của SDO chụp ảnh toàn đĩa cứ 45 giây một lần [@scherrer2012], còn NOAA đánh số từng nhóm vết mới và lập danh sách các nhóm mỗi ngày [@swpc2026srs].
+
 ## Sách khác
 
 - Giáo trình miễn phí của OpenStax dành hai chương cho Mặt Trời như một ngôi sao: các lớp ngoài ở Chương 15, nguồn năng lượng ở Chương 16. Mục 16.1 lần lượt xét năng lượng nhiệt và năng lượng hấp dẫn giống như chương này [@fraknoi2022, Mục 16.1 và 16.2].
@@ -44,6 +48,7 @@ Mô hình trong @fig:str-model là mô hình B16-GS98 của Vinyoles và cộng 
 - Kragh kể lịch sử các ý tưởng về năng lượng Mặt Trời từ năm 1840 đến năm 1910, trước khi có vật lí hạt nhân [@kragh2016].
 - Carroll và Ostlie dựng cấu trúc bên trong của ngôi sao từ cân bằng thủy tĩnh và các phản ứng hạt nhân, và có bàn về neutrino Mặt Trời [@carroll2007, Chương 10 và 11].
 - Giáo trình OpenStax theo dõi chuỗi proton-proton, mô hình bên trong và các neutrino trong ba mục ngắn [@fraknoi2022, Mục 16.2 đến 16.4].
+- Bề mặt, các vết đen và chu kì chiếm trọn Chương 15 của giáo trình OpenStax, với nhiều ảnh của SDO [@fraknoi2022, Mục 15.1 đến 15.3].
 
 ## Thảo luận
 
@@ -58,7 +63,11 @@ Mô hình trong @fig:str-model là mô hình B16-GS98 của Vinyoles và cộng 
 - Đường thẳng của Patterson chỉ có năm điểm và không có thanh sai số. Tuổi tìm từ năm điểm đáng tin đến mức nào?
 - Eddington đoán ra nguồn năng lượng Mặt Trời hai mươi năm trước khi có ai biết các phản ứng. Lập luận của ông có phải là chứng minh không? Điều gì khiến nó thuyết phục?
 - "Mặt Trời bằng than" sẽ cháy hết trong vài nghìn năm. Vào thế kỉ mười tám, ai có thể thấy con số ấy là yên tâm, và vì sao?
+- Galileo thấy các vết đen di chuyển ngang qua đĩa và đổi hình dạng khi đến gần mép. Vì sao điều đó cho thấy chúng nằm trên Mặt Trời, chứ không nằm giữa Mặt Trời và Trái Đất?
+- Số vết đen tính mười cho mỗi nhóm và một cho mỗi vết. Vì sao một quy tắc như vậy lại có ích cho một bản ghi do nhiều người quan sát lưu giữ qua nhiều thế kỉ?
 
 ## Đi tiếp đến đâu
 
 Mục tiếp theo theo dõi phản ứng nhiệt hạch biến hiđrô thành heli trong lõi, chuỗi proton-proton và thời gian sống của Mặt Trời, còn @sec:str-energy-source đã cho mức $\qty{2.8e13}{J/kg}$ mà nguồn ấy phải đáp ứng. Mục sau nữa nhìn vào bên trong Mặt Trời qua sự cân bằng giữa áp suất và trọng lượng, và A2 chứng minh rằng quả cầu co lại bức xạ đi một nửa năng lượng nó giải phóng. Chương 8 dùng $L = 4\pi R^2\sigma T_\mathrm{eff}^4$ để vẽ các đường cùng bán kính trên biểu đồ Hertzsprung-Russell, còn thời gian Kelvin-Helmholtz trở lại ở Chương 9 với những ngôi sao co lại khi cạn hiđrô.
+
+Các sao lùn đỏ, chiếm phần lớn số sao ở gần Mặt Trời, @sec:str-misconceptions, nằm ở đầu dưới của dãy chính trong Chương 8.

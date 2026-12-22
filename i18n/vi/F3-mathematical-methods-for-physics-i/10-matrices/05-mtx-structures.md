@@ -1,16 +1,16 @@
 ---
 title: Kết cấu và khớp dữ liệu
 source: content/F3-mathematical-methods-for-physics-i/10-matrices/05-mtx-structures.md
-source_hash: "cf1a6760"
+source_hash: "f707f578"
 translator: agent
 reviewed_by: ""
 ---
 
-Mạch điện là một nguồn của các hệ phương trình tuyến tính. Đây là hai nguồn nữa. Một kết cấu đứng yên có các lực cân bằng tại mỗi khớp, và mỗi điều kiện cân bằng là một phương trình tuyến tính theo các lực chưa biết. Một đường thẳng qua các điểm dữ liệu cho một hệ phương trình tuyến tính với ẩn là hệ số góc và tung độ gốc của nó. Cả hai đều dẫn tới $\mathsf{A}\mathbf{x} = \mathbf{b}$.
+Bạn đi qua một cây cầu thép dành cho người đi bộ, và nó đứng vững. Mỗi thanh của cầu đẩy hoặc kéo, và tại mỗi khớp các lực đó cùng với sức nặng của bạn cộng lại bằng không. Mỗi điều kiện cân bằng viết được thành một dòng số, thế là bạn lại có một hệ phương trình tuyến tính, với lực thay cho dòng điện. Trong mục này chúng ta giải hệ đó cho một khung nhỏ. Sau đó chúng ta gặp một hệ kiểu khác, có nhiều phép đo hơn số ẩn: tìm đường thẳng hợp nhất với một loạt số liệu.
 
 ## Các lực trong một giàn
 
-Một giàn là một khung gồm các thanh thẳng nối với nhau ở hai đầu bằng các chốt. Một tải tại một khớp kéo lên các thanh, và mỗi thanh kéo hay đẩy dọc theo đường thẳng của chính nó. Một thanh chịu lực căng kéo hai khớp ở hai đầu của nó lại gần nhau, và một thanh chịu lực nén đẩy chúng ra xa nhau. Gọi lực của một thanh là $T$, dương khi là lực căng. Các khớp đứng yên, nên tổng các lực tại mỗi khớp bằng không, như trong @eq:vec-equilibrium. @fig:mtx-truss cho thấy một giàn gồm ba thanh.
+Một giàn là một khung gồm các thanh thẳng nối với nhau ở hai đầu bằng các chốt. Khi các tải đặt tại các khớp, mỗi thanh chỉ có thể kéo hoặc đẩy dọc theo chính nó. Một thanh chịu lực căng kéo hai khớp ở hai đầu của nó lại gần nhau, và một thanh chịu lực nén đẩy chúng ra xa nhau. Gọi lực của một thanh là $T$, dương khi là lực căng. Các khớp đứng yên, nên tổng các lực tại mỗi khớp bằng không, như trong @eq:vec-equilibrium. @fig:mtx-truss cho thấy một giàn gồm ba thanh.
 
 ::: figure fig:mtx-truss {fig=f3-10-truss width=1}
 Một giàn ba thanh. (a) Khớp A đặt trên một gối cố định và B trên một gối con lăn, cách nhau \qty{4.0}{m}. Khớp C ở bên phải A \qty{1.0}{m} và cao hơn \qty{1.5}{m}, và nó mang một tải \qty{10}{kN}. Các thanh AC và BC chịu lực nén (màu nhấn), và AB chịu lực căng (màu mực). (b) Các lực tại khớp C: tải và các lực đẩy của hai thanh cộng lại bằng không.
@@ -19,7 +19,7 @@ Một giàn ba thanh. (a) Khớp A đặt trên một gối cố định và B t
 ::: example ex:mtx-truss (Một giàn ba thanh)
 Tìm các lực trong ba thanh của @fig:mtx-truss và các phản lực của các gối.
 
-*Ước lượng.* Tải ở gần A hơn, nên A mang phần lớn hơn của nó, khoảng ba phần tư. Các thanh gặp tải theo một góc nghiêng, nên lực của chúng lớn hơn tải.
+*Ước lượng.* Tải ở gần A hơn, nên A mang phần lớn hơn, khoảng ba phần tư. Hai thanh xiên cùng đẩy C lên, và thanh AC dốc hơn nên mang phần lớn tải, vì vậy lực của nó không khác nhiều so với tải.
 
 *Các ẩn.* Có sáu ẩn: các lực $T_\mathrm{AC}$, $T_\mathrm{BC}$ và $T_\mathrm{AB}$ của các thanh, lực đẩy $(A_x, A_y)$ của gối cố định và lực đẩy $B_y$ của gối con lăn, lực này chỉ hướng lên trên. Vectơ đơn vị từ A tới C là $\hat{\mathbf{u}}_\mathrm{AC} = (1{,}0; 1{,}5)/1{,}803 = (0{,}555; 0{,}832)$. Từ B tới C, nó là $\hat{\mathbf{u}}_\mathrm{BC} = (-3{,}0; 1{,}5)/3{,}354 = (-0{,}894; 0{,}447)$.
 
@@ -31,19 +31,19 @@ $$ \begin{aligned} \text{C:}&\quad -0.555\,T_\mathrm{AC} + 0.894\,T_\mathrm{BC} 
 *Kiểm tra.* Các gối mang $7{,}50 + 2{,}50 = \qty{10.0}{kN}$, bằng tải. Lấy mômen lực đối với A: tải cho $\qty{10}{kN} \times \qty{1.0}{m}$, và gối con lăn cho $\qty{2.50}{kN} \times \qty{4.0}{m}$, cùng một giá trị.
 :::
 
-Sáu phương trình tạo thành một hệ $\mathsf{A}\mathbf{x} = \mathbf{b}$ với một ma trận 6 nhân 6. Ở đây chúng ta đã giải nó từng khớp một, vì khớp C chỉ có hai ẩn. Một giàn lớn hơn không có khớp như vậy, và bạn giải hệ của nó như một khối. Một cây cầu có 50 khớp cho 100 phương trình, và một chương trình giải chúng cùng một lúc. Nếu định thức của ma trận bằng không, khung có thể chuyển động mà độ dài các thanh của nó không đổi: giàn là một cơ cấu và không thể mang tải. Một hình vuông bốn thanh có chốt tại các đỉnh là một ví dụ.
+Sáu phương trình tạo thành một hệ $\mathsf{A}\mathbf{x} = \mathbf{b}$ với một ma trận 6 × 6. Ở đây ta giải được từng khớp một, vì khớp C chỉ có hai ẩn. Một giàn lớn hơn thường không có chỗ bắt đầu dễ như vậy, và bạn phải giải cả hệ. Một cây cầu có 50 khớp cho 100 phương trình, và một chương trình giải tất cả cùng một lúc. Nếu định thức của ma trận bằng không, khung có thể chuyển động mà độ dài các thanh không đổi. Bốn thanh nối thành hình vuông bằng chốt ở các đỉnh là một ví dụ: đẩy vào một góc là cả hình đổ nghiêng đi. Một khung như vậy là một cơ cấu, và nói chung nó không mang được tải.
 
 ## Một đường thẳng qua dữ liệu
 
-Các phép đo của một đại lượng $y$ tại các giá trị $x_1, \ldots, x_n$ cho $n$ điểm. Bạn muốn tìm đường thẳng $y = a + bx$ đi gần chúng nhất. Với mỗi điểm, phần dư $r_i = y_i - a - b x_i$ là độ lệch của đường thẳng. Phương pháp bình phương tối thiểu chọn đường thẳng có tổng $\sum r_i^2$ nhỏ nhất. Tại giá trị nhỏ nhất, các đạo hàm theo $a$ và theo $b$ bằng không:
+Bạn đo một đại lượng $y$ tại các giá trị $x_1, \ldots, x_n$ và vẽ $n$ điểm. Các điểm nằm gần như trên một đường thẳng, nhưng không đường thẳng nào đi qua tất cả. Đường thẳng $y = a + bx$ nào là tốt nhất? Với mỗi điểm, phần dư $r_i = y_i - a - b x_i$ cho biết đường thẳng lệch bao nhiêu. Phương pháp bình phương tối thiểu chọn đường thẳng có tổng $\sum r_i^2$ nhỏ nhất. Ở đó các đạo hàm theo $a$ và theo $b$ bằng không:
 $$ \frac{\partial}{\partial a} \sum r_i^2 = -2 \sum r_i = 0 , \qquad \frac{\partial}{\partial b} \sum r_i^2 = -2 \sum x_i\, r_i = 0 . $$
 Thay $r_i$ vào, và bạn được hai phương trình tuyến tính cho $a$ và $b$, hệ phương trình chuẩn:
 $$ \begin{pmatrix} n & \sum x_i \\ \sum x_i & \sum x_i^2 \end{pmatrix} \begin{pmatrix} a \\ b \end{pmatrix} = \begin{pmatrix} \sum y_i \\ \sum x_i y_i \end{pmatrix} . $$ {#eq:mtx-normal}
-Ở dạng ma trận, đặt các hàng $(1, x_i)$ vào một ma trận $n$ nhân 2 là $\mathsf{X}$. Khi đó @eq:mtx-normal là $\mathsf{X}^\mathsf{T}\mathsf{X}\,\mathbf{p} = \mathsf{X}^\mathsf{T}\mathbf{y}$, với $\mathbf{p} = (a, b)$. Cùng dạng này khớp được mọi mô hình tuyến tính theo các tham số của nó, chẳng hạn một parabol $a + bx + cx^2$ với ba tham số.
+Ở dạng ma trận, đặt các hàng $(1, x_i)$ vào một ma trận $n$ × 2 là $\mathsf{X}$. Khi đó @eq:mtx-normal là $\mathsf{X}^\mathsf{T}\mathsf{X}\,\mathbf{p} = \mathsf{X}^\mathsf{T}\mathbf{y}$, với $\mathbf{p} = (a, b)$. Dạng này đúng cho mọi mô hình tuyến tính theo các tham số, chẳng hạn một parabol $a + bx + cx^2$ với ba tham số.
 
 ## Xu hướng của khí cacbon điôxit
 
-Tập dữ liệu `mauna-loa-co2` chứa giá trị trung bình hằng năm của khí cacbon điôxit trong không khí tại Mauna Loa, Hawaii, từ 1959 tới 2025 [@noaagml2026]. Mỗi giá trị là một phần mol trong không khí khô, tính bằng µmol/mol, còn gọi là phần triệu. Mỗi giá trị có độ bất định chuẩn \qty{0.12}{µmol/mol}. @fig:mtx-co2-fit cho thấy các năm từ 1990 tới 2020 cùng với đường thẳng bình phương tối thiểu.
+Khí cacbon điôxit trong không khí tăng nhanh tới mức nào? Tập dữ liệu `mauna-loa-co2` chứa giá trị trung bình hằng năm tại Mauna Loa, Hawaii, từ 1959 tới 2025 [@noaagml2026]. Mỗi giá trị là một phần mol trong không khí khô, tính bằng µmol/mol, còn gọi là phần triệu, với độ bất định chuẩn \qty{0.12}{µmol/mol}. @fig:mtx-co2-fit cho thấy các năm từ 1990 tới 2020 cùng với đường thẳng bình phương tối thiểu.
 
 ::: figure fig:mtx-co2-fit {fig=f3-10-co2-fit width=1}
 Xu hướng của khí cacbon điôxit tại Mauna Loa, từ tập dữ liệu `mauna-loa-co2`. (a) Giá trị trung bình hằng năm từ 1990 tới 2020 (các chấm) và đường thẳng bình phương tối thiểu (màu nhấn), với hệ số góc \qty{2.01}{µmol/mol} mỗi năm. (b) Các phần dư: chúng giảm rồi tăng, một đường cong chứ không phải một sự phân tán quanh không.
@@ -63,7 +63,7 @@ Xu hướng là $y = 350{,}81 + 2{,}014\,x$, một mức tăng \qty{2.01}{µmol/
 *Kiểm tra.* Đường thẳng đi qua điểm trung bình, $(15; 381{,}03)$, như phương trình chuẩn thứ nhất nói: $350{,}81 + 2{,}014 \times 15 = 381{,}02$.
 :::
 
-Các phần dư trong @fig:mtx-co2-fit b cho bạn biết nhiều hơn đường thẳng. Chúng bằng \qty{3.6}{µmol/mol} năm 1990, gần \qty{-1.5}{µmol/mol} ở những năm giữa và \qty{3.0}{µmol/mol} năm 2020. Độ phân tán của chúng là \qty{1.5}{µmol/mol}, gấp mười lần độ bất định của mỗi giá trị, và chúng đi theo một đường cong. Vậy đường thẳng là mô hình sai: khí cacbon điôxit tăng ngày càng nhanh theo năm tháng. Đường thẳng dự đoán \qty{421.3}{µmol/mol} cho năm 2025, còn tập dữ liệu cho \qty{427.35}{µmol/mol}. @exr:mtx-co2-quadratic khớp một parabol, có ba tham số và một hệ 3 nhân 3.
+Các phần dư trong @fig:mtx-co2-fit b cho bạn biết nhiều hơn đường thẳng. Chúng bằng \qty{3.6}{µmol/mol} năm 1990, gần \qty{-1.5}{µmol/mol} ở những năm giữa và \qty{3.0}{µmol/mol} năm 2020. Độ phân tán của chúng là \qty{1.5}{µmol/mol}, gấp hơn mười lần độ bất định của mỗi giá trị, và chúng đi theo một đường cong. Vậy đường thẳng không phải là mô hình đúng: khí cacbon điôxit tăng ngày càng nhanh theo năm tháng. Đường thẳng dự đoán \qty{421.3}{µmol/mol} cho năm 2025, còn tập dữ liệu cho \qty{427.35}{µmol/mol}. @exr:mtx-co2-quadratic khớp một parabol, có ba tham số và một hệ 3 × 3.
 
 ::: check chk:mtx-structures
 1. Dời khớp C của @fig:mtx-truss tới điểm ở phía trên trung điểm của AB, ở cùng độ cao. Bây giờ các gối chia nhau tải \qty{10}{kN} như thế nào?

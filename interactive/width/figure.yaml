@@ -1,0 +1,50 @@
+# F4, chapter 3, fig:ftr-gauss-widths. A Gaussian pulse with the sigma that the reader sets (accent) and its
+# transform, next to the fixed pulses and spectra for sigma = 1 (ink) and 2 (dashed), with bars for the rms widths
+# Delta t = sigma/sqrt 2 and Delta omega = 1/(sigma sqrt 2), computed from a formula, not simulated. The pulse and
+# its spectrum trade width, and the product Delta t Delta omega stays 1/2. At the start, sigma = 0.5, the figure is
+# the still picture figs/F4/f4-03-gauss-widths.py.
+inputs:
+  - key: sigma
+    label:
+      en: "Width, <var>σ</var>/<var>t</var><sub>1</sub>"
+      vi: "Độ rộng, <var>σ</var>/<var>t</var><sub>1</sub>"
+    min: 0.25
+    max: 3
+    step: 0.01
+    start: 0.5
+readout:
+  - key: dt
+    label:
+      en: "rms width of the pulse, Δ<var>t</var>/<var>t</var><sub>1</sub>"
+      vi: "độ rộng rms của xung, Δ<var>t</var>/<var>t</var><sub>1</sub>"
+    unit: ""
+    digits: 3
+  - key: dw
+    label:
+      en: "rms width of the spectrum, Δ<var>ω</var> <var>t</var><sub>1</sub>"
+      vi: "độ rộng rms của phổ, Δ<var>ω</var> <var>t</var><sub>1</sub>"
+    unit: ""
+    digits: 3
+  - key: product
+    label:
+      en: "product Δ<var>t</var> Δ<var>ω</var>"
+      vi: "tích Δ<var>t</var> Δ<var>ω</var>"
+    unit: ""
+    digits: 3
+say:
+  short:
+    en: "Computed from a formula. With σ = {sigma}t₁ the pulse is narrower than the ink one, Δt = {dt}t₁, so its spectrum is wider and lower, Δω = {dw}/t₁. The product stays {product}."
+    vi: "Tính từ công thức. Với σ = {sigma}t₁ xung hẹp hơn xung màu mực, Δt = {dt}t₁, nên phổ của nó rộng hơn và thấp hơn, Δω = {dw}/t₁. Tích vẫn bằng {product}."
+  mid:
+    en: "Computed from a formula. With σ = {sigma}t₁ the pulse is close to the ink one, Δt = {dt}t₁ and Δω = {dw}/t₁, and the product stays {product}."
+    vi: "Tính từ công thức. Với σ = {sigma}t₁ xung gần với xung màu mực, Δt = {dt}t₁ và Δω = {dw}/t₁, và tích vẫn bằng {product}."
+  long:
+    en: "Computed from a formula. With σ = {sigma}t₁ the pulse is wide, Δt = {dt}t₁, so its spectrum is tall and narrow, Δω = {dw}/t₁. The product stays {product}."
+    vi: "Tính từ công thức. Với σ = {sigma}t₁ xung rộng, Δt = {dt}t₁, nên phổ của nó cao và hẹp, Δω = {dw}/t₁. Tích vẫn bằng {product}."
+checks:
+  - in: {sigma: 0.5}
+    out: {dt: 0.35355339059327373, dw: 1.414213562373095, product: 0.4999999999999999, say: short}
+  - in: {sigma: 1}
+    out: {dt: 0.7071067811865475, dw: 0.7071067811865475, product: 0.4999999999999999, say: mid}
+  - in: {sigma: 2}
+    out: {dt: 1.414213562373095, dw: 0.35355339059327373, product: 0.4999999999999999, say: long}

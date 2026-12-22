@@ -1,0 +1,64 @@
+# F1, chapter 7, fig:scl-cubes. Three cubes in an oblique view, as figs/F1/f1-07-cubes.py, made of cubes of side 1.
+# The cubes of side 1 and 2 stay; the reader sets the side s of the cube on the right. Under each cube are its area
+# A = 6 s^2, its volume V = s^3 and the ratio A/V = 6/s (eq:scl-square-cube). The weight on each unit of the base,
+# against the cube of side 1, is s^3/s^2 = s for one material (sec The stress grows with the size). At the start value, s = 3,
+# the picture is the still picture.
+inputs:
+  - key: s
+    label:
+      en: "Side of the cube on the right, <var>s</var>"
+      vi: "Cạnh của khối lập phương bên phải, <var>s</var>"
+    min: 0.5
+    max: 4
+    step: 0.5
+    start: 3
+readout:
+  - key: A
+    label:
+      en: "area, <var>A</var> = 6<var>s</var><sup>2</sup>"
+      vi: "diện tích, <var>A</var> = 6<var>s</var><sup>2</sup>"
+    unit: ""
+    digits: 2
+  - key: V
+    label:
+      en: "volume, <var>V</var> = <var>s</var><sup>3</sup>"
+      vi: "thể tích, <var>V</var> = <var>s</var><sup>3</sup>"
+    unit: ""
+    digits: 3
+  - key: AV
+    label:
+      en: "area over volume, <var>A</var>/<var>V</var> = 6/<var>s</var>"
+      vi: "diện tích chia thể tích, <var>A</var>/<var>V</var> = 6/<var>s</var>"
+    unit: ""
+    digits: 2
+  - key: p
+    label:
+      en: "weight on each unit of the base, against the cube of side 1"
+      vi: "trọng lượng trên mỗi đơn vị diện tích đáy, so với khối cạnh 1"
+    unit: ""
+    digits: 1
+say:
+  grow:
+    en: "The side is {s} times that of the small cube. The area is {s2} times larger and the volume is {s3} times larger, so each unit of the base carries {p} times the weight."
+    vi: "Cạnh gấp {s} lần cạnh của khối nhỏ. Diện tích gấp {s2} lần và thể tích gấp {s3} lần, nên mỗi đơn vị diện tích đáy chịu trọng lượng gấp {p} lần."
+  same:
+    en: "This cube is the same as the small cube: area 6, volume 1, and A/V = 6."
+    vi: "Khối này giống khối nhỏ: diện tích 6, thể tích 1 và A/V = 6."
+  shrink:
+    en: "The side is {s} times that of the small cube. The volume falls faster than the area, so A/V grows to {AV}."
+    vi: "Cạnh bằng {s} lần cạnh của khối nhỏ. Thể tích giảm nhanh hơn diện tích, nên A/V tăng lên {AV}."
+checks:
+  # The start value, s = 3: sec Areas and volumes, the third cube of fig:scl-cubes, area 54, volume 27, A/V = 2
+  - in: {}
+    out: {A: 54, V: 27, AV: 2, p: 3, say: grow}
+  # sec Areas and volumes: the cube of side 2 has area 24, volume 8 and A/V = 3
+  - in: {s: 2}
+    out: {A: 24, V: 8, AV: 3, p: 2, say: grow}
+  # sec Areas and volumes: the cube of side 1 has area 6, volume 1 and A/V = 6
+  - in: {s: 1}
+    out: {A: 6, V: 1, AV: 6, p: 1, say: same}
+  # The ends of the slider: eq:scl-square-cube with s = 0.5 and s = 4
+  - in: {s: 0.5}
+    out: {A: 1.5, V: 0.125, AV: 12, p: 0.5, say: shrink}
+  - in: {s: 4}
+    out: {A: 96, V: 64, AV: 1.5, p: 4, say: grow}

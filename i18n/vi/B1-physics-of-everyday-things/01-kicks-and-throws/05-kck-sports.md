@@ -1,7 +1,7 @@
 ---
 title: Năm môn thể thao
 source: content/B1-physics-of-everyday-things/01-kicks-and-throws/05-kck-sports.md
-source_hash: "53261dc5"
+source_hash: "b7ab620f"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,8 +16,8 @@ Chúng ta sút quả bóng đá của @sec:kck-magnus ở $\qty{25}{m/s}$ với 
 
 Lí do nằm trong @fig:kck-free-kick. Khi không có không khí, đường đi là một parabol, đối xứng qua đỉnh của nó. Một parabol đi lên $\qty{2}{m}$ trên $\qty{9.15}{m}$ đầu tiên thì tới $\qty{25}{m}$ đi xuống quá ít, trừ trong một dải góc hẹp. Lực cản làm quả bóng chậm lại, 28 phần trăm trên $\qty{25}{m}$ của một đường nằm ngang (@sec:kck-drag), nên nửa sau của đường bay kéo dài hơn và quả bóng có nhiều thời gian hơn để rơi. Đường đi chúc xuống. Ở $\qty{19}{°}$, quả bóng có không khí đi qua vạch cầu môn ở độ cao $\qty{1.6}{m}$, còn quả bóng không có không khí đi qua ở độ cao $\qty{3.2}{m}$, trên xà ngang. Hình nhìn từ trên xuống cũng cho thấy lực ngang đang tác dụng: quả bóng cong $\qty{4.4}{m}$ sang bên khi tới vạch cầu môn, gần với $\qty{4.26}{m}$ của đường tròn trong @ex:kck-curve-radius.
 
-::: figure fig:kck-free-kick {fig=b1-01-free-kick width=1 interactive=kck-free-kick}
-Một cú sút phạt ở $\qty{25}{m/s}$ và $\qty{19}{°}$, được tính với lực cản và xoáy (đường liền) và không có không khí (đường đứt nét). (a) Hình nhìn từ bên cạnh, với hàng rào $\qty{2.0}{m}$ ở $\qty{9.15}{m}$ và xà ngang $\qty{2.44}{m}$ ở $\qty{25}{m}$. (b) Hình nhìn từ trên xuống: độ dịch ngang. Trong hình động, các thanh trượt đặt tốc độ, góc nâng và độ xoáy.
+::: figure fig:kck-free-kick {fig=b1-01-free-kick width=1}
+Một cú sút phạt ở $\qty{25}{m/s}$ và $\qty{19}{°}$, được tính với lực cản và xoáy (đường liền) và không có không khí (đường đứt nét). (a) Hình nhìn từ bên cạnh, với hàng rào $\qty{2.0}{m}$ ở $\qty{9.15}{m}$ và xà ngang $\qty{2.44}{m}$ ở $\qty{25}{m}$. (b) Hình nhìn từ trên xuống: độ dịch ngang.
 :::
 
 ## Xoáy lên trong quần vợt
@@ -87,8 +87,8 @@ Năm vận động viên đẩy tạ đại học trong nghiên cứu của Lint
 
 @fig:kck-shot đưa tốc độ và độ cao của Vận động viên 1 vào khoảng cách bay. Khi đó góc tốt nhất là $\qty{31.2}{°}$, với $\qty{16.54}{m}$, gần với $\qty{31.3}{°}$ mà Linthorne tìm được bằng phương pháp này [@linthorne2001]. Vận động viên 1 đã ném ở $\qty{34.1}{°}$ [@linthorne2001], nơi mô hình cho $\qty{16.46}{m}$, chỉ ít hơn $\qty{8}{cm}$. Một cú ném ở $\qty{41.9}{°}$ của tốc độ cố định sẽ cho $\qty{15.47}{m}$. Góc tốt nhất của một người ném thật đến từ vận động viên, không đến từ quả tạ.
 
-::: figure fig:kck-shot {fig=b1-01-shot width=1 interactive=kck-shot-put}
-(a) Tốc độ thả theo góc thả của Vận động viên 1 của Linthorne [@linthorne2001], từ mô hình của ông. (b) Khoảng cách bay theo góc, cho vận động viên này với tốc độ và độ cao thả của anh ấy (đường liền), và cho một tốc độ cố định $\qty{13}{m/s}$ từ độ cao $\qty{2.1}{m}$ (đường đứt nét). Các chấm đánh dấu các góc tốt nhất. Trong hình động, các thanh trượt đặt tốc độ thả, độ cao và mức giảm của tốc độ theo góc.
+::: figure fig:kck-shot {fig=b1-01-shot width=1}
+(a) Tốc độ thả theo góc thả của Vận động viên 1 của Linthorne [@linthorne2001], từ mô hình của ông. (b) Khoảng cách bay theo góc, cho vận động viên này với tốc độ và độ cao thả của anh ấy (đường liền), và cho một tốc độ cố định $\qty{13}{m/s}$ từ độ cao $\qty{2.1}{m}$ (đường đứt nét). Các chấm đánh dấu các góc tốt nhất.
 :::
 
 ::: check chk:kck-sports

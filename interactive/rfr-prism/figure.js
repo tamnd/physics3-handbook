@@ -12,8 +12,8 @@ phbFigure("rfr-prism", (function () {
   var A = 60, N = 1.52, S = 116, EX = 110, EY = 100, W = 410, H = 200, R = Math.PI / 180;
   var GX0 = 250, GX1 = 388, GY0 = 168, GY1 = 22;                       // the graph: theta_1 20 to 90, delta 35 to 60
   var WORDS = {
-    en: { least: "least deviation", no: "no", exit: "exit" },
-    vi: { least: "góc lệch cực tiểu", no: "không", exit: "ló ra" },
+    en: { least: "least deviation", noexit: "no exit" },
+    vi: { least: "góc lệch cực tiểu", noexit: "không ló ra" },
   };
 
   function f(x) { return Number(x).toFixed(2); }
@@ -119,7 +119,10 @@ phbFigure("rfr-prism", (function () {
       for (k = 35; k <= 60; k += 5) out.push(ln("tick", [GX0 - 3 - EX, EY - GY(k)], [GX0 - EX, EY - GY(k)]),
         tx("num", GX0 - 5, GY(k) + 3.5, String(k), "end"));
       out.push(tx("lab", GX1 + 6, GY0 + 27, th(1) + " (°)", "end"), tx("lab", GX0 + 5, GY1 - 8, '<tspan class="it">δ</tspan> (°)', "start"));
-      out.push(tx("num", (GX(20) + GX(T1EXIT)) / 2, GY(47.6) + 3.5, w.no), tx("num", (GX(20) + GX(T1EXIT)) / 2, GY(45.4) + 3.5, w.exit));
+      // the words stand upright in the grey band, which is narrower than the Vietnamese ones
+      var BX = f((GX(20) + GX(T1EXIT)) / 2 + 3), BY = f(GY(47.5));
+      out.push('<text class="num" x="' + BX + '" y="' + BY + '" text-anchor="middle" transform="rotate(-90 ' + BX + " " + BY + ')">' +
+        w.noexit + "</text>");
       var pts = [];
       for (k = 0; k <= 400; k++) {
         var x = T1EXIT + 1e-6 + (90 - T1EXIT - 1e-6) * k / 400;

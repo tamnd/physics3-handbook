@@ -30,7 +30,7 @@ No radiometer has lasted the whole time since 1978. Each flew for some years and
 
 The flux rises and falls with the eleven-year cycle of the sunspots. The mean over a year is $\qty{1361.1}{W/m^2}$ to $\qty{1361.4}{W/m^2}$ at the four minima of 1986, 1996, 2008 and 2019. At the four maxima it is $\qty{1362.0}{W/m^2}$ to $\qty{1362.4}{W/m^2}$, so it changes by about $\qty{0.9}{W/m^2}$, or 0.07 percent. So the Sun is brightest when it has the most spots. The spots are dark, but bright patches around the spot groups more than make up for them. Over a few days the flux changes more. When a large group of spots crosses the disk, the flux drops by up to a few tenths of a percent. The lowest day of the record, 29 October 2003, gave $\qty{1358.3}{W/m^2}$, $\qty{3.5}{W/m^2}$ or 0.26 percent below the mean of the year around it.
 
-How sure is the record? The error bars of @fig:str-tsi are a few tenths of a watt per square metre in the early years, and less than a tenth after 2003. But they give only the scatter from day to day. The level is less sure. The composite of 2008 lies about $\qty{0.5}{W/m^2}$ above the TIM value. A second composite, made from other instruments at the Royal Observatory of Belgium, lies $\qty{1.6}{W/m^2}$ above this one from 2003 to 2025 [@dewitte2016]. The changes of the Sun are known far better than its level.
+The record has two kinds of error. The error bars of @fig:str-tsi are a few tenths of a watt per square metre in the early years, and less than a tenth after 2003. But they give only the scatter from day to day. The level is less sure. The composite of 2008 lies about $\qty{0.5}{W/m^2}$ above the TIM value. A second composite, made from other instruments at the Royal Observatory of Belgium, lies $\qty{1.6}{W/m^2}$ above this one from 2003 to 2025 [@dewitte2016]. The changes of the Sun are known far better than its level.
 
 ::: figure fig:str-tsi {fig=a1-07-tsi width=1}
 The total solar irradiance from 1978 to 2025, the Community-Consensus composite of all the radiometers in space [@kopp2025tsi]. Thin grey line: the mean of each 27 days, one turn of the Sun. Thick line: the mean over a year. Points with bars: a sample of the 27-day means, one every four years, with the uncertainty from day to day ($1\sigma$). Open circle: the lowest single day, 29 October 2003. The cycles of the sunspots are numbered at their maxima of the sunspot number (source: WDC-SILSO, Royal Observatory of Belgium, Brussels) [@silso2026].
@@ -77,7 +77,7 @@ The next section explains the radius, the temperature and the mass parameter.
 
 ## A dim power for its mass
 
-The luminosity is enormous, but so is the Sun. Is it a fierce source? Divide by its mass, and each kilogram sends out
+The luminosity is enormous, but so is the Sun. Divide by its mass, and each kilogram sends out
 $$ \frac{L_\odot}{M_\odot} = \frac{\qty{3.828e26}{W}}{\qty{1.988e30}{kg}} = \qty{1.9e-4}{W/kg} . $$
 A person at rest makes about $\qty{100}{W}$ from $\qty{70}{kg}$, or $\qty{1.4}{W/kg}$, seven thousand times as much for each kilogram. Even a heap of compost makes more heat for its mass than the Sun. So the Sun shines brightly only because it holds so much mass. It does not need a fierce source in each kilogram, but it needs one that lasts. @sec:str-energy-source asks how long each kind of source could last.
 

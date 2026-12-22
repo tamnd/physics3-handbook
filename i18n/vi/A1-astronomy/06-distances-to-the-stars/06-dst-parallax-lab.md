@@ -1,16 +1,16 @@
 ---
 title: "Thí nghiệm: thị sai với một chiếc điện thoại"
 source: content/A1-astronomy/06-distances-to-the-stars/06-dst-parallax-lab.md
-source_hash: "7137ec0b"
+source_hash: "015fb7e5"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Thí nghiệm này đo khoảng cách đến một tòa tháp ở xa bằng một chiếc điện thoại, một thước dây và vài mét mặt đất. Bạn chụp tòa tháp từ hai đầu của một đường đáy đã đo, và giữa hai bức ảnh tòa tháp dịch đi so với một ngọn đồi xa phía sau nó. Đây là thị sai của @sec:dst-parallax ở quy mô một công viên. Từ độ dịch tính bằng điểm ảnh và thang góc của máy ảnh, bạn tìm ra khoảng cách cùng độ bất định của nó, và một tấm bản đồ kiểm tra lại kết quả.
+Một tòa tháp mà bạn không đi bộ tới được thì ở xa bao nhiêu? Một chiếc điện thoại, một thước dây và vài mét mặt đất là đủ để tìm ra. Hãy chụp tòa tháp từ hai đầu của một đường đáy đã đo. Giữa hai bức ảnh, tòa tháp dịch đi so với một ngọn đồi xa phía sau nó. Đây là thị sai của @sec:dst-parallax ở quy mô một công viên. Độ dịch tính bằng điểm ảnh và thang góc của máy ảnh cho khoảng cách cùng độ bất định của nó, và một tấm bản đồ kiểm tra lại kết quả.
 
 ## Khoảng cách từ một độ dịch
 
-Đứng ở một đầu A của một đường đáy dài $b$, rồi ở đầu kia B, @fig:dst-lab-setup. Các đường ngắm từ A và từ B gặp nhau tại tòa tháp dưới một góc nhỏ $\varpi$. Nếu tòa tháp ở xa so với $b$ và đường đáy vuông góc với đường ngắm, cung bán kính $d$ mà góc này chắn gần bằng $b$, nên
+Đứng ở một đầu A của một đường đáy dài $b$, rồi ở đầu kia B, @fig:dst-lab-setup. Các đường ngắm từ A và từ B gặp nhau tại tòa tháp dưới một góc nhỏ $\varpi$. Giả sử tòa tháp ở xa so với $b$, và đường đáy vuông góc với đường ngắm. Khi đó cung bán kính $d$ mà góc này chắn gần bằng $b$, nên
 $$ d = \frac{b}{\varpi} , $$ {#eq:dst-lab-distance}
 với $\varpi$ tính bằng radian. Thị sai của một ngôi sao là góc này khi $b = \qty{1}{au}$, @eq:dst-parallax. Ở $\varpi = \qty{1.2}{°}$, phép gần đúng góc nhỏ chỉ đặt tòa tháp xa thêm 0,004 phần trăm.
 
@@ -18,7 +18,7 @@ với $\varpi$ tính bằng radian. Thị sai của một ngôi sao là góc nà
 Cách bố trí. (a) Nhìn từ trên xuống, phía bắc ở trên: điện thoại trên chân máy ở hai đầu A và B của đường đáy $b$. Các đường ngắm gặp nhau tại tòa tháp dưới góc $\varpi$ rồi đi tiếp đến ngọn đồi xa, chạm nó ở hai chỗ. (b) Hai bức ảnh: từ A tòa tháp đứng bên phải một chỗ lõm của ngọn đồi $n_\mathrm{A}$ điểm ảnh, từ B chỉ $n_\mathrm{B}$. Không theo tỉ lệ.
 :::
 
-Tòa tháp không dịch so với các hướng cố định, mà so với ngọn đồi, và ngọn đồi cũng dịch, một góc $b/d_\mathrm{H}$ với một ngọn đồi ở khoảng cách $d_\mathrm{H}$. Độ dịch mà bạn đo là $\varpi - b/d_\mathrm{H}$. Gọi $d_0$ là khoảng cách mà độ dịch này cho theo @eq:dst-lab-distance, rồi cộng ngọn đồi trở lại:
+Tòa tháp không dịch so với các hướng cố định, mà so với ngọn đồi. Ngọn đồi cũng dịch, một góc $b/d_\mathrm{H}$ với một ngọn đồi ở khoảng cách $d_\mathrm{H}$, nên độ dịch mà bạn đo là $\varpi - b/d_\mathrm{H}$. Gọi $d_0$ là khoảng cách mà độ dịch này cho theo @eq:dst-lab-distance, rồi cộng ngọn đồi trở lại:
 $$ \frac{1}{d} = \frac{1}{d_0} + \frac{1}{d_\mathrm{H}} . $$ {#eq:dst-lab-hill}
 Không hiệu chỉnh thì kết quả xa quá một phần $d_0/d_\mathrm{H}$ của $d$. Một ngọn đồi xa gấp 100 lần tòa tháp làm kết quả lệch 1 phần trăm, và một ngọn đồi xa gấp 10 lần làm lệch 10 phần trăm. Hãy hiệu chỉnh cho ngọn đồi khi phần này không nhỏ so với độ bất định của bạn.
 
@@ -36,9 +36,9 @@ Không hiệu chỉnh thì kết quả xa quá một phần $\qty{239}{m}/\qty{3
 
 ## Từ điểm ảnh đến góc
 
-Một chiếc điện thoại đo độ dịch bằng điểm ảnh. Chọn một điểm rõ nét của ngọn đồi, một chỗ lõm hoặc góc của một tòa nhà xa. Trong mỗi bức ảnh, đếm số điểm ảnh từ điểm đó đến mép tòa tháp: $n_\mathrm{A}$ trong ảnh chụp từ A và $n_\mathrm{B}$ trong ảnh chụp từ B, @fig:dst-lab-shift. Độ dịch là
+Một chiếc điện thoại đo độ dịch bằng điểm ảnh. Chọn một điểm rõ nét của ngọn đồi, một chỗ lõm hoặc góc của một tòa nhà xa. Trong mỗi bức ảnh, đếm số điểm ảnh từ điểm đó đến mép tòa tháp. Gọi số này là $n_\mathrm{A}$ trong ảnh chụp từ A và $n_\mathrm{B}$ trong ảnh chụp từ B, @fig:dst-lab-shift. Độ dịch là
 $$ \Delta n = n_\mathrm{A} - n_\mathrm{B} . $$ {#eq:dst-lab-shift}
-Một trình sửa ảnh hiển thị vị trí của con trỏ sẽ đọc được số điểm ảnh. Một cú xoay nhỏ của điện thoại giữa hai lần chụp làm ngọn đồi và tòa tháp cùng dịch, nên $\Delta n$ hầu như không đổi khi điện thoại không hướng đúng như nhau hai lần.
+Một trình sửa ảnh hiển thị vị trí của con trỏ sẽ đọc được số điểm ảnh. Một cú xoay nhỏ của điện thoại giữa hai lần chụp làm ngọn đồi và tòa tháp cùng dịch, nên $\Delta n$ hầu như không đổi.
 
 ::: figure fig:dst-lab-shift {fig=a1-06-lab-shift width=0.9}
 Ảnh mô phỏng, không phải ảnh thật: một dải của mỗi bức ảnh trong cặp đầu tiên của bản ghi mẫu, với số điểm ảnh tính từ mép trái. Điện thoại hướng khác nhau trong hai lần chụp, nên chỗ lõm của ngọn đồi nằm ở các điểm ảnh khác nhau, nhưng độ dịch của tòa tháp so với nó là $\Delta n = 155 - 108 = 47$ điểm ảnh.
@@ -50,7 +50,7 @@ Nếu sai số của $b$, $\theta_\mathrm{px}$ và $\Delta n$ độc lập với
 
 ## Thang góc của máy ảnh
 
-Chụp một vật có chiều dài đã biết $\ell$ từ một khoảng cách đã biết $d_\mathrm{c}$, nhìn thẳng góc và ở giữa bức ảnh: hai vạch trên một bức tường, một cánh cửa, hoặc hai cột của một khung thành. Nếu vật trải trên $n_\mathrm{c}$ điểm ảnh thì
+Chụp một vật có chiều dài đã biết $\ell$ từ một khoảng cách đã biết $d_\mathrm{c}$, nhìn thẳng góc và ở giữa bức ảnh. Hai vạch trên một bức tường là được, hoặc một cánh cửa, hoặc hai cột của một khung thành. Nếu vật trải trên $n_\mathrm{c}$ điểm ảnh thì
 $$ \theta_\mathrm{px} = \frac{\ell}{d_\mathrm{c}\,n_\mathrm{c}} , $$ {#eq:dst-lab-scale}
 @fig:dst-lab-scale. Dùng cùng một camera và cùng mức thu phóng như khi chụp tòa tháp. Nhiều điện thoại chuyển sang một ống kính khác khi bạn phóng to, và mỗi ống kính có thang góc riêng.
 
@@ -58,7 +58,7 @@ $$ \theta_\mathrm{px} = \frac{\ell}{d_\mathrm{c}\,n_\mathrm{c}} , $$ {#eq:dst-la
 Thang góc từ một vật đã biết kích thước. (a) Nhìn từ trên xuống: hai vạch cách nhau $\ell = \qty{2.000}{m}$ trên một bức tường, cách điện thoại $d_\mathrm{c} = \qty{15.00}{m}$. (b) Một dải của bức ảnh mô phỏng, không phải ảnh thật: hai vạch ở các điểm ảnh 1801 và 2200, nên $n_\mathrm{c} = 399$. Không theo tỉ lệ.
 :::
 
-Nhà sản xuất điện thoại có thể cho trường nhìn $\theta_\mathrm{w}$ theo bề rộng $n_\mathrm{w}$ điểm ảnh. Thang góc trung bình $\theta_\mathrm{w}/n_\mathrm{w}$ không phải là thang góc gần giữa ảnh, nơi bạn đo. Máy ảnh đặt một hướng lệch góc $a$ khỏi trục của nó ở một khoảng cách từ giữa ảnh tăng theo $\tan a$, nên một điểm ảnh gần mép chắn một góc nhỏ hơn. Gần giữa ảnh
+Nhà sản xuất điện thoại có thể cho trường nhìn $\theta_\mathrm{w}$ theo bề rộng $n_\mathrm{w}$ điểm ảnh. Thang góc trung bình $\theta_\mathrm{w}/n_\mathrm{w}$ không phải là thang góc gần giữa ảnh, nơi bạn đo. Một hướng lệch góc $a$ khỏi trục rơi vào ảnh ở một khoảng cách từ giữa ảnh tăng theo $\tan a$. Vì thế một điểm ảnh gần mép chắn một góc nhỏ hơn. Gần giữa ảnh
 $$ \theta_\mathrm{px} = \frac{2\tan(\theta_\mathrm{w}/2)}{n_\mathrm{w}} , $$ {#eq:dst-lab-fov}
 tính bằng radian, lớn hơn thang góc trung bình 13 phần trăm khi $\theta_\mathrm{w} = \qty{67}{°}$. Một số nhà sản xuất cho thay vào đó một tiêu cự "tương đương phim 35 mm", chẳng hạn $\qty{26}{mm}$. Khi đó một bức ảnh tỉ lệ 4:3 có $2\tan(\theta_\mathrm{w}/2) = \qty{34.6}{mm}/\qty{26}{mm}$, nên $\theta_\mathrm{w} = \qty{67}{°}$. Nhà sản xuất làm tròn các số này, nên trường nhìn kiểm tra phép hiệu chuẩn tới vài phần trăm nhưng không thay thế được nó.
 

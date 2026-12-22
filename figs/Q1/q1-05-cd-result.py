@@ -42,4 +42,4 @@ def cd_result(c):
     for n, L, D in DVD:
         g.point(n * LAM, sin_theta(L, D), color="series2", hollow=True, r=2.2)
     c.text(g(1.1, 1.1 / 1.6), "CD 1.6 µm", pos="below right", color="series1", gap=5)
-    c.text(g(0.3, 0.3 / 0.74), "DVD 0.74 µm", pos="above left", color="series2", gap=5)
+    c.text(g(0.66, 0.66 / 0.74), "DVD 0.74 µm", pos="left", color="series2", gap=5)

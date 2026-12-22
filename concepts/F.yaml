@@ -167,19 +167,20 @@
 - id: allometric-scaling
   term:
     en: allometric scaling
-  home: F1/08-biological-scaling
+    vi: tỉ lệ dị tốc
+  home: F1/08-biological-scaling/01-bio-allometry
   prerequisites: [isometric-scaling]
 - id: metabolic-rate
   term:
     en: metabolic rate
     vi: tốc độ trao đổi chất
-  home: F1/08-biological-scaling
+  home: F1/08-biological-scaling/02-bio-kleiber
   prerequisites: []
 - id: kleiber-law
   term:
     en: Kleiber's law
     vi: định luật Kleiber
-  home: F1/08-biological-scaling
+  home: F1/08-biological-scaling/02-bio-kleiber
   prerequisites: [allometric-scaling, metabolic-rate]
 - id: power-law
   term:
@@ -570,19 +571,22 @@
 - id: metrological-compatibility
   term:
     en: metrological compatibility
-  home: F2/08-combining-measurements
+    vi: tính tương thích đo lường
+  home: F2/08-combining-measurements/01-cmb-two-results
   prerequisites: [measurement-result, standard-uncertainty]
 - id: weighted-mean
   term:
     en: weighted mean
+    vi: trung bình có trọng số
   forms:
     en: [weighted means]
-  home: F2/08-combining-measurements
+  home: F2/08-combining-measurements/02-cmb-weighted-mean
   prerequisites: [standard-uncertainty, law-of-propagation-of-uncertainty]
 - id: birge-ratio
   term:
     en: Birge ratio
-  home: F2/08-combining-measurements
+    vi: tỉ số Birge
+  home: F2/08-combining-measurements/03-cmb-consistency
   prerequisites: [weighted-mean, metrological-compatibility]
 - id: linearized-law
   term:
@@ -1008,6 +1012,7 @@
 - id: impulse-response
   term:
     en: impulse response
+    vi: đáp ứng xung
   forms:
     en: [impulse responses]
   home: F4/04-delta/05-dlt-response
@@ -1023,6 +1028,7 @@
 - id: response-by-convolution
   term:
     en: response by convolution
+    vi: đáp ứng bằng tích chập
   home: F4/04-delta/05-dlt-response
   prerequisites: [impulse-response]
 - id: transfer-function

@@ -2,7 +2,7 @@
 title: Two coupled masses
 ---
 
-M2 found the modes of two blocks on springs in its Chapter 4. Here we take the same system as the first use of eigenvectors, and see how the equations of motion become an eigenvalue problem.
+Two carts on a track are joined by springs. Pull one cart aside and let go, and soon both move without any rhythm that you could tap with a finger. Yet two special starts give a clean swing that goes on in the same way. M2 found them for two blocks in its Chapter 4. Here we write the forces as a matrix, and the two special starts come out as its eigenvectors.
 
 ## Two carts and three springs
 
@@ -10,7 +10,7 @@ Two carts of mass $m$ roll on a straight track between two walls, as in @fig:eig
 $$ m\ddot{x}_1 = -2kx_1 + kx_2 , \qquad m\ddot{x}_2 = kx_1 - 2kx_2 . $$
 In the form of @eq:cpl-matrix this is $\mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}$ with
 $$ \mathsf{M} = \begin{pmatrix} m & 0 \\ 0 & m \end{pmatrix} , \qquad \mathsf{K} = \begin{pmatrix} 2k & -k \\ -k & 2k \end{pmatrix} . $$ {#eq:eig-carts}
-The entry $K_{ij}$ is minus the force on cart $i$ when cart $j$ moves by a unit distance and the other cart is held. That rule gives $\mathsf{K}$ for any set of springs without writing the forces first. The matrix is symmetric, $K_{12} = K_{21}$, because the middle spring pulls on each cart with the same force, by Newton's third law.
+You can also read $\mathsf{K}$ straight off the springs. The entry $K_{ij}$ is minus the force on cart $i$ when cart $j$ moves by a unit distance and the other cart is held. This rule works for any set of springs. The matrix is symmetric, $K_{12} = K_{21}$, because the middle spring pulls on each cart with the same force, by Newton's third law.
 
 ::: figure fig:eig-carts {fig=f3-11-carts width=1}
 Two carts of mass $m$ between two walls, joined by three springs of constant $k$. The shifts $x_1$ and $x_2$ are measured from rest, positive to the right. The middle spring (accent) couples the carts: it is stretched by $x_2 - x_1$.
@@ -20,7 +20,7 @@ Two carts of mass $m$ between two walls, joined by three springs of constant $k$
 
 A [[normal mode]] is a motion in which both carts swing with one angular frequency $\omega$, in step or in opposite step. Try $\mathbf{x}(t) = \mathbf{a}\cos(\omega t)$. Then $\ddot{\mathbf{x}} = -\omega^2\mathbf{x}$, and $\mathsf{M}\ddot{\mathbf{x}} = -\mathsf{K}\mathbf{x}$ becomes
 $$ \mathsf{K}\mathbf{a} = \omega^2\mathsf{M}\mathbf{a} . $$ {#eq:eig-generalized}
-The column $\mathbf{a}$ gives the sizes of the motions of the parts in the mode, and it is the **mode shape**. With equal masses, $\mathsf{M} = m\mathsf{I}$, and this is $\mathsf{K}\mathbf{a} = m\omega^2\,\mathbf{a}$: the mode shape is an eigenvector of $\mathsf{K}$, and its eigenvalue is $\lambda = m\omega^2$. With unequal masses, @eq:eig-generalized is a slightly wider problem. Its condition is @eq:cpl-det, $\det(\mathsf{K} - \omega^2\mathsf{M}) = 0$, and @sec:eig-tower uses it.
+The time has dropped out, and only a problem about a direction is left. The column $\mathbf{a}$ tells how far each part moves in the mode, and it is the **mode shape**. With equal masses, $\mathsf{M} = m\mathsf{I}$, and the equation is $\mathsf{K}\mathbf{a} = m\omega^2\,\mathbf{a}$. So the mode shape is an eigenvector of $\mathsf{K}$, and its eigenvalue is $\lambda = m\omega^2$. With unequal masses, @eq:eig-generalized is a slightly wider problem. Its condition is @eq:cpl-det, $\det(\mathsf{K} - \omega^2\mathsf{M}) = 0$, and @sec:eig-tower uses it.
 
 ::: example ex:eig-carts (Two carts and three springs)
 Two carts of \qty{0.50}{kg} are joined by three springs of \qty{20}{N/m} as in @fig:eig-carts. Find the frequencies and the shapes of the two modes.
@@ -40,7 +40,7 @@ The matrix in the brackets is the sheet matrix of @eq:eig-sheet with the sign of
 
 ## Any motion as a sum of modes
 
-Start C of @fig:eig-predict is not a mode. But its start $(1, 0)$ is a sum of the two shapes: $(1, 0) = \tfrac{1}{2}(1, 1) + \tfrac{1}{2}(1, -1)$. Each part swings at its own frequency, so
+Start C of @fig:eig-predict is not a mode. But its shape $(1, 0)$ is a sum of the two mode shapes: $(1, 0) = \tfrac{1}{2}(1, 1) + \tfrac{1}{2}(1, -1)$. Each part swings at its own frequency, so
 $$ x_1 = \tfrac{1}{2}\cos(\omega_1 t) + \tfrac{1}{2}\cos(\omega_2 t) , \qquad x_2 = \tfrac{1}{2}\cos(\omega_1 t) - \tfrac{1}{2}\cos(\omega_2 t) , $$ {#eq:eig-start-c}
 in centimetres. At $t = 0$ these give $(1, 0)$, and they solve the equations because each part does. The right cart, held at first, starts to move. @fig:eig-cart-modes shows the two modes and this motion. With $\omega_2/\omega_1 = \sqrt{3}$, an irrational number, the motion of C never repeats exactly.
 
@@ -58,14 +58,14 @@ The eigenvectors are again $(1, 1)$ and $(1, -1)$. In mode 1 the spring keeps it
 Two pendulums of length $L$ with bobs of mass $m$, joined by a weak spring of constant $k_\mathrm{c}$ (accent). The shifts $x_1$ and $x_2$ of the bobs are measured from rest.
 :::
 
-Pull the first bob aside and let go, with the second at rest. The start is the same sum of the two modes as in start C, so @eq:eig-start-c holds with the new frequencies. When $\omega_1$ and $\omega_2$ are close, the sum of two cosines is a slow wave times a fast one, as in @eq:cpl-beats:
+Pull the first bob aside and let go, with the second at rest. This is start C again, so @eq:eig-start-c holds with the new frequencies. When $\omega_1$ and $\omega_2$ are close, the sum of the two cosines is a slow wave times a fast one, as in @eq:cpl-beats:
 $$ x_1 = A\cos\Big(\frac{\omega_2 - \omega_1}{2}\,t\Big)\cos\Big(\frac{\omega_1 + \omega_2}{2}\,t\Big) . $$
-The swing of the first bob dies away and the second bob takes it up. Then the swing goes back again. This is a beat. A full beat, from one bob at rest to the next time that bob is at rest, takes $T_\mathrm{b} = 2\pi/(\omega_2 - \omega_1)$, the period of @eq:cpl-beat-period.
+The swing of the first bob dies away, and the second bob takes it up. Then the swing goes back again. This is a beat. A full beat, from one time that a bob hangs still to the next time that it does, takes $T_\mathrm{b} = 2\pi/(\omega_2 - \omega_1)$, the period of @eq:cpl-beat-period.
 
 ::: example ex:eig-beat (The beat of two pendulums)
 Two pendulums of length \qty{0.50}{m} with bobs of \qty{0.20}{kg} are joined by a spring of \qty{0.10}{N/m}. Find the beat period, and the time after the release of the first bob until the second bob has all the swing.
 
-*Estimate.* The gravity "spring" of each bob is $mg/L = \qty{3.92}{N/m}$, so the coupling is $\varepsilon = k_\mathrm{c}/(mg/L) = 0.026$ of it. For a weak coupling, $\omega_2 \approx \omega_1(1 + \varepsilon)$, so $\omega_2 - \omega_1 \approx \varepsilon\omega_1$, and the beat lasts about $1/\varepsilon \approx 40$ swings of about \qty{1.4}{s}, near \qty{55}{s}.
+*Estimate.* The gravity "spring" of each bob is $mg/L = \qty{3.92}{N/m}$, so the coupling is $\varepsilon = k_\mathrm{c}/(mg/L) = 0.026$ of it. For a weak coupling, $\omega_2 \approx \omega_1(1 + \varepsilon)$, so $\omega_2 - \omega_1 \approx \varepsilon\omega_1$. The beat then lasts about $1/\varepsilon \approx 40$ swings of about \qty{1.4}{s}, near \qty{55}{s}.
 
 *Frequencies.* @eq:eig-pendulums gives $\omega_1 = \sqrt{9.81/0.50} = \qty{4.429}{rad/s}$ and $\omega_2 = \sqrt{19.62 + 1.00} = \qty{4.541}{rad/s}$.
 

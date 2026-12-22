@@ -1,0 +1,11 @@
+key: usda2019turkey
+type: report
+authors: [U.S. Department of Agriculture, Food Safety and Inspection Service]
+title: "Let's Talk Turkey: A Consumer Guide to Safely Roasting a Turkey"
+publisher: University of Tennessee Extension
+year: 2019
+number: W 849
+url: https://giles.tennessee.edu/wp-content/uploads/sites/194/2023/11/W849.pdf
+accessed: 2026-12-23
+open: true
+note: The consumer leaflet of the Food Safety and Inspection Service on roasting a turkey, printed by the University of Tennessee Extension as W 849 (10/19). Its table gives the roasting time at 325 °F (163 °C) for whole turkeys, with and without stuffing, and for turkey breasts, as ranges of mass in pounds and ranges of time in hours. B1 Chapter 6 fits the times of the whole turkeys without stuffing against their mass; the data set usda-roasting holds the table.

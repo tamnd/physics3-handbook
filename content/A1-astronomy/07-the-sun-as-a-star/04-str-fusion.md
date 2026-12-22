@@ -30,7 +30,7 @@ The chain has two side branches. Helium-3 can also join a helium-4 nucleus and m
 
 ## Four protons and a helium nucleus
 
-Where does the energy come from? The helium nucleus is lighter than the four protons that made it. With the masses of CODATA in atomic mass units, $m_\mathrm{p} = \qty{1.007276}{u}$ and $m_\alpha = \qty{4.001506}{u}$ for the nucleus of helium-4 [@mohr2025]. The mass lost is $\Delta m = 4 m_\mathrm{p} - m_\alpha = \qty{0.027600}{u}$, and as a fraction of the mass
+Where does the energy come from? The helium nucleus is lighter than the four protons that made it. With the masses of CODATA in atomic mass units, $m_\mathrm{p} = \qty{1.0072765}{u}$ and $m_\alpha = \qty{4.0015062}{u}$ for the nucleus of helium-4 [@mohr2025]. The mass lost is $\Delta m = 4 m_\mathrm{p} - m_\alpha = \qty{0.027600}{u}$, and as a fraction of the mass
 $$ \frac{\Delta m}{4 m_\mathrm{p}} = \frac{4 m_\mathrm{p} - m_\alpha}{4 m_\mathrm{p}} = 0.00685 . $$ {#eq:str-mass-defect}
 So 0.7 percent of the mass of the protons turns into energy, @fig:str-mass-bar. One atomic mass unit is worth $\qty{931.494}{MeV}$, so $\Delta m\, c^2 = \qty{25.71}{MeV}$.
 

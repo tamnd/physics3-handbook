@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The junction rule and the loop rule give linear equations in the currents of a circuit. With one loop current for each loop, the junction rule holds by itself, and each loop gives one equation. This is the loop current method.
+- The junction rule and the loop rule give linear equations in the currents of a circuit. In the loop current method you give each loop one current. The junction rule then holds by itself, and each loop gives one equation.
 - A linear system is $\mathsf{A}\mathbf{x} = \mathbf{b}$, with the matrix $\mathsf{A}$ of the numbers in front of the unknowns. For a circuit, $A_{kk}$ is the sum of the resistances round loop $k$, and $A_{jk}$ is minus the resistance that loops $j$ and $k$ share. The matrix is symmetric.
 - Two loops with \qty{1.0}{kΩ}, \qty{2.0}{kΩ} and \qty{3.0}{kΩ}, a battery of \qty{9.0}{V} and a cell of \qty{1.5}{V} have the loop currents \qty{3.68}{mA} and \qty{1.91}{mA}. Each equation of two unknowns is a line, and the answer is the point where the lines cross.
 - Gaussian elimination adds multiples of a pivot row to the rows below it, until the matrix is triangular. Then back substitution gives the unknowns from the last row up. The ladder of three loops gives the pivots 4, 4 and 5, and the loop currents \qty{2.93}{mA}, \qty{1.35}{mA} and \qty{0.45}{mA}.

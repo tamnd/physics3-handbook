@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về quả bóng đang bay
 source: content/B1-physics-of-everyday-things/01-kicks-and-throws/07-kck-misconceptions.md
-source_hash: "797dc93e"
+source_hash: "140bf2a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Ai đã từng sút hay ném một quả bóng đều có những ý nghĩ về đường bay của nó. Mỗi khung dưới đây nêu một ý nghĩ phổ biến, nói vì sao nó sai và chỉ ra mục giải quyết nó.
 
 ::: misconception mis:kck-always-45 (Góc tốt nhất luôn là 45 độ)
-"Ném ở góc 45 độ thì quả bóng đi xa nhất." Điều này chỉ đúng với một quả bóng được phóng từ mặt đất và rơi xuống ở cùng độ cao. Nó cũng cần không có không khí, và một tốc độ không phụ thuộc vào góc. Một quả tạ rời tay ở độ cao khoảng $\qty{2}{m}$, và khi đó @eq:kck-best-angle cho một góc tốt nhất nhỏ hơn $\qty{45}{°}$, gần $\qty{42}{°}$ với một tốc độ cố định. Một vận động viên cũng ném chậm hơn ở một góc cao, và với Vận động viên 1 của @sec:kck-sports, góc tốt nhất giảm xuống khoảng $\qty{31}{°}$. Với một quả bóng đá, lực cản cũng làm giảm góc tốt nhất, xuống $\qty{41.5}{°}$ (@sec:kck-flight-without-air).
+"Ném ở góc 45 độ thì quả bóng đi xa nhất." Điều này chỉ đúng với một quả bóng được phóng từ mặt đất và rơi xuống ở cùng độ cao. Nó cũng cần không có không khí, và một tốc độ không phụ thuộc vào góc. Một quả tạ rời tay ở độ cao khoảng $\qty{2}{m}$, và khi đó @eq:kck-best-angle cho một góc tốt nhất nhỏ hơn $\qty{45}{°}$, gần $\qty{42}{°}$ với một tốc độ cố định. Một vận động viên cũng ném chậm hơn ở một góc cao, và với Vận động viên 1 của @sec:kck-sports, góc tốt nhất giảm xuống khoảng $\qty{31}{°}$. Với một quả bóng đá, lực cản cũng làm giảm góc tốt nhất, xuống $\qty{41.4}{°}$ (@sec:kck-flight-without-air).
 :::
 
 ::: misconception mis:kck-no-spin-straight (Một quả bóng không xoáy bay thẳng)

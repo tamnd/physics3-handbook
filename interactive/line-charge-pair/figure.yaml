@@ -1,0 +1,49 @@
+# F4, chapter 1, fig:anf-charge-pair. Two line charges, +lambda = 2.0 nC/m at z = -a and q lambda at z = +a, with
+# q = -1 or +1 and a in cm, from the complex potential -K [ln(z + a) + q ln(z - a)], K = 35.950 V: the equipotentials
+# (dashed), the field lines, and the field E at P = (3, 4) cm, which the readouts give in V/m. Computed from a
+# formula, not simulated. At the start, q = -1 and a = 5 cm, the picture is the still figs/F4/f4-01-charge-pair.py,
+# with E = (719.0, -539.3) V/m.
+inputs:
+  - key: q
+    label:
+      en: "Sign of the right charge, −1 or +1"
+      vi: "Dấu của điện tích bên phải, −1 hoặc +1"
+    min: -1
+    max: 1
+    step: 2
+    start: -1
+  - key: a
+    label:
+      en: "Half the separation, <var>a</var> (cm)"
+      vi: "Nửa khoảng cách, <var>a</var> (cm)"
+    min: 2
+    max: 8
+    step: 0.5
+    start: 5
+readout:
+  - key: Ex
+    label: "<var>E</var><sub>x</sub>"
+    unit: "V/m"
+    digits: 1
+  - key: Ey
+    label: "<var>E</var><sub>y</sub>"
+    unit: "V/m"
+    digits: 1
+  - key: E
+    label: "|<b>E</b>|"
+    unit: "V/m"
+    digits: 1
+say:
+  opposite:
+    en: "Computed from a formula. With opposite charges the potential is −K ln((z + a)/(z − a)): the equipotentials are circles round each charge and the field lines are arcs of circles through both. At P the field is ({Ex}, {Ey}) V/m, along the arc through P."
+    vi: "Tính từ công thức. Với hai điện tích trái dấu, thế phức là −K ln((z + a)/(z − a)): các đường đẳng thế là những đường tròn bao quanh từng điện tích và các đường sức là những cung tròn đi qua cả hai. Tại P điện trường là ({Ex}, {Ey}) V/m, dọc theo cung đi qua P."
+  same:
+    en: "Computed from a formula. With like charges the potential is −K ln(z² − a²): the equipotentials are Cassini ovals, two small ones round the charges and large ones round both, split by the figure eight through the midpoint, and the field lines are hyperbolas that leave both charges and run out to infinity. At P the field is ({Ex}, {Ey}) V/m."
+    vi: "Tính từ công thức. Với hai điện tích cùng dấu, thế phức là −K ln(z² − a²): các đường đẳng thế là những đường oval Cassini, hai đường nhỏ quanh từng điện tích và những đường lớn bao cả hai, ngăn cách bởi đường hình số tám qua trung điểm, còn các đường sức là những hyperbol rời cả hai điện tích và đi ra vô cùng. Tại P điện trường là ({Ex}, {Ey}) V/m."
+checks:
+  - in: {q: -1, a: 5}
+    out: {Ex: 719.0041428936639, Ey: -539.253107170248, E: 898.7551786170799, say: opposite}
+  - in: {q: 1, a: 5}
+    out: {Ex: 0, Ey: 898.75517861708, E: 898.75517861708, say: same}
+  - in: {q: 1, a: 2}
+    out: {Ex: 649.8889670344452, Ey: 1196.620955174534, E: 1361.7111954580942, say: same}
