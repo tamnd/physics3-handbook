@@ -98,7 +98,7 @@ title: Solutions
 :::
 
 ::: solution exr:hwk-stir
-(a) $0.25 \times 4186 = \qty{1047}{J}$, about \qty{1.05}{kJ}. (b) $1047/0.5 = \qty{2093}{s}$, about 35 minutes. (c) At \qty{0.1}{W} the same warming needs nearly three hours. Long before that, the tea loses heat through the cup to the cooler room. Hot tea loses several watts in this way, far more than the spoon gives.
+(a) $0.25 \times 4186 = \qty{1047}{J}$, about \qty{1.05}{kJ}. (b) $1047/0.5 = \qty{2094}{s}$, about 35 minutes. (c) At \qty{0.1}{W} the same warming needs nearly three hours. Long before that, the tea loses heat through the cup to the cooler room. Hot tea loses several watts in this way, far more than the spoon gives.
 :::
 
 ::: answer exr:hwk-kettle

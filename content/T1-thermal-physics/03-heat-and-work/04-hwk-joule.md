@@ -29,7 +29,7 @@ Joule also added 0.0009 of a degree Fahrenheit to each warming. Most of it was b
 ::: example ex:hwk-joule-trial (One of Joule's trials)
 In trial 27 of Joule's Table I the weights fell 1263.99 inches in all, which is \qty{32.105}{m}. The water warmed by 0.569 degrees Fahrenheit, and by 0.004 degrees in the radiation trial. The weights were \qty{26.318}{kg} together, and the water \qty{6.041}{kg}. Find the work per kilogram of water per kelvin, and the size of each correction.
 
-*Solve.* Less \qty{0.184}{kg} for the pulleys, the weights pull with the weight of \qty{26.134}{kg}. Their fall, less $20 \times \qty{0.19}{mm} = \qty{3.9}{mm}$ for the speed at the floor, is \qty{32.101}{m}. With $20 \times \qty{1.15}{J} = \qty{23}{J}$ for the cords, the work is
+*Solve.* Less \qty{0.184}{kg} for the pulleys, the weights pull with the weight of \qty{26.134}{kg}. Their fall, less $20 \times \qty{0.19}{mm} = \qty{3.8}{mm}$ for the speed at the floor, is \qty{32.101}{m}. With $20 \times \qty{1.15}{J} = \qty{23}{J}$ for the cords, the work is
 $$ W = \qty{26.134}{kg} \times \qty{9.81}{m/s^2} \times \qty{32.101}{m} + \qty{23}{J} = \qty{8253}{J} . $$
 The warming is $0.569 - 0.004 + 0.0009 = 0.5659$ degrees Fahrenheit. A kelvin is 1.8 Fahrenheit degrees, so $\Delta T = \qty{0.3144}{K}$. With the can and the wheel, the mass is $m = \qty{6.041}{kg} + \qty{0.275}{kg} = \qty{6.316}{kg}$. So
 $$ \frac{W}{m\,\Delta T} = \frac{\qty{8253}{J}}{\qty{6.316}{kg} \times \qty{0.3144}{K}} = \qty{4156}{J/(kg.K)} . $$

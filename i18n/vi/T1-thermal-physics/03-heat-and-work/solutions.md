@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/03-heat-and-work/solutions.md
-source_hash: "6c8a9ffd"
+source_hash: "362fc88e"
 translator: agent
 reviewed_by: ""
 ---
@@ -102,7 +102,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:hwk-stir
-(a) $0{,}25 \times 4186 = \qty{1047}{J}$, khoảng \qty{1.05}{kJ}. (b) $1047/0{,}5 = \qty{2093}{s}$, khoảng 35 phút. (c) Với \qty{0.1}{W}, cũng độ ấm lên ấy cần gần ba giờ. Từ lâu trước đó, trà đã mất nhiệt qua thành cốc ra căn phòng mát hơn. Trà nóng mất theo cách này vài oát, nhiều hơn hẳn công mà chiếc thìa cung cấp.
+(a) $0{,}25 \times 4186 = \qty{1047}{J}$, khoảng \qty{1.05}{kJ}. (b) $1047/0{,}5 = \qty{2094}{s}$, khoảng 35 phút. (c) Với \qty{0.1}{W}, cũng độ ấm lên ấy cần gần ba giờ. Từ lâu trước đó, trà đã mất nhiệt qua thành cốc ra căn phòng mát hơn. Trà nóng mất theo cách này vài oát, nhiều hơn hẳn công mà chiếc thìa cung cấp.
 :::
 
 ::: answer exr:hwk-kettle

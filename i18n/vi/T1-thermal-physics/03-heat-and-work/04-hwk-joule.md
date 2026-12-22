@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm của Joule
 source: content/T1-thermal-physics/03-heat-and-work/04-hwk-joule.md
-source_hash: "7a6171d3"
+source_hash: "57919284"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Joule còn cộng 0,0009 độ Fahrenheit vào mỗi độ ấm lên. Phần l�
 ::: example ex:hwk-joule-trial (Một lần đo của Joule)
 Trong lần đo 27 ở Bảng I của Joule, các quả nặng rơi tổng cộng 1263,99 insơ, tức \qty{32.105}{m}. Nước ấm lên 0,569 độ Fahrenheit, và ấm lên 0,004 độ trong lần đo bức xạ. Hai quả nặng cộng lại nặng \qty{26.318}{kg}, còn nước là \qty{6.041}{kg}. Tìm công trên mỗi kilôgam nước trên mỗi kelvin, và độ lớn của từng hiệu chỉnh.
 
-*Giải.* Trừ \qty{0.184}{kg} cho ròng rọc, các quả nặng kéo bằng trọng lượng của \qty{26.134}{kg}. Quãng rơi của chúng, trừ $20 \times \qty{0.19}{mm} = \qty{3.9}{mm}$ cho tốc độ lúc chạm sàn, là \qty{32.101}{m}. Cộng $20 \times \qty{1.15}{J} = \qty{23}{J}$ cho dây, công là
+*Giải.* Trừ \qty{0.184}{kg} cho ròng rọc, các quả nặng kéo bằng trọng lượng của \qty{26.134}{kg}. Quãng rơi của chúng, trừ $20 \times \qty{0.19}{mm} = \qty{3.8}{mm}$ cho tốc độ lúc chạm sàn, là \qty{32.101}{m}. Cộng $20 \times \qty{1.15}{J} = \qty{23}{J}$ cho dây, công là
 $$ W = \qty{26.134}{kg} \times \qty{9.81}{m/s^2} \times \qty{32.101}{m} + \qty{23}{J} = \qty{8253}{J} . $$
 Độ ấm lên là $0{,}569 - 0{,}004 + 0{,}0009 = 0{,}5659$ độ Fahrenheit. Một kelvin bằng 1,8 độ Fahrenheit, nên $\Delta T = \qty{0.3144}{K}$. Tính cả bình và bánh guồng, khối lượng là $m = \qty{6.041}{kg} + \qty{0.275}{kg} = \qty{6.316}{kg}$. Vậy
 $$ \frac{W}{m\,\Delta T} = \frac{\qty{8253}{J}}{\qty{6.316}{kg} \times \qty{0.3144}{K}} = \qty{4156}{J/(kg.K)} . $$
