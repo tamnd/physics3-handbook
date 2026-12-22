@@ -121,6 +121,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the tunings that one tuner does in a year
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the number of independent groups'
       # F2 chapter 2, Reading an instrument
       - scope: F2
         meaning: a coverage factor
@@ -300,6 +303,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the radius of the bob of a pendulum'
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the rank of the dimension matrix'
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: a reading of an instrument
@@ -364,6 +370,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the diameter of a grain of sand; the diameter of the image of the Sun
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the diameter of the hole'
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the distance to an object; in an exercise, the diameter of the exit pupil
@@ -424,6 +433,9 @@ symbols:
       # F3 chapter 6, Divergence and curl
       - scope: F3/06-divergence-curl
         meaning: the upward current
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the weight of water per volume, $\rho g$'
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: a point of the plane of the values, $w = u + iv$
@@ -506,6 +518,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the mass of the bob of a pendulum'
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the mass of the bob of a pendulum'
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the magnitude of a star
@@ -540,6 +555,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the exponent of a power law in a fit'
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the number of quantities'
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: 'the number of photons per unit volume'
@@ -578,6 +596,9 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: speed of sound in air, 343 m/s at 20 °C
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the factor of the area of the jet'
       # F3 chapter 11, Eigenvalues
       - scope: F3/11-eigenvalues
         meaning: the coupling of two oscillators
@@ -807,6 +828,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the length of a pendulum'
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the length of a pendulum'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -915,6 +939,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the ratio of the two heat capacities of a gas'
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the ratio of the two heat capacities of the air'
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -1070,6 +1097,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the number of people of a city or an area
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the power against the drag'
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the power that an aperture collects
@@ -1210,6 +1240,39 @@ symbols:
     macro: 't_{10}'
     meaning: 'the time of 10 swings'
     volume: F1
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 5
+  - latex: '\Pi'
+    macro: '\Pi'
+    meaning: 'a dimensionless group'
+    volume: F1
+  - latex: '\mathbf{D}'
+    macro: '\mathbf{D}'
+    meaning: 'the dimension matrix'
+    volume: F1
+  - latex: 'r_\text{t}'
+    macro: 'r_\text{t}'
+    meaning: 'the inner radius of a tube'
+    volume: F1
+  - latex: '\rho_0'
+    macro: '\rho_0'
+    meaning: 'the density of the air ahead of the shock'
+    volume: F1
+  - latex: 'p_0'
+    macro: 'p_0'
+    meaning: 'the pressure of the air ahead of the shock'
+    volume: F1
+  - latex: 't_\text{d}'
+    macro: 't_\text{d}'
+    meaning: 'the drain time of a bottle'
+    volume: F1
+  - latex: 'h_1'
+    macro: 'h_1'
+    meaning: 'the height of the upper mark above the hole'
+    volume: F1
+  - latex: 'h_2'
+    macro: 'h_2'
+    meaning: 'the height of the lower mark above the hole'
+    volume: F1
   - latex: 'R_\oplus'
     macro: 'R_\oplus'
     meaning: the equatorial radius of the Earth
@@ -1288,6 +1351,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the area of a ball across the flow'
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the frontal area of a body'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -1316,6 +1382,9 @@ symbols:
         meaning: the Simpson sum
       - scope: F3/07-line-surface
         meaning: a surface
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the dimensionless constant of the blast law'
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the irradiance of sunlight above the air at 1 au
@@ -2368,6 +2437,9 @@ symbols:
     meaning: the flux of a field through a surface
     volume: F3
     local:
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'a relation between groups'
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: the complex potential
@@ -2783,6 +2855,9 @@ symbols:
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the diameter of the Sun
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the diameter of a sphere or of a bottle'
       # A1 chapter 4, Light and telescopes
       - scope: A1/04-light-and-telescopes
         meaning: the diameter of the aperture
@@ -2867,6 +2942,10 @@ symbols:
     macro: '\mathbf{x}'
     meaning: the column of the unknowns
     volume: F3
+    local:
+      # F1 chapter 5, The Buckingham pi theorem
+      - scope: F1/05-pi-theorem
+        meaning: 'the vector of the exponents of a product'
   - latex: '\mathbf{b}'
     macro: '\mathbf{b}'
     meaning: the column of the data

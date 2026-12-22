@@ -112,19 +112,19 @@
     vi: nhóm không thứ nguyên
   forms:
     en: [dimensionless groups]
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/01-bpi-groups
   prerequisites: [dimensionless-quantity]
 - id: dimension-matrix
   term:
     en: dimension matrix
     vi: ma trận thứ nguyên
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/02-bpi-matrix
   prerequisites: [dimension]
 - id: buckingham-pi-theorem
   term:
     en: Buckingham pi theorem
     vi: định lí pi Buckingham
-  home: F1/05-pi-theorem
+  home: F1/05-pi-theorem/03-bpi-theorem
   prerequisites: [dimensionless-group, dimension-matrix]
 - id: physical-similarity
   term:

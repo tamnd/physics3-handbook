@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-05-exr-tin.py in Vietnamese.
+'$H$ (m)': '$H$ (m)'
+'$t$ (s)': '$t$ (s)'
+'fit': 'đường khớp'
+'simulated readings': 'số đọc mô phỏng'
+'A graph on log axes of the time to empty in seconds, from 40 to 200 up, against the starting height in metres, from 0.03 to 0.3 across. Five dots at 0.04, 0.08, 0.12, 0.16 and 0.20 metres rise from about 58 to about 130 seconds and lie on a straight line in the accent marked fit. The words simulated readings are at the lower right.': 'Đồ thị trên các trục logarit của thời gian chảy hết tính bằng giây, từ 40 đến 200 theo chiều dọc, theo độ cao ban đầu tính bằng mét, từ 0,03 đến 0,3 theo chiều ngang. Năm điểm tại 0,04, 0,08, 0,12, 0,16 và 0,20 mét đi lên từ khoảng 58 đến khoảng 130 giây và nằm trên một đường thẳng màu nhấn ghi đường khớp. Dòng chữ số đọc mô phỏng nằm ở góc dưới bên phải.'
