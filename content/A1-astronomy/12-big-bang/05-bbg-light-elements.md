@@ -26,7 +26,7 @@ The number of neutrons for each proton against time. At first it follows the bal
 
 ## The deuterium bottleneck
 
-Why did the neutrons not join the protons at once? The first step toward helium is a proton and a neutron that stick together as a nucleus of deuterium, with the binding energy $\qty{2.22}{MeV}$. A photon with more energy than that breaks the nucleus apart again. At $\qty{0.7}{MeV}$ most photons were too weak, but they were very many. There are about 1.6 billion photons for each proton or neutron (@sec:bbg-hot-past). The few in the far tail of the Planck curve were enough to break up every nucleus of deuterium as soon as it formed.
+Why did the neutrons not join the protons at once? The first step toward helium is a proton and a neutron that stick together as a nucleus of deuterium, with the binding energy $\qty{2.22}{MeV}$. A photon with more energy than that breaks the nucleus apart again. At $\qty{0.7}{MeV}$ most photons were too weak, but there were vast numbers of them. There are about 1.6 billion photons for each proton or neutron (@sec:bbg-hot-past). The few in the far tail of the Planck curve were enough to break up every nucleus of deuterium as soon as it formed.
 
 @fig:bbg-bottleneck counts the photons above $\qty{2.22}{MeV}$ for each nucleon. Their number falls below one only near $k_\mathrm{B} T = \qty{0.07}{MeV}$, or $\qty{8e8}{K}$, a few minutes after the start. Until then deuterium could not last, and without deuterium nothing heavier could form. Astronomers call this wait the deuterium bottleneck. Recombination in @sec:bbg-hot-past waited in the same way, for the photons above $\qty{13.6}{eV}$ to become rare.
 
@@ -34,7 +34,7 @@ Why did the neutrons not join the protons at once? The first step toward helium 
 The number of photons able to break a nucleus of deuterium, for each proton or neutron, against the temperature. With 1.6 billion photons for each nucleon, it falls below one only near $\qty{8e8}{K}$, well below the temperature at which $k_\mathrm{B} T$ equals the binding energy.
 :::
 
-Once the bottleneck opened, the rest went fast. @fig:bbg-bbn-chain shows the main steps. Deuterium catches protons, neutrons and other deuterium nuclei, and makes helium 3 and tritium, which go on to helium 4. Helium 4 binds its nucleons very tightly, so nearly every neutron that was still free ended up inside it. No stable nucleus has 5 or 8 nucleons, so the chain almost stops at helium. A little lithium 7 forms, and nothing heavier in any amount worth counting. The carbon, oxygen and iron of the Earth came much later from stars (@sec:die-supernovae) [@burbidge1957].
+Once the bottleneck opened, the rest went fast. @fig:bbg-bbn-chain shows the main steps. Deuterium catches protons, neutrons and other deuterium nuclei, and makes helium 3 and tritium, which go on to helium 4. Helium 4 binds its nucleons more tightly than any lighter nucleus, so nearly every neutron that was still free ended up inside it. No stable nucleus has 5 or 8 nucleons, so the chain almost stops at helium. A little lithium 7 forms, and nothing heavier in any amount worth counting. The carbon, oxygen and iron of the Earth came much later from stars (@sec:die-supernovae) [@burbidge1957].
 
 ::: figure fig:bbg-bbn-chain {fig=a1-12-bbn-chain width=0.8}
 The main reactions of the first minutes. Deuterium (D) is the first step and the bottleneck. From it come helium 3 and tritium (T), and from them helium 4. The gaps at 5 and 8 nucleons leave only a trace of lithium 7.

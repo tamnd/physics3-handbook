@@ -2,7 +2,7 @@
 title: "Lab: the temperature of the universe"
 ---
 
-@sec:bbg-cmb showed the FIRAS spectrum and quoted its temperature. A number quoted from a paper is worth less than one found from the data. So this lab fits a Planck curve to the 43 points of FIRAS. It finds the temperature of the universe and its uncertainty, and then asks how well the curve really fits.
+@sec:bbg-cmb showed the FIRAS spectrum and quoted its temperature. A number quoted from a paper is worth less than one found from the data. So this lab fits a Planck curve to the 43 points of FIRAS. It finds the temperature of the universe and its uncertainty, and then asks how well the curve fits.
 
 ## The record
 

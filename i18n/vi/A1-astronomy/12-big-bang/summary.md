@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/12-big-bang/summary.md
-source_hash: 9229c708
+source_hash: 08fb78e3
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -19,6 +19,16 @@ reviewed_by: ""
 - CMB. Penzias và Wilson tìm thấy bức xạ phông vi sóng vũ trụ năm 1965, dưới dạng phần dư $\qty{3.5}{K}$ từ mọi hướng (@fig:bbg-horn). FIRAS trên COBE tìm thấy một vật đen ở $\qty{2.725}{K}$ (@fig:bbg-firas). Trừ điểm cuối, các điểm của nó lệch khỏi đường cong Planck trung bình chưa đến một phần 10 000 giá trị đỉnh. Đỉnh của nó nằm ở $\qty{1.06}{mm}$ (@ex:bbg-peak), và nó chứa khoảng 410 photon trong mỗi xentimét khối (@eq:bbg-photon-density, @ex:bbg-photons).
 - Lưỡng cực. Chuyển động của ta làm một nửa bầu trời ấm hơn $\qty{3.36}{mK}$ (@eq:bbg-dipole, @fig:bbg-dipole), nên ta chuyển động với $\qty{370}{km/s}$ qua bức xạ phông (@ex:bbg-dipole).
 - Những gợn sóng. Sau khi bỏ lưỡng cực, CMB đồng đều đến một phần 100 000. Những gợn sóng của nó, được COBE, WMAP và Planck lập bản đồ (@fig:bbg-maps), là hạt giống của các thiên hà. Kích thước mạnh nhất của chúng, khoảng $\qty{1}{\degree}$, cùng phần còn lại của phổ cho biết tuổi và thành phần của vũ trụ (@fig:bbg-power).
+- Heli ở khắp nơi. Chất khí chưa ngôi sao nào chạm tới vẫn chứa một phần tư khối lượng dưới dạng heli, $Y_\mathrm{p} = 0.245$ [@aver2021]. Các ngôi sao còn lâu mới tạo ra đủ lượng đó (@exr:bbg-helium-energy).
+- Nơtron và prôton. Trong giây đầu tiên tỉ số nơtron trên prôton theo $e^{-Q/k_\mathrm{B} T}$, với $Q = \qty{1.293}{MeV}$ (@eq:bbg-np-equilibrium). Nó đóng băng ở khoảng 1/6 gần $\qty{0.7}{MeV}$, rồi giảm xuống khoảng 1/7 khi các nơtron tự do phân rã (@fig:bbg-np-ratio).
+- Nút cổ chai. Với 1,6 tỉ photon cho mỗi nuclôn, đơteri không thể tồn tại cho đến khoảng $\qty{8e8}{K}$, vài phút sau lúc khởi đầu (@fig:bbg-bottleneck). Rồi gần như mọi nơtron đi vào heli 4 (@fig:bbg-bbn-chain).
+- Một phần tư heli. Đếm các nuclôn cho $Y = 2x/(1 + x)$ với $x = n/p$ (@eq:bbg-helium-fraction, @fig:bbg-helium-count), và $x = 1/7$ cho $Y = 0.25$ (@ex:bbg-helium).
+- Đơteri và liti. Tỉ phần đơteri giảm mạnh theo khối lượng riêng của vật chất thường (@fig:bbg-abundances). Giá trị đo được $\mathrm{D/H} = 2.53 \times 10^{-5}$ cho cùng khối lượng riêng như CMB, khoảng 5 phần trăm của vũ trụ. Liti hiếm hơn dự đoán ba lần, một bài toán còn mở.
+- Tuổi. Thời gian Hubble là $1/H_0 = \qty{14.5e9}{yr}$ (@eq:bbg-hubble-time, @ex:bbg-hubble-time). Mô hình đầy đủ cho $\qty{13.79e9}{yr}$ (@fig:bbg-hubble-time), và những ngôi sao già nhất trẻ hơn (@fig:bbg-oldest-stars).
+- Sự tăng tốc. Năm 1998 các siêu tân tinh loại Ia ở xa hóa ra mờ hơn mức mọi sự giãn nở chậm dần cho phép (@fig:bbg-sn-hubble). Sự giãn nở chậm lại trong 7,7 tỉ năm và từ đó nhanh dần lên (@fig:bbg-speed).
+- Năng lượng tối. Một năng lượng có khối lượng riêng giữ nguyên khi không gian lớn lên gây ra sự tăng tốc. Ngày nay nó chiếm 68,5 phần trăm của vũ trụ, vật chất tối 26,5 phần trăm và vật chất thường 4,9 phần trăm (@fig:bbg-makeup).
+- Số phận. Nếu năng lượng tối giữ nguyên, sự giãn nở tiếp diễn mãi mãi và $a$ tăng gấp đôi sau khoảng mỗi 12 tỉ năm (@fig:bbg-fate). Căng thẳng Hubble (@fig:bbg-tension) và bản chất của năng lượng tối và vật chất tối là những câu hỏi mở.
+- Bài thực hành. Khớp đường cong Planck với 43 điểm FIRAS cho $T = \qty{2.725015}{K}$ với độ phân tán $\qty{7}{\micro K}$, và $\chi^2 = 45.1$ với 42 bậc tự do (@fig:bbg-lab-fit, @fig:bbg-lab-chi2). Nhiệt kế của FIRAS giới hạn độ bất định thật ở khoảng 1 milikelvin.
 
 | Đại lượng | Ký hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |
@@ -31,3 +41,8 @@ reviewed_by: ""
 | tỉ số bức xạ trên vật chất | $\rho_\mathrm{r}/\rho_\mathrm{m}$ | $(\rho_\mathrm{r,0}/\rho_\mathrm{m,0})/a$ | 1 |
 | số photon trong một đơn vị thể tích | $n_\gamma$ | $(2\zeta(3)/\pi^2)(k_\mathrm{B} T/\hbar c)^3$ | $\mathrm{m^{-3}}$ |
 | nhiệt độ có lưỡng cực | $T(\theta)$ | $T_0 (1 + (v/c)\cos\theta)$ | $\mathrm{K}$ |
+| tỉ số nơtron trên prôton khi cân bằng | $n/p$ | $e^{-Q/k_\mathrm{B} T}$ | 1 |
+| tỉ phần khối lượng của heli | $Y$ | $2x/(1 + x)$, $x = n/p$ | 1 |
+| thời gian Hubble | $t_\mathrm{H}$ | $1/H_0$ | $\mathrm{s}$ |
+| đường cong Planck trên mỗi đơn vị tần số | $I_\nu$ | $(2h\nu^3/c^2)/(e^{h\nu/k_\mathrm{B} T} - 1)$ | $\mathrm{W/(m^2.Hz)}$ cho mỗi steradian |
+| độ tốt của một phép khớp | $\chi^2$ | $\sum ((I_i - I_\nu)/\sigma_i)^2$ | 1 |

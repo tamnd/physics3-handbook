@@ -141,7 +141,7 @@ title: Solutions
 :::
 
 ::: solution exr:bbg-helium-energy
-(a) $E = 3 \times 10^{10} \times \qty{3.83e26}{W} \times 10^{10} \times \qty{3.156e7}{s} = \qty{3.6e54}{J}$. (b) Each kilogram of helium made releases $0.00685 \times c^2 = 0.00685 \times (\qty{3.00e8}{m/s})^2 = \qty{6.2e14}{J}$. So the mass of helium is $\qty{3.6e54}{J}/\qty{6.2e14}{J/kg} = \qty{5.9e39}{kg}$, or $5.9 \times 10^{39}/1.99 \times 10^{30} = 3.0 \times 10^9$ solar masses. (c) $3.0 \times 10^9 / 6 \times 10^{10} = 0.05$, about a fifth of $Y_\mathrm{p} = 0.245$. (d) Even a galaxy five times brighter in the past would only just make the helium, and much of what stars make stays locked in their remains. Most of the helium must come from before the stars, from the first minutes.
+(a) $E = 3 \times 10^{10} \times \qty{3.83e26}{W} \times 10^{10} \times \qty{3.156e7}{s} = \qty{3.6e54}{J}$. (b) Each kilogram of helium made releases $0.00685 \times c^2 = 0.00685 \times (\qty{3.00e8}{m/s})^2 = \qty{6.2e14}{J}$. So the mass of helium is $\qty{3.6e54}{J}/\qty{6.2e14}{J/kg} = \qty{5.9e39}{kg}$, or $5.9 \times 10^{39}/1.99 \times 10^{30} = 3.0 \times 10^9$ solar masses. (c) $3.0 \times 10^9 / 6 \times 10^{10} = 0.05$, about a fifth of $Y_\mathrm{p} = 0.245$. (d) Even a galaxy five times brighter in the past would barely make the helium, and much of what stars make stays locked in their remains. Most of the helium must come from before the stars, from the first minutes.
 :::
 
 ::: answer exr:bbg-np-freeze
@@ -173,7 +173,7 @@ title: Solutions
 :::
 
 ::: solution exr:bbg-ages
-(a) $1/H_0 = \qty{3.086e19}{km}/(\qty{67.4}{km/s}) = \qty{4.58e17}{s} = \qty{14.5e9}{yr}$. In the same way, 70 gives 14.0 and 73 gives 13.4 billion years. (b) $0.951 \times 14.5 = 13.8$, $0.951 \times 14.0 = 13.3$ and $0.951 \times 13.4 = 12.7$ billion years. (c) The cluster may be as young as 12.8 billion years. The ages for 67.4 and 70 leave room for it, the second only just. The age for 73 is younger than the cluster by more than its uncertainty. (d) The age scales as $1/H_0$ for a fixed make-up. The make-up could change the factor 0.951, but the oldest stars set a floor under the age.
+(a) $1/H_0 = \qty{3.086e19}{km}/(\qty{67.4}{km/s}) = \qty{4.58e17}{s} = \qty{14.5e9}{yr}$. In the same way, 70 gives 14.0 and 73 gives 13.4 billion years. (b) $0.951 \times 14.5 = 13.8$, $0.951 \times 14.0 = 13.3$ and $0.951 \times 13.4 = 12.7$ billion years. (c) The cluster may be as young as 12.8 billion years. The ages for 67.4 and 70 leave room for it, the second barely. The age for 73 is younger than the cluster by more than its uncertainty. (d) The age scales as $1/H_0$ for a fixed make-up. The make-up could change the factor 0.951, but the oldest stars set a floor under the age.
 :::
 
 ::: answer exr:bbg-sn

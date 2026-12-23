@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/12-big-bang/solutions.md
-source_hash: 4b0fc7f4
+source_hash: a2bfb7cc
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -42,6 +42,20 @@ reviewed_by: ""
 2. $T = \qty{2.7255}{K} \times 1091 = \qty{2974}{K}$, nên $\lambda_\mathrm{max} = \qty{2.898e-3}{m.K}/\qty{2974}{K} = \qty{974}{nm}$, trong vùng hồng ngoại gần.
 3. $n_\gamma$ tăng theo $(1 + z)^3 = 1000$, nên bằng $\qty{4.11e5}{cm^{-3}}$.
 4. $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times \frac{600}{2.998 \times 10^{5}} = \qty{5.45}{mK}$.
+:::
+
+::: answer chk:bbg-light-elements
+1. Sau khi đóng băng, chỉ có sự phân rã chậm của nơtron làm thay đổi tỉ số, với thời gian sống trung bình $\qty{878.4}{s}$. Một phút sớm hay muộn trong lúc heli hình thành chỉ đổi $n/p$ vài phần trăm, còn sự đóng băng mới là thứ đặt ra tỉ số ngay từ đầu.
+2. $n/p = e^{-1.293/0.7} = 0.158$, khoảng một nơtron cho 6,3 prôton.
+3. Có khoảng 1,6 tỉ photon cho mỗi nuclôn. Cho đến khi $k_\mathrm{B} T \approx \qty{0.07}{MeV}$, các photon ở đuôi nóng trên $\qty{2.22}{MeV}$ vẫn nhiều hơn các nuclôn, và chúng phá mỗi hạt nhân đơteri ngay khi nó hình thành.
+4. Nhiều heli hơn một chút, vì ít nơtron phân rã hơn trước khi đơteri hình thành. Ít đơteri hơn, vì nhiều đơteri hơn bị đốt tiếp thành heli.
+:::
+
+::: answer chk:bbg-age-and-fate
+1. $t_\mathrm{H} = \qty{3.086e19}{km}/\qty{73.0}{km/s} = \qty{4.23e17}{s} = \qty{13.4e9}{yr}$, ngắn hơn 14,5 tỉ năm.
+2. Hấp dẫn làm sự giãn nở chậm lại, nên trong quá khứ các thiên hà rời xa nhau nhanh hơn ngày nay. Chúng tới khoảng cách của mình trong thời gian ngắn hơn so với khi đi với tốc độ ngày nay, bằng hai phần ba thời gian Hubble nếu chỉ có vật chất.
+3. Hiệu cấp sao 0,25 là một thừa số $10^{0.25/2.5} = 1.259$ về thông lượng. Thông lượng giảm theo bình phương khoảng cách, nên khoảng cách lớn hơn $\sqrt{1.259} = 1.122$ lần, tức 12 phần trăm.
+4. Khối lượng riêng của vật chất giảm theo $1/a^3$, còn của năng lượng tối thì giữ nguyên. Vật chất chiếm ưu thế khi $a$ còn nhỏ, và từ $a = 0.77$ năng lượng tối đặc hơn.
 :::
 
 ## Bài tập
@@ -124,4 +138,84 @@ reviewed_by: ""
 
 ::: solution exr:bbg-dipole-year
 (a) $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times \frac{29.8}{2.998 \times 10^{5}} = \qty{2.7e-4}{K} = \qty{0.27}{mK}$. (b) Vận tốc của Trái Đất cộng vào vận tốc của Mặt Trời, $\qty{370}{km/s}$. Khi Trái Đất chuyển động cùng chiều với Mặt Trời, lưỡng cực lớn lên. Nửa năm sau Trái Đất chuyển động theo chiều ngược lại, và lưỡng cực nhỏ đi. Sự thay đổi tối đa là $\qty{0.27}{mK}$, ít hơn khi quỹ đạo nghiêng so với hướng của lưỡng cực. (c) Độ lớn và thời điểm của sự thay đổi suy ra từ quỹ đạo của Trái Đất, vốn được biết rất chính xác. Nếu thiết bị tìm thấy chúng, thang nhiệt độ của nó là đúng.
+:::
+
+::: answer exr:bbg-helium-energy
+(a) $\qty{3.6e54}{J}$. (b) $\qty{5.9e39}{kg}$, tức $3 \times 10^9$ khối lượng Mặt Trời. (c) Khoảng 5 phần trăm, một phần năm của $Y_\mathrm{p}$. (d) Phần lớn heli đã có trước các ngôi sao.
+:::
+
+::: solution exr:bbg-helium-energy
+(a) $E = 3 \times 10^{10} \times \qty{3.83e26}{W} \times 10^{10} \times \qty{3.156e7}{s} = \qty{3.6e54}{J}$. (b) Mỗi kilôgam heli được tạo ra giải phóng $0.00685 \times c^2 = 0.00685 \times (\qty{3.00e8}{m/s})^2 = \qty{6.2e14}{J}$. Vậy khối lượng heli là $\qty{3.6e54}{J}/\qty{6.2e14}{J/kg} = \qty{5.9e39}{kg}$, tức $5.9 \times 10^{39}/1.99 \times 10^{30} = 3.0 \times 10^9$ khối lượng Mặt Trời. (c) $3.0 \times 10^9 / 6 \times 10^{10} = 0.05$, khoảng một phần năm của $Y_\mathrm{p} = 0.245$. (d) Ngay cả một thiên hà sáng gấp năm lần trong quá khứ cũng chỉ vừa đủ tạo ra lượng heli ấy, và phần lớn những gì các ngôi sao tạo ra bị giữ lại trong tàn dư của chúng. Phần lớn heli phải có từ trước các ngôi sao, từ những phút đầu tiên.
+:::
+
+::: answer exr:bbg-np-freeze
+(a) 0,274; 0,199 và 0,158. (b) $\qty{8.1e9}{K}$. (c) Khoảng 0,133, tức 1 nơtron cho 7,5 prôton.
+:::
+
+::: solution exr:bbg-np-freeze
+(a) $e^{-1.293/1} = 0.274$, $e^{-1.293/0.8} = 0.199$ và $e^{-1.293/0.7} = 0.158$. (b) $T = \qty{0.7e6}{eV}/\qty{8.617e-5}{eV/K} = \qty{8.1e9}{K}$. (c) Số nơtron giảm theo thừa số $e^{-200/878.4} = 0.796$, nên $n/p = 0.796/6 = 0.133$, khoảng $1/7.5$. Nếu tính các nơtron đã phân rã vào số prôton thì được $0.796/(6 + 0.204) = 0.128$, gần như bằng nhau.
+:::
+
+::: answer exr:bbg-helium-ratio
+(a) 0,33; 0,29 và 0,25. (b) $x = Y/(2 - Y)$. (c) $n/p = 0.140$, một nơtron cho 7,2 prôton.
+:::
+
+::: solution exr:bbg-helium-ratio
+(a) $2(1/5)/(6/5) = 1/3 = 0.333$, $2(1/6)/(7/6) = 2/7 = 0.286$ và $2(1/7)/(8/7) = 1/4 = 0.250$. (b) $Y(1 + x) = 2x$, nên $Y = x(2 - Y)$ và $x = Y/(2 - Y)$. (c) $x = 0.245/1.755 = 0.140$, và $1/0.140 = 7.2$.
+:::
+
+::: answer exr:bbg-deuterium
+(a) $\eta_{10} = 6.11$. (b) $\Omega_\mathrm{b} h^2 = 0.0223$. (c) Khoảng 0,3 phần trăm. (d) Nó giảm 14 phần trăm.
+:::
+
+::: solution exr:bbg-deuterium
+(a) $(6/\eta_{10})^{1.6} = 2.527/2.6 = 0.972$, nên $6/\eta_{10} = 0.972^{1/1.6} = 0.982$ và $\eta_{10} = 6.11$. (b) $\Omega_\mathrm{b} h^2 = 6.11/273.9 = 0.0223$. (c) $(0.02237 - 0.02230)/0.02237 = 0.003$, tức 0,3 phần trăm. Những lựa chọn khác cho tốc độ các phản ứng hạt nhân làm kết quả từ đơteri dịch đi vài phần trăm, vẫn phù hợp [@cooke2018]. (d) $\mathrm{D/H}$ tỉ lệ với $\eta_{10}^{-1.6}$, nên nó đổi theo thừa số $1.1^{-1.6} = 0.86$, tức giảm 14 phần trăm. Một thay đổi nhỏ của khối lượng riêng gây ra một thay đổi lớn của đơteri, vì thế đơteri cân vật chất thường tốt đến vậy.
+:::
+
+::: answer exr:bbg-ages
+(a) 14,5; 14,0 và 13,4 tỉ năm. (b) 13,8; 13,3 và 12,7 tỉ năm. (c) Hai tuổi đầu. (d) $H_0$ lớn hơn cho thời gian Hubble ngắn hơn, và vì thế một vũ trụ trẻ hơn.
+:::
+
+::: solution exr:bbg-ages
+(a) $1/H_0 = \qty{3.086e19}{km}/(\qty{67.4}{km/s}) = \qty{4.58e17}{s} = \qty{14.5e9}{yr}$. Tương tự, 70 cho 14,0 và 73 cho 13,4 tỉ năm. (b) $0.951 \times 14.5 = 13.8$, $0.951 \times 14.0 = 13.3$ và $0.951 \times 13.4 = 12.7$ tỉ năm. (c) Cụm sao có thể trẻ tới 12,8 tỉ năm. Tuổi ứng với 67,4 và 70 còn chỗ cho nó, tuổi thứ hai chỉ vừa đủ. Tuổi ứng với 73 trẻ hơn cụm sao một lượng lớn hơn độ bất định của nó. (d) Với một thành phần cố định, tuổi tỉ lệ với $1/H_0$. Thành phần có thể làm thay đổi thừa số 0,951, nhưng những ngôi sao già nhất đặt một mức sàn cho tuổi.
+:::
+
+::: answer exr:bbg-sn
+(a) 42,33, và $\qty{2920}{Mpc}$. (b) $\qty{2450}{Mpc}$, và $m = 22.64$. (c) 0,39 cấp sao.
+:::
+
+::: solution exr:bbg-sn
+(a) $m - M = 23.03 + 19.3 = 42.33$, nên $d = \qty{10}{pc} \times 10^{42.33/5} = \qty{2.92e9}{pc} = \qty{2920}{Mpc}$. (b) $1/\sqrt{1.5} = 0.8165$, nên $d = 2 \times \qty{4448}{Mpc} \times 1.5 \times 0.1835 = \qty{2450}{Mpc}$. Môđun khoảng cách của nó là $5 \log_{10}(\qty{2.45e9}{pc}/\qty{10}{pc}) = 41.94$, nên $m = 41.94 - 19.3 = 22.64$. (c) $23.03 - 22.64 = 0.39$ cấp sao. Siêu tân tinh ở xa hơn khoảng 19 phần trăm so với mức một vũ trụ chỉ có vật chất cho phép.
+:::
+
+::: answer exr:bbg-doubling
+(a) 17,5 tỉ năm. (b) 12,2 tỉ năm. (c) Gấp 17 lần sau 50 tỉ năm, và 300 lần sau 100 tỉ năm.
+:::
+
+::: solution exr:bbg-doubling
+(a) $1/H_\Lambda = (1/H_0)/\sqrt{0.685} = \qty{14.5e9}{yr}/0.828 = \qty{17.5e9}{yr}$. (b) $a$ tăng gấp đôi khi $H_\Lambda t = \ln 2$, nên $t = 0.693 \times \qty{17.5e9}{yr} = \qty{12.2e9}{yr}$. (c) $e^{50/17.5} = e^{2.85} = 17$ và $e^{100/17.5} = e^{5.70} = 300$.
+:::
+
+::: answer exr:bbg-program
+(b) $2/3$. (c) $0.951/H_0$, tức 13,8 tỉ năm. (d) Khoảng 6,1 tỉ năm trước.
+:::
+
+::: solution exr:bbg-program
+(a) Một cách đơn giản là đi từng bước theo $\ln a$ thay vì theo thời gian. Mỗi bước cỡ $h$ theo $\ln a$ mất thời gian $h\, a/\dot a$, nên cộng các $h\, a/\dot a$ từ $\ln a = 0$ xuống tới $\ln 10^{-4}$. Bước $h = 10^{-4}$ cho bốn chữ số. (b) Khi chỉ có vật chất, $a/\dot a = a^{3/2}$, và tổng tiến tới $\int_0^1 a^{1/2}\,\mathrm{d}a = 2/3$. (c) Chương trình cho 0,951, và $0.951 \times \qty{14.5e9}{yr} = \qty{13.8e9}{yr}$. (d) $\dot a$ nhỏ nhất ở $a = (\Omega_\mathrm{m}/2\Omega_\Lambda)^{1/3} = 0.613$. Tổng tới giá trị $a$ đó cho 7,7 tỉ năm sau lúc bắt đầu, tức 6,1 tỉ năm trước.
+:::
+
+::: answer exr:bbg-sensitive
+(a) $\qty{160.2}{GHz}$, tức $\qty{5.34}{cm^{-1}}$, gần nhất với điểm ở $\qty{5.45}{cm^{-1}}$. (b) 1,1 phần trăm. (c) Khoảng 235 lần.
+:::
+
+::: solution exr:bbg-sensitive
+(a) $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times \qty{2.725}{K} = \qty{160.2}{GHz}$, và $\qty{160.2}{GHz}/\qty{29.98}{GHz.cm} = \qty{5.34}{cm^{-1}}$. Các điểm gần nó nằm ở 4,99 và $\qty{5.45}{cm^{-1}}$, và điểm thứ hai gần hơn. (b) $(2.735/2.725)^3 = 1.011$, tức tăng 1,1 phần trăm. (c) $0.011 \times \qty{383.5}{MJy/sr} = \qty{4.2}{MJy/sr}$, và $\qty{4240}{kJy/sr}/\qty{18}{kJy/sr} = 235$. Một thay đổi 10 milikelvin sẽ nổi bật ngay, vì thế phép khớp ghim nhiệt độ tới vài micrôkelvin.
+:::
+
+::: answer exr:bbg-chi2-errors
+(a) 1,07. (b) 11,3, và $\qty{14}{\micro K}$. (c) 4,3 cho mỗi bậc tự do: đường cong sẽ không khớp. (d) Một sai số của nhiệt kế dịch mọi điểm cùng nhau.
+:::
+
+::: solution exr:bbg-chi2-errors
+(a) $45.1/42 = 1.07$. (b) Mỗi số hạng của @eq:bbg-chi2 giảm 4 lần, nên $\chi^2$ thấp nhất là $45.1/4 = 11.3$. Parabol trở nên phẳng hơn 4 lần, và nó tăng thêm 1 trên một khoảng $T$ gấp đôi, nên độ bất định tăng gấp đôi thành $\qty{14}{\micro K}$. (c) $\chi^2 = 4 \times 45.1 = 180$, tức $180/42 = 4.3$ cho mỗi bậc tự do. Hoặc các sai số quá nhỏ, hoặc phổ không phải là phổ vật đen. (d) Phép khớp chỉ thấy độ phân tán của các điểm quanh đường cong. Một sai số của thang nhiệt độ dịch mọi điểm theo cùng một thừa số, và đường cong dịch theo chúng.
 :::

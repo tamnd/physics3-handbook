@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/12-big-bang/exercises.md
-source_hash: cdbd75bc
+source_hash: dceaa023
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -70,4 +70,62 @@ Phổ vật đen ở $\qty{2.725}{K}$ theo bước sóng, so với đỉnh của
 
 ::: exercise exr:bbg-dipole-year (Trái Đất trong lưỡng cực) {level=1 kind=computation}
 Trái Đất đi quanh Mặt Trời với tốc độ $\qty{29.8}{km/s}$. (a) Theo @eq:bbg-dipole, tìm sự thay đổi của lưỡng cực mà chuyển động này tạo ra, tính bằng milikelvin. (b) Trong một năm, chuyển động của Trái Đất quay ngược hướng. Lưỡng cực mà một vệ tinh gần Trái Đất thấy thay đổi thế nào trong năm? (c) COBE đã thấy sự thay đổi hằng năm này. Vì sao nó là một phép thử tốt cho thiết bị?
+:::
+
+## Ba phút đầu tiên
+
+::: exercise exr:bbg-helium-energy (Các ngôi sao không đủ sức) {level=2 kind=estimation}
+Coi như Ngân Hà đã chiếu sáng với độ trưng gấp $3 \times 10^{10}$ lần Mặt Trời trong 10 tỉ năm. Vật chất thường của nó vào khoảng $6 \times 10^{10}$ khối lượng Mặt Trời. (a) Tìm năng lượng nó đã phát ra. (b) Việc tạo heli từ hiđrô giải phóng $0.00685$ khối lượng thành năng lượng (@eq:str-mass-defect). Thiên hà đã tạo ra bao nhiêu khối lượng heli? (c) Lượng đó là bao nhiêu phần vật chất thường của nó? So sánh với $Y_\mathrm{p} = 0.245$. (d) Điều này nói gì về nguồn gốc của phần lớn heli?
+:::
+
+::: exercise exr:bbg-np-freeze (Tỉ số trước khi đóng băng) {level=1 kind=computation}
+(a) Tìm tỉ số $n/p$ của @eq:bbg-np-equilibrium ở $k_\mathrm{B} T = \qty{1}{MeV}$, $\qty{0.8}{MeV}$ và $\qty{0.7}{MeV}$. (b) Tìm nhiệt độ theo kelvin ứng với $k_\mathrm{B} T = \qty{0.7}{MeV}$, với $k_\mathrm{B} = \qty{8.617e-5}{eV/K}$. (c) Nơtron tự do phân rã với thời gian sống trung bình $\qty{878.4}{s}$. Bắt đầu từ $n/p = 1/6$, tỉ số là bao nhiêu sau 200 giây? Coi số nơtron giảm theo $e^{-t/\tau}$, còn số prôton gần như không đổi.
+:::
+
+::: exercise exr:bbg-helium-ratio (Từ tỉ số tới tỉ phần) {level=1 kind=computation}
+@fig:bbg-exr-helium vẽ @eq:bbg-helium-fraction. (a) Đọc $Y$ ứng với $n/p = 1/5$, $1/6$ và $1/7$, rồi kiểm tra từng giá trị bằng công thức. (b) Giải công thức để tìm $n/p$ theo $Y$. (c) Tìm tỉ số $n/p$ cho giá trị đo được $Y_\mathrm{p} = 0.245$. Đó là một nơtron cho bao nhiêu prôton?
+:::
+
+::: figure fig:bbg-exr-helium {fig=a1-12-exr-helium width=0.5}
+Tỉ phần khối lượng của heli theo tỉ số nơtron trên prôton lúc đơteri hình thành, $Y = 2x/(1 + x)$. Các chấm đánh dấu $n/p = 1/5$, $1/6$ và $1/7$, còn đường mảnh là giá trị đo được $Y_\mathrm{p} = 0.245$.
+:::
+
+::: exercise exr:bbg-deuterium (Cân vật chất thường) {level=2 kind=computation}
+Gần giá trị đo được, tỉ phần đơteri còn lại sau những phút đầu tiên là $\mathrm{D/H} = 2.6 \times 10^{-5} \, (6/\eta_{10})^{1.6}$, trong đó $\eta_{10}$ là số nuclôn cho mỗi $10^{10}$ photon [@steigman2007]. (a) Tìm $\eta_{10}$ ứng với giá trị đo được $\mathrm{D/H} = 2.527 \times 10^{-5}$ [@cooke2018]. (b) Khối lượng riêng của vật chất thường là $\Omega_\mathrm{b} h^2 = \eta_{10}/273.9$. Hãy tìm nó. (c) CMB cho $\Omega_\mathrm{b} h^2 = 0.02237$ [@planck2020]. Hai giá trị khác nhau bao nhiêu phần trăm? (d) $\mathrm{D/H}$ thay đổi bao nhiêu phần trăm nếu $\eta_{10}$ tăng 10 phần trăm?
+:::
+
+## Tuổi và số phận
+
+::: exercise exr:bbg-ages (Chỗ cho những ngôi sao già nhất) {level=2 kind=data}
+@fig:bbg-exr-ages cho thấy thời gian Hubble ứng với ba giá trị của hằng số Hubble. (a) Tìm $1/H_0$ theo tỉ năm với $H_0 = 67.4$, 70 và $\qty{73}{km/s/Mpc}$. (b) Trong mô hình Planck tuổi bằng 0,951 thời gian Hubble. Lấy cùng thừa số đó cho cả ba, rồi tìm ba tuổi. (c) Một cụm sao cầu có tuổi $13.3 \pm 0.5$ tỉ năm. Những tuổi nào trong ba tuổi trên còn chỗ cho nó? (d) Vì sao một hằng số Hubble lớn hơn làm bài toán về những ngôi sao già nhất khó hơn?
+:::
+
+::: figure fig:bbg-exr-ages {fig=a1-12-exr-ages width=0.5}
+Thời gian Hubble ứng với ba giá trị của $H_0$, bên cạnh tuổi của vũ trụ trong mô hình Planck và tuổi của một cụm sao cầu già.
+:::
+
+::: exercise exr:bbg-sn (Một siêu tân tinh ở xa) {level=2 kind=computation}
+Một siêu tân tinh loại Ia ở $z = 0.5$ đạt cực đại ở cấp sao biểu kiến $m = 23.03$. Lấy cấp sao tuyệt đối của nó ở cực đại là $M = -19.3$. (a) Tìm môđun khoảng cách của nó, và khoảng cách theo @eq:dst-distance-modulus tính bằng megaparsec. (Đây là khoảng cách độ trưng, khoảng cách mà thông lượng cho biết.) (b) Trong một vũ trụ chỉ có vật chất, khoảng cách độ trưng là $d = 2 (c/H_0)(1 + z)(1 - 1/\sqrt{1 + z})$, với $c/H_0 = \qty{4448}{Mpc}$. Tìm nó ở $z = 0.5$, và cấp sao mà siêu tân tinh sẽ có ở đó. (c) Siêu tân tinh thật mờ hơn bao nhiêu cấp sao? @fig:bbg-exr-sn cho thấy ba mô hình.
+:::
+
+::: figure fig:bbg-exr-sn {fig=a1-12-exr-sn width=0.8}
+Môđun khoảng cách theo dịch chuyển đỏ cho mô hình Planck, một vũ trụ chỉ có vật chất và một vũ trụ trống rỗng, tất cả với $H_0 = \qty{67.4}{km/s/Mpc}$. Chấm là một siêu tân tinh ở $z = 0.5$ với môđun khoảng cách 42,33.
+:::
+
+::: exercise exr:bbg-doubling (Tương lai xa) {level=1 kind=computation}
+Khi năng lượng tối chiếm ưu thế, hệ số tỉ lệ tăng theo $a \propto e^{H_\Lambda t}$, với $H_\Lambda = H_0 \sqrt{\Omega_\Lambda}$ và $\Omega_\Lambda = 0.685$. (a) Tìm $1/H_\Lambda$ theo tỉ năm. (b) Tìm thời gian để $a$ tăng gấp đôi. (c) Khoảng cách giữa hai thiên hà ở xa tăng lên bao nhiêu lần sau 50 tỉ năm? Sau 100 tỉ năm?
+:::
+
+::: exercise exr:bbg-program (Tìm tuổi bằng chương trình) {level=3 kind=computation}
+Viết một chương trình ngắn lấy tích phân sự tăng trưởng của hệ số tỉ lệ ngược từ ngày nay. Trong đơn vị với $H_0 = 1$, tốc độ là $\dot a = a \sqrt{\Omega_\mathrm{m}/a^3 + \Omega_\Lambda + (1 - \Omega_\mathrm{m} - \Omega_\Lambda)/a^2}$. (a) Đi lùi theo thời gian từ $a = 1$ cho đến khi $a$ nhỏ hơn $10^{-4}$, và tìm tuổi theo đơn vị $1/H_0$. (b) Chạy nó cho trường hợp chỉ có vật chất, $\Omega_\mathrm{m} = 1$ và $\Omega_\Lambda = 0$, rồi kiểm tra rằng bạn được $2/3$. (c) Chạy nó với $\Omega_\mathrm{m} = 0.315$ và $\Omega_\Lambda = 0.685$, rồi cho tuổi theo năm. (d) Tìm thời gian kể từ lúc $\dot a$ nhỏ nhất.
+:::
+
+## Thực hành: nhiệt độ của vũ trụ
+
+::: exercise exr:bbg-sensitive (Đỉnh nhạy tới mức nào?) {level=2 kind=data}
+(a) Với cường độ trên mỗi đơn vị tần số, đỉnh của một vật đen nằm ở $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times T$. Tìm nó ở $T = \qty{2.725}{K}$, theo GHz và theo số sóng tính bằng $\mathrm{cm^{-1}}$. Điểm FIRAS nào nằm gần nhất? (b) Ở một giá trị $h\nu/k_\mathrm{B}T$ cố định, @eq:bbg-planck-nu tăng theo $T^3$. Cường độ đỉnh tăng bao nhiêu phần trăm nếu $T$ tăng từ $\qty{2.725}{K}$ lên $\qty{2.735}{K}$? (c) Đỉnh vào khoảng $\qty{383.5}{MJy/sr}$ và sai số của nó là $\qty{18}{kJy/sr}$. Thay đổi ở (b) gấp bao nhiêu lần sai số?
+:::
+
+::: exercise exr:bbg-chi2-errors (Nếu các sai số sai) {level=2 kind=data}
+Bài thực hành tìm được $\chi^2 = 45.1$ với 42 bậc tự do, và $T$ có độ bất định $\qty{7}{\micro K}$. (a) Tìm $\chi^2$ cho mỗi bậc tự do. (b) Giả sử mọi độ bất định trong bảng đều được nhân đôi. Khi đó $\chi^2$ thấp nhất là bao nhiêu, và độ bất định của $T$ là bao nhiêu? (c) Giả sử thay vào đó mọi độ bất định đều giảm một nửa. Tìm $\chi^2$ thấp nhất cho mỗi bậc tự do, và nói nó cho biết gì về phép khớp. (d) Vì sao không phép khớp nào với các điểm này tìm được sai số của nhiệt kế?
 :::
