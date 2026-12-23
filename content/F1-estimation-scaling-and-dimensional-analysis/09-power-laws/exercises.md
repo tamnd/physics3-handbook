@@ -53,3 +53,61 @@ Take $b = 1$ and @eq:pwl-energy. (a) Show that the earthquakes of each unit of m
 ::: exercise exr:pwl-return-times {level=1 kind=computation}
 Use the fit of @ex:pwl-b-value, $a = 8.324$ and $b = 1.030$. (a) Find the return time of the earthquakes of magnitude 6 or more, of 7.5 or more and of 9 or more. (b) How many earthquakes of magnitude 9 or more does the law predict in 120 years? (c) Gutenberg and Richter found that the counts above magnitude 8.5 fall faster than the law. Is your answer to (b) too large or too small?
 :::
+
+## The maximum-likelihood exponent
+
+::: exercise exr:pwl-mle-ten {level=1 kind=computation}
+Ten made-up values are 1.2, 1.5, 1.1, 3.4, 1.8, 2.6, 1.05, 7.9, 1.3 and 2.2. (a) Take $x_\text{min} = 1$, and find $\hat{\alpha}$ and $u(\hat{\alpha})$ by @eq:pwl-mle. (b) Take $x_\text{min} = 1.5$ and use only the values of 1.5 or more. Find $\hat{\alpha}$ and $u(\hat{\alpha})$ again. (c) Do the two results agree? What do both lack, by the rule of @sec:pwl-likelihood?
+:::
+
+::: exercise exr:pwl-tail-moments {level=2 kind=derivation}
+Use the density of @eq:pwl-tail. (a) Integrate it from $x$ to infinity, and show @eq:pwl-ccdf. (b) Show that the mean is $x_\text{min} (\alpha - 1)/(\alpha - 2)$ for $\alpha > 2$. (c) For $\alpha = 2.5$ and $x_\text{min} = 1$, find the mean and the median. Why is the median smaller?
+:::
+
+::: exercise exr:pwl-b-six {level=2 kind=data}
+`usgs-comcat` has 697 earthquakes of magnitude 6.0 or more in the five years, with the mean magnitude 6.362. (a) Find $b$ and $u(b)$ by @eq:pwl-b-mle. (b) Compare the result with @ex:pwl-b-mle. (c) Find $b$ again with $M_\text{c} = 6.0$, as if the magnitudes were exact. How large is the error of this mistake?
+:::
+
+## Fractal dimension
+
+::: exercise exr:pwl-ruler {level=1 kind=data}
+The walks of @fig:pwl-coastline give $L = 5410$ km for $G = 10$ km and $L = 2564$ km for $G = 160$ km. (a) Find $D_\text{f}$ from these two walks. (b) Use @eq:pwl-richardson to predict $L$ for $G = 1$ km. (c) Why can `coastline-gb` not test this prediction? What does this say about the question "How long is the coast of Britain?"
+:::
+
+::: exercise exr:pwl-cantor {level=1 kind=computation}
+Take a segment of length 1 and remove its middle third. Then remove the middle third of each of the two pieces, and go on (@fig:pwl-exr-cantor). (a) How many pieces, and of what length, are left after $k$ steps? (b) Find the fractal dimension of the set that remains. (c) What is the total length after $k$ steps, and as $k$ grows without limit?
+:::
+
+::: figure fig:pwl-exr-cantor {fig=f1-09-exr-cantor width=0.8}
+The first four steps of the set of @exr:pwl-cantor.
+:::
+
+::: exercise exr:pwl-sierpinski {level=1 kind=computation}
+Take a filled equilateral triangle. Join the midpoints of its sides, and remove the middle triangle. Do the same to each of the three triangles that remain, and go on (@fig:pwl-exr-sierpinski). (a) How many triangles, and of what side, are left after $k$ steps? (b) Find the fractal dimension. (c) What happens to the filled area as $k$ grows?
+:::
+
+::: figure fig:pwl-exr-sierpinski {fig=f1-09-exr-sierpinski width=1}
+The first three steps of the triangle of @exr:pwl-sierpinski.
+:::
+
+::: exercise exr:pwl-boxes {level=1 kind=data}
+@fig:pwl-exr-boxes covers one wavy line with two grids. (a) Count the shaded boxes in each grid. (b) Find the dimension from the two counts by @eq:pwl-box-count. (c) Is the result what you expect for this line? Why would a count with much larger boxes not work?
+:::
+
+::: figure fig:pwl-exr-boxes {fig=f1-09-exr-boxes width=0.8}
+One smooth wavy line in a square, with the boxes that it touches in grids of 8 by 8 and 16 by 16, for @exr:pwl-boxes.
+:::
+
+## The crumpled paper balls
+
+::: exercise exr:pwl-big-ball {level=2 kind=computation}
+A ball from one sheet of A4 paper of 4.99 g has a diameter of 60 mm. Take $D_\text{f} = 2.5$. (a) Find the diameter of a ball from four sheets crumpled together. (b) Find the mean density of the ball of one sheet. Paper has a density of about $\qty{0.8}{g/cm^3}$. What fraction of the ball is paper? (c) By what factor does the mean density change from one sheet to four?
+:::
+
+::: exercise exr:pwl-outlier {level=2 kind=data}
+@fig:pwl-exr-outlier shows the simulated readings of @sec:pwl-crumpled-lab with one ball read wrongly. (a) Which point is suspect, and what mistake could give it? (b) The fit with all 15 points gives $D_\text{f} = 2.50 \pm 0.15$. After that ball is measured again, the fit gives $2.43 \pm 0.09$. The simulation used 2.5. Which result should you report, and why? (c) The residual of the suspect point is $-0.10$, and the others lie within $\pm 0.05$. About how far off is that ball in millimetres?
+:::
+
+::: figure fig:pwl-exr-outlier {fig=f1-09-exr-outlier width=0.8}
+The simulated readings of @sec:pwl-crumpled-lab, with one ball read wrongly, for @exr:pwl-outlier.
+:::

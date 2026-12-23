@@ -45,10 +45,10 @@ Một dung dịch nước muối có 5 phần trăm muối theo khối lượng,
 $$ b = \frac{0.050}{0.950 \times \qty{0.05844}{kg/mol}} = \qty{0.9006}{mol/kg} . $$
 Khi đó $\Delta T_\mathrm{f} = 2 \times \qty{1.857}{K kg/mol} \times \qty{0.9006}{mol/kg} = \qty{3.34}{K}$, và dung dịch đông đặc ở $\qty{-3.34}{°C}$. Dung dịch thứ hai có $b = 0{,}15/(0{,}85 \times 0{,}05844) = \qty{3.0197}{mol/kg}$ và theo mô hình thì đông đặc ở $\qty{-11.22}{°C}$. Điểm đông đặc đo được là $\qty{-3.03}{°C}$ và $\qty{-11.03}{°C}$ [@bodnar1993].
 
-*Kiểm tra.* Ở 5 phần trăm mô hình lạnh quá $\qty{0.3}{K}$, sai khoảng một phần mười. Các ion hút lẫn nhau, nên mỗi đơn vị muối tác dụng như ít hơn hai hạt tự do. Quy tắc này được lập cho dung dịch loãng, và 5 phần trăm thì không loãng.
+*Kiểm tra.* Ở 5 phần trăm, mô hình thấp hơn dữ liệu $\qty{0.3}{K}$, sai khoảng một phần mười. Các ion hút lẫn nhau, nên mỗi đơn vị muối tác dụng như ít hơn hai hạt tự do. Quy tắc này được lập cho dung dịch loãng, và 5 phần trăm thì không loãng.
 :::
 
-@tbl:bol-brine đặt mô hình cạnh dữ liệu trên cả khoảng nồng độ. Tới 10 phần trăm, mô hình lạnh quá khoảng một phần mười. Giữa 15 và 20 phần trăm hai bên cắt nhau, và trên đó dữ liệu xuống thấp hơn mô hình. Trong nước muối đặc, mỗi ion giữ quanh mình một lớp vỏ phân tử nước. Chỗ nước ấy không còn tự do, nên muối tác dụng như thể nó được hòa tan trong ít nước hơn.
+@tbl:bol-brine đặt mô hình cạnh dữ liệu trên cả khoảng nồng độ. Tới 10 phần trăm, độ hạ theo mô hình lớn hơn dữ liệu khoảng một phần mười. Giữa 15 và 20 phần trăm hai bên cắt nhau, và trên đó dữ liệu xuống thấp hơn mô hình. Trong nước muối đặc, mỗi ion giữ quanh mình một lớp vỏ phân tử nước. Chỗ nước ấy không còn tự do, nên muối tác dụng như thể nó được hòa tan trong ít nước hơn.
 
 : Điểm đông đặc của nước muối theo @eq:bol-freezing và theo dữ liệu [@bodnar1993]. {#tbl:bol-brine}
 
@@ -83,6 +83,6 @@ Vì vậy một hỗn hợp nước đá và muối lạnh dần về phía $\qt
 
 ::: check chk:bol-freezing
 1. Một áp suất mười atmôtphe ép lên nước đá. Điểm nóng chảy của nó thay đổi bao nhiêu, và theo chiều nào?
-2. Tìm điểm đông đặc của nước muối có 10 phần trăm muối theo khối lượng từ @eq:bol-freezing. Ở đây mô hình nóng quá hay lạnh quá?
+2. Tìm điểm đông đặc của nước muối có 10 phần trăm muối theo khối lượng từ @eq:bol-freezing. Ở đây mô hình cho giá trị quá cao hay quá thấp?
 3. Vì sao một hỗn hợp nước đá và muối không thể lạnh xuống dưới $\qty{-21.2}{°C}$?
 :::

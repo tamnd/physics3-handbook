@@ -81,3 +81,57 @@ A telescope for use on land, not to scale. The objective makes the image $I_1$, 
 ::: exercise exr:opi-galileo-tube {level=2 kind=context}
 (a) Galileo's telescope of @sec:opi-telescope has $f_\mathrm{o} = \qty{1000}{mm}$ and $f_\mathrm{e} = -\qty{50}{mm}$. Find $M_\mathrm{A}$ and the length of the tube. (b) Find the length of a refracting telescope with two converging lenses and the same objective and $|M_\mathrm{A}|$. (c) Find the image of the objective made by the eyepiece of (a). Explain why the eye cannot put its pupil there, and what this means for the field of view.
 :::
+
+## The camera
+
+::: exercise exr:opi-stops-ring {level=1 kind=computation}
+A lens with $f = \qty{50}{mm}$ has an iris that opens to \qty{25}{mm}. (a) Find its f-number. (b) The iris closes to \qty{12.5}{mm}. Find the new f-number, and the change of the exposure time that keeps the same exposure. (c) How many stops is this change?
+:::
+
+::: exercise exr:opi-sunny-sixteen {level=2 kind=context}
+An old rule of photographers is for bright sun at f/16. The right exposure time in seconds is then one over the sensitivity of the film. At a sensitivity of 100 this is \qty{10}{ms}. (a) Find the time at f/5.6 and at f/2.8 in the same light. (b) A phone at f/1.8 works at the same sensitivity. Find its time. (c) A cloud makes the light four times weaker. Which settings of (a) keep the exposure, if the time cannot be longer than \qty{2}{ms}?
+:::
+
+::: exercise exr:opi-hyperfocal {level=2 kind=computation}
+The large camera of @ex:opi-dof has $f = \qty{26}{mm}$ and $b_\mathrm{c} = \qty{29}{\micro m}$. (a) Find the hyperfocal distance at f/8, and the range that looks sharp when the lens is focused there. (b) Do the same at f/1.8. (c) What does the photographer pay for the depth of field of f/8? Compare the exposure time, and the radius of the Airy disc of @sec:opi-resolution with $b_\mathrm{c}$.
+:::
+
+::: exercise exr:opi-blur-exact {level=3 kind=derivation}
+(a) The sensor stands at $s_\mathrm{i}$ behind a lens focused on $s_\mathrm{o}$. A point at $s$ has its image at $s'_\mathrm{i}$. Show that the blur disc has the diameter $b = D s_\mathrm{i}\,|1/s - 1/s_\mathrm{o}|$ exactly, and that it becomes @eq:opi-blur when $s_\mathrm{i} \approx f$. (b) Use @eq:opi-dof and @eq:opi-hyperfocal to show that the sharp zone runs from $s_\mathrm{o}s_\mathrm{H}/(s_\mathrm{H} + s_\mathrm{o})$ to $s_\mathrm{o}s_\mathrm{H}/(s_\mathrm{H} - s_\mathrm{o})$, for $s_\mathrm{o} < s_\mathrm{H}$. (c) Show that the zone reaches further behind the point of focus than in front of it. Find both limits for $s_\mathrm{o} = s_\mathrm{H}$ and for $s_\mathrm{o} = s_\mathrm{H}/3$.
+:::
+
+## How fine a detail
+
+::: exercise exr:opi-double-star {level=1 kind=computation}
+Two equal stars lie $2.5''$ apart in the sky (@fig:opi-exr-double-star). (a) Take binoculars with objectives of \qty{50}{mm}, the refractor of @ex:opi-telescope with $D = \qty{70}{mm}$ and a reflector of \qty{200}{mm}. Find the Rayleigh limit of each at \qty{550}{nm}. Which of them show the two stars apart? (b) The eye sees points apart when they are $1'$ apart. Find the smallest angular magnification that shows the pair as two to the eye.
+
+::: figure fig:opi-exr-double-star {fig=e3-04-exr-double-star width=1}
+Two equal stars $2.5''$ apart, seen through round openings of \qty{50}{mm} and \qty{70}{mm} at \qty{550}{nm}. Top: the images, darker for more light. Bottom: the light along the line through the two stars, the two single patterns (dashed) and their sum (solid).
+:::
+:::
+
+::: exercise exr:opi-satellite {level=1 kind=context}
+A satellite \qty{250}{km} above the ground carries a mirror \qty{2.4}{m} wide, as large as that of the Hubble Space Telescope. (a) Find the smallest distance on the ground that it shows apart at \qty{500}{nm}. Ignore the air. (b) The letters on a number plate are about \qty{80}{mm} tall, with strokes about \qty{14}{mm} wide. Can the satellite read them? (c) Find the width of the mirror that would show the strokes apart.
+:::
+
+::: exercise exr:opi-phone-pixels {level=2 kind=context}
+A phone lens works at f/1.8, and the light has $\lambda = \qty{550}{nm}$. Its sensor has pixels either \qty{1.41}{\micro m} or \qty{0.70}{\micro m} apart (@fig:opi-exr-pixels). (a) Find the radius of the Airy disc on the sensor. (b) How many pixels does the diameter of the disc cover in each case? (c) In dim light the phone with the small pixels joins each square of four pixels into one. Find the new distance between the pixels. How much detail does the phone lose?
+
+::: figure fig:opi-exr-pixels {fig=e3-04-exr-pixels width=0.8}
+The Airy disc of a phone lens at f/1.8 and \qty{550}{nm}, to scale, on pixels \qty{1.41}{\micro m} apart (left) and \qty{0.70}{\micro m} apart (right). The circle marks the first dark ring.
+:::
+:::
+
+::: exercise exr:opi-microscope-colour {level=2 kind=computation}
+An oil objective has $\mathrm{NA} = 1.25$. (a) Find the smallest distance that it shows apart in blue light of \qty{450}{nm} and in red light of \qty{650}{nm}. (b) Find the smallest angular magnification that shows the distance of the blue light at $1'$ to an eye at \qty{25}{cm}. (c) Explain why a microscope for the finest detail uses blue light and oil.
+:::
+
+::: exercise exr:opi-snellen-room {level=1 kind=computation}
+(a) Find the height of a letter of the 6/12 line of Snellen's chart at \qty{6}{m}. (b) An eye clinic has a room only \qty{3.0}{m} long. How tall must the letters of the 6/6 line be? (c) A patient reads only the letters \qty{44}{mm} tall at \qty{6}{m}. Write the sharpness of the sight as a fraction.
+:::
+
+## The lab
+
+::: exercise exr:opi-kit-microscope {level=2 kind=computation}
+The lenses of the lab of @sec:opi-telescope-lab have $f = \qty{101.8}{mm}$ and $f = \qty{25.9}{mm}$. Use them as a microscope, with the stronger lens as the objective and an object \qty{30.0}{mm} in front of it. (a) Find the image that the objective makes and its lateral magnification. (b) The weaker lens is the eyepiece, with the final image at infinity. Find the angular magnification of the microscope and the distance between the lenses. (c) Compare it with the stronger lens used by itself as a magnifier. What would make the microscope better?
+:::

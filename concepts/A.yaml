@@ -724,6 +724,7 @@
 - id: supernova
   term:
     en: supernova
+    vi: siêu tân tinh
   forms:
     en: [supernovae]
   home: A1/09-how-stars-die/04-die-supernovae
@@ -731,6 +732,7 @@
 - id: core-collapse-supernova
   term:
     en: core-collapse supernova
+    vi: siêu tân tinh sụp đổ lõi
   forms:
     en: [core-collapse supernovae]
   home: A1/09-how-stars-die/04-die-supernovae
@@ -738,6 +740,7 @@
 - id: type-ia-supernova
   term:
     en: type Ia supernova
+    vi: siêu tân tinh loại Ia
   forms:
     en: [type Ia supernovae]
   home: A1/09-how-stars-die/04-die-supernovae
@@ -745,6 +748,7 @@
 - id: neutron-star
   term:
     en: neutron star
+    vi: sao neutron
   forms:
     en: [neutron stars]
   home: A1/09-how-stars-die/05-die-neutron-stars
@@ -752,6 +756,7 @@
 - id: pulsar
   term:
     en: pulsar
+    vi: sao xung
   forms:
     en: [pulsars]
   home: A1/09-how-stars-die/05-die-neutron-stars
@@ -759,6 +764,7 @@
 - id: black-hole
   term:
     en: black hole
+    vi: lỗ đen
   forms:
     en: [black holes]
   home: A1/09-how-stars-die/06-die-black-holes
@@ -766,11 +772,13 @@
 - id: schwarzschild-radius
   term:
     en: Schwarzschild radius
+    vi: bán kính Schwarzschild
   home: A1/09-how-stars-die/06-die-black-holes
   prerequisites: [black-hole]
 - id: stellar-nucleosynthesis
   term:
     en: stellar nucleosynthesis
+    vi: tổng hợp hạt nhân trong sao
   home: A1/09-how-stars-die/04-die-supernovae
   prerequisites: [nuclear-fusion, supernova]
 - id: milky-way

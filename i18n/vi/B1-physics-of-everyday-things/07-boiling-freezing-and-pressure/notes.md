@@ -13,7 +13,7 @@ reviewed_by: ""
 
 **Clapeyron, Clausius và hơi nước.** Năm 1834, Clapeyron vẽ chu trình Carnot thành một đường cong kín của áp suất theo thể tích. Ông xét một chu trình nhỏ giữa nước và hơi của nó, và tìm ra áp suất hơi thay đổi theo nhiệt độ ra sao [@clapeyron1834]. Ông vẫn coi nhiệt là một chất lưu không bị tiêu hao. Năm 1850, Clausius đặt cùng chu trình ấy lên sự tương đương giữa nhiệt và công. Kết quả của ông chứa nhiệt ẩn và nhiệt độ tuyệt đối, như trong @eq:bol-cc-slope [@clausius1850].
 
-**Papin và nồi hầm.** Năm 1679, Papin trình bày một cái nồi kín có nắp đậy khít, giữ hơi nước ở bên trong. Hai năm sau, ông mô tả cách dùng nó để nấu ăn, làm mềm xương và làm hóa học [@papin1681]. Xương ra lò mềm đủ để ăn, và thịt chín trong một phần nhỏ của thời gian thường lệ. Các kiểu nồi hầm về sau xả hơi qua một cái van trước khi nồi có thể nổ, như quả nặng của @fig:bol-cooker.
+**Papin và nồi hầm.** Năm 1679, Papin trình bày một cái nồi kín có nắp đậy khít, giữ hơi nước ở bên trong. Hai năm sau, ông mô tả cách dùng nó để nấu ăn, làm mềm xương và làm hóa học [@papin1681]. Xương hầm xong mềm đủ để ăn, và thịt chín trong một phần nhỏ của thời gian thường lệ. Các kiểu nồi hầm về sau xả hơi qua một cái van trước khi nồi có thể nổ, như quả nặng của @fig:bol-cooker.
 
 **Blagden và muối.** Năm 1788, Blagden làm đông đặc nước có hòa tan muối và các chất khác. Ông thấy độ hạ của điểm đông đặc tăng tỉ lệ với lượng chất tan, như @eq:bol-freezing nói cho dung dịch loãng [@blagden1788].
 :::

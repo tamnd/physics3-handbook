@@ -1,7 +1,7 @@
 ---
 title: Nồi áp suất
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/04-bol-pressure-cooker.md
-source_hash: 64521d81
+source_hash: 5dde524c
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $$ \frac{mg}{A} = \frac{\qty{0.072}{kg} \times \qty{9.81}{m/s^2}}{\qty{7.07e-6}{
 Áp suất hơi bão hòa của nước từ $\qty{60}{°C}$ đến $\qty{130}{°C}$, từ bộ dữ liệu `water-properties` [@lemmon2026]. Các đường chấm đánh dấu một nồi để hở và một nồi áp suất có áp suất dư $\qty{99.9}{kPa}$, ở Hà Nội và trên Phan Xi Păng. Chúng gặp đường cong tại $\qty{99.9}{°C}$ và $\qty{120.4}{°C}$ ở Hà Nội, và tại $\qty{89.5}{°C}$ và $\qty{114.9}{°C}$ trên Phan Xi Păng.
 :::
 
-Nắp nồi phải chịu được áp suất này. Một cái nắp rộng $\qty{22}{cm}$ có diện tích $\qty{0.0380}{m^2}$, và $\qty{99.9}{kPa}$ ép lên nó với $\qty{3.80}{kN}$. Đó là trọng lượng của $\qty{387}{kg}$, như một chiếc ô tô nhỏ tì lên nắp từ bên trong. Vì vậy nắp khóa chặt vào miệng nồi, và nồi có thêm một van thứ hai, mở ra nếu lỗ thoát hơi bị tắc.
+Nắp nồi phải chịu được áp suất này. Một cái nắp rộng $\qty{22}{cm}$ có diện tích $\qty{0.0380}{m^2}$, và $\qty{99.9}{kPa}$ ép lên nó với $\qty{3.80}{kN}$. Đó là trọng lượng của $\qty{387}{kg}$, như thể năm người lớn đứng trên nắp, chỉ khác là lực đẩy từ bên trong ra. Vì vậy nắp khóa chặt vào miệng nồi, và nồi có thêm một van thứ hai, mở ra nếu lỗ thoát hơi bị tắc.
 
 ## Vì sao thức ăn chín nhanh hơn
 

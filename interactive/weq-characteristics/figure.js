@@ -19,7 +19,7 @@ phbFigure("weq-characteristics", (function () {
       s + "</text>";
   }
   function it(s, i) {
-    return '<tspan class="it">' + s + "</tspan>" + (i ? '<tspan class="sub" dy="3">' + i + '</tspan><tspan dy="-3"></tspan>' : "");
+    return '<tspan class="it">' + s + "</tspan>" + (i ? '<tspan class="sub" dy="3">' + i + '</tspan><tspan dy="-3">\u200b</tspan>' : "");
   }
   // a polygon of (x, t) points cut to XL <= x <= XR (Sutherland and Hodgman, two edges)
   function clip(poly) {

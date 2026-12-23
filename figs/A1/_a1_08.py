@@ -308,3 +308,161 @@ def lum_group(lc: str | None) -> str | None:
     if lc is None:
         return None
     return "I" if lc.startswith("I") and lc not in ("II", "III", "IV") else lc
+
+
+# ==================================================================================================== part B
+# Sections 04 to 06: binaries, the mass-luminosity relation, lifetimes and clusters.
+
+# ---------------------------------------------------------------------------------------------- the orbit of Sirius B
+# The elements of the relative orbit of Sirius B around Sirius A, Bond et al. (2017), table 4: the period (yr), the
+# semi-major axis (arcsec), the inclination, the node and the argument of periastron (degrees), the time of periastron
+# (yr) and the eccentricity. The parallax (arcsec) gives a = 19.78 au (ex:hrd-sirius-mass), and the semi-major axis of
+# the absolute orbit of Sirius A, 2.4761 arcsec, gives the share of Sirius B in the total mass, 0.3303.
+SIRIUS_ORBIT = dict(p=50.1284, a=7.4957, i=136.336, node=45.400, t0=1994.5715, e=0.59142, omega=149.161)
+SIRIUS_PLX = 0.3789
+SIRIUS_A_ORBIT = 2.4761
+SHARE_B = SIRIUS_A_ORBIT / SIRIUS_ORBIT["a"]
+
+
+def kepler(m: float, e: float) -> float:
+    """The eccentric anomaly E of the mean anomaly m (radians): E - e sin E = m, by Newton's method."""
+    ea = m if e < 0.8 else math.pi
+    for _ in range(50):
+        ea -= (ea - e * math.sin(ea) - m) / (1 - e * math.cos(ea))
+    return ea
+
+
+def sirius_b(year: float) -> tuple[float, float]:
+    """The offset of Sirius B from Sirius A on the sky (arcsec), north and east, at the date `year`."""
+    o = SIRIUS_ORBIT
+    m = 2 * math.pi * (year - o["t0"]) / o["p"]
+    ea = kepler(math.remainder(m, 2 * math.pi), o["e"])
+    nu = 2 * math.atan2(math.sqrt(1 + o["e"]) * math.sin(ea / 2), math.sqrt(1 - o["e"]) * math.cos(ea / 2))
+    r = o["a"] * (1 - o["e"] * math.cos(ea))
+    u, node, inc = nu + math.radians(o["omega"]), math.radians(o["node"]), math.radians(o["i"])
+    north = r * (math.cos(u) * math.cos(node) - math.sin(u) * math.sin(node) * math.cos(inc))
+    east = r * (math.cos(u) * math.sin(node) + math.sin(u) * math.cos(node) * math.cos(inc))
+    return north, east
+
+
+# ---------------------------------------------------------------------------------------------- the example binary
+# The binary of ex:hrd-sb-masses and ex:hrd-eclipse-radii: circular orbits seen edge on, P = 5.00 d, K1 = 81.0 km/s,
+# K2 = 108.0 km/s; the radii 1.80 and 1.40 R_sun of the eclipses. The temperatures 8600 K and 6900 K are a choice
+# for the drawing (an A and an F star of the main sequence); they set the depths of the two dips.
+EX_P, EX_K1, EX_K2 = 5.00, 81.0, 108.0
+EX_R1, EX_R2, EX_T1, EX_T2 = 1.80, 1.40, 8600.0, 6900.0
+C_KMS = 299792.458
+H_ALPHA = 656.28
+
+
+def overlap(r1: float, r2: float, d: float) -> float:
+    """The area shared by two disks of radii r1 and r2 whose centres are d apart."""
+    if d >= r1 + r2:
+        return 0.0
+    if d <= abs(r1 - r2):
+        return math.pi * min(r1, r2) ** 2
+    a1 = math.acos((d * d + r1 * r1 - r2 * r2) / (2 * d * r1))
+    a2 = math.acos((d * d + r2 * r2 - r1 * r1) / (2 * d * r2))
+    return (r1 * r1 * (a1 - math.sin(2 * a1) / 2) + r2 * r2 * (a2 - math.sin(2 * a2) / 2))
+
+
+def eclipse_light(d: float, r_back: float, r_front: float, share_back: float) -> float:
+    """The light of the pair, as a fraction of the light outside the eclipse, when the star of radius r_front covers
+    the star of radius r_back, which gives the share share_back of the light, with centres d apart on the sky. No
+    darkening of the limb: a disk is equally bright all over."""
+    return 1.0 - share_back * overlap(r_back, r_front, d) / (math.pi * r_back ** 2)
+
+
+def ex_shares() -> tuple[float, float]:
+    """The shares of the light of the hot large star and the cool small star of the example binary, by L ~ R^2 T^4."""
+    l1, l2 = EX_R1 ** 2 * EX_T1 ** 4, EX_R2 ** 2 * EX_T2 ** 4
+    return l1 / (l1 + l2), l2 / (l1 + l2)
+
+
+# ---------------------------------------------------------------------------------------------- eclipsing binaries
+EB = os.path.join(ROOT, "data", "A1", "eclipsing-binaries", "extract", "stars.csv")
+LOGG_MS = 3.5                # cgs: below it, a star has left the main sequence (lab:hrd-mass-luminosity)
+
+
+def binaries() -> list[dict]:
+    """The 190 stars of Torres et al. (2010), with pms as a bool and ms True for the stars of the main sequence:
+    log g >= 3.5 and not pre-main-sequence."""
+    out = rows(EB)
+    for r in out:
+        r["pms"] = int(r["pms"]) == 1
+        r["ms"] = r["logg"] >= LOGG_MS and not r["pms"]
+    return out
+
+
+def lsq(xs, ys) -> tuple[float, float, float, float]:
+    """The least-squares line y = b + a x: the slope a, the intercept b, the scatter s about the line and the standard
+    uncertainty of the slope s / sqrt(sum (x - mean)^2)."""
+    x, y = np.asarray(xs, float), np.asarray(ys, float)
+    sxx = float(((x - x.mean()) ** 2).sum())
+    a = float(((x - x.mean()) * (y - y.mean())).sum()) / sxx
+    b = float(y.mean() - a * x.mean())
+    s = math.sqrt(float(((y - b - a * x) ** 2).sum()) / (len(x) - 2))
+    return a, b, s, s / math.sqrt(sxx)
+
+
+def ml_fit() -> tuple[float, float, float, float]:
+    """The fit of lab:hrd-mass-luminosity: log L against log M for the stars of the main sequence."""
+    ms = [r for r in binaries() if r["ms"]]
+    return lsq([math.log10(r["mass"]) for r in ms], [r["log_l"] for r in ms])
+
+
+# ---------------------------------------------------------------------------------------------- lifetimes
+A_LIFE = 3.5                 # the round exponent of eq:hrd-lifetime
+T_MS_SUN = 1.0e10            # yr, the main-sequence lifetime of the Sun (ex:str-lifetime)
+AGE_UNIVERSE = 13.8e9        # yr, Planck 2018 (planck2020)
+# Fraknoi et al. (2022), table 22.1: the type, the mass (M_sun) and the main-sequence lifetime (yr) from models.
+OPENSTAX_LIFE = [("O5", 40.0, 1.0e6), ("B0", 16.0, 1.0e7), ("A0", 3.3, 5.0e8), ("F0", 1.7, 2.7e9),
+                 ("G0", 1.1, 9.0e9), ("K0", 0.8, 1.4e10), ("M0", 0.4, 2.0e11)]
+
+
+def lifetime(m: float) -> float:
+    """eq:hrd-lifetime: the main-sequence lifetime (yr) of a star of mass m (M_sun)."""
+    return T_MS_SUN * m ** (1 - A_LIFE)
+
+
+def turn_off_mass(t: float) -> float:
+    """eq:hrd-turn-off-mass: the mass (M_sun) at the turn-off of a cluster of age t (yr)."""
+    return (t / T_MS_SUN) ** (1 / (1 - A_LIFE))
+
+
+# ---------------------------------------------------------------------------------------------- clusters
+CLUSTERS = os.path.join(ROOT, "data", "A1", "gaia-dr3-clusters", "extract", "members.csv")
+# The distance moduli and the log ages (yr) of Gaia Collaboration, Babusiaux et al. (2018).
+CLUSTER_DM = {"Pleiades": 5.667, "Hyades": 3.389, "M67": 9.726}
+CLUSTER_LOG_AGE = {"Pleiades": 8.04, "Hyades": 8.90, "M67": 9.54}
+MG_G2V = 4.635               # the M_G of a G2 V star of Pecaut and Mamajek, used for the Sun in ex:hrd-cluster-age
+
+
+def cluster(name: str) -> list[tuple[float, float]]:
+    """The members of a cluster with a colour: (BP-RP, M_G), M_G = G - the distance modulus of the cluster."""
+    out = []
+    for r in rows(CLUSTERS):
+        if r["cluster"] == name and r["bp_rp"] != "" and r["phot_g_mean_mag"] != "":
+            out.append((r["bp_rp"], r["phot_g_mean_mag"] - CLUSTER_DM[name]))
+    return out
+
+
+def mg_of_logl(logl: float) -> float:
+    """The M_G of a mean dwarf of luminosity log L (L_sun), interpolated in the table of Pecaut and Mamajek."""
+    pts = sorted((d["logl"], d["mg"]) for d in dwarfs() if d["mg"] is not None)
+    return float(np.interp(logl, [p[0] for p in pts], [p[1] for p in pts]))
+
+
+def turn_off_mg(name: str) -> float:
+    """The sketch of the turn-off of fig:hrd-clusters: the age gives the mass by eq:hrd-turn-off-mass, the mass the
+    luminosity by L = M^3.5, and the luminosity the M_G of a mean dwarf."""
+    m = turn_off_mass(10 ** CLUSTER_LOG_AGE[name])
+    return mg_of_logl(A_LIFE * math.log10(m))
+
+
+def age_of_turn_off(mg: float) -> float:
+    """ex:hrd-cluster-age: the age (yr) of a cluster whose main sequence ends at M_G = mg, with the bolometric
+    correction of the Sun, L = M^3.5 and eq:hrd-lifetime."""
+    lum = 10 ** (-0.4 * (mg - MG_G2V))
+    m = lum ** (1 / A_LIFE)
+    return T_MS_SUN * m / lum

@@ -1,0 +1,4 @@
+# The labels of figs/F1/f1-09-exr-boxes.py in Vietnamese.
+'8 by 8': '8 nhân 8'
+'16 by 16': '16 nhân 16'
+'Two equal squares side by side, each with the same smooth wavy line from the left side to the right side. The left square is cut by a grid into 8 by 8 boxes, and the right square into 16 by 16. In each square the boxes that the line passes through are shaded, a band of boxes that follows the line.': 'Hai hình vuông bằng nhau cạnh nhau, mỗi hình có cùng một đường lượn sóng trơn từ cạnh trái sang cạnh phải. Hình vuông trái được một lưới chia thành 8 nhân 8 ô, và hình vuông phải thành 16 nhân 16 ô. Trong mỗi hình vuông, các ô mà đường đi qua được tô màu, thành một dải ô đi theo đường.'

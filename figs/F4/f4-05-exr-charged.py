@@ -38,5 +38,6 @@ def exr_charged(c):
     f.curve((T * 1e3, V), color="accent", width=style.CURVE)
     f.point(TZ * 1e3, 0, r=1.8)
     f.point(TM * 1e3, VM, r=1.8)
-    c.label(f(TZ * 1e3, 0), "0.631\\,\\mathrm{ms}", pos="right", size="small", gap=4)
+    c.path([f(TZ * 1e3 + 0.05, 0.25), f(1.22, 2.15)], color="muted", width=style.CTRL)   # a leader, clear of the curve
+    c.label(f(1.22, 2.3), "0.631\\,\\mathrm{ms}", pos="right", size="small", gap=2)
     c.label(f(TM * 1e3, VM), "-1.75\\,\\mathrm{V}", pos="below right", size="small", gap=3)

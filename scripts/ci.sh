@@ -19,7 +19,8 @@
 #
 # Steps: read the pins in EDITION, run phb at the pinned tag with uvx (one environment for each release in the cache
 # of uv, so a run never changes the phb of another run on the same computer), check the roadmap (roadmap.yaml is
-# current, catalogue.py check and coverage, regen.py --check), check the text for em and en dashes, run
+# current, catalogue.py check and coverage, regen.py --check), check the text for em and en dashes, check the data
+# programs for a generic User-Agent and the moving figures for empty tspans, run
 # gofmt, go vet and go test in sims/ and examples/, run `phb check`, and on request `phb build --all --draft`.
 set -euo pipefail
 cd "$(dirname "$0")/.."
@@ -161,6 +162,15 @@ echo "none"
 step "generic User-Agent in the data programs"
 if grep -rnIiE 'user-agent.*physics3' --include='*.py' data figs scripts; then
   echo "ci: the lines above send the name of the project to another site" >&2
+  exit 1
+fi
+echo "ok"
+
+# SVG ignores dy on a tspan with no character in it, so the rest of a line stays above or below its place after a
+# subscript. Close with a zero-width space: '</tspan><tspan dy="-2">\u200b</tspan>'.
+step "subscripts of the moving figures"
+if grep -rnE '<tspan dy=[^>]*></tspan>' --include='*.js' interactive; then
+  echo "ci: put \\u200b in the empty tspan of the lines above, or the text after it stays shifted" >&2
   exit 1
 fi
 echo "ok"

@@ -41,6 +41,6 @@ checks:
   # Both axes linear: all the bodies except the Sun sit in one corner (the text after eq:oom-mass-radius)
   - in: {lx: 0, ly: 0}
     out: {crowd: 15, say: crowd}
-  # A linear radius axis alone: the 11 bodies smaller than 2 % of 8 x 10^8 m (all but the Sun and the four giants)
+  # A linear radius axis on its own: the 11 bodies smaller than 2 % of 8 x 10^8 m (all but the Sun and the four giants)
   - in: {lx: 0, ly: 1}
     out: {crowd: 11, say: crowd}

@@ -10,7 +10,7 @@ Most kitchens hold the tools for this chapter. A phone has a barometer, a digita
 *Kit.* A digital probe thermometer that reads to $\qty{0.1}{°C}$, with a metal probe on a cable. A small pot with a lid, a stove and a phone with a barometer and the app phyphox [@staacks2018]. Crushed ice, a bag of table salt, a kitchen scale that reads grams and four small metal cups. A large bowl, a spoon and a notebook.
 
 ::: safety
-Work with an adult in the kitchen. Boiling water and steam burn, so keep the handle of the pot turned in and your hand out of the steam. Keep the cable of the thermometer away from the flame. A mix of ice and salt reaches $\qty{-20}{°C}$, cold enough to hurt the skin, so touch it only with gloves or a spoon.
+Work with an adult in the kitchen. Boiling water and steam burn, so keep the handle of the pot turned in and your hand out of the steam. Keep the cable of the thermometer away from the hot plate. A mix of ice and salt reaches $\qty{-20}{°C}$, cold enough to hurt the skin, so touch it only with gloves or a spoon.
 :::
 
 *Method, part 1.* @fig:bol-lab-boil shows the readings you will compare.

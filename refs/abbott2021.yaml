@@ -1,0 +1,12 @@
+key: abbott2021
+type: article
+authors: [LIGO Scientific Collaboration and Virgo Collaboration, R. Abbott, others]
+title: "Open data from the first and second observing runs of Advanced LIGO and Advanced Virgo"
+journal: SoftwareX
+volume: 13
+year: 2021
+pages: "100658"
+doi: 10.1016/j.softx.2021.100658
+url: https://arxiv.org/abs/1912.11716
+open: true
+note: Describes the Gravitational Wave Open Science Center, whose GW150914 files (CC BY 4.0) are in data/A1/gw150914.

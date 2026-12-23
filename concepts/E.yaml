@@ -1275,6 +1275,7 @@
 - id: f-number
   term:
     en: f-number
+    vi: số f
   forms:
     en: [f-numbers]
   home: E3/04-instruments/05-opi-camera

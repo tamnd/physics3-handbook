@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-04-lab-record.py in Vietnamese.
+'bricks': 'gạch'
+'exit pupil': 'đồng tử ra'
+'focal lengths': 'tiêu cự'
+'simulated readings': 'số liệu mô phỏng'
+"A graph of simulated readings of the angular magnification, from 3.7 to 4.15, in three groups. Bricks: five readings from 3.80 to 4.05, with the mean 3.94 plus or minus 0.04. Exit pupil: five readings of 3.81 and 4.00, with the mean 3.92 plus or minus 0.07. Focal lengths: one value, 3.93 plus or minus 0.08. A grey band from 3.85 to 4.01 marks f o over f e, 3.93 plus or minus 0.08. All three means lie inside the band.": "Đồ thị số liệu mô phỏng của số bội giác, từ 3,7 tới 4,15, chia thành ba nhóm. Gạch: năm số đo từ 3,80 tới 4,05, với trung bình 3,94 cộng trừ 0,04. Đồng tử ra: năm số đo 3,81 và 4,00, với trung bình 3,92 cộng trừ 0,07. Tiêu cự: một giá trị, 3,93 cộng trừ 0,08. Một dải xám từ 3,85 tới 4,01 đánh dấu f o chia f e, 3,93 cộng trừ 0,08. Cả ba giá trị trung bình đều nằm trong dải."

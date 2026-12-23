@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: sôi và đông đặc ở nhà"
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/06-bol-lab.md
-source_hash: "92d8cfea"
+source_hash: "038b492d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Phần lớn căn bếp có sẵn dụng cụ cho chương này. Điện thoại
 *Dụng cụ.* Một nhiệt kế que đo kĩ thuật số đọc tới $\qty{0.1}{°C}$, có que đo kim loại nối dây. Một cái nồi nhỏ có nắp, một cái bếp và một điện thoại có khí áp kế và ứng dụng phyphox [@staacks2018]. Đá đập vụn, một gói muối ăn, một cân nhà bếp đọc tới gam và bốn cốc kim loại nhỏ. Một cái bát to, một cái thìa và một cuốn sổ.
 
 ::: safety
-Làm cùng một người lớn trong bếp. Nước sôi và hơi nước gây bỏng, nên hãy xoay cán nồi vào trong và để tay tránh xa luồng hơi. Để dây của nhiệt kế tránh xa ngọn lửa. Hỗn hợp nước đá và muối xuống tới $\qty{-20}{°C}$, đủ lạnh để làm hại da, nên chỉ chạm vào nó bằng găng tay hoặc bằng thìa.
+Làm cùng một người lớn trong bếp. Nước sôi và hơi nước gây bỏng, nên hãy xoay cán nồi vào trong và để tay tránh xa luồng hơi. Để dây của nhiệt kế tránh xa mặt bếp nóng. Hỗn hợp nước đá và muối xuống tới $\qty{-20}{°C}$, đủ lạnh để làm hại da, nên chỉ chạm vào nó bằng găng tay hoặc bằng thìa.
 :::
 
 *Cách làm, phần 1.* @fig:bol-lab-boil cho thấy các số đọc mà bạn sẽ so sánh.

@@ -42,7 +42,7 @@ reviewed_by: ""
 
 ::: answer chk:bol-freezing
 1. Mười atmôtphe là $\qty{1.013e6}{Pa}$. Điểm nóng chảy thay đổi $\qty{-7.41e-8}{K/Pa} \times \qty{1.013e6}{Pa} = \qty{-0.075}{K}$: nó giảm $\qty{0.075}{K}$.
-2. $b = 0{,}10/(0{,}90 \times \qty{0.05844}{kg/mol}) = \qty{1.9013}{mol/kg}$, nên $\Delta T_\mathrm{f} = 2 \times \qty{1.857}{K kg/mol} \times \qty{1.9013}{mol/kg} = \qty{7.06}{K}$. Mô hình cho $\qty{-7.06}{°C}$ còn dữ liệu cho $\qty{-6.61}{°C}$, nên mô hình lạnh quá $\qty{0.45}{K}$.
+2. $b = 0{,}10/(0{,}90 \times \qty{0.05844}{kg/mol}) = \qty{1.9013}{mol/kg}$, nên $\Delta T_\mathrm{f} = 2 \times \qty{1.857}{K kg/mol} \times \qty{1.9013}{mol/kg} = \qty{7.06}{K}$. Mô hình cho $\qty{-7.06}{°C}$ còn dữ liệu cho $\qty{-6.61}{°C}$, nên mô hình thấp hơn dữ liệu $\qty{0.45}{K}$.
 3. Ở $\qty{-21.2}{°C}$, nước muối chứa nhiều muối nhất có thể. Lạnh hơn nữa thì chính nước muối đông đặc thành nước đá và muối. Khi không còn chất lỏng, không còn nước đá nào tan vào đó được, nên không còn gì nhận thêm nhiệt.
 :::
 
@@ -279,7 +279,7 @@ nên $E = \qty{8.314}{J/(mol K)} \times \qty{9910}{K} = \qty{82.4}{kJ/mol}$.
 ::: solution exr:bol-sea
 (a) Một kilôgam nước biển chứa $\qty{0.035}{kg}$ muối trong $\qty{0.965}{kg}$ nước, nên $b = 0{,}035/(0{,}965 \times \qty{0.05844}{kg/mol}) = \qty{0.6206}{mol/kg}$.
 
-(b) $\Delta T_\mathrm{f} = 2 \times \qty{1.857}{K kg/mol} \times \qty{0.6206}{mol/kg} = \qty{2.30}{K}$, nên mô hình cho $\qty{-2.30}{°C}$. Dữ liệu cho $\qty{-2.07}{°C}$, nên mô hình lạnh quá $\qty{0.23}{K}$.
+(b) $\Delta T_\mathrm{f} = 2 \times \qty{1.857}{K kg/mol} \times \qty{0.6206}{mol/kg} = \qty{2.30}{K}$, nên mô hình cho $\qty{-2.30}{°C}$. Dữ liệu cho $\qty{-2.07}{°C}$, nên mô hình thấp hơn dữ liệu $\qty{0.23}{K}$.
 
 (c) $\Delta T_\mathrm{b} = 2 \times \qty{0.513}{K kg/mol} \times \qty{0.6206}{mol/kg} = \qty{0.64}{K}$, nên nước biển sôi ở $\qty{99.97}{°C} + \qty{0.64}{K} = \qty{100.61}{°C}$.
 :::

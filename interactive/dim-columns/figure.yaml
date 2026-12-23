@@ -79,7 +79,7 @@ say:
     vi: "Kết quả có cột của một công suất."
   none:
     en: "The columns cancel, so the result is a pure number."
-    vi: "Các cột triệt tiêu nhau, nên kết quả là một số thuần."
+    vi: "Các cột triệt tiêu nhau, nên kết quả là một số thuần túy."
   other:
     en: "The result is not one of the ten columns of the figure."
     vi: "Kết quả không phải là một trong mười cột của hình."

@@ -38,7 +38,7 @@ In Hanoi the air gives $\qty{101.20}{kPa}$ (@tbl:bol-places), so the steam is at
 The saturation vapour pressure of water from $\qty{60}{°C}$ to $\qty{130}{°C}$, from the data set `water-properties` [@lemmon2026]. The dotted lines mark an open pot and a cooker with a gauge pressure of $\qty{99.9}{kPa}$, in Hanoi and on Fansipan. They meet the curve at $\qty{99.9}{°C}$ and $\qty{120.4}{°C}$ in Hanoi, and at $\qty{89.5}{°C}$ and $\qty{114.9}{°C}$ on Fansipan.
 :::
 
-The lid has to hold this pressure. A lid $\qty{22}{cm}$ across has the area $\qty{0.0380}{m^2}$, and $\qty{99.9}{kPa}$ pushes on it with $\qty{3.80}{kN}$. That is the weight of $\qty{387}{kg}$, a small car resting on the lid from inside. So the lid locks into the rim, and a cooker carries a second valve that opens if the vent ever clogs.
+The lid has to hold this pressure. A lid $\qty{22}{cm}$ across has the area $\qty{0.0380}{m^2}$, and $\qty{99.9}{kPa}$ pushes on it with $\qty{3.80}{kN}$. That is the weight of $\qty{387}{kg}$, as if five grown people stood on the lid, but pushing from inside. So the lid locks into the rim, and a cooker carries a second valve that opens if the vent ever clogs.
 
 ## Why food cooks faster
 

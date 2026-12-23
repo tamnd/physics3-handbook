@@ -19,7 +19,7 @@ phbFigure("dan-kepler", (function () {
     ["Callisto", 1.8827e6, 16.689017]];
   var VI = { Mercury: "Sao Thủy", Earth: "Trái Đất", Jupiter: "Sao Mộc", Neptune: "Sao Hải Vương", Io: "Io",
     Callisto: "Callisto" };
-  var NAMED = { Mercury: "br", Earth: "br", Jupiter: "br", Neptune: "br", Io: "al", Callisto: "al" };
+  var NAMED = { Mercury: "br", Earth: "br", Jupiter: "br", Neptune: "al", Io: "al", Callisto: "al" };
   var AE = 1.496e8, TE = 365.2;
 
   function lg(x) { return Math.log(x) / Math.LN10; }
@@ -49,7 +49,7 @@ phbFigure("dan-kepler", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4"></tspan>'; }
+  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">\u200b</tspan>'; }
   function dot(c, p, r) { return '<circle class="' + c + '" cx="' + f(p[0]) + '" cy="' + f(p[1]) + '" r="' + r + '"/>'; }
 
   return {
@@ -94,7 +94,7 @@ phbFigure("dan-kepler", (function () {
       var pp = P(2e8, line(PF, 2e8));
       out.push(tx("lab a", pp[0] - 6, pp[1] - 8, en ? "planets, slope 3/2" : "hành tinh, độ dốc 3/2", "end"));
       var pm = P(2.5e6, line(MF, 2.5e6));
-      out.push(tx("lab", pm[0] + 5, pm[1] + 4, en ? "moons of Jupiter" : "vệ tinh của Sao Mộc", "start"));
+      out.push(tx("lab", PX0 + 6, pm[1] - 15, en ? "moons of Jupiter" : "vệ tinh của Sao Mộc", "start"));
       // the orbit of the reader: dotted lines to the axes and a ring
       var q = P(m.a * 1e6, m.T);
       if (q[1] >= PYT - 0.01 && q[1] <= PYB + 0.01) {

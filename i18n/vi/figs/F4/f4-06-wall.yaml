@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-06-wall.py in Vietnamese.
+'inside': 'bên trong'
+'outside': 'bên ngoài'
+'A graph of temperature in degrees Celsius against the depth in a wall in centimetres. A grey band from 0 to 20 centimetres is the wall, with the inside to its left and the outside to its right. A coloured straight line falls across the band from 20 degrees at the inner face to 5 degrees at the outer face, with a dot at 12.5 degrees in the middle. A coloured arrow near the bottom points outwards through the wall, labelled q equals 54 watts per square metre.': 'Đồ thị nhiệt độ theo độ C theo độ sâu trong tường tính bằng xentimét. Một dải xám từ 0 tới 20 xentimét là tường, bên trong ở phía trái và bên ngoài ở phía phải. Một đường thẳng màu đi xuống băng qua dải từ 20 độ ở mặt trong tới 5 độ ở mặt ngoài, với một chấm ở 12,5 độ ở giữa. Một mũi tên màu gần đáy chỉ ra ngoài xuyên qua tường, ghi q bằng 54 oát trên mét vuông.'

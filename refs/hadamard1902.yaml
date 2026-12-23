@@ -1,0 +1,10 @@
+key: hadamard1902
+type: article
+authors: [Jacques Hadamard]
+title: Sur les problèmes aux dérivées partielles et leur signification physique
+journal: Princeton University Bulletin
+volume: 13
+year: 1902
+pages: "49-52"
+open: false
+note: Hadamard asks which problems for partial differential equations describe a physical system, and argues that the data of such a problem must fix one answer; the problem of Cauchy for Laplace's equation fails. F4 Chapter 6 uses it for well-posed problems and the backward heat equation.

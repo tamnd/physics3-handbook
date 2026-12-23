@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-07-dice.py in Vietnamese.
+'$\mathrm{dice\ left}$': '$\text{số xúc xắc còn lại}$'
+'simulated game': 'ván chơi mô phỏng'
+'A plot of the number of dice left, from 0 to 1000, against the number of throws, from 0 to 30. Dots, labelled simulated game, start at 1000 and fall, at first steeply and then more slowly, to a few dice at 30 throws. A smooth curve labelled 1000 times five sixths to the power n passes through the dots. Dotted lines mark 500 left near 3.8 throws, 250 near 7.6 throws and 125 near 11.4 throws.': 'Đồ thị số xúc xắc còn lại, từ 0 đến 1000, theo số lần gieo, từ 0 đến 30. Các chấm, ghi ván chơi mô phỏng, bắt đầu ở 1000 rồi giảm, lúc đầu nhanh rồi chậm dần, tới vài con ở lần gieo thứ 30. Đường cong trơn ghi 1000 nhân năm phần sáu mũ n đi qua các chấm. Các đường chấm chấm đánh dấu còn 500 con ở gần 3,8 lần gieo, 250 ở gần 7,6 lần gieo và 125 ở gần 11,4 lần gieo.'
