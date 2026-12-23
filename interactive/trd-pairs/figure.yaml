@@ -1,0 +1,81 @@
+# S14, chapter 8, fig:trd-interactions (sec:trd-interactions). Three interactions, each with its two forces. The
+# reader sets the push P of the hand on the box, the gap d between the magnet and the nail, and the mass m of the
+# apple. In each panel the two arrows change together: the same size, opposite directions, one on each body. The
+# pull of the magnet is 0.30 N (2 cm / d)^2, made-up values; the weight of the apple is m g with g = 9.81 m/s^2.
+inputs:
+  - key: P
+    label:
+      en: "Push of the hand, <var>P</var> (N)"
+      vi: "Lực đẩy của tay, <var>P</var> (N)"
+    min: 0
+    max: 20
+    step: 1
+    start: 8
+  - key: d
+    label:
+      en: "Gap between the magnet and the nail, <var>d</var> (cm)"
+      vi: "Khoảng cách giữa nam châm và đinh, <var>d</var> (cm)"
+    min: 1.5
+    max: 5
+    step: 0.25
+    start: 2
+  - key: m
+    label:
+      en: "Mass of the apple, <var>m</var> (kg)"
+      vi: "Khối lượng quả táo, <var>m</var> (kg)"
+    min: 0.1
+    max: 0.3
+    step: 0.01
+    start: 0.15
+readout:
+  - key: Fh
+    label:
+      en: "Hand and box, each force"
+      vi: "Tay và hộp, mỗi lực"
+    unit: "N"
+    digits: 0
+  - key: Fm
+    label:
+      en: "Magnet and nail, each force"
+      vi: "Nam châm và đinh, mỗi lực"
+    unit: "N"
+    digits: 2
+  - key: Fg
+    label:
+      en: "Earth and apple, each force"
+      vi: "Trái Đất và quả táo, mỗi lực"
+    unit: "N"
+    digits: 2
+say:
+  none:
+    en: "With no push, the hand and the box do not interact, so neither force is there. A force never comes without its partner."
+    vi: "Khi không đẩy, tay và hộp không tương tác, nên không có lực nào cả. Một lực không bao giờ xuất hiện mà thiếu lực cặp của nó."
+  far:
+    en: "Far from the magnet, the nail feels a weak pull of {Fm} N. The nail pulls the magnet back with the same {Fm} N."
+    vi: "Ở xa nam châm, đinh chịu một lực hút yếu {Fm} N. Đinh cũng hút ngược lại nam châm với đúng {Fm} N."
+  near:
+    en: "Close to the magnet, the nail feels a strong pull of {Fm} N. The magnet feels the same pull, toward the nail."
+    vi: "Ở gần nam châm, đinh chịu một lực hút mạnh {Fm} N. Nam châm cũng chịu đúng lực hút đó, hướng về phía đinh."
+  base:
+    en: "In each panel the two forces have the same size and opposite directions, and each acts on its own body. Change one force, and its partner changes with it."
+    vi: "Trong mỗi hình, hai lực có cùng độ lớn và ngược hướng, và mỗi lực tác dụng lên một vật riêng. Đổi một lực thì lực cặp của nó cũng đổi theo."
+# The values, from python3: Fh = P, Fm = 0.3 (2/d)^2 and Fg = 9.81 m. The say is none when P = 0; else far when
+# d >= 4 cm, near when d = 1.5 cm, and base otherwise.
+checks:
+  # the start values
+  - in: {}
+    out: {Fh: 8, Fm: 0.3, Fg: 1.4715, say: base}
+  - in: {P: 0}
+    out: {Fh: 0, Fm: 0.3, say: none}
+  - in: {P: 20, m: 0.3}
+    out: {Fh: 20, Fg: 2.943, say: base}
+  - in: {d: 4}
+    out: {Fm: 0.075, say: far}
+  - in: {d: 5}
+    out: {Fm: 0.048, say: far}
+  - in: {d: 1.5}
+    out: {Fm: 0.5333333333333333, say: near}
+  - in: {d: 3, m: 0.1}
+    out: {Fm: 0.13333333333333333, Fg: 0.981, say: base}
+  - in: {P: 0, d: 1.5}
+    out: {Fm: 0.5333333333333333, say: none}

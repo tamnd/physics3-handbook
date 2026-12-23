@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-06-predict.py in Vietnamese.
+'glass': 'thủy tinh'
+'lamp': 'đèn'
+'eye': 'mắt'
+'faint image': 'ảnh mờ'
+'image': 'ảnh'
+'(a)~along the normal': '(a)~dọc theo pháp tuyến'
+'(b)~near grazing': '(b)~gần sát mặt'
+'Two drawings of a lamp, a thin sheet of glass seen edge-on, and an eye. (a) The eye is above the sheet and looks straight down along the normal, with the lamp just beside it. A ray from the lamp reflects off the sheet into the eye, and the eye sees a faint image of the lamp below the sheet. (b) The eye is far to the left, just above the sheet, and looks along it at 85 degrees from the dashed normal. The lamp is moved far to the right, also just above the sheet, so that its light reflects off the sheet into the eye; its image is drawn below the sheet. The rays in the two drawings are drawn alike.': 'Hai hình vẽ một chiếc đèn, một tấm thủy tinh mỏng nhìn từ cạnh, và một con mắt. (a) Mắt ở phía trên tấm và nhìn thẳng xuống dọc theo pháp tuyến, đèn ở ngay bên cạnh. Một tia sáng từ đèn phản xạ trên tấm vào mắt, và mắt thấy một ảnh mờ của đèn ở dưới tấm. (b) Mắt ở xa về bên trái, sát ngay trên tấm, và nhìn dọc theo tấm dưới góc 85 độ so với pháp tuyến nét đứt. Đèn được dời ra xa về bên phải, cũng sát ngay trên tấm, sao cho ánh sáng của nó phản xạ trên tấm vào mắt; ảnh của đèn được vẽ ở dưới tấm. Các tia sáng trong hai hình được vẽ như nhau.'

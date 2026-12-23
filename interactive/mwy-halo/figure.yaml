@@ -1,0 +1,76 @@
+# A1, chapter 10, fig:mwy-ngc3198. A dark halo for NGC 3198, as the still program figs/A1/a1-10-ngc3198.py: the 43
+# points of SPARC (lelli2016) with the gas and the stars at the mass-to-light ratio 0.5, plus a pseudo-isothermal halo,
+# v_h^2 = v_inf^2 [1 - (rc / r) atan(r / rc)]. The reader sets v_inf and the core radius rc. With no halo (the start)
+# the gas and the stars give 64.7 km/s at the last point, 44.08 kpc, against 149 km/s; v_inf = 143 km/s and
+# rc = 2.7 kpc fit best, with 19.0e10 solar masses of halo inside 44 kpc, 82 per cent of all the mass there.
+inputs:
+  - key: v
+    label:
+      en: "Halo speed, <var>v</var><sub>∞</sub>: the speed that the halo gives far out (km/s)"
+      vi: "Tốc độ của quầng, <var>v</var><sub>∞</sub>: tốc độ mà quầng tạo ra ở xa (km/s)"
+    min: 0
+    max: 200
+    step: 1
+    start: 0
+  - key: rc
+    label:
+      en: "Core, <var>r</var><sub>c</sub>: the radius inside which the density of the halo levels off (kpc)"
+      vi: "Lõi, <var>r</var><sub>c</sub>: bán kính mà bên trong đó mật độ của quầng gần như không đổi (kpc)"
+    min: 0.5
+    max: 10
+    step: 0.1
+    start: 3
+readout:
+  - key: mh
+    label:
+      en: "Mass of the halo inside the last point, 44 kpc"
+      vi: "Khối lượng của quầng bên trong điểm cuối, 44 kpc"
+    unit: "10¹⁰ M☉"
+    digits: 1
+  - key: share
+    label:
+      en: "Share of the halo in all the mass inside 44 kpc"
+      vi: "Phần của quầng trong toàn bộ khối lượng bên trong 44 kpc"
+    unit: "%"
+    digits: 0
+  - key: rms
+    label:
+      en: "Misfit, the root mean square of total minus observed"
+      vi: "Độ lệch, căn trung bình bình phương của tổng trừ quan sát"
+    unit: "km/s"
+    digits: 1
+say:
+  none:
+    en: "Without a halo the gas and the stars give only {vb_en} km/s at the last point, 44 kpc out, against 149 km/s observed: their curve falls where the points stay flat."
+    vi: "Không có quầng, khí và sao chỉ cho {vb_vi} km/s ở điểm cuối, cách tâm 44 kpc, so với 149 km/s quan sát được: đường cong của chúng đi xuống trong khi các điểm vẫn nằm ngang."
+  low:
+    en: "This halo is too light: beyond 10 kpc the total lies {gap} km/s below the points on average. Inside 44 kpc it holds {mh_en} × 10<sup>10</sup> solar masses, {share_en} per cent of all the mass."
+    vi: "Quầng này quá nhẹ: ngoài 10 kpc, đường tổng nằm dưới các điểm trung bình {gap} km/s. Bên trong 44 kpc nó chứa {mh_vi} × 10<sup>10</sup> khối lượng Mặt Trời, {share_en} phần trăm toàn bộ khối lượng."
+  fit:
+    en: "The total follows the points: beyond 10 kpc it lies within 5 km/s of them on average. Inside 44 kpc this halo holds {mh_en} × 10<sup>10</sup> solar masses, {share_en} per cent of all the mass; the gas and the stars hold only 4.3 × 10<sup>10</sup>."
+    vi: "Đường tổng bám theo các điểm: ngoài 10 kpc, trung bình nó lệch khỏi chúng không quá 5 km/s. Bên trong 44 kpc quầng này chứa {mh_vi} × 10<sup>10</sup> khối lượng Mặt Trời, {share_en} phần trăm toàn bộ khối lượng; khí và sao chỉ chứa 4,3 × 10<sup>10</sup>."
+  high:
+    en: "This halo is too heavy: beyond 10 kpc the total lies {gap} km/s above the points on average. Inside 44 kpc it holds {mh_en} × 10<sup>10</sup> solar masses, {share_en} per cent of all the mass."
+    vi: "Quầng này quá nặng: ngoài 10 kpc, đường tổng nằm trên các điểm trung bình {gap} km/s. Bên trong 44 kpc nó chứa {mh_vi} × 10<sup>10</sup> khối lượng Mặt Trời, {share_en} phần trăm toàn bộ khối lượng."
+checks:
+  # The start, no halo: the gas and the stars give 64.7 km/s at 44.08 kpc, 75 km/s below the points beyond 10 kpc
+  # (the asserts of figs/A1/a1-10-ngc3198.py), and hold 4.29e10 solar masses inside 44 kpc.
+  - in: {}
+    out: {mh: 0, mb: 4.292067532777948, share: 0, rms: 56.10018925823561, res: -74.71415656554305, gap: "75", vb_en: "64.7", vb_vi: "64,7", say: none}
+  # The best fit (the least chi^2 on a grid of v_inf and rc, 50.4 for 43 points): 19.0e10 solar masses of halo,
+  # 82 per cent of the mass.
+  - in: {v: 143, rc: 2.7}
+    out: {mh: 19.02021434227479, share: 81.58881418909475, rms: 5.432560379449757, res: -0.26591458626902853, mh_en: "19.0", mh_vi: "19,0", share_en: "82", say: fit}
+  # v_inf = 150 km/s and rc = 3 kpc: v_h^2 R / G = 2.07e11 solar masses, still a fit.
+  - in: {v: 150, rc: 3}
+    out: {mh: 20.701621165552854, share: 82.82739460916551, rms: 6.14507501904387, res: 3.9484867984649092, say: fit}
+  # Too light and too heavy.
+  - in: {v: 100}
+    out: {mh: 9.20072051802349, share: 68.1899136292813, res: -32.88001542165623, gap: "33", mh_en: "9.2", say: low}
+  - in: {v: 200}
+    out: {mh: 36.80288207209396, share: 89.55572990344022, res: 44.07070836723752, gap: "44", mh_vi: "36,8", say: high}
+  # The same v_inf with a small core rises too fast inside; with a large core too slowly.
+  - in: {v: 143, rc: 0.5}
+    out: {mh: 20.58744043973159, rms: 30.876380158493216, res: 9.104861572621154, say: high}
+  - in: {v: 143, rc: 10}
+    out: {mh: 14.550369532843677, rms: 26.12854219289121, res: -23.917289145668807, say: low}

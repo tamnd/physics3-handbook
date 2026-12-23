@@ -8,7 +8,7 @@ Hang a spring from a hook and add equal loads to it, one at a time. Each new loa
 
 A spring with no load has its natural length, and it gets longer when a load hangs from it. The extension $x$ of the spring is its new length minus its natural length. In this chapter the symbol $x$ stands for this extension, not for a position.
 
-@fig:spr-loads shows a spring of natural length \qty{10.0}{cm} with up to three loads of \qty{100}{g}. The first load stretches it by \qty{3.9}{cm}. The second load adds another \qty{3.9}{cm}, and so does the third. Equal steps of load give equal steps of extension, so the extension grows in proportion to the load.
+@fig:spr-loads shows a spring of natural length \qty{10.0}{cm} with up to three loads of \qty{100}{g}. The first load stretches it by \qty{3.9}{cm}, and the second and third each add another \qty{3.9}{cm}. Equal steps of load give equal steps of extension, so the extension grows in proportion to the load.
 
 ::: figure fig:spr-loads {fig=s14-12-loads width=1}
 One spring with no load and with one, two and three loads of \qty{100}{g}, drawn to scale next to a ruler. The dashed line marks the bottom of the spring with no load. Look at the gaps between the bottoms of the spring: they are all the same.
@@ -30,7 +30,7 @@ $$ F = k x , $$ {#eq:spr-hooke}
 
 where $F$ is the size of the force on the spring and $x$ is its extension. The number $k$ is the **spring constant** of the spring. It is the force for each metre of extension, so its unit is the newton per metre, N/m. A stiff spring has a large $k$ and needs a large force for a small extension, while a soft spring has a small $k$. The spring of @fig:spr-loads has $k = \qty{25}{N/m}$: a force of \qty{1}{N} stretches it by \qty{4}{cm}.
 
-The law also works when you press a spring. Then $x$ is how much shorter the spring gets, and the spring pushes back. In both cases the force of the spring on the body at its end points back toward the natural length. This is the push of the spring in @sec:wgt-normal, where the atoms of a table act like small, stiff springs.
+The law also works when you press a spring: then $x$ is how much shorter the spring gets, and the spring pushes back. In both cases the force of the spring on the body at its end points back toward the natural length. This is the push of the spring in @sec:wgt-normal, where the atoms of a table act like small, stiff springs.
 
 Robert Hooke found the rule about 1660. In 1676 he printed it as a puzzle of mixed letters, "ceiiinosssttuu", a common way at the time to claim an idea before publishing it. Two years later he gave the answer in Latin: "ut tensio, sic vis", "as the stretch, so the force" [@hooke1678, p. 1]. He hung a coil of wire on a nail and put weights in a pan at its lower end. If one ounce stretched the coil by one line, a twelfth of an inch, then two ounces stretched it by two lines. Hooke's word "tensio" means the stretch, not the tension of @sec:spr-tension.
 
@@ -50,7 +50,7 @@ The moving version of @fig:spr-hooke-graph lets you add loads one at a time and 
 
 ## A forcemeter
 
-A forcemeter, or spring balance, is a spring in a tube with a scale beside it, @fig:spr-forcemeter. Chapter 6 used it to measure forces (@sec:inr-force). Why does its scale have equal steps? Hooke's law gives the answer. The spring of a forcemeter for up to \qty{10}{N} has $k = \qty{100}{N/m}$, so each newton stretches it by \qty{1}{cm}. The marks for 1, 2, 3 newtons and so on are then equal steps of \qty{1}{cm} apart. A bag of \qty{0.50}{kg} pulls the pointer to \qty{4.9}{N}.
+A forcemeter, or spring balance, is a spring in a tube with a scale beside it, @fig:spr-forcemeter. Chapter 6 used it to measure forces (@sec:inr-force). Why does its scale have equal steps? Hooke's law gives the answer: the spring of a forcemeter for up to \qty{10}{N} has $k = \qty{100}{N/m}$, so each newton stretches it by \qty{1}{cm}. The marks for 1, 2, 3 newtons and so on are then equal steps of \qty{1}{cm} apart. A bag of \qty{0.50}{kg} pulls the pointer to \qty{4.9}{N}.
 
 ::: figure fig:spr-forcemeter {fig=s14-12-forcemeter width=0.9}
 (a) A forcemeter with its case cut open to show the spring, and a scale of equal steps from 0 to \qty{10}{N}. (b) The same forcemeter with a bag on its hook. Look at the pointer: the spring is longer, and the pointer has moved down the scale.
@@ -67,7 +67,7 @@ A spring hangs from a hook. With a load of \qty{0.200}{kg} it is \qty{15.0}{cm} 
 
 Inputs: $m_1 = \qty{0.200}{kg}$, $L_1 = \qty{0.150}{m}$, $m_2 = \qty{0.500}{kg}$, $L_2 = \qty{0.210}{m}$, $g = \const{g}$.
 
-Estimate: the extra \qty{0.3}{kg} weighs about \qty{3}{N} and adds \qty{6}{cm} of length. That is about \qty{0.5}{N} for each centimetre, or \qty{50}{N} for each metre.
+Estimate: the extra \qty{0.3}{kg} weighs about \qty{3}{N} and adds \qty{6}{cm} of length: about \qty{0.5}{N} for each centimetre, or \qty{50}{N} for each metre.
 
 The extra load adds the extra weight $(m_2 - m_1) g = \qty{2.943}{N}$, and the spring gets longer by $L_2 - L_1 = \qty{0.060}{m}$. By @eq:spr-hooke the extra force divided by the extra extension is $k$:
 $$ k = \frac{(m_2 - m_1) g}{L_2 - L_1} = \qty{49.05}{N/m} \approx \qty{49}{N/m} . $$

@@ -25,7 +25,7 @@ Hermann von Helmholtz giải thích âm sắc của một nốt nhạc bằng đ
 :::
 
 ::: note {for=history}
-Tấm ở @sec:sep-plate là bài toán đầu tiên mà Fourier giải bằng chuỗi trong cuốn sách của ông [@fourier1822]. Ông xét một tấm kéo dài vô tận, với đáy giữ nóng và hai cạnh dài giữ lạnh, tức dải dài của chương này. Ông tìm ra chuỗi của @eq:sep-plate và lấy tổng của nó thành hàm arctan của @exr:sep-strip-closed. Vòng nhẫn, mặt cầu và khối lập phương đến sau. Tấm ở trạng thái dừng không cần đến thời gian, và chuỗi của nó có một dạng đóng để đối chiếu.
+Tấm ở @sec:sep-plate là bài toán đầu tiên mà Fourier giải bằng chuỗi trong cuốn sách của ông [@fourier1822]. Ông xét một tấm kéo dài vô tận, với đáy giữ nóng và hai cạnh dài giữ lạnh, tức dải dài của chương này. Ông tìm ra chuỗi của @eq:sep-plate và lấy tổng của nó thành hàm arctan của @exr:sep-strip-closed. Cái vành, quả cầu và khối lập phương đến sau. Tấm ở trạng thái dừng không cần đến thời gian, và chuỗi của nó có một dạng đóng để đối chiếu.
 :::
 
 ## Đi tiếp đến đâu

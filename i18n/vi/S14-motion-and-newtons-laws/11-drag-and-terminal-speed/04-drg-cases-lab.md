@@ -1,14 +1,14 @@
 ---
 title: "Thực hành: cốc giấy rơi"
 source: content/S14-motion-and-newtons-laws/11-drag-and-terminal-speed/04-drg-cases-lab.md
-source_hash: "1ce39e70"
+source_hash: "04a029ac"
 translator: agent
 reviewed_by: ""
 ---
 
 Cốc giấy làm bánh rơi chậm và đều, miệng hướng lên, như một chiếc dù nhỏ. Lồng bốn cốc vào nhau thành một chồng: chồng cốc có trọng lượng gấp bốn, nhưng cùng hình dạng và kích thước. Theo @eq:drg-terminal, tốc độ giới hạn của nó khi đó phải gấp đôi tốc độ giới hạn của một cốc. Bài thực hành này kiểm tra nhận định đó bằng video quay bằng điện thoại, và đo thừa số cản $b$ của một cốc.
 
-Phép kiểm tra cần một đồ thị đường thẳng. Bình phương hai vế của @eq:drg-terminal, bạn được $v_t^2 = (g/b)\, m$. Nếu mọi chồng cốc có cùng $b$, đồ thị $v_t^2$ theo khối lượng $m$ của chồng cốc là đường thẳng đi qua gốc tọa độ. Độ dốc của nó là $g/b$. Độ dốc cho ta $b$.
+Phép kiểm tra cần một đồ thị đường thẳng. Bình phương hai vế của @eq:drg-terminal, bạn được $v_t^2 = (g/b)\, m$. Nếu mọi chồng cốc có cùng $b$, đồ thị $v_t^2$ theo khối lượng $m$ của chồng cốc là đường thẳng đi qua gốc tọa độ. Độ dốc của nó là $g/b$, nên độ dốc cho ta $b$.
 
 ## Bài thực hành
 

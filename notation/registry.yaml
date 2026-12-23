@@ -303,6 +303,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the angular speed of the water in a cup
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the number of shapes of a chain'
   - latex: 'q_\text{enc}'
     macro: 'q_\text{enc}'
     meaning: the charge enclosed by a closed surface
@@ -409,6 +412,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the volume of a drop
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the volume of the body of a bottle
   - latex: '\Delta V'
     macro: '\Delta V'
     meaning: the potential difference, or voltage, between two points
@@ -570,6 +576,12 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the distance from the centre of the blast'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the inner radius of a pipe or a neck
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the inner resistance of the cell'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -617,6 +629,12 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the fraction that a plate between crossed polarizers passes'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the absolute temperature of the air
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmittance, and its values for s and p light'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -730,6 +748,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the gap between two plates
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the width of a wire
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -942,6 +963,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the whole number of the lower level of a line'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the mass inside the radius $r$'
@@ -1022,6 +1046,12 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the class of an elliptical galaxy, ten times its ellipticity'
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the whole number of a level, the principal quantum number'
       # F2 chapter 10, Goodness of fit
       - scope: F2/10-goodness-of-fit
         meaning: 'the number of points of a fit'
@@ -1094,6 +1124,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the number of throws of the dice game, or the number of nuclei watched'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the number of a mode
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the slope of the line on log scales'
@@ -1259,6 +1292,12 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'a factor of a change of scale'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the wavelength
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the stretch $L/L_0$ of a band'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1488,6 +1527,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the angular momentum of the electron'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the luminosity of a star'
@@ -1589,6 +1631,12 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the thickness of the steak'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the swinging length of a string, or the length of a pipe
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the length of a band, stretched and unstretched'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1687,6 +1735,9 @@ symbols:
         meaning: the electromotive force of a source
       - scope: F3/10-matrices
         meaning: the voltage of a battery
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the electromotive force, the voltage of a cell at rest'
   - latex: '\tau'
     macro: '\tau'
     meaning: the time constant L/R of an LR circuit
@@ -2098,11 +2149,17 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the pressure behind the front'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the pressure amplitude of a sound
   - latex: 'P'
     meaning: the mean power
     concept: power
     volume: E1
     local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the period of a Cepheid'
       # A1 chapter 8, sections 04 to 06 (part B)
       - scope: A1/08-hr-diagram
         meaning: 'the period of a binary'
@@ -2359,6 +2416,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the pressure at sea level
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the pressure of the surroundings'
   - latex: 't_\text{d}'
     macro: 't_\text{d}'
     meaning: 'the drain time of a bottle'
@@ -2474,6 +2534,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the temperature of the bath'
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmittance, and its values for s and p light'
   - latex: 'T_\mathrm{a}'
     macro: 'T_\mathrm{a}'
     meaning: the temperature of the air
@@ -2795,6 +2858,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the intercept of the fit with the exponent fixed'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the cross section of a neck
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2925,6 +2991,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the energy per mole that a chemical change needs
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the Young modulus of a wire
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -2957,6 +3026,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the temperature of the steak at the start'
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the temperature of the surroundings'
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -3010,6 +3082,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the viscosity of the liquid'
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the shear modulus of rubber'
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -3036,6 +3111,10 @@ symbols:
     meaning: the logarithmic decrement
     concept: logarithmic-decrement
     volume: M2
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the trace, the spacing of the crests along the surface'
   - latex: 'x_\mathrm{f}'
     macro: 'x_\mathrm{f}'
     meaning: the half width of the dead zone of dry friction
@@ -3163,6 +3242,9 @@ symbols:
       # T1 chapter 9, Fridges and heat pumps
       - scope: T1/09-fridges-and-heat-pumps
         meaning: the coefficient of performance
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the bulk modulus of air
   - latex: 'm_\mathrm{d}'
     macro: 'm_\mathrm{d}'
     meaning: the mass of a tuned mass damper
@@ -3195,6 +3277,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the long axis of the image of an elliptical galaxy'
       # A1 chapter 9, How stars die
       - scope: A1/09-how-stars-die
         meaning: 'the radius of the orbit of a planet'
@@ -3566,6 +3651,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the short axis of the image of an elliptical galaxy'
       # F2 chapter 3, Repeated measurements
       - scope: F2/03-repeated-measurements
         meaning: a shared error of every timing
@@ -3835,6 +3923,9 @@ symbols:
     meaning: the energy of mode n
     volume: M2
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the energy of the level $n$'
       # A1 chapter 5, sections 03 and 04 (part B)
       - scope: A1/05-spectra
         meaning: the energy of the level n of hydrogen
@@ -3966,6 +4057,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the height above sea level
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the moles of electrons that go round for one mole of the reaction'
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -4078,6 +4172,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the opening of the dividers'
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the Gibbs energy, $H - TS$'
   - latex: '\bar{f}'
     macro: '\bar{f}'
     meaning: the mean of f over an interval
@@ -4401,11 +4498,20 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the radius of a drop, a bubble or a cup, or of a river bend
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the reflectance, and its values for s and p light'
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the resistance of the load'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the logarithm of the period of a Cepheid in days'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the ratio of lead-206 to lead-204 in a body'
@@ -4462,11 +4568,17 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the height above the layer, the place along a line, or $h/h_\text{J}$'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: how far the plug is pushed in
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
     volume: F3
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the fine-structure constant'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the fine-structure constant'
@@ -4658,6 +4770,12 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the profile of the speed'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the frequency
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the tension of a rubber band'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -4732,6 +4850,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the period of a planet about the Sun
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmittance, and its values for s and p light'
   - latex: 'RC'
     macro: 'RC'
     meaning: the time constant of a circuit
@@ -4826,6 +4947,10 @@ symbols:
     macro: 't_\mathrm{p}'
     meaning: the push time of a jump
     volume: B1
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmission coefficients of the field for s and p light'
   - latex: 't_\mathrm{off}'
     macro: 't_\mathrm{off}'
     meaning: the moment of take-off
@@ -4895,6 +5020,10 @@ symbols:
   - latex: 't_\mathrm{s}'
     meaning: 'the counting time with the source'
     volume: F2
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmission coefficients of the field for s and p light'
   - latex: 'N_\mathrm{b}'
     meaning: 'the count of the background'
     volume: F2
@@ -5085,6 +5214,10 @@ symbols:
     macro: 'L_0'
     meaning: the rest length of the leg
     volume: B1
+    local:
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the length of a band, stretched and unstretched'
   - latex: 's_\mathrm{e}'
     macro: 's_\mathrm{e}'
     meaning: the sag of the leg under the weight
@@ -5357,6 +5490,10 @@ symbols:
     macro: 'g(\nu)'
     meaning: the density of modes, per unit volume and unit frequency
     volume: Q1
+    local:
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the Legendre transform of a function $f(x)$, with the slope $m$'
   - latex: 'u_\nu'
     macro: 'u_\nu'
     meaning: the energy of radiation per unit volume and unit frequency
@@ -5409,6 +5546,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the magnetic field'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the stiffness number of a string
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
@@ -5442,6 +5582,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the function of the similarity variable'
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the Helmholtz energy, $U - TS$'
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -5559,6 +5702,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the series resistance of the model LED
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the reflectance, and its values for s and p light'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the count rate of the salt with the background'
@@ -5735,11 +5881,20 @@ symbols:
     macro: 'u_L'
     meaning: 'the standard uncertainty of the distance $L$'
     volume: Q1
+  # A1 chapter 11, sections 01 to 03 (part A)
+  - latex: '\bar\rho'
+    macro: '\bar\rho'
+    meaning: 'the mean density of a star'
+    volume: A1
   # Q1 Modern Physics, chapter 6
   - latex: 'E(r)'
     macro: 'E(r)'
     meaning: 'the field of a uniform ball of charge at the distance $r$'
     volume: Q1
+    local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the reddening $E(B-V)$ of a star by dust, the rise of its colour index $B - V$'
   - latex: 'F_\perp'
     macro: 'F_\perp'
     meaning: 'the force across the line of the particle'
@@ -5807,6 +5962,10 @@ symbols:
     macro: 'A_0'
     meaning: 'the activity per gram of living carbon'
     volume: Q1
+    local:
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the cross-section of the unstretched band'
   - latex: '\lambda_{\mathrm{e}}'
     macro: '\lambda_{\mathrm{e}}'
     meaning: 'the decay constant of the branch of potassium-40 to argon-40'
@@ -5846,6 +6005,82 @@ symbols:
   - latex: '\tau_\mathrm{d}'
     macro: '\tau_\mathrm{d}'
     meaning: 'the dead time of a counter'
+    volume: Q1
+  # Q1 Modern Physics, chapter 8
+  - latex: 'n_\mathrm{air}'
+    macro: 'n_\mathrm{air}'
+    meaning: 'the refractive index of air'
+    volume: Q1
+  - latex: '\lambda_\mathrm{vac}'
+    macro: '\lambda_\mathrm{vac}'
+    meaning: 'the wavelength in vacuum'
+    volume: Q1
+  - latex: '\tilde{\nu}'
+    macro: '\tilde{\nu}'
+    meaning: 'the wave number, $1/\lambda_\mathrm{vac}$'
+    volume: Q1
+  - latex: 'R_\mathrm{H}'
+    macro: 'R_\mathrm{H}'
+    meaning: 'the Rydberg constant of hydrogen, from the lines'
+    volume: Q1
+  - latex: 'T_n'
+    macro: 'T_n'
+    meaning: 'the term of the level $n$, a wave number'
+    volume: Q1
+  - latex: 'r_n'
+    macro: 'r_n'
+    meaning: 'the radius of the orbit $n$'
+    volume: Q1
+  - latex: 'v_n'
+    macro: 'v_n'
+    meaning: 'the speed on the orbit $n$'
+    volume: Q1
+  - latex: 'E_i'
+    macro: 'E_i'
+    meaning: 'the energy of the first state of a jump'
+    volume: Q1
+  - latex: 'E_f'
+    macro: 'E_f'
+    meaning: 'the energy of the last state of a jump'
+    volume: Q1
+  - latex: 'n_i'
+    macro: 'n_i'
+    meaning: 'the whole number of the first level of a jump'
+    volume: Q1
+  - latex: 'n_f'
+    macro: 'n_f'
+    meaning: 'the whole number of the last level of a jump'
+    volume: Q1
+  - latex: 'f_n'
+    macro: 'f_n'
+    meaning: 'the orbit frequency of the orbit $n$'
+    volume: Q1
+    local:
+      - scope: B1
+        meaning: the frequency of mode $n$ of a string or a pipe
+  - latex: 'L_\mathrm{eff}'
+    macro: 'L_\mathrm{eff}'
+    meaning: the sounding length of a pipe, or of the plug in a neck
+    volume: B1
+  - latex: 'L_\mathrm{n}'
+    macro: 'L_\mathrm{n}'
+    meaning: the length of the neck of a bottle
+    volume: B1
+  - latex: 'R_\infty'
+    macro: 'R_\infty'
+    meaning: 'the Rydberg constant'
+    concept: rydberg-constant
+    volume: Q1
+  - latex: 'r_\mathrm{p}'
+    macro: 'r_\mathrm{p}'
+    meaning: 'the radius of the charge of the proton'
+    volume: Q1
+    local:
+      - scope: E3
+        meaning: the reflection coefficient of the field for p light
+  - latex: '\nu_\mathrm{1S\text{-}2S}'
+    macro: '\nu_\mathrm{1S\text{-}2S}'
+    meaning: 'the frequency of the 1S-2S line'
     volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
@@ -6751,11 +6986,19 @@ symbols:
     macro: 'f_1'
     meaning: 'the rate of the wheel at the first dark'
     volume: E3
+    local:
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the fundamental frequency, the lowest frequency of a string or a pipe
   # E3 Optics, chapter 1, part 2
   - latex: '\lambda_n'
     macro: '\lambda_n'
     meaning: 'the wavelength of light in a material'
     volume: E3
+    local:
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the wavelength of mode $n$
   - latex: 'L_\mathrm{opt}'
     macro: 'L_\mathrm{opt}'
     meaning: 'the optical path length'
@@ -6819,18 +7062,34 @@ symbols:
     macro: 'n_1'
     meaning: 'the index on the side of the incident ray'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the indices of the first and the second material'
   - latex: 'n_2'
     macro: 'n_2'
     meaning: 'the index on the side of the refracted ray'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the indices of the first and the second material'
   - latex: '\theta_1'
     macro: '\theta_1'
     meaning: 'the angle of the incident ray from the normal'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the angles of incidence and of refraction'
   - latex: '\theta_2'
     macro: '\theta_2'
     meaning: 'the angle of the refracted ray from the normal'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the angles of incidence and of refraction'
   - latex: 'v_1'
     macro: 'v_1'
     meaning: 'the speed of light on the side of the incident ray'
@@ -7076,6 +7335,10 @@ symbols:
     meaning: the temperature of the hot reservoir
     concept: heat-reservoir
     volume: T1
+    local:
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the temperature of the hot body of an engine'
   - latex: 'Q_\mathrm{h}'
     macro: 'Q_\mathrm{h}'
     meaning: the heat from the hot reservoir in one cycle
@@ -7346,6 +7609,22 @@ symbols:
   - latex: 'C_\mathrm{fl}'
     macro: 'C_\mathrm{fl}'
     meaning: the heat capacity of the flask in the lab
+    volume: T1
+  - latex: 'W_\mathrm{max}'
+    macro: 'W_\mathrm{max}'
+    meaning: 'the most work that a system can give in a room at $T_0$'
+    volume: T1
+  - latex: 'W_\mathrm{use}'
+    macro: 'W_\mathrm{use}'
+    meaning: 'the useful work, without the work that pushes the air away'
+    volume: T1
+  - latex: 'W_\mathrm{av}'
+    macro: 'W_\mathrm{av}'
+    meaning: 'the available work'
+    volume: T1
+  - latex: 'F_\mathrm{c}'
+    macro: 'F_\mathrm{c}'
+    meaning: 'the Faraday constant, the charge of one mole of electrons'
     volume: T1
   - latex: 'Q_i'
     macro: 'Q_i'
@@ -7636,3 +7915,59 @@ symbols:
     macro: '\mathsf{W}(\Gamma)'
     meaning: 'the Jones matrix of a plate with its fast axis along $x$'
     volume: E3
+  # E3 chapter 6, The Fresnel equations
+  - latex: 'E_\parallel'
+    macro: 'E_\parallel'
+    meaning: 'the part of the electric field along the surface'
+    volume: E3
+  - latex: 'H_\parallel'
+    macro: 'H_\parallel'
+    meaning: 'the part of the magnetic field along the surface'
+    volume: E3
+  - latex: 'E_\mathrm{I}'
+    macro: 'E_\mathrm{I}'
+    meaning: 'the amplitude of the incident field'
+    volume: E3
+  - latex: 'E_\mathrm{R}'
+    macro: 'E_\mathrm{R}'
+    meaning: 'the amplitude of the reflected field'
+    volume: E3
+  - latex: 'E_\mathrm{T}'
+    macro: 'E_\mathrm{T}'
+    meaning: 'the amplitude of the transmitted field'
+    volume: E3
+  - latex: 'r_\mathrm{s}'
+    macro: 'r_\mathrm{s}'
+    meaning: 'the reflection coefficient of the field for s light'
+    volume: E3
+  - latex: "r'"
+    macro: "r'"
+    meaning: 'the reflection coefficient for light that goes the other way'
+    volume: E3
+  - latex: "t'"
+    macro: "t'"
+    meaning: 'the transmission coefficient for light that goes the other way'
+    volume: E3
+  - latex: 'R_\mathrm{p}'
+    macro: 'R_\mathrm{p}'
+    meaning: 'the reflectance for p light'
+    volume: E3
+  # T1 Thermal Physics, chapter 11
+  - latex: '(\partial x/\partial y)_z'
+    macro: '(\partial x/\partial y)_z'
+    meaning: 'the slope of $x$ along $y$ with $z$ held'
+    volume: T1
+  - latex: '\alpha_V'
+    macro: '\alpha_V'
+    meaning: 'the volume expansivity'
+    concept: volume-expansivity
+    volume: T1
+  - latex: '\kappa_T'
+    macro: '\kappa_T'
+    meaning: 'the isothermal compressibility'
+    concept: isothermal-compressibility
+    volume: T1
+  - latex: 'C_L'
+    macro: 'C_L'
+    meaning: 'the heat capacity of a band at a fixed length'
+    volume: T1

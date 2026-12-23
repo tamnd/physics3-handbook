@@ -1,24 +1,24 @@
 ---
 title: Ghi chú
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/notes.md
-source_hash: "38128e76"
+source_hash: "a1199be2"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Vào khoảng năm 1608, Galileo cho một quả bóng lăn xuống một cái máng và rời khỏi một cái bàn, và ghi năm độ cao xuất phát cùng các khoảng cách chạm sàn lên tờ 116v trong các ghi chép của ông về chuyển động. Stillman Drake đã công bố và đọc tờ ghi chép này năm 1973 [@drake1973]. Ông coi đó là phép kiểm tra của Galileo rằng một quả bóng giữ nguyên tốc độ theo phương ngang trong khi nó rơi. Naylor đọc lại các tờ ghi chép về vật bị ném, làm lại các thí nghiệm và lần theo con đường Galileo đi tới quỹ đạo parabol [@naylor1976].
+Vào khoảng năm 1608, Galileo cho một quả bóng lăn xuống một cái máng và rời khỏi mặt bàn. Ông ghi năm độ cao xuất phát cùng các khoảng cách chạm sàn lên tờ 116v trong các ghi chép của ông về chuyển động. Stillman Drake đã công bố và đọc tờ ghi chép này năm 1973 [@drake1973]. Ông coi đó là phép kiểm tra của Galileo rằng một quả bóng giữ nguyên tốc độ theo phương ngang trong khi nó rơi. Naylor đọc lại các tờ ghi chép về vật bị ném, làm lại các thí nghiệm và lần theo con đường Galileo đi tới quỹ đạo parabol [@naylor1976].
 
-Galileo công bố kết quả năm 1638, trong Ngày thứ Tư của cuốn *Hai khoa học mới*. Ngày thứ Tư mở đầu bằng một chuyển động trên một mặt phẳng nằm ngang không có vật cản, chuyển động này tiếp diễn với tốc độ không đổi, và thêm sự rơi vào nó [@galilei1914, pp. 244-245]. Sau đó, cũng trong ngày này, ông tìm tốc độ của chuyển động kết hợp từ hai tốc độ vuông góc với nhau, bằng định lí Pythagoras [@galilei1914, p. 257]. Đây là quy tắc của @sec:tdm-pythagoras, hơn hai thế kỉ trước khi có từ vectơ.
+Galileo công bố kết quả năm 1638, trong Ngày thứ Tư của cuốn *Hai khoa học mới*. Ngày thứ Tư mở đầu bằng một chuyển động với tốc độ không đổi trên một mặt phẳng nằm ngang không có vật cản, rồi thêm sự rơi vào đó [@galilei1914, pp. 244-245]. Sau đó, cũng trong ngày này, ông tìm tốc độ của chuyển động kết hợp từ hai tốc độ vuông góc với nhau, bằng định lí Pythagoras [@galilei1914, p. 257]. Đây là quy tắc của @sec:tdm-pythagoras, hơn hai thế kỉ trước khi có từ vectơ.
 
-Newton phát biểu quy tắc hình bình hành như hệ quả thứ nhất của các định luật chuyển động của ông. Một vật chịu tác dụng đồng thời của hai lực chuyển động dọc theo đường chéo của một hình bình hành trong thời gian mà mỗi lực riêng rẽ sẽ làm nó chuyển động dọc theo một cạnh [@newton1999, Corollary 1]. Đây là tổng nối đầu với đuôi của @sec:tdm-vectors. Các chữ in đậm và cái tên vectơ xuất hiện muộn hơn. Josiah Willard Gibbs và Oliver Heaviside đã xây dựng giải tích vectơ ngày nay vào những năm 1880, từ những công trình cũ hơn về quaternion [@crowe1967].
+Newton phát biểu quy tắc hình bình hành như hệ quả thứ nhất của các định luật chuyển động của ông. Một vật chịu tác dụng đồng thời của hai lực chuyển động dọc theo đường chéo của một hình bình hành. Nó đi hết đường chéo trong đúng thời gian mà mỗi lực riêng rẽ sẽ đưa nó đi hết một cạnh [@newton1999, Corollary 1]. Đây là tổng nối đầu với đuôi của @sec:tdm-vectors. Các chữ in đậm và cái tên vectơ xuất hiện muộn hơn. Josiah Willard Gibbs và Oliver Heaviside đã xây dựng giải tích vectơ ngày nay vào những năm 1880, từ những công trình cũ hơn về quaternion [@crowe1967].
 
 Ống cong của @mis:tdm-curved-tube đến từ một nghiên cứu về các ý của sinh viên. Nhiều sinh viên đã vẽ một quỹ đạo cong cho quả bóng sau khi nó ra khỏi ống [@mccloskey1980].
 
 ## Ứng dụng ngày nay
 
-Một máy bay hạ cánh trong gió ngang hướng mũi của nó hơi chếch vào gió, như ở @ex:tdm-plane, để quỹ đạo của nó so với mặt đất vẫn nằm trên đường thẳng của đường băng. Một chiếc phà trên một con sông chảy xiết hướng mũi ngược lên phía thượng nguồn để tới bến ở thẳng phía bên kia.
+Máy bay hạ cánh trong gió ngang hướng mũi hơi chếch vào gió, như ở @ex:tdm-plane. Nhờ vậy quỹ đạo so với mặt đất vẫn nằm trên đường thẳng của đường băng. Một chiếc phà trên một con sông chảy xiết hướng mũi ngược lên phía thượng nguồn để tới bến ở thẳng phía bên kia.
 
 Một ứng dụng chạy bộ cộng độ lớn của nhiều độ dịch chuyển nhỏ để tìm độ dài của đường đi. "Khoảng cách theo đường thẳng" mà nó cũng hiện ra là độ lớn của một độ dịch chuyển duy nhất, từ điểm đầu tới điểm cuối.
 

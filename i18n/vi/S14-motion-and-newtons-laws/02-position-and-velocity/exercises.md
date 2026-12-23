@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/S14-motion-and-newtons-laws/02-position-and-velocity/exercises.md
-source_hash: "ec8d2578"
+source_hash: "1bf1295b"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy cho mỗi đáp số kèm đơn vị, kèm dấu khi đại lượng có dấu, và với số chữ số có nghĩa mà dữ liệu cho phép. Hãy lấy chiều dương mà bài cho, hoặc nói rõ chiều mà bạn chọn. Bài tập mức 1 dùng một ý của chương, bài tập mức 2 nối hai ý trở lên, và bài tập mức 3 yêu cầu bạn lập kế hoạch hoặc đánh giá.
+Hãy cho mỗi đáp số kèm đơn vị, kèm dấu khi đại lượng có dấu, và với số chữ số có nghĩa mà dữ liệu cho phép. Hãy lấy chiều dương mà bài cho, hoặc nói rõ chiều mà bạn chọn. Bài tập mức 1 dùng một ý của chương, còn bài tập mức 2 nối hai ý trở lên. Bài tập mức 3 yêu cầu bạn lập kế hoạch hoặc đánh giá.
 
 ## Vị trí và độ dịch chuyển
 
@@ -29,11 +29,11 @@ Một vận động viên bơi hai chiều dài của một bể bơi \qty{50}{m
 ## Vận tốc trung bình
 
 ::: exercise exr:vel-graph-read (Một người đi xe đạp trên đồ thị) {level=1 kind=data}
-@fig:vel-exr-graph-read là đồ thị vị trí - thời gian của một người đi xe đạp trên một con đường thẳng. (a) Cho biết vị trí lúc $t = 0$ và lúc $t = \qty{10}{s}$. (b) Tìm độ dịch chuyển và quãng đường đi được từ 0 đến \qty{10}{s}. (c) Tìm vận tốc trung bình từ 0 đến \qty{10}{s}. (d) Trong phần nào của chuyến đi người đi xe đạp đứng yên?
+@fig:vel-exr-graph-read là đồ thị vị trí theo thời gian của một người đi xe đạp trên một con đường thẳng. (a) Cho biết vị trí lúc $t = 0$ và lúc $t = \qty{10}{s}$. (b) Tìm độ dịch chuyển và quãng đường đi được từ 0 đến \qty{10}{s}. (c) Tìm vận tốc trung bình từ 0 đến \qty{10}{s}. (d) Trong phần nào của chuyến đi người đi xe đạp đứng yên?
 :::
 
 ::: figure fig:vel-exr-graph-read {fig=s14-02-exr-graph-read width=0.9}
-Đồ thị vị trí - thời gian của một người đi xe đạp trên một con đường thẳng, gồm ba đoạn thẳng (@exr:vel-graph-read).
+Đồ thị vị trí theo thời gian của một người đi xe đạp trên một con đường thẳng, gồm ba đoạn thẳng (@exr:vel-graph-read).
 :::
 
 ::: exercise exr:vel-kmh (Một đoàn tàu) {level=1 kind=computation}
@@ -45,15 +45,15 @@ Một học sinh đi bộ \qty{600}{m} về phía đông dọc theo một con ph
 :::
 
 ::: exercise exr:vel-gay (Gay ở Berlin) {level=2 kind=data}
-Trong cùng cuộc đua với Bolt, Tyson Gay đến các mốc 60 m, 80 m, 90 m và 100 m lúc \qty{6.36}{s}, \qty{8.02}{s}, \qty{8.86}{s} và \qty{9.71}{s} sau tiếng súng [@graubner2011]. (a) Tìm vận tốc trung bình của anh ấy từ 0 đến 100 m và từ 60 m đến 80 m. (b) Bolt về đích lúc \qty{9.58}{s}. Giả sử rằng Gay chạy 10 m cuối với vận tốc không đổi, hãy tìm vị trí của anh ấy lúc đó. Anh ấy kém Bolt bao xa?
+Tyson Gay chạy trong cùng cuộc đua với Bolt. Anh ấy đến các mốc 60 m, 80 m, 90 m và 100 m lúc \qty{6.36}{s}, \qty{8.02}{s}, \qty{8.86}{s} và \qty{9.71}{s} sau tiếng súng [@graubner2011]. (a) Tìm vận tốc trung bình của anh ấy từ 0 đến 100 m và từ 60 m đến 80 m. (b) Bolt về đích lúc \qty{9.58}{s}. Giả sử rằng Gay chạy 10 m cuối với vận tốc không đổi, hãy tìm vị trí của anh ấy lúc đó. Anh ấy kém Bolt bao xa?
 :::
 
 ::: exercise exr:vel-chords (Hai dây cung) {level=2 kind=data}
-@fig:vel-exr-chord là đồ thị vị trí - thời gian của một quả bóng lăn lên một con dốc và chậm dần (một chuyển động giả định). (a) Đọc các vị trí lúc 0, 2 và 4 s. (b) Tìm vận tốc trung bình từ 0 đến 2 s và từ 2 đến 4 s. (c) Tìm vận tốc trung bình từ 0 đến 4 s, và so sánh nó với hai đáp số của (b). (d) Các dây cung cho thấy quả bóng chậm dần như thế nào?
+@fig:vel-exr-chord là đồ thị vị trí theo thời gian của một quả bóng lăn lên một con dốc và chậm dần (một chuyển động giả định). (a) Đọc các vị trí lúc 0, 2 và 4 s. (b) Tìm vận tốc trung bình từ 0 đến 2 s và từ 2 đến 4 s. (c) Tìm vận tốc trung bình từ 0 đến 4 s, và so sánh nó với hai đáp số của (b). (d) Các dây cung cho thấy quả bóng chậm dần như thế nào?
 :::
 
 ::: figure fig:vel-exr-chord {fig=s14-02-exr-chord width=0.9}
-Đồ thị vị trí - thời gian của một quả bóng lăn lên một con dốc và chậm dần, với ba điểm được đánh dấu (@exr:vel-chords).
+Đồ thị vị trí theo thời gian của một quả bóng lăn lên một con dốc và chậm dần, với ba điểm được đánh dấu (@exr:vel-chords).
 :::
 
 ::: exercise exr:vel-two-legs (Nửa nhanh, nửa chậm) {level=3 kind=computation}
@@ -63,37 +63,37 @@ Một xe buýt chạy \qty{10}{km} dọc theo một con đường thẳng với 
 ## Vận tốc tại một thời điểm
 
 ::: exercise exr:vel-read-slope (Ba đường thẳng) {level=1 kind=data}
-@fig:vel-exr-three-lines cho thấy các đồ thị vị trí - thời gian của ba vật A, B và C trên cùng một đường thẳng. (a) Tìm vận tốc của mỗi vật. (b) Vật nào chuyển động nhanh nhất, và tốc độ của nó là bao nhiêu? (c) Lúc \qty{8}{s} các đường của A và C cắt nhau. A và C có cùng vận tốc ở thời điểm đó không?
+@fig:vel-exr-three-lines cho thấy các đồ thị vị trí theo thời gian của ba vật A, B và C trên cùng một đường thẳng. (a) Tìm vận tốc của mỗi vật. (b) Vật nào chuyển động nhanh nhất, và tốc độ của nó là bao nhiêu? (c) Lúc \qty{8}{s} các đường của A và C cắt nhau. A và C có cùng vận tốc ở thời điểm đó không?
 :::
 
 ::: figure fig:vel-exr-three-lines {fig=s14-02-exr-three-lines width=0.9}
-Các đồ thị vị trí - thời gian của ba vật A, B và C trên cùng một đường thẳng, mỗi đồ thị là một đường thẳng (@exr:vel-read-slope).
+Các đồ thị vị trí theo thời gian của ba vật A, B và C trên cùng một đường thẳng, mỗi đồ thị là một đường thẳng (@exr:vel-read-slope).
 :::
 
 ::: exercise exr:vel-tangent (Một tiếp tuyến của đường cong) {level=2 kind=data}
-@fig:vel-exr-tangent cho thấy đồ thị vị trí - thời gian của một xe đẩy nhanh dần, với tiếp tuyến tại \qty{5}{s} được vẽ nét đứt. (a) Dùng hai điểm cách xa nhau trên tiếp tuyến để tìm vận tốc tức thời lúc \qty{5}{s}. (b) Tìm vận tốc trung bình từ 0 đến \qty{5}{s}. (c) Xe đẩy ở \qty{20}{m} lúc \qty{10}{s}. Tìm vận tốc trung bình từ 0 đến \qty{10}{s}, và thời điểm mà vận tốc tức thời có giá trị này.
+@fig:vel-exr-tangent cho thấy đồ thị vị trí theo thời gian của một xe đẩy nhanh dần, với tiếp tuyến tại \qty{5}{s} được vẽ nét đứt. (a) Dùng hai điểm cách xa nhau trên tiếp tuyến để tìm vận tốc tức thời lúc \qty{5}{s}. (b) Tìm vận tốc trung bình từ 0 đến \qty{5}{s}. (c) Xe đẩy ở \qty{20}{m} lúc \qty{10}{s}. Tìm vận tốc trung bình từ 0 đến \qty{10}{s}, và thời điểm mà vận tốc tức thời có giá trị này.
 :::
 
 ::: figure fig:vel-exr-tangent {fig=s14-02-exr-tangent width=0.9}
-Đồ thị vị trí - thời gian của một xe đẩy nhanh dần, với một điểm tại \qty{5}{s} và tiếp tuyến ở đó được vẽ nét đứt (@exr:vel-tangent).
+Đồ thị vị trí theo thời gian của một xe đẩy nhanh dần, với một điểm tại \qty{5}{s} và tiếp tuyến ở đó được vẽ nét đứt (@exr:vel-tangent).
 :::
 
 ::: exercise exr:vel-story (Một xe buýt trên đường thẳng) {level=2 kind=context}
-Một xe buýt trên một con đường thẳng xuất phát từ một trạm dừng và chạy với \qty{10}{m/s} trong \qty{60}{s}. Nó chờ ở một đèn giao thông trong \qty{30}{s}, rồi chạy tiếp theo cùng chiều với \qty{15}{m/s} trong \qty{40}{s}. (a) Tìm vị trí của xe buýt ở cuối mỗi phần, với gốc tọa độ ở trạm dừng đầu tiên. (b) Phác họa đồ thị vị trí - thời gian, và ghi vận tốc trên mỗi phần. (c) Tìm vận tốc trung bình của cả chuyến đi. Tại sao nó nhỏ hơn cả hai vận tốc lúc xe chạy?
+Một xe buýt trên một con đường thẳng xuất phát từ một trạm dừng và chạy với \qty{10}{m/s} trong \qty{60}{s}. Nó chờ ở một đèn giao thông trong \qty{30}{s}, rồi chạy tiếp theo cùng chiều với \qty{15}{m/s} trong \qty{40}{s}. (a) Tìm vị trí của xe buýt ở cuối mỗi phần, với gốc tọa độ ở trạm dừng đầu tiên. (b) Phác họa đồ thị vị trí theo thời gian, và ghi vận tốc trên mỗi phần. (c) Tìm vận tốc trung bình của cả chuyến đi. Tại sao nó nhỏ hơn cả hai vận tốc lúc xe chạy?
 :::
 
 ## Vận tốc so với cái gì?
 
 ::: exercise exr:vel-walkway (Một băng chuyền đi bộ) {level=1 kind=computation}
-Một băng chuyền đi bộ ở sân bay dài \qty{60}{m} và chuyển động với \qty{0.8}{m/s} so với sàn. Một hành khách đi bộ với \qty{1.2}{m/s} so với mặt dưới chân mình. Hành khách cần bao lâu để đi \qty{60}{m} khi (a) đứng yên trên băng chuyền, (b) đi bộ trên sàn bên cạnh nó, và (c) đi bộ về phía trước trên băng chuyền?
+Một băng chuyền đi bộ ở sân bay dài \qty{60}{m} và chuyển động với \qty{0.8}{m/s} so với sàn. Một hành khách đi bộ với \qty{1.2}{m/s} so với mặt dưới chân mình. Hành khách cần bao lâu để đi \qty{60}{m}? Hãy tìm thời gian khi (a) đứng yên trên băng chuyền, (b) đi bộ trên sàn bên cạnh nó, và (c) đi bộ về phía trước trên băng chuyền?
 :::
 
 ::: exercise exr:vel-crossing (Hai đường thẳng cắt nhau) {level=2 kind=data}
-@fig:vel-exr-crossing cho thấy các đồ thị vị trí - thời gian của hai người chạy P và Q trên cùng một con đường thẳng. (a) Họ gặp nhau khi nào và ở đâu? (b) Tìm vận tốc của mỗi người chạy. (c) Mỗi người chạy ở đâu lúc \qty{8}{s}? (d) Dùng tốc độ tiến lại gần và khoảng cách lúc $t = 0$ để kiểm tra đáp số của (a).
+@fig:vel-exr-crossing cho thấy các đồ thị vị trí theo thời gian của hai người chạy P và Q trên cùng một con đường thẳng. (a) Họ gặp nhau khi nào và ở đâu? (b) Tìm vận tốc của mỗi người chạy. (c) Mỗi người chạy ở đâu lúc \qty{8}{s}? (d) Dùng tốc độ tiến lại gần và khoảng cách lúc $t = 0$ để kiểm tra đáp số của (a).
 :::
 
 ::: figure fig:vel-exr-crossing {fig=s14-02-exr-crossing width=0.9}
-Các đồ thị vị trí - thời gian của hai người chạy P và Q trên cùng một con đường thẳng, là hai đường thẳng cắt nhau (@exr:vel-crossing).
+Các đồ thị vị trí theo thời gian của hai người chạy P và Q trên cùng một con đường thẳng, là hai đường thẳng cắt nhau (@exr:vel-crossing).
 :::
 
 ::: exercise exr:vel-meet-late (Xuất phát muộn) {level=3 kind=computation}
@@ -115,5 +115,5 @@ Vị trí của ô tô đồ chơi theo thời gian trong lần chạy thứ hai
 :::
 
 ::: exercise exr:vel-lab-scale (Thước đặt sai chỗ) {level=3 kind=data}
-Trong bài thực hành của @sec:vel-tracker-lab, một học sinh đặt thước hiệu chuẩn cách điện thoại \qty{1.5}{m}, nhưng ô tô chạy dọc theo một đường cách điện thoại \qty{2.0}{m}. Một vật ở xa camera gấp đôi trông dài bằng một nửa trong video. (a) Tracker cho các vị trí quá lớn hay quá nhỏ, và theo hệ số bao nhiêu? (b) Vận tốc thật của ô tô là \qty{0.36}{m/s}. Học sinh tìm được vận tốc bao nhiêu? (c) Học sinh nên đặt thước như thế nào?
+Trong bài thực hành của @sec:vel-tracker-lab, một học sinh đặt thước hiệu chuẩn cách điện thoại \qty{1.5}{m}. Ô tô lại chạy dọc theo một đường cách điện thoại \qty{2.0}{m}. Một vật ở xa camera gấp đôi trông dài bằng một nửa trong video. (a) Tracker cho các vị trí quá lớn hay quá nhỏ, và theo hệ số bao nhiêu? (b) Vận tốc thật của ô tô là \qty{0.36}{m/s}. Học sinh tìm được vận tốc bao nhiêu? (c) Học sinh nên đặt thước như thế nào?
 :::

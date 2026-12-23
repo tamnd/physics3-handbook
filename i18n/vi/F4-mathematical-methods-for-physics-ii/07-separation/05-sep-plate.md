@@ -1,7 +1,7 @@
 ---
 title: Một tấm có một cạnh nóng
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/05-sep-plate.md
-source_hash: "cde58972"
+source_hash: "97f3c210"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,9 +49,9 @@ $$ u = \frac{4u_0}{\pi}\Bigl(\frac{1}{2\cosh(\pi/2)} - \frac{1}{6\cosh(3\pi/2)} 
 Tâm ở \qty{32.500}{°C}, đúng như phép xoay cho thấy, còn riêng mode đầu cho \qty{32.686}{°C}. Ở $y = \qty{5}{cm}$ không có đối xứng nào giúp được. Chuỗi cho $u = \qty{27.026}{K}$, nên điểm ấy ở \qty{47.026}{°C}. Riêng mode đầu cho \qty{48.819}{°C}, ấm quá gần \qty{2}{K}, vì gần cạnh nóng như thế các mode cao chưa tắt hết.
 :::
 
-Đường giữa trả lời câu hỏi thứ hai. Trong một dải dài rộng \qty{20}{cm}, mode đầu cho $u \approx (4u_0/\pi)\,e^{-\pi y/a}$ trên đường giữa, kể từ khoảng một phần tư bề rộng vào trong. Ở độ sâu bằng một bề rộng, giá trị ấy là \qty{2.75}{K}, nên tấm chỉ còn cách nhiệt độ phòng không tới \qty{3}{K}. Điểm \qty{30}{°C} của đường giữa nằm sâu \qty{11.78}{cm} theo mode đầu, và \qty{11.73}{cm} theo cả chuỗi. Trong tấm vuông, nó nằm ở \qty{11.30}{cm}, nên ở đó cạnh xa hầu như không đáng kể. Ống chỉ sưởi ấm một dải sâu chừng nửa bề rộng, dù tấm dài bao nhiêu.
+Đường giữa trả lời câu hỏi thứ hai. Trong một dải dài rộng \qty{20}{cm}, mode đầu cho $u \approx (4u_0/\pi)\,e^{-\pi y/a}$ trên đường giữa, kể từ khoảng một phần tư bề rộng vào trong. Ở độ sâu bằng một bề rộng, giá trị ấy là \qty{2.75}{K}, nên tấm chỉ còn cách nhiệt độ các cạnh lạnh không tới \qty{3}{K}. Điểm \qty{30}{°C} của đường giữa nằm sâu \qty{11.78}{cm} theo mode đầu, và \qty{11.73}{cm} theo cả chuỗi. Trong tấm vuông, nó nằm ở \qty{11.30}{cm}, nên ở đó cạnh xa hầu như không đáng kể. Ống chỉ sưởi ấm một dải sâu chừng nửa bề rộng, dù tấm dài đến đâu.
 
-Vì thế các cánh của bộ tản nhiệt thường ngắn và sát nhau. Một cánh rộng $a$ chỉ dùng chừng $a/\pi$ chiều sâu, và phần kim loại bên ngoài mang đi ít nhiệt. Cũng độ sâu $a/(n\pi)$ ấy cho biết một hoa văn trên biên lan vào khoảng không bên cạnh bao xa. Một thế biến thiên dọc một mặt với chu kì $\lambda$ sẽ tắt dần trong khoảng $\lambda/(2\pi)$ tính từ mặt ấy.
+Độ sâu $a/\pi$ chỉ phụ thuộc bề rộng. Nó không phụ thuộc kim loại hay nhiệt độ của cạnh nóng, nên một tấm đồng cũng cho đúng các đường đẳng nhiệt ấy. Cũng độ sâu $a/(n\pi)$ ấy cho biết một hoa văn trên biên lan vào khoảng không bên cạnh bao xa. Một thế biến thiên dọc một mặt với chu kì $\lambda$ sẽ tắt dần trong khoảng $\lambda/(2\pi)$ tính từ mặt ấy.
 
 Phép tách biến dùng được ở đây vì tấm là hình chữ nhật, mỗi cạnh nằm trên một đường $x$ hoặc $y$ không đổi, và chỉ một cạnh nóng. Với hai cạnh nóng, giải cho từng cạnh rồi cộng các đáp số, như các phép xoay của phần ước lượng. Trên một đĩa, cũng các bước ấy chạy trong toạ độ cực, và Chương 10 làm việc đó. Một tấm có hình dạng bất kì thì hoàn toàn không tách được, và khi đó các lưới của @sec:pde-grids thay chỗ.
 

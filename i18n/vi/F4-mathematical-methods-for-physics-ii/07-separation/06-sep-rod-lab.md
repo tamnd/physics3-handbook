@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: nhiệt trong một thanh"
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/06-sep-rod-lab.md
-source_hash: "9ab28544"
+source_hash: "7218b785"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ với $\kappa_1 = \pi/(2L)$. Lần đo khi đó cho hai con số. Tốc độ ch
 
 *Dụng cụ.* Một bo Arduino Uno hoặc bo tương tự, kèm cáp và máy tính. Bốn cảm biến DS18B20 trong vỏ nhỏ TO-92 và một điện trở \qty{4.7}{k\Omega}. Một thanh nhôm đường kính chừng \qty{10}{mm}, dài \qty{35}{cm}. Ống xốp bọc ống nước vừa với thanh, băng dính và một ít keo tản nhiệt. Một nồi nước trên bếp, hoặc một cốc lớn được châm thêm từ ấm đun, và một nhiệt kế nhà bếp.
 
-*Lắp đặt.* Bốn cảm biến dùng chung một dây dữ liệu, bus 1-Wire của bo, với điện trở kéo nó lên \qty{5}{V} (@fig:sep-lab-setup). Mỗi cảm biến có số sê-ri riêng, nên chương trình đọc lần lượt từng cái. Ở 12 bit, mỗi lần đọc mất tới \qty{750}{ms} và cho giá trị theo bước \qty{0.0625}{°C} [@maxim2019ds18b20]. Đánh dấu mực nước trên thanh, cách đỉnh \qty{30}{cm}, và dán các cảm biến ở \qty{7.5}{cm}, \qty{15}{cm}, \qty{22.5}{cm} và \qty{30}{cm} trên vạch, có keo dưới mỗi cái. Bọc xốp quanh thanh từ vạch trở lên, phủ cả các cảm biến và đầu trên.
+*Lắp đặt.* Bốn cảm biến dùng chung một dây dữ liệu, bus 1-Wire của bo, với điện trở kéo nó lên \qty{5}{V} (@fig:sep-lab-setup). Mỗi cảm biến có số sê-ri riêng, nên chương trình có thể cho cả bốn cái bắt đầu đo cùng lúc rồi đọc lần lượt từng cái. Ở 12 bit, mỗi lần đo mất tới \qty{750}{ms} và cho giá trị theo bước \qty{0.0625}{°C} [@maxim2019ds18b20]. Đánh dấu mực nước trên thanh, cách đỉnh \qty{30}{cm}, và dán các cảm biến ở \qty{7.5}{cm}, \qty{15}{cm}, \qty{22.5}{cm} và \qty{30}{cm} trên vạch, có keo dưới mỗi cái. Bọc xốp quanh thanh từ vạch trở lên, phủ cả các cảm biến và đầu trên.
 
 *Các bước.*
 
@@ -84,7 +84,7 @@ Phần vượt dừng $S_i - T_\mathrm{a}$ của bốn cảm biến (chấm) the
 
 ## Bài thực hành cho thấy gì
 
-Độ mất nhiệt không phải là một hiệu chỉnh nhỏ. Với $\beta = \qty{9.0e-4}{s^{-1}}$, nó thêm một phần ba vào tốc độ của mode đầu, và giữ đỉnh thấp hơn nước \qty{15}{K}. Một thanh \qty{10}{mm} có nhiệt dung $\rho c_p A = \qty{190}{J/(m.K)}$ trên mỗi mét. Vậy lớp xốp cho qua $\beta\rho c_p A = \qty{0.171}{W/(m.K)}$, một dòng nhiệt tính trên mỗi mét thanh và mỗi kelvin vượt. Một ống bọc dày \qty{2}{cm} với độ dẫn nhiệt \qty{0.035}{W/(m.K)} cho qua $2\pi \times \qty{0.035}{W/(m.K)}/\ln 5 = \qty{0.137}{W/(m.K)}$, xấp xỉ như vậy. Hai phép khớp tách được độ mất nhiệt khỏi sự khuếch tán, vì độ mất nhiệt dịch mọi tốc độ như nhau còn sự khuếch tán uốn cong đường dừng.
+Độ mất nhiệt không phải là một hiệu chỉnh nhỏ. Với $\beta = \qty{9.0e-4}{s^{-1}}$, nó thêm một phần ba vào tốc độ của mode đầu, và giữ đỉnh thấp hơn nước \qty{15}{K}. Một thanh \qty{10}{mm} có nhiệt dung $\rho c_p A = \qty{190}{J/(m.K)}$ trên mỗi mét. Vậy lớp xốp cho qua $\beta\rho c_p A = \qty{0.171}{W/(m.K)}$, một dòng nhiệt tính trên mỗi mét thanh và mỗi kelvin vượt. Một ống bọc dày \qty{2}{cm} với độ dẫn nhiệt \qty{0.035}{W/(m.K)} cho qua $2\pi \times \qty{0.035}{W/(m.K)}/\ln 5 = \qty{0.137}{W/(m.K)}$, xấp xỉ như vậy. Hai phép khớp tách được độ mất nhiệt khỏi sự khuếch tán. Độ cong của đường dừng cho tỉ số $\beta/D$, rồi tốc độ chung cho chính $D$.
 
 Sai số thống kê là nhỏ nhất. Các vạch trên thanh quan trọng hơn. Quanh các giá trị này $D$ tăng theo $L^{1{,}5}$, nên một vạch mực nước lệch \qty{5}{mm} làm $D$ đổi chừng \qty{2.5}{\%}. Hệ số khuếch tán của một hợp kim có thể khác của nhôm nguyên chất \qty{10}{\%} hoặc hơn, như phần ghi chú của chương đã nói. Các độ lệch tới \qty{0.5}{°C} [@maxim2019ds18b20] triệt tiêu ở bước 4, vì nhiệt độ phòng chỉ vào như một mức chung. Độ trễ vài giây làm mỗi đường đến muộn mà không đổi độ dốc, nên nó dịch các $A_i$ chừng \qty{1}{\%} và để nguyên $\lambda$. Nước trôi \qty{1}{K} làm các số đọc muộn dịch tới \qty{1}{K}, lớn hơn nhiễu nhiều, nên một bể nước ổn định là quan trọng nhất.
 

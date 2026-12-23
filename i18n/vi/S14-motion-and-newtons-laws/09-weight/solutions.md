@@ -53,7 +53,7 @@ reviewed_by: ""
 2. Không. Gia tốc là $\qty{0.03}{m/s^2} - \qty{0.02}{m/s^2} = \qty{0.01}{m/s^2}$, nên cân chỉ $\qty{60}{kg} \times (\const{g} + \qty{0.01}{m/s^2}) = \qty{589.2}{N}$. Số này lớn hơn trọng lượng, \qty{588.6}{N}, là \qty{0.6}{N}. Độ lệch không chỉ biết được tới khoảng \qty{0.01}{m/s^2}, nên cân chỉ trọng lượng trong phạm vi sai số.
 3. Âm khi thang máy nhanh dần đi xuống, gần bằng không khi nó chuyển động đều, và dương khi nó chậm dần. Cân dưới chân bạn chỉ nhiều nhất ở giai đoạn cuối, khi thang máy chậm dần.
 4. $\Delta h = \qty{47}{Pa} / \qty{11.77}{Pa/m} = \qty{4.0}{m}$.
-5. Ứng dụng đổi áp suất ra độ cao bằng không khí của một ngày chuẩn, ở khoảng 15 °C. Không khí này đặc hơn không khí trong thang máy khoảng 1,6 %. Vì vậy ứng dụng cho mỗi pascal ít độ cao hơn, và kết quả của nó nhỏ hơn khoảng 1,6 % so với $5 \times \qty{3.2}{m} = \qty{16.0}{m}$ của cầu thang. Khí áp kế vẫn hoạt động tốt.
+5. Ứng dụng đổi áp suất ra độ cao bằng không khí của một ngày chuẩn, ở khoảng 15 °C. Không khí này đặc hơn không khí trong thang máy khoảng 1,6 %. Vì vậy ứng dụng cho mỗi pascal ít độ cao hơn, và kết quả nhỏ hơn khoảng 1,6 % so với $5 \times \qty{3.2}{m} = \qty{16.0}{m}$ của cầu thang. Khí áp kế vẫn hoạt động tốt.
 :::
 
 ::: answer chk:wgt-misconceptions
@@ -107,7 +107,7 @@ reviewed_by: ""
 
 (c) Bàn tay ấn xuống C với \qty{4.0}{N}. C truyền lực ép này xuống B, và B truyền tiếp xuống A. Vì vậy mỗi phản lực pháp tuyến tăng thêm \qty{4.0}{N}: \qty{8.9}{N} lên C, \qty{16.8}{N} lên B và \qty{28.5}{N} lên A.
 
-(d) Phản lực pháp tuyến của A lên B là lực đẩy của A lên B, hướng lên. Lực cùng cặp với nó đổi chỗ hai vật: lực ép của B lên A. Nó có cùng độ lớn, \qty{12.8}{N}, và hướng xuống. Nó tác dụng lên A. Nó không phải trọng lượng của B: trọng lượng là lực hút của Trái Đất, và lực cùng cặp với trọng lượng tác dụng lên Trái Đất.
+(d) Phản lực pháp tuyến của A lên B là lực đẩy của A lên B, hướng lên. Lực cùng cặp với nó đổi chỗ hai vật: lực ép của B lên A. Nó có cùng độ lớn, \qty{12.8}{N}, và hướng xuống. Nó tác dụng lên A. Nó không phải trọng lượng của B. Trọng lượng là lực hút của Trái Đất, và lực cùng cặp với trọng lượng tác dụng lên Trái Đất.
 
 (e) Không lực nào. Tấm đệm bị ép lún nhiều hơn mặt bàn, nhưng các quyển sách lại nằm yên. Khi đó mỗi quyển có cùng trọng lượng và hợp lực bằng không như trước. Vì vậy mỗi phản lực pháp tuyến giữ độ lớn cũ. Độ mềm của vật đỡ thay đổi mức lún, chứ không thay đổi lực đẩy của nó lên vật đứng yên.
 :::
@@ -151,7 +151,7 @@ reviewed_by: ""
 ::: solution exr:wgt-shelf
 (a) $F_g = \qty{48.0}{kg} \times \const{g} = \qty{470.88}{N}$, khoảng \qty{471}{N}.
 
-(b) Bàn tay bạn ấy đẩy lên kệ với \qty{90}{N}. Theo định luật 3, kệ đẩy xuống bàn tay bạn với \qty{90}{N}. Giản đồ lực của bạn có ba lực: trọng lượng, hướng xuống, lực đẩy của kệ, hướng xuống, và phản lực pháp tuyến của cân, hướng lên. Bạn đứng yên, nên $F_N = \qty{470.88}{N} + \qty{90}{N} = \qty{560.88}{N}$, khoảng \qty{561}{N}. Cân hiện $\qty{560.88}{N} / \const{g} = \qty{57.2}{kg}$.
+(b) Bàn tay bạn ấy đẩy lên kệ với \qty{90}{N}. Theo định luật 3, kệ đẩy xuống bàn tay bạn với \qty{90}{N}. Giản đồ lực có ba lực: trọng lượng, hướng xuống, lực đẩy của kệ, hướng xuống, và phản lực pháp tuyến của cân, hướng lên. Bạn đứng yên, nên $F_N = \qty{470.88}{N} + \qty{90}{N} = \qty{560.88}{N}$, khoảng \qty{561}{N}. Cân hiện $\qty{560.88}{N} / \const{g} = \qty{57.2}{kg}$.
 
 (c) Bàn tay bạn kéo thanh ngang xuống với \qty{120}{N}, nên thanh ngang kéo bàn tay bạn lên với \qty{120}{N}. Bây giờ $F_N = \qty{470.88}{N} - \qty{120}{N} = \qty{350.88}{N}$, khoảng \qty{351}{N}. Cân hiện $\qty{350.88}{N} / \const{g} = \qty{35.8}{kg}$.
 
@@ -223,7 +223,7 @@ Mỗi nửa của lần khuỵu gối đi được \qty{0.15}{m} trong \qty{0.25
 :::
 
 ::: answer exr:wgt-lab-down
-(a) Độ lệch không là \qty{-0.02}{m/s^2}. Gia tốc bằng 0 ở giai đoạn 1 và 5, \qty{-0.83}{m/s^2} ở giai đoạn 2, 0,00 ở giai đoạn 3 và \qty{0.82}{m/s^2} ở giai đoạn 4. (b) Đứng yên, nhanh dần, đều, chậm dần, đứng yên. Đi xuống: áp suất tăng. (c) \qty{467}{N}, \qty{510}{N} và \qty{553}{N}. (d) \qty{18.0}{m}; 6 tầng. (e) Khoảng \qty{1.8}{m/s}.
+(a) Độ lệch không là \qty{-0.02}{m/s^2}. Gia tốc bằng 0 ở giai đoạn 1 và 5. Ở các giai đoạn 2, 3 và 4, gia tốc lần lượt bằng \qty{-0.83}{m/s^2}, 0,00 và \qty{0.82}{m/s^2}. (b) Đứng yên, nhanh dần, đều, chậm dần, đứng yên. Đi xuống: áp suất tăng. (c) \qty{467}{N}, \qty{510}{N} và \qty{553}{N}. (d) \qty{18.0}{m}; 6 tầng. (e) Khoảng \qty{1.8}{m/s}.
 :::
 
 ::: solution exr:wgt-lab-down

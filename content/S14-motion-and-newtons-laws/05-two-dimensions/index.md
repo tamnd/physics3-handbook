@@ -6,12 +6,12 @@ title: Motion in two dimensions
 A ball rolls off a table \qty{0.80}{m} high at \qty{1.5}{m/s} (made up, drawn to scale). The ball is shown every \qty{0.1}{s}, and the open arrow is its velocity at the edge. The question mark is the distance from the point below the edge of the table to the landing mark.
 :::
 
-A ball rolls along a table at \qty{1.5}{m/s} and leaves the edge, @fig:tdm-opening. The table is \qty{0.80}{m} high. In each \qty{0.1}{s} the ball moves the same distance across, but a longer distance down than in the step before, as in the fall of Chapter 4. So its path is a curve.
+A ball rolls along a table at \qty{1.5}{m/s} and leaves the edge, @fig:tdm-opening. The table is \qty{0.80}{m} high. In each \qty{0.1}{s} the ball moves the same distance across. Down, it moves farther in each step than in the step before, as in the fall of Chapter 4. So its path is a curve.
 
 The question of this chapter is: where does the ball land? To answer it, you need vectors, quantities that have a direction as well as a size. The chapter adds vectors with scale drawings, and splits a vector into two parts at a right angle. It uses vectors for a boat in a river and a plane in the wind. Then it shows that the motion across and the motion down do not change each other. At the end you test the prediction with a marble, a ramp and a phone.
 
 ::: note {for=teachers}
-Goal: two perpendicular motions that do not change each other. The chapter uses no trigonometry: a direction comes from a scale drawing or from a ratio such as "3 across for 4 up". Ideas that learners bring: a ball pushed off a table falls more slowly than a dropped ball, and an "impetus" keeps a ball on a curve after it leaves a curved tube [@mccloskey1980]. How to help: release two balls together, one dropped and one pushed sideways, and ask the class to listen for one sound or two. Draw each motion on its own axis first.
+Goal: two perpendicular motions that do not change each other. The chapter uses no trigonometry: a direction comes from a scale drawing or from a ratio such as "3 across for 4 up". Ideas that learners bring: a ball pushed off a table falls more slowly than a dropped ball. Learners also think that an "impetus" keeps a ball on a curve after it leaves a curved tube [@mccloskey1980]. How to help: release two balls together, one dropped and one pushed sideways, and ask the class to listen for one sound or two. Draw each motion on its own axis first.
 :::
 
 ## Goals
