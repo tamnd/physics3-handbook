@@ -3,8 +3,9 @@
 (a) The temperature above the rest of the rod, T(x, t) = 40 K * sigma0 / sigma * exp(-x^2 / (2 sigma^2)), with
 sigma^2 = sigma0^2 + 2 D t, D = 1.16e-4 m^2/s and sigma0 = 2.0 mm, on -40 mm <= x <= 40 mm: t = 0 (muted, dashed),
 0.05 s and 0.8 s (ink), and 0.2 s (accent, the start value of the moving figure). Peaks 40, 20.3, 11.3 and 5.81 K, and
-the area 40 K * sigma0 * sqrt(2 pi) = 200.5 K mm at every time (asserted on -80 mm <= x <= 80 mm). (b) sigma^2 in mm^2 against t
-in s for 0 <= t <= 1 s: the line 4 + 232 t, with the four times as dots (15.6, 50.4 and 189.6 mm^2 asserted).
+the area 40 K * sigma0 * sqrt(2 pi) = 200.5 K mm at every time (asserted on -80 mm <= x <= 80 mm). (b) sigma^2 in
+mm^2 against t in s for 0 <= t <= 1 s: the line 4 + 232 t, with the four times as dots (15.6, 50.4 and 189.6 mm^2
+asserted).
 """
 
 import math
@@ -27,10 +28,10 @@ SLOPE = 2 * D_CU * 1e6
 assert round(SLOPE) == 232
 
 ALT = ("(a) Temperature above the rest of the rod in kelvin against position in millimetres. A dashed narrow spike 40 K "
-       "high at time zero, then bell curves that are lower and wider: about 20 K high at 0.05 s, about 11 K at 0.2 s "
-       "(highlighted) and about 6 K at 0.8 s, which spreads over most of the plot from minus 40 to 40 mm. (b) The square "
-       "of the width in square millimetres against time in seconds: a straight rising line from 4 at time zero to about "
-       "236 at 1 s, with dots at the four times.")
+       "high marks time zero. Bell curves that are lower and wider follow: about 20 K high at 0.05 s and about 11 K "
+       "at 0.2 s (highlighted). At 0.8 s the curve is about 6 K high and spreads over most of the plot, from minus 40 "
+       "to 40 mm. (b) The square of the width in square millimetres against time in seconds. It is a straight rising "
+       "line from 4 at time zero to about 236 at 1 s, with dots at the four times.")
 
 
 @figure("f4-06-profiles", size=(FULL, 2.1), panels=2, ratios=(1.45, 1.0), share=False, alt=ALT)

@@ -17,11 +17,11 @@ LO, HI = PX - PT, PX + PT
 OV = (max(LO, -A), min(HI, A))
 assert abs(OV[0] + 0.1) < 1e-12 and abs(OV[1] - 0.6) < 1e-12
 
-ALT = ("(a) A straight string along a horizontal axis. On a short stretch in the middle, from minus a to a, a row of "
-       "upward arrows labelled v0 shows the start velocity; elsewhere the string is still. (b) Position across and time "
-       "upwards. From a point labelled (x, t) two dashed lines run down to the axis, to x minus ct on the left and x "
-       "plus ct on the right. A thick stretch of the axis from minus a to a marks the hammer, and part of it lies "
-       "between the two feet.")
+ALT = ("(a) A straight string along a horizontal axis. A row of upward arrows labelled v0 on a short stretch in the "
+       "middle, from minus a to a, shows the start velocity. Elsewhere the string is still. (b) Position across and "
+       "time upwards. Two dashed lines run down from a point labelled (x, t) to the axis. They reach x minus ct on the "
+       "left and x plus ct on the right. A thick stretch of the axis from minus a to a marks the hammer, and part of "
+       "it lies between the two feet.")
 
 
 @figure("f4-06-exr-hammer", size=(FULL, 1.8), panels=2, share=False, alt=ALT)

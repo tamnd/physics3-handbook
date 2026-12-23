@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.74pt" height="117.51pt" viewBox="0 0 250.74 117.51">
-<!-- figure f4-06-exr-heated-slab from figs/F4/f4-06-exr-heated-slab.py, function slab; no label -->
-<metadata id="m3-figure">{"name": "f4-06-exr-heated-slab", "source": "figs/F4/f4-06-exr-heated-slab.py", "function": "slab", "labels": [], "sha256": "5acbfa2a582a5e983c55afda1439b68f75b537017d25ec620cdf40cf1dfa75e0", "alt": "A graph of temperature against the depth in a slab 60 centimetres thick, shaded grey. A coloured arch rises from 20 degrees at each face to a peak of about 36 degrees in the middle, marked with a dot. Two coloured arrows at the faces point out of the slab, each labelled 150 watts per square metre."}</metadata>
+<!-- figure f4-06-exr-heated-slab from figs/F4/f4-06-exr-heated-slab.py, function slab; fig:pde-exr-heated-slab -->
+<metadata id="m3-figure">{"name": "f4-06-exr-heated-slab", "source": "figs/F4/f4-06-exr-heated-slab.py", "function": "slab", "labels": ["fig:pde-exr-heated-slab"], "sha256": "5acbfa2a582a5e983c55afda1439b68f75b537017d25ec620cdf40cf1dfa75e0", "alt": "A graph of temperature against the depth in a slab 60 centimetres thick, shaded grey. A coloured arch rises from 20 degrees at each face to a peak of about 36 degrees in the middle, marked with a dot. Two coloured arrows at the faces point out of the slab, each labelled 150 watts per square metre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -5,10 +5,10 @@ title: The equations of physics
 Put a drop of food colouring into a glass of set gelatine and look at it after an hour, a day and three days (@fig:pde-opening). The blue cloud grows, but it does not grow at a steady speed. Its width after a day is about \qty{8.4}{mm}, and after three days only \qty{14.4}{mm}, not three times as much. The square of the width grows in proportion to the time. Why does the colour spread like this, when a pluck on a guitar string runs away at a fixed speed? And why do heat, ink, a string and the potential of a charge obey only three kinds of equation?
 
 ::: figure fig:pde-opening {fig=f4-06-opening width=1}
-A drop of food colouring in set gelatine, which stops the flow of the liquid. (a) to (c) The drop in a glass \qty{70}{mm} wide after \qty{1}{h}, \qty{1}{day} and \qty{3}{days}, drawn to one scale. The shading is darker where there is more dye, each drop measured against its own centre, and the circle marks the width $\sigma$. (d) The square of the width against the time. The points lie on the line $\sigma^2 = \sigma_0^2 + 2Dt$, with $\sigma_0 = \qty{1.0}{mm}$ and $D = \qty{4.0e-10}{m^2/s}$, so the width grows as the square root of the time.
+A drop of food colouring in set gelatine, which stops the flow of the liquid. (a) to (c) The drop in a glass \qty{70}{mm} wide after an hour, a day and three days, drawn to one scale. The shading is darker where there is more dye, each drop measured against its own centre, and the circle marks the width $\sigma$. (d) The square of the width against the time. The points lie on the line $\sigma^2 = \sigma_0^2 + 2Dt$, with $\sigma_0 = \qty{1.0}{mm}$ and $D = \qty{4.0e-10}{m^2/s}$, so the width grows as the square root of the time.
 :::
 
-Why care about one drop? The rule that spreads it is the rule of heat in a pan, of sugar in tea, of oxygen into a cell and of the cold of winter into the ground. In each case something is conserved, and it flows from where there is more of it to where there is less. These two facts give one equation, the diffusion equation. It has a first derivative in time and a second derivative in space, and its solutions spread and smooth out.
+Why care about one drop? The same rule spreads heat in a pan, sugar in tea and oxygen into a cell. It carries the cold of winter into the ground. In each case something is conserved, and it flows from where there is more of it to where there is less. These two facts give one equation, the diffusion equation. It has a first derivative in time and a second derivative in space, and its solutions spread and smooth out.
 
 A string, a column of air and a drum skin obey a second rule. Their equation has a second derivative in time, because Newton's law gives an acceleration. Its solutions travel at a fixed speed and keep their shape. When nothing changes in time any more, both rules leave a third equation, Laplace's equation. It holds for the steady temperature of a wall, the potential of charges and the flow of water through sand. Three equations thus cover most of classical physics, and each one needs its own extra data, starts and edges, to pick out one answer.
 
@@ -29,7 +29,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-This chapter builds on five earlier tools. Partial derivatives come from F3, Chapter 5, and the divergence from F3, Chapter 6. The equation of continuity comes from F3, Chapter 8, the flow of heat through a slab from T1, Chapter 5, and the speed of a wave on a string from M2, Chapter 6. Try the questions. If an answer is wrong, read the part that the question names.
+This chapter builds on five earlier tools. Partial derivatives come from F3, Chapter 5, and the divergence from F3, Chapter 6. The equation of continuity comes from F3, Chapter 8, and the flow of heat through a slab from T1, Chapter 5. The speed of a wave on a string comes from M2, Chapter 6. Try the questions. If an answer is wrong, read the part that the question names.
 
 ::: check chk:pde-ready
 1. For $f(x, t) = x^2 e^{-3t}$, find $\partial f/\partial t$ and $\partial^2 f/\partial x^2$. (F3, Chapter 5, Scalar fields)

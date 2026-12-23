@@ -17,7 +17,7 @@ U0 = np.array([0.0, 0.0, H, 0.0, 0.0])
 
 ALT = ("A rope along a horizontal axis from minus 1.2 to 1.2 m, with the height in centimetres upwards. A triangle 5 cm "
        "high rises from minus 0.4 m to a peak at the middle and falls to plus 0.4 m. A dashed triangle of half the "
-       "height lies inside it, with two arrows from its peak, one to the left and one to the right, labelled c.")
+       "height lies inside it. Two arrows labelled c leave its peak, one to the left and one to the right.")
 
 
 @figure("f4-06-exr-pluck", size=(WIDE, 1.7), alt=ALT)

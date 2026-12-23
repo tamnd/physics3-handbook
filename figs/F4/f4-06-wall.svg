@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.74pt" height="117.5pt" viewBox="0 0 250.74 117.5">
-<!-- figure f4-06-wall from figs/F4/f4-06-wall.py, function wall; no label -->
-<metadata id="m3-figure">{"name": "f4-06-wall", "source": "figs/F4/f4-06-wall.py", "function": "wall", "labels": [], "sha256": "694a62716e700cfdc6608b5835c124a0df4eb903d21c2675f71b38dced0fe044", "alt": "A graph of temperature in degrees Celsius against the depth in a wall in centimetres. A grey band from 0 to 20 centimetres is the wall, with the inside to its left and the outside to its right. A coloured straight line falls across the band from 20 degrees at the inner face to 5 degrees at the outer face, with a dot at 12.5 degrees in the middle. A coloured arrow near the bottom points outwards through the wall, labelled q equals 54 watts per square metre."}</metadata>
+<!-- figure f4-06-wall from figs/F4/f4-06-wall.py, function wall; fig:pde-wall -->
+<metadata id="m3-figure">{"name": "f4-06-wall", "source": "figs/F4/f4-06-wall.py", "function": "wall", "labels": ["fig:pde-wall"], "sha256": "694a62716e700cfdc6608b5835c124a0df4eb903d21c2675f71b38dced0fe044", "alt": "A graph of temperature in degrees Celsius against the depth in a wall in centimetres. A grey band from 0 to 20 centimetres is the wall, with the inside to its left and the outside to its right. A coloured straight line falls across the band from 20 degrees at the inner face to 5 degrees at the outer face, with a dot at 12.5 degrees in the middle. A coloured arrow near the bottom points outwards through the wall, labelled q equals 54 watts per square metre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

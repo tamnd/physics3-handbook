@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.93pt" height="125.61pt" viewBox="0 0 347.93 125.61">
-<!-- figure f4-06-energy from figs/F4/f4-06-energy.py, function energy; no label -->
-<metadata id="m3-figure">{"name": "f4-06-energy", "source": "figs/F4/f4-06-energy.py", "function": "energy", "labels": [], "sha256": "7e333d3ae9bb1dc6e771abb7d20123c852afe7c0c0f3995cca165dfabff7de28", "alt": "(a) Four profiles of a difference w across a bar from end to end. The first is a flat-topped block of height 1 in the middle, solid. Later ones, dashed, dotted and dash-dotted, are rounded humps that sink and spread, to a low hump of height about 0.28, always zero at the two ends. (b) A coloured curve of the energy of the difference, as a share of its start, against the time: it drops steeply at first, then more slowly, to about 0.1 at the end, and never rises."}</metadata>
+<!-- figure f4-06-energy from figs/F4/f4-06-energy.py, function energy; fig:pde-energy -->
+<metadata id="m3-figure">{"name": "f4-06-energy", "source": "figs/F4/f4-06-energy.py", "function": "energy", "labels": ["fig:pde-energy"], "sha256": "7e333d3ae9bb1dc6e771abb7d20123c852afe7c0c0f3995cca165dfabff7de28", "alt": "(a) Four profiles of a difference w across a bar from end to end. The first is a flat-topped block of height 1 in the middle, solid. Later ones, dashed, dotted and dash-dotted, are rounded humps that sink and spread, to a low hump of height about 0.28, always zero at the two ends. (b) A coloured curve of the energy of the difference, as a share of its start, against the time: it drops steeply at first, then more slowly, to about 0.1 at the end, and never rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

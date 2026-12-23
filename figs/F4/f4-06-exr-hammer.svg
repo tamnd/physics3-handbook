@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.04pt" height="123.93pt" viewBox="0 0 370.04 123.93">
-<!-- figure f4-06-exr-hammer from figs/F4/f4-06-exr-hammer.py, function hammer; no label -->
-<metadata id="m3-figure">{"name": "f4-06-exr-hammer", "source": "figs/F4/f4-06-exr-hammer.py", "function": "hammer", "labels": [], "sha256": "c101bb3526c94d6543d52f4946a394edfa539b0fc1293c00fe4311fe69f84a2d", "alt": "(a) A straight string along a horizontal axis. On a short stretch in the middle, from minus a to a, a row of upward arrows labelled v0 shows the start velocity; elsewhere the string is still. (b) Position across and time upwards. From a point labelled (x, t) two dashed lines run down to the axis, to x minus ct on the left and x plus ct on the right. A thick stretch of the axis from minus a to a marks the hammer, and part of it lies between the two feet."}</metadata>
+<!-- figure f4-06-exr-hammer from figs/F4/f4-06-exr-hammer.py, function hammer; fig:pde-exr-hammer -->
+<metadata id="m3-figure">{"name": "f4-06-exr-hammer", "source": "figs/F4/f4-06-exr-hammer.py", "function": "hammer", "labels": ["fig:pde-exr-hammer"], "sha256": "7398653b44961ff5bc09f60938b83c9bccda57b7df57d8b14d4c1f2a15910f54", "alt": "(a) A straight string along a horizontal axis. A row of upward arrows labelled v0 on a short stretch in the middle, from minus a to a, shows the start velocity. Elsewhere the string is still. (b) Position across and time upwards. Two dashed lines run down from a point labelled (x, t) to the axis. They reach x minus ct on the left and x plus ct on the right. A thick stretch of the axis from minus a to a marks the hammer, and part of it lies between the two feet."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

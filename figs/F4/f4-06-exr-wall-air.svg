@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.74pt" height="117.5pt" viewBox="0 0 250.74 117.5">
-<!-- figure f4-06-exr-wall-air from figs/F4/f4-06-exr-wall-air.py, function wall_air; no label -->
-<metadata id="m3-figure">{"name": "f4-06-exr-wall-air", "source": "figs/F4/f4-06-exr-wall-air.py", "function": "wall_air", "labels": [], "sha256": "6c14c1ea450d7cac1125d414985fa6c07976dd4b8b89d7e6077902342125e8a5", "alt": "A graph of temperature against the depth in a wall in centimetres, the wall a grey band from 0 to 20. A coloured straight line crosses the wall from about 15.8 degrees at the inner face to about 6.4 degrees at the outer face, with dots at both faces. Dashed lines continue it out of the wall until they meet dotted levels at 20 degrees, the room air, 9 centimetres inside the inner face, and 5 degrees, the outside air, about 3 centimetres beyond the outer face."}</metadata>
+<!-- figure f4-06-exr-wall-air from figs/F4/f4-06-exr-wall-air.py, function wall_air; fig:pde-exr-wall-air -->
+<metadata id="m3-figure">{"name": "f4-06-exr-wall-air", "source": "figs/F4/f4-06-exr-wall-air.py", "function": "wall_air", "labels": ["fig:pde-exr-wall-air"], "sha256": "6c14c1ea450d7cac1125d414985fa6c07976dd4b8b89d7e6077902342125e8a5", "alt": "A graph of temperature against the depth in a wall in centimetres, the wall a grey band from 0 to 20. A coloured straight line crosses the wall from about 15.8 degrees at the inner face to about 6.4 degrees at the outer face, with dots at both faces. Dashed lines continue it out of the wall until they meet dotted levels at 20 degrees, the room air, 9 centimetres inside the inner face, and 5 degrees, the outside air, about 3 centimetres beyond the outer face."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

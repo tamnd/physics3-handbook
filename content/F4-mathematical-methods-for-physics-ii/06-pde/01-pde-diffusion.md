@@ -6,7 +6,7 @@ Why does a hot spot on a rod fade where it is, instead of moving along? Two fact
 
 ## Conservation in a slab
 
-Take a tube of cross-section $A$ along $x$, and let $u(x, t)$ be the amount of dye in each cubic metre, its concentration. The flux $J(x, t)$ is the amount that crosses each square metre of a cut at $x$ in each second, counted positive to the right. Look at the thin slab between $x$ and $x + \Delta x$ (@fig:pde-slab). The dye in it is $u\,A\,\Delta x$. It changes only by what enters at the left face and leaves at the right one:
+What does conservation say about a thin slice? Take a tube of cross-section $A$ along $x$, and let $u(x, t)$ be the amount of dye in each cubic metre, its concentration. The flux $J(x, t)$ is the amount that crosses each square metre of a cut at $x$ in each second, counted positive to the right. Look at the thin slab between $x$ and $x + \Delta x$ (@fig:pde-slab). The dye in it is $u\,A\,\Delta x$. It changes only by what enters at the left face and leaves at the right one:
 $$ \frac{\partial}{\partial t}\bigl(u\,A\,\Delta x\bigr) = A\,J(x, t) - A\,J(x + \Delta x, t) . $$
 Divide by $A\,\Delta x$ and let the slab shrink. The difference of the fluxes becomes a derivative, and
 $$ \frac{\partial u}{\partial t} = -\frac{\partial J}{\partial x} . $$ {#eq:pde-conservation}
@@ -18,9 +18,9 @@ Conservation in a slab. (a) A slab of a tube between $x$ and $x + \Delta x$, wit
 
 ## The flux law
 
-Conservation alone does not fix $u$, because it has two unknowns, $u$ and $J$. The second fact closes it. The molecules of dye jostle at random, and more of them cross a cut from the crowded side than from the sparse one. For small slopes the flux is in proportion to the slope:
+Conservation does not fix $u$ by itself, because it has two unknowns, $u$ and $J$. The second fact closes it. The molecules of dye jostle at random, and more of them cross a cut from the crowded side than from the sparse one. For small slopes the flux is in proportion to the slope:
 $$ J = -D\,\frac{\partial u}{\partial x} . $$ {#eq:pde-fick}
-This is Fick's law, and $D$ is the diffusivity. Its unit follows from @eq:pde-fick: an amount per $\unit{m^2.s}$ equals $D$ times an amount per $\unit{m^4}$, so $D$ is in \unit{m^2/s}. Put @eq:pde-fick into @eq:pde-conservation. For a constant $D$,
+This is Fick's law of 1855 [@fick1855], and $D$ is the diffusivity. Its unit follows from @eq:pde-fick: an amount per $\unit{s.m^2}$ equals $D$ times an amount per $\unit{m^4}$, so $D$ is in \unit{m^2/s}. Put @eq:pde-fick into @eq:pde-conservation. For a constant $D$,
 $$ \frac{\partial u}{\partial t} = D\,\frac{\partial^2 u}{\partial x^2} , $$ {#eq:pde-diffusion}
 the diffusion equation. In space the flux is $\mathbf{J} = -D\,\nabla u$, and $\partial u/\partial t = D\,\nabla^2 u$.
 
@@ -32,7 +32,7 @@ The diffusion equation reads the curvature. A profile $u(x)$ with a bump and a d
 
 ## Heat
 
-Heat obeys the same two facts. The heat in each cubic metre of a solid is $\rho c_p T$, with the density $\rho$, the specific heat $c_p$ and the temperature $T$. Fourier's law gives the heat flux as $q = -k\,\partial T/\partial x$, with the thermal conductivity $k$ of T1, Chapter 5. Conservation of energy then gives
+Why should heat obey the equation of dye? It obeys the same two facts. The heat in each cubic metre of a solid is $\rho c_p T$, with the density $\rho$, the specific heat $c_p$ and the temperature $T$. Fourier's law [@fourier1822] gives the heat flux as $q = -k\,\partial T/\partial x$, with the thermal conductivity $k$ of T1, Chapter 5. Conservation of energy then gives
 $$ \frac{\partial T}{\partial t} = \frac{k}{\rho c_p}\,\frac{\partial^2 T}{\partial x^2} , $$ {#eq:pde-heat}
 the heat equation. It is @eq:pde-diffusion with $u = T$ and the thermal diffusivity $D = k/(\rho c_p)$. In this chapter $T$ is a temperature. For copper, $D = \qty{401}{W/(m.K)}/(\qty{8960}{kg/m^3}\times\qty{385}{J/(kg.K)}) = \qty{1.16e-4}{m^2/s}$, and for water at \qty{20}{°C} it is \qty{1.43e-7}{m^2/s}. Heat spreads about 800 times faster in copper than in water, and sugar in water is 275 times slower again (@fig:pde-diffusivities).
 
@@ -42,14 +42,14 @@ Diffusivities near room temperature on a log scale, from a dye in gelatine to he
 
 ## How far in a given time
 
-The equation has no speed in it. It links a rate in time to a curvature in space, so it links a time to the square of a length. Let a profile have the width $L$ and the height $u$. Then $\partial u/\partial t$ is about $u/t$, and $D\,\partial^2 u/\partial x^2$ is about $Du/L^2$. These match when
+How long does a spread over a given distance take? The equation has no speed in it. It links a rate in time to a curvature in space, so it links a time to the square of a length. Let a profile have the width $L$ and the height $u$. Then $\partial u/\partial t$ is about $u/t$, and $D\,\partial^2 u/\partial x^2$ is about $Du/L^2$. These match when
 $$ L^2 \sim D\,t . $$ {#eq:pde-scaling}
 Doubling the width takes four times as long. This **square-root spreading** is the mark of diffusion: no front moves at a speed, and the spread slows as it grows.
 
 The width has an exact law, for any shape of the start. Let $N = \int u\,\mathrm{d}x$ be the whole amount, and measure the width by the mean square distance from the centre, $\sigma^2 = \int x^2 u\,\mathrm{d}x / N$, with the centre at $x = 0$. Differentiate under the integral and use @eq:pde-diffusion. Two integrations by parts, with $u$ and its slope zero far away, give
 $$ \frac{\mathrm{d}}{\mathrm{d}t}\int x^2 u\,\mathrm{d}x = D\int x^2\,\frac{\partial^2 u}{\partial x^2}\,\mathrm{d}x = 2D\int u\,\mathrm{d}x = 2DN . $$
 The same steps show that $N$ and the centre stay fixed. So
-$$ \sigma^2(t) = \sigma_0^2 + 2Dt , $$ {#eq:pde-width}
+$$ \sigma^2 = \sigma_0^2 + 2Dt , $$ {#eq:pde-width}
 the straight line of @fig:pde-opening. In three dimensions each of $x$, $y$ and $z$ spreads in this way.
 
 ::: example ex:pde-sugar (Sugar in still water)
@@ -57,7 +57,7 @@ A lump of sugar dissolves at the bottom of a cup of still water at \qty{25}{°C}
 
 *Estimate.* By @eq:pde-scaling, $t \sim L^2/D = (\qty{1e-2}{m})^2/(\qty{5.2e-10}{m^2/s}) = \qty{1.9e5}{s}$, about two days.
 
-*Solution.* A thin layer has $\sigma_0 \approx 0$, and the bottom reflects the sugar, so its profile is half of a profile centred on the bottom, with the same $\sigma$. By @eq:pde-width,
+*Solution.* A thin layer has $\sigma_0 \approx 0$. The bottom reflects the sugar, so its profile is half of a profile centred on the bottom, with the same $\sigma$. By @eq:pde-width,
 $$ t = \frac{\sigma^2}{2D} = \frac{(\qty{1.0e-2}{m})^2}{2\times\qty{5.2e-10}{m^2/s}} = \qty{9.6154e4}{s} = \qty{26.709}{h} . $$
 So the sugar needs more than a day to reach \qty{1}{cm}.
 
@@ -66,7 +66,7 @@ So the sugar needs more than a day to reach \qty{1}{cm}.
 
 ## Profiles at four times
 
-@fig:pde-profiles follows a hot spot on a thin copper rod, in which heat flows only along the rod. A short flash of light leaves a bump $\qty{40}{K}$ high and $\sigma_0 = \qty{2.0}{mm}$ wide. The bump stays a Gaussian, with the width of @eq:pde-width, which @exr:pde-gaussian-solves checks. At $\qty{0.05}{s}$, $\qty{0.2}{s}$ and $\qty{0.8}{s}$ its width is $\qty{3.95}{mm}$, $\qty{7.10}{mm}$ and $\qty{13.8}{mm}$. Each time is four times the one before, and each width is at most twice the one before. The ratio nears $2$ as $\sigma_0$ matters less. The area under the bump stays the same, so the height falls as $1/\sigma$, to $\qty{5.81}{K}$ at $\qty{0.8}{s}$.
+What does the law of the width look like on a real rod? @fig:pde-profiles follows a hot spot on a thin copper rod, in which heat flows only along the rod. A short flash of light leaves a bump $\qty{40}{K}$ high and $\sigma_0 = \qty{2.0}{mm}$ wide. The bump stays a Gaussian, with the width of @eq:pde-width, which @exr:pde-gaussian-solves checks. At $\qty{0.05}{s}$, $\qty{0.2}{s}$ and $\qty{0.8}{s}$ its width is $\qty{3.95}{mm}$, $\qty{7.10}{mm}$ and $\qty{13.8}{mm}$. Each time is four times the one before, and each width is at most twice the one before. The ratio nears $2$ as $\sigma_0$ matters less. The area under the bump stays the same, so the height falls as $1/\sigma$, to $\qty{5.81}{K}$ at $\qty{0.8}{s}$.
 
 ::: figure fig:pde-profiles {fig=f4-06-profiles width=1 interactive=pde-spreading}
 A hot spot spreads along a copper rod, with $D = \qty{1.16e-4}{m^2/s}$. (a) The temperature above the rest of the rod at $t = 0$ (dashed), \qty{0.05}{s}, \qty{0.2}{s} (accent) and \qty{0.8}{s}. The peak falls from \qty{40}{K} to \qty{20.3}{K}, \qty{11.3}{K} and \qty{5.81}{K}, and the area stays. (b) The square of the width against the time, the line $\sigma^2 = \sigma_0^2 + 2Dt$, with the four times as dots. In the moving figure, the slider sets the time from \qty{0}{s} to \qty{1}{s}, and the bump widens as $\sqrt{t}$ with the same area.

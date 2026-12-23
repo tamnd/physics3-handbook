@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260.3pt" height="113.9pt" viewBox="0 0 260.3 113.9">
-<!-- figure f4-06-exr-pluck from figs/F4/f4-06-exr-pluck.py, function pluck; no label -->
-<metadata id="m3-figure">{"name": "f4-06-exr-pluck", "source": "figs/F4/f4-06-exr-pluck.py", "function": "pluck", "labels": [], "sha256": "b1d1f0e445ba858312b185f73473367690511cd2a185e3b5af19dcc4b63118ab", "alt": "A rope along a horizontal axis from minus 1.2 to 1.2 m, with the height in centimetres upwards. A triangle 5 cm high rises from minus 0.4 m to a peak at the middle and falls to plus 0.4 m. A dashed triangle of half the height lies inside it, with two arrows from its peak, one to the left and one to the right, labelled c."}</metadata>
+<!-- figure f4-06-exr-pluck from figs/F4/f4-06-exr-pluck.py, function pluck; fig:pde-exr-pluck -->
+<metadata id="m3-figure">{"name": "f4-06-exr-pluck", "source": "figs/F4/f4-06-exr-pluck.py", "function": "pluck", "labels": ["fig:pde-exr-pluck"], "sha256": "1cf455f92b756dbf6114e34acffb5fed51e5c70ce9e759628e7140b9d71e3584", "alt": "A rope along a horizontal axis from minus 1.2 to 1.2 m, with the height in centimetres upwards. A triangle 5 cm high rises from minus 0.4 m to a peak at the middle and falls to plus 0.4 m. A dashed triangle of half the height lies inside it. Two arrows labelled c leave its peak, one to the left and one to the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
