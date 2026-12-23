@@ -43,7 +43,7 @@ A steel bottle of \qty{10}{L} holds \qty{4.4}{kg} of carbon dioxide at \qty{300}
 $$ \frac{RT}{V_\mathrm{m} - b} = \frac{8.314 \times 300}{(1.000 - 0.428) \times 10^{-4}} = \qty{4.36e7}{Pa} . $$
 The attraction takes away $a/V_\mathrm{m}^2 = 0.366/10^{-8} = \qty{3.66e7}{Pa}$. The difference is \qty{0.70e7}{Pa}, or about \qty{70}{bar}.
 
-*Check.* The measured pressure is \qty{67}{bar}. Two corrections, each larger than the ideal pressure itself, nearly cancel, and what is left is within a few per cent.
+*Check.* The measured pressure is \qty{67}{bar}. Two terms, each larger than the ideal pressure, nearly cancel, and what is left is within a few per cent.
 :::
 
 That answers the question of the three bottles for carbon dioxide. The gauges show \qty{282}{bar} for helium, \qty{280}{bar} for nitrogen and \qty{67}{bar} for carbon dioxide. Helium hardly attracts, so only the size counts. In nitrogen the attraction is stronger, but at this density the size has won. The equation gives 323 and \qty{270}{bar} for the first two. It is a good guide, but not a table.
