@@ -9,11 +9,11 @@ title: Notes
 :::
 
 ::: note {for=history}
-Rudolf Clausius put the argument on the equivalence of heat and work in 1850 [@clausius1850]. The unknown function became the inverse of the absolute temperature, and the slope took the form @eq:phs-clapeyron. He used the measurements of the vapour pressure and the latent heat of water by Victor Regnault to find the volume of steam from the equation. Steam at high temperatures came out denser than an ideal gas, as panel (b) of @fig:phs-slope shows.
+Rudolf Clausius put the argument on the equivalence of heat and work in 1850 [@clausius1850]. The unknown function became the inverse of the absolute temperature, and the slope took the form @eq:phs-clapeyron. From the vapour pressure and the latent heat of water that Victor Regnault had measured, he found the volume of steam. Steam at high temperatures came out denser than an ideal gas, as panel (b) of @fig:phs-slope shows.
 :::
 
 ::: note {for=history}
-Josiah Willard Gibbs gave the chemical potential, the condition of equal potentials and the rule of the phases in his memoir on heterogeneous substances, printed from 1875 to 1878 [@gibbs1878]. The memoir had almost no figures and few readers at first. It became known in Europe after Wilhelm Ostwald translated it into German in 1892.
+Josiah Willard Gibbs gave the chemical potential, the condition of equal potentials and the rule of the phases [@gibbs1878]. They fill his memoir on heterogeneous substances, printed from 1875 to 1878. The memoir had almost no figures and few readers at first. It became known in Europe after Wilhelm Ostwald translated it into German in 1892.
 :::
 
 ::: note {for=history}
@@ -22,7 +22,7 @@ Thomas Andrews found the critical point of carbon dioxide in the 1860s, with a g
 
 ## Where it goes
 
-Later sections of this chapter turn to the line between ice and water and to a lab in which water boils at room temperature in a syringe. Chapter 13 builds a model of a real gas, the van der Waals gas, whose isotherms have a critical point and whose loop is cut by the condition of equal chemical potentials. Chapter 14 begins the counting of states, and T2 Statistical Mechanics uses that counting to find the chemical potential of an ideal gas.
+Later sections of this chapter turn to the line between ice and water. A lab follows, in which water boils at room temperature in a syringe. Chapter 13 builds a model of a real gas, the van der Waals gas. Its isotherms have a critical point, and the condition of equal chemical potentials cuts their loop. Chapter 14 begins the counting of states, and T2 Statistical Mechanics uses that counting to find the chemical potential of an ideal gas.
 
 ## Other books
 

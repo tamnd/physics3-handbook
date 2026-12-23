@@ -13,7 +13,7 @@ Instant coffee and food for space flights are dried frozen. The food is frozen t
 :::
 
 ::: exercise exr:phs-co2-cylinder {level=2 kind=computation}
-A cylinder of \qty{1.00}{L} is filled with \qty{0.600}{kg} of carbon dioxide. Use the NIST values on the line: at \qty{293}{K}, a liquid of \qty{774.98}{kg/m^3} and a vapour of \qty{193.03}{kg/m^3}; at \qty{303}{K}, a liquid of \qty{599.86}{kg/m^3} and a vapour of \qty{339.00}{kg/m^3} [@lemmon2026]. (a) Find the volume of the liquid at \qty{293}{K}. (b) The cylinder is left in a car that warms to \qty{303}{K}. Show that the liquid then fills the whole cylinder. (c) What does the cylinder hold above \qty{304.13}{K}, and what then sets its pressure? Why do the rules allow only about \qty{0.7}{kg} of carbon dioxide in each litre of a cylinder?
+A cylinder of \qty{1.00}{L} is filled with \qty{0.600}{kg} of carbon dioxide. Use the NIST values on the line [@lemmon2026]. At \qty{293}{K} they give a liquid of \qty{774.98}{kg/m^3} and a vapour of \qty{193.03}{kg/m^3}. At \qty{303}{K} they give \qty{599.86}{kg/m^3} and \qty{339.00}{kg/m^3}. (a) Find the volume of the liquid at \qty{293}{K}. (b) The cylinder is left in a car that warms to \qty{303}{K}. Show that the liquid then fills the whole cylinder. (c) What does the cylinder hold above \qty{304.13}{K}, and what then sets its pressure? Why do the rules allow only about \qty{0.7}{kg} of carbon dioxide in each litre of a cylinder?
 :::
 
 ## The condition of equilibrium
@@ -23,7 +23,7 @@ At \qty{473.15}{K} the NIST data give $h_\mathrm{l} = \qty{852.27}{kJ/kg}$, $s_\
 :::
 
 ::: exercise exr:phs-phase-rule {level=2 kind=derivation}
-(a) Write the conditions for ice Ih, ice III and liquid water to be in balance together, and show that they fix both the temperature and the pressure. The IAPWS equations put this point at \qty{251.165}{K} and \qty{208.566}{MPa} [@iapws2011]. (b) Salt water and ice are two phases of two substances. How many variables are free, by $F = C - P + 2$? (c) Use (b) to explain why a mix of ice and salt water at the pressure of the air can sit at any temperature from \qty{0}{°C} down to about \qty{-21}{°C}, while ice and pure water sit at one.
+(a) Write the conditions for ice Ih, ice III and liquid water to be in balance together. Show that they fix both the temperature and the pressure. The IAPWS equations put this point at \qty{251.165}{K} and \qty{208.566}{MPa} [@iapws2011]. (b) Salt water and ice are two phases of two substances. How many variables are free, by $F = C - P + 2$? (c) Ice and pure water at the pressure of the air sit at one temperature. Use (b) to explain why ice and salt water can sit at any temperature from \qty{0}{°C} down to about \qty{-21}{°C}.
 :::
 
 ::: exercise exr:phs-dew {level=2 kind=computation}
@@ -41,7 +41,7 @@ Near \qty{100}{°C} the curve of the vapour pressure of water rises by \qty{3.62
 :::
 
 ::: exercise exr:phs-sublimation-slope {level=2 kind=computation}
-At the triple point of water the latent heat of melting is close to \qty{333.43}{kJ/kg}, its value at the pressure of the air [@feistel2006], and that of boiling is \qty{2500.9}{kJ/kg} [@wagner2002]. (a) Show that the latent heat of sublimation there is the sum of the two. (b) Treat the vapour as ideal and leave out the volume of the solid and the liquid. Find the slopes of the curve of sublimation and of the curve of the vapour at the triple point. (c) Which line is steeper, and by what factor? Explain the kink of @fig:phs-water-diagram at the point T.
+At the triple point of water the latent heat of melting is close to \qty{333.43}{kJ/kg}, its value at the pressure of the air [@feistel2006]. That of boiling is \qty{2500.9}{kJ/kg} [@wagner2002]. (a) Show that the latent heat of sublimation there is the sum of the two. (b) Treat the vapour as ideal and leave out the volume of the solid and the liquid. Find the slopes of the curve of sublimation and of the curve of the vapour at the triple point. (c) Which line is steeper, and by what factor? Explain the kink of @fig:phs-water-diagram at the point T.
 :::
 
 ::: exercise exr:phs-co2-latent {level=2 kind=data}

@@ -6,14 +6,14 @@ B1 took the slope of the curve of the vapour pressure as given, in @eq:bol-cc-sl
 
 ## The slope of a line
 
-On a line of the phase diagram, $\mu_1 = \mu_2$ at every point. Step along the line from $(T, p)$ to $(T + \mathrm{d}T, p + \mathrm{d}p)$. The two potentials are still equal at the new point, so they changed by the same amount.
+How steep is each line of the map? On a line of the phase diagram, $\mu_1 = \mu_2$ at every point. Step along the line from $(T, p)$ to $(T + \mathrm{d}T, p + \mathrm{d}p)$. The two potentials are still equal at the new point, so they changed by the same amount.
 
 ::: derivation der:phs-clapeyron (The slope of the line between two phases)
 By @eq:phs-dmu, the equal changes $\mathrm{d}\mu_1 = \mathrm{d}\mu_2$ read
 $$ -S_{\mathrm{m}1}\,\mathrm{d}T + V_{\mathrm{m}1}\,\mathrm{d}p = -S_{\mathrm{m}2}\,\mathrm{d}T + V_{\mathrm{m}2}\,\mathrm{d}p . $$
 Collect the terms in $\mathrm{d}p$ on one side and those in $\mathrm{d}T$ on the other:
 $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{S_{\mathrm{m}2} - S_{\mathrm{m}1}}{V_{\mathrm{m}2} - V_{\mathrm{m}1}} = \frac{\Delta s}{\Delta v} , $$
-where the last form divides the top and the bottom by the molar mass, so that $\Delta s$ and $\Delta v$ are the changes of the entropy and of the volume of a kilogram. A kilogram that goes from phase 1 to phase 2 at the temperature $T$ takes in the latent heat $L$, so $\Delta s = L/T$ by @eq:ent-melting. Hence
+where the last form divides the top and the bottom by the molar mass. So $\Delta s$ and $\Delta v$ are the changes of the entropy and the volume of a kilogram. A kilogram that goes from phase 1 to phase 2 at the temperature $T$ takes in the latent heat $L$, so $\Delta s = L/T$ by @eq:ent-melting. Hence
 $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{L}{T\,\Delta v} . $$ {#eq:phs-clapeyron}
 :::
 
@@ -34,10 +34,10 @@ $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{2256430}{373.15 \times 1.67072} = \qt
 *Check.* The data give \qty{0.097852}{MPa} at \qty{372.15}{K} and \qty{0.10509}{MPa} at \qty{374.15}{K}. Their slope is $(105090 - 97852)/2 = \qty{3619}{Pa/K}$, the same to four figures. With the ideal vapour and no liquid volume, B1 found \qty{3.56}{kPa/K}, 1.6 percent too low. Steam at \qty{100}{°C} takes 1.55 percent less room than an ideal gas, and the liquid takes away another 0.06 percent of $\Delta v$.
 :::
 
-@fig:phs-slope repeats the test along the whole line. Over the range from \qty{275}{K} to \qty{645}{K} the two slopes never differ by more than 0.30 percent, and the small gaps come from the rounding of the data. The figure also shows how the ideal form fails. It is 1.6 percent low at \qty{100}{°C}, 10 percent low at \qty{200}{°C} and 34 percent low at \qty{300}{°C}. Near the critical point it gives a ninth of the true slope, because there the vapour is almost as dense as the liquid.
+@fig:phs-slope repeats the test along the whole line. Over the range from \qty{275}{K} to \qty{645}{K} the two slopes never differ by more than 0.30 percent. The small gaps come from the rounding of the data. The figure also shows how the ideal form fails. It is 1.6 percent low at \qty{100}{°C}, 10 percent low at \qty{200}{°C} and 34 percent low at \qty{300}{°C}. Near the critical point it gives a ninth of the true slope, because there the vapour is almost as dense as the liquid.
 
 ::: figure fig:phs-slope {fig=t1-12-slope width=1}
-The slope of the curve of the vapour pressure of water, from the NIST data [@lemmon2026]. (a) The slope from @eq:phs-clapeyron with the latent heat and the two densities, as a line, and the slope of the pressures between neighbouring rows, as dots, on a scale of powers of ten. (b) The slope of the ideal form @eq:bol-cc-slope divided by the true one.
+The slope of the curve of the vapour pressure of water, from the NIST data [@lemmon2026]. (a) The slope from @eq:phs-clapeyron with the latent heat and the two densities, as a line, on a scale of powers of ten. The dots are the slopes of the pressures between neighbouring rows. (b) The slope of the ideal form @eq:bol-cc-slope divided by the true one.
 :::
 
 The NIST values all come from one equation of state for water, and any such equation obeys @eq:phs-clapeyron by its construction. So this test checks the derivation and our arithmetic, not water itself. Its use runs the other way: from a table of vapour pressures and densities, the equation gives the latent heat with no calorimeter.
@@ -54,10 +54,10 @@ $$ \ln\frac{p}{p_0} = \frac{M}{R}\left[(L_0 - \lambda T_0)\left(\frac{1}{T_0} - 
 With $\lambda = 0$ this is @eq:bol-cc.
 :::
 
-Start from the normal boiling point, $T_0 = \qty{373.124}{K}$ and $p_0 = \qty{101.325}{kPa}$, with $L_0 = \qty{2256.4}{kJ/kg}$. @fig:phs-curve compares both forms with the data. At \qty{20}{°C} the fixed latent heat gives a pressure 21.4 percent too high, and @eq:phs-cc-linear 1.3 percent. Down to \qty{1}{°C}, and up to \qty{120}{°C}, the new form stays within 1.6 percent. The error that is left comes from the vapour, which is not an ideal gas, and above \qty{150}{°C} from the latent heat, which falls faster than a line.
+Start from the normal boiling point, $T_0 = \qty{373.124}{K}$ and $p_0 = \qty{101.325}{kPa}$, with $L_0 = \qty{2256.4}{kJ/kg}$. @fig:phs-curve compares both forms with the data. At \qty{20}{°C} the fixed latent heat gives a pressure 21.4 percent too high, and @eq:phs-cc-linear 1.3 percent. Down to \qty{1}{°C}, and up to \qty{120}{°C}, the new form stays within 1.6 percent. The error that is left comes from the vapour, which is not an ideal gas. Above \qty{150}{°C} it also comes from the latent heat, which falls faster than a line.
 
 ::: figure fig:phs-curve {fig=t1-12-curve width=1}
-The saturation vapour pressure of water from the integrated forms, against the NIST data [@lemmon2026]. Both start at the normal boiling point. (a) The pressure of the data, as dots, and of the two forms, as lines, from \qty{1}{°C} to \qty{200}{°C}, on a scale of powers of ten. (b) The error of each form in percent: @eq:bol-cc with $L_0 = \qty{2256.4}{kJ/kg}$, dashed, and @eq:phs-cc-linear with $\lambda = \qty{-2.65}{kJ/(kg.K)}$, solid.
+The saturation vapour pressure of water from the integrated forms, against the NIST data [@lemmon2026]. Both start at the normal boiling point. (a) The pressure of the data (dots) and of the two forms (lines), from \qty{1}{°C} to \qty{200}{°C}, on a scale of powers of ten. (b) The error of each form in percent: @eq:bol-cc with $L_0 = \qty{2256.4}{kJ/kg}$, dashed, and @eq:phs-cc-linear with $\lambda = \qty{-2.65}{kJ/(kg.K)}$, solid.
 :::
 
 Read the other way, two points of the curve give the latent heat. That is how latent heats are often measured: a manometer and a thermometer are easier to use than a calorimeter on a boiling liquid.
@@ -70,12 +70,12 @@ $$ L = \frac{461.52 \times 0.39217}{7.7975 \times 10^{-5}} = \qty{2.3212e6}{J/kg
 With @eq:phs-clapeyron, the slope between the two points is $(70182 - 47414)/10 = \qty{2276.8}{Pa/K}$. At the middle temperature,
 $$ L = T\,\Delta v\,\frac{\mathrm{d}p}{\mathrm{d}T} = 358.15 \times 2.82478 \times 2276.8 = \qty{2.3034e6}{J/kg} . $$
 
-*Check.* The data give \qty{2295.29}{kJ/kg} at \qty{358.15}{K}. The ideal form is 1.1 percent high, because steam at \qty{85}{°C} is denser than an ideal gas. The exact form is 0.35 percent high, because the slope of a chord over \qty{10}{K} of a curve that bends upwards is steeper than its slope at the middle.
+*Check.* The data give \qty{2295.29}{kJ/kg} at \qty{358.15}{K}. The ideal form is 1.1 percent high, because steam at \qty{85}{°C} is denser than an ideal gas. The exact form is 0.35 percent high. The curve bends upwards, so its chord over \qty{10}{K} is steeper than its slope at the middle.
 :::
 
 ## The boiling point on Everest
 
-Now the question of the chapter can be answered to a few tenths of a kelvin. In 1981 a team on the top of Everest measured the pressure of the air at \qty{33.7}{kPa}, higher than the \qty{31.5}{kPa} of the standard atmosphere [@west1983].
+Now the question of the chapter can be answered to a few tenths of a kelvin. In 1981 a team on the top of Everest measured the pressure of the air [@west1983]. It was \qty{33.7}{kPa}, higher than the \qty{31.5}{kPa} of the standard atmosphere.
 
 ::: example ex:phs-everest (Water on the top of Everest)
 Find the boiling point of water at \qty{33.7}{kPa} from @eq:phs-cc-linear, with $T_0 = \qty{373.124}{K}$, $p_0 = \qty{101.325}{kPa}$, $L_0 = \qty{2256.4}{kJ/kg}$ and $\lambda = \qty{-2.65}{kJ/(kg.K)}$. Compare it with the fixed latent heat and with the data.
@@ -91,7 +91,7 @@ Find the boiling point of water at \qty{33.7}{kPa} from @eq:phs-cc-linear, with 
 The boiling point of water against the height, at the pressure of the standard atmosphere [@ussa1976]. (a) The boiling point from the NIST data [@lemmon2026], with the five places of @fig:phs-opening. The open circle marks the pressure measured on Everest in 1981 [@west1983]. (b) The error of @eq:bol-cc-boiling, dashed, and of @eq:phs-cc-linear, solid, against the data.
 :::
 
-So the answer to the question has two parts. The boiling point falls because a lower pressure lowers the chemical potential of the vapour, by @eq:phs-mu-gas, while that of the liquid hardly moves. It falls by $T\,\Delta v/L$ for each pascal, about \qty{0.28}{K} for each kilopascal near sea level and more on a mountain, where the vapour is thinner and $\Delta v$ is larger.
+So the answer to the question has two parts. The boiling point falls because a lower pressure lowers the chemical potential of the vapour, by @eq:phs-mu-gas, while that of the liquid hardly moves. It falls by $T\,\Delta v/L$ for each pascal, about \qty{0.28}{K} for each kilopascal near sea level. On a mountain it falls faster, since the vapour is thinner and $\Delta v$ is larger.
 
 ::: check chk:phs-clapeyron
 1. Use @eq:phs-clapeyron to explain why the line between ice and water leans to the left on @fig:phs-water-diagram.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.63pt" height="178.97pt" viewBox="0 0 302.63 178.97">
 <!-- figure t1-12-gibbs from figs/T1/t1-12-gibbs.py, function gibbs; fig:phs-gibbs -->
-<metadata id="m3-figure">{"name": "t1-12-gibbs", "source": "figs/T1/t1-12-gibbs.py", "function": "gibbs", "labels": ["fig:phs-gibbs"], "sha256": "c9d34b3991b57b06982a0570f44b59e837e5d8ef5d6bcae09cd11e0681852dbb", "alt": "A graph of the chemical potential in kilojoules per mole against the temperature, from 50 to 130 degrees Celsius. The line of the liquid falls slowly, from about minus 0.3 to minus 2.0. The solid line of the vapour at 101.325 kilopascals falls steeply, from about plus 5.3 to minus 5.3, and crosses the line of the liquid at 99.97 degrees. The dashed line of the vapour at 33.7 kilopascals runs about 3 kilojoules per mole lower, falls in the same way, and crosses the line of the liquid at 71.8 degrees. Both crossings are marked with dots and with dotted lines down to the axis."}</metadata>
+<metadata id="m3-figure">{"name": "t1-12-gibbs", "source": "figs/T1/t1-12-gibbs.py", "function": "gibbs", "labels": ["fig:phs-gibbs"], "sha256": "7055af48023a6c142a259e6fa15e150edd2e22fbe514900eff18fb075b2e8847", "alt": "A graph of the chemical potential in kilojoules per mole against the temperature, from 50 to 130 degrees Celsius. The line of the liquid falls slowly, from about minus 0.3 to minus 2.0. The solid line of the vapour at 101.325 kilopascals falls steeply, from about plus 5.3 to minus 5.3, and crosses the line of the liquid at 99.97 degrees. The dashed line of the vapour at 33.7 kilopascals runs about 3 kilojoules per mole lower, falls in the same way, and crosses the line of the liquid at 71.8 degrees. Both crossings are marked with dots and with dotted lines down to the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -233,37 +233,37 @@
 <use xlink:href="#glyph-1-9" x="99.743" y="162.882"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-3-5" x="29.62" y="65.406"/>
-<use xlink:href="#glyph-3-6" x="31.984" y="65.406"/>
-<use xlink:href="#glyph-3-7" x="34.411" y="65.406"/>
-<use xlink:href="#glyph-3-8" x="38.916" y="65.406"/>
-<use xlink:href="#glyph-3-6" x="43.671" y="65.406"/>
-<use xlink:href="#glyph-3-9" x="46.098" y="65.406"/>
+<use xlink:href="#glyph-3-5" x="231.81" y="85.904"/>
+<use xlink:href="#glyph-3-6" x="234.174" y="85.904"/>
+<use xlink:href="#glyph-3-7" x="236.601" y="85.904"/>
+<use xlink:href="#glyph-3-8" x="241.106" y="85.904"/>
+<use xlink:href="#glyph-3-6" x="245.861" y="85.904"/>
+<use xlink:href="#glyph-3-9" x="248.288" y="85.904"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-8" x="62.349" y="41.636"/>
-<use xlink:href="#glyph-1-10" x="66.513" y="41.636"/>
-<use xlink:href="#glyph-1-8" x="70.678" y="41.636"/>
-<use xlink:href="#glyph-1-6" x="74.842" y="41.636"/>
-<use xlink:href="#glyph-1-11" x="76.812" y="41.636"/>
-<use xlink:href="#glyph-1-12" x="80.976" y="41.636"/>
-<use xlink:href="#glyph-1-13" x="85.141" y="41.636"/>
+<use xlink:href="#glyph-1-8" x="42.304" y="27.455"/>
+<use xlink:href="#glyph-1-10" x="46.468" y="27.455"/>
+<use xlink:href="#glyph-1-8" x="50.632" y="27.455"/>
+<use xlink:href="#glyph-1-6" x="54.797" y="27.455"/>
+<use xlink:href="#glyph-1-11" x="56.767" y="27.455"/>
+<use xlink:href="#glyph-1-12" x="60.931" y="27.455"/>
+<use xlink:href="#glyph-1-13" x="65.095" y="27.455"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-3-1" x="90.798" y="41.636"/>
-<use xlink:href="#glyph-3-10" x="95.383" y="41.636"/>
-<use xlink:href="#glyph-3-11" x="100.228" y="41.636"/>
+<use xlink:href="#glyph-3-1" x="70.752" y="27.455"/>
+<use xlink:href="#glyph-3-10" x="75.338" y="27.455"/>
+<use xlink:href="#glyph-3-11" x="80.183" y="27.455"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-1-11" x="21.503" y="70.024"/>
-<use xlink:href="#glyph-1-11" x="25.667" y="70.024"/>
-<use xlink:href="#glyph-1-6" x="29.832" y="70.024"/>
-<use xlink:href="#glyph-1-7" x="31.802" y="70.024"/>
+<use xlink:href="#glyph-1-11" x="90.047" y="105.562"/>
+<use xlink:href="#glyph-1-11" x="94.211" y="105.562"/>
+<use xlink:href="#glyph-1-6" x="98.375" y="105.562"/>
+<use xlink:href="#glyph-1-7" x="100.345" y="105.562"/>
 </g>
 <g fill="#be123c">
-<use xlink:href="#glyph-3-1" x="37.459" y="70.024"/>
-<use xlink:href="#glyph-3-10" x="42.044" y="70.024"/>
-<use xlink:href="#glyph-3-11" x="46.889" y="70.024"/>
+<use xlink:href="#glyph-3-1" x="106.002" y="105.562"/>
+<use xlink:href="#glyph-3-10" x="110.588" y="105.562"/>
+<use xlink:href="#glyph-3-11" x="115.433" y="105.562"/>
 </g>
 <g fill="#be123c">
 <use xlink:href="#glyph-3-12" x="195.237" y="42.067"/>

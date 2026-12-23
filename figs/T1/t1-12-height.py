@@ -35,13 +35,13 @@ ALT = ("Two graphs against the height in kilometres, from 0 to 9. (a) The boilin
 
 @figure("t1-12-height", size=(FULL, 2.3), panels=2, alt=ALT)
 def height(a, b):
-    f = ph.Frame(a, (0, 9), (65, 102), box=(0, 0, 2.0, 1.6))
+    f = ph.Frame(a, (0, 9), (65, 106), box=(0, 0, 2.0, 1.6))
     f.axes("z", r"T_\mathrm{b}", r"\mathrm{km}", r"^\circ\mathrm{C}", xticks=[0, 3, 6, 9],
            yticks=[70, 80, 90, 100], grid=True, over=0.12)
     f.curve((ZS, [tb(isa(1e3 * z)) - 273.15 for z in ZS]), color="series1")
     for (name, z), t in zip(PLACES, TB):
         f.point(z / 1e3, t, color="series5", r=1.9)
-    for k, pos in ((0, "above right"), (1, "below left"), (2, "above right"), (3, "below left"), (4, "left")):
+    for k, pos in ((0, "above right"), (1, "above right"), (2, "above right"), (3, "below left"), (4, "left")):
         a.text(f(PLACES[k][1] / 1e3, TB[k]), PLACES[k][0], pos=pos, gap=3)
     f.point(8.849, T_MEAS, color="series5", r=1.9, hollow=True)
     a.caption = "boiling point"

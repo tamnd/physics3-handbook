@@ -39,7 +39,7 @@ In a lake in winter, the ice on top has a lower $\mu$ than the water below it. T
 
 ## Lines and points
 
-@eq:phs-equal-g is one equation in the two unknowns $T$ and $p$. Its solutions are not a region of the plane, nor a single point, but a line. Pick the temperature, and the pressure of the balance follows. This is why a boiling point belongs to each pressure, and why a cylinder of carbon dioxide has its pressure set by its temperature (@ex:phs-cylinder).
+Why does each pressure have its own boiling point? @eq:phs-equal-g is one equation in the two unknowns $T$ and $p$. Its solutions are not a region of the plane, nor a single point, but a line. Pick the temperature, and the pressure of the balance follows. This is why a boiling point belongs to each pressure, and why a cylinder of carbon dioxide has its pressure set by its temperature (@ex:phs-cylinder).
 
 Three phases in balance need $\mu_1 = \mu_2$ and $\mu_2 = \mu_3$ together. Those are two equations in two unknowns, and in general they meet at one point: the triple point of @def:phs-triple-point. Four phases of one substance would need three equations in two unknowns, which in general have no solution. So a pure substance never has four phases in balance. Gibbs counted in the same way for mixtures [@gibbs1878]. A system of $C$ substances in $P$ phases is free to change $F = C - P + 2$ of its variables and stay in balance. For one substance, $F = 3 - P$: two for one phase, one for a line, none for a triple point.
 
@@ -51,7 +51,7 @@ Three phases in balance need $\mu_1 = \mu_2$ and $\mu_2 = \mu_3$ together. Those
 The chemical potential of liquid water and of its vapour against the temperature, from the NIST data [@lemmon2026]. Both are counted from the reference of the data, in which the liquid at the triple point has zero energy and zero entropy. The solid line of the vapour is at \qty{101.325}{kPa}, and the dashed one at \qty{33.7}{kPa}, the pressure on the top of Everest [@west1983]. The line of the liquid hardly moves. The crossings mark the boiling points, \qty{99.97}{°C} and \qty{71.8}{°C}.
 :::
 
-Lower the pressure, and @eq:phs-mu-gas moves the curve of the vapour down by $RT\ln(p/p_0)$. At \qty{33.7}{kPa} and near \qty{345}{K}, that is \qty{-3.16}{kJ/mol}. The curve of the liquid moves by about a joule. The crossing slides to the left, to a lower temperature, and it slides far because the two curves meet at a shallow angle. This is the first answer to the question of the chapter: on a mountain the vapour is cheaper, so the liquid gives way to it sooner. @sec:phs-clapeyron finds how far the crossing moves.
+Lower the pressure, and @eq:phs-mu-gas moves the curve of the vapour down by $RT\ln(p/p_0)$. At \qty{33.7}{kPa} and near \qty{345}{K}, that is \qty{-3.16}{kJ/mol}. The curve of the liquid moves by about a joule. The crossing slides to the left, to a lower temperature, and it slides far because the two curves meet at a shallow angle. This is the first answer to the question of the chapter. On a mountain the vapour is cheaper, so the liquid gives way to it sooner. @sec:phs-clapeyron finds how far the crossing moves.
 
 ::: example ex:phs-steam-table (Equal potentials in the steam table)
 At \qty{373.15}{K}, the NIST data give for the liquid $h_\mathrm{l} = \qty{419.17}{kJ/kg}$ and $s_\mathrm{l} = \qty{1.3072}{kJ/(kg.K)}$. For the vapour they give $h_\mathrm{v} = \qty{2675.6}{kJ/kg}$ and $s_\mathrm{v} = \qty{7.3541}{kJ/(kg.K)}$ [@lemmon2026]. Test @eq:phs-equal-g on these numbers.
@@ -63,7 +63,7 @@ At \qty{373.15}{K}, the NIST data give for the liquid $h_\mathrm{l} = \qty{419.1
 
 ## Why a puddle dries
 
-A puddle at \qty{25}{°C} dries in an afternoon, far below the boiling point. The rule of the chemical potential says why. The vapour that matters is the water in the air, with its own partial pressure, and it is an ideal gas mixed with the air. The liquid is in balance with vapour at $p_\mathrm{s}$. Vapour at a lower pressure has a lower $\mu$, by @eq:phs-mu-gas, so the liquid gives way to it.
+Why does a puddle at \qty{25}{°C} dry in an afternoon, far below the boiling point? The rule of the chemical potential says why. The vapour that matters is the water in the air, with its own partial pressure, and it is an ideal gas mixed with the air. The liquid is in balance with vapour at $p_\mathrm{s}$. Vapour at a lower pressure has a lower $\mu$, by @eq:phs-mu-gas, so the liquid gives way to it.
 
 ::: example ex:phs-evaporation (The push of dry air)
 At \qty{25}{°C} the saturation vapour pressure of water is \qty{3169.9}{Pa} [@lemmon2026]. The air of a room holds water vapour at half this pressure: its relative humidity is 50 percent. Find $\mu_\mathrm{v} - \mu_\mathrm{l}$ for the water of a puddle in this room.

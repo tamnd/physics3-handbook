@@ -8007,10 +8007,6 @@ symbols:
     meaning: 'the pressure of the critical point'
     concept: critical-point
     volume: T1
-  - latex: 'V_\mathrm{l}'
-    macro: 'V_\mathrm{l}'
-    meaning: 'the volume of the liquid in a vessel'
-    volume: T1
   - latex: 'S_\mathrm{m}'
     macro: 'S_\mathrm{m}'
     meaning: 'the entropy of a mole'

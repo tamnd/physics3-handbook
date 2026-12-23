@@ -64,11 +64,11 @@ title: Solutions
 :::
 
 ::: solution exr:phs-co2-cylinder
-(a) With $V_\mathrm{l}$ the volume of the liquid, $774.98\,V_\mathrm{l} + 193.03\,(\qty{1.00e-3}{m^3} - V_\mathrm{l}) = \qty{0.600}{kg}$. So $V_\mathrm{l} = (0.600 - 0.19303)/581.95 = \qty{6.993e-4}{m^3}$, or \qty{0.699}{L}.
+(a) With $V$ the volume of the liquid, $774.98\,V + 193.03\,(\qty{1.00e-3}{m^3} - V) = \qty{0.600}{kg}$. So $V = (0.600 - 0.19303)/581.95 = \qty{6.993e-4}{m^3}$, or \qty{0.699}{L}.
 
-(b) At \qty{303}{K} the same balance gives $V_\mathrm{l} = (0.600 - 0.339)/260.86 = \qty{1.0005e-3}{m^3}$, more than the cylinder. The mean density, \qty{600}{kg/m^3}, exceeds that of the liquid on the line, \qty{599.86}{kg/m^3}. So the warming liquid has pushed the vapour out of existence and fills the cylinder.
+(b) At \qty{303}{K} the same balance gives $V = (0.600 - 0.339)/260.86 = \qty{1.0005e-3}{m^3}$, more than the cylinder. The mean density, \qty{600}{kg/m^3}, exceeds that of the liquid on the line, \qty{599.86}{kg/m^3}. So the warming liquid has pushed the vapour out of existence and fills the cylinder.
 
-(c) Above \qty{304.13}{K} there is no line, and the cylinder holds one fluid at the mean density. Its pressure no longer follows from the temperature; it depends on the temperature and the density, and it rises by $(\partial p/\partial T)_V$ for each kelvin, as for the water of @ex:mxr-vessel. The more is packed into each litre, the higher that pressure climbs in a hot car. A limit near \qty{0.7}{kg} for each litre keeps it below the pressure for which the cylinder is tested.
+(c) Above \qty{304.13}{K} there is no line, and the cylinder holds one fluid at the mean density. Its pressure no longer follows from the temperature; it depends on the temperature and the density. It rises by $(\partial p/\partial T)_V$ for each kelvin, as for the water of @ex:mxr-vessel. The more is packed into each litre, the higher that pressure climbs in a hot car. A limit near \qty{0.7}{kg} for each litre keeps it below the pressure for which the cylinder is tested.
 :::
 
 ::: answer exr:phs-steam-g
@@ -156,5 +156,5 @@ For (a), write $\mathrm{d}h = T\,\mathrm{d}s + v\,\mathrm{d}p$ and $\mathrm{d}s 
 :::
 
 ::: answer exr:phs-kirchhoff
-(d) $\mathrm{d}L/\mathrm{d}T \approx 2.0800 - 4.2157 = \qty{-2.14}{kJ/(kg.K)}$, against \qty{-2.65}{kJ/(kg.K)} along the line. The bracket is not zero for real steam: it grows more than an ideal gas when warmed at a fixed pressure, and that makes up the difference.
+(d) $\mathrm{d}L/\mathrm{d}T \approx 2.0800 - 4.2157 = \qty{-2.14}{kJ/(kg.K)}$, against \qty{-2.65}{kJ/(kg.K)} along the line. The bracket is not zero for real steam. Warmed at a fixed pressure, it grows more than an ideal gas, and that makes up the difference.
 :::

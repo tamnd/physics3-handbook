@@ -8,7 +8,7 @@ A pot of water on five fires, at five heights. Each pot boils at the temperature
 
 On the top of Everest a climber melts snow on a small stove and brings it to the boil. It boils at about \qty{70}{°C}. That is hot enough for tea, though the tea is weak, and far too cool for pasta, which stays hard after half an hour. In a pressure cooker at home the same water boils at about \qty{120}{°C}, and beans soften in a quarter of the time. Why does the boiling point fall with the pressure, and by how much?
 
-Chapter 7 of B1 answered the second half. It took the slope of the curve of the vapour pressure from the Clausius-Clapeyron equation and found the boiling point at each place of @fig:phs-opening. It stated that equation without a derivation and said that the derivation belongs to T1. This chapter gives it, and the reason behind it is wider than boiling. When two forms of one substance meet, as water and steam, or ice and water, or dry ice and its gas, each form has a Gibbs energy for each mole. Matter goes from the form where it is higher to the form where it is lower. The two forms can live side by side only where the two are equal.
+Chapter 7 of B1 answered the second half. It took the slope of the curve of the vapour pressure from the Clausius-Clapeyron equation and found the boiling point at each place of @fig:phs-opening. It stated that equation without a derivation and said that the derivation belongs to T1. This chapter gives it, and the reason behind it is wider than boiling. Two forms of one substance can meet, as water and steam, or ice and water, or dry ice and its gas. Each form has a Gibbs energy for each mole. Matter goes from the form where it is higher to the form where it is lower. The two forms can live side by side only where the two are equal.
 
 That one condition draws a map. For each substance, a plane of temperature and pressure splits into regions of solid, liquid and gas, with lines between them. The lines meet at one point and one of them stops at another. The slope of each line follows from the same condition, and it takes three lines of algebra. On the line between water and steam the slope gives the boiling point on a mountain. On the line between ice and water it says that ice melts when it is squeezed, though only a little.
 
@@ -18,7 +18,7 @@ The chapter starts with the maps of water and of carbon dioxide. It then turns t
 
 After this chapter you can:
 
-- read a phase diagram, find on it the triple point and the critical point, and say which phase is stable at a given temperature and pressure;
+- read a phase diagram, find its triple point and its critical point, and say which phase is stable at a given state;
 - explain why a cylinder of liquid carbon dioxide keeps its pressure until it is nearly empty;
 - define the chemical potential of a pure substance and use it to say which way matter goes between two phases;
 - derive the Clausius-Clapeyron equation from the equality of the chemical potentials, and test it on the data of water;

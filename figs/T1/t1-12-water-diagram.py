@@ -59,6 +59,6 @@ def water_diagram(c):
     f.point(TT, lg(PT), "T", pos="below right", r=2.0)
     f.point(TC, lg(PC), "C", pos="right", r=2.0)
     c.text(f(215, 5.7), "ice", pos="center")
-    c.text(f(232, 9.6), "higher ices", pos="center")
+    c.text(f(275, 9.6), "higher ices", pos="center")
     c.text(f(470, 7.6), "liquid", pos="center")
     c.text(f(480, 2.4), "vapour", pos="center")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.88pt" height="166.63pt" viewBox="0 0 244.88 166.63">
 <!-- figure t1-12-predict from figs/T1/t1-12-predict.py, function predict; fig:phs-predict -->
-<metadata id="m3-figure">{"name": "t1-12-predict", "source": "figs/T1/t1-12-predict.py", "function": "predict", "labels": ["fig:phs-predict"], "sha256": "5a36e02d067896679f8123e109d140a9e7e48ad3ab6a0cd87d920319d6a5ca52", "alt": "A tall steel cylinder labelled CO2 stands on a kitchen bench. On its valve at the top sits a round pressure gauge with a scale and a needle, but no numbers. Beside it stand two plastic bottles of soda water, one full and one empty. A label reads 20 °C, the temperature of the kitchen."}</metadata>
+<metadata id="m3-figure">{"name": "t1-12-predict", "source": "figs/T1/t1-12-predict.py", "function": "predict", "labels": ["fig:phs-predict"], "sha256": "044598523869f6f6e9bbdd1fc67f04b3618b0b82295dff749720d6b89340b507", "alt": "A tall steel cylinder labelled CO2 stands on a kitchen bench. On its valve at the top sits a round pressure gauge with a scale and a needle, but no numbers. Beside it stand two plastic bottles of soda water, one full and one empty. A label reads 20 °C, the temperature of the kitchen."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
