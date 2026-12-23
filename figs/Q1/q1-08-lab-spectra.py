@@ -85,8 +85,13 @@ def lab_spectra(a, b):
     g = panel(a, SUN, "brightness")
     for name, lam in DIPS:
         x, v = at(lam, SUN)
-        a.segment(g(x, v - 0.04), g(x, v - 0.16), color="accent", width=style.CTRL)
-        a.label(g(x, v - 0.16), name, pos="below", size="footnotesize", gap=1.5, color="accent")
+        if lam > 650:                                   # above the dip, right of the curve
+            a.segment(g(x, v + 0.04), g(x, v + 0.3), color="accent", width=style.CTRL)
+            a.label(g(x, v + 0.3), name, pos="right", size="footnotesize", gap=1.5, color="accent")
+            continue
+        drop = 0.34 if lam == 517.0 else 0.16          # Mg b lower, so that it clears H beta
+        a.segment(g(x, v - 0.04), g(x, v - drop), color="accent", width=style.CTRL)
+        a.label(g(x, v - drop), name, pos="below", size="footnotesize", gap=1.5, color="accent")
     a.caption = "sunlit paper"
     h = panel(b, FLAME, "brightness")
     b.label(h(LAM[np.argmax(FLAME)], 1.0), r"\mathrm{Na\,D}", pos="right", size="footnotesize", gap=3)

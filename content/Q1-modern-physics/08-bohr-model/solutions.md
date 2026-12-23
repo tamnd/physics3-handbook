@@ -289,7 +289,7 @@ The first factor is $\qty{27.211}{eV}$, and $r_\mathrm{p}/a_0 = 1.590 \times 10^
 :::
 
 ::: solution exr:bhr-lamp-width
-(a) The mass of a sodium atom is $22.990 \times \qty{1.6605e-27}{kg} = \qty{3.8175e-26}{kg}$. So $v = \sqrt{2k_\mathrm{B}T/m_\mathrm{a}} = \qty{619}{m/s}$. @eq:bhr-doppler-width gives $\Delta\lambda_\mathrm{D} = 1.6651 \times (619/299792458) \times \qty{588.995}{nm} = \qty{0.0020}{nm}$. (b) The gap is $\qty{589.592}{nm} - \qty{588.995}{nm} = \qty{0.597}{nm}$, about 295 times the width. (c) The spectrometer shows each line with its own width of about $\qty{1}{nm}$. It cannot see a width of $\qty{0.002}{nm}$, and it shows the pair as one line.
+(a) The mass of a sodium atom is $22.990\,m_\mathrm{u} = \qty{3.8176e-26}{kg}$. So $v = \sqrt{2k_\mathrm{B}T/m_\mathrm{a}} = \qty{619}{m/s}$. @eq:bhr-doppler-width gives $\Delta\lambda_\mathrm{D} = 1.6651 \times (v/c) \times \qty{588.995}{nm} = \qty{0.0020}{nm}$. (b) The gap is $\qty{589.592}{nm} - \qty{588.995}{nm} = \qty{0.597}{nm}$, about 295 times the width. (c) The spectrometer shows each line with its own width of about $\qty{1}{nm}$. It cannot see a width of $\qty{0.002}{nm}$, and it shows the pair as one line.
 :::
 
 ::: answer exr:bhr-lab-rydberg
@@ -301,7 +301,7 @@ The first factor is $\qty{27.211}{eV}$, and $r_\mathrm{p}/a_0 = 1.590 \times 10^
 :::
 
 ::: answer exr:bhr-lab-d-pair
-(a) $\qty{0.1546}{nm/px}$. (b) 3.9 px. (c) $\qty{0.93}{nm}$; the blur must shrink below about 4 px.
+(a) $0.1546\ \mathrm{nm/px}$. (b) 3.9 px. (c) $\qty{0.93}{nm}$; the blur must shrink below about 4 px.
 :::
 
 ::: solution exr:bhr-lab-d-pair

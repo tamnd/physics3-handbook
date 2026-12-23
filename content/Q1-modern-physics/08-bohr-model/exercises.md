@@ -133,7 +133,7 @@ A low-pressure sodium lamp of a street light holds its vapour at about $\qty{530
 ## Lab: sunlight and a salted candle
 
 ::: exercise exr:bhr-lab-rydberg (Can the phone tell the two Rydberg constants apart?) {level=2 kind=data}
-(a) Find $R_\infty - R_\mathrm{H}$ from @eq:bhr-rm, with $R_\infty = \qty{10973731.568}{m^{-1}}$ and $m_\mathrm{p}/m_\mathrm{e} = 1836.1527$. (b) The sample record of @lab:bhr-sun-and-flame gives $R_\mathrm{H} = \qty{1.09713(47)e7}{m^{-1}}$. How many standard deviations of the record is the difference? Is the record closer to $R_\mathrm{H}$ or to $R_\infty$, and does that decide anything? (c) Of the uncertainty of $\qty{0.28}{nm}$ at H$\alpha$, $\qty{0.17}{nm}$ comes from the fit. Suppose that you average many photos of the Sun with one calibration. What is the best separation you can reach, in standard deviations?
+(a) Find $R_\infty - R_\mathrm{H}$ from @eq:bhr-rm, with $R_\infty = \const[8]{R_inf}$ and $m_\mathrm{p}/m_\mathrm{e} = 1836.1527$. (b) The sample record of @lab:bhr-sun-and-flame gives $R_\mathrm{H} = \qty{1.09713(47)e7}{m^{-1}}$. How many standard deviations of the record is the difference? Is the record closer to $R_\mathrm{H}$ or to $R_\infty$, and does that decide anything? (c) Of the uncertainty of $\qty{0.28}{nm}$ at H$\alpha$, $\qty{0.17}{nm}$ comes from the fit. Suppose that you average many photos of the Sun with one calibration. What is the best separation you can reach, in standard deviations?
 :::
 
 ::: exercise exr:bhr-lab-d-pair (Why the D lines stay one) {level=1 kind=computation}

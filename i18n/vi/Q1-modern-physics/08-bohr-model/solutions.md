@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/08-bohr-model/solutions.md
-source_hash: "25395f94"
+source_hash: "b51294c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -293,7 +293,7 @@ Thừa số đầu bằng $\qty{27.211}{eV}$, và $r_\mathrm{p}/a_0 = 1{,}590 \t
 :::
 
 ::: solution exr:bhr-lamp-width
-(a) Khối lượng của một nguyên tử natri là $22{,}990 \times \qty{1.6605e-27}{kg} = \qty{3.8175e-26}{kg}$. Vậy $v = \sqrt{2k_\mathrm{B}T/m_\mathrm{a}} = \qty{619}{m/s}$. @eq:bhr-doppler-width cho $\Delta\lambda_\mathrm{D} = 1{,}6651 \times (619/299792458) \times \qty{588.995}{nm} = \qty{0.0020}{nm}$. (b) Khoảng cách là $\qty{589.592}{nm} - \qty{588.995}{nm} = \qty{0.597}{nm}$, gấp khoảng 295 lần bề rộng. (c) Quang phổ kế cho thấy mỗi vạch với bề rộng riêng của nó, khoảng $\qty{1}{nm}$. Nó không thấy được bề rộng $\qty{0.002}{nm}$, và nó cho thấy cặp vạch thành một vạch.
+(a) Khối lượng của một nguyên tử natri là $22{,}990\,m_\mathrm{u} = \qty{3.8176e-26}{kg}$. Vậy $v = \sqrt{2k_\mathrm{B}T/m_\mathrm{a}} = \qty{619}{m/s}$. @eq:bhr-doppler-width cho $\Delta\lambda_\mathrm{D} = 1{,}6651 \times (v/c) \times \qty{588.995}{nm} = \qty{0.0020}{nm}$. (b) Khoảng cách là $\qty{589.592}{nm} - \qty{588.995}{nm} = \qty{0.597}{nm}$, gấp khoảng 295 lần bề rộng. (c) Quang phổ kế cho thấy mỗi vạch với bề rộng riêng của nó, khoảng $\qty{1}{nm}$. Nó không thấy được bề rộng $\qty{0.002}{nm}$, và nó cho thấy cặp vạch thành một vạch.
 :::
 
 ::: answer exr:bhr-lab-rydberg
@@ -305,7 +305,7 @@ Thừa số đầu bằng $\qty{27.211}{eV}$, và $r_\mathrm{p}/a_0 = 1{,}590 \t
 :::
 
 ::: answer exr:bhr-lab-d-pair
-(a) $\qty{0.1546}{nm/px}$. (b) 3,9 px. (c) $\qty{0.93}{nm}$; độ nhoè phải nhỏ hơn khoảng 4 px.
+(a) $0.1546\ \mathrm{nm/px}$. (b) 3,9 px. (c) $\qty{0.93}{nm}$; độ nhoè phải nhỏ hơn khoảng 4 px.
 :::
 
 ::: solution exr:bhr-lab-d-pair

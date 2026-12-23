@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/08-bohr-model/exercises.md
-source_hash: "52b588c7"
+source_hash: "442c3ade"
 translator: agent
 reviewed_by: ""
 ---
@@ -137,7 +137,7 @@ Trong @ex:bhr-who-absorbs, ở $\qty{5772}{K}$ có 5 trong $10^9$ nguyên tử h
 ## Thực hành: ánh nắng và ngọn nến rắc muối
 
 ::: exercise exr:bhr-lab-rydberg (Điện thoại có phân biệt được hai hằng số Rydberg không?) {level=2 kind=data}
-(a) Tìm $R_\infty - R_\mathrm{H}$ theo @eq:bhr-rm, với $R_\infty = \qty{10973731.568}{m^{-1}}$ và $m_\mathrm{p}/m_\mathrm{e} = 1836{,}1527$. (b) Bản ghi mẫu của @lab:bhr-sun-and-flame cho $R_\mathrm{H} = \qty{1.09713(47)e7}{m^{-1}}$. Hiệu số trên bằng bao nhiêu độ lệch chuẩn của bản ghi? Bản ghi gần $R_\mathrm{H}$ hay gần $R_\infty$ hơn, và điều đó có quyết định được gì không? (c) Trong độ bất định $\qty{0.28}{nm}$ tại H$\alpha$, phần do đường khớp là $\qty{0.17}{nm}$. Giả sử bạn lấy trung bình nhiều ảnh Mặt Trời với cùng một phép chuẩn hoá. Hai hằng số cách nhau tối đa bao nhiêu độ lệch chuẩn?
+(a) Tìm $R_\infty - R_\mathrm{H}$ theo @eq:bhr-rm, với $R_\infty = \const[8]{R_inf}$ và $m_\mathrm{p}/m_\mathrm{e} = 1836{,}1527$. (b) Bản ghi mẫu của @lab:bhr-sun-and-flame cho $R_\mathrm{H} = \qty{1.09713(47)e7}{m^{-1}}$. Hiệu số trên bằng bao nhiêu độ lệch chuẩn của bản ghi? Bản ghi gần $R_\mathrm{H}$ hay gần $R_\infty$ hơn, và điều đó có quyết định được gì không? (c) Trong độ bất định $\qty{0.28}{nm}$ tại H$\alpha$, phần do đường khớp là $\qty{0.17}{nm}$. Giả sử bạn lấy trung bình nhiều ảnh Mặt Trời với cùng một phép chuẩn hoá. Hai hằng số cách nhau tối đa bao nhiêu độ lệch chuẩn?
 :::
 
 ::: exercise exr:bhr-lab-d-pair (Vì sao các vạch D vẫn là một) {level=1 kind=computation}

@@ -5176,11 +5176,6 @@
   dim: L^-1
   unit: 1/m
   home: Q1/08-bohr-model
-- symbol: 'n^*'
-  name: effective whole number of a level
-  dim: 1
-  unit: 1
-  home: Q1/08-bohr-model
 - symbol: '\delta'
   name: quantum defect
   dim: 1
