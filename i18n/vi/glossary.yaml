@@ -4554,6 +4554,21 @@ entries:
     home: F2
     source: translation of the English term
     note: R_B = sqrt(chi^2/(n - 1)), the scatter of results compared with their stated uncertainties; tỉ số as for other ratios
+  - en: linearized law
+    vi: định luật tuyến tính hóa
+    home: F2
+    source: translation of the English term
+    note: a law rewritten so that two measured quantities lie on a straight line
+  - en: weighted least-squares fit
+    vi: phép khớp bình phương tối thiểu có trọng số
+    home: F2
+    source: university textbooks
+    note: the line that minimizes chi^2 = sum w_i d_i^2 with w_i = 1/u^2(y_i); khớp as for curve fitting
+  - en: covariance of the fit parameters
+    vi: hiệp phương sai của các tham số khớp
+    home: F2
+    source: translation of the English term
+    note: u(A, B) = -x_w/S_xx for a straight line
   # F3, chapter 12
   - en: "Newton's law of cooling"
     vi: định luật làm nguội Newton

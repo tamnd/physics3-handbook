@@ -1,0 +1,56 @@
+# F2, chapter 9, fig:lsq-band. The value predicted by the weighted pendulum line and its standard uncertainty
+# (sec:lsq-parameter-uncertainty, ex:lsq-predict; the periods are simulated, seed 9007 of figs/F2/_f2_09.py), computed
+# from a formula. The line is the fit P of the module, T^2 = A + B L with the weights 1/u^2(T^2) alone. At x_0 the
+# slider gives y_0 = A + B x_0 and u^2(y_0) = u^2(A) + x_0^2 u^2(B) + 2 x_0 u(A, B) (eq:lsq-band), and the same without
+# the covariance term. The least u is 1/sqrt(W) = 0.0029 s^2, at the weighted centroid 0.737 m. The start, x_0 = 2 m,
+# is the still picture figs/F2/f2-09-band.py and ex:lsq-predict: y_0 = 8.37161 s^2, u(y_0) = 0.00956 s^2, and
+# 0.01565 s^2 without the covariance.
+# In (a) the band of +-u(y_0) is drawn fifty times wider, as in the still picture, with the note band x 50.
+inputs:
+  - key: x0
+    label:
+      en: "Length at which the line predicts, <var>x</var><sub>0</sub> in m"
+      vi: "Chiều dài tại đó đường dự đoán, <var>x</var><sub>0</sub> theo m"
+    min: 0
+    max: 2
+    step: 0.01
+    start: 2
+readout:
+  - key: y0
+    label: "<var>y</var><sub>0</sub> = <var>A</var> + <var>B</var><var>x</var><sub>0</sub>"
+    unit: "s²"
+    digits: 5
+  - key: uy
+    label: "<var>u</var>(<var>y</var><sub>0</sub>)"
+    unit: "s²"
+    digits: 5
+  - key: unc
+    label:
+      en: "<var>u</var>(<var>y</var><sub>0</sub>) without the covariance"
+      vi: "<var>u</var>(<var>y</var><sub>0</sub>) không có hiệp phương sai"
+    unit: "s²"
+    digits: 5
+  - key: ratio
+    label:
+      en: "ratio of the two"
+      vi: "tỉ số của hai giá trị"
+    digits: 2
+say:
+  inside:
+    en: "Simulated periods. Inside the lengths of the lab the band stays narrow; it is narrowest at the weighted centroid."
+    vi: "Chu kì mô phỏng. Trong khoảng các chiều dài của bài thực hành, dải vẫn hẹp; nó hẹp nhất tại trọng tâm có trọng số."
+  outside:
+    en: "Simulated periods. Outside the lengths of the lab the band widens, and leaving out the covariance overstates u(y0) at every x0 except 0."
+    vi: "Chu kì mô phỏng. Ngoài khoảng các chiều dài của bài thực hành, dải rộng ra, và bỏ qua hiệp phương sai làm u(y0) lớn quá mức tại mọi x0 khác 0."
+checks:
+  # the start, the still picture and ex:lsq-predict: P_Y0, P_UY0 and P_UY0_NOCOV of figs/F2/_f2_09.py
+  - in: {}
+    out: {y0: 8.371614250392572, uy: 0.009561836713789941, unc: 0.01564629226777555, ratio: 1.6363270714726488, um: 0.00288977923836506, xm: 0.736652368041727, A: 0.32679344581889014, B: 4.022410402286841, say: outside}
+  # x_0 = 0: the intercept, u = u(A) = 0.0060 s^2 (P_UY_0), the covariance term is zero
+  - in: {x0: 0}
+    out: {y0: 0.32679344581889014, uy: 0.00604957378348391, unc: 0.00604957378348391, ratio: 1.0, say: outside}
+  # inside the data, near the centroid (0.737 m): u close to its least value 0.00289 s^2
+  - in: {x0: 0.74}
+    out: {y0: 3.3033771435111525, uy: 0.0028898801666559226, unc: 0.008068529687681382, say: inside}
+  - in: {x0: 0.9}
+    out: {y0: 3.946962807877047, uy: 0.0031208502587817375, unc: 0.008874665600015605, ratio: 2.8436691491503794, say: inside}

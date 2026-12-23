@@ -591,21 +591,24 @@
 - id: linearized-law
   term:
     en: linearized law
+    vi: định luật tuyến tính hóa
   forms:
     en: [linearized laws]
-  home: F2/09-straight-line-fit
+  home: F2/09-straight-line-fit/01-lsq-linear-laws
   prerequisites: [measurement-model]
 - id: weighted-least-squares-fit
   term:
     en: weighted least-squares fit
+    vi: phép khớp bình phương tối thiểu có trọng số
   forms:
     en: [weighted least-squares fits]
-  home: F2/09-straight-line-fit
+  home: F2/09-straight-line-fit/03-lsq-weighted
   prerequisites: [weighted-mean, linearized-law]
 - id: fit-parameter-covariance
   term:
     en: covariance of the fit parameters
-  home: F2/09-straight-line-fit
+    vi: hiệp phương sai của các tham số khớp
+  home: F2/09-straight-line-fit/04-lsq-parameter-uncertainty
   prerequisites: [weighted-least-squares-fit, covariance-of-estimates]
 - id: goodness-of-fit
   term:
