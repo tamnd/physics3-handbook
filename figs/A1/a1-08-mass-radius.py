@@ -3,7 +3,8 @@ eclipsing binaries of Torres, Andersen and Gimenez (2010) (data/A1/eclipsing-bin
 both coordinates, sigma_log = sigma / (x ln 10). Filled dots: the 180 stars of the main sequence (log g >= 3.5 and not
 pre-main-sequence, binaries() of _a1_08); hollow circles: the 4 stars of low gravity and the 6 contracting stars. The
 cross is the Sun. The labels name the extremes quoted in sec:hrd-binary-masses: CM Dra B (0.214 M_sun, 0.240 R_sun),
-V3903 Sgr A (27.27 M_sun, 8.09 R_sun) and the two giants of OGLE 051019 (about 3.2 M_sun, 20 and 26 R_sun).
+V3903 Sgr A (27.27 M_sun, 8.09 R_sun) and the two giants of OGLE 051019 (about 3.2 M_sun, 20 and 26 R_sun). The labels
+of CM Dra and V3903 Sgr A sit in empty parts of the graph, with short leaders to their dots.
 
 The program checks the slope of log R against log M for the stars of the main sequence, 0.67, and the median errors of
 the mass and of the radius, 1.0 and 1.1 percent.
@@ -57,11 +58,20 @@ def mass_radius(c):
     c.path([p + (-0.07, 0), p + (0.07, 0)], color="ink", width=style.VECTOR)
     c.path([p + (0, -0.07), p + (0, 0.07)], color="ink", width=style.VECTOR)
     c.text(p, "Sun", pos="below right", gap=4, size="footnotesize", halo=True)
-    named = {("CM Dra", "B"): ("CM Dra", "right"), ("V3903 Sgr", "A"): ("V3903 Sgr A", "below"),
-             ("OGLE 051019", "A"): ("OGLE 051019", "left")}
+    # each name sits in an empty part of the graph, at (mass, radius) of the label, with a short leader to its dot
+    named = {("CM Dra", "B"): ("CM Dra", "right", (0.30, 0.19)),
+             ("V3903 Sgr", "A"): ("V3903 Sgr A", "above", (20.0, 15.0)),
+             ("OGLE 051019", "A"): ("OGLE 051019", "left", None)}
     assert all(any((r["system"], r["component"]) == k for r in S) for k in named)
     for r in S:
         key = (r["system"], r["component"])
         if key in named:
-            lab, pos = named[key]
-            c.text(f(lg(r["mass"]), lg(r["radius"])), lab, pos=pos, gap=4, size="footnotesize", halo=True)
+            lab, pos, at = named[key]
+            p = f(lg(r["mass"]), lg(r["radius"]))
+            if at is None:
+                c.text(p, lab, pos=pos, gap=4, size="footnotesize", halo=True)
+                continue
+            q = f(lg(at[0]), lg(at[1]))
+            u = (q - p) / np.hypot(*(q - p))
+            c.path([p + 0.05 * u, q], color="ink", width=style.CTRL)
+            c.text(q, lab, pos=pos, gap=1.5, size="footnotesize", halo=True)
