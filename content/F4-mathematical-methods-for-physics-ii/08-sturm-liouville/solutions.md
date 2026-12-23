@@ -323,5 +323,5 @@ For (a), use the rule of @sec:stl-shooting: a shot with $k$ zeros lies between $
 
 (c) $f_3 = \sqrt{\qty{9.81}{m/s^2} \times 18.7218/\qty{0.80}{m}}/(2\pi) = \qty{2.4115}{Hz}$, or $144.7$ swings per minute. One push per beat needs a metronome at about $145$ beats per minute.
 
-(d) Mode 3 swings faster, so each push must be quicker and smaller to keep the shape clean, and the swing dies out sooner when the hand stops. Its lower node lies only \qty{6}{cm} above the end, where the chain moves least. At 30 frames per second, a swing of mode 3 spans only $12$ frames, against $20$ for mode 2.
+(d) Mode 3 swings faster, so each push must be quicker and smaller to keep the shape clean, and the swing dies out sooner when the hand stops. Its lower node lies only \qty{6}{cm} above the end, so the swinging end passes close to it and blurs the reading. At 30 frames per second, a swing of mode 3 spans only $12$ frames, against $20$ for mode 2.
 :::

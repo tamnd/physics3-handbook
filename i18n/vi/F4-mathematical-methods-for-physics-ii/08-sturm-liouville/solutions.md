@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/solutions.md
-source_hash: "8febed06"
+source_hash: "e5190bc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,24 @@ reviewed_by: ""
 1. Giá trị này thấp hơn $f_1 = \qty{0.6701}{Hz}$ thật, điều mà không dạng thử nào cho được. Phép tính có chỗ sai, hoặc dạng thử không bằng không tại móc.
 2. Không, độ dốc ở đầu dưới để tự do. Có, dạng thử phải bằng không tại đầu được giữ.
 3. $(1 - u)^2$, với $RL = 1{,}667$ so với $1{,}875$. Nó dốc nhất ở đầu dưới và thoải dần về phía móc, giống mode thứ nhất.
+:::
+
+::: answer chk:stl-polynomials
+1. $\lambda = 3 \times 4 = 12$, và có ba không điểm, tại $0$ và $\pm 0{,}7746$.
+2. $H_1 H_3 = 16x^4 - 24x^2$, và $16 \times 3\sqrt{\pi}/4 - 24 \times \sqrt{\pi}/2 = 12\sqrt{\pi} - 12\sqrt{\pi} = 0$.
+3. Ở đó $p = 1 - x^2 = 0$, nên ngoặc vuông của @eq:stl-green bằng không với hai nghiệm hữu hạn bất kỳ. Điều kiện chỉ còn là nghiệm phải hữu hạn.
+:::
+
+::: answer chk:stl-shooting
+1. Hai không điểm đặt nó trên $\lambda_2 L = 7{,}6178$ và dưới $\lambda_3 L = 18{,}7218$.
+2. Hai mươi lần, vì $2^{-20} = 9{,}5 \times 10^{-7}$.
+3. $Z = pX'$ là lực kéo ngang lên đầu xích. Đầu tự do không có gì kéo ngang nó, nên $Z = 0$.
+:::
+
+::: answer chk:stl-chain-lab
+1. $T = 708/600 = \qty{1.1800}{s}$, nên $C = 1{,}1800/\sqrt{0{,}50} = \qty{1.6688}{s/m^{1/2}}$ và $g = 4\pi^2/(1{,}4458\,C^2) = \qty{9.805}{m/s^2}$.
+2. Lực căng và quán tính cùng tăng theo khối lượng trên mỗi mét, nên đại lượng này triệt tiêu khỏi @eq:stl-chain.
+3. Cao hơn đầu dưới $0{,}1898 \times \qty{1.2}{m} = \qty{22.8}{cm}$.
 :::
 
 ## Bài tập
@@ -214,4 +232,100 @@ Hai phần triệt tiêu nhau.
 (c) Với $m = 0{,}5$, $1{,}2$ so với $1{,}18083$, cao hơn \qty{1.62}{\%}. Với $m = 1$, $1{,}125$ so với $1{,}11603$, cao hơn \qty{0.80}{\%}; trên sợi xích dài \qty{80}{cm} đó là \qty{0.5911}{Hz} so với \qty{0.5888}{Hz}. Với $m = 2$, $1{,}07143$ so với $1{,}06807$, \qty{0.31}{\%}. Với $m = 10$, $1{,}01613$ so với $1{,}01593$, \qty{0.02}{\%}.
 
 (d) Cả hai tiến về $\lambda_1 L = 1$, tức $\omega^2 = g/L$, con lắc đơn. Hạt nặng mang gần hết khối lượng, và trọng lượng của nó giữ lực căng gần như không đổi dọc sợi xích. Khi đó sợi xích treo thẳng trong lúc đung đưa, nên dạng thử thẳng trở thành hình dạng thật.
+:::
+
+::: answer exr:stl-legendre-p3
+(a) $\lambda = 12 = 3 \times 4$. (b) $0$ và $\pm\sqrt{3/5} = \pm 0{,}7746$; theo thứ tự, $-0{,}8611 < -0{,}7746 < -0{,}3400 < 0 < 0{,}3400 < 0{,}7746 < 0{,}8611$. (c) $\tfrac{1}{2}\bigl(5 \times \tfrac{2}{5} - 3 \times \tfrac{2}{3}\bigr) = 0$.
+:::
+
+::: solution exr:stl-legendre-p3
+(a) $P_3' = \tfrac{1}{2}(15x^2 - 3)$, nên $(1 - x^2)P_3' = \tfrac{1}{2}(-15x^4 + 18x^2 - 3)$, và đạo hàm của nó là $-30x^3 + 18x$. Khi đó $\lambda P_3 = \tfrac{\lambda}{2}(5x^3 - 3x)$ khử được nó khi $5\lambda/2 = 30$, tức $\lambda = 12$. Các số hạng chứa $x$ cũng khớp: $-3\lambda/2 = -18$. Đây là $n(n + 1)$ với $n = 3$.
+
+(b) $P_3 = \tfrac{1}{2}x(5x^2 - 3)$ bằng không tại $x = 0$ và tại $x^2 = 3/5$. Mỗi không điểm của $P_3$ nằm giữa hai không điểm của $P_4$, đúng như phép đếm không điểm ở @sec:stl-eigen nói về hai mode kề nhau.
+
+(c) $\int_{-1}^{1} x\,P_3\,\mathrm{d}x = \tfrac{1}{2}\int_{-1}^{1} (5x^4 - 3x^2)\,\mathrm{d}x = \tfrac{1}{2}(2 - 2) = 0$.
+:::
+
+::: answer exr:stl-laguerre
+(a) Các số hạng cộng lại bằng không. (b) $\tfrac{1}{2}(-3! + 5 \times 2! - 6 \times 1! + 2) = 0$. (c) $x = 2 \pm \sqrt{2}$, tức $0{,}5858$ và $3{,}4142$.
+:::
+
+::: solution exr:stl-laguerre
+(a) $L_2' = x - 2$ và $L_2'' = 1$. Khi đó $x \times 1 + (1 - x)(x - 2) + (x^2 - 4x + 2) = x + (3x - x^2 - 2) + x^2 - 4x + 2 = 0$.
+
+(b) $(1 - x)(x^2 - 4x + 2) = -x^3 + 5x^2 - 6x + 2$. Có hàm trọng, mỗi $x^n$ cho $n!$, nên tích phân chồng là $\tfrac{1}{2}(-6 + 10 - 6 + 2) = 0$.
+
+(c) $x^2 - 4x + 2 = 0$ cho $x = 2 \pm \sqrt{2}$. Mode thứ ba trong dãy có hai không điểm, cả hai nằm trong $0 < x < \infty$.
+:::
+
+::: answer exr:stl-gram-legendre
+(a) $x^3 - \tfrac{3}{5}x$; các tích phân chồng với $1$ và $x^2$ bằng không nhờ đối xứng. (b) $\tfrac{5}{2}\bigl(x^3 - \tfrac{3}{5}x\bigr) = P_3$. (c) $x^3 - \tfrac{3}{2}x = H_3/8$. (d) Chỉ còn tích phân chồng với $x$, và nó phụ thuộc hàm trọng.
+:::
+
+::: solution exr:stl-gram-legendre
+(a) Tích phân chồng của $x^3$ với $1$ và với $x^2$ có hàm dưới dấu tích phân lẻ, nên bằng không trên khoảng đối xứng với hàm trọng chẵn. Phần dọc theo $x$ là $x\int x^4\,\mathrm{d}x/\int x^2\,\mathrm{d}x = x \times (2/5)/(2/3) = \tfrac{3}{5}x$. Vậy đa thức mới là $x^3 - \tfrac{3}{5}x$.
+
+(b) Tại $x = 1$ nó bằng $2/5$. Nhân với $5/2$, nó thành $\tfrac{1}{2}(5x^3 - 3x) = P_3$.
+
+(c) Với hàm trọng $e^{-x^2}$, phần dọc theo $x$ là $x \times (3\sqrt{\pi}/4)/(\sqrt{\pi}/2) = \tfrac{3}{2}x$. Vậy đáp số là $x^3 - \tfrac{3}{2}x$, và $H_3 = 8x^3 - 12x$ gấp $8$ lần nó.
+
+(d) Cả hai hàm trọng đều chẵn, nên trong cả hai trường hợp chỉ còn tích phân chồng với $x$. Độ lớn của nó là tỉ số giữa $\int x^4 w$ và $\int x^2 w$. Hàm trọng $e^{-x^2}$ trải rộng hơn nên tính nặng hơn phần $x$ lớn, và tỉ số tăng từ $3/5$ lên $3/2$.
+:::
+
+::: answer exr:stl-secant
+(a) $\Lambda = 1{,}4674$. (b) Các sai số là $2{,}2 \times 10^{-2}$, $2{,}0 \times 10^{-3}$, $1{,}5 \times 10^{-5}$ và $1{,}1 \times 10^{-8}$; hệ số giảm tăng từ $11$ lên $130$ rồi $1400$. (c) Năm bước cát tuyến, so với $26$ lần chia đôi. (d) Khi độ lệch cong mạnh, hoặc khi một bước nhảy ra ngoài khoảng kẹp.
+:::
+
+::: solution exr:stl-secant
+(a) Đường thẳng qua $(1{,}2;\ 0{,}11543)$ và $(1{,}7;\ -0{,}10041)$ cắt trục không tại $1{,}7 - (-0{,}10041) \times 0{,}5/(-0{,}21584) = 1{,}7 - 0{,}23260 = 1{,}4674$.
+
+(b) So với $\lambda_1 L = 1{,}44580$, sai số của ba phát bắn mới là $+0{,}0216$, $-0{,}0020$ và $+1{,}5 \times 10^{-5}$, còn phát thứ tư lệch $1{,}1 \times 10^{-8}$. Hệ số giữa hai bước lớn dần sau mỗi lần. Gần nghiệm, sai số của một bước xấp xỉ một hằng số nhân với tích hai sai số trước đó. Vì thế số chữ số đúng tăng khoảng $1{,}6$ lần sau mỗi bước, trong khi phép chia đôi chỉ thêm một chữ số nhị phân cho mỗi phát bắn.
+
+(c) Năm bước cát tuyến đưa sai số xuống dưới $10^{-8}$. Phép chia đôi bắt đầu từ khoảng kẹp rộng $0{,}5$ cần $0{,}5/2^k < 10^{-8}$, nên $k = 26$ lần chia đôi.
+
+(d) Khi độ lệch còn xa dạng thẳng, như gần chỗ đường cong quay đầu, cát tuyến có thể cắt trục không ở ngoài khoảng kẹp. Phát bắn sau khi ấy có thể rơi gần một giá trị riêng khác, hoặc lạc hẳn. Phép chia đôi không bao giờ rời khoảng kẹp. Một chương trình an toàn giữ khoảng kẹp và chỉ nhận bước cát tuyến khi bước ấy rơi vào trong.
+:::
+
+::: hint exr:stl-shoot-bead
+Với (a), dùng quy tắc ở @sec:stl-shooting: phát bắn có $k$ không điểm nằm giữa $\lambda_k$ và $\lambda_{k + 1}$. Với (c), so quán tính $M\omega^2$ của hạt với lực kéo ngang mà sợi xích tác dụng lên nó. Với (d), coi phần xích phía trên hạt như một sợi dây bị giữ ở hai đầu.
+:::
+
+::: answer exr:stl-shoot-bead
+(a) $10 < \lambda_2 L < 20$. (b) $f_2 = \qty{2.275}{Hz}$ và $f_2/f_1 = 3{,}864$. (c) Ở tần số $f_2$, hạt cần một lực lớn mới chuyển động được, mà sợi xích chỉ kéo ngang được một chút. (d) Mode 1 tiến về con lắc, còn mode 2 gần với mode của một sợi dây giữ hai đầu, với $\lambda_2 L \approx 1{,}5\pi^2 = 14{,}8$.
+:::
+
+::: solution exr:stl-shoot-bead
+(a) Một không điểm tại $\Lambda = 10$ đặt $10$ giữa $\lambda_1 L$ và $\lambda_2 L$. Hai không điểm tại $\Lambda = 20$ đặt $20$ giữa $\lambda_2 L$ và $\lambda_3 L$. Vậy $\lambda_2 L$ nằm trong $[10;\ 20]$, một khoảng kẹp cho phép chia đôi.
+
+(b) $f_2 = \sqrt{\qty{9.81}{m/s^2} \times 16{,}660/\qty{0.80}{m}}/(2\pi) = \qty{2.275}{Hz}$. Với $f_1 = \qty{0.5888}{Hz}$ từ @ex:stl-shoot-bead, $f_2/f_1 = \sqrt{16{,}660/1{,}11603} = 3{,}864$.
+
+(c) Điều kiện tại hạt là $X'(0) = -\lambda X(0)$. Ở mode 2, $\lambda_2 L = 16{,}660$, nên sợi xích rời hạt với độ dốc gấp $16{,}66$ lần biên độ của hạt chia cho $L$. Hạt chỉ lệch ít mà xích phía trên đã phải dốc. Nói cách khác, quán tính $M\omega^2$ của hạt ở $\omega_2$ bằng $16{,}7$ lần trọng lượng của nó cho mỗi độ lệch $L$, và lực căng chỉ đẩy được nó một chút. Vì thế hạt nằm sát trục, như một đầu bị giữ, và nút chỉ cách nó \qty{4.85}{cm}.
+
+(d) Ở mode 1, hạt nặng đung đưa như quả nặng con lắc, và $\lambda_1 L$ giảm từ $1{,}4458$ về $1$. Ở mode 2, hạt gần như đứng yên, nên sợi xích dao động giữa hai điểm gần như cố định. Lực căng của nó đi từ $\mu g L$ tại hạt tới $2\mu g L$ tại móc, trung bình khoảng $1{,}5\,\mu g L$. Một sợi dây có lực căng đó, giữ ở hai đầu, có $\omega^2 = \pi^2 \times 1{,}5\,gL/L^2$, tức $\lambda L = 1{,}5\pi^2 = 14{,}8$, gần giá trị thật $16{,}660$. Hạt kéo hai mode xa nhau ra, nên tỉ số tăng từ $2{,}2954$ lên $3{,}864$.
+:::
+
+::: answer exr:stl-lab-g
+(a) $s = \qty{2.7820}{s^2/m}$, $b = \qty{0.0013}{s^2}$, $g = \qty{9.815}{m/s^2}$. (b) $4\pi^2/s = \qty{14.19}{m/s^2}$. (c) $b$ thay đổi, một lượng $s \times \qty{5}{mm} = \qty{0.0139}{s^2}$; giá trị $g$ lấy từ hệ số góc vẫn đáng tin.
+:::
+
+::: solution exr:stl-lab-g
+(a) Năm điểm $(L, T^2)$ của bảng cho hệ số góc $s = \qty{2.7820}{s^2/m}$ và hệ số chặn $b = \qty{0.0013}{s^2}$, gần bằng không như @eq:stl-lab-period dự đoán. Vì $T^2 = 4\pi^2 L/(g\,\lambda_1 L)$, hệ số góc cho $g = 4\pi^2/(1{,}4458 \times \qty{2.7820}{s^2/m}) = \qty{9.815}{m/s^2}$. Phép khớp qua gốc toạ độ ở @sec:stl-chain-lab cho \qty{9.808}{m/s^2}; để hệ số chặn tự do thì mất bớt độ chính xác.
+
+(b) Định luật con lắc cho $g = 4\pi^2/s = \qty{14.19}{m/s^2}$, sai $1{,}4458$ lần. Định luật ấy dồn toàn bộ khối lượng về đầu dưới, nơi $\lambda_1 L = 1$. Sợi xích mang khối lượng trải dọc cả chiều dài, nên nó dao động nhanh hơn, và hệ số góc $s$ của nó nhỏ hơn $1{,}4458$ lần.
+
+(c) Chiều dài ngắn đi \qty{5}{mm} dời mọi điểm sang trái cùng một lượng. Hệ số góc giữ nguyên, còn hệ số chặn tăng thêm $s \times \qty{0.005}{m} = \qty{0.0139}{s^2}$, thành \qty{0.0152}{s^2}. Vậy giá trị $g$ lấy từ hệ số góc của phép khớp tự do vẫn đáng tin. Một phép khớp qua gốc toạ độ lúc này sẽ cho \qty{9.742}{m/s^2}, thấp hơn \qty{0.7}{\%}.
+:::
+
+::: answer exr:stl-lab-node
+(a) $S(\lambda_n x) = 0$ khi $\lambda_n x$ là một không điểm $\lambda_k L$ của $S$, với $k < n$. (b) Cao hơn đầu dưới \qty{6.18}{cm} và \qty{32.55}{cm}. (c) $f_3 = \qty{2.4115}{Hz}$, máy đếm nhịp đặt $145$ nhịp mỗi phút. (d) Nó tắt nhanh hơn, nút dưới nằm gần đầu xích, và tay phải đẩy nhanh hơn, nhẹ hơn.
+:::
+
+::: solution exr:stl-lab-node
+(a) Mode $n$ là $S(\lambda_n x)$, và móc đặt một không điểm của $S$ tại $\lambda_n L = z_n$. Cùng hàm $S$ ấy bằng không tại mọi $z_1 < z_2 < \dots$, nên $S(\lambda_n x) = 0$ ở mọi chỗ $\lambda_n x = z_k$. Trên sợi xích $x < L$, nên $z_k < z_n$ và $k = 1, \dots, n - 1$. Các nút nằm tại $x/L = z_k/z_n$.
+
+(b) Mode 3 có $x/L = 1{,}4458/18{,}7218 = 0{,}0772$ và $7{,}6178/18{,}7218 = 0{,}4069$. Trên sợi xích dài \qty{80}{cm}, đó là \qty{6.18}{cm} và \qty{32.55}{cm}.
+
+(c) $f_3 = \sqrt{\qty{9.81}{m/s^2} \times 18{,}7218/\qty{0.80}{m}}/(2\pi) = \qty{2.4115}{Hz}$, tức $144{,}7$ dao động mỗi phút. Muốn đẩy mỗi nhịp một lần thì đặt máy đếm nhịp khoảng $145$ nhịp mỗi phút.
+
+(d) Mode 3 dao động nhanh hơn, nên mỗi lần đẩy phải nhanh hơn và nhỏ hơn để giữ dạng sạch, và dao động tắt sớm hơn khi tay dừng. Nút dưới của nó chỉ cách đầu xích \qty{6}{cm}, nên đầu xích đung đưa đi sát qua nút và làm số đọc bị nhoè. Ở 30 khung hình mỗi giây, một dao động của mode 3 chỉ kéo dài $12$ khung hình, so với $20$ của mode 2.
 :::

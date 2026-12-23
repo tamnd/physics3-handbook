@@ -55,7 +55,7 @@ def polynomials(a, b):
     for n in (1, 2, 3, 4):
         for z in ZP[n]:
             f.point(float(z), 0.0, r=1.6)
-    spots = {1: (-0.75, "below right"), 2: (-0.55, "below"), 3: (-0.45, "above"), 4: (0.0, "above")}
+    spots = {1: (-0.75, "below right"), 2: (0.0, "below"), 3: (-0.45, "above"), 4: (0.0, "above")}
     for n, (x0, pos) in spots.items():
         a.label(f(x0, float(P[n](x0))), f"P_{n}", pos=pos, size="small", gap=3)
     a.caption = "Legendre"

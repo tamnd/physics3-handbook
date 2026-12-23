@@ -21,13 +21,13 @@ The ratio of the frequencies is $f_2/f_1 = \sqrt{7.6178/1.4458} = 2.2954$, far f
 
 *Kit.* A ball chain about \qty{1.2}{m} long, of the kind sold for lamp pulls and plugs, with balls a few millimetres across. A binder clip, and a shelf or a door frame to clip it to. A tape measure or a ruler marked in millimetres, and tape. A phone that films at 30 frames per second, a stand that holds it still, and an app or a computer program that steps through a video one frame at a time. A second phone with a stopwatch, and a metronome app.
 
-*Set-up.* Clip the chain to the edge of the shelf, so that the clip holds it at one point and the rest hangs free (@fig:stl-lab-setup). Tape the ruler upright on the wall behind the chain, with its zero at the lower end. Set the phone on its stand about \qty{1.5}{m} in front, square to the wall, so that the whole chain and the ruler fill the frame. To check the frame rate, film the stopwatch on the second phone for one minute, and count the frames. A phone may record a little off its label, and more so in dim light, so film in good light.
+*Set-up.* Clip the chain to the edge of the shelf, so that the clip holds it at one point and the rest hangs free (@fig:stl-lab-setup). Tape the ruler upright on the wall a few centimetres beside the chain, with its zero at the height of the lower end. Stick a strip of tape upright on the wall right behind the chain at rest, to mark its centre line. Set the phone on its stand about \qty{1.5}{m} in front, square to the wall, so that the whole chain and the ruler fill the frame. To check the frame rate, film the stopwatch on the second phone for one minute. Step to two frames 1800 apart, and read the time between them on the stopwatch. A phone may record a little off its label, and more so in dim light, so film in good light.
 
 *Steps.*
 
 1. Before you start, write down your prediction. Does the chain of \qty{80}{cm} swing faster or slower than a small ball on a thread of the same length, and by how much?
 2. Let the chain hang \qty{30}{cm} below the clip, and measure $L$ from the clip to the bottom of the last ball. Pull the lower end aside by about a tenth of $L$, with the chain held straight, and let go. A straight chain is close to the first mode (@sec:stl-expansion). Let it swing twice, so that the jolt of the release dies out, and film twenty swings.
-3. In the video, find the frame where the lower end crosses the zero line of the ruler moving to the right. Count the frames to the same crossing twenty swings later. Time the crossings at the centre, where the end moves fastest, and not at the turns, where it lingers.
+3. In the video, find the frame where the lower end crosses the tape moving to the right. Count the frames to the same crossing twenty swings later. Time the crossings at the centre, where the end moves fastest, and not at the turns, where it lingers.
 4. Repeat for $L = \qty{45}{cm}$, \qty{60}{cm}, \qty{80}{cm} and \qty{100}{cm}. Each period is $T = (\text{frames})/(30 \times 20)$ in seconds.
 5. Fit $T = C\sqrt{L}$ to the five points. Find $g$ from $C$ with $\lambda_1 L = 1.4458$, or $\lambda_1 L$ from $C$ with your local $g$.
 6. With $L = \qty{80}{cm}$, take the clip off the shelf and hold it in your hand. Set the metronome to $92$ beats per minute, and move your hand a few millimetres to the right on each beat. Adjust the rate a little until the lower end swings against the middle of the chain, with a still point between them.
@@ -39,7 +39,7 @@ Keep the swings small and the chain away from the eyes; a chain swung hard can w
 :::
 
 ::: figure fig:stl-lab-setup {fig=f4-08-lab-setup width=0.8}
-The set-up of the lab. A binder clip holds the ball chain at the edge of a shelf, and a ruler on the wall behind it has its zero at the lower end. The phone stands about \qty{1.5}{m} in front. The dashed line shows the first mode, and the dotted line the second mode with its node at $0.19\,L$.
+The set-up of the lab. A binder clip holds the ball chain at the edge of a shelf, and a ruler on the wall beside it has its zero at the height of the lower end. The phone stands about \qty{1.5}{m} in front. The dashed line shows the first mode, and the dotted line the second mode with its node at $0.19\,L$.
 :::
 
 ## Results
@@ -54,7 +54,7 @@ This page has no measured data set. The frame counts below come from @eq:stl-lab
 | 80 | 895 | 1.4917 | 2.2251 |
 | 100 | 1001 | 1.6683 | 2.7833 |
 
-A free fit of $\ln T$ against $\ln L$ gives the power $0.5001$, so the period does grow as $\sqrt{L}$. The fit of $T = C\sqrt{L}$ gives $C = \qty{1.6685(4)}{s/m^{1/2}}$ (@fig:stl-lab-periods). The points scatter about it by less than \qty{1}{ms}, the size of one frame in twenty swings. With $\lambda_1 L = 1.4458$, step 5 gives
+A free fit of $\ln T$ against $\ln L$ gives the power $0.5001$, so the period does grow as $\sqrt{L}$. The fit of $T = C\sqrt{L}$ gives $C = \qty{1.6685(4)}{s/m^{1/2}}$ (@fig:stl-lab-periods). The points scatter about it by less than \qty{1}{ms}, below the \qty{1.7}{ms} of one frame spread over twenty swings. With $\lambda_1 L = 1.4458$, step 5 gives
 $$ g = \frac{4\pi^2}{\lambda_1 L\,C^2} = \frac{4\pi^2}{1.4458 \times (\qty{1.6685}{s/m^{1/2}})^2} = \qty{9.808(5)}{m/s^2} , $$
 within \qty{0.02}{\%} of the value used. With $g = \qty{9.81}{m/s^2}$ instead, the same $C$ gives $\lambda_1 L = 1.4455$.
 
@@ -65,7 +65,7 @@ The period of the chain against its length, from the sample frame counts of the 
 In the second mode the chain of \qty{80}{cm} swings ten times in $196$ frames, so $f_2 = \qty{1.531}{Hz}$. The first mode at this length has $f_1 = 1/T = \qty{0.6704}{Hz}$, and the ratio is $2.283$. The model gives \qty{1.538}{Hz} and $2.2954$. A count of $196$ frames is good to one frame, or \qty{0.5}{\%}, so the two agree within the reading. The still point is read at \qty{15.5}{cm} above the lower end, where @eq:stl-lab-node puts it at $0.1898 \times \qty{80}{cm} = \qty{15.18}{cm}$ (@fig:stl-lab-node).
 
 ::: figure fig:stl-lab-node {fig=f4-08-lab-node width=0.8}
-The second mode of the chain of \qty{80}{cm}, with the height up the page. The accent curve is $J_0\bigl(2\sqrt{\lambda_2 x}\bigr)$, which crosses zero at \qty{15.18}{cm}. The dot with its bar is the still point read from the sample video, \qty{15.5(5)}{cm}. The dashed curve is the first mode, which has no node on the chain.
+The second mode of the chain of \qty{80}{cm}, with the height up the page. The accent curve is $J_0\bigl(2\sqrt{\lambda_2 x}\bigr)$, which crosses zero at \qty{15.18}{cm}. The dot at the left is the still point read from the sample video, \qty{15.5(5)}{cm}. The dashed curve is the first mode, which has no node on the chain.
 :::
 
 ## What the lab shows
