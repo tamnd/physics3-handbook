@@ -300,7 +300,7 @@ The nearest whole number is $k = -19$, which gives $\qty{440}{Hz} \times 2^{-19/
 ::: solution exr:mus-thirds
 (a) The pure third is $\qty{220}{Hz} \times 5/4 = \qty{275.00}{Hz}$. By @eq:mus-equal, four steps up give $\qty{220}{Hz} \times 2^{4/12} = \qty{277.18}{Hz}$.
 
-(b) The fifth harmonic of A3 is $5 \times \qty{220}{Hz} = \qty{1100}{Hz}$. In pure tuning the fourth harmonic of C-sharp 4 is $4 \times \qty{275}{Hz} = \qty{1100}{Hz}$ too, and there are no beats. In equal temperament it is $4 \times \qty{277.18}{Hz} = \qty{1108.73}{Hz}$. By @eq:mus-beats they beat at $\qty{8.73}{Hz}$.
+(b) The fifth harmonic of A3 is $5 \times \qty{220}{Hz} = \qty{1100}{Hz}$. In pure tuning the fourth harmonic of C-sharp 4 is $4 \times \qty{275}{Hz} = \qty{1100}{Hz}$ too, and there are no beats. In equal temperament it is $4 \times \qty{277.183}{Hz} = \qty{1108.73}{Hz}$. By @eq:mus-beats they beat at $\qty{8.73}{Hz}$.
 
 (c) The third harmonic of A3 is $\qty{660}{Hz}$. The pure E4 is $\qty{330}{Hz}$, whose second harmonic is also $\qty{660}{Hz}$, with no beats. Seven equal steps give $\qty{220}{Hz} \times 2^{7/12} = \qty{329.63}{Hz}$, with the second harmonic at $\qty{659.26}{Hz}$. They beat at $\qty{0.74}{Hz}$, once in more than a second. That is a slow swell, hard to hear. The equal third beats more than eight times each second, which the ear hears as a roughness.
 :::

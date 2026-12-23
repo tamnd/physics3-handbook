@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/09-music/solutions.md
-source_hash: "c1910c4a"
+source_hash: "3853ecf2"
 translator: agent
 reviewed_by: ""
 ---
@@ -304,7 +304,7 @@ Số nguyên gần nhất là $k = -19$, cho $\qty{440}{Hz} \times 2^{-19/12} = 
 ::: solution exr:mus-thirds
 (a) Quãng ba thuần là $\qty{220}{Hz} \times 5/4 = \qty{275.00}{Hz}$. Theo @eq:mus-equal, bốn bước lên cho $\qty{220}{Hz} \times 2^{4/12} = \qty{277.18}{Hz}$.
 
-(b) Hoạ âm thứ năm của A3 là $5 \times \qty{220}{Hz} = \qty{1100}{Hz}$. Khi lên dây thuần, hoạ âm thứ tư của C thăng 4 cũng là $4 \times \qty{275}{Hz} = \qty{1100}{Hz}$, và không có phách. Theo luật bình quân, nó là $4 \times \qty{277.18}{Hz} = \qty{1108.73}{Hz}$. Theo @eq:mus-beats, chúng tạo phách ở $\qty{8.73}{Hz}$.
+(b) Hoạ âm thứ năm của A3 là $5 \times \qty{220}{Hz} = \qty{1100}{Hz}$. Khi lên dây thuần, hoạ âm thứ tư của C thăng 4 cũng là $4 \times \qty{275}{Hz} = \qty{1100}{Hz}$, và không có phách. Theo luật bình quân, nó là $4 \times \qty{277.183}{Hz} = \qty{1108.73}{Hz}$. Theo @eq:mus-beats, chúng tạo phách ở $\qty{8.73}{Hz}$.
 
 (c) Hoạ âm thứ ba của A3 là $\qty{660}{Hz}$. Nốt E4 thuần là $\qty{330}{Hz}$, hoạ âm thứ hai của nó cũng là $\qty{660}{Hz}$, không có phách. Bảy bước bình quân cho $\qty{220}{Hz} \times 2^{7/12} = \qty{329.63}{Hz}$, với hoạ âm thứ hai ở $\qty{659.26}{Hz}$. Chúng tạo phách ở $\qty{0.74}{Hz}$, một lần trong hơn một giây. Đó là một đợt to lên chậm, khó nghe. Quãng ba bình quân tạo hơn tám phách mỗi giây, và tai nghe điều đó thành độ gợn.
 :::
