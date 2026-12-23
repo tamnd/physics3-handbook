@@ -13,6 +13,14 @@ title: Summary
 - The Sun's orbit. Against far quasars, Sgr A* drifts by 6.4 mas a year, the reflex of the Sun's motion. The stars near the Sun go around the centre at about $\qty{230}{km/s}$, once in about 220 million years (@ex:mwy-sun-orbit, @fig:mwy-orbit).
 - The 21 cm line. Cold hydrogen gives off radio waves at 21 cm, which pass through the dust (@fig:mwy-21cm). The Doppler shift of the line gives the radial velocity $v_\mathrm{r}$ of the gas along each line of sight (@eq:mwy-radial-velocity). At the tangent point the largest shift gives the circular speed there (@eq:mwy-tangent, @fig:mwy-tangent).
 - The rotation curve. The circular speed stays near 200 to $\qty{230}{km/s}$ from 5 to 25 kpc (@fig:mwy-rotation-curve). The curve is nearly flat. It neither falls like the speeds of the planets nor rises like a turning wheel.
+- The mass of the galaxy. The circular speed weighs the mass inside the orbit, $M(R) = v_\mathrm{c}^2 R/G$ (@eq:mwy-mass). Inside the orbit of the Sun lie about $10^{11}$ solar masses (@ex:mwy-mass-sun).
+- A flat curve. If the speed stays the same, the mass grows in proportion to the radius (@eq:mwy-flat-mass, @fig:mwy-mass-curve). The mass goes on growing where the light has ended. The whole galaxy has about $1.3 \times 10^{12}$ solar masses, 26 times the mass of its stars.
+- Other galaxies. Rubin, Ford, Roberts and others found flat rotation curves in other spirals (@fig:mwy-sparc). In NGC 3198 the stars and gas give a fifth of the mass at the last measured point (@fig:mwy-ngc3198).
+- Dark matter. The missing mass pulls but does not shine. It forms a round halo whose density falls as $1/r^2$ for a flat curve (@eq:mwy-halo-density, @fig:mwy-halo-density). What it is remains unknown.
+- The centre. Dust hides the centre in visible light, but infrared and radio get through. The radio source Sgr A* sits still at the centre (@fig:mwy-centre-zoom).
+- The S-stars. S2 circles Sgr A* every 16.0 years on an ellipse with the semi-major axis 0.125 arcseconds (@fig:mwy-s2-orbit). The third law in solar units, $M = a^3/P^2$, gives about four million suns (@eq:mwy-kepler-solar, @ex:mwy-sgr-mass). Other S-stars give the same mass (@fig:mwy-s-stars).
+- Relativity near the centre. At pericentre S2 moves at about $\qty{7700}{km/s}$. Its light shows the redshift of gravity, and its orbit turns by 12 minutes of arc each time (@fig:mwy-s2-rv, @fig:mwy-precession).
+- A black hole. Four million suns lie within 120 au, so Sgr A* is a supermassive black hole. Its Schwarzschild radius spans about 10 millionths of an arcsecond, and its ring, about 52 millionths of an arcsecond across, was imaged in 2022 (@ex:mwy-rs-angle, @fig:mwy-angles). It holds only a few millionths of the mass of the galaxy.
 
 | Quantity | Symbol | Formula | Unit |
 | --- | --- | --- | --- |
@@ -23,3 +31,7 @@ title: Summary
 | period of a circular orbit | $T$ | $2\pi R / v_\mathrm{c}$ | s |
 | radial velocity of gas at radius $R$ | $v_\mathrm{r}$ | $R_0 \sin l\, (v_\mathrm{c}(R)/R - v_0/R_0)$ | km/s |
 | circular speed at the tangent point | $v_\mathrm{c}$ | $v_\mathrm{t} + v_0 \sin l$ | km/s |
+| mass inside a circular orbit | $M(R)$ | $v_\mathrm{c}^2 R / G$ | kg |
+| density of a halo with a flat curve | $\rho$ | $v^2 / (4\pi G r^2)$ | $\mathrm{kg/m^3}$ |
+| third law in solar units | $M$ | $a^3 / P^2$ | $M_\odot$ |
+| eccentricity from the sky ellipse | $e$ | $\lvert\mathrm{C\,Sgr\,A^*}\rvert / \lvert\mathrm{CQ}\rvert$ | 1 |

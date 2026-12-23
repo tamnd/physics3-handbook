@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/10-milky-way/solutions.md
-source_hash: 12b2e10a
+source_hash: a37b4acc
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -41,6 +41,20 @@ reviewed_by: ""
 2. $T = 2\pi R/v = 2\pi \times \qty{16.4}{kpc} / \qty{230}{km/s} = \qty{4.4e8}{yr}$, gấp đôi chu kì của Mặt Trời, $\qty{2.2e8}{yr}$.
 3. $R = \qty{8.2}{kpc} \times \sin 60° = \qty{7.1}{kpc}$, và $v_\mathrm{c} = \qty{40}{km/s} + \qty{230}{km/s} \times 0.866 = \qty{239}{km/s}$.
 4. Với $v = \Omega R$, chu kì $2\pi R/v = 2\pi/\Omega$ như nhau ở mọi bán kính.
+:::
+
+::: answer chk:mwy-dark-matter
+1. Một lớp vỏ khối lượng hình cầu không tác dụng lực tổng hợp nào lên một vật ở bên trong nó, nên chỉ khối lượng bên trong quỹ đạo quyết định tốc độ.
+2. Bán kính gấp đôi chứa khối lượng gấp đôi: $2.0 \times 10^{11}\,M_\odot$.
+3. Khối lượng tỉ lệ với $v^2$, nên tỉ lệ là $(100/200)^2 = 0.25$, một phần tư.
+4. Khối lượng riêng tỉ lệ với $1/r^2$, nên ở nửa bán kính quầng đặc gấp 4 lần.
+:::
+
+::: answer chk:mwy-centre
+1. Bụi làm ánh sáng nhìn thấy mờ đi hơn 30 cấp, nhưng trong dải $K$ chỉ 2,4 cấp, còn sóng vô tuyến đi qua mà không bị mất.
+2. $P = \sqrt{a^3/M} = \sqrt{2000^3/(4.3 \times 10^6)} = \qty{43}{yr}$.
+3. Khối lượng tỉ lệ với lập phương của khoảng cách: $1.02^3 = 1.06$, nên nó tăng 6 phần trăm.
+4. Vận tốc xuyên tâm cho kích thước quỹ đạo tính bằng kilômét, còn chuyển động trên bầu trời cho kích thước đó tính bằng giây cung. Tỉ số của hai thứ là khoảng cách.
 :::
 
 ## Bài tập
@@ -127,4 +141,80 @@ Với (a), thay $v_\mathrm{c}(R) = \Omega R$ vào @eq:mwy-radial-velocity rồi 
 
 ::: solution exr:mwy-solid-wheel
 (a) Với $v_\mathrm{c}(R) = \Omega R$, tỉ số $v_\mathrm{c}(R)/R = \Omega$ như nhau ở mọi bán kính, và $v_0/R_0 = \Omega$ cũng vậy. Biểu thức trong ngoặc của @eq:mwy-radial-velocity là $\Omega - \Omega = 0$, nên $v_\mathrm{r} = 0$ với mọi đám mây và mọi $l$. (b) Một bánh xe quay mà không bị kéo giãn, nên khoảng cách từ Mặt Trời tới bất kì đám mây nào cũng giữ nguyên. Vận tốc xuyên tâm là tốc độ thay đổi của khoảng cách đó, nên nó bằng không. (c) Mọi đám mây đều đứng yên dọc theo đường ngắm, nên phổ là một đỉnh ở $v_\mathrm{r} = 0$, chỉ được mở rộng bởi các chuyển động ngẫu nhiên nhỏ của khí. Mép của nó ở $v_\mathrm{t} \approx 0$, và @eq:mwy-tangent cho $v_\mathrm{c} = v_0 \sin l = \Omega R_0 \sin l$, chính là bánh xe. Nhưng vận tốc của một đám mây không còn phụ thuộc vào vị trí của nó, nên vạch không thể vẽ bản đồ các nhánh. Các phổ thật cho thấy khí trải ra trên nhiều vận tốc, nên đĩa không quay như một bánh xe.
+:::
+
+::: answer exr:mwy-disk-halo
+(a) Khoảng $\qty{179}{km/s}$, ở $\qty{5.6}{kpc}$. (b) Khoảng $\qty{110}{km/s}$ cho đĩa và $\qty{200}{km/s}$ đo được. (c) Khoảng $\qty{170}{km/s}$. (d) $1.3 \times 10^{11}\,M_\odot$, hơn hai lần khối lượng của đĩa.
+:::
+
+::: solution exr:mwy-disk-halo
+(a) Đường cong của riêng đĩa đạt cực đại khoảng $\qty{179}{km/s}$, ở $\qty{5.6}{kpc}$, hơn hai lần độ dài thang một chút. (b) Ở $\qty{20}{kpc}$ riêng đĩa cho khoảng $\qty{110}{km/s}$, và tốc độ đo được vào khoảng $\qty{200}{km/s}$. (c) Các bình phương cộng với nhau, nên quầng phải cho $v_\mathrm{h} = \sqrt{200^2 - 110^2} = \qty{167}{km/s}$, khoảng $\qty{170}{km/s}$. (d) Theo @eq:mwy-mass, $M = (\qty{1.67e5}{m/s})^2 \times 20 \times \qty{3.086e19}{m} / G = \qty{2.6e41}{kg} = 1.3 \times 10^{11}\,M_\odot$. Con số đó gấp 2,6 lần $5 \times 10^{10}\,M_\odot$ của cả đĩa, bên trong một bán kính mà ở đó đĩa gần như đã hết. Ngay cả gần Mặt Trời, riêng đĩa cũng không đủ: nó cho $\qty{170}{km/s}$ ở đó, so với $\qty{230}{km/s}$ đo được.
+:::
+
+::: answer exr:mwy-mass-radii
+(a) $1.7 \times 10^{11}$ và $1.9 \times 10^{11}\,M_\odot$. (b) $6.6 \times 10^{10}$ và $2.2 \times 10^{10}\,M_\odot$. (c) Lớp vỏ ngoài chứa khối lượng phát ra rất ít hoặc không phát ra ánh sáng.
+:::
+
+::: solution exr:mwy-mass-radii
+(a) Theo @eq:mwy-mass, $M = (\qty{2.17e5}{m/s})^2 \times 15.2 \times \qty{3.086e19}{m} / G = \qty{3.31e41}{kg} = 1.66 \times 10^{11}\,M_\odot$. Cũng như vậy, $\qty{200}{km/s}$ ở $\qty{20.3}{kpc}$ cho $1.89 \times 10^{11}\,M_\odot$. (b) Lớp vỏ từ 8,2 tới $\qty{15.2}{kpc}$ chứa $1.66 \times 10^{11} - 1.01 \times 10^{11} = 6.6 \times 10^{10}\,M_\odot$, và lớp vỏ bên ngoài nó chứa $2.2 \times 10^{10}\,M_\odot$. (c) Lớp vỏ ngoài chứa $2.2 \times 10^{10}$ khối lượng Mặt Trời, ở nơi các ngôi sao gần như đã hết. Phần lớn khối lượng của nó phải là tối. Khối lượng bên trong một bán kính chỉ có thể tăng khi đi ra ngoài, nên tốc độ giảm không có nghĩa là khối lượng giảm.
+:::
+
+::: answer exr:mwy-ddo154
+(a) $\qty{45.5}{km/s}$ và $\qty{16.3}{km/s}$. (b) $2.9 \times 10^9$ và $3.7 \times 10^8\,M_\odot$. (c) 13 phần trăm, ít hơn 19 phần trăm của NGC 3198. (d) Khí.
+:::
+
+::: solution exr:mwy-ddo154
+(a) Ở $\qty{5.9}{kpc}$ tốc độ đo được là $\qty{45.5}{km/s}$, và khí cùng các ngôi sao cho $\qty{16.3}{km/s}$. (b) Theo @eq:mwy-mass, $M = (\qty{4.55e4}{m/s})^2 \times 5.92 \times \qty{3.086e19}{m} / G = 2.9 \times 10^9\,M_\odot$. Vật chất thường cho $(16.3/45.5)^2$ phần của con số đó, tức $3.7 \times 10^8\,M_\odot$. (c) $(16.3/45.5)^2 = 0.13$. Ở NGC 3198 tỉ lệ là $0.19$, nên thiên hà nhỏ còn bị vật chất tối chi phối nhiều hơn. (d) Ở điểm cuối riêng khí cho $\qty{15.6}{km/s}$, các ngôi sao chỉ khoảng $\qty{4}{km/s}$. Phần lớn vật chất thường của DDO 154 là khí.
+:::
+
+::: answer exr:mwy-halo-edge
+(a) $1.9 \times 10^{12}\,M_\odot$. (b) Khoảng $\qty{140}{kpc}$. (c) Theo $1/\sqrt{r}$, như các hành tinh.
+:::
+
+::: solution exr:mwy-halo-edge
+(a) Theo @eq:mwy-mass, $M = (\qty{2.00e5}{m/s})^2 \times 200 \times \qty{3.086e19}{m} / G = \qty{3.70e42}{kg} = 1.9 \times 10^{12}\,M_\odot$. (b) Khối lượng tăng tỉ lệ với bán kính, nên đường cong cần trải tới $\qty{200}{kpc} \times 1.3/1.9 = \qty{140}{kpc}$. (c) Ra ngoài quầng không có thêm khối lượng, nên tốc độ giảm như với một khối lượng điểm, $v \propto 1/\sqrt{r}$ theo @eq:circular-speed. Không đường cong đo được nào trải xa như thế: tốc độ ở đó được đo từ quỹ đạo của các thiên hà vệ tinh, và chúng chỉ cho một kết quả phỏng chừng.
+:::
+
+::: answer exr:mwy-density-curve
+(a) $M = 4\pi\rho_0 r_0^n\, r^{3-n}/(3-n)$. (b) $v^2 = GM/r \propto r^{2-n}$. (c) $n = 2$ cho một đường cong phẳng và $n = 0$ cho một bánh xe. (d) Với $n = 3$ khối lượng bên trong mọi bán kính là vô hạn.
+:::
+
+::: hint exr:mwy-density-curve
+Cộng các lớp vỏ mỏng. Một lớp vỏ bán kính $r'$ và bề dày $\mathrm{d}r'$ có thể tích $4\pi r'^2\,\mathrm{d}r'$, nên $M(r) = \int_0^r 4\pi r'^2 \rho(r')\,\mathrm{d}r'$.
+:::
+
+::: solution exr:mwy-density-curve
+(a) $M(r) = \int_0^r 4\pi r'^2 \rho_0 (r_0/r')^n\,\mathrm{d}r' = 4\pi\rho_0 r_0^n \int_0^r r'^{2-n}\,\mathrm{d}r' = \dfrac{4\pi\rho_0 r_0^n}{3-n}\, r^{3-n}$. Tích phân hữu hạn tại $r' = 0$ chỉ khi $n < 3$. (b) Theo @eq:circular-speed, $v^2 = GM/r = \dfrac{4\pi G\rho_0 r_0^n}{3-n}\, r^{2-n}$, nên $v \propto r^{1-n/2}$. (c) Với $n = 2$ số mũ bằng không và đường cong phẳng; với $n = 2$ công thức ở (b) cho $\rho = v^2/(4\pi G r^2)$, chính là @eq:mwy-halo-density. Với $n = 0$ khối lượng riêng như nhau ở mọi nơi, và $v \propto r$, bánh xe cứng ở @exr:mwy-solid-wheel. (d) Với $n = 3$ tích phân trở thành $\int \mathrm{d}r'/r'$, tăng không giới hạn khi cận dưới tiến về không. Vậy tâm sẽ chứa một khối lượng vô hạn. Ngược lại, với $n < 3$, $M$ tăng không giới hạn khi $r$ tăng. Một quầng thật phải có khối lượng riêng giảm chậm hơn $1/r^3$ gần tâm, và nhanh hơn $1/r^3$ ở xa.
+:::
+
+::: answer exr:mwy-s38
+(a) $\qty{1180}{au}$. (b) $4.4 \times 10^6\,M_\odot$. (c) Nó phù hợp với S2 tới một phần trăm.
+:::
+
+::: solution exr:mwy-s38
+(a) S38 có $a = 0.1416$ giây cung và $P = \qty{19.2}{yr}$ [@gillessen2017]. Ở khoảng cách $8300$ parsec, $a = 0.1416 \times 8300 = \qty{1175}{au}$. (b) Theo @eq:mwy-kepler-solar, $M = 1175^3/19.2^2 = 4.40 \times 10^6\,M_\odot$. (c) S2 cho $4.36 \times 10^6\,M_\odot$ với cùng khoảng cách, ít hơn một phần trăm. Hai quỹ đạo khác nhau về kích thước, hình dạng và độ nghiêng, vậy mà cho cùng một khối lượng. Vậy khối lượng nằm bên trong cả hai quỹ đạo, ở tiêu điểm chung, và rất ít khối lượng trải ra giữa chúng. Đó đúng là điều một vật đặc duy nhất sẽ cho.
+:::
+
+::: answer exr:mwy-s2-speed
+(a) $\qty{121}{au}$ và $\qty{1960}{au}$. (b) 16,2. (c) $\qty{7770}{km/s}$. (d) 2,6 phần trăm.
+:::
+
+::: solution exr:mwy-s2-speed
+(a) $r_\mathrm{p} = \qty{1040}{au} \times 0.116 = \qty{121}{au}$ và $r_\mathrm{a} = \qty{1040}{au} \times 1.884 = \qty{1960}{au}$. (b) $v_\mathrm{p}/v_\mathrm{a} = r_\mathrm{a}/r_\mathrm{p} = (1+e)/(1-e) = 1.884/0.116 = 16.2$. (c) $GM = \qty{6.674e-11}{N.m^2/kg^2} \times 4.36 \times 10^6 \times \qty{1.988e30}{kg} = \qty{5.78e26}{m^3/s^2}$. Với $r_\mathrm{p} = \qty{1.80e13}{m}$ và $a = \qty{1.56e14}{m}$, $v_\mathrm{p}^2 = \qty{5.78e26}{m^3/s^2} \times (2/\qty{1.80e13}{m} - 1/\qty{1.56e14}{m}) = \qty{6.04e13}{m^2/s^2}$, nên $v_\mathrm{p} = \qty{7770}{km/s}$, đỉnh của hình. Ở viễn điểm tốc độ nhỏ hơn 16,2 lần, $\qty{480}{km/s}$. (d) $7770/299\,792 = 0.026$, tức 2,6 phần trăm tốc độ ánh sáng.
+:::
+
+::: answer exr:mwy-redshift
+(a) $\qty{107}{km/s}$. (b) $\qty{101}{km/s}$. (c) Tổng, $\qty{208}{km/s}$, phù hợp với $\qty{200}{km/s}$ đo được. (d) Có, nhưng tổng cộng chỉ khoảng $\qty{4.5}{m/s}$.
+:::
+
+::: solution exr:mwy-redshift
+(a) $GM/(rc) = \qty{5.78e26}{m^3/s^2} / (\qty{1.80e13}{m} \times \qty{3.00e8}{m/s}) = \qty{1.07e5}{m/s} = \qty{107}{km/s}$. (b) $v^2/(2c) = (\qty{7.77e6}{m/s})^2 / (2 \times \qty{3.00e8}{m/s}) = \qty{1.01e5}{m/s} = \qty{101}{km/s}$. (c) $107 + 101 = \qty{208}{km/s}$, gần với $\qty{200}{km/s}$ đo được. Hấp dẫn Newton không dự đoán phần nào trong đó. (d) Với Trái Đất, $GM_\odot/(\qty{1}{au} \times c) = \qty{3.0}{m/s}$ và $v^2/(2c) = (\qty{29.8}{km/s})^2/(2c) = \qty{1.5}{m/s}$. Các hiệu ứng là như nhau, nhưng nhỏ hơn hàng chục nghìn lần.
+:::
+
+::: answer exr:mwy-ring
+(a) $\qty{0.43}{au}$. (b) $\qty{0.0825}{au} = \qty{1.23e10}{m}$, và $4.2 \times 10^6\,M_\odot$. (c) Ít hơn ba phần trăm, nằm trong sai số của vòng sáng.
+:::
+
+::: solution exr:mwy-ring
+(a) Ở khoảng cách $8280$ parsec, một giây cung trải 8280 au, nên bề ngang của vòng là $51.8 \times 10^{-6} \times 8280 = \qty{0.429}{au}$. (b) $R_\mathrm{S} = \qty{0.429}{au}/5.2 = \qty{0.0825}{au} = \qty{1.23e10}{m}$. Theo @eq:die-schwarzschild-radius, $R_\mathrm{S}$ bằng $\qty{2.95}{km}$ cho mỗi khối lượng Mặt Trời, nên $M = \qty{1.23e7}{km}/\qty{2.95}{km} = 4.2 \times 10^6\,M_\odot$. (c) Các ngôi sao cho $4.30 \times 10^6\,M_\odot$, nhiều hơn 3 phần trăm. Vòng sáng có độ bất định $2.3/51.8$, tức 4 phần trăm, nên hai kết quả phù hợp. Một khối lượng đến từ các quỹ đạo ở cách một nghìn đơn vị thiên văn, khối lượng kia đến từ ánh sáng sượt qua lỗ đen.
 :::

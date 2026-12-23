@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/10-milky-way/exercises.md
-source_hash: 5e5da894
+source_hash: b9807a3e
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -66,4 +66,60 @@ Các vị trí mô phỏng của Sgr A* so với các chuẩn tinh ở xa, tạo
 
 ::: exercise exr:mwy-solid-wheel (Một thiên hà quay như bánh xe) {level=3 kind=derivation}
 Giả sử đĩa quay như một bánh xe rắn, với $v_\mathrm{c}(R) = \Omega R$ cho một tốc độ góc $\Omega$ duy nhất. (a) Từ @eq:mwy-radial-velocity, chứng tỏ khí có $v_\mathrm{r} = 0$ dọc theo mọi đường ngắm. (b) Giải thích điều này mà không dùng công thức: trong một bánh xe, khoảng cách giữa các đám mây thay đổi thế nào? (c) Phổ 21 cm theo một kinh độ bất kì sẽ trông như thế nào? @eq:mwy-tangent sẽ cho gì, và vạch này không còn cho ta biết được điều gì nữa?
+:::
+
+## Vật chất tối
+
+::: exercise exr:mwy-disk-halo (Đĩa cần một quầng) {level=2 kind=data}
+@fig:mwy-exr-halo cho thấy tốc độ mà riêng các ngôi sao của đĩa sẽ tạo ra, với một đĩa mẫu khối lượng $5 \times 10^{10}\,M_\odot$ và độ dài thang $\qty{2.6}{kpc}$, bên cạnh đường cong đo được. (a) Đọc tốc độ lớn nhất của riêng đĩa, và bán kính ở đó nó đạt cực đại. (b) Ở $\qty{20}{kpc}$, đọc tốc độ của đĩa và tốc độ đo được. (c) Tốc độ do các khối lượng riêng rẽ tạo ra cộng theo bình phương, như ở @fig:mwy-ngc3198. Tìm tốc độ mà một quầng phải thêm vào ở $\qty{20}{kpc}$. (d) Tìm khối lượng của quầng bên trong $\qty{20}{kpc}$ theo @eq:mwy-mass, và so nó với khối lượng của đĩa.
+:::
+
+::: figure fig:mwy-exr-halo {fig=a1-10-exr-halo width=0.8}
+CAPTION.
+:::
+
+::: exercise exr:mwy-mass-radii (Khối lượng theo từng lớp vỏ) {level=1 kind=computation}
+Đường cong quay của Gaia và APOGEE cho $\qty{217}{km/s}$ ở $\qty{15.2}{kpc}$ và $\qty{200}{km/s}$ ở $\qty{20.3}{kpc}$ [@eilers2019]. (a) Tìm khối lượng bên trong mỗi bán kính theo @eq:mwy-mass. (b) Với đáp số của @ex:mwy-mass-sun, tìm khối lượng trong lớp vỏ từ 8,2 tới $\qty{15.2}{kpc}$ và trong lớp vỏ từ 15,2 tới $\qty{20.3}{kpc}$. (c) Rất ít ngôi sao nằm ngoài $\qty{15}{kpc}$. Khối lượng của lớp vỏ ngoài cho bạn biết điều gì?
+:::
+
+::: exercise exr:mwy-ddo154 (Một thiên hà nhỏ) {level=2 kind=data}
+@fig:mwy-exr-ddo154 cho thấy đường cong quay của thiên hà nhỏ DDO 154, cùng với tốc độ mà riêng khí và các ngôi sao của nó sẽ tạo ra [@lelli2016]. (a) Đọc cả hai tốc độ ở điểm cuối, cách tâm $\qty{5.9}{kpc}$. (b) Tìm khối lượng bên trong bán kính đó từ mỗi tốc độ, theo @eq:mwy-mass. (c) Vật chất thường chiếm phần nào trong khối lượng? So với NGC 3198. (d) Trong DDO 154, khí hay các ngôi sao cho phần lớn hơn của tốc độ?
+:::
+
+::: figure fig:mwy-exr-ddo154 {fig=a1-10-exr-ddo154 width=0.8}
+CAPTION.
+:::
+
+::: exercise exr:mwy-halo-edge (Quầng kết thúc ở đâu?) {level=2 kind=estimation}
+Giả sử đường cong quay vẫn phẳng ở $\qty{200}{km/s}$ ra tới bán kính $r_\mathrm{h}$, nơi quầng kết thúc. (a) Tìm khối lượng bên trong $r_\mathrm{h}$ với $r_\mathrm{h} = \qty{200}{kpc}$. (b) Toàn bộ thiên hà có khoảng $1.3 \times 10^{12}\,M_\odot$ [@blandhawthorn2016]. Đường cong phẳng phải trải xa tới đâu để chứa khối lượng đó? (c) Ra ngoài quầng, tốc độ sẽ giảm theo bán kính như thế nào?
+:::
+
+::: exercise exr:mwy-density-curve (Từ khối lượng riêng tới đường cong) {level=3 kind=derivation}
+Một quầng hình cầu có khối lượng riêng $\rho(r) = \rho_0 (r_0/r)^n$, với $\rho_0$ và $r_0$ là hằng số. (a) Tìm khối lượng $M(r)$ bên trong bán kính $r$, với $n < 3$. (b) Tìm tốc độ tròn theo @eq:circular-speed, và chứng tỏ rằng $v \propto r^{1-n/2}$. (c) Giá trị $n$ nào cho một đường cong phẳng, và giá trị nào cho tốc độ của một bánh xe cứng? (d) $n = 3$ làm gì với khối lượng, và vì sao một quầng không thể giữ khối lượng riêng đó ở mọi bán kính?
+:::
+
+## Tâm thiên hà
+
+::: exercise exr:mwy-s38 (Một ngôi sao thứ hai cân Sgr A*) {level=2 kind=data}
+@fig:mwy-exr-s38 cho thấy quỹ đạo của ngôi sao S38 trên bầu trời, cùng chu kì và bán trục lớn của nó [@gillessen2017]. (a) Đổi bán trục lớn ra đơn vị thiên văn ở $\qty{8.3}{kpc}$. (b) Tìm khối lượng của Sgr A* theo @eq:mwy-kepler-solar. (c) So nó với khối lượng tìm từ S2 ở @ex:mwy-sgr-mass. Vì sao sự phù hợp này quan trọng?
+:::
+
+::: figure fig:mwy-exr-s38 {fig=a1-10-exr-s38 width=0.8}
+CAPTION.
+:::
+
+::: exercise exr:mwy-s2-speed (Tốc độ của S2) {level=2 kind=data}
+@fig:mwy-exr-s2-speed cho thấy tốc độ của S2 trong một vòng quỹ đạo, tính từ các yếu tố quỹ đạo của nó. Lấy $a = \qty{1040}{au}$, $e = 0.884$ và $M = 4.36 \times 10^6\,M_\odot$. (a) Tìm khoảng cách từ S2 tới Sgr A* ở cận điểm, $a(1-e)$, và ở viễn điểm, $a(1+e)$. (b) Mômen động lượng không đổi, nên ở hai đầu quỹ đạo $v_\mathrm{p} r_\mathrm{p} = v_\mathrm{a} r_\mathrm{a}$. Tìm tỉ số của hai tốc độ. (c) Tìm tốc độ ở cận điểm từ $v^2 = GM(2/r - 1/a)$, và so với hình. (d) Nó bằng bao nhiêu phần tốc độ ánh sáng?
+:::
+
+::: figure fig:mwy-exr-s2-speed {fig=a1-10-exr-s2-speed width=0.8}
+CAPTION.
+:::
+
+::: exercise exr:mwy-redshift (Dịch chuyển đỏ do hấp dẫn) {level=2 kind=computation}
+Lấy cận điểm ở @exr:mwy-s2-speed: S2 cách một khối lượng $4.36 \times 10^6\,M_\odot$ là $\qty{121}{au}$, và chuyển động với tốc độ $\qty{7770}{km/s}$. (a) Ánh sáng leo ra khỏi lực hút của một khối lượng bị dịch về phía đỏ một lượng ứng với tốc độ $GM/(rc)$. Tìm nó. (b) Một đồng hồ đang chuyển động thì chạy chậm, thêm vào độ dịch $v^2/(2c)$. Tìm nó. (c) So tổng với $\qty{200}{km/s}$ mà nhóm GRAVITY đo được [@gravity2018]. (d) Các hiệu ứng này có xuất hiện trên quỹ đạo của Trái Đất quanh Mặt Trời không?
+:::
+
+::: exercise exr:mwy-ring (Vòng sáng của Sgr A*) {level=1 kind=computation}
+Vòng sáng của Sgr A* có bề ngang $51.8$ phần triệu giây cung [@eht2022], và khoảng cách tới nó là $\qty{8.28}{kpc}$ [@gravity2021]. (a) Đổi góc này ra kích thước tính bằng đơn vị thiên văn. (b) Bề ngang của vòng bằng 5,2 lần bán kính Schwarzschild. Tìm $R_\mathrm{S}$ và, theo @eq:die-schwarzschild-radius, khối lượng. (c) So nó với khối lượng tìm từ quỹ đạo các ngôi sao, $4.30 \times 10^6\,M_\odot$ [@gravity2022].
 :::
