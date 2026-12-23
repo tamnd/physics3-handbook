@@ -130,6 +130,9 @@ symbols:
       # T1 chapter 3, Heat and work
       - scope: T1/03-heat-and-work
         meaning: the number of turns of the tube
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the centre of curvature of the reduced eye'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the yearly number of earthquakes of magnitude M or more'
@@ -435,6 +438,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the part of the step of temperature still to come
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the angle that an object covers at the eye'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -925,6 +931,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the number of atoms per unit volume'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the index behind the surface of the reduced eye'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the number of points of the data'
@@ -1364,6 +1373,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the thickness of a slab
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the tube length of a microscope'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1828,6 +1840,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the metabolic rate'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the power of the eye or of a lens, in dioptres'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the power of an animal at rest'
@@ -2516,6 +2531,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the energy of the photon before the collision'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the exit pupil'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the energy of an earthquake'
@@ -2555,6 +2573,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the root mean square angle after many atoms'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the largest angle that an object covers at the eye without help'
   - latex: 'r_\mathrm{g}'
     macro: 'r_\mathrm{g}'
     meaning: the radius of gyration
@@ -3008,6 +3029,9 @@ symbols:
       # T1 chapter 3, Heat and work
       - scope: T1/03-heat-and-work
         meaning: the height of one fall of the shot
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the height of an object'
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat transfer coefficient
@@ -3812,6 +3836,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the molar gas constant
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the radius of the surface of the reduced eye'
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal resistance
@@ -3897,6 +3924,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the exponent of an allometric law'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the half-angle of the cone of rays that enters the objective'
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the angle between the normal at the point of hit and the line of the marble'
@@ -5183,6 +5213,10 @@ symbols:
     macro: 'M_\mathrm{A}'
     meaning: the mass of the star A of a double star
     volume: A1
+    local:
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the angular magnification'
   - latex: 'M_\mathrm{B}'
     macro: 'M_\mathrm{B}'
     meaning: the mass of the star B of a double star
@@ -5369,6 +5403,9 @@ symbols:
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the diameter of a ball'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the diameter of the objective'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -5968,6 +6005,10 @@ symbols:
     macro: '\theta'''
     meaning: 'the angle of the ray in the core, from the axis'
     volume: E3
+    local:
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the angle of a beam that leaves a telescope'
   - latex: '\theta_\mathrm{a}'
     macro: '\theta_\mathrm{a}'
     meaning: 'the acceptance angle of a fibre'
@@ -5976,6 +6017,10 @@ symbols:
     macro: '\mathrm{NA}'
     meaning: 'the numerical aperture of a fibre'
     volume: E3
+    local:
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the numerical aperture of an objective'
   - latex: 'P_\mathrm{in}'
     macro: 'P_\mathrm{in}'
     meaning: 'the power that enters a fibre'
@@ -6069,6 +6114,43 @@ symbols:
   - latex: 'V_2'
     macro: 'V_2'
     meaning: 'the Abbe number of the flint glass'
+    volume: E3
+  # E3 Optics, chapter 4
+  - latex: 'd_\mathrm{np}'
+    macro: 'd_\mathrm{np}'
+    meaning: 'the standard near point, 25 cm'
+    volume: E3
+  - latex: 'f_\mathrm{o}'
+    macro: 'f_\mathrm{o}'
+    meaning: 'the focal length of the objective'
+    volume: E3
+  - latex: 'f_\mathrm{e}'
+    macro: 'f_\mathrm{e}'
+    meaning: 'the focal length of the eyepiece'
+    volume: E3
+  - latex: 'F_\mathrm{o}'
+    macro: 'F_\mathrm{o}'
+    meaning: 'the focal point in front of the objective'
+    volume: E3
+  - latex: 'F''_\mathrm{o}'
+    macro: 'F''_\mathrm{o}'
+    meaning: 'the focal point behind the objective'
+    volume: E3
+  - latex: 'F_\mathrm{e}'
+    macro: 'F_\mathrm{e}'
+    meaning: 'the focal point in front of the eyepiece'
+    volume: E3
+  - latex: 'I_1'
+    macro: 'I_1'
+    meaning: 'the image made by the first lens'
+    volume: E3
+  - latex: 'm_\mathrm{o}'
+    macro: 'm_\mathrm{o}'
+    meaning: 'the lateral magnification of the objective'
+    volume: E3
+  - latex: 'D_\mathrm{ep}'
+    macro: 'D_\mathrm{ep}'
+    meaning: 'the diameter of the exit pupil'
     volume: E3
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'
