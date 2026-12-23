@@ -1,0 +1,13 @@
+key: parsons2017
+type: article
+authors: [S. G. Parsons, B. T. Gänsicke, T. R. Marsh, R. P. Ashley, M. C. P. Bours, E. Breedt, M. R. Burleigh, C. M. Copperwheat, V. S. Dhillon, M. Green, L. K. Hardy, J. J. Hermes, P. Irawati, P. Kerry, S. P. Littlefair, M. J. McAllister, S. Rattanasoon, A. Rebassa-Mansergas, D. I. Sahman, M. R. Schreiber]
+title: "Testing the white dwarf mass-radius relationship with eclipsing binaries"
+journal: Monthly Notices of the Royal Astronomical Society
+volume: 470
+number: 4
+year: 2017
+pages: "4473-4492"
+doi: 10.1093/mnras/stx1522
+url: https://arxiv.org/abs/1706.05016
+open: true
+note: Measures the masses and radii of 16 white dwarfs in detached eclipsing binaries, to a mean precision of 2.4 percent in mass and 2.7 percent in radius, and with earlier measurements of 10 more collects them in its Table 2. The radii agree with theory; those below 0.48 solar masses fit helium cores and those above 0.52 solar masses fit carbon-oxygen cores. A1 Chapter 9 uses Table 2 through data/A1/white-dwarf-masses.

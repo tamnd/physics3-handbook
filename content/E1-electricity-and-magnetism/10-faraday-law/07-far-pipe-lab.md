@@ -9,7 +9,7 @@ title: "Lab: a magnet in a pipe"
 :::
 
 ::: lab lab:far-magnet-pipe (A magnet in a copper pipe and an aluminium pipe) {kind=home kit=phone}
-*Kit.* A phone with phyphox. A copper pipe and an aluminium pipe, each about \qty{1}{m} long, with the same inner diameter, about \qty{15}{mm}. A cylinder magnet of neodymium that falls freely through both, about \qty{10}{mm} across, or a stack of disc magnets. A pen, a ceramic tile, a tape measure, a clamp or tape. A plastic tube or a rolled sheet of paper of the same bore, for a check. A vernier caliper if you have one; otherwise a ruler.
+*Kit.* A phone with phyphox. A copper pipe and an aluminium pipe, each about \qty{1}{m} long, with the same inner diameter, about \qty{15}{mm}. A cylinder magnet of neodymium that fits loosely in both, about \qty{10}{mm} across, or a stack of disc magnets. A pen, a ceramic tile, a tape measure, a clamp or tape. A plastic tube or a rolled sheet of paper of the same bore, for a check. A vernier caliper if you have one; otherwise a ruler.
 
 *Steps.*
 

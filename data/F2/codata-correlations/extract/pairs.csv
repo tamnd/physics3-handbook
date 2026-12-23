@@ -1,0 +1,11 @@
+first,second,r,y,p1,p2,u_r_first,u_r_second,u_r_y_with_r,u_r_y_if_independent,codata_constant_y,u_r_y_published
+me,mp,0.99845,m_p/m_e,-1,1,3.07e-10,3.11e-10,1.8e-11,4.37e-10,mpsme,1.74e-11
+me,u,0.99839,m_e/m_u = A_r(e),1,-1,3.07e-10,3.13e-10,1.9e-11,4.39e-10,are,1.77e-11
+mp,u,0.99965,m_p/m_u = A_r(p),1,-1,3.11e-10,3.13e-10,8.6e-12,4.41e-10,mpu,8.24e-12
+mp,mn,0.61281,m_n/m_p,-1,1,3.11e-10,5.07e-10,4.0e-10,5.95e-10,mnsmp,3.99e-10
+mp,md,0.99991,m_d/m_p,-1,1,3.11e-10,2.99e-10,1.2e-11,4.31e-10,mdsmp,4.20e-12
+me,mmu,0.00014,m_mu/m_e,-1,1,3.07e-10,2.23e-08,2.2e-08,2.23e-08,mmusme,2.22e-08
+alph,me,-0.99999,alpha^2 m_e = 2 h R_inf / c,2,1,1.51e-10,3.07e-10,6.1e-12,4.31e-10,,
+alph,bohrrada0,0.99998,a_0/alpha = 1/(4 pi R_inf),-1,1,1.51e-10,1.55e-10,4.3e-12,2.16e-10,,
+alph,ae,0.97556,a_e/alpha,-1,1,1.51e-10,1.55e-10,3.4e-11,2.16e-10,,
+ryd,rp,0.51503,r_p/R_inf,-1,1,1.09e-12,7.61e-04,7.6e-04,7.61e-04,,

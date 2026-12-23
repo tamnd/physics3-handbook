@@ -1,7 +1,7 @@
 ---
 title: Dòng chảy trong mặt phẳng
 source: content/F4-mathematical-methods-for-physics-ii/01-analytic/04-anf-flows.md
-source_hash: "850d13db"
+source_hash: "e2abf245"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ với tốc độ $q$. Các đường mức của hàm dòng $\psi$ là các đ�
 Ba dòng chảy là những viên gạch cho mọi dòng khác (@fig:anf-elementary). Một *dòng chảy đều* với tốc độ $U$ dọc theo $x$ có $\Phi = Uz$. Một *nguồn* phát ra thể tích $m$ trên một đơn vị thời gian và một đơn vị bề sâu có $\Phi = (m/2\pi)\ln z$: vận tốc hướng ra xa gốc với tốc độ $m/(2\pi s)$, nên thể tích $m$ đi qua mọi đường tròn. Một *xoáy* với lưu số $\Gamma$ có $\Phi = -(i\Gamma/2\pi)\ln z$, với $\phi = \Gamma\theta/2\pi$: chất lỏng quay quanh gốc ngược chiều kim đồng hồ với tốc độ $\Gamma/(2\pi s)$. Nguồn và xoáy đổi vai trò của $\phi$ và $\psi$ cho nhau, và trong mỗi trường hợp, lát cắt của lôgarit có một ý nghĩa. Với nguồn, $\psi$ nhảy một lượng $m$, thể tích đi qua một đường cong kín bao quanh nguồn. Với xoáy, $\phi$ nhảy một lượng $\Gamma$, lưu số $\oint \mathbf{v}\cdot\mathrm{d}\mathbf{r}$ quanh nó.
 
 ::: figure fig:anf-elementary {fig=f4-01-elementary width=1 interactive=flow-builder}
-Ba viên gạch của dòng chảy phẳng: các đường dòng (màu mực, mũi tên theo chiều dòng chảy) và các đường mức của $\phi$ (nét đứt). (a) Dòng chảy đều $\Phi = Uz$. (b) Nguồn $\Phi = (m/2\pi)\ln z$: các tia và các đường tròn. (c) Xoáy $\Phi = -(i\Gamma/2\pi)\ln z$, ngược chiều kim đồng hồ: các đường tròn và các tia. Trong hình động, các thanh trượt đặt $U$, $m$ và $\Gamma$, và dòng chảy của tổng của chúng cùng các điểm dừng của nó thay đổi theo.
+Ba viên gạch của dòng chảy phẳng: các đường dòng (màu mực, mũi tên theo chiều dòng chảy) và các đường mức của $\phi$ (nét đứt). (a) Dòng chảy đều $\Phi = Uz$. (b) Nguồn $\Phi = (m/2\pi)\ln z$: các tia và các đường tròn. (c) Xoáy $\Phi = -(i\Gamma/2\pi)\ln z$, ngược chiều kim đồng hồ: các đường tròn và các tia. Trong hình động, các thanh trượt đặt $U$, $m$ và $\Gamma$, và dòng chảy tổng cùng điểm dừng thay đổi theo.
 :::
 
 ## Dòng chảy qua một hình trụ
@@ -29,7 +29,7 @@ $$ q = 2U|\sin\theta| , $$ {#eq:anf-cylinder-speed}
 gấp đôi tốc độ của dòng chảy ở đỉnh và ở đáy (@fig:anf-cylinder).
 
 Áp suất suy ra từ định luật Bernoulli. Trong một dòng chảy lí tưởng dừng không có xoáy, $p + \tfrac{1}{2}\rho q^2$ có cùng một giá trị tại mọi điểm, nên với áp suất $p_\infty$ của dòng chảy ở xa,
-$$ p - p_\infty = \tfrac{1}{2}\rho\,(U^2 - q^2) = \tfrac{1}{2}\rho U^2\,(1 - 4\sin^2\theta) \quad\text{on the wall} . $$ {#eq:anf-pressure}
+$$ p - p_\infty = \tfrac{1}{2}\rho\,(U^2 - q^2) = \tfrac{1}{2}\rho U^2\,(1 - 4\sin^2\theta) \quad\text{trên thành} . $$ {#eq:anf-pressure}
 Áp suất cao nhất tại các điểm dừng và thấp nhất ở đỉnh và ở đáy. Nó có cùng giá trị tại $\theta$ và tại $\pi - \theta$, phía trước và phía sau. Vậy áp suất đẩy vào mặt trước của hình trụ mạnh đúng bằng nó đẩy vào mặt sau, và lực tổng hợp dọc theo dòng chảy bằng không. Kết quả này của dòng chảy lí tưởng, do d'Alembert tìm ra [@dalembert1752], mâu thuẫn với mọi dòng chảy thật, nơi một hình trụ chịu một lực cản (@mis:anf-pushes-cylinder). Dòng chảy lí tưởng bỏ qua lớp mỏng sát thành, nơi độ nhớt tác dụng, và sau một hình trụ thật, dòng chảy tách khỏi thành và áp suất ở phía sau vẫn thấp.
 
 ::: figure fig:anf-cylinder {fig=f4-01-cylinder width=1}

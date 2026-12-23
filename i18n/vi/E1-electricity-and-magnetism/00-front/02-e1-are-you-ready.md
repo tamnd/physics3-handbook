@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bài kiểm tra này kiểm tra các kỹ năng mà cuốn sách dùng từ M1 Cơ học và từ Math 3.0 N2 Giải tích nhiều biến (math3:N2). Bài có 15 câu hỏi. Hãy làm chúng với một cây bút chì, một máy tính bỏ túi và không có trợ giúp nào khác. Phần lớn mọi người cần khoảng 45 phút. Đáp án ở cuối sách, trong @sec:e1-answers, và mỗi đáp án nêu chương của M1 hoặc của Math 3.0 dạy kỹ năng đó.
+Bài kiểm tra này kiểm tra các kĩ năng mà cuốn sách dùng từ M1 Cơ học và từ Math 3.0 N2 Giải tích nhiều biến (math3:N2). Bài có 15 câu hỏi. Hãy làm chúng với một cây bút chì, một máy tính bỏ túi và không có trợ giúp nào khác. Phần lớn mọi người cần khoảng 45 phút. Đáp án ở cuối sách, trong @sec:e1-answers, và mỗi đáp án nêu chương của M1 hoặc của Math 3.0 dạy kĩ năng đó.
 
 Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chương 1. Nếu bạn làm sai một câu, hãy đọc chương mà đáp án của câu đó nêu, trước khi bạn đến chương của cuốn sách này cần nó. Các Câu 1, 2, 8 và 9 cần từ Chương 1 trở đi. Các Câu 12, 13 và 15 cần cho các Chương 2 và 3. Các Câu 3, 4, 10 và 11 cần cho Chương 4. Câu 6 cần cho các Chương 6 và 10, Câu 7 cho Chương 7, Câu 14 cho các Chương 3, 8 và 12, và Câu 5 cho Chương 11.
 
@@ -38,7 +38,7 @@ Nếu bạn làm đúng từ 12 câu trở lên, hãy bắt đầu với Chươn
 
 ## Tích phân
 
-12. Tìm thông lượng của $\mathbf{F} = (x, y, z)$ đi ra khỏi mặt cầu bán kính $R$ có tâm tại gốc tọa độ, trước hết từ tích phân mặt, sau đó từ định lý divergence.
+12. Tìm thông lượng của $\mathbf{F} = (x, y, z)$ đi ra khỏi mặt cầu bán kính $R$ có tâm tại gốc tọa độ, trước hết từ tích phân mặt, sau đó từ định lí divergence.
 13. Một quả cầu bán kính $R$ có khối lượng riêng $\rho(r) = \rho_0 r/R$, trong đó $r$ là khoảng cách từ tâm. Tìm khối lượng của nó bằng một tích phân trong tọa độ cầu.
-14. Cho $\mathbf{F} = (-y, x, 0)$. Tìm divergence và curl của $\mathbf{F}$. Tính tích phân đường của $\mathbf{F}$ một vòng quanh đường tròn bán kính $a$ trong mặt phẳng $xy$, ngược chiều kim đồng hồ, và kiểm tra kết quả bằng định lý Stokes.
+14. Cho $\mathbf{F} = (-y, x, 0)$. Tìm divergence và curl của $\mathbf{F}$. Tính tích phân đường của $\mathbf{F}$ một vòng quanh đường tròn bán kính $a$ trong mặt phẳng $xy$, ngược chiều kim đồng hồ, và kiểm tra kết quả bằng định lí Stokes.
 15. Tính $\int_0^R \frac{2\pi r \,\mathrm{d}r}{(r^2 + z^2)^{3/2}}$ với $z > 0$. Giới hạn của nó khi $R \to \infty$ là gì?

@@ -1,0 +1,55 @@
+# Q1, chapter 6, fig:rth-cross-section. The Rutherford formula eq:rth-rutherford for alpha particles on gold. The
+# reader sets the kinetic energy K and an angle theta and sees the curve, the cross section at theta, the impact
+# parameter of eq:rth-impact that gives theta, and the ratio to the cross section at 7.7 MeV. The whole curve moves
+# up or down as 1/K^2 and keeps its shape, the test that Geiger and Marsden made in 1913. At the start values the
+# curve is the one of the still picture figs/Q1/q1-06-cross-section.py.
+inputs:
+  - key: K
+    label:
+      en: "Kinetic energy, <var>K</var> (MeV)"
+      vi: "Động năng, <var>K</var> (MeV)"
+    min: 2
+    max: 10
+    step: 0.1
+    start: 7.7
+  - key: th
+    label:
+      en: "Angle, <var>θ</var> (°)"
+      vi: "Góc, <var>θ</var> (°)"
+    min: 5
+    max: 180
+    step: 1
+    start: 30
+readout:
+  - key: ds
+    label: "d<var>σ</var>/d<var>Ω</var>"
+    unit: "b/sr"
+    digits: 1
+  - key: b
+    label: "<var>b</var>"
+    unit: "fm"
+    digits: 1
+  - key: ratio
+    label:
+      en: "Ratio to 7.7 MeV"
+      vi: "Tỉ số so với 7,7 MeV"
+    digits: 2
+say:
+  same:
+    en: "At this energy the curve is the one of the still picture. At {th}° only particles that pass within {b} fm of a nucleus are turned so far."
+    vi: "Ở năng lượng này, đường cong trùng với hình tĩnh. Ở {th}°, chỉ những hạt đi qua cách hạt nhân dưới {b} fm mới bị lệch xa như vậy."
+  other:
+    en: "The cross section at every angle is {ratio} times that at 7.7 MeV, the square of 7.7 MeV over K. The shape of the curve does not change."
+    vi: "Tiết diện tán xạ ở mọi góc bằng {ratio} lần giá trị ở 7,7 MeV, tức bình phương của 7,7 MeV chia cho K. Hình dạng đường cong không đổi."
+checks:
+  # (d/4)^2 / sin^4(theta/2) with d = 29.547 fm at 7.7 MeV, computed in Python; 121.6 b/sr at 30 degrees, as the
+  # still picture
+  - in: {}
+    out: {ds: 121.59939598645157, b: 55.13605807147704, ratio: 1, say: same}
+  - in: {th: 180}
+    out: {ds: 0.5456527395172771, say: same}
+  # half the energy: four times the cross section
+  - in: {K: 3.85, th: 90}
+    out: {ds: 8.730443832276437, b: 29.547324468175518, ratio: 4, say: other}
+  - in: {K: 10, th: 10}
+    out: {ds: 5606.783117823466, b: 130.02507366999387, ratio: 0.5929, say: other}

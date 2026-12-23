@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.79pt" height="109.69pt" viewBox="0 0 330.79 109.69">
 <!-- figure m1-13-two-bulges from figs/M1/m1-13-two-bulges.py, function bulges; fig:two-bulges -->
-<metadata id="m3-figure">{"name": "m1-13-two-bulges", "source": "figs/M1/m1-13-two-bulges.py", "function": "bulges", "labels": ["fig:two-bulges"], "sha256": "078362f11736fec6acda865d00e2cf6287e7a61cf0790ccc5717418a98e2ea9a", "sidecar": "bfcdf3bacd8fed6973bf5341a9707ada514c55ab2688ee58ba5e8c4a7095fb24", "alt": "Left: the Earth as a circle, and round it the surface of the sea drawn as an oval much larger than in truth, with one bulge toward the Moon on the right and one on the far side. Right: the height of the sea at a point on the equator over two days, a wave with two highs and two lows each 24.8 hours, between plus 0.36 and minus 0.18 metres."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-two-bulges", "source": "figs/M1/m1-13-two-bulges.py", "function": "bulges", "labels": ["fig:two-bulges"], "sha256": "8713f2e0fe7ea4cf47694502ebcf7b094b767e8d962e1e4ebe4f9275cfdcd4f2", "sidecar": "bfcdf3bacd8fed6973bf5341a9707ada514c55ab2688ee58ba5e8c4a7095fb24", "alt": "Left: the Earth as a circle, and round it the surface of the sea drawn as an oval much larger than in truth, with one bulge toward the Moon on the right and one on the far side. Right: the height of the sea at a point on the equator over two days, a wave with two highs and two lows each 24.8 hours, between plus 0.36 and minus 0.18 metres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

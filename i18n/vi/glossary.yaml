@@ -62,6 +62,11 @@ entries:
     home: S14
     source: university textbooks
     note: the largest static friction that the two surfaces can give
+  - en: parts of the weight
+    vi: các thành phần của trọng lượng
+    home: S14
+    source: GDPT 2018
+    note: the weight split into a part along a slope and a part across it; S14 calls the weight trọng lượng
   - en: elastic limit
     vi: giới hạn đàn hồi
     home: S14
@@ -714,7 +719,7 @@ entries:
     home: M1
     source: university textbooks
   - en: shell theorem
-    vi: định lý vỏ cầu
+    vi: định lí vỏ cầu
     home: M1
     source: university textbooks
   - en: equality of gravitational and inertial mass
@@ -1484,7 +1489,7 @@ entries:
     source: university textbooks
     note: The field at which an insulator breaks down.
   - en: stray capacitance
-    vi: điện dung ký sinh
+    vi: điện dung kí sinh
     home: E1
     source: university textbooks
   - en: residual
@@ -1677,7 +1682,7 @@ entries:
     home: E1
     source: GDPT 2018
   - en: charge quantization
-    vi: sự lượng tử hoá điện tích
+    vi: sự lượng tử hóa điện tích
     home: E1
     source: university textbooks
   - en: conductor
@@ -3853,6 +3858,39 @@ entries:
     vi: vật lí thống kê
     home: T1
     source: university textbooks
+  # T1, chapter 5
+  - en: thermal conduction
+    vi: sự dẫn nhiệt
+    home: T1
+    source: GDPT 2018
+    note: T1 Chapter 5 says độ dẫn nhiệt for the thermal conductivity, as B1 Chapter 6 does
+  - en: heat flow rate
+    vi: dòng nhiệt
+    home: T1
+    source: university textbooks
+    note: the heat that crosses a surface per unit of time, in watts; the flow per unit area is mật độ dòng nhiệt
+  - en: convection
+    vi: đối lưu
+    home: T1
+    source: GDPT 2018
+    note: natural convection is đối lưu tự nhiên, forced convection đối lưu cưỡng bức
+  - en: heat transfer coefficient
+    vi: hệ số truyền nhiệt
+    home: T1
+    source: university textbooks
+  - en: contact temperature
+    vi: nhiệt độ tiếp xúc
+    home: T1
+    source: translation of the English term
+  - en: thermal effusivity
+    vi: hệ số thâm nhập nhiệt
+    home: T1
+    source: translation of the English term
+    note: the root of the conductivity times the heat capacity of a unit volume
+  - en: thermal bridge
+    vi: cầu nhiệt
+    home: T1
+    source: university textbooks
   # F3, chapter 5
   - en: scalar field
     vi: trường vô hướng
@@ -3917,7 +3955,7 @@ entries:
     home: F3
     source: university textbooks
   - en: thermal conductivity
-    vi: hệ số dẫn nhiệt
+    vi: độ dẫn nhiệt
     home: F3
     source: GDPT 2018
   - en: thermal resistance
@@ -4463,6 +4501,26 @@ entries:
     home: F2
     source: TCVN 9595-3:2013 (GUM), 5.1.2
     note: the rule u_c^2(y) = sum of c_i^2 u^2(x_i) for independent inputs; độ bất định as in the other F2 terms
+  - en: correlated input quantities
+    vi: đại lượng đầu vào tương quan
+    home: F2
+    source: university textbooks
+    note: GUM 5.2; input quantities whose estimates share a cause of error; đại lượng đầu vào as in TCVN 6165:2009 (VIM), 2.50
+  - en: estimated covariance
+    vi: hiệp phương sai ước lượng
+    home: F2
+    source: university textbooks
+    note: GUM 5.2.2; u(x_i, x_j), the covariance of the errors of two estimates
+  - en: correlation coefficient
+    vi: hệ số tương quan
+    home: F2
+    source: university textbooks
+    note: GUM 5.2.2; r(x_i, x_j) = u(x_i, x_j)/[u(x_i) u(x_j)]
+  - en: uncertainty matrix
+    vi: ma trận độ bất định
+    home: F2
+    source: university textbooks
+    note: JCGM 102:2011 (GUM Supplement 2); the covariance matrix of the estimates of the inputs; ma trận hiệp phương sai is the general term
   - en: correction factor
     vi: hệ số hiệu chính
     home: F2
@@ -4486,6 +4544,31 @@ entries:
     home: F2
     source: translation of the English term
     note: three mirrors at right angles that send light back the way it came
+  - en: weighted mean
+    vi: trung bình có trọng số
+    home: F2
+    source: university textbooks
+    note: the mean with the weights 1/u^2(x_i), the combination of independent results with the smallest uncertainty
+  - en: Birge ratio
+    vi: tỉ số Birge
+    home: F2
+    source: translation of the English term
+    note: R_B = sqrt(chi^2/(n - 1)), the scatter of results compared with their stated uncertainties; tỉ số as for other ratios
+  - en: linearized law
+    vi: định luật tuyến tính hóa
+    home: F2
+    source: translation of the English term
+    note: a law rewritten so that two measured quantities lie on a straight line
+  - en: weighted least-squares fit
+    vi: phép khớp bình phương tối thiểu có trọng số
+    home: F2
+    source: university textbooks
+    note: the line that minimizes chi^2 = sum w_i d_i^2 with w_i = 1/u^2(y_i); khớp as for curve fitting
+  - en: covariance of the fit parameters
+    vi: hiệp phương sai của các tham số khớp
+    home: F2
+    source: translation of the English term
+    note: u(A, B) = -x_w/S_xx for a straight line
   # F3, chapter 12
   - en: "Newton's law of cooling"
     vi: định luật làm nguội Newton
@@ -4593,7 +4676,7 @@ entries:
     home: E3
     source: GDPT 2018
   - en: principle of least time
-    vi: nguyên lý Fermat
+    vi: nguyên lí Fermat
     home: E3
     source: university textbooks
   - en: apparent depth
@@ -4644,6 +4727,35 @@ entries:
     vi: số phóng đại ảnh
     home: E3
     source: GDPT 2018
+  - en: converging lens
+    vi: thấu kính hội tụ
+    home: E3
+    source: GDPT 2018
+  - en: diverging lens
+    vi: thấu kính phân kì
+    home: E3
+    source: GDPT 2018
+  - en: focal point
+    vi: tiêu điểm
+    home: E3
+    source: GDPT 2018
+  - en: optical axis
+    vi: trục chính
+    home: E3
+    source: GDPT 2018
+    note: the axis of symmetry of a lens or a curved mirror
+  - en: dioptre
+    vi: điôp
+    home: E3
+    source: GDPT 2018
+  - en: concave mirror
+    vi: gương cầu lõm
+    home: E3
+    source: GDPT 2018
+  - en: convex mirror
+    vi: gương cầu lồi
+    home: E3
+    source: GDPT 2018
   - en: ray transfer matrix
     vi: ma trận truyền tia
     home: E3
@@ -4654,6 +4766,38 @@ entries:
     source: university textbooks
   - en: spherical aberration
     vi: quang sai cầu
+    home: E3
+    source: university textbooks
+  - en: effective focal length
+    vi: tiêu cự hiệu dụng
+    home: E3
+    source: university textbooks
+  - en: telephoto lens
+    vi: ống kính tele
+    home: E3
+    source: university textbooks
+  - en: caustic
+    vi: tụ quang
+    home: E3
+    source: university textbooks
+  - en: circle of least confusion
+    vi: vòng tán xạ nhỏ nhất
+    home: E3
+    source: university textbooks
+  - en: aperture stop
+    vi: lỗ chắn
+    home: E3
+    source: university textbooks
+  - en: crown glass
+    vi: thủy tinh crown
+    home: E3
+    source: university textbooks
+  - en: flint glass
+    vi: thủy tinh flint
+    home: E3
+    source: university textbooks
+  - en: achromat
+    vi: thấu kính tiêu sắc
     home: E3
     source: university textbooks
   - en: accommodation
@@ -4817,7 +4961,7 @@ entries:
     home: E3
     source: university textbooks
   - en: Huygens-Fresnel principle
-    vi: nguyên lý Huygens-Fresnel
+    vi: nguyên lí Huygens-Fresnel
     home: E3
     source: university textbooks
   - en: Fresnel number
@@ -4833,7 +4977,7 @@ entries:
     home: E3
     source: university textbooks
   - en: "Babinet's principle"
-    vi: nguyên lý Babinet
+    vi: nguyên lí Babinet
     home: E3
     source: university textbooks
   - en: Fresnel diffraction
@@ -4974,3 +5118,49 @@ entries:
     home: F4
     source: university textbooks
     note: the function that is constant along the field lines or streamlines of a plane field
+  # F4, chapter 4
+  - en: Dirac delta
+    vi: hàm delta Dirac
+    home: F4
+    source: university textbooks
+    note: the limit of narrow pulses of area 1; as a generalized function, the rule that gives each test function its value at 0
+  - en: point-source density
+    vi: mật độ của nguồn điểm
+    home: F4
+    source: translation of the English term
+    note: the density of a point, line or surface charge written with deltas
+  - en: impulse response
+    vi: đáp ứng xung
+    home: F4
+    source: university textbooks
+    note: the answer of a linear system at rest to a unit kick
+  - en: response by convolution
+    vi: đáp ứng bằng tích chập
+    home: F4
+    source: translation of the English term
+    note: the answer to any force as the convolution of the force with the impulse response
+  - en: distribution
+    vi: hàm suy rộng
+    home: F4
+    source: university textbooks
+    note: the distribution of Schwartz, a rule on test functions; not phân bố, which is kept for distributions of probability
+  - en: test function
+    vi: hàm thử
+    home: F4
+    source: university textbooks
+    note: a smooth function that is zero outside a bounded interval
+  - en: transfer function
+    vi: hàm truyền
+    home: F4
+    source: university textbooks
+    note: the ratio Y(s)/X(s) of the Laplace transforms of the output and the input of a linear system at rest
+  - en: pole of a response
+    vi: cực của đáp ứng
+    home: F4
+    source: translation of the English term
+    note: a root of the denominator of a transfer function; each pole gives a mode e^{pt} of the response
+  - en: step response
+    vi: đáp ứng bậc thang
+    home: F4
+    source: university textbooks
+    note: the answer of a linear system at rest to an input that switches on at t = 0 and stays on

@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-08-correlated.py in Vietnamese.
+'$\text{short pendulum (simulated)}$': '$\text{con lắc ngắn (mô phỏng)}$'
+'$\text{long pendulum (simulated)}$': '$\text{con lắc dài (mô phỏng)}$'
+'$\text{with the covariance}$': '$\text{có hiệp phương sai}$'
+'$\text{ignoring the covariance}$': '$\text{bỏ qua hiệp phương sai}$'
+'An axis of g in m/s^2 from 9.76 to 9.83 and four rows, each with a horizontal error bar. Short pendulum, simulated: a dot at 9.7905 with a long bar. Long pendulum, simulated: a dot at 9.8062 with a short bar. Two thin dashed vertical lines mark these two values. With the covariance: a filled diamond at 9.8089, to the right of both dashed lines. Ignoring the covariance: an open diamond at 9.8054, between them. A note reads r = 0.764.': 'Một trục của g tính bằng m/s^2 từ 9,76 đến 9,83 và bốn hàng, mỗi hàng có một thanh sai số nằm ngang. Con lắc ngắn, mô phỏng: một chấm ở 9,7905 với một thanh dài. Con lắc dài, mô phỏng: một chấm ở 9,8062 với một thanh ngắn. Hai đường thẳng đứng mảnh nét đứt đánh dấu hai giá trị này. Có hiệp phương sai: một hình thoi đặc ở 9,8089, bên phải cả hai đường nét đứt. Bỏ qua hiệp phương sai: một hình thoi rỗng ở 9,8054, nằm giữa chúng. Một ghi chú đọc r = 0,764.'

@@ -1,0 +1,65 @@
+# T1, chapter 4, fig:cal-mixture. A block of mass mb and specific heat capacity c at 100 °C dropped into water of mass
+# mw at 20 °C, with no heat lost. Tf = (mb c 100 + mw 4186 20)/(mb c + mw 4186) (eq:cal-mixture). At the start values,
+# copper (c = 385 J/(kg K)), 1 kg in 1 kg, Tf = 26.74 °C, panel (a) of the still picture figs/T1/t1-04-mixture.py;
+# c = 897 J/(kg K), aluminium, gives 34.12 °C, its panel (b).
+inputs:
+  - key: c
+    label:
+      en: "Specific heat capacity of the block, <var>c</var> (J/(kg K))"
+      vi: "Nhiệt dung riêng của vật, <var>c</var> (J/(kg K))"
+    min: 100
+    max: 1000
+    step: 1
+    start: 385
+  - key: mb
+    label:
+      en: "Mass of the block (kg)"
+      vi: "Khối lượng của vật (kg)"
+    min: 0.2
+    max: 3
+    step: 0.1
+    start: 1
+  - key: mw
+    label:
+      en: "Mass of the water (kg)"
+      vi: "Khối lượng nước (kg)"
+    min: 0.2
+    max: 3
+    step: 0.1
+    start: 1
+readout:
+  - key: tf
+    label:
+      en: "Final temperature, <var>T</var><sub>f</sub>"
+      vi: "Nhiệt độ cuối, <var>T</var><sub>f</sub>"
+    unit: "°C"
+    digits: 1
+  - key: q
+    label:
+      en: "Heat from the block to the water"
+      vi: "Nhiệt lượng vật truyền cho nước"
+    unit: "kJ"
+    digits: 1
+  - key: ratio
+    label:
+      en: "Heat capacity of the block over that of the water"
+      vi: "Nhiệt dung của vật chia cho nhiệt dung của nước"
+    unit: ""
+    digits: 2
+say:
+  water-wins:
+    en: "The block has {ratio} times the heat capacity of the water, so the water hardly moves and the block falls most of the way, to {tf} °C."
+    vi: "Nhiệt dung của vật bằng {ratio} lần nhiệt dung của nước, nên nước gần như đứng yên còn vật giảm gần hết quãng, xuống {tf} °C."
+  block-wins:
+    en: "The block has {ratio} times the heat capacity of the water, so now the water does most of the moving, up to {tf} °C."
+    vi: "Nhiệt dung của vật bằng {ratio} lần nhiệt dung của nước, nên giờ nước thay đổi nhiều hơn, lên tới {tf} °C."
+checks:
+  # panel (a), copper: Tf = (385*100 + 4186*20)/4571 = 26.74 °C; the copper gives the water 28.2 kJ
+  - in: {}
+    out: {tf: 26.73813169984686, q: 28.205819295558957, ratio: 0.09197324414715718, say: water-wins}
+  # panel (b), aluminium: Tf = 34.12 °C and 59.1 kJ
+  - in: {c: 897}
+    out: {tf: 34.11764705882353, q: 59.096470588235285, say: water-wins}
+  # 3 kg of aluminium in 0.5 kg of water: 2691 J/K against 2093 J/K, Tf = 65 °C
+  - in: {c: 897, mb: 3, mw: 0.5}
+    out: {tf: 65, ratio: 1.2857142857142858, say: block-wins}

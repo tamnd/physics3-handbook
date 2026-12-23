@@ -1,0 +1,6 @@
+# The labels of figs/S14/s14-09-weight-bars.py in Vietnamese.
+'Earth': 'Trái Đất'
+'Mars': 'Sao Hỏa'
+'Moon': 'Mặt Trăng'
+'mass 50 kg': 'khối lượng 50 kg'
+'A bar chart of the weight in newtons, from 0 to 500, for one student of mass 50 kg. Three bars: the Earth, 490.5 N; Mars, 185 N; the Moon, 81.0 N. Under the names the field strengths 9.81, 3.7 and 1.62 N/kg.': 'Biểu đồ cột của trọng lượng tính bằng niutơn, từ 0 đến 500, của một học sinh có khối lượng 50 kg. Ba cột: Trái Đất, 490,5 N; Sao Hỏa, 185 N; Mặt Trăng, 81,0 N. Dưới các tên là cường độ trường hấp dẫn 9,81, 3,7 và 1,62 N/kg.'

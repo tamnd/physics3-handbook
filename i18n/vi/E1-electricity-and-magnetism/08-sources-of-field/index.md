@@ -1,20 +1,20 @@
 ---
 title: Nguồn của từ trường
 source: content/E1-electricity-and-magnetism/08-sources-of-field/index.md
-source_hash: "8173072b"
+source_hash: "0351beb0"
 translator: agent:e1ch08
 reviewed_by: ""
 ---
 
 ::: figure fig:bsv-opening {fig=e1-08-opening width=1}
-(a) Mạt sắt trên một tấm bìa quanh một dây dẫn thẳng dài đi xuyên qua tấm bìa theo phương vuông góc. Mỗi mạt sắt nằm dọc theo từ trường, và các mạt sắt tạo thành những đường tròn quanh dây. (b) Các đường sức từ của một cuộn dây ngắn gồm bốn vòng, cắt dọc theo trục của nó, được tính từ định luật Biot-Savart. Một chấm trong vòng tròn là một dây có dòng điện đi ra khỏi trang giấy, và một dấu nhân trong vòng tròn là một dây có dòng điện đi vào trang giấy. Bên trong cuộn dây, các đường sức nằm sát nhau và gần như thẳng. Bên ngoài, chúng tỏa ra và vòng sang đầu kia. Các đường sức từ không bắt đầu hay kết thúc ở đâu cả: mỗi đường khép kín.
+(a) Mạt sắt trên một tấm bìa quanh một dây dẫn thẳng dài đi xuyên qua tấm bìa theo phương vuông góc. Mỗi mạt sắt nằm dọc theo từ trường, và các mạt sắt tạo thành những đường tròn quanh dây. (b) Các đường sức từ của một cuộn dây ngắn gồm bốn vòng, cắt dọc theo trục, được tính từ định luật Biot-Savart. Một chấm trong vòng tròn là một dây có dòng điện đi ra khỏi trang giấy, và một dấu nhân trong vòng tròn là một dây có dòng điện đi vào trang giấy. Bên trong cuộn dây, các đường sức nằm sát nhau và gần như thẳng. Bên ngoài, chúng tỏa ra và vòng sang đầu kia. Các đường sức từ không bắt đầu hay kết thúc ở đâu cả: mỗi đường khép kín.
 :::
 
-Hãy luồn một dây dẫn thẳng dài qua một lỗ trên tấm bìa, rắc mạt sắt lên tấm bìa, và cho một dòng điện vài ampe chạy qua dây. Khi bạn gõ nhẹ vào tấm bìa, các mạt sắt xếp thành những đường tròn quanh dây. Mỗi mẩu sắt nhỏ quay theo từ trường tại chỗ của nó, nên các đường tròn cho thấy hình dạng của từ trường. Hãy quấn dây thành một cuộn và làm lại. Lần này các mạt sắt nằm theo những đường gần như thẳng bên trong cuộn dây và tỏa ra ở hai đầu, như quanh một thanh nam châm. @fig:bsv-opening cho thấy cả hai hình ảnh đó.
+Hãy luồn một dây dẫn thẳng dài qua một lỗ trên tấm bìa, rắc mạt sắt lên tấm bìa, và cho một dòng điện vài ampe chạy qua dây. Khi bạn gõ nhẹ vào tấm bìa, các mạt sắt xếp thành những đường tròn quanh dây. Mỗi mẩu sắt nhỏ xoay theo từ trường tại chỗ đó, nên các đường tròn cho thấy hình dạng của từ trường. Hãy quấn dây thành một cuộn và làm lại. Lần này các mạt sắt nằm theo những đường gần như thẳng bên trong cuộn dây và tỏa ra ở hai đầu, như quanh một thanh nam châm. @fig:bsv-opening cho thấy cả hai hình ảnh đó.
 
-Chương 7 bắt đầu từ một từ trường như vậy và hỏi nó làm gì: nó đẩy một điện tích chuyển động với lực $q\mathbf{v} \times \mathbf{B}$, và đẩy một dây có dòng điện. Chương này hỏi từ trường đến từ đâu. Câu trả lời là dòng điện tạo ra nó. Chỉ vài tuần sau báo cáo của Oersted vào mùa hè năm 1820, Biot và Savart ở Paris đã đo cách từ trường của một dây dài giảm theo khoảng cách, và Ampère đã chỉ ra rằng hai dây có dòng điện hút nhau hoặc đẩy nhau, mà không cần nam châm nào. Một nam châm cũng tạo ra từ trường, nhưng Chương 9 chỉ ra rằng từ trường của nó cũng đến từ các dòng điện, là những dòng điện nhỏ trong các nguyên tử của nó.
+Chương 7 bắt đầu từ một từ trường như vậy và hỏi nó làm gì: nó đẩy một điện tích chuyển động với lực $q\mathbf{v} \times \mathbf{B}$, và đẩy một dây có dòng điện. Chương này hỏi cái gì sinh ra từ trường. Câu trả lời là dòng điện. Báo cáo của Oersted đến Paris vào tháng Chín năm 1820. Chỉ trong vài tuần, Biot và Savart ở đó đã đo được từ trường của một dây dài giảm theo khoảng cách như thế nào. Ampère đã chỉ ra rằng hai dây có dòng điện hút nhau hoặc đẩy nhau, mà không cần nam châm nào. Một nam châm cũng tạo ra từ trường, nhưng Chương 9 cho thấy từ trường đó cũng do dòng điện sinh ra, là những dòng điện nhỏ trong các nguyên tử của nam châm.
 
-Chương này cho hai cách tính từ trường của một dòng điện. Định luật Biot-Savart cộng từ trường của các đoạn nhỏ của một dây, như định luật Coulomb cộng điện trường của các điện tích nhỏ. Nó dùng được cho mọi hình dạng, nhưng nó cần một tích phân, thường là một tích phân khó. Định luật Ampère cho từ trường trong vài dòng khi các dòng điện có một tính đối xứng, như định luật Gauss đã làm với các điện tích trong Chương 3. Ở cuối chương, bạn đo từ trường của một cuộn dây do chính bạn quấn bằng cảm biến từ trường của điện thoại, và bạn tìm hằng số $\mu_0$ của chương này từ lực giữa hai cuộn dây đặt trên một chiếc cân nhà bếp.
+Có hai cách tính từ trường của một dòng điện, và bạn sẽ học cả hai. Với định luật Biot-Savart, ta cộng từ trường của các đoạn dây nhỏ, như đã cộng điện trường của các điện tích nhỏ theo định luật Coulomb. Cách này dùng được cho mọi hình dạng, nhưng phải tính một tích phân, thường là khó. Định luật Ampère cho từ trường trong vài dòng khi các dòng điện có tính đối xứng, như định luật Gauss đã làm với các điện tích trong Chương 3. Ở cuối chương, bạn đo từ trường của một cuộn dây do chính bạn quấn bằng từ kế của điện thoại, và bạn tìm hằng số $\mu_0$ của chương này từ lực giữa hai cuộn dây đặt trên một chiếc cân nhà bếp.
 
 ## Mục tiêu
 
@@ -44,4 +44,4 @@ Chương này dùng tích có hướng, lực từ của Chương 7, và tích p
 (a) Hai dây dài song song có dòng điện cùng chiều. (b) Hai ống dây dài có cùng số vòng trên mỗi mét và cùng dòng điện. Ống thứ hai có bán kính gấp ba lần ống thứ nhất.
 :::
 
-Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn cho hai câu hỏi của @fig:bsv-predict. Trong (a), hai dây hút nhau, đẩy nhau, hay không làm gì cả? Các điện tích cùng dấu đẩy nhau. Các dòng điện cùng chiều có như vậy không? Trong (b), ống dây nào có từ trường mạnh hơn ở tâm, ống hẹp hay ống rộng? @sec:bsv-parallel-wires trả lời câu hỏi thứ nhất, và @sec:bsv-ampere trả lời câu hỏi thứ hai.
+Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn cho hai câu hỏi của @fig:bsv-predict. Trong (a), hai dây hút nhau, đẩy nhau, hay không tác dụng gì lên nhau? Các điện tích cùng dấu đẩy nhau. Các dòng điện cùng chiều có như vậy không? Trong (b), ống dây nào có từ trường mạnh hơn ở tâm, ống hẹp hay ống rộng? @sec:bsv-parallel-wires trả lời câu hỏi thứ nhất, và @sec:bsv-ampere trả lời câu hỏi thứ hai.

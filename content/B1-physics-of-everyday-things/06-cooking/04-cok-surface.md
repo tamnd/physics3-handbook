@@ -69,7 +69,7 @@ A cup holds $\qty{0.25}{kg}$ of tea at $\qty{90}{°C}$ in a room at $\qty{20}{°
 
 *Solution.* Take the milk with the heat capacity of the tea, so a mixture has the temperature $(m_1 T_1 + m_2 T_2)/(m_1 + m_2)$. The time constant grows with the mass at the same surface, if we leave out the heat capacity of the cup. So the mixture has $\tau = \qty{25}{min} \times 0.275/0.25 = \qty{27.5}{min}$. With the milk first, the tea starts at $(0.25 \times 90 + 0.025 \times 5)/0.275 = \qty{82.27}{°C}$. In 10 minutes the step to the room falls by $e^{-10/27.5} = 0.6951$, so the tea ends at $\qty{20}{°C} + \qty{62.27}{K} \times 0.6951 = \qty{63.29}{°C}$. With the milk last, the step falls by $e^{-10/25} = 0.6703$. The tea reaches $\qty{20}{°C} + \qty{70}{K} \times 0.6703 = \qty{66.92}{°C}$, and the milk brings it to $(0.25 \times 66.92 + 0.025 \times 5)/0.275 = \qty{61.29}{°C}$.
 
-*Check.* Milk last gives tea cooler by $\qty{2.0}{K}$. Two causes have the same sign: the hotter tea loses heat faster, and the smaller mass cools faster. The second is the larger. With $\tau = \qty{25}{min}$ for both, the milk first would end at $\qty{61.74}{°C}$, so only $\qty{0.45}{K}$ of the $\qty{2.0}{K}$ comes from the first. @fig:cok-tea shows the two ways.
+*Check.* Milk last gives tea cooler by $\qty{2.0}{K}$. Two causes have the same sign: the hotter tea loses heat faster, and the smaller mass cools faster. The second is the larger. With $\tau = \qty{25}{min}$ for both, the milk first would end at $\qty{61.74}{°C}$, so only $\qty{0.45}{K}$ of the $\qty{2.0}{K}$ comes from the first.
 :::
 
 ::: figure fig:cok-tea {fig=b1-06-tea width=0.8}

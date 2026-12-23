@@ -52,7 +52,7 @@ The rule of thumb says that the error is about the first term left out. @eq:ser-
 
 The rule fails when the next term happens to be zero or small, as the term $\theta^2$ of the sine. Then the error is the next term that is not zero. It also fails when the terms do not shrink fast, as for $e^3$ in @sec:ser-taylor. Then many terms are of the same size, and the first of them says little.
 
-Each order of the series adds a power of the small parameter to the error. @fig:ser-error-orders plots the error of the Taylor polynomials of order 1, 3 and 5 of the sine on log-log axes. Each is a straight line of slope $n + 2$: the error of order $n$ shrinks as $\theta^{n+2}$, here as $\theta^3$, $\theta^5$ and $\theta^7$. Halve the angle, and the error of the order-1 rule falls by 8, and that of the order-5 polynomial falls by 128. That slope on a log-log plot is a test of a program or of a derivation: if it is wrong, a term is wrong.
+Each order of the series adds a power of the small parameter to the error. @fig:ser-error-orders plots the error of the Taylor polynomials of order 1, 3 and 5 of the sine on log-log axes. Each is a straight line of slope $n + 2$: the error of order $n$ shrinks as $\theta^{n+2}$, here as $\theta^3$, $\theta^5$ and $\theta^7$. Halve the angle, and the error of the order-1 rule falls by 8, and that of the order-5 polynomial falls by 128. That slope is a good test of a program or of a derivation: if it is wrong, a term is wrong.
 
 ::: figure fig:ser-error-orders {fig=f3-02-error-orders width=0.85}
 The error of the Taylor polynomials of order 1, 3 and 5 of $\sin\theta$ against $\theta$ from 0.01 to 1 rad, on log-log axes. The errors are straight lines of slope 3, 5 and 7. At $\theta = 0.1$ they are $1.7 \times 10^{-4}$, $8.3 \times 10^{-8}$ and $2.0 \times 10^{-11}$.
@@ -60,7 +60,7 @@ The error of the Taylor polynomials of order 1, 3 and 5 of $\sin\theta$ against 
 
 ## Alternating series
 
-The series of $\sin$, $\cos$ and $\ln(1 + x)$ for $x > 0$ alternate: their terms change sign from one to the next. For such a series there is a simpler bound. If the terms alternate in sign and shrink in size toward zero, the partial sums step over the true value and back, each step shorter than the one before (@fig:ser-alternating). The sum lies between any two partial sums in a row. So the error of a partial sum is less than the first term left out, and has its sign.
+The series of $\sin$, $\cos$ and $\ln(1 + x)$ for $x > 0$ alternate: their terms change sign from one to the next. For such a series there is a simpler bound. If the terms alternate in sign and shrink in size toward zero, the partial sums step over the true value and back (@fig:ser-alternating), and each step is shorter than the last. The sum lies between any two partial sums in a row. So the error of a partial sum is less than the first term left out, and has its sign.
 
 ::: figure fig:ser-alternating {fig=f3-02-alternating width=0.85}
 The partial sums of the series of $\ln(1 + x)$ at $x = 0.5$ against the number of terms, from 1 to 10. The sums step above and below the value $\ln 1.5 = 0.405465$ (accent line), and each step is shorter than the one before, so the error is less than the next term.
@@ -68,7 +68,7 @@ The partial sums of the series of $\ln(1 + x)$ at $x = 0.5$ against the number o
 
 For $\cos 0.5$, the series gives $1 - 0.125 = 0.875$, and the first term left out is $+0.5^4/24 = +0.0026$. So $\cos 0.5$ lies between $0.875$ and $0.8776$. It is $0.87758$. For $\ln 1.5$, the series $0.5 - 0.125 + 0.0417 - \dots$ needs 15 terms before the next term, $0.5^{16}/16 = 9.5 \times 10^{-7}$, falls below $10^{-6}$, and the bound tells you so before you compute.
 
-A series with terms of one sign has no such guarantee. The first term left out of $e^x$ is smaller than the error, because all the later terms add to it. Then bound the rest by a geometric series. For $e^{0.1}$, the terms after $0.1^3/6$ are each less than a tenth of the one before, so their sum is less than $\tfrac{10}{9}$ times the first of them. @exr:ser-ln-terms uses this for $\ln 2$.
+A series with terms of one sign has no such guarantee. The first term left out of $e^x$ is smaller than the error, because all the later terms add to it. Then bound the rest by a geometric series. For $e^{0.1}$, each term after $0.1^3/6$ is less than a tenth of the one before, so their sum is less than $\tfrac{10}{9}$ times the first of them. @exr:ser-ln-terms uses this for $\ln 2$.
 
 ::: check chk:ser-error
 1. Bound the error of $\cos\theta \approx 1 - \theta^2/2$ with @eq:ser-remainder-bound. For which angles is the error less than $10^{-4}$?

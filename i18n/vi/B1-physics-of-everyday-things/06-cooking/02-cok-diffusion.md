@@ -1,7 +1,7 @@
 ---
 title: Thời gian khuếch tán
 source: content/B1-physics-of-everyday-things/06-cooking/02-cok-diffusion.md
-source_hash: "36f93c28"
+source_hash: "7cbaf0fe"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,11 +44,11 @@ và ở $\qty{60}{°C}$, $D = 0{,}65100/(983{,}20 \times 4185{,}0)\ \unit{m^2/s}
 
 ## Định luật bình phương
 
-Phương trình truyền nhiệt chỉ chứa một con số của vật liệu, $D$, tính bằng $\unit{m^2/s}$. Miếng thức ăn mang tới một độ dài, bề dày $L$ của nó. Từ $D$ và $L$ chỉ có một cách tạo ra thời gian, đó là $L^2/D$. Vậy mọi thời gian trong bài toán, chẳng hạn thời gian để tâm nóng thêm một phần cho trước của bước nhảy nhiệt độ, đều bằng một hư số nhân với
+Phương trình truyền nhiệt chỉ chứa một con số của vật liệu, $D$, tính bằng $\unit{m^2/s}$. Miếng thức ăn mang tới một độ dài, bề dày $L$ của nó. Từ $D$ và $L$ chỉ có một cách tạo ra thời gian, đó là $L^2/D$. Vậy mọi thời gian trong bài toán, chẳng hạn thời gian để tâm nóng thêm một phần cho trước của bước nhảy nhiệt độ, đều bằng một số thuần túy nhân với
 $$ t \sim \frac{L^2}{D} . $$ {#eq:cok-diffusion-time}
-Ta gọi $L^2/D$ là **thời gian khuếch tán**. F1 đã gặp định luật này khi ước lượng thời gian nguội của một vật (@eq:scl-cooling). Với miếng bít tết dày $\qty{2}{cm}$ và $D = \qty{1.4e-7}{m^2/s}$, $L^2/D = \qty{2860}{s}$, gần một giờ. Thời gian thật là một phần của số này, và tiểu mục sau sẽ tìm phần đó.
+Ta gọi $L^2/D$ là **thời gian khuếch tán**. F1 đã gặp định luật này khi ước lượng thời gian nguội của một vật (@eq:scl-cooling). Với miếng bít tết dày $\qty{2}{cm}$ và $D = \qty{1.4e-7}{m^2/s}$, $L^2/D = \qty{2860}{s}$, khoảng 48 phút. Thời gian thật là một phần của số này, và tiểu mục sau sẽ tìm phần đó.
 
-Đơn vị chỉ cho biết còn thiếu một hư số. Phép đổi tỉ lệ cho thấy định luật ngay trong phương trình. Giả sử $T(x, t)$ là nghiệm của @eq:cok-heat-equation. Lập trường nhiệt độ mới $T_s(x, t) = T(x/s, t/s^2)$ với một số $s > 0$. Nó mô tả cùng quá trình nóng lên trên một vật dày gấp $s$ lần, được quan sát chậm đi $s^2$ lần. Theo quy tắc đạo hàm hàm hợp, mỗi đạo hàm theo $t$ mang thêm thừa số $1/s^2$, và mỗi đạo hàm theo $x$ mang thêm $1/s$. Vậy cả hai vế của @eq:cok-heat-equation đều nhận cùng thừa số $1/s^2$, và $T_s$ cũng là nghiệm. Một tấm dày gấp đôi, cùng trạng thái ban đầu và cùng điều kiện ở hai mặt, đi qua đúng các nhiệt độ ấy nhưng chậm hơn bốn lần. Đây là đáp án cho câu hỏi thứ nhất của ô Dự đoán. Nếu quả trứng nhỏ cần 5 phút, quả trứng rộng gấp đôi cần 20 phút.
+Đơn vị chỉ cho biết còn thiếu một số thuần túy. Phép đổi tỉ lệ cho thấy định luật ngay trong phương trình. Giả sử $T(x, t)$ là nghiệm của @eq:cok-heat-equation. Lập trường nhiệt độ mới $T_s(x, t) = T(x/s, t/s^2)$ với một số $s > 0$. Nó mô tả cùng quá trình nóng lên trên một vật dày gấp $s$ lần, được quan sát chậm đi $s^2$ lần. Theo quy tắc đạo hàm hàm hợp, mỗi đạo hàm theo $t$ mang thêm thừa số $1/s^2$, và mỗi đạo hàm theo $x$ mang thêm $1/s$. Vậy cả hai vế của @eq:cok-heat-equation đều nhận cùng thừa số $1/s^2$, và $T_s$ cũng là nghiệm. Một tấm dày gấp đôi, cùng trạng thái ban đầu và cùng điều kiện ở hai mặt, đi qua đúng các nhiệt độ ấy nhưng chậm hơn bốn lần. Đây là đáp án cho câu hỏi thứ nhất của ô Dự đoán. Nếu quả trứng nhỏ cần 5 phút, quả trứng rộng gấp đôi cần 20 phút.
 
 ## Tấm được làm nóng từ hai mặt
 
@@ -62,7 +62,7 @@ Nhiệt độ trong một tấm có hai mặt được giữ ở $T_\mathrm{s}$ 
 
 Các số hạng bậc cao tắt nhanh, vì tốc độ tắt của chúng tăng theo $(2n+1)^2$. Khi tâm đã nóng lên một chút, chỉ còn lại số hạng đầu. Ở tâm, $x = 0$, số hạng này cho $\theta_\mathrm{c} = (4/\pi)\,e^{-\pi^2 Dt/L^2}$. Giải ra thời điểm tâm đạt $T_\mathrm{c}$:
 $$ t = \frac{L^2}{\pi^2 D}\,\ln\!\left(\frac{4}{\pi}\,\frac{T_\mathrm{s} - T_0}{T_\mathrm{s} - T_\mathrm{c}}\right) . $$ {#eq:cok-slab-time}
-Dạng này đúng khi $\theta_\mathrm{c}$ nhỏ hơn khoảng 0,9. Khi đó số hạng thứ hai nhỏ hơn 1 phần trăm số hạng đầu. Nó đòi hỏi trạng thái ban đầu đồng đều, hai mặt được giữ ở cùng một nhiệt độ cố định, và $D$ không đổi.
+Dạng này đúng khi $\theta_\mathrm{c}$ nhỏ hơn khoảng 0,8. Khi đó số hạng thứ hai nhỏ hơn 1 phần trăm số hạng đầu. Nó đòi hỏi trạng thái ban đầu đồng đều, hai mặt được giữ ở cùng một nhiệt độ cố định, và $D$ không đổi.
 
 ::: example ex:cok-steak (Miếng bít tết trong nồi nước)
 Một miếng bít tết dày $\qty{2.0}{cm}$ lấy từ tủ lạnh ở $\qty{5}{°C}$ cho vào nồi nước ở $\qty{60}{°C}$. Khi nào tâm của nó đạt $\qty{55}{°C}$? Lấy $D = \qty{1.4e-7}{m^2/s}$, một giá trị mô hình gần với giá trị của nước. Miếng bít tết dày $\qty{4.0}{cm}$ cần bao lâu?
@@ -73,7 +73,7 @@ Một miếng bít tết dày $\qty{2.0}{cm}$ lấy từ tủ lạnh ở $\qty{5
 $$ t = \frac{(\qty{0.020}{m})^2}{\pi^2 \times \qty{1.4e-7}{m^2/s}}\,\ln\!\left(\frac{4}{\pi} \times 11\right) = \qty{289.5}{s} \times 2.640 = \qty{764}{s} , $$
 khoảng $\qty{12.7}{min}$. Miếng dày có $L$ gấp đôi, nên theo định luật bình phương nó cần lâu gấp bốn lần, $\qty{3060}{s}$ hay $\qty{51}{min}$.
 
-*Kiểm tra.* $\theta_\mathrm{c} = 5/55 = 0{,}09$ nhỏ hơn nhiều so với 0,9, nên số hạng đầu là đủ. Đơn vị của $L^2/D$ là giây.
+*Kiểm tra.* $\theta_\mathrm{c} = 5/55 = 0{,}09$ nhỏ hơn nhiều so với 0,8, nên số hạng đầu là đủ. Đơn vị của $L^2/D$ là giây.
 :::
 
 ## Bước nhảy nhiệt độ ở bề mặt
@@ -94,10 +94,10 @@ trong đó $\operatorname{erf}$ là hàm sai số, $\operatorname{erf} z = (2/\s
 
 Con gà tây không phải là một tấm, nhưng gà tây các cỡ có hình dạng gần giống nhau. Với các hình đồng dạng, khối lượng tăng theo $L^3$, nên $L \propto m^{1/3}$, và định luật bình phương trở thành
 $$ t \propto L^2 \propto m^{2/3} . $$ {#eq:cok-mass-law}
-Trên trục lôgarit, đây là một đường thẳng có độ dốc $2/3$. @fig:cok-turkey vẽ năm hàng của gà tây nguyên con không nhồi. Khớp bình phương tối thiểu $\ln t$ theo $\ln m$ cho độ dốc $0{,}68 \pm 0{,}05$ và $t = \qty{1.04}{h} \times (m/\unit{kg})^{0{,}68}$.
+Trên trục lôgarit, đây là một đường thẳng có hệ số góc $2/3$. @fig:cok-turkey vẽ năm hàng của gà tây nguyên con không nhồi. Khớp bình phương tối thiểu $\ln t$ theo $\ln m$ cho hệ số góc $0{,}68 \pm 0{,}05$ và $t = \qty{1.04}{h} \times (m/\unit{kg})^{0{,}68}$.
 
 ::: figure fig:cok-turkey {fig=b1-06-turkey width=0.8}
-Thời gian quay gà tây nguyên con không nhồi ở $\qty{163}{°C}$ theo khối lượng, trên trục lôgarit. Các chấm là điểm giữa của năm hàng trong bảng của USDA, từ 8 tới 24 pao, tức $\qty{3.6}{kg}$ tới $\qty{10.9}{kg}$ [@usda2019turkey]. Đường liền là đường khớp bình phương tối thiểu, độ dốc 0,68; đường nét đứt có độ dốc $2/3$ của @eq:cok-mass-law.
+Thời gian quay gà tây nguyên con không nhồi ở $\qty{163}{°C}$ theo khối lượng, trên trục lôgarit. Các chấm là điểm giữa của năm hàng trong bảng của USDA, từ 8 tới 24 pao, tức $\qty{3.6}{kg}$ tới $\qty{10.9}{kg}$ [@usda2019turkey]. Đường liền là đường khớp bình phương tối thiểu, hệ số góc 0,68; đường nét đứt có hệ số góc $2/3$ của @eq:cok-mass-law.
 :::
 
 Độ dốc khớp với $2/3$ trong phạm vi độ bất định. Con gà tây nặng gấp đôi cần lâu gấp $2^{2/3} = 1{,}59$ lần, không phải gấp đôi. Sự phù hợp này tốt hơn mức mà mô hình có quyền mong đợi. Lò nướng không giữ bề mặt ở nhiệt độ cố định; không khí nóng đưa nhiệt vào chậm qua một lớp mỏng ở bề mặt. Con gà tây có xương, da và khoang rỗng bên trong, và bảng làm tròn thời gian tới từng mười lăm phút. Các thời gian này chỉ để tham khảo, và tờ hướng dẫn yêu cầu người nấu kiểm tra lúc cuối bằng nhiệt kế.

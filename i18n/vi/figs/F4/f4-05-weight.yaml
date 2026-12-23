@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-05-weight.py in Vietnamese.
+'(a)~the weighted signal, $s = 0.5$': '(a)~tín hiệu nhân trọng số, $s = 0.5$'
+'(b)~the transform': '(b)~biến đổi'
+'(a) Three curves against time from 0 to 14: a dashed sine wave between minus 1 and 1, a dotted curve that falls from 1 towards 0, and a coloured product of the two, a sine whose swings shrink, with the area under it shaded; the first hump is much larger than the later dips. (b) A coloured curve that falls from 1 at s equals 0 towards 0 at s equals 4, with a dot at s equals 0.5 and height 0.8.': '(a) Ba đường theo thời gian từ 0 tới 14: một sóng sin nét đứt giữa âm 1 và 1, một đường chấm giảm từ 1 về 0, và một đường màu là tích của hai đường, một hàm sin có biên độ nhỏ dần, với phần diện tích bên dưới được tô; bướu đầu tiên lớn hơn nhiều so với các chỗ trũng sau. (b) Một đường màu giảm từ 1 tại s bằng 0 về 0 tại s bằng 4, với một chấm tại s bằng 0,5 và độ cao 0,8.'

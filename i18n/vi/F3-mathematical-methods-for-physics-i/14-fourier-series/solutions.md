@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/14-fourier-series/solutions.md
-source_hash: "02849968"
+source_hash: "5d357e3b"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,13 +43,13 @@ reviewed_by: ""
 ::: answer chk:fsr-power
 1. $\overline{s^2} = 3^2 + 4^2/2 = \qty{17}{V^2}$, và công suất trung bình là $\qty{17}{V^2}/\qty{2}{\ohm} = \qty{8.5}{W}$.
 2. $A_7/A_1 = 10^{-26/20} = 0{,}050$, vào khoảng $1/20$.
-3. Tổng bỏ đi 1 phần trăm công suất, nên sai số hiệu dụng của nó là $\sqrt{0{,}01} = 0{,}10$ của giá trị hiệu dụng của tín hiệu.
+3. Tổng bỏ đi 1 phần trăm công suất, nên sai số hiệu dụng của nó bằng $\sqrt{0{,}01} = 0{,}10$ lần giá trị hiệu dụng của tín hiệu.
 :::
 
 ::: answer chk:fsr-seasons
 1. $A_1\cos(\omega t - \varphi_1)$ với $\tan\varphi_1 = 2{,}80/(-0{,}86)$ và $\cos\varphi_1 < 0$, nên $\varphi_1 = 107^\circ$. Đỉnh ở $107/360$ của một năm, 3,6 tháng sau đầu năm, vào giữa tháng Tư.
-2. Chỉ hoạ âm bậc 1. Với hoạ âm bậc 2, hàm côsin bằng không tại cả 4 mẫu, nên bạn tìm được $b_2$ nhưng không tìm được $a_2$. Mỗi hoạ âm bậc cao hơn cho cùng các mẫu như một hoạ âm bậc thấp hơn.
-3. Sự tăng không tuần hoàn. Trong mỗi năm nó là một đoạn dốc khoảng \qty{2.5}{µmol/mol}, và các hoạ âm của một năm coi nó là một sóng răng cưa. Nó sẽ làm $b_1$ thay đổi khoảng \qty{0.8}{µmol/mol}, và nó sẽ đưa một phần nhỏ vào mỗi hoạ âm.
+2. Chỉ hoạ âm bậc 1. Với hoạ âm bậc 2, hàm côsin bằng không tại cả 4 mẫu, nên bạn tìm được $b_2$ nhưng không tìm được $a_2$. Mỗi hoạ âm bậc cao hơn có các mẫu trùng với các mẫu của một hoạ âm bậc thấp hơn.
+3. Mức tăng không tuần hoàn. Trong mỗi năm nó là một đoạn dốc cao khoảng \qty{2.5}{µmol/mol}, và với các hoạ âm có chu kì một năm, nó giống một sóng răng cưa. Nó sẽ làm $b_1$ thay đổi khoảng \qty{0.8}{µmol/mol}, và góp một phần nhỏ vào mỗi hoạ âm.
 :::
 
 ## Tín hiệu và các hệ số
@@ -61,7 +61,7 @@ reviewed_by: ""
 ::: solution exr:fsr-harmonics
 (a) $100\pi t = \omega t$ cho $\omega = \qty{314}{rad/s}$, $f = \qty{50}{Hz}$ và $T = \qty{20}{ms}$. Số hạng $300\pi t$ là $3\omega t$.
 
-(b) Hằng số là $a_0/2 = \qty{2}{V}$. Hoạ âm bậc 1 có $a_1 = 3$ và $b_1 = 0$, nên $A_1 = \qty{3}{V}$ và $\varphi_1 = 0$. Hoạ âm bậc 3 có $a_3 = 0$ và $b_3 = 4$, nên $A_3 = \qty{4}{V}$ và $\varphi_3 = 90^\circ$: $4\sin 3\omega t = 4\cos(3\omega t - 90^\circ)$. Hoạ âm bậc 2 bị thiếu.
+(b) Hằng số là $a_0/2 = \qty{2}{V}$. Hoạ âm bậc 1 có $a_1 = 3$ và $b_1 = 0$, nên $A_1 = \qty{3}{V}$ và $\varphi_1 = 0$. Hoạ âm bậc 3 có $a_3 = 0$ và $b_3 = 4$, nên $A_3 = \qty{4}{V}$ và $\varphi_3 = 90^\circ$: $4\sin 3\omega t = 4\cos(3\omega t - 90^\circ)$. Hoạ âm bậc 2 vắng mặt.
 
 (c) Theo @eq:fsr-parseval, $\overline{s^2} = 2^2 + 3^2/2 + 4^2/2 = \qty{16.5}{V^2}$. Công suất trung bình là $\overline{s^2}/R = \qty{1.65}{W}$.
 :::
@@ -71,11 +71,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:fsr-missing-fundamental
-(a) Các sóng sin lặp lại sau \qty{5}{ms}, \qty{3.33}{ms} và \qty{2.5}{ms}. Thời điểm đầu tiên mà cả ba cùng lặp lại là \qty{10}{ms}, bằng 2, 3 và 4 chu kì của chúng.
+(a) Các sóng sin lặp lại sau \qty{5}{ms}, \qty{3.33}{ms} và \qty{2.5}{ms}. Lần đầu tiên cả ba cùng lặp lại là sau \qty{10}{ms}, bằng 2, 3 và 4 chu kì của chúng.
 
 (b) Tổng có chu kì \qty{10}{ms}, nên tần số cơ bản của nó là \qty{100}{Hz}, và ba sóng sin là các hoạ âm bậc 2, 3 và 4 của nó. Hoạ âm bậc 1 có biên độ bằng không.
 
-(c) Tai nghe chu kì của âm, \qty{10}{ms}, thành độ cao \qty{100}{Hz}. Độ cao không phải là thành phần thấp nhất, ở đây là \qty{200}{Hz}, và cũng không phải thành phần cao nhất. Loa nhỏ trong điện thoại dùng điều này: nó không phát được tần số cơ bản thấp của giọng nam, nhưng bạn vẫn nghe giọng nói ở đúng độ cao của nó.
+(c) Tai cảm nhận chu kì \qty{10}{ms} của âm thành độ cao \qty{100}{Hz}. Độ cao không phải là thành phần thấp nhất, ở đây là \qty{200}{Hz}, và cũng không phải thành phần cao nhất. Loa nhỏ trong điện thoại dựa vào điều này: nó không phát được tần số cơ bản thấp của giọng nam, nhưng bạn vẫn nghe giọng nói ở đúng độ cao của nó.
 :::
 
 ::: answer exr:fsr-full-wave
@@ -91,20 +91,20 @@ reviewed_by: ""
 $$ a_n = \frac{2}{\pi}\int_0^\pi V_0\sin x\cos 2nx\,\mathrm{d}x = \frac{V_0}{\pi}\int_0^\pi \left[\sin(1 + 2n)x + \sin(1 - 2n)x\right]\mathrm{d}x = \frac{V_0}{\pi}\left(\frac{2}{1 + 2n} + \frac{2}{1 - 2n}\right) = -\frac{4V_0}{\pi(4n^2 - 1)} . $$
 Vậy $a_1 = -4V_0/(3\pi) = -0{,}424\,V_0$ ở \qty{100}{Hz} và $a_2 = -4V_0/(15\pi) = -0{,}085\,V_0$ ở \qty{200}{Hz}.
 
-(d) $\overline{s^2} = V_0^2/2$, và hằng số cho $(2V_0/\pi)^2 = 0{,}405\,V_0^2$. Đó là $8/\pi^2 = 81$ phần trăm. Phần còn lại là độ gợn, mà một tụ điện đặt sau bộ chỉnh lưu làm nhỏ đi.
+(d) $\overline{s^2} = V_0^2/2$, và hằng số cho $(2V_0/\pi)^2 = 0{,}405\,V_0^2$. Đó là $8/\pi^2 = 81$ phần trăm. Phần còn lại là độ gợn; một tụ điện đặt sau bộ chỉnh lưu làm nó nhỏ đi.
 :::
 
 ::: answer exr:fsr-pulse
-(b) $a_1 = 0{,}450\,A$, $a_2 = 0{,}318\,A$, $a_3 = 0{,}150\,A$, $a_4 = 0$. Các hoạ âm bậc 4, 8, 12, v.v. bị thiếu. (c) Chúng đều tiến gần tới $2A\tau/T$.
+(b) $a_1 = 0{,}450\,A$, $a_2 = 0{,}318\,A$, $a_3 = 0{,}150\,A$, $a_4 = 0$. Các hoạ âm bậc 4, 8, 12, v.v. vắng mặt. (c) Chúng đều tiến gần tới $2A\tau/T$.
 :::
 
 ::: solution exr:fsr-pulse
 (a) Giá trị trung bình là $A\tau/T$, nên $a_0/2 = A\tau/T$. Tín hiệu là hàm chẵn, nên $b_n = 0$. Theo @eq:fsr-coefficients,
 $$ a_n = \frac{2}{T}\int_{-\tau/2}^{\tau/2} A\cos n\omega t\,\mathrm{d}t = \frac{4A}{n\omega T}\sin\frac{n\omega\tau}{2} = \frac{2A}{n\pi}\sin\frac{n\pi\tau}{T} . $$
 
-(b) Với $\tau/T = 1/4$: $a_1 = (2A/\pi)\sin 45^\circ = 0{,}450\,A$, $a_2 = (A/\pi)\sin 90^\circ = 0{,}318\,A$, $a_3 = (2A/(3\pi))\sin 135^\circ = 0{,}150\,A$, và $a_4 = (A/(2\pi))\sin 180^\circ = 0$. Mỗi hoạ âm bậc $n$ là bội của 4 đều bị thiếu.
+(b) Với $\tau/T = 1/4$: $a_1 = (2A/\pi)\sin 45^\circ = 0{,}450\,A$, $a_2 = (A/\pi)\sin 90^\circ = 0{,}318\,A$, $a_3 = (2A/(3\pi))\sin 135^\circ = 0{,}150\,A$, và $a_4 = (A/(2\pi))\sin 180^\circ = 0$. Mọi hoạ âm có bậc $n$ là bội của 4 đều vắng mặt.
 
-(c) Khi $n\pi\tau/T$ nhỏ hơn 1 rất nhiều, $\sin(n\pi\tau/T)$ gần bằng $n\pi\tau/T$, nên $a_n$ gần bằng $2A\tau/T$ với mỗi hoạ âm đầu tiên. Một xung hẹp có phổ phẳng tới khoảng hoạ âm bậc $T/\tau$. Đây là lí do một tiếng tách sắc chứa mọi tần số.
+(c) Khi $n\pi\tau/T$ nhỏ hơn 1 rất nhiều, $\sin(n\pi\tau/T)$ gần bằng $n\pi\tau/T$, nên $a_n$ gần bằng $2A\tau/T$ với các hoạ âm đầu tiên. Một xung hẹp có phổ phẳng tới khoảng hoạ âm bậc $T/\tau$. Vì thế một tiếng tách ngắn và gọn chứa mọi tần số.
 :::
 
 ::: answer exr:fsr-shifted-square
@@ -117,7 +117,7 @@ $$ a_n = \frac{2}{T}\int_{-\tau/2}^{\tau/2} A\cos n\omega t\,\mathrm{d}t = \frac
 (b) $\sin n\omega(t + T/4) = \sin(n\omega t + n\pi/2)$. Với $n$ lẻ, biểu thức này là $\cos n\omega t$ nếu $n = 1, 5, 9, \dots$ và là $-\cos n\omega t$ nếu $n = 3, 7, 11, \dots$ Vậy
 $$ u(t) = \frac{4A}{\pi}\left(\cos\omega t - \frac{1}{3}\cos 3\omega t + \frac{1}{5}\cos 5\omega t - \dots\right) . $$
 
-(c) Các biên độ như nhau, $4A/(n\pi)$, nên phổ vạch và công suất như nhau. Mỗi pha dời đi $n\pi/2$: một sự dời theo thời gian một lượng $\Delta t$ làm pha của hoạ âm bậc $n$ dời đi $n\omega\,\Delta t$.
+(c) Các biên độ như nhau, $4A/(n\pi)$, nên phổ vạch và công suất như nhau. Mỗi pha dời đi $n\pi/2$: khi tín hiệu dời theo thời gian một lượng $\Delta t$, pha của hoạ âm bậc $n$ dời đi $n\omega\,\Delta t$.
 :::
 
 ::: answer exr:fsr-triangle-direct
@@ -141,7 +141,7 @@ Với $n$ lẻ, $1 - \cos n\pi = 2$ và $a_n = 8A/(n\pi)^2$. Với $n$ chẵn, n
 $$ \int_0^{T/2} t\sin n\omega t\,\mathrm{d}t = \left[-\frac{t\cos n\omega t}{n\omega}\right]_0^{T/2} + \int_0^{T/2}\frac{\cos n\omega t}{n\omega}\,\mathrm{d}t = -\frac{T\cos n\pi}{2n\omega} + 0 . $$
 Vậy $b_n = (8A/T^2)(-T\cos n\pi)/(2n\omega) = -2A\cos n\pi/(n\pi) = (-1)^{n+1}\,2A/(n\pi)$.
 
-(b) Tại $t = T/4$ sóng bằng $A/2$, và $\sin(n\pi/2)$ là $1, 0, -1, 0, \dots$ Chuỗi cho $A/2 = (2A/\pi)(1 - 1/3 + 1/5 - \dots)$, nên tổng là $\pi/4$, giống như từ sóng vuông trong @sec:fsr-three-waves.
+(b) Tại $t = T/4$ sóng bằng $A/2$, và $\sin(n\pi/2)$ là $1, 0, -1, 0, \dots$ Chuỗi cho $A/2 = (2A/\pi)(1 - 1/3 + 1/5 - \dots)$, nên tổng là $\pi/4$, đúng như kết quả từ sóng vuông ở @sec:fsr-three-waves.
 
 (c) Tại $t = T/2$ mỗi $\sin n\pi$ đều bằng không. Sóng nhảy ở đó từ $A$ xuống $-A$, và chuỗi cho trung bình của hai phía.
 :::
@@ -169,7 +169,7 @@ Tín hiệu là hàm chẵn, nên chỉ còn các $a_n$. Với $a_n$, tích phâ
 :::
 
 ::: answer exr:fsr-clipped
-(a) Chỉ các hoạ âm sin bậc lẻ. (b) $-16{,}5$ dB. (c) Sự xén thêm vào các hoạ âm mà tín hiệu vào không có.
+(a) Chỉ các hoạ âm sin bậc lẻ. (b) $-16{,}5$ dB. (c) Việc xén tạo ra những hoạ âm mà tín hiệu vào không có.
 :::
 
 ::: solution exr:fsr-clipped
@@ -177,7 +177,7 @@ Tín hiệu là hàm chẵn, nên chỉ còn các $a_n$. Với $a_n$, tích phâ
 
 (b) $L_3 = 20\log_{10}(0{,}176/1{,}171) = 20\log_{10}0{,}150 = -16{,}5$ dB.
 
-(c) Tín hiệu vào là một sóng sin thuần và không có hoạ âm. Tín hiệu ra bị xén có các hoạ âm bậc 3, 5, 7 và cao hơn, mà một âm thuần không có. Các đỉnh phẳng gần với một sóng vuông. Chúng làm âm rè, và với một hợp âm, nhiều hoạ âm của các nốt nghịch nhau.
+(c) Tín hiệu vào là một sóng sin thuần và không có hoạ âm nào khác. Tín hiệu ra bị xén có thêm các hoạ âm bậc 3, 5, 7 và cao hơn, mà một âm thuần không có. Với các đỉnh phẳng, nó gần với một sóng vuông hơn, nên nghe rè. Nếu đánh một hợp âm, nhiều hoạ âm của các nốt còn nghịch nhau.
 :::
 
 ::: answer exr:fsr-phase
@@ -189,7 +189,7 @@ Tín hiệu là hàm chẵn, nên chỉ còn các $a_n$. Với $a_n$, tích phâ
 
 (b) Với $s_1$, đạo hàm là $\cos x + \cos 3x = 2\cos 2x\cos x$. Nó bằng không tại $x = \pi/4$ và $x = \pi/2$. $s_1(\pi/4) = (\sqrt{2}/2)(1 + 1/3) = 2\sqrt{2}/3 = 0{,}943$, và $s_1(\pi/2) = 1 - 1/3 = 2/3$, một chỗ trũng giữa hai đỉnh. Với $s_2$, cả hai hoạ âm đều có cực đại tại $x = \pi/2$, nên $s_2(\pi/2) = 1 + 1/3 = 4/3$.
 
-(c) $s_2$ cần dải lớn gấp $(4/3)/(2\sqrt{2}/3) = \sqrt{2} = 1{,}41$ lần dải của $s_1$. $s_1$ có các dấu của @eq:fsr-square-series, nên nó là phần đầu của một sóng vuông. Hoạ âm bậc 3 của nó hạ phần giữa của đỉnh xuống và nâng hai bên của đỉnh lên, nên đỉnh phẳng hơn.
+(c) $s_2$ cần dải lớn gấp $(4/3)/(2\sqrt{2}/3) = \sqrt{2} = 1{,}41$ lần dải của $s_1$. $s_1$ có các dấu của @eq:fsr-square-series, nên nó là phần đầu của chuỗi sóng vuông. Hoạ âm bậc 3 của nó hạ phần giữa của đỉnh xuống và nâng hai bên của đỉnh lên, nên đỉnh phẳng hơn.
 :::
 
 ::: answer exr:fsr-scope
@@ -201,7 +201,7 @@ Tín hiệu là hàm chẵn, nên chỉ còn các $a_n$. Với $a_n$, tích phâ
 
 (b) Với $N = 9$, độ vọt lố là 0,091 của bước nhảy, như trong @sec:fsr-gibbs: $0{,}091 \times \qty{5}{V} = \qty{0.46}{V}$, nên màn hình hiển thị khoảng \qty{5.46}{V}. Chu kì là \qty{0.5}{\micro s}, và đỉnh đầu tiên ở $T/(2 \times 10) = \qty{25}{ns}$ sau bước nhảy.
 
-(c) Các hoạ âm tới bậc 99 đi qua. Độ vọt lố tiến gần tới giới hạn của nó, $0{,}0895 \times \qty{5}{V} = \qty{0.45}{V}$, nên đỉnh gần như không đổi. Nó ở $T/200 = \qty{2.5}{ns}$, gần bước nhảy hơn mười lần. Một máy hiện sóng thật không cắt sắc nét, nên nó cho thấy độ vọt lố nhỏ hơn mô hình này.
+(c) Các hoạ âm tới bậc 99 đi qua. Độ vọt lố tiến gần tới giới hạn của nó, $0{,}0895 \times \qty{5}{V} = \qty{0.45}{V}$, nên đỉnh gần như không đổi. Nó ở $T/200 = \qty{2.5}{ns}$, gần bước nhảy hơn mười lần. Một máy hiện sóng thật không cắt dứt khoát như vậy, nên độ vọt lố trên màn hình nhỏ hơn trong mô hình này.
 :::
 
 ::: answer exr:fsr-rms-error
@@ -213,7 +213,7 @@ Tín hiệu là hàm chẵn, nên chỉ còn các $a_n$. Với $a_n$, tích phâ
 
 (b) Sai số hiệu dụng 10 phần trăm bỏ đi 1 phần trăm công suất: $4/(\pi^2 N) = 0{,}01$ cho $N = 40{,}5$, nên bạn cần các hoạ âm tới bậc 41. Tổng chính xác cho 0,098 với $N = 41$ và 0,101 với $N = 39$.
 
-(c) Sóng tam giác có sai số 0,120 với $N = 1$ và 0,048 với $N = 3$. Vậy các hoạ âm bậc 1 và 3 là đủ. Các góc nhọn của sóng tam giác tốn ít hơn nhiều so với các bước nhảy của sóng vuông.
+(c) Sóng tam giác có sai số 0,120 với $N = 1$ và 0,048 với $N = 3$. Vậy các hoạ âm bậc 1 và 3 là đủ. Các góc nhọn của sóng tam giác gây ra sai số nhỏ hơn nhiều so với các bước nhảy của sóng vuông.
 :::
 
 ::: answer exr:fsr-decibel-spectrum
@@ -223,7 +223,7 @@ Tín hiệu là hàm chẵn, nên chỉ còn các $a_n$. Với $a_n$, tích phâ
 ::: solution exr:fsr-decibel-spectrum
 (a) $A_n/A_1 = 10^{L_n/20}$: $10^{-19{,}1/20} = 0{,}111 = 1/9$, $10^{-28{,}0/20} = 0{,}040 = 1/25$ và $10^{-33{,}8/20} = 0{,}020 = 1/49$. Chỉ có các hoạ âm bậc lẻ với $1/n^2$: đây là sóng tam giác.
 
-(b) $A_2/A_1 = 10^{-40/20} = 0{,}01$. Một hoạ âm bậc chẵn có nghĩa là $s(t + T/2)$ không còn bằng $-s(t)$. Hai nửa của mỗi chu kì khác nhau một chút, chẳng hạn nếu sóng tăng nhanh hơn một chút so với khi nó giảm.
+(b) $A_2/A_1 = 10^{-40/20} = 0{,}01$. Một hoạ âm bậc chẵn có nghĩa là $s(t + T/2)$ không còn bằng $-s(t)$. Nửa sau của mỗi chu kì không còn đúng là nửa đầu lật ngược, chẳng hạn nếu sóng đi lên nhanh hơn đi xuống một chút.
 :::
 
 ## Dữ liệu lấy mẫu
@@ -237,7 +237,7 @@ Tín hiệu là hàm chẵn, nên chỉ còn các $a_n$. Với $a_n$, tích phâ
 
 (b) $\cos A\cos B = \tfrac{1}{2}\left[\cos(A - B) + \cos(A + B)\right]$. Với $m \ne n$, các số $\lvert m - n\rvert$ và $m + n$ nằm từ 1 đến 9, nên theo (a) cả hai tổng đều bằng không. Với $m = n$, số hạng thứ nhất bằng $\tfrac{1}{2}$ tại mỗi mẫu, tổng cộng là 6, và tổng thứ hai bằng không vì $2n \le 10$.
 
-(c) $2\pi \times 7t_k = 2\pi \times 12t_k - 2\pi \times 5t_k$, và $2\pi \times 12t_k = 2\pi k - \pi$. Vậy $\cos(2\pi \times 7t_k) = \cos(-\pi - 2\pi \times 5t_k) = -\cos(2\pi \times 5t_k)$. Một chuỗi số liệu có 12 mẫu mỗi năm không phân biệt được hoạ âm bậc 7 với hoạ âm bậc 5. Mọi hoạ âm bậc 7 trong không khí sẽ hiện ra trong $a_5$. Đây là hiện tượng chồng phổ, và M2, Chương 9 trình bày nó.
+(c) $2\pi \times 7t_k = 2\pi \times 12t_k - 2\pi \times 5t_k$, và $2\pi \times 12t_k = 2\pi k - \pi$. Vậy $\cos(2\pi \times 7t_k) = \cos(-\pi - 2\pi \times 5t_k) = -\cos(2\pi \times 5t_k)$. Một chuỗi số liệu có 12 mẫu mỗi năm không phân biệt được hoạ âm bậc 7 với hoạ âm bậc 5. Mọi hoạ âm bậc 7 trong không khí sẽ hiện ra trong $a_5$. Đây là hiện tượng chồng phổ, mà bạn sẽ gặp ở M2, Chương 9.
 :::
 
 ::: answer exr:fsr-co2-quadratic
@@ -245,17 +245,17 @@ Tín hiệu là hàm chẵn, nên chỉ còn các $a_n$. Với $a_n$, tích phâ
 :::
 
 ::: solution exr:fsr-co2-quadratic
-(a) Với $x$ từ $-4{,}96$ đến $4{,}96$, các phương trình chuẩn của @eq:mtx-normal, thêm một hàng và một cột cho $x^2$, cho $a = \qty{412.71}{µmol/mol}$, $b = \qty{2.458}{µmol/mol}$ mỗi năm và $c = \qty{0.0036}{µmol/mol}$ trên bình phương năm. Độ dốc tăng từ 2,42 lên 2,49 mỗi năm qua mười năm.
+(a) Với $x$ từ $-4{,}96$ đến $4{,}96$, các phương trình chuẩn của @eq:mtx-normal, thêm một hàng và một cột cho $x^2$, có nghiệm $a = \qty{412.71}{µmol/mol}$, $b = \qty{2.458}{µmol/mol}$ mỗi năm và $c = \qty{0.0036}{µmol/mol}$ trên bình phương năm. Độ dốc tăng từ 2,42 lên 2,49 mỗi năm qua mười năm.
 
 (b) Parabol khác đường thẳng ít hơn \qty{0.06}{µmol/mol}, và đây không phải là một chu kì hằng năm. Vậy $a_1 = -0{,}86$, $b_1 = 2{,}80$, $a_2 = 0{,}73$ và $b_2 = -0{,}63$ không đổi ở hai chữ số đầu: $A_1 = \qty{2.93}{µmol/mol}$ và $A_2 = \qty{0.96}{µmol/mol}$.
 
 (c) Giá trị hiệu dụng của các phần dư là \qty{0.524}{µmol/mol}, so với \qty{0.525}{µmol/mol} với đường thẳng. Các phần dư trung bình của các năm là $-0{,}71$, $0{,}26$, $0{,}17$, $-0{,}32$, $0{,}17$, $0{,}27$, $0{,}01$, $-0{,}35$, $-0{,}27$ và $0{,}76$, tính bằng µmol/mol.
 
-(d) Không. Qua ba mươi năm, sự tăng nhanh dần làm chuỗi số liệu cong đi một lượng thấy được, nhưng qua mười năm độ cong nhỏ. Các phần dư nhảy lên vào năm 2016 và năm 2024, và chúng giảm trong các năm ở giữa. Chúng cho thấy sự tăng nhanh hơn ở một số năm so với các năm khác.
+(d) Không. Trong ba mươi năm, mức tăng nhanh dần làm chuỗi số liệu cong lên thấy rõ, nhưng trong mười năm độ cong còn nhỏ. Các phần dư nhảy lên vào năm 2016 và năm 2024, và chúng giảm trong các năm ở giữa. Chúng cho thấy sự tăng nhanh hơn ở một số năm so với các năm khác.
 :::
 
 ::: hint exr:fsr-co2-quadratic
-Thêm cột thứ ba $x_i^2$ vào ma trận của phép khớp của @eq:mtx-normal, và giải ba phương trình chuẩn. Với $x$ có tâm tại 2020, các tổng của các luỹ thừa bậc lẻ của $x$ bằng không, nên $b$ là độ dốc của đường thẳng. Sau đó làm các bước của @ex:fsr-co2-cycle trên các phần dư mới.
+Thêm cột thứ ba $x_i^2$ vào ma trận của phép khớp ở @eq:mtx-normal, và giải ba phương trình chuẩn. Với $x$ có tâm tại 2020, các tổng của các lũy thừa bậc lẻ của $x$ bằng không, nên $b$ là độ dốc của đường thẳng. Sau đó làm các bước của @ex:fsr-co2-cycle trên các phần dư mới.
 :::
 
 ## Bài thực hành
@@ -267,13 +267,13 @@ Thêm cột thứ ba $x_i^2$ vào ma trận của phép khớp của @eq:mtx-nor
 ::: solution exr:fsr-lab-predict
 (a) Sóng vuông có $A_3/A_1 = 1/3$, và chuỗi đo nhân hoạ âm $n$ với $H_n$. Vậy $P_3/P_1 = (1/3)(H_3/H_1) = (1/3)(89{,}7/9{,}16) = 3{,}26$, và $20\log_{10} 3{,}26 = 10{,}3$ dB theo @eq:fsr-decibels.
 
-(b) Các vạch đi theo $H_n/n$: 9,16, 29,9, 21,2 và 13,8 với $n = 1$, 3, 5 và 7. Hoạ âm 3 cao nhất, và hoạ âm cơ bản thấp nhất.
+(b) Các vạch đi theo $H_n/n$: 9,16; 29,9; 21,2 và 13,8 với $n = 1$, 3, 5 và 7. Hoạ âm 3 cao nhất, và hoạ âm cơ bản thấp nhất.
 
-(c) Giá trị đo được $3{,}207(5)$ thấp hơn 3,26 là 1,8 phần trăm. Dự đoán dùng $H_3/H_1$, có sai số 2,0 phần trăm từ độ tản mạn của các sóng sin, nên hai giá trị phù hợp trong một độ bất định.
+(c) Giá trị đo được $3{,}207(5)$ thấp hơn 3,26 là 1,8 phần trăm. Dự đoán dùng $H_3/H_1$, có sai số 2,0 phần trăm do độ tản mạn của các sóng sin, nên hai giá trị phù hợp nhau trong phạm vi một độ bất định.
 :::
 
 ::: answer exr:fsr-lab-sawtooth
-(a) Các vạch ở mọi bội của \qty{200}{Hz}. (b) $P_1 = 5{,}83$ và $P_3 = 19{,}0$, bằng một nửa các giá trị của sóng vuông. (c) Tỉ số bằng $H_3/(3H_1)$ cho cả hai. Các vạch ở 400, 800 và \qty{1200}{Hz}, và độ cao bằng một nửa, phân biệt chúng.
+(a) Các vạch ở mọi bội của \qty{200}{Hz}. (b) $P_1 = 5{,}83$ và $P_3 = 19{,}0$, bằng một nửa các giá trị của sóng vuông. (c) Tỉ số bằng $H_3/(3H_1)$ cho cả hai. Ta phân biệt được chúng nhờ các vạch ở 400, 800 và \qty{1200}{Hz}, và nhờ độ cao chỉ bằng một nửa.
 :::
 
 ::: solution exr:fsr-lab-sawtooth
@@ -285,17 +285,17 @@ Thêm cột thứ ba $x_i^2$ vào ma trận của phép khớp của @eq:mtx-nor
 :::
 
 ::: answer exr:fsr-lab-bins
-(a) \qty{85.3}{ms}, 17,07 chu kì. (b) 17,07, 51,2, 85,33 và 119,47 bước. (c) 0,997 và 0,867; $P_7/P_1$ đọc thấp đi 13 phần trăm. (d) Sóng sin ở mỗi tần số rơi vào cùng chỗ giữa các điểm. (e) \qty{199.2}{Hz}.
+(a) \qty{85.3}{ms}, 17,07 chu kì. (b) 17,07; 51,2; 85,33 và 119,47 bước. (c) 0,997 và 0,867; số đọc của $P_7/P_1$ thấp đi 13 phần trăm. (d) Sóng sin ở mỗi tần số rơi vào cùng một chỗ giữa các điểm. (e) \qty{199.2}{Hz}.
 :::
 
 ::: solution exr:fsr-lab-bins
 (a) $4096/48000 = \qty{85.33}{ms}$, và $\qty{85.33}{ms} \times \qty{200}{Hz} = 17{,}07$ chu kì.
 
-(b) Bước là $48000/4096 = \qty{11.71875}{Hz}$. Vậy \qty{200}{Hz} rơi vào $200 \times 4096/48000 = 17{,}07$ bước, và 600, 1000 và \qty{1400}{Hz} rơi vào 51,2, 85,33 và 119,47 bước.
+(b) Bước là $48000/4096 = \qty{11.71875}{Hz}$. Vậy \qty{200}{Hz} rơi vào $200 \times 4096/48000 = 17{,}07$ bước, và 600, 1000 và \qty{1400}{Hz} rơi vào 51,2; 85,33 và 119,47 bước.
 
-(c) Ở \qty{200}{Hz}, $\delta = 0{,}07$ và thừa số là $0{,}997$. Ở \qty{1400}{Hz}, $\delta = 0{,}47$ và thừa số là $0{,}867$. Vậy $P_7/P_1$ đọc ra bằng $0{,}867/0{,}997 = 0{,}870$ giá trị của nó, thấp đi 13 phần trăm.
+(c) Ở \qty{200}{Hz}, $\delta = 0{,}07$ và thừa số là $0{,}997$. Ở \qty{1400}{Hz}, $\delta = 0{,}47$ và thừa số là $0{,}867$. Vậy số đọc của $P_7/P_1$ bằng $0{,}867/0{,}997 = 0{,}870$ lần giá trị đúng, tức là thấp đi 13 phần trăm.
 
-(d) Sóng sin \qty{1400}{Hz} rơi vào cùng chỗ, nên $H_7$ đọc thấp đi 13 phần trăm với cùng thừa số. Trong @eq:fsr-lab-ratio thừa số xuất hiện trong $P_7$ và trong $H_7$, và nó triệt tiêu. Điều tương tự đúng với đáp ứng của loa, micrô và căn phòng.
+(d) Sóng sin \qty{1400}{Hz} rơi vào cùng một chỗ, nên số đọc $H_7$ cũng thấp đi 13 phần trăm. Trong @eq:fsr-lab-ratio thừa số xuất hiện trong $P_7$ và trong $H_7$, nên nó bị triệt tiêu. Đáp ứng của loa, micro và căn phòng cũng triệt tiêu như vậy.
 
 (e) Một âm đúng 17 bước, $17 \times 48000/4096 = \qty{199.2}{Hz}$, đặt hoạ âm $n$ lên điểm $17n$, nên $\delta = 0$ với mọi hoạ âm.
 :::

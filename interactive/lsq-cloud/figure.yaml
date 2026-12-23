@@ -1,0 +1,73 @@
+# F2, chapter 9, fig:lsq-cloud. Simulated refits of the pendulum (sec:lsq-parameter-uncertainty), not measured ones:
+# six values of T^2 drawn about the true line T^2 = (4 pi^2/g)(L + c), g = 9.81 m/s^2 and c = 0.080 m, with the
+# standard deviations u(T^2) of the lab, each set fitted with the weights 1/u^2(T^2) (eq:lsq-b-w). The generator is
+# that of Python, random.Random(9011), so the first 2000 refits are CL_A, CL_B and CL_AC of figs/F2/_f2_09.py. The
+# slider takes the first 100 to 5000 refits of that stream; the switch reads the intercept at L = 0 or at the weighted
+# centroid 0.737 m. The ellipse is the 1-u ellipse of eq:lsq-u-b, eq:lsq-u-a and eq:lsq-u-ab. The start, 2000 refits
+# without the centring, is panel (a) of the still picture figs/F2/f2-09-cloud.py, r = -0.879 against -0.88 from the
+# formulas; with the centring, panel (b), r = -0.014 against 0, and the spread of the intercept falls from 0.0061 to
+# 0.0029 s^2.
+inputs:
+  - key: n100
+    label:
+      en: "Number of refits, in hundreds"
+      vi: "Số lần khớp lại, theo trăm"
+    min: 1
+    max: 50
+    step: 1
+    start: 20
+  - key: c
+    label:
+      en: "Intercept read at the weighted centroid: 1 on, 0 off (at <var>L</var> = 0)"
+      vi: "Tung độ gốc đọc tại trọng tâm có trọng số: 1 bật, 0 tắt (tại <var>L</var> = 0)"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: n
+    label:
+      en: "refits"
+      vi: "số lần khớp lại"
+    digits: 0
+  - key: r
+    label:
+      en: "correlation coefficient of the cloud, <var>r</var>"
+      vi: "hệ số tương quan của đám điểm, <var>r</var>"
+    digits: 3
+  - key: rP
+    label:
+      en: "<var>r</var> from the formulas"
+      vi: "<var>r</var> từ công thức"
+    digits: 2
+  - key: sB
+    label:
+      en: "spread of <var>B</var>"
+      vi: "độ tản của <var>B</var>"
+    unit: "s²/m"
+    digits: 4
+  - key: sI
+    label:
+      en: "spread of the intercept"
+      vi: "độ tản của tung độ gốc"
+    unit: "s²"
+    digits: 4
+say:
+  tilted:
+    en: "Simulated refits. Read at L = 0, the intercept and the slope are strongly anticorrelated: a steeper line crosses L = 0 lower."
+    vi: "Các lần khớp lại mô phỏng. Đọc tại L = 0, tung độ gốc và hệ số góc tương quan âm mạnh: đường dốc hơn cắt L = 0 thấp hơn."
+  upright:
+    en: "Simulated refits. Read at the weighted centroid, the intercept and the slope are uncorrelated, and the intercept spreads half as much."
+    vi: "Các lần khớp lại mô phỏng. Đọc tại trọng tâm có trọng số, tung độ gốc và hệ số góc không tương quan, và tung độ gốc tản ra chỉ bằng một nửa."
+checks:
+  # the start, panel (a) of the still picture: CL_R, CL_SB and CL_SA of figs/F2/_f2_09.py; the formulas give P.r
+  - in: {}
+    out: {n: 2000, r: -0.8794224658723422, sB: 0.0071941920830418515, sI: 0.006072947949083275, mB: 4.024210251295007, mI: 0.32199289295943967, rP: -0.8785322096391502, uB: 0.007214726584681453, uI: 0.00604957378348391, say: tilted}
+  # the centring on, panel (b): CL_RC and CL_SAC; u(A') = 1/sqrt(W) = P_UAC
+  - in: {c: 1}
+    out: {n: 2000, r: -0.014204212683432096, sB: 0.0071941920830418515, sI: 0.0028912708710193717, mI: 3.2864369040736996, rP: 0, uI: 0.00288977923836506, say: upright}
+  # the first 100 and all 5000 refits of the same stream (random.Random(9011) in Python)
+  - in: {n100: 1}
+    out: {n: 100, r: -0.9080924731648542, sB: 0.007952264703344954, sI: 0.006697566136024978}
+  - in: {n100: 50, c: 1}
+    out: {n: 5000, r: -0.006617458996903322, sB: 0.007186672064997281, sI: 0.002901845453850049}

@@ -1,0 +1,64 @@
+# F1, chapter 7, fig:scl-modes. The lowest mode of a string held at its two ends and of a beam held at one end, each
+# at its two extreme positions, as figs/F1/f1-07-modes.py. The beam is the steel ruler of ex:scl-ruler-half: the reader
+# sets its free length L and its thickness t. Its frequency is f = 0.162 (t/L^2) sqrt(E/rho) (eq:scl-beam), with
+# E = 200 GPa and rho = 7900 kg/m^3, from BEAM_K and RULER_C of figs/F1/_f1_07.py; for a fixed thickness it falls as
+# L^-2. A ruler scaled in all its lengths from the ruler of 10 cm falls as 1/L only. At the start values, 10 cm and
+# 0.80 mm, the picture is the still picture.
+inputs:
+  - key: L
+    label:
+      en: "Free length of the ruler, <var>L</var> (cm)"
+      vi: "Chiều dài tự do của thước, <var>L</var> (cm)"
+    min: 3
+    max: 15
+    step: 0.5
+    start: 10
+  - key: t
+    label:
+      en: "Thickness of the ruler, <var>t</var> (mm)"
+      vi: "Bề dày của thước, <var>t</var> (mm)"
+    min: 0.4
+    max: 1.2
+    step: 0.05
+    start: 0.8
+readout:
+  - key: f
+    label:
+      en: "frequency of the ruler, <var>f</var>"
+      vi: "tần số của thước, <var>f</var>"
+    unit: "Hz"
+    digits: 0
+  - key: r
+    label:
+      en: "<var>f</var> over the frequency at 10 cm, (10 cm/<var>L</var>)<sup>2</sup>"
+      vi: "<var>f</var> chia cho tần số tại 10 cm, (10 cm/<var>L</var>)<sup>2</sup>"
+    unit: ""
+    digits: 2
+  - key: fi
+    label:
+      en: "frequency if the ruler of 10 cm is scaled in all its lengths"
+      vi: "tần số nếu thước 10 cm được đổi tỉ lệ theo mọi chiều dài"
+    unit: "Hz"
+    digits: 0
+say:
+  ten:
+    en: "At the free length of 10 cm the ruler vibrates at {f} Hz. At half this length, the frequency is 4 times higher."
+    vi: "Với chiều dài tự do 10 xentimét, thước dao động với tần số {f} héc. Với một nửa chiều dài này, tần số cao gấp 4 lần."
+  shorter:
+    en: "The ruler is shorter than 10 cm, so its frequency is {r} times the frequency at 10 cm: {f} Hz. A ruler that is also thinner in proportion vibrates at {fi} Hz only."
+    vi: "Thước ngắn hơn 10 xentimét, nên tần số của nó gấp {r} lần tần số tại 10 xentimét: {f} héc. Một thước cũng mỏng hơn theo cùng tỉ lệ chỉ dao động với tần số {fi} héc."
+  longer:
+    en: "The ruler is longer than 10 cm, so its frequency is {r} times the frequency at 10 cm: {f} Hz. A ruler that is also thicker in proportion vibrates at {fi} Hz."
+    vi: "Thước dài hơn 10 xentimét, nên tần số của nó bằng {r} lần tần số tại 10 xentimét: {f} héc. Một thước cũng dày hơn theo cùng tỉ lệ dao động với tần số {fi} héc."
+checks:
+  # The start values, 10 cm and 0.80 mm: ex:scl-ruler-half, f = 0.162 x 0.00080/0.10^2 x 5032 = 65 Hz
+  - in: {}
+    out: {f: 65.02370328118886, r: 1, fi: 65.02370328118886, say: ten}
+  # ex:scl-ruler-half at 5 cm: 2^2 = 4 times higher, 260 Hz; the ruler of half the size and half as thick: one octave
+  - in: {L: 5}
+    out: {f: 260.09481312475543, r: 4, fi: 130.04740656237772, say: shorter}
+  # The ends of the sliders: eq:scl-beam, f grows as t and falls as L^-2
+  - in: {L: 3, t: 0.4}
+    out: {f: 361.24279600660486, r: 11.11111111111111, fi: 108.37283880198144, say: shorter}
+  - in: {L: 15, t: 1.2}
+    out: {f: 43.349135520792565, r: 0.4444444444444444, fi: 65.02370328118886, say: longer}

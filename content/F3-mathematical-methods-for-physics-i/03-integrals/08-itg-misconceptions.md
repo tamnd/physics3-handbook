@@ -5,7 +5,7 @@ title: Misconceptions
 Six wrong ideas about integrals are common, also among students who can integrate. Each one below comes with the evidence against it.
 
 ::: misconception mis:itg-only-area (An integral is only an area)
-The area under a curve is one picture of an integral, not what it is. An integral is the limit of a sum of elements, and the elements can be masses, charges, works, times or chances (@sec:itg-elements). The mass of a rod is an integral of its density, with no area in sight (@ex:itg-rod), and the mean life of a nucleus is an integral of times weighted by their chances (@ex:itg-mean-life). Even the "area" under a force curve is a work in joules, not an area in square metres. Set up an integral from its element, and draw the area afterwards if it helps.
+The area under a curve is one picture of an integral, not what it is. An integral is the limit of a sum of elements, and the elements can be masses, charges, works, times or chances (@sec:itg-elements). The mass of a rod is a sum of small masses (@ex:itg-rod). The mean life of a nucleus is a sum of times, each weighted by its chance (@ex:itg-mean-life). Even the "area" under a force curve is a work in joules, not an area in square metres. Set up an integral from its element, and draw the area afterwards if it helps.
 :::
 
 ::: misconception mis:itg-force-times-distance (Work is force times distance, even when the force changes)
@@ -17,15 +17,15 @@ The loading curve of @lab:itg-rubber-band with its area, the work of \qty{1.72}{
 :::
 
 ::: misconception mis:itg-infinite-range (An infinite range gives an infinite integral)
-An integral over an endless range is finite when the integrand falls fast enough. The work to take a payload from the ground to an endless distance is finite, \qty{6.256e10}{J} for a tonne (@ex:itg-escape), because gravity falls as $1/r^2$. The integral of $x^{-p}$ from 1 to infinity is finite for $p > 1$ and infinite for $p \le 1$ (@sec:itg-improper), and the Gaussian falls faster than any power. The reverse error also occurs: a finite range can give an infinite integral, as $\int_0^1 \mathrm{d}x/x$ does.
+An integral over an infinite range is finite when the integrand falls fast enough. The work to take a payload from the ground infinitely far away is finite, \qty{6.256e10}{J} for a tonne (@ex:itg-escape), because gravity falls as $1/r^2$. The integral of $x^{-p}$ from 1 to infinity is finite for $p > 1$ and infinite for $p \le 1$ (@sec:itg-improper), and the Gaussian falls faster than any power. The reverse error also occurs: a finite range can give an infinite integral, as $\int_0^1 \mathrm{d}x/x$ does.
 :::
 
 ::: misconception mis:itg-needs-formula (Data must be fitted with a formula before you can integrate it)
-An integral is a limit of sums, and the sum can be formed from the readings themselves. The trapezoid rule gives the work of the rubber band from nine pairs of readings, with no formula for the force (@lab:itg-rubber-band). The mass of the air column comes from the table of the standard atmosphere (@ex:itg-air-column). A fitted formula adds an assumption, and its error is hard to judge. The rule on the readings has an error that halving the step, or comparing with Simpson's rule, measures.
+An integral is a limit of sums, and the sum can be formed from the readings themselves. The trapezoid rule gives the work of the rubber band from nine pairs of readings, with no formula for the force (@lab:itg-rubber-band). The mass of the air column comes from the table of the standard atmosphere (@ex:itg-air-column). A fitted formula adds an assumption, and its error is hard to judge. The error of the rule on the readings is easy to estimate: halve the step, or compare with Simpson's rule.
 :::
 
 ::: misconception mis:itg-trapezoid-enough (The trapezoid rule is always good enough)
-The error of the trapezoid rule shrinks as $h^2$, but it starts from the bend of the curve, and a curve that bends sharply makes it large. With a step of \qty{10}{km} the rule makes the air column 10 percent too heavy, because the density falls by a factor of $e$ in less than one step (@ex:itg-air-column). A curve with a kink or a narrow peak between two readings can hide from it entirely. Check by halving the step: if the result moves, the step was too long (@sec:itg-numerical).
+The error of the trapezoid rule shrinks as $h^2$, but it starts from the bend of the curve, and a sharp bend makes it large. With a step of \qty{10}{km} the rule makes the air column 10 percent too heavy (@ex:itg-air-column). In each step the density falls by more than a factor of $e$. A narrow peak between two readings can escape the rule entirely. Check by halving the step: if the result moves, the step was too long (@sec:itg-numerical).
 :::
 
 ::: misconception mis:itg-units (An integral has the units of its integrand)

@@ -6,7 +6,7 @@ translator: agent:m1ch11
 reviewed_by: ""
 ---
 
-Lực hấp dẫn là lực mà ai cũng biết đầu tiên, và đời sống hằng ngày gán cho nó một số tính chất sai. Mỗi khung dưới đây nêu tên một quan niệm mà nhiều bạn đọc mang theo khi đến với chương này, nói vì sao nó sai và chỉ ra chỗ trong bài giải quyết nó.
+Lực hấp dẫn là lực đầu tiên mà ai cũng biết, và đời sống hằng ngày gán cho nó một số tính chất sai. Mỗi khung dưới đây nêu một quan niệm mà nhiều bạn đọc đã có sẵn khi đến với chương này, nói vì sao nó sai và chỉ ra chỗ trong bài giải đáp nó.
 
 ::: misconception mis:no-gravity-in-orbit (Trên quỹ đạo không có lực hấp dẫn)
 "Các nhà du hành vũ trụ lơ lửng vì trên đó không có lực hấp dẫn." Ở độ cao của Trạm Vũ trụ Quốc tế (ISS), trường bằng 0,88 giá trị của nó ở mặt đất (@ex:g-at-iss), như @fig:misconception-no-gravity-in-orbit cho thấy. Chính lực hấp dẫn giữ trạm trên quỹ đạo: không có nó, trạm sẽ đi ra xa theo một đường thẳng. Các nhà du hành lơ lửng vì họ và trạm cùng rơi với cùng một gia tốc $\mathbf{g}$, nên không có gì ép họ vào sàn. Một người trong thang máy bị đứt cáp cũng sẽ lơ lửng như vậy, trong một thời gian ngắn. Xem @sec:law-of-gravitation và Chương 13.
@@ -21,7 +21,7 @@ Trái Đất và quỹ đạo của Trạm Vũ trụ Quốc tế, cao \qty{420}{
 :::
 
 ::: misconception mis:moon-does-not-fall (Mặt Trăng không rơi)
-"Mặt Trăng ở trên cao được vì không có gì kéo nó xuống." Mặt Trăng luôn luôn rơi về phía Trái Đất: mỗi phút nó rơi \qty{4.9}{m} so với đường thẳng mà nó sẽ đi theo nếu không có lực (@fig:moon-falls). Nó không đến gần hơn vì nó chuyển động theo phương ngang nhanh đến mức mặt đất cong đi xa nhanh đúng bằng tốc độ nó rơi. Phép thử Mặt Trăng (@sec:moon-test) cho thấy sự rơi của Mặt Trăng và sự rơi của một quả táo có chung một nguyên nhân.
+"Mặt Trăng ở trên cao được vì không có gì kéo nó xuống." Mặt Trăng luôn luôn rơi về phía Trái Đất: mỗi phút nó rơi \qty{4.9}{m} so với đường thẳng mà nó sẽ đi theo nếu không có lực (@fig:moon-falls). Nó không đến gần hơn vì nó chuyển động theo phương ngang nhanh đến mức nó rơi xuống bao nhiêu thì mặt đất cũng cong xuống bấy nhiêu. Phép thử Mặt Trăng (@sec:moon-test) cho thấy sự rơi của Mặt Trăng và sự rơi của một quả táo có chung một nguyên nhân.
 :::
 
 ::: misconception mis:heavier-pulled-harder (Trong chân không, vật nặng hơn rơi nhanh hơn)
@@ -33,7 +33,7 @@ Trái Đất và quỹ đạo của Trạm Vũ trụ Quốc tế, cao \qty{420}{
 :::
 
 ::: misconception mis:earth-pulls-moon-harder (Trái Đất hút Mặt Trăng mạnh hơn Mặt Trăng hút Trái Đất)
-"Trái Đất nặng gấp 81 lần Mặt Trăng, nên lực hút của nó lên Mặt Trăng lớn hơn." Hai lực hút là một cặp lực tương tác của định luật 3 Newton, nên chúng có cùng độ lớn, $GM_\oplus m_\text{M}/r^2$ (@law:gravitation, @sec:law-of-gravitation). Tác dụng của chúng thì khác nhau: cùng một lực truyền cho Mặt Trăng một gia tốc gấp 81 lần gia tốc của Trái Đất, vì khối lượng của Mặt Trăng nhỏ hơn 81 lần. @fig:earth-moon-pair vẽ hình sai và hình đúng. Trái Đất cũng chuyển động, trên một đường tròn nhỏ quanh khối tâm của cặp (Chương 12).
+"Trái Đất nặng gấp 81 lần Mặt Trăng, nên lực hút của nó lên Mặt Trăng lớn hơn." Hai lực hút là một cặp lực tương tác của định luật 3 Newton, nên chúng có cùng độ lớn, $GM_\oplus m_\text{M}/r^2$ (@law:gravitation, @sec:law-of-gravitation). Nhưng tác dụng của chúng thì khác nhau: cùng một lực truyền cho Mặt Trăng một gia tốc gấp 81 lần gia tốc của Trái Đất, vì khối lượng của Mặt Trăng nhỏ hơn 81 lần. @fig:earth-moon-pair vẽ hình sai và hình đúng. Trái Đất cũng chuyển động, trên một đường tròn nhỏ quanh khối tâm của cặp (Chương 12).
 :::
 
 ::: figure fig:earth-moon-pair {fig=m1-11-earth-moon-pair width=1 alt="Hai hàng, mỗi hàng có Trái Đất ở bên trái và Mặt Trăng nhỏ hơn ở bên phải. (a) Sai: một mũi tên dài trên Mặt Trăng hướng về Trái Đất và một mũi tên ngắn trên Trái Đất hướng về Mặt Trăng. (b) Đúng: hai mũi tên F có cùng độ dài. Dưới Mặt Trăng là gia tốc của nó, 2,70 nhân 10 mũ trừ 3 mét trên giây bình phương, và dưới Trái Đất là 3,32 nhân 10 mũ trừ 5, nhỏ hơn 81 lần."}

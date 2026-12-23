@@ -23,7 +23,7 @@ Dây La của một cây đàn violin dài $\qty{0.325}{m}$ giữa hai đầu c�
 :::
 
 ::: exercise exr:stw-unequal-waves {level=2 kind=derivation}
-Hai sóng điều hoà cùng tần số chạy ngược chiều nhau trên một sợi dây, với biên độ $A_1$ và $A_2 < A_1$, như khi một sóng phản xạ ở một đầu dây hấp thụ một phần năng lượng của nó. (a) Chứng minh rằng tổng của chúng là một sóng dừng có biên độ $2A_2$ ở các bụng cộng với một sóng chạy có biên độ $A_1 - A_2$. (b) Chứng minh rằng độ dịch chuyển lớn nhất trong một chu kì bằng $A_1 + A_2$ ở một số điểm và bằng $A_1 - A_2$ ở những điểm khác, rồi tìm khoảng cách giữa các điểm đó. (c) Trên một sợi dây, độ dịch chuyển lớn nhất đo được là $\qty{6.0}{mm}$ và $\qty{2.0}{mm}$. Tìm $A_1$ và $A_2$.
+Hai sóng điều hòa cùng tần số chạy ngược chiều nhau trên một sợi dây, với biên độ $A_1$ và $A_2 < A_1$, như khi một sóng phản xạ ở một đầu dây hấp thụ một phần năng lượng của nó. (a) Chứng minh rằng tổng của chúng là một sóng dừng có biên độ $2A_2$ ở các bụng cộng với một sóng chạy có biên độ $A_1 - A_2$. (b) Chứng minh rằng độ dịch chuyển lớn nhất trong một chu kì bằng $A_1 + A_2$ ở một số điểm và bằng $A_1 - A_2$ ở những điểm khác, rồi tìm khoảng cách giữa các điểm đó. (c) Trên một sợi dây, độ dịch chuyển lớn nhất đo được là $\qty{6.0}{mm}$ và $\qty{2.0}{mm}$. Tìm $A_1$ và $A_2$.
 :::
 
 ::: exercise exr:stw-mode-energy {level=2 kind=computation}
@@ -31,13 +31,13 @@ Dây đàn guitar ở @ex:stw-guitar ($L = \qty{0.65}{m}$, $F_\mathrm{T} = \qty{
 :::
 
 ::: exercise exr:stw-four-beads {level=2 kind=computation}
-Một chuỗi bốn hạt, như ở @sec:stw-chain-limit, có tần số thấp nhất là $f_1$. (a) Tìm tần số của ba mode còn lại theo bội của $f_1$. (b) Một sợi dây có $f_n = nf_1$. Mode 2 của chuỗi thấp hơn $2f_1$ bao nhiêu phần trăm, và mode 4 thấp hơn $4f_1$ bao nhiêu phần trăm? (c) Một chuỗi bốn hạt có phát ra một nốt nhạc với các hoạ âm không? Giải thích.
+Một chuỗi bốn hạt, như ở @sec:stw-chain-limit, có tần số thấp nhất là $f_1$. (a) Tìm tần số của ba mode còn lại theo bội của $f_1$. (b) Một sợi dây có $f_n = nf_1$. Mode 2 của chuỗi thấp hơn $2f_1$ bao nhiêu phần trăm, và mode 4 thấp hơn $4f_1$ bao nhiêu phần trăm? (c) Một chuỗi bốn hạt có phát ra một nốt nhạc với các họa âm không? Giải thích.
 :::
 
 ## Cột không khí
 
 ::: exercise exr:stw-tube-mode {level=1 kind=computation}
-@fig:stw-exr-tube vẽ độ dịch chuyển của không khí trong một mode của một ống dài $\qty{0.85}{m}$ ở $\qty{20}{°C}$. (a) Ống hở cả hai đầu hay kín một đầu? Đầu nào kín? (b) Tìm bước sóng và tần số của mode này. (c) Tìm tần số cơ bản của ống, và cho biết mode trên hình là hoạ âm thứ mấy của nó.
+@fig:stw-exr-tube vẽ độ dịch chuyển của không khí trong một mode của một ống dài $\qty{0.85}{m}$ ở $\qty{20}{°C}$. (a) Ống hở cả hai đầu hay kín một đầu? Đầu nào kín? (b) Tìm bước sóng và tần số của mode này. (c) Tìm tần số cơ bản của ống, và cho biết mode trên hình là họa âm thứ mấy của nó.
 :::
 
 ::: figure fig:stw-exr-tube {fig=m2-08-exr-tube width=0.9}
@@ -89,11 +89,11 @@ Hình dạng của sợi dây ở @exr:stw-two-corners lúc được thả ra.
 ## Bài thực hành và dữ liệu
 
 ::: exercise exr:stw-lab-heavier-bottle {level=1 kind=computation}
-Trong số đo mô phỏng của @lab:stw-string-tube, sợi dây với một chai $\qty{1.046}{kg}$ cho hệ số góc $f_1 = \qty{77.14}{Hz}$. Bạn treo một chai $\qty{2.05}{kg}$ vào cùng sợi dây đó, với cùng chiều dài $L$. (a) Dự đoán $f_1$ mới và tần số của bốn múi. (b) Cái loa chỉ rung sợi dây tốt dưới $\qty{500}{Hz}$. Bây giờ bạn thấy được bao nhiêu mode, và với chai nhẹ thì bao nhiêu?
+Trong số đọc mô phỏng của @lab:stw-string-tube, sợi dây với một chai $\qty{1.046}{kg}$ cho hệ số góc $f_1 = \qty{77.14}{Hz}$. Bạn treo một chai $\qty{2.05}{kg}$ vào cùng sợi dây đó, với cùng chiều dài $L$. (a) Dự đoán $f_1$ mới và tần số của bốn múi. (b) Cái loa chỉ rung sợi dây tốt dưới $\qty{500}{Hz}$. Bây giờ bạn thấy được bao nhiêu mode, và với chai nhẹ thì bao nhiêu?
 :::
 
 ::: exercise exr:stw-lab-loop-count {level=2 kind=data}
-Một học sinh làm phần một của @lab:stw-string-tube với một sợi dây giống sợi dây của số đo mô phỏng, với $L = \qty{0.600}{m}$, và không thấy mode có một múi. Học sinh đánh số các mode từ mode đầu tiên thấy được, như ở @fig:stw-exr-loop-count: $n = 1, 2, 3, 4, 5$ tại $f = 154, 231, 309, 386, 463$ Hz. (a) Khớp một đường thẳng với năm điểm, và tìm hệ số góc và tung độ gốc của nó. (b) Tung độ gốc cho bạn biết điều gì? (c) Tìm $v$ với số múi đúng. Tìm thêm $v$ mà học sinh nhận được từ một đường thẳng bị ép đi qua gốc, và so sánh.
+Một học sinh làm phần một của @lab:stw-string-tube với một sợi dây giống sợi dây của số đọc mô phỏng, với $L = \qty{0.600}{m}$, và không thấy mode có một múi. Học sinh đánh số các mode từ mode đầu tiên thấy được, như ở @fig:stw-exr-loop-count: $n = 1, 2, 3, 4, 5$ tại $f = 154, 231, 309, 386, 463$ Hz. (a) Khớp một đường thẳng với năm điểm, và tìm hệ số góc và tung độ gốc của nó. (b) Tung độ gốc cho bạn biết điều gì? (c) Tìm $v$ với số múi đúng. Tìm thêm $v$ mà học sinh nhận được từ một đường thẳng bị ép đi qua gốc, và so sánh.
 :::
 
 ::: figure fig:stw-exr-loop-count {fig=m2-08-exr-loop-count width=0.6}
@@ -101,7 +101,7 @@ Các tần số của @exr:stw-lab-loop-count theo các số mà học sinh gán
 :::
 
 ::: exercise exr:stw-lab-one-tone {level=3 kind=derivation}
-Phần hai của @lab:stw-string-tube tìm phần hiệu chỉnh đầu ống từ một phép khớp với mười hai chiều dài. Về nguyên tắc, một âm là đủ. (a) Từ @eq:stw-lab-tube, chứng tỏ rằng hai chiều dài kêu to đầu tiên ở một âm cho $\Delta L = (L_2 - 3L_1)/2$. (b) Tìm $\Delta L$ từ số đo mô phỏng ở $\qty{1000}{Hz}$ và ở $\qty{1800}{Hz}$. (c) Mỗi chiều dài có sai số $\qty{2}{mm}$. Tìm độ bất định của $\Delta L$ từ một âm, và so sánh hai giá trị với phép khớp, $\Delta L = \qty{7.9(10)}{mm}$.
+Phần hai của @lab:stw-string-tube tìm phần hiệu chỉnh đầu ống từ một phép khớp với mười hai chiều dài. Về nguyên tắc, một âm là đủ. (a) Từ @eq:stw-lab-tube, chứng tỏ rằng hai chiều dài kêu to đầu tiên ở một âm cho $\Delta L = (L_2 - 3L_1)/2$. (b) Tìm $\Delta L$ từ số đọc mô phỏng ở $\qty{1000}{Hz}$ và ở $\qty{1800}{Hz}$. (c) Mỗi chiều dài có sai số $\qty{2}{mm}$. Tìm độ bất định của $\Delta L$ từ một âm, và so sánh hai giá trị với phép khớp, $\Delta L = \qty{7.9(10)}{mm}$.
 :::
 
 ::: exercise exr:stw-cold-tube {level=2 kind=data}

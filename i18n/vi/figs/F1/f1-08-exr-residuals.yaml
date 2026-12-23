@@ -1,0 +1,4 @@
+# The labels of figs/F1/f1-08-exr-residuals.py in Vietnamese.
+'$m$ (kg)': '$m$ (kg)'
+'residual': 'phần dư'
+'A graph of the residual, from minus 0.08 to 0.08 up, against the mass m in kilograms on a log axis from 0.1 to 1000 across, with a line at zero. Ten black dots and three hollow dots in the accent, each with a number from 1 to 13, lie between about minus 0.06 and plus 0.06. The hollow dots 13 and 10 are above zero near 0.15 kg and 0.3 kg, and the hollow dot 9 is far below zero near 2 kg.': 'Đồ thị của phần dư, từ âm 0,08 đến 0,08 theo chiều dọc, theo khối lượng m tính bằng kilôgam trên trục logarit từ 0,1 đến 1000 theo chiều ngang, với một đường tại không. Mười chấm đen và ba chấm rỗng màu nhấn, mỗi chấm có một số từ 1 đến 13, nằm giữa khoảng âm 0,06 và cộng 0,06. Các chấm rỗng 13 và 10 ở trên không, gần 0,15 kg và 0,3 kg, còn chấm rỗng 9 ở xa dưới không, gần 2 kg.'

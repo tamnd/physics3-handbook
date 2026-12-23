@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/10-matrices/solutions.md
-source_hash: "90e75cad"
+source_hash: "cee5c976"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,8 +30,8 @@ reviewed_by: ""
 
 ::: answer chk:mtx-matrices
 1. Theo hàng, $(1 - 2,\ 3 - 4) = (-1, -1)$. Theo cột, $1 \times (1, 3) - 1 \times (2, 4) = (-1, -1)$.
-2. $\mathsf{R}(180^\circ)$, với các hàng $(-1, 0)$ và $(0, -1)$. Đó là một nửa vòng quay, và nó biến mỗi vectơ thành vectơ đối của nó.
-3. Có. Mỗi cột có $0{,}36 + 0{,}64 = 1$, và tích vô hướng của hai cột là $-0{,}48 + 0{,}48 = 0$. Đó là $\mathsf{R}(53{,}1^\circ)$, và ma trận nghịch đảo của nó là ma trận chuyển vị của nó, với các hàng $(0{,}6; 0{,}8)$ và $(-0{,}8; 0{,}6)$.
+2. $\mathsf{R}(180^\circ)$, với các hàng $(-1, 0)$ và $(0, -1)$. Đó là phép quay nửa vòng, và nó đưa mỗi vectơ tới vectơ đối.
+3. Có. Mỗi cột có $0{,}36 + 0{,}64 = 1$, và tích vô hướng của hai cột là $-0{,}48 + 0{,}48 = 0$. Đó là $\mathsf{R}(53{,}1^\circ)$, và ma trận nghịch đảo là ma trận chuyển vị, với các hàng $(0{,}6; 0{,}8)$ và $(-0{,}8; 0{,}6)$.
 :::
 
 ::: answer chk:mtx-determinant
@@ -115,7 +115,7 @@ Trừ $1/2$ của hàng 1 khỏi hàng 2, và $3/2$ của nó khỏi hàng 3. C�
 
 (b) Trừ $10000$ lần hàng 1 khỏi hàng 2: $-9999\,y = -9998$, làm tròn thành $-1{,}00 \times 10^4\,y = -1{,}00 \times 10^4$. Vậy $y = 1{,}00$, và $x = (1 - 1{,}00)/0{,}0001 = 0$. Giá trị của $x$ sai.
 
-(c) Sau khi đổi chỗ, trừ $0{,}0001$ lần hàng 1 mới khỏi hàng 2 mới: $0{,}9999\,y = 0{,}9998$, làm tròn thành $1{,}00\,y = 1{,}00$. Vậy $y = 1{,}00$ và $x = 2 - 1{,}00 = 1{,}00$, đúng tới ba chữ số. Phần tử trụ nhỏ cho một hệ số nhân lớn. Ở (b), phép làm tròn khi đó xóa mất hàng thứ nhất khỏi hàng 2 mới, và $x$ đến từ hiệu của hai số gần bằng nhau, chia cho một phần tử trụ nhỏ.
+(c) Sau khi đổi chỗ, trừ $0{,}0001$ lần hàng 1 mới khỏi hàng 2 mới: $0{,}9999\,y = 0{,}9998$, làm tròn thành $1{,}00\,y = 1{,}00$. Vậy $y = 1{,}00$ và $x = 2 - 1{,}00 = 1{,}00$, đúng tới ba chữ số. Phần tử trụ nhỏ ở (b) cho một hệ số nhân lớn, và khi đó phép làm tròn xóa mất những gì phương trình thứ hai nói. Hàng 2 mới chỉ còn chứa phương trình thứ nhất, và $x$ là hiệu của hai số gần bằng nhau, chia cho một phần tử trụ nhỏ.
 :::
 
 ::: answer exr:mtx-planes
@@ -137,7 +137,7 @@ Trừ $1/2$ của hàng 1 khỏi hàng 2, và $3/2$ của nó khỏi hàng 3. C�
 :::
 
 ::: solution exr:mtx-rotate
-(a) $\mathsf{R}(90^\circ)(2, 1) = (-1, 2)$. $\mathsf{R}(45^\circ)(2, 1) = (0{,}7071 \times 2 - 0{,}7071,\ 0{,}7071 \times 2 + 0{,}7071) = (0{,}707, 2{,}121)$. Các độ dài là $\sqrt{5}$, như độ dài của $(2, 1)$.
+(a) $\mathsf{R}(90^\circ)(2, 1) = (-1, 2)$. $\mathsf{R}(45^\circ)(2, 1) = (0{,}7071 \times 2 - 0{,}7071,\ 0{,}7071 \times 2 + 0{,}7071) = (0{,}707; 2{,}121)$. Các độ dài là $\sqrt{5}$, như độ dài của $(2, 1)$.
 
 (b) $\cos\theta = 0{,}8$ và $\sin\theta = 0{,}6$, nên $\theta = 36{,}9^\circ$.
 
@@ -161,7 +161,7 @@ Trừ $1/2$ của hàng 1 khỏi hàng 2, và $3/2$ của nó khỏi hàng 3. C�
 :::
 
 ::: solution exr:mtx-tilted-axes
-(a) $mg = (\qty{5.0}{kg})(\const{g}) = \qty{49.0}{N}$, nên trọng lượng là $(0, \qty{-49.0}{N})$.
+(a) $mg = (\qty{5.0}{kg})(\const{g}) = \qty{49.0}{N}$, nên trọng lực là $(0, \qty{-49.0}{N})$.
 
 (b) $\mathsf{R}(25^\circ)^\mathsf{T}$ có các hàng $(\cos 25^\circ, \sin 25^\circ)$ và $(-\sin 25^\circ, \cos 25^\circ)$. Các thành phần là $-mg\sin 25^\circ = \qty{-20.7}{N}$ dọc theo $x'$, hướng xuống dốc, và $-mg\cos 25^\circ = \qty{-44.4}{N}$ dọc theo $y'$, hướng vào mặt nghiêng.
 
@@ -187,7 +187,7 @@ Trừ $1/2$ của hàng 1 khỏi hàng 2, và $3/2$ của nó khỏi hàng 3. C�
 :::
 
 ::: solution exr:mtx-shear-reflect
-(a) Phép trượt biến $\mathbf{e}_1$ thành $(1, 0)$ và $\mathbf{e}_2$ thành $(1, 1)$. Phép đối xứng gương qua đường thẳng $y = x$ đổi chỗ hai vectơ đó, nên các cột của nó là $(0, 1)$ và $(1, 0)$. Ánh xạ thứ ba biến cả hai thành $(1; 0{,}5)$, nên các cột của nó là $(1; 0{,}5)$ và $(1; 0{,}5)$.
+(a) Phép trượt đưa $\mathbf{e}_1$ tới $(1, 0)$ và $\mathbf{e}_2$ tới $(1, 1)$. Phép đối xứng gương qua đường thẳng $y = x$ đổi chỗ hai vectơ đó, nên các cột của nó là $(0, 1)$ và $(1, 0)$. Ánh xạ thứ ba đưa cả hai tới $(1; 0{,}5)$, nên các cột của nó là $(1; 0{,}5)$ và $(1; 0{,}5)$.
 
 (b) Các định thức là $1$, $-1$ và $0$. Phép trượt giữ nguyên diện tích, phép đối xứng gương giữ nguyên diện tích và lật mặt phẳng, còn ánh xạ thứ ba ép dẹt hình vuông thành đoạn thẳng từ $(0, 0)$ đến $(2, 1)$. Phép trượt và phép đối xứng gương có ma trận nghịch đảo. Ma trận nghịch đảo của phép trượt có các cột $(1, 0)$ và $(-1, 1)$, và phép đối xứng gương là nghịch đảo của chính nó. Ánh xạ thứ ba không có ma trận nghịch đảo.
 
@@ -229,7 +229,7 @@ $y = 379{,}46 + 2{,}014\,x + 0{,}0196\,x^2$, với các phần dư khoảng \qty
 :::
 
 ::: hint exr:mtx-co2-quadratic
-Với $x$ từ $-15$ đến 15, mỗi tổng của một lũy thừa lẻ của $x$ bằng không: $\sum x_i = \sum x_i^3 = 0$. Khi đó phương trình chuẩn thứ hai chỉ chứa $b$, và nó cho độ dốc của @ex:mtx-co2. Phương trình thứ nhất và phương trình thứ ba chứa $a$ và $c$. Bạn cần $\sum x_i^2 = 2480$, $\sum x_i^4 = 356624$, và từ bộ dữ liệu, $\sum y_i = 11811{,}87$, $\sum x_i y_i = 4995{,}74$ và $\sum x_i^2 y_i = 948050{,}78$. So sánh độ phân tán của các phần dư với độ bất định \qty{0.12}{µmol/mol} của mỗi giá trị.
+Với $x$ từ $-15$ đến 15, mỗi tổng của một lũy thừa lẻ của $x$ bằng không: $\sum x_i = \sum x_i^3 = 0$. Khi đó phương trình chuẩn thứ hai chỉ chứa $b$, và nó cho hệ số góc của @ex:mtx-co2. Phương trình thứ nhất và phương trình thứ ba chứa $a$ và $c$. Bạn cần $\sum x_i^2 = 2480$, $\sum x_i^4 = 356624$, và từ bộ dữ liệu, $\sum y_i = 11811{,}87$, $\sum x_i y_i = 4995{,}74$ và $\sum x_i^2 y_i = 948050{,}78$. So sánh độ phân tán của các phần dư với độ bất định \qty{0.12}{µmol/mol} của mỗi giá trị.
 :::
 
 ::: answer exr:mtx-go-solver

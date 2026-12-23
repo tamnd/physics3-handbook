@@ -2,7 +2,7 @@
 title: The energy of a wave
 ---
 
-A wave moves a shape along a string, but it does not move the string along: each piece only goes up and down. Yet a wave can do work far from its source. A wave on a rope can lift a cork at the far end, and sound can move the drum of your ear. So a wave [carries energy]{.idx key="wave!energy carried by"}. This section finds how much energy a wave has on each metre of string.
+Flick one end of a long rope on the floor, and a cork that touches the far end jumps. Your hand is metres away, and no piece of the rope has come to the cork from you. Each piece only moved aside and back. Sound does the same when it moves the drum of your ear. So a wave can do work far from its source: it [carries energy]{.idx key="wave!energy carried by"}. In this section we find how much energy a wave has on each metre of string.
 
 ## Kinetic and potential energy
 

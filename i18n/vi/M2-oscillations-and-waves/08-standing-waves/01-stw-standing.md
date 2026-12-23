@@ -1,23 +1,23 @@
 ---
 title: Sóng dừng
 source: content/M2-oscillations-and-waves/08-standing-waves/01-stw-standing.md
-source_hash: "00c3e537"
+source_hash: "71330d23"
 translator: agent:e1ch03
 reviewed_by: ""
 ---
 
-Buộc một đầu của một sợi dây thừng dài vào tay nắm cửa và lắc đầu kia lên xuống đều đặn. Các sóng chạy tới cửa, phản xạ, rồi quay lại. Chẳng bao lâu sau, sợi dây không còn cho thấy những sóng chạy nữa. Nó dao động thành những múi đứng yên tại chỗ. Một số điểm trên dây hầu như không chuyển động, còn các điểm nằm giữa chúng thì dao động lên xuống xa nhất mà sợi dây cho phép. Mục này chỉ ra rằng một hình ảnh như vậy là tổng của hai sóng chạy ngược chiều nhau.
+Buộc một đầu của một sợi dây thừng dài vào tay nắm cửa và rung đầu kia lên xuống đều đặn. Các sóng chạy tới cửa, phản xạ, rồi quay lại. Chẳng bao lâu sau, bạn không còn thấy sóng nào chạy trên dây nữa. Nó dao động thành những múi đứng yên tại chỗ. Một số điểm trên dây hầu như không chuyển động, còn các điểm nằm giữa chúng thì dao động lên xuống xa nhất mà sợi dây cho phép. Ta dễ nghĩ rằng các sóng đã dừng lại. Thật ra không phải: hai sóng vẫn chạy trên dây, ngược chiều nhau, và hình ảnh bạn thấy là tổng của chúng.
 
 ## Hai sóng chạy ngược chiều {#sec:stw-two-waves}
 
-Lấy một sợi dây có tốc độ sóng $v$, như ở Chương 6, và cho hai sóng điều hoà chạy dọc theo nó với cùng biên độ $A$, cùng tần số góc $\omega$ và cùng số sóng $k = \omega/v$. Một sóng chạy theo chiều $+x$, sóng kia theo chiều $-x$:
+Lấy một sợi dây có tốc độ sóng $v$, như ở Chương 6, và cho hai sóng điều hòa chạy dọc theo nó với cùng biên độ $A$, cùng tần số góc $\omega$ và cùng số sóng $k = \omega/v$. Một sóng chạy theo chiều $+x$, sóng kia theo chiều $-x$:
 $$ y_1 = A\cos(\omega t - kx), \qquad y_2 = A\cos(\omega t + kx). $$
 Phương trình sóng là tuyến tính, nên tổng của hai nghiệm cũng là một nghiệm. Công thức $\cos a + \cos b = 2\cos\tfrac{a + b}{2}\cos\tfrac{a - b}{2}$, với $a = \omega t - kx$ và $b = \omega t + kx$, cho
 $$ y = y_1 + y_2 = 2A\cos(kx)\cos(\omega t) . $$ {#eq:stw-standing}
-Tổng này là tích của một hàm chỉ phụ thuộc $x$ và một hàm chỉ phụ thuộc $t$. Mỗi điểm của dây chuyển động như một dao động tử điều hoà đơn giản với tần số góc $\omega$, như ở Chương 1, và biên độ $2A\lvert\cos kx\rvert$ của nó phụ thuộc vào vị trí của điểm đó. Mọi điểm nằm giữa hai không điểm liên tiếp của $\cos kx$ chuyển động cùng pha: chúng lên tới vị trí cao nhất cùng một lúc. Các điểm trong múi kế bên chuyển động cùng pha với nhau và ngược pha với múi thứ nhất. Không có gì chạy dọc theo dây. Một sóng loại này là một **sóng dừng**. @fig:stw-two-waves cho thấy nó hình thành từ hai sóng chạy như thế nào.
+Tổng này là tích của một hàm chỉ phụ thuộc $x$ và một hàm chỉ phụ thuộc $t$. Mỗi điểm của dây chuyển động như một dao động tử điều hòa đơn giản với tần số góc $\omega$, như ở Chương 1, và biên độ $2A\lvert\cos kx\rvert$ của nó phụ thuộc vào vị trí của điểm đó. Mọi điểm nằm giữa hai không điểm liên tiếp của $\cos kx$ chuyển động cùng pha: chúng lên tới vị trí cao nhất cùng một lúc. Các điểm trong múi kế bên chuyển động cùng pha với nhau và ngược pha với múi thứ nhất. Không có gì chạy dọc theo dây. Một sóng loại này là một **sóng dừng**. @fig:stw-two-waves cho thấy nó hình thành từ hai sóng chạy như thế nào.
 
 ::: figure fig:stw-two-waves {fig=m2-08-two-waves width=1 interactive=stw-two-waves}
-Hai sóng điều hoà có cùng biên độ và tần số, một sóng chạy sang phải (màu nhấn) và một sóng chạy sang trái (nét đứt màu xám), cùng với tổng của chúng (màu mực), ở năm thời điểm cách nhau một phần tám chu kì. Hãy theo một đỉnh của mỗi sóng từ hàng này sang hàng khác, rồi nhìn vào những điểm mà tại đó tổng luôn bằng không.
+Hai sóng điều hòa có cùng biên độ và tần số, một sóng chạy sang phải (màu nhấn) và một sóng chạy sang trái (nét đứt màu xám), cùng với tổng của chúng (màu mực), ở năm thời điểm cách nhau một phần tám chu kì. Hãy theo một đỉnh của mỗi sóng từ hàng này sang hàng khác, rồi nhìn vào những điểm mà tại đó tổng luôn bằng không.
 :::
 
 Những điểm tại đó $\cos kx = 0$ không bao giờ chuyển động. Chúng là các **nút** của sóng dừng, nằm tại
@@ -28,7 +28,7 @@ trong đó $\lambda = 2\pi/k$ là bước sóng. Những điểm tại đó $\lv
 Một sóng dừng $y = 2A\cos(kx)\cos(\omega t)$ ở chín thời điểm trong một nửa chu kì, với các nút (vòng tròn rỗng) và các bụng (vòng tròn đặc) của nó. Các đường nét đứt là đường bao $\pm 2A\cos kx$. Hãy so sánh khoảng cách từ một nút đến nút kế tiếp với khoảng cách từ một nút đến bụng kế tiếp.
 :::
 
-Hãy so sánh điều này với một sóng chạy. Trong $y_1$, mọi điểm của dây dao động với cùng biên độ $A$, và các đỉnh sóng chạy đi. Mỗi điểm lên tới vị trí cao nhất muộn hơn một chút so với điểm trước nó, vì pha $\omega t - kx$ phụ thuộc vào $x$. Trong một sóng dừng, pha bằng $\omega t$ với mọi điểm trong một múi, và chỉ có biên độ phụ thuộc vào $x$. Hai ảnh chụp nhanh của một sóng chạy khác nhau một phép dịch. Hai ảnh chụp nhanh của một sóng dừng khác nhau một thừa số.
+Hãy so sánh sóng dừng với một sóng chạy. Trong $y_1$, mọi điểm của dây dao động với cùng biên độ $A$, và các đỉnh sóng chạy đi. Mỗi điểm lên tới vị trí cao nhất muộn hơn một chút so với điểm trước nó, vì pha $\omega t - kx$ phụ thuộc vào $x$. Trong một sóng dừng, pha bằng $\omega t$ với mọi điểm trong một múi, và chỉ có biên độ phụ thuộc vào $x$. Hai ảnh chụp nhanh của một sóng chạy khác nhau một phép dịch. Hai ảnh chụp nhanh của một sóng dừng khác nhau một thừa số.
 
 ::: example ex:stw-node-spacing (Các múi trên một sợi dây thừng)
 Sóng chạy trên một sợi dây thừng với tốc độ $v = \qty{24}{m/s}$. Một sóng dừng trên dây có các nút cách nhau \qty{30}{cm}. Trước hết hãy ước lượng: bước sóng bằng hai lần khoảng cách giữa các nút, khoảng \qty{0.6}{m}, và một sóng có tốc độ khoảng \qty{25}{m/s} lặp lại khoảng 40 lần mỗi giây. Tính chi tiết,
@@ -50,7 +50,7 @@ Một sóng (màu nhấn) đi tới từ bên phải về phía một sợi dây
 
 ## Năng lượng của sóng dừng {#sec:stw-energy}
 
-Một sóng chạy mang năng lượng dọc theo dây. Một sóng dừng là tổng của hai sóng chạy mang cùng một công suất theo hai chiều ngược nhau, nên ta chờ đợi không có dòng năng lượng tổng hợp nào. Năng lượng vẫn ở đó, và nó di chuyển qua lại bên trong mỗi múi. Để thấy nó di chuyển thế nào, hãy dùng các năng lượng trên một đơn vị chiều dài của Chương 7: động năng trên một đơn vị chiều dài $u_K = \tfrac12\mu(\partial y/\partial t)^2$ và thế năng trên một đơn vị chiều dài $u_U = \tfrac12 F_\mathrm{T}(\partial y/\partial x)^2$, tức công thực hiện để kéo giãn dây khi nó nghiêng đi.
+Một sóng chạy mang năng lượng dọc theo dây. Một sóng dừng là tổng của hai sóng chạy mang cùng một công suất theo hai chiều ngược nhau, nên ta đoán rằng tổng cộng không có dòng năng lượng nào. Năng lượng vẫn ở đó, và nó di chuyển qua lại bên trong mỗi múi. Để thấy nó di chuyển thế nào, hãy dùng các năng lượng trên một đơn vị chiều dài của Chương 7: động năng trên một đơn vị chiều dài $u_K = \tfrac12\mu(\partial y/\partial t)^2$ và thế năng trên một đơn vị chiều dài $u_U = \tfrac12 F_\mathrm{T}(\partial y/\partial x)^2$, tức công thực hiện để kéo giãn dây khi nó nghiêng đi.
 
 ::: derivation der:stw-energy-loop (Năng lượng ở yên trong mỗi phần tư bước sóng)
 Lấy sóng dừng $y = 2A\sin(kx)\sin(\omega t)$ của @eq:stw-standing-fixed, bỏ dấu trừ. Các đạo hàm của nó là

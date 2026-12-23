@@ -1,5 +1,5 @@
 title: Spectra
-budget: 58
+budget: 62
 concepts: [spectroscope, continuous-spectrum, emission-spectrum, absorption-spectrum, kirchhoffs-laws-of-spectra, balmer-series, fraunhofer-line, radial-velocity, redshift]
 figures: [a1-05-opening, a1-05-predict, a1-05-newton-prism, a1-05-grating, a1-05-orders, a1-05-resolving, a1-05-spectrograph, a1-05-colour-temperature, a1-05-planck-linear, a1-05-planck-log, a1-05-wien-line, a1-05-stefan, a1-05-sun-am0, a1-05-exr-newton-band, a1-05-exr-grating-angles, a1-05-exr-three-curves, a1-05-kirchhoff-cases, a1-05-balmer-inverse, a1-05-photon-energy, a1-05-hydrogen-levels, a1-05-hydrogen-series, a1-05-element-strips, a1-05-exr-mystery-lamp, a1-05-exr-kirchhoff-cloud, a1-05-fraunhofer-solar, a1-05-sodium-helium, a1-05-sun-makeup, a1-05-doppler-crests, a1-05-doppler-lines, a1-05-redshift-comb, a1-05-shift-scale, a1-05-sun-rotation, a1-05-exr-earth-orbit, a1-05-exr-binary, a1-05-lab-setup, a1-05-lab-mercury, a1-05-lab-fit, a1-05-lab-lamps, a1-05-exr-lab-helium, a1-05-mis-line-depth, a1-05-mis-doppler-colour]
 sims: []

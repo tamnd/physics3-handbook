@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-03-trials.py in Vietnamese.
+'mean': 'trung bình'
+'modern': 'ngày nay'
+'trial': 'lần đo'
+'A graph of the work per kilogram of water per kelvin, from 4000 to 4400 joules per kilogram per kelvin, for each of Joule''s 40 trials. The dots scatter between about 4020 and 4360. A solid line marks their mean, 4165, inside a shaded band of one standard deviation, 77, on each side. A dashed line marks the modern value, 4186, a little above the mean.': 'Đồ thị công trên mỗi kilôgam nước trên mỗi kelvin, từ 4000 đến 4400 jun trên kilôgam trên kelvin, cho từng lần đo trong 40 lần đo của Joule. Các chấm rải từ khoảng 4020 đến 4360. Một đường liền đánh dấu giá trị trung bình 4165, nằm giữa một dải tô màu rộng một độ lệch chuẩn, 77, về mỗi phía. Một đường đứt nét đánh dấu giá trị ngày nay, 4186, cao hơn trung bình một chút.'

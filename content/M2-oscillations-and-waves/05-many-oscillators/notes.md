@@ -23,7 +23,7 @@ French treats chains of masses and beaded strings, with photographs of the modes
 - A chain of $N$ masses has $N$ modes, and a string has infinitely many. Where do the extra modes of the string come from, and does a real string have them all?
 - The beaded cord of @ex:chn-ten-nuts follows the string law for its low modes and not for its high ones. A guitar string is made of atoms. At what frequency would its atoms show?
 - Aliasing says that a wave shorter than $2a$ is the same as a longer wave. Is there any experiment on the blocks that could tell the two apart?
-- A symmetric pluck puts no energy in the even modes. A real pluck is never exactly symmetric. How small an error would you need to see the even modes?
+- A symmetric pluck puts no energy in the even modes. A real pluck is never exactly symmetric. How small an error would be enough to show the even modes?
 
 ## Where it goes
 

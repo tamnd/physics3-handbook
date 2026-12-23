@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-08-opening.py in Vietnamese.
+'$m$ (kg)': '$m$ (kg)'
+'shrew': 'chuột chù'
+'mouse': 'chuột nhắt'
+'person': 'người'
+'elephant': 'voi'
+'slope $3/4$': 'độ dốc $3/4$'
+'slope $1$': 'độ dốc $1$'
+'A graph on log axes of the resting power P in watts, from 0.01 to 10 000 up, against the mass m in kilograms, from 0.001 to 10 000 across. About four hundred small grey dots form a band that rises from the lower left to the upper right. Four dots in the accent are marked shrew, mouse, person and elephant. A straight line in the accent, marked slope 3/4, runs through the middle of the band. A dotted grey line, marked slope 1, passes through the person and is steeper than the band.': 'Đồ thị trên các trục logarit của công suất lúc nghỉ P tính bằng oát, từ 0,01 đến 10 000 theo chiều dọc, theo khối lượng m tính bằng kilôgam, từ 0,001 đến 10 000 theo chiều ngang. Khoảng bốn trăm chấm xám nhỏ tạo thành một dải đi lên từ góc dưới bên trái đến góc trên bên phải. Bốn chấm màu nhấn được ghi chuột chù, chuột nhắt, người và voi. Một đường thẳng màu nhấn, ghi độ dốc 3/4, chạy qua giữa dải. Một đường chấm chấm màu xám, ghi độ dốc 1, đi qua chấm của người và dốc hơn dải.'

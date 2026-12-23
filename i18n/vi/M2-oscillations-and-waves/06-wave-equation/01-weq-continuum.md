@@ -1,16 +1,16 @@
 ---
 title: Từ chuỗi hạt đến sợi dây
 source: content/M2-oscillations-and-waves/06-wave-equation/01-weq-continuum.md
-source_hash: "cdf78c90"
+source_hash: "54ad0bb3"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Một sợi dây là một chuỗi hạt có khoảng cách quá nhỏ để nhìn thấy. Mục này lấy phương trình của chuỗi từ Chương 5 và cho khoảng cách tiến tới không. Phương trình của từng hạt trở thành một phương trình cho cả sợi dây, và [hệ thức tán sắc]{.idx} của chuỗi trở thành một đường thẳng.
+Nhìn gần, dây kéo của rèm cửa là một hàng viên bi nhỏ. Nhìn từ đầu kia căn phòng, nó là một sợi dây trơn. Một sợi dây cũng là một chuỗi hạt như vậy, với khoảng cách quá nhỏ để nhìn thấy dù đứng gần đến đâu. Trong mục này, ta lấy phương trình của chuỗi từ Chương 5 và cho khoảng cách tiến tới không. Phương trình của từng hạt trở thành một phương trình cho cả sợi dây, và [hệ thức tán sắc]{.idx} của chuỗi trở thành một đường thẳng.
 
 ## Chuỗi hạt với khoảng cách nhỏ
 
-Chương 5 đã nghiên cứu một chuỗi hạt khối lượng $m$, cách nhau một khoảng $a$, nối với nhau bằng các liên kết có độ cứng $\kappa$. Hạt $j$ nằm tại $x_j = ja$, và $y_j(t)$ là độ dịch chuyển của nó. Mỗi liên kết kéo một hạt với lực tỉ lệ với hiệu các độ dịch chuyển của hai đầu liên kết, nên định luật hai Newton cho hạt $j$ là
+Chương 5 đã nghiên cứu một chuỗi hạt khối lượng $m$, cách nhau một khoảng $a$, nối với nhau bằng các liên kết có độ cứng $\kappa$. Hạt $j$ nằm tại $x_j = ja$, và $y_j(t)$ là độ dịch chuyển của nó. Mỗi liên kết kéo một hạt với lực tỉ lệ với hiệu các độ dịch chuyển của hai đầu liên kết, nên định luật 2 Newton cho hạt $j$ là
 $$ m\,\frac{\mathrm{d}^2 y_j}{\mathrm{d}t^2} = \kappa\,(y_{j+1} - y_j) - \kappa\,(y_j - y_{j-1}) = \kappa\,(y_{j+1} - 2y_j + y_{j-1}) . $$ {#eq:weq-chain}
 Cùng phương trình đó đúng cho các hạt buộc trên một sợi dây nhẹ có lực căng $F_\mathrm{T}$, với các chuyển động nhỏ sang bên. Đoạn dây từ hạt $j$ tới hạt $j+1$ kéo hạt $j$ theo phương của chính đoạn dây đó. Với độ dốc nhỏ, phần sang bên của lực kéo là $F_\mathrm{T}$ nhân với độ dốc $(y_{j+1} - y_j)/a$. Vậy mỗi đoạn dây tác dụng như một liên kết với $\kappa = F_\mathrm{T}/a$.
 
@@ -60,11 +60,11 @@ $$ \frac{\partial^2 y}{\partial t^2} = v^2\,\frac{\partial^2 y}{\partial x^2} . 
 Hằng số $v$ là một tốc độ. Với chuỗi hạt trong giới hạn liên tục của nó, $v = a\sqrt{\kappa/m} = \sqrt{\kappa a/\mu}$.
 :::
 
-Hãy kiểm tra đơn vị: $\partial^2 y/\partial t^2$ tính bằng $\mathrm{m/s^2}$ và $\partial^2 y/\partial x^2$ tính bằng $1/\mathrm{m}$, nên $v^2$ tính bằng $\mathrm{m^2/s^2}$. @sec:weq-dalembert chỉ ra rằng $v$ là tốc độ mà mọi hình dạng chuyển động dọc theo sợi dây. Hãy đọc phương trình như định luật hai Newton, từng đoạn một: gia tốc của mỗi đoạn tỉ lệ với độ cong của sợi dây tại đoạn đó. Chương 13 của E1 đã tìm ra cùng phương trình này cho điện trường của một sóng ánh sáng (@eq:emw-wave-1d), với $z$ thay cho $x$ và $c$ thay cho $v$. Vật lí ở đó khác, nhưng các nghiệm thì giống nhau.
+Hãy kiểm tra đơn vị: $\partial^2 y/\partial t^2$ tính bằng $\mathrm{m/s^2}$ và $\partial^2 y/\partial x^2$ tính bằng $1/\mathrm{m}$, nên $v^2$ tính bằng $\mathrm{m^2/s^2}$. @sec:weq-dalembert chỉ ra rằng $v$ là tốc độ mà mọi hình dạng chuyển động dọc theo sợi dây. Hãy đọc phương trình như định luật 2 Newton, từng đoạn một: gia tốc của mỗi đoạn tỉ lệ với độ cong của sợi dây tại đoạn đó. Chương 13 của E1 đã tìm ra cùng phương trình này cho điện trường của một sóng ánh sáng (@eq:emw-wave-1d), với $z$ thay cho $x$ và $c$ thay cho $v$. Vật lí ở đó khác, nhưng các nghiệm thì giống nhau.
 
 ## Giới hạn sóng dài của hệ thức tán sắc
 
-Chương 5 đã tìm ra rằng một sóng điều hoà có số sóng $k$ truyền trên chuỗi với tần số góc
+Chương 5 đã tìm ra rằng một sóng điều hòa có số sóng $k$ truyền trên chuỗi với tần số góc
 $$ \omega = 2\sqrt{\frac{\kappa}{m}}\,\left|\sin\frac{ka}{2}\right| , $$
 với $|k| \le \pi/a$. Với một bước sóng $\lambda = 2\pi/k$ dài bằng nhiều khoảng cách, $ka$ nhỏ và $\sin(ka/2) \approx ka/2$. Khi đó $\omega \approx a\sqrt{\kappa/m}\;k = vk$: hệ thức tán sắc trở thành một đường thẳng qua gốc tọa độ. @sec:weq-harmonic chỉ ra rằng $\omega = vk$ là hệ thức tán sắc của phương trình sóng, với mọi $k$. Vậy chuỗi hạt và sợi dây khớp nhau với sóng dài, và chỉ với sóng dài.
 
@@ -73,10 +73,10 @@ $$ \frac{\omega}{k} = v\,\frac{\sin(ka/2)}{ka/2} \approx v\left(1 - \frac{(ka)^2
 trong đó bước cuối dùng $\sin u \approx u - u^3/6$ với $u$ nhỏ. Sóng trên chuỗi chậm hơn sóng trên sợi dây. Với $\lambda = 10a$, $ka = 2\pi/10 = 0{,}628$, và phần thiếu hụt là $(0{,}628)^2/24 = 0{,}0164$, tức 1,6 phần trăm. Với $\lambda = 20a$ nó nhỏ hơn bốn lần, 0,41 phần trăm. Một sóng trải dài mười hạt hoặc hơn đã chuyển động gần như trên một sợi dây.
 
 ::: figure fig:weq-chain-dispersion {fig=m2-06-chain-dispersion width=1}
-(a) Hệ thức tán sắc của các chuỗi có khoảng cách $a$, $a/2$ và $a/4$ và cùng $v$, mỗi đường tới hết miền của nó, và đường thẳng $\omega = vk$ của sợi dây (nét đứt). (b) Tốc độ $\omega/k$ của một sóng điều hoà trên một chuỗi, tính theo phần của $v$, theo $a/\lambda$. Hãy nhìn đường cong rời khỏi 1 chậm thế nào.
+(a) Hệ thức tán sắc của các chuỗi có khoảng cách $a$, $a/2$ và $a/4$ và cùng $v$, mỗi đường tới hết miền của nó, và đường thẳng $\omega = vk$ của sợi dây (nét đứt). (b) Tốc độ $\omega/k$ của một sóng điều hòa trên một chuỗi, tính theo phần của $v$, theo $a/\lambda$. Hãy nhìn đường cong rời khỏi 1 chậm thế nào.
 :::
 
-Một xung là tổng của các sóng điều hoà có nhiều bước sóng (Chương 9 chỉ ra cách làm). Trên một chuỗi, các sóng ngắn trong nó chuyển động chậm hơn các sóng dài, nên xung thay đổi hình dạng khi nó chạy. @fig:weq-chain-pulse cho thấy kết quả. Trên chuỗi thưa, xung thấp đi và để lại một dãy gợn sóng ngắn phía sau. Trên chuỗi dày, nó gần như giống trên sợi dây. Chương 10 nghiên cứu sự lan rộng này, được gọi là [tán sắc]{.idx}.
+Một xung là tổng của các sóng điều hòa có nhiều bước sóng (Chương 9 chỉ ra cách làm). Trên một chuỗi, các sóng ngắn trong nó chuyển động chậm hơn các sóng dài, nên xung thay đổi hình dạng khi nó chạy. @fig:weq-chain-pulse cho thấy kết quả. Trên chuỗi thưa, xung thấp đi và để lại một dãy gợn sóng ngắn phía sau. Trên chuỗi dày, nó gần như giống trên sợi dây. Chương 10 nghiên cứu sự lan rộng này, được gọi là [tán sắc]{.idx}.
 
 ::: figure fig:weq-chain-pulse {fig=m2-06-chain-pulse width=1}
 Một xung trơn có nửa bề rộng $w$ sau khi nó đi được quãng đường $10w$, trên một chuỗi thưa có khoảng cách $a = w$ và trên một chuỗi dày có $a = w/4$, tính từng hạt một từ @eq:weq-chain. Đường cong nét đứt là cùng xung đó trên một sợi dây. Hãy so sánh độ cao của mỗi xung với đường cong nét đứt, và nhìn phía sau xung trên chuỗi thưa.
@@ -95,7 +95,7 @@ Tần số của mode 1 và mode 3 của một chuỗi $N$ hạt, tính theo ph�
 ::: example ex:weq-crystal (Một thanh thép có phải là một sợi dây của các nguyên tử không?)
 Các nguyên tử của một thanh thép cách nhau khoảng $a = \qty{0.25}{nm}$, và âm truyền dọc theo thanh với tốc độ khoảng \qty{5.0}{km/s} (@sec:weq-string tìm ra giá trị này). (a) Tìm bước sóng của một âm \qty{1000}{Hz} trong thanh, và phần thiếu hụt của @eq:weq-chain-speed. (b) Tìm tần số mà tại đó bước sóng bằng mười khoảng cách, để chuỗi chậm 1,6 phần trăm.
 
-*Lời giải.* (a) Bước sóng là $\lambda = v/f = (\qty{5.0e3}{m/s})/(\qty{1000}{Hz}) = \qty{5.0}{m}$. Khi đó $ka = 2\pi a/\lambda = 2\pi \times (\qty{0.25e-9}{m})/(\qty{5.0}{m}) = 3{,}1 \times 10^{-10}$, và phần thiếu hụt là $(ka)^2/24 = 4 \times 10^{-21}$. Không phép đo nào thấy được nó. (b) Bước sóng $10a = \qty{2.5}{nm}$ cần $f = v/\lambda = (\qty{5.0e3}{m/s})/(\qty{2.5e-9}{m}) = \qty{2.0e12}{Hz}$.
+*Lời giải.* (a) Bước sóng là $\lambda = v/f = (\qty{5.0e3}{m/s})/(\qty{1000}{Hz}) = \qty{5.0}{m}$. Khi đó $ka = 2\pi a/\lambda = 2\pi \times (\qty{0.25e-9}{m})/(\qty{5.0}{m}) = 3{,}1 \times 10^{-10}$, và phần thiếu hụt là $(ka)^2/24 = 4 \times 10^{-21}$. Không phép đo nào phát hiện được nó. (b) Bước sóng $10a = \qty{2.5}{nm}$ cần $f = v/\lambda = (\qty{5.0e3}{m/s})/(\qty{2.5e-9}{m}) = \qty{2.0e12}{Hz}$.
 
 *Kiểm tra.* Các tần số $10^{12}$ héc là tần số của các dao động nhiệt của các nguyên tử trong một chất rắn. Vậy các nguyên tử có vai trò đối với nhiệt trong một chất rắn, và môi trường liên tục là một mô hình tốt cho mọi âm mà ta nghe được.
 :::

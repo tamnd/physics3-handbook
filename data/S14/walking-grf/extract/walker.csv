@@ -1,0 +1,2 @@
+subject,trial,foot,plate,mass_kg,height_m,speed_m_s,rate_Hz,first_frame_on_plate,last_frame_on_plate,right_foot_lands_frame
+1,WBDS01walkO02C,left,FP1,74.3,1.725,1.21,300,363,565,531

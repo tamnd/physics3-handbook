@@ -2,7 +2,7 @@
 title: The limits of Newtonian mechanics
 ---
 
-This volume has used Newton's laws for cars, planets, pendulums and rockets, and they have agreed with each measurement to the precision of the measurement. They are not exact. They fail for bodies that move at speeds near the speed of light $c$, for clocks and orbits in strong gravity, and for bodies as small as an atom. This section shows each failure with a number, and says how large the error of Newtonian mechanics is where we use it.
+The map on your phone works with the clocks of the GPS satellites, and these clocks were set to run slow before the launch. Newton's laws give no reason to do this. In this volume we used them for cars, planets, pendulums and rockets, and they agreed with each measurement to its precision. But they are not exact. They fail for bodies that move at speeds near the speed of light $c$, for clocks and orbits in strong gravity, and for bodies as small as an atom. This section shows each failure with a number, and says how large the error of Newtonian mechanics is where we use it.
 
 ## Speeds near the speed of light {#sec:fast-electrons}
 

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/07-line-surface/exercises.md
-source_hash: "0d6b0ae1"
+source_hash: "d29632da"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,11 +13,11 @@ Lấy hai trường của @fig:lsi-predict và đường tròn đơn vị $\math
 :::
 
 ::: exercise exr:lsi-parabola-work {level=1 kind=computation}
-Cho $\mathbf{F} = x^2\,\hat{\mathbf{x}} + xy\,\hat{\mathbf{y}}$. (a) Tìm tích phân đường của $\mathbf{F}$ từ $(0, 0)$ đến $(1, 1)$ dọc theo parabol $y = x^2$. (b) Tìm nó dọc theo đường thẳng $y = x$. (c) Hai đáp số cho bạn biết gì về $\mathbf{F}$? Kiểm tra bằng @eq:lsi-curl-test.
+Cho $\mathbf{F} = x^2\,\hat{\mathbf{x}} + xy\,\hat{\mathbf{y}}$. (a) Tìm tích phân đường của $\mathbf{F}$ từ $(0, 0)$ đến $(1, 1)$ dọc theo parabol $y = x^2$. (b) Tìm tích phân đó dọc theo đường thẳng $y = x$. (c) Hai đáp số cho bạn biết gì về $\mathbf{F}$? Kiểm tra bằng @eq:lsi-curl-test.
 :::
 
 ::: exercise exr:lsi-helix {level=2 kind=computation}
-Một đường dốc xoắn ốc trong một bãi đỗ xe quấn 4 vòng quanh một trục thẳng đứng ở bán kính \qty{3.0}{m} và lên cao \qty{16}{m} (@fig:lsi-exr-helix). Một người có khối lượng \qty{60}{kg} đi từ chân lên đỉnh. (a) Viết đường dốc dưới dạng $\mathbf{r}(t)$ và tìm công của trọng lực theo @eq:lsi-parametric. So sánh với @eq:lsi-gravity-work. (b) Tìm độ dài của đường dốc. (c) Một xe đẩy được đẩy lên đường dốc, ngược với một lực cản lăn \qty{15}{N} dọc theo đường đi. Tìm công của lực cản lăn.
+Một đường dốc xoắn ốc trong một bãi đỗ xe đi 4 vòng quanh một trục thẳng đứng, với bán kính \qty{3.0}{m}, và lên cao \qty{16}{m} (@fig:lsi-exr-helix). Một người có khối lượng \qty{60}{kg} đi từ chân lên đỉnh. (a) Viết đường dốc dưới dạng $\mathbf{r}(t)$ và tìm công của trọng lực theo @eq:lsi-parametric. So sánh với @eq:lsi-gravity-work. (b) Tìm chiều dài của đường dốc. (c) Một chiếc xe đẩy được đẩy lên đường dốc, chịu lực cản lăn \qty{15}{N} dọc theo đường đi. Tìm công của lực cản lăn.
 :::
 
 ::: figure fig:lsi-exr-helix {fig=f3-07-exr-helix width=0.6}
@@ -35,7 +35,7 @@ Các đường đi của @exr:lsi-paths, với các mũi tên của trường $\
 :::
 
 ::: exercise exr:lsi-find-potential {level=2 kind=computation}
-Cho $\mathbf{F} = (2x + y)\,\hat{\mathbf{x}} + (x + 3y^2)\,\hat{\mathbf{y}}$. (a) Kiểm tra nó bằng @eq:lsi-curl-test. (b) Tìm thế $\varphi$ của nó với $\varphi(0, 0) = 0$, dọc theo hai chặng như trong @ex:lsi-find-potential. (c) Tìm tích phân đường từ $(0, 0)$ đến $(1, 2)$ trên một đường đi bất kì.
+Cho $\mathbf{F} = (2x + y)\,\hat{\mathbf{x}} + (x + 3y^2)\,\hat{\mathbf{y}}$. (a) Thử trường này bằng @eq:lsi-curl-test. (b) Tìm thế $\varphi$ của trường, với $\varphi(0, 0) = 0$, dọc theo hai chặng như trong @ex:lsi-find-potential. (c) Tìm tích phân đường từ $(0, 0)$ đến $(1, 2)$ trên một đường đi bất kì.
 :::
 
 ::: exercise exr:lsi-gradient-test {level=1 kind=computation}
@@ -43,7 +43,7 @@ Trường nào trong các trường sau là gradient? Tìm một thế cho mỗi
 :::
 
 ::: exercise exr:lsi-spring-2d {level=1 kind=computation}
-Một quả bóng trên mặt bàn được giữ bởi các lò xo có thế năng của @eq:grd-spring-2d, với $k = \qty{50}{N/m}$. Nó đi từ $(\qty{0.10}{m}, 0)$ đến $(0, \qty{0.20}{m})$ dọc theo một đường cong nào đó. Tìm công của các lò xo, và nói vì sao bạn không cần biết đường đi.
+Một quả bóng trên mặt bàn được giữ bằng các lò xo có thế năng cho bởi @eq:grd-spring-2d, với $k = \qty{50}{N/m}$. Quả bóng đi từ $(\qty{0.10}{m}, 0)$ đến $(0, \qty{0.20}{m})$ dọc theo một đường cong nào đó. Tìm công của các lò xo, và nói vì sao bạn không cần biết đường đi.
 :::
 
 ::: exercise exr:lsi-satellite {level=2 kind=computation}
@@ -51,13 +51,13 @@ Một vệ tinh có khối lượng \qty{500}{kg} được nâng từ mặt Trá
 :::
 
 ::: exercise exr:lsi-closed-zero {level=2 kind=derivation}
-Cho $\mathbf{F} = -\nabla U$, với $U$ là một hàm có các đạo hàm riêng liên tục. (a) Chứng minh rằng công của $\mathbf{F}$ dọc theo một đường đi bất kì từ A đến B là $U(\mathrm{A}) - U(\mathrm{B})$, từ quy tắc đạo hàm hàm hợp. (b) Chứng minh rằng công quanh một đường đi kín bất kì bằng không. (c) Dùng (b) để chứng minh rằng ma sát không phải là một lực có dạng $-\nabla U$.
+Cho $\mathbf{F} = -\nabla U$, với $U$ là một hàm có các đạo hàm riêng liên tục. (a) Chứng minh rằng công của $\mathbf{F}$ dọc theo một đường đi bất kì từ A đến B là $U(\mathrm{A}) - U(\mathrm{B})$, bằng quy tắc đạo hàm hàm hợp. (b) Chứng minh rằng công quanh một đường đi kín bất kì bằng không. (c) Dùng (b) để chứng minh rằng lực ma sát không có dạng $-\nabla U$.
 :::
 
 ## Lưu số
 
 ::: exercise exr:lsi-shear {level=2 kind=computation}
-Gần bờ một con sông, nước chảy dọc theo bờ với tốc độ $v = ky$, với $y$ là khoảng cách tới bờ và $k = \qty{0.20}{s^{-1}}$ (@fig:lsi-exr-shear). (a) Tìm lưu số quanh một vòng vuông cạnh \qty{2.0}{m} đặt trên bờ, ngược chiều kim đồng hồ. (b) Cạnh nào cho lưu số đó? (c) Một bánh guồng nhỏ trong dòng chảy này: nó có quay không, và quay theo chiều nào? Dùng tỉ số của @sec:lsi-circulation.
+Gần bờ một con sông, nước chảy dọc theo bờ với tốc độ $v = ky$, với $y$ là khoảng cách tới bờ và $k = \qty{0.20}{s^{-1}}$ (@fig:lsi-exr-shear). (a) Tìm lưu số quanh một vòng vuông cạnh \qty{2.0}{m} đặt trên bờ, ngược chiều kim đồng hồ. (b) Lưu số đó là do cạnh nào? (c) Một bánh xe cánh gạt nhỏ đặt trong dòng chảy này có quay không, và quay theo chiều nào? Dùng tỉ số của @sec:lsi-circulation.
 :::
 
 ::: figure fig:lsi-exr-shear {fig=f3-07-exr-shear width=0.6}
@@ -73,7 +73,7 @@ Một vòng vuông quanh một dây dẫn dài có dòng điện đi ra khỏi t
 :::
 
 ::: exercise exr:lsi-wire-any-circle {level=2 kind=derivation}
-Cho $\mathbf{F}$ là trường của @eq:lsi-wire-field. (a) Chứng minh rằng lưu số của nó quanh đường tròn bán kính $R$ có tâm tại gốc tọa độ bằng $2\pi$ với mọi $R > 0$. (b) Chứng minh rằng lưu số của nó quanh một đường tròn bất kì không bao quanh gốc tọa độ bằng không, nhờ góc cực của @ex:lsi-wire-test. (c) Giải thích vì sao trường này thỏa mãn @eq:lsi-curl-test mà vẫn không có thế trên mặt phẳng bỏ đi gốc tọa độ.
+Cho $\mathbf{F}$ là trường của @eq:lsi-wire-field. (a) Chứng minh rằng lưu số của trường quanh đường tròn bán kính $R$ có tâm tại gốc tọa độ bằng $2\pi$ với mọi $R > 0$. (b) Chứng minh rằng lưu số của trường quanh một đường tròn bất kì không bao quanh gốc tọa độ bằng không, nhờ góc cực của @ex:lsi-wire-test. (c) Giải thích vì sao trường này thỏa mãn @eq:lsi-curl-test mà vẫn không có thế trên mặt phẳng bỏ đi gốc tọa độ.
 :::
 
 ## Thông lượng
@@ -87,25 +87,25 @@ Hình lập phương của @exr:lsi-cube trong một trường dọc theo $x$ t�
 :::
 
 ::: exercise exr:lsi-panel {level=2 kind=computation}
-Ánh sáng mặt trời mang \qty{1000}{W/m^2} tới một mặt hướng về phía mặt trời (một giá trị mô hình cho một ngày trời quang). Mặt trời ở cao $50^\circ$ trên đường chân trời. Một tấm pin mặt trời diện tích \qty{1.6}{m^2} nghiêng $30^\circ$ so với mặt đất, về phía mặt trời (@fig:lsi-exr-panel). (a) Tìm công suất tới tấm pin dưới dạng một thông lượng. (b) Tìm công suất nếu tấm pin nằm phẳng. (c) Tìm góc nghiêng tốt nhất, và công suất ở góc nghiêng đó.
+Ánh sáng mặt trời mang \qty{1000}{W/m^2} tới một mặt hướng về phía mặt trời (một giá trị mô hình cho một ngày trời quang). Mặt trời ở độ cao $50^\circ$ so với đường chân trời. Một tấm pin mặt trời diện tích \qty{1.6}{m^2} nghiêng $30^\circ$ so với mặt đất, về phía mặt trời (@fig:lsi-exr-panel). (a) Tìm công suất tới tấm pin dưới dạng một thông lượng. (b) Tìm công suất nếu tấm pin nằm phẳng. (c) Tìm góc nghiêng tốt nhất, và công suất ở góc nghiêng đó.
 :::
 
 ::: figure fig:lsi-exr-panel {fig=f3-07-exr-panel width=0.6}
-Một tấm pin mặt trời nhìn từ bên cạnh, nghiêng về phía mặt trời, với pháp tuyến $\hat{\mathbf{n}}$ của nó, cho @exr:lsi-panel.
+Một tấm pin mặt trời nhìn từ bên cạnh, nghiêng về phía mặt trời, với pháp tuyến $\hat{\mathbf{n}}$, cho @exr:lsi-panel.
 :::
 
 ::: exercise exr:lsi-pipe {level=2 kind=computation}
-Nước chảy chậm qua một ống tròn bán kính $a = \qty{1.0}{cm}$. Tốc độ là $v = v_0\,(1 - s^2/a^2)$, với $s$ là khoảng cách tới trục và $v_0 = \qty{0.40}{m/s}$. (a) Tìm thể tích đi qua một tiết diện mỗi giây, với phần tử diện tích của một hình tròn trong tọa độ cực. (b) Cho nó theo lít mỗi phút. (c) Tìm tốc độ trung bình, và so sánh nó với $v_0$.
+Nước chảy chậm qua một ống tròn bán kính $a = \qty{1.0}{cm}$. Tốc độ là $v = v_0\,(1 - s^2/a^2)$, với $s$ là khoảng cách tới trục và $v_0 = \qty{0.40}{m/s}$. (a) Tìm thể tích đi qua một tiết diện mỗi giây, với phần tử diện tích của một hình tròn trong tọa độ cực. (b) Đổi kết quả ra lít mỗi phút. (c) Tìm tốc độ trung bình, và so sánh với $v_0$.
 :::
 
 ::: exercise exr:lsi-windscreen {level=2 kind=estimation}
-Mưa \qty{10}{mm/h} rơi với tốc độ \qty{6.0}{m/s}. Một ô tô có kính chắn gió diện tích \qty{1.0}{m^2} nghiêng về phía sau $60^\circ$ so với phương thẳng đứng. (a) Ước tính lượng nước rơi lên kính chắn gió mỗi giờ khi xe đỗ. (b) Ước tính nó ở \qty{25}{m/s}, với @eq:lsi-umbrella. (c) Vì sao cần gạt nước cần một chế độ nhanh hơn trên đường cao tốc?
+Mưa \qty{10}{mm/h} rơi với tốc độ \qty{6.0}{m/s}. Một ô tô có kính chắn gió diện tích \qty{1.0}{m^2} nghiêng về phía sau $60^\circ$ so với phương thẳng đứng. (a) Ước tính lượng nước rơi lên kính chắn gió mỗi giờ khi xe đỗ. (b) Ước tính lượng nước này khi xe chạy \qty{25}{m/s}, với @eq:lsi-umbrella. (c) Vì sao cần gạt nước cần một chế độ nhanh hơn trên đường cao tốc?
 :::
 
 ## Mặt cong và mặt kín
 
 ::: exercise exr:lsi-dome {level=2 kind=computation}
-Một nửa mặt cầu bán kính $R = \qty{0.20}{m}$ đứng trên một đáy phẳng trong một trường đều $\mathbf{E} = E_0\,\hat{\mathbf{z}}$ với $E_0 = \qty{150}{N/C}$ (@fig:lsi-exr-dome). (a) Tìm thông lượng đi ra qua mái vòm với @eq:lsi-sphere-area. (b) Tìm thông lượng đi ra qua đáy. (c) Tìm tổng, và giải thích nó bằng @eq:lsi-gauss.
+Một nửa mặt cầu bán kính $R = \qty{0.20}{m}$ đứng trên một đáy phẳng trong một trường đều $\mathbf{E} = E_0\,\hat{\mathbf{z}}$ với $E_0 = \qty{150}{N/C}$ (@fig:lsi-exr-dome). (a) Tìm thông lượng đi ra qua mái vòm với @eq:lsi-sphere-area. (b) Tìm thông lượng đi ra qua đáy. (c) Tìm tổng, và giải thích kết quả bằng @eq:lsi-gauss.
 :::
 
 ::: figure fig:lsi-exr-dome {fig=f3-07-exr-dome width=0.6}
@@ -117,7 +117,7 @@ Một điện tích \qty{2.0}{nC} nằm ở tâm của một hình lập phươn
 :::
 
 ::: exercise exr:lsi-line-charge {level=2 kind=computation}
-Một dây thẳng dài mang điện tích $\lambda = \qty{5.0}{nC/m}$. Trường của nó hướng ra xa dây với độ lớn $E = \lambda/(2\pi\varepsilon_0 s)$. (a) Tìm thông lượng qua mặt bên của một hình trụ bán kính $s$ và chiều dài $L = \qty{0.50}{m}$ bao quanh dây, với @eq:lsi-cylinder-area. (b) Tìm thông lượng qua hai đáy phẳng của nó. (c) So sánh tổng với @eq:lsi-gauss, và nói vì sao nó không phụ thuộc vào $s$.
+Một dây thẳng dài mang điện tích $\lambda = \qty{5.0}{nC/m}$. Trường của nó hướng ra xa dây với độ lớn $E = \lambda/(2\pi\varepsilon_0 s)$. (a) Tìm thông lượng qua mặt bên của một hình trụ bán kính $s$ và chiều dài $L = \qty{0.50}{m}$ bao quanh dây, với @eq:lsi-cylinder-area. (b) Tìm thông lượng qua hai đáy phẳng của hình trụ. (c) So sánh tổng với @eq:lsi-gauss, và nói vì sao tổng không phụ thuộc vào $s$.
 :::
 
 ::: exercise exr:lsi-sphere-flux {level=3 kind=derivation}
@@ -127,21 +127,21 @@ Cho $\mathbf{F} = \mathbf{r}/r^3 = \hat{\mathbf{r}}/r^2$. (a) Chứng minh rằn
 ## Đường đi từ dữ liệu
 
 ::: exercise exr:lsi-track {level=2 kind=data}
-Một vết đường đi mô phỏng ngắn có sáu điểm định vị, dưới dạng $(x, y, h)$ tính bằng mét: $(0, 0, 12{,}0)$, $(40, 10, 15{,}5)$, $(75, 35, 21{,}0)$, $(100, 70, 26{,}5)$, $(130, 95, 30{,}0)$ và $(170, 110, 33{,}0)$. (a) Tìm độ dài trên bản đồ và độ dài dọc theo mặt đất. (b) Tìm độ cao tăng thêm và công của trọng lực lên một người đi bộ có khối lượng \qty{70}{kg}. (c) Mỗi điểm định vị có một sai số mô phỏng khoảng \qty{3}{m} trên bản đồ. Ước tính sai số đó làm độ dài thay đổi bao nhiêu, với @eq:lsi-length-bias.
+Một vết đường đi mô phỏng ngắn có sáu điểm định vị, dưới dạng $(x, y, h)$ tính bằng mét: $(0, 0, 12{,}0)$, $(40, 10, 15{,}5)$, $(75, 35, 21{,}0)$, $(100, 70, 26{,}5)$, $(130, 95, 30{,}0)$ và $(170, 110, 33{,}0)$. (a) Tìm chiều dài trên bản đồ và chiều dài dọc theo mặt đất. (b) Tìm độ lên cao và công của trọng lực lên một người đi bộ có khối lượng \qty{70}{kg}. (c) Mỗi điểm định vị có một sai số mô phỏng khoảng \qty{3}{m} trên bản đồ. Ước tính sai số đó làm chiều dài thay đổi bao nhiêu, với @eq:lsi-length-bias.
 :::
 
 ::: exercise exr:lsi-climb {level=1 kind=context}
-Một ứng dụng chạy bộ nói rằng một buổi chạy lên cao tổng cộng \qty{410}{m}, và điểm xuất phát và điểm kết thúc ở cùng một chỗ. Một ứng dụng thứ hai, trên cùng buổi chạy đó, nói \qty{365}{m}. (a) Công của trọng lực lên người chạy trong cả buổi chạy là bao nhiêu? (b) Vì sao hai ứng dụng có thể không khớp nhau về tổng độ cao leo được? (c) Ứng dụng nào có lẽ làm trơn các độ cao của nó nhiều hơn?
+Một ứng dụng chạy bộ nói rằng một buổi chạy lên cao tổng cộng \qty{410}{m}, và điểm xuất phát và điểm kết thúc ở cùng một chỗ. Một ứng dụng thứ hai, trên cùng buổi chạy đó, nói \qty{365}{m}. (a) Công của trọng lực lên người chạy trong cả buổi chạy là bao nhiêu? (b) Vì sao hai ứng dụng có thể không khớp nhau về tổng độ cao leo được? (c) Ứng dụng nào có lẽ làm trơn các độ cao nhiều hơn?
 :::
 
 ## Bài thực hành trên ngọn đồi
 
 ::: exercise exr:lsi-lab-heights {level=2 kind=data}
-Dùng các số đọc $p$ của bảng trong @lab:lsi-two-routes, với $\rho = \qty{1.147}{kg/m^3}$ và $g = \const{g}$. (a) Tìm độ trôi từ số đọc đầu tiên và số đọc cuối cùng ở A, và trừ nó khỏi mỗi số đọc. Khi đó số đọc ở giữa tại A cách số đọc đầu tiên bao xa? (b) Tìm độ cao của B so với A theo các bậc thang và theo lối đi, và công của trọng lực lên một người đi bộ \qty{60}{kg} trong mỗi lần leo. (c) Mỗi giá trị trung bình có sai số ngẫu nhiên \qty{0.8}{Pa}. Tìm độ bất định của hiệu giữa hai độ cao của B, và cho biết hiệu đó có thật không. (d) Tìm tổng độ cao leo được trên lối đi, tổng của các đoạn lên giữa các lần dừng, và so sánh nó với độ lên cao từ A đến B.
+Dùng các số đọc $p$ của bảng trong @lab:lsi-two-routes, với $\rho = \qty{1.147}{kg/m^3}$ và $g = \const{g}$. (a) Tìm độ trôi từ số đọc đầu tiên và số đọc cuối cùng ở A, và trừ nó khỏi mỗi số đọc. Khi đó số đọc thứ hai tại A lệch bao nhiêu so với số đọc đầu tiên? (b) Tìm độ cao của B so với A theo các bậc thang và theo lối đi, và công của trọng lực lên một người đi bộ \qty{60}{kg} trong mỗi lần leo. (c) Mỗi giá trị trung bình có sai số ngẫu nhiên \qty{0.8}{Pa}. Tìm độ bất định của hiệu giữa hai độ cao của B, và cho biết hiệu đó có thật không. (d) Tìm tổng độ cao leo được trên lối đi, tức là tổng của các đoạn lên giữa các lần dừng, và so sánh với độ lên cao từ A đến B.
 :::
 
 ::: exercise exr:lsi-lab-noise {level=1 kind=estimation}
-Trong @lab:lsi-two-routes, mỗi áp suất trung bình có sai số ngẫu nhiên \qty{0.8}{Pa}, và $\rho g = \qty{11.25}{Pa/m}$. (a) Tìm độ bất định của một độ cao từ một số đọc ở B và một số đọc ở A. (b) Hiệu của hai độ cao của B có độ bất định \qty{0.11}{m} với một cặp lần leo. Bạn cần bao nhiêu cặp lần leo để thấy một hiệu \qty{1}{cm}? (c) Một cơn gió giật \qty{3.0}{m/s} thổi vào điện thoại có thể làm số đọc thay đổi đến khoảng $\tfrac12 \rho v^2$. Đó là một độ cao bao nhiêu?
+Trong @lab:lsi-two-routes, mỗi áp suất trung bình có sai số ngẫu nhiên \qty{0.8}{Pa}, và $\rho g = \qty{11.25}{Pa/m}$. (a) Tìm độ bất định của một độ cao từ một số đọc ở B và một số đọc ở A. (b) Hiệu của hai độ cao của B có độ bất định \qty{0.11}{m} với một cặp lần leo. Bạn cần bao nhiêu cặp lần leo để thấy một hiệu \qty{1}{cm}? (c) Một cơn gió giật \qty{3.0}{m/s} thổi vào điện thoại có thể làm số đọc thay đổi đến khoảng $\tfrac12 \rho v^2$. Mức thay đổi đó ứng với độ cao bao nhiêu?
 :::
 
 ::: exercise exr:lsi-lab-drag {level=2 kind=context}

@@ -1,7 +1,7 @@
 ---
 title: Luộc trứng
 source: content/B1-physics-of-everyday-things/06-cooking/03-cok-egg.md
-source_hash: "b91d8bab"
+source_hash: "d89f48bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,7 +84,7 @@ tức là $\qty{24.2}{min}$, lâu hơn 43 phần trăm so với ở mực nướ
 *Kiểm tra.* Thời gian lớn hơn $\tau$, nên số hạng đầu dùng được. Đáp án nhạy với nhiệt độ đông. Khi $T_\mathrm{c}$ gần $T_\mathrm{w}$, lôgarit tăng không giới hạn, và trong nước sôi dưới $\qty{85}{°C}$ thì tâm không bao giờ đạt $\qty{85}{°C}$. Trứng lòng đào bị ảnh hưởng ít hơn, $\qty{6.0}{min}$ so với $\qty{4.8}{min}$.
 :::
 
-Mô hình có giới hạn. Nó giữ bề mặt ở nhiệt độ của nước, trong khi quả trứng lạnh trước hết làm nguội nước quanh nó. Nó bỏ qua vỏ, và cho lòng trắng và lòng đỏ cùng một giá trị $D$. Vega và Mercadé-Prieto dùng các nồi nước từ $\qty{60}{°C}$ tới $\qty{70}{°C}$. Ở đó quả trứng nóng lên nhanh hơn dự đoán của mô hình dẫn nhiệt dùng hệ số khuếch tán của lòng trắng [@vega2011]. Một mô hình kiểu này cho các xu hướng, tức $R^2$, hàm lôgarit và nhiệt độ sôi, tốt hơn là cho số phút.
+Mô hình có giới hạn. Nó giữ bề mặt ở nhiệt độ của nước, trong khi quả trứng lạnh trước hết làm nguội nước quanh nó. Nó bỏ qua vỏ, và cho lòng trắng và lòng đỏ cùng một giá trị $D$. Vega và Mercadé-Prieto dùng các nồi nước từ $\qty{60}{°C}$ tới $\qty{70}{°C}$. Ở đó quả trứng nóng lên nhanh hơn dự đoán của mô hình dẫn nhiệt dùng hệ số khuếch tán của lòng trắng [@vega2011]. Một mô hình kiểu này cho các xu hướng, tức $R^2$, hàm lôgarit và nhiệt độ sôi, tốt hơn là cho số phút. Quy ước ta chọn cũng quan trọng. Nhiều công thức luộc chín trứng lấy từ tủ lạnh trong 10 tới 12 phút. Trong mô hình, tâm của nó khi đó ở khoảng $\qty{58}{°C}$ tới $\qty{69}{°C}$, lúc lòng đỏ mới bắt đầu đông. Quy ước $\qty{85}{°C}$ của ta cho quả trứng chín cứng hơn mức phần lớn người nấu muốn.
 
 ::: check chk:cok-egg
 1. Quả trứng mô hình $\qty{60}{g}$ có $\tau = \qty{398}{s}$. $\tau$ của quả trứng $\qty{30}{g}$ cùng hình dạng bằng bao nhiêu?

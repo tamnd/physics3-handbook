@@ -1,0 +1,68 @@
+# T1, chapter 4, fig:cal-adiabat. An isotherm and an adiabat through 100 kPa, 1.0 L and 20 °C. At the volume V the
+# isotherm gives 100/V kPa and the adiabat 100/V^gamma kPa (eq:hwk-adiabat); the temperature on the adiabat is
+# 293.15 K times (1/V)^(gamma - 1) (eq:cal-adiabat-temp). At the start values, air (gamma = 1.40) at 0.5 L, the
+# pressures are 200 and 263.9 kPa and the air is hotter by the factor 2^0.4 = 1.320, as in the still picture
+# figs/T1/t1-04-adiabat.py and ex:cal-pump. gamma = 5/3 is helium; gamma = 1 lays the adiabat on the isotherm.
+inputs:
+  - key: gamma
+    label:
+      en: "Ratio of the heat capacities, <var>γ</var>"
+      vi: "Tỉ số nhiệt dung, <var>γ</var>"
+    min: 1
+    max: 1.67
+    step: 0.01
+    start: 1.4
+  - key: V
+    label:
+      en: "Volume of the second state, <var>V</var> (L)"
+      vi: "Thể tích ở trạng thái thứ hai, <var>V</var> (L)"
+    min: 0.4
+    max: 2
+    step: 0.05
+    start: 0.5
+readout:
+  - key: piso
+    label:
+      en: "Pressure on the isotherm"
+      vi: "Áp suất trên đường đẳng nhiệt"
+    unit: "kPa"
+    digits: 1
+  - key: padi
+    label:
+      en: "Pressure on the adiabat"
+      vi: "Áp suất trên đường đoạn nhiệt"
+    unit: "kPa"
+    digits: 1
+  - key: tc
+    label:
+      en: "Temperature on the adiabat"
+      vi: "Nhiệt độ trên đường đoạn nhiệt"
+    unit: "°C"
+    digits: 1
+say:
+  squeeze:
+    en: "Squeezed with no heat out, the gas warms to {tc} °C, so it pushes back harder than on the isotherm: {padi} kPa against {piso} kPa."
+    vi: "Bị nén mà không tỏa nhiệt, khí nóng lên tới {tc} °C, nên nó đẩy lại mạnh hơn trên đường đẳng nhiệt: {padi} kPa so với {piso} kPa."
+  expand:
+    en: "Expanding with no heat in, the gas does work and cools to {tc} °C, so its pressure falls below the isotherm: {padi} kPa against {piso} kPa."
+    vi: "Giãn nở mà không nhận nhiệt, khí sinh công và nguội đi còn {tc} °C, nên áp suất tụt dưới đường đẳng nhiệt: {padi} kPa so với {piso} kPa."
+  start:
+    en: "This is the first state, 100 kPa and 1.0 L at 20 °C, where the two curves cross. Move the volume away from it."
+    vi: "Đây là trạng thái đầu, 100 kPa và 1,0 L ở 20 °C, nơi hai đường cắt nhau. Hãy dời thể tích ra khỏi đó."
+  isothermal:
+    en: "With γ = 1 the heat capacity would have no end, so the work done on the gas would not warm it. The adiabat lies on the isotherm. Gases of large molecules come near this."
+    vi: "Với γ = 1, nhiệt dung lớn vô hạn, nên công thực hiện lên khí không làm nó nóng lên. Đường đoạn nhiệt nằm trên đường đẳng nhiệt. Khí có phân tử lớn tiến gần tới trường hợp này."
+checks:
+  # air squeezed to half: 200 and 263.9 kPa, the factor 2^0.4 = 1.320 and 113.7 °C, as in ex:cal-pump
+  - in: {}
+    out: {piso: 200, padi: 263.9015821545788, factor: 1.3195079107728942, tc: 113.6637440430739, say: squeeze}
+  # helium (gamma = 1.67) squeezed to half: 318.2 kPa and 193.3 °C
+  - in: {gamma: 1.67}
+    out: {padi: 318.21459350196744, tc: 193.27304042550878, say: squeeze}
+  # air expanded to 2.0 L: 50.0 and 37.9 kPa, and -51.0 °C
+  - in: {V: 2}
+    out: {piso: 50, padi: 37.89291416275996, tc: -50.983844263738376, say: expand}
+  - in: {gamma: 1}
+    out: {padi: 200, tc: 20, say: isothermal}
+  - in: {V: 1}
+    out: {padi: 100, say: start}

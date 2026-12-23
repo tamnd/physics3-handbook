@@ -2,7 +2,7 @@
 title: The response curve
 ---
 
-The steady state of @sec:rsn-driven has two numbers, the amplitude $A$ and the lag $\delta$, and both depend on the drive frequency. In this section we sweep $\omega$ from zero to well above $\omega_0$ and follow them. The sweep has three regions, and in each one a different force balances the drive.
+Take the nut on its rubber band again, and move your hand slowly at first and then faster and faster. The nut follows your hand, then it makes large swings, and in the end it hardly moves at all. The two numbers of the steady state of @sec:rsn-driven, the amplitude $A$ and the lag $\delta$, describe what you see. In this section we sweep $\omega$ from zero to well above $\omega_0$ and follow them. The sweep has three regions, and in each one a different force balances the drive.
 
 ## The response curves
 
@@ -32,7 +32,7 @@ The drag term is in step with the velocity, so the velocity is in step with the 
 
 *Above resonance*, $\omega \gg \omega_0$. The drive changes so fast that the spring hardly has time to act, and the block responds as a free mass: $m\ddot{x} \approx F_0\cos\omega t$. Integrating twice gives $x = -(F_0/m\omega^2)\cos\omega t$, an amplitude that falls as $1/\omega^2$ and a motion opposite to the force, $\delta \approx 180^\circ$. Only the mass matters, and this region is called [mass controlled]{.idx key="driven oscillator!mass controlled"}.
 
-@fig:rsn-motion shows the force and the motion over two periods in each region. The lag of $90^\circ$ at resonance means that the force is largest when the block passes through the centre at its largest speed. A child on a swing is pushed in the same spirit: the push comes as the swing moves away from the pusher, so it always does positive work.
+@fig:rsn-motion shows the force and the motion over two periods in each region. The lag of $90^\circ$ at resonance means that the force is largest when the block passes through the centre at its largest speed. You push a child on a swing in the same way. The push comes as the swing moves away from you, so it always does positive work.
 
 ::: figure fig:rsn-motion {fig=m2-03-motion width=1}
 The drive $F/F_0$ (dashed) and the steady motion $x/A$ (solid) over two periods of the drive, for $Q = 5$. (a) Below resonance the motion keeps step with the force. (b) At resonance the motion lags by a quarter period, and the force is largest when the block passes through the centre. (c) Above resonance the motion is almost opposite to the force.

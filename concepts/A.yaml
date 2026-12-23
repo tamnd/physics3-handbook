@@ -521,232 +521,257 @@
 - id: solar-constant
   term:
     en: solar constant
-  home: A1/07-the-sun-as-a-star
+    vi: hằng số mặt trời
+  home: A1/07-the-sun-as-a-star/01-str-solar-constant
   prerequisites: [radiative-flux, astronomical-unit]
 - id: effective-temperature
   term:
     en: effective temperature
-  home: A1/07-the-sun-as-a-star
+    vi: nhiệt độ hiệu dụng
+  home: A1/07-the-sun-as-a-star/02-str-size-mass-temp
   prerequisites: [luminosity, temperature]
 - id: kelvin-helmholtz-time
   term:
     en: Kelvin-Helmholtz time
-  home: A1/07-the-sun-as-a-star
+    vi: thời gian Kelvin-Helmholtz
+  home: A1/07-the-sun-as-a-star/03-str-energy-source
   prerequisites: [luminosity, gravitational-potential-energy]
 - id: proton-proton-chain
   term:
     en: proton-proton chain
-  home: A1/07-the-sun-as-a-star
+    vi: chuỗi proton-proton
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [nuclear-fusion]
 - id: cno-cycle
   term:
     en: CNO cycle
-  home: A1/07-the-sun-as-a-star
+    vi: chu trình CNO
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [nuclear-fusion]
 - id: main-sequence-lifetime
   term:
     en: main-sequence lifetime
-  home: A1/07-the-sun-as-a-star
+    vi: thời gian sống trên dãy chính
+  home: A1/07-the-sun-as-a-star/04-str-fusion
   prerequisites: [luminosity, proton-proton-chain]
 - id: solar-neutrino
   term:
     en: solar neutrino
+    vi: neutrino Mặt Trời
   forms:
     en: [solar neutrinos]
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/05-str-interior
   prerequisites: [proton-proton-chain]
 - id: photosphere
   term:
     en: photosphere
-  home: A1/07-the-sun-as-a-star
+    vi: quang quyển
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [effective-temperature]
 - id: limb-darkening
   term:
     en: limb darkening
-  home: A1/07-the-sun-as-a-star
+    vi: hiện tượng tối dần về phía mép
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: sunspot
   term:
     en: sunspot
+    vi: vết đen Mặt Trời
   forms:
     en: [sunspots]
-  home: A1/07-the-sun-as-a-star
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: solar-cycle
   term:
     en: solar cycle
-  home: A1/07-the-sun-as-a-star
+    vi: chu kì Mặt Trời
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [sunspot]
 - id: corona
   term:
     en: corona
-  home: A1/07-the-sun-as-a-star
+    vi: vành nhật hoa
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [photosphere]
 - id: solar-wind
   term:
     en: solar wind
-  home: A1/07-the-sun-as-a-star
+    vi: gió Mặt Trời
+  home: A1/07-the-sun-as-a-star/06-str-surface
   prerequisites: [corona]
 - id: colour-index
   term:
     en: colour index
+    vi: chỉ số màu
   forms:
     en: [colour indices]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/01-hrd-colour-temperature
   prerequisites: [apparent-magnitude, photometric-band]
 - id: bolometric-correction
   term:
     en: bolometric correction
-  home: A1/08-hr-diagram
+    vi: hiệu chỉnh toàn phần
+  home: A1/08-hr-diagram/01-hrd-colour-temperature
   prerequisites: [absolute-magnitude, luminosity]
 - id: spectral-class
   term:
     en: spectral class
+    vi: loại quang phổ
   forms:
     en: [spectral classes]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/02-hrd-spectral-classes
   prerequisites: [absorption-spectrum, effective-temperature]
 - id: luminosity-class
   term:
     en: luminosity class
+    vi: lớp độ trưng
   forms:
     en: [luminosity classes]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/02-hrd-spectral-classes
   prerequisites: [spectral-class]
 - id: hertzsprung-russell-diagram
   term:
     en: Hertzsprung-Russell diagram
+    vi: biểu đồ Hertzsprung-Russell
   forms:
     en: [HR diagram]
-  home: A1/08-hr-diagram
+    vi: [biểu đồ HR]
+  home: A1/08-hr-diagram/03-hrd-the-diagram
   prerequisites: [luminosity, effective-temperature]
 - id: main-sequence
   term:
     en: main sequence
-  home: A1/08-hr-diagram
+    vi: dãy chính
+  home: A1/08-hr-diagram/03-hrd-the-diagram
   prerequisites: [hertzsprung-russell-diagram]
 - id: giant-star
   term:
     en: giant star
+    vi: sao khổng lồ
   forms:
     en: [giant stars, giant, giants]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/03-hrd-the-diagram
   prerequisites: [hertzsprung-russell-diagram]
 - id: binary-star
   term:
     en: binary star
   forms:
     en: [binary stars, binary, binaries]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/04-hrd-binary-masses
   prerequisites: [keplers-laws, centre-of-mass]
 - id: spectroscopic-binary
   term:
     en: spectroscopic binary
   forms:
     en: [spectroscopic binaries]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/04-hrd-binary-masses
   prerequisites: [binary-star, radial-velocity]
 - id: eclipsing-binary
   term:
     en: eclipsing binary
   forms:
     en: [eclipsing binaries]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/04-hrd-binary-masses
   prerequisites: [binary-star]
 - id: mass-luminosity-relation
   term:
     en: mass-luminosity relation
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/05-hrd-mass-luminosity
   prerequisites: [luminosity, binary-star]
 - id: star-cluster
   term:
     en: star cluster
   forms:
     en: [star clusters]
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/06-hrd-lifetimes
   prerequisites: []
 - id: main-sequence-turn-off
   term:
     en: main-sequence turn-off
-  home: A1/08-hr-diagram
+  home: A1/08-hr-diagram/06-hrd-lifetimes
   prerequisites: [main-sequence, star-cluster, main-sequence-lifetime]
 - id: red-giant
   term:
     en: red giant
+    vi: sao khổng lồ đỏ
   forms:
     en: [red giants]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/01-die-giants
   prerequisites: [giant-star]
 - id: planetary-nebula
   term:
     en: planetary nebula
+    vi: tinh vân hành tinh
   forms:
     en: [planetary nebulae]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/02-die-white-dwarfs
   prerequisites: [red-giant]
 - id: white-dwarf
   term:
     en: white dwarf
+    vi: sao lùn trắng
   forms:
     en: [white dwarfs]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/02-die-white-dwarfs
   prerequisites: [hertzsprung-russell-diagram]
 - id: chandrasekhar-limit
   term:
     en: Chandrasekhar limit
-  home: A1/09-how-stars-die
+    vi: giới hạn Chandrasekhar
+  home: A1/09-how-stars-die/02-die-white-dwarfs
   prerequisites: [white-dwarf]
 - id: supernova
   term:
     en: supernova
   forms:
     en: [supernovae]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/04-die-supernovae
   prerequisites: []
 - id: core-collapse-supernova
   term:
     en: core-collapse supernova
   forms:
     en: [core-collapse supernovae]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/04-die-supernovae
   prerequisites: [supernova]
 - id: type-ia-supernova
   term:
     en: type Ia supernova
   forms:
     en: [type Ia supernovae]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/04-die-supernovae
   prerequisites: [supernova, white-dwarf, chandrasekhar-limit]
 - id: neutron-star
   term:
     en: neutron star
   forms:
     en: [neutron stars]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/05-die-neutron-stars
   prerequisites: [core-collapse-supernova]
 - id: pulsar
   term:
     en: pulsar
   forms:
     en: [pulsars]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/05-die-neutron-stars
   prerequisites: [neutron-star]
 - id: black-hole
   term:
     en: black hole
   forms:
     en: [black holes]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/06-die-black-holes
   prerequisites: [escape-speed, speed-of-light]
 - id: schwarzschild-radius
   term:
     en: Schwarzschild radius
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/06-die-black-holes
   prerequisites: [black-hole]
 - id: stellar-nucleosynthesis
   term:
     en: stellar nucleosynthesis
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/04-die-supernovae
   prerequisites: [nuclear-fusion, supernova]
 - id: milky-way
   term:

@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-05-converge.py in Vietnamese.
+'(a)~the weighted $e^{t}$': '(a)~$e^{t}$ sau khi nhân trọng số'
+'exists': 'tồn tại'
+'(b)~where $F(s)$ exists': '(b)~nơi $F(s)$ tồn tại'
+'(a) Three curves against time from 0 to 4, all starting at 1: a dashed one that grows past the top of the graph, a dotted flat line at 1, and a coloured one that decays towards 0 with the area under it shaded. (b) A plane with the axes Re s and Im s, a cross on the real axis at 1, and the half plane to the right of the vertical line through the cross shaded.': '(a) Ba đường theo thời gian từ 0 tới 4, cùng bắt đầu ở 1: một đường nét đứt tăng vượt khỏi đỉnh đồ thị, một đường chấm nằm ngang ở 1, và một đường màu giảm dần về 0 với phần diện tích bên dưới được tô. (b) Mặt phẳng với các trục Re s và Im s, một dấu chéo trên trục thực tại 1, và nửa mặt phẳng bên phải đường thẳng đứng qua dấu chéo được tô.'

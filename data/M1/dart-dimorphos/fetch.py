@@ -122,7 +122,7 @@ def download():
     for name, (url, want) in PDFS.items():
         path = os.path.join(CACHE, name)
         if not os.path.exists(path):
-            req = urllib.request.Request(url, headers={"User-Agent": "physics3-handbook data fetch"})
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (data check)"})
             with urllib.request.urlopen(req, timeout=60) as r, open(path, "wb") as f:
                 f.write(r.read())
         got = sha(path)

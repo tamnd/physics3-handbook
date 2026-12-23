@@ -1,0 +1,69 @@
+# F4, chapter 1, fig:anf-elementary. The sum of a uniform flow U, a source m and a counterclockwise vortex Gamma at the
+# origin, Phi = U z + ((m - i Gamma)/2 pi) ln z: its streamlines, the direction of the flow, and the stagnation point
+# z_s = -(m - i Gamma)/(2 pi U), which the readouts give. Computed from a formula, not simulated. At the start, U = 1,
+# m = 2 pi and Gamma = 2 pi, the values of the still picture figs/F4/f4-01-elementary.py, and z_s = -1 + i.
+inputs:
+  - key: U
+    label:
+      en: "Speed of the uniform flow, <var>U</var>"
+      vi: "Tốc độ của dòng đều, <var>U</var>"
+    min: 0
+    max: 2
+    step: 0.1
+    start: 1
+  - key: m
+    label:
+      en: "Strength of the source, <var>m</var>/2π"
+      vi: "Cường độ của nguồn, <var>m</var>/2π"
+    min: -2
+    max: 2
+    step: 0.25
+    start: 1
+  - key: G
+    label:
+      en: "Circulation of the vortex, Γ/2π"
+      vi: "Lưu số của xoáy, Γ/2π"
+    min: -2
+    max: 2
+    step: 0.25
+    start: 1
+readout:
+  - key: xs
+    label:
+      en: "stagnation point, <var>x</var><sub>s</sub>"
+      vi: "điểm dừng, <var>x</var><sub>s</sub>"
+    unit: ""
+    digits: 2
+  - key: ys
+    label:
+      en: "stagnation point, <var>y</var><sub>s</sub>"
+      vi: "điểm dừng, <var>y</var><sub>s</sub>"
+    unit: ""
+    digits: 2
+say:
+  stag:
+    en: "Computed from a formula. The velocity U + (m − iΓ)/(2πz) is zero at the stagnation point z = {xs} + ({ys})i. It sits at x = −m/(2πU), upstream of a source and downstream of a sink, and the vortex moves it off the axis, to y = Γ/(2πU). The accent streamline through it divides the flow."
+    vi: "Tính từ công thức. Vận tốc U + (m − iΓ)/(2πz) bằng không tại điểm dừng z = {xs} + ({ys})i. Điểm này nằm ở x = −m/(2πU), phía trước một nguồn và phía sau một hố hút, còn xoáy đưa nó ra khỏi trục, tới y = Γ/(2πU). Đường dòng màu nhấn đi qua nó phân chia dòng chảy."
+  out:
+    en: "Computed from a formula. The stagnation point z = {xs} + ({ys})i lies outside the box: with a weak stream, x = −m/(2πU) and y = Γ/(2πU) are large, and near the origin the source and the vortex rule the flow."
+    vi: "Tính từ công thức. Điểm dừng z = {xs} + ({ys})i nằm ngoài khung: với dòng chảy yếu, x = −m/(2πU) và y = Γ/(2πU) lớn, và gần gốc thì nguồn và xoáy quyết định dòng chảy."
+  uniform:
+    en: "Computed from a formula. With m = Γ = 0 only the uniform stream is left, with straight streamlines and no stagnation point."
+    vi: "Tính từ công thức. Với m = Γ = 0 dòng chảy chỉ là dòng đều, các đường dòng thẳng và không có điểm dừng."
+  none:
+    en: "Computed from a formula. With U = 0 the velocity (m − iΓ)/(2πz) is never zero, so there is no stagnation point: the source and the vortex together give spirals, rays or circles."
+    vi: "Tính từ công thức. Với U = 0 vận tốc (m − iΓ)/(2πz) không bao giờ bằng không, nên không có điểm dừng: nguồn và xoáy cùng nhau cho các đường xoắn ốc, các tia hoặc các đường tròn."
+  rest:
+    en: "Computed from a formula. With U = m = Γ = 0 there is no flow."
+    vi: "Tính từ công thức. Với U = m = Γ = 0 không có dòng chảy."
+checks:
+  - in: {U: 1, m: 1, G: 1}
+    out: {xs: -1, ys: 1, say: stag}
+  - in: {U: 1, m: 0, G: -1}
+    out: {xs: 0, ys: -1, say: stag}
+  - in: {U: 0.2, m: -2, G: 2}
+    out: {xs: 10, ys: 10, say: out}
+  - in: {U: 0, m: 1, G: 1}
+    out: {xs: 0, ys: 0, say: none}
+  - in: {U: 1, m: 0, G: 0}
+    out: {xs: 0, ys: 0, say: uniform}

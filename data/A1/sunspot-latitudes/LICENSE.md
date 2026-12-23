@@ -1,0 +1,10 @@
+# Licence of the data
+
+The data come from two sources, both works of the government of the United States.
+
+1. To September 2016: the page "Royal Observatory, Greenwich - USAF/NOAA Sunspot Data" of NASA/Marshall Solar Physics (https://solarscience.msfc.nasa.gov/greenwch.shtml), a site of NASA. David H. Hathaway compiled the files while he worked for NASA at the Marshall Space Flight Center. For 1874 to 1976 he used the daily sunspot group records of the Royal Greenwich Observatory. From 1977 he used the records of the US Air Force Solar Optical Observing Network and NOAA, which he put into the Greenwich format. The page states no licence and no limit on use. As a work of NASA it is in the public domain in the United States (17 U.S.C. 105), and NASA puts no limit on the use of its science data (NASA science information policy, https://science.nasa.gov/researchers/science-data/science-information-policy/). The Greenwich records are measurements that the Royal Observatory published from 1874 to 1976; the book uses only numbers derived from them, and cites the source.
+2. From October 2016: the daily Solar Region Summaries of the NOAA Space Weather Prediction Center and the US Air Force, from the archive of NOAA's National Centers for Environmental Information (https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/). As works of the US government they are in the public domain. NOAA asks that the source be credited.
+
+The repository does not keep the source files. `fetch.py` downloads them into a cache and keeps only the sums that it computes: the area of the spots in bins of latitude for each Carrington rotation.
+
+The files `extract/butterfly-cr.csv` and `extract/rotations.csv` are under the licence of the book (LICENSE), with the credit "NASA/MSFC, D. H. Hathaway (data of the Royal Greenwich Observatory and USAF/NOAA); NOAA/SWPC and USAF Solar Region Summaries via NOAA NCEI". `fetch.py` is under the code licence of this repository (LICENSE-CODE).

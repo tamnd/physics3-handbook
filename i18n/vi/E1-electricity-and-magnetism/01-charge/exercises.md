@@ -27,7 +27,7 @@ Với mỗi lần đo trong ba lần đo của Coulomb ở @xp:chg-coulomb-trial
 :::
 
 ::: exercise exr:chg-electroscope-sign {level=1 kind=context}
-Một điện nghiệm được tích điện dương, và hai lá của nó xoè ra. Bạn đưa một thanh có điện tích chưa biết lại gần quả cầu, không chạm vào, và hai lá cụp lại gần nhau hơn, @fig:chg-exr-electroscope. Bạn có thể nói gì về điện tích của thanh? Thanh có thể trung hoà không?
+Một điện nghiệm được tích điện dương, và hai lá của nó xòe ra. Bạn đưa một thanh có điện tích chưa biết lại gần quả cầu, không chạm vào, và hai lá cụp lại gần nhau hơn, @fig:chg-exr-electroscope. Bạn có thể nói gì về điện tích của thanh? Thanh có thể trung hòa không?
 :::
 
 ::: figure fig:chg-exr-electroscope {fig=e1-01-exr-electroscope width=1 alt="Two panels of a positive electroscope. In the first the leaves spread with plus signs on them. In the second a rod marked with a question mark is near the ball, and the leaves are closer together."}

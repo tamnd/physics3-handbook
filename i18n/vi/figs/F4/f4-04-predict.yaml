@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-04-predict.py in Vietnamese.
+'(a)~the short push': '(a)~cú đẩy ngắn'
+'(b)~the long push': '(b)~cú đẩy dài'
+'Two graphs of force against time from 0 to 0.3 seconds. (a) A tall narrow rectangle of 40 newtons that lasts 0.05 seconds. (b) A low wide triangle that rises to 20 newtons at 0.1 seconds and falls back to 0 at 0.2 seconds.': 'Hai đồ thị lực theo thời gian từ 0 tới 0,3 giây. (a) Hình chữ nhật cao, hẹp, 40 niutơn, kéo dài 0,05 giây. (b) Hình tam giác thấp, rộng, tăng lên 20 niutơn tại 0,1 giây rồi giảm về 0 tại 0,2 giây.'

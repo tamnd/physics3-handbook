@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-05-table.py in Vietnamese.
+'(a)~a step': '(a)~bậc thang'
+'(b)~a decay': '(b)~tắt dần'
+'(c)~a sine': '(c)~hàm sin'
+'(d)~a ramp': '(d)~hàm dốc'
+'Four panels, each with two small graphs side by side, a function of time on the left and its transform, a function of s, on the right. (a) A flat line at 1, and a curve 1 over s that falls steeply from the top. (b) A curve that decays from 1, and a curve that falls from 1 slowly. (c) A sine wave, and a curve that falls from 1 like a bell. (d) A rising straight line, and a curve 1 over s squared that falls more steeply than in (a).': 'Bốn ô, mỗi ô có hai đồ thị nhỏ cạnh nhau, một hàm của thời gian bên trái và biến đổi của nó, một hàm của s, bên phải. (a) Một đường nằm ngang ở 1, và đường 1 trên s giảm dốc từ trên xuống. (b) Một đường tắt dần từ 1, và một đường giảm chậm từ 1. (c) Một sóng sin, và một đường giảm từ 1 như hình chuông. (d) Một đường thẳng đi lên, và đường 1 trên s bình phương giảm dốc hơn ở (a).'
