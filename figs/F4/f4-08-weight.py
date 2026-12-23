@@ -28,7 +28,7 @@ assert round(float(np.trapezoid(X1 * X2, X)), 5) == 0.14361
 ALT = ("(a) The first two modes of the string 1 metre long, with its right half shaded for the heavier cord: mode 1 "
        "highlighted, one hump, and mode 2 dashed, up on the left half and down on the right half. (b) The product of "
        "the two modes times the mass per length, in grams per metre: a low highlighted hump of area plus 0.191 gram "
-       "on the left half; at the knot it jumps up fourfold and then dips deep, for a total of minus 0.191 gram on "
+       "on the left half; at the knot it jumps up fourfold and then dips far down, for a total of minus 0.191 gram on "
        "the right half, so the two cancel. The dashed product without the weight has a small dip on the right and "
        "a total of 0.144 gram.")
 

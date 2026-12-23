@@ -23,7 +23,7 @@ ALT = ("(a) Three curves up a chain from the lower end, where each is 1, to the 
        "height up the page: the first mode highlighted, bowed toward the axis; the dashed straight line for a = 0; "
        "the dotted curve for a = 1, which stays out near the bottom and bends in only near the hook. (b) The "
        "quotient R L against a from minus 1 to 2, a highlighted bowl: 1.67 at minus 1, 1.5 at 0, 1.875 at 1 and "
-       "2.29 at 2. Its lowest point, 1.44603 at a = minus 0.39, sits just above a dashed level line at 1.4458.")
+       "2.29 at 2. Its lowest point, 1.44603 at a = minus 0.39, sits a little above a dashed level line at 1.4458.")
 
 
 @figure("f4-08-rayleigh", size=(FULL, 2.0), panels=2, ratios=(1.5, 2.5), share=False, alt=ALT)
