@@ -244,7 +244,7 @@ $t = \qty{4.557e9}{yr}$.
 :::
 
 ::: solution exr:dcy-patterson-slope
-Call the right side of @eq:dcy-isochron $f(t)$, with $\lambda_{235} = \qty{9.72e-10}{yr^{-1}}$ and $\lambda_{238} = \qty{1.537e-10}{yr^{-1}}$. Then $f(\qty{4.55e9}{yr}) = 0.5900$ and $f(\qty{4.56e9}{yr}) = 0.5940$. The slope 0.5927 lies between them, and halving the interval a few more times gives $t = \qty{4.557e9}{yr}$. That is the 4.55 thousand million years of Patterson's paper.
+Call the right side of @eq:dcy-isochron $f(t)$, with $\lambda_{235} = \qty{9.72e-10}{yr^{-1}}$ and $\lambda_{238} = \qty{1.537e-10}{yr^{-1}}$. Then $f(\qty{4.55e9}{yr}) = 0.5900$ and $f(\qty{4.56e9}{yr}) = 0.5940$. The slope 0.5927 lies between them, and halving the interval a few more times gives $t = \qty{4.557e9}{yr}$. Patterson's paper gives $(4.55 \pm 0.07) \times 10^{9}$ years.
 :::
 
 ::: answer exr:dcy-background-energy
@@ -252,7 +252,7 @@ $\qty{0.168}{J}$.
 :::
 
 ::: solution exr:dcy-background-energy
-For gamma rays $w_R = 1$, and for a dose spread evenly through the body the effective dose equals the equivalent dose. So $D = \qty{2.4}{mGy} = \qty{2.4e-3}{J/kg}$, and the body absorbs $\qty{2.4e-3}{J/kg} \times \qty{70}{kg} = \qty{0.168}{J}$ in the year. That is the energy needed to lift an apple of $\qty{100}{g}$ by $\qty{17}{cm}$. The harm comes from where the energy goes, not from how much there is.
+For gamma rays $w_R = 1$, and for a dose spread evenly through the body the effective dose equals the equivalent dose. So $D = \qty{2.4}{mGy} = \qty{2.4e-3}{J/kg}$, and the body absorbs $\qty{2.4e-3}{J/kg} \times \qty{70}{kg} = \qty{0.168}{J}$ in the year. That is the energy needed to lift an apple of $\qty{100}{g}$ by $\qty{17}{cm}$. So little energy can still do harm, because each ray leaves its energy in a few molecules and can break them.
 :::
 
 ::: answer exr:dcy-alpha-weight

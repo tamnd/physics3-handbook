@@ -98,7 +98,7 @@ Potassium makes up about 0.18 percent of the mass of an adult [@unscear2008], an
 The body holds $0.0018 \times \qty{70}{kg} = \qty{126}{g}$ of potassium. With the molar mass $\qty{39.098}{g/mol}$, that is $\qty{3.222}{mol}$, or $1.940 \times 10^{24}$ atoms, and $2.270 \times 10^{20}$ of them are potassium-40. The decay constant is $\lambda = 0.693147/(\qty{1.248e9}{yr} \times \qty{3.15576e7}{s/yr}) = \qty{1.760e-17}{s^{-1}}$. The activity is $A = \lambda N = \qty{4.0e3}{Bq}$. About four thousand nuclei decay in you each second, and they give you $\qty{0.17}{mSv}$ a year [@unscear2008].
 :::
 
-The doses of @fig:dcy-doses span six powers of ten. A dose of a few grays at once kills, while the background of a lifetime adds up to about $\qty{0.2}{Sv}$ spread over 80 years. Spread over time, the body repairs most of the damage. Whether a small dose adds a small risk of cancer is still measured and argued, and limits are set as if it does [@icrp103].
+The doses of @fig:dcy-doses span more than five powers of ten. A dose of a few grays at once kills, while the background of a lifetime adds up to about $\qty{0.2}{Sv}$ spread over 80 years. When a dose is spread over time, the body repairs most of the damage. Whether a small dose adds a small risk of cancer is still measured and argued, and limits are set as if it does [@icrp103].
 
 ::: check chk:dcy-dating
 1. Why does the carbon-14 method need the calibration curve, and why does it stop near 50 000 years?

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/07-radioactivity/solutions.md
-source_hash: "7b81be73"
+source_hash: "dd7f24bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:dcy-dating
-1. Tốc độ tạo ra cacbon 14 đã thay đổi theo thời gian, nên độ phóng xạ ban đầu không phải lúc nào cũng là $\qty{0.226}{Bq}$ cho mỗi gam. Ngoài ra, chu kì bán rã Libby ngắn hơn thực tế 2 phần trăm. Đường cong, được đo trên vòng gỗ và các mẫu khác đã biết tuổi, hiệu chỉnh cả hai điều này. Sau 50 000 năm chỉ còn 0,23 phần trăm cacbon 14, và phông nền của máy đếm che lấp các phân rã của nó.
+1. Tốc độ tạo ra cacbon 14 đã thay đổi theo thời gian, nên độ phóng xạ ban đầu không phải lúc nào cũng là $\qty{0.226}{Bq}$ cho mỗi gam. Ngoài ra, chu kì bán rã Libby ngắn hơn thực tế 2 phần trăm. Đường cong, được đo trên vòng năm của cây và các mẫu khác đã biết tuổi, hiệu chỉnh cả hai điều này. Sau 50 000 năm chỉ còn 0,23 phần trăm cacbon 14, và phông nền của máy đếm che lấp các phân rã của nó.
 2. Dung nham nóng chảy mất hết argon, nên khi dung nham đông cứng, đồng hồ bắt đầu với lượng argon 40 bằng không. Mẫu đá đã mất một nửa argon cho tỉ số $N_{\mathrm{Ar}}/N_{\mathrm{K}}$ chỉ bằng một nửa. Với đá trẻ, điều đó nghĩa là tuổi đo được chỉ khoảng một nửa tuổi thật: mẫu bazan của @ex:dcy-imnaha sẽ cho $\qty{8.74e6}{yr}$ thay vì $\qty{1.744e7}{yr}$.
 3. Thiên thạch sắt gần như không chứa urani, nên chì của chúng hầu như không tăng thêm kể từ khi hình thành. Các tỉ số của chúng nằm gần $a_0$ và $b_0$, tức chì lúc ban đầu, và cố định đầu dưới của đường thẳng. Các thiên thạch đá chứa nhiều urani hơn, nên đã dịch chuyển lên xa trên đường thẳng và cố định hệ số góc của nó.
 :::
@@ -248,7 +248,7 @@ $t = \qty{4.557e9}{yr}$.
 :::
 
 ::: solution exr:dcy-patterson-slope
-Gọi vế phải của @eq:dcy-isochron là $f(t)$, với $\lambda_{235} = \qty{9.72e-10}{yr^{-1}}$ và $\lambda_{238} = \qty{1.537e-10}{yr^{-1}}$. Khi đó $f(\qty{4.55e9}{yr}) = 0{,}5900$ và $f(\qty{4.56e9}{yr}) = 0{,}5940$. Hệ số góc 0,5927 nằm giữa hai giá trị này, và chia đôi khoảng thêm vài lần nữa cho $t = \qty{4.557e9}{yr}$. Đó chính là con số 4,55 tỉ năm trong bài báo của Patterson.
+Gọi vế phải của @eq:dcy-isochron là $f(t)$, với $\lambda_{235} = \qty{9.72e-10}{yr^{-1}}$ và $\lambda_{238} = \qty{1.537e-10}{yr^{-1}}$. Khi đó $f(\qty{4.55e9}{yr}) = 0{,}5900$ và $f(\qty{4.56e9}{yr}) = 0{,}5940$. Hệ số góc 0,5927 nằm giữa hai giá trị này, và chia đôi khoảng thêm vài lần nữa cho $t = \qty{4.557e9}{yr}$. Bài báo của Patterson cho $(4{,}55 \pm 0{,}07) \times 10^{9}$ năm.
 :::
 
 ::: answer exr:dcy-background-energy
@@ -256,7 +256,7 @@ $\qty{0.168}{J}$.
 :::
 
 ::: solution exr:dcy-background-energy
-Với tia gamma $w_R = 1$, và với liều phân bố đều khắp cơ thể thì liều hiệu dụng bằng liều tương đương. Vậy $D = \qty{2.4}{mGy} = \qty{2.4e-3}{J/kg}$, và trong năm đó cơ thể hấp thụ $\qty{2.4e-3}{J/kg} \times \qty{70}{kg} = \qty{0.168}{J}$. Đó là năng lượng cần để nâng một quả táo $\qty{100}{g}$ lên cao $\qty{17}{cm}$. Tác hại đến từ chỗ năng lượng đi vào đâu, chứ không phải từ lượng năng lượng nhiều hay ít.
+Với tia gamma $w_R = 1$, và với liều phân bố đều khắp cơ thể thì liều hiệu dụng bằng liều tương đương. Vậy $D = \qty{2.4}{mGy} = \qty{2.4e-3}{J/kg}$, và trong năm đó cơ thể hấp thụ $\qty{2.4e-3}{J/kg} \times \qty{70}{kg} = \qty{0.168}{J}$. Đó là năng lượng cần để nâng một quả táo $\qty{100}{g}$ lên cao $\qty{17}{cm}$. Năng lượng ít như vậy vẫn có thể gây hại, vì mỗi tia để lại năng lượng của nó trong một số ít phân tử và có thể làm chúng vỡ ra.
 :::
 
 ::: answer exr:dcy-alpha-weight

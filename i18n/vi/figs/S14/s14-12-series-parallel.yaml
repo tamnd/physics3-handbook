@@ -1,0 +1,8 @@
+# The labels of figs/S14/s14-12-series-parallel.py in Vietnamese.
+'(a)~one spring': '(a)~một lò xo'
+'(b)~in series': '(b)~mắc nối tiếp'
+'(c)~in parallel': '(c)~mắc song song'
+'$0.050\,\mathrm{m}$': '$0{,}050\,\mathrm{m}$'
+'$0.100\,\mathrm{m}$': '$0{,}100\,\mathrm{m}$'
+'$0.025\,\mathrm{m}$': '$0{,}025\,\mathrm{m}$'
+'Three panels, each with springs that hang from a beam and a block marked 10 N under them. A dashed line marks the bottom of the springs with no load, and a dimension arrow from it down to the new bottom gives the extension. (a) One spring, extension 0.050 m. (b) Two springs, one hanging below the other; the extension is 0.100 m, the longest. (c) Two springs side by side, joined at the bottom by a bar with the block under its middle; the extension is 0.025 m, the shortest.': 'Ba hình, mỗi hình có các lò xo treo vào một thanh dầm và một khối ghi 10 N ở dưới. Một đường nét đứt đánh dấu đầu dưới của các lò xo khi không treo vật, và một mũi tên kích thước từ đường đó xuống đầu dưới mới cho biết độ giãn. (a) Một lò xo, độ giãn 0,050 m. (b) Hai lò xo, lò xo này treo dưới lò xo kia; độ giãn là 0,100 m, lớn nhất. (c) Hai lò xo đặt cạnh nhau, nối ở đầu dưới bằng một thanh, khối treo dưới điểm giữa của thanh; độ giãn là 0,025 m, nhỏ nhất.'

@@ -1,7 +1,7 @@
 ---
 title: Đồng hồ trong đá và xương
 source: content/Q1-modern-physics/07-radioactivity/06-dcy-dating.md
-source_hash: "5a122d59"
+source_hash: "50e72ff8"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ Theo @eq:dcy-age với $A_0/A = 4$, $t = (\qty{5700}{yr}/0{,}693147) \times 1{,}
 
 Libby dùng chu kì bán rã $\qty{5568}{yr}$, giá trị tốt nhất vào thời của ông. Các phòng thí nghiệm giữ giá trị này theo quy ước, và báo cáo *tuổi cacbon phóng xạ quy ước* tính bằng số năm trước năm 1950, kí hiệu BP [@stuiver1977]. Nhờ quy ước này, mọi tuổi đã công bố từ trước vẫn so sánh được với nhau. Tuổi lịch thực khác tuổi quy ước vì hai lí do. Chu kì bán rã 5568 năm ngắn hơn thực tế 2 phần trăm. Ngoài ra, tốc độ tạo ra cacbon 14 đã thay đổi theo từ trường của Trái Đất và hoạt động của Mặt Trời.
 
-Đường cong hiệu chuẩn IntCal20 chuyển tuổi này sang tuổi kia [@reimer2020]. Vòng gỗ (vòng cây) đếm được từng năm một, và cacbon trong chúng cho tuổi cacbon phóng xạ của từng năm, ngược về tới khoảng 14 000 năm trước. Trầm tích hồ, lớp trầm tích trong hang động và san hô kéo dài đường cong về tới 55 000 năm. @fig:dcy-intcal biểu diễn đường cong này.
+Đường cong hiệu chuẩn IntCal20 chuyển tuổi này sang tuổi kia [@reimer2020]. Vòng năm của cây đếm được từng năm một, và cacbon trong chúng cho tuổi cacbon phóng xạ của từng năm, ngược về tới khoảng 14 000 năm trước. Trầm tích hồ, lớp trầm tích trong hang động và san hô kéo dài đường cong về tới 55 000 năm. @fig:dcy-intcal biểu diễn đường cong này.
 
 ::: figure fig:dcy-intcal {fig=q1-07-intcal width=1}
 Đường cong hiệu chuẩn cacbon phóng xạ IntCal20 [@reimer2020], bộ dữ liệu `intcal20`. (a) Tuổi cacbon phóng xạ theo tuổi lịch, cả hai đều tính trước năm 1950; đường nét đứt ứng với hai tuổi bằng nhau. (b) Hình phóng to, có dải rộng một độ lệch chuẩn, cùng mẩu xương của @ex:dcy-bone-calibrated.
@@ -102,7 +102,7 @@ Kali chiếm khoảng 0,18 phần trăm khối lượng cơ thể người trư�
 Cơ thể chứa $0{,}0018 \times \qty{70}{kg} = \qty{126}{g}$ kali. Với khối lượng mol $\qty{39.098}{g/mol}$, lượng đó là $\qty{3.222}{mol}$, tức $1{,}940 \times 10^{24}$ nguyên tử, trong đó $2{,}270 \times 10^{20}$ nguyên tử là kali 40. Hằng số phóng xạ là $\lambda = 0{,}693147/(\qty{1.248e9}{yr} \times \qty{3.15576e7}{s/yr}) = \qty{1.760e-17}{s^{-1}}$. Độ phóng xạ là $A = \lambda N = \qty{4.0e3}{Bq}$. Mỗi giây có khoảng bốn nghìn hạt nhân phân rã trong cơ thể bạn, và chúng cho bạn $\qty{0.17}{mSv}$ mỗi năm [@unscear2008].
 :::
 
-Các liều trên @fig:dcy-doses trải qua sáu bậc độ lớn. Liều vài gray nhận trong một lần có thể gây tử vong, trong khi phông nền của cả đời người cộng lại chỉ khoảng $\qty{0.2}{Sv}$, rải ra trong 80 năm. Khi liều được rải ra theo thời gian, cơ thể sửa chữa được phần lớn tổn thương. Liệu một liều nhỏ có làm tăng thêm chút ít nguy cơ ung thư hay không vẫn còn đang được đo đạc và tranh luận, và các giới hạn liều được đặt ra như thể điều đó là đúng [@icrp103].
+Các liều trên @fig:dcy-doses trải rộng trên hơn năm bậc độ lớn. Liều vài gray nhận trong một lần có thể gây tử vong, trong khi phông nền của cả đời người cộng lại chỉ khoảng $\qty{0.2}{Sv}$, rải ra trong 80 năm. Khi liều được rải ra theo thời gian, cơ thể sửa chữa được phần lớn tổn thương. Liệu một liều nhỏ có làm tăng thêm chút ít nguy cơ ung thư hay không vẫn còn đang được đo đạc và tranh luận, và các giới hạn liều được đặt ra như thể điều đó là đúng [@icrp103].
 
 ::: check chk:dcy-dating
 1. Vì sao phương pháp cacbon 14 cần đường cong hiệu chuẩn, và vì sao phương pháp dừng lại ở khoảng 50 000 năm?

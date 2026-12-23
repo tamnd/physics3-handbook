@@ -31,7 +31,7 @@ reviewed_by: ""
 | $h_\text{max}$ | độ cao lớn nhất của một cột | @sec:scl-strength |
 | $\Delta T$ | nhiệt độ của một vật cao hơn nhiệt độ không khí | @sec:scl-heat |
 | $p$ | nhiệt do mỗi kilôgam của một vật tạo ra, tính như một công suất | @sec:scl-heat |
-| $\kappa$ | độ khuếch tán nhiệt | @sec:scl-heat |
+| $\kappa$ | hệ số khuếch tán nhiệt | @sec:scl-heat |
 | $t_\text{cool}$ | thời gian để nguội đi hoặc để nóng lên | @sec:scl-heat |
 | $\beta$ | một con số phụ thuộc vào hình dạng và vào trạng thái | @sec:scl-heat |
 | $R$ | bán kính của một quả cầu | @sec:scl-heat |
