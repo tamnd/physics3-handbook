@@ -1,0 +1,88 @@
+# S14, chapter 1, fig:msr-time-ladder (sec:msr-powers-of-ten). The times of the still on a log scale, from 1 ms to
+# one year. The reader moves a mark along the axis with the first slider: its value is the power of ten L, and the
+# time at the mark is 10^L s. Near a mark of the still the time snaps to it. The second slider zooms, from the whole
+# axis of 11 powers of ten down to 2. The picture gives the time at the mark in scientific notation, as a plain
+# number and as an order of magnitude. The start is the 100 m of Bolt on the whole axis.
+inputs:
+  - key: L
+    label:
+      en: "Mark on the axis, as a power of ten"
+      vi: "Dấu trên trục, theo lũy thừa của 10"
+    min: -3
+    max: 8
+    step: 0.01
+    start: 0.98
+  - key: z
+    label:
+      en: "Powers of ten on the axis (zoom)"
+      vi: "Số lũy thừa của 10 trên trục (phóng to)"
+    min: 2
+    max: 11
+    step: 1
+    start: 11
+readout:
+  - key: a
+    label:
+      en: "Number in front, <var>a</var>"
+      vi: "Số đứng trước, <var>a</var>"
+    digits: 2
+  - key: n
+    label:
+      en: "Power of ten, <var>n</var>"
+      vi: "Số mũ, <var>n</var>"
+    digits: 0
+say:
+  shutter:
+    en: "A fast camera shutter is open for 1 ms. The power of ten is minus 3, so the decimal point moves three places to the left: 0.001 s."
+    vi: "Màn trập của một máy ảnh nhanh mở trong 1 ms. Số mũ là âm 3, nên dấu phẩy thập phân dời sang trái ba chỗ: 0,001 s."
+  reaction:
+    en: "The reaction of Bolt at the start, 0.146 s, is 1.46 times 10 to the power minus 1. The number 1.46 is less than 3.16, so the order of magnitude is a tenth of a second."
+    vi: "Phản xạ của Bolt lúc xuất phát, 0,146 s, là 1,46 nhân 10 mũ âm 1. Số 1,46 nhỏ hơn 3,16, nên bậc độ lớn là một phần mười giây."
+  blink:
+    en: "A blink takes a few tenths of a second, here 0.3 s. The number 3 is less than 3.16, so the order of magnitude is still a tenth of a second."
+    vi: "Một cái chớp mắt mất vài phần mười giây, ở đây là 0,3 s. Số 3 nhỏ hơn 3,16, nên bậc độ lớn vẫn là một phần mười giây."
+  bolt:
+    en: "The 100 m of Bolt, 9.58 s, is 9.58 times 10 to the power 0. The number 9.58 is 3.16 or more, so the order of magnitude is 10 s."
+    vi: "100 m của Bolt, 9,58 s, là 9,58 nhân 10 mũ 0. Số 9,58 lớn hơn 3,16, nên bậc độ lớn là 10 s."
+  lesson:
+    en: "A school lesson of 45 min is 2700 s, or 2.70 times 10 to the power 3. Its order of magnitude is 1000 s."
+    vi: "Một tiết học 45 phút là 2700 s, hay 2,70 nhân 10 mũ 3. Bậc độ lớn của nó là 1000 s."
+  day:
+    en: "A day is 86 400 s, or 8.64 times 10 to the power 4. The number 8.64 is 3.16 or more, so the order of magnitude is 10 to the power 5 s."
+    vi: "Một ngày là 86 400 s, hay 8,64 nhân 10 mũ 4. Số 8,64 lớn hơn 3,16, nên bậc độ lớn là 10 mũ 5 s."
+  year:
+    en: "A year is about 31 600 000 s, or 3.16 times 10 to the power 7. Before rounding the number in front is 3.156, less than 3.16, so the order of magnitude is 10 to the power 7 s."
+    vi: "Một năm là khoảng 31 600 000 s, hay 3,16 nhân 10 mũ 7. Trước khi làm tròn, số đứng trước là 3,156, nhỏ hơn 3,16, nên bậc độ lớn là 10 mũ 7 s."
+  zoom:
+    en: "Zoomed in, the short ticks mark 2, 3 and up to 9 times each power of ten. They crowd to the right of each step, because the scale is a log scale."
+    vi: "Khi phóng to, các vạch ngắn đánh dấu 2, 3 và tới 9 lần mỗi lũy thừa của 10. Chúng dồn về bên phải của mỗi bước, vì đây là thang lôga."
+  other:
+    en: "The time at the mark is {a} times 10 to the power {n} seconds. Its order of magnitude is 10 to the power {om} s. One step along the axis multiplies the time by 10."
+    vi: "Thời gian tại dấu là {a} nhân 10 mũ {n} giây. Bậc độ lớn của nó là 10 mũ {om} s. Một bước dọc theo trục nhân thời gian với 10."
+# The values, from python3: the time is 10^L s, or the time of a mark of the still when L is within 0.015 of its
+# power of ten. Then n = floor(log10 t), a = t / 10^n rounded to two decimals, and the order of magnitude om = n if
+# t / 10^n < 3.16, else n + 1. The say is the name of the mark when it snaps; else zoom with 3 or fewer powers of
+# ten on the axis; else other.
+checks:
+  # the start: the 100 m of Bolt, 9.58 s, of the order of 10 s
+  - in: {}
+    out: {t: 9.58, a: 9.58, n: 0, om: 1, say: bolt}
+  - in: {L: -3}
+    out: {t: 0.001, a: 1, n: -3, om: -3, say: shutter}
+  - in: {L: -0.84}
+    out: {t: 0.146, a: 1.46, n: -1, om: -1, say: reaction}
+  - in: {L: -0.52}
+    out: {t: 0.3, a: 3, n: -1, om: -1, say: blink}
+  - in: {L: 3.43}
+    out: {t: 2700, a: 2.7, n: 3, om: 3, say: lesson}
+  # ex:msr-life style: a day, 8.64 x 10^4 s, of the order of 10^5 s
+  - in: {L: 4.94}
+    out: {t: 86400, a: 8.64, n: 4, om: 5, say: day}
+  - in: {L: 7.5}
+    out: {t: 31557600, a: 3.16, n: 7, om: 7, say: year}
+  - in: {L: 2}
+    out: {t: 100, a: 1, n: 2, om: 2, say: other}
+  - in: {L: 6.5}
+    out: {a: 3.16, n: 6, om: 7, say: other}
+  - in: {L: 2, z: 3}
+    out: {t: 100, say: zoom}
