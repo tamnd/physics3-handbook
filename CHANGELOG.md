@@ -4,6 +4,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.20] - 2026-12-23
+
 ### Added
 
 - S14 prose pass on chapters 1 to 12 (en, vi): choppy and repeated sentences joined and recast so each chapter has a mean sentence length of 15 to 16 words, section openers with a reason or a question (at most one question in each part), the vi text without dashes and without needless "của nó", vi terms in step with the figure labels (twelve vi label files mended and re-rendered: "phản xạ", "nhanh lên", "chậm lại", "độ dốc", "cuốn sách", "xe đẩy", "dây chun", "dãn", "lực ấn"), and five mends of fact or wording: the history of the second before 1967 (mean solar day, then the year), the date of the MICROSCOPE result, Young's modulus with stress inversely proportional to the area, the author order of `sokoloff1997`, and no claim that the Highway Code uses the symbol $a$; no numbers, equations, labels or sources changed (#390) (#838).
