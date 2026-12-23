@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.37pt" height="186.25pt" viewBox="0 0 373.37 186.25">
-<!-- figure f2-12-exr-rydberg from figs/F2/f2-12-exr-rydberg.py, function exr_rydberg; no label -->
-<metadata id="m3-figure">{"name": "f2-12-exr-rydberg", "source": "figs/F2/f2-12-exr-rydberg.py", "function": "exr_rydberg", "labels": [], "sha256": "e8ce3d1cb1fc7bb7ca9df7f42ff2955d64e161e092718d834b9380e800372832", "alt": "Seven values of the Rydberg constant as the difference from the value of 2022, in units of 10 to the minus 6 per metre, against the year from 1998 to 2022, each with a vertical bar. The five values from 1998 to 2014 lie between 351 and 392, with bars from 55 to 83 long on each side. The values of 2018 and 2022 lie at 3 and 0, with bars of 21 and 12. A dashed line marks zero."}</metadata>
+<!-- figure f2-12-exr-rydberg from figs/F2/f2-12-exr-rydberg.py, function exr_rydberg; fig:sys-exr-rydberg -->
+<metadata id="m3-figure">{"name": "f2-12-exr-rydberg", "source": "figs/F2/f2-12-exr-rydberg.py", "function": "exr_rydberg", "labels": ["fig:sys-exr-rydberg"], "sha256": "ba99b4472536b754af1e71fd7972b75462089371c6ead4556e8153422c352107", "alt": "Seven values of the Rydberg constant as the difference from the value of 2022, in units of 10 to the minus 6 per metre, against the year from 1998 to 2022, each with a vertical bar. The five values from 1998 to 2014 lie between 351 and 392, with bars from 55 to 83 long on each side. The values of 2018 and 2022 lie at 3 and 0, with bars of 21 and 12. A dashed line marks zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

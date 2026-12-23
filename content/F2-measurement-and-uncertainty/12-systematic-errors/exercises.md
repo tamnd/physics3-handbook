@@ -51,15 +51,15 @@ Millikan's charge depends on the viscosity $\eta$ of air as $e \propto \eta^{3/2
 :::
 
 ::: exercise exr:sys-rydberg {level=2 kind=data}
-@fig:sys-exr-rydberg shows the Rydberg constant in the adjustments from 1998 to 2022. (a) Find the shift from 2014 to 2018 in units of the uncertainty of 2014. (b) The five values from 1998 to 2014 agree with each other within their uncertainties. Why is that no evidence that they are right? (c) The value of 2022 is 351 above that of 2014, in units of $10^{-6}$ m⁻¹. Using the uncertainties of both, find $\lvert \zeta \rvert$ of @sec:cmb-two-results.
+@fig:sys-exr-rydberg shows the Rydberg constant in the adjustments from 1998 to 2022. (a) Find the shift from 2014 to 2018 in units of the uncertainty of 2014. (b) The five values from 1998 to 2014 agree with each other within their uncertainties. Why is that no evidence that they are right? (c) The value of 2022 lies 351 below that of 2014, in units of $10^{-6}$ m⁻¹. Using the uncertainties of both, find $\lvert \zeta \rvert$ of @sec:cmb-two-results.
 :::
 
 ::: figure fig:sys-exr-rydberg {fig=f2-12-exr-rydberg width=1}
-The Rydberg constant $R_\infty$ in the CODATA adjustments from 1998 to 2022, from `codata-history`, as the difference from the value of 2022 in units of $10^{-6}$ m⁻¹, with bars of one standard uncertainty. The five values from 1998 to 2014 lie between 351 and 392. The values of 2018 and 2022 lie at 3 and 0.
+The Rydberg constant $R_\infty$ in the CODATA adjustments from 1998 to 2022, from `codata-history`. It is drawn as the difference from the value of 2022 in units of $10^{-6}$ m⁻¹, with bars of one standard uncertainty. The five values from 1998 to 2014 lie between 351 and 392. The values of 2018 and 2022 lie at 3 and 0.
 :::
 
 ::: exercise exr:sys-tails {level=3 kind=data}
-@fig:sys-exr-tails shows Bailey's fractions of pairs of measurements of constants that disagree by more than $z$, against a normal law [@bailey2017, p. 5]. (a) For $z = 3$ and $z = 10$, how many times more often than the normal law do the constants disagree? (b) Suppose half of all pairs follow a normal law with standard deviation 1, and half one with standard deviation 3, because their budgets missed an error. Find the fraction beyond 3 and beyond 10. (c) Which of Bailey's two fractions does the mixture of (b) explain, and which not? What does that say about the sizes of the missed errors?
+@fig:sys-exr-tails shows Bailey's fractions of pairs of measurements of constants that disagree by more than $z$, against a normal law [@bailey2017, p. 5]. (a) For $z = 3$ and $z = 10$, how many times more often than the normal law do the constants disagree? (b) Suppose half of all pairs follow a normal law with standard deviation 1, and half one with standard deviation 3. The budgets of the second half missed an error. Find the fraction beyond 3 and beyond 10. (c) Which of Bailey's two fractions does the mixture of (b) explain, and which not? What does that say about the sizes of the missed errors?
 :::
 
 ::: figure fig:sys-exr-tails {fig=f2-12-exr-tails width=1}

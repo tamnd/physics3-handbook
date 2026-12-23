@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.49pt" height="164.53pt" viewBox="0 0 375.49 164.53">
 <!-- figure f2-12-amplitude from figs/F2/f2-12-amplitude.py, function amplitude; fig:sys-amplitude -->
-<metadata id="m3-figure">{"name": "f2-12-amplitude", "source": "figs/F2/f2-12-amplitude.py", "function": "amplitude", "labels": ["fig:sys-amplitude"], "sha256": "4da0ecd3dcaac276e5d894ee182eeebf6c2e37fce655b8bcd6f4b2b38b760cdf", "alt": "A plot of the relative error of g in percent, from -3.6 to 0.4, against the amplitude in degrees from 0 to 30. A red curve, labelled without correction, starts at 0 and bends down to -3.39 at 30 degrees, with a dot at -0.38 at 10 degrees. A black curve, labelled with the correction, stays on the line at 0 and lies a little below it at 30 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-amplitude", "source": "figs/F2/f2-12-amplitude.py", "function": "amplitude", "labels": ["fig:sys-amplitude"], "sha256": "2c8371ecf9fac9bf5d6f0c9e8a31419b6136127971ed14019b44fac5bcc0f75e", "alt": "A plot of the relative error of g in percent, from -3.6 to 0.4, against the amplitude in degrees from 0 to 30. A red curve, labelled without correction, starts at 0 and bends down to -3.39 at 30 degrees, with a dot at -0.38 at 10 degrees. A black curve, labelled with the correction, stays on the line at 0 and lies a little below it at 30 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

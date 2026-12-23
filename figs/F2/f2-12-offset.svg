@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.78pt" height="164.3pt" viewBox="0 0 369.78 164.3">
 <!-- figure f2-12-offset from figs/F2/f2-12-offset.py, function offset; fig:sys-offset -->
-<metadata id="m3-figure">{"name": "f2-12-offset", "source": "figs/F2/f2-12-offset.py", "function": "offset", "labels": ["fig:sys-offset"], "sha256": "12ac618affaaa5eee633a712a30c4cc211132a08aeb834f3ed21fc87f0c130d5", "alt": "A plot of the mean of the readings minus the true length, in mm from -9 to 1, against the number of readings n from 1 to 1000 on a logarithmic axis. A red curve starts near -4.5, wanders over the first ten readings and settles near -4.96. A shaded band around -4.91 is about 6 mm wide at n = 1 and narrows to a thin strip at 1000. A dashed horizontal line at 0 is labelled true length; the band stays below it everywhere."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-offset", "source": "figs/F2/f2-12-offset.py", "function": "offset", "labels": ["fig:sys-offset"], "sha256": "f0027656c617f755fe1ad28f078c73fec5f337c9940acc98be1e918bf3de093a", "alt": "A plot of the mean of the readings minus the true length, in mm from -9 to 1, against the number of readings n from 1 to 1000 on a logarithmic axis. A red curve starts near -4.5, wanders over the first ten readings and settles near -4.96. A shaded band around -4.91 is about 6 mm wide at n = 1 and narrows to a thin strip at 1000. A dashed horizontal line at 0 is labelled true length; the band stays below it everywhere."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

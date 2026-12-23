@@ -1,8 +1,9 @@
 ---
 title: Sai số hệ thống là gì
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/01-sys-what.md
-source_hash: "00000000"
+source_hash: "a304d1bd"
 translator: agent
+reviewed_by: ""
 ---
 
 Chương 3 cho thấy giá trị trung bình của $n$ số đọc tản ít hơn một số đọc $\sqrt{n}$ lần (@sec:rep-standard-error). Quy tắc đó có một điều kiện: sai số của các số đọc phải có trung bình bằng không. Có những sai số không như thế. Chúng đẩy mọi số đọc về cùng một phía, và trung bình của một nghìn số đọc vẫn giữ nguyên chúng.

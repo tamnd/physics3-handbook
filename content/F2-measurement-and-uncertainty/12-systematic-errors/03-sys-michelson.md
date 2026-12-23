@@ -33,10 +33,10 @@ Michelson's table lists 100 values of $V$ in air [@michelson1880, pp. 135 to 138
 :::
 
 ::: figure fig:sys-michelson-hist {fig=f2-12-michelson-hist width=1}
-Michelson's 100 values of 1879, each raised by his corrections of 12 km/s for the temperature and 80 km/s for the vacuum, as a histogram in cells of 50 km/s from 299 700 to 300 200 km/s. The peak of 30 values lies between 299 900 and 299 950. Under the histogram, a short bar marks the mean, 299 944.4, with $\pm 2$ standard uncertainties of the mean. A longer bar marks Michelson's result with his limiting error of $\pm 51$ km/s. A dashed line marks $c$, in the left tail.
+Michelson's 100 values of 1879, each raised by his corrections of 12 km/s for the temperature and 80 km/s for the vacuum. They are drawn as a histogram in cells of 50 km/s from 299 700 to 300 200 km/s. The peak of 30 values lies between 299 900 and 299 950. Under the histogram, a short bar marks the mean, 299 944.4, with $\pm 2$ standard uncertainties of the mean. A longer bar marks Michelson's result with his limiting error of $\pm 51$ km/s. A dashed line marks $c$, in the left tail.
 :::
 
-Michelson did not claim a standard uncertainty. He listed the largest error that each constant could have: the distance, the rate of the fork, the rate of the mirror, the screw of the micrometer and the radius. He added them as if all had the same sign, which gave 0.000 15 of the result. To that he added the probable error of the mean, 0.000 02. His $\pm 51$ km/s was a bound "in the most unfavorable case" [@michelson1880, p. 141]. As @fig:sys-michelson-hist shows, even that bound missed $c$.
+Michelson did not claim a standard uncertainty. He listed the largest error that each constant could have. They were the distance, the rate of the fork, the rate of the mirror, the screw of the micrometer and the radius. He added them as if all had the same sign, which gave 0.000 15 of the result. To that he added the probable error of the mean, 0.000 02. His $\pm 51$ km/s was a bound "in the most unfavorable case" [@michelson1880, p. 141]. As @fig:sys-michelson-hist shows, even that bound missed $c$.
 
 ## Day by day
 

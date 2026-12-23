@@ -22,7 +22,7 @@ This test finds an effect only if you vary its condition. A pendulum always time
 
 Two methods with different physics have different systematic errors. If both agree within their uncertainties, neither has an error large enough to show. If they disagree, at least one of them has an error, and the test of compatibility of Chapter 8 says how sure you can be. That test found the delay of the sound: the falling ball and the pendulum gave $\zeta = -3.45$ (@sec:cmb-free-fall-lab).
 
-Agreement is weaker evidence than it seems. Two methods can share an error, such as a tape that reads both lengths, or a constant that both use. And a result that agrees with the one you expect invites less checking than one that does not. Blind analysis, later in this chapter, guards against that danger.
+Agreement is weaker evidence than it seems. Two methods can share an error, such as a tape that reads both lengths, or a constant that both use. And a result that agrees with the one you expect invites less checking than one that does not. A **blind analysis** hides the result from the analysts until every correction is fixed. It guards against that danger, and it comes later in this chapter.
 
 ## A known value
 

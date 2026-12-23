@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.42pt" height="180.74pt" viewBox="0 0 378.42 180.74">
 <!-- figure f2-12-michelson-hist from figs/F2/f2-12-michelson-hist.py, function hist; fig:sys-michelson-hist -->
-<metadata id="m3-figure">{"name": "f2-12-michelson-hist", "source": "figs/F2/f2-12-michelson-hist.py", "function": "hist", "labels": ["fig:sys-michelson-hist"], "sha256": "6c4cefb9c4ba2e30e3496ee36d52c3845618620fbee82b07d0bed5e518fdfc2d", "alt": "A histogram of 100 values of the speed of light in km/s from 299700 to 300200 in cells of 50, counts from 0 to 30, with its peak of 30 in the cell from 299900 to 299950. Under it two horizontal bars about 299944: a short one labelled mean with 2u, and a longer one labelled limiting error, from 299893 to 299995. A dashed vertical line labelled c stands at 299792.458, in the left tail of the histogram."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-michelson-hist", "source": "figs/F2/f2-12-michelson-hist.py", "function": "hist", "labels": ["fig:sys-michelson-hist"], "sha256": "7672f7f7a8b8c59cf9b477b70f147a4745e5022c71aa0e8a2e241594ef2aaed4", "alt": "A histogram of 100 values of the speed of light in km/s from 299700 to 300200 in cells of 50, counts from 0 to 30, with its peak of 30 in the cell from 299900 to 299950. Under it two horizontal bars about 299944: a short one labelled mean with 2u, and a longer one labelled limiting error, from 299893 to 299995. A dashed vertical line labelled c stands at 299792.458, in the left tail of the histogram."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

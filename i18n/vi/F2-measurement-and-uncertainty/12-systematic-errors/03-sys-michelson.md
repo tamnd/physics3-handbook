@@ -1,8 +1,9 @@
 ---
 title: Tốc độ ánh sáng của Michelson
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/03-sys-michelson.md
-source_hash: "00000000"
+source_hash: "a882cac7"
 translator: agent
+reviewed_by: ""
 ---
 
 Tháng Sáu năm 1879, Albert Michelson, một giảng viên trẻ ở Học viện Hải quân tại Annapolis, đo tốc độ ánh sáng dọc theo bờ kè biển. Ông thực hiện 100 lần xác định trong bốn tuần. Kết quả của ông trong chân không là 299 944 km/s, với sai số giới hạn 51 km/s [@michelson1880]. Tốc độ ánh sáng là 299 792,458 km/s, chính xác từ năm 1983, khi mét được định nghĩa từ nó. Giá trị của Michelson cao quá 152 km/s, gấp ba lần sai số giới hạn của ông. Mục này đọc lại bảng số liệu của ông và hỏi sai số đã nêu bao quát được những gì.

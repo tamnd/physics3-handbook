@@ -366,6 +366,9 @@ symbols:
     concept: electric-potential
     volume: E1
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'Michelson''s speed of light in air'
       # A1 chapter 8, sections 01 to 03 (part A)
       - scope: A1/08-hr-diagram
         meaning: 'the magnitudes of a star in the bands $B$ and $V$'
@@ -487,6 +490,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the radius from the mirror to the slit'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'the place of an output in the list of trials or in the sorted list'
@@ -624,6 +630,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the deflection of the image'
       # A1 chapter 9, How stars die
       - scope: A1/09-how-stars-die
         meaning: 'the spacing between neighbouring electrons'
@@ -998,6 +1007,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the rate of turning of Michelson''s mirror, in turns per second'
       # F2 chapter 10, Goodness of fit
       - scope: F2/10-goodness-of-fit
         meaning: 'the number of points of a fit'
@@ -1113,6 +1125,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'a correction, the value added to compensate for a systematic effect'
       - scope: F3/07-line-surface
         meaning: the volume of rain per volume of air
       # S14 chapter 4, Free fall
@@ -2746,6 +2761,9 @@ symbols:
     concept: phase-constant
     volume: M2
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the angle by which the returning light is turned'
       - scope: E1/11-inductance-ac
         meaning: the phase by which the current lags the voltage
       - scope: E1/07-magnetic-field
@@ -2930,6 +2948,9 @@ symbols:
     meaning: the reduced mass
     volume: M2
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the value of the measurand'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the ratio of uranium-238 to lead-204 in a body today'
@@ -3437,6 +3458,9 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the distance between the rotating and the fixed mirror'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the step of a photon between two scatterings'
@@ -3503,6 +3527,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the systematic error, the same in every reading'
       # F2 chapter 3, Repeated measurements
       - scope: F2/03-repeated-measurements
         meaning: a shared error of every timing
@@ -3561,6 +3588,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'an older recommended value'
       # F2 chapter 1, Why measure
       - scope: F2/01-why-measure
         meaning: the first of two results for one measurand
@@ -3570,6 +3600,9 @@ symbols:
     concept: coupled-oscillators
     volume: M2
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the value that replaced $x_1$'
       # F2 chapter 1, Why measure
       - scope: F2/01-why-measure
         meaning: the second of two results for one measurand
@@ -3870,6 +3903,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the shift of a recommended value in units of the old uncertainty'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'a standard normal random draw'
@@ -7353,6 +7389,10 @@ symbols:
     macro: 'u_2'
     meaning: 'the speed of the gas right behind the front'
     volume: F1
+    local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the standard uncertainty of $x_2$'
   - latex: '\xi_0'
     macro: '\xi_0'
     meaning: 'the constant of the blast law'
@@ -7463,6 +7503,23 @@ symbols:
   - latex: 'd_\mathrm{high}'
     macro: 'd_\mathrm{high}'
     meaning: 'the distance between the upper ends of the two intervals'
+    volume: F2
+  # F2 chapter 12, Systematic errors and the history of constants
+  - latex: 'e_k'
+    macro: 'e_k'
+    meaning: 'the random error of reading $k$'
+    volume: F2
+  - latex: 'u_1'
+    macro: 'u_1'
+    meaning: 'the standard uncertainty of $x_1$'
+    volume: F2
+  - latex: 'K_\mathrm{J}'
+    macro: 'K_\mathrm{J}'
+    meaning: 'the Josephson constant $2e/h$'
+    volume: F2
+  - latex: 'R_\mathrm{K}'
+    macro: 'R_\mathrm{K}'
+    meaning: 'the von Klitzing constant $h/e^2$'
     volume: F2
   # B1 chapter 8, Water at small scales
   - latex: '\ell_\mathrm{c}'
