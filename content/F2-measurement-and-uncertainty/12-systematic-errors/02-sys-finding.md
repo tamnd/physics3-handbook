@@ -16,13 +16,13 @@ where $T_0$ is the period of a small swing and $\theta_0$ is in radians. The nex
 The relative error of $g$ from the period of a pendulum, in percent, against the amplitude from 0 to 30 degrees. It is computed from the exact period, not measured. Without the correction the error falls from 0 to $-3.39$ percent, through $-0.38$ percent at 10 degrees. With the factor $(1 + \theta_0^2/16)^2$ it stays within 0.06 percent of zero, and is $-0.054$ percent at 30 degrees.
 :::
 
-This test finds an effect only if you vary its condition. A pendulum always timed at 10 degrees shows no trend, and the error of 0.38 percent stays hidden. The free fall of Chapter 8 is the same. Every drop had the phone on the table, 1 m above the floor, so every time was long by the same 2.9 ms (@sec:cmb-free-fall-lab). Move the phone to the floor, and the delay of the sound changes. @sec:sys-amplitude-lab does both.
+This test finds an effect only if you vary its condition. A pendulum always timed at 10 degrees shows no trend, and the error of 0.38 percent stays hidden. The free fall of Chapter 8 is the same. Every drop had the phone on the table, 1 m above the floor, so every time was long by the same 2.9 ms (@sec:cmb-free-fall-lab). Move the phone to the floor, and the delay of the sound changes. The lab at the end of this chapter does both.
 
 ## A second method
 
 Two methods with different physics have different systematic errors. If both agree within their uncertainties, neither has an error large enough to show. If they disagree, at least one of them has an error, and the test of compatibility of Chapter 8 says how sure you can be. That test found the delay of the sound: the falling ball and the pendulum gave $\zeta = -3.45$ (@sec:cmb-free-fall-lab).
 
-Agreement is weaker evidence than it seems. Two methods can share an error, such as a tape that reads both lengths, or a constant that both use. And a result that agrees with the one you expect invites less checking than one that does not. @sec:sys-blind returns to that danger.
+Agreement is weaker evidence than it seems. Two methods can share an error, such as a tape that reads both lengths, or a constant that both use. And a result that agrees with the one you expect invites less checking than one that does not. Blind analysis, later in this chapter, guards against that danger.
 
 ## A known value
 

@@ -283,6 +283,22 @@ LS_LATE = [p for p in LS_PTS if p[0] >= 1947]
 LS_CLUSTER = [p for p in LS_BIRGE if 1932 <= p[0] <= 1940]          # four results from 1932 to 1940
 LS_REC = {r["id"]: r for r in _ls_rows("recommended.csv")}
 
+# the answers of exr:sys-alpha-term, exr:sys-viscosity, exr:sys-rydberg, exr:sys-tails and exr:sys-kj
+AT_DA = -1.9144 - (-1.7283)                          # the change of the eighth-order coefficient [@mohr2012, p. 1546]
+AT_REL = -2 * AT_DA * (1 / 137.036 / math.pi) ** 3   # the relative change of alpha, a rise
+AT_UOLD = AL_U0 / AL_X0                              # the relative uncertainty of 2006
+VS_ETA, VS_E, VS_EX = 1824.0, 4.774, 4.80320         # 1e-7 cgs, 1e-10 esu, 1e-10 esu
+VS_NEED = VS_ETA * (VS_EX / VS_E) ** (2 / 3)
+VS_NEW = VS_E * (1830.0 / VS_ETA) ** 1.5
+VS_FRAC = (VS_NEW - VS_E) / (VS_EX - VS_E)
+RY_ZETA = RY_PTS[4][1] / math.hypot(RY_PTS[4][2], RY_PTS[6][2])
+TL_RATIO3, TL_RATIO10 = BL_P[2] / BL_NORMAL[2], BL_P[4] / BL_NORMAL[4]
+TL_MIX3 = 0.5 * BL_NORMAL[2] + 0.5 * math.erfc(1 / math.sqrt(2))
+TL_MIX10 = 0.5 * BL_NORMAL[4] + 0.5 * math.erfc(10 / 3 / math.sqrt(2))
+KJ_EPS, RK_EPS = KJ_90 / KJ_SI - 1, RK_SI / RK_90 - 1
+KJ_CELL = 1.018 * (1 + KJ_EPS)
+KJ_POWER = (1 + KJ_EPS) ** 2 / (1 + RK_EPS) - 1
+
 
 # ---- drawing ----
 def numline(c, f, ticks, name, y=0.0, fmt=None):
@@ -370,6 +386,13 @@ assert MI_TF.min() == 58 and MI_TF.max() == 90; _is(MT_B * 32, "77", 0)
 assert [f"{d:.0f}" for _, d, _ in RY_PTS] == ["392", "368", "370", "382", "351", "3", "0"]
 assert [f"{u:.0f}" for _, _, u in RY_PTS] == ["83", "73", "73", "55", "65", "21", "12"]
 assert [f"{p:.2g}" for p in BL_NORMAL] == ["0.32", "0.046", "0.0027", "5.7e-07", "1.5e-23"]
+
+_is(AT_DA, "-0.1861", 4); _is(AT_REL * 1e9, "4.66", 2); _is(AT_UOLD * 1e10, "6.86", 2); _is(AT_REL / AT_UOLD, "6.8", 1)
+_is(VS_NEED, "1831.4", 1); _is((VS_NEED / VS_ETA - 1) * 100, "0.41", 2); _is((1830.0 / VS_ETA - 1) * 150, "0.49", 2); _is(VS_NEW, "4.798", 3); _is(VS_FRAC, "0.81", 2); _is((VS_EX - VS_NEW) / VS_EX * 100, "0.12", 2)
+_is(RY_ZETA, "5.31", 2); _is(TL_RATIO3, "52", 0); assert f"{TL_RATIO10:.1e}" == "1.9e+21"; _is(TL_MIX3, "0.160", 3)
+_is(TL_MIX10 * 1e4, "4.29", 2); _is(BL_P[4] / TL_MIX10, "68", 0)
+_is(KJ_EPS * 1e7, "1.067", 3); _is(RK_EPS * 1e8, "1.78", 2); _is((KJ_CELL - 1.018) * 1e6, "0.109", 3)
+_is(KJ_POWER * 1e7, "1.96", 2); _is(MT_B / MT_UB, "2.72", 2); _is(MT_B * 32, "77.4", 1); _is((MT_B - MT_BW) / MT_UBW, "1.9", 1)
 
 
 if __name__ == "__main__":

@@ -19,13 +19,13 @@ trong đó $T_0$ là chu kì của một dao động nhỏ và $\theta_0$ tính 
 Sai số tương đối của $g$ tìm từ chu kì của một con lắc, tính bằng phần trăm, theo biên độ từ 0 đến 30 độ. Nó được tính từ chu kì chính xác chứ không đo. Không có hiệu chính, sai số giảm từ 0 xuống $-3{,}39$ phần trăm, qua $-0{,}38$ phần trăm ở 10 độ. Với thừa số $(1 + \theta_0^2/16)^2$, sai số nằm trong khoảng 0,06 phần trăm quanh không, và bằng $-0{,}054$ phần trăm ở 30 độ.
 :::
 
-Phép thử này chỉ tìm ra một hiệu ứng nếu bạn thay đổi điều kiện của nó. Một con lắc luôn được bấm giờ ở 10 độ không cho thấy xu hướng nào, và sai số 0,38 phần trăm vẫn ẩn. Sự rơi tự do của Chương 8 cũng vậy. Mọi lần thả đều để điện thoại trên bàn, cao 1 m so với sàn, nên mọi thời gian đều dài hơn cùng 2,9 ms (@sec:cmb-free-fall-lab). Đặt điện thoại xuống sàn thì độ trễ của âm thanh thay đổi. @sec:sys-amplitude-lab làm cả hai việc.
+Phép thử này chỉ tìm ra một hiệu ứng nếu bạn thay đổi điều kiện của nó. Một con lắc luôn được bấm giờ ở 10 độ không cho thấy xu hướng nào, và sai số 0,38 phần trăm vẫn ẩn. Sự rơi tự do của Chương 8 cũng vậy. Mọi lần thả đều để điện thoại trên bàn, cao 1 m so với sàn, nên mọi thời gian đều dài hơn cùng 2,9 ms (@sec:cmb-free-fall-lab). Đặt điện thoại xuống sàn thì độ trễ của âm thanh thay đổi. Bài thực hành ở cuối chương này làm cả hai việc.
 
 ## Một phương pháp thứ hai
 
 Hai phương pháp dựa trên vật lí khác nhau có các sai số hệ thống khác nhau. Nếu cả hai khớp nhau trong phạm vi độ bất định, không phương pháp nào có sai số đủ lớn để lộ ra. Nếu chúng không khớp, ít nhất một trong hai có sai số, và phép kiểm tra tính tương thích của Chương 8 cho biết bạn có thể chắc chắn đến đâu. Phép kiểm tra đó đã tìm ra độ trễ của âm thanh: quả bóng rơi và con lắc cho $\zeta = -3{,}45$ (@sec:cmb-free-fall-lab).
 
-Sự khớp nhau là bằng chứng yếu hơn vẻ ngoài của nó. Hai phương pháp có thể chung một sai số, chẳng hạn một thước dây đọc cả hai chiều dài, hoặc một hằng số mà cả hai cùng dùng. Và một kết quả khớp với điều bạn chờ đợi ít bị kiểm tra lại hơn một kết quả không khớp. @sec:sys-blind quay lại mối nguy đó.
+Sự khớp nhau là bằng chứng yếu hơn vẻ ngoài của nó. Hai phương pháp có thể chung một sai số, chẳng hạn một thước dây đọc cả hai chiều dài, hoặc một hằng số mà cả hai cùng dùng. Và một kết quả khớp với điều bạn chờ đợi ít bị kiểm tra lại hơn một kết quả không khớp. Phân tích mù, ở phần sau của chương này, chống lại mối nguy đó.
 
 ## Một giá trị đã biết
 
