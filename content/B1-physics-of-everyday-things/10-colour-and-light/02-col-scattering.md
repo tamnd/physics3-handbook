@@ -42,7 +42,7 @@ $$ m = \sqrt{\left(\frac{R}{H}\cos z\right)^2 + \frac{2R}{H} + 1} - \frac{R}{H}\
 For $z = 0$ this is 1. For the Sun on the horizon, $z = \qty{90}{°}$, it is $\sqrt{2R/H + 1} = 39.9$. The light then crosses $\qty{319}{km}$ of the shell, against $\qty{8}{km}$ at noon. @fig:col-paths draws the two paths. Real air thins gradually with height, and tables computed for a real atmosphere give 38 on the horizon [@kasten1989], close to the model.
 
 ::: figure fig:col-paths {fig=b1-10-paths width=1}
-The path of sunlight through the air to an observer at noon and at sunset. The Earth is a circle of radius $\qty{6371}{km}$, and the air is a shell $\qty{8}{km}$ thick. The shell is drawn ten times thicker than to scale, so that it can be seen. The ray from the Sun overhead crosses the shell in $\qty{8}{km}$. The ray from the Sun on the horizon skims the ground and crosses $\qty{319}{km}$ of the shell, 39.9 times as far.
+The path of sunlight through the air to an observer at noon and at sunset. The Earth is a circle of radius $\const{R_E_mean}$, and the air is a shell $\qty{8}{km}$ thick. The shell is drawn ten times thicker than to scale, so that it can be seen. The ray from the Sun overhead crosses the shell in $\qty{8}{km}$. The ray from the Sun on the horizon skims the ground and crosses $\qty{319}{km}$ of the shell, 39.9 times as far.
 :::
 
 ::: example ex:col-sunset (The Sun on the horizon)

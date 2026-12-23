@@ -106,7 +106,7 @@ This is @eq:col-air-mass. For $z = 0$ the root is $\sqrt{(R/H + 1)^2} = R/H + 1$
 $$ m = \sqrt{a^2 + b} - a \approx \frac{b}{2a} = \frac{2R/H + 1}{2(R/H)\cos z} \approx \frac{1}{\cos z} , $$
 since $R/H \gg 1$. The condition $b \ll a^2$ is $2R/H \ll (R/H)^2\cos^2 z$, or $\cos^2 z \gg 2H/R$. With $2H/R = 0.0025$ this holds down to a Sun a few degrees above the horizon.
 
-(d) At $z = \qty{85}{°}$, $a = 796 \times 0.0872 = 69.4$ and $b = 1593$. So $m = \sqrt{4813 + 1593} - 69.4 = 80.0 - 69.4 = 10.66$. The flat rule gives $1/\cos 85^\circ = 11.47$, 8 percent too high. Here $\cos^2 z = 0.0076$, only three times $2H/R$, so the flat rule starts to fail.
+(d) At $z = \qty{85}{°}$, $a = 796.4 \times 0.08716 = 69.41$ and $b = 1593.8$. So $m = \sqrt{4817.6 + 1593.8} - 69.41 = 80.07 - 69.41 = 10.66$. The flat rule gives $1/\cos 85^\circ = 11.47$, 8 percent too high. Here $\cos^2 z = 0.0076$, only three times $2H/R$, so the flat rule starts to fail.
 :::
 
 ::: answer exr:col-low-sun

@@ -67,7 +67,7 @@ A glass fibre for the internet has a core of index 1.48 inside a thin coat of in
 :::
 
 ::: figure fig:col-exr-fibre {fig=b1-10-exr-fibre width=0.8}
-A glass fibre in section: a core of index 1.48 between two layers of a coat of index 1.46. A ray runs along the core in a zigzag, meeting the wall at a large angle from the normal and reflecting each time.
+A glass fibre in section: a core of index 1.48 between two layers of a coat of index 1.46. A ray runs along the core in a zigzag, meeting the wall at a large angle from the normal and reflecting each time. The zigzag is drawn far steeper than in the exercise.
 :::
 
 ::: exercise exr:col-diamond (Why a diamond sparkles) {level=1 kind=computation}

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/10-colour-and-light/solutions.md
-source_hash: "ce1dd5d6"
+source_hash: "db0534d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -83,7 +83,7 @@ $$ f_{400} = \frac{\const{c}}{\qty{400e-9}{m}} = \qty{7.49e14}{Hz} , \qquad f_{7
 
 (b) Ánh sáng tán xạ bằng ánh sáng Mặt Trời nhân với độ tán xạ, nên tỉ số là
 $$ \frac{1.54}{2.06} \times 1.60 = 1.20 . $$
-Không khí gửi xuống ánh sáng tím chỉ nhiều hơn ánh sáng lam 20 phần trăm, cho mỗi nanomét.
+Không khí gửi xuống ánh sáng tím chỉ nhiều hơn ánh sáng lam 20 phần trăm, cho mỗi nanômét.
 
 (c) Thứ nhất, Mặt Trời gửi ánh sáng tím ít hơn ánh sáng lam một phần tư, và điều đó lấy đi gần hết phần lợi từ tán xạ. Thứ hai, mắt kém nhạy hơn nhiều ở $\qty{400}{nm}$. Tế bào nón S đáp ứng ở đó bằng 0,057 đỉnh của nó, so với 0,955 ở $\qty{450}{nm}$, theo bộ dữ liệu `cone-fundamentals`. Dải tím cũng hẹp, và ánh sáng tán xạ kích thích cả ba loại tế bào nón. Vì vậy bầu trời trông màu lam nhạt.
 :::
@@ -110,7 +110,7 @@ $$ m = \frac{s}{H} = \sqrt{\left(\frac{R}{H}\cos z\right)^2 + \frac{2R}{H} + 1} 
 $$ m = \sqrt{a^2 + b} - a \approx \frac{b}{2a} = \frac{2R/H + 1}{2(R/H)\cos z} \approx \frac{1}{\cos z} , $$
 vì $R/H \gg 1$. Điều kiện $b \ll a^2$ là $2R/H \ll (R/H)^2\cos^2 z$, hay $\cos^2 z \gg 2H/R$. Với $2H/R = 0{,}0025$, điều kiện này đúng cho tới khi Mặt Trời chỉ còn cao vài độ trên đường chân trời.
 
-(d) Ở $z = \qty{85}{°}$, $a = 796 \times 0{,}0872 = 69{,}4$ và $b = 1593$. Vậy $m = \sqrt{4813 + 1593} - 69{,}4 = 80{,}0 - 69{,}4 = 10{,}66$. Quy tắc phẳng cho $1/\cos 85^\circ = 11{,}47$, cao quá 8 phần trăm. Ở đây $\cos^2 z = 0{,}0076$, chỉ gấp ba lần $2H/R$, nên quy tắc phẳng bắt đầu sai.
+(d) Ở $z = \qty{85}{°}$, $a = 796{,}4 \times 0{,}08716 = 69{,}41$ và $b = 1593{,}8$. Vậy $m = \sqrt{4817{,}6 + 1593{,}8} - 69{,}41 = 80{,}07 - 69{,}41 = 10{,}66$. Quy tắc phẳng cho $1/\cos 85^\circ = 11{,}47$, cao hơn 8 phần trăm. Ở đây $\cos^2 z = 0{,}0076$, chỉ gấp ba lần $2H/R$, nên quy tắc phẳng bắt đầu sai.
 :::
 
 ::: answer exr:col-low-sun

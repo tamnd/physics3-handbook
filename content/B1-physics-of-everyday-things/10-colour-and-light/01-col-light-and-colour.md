@@ -40,11 +40,11 @@ At the back of the eye, the retina holds two kinds of cells that catch light. Th
 The relative sensitivity of the three kinds of cone against the wavelength, from the data set `cone-fundamentals`. Each curve is scaled so that its peak is 1. The S curve peaks at $\qty{445}{nm}$, the M curve at $\qty{545}{nm}$ and the L curve at $\qty{570}{nm}$. The S curve falls to almost nothing above $\qty{550}{nm}$, while the L and M curves overlap over most of the visible band.
 :::
 
-A cone does not know the wavelength of the light it catches. It reports one number: how strongly it is excited. Light at $\qty{580}{nm}$ excites the L cones to 0.97 of their peak and the M cones to 0.65. Light at $\qty{540}{nm}$ gives 0.88 and 1.00. The brain compares the three reports and names a colour from them. So colour is a response of the eye and the brain to a mix of light. The light carries the wavelengths, and the eye makes the colour.
+A cone does not know the wavelength of the light it catches. It reports one number: how strongly it is excited. Light at $\qty{580}{nm}$ excites the L cones to 0.97 of their peak and the M cones to 0.65. Light at $\qty{540}{nm}$ gives 0.88 and 1.00. The brain compares the three reports and names a colour from them, and this is called **colour vision**. So colour is a response of the eye and the brain to a mix of light. The light carries the wavelengths, and the eye makes the colour.
 
 ## Two lights that look the same
 
-If the eye has only three numbers to go on, two different spectra that give the same three numbers must look the same. Such a pair is called a [metamer]{.idx}. @fig:col-metamer shows one. On the left is a pure yellow line at $\qty{580}{nm}$. On the right is a mix of a green line at $\qty{540}{nm}$ and a red line at $\qty{630}{nm}$, with no yellow light in it.
+If the eye has only three numbers to go on, two different spectra that give the same three numbers must look the same. Such a pair is called a **metamer**. @fig:col-metamer shows one. On the left is a pure yellow line at $\qty{580}{nm}$. On the right is a mix of a green line at $\qty{540}{nm}$ and a red line at $\qty{630}{nm}$, with no yellow light in it.
 
 ::: figure fig:col-metamer {fig=b1-10-metamer width=1}
 Two lights that look the same yellow. (a) A single line at $\qty{580}{nm}$ with a power of 1, and below it the responses of the L, M and S cones as bars. (b) A line at $\qty{540}{nm}$ with a power of 0.586 and a line at $\qty{630}{nm}$ with a power of 1.131, and below it their responses. The L bars are equal at 0.97, the M bars are equal at 0.65, and the S bars are both too small to see. The responses come from the data set `cone-fundamentals`.

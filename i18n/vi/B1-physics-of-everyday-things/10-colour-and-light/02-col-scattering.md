@@ -1,7 +1,7 @@
 ---
 title: Trời xanh và hoàng hôn đỏ
 source: content/B1-physics-of-everyday-things/10-colour-and-light/02-col-scattering.md
-source_hash: "8540ce01"
+source_hash: "7b6ea17c"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ $$ m = \sqrt{\left(\frac{R}{H}\cos z\right)^2 + \frac{2R}{H} + 1} - \frac{R}{H}\
 Với $z = 0$ biểu thức này bằng 1. Với Mặt Trời ở đường chân trời, $z = \qty{90}{°}$, nó bằng $\sqrt{2R/H + 1} = 39{,}9$. Khi đó ánh sáng đi qua $\qty{319}{km}$ của lớp vỏ, so với $\qty{8}{km}$ lúc trưa. @fig:col-paths vẽ hai quãng đường ấy. Không khí thật loãng dần theo độ cao, và các bảng tính cho một khí quyển thật cho 38 ở đường chân trời [@kasten1989], gần với mô hình.
 
 ::: figure fig:col-paths {fig=b1-10-paths width=1}
-Quãng đường của ánh sáng Mặt Trời qua không khí tới một người quan sát lúc trưa và lúc hoàng hôn. Trái Đất là một đường tròn bán kính $\qty{6371}{km}$, và không khí là một lớp vỏ dày $\qty{8}{km}$. Lớp vỏ được vẽ dày gấp mười lần so với tỉ lệ thật, để có thể nhìn thấy. Tia từ Mặt Trời ở thiên đỉnh đi qua lớp vỏ trong $\qty{8}{km}$. Tia từ Mặt Trời ở đường chân trời lướt sát mặt đất và đi qua $\qty{319}{km}$ của lớp vỏ, xa gấp 39,9 lần.
+Quãng đường của ánh sáng Mặt Trời qua không khí tới một người quan sát lúc trưa và lúc hoàng hôn. Trái Đất là một đường tròn bán kính $\const{R_E_mean}$, và không khí là một lớp vỏ dày $\qty{8}{km}$. Lớp vỏ được vẽ dày gấp mười lần so với tỉ lệ thật, để có thể nhìn thấy. Tia từ Mặt Trời ở thiên đỉnh đi qua lớp vỏ trong $\qty{8}{km}$. Tia từ Mặt Trời ở đường chân trời lướt sát mặt đất và đi qua $\qty{319}{km}$ của lớp vỏ, xa gấp 39,9 lần.
 :::
 
 ::: example ex:col-sunset (Mặt Trời ở đường chân trời)

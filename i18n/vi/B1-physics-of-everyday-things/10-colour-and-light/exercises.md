@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/10-colour-and-light/exercises.md
-source_hash: "f44ab67e"
+source_hash: "c1bbdc3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -71,7 +71,7 @@ Một sợi thủy tinh dùng cho Internet có lõi chiết suất 1,48 bên tro
 :::
 
 ::: figure fig:col-exr-fibre {fig=b1-10-exr-fibre width=0.8}
-Mặt cắt dọc của một sợi thủy tinh: lõi chiết suất 1,48 nằm giữa hai lớp của lớp vỏ chiết suất 1,46. Một tia chạy dọc lõi theo đường gấp khúc, mỗi lần gặp thành ở góc lớn so với pháp tuyến và bị phản xạ.
+Mặt cắt dọc của một sợi thủy tinh: lõi chiết suất 1,48 nằm giữa hai lớp của lớp vỏ chiết suất 1,46. Một tia chạy dọc lõi theo đường gấp khúc, mỗi lần gặp thành ở góc lớn so với pháp tuyến và bị phản xạ. Đường gấp khúc được vẽ dốc hơn nhiều so với trong bài tập.
 :::
 
 ::: exercise exr:col-diamond (Vì sao kim cương lấp lánh) {level=1 kind=computation}

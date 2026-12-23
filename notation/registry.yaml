@@ -7334,6 +7334,10 @@ symbols:
     macro: '\delta_\mathrm{m}'
     meaning: 'the angle of minimum deviation of a prism'
     volume: E3
+    local:
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the least angle by which a prism turns a ray
   # E3 Optics, chapter 2
   - latex: '\theta_\mathrm{c}'
     macro: '\theta_\mathrm{c}'
@@ -7345,6 +7349,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the contact angle
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the critical angle
   - latex: 'T_2'
     macro: 'T_2'
     meaning: the temperature of the upper face of a wall
