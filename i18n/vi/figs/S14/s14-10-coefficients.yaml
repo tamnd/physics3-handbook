@@ -1,0 +1,12 @@
+# The labels of figs/S14/s14-10-coefficients.py in Vietnamese.
+'coefficient of friction': 'hệ số ma sát'
+'rubber on dry concrete': 'cao su trên bê tông khô'
+'shoes on wood': 'giày trên gỗ'
+'steel on steel, dry': 'thép trên thép, khô'
+'wood on wood': 'gỗ trên gỗ'
+'shoes on ice': 'giày trên băng'
+'steel on ice': 'thép trên băng'
+'Teflon on steel': 'Teflon trên thép'
+'static': 'nghỉ'
+'kinetic': 'trượt'
+'A bar chart of the coefficient of friction, from 0 to 1, for seven pairs of surfaces, one below the other: rubber on dry concrete, shoes on wood, steel on steel dry, wood on wood, shoes on ice, steel on ice, and Teflon on steel. Each pair has a dark bar for static friction and a light bar under it for kinetic friction. The bars are long for rubber on dry concrete and shoes on wood, and short for the pairs with ice and for Teflon on steel.': 'Biểu đồ cột của hệ số ma sát, từ 0 đến 1, cho bảy cặp bề mặt, cặp này dưới cặp kia: cao su trên bê tông khô, giày trên gỗ, thép trên thép khô, gỗ trên gỗ, giày trên băng, thép trên băng, và Teflon trên thép. Mỗi cặp có một cột đậm cho ma sát nghỉ và một cột nhạt bên dưới cho ma sát trượt. Các cột dài với cao su trên bê tông khô và giày trên gỗ, và ngắn với các cặp có băng và với Teflon trên thép.'

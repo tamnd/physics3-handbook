@@ -1,0 +1,5 @@
+# The labels of figs/S14/s14-10-friction-graph.py in Vietnamese.
+'$\text{push}\;(\mathrm{N})$': '$\text{lực đẩy}\;(\mathrm{N})$'
+'box at rest': 'hộp đứng yên'
+'box slides': 'hộp trượt'
+'A graph of the friction F f against the push, both in newtons, from 0 to 80 newtons across. A straight line rises from zero, with the friction equal to the push, up to a dot at the limit, marked mu s F N. A dashed line drops from the dot to a lower level, marked mu k F N, and the graph stays flat at this level to the right. A dotted line up from the dot splits the graph into two parts, marked box at rest on the left and box slides on the right.': 'Đồ thị lực ma sát F f theo lực đẩy, cả hai tính bằng niutơn, trục ngang từ 0 đến 80 niutơn. Một đường thẳng đi lên từ gốc, với lực ma sát bằng lực đẩy, đến một chấm ở giới hạn, ghi muy s F N. Một đường nét đứt đi xuống từ chấm đến một mức thấp hơn, ghi muy k F N, và đồ thị nằm ngang ở mức này về bên phải. Một đường chấm chấm đi lên từ chấm chia đồ thị làm hai phần, ghi hộp đứng yên ở bên trái và hộp trượt ở bên phải.'
