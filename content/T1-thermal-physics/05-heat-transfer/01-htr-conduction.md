@@ -66,7 +66,7 @@ $$ R = \frac{T_1 - T_2}{\Phi} . $$ {#eq:htr-resistance}
 Its unit is \unit{K/W}. By @eq:htr-fourier, a slab has $R = d/(kA)$.
 :::
 
-A thick layer of a poor conductor has a large resistance, and a large area makes it small. Builders quote the resistance for one square metre, $RA = d/k$ in \unit{m^2.K/W}, and divide by the area later. The international standard for walls and windows gives values for the air too [@iso1996]. The layer at a face of a wall counts as \qty{0.13}{m^2.K/W} indoors, where the air is still. Outdoors, where the wind thins it, it counts as \qty{0.04}{m^2.K/W}. Heat crosses these layers through the air and by radiation at once, and the values include both.
+A thick layer of a poor conductor has a large resistance, and a large area makes it small. Builders quote the resistance for one square metre, $RA = d/k$ in \unit{m^2 K/W}, and divide by the area later. The international standard for walls and windows gives values for the air too [@iso1996]. The layer at a face of a wall counts as \qty{0.13}{m^2 K/W} indoors, where the air is still. Outdoors, where the wind thins it, it counts as \qty{0.04}{m^2 K/W}. Heat crosses these layers through the air and by radiation at once, and the values include both.
 
 ::: derivation der:htr-series (Resistances in series add)
 Put several layers one behind another, with resistances $R_1, R_2, R_3, \dots$ In the steady state no layer stores heat, so the same $\Phi$ crosses each one. By @eq:htr-resistance the differences across the layers are $\Phi R_1$, $\Phi R_2$, $\Phi R_3$ and so on. Together they make up the whole difference from the warm side to the cold side:
@@ -77,7 +77,7 @@ Each layer takes a share of the difference in proportion to its own resistance.
 :::
 
 ::: example ex:htr-window (A window with one pane and with two)
-A window of \qty{2.0}{m^2} parts a room at \qty{20}{°C} from a night at \qty{0}{°C}. Find the heat flow rate and the temperature of the inner face of the glass, (a) with one pane of \qty{4.0}{mm} and (b) with two such panes and \qty{15}{mm} of air between them. The standard gives this air gap \qty{0.17}{m^2.K/W}.
+A window of \qty{2.0}{m^2} parts a room at \qty{20}{°C} from a night at \qty{0}{°C}. Find the heat flow rate and the temperature of the inner face of the glass, (a) with one pane of \qty{4.0}{mm} and (b) with two such panes and \qty{15}{mm} of air between them. The standard gives this air gap \qty{0.17}{m^2 K/W}.
 
 *Solve.* (a) Divide the values for one square metre by \qty{2.0}{m^2}. The air indoors has \qty{0.0650}{K/W} and the air outdoors \qty{0.0200}{K/W}. The glass has only
 $$ R = \frac{\qty{0.0040}{m}}{\qty{1.4}{W/(m.K)} \times \qty{2.0}{m^2}} = \qty{0.00143}{K/W} . $$
@@ -96,7 +96,7 @@ The indoor air takes $\qty{231}{W} \times \qty{0.0650}{K/W} = \qty{15.0}{K}$ of 
 The temperature from the room to the night, (a) through a single pane and (b) through a double pane. The layers of air at the faces are drawn with the thickness that still air of their resistance would have if it only conducted.
 :::
 
-You might expect a wider gap to do better still. Up to about \qty{15}{mm} it does. In a wider gap the air begins to circulate, up along the warm pane and down along the cold one, and carries heat across. Still air \qty{15}{mm} thick would count as $0.015/0.0263 = \qty{0.57}{m^2.K/W}$, over three times the value of the standard. Most of the rest of the heat crosses as radiation, from pane to pane. So the makers of windows coat one pane with a thin film of metal that hardly radiates.
+You might expect a wider gap to do better still. Up to about \qty{15}{mm} it does. In a wider gap the air begins to circulate, up along the warm pane and down along the cold one, and carries heat across. Still air \qty{15}{mm} thick would count as $0.015/0.0263 = \qty{0.57}{m^2 K/W}$, over three times the value of the standard. Most of the rest of the heat crosses as radiation, from pane to pane. So the makers of windows coat one pane with a thin film of metal that hardly radiates.
 
 ## Heat takes every way out
 
@@ -122,7 +122,7 @@ to the wall. Its total rises to \qty{0.3884}{K/W}, and its loss falls to $20/0.3
 The temperature from the room to the night through the wall of @ex:htr-room-wall, (a) bare and (b) with glass wool on the outside. The layers of air at the faces are drawn thicker than they are. In the moving figure you choose the thickness of the brick and of the glass wool, and the temperature outdoors.
 :::
 
-The same sums give the colours of @fig:htr-opening. The outer face of the wall is warmer than the night by the flux density times \qty{0.04}{m^2.K/W}. That is \qty{1.7}{K} for the bare brick, \qty{0.3}{K} for the insulated wall, \qty{4.6}{K} for the single pane and \qty{2.3}{K} for the double one. In summer the arrows turn round. An air-conditioned room at \qty{26}{°C} under a roof at \qty{50}{°C} gains heat through the same layers, and the same glass wool keeps it out.
+The same sums give the colours of @fig:htr-opening. The outer face of the wall is warmer than the night by the flux density times \qty{0.04}{m^2 K/W}. That is \qty{1.7}{K} for the bare brick, \qty{0.3}{K} for the insulated wall, \qty{4.6}{K} for the single pane and \qty{2.3}{K} for the double one. In summer the arrows turn round. An air-conditioned room at \qty{26}{°C} under a roof at \qty{50}{°C} gains heat through the same layers, and the same glass wool keeps it out.
 
 ::: check chk:htr-conduction
 1. The heat flow through a board is \qty{12}{W}. What does it become if the board is twice as thick, and what if instead it has twice the area?

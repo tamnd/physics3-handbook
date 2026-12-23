@@ -23,7 +23,7 @@ title: Solutions
 ::: answer chk:htr-contact
 1. Both have the same $b$, so the contact is halfway, at \qty{50}{°C}.
 2. The tile has a much larger effusivity than the rug, which is full of air. So it pulls the skin closer to \qty{20}{°C}. A thermometer reads \qty{20}{°C} on both.
-3. $b = \sqrt{1.4 \times 2300 \times 880} = \qty{1680}{J/(m^2.K.s^{0.5})}$. Then $T_\mathrm{c} = (1180 \times 33 + 1680 \times 20)/(1180 + 1680) = \qty{25.4}{°C}$.
+3. $b = \sqrt{1.4 \times 2300 \times 880} = \qty{1680}{J/(m^2 K s^{1/2})}$. Then $T_\mathrm{c} = (1180 \times 33 + 1680 \times 20)/(1180 + 1680) = \qty{25.4}{°C}$.
 4. The time grows as the square of the depth, so it takes $9t$.
 5. At the temperature of the skin, about \qty{33}{°C}. Then no heat flows into either.
 :::
@@ -59,7 +59,7 @@ About \qty{-5}{°C}. The wall does not melt.
 :::
 
 ::: solution exr:htr-igloo
-For one square metre the resistances are \qty{0.13}{m^2.K/W} inside, $0.30/0.19 = \qty{1.58}{m^2.K/W}$ in the snow and \qty{0.04}{m^2.K/W} outside, together \qty{1.75}{m^2.K/W}. For \qty{14}{m^2} that is $1.75/14 = \qty{0.125}{K/W}$. In the steady state the \qty{200}{W} of the two people crosses the wall, so the inside is $200 \times 0.125 = \qty{25}{K}$ warmer than the outside, at about \qty{-5}{°C}. The inner face of the snow is about \qty{2}{K} colder still, well below the melting point. With a lamp or a stove the inner face would melt.
+For one square metre the resistances are \qty{0.13}{m^2 K/W} inside, $0.30/0.19 = \qty{1.58}{m^2 K/W}$ in the snow and \qty{0.04}{m^2 K/W} outside, together \qty{1.75}{m^2 K/W}. For \qty{14}{m^2} that is $1.75/14 = \qty{0.125}{K/W}$. In the steady state the \qty{200}{W} of the two people crosses the wall, so the inside is $200 \times 0.125 = \qty{25}{K}$ warmer than the outside, at about \qty{-5}{°C}. The inner face of the snow is about \qty{2}{K} colder still, well below the melting point. With a lamp or a stove the inner face would melt.
 :::
 
 ::: answer exr:htr-bridge
@@ -75,7 +75,7 @@ For one square metre the resistances are \qty{0.13}{m^2.K/W} inside, $0.30/0.19 
 :::
 
 ::: solution exr:htr-wind-window
-(a) The resistance of the outer layer falls from \qty{0.040}{m^2.K/W} to $1/60 = \qty{0.0167}{m^2.K/W}$. For the single pane the sum falls from \qty{0.1729}{m^2.K/W} to \qty{0.1495}{m^2.K/W}, so the loss grows by the factor $0.1729/0.1495 = 1.16$. For the double pane it falls from \qty{0.3457}{m^2.K/W} to \qty{0.3224}{m^2.K/W}, a factor of 1.07. (b) The brick, the wool and the two layers of air make \qty{3.107}{m^2.K/W}, and the sum falls to \qty{3.084}{m^2.K/W}. The loss grows by \qty{0.8}{\%}. The outer layer is a tiny part of the whole. (c) The wind presses cold air in through the gaps round windows and doors, and warm air leaves on the other side of the house. That loss does not go through the walls at all, so strips of foam in the gaps help more than thicker glass.
+(a) The resistance of the outer layer falls from \qty{0.040}{m^2 K/W} to $1/60 = \qty{0.0167}{m^2 K/W}$. For the single pane the sum falls from \qty{0.1729}{m^2 K/W} to \qty{0.1495}{m^2 K/W}, so the loss grows by the factor $0.1729/0.1495 = 1.16$. For the double pane it falls from \qty{0.3457}{m^2 K/W} to \qty{0.3224}{m^2 K/W}, a factor of 1.07. (b) The brick, the wool and the two layers of air make \qty{3.107}{m^2 K/W}, and the sum falls to \qty{3.084}{m^2 K/W}. The loss grows by \qty{0.8}{\%}. The outer layer is a tiny part of the whole. (c) The wind presses cold air in through the gaps round windows and doors, and warm air leaves on the other side of the house. That loss does not go through the walls at all, so strips of foam in the gaps help more than thicker glass.
 :::
 
 ::: answer exr:htr-floors
@@ -137,9 +137,9 @@ The ball has nearly one temperature, and the law holds. (d) In the oil the ratio
 :::
 
 ::: answer exr:htr-can
-(a) About 60 minutes and 20 minutes. (b) About 87 and 29 minutes. (c) About 9 and \qty{26}{W/(m^2.K)}. (d) About 3 hours and 1 hour.
+(a) About 60 minutes and 20 minutes. (b) About 87 and 29 minutes. (c) About 9 and \qty{26}{W/(m^2 K)}. (d) About 3 hours and 1 hour.
 :::
 
 ::: solution exr:htr-can
-(a) The excess starts at \qty{40}{K}, so half of it is left at \qty{40}{°C}. The curves pass \qty{40}{°C} after about 60 minutes in still air and about 20 minutes in front of the fan. (b) The excess halves in $\tau\ln 2$, so $\tau = 60/0.693 = 87$ minutes and $\tau = 20/0.693 = 29$ minutes. (c) $C = 0.33 \times 4186 = \qty{1380}{J/K}$. By @eq:htr-tau, $h = C/(A\tau)$. That gives $1380/(0.030 \times 87 \times 60) = \qty{8.8}{W/(m^2.K)}$ for still air and $1380/(0.030 \times 29 \times 60) = \qty{26}{W/(m^2.K)}$ for the fan. (d) At \qty{25}{°C} an excess of \qty{5}{K} is left, an eighth of \qty{40}{K}. That takes three halvings: 180 minutes, and 60 minutes.
+(a) The excess starts at \qty{40}{K}, so half of it is left at \qty{40}{°C}. The curves pass \qty{40}{°C} after about 60 minutes in still air and about 20 minutes in front of the fan. (b) The excess halves in $\tau\ln 2$, so $\tau = 60/0.693 = 87$ minutes and $\tau = 20/0.693 = 29$ minutes. (c) $C = 0.33 \times 4186 = \qty{1380}{J/K}$. By @eq:htr-tau, $h = C/(A\tau)$. That gives $1380/(0.030 \times 87 \times 60) = \qty{8.8}{W/(m^2 K)}$ for still air and $1380/(0.030 \times 29 \times 60) = \qty{26}{W/(m^2 K)}$ for the fan. (d) At \qty{25}{°C} an excess of \qty{5}{K} is left, an eighth of \qty{40}{K}. That takes three halvings: 180 minutes, and 60 minutes.
 :::

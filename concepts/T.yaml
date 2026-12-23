@@ -297,12 +297,12 @@
 - id: thermal-radiation
   term:
     en: thermal radiation
-  home: T1/05-heat-transfer
+  home: T1/05-heat-transfer/04-htr-radiation
   prerequisites: [heat, temperature]
 - id: heat-equation
   term:
     en: heat equation
-  home: T1/05-heat-transfer
+  home: T1/05-heat-transfer/05-htr-heat-equation
   prerequisites: [fouriers-law, heat-capacity]
 # Chapter 6, 06-engines
 - id: heat-reservoir

@@ -1,7 +1,7 @@
 ---
 title: Dẫn nhiệt
 source: content/T1-thermal-physics/05-heat-transfer/01-htr-conduction.md
-source_hash: "211b3519"
+source_hash: "c50fa4f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ $$ R = \frac{T_1 - T_2}{\Phi} . $$ {#eq:htr-resistance}
 Đơn vị của nó là \unit{K/W}. Theo @eq:htr-fourier, một tấm phẳng có $R = d/(kA)$.
 :::
 
-Lớp dày bằng vật liệu dẫn nhiệt kém có nhiệt trở lớn, còn diện tích lớn làm nhiệt trở nhỏ đi. Người làm nhà cho nhiệt trở của một mét vuông, $RA = d/k$ tính bằng \unit{m^2.K/W}, rồi mới chia cho diện tích. Tiêu chuẩn quốc tế về tường và cửa sổ cho cả giá trị của không khí [@iso1996]. Lớp không khí ở mặt tường được tính là \qty{0.13}{m^2.K/W} trong nhà, nơi không khí lặng. Ngoài trời, gió làm lớp này mỏng đi, nên nó được tính là \qty{0.04}{m^2.K/W}. Nhiệt vượt qua các lớp này cùng lúc qua không khí và bằng bức xạ, và các giá trị trên gồm cả hai.
+Lớp dày bằng vật liệu dẫn nhiệt kém có nhiệt trở lớn, còn diện tích lớn làm nhiệt trở nhỏ đi. Người làm nhà cho nhiệt trở của một mét vuông, $RA = d/k$ tính bằng \unit{m^2 K/W}, rồi mới chia cho diện tích. Tiêu chuẩn quốc tế về tường và cửa sổ cho cả giá trị của không khí [@iso1996]. Lớp không khí ở mặt tường được tính là \qty{0.13}{m^2 K/W} trong nhà, nơi không khí lặng. Ngoài trời, gió làm lớp này mỏng đi, nên nó được tính là \qty{0.04}{m^2 K/W}. Nhiệt vượt qua các lớp này cùng lúc qua không khí và bằng bức xạ, và các giá trị trên gồm cả hai.
 
 ::: derivation der:htr-series (Nhiệt trở nối tiếp thì cộng lại)
 Đặt nhiều lớp nối tiếp nhau, có nhiệt trở $R_1, R_2, R_3, \dots$ Ở trạng thái dừng không lớp nào tích thêm nhiệt, nên cùng một $\Phi$ đi qua mọi lớp. Theo @eq:htr-resistance, hiệu nhiệt độ ở các lớp là $\Phi R_1$, $\Phi R_2$, $\Phi R_3$, v.v. Cộng lại, chúng thành toàn bộ hiệu nhiệt độ từ phía ấm sang phía lạnh:
@@ -81,7 +81,7 @@ Mỗi lớp chiếm một phần của hiệu nhiệt độ, tỉ lệ với nhi
 :::
 
 ::: example ex:htr-window (Cửa sổ một lớp kính và hai lớp kính)
-Một cửa sổ \qty{2.0}{m^2} ngăn căn phòng ở \qty{20}{°C} với trời đêm ở \qty{0}{°C}. Tìm dòng nhiệt và nhiệt độ mặt trong của kính, (a) với một lớp kính \qty{4.0}{mm} và (b) với hai lớp kính như thế, cách nhau \qty{15}{mm} không khí. Tiêu chuẩn tính khe không khí này là \qty{0.17}{m^2.K/W}.
+Một cửa sổ \qty{2.0}{m^2} ngăn căn phòng ở \qty{20}{°C} với trời đêm ở \qty{0}{°C}. Tìm dòng nhiệt và nhiệt độ mặt trong của kính, (a) với một lớp kính \qty{4.0}{mm} và (b) với hai lớp kính như thế, cách nhau \qty{15}{mm} không khí. Tiêu chuẩn tính khe không khí này là \qty{0.17}{m^2 K/W}.
 
 *Giải.* (a) Chia các giá trị của một mét vuông cho \qty{2.0}{m^2}. Lớp không khí trong nhà có \qty{0.0650}{K/W} và lớp ngoài trời có \qty{0.0200}{K/W}. Kính chỉ có
 $$ R = \frac{\qty{0.0040}{m}}{\qty{1.4}{W/(m.K)} \times \qty{2.0}{m^2}} = \qty{0.00143}{K/W} . $$
@@ -100,7 +100,7 @@ Lớp không khí trong nhà chiếm $\qty{231}{W} \times \qty{0.0650}{K/W} = \q
 Nhiệt độ từ trong phòng ra trời đêm, (a) qua một lớp kính và (b) qua hai lớp kính. Lớp không khí ở mỗi mặt được vẽ với bề dày mà không khí đứng yên phải có để cho cùng nhiệt trở nếu nó chỉ dẫn nhiệt.
 :::
 
-Bạn có thể nghĩ rằng khe rộng hơn thì còn tốt hơn. Cho tới khoảng \qty{15}{mm} thì đúng thế. Trong khe rộng hơn, không khí bắt đầu chạy vòng, lên dọc theo tấm kính ấm và xuống dọc theo tấm kính lạnh, và mang nhiệt sang. Không khí đứng yên dày \qty{15}{mm} sẽ được tính là $0{,}015/0{,}0263 = \qty{0.57}{m^2.K/W}$, hơn ba lần giá trị của tiêu chuẩn. Phần lớn lượng nhiệt còn lại vượt qua khe bằng bức xạ, từ tấm kính này sang tấm kính kia. Vì vậy người làm cửa sổ phủ lên một tấm kính một màng kim loại mỏng hầu như không bức xạ.
+Bạn có thể nghĩ rằng khe rộng hơn thì còn tốt hơn. Cho tới khoảng \qty{15}{mm} thì đúng thế. Trong khe rộng hơn, không khí bắt đầu chạy vòng, lên dọc theo tấm kính ấm và xuống dọc theo tấm kính lạnh, và mang nhiệt sang. Không khí đứng yên dày \qty{15}{mm} sẽ được tính là $0{,}015/0{,}0263 = \qty{0.57}{m^2 K/W}$, hơn ba lần giá trị của tiêu chuẩn. Phần lớn lượng nhiệt còn lại vượt qua khe bằng bức xạ, từ tấm kính này sang tấm kính kia. Vì vậy người làm cửa sổ phủ lên một tấm kính một màng kim loại mỏng hầu như không bức xạ.
 
 ## Nhiệt đi mọi lối ra
 
@@ -126,7 +126,7 @@ vào tường. Tổng nhiệt trở của tường tăng lên \qty{0.3884}{K/W},
 Nhiệt độ từ trong phòng ra trời đêm qua bức tường của @ex:htr-room-wall, (a) để trần và (b) có bông thủy tinh ở phía ngoài. Lớp không khí ở mỗi mặt được vẽ dày hơn thật. Trong hình động bạn chọn bề dày của gạch, của bông thủy tinh và nhiệt độ ngoài trời.
 :::
 
-Cũng các phép tính ấy cho ra màu của @fig:htr-opening. Mặt ngoài của tường ấm hơn trời đêm một lượng bằng mật độ dòng nhiệt nhân với \qty{0.04}{m^2.K/W}. Lượng đó là \qty{1.7}{K} với tường gạch trần, \qty{0.3}{K} với tường có bông thủy tinh, \qty{4.6}{K} với kính một lớp và \qty{2.3}{K} với kính hai lớp. Vào mùa hè, các mũi tên quay ngược lại. Căn phòng có máy lạnh ở \qty{26}{°C} dưới mái nhà \qty{50}{°C} nhận nhiệt qua chính những lớp ấy, và cũng lớp bông thủy tinh ấy ngăn nhiệt lại.
+Cũng các phép tính ấy cho ra màu của @fig:htr-opening. Mặt ngoài của tường ấm hơn trời đêm một lượng bằng mật độ dòng nhiệt nhân với \qty{0.04}{m^2 K/W}. Lượng đó là \qty{1.7}{K} với tường gạch trần, \qty{0.3}{K} với tường có bông thủy tinh, \qty{4.6}{K} với kính một lớp và \qty{2.3}{K} với kính hai lớp. Vào mùa hè, các mũi tên quay ngược lại. Căn phòng có máy lạnh ở \qty{26}{°C} dưới mái nhà \qty{50}{°C} nhận nhiệt qua chính những lớp ấy, và cũng lớp bông thủy tinh ấy ngăn nhiệt lại.
 
 ::: check chk:htr-conduction
 1. Dòng nhiệt qua một tấm ván là \qty{12}{W}. Nó thành bao nhiêu nếu ván dày gấp đôi, và nếu ván có diện tích gấp đôi?

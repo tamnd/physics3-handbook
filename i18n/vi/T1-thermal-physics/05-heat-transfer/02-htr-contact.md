@@ -1,7 +1,7 @@
 ---
 title: Vì sao kim loại cho cảm giác lạnh
 source: content/T1-thermal-physics/05-heat-transfer/02-htr-contact.md
-source_hash: "1dbd6c47"
+source_hash: "97b6d7b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Thời gian đã biến mất. Vậy $T_\mathrm{c}$ đạt được ngay lập t
 ::: example ex:htr-spoons (Ngón tay chạm thép và chạm gỗ sồi)
 Ngón tay ở \qty{33}{°C} chạm vào thép không gỉ ở \qty{20}{°C}, rồi vào gỗ sồi ở \qty{20}{°C}. Tìm nhiệt độ tiếp xúc trong mỗi trường hợp. Các giá trị cho trong bảng; giá trị của da lấy từ một nghiên cứu về việc làm nóng mô [@carluccio2013], còn lại lấy từ Bergman và các đồng tác giả [@bergman2011].
 
-| Vật liệu | $k$ theo \unit{W/(m.K)} | $\rho$ theo \unit{kg/m^3} | $c$ theo \unit{J/(kg.K)} | $b$ theo \unit{J/(m^2.K.s^{0.5})} |
+| Vật liệu | $k$ theo \unit{W/(m.K)} | $\rho$ theo \unit{kg/m^3} | $c$ theo \unit{J/(kg.K)} | $b$ theo \unit{J/(m^2 K s^{1/2})} |
 | --- | --- | --- | --- | --- |
 | da | 0,37 | 1109 | 3391 | 1180 |
 | thép không gỉ | 14,9 | 7900 | 477 | 7490 |
