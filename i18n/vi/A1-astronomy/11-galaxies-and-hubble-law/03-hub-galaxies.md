@@ -1,7 +1,7 @@
 ---
 title: Vườn bách thú thiên hà
 source: content/A1-astronomy/11-galaxies-and-hubble-law/03-hub-galaxies.md
-source_hash: "00000000"
+source_hash: "d2927eba"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

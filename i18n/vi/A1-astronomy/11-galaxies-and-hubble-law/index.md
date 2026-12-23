@@ -1,7 +1,7 @@
 ---
 title: Thiên hà và định luật Hubble
 source: content/A1-astronomy/11-galaxies-and-hubble-law/index.md
-source_hash: "00000000"
+source_hash: "72be347f"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/11-galaxies-and-hubble-law/exercises.md
-source_hash: "00000000"
+source_hash: "e7d12411"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

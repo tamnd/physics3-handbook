@@ -1,7 +1,7 @@
 ---
 title: Những vũ trụ đảo
 source: content/A1-astronomy/11-galaxies-and-hubble-law/01-hub-nebulae.md
-source_hash: "00000000"
+source_hash: "8f35e17d"
 translator: agent:m1ch12
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Định luật Leavitt
 source: content/A1-astronomy/11-galaxies-and-hubble-law/02-hub-cepheids.md
-source_hash: "00000000"
+source_hash: "24d31766"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
