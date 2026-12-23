@@ -47,7 +47,7 @@ In a closed pot the reaction gives out the heat $-\Delta H$, and no electrical w
 For zinc and manganese dioxide this is \qty{2.9}{kJ} for each mole, and it goes *in*. An ideal alkaline cell gives slightly more work than the heat of its reaction, and the room adds the rest. This is the case that puzzled the chemists before Helmholtz. Most reactions go the other way, like the two on the right in @fig:fre-budget. Their entropy falls, so a part of $-\Delta H$ must leave as heat.
 
 ::: figure fig:fre-budget {fig=t1-10-budget width=1}
-What three reactions can give, for one mole at \qty{298.15}{K}. The left bar of each pair is the heat in a closed pot, $-\Delta H$. The right bar is the most electrical work, $-\Delta G$. The number between the bars is the heat that goes to the room in the ideal cell, or comes from it.
+What three reactions can give, for one mole at \qty{298.15}{K}. The left bar of each pair is the heat in a closed pot, $-\Delta H$. The right bar is the most electrical work, $-\Delta G$. The number above each pair is the heat that the ideal cell takes in from the room. A minus sign means that the heat goes out.
 :::
 
 The cell in your torch does not get cool, though. It gets a little warm. A real current has to push its way through the pastes and the wet sheet, and this makes entropy. The lamp then gets less than $-\Delta G$, and the lost work heats the cell from inside. We measure it in the next section.

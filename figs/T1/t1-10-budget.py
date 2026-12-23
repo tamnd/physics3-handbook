@@ -17,9 +17,9 @@ ALT = ("Three pairs of bars, from 0 to 300 kilojoules. For zinc and manganese di
 
 @figure("t1-10-budget", size=(FULL, 2.9), alt=ALT)
 def budget(c):
-    f = ph.Frame(c, (0, 3), (0, 330), box=(0, 0, 4.6, 2.2))
-    f.axes("", "", "", "", xticks=[], yticks=[0, 100, 200, 300], grid=True, over=0.05)
-    c.text(f(0, 330) + (0, 0.05), "energy (kJ)", pos="right", gap=4)
+    f = ph.Frame(c, (0, 3), (0, 350), box=(0, 0, 4.6, 2.2))
+    f.axes("", "", "", "", xticks=[], yticks=[0, 100, 200, 300], grid=False, over=0.05)
+    c.text(f(0, 350) + (0, 0.05), "energy (kJ)", pos="right", gap=4)
     for k, (name, (h, s), print_h, print_g, print_q) in enumerate((
             ("zinc, manganese dioxide", ZINC_MN, "269.5", "272.4", "+2.9"),
             ("zinc, copper ions", ZINC_CU, "218.3", "212.2", "-6.1"),
@@ -32,5 +32,5 @@ def budget(c):
             c.label(((x0 + x1) / 2, y1), words, pos="above", gap=2, size="footnotesize")
         c.text(f(k + 0.32, 40), "heat", pos="center", size="footnotesize")
         c.text(f(k + 0.68, 40), "work", pos="center", size="footnotesize")
-        c.label(f(k + 0.5, 130), print_q, pos="center", size="footnotesize", color="accent")
+        c.label(f(k + 0.5, 334), print_q, pos="center", size="footnotesize", color="accent")
         c.text(f(k + 0.5, 0), name, pos="below", gap=5, size="footnotesize")

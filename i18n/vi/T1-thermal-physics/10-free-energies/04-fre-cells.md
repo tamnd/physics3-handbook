@@ -1,7 +1,7 @@
 ---
 title: "Pin và phản ứng"
 source: content/T1-thermal-physics/10-free-energies/04-fre-cells.md
-source_hash: "5aeb7e85"
+source_hash: "675eae4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,7 @@ Trong cốc đậy kín, phản ứng toả nhiệt $-\Delta H$ và không sinh 
 Với kẽm và mangan đioxit, đó là \qty{2.9}{kJ} cho mỗi mol, và nó đi *vào*. Một viên pin kiềm lí tưởng cho công nhỉnh hơn nhiệt của phản ứng một chút, phần thêm là do căn phòng góp. Đây chính là chuyện làm các nhà hoá học trước thời Helmholtz bối rối. Phần lớn phản ứng đi theo chiều ngược lại, như hai phản ứng bên phải ở @fig:fre-budget. Entropy của chúng giảm, nên một phần của $-\Delta H$ phải ra đi dưới dạng nhiệt.
 
 ::: figure fig:fre-budget {fig=t1-10-budget width=1}
-Ba phản ứng có thể cho những gì, tính cho một mol ở \qty{298.15}{K}. Cột trái của mỗi cặp là nhiệt lượng toả ra trong cốc kín, $-\Delta H$. Cột phải là công điện lớn nhất, $-\Delta G$. Con số giữa hai cột là nhiệt lượng mà viên pin lí tưởng nhả ra phòng hoặc nhận từ phòng.
+Ba phản ứng có thể cho những gì, tính cho một mol ở \qty{298.15}{K}. Cột trái của mỗi cặp là nhiệt lượng toả ra trong cốc kín, $-\Delta H$. Cột phải là công điện lớn nhất, $-\Delta G$. Con số phía trên mỗi cặp là nhiệt lượng mà viên pin lí tưởng nhận từ căn phòng. Dấu trừ nghĩa là nhiệt đi ra ngoài.
 :::
 
 Thế nhưng viên pin trong đèn của bạn đâu có lạnh đi. Nó hơi ấm lên. Dòng điện thật phải chen qua lớp bột, lớp gel và lớp giấy ướt, và việc ấy sinh ra entropy. Khi đó bóng đèn nhận được ít hơn $-\Delta G$, còn công bị mất thì làm nóng viên pin từ bên trong. Ta sẽ đo nó ở mục sau.
