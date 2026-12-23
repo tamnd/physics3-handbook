@@ -660,6 +660,9 @@ symbols:
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the brightness of the disk at a point'
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'the moment of inertia of a pulsar'
       - scope: E1/13-em-waves
         meaning: the intensity of a wave, the mean power per area
       - scope: M2/07-travelling-waves
@@ -1874,6 +1877,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'the period of a pulsar, or a pressure'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the pressure of the gas at the radius $r$'
@@ -2602,6 +2608,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the electric field of the waves
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'an energy, as that set free by a collapse or stored in the nuclei'
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the elongation of the Moon from the Sun
@@ -5332,6 +5341,26 @@ symbols:
     macro: 'M_\mathrm{Ch}'
     meaning: 'the Chandrasekhar limit'
     concept: chandrasekhar-limit
+    volume: A1
+  - latex: '\dot P'
+    macro: '\dot P'
+    meaning: 'the rate at which the period of a pulsar grows'
+    volume: A1
+  - latex: '\dot E'
+    macro: '\dot E'
+    meaning: 'the power a pulsar loses as it slows'
+    volume: A1
+  - latex: 'E_\mathrm{rot}'
+    macro: 'E_\mathrm{rot}'
+    meaning: 'the kinetic energy of the spin of a pulsar'
+    volume: A1
+  - latex: '\tau_\mathrm{c}'
+    macro: '\tau_\mathrm{c}'
+    meaning: 'the characteristic age of a pulsar'
+    volume: A1
+  - latex: 'R_\mathrm{S}'
+    macro: 'R_\mathrm{S}'
+    meaning: 'the Schwarzschild radius'
     volume: A1
   - latex: '\rho_\mathrm{c}'
     macro: '\rho_\mathrm{c}'

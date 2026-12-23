@@ -1,0 +1,11 @@
+key: schwarzschild1916
+type: article
+authors: [Karl Schwarzschild]
+title: "Über das Gravitationsfeld eines Massenpunktes nach der Einsteinschen Theorie"
+journal: Sitzungsberichte der Königlich Preußischen Akademie der Wissenschaften
+volume: 1916
+year: 1916
+pages: 189-196
+url: https://arxiv.org/abs/physics/9905030
+open: true
+note: The first exact solution of Einstein's equations, the space around a point mass, in which the radius 2GM/c^2 appears. The link is to an English translation by S. Antoci and A. Loinger. A1 Chapter 9 names it for the Schwarzschild radius.
