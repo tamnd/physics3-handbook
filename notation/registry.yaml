@@ -120,7 +120,7 @@ symbols:
         meaning: 'the number of teeth of Fizeau''s wheel'
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
-        meaning: 'the number of atoms crossed'
+        meaning: 'the number of atoms crossed, or the neutron number'
       # T1 Thermal Physics
       - scope: T1
         meaning: the number of molecules
@@ -316,6 +316,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the work done on a system
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the width of the board'
   - latex: 'V'
     meaning: the electric potential
     concept: electric-potential
@@ -476,7 +479,7 @@ symbols:
         meaning: 'the radius of a track'
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
-        meaning: 'the distance of a counter from the foil'
+        meaning: 'the distance of a counter from the foil, or the radius of a marble'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the radius of the front wheel with its tyre
@@ -1011,6 +1014,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the amplitude of the electric field of the wave
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the energy above which the counts depart from the formula'
   - latex: 'B_0'
     macro: 'B_0'
     meaning: the amplitude of the magnetic field of a sine wave
@@ -1616,6 +1622,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the standard deviation of the residuals'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the scatter of points about a fitted line'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the standard deviation of the residuals'
@@ -1778,7 +1787,7 @@ symbols:
         meaning: 'the heat made by each kilogram of a body, as a power'
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
-        meaning: 'the parameter of the hyperbola, $2b^2/d$'
+        meaning: 'the parameter of the hyperbola, $2b^2/d$, or the power in the angle law $N \propto 1/\sin^p(\theta/2)$'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -2261,6 +2270,9 @@ symbols:
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the distance of the effective source point of a lamp behind its glass'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the constant of the law of the radius'
   # A1 chapter 6, sections 05 and 07 (part C)
   - latex: 'M_X'
     macro: 'M_X'
@@ -2382,7 +2394,7 @@ symbols:
         meaning: 'the area of the skin of an animal'
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
-        meaning: 'the atomic weight, or the area of a counter'
+        meaning: 'the atomic weight, the area of a counter, or the mass number, the number of nucleons'
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the area that the heat crosses
@@ -2798,6 +2810,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the intercept of a fitted line'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: '$R + r$, the largest impact parameter that hits'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the size of an orbit, or the intercept of a fitted line'
@@ -3861,6 +3876,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the exponent of an allometric law'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the angle between the normal at the point of hit and the line of the marble'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the exponent of a power law'
@@ -4003,6 +4021,9 @@ symbols:
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the focal length'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the share of the rolls that hit'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -4701,6 +4722,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the second virial coefficient of a gas
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the binding energy of a nucleus'
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
@@ -5013,6 +5037,34 @@ symbols:
   - latex: 'N_\mathrm{in}'
     macro: 'N_\mathrm{in}'
     meaning: 'the number of particles in the beam'
+    volume: Q1
+  - latex: 'r_\mathrm{rms}'
+    macro: 'r_\mathrm{rms}'
+    meaning: 'the root mean square radius of the charge of a nucleus'
+    volume: Q1
+  - latex: 'm_\mathrm{u}'
+    macro: 'm_\mathrm{u}'
+    meaning: 'the atomic mass unit'
+    volume: Q1
+  - latex: 'm_\mathrm{n}'
+    macro: 'm_\mathrm{n}'
+    meaning: 'the mass of the neutron'
+    volume: Q1
+  - latex: 'm(A, Z)'
+    macro: 'm(A, Z)'
+    meaning: 'the mass of the neutral atom with $Z$ protons and $A - Z$ neutrons'
+    volume: Q1
+  - latex: 'N_\mathrm{h}'
+    macro: 'N_\mathrm{h}'
+    meaning: 'the number of hits'
+    volume: Q1
+  - latex: 'u_N'
+    macro: 'u_N'
+    meaning: 'the standard uncertainty of the number of hits'
+    volume: Q1
+  - latex: 'u_R'
+    macro: 'u_R'
+    meaning: 'the standard uncertainty of the radius of the disc'
     volume: Q1
   - latex: '\mathrm{d}\sigma/\mathrm{d}\Omega'
     macro: '\mathrm{d}\sigma/\mathrm{d}\Omega'

@@ -19,7 +19,7 @@ Q = [n / a ** 1.5 * 1e4 for _, a, n in TABLE]
 K = statistics.mean(Q) * 1e-4
 assert [round(q) for q in Q] == [208, 242, 231, 262, 241, 283, 243, 242]
 assert f"{statistics.mean(Q):.0f}" == "244" and f"{statistics.stdev(Q):.0f}" == "22" and f"{K:.4f}" == "0.0244"
-POS = {"Pb": "right", "Au": "above", "Pt": "left", "Sn": "above left", "Ag": "below right", "Cu": "above left",
+POS = {"Pb": "right", "Au": "above", "Pt": "below", "Sn": "above left", "Ag": "below right", "Cu": "above left",
        "Fe": "below right", "Al": "above left"}
 
 

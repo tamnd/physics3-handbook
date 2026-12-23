@@ -10,4 +10,4 @@ pages: "030003"
 doi: 10.1088/1674-1137/abddaf
 url: https://doi.org/10.1088/1674-1137/abddaf
 open: true
-note: The tables of AME2020, the atomic mass evaluation of 2020, with the mass excess and the binding energy per nucleon of every known nuclide. Open access under CC BY 3.0. A1 Chapter 9 uses the electronic table mass_1.mas20 through data/A1/binding-energy for the curve of binding energy (62Ni 8794.56 keV, 56Fe 8790.36 keV per nucleon).
+note: The tables of AME2020, the atomic mass evaluation of 2020, with the mass excess and the binding energy per nucleon of every known nuclide. Open access under CC BY 3.0. A1 Chapter 9 uses the electronic table mass_1.mas20 through data/A1/binding-energy for the curve of binding energy (62Ni 8794.56 keV, 56Fe 8790.36 keV per nucleon). Q1 Chapter 6 uses the measured masses for the chart of the nuclides and the binding energy per nucleon (the data set ame2020).

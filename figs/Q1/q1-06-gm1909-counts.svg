@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.94pt" height="171.35pt" viewBox="0 0 289.94 171.35">
 <!-- figure q1-06-gm1909-counts from figs/Q1/q1-06-gm1909-counts.py, function gm1909_counts; fig:rth-gm1909-counts -->
-<metadata id="m3-figure">{"name": "q1-06-gm1909-counts", "source": "figs/Q1/q1-06-gm1909-counts.py", "function": "gm1909_counts", "labels": ["fig:rth-gm1909-counts"], "sha256": "0d9908495bfab97d6af54b6e9a0cda04a8df9a4450853de344780e8ee89bfebf", "alt": "A plot of the counts per minute, from 0 to 80, against the atomic weight A, from 0 to 220. Eight dots, labelled Al, Fe, Cu, Ag, Sn, Pt, Au and Pb, rise from 3.4 at A equal to 27 to about 62 to 67 at A near 200. A curve that rises ever more steeply, labelled proportional to A to the power three halves, passes from the origin close to all the dots."}</metadata>
+<metadata id="m3-figure">{"name": "q1-06-gm1909-counts", "source": "figs/Q1/q1-06-gm1909-counts.py", "function": "gm1909_counts", "labels": ["fig:rth-gm1909-counts"], "sha256": "cf22e66483bc5470cdc9a21617d07c48fb1f3be21abcda93493b91f7d5114394", "alt": "A plot of the counts per minute, from 0 to 80, against the atomic weight A, from 0 to 220. Eight dots, labelled Al, Fe, Cu, Ag, Sn, Pt, Au and Pb, rise from 3.4 at A equal to 27 to about 62 to 67 at A near 200. A curve that rises ever more steeply, labelled proportional to A to the power three halves, passes from the origin close to all the dots."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -226,8 +226,8 @@
 <use xlink:href="#glyph-2-2" x="237.368" y="36.439"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-11" x="221.223" y="51.982"/>
-<use xlink:href="#glyph-2-4" x="226.055" y="51.982"/>
+<use xlink:href="#glyph-2-11" x="230.72" y="60.608"/>
+<use xlink:href="#glyph-2-4" x="235.552" y="60.608"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-14" x="135.55" y="94.668"/>
