@@ -1,0 +1,7 @@
+# The labels of figs/E3/e3-04-stops.py in Vietnamese.
+'iris (aperture stop)': 'màn chắn (lỗ chắn)'
+'entrance pupil': 'đồng tử vào'
+'sensor': 'cảm biến'
+'(a)~the lens from the side': '(a)~ống kính nhìn từ bên cạnh'
+'(b)~the iris from the front': '(b)~màn chắn nhìn từ phía trước'
+"Two drawings of a camera lens, not to scale. (a) The lens from the side: a front element, an iris and a pair of elements cemented together, in a barrel, with the sensor behind. The iris is the aperture stop; its image seen from the front, the entrance pupil, is a little wider and of diameter D. A parallel beam along the axis and a parallel beam at an angle each fill the entrance pupil, pass the opening of the iris and meet at one point of the sensor, which stands at the focal length f behind the lens. (b) The iris seen from the front at f/2 and at f/4: the blades leave a seven-sided opening, half as wide at f/4.": "Hai hình vẽ ống kính camera, không theo tỉ lệ. (a) Ống kính nhìn từ bên cạnh: một thấu kính phía trước, một màn chắn và hai thấu kính dán liền nhau, trong một ống, với cảm biến ảnh ở phía sau. Màn chắn là lỗ chắn; ảnh của nó nhìn từ phía trước, đồng tử vào, rộng hơn một chút và có đường kính D. Một chùm song song dọc theo trục và một chùm song song đi xiên đều lấp đầy đồng tử vào, đi qua lỗ mở của màn chắn và hội tụ tại một điểm của cảm biến ảnh, đặt sau ống kính một khoảng bằng tiêu cự f. (b) Màn chắn nhìn từ phía trước ở f/2 và f/4: các lá chắn để lại một lỗ mở bảy cạnh, ở f/4 hẹp bằng một nửa."
