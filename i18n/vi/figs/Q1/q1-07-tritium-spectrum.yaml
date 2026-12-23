@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-07-tritium-spectrum.py in Vietnamese.
+'mean': 'trung bình'
+'one line without a neutrino': 'một vạch nếu không có neutrino'
+'A plot of the number of electrons per keV, in arbitrary units, against the kinetic energy of the electron from 0 to 20 keV. A smooth curve starts at 0.8 of its peak at zero energy and rises to a peak near 2.5 keV. It falls to zero at 18.6 keV, which is marked as the end point Q. A dashed vertical line at 5.7 keV is labelled mean. A vertical arrow at 18.6 keV is labelled one line without a neutrino.': 'Đồ thị số electron trên mỗi keV, theo đơn vị tùy ý, theo động năng của electron từ 0 đến 20 keV. Một đường cong trơn bắt đầu ở 0,8 lần đỉnh của nó tại năng lượng 0 và tăng tới đỉnh gần 2,5 keV. Nó giảm về 0 ở 18,6 keV, chỗ được đánh dấu là điểm cuối Q. Một đường thẳng đứng nét đứt ở 5,7 keV ghi trung bình. Một mũi tên thẳng đứng ở 18,6 keV ghi một vạch nếu không có neutrino.'

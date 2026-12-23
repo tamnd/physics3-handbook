@@ -9,6 +9,9 @@ symbols:
     concept: electric-charge
     volume: E1
     local:
+      # F2 chapter 11, Monte Carlo propagation
+      - scope: F2/11-monte-carlo
+        meaning: 'the number of sorted outputs that a coverage interval holds, $pM$'
       - scope: E1/06-current
         meaning: the charge of one carrier
       # F1 chapter 1, Fermi problems
@@ -66,6 +69,9 @@ symbols:
       # F4 chapter 5, The Laplace transform
       - scope: F4/05-laplace
         meaning: 'the quality factor $\omega_0/2\alpha$ of an RLC circuit'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the Q value of a decay'
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -77,6 +83,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the eccentricity of the hyperbola'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the thickness of a wide puddle
   - latex: 'N'
     meaning: a whole number of elementary charges
     volume: E1
@@ -142,6 +151,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the neutron number, the number of nuclei, or a number of counts'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the number of steps'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -159,6 +171,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the muscle efficiency
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the similarity variable of diffusion'
   - latex: 'e_1'
     macro: 'e_1'
     meaning: the apparent charge of a drop from Stokes's law
@@ -291,6 +306,9 @@ symbols:
     concept: electric-potential-energy
     volume: E1
     local:
+      # F2 chapter 11, Monte Carlo propagation
+      - scope: F2/11-monte-carlo
+        meaning: 'a uniform random number between 0 and 1'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the gravitational potential energy of a ball of gas'
@@ -310,6 +328,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the internal energy of a system
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the speed of the front'
   - latex: 'W'
     meaning: the work done on a charge by the electric force
     volume: E1
@@ -334,6 +355,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the width of the board'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the work that makes new surface
   - latex: 'V'
     meaning: the electric potential
     concept: electric-potential
@@ -367,6 +391,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the voltage of an X-ray tube
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the volume of a drop
   - latex: '\Delta V'
     macro: '\Delta V'
     meaning: the potential difference, or voltage, between two points
@@ -457,6 +484,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # F2 chapter 11, Monte Carlo propagation
+      - scope: F2/11-monte-carlo
+        meaning: 'the place of an output in the list of trials or in the sorted list'
       # T1 chapter 6, Engines
       - scope: T1/06-engines
         meaning: the compression ratio
@@ -516,6 +546,12 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the radius of a bubble
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the inner radius of a tube
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the distance from the centre of the blast'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -557,6 +593,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the absolute temperature
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the fraction that a plate between crossed polarizers passes'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -655,12 +694,18 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thickness of a slab
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the diameter of a wire'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the diameter of a ball'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the depth of a bubble under the surface
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the gap between two plates
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -832,6 +877,12 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the scale height
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the equivalent dose'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the height of the glass'
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -920,6 +971,10 @@ symbols:
     meaning: the circulation round a closed curve
     concept: circulation
     volume: E1
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the phase difference of a plate'
   - latex: 'I_\text{enc}'
     macro: 'I_\text{enc}'
     meaning: the current through a closed curve
@@ -1005,6 +1060,10 @@ symbols:
     meaning: the current density
     concept: current-density
     volume: E1
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the Jones vector'
   - latex: '\nabla\times\mathbf{F}'
     macro: '\nabla\times\mathbf{F}'
     meaning: the curl of a field
@@ -1071,6 +1130,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the specific heat capacity
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the concentration of the sugar'
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -1152,6 +1214,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the decay constant'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'a factor of a change of scale'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1200,6 +1265,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the standard uncertainty of a fitted value'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the amount per unit length, or the speed of the air'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -1352,9 +1420,15 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the real part of an eigenvalue, the rate of growth of a swing
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the stress, $F/A$, in pascals'
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the Stefan-Boltzmann constant
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the standard deviation of the cloud'
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -1452,12 +1526,21 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the tube length of a microscope'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the length of a rope, or of a wire with no load'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the length of a walk along a curve'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the rate at which the standard air cools with height
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the length of a needle
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the thickness of the steak'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1474,6 +1557,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # F2 chapter 11, Monte Carlo propagation
+      - scope: F2/11-monte-carlo
+        meaning: 'the number of trials of a Monte Carlo propagation'
       # A1 chapter 8, sections 04 to 06 (part B)
       - scope: A1/08-hr-diagram
         meaning: 'the mass of a star'
@@ -1525,6 +1611,12 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the molar mass
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the mass of a neutral atom'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the amount of a point release'
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -1650,6 +1742,15 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the surface tension
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the scattering angle, from the Sun to the point of the sky'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the surface tension of a liquid
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the ratio of the heat capacities of the gas'
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -1878,6 +1979,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # F2 chapter 11, Monte Carlo propagation
+      - scope: F2/11-monte-carlo
+        meaning: 'the coverage probability'
       # A1 chapter 9, How stars die
       - scope: A1/09-how-stars-die
         meaning: 'the momentum of an electron'
@@ -1927,6 +2031,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the pressure of the air, or of the steam in a cooker
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the pressure behind the front'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1976,6 +2083,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the power of an animal at rest'
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the degree of polarization'
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -2037,6 +2147,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: the imaginary part of $\Phi$, constant on a field line
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the tilt of the major axis of the ellipse from the $x$ axis'
   - latex: 'T_\mathrm{syn}'
     macro: 'T_\mathrm{syn}'
     meaning: the synodic month
@@ -2134,6 +2247,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the temperature of a first point on the saturation curve
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the fraction of the irradiance that a sheet passes along its axis'
   - latex: 'L_1'
     macro: 'L_1'
     meaning: 'the length 1 m'
@@ -2280,6 +2396,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the temperature of a surface
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the temperature of the bath'
   - latex: 'T_\mathrm{a}'
     macro: 'T_\mathrm{a}'
     meaning: the temperature of the air
@@ -2329,6 +2448,10 @@ symbols:
     macro: '\Delta p'
     meaning: the pressure difference across a pump
     volume: B1
+    local:
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the pressure step across a curved surface
   - latex: 'f_\mathrm{H}'
     macro: 'f_\mathrm{H}'
     meaning: the heart rate
@@ -2503,6 +2626,9 @@ symbols:
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the width of a bin'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the mass excess, $(M - A\,\mathrm{u})c^2$'
   - latex: 'A'
     meaning: the amplitude
     concept: amplitude
@@ -2572,12 +2698,21 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the area that the heat crosses
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the area of the cross-section of a wire'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the mass number, or the activity'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the area of the base of a column, or of a vent
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the area of a surface
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the intercept of the fit with the exponent fixed'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2658,6 +2793,9 @@ symbols:
       # A1 chapter 5, section 06 (part D)
       - scope: A1/05-spectra
         meaning: the pixel of the axis of a camera, along a row of the photo
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the distance of the coin from the touching edge
   - latex: 'v_0'
     macro: 'v_0'
     meaning: the velocity at t = 0
@@ -2699,6 +2837,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the energy of an earthquake'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'Young''s modulus of a material, $\sigma/\varepsilon$, in pascals'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the energy per mole that a chemical change needs
@@ -2731,6 +2872,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the temperature of the standard atmosphere at sea level
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the temperature of the steak at the start'
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -2747,6 +2891,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the largest angle that an object covers at the eye without help'
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the angle at which the sheet passes most'
   - latex: 'r_\mathrm{g}'
     macro: 'r_\mathrm{g}'
     meaning: the radius of gyration
@@ -2813,6 +2960,9 @@ symbols:
     meaning: the constant of the envelope under quadratic drag
     volume: M2
     local:
+      # F2 chapter 11, Monte Carlo propagation
+      - scope: F2/11-monte-carlo
+        meaning: 'the power of ten of the last reported digit of $u$'
       - scope: M2/06-wave-equation
         meaning: the spring constant of one link of a chain
       - scope: M2/05-many-oscillators
@@ -2859,6 +3009,9 @@ symbols:
     concept: phase-lag
     volume: M2
     local:
+      # F2 chapter 11, Monte Carlo propagation
+      - scope: F2/11-monte-carlo
+        meaning: 'the numerical tolerance of a Monte Carlo result'
       - scope: B1/02-running-and-jumping
         meaning: the distance of the centre of mass below the top of the arc
       - scope: E1/07-magnetic-field
@@ -2889,6 +3042,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the depth that the warmth has reached, or the thickness of a layer of still fluid
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the phase by which the $y$ part leads the $x$ part'
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -3036,6 +3192,12 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the size of an orbit, or the intercept of a fitted line'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the side of the cube that one molecule takes up
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the length of a step of a random walk'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -3144,6 +3306,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: a scaled coordinate without unit, as x/a or r/R
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the similarity variable of the blast, $r/R$'
   - latex: 'y_0'
     macro: 'y_0'
     meaning: the shape of a string at the start
@@ -3222,6 +3387,15 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat transfer coefficient
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the height of capillary rise
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the rise of a sloping rope from the lamp to its hook'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the profile of the pressure'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -3254,10 +3428,17 @@ symbols:
       # F2 chapter 9, Fitting a straight line
       - scope: F2/09-straight-line-fit
         meaning: 'the length of a simple pendulum, pivot to centre of mass'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the length of a wire
   - latex: '\tilde{y}'
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
     volume: M2
+    local:
+      # F2 chapter 11, Monte Carlo propagation
+      - scope: F2/11-monte-carlo
+        meaning: 'the estimate of the output by Monte Carlo, the mean of the trials'
   # M2 Oscillations and Waves, chapter 7
   - latex: 'u_K'
     macro: 'u_K'
@@ -3407,6 +3588,9 @@ symbols:
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the ray transfer matrix'
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the Jones matrix of an element'
   - latex: '\bar\omega'
     macro: '\bar\omega'
     meaning: the mean angular frequency of the two modes
@@ -3455,6 +3639,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the energy of the photon in units of $m_\mathrm{e}c^2$'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the strain, $\Delta L/L$, with no unit'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the side of a box'
@@ -3510,6 +3697,10 @@ symbols:
     macro: '\mathbf{u}'
     meaning: the shape of a normal mode of a chain
     volume: M2
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the unit vector along the axis of a polarizer'
   - latex: 'u_{nj}'
     macro: 'u_{nj}'
     meaning: the displacement of block j in the shape of mode n
@@ -3639,6 +3830,9 @@ symbols:
     meaning: a complex number
     volume: F3
     local:
+      # F2 chapter 11, Monte Carlo propagation
+      - scope: F2/11-monte-carlo
+        meaning: 'a standard normal random draw'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the distance from the mean in units of $\sigma$, $(x - \mu)/\sigma$'
@@ -3707,6 +3901,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the factor of the radius of a tube from one level to the next'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'a trial exponent of the growth'
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -3737,6 +3934,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the distance of the point of annihilation from the middle of the line'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the distance a wire moves
   - latex: '\mathrm{d}x'
     macro: '\mathrm{d}x'
     meaning: the width of a strip in the limit
@@ -3746,6 +3946,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # F2 chapter 11, Monte Carlo propagation
+      - scope: F2/11-monte-carlo
+        meaning: 'the distribution function of a quantity'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the Newtonian constant of gravitation'
@@ -3807,6 +4010,9 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the density of charge'
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the walk-off angle'
   - latex: 'x_\text{cm}'
     macro: 'x_\text{cm}'
     meaning: the position of the centre of mass
@@ -4083,6 +4289,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal resistance
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the radius of a drop or a bubble
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -4129,9 +4338,18 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the first quantity of a power law'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the extension of a spring: its length minus its natural length'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the thickness of an absorber'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the distance from the touching edge of two plates
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the height above the layer, or the place along a line'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -4177,6 +4395,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the exponent of a power law'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the number in the energy of the blast'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -4322,6 +4543,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the share of the rolls that hit'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the profile of the speed'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -4769,6 +4993,10 @@ symbols:
     macro: '\Delta L'
     meaning: the largest shortening of the leg
     volume: B1
+    local:
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the extension of a wire'
   - latex: 'k_\mathrm{leg}'
     macro: 'k_\mathrm{leg}'
     meaning: the leg stiffness
@@ -4932,10 +5160,18 @@ symbols:
     macro: 'A_1'
     meaning: the size of the first peak of the roll rate
     volume: B1
+    local:
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the activity of the parent'
   - latex: 'A_2'
     macro: 'A_2'
     meaning: the size of the second peak of the roll rate
     volume: B1
+    local:
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the activity of the daughter'
   # B1 Physics of Everyday Things, chapter 6
   - latex: 'c_p'
     macro: 'c_p'
@@ -5080,6 +5316,12 @@ symbols:
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the flux
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the force of a film on a wire
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the function of the similarity variable'
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -5404,6 +5646,68 @@ symbols:
     macro: 'E_k'
     meaning: 'the expected number of intervals in the class $k$'
     volume: Q1
+  - latex: '\lambda_1'
+    macro: '\lambda_1'
+    meaning: 'the decay constant of the parent'
+    volume: Q1
+  - latex: '\lambda_2'
+    macro: '\lambda_2'
+    meaning: 'the decay constant of the daughter'
+    volume: Q1
+  - latex: 'N_1'
+    macro: 'N_1'
+    meaning: 'the number of nuclei of the parent'
+    volume: Q1
+  - latex: 'N_2'
+    macro: 'N_2'
+    meaning: 'the number of nuclei of the daughter'
+    volume: Q1
+  - latex: 't_{\max}'
+    macro: 't_{\max}'
+    meaning: 'the time at which the daughter has the most nuclei'
+    volume: Q1
+  - latex: 'Q_\alpha'
+    macro: 'Q_\alpha'
+    meaning: 'the Q value of an alpha decay'
+    concept: q-value
+    volume: Q1
+  - latex: 'Q_{\beta^-}'
+    macro: 'Q_{\beta^-}'
+    meaning: 'the Q value of a beta-minus decay'
+    concept: q-value
+    volume: Q1
+  - latex: 'K_\alpha'
+    macro: 'K_\alpha'
+    meaning: 'the kinetic energy of the alpha particle'
+    volume: Q1
+  - latex: 'A_0'
+    macro: 'A_0'
+    meaning: 'the activity per gram of living carbon'
+    volume: Q1
+  - latex: '\lambda_{\mathrm{e}}'
+    macro: '\lambda_{\mathrm{e}}'
+    meaning: 'the decay constant of the branch of potassium-40 to argon-40'
+    volume: Q1
+  - latex: 'N_{\mathrm{K}}'
+    macro: 'N_{\mathrm{K}}'
+    meaning: 'the number of nuclei of potassium-40 left'
+    volume: Q1
+  - latex: 'N_{\mathrm{Ar}}'
+    macro: 'N_{\mathrm{Ar}}'
+    meaning: 'the number of atoms of argon-40 made by decay'
+    volume: Q1
+  - latex: '\lambda_{235}'
+    macro: '\lambda_{235}'
+    meaning: 'the decay constant of uranium-235'
+    volume: Q1
+  - latex: '\lambda_{238}'
+    macro: '\lambda_{238}'
+    meaning: 'the decay constant of uranium-238'
+    volume: Q1
+  - latex: 'w_R'
+    macro: 'w_R'
+    meaning: 'the radiation weighting factor'
+    volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -5508,6 +5812,10 @@ symbols:
     macro: 'n_\mathrm{e}'
     meaning: 'the number of electrons in each cubic metre'
     volume: A1
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the extraordinary index of a crystal'
   - latex: 'P_\mathrm{deg}'
     macro: 'P_\mathrm{deg}'
     meaning: 'the degeneracy pressure of the electrons'
@@ -5769,6 +6077,12 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the diameter of the objective'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the absorbed dose'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the diffusion coefficient'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -5795,6 +6109,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the length term of the maximum permissible error of a tape
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the ratio of lead-207 to lead-204 at the start'
   - latex: 'b_1'
     macro: 'b_1'
     meaning: a coefficient of a calibration
@@ -5813,6 +6130,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the constant term of the maximum permissible error of a tape
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the ratio of lead-206 to lead-204 at the start'
   - latex: 'l_\mathrm{P}'
     macro: 'l_\mathrm{P}'
     meaning: the Planck length
@@ -5870,6 +6190,10 @@ symbols:
     macro: '\mathsf{R}(\theta)'
     meaning: 'the rotation by the angle $\theta$'
     volume: F3
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the rotation matrix, the Jones matrix of a rotator'
   - latex: '\mathsf{A}^\mathsf{T}'
     macro: '\mathsf{A}^\mathsf{T}'
     meaning: 'the transpose of $\mathsf{A}$'
@@ -6042,6 +6366,9 @@ symbols:
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the function $x^5/(e^x - 1)$ of the derivation of Wien's law
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the profile of the density'
   - latex: 'BL'
     meaning: the field times the length of the wire of the coil
     volume: F2
@@ -6167,6 +6494,10 @@ symbols:
     macro: '\Delta n'
     meaning: the shift in pixels of a near object against a far one between two photos
     volume: A1
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the birefringence, $n_\mathrm{e} - n_\mathrm{o}$'
   - latex: 'n_\mathrm{A}'
     macro: 'n_\mathrm{A}'
     meaning: the pixels from a mark on a far hill to a tower in the photo from the end A of a baseline
@@ -6195,6 +6526,10 @@ symbols:
     macro: 'd_0'
     meaning: the distance of a tower from its shift against a hill, without the correction for the hill
     volume: A1
+    local:
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the thickness of a coin between two plates
   - latex: 'd_\mathrm{map}'
     macro: 'd_\mathrm{map}'
     meaning: a distance read from a map
@@ -6299,6 +6634,18 @@ symbols:
     meaning: 'the illuminance'
     concept: illuminance
     volume: E3
+  - latex: 'E_\mathrm{s}'
+    macro: 'E_\mathrm{s}'
+    meaning: 'the illuminance that a polarizer sheet passes along its axis'
+    volume: E3
+  - latex: 'E_\mathrm{d}'
+    macro: 'E_\mathrm{d}'
+    meaning: 'the dark level of a fit to the readings of a light sensor'
+    volume: E3
+  - latex: 'E_\mathrm{r}'
+    macro: 'E_\mathrm{r}'
+    meaning: 'the illuminance of the room light'
+    volume: E3
   - latex: 'I_\mathrm{v}'
     macro: 'I_\mathrm{v}'
     meaning: 'the luminous intensity'
@@ -6364,6 +6711,9 @@ symbols:
     local:
       - scope: B1
         meaning: the part of the step still to come at the centre
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the contact angle
   - latex: 'T_2'
     macro: 'T_2'
     meaning: the temperature of the upper face of a wall
@@ -6375,6 +6725,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the temperature of a second point on the saturation curve
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the fraction of the irradiance that a sheet passes across its axis'
   - latex: '\theta'''
     macro: '\theta'''
     meaning: 'the angle of the ray in the core, from the axis'
@@ -6865,6 +7218,20 @@ symbols:
     macro: 'r_i'
     meaning: 'the residual of a point'
     volume: F1
+  # S14 Motion and Newton's Laws, chapter 12
+  - latex: 'F_T'
+    macro: 'F_T'
+    meaning: the tension in a rope, the pull of the rope on the body at its end
+    concept: tension-s14
+    volume: S14
+  - latex: 'k_1'
+    macro: 'k_1'
+    meaning: the spring constant of the first of two springs that are joined
+    volume: S14
+  - latex: 'k_2'
+    macro: 'k_2'
+    meaning: the spring constant of the second of two springs that are joined
+    volume: S14
   - latex: 'x_\text{min}'
     macro: 'x_\text{min}'
     meaning: 'the lower limit of a power-law tail'
@@ -6884,6 +7251,26 @@ symbols:
   - latex: 'D_\text{f}'
     macro: 'D_\text{f}'
     meaning: 'the fractal dimension'
+    volume: F1
+  - latex: 'c_\mathrm{s}'
+    macro: 'c_\mathrm{s}'
+    meaning: 'the concentration at the layer'
+    volume: F1
+  - latex: '\eta_{1/2}'
+    macro: '\eta_{1/2}'
+    meaning: 'the value of $\eta$ at the level of one half'
+    volume: F1
+  - latex: '\rho_2'
+    macro: '\rho_2'
+    meaning: 'the density right behind the front'
+    volume: F1
+  - latex: 'u_2'
+    macro: 'u_2'
+    meaning: 'the speed of the gas right behind the front'
+    volume: F1
+  - latex: '\xi_0'
+    macro: '\xi_0'
+    meaning: 'the constant of the blast law'
     volume: F1
   # B1 chapter 7, Boiling, freezing and pressure
   - latex: 'p_\mathrm{s}'
@@ -6922,3 +7309,102 @@ symbols:
     macro: 'p_2'
     meaning: the pressure of a second point on the saturation curve
     volume: B1
+
+    local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the pressure right behind the front'
+  # F2 Measurement and Uncertainty, chapter 11
+  - latex: 'y_r'
+    macro: 'y_r'
+    meaning: 'the output of trial $r$'
+    volume: F2
+  - latex: 'n_\mathrm{dig}'
+    macro: 'n_\mathrm{dig}'
+    meaning: 'the number of significant digits reported for $u$'
+    volume: F2
+  - latex: 'n_\mathrm{b}'
+    macro: 'n_\mathrm{b}'
+    meaning: 'the number of batches of the adaptive procedure'
+    volume: F2
+  - latex: 's_\mathrm{b}'
+    macro: 's_\mathrm{b}'
+    meaning: 'the standard deviation of the mean of a result over the batches'
+    volume: F2
+  - latex: 'y_{(r)}'
+    meaning: 'the output in place $r$ of the sorted list'
+    volume: F2
+  # B1 chapter 8, Water at small scales
+  - latex: '\ell_\mathrm{c}'
+    macro: '\ell_\mathrm{c}'
+    meaning: the capillary length
+    volume: B1
+  - latex: '\gamma_\mathrm{sg}'
+    macro: '\gamma_\mathrm{sg}'
+    meaning: the tension of the face between a solid and a gas
+    volume: B1
+  - latex: '\gamma_\mathrm{sl}'
+    macro: '\gamma_\mathrm{sl}'
+    meaning: the tension of the face between a solid and a liquid
+    volume: B1
+  - latex: 'p_\mathrm{in}'
+    macro: 'p_\mathrm{in}'
+    meaning: the pressure inside a drop
+    volume: B1
+  - latex: 'p_\mathrm{out}'
+    macro: 'p_\mathrm{out}'
+    meaning: the pressure outside a drop
+    volume: B1
+  - latex: '\Delta A'
+    macro: '\Delta A'
+    meaning: the new surface
+    volume: B1
+  - latex: '\rho_\mathrm{s}'
+    macro: '\rho_\mathrm{s}'
+    meaning: the density of steel
+    volume: B1
+  - latex: 'h_{20}'
+    macro: 'h_{20}'
+    meaning: the height of capillary rise at 20 degrees Celsius
+    volume: B1
+  - latex: 'h_{60}'
+    macro: 'h_{60}'
+    meaning: the height of capillary rise at 60 degrees Celsius
+    volume: B1
+  # E3 chapter 5, Polarization
+  - latex: 'E_{0x}'
+    macro: 'E_{0x}'
+    meaning: 'the amplitude of the $x$ part of the field'
+    volume: E3
+  - latex: 'E_{0y}'
+    macro: 'E_{0y}'
+    meaning: 'the amplitude of the $y$ part of the field'
+    volume: E3
+  - latex: 'I_\mathrm{max}'
+    macro: 'I_\mathrm{max}'
+    meaning: 'the largest irradiance behind a turning polarizer'
+    volume: E3
+  - latex: 'I_\mathrm{min}'
+    macro: 'I_\mathrm{min}'
+    meaning: 'the smallest irradiance behind a turning polarizer'
+    volume: E3
+  - latex: 'I_\mathrm{u}'
+    macro: 'I_\mathrm{u}'
+    meaning: 'the irradiance of unpolarized light'
+    volume: E3
+  - latex: '\mathsf{P}(\theta)'
+    macro: '\mathsf{P}(\theta)'
+    meaning: 'the Jones matrix of an ideal polarizer with its axis at $\theta$'
+    volume: E3
+  - latex: 'n_\mathrm{o}'
+    macro: 'n_\mathrm{o}'
+    meaning: 'the ordinary index of a crystal'
+    volume: E3
+  - latex: 'n(\theta)'
+    macro: 'n(\theta)'
+    meaning: 'the index of the extraordinary wave at $\theta$ to the optic axis'
+    volume: E3
+  - latex: '\mathsf{W}(\Gamma)'
+    macro: '\mathsf{W}(\Gamma)'
+    meaning: 'the Jones matrix of a plate with its fast axis along $x$'
+    volume: E3

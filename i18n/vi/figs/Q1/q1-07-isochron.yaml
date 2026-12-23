@@ -1,0 +1,8 @@
+# The labels of figs/Q1/q1-07-isochron.py in Vietnamese.
+'Nuevo Laredo': 'Nuevo Laredo'
+'Forest City and Modoc': 'Forest City và Modoc'
+'Canyon Diablo and Henbury': 'Canyon Diablo và Henbury'
+'ocean sediments': 'trầm tích đáy đại dương'
+'slope 0.603': 'hệ số góc 0,603'
+'$t = 4.58 \times 10^{9}\,\mathrm{yr}$': '$t = 4{,}58 \times 10^{9}\,\text{năm}$'
+'A plot of the ratio lead-207 to lead-204, from 5 to 40, against the ratio lead-206 to lead-204, from 0 to 55. Five filled dots: Canyon Diablo and Henbury close together near 9.5 and 10.4 at the lower left, Forest City and Modoc close together near 19.4 and 15.9, and Nuevo Laredo at 50.3 and 34.9 at the upper right. A straight line passes through them, labelled slope 0.603 and t = 4.58 times ten to the nine years. An open circle at 19.0 and 15.8, labelled ocean sediments, lies on the line.': 'Đồ thị tỉ số chì 207 trên chì 204, từ 5 đến 40, theo tỉ số chì 206 trên chì 204, từ 0 đến 55. Năm chấm đặc: Canyon Diablo và Henbury sát nhau gần 9,5 và 10,4 ở góc dưới bên trái, Forest City và Modoc sát nhau gần 19,4 và 15,9, và Nuevo Laredo ở 50,3 và 34,9 ở góc trên bên phải. Một đường thẳng đi qua các chấm, có nhãn hệ số góc 0,603 và t = 4,58 nhân 10 mũ 9 năm. Một vòng tròn rỗng ở 19,0 và 15,8, có nhãn trầm tích đáy đại dương, nằm trên đường thẳng.'

@@ -1,0 +1,10 @@
+# The labels of figs/F2/f2-11-flow.py in Vietnamese.
+'$\text{model } Y = f(X_1, \dots, X_N)$': '$\text{mô hình } Y = f(X_1, \dots, X_N)$'
+'$\text{a distribution for each input } X_i$': '$\text{một phân bố cho mỗi đầu vào } X_i$'
+'$\text{the number of trials } M$': '$\text{số lần thử } M$'
+'$M \text{ draws of every input}$': '$M \text{ lần rút cho mỗi đầu vào}$'
+'$M \text{ values of } Y \text{ from the model}$': '$M \text{ giá trị của } Y \text{ từ mô hình}$'
+'$\text{the values sorted}$': '$\text{các giá trị được sắp xếp}$'
+'$\tilde{y},\ u(\tilde{y}) \text{ and a coverage interval}$': '$\tilde{y},\ u(\tilde{y}) \text{ và một khoảng phủ}$'
+'$\text{not stable}$': '$\text{chưa ổn định}$'
+'A flow diagram of seven boxes, one under the other, joined by downward arrows. From the top: model Y = f(X1, ..., XN); a distribution for each input Xi; the number of trials M; M draws of every input; M values of Y from the model; the values sorted; y tilde, u(y tilde) and a coverage interval. On the right, an arrow labelled not stable leaves the last box and goes up to the fourth box.': 'Một sơ đồ gồm bảy hộp xếp chồng từ trên xuống, nối với nhau bằng các mũi tên hướng xuống. Từ trên xuống: mô hình Y = f(X1, ..., XN); một phân bố cho mỗi đầu vào Xi; số lần thử M; M lần rút cho mỗi đầu vào; M giá trị của Y từ mô hình; các giá trị được sắp xếp; y ngã, u(y ngã) và một khoảng phủ. Ở bên phải, một mũi tên ghi chưa ổn định đi ra từ hộp cuối và đi lên tới hộp thứ tư.'

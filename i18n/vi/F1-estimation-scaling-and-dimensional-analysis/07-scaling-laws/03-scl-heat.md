@@ -36,7 +36,7 @@ Một vật cần bao lâu để đạt nhiệt độ của môi trường xung 
 
 *Bề mặt quyết định thời gian.* Giả sử nhiệt truyền dễ dàng bên trong vật. Khi đó mỗi lúc vật chỉ có một nhiệt độ, và bề mặt giữ nhiệt lại. Nhiệt cần lấy đi tỉ lệ với $V$, nhưng công suất thoát ra tỉ lệ với $A$. Vậy thời gian tăng theo $V/A \propto L$. Vật nhỏ bằng kim loại trong không khí lặng thuộc trường hợp này.
 
-*Bên trong quyết định thời gian.* Bây giờ giữ bề mặt ở nhiệt độ môi trường, như khi thả vào nước sôi. Nhiệt phải truyền từ tâm ra bề mặt bằng dẫn nhiệt. Chỉ còn lại kích thước $L$ và độ khuếch tán nhiệt $\kappa$ của vật liệu, tính bằng $\mathrm{m^{2}/s}$. Đại lượng này bằng độ dẫn nhiệt chia cho nhiệt dung trên mỗi đơn vị thể tích. Từ chúng chỉ ghép được một thời gian là $L^{2}/\kappa$, nên thời gian để đạt một trạng thái cho trước là
+*Bên trong quyết định thời gian.* Bây giờ giữ bề mặt ở nhiệt độ môi trường, như khi thả vào nước sôi. Nhiệt phải truyền từ tâm ra bề mặt bằng dẫn nhiệt. Chỉ còn lại kích thước $L$ và hệ số khuếch tán nhiệt $\kappa$ của vật liệu, tính bằng $\mathrm{m^{2}/s}$. Đại lượng này bằng độ dẫn nhiệt chia cho nhiệt dung trên mỗi đơn vị thể tích. Từ chúng chỉ ghép được một thời gian là $L^{2}/\kappa$, nên thời gian để đạt một trạng thái cho trước là
 $$ t_\text{cool} = \beta\,\frac{L^{2}}{\kappa} , $$ {#eq:scl-cooling}
 với $\beta$ là một số tùy thuộc hình dạng và trạng thái. Vậy vật lớn gấp đôi cần thời gian gấp 4 lần, nếu bề mặt luôn ở nhiệt độ bên ngoài (@fig:scl-cooling). Tập T1 Vật lí nhiệt xét sự truyền nhiệt bằng dẫn nhiệt. Chương 6 của tập B1 cho số Biot, tỉ số quyết định trường hợp nào áp dụng.
 

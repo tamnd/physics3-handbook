@@ -86,6 +86,15 @@ entries:
     vi: giới hạn đàn hồi
     home: S14
     source: GDPT 2018
+  - en: limit of proportionality
+    vi: giới hạn tỉ lệ
+    home: S14
+    source: university textbooks
+  - en: Young's modulus
+    vi: suất Young
+    home: S14
+    source: university textbooks
+    note: the stress divided by the strain; suất đàn hồi is also in use
   - en: stress
     vi: ứng suất
     home: S14
@@ -4996,6 +5005,163 @@ entries:
     vi: quang trục của tinh thể
     home: E3
     source: university textbooks
+  - en: degree of polarization
+    vi: độ phân cực
+    home: E3
+    source: university textbooks
+  - en: extinction ratio
+    vi: tỉ số dập tắt
+    home: E3
+    source: university textbooks
+    note: T1/T2 of a polarizer, the fractions of the irradiance that it passes along and across its axis
+  - en: liquid crystal
+    vi: tinh thể lỏng
+    home: E3
+    source: GDPT 2018
+  - en: liquid-crystal display
+    vi: màn hình tinh thể lỏng
+    home: E3
+    source: university textbooks
+    note: LCD
+  - en: twisted nematic cell
+    vi: ô nematic xoắn
+    home: E3
+    source: translation of the English term
+    note: the pixel of a common LCD, a layer of liquid crystal that twists by 90 degrees between crossed polarizers
+  - en: rotator
+    vi: bộ quay phân cực
+    home: E3
+    source: translation of the English term
+    note: an element that turns linear light by an angle and keeps its irradiance
+  - en: calcite
+    vi: canxit
+    home: E3
+    source: university textbooks
+  - en: quartz
+    vi: thạch anh
+    home: E3
+    source: GDPT 2018
+  - en: uniaxial crystal
+    vi: tinh thể đơn trục
+    home: E3
+    source: university textbooks
+  - en: ordinary ray
+    vi: tia thường
+    home: E3
+    source: university textbooks
+  - en: extraordinary ray
+    vi: tia bất thường
+    home: E3
+    source: university textbooks
+  - en: ordinary index
+    vi: chiết suất thường
+    home: E3
+    source: university textbooks
+    note: n_o, the index for light with E at a right angle to the optic axis
+  - en: extraordinary index
+    vi: chiết suất bất thường
+    home: E3
+    source: university textbooks
+    note: n_e, the index for light with E along the optic axis
+  - en: principal plane of a crystal
+    vi: mặt phẳng chính của tinh thể
+    home: E3
+    source: university textbooks
+    note: the plane that holds the wave vector and the optic axis; not the principal planes of a lens
+  - en: walk-off angle
+    vi: góc lệch tia
+    home: E3
+    source: translation of the English term
+    note: the angle between the ray of the extraordinary wave and its wave vector
+  - en: fast axis
+    vi: trục nhanh
+    home: E3
+    source: university textbooks
+  - en: slow axis
+    vi: trục chậm
+    home: E3
+    source: university textbooks
+  - en: wave plate
+    vi: bản lệch pha
+    home: E3
+    source: university textbooks
+    note: a birefringent plate that sets a phase difference between two linear states; also called a retarder
+  - en: quarter-wave plate
+    vi: bản một phần tư bước sóng
+    home: E3
+    source: university textbooks
+  - en: half-wave plate
+    vi: bản nửa bước sóng
+    home: E3
+    source: university textbooks
+  - en: phase difference
+    vi: độ lệch pha
+    home: E3
+    source: university textbooks
+  - en: wave vector
+    vi: vectơ sóng
+    home: E3
+    source: university textbooks
+  - en: handedness
+    vi: chiều quay
+    home: E3
+    source: translation of the English term
+    note: of circular or elliptical light, right or left as the receiver sees it
+  - en: partly polarized light
+    vi: ánh sáng phân cực một phần
+    home: E3
+    source: university textbooks
+  - en: wire grid
+    vi: lưới dây
+    home: E3
+    source: translation of the English term
+    note: a polarizer of fine parallel metal wires
+  - en: Stokes parameters
+    vi: tham số Stokes
+    home: E3
+    source: university textbooks
+  - en: rotation matrix
+    vi: ma trận quay
+    home: E3
+    source: university textbooks
+  - en: complex conjugate
+    vi: liên hợp phức
+    home: E3
+    source: university textbooks
+  - en: zero-order plate
+    vi: bản bậc không
+    home: E3
+    source: translation of the English term
+    note: a wave plate whose phase difference is less than one wave
+  - en: multi-order plate
+    vi: bản nhiều bậc
+    home: E3
+    source: translation of the English term
+    note: a wave plate whose phase difference is the design value plus a whole number of waves
+  - en: photoelasticity
+    vi: hiệu ứng quang đàn hồi
+    home: E3
+    source: university textbooks
+    note: the birefringence of a transparent material under stress
+  - en: complementary colour
+    vi: màu bù
+    home: E3
+    source: university textbooks
+  - en: organic light-emitting diode
+    vi: điốt phát quang hữu cơ
+    home: E3
+    source: translation of the English term
+    note: OLED
+  - en: sunstone
+    vi: đá mặt trời
+    home: E3
+    source: translation of the English term
+    note: a crystal that the sagas say showed the Sun to sailors under clouds
+  - en: dark level
+    vi: mức tối
+    home: E3
+    source: translation of the English term
+    note: the reading of a sensor with no signal, from leaks and room light
   - en: s-polarization
     vi: phân cực s
     home: E3
@@ -5377,6 +5543,26 @@ entries:
     home: F4
     source: university textbooks
     note: the constant D of the diffusion equation, in m^2/s, for a solute or for heat
+  - en: heat kernel
+    vi: nhân nhiệt
+    home: F4
+    source: university textbooks
+    note: the spreading Gaussian of a unit point release, from which a sum gives every other start
+  - en: thermal skin depth
+    vi: độ sâu thấm nhiệt
+    home: F4
+    source: university textbooks
+    note: the depth sqrt(2D/omega) over which a periodic swing of temperature falls by the factor e
+  - en: explicit method
+    vi: phương pháp hiện
+    home: F4
+    source: university textbooks
+    note: a step in time that computes each new grid value from old values only, with no equation to solve
+  - en: absorbance
+    vi: độ hấp thụ
+    home: F4
+    source: university textbooks
+    note: minus the logarithm of the fraction of light that passes, in proportion to the dye on the line of sight
   - en: boundary condition
     vi: điều kiện biên
     home: F4

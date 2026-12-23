@@ -1,0 +1,67 @@
+# Chapter 11, fig:mcp-intervals. Simulated levels, not measured ones (sec:mcp-coverage): the intensity ratio
+# Y = 10^(dL/10) of ex:mcp-intensity, with dL normal about 0 dB and its standard uncertainty set by the slider from
+# 0.5 dB to 5.0 dB. The 10^5 draws come from the generator of Python seeded with 1131, the same for every setting. The
+# start, 3.0 dB, is the still picture figs/F2/f2-11-intervals.py. The check values come from intensity(ul) of
+# figs/F2/_f2_11.py, and the law's interval is 1 -+ 1.959964 (ln 10 / 10) u(dL).
+inputs:
+  - key: ul
+    label:
+      en: "Standard uncertainty of the level, <var>u</var>(Δ<var>L</var>), in dB"
+      vi: "Độ bất định chuẩn của mức, <var>u</var>(Δ<var>L</var>), tính bằng đêxiben"
+    min: 0.5
+    max: 5
+    step: 0.1
+    start: 3
+readout:
+  - key: llo
+    label:
+      en: "law, lower end"
+      vi: "luật, đầu dưới"
+    digits: 3
+  - key: lhi
+    label:
+      en: "law, upper end"
+      vi: "luật, đầu trên"
+    digits: 3
+  - key: lo
+    label:
+      en: "symmetric, lower end"
+      vi: "đối xứng, đầu dưới"
+    digits: 3
+  - key: hi
+    label:
+      en: "symmetric, upper end"
+      vi: "đối xứng, đầu trên"
+    digits: 3
+  - key: slo
+    label:
+      en: "shortest, lower end"
+      vi: "ngắn nhất, đầu dưới"
+    digits: 3
+  - key: shi
+    label:
+      en: "shortest, upper end"
+      vi: "ngắn nhất, đầu trên"
+    digits: 3
+say:
+  close:
+    en: "Simulated ratios. With a small u, the output is nearly normal and the three intervals lie close together."
+    vi: "Các tỉ số mô phỏng. Khi u nhỏ, đại lượng ra gần như chuẩn và ba khoảng nằm sát nhau."
+  apart:
+    en: "Simulated ratios. The output leans to the right: the shortest interval moves towards the peak, and the law's lies too low."
+    vi: "Các tỉ số mô phỏng. Đại lượng ra lệch về bên phải: khoảng ngắn nhất dời về phía đỉnh, còn khoảng theo luật nằm quá thấp."
+  below:
+    en: "Simulated ratios. The law's interval reaches below zero, where no ratio of intensities can lie."
+    vi: "Các tỉ số mô phỏng. Khoảng theo luật vươn xuống dưới không, nơi không tỉ số cường độ nào có thể nằm."
+checks:
+  # the start, the still picture
+  - in: {}
+    out: {llo: -0.3538951667614947, lhi: 2.353895166761495, lo: 0.2562040508745078, hi: 3.846882340527203, slo: 0.11571555357154259, shi: 3.112807408969639, mean: 1.2633630781109557, sd: 0.9946842364800066, say: below}
+  - in: {ul: 0.5}
+    out: {llo: 0.7743508055397509, lhi: 1.225649194460249, lo: 0.7969498600335244, hi: 1.2517515866359905, slo: 0.7829443286958296, shi: 1.2334126594465515, say: close}
+  - in: {ul: 1}
+    out: {llo: 0.5487016110795018, lhi: 1.4512983889204982, lo: 0.6351290794074542, hi: 1.56688203464572, slo: 0.5931782080397803, shi: 1.498438577795706, say: apart}
+  - in: {ul: 2}
+    out: {llo: 0.09740322215900354, lhi: 1.9025967778409965, lo: 0.40338894750896026, hi: 2.455119310495511, slo: 0.3001784583517689, shi: 2.1680071240199297, say: apart}
+  - in: {ul: 5}
+    out: {llo: -1.256491944602491, lhi: 3.256491944602491, lo: 0.10334988242979981, hi: 9.444555119432502, slo: 0.010132024406975148, shi: 6.570277741297596, say: below}

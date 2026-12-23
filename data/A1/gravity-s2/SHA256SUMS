@@ -1,0 +1,5 @@
+af36d1d8ed21397987aa8fd6d9b1eb9cacb8293f39712c367ef0049618da59cd  extract/s-stars.csv
+de350314086b791483a761f67ef0bc59e233cf4a5fa9c5dada8a5127dde64596  extract/s2-astrometry.csv
+df39026791ebf70fa951978c8f0ee742fe3070dfe54bc82e05a4c9a9864fb4bb  extract/s2-derived.csv
+386f3694dc12d259924b7f8d1765cb816a825b2b335259f43c4bcf94ce0f8f8e  extract/s2-elements.csv
+63dd13cbf2c13e18df020ba311ef0f75db5d20c594f01227f0f6001a21887df5  extract/s2-rv.csv

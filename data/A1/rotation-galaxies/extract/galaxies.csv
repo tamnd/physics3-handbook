@@ -1,0 +1,8 @@
+galaxy,sparc_id,hubble_type,D_Mpc,e_D_Mpc,D_method,inc_deg,e_inc_deg,L36_1e9Lsun,Rdisk_kpc,MHI_1e9Msun,RHI_kpc,Vflat,e_Vflat,quality,refs,n_points,R_last_kpc
+NGC 3198,NGC3198,Sc,13.80,1.40,Cepheids,73.0,3.0,38.279,3.14,10.869,35.66,150.1,3.9,1,"Da06,Be91,Be87",43,44.08
+NGC 2403,NGC2403,Scd,3.16,0.16,tip of the red giant branch,63.0,3.0,10.041,1.39,3.199,15.11,131.2,4.9,1,"Da06,Fr02",73,20.87
+NGC 6503,NGC6503,Scd,6.26,0.31,tip of the red giant branch,74.0,2.0,12.845,2.16,1.744,14.05,116.3,2.4,1,"Be91,Be87",31,23.50
+NGC 2841,NGC2841,Sb,14.10,1.40,Cepheids,76.0,10.0,188.121,3.64,9.775,45.12,284.8,8.6,1,"Di08,Be91",50,63.64
+NGC 7331,NGC7331,Sb,14.70,1.50,Cepheids,75.0,2.0,250.631,5.02,11.067,27.01,239.0,5.4,1,"Be91,Be87",36,36.31
+UGC 2885,UGC02885,Sc,80.60,8.06,Hubble flow,64.0,4.0,403.525,11.40,40.075,74.24,289.5,12.0,1,"Sa96,RA85",19,74.07
+DDO 154,DDO154,Im,4.04,0.20,tip of the red giant branch,64.0,3.0,0.053,0.37,0.275,4.96,47.0,1.0,2,"Be91,CB89",12,5.92

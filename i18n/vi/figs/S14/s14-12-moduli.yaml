@@ -1,0 +1,8 @@
+# The labels of figs/S14/s14-12-moduli.py in Vietnamese.
+'steel': 'thép'
+'copper': 'đồng'
+'aluminium': 'nhôm'
+'bone, pulled': 'xương, khi kéo'
+'nylon': 'ni lông'
+'tendon': 'gân'
+"Six horizontal bars on a log scale of Young's modulus in gigapascals, with marks at 0.1, 1, 10, 100 and 1000. From the top: steel, about 200; copper, about 110; aluminium, about 70; bone, pulled, about 16; nylon, about 5; tendon, 1. All bars start at 0.1. The bars of steel, copper and aluminium are darker; the other three are lighter.": 'Sáu thanh nằm ngang trên thang lôga của suất Young tính bằng gigapascal, với các vạch ở 0,1, 1, 10, 100 và 1000. Từ trên xuống: thép, khoảng 200; đồng, khoảng 110; nhôm, khoảng 70; xương, khi kéo, khoảng 16; ni lông, khoảng 5; gân, 1. Mọi thanh đều bắt đầu ở 0,1. Các thanh của thép, đồng và nhôm đậm hơn; ba thanh còn lại nhạt hơn.'
