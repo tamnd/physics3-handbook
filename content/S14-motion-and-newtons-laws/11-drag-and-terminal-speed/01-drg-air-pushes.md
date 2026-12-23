@@ -18,7 +18,7 @@ A hand held out of the window of a car that moves to the right, seen from the si
 
 ## Drag grows with speed
 
-Measurements in wind tunnels show how the drag on a car, a ball or a cyclist depends on the speed. At twice the speed, the drag is about four times as large, and at three times the speed it is about nine times as large. So the drag grows with the square of the speed. A rough picture shows why. At twice the speed, the body meets twice as much air in each second. It must also give each bit of air twice the push to get it out of the way.
+How does the drag change when a car goes faster? Measurements in wind tunnels on cars, balls and cyclists give the answer. At twice the speed, the drag is about four times as large, and at three times the speed it is about nine times as large. So the drag grows with the square of the speed, and a rough picture shows why. At twice the speed, the body meets twice as much air in each second. It must also give each bit of air twice the push to get it out of the way.
 
 For a body of everyday size that moves through air at more than about a metre per second, the drag follows the model
 
@@ -57,7 +57,7 @@ The example explains a fact of the road. At a steady speed the engine must push 
 
 Two bodies at the same speed can feel drags of different sizes. The drag factor grows with the area that the body shows to the air: a large lorry has a larger $b$ than a small car. It also depends on the shape. A smooth, rounded front and a long, tapered back let the air flow past with little push, and such a shape is called streamlined. A flat plate that faces the air has a much larger $b$ than a streamlined body of the same front area.
 
-A cyclist changes $b$ with her body, @fig:drg-cyclist. Sitting upright, she shows a large area to the air, and her drag factor is about \qty{0.3}{kg/m}. Crouched low over the handlebars, she shows less area, and her drag factor falls to about \qty{0.2}{kg/m}. At \qty{10}{m/s} the drag then falls from about \qty{30}{N} to \qty{20}{N}. On a level road at this speed the drag is most of what holds her back, so racing cyclists crouch.
+Why do racing cyclists crouch so low? A cyclist changes $b$ with her body, as @fig:drg-cyclist shows. Sitting upright, she shows a large area to the air, and her drag factor is about \qty{0.3}{kg/m}. Crouched low over the handlebars, she shows less area, and her drag factor falls to about \qty{0.2}{kg/m}. At \qty{10}{m/s} the drag then falls from about \qty{30}{N} to \qty{20}{N}. On a level road at this speed the drag is most of what holds her back, so a lower drag lets her ride faster.
 
 ::: figure fig:drg-cyclist {fig=s14-11-cyclist width=1}
 A cyclist at the same speed in still air, with the drag of the air on her, to one scale. (a) Sitting upright. (b) Crouched low over the handlebars. Look at the area that she shows to the air, and at the length of the drag arrow.

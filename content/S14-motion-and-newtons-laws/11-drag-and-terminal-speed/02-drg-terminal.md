@@ -8,7 +8,7 @@ Drop a badminton shuttlecock from above your head. It turns cork first, speeds u
 
 Take down as the positive direction. Two forces act on the falling shuttlecock: its weight $F_g = mg$ (@eq:wgt-weight), down, and the drag of the air $F_D = b v^2$, up, against its velocity. The weight stays the same during the fall, but the drag grows with the speed. So the net force down, $F_\text{net} = mg - b v^2$, shrinks as the shuttlecock speeds up. @fig:drg-fall-fbd shows the free-body diagram at three moments.
 
-At the release the speed is zero, so there is no drag. The net force is the weight, and the acceleration is $g$, as in free fall. Midway, at about \qty{5}{m/s}, the drag has grown to half the weight. The net force is half the weight, and the acceleration is $g/2$: the shuttlecock still speeds up, but more slowly. Later the drag equals the weight. The net force is then zero, the acceleration is zero, and the speed stops growing.
+What happens to these two forces during the fall? At the release the speed is zero, so there is no drag. The net force is the weight, and the acceleration is $g$, as in free fall. Midway, at about \qty{5}{m/s}, the drag has grown to half the weight. The net force is half the weight, and the acceleration is $g/2$: the shuttlecock still speeds up, but more slowly. Later the drag equals the weight. The net force is then zero, the acceleration is zero, and the speed stops growing.
 
 ::: figure fig:drg-fall-fbd {fig=s14-11-fall-fbd width=1 interactive=drg-fall}
 The free-body diagram of a falling shuttlecock at three moments, with the forces to one scale. (a) At the release: the weight only. (b) Midway: the drag of the air is half the weight. (c) At the terminal speed: the drag equals the weight. Look at how the drag arrow grows while the weight arrow stays the same.
@@ -27,7 +27,7 @@ Divide both sides by $b$ to get $v_t^2 = mg/b$. The speed $v_t$ is not negative,
 $$ v_t = \sqrt{\frac{m g}{b}} . $$ {#eq:drg-terminal}
 :::
 
-The formula says two things that you can test. A heavier body of the same size and shape, with the same $b$, has a larger terminal speed. But four times the mass gives only twice the speed, because of the square root. And a body with a larger drag factor, such as a skydiver who spreads her arms, falls more slowly. For the shuttlecock, @eq:drg-terminal gives \qty{7.00}{m/s}, close to the speed of a real one.
+The formula says two things that you can test with paper cases or balls. A heavier body of the same size and shape, with the same $b$, has a larger terminal speed. But four times the mass gives only twice the speed, because of the square root. And a body with a larger drag factor, such as a skydiver who spreads her arms, falls more slowly. For the shuttlecock, @eq:drg-terminal gives \qty{7.00}{m/s}, close to the speed of a real one.
 
 ::: example ex:drg-skydiver (The terminal speed of a skydiver)
 A skydiver of mass $m = \qty{80}{kg}$, with her gear, falls belly down with her arms and legs spread. Her drag factor is $b = \qty{0.25}{kg/m}$. Find her terminal speed.
@@ -95,7 +95,7 @@ Keep going, and the steps trace out the whole fall, @fig:drg-vt-curve. The graph
 The velocity-time graph of the falling shuttlecock. The dots come from steps of \qty{0.1}{s}, as in the table; the curve comes from steps of \qty{0.001}{s}. The dashed line is the terminal speed, and the straight grey line is a fall with no air. Look at how the dots lie a little above the curve.
 :::
 
-The steps of \qty{0.1}{s} give a result a little too high. In each step the table uses the acceleration at the start, the largest value in the step, because the drag grows during the step. A smaller step makes this error smaller. At $t = \qty{0.6}{s}$, steps of \qty{0.1}{s} give \qty{4.98}{m/s}, steps of \qty{0.05}{s} give \qty{4.89}{m/s}, and steps of \qty{0.001}{s} give \qty{4.81}{m/s}. A computer takes thousands of small steps in a moment; this is how the curve of the figure was drawn.
+Why do the dots lie above the curve? In each step the table uses the acceleration at the start, the largest value in the step, because the drag grows during the step. So the steps of \qty{0.1}{s} give a speed a little too high, and a smaller step makes this error smaller. At $t = \qty{0.6}{s}$, steps of \qty{0.1}{s} give \qty{4.98}{m/s}, steps of \qty{0.05}{s} give \qty{4.89}{m/s}, and steps of \qty{0.001}{s} give \qty{4.81}{m/s}. A computer takes thousands of small steps in a moment; this is how the curve of the figure was drawn.
 
 ::: check chk:drg-terminal
 1. A body falls at its terminal speed. What is the net force on it, and what is its acceleration?

@@ -8,7 +8,7 @@ The chapter opening asked how fast a raindrop falls. With no air, a drop from a 
 
 Go back to the Predict of the chapter opening. A stack of four nested cases has the same size and shape as one case, because the cases fit inside each other. The air meets the same outline, so the stack has the same drag factor $b$. But it has four times the mass, and so four times the weight.
 
-At its terminal speed each body falls with the drag equal to its weight. The stack needs four times the drag, and by @eq:drg-quadratic twice the speed gives four times the drag. So the stack falls at twice the speed of one case, not four times as fast and not at the same speed. @fig:drg-stacked shows the forces at the terminal speed.
+So how fast does the stack fall? At its terminal speed each body falls with the drag equal to its weight. The stack needs four times the drag, and by @eq:drg-quadratic twice the speed gives four times the drag. So the stack falls at twice the speed of one case, not four times as fast and not at the same speed. @fig:drg-stacked shows the forces at the terminal speed.
 
 ::: figure fig:drg-stacked {fig=s14-11-stacked width=0.9}
 One paper case and a stack of four at their terminal speeds, with the forces to one scale. On each body the drag of the air equals the weight. Look at the forces on the stack: they are four times as long, but its velocity arrow is only twice as long.
@@ -67,13 +67,13 @@ In 1949 Ross Gunn and Gilbert Kinzer let single drops of water fall through stil
 The terminal speed of raindrops against their diameter: the measurements of Gunn and Kinzer [@gunn1949], with error bars, and the model of a ball with $F_D = b v^2$. Look at where the points leave the curve, at the small drops and at the large drops.
 :::
 
-The model fits the drops from about \qty{2}{mm} to \qty{3}{mm} across within a few percent. Large drops fall more slowly than the model says. A large drop flattens into the shape of a bun, which has a larger cross-section than a ball of the same water. So the drag factor grows faster than the model says, and the terminal speed levels off near \qty{9}{m/s}. Drops of more than about \qty{6}{mm} break up in their fall.
+Where does the model of a ball work, and where does it fail? It fits the drops from about \qty{2}{mm} to \qty{3}{mm} across within a few percent. Large drops fall more slowly than the model says. A large drop flattens into the shape of a bun, which has a larger cross-section than a ball of the same water. So the drag factor grows faster than the model says, and the terminal speed levels off near \qty{9}{m/s}. Drops of more than about \qty{6}{mm} break up in their fall.
 
 Small drops also fall more slowly than the model. A drizzle drop \qty{0.5}{mm} across falls at \qty{2.06}{m/s}, while the model gives \qty{3.30}{m/s}. The model $F_D = b v^2$ fails here, as @sec:drg-air-pushes warned: it holds only for bodies that move fast enough.
 
 ## Slow and small bodies
 
-For a slow, small body, such as a drop of fog, a grain of dust or a grain of pollen, the drag follows another rule. It grows in proportion to the speed: twice the speed gives twice the drag, not four times. This drag also points against the velocity and grows with the speed. So such a body also reaches a terminal speed, a tiny one. A drop of fog falls so slowly that the air holds it up for a long time, and a light breeze carries it along. Volume M1 treats this linear drag in its Chapter 4 and shows where each of the two rules holds.
+For a slow, small body, such as a drop of fog, a grain of dust or a grain of pollen, the drag follows another rule. It grows in proportion to the speed: twice the speed gives twice the drag, not four times. This drag also points against the velocity and grows with the speed. Does such a body also reach a terminal speed? It does, but a tiny one. A drop of fog falls so slowly that the air holds it up for a long time, and a light breeze carries it along. Volume M1 treats this linear drag in its Chapter 4 and shows where each of the two rules holds.
 
 ## A skydiver and a parachute
 
