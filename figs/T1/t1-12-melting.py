@@ -69,7 +69,7 @@ def melting(a, b):
     f.point(T3 - 273.15, melt_ice3(T3) / 1e6, color="series1", r=1.9)
     a.text(f(-15, 40), "ice Ih", pos="center")
     a.text(f(-5, 170), "liquid", pos="center")
-    a.text(f(-24.4, 228), "ice III", pos="center", size="footnotesize")
+    a.text(f(-19.4, 233.5), "ice III", pos="right", gap=2, size="footnotesize", halo=True)
     a.caption = "the whole line"
     g = ph.Frame(b, (-1.2, 0), (0, 15), box=(0, 0, 2.0, 1.6))
     g.axes(r"\theta", "p", r"^\circ\mathrm{C}", r"\mathrm{MPa}", xticks=[-1.2, -0.8, -0.4, 0],

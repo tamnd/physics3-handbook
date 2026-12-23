@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.4pt" height="146.58pt" viewBox="0 0 373.4 146.58">
 <!-- figure t1-12-melting from figs/T1/t1-12-melting.py, function melting; fig:phs-melting -->
-<metadata id="m3-figure">{"name": "t1-12-melting", "source": "figs/T1/t1-12-melting.py", "function": "melting", "labels": ["fig:phs-melting"], "sha256": "f149a6c58cdfe25917e556de51e0dc4223c8f11515c92681c20296a4996e9aa8", "alt": "Two graphs of the melting pressure of ice in megapascals against the temperature in degrees Celsius. (a) From minus 25 to 0 degrees and from 0 to 240 megapascals. The line of ice Ih rises from 0 at 0 degrees to the left, bending upward, to a dot at minus 22.0 degrees and 208.6 megapascals, where ice III begins; a short steep line of ice III goes up and to the right from the dot. Ice Ih lies below the line and liquid water above it. A dashed straight line with the slope at the triple point leaves the curve and runs above it, reaching 220 megapascals near minus 16 degrees. (b) From minus 1.2 to 0 degrees and from 0 to 15 megapascals. The curve and the dashed line nearly coincide. Dots on the curve mark the skate, 7.6 megapascals at minus 0.57 degrees, the bed of a glacier 1 kilometre thick, 9.0 megapascals at minus 0.68 degrees, and 13.2 megapascals at minus 1 degree."}</metadata>
+<metadata id="m3-figure">{"name": "t1-12-melting", "source": "figs/T1/t1-12-melting.py", "function": "melting", "labels": ["fig:phs-melting"], "sha256": "3dd7814be4c71433e80343b199dfa20144e0f9a5fe1452b2ae3f2c4136356d8f", "alt": "Two graphs of the melting pressure of ice in megapascals against the temperature in degrees Celsius. (a) From minus 25 to 0 degrees and from 0 to 240 megapascals. The line of ice Ih rises from 0 at 0 degrees to the left, bending upward, to a dot at minus 22.0 degrees and 208.6 megapascals, where ice III begins; a short steep line of ice III goes up and to the right from the dot. Ice Ih lies below the line and liquid water above it. A dashed straight line with the slope at the triple point leaves the curve and runs above it, reaching 220 megapascals near minus 16 degrees. (b) From minus 1.2 to 0 degrees and from 0 to 15 megapascals. The curve and the dashed line nearly coincide. Dots on the curve mark the skate, 7.6 megapascals at minus 0.57 degrees, the bed of a glacier 1 kilometre thick, 9.0 megapascals at minus 0.68 degrees, and 13.2 megapascals at minus 1 degree."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -279,15 +279,16 @@
 <use xlink:href="#glyph-3-4" x="121.558" y="45.492"/>
 <use xlink:href="#glyph-3-12" x="123.981" y="45.492"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 77.87 13.3 L 56.43 13.3 C 55.88 13.3 55.44 13.74 55.44 14.29 L 55.44 21.16 C 55.44 21.71 55.88 22.15 56.43 22.15 L 77.87 22.15 C 78.42 22.15 78.87 21.71 78.87 21.16 L 78.87 14.29 C 78.87 13.74 78.42 13.3 77.87 13.3 Z M 77.87 13.3 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="20.537" y="22.805"/>
-<use xlink:href="#glyph-3-5" x="22.96" y="22.805"/>
-<use xlink:href="#glyph-3-6" x="26.787" y="22.805"/>
+<use xlink:href="#glyph-3-4" x="56.928" y="20.572"/>
+<use xlink:href="#glyph-3-5" x="59.351" y="20.572"/>
+<use xlink:href="#glyph-3-6" x="63.178" y="20.572"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="33.019" y="22.805"/>
-<use xlink:href="#glyph-3-7" x="35.674" y="22.805"/>
-<use xlink:href="#glyph-3-7" x="38.329" y="22.805"/>
+<use xlink:href="#glyph-3-7" x="69.409" y="20.572"/>
+<use xlink:href="#glyph-3-7" x="72.065" y="20.572"/>
+<use xlink:href="#glyph-3-7" x="74.72" y="20.572"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-13" x="56.527" y="139.041"/>
