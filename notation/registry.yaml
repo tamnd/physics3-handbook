@@ -1376,11 +1376,11 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      - scope: E1/13-em-waves
+        meaning: the momentum that a wave carries
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the power per unit volume
-      - scope: E1/13-em-waves
-        meaning: the momentum that a wave carries
       - scope: F3/05-gradient
         meaning: the pressure
       # Q1 chapter 2, Energy and momentum of light and fast particles
@@ -2238,12 +2238,12 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
-      # B1 chapter 6, Cooking
-      - scope: B1/06-cooking
-        meaning: the radius of the runny core of an egg
       # A1 chapter 6, section 06 (part D)
       - scope: A1/06-distances-to-the-stars
         meaning: the angle of a direction from the axis of a camera
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the radius of the runny core of an egg
       - scope: F3/01-vectors-complex
         meaning: the length of a vector
       # F3 chapter 4, Multiple integrals
@@ -2440,9 +2440,6 @@ symbols:
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
-      # B1 chapter 6, Cooking
-      - scope: B1/06-cooking
-        meaning: the distance between two hot spots next to each other
       # F2 chapter 5, The uncertainty budget
       - scope: F2/05-uncertainty-budget
         meaning: 'the length of the thread, from the pivot to the top of the bag'
@@ -2459,6 +2456,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the length of the push of the legs'
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the distance between two hot spots next to each other
   - latex: '\tilde{y}'
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
