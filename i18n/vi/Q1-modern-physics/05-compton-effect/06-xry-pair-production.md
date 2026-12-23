@@ -1,12 +1,12 @@
 ---
 title: "Sự tạo cặp và sự huỷ cặp"
 source: content/Q1-modern-physics/05-compton-effect/06-xry-pair-production.md
-source_hash: "1c0e522f"
+source_hash: "2314e398"
 translator: agent
 reviewed_by: ""
 ---
 
-Ánh sáng có thể biến thành vật chất không? Photon $\qty{1.022}{MeV}$ mang đúng năng lượng nghỉ của hai electron, nên năng lượng không ngăn cản điều đó. Nhưng điện tích cũng phải bảo toàn, nên photon chỉ có thể tạo ra electron cùng với hạt mang điện tích ngược dấu. Mục này kể hạt ấy được tìm thấy năm 1932 ra sao và vì sao photon cần có hạt nhân ở gần. Sau đó mục này xét quá trình ngược lại, mà các bệnh viện ngày nay vẫn dùng.
+Photon $\qty{1.022}{MeV}$ mang đúng năng lượng nghỉ của hai electron, nên năng lượng không cấm ánh sáng biến thành vật chất. Nhưng điện tích cũng phải bảo toàn, nên photon chỉ có thể tạo ra electron cùng với một hạt mang điện tích ngược dấu. Ta sẽ kể hạt ấy được tìm thấy năm 1932 ra sao, và vì sao photon cần có hạt nhân ở gần. Sau đó ta xét quá trình ngược lại, mà các bệnh viện ngày nay vẫn dùng.
 
 ## Positron của Anderson
 
@@ -34,7 +34,7 @@ $$
 
 ## Ánh sáng thành vật chất
 
-Photon biến thành electron và positron gọi là **sự tạo cặp**. Tia gamma không để lại vết trong buồng mây. Vì thế cặp hạt hiện ra như hai vết chung điểm đầu rồi cong tách xa nhau.
+Tia gamma không để lại vết trong buồng mây. Nên khi nó biến thành electron và positron, ta thấy hai vết xuất phát từ cùng một điểm rồi cong tách xa nhau. Sự biến đổi photon thành cặp hạt như vậy gọi là **sự tạo cặp**.
 
 Photon không thể tự làm việc này trong không gian trống. Năng lượng và động lượng của nó thoả mãn $E = pc$, và cặp hạt phải mang cùng động lượng $p$. Theo @eq:fst-energy-momentum, hai vật có tổng khối lượng $2m_\mathrm{e}$ và động lượng $p$ có năng lượng ít nhất là $\sqrt{(pc)^2 + (2m_\mathrm{e}c^2)^2}$, lớn hơn $pc$. Vậy năng lượng và động lượng không thể cùng được bảo toàn. Hạt nhân ở gần đường đi nhận phần động lượng chênh lệch, @fig:xry-pair.
 
@@ -75,7 +75,7 @@ Máy chụp cắt lớp phát xạ positron, gọi tắt là PET, dùng cặp ph
 Máy PET nhìn dọc theo trục của vòng đầu dò. Hai photon của một lần huỷ cặp đến hai đầu dò đối diện; đường nét đứt giữa chúng là đường đáp ứng. Hiệu thời điểm đến của chúng đặt điểm huỷ cặp cách trung điểm của đường một khoảng $\Delta x$.
 :::
 
-Máy hiện đại còn đo thời điểm đến của hai photon. Nếu điểm huỷ cặp cách trung điểm của đường một khoảng $\Delta x$, một photon đi xa hơn photon kia $2\Delta x$, nên đến muộn hơn $\Delta t = 2\Delta x/c$. Khi đó
+Máy hiện đại còn đo thời điểm đến của hai photon. Nếu điểm huỷ cặp cách trung điểm của đường một khoảng $\Delta x$, thì một photon đi xa hơn photon kia $2\Delta x$. Vì thế nó đến muộn hơn $\Delta t = 2\Delta x/c$. Khi đó
 $$
 \Delta x = \frac{c\,\Delta t}{2}.
 $$ {#eq:xry-pet}

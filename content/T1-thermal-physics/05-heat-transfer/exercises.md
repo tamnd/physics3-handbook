@@ -73,3 +73,55 @@ The temperature of two equal cans of water against the time, one in still air an
 ::: exercise exr:htr-can {level=2 kind=data}
 Two equal cans, each with \qty{0.33}{kg} of water and a surface of \qty{0.030}{m^2}, cool from \qty{60}{°C} (@fig:htr-exr-can). (a) Read from the figure how long each can takes to lose half of its excess over the room. (b) Find the two time constants. (c) Find $h$ for still air and for the fan. (d) How long would each can take to cool from \qty{60}{°C} to \qty{25}{°C}?
 :::
+
+## Radiation
+
+::: figure fig:htr-exr-frost {fig=t1-05-exr-frost width=0.8}
+Two cars on a clear and calm night, one in the open and one under a roof. The air is at \qty{3}{°C}. The arrows are the radiation that leaves the roof of each car and the radiation that falls on it. For @exr:htr-frost.
+:::
+
+::: exercise exr:htr-frost {level=2 kind=computation}
+In the morning the car in the open has frost on its roof, and the other has none (@fig:htr-exr-frost). Yet the air never fell below \qty{3}{°C}. A clear sky sends down as much radiation as a black body at \qty{-18}{°C}, a model value. The roof has $\varepsilon = 0.90$ and is insulated from below. (a) Find the net flux density that it radiates when it is at \qty{3}{°C}. (b) The air warms the roof with $h = \qty{5}{W/(m^2 K)}$. Show that the two flows balance near \qty{-6}{°C}. (c) Why is there no frost under the other roof? (d) Why is there none on a windy night?
+:::
+
+::: exercise exr:htr-ir-pan {level=2 kind=data}
+A cook reads four things in a kitchen at \qty{21}{°C} with an infrared thermometer set to 0.95. The water in a steel pot shows \qty{88}{°C}, the bright outside of the pot \qty{33}{°C}, a wooden spoon in the water \qty{84}{°C}, and an ice cube \qty{-3}{°C}. (a) Which reading is wrong, and why? (b) Assume that the steel is as hot as the water. Find its emissivity, with the balance of @lab:htr-cup-cooling. (c) The cook turns the device setting to this emissivity and reads the pot again. What does it show now? (d) Why is it better to read a piece of tape than to change the setting?
+:::
+
+::: exercise exr:htr-shield {level=3 kind=derivation}
+Two large parallel walls face each other in a vacuum. They are at $T_1$ and $T_2$, and both have the emissivity $\varepsilon$, so each reflects the share $1 - \varepsilon$ of what falls on it. (a) Let $J_1$ and $J_2$ be all the radiation that leaves the first and the second wall per square metre, sent out and reflected. Write an equation for each. (b) Show that the net flux density is
+$$ q = \frac{\sigma\,(T_1^4 - T_2^4)}{2/\varepsilon - 1} . $$
+(c) A thin sheet of the same metal is hung between the walls and touches neither. By what factor does the flow fall? (d) Spacecraft are wrapped in twenty such sheets. What do they gain?
+:::
+
+## The heat equation
+
+::: figure fig:htr-exr-rod {fig=t1-05-exr-rod width=0.8}
+The temperature along an aluminium rod at one moment, a short time after its middle was heated. The dashed line touches the curve at B. For @exr:htr-rod.
+:::
+
+::: exercise exr:htr-rod {level=1 kind=data}
+@fig:htr-exr-rod shows the temperature along an insulated aluminium rod, with $k = \qty{237}{W/(m.K)}$. (a) Say for each of the places A, B and C whether it is warming, cooling or neither at this moment. (b) At which of the three is the heat flux density largest? Read the slope of the dashed line and find it. (c) Sketch the curve as it looks a little later, and after a long time.
+:::
+
+::: exercise exr:htr-pipe {level=1 kind=context}
+In a cold country the surface of the ground has a mean of \qty{5}{°C} over the year and swings by \qty{15}{K} up and down. Take dry soil with $\ell = \qty{1.9}{m}$ for the year. (a) What is the lowest temperature at the surface? (b) How deep must a water pipe lie so that it never freezes? (c) How long after the coldest day at the surface is the pipe in the greatest danger?
+:::
+
+::: exercise exr:htr-well {level=2 kind=estimation}
+(a) Show from @eq:htr-ground that at the depth $\pi\ell$ the ground is warmest when the surface is coldest. (b) Estimate this depth in dry soil for the year and for the day. (c) What share of the swing at the surface is left there? (d) The soil is wet, and its $D$ is twice as large. How deep must a well be now for its water to be warmest in midwinter?
+:::
+
+## The lab
+
+::: exercise exr:htr-lab-scale {level=2 kind=data}
+In the run of @lab:htr-cup-cooling the open mug was \qty{8}{g} lighter after \qty{90}{min}, on a scale that shows whole grams. To evaporate \qty{1}{kg} of water at these temperatures takes \qty{2.36}{MJ}. (a) How much heat did the vapour take? (b) Use the table to find all the heat that the open mug lost, with $C = \qty{1270}{J/K}$. (c) What share of it went into evaporation? Give an uncertainty from the step of the scale. (d) Does this agree with the shares of @fig:htr-lab-share?
+:::
+
+::: figure fig:htr-exr-oil {fig=t1-05-exr-oil width=0.85}
+Three equal mugs of water that cool from \qty{70}{°C} in a room at \qty{21}{°C}: one open, one with a lid, and one with a thin film of cooking oil on the water. Simulated readings, for @exr:htr-oil.
+:::
+
+::: exercise exr:htr-oil {level=2 kind=context}
+Two friends argue about the lid of @lab:htr-cup-cooling. One says that it works like a blanket and holds the warm air in. The other says that it stops the vapour. They pour a few drops of cooking oil on a third mug (@fig:htr-exr-oil). (a) How long does each mug take to fall from \qty{70}{°C} to \qty{50}{°C}? (b) Who is right? (c) Use the times to estimate the share of evaporation in the loss of the open mug over this range. (d) A bowl of hot soup with drops of fat on it burns the tongue long after clear soup has cooled. Why?
+:::

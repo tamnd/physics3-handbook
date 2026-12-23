@@ -31,12 +31,12 @@ ALT = ("(a) A plane with the axes Re s and Im s; the half to the left of the ver
 
 @figure("f4-05-pole-response", size=(FULL, 2.0), panels=2, ratios=(0.8, 1.5), share=False, alt=ALT)
 def pole_response(a, b):
-    a.view(-1.8, 2.5, -2.8, 3.3)
-    a.region([(-1.6, -2.5), (0.0, -2.5), (0.0, 2.5), (-1.6, 2.5)], color="muted", k=0.85)
-    splane(a, -1.6, 1.2, -2.5, 2.5, xticks=[-1, 1], yticks=[-2, 2], zero="", yside="right")
+    a.view(-2.2, 2.5, -2.8, 3.3)
+    a.region([(-2.0, -2.5), (0.0, -2.5), (0.0, 2.5), (-2.0, 2.5)], color="muted", k=0.85)
+    splane(a, -2.0, 1.2, -2.5, 2.5, xticks=[-1, 1], yticks=[-2, 2], zero="", yside="right")
     for y in (OM, -OM):
         cross(a, (SIG, y), 0.13)
-    a.text((-0.85, 1.0), "stable", size="small")
+    a.text((-1.0, 1.0), "stable", size="small")
     a.caption = "the poles $\\sigma \\pm i\\omega$"
 
     f = ph.Frame(b, (0, 20), (-0.5, 0.5), box=(0, 0, 3.0, 1.6))

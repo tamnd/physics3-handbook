@@ -44,7 +44,7 @@ A small heavy ball sits on top of a light stick of length $l = \qty{2.4525}{m}$,
 
 *Estimate.* With $g = \qty{9.81}{m/s^2}$, $g/l = \qty{4.00}{s^{-2}}$. Gravity pulls the ball further from the vertical, so the tilt should grow like $e^{2t}$ with $t$ in seconds. If $\theta \approx \tfrac{1}{2}\theta_0 e^{2t}$, the factor $100$ needs $e^{2t} \approx 200$, so $t \approx \ln(200)/2 \approx \qty{2.6}{s}$.
 
-*Solution.* At rest, $s^2\,\Theta = 4\,\Theta + U$, so $H(s) = 1/(s^2 - 4)$, with poles at $s = \pm\qty{2}{s^{-1}}$. The pole at $+2$ lies in the right half plane, so the stick is unstable. For the free fall from $\theta_0$ the starting values enter through @eq:lpl-second:
+*Solution.* Here $\Theta(s)$ is the transform of the tilt, not the step $\Theta(t)$ of Chapter 4. At rest, $s^2\,\Theta = 4\,\Theta + U$, so $H(s) = 1/(s^2 - 4)$, with poles at $s = \pm\qty{2}{s^{-1}}$. The pole at $+2$ lies in the right half plane, so the stick is unstable. For the free fall from $\theta_0$ the starting values enter through @eq:lpl-second:
 $$ s^2\Theta - s\,\theta_0 - 4\,\Theta = 0 , \qquad \Theta = \frac{s\,\theta_0}{s^2 - 4} = \frac{\theta_0}{2}\Bigl(\frac{1}{s - 2} + \frac{1}{s + 2}\Bigr) . $$
 So $\theta(t) = \theta_0\cosh 2t$. It reaches $100\,\theta_0$ at $t = \operatorname{arccosh}(100)/2 = \qty{2.6491}{s}$ (@fig:lpl-unstable).
 

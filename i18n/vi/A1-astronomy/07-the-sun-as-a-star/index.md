@@ -1,7 +1,7 @@
 ---
 title: Mặt Trời, một ngôi sao
 source: content/A1-astronomy/07-the-sun-as-a-star/index.md
-source_hash: 55d56a5d
+source_hash: ebdb167c
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 Mặt Trời ngày 8 tháng 5 năm 2024 lúc 00:00 UT, do Đài quan sát Động lực học Mặt Trời (SDO) ghi lại [@pesnell2012]. (a) Ảnh trong ánh sáng nhìn thấy của thiết bị HMI [@scherrer2012], đã khử hiện tượng tối dần về phía mép. Nhóm vết đen lớn 13664 nằm phía nam tâm đĩa. (b) Ảnh chụp sáu phút sau ở $\qty{17.1}{nm}$ của thiết bị AIA [@lemen2012], tức ánh sáng của ion sắt trong khí ở khoảng $\qty{6e5}{K}$. Ảnh vẽ dạng âm bản, nên khí sáng nhất lại tối nhất: những vòng khí nóng vươn lên phía trên các nhóm vết đen. Cả hai ảnh được vẽ từ bản sao cỡ nhỏ của ảnh xem trước [@sdo2026]. Ảnh do NASA/SDO và các nhóm khoa học AIA, EVE và HMI cung cấp.
 :::
 
-Mỗi giây Mặt Trời phát ra khoảng $\qty{3.8e26}{J}$ dưới dạng ánh sáng, và công suất này gần như không đổi suốt hàng tỉ năm. Ta biết điều đó vì những hạt đá trên Trái Đất còn mang dấu vết của nước lỏng từ 4,4 tỉ năm trước. Thế nhưng một đám lửa to bằng Mặt Trời sẽ cháy hết chỉ trong vài nghìn năm. Vậy Mặt Trời là gì? @fig:str-opening chụp Mặt Trời hai lần trong cùng một ngày, ở hai loại ánh sáng. Trong ánh sáng nhìn thấy, nó là cái đĩa nhẵn với vài vết tối. Trong vùng tử ngoại xa, khí nóng treo thành những vòng ngay phía trên các vết ấy.
+Mỗi giây Mặt Trời phát ra khoảng $\qty{3.8e26}{J}$ dưới dạng ánh sáng, và công suất này gần như không đổi suốt hàng tỉ năm. Ta biết điều đó vì những hạt đá trên Trái Đất còn mang dấu vết của nước lỏng từ 4,4 tỉ năm trước. Thế nhưng một đám lửa to bằng Mặt Trời sẽ cháy hết chỉ trong vài nghìn năm, vậy Mặt Trời là gì? @fig:str-opening chụp Mặt Trời hai lần trong cùng một ngày, ở hai loại ánh sáng. Trong ánh sáng nhìn thấy, nó là cái đĩa nhẵn với vài vết tối. Trong vùng tử ngoại xa, khí nóng treo thành những vòng ngay phía trên các vết ấy.
 
-Câu hỏi của chương này là: điều gì giữ cho Mặt Trời sáng suốt hàng tỉ năm? Muốn trả lời, ta phải biết mình đang hỏi về cái gì. Vì vậy trước hết ta đo Mặt Trời như một ngôi sao, bằng các công cụ của những chương trước. Công suất có được từ thông lượng ở Chương 4 và đơn vị thiên văn ở Chương 3. Kích thước có được từ góc nhìn, khối lượng từ quỹ đạo Trái Đất, và nhiệt độ từ định luật vật đen. Có những con số này rồi, ta thử ba nguồn năng lượng, và hai trong số đó thất bại.
+Chương này hỏi điều gì giữ cho Mặt Trời sáng suốt hàng tỉ năm. Muốn trả lời, trước hết ta phải hiểu chính Mặt Trời, nên ta đo nó như một ngôi sao bằng các công cụ của những chương trước. Công suất có được từ thông lượng ở Chương 4 và đơn vị thiên văn ở Chương 3. Kích thước có được từ góc nhìn, khối lượng từ quỹ đạo Trái Đất, và nhiệt độ từ định luật vật đen. Có những con số này rồi, ta thử ba nguồn năng lượng, và hai trong số đó thất bại.
 
-Ta bắt đầu từ phía trên không khí, nơi @sec:str-solar-constant đo thông lượng ánh sáng Mặt Trời và đổi nó thành độ trưng của Mặt Trời. Sau đó @sec:str-size-mass-temp tìm bán kính, khối lượng, khối lượng riêng trung bình và nhiệt độ bề mặt. Có các số liệu ấy trong tay, @sec:str-energy-source xác định tuổi Trái Đất và hỏi ngọn lửa hóa học hay sự co lại chậm chạp có thể nuôi Mặt Trời bao lâu. Không nguồn nào trụ được, và Eddington đã chỉ sang hướng khác: khối lượng của nguyên tử. Các mục sau đi theo phản ứng nhiệt hạch hiđrô trong lõi, nhìn vào bên trong và lên bề mặt Mặt Trời, rồi làm bài thực hành đo xem Mặt Trời quay nhanh đến đâu.
+Ta bắt đầu từ phía trên không khí, nơi @sec:str-solar-constant đo thông lượng ánh sáng Mặt Trời và đổi nó thành độ trưng của Mặt Trời. Sau đó @sec:str-size-mass-temp tìm bán kính, khối lượng, khối lượng riêng trung bình và nhiệt độ bề mặt. Có các số liệu ấy trong tay, @sec:str-energy-source xác định tuổi Trái Đất và hỏi ngọn lửa hóa học hay sự co lại chậm chạp có thể nuôi Mặt Trời bao lâu. Không nguồn nào trụ được, và Eddington đã chỉ sang hướng khác: khối lượng của nguyên tử. Các mục sau đi theo phản ứng nhiệt hạch hiđrô trong lõi, nhìn vào bên trong và lên bề mặt Mặt Trời. Sau đó một bài thực hành đo xem Mặt Trời quay nhanh đến đâu.
 
 ## Mục tiêu
 

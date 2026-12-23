@@ -13,7 +13,7 @@ Khi bình phương kiểm tra đồng thời mô hình và các $u$ đã nêu, n
 :::
 
 ::: misconception mis:gof-small-good (Khi bình phương nhỏ luôn là tin tốt)
-Một khi bình phương thấp hơn $\nu$ nhiều cũng hiếm như một khi bình phương cao hơn $\nu$ nhiều, và nó có những nguyên nhân riêng. Đây là lời giải cho câu hỏi thứ hai của phần Dự đoán. Khi bình phương rút gọn bằng 0,2 với $\nu = 8$, tức $\chi^2 = 1{,}6$, chỉ có xác suất 0,009 để nhỏ như vậy (@ex:gof-small ở @sec:gof-reading). Nguyên nhân thường gặp là các $u$ lớn quá khoảng $1/\sqrt{0{,}2} = 2{,}2$ lần, khiến độ bất định của mọi kết quả quá lớn và mọi phép kiểm tra tính tương thích quá dễ dãi. Những nguyên nhân khác là các số đọc không độc lập, hoặc các số đọc đã bị chỉnh về phía đường thẳng. Hãy tìm ra nguyên nhân trước khi báo cáo phép khớp.
+Một khi bình phương thấp hơn $\nu$ nhiều cũng hiếm như một khi bình phương cao hơn $\nu$ nhiều, và nó có những nguyên nhân riêng. Đây là lời giải cho câu hỏi thứ hai của phần Dự đoán. Khi bình phương rút gọn bằng 0,2 với $\nu = 8$, tức $\chi^2 = 1{,}6$, chỉ có xác suất 0,009 để nhỏ như vậy (@ex:gof-small ở @sec:gof-reading). Nguyên nhân thường gặp là các $u$ lớn gấp khoảng $1/\sqrt{0{,}2} = 2{,}2$ lần giá trị đúng, khiến độ bất định của mọi kết quả quá lớn và mọi phép kiểm tra tính tương thích quá dễ dãi. Những nguyên nhân khác là các số đọc không độc lập, hoặc các số đọc đã bị chỉnh về phía đường thẳng. Hãy tìm ra nguyên nhân trước khi báo cáo phép khớp.
 :::
 
 ::: misconception mis:gof-plot-optional (Một phép khớp qua được phép kiểm tra khi bình phương thì không cần đồ thị phần dư)
@@ -29,5 +29,5 @@ Hệ số $r$ so độ tản của các điểm quanh đường thẳng tốt nh
 :::
 
 ::: misconception mis:gof-drop-point (Một điểm nằm xa đường thẳng thì nên bỏ đi)
-Một điểm nằm xa đường thẳng có thể là số đọc chứa nhiều thông tin nhất của cả bộ, hoặc là một nhầm lẫn; tự phép khớp không phân biệt được. Điểm lẻ loi của @fig:gof-patterns nằm trên đường thẳng 5,2 lần $u$ của nó. Bỏ điểm này đi sẽ hạ $\chi^2$ từ 45,3 với $\nu = 18$ xuống 15,9 với $\nu = 17$, và dời hệ số góc từ 0,803 sang 0,744, tức 0,76 lần $u$ của nó (@sec:gof-residual-patterns). Chỉ bỏ một điểm khi có lí do không đến từ phép khớp, chẳng hạn một ghi chú trong sổ thực hành. Khi đó hãy báo cáo cả hai phép khớp và lí do. Nếu không có lí do như vậy, hãy đo lại điểm đó.
+Một điểm nằm xa đường thẳng có thể là số đọc chứa nhiều thông tin nhất của cả bộ, hoặc là một nhầm lẫn; tự phép khớp không phân biệt được. Điểm lạc của @fig:gof-patterns nằm trên đường thẳng 5,2 lần $u$ của nó. Bỏ điểm này đi sẽ hạ $\chi^2$ từ 45,3 với $\nu = 18$ xuống 15,9 với $\nu = 17$, và dời hệ số góc từ 0,803 sang 0,744, tức 0,76 lần $u$ của nó (@sec:gof-residual-patterns). Chỉ bỏ một điểm khi có lí do không đến từ phép khớp, chẳng hạn một ghi chú trong sổ thực hành. Khi đó hãy báo cáo cả hai phép khớp và lí do. Nếu không có lí do như vậy, hãy đo lại điểm đó.
 :::

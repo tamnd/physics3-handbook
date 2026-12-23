@@ -175,5 +175,5 @@ Answers depend on your glass.
 :::
 
 ::: hint exr:gof-lab-own
-Fit only the readings a few decibels above the floor of the room, with $u$ from the scatter of the steady tone. Plot the residuals against time before you judge $\chi^2$. A wave in them is a beat, and its period sets the end of a fair fit.
+Fit only the readings at least 20 dB above the floor of the room, with $u$ from the scatter of the steady tone. Plot the residuals against time before you judge $\chi^2$. A wave in them is a beat, and its period sets the end of a fair fit.
 :::

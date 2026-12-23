@@ -1,12 +1,12 @@
 ---
 title: "Độ dịch Compton"
 source: content/Q1-modern-physics/05-compton-effect/04-xry-compton-shift.md
-source_hash: "7c6303d5"
+source_hash: "6191de21"
 translator: agent
 reviewed_by: ""
 ---
 
-Vì sao sóng lại đổi bước sóng khi bị electron tán xạ? Theo bức tranh cổ điển thì không thể. Điện trường của tia X làm electron dao động với tần số của sóng, nên electron bức xạ đúng ở tần số ấy. Bức tranh này cho tia tán xạ có bước sóng bằng bước sóng tia tới, ở mọi góc. Thế nhưng phổ của Compton năm 1923 có thêm đỉnh thứ hai ở bước sóng dài hơn, @fig:xry-opening. Mục này cho thấy va chạm giữa một photon và một electron giải thích được đỉnh ấy, và cả đỉnh không dịch chuyển.
+Phổ của Compton năm 1923 có thêm đỉnh thứ hai ở bước sóng dài hơn, @fig:xry-opening. Theo bức tranh cổ điển, đỉnh ấy không thể có. Điện trường của tia X làm electron dao động với tần số của sóng, nên electron bức xạ đúng ở tần số ấy. Khi đó tia tán xạ phải giữ nguyên bước sóng của tia tới, ở mọi góc. Ta sẽ thấy chỉ một va chạm giữa photon và electron là giải thích được đỉnh thứ hai, và cả đỉnh không dịch chuyển.
 
 ## Hai đỉnh thay cho một
 
@@ -16,7 +16,7 @@ Vì sao sóng lại đổi bước sóng khi bị electron tán xạ? Theo bức
 Sơ đồ thí nghiệm của Compton, không theo tỉ lệ [@compton1923]. Các tia do than chì tán xạ theo góc $\theta$ đi qua hai khe rồi phản xạ trên tinh thể canxit của máy quang phổ Bragg. Tinh thể và buồng ion hoá quay để đo tia tán xạ ở từng bước sóng.
 :::
 
-Ở mỗi góc tán xạ, máy quang phổ thấy hai đỉnh. Một đỉnh nằm yên ở bước sóng của vạch tới, và Compton gọi nó là tia không biến đổi. Đỉnh kia, tia biến đổi, có bước sóng dài hơn. Độ chênh tăng theo góc, từ dưới một picômét ở $45°$ đến khoảng $\qty{4}{pm}$ ở $135°$. Mục sau sẽ đọc các con số từ hình vẽ của ông. Sự dài ra của bước sóng khi tán xạ là **hiệu ứng Compton**. Độ dịch nhỏ, cỡ 3 phần trăm bước sóng ở $90°$, nhưng Compton xác định được vị trí đỉnh tới khoảng $\qty{0.1}{pm}$ [@compton1923].
+Ở mỗi góc tán xạ, máy quang phổ thấy hai đỉnh. Một đỉnh nằm yên ở bước sóng của vạch tới, và Compton gọi nó là tia không biến đổi. Đỉnh kia, tia biến đổi, có bước sóng dài hơn. Độ chênh tăng theo góc, từ dưới một picômét ở $45°$ đến khoảng $\qty{4}{pm}$ ở $135°$. Sự dài ra của bước sóng khi tán xạ là **hiệu ứng Compton**. Độ dịch nhỏ, cỡ 3 phần trăm bước sóng ở $90°$, nhưng Compton xác định được vị trí đỉnh tới khoảng $\qty{0.1}{pm}$ [@compton1923]. Mục sau sẽ đọc các con số từ hình vẽ của ông.
 
 ## Va chạm giữa photon và electron
 
@@ -29,7 +29,7 @@ $$ {#eq:xry-photon}
 theo @eq:pho-momentum. Một photon gặp một electron. Sau va chạm, photon bay theo góc $\theta$ với bước sóng mới $\lambda'$, còn electron giật lùi, @fig:xry-compton-collision. Electron mang đi một phần năng lượng nên photon còn ít hơn, và năng lượng nhỏ hơn nghĩa là bước sóng dài hơn.
 
 ::: figure fig:xry-compton-collision {fig=q1-05-compton-collision width=1 interactive=compton-collision}
-Photon có động lượng $\mathbf{p}$ gặp electron đứng yên (trái). Sau va chạm, photon có động lượng $\mathbf{p}'$ theo góc $\theta$. Electron có $\mathbf{p}_\mathrm{e}$ theo góc $\varphi$ ở phía bên kia (phải). Các mũi tên vẽ cho $\theta = 60°$ và photon $\qty{17.4}{keV}$; độ dài của $\mathbf{p}$ và $\mathbf{p}'$ chênh nhau chưa tới 2 phần trăm. Trong bản động, bạn chọn $\theta$ và đọc $\lambda'$.
+Photon có động lượng $\mathbf{p}$ gặp electron đứng yên (trái). Sau va chạm, photon có động lượng $\mathbf{p}'$ theo góc $\theta$. Electron có $\mathbf{p}_\mathrm{e}$ theo góc $\varphi$ ở phía bên kia (phải). Các mũi tên vẽ cho $\theta = 60°$ và photon $\qty{17.4}{keV}$; độ dài của $\mathbf{p}$ và $\mathbf{p}'$ chênh nhau chưa tới 2 phần trăm. Trong bản động, bạn chọn $\theta$ và năng lượng của photon, rồi đọc $\lambda'$ và $\varphi$.
 :::
 
 Hai điều kiện làm phép tính đơn giản. Electron được coi là tự do, nghĩa là trong lúc va chạm không có lực nào của nguyên tử tác dụng lên nó. Điều này đúng khi năng lượng electron nhận được lớn hơn nhiều so với năng lượng liên kết. Electron cũng được coi là đứng yên, điều này đúng khi động lượng sẵn có trong nguyên tử nhỏ so với động lượng nó nhận. Với các electron ngoài của cacbon, cả hai điều kiện đều thoả mãn tốt. Nguyên tử cacbon mất electron đầu tiên ở $\qty{11.26}{eV}$ [@kramida2026], còn ở $90°$ electron nhận khoảng $\qty{580}{eV}$, như ví dụ dưới đây cho thấy. Hai electron trong cùng của cacbon là trường hợp khác, phần cuối mục này sẽ bàn đến.
@@ -128,11 +128,11 @@ Không góc nào cho electron nhiều hơn thế. Trong máy dò tia gamma, các
 
 ## Vạch không dịch
 
-Còn đỉnh không dịch chuyển thì sao? @eq:xry-compton giả thiết electron tự do. Electron bị nguyên tử giữ chặt thì không thể bay đi với độ giật nhỏ. Khi đó photon tán xạ trên cả nguyên tử, và khối lượng $m_\mathrm{e}$ trong công thức thành khối lượng $M$ của nguyên tử. Với cacbon, $M = \qty{12.000}{u}$, và $h/(Mc) = \qty{1.1e-4}{pm}$. Không máy quang phổ nào năm 1923 thấy được độ dịch ấy, nên tia trông như không biến đổi.
+Công thức @eq:xry-compton giả thiết electron tự do, nên nó chưa giải thích được đỉnh không dịch chuyển. Electron bị nguyên tử giữ chặt thì không thể bay đi với độ giật nhỏ. Khi đó photon tán xạ trên cả nguyên tử, và khối lượng $m_\mathrm{e}$ trong công thức được thay bằng khối lượng $M$ của nguyên tử. Với cacbon, $M = \qty{12.000}{u}$, và $h/(Mc) = \qty{1.1e-4}{pm}$. Không máy quang phổ nào năm 1923 thấy được độ dịch nhỏ như vậy, nên tia trông như không biến đổi.
 
 Compton đưa ra quy tắc gần đúng để biết electron nào coi là bị giữ chặt. Tia không biến đổi xuất hiện khi năng lượng truyền cho electron không đủ tách nó khỏi nguyên tử [@woo1926]. Bốn electron ngoài của cacbon liên kết với năng lượng nhiều nhất vài chục electronvôn. Hai electron trong liên kết cỡ vài trăm: ion $\mathrm{C}^{4+}$, chỉ còn hai electron này, cần $\qty{392}{eV}$ để mất một [@kramida2026]. Electron tự do sẽ nhận $\qty{173}{eV}$ ở $45°$, $\qty{576}{eV}$ ở $90°$ và $\qty{961}{eV}$ ở $135°$. Vậy ở góc nhỏ, các electron trong tán xạ cùng cả nguyên tử, và đỉnh không biến đổi mạnh.
 
-Số liệu phù hợp với quy tắc này. Compton thấy tia biến đổi yếu ở góc nhỏ và mạnh hơn ở góc lớn [@compton1923]. Woo đo tỉ số hai đỉnh với năm chất tán xạ, từ parafin đến lưu huỳnh. Tỉ số tăng theo góc, và ở mỗi góc nó lớn hơn với nguyên tố nhẹ hơn. Với liti ở $110°$, đỉnh không biến đổi gần như biến mất [@woo1926]. Nguyên tử nặng có nhiều electron trong các lớp liên kết chặt, nên đỉnh không biến đổi lớn dần theo nguyên tử số. Độ dịch của đỉnh biến đổi thì không đổi. Compton và Woo thấy đỉnh này đúng chỗ công thức dự đoán với bảy chất tán xạ nhẹ, từ liti đến nhôm [@compton1924].
+Số liệu phù hợp với quy tắc này. Compton thấy tia biến đổi yếu ở góc nhỏ và mạnh hơn ở góc lớn [@compton1923]. Woo đo tỉ số hai đỉnh với năm chất tán xạ, từ parafin đến lưu huỳnh. Tỉ số tăng theo góc, và ở mỗi góc nó lớn hơn với nguyên tố nhẹ hơn. Với liti ở $110°$, đỉnh không biến đổi gần như biến mất [@woo1926]. Nguyên tử nặng có nhiều electron trong các lớp liên kết chặt, nên đỉnh không biến đổi lớn dần theo số hiệu nguyên tử. Còn độ dịch của đỉnh biến đổi thì không đổi. Compton và Woo thấy đỉnh này đúng chỗ công thức dự đoán với bảy chất tán xạ nhẹ, từ liti đến nhôm [@compton1924].
 
 Một phần tia không biến đổi có nguyên nhân khác. Than chì gồm nhiều tinh thể nhỏ, và một số tinh thể phản xạ tia tới theo định luật Bragg. Chính Compton đã nêu phần này, và ông lưu ý rằng nó không giải thích được toàn bộ tia không biến đổi [@compton1923].
 

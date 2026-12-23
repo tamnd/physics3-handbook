@@ -1,0 +1,13 @@
+key: riley2019
+type: article
+authors: [T. E. Riley, A. L. Watts, S. Bogdanov, others]
+title: "A NICER View of PSR J0030+0451: Millisecond Pulsar Parameter Estimation"
+journal: The Astrophysical Journal Letters
+volume: 887
+number: 1
+year: 2019
+pages: L21
+doi: 10.3847/2041-8213/ab481c
+url: https://arxiv.org/abs/1912.05702
+open: true
+note: Models the X-ray hot spots of the pulsar J0030+0451 seen by NICER and finds a mass of 1.34 solar masses and a radius of 12.7 km, one of the first radii of a neutron star with small model errors.

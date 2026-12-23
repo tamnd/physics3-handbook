@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-measurement-and-uncertainty/10-goodness-of-fit/solutions.md
-source_hash: "3684b940"
+source_hash: "74e4c2db"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:gof-reading
-1. Quá nhỏ: $P(\chi^2 \le 2{,}0) = 0{,}0006$ với $\nu = 12$. Nguyên nhân có khả năng nhất là các $u(y_i)$ lớn quá cỡ $\sqrt{12/2} = 2{,}4$ lần. Các số đọc không độc lập, hoặc đã được chỉnh về phía đường thẳng, cũng có thể gây ra điều này.
+1. Quá nhỏ: $P(\chi^2 \le 2{,}0) = 0{,}0006$ với $\nu = 12$. Nguyên nhân có khả năng nhất là các $u(y_i)$ lớn gấp cỡ $\sqrt{12/2} = 2{,}4$ lần giá trị đúng. Các số đọc không độc lập, hoặc đã được chỉnh về phía đường thẳng, cũng có thể gây ra điều này.
 2. Một mô hình sai, hoặc các $u(y_i)$ quá nhỏ. Mô hình sai để lại một dạng trong các phần dư, chẳng hạn một hình vòm. Các $u$ quá nhỏ để lại các phần dư tản không theo dạng nào, chỉ là tản quá rộng.
 3. Khi bình phương chỉ thấy độ tản của các điểm quanh đường thẳng. Một sai số mà mọi điểm cùng chịu, chẳng hạn một thước dây có thang chia sai, dịch mọi điểm theo cùng một cách và làm đổi hệ số góc, nhưng không làm đổi các phần dư.
 :::
@@ -53,11 +53,11 @@ reviewed_by: ""
 ## Khi bình phương và số bậc tự do của nó
 
 ::: answer exr:gof-predict-check
-(a) Trung bình 8, độ lệch chuẩn 4, khoảng từ 2,2 đến 17,5. (b) 0,009; $u$ lớn quá cỡ 2,2 lần. (c) Không: $\Delta\chi^2 = 0{,}24$.
+(a) Trung bình 8, độ lệch chuẩn 4, khoảng từ 2,2 đến 17,5. (b) 0,009; $u$ lớn gấp cỡ 2,2 lần giá trị đúng. (c) Không: $\Delta\chi^2 = 0{,}24$.
 :::
 
 ::: solution exr:gof-predict-check
-(a) Với $\nu = 10 - 2 = 8$, giá trị trung bình là 8 và độ lệch chuẩn là $\sqrt{16} = 4$. Các phân vị của @eq:gof-tail ở 2,5 và 97,5 phần trăm là 2,18 và 17,53. Vậy một giá trị bằng 1 sẽ nhỏ đáng ngờ, 10 là bình thường, và 100 là quá lớn. (b) $\chi^2 = 0{,}2 \times 8 = 1{,}6$, và $P(\chi^2 \le 1{,}6) = 0{,}0091$ (@ex:gof-small). Nguyên nhân có khả năng là mỗi $u$ lớn quá $1/\sqrt{0{,}2} = 2{,}2$ lần. (c) Không. Một số hạng có giá trị thật bằng không làm $\chi^2$ giảm trung bình 1, và xác suất của một độ giảm từ 0,24 trở lên là 0,62. Hệ số $C = -8 \pm 17$ mm/kg² của nó tương thích với không.
+(a) Với $\nu = 10 - 2 = 8$, giá trị trung bình là 8 và độ lệch chuẩn là $\sqrt{16} = 4$. Các phân vị của @eq:gof-tail ở 2,5 và 97,5 phần trăm là 2,18 và 17,53. Vậy một giá trị bằng 1 sẽ nhỏ đáng ngờ, 10 là bình thường, và 100 là quá lớn. (b) $\chi^2 = 0{,}2 \times 8 = 1{,}6$, và $P(\chi^2 \le 1{,}6) = 0{,}0091$ (@ex:gof-small). Nguyên nhân có khả năng là mỗi $u$ lớn gấp $1/\sqrt{0{,}2} = 2{,}2$ lần giá trị đúng. (c) Không. Một số hạng có giá trị thật bằng không làm $\chi^2$ giảm trung bình 1, và xác suất của một độ giảm từ 0,24 trở lên là 0,62. Hệ số $C = -8 \pm 17$ mm/kg² của nó tương thích với không.
 :::
 
 ::: answer exr:gof-expected-derive
@@ -99,7 +99,7 @@ Các giá trị chính xác, theo @eq:gof-tail, là 0,092, 0,070, 0,981 và 0,02
 :::
 
 ::: solution exr:gof-small-chi
-(a) $\nu = 14 - 2 = 12$, và $P(\chi^2 \le 3{,}1) = 0{,}0052$: chỉ khoảng một trong 190 phép khớp đúng tản ít như vậy. (b) Một hình chữ nhật có nửa độ rộng $a$ có $u = a/\sqrt{3}$, không phải $a$. $u$ của nhóm lớn quá $\sqrt{3}$ lần, nên $\chi^2$ nhỏ quá 3 lần: với $u$ đúng, nó bằng $3 \times 3{,}1 = 9{,}3$, với xác suất 0,68 của một giá trị lớn hơn. (c) Một chiếc cân ổn định chậm có thể cho các số đọc nối theo nhau, nên chúng không độc lập. Các số đọc đã bị làm tròn, chỉnh hoặc chép lại về phía một đường thẳng thì tản ít hơn mức lẽ ra phải có. Mỗi nguyên nhân cũng làm $u$ của hệ số góc quá lớn.
+(a) $\nu = 14 - 2 = 12$, và $P(\chi^2 \le 3{,}1) = 0{,}0052$: chỉ khoảng một trong 190 phép khớp đúng tản ít như vậy. (b) Một hình chữ nhật có nửa độ rộng $a$ có $u = a/\sqrt{3}$, không phải $a$. $u$ của nhóm lớn gấp $\sqrt{3}$ lần giá trị đúng, nên $\chi^2$ nhỏ đi 3 lần: với $u$ đúng, nó bằng $3 \times 3{,}1 = 9{,}3$, với xác suất 0,68 của một giá trị lớn hơn. (c) Một chiếc cân ổn định chậm có thể cho các số đọc nối theo nhau, nên chúng không độc lập. Các số đọc đã bị làm tròn, chỉnh hoặc chép lại về phía một đường thẳng thì tản ít hơn mức lẽ ra phải có. Mỗi nguyên nhân cũng làm $u$ của hệ số góc quá lớn.
 :::
 
 ## Dạng phần dư và mô hình
@@ -109,7 +109,7 @@ Các giá trị chính xác, theo @eq:gof-tail, là 0,092, 0,070, 0,981 và 0,02
 :::
 
 ::: solution exr:gof-patterns
-(a) Các phần dư cao ở cả hai đầu và thấp ở giữa, với 7 loạt trong khi kì vọng 10,6, và $\chi^2 = 77{,}1$ với $\nu = 18$. Định luật cong lên. Hãy tìm một đường cong mà vật lí gợi ý, và kiểm tra nó bằng $\Delta\chi^2$. (b) Các phần dư dao động ba lần trên khoảng đo, $\chi^2 = 77{,}7$. Một thứ gì đó tuần hoàn theo $x$, chẳng hạn bước ren của một con vít hoặc một phách, cộng vào mỗi số đọc. Hãy tìm và loại bỏ nó, hoặc đưa nó vào mô hình. (c) $\chi^2 = 1{,}26$ với $\nu = 18$, khi bình phương rút gọn bằng 0,07: $u$ đã nêu lớn quá cỡ $1/\sqrt{0{,}07} = 3{,}8$ lần. Hãy tìm xem $u$ đã được đặt như thế nào. (d) Theo $x$, các phần dư qua được cả hai phép kiểm tra: $\chi^2 = 23{,}1$, xác suất 0,19, và 10 loạt trong khi kì vọng 11. Theo thứ tự đọc, chúng tạo thành 2 loạt: lúc đầu toàn âm, về sau toàn dương. Dụng cụ đã trôi khi nóng lên. Thứ tự đọc ngẫu nhiên đã ngăn độ trôi giả làm một đường cong, nhưng độ trôi vẫn kéo hệ số góc xuống $0{,}649 \pm 0{,}078$, thấp hơn 1,9 lần $u$ của nó so với giá trị 0,80 dùng trong mô phỏng. Hãy đo một mẫu chuẩn lúc đầu và lúc cuối, và hiệu chính độ trôi.
+(a) Các phần dư cao ở cả hai đầu và thấp ở giữa, với 7 loạt trong khi kì vọng 10,6, và $\chi^2 = 77{,}1$ với $\nu = 18$. Định luật cong lên. Hãy tìm một đường cong mà vật lí gợi ý, và kiểm tra nó bằng $\Delta\chi^2$. (b) Các phần dư dao động ba lần trên khoảng đo, $\chi^2 = 77{,}7$. Một thứ gì đó tuần hoàn theo $x$, chẳng hạn bước ren của một con vít hoặc một phách, cộng vào mỗi số đọc. Hãy tìm và loại bỏ nó, hoặc đưa nó vào mô hình. (c) $\chi^2 = 1{,}26$ với $\nu = 18$, khi bình phương rút gọn bằng 0,07: $u$ đã nêu lớn gấp cỡ $1/\sqrt{0{,}07} = 3{,}8$ lần giá trị đúng. Hãy tìm xem $u$ đã được đặt như thế nào. (d) Theo $x$, các phần dư qua được cả hai phép kiểm tra: $\chi^2 = 23{,}1$, xác suất 0,19, và 10 loạt trong khi kì vọng 11. Theo thứ tự đọc, chúng tạo thành 2 loạt: lúc đầu toàn âm, về sau toàn dương. Dụng cụ đã trôi khi nóng lên. Thứ tự đọc ngẫu nhiên đã ngăn độ trôi giả làm một đường cong, nhưng độ trôi vẫn kéo hệ số góc xuống $0{,}649 \pm 0{,}078$, thấp hơn 1,9 lần $u$ của nó so với giá trị 0,80 dùng trong mô phỏng. Hãy đo một mẫu chuẩn lúc đầu và lúc cuối, và hiệu chính độ trôi.
 :::
 
 ::: answer exr:gof-runs
@@ -136,7 +136,7 @@ Các giá trị chính xác, theo @eq:gof-tail, là 0,092, 0,070, 0,981 và 0,02
 (a) Đặt tham số mới bằng không thì lấy lại được mọi phép khớp của mô hình cũ. Phép khớp mới lấy $\chi^2$ nhỏ nhất trên một tập lựa chọn lớn hơn, tập này chứa lựa chọn tốt nhất cũ, nên cực tiểu của nó chỉ có thể nhỏ hơn hoặc bằng. (b) Các điều kiện $\sum_{k=0}^{n-1} p_k x_i^k = y_i$ với $i = 1, \dots, n$ là $n$ phương trình tuyến tính với $n$ ẩn. Định thức của chúng, định thức Vandermonde, khác không khi các $x_i$ khác nhau, nên có đúng một nghiệm, với mọi phần dư bằng không. Khi đó $\chi^2 = 0$ với $\nu = n - n = 0$. (c) Khi bình phương với một bậc tự do là bình phương của một biến chuẩn tắc, nên giá trị trung bình của nó là 1, và nó vượt $1{,}96^2 = 3{,}84$ trong 5 phần trăm số trường hợp.
 :::
 
-## Cảm biến lực và chiếc cốc
+## Cảm biến lực và chiếc ly
 
 ::: answer exr:gof-pontius-pure
 (a) $s_\mathrm{pe} = 2{,}147 \times 10^{-4}$, $\nu = 20$. (b) 3885 và 33,8. (c) Tỉ số 0,956; tương thích.
@@ -171,13 +171,13 @@ Các giá trị chính xác, theo @eq:gof-tail, là 0,092, 0,070, 0,981 và 0,02
 :::
 
 ::: answer exr:gof-lab-own
-Câu trả lời phụ thuộc vào chiếc cốc của bạn.
+Câu trả lời phụ thuộc vào chiếc ly của bạn.
 :::
 
 ::: solution exr:gof-lab-own
-(a) Báo cáo $u$, mức nền, điểm cắt, $A$, $B$ và $u$ của chúng, $\chi^2$, $\nu$, xác suất và số loạt, như ở @sec:gof-sound-decay-lab. (b) Một sóng có chu kì $T_\mathrm{b}$ trong các phần dư là một phách có tần số $1/T_\mathrm{b}$. Chọn điểm cuối của phép khớp cách điểm đầu một số nguyên chu kì, và so sánh $\tau$ với $\tau$ của phép khớp đầy đủ. (c) Với ba giá trị, độ lệch chuẩn thực nghiệm của trung bình của chúng chỉ có hai bậc tự do, nên hãy so sánh nó với $u(\tau)$ bằng phép kiểm tra của Chương 8, không phải bằng mắt. Một độ tản lớn hơn nhiều so với $u(\tau)$ có nghĩa là mỗi lần gõ làm cốc ngân hơi khác nhau, chẳng hạn vì nó gõ vào cốc ở một điểm khác và kích thích hai mode theo một tỉ lệ khác.
+(a) Báo cáo $u$, mức nền, điểm cắt, $A$, $B$ và $u$ của chúng, $\chi^2$, $\nu$, xác suất và số loạt, như ở @sec:gof-sound-decay-lab. (b) Một sóng có chu kì $T_\mathrm{b}$ trong các phần dư là một phách có tần số $1/T_\mathrm{b}$. Chọn điểm cuối của phép khớp cách điểm đầu một số nguyên chu kì, và so sánh $\tau$ với $\tau$ của phép khớp đầy đủ. (c) Với ba giá trị, độ lệch chuẩn thực nghiệm của trung bình của chúng chỉ có hai bậc tự do, nên hãy so sánh nó với $u(\tau)$ bằng phép kiểm tra của Chương 8, không phải bằng mắt. Một độ tản lớn hơn nhiều so với $u(\tau)$ có nghĩa là mỗi lần gõ làm ly ngân hơi khác nhau, chẳng hạn vì nó gõ vào ly ở một điểm khác và kích thích hai mode theo một tỉ lệ khác.
 :::
 
 ::: hint exr:gof-lab-own
-Chỉ khớp các số đọc cao hơn mức nền của căn phòng vài đêxiben, với $u$ lấy từ độ tản của âm ổn định. Vẽ các phần dư theo thời gian trước khi đánh giá $\chi^2$. Một dạng sóng trong đó là một phách, và chu kì của nó quyết định điểm cuối của một phép khớp công bằng.
+Chỉ khớp các số đọc cao hơn mức nền của căn phòng ít nhất 20 dB, với $u$ lấy từ độ tản của âm ổn định. Vẽ các phần dư theo thời gian trước khi đánh giá $\chi^2$. Một dạng sóng trong đó là một phách, và chu kì của nó quyết định điểm cuối của một phép khớp công bằng.
 :::

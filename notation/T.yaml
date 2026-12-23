@@ -386,6 +386,78 @@ symbols:
     concept: ""
     volume: T1/05-heat-transfer
     local: false
+  - latex: '\varepsilon'
+    macro: ""
+    meaning: emissivity of a surface
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: '\sigma'
+    macro: ""
+    meaning: Stefan-Boltzmann constant
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: 'M'
+    macro: ""
+    meaning: power that a surface radiates per unit area
+    concept: thermal-radiation
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'T_\mathrm{w}'
+    macro: ""
+    meaning: temperature of the walls around a body
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'T_\mathrm{m}'
+    macro: ""
+    meaning: mean of two temperatures
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'h_\mathrm{r}'
+    macro: ""
+    meaning: radiative heat transfer coefficient
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: 'D'
+    macro: ""
+    meaning: thermal diffusivity
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: '\tau_d'
+    macro: ""
+    meaning: time in which an arch of temperature in a slab falls to 1/e
+    concept: heat-equation
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: swing of the temperature of a surface about its mean
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: '\omega'
+    macro: ""
+    meaning: angular frequency
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: 'P'
+    macro: ""
+    meaning: period of the temperature of a surface
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: '\ell'
+    macro: ""
+    meaning: depth at which a swing of the temperature has fallen to 1/e
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
   - latex: 'C_\mathrm{m}'
     macro: ""
     meaning: molar heat capacity
@@ -464,3 +536,64 @@ symbols:
     concept: ""
     volume: T1/04-heat-capacity-and-latent-heat
     local: true
+  # T1 Thermal Physics, chapter 6
+  - latex: 'T_\mathrm{h}'
+    macro: ""
+    meaning: temperature of the hot reservoir
+    concept: heat-reservoir
+    volume: T1/06-engines
+    local: false
+  - latex: 'T_\mathrm{c}'
+    macro: ""
+    meaning: temperature of the cold reservoir
+    concept: heat-reservoir
+    volume: T1/06-engines
+    local: false
+  - latex: 'Q_\mathrm{h}'
+    macro: ""
+    meaning: heat from the hot reservoir in one cycle
+    concept: heat-engine
+    volume: T1/06-engines
+    local: false
+  - latex: 'Q_\mathrm{c}'
+    macro: ""
+    meaning: heat to the cold reservoir in one cycle
+    concept: heat-engine
+    volume: T1/06-engines
+    local: false
+  - latex: 'W_\mathrm{out}'
+    macro: ""
+    meaning: work out of an engine in one cycle
+    concept: heat-engine
+    volume: T1/06-engines
+    local: false
+  - latex: '\eta'
+    macro: ""
+    meaning: thermal efficiency of an engine
+    concept: thermal-efficiency
+    volume: T1/06-engines
+    local: false
+  - latex: 'r'
+    macro: ""
+    meaning: compression ratio
+    concept: otto-cycle
+    volume: T1/06-engines
+    local: true
+  - latex: '\rho'
+    macro: ""
+    meaning: cutoff ratio of the Diesel cycle
+    concept: ""
+    volume: T1/06-engines
+    local: true
+  - latex: '\eta_\mathrm{C}'
+    macro: ""
+    meaning: Carnot efficiency
+    concept: carnot-efficiency
+    volume: T1/06-engines
+    local: false
+  - latex: '\eta_\mathrm{CA}'
+    macro: ""
+    meaning: Curzon-Ahlborn efficiency
+    concept: ""
+    volume: T1/06-engines
+    local: false

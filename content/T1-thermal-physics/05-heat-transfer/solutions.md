@@ -36,6 +36,29 @@ title: Solutions
 5. It stays at \qty{10}{°C}. The wind raises $h$, but with no difference of temperature there is no heat flow.
 :::
 
+::: answer chk:htr-radiation
+1. $1.1^4 = 1.46$, so by \qty{46}{\%}.
+2. $\Phi = 0.92 \times \const{sigma} \times 1.5 \times (333.15^4 - 293.15^4) = \qty{386}{W}$.
+3. The wall is warmer than your cheek is used to, and it radiates. The radiation crosses the gap and is absorbed by your skin at once.
+4. The bright film absorbs little of the radiation of the body and sends out little to the cold outside. The foil also stops the wind and the vapour of the skin. It works only with some air between the foil and the skin.
+5. The kettle is bright metal, and most of what the lens receives is the reflected radiation of the kitchen. Stick a piece of paper tape on it and read that.
+:::
+
+::: answer chk:htr-heat-equation
+1. Neither. On a straight line $\partial^2T/\partial x^2 = 0$, so as much heat leaves each place as comes in.
+2. Three times the thickness takes nine times the time, about 90 minutes.
+3. $e^{-x/\ell} = 0.05$ at $x = \ell\ln 20 = 3.0 \times \qty{10}{cm} = \qty{30}{cm}$. Below that depth the day is hardly felt, and a burrow keeps nearly one temperature.
+4. The stone. It must be warmed itself, so the heat of the afternoon comes through hours later, when the night is cool. The foam stores hardly any heat, and the inner side follows the outer one closely.
+5. At $x/\ell = \pi/2$, where the cosine is zero for the first time. For the year that is \qty{3.0}{m} in dry soil.
+:::
+
+::: answer chk:htr-cup-lab
+1. The loss through the wall depends on the temperature of the mug. At the same temperature both walls lose the same, and the difference of the rates is due only to evaporation.
+2. With the lid from minute 20 to minute 50, so 30 minutes. The open mug passes the two temperatures near minutes 11 and 31, so it needs about 19 minutes.
+3. Shorter. Half the water has little more than half the heat capacity of the full mug, while the surface shrinks by much less.
+4. With the lid it goes to the temperature of the room. The open one ends a little below it, because the water goes on evaporating as long as the air is not saturated.
+:::
+
 ## Exercises
 
 ::: answer exr:htr-box
@@ -142,4 +165,74 @@ The ball has nearly one temperature, and the law holds. (d) In the oil the ratio
 
 ::: solution exr:htr-can
 (a) The excess starts at \qty{40}{K}, so half of it is left at \qty{40}{°C}. The curves pass \qty{40}{°C} after about 60 minutes in still air and about 20 minutes in front of the fan. (b) The excess halves in $\tau\ln 2$, so $\tau = 60/0.693 = 87$ minutes and $\tau = 20/0.693 = 29$ minutes. (c) $C = 0.33 \times 4186 = \qty{1380}{J/K}$. By @eq:htr-tau, $h = C/(A\tau)$. That gives $1380/(0.030 \times 87 \times 60) = \qty{8.8}{W/(m^2 K)}$ for still air and $1380/(0.030 \times 29 \times 60) = \qty{26}{W/(m^2 K)}$ for the fan. (d) At \qty{25}{°C} an excess of \qty{5}{K} is left, an eighth of \qty{40}{K}. That takes three halvings: 180 minutes, and 60 minutes.
+:::
+
+::: answer exr:htr-frost
+(a) \qty{80}{W/m^2}. (b) Both are about \qty{44}{W/m^2}. (c) The roof above radiates like the air, at about \qty{3}{°C}. (d) The wind raises $h$.
+:::
+
+::: solution exr:htr-frost
+(a) By @eq:htr-radiation $q = 0.90 \times \const{sigma} \times (276.15^4 - 255.15^4) = \qty{80}{W/m^2}$. (b) At \qty{-6}{°C} the roof radiates $0.90 \times \const{sigma} \times (267.15^4 - 255.15^4) = \qty{44}{W/m^2}$ net. The air gives it $5 \times 9 = \qty{45}{W/m^2}$. The two agree within a few percent, so the balance is close to this temperature. It lies below \qty{0}{°C}, and the vapour of the air settles on the metal as frost. (c) The roof above has the temperature of the air. It sends down as much as the car sends up, so the net flow at \qty{3}{°C} is zero and the car stays at \qty{3}{°C}. (d) With $h = \qty{30}{W/(m^2 K)}$ the air gives the roof six times as much for each kelvin. The balance then lies only about \qty{2}{K} below the air, still above freezing.
+:::
+
+::: answer exr:htr-ir-pan
+(a) That of the steel. (b) 0.13. (c) \qty{88}{°C}, if the room stays the same. (d) The emissivity of bright metal is small and uncertain, so the reading would be too.
+:::
+
+::: solution exr:htr-ir-pan
+(a) The bright steel cannot be at \qty{33}{°C} with water of \qty{88}{°C} behind it. It has a low emissivity, and the lens gets mostly reflected radiation of the kitchen. Water, wood and ice have $\varepsilon$ of 0.8 to 0.98, and their readings are close. (b) As in the lab,
+$$ \varepsilon = 0.95 \times \frac{306.15^4 - 294.15^4}{361.15^4 - 294.15^4} = 0.13 . $$
+(c) Now the device uses the true emissivity, and it shows the true \qty{88}{°C}. (d) With $\varepsilon = 0.13$ only an eighth of the signal comes from the pot. A scratch, a film of grease or a warm body that is mirrored in the steel changes the reading by many degrees. The tape has $\varepsilon$ near 0.95, whatever is under it.
+:::
+
+::: answer exr:htr-shield
+(a) $J_1 = \varepsilon\sigma T_1^4 + (1 - \varepsilon)J_2$, and the same with 1 and 2 exchanged. (b) See the solution. (c) By 2. (d) The flow falls by a factor of 21.
+:::
+
+::: hint exr:htr-shield
+The net flux density is $q = J_1 - J_2$. Subtract the two equations. For (c), the sheet settles at a temperature at which it takes in as much as it gives out. Write the flow through each of the two gaps, and add.
+:::
+
+::: solution exr:htr-shield
+(a) What leaves the first wall is its own radiation and the reflected share of what the second sends: $J_1 = \varepsilon\sigma T_1^4 + (1 - \varepsilon)J_2$. In the same way $J_2 = \varepsilon\sigma T_2^4 + (1 - \varepsilon)J_1$. (b) The net flux density is $q = J_1 - J_2$. The difference of the two equations is $q = \varepsilon\sigma(T_1^4 - T_2^4) - (1 - \varepsilon)q$. So $q\,(2 - \varepsilon) = \varepsilon\sigma(T_1^4 - T_2^4)$, and division by $\varepsilon$ gives the formula. (c) Let the sheet be at $T_\mathrm{m}$. The same $q'$ crosses both gaps, so $q'(2/\varepsilon - 1)$ equals $\sigma(T_1^4 - T_\mathrm{m}^4)$ and also $\sigma(T_\mathrm{m}^4 - T_2^4)$. Add the two, and $T_\mathrm{m}$ drops out: $2q'(2/\varepsilon - 1) = \sigma(T_1^4 - T_2^4)$. The flow falls to one half. (d) Each gap acts like a resistance for the difference of the fourth powers. Twenty sheets make 21 gaps, so the flow falls to $1/21$ of that without sheets.
+:::
+
+::: answer exr:htr-rod
+(a) A cools, B does neither, C warms. (b) At B, about \qty{8.5e4}{W/m^2}. (c) The hump gets lower and wider. In the end the rod has one temperature everywhere.
+:::
+
+::: solution exr:htr-rod
+(a) By @eq:htr-heat-equation the sign of the bend decides. At A the curve bends downward, so A cools. At C it bends upward, so C warms. B lies where the curve changes from one bend to the other. There $\partial^2T/\partial x^2 = 0$, and the temperature stays for the moment. (b) The flux density goes with the slope. The slope is zero at A, small at C and steepest at B. The dashed line falls by about \qty{3.6}{K} on each centimetre, so $q = 237 \times 360 = \qty{8.5e4}{W/m^2}$. (c) The top sinks and the feet rise, while the area under the curve stays the same, since no heat leaves an insulated rod. After a long time the line is flat, a little above the temperature that the ends had at first.
+:::
+
+::: answer exr:htr-pipe
+(a) \qty{-10}{°C}. (b) At least \qty{2.1}{m}. (c) About 64 days.
+:::
+
+::: solution exr:htr-pipe
+(a) $5 - 15 = \qty{-10}{°C}$. (b) The swing at the depth of the pipe must stay below \qty{5}{K}, a third of that at the surface. So $e^{-x/\ell} = 1/3$, and $x = \ell\ln 3 = 1.9 \times 1.10 = \qty{2.1}{m}$. (c) The delay is $x/\ell = 1.10$ radians, which is $1.10/(2\pi) \times 365 = \qty{64}{d}$. The pipe is coldest about two months after the coldest day of the winter.
+:::
+
+::: answer exr:htr-well
+(a) See the solution. (b) \qty{6.0}{m} and \qty{31}{cm}. (c) \qty{4}{\%}. (d) \qty{8.5}{m}.
+:::
+
+::: solution exr:htr-well
+(a) At $x = \pi\ell$ the cosine in @eq:htr-ground is $\cos(\omega t - \pi) = -\cos\omega t$. So the ground there is above its mean when the surface is below it, and the largest value comes when the surface is coldest. (b) $\pi \times \qty{1.9}{m} = \qty{6.0}{m}$ for the year and $\pi \times \qty{10}{cm} = \qty{31}{cm}$ for the day. (c) $e^{-\pi} = 0.043$, about \qty{4}{\%}. With a swing of \qty{10}{K} at the surface that leaves \qty{0.4}{K}. (d) By @eq:htr-ell $\ell$ grows as $\sqrt{D}$, so the depth grows by $\sqrt{2} = 1.41$, to $6.0 \times 1.41 = \qty{8.5}{m}$.
+:::
+
+::: answer exr:htr-lab-scale
+(a) \qty{19}{kJ}. (b) \qty{54}{kJ}. (c) About \qty{35(2)}{\%}. (d) Yes.
+:::
+
+::: solution exr:htr-lab-scale
+(a) $\qty{0.008}{kg} \times \qty{2.36e6}{J/kg} = \qty{18.9}{kJ}$. (b) The mug cools from \qty{72.94}{°C} to \qty{30.13}{°C}, so it loses $1270 \times 42.81 = \qty{54.4}{kJ}$. (c) $18.9/54.4 = 0.35$. The scale may be wrong by half a gram, \qty{6}{\%} of the \qty{8}{g}, so the share is \qty{35(2)}{\%}. (d) The shares from the rates go from \qty{41}{\%} when the water is hot to \qty{28}{\%} at the end. The mean over the run should lie near the middle of this range, and it does.
+:::
+
+::: answer exr:htr-oil
+(a) About 25, 40 and 39 minutes. (b) The second. (c) A little over a third. (d) The film of fat stops the evaporation.
+:::
+
+::: solution exr:htr-oil
+(a) The curves pass \qty{50}{°C} after about 25 minutes for the open mug, 40 for the mug with the lid and 39 for the mug with the oil. (b) The film of oil is less than a millimetre thick and holds no warm air. Still it slows the cooling almost as much as the lid does. What both have in common is that they stop the vapour, so the second friend is right. (c) Over the same range of temperature each mug gives off the same heat, in 25 minutes or in 40. Without evaporation the open mug would lose in 25 minutes only about $25/40 = 0.63$ of this heat. The rest, about \qty{37}{\%}, went with the vapour. (d) The drops spread into a film of fat, and the soup below it can no longer evaporate. It keeps its heat, and no steam warns you.
 :::

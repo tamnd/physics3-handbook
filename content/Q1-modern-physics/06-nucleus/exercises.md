@@ -7,7 +7,7 @@ Level 1 exercises use one idea of a section, and level 2 exercises join two or t
 ## Thomson's atom and what it predicts
 
 ::: exercise exr:rth-thick-thomson (A thicker foil of Thomson atoms) {level=1 kind=computation}
-Alpha particles of $\qty{7.7}{MeV}$ cross a gold foil $\qty{1.0}{\micro m}$ thick made of Thomson atoms. Use $R = \qty{0.1593}{nm}$ and $\theta_\mathrm{max} = 0.00531°$ from @sec:rth-thomson-atom. Find the number of atoms that a particle crosses, the width $\theta_0$, the most likely angle and the share turned through more than $1°$.
+Alpha particles of $\qty{7.7}{MeV}$ cross a gold foil $\qty{1.0}{\micro m}$ thick made of Thomson atoms. Use $R = \qty{0.1593}{nm}$ and $\theta_\mathrm{max} = 0.00531°$ from @sec:rth-thomson-atom. Find the number of atoms crossed, the width $\theta_0$, the most likely angle and the share turned through more than $1°$.
 :::
 
 ::: exercise exr:rth-heavy-light (A heavy body hits a light one) {level=2 kind=derivation}
@@ -77,7 +77,7 @@ Angeli and Marinova give the charge radii $r_\mathrm{rms} = \qty{2.6991}{fm}$ fo
 :::
 
 ::: exercise exr:rth-departure-scaling (Where gold and silver should depart) {level=2 kind=computation}
-On lead at $60°$, alpha particles depart from @eq:rth-rutherford at $r_\mathrm{min} = \qty{12.88}{fm}$. Assume that the departure begins when $r_\mathrm{min} = r_1\left(A^{1/3} + 4^{1/3}\right)$, the sum of the radii of the nucleus and of the alpha particle, scaled by one constant $r_1$. (a) Find $r_1$ from lead 208. (b) Predict the energy at which the departure begins at $60°$ for gold 197 and for silver 108. (c) Why is $r_1$ larger than $r_0$?
+On lead at $60°$, alpha particles depart from @eq:rth-rutherford at $r_\mathrm{min} = \qty{12.88}{fm}$. Assume that the departure begins when $r_\mathrm{min} = r_1\left(A^{1/3} + 4^{1/3}\right)$. This is the sum of the radii of the nucleus and of the alpha particle, scaled by one constant $r_1$. (a) Find $r_1$ from lead 208. (b) Predict the energy at which the departure begins at $60°$ for gold 197 and for silver 108. (c) Why is $r_1$ larger than $r_0$?
 :::
 
 ## Protons, neutrons and binding

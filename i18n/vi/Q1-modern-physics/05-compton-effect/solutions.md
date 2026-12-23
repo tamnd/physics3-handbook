@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/05-compton-effect/solutions.md
-source_hash: "09c3515b"
+source_hash: "9e24f27f"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Theo @eq:xry-lmin-pm, $\lambda_\mathrm{min} = \qty{1239.84}{pm}/70 = \qty{17.71}
 :::
 
 ::: solution exr:xry-kramers-change
-(a) Với $\nu = c/\lambda$, ta có $|\mathrm{d}\nu/\mathrm{d}\lambda| = c/\lambda^2$, nên $I_\lambda = I_\nu\,c/\lambda^2 = KZ(c/\lambda_\mathrm{min} - c/\lambda)c/\lambda^2 = Kc^2Z(1/\lambda_\mathrm{min} - 1/\lambda)/\lambda^2$, chính là @eq:xry-kramers. (b) Viết $I_\lambda \propto \lambda^{-2}/\lambda_\mathrm{min} - \lambda^{-3}$. Đạo hàm là $-2\lambda^{-3}/\lambda_\mathrm{min} + 3\lambda^{-4}$, bằng không tại $\lambda = \frac{3}{2}\lambda_\mathrm{min}$; nó dương khi nhỏ hơn giá trị này và âm khi lớn hơn, nên đây là cực đại. (c) $\int_0^{\nu_\mathrm{max}} KZ(\nu_\mathrm{max} - \nu)\,\mathrm{d}\nu = KZ\nu_\mathrm{max}^2/2 = KZe^2V^2/(2h^2)$. Với dòng điện cố định, công suất chùm electron tăng theo $V$, nên phần biến thành tia X tăng theo $ZV$. Vậy ống có bia $Z$ lớn chạy ở hiệu điện thế cao cho nhiều tia X nhất so với công suất bỏ ra. Dù vậy, tỉ lệ này vẫn chỉ cỡ một phần trăm hoặc ít hơn.
+(a) Với $\nu = c/\lambda$, ta có $|\mathrm{d}\nu/\mathrm{d}\lambda| = c/\lambda^2$, nên $I_\lambda = I_\nu\,c/\lambda^2 = KZ(c/\lambda_\mathrm{min} - c/\lambda)c/\lambda^2 = Kc^2Z(1/\lambda_\mathrm{min} - 1/\lambda)/\lambda^2$, chính là @eq:xry-kramers. (b) Viết $I_\lambda \propto \lambda^{-2}/\lambda_\mathrm{min} - \lambda^{-3}$. Đạo hàm là $-2\lambda^{-3}/\lambda_\mathrm{min} + 3\lambda^{-4}$, bằng không tại $\lambda = \frac{3}{2}\lambda_\mathrm{min}$. Nó dương khi nhỏ hơn giá trị này và âm khi lớn hơn, nên đây là cực đại. (c) $\int_0^{\nu_\mathrm{max}} KZ(\nu_\mathrm{max} - \nu)\,\mathrm{d}\nu = KZ\nu_\mathrm{max}^2/2 = KZe^2V^2/(2h^2)$. Với dòng điện cố định, công suất chùm electron tăng theo $V$, nên phần biến thành tia X tăng theo $ZV$. Vậy ống có bia $Z$ lớn chạy ở hiệu điện thế cao cho nhiều tia X nhất so với công suất bỏ ra. Dù vậy, tỉ lệ này vẫn chỉ cỡ một phần trăm hoặc ít hơn.
 :::
 
 ::: answer exr:xry-duane-hunt-fit
@@ -123,7 +123,7 @@ Dùng @eq:xry-z0-var cho độ bất định của $Z_0$, với $\operatorname{c
 :::
 
 ::: solution exr:xry-moseley-l
-(a) Với $\sqrt{\nu}$ theo đơn vị $\qty{1e8}{Hz^{1/2}}$, phép khớp cho $a = -1{,}504 \pm 0{,}016$, $b = 0{,}21240 \pm 0{,}00027$ và độ lệch chuẩn của phần dư $s = 0{,}017$. (b) $Z_0 = -a/b = 7{,}08$. Theo @eq:xry-z0-var, có hiệp phương sai thì $\sigma_{Z_0} = 0{,}067$; không có thì 0,077. (c) $\sqrt{\frac{5}{36}\nu_\mathrm{R}} = 0{,}21376$, nên $b$ thấp hơn 0,64 phần trăm, tức năm lần sai số chuẩn. Giá trị 7,4 của Moseley lấy từ tỉ số $Q_\mathrm{L}$ của từng nguyên tố, với hệ số góc cố định bằng giá trị Bohr; để hệ số góc tự do thì điểm cắt dịch đi. (d) Phần dư là $+0{,}023$ ở zirconi, âm từ thiếc đến gađolini, xuống tới $-0{,}022$, rồi lại dương từ tantan, lên tới $+0{,}030$ ở bạch kim. Phần dư có quy luật như vậy, giống ở dãy K, nghĩa là đường thẳng chỉ là gần đúng. Khi đó sai số chuẩn của phép khớp đánh giá thấp độ bất định của $b$ và $Z_0$.
+(a) Với $\sqrt{\nu}$ theo đơn vị $\qty{1e8}{Hz^{1/2}}$, phép khớp cho $a = -1{,}504 \pm 0{,}016$, $b = 0{,}21240 \pm 0{,}00027$ và độ lệch chuẩn của phần dư $s = 0{,}017$. (b) $Z_0 = -a/b = 7{,}08$. Theo @eq:xry-z0-var, có hiệp phương sai thì $\sigma_{Z_0} = 0{,}067$; không có thì 0,077. (c) $\sqrt{\frac{5}{36}\nu_\mathrm{R}} = 0{,}21376$, nên $b$ thấp hơn 0,64 phần trăm, tức năm lần sai số chuẩn. Giá trị 7,4 của Moseley lấy từ tỉ số $Q_\mathrm{L}$ của từng nguyên tố, với hệ số góc cố định bằng giá trị Bohr; để hệ số góc tự do thì điểm cắt dịch đi. (d) Phần dư là $+0{,}023$ ở zirconi và âm từ thiếc đến gađolini, xuống tới $-0{,}022$. Từ tantan chúng lại dương, lên tới $+0{,}030$ ở bạch kim. Phần dư có quy luật như vậy, giống ở dãy K, nghĩa là đường thẳng chỉ là gần đúng. Khi đó sai số chuẩn của phép khớp đánh giá thấp độ bất định của $b$ và $Z_0$.
 :::
 
 ::: answer exr:xry-cs-60

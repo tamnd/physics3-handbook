@@ -16,7 +16,7 @@ bậc tự do. Một đường thẳng có $n_\mathrm{p} = 2$, nên $\nu = n - 2
 
 Vì sao mỗi tham số tốn một bậc? Phép khớp dịch đường thẳng cho đến khi các phần dư thỏa hai điều kiện, $\sum_i w_i d_i = 0$ và $\sum_i w_i x_i d_i = 0$. Đây là các phương trình chuẩn của @sec:lsq-weighted, nên $n$ phần dư không tự do: hai trong số chúng được suy ra từ các phần dư còn lại. Phép khớp cũng làm $\chi^2$ nhỏ hơn tổng tính quanh đường thẳng thật. Tính trung bình, nó bớt đúng một đơn vị của $\chi^2$ cho mỗi tham số, vì thế giá trị trung bình là $n - n_\mathrm{p}$ chứ không phải $n$. Cũng vì lí do này mà @fig:gof-histograms dùng $n = \nu + 2$ điểm.
 
-Nếu các điểm không độc lập thì sao? Khi đó cách đếm không còn đúng: hai mươi số đọc cùng chịu một sai số từ một lần hiệu chuẩn không phải là hai mươi điểm độc lập. Một tham số bạn đã cố định trước phép khớp, chẳng hạn hệ số chặn đặt bằng không, không tốn bậc nào.
+Nếu các điểm không độc lập thì sao? Khi đó cách đếm không còn đúng: hai mươi số đọc cùng chịu một sai số từ một lần hiệu chuẩn không phải là hai mươi điểm độc lập. Một tham số bạn đã cố định trước phép khớp, chẳng hạn tung độ gốc đặt bằng không, không tốn bậc nào.
 
 ## Khi bình phương rút gọn
 

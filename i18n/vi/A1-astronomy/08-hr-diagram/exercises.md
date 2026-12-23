@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/08-hr-diagram/exercises.md
-source_hash: "54c649ea"
+source_hash: "a87479e8"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -64,4 +64,58 @@ Một biểu đồ HR với năm ngôi sao đánh dấu từ A đến E và dãy
 
 ::: exercise exr:hrd-betelgeuse-angle (Góc nhìn của Betelgeuse) {level=3 kind=computation}
 Betelgeuse có bán kính $764\,R_\odot$ và ở cách $\qty{168}{pc}$ [@joyce2020]. (a) Tìm góc mà đường kính của nó chắn trên bầu trời, theo giây cung. (b) Ở một nơi quan sát tốt, không khí làm các sao lấp lánh và nhoè ra cỡ 1 giây cung. Đĩa của Betelgeuse nhỏ hơn bao nhiêu lần? (c) Mặt Trời ở cùng khoảng cách sẽ chắn bao nhiêu giây cung?
+:::
+
+## Cân các ngôi sao
+
+::: exercise exr:hrd-visual-binary (Một sao đôi nhìn chính diện) {level=2 kind=data}
+@fig:hrd-exr-visual cho quỹ đạo của sao B quanh sao A trong một sao đôi thị giác có quỹ đạo nhìn chính diện. Các chấm đánh dấu sao B sau mỗi 5 năm. Thị sai của cặp sao là $\qty{0.100}{″}$. (a) Đọc trục lớn của elip trên lưới, và tìm bán trục lớn $a$ theo giây cung và theo đơn vị thiên văn. (b) Đọc chu kì. (c) Tìm tổng khối lượng từ @eq:hrd-third-law. (d) Sao A đi trên một elip nhỏ của riêng nó quanh khối tâm, với bán trục lớn $\qty{0.60}{″}$. Tìm khối lượng của mỗi sao. (e) Vì sao các chấm cách xa nhau ở gần sao A và sát nhau ở phía bên kia?
+:::
+
+::: figure fig:hrd-exr-visual {fig=a1-08-exr-visual width=0.8}
+Quỹ đạo tương đối của sao B quanh sao A trong một sao đôi thị giác nhìn chính diện, với các độ lệch tính bằng giây cung (@exr:hrd-visual-binary). Các con số cho thời gian tính bằng năm sau chấm đầu tiên.
+:::
+
+::: exercise exr:hrd-tilted-orbit (Độ nghiêng của quỹ đạo) {level=2 kind=computation}
+Sao đôi của @ex:hrd-sb-masses không có che khuất, nên ta không biết độ nghiêng $i$. (a) Với $i = \qty{60}{°}$, hãy tìm hai khối lượng từ @eq:hrd-sb-mass và @eq:hrd-mass-ratio. (b) Tỉ số khối lượng có phụ thuộc vào $i$ không? (c) Giải thích vì sao, khi không biết $i$, các đường cong vận tốc chỉ cho các cận dưới của khối lượng.
+:::
+
+::: exercise exr:hrd-eclipse-times (Hai bán kính từ bốn lần tiếp xúc) {level=2 kind=data}
+@fig:hrd-exr-eclipse cho lần giảm sáng sâu của một sao đôi che khuất nhìn từ cạnh bên, bỏ qua sự tối ở rìa đĩa. Các đường cong vận tốc của cặp sao cho tốc độ tương đối $\qty{150}{km/s}$. (a) Đọc thời điểm của bốn lần tiếp xúc. (b) Tìm bán kính của hai sao từ @eq:hrd-eclipse-radii. (c) Trong lần giảm sáng này, sao nhỏ đi qua phía trước sao lớn, và ánh sáng giảm 0,30 ở đáy. Sao lớn đóng góp bao nhiêu phần ánh sáng của cặp sao?
+:::
+
+::: figure fig:hrd-exr-eclipse {fig=a1-08-exr-eclipse width=0.8}
+Lần giảm sáng sâu của một sao đôi che khuất nhìn từ cạnh bên, tính theo phần của ánh sáng bên ngoài lần giảm sáng, theo thời gian tính bằng giờ (@exr:hrd-eclipse-times). Lưới có các đường cách nhau nửa giờ và 0,05 về ánh sáng.
+:::
+
+::: exercise exr:hrd-eclipse-chance (Một sao đôi che khuất thường đến mức nào) {level=3 kind=estimation}
+Quỹ đạo của các sao đôi hướng theo các phương ngẫu nhiên. Với các quỹ đạo tròn bán kính $a$, hai sao che khuất nhau khi $\cos i < (R_1 + R_2)/a$, và $\cos i$ phân bố đều từ 0 đến 1. (a) Chứng tỏ rằng xác suất có che khuất là $(R_1 + R_2)/a$. (b) Tìm xác suất ấy cho sao đôi của @ex:hrd-sb-masses, với $a = 18{,}7\,R_\odot$. (c) Tìm nó cho Sirius, với $a = \qty{19.8}{au}$, $R_\mathrm{A} = 1{,}71\,R_\odot$ và $R_\mathrm{B} = 0{,}008\,R_\odot$, và $\qty{1}{au} = 215\,R_\odot$. (d) Giải thích vì sao phần lớn các sao đôi che khuất đã biết có chu kì vài ngày, không phải vài năm.
+:::
+
+## Khối lượng và độ trưng
+
+::: exercise exr:hrd-sirius-relation (Sirius A so với hệ thức) {level=1 kind=computation}
+Sirius A có khối lượng $2{,}063\,M_\odot$ (@ex:hrd-sirius-mass) và độ trưng $24{,}74\,L_\odot$ [@bond2017]. (a) Dự đoán độ trưng của nó từ đường thẳng khớp của @lab:hrd-mass-luminosity, $\log_{10}(L/L_\odot) = 0{,}074 + 3{,}857 \log_{10}(M/M_\odot)$. (b) Giá trị đo được lệch khỏi đường thẳng bao nhiêu, theo $\log_{10} L$? So sánh với độ tản $s = 0{,}161$ của bài thực hành.
+:::
+
+::: exercise exr:hrd-slopes (Độ uốn của hệ thức) {level=3 kind=data}
+Dùng tệp `stars.csv` của bộ dữ liệu `eclipsing-binaries`, và giữ lại 180 sao dãy chính của @lab:hrd-mass-luminosity. (a) Khớp riêng hệ số góc $a$ cho các sao dưới $1{,}5\,M_\odot$, từ 1,5 đến $5\,M_\odot$, và trên $5\,M_\odot$, kèm độ bất định của mỗi hệ số góc. (b) Mô tả hệ thức bị uốn như thế nào. (c) Theo hệ số góc của nhóm nặng nhất, một ngôi sao $20\,M_\odot$ sáng hơn một ngôi sao $10\,M_\odot$ bao nhiêu lần? So sánh với thừa số mà $a = 3{,}86$ cho.
+:::
+
+## Thời gian sống và cụm sao
+
+::: exercise exr:hrd-b-star-life (Cuộc đời của một sao B) {level=1 kind=computation}
+Một sao B trên dãy chính có khối lượng $6\,M_\odot$. (a) Nhiên liệu và độ trưng của nó lớn hơn của Mặt Trời bao nhiêu lần, với $a = 3{,}5$? (b) Tìm thời gian sống trên dãy chính của nó từ @eq:hrd-lifetime. (c) Tua Rua có tuổi khoảng 110 triệu năm [@babusiaux2018]. Hãy so sánh, và cho biết các sao $6\,M_\odot$ của Tua Rua nên nằm ở đâu trên biểu đồ.
+:::
+
+::: exercise exr:hrd-mystery-cluster (Tuổi của một cụm sao) {level=2 kind=data}
+@fig:hrd-exr-cluster cho biểu đồ HR của một cụm sao mở giả định, không có bụi phía trước. (a) Đọc cấp sao tuyệt đối $M_G$ tại điểm rẽ. (b) Làm theo các bước của @ex:hrd-cluster-age để tìm độ trưng, khối lượng và thời gian sống trên dãy chính của các sao tại điểm rẽ. Từ đó tìm tuổi của cụm. (c) Giả sử bạn đọc điểm rẽ mờ hơn thực tế 0,3 cấp sao. Tuổi thay đổi thế nào?
+:::
+
+::: figure fig:hrd-exr-cluster {fig=a1-08-exr-cluster width=0.8}
+Biểu đồ HR của một cụm sao mở giả định, cấp sao tuyệt đối $M_G$ theo màu $G_\mathrm{BP} - G_\mathrm{RP}$ (@exr:hrd-mystery-cluster). Lưới có các đường cách nhau một cấp sao và nửa cấp sao về màu.
+:::
+
+::: exercise exr:hrd-globular (Một điểm rẽ già) {level=2 kind=computation}
+Các sao tại điểm rẽ của một cụm sao cầu có khối lượng $0{,}9\,M_\odot$. (a) Tìm tuổi của cụm từ @eq:hrd-lifetime. (b) So sánh nó với tuổi của Vũ trụ, 13,8 tỉ năm [@planck2020]. (c) Gần $1\,M_\odot$, @eq:hrd-lifetime chính xác tới khoảng 15 phần trăm. Điều đó cho phép khoảng tuổi nào, và khoảng ấy nói gì về quy tắc?
 :::

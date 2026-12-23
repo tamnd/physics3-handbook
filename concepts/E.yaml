@@ -1242,26 +1242,27 @@
   term:
     en: accommodation
     vi: sự điều tiết của mắt
-  home: E3/04-instruments
+  home: E3/04-instruments/01-opi-eye
   prerequisites: [focal-length]
 - id: near-point
   term:
     en: near point
     vi: điểm cực cận
-  home: E3/04-instruments
+  home: E3/04-instruments/01-opi-eye
   prerequisites: [accommodation]
 - id: angular-magnification
   term:
     en: angular magnification
     vi: số bội giác
-  home: E3/04-instruments
+  home: E3/04-instruments/02-opi-magnifier
   prerequisites: [near-point]
 - id: aperture-stop
   term:
     en: aperture stop
+    vi: lỗ chắn
   forms:
     en: [aperture stops]
-  home: E3/04-instruments
+  home: E3/04-instruments/04-opi-telescope
   prerequisites: [real-image]
 - id: exit-pupil
   term:
@@ -1269,26 +1270,27 @@
     vi: đồng tử ra
   forms:
     en: [exit pupils]
-  home: E3/04-instruments
+  home: E3/04-instruments/04-opi-telescope
   prerequisites: [aperture-stop]
 - id: f-number
   term:
     en: f-number
+    vi: số f
   forms:
     en: [f-numbers]
-  home: E3/04-instruments
+  home: E3/04-instruments/05-opi-camera
   prerequisites: [focal-length, aperture-stop]
 - id: depth-of-field
   term:
     en: depth of field
     vi: độ sâu trường ảnh
-  home: E3/04-instruments
+  home: E3/04-instruments/05-opi-camera
   prerequisites: [f-number]
 - id: field-of-view
   term:
     en: field of view
     vi: thị trường
-  home: E3/04-instruments
+  home: E3/04-instruments/04-opi-telescope
   prerequisites: [aperture-stop]
 - id: linear-polarization
   term:

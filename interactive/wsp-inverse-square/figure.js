@@ -21,7 +21,7 @@ phbFigure("wsp-inverse-square", (function () {
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
   function sub(s, after) {
-    return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "") + "</tspan>";
+    return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "\u200b") + "</tspan>";
   }
   // the point at the distance r (m) from S, at the angle a above the axis
   function pt(r, a) { return [SX + K * r * Math.cos(a), SY - K * r * Math.sin(a)]; }

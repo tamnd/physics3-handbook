@@ -67,6 +67,21 @@ entries:
     home: S14
     source: GDPT 2018
     note: the weight split into a part along a slope and a part across it; S14 calls the weight trọng lượng
+  - en: drag factor
+    vi: thừa số cản
+    home: S14
+    source: translation of the English term
+    note: the factor b in F_D = b v^2, in kg/m; not hệ số cản, which is the drag coefficient C_D of M1
+  - en: quadratic drag
+    vi: lực cản bậc hai
+    home: S14
+    source: translation of the English term
+    note: drag that grows as the square of the speed
+  - en: linear drag
+    vi: lực cản tuyến tính
+    home: S14
+    source: translation of the English term
+    note: drag that grows in proportion to the speed
   - en: elastic limit
     vi: giới hạn đàn hồi
     home: S14
@@ -3891,6 +3906,31 @@ entries:
     vi: cầu nhiệt
     home: T1
     source: university textbooks
+  - en: thermal radiation
+    vi: bức xạ nhiệt
+    home: T1
+    source: GDPT 2018
+  - en: heat equation
+    vi: phương trình truyền nhiệt
+    home: T1
+    source: university textbooks
+  - en: emissivity
+    vi: hệ số phát xạ
+    home: T1
+    source: university textbooks
+  - en: thermal diffusivity
+    vi: hệ số khuếch tán nhiệt
+    home: T1
+    source: university textbooks
+    note: the same words as in B1 Chapter 6
+  - en: infrared thermometer
+    vi: nhiệt kế hồng ngoại
+    home: T1
+    source: common use
+  - en: thermos flask
+    vi: phích nước
+    home: T1
+    source: common use
   # F3, chapter 5
   - en: scalar field
     vi: trường vô hướng
@@ -4800,6 +4840,102 @@ entries:
     vi: thấu kính tiêu sắc
     home: E3
     source: university textbooks
+  - en: magnifier
+    vi: kính lúp
+    home: E3
+    source: university textbooks
+  - en: microscope
+    vi: kính hiển vi
+    home: E3
+    source: university textbooks
+  - en: telescope
+    vi: kính thiên văn
+    home: E3
+    source: university textbooks
+  - en: myopia
+    vi: cận thị
+    home: E3
+    source: university textbooks
+  - en: hyperopia
+    vi: viễn thị
+    home: E3
+    source: university textbooks
+  - en: presbyopia
+    vi: lão thị
+    home: E3
+    source: university textbooks
+  - en: far point
+    vi: điểm cực viễn
+    home: E3
+    source: university textbooks
+  - en: retina
+    vi: màng lưới
+    home: E3
+    source: university textbooks
+  - en: cornea
+    vi: giác mạc
+    home: E3
+    source: university textbooks
+  - en: crystalline lens
+    vi: thể thủy tinh
+    home: E3
+    source: university textbooks
+  - en: iris
+    vi: mống mắt
+    home: E3
+    source: university textbooks
+  - en: ciliary muscle
+    vi: cơ mi
+    home: E3
+    source: university textbooks
+  - en: astigmatism
+    vi: loạn thị
+    home: E3
+    source: university textbooks
+  - en: tube length
+    vi: độ dài quang học
+    home: E3
+    source: university textbooks
+  - en: field stop
+    vi: lỗ chắn trường
+    home: E3
+    source: university textbooks
+  - en: apparent field
+    vi: thị trường biểu kiến
+    home: E3
+    source: university textbooks
+  - en: amplitude of accommodation
+    vi: biên độ điều tiết
+    home: E3
+    source: university textbooks
+  - en: reduced eye
+    vi: mắt rút gọn
+    home: E3
+    source: university textbooks
+  - en: normal adjustment
+    vi: ngắm chừng ở vô cực
+    home: E3
+    source: university textbooks
+  - en: afocal system
+    vi: hệ vô tiêu
+    home: E3
+    source: university textbooks
+  - en: fovea
+    vi: điểm vàng
+    home: E3
+    source: university textbooks
+  - en: optic nerve
+    vi: dây thần kinh thị giác
+    home: E3
+    source: university textbooks
+  - en: contact lens
+    vi: kính áp tròng
+    home: E3
+    source: university textbooks
+  - en: binoculars
+    vi: ống nhòm
+    home: E3
+    source: university textbooks
   - en: accommodation
     vi: sự điều tiết của mắt
     home: E3
@@ -5072,6 +5208,53 @@ entries:
     vi: tần số plasma
     home: E3
     source: university textbooks
+  # E3, chapter 4
+  - en: f-number
+    vi: số f
+    home: E3
+    source: university textbooks
+  - en: exposure
+    vi: độ phơi sáng
+    home: E3
+    source: university textbooks
+    note: the energy that a sensor or a film receives on each unit of area
+  - en: entrance pupil
+    vi: đồng tử vào
+    home: E3
+    source: university textbooks
+  - en: circle of confusion
+    vi: vòng tròn nhòe
+    home: E3
+    source: university textbooks
+    note: the largest blur disc that still looks like a point
+  - en: hyperfocal distance
+    vi: khoảng cách siêu tiêu
+    home: E3
+    source: university textbooks
+  - en: cone cell
+    vi: tế bào nón
+    home: E3
+    source: university textbooks
+  - en: visual acuity
+    vi: thị lực
+    home: E3
+    source: university textbooks
+  - en: image sensor
+    vi: cảm biến ảnh
+    home: E3
+    source: university textbooks
+  - en: pixel
+    vi: điểm ảnh
+    home: E3
+    source: university textbooks
+  - en: Snellen chart
+    vi: bảng Snellen
+    home: E3
+    source: university textbooks
+  - en: shutter
+    vi: màn trập
+    home: E3
+    source: university textbooks
   # F4, chapter 1
   - en: analytic function
     vi: hàm giải tích
@@ -5164,3 +5347,13 @@ entries:
     home: F4
     source: university textbooks
     note: the answer of a linear system at rest to an input that switches on at t = 0 and stays on
+  - en: critical resistance
+    vi: điện trở tới hạn
+    home: F4
+    source: university textbooks
+    note: the resistance 2 sqrt(L/C) at which the two poles of a series RLC circuit meet on the real axis
+  - en: root locus
+    vi: quỹ đạo nghiệm số
+    home: F4
+    source: control engineering textbooks
+    note: the path of the poles in the s plane as one parameter of the system changes

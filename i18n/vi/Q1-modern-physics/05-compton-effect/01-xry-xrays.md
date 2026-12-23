@@ -1,16 +1,16 @@
 ---
 title: "Tia X: cách tạo ra chúng và phổ của chúng"
 source: content/Q1-modern-physics/05-compton-effect/01-xry-xrays.md
-source_hash: "3f9dfee3"
+source_hash: "d03171df"
 translator: agent
 reviewed_by: ""
 ---
 
-Ảnh chụp X quang bàn tay cho thấy rõ xương, vì xương chặn tia X nhiều hơn thịt. Röntgen tìm ra loại tia này năm 1895, ở chỗ tia catốt đập vào thành thuỷ tinh của ống (@sec:cri-new-rays). Vậy tia X là gì, và ống tạo ra chúng bằng cách nào? Mục này nhìn vào bên trong ống tia X ngày nay và xem phổ mà ống phát ra. Phổ gồm hai phần. Phổ liên tục dừng đột ngột ở một bước sóng ngắn nhất, còn các vạch sắc nét thì đặc trưng cho kim loại làm bia. Chính chỗ dừng đột ngột đó cho ta cách thứ ba để đo $h$, sau định luật Planck và hiệu ứng quang điện.
+Ảnh chụp X quang bàn tay cho thấy rõ xương, vì xương chặn tia X nhiều hơn thịt. Röntgen tìm ra loại tia này năm 1895, ở chỗ tia catốt đập vào thành thuỷ tinh của ống (@sec:cri-new-rays). Vậy tia X là gì, và ống tạo ra chúng bằng cách nào? Ta sẽ nhìn vào bên trong ống tia X ngày nay và xem phổ mà ống phát ra. Phổ gồm hai phần. Phổ liên tục dừng đột ngột ở một bước sóng ngắn nhất, còn các vạch sắc nét thì đặc trưng cho kim loại làm bia. Chính chỗ dừng đột ngột ấy cho ta cách thứ ba để đo $h$, sau định luật Planck và hiện tượng quang điện.
 
 ## Ống tia X
 
-Tia X nằm ở đâu giữa các loại ánh sáng? Ta gọi **tia X** là bức xạ điện từ có bước sóng từ khoảng $\qty{0.01}{nm}$ đến $\qty{10}{nm}$. Nó ngắn hơn tử ngoại và dài hơn phần lớn tia gamma. Photon tia X có năng lượng từ khoảng $\qty{100}{eV}$ đến $\qty{100}{keV}$, gấp từ một nghìn đến một trăm nghìn lần photon ánh sáng nhìn thấy. Ở năng lượng cao, hai tên gọi chồng lên nhau, nên tên gọi cho biết photon từ đâu ra. Tia X sinh ra từ electron, còn tia gamma sinh ra từ hạt nhân.
+Röntgen không biết tia của mình là gì. Ngày nay ta biết đó cũng là ánh sáng, chỉ có bước sóng ngắn hơn ánh sáng nhìn thấy rất nhiều. Ta gọi **tia X** là bức xạ điện từ có bước sóng từ khoảng $\qty{0.01}{nm}$ đến $\qty{10}{nm}$, ngắn hơn tử ngoại và dài hơn phần lớn tia gamma. Photon tia X có năng lượng từ khoảng $\qty{100}{eV}$ đến $\qty{100}{keV}$, gấp từ một nghìn đến một trăm nghìn lần photon ánh sáng nhìn thấy. Ở năng lượng cao, tên tia X và tên tia gamma chồng lên nhau, nên tên gọi chỉ cho biết photon từ đâu ra. Tia X sinh ra từ electron, còn tia gamma sinh ra từ hạt nhân.
 
 Muốn có tia X, ta cần electron nhanh bị dừng lại đột ngột. Ống trong @fig:xry-tube làm đúng việc đó, và William Coolidge đã chế tạo loại ống này năm 1913 [@coolidge1913]. Sợi đốt bằng vonfram được nung nóng làm catốt và phát ra electron. Hiệu điện thế cao $V$, từ khoảng $\qty{20}{kV}$ đến $\qty{150}{kV}$, tăng tốc electron qua chân không. Ở đầu kia, electron đập vào khối kim loại gọi là anốt hay bia. Dù đi theo đường nào, electron cũng tới bia với động năng $eV$. Rồi nó dừng lại trong kim loại chỉ sau vài micrômét. Tia X đi ra khỏi bia theo mọi hướng. Một cửa sổ mỏng bằng beri cho một chùm tia lọt ra, vì beri hấp thụ rất ít tia X.
 
@@ -40,7 +40,7 @@ $$
 I_\lambda \propto Z\left(\frac{1}{\lambda_\mathrm{min}} - \frac{1}{\lambda}\right)\frac{1}{\lambda^2}, \qquad \lambda > \lambda_\mathrm{min},
 $$ {#eq:xry-kramers}
 
-trong đó $Z$ là số hiệu nguyên tử của bia, còn $\lambda_\mathrm{min}$ là bước sóng ngắn nhất, sẽ giải thích ở phần sau. Thừa số $1/\lambda^2$ xuất hiện khi đổi biến từ tần số sang bước sóng, giống như với định luật Planck ở Chương 3. Muốn tìm đỉnh, ta cho đạo hàm của @eq:xry-kramers bằng không. Đạo hàm bằng không khi $\lambda = \frac{3}{2}\lambda_\mathrm{min}$. Vậy phổ liên tục đạt đỉnh ở bước sóng bằng một lần rưỡi bước sóng ngắn nhất. Mô hình này tả tia X sinh ra bên trong bia. Trước khi ra ngoài, bia và cửa sổ hấp thụ các bước sóng dài nhất. Nên phổ thực cũng giảm về không ở phía bước sóng dài, và đỉnh dịch về phía bước sóng ngắn hơn.
+trong đó $Z$ là số hiệu nguyên tử của bia, còn $\lambda_\mathrm{min}$ là bước sóng ngắn nhất, sẽ giải thích ở phần sau. Thừa số $1/\lambda^2$ xuất hiện khi đổi biến từ tần số sang bước sóng, giống như với định luật Planck ở Chương 3. Muốn tìm đỉnh, ta cho đạo hàm của @eq:xry-kramers bằng không. Đạo hàm bằng không khi $\lambda = \frac{3}{2}\lambda_\mathrm{min}$. Vậy phổ liên tục đạt đỉnh ở bước sóng bằng một lần rưỡi bước sóng ngắn nhất. Mô hình này mô tả tia X sinh ra bên trong bia. Trước khi ra ngoài, bia và cửa sổ hấp thụ các bước sóng dài nhất. Nên phổ thực cũng giảm về không ở phía bước sóng dài, và đỉnh dịch về phía bước sóng ngắn hơn.
 
 ## Bước sóng ngắn nhất
 
@@ -64,7 +64,7 @@ $$ {#eq:xry-lmin-pm}
 
 Vậy ống chạy ở $\qty{30}{kV}$ không cho tia X nào ngắn hơn $\qty{41.33}{pm}$, và theo @eq:xry-kramers, phổ liên tục đạt đỉnh gần $\qty{62.0}{pm}$. Tăng gấp đôi hiệu điện thế thì bước sóng ngắn nhất giảm một nửa.
 
-::: figure fig:xry-tube-spectrum {fig=q1-05-tube-spectrum width=1 interactive=tube-spectrum}
+::: figure fig:xry-tube-spectrum {fig=q1-05-tube-spectrum width=1}
 Phổ của ống có bia molypđen ở ba hiệu điện thế; đây là mô hình, không phải phép đo. Phổ liên tục lấy theo mô hình Kramers, @eq:xry-kramers. Các vạch được thêm vào ở bước sóng lấy từ cơ sở dữ liệu NIST [@deslattes2003]. Hình bỏ qua sự hấp thụ của cửa sổ, và độ cao các vạch chỉ vẽ cho dễ nhìn. Phổ liên tục dừng ở $\lambda_\mathrm{min} = hc/(eV)$. Các vạch K-alpha và K-beta chỉ xuất hiện khi $eV$ lớn hơn năng lượng của mép hấp thụ K, $\qty{20.0}{keV}$.
 :::
 
@@ -104,7 +104,7 @@ Vậy muốn có vạch thì trước hết phải có lỗ trống. Để đán
 
 Nhìn kĩ hơn thì K-alpha là hai vạch, vì ở đây lớp L có hai mức. Với molypđen, K-alpha 1 ở $\qty{70.93}{pm}$ và K-alpha 2 ở $\qty{71.36}{pm}$. Vạch thứ nhất mạnh gấp khoảng hai lần vạch thứ hai. Máy quang phổ không tách được chúng sẽ thấy một vạch ở giá trị trung bình với trọng số 2 và 1. Giá trị đó là $\qty{71.07}{pm}$, và chương này làm tròn thành $\qty{71.1}{pm}$.
 
-Ống dùng trong y tế có bia vonfram và chạy ở khoảng $\qty{50}{kV}$ đến $\qty{120}{kV}$. Các photon năng lượng thấp của ống sẽ bị chặn lại ở da. Chúng gây liều chiếu cho bệnh nhân mà không giúp gì cho ảnh. Nên người ta đặt một tấm nhôm dày vài milimét trên đường đi của chùm tia để hấp thụ phần lớn các photon đó.
+Trong bệnh viện, đầu năng lượng thấp của phổ liên tục lại gây hại. Ống chụp ảnh y tế có bia vonfram và chạy ở khoảng $\qty{50}{kV}$ đến $\qty{120}{kV}$. Photon năng lượng thấp của ống sẽ dừng lại ngay ở da. Chúng gây liều chiếu cho bệnh nhân mà chẳng góp gì cho ảnh. Vì thế người ta đặt một tấm nhôm dày vài milimét trên đường đi của chùm tia để hấp thụ phần lớn các photon ấy.
 
 ::: check chk:xry-xrays
 1. Một ống chạy ở $\qty{50}{kV}$. Bước sóng ngắn nhất của tia X là bao nhiêu, và mô hình Kramers đặt đỉnh phổ liên tục ở đâu?

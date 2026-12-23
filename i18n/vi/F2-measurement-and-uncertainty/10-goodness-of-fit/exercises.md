@@ -45,7 +45,7 @@ Một nhóm thực hành khớp một đường thẳng với 14 số đọc c�
 ## Dạng phần dư và mô hình
 
 ::: exercise exr:gof-patterns {level=1 kind=context}
-@fig:gof-exr-patterns cho thấy các phần dư chuẩn hóa của bốn phép khớp đường thẳng mô phỏng, mỗi phép khớp có 20 điểm. Với mỗi phép khớp, hãy gọi tên dạng phần dư, nói xem nó gợi ý điều gì về mô hình hoặc về các độ bất định, và nói bạn sẽ làm gì tiếp theo. Ô (d) được vẽ theo thứ tự đọc các số đọc.
+@fig:gof-exr-patterns cho thấy các phần dư chuẩn hóa của bốn phép khớp đường thẳng mô phỏng, mỗi phép khớp có 20 điểm. Với mỗi phép khớp, hãy gọi tên dạng phần dư, nói xem nó gợi ý điều gì về mô hình hoặc về các độ bất định, và nói bạn sẽ làm gì tiếp theo. Hình (d) được vẽ theo thứ tự đọc các số đọc.
 :::
 
 ::: figure fig:gof-exr-patterns {fig=f2-10-exr-patterns width=1}
@@ -74,7 +74,7 @@ Tám điểm mô phỏng của @exr:gof-model, $y$ theo $x$ từ 1 đến 8, v�
 (a) Chứng minh rằng thêm một tham số vào mô hình không bao giờ có thể làm tăng $\chi^2$ nhỏ nhất, nếu mô hình cũ chính là mô hình mới với tham số đó đặt bằng không. (b) Chứng minh rằng một đa thức bậc $n - 1$ đi qua $n$ điểm bất kì có các $x$ khác nhau, nên $\chi^2 = 0$ và $\nu = 0$. (c) Một số hạng có giá trị thật bằng không làm $\chi^2$ giảm một lượng $\Delta\chi^2$ tuân theo phân bố khi bình phương với một bậc tự do. Giá trị trung bình của nó là bao nhiêu, và nó vượt 3,84 thường xuyên đến mức nào?
 :::
 
-## Cảm biến lực và chiếc cốc
+## Cảm biến lực và chiếc ly
 
 ::: exercise exr:gof-pontius-pure {level=2 kind=data}
 Lấy bộ dữ liệu Pontius, tệp `data/F2/nist-strd-pontius/` của cuốn sách này [@nist-strd-pontius]. (a) Ghép cặp hai số đọc ở mỗi tải, và tìm $s_\mathrm{pe}$ theo @eq:gof-pure-error. (b) Khớp đường thẳng và đường bậc hai với các trọng số bằng nhau. Tìm $\chi^2$ của mỗi đường với $u = s_\mathrm{pe}$. (c) So sánh $s$ của đường bậc hai với $s_\mathrm{pe}$. Chúng có thể chênh nhau bao xa, với 37 và 20 bậc tự do?
@@ -85,17 +85,17 @@ Thêm số hạng $Dx^3$ vào đường bậc hai của @ex:gof-pontius, với c
 :::
 
 ::: exercise exr:gof-glass-tau {level=2 kind=computation}
-Dùng các số đọc mô phỏng của chiếc cốc đang ngân ở @sec:gof-sound-decay-lab, với $u = 0{,}40\ \mathrm{dB}$. (a) Từ $B = -10{,}320\ \mathrm{dB/s}$ và $u(B) = 0{,}080\ \mathrm{dB/s}$, tìm $\tau$ và $u(\tau)$ theo @eq:gof-tau. (b) Chỉ khớp 25 số đọc từ 0 đến 2,4 s, tức ba chu kì của phách. Tìm $B$, $\chi^2$, tỉ số Birge, và $\tau$ cùng $u$ đã nhân hệ số của nó. (c) So sánh cả hai kết quả với giá trị 0,850 s dùng trong mô phỏng. Vì sao phép khớp ngắn hơn lại tốt hơn, dù nó dùng ít số đọc hơn?
+Dùng các số đọc mô phỏng của chiếc ly đang ngân ở @sec:gof-sound-decay-lab, với $u = 0{,}40\ \mathrm{dB}$. (a) Từ $B = -10{,}320\ \mathrm{dB/s}$ và $u(B) = 0{,}080\ \mathrm{dB/s}$, tìm $\tau$ và $u(\tau)$ theo @eq:gof-tau. (b) Chỉ khớp 25 số đọc từ 0 đến 2,4 s, tức ba chu kì của phách. Tìm $B$, $\chi^2$, tỉ số Birge, và $\tau$ cùng $u$ đã nhân hệ số của nó. (c) So sánh cả hai kết quả với giá trị 0,850 s dùng trong mô phỏng. Vì sao phép khớp ngắn hơn lại tốt hơn, dù nó dùng ít số đọc hơn?
 :::
 
 ::: exercise exr:gof-knee {level=2 kind=context}
-Một chiếc cốc mô phỏng thứ hai có hai mode tắt dần với tốc độ khác nhau. @fig:gof-exr-knee cho thấy mức âm của nó theo thời gian và các phần dư của một đường thẳng khớp từ 0 đến 3,0 s: $B = -12{,}03\ \mathrm{dB/s}$, $\chi^2 = 1469$ với $\nu = 29$. (a) Mô tả dạng của các phần dư. Nó nói gì về mô hình? (b) Hai mode bắt đầu với các biên độ theo tỉ lệ 10 trên 1 và có các thời gian tắt dần 0,40 s và 1,50 s. Tìm thời điểm chúng to bằng nhau. (c) Một đường thẳng khớp từ 0 đến 0,8 s cho $B = -21{,}43\ \mathrm{dB/s}$, và một đường khớp từ 2,0 đến 3,0 s cho $B = -7{,}01\ \mathrm{dB/s}$. Tìm $\tau$ từ mỗi đường, và so sánh với hai thời gian tắt dần. Vì sao giá trị thứ hai lệch xa hơn?
+Một chiếc ly mô phỏng thứ hai có hai mode tắt dần với tốc độ khác nhau. @fig:gof-exr-knee cho thấy mức âm của nó theo thời gian và các phần dư của một đường thẳng khớp từ 0 đến 3,0 s: $B = -12{,}03\ \mathrm{dB/s}$, $\chi^2 = 1469$ với $\nu = 29$. (a) Mô tả dạng của các phần dư. Nó nói gì về mô hình? (b) Hai mode bắt đầu với các biên độ theo tỉ lệ 10 trên 1 và có các thời gian tắt dần 0,40 s và 1,50 s. Tìm thời điểm chúng to bằng nhau. (c) Một đường thẳng khớp từ 0 đến 0,8 s cho $B = -21{,}43\ \mathrm{dB/s}$, và một đường khớp từ 2,0 đến 3,0 s cho $B = -7{,}01\ \mathrm{dB/s}$. Tìm $\tau$ từ mỗi đường, và so sánh với hai thời gian tắt dần. Vì sao giá trị thứ hai lệch xa hơn?
 :::
 
 ::: figure fig:gof-exr-knee {fig=f2-10-exr-knee width=1}
-Chiếc cốc mô phỏng có hai mode của @exr:gof-knee. (a) 31 mức âm tính bằng decibel theo thời gian từ 0 đến 3,0 s, cùng đường thẳng khớp. Các điểm giảm dốc cho đến khoảng 1 s rồi giảm chậm hơn, nên chúng cong ra khỏi đường thẳng. (b) Các phần dư chuẩn hóa của đường thẳng theo thời gian: $+14$ ở 0 s, giảm xuống khoảng $-9$ gần 1,2 s và tăng lên $+10$ ở 3,0 s.
+Chiếc ly mô phỏng có hai mode của @exr:gof-knee. (a) 31 mức âm tính bằng đêxiben theo thời gian từ 0 đến 3,0 s, cùng đường thẳng khớp. Các điểm giảm dốc cho đến khoảng 1 s rồi giảm chậm hơn, nên chúng cong ra khỏi đường thẳng. (b) Các phần dư chuẩn hóa của đường thẳng theo thời gian: $+14$ ở 0 s, giảm xuống khoảng $-9$ gần 1,2 s và tăng lên $+10$ ở 3,0 s.
 :::
 
 ::: exercise exr:gof-lab-own {level=3 kind=data}
-Làm bài thực hành của @sec:gof-sound-decay-lab với một chiếc cốc của riêng bạn. (a) Cho $u$ từ âm ổn định, mức nền, các số đọc được giữ lại và phép khớp, cùng $\chi^2$, $\nu$, xác suất của một $\chi^2$ lớn hơn và số loạt. (b) Nếu các phần dư cho thấy một sóng, hãy tìm chu kì của nó và tần số phách. Khớp trên một số nguyên chu kì phách. (c) Gõ ba lần. Độ tản của ba giá trị $\tau$ của bạn có tương thích với $u(\tau)$ của mỗi phép khớp không?
+Làm bài thực hành của @sec:gof-sound-decay-lab với một chiếc ly của riêng bạn. (a) Cho $u$ từ âm ổn định, mức nền, các số đọc được giữ lại và phép khớp, cùng $\chi^2$, $\nu$, xác suất của một $\chi^2$ lớn hơn và số loạt. (b) Nếu các phần dư cho thấy một sóng, hãy tìm chu kì của nó và tần số phách. Khớp trên một số nguyên chu kì phách. (c) Gõ ba lần. Độ tản của ba giá trị $\tau$ của bạn có tương thích với $u(\tau)$ của mỗi phép khớp không?
 :::

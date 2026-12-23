@@ -33,6 +33,26 @@ title: Solutions
 4. $R/R_\odot = \sqrt{4 \times 10^{-4}} \times (5772/11544)^2 = 0.02 \times 0.25 = 0.005$, about $\qty{3500}{km}$. It is hot and faint and lies at the lower left, among the white dwarfs.
 :::
 
+::: answer chk:hrd-binary-masses
+1. The masses are in the inverse ratio of the orbits, by @eq:hrd-orbit-ratio, so the ratio is 3 to 1. The star on the smaller ellipse is 3 times heavier.
+2. $(m_1 + m_2)/M_\odot = 4^3/4^2 = 4$, so $4\,M_\odot$.
+3. Star 1 is heavier, by $K_2/K_1 = 2$. Both speeds we measure are the true speeds times $\sin i$, so the factor cancels in the ratio.
+4. Star X. In the two dips the same area is covered, so the deeper dip hides the brighter surface, which belongs to the hotter star.
+:::
+
+::: answer chk:hrd-mass-luminosity
+1. $2^{3.9} = 15$ times.
+2. $M/M_\odot = 100^{1/3.9} = 10^{0.513} = 3.3$.
+3. Sirius B is a white dwarf, not a star of the main sequence, and the relation holds only on the main sequence. With about the mass of the Sun, it sends out only $0.024\,L_\odot$.
+:::
+
+::: answer chk:hrd-lifetimes
+1. $t \propto M^{-2.5}$, so Q lasts $4^{2.5} = 32$ times longer.
+2. The longer the cluster lives, the more of its heavy stars use up the hydrogen at their centres. The stars left on the main sequence have smaller masses, and so lower luminosities.
+3. $M_\mathrm{to}/M_\odot = (\qty{1e9}{yr}/\qty{1.0e10}{yr})^{-0.4} = 10^{0.4} = 2.5$.
+4. The stars of a cluster share one age, one distance and one make-up, so they differ mainly in mass. The stars near the Sun mix all ages and make-ups.
+:::
+
 ## Problems
 
 ::: answer exr:hrd-two-colours
@@ -125,4 +145,128 @@ Put the diameter and the distance in metres. Their ratio is the angle in radians
 
 ::: solution exr:hrd-betelgeuse-angle
 (a) The diameter is $2 \times 764 \times \const{R_sun} = \qty{1.063e12}{m}$, and the distance $168 \times \qty{3.0857e16}{m} = \qty{5.184e18}{m}$. The angle is $\qty{1.063e12}{m} / \qty{5.184e18}{m} = \qty{2.05e-7}{rad}$, and with $\qty{206265}{″}$ in a radian, $\qty{0.042}{″}$. (b) $1/0.042 = 24$. The air blurs the disk into a spot 24 times wider, so a telescope on the ground needs special methods to measure it. (c) The Sun is 764 times smaller: $\qty{0.0423}{″}/764 = \qty{5.5e-5}{″}$.
+:::
+
+::: answer exr:hrd-visual-binary
+(a) $a = \qty{2.00}{″} = \qty{20}{au}$. (b) $\qty{40}{yr}$. (c) $5.0\,M_\odot$. (d) $m_\mathrm{A} = 3.5\,M_\odot$ and $m_\mathrm{B} = 1.5\,M_\odot$. (e) Star B moves fastest near star A.
+:::
+
+::: hint exr:hrd-visual-binary
+At a distance of $d$ parsecs, an angle of one arcsecond spans $d$ astronomical units.
+:::
+
+::: solution exr:hrd-visual-binary
+(a) The ellipse runs from $x = \qty{-3.0}{″}$ to $x = \qty{1.0}{″}$, so its major axis is $\qty{4.00}{″}$ and $a = \qty{2.00}{″}$. The parallax $\qty{0.100}{″}$ puts the pair at $\qty{10.0}{pc}$, where one arcsecond spans $\qty{10.0}{au}$, so $a = \qty{20}{au}$.
+
+(b) Eight steps of 5 years take star B once around the orbit, so $P = \qty{40}{yr}$.
+
+(c) By @eq:hrd-third-law, $(m_\mathrm{A} + m_\mathrm{B})/M_\odot = 20^3/40^2 = 8000/1600 = 5.0$.
+
+(d) By @eq:hrd-orbit-ratio, star A moves on the smaller ellipse in the share $m_\mathrm{B}/(m_\mathrm{A} + m_\mathrm{B})$ of the relative orbit. That share is $0.60/2.00 = 0.30$, so $m_\mathrm{B} = 0.30 \times 5.0\,M_\odot = 1.5\,M_\odot$ and $m_\mathrm{A} = 3.5\,M_\odot$.
+
+(e) By Kepler's second law, the line from A to B sweeps out equal areas in equal times. Near A the line is short, so B must cover a longer arc in each 5 years.
+:::
+
+::: answer exr:hrd-tilted-orbit
+(a) $3.08\,M_\odot$ and $2.31\,M_\odot$. (b) No, it stays $4/3$. (c) $\sin^3 i \leq 1$.
+:::
+
+::: solution exr:hrd-tilted-orbit
+(a) @ex:hrd-sb-masses found $(m_1 + m_2) \sin^3 i = 3.50\,M_\odot$, and the masses $2.00$ and $1.50\,M_\odot$ for $i = \qty{90}{°}$. With $\sin^3 \qty{60}{°} = 0.650$, the total is $3.50/0.650 = 5.39\,M_\odot$. The ratio $m_1/m_2 = K_2/K_1 = 4/3$ splits it into $m_1 = 3.08\,M_\odot$ and $m_2 = 2.31\,M_\odot$, each $1/0.650 = 1.54$ times the masses for $i = \qty{90}{°}$.
+
+(b) No. The ratio $K_2/K_1$ does not depend on $i$, because both speeds carry the same factor $\sin i$.
+
+(c) The curves give $(m_1 + m_2) \sin^3 i$. Since $\sin^3 i$ is at most 1, the true masses are at least the values found with $i = \qty{90}{°}$. They grow as the orbit turns towards face on.
+:::
+
+::: answer exr:hrd-eclipse-times
+(a) $\qty{1.0}{h}$, $\qty{2.5}{h}$, $\qty{3.5}{h}$ and $\qty{5.0}{h}$. (b) $R_\mathrm{L} = 0.970\,R_\odot$ and $R_\mathrm{S} = 0.582\,R_\odot$. (c) 0.83.
+:::
+
+::: solution exr:hrd-eclipse-times
+(a) The light starts to fall at $\qty{1.0}{h}$ (contact 1) and reaches the flat bottom at $\qty{2.5}{h}$ (contact 2). It starts to rise at $\qty{3.5}{h}$ (contact 3) and is back to 1 at $\qty{5.0}{h}$ (contact 4). So $t_{14} = \qty{4.0}{h}$ and $t_{23} = \qty{1.0}{h}$.
+
+(b) By @eq:hrd-eclipse-radii, $R_\mathrm{L} = \qty{150}{km/s} \times \qty{18000}{s}/4 = \qty{6.75e5}{km} = 0.970\,R_\odot$ and $R_\mathrm{S} = \qty{150}{km/s} \times \qty{10800}{s}/4 = \qty{4.05e5}{km} = 0.582\,R_\odot$.
+
+(c) At the bottom the small disk covers the share $(0.582/0.970)^2 = 0.36$ of the large disk. Every part of a disk is equally bright, so the light falls by 0.36 times the share of the large star. That share is $0.30/0.36 = 0.83$.
+:::
+
+::: answer exr:hrd-eclipse-chance
+(b) 0.17, about 1 in 6. (c) $4.0 \times 10^{-4}$, about 1 in 2500. (d) Close pairs eclipse far more often.
+:::
+
+::: hint exr:hrd-eclipse-chance
+Compare the range of $\cos i$ that gives eclipses with the whole range from 0 to 1. For (c), first write $a$ in solar radii.
+:::
+
+::: solution exr:hrd-eclipse-chance
+(a) Since $\cos i$ is spread evenly from 0 to 1, the chance that it lies below a number $x$ between 0 and 1 is $x$. Here $x = (R_1 + R_2)/a$.
+
+(b) $(1.80 + 1.40)/18.7 = 0.17$.
+
+(c) $a = 19.8 \times 215\,R_\odot = 4260\,R_\odot$, and $(1.71 + 0.008)/4260 = 4.0 \times 10^{-4}$.
+
+(d) By @eq:hrd-third-law, a short period means a small orbit, and a small orbit gives a large chance of eclipses. A pair with a period of a few days also shows its dips often, so a survey finds it in a short time.
+:::
+
+::: answer exr:hrd-sirius-relation
+(a) $19.4\,L_\odot$. (b) 0.11, less than the scatter.
+:::
+
+::: solution exr:hrd-sirius-relation
+(a) $\log_{10}(L/L_\odot) = 0.074 + 3.857 \times \log_{10} 2.063 = 0.074 + 3.857 \times 0.3145 = 1.287$, so $L = 19.4\,L_\odot$.
+
+(b) $\log_{10} 24.74 = 1.393$, which lies $0.106$ above the line. That is two thirds of the scatter $s = 0.161$, so Sirius A is an ordinary star of the main sequence for its mass.
+:::
+
+::: answer exr:hrd-slopes
+(a) $4.17 \pm 0.11$ below $1.5\,M_\odot$ (78 stars), $3.99 \pm 0.10$ from 1.5 to $5\,M_\odot$ (73 stars), $3.19 \pm 0.10$ above $5\,M_\odot$ (29 stars). (c) 9.1, against 14.5.
+:::
+
+::: hint exr:hrd-slopes
+Pick the stars of each group by their mass, then fit $\log_{10} L$ against $\log_{10} M$ as in the lab. For (c), a star of twice the mass is $2^a$ times as luminous.
+:::
+
+::: solution exr:hrd-slopes
+(a) Fit each group as in @lab:hrd-mass-luminosity, with $x = \log_{10}(M/M_\odot)$ and $y = \log_{10}(L/L_\odot)$. The three slopes and their uncertainties are $4.17 \pm 0.11$, $3.99 \pm 0.10$ and $3.19 \pm 0.10$.
+
+(b) The slope falls as the mass grows, so on the log scales of @fig:hrd-mass-luminosity the points bend downwards from a straight line. The fall from the middle group to the heaviest is $0.80$, about six times its uncertainty of 0.14.
+
+(c) With $a = 3.19$, $2^{3.19} = 9.1$. With $a = 3.86$, $2^{3.86} = 14.5$, so the single slope overstates the ratio by a factor of 1.6 among the heaviest stars.
+:::
+
+::: answer exr:hrd-b-star-life
+(a) Fuel 6 times, luminosity 529 times. (b) $\qty{1.1e8}{yr}$, 110 million years. (c) About the same as the age of the Pleiades.
+:::
+
+::: solution exr:hrd-b-star-life
+(a) The fuel grows as the mass, so it is 6 times that of the Sun. The luminosity is $6^{3.5} = 216 \times \sqrt{6} = 529$ times that of the Sun.
+
+(b) $t_\mathrm{MS} = \qty{1.0e10}{yr} \times 6/529 = \qty{1.1e8}{yr}$, or $\qty{1.0e10}{yr} \times 6^{-2.5}$, the same.
+
+(c) The lifetime of the stars of $6\,M_\odot$ equals the age of the Pleiades. So these stars sit at the turn-off of the cluster, at the top of its main sequence, and are starting to leave it.
+:::
+
+::: answer exr:hrd-mystery-cluster
+(a) $M_G = 2.0$. (b) $L = 11.4\,L_\odot$, $M = 2.0\,M_\odot$, age $\qty{1.8e9}{yr}$. (c) It grows by about a fifth, to $\qty{2.2e9}{yr}$.
+:::
+
+::: solution exr:hrd-mystery-cluster
+(a) The main sequence ends at the top near $M_G = 2.0$, at a colour of 0.3. Above it, the stars lead to the right, away from the main sequence.
+
+(b) $L/L_\odot = 10^{-0.4\,(2.0 - 4.64)} = 10^{1.056} = 11.4$. The mass is $11.4^{1/3.5}\,M_\odot = 2.0\,M_\odot$, and $t_\mathrm{MS} = \qty{1.0e10}{yr} \times 2.0/11.4 = \qty{1.8e9}{yr}$. The cluster is about 1.8 billion years old.
+
+(c) A turn-off 0.3 magnitudes fainter has $L$ smaller by $10^{-0.12} = 0.76$. The age goes as $M/L \propto L^{1/3.5 - 1} = L^{-0.71}$, so it grows by $0.76^{-0.71} = 1.22$, to $\qty{2.2e9}{yr}$.
+:::
+
+::: answer exr:hrd-globular
+(a) $\qty{1.3e10}{yr}$, 13 billion years. (b) A little less. (c) About 11 to 15 billion years.
+:::
+
+::: solution exr:hrd-globular
+(a) $t_\mathrm{MS} = \qty{1.0e10}{yr} \times 0.9^{-2.5} = \qty{1.0e10}{yr} \times 1.30 = \qty{1.3e10}{yr}$.
+
+(b) 13 billion years is a little less than 13.8 billion years, so the cluster formed early in the history of the Universe.
+
+(c) 15 percent of 13 billion years is 2 billion years, so the rule allows 11 to 15 billion years. The upper end is older than the Universe, so the rule is too rough to date the oldest clusters. For those, astronomers fit models of stars to the whole diagram.
 :::

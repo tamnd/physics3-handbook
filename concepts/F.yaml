@@ -1061,6 +1061,18 @@
     en: [step responses]
   home: F4/05-laplace/04-lpl-transfer
   prerequisites: [transfer-function]
+- id: critical-resistance
+  term:
+    en: critical resistance
+    vi: điện trở tới hạn
+  home: F4/05-laplace/06-lpl-circuits
+  prerequisites: [critical-damping, pole-of-a-response]
+- id: root-locus
+  term:
+    en: root locus
+    vi: quỹ đạo nghiệm số
+  home: F4/05-laplace/06-lpl-circuits
+  prerequisites: [pole-of-a-response]
 - id: square-root-spreading
   term:
     en: square-root spreading

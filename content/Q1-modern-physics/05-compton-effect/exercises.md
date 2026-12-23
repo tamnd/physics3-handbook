@@ -39,7 +39,7 @@ Use @eq:xry-moseley to predict the energy and the wavelength of the K-alpha line
 :::
 
 ::: exercise exr:xry-screening (How much screening?) {level=2 kind=computation}
-Write the K-alpha energy as $E = \frac{3}{4}h\nu_\mathrm{R}(Z - b)^2$ with $\frac{3}{4}h\nu_\mathrm{R} = \qty{10.2043}{eV}$, and find $b$ for iron ($Z = 26$, $E = \qty{6399.7}{eV}$), copper ($Z = 29$, $E = \qty{8041.2}{eV}$) and molybdenum ($Z = 42$, $E = \qty{17444.3}{eV}$). Does the screening of one charge hold for all three? What else could change the energy at large $Z$?
+Write the K-alpha energy as $E = \frac{3}{4}h\nu_\mathrm{R}(Z - b)^2$ with $\frac{3}{4}h\nu_\mathrm{R} = \qty{10.2043}{eV}$. Then find $b$ for iron ($Z = 26$, $E = \qty{6399.7}{eV}$), copper ($Z = 29$, $E = \qty{8041.2}{eV}$) and molybdenum ($Z = 42$, $E = \qty{17444.3}{eV}$). Does the screening of one charge hold for all three? What else could change the energy at large $Z$?
 :::
 
 ::: exercise exr:xry-moseley-l (Moseley's L line) {level=3 kind=data}
@@ -53,7 +53,7 @@ A photon of $\qty{662}{keV}$ is scattered at $60°$ by a free electron at rest. 
 :::
 
 ::: exercise exr:xry-electron-angle (The angle of the recoil electron) {level=2 kind=derivation}
-Let the photon leave at the angle $\theta$ and the electron at the angle $\varphi$ on the other side of the beam, and let $\varepsilon = E/(m_\mathrm{e}c^2)$. (a) Use the two components of @eq:xry-c-momentum and @eq:xry-compton to show that $\cot\varphi = (1 + \varepsilon)\tan(\theta/2)$. (b) Check the result with @ex:xry-shift-90. (c) Find $\varphi$ for the photon of @exr:xry-cs-60.
+Let the photon leave at the angle $\theta$ and the electron at the angle $\varphi$ on the other side of the beam. Let $\varepsilon = E/(m_\mathrm{e}c^2)$. (a) Use the two components of @eq:xry-c-momentum and @eq:xry-compton to show that $\cot\varphi = (1 + \varepsilon)\tan(\theta/2)$. (b) Check the result with @ex:xry-shift-90. (c) Find $\varphi$ for the photon of @exr:xry-cs-60.
 :::
 
 ::: exercise exr:xry-co60-edge (The Compton edges of cobalt 60) {level=2 kind=computation}

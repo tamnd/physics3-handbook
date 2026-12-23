@@ -1,0 +1,75 @@
+# T1, chapter 6, fig:eng-carnot-pv. The Carnot cycle of 0.09622 mol of air (gamma = 1.40) between T_h and T_c: A at
+# 1.0 L on the hot isotherm and B at V_B, the adiabats down to T_c. Q_h = n R T_h ln(V_B/V_A) and
+# Q_c = n R T_c ln(V_C/V_D), with V_C/V_D = V_B/V_A from the adiabats, so Q_c/Q_h = T_c/T_h and the efficiency is
+# 1 - T_c/T_h (eq:eng-carnot), whatever V_B. At the start values, 500 K, 300 K and 2.0 L, the cycle is that of the
+# still picture figs/T1/t1-06-carnot-pv.py and ex:eng-carnot: 277.3 J in, 166.4 J out, 110.9 J of work and 0.400.
+inputs:
+  - key: th
+    label:
+      en: "Temperature of the hot reservoir, <var>T</var><sub>h</sub> (K)"
+      vi: "Nhiệt độ của nguồn nóng, <var>T</var><sub>h</sub> (K)"
+    min: 350
+    max: 700
+    step: 10
+    start: 500
+  - key: tc
+    label:
+      en: "Temperature of the cold reservoir, <var>T</var><sub>c</sub> (K)"
+      vi: "Nhiệt độ của nguồn lạnh, <var>T</var><sub>c</sub> (K)"
+    min: 200
+    max: 340
+    step: 10
+    start: 300
+  - key: vb
+    label:
+      en: "Volume at the end of the hot isotherm, <var>V</var><sub>B</sub> (L)"
+      vi: "Thể tích ở cuối đường đẳng nhiệt nóng, <var>V</var><sub>B</sub> (L)"
+    min: 1.2
+    max: 3
+    step: 0.1
+    start: 2
+readout:
+  - key: qh
+    label:
+      en: "Heat in at <var>T</var><sub>h</sub>, <var>Q</var><sub>h</sub>"
+      vi: "Nhiệt lượng nhận ở <var>T</var><sub>h</sub>, <var>Q</var><sub>h</sub>"
+    unit: "J"
+    digits: 1
+  - key: qc
+    label:
+      en: "Heat out at <var>T</var><sub>c</sub>, <var>Q</var><sub>c</sub>"
+      vi: "Nhiệt lượng nhả ở <var>T</var><sub>c</sub>, <var>Q</var><sub>c</sub>"
+    unit: "J"
+    digits: 1
+  - key: w
+    label:
+      en: "Work out in one turn, <var>W</var><sub>out</sub>"
+      vi: "Công sinh ra trong một vòng, <var>W</var><sub>out</sub>"
+    unit: "J"
+    digits: 1
+  - key: eta
+    label:
+      en: "Efficiency, <var>η</var><sub>C</sub>"
+      vi: "Hiệu suất, <var>η</var><sub>C</sub>"
+    digits: 3
+say:
+  close:
+    en: "The reservoirs are close in temperature, so most of the heat passes on: the heat out is {ratio} of the heat in, the ratio of the temperatures. A larger volume at B makes the loop wider, not the efficiency higher."
+    vi: "Hai nguồn có nhiệt độ gần nhau, nên phần lớn nhiệt đi tiếp sang phía lạnh: nhiệt lượng nhả ra bằng {ratio} nhiệt lượng nhận vào, đúng bằng tỉ số các nhiệt độ. Thể tích ở B lớn hơn làm vòng rộng hơn, chứ không làm hiệu suất cao hơn."
+  middle:
+    en: "Whatever the volume at B, the heat out is {ratio} of the heat in, the ratio of the temperatures, so the efficiency is {eta}. The volume sets the size of the loop and the work, not the share."
+    vi: "Dù thể tích ở B bằng bao nhiêu, nhiệt lượng nhả ra vẫn bằng {ratio} nhiệt lượng nhận vào, đúng bằng tỉ số các nhiệt độ, nên hiệu suất là {eta}. Thể tích quyết định cỡ của vòng và công, không quyết định tỉ lệ."
+  far:
+    en: "Far apart reservoirs give a high efficiency, {eta}, but look at the adiabats: the gas must expand many times over to cool from the hot temperature to the cold one, and the loop grows long and thin."
+    vi: "Hai nguồn cách xa nhau cho hiệu suất cao, {eta}, nhưng hãy nhìn các đường đoạn nhiệt: khí phải giãn nở gấp nhiều lần mới nguội từ nhiệt độ nóng xuống nhiệt độ lạnh, và vòng trở nên dài và mảnh."
+checks:
+  # ex:eng-carnot: 277.3 J in, 166.4 J out, 0.400
+  - in: {}
+    out: {qh: 277.25887222397813, qc: 166.35532333438687, w: 110.90354888959126, eta: 0.4, ratio: 0.6, say: middle}
+  # a wider loop: more work, the same efficiency
+  - in: {vb: 3}
+    out: {w: 175.77796618689757, eta: 0.4, say: middle}
+  - in: {th: 350, tc: 300}
+    out: {eta: 0.1428571428571429, say: close}
+  - in: {th: 700, tc: 250}
+    out: {eta: 0.6428571428571428, say: far}

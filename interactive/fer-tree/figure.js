@@ -15,7 +15,7 @@ phbFigure("fer-tree", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4"></tspan>'; }
+  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">\u200b</tspan>'; }
   function pair(a, b) { return a <= b ? [a, b] : [b, a]; }
   // a box centred at x with its top at y and the lines of text; the root is in the accent
   function box(out, x, y, w, lines, root) {

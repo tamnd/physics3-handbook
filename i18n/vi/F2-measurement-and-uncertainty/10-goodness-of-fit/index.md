@@ -16,7 +16,7 @@ Các phần dư phân biệt được hai bộ. Phần dư của lò xo tản qu
 
 Câu trả lời có hai phần. Phần thứ nhất là một con số: khi bình phương của phép khớp, so sánh các phần dư với độ bất định của chúng. Với lò xo, nó bằng 11,6 với 8 bậc tự do, còn với dây cao su là 50,2. Phần thứ hai là một hình, đồ thị phần dư, cho thấy con số kia đã tìm ra loại thất bại nào. Không phần nào đủ nếu thiếu phần kia, và cả hai đều dựa trên các độ bất định đúng.
 
-Ta bắt đầu với khi bình phương và phân bố của nó khi mọi thứ đều ổn. Sau đó ta đếm số bậc tự do và học cách đọc một khi bình phương quá lớn hoặc quá nhỏ. Tiếp theo là các dạng của đồ thị phần dư, và việc chọn giữa đường thẳng và đường cong. Một bộ dữ liệu NIST của một cảm biến lực cần đến đường cong, và bài thực hành khớp tiếng ngân nhỏ dần của một chiếc cốc bị gõ.
+Ta bắt đầu với khi bình phương và phân bố của nó khi mọi thứ đều ổn. Sau đó ta đếm số bậc tự do và học cách đọc một khi bình phương quá lớn hoặc quá nhỏ. Tiếp theo là các dạng của đồ thị phần dư, và việc chọn giữa đường thẳng và đường cong. Một bộ dữ liệu NIST của một cảm biến lực cần đến đường cong, và bài thực hành khớp tiếng ngân nhỏ dần của một chiếc ly bị gõ.
 
 ## Mục tiêu
 
@@ -25,8 +25,8 @@ Sau chương này bạn có thể:
 - tính khi bình phương của một phép khớp từ các phần dư và độ bất định của chúng, và cho giá trị kì vọng và độ tản của nó khi mô hình và các độ bất định đều đúng;
 - đếm số bậc tự do của một phép khớp, và dùng khi bình phương rút gọn cùng các điều kiện của nó;
 - tìm xác suất của một khi bình phương lớn hơn, và nêu các nguyên nhân của một khi bình phương quá lớn hoặc quá nhỏ;
-- đọc các dạng của một đồ thị phần dư: đường cong, hình phễu, bậc nhảy, điểm lẻ loi và các loạt dấu;
-- chọn giữa đường thẳng và đường cong theo độ thay đổi của khi bình phương và theo vật lí, và khớp sự tắt dần của một chiếc cốc đang ngân.
+- đọc các dạng của một đồ thị phần dư: đường cong, hình phễu, bậc nhảy, điểm lạc và các loạt dấu;
+- chọn giữa đường thẳng và đường cong theo độ thay đổi của khi bình phương và theo vật lí, và khớp sự tắt dần của một chiếc ly đang ngân.
 
 ## Bạn đã sẵn sàng chưa?
 

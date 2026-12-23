@@ -1,0 +1,12 @@
+key: loredo2002
+type: article
+authors: [T. J. Loredo, D. Q. Lamb]
+title: "Bayesian analysis of neutrinos observed from supernova SN 1987A"
+journal: Physical Review D
+volume: 65
+number: 6
+year: 2002
+pages: "063002"
+doi: 10.1103/PhysRevD.65.063002
+open: false
+note: A second list of the SN 1987A neutrino events; data/A1/sn1987a-neutrinos checks that it agrees with fiorillo2023.
