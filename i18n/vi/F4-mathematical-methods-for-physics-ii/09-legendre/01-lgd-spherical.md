@@ -50,7 +50,7 @@ Những số hạng đầu là người quen cũ. Với $\ell = 0$ chúng là m�
 ::: example ex:lgd-cos-sphere (Mặt cầu mang thế V0 cos θ)
 Một vỏ mỏng bán kính $a = \qty{10}{cm}$ giữ thế $V = V_0\cos\theta$ trên bề mặt, với $V_0 = \qty{10}{V}$. Không có điện tích bên trong hay bên ngoài vỏ. Tìm thế ở mọi nơi, điện trường bên trong và điện tích trên vỏ.
 
-*Ước lượng.* Thế trên vỏ là một $P_1$ thuần tuý. Vậy chỉ $\ell = 1$ có mặt, cả bên trong lẫn bên ngoài, và điện trường bên trong phải cỡ $V_0/a = \qty{100}{V/m}$.
+*Ước lượng.* Thế trên vỏ là một $P_1$ thuần túy. Vậy chỉ $\ell = 1$ có mặt, cả bên trong lẫn bên ngoài, và điện trường bên trong phải cỡ $V_0/a = \qty{100}{V/m}$.
 
 *Lời giải.* Bên trong chỉ còn $A_1$, và $A_1a = V_0$. Bên ngoài chỉ còn $B_1$, và $B_1/a^2 = V_0$. Vậy
 $$ V = V_0\,\frac{r}{a}\cos\theta = V_0\,\frac{z}{a} \quad (r < a) , \qquad V = V_0\,\frac{a^2}{r^2}\cos\theta \quad (r > a) . $$ {#eq:lgd-cos-sphere}
@@ -65,7 +65,7 @@ tức là \qty{2.66e-9}{C/m^2} tại cực bắc (@fig:lgd-cos-sphere).
 Thế trong @ex:lgd-cos-sphere trên một mặt phẳng chứa trục. Các đường đẳng thế $V = \pm 2$, $\pm 4$, $\pm 6$ và $\pm\qty{8}{V}$ thẳng và cách đều bên trong vỏ, nơi điện trường đều. Bên ngoài chúng là các đường đẳng thế của một lưỡng cực. Điện tích trên vỏ, $\sigma \propto \cos\theta$, dương ở nửa trên (màu nhấn) và âm ở nửa dưới.
 :::
 
-Vỏ cầu trong @ex:lgd-cos-sphere không phải đồ chơi. @sec:lgd-spheres cho thấy một quả cầu kim loại trong điện trường đều mang đúng lớp điện tích $\sigma \propto \cos\theta$ ấy, và điện trường nó tạo ra bên ngoài cũng là của một lưỡng cực.
+Vỏ cầu trong @ex:lgd-cos-sphere không chỉ là một ví dụ sách vở. @sec:lgd-spheres cho thấy một quả cầu kim loại trong điện trường đều mang đúng lớp điện tích $\sigma \propto \cos\theta$ ấy, và điện trường nó tạo ra bên ngoài cũng là của một lưỡng cực.
 
 ::: check chk:lgd-spherical
 1. Hai lũy thừa nào của $r$ đi cùng $P_3(\cos\theta)$? Lũy thừa nào được phép có mặt bên trong một quả cầu không chứa điện tích?

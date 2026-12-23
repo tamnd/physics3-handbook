@@ -69,7 +69,7 @@ Nam châm của @exr:lgd-magnet-phone trên trục của chip, trên thang logar
 ## Quả cầu trong điện trường
 
 ::: exercise exr:lgd-sphere-charge {level=2 kind=computation}
-Quả cầu của @ex:lgd-ball, bán kính \qty{5}{cm} trong điện trường \qty{100}{V/m}, nay mang điện tích $Q$. (a) Cộng điện thế của $Q$ vào @eq:lgd-ball và tìm $\sigma(\theta)$. (b) Tìm $Q$ nhỏ nhất để $\sigma$ không âm ở bất kỳ đâu. (c) Không khí bị đánh thủng ở khoảng \qty{3}{MV/m}. Điện trường bên ngoài phải mạnh bao nhiêu thì quả cầu không mang điện mới phóng tia lửa, và vì sao tia lửa xuất hiện ở P trước?
+Quả cầu của @ex:lgd-ball, bán kính \qty{5}{cm} trong điện trường \qty{100}{V/m}, nay mang điện tích $Q$. (a) Cộng điện thế của $Q$ vào @eq:lgd-ball và tìm $\sigma(\theta)$. (b) Tìm $Q$ nhỏ nhất để $\sigma$ không âm ở bất kì đâu. (c) Không khí bị đánh thủng ở khoảng \qty{3}{MV/m}. Điện trường bên ngoài phải mạnh bao nhiêu thì quả cầu không mang điện mới phóng tia lửa, và vì sao tia lửa xuất hiện ở P trước?
 :::
 
 ::: exercise exr:lgd-image-force {level=3 kind=computation}

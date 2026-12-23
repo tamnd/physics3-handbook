@@ -4,7 +4,8 @@
    theta from 0 to 180 degrees (accent) and the pattern of the two halves, +1 above the equator and -1 below
    (dashed). (b) The potential on the axis against z/a from -3 to 3: inside, sum c_l (z/a)^l; outside, sum c_l s^l
    (a/|z|)^(l+1) with s the sign of z (accent); and the full series of the two halves in closed form (dashed), as in
-   figs/F4/f4-09-hemispheres.py. The sphere is at z = +-a (thin lines). Values beyond +-2 are drawn at the edge.
+   figs/F4/f4-09-hemispheres.py. The sphere is at z = +-a (thin lines). A curve that runs beyond +-2 is cut where it
+   crosses the edge of its panel, never drawn flat along the edge.
    The readout gives the mean square of the sum minus the pattern over the sphere, 1 - 2 sum c_l b_l/(2l + 1) +
    sum c_l^2/(2l + 1) with the weights b_l = 0, 1.5, 0, -0.875, 0 of eq:lgd-step, and the sum at the north pole.
    At the start the weights are the b_l: the still picture, with the miss 0.140625 and 0.625 at the pole. */
@@ -46,10 +47,36 @@ phbFigure("lgd-series", (function () {
     if (u <= 1) { return sg * (1 / u - (1 - u * u) / (u * Math.sqrt(1 + u * u))); }
     return sg * (1 - (u * u - 1) / (u * Math.sqrt(u * u + 1)));
   }
+  // A curve as polylines broken where it leaves the band -2..2: each piece ends on the panel edge at the point
+  // where the curve crosses it, so a curve that runs off the panel is cut there and never drawn flat along the edge.
+  function lines(cls, xs, ys, X, Y) {
+    var out = [], cur = [], i, ya, yb, ia, ib, e1, e2;
+    function pt(x, y) { return f(X(x)) + "," + f(Y(y)); }
+    function at(i, e) { return xs[i - 1] + (xs[i] - xs[i - 1]) * (e - ys[i - 1]) / (ys[i] - ys[i - 1]); }
+    function flush() {
+      if (cur.length > 1) { out.push('<polyline class="' + cls + '" points="' + cur.join(" ") + '"/>'); }
+      cur = [];
+    }
+    for (i = 0; i < xs.length; i++) {
+      yb = ys[i]; ib = Math.abs(yb) <= 2;
+      if (i > 0) {
+        ya = ys[i - 1]; ia = Math.abs(ya) <= 2;
+        if (ia && !ib) { e1 = yb > 0 ? 2 : -2; cur.push(pt(at(i, e1), e1)); flush(); }
+        else if (!ia && ib) { e1 = ya > 0 ? 2 : -2; cur.push(pt(at(i, e1), e1)); }
+        else if (!ia && !ib && ya * yb < 0) {
+          e1 = ya > 0 ? 2 : -2; e2 = -e1;
+          cur = [pt(at(i, e1), e1), pt(at(i, e2), e2)]; flush();
+        }
+      }
+      if (ib) { cur.push(pt(xs[i], yb)); }
+    }
+    flush();
+    return out.join("");
+  }
   function PX(t) { return AX0 + (AX1 - AX0) * t / 180; }
-  function PY(y) { return AB - (AB - AT) * (clamp(y, -2, 2) + 2) / 4; }
+  function PY(y) { return AB - (AB - AT) * (y + 2) / 4; }
   function QX(z) { return BX0 + (BX1 - BX0) * (z + 3) / 6; }
-  function QY(y) { return BB - (BB - BT) * (clamp(y, -2, 2) + 2) / 4; }
+  function QY(y) { return BB - (BB - BT) * (y + 2) / 4; }
 
   return {
     view: "0 0 " + W + " " + H,
@@ -68,7 +95,7 @@ phbFigure("lgd-series", (function () {
     },
     draw: function (v, m, tr) {
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
-      var cs = weights(v), pts = [], k, t, z;
+      var cs = weights(v), xs = [], ys = [], zs, k, z;
       // (a) on the sphere
       out.push(ln("axis", AX0, AB, AX1 + 6, AB), ln("axis", AX0, AB, AX0, AT - 6), ln("grid", AX0, PY(0), AX1, PY(0)));
       [0, 90, 180].forEach(function (x) {
@@ -79,8 +106,8 @@ phbFigure("lgd-series", (function () {
       });
       out.push('<polyline class="alt" points="' + [f(PX(0)) + "," + f(PY(1)), f(PX(90)) + "," + f(PY(1)),
         f(PX(90)) + "," + f(PY(-1)), f(PX(180)) + "," + f(PY(-1))].join(" ") + '"/>');
-      for (k = 0; k <= 180; k++) { t = k; pts.push(f(PX(t)) + "," + f(PY(surface(cs, t)))); }
-      out.push('<polyline class="path" points="' + pts.join(" ") + '"/>');
+      for (k = 0; k <= 180; k++) { xs.push(k); ys.push(surface(cs, k)); }
+      out.push(lines("path", xs, ys, PX, PY));
       out.push(tx("num", AX1 + 6, AB + 27, it("θ") + " (°)", "end"));
       out.push(tx("num", AX0 + 6, AT - 10, it("V") + "/" + it("V") + '<tspan class="sub" dy="3">0</tspan>', "start"));
       // (b) on the axis
@@ -92,12 +119,9 @@ phbFigure("lgd-series", (function () {
       [-1, 0, 1].forEach(function (y) {
         out.push(ln("tick", BX0, QY(y), BX0 + 4, QY(y)), tx("num", BX0 - 4, QY(y) + 3.5, minus(String(y)), "end"));
       });
-      pts = [];
-      for (k = 0; k <= 300; k++) { z = -3 + 6 * k / 300; pts.push(f(QX(z)) + "," + f(QY(full(z)))); }
-      out.push('<polyline class="alt" points="' + pts.join(" ") + '"/>');
-      pts = [];
-      for (k = 0; k <= 300; k++) { z = -3 + 6 * k / 300; pts.push(f(QX(z)) + "," + f(QY(onAxis(cs, z)))); }
-      out.push('<polyline class="path" points="' + pts.join(" ") + '"/>');
+      xs = []; ys = []; zs = [];
+      for (k = 0; k <= 300; k++) { z = -3 + 6 * k / 300; xs.push(z); ys.push(full(z)); zs.push(onAxis(cs, z)); }
+      out.push(lines("alt", xs, ys, QX, QY), lines("path", xs, zs, QX, QY));
       out.push(tx("num", BX1 + 6, BB + 27, it("z") + "/" + it("a"), "end"));
       out.push(tx("num", BX0 + 6, BT - 10, it("V") + "/" + it("V") + '<tspan class="sub" dy="3">0</tspan>', "start"));
       out.push(tx("lab", 8, 14, "(a)", "start"), tx("lab", BX0 - 40, 14, "(b)", "start"));

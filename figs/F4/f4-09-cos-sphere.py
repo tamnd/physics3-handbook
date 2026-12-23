@@ -4,7 +4,9 @@ V0 = 10 V and the radius a; in the plane through the axis, x across and z up, in
 outside, V = V0 a^2 z/r^3; the two agree on r = a. The equipotentials V = +-2, +-4, +-6, +-8 V by marching squares
 (physics.contour, 241 x 241 points on the box -2.4 a to 2.4 a): inside they are the chords z = V a/V0, outside the
 closed loops of a dipole, the widest (2 V) reaching z = 2.236 a on the axis (asserted, 5^(1/2)). The shell is the
-circle r = a, its upper half (sigma > 0) in accent and its lower half in ink. The chords 8 and -8 are labelled.
+circle r = a, its upper half (sigma > 0) in accent and its lower half in ink. The chords 8 and -8 are labelled. The
+widest loop reaches x = 1.387 a (asserted, at cos(theta) = 3^(-1/2)), so the labels sigma > 0 and sigma < 0 stand at
+x = 1.5 a, z = +-1.35 a, clear of every loop, with thin leaders to the shell at 0.6 rad above and below the equator.
 """
 
 import math
@@ -24,6 +26,8 @@ def pot(x, z):
 
 
 assert abs(math.sqrt(V0 / 2) - 2.236) < 1e-3 and abs(pot(0, math.sqrt(5)) - 2) < 1e-12
+XW = max(math.sqrt(5 * c) * math.sqrt(1 - c * c) for c in np.linspace(0.01, 1, 2000))
+assert abs(XW - 1.387) < 1e-3 and XW < 1.45
 LINES = {v: ph.contour(pot, (-BOX, BOX, -BOX, BOX), v, 240) for v in LEVELS}
 
 ALT = ("A circle, the shell, in a plane through its axis, with its upper half highlighted and its lower half dark. "
@@ -44,6 +48,6 @@ def cos_sphere(c):
     c.arc((0, 0), 1.0, 180, 360, color="ink", width=style.CURVE)
     for v in (8, -8):
         c.label((0.0, v / V0), f"{v}\\,\\mathrm{{V}}", pos="center", size="small", halo=True)
-    c.label((math.cos(0.6), math.sin(0.6)), "\\sigma > 0", pos="above right", size="small", gap=3,
-            color="accent")
-    c.label((math.cos(0.6), -math.sin(0.6)), "\\sigma < 0", pos="below right", size="small", gap=3)
+    for sg, txt, col in ((1, "\\sigma > 0", "accent"), (-1, "\\sigma < 0", "ink")):
+        c.path([(math.cos(0.6), sg * math.sin(0.6)), (1.5, sg * 1.35)], color="muted", width=style.CONSTR)
+        c.label((1.5, sg * 1.35), txt, pos="right", size="small", gap=1.5, color=col)
