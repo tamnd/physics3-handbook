@@ -633,21 +633,24 @@
 - id: monte-carlo-propagation
   term:
     en: Monte Carlo propagation
+    vi: lan truyền Monte Carlo
   forms:
     en: [propagation of distributions]
-  home: F2/11-monte-carlo
+  home: F2/11-monte-carlo/01-mcp-idea
   prerequisites: [measurement-model, law-of-propagation-of-uncertainty]
 - id: coverage-probability
   term:
     en: coverage probability
-  home: F2/11-monte-carlo
+    vi: xác suất phủ
+  home: F2/11-monte-carlo/03-mcp-coverage
   prerequisites: [measurement-uncertainty-f2]
 - id: coverage-interval
   term:
     en: coverage interval
+    vi: khoảng phủ
   forms:
     en: [coverage intervals]
-  home: F2/11-monte-carlo
+  home: F2/11-monte-carlo/03-mcp-coverage
   prerequisites: [coverage-probability, monte-carlo-propagation]
 - id: systematic-error
   term:

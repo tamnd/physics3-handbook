@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.69pt" height="156.56pt" viewBox="0 0 296.69 156.56">
 <!-- figure f2-10-squares from figs/F2/f2-10-squares.py, function squares; fig:gof-squares -->
-<metadata id="m3-figure">{"name": "f2-10-squares", "source": "figs/F2/f2-10-squares.py", "function": "squares", "labels": ["fig:gof-squares"], "sha256": "9217568d4759925f5708cb4693b17dba2c0b007376a1fb4f2093da489a98255c", "alt": "A bar chart of z squared, from 0 to 1.25, against the length L in m, from 0 to 1.6. Six bars at L = 0.30, 0.54, 0.78, 1.02, 1.26 and 1.50 m, each with its height written above it: 0.41, 0.92, 0.06, 0.03, 0.03 and 0.13. A dashed line runs across at 1. At the top right: chi-square = 1.58."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-squares", "source": "figs/F2/f2-10-squares.py", "function": "squares", "labels": ["fig:gof-squares"], "sha256": "df3a88a1a62afa60a3e89949051e0b0cc802367706930146362dcf1d82c31986", "alt": "A bar chart of z squared, from 0 to 1.25, against the length L in m, from 0 to 1.6. Six bars at L = 0.30, 0.54, 0.78, 1.02, 1.26 and 1.50 m, each with its height written above it: 0.41, 0.92, 0.06, 0.03, 0.03 and 0.13. A dashed line runs across at 1, with a gap for the label 0.92. At the top right: chi-square = 1.58."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -103,7 +103,8 @@
 <path fill="#d9afa4" stroke-width="0.498" stroke="#a1381b" stroke-miterlimit="10" d="M 173.54 -143.01 L 194.74 -143.01 L 194.74 -139.98 L 173.54 -139.98 Z M 173.54 -143.01 " transform="matrix(0.997, 0, 0, -0.997, -12.456, 0.832)"/>
 <path fill="#d9afa4" stroke-width="0.498" stroke="#a1381b" stroke-miterlimit="10" d="M 209.88 -143.01 L 231.08 -143.01 L 231.08 -139.92 L 209.88 -139.92 Z M 209.88 -143.01 " transform="matrix(0.997, 0, 0, -0.997, -12.456, 0.832)"/>
 <path fill="#d9afa4" stroke-width="0.498" stroke="#a1381b" stroke-miterlimit="10" d="M 246.22 -143.01 L 267.42 -143.01 L 267.42 -129.46 L 246.22 -129.46 Z M 246.22 -143.01 " transform="matrix(0.997, 0, 0, -0.997, -12.456, 0.832)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 29.68 -40.39 L 271.96 -40.39 " transform="matrix(0.997, 0, 0, -0.997, -12.456, 0.832)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 29.68 -40.39 L 90.26 -40.39 " transform="matrix(0.997, 0, 0, -0.997, -12.456, 0.832)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-dasharray="2.391 1.793" stroke-miterlimit="10" d="M 132.64 -40.39 L 271.96 -40.39 " transform="matrix(0.997, 0, 0, -0.997, -12.456, 0.832)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="15.292" y="152.551"/>
 </g>
