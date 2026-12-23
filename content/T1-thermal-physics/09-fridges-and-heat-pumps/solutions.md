@@ -102,7 +102,7 @@ title: Solutions
 :::
 
 ::: solution exr:frg-box-and-fluid
-(a) $277.15/16 = 17.3$. (b) $263.15/40 = 6.58$. (c) Heat flows only down a difference of temperature, and the flow grows with the difference, as in @def:htr-coefficient. Coils of a fair size need gaps of several kelvins to move tens of watts. Larger coils would let the gaps shrink, at a higher price.
+(a) $277.15/16 = 17.3$. (b) $263.15/40 = 6.58$. (c) Heat flows only down a difference of temperature, and the flow grows with the difference (@def:htr-coefficient). Coils of a fair size need gaps of several kelvins to move tens of watts. Larger coils would let the gaps shrink, at a higher price.
 :::
 
 ::: answer exr:frg-cycle-30
@@ -134,7 +134,7 @@ Each second the fluid gains $0.30 \times 10^{-3} \times (640 - 520.99) \times 10
 :::
 
 ::: solution exr:frg-low-pressure
-(a) A fluid boils at one temperature for each pressure. For the evaporator to run at \qty{-25}{°C}, the isobutane must be at its pressure of boiling there, \qty{0.058}{MPa} by @tbl:frg-states. (b) The air outside is at about \qty{0.10}{MPa}, so air and damp leak in, not isobutane out. The air does not condense, so it gathers in the condenser and raises the pressure there. The compressor then does more work for each kilogram, and the fridge cools worse. The damp can also freeze in the narrow throttle and block it.
+(a) A fluid boils at one temperature for each pressure. For the evaporator to run at \qty{-25}{°C}, the isobutane must be at its boiling pressure there. By @tbl:frg-states that is \qty{0.058}{MPa}. (b) The air outside is at about \qty{0.10}{MPa}, so air and damp leak in, not isobutane out. The air does not condense, so it gathers in the condenser and raises the pressure there. The compressor then does more work for each kilogram, and the fridge cools worse. The damp can also freeze in the narrow throttle and block it.
 :::
 
 ::: answer exr:frg-cycle-program

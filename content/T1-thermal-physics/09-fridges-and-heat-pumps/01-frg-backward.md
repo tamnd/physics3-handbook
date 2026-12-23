@@ -8,7 +8,7 @@ A fridge and a heat pump are the same machine with a different job. Each takes h
 Energy diagrams for one cycle, with the arrows as wide as their energies. (a) A fridge takes in \qty{100}{J} of work, takes \qty{150}{J} of heat from its cold inside and gives \qty{250}{J} to the kitchen. (b) A heat pump takes in \qty{100}{J} of work, takes \qty{290}{J} of heat from the air outside and gives \qty{390}{J} to the house.
 :::
 
-In each cycle the machine takes the heat $Q_\mathrm{c}$ from the cold reservoir and the work $W_\mathrm{in}$, and gives the heat $Q_\mathrm{h}$ to the hot reservoir. All three are positive numbers, and the arrows give their directions. Over a whole cycle the machine returns to its first state, so the first law gives
+In each cycle the machine takes in the heat $Q_\mathrm{c}$ from the cold reservoir and the work $W_\mathrm{in}$. It gives the heat $Q_\mathrm{h}$ to the hot reservoir. All three are positive numbers, and the arrows give their directions. Over a whole cycle the machine returns to its first state, so the first law gives
 $$ Q_\mathrm{h} = Q_\mathrm{c} + W_\mathrm{in} . $$ {#eq:frg-first-law}
 In (a) of the figure, $250 = 150 + 100$, and in (b), $390 = 290 + 100$.
 
@@ -37,7 +37,7 @@ A fridge uses \qty{0.80}{kW.h} of electrical energy in a day, by the meter at it
 
 ## The open door
 
-@ex:frg-kitchen holds the answer to the Predict. With the door open, the inside of the fridge is part of the kitchen. The fridge takes heat from the air of the kitchen, and the coils at its back give that heat back to the same air, together with the work. Each joule of electrical energy that the fridge takes from the mains ends as a joule of heat in the room. @fig:frg-fridge-door draws the flows.
+@ex:frg-kitchen holds the answer to the Predict. With the door open, the inside of the fridge is part of the kitchen. The fridge takes heat from the air of the kitchen. The coils at its back give that heat back to the same air, together with the work. Each joule of electrical energy that the fridge takes from the mains ends as a joule of heat in the room. @fig:frg-fridge-door draws the flows.
 
 ::: figure fig:frg-fridge-door {fig=t1-09-fridge-door width=0.8 interactive=frg-fridge-door}
 A fridge with its door open in a closed kitchen, drawing \qty{100}{W} with $K_\mathrm{fr} = 1.5$. It takes \qty{150}{W} of heat from the air at its open door and gives \qty{250}{W} to the air from the coils at its back. The kitchen gains \qty{100}{W}, the electrical power.

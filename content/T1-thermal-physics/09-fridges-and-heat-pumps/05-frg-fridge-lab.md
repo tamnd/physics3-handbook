@@ -2,14 +2,14 @@
 title: "Lab: the coefficient of a home fridge"
 ---
 
-The fridge in your kitchen hides its coefficient of performance, but a meter at its plug and a load of warm water can find it. The fridge must take the heat of the water out of its box, and the meter shows the extra electrical energy that it needs to do so. @fig:frg-lab-setup shows the kit.
+The fridge in your kitchen hides its coefficient of performance, but a meter at its plug and a load of warm water can find it. The fridge must take the heat of the water out of its box. The meter shows the extra electrical energy that this costs. @fig:frg-lab-setup shows the kit.
 
 ::: figure fig:frg-lab-setup {fig=t1-09-lab-setup width=0.8}
 The kit of @lab:frg-fridge-cop, not to scale. An energy meter sits between the wall socket and the plug of the fridge. Six bottles of warm water stand in the box, with the probe of a kitchen thermometer in the middle one. Its thin cable runs out under the seal of the door.
 :::
 
 ::: lab lab:frg-fridge-cop (The coefficient of a kitchen fridge) {kind=home kit=kitchen}
-*Goal.* Find the heat that a kitchen fridge takes from a load of warm water and the extra electrical energy that it needs to do so. Their ratio is $K_\mathrm{fr}$ of the fridge, at the temperatures of your kitchen.
+*Goal.* Find the heat that a kitchen fridge takes from a load of warm water, and the extra electrical energy that this costs. Their ratio is $K_\mathrm{fr}$ of the fridge, at the temperatures of your kitchen.
 
 *Kit.* You need a plug-in energy meter that reads to \qty{0.01}{kW.h}, and a kitchen thermometer with its probe on a thin cable. Add six plastic bottles of \qty{1.5}{L}, a kitchen scale and a kettle. Use a fridge without a freezer box if you can, or leave the freezer box empty and closed.
 
@@ -64,11 +64,11 @@ Simulated readings of @lab:frg-fridge-cop. (a) The temperature of the water agai
 
 *The errors.* The meter reads in steps of \qty{0.01}{kW.h}, so the extra \qty{0.24}{kW.h} may be off by about \qty{0.01}{kW.h}, about \qty{4}{\%}. The base use is the larger doubt. It changes with the kitchen and with how often the door opens, and a change of \qty{0.02}{kW.h} in a day moves $K_\mathrm{fr}$ by about 0.1. So the fridge has $K_\mathrm{fr} = 1.6 \pm 0.1$.
 
-*Against the limits.* The box is near \qty{5}{°C} and the kitchen near \qty{21}{°C}. By @eq:sdl-fridge-limit, a reversible fridge between them would reach $278.15/16 = 17.4$. The fluid of a real fridge runs much colder than the box and much warmer than the kitchen, and the ideal cycle of @ex:frg-isobutane gives 2.75. The fridge reaches about \qty{57}{\%} of that. The rest goes to the compressor, its motor and the warm vapour of @sec:frg-vapour-compression.
+*Against the limits.* The box is near \qty{5}{°C} and the kitchen near \qty{21}{°C}. By @eq:sdl-fridge-limit, a reversible fridge between them would reach $278.15/16 = 17.4$. The fluid of a real fridge runs much colder than the box and much warmer than the kitchen. For such a fluid the ideal cycle of @ex:frg-isobutane gives 2.75. The fridge reaches about \qty{57}{\%} of that. The rest goes to the compressor, its motor and the warm vapour of @sec:frg-vapour-compression.
 
 ::: check chk:frg-fridge-lab
 1. Why must you measure the base use of the fridge before you add the water?
-2. Use @tbl:frg-lab to find the heat that the fridge took from the water in the first two hours, and the extra electrical energy in that time.
+2. Use @tbl:frg-lab to find the heat that the fridge took from the water in the first two hours. Find also the extra electrical energy in that time.
 3. Find the net energy that the fridge gave to the air of the kitchen in the whole day, with the heat of the water.
 4. Your kitchen warms by \qty{3}{K} on the day of the test. Does that make $K_\mathrm{fr}$ larger or smaller, and why?
 :::

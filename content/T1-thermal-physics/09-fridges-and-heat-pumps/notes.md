@@ -5,11 +5,11 @@ title: Notes
 ## History
 
 ::: note {for=history}
-For most of history, cold came from winter. Ice was cut from lakes and stored under straw, and by the 1830s ships carried it from New England to India. In 1834 Jacob Perkins, an American engineer in London, patented the first closed vapour-compression machine [@perkins1834]. A hand pump drew the vapour of ether from a cold vessel, squeezed it and let it condense in cooling water, and the liquid flowed back through a valve. A model built by John Hague made a little ice, but the machine never sold.
+For most of history, cold came from winter. Ice was cut from lakes and stored under straw, and by the 1830s ships carried it from New England to India. In 1834 Jacob Perkins, an American engineer in London, patented the first closed vapour-compression machine [@perkins1834]. A hand pump drew the vapour of ether from a cold vessel and squeezed it. The vapour condensed in cooling water, and the liquid flowed back through a valve. A model built by John Hague made a little ice, but the machine never sold.
 :::
 
 ::: note {for=history}
-William Thomson saw in 1852 that the reasoning of Carnot runs both ways [@thomson1852]. A reversible engine run backward takes heat from the cold air and gives more heat to a warm room than its work. He proposed to warm buildings with pumped air in this way, and showed that such a machine could give more heat than the fuel that drove it gives in a fire. It was the first heat pump, on paper. Machines that warmed houses this way came only in the twentieth century.
+William Thomson saw in 1852 that the reasoning of Carnot runs both ways [@thomson1852]. A reversible engine run backward takes heat from the cold air and gives more heat to a warm room than its work. He proposed to warm buildings with pumped air in this way. Such a machine, he showed, could give more heat than its fuel would give in a fire. It was the first heat pump, on paper. Machines that warmed houses this way came only in the twentieth century.
 :::
 
 ::: note {for=history}
@@ -22,4 +22,4 @@ Chapter 12 explains why a fluid boils at one temperature for each pressure, with
 
 ## Other books
 
-Schroeder [@schroeder2000] treats the fridge and its coefficient after the engine in his fourth chapter, and then gives a section to real refrigerators, with the throttle and the tables of a refrigerant. Blundell and Blundell [@blundell2010] put the fridge and the heat pump beside the Carnot engine, with the same diagrams of heat and work. Fermi [@fermi1937] gives the reversed cycle in a few lines, as a step towards the theorem of Carnot.
+Schroeder [@schroeder2000] treats the fridge and its coefficient after the engine in his fourth chapter. A section on real refrigerators follows, with the throttle and the tables of a refrigerant. Blundell and Blundell [@blundell2010] put the fridge and the heat pump beside the Carnot engine, with the same diagrams of heat and work. Fermi [@fermi1937] gives the reversed cycle in a few lines, as a step towards the theorem of Carnot.

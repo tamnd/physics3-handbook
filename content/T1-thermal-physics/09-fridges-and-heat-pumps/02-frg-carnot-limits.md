@@ -7,7 +7,7 @@ $$ K_\mathrm{hp} \le \frac{T_\mathrm{c}}{T_\mathrm{h} - T_\mathrm{c}} + 1 = \fra
 with the equal sign only for a reversible machine. Both limits are Carnot coefficients, and both have the difference $T_\mathrm{h} - T_\mathrm{c}$ below the line. The engineers call that difference the lift.
 
 ::: example ex:frg-winter-limit (The Carnot limit of a heat pump in winter)
-A house is kept at \qty{21}{°C} while the air outside is at \qty{-5}{°C}. Find the most heat that any heat pump can give the house for each joule of work, and the most heat that it can take from the air.
+A house is kept at \qty{21}{°C} while the air outside is at \qty{-5}{°C}. Find the most heat that any heat pump can give the house for each joule of work. Find also the most heat that it can take from the air.
 
 *Solve.* In kelvins, $T_\mathrm{h} = \qty{294.15}{K}$ and $T_\mathrm{c} = \qty{268.15}{K}$, so the lift is \qty{26}{K}. By @eq:frg-hp-limit,
 $$ K_\mathrm{hp} \le \frac{294.15}{26} = 11.3 . $$
@@ -24,7 +24,7 @@ The Carnot limits of @eq:sdl-fridge-limit and @eq:frg-hp-limit against the lift 
 
 ## The lift that a machine sees
 
-A real heat pump faces a larger lift than the house and the air. Heat flows only down a difference of temperature, so the fluid inside the machine must be colder than the air outside to take heat from it. It must also be warmer than the water that it heats. In a typical air source heat pump the cold coils run about \qty{6}{K} below the air. The hot side runs about \qty{5}{K} above the water that flows out to the floors or the radiators of the house. @fig:frg-lifts shows the ladder of temperatures on a day at \qty{-5}{°C}.
+A real heat pump faces a larger lift than the house and the air. Heat flows only from warmer to colder, so the fluid must be colder than the outside air to take heat from it. It must also be warmer than the water that it heats. In a typical air source heat pump the cold coils run about \qty{6}{K} below the air. The hot side runs about \qty{5}{K} above the water that flows out to the floors or the radiators of the house. @fig:frg-lifts shows the ladder of temperatures on a day at \qty{-5}{°C}.
 
 ::: figure fig:frg-lifts {fig=t1-09-lifts width=0.8}
 The temperatures of a heat pump on a day at \qty{-5}{°C}, with the house at \qty{21}{°C}. The cold coils run at \qty{-11}{°C}. (a) With underfloor heating, the water flows out at \qty{35}{°C} and the hot side runs at \qty{40}{°C}, a lift of \qty{51}{K}. (b) With small radiators, the water must flow out at \qty{55}{°C}, and the hot side runs at \qty{60}{°C}, a lift of \qty{71}{K}.

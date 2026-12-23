@@ -5,7 +5,7 @@ title: Exercises
 ## Coefficients of performance
 
 ::: exercise exr:frg-label {level=1 kind=computation}
-The label of a heat pump says that it gives \qty{8.0}{kW} of heat to a house for \qty{2.0}{kW} of electrical power, at an outside temperature of \qty{7}{°C}. (a) Find $K_\mathrm{hp}$. (b) Find the heat that it takes from the air each second. (c) The same unit runs backward as an air conditioner between the same two temperatures, with the same work. Find its $K_\mathrm{fr}$.
+The label of a heat pump says that it gives \qty{8.0}{kW} of heat to a house for \qty{2.0}{kW} of electrical power. The outside air is at \qty{7}{°C}. (a) Find $K_\mathrm{hp}$. (b) Find the heat that it takes from the air each second. (c) The same unit runs backward as an air conditioner between the same two temperatures, with the same work. Find its $K_\mathrm{fr}$.
 :::
 
 ::: exercise exr:frg-claims {level=1 kind=context}
@@ -54,7 +54,7 @@ The vapour leaves the evaporator saturated, and the compressor keeps its entropy
 :::
 
 ::: exercise exr:frg-throttle-loss {level=2 kind=computation}
-For the cycle of @exr:frg-cycle-30: (a) find the vapour fraction and the specific entropy after the throttle; (b) find the entropy that the throttle makes for each kilogram, and the cooling that it costs; (c) find $K_\mathrm{fr}$ if a reversible turbine took the place of the throttle, and compare it with the Carnot limit.
+Take the cycle of @exr:frg-cycle-30. (a) Find the vapour fraction and the specific entropy after the throttle. (b) Find the entropy that the throttle makes for each kilogram, and the cooling that it costs. (c) Find $K_\mathrm{fr}$ if a reversible turbine took the place of the throttle, and compare it with the Carnot limit.
 :::
 
 ::: exercise exr:frg-compressor {level=1 kind=computation}
@@ -66,7 +66,7 @@ In the freezer of @tbl:frg-states, the fluid boils at \qty{0.058}{MPa}, about ha
 :::
 
 ::: exercise exr:frg-cycle-program {level=2 kind=computation}
-Write a short program, in Go or in another language, that reads the saturated isobutane of the NIST tables and computes the ideal cycle of @sec:frg-vapour-compression. Hold the condenser at \qty{40}{°C}, and run the evaporator from \qty{-30}{°C} to \qty{0}{°C} in steps of \qty{5}{K}. (a) Find $K_\mathrm{fr}$ and the Carnot limit at each step. (b) How does the share of the limit change as the evaporator warms? (c) Explain the trend with the throttle.
+Write a short program, in Go or in another language, that reads the saturated isobutane of the NIST tables. Let it compute the ideal cycle of @sec:frg-vapour-compression. Hold the condenser at \qty{40}{°C}, and run the evaporator from \qty{-30}{°C} to \qty{0}{°C} in steps of \qty{5}{K}. (a) Find $K_\mathrm{fr}$ and the Carnot limit at each step. (b) How does the share of the limit change as the evaporator warms? (c) Explain the trend with the throttle.
 :::
 
 ## Real machines
@@ -94,5 +94,5 @@ Suppose that you fill the bottles of @lab:frg-fridge-cop at \qty{20}{°C} instea
 :::
 
 ::: exercise exr:frg-winter-model {level=3 kind=computation}
-Use the model of @fig:frg-winter-day: a house at \qty{21}{°C} that loses \qty{250}{W/K}, a hot side \qty{5}{K} above the flow, a cold side \qty{6}{K} below the air, and \qty{45}{\%} of the Carnot limit. Let the air stay at \qty{0}{°C} all day. (a) Find the heat that the house needs in a day. (b) Find the coefficient and the electrical energy of the day with the flow at \qty{35}{°C}. (c) Repeat with the flow at \qty{45}{°C}. (d) How much electrical energy does the cooler flow save?
+Use the model of @fig:frg-winter-day. A house at \qty{21}{°C} loses \qty{250}{W/K}, the hot side runs \qty{5}{K} above the flow and the cold side \qty{6}{K} below the air. The machine reaches \qty{45}{\%} of the Carnot limit. Let the air stay at \qty{0}{°C} all day. (a) Find the heat that the house needs in a day. (b) Find the coefficient and the electrical energy of the day with the flow at \qty{35}{°C}. (c) Repeat with the flow at \qty{45}{°C}. (d) How much electrical energy does the cooler flow save?
 :::

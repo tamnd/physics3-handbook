@@ -1,0 +1,53 @@
+# T1, chapter 9, fig:frg-carnot-cop. The Carnot limits K_hp = T_h/(T_h - T_c) and K_fr = K_hp - 1 against the lift
+# (sec:frg-carnot-limits). The sliders set the two temperatures in degrees Celsius. At the start values, 21 °C and
+# -5 °C, the lift is 26 K and the limits are 11.3 and 10.3, as in ex:frg-winter-limit and the still picture
+# figs/T1/t1-09-carnot-cop.py.
+inputs:
+  - key: th
+    label:
+      en: "Hot side, <var>T</var><sub>h</sub> (°C)"
+      vi: "Phía nóng, <var>T</var><sub>h</sub> (°C)"
+    min: 15
+    max: 60
+    step: 1
+    start: 21
+  - key: tc
+    label:
+      en: "Cold side, <var>T</var><sub>c</sub> (°C)"
+      vi: "Phía lạnh, <var>T</var><sub>c</sub> (°C)"
+    min: -30
+    max: 10
+    step: 1
+    start: -5
+readout:
+  - key: lift
+    label:
+      en: "Lift"
+      vi: "Độ chênh nhiệt độ"
+    unit: "K"
+    digits: 0
+  - key: khp
+    label:
+      en: "Limit for a heat pump"
+      vi: "Giới hạn của bơm nhiệt"
+    unit: ""
+    digits: 1
+  - key: kfr
+    label:
+      en: "Limit for a fridge"
+      vi: "Giới hạn của tủ lạnh"
+    unit: ""
+    digits: 1
+say:
+  limits:
+    en: "With a lift of {lift} K the limits are {khp} for a heat pump and {kfr} for a fridge. The heat pump is always 1 higher."
+    vi: "Với độ chênh {lift} K, giới hạn là {khp} cho bơm nhiệt và {kfr} cho tủ lạnh. Bơm nhiệt luôn cao hơn đúng 1."
+checks:
+  # the still picture and ex:frg-winter-limit: a lift of 26 K
+  - in: {}
+    out: {lift: 26, khp: 11.3, kfr: 10.3, say: limits}
+  # the two lifts of fig:frg-lifts
+  - in: {th: 40, tc: -11}
+    out: {lift: 51, khp: 6.1, kfr: 5.1}
+  - in: {th: 60, tc: -11}
+    out: {lift: 71, khp: 4.7, kfr: 3.7}

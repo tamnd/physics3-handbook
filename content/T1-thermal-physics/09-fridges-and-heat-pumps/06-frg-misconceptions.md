@@ -2,10 +2,10 @@
 title: Misconceptions
 ---
 
-Everyone owns a fridge, and more and more people own a heat pump, so the ideas about them come from the kitchen and the sales room. Some of those ideas run against the first law, and some against the second. Here are six of them, each with the evidence against it.
+Nearly everyone owns a fridge, and more and more people own a heat pump. Most ideas about them come from the kitchen and the sales room. Some of those ideas run against the first law, and some against the second. Here are six of them, each with the evidence against it.
 
 ::: misconception mis:frg-open-door (An open fridge cools a hot kitchen)
-The fridge takes heat from the air at its door and gives it back to the same air at its back, with the work on top. In a closed kitchen the net effect is a heater with the power of the fridge (@sec:frg-backward). A fridge of \qty{100}{W} with $K_\mathrm{fr} = 1.5$ takes \qty{150}{W} from the room and gives \qty{250}{W} back. An air conditioner cools a room only because its warm side is outside.
+The fridge takes heat from the air at its door. It gives that heat back to the same air at its back, with the work on top. In a closed kitchen the net effect is a heater with the power of the fridge (@sec:frg-backward). A fridge of \qty{100}{W} with $K_\mathrm{fr} = 1.5$ takes \qty{150}{W} from the room and gives \qty{250}{W} back. An air conditioner cools a room only because its warm side is outside.
 :::
 
 ::: misconception mis:frg-free-energy (A coefficient above 1 makes energy from nothing)
