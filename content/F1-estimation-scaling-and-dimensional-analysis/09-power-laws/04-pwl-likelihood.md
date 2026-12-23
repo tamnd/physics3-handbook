@@ -22,7 +22,7 @@ How would you find $\alpha$ from a list? The usual method is a histogram. Count 
 
 @fig:pwl-hist-bins tries this on a simulated sample of 1000 values. A computer drew them from @eq:pwl-tail with $\alpha = 2.5$ and $x_\text{min} = 1$, so the answer is known.
 
-::: figure fig:pwl-hist-bins {fig=f1-09-hist-bins width=1}
+::: figure fig:pwl-hist-bins {fig=f1-09-hist-bins width=1 interactive=pwl-fit-traps}
 The histogram of one simulated sample of 1000 values from a tail with the exponent 2.5, on log axes. Left: bins of width 1. Right: bins that grow by the factor $\sqrt{2}$. The dashed line is the density of the samples, and the line in the accent is the fit by least squares to the dots.
 :::
 
@@ -84,7 +84,7 @@ Is the new uncertainty right? Fit each year by itself again. The five years give
 
 The same method also shows where the fit should start. @fig:pwl-b-cutoff gives $b$ from @eq:pwl-b-mle for each lowest magnitude from 4.0 to 7.0.
 
-::: figure fig:pwl-b-cutoff {fig=f1-09-b-cutoff width=0.8}
+::: figure fig:pwl-b-cutoff {fig=f1-09-b-cutoff width=0.8 interactive=pwl-gr-cutoff}
 The $b$-value by the maximum likelihood from the earthquakes of magnitude $M_\text{c}$ or more of `usgs-comcat`, against $M_\text{c}$. The bars show the standard uncertainty. The dot in the accent is the start of the fit of @sec:pwl-gutenberg-richter.
 :::
 
