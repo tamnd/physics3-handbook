@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/12-big-bang/exercises.md
-source_hash: 6a88768b
+source_hash: 1b62db0a
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -79,19 +79,19 @@ Coi như Ngân Hà đã chiếu sáng với độ trưng gấp $3 \times 10^{10}
 :::
 
 ::: exercise exr:bbg-np-freeze (Tỉ số trước khi đóng băng) {level=1 kind=computation}
-(a) Tìm tỉ số $n/p$ của @eq:bbg-np-equilibrium ở $k_\mathrm{B} T = \qty{1}{MeV}$, $\qty{0.8}{MeV}$ và $\qty{0.7}{MeV}$. (b) Tìm nhiệt độ theo kelvin ứng với $k_\mathrm{B} T = \qty{0.7}{MeV}$, với $k_\mathrm{B} = \qty{8.617e-5}{eV/K}$. (c) Ở @fig:bbg-np-ratio tỉ số chững lại ở $n/p = 0.18$ khoảng 10 giây sau lúc bắt đầu. Nơtron tự do phân rã với thời gian sống trung bình $\qty{878.4}{s}$, và mỗi nơtron thành một prôton. Đơteri hình thành khoảng 190 giây sau đó. Khi ấy tỉ số là bao nhiêu? Coi số nơtron giảm theo $e^{-t/\tau}$.
+(a) Tìm tỉ số $n/p$ của @eq:bbg-np-equilibrium ở $k_\mathrm{B} T = \qty{1}{MeV}$, $\qty{0.8}{MeV}$ và $\qty{0.7}{MeV}$. (b) Tìm nhiệt độ theo kelvin ứng với $k_\mathrm{B} T = \qty{0.7}{MeV}$, với $k_\mathrm{B} = \qty{8.617e-5}{eV/K}$. (c) Ở @fig:bbg-np-ratio tỉ số chững lại ở $n/p = 0.18$ khoảng 10 giây sau lúc bắt đầu. Neutron tự do phân rã với thời gian sống trung bình $\qty{878.4}{s}$, và mỗi neutron thành một proton. Đơteri hình thành khoảng 190 giây sau đó. Khi ấy tỉ số là bao nhiêu? Coi số neutron giảm theo $e^{-t/\tau}$.
 :::
 
 ::: exercise exr:bbg-helium-ratio (Từ tỉ số tới tỉ phần) {level=1 kind=computation}
-@fig:bbg-exr-helium vẽ @eq:bbg-helium-fraction. (a) Đọc $Y$ ứng với $n/p = 1/5$, $1/6$ và $1/7$, rồi kiểm tra từng giá trị bằng công thức. (b) Giải công thức để tìm $n/p$ theo $Y$. (c) Tìm tỉ số $n/p$ cho giá trị đo được $Y_\mathrm{p} = 0.245$. Đó là một nơtron cho bao nhiêu prôton?
+@fig:bbg-exr-helium vẽ @eq:bbg-helium-fraction. (a) Đọc $Y$ ứng với $n/p = 1/5$, $1/6$ và $1/7$, rồi kiểm tra từng giá trị bằng công thức. (b) Giải công thức để tìm $n/p$ theo $Y$. (c) Tìm tỉ số $n/p$ cho giá trị đo được $Y_\mathrm{p} = 0.245$. Đó là một neutron cho bao nhiêu proton?
 :::
 
 ::: figure fig:bbg-exr-helium {fig=a1-12-exr-helium width=0.5}
-Tỉ phần khối lượng của heli theo tỉ số nơtron trên prôton lúc đơteri hình thành, $Y = 2x/(1 + x)$. Các chấm đánh dấu $n/p = 1/5$, $1/6$ và $1/7$, còn đường mảnh là giá trị đo được $Y_\mathrm{p} = 0.245$.
+Tỉ phần khối lượng của heli theo tỉ số neutron trên proton lúc đơteri hình thành, $Y = 2x/(1 + x)$. Các chấm đánh dấu $n/p = 1/5$, $1/6$ và $1/7$, còn đường mảnh là giá trị đo được $Y_\mathrm{p} = 0.245$.
 :::
 
 ::: exercise exr:bbg-deuterium (Cân vật chất thường) {level=2 kind=computation}
-Gần giá trị đo được, tỉ phần đơteri còn lại sau những phút đầu tiên là $\mathrm{D/H} = 2.6 \times 10^{-5} \, (6/\eta_{10})^{1.6}$, trong đó $\eta_{10}$ là số nuclôn cho mỗi $10^{10}$ photon [@steigman2012]. (a) Tìm $\eta_{10}$ ứng với giá trị đo được $\mathrm{D/H} = 2.527 \times 10^{-5}$ [@cooke2018]. (b) Khối lượng riêng của vật chất thường là $\Omega_\mathrm{b} h^2 = \eta_{10}/273.9$. Hãy tìm nó. (c) CMB cho $\Omega_\mathrm{b} h^2 = 0.02237$ [@planck2020]. Hai giá trị khác nhau bao nhiêu phần trăm? (d) $\mathrm{D/H}$ thay đổi bao nhiêu phần trăm nếu $\eta_{10}$ tăng 10 phần trăm?
+Gần giá trị đo được, tỉ phần đơteri còn lại sau những phút đầu tiên là $\mathrm{D/H} = 2.6 \times 10^{-5} \, (6/\eta_{10})^{1.6}$, trong đó $\eta_{10}$ là số nucleon cho mỗi $10^{10}$ photon [@steigman2012]. (a) Tìm $\eta_{10}$ ứng với giá trị đo được $\mathrm{D/H} = 2.527 \times 10^{-5}$ [@cooke2018]. (b) Khối lượng riêng của vật chất thường là $\Omega_\mathrm{b} h^2 = \eta_{10}/273.9$. Hãy tìm nó. (c) CMB cho $\Omega_\mathrm{b} h^2 = 0.02237$ [@planck2020]. Hai giá trị khác nhau bao nhiêu phần trăm? (d) $\mathrm{D/H}$ thay đổi bao nhiêu phần trăm nếu $\eta_{10}$ tăng 10 phần trăm?
 :::
 
 ## Tuổi và số phận
@@ -101,7 +101,7 @@ Gần giá trị đo được, tỉ phần đơteri còn lại sau những phút
 :::
 
 ::: figure fig:bbg-exr-ages {fig=a1-12-exr-ages width=0.5}
-Thời gian Hubble ứng với ba giá trị của $H_0$, bên cạnh tuổi của vũ trụ trong mô hình Planck và tuổi của một cụm sao cầu già.
+Thời gian Hubble ứng với ba giá trị của $H_0$, bên cạnh tuổi của vũ trụ trong mô hình Planck và tuổi của một cụm sao cầu già. Vạch mảnh trên mỗi thanh nằm ở 0,951 chiều dài của nó.
 :::
 
 ::: exercise exr:bbg-sn (Một siêu tân tinh ở xa) {level=2 kind=computation}

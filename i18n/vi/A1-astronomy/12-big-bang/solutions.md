@@ -45,10 +45,10 @@ reviewed_by: ""
 :::
 
 ::: answer chk:bbg-light-elements
-1. Sau khi đóng băng, chỉ có sự phân rã chậm của nơtron làm thay đổi tỉ số, với thời gian sống trung bình $\qty{878.4}{s}$. Một phút sớm hay muộn trong lúc heli hình thành chỉ đổi $n/p$ vài phần trăm, còn sự đóng băng mới là thứ đặt ra tỉ số ngay từ đầu.
-2. $n/p = e^{-1.293/0.7} = 0.158$, khoảng một nơtron cho 6,3 prôton.
-3. Có khoảng 1,6 tỉ photon cho mỗi nuclôn. Cho đến khi $k_\mathrm{B} T \approx \qty{0.08}{MeV}$, các photon ở đuôi nóng trên $\qty{2.22}{MeV}$ vẫn nhiều hơn các nuclôn, và chúng phá mỗi hạt nhân đơteri ngay khi nó hình thành.
-4. Nhiều heli hơn một chút, vì ít nơtron phân rã hơn trước khi đơteri hình thành. Ít đơteri hơn, vì nhiều đơteri hơn bị đốt tiếp thành heli.
+1. Sau khi đóng băng, chỉ có sự phân rã chậm của neutron làm thay đổi tỉ số, với thời gian sống trung bình $\qty{878.4}{s}$. Một phút sớm hay muộn trong lúc heli hình thành chỉ đổi $n/p$ vài phần trăm, còn sự đóng băng mới là thứ đặt ra tỉ số ngay từ đầu.
+2. $n/p = e^{-1.293/0.7} = 0.158$, khoảng một neutron cho 6,3 proton.
+3. Có khoảng 1,6 tỉ photon cho mỗi nucleon. Cho đến khi $k_\mathrm{B} T \approx \qty{0.08}{MeV}$, các photon ở đuôi nóng trên $\qty{2.22}{MeV}$ vẫn nhiều hơn các nucleon, và chúng phá mỗi hạt nhân đơteri ngay khi nó hình thành.
+4. Nhiều heli hơn một chút, vì ít neutron phân rã hơn trước khi đơteri hình thành. Ít đơteri hơn, vì nhiều đơteri hơn bị đốt tiếp thành heli.
 :::
 
 ::: answer chk:bbg-age-and-fate
@@ -149,19 +149,19 @@ reviewed_by: ""
 :::
 
 ::: answer exr:bbg-np-freeze
-(a) 0,274; 0,199 và 0,158. (b) $\qty{8.1e9}{K}$. (c) Khoảng 0,140, tức 1 nơtron cho 7,1 prôton.
+(a) 0,274; 0,199 và 0,158. (b) $\qty{8.1e9}{K}$. (c) Khoảng 0,140, tức 1 neutron cho 7,1 proton.
 :::
 
 ::: solution exr:bbg-np-freeze
-(a) $e^{-1.293/1} = 0.274$, $e^{-1.293/0.8} = 0.199$ và $e^{-1.293/0.7} = 0.158$. (b) $T = \qty{0.7e6}{eV}/\qty{8.617e-5}{eV/K} = \qty{8.1e9}{K}$. (c) Số nơtron giảm theo thừa số $e^{-190/878.4} = 0.806$. Với mỗi prôton lúc đầu, còn lại $0.18 \times 0.806 = 0.145$ nơtron, và $0.18 - 0.145 = 0.035$ nơtron đã thành prôton. Vậy $n/p = 0.145/1.035 = 0.140$, khoảng $1/7.1$.
+(a) $e^{-1.293/1} = 0.274$, $e^{-1.293/0.8} = 0.199$ và $e^{-1.293/0.7} = 0.158$. (b) $T = \qty{0.7e6}{eV}/\qty{8.617e-5}{eV/K} = \qty{8.1e9}{K}$. (c) Số neutron giảm theo thừa số $e^{-190/878.4} = 0.806$. Với mỗi proton lúc đầu, còn lại $0.18 \times 0.806 = 0.145$ neutron, và $0.18 - 0.145 = 0.035$ neutron đã thành proton. Vậy $n/p = 0.145/1.035 = 0.140$, khoảng $1/7.1$.
 :::
 
 ::: answer exr:bbg-helium-ratio
-(a) 0,33; 0,29 và 0,25. (b) $x = Y/(2 - Y)$. (c) $n/p = 0.140$, một nơtron cho 7,2 prôton.
+(a) 0,33; 0,29 và 0,25. (b) $x = Y/(2 - Y)$. (c) $n/p = 0.140$, một neutron cho 7,2 proton.
 :::
 
 ::: solution exr:bbg-helium-ratio
-(a) $2(1/5)/(6/5) = 1/3 = 0.333$, $2(1/6)/(7/6) = 2/7 = 0.286$ và $2(1/7)/(8/7) = 1/4 = 0.250$. (b) $Y(1 + x) = 2x$, nên $Y = x(2 - Y)$ và $x = Y/(2 - Y)$. (c) $x = 0.245/1.755 = 0.140$, và $1.755/0.245 = 7.16$ prôton cho mỗi nơtron.
+(a) $2(1/5)/(6/5) = 1/3 = 0.333$, $2(1/6)/(7/6) = 2/7 = 0.286$ và $2(1/7)/(8/7) = 1/4 = 0.250$. (b) $Y(1 + x) = 2x$, nên $Y = x(2 - Y)$ và $x = Y/(2 - Y)$. (c) $x = 0.245/1.755 = 0.140$, và $1.755/0.245 = 7.16$ proton cho mỗi neutron.
 :::
 
 ::: answer exr:bbg-deuterium

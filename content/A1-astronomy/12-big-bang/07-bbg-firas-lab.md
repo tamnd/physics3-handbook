@@ -55,7 +55,7 @@ With 43 points and one fitted value there are 42 degrees of freedom, and 45.1 is
 @fig:bbg-lab-residuals shows the residuals in units of the error. They scatter around zero with no trend. Twelve of the 43 lie beyond one sigma, where about 14 are expected, and three lie beyond two sigma, where about 2 are expected. The spectrum of the universe is a black body to within its errors.
 
 ::: figure fig:bbg-lab-fit {fig=a1-12-lab-fit width=1 interactive=bbg-firas-fit}
-The 43 points of FIRAS [@fixsen1996] and the Planck curve that fits them best, at $\qty{2.725015}{K}$. The error bars are far smaller than the dots. In the moving version you set the temperature and watch the curve slide over the points and $\chi^2$ change.
+The 43 points of FIRAS [@fixsen1996] and the Planck curve that fits them best, at $\qty{2.725015}{K}$. The error bars are drawn 100 times longer than they are; at their true length they would be hidden by the dots. In the moving version you set the temperature and watch the curve slide over the points and $\chi^2$ change.
 :::
 
 ::: figure fig:bbg-lab-residuals {fig=a1-12-lab-residuals width=1}

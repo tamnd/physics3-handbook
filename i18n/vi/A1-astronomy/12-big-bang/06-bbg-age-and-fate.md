@@ -30,7 +30,7 @@ Hệ số tỉ lệ của mô hình Planck ở gần ngày nay, và đường th
 
 ## Những ngôi sao già nhất
 
-Tuổi của một ngôi sao đến từ một nhánh vật lí riêng, lí thuyết về cách các ngôi sao cháy. Những chiếc đồng hồ tốt nhất là các cụm sao cầu của @sec:mwy-globular-clusters, nơi có một số ngôi sao già nhất của thiên hà. Mọi ngôi sao của một cụm hình thành cùng một lúc. Điểm mà ở đó chúng rời dải chính cho biết tuổi của cụm, như ở @sec:hrd-lifetimes. Sự nguội đi của sao lùn trắng cho một chiếc đồng hồ thứ hai, và sự phân rã của urani trong một vài ngôi sao già cho chiếc thứ ba.
+Tuổi của một ngôi sao đến từ một nhánh vật lí riêng, lí thuyết về cách các ngôi sao cháy. Những chiếc đồng hồ tốt nhất là các cụm sao cầu của @sec:mwy-globular-clusters, nơi có một số ngôi sao già nhất của thiên hà. Mọi ngôi sao của một cụm hình thành cùng một lúc. Điểm mà ở đó chúng rời dãy chính cho biết tuổi của cụm, như ở @sec:hrd-lifetimes. Sự nguội đi của sao lùn trắng cho một chiếc đồng hồ thứ hai, và sự phân rã của urani trong một vài ngôi sao già cho chiếc thứ ba.
 
 Trong những năm 1990 các đồng hồ ấy dường như phá vỡ mô hình. Các cụm sao cho tuổi từ 12 tới 16 tỉ năm. Một vũ trụ chỉ có vật chất, với $H_0$ gần $\qty{70}{km/s/Mpc}$, sẽ chỉ khoảng 9 tỉ năm tuổi. Ngày nay các tuổi đã khớp nhau. @fig:bbg-oldest-stars so sánh những cụm sao và ngôi sao già nhất với tuổi của vũ trụ. Trong phạm vi độ bất định, tất cả đều trẻ hơn 13,8 tỉ năm, như chúng phải thế, và chúng hình thành trong khoảng một tỉ năm đầu tiên.
 
@@ -63,7 +63,7 @@ Cái gì đẩy sự giãn nở nhanh lên? Vật chất và bức xạ đều l
 Khối lượng riêng của nó là đường nằm ngang ở @fig:bbg-density-a. Từ lâu vật chất đặc hơn nhiều, nhưng vật chất loãng đi theo $1/a^3$ còn năng lượng tối thì không. Hai thứ bằng nhau ở $a = 0.77$, khoảng 3,5 tỉ năm trước, và từ đó năng lượng tối chiếm ưu thế. @fig:bbg-makeup cho thấy thành phần của vũ trụ ngày nay, từ CMB và các dữ liệu khác [@planck2020]. Năng lượng tối chiếm 68,5 phần trăm, vật chất tối 26,4 phần trăm, và vật chất thường của các nguyên tố nhẹ ở @sec:bbg-light-elements chỉ 4,9 phần trăm. Mọi ngôi sao, hành tinh và chất khí mà các nhà thiên văn nhìn thấy đều thuộc phần nhỏ sau cùng ấy.
 
 ::: figure fig:bbg-makeup {fig=a1-12-makeup width=0.8}
-Thành phần của vũ trụ ngày nay, theo các kết quả của Planck [@planck2020]: năng lượng tối 68,5 phần trăm, vật chất tối 26,4 phần trăm và vật chất thường 4,9 phần trăm. Bức xạ và nơtrinô quá nhỏ để vẽ.
+Thành phần của vũ trụ ngày nay, theo các kết quả của Planck [@planck2020]: năng lượng tối 68,5 phần trăm, vật chất tối 26,4 phần trăm và vật chất thường 4,9 phần trăm. Bức xạ và neutrino quá nhỏ để vẽ.
 :::
 
 ## Số phận

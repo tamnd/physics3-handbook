@@ -36,13 +36,13 @@ readout:
 say:
   best:
     en: "At T = {T_en} K the curve runs through the 43 points: chi squared is {c_en} for 42 degrees of freedom. The best fit, 2.725015 K, lies between two steps of the slider."
-    vi: "Ở T = {T_vi} K đường cong đi qua 43 điểm: chi bình phương là {c_vi} với 42 bậc tự do. Giá trị khớp nhất, 2,725015 K, nằm giữa hai nấc của thanh trượt."
+    vi: "Ở T = {T_vi} K đường cong đi qua 43 điểm: khi bình phương là {c_vi} với 42 bậc tự do. Giá trị khớp nhất, 2,725015 K, nằm giữa hai nấc của thanh trượt."
   cold:
     en: "At T = {T_en} K the curve is too cold: it runs below the points and peaks at too low a frequency. Chi squared is {c_en}."
-    vi: "Ở T = {T_vi} K đường cong quá lạnh: nó nằm dưới các điểm và đạt đỉnh ở tần số quá thấp. Chi bình phương là {c_vi}."
+    vi: "Ở T = {T_vi} K đường cong quá lạnh: nó nằm dưới các điểm và đạt đỉnh ở tần số quá thấp. Khi bình phương là {c_vi}."
   hot:
     en: "At T = {T_en} K the curve is too hot: it runs above the points and peaks at too high a frequency. Chi squared is {c_en}."
-    vi: "Ở T = {T_vi} K đường cong quá nóng: nó nằm trên các điểm và đạt đỉnh ở tần số quá cao. Chi bình phương là {c_vi}."
+    vi: "Ở T = {T_vi} K đường cong quá nóng: nó nằm trên các điểm và đạt đỉnh ở tần số quá cao. Khi bình phương là {c_vi}."
 checks:
   # chi^2 = sum ((I - B_nu(T))/sigma)^2 of the 43 points, computed in Python with the same arithmetic as figure.js.
   # The start, 2.725 K: chi^2 49.19 (the text), the curve 383.48 MJy/sr at 5.45 /cm against the point 383.478,

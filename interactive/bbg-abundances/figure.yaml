@@ -8,7 +8,7 @@ inputs:
   - key: eta
     label:
       en: "Nucleons for each 10<sup>10</sup> photons, <var>η</var><sub>10</sub>"
-      vi: "Số nuclôn ứng với mỗi 10<sup>10</sup> photon, <var>η</var><sub>10</sub>"
+      vi: "Số nucleon ứng với mỗi 10<sup>10</sup> photon, <var>η</var><sub>10</sub>"
     min: 4
     max: 8
     step: 0.01

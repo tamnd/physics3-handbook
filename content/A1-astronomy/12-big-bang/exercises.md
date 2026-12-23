@@ -97,7 +97,7 @@ Near the measured value, the share of deuterium left by the first minutes is $\m
 :::
 
 ::: figure fig:bbg-exr-ages {fig=a1-12-exr-ages width=0.5}
-The Hubble time for three values of $H_0$, beside the age of the universe in the Planck model and the age of an old globular cluster.
+The Hubble time for three values of $H_0$, beside the age of the universe in the Planck model and the age of an old globular cluster. The thin mark on a bar is at 0.951 of its length.
 :::
 
 ::: exercise exr:bbg-sn (A far supernova) {level=2 kind=computation}

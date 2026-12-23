@@ -29,7 +29,7 @@ Giữa hai thời điểm, lưới các thiên hà ở xa lớn gấp đôi. M�
 :::
 
 ::: misconception mis:bbg-cmb-one-place (CMB đến từ một nơi ở rất xa)
-"Bức xạ phông là ánh sáng của nơi Vụ Nổ Lớn đã xảy ra, ở xa theo một hướng nào đó." CMB đến từ mọi hướng với cùng một nhiệt độ, trừ lưỡng cực do chuyển động của ta, @sec:bbg-cmb. Nó được phát ra ở mọi nơi cùng một lúc, khi cả vũ trụ trở nên trong suốt, @sec:bbg-hot-past. Phần tới được ta ngày nay đến từ mặt tán xạ cuối cùng của @fig:bbg-last-scattering, mặt cầu nơi ánh sáng đã đi suốt 13,8 tỉ năm. Một người quan sát ở thiên hà khác thấy mặt cầu của riêng mình, với cùng nhiệt độ.
+"Bức xạ phông là ánh sáng của nơi Vụ Nổ Lớn đã xảy ra, ở xa theo một hướng nào đó." CMB đến từ mọi hướng với cùng một nhiệt độ, trừ lưỡng cực do chuyển động của ta, @sec:bbg-cmb. Nó được phát ra ở mọi nơi cùng một lúc, khi cả vũ trụ trở nên trong suốt, @sec:bbg-hot-past. Phần tới được ta ngày nay đến từ bề mặt tán xạ cuối cùng của @fig:bbg-last-scattering, mặt cầu nơi ánh sáng đã đi suốt 13,8 tỉ năm. Một người quan sát ở thiên hà khác thấy mặt cầu của riêng mình, với cùng nhiệt độ.
 :::
 
 ::: misconception mis:bbg-nothing-before (Thuyết Vụ Nổ Lớn nói rằng trước đó không có gì)

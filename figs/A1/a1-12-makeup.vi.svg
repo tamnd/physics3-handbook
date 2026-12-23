@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="62.4pt" viewBox="0 0 301.87 62.4">
 <!-- figure a1-12-makeup from figs/A1/a1-12-makeup.py, function makeup; fig:bbg-makeup -->
-<metadata id="m3-figure">{"name": "a1-12-makeup", "source": "figs/A1/a1-12-makeup.py", "function": "makeup", "labels": ["fig:bbg-makeup"], "sha256": "d3d788fea4360b235cd7263de6a3d85194b40c73f7fb30c6b7429819c57494a3", "sidecar": "569aea336641a4ec0e5bc57c8ccd2bf216339d9e3b755618a0e9b5062e2a27b7", "alt": "A single horizontal bar divided into three parts, the make-up of the universe today. Dark energy fills the left 68.5 percent of the bar, dark matter the next 26.4 percent, and ordinary matter, in colour, the last 4.9 percent at the right end. Radiation and neutrinos are too small to show."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-makeup", "source": "figs/A1/a1-12-makeup.py", "function": "makeup", "labels": ["fig:bbg-makeup"], "sha256": "d3d788fea4360b235cd7263de6a3d85194b40c73f7fb30c6b7429819c57494a3", "sidecar": "61ccc817c2e85fd46649c9da07c3050a00cf4989b1bf396b82aef8258c2b9c24", "alt": "A single horizontal bar divided into three parts, the make-up of the universe today. Dark energy fills the left 68.5 percent of the bar, dark matter the next 26.4 percent, and ordinary matter, in colour, the last 4.9 percent at the right end. Radiation and neutrinos are too small to show."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

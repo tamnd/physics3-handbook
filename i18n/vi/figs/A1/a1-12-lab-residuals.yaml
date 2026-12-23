@@ -1,4 +1,4 @@
 # The labels of figs/A1/a1-12-lab-residuals.py in Vietnamese.
-'12 points beyond 1, 3 beyond 2': '12 điểm vượt quá 1, 3 điểm vượt quá 2'
+'12 points beyond 1, 3 beyond 2': '12 điểm ngoài 1, 3 ngoài 2'
 '$\chi^2 = 45.1\ \text{for 42 degrees of freedom}$': '$\chi^2 = 45{,}1\ \text{với 42 bậc tự do}$'
 'A graph of the residuals of the fit, data less curve divided by the error of each point, against the wavenumber from 0 to 22 per centimetre, with the frequency in gigahertz along the top. The 43 dots scatter around zero between minus 2.5 and plus 2.5 with no trend. Dashed lines at plus and minus 1 and plus and minus 2 show that 12 points lie beyond 1 and 3 beyond 2. The sum of the squares is 45.1 for 42 degrees of freedom.': 'Đồ thị phần dư của phép khớp, tức dữ liệu trừ đường cong rồi chia cho sai số của từng điểm, theo số sóng từ 0 đến 22 trên xentimét, với tần số tính bằng gigahéc dọc cạnh trên. 43 chấm phân tán quanh 0, giữa âm 2,5 và dương 2,5, không có xu hướng nào. Các đường đứt nét ở cộng trừ 1 và cộng trừ 2 cho thấy 12 điểm nằm ngoài 1 và 3 điểm nằm ngoài 2. Tổng các bình phương là 45,1 với 42 bậc tự do.'

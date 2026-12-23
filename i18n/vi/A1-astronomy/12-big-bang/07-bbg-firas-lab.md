@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: nhiệt độ của vũ trụ"
 source: content/A1-astronomy/12-big-bang/07-bbg-firas-lab.md
-source_hash: 93162af1
+source_hash: 948c9c0f
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Với 43 điểm và một giá trị được khớp, có 42 bậc tự do, và
 @fig:bbg-lab-residuals cho thấy các phần dư theo đơn vị sai số. Chúng phân tán quanh số không mà không có xu hướng nào. Mười hai trong 43 điểm nằm ngoài một sigma, trong khi dự kiến khoảng 14, và ba điểm nằm ngoài hai sigma, trong khi dự kiến khoảng 2. Phổ của vũ trụ là phổ vật đen trong phạm vi sai số của nó.
 
 ::: figure fig:bbg-lab-fit {fig=a1-12-lab-fit width=1 interactive=bbg-firas-fit}
-43 điểm của FIRAS [@fixsen1996] và đường cong Planck khớp với chúng tốt nhất, ở $\qty{2.725015}{K}$. Các thanh sai số nhỏ hơn các chấm rất nhiều. Trong bản động, bạn đặt nhiệt độ và xem đường cong trượt qua các điểm và $\chi^2$ thay đổi.
+43 điểm của FIRAS [@fixsen1996] và đường cong Planck khớp với chúng tốt nhất, ở $\qty{2.725015}{K}$. Các thanh sai số được vẽ dài gấp 100 lần thực tế; với độ dài thật, chúng sẽ bị các chấm che khuất. Trong bản động, bạn đặt nhiệt độ và xem đường cong trượt qua các điểm và $\chi^2$ thay đổi.
 :::
 
 ::: figure fig:bbg-lab-residuals {fig=a1-12-lab-residuals width=1}
