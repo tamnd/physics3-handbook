@@ -8,6 +8,7 @@ title: Solutions
 1. Each resistor has $u = 1/\sqrt{3}\ \Omega = \qty{0.577}{\ohm}$, so $u(R) = \sqrt{2} \times \qty{0.57735}{\ohm} = \qty{0.816}{\ohm}$.
 2. 95.0 percent.
 3. $120/(1000 \times 0.5) = 0.24$ per unit of the variable.
+4. The covariance is the variance of the shared error, $0.5^2/3\ \mathrm{mm^2} = \qty{0.0833}{mm^2}$.
 :::
 
 ::: answer chk:mcp-idea
@@ -34,6 +35,18 @@ title: Solutions
 3. $v = s/t$ falls steadily as $t$ grows, so half the speeds lie above $s$ divided by the median time, 0.050 s. The mean is pulled up by the long tail of short times.
 :::
 
+::: answer chk:mcp-correlated
+1. With $r = 1$, $x_2 = \mu_2 + u_2 z_1$: all pairs lie on a rising line. With $r = -1$, $x_2 = \mu_2 - u_2 z_1$: all pairs lie on a falling line.
+2. $\rho$ falls as either length grows, so both sensitivity coefficients are negative. A zero error that makes both lengths too large lowers $\rho$ through both, and the two effects add. The cross term $2 c_D c_H\, u(D, H)$ is positive.
+3. It gives about 0.0456 g/cm³, the law without the covariance. It misses the shared zero, which adds to both lengths together.
+:::
+
+::: answer chk:mcp-validation
+1. The law's interval runs from 4.804 to 5.196, so $d_\mathrm{low} = 0.006$ and $d_\mathrm{high} = 0.009$. To two digits, $u = 0.10$ gives $\delta = 0.005$, and the law fails. To one digit it would pass with $\delta = 0.05$.
+2. Two outputs with the same $u$ can have different intervals, because the interval depends on the shape. The resistors of @ex:mcp-resistors have the right $u$ by the law, but not the right interval.
+3. No. The test holds for the inputs it used. With $u(\theta) = 3^\circ$ the tangent bends more across the spread of the angle, and the law needs a new test.
+:::
+
 ## Random numbers and trials
 
 ::: answer exr:mcp-predict-check
@@ -41,7 +54,7 @@ title: Solutions
 :::
 
 ::: solution exr:mcp-predict-check
-(a) Two equal rectangles add to a triangle (@ex:mcp-resistors). Sums near 200 Ω arise in many ways, sums near 198 Ω or 202 Ω in few. (b) The standard deviation of the outputs is the spread of the heights that the inputs allow. It does not depend on $M$: $10^4$ trials give 6.027 m and $10^6$ give 6.028 m. The scatter of the mean from run to run is $u/\sqrt{M}$, which falls tenfold (@mis:mcp-more-trials). (c) Other longer cases are the speed of the ball and the upper end of the intensity from a level (@mis:mcp-wider). The law assumes a normal output, so it errs both ways.
+(a) Two equal rectangles add to a triangle (@ex:mcp-resistors). Sums near 200 Ω arise in many ways, sums near 198 Ω or 202 Ω in few. (b) The standard deviation of the outputs is the spread of the heights that the inputs allow. It does not depend on $M$: $10^4$ trials give 6.027 m and $10^6$ give 6.028 m. The scatter of the mean from run to run is $u/\sqrt{M}$, which falls tenfold (@mis:mcp-more-trials). (c) Other shorter cases are the sum with one wide rectangle, $\pm 17.0$ against $\pm 19.9$ (@sec:mcp-validation), and the coin with its shared zero drawn as a rectangle. Other longer cases are the speed of the ball and the upper end of the intensity from a level (@mis:mcp-wider). The law assumes a normal output, so it errs both ways.
 :::
 
 ::: answer exr:mcp-inverse
@@ -119,7 +132,7 @@ For a normal output the end lies at $1.96\,u$ from the mean, where $g = 0.05844/
 :::
 
 ::: solution exr:mcp-square
-(a) The estimate is $0^2 = 0$, and the sensitivity coefficient $2x$ is zero at $x = 0$, so the law gives $u(y) = 0$. That is the vanishing slope of @sec:prp-nonlinear.
+(a) The estimate is $0^2 = 0$, and the sensitivity coefficient $2x$ is zero at $x = 0$, so the law gives $u(y) = 0$. That is the vanishing slope of @sec:prp-nonlinear, and the loss of the microwave power meter in @sec:mcp-validation.
 
 (b) The density of $Y$ is largest at 0 and falls from there. So the densest 95 percent of the outputs starts at the smallest value. The shortest interval therefore starts at 0, and it is $y_{(r)}$ with $r$ near 1.
 
@@ -135,7 +148,7 @@ For a normal output the end lies at $1.96\,u$ from the mean, where $g = 0.05844/
 
 (b) $\partial^2 g/\partial T^2 = 24\pi^2 L/T^4 = 6g/T^2 = \qty{59.22}{m/s^4}$, so the shift is $\tfrac{1}{2} \times 59.22 \times 0.05^2\ \mathrm{m/s^2} = \qty{0.074}{m/s^2}$. The simulated mean lies $9.946 - 9.870 = \qty{0.076}{m/s^2}$ above $g$.
 
-(c) The lower ends differ by $8.184 - 7.929 = \qty{0.255}{m/s^2}$ and the upper ends by $12.145 - 11.810 = \qty{0.334}{m/s^2}$. To one digit, $u = \qty{1}{m/s^2}$ and $\delta = \qty{0.5}{m/s^2}$, and both differences are smaller. To two digits, $u = \qty{0.99}{m/s^2}$ and $\delta = \qty{0.005}{m/s^2}$, and both are far larger.
+(c) From the unrounded ends, the lower ends differ by 0.255 m/s² and the upper ends by 0.334 m/s². To one digit, $u = \qty{1}{m/s^2}$ and $\delta = \qty{0.5}{m/s^2}$, and both differences are smaller. To two digits, $u = \qty{0.99}{m/s^2}$ and $\delta = \qty{0.005}{m/s^2}$, and both are far larger.
 
 (d) Time 50 periods at once. The reaction error stays the same, so $u(T)$ falls to 0.001 s, or 0.1 percent of $T$, and $u(g)$ to 0.081 m/s². The factor $1/T^2$ is then close to a line across the spread of $T$. The ends of the simulated interval lie less than 0.0002 m/s² above those of the law, well within $\delta = \qty{0.0005}{m/s^2}$. With 20 periods they still lie about 0.0009 m/s² above, which is too much.
 :::
@@ -150,4 +163,64 @@ For a normal output the end lies at $1.96\,u$ from the mean, where $g = 0.05844/
 (b) At 70 degrees the simulation lies 0.6 percent above the law, at 75 degrees 1.2 percent and at 85 degrees 18 percent. So they agree within 1 percent up to about 70 degrees.
 
 (c) Yes. Both give 0.0350 at 45 degrees, where the model is closest to linear over the spread of the angle. The simulation agrees with @eq:prp-best-angle there.
+:::
+
+## Correlation and validation
+
+::: answer exr:mcp-correlated-sum
+(a) $x_1 = 1.1813$ and $x_2 = 1.6106$. (b) 0.632 and 1.897. (c) 1.414 for both: too large for the difference and too small for the sum.
+:::
+
+::: solution exr:mcp-correlated-sum
+(a) $x_1 = z_1 = 1.1813$ and $x_2 = 0.8 \times 1.1813 + \sqrt{1 - 0.64} \times 1.1093 = 0.9450 + 0.6656 = 1.6106$.
+
+(b) $u^2(X_1 \mp X_2) = 1 + 1 \mp 2 \times 0.8$, so $u(X_1 - X_2) = \sqrt{0.4} = 0.632$ and $u(X_1 + X_2) = \sqrt{3.6} = 1.897$.
+
+(c) Without the correlation both give $\sqrt{2} = 1.414$. The difference would be 2.2 times too uncertain, and the sum 25 percent too certain.
+:::
+
+::: answer exr:mcp-jcgm-wide
+(a) $u(y) = 10.149$, from $-19.89$ to $+19.89$. (b) 17.32 and 16.45. (d) $k = 1.68$.
+:::
+
+::: solution exr:mcp-jcgm-wide
+(a) $u^2(y) = 1 + 1 + 1 + 100 = 103$, so $u(y) = 10.149$ and $\pm 1.96\,u = \pm 19.89$.
+
+(b) A rectangle of standard deviation 10 has the half-width $a = 10\sqrt{3} = 17.32$. Its central 95 percent is $\pm 0.95\,a = \pm 16.45$.
+
+(c) The three small inputs blur the sharp edges of the wide rectangle. They add a little spread, which pushes the ends out from 16.45, but the output stays flat in the middle with short flanks, far from a bell. So its 95 percent half-width, 17.02, lies a little above that of the rectangle and well below the law's 19.89.
+
+(d) $k = 17.0165/10.149 = 1.68$, close to the factor 1.65 of a pure rectangle.
+:::
+
+::: answer exr:mcp-intensity-small
+(a) From 0.9097 to 1.0903, and from 0.5487 to 1.4513. (b) 0.0035 and 0.0037; 0.086 and 0.116. (c) At 0.2 dB it passes to one digit and fails to two. At 1.0 dB it fails at both.
+:::
+
+::: solution exr:mcp-intensity-small
+(a) $u(Y) = 0.2303 \times u(\Delta L)$, which is 0.04605 and 0.2303. So $1 \pm 1.96\,u$ runs from 0.9097 to 1.0903, and from 0.5487 to 1.4513.
+
+(b) At 0.2 dB, $d_\mathrm{low} = 0.9132 - 0.9097 = 0.0035$ and $d_\mathrm{high} = 1.0940 - 1.0903 = 0.0037$. At 1.0 dB, $0.6351 - 0.5487 = 0.086$ and $1.5669 - 1.4513 = 0.116$.
+
+(c) At 0.2 dB, $u = 0.046$ gives $\delta = 0.0005$ and the law fails to two digits; $u = 0.05$ gives $\delta = 0.005$ and it passes to one. At 1.0 dB, $u = 0.23$ gives $\delta = 0.005$ and $u = 0.2$ gives $\delta = 0.05$, and $d_\mathrm{high}$ exceeds both.
+
+(d) $\ln Y$ is normal with $\sigma = 0.2303 \times u(\Delta L)$, so the ends are $e^{\pm 1.96\sigma}$: 0.9137 and 1.0945 at 0.2 dB, 0.6368 and 1.5703 at 1.0 dB. The simulated ends lie within 0.0005 and 0.004 of them. For a normal output an end scatters by $2.67\,u/\sqrt{M}$, which is 0.0004 at 0.2 dB, below $\delta/5 = 0.001$ for one digit. The test to two digits needs $\delta/5 = 0.0001$, which $10^5$ trials do not reach, but its $d$ of 0.0035 lies far above $\delta$.
+:::
+
+::: answer exr:mcp-lab-own
+For the simulated budget of @sec:mcp-milestone-lab: $\tilde{y} = \qty{9.8085}{m/s^2}$, $u(\tilde{y}) = \qty{0.0193}{m/s^2}$ and the interval from 9.7716 m/s² to 9.8455 m/s²; the law passes to one digit and fails to two.
+:::
+
+::: solution exr:mcp-lab-own
+(a) Readings of a scale or a tape are rectangles of half the smallest division. The class of an instrument is a rectangle of its stated tolerance, and a judgement such as the balance point a rectangle of the range you trust. A mean of $n$ readings is a $t$ distribution with $n - 1$ degrees of freedom, scaled by $s/\sqrt{n}$. An error that two inputs share is drawn once for each trial and used in both.
+
+(b) With the simulated budget, $10^6$ trials give $\tilde{y} = \qty{9.808528}{m/s^2}$ and $u(\tilde{y}) = \qty{0.019332}{m/s^2}$. The symmetric interval runs from 9.771571 m/s² to 9.845477 m/s², and the shortest agrees with it to $10^{-5}$ m/s².
+
+(c) The law gives 9.770663 m/s² to 9.846321 m/s², so $d_\mathrm{low} = \qty{0.00091}{m/s^2}$ and $d_\mathrm{high} = \qty{0.00084}{m/s^2}$. It passes with $\delta = \qty{0.005}{m/s^2}$ and fails with $\delta = \qty{0.0005}{m/s^2}$.
+
+(d) Run again with only that judgement changed, and compare the four results. In the simulated budget, a normal $r_\mathrm{g}^2$ instead of a rectangle moves the ends of the interval by at most 0.00003 m/s², so that judgement hardly matters. The balance point gives most of $u(d)$, and a change of its half-width moves both $u(\tilde{y})$ and the interval.
+:::
+
+::: hint exr:mcp-lab-own
+Put each input in its own column of $10^6$ rows, with one draw per row, and the model in the next column. Draw the tape class once per row and add it to both lengths. Sort the column of $g$, and read the rows $25\,000$ and $975\,000$.
 :::

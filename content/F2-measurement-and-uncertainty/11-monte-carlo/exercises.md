@@ -63,3 +63,21 @@ with $u(\theta)$ in radians, and that it is least at 45 degrees. Find its value 
 ::: figure fig:mcp-exr-angle {fig=f2-11-exr-angle width=0.8}
 The relative standard uncertainty $u(h)/h$ of the height of the tower against the angle of sight from 10 to 85 degrees, on a logarithmic scale from 0.02 to 0.3. The law of propagation is drawn as a curve, and the simulation as points, each from $10^5$ trials. Both are least at 45 degrees, at 0.035. The points lie on the curve up to about 70 degrees and above it at 80 and 85 degrees.
 :::
+
+## Correlation and validation
+
+::: exercise exr:mcp-correlated-sum {level=1 kind=computation}
+Two inputs $X_1$ and $X_2$ have the estimates 0, the standard uncertainties 1 and the correlation coefficient $r = 0.8$, both normal. (a) Use the standard normal draws $z_1 = 1.1813$ and $z_2 = 1.1093$ of @ex:mcp-draws in @eq:mcp-pairs, and find one pair $x_1$, $x_2$. (b) Find $u(X_1 - X_2)$ and $u(X_1 + X_2)$ by the law with the covariance. (c) What would a simulation that drew the two inputs independently give for each, and in which direction would it be wrong?
+:::
+
+::: exercise exr:mcp-jcgm-wide {level=2 kind=computation}
+The sum $Y = X_1 + X_2 + X_3 + X_4$ of @sec:mcp-validation has three rectangles of standard deviation 1 and one of standard deviation 10, all centred on zero. (a) Find $u(y)$ and the 95 percent interval of the law. (b) Find the half-width of the wide rectangle by itself, and the half-width of its central 95 percent. (c) The simulation gives the interval from $-17.001$ to $+17.032$. Explain why its half-width lies between the two values of part (b). (d) Which coverage factor $k = U_p/u(y)$ would make the law's interval match the simulation?
+:::
+
+::: exercise exr:mcp-intensity-small {level=2 kind=computation}
+Run the intensity of @ex:mcp-intensity with smaller uncertainties of the level. With $u(\Delta L) = 0.2$ dB, $10^5$ simulated trials give the symmetric interval from 0.9132 to 1.0940. With $u(\Delta L) = 1.0$ dB, they give 0.6351 to 1.5669. (a) Find the law's 95 percent interval in each case. (b) Find $d_\mathrm{low}$ and $d_\mathrm{high}$. (c) Validate the law to one and to two significant digits in each case. (d) Find the exact ends from the normal $\ln Y$, and check that $10^5$ trials were enough for the test.
+:::
+
+::: exercise exr:mcp-lab-own {level=3 kind=data}
+Take your own pendulum budget from the lab of Chapter 5, or the simulated one of @sec:mcp-milestone-lab. (a) Assign a distribution to every input, and say why. (b) Run at least $10^6$ trials in a spreadsheet or in Python, and report $\tilde{y}$, $u(\tilde{y})$ and both 95 percent intervals, with $M$ and the seed. (c) Validate the law of propagation to one and to two digits. (d) Change the one judgement you trust least, such as the distribution of the balance point, and report what moves.
+:::
