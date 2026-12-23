@@ -1,0 +1,6 @@
+# The labels of figs/S15/s15-01-launch-parts.py in Vietnamese.
+'$v_0$': '$v_0$'
+'$v_{0x} = v_0\cos\theta$': '$v_{0x} = v_0\cos\theta$'
+'$v_{0y} = v_0\sin\theta$': '$v_{0y} = v_0\sin\theta$'
+'$\theta$': '$\theta$'
+'A ball rests on level ground at the left. A solid arrow marked v 0 leaves the ball up and to the right, at an angle marked theta above the ground. A dashed arrow along the ground, marked v 0 x equals v 0 cos theta, ends under the tip of the solid arrow. A dashed arrow straight up from the ball, marked v 0 y equals v 0 sin theta, ends level with the tip. Dotted lines join the tips. A faint dotted curve leaves the ball along the solid arrow, rises and comes down on the ground at the right.': 'Một quả bóng nằm trên mặt đất phẳng ở bên trái. Một mũi tên liền ghi v 0 rời quả bóng đi lên về bên phải, theo một góc ghi theta so với mặt đất. Một mũi tên nét đứt dọc mặt đất, ghi v 0 x bằng v 0 cos theta, kết thúc ngay dưới đầu mũi tên liền. Một mũi tên nét đứt thẳng đứng đi lên từ quả bóng, ghi v 0 y bằng v 0 sin theta, kết thúc ngang với đầu mũi tên liền. Các đường chấm nối các đầu mũi tên. Một đường cong chấm mờ rời quả bóng theo mũi tên liền, đi lên rồi rơi xuống mặt đất ở bên phải.'

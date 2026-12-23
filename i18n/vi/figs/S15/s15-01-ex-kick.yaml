@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-01-ex-kick.py in Vietnamese.
+'$v_0 = 20\,\mathrm{m/s}$': '$v_0 = 20\,\mathrm{m/s}$'
+'$30^\circ$': '$30^\circ$'
+'$H = 5.10\,\mathrm{m}$': '$H = 5{,}10\,\mathrm{m}$'
+'$v_{0x} = 17.3\,\mathrm{m/s}$': '$v_{0x} = 17{,}3\,\mathrm{m/s}$'
+'$R = 35.3\,\mathrm{m},\ t = 2.04\,\mathrm{s}$': '$R = 35{,}3\,\mathrm{m},\ t = 2{,}04\,\mathrm{s}$'
+'A graph to scale of height y in metres, from 0 to 10, against distance x in metres, from 0 to 40. A curve leaves the origin, rises to a top at x of about 18 m and comes down at x of about 35 m. At the origin an arrow marked v 0 equals 20 m/s points along the curve, at an angle marked 30 degrees. A dashed line rises from the ground to the top, marked H equals 5.10 m. At the top a horizontal arrow points to the right, marked v 0 x equals 17.3 m/s. A dot at the landing point is marked R equals 35.3 m, t equals 2.04 s.': 'Đồ thị đúng tỉ lệ của độ cao y tính bằng mét, từ 0 đến 10, theo quãng đường x tính bằng mét, từ 0 đến 40. Một đường cong rời gốc, đi lên đến đỉnh ở x khoảng 18 m rồi rơi xuống ở x khoảng 35 m. Ở gốc, một mũi tên ghi v 0 bằng 20 m/s chỉ dọc theo đường cong, theo một góc ghi 30 độ. Một đường nét đứt đi lên từ mặt đất đến đỉnh, ghi H bằng 5,10 m. Ở đỉnh, một mũi tên nằm ngang chỉ sang phải, ghi v 0 x bằng 17,3 m/s. Một chấm ở điểm chạm đất ghi R bằng 35,3 m, t bằng 2,04 s.'

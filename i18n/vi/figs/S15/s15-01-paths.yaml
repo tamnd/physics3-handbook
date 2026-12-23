@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-01-paths.py in Vietnamese.
+'$15^\circ$': '$15^\circ$'
+'$30^\circ$': '$30^\circ$'
+'$45^\circ$': '$45^\circ$'
+'$60^\circ$': '$60^\circ$'
+'$75^\circ$': '$75^\circ$'
+'A graph to scale of height y in metres, from 0 to 20, against distance x in metres, from 0 to 45. Five curves leave the origin, each marked with its launch angle at its top. The curve marked 15 degrees is low and lands at about 20 m. The curve marked 75 degrees rises to about 19 m and lands at the same point. The curves marked 30 and 60 degrees both land at about 35 m, the second much higher. The curve marked 45 degrees lands furthest, at about 41 m.': 'Đồ thị đúng tỉ lệ của độ cao y tính bằng mét, từ 0 đến 20, theo quãng đường x tính bằng mét, từ 0 đến 45. Năm đường cong rời gốc, mỗi đường ghi góc ném của nó ở đỉnh. Đường cong ghi 15 độ thấp và chạm đất ở khoảng 20 m. Đường cong ghi 75 độ lên đến khoảng 19 m và chạm đất ở cùng điểm đó. Các đường cong ghi 30 và 60 độ đều chạm đất ở khoảng 35 m, đường thứ hai cao hơn nhiều. Đường cong ghi 45 độ chạm đất xa nhất, ở khoảng 41 m.'
