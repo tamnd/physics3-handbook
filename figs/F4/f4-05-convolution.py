@@ -51,5 +51,4 @@ def convolution(a, b):
     g.curve((T, SUM), color="ink", width=style.VECTOR, dash="dashed")
     g.curve((T, EXACT), color="accent", width=style.CURVE)
     b.text(g(2.15, 3.3), "sum of kicks", size="small", pos="right")
-    b.text(g(1.05, 1.5), "one kick", size="small", pos="left")
     b.caption = "the answers and their sum"
