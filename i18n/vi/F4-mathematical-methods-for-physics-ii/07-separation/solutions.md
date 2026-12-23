@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/solutions.md
-source_hash: "a9074c94"
+source_hash: "4043c7b3"
 translator: agent
 reviewed_by: ""
 ---
@@ -159,7 +159,7 @@ reviewed_by: ""
 
 (b) Tại $x = L$ các hàm côsin bằng $(-1)^n$, còn tại $x = 0$ chúng bằng $1$. Với $\tau_n = \tau_1/n^2$ và 400 số hạng, đầu xa chỉ \qty{10.747}{°C} sau \qty{60}{s}, \qty{12.554}{°C} sau \qty{120}{s} và \qty{14.641}{°C} sau \qty{300}{s}. Đầu gần chỉ \qty{20.221}{°C}, \qty{17.519}{°C} và \qty{15.359}{°C}. Hai đầu tiến về \qty{15}{°C} từ hai phía.
 
-(c) Về sau, đầu xa ở $\qty{15}{°C} - \qty{9.0032}{K}\,e^{-t/\tau_1}$. Khoảng cách bằng \qty{0.5}{K} tại $t = \tau_1\ln(9{,}0032/0{,}5) = \qty{93.145}{s}\times2{,}8907 = \qty{269.26}{s}$. Chuỗi đầy đủ cho \qty{14.5003}{°C} tại \qty{269.3}{s}, nên các mode khác đã mất.
+(c) Về sau, đầu xa ở $\qty{15}{°C} - \qty{9.0032}{K}\,e^{-t/\tau_1}$. Khoảng cách bằng \qty{0.5}{K} tại $t = \tau_1\ln(9{,}0032/0{,}5) = \qty{93.145}{s}\times2{,}89072 = \qty{269.26}{s}$. Chuỗi đầy đủ cho \qty{14.5003}{°C} tại \qty{269.3}{s}, nên các mode khác đã mất.
 
 (d) $\sin(4\pi/4) = \sin\pi = 0$. Hàm côsin thứ tư chạy hết nửa chu kì trên một phần tư nóng, từ $1$ xuống $-1$, nên độ chồng của nó với phần nóng bằng không.
 :::
