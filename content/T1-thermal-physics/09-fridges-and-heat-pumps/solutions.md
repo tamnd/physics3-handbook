@@ -114,11 +114,11 @@ title: Solutions
 :::
 
 ::: answer exr:frg-throttle-loss
-(a) $x_4 = 0.258$ and $s_4 = \qty{1.2726}{kJ/(kg.K)}$. (b) \qty{0.0268}{kJ/(kg.K)}, and \qty{7.06}{kJ/kg} of cooling. (c) 6.57, the Carnot limit within the rounding of the tables.
+(a) $x_4 = 0.258$ and $s_4 = \qty{1.2726}{kJ/(kg.K)}$. (b) \qty{0.0268}{kJ/(kg.K)}, and \qty{7.06}{kJ/kg} of cooling. (c) 6.58, the Carnot limit within the rounding of the tables.
 :::
 
 ::: solution exr:frg-throttle-loss
-(a) By @eq:frg-mix with $h_4 = 271.24$, $x_4 = (271.24 - 177.40)/363.53 = 0.25814$. Then $s_4 = 0.91601 + 0.25814 \times 1.38149 = \qty{1.27262}{kJ/(kg.K)}$. (b) The liquid entered with $s_3 = 1.2458$, so the throttle makes $1.27262 - 1.2458 = \qty{0.0268}{kJ/(kg.K)}$. The cooling lost is $263.15 \times 0.02682 = \qty{7.06}{kJ/kg}$. (c) A reversible turbine keeps $s = 1.2458$, so $x = (1.2458 - 0.91601)/1.38149 = 0.23872$ and $h = 177.40 + 0.23872 \times 363.53 = \qty{264.18}{kJ/kg}$. The cooling is $540.93 - 264.18 = \qty{276.75}{kJ/kg}$. The turbine gives back $271.24 - 264.18 = \qty{7.06}{kJ/kg}$, so the net work is $49.15 - 7.06 = \qty{42.09}{kJ/kg}$. Then $K_\mathrm{fr} = 276.75/42.09 = 6.57$, the limit 6.58 of @exr:frg-cycle-30.
+(a) By @eq:frg-mix with $h_4 = 271.24$, $x_4 = (271.24 - 177.40)/363.53 = 0.25814$. Then $s_4 = 0.91601 + 0.25814 \times 1.38149 = \qty{1.27263}{kJ/(kg.K)}$. (b) The liquid entered with $s_3 = 1.2458$, so the throttle makes $1.27263 - 1.2458 = \qty{0.0268}{kJ/(kg.K)}$. The cooling lost is $263.15 \times 0.02683 = \qty{7.06}{kJ/kg}$. (c) A reversible turbine keeps $s = 1.2458$, so $x = (1.2458 - 0.91601)/1.38149 = 0.23872$ and $h = 177.40 + 0.23872 \times 363.53 = \qty{264.18}{kJ/kg}$. The cooling is $540.93 - 264.18 = \qty{276.75}{kJ/kg}$. The turbine gives back $271.24 - 264.18 = \qty{7.06}{kJ/kg}$, so the net work is $49.15 - 7.06 = \qty{42.09}{kJ/kg}$. Then $K_\mathrm{fr} = 276.75/42.09 = 6.58$, the limit of @exr:frg-cycle-30.
 :::
 
 ::: answer exr:frg-compressor
@@ -138,7 +138,7 @@ Each second the fluid gains $0.30 \times 10^{-3} \times (640 - 520.99) \times 10
 :::
 
 ::: answer exr:frg-cycle-program
-(a) From \qty{-30}{°C} to \qty{0}{°C}: 2.43, 2.75, 3.13, 3.57, 4.11, 4.78 and 5.61, against limits of 3.47, 3.82, 4.22, 4.69, 5.26, 5.96 and 6.83. (b) The share rises from \qty{70}{\%} to \qty{82}{\%}. (c) A smaller lift means a smaller fall across the throttle.
+(a) From \qty{-30}{°C} to \qty{0}{°C} the coefficients are 2.43, 2.75, 3.13, 3.57, 4.11, 4.78 and 5.61. Their limits are 3.47, 3.82, 4.22, 4.69, 5.26, 5.96 and 6.83. (b) The share rises from \qty{70}{\%} to \qty{82}{\%}. (c) A smaller lift means a smaller fall across the throttle.
 :::
 
 ::: solution exr:frg-cycle-program
@@ -208,7 +208,7 @@ For each evaporator temperature it takes $s_1 = s_\mathrm{v}$ and $h_1 = h_\math
 :::
 
 ::: solution exr:frg-lab-cooler
-(a) $9.0 \times 4186 \times 16 = \qty{0.603}{MJ} = \qty{0.167}{kW.h}$. (b) $0.167/1.6 = \qty{0.105}{kW.h}$, which the meter shows as about \qty{0.10}{kW.h}. (c) A step of \qty{0.01}{kW.h} is \qty{10}{\%} of \qty{0.10}{kW.h} but only \qty{4}{\%} of \qty{0.24}{kW.h}. The warmer water gives the fridge more heat to move, and the meter a larger reading.
+(a) $9.0 \times 4186 \times 16 = \qty{0.603}{MJ} = \qty{0.167}{kW.h}$. (b) $0.167/1.6 = \qty{0.104}{kW.h}$, which the meter shows as about \qty{0.10}{kW.h}. (c) A step of \qty{0.01}{kW.h} is \qty{10}{\%} of \qty{0.10}{kW.h} but only \qty{4}{\%} of \qty{0.24}{kW.h}. The warmer water gives the fridge more heat to move, and the meter a larger reading.
 :::
 
 ::: answer exr:frg-winter-model

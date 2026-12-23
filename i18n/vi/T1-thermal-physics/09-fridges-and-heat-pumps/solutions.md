@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/09-fridges-and-heat-pumps/solutions.md
-source_hash: "2e5b5988"
+source_hash: "8072a13f"
 translator: agent
 reviewed_by: ""
 ---
@@ -118,11 +118,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:frg-throttle-loss
-(a) $x_4 = 0{,}258$ và $s_4 = \qty{1.2726}{kJ/(kg.K)}$. (b) \qty{0.0268}{kJ/(kg.K)}, và \qty{7.06}{kJ/kg} phần làm lạnh. (c) 6,57, đúng bằng giới hạn Carnot trong phạm vi làm tròn của các bảng.
+(a) $x_4 = 0{,}258$ và $s_4 = \qty{1.2726}{kJ/(kg.K)}$. (b) \qty{0.0268}{kJ/(kg.K)}, và \qty{7.06}{kJ/kg} phần làm lạnh. (c) 6,58, đúng bằng giới hạn Carnot trong phạm vi làm tròn của các bảng.
 :::
 
 ::: solution exr:frg-throttle-loss
-(a) Theo @eq:frg-mix với $h_4 = 271{,}24$, $x_4 = (271{,}24 - 177{,}40)/363{,}53 = 0{,}25814$. Khi đó $s_4 = 0{,}91601 + 0{,}25814 \times 1{,}38149 = \qty{1.27262}{kJ/(kg.K)}$. (b) Chất lỏng vào với $s_3 = 1{,}2458$, nên van tiết lưu tạo ra $1{,}27262 - 1{,}2458 = \qty{0.0268}{kJ/(kg.K)}$. Phần làm lạnh bị mất là $263{,}15 \times 0{,}02682 = \qty{7.06}{kJ/kg}$. (c) Tuabin thuận nghịch giữ nguyên $s = 1{,}2458$, nên $x = (1{,}2458 - 0{,}91601)/1{,}38149 = 0{,}23872$ và $h = 177{,}40 + 0{,}23872 \times 363{,}53 = \qty{264.18}{kJ/kg}$. Phần làm lạnh là $540{,}93 - 264{,}18 = \qty{276.75}{kJ/kg}$. Tuabin trả lại $271{,}24 - 264{,}18 = \qty{7.06}{kJ/kg}$, nên công thực là $49{,}15 - 7{,}06 = \qty{42.09}{kJ/kg}$. Khi đó $K_\mathrm{fr} = 276{,}75/42{,}09 = 6{,}57$, đúng giới hạn 6,58 của @exr:frg-cycle-30.
+(a) Theo @eq:frg-mix với $h_4 = 271{,}24$, $x_4 = (271{,}24 - 177{,}40)/363{,}53 = 0{,}25814$. Khi đó $s_4 = 0{,}91601 + 0{,}25814 \times 1{,}38149 = \qty{1.27263}{kJ/(kg.K)}$. (b) Chất lỏng vào với $s_3 = 1{,}2458$, nên van tiết lưu tạo ra $1{,}27263 - 1{,}2458 = \qty{0.0268}{kJ/(kg.K)}$. Phần làm lạnh bị mất là $263{,}15 \times 0{,}02683 = \qty{7.06}{kJ/kg}$. (c) Tuabin thuận nghịch giữ nguyên $s = 1{,}2458$, nên $x = (1{,}2458 - 0{,}91601)/1{,}38149 = 0{,}23872$ và $h = 177{,}40 + 0{,}23872 \times 363{,}53 = \qty{264.18}{kJ/kg}$. Phần làm lạnh là $540{,}93 - 264{,}18 = \qty{276.75}{kJ/kg}$. Tuabin trả lại $271{,}24 - 264{,}18 = \qty{7.06}{kJ/kg}$, nên công thực là $49{,}15 - 7{,}06 = \qty{42.09}{kJ/kg}$. Khi đó $K_\mathrm{fr} = 276{,}75/42{,}09 = 6{,}58$, đúng giới hạn của @exr:frg-cycle-30.
 :::
 
 ::: answer exr:frg-compressor
@@ -142,7 +142,7 @@ Mỗi giây chất lỏng nhận thêm $0{,}30 \times 10^{-3} \times (640 - 520{
 :::
 
 ::: answer exr:frg-cycle-program
-(a) Từ \qty{-30}{°C} tới \qty{0}{°C}: 2,43, 2,75, 3,13, 3,57, 4,11, 4,78 và 5,61, so với các giới hạn 3,47, 3,82, 4,22, 4,69, 5,26, 5,96 và 6,83. (b) Tỉ lệ tăng từ \qty{70}{\%} lên \qty{82}{\%}. (c) Độ nâng nhỏ hơn nghĩa là độ sụt qua van tiết lưu nhỏ hơn.
+(a) Từ \qty{-30}{°C} tới \qty{0}{°C}, các hệ số là 2,43, 2,75, 3,13, 3,57, 4,11, 4,78 và 5,61. Các giới hạn tương ứng là 3,47, 3,82, 4,22, 4,69, 5,26, 5,96 và 6,83. (b) Tỉ lệ tăng từ \qty{70}{\%} lên \qty{82}{\%}. (c) Độ nâng nhỏ hơn nghĩa là độ sụt qua van tiết lưu nhỏ hơn.
 :::
 
 ::: solution exr:frg-cycle-program
@@ -212,7 +212,7 @@ Với mỗi nhiệt độ của dàn bay hơi, nó lấy $s_1 = s_\mathrm{v}$ v�
 :::
 
 ::: solution exr:frg-lab-cooler
-(a) $9{,}0 \times 4186 \times 16 = \qty{0.603}{MJ} = \qty{0.167}{kW.h}$. (b) $0{,}167/1{,}6 = \qty{0.105}{kW.h}$, công tơ hiện khoảng \qty{0.10}{kW.h}. (c) Bước \qty{0.01}{kW.h} bằng \qty{10}{\%} của \qty{0.10}{kW.h} nhưng chỉ bằng \qty{4}{\%} của \qty{0.24}{kW.h}. Nước ấm hơn cho tủ lạnh nhiều nhiệt hơn để chuyển, và cho công tơ số đọc lớn hơn.
+(a) $9{,}0 \times 4186 \times 16 = \qty{0.603}{MJ} = \qty{0.167}{kW.h}$. (b) $0{,}167/1{,}6 = \qty{0.104}{kW.h}$, công tơ hiện khoảng \qty{0.10}{kW.h}. (c) Bước \qty{0.01}{kW.h} bằng \qty{10}{\%} của \qty{0.10}{kW.h} nhưng chỉ bằng \qty{4}{\%} của \qty{0.24}{kW.h}. Nước ấm hơn cho tủ lạnh nhiều nhiệt hơn để chuyển, và cho công tơ số đọc lớn hơn.
 :::
 
 ::: answer exr:frg-winter-model
