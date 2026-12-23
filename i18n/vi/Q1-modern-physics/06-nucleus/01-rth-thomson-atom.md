@@ -1,16 +1,16 @@
 ---
 title: Nguyên tử Thomson và những gì mô hình tiên đoán
 source: content/Q1-modern-physics/06-nucleus/01-rth-thomson-atom.md
-source_hash: "1709d5e7"
+source_hash: "d829fab9"
 translator: agent
 reviewed_by: ""
 ---
 
-Muốn nhìn vào bên trong một vật quá nhỏ đối với kính hiển vi, ta có thể bắn những vật khác vào nó rồi xem chúng bay ra thế nào. Năm 1909, thứ tốt nhất để bắn là hạt alpha phát ra từ nguồn phóng xạ. Vì vậy, trước khi nói đến các thí nghiệm, mục này hỏi nguyên tử Thomson tác động lên hạt alpha ra sao. Một nguyên tử làm hạt lệch chưa tới một phần trăm độ. Một nghìn nguyên tử xếp thành hàng làm hạt lệch vài phần mười độ, và hầu như không bao giờ quá vài độ.
+Muốn nhìn vào bên trong một vật quá nhỏ đối với kính hiển vi, ta có thể bắn những vật khác vào nó rồi xem chúng bay ra thế nào. Năm 1909, thứ tốt nhất để bắn là hạt alpha phát ra từ nguồn phóng xạ. Vì vậy, trước khi nói đến các thí nghiệm, ta hãy xem nguyên tử Thomson tác động lên hạt alpha ra sao. Một nguyên tử làm hạt lệch chưa tới một phần trăm độ. Một nghìn nguyên tử xếp thành hàng làm hạt lệch vài phần mười độ, và hầu như không bao giờ quá vài độ.
 
 ## Bánh pudding nhân mận
 
-Đến năm 1904, các nhà vật lí đã biết rằng mọi nguyên tử đều chứa electron, và nguyên tử nói chung trung hoà về điện. Vậy trong nguyên tử phải có thứ gì đó mang điện tích dương bằng điện tích của các electron. J. J. Thomson đề xuất rằng điện tích dương này lấp đầy một quả cầu có kích thước bằng nguyên tử, và các electron nằm bên trong quả cầu đó, @fig:rth-thomson-atom [@thomson1904]. Đây là **mẫu nguyên tử Thomson**, đôi khi còn gọi là mô hình bánh pudding nhân mận. Mô hình không có phần nào nhỏ và cứng: điện tích dương trải đều khắp thể tích nguyên tử. Chương 1 đã dùng mô hình này để ước lượng tần số của ánh sáng mà nguyên tử phát ra (@sec:cri-atoms).
+Đến năm 1904, các nhà vật lí đã biết rằng mọi nguyên tử đều chứa electron, và xét cả nguyên tử thì nó trung hoà về điện. Vậy trong nguyên tử phải có thứ gì đó mang điện tích dương bằng điện tích của các electron. J. J. Thomson đề xuất rằng điện tích dương này lấp đầy một quả cầu có kích thước bằng nguyên tử, và các electron nằm bên trong quả cầu đó, @fig:rth-thomson-atom [@thomson1904]. Đây là **mẫu nguyên tử Thomson**, đôi khi còn gọi là mô hình bánh pudding nhân mận. Mô hình không có phần nào nhỏ và cứng: điện tích dương trải đều khắp thể tích nguyên tử. Chương 1 đã dùng mô hình này để ước lượng tần số của ánh sáng mà nguyên tử phát ra (@sec:cri-atoms).
 
 ::: figure fig:rth-thomson-atom {fig=q1-06-thomson-atom width=0.8}
 Hạt alpha đi qua nguyên tử vàng theo mô hình Thomson, sơ đồ. Điện tích dương $+Ze$ lấp đầy quả cầu có kích thước bằng nguyên tử, và các electron nằm bên trong. Góc $\theta$ được vẽ lớn hơn thực tế nhiều lần.
@@ -48,7 +48,7 @@ Bên trong quả cầu, điện trường tăng tỉ lệ với $r$, như ở @e
 Điện trường của quả cầu tích điện đều theo khoảng cách từ tâm, @eq:rth-ball-field. Điện trường tăng tuyến tính bên trong quả cầu và giảm theo $1/r^2$ bên ngoài. Nó lớn nhất ở bề mặt.
 :::
 
-Trong nguyên tử trung hoà, các electron mang điện trái dấu triệt tiêu điện trường của quả cầu ở bên ngoài, và triệt tiêu một phần ở bên trong. Mục này bỏ qua electron khi tính cú đẩy của quả cầu. Làm vậy ta được cú đẩy lớn nhất mà mô hình cho phép, nên cách tính không thiệt cho mô hình.
+Trong nguyên tử trung hoà, các electron mang điện trái dấu triệt tiêu điện trường của quả cầu ở bên ngoài, và triệt tiêu một phần ở bên trong. Ở đây ta bỏ qua electron khi tính cú đẩy của quả cầu. Làm vậy ta được cú đẩy lớn nhất mà mô hình cho phép, nên cách tính không thiệt cho mô hình.
 
 ## Cú đẩy của một nguyên tử
 
@@ -64,7 +64,7 @@ $$
 \theta(b) = \frac{2Ze^2}{4\pi\varepsilon_0 K R}\,\frac{b}{R}\sqrt{1 - \frac{b^2}{R^2}}, \qquad b \leq R.
 $$ {#eq:rth-thomson-deflection}
 
-Kết quả này coi đường đi là thẳng và tốc độ không đổi, điều chỉ đúng khi góc lệch nhỏ, và góc lệch hoá ra rất nhỏ. Thừa số $(b/R)\sqrt{1 - b^2/R^2}$ bằng không ở tâm và ở mép, và đạt giá trị lớn nhất $\frac{1}{2}$ tại $b = R/\sqrt{2}$, @fig:rth-one-atom. Vậy trong mô hình này, không nguyên tử nào làm hạt alpha lệch quá
+Kết quả này coi đường đi là thẳng và tốc độ không đổi. Điều đó chỉ đúng khi góc lệch nhỏ, và góc lệch hoá ra rất nhỏ. Thừa số $(b/R)\sqrt{1 - b^2/R^2}$ bằng không ở tâm và ở mép, và đạt giá trị lớn nhất $\frac{1}{2}$ tại $b = R/\sqrt{2}$, @fig:rth-one-atom. Vậy trong mô hình này, không nguyên tử nào làm hạt alpha lệch quá
 
 $$
 \theta_\mathrm{max} = \frac{Ze^2}{4\pi\varepsilon_0 K R}.
@@ -74,7 +74,7 @@ $$ {#eq:rth-thomson-max}
 Góc mà quả cầu Thomson làm lệch hạt alpha, theo tham số va chạm, @eq:rth-thomson-deflection. Đường đi qua tâm không bị bẻ cong, đường sượt qua mép cũng vậy. Góc lớn nhất $\theta_\mathrm{max}$ ứng với $b = R/\sqrt{2}$.
 :::
 
-Để tính ra số, ta cần tổ hợp $e^2/(4\pi\varepsilon_0) = \qty{1.440}{MeV.fm}$, chương này sẽ dùng nó nhiều lần. Một femtômét bằng $\qty{1e-15}{m}$, nên bán kính nguyên tử vàng là $R = \qty{1.593e5}{fm}$.
+Để tính ra số, ta cần tổ hợp $e^2/(4\pi\varepsilon_0) = \qty{1.440}{MeV.fm}$, đại lượng mà chương này sẽ dùng nhiều lần. Một femtômét bằng $\qty{1e-15}{m}$, nên bán kính nguyên tử vàng là $R = \qty{1.593e5}{fm}$.
 
 ::: example ex:rth-thomson-largest (Góc lệch lớn nhất do một nguyên tử vàng gây ra)
 Hạt alpha $\qty{5.0}{MeV}$ đi qua một nguyên tử vàng theo mô hình Thomson. Tìm góc lớn nhất mà quả cầu có thể làm hạt lệch. So sánh góc này với góc lớn nhất mà một electron có thể làm hạt lệch.
@@ -98,7 +98,7 @@ Mỗi nguyên tử làm hạt lệch một góc nhỏ. Cú đẩy nằm trong m�
 Mô phỏng góc lệch của tám hạt alpha $\qty{7.7}{MeV}$ trong lá vàng gồm các nguyên tử Thomson. Đồ thị cho thấy một thành phần của góc lệch theo phương vuông góc với chùm tia. Mỗi bước là cú đẩy của một nguyên tử, @eq:rth-thomson-deflection, với tham số va chạm ngẫu nhiên và hướng ngẫu nhiên. Các đường đứt biểu diễn căn quân phương của một thành phần, $\theta_0/\sqrt{2}$, tăng theo $\sqrt{N}$.
 :::
 
-Trung bình bình phương của một bước bằng bao nhiêu? Tham số va chạm phân bố ngẫu nhiên trên đĩa của nguyên tử, nên $u = b^2/R^2$ phân bố đều từ 0 đến 1. Theo @eq:rth-thomson-deflection, bình phương góc lệch là $4\theta_\mathrm{max}^2\,u(1 - u)$. Trung bình của $u(1 - u)$ trên khoảng này là $\frac{1}{2} - \frac{1}{3} = \frac{1}{6}$. Vậy trung bình bình phương của một bước là $\frac{2}{3}\theta_\mathrm{max}^2$, và sau $N$ nguyên tử, trung bình bình phương của góc lệch là
+Ta còn cần trung bình bình phương của một bước. Tham số va chạm phân bố ngẫu nhiên trên đĩa của nguyên tử, nên $u = b^2/R^2$ phân bố đều từ 0 đến 1. Theo @eq:rth-thomson-deflection, bình phương góc lệch là $4\theta_\mathrm{max}^2\,u(1 - u)$. Trung bình của $u(1 - u)$ trên khoảng này là $\frac{1}{2} - \frac{1}{3} = \frac{1}{6}$. Vậy trung bình bình phương của một bước là $\frac{2}{3}\theta_\mathrm{max}^2$, và sau $N$ nguyên tử, trung bình bình phương của góc lệch là
 
 $$
 \theta_0^2 = \frac{2}{3}N\theta_\mathrm{max}^2.

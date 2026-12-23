@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/05-compton-effect/exercises.md
-source_hash: "2b7a1cbf"
+source_hash: "bfdb3518"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Dùng @eq:xry-moseley để dự đoán năng lượng và bước sóng vạch 
 :::
 
 ::: exercise exr:xry-screening (Che chắn bao nhiêu?) {level=2 kind=computation}
-Viết năng lượng K-alpha dưới dạng $E = \frac{3}{4}h\nu_\mathrm{R}(Z - b)^2$ với $\frac{3}{4}h\nu_\mathrm{R} = \qty{10.2043}{eV}$, rồi tìm $b$ cho sắt ($Z = 26$, $E = \qty{6399.7}{eV}$), đồng ($Z = 29$, $E = \qty{8041.2}{eV}$) và molypđen ($Z = 42$, $E = \qty{17444.3}{eV}$). Che chắn một điện tích có đúng cho cả ba không? Ở $Z$ lớn, còn điều gì khác có thể làm thay đổi năng lượng?
+Viết năng lượng K-alpha dưới dạng $E = \frac{3}{4}h\nu_\mathrm{R}(Z - b)^2$ với $\frac{3}{4}h\nu_\mathrm{R} = \qty{10.2043}{eV}$. Rồi tìm $b$ cho sắt ($Z = 26$, $E = \qty{6399.7}{eV}$), đồng ($Z = 29$, $E = \qty{8041.2}{eV}$) và molypđen ($Z = 42$, $E = \qty{17444.3}{eV}$). Che chắn một điện tích có đúng cho cả ba không? Ở $Z$ lớn, còn điều gì khác có thể làm thay đổi năng lượng?
 :::
 
 ::: exercise exr:xry-moseley-l (Vạch L của Moseley) {level=3 kind=data}
@@ -57,7 +57,7 @@ Photon $\qty{662}{keV}$ bị electron tự do đứng yên tán xạ ở $60°$.
 :::
 
 ::: exercise exr:xry-electron-angle (Góc của electron giật lùi) {level=2 kind=derivation}
-Cho photon ra đi ở góc $\theta$ và electron ở góc $\varphi$ phía bên kia chùm tia, và đặt $\varepsilon = E/(m_\mathrm{e}c^2)$. (a) Dùng hai thành phần của @eq:xry-c-momentum và @eq:xry-compton, chứng minh $\cot\varphi = (1 + \varepsilon)\tan(\theta/2)$. (b) Kiểm tra kết quả với @ex:xry-shift-90. (c) Tìm $\varphi$ cho photon của @exr:xry-cs-60.
+Cho photon ra đi ở góc $\theta$ và electron ở góc $\varphi$ phía bên kia chùm tia. Đặt $\varepsilon = E/(m_\mathrm{e}c^2)$. (a) Dùng hai thành phần của @eq:xry-c-momentum và @eq:xry-compton, chứng minh $\cot\varphi = (1 + \varepsilon)\tan(\theta/2)$. (b) Kiểm tra kết quả với @ex:xry-shift-90. (c) Tìm $\varphi$ cho photon của @exr:xry-cs-60.
 :::
 
 ::: exercise exr:xry-co60-edge (Mép Compton của coban 60) {level=2 kind=computation}

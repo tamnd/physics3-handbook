@@ -1,12 +1,12 @@
 ---
 title: Định luật Moseley
 source: content/Q1-modern-physics/05-compton-effect/03-xry-moseley.md
-source_hash: "c054917f"
+source_hash: "b4a47527"
 translator: agent
 reviewed_by: ""
 ---
 
-Sắt khác đồng ở chỗ nào? Năm 1913, bảng tuần hoàn đã xếp các nguyên tố theo thứ tự, nhưng chưa ai biết thứ tự ấy đếm cái gì. Barkla biết mỗi nguyên tố có tia K và tia L riêng. Cha con Bragg có máy quang phổ để đo bước sóng của chúng. Năm 1913 và 1914, Henry Moseley ghép hai điều ấy lại và đo các vạch K và L của 39 nguyên tố. Tần số của các vạch theo một quy tắc đơn giản. Quy tắc này gán cho mỗi nguyên tố một số nguyên, và hoá ra số đó chính là điện tích hạt nhân. Mục này khớp số liệu của Moseley và so với giá trị ngày nay. Rồi nó đọc ý nghĩa các chỗ trống trong danh sách của ông.
+Năm 1913, bảng tuần hoàn xếp sắt trước đồng, nhưng chưa ai biết vị trí của một nguyên tố trong bảng đếm cái gì. Barkla biết mỗi nguyên tố có tia K và tia L riêng, còn cha con Bragg có máy quang phổ để đo bước sóng của chúng. Năm 1913 và 1914, Henry Moseley ghép hai thứ ấy lại và đo các vạch K và L của 39 nguyên tố. Tần số của các vạch theo một quy tắc đơn giản. Quy tắc này gán cho mỗi nguyên tố một số nguyên, và hoá ra số đó chính là điện tích hạt nhân. Ta sẽ khớp số liệu của Moseley và so với giá trị ngày nay. Rồi ta đọc ý nghĩa các chỗ trống trong danh sách của ông.
 
 ## Phương pháp của Moseley
 

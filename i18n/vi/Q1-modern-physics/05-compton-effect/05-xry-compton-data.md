@@ -1,12 +1,12 @@
 ---
 title: "Số liệu của Compton và từng sự kiện"
 source: content/Q1-modern-physics/05-compton-effect/05-xry-compton-data.md
-source_hash: "ae746d16"
+source_hash: "72e1f82f"
 translator: agent
 reviewed_by: ""
 ---
 
-Công thức không có hằng số tự do thì dễ kiểm tra và cũng dễ bị bác bỏ. @eq:xry-compton cố định hệ số góc của độ dịch theo $1 - \cos\theta$ ở giá trị $h/(m_\mathrm{e}c)$, không còn gì để chỉnh. Mục này đọc độ dịch từ chính hình vẽ của Compton và khớp hệ số góc ấy. Sau đó nó chuyển sang các thí nghiệm năm 1925, cho thấy từng va chạm riêng lẻ bảo toàn năng lượng và động lượng, chứ không chỉ trung bình của nhiều va chạm.
+Công thức không có hằng số tự do thì dễ kiểm tra, và cũng dễ bị bác bỏ. Trong @eq:xry-compton, hệ số góc của độ dịch theo $1 - \cos\theta$ được cố định ở $h/(m_\mathrm{e}c)$, không còn gì để chỉnh. Ta sẽ đọc độ dịch từ chính hình vẽ của Compton và khớp hệ số góc ấy. Rồi ta chuyển sang các thí nghiệm năm 1925. Chúng cho thấy từng va chạm riêng lẻ đều bảo toàn năng lượng và động lượng, chứ không chỉ trung bình của nhiều va chạm.
 
 ## Phổ của Compton
 

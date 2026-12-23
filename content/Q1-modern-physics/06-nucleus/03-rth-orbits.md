@@ -2,7 +2,7 @@
 title: Hyperbolic orbits in a Coulomb field
 ---
 
-Rutherford's idea turns the scattering of an alpha particle into a problem of mechanics. A point charge moves past a fixed point charge, and the force falls as the inverse square of the distance. Newton solved the same problem for a comet that passes the Sun, and M1 solves it in @sec:orbit-shape. The one change is the sign of the force: the nucleus pushes the alpha particle away. This section finds the orbit, the angle through which it turns, and how close the alpha particle comes to the nucleus.
+Rutherford's idea turns the scattering of an alpha particle into a problem of mechanics. A point charge moves past a fixed point charge, and the force falls as the inverse square of the distance. Newton solved the same problem for a comet that passes the Sun, and M1 solves it in @sec:orbit-shape. The one change is the sign of the force: the nucleus pushes the alpha particle away. We find the orbit, the angle through which it turns, and how close the alpha particle comes to the nucleus.
 
 ## The force and what it keeps
 
@@ -23,7 +23,7 @@ $$ {#eq:rth-closest}
 This is the **distance of closest approach**: the nearest that a particle of kinetic energy $K$ can come to a point charge. A particle with $b > 0$ keeps part of its energy as motion across the line, so it stays farther away.
 
 ::: example ex:rth-closest (How close does an alpha particle come?)
-Find the distance of closest approach of an alpha particle of $\qty{7.7}{MeV}$ to a nucleus of gold, $Z = 79$, and to a nucleus of aluminium, $Z = 13$.
+Find the distance of closest approach of an alpha particle of $\qty{7.7}{MeV}$ to a nucleus of gold, $Z = 79$. Then find it for a nucleus of aluminium, $Z = 13$.
 
 With $e^2/(4\pi\varepsilon_0) = \qty{1.440}{MeV.fm}$ and $z = 2$, @eq:rth-closest gives $d = 2 \times 79 \times \qty{1.440}{MeV.fm}/\qty{7.7}{MeV} = \qty{29.55}{fm}$ for gold. For aluminium it gives $\qty{4.86}{fm}$, six times closer, because the charge is six times smaller. Both distances are about $10^{-4}$ of the size of an atom, and the force at these distances is enormous. Section 6 shows that the aluminium nucleus is not much smaller than $\qty{4.86}{fm}$, so there the alpha particle almost touches it.
 :::
