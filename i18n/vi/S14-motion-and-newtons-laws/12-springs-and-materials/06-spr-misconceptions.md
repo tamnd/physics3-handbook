@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về lò xo và dây
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/06-spr-misconceptions.md
-source_hash: "b9a9da2e"
+source_hash: "fd0b4055"
 translator: agent
 reviewed_by: ""
 ---

@@ -44,7 +44,7 @@ The force on the spring of @fig:spr-loads against its extension. The dots mark o
 
 The straight line does not go on for ever. Past a point P, the line bends and the spring stretches more for each new newton than before. The largest force for which the extension is proportional to the force is the **limit of proportionality** [@ling2016, Section 12.4]. Hooke's law holds only below it. For the spring of the figure it is \qty{5.5}{N}, between the weights of five and six loads.
 
-A little past P lies a second point, E. Up to E, the spring goes back to its natural length when you take the load off. The largest force for which a body still returns to its natural length is the **elastic limit**. Past it the spring keeps a permanent stretch. Its elastic limit is \qty{6.0}{N}, so six loads still leave it as good as new. Seven loads take it past E, and when they come off, it stays about \qty{5.6}{cm} longer than before. A spring that has been pulled past its elastic limit is damaged, and its old spring constant no longer fits.
+A little past P lies a second point, E. Up to E, the spring goes back to its natural length when you take the load off. The largest force for which a body still returns to its natural length is the **elastic limit**. Past it the spring keeps a permanent stretch. The elastic limit of this spring is \qty{6.0}{N}, so six loads still leave it as good as new. Seven loads take it past E, and when they come off, it stays about \qty{5.6}{cm} longer than before. A spring that has been pulled past its elastic limit is damaged, and its old spring constant no longer fits.
 
 The moving version of @fig:spr-hooke-graph lets you add loads one at a time and watch the spring and the point on the graph move.
 

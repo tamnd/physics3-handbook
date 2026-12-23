@@ -7,10 +7,10 @@ reviewed_by: ""
 ---
 
 ::: figure fig:spr-opening {fig=s14-12-opening width=1}
-Hai vật bị kéo căng. (a) Buồng thang máy treo vào dây cáp thép vắt qua một bánh xe dưới thanh dầm. (b) Dây đàn ghi-ta được kéo căng giữa chốt lên dây và ngựa đàn. Đoạn thẳng dưới cây đàn cho thấy các lực tác dụng lên dây đàn. Hãy nhìn các lực lên buồng thang máy và lên dây đàn: mỗi lực là một lực kéo dọc theo một đường thẳng.
+Hai vật bị kéo căng. (a) Buồng thang máy treo vào dây cáp thép vắt qua một bánh xe dưới thanh dầm. (b) Dây đàn guitar được kéo căng giữa chốt lên dây và ngựa đàn. Đoạn thẳng dưới cây đàn cho thấy các lực tác dụng lên dây đàn. Hãy nhìn các lực lên buồng thang máy và lên dây đàn: mỗi lực là một lực kéo dọc theo một đường thẳng.
 :::
 
-Buồng thang máy chở đầy người treo trên vài sợi dây cáp thép. Mỗi khi có người bước vào, các dây cáp giãn ra một chút, ít tới mức mắt không thấy được. Dây đàn ghi-ta được kéo căng với khoảng \qty{70}{N}. Vặn chốt lên dây làm dây đàn giãn thêm một chút và cho nốt nhạc cao hơn, @fig:spr-opening. Dây thừng, dây cáp, dây đàn và lò xo đều kéo được vì chúng bị kéo giãn. Dây thép giãn ra bao nhiêu, và giữ được vật nặng tới đâu?
+Buồng thang máy chở đầy người treo trên vài sợi dây cáp thép. Mỗi khi có người bước vào, các dây cáp giãn ra một chút, ít tới mức mắt không thấy được. Dây đàn guitar được kéo căng với khoảng \qty{70}{N}. Vặn chốt lên dây làm dây đàn giãn thêm một chút và cho nốt nhạc cao hơn, @fig:spr-opening. Dây thừng, dây cáp, dây đàn và lò xo đều kéo được vì chúng bị kéo giãn. Dây thép giãn ra bao nhiêu, và giữ được vật nặng tới đâu?
 
 Chương này bắt đầu với lò xo, vật đơn giản nhất có thể giãn ra. Tới một giới hạn, độ giãn của lò xo tăng tỉ lệ thuận với vật treo. Một con số, độ cứng, cho biết lò xo cứng tới mức nào. Bạn tìm số này từ hai vật treo. Bạn cũng ghép hai lò xo, nối đuôi nhau và đặt cạnh nhau. Sau đó bạn gặp lực căng của dây: lực kéo mà sợi dây bị kéo căng truyền từ đầu này sang đầu kia. Cuối cùng, bạn thấy vì sao dây kim loại dày giãn ít hơn dây mảnh cùng vật liệu. Ba đại lượng mới giúp bạn: ứng suất, biến dạng tỉ đối và suất Young. Cuối chương là bài thực hành với dây kim loại hay dây câu cá chịu vật treo.
 

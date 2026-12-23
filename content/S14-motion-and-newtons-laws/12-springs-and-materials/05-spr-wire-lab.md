@@ -2,7 +2,7 @@
 title: "Lab: a wire under load"
 ---
 
-The table of @sec:spr-materials gives Young's modulus of nylon. In this lab you measure it yourself, with a fishing line, a doorframe and a few bags of water. By @eq:spr-stretch the extension of a line grows in proportion to the load: $\Delta L = (L/EA)\,F$. A graph of the extension against the load is then a straight line through the origin, and its slope is $L/(EA)$. The slope, the length and the area of the line give $E$.
+The table of @sec:spr-materials gives Young's modulus of nylon. In this lab you measure it yourself, with a fishing line, a high hook and a few bags of water. By @eq:spr-stretch the extension of a line grows in proportion to the load: $\Delta L = (L/EA)\,F$. A graph of the extension against the load is then a straight line through the origin, and its slope is $L/(EA)$. The slope, the length and the area of the line give $E$.
 
 A nylon fishing line works better than a copper wire for this. Copper is about 20 times as stiff as nylon. A copper wire of the same size gives extensions too small for a ruler to read well.
 
@@ -11,12 +11,12 @@ A nylon fishing line works better than a copper wire for this. Copper is about 2
 ::: lab lab:spr-wire-modulus (Young's modulus of a fishing line) {kind=home kit=kitchen}
 *Goal.* Measure the extension of a nylon fishing line under one to five bags of water. Test that the extension is proportional to the load, and find Young's modulus of the nylon from the slope of the graph.
 
-*Kit.* About \qty{2.5}{m} of nylon fishing line, with its diameter and its strength printed on the spool. A strong hook or screw eye in the top of a doorframe. A light bucket with a handle, five bags that seal, and water. A kitchen scale, a ruler, a fine marker, tape and a tape measure. Safety goggles, a cushion and, if you have one, a micrometer screw gauge.
+*Kit.* About \qty{3}{m} of nylon fishing line, with its diameter and its strength printed on the spool. A strong hook, beam or bar at least \qty{2.7}{m} above the floor. A hook under an open stair, a beam in a high room or the top bar of a swing frame will do. A light bucket with a handle, five bags that seal, and water. A kitchen scale, a ruler, a fine marker, tape and a tape measure. Safety goggles, a cushion and, if you have one, a micrometer screw gauge.
 
-*Set-up.* @fig:spr-lab-setup shows the set-up. Wind one end of the line three times around the hook, and tie it tight. Tie the bucket to the other end, so that it hangs about \qty{10}{cm} above a cushion on the floor. Make a small dot on the line about \qty{2}{m} below the hook. Tape the ruler upright to the doorframe, with its scale close beside the dot.
+*Set-up.* @fig:spr-lab-setup shows the set-up. Wind one end of the line three times around the hook, and tie it tight. Tie the bucket to the other end, so that it hangs about \qty{10}{cm} above a cushion on the floor. Make a small dot on the line about \qty{2}{m} below the hook, and about \qty{15}{cm} above the handle. Tape the ruler upright to a post, a wall or a stand, with its scale close beside the dot. In a lower room, use a shorter line. With \qty{1.00}{m} from the knot to the dot, every extension is half as large, and the readings are less sure.
 
 ::: figure fig:spr-lab-setup {fig=s14-12-lab-setup width=0.9}
-The set-up of the lab, seen from the side (not to scale). The line hangs from a hook in the top of a doorframe, and the bucket hangs low over a cushion. Read the dot on the line against the ruler beside it.
+The set-up of the lab, seen from the side (not to scale). The line hangs from a hook in a high beam, and the bucket hangs low over a cushion. Read the dot on the line against the ruler on the post beside it.
 :::
 
 *Steps.*
@@ -33,7 +33,7 @@ The set-up of the lab, seen from the side (not to scale). The line hangs from a 
 10. Plot the extension against the load, with error bars. Draw the best line through the origin, and the steepest and least steep lines.
 
 ::: safety
-Wear safety goggles for the whole lab. A line that snaps whips back fast, so keep your face to the side of the line, never in line with it. Hang the bucket low over the cushion, and keep your feet out from under it. Never load the line past the strength printed on the spool; this lab stays below a fifth of it. Lower each bag into the bucket, never drop it.
+Wear safety goggles for the whole lab. The hook must hold far more than the load, so an adult checks it before you start. To fix the hook or the line, climb on a chair only while an adult holds it. A line that snaps whips back fast, so keep your face to the side of the line, never in line with it. Hang the bucket low over the cushion, and keep your feet out from under it. Never load the line past the strength printed on the spool; this lab stays below a fifth of it. Lower each bag into the bucket, never drop it.
 :::
 :::
 

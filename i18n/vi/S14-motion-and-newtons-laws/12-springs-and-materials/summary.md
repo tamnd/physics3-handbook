@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/summary.md
-source_hash: "f1c0f703"
+source_hash: "a15eca58"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 - Hai lò xo. Khi mắc nối tiếp, mỗi lò xo nhẹ chịu cả tải, các độ giãn cộng lại, và $1/k = 1/k_1 + 1/k_2$ (@sec:spr-two-springs). Khi mắc song song, với vật treo ở giữa một thanh nằm ngang, các lò xo chia nhau tải và $k = k_1 + k_2$. Hai lò xo \qty{200}{N/m} dưới lực \qty{10}{N} giãn \qty{0.100}{m} khi mắc nối tiếp và \qty{0.025}{m} khi mắc song song. Ô tô tựa trên bốn lò xo mắc song song. Với lò xo \qty{30000}{N/m}, bốn người có tổng khối lượng \qty{300}{kg} làm xe lún xuống \qty{2.5}{cm}.
 - Dây và lực căng. Dây bị kéo căng kéo vật ở mỗi đầu bằng lực căng $F_T$, dọc theo dây và hướng ra xa vật (@sec:spr-tension). Dây có thể kéo nhưng không thể đẩy. Dây nhẹ có lực căng như nhau ở mọi điểm, ngay cả khi nó đang tăng tốc. Vì vậy, khi kéo co đứng yên với \qty{200}{N} ở mỗi đầu, lực kế ở mọi chỗ trên dây đều chỉ \qty{200}{N}. Ròng rọc nhẹ và trơn đổi hướng của lực kéo nhưng không đổi lực căng. Xô \qty{5.0}{kg} đứng yên cần lực kéo \qty{49}{N}, và giá đỡ của ròng rọc kéo lên với lực \qty{98}{N}. Khi dây làm vật tăng tốc, định luật 2 Newton cho lực căng. Thùng \qty{5.0}{kg} trên sàn nhẵn, với gia tốc \qty{2.0}{m/s^2}, cần \qty{10}{N}. Đèn treo trên hai dây nghiêng như nhau cần lực căng $F_T = F_g L/(2h)$ ở mỗi dây. Đèn \qty{12}{N} cần \qty{10}{N}, và dây càng thoải thì lực căng càng lớn.
 - Ứng suất, biến dạng tỉ đối và suất Young. Dây dài gấp đôi thì giãn gấp đôi, còn dây có diện tích gấp đôi thì giãn bằng một nửa (@sec:spr-materials). Ứng suất $\sigma = F/A$, tính bằng pascal, và biến dạng tỉ đối $\varepsilon = \Delta L/L$, không có đơn vị, loại bỏ kích thước của dây. Dưới giới hạn tỉ lệ, tỉ số của chúng là suất Young $E = \sigma/\varepsilon$, một hằng số của vật liệu. Với dây có tiết diện đều, $\Delta L = FL/(EA)$. Thép có khoảng \qty{200}{GPa}, đồng \qty{110}{GPa} và ni lông \qty{5}{GPa}. Dây thép dài \qty{2.0}{m}, đường kính \qty{0.50}{mm}, giãn \qty{2.5}{mm} dưới lực \qty{50}{N}. Qua giới hạn đàn hồi, dây đồng bị giãn vĩnh viễn, và ở ứng suất làm đứt thì nó đứt.
-- Bài thực hành. Một dây câu cá bằng ni lông dài \qty{2.00}{m}, đường kính \qty{0.60}{mm}, treo vào khung cửa (@sec:spr-wire-lab). Các túi nước cho vào một cái xô treo trên dây làm tải. Với số đọc mô phỏng, độ giãn tỉ lệ thuận với tải, với độ dốc \qty{1.781}{mm/N}. Điều này cho $E = \qty{4.0}{GPa} \pm \qty{0.2}{GPa}$, và phần lớn độ bất định đến từ đường kính. Nút buộc bị tuột, sự rão của ni lông và đường kính sai là các sai số hệ thống.
+- Bài thực hành. Một dây câu cá bằng ni lông dài \qty{2.00}{m}, đường kính \qty{0.60}{mm}, treo vào một cái móc cao (@sec:spr-wire-lab). Các túi nước cho vào một cái xô treo trên dây làm tải. Với số đọc mô phỏng, độ giãn tỉ lệ thuận với tải, với độ dốc \qty{1.781}{mm/N}. Điều này cho $E = \qty{4.0}{GPa} \pm \qty{0.2}{GPa}$, và phần lớn độ bất định đến từ đường kính. Nút buộc bị tuột, sự rão của ni lông và đường kính sai là các sai số hệ thống.
 - Các quan niệm sai. Lò xo không có độ giãn cố định: độ giãn tăng theo tải (@sec:spr-misconceptions). Lực căng trong dây nhẹ không lớn hơn ở gần đầu kéo. Dây dày giãn ít hơn là do kích thước, không phải do vật liệu. Dây thép mảnh và dây thép dày đều có $E = \qty{200}{GPa}$. Ròng rọc cố định không làm lực kéo lên vật tăng gấp đôi; chỉ giá đỡ của nó chịu lực gấp đôi lực căng.
 
 ## Kí hiệu

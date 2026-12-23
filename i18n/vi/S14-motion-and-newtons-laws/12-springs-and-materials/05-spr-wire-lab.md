@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: một sợi dây chịu tải"
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/05-spr-wire-lab.md
-source_hash: "3e9c7ef2"
+source_hash: "995e8be2"
 translator: agent
 reviewed_by: ""
 ---
 
-Bảng ở @sec:spr-materials cho suất Young của ni lông. Trong bài thực hành này, bạn tự đo nó bằng một sợi dây câu cá, một khung cửa và vài túi nước. Theo @eq:spr-stretch, độ giãn của dây tăng tỉ lệ thuận với tải: $\Delta L = (L/EA)\,F$. Khi đó đồ thị độ giãn theo tải là đường thẳng đi qua gốc tọa độ, có độ dốc $L/(EA)$. Độ dốc, chiều dài và diện tích tiết diện của dây cho ta $E$.
+Bảng ở @sec:spr-materials cho suất Young của ni lông. Trong bài thực hành này, bạn tự đo nó bằng một sợi dây câu cá, một cái móc treo cao và vài túi nước. Theo @eq:spr-stretch, độ giãn của dây tăng tỉ lệ thuận với tải: $\Delta L = (L/EA)\,F$. Khi đó đồ thị độ giãn theo tải là đường thẳng đi qua gốc tọa độ, có độ dốc $L/(EA)$. Độ dốc, chiều dài và diện tích tiết diện của dây cho ta $E$.
 
 Với bài này, dây câu cá bằng ni lông tốt hơn dây đồng. Đồng cứng gấp khoảng 20 lần ni lông. Dây đồng cùng kích thước cho độ giãn quá nhỏ, khó đọc chính xác bằng thước.
 
@@ -15,12 +15,12 @@ Với bài này, dây câu cá bằng ni lông tốt hơn dây đồng. Đồng 
 ::: lab lab:spr-wire-modulus (Suất Young của dây câu cá) {kind=home kit=kitchen}
 *Mục tiêu.* Đo độ giãn của dây câu cá bằng ni lông dưới tải từ một tới năm túi nước. Kiểm tra rằng độ giãn tỉ lệ thuận với tải, và tìm suất Young của ni lông từ độ dốc của đồ thị.
 
-*Dụng cụ.* Khoảng \qty{2.5}{m} dây câu cá bằng ni lông, có in đường kính và sức chịu tải trên ống cuộn. Một móc chắc hoặc vít khoen ở đỉnh khung cửa. Một cái xô nhẹ có quai, năm túi có khóa kéo, và nước. Cân nhà bếp, thước, bút dạ đầu nhỏ, băng dính và thước dây. Kính bảo hộ, một tấm đệm và, nếu có, một thước panme.
+*Dụng cụ.* Khoảng \qty{3}{m} dây câu cá bằng ni lông, có in đường kính và sức chịu tải trên ống cuộn. Một móc, xà hoặc thanh ngang chắc chắn, cao ít nhất \qty{2.7}{m} so với sàn. Có thể dùng móc dưới gầm cầu thang hở, xà nhà trong phòng cao hoặc thanh trên cùng của khung xích đu. Một cái xô nhẹ có quai, năm túi có khóa kéo, và nước. Cân nhà bếp, thước, bút dạ đầu nhỏ, băng dính và thước dây. Kính bảo hộ, một tấm đệm và, nếu có, một thước panme.
 
-*Lắp đặt.* @fig:spr-lab-setup vẽ cách lắp đặt. Quấn một đầu dây ba vòng quanh móc, rồi buộc chặt. Buộc xô vào đầu kia, sao cho xô treo cao hơn tấm đệm trên sàn khoảng \qty{10}{cm}. Đánh một chấm nhỏ trên dây, thấp hơn móc khoảng \qty{2}{m}. Dán thước thẳng đứng lên khung cửa, vạch chia nằm sát bên cạnh chấm.
+*Lắp đặt.* @fig:spr-lab-setup vẽ cách lắp đặt. Quấn một đầu dây ba vòng quanh móc, rồi buộc chặt. Buộc xô vào đầu kia, sao cho xô treo cao hơn tấm đệm trên sàn khoảng \qty{10}{cm}. Đánh một chấm nhỏ trên dây, thấp hơn móc khoảng \qty{2}{m} và cao hơn quai xô khoảng \qty{15}{cm}. Dán thước thẳng đứng lên cột, tường hoặc giá đỡ, vạch chia nằm sát bên cạnh chấm. Trong phòng thấp hơn, hãy dùng dây ngắn hơn. Với \qty{1.00}{m} từ nút buộc tới chấm, mọi độ giãn chỉ còn một nửa, và số đọc kém chắc chắn hơn.
 
 ::: figure fig:spr-lab-setup {fig=s14-12-lab-setup width=0.9}
-Cách lắp đặt bài thực hành, nhìn từ bên cạnh (không theo tỉ lệ). Dây treo vào một cái móc ở đỉnh khung cửa, và xô treo thấp ngay trên tấm đệm. Đọc vị trí chấm trên dây theo thước bên cạnh.
+Cách lắp đặt bài thực hành, nhìn từ bên cạnh (không theo tỉ lệ). Dây treo vào một cái móc ở thanh xà cao, và xô treo thấp ngay trên tấm đệm. Đọc vị trí chấm trên dây theo thước trên cột bên cạnh.
 :::
 
 *Các bước.*
@@ -37,7 +37,7 @@ Cách lắp đặt bài thực hành, nhìn từ bên cạnh (không theo tỉ l
 10. Vẽ độ giãn theo tải, với thanh sai số. Kẻ đường thẳng tốt nhất đi qua gốc tọa độ, cùng đường dốc nhất và đường ít dốc nhất.
 
 ::: safety
-Đeo kính bảo hộ suốt bài thực hành. Dây bị đứt sẽ quật ngược lại rất nhanh. Vì vậy hãy giữ mặt ở bên cạnh dây, không bao giờ thẳng hàng với dây. Treo xô thấp, ngay trên tấm đệm, và không để chân ở dưới xô. Không bao giờ cho dây chịu tải quá sức chịu tải in trên ống cuộn. Bài thực hành này chỉ dùng dưới một phần năm mức đó. Hạ từng túi vào xô, không bao giờ thả rơi túi.
+Đeo kính bảo hộ suốt bài thực hành. Móc phải chịu được tải lớn hơn nhiều so với tải thí nghiệm, nên một người lớn kiểm tra móc trước khi bắt đầu. Chỉ trèo lên ghế để sửa móc hay dây khi có người lớn giữ ghế. Dây bị đứt sẽ quật ngược lại rất nhanh. Vì vậy hãy giữ mặt ở bên cạnh dây, không bao giờ thẳng hàng với dây. Treo xô thấp, ngay trên tấm đệm, và không để chân ở dưới xô. Không bao giờ cho dây chịu tải quá sức chịu tải in trên ống cuộn. Bài thực hành này chỉ dùng dưới một phần năm mức đó. Hạ từng túi vào xô, không bao giờ thả rơi túi.
 :::
 :::
 

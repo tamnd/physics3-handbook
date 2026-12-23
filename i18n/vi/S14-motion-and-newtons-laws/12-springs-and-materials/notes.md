@@ -35,4 +35,4 @@ Cơ thể cũng dùng những ý tưởng này. Gân nối cơ với xương và
 
 ## Tiếp theo
 
-Chương 13 nối các vật bằng dây vắt qua ròng rọc. Nó dùng lực căng của chương này để tìm xem các vật chuyển động nhanh tới đâu. Tập S15 cho thấy lò xo bị kéo giãn tích trữ năng lượng, và tìm xem nhiều bao nhiêu. Tập M1 bàn lại về lò xo và lực căng ở Chương 4. Ở đó lực của lò xo là một vectơ hướng về phía chiều dài tự nhiên. Tập M2 treo một vật vào lò xo rồi thả ra. Vật dao động lên xuống với chu kì phụ thuộc vào khối lượng và độ cứng.
+Chương 13 nối các vật bằng dây vắt qua ròng rọc. Nó dùng lực căng của chương này để tìm xem các vật chuyển động nhanh tới đâu. Tập S15 cho thấy lò xo bị kéo giãn tích trữ năng lượng, và tính năng lượng ấy. Tập M1 bàn lại về lò xo và lực căng ở Chương 4. Ở đó lực của lò xo là một vectơ hướng về phía chiều dài tự nhiên. Tập M2 treo một vật vào lò xo rồi thả ra. Vật dao động lên xuống với chu kì phụ thuộc vào khối lượng và độ cứng.

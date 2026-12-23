@@ -1,5 +1,5 @@
 """S14, Chapter 12, fig:spr-lab-setup (lab:spr-wire-modulus). A side view of the set-up, not to scale: a hook in
-the top of a doorframe (hatched), close to one side post; the fishing line hangs from it to the handle of a bucket
+a high beam (hatched), close to a post; the fishing line hangs from it to the handle of a bucket
 with bags of water; a dot on the line about 2 m below the hook; a ruler taped upright to the side post beside the
 dot; the bucket hangs low over a cushion on the floor. A double arrow marks the length L from the hook to the dot.
 """
@@ -7,16 +7,16 @@ dot; the bucket hangs low over a cushion on the floor. A double arrow marks the 
 from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
-YT = 3.0                 # the top of the doorframe
-XP = -0.75               # the side post
+YT = 3.0                 # the beam
+XP = -0.75               # the post
 YD = 1.25                # the dot
 YH = 2.88                # the knot under the hook
 YB = 0.85                # the line ends at the handle of the bucket
 RT, RB, BT, BB = 0.30, 0.22, 0.72, 0.30      # the bucket: half widths and heights of its rim and bottom
 XR = 0.45                # the leaders end here
 
-ALT = ("A side view of the set-up, not to scale. At the top is a hatched beam, the top of a doorframe, with a "
-       "side post down the left, marked doorframe. A small hook under the beam, marked hook, holds a thin line, "
+ALT = ("A side view of the set-up, not to scale. At the top is a hatched beam, marked beam, with a "
+       "post down the left, marked post. A small hook under the beam, marked hook, holds a thin line, "
        "marked fishing line, that hangs straight down to the handle of a bucket. A dot on the line, marked dot, "
        "lies beside a ruler taped upright to the post, marked ruler. A double arrow from the hook to the dot is "
        "marked L. The bucket holds three bags and is marked bucket with bags of water. It hangs a little above a "
@@ -28,7 +28,8 @@ def lab_setup(c):
     ph.ceiling(c, XP, 0.6, YT)
     ph.ground(c, XP - 0.15, 0.95)
     c.path([(XP, 0.0), (XP, YT)], color="ink", width=style.VECTOR)
-    c.text((XP, 2.4), "doorframe", pos="left", gap=3)
+    c.text((XP, 2.4), "post", pos="left", gap=3)
+    c.text((XP, YT), "beam", pos="left", gap=3)
     # the hook and the line
     c.path([(0.0, YT), (0.0, YT - 0.05)], color="ink", width=style.CTRL)
     c.circle((0.0, YT - 0.085), 0.035, color="ink", width=style.CTRL)
