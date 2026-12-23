@@ -13,7 +13,7 @@ SHUTTLECOCK (02, the body of the whole section, fig:drg-fall-fbd, fig:drg-steps,
 moving figures drg-fall and drg-steps): m = 5.0 g, b = 1.0e-3 kg/m, so v_t = sqrt(m g / b) = 7.00 m/s. The table of
 the step-by-step computation has a time step of 0.1 s; in each step the acceleration is taken as constant. The rows carry
 full precision; the table prints v to 0.01 m/s, the forces to 0.01 mN and a to 0.01 m/s^2. At 0.6 s the steps of
-0.1 s give 4.98 m/s, steps of 0.05 s give 4.89 m/s, and very small steps 4.80 m/s. At midway (fig:drg-fall-fbd) the
+0.1 s give 4.98 m/s, steps of 0.05 s give 4.89 m/s, and steps of 0.001 s give 4.81 m/s. At midway (fig:drg-fall-fbd) the
 drag is half the weight, at v = v_t / sqrt(2) = 4.95 m/s.
 
 SKYDIVER (ex:drg-skydiver, fig:drg-parachute, fig:drg-parachute-fbd, moving figure drg-parachute): m = 80 kg (with the
@@ -99,7 +99,7 @@ def speed_at(m, b, dt, t):
 
 
 ROWS = step_rows()
-FINE_DT = 0.001          # s, the step of the "very small steps"
+FINE_DT = 0.001          # s, the step of the fine curve
 T_CMP = 0.6              # s, the time where the text compares the steps
 V_CMP = {dt: speed_at(SH_M, SH_B, dt, T_CMP) for dt in (0.1, 0.05, FINE_DT)}
 assert abs(V_CMP[0.1] - ROWS[-1]["v1"]) < 1e-9
@@ -132,6 +132,9 @@ PARA_PEAK = float(_drag.max() / (SKY_M * G))                  # the largest drag
 PARA_TPEAK = float(PARA_T[_drag.argmax()] - PARA_T0)
 PARA_V_OPEN = float(np.interp(PARA_T0, PARA_T, PARA_V))       # the speed when the parachute starts to open
 T99 = float(PARA_T[np.argmax(PARA_V >= 0.99 * SKY_VT)])        # 99 percent of v_t before the opening
+PARA_VPEAK = float(PARA_V[_drag.argmax()])                   # the speed at the largest drag
+PARA_BPEAK = para_b(PARA_T0 + PARA_TPEAK)                     # b at the largest drag
+PARA_H = PARA_VT ** 2 / (2 * G)                               # m, the jump that lands at PARA_VT
 
 # ------------------------------------------------------------------------------------------------ 03: raindrops
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -304,6 +307,8 @@ if __name__ == "__main__":
     print(f"parachute: b {PARA_B}, v_t {PARA_VT:.4f} m/s; peak drag {PARA_PEAK:.2f} weights at {PARA_TPEAK:.3f} s; "
           f"v end {PARA_V[-1]:.4f}; v at t0+fill {np.interp(PARA_T0 + PARA_FILL, PARA_T, PARA_V):.3f}; "
           f"v at t0+6 {np.interp(PARA_T0 + 6, PARA_T, PARA_V):.3f}")
+    print(f"at the peak: v {PARA_VPEAK:.3f} m/s, b {PARA_BPEAK:.3f} kg/m; landing like a jump from {PARA_H:.3f} m; "
+          f"99 % after {T99:.2f} s")
     print(f"drop 2.0 mm: m {DROP_M * 1e6:.4f} mg, A {DROP_A * 1e6:.4f} mm^2, b {DROP_B:.4e} kg/m, v_t {DROP_VT:.4f} "
           f"m/s; GK {DROP_GK} ({DROP_DIFF * 100:+.2f} %)")
     for d in (0.5, 1.0, 2.0, 3.0, 4.0, 5.0, 5.8):
