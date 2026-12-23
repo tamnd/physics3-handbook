@@ -22,7 +22,7 @@ X = np.linspace(-1.6, 1.6, 161)
 
 ALT = ("(a) A parabola opening upwards with three dots on it, at the grid points i minus 1, i and i plus 1, a "
        "spacing h apart. A dashed chord joins the outer two dots and passes above the middle one; a bar marks the "
-       "gap, one half h squared times the second derivative. The weights 1, minus 2 and 1 stand below the points. "
+       "gap, one half h squared times the second derivative. The weights 1, minus 2 and 1 stand next to the points. "
        "(b) A square grid of lines. A highlighted point P in the middle carries the weight minus 4, and its four "
        "neighbours E, W, N and S, one spacing h away, carry the weight 1.")
 
@@ -39,8 +39,8 @@ def stencil(a, b):
         f.point(x, float(u(x)), r=2.0)
         a.path([f(x, 0), f(x, float(u(x)))], color="muted", width=style.CONSTR, dash="dotted")
         a.label(f(x, 0), n, pos="below", size="small", gap=3)
-        a.label(f(x, float(u(x))), w, pos="above left" if x < 0 else ("below" if x == 0 else "above right"),
-                size="small", gap=3)
+        a.label(f(x, float(u(x))), w, pos="left" if x < 0 else ("below" if x == 0 else "right"),
+                size="small", gap=4)
     a.caption = "the second difference"
 
     g = ph.Frame(b, (-2, 2), (-2, 2), box=(0, 0, 1.5, 1.5))

@@ -33,7 +33,7 @@ Take a square plate with three edges at \qty{20}{°C} and the fourth at \qty{60}
 After the first few sweeps, the error falls by the same factor in each sweep. For $n$ intervals on a side the factor is $\cos(\pi/n)$, $0.92388$ for 8 and $0.98079$ for 16. With 8 intervals the centre is within \qty{0.1}{K} of the answer after 64 sweeps, and with 16 intervals after 262. For large $n$ the factor is about $1 - \pi^2/(2n^2)$, so half the spacing needs four times as many sweeps, each on four times as many points. Better methods exist, but the plain sweep shows the idea.
 
 ::: figure fig:pde-relax {fig=f4-06-relax width=1}
-Jacobi sweeps on a square plate with one edge at \qty{60}{°C} and three at \qty{20}{°C}. (a) The temperatures in \unit{°C} on a grid of 8 intervals after 100 sweeps, rounded, with the hot edge at the top. Each inner value is the mean of its four neighbours, and the centre (accent) is at \qty{30}{°C}. (b) The centre against the number of sweeps, for 8 intervals (accent) and 16 intervals (dashed). Both rise to \qty{30}{°C}, but the finer grid takes about four times as many sweeps.
+Jacobi sweeps on a square plate with one edge at \qty{60}{°C} and three at \qty{20}{°C}. (a) The temperatures in \unit{°C} on a grid of 8 intervals after 100 sweeps, rounded, with the hot edge at the top. Each inner value is close to the mean of its four neighbours, and the centre (accent) is at \qty{30}{°C}. (b) The centre against the number of sweeps, for 8 intervals (accent) and 16 intervals (dashed). Both rise to \qty{30}{°C}, but the finer grid takes about four times as many sweeps.
 :::
 
 ## A step in time

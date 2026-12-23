@@ -47,7 +47,7 @@ Each uncertainty $u(\sigma)$ joins the scatter of the fit in one photo with the 
 $$ D = \frac{\qty{2.860e-6}{m^2}}{2\times\qty{3600}{s}} = \qty{3.972e-10}{m^2/s} , \quad u(D) = \qty{0.063e-10}{m^2/s} . $$
 
 ::: figure fig:pde-lab-photos {fig=f4-06-lab-photos width=1}
-The simulated photos read along the vertical through the centre. (a) The absorbance $A$ against the height $z$ at \qty{3}{h}, \qty{24}{h} (accent) and \qty{72}{h}, with the fitted Gaussians. The peak falls as $1/\sigma^2$, since the dye spreads in three directions. (b) $\ln A$ against $z^2$ at \qty{24}{h}, for the points with $0.05 < A < 1$. They lie on a straight line of slope $-1/(2\sigma^2)$, which gives $\sigma = \qty{8.19}{mm}$.
+The simulated photos read along the vertical through the centre. (a) The absorbance $A$ against the height $z$ at \qty{12}{h}, \qty{24}{h} (accent) and \qty{72}{h}, with the fitted Gaussians. The peak falls as $1/\sigma^2$, since the dye spreads in three directions. (b) $\ln A$ against $z^2$ at \qty{24}{h}, for the points with $0.05 < A < 1$. They lie on a straight line of slope $-1/(2\sigma^2)$, which gives $\sigma = \qty{8.19}{mm}$.
 :::
 
 ::: figure fig:pde-lab-fit {fig=f4-06-lab-fit width=1}

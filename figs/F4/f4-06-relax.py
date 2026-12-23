@@ -26,7 +26,7 @@ C8F = np.concatenate([[20.0], C8])
 C16F = np.concatenate([[20.0], C16])
 
 ALT = ("(a) A square grid of 7 by 7 numbers, the temperatures inside a plate whose top edge is at 60 degrees and "
-       "whose other three edges are at 20. The numbers fall from about 45 near the middle of the top edge to about 21 "
+       "whose other three edges are at 20. The numbers fall from about 50 near the middle of the top edge to about 21 "
        "near the bottom corners; the centre, highlighted, reads 30. (b) The centre temperature against the number of "
        "sweeps from 0 to 400. A highlighted curve for 8 intervals rises from 20 to 30 degrees within about 60 "
        "sweeps; a dashed curve for 16 intervals rises more slowly and reaches 30 after about 250.")
@@ -47,11 +47,11 @@ def relax(a, b):
             a.label((j, i), str(v), pos="center", size="small", color="accent" if i == j == 4 else "ink")
     a.caption = "after 100 sweeps"
 
-    g = ph.Frame(b, (0, 400), (20, 31), box=(0, 0, 2.2, 1.6))
+    g = ph.Frame(b, (0, 400), (20, 32), box=(0, 0, 2.2, 1.6))
     g.axes("n", "T_\\mathrm{c}", "", "°C", xticks=[0, 100, 200, 300, 400], yticks=[20, 25, 30], grid=False)
     b.path([g(0, 30), g(400, 30)], color="muted", width=style.CTRL, dash="dotted")
     g.curve((N, C16F), color="ink", width=style.VECTOR, dash="dashed")
     g.curve((N, C8F), color="accent", width=style.CURVE)
-    b.text(g(70, 29.4), "8 intervals", pos="below right", size="small", gap=3, color="accent")
+    b.text(g(40, 30.0), "8 intervals", pos="above right", size="small", gap=3, color="accent")
     b.text(g(160, 25.0), "16 intervals", pos="right", size="small", gap=4)
     b.caption = "the centre"

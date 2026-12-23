@@ -39,8 +39,7 @@ def ground_wave(a, b):
     f.curve((T, ground(0.0, T)), color="ink", width=style.CTRL, dash="dashed")
     f.curve((T, ground(Z0, T)), color="accent", width=style.CURVE)
     a.label(f(DAY_G, TBAR + A0_G), "z = 0", pos="above", size="small", gap=3)
-    a.label(f(DAY_G + LAG, TBAR + A0_G * FAC), "z = 3.0\\,\\mathrm{m}", pos="above right", size="small", gap=3,
-            color="accent")
+    a.label(f(270, 21.5), "z = 3.0\\,\\mathrm{m}", pos="right", size="small", gap=2, color="accent")
     a.caption = "a year at two depths"
 
     g = ph.Frame(b, (0, 15), (0, 26), box=(0, 0, 1.9, 1.5))

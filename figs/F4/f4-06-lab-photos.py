@@ -28,10 +28,10 @@ def fitted(r, z):
 
 X2 = R24[3][R24[4]] ** 2
 Y = np.log(R24[2][R24[4]])
-XL = np.array([0.0, 450.0])
+XL = np.array([0.0, 355.0])
 
 ALT = ("(a) The absorbance against the height from minus 30 to 30 millimetres, at three times. At 12 hours the dots "
-       "form a narrow bell about 1.2 high; at 24 hours (highlighted) a bell about 0.6 high; at 72 hours a low wide "
+       "form a narrow bell about 1.1 high; at 24 hours (highlighted) a bell about 0.6 high; at 72 hours a low wide "
        "bell about 0.2 high. A fitted curve runs through each set of dots. (b) The logarithm of the absorbance "
        "against the square of the height at 24 hours: the dots fall on a straight line from about minus 0.5 to "
        "about minus 3.")

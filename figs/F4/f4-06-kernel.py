@@ -2,7 +2,7 @@
 
 A food dye in gelatine, D = 4.0e-10 m^2/s, at 1 h, 1 day and 3 days. (a) The kernel G(x, t) = exp(-x^2/(4Dt)) /
 sqrt(4 pi D t) in 1/mm on -30 mm <= x <= 30 mm, with the widths sqrt(2Dt) = 1.6971, 8.3138 and 14.400 mm and the
-peaks 0.23507, 0.047985 and 0.027705 per mm (asserted); the area 1 (asserted on -80 to 80 mm). (b) The band
+peaks 0.23508, 0.047985 and 0.027704 per mm (asserted); the area 1 (asserted on -80 to 80 mm). (b) The band
 u0 for |x| < a = 2 mm (dashed) and u/u0 = (erf((a - x)/(2 sqrt(Dt))) + erf((a + x)/(2 sqrt(Dt))))/2 at the same
 times; the centre 0.76141, 0.19011 and 0.11046 (asserted), and the same profile from a sum of 400 kernels (asserted).
 """
@@ -34,7 +34,7 @@ def band(x, t, a=2.0):
 SIG = [math.sqrt(2 * D_DYE * t) * 1e3 for t in T3]
 assert [round(s, 4) for s in SIG] == [1.6971, 8.3138, 14.4]
 PEAK = [float(kernel(0.0, t)) for t in T3]
-assert [round(PEAK[0], 5), round(PEAK[1], 6), round(PEAK[2], 6)] == [0.23507, 0.047985, 0.027705]
+assert [round(PEAK[0], 5), round(PEAK[1], 6), round(PEAK[2], 6)] == [0.23508, 0.047985, 0.027704]
 assert all(abs(np.trapezoid(kernel(XW, t), XW) - 1) < 1e-6 for t in T3)
 CEN = [float(band(0.0, t)) for t in T3]
 assert [round(c, 5) for c in CEN] == [0.76141, 0.19011, 0.11046]
@@ -57,8 +57,8 @@ def kernel_fig(a, b):
         f.curve((X, kernel(X, t)), color="accent" if k == 1 else "ink",
                 width=style.CURVE if k == 1 else style.VECTOR)
     a.text(f(2.0, 0.2), "1 hour", pos="right", size="small", gap=3)
-    a.text(f(9.0, float(kernel(9.0, T3[1]))), "1 day", pos="above right", size="small", gap=3, color="accent")
-    a.text(f(19.0, float(kernel(19.0, T3[2]))), "3 days", pos="above right", size="small", gap=3)
+    a.text(f(-9.0, 0.06), "1 day", pos="left", size="small", gap=2, color="accent")
+    a.text(f(19.0, 0.035), "3 days", pos="right", size="small", gap=2)
     a.caption = "the kernel"
 
     g = ph.Frame(b, (-30, 30), (0, 1.1), box=(0, 0, 2.2, 1.5))
@@ -68,7 +68,7 @@ def kernel_fig(a, b):
     for k, t in enumerate(T3):
         g.curve((X, band(X, t)), color="accent" if k == 1 else "ink",
                 width=style.CURVE if k == 1 else style.VECTOR)
-    b.text(g(3.0, float(band(3.0, T3[0]))), "1 hour", pos="right", size="small", gap=4)
-    b.text(g(9.0, float(band(9.0, T3[1]))), "1 day", pos="above right", size="small", gap=3, color="accent")
-    b.text(g(20.0, float(band(20.0, T3[2]))), "3 days", pos="above right", size="small", gap=3)
+    b.text(g(3.0, 0.62), "1 hour", pos="right", size="small", gap=3)
+    b.text(g(-9.0, 0.3), "1 day", pos="left", size="small", gap=2, color="accent")
+    b.text(g(19.0, 0.15), "3 days", pos="right", size="small", gap=2)
     b.caption = "a band as a sum of kernels"

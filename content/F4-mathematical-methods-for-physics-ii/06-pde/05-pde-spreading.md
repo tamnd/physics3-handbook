@@ -49,7 +49,7 @@ The U.S. Climate Reference Network records the soil temperature each hour at fiv
 @eq:pde-thermal-wave makes two predictions. The logarithm of the swing falls in a straight line, $\ln A = \ln A_0 - z/d$, and the peak day rises in a straight line, by $P/(2\pi d)$ for each metre. Both lines must give the same $d$. A fit of the first gives $d = \qty{4.1778}{m}$, and the slope of the second, \qty{13.629}{d/m}, gives $d = \qty{4.2653}{m}$ (@fig:pde-ground-fit). The two agree to \qty{2}{\%}. With $D = \omega d^2/2$ the soil has $D = \qty{1.74e-6}{m^2/s}$ from the swing and \qty{1.81e-6}{m^2/s} from the lag.
 
 ::: figure fig:pde-ground {fig=f4-06-ground width=1}
-A year of soil temperature at Lincoln 11 SW, Nebraska, in 2024, from the U.S. Climate Reference Network (data set uscrn-soil). Daily means at \qty{5}{cm} (accent), \qty{10}{cm}, \qty{20}{cm}, \qty{50}{cm} and \qty{100}{cm}. The weather ripples fade with depth, the swing shrinks from \qty{11.6}{K} to \qty{9.0}{K}, and the peak comes \qty{15}{d} later at \qty{1}{m}.
+A year of soil temperature at Lincoln 11 SW, Nebraska, in 2024, from the U.S. Climate Reference Network (data set uscrn-soil). Daily means at \qty{5}{cm}, \qty{10}{cm}, \qty{20}{cm}, \qty{50}{cm} and \qty{100}{cm}, each with its own line, named at the right. The weather ripples fade with depth, the swing shrinks from \qty{11.6}{K} to \qty{9.0}{K}, and the peak comes \qty{15}{d} later at \qty{1}{m}.
 :::
 
 ::: figure fig:pde-ground-fit {fig=f4-06-ground-fit width=1}

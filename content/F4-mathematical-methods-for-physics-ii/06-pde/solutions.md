@@ -38,6 +38,24 @@ title: Solutions
 4. $k/h = \qty{0.72}{W/(m.K)}/\qty{8}{W/(m^2 K)} = \qty{0.090}{m} = \qty{9.0}{cm}$.
 :::
 
+::: answer chk:pde-spreading
+1. The width grows as $\sqrt{t}$, so four times the time gives twice the width, \qty{3.3941}{mm}. The area stays, so the peak falls to half.
+2. $d = \sqrt{2D/\omega} = \sqrt{2\times\qty{5e-7}{m^2/s}/\qty{1.99102e-7}{s^{-1}}} = \qty{2.2411}{m}$.
+3. $e^{-z/d} = 1/3$ gives $z = d\ln 3 = \qty{3.2958}{m}$. The lag is $\ln 3 = 1.0986$ radians, that is \qty{63.864}{d}.
+:::
+
+::: answer chk:pde-grids
+1. $(1.1^3 - 2 + 0.9^3)/0.01 = (1.331 - 2 + 0.729)/0.01 = 6$, exactly $u''(1)$. The error term has $u'''' = 0$.
+2. The mean of the four neighbours, $(20 + 20 + 20 + 60)/4 = \qty{30}{°C}$.
+3. $h^2/(2D) = (\qty{1e-3}{m})^2/(2\times\qty{1.16e-4}{m^2/s}) = \qty{4.3103e-3}{s}$, about \qty{4.3}{ms}.
+:::
+
+::: answer chk:pde-dye-lab
+1. A Gaussian has $\ln A = \ln A_\mathrm{p} - z^2/(2\sigma^2)$, a straight line in $z^2$ with the slope $-1/(2\sigma^2)$.
+2. The true time is two hours short, so $\sigma^2$ lies $2D\times\qty{2}{h} = \qty{2.860}{mm^2/h}\times\qty{2}{h} = \qty{5.72}{mm^2}$ below the line, about \qty{4}{\%} of the \qty{138}{mm^2} there.
+3. Seen across the glass, the round wall acts as a lens and stretches the image sideways. Along the vertical through the centre the wall is straight, so the ruler and the cloud are at the same scale.
+:::
+
 ## Exercises
 
 ::: answer exr:pde-predict-check
@@ -248,4 +266,141 @@ Backwards in time the mode $\sin(n\pi x/L)$ grows by $e^{n^2\pi^2 s}$. Set $0.00
 (b) $t = sL^2/D = 0.0070697 \times (\qty{0.02}{m})^2/(\qty{5e-10}{m^2/s}) = \qty{5655.8}{s} = \qty{1.5710}{h}$.
 
 (c) An hour back, at $s = 0.0045$, the ripple is already \qty{8.1}{\%} of the hump, 81 times its share now. Any noise of \qty{0.1}{\%} at $n = 10$ would do the same, and finer ripples grow faster still. The data of now cannot fix the profile of two hours ago, which is what an ill-posed problem means.
+:::
+
+::: answer exr:pde-daily-wave
+(a) $d = \qty{0.24092}{m}$ from the swing and \qty{0.23873}{m} from the lag, so $D = \qty{2.110e-6}{m^2/s}$ and \qty{2.072e-6}{m^2/s}. (b) $d = \qty{0.05440}{m}$ and \qty{0.06366}{m}, so $D = \qty{1.076e-7}{m^2/s}$ and \qty{1.474e-7}{m^2/s}. (c) $\qty{4.2}{m}/\sqrt{365.25} = \qty{0.21976}{m}$. The layer from \qty{10}{cm} to \qty{20}{cm} agrees with it; the top layer conducts far less.
+:::
+
+::: solution exr:pde-daily-wave
+The daily wave has $\omega = 2\pi/\qty{86400}{s} = \qty{7.2722e-5}{s^{-1}}$. Between two depths a distance $\Delta z$ apart, @eq:pde-thermal-wave gives the swing ratio $e^{\Delta z/d}$ and the lag $\Delta z/d$ radians, where one hour is $2\pi/24 = 0.26180$ radians.
+
+(a) From \qty{10}{cm} to \qty{20}{cm} the swing falls by $1.045/0.69$, so $d = \qty{0.10}{m}/\ln(1.5145) = \qty{0.10}{m}/0.41508 = \qty{0.24092}{m}$. The lag is \qty{1.6}{h}, that is $0.41888$ radians, so $d = \qty{0.10}{m}/0.41888 = \qty{0.23873}{m}$. The two agree to \qty{1}{\%}. Then $D = \omega d^2/2 = \qty{2.110e-6}{m^2/s}$ and \qty{2.072e-6}{m^2/s}.
+
+(b) From \qty{5}{cm} to \qty{10}{cm} the swing falls by $2.62/1.045$, so $d = \qty{0.05}{m}/0.91916 = \qty{0.05440}{m}$. The lag of \qty{3.0}{h} is $0.78540$ radians, so $d = \qty{0.05}{m}/0.78540 = \qty{0.06366}{m}$. Then $D = \qty{1.076e-7}{m^2/s}$ and \qty{1.474e-7}{m^2/s}, more than ten times smaller, and the two values differ by \qty{37}{\%}.
+
+(c) The skin depth goes as $1/\sqrt{\omega}$, so the yearly $d$ predicts $\qty{4.2}{m}/\sqrt{365.25} = \qty{0.21976}{m}$ for the daily wave. The layer from \qty{10}{cm} to \qty{20}{cm} gives values about \qty{9}{\%} above it. The top few centimetres dry out in summer, and dry soil full of air conducts heat poorly, so $D$ there is small. The sun also heats the surface for only part of the day, so the wave near the top is no pure cosine.
+:::
+
+::: answer exr:pde-point-release
+(b) $t^* = \qty{43.103}{s}$. (c) At \qty{1}{ms} the ratio is $e^{-21552}$, about $10^{-9360}$; at \qty{1}{s} it is $4.367\times10^{-10}$. The heat reaches \qty{10}{cm} at once only on paper.
+:::
+
+::: solution exr:pde-point-release
+(a) At a fixed $x$, write $\ln G = -\tfrac{1}{2}\ln(4\pi Dt) - x^2/(4Dt)$. Its derivative in $t$ is $-1/(2t) + x^2/(4Dt^2)$, which is zero at $t^* = x^2/(2D)$. Before that time the exponential grows, and after it the factor $1/\sqrt{t}$ wins.
+
+(b) $t^* = (\qty{0.10}{m})^2/(2\times\qty{1.16e-4}{m^2/s}) = \qty{43.103}{s}$.
+
+(c) At the same time, the ratio of $G$ at $x$ to $G$ at the centre is $e^{-x^2/(4Dt)}$. At \qty{1}{ms} the exponent is $(\qty{0.10}{m})^2/(4\times\qty{1.16e-4}{m^2/s}\times\qty{1e-3}{s}) = 21552$, so the ratio is $10^{-9360}$. At \qty{1}{s} the exponent is $21.552$ and the ratio $4.367\times10^{-10}$. No thermometer sees a part in $10^{9}$ of the centre heat, so for any practical purpose the heat arrives over tens of seconds.
+:::
+
+::: answer exr:pde-cold-snap
+(b) \qty{0.19826}{m}, \qty{0.52454}{m} and \qty{1.04909}{m}. (c) \qty{25.441}{d}. (d) The depth of a fixed temperature grows as $\sqrt{t}$.
+:::
+
+::: solution exr:pde-cold-snap
+(a) At $z = 0$ the error function is $0$, so $T = \qty{-5}{°C}$ at the surface for every $t > 0$. For $t \to 0$ at a fixed $z > 0$, its argument goes to infinity and $\mathrm{erf} \to 1$, so $T \to \qty{5}{°C}$, the start. The error function of $z/(2\sqrt{Dt})$ is a sum of kernels by @eq:pde-superposition, as for the band of @sec:pde-spreading, so $T$ solves the heat equation.
+
+(b) $T = 0$ asks for $\mathrm{erf}\bigl(z/(2\sqrt{Dt})\bigr) = 0.5$, so $z = 2\times0.476936\sqrt{Dt} = 0.953873\sqrt{Dt}$. A day is \qty{86400}{s}, so $\sqrt{Dt} = \qty{0.20785}{m}$ and $z = \qty{0.19826}{m}$. A week gives \qty{0.52454}{m}, and four weeks \qty{1.04909}{m}.
+
+(c) $t = (\qty{1}{m}/0.953873)^2/D = \qty{2.1981e6}{s} = \qty{25.441}{d}$.
+
+(d) The depth enters only as $z/\sqrt{Dt}$, so each temperature sits at a depth that grows as $\sqrt{t}$. Twice the depth needs four times the time, as for every spread by diffusion.
+:::
+
+::: answer exr:pde-pipe-depth
+(a) $z = \pi d/2 = \qty{6.5973}{m}$, where the swing is \qty{2.349}{K}. (b) \qty{3.994}{°C}, on day 38 of the next year, early February. (c) Yes in the model, by \qty{4}{K}. The model leaves out cold spells, snow and a dry or frozen top layer.
+:::
+
+::: solution exr:pde-pipe-depth
+(a) Three months are a quarter of the period, a lag of $\pi/2$ radians. With $z/d = \pi/2$, $z = \pi\times\qty{4.2}{m}/2 = \qty{6.5973}{m}$. The swing there is $\qty{11.3}{K}\times e^{-\pi/2} = \qty{11.3}{K}\times0.20788 = \qty{2.349}{K}$.
+
+(b) At \qty{1}{m} the swing is $\qty{11.3}{K}\times e^{-1/4.2} = \qty{11.3}{K}\times0.78813 = \qty{8.906}{K}$, so the lowest temperature is $\qty{12.9}{°C} - \qty{8.906}{K} = \qty{3.994}{°C}$. The surface minimum comes half a year after day 207, on day $207 + 182.625 - 365.25 = 24.375$ of the next year. The lag at \qty{1}{m} is $(1/4.2)\times\qty{58.131}{d} = \qty{13.841}{d}$, so the minimum comes on day 38.216, early February.
+
+(c) The model keeps the pipe \qty{4}{K} above freezing. The real ground follows the weather as well. A fortnight of hard frost sends a cold snap down on top of the yearly wave, as in @exr:pde-cold-snap. Snow insulates, and a frozen top layer changes $D$.
+:::
+
+::: answer exr:pde-quadratic-exact
+(a) $2a$. (b) $6x$, exact. (c) $2h^2$ against $u'' = 0$; the error term gives $\tfrac{1}{12}h^2\times24 = 2h^2$, the whole error.
+:::
+
+::: solution exr:pde-quadratic-exact
+(a) $u(x + h) + u(x - h) - 2u(x) = a\bigl((x + h)^2 + (x - h)^2 - 2x^2\bigr) + b\,(h - h) = 2ah^2$, so the second difference is $2a = u''$ for every $h$.
+
+(b) For $u = x^3$, $(x + h)^3 + (x - h)^3 - 2x^3 = 6xh^2$, since the odd powers of $h$ cancel. The second difference is $6x = u''$. The cubic has $u'''' = 0$, so the error term of @eq:pde-second-difference is zero.
+
+(c) For $u = x^4$ at $x = 0$, $(h^4 + h^4 - 0)/h^2 = 2h^2$, while $u''(0) = 0$. With $u'''' = 24$, the term $\tfrac{1}{12}h^2u''''$ is $2h^2$. The next terms of the series hold higher derivatives, which vanish for $x^4$, so this term is the whole error.
+:::
+
+::: answer exr:pde-jacobi-hand
+(a) After one sweep the top row is $25, 25, 25$ and the rest $0$. After two the top row is $31.25, 37.5, 31.25$, the middle row $6.25$ each and the bottom row $0$. (b) $a = \qty{42.857}{°C}$, $b = \qty{52.679}{°C}$, $c = \qty{18.75}{°C}$, $d = \qty{25}{°C}$, $e = \qty{7.143}{°C}$ and $f = \qty{9.821}{°C}$. (c) Four turned copies add to a plate at \qty{100}{°C} all round.
+:::
+
+::: solution exr:pde-jacobi-hand
+(a) A sweep replaces each inner value by the mean of its four old neighbours. In the first sweep only the top row has a neighbour at \qty{100}{°C}, so it becomes $100/4 = 25$. In the second, $a = (100 + 0 + 25 + 0)/4 = 31.25$ and $b = (100 + 25 + 25 + 0)/4 = 37.5$. In the middle row each point sees one $25$ above it, so $c = d = 6.25$, and the bottom row stays at $0$.
+
+(b) The five-point rule at each kind of point gives
+$$ 4a = 100 + b + c , \quad 4b = 100 + 2a + d , \quad 4c = a + d + e , $$
+$$ 4d = b + 2c + f , \quad 4e = c + f , \quad 4f = d + 2e . $$
+Eliminating step by step gives $a = 300/7 = 42.857$, $b = 52.679$, $c = 18.75$, $d = 25$, $e = 50/7 = 7.143$ and $f = 9.821$, all in \unit{°C}. Each value is the mean of its neighbours: for $d$, $(52.679 + 18.75 + 18.75 + 9.821)/4 = 25$.
+
+(c) Turn the plate by a right angle three times and add the four problems, as in @sec:pde-grids. The sum has every edge at \qty{100}{°C}, so it is \qty{100}{°C} everywhere. The centre is the same point in all four, so each gives a quarter, \qty{25}{°C}.
+:::
+
+::: answer exr:pde-halve-cost
+(a) For \qty{1}{mm}: \qty{0.125}{s}, 800 steps and 99 points. For \qty{0.5}{mm}: \qty{0.03125}{s}, 3200 steps and 199 points. (b) The work grows by $8.04$, about 8, and the error falls by 4. (c) 16 for a plate and 32 for a block.
+:::
+
+::: solution exr:pde-halve-cost
+(a) By @eq:pde-stability the largest step is $h^2/(2D)$. For $h = \qty{1}{mm}$ it is $(\qty{1e-3}{m})^2/(\qty{8e-6}{m^2/s}) = \qty{0.125}{s}$, so \qty{100}{s} takes 800 steps on the 99 inner points of the rod. For $h = \qty{0.5}{mm}$ the step is a quarter, \qty{0.03125}{s}, and the run takes 3200 steps on 199 points.
+
+(b) The work is the number of updates, $99\times800 = 79200$ against $199\times3200 = 636800$, a factor $8.04$. The error of the second difference goes as $h^2$, so it falls by 4. Each halving buys a factor 4 in accuracy for a factor 8 in work.
+
+(c) In a plate the number of points grows by 4 and the steps by 4, a factor 16. In a block the points grow by 8, a factor 32. This cost is why methods that are stable for any step, such as that of Crank and Nicolson, are used on fine grids.
+:::
+
+::: hint exr:pde-stability-2d
+For the checkerboard each of the four neighbours of P has the value $-u_\mathrm{P}$, so the bracket is $-8u_\mathrm{P}$.
+:::
+
+::: answer exr:pde-stability-2d
+(a) $g = 1 - 8r$. (b) $|g| \le 1$ asks for $r \le 1/4$. (c) $\Delta t_\mathrm{max} = h^2/(4D) = \qty{1.7483}{s}$, half the step of the rod in @ex:pde-grid-step.
+:::
+
+::: solution exr:pde-stability-2d
+(a) For $u_{ij} = (-1)^{i+j}$ each neighbour of P differs by one in $i$ or in $j$, so it has the opposite sign. The bracket is $-4u_\mathrm{P} - 4u_\mathrm{P} = -8u_\mathrm{P}$, and one step gives $u_\mathrm{P}^{n+1} = (1 - 8r)\,u_\mathrm{P}^n$. The checkerboard keeps its shape and is multiplied by $g = 1 - 8r$.
+
+(b) The run stays bounded only if $|1 - 8r| \le 1$, that is $0 \le r \le 1/4$. Every other pattern on the grid has a factor between this one and $1$, as in one dimension, so the checkerboard sets the limit. In one dimension the zigzag gave $1 - 4r$ and the limit $1/2$. Each extra dimension adds two neighbours, so a block allows only $r \le 1/6$.
+
+(c) $\Delta t_\mathrm{max} = h^2/(4D) = (\qty{1e-3}{m})^2/(4\times\qty{1.43e-7}{m^2/s}) = \qty{1.7483}{s}$. The rod of @ex:pde-grid-step allowed \qty{3.4965}{s}, twice as much.
+:::
+
+::: answer exr:pde-wave-cfl
+(a) $c = 2Lf = \qty{427.20}{m/s}$. (b) $h = \qty{6.48}{mm}$ and $\Delta t_\mathrm{max} = \qty{1.51685e-5}{s}$, so 65926 steps each second. (c) 200 steps. (d) The wave step halves; the heat step falls by 4.
+:::
+
+::: solution exr:pde-wave-cfl
+(a) The fundamental has the wavelength $2L$, so $c = 2Lf = 2\times\qty{0.648}{m}\times\qty{329.63}{Hz} = \qty{427.20}{m/s}$.
+
+(b) $h = \qty{0.648}{m}/100 = \qty{6.48}{mm}$, and $c\,\Delta t \le h$ gives $\Delta t \le \qty{6.48e-3}{m}/\qty{427.20}{m/s} = \qty{1.51685e-5}{s}$. One second of sound takes 65926 steps.
+
+(c) The period is $1/f = 2L/c = \qty{3.0337e-3}{s}$. In steps it is $(2L/c)/(h/c) = 2L/h = 200$, the time for the wave to cross the 100 cells and come back.
+
+(d) The wave limit is $\Delta t \le h/c$, so halving $h$ halves the step and doubles the steps. The heat limit is $\Delta t \le h^2/(2D)$, which falls by 4. A fine grid costs more for diffusion than for waves, because diffusion across one small cell is fast.
+:::
+
+::: hint exr:pde-lab-edge
+Write $s = \sigma^2$ and $r_\mathrm{e}^2 = 2s\ln(\sigma_*^2/s)$. Set the derivative in $s$ to zero.
+:::
+
+::: answer exr:pde-lab-edge
+(a) $\sigma = \sigma_*/\sqrt{e} = \qty{18.196}{mm}$, and $r_\mathrm{e} = \sigma_*\sqrt{2/e} = \qty{25.733}{mm}$. (b) At $t = \qty{115.37}{h}$, about \qty{4.8}{d}. (c) When $\sigma = \sigma_*$, at \qty{314.3}{h}, about \qty{13.1}{d}.
+:::
+
+::: solution exr:pde-lab-edge
+(a) The derivative of $2s\ln(\sigma_*^2/s)$ in $s$ is $2\ln(\sigma_*^2/s) - 2$, which is zero at $s = \sigma_*^2/e$. There $\sigma = \qty{30}{mm}/\sqrt{e} = \qty{18.196}{mm}$, and $r_\mathrm{e}^2 = 2\sigma_*^2/e$, so $r_\mathrm{e} = \qty{30}{mm}\times\sqrt{2/e} = \qty{25.733}{mm}$.
+
+(b) $\sigma^2 = \qty{900}{mm^2}/e = \qty{331.09}{mm^2}$ is reached at $t = (331.09 - 1.14)/2.860 = \qty{115.37}{h}$, about \qty{4.8}{d}. This is the turn that the lab saw after about five days.
+
+(c) The edge is at $r_\mathrm{e} = 0$ when $\sigma = \sigma_*$: the peak itself has fallen to the faint level. That is at $t = (900 - 1.14)/2.860 = \qty{314.3}{h}$, about \qty{13.1}{d}. The dye is all still in the glass, but too thin to see, so the cloud seems to vanish. The width from a fit of the profile has no such limit while the camera can read the absorbance.
 :::
