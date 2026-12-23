@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-09-exr-design.py in Vietnamese.
+'$\text{six lengths spread evenly}$': '$\text{sáu chiều dài trải đều}$'
+'$\text{three at each end}$': '$\text{ba ở mỗi đầu}$'
+'An axis of length L in m from 0.3 to 1.5, with ticks at 0.3, 0.6, 0.9, 1.2 and 1.5. Above it two rows of dots. The upper row, labelled six lengths spread evenly, has six dots at 0.30, 0.54, 0.78, 1.02, 1.26 and 1.50 m. The lower row, labelled three at each end, has three dots stacked one above another at 0.3 m and three at 1.5 m, and nothing between.': 'Một trục của chiều dài L tính bằng m từ 0,3 đến 1,5, với các vạch chia ở 0,3, 0,6, 0,9, 1,2 và 1,5. Phía trên trục có hai hàng chấm. Hàng trên, ghi sáu chiều dài trải đều, có sáu chấm ở 0,30, 0,54, 0,78, 1,02, 1,26 và 1,50 m. Hàng dưới, ghi ba ở mỗi đầu, có ba chấm xếp chồng lên nhau ở 0,3 m và ba chấm ở 1,5 m, và không có gì ở giữa.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="281.77pt" height="220.75pt" viewBox="0 0 281.77 220.75">
 <!-- figure q1-06-nuclide-chart from figs/Q1/q1-06-nuclide-chart.py, function nuclide_chart; fig:rth-nuclide-chart -->
-<metadata id="m3-figure">{"name": "q1-06-nuclide-chart", "source": "figs/Q1/q1-06-nuclide-chart.py", "function": "nuclide_chart", "labels": ["fig:rth-nuclide-chart"], "sha256": "dddb6cb24107dc966a5f54c3b4652cac94c14a45b3239513e0c0eac3aedb990d", "alt": "A chart of the neutron number N, from 0 to 160, against the proton number Z, from 0 to 110. About 2500 small dots form a band that starts at the origin, follows a dashed line labelled N = Z up to about Z equal to 20, and then bends above it. At Z equal to 82 the band spans N from 96 to 133, and it ends near Z equal to 110 and N equal to 160. Larger dots labelled helium 4, iron 56, lead 208 and uranium 238 lie in the band."}</metadata>
+<metadata id="m3-figure">{"name": "q1-06-nuclide-chart", "source": "figs/Q1/q1-06-nuclide-chart.py", "function": "nuclide_chart", "labels": ["fig:rth-nuclide-chart"], "sha256": "961b40ca76a1451376fc1454cda39e3dc070d06ed70c462a4ae196d82c0e9e0a", "alt": "A chart of the neutron number N, from 0 to 160, against the proton number Z, from 0 to 110. About 2500 small dots form a band that starts at the origin, follows a dashed line labelled N = Z up to about Z equal to 20, and then bends above it. At Z equal to 82 the band spans N from 96 to 133, and it ends near Z equal to 110 and N equal to 160. Larger dots labelled helium 4, iron 56, lead 208 and uranium 238 lie in the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

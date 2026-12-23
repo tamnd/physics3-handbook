@@ -1,7 +1,7 @@
 ---
 title: Độ rộng và băng thông
 source: content/F4-mathematical-methods-for-physics-ii/03-fourier-transform/04-ftr-widths.md
-source_hash: "bd972065"
+source_hash: "76c28411"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ $$ \Delta t = \frac{\sigma}{\sqrt{2}} , \qquad \Delta\omega = \frac{1}{\sigma\sq
 Tích này không phụ thuộc $\sigma$ (@fig:ftr-gauss-widths).
 
 ::: figure fig:ftr-gauss-widths {fig=f4-03-gauss-widths width=1 interactive=width}
-Ba xung Gauss và phổ của chúng. (a) Các xung $e^{-t^2/2\sigma^2}$ với $\sigma = 0{,}5$ (màu nhấn), $1$ (màu mực) và $2$ (nét đứt), tính theo đơn vị thời gian $t_1$, theo $t/t_1$. (b) Các biến đổi của chúng chia cho $\sqrt{2\pi}\,t_1$, theo $\omega t_1$: xung ngắn nhất có phổ thấp nhất và rộng nhất. Các thanh bên dưới mỗi đường cong đánh dấu $\pm\Delta t$ và $\pm\Delta\omega$: $\Delta t = 0{,}354$, $0{,}707$ và $1{,}414$, và $\Delta\omega = 1{,}414$, $0{,}707$ và $0{,}354$, nên tích bằng $0{,}5$ với mỗi xung. Trong hình động, thanh trượt đặt $\sigma$.
+Ba xung Gauss và phổ của chúng. (a) Các xung $e^{-t^2/2\sigma^2}$ với $\sigma = 0{,}5$ (màu nhấn), $1$ (màu mực) và $2$ (nét đứt), tính theo đơn vị thời gian $t_1$, theo $t/t_1$. (b) Các biến đổi của chúng chia cho $\sqrt{2\pi}\,t_1$, theo $\omega t_1$: xung ngắn nhất có phổ thấp nhất và rộng nhất. Các thanh bên dưới mỗi đường cong đánh dấu $\pm\Delta t$ và $\pm\Delta\omega$: $\Delta t = 0{,}354$, $0{,}707$ và $1{,}414$, và $\Delta\omega = 1{,}414$, $0{,}707$ và $0{,}354$, nên tích bằng $0{,}5$ với mỗi xung. Trong hình động, thanh trượt đặt $\sigma$ của xung màu nhấn: xung càng hẹp thì phổ càng rộng, và tích $\Delta t\,\Delta\omega$ vẫn bằng $0{,}5$.
 :::
 
 ## Quy tắc độ rộng

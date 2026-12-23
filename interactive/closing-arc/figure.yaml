@@ -1,0 +1,57 @@
+# F4, chapter 2, fig:ctr-closing. The integral of 1/(1 + z^2) round the segment from -R to R and the half circle C_R
+# above it. The reader sets R, from below 1, where the pole at i is outside the path, to 10. At the start, R = 2, the
+# figure is the still picture figs/F4/f4-02-closing.py: the half circle gives pi - 2 arctan 2 = 0.927, below its
+# bound 2 pi/3.
+inputs:
+  - key: R
+    label:
+      en: "Radius of the half circle, <var>R</var>"
+      vi: "Bán kính nửa đường tròn, <var>R</var>"
+    min: 0.2
+    max: 10.1
+    step: 0.15
+    start: 2
+readout:
+  - key: seg
+    label:
+      en: "segment"
+      vi: "đoạn thẳng"
+    unit: ""
+    digits: 3
+  - key: arc
+    label:
+      en: "half circle"
+      vi: "nửa đường tròn"
+    unit: ""
+    digits: 3
+  - key: sum
+    label:
+      en: "closed path"
+      vi: "đường kín"
+    unit: ""
+    digits: 3
+  - key: bound
+    label:
+      en: "bound on the half circle"
+      vi: "cận của nửa đường tròn"
+    unit: ""
+    digits: 3
+say:
+  inside:
+    en: "The pole at i lies inside the closed path, so the path gives 2πi times its residue 1/(2i), that is π. The segment gives {seg} and the half circle the rest, {arc}, below its bound {bound}; as R grows, the part of the half circle falls like 2/R and the segment takes all of π."
+    vi: "Cực điểm tại i nằm trong đường kín, nên đường kín cho 2πi nhân thặng dư 1/(2i) của nó, tức π. Đoạn thẳng cho {seg} và nửa đường tròn cho phần còn lại, {arc}, dưới cận {bound} của nó; khi R tăng, phần của nửa đường tròn giảm như 2/R và đoạn thẳng lấy trọn π."
+  outside:
+    en: "The half circle passes below the pole at i, which is now outside the path, so the closed path gives 0. The half circle cancels the segment: it gives {arc} against {seg}, within its bound {bound}."
+    vi: "Nửa đường tròn đi bên dưới cực điểm tại i, nay nằm ngoài đường đi, nên đường kín cho 0. Nửa đường tròn triệt tiêu đoạn thẳng: nó cho {arc} so với {seg}, trong cận {bound} của nó."
+# The still program and the text: at R = 2, 5 and 10 the half circle gives 0.927, 0.395 and 0.199, each below its
+# bound pi R/(R^2 - 1); at R = 0.5 the half circle gives -2 arctan 0.5 = -0.927, below its bound pi R/(1 - R^2).
+checks:
+  - in: {R: 2}
+    out: {seg: 2.214297435588181, arc: 0.9272952180016123, sum: 3.141592653589793, bound: 2.0943951023931953,
+          say: inside}
+  - in: {R: 5}
+    out: {arc: 0.39479111969976133, bound: 0.6544984694978736}
+  - in: {R: 10}
+    out: {arc: 0.19933730498232372, bound: 0.3173325912716963}
+  - in: {R: 0.5}
+    out: {seg: 0.9272952180016122, arc: -0.9272952180016122, sum: 0, bound: 2.0943951023931953, say: outside}

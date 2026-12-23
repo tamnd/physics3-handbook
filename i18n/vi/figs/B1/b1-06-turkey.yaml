@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-06-turkey.py in Vietnamese.
+'$\text{fit, slope 0.68}$': '$\text{đường khớp, hệ số góc 0.68}$'
+'$\text{slope } 2/3$': '$\text{hệ số góc } 2/3$'
+? 'A graph of the roasting time in hours, from 2.5 to 5.5, against the mass in kilograms, from 3 to 12, both on logarithmic axes. Five dots with crosses of bars for the ranges of mass and time rise from about 4.5 kilograms and 2.9 hours to about 10 kilograms and 4.9 hours. A solid straight line passes through them, and a dashed line of slope two thirds lies almost on it.'
+: 'Một đồ thị của thời gian nướng tính bằng giờ, từ 2,5 tới 5,5, theo khối lượng tính bằng kilôgam, từ 3 tới 12, cả hai trên trục lôgarit. Năm chấm với các thanh chữ thập cho khoảng khối lượng và khoảng thời gian tăng từ khoảng 4,5 kilôgam và 2,9 giờ tới khoảng 10 kilôgam và 4,9 giờ. Một đường thẳng liền đi qua chúng, và một đường nét đứt có hệ số góc hai phần ba nằm gần như trùng với nó.'

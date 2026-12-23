@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Cộng vectơ
 
 ::: exercise exr:vec-predict-check {level=1 kind=computation}
-Hai lực kéo cùng độ lớn $F$ tác dụng lên một chiếc vòng, hợp với nhau góc $\theta$, như trong @fig:vec-predict. (a) Dùng các thành phần, chứng tỏ rằng độ lớn của tổng của chúng là $2F\cos(\theta/2)$. (b) Tìm tổng với $F = \qty{30}{N}$ và $\theta = 0^\circ$, $90^\circ$, $120^\circ$ và $180^\circ$, và so sánh với các dự đoán của bạn.
+Hai lực kéo cùng độ lớn $F$ tác dụng lên một chiếc vòng, hợp với nhau góc $\theta$, như trong @fig:vec-predict. (a) Dùng các thành phần, chứng tỏ rằng tổng của chúng có độ lớn $2F\cos(\theta/2)$. (b) Tìm tổng với $F = \qty{30}{N}$ và $\theta = 0^\circ$, $90^\circ$, $120^\circ$ và $180^\circ$, và so sánh với các dự đoán của bạn.
 :::
 
 ::: exercise exr:vec-hiker {level=1 kind=computation}
@@ -47,7 +47,7 @@ Trong một hình lập phương, tìm góc (a) giữa một đường chéo qua
 :::
 
 ::: exercise exr:vec-door {level=1 kind=computation}
-Một cánh cửa rộng \qty{0.90}{m} quay trên các bản lề ở mép trái của nó (@fig:vec-exr-door, nhìn từ trên xuống). (a) Tìm mômen lực đối với bản lề của một lực đẩy \qty{30}{N} vuông góc với cánh cửa tại mép tự do của nó, và tại giữa cánh cửa. (b) Tìm mômen lực của cùng lực đẩy đó tại mép tự do, nhưng hợp với cánh cửa góc $60^\circ$. (c) Khoảng cách ngắn nhất từ bản lề mà tại đó một lực đẩy \qty{30}{N} cho \qty{20}{N m} là bao nhiêu? Trong mỗi trường hợp, hãy cho biết hướng của mômen lực.
+Một cánh cửa rộng \qty{0.90}{m} quay trên các bản lề ở mép trái (@fig:vec-exr-door, nhìn từ trên xuống). (a) Tìm mômen lực đối với bản lề của một lực đẩy \qty{30}{N} vuông góc với cánh cửa tại mép tự do, và tại giữa cánh cửa. (b) Tìm mômen lực của cùng lực đẩy đó tại mép tự do, nhưng hợp với cánh cửa góc $60^\circ$. (c) Khoảng cách ngắn nhất từ bản lề mà tại đó một lực đẩy \qty{30}{N} tạo ra mômen \qty{20}{N m} là bao nhiêu? Trong mỗi trường hợp, hãy cho biết hướng của mômen lực.
 :::
 
 ::: figure fig:vec-exr-door {fig=f3-01-exr-door width=0.7}
@@ -63,7 +63,7 @@ Cho $\mathbf{a} = (2,\ 1,\ -1)$ và $\mathbf{b} = (1,\ -1,\ 3)$. (a) Tìm $\math
 :::
 
 ::: exercise exr:vec-copper-cell {level=2 kind=computation}
-Các nguyên tử của một tinh thể đồng nằm trên một mạng lập phương có cạnh $a = \qty{0.3615}{nm}$, ở các đỉnh của mỗi hình lập phương và ở tâm các mặt của nó. Ô nhỏ nhất lặp lại có các cạnh $\mathbf{e}_1 = \tfrac{a}{2}(0,\ 1,\ 1)$, $\mathbf{e}_2 = \tfrac{a}{2}(1,\ 0,\ 1)$ và $\mathbf{e}_3 = \tfrac{a}{2}(1,\ 1,\ 0)$, và chứa một nguyên tử (@fig:vec-exr-cell). (a) Tìm thể tích của ô này bằng tích hỗn tạp. (b) Một nguyên tử đồng có khối lượng \qty{1.0552e-25}{kg}. Tìm khối lượng riêng của đồng, và so sánh nó với giá trị đo được \qty{8960}{kg/m^3}.
+Các nguyên tử của một tinh thể đồng nằm trên một mạng lập phương có cạnh $a = \qty{0.3615}{nm}$, ở các đỉnh của mỗi hình lập phương và ở tâm các mặt. Ô nhỏ nhất lặp lại có các cạnh $\mathbf{e}_1 = \tfrac{a}{2}(0,\ 1,\ 1)$, $\mathbf{e}_2 = \tfrac{a}{2}(1,\ 0,\ 1)$ và $\mathbf{e}_3 = \tfrac{a}{2}(1,\ 1,\ 0)$, và chứa một nguyên tử (@fig:vec-exr-cell). (a) Tìm thể tích của ô này bằng tích hỗn tạp. (b) Một nguyên tử đồng có khối lượng \qty{1.0552e-25}{kg}. Tìm khối lượng riêng của đồng, và so sánh với giá trị đo được \qty{8960}{kg/m^3}.
 :::
 
 ::: figure fig:vec-exr-cell {fig=f3-01-exr-cell width=0.6}
@@ -77,11 +77,11 @@ Cho $z_1 = 3 + 4i$ và $z_2 = 1 - 2i$. (a) Tìm $z_1 + z_2$, $z_1 z_2$ và $z_1/
 :::
 
 ::: exercise exr:vec-speakers {level=1 kind=computation}
-Hai loa phát cùng một nốt nhạc. Tại một điểm trong phòng, mỗi loa riêng nó cho một dao động áp suất có biên độ \qty{0.20}{Pa}, và sóng từ loa thứ hai đến trễ hơn một pha $\delta$. Bằng cách cộng các mũi tên, tìm biên độ của áp suất tổng với $\delta = 60^\circ$, $120^\circ$ và $180^\circ$. Với $\delta$ nào thì biên độ bằng biên độ của một loa?
+Hai loa phát cùng một nốt nhạc. Tại một điểm trong phòng, khi chỉ có một loa kêu, dao động áp suất có biên độ \qty{0.20}{Pa}, và sóng từ loa thứ hai đến trễ hơn một pha $\delta$. Bằng cách cộng các mũi tên, tìm biên độ của áp suất tổng với $\delta = 60^\circ$, $120^\circ$ và $180^\circ$. Với $\delta$ nào thì biên độ bằng biên độ của một loa?
 :::
 
 ::: exercise exr:vec-lab-calibrate {level=2 kind=data}
-Dùng các số đọc của bạn trong @lab:vec-phone-vectors, hoặc các số đọc mô phỏng. Một số đọc thứ sáu, với điện thoại nằm phẳng và màn hình úp xuống, cho $(0{,}03,\ -0{,}05,\ -9{,}77)\ \mathrm{m/s^2}$. Mô hình hoá trục $z$ của điện thoại bằng $a_{z,\text{read}} = s_z a_z + b_z$, với hệ số tỉ lệ $s_z$ và độ lệch $b_z$. (a) Từ P1 và số đọc thứ sáu, tìm $s_z$ và $b_z$ với $g = \qty{9.81}{m/s^2}$. (b) Các số đọc của P2 và P3 cho $b_x$, $b_y$ và $s_y$ theo cùng cách. Tìm $b_y$ từ P1 và P2, và $s_y$ từ P3. (c) Hiệu chỉnh các số đọc của P4 và tìm góc nghiêng $\alpha$ từ $\tan\alpha = a_y/a_z$, trước và sau khi hiệu chỉnh. So sánh cả hai với thước đo góc, $30{,}5^\circ$.
+Dùng các số đọc của bạn trong @lab:vec-phone-vectors, hoặc các số đọc mô phỏng. Một số đọc thứ sáu, với điện thoại nằm phẳng và màn hình úp xuống, cho $(0{,}03,\ -0{,}05,\ -9{,}77)\ \mathrm{m/s^2}$. Mô hình hóa trục $z$ của điện thoại bằng $a_{z,\text{read}} = s_z a_z + b_z$, với hệ số tỉ lệ $s_z$ và độ lệch $b_z$. (a) Từ P1 và số đọc thứ sáu, tìm $s_z$ và $b_z$ với $g = \qty{9.81}{m/s^2}$. (b) Các số đọc của P2 và P3 cho $b_x$, $b_y$ và $s_y$ theo cùng cách. Tìm $b_y$ từ P1 và P2, và $s_y$ từ P3. (c) Hiệu chỉnh các số đọc của P4 và tìm góc nghiêng $\alpha$ từ $\tan\alpha = a_y/a_z$, trước và sau khi hiệu chỉnh. So sánh cả hai với thước đo góc, $30{,}5^\circ$.
 :::
 
 ::: exercise exr:vec-de-moivre {level=2 kind=derivation}
@@ -89,11 +89,11 @@ Dùng các số đọc của bạn trong @lab:vec-phone-vectors, hoặc các s�
 :::
 
 ::: exercise exr:vec-go-forces {level=2 kind=computation}
-Viết một chương trình ngắn, bằng Go hoặc bằng ngôn ngữ bất kì, đọc $N$ lực trong mặt phẳng, mỗi lực cho bằng một độ lớn và một góc, và in ra lực giữ chiếc vòng đứng yên: độ lớn của nó và góc của nó từ $0^\circ$ đến $360^\circ$. Dùng các thành phần và hàm `atan2`. (a) Thử nó trên @ex:vec-third-rope. (b) Thử nó trên $N$ lực \qty{1}{N} ở các góc $360^\circ k/N$ với $k = 0, 1, \dots, N - 1$, với $N = 3$, $7$ và $100$. Nó phải in ra gì, và kết quả nhỏ đến mức nào? (c) Tìm lực giữ cho các lực kéo \qty{10}{N} ở $0^\circ$, \qty{20}{N} ở $90^\circ$, \qty{30}{N} ở $200^\circ$ và \qty{15}{N} ở $300^\circ$, và kiểm tra câu trả lời bằng một hình vẽ.
+Viết một chương trình ngắn, bằng Go hoặc bằng ngôn ngữ bất kì, đọc $N$ lực trong mặt phẳng, mỗi lực cho bằng một độ lớn và một góc, và in ra lực giữ chiếc vòng đứng yên: gồm độ lớn và góc, từ $0^\circ$ đến $360^\circ$. Dùng các thành phần và hàm `atan2`. (a) Thử chương trình với @ex:vec-third-rope. (b) Thử với $N$ lực \qty{1}{N} ở các góc $360^\circ k/N$ với $k = 0, 1, \dots, N - 1$, với $N = 3$, $7$ và $100$. Chương trình phải in ra gì, và kết quả nhỏ đến mức nào? (c) Tìm lực giữ cho các lực kéo \qty{10}{N} ở $0^\circ$, \qty{20}{N} ở $90^\circ$, \qty{30}{N} ở $200^\circ$ và \qty{15}{N} ở $300^\circ$, và kiểm tra câu trả lời bằng một hình vẽ.
 :::
 
 ::: exercise exr:vec-three-phase {level=2 kind=context}
-Điện lưới của nhiều nước là điện ba pha: ba điện áp có cùng biên độ $V_0 = \qty{325}{V}$ và cùng tần số, mỗi điện áp trễ một phần ba chu kì so với điện áp trước nó (@fig:vec-exr-three-phase). (a) Viết ba biên độ phức. (b) Dùng các mũi tên, chứng tỏ rằng ba điện áp có tổng bằng không tại mọi thời điểm. (c) Điện áp giữa hai dây pha là hiệu của hai trong số chúng. Tìm biên độ của nó, và giá trị của nó chia cho $\sqrt{2}$, là giá trị mà nhãn của một ổ cắm ghi.
+Điện lưới của nhiều nước là điện ba pha: ba điện áp có cùng biên độ $V_0 = \qty{325}{V}$ và cùng tần số, mỗi điện áp trễ một phần ba chu kì so với điện áp trước (@fig:vec-exr-three-phase). (a) Viết ba biên độ phức. (b) Dùng các mũi tên, chứng tỏ rằng ba điện áp có tổng bằng không tại mọi thời điểm. (c) Điện áp giữa hai dây pha là hiệu của hai trong số chúng. Tìm biên độ của điện áp này. Chia biên độ đó cho $\sqrt{2}$ để được giá trị ghi trên nhãn của một ổ cắm.
 :::
 
 ::: figure fig:vec-exr-three-phase {fig=f3-01-exr-three-phase width=0.9}
@@ -103,7 +103,7 @@ Viết một chương trình ngắn, bằng Go hoặc bằng ngôn ngữ bất k
 ## Bài toán có số liệu và nhiều bước
 
 ::: exercise exr:vec-earth-area {level=2 kind=data}
-Dùng kết quả của @ex:vec-earth-orbit, $h = \qty{4.4551e15}{m^2/s}$. (a) Tìm diện tích mà đường nối Mặt Trời với Trái Đất quét được trong một ngày. (b) Tìm diện tích mà nó quét được trong một năm dài \qty{365.256}{d}. (c) Quỹ đạo là một elip có bán trục lớn $a = \qty{1.49598e11}{m}$ và tâm sai $e = 0{,}0167$, nên diện tích của nó là $\pi a b$ với $b = a\sqrt{1 - e^2}$. So sánh với (b).
+Dùng kết quả của @ex:vec-earth-orbit, $h = \qty{4.4551e15}{m^2/s}$. (a) Tìm diện tích mà đường nối Mặt Trời với Trái Đất quét được trong một ngày. (b) Tìm diện tích mà đường nối quét được trong một năm dài \qty{365.256}{d}. (c) Quỹ đạo là một elip có bán trục lớn $a = \qty{1.49598e11}{m}$ và tâm sai $e = 0{,}0167$, nên có diện tích $\pi a b$ với $b = a\sqrt{1 - e^2}$. So sánh với (b).
 :::
 
 ::: exercise exr:vec-slow-boat {level=3 kind=derivation}
@@ -111,7 +111,7 @@ Một chiếc thuyền chuyển động với tốc độ $v$ so với nước c
 :::
 
 ::: figure fig:vec-exr-slow-boat {fig=f3-01-exr-slow-boat width=0.85}
-Một chiếc thuyền chậm hơn dòng nước. Ngọn của vận tốc của nó so với lòng sông nằm trên đường tròn bán kính $v$ quanh ngọn của vận tốc $\mathbf{u}$ của nước. Đường đi có độ trôi nhỏ nhất tiếp xúc với đường tròn.
+Hãy xét một chiếc thuyền chậm hơn dòng nước. Ngọn của vectơ vận tốc thuyền so với lòng sông nằm trên đường tròn bán kính $v$ quanh ngọn của vận tốc $\mathbf{u}$ của nước. Đường đi có độ trôi nhỏ nhất tiếp xúc với đường tròn.
 :::
 
 ::: exercise exr:vec-hanoi-latitude {level=2 kind=estimation}
@@ -119,5 +119,5 @@ Một chiếc thuyền chậm hơn dòng nước. Ngọn của vận tốc của
 :::
 
 ::: exercise exr:vec-rotation-two-ways {level=3 kind=derivation}
-(a) Một vectơ $(a_x, a_y)$ trong mặt phẳng được quay một góc $\varphi$ ngược chiều kim đồng hồ. Viết vectơ đã quay thành tích $(a_x + ia_y)e^{i\varphi}$, và đọc ra các thành phần của nó. (b) Chứng tỏ rằng một phép quay góc $\alpha$ rồi góc $\beta$ là phép quay góc $\alpha + \beta$, trước tiên bằng số phức rồi bằng quy tắc của (a) dùng hai lần. (c) Chứng tỏ rằng phép quay giữ nguyên độ dài và giữ nguyên tích vô hướng của hai vectơ. Điều này nói gì về các góc?
+(a) Một vectơ $(a_x, a_y)$ trong mặt phẳng được quay một góc $\varphi$ ngược chiều kim đồng hồ. Viết vectơ đã quay thành tích $(a_x + ia_y)e^{i\varphi}$, và đọc ra các thành phần. (b) Chứng tỏ rằng một phép quay góc $\alpha$ rồi góc $\beta$ là phép quay góc $\alpha + \beta$, trước tiên bằng số phức rồi bằng quy tắc của (a) dùng hai lần. (c) Chứng tỏ rằng phép quay giữ nguyên độ dài và giữ nguyên tích vô hướng của hai vectơ. Từ đó bạn rút ra được gì về các góc?
 :::

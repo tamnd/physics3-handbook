@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-09-three-laws.py in Vietnamese.
+'$x$': '$x$'
+'$y$': '$y$'
+'power law': 'luật lũy thừa'
+'log-normal': 'log-chuẩn'
+'cut-off': 'ngưỡng cắt'
+'Two graphs side by side, each with y on a log axis against x on a log axis. The left graph runs from 1 to 10 across and from 0.05 to 1 up. Three lines, solid in the accent, dashed in black and dotted in grey, fall together from 1 at x = 1 to about 0.08 at x = 10, and each looks straight. The right graph runs from 1 to 10 000 across and from 10 to the minus 8 up. The solid line marked power law stays straight down to about 4 times 10 to the minus 5. The dashed line marked log-normal bends down below it, to about 10 to the minus 6. The dotted line marked cut-off drops steeply after x = 100 and leaves the graph before x = 1000.': 'Hai đồ thị cạnh nhau, mỗi đồ thị có y trên trục logarit theo x trên trục logarit. Đồ thị trái chạy từ 1 đến 10 theo chiều ngang và từ 0,05 đến 1 theo chiều dọc. Ba đường, nét liền màu nhấn, nét đứt màu đen và nét chấm màu xám, cùng giảm từ 1 tại x = 1 xuống khoảng 0,08 tại x = 10, và mỗi đường trông thẳng. Đồ thị phải chạy từ 1 đến 10 000 theo chiều ngang và từ 10 mũ âm 8 trở lên theo chiều dọc. Đường liền đánh dấu luật lũy thừa vẫn thẳng xuống tới khoảng 4 nhân 10 mũ âm 5. Đường nét đứt đánh dấu log-chuẩn cong xuống dưới nó, tới khoảng 10 mũ âm 6. Đường chấm đánh dấu ngưỡng cắt rơi dốc sau x = 100 và rời đồ thị trước x = 1000.'

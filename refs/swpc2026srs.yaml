@@ -1,0 +1,10 @@
+key: swpc2026srs
+type: web
+authors: [NOAA Space Weather Prediction Center, US Air Force]
+title: "Solar Region Summaries (SRS), daily, archive of NOAA NCEI"
+publisher: NOAA National Centers for Environmental Information
+year: 2026
+url: https://www.ngdc.noaa.gov/stp/space-weather/swpc-products/daily_reports/solar_region_summaries/
+accessed: 2026-12-22
+open: true
+note: The daily list of the numbered active regions with spots, with the location at 0h UT and the area of the spots, made by NOAA/SWPC and the USAF Solar Optical Observing Network. A1 Chapter 7 uses the files of 2015-2026 for the butterfly diagram (data set sunspot-latitudes) and to name the spots in the SDO images (data set sdo-hmi). A work of the US government, in the public domain.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.65pt" height="129.23pt" viewBox="0 0 372.65 129.23">
 <!-- figure a1-07-timescales from figs/A1/a1-07-timescales.py, function timescales; fig:str-timescales -->
-<metadata id="m3-figure">{"name": "a1-07-timescales", "source": "figs/A1/a1-07-timescales.py", "function": "timescales", "labels": ["fig:str-timescales"], "sha256": "6542bc3e4ecfa1729866fedba408bbca0b0cbcbdf05736baf6163ab530a44b04", "alt": "Three horizontal bars on a log axis of time from 100 years to 100 billion years. Coal: a short bar to 4900 years. Contraction: a bar to between 9 and 31 million years. Fusion: a long bar to 10 billion years. A dashed vertical line at 4.57 billion years marks the age of the Solar System; only the fusion bar reaches past it."}</metadata>
+<metadata id="m3-figure">{"name": "a1-07-timescales", "source": "figs/A1/a1-07-timescales.py", "function": "timescales", "labels": ["fig:str-timescales"], "sha256": "3d14dc7be891aa393d1735fa5ab5e1ed5341fcbb6284bc32df8058a507eb2ece", "alt": "Three horizontal bars on a log axis of time from 100 years to 100 billion years. Coal: a short bar to 4900 years. Contraction: a bar to between 9 and 31 million years. Fusion: a long bar to 10 billion years. A dashed vertical line at 4.57 billion years marks the age of the Solar System; only the fusion bar reaches past it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

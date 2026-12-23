@@ -1,0 +1,7 @@
+# The labels of figs/F4/f4-04-glass-ring.py in Vietnamese.
+'(a)~one second': '(a)~một giây'
+'(b)~the first 10 ms': '(b)~10 ms đầu'
+'(c)~the spectrum': '(c)~phổ'
+'$\text{level}\;(\mathrm{dB})$': '$\text{mức}\;(\mathrm{dB})$'
+'$\text{signal}$': '$\text{tín hiệu}$'
+'(a) A band around the time axis that is widest at the tap, about 1.7 each way, and narrows smoothly to almost nothing after 1 second. (b) The first 10 milliseconds: a wave of about 9 cycles with a faster ripple riding on it. (c) A spectrum in decibels from 0 to 3000 hertz, with a tall narrow peak at 880 hertz, a second peak about 12 decibels lower at 2311 hertz, and a small peak at 50 hertz above a floor near minus 65 decibels.': '(a) Dải quanh trục thời gian, rộng nhất lúc gõ, khoảng 1,7 về mỗi phía, rồi hẹp dần đều tới gần như không sau 1 giây. (b) 10 mili giây đầu: sóng khoảng 9 chu kì với gợn nhanh hơn chồng lên. (c) Phổ tính bằng đềxiben từ 0 tới 3000 héc, với một đỉnh cao, hẹp tại 880 héc, đỉnh thứ hai thấp hơn khoảng 12 đềxiben tại 2311 héc, và một đỉnh nhỏ tại 50 héc trên nền gần âm 65 đềxiben.'

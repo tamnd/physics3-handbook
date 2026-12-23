@@ -1,7 +1,7 @@
 ---
 title: Tích phân dọc theo đường đi
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/01-ctr-paths.md
-source_hash: "a7a2094d"
+source_hash: "9e682a69"
 translator: agent
 reviewed_by: ""
 ---
@@ -50,7 +50,7 @@ Nhân $z$ với $i$ quay hình vuông đi $90^\circ$ và đưa cạnh phải t�
 :::
 
 ::: figure fig:ctr-circle-square {fig=f4-02-circle-square width=1 interactive=path-pole}
-Quanh điểm $0$ và đi ngang qua nó. (a) Đường tròn đơn vị, hình vuông có các đỉnh $\pm 1 \pm i$ (màu nhấn) và hình vuông có các đỉnh $2 \pm i$, $4 \pm i$ (nét đứt), mỗi đường được đi ngược chiều kim đồng hồ. (b) Phần ảo của $\int\mathrm{d}z/z$ từ điểm đầu tới điểm chuyển động, tức góc đã quay, theo tỉ số $\ell/L$ của độ dài đường đi đã đi được. Đường tròn leo đều tới $2\pi$; hình vuông quanh $0$ thêm $\pi/2$ trên mỗi cạnh, với tốc độ gần như vậy, và cũng kết thúc tại $2\pi$; còn hình vuông đi ngang qua $0$ (nét đứt) lên rồi xuống và kết thúc tại $0$. Trong hình động, hãy kéo đường đi kín: tích phân nhảy một lượng $2\pi i$ khi đường đi vượt qua điểm $0$.
+Quanh điểm $0$ và đi ngang qua nó. (a) Đường tròn đơn vị, hình vuông có các đỉnh $\pm 1 \pm i$ (màu nhấn) và hình vuông có các đỉnh $2 \pm i$, $4 \pm i$ (nét đứt), mỗi đường được đi ngược chiều kim đồng hồ. (b) Phần ảo của $\int\mathrm{d}z/z$ từ điểm đầu tới điểm chuyển động, tức góc đã quay, theo tỉ số $\ell/L$ của độ dài đường đi đã đi được. Đường tròn leo đều tới $2\pi$; hình vuông quanh $0$ thêm $\pi/2$ trên mỗi cạnh, với tốc độ gần như vậy, và cũng kết thúc tại $2\pi$; còn hình vuông đi ngang qua $0$ (nét đứt) lên rồi xuống và kết thúc tại $0$. Trong hình động, các thanh trượt đặt tâm hình vuông: tích phân bằng $2\pi i$ khi $0$ nằm trong hình vuông và bằng không khi $0$ nằm ngoài.
 :::
 
 ## Định lí Cauchy

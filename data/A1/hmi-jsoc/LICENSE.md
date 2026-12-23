@@ -1,0 +1,7 @@
+# Licence of the data
+
+The two images come from the Helioseismic and Magnetic Imager (HMI) of the Solar Dynamics Observatory (SDO) of NASA, through the public data pages of the Joint Science Operations Center (JSOC) at Stanford University (https://jsoc1.stanford.edu/data/hmi/). The SDO data rules (https://sdo.gsfc.nasa.gov/data/rules.php) say: "SDO images and movies are not copyrighted unless explicitly noted. The use of SDO images for non-commercial purposes and public education and information efforts is strongly encouraged and requires no expressed authorization." Every use must carry the credit "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams." The book must print that credit with every figure made from these files.
+
+The magnetogram is a calibrated science product of the series hmi.M_720s. The intensity image is a GIF made for quick viewing, and its grey values are not calibrated. The book uses it only to show the darkening towards the limb and the shape of the spots, not to measure intensities.
+
+The repository does not keep the GIF and the FITS file. `fetch.py` downloads them into a cache and keeps the smaller images and the numbers that the extract lists. The extract files (`ic-disk.csv`, `ic-profile.csv`, `ic-spot.csv`, `m-spot.csv`, `images.csv`) fall under the SDO terms above, with the credit "Courtesy of NASA/SDO and the AIA, EVE, and HMI science teams". `fetch.py` is under the code licence of this repository (LICENSE-CODE).

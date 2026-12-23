@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/07-the-sun-as-a-star/solutions.md
-source_hash: 0523fb81
+source_hash: 7c5fa520
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -56,6 +56,14 @@ reviewed_by: ""
 3. Thời gian tỉ lệ với $R^2/(\ell c)$, nên bước ngắn đi một nửa thì thời gian tăng gấp đôi.
 4. Neutrino của bước đầu có năng lượng nhiều nhất là $\qty{0.42}{MeV}$, thấp hơn mức $\qty{0.814}{MeV}$ mà clo cần.
 5. Phản ứng chỉ thấy neutrino electron tìm được một phần ba thông lượng bo-8 dự đoán. Phản ứng thấy cả ba loại tìm được đủ thông lượng. Vậy Mặt Trời tạo ra đủ số neutrino như mô hình nói, và hai phần ba số đó đổi loại trên đường đi.
+:::
+
+::: answer chk:str-surface
+1. Ánh sáng rời Mặt Trời từ một lớp dày khoảng 400 km. Nhìn từ Trái Đất, lớp ấy trải ra $\qty{0.55}{″}$, nhỏ hơn khoảng trăm lần so với góc nhỏ nhất mà mắt phân biệt được.
+2. $\cos\theta = \sqrt{1 - 0.9^2} = 0.436$, nên $I/I_\mathrm{c} = (2 + 3 \times 0.436)/5 = 0.66$.
+3. $(\qty{4300}{K}/\qty{5800}{K})^4 = 0.30$ công suất của mỗi mét vuông quang quyển.
+4. Đầu chu kì, ở khoảng 25 đến 30 độ bắc và nam; cuối chu kì, ở khoảng 5 đến 10 độ.
+5. Vành nhật hoa chỉ phát ra khoảng một nửa ánh sáng của trăng tròn, và bầu trời xanh ban ngày sáng hơn nó. Chỉ khi Mặt Trăng che khuất quang quyển, bầu trời gần Mặt Trời mới đủ tối.
 :::
 
 ## Bài tập
@@ -121,7 +129,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:str-hot-star
-(a) Theo @eq:str-teff, $T_\mathrm{eff} \propto L^{1/4} R^{-1/2}$, nên $T_\mathrm{eff} = \qty{5772}{K} \times 25^{1/4} / 1.7^{1/2} = \qty{5772}{K} \times 2.236/1.304 = \qty{9900}{K}$. (b) $\lambda = \qty{2.898e-3}{m K} / \qty{9900}{K} = \qty{293}{nm}$, thuộc vùng tử ngoại. Trong vùng khả kiến, ánh sáng của sao giảm từ lam sang đỏ dốc hơn của Mặt Trời, nên sao trông trắng xanh.
+(a) Theo @eq:str-teff, $T_\mathrm{eff} \propto L^{1/4} R^{-1/2}$, nên $T_\mathrm{eff} = \qty{5772}{K} \times 25^{1/4} / 1.7^{1/2} = \qty{5772}{K} \times 2.236/1.304 = \qty{9900}{K}$. (b) $\lambda = \qty{2.898e-3}{m K} / \qty{9900}{K} = \qty{293}{nm}$, thuộc vùng tử ngoại. Trong vùng nhìn thấy, ánh sáng của sao giảm từ lam sang đỏ dốc hơn của Mặt Trời, nên sao trông trắng xanh.
 :::
 
 ::: answer exr:str-black-earth
@@ -228,4 +236,78 @@ Trước hết hãy tìm số mol $\mathrm{C_2Cl_4}$; mỗi phân tử có bốn
 
 ::: solution exr:str-sno
 (a) $1.76/5.09 = 0.35$, khoảng một phần ba. (b) $\qty{5.09e6}{cm^-2 s^-1} - \qty{1.76e6}{cm^-2 s^-1} = \qty{3.33e6}{cm^-2 s^-1}$. (c) $5.09/5.46 = 0.93$. Dự đoán có sai số 12 phần trăm, tức $\qty{0.66e6}{cm^-2 s^-1}$, và phép đo cũng có sai số khoảng 12 phần trăm, nên mức chênh 7 phần trăm nằm gọn trong phạm vi sai số. Mặt Trời tạo ra đúng số neutrino mà mô hình nói.
+:::
+
+::: answer exr:str-limb-mean
+(a) $r = R_\odot\sqrt{1 - \mu^2}$. (b) $0.8\,I_\mathrm{c}$. (c) Cao lên 25 phần trăm.
+:::
+
+::: hint exr:str-limb-mean
+Lấy vi phân $r^2 = R_\odot^2(1 - \mu^2)$. Tâm có $\mu = 1$ và mép có $\mu = 0$, nên độ sáng trung bình bằng $\int_0^1 (I/I_\mathrm{c})\,2\mu\,\mathrm{d}\mu$ nhân với $I_\mathrm{c}$.
+:::
+
+::: solution exr:str-limb-mean
+(a) Ở khoảng cách $r$, đường ngắm gặp bề mặt dưới góc $\theta$ với $\sin\theta = r/R_\odot$, nên $r^2 = R_\odot^2(1 - \mu^2)$. Khi đó $2r\,\mathrm{d}r = -2R_\odot^2\mu\,\mathrm{d}\mu$, và $2\pi r\,\mathrm{d}r = -2\pi R_\odot^2\,\mu\,\mathrm{d}\mu$. (b) Khi $r$ chạy từ 0 đến $R_\odot$, $\mu$ chạy từ 1 về 0. Trung bình trên diện tích $\pi R_\odot^2$ là
+$$ \frac{1}{\pi R_\odot^2} \int_0^1 I_\mathrm{c}\,\frac{2 + 3\mu}{5}\, 2\pi R_\odot^2 \mu\,\mathrm{d}\mu = \frac{2 I_\mathrm{c}}{5} \int_0^1 (2\mu + 3\mu^2)\,\mathrm{d}\mu = \frac{2 I_\mathrm{c}}{5}(1 + 1) = 0.8\,I_\mathrm{c} . $$
+(c) Đọc ở tâm thì được $I_\mathrm{c}$ cho cả đĩa, trong khi trung bình thật là $0.8\,I_\mathrm{c}$, nên kết quả cao gấp $1/0.8 = 1.25$ lần, tức cao lên 25 phần trăm.
+:::
+
+::: answer exr:str-umbra-share
+(a) 0,18. (b) 0,16 phần trăm, $\qty{2.2}{W/m^2}$. (c) Gần bằng mức giảm 0,26 phần trăm vào tháng 10 năm 2003.
+:::
+
+::: solution exr:str-umbra-share
+(a) $(3800/5800)^4 = 0.184$. (b) So với quang quyển, mỗi mét vuông của nhóm phát ra ít hơn một phần $1 - 0.184 = 0.816$, nên thông lượng giảm $0.002 \times 0.816 = 0.0016$, tức 0,16 phần trăm. Con số đó ứng với $0.0016 \times \qty{1361}{W/m^2} = \qty{2.2}{W/m^2}$. (c) Ngày thấp nhất của bản ghi, vào tháng 10 năm 2003, thấp hơn trung bình $\qty{3.5}{W/m^2}$, tức 0,26 phần trăm, nên ước lượng có cỡ đúng. Một nhóm thật làm thông lượng giảm ít hơn. Phần lớn diện tích của nhóm là vùng nửa tối, sáng hơn vùng tối, và những mảng sáng quanh nhóm bù lại một phần mất mát.
+:::
+
+::: answer exr:str-cycle-read
+(a) Khoảng năm 1958 (285), 1969 (157), 1980 (233), 1990 (213), 2002 (180), 2014 (116) và 2025 (161). (b) Khoảng 11 năm. (c) Vào khoảng năm 2036.
+:::
+
+::: solution exr:str-cycle-read
+(a) Bảng của SILSO đặt các cực đại vào tháng 3 năm 1958 với 285,0; tháng 11 năm 1968 với 156,6; tháng 12 năm 1979 với 232,9; tháng 11 năm 1989 với 212,5; tháng 11 năm 2001 với 180,3; tháng 4 năm 2014 với 116,4 và tháng 10 năm 2024 với 160,9 [@silso2026]. Số đọc từ hình phải khớp với các giá trị này trong vài tháng và vài đơn vị. (b) Từ 1958,2 đến 2024,8 là 66,6 năm và sáu chu kì, nên trung bình là $66.6/6 = 11.1$ năm. (c) $2024.8 + 11.1 = 2035.9$, tức vào khoảng năm 2036. Các chu kì trong bản ghi kéo dài từ 9 đến 13,7 năm, nên cực đại tiếp theo có thể đến sớm hơn hoặc muộn hơn hai năm.
+:::
+
+::: answer exr:str-granule-count
+(a) Khoảng 6 triệu. (b) Khoảng $\qty{1.4}{″}$. (c) Khoảng một tỉ.
+:::
+
+::: solution exr:str-granule-count
+(a) Quang quyển có diện tích $4\pi R_\odot^2 = 4\pi \times (\qty{6.957e5}{km})^2 = \qty{6.08e12}{km^2}$. Mỗi hạt phủ $\qty{1e6}{km^2}$, nên cần khoảng $6 \times 10^6$ hạt để phủ kín nó. (b) $\qty{1000}{km}/\qty{1.496e8}{km} = \qty{6.7e-6}{rad}$, tức $\qty{1.4}{″}$. (c) Một ngày dài bằng $1440/8 = 180$ lần thời gian sống của một hạt, nên mỗi ngày có khoảng $180 \times 6 \times 10^6 = 1.1 \times 10^9$ hạt hình thành.
+:::
+
+::: answer exr:str-wind-loss
+(a) $2.4 \times 10^{-4}$. (b) $6.8 \times 10^{-4}$. (c) Khoảng 4,3 ngày, lâu gấp 750 lần.
+:::
+
+::: solution exr:str-wind-loss
+(a) Mười tỉ năm là $10^{10} \times \qty{3.156e7}{s} = \qty{3.156e17}{s}$. Gió mang đi $\qty{1.5e9}{kg/s} \times \qty{3.156e17}{s} = \qty{4.7e26}{kg}$, tức $\qty{4.7e26}{kg}/\qty{1.988e30}{kg} = 2.4 \times 10^{-4}$ khối lượng. (b) Ánh sáng mang đi $\qty{4.26e9}{kg/s} \times \qty{3.156e17}{s} = \qty{1.34e27}{kg}$, tức $6.8 \times 10^{-4}$. Trong thời gian Mặt Trời đốt hiđrô, cả hai đều không làm khối lượng của nó thay đổi nhiều. (c) $\qty{1.496e11}{m}/\qty{4e5}{m/s} = \qty{3.7e5}{s}$, khoảng 4,3 ngày. Ánh sáng mất $\qty{499}{s}$, nên gió mất thời gian gấp 750 lần.
+:::
+
+::: answer exr:str-foreshorten
+(a) 0,87; 0,50 và 0,17. (b) $\qty{0.29}{°}$, $\qty{0.57}{°}$ và $\qty{1.6}{°}$. (c) Vết bị ép dẹt, và sai số của $\psi$ tăng nhanh.
+:::
+
+::: solution exr:str-foreshorten
+(a) $\cos\qty{30}{°} = 0.87$, $\cos\qty{60}{°} = 0.50$ và $\cos\qty{80}{°} = 0.17$. (b) Từ $X = \sin\psi$ ta có $\delta X = \cos\psi\,\delta\psi$, nên $\delta\psi = \delta X/\cos\psi$, tính bằng radian. Ở $\qty{0}{°}$ sai số là $\qty{0.005}{rad} = \qty{0.29}{°}$, ở $\qty{60}{°}$ là $\qty{0.010}{rad} = \qty{0.57}{°}$, và ở $\qty{80}{°}$ là $\qty{0.029}{rad} = \qty{1.6}{°}$. (c) Quá $\qty{70}{°}$, sai số của $\psi$ gấp ba lần ở tâm, và còn tiếp tục tăng. Vết cũng bị ép thành một vệt mỏng, nên khó đánh dấu điểm giữa của nó.
+:::
+
+::: answer exr:str-north-group
+(a) $\phi$ lần lượt là 28,6; 29,5; 30,0 và 29,9 độ; $\psi = \qty{-60.6}{°}$, $\qty{-34.4}{°}$, $\qty{-8.3}{°}$ và $\qty{18.0}{°}$. (b) $\omega = \qty{13.09}{°/d} \pm \qty{0.02}{°/d}$, $T_\mathrm{syn} = \qty{27.49}{d} \pm \qty{0.03}{d}$, $T_\mathrm{sid} = \qty{25.57}{d} \pm \qty{0.03}{d}$. (c) Không.
+:::
+
+::: solution exr:str-north-group
+(a) Với ảnh đầu tiên, $\phi = \arcsin 0.478 = \qty{28.6}{°}$ và $\psi = \arcsin(-0.765/\cos\qty{28.6}{°}) = \arcsin(-0.871) = \qty{-60.6}{°}$. Các ảnh còn lại cho $\phi = \qty{29.5}{°}$, $\qty{30.0}{°}$ và $\qty{29.9}{°}$, và $\psi = \qty{-34.4}{°}$, $\qty{-8.3}{°}$ và $\qty{18.0}{°}$. (b) Phép khớp cho $\omega = \qty{13.09}{°/d}$, với độ bất định $\qty{0.02}{°/d}$ suy từ độ phân tán của bốn điểm. Khi đó $T_\mathrm{syn} = \qty{360}{°}/\qty{13.09}{°/d} = \qty{27.49}{d} \pm \qty{0.03}{d}$, và $1/T_\mathrm{sid} = 1/\qty{27.49}{d} + 1/\qty{365.25}{d}$ cho $T_\mathrm{sid} = \qty{25.57}{d} \pm \qty{0.03}{d}$. (c) Phương pháp đơn giản làm nhóm 13667, ở vĩ độ cao hơn, quay nhanh hơn nhóm 13664: $\qty{25.6}{d}$ so với $\qty{26.5}{d}$. Bộ dữ liệu cho thứ tự ngược lại, vì càng xa xích đạo, Mặt Trời quay càng chậm. Độ nghiêng đẩy vĩ độ đơn giản của nhóm 13667 lên phía bắc, từ khoảng $\qty{26.7}{°}$ lên $\qty{30}{°}$. Khi đó $\cos\phi$ của nhóm ra quá nhỏ, nên $\psi$ và tốc độ quay ra quá lớn. Với nhóm 13664 ở phía nam, vĩ độ đơn giản quá gần xích đạo, và tốc độ quay ra quá nhỏ.
+:::
+
+::: answer exr:str-tilt
+(a) $Y = \sin(\phi - B_0)$. (b) $Y = -0.305$, vĩ độ đơn giản $\qty{-17.7}{°}$. (c) Xa xích đạo hơn.
+:::
+
+::: hint exr:str-tilt
+Đặt $\cos\psi = 1$ và dùng $\sin(a - b) = \sin a\cos b - \cos a\sin b$.
+:::
+
+::: solution exr:str-tilt
+(a) Với $\psi = 0$, $Y = \sin\phi\cos B_0 - \cos\phi\sin B_0 = \sin(\phi - B_0)$, nên $\arcsin Y = \phi - B_0$. (b) $Y = \sin(\qty{-21.1}{°})\cos(\qty{-3.4}{°}) - \cos(\qty{-21.1}{°})\cos\qty{9.6}{°}\sin(\qty{-3.4}{°}) = -0.3594 + 0.0546 = -0.305$. Vĩ độ đơn giản là $\arcsin(-0.305) = \qty{-17.7}{°}$, gần với $\qty{-17.8}{°}$ của bản ghi mẫu, và lệch lên phía bắc $\qty{3.4}{°}$ so với vĩ độ thật. (c) Gần kinh tuyến trung tâm, một vết có vẻ nằm ở $\phi - B_0 = \phi + \qty{3.4}{°}$. Vì vậy một vết ở bán cầu bắc trông xa xích đạo hơn, còn một vết ở bán cầu nam trông gần xích đạo hơn.
 :::

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/04-delta/exercises.md
-source_hash: "26b08dff"
+source_hash: "936bb2c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,66 @@ Hàm lược cho một quy tắc tổng, tổng Poisson. (a) Nhân hai vế củ
 
 ::: figure fig:dlt-exr-poisson {fig=f4-04-exr-poisson width=1}
 Tổng Poisson của @exr:dlt-poisson với $\sigma = 0{,}5$. (a) Hàm Gauss $e^{-t^2/2\sigma^2}$ (màu mực) và các mẫu của nó tại các số nguyên (chấm), có tổng $1{,}271342$. (b) Biến đổi $\sigma\sqrt{2\pi}\,e^{-\sigma^2\omega^2/2}$ (nét đứt) và các bản sao cách nhau $2\pi$. Tổng của chúng (màu nhấn) bằng $1{,}271342$ tại $\omega = 0$, so với $\sigma\sqrt{2\pi} = 1{,}253314$ của một bản sao.
+:::
+
+## Đáp ứng xung
+
+::: exercise exr:dlt-kick-spring {level=1 kind=computation}
+Xe đẩy \qty{0.50}{kg} gắn lò xo \qty{200}{N/m}, không ma sát, đứng yên ở vị trí cân bằng. Một búa truyền cho nó cú hích \qty{0.30}{N s}. (a) Tìm tốc độ ngay sau cú hích. (b) Viết đáp ứng xung $h(t)$ của xe bằng số. (c) Tìm biên độ của chuyển động sau đó.
+:::
+
+::: exercise exr:dlt-half-sine-ring {level=3 kind=derivation}
+Cú đẩy phải ngắn đến đâu thì mới coi được là cú hích? Lấy mode của @ex:dlt-kick-ring và nửa hình sin có độ dài $\tau$, xung lượng $J$. (a) Dùng @eq:dlt-convolution để chứng tỏ sau cú đẩy, tiếng ngân bằng tiếng ngân của cú hích $J$ tại $t = \tau/2$ nhân với thừa số $\lvert\int F(t')\,e^{(\gamma - i\omega_\mathrm{d})(t' - \tau/2)}\,\mathrm{d}t'\rvert/J$. (b) Khi tắt dần yếu, chứng tỏ thừa số này bằng $\lvert\tilde{F}(\omega_0)\rvert/J = \lvert\cos(\omega_0\tau/2)\rvert/\lvert 1 - (\omega_0\tau/\pi)^2\rvert$. (c) Tính nó với $\tau = \qty{0.10}{ms}$, \qty{0.30}{ms} và \qty{1.0}{ms}. (d) Cú đẩy dài bao nhiêu thì không để lại tiếng ngân nào? @fig:dlt-exr-half-sine vẽ thừa số này.
+:::
+
+::: figure fig:dlt-exr-half-sine {fig=f4-04-exr-half-sine width=0.8}
+Tiếng ngân sau nửa hình sin có độ dài $\tau$ trên mode \qty{880}{Hz} (màu mực), vẽ theo tỉ lệ với tiếng ngân sau cú hích cùng xung lượng. Các chấm đánh dấu các cú gõ \qty{0.10}{ms}, \qty{0.30}{ms} và \qty{1.0}{ms}, còn cú đẩy \qty{1.705}{ms} không để lại tiếng ngân nào.
+:::
+
+::: exercise exr:dlt-swing-kicks {level=2 kind=computation}
+Xích đu của @exr:dlt-predict-check, khối lượng \qty{25}{kg} và chu kì \qty{3.0}{s}, có $Q = 30$. Mỗi chu kì, cha mẹ hích nó \qty{2.0}{N s} một lần, mỗi khi nó qua điểm thấp nhất theo chiều tiến. (a) Tìm biên độ sau cú hích đầu. (b) Dùng tổng các tiếng ngân để chứng tỏ sau $n$ cú hích biên độ bằng $A_1(1 - e^{-n\gamma T})/(1 - e^{-\gamma T})$, với $T$ là chu kì. (c) Biên độ của xích đu tiến tới giá trị nào? (d) Sau bao nhiêu cú hích thì nó đạt $90\,\%$ giá trị đó? @fig:dlt-exr-swing vẽ các biên độ.
+:::
+
+::: figure fig:dlt-exr-swing {fig=f4-04-exr-swing width=0.8}
+Biên độ của xích đu trong @exr:dlt-swing-kicks ngay sau mỗi cú hích trong 40 cú đầu (chấm), với giới hạn \qty{38.4}{cm} (nét đứt). Cú hích đầu cho \qty{3.82}{cm}, và xích đu vượt $90\,\%$ giới hạn ở cú thứ 22.
+:::
+
+::: exercise exr:dlt-step-response {level=2 kind=derivation}
+(a) Tích phân @eq:dlt-impulse-response từ $0$ đến $t$, và chứng tỏ đáp ứng với bậc thang lực đơn vị là hàm $s(t)$ của @ex:dlt-square-push. (b) Chứng tỏ $s(t) \to 1/m\omega_0^2$, độ giãn của lò xo dưới lực không đổi \qty{1}{N}. (c) Kiểm tra $s(0) = 0$ và $s'(0) = 0$, và giải thích vì sao bậc thang lực, khác với cú hích, không làm vận tốc nhảy.
+:::
+
+::: exercise exr:dlt-transfer-peak {level=2 kind=computation}
+(a) Từ @eq:dlt-transfer, chứng tỏ $\lvert\tilde{h}(\omega_0)\rvert = Q/m\omega_0^2$. (b) Khi tắt dần yếu, chứng tỏ $\lvert\tilde{h}\rvert^2$ giảm còn nửa đỉnh tại $\omega \approx \omega_0 \pm \gamma$. (c) Tính đỉnh và toàn bề rộng tính bằng héc cho mode của @ex:dlt-kick-ring. (d) Lực điều hòa biên độ \qty{1.0}{N} ở \qty{880}{Hz} kích thích mode này. Biên độ đạt tới bao nhiêu?
+:::
+
+::: exercise exr:dlt-rc-pulse {level=2 kind=computation}
+Mạch lọc gồm điện trở và tụ điện có hằng số thời gian $\tau = \qty{1.0}{ms}$. Cú hích điện áp đơn vị cho lối ra $h(t) = \Theta(t)\,e^{-t/\tau}/\tau$, đáp ứng xung của mạch. Lối vào là xung \qty{1.0}{V} kéo dài \qty{2.0}{ms} từ $t = 0$. (a) Tìm lối ra theo @eq:dlt-convolution, trong lúc có xung và sau đó. (b) Lối ra bằng bao nhiêu ở \qty{2.0}{ms} và ở \qty{4.0}{ms}? (c) Chứng tỏ lối ra có cùng diện tích với lối vào. @fig:dlt-exr-rc vẽ cả hai.
+:::
+
+::: figure fig:dlt-exr-rc {fig=f4-04-exr-rc width=0.8}
+Xung của @exr:dlt-rc-pulse, \qty{1.0}{V} trong \qty{2.0}{ms} (màu mực), và lối ra của mạch lọc (màu nhấn). Lối ra leo tới \qty{0.865}{V} khi xung kết thúc và giảm còn \qty{0.117}{V} ở \qty{4.0}{ms}.
+:::
+
+## Hàm delta là gì
+
+::: exercise exr:dlt-distribution-rules {level=1 kind=computation}
+Dùng $\langle\delta', \varphi\rangle = -\varphi'(0)$ và $\langle\delta'', \varphi\rangle = \varphi''(0)$. (a) Tính $\int_{-\infty}^{\infty}\delta'(x)\,e^{x}\cos x\,\mathrm{d}x$. (b) Tính $\int_{-\infty}^{\infty}\delta''(x)\,(x^2 + 3x)\,\mathrm{d}x$. (c) Chứng tỏ $\delta'(-x) = -\delta'(x)$, tức đạo hàm của hàm delta là hàm lẻ.
+:::
+
+::: exercise exr:dlt-bump-smooth {level=2 kind=derivation}
+Vì sao hàm bướu @eq:dlt-bump là hàm thử? Đặt $g(x) = e^{-1/x}$ khi $x > 0$ và $g(x) = 0$ khi $x \le 0$. (a) Chứng tỏ khi $x > 0$ mỗi đạo hàm của $g$ có dạng $P_n(1/x)\,e^{-1/x}$, với $P_n$ là đa thức. (b) Chứng tỏ mỗi đạo hàm đó tiến về $0$ khi $x \to 0^+$, nên mọi đạo hàm của $g$ tồn tại tại $0$ và bằng $0$. (c) Viết hàm bướu qua $g$, và giải thích vì sao nó trơn và bằng không ngoài $(-1, 1)$.
+:::
+
+::: exercise exr:dlt-quadrupole {level=2 kind=computation}
+Các điện tích $q$ tại $x = \pm d$ và $-2q$ tại $x = 0$ có tổng điện tích và tổng mômen lưỡng cực đều bằng không. (a) Chứng tỏ mật độ của chúng tiến tới $q d^2\,\delta''(x)$ khi $d$ co lại mà $qd^2$ giữ nguyên. (b) Chứng tỏ khi đó năng lượng trong thế $V$ tiến tới $qd^2\,V''(0)$. (c) Lấy $q = \qty{1.0}{nC}$, $d = \qty{2.0}{mm}$ và $V = V_0\cos(x/a)$, với $V_0 = \qty{100}{V}$ và $a = \qty{1.0}{cm}$. So sánh năng lượng chính xác với kết quả của (b). @fig:dlt-exr-quadrupole vẽ ba điện tích.
+:::
+
+::: figure fig:dlt-exr-quadrupole {fig=f4-04-exr-quadrupole width=1}
+Các điện tích của @exr:dlt-quadrupole. (a) Ba điện tích $q$, $-2q$ và $q$ vẽ thành các xung Gauss rộng $0{,}05$, với $qd^2 = 1$ và $d = 0{,}5$ (nét đứt), $d = 0{,}25$ (màu mực). (b) Giới hạn $qd^2\,\delta_\varepsilon''$ với $\varepsilon = 0{,}1$ (màu nhấn): một gai chúc xuống ở giữa, kẹp giữa hai bướu hướng lên.
+:::
+
+## Thực hành
+
+::: exercise exr:dlt-glass-lab-q {level=2 kind=computation}
+Dùng kết quả của bài thực hành ở @sec:dlt-tap-lab, $Q_1 = 1100$ tại \qty{880.4}{Hz}. (a) Mode mạnh nhất ngân bao nhiêu chu kì trước khi biên độ giảm còn $1\,\%$? (b) Tìm toàn bề rộng vạch của nó tính bằng héc, và độ dài bản ghi để biến đổi có bốn điểm trên bề rộng đó. (c) Rót nước vào ly làm mode này hạ xuống \qty{700}{Hz} với cùng $Q$. Thời gian tắt dần của nó bây giờ là bao nhiêu?
 :::

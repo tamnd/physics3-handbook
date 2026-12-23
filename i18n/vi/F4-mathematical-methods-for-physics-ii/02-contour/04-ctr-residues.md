@@ -1,7 +1,7 @@
 ---
 title: Tích phân thực bằng thặng dư
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/04-ctr-residues.md
-source_hash: "dc9a40fd"
+source_hash: "550d89aa"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $$ \int_{-\infty}^{\infty}\frac{P(x)}{Q(x)}\,\mathrm{d}x = 2\pi i\sum_{\operator
 Nửa mặt phẳng dưới cho cùng kết quả, với dấu trừ của một vòng đi theo chiều kim đồng hồ.
 
 ::: figure fig:ctr-closing {fig=f4-02-closing width=1 interactive=closing-arc}
-Khép đường đi. (a) Đoạn từ $-R$ tới $R$ và nửa đường tròn $C_R$ bán kính $R = 2$ (màu nhấn), bao quanh cực điểm của $1/(1 + z^2)$ tại $i$ (chấm); cực điểm tại $-i$ (chấm rỗng) nằm bên ngoài; nửa đường tròn bán kính $5$ là nét đứt. (b) Phần của nửa đường tròn, $\pi - 2\arctan R$ (màu nhấn), và cận của nó $\pi R/(R^2 - 1)$ (nét đứt), theo $R$ từ $1{,}2$ tới $10$. Tại $R = 2$, $5$ và $10$ phần đó là $0{,}927$, $0{,}395$ và $0{,}199$ (các chấm). Trong hình động, thanh trượt làm $R$ tăng.
+Khép đường đi. (a) Đoạn từ $-R$ tới $R$ và nửa đường tròn $C_R$ bán kính $R = 2$ (màu nhấn), bao quanh cực điểm của $1/(1 + z^2)$ tại $i$ (chấm); cực điểm tại $-i$ (chấm rỗng) nằm bên ngoài; nửa đường tròn bán kính $5$ là nét đứt. (b) Phần của nửa đường tròn, $\pi - 2\arctan R$ (màu nhấn), và cận của nó $\pi R/(R^2 - 1)$ (nét đứt), theo $R$ từ $1{,}2$ tới $10$. Tại $R = 2$, $5$ và $10$ phần đó là $0{,}927$, $0{,}395$ và $0{,}199$ (các chấm). Trong hình động, thanh trượt đặt $R$: khi $R > 1$ đường đi kín cho $\pi$, và phần của nửa đường tròn tắt dần khi $R$ tăng.
 :::
 
 Cung của @fig:ctr-closing có thể tính trọn vẹn: đoạn thẳng cho $2\arctan R$, nên cung cho $\pi - 2\arctan R$. Tại $R = 10$ giá trị này là $0{,}199$, dưới cận $0{,}317$, và cả hai co lại như $1/R$.

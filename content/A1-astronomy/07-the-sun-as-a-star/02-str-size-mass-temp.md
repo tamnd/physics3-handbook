@@ -41,7 +41,7 @@ That is 332 946 masses of the Earth, and 1048 masses of Jupiter. All eight plane
 
 ## The mean density
 
-Is the Sun made of rock, of liquid or of gas? Its mean density gives a first hint.
+Its mean density gives a first hint of what the Sun is made of: rock, liquid or gas.
 
 ::: example ex:str-density (The mean density of the Sun)
 Find the mean density of the Sun from $M_\odot = \qty{1.988e30}{kg}$ and $R_\odot = \qty{6.957e8}{m}$, and compare it with water, $\qty{1000}{kg/m^3}$, and the Earth, $\qty{5514}{kg/m^3}$.

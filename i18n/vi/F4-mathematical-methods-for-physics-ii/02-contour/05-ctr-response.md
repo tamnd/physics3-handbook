@@ -1,7 +1,7 @@
 ---
 title: Đáp ứng và tính nhân quả
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/05-ctr-response.md
-source_hash: "9dc259ec"
+source_hash: "aba45932"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ với $\gamma < \omega_0$, và $\omega = i\bigl(\gamma \pm \sqrt{\gamma^2 - \ome
 Các sách viết một sóng dưới dạng $e^{-i\omega t}$ có số phức liên hợp của $\chi$ này. Ở đó một đáp ứng nhân quả giải tích trong nửa mặt phẳng trên và các cực điểm của nó nằm dưới trục. Vật lí vẫn như nhau; chỉ có phía là thay đổi.
 
 ::: figure fig:ctr-response {fig=f4-02-response width=1 interactive=response}
-(a) Các cực điểm của @eq:ctr-oscillator-response trong mặt phẳng của một $\omega$ phức với $\gamma = 0{,}2\,\omega_0$ (các chấm), và các đường đi mà chúng theo khi $\gamma$ tăng từ $0$ tới $2\omega_0$ (màu mực). Nửa mặt phẳng dưới, nơi $\chi$ giải tích, được tô bóng. (b) Hai phần $m\omega_0^2\chi'$ (màu mực) và $m\omega_0^2\chi''$ (màu nhấn) của @eq:ctr-oscillator-parts theo $\omega/\omega_0$, với cùng độ tắt dần. Trong hình động, các thanh trượt đặt $\omega_0$ và $\gamma$; các cực điểm di chuyển, và $\chi'$, $\chi''$ cùng sự đáp lại với một cú hích đi theo.
+(a) Các cực điểm của @eq:ctr-oscillator-response trong mặt phẳng của một $\omega$ phức với $\gamma = 0{,}2\,\omega_0$ (các chấm), và các đường đi mà chúng theo khi $\gamma$ tăng từ $0$ tới $2\omega_0$ (màu mực). Nửa mặt phẳng dưới, nơi $\chi$ giải tích, được tô bóng. (b) Hai phần $m\omega_0^2\chi'$ (màu mực) và $m\omega_0^2\chi''$ (màu nhấn) của @eq:ctr-oscillator-parts theo $\omega/\omega_0$, với cùng độ tắt dần. Trong hình động, thanh trượt đặt $\gamma/\omega_0$: các cực điểm di chuyển, và $\chi'$, $\chi''$ cùng sự đáp lại với cú hích thay đổi theo.
 :::
 
 ## Sự đáp lại với một cú hích bằng thặng dư

@@ -1,0 +1,97 @@
+# S14, chapter 10, fig:frc-push-box. The box of ex:frc-box-start: 10 kg on a level floor, mu_s = 0.5, mu_k = 0.4,
+# g = 9.81 m/s^2, so F_N = 98.1 N, the limit of static friction mu_s F_N = 49.05 N and kinetic friction
+# mu_k F_N = 39.24 N. The reader sets the push of the hand along the floor, and whether the box is at rest or already
+# sliding before the push. The model of sec:frc-friction: a box at rest stays at rest while the push is below the
+# limit, and static friction then equals the push. A push that reaches the limit starts the box (exactly at the
+# limit the box slides, as in parts (b) and (d) of the example, and the model takes a push within 1e-6 N of 49.05 N
+# as the limit). A sliding box feels kinetic friction 39.24 N whatever the push, and a = (push - 39.24 N) / 10 kg.
+# The start values, a push of 30 N on a box at rest, are panel (a) of the still figs/S14/s14-10-push-box.py and part
+# (a) of ex:frc-box-start; a push of 49.05 N gives panels (b) and (c) and part (d).
+inputs:
+  - key: F
+    label:
+      en: "Push of the hand along the floor, <var>F</var> (N)"
+      vi: "Lực đẩy của tay dọc theo sàn, <var>F</var> (N)"
+    min: 0
+    max: 70
+    step: 0.01
+    start: 30
+  - key: s
+    label:
+      en: "The box before this push, 0 at rest, 1 already sliding"
+      vi: "Cái hộp trước lực đẩy này, 0 đứng yên, 1 đang trượt"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: F
+    label:
+      en: "Push, <var>F</var>"
+      vi: "Lực đẩy, <var>F</var>"
+    unit: "N"
+    digits: 2
+  - key: ff
+    label:
+      en: "Friction of the floor, <var>F</var><sub><var>f</var></sub>"
+      vi: "Lực ma sát của sàn, <var>F</var><sub><var>f</var></sub>"
+    unit: "N"
+    digits: 2
+  - key: net
+    label:
+      en: "Net force, forward positive"
+      vi: "Hợp lực, chiều dương hướng về phía trước"
+    unit: "N"
+    digits: 2
+  - key: a
+    label:
+      en: "Acceleration, forward positive, <var>a</var>"
+      vi: "Gia tốc, chiều dương hướng về phía trước, <var>a</var>"
+    unit: "m/s²"
+    digits: 3
+say:
+  none:
+    en: "Nothing pushes the box along the level floor, so there is no static friction. The box stays at rest."
+    vi: "Không có gì đẩy cái hộp dọc theo sàn nằm ngang, nên không có lực ma sát nghỉ. Cái hộp vẫn đứng yên."
+  rest:
+    en: "The box stays at rest. Static friction matches the push, {ff} N, so the net force is zero. Its limit on this level floor is {lim} N."
+    vi: "Cái hộp vẫn đứng yên. Lực ma sát nghỉ bằng lực đẩy, {ff} N, nên hợp lực bằng không. Ma sát giới hạn trên sàn nằm ngang này là {lim} N."
+  start:
+    en: "The push reaches the limit of static friction, {lim} N, and the box starts to slide. Kinetic friction is only {kin} N, so the box speeds up at {a} m/s²."
+    vi: "Lực đẩy đạt tới ma sát giới hạn, {lim} N, và cái hộp bắt đầu trượt. Lực ma sát trượt chỉ là {kin} N, nên cái hộp nhanh dần với gia tốc {a} m/s²."
+  slides:
+    en: "The box slides on the level floor. Kinetic friction stays {kin} N whatever the push, and the net force of {net} N gives an acceleration of {a} m/s²."
+    vi: "Cái hộp trượt trên sàn nằm ngang. Lực ma sát trượt giữ ở {kin} N dù đẩy mạnh bao nhiêu, và hợp lực {net} N cho gia tốc {a} m/s²."
+  steady:
+    en: "The box slides, and the push equals the kinetic friction, {kin} N. The net force is zero, so the box keeps a steady speed."
+    vi: "Cái hộp đang trượt, và lực đẩy bằng lực ma sát trượt, {kin} N. Hợp lực bằng không, nên cái hộp giữ tốc độ không đổi."
+  slows:
+    en: "The box slides, but the push is less than the kinetic friction, {kin} N. The box slows at {slow} m/s², and once it stops, static friction takes over."
+    vi: "Cái hộp đang trượt, nhưng lực đẩy nhỏ hơn lực ma sát trượt, {kin} N. Cái hộp chậm dần với gia tốc có độ lớn {slow} m/s², và khi nó dừng, lực ma sát nghỉ lại tác dụng."
+# The values, from python3 with m = 10 kg, g = 9.81 m/s^2: F_N = 98.10000000000001, mu_s F_N = 49.050000000000004,
+# mu_k F_N = 39.24000000000001; a = (F - 39.24000000000001) / 10.
+checks:
+  # ex:frc-box-start (a): a push of 30 N, the box at rest, static friction 30 N
+  - in: {}
+    out: {ff: 30, net: 0, a: 0, lim: 49.050000000000004, kin: 39.24000000000001, say: rest}
+  # ex:frc-box-start (b) and (d): a push equal to the limit starts the box, and a = 9.81 N / 10 kg = 0.981 m/s^2
+  - in: {F: 49.05}
+    out: {ff: 39.24000000000001, net: 9.809999999999988, a: 0.9809999999999988, say: start}
+  # ex:frc-box-start (c): a push of 39.24 N on a sliding box, a steady speed
+  - in: {F: 39.24, s: 1}
+    out: {ff: 39.24000000000001, net: 0, a: 0, say: steady}
+  # a push of 39.24 N on a box at rest leaves it at rest: below the limit, static friction matches the push
+  - in: {F: 39.24, s: 0}
+    out: {ff: 39.24, a: 0, say: rest}
+  # a little below the limit the box stays at rest
+  - in: {F: 49.04}
+    out: {ff: 49.04, a: 0, say: rest}
+  # no push: no friction
+  - in: {F: 0}
+    out: {ff: 0, a: 0, say: none}
+  # the end of the slider: a = (70 - 39.24) / 10
+  - in: {F: 70}
+    out: {ff: 39.24000000000001, net: 30.75999999999999, a: 3.075999999999999, say: slides}
+  # a sliding box pushed with 30 N slows at 0.924 m/s^2
+  - in: {F: 30, s: 1}
+    out: {ff: 39.24000000000001, a: -0.9240000000000009, slow: 0.9240000000000009, say: slows}

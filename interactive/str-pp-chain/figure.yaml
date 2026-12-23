@@ -1,0 +1,94 @@
+# A1, chapter 7, fig:str-pp-chain. The proton-proton chain (the ppI branch) step by step, after the still program
+# figs/A1/a1-07-pp-chain.py: protons red, neutrons grey. The five reactions that make one helium nucleus come in
+# order: p + p -> d + e+ + nu_e twice, d + p -> He-3 + gamma twice, He-3 + He-3 -> He-4 + p + p once
+# (sec:str-fusion, "The proton-proton chain"). The reader sets the step, from 0, six protons before any reaction, to 5,
+# the whole chain. The figure shows the nuclei present after the step and the running count: the positrons, neutrinos
+# and gamma rays given out, the protons taken in and given back, the mass of the nuclei and the mass they have lost.
+# Delta m is the mass of the nuclei only: the six protons at the start less the nuclei present. A positron leaves the
+# count when it is made, so its mass is part of Delta m, and the neutrinos are massless. After step 5 this is
+# 4 m_p - m_alpha = 0.027600 u, 0.00685 of the four protons and 25.71 MeV (eq:str-mass-defect). The masses are the
+# nuclear masses of CODATA 2022, to all their digits (figure.js lists them); with the six-decimal values that the text
+# quotes, 4 m_p - m_alpha is 0.027598 u, and the text's 0.027600 u is that of the full values. At the start value,
+# step 5, the figure shows the whole chain, as the still.
+inputs:
+  - key: step
+    label:
+      en: "Reactions made, from 0 (six protons) to 5 (one helium nucleus)"
+      vi: "Số phản ứng đã xảy ra, từ 0 (sáu proton) đến 5 (một hạt nhân heli)"
+    min: 0
+    max: 5
+    step: 1
+    start: 5
+readout:
+  - key: used
+    label:
+      en: "Protons used"
+      vi: "Số proton đã dùng"
+    unit: ""
+    digits: 0
+  - key: pos
+    label:
+      en: "Positrons e<sup>+</sup>"
+      vi: "Positron e<sup>+</sup>"
+    unit: ""
+    digits: 0
+  - key: nu
+    label:
+      en: "Neutrinos <var>ν</var><sub>e</sub>"
+      vi: "Neutrino <var>ν</var><sub>e</sub>"
+    unit: ""
+    digits: 0
+  - key: dm
+    label:
+      en: "Mass lost by the nuclei, Δ<var>m</var>"
+      vi: "Khối lượng các hạt nhân mất đi, Δ<var>m</var>"
+    unit: "u"
+    digits: 6
+  - key: frac
+    label:
+      en: "As a share of the protons used, Δ<var>m</var>/(<var>n</var> <var>m</var><sub>p</sub>)"
+      vi: "Tính theo phần khối lượng các proton đã dùng, Δ<var>m</var>/(<var>n</var> <var>m</var><sub>p</sub>)"
+    unit: ""
+    digits: 5
+  - key: E
+    label:
+      en: "Energy given out, Δ<var>m</var> <var>c</var><sup>2</sup>"
+      vi: "Năng lượng tỏa ra, Δ<var>m</var> <var>c</var><sup>2</sup>"
+    unit: "MeV"
+    digits: 2
+say:
+  start:
+    en: "Six protons, before any reaction. Their mass is {M_en} u. Four of them will become one helium nucleus, and two will come back at the end."
+    vi: "Sáu proton, trước mọi phản ứng. Khối lượng của chúng là {M_vi} u. Bốn proton sẽ trở thành một hạt nhân heli, còn hai proton được trả lại ở cuối chuỗi."
+  pp:
+    en: "Step {k}: two protons join into a deuteron, and one of them turns into a neutron, giving out a positron and a neutrino. This is the slow step, made by the weak force. So far {used} protons are used, and the nuclei have lost {dm} u, which goes out as {E} MeV."
+    vi: "Bước {k}: hai proton kết hợp thành deuteron, và một trong hai biến thành neutron, phát ra positron và neutrino. Đây là bước chậm, do lực yếu gây ra. Đến giờ đã dùng {used} proton, và các hạt nhân mất {dm} u, tỏa ra thành {E} MeV."
+  dp:
+    en: "Step {k}: a deuteron captures a proton and makes helium-3, giving out a gamma ray. So far {used} protons are used, and the nuclei have lost {dm} u, which goes out as {E} MeV."
+    vi: "Bước {k}: deuteron bắt một proton và tạo thành heli-3, phát ra tia gamma. Đến giờ đã dùng {used} proton, và các hạt nhân mất {dm} u, tỏa ra thành {E} MeV."
+  end:
+    en: "Step 5: two nuclei of helium-3 make one of helium-4 and give back two protons. In all, four protons have become one helium nucleus, two positrons and two neutrinos. The nuclei have lost 4 mₚ − mα = {dm} u, a share {frac} of the mass of the four protons, and Δm c² = {E} MeV. When the positrons meet two electrons, the mass of the electrons adds to it: {Eall} MeV in all."
+    vi: "Bước 5: hai hạt nhân heli-3 tạo thành một hạt nhân heli-4 và trả lại hai proton. Tính chung, bốn proton đã trở thành một hạt nhân heli, hai positron và hai neutrino. Các hạt nhân mất 4 mₚ − mα = {dm} u, tức {frac} khối lượng của bốn proton, và Δm c² = {E} MeV. Khi hai positron gặp hai electron, khối lượng của các electron góp thêm vào: tổng cộng {Eall} MeV."
+checks:
+  # The start value, the whole chain of the still (fig:str-pp-chain), and eq:str-mass-defect: four protons used, two
+  # given back; Delta m = 4 m_p - m_alpha = 0.027600 u, 0.00685 of 4 m_p, and Delta m c^2 = 25.71 MeV. With the two
+  # electrons that meet the positrons, 26.73 MeV, the mass of four hydrogen atoms less one helium atom
+  # (sec:str-fusion, "Four protons and a helium nucleus"). The charge and the nucleons are 6, as at the start.
+  - in: {}
+    out: {dm: 0.02759968718660044, frac: 0.006850077437116058, E: 25.708943016195192, Eall: 26.730940803785444, used: 4, taken: 6, back: 2, pos: 2, nu: 2, gam: 2, nh4: 1, np: 2, nd: 0, nh3: 0, Z: 6, A: 6, say: end}
+  # Step 0: six protons, nothing lost (the still program: six protons go in)
+  - in: {step: 0}
+    out: {M: 6.0436587994734, dm: 0, E: 0, used: 0, pos: 0, nu: 0, gam: 0, np: 6, Z: 6, A: 6, say: start}
+  # Step 1, p + p -> d + e+ + nu_e: one positron and one neutrino; 2 m_p - m_d = 0.93 MeV, the positron's mass
+  # counted as given out. The charge of the lost proton goes to the positron.
+  - in: {step: 1}
+    out: {dm: 0.0009997206137999865, E: 0.9312337534309586, used: 2, pos: 1, nu: 1, gam: 0, np: 4, nd: 1, Z: 6, A: 6, say: pp}
+  # Step 2: the first step twice, two positrons and two neutrinos, as for each helium nucleus (sec:str-fusion)
+  - in: {step: 2}
+    out: {used: 4, pos: 2, nu: 2, gam: 0, np: 2, nd: 2, Z: 6, A: 6, say: pp}
+  # Step 3, d + p -> He-3 + gamma: 5.49 MeV more, 2 x 0.93 + 5.49 = 7.36 MeV so far, and one gamma ray
+  - in: {step: 3}
+    out: {E: 7.35589020809212, used: 5, pos: 2, gam: 1, np: 1, nd: 1, nh3: 1, Z: 6, A: 6, say: dp}
+  # Step 4: two helium-3 nuclei, all six protons taken in
+  - in: {step: 4}
+    out: {used: 6, taken: 6, back: 0, gam: 2, np: 0, nd: 0, nh3: 2, Z: 6, A: 6, say: dp}
