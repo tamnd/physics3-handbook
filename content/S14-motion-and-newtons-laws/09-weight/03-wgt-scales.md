@@ -2,19 +2,19 @@
 title: What a scale reads
 ---
 
-You step on a bathroom scale, and it shows \qty{60.0}{kg}. But a scale cannot see your mass. It feels only the push of your feet on its top. So what does it measure, and when does it show your mass? This section answers with the normal force and the third law.
+You step on a bathroom scale, and it shows \qty{60.0}{kg}. But a scale cannot see your mass: it feels only the push of your feet on its top. So what does it measure, and when does it show your mass? This section answers with the normal force and the third law.
 
 ## A bathroom scale
 
-Inside a bathroom scale there is a spring, or a small metal part that bends like a stiff spring. Your feet press the top of the scale down. The spring gets a little shorter until it pushes up on you as hard as you push down on it. The scale measures how much its spring is pressed. So it measures the push of your feet on its top.
+Inside a bathroom scale there is a spring, or a small metal part that bends like a stiff spring. Your feet press the top of the scale down. The spring gets a little shorter until it pushes up on you as hard as you push down on it. The scale measures how much its spring is pressed, so it measures the push of your feet on its top.
 
-The push of your feet on the scale and the normal force of the scale on you are a pair of the third law (@law:trd-third-law). They have the same size. So a bathroom scale measures the size of the normal force on you, @fig:wgt-bathroom-scale.
+The push of your feet on the scale and the normal force of the scale on you are a pair of the third law (@law:trd-third-law). They have the same size, so a bathroom scale measures the size of the normal force on you, @fig:wgt-bathroom-scale.
 
 ::: figure fig:wgt-bathroom-scale {fig=s14-09-bathroom-scale width=1}
 A person stands at rest on a bathroom scale. In the middle, the forces on the person: the normal force of the scale up and the weight down. On the right, the forces on the scale: the push of the feet down and the normal force of the floor up. The weight of the scale is small and left out. The strokes mark a pair of the third law. All arrows are drawn to one scale.
 :::
 
-When you stand still on a level scale, only two forces act on you: your weight and the normal force of the scale. The net force is zero, so the normal force equals your weight. The scale then measures your weight. For a person of \qty{60.0}{kg} this is $\qty{60.0}{kg} \times \const{g} = \qty{588.6}{N}$.
+When you stand still on a level scale, only two forces act on you: your weight and the normal force of the scale. The net force is zero, so the normal force equals your weight, and the scale measures your weight. For a person of \qty{60.0}{kg} this is $\qty{60.0}{kg} \times \const{g} = \qty{588.6}{N}$.
 
 The display shows kilograms, not newtons. The scale divides the push by \qty{9.81}{N/kg}, as its maker set it up, and shows the result. This gives your mass, but only when the push equals your weight and $g$ is \qty{9.81}{N/kg}.
 
@@ -22,7 +22,7 @@ The display shows kilograms, not newtons. The scale divides the push by \qty{9.8
 
 The size of the force that a scale or another support pushes up on you with is your **apparent weight**. It is what a scale reads, and what you feel in your feet and legs. Your apparent weight equals your weight when you stand still on a level scale and nothing else pushes or pulls you up or down. In other cases it can be larger or smaller.
 
-Stand on a bathroom scale beside a table and press down on the table with your hands. The table pushes up on your hands. Now the scale has less to hold, and the reading drops. Bend your knees fast, and the reading changes during the motion, because you speed up or slow down. @sec:wgt-lifts finds the reading when the whole scale speeds up, in a lift. @sec:wgt-misconceptions returns to the idea that a scale measures mass.
+Stand on a bathroom scale beside a table and press down on the table with your hands. The table pushes up on your hands, so the scale has less to hold, and the reading drops. Bend your knees fast, and the reading changes during the motion, because you speed up or slow down. @sec:wgt-lifts finds the reading when the whole scale speeds up, in a lift. @sec:wgt-misconceptions returns to the idea that a scale measures mass.
 
 ## A kitchen scale
 
@@ -54,13 +54,13 @@ An old balance with two pans works in another way. It compares the weight of a b
 
 ## A scale on a slope
 
-Put a bathroom scale on a slope and stand on it. The top of the scale is now tilted. The scale pushes perpendicular to its top, so the normal force is tilted too, @fig:wgt-scale-slope. Friction between your shoes and the scale keeps you from sliding. The normal force and the friction together balance your weight.
+Put a bathroom scale on a slope and stand on it. The top of the scale is now tilted. The scale pushes perpendicular to its top, so the normal force is tilted too, @fig:wgt-scale-slope. Friction between your shoes and the scale keeps you from sliding, and the normal force and the friction together balance your weight.
 
 ::: figure fig:wgt-scale-slope {fig=s14-09-scale-slope width=1}
 A person stands still on a bathroom scale. (a) On a level floor: the normal force of the scale is as long as the weight. (b) On a slope: the normal force of the scale is tilted and shorter than the weight. The friction of the scale on the shoes points up the slope. All arrows are drawn to one scale.
 :::
 
-The normal force and the friction share the job of holding up your weight. So the normal force is smaller than your weight. The scale measures only the push perpendicular to its top, so it reads less than on a level floor. On a steeper slope it reads even less. Your mass and your weight have not changed. Chapter 10 finds how much less the scale reads.
+The normal force and the friction share the job of holding up your weight, so the normal force is smaller than your weight. The scale measures only the push perpendicular to its top, so it reads less than on a level floor. On a steeper slope it reads even less, although your mass and your weight have not changed. Chapter 10 finds how much less the scale reads.
 
 ::: check chk:wgt-scales
 1. What does a bathroom scale measure? Why does it show your mass when you stand still on it on a level floor?

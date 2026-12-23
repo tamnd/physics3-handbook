@@ -2,13 +2,13 @@
 title: When the force changes
 ---
 
-In the examples of @sec:snd-method the forces stayed the same, so the acceleration stayed the same. Real pushes change. A kick grows and fades in about a hundredth of a second, and a friend who pushes you on a skateboard starts gently and lets go. The second law holds at each instant: at each time, the acceleration of a body of constant mass is $a = F_\text{net}/m$, with the net force at that time. This section reads a graph of a force that changes, and finds the motion from it.
+In the examples of @sec:snd-method the forces stayed the same, so the acceleration stayed the same, but real pushes change. A kick grows and fades in about a hundredth of a second, and a friend pushing you on a skateboard starts gently and lets go. The second law holds at each instant: the acceleration of a body of constant mass is $a = F_\text{net}/m$, with the net force at that time. This section reads a graph of a force that changes, and finds the motion from it.
 
 ## A force-time graph and its acceleration-time graph
 
-A force sensor records a force many times each second. Its graph of the force against the time is a force-time graph. Divide each value of the net force by the mass, and you get the acceleration-time graph of the body. The two graphs have the same shape; only the numbers on the vertical axis change.
+A force sensor records a force many times each second, and its graph of the force against the time is a force-time graph. Divide each value of the net force by the mass, and you get the acceleration-time graph of the body. The two graphs have the same shape; only the numbers on the vertical axis change.
 
-@fig:snd-force-graph shows a made-up push on a cart of mass $m = \qty{2.0}{kg}$ on a level floor with no friction. The push is the only force along the floor, so it is the net force. It grows steadily from 0 to \qty{4.0}{N} in the first \qty{2.0}{s}. It stays at \qty{4.0}{N} until \qty{4.0}{s}, and then it stops. Divided by \qty{2.0}{kg}, these values give an acceleration that grows from 0 to \qty{2.0}{m/s^2}, stays at \qty{2.0}{m/s^2}, and falls to 0 at \qty{4.0}{s}.
+@fig:snd-force-graph shows a made-up push on a cart of mass $m = \qty{2.0}{kg}$ on a level floor with no friction. The push is the only force along the floor, so it is the net force. It grows steadily from 0 to \qty{4.0}{N} in the first \qty{2.0}{s}, stays at \qty{4.0}{N} until \qty{4.0}{s}, and then stops. Divided by \qty{2.0}{kg}, these values give an acceleration that grows from 0 to \qty{2.0}{m/s^2}, stays at \qty{2.0}{m/s^2}, and falls to 0 at \qty{4.0}{s}.
 
 ::: figure fig:snd-force-graph {fig=s14-07-force-graph width=1 interactive=snd-force-graph}
 A push on a cart of \qty{2.0}{kg} on a level floor with no friction (made-up values), and the motion that it gives. Top: the force-time graph. Middle: the acceleration-time graph, the same shape divided by the mass. Bottom: the velocity-time graph. Look at the times when the force changes: the velocity graph bends up while the push grows, rises in a straight line while it is steady, and goes flat when it stops. On the site you can draw your own force graph with the mouse, and the two graphs below it follow.
@@ -16,7 +16,7 @@ A push on a cart of \qty{2.0}{kg} on a level floor with no friction (made-up val
 
 ## A push that grows
 
-While the push grows, the acceleration grows. The velocity rises, and it rises faster and faster: the velocity-time graph bends up, because its slope is the acceleration (@sec:acc-velocity-graphs). While the push is steady, the acceleration is constant and the velocity graph is a straight line, as in Chapter 3.
+While the push grows, the acceleration grows, and the velocity rises faster and faster. The velocity-time graph bends up, because its slope is the acceleration (@sec:acc-velocity-graphs). While the push is steady, the acceleration is constant and the velocity graph is a straight line, as in Chapter 3.
 
 ## A push that stops
 
@@ -30,7 +30,7 @@ A push of \qty{3.0}{N} for \qty{2.0}{s} on a cart of \qty{2.0}{kg}, against a fr
 
 ## The velocity from the area
 
-In @sec:acc-area the area under a velocity-time graph gave the displacement. The same idea applies to the acceleration-time graph. Over a short time $\Delta t$ the acceleration is nearly constant, so the velocity changes by $a\,\Delta t$: the area of a thin strip under the acceleration-time graph. Add the strips to get the rule. *The change of velocity between two times is the area under the acceleration-time graph between those times.* As in @sec:acc-area, an area below the time axis counts as negative.
+In @sec:acc-area the area under a velocity-time graph gave the displacement, and the same idea applies to the acceleration-time graph. Over a short time $\Delta t$ the acceleration is nearly constant, so the velocity changes by $a\,\Delta t$, the area of a thin strip under the graph. Add the strips to get the rule: *The change of velocity between two times is the area under the acceleration-time graph between those times.* As in @sec:acc-area, an area below the time axis counts as negative.
 
 In @fig:snd-force-graph the area under the acceleration graph from 0 to \qty{2.0}{s} is a triangle, $\frac{1}{2} \times \qty{2.0}{s} \times \qty{2.0}{m/s^2} = \qty{2.0}{m/s}$. From \qty{2.0}{s} to \qty{4.0}{s} it is a rectangle, $\qty{2.0}{s} \times \qty{2.0}{m/s^2} = \qty{4.0}{m/s}$. The cart started at rest, so it ends with $\qty{2.0}{m/s} + \qty{4.0}{m/s} = \qty{6.0}{m/s}$, the height of the flat part of the velocity graph.
 

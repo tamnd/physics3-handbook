@@ -16,12 +16,12 @@ title: Solutions
 1. A straight line that slopes up. The acceleration is constant; the velocity is not.
 2. Three times the pull gives three times the acceleration: $3 \times \qty{0.50}{m/s^2} = \qty{1.5}{m/s^2}$.
 3. Twice the mass gives half the acceleration: \qty{0.40}{m/s^2}.
-4. If $a$ is in proportion to $1/m$, the graph of $a$ against $1/m$ is a straight line through the origin, and a straight line is easy to test by eye. The graph of $a$ against $m$ is a curve, and many curves look alike.
+4. If $a$ is in proportion to $1/m$, the graph of $a$ against $1/m$ is a straight line through the origin. A straight line is easy to test by eye. The graph of $a$ against $m$ is a curve, and many curves look alike.
 5. The graph of the velocity in @fig:snd-one-run is a straight sloping line, so the speed grew at a steady rate. A steady pull gave a steady acceleration, not a steady speed.
 :::
 
 ::: answer chk:snd-law
-1. In an inertial frame, the acceleration of a body has the direction of the net force on it, and its size is the size of the net force divided by the mass.
+1. In an inertial frame, the acceleration of a body has the direction of the net force on it. Its size is the size of the net force divided by the mass.
 2. $a = \qty{6.0}{N} / \qty{3.0}{kg} = \qty{2.0}{m/s^2}$.
 3. To the left. The cart slows down while it moves to the right, so its acceleration points to the left. By the second law the net force points the same way as the acceleration.
 4. $\qty{1}{N/kg} = \qty{1}{kg\,m/s^2} / \qty{1}{kg} = \qty{1}{m/s^2}$.
@@ -37,7 +37,7 @@ title: Solutions
 :::
 
 ::: answer chk:snd-method
-1. One body: the box. Its forces: the push of the person, \qty{80}{N} forward; the friction of the floor, \qty{55}{N} backward; its weight and the push of the floor, which balance. An axis: along the floor, positive forward. The sum: $F_\text{net} = \qty{80}{N} - \qty{55}{N} = \qty{25}{N}$. Solve: $a = \qty{25}{N} / \qty{25}{kg} = \qty{1.0}{m/s^2}$, forward.
+1. One body: the box. Its forces: the push of the person, \qty{80}{N} forward, and the friction of the floor, \qty{55}{N} backward. Its weight and the push of the floor balance. An axis: along the floor, positive forward. The sum: $F_\text{net} = \qty{80}{N} - \qty{55}{N} = \qty{25}{N}$. Solve: $a = \qty{25}{N} / \qty{25}{kg} = \qty{1.0}{m/s^2}$, forward.
 2. $a = (0 - \qty{20}{m/s}) / \qty{4.0}{s} = \qty{-5.0}{m/s^2}$, so $F_\text{net} = \qty{1500}{kg} \times (\qty{-5.0}{m/s^2}) = \qty{-7500}{N}$.
 3. \qty{20}{N}. At a steady speed the net force is zero, by the first law, @law:inr-first-law.
 4. Bolt did not move during his reaction time of \qty{0.146}{s}. His acceleration starts at the push. With the time from the gun, the same distance seems to take longer, and the acceleration comes out too small.
@@ -134,7 +134,7 @@ One body: the windsurfer and the board. Along the water, the push of the wind ac
 ::: solution exr:snd-cargo-bag
 (a) $a = \qty{0.40}{m/s} / \qty{0.60}{s} = \qty{0.67}{m/s^2}$. Then $m = F/a = F t / \Delta v = \qty{8.0}{N} \times \qty{0.60}{s} / \qty{0.40}{m/s} = \qty{12}{kg}$.
 
-(b) A kitchen scale measures the push of a body on its plate and turns it into a mass with the value of $g$ on the Earth, @mis:snd-mass-weight. On the station the bag floats, so it does not press on the plate. A push measures the inertia, which the bag has everywhere.
+(b) A kitchen scale measures the push of a body on its plate, @mis:snd-mass-weight. It turns this push into a mass by dividing by the value of $g$ on the Earth. On the station the bag floats, so it does not press on the plate. A push measures the inertia, which the bag has everywhere.
 
 (c) The same force for the same time gives a speed in inverse proportion to the mass: $m_2 = \qty{12}{kg} \times 0.40/0.25 = \qty{19}{kg}$.
 :::
@@ -156,7 +156,7 @@ One body: the windsurfer and the board. Along the water, the push of the wind ac
 :::
 
 ::: solution exr:snd-cyclist
-(a) *One body:* the cyclist and the bike. *Its forces:* along the road, the push of the road on the back wheel, forward, and the drag of the air and the rolling resistance, backward. Up and down, the weight and the push of the road balance. *An axis:* along the road, positive forward. *The sum:* $F_\text{net} = P - \qty{12}{N} - \qty{6.0}{N}$, with $P$ the push of the road. *Solve:* the acceleration is $a = (\qty{7.0}{m/s} - \qty{4.0}{m/s}) / \qty{5.0}{s} = \qty{0.60}{m/s^2}$, so $F_\text{net} = \qty{85}{kg} \times \qty{0.60}{m/s^2} = \qty{51}{N}$. Then $P = \qty{51}{N} + \qty{12}{N} + \qty{6.0}{N} = \qty{69}{N}$. Check: $P$ is larger than the \qty{18}{N} backward, as it must be for her to speed up.
+(a) *One body:* the cyclist and the bike. *Its forces:* along the road, the push of the road on the back wheel, forward, and the drag of the air and rolling resistance, backward. Up and down, the weight and the push of the road balance. *An axis:* along the road, positive forward. *The sum:* $F_\text{net} = P - \qty{12}{N} - \qty{6.0}{N}$, with $P$ the push of the road. *Solve:* the acceleration is $a = (\qty{7.0}{m/s} - \qty{4.0}{m/s}) / \qty{5.0}{s} = \qty{0.60}{m/s^2}$, so $F_\text{net} = \qty{85}{kg} \times \qty{0.60}{m/s^2} = \qty{51}{N}$. Then $P = \qty{51}{N} + \qty{12}{N} + \qty{6.0}{N} = \qty{69}{N}$. Check: $P$ is larger than the \qty{18}{N} backward, as it must be for her to speed up.
 
 (b) By @eq:acc-x-mean, $\Delta x = \frac{1}{2} (\qty{4.0}{m/s} + \qty{7.0}{m/s}) \times \qty{5.0}{s} = \qty{27.5}{m}$.
 :::

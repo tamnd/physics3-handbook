@@ -1,34 +1,34 @@
 ---
 title: Các lực đi thành cặp
 source: content/S14-motion-and-newtons-laws/08-newtons-third-law/01-trd-interactions.md
-source_hash: "3ff2f812"
+source_hash: "4baa6392"
 translator: agent
 reviewed_by: ""
 ---
 
-Hai người trượt băng đứng yên trên mặt băng nhẵn, mặt đối mặt, hai bàn tay áp vào nhau, @fig:trd-skaters. Người A đẩy người B. B không đẩy: cô chỉ giữ hai cánh tay thẳng và cứng. Sau đó cả hai trượt ra xa nhau, B sang phải và A sang trái. A đã đẩy B, nên B chuyển động cũng chẳng có gì lạ. Nhưng A cũng chuyển động, vậy đã có lực tác dụng lên A. Chỉ có B chạm vào A, nên lực này đến từ B. Khi A đẩy B, B đẩy lại A.
+Hai người trượt băng đứng yên trên mặt băng nhẵn, mặt đối mặt, hai bàn tay áp vào nhau, @fig:trd-skaters. Người A đẩy người B, còn B không đẩy: cô chỉ giữ hai cánh tay thẳng và cứng. Sau đó cả hai trượt ra xa nhau, B sang phải và A sang trái. A đã đẩy B, nên B chuyển động cũng chẳng có gì lạ. Nhưng A cũng chuyển động, vậy đã có lực tác dụng lên A, và vì chỉ có B chạm vào A nên lực này đến từ B. Khi A đẩy B, B đẩy lại A.
 
 ::: figure fig:trd-skaters {fig=s14-08-skaters width=1}
 Hai người trượt băng trên mặt băng nhẵn. (a) A đẩy B, và B đẩy lại A. Hai mũi tên vẽ hơi tách nhau để thấy rõ cả hai. (b) Một lúc sau, hai người trượt ra xa nhau; các mũi tên rỗng là vận tốc của họ. Hãy xem ai chuyển động nhanh hơn.
 :::
 
-Có phải lực nào cũng đi kèm một lực thứ hai như vậy không? Mục này cho thấy đúng là như thế. Mục này cũng đặt tên cho từng lực trong hai lực, để bạn khỏi nhầm chúng với nhau.
+Có phải lực nào cũng đi kèm một lực thứ hai như vậy không? Mục này cho thấy đúng là như thế, và đặt tên cho từng lực trong hai lực để bạn khỏi nhầm chúng với nhau.
 
 ## Tương tác
 
-Lực là sự đẩy hoặc kéo của vật này lên vật khác (@sec:inr-force). Ở Chương 6 và Chương 7, luôn có vật thứ hai đẩy hoặc kéo: bàn tay, sợi dây, sàn nhà, Trái Đất. Hai người trượt băng cho thấy vật thứ hai này cũng chịu lực. Hai vật đẩy hoặc kéo nhau thì có **tương tác**. Mỗi tương tác sinh ra hai lực, mỗi vật chịu một lực. Hai lực này là một **cặp lực tương tác**.
+Lực là sự đẩy hoặc kéo của vật này lên vật khác (@sec:inr-force). Ở Chương 6 và Chương 7, luôn có vật thứ hai đẩy hoặc kéo: bàn tay, sợi dây, sàn nhà, Trái Đất. Hai người trượt băng cho thấy vật thứ hai này cũng chịu lực. Hai vật đẩy hoặc kéo nhau thì có **tương tác**. Mỗi tương tác sinh ra hai lực, mỗi vật chịu một lực, và hai lực này là một **cặp lực tương tác**.
 
-Có tương tác cần tiếp xúc. Bàn tay đẩy cái hộp, và cái hộp đẩy lại bàn tay, @fig:trd-interactions (a). Bạn cảm thấy lực đẩy này của cái hộp trên lòng bàn tay. Có tương tác lại tác dụng từ xa, qua khoảng trống. Nam châm hút cái đinh sắt, và cái đinh hút nam châm (b). Đặt nam châm lên xe đẩy đồ chơi rồi giữ cái đinh ở gần: xe lăn về phía cái đinh. Trái Đất hút quả táo xuống, và quả táo hút Trái Đất lên (c). Lực hút của Trái Đất lên một vật là trọng lượng của vật, và Chương 9 giải thích lực này.
+Có tương tác cần tiếp xúc. Bàn tay đẩy cái hộp, và cái hộp đẩy lại bàn tay, @fig:trd-interactions (a), và bạn cảm thấy lực đẩy này trên lòng bàn tay. Có tương tác lại tác dụng từ xa, qua khoảng trống: nam châm hút cái đinh sắt, và cái đinh hút nam châm (b). Đặt nam châm lên xe đẩy đồ chơi rồi giữ cái đinh ở gần: xe lăn về phía cái đinh. Trái Đất hút quả táo xuống, và quả táo hút Trái Đất lên (c). Lực hút của Trái Đất lên một vật là trọng lượng của vật, và Chương 9 giải thích lực này.
 
 ::: figure fig:trd-interactions {fig=s14-08-interactions width=1 interactive=trd-pairs}
 Ba tương tác, mỗi tương tác có hai lực. (a) Bàn tay đẩy cái hộp, bằng tiếp xúc. Bàn tay và cái hộp vẽ hơi tách nhau để mỗi mũi tên nằm trên vật của nó. (b) Nam châm hút cái đinh sắt, từ xa. (c) Trái Đất hút quả táo, từ xa; Trái Đất không vẽ theo tỉ lệ. Trong mỗi hình, hai mũi tên mang cùng một kiểu vạch.
 :::
 
-Trong mỗi hình của @fig:trd-interactions, hai mũi tên dài bằng nhau và ngược chiều. @sec:trd-third-law cho thấy điều này luôn đúng, và đó chính là định luật 3. Trước hết, mục này xét cách gọi tên các lực.
+Trong mỗi hình của @fig:trd-interactions, hai mũi tên dài bằng nhau và ngược chiều. Điều này luôn đúng, và @sec:trd-third-law phát biểu nó thành định luật 3, nhưng trước hết mục này xét cách gọi tên các lực.
 
 ## Gọi tên hai lực
 
-Tên của mỗi lực trong tương tác có hai vật: vật tác dụng lực và vật chịu lực. Ta viết lực của vật A lên vật B là $\mathbf{F}_\text{AB}$. Chữ thứ nhất là vật đẩy hoặc kéo. Chữ thứ hai là vật chịu lực. Vậy ở @fig:trd-skaters (a), $\mathbf{F}_\text{AB}$ là lực đẩy của người A lên người B, và nó tác dụng lên B. Lực cùng cặp với nó, $\mathbf{F}_\text{BA}$, là lực đẩy của B lên A, và nó tác dụng lên A.
+Tên của mỗi lực trong tương tác có hai vật: vật tác dụng lực và vật chịu lực. Ta viết lực của vật A lên vật B là $\mathbf{F}_\text{AB}$. Chữ thứ nhất là vật đẩy hoặc kéo, chữ thứ hai là vật chịu lực. Vậy ở @fig:trd-skaters (a), $\mathbf{F}_\text{AB}$ là lực đẩy của người A lên người B, và nó tác dụng lên B. Lực cùng cặp với nó, $\mathbf{F}_\text{BA}$, là lực đẩy của B lên A, và nó tác dụng lên A.
 
 Bằng lời, hãy gọi mỗi lực là "lực đẩy của A lên B" hay "lực kéo của A lên B". Khi đã rõ lực tác dụng lên vật nào, tên ngắn như "lực đẩy của mặt bàn" là đủ. Muốn tìm lực cùng cặp với một lực, hãy đổi chỗ hai tên. Lực cùng cặp với "lực hút của Trái Đất lên quả táo" là "lực hút của quả táo lên Trái Đất".
 
@@ -42,7 +42,7 @@ Có hai vật tác dụng lên quyển sách. Trái Đất hút sách xuống: �
 - Lực cùng cặp với trọng lượng là lực hút của quyển sách lên Trái Đất. Lực này tác dụng lên Trái Đất và hướng lên.
 - Lực cùng cặp với lực đẩy của mặt bàn là lực đẩy của quyển sách lên mặt bàn. Lực này tác dụng lên mặt bàn và hướng xuống.
 
-Trọng lượng và lực đẩy của mặt bàn không phải là một cặp. Cả hai cùng tác dụng lên quyển sách, còn hai lực trong một cặp luôn tác dụng lên hai vật khác nhau. Chúng cũng khác loại: một là lực hút hấp dẫn, một là lực đẩy tiếp xúc. Chúng bằng nhau vì lí do khác: quyển sách đứng yên, nên hợp lực lên nó bằng không (@sec:inr-equilibrium). Hãy lấy tay ấn quyển sách xuống. Lực đẩy của mặt bàn tăng lên, nhưng trọng lượng vẫn như cũ.
+Trọng lượng và lực đẩy của mặt bàn không phải là một cặp. Cả hai cùng tác dụng lên quyển sách, còn hai lực trong một cặp luôn tác dụng lên hai vật khác nhau. Chúng cũng khác loại: một là lực hút hấp dẫn, một là lực đẩy tiếp xúc. Chúng bằng nhau vì lí do khác: quyển sách đứng yên, nên hợp lực lên nó bằng không (@sec:inr-equilibrium). Hãy lấy tay ấn quyển sách xuống: lực đẩy của mặt bàn tăng lên, nhưng trọng lượng vẫn như cũ.
 
 Kiểm tra: tên của mỗi lực trong lời giải có hai vật, và lực cùng cặp có đúng hai tên đó theo thứ tự ngược lại.
 :::

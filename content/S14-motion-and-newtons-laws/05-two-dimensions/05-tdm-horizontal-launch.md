@@ -2,11 +2,11 @@
 title: The horizontal launch
 ---
 
-A ball that leaves the edge of a table with a horizontal velocity makes a horizontal launch. In this section the launch point is at the height $h$ above a level floor, the launch speed is $v$, so $v_x = v$, and the air is left out. The axes are those of @sec:tdm-independent: $x$ across, $y$ up, the origin at the launch point.
+Where does a ball that rolls off a table land? A ball that leaves the edge of a table with a horizontal velocity makes a horizontal launch. Here the launch point is at the height $h$ above a level floor, and the air is left out. The launch speed is $v$, so $v_x = v$. The axes are those of @sec:tdm-independent: $x$ across, $y$ up, the origin at the launch point.
 
 ## The range
 
-The time in the air comes from the vertical motion. It is a fall from rest through the height $h$, so @eq:ffa-fall-time gives $t = \sqrt{2h/g}$. The launch speed does not change this time. In that time the ball moves the distance $vt$ across. The **range** $R$ is the horizontal distance from the launch point to the landing point, measured from the point on the floor straight below the edge.
+The time in the air comes from the vertical motion, a fall from rest through the height $h$, so @eq:ffa-fall-time gives $t = \sqrt{2h/g}$. The launch speed does not change this time, but in that time the ball moves the distance $vt$ across. The **range** $R$ is the horizontal distance from the launch point to the landing point. It is measured from the point on the floor straight below the edge.
 
 ::: derivation der:tdm-horizontal-range (The range of a horizontal launch)
 A ball leaves the launch point horizontally at the speed $v$, at the height $h > 0$ above a level floor, and the air does not matter. By @eq:tdm-x and @eq:ffa-drop-y,
@@ -15,7 +15,7 @@ The ball reaches the floor when $y = -h$, so $h = \frac{1}{2} g t^2$ and $t = \s
 $$ R = v \sqrt{\frac{2h}{g}} . $$ {#eq:tdm-range}
 :::
 
-The rule holds only under its four conditions: the launch is horizontal, the air is left out, the floor is level, and $h$ is measured from the launch point down to the floor. The range is proportional to $v$, so twice the speed gives twice the range. It grows as $\sqrt{h}$, so four times the height gives twice the range, @fig:tdm-range-height.
+The rule holds only under four conditions. The launch is horizontal, the air is left out, the floor is level, and $h$ is measured from the launch point to the floor. The range is proportional to $v$, so twice the speed gives twice the range. It grows as $\sqrt{h}$, so four times the height gives twice the range, @fig:tdm-range-height.
 
 ::: figure fig:tdm-range-height {fig=s14-05-range-height width=0.9}
 The range $R = v\sqrt{2h/g}$ of a horizontal launch against the height $h$, for three launch speeds, with no air and a level floor. The dot is the ball of @ex:tdm-table-ball.
@@ -45,7 +45,7 @@ Check: a range of \qty{0.45}{m} is 0.74 of \qty{0.61}{m}, and $0.74 \times \qty{
 
 ## The path
 
-Take the time out of the two equations. From $x = vt$, $t = x/v$. Put this into $y = -\frac{1}{2} g t^2$:
+What shape is the path? To find it, take the time out of the two equations. From $x = vt$, $t = x/v$. Put this into $y = -\frac{1}{2} g t^2$:
 $$ y = -\frac{g}{2v^2}\, x^2 . $$ {#eq:tdm-path}
 The number $g/(2v^2)$ is the same at each point, so the path is a parabola with its top at the launch point. @fig:tdm-parabola draws it with a dot every \qty{0.05}{s}, as in the strobe picture. Galileo proved this in the Fourth Day of his *Two New Sciences* [@galilei1914, p. 245]. A faster ball gives a wider parabola, because $v^2$ is larger.
 
@@ -55,12 +55,12 @@ The path of the ball of @ex:tdm-table-ball, drawn to scale, with a dot every \qt
 
 ## The velocity at landing
 
-The two parts of the velocity at landing come from the two motions. Across, $v_x = v$. Down, @eq:ffa-drop-v gives $v_y = -gt$. @eq:tdm-pythagoras adds them, @fig:tdm-landing-velocity.
+The two parts of the velocity at landing come from the two motions. Across, $v_x = v$, and down, @eq:ffa-drop-v gives $v_y = -gt$. @eq:tdm-pythagoras adds them, @fig:tdm-landing-velocity.
 
 ::: example ex:tdm-landing-velocity (The velocity at landing)
 Find the velocity of the ball of @ex:tdm-table-ball when it reaches the floor.
 
-Across, $v_x = \qty{1.5}{m/s}$. Down, $v_y = -gt = -\const{g} \times \qty{0.4039}{s} = \qty{-3.96}{m/s}$. The speed is
+Across, $v_x = \qty{1.5}{m/s}$, and down, $v_y = -gt = -\const{g} \times \qty{0.4039}{s} = \qty{-3.96}{m/s}$. The speed is
 $$ v = \sqrt{v_x^2 + v_y^2} = \sqrt{(\qty{1.5}{m/s})^2 + (\qty{3.962}{m/s})^2} = \qty{4.24}{m/s} . $$
 The direction is 1.5 across for 3.96 down, or about 1 across for 2.6 down: forward and steeply down.
 
@@ -68,7 +68,7 @@ Check: @eq:ffa-fall-speed gives $|v_y| = \sqrt{2gh} = \sqrt{2 \times \const{g} \
 :::
 
 ::: figure fig:tdm-landing-velocity {fig=s14-05-landing-velocity width=0.9}
-The velocity of the ball of @ex:tdm-table-ball at the floor, to scale: the horizontal part \qty{1.5}{m/s}, the vertical part \qty{3.96}{m/s} down, and their sum, \qty{4.24}{m/s}, along the path.
+The velocity of the ball of @ex:tdm-table-ball at the floor, to scale. The horizontal part is \qty{1.5}{m/s} and the vertical part is \qty{3.96}{m/s} down; their sum, \qty{4.24}{m/s}, points along the path.
 :::
 
 ## A launch with given parts
@@ -87,7 +87,7 @@ and it is back on the ground after twice that time, \qty{0.612}{s}. Across, it l
 
 ## Galileo's folio 116v
 
-Near 1608, by the date that Drake gives, Galileo rolled a ball down a sloping plane from a start height $h$ above the table and let it run off the table horizontally [@drake1973; @naylor1976]. He wrote down the distance $d$ from the foot of the table to the landing point. His unit of length was the punto, a small unit of his own. Drake reads the height of the table as 828 punti. The page is folio 116v of his notes on motion. @fig:tdm-folio redraws the five paths from his numbers.
+Near 1608, by the date that Drake gives, Galileo rolled a ball down a sloping plane from a start height $h$ above the table. The ball then ran off the table horizontally [@drake1973; @naylor1976]. He wrote down the distance $d$ from the foot of the table to the landing point. His unit of length was the punto, a small unit of his own. Drake reads the height of the table as 828 punti. The page is folio 116v of his notes on motion. @fig:tdm-folio redraws the five paths from his numbers.
 
 | $h$ (punti) | 300 | 600 | 800 | 828 | 1000 |
 | --- | --- | --- | --- | --- | --- |
@@ -96,7 +96,7 @@ Near 1608, by the date that Drake gives, Galileo rolled a ball down a sloping pl
 | difference (percent) | 0 | +3.6 | +1.7 | +0.8 | +2.7 |
 | $d/\sqrt{h}$ ($\sqrt{\text{punti}}$) | 46.2 | 47.8 | 47.0 | 46.6 | 47.4 |
 
-The third row is a check of this book, not Galileo's. If the ramp keeps the same slope, the ball has the same constant acceleration $a$ down it each time, and it starts from rest. By @eq:acc-v2, $v^2 = 2as$, where $s$ is the length along the ramp, and $s$ is proportional to $h$. So $v$ grows as $\sqrt{h}$. The table is the same each time, so the fall time is the same, and by @eq:tdm-range $d$ grows as $\sqrt{h}$ too. From the first column, $d = 800\sqrt{h/300}$ punti.
+The third row is a check of this book, not Galileo's. If the ramp keeps the same slope, the ball has the same constant acceleration $a$ down it each time, and it starts from rest. By @eq:acc-v2, $v^2 = 2as$, where $s$ is the length along the ramp, and $s$ is proportional to $h$, so $v$ grows as $\sqrt{h}$. The table is the same each time, so the fall time is the same, and by @eq:tdm-range $d$ grows as $\sqrt{h}$ too. From the first column, $d = 800\sqrt{h/300}$ punti.
 
 ::: example ex:tdm-folio (Galileo's second column)
 Predict $d$ for $h = 600$ punti from the first column, and compare.
