@@ -60,7 +60,7 @@ VALUES = [
      "consistency with H0 = 72 +/- 8"),
     (2011, "73.8", "2.4", "ladder", "riess2011", "https://arxiv.org/abs/1103.2976", "", "abstract",
      "H0 = 73.8 \\pm 2.4 km s- 1 Mpc-1 including systematics"),
-    (2013, "67.3", "1.2", "cmb", "planck2014", "https://arxiv.org/abs/1303.5076", "", "abstract",
+    (2013, "67.3", "1.2", "cmb", "planck2014xvi", "https://arxiv.org/abs/1303.5076", "", "abstract",
      "H0=67.3+/-1.2 km/s/Mpc"),
     (2016, "73.24", "1.74", "ladder", "riess2016", "https://arxiv.org/abs/1604.01424", "", "abstract",
      "Our best estimate of 73.24+/-1.74 km/sec/Mpc"),

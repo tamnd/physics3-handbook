@@ -8,7 +8,7 @@ year,h0,err,kind,ref,source,where,quote,note,check
 1979,100,10,ladder,devaucouleurs1979,https://articles.adsabs.harvard.edu/pdf/1979ApJ...233..433D,"ApJ 233, p. 433",<H0> = 100 +- 10 km s-1 Mpc-1,,scan SHA-256
 2001,72,8,ladder,freedman2001,https://arxiv.org/abs/astro-ph/0012376,abstract,consistency with H0 = 72 +/- 8,,quote in abstract
 2011,73.8,2.4,ladder,riess2011,https://arxiv.org/abs/1103.2976,abstract,H0 = 73.8 \pm 2.4 km s- 1 Mpc-1 including systematics,,quote in abstract
-2013,67.3,1.2,cmb,planck2014,https://arxiv.org/abs/1303.5076,abstract,H0=67.3+/-1.2 km/s/Mpc,,quote in abstract
+2013,67.3,1.2,cmb,planck2014xvi,https://arxiv.org/abs/1303.5076,abstract,H0=67.3+/-1.2 km/s/Mpc,,quote in abstract
 2016,73.24,1.74,ladder,riess2016,https://arxiv.org/abs/1604.01424,abstract,Our best estimate of 73.24+/-1.74 km/sec/Mpc,,quote in abstract
 2018,67.4,0.5,cmb,planck2020,https://arxiv.org/abs/1807.06209,abstract,Hubble constant $H_0 = (67.4\pm 0.5)$km/s/Mpc,,quote in abstract
 2019,69.8,1.9,ladder,freedman2019,https://arxiv.org/abs/1907.05922,abstract,Ho = 69.8 +/- 0.8 (+/-1.1\% stat) +/- 1.7 (+/-2.4\% sys) km/sec/Mpc,0.8 (statistical) and 1.7 (systematic) added in quadrature,quote in abstract
