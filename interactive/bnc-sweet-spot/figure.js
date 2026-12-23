@@ -93,7 +93,7 @@ phbFigure("bnc-sweet-spot", (function () {
           out.push(tx("num", px(i, k / 4), YB + 13, k % 2 ? t.num(k / 4, 2) : t.num(k / 4, k ? 1 : 0)));
         }
         out.push(ln("axis", P[i][0], YB, P[i][1], YB), ln("axis", P[i][0], YB, P[i][0], YT - 6));
-        out.push(tx("lab", P[i][1], YB + 28, it("s") + "/" + it("L"), "end"));
+        out.push(tx("num", P[i][1], YB + 28, it("s") + "/" + it("L"), "end"));
       }
       out.push(ln("muted", P[0][0], PY(0), P[0][1], PY(0)));
       out.push(ln("path", px(0, 0), PY(solve(0, v.p).jp), px(0, 1), PY(solve(1, v.p).jp)));
@@ -102,8 +102,8 @@ phbFigure("bnc-sweet-spot", (function () {
       out.push('<polyline class="path" points="' + vb.join(" ") + '"/>');
       out.push('<circle class="dot" cx="' + f(px(0, v.s)) + '" cy="' + f(PY(m.jp)) + '" r="3.5"/>');
       out.push('<circle class="dot" cx="' + f(px(1, v.s)) + '" cy="' + f(QY(m.vib)) + '" r="3.5"/>');
-      out.push(tx("lab", P[0][0] + 4, YT - 10, it("J") + sub("P") + "/" + it("J"), "start"));
-      out.push(tx("lab", P[1][0] + 4, YT - 10, vi ? "rung" : "vibration", "start"));
+      out.push(tx("num", P[0][0] + 4, YT - 10, it("J") + sub("P") + "/" + it("J"), "start"));
+      out.push(tx("num", P[1][0] + 4, YT - 10, vi ? "rung" : "vibration", "start"));
       return out.join("");
     },
   };

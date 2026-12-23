@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/06-fresnel/summary.md
-source_hash: "9a6a2aaa"
+source_hash: "e2462a0e"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,13 @@ reviewed_by: ""
 - $R_\mathrm{s}$ tăng theo góc tới, còn $R_\mathrm{p}$ giảm về không rồi tăng lên. Cả hai đạt 1 khi tới sát mặt. Ánh sáng không phân cực có độ phản xạ trung bình $\tfrac12(R_\mathrm{s} + R_\mathrm{p})$. Nước ở $60^\circ$ phản xạ $R_\mathrm{s} = 0{,}115$ và $R_\mathrm{p} = 0{,}004$, nên ánh chói từ mặt nước có $P = 0{,}93$, với $\mathbf{E}$ nằm ngang.
 - Tính cả hai mặt và mọi lần nảy, tấm thủy tinh cho qua $(1 - R)/(1 + R) = 0{,}919$ và phản xạ 0,081. Ban đêm cửa sổ là tấm gương vì ánh sáng từ đường phố tối không còn che lấp sự phản xạ này. Sự phản xạ không hề mạnh lên.
 - Hao hụt ở nhiều bề mặt nhân lên với nhau. Ống kính có tám bề mặt không phủ cho qua $(1 - R)^8 = 0{,}708$. Với lớp phủ phản xạ 0,5 phần trăm, ống kính cho qua 0,961.
+- Góc Brewster thỏa mãn $\tan\theta_\mathrm{B} = n_2/n_1$, và ở đó $r_\mathrm{p} = 0$: $53{,}1^\circ$ với nước và $56{,}6^\circ$ với thủy tinh. Tia phản xạ và tia khúc xạ vuông góc với nhau. Ánh sáng phản xạ ở $\theta_\mathrm{B}$ hoàn toàn là ánh sáng s, với $r_\mathrm{s} = \cos 2\theta_\mathrm{B}$.
+- Các electron dao động trong thủy tinh phát ra sóng phản xạ. Với ánh sáng p, chúng dao động trong mặt phẳng tới. Ở $\theta_\mathrm{B}$, tia phản xạ sẽ nằm dọc theo phương dao động, nơi chúng không phát ánh sáng.
+- Ánh chói từ mặt nằm ngang bị phân cực với $\mathbf{E}$ nằm ngang, nên kính râm phân cực cho qua trường thẳng đứng. Cửa sổ Brewster giúp laser giữ ánh sáng p mà không hao hụt, nên chùm tia bị phân cực. Chồng $N$ bản kính ở $\theta_\mathrm{B}$ cho qua phần $(1 - R_\mathrm{s})/(1 + (2N - 1)R_\mathrm{s})$ của ánh sáng s, tức là kính phân cực chậm.
+- Quá góc giới hạn phản xạ toàn phần, $\lvert r_\mathrm{s} \rvert = \lvert r_\mathrm{p} \rvert = 1$, nhưng sóng phản xạ sớm pha hơn các lượng $\delta_\mathrm{s}$ và $\delta_\mathrm{p}$ của @eq:frs-tir-phase. Hiệu $\Delta$ của chúng đạt $46{,}4^\circ$ với thủy tinh có $n = 1{,}5168$. Hai lần phản xạ ở $55{,}2^\circ$ trong khối thoi Fresnel cho ánh sáng phân cực tròn ở mọi màu.
+- Trường truyền qua khi quá góc giới hạn là sóng phù du. Sóng chạy dọc theo bề mặt và tắt dần theo $e^{-\kappa z}$, với $\kappa = (2\pi/\lambda_0)\sqrt{n_1^2\sin^2\theta_1 - n_2^2}$. Với ánh sáng đỏ trong thủy tinh ở $50^\circ$, $1/\kappa = \qty{171}{nm}$. Tính trung bình, sóng không mang công suất qua bề mặt.
+- Mặt thứ hai trong tầm với của trường phù du lấy đi một phần ánh sáng. Đó là phản xạ toàn phần bị cản trở. Với khe rộng, $T \approx T_0e^{-2\kappa d}$.
+- Nhìn qua kính phân cực có trục thẳng đứng, ảnh phản xạ của màn hình trong tấm kính tối nhất ở $\theta_\mathrm{B}$. Vậy $n = x/h$, tính từ hai độ dài.
 
 ## Kí hiệu
 
@@ -35,3 +42,10 @@ reviewed_by: ""
 | $r'$, $t'$ | các hệ số với ánh sáng đi theo chiều ngược lại | @sec:frs-coefficients |
 | $R$, $R_\mathrm{s}$, $R_\mathrm{p}$ | độ phản xạ, và giá trị của độ phản xạ với ánh sáng s và ánh sáng p | @sec:frs-energy |
 | $T$, $T_\mathrm{s}$, $T_\mathrm{p}$ | độ truyền qua, và giá trị của độ truyền qua với ánh sáng s và ánh sáng p | @sec:frs-energy |
+| $\theta_\mathrm{B}$, $\theta'_\mathrm{B}$ | góc Brewster từ vật liệu thứ nhất và từ vật liệu thứ hai | @sec:frs-brewster |
+| $T_{\mathrm{s},N}$ | phần ánh sáng s mà chồng $N$ bản kính cho qua | @sec:frs-brewster |
+| $\delta_\mathrm{s}$, $\delta_\mathrm{p}$ | độ dịch pha trong phản xạ toàn phần với ánh sáng s và ánh sáng p | @sec:frs-tir |
+| $\Delta$ | hiệu $\delta_\mathrm{p} - \delta_\mathrm{s}$ | @sec:frs-tir |
+| $\kappa$ | hằng số suy giảm của sóng phù du | @sec:frs-tir |
+| $\lambda_0$, $k_0$ | bước sóng trong chân không và $2\pi/\lambda_0$ | @sec:frs-tir |
+| $d$ | bề rộng của khe trong phản xạ toàn phần bị cản trở | @sec:frs-tir |

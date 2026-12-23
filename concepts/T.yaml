@@ -546,26 +546,30 @@
 - id: maxwell-relations
   term:
     en: Maxwell relations
+    vi: hệ thức Maxwell
   forms:
     en: [Maxwell relation]
-  home: T1/11-maxwell-relations
+  home: T1/11-maxwell-relations/02-mxr-relations
   prerequisites: [thermodynamic-potential]
 - id: volume-expansivity
   term:
     en: volume expansivity
+    vi: hệ số nở khối
   forms:
     en: [coefficient of volume expansion]
-  home: T1/11-maxwell-relations
+  home: T1/11-maxwell-relations/01-mxr-derivatives
   prerequisites: [temperature]
 - id: isothermal-compressibility
   term:
     en: isothermal compressibility
-  home: T1/11-maxwell-relations
+    vi: hệ số nén đẳng nhiệt
+  home: T1/11-maxwell-relations/01-mxr-derivatives
   prerequisites: [pressure]
 - id: entropic-elasticity
   term:
     en: entropic elasticity
-  home: T1/11-maxwell-relations
+    vi: tính đàn hồi entropy
+  home: T1/11-maxwell-relations/04-mxr-rubber
   prerequisites: [entropy, helmholtz-free-energy]
 # Chapter 12, 12-phase-equilibria
 - id: phase

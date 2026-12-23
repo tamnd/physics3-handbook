@@ -10,7 +10,7 @@ Reflection from glass and water. (a) A window by day: the street outside is brig
 
 Chapter 2 told us where reflected and refracted light goes (@sec:rfr-reflection, @sec:rfr-snell). It did not tell us how much goes each way. So does the window reflect more at night, and how much of the sunset comes back from the lake? Chapter 5 found that the glare of a lake is polarized but did not say why (@sec:pol-nature). The answers come from the fields of the light wave. At the surface the fields on the two sides must fit together, and this fit fixes the reflected and the transmitted waves.
 
-This chapter first finds the rules that the fields obey at a boundary (@sec:frs-boundary). From these rules it derives the Fresnel equations for the reflected and the transmitted amplitudes (@sec:frs-coefficients). Then it turns amplitudes into powers, and finds how much light a window, a lake and a camera lens reflect (@sec:frs-energy). The second half of the chapter finds the angle at which one polarization is not reflected at all, and looks inside total internal reflection. It ends with a lab that finds this angle with a phone screen.
+This chapter first finds the rules that the fields obey at a boundary (@sec:frs-boundary). From these rules it derives the Fresnel equations for the reflected and the transmitted amplitudes (@sec:frs-coefficients). Then it turns amplitudes into powers, and finds how much light a window, a lake and a camera lens reflect (@sec:frs-energy). Next it finds the angle at which one polarization is not reflected at all (@sec:frs-brewster), and looks inside total internal reflection (@sec:frs-tir). It ends with a lab that finds this angle with a laptop screen (@sec:frs-brewster-lab).
 
 ## Goals
 

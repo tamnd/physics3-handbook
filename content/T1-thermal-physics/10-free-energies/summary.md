@@ -11,6 +11,10 @@ title: Summary
 - A process at a fixed temperature and pressure runs by itself only if $\Delta G = \Delta H - T\,\Delta S \le 0$. Ice takes in energy as it melts, and above \qty{0}{°C} its $G$ still falls. At the melting point ice and water have the same Gibbs energy.
 - $U$, $H$, $F$ and $G$ are the four thermodynamic potentials. Each holds all that can be known of a gas, if it is written in its own two variables: $S$ and $V$, $S$ and $p$, $T$ and $V$, or $T$ and $p$.
 - The Legendre transform swaps a variable for the slope that belongs to it. $F$ at the temperature $T$ is the height at which the tangent of slope $T$ to the curve $U(S)$ meets the axis. No information is lost, and a second transform brings $U$ back.
+- A cell keeps the two halves of a reaction apart, so its electrons must go through the wire. At rest its voltage is the electromotive force $\mathcal{E}$, and $\Delta G = -zF_\mathrm{c}\mathcal{E}$. The substances set the voltage, and the size sets how long it lasts. For zinc and manganese dioxide the tables give \qty{1.41}{V}.
+- A cell that works slowly gives the work $-\Delta G$ and takes in the heat $T\,\Delta S$ from the room. If the entropy of the reaction falls, this heat goes out. The slope of the voltage against the temperature is $\Delta S/(zF_\mathrm{c})$.
+- A hydrogen fuel cell can turn 0.83 of the heat of its reaction into work in a room at \qty{25}{°C}. An engine would need a hot body at \qty{1750}{K} for that. Each has its own limit, and both limits come from the second law.
+- In the simulated lab an AA cell gave \qty{11.2}{kJ} to a resistor of \qty{10}{Ω}, \qty{85}{\%} of the $-\Delta G$ in the tables. A part of the rest is lost to the current inside the cell. A slower run loses less.
 
 ## Symbols
 
@@ -23,3 +27,8 @@ title: Summary
 | $F$ | the Helmholtz energy, $U - TS$ | @sec:fre-helmholtz |
 | $G$ | the Gibbs energy, $H - TS$ | @sec:fre-gibbs |
 | $g(m)$ | the Legendre transform of a function $f(x)$, with the slope $m$ | @sec:fre-gibbs |
+| $F_\mathrm{c}$ | Faraday constant, the charge of one mole of electrons | @sec:fre-cells |
+| $z$ | moles of electrons that go round for one mole of the reaction | @sec:fre-cells |
+| $\mathcal{E}$ | electromotive force, the voltage of a cell at rest | @sec:fre-cells |
+| $T_\mathrm{h}$ | temperature of the hot body of an engine | @sec:fre-cells |
+| $R$, $r$ | resistance of the load, and inner resistance of the cell | @sec:fre-cell-lab |

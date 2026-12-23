@@ -11,7 +11,7 @@ A force sensor records a force many times each second, and its graph of the forc
 @fig:snd-force-graph shows a made-up push on a cart of mass $m = \qty{2.0}{kg}$ on a level floor with no friction. The push is the only force along the floor, so it is the net force. It grows steadily from 0 to \qty{4.0}{N} in the first \qty{2.0}{s}, stays at \qty{4.0}{N} until \qty{4.0}{s}, and then stops. Divided by \qty{2.0}{kg}, these values give an acceleration that grows from 0 to \qty{2.0}{m/s^2}, stays at \qty{2.0}{m/s^2}, and falls to 0 at \qty{4.0}{s}.
 
 ::: figure fig:snd-force-graph {fig=s14-07-force-graph width=1 interactive=snd-force-graph}
-A push on a cart of \qty{2.0}{kg} on a level floor with no friction (made-up values), and the motion that it gives. Top: the force-time graph. Middle: the acceleration-time graph, the same shape divided by the mass. Bottom: the velocity-time graph. Look at the times when the force changes: the velocity graph bends up while the push grows, rises in a straight line while it is steady, and goes flat when it stops. On the site, sliders set the largest push, the times of its rise, hold and fall, and the mass. The two graphs below follow.
+A push on a cart of \qty{2.0}{kg} on a level floor with no friction (made-up values), and the motion that it gives. Top: the force-time graph. Middle: the acceleration-time graph, the same shape divided by the mass. Bottom: the velocity-time graph. Look at the times when the force changes. The velocity graph bends up while the push grows, rises in a straight line while it is steady, and goes flat when it stops. On the site, sliders set the largest push, the times of its rise, hold and fall, and the mass. The two graphs below follow.
 :::
 
 ## A push that grows

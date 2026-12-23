@@ -16,9 +16,10 @@ phbFigure("snd-force-graph", (function () {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"' +
       (extra || "") + "/>";
   }
-  function tx(c, x, y, s, anchor) {
-    return '<text class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || "start") + '">' + s +
-      "</text>";
+  var HALO = ' style="paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round"';
+  function tx(c, x, y, s, anchor, extra) {
+    return '<text class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || "start") + '"' +
+      (extra || "") + ">" + s + "</text>";
   }
   function pts(p) { return p.map(function (q) { return f(q[0]) + "," + f(q[1]); }).join(" "); }
   function path(c, p) { return '<polyline class="' + c + '" points="' + pts(p) + '"/>'; }
@@ -71,7 +72,6 @@ phbFigure("snd-force-graph", (function () {
           out.push(tx("num", XL - 5, Y(i, q) + 3.5, t.num(q, sc[i].nd), "end"));
         }
         out.push(ln("axis", XL, top - 4, XL, bot), ln("axis", XL, bot, X(TMAX) + 6, bot));
-        out.push(tx(i ? "lab" : "lab a", XL, top - 13, names[i], "middle"));
       }
       for (k = 0; k <= TMAX; k++) out.push(tx("num", X(k), ROWS[2] + RH + 14, t.num(k, 0), "middle"));
       out.push(tx("lab", X(TMAX) + 10, ROWS[2] + RH + 4, it("t") + " (s)"));
@@ -112,6 +112,8 @@ phbFigure("snd-force-graph", (function () {
       // the cursor at the time t, with the three values
       out.push(ln("line", X(T), ROWS[0] - 2, X(T), ROWS[2] + RH, CUR));
       out.push(circ("dot-a", X(T), Y(0, m.Ft), 3), circ("dot", X(T), Y(1, m.a), 3), circ("dot", X(T), Y(2, m.v), 3));
+      // the axis titles, left of the axis top and drawn last with a white halo, so the cursor never covers them
+      for (i = 0; i < 3; i++) out.push(tx(i ? "lab" : "lab a", XL - 4, ROWS[i] - 12, names[i], "end", HALO));
       // the name of the shaded area, when it has room
       var xm = T / 2, am = motion(v, xm).F / M;
       if (!none && T * XS > 96 && am * RH / sc[1].top > 34)

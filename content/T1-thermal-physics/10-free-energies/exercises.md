@@ -68,3 +68,47 @@ At \qty{298.15}{K} and \qty{1}{bar}, one mole of liquid water that turns into va
 ::: exercise exr:fre-spring-transform {level=2 kind=derivation}
 A spring stores the energy $f(x) = \tfrac12 kx^2$ when it is stretched by $x$. (a) What does the slope $m$ mean here? (b) Find the Legendre transform $g(m)$. (c) Check that $\mathrm{d}g/\mathrm{d}m = -x$. (d) A weight hangs on the spring and pulls with the force $m$. Show that $g$ is the energy of the spring and the weight together at rest. (e) Transform $g$ once more, with $x' = \mathrm{d}g/\mathrm{d}m$, and find $f$ again.
 :::
+
+## Cells and reactions
+
+::: exercise exr:fre-cup {level=1 kind=estimation}
+An AA cell gives about \qty{11}{kJ} before it is flat. (a) Guess how many cells it takes to heat a cup of water, \qty{0.25}{kg}, from \qty{20}{°C} to \qty{100}{°C} with a small wire. Then compute the number. (b) The battery of a phone holds \qty{15}{W.h}. How many AA cells is that? (c) A cell weighs \qty{23}{g}. How many kilojoules does it give for each kilogram? Butter has \qty{30}{MJ/kg}.
+:::
+
+::: exercise exr:fre-daniell {level=1 kind=computation}
+The cell that ran the first telegraphs has a zinc plate and a copper plate in solutions of their salts. The reaction is $\mathrm{Zn + Cu^{2+} \to Zn^{2+} + Cu}$, with $\Delta H = \qty{-218.3}{kJ/mol}$ and $\Delta S = \qty{-20.3}{J/(mol.K)}$ at \qty{298.15}{K} [@cox1989]. (a) Find $\Delta G$ and the voltage. (b) How much heat does the ideal cell give to the room for each mole of zinc? (c) By how much does the voltage change if the cell stands in a cellar that is \qty{10}{K} colder?
+:::
+
+::: exercise exr:fre-recharge {level=1 kind=context}
+A cell that can be charged takes in \qty{2.2}{A.h} at \qty{1.42}{V}. Later it gives \qty{1.9}{A.h} at \qty{1.22}{V}. (a) How much work goes in, and how much comes out? (b) Where is the rest? (c) Why must the voltage of the charger be higher than that of the cell at rest? (d) Your friend says that charging puts electrons into the cell. What do you answer?
+:::
+
+::: exercise exr:fre-button {level=2 kind=data}
+A hearing aid runs on a button cell that breathes (@fig:fre-exr-button). Its zinc takes the oxygen from the air: $\mathrm{Zn + \tfrac12\,O_2 \to ZnO}$, with $z = 2$. The entropy of a mole of oxygen is \qty{205.15}{J/K} [@cox1989], and the other numbers stand in @ex:fre-cell-voltage. (a) Find $\Delta G$ and the voltage of the ideal cell. (b) A real one gives \qty{650}{mA.h} at \qty{1.25}{V}. How much zinc does it use up? (c) How much oxygen does it breathe in, and does the cell get lighter or heavier? (d) Which share of $-\Delta G$ reaches the hearing aid? (e) For its size it lasts far longer than an alkaline cell. Why?
+:::
+
+::: figure fig:fre-exr-button {fig=t1-10-exr-button width=0.75}
+The zinc-air cell of @exr:fre-button, cut through and drawn much larger than it is. A sticker closes the holes until the cell is used.
+:::
+
+::: exercise exr:fre-weston {level=2 kind=data}
+For most of the last century the volt was kept in glass cells with cadmium and mercury, in a bath of fixed temperature (@fig:fre-exr-weston). Their reaction sends round $z = 2$ electrons. Between \qty{0}{°C} and \qty{40}{°C} the voltage of such a cell at rest is
+$$ \mathcal{E} = \qty{1.01830}{V} - (\qty{40.6}{\micro V/K})(\theta - \qty{20}{°C}) - (\qty{0.95}{\micro V/K^2})(\theta - \qty{20}{°C})^2 , $$
+where $\theta$ is the temperature in degrees Celsius [@hamer1965]. (a) Find $\mathcal{E}$ and its slope at \qty{25}{°C}. (b) Find $\Delta G$, $\Delta S$ and $\Delta H$ of the reaction at \qty{25}{°C}. (c) A bath drifts by \qty{0.01}{K} near \qty{25}{°C}. By which fraction does the volt change? (d) No heat was measured here. How could you find $\Delta H$ all the same?
+:::
+
+::: figure fig:fre-exr-weston {fig=t1-10-exr-weston width=0.8}
+The voltage of a cadmium cell at rest against its temperature, less its value at \qty{20}{°C}, for @exr:fre-weston. The straight line touches the curve at \qty{25}{°C}.
+:::
+
+::: exercise exr:fre-inner {level=2 kind=computation}
+A cell shows \qty{1.50}{V} at rest and has the inner resistance $r = \qty{0.30}{Ω}$. (a) Show that the share $R/(R + r)$ of $-\Delta G$ reaches a load with the resistance $R$. (b) Find the share and the power in the load for $R = \qty{10}{Ω}$, \qty{1.0}{Ω} and \qty{0.30}{Ω}. (c) The load of \qty{0.30}{Ω} gets the most power. Why does nobody build a torch like that? (d) What happens to the share when the ends are joined with a thick wire?
+:::
+
+::: exercise exr:fre-engine-limit {level=3 kind=derivation}
+A reaction gives out heat, $\Delta H < 0$, and its entropy falls, $\Delta S < 0$. An engine and a fuel cell use it in a room at $T_0$. (a) Show that the limit of the cell is $\Delta G/\Delta H = 1 - T_0\,\Delta S/\Delta H$. (b) From which temperature $T_\mathrm{h}$ of its hot body on would the engine have a higher limit? Compute it for hydrogen with the numbers of @ex:fre-fuel-cell. (c) Take $\Delta H$ and $\Delta S$ as fixed. What is $\Delta G$ of the reaction at this temperature, and what does that mean for the flame? (d) A hydrogen flame in air reaches about \qty{2400}{K}. Why does an engine on this flame not beat the fuel cell after all?
+:::
+
+::: exercise exr:fre-pressure {level=3 kind=derivation}
+A bus carries its hydrogen in bottles under high pressure. (a) First guess: the pressure goes up from \qty{1}{bar} to \qty{100}{bar}. Does the voltage of the fuel cell grow a hundredfold, or double, or hardly change? (b) Use $\Delta G = RT\ln(p_2/p_1)$ from @exr:fre-vapour to show that hydrogen at the pressure $p$ raises the voltage by $\dfrac{RT}{2F_\mathrm{c}}\ln\dfrac{p}{\qty{1}{bar}}$. (c) Compute this at \qty{298.15}{K} for \qty{100}{bar}. (d) The oxygen comes from the air, where its own pressure is \qty{0.21}{bar}. By how much does this lower the voltage? (e) Now leave out the oxygen. Put hydrogen at \qty{100}{bar} on one side of the film and hydrogen at \qty{1}{bar} on the other. Is there a voltage? If so, where does the work come from?
+:::

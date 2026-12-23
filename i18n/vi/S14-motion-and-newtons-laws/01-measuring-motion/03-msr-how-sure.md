@@ -1,7 +1,7 @@
 ---
 title: Một phép đo chắc chắn đến đâu?
 source: content/S14-motion-and-newtons-laws/01-measuring-motion/03-msr-how-sure.md
-source_hash: "70cdd4cf"
+source_hash: "25946327"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Dấu $\pm$ đọc là "cộng trừ", và nó cho biết độ dài có lẽ n�
 Khi bạn bấm giờ một vận động viên bằng tay, bạn bấm nút hơi sau lúc xuất phát và hơi sau lúc về đích. Độ trễ là thời gian phản xạ của bạn, và nó thay đổi từ lần thử này sang lần thử khác. Vì vậy hai mươi người bấm giờ cùng một lượt chạy có hai mươi thời gian khác nhau. @fig:msr-dot-plot cho thấy hai mươi thời gian như vậy của một lượt chạy \qty{100}{m}, thành các chấm trên một trục thời gian.
 
 ::: figure fig:msr-dot-plot {fig=s14-01-dot-plot width=0.9 interactive=msr-spread}
-Biểu đồ chấm của 20 thời gian bấm tay cho cùng một lượt chạy 100 m, từ 20 đồng hồ bấm giờ của điện thoại (số đọc mô phỏng). Mỗi chấm là một thời gian; các chấm có cùng giá trị chồng lên nhau. Đường thẳng đánh dấu giá trị trung bình, \qty{14.375}{s}, và dấu ngoặc đánh dấu khoảng biến thiên, từ \qty{14.27}{s} đến \qty{14.52}{s}. Trên trang web, mỗi cú nhấp thêm một thời gian mô phỏng nữa.
+Biểu đồ chấm của 20 thời gian bấm tay cho cùng một lượt chạy 100 m, từ 20 đồng hồ bấm giờ của điện thoại (số đọc mô phỏng). Mỗi chấm là một thời gian; các chấm có cùng giá trị chồng lên nhau. Đường thẳng đánh dấu giá trị trung bình, \qty{14.375}{s}, và dấu ngoặc đánh dấu khoảng biến thiên, từ \qty{14.27}{s} đến \qty{14.52}{s}. Trên trang web, một thanh trượt đặt số thời gian mô phỏng được hiện ra, từ 1 đến 40.
 :::
 
 Từ một bộ số đọc lặp lại, bạn có hai số:

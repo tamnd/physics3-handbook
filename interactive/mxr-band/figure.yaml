@@ -1,0 +1,47 @@
+# T1, chapter 11, fig:mxr-band-warming. The warming of a band of ideal rubber stretched fast from rest
+# (sec:mxr-rubber, eq:mxr-band-law and eq:mxr-band-work), with mu = 0.40 MPa and rho c = 920 x 1880 J/(m3 K). The
+# slider sets the stretch lambda. At the start value, 4, the band warms by 1.56 K, as in ex:mxr-band-twice and the
+# still picture figs/T1/t1-11-band-warming.py.
+inputs:
+  - key: lam
+    label:
+      en: "Stretch, <var>λ</var>"
+      vi: "Độ giãn, <var>λ</var>"
+    min: 1
+    max: 5
+    step: 0.05
+    start: 4
+readout:
+  - key: tension
+    label:
+      en: "Tension over the unstretched cross-section"
+      vi: "Lực căng trên tiết diện lúc chưa giãn"
+    unit: "MPa"
+    digits: 3
+  - key: work
+    label:
+      en: "Work for each cubic metre"
+      vi: "Công cho mỗi mét khối"
+    unit: "MJ/m³"
+    digits: 3
+  - key: dt
+    label:
+      en: "Warming"
+      vi: "Độ tăng nhiệt độ"
+    unit: "K"
+    digits: 2
+say:
+  band:
+    en: "Stretched fast to {lam} times its length, the band needs {work} MJ for each cubic metre and warms by {dt} K."
+    vi: "Khi bị kéo nhanh tới {lam} lần chiều dài, dây cần {work} MJ cho mỗi mét khối và nóng lên {dt} K."
+checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
+  # ex:mxr-band-twice at four times the length, and the still picture
+  - in: {}
+    out: {tension: 1.575, work: 2.7, dt: 1.561054579093432, say: band}
+  # ex:mxr-band-twice at twice the length
+  - in: {lam: 2}
+    out: {tension: 0.7, work: 0.4, dt: 0.23126734505087881}
+  # at rest nothing happens
+  - in: {lam: 1}
+    out: {tension: 0, work: 0, dt: 0}

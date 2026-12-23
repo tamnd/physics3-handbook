@@ -22,7 +22,7 @@ Chu trình nén hơi của một tủ lạnh isobutan lí tưởng, theo bảng 
 
 ## Năng lượng trong một dòng chảy
 
-Các phần của vòng ống không phải là những chu trình riêng. Chất lỏng chảy vào ở một đầu và ra ở đầu kia, đều đặn, và mỗi phần làm cùng một việc với mỗi kilôgam đi qua. Khi ấy năng lượng nên theo dõi là enthalpy của @def:cal-enthalpy, không phải nội năng. Ta viết $h$ cho enthalpy của một kilôgam, tức enthalpy riêng, và $s$ cho entropy riêng.
+Các phần của vòng ống không phải là những chu trình riêng. Chất lỏng chảy vào ở một đầu và ra ở đầu kia, đều đặn, và mỗi phần làm cùng một việc với mỗi kilôgam đi qua. Khi ấy năng lượng nên theo dõi là entanpi của @def:cal-enthalpy, không phải nội năng. Ta viết $h$ cho entanpi của một kilôgam, tức entanpi riêng, và $s$ cho entropy riêng.
 
 ::: derivation der:frg-steady-flow (Nguyên lí thứ nhất cho dòng ổn định)
 Theo dõi một kilôgam chất lỏng đi qua một phần. Nó vào ở áp suất $p_1$ với thể tích $v_1$ cho mỗi kilôgam, và ra ở $p_2$ và $v_2$. Chất lỏng phía sau đẩy nó vào, thực hiện công $p_1 v_1$ lên nó. Nó đẩy chất lỏng phía trước ra, thực hiện công $p_2 v_2$. Gọi $q$ là nhiệt và $w$ là công của trục quay hay pit-tông lên kilôgam ấy. Theo nguyên lí thứ nhất, nội năng của nó thay đổi một lượng
@@ -34,7 +34,7 @@ Ta bỏ qua động năng của dòng chảy và độ chênh độ cao, vốn n
 
 Bốn phần giờ là bốn phép tính ngắn. Trong dàn bay hơi không có công, nên nhiệt lấy từ khoang tủ là $q_\mathrm{c} = h_1 - h_4$. Máy nén làm việc nhanh, ít trao đổi nhiệt, nên công của nó trên mỗi kilôgam là $w = h_2 - h_1$. Trong dàn ngưng, nhiệt nhả cho căn bếp là $q_\mathrm{h} = h_2 - h_3$. Van tiết lưu không có bộ phận chuyển động, và chất lỏng đi qua nó quá nhanh để nhận nhiều nhiệt. Với $q = 0$ và $w = 0$,
 $$ h_4 = h_3 . $$ {#eq:frg-throttle}
-Enthalpy không đổi, dù áp suất giảm và một phần chất lỏng sôi lên.
+Entanpi không đổi, dù áp suất giảm và một phần chất lỏng sôi lên.
 
 Các bảng cho $h$ và $s$ của chất lỏng bão hoà và hơi bão hoà ở mỗi nhiệt độ. Với hỗn hợp mà tỉ lệ khối lượng hơi là $x$,
 $$ h = h_\mathrm{l} + x\,(h_\mathrm{v} - h_\mathrm{l}) , \qquad s = s_\mathrm{l} + x\,(s_\mathrm{v} - s_\mathrm{l}) , $$ {#eq:frg-mix}
@@ -67,15 +67,15 @@ Vì sao một chu trình không ma sát vẫn không đạt giới hạn Carnot?
 
 Tủ lạnh thật còn mất mát theo những cách mà chu trình lí tưởng bỏ qua. Hơi ấm lên một chút trước khi vào máy nén, để không giọt lỏng nào lọt vào. Rồi máy nén đẩy hơi ra nóng hơn dàn ngưng. Ma sát trong máy nén và tổn hao của động cơ biến một phần điện năng thành nhiệt trong bếp. Khoang tủ cũng phải ấm hơn dàn bay hơi, và căn bếp phải lạnh hơn dàn ngưng, thì nhiệt mới truyền được. Một tủ đông ở \qty{-18}{°C} trong căn bếp ở \qty{22}{°C} cần độ nâng \qty{40}{K}. Thế nhưng chất lỏng của nó chạy giữa \qty{-25}{°C} và \qty{40}{°C}, độ nâng \qty{65}{K}. Tủ lạnh gia đình đạt dưới 2, và @lab:frg-fridge-cop tìm được khoảng 1,6.
 
-Các kĩ sư hay vẽ chu trình trên biểu đồ áp suất theo enthalpy, như @fig:frg-ph. Trên biểu đồ ấy, mỗi phần của @eq:frg-steady-flow là một đoạn dọc theo trục enthalpy. Khi ấy có thể đọc nhiệt và công bằng thước kẻ. Van tiết lưu của @eq:frg-throttle là một đường thẳng đứng.
+Các kĩ sư hay vẽ chu trình trên biểu đồ áp suất theo entanpi, như @fig:frg-ph. Trên biểu đồ ấy, mỗi phần của @eq:frg-steady-flow là một đoạn dọc theo trục entanpi. Khi ấy có thể đọc nhiệt và công bằng thước kẻ. Van tiết lưu của @eq:frg-throttle là một đường thẳng đứng.
 
 ::: figure fig:frg-ph {fig=t1-09-ph width=0.8}
-Chu trình của @tbl:frg-states trên biểu đồ áp suất theo enthalpy riêng, áp suất theo thang logarit, từ bảng NIST [@lemmon2026]. Bề rộng của hình hộp từ 4 tới 1 là nhiệt lấy từ khoang tủ. Bề rộng từ 1 tới 2 là công của máy nén. Van tiết lưu từ 3 tới 4 là một đường thẳng đứng.
+Chu trình của @tbl:frg-states trên biểu đồ áp suất theo entanpi riêng, áp suất theo thang logarit, từ bảng NIST [@lemmon2026]. Bề rộng của hình hộp từ 4 tới 1 là nhiệt lấy từ khoang tủ. Bề rộng từ 1 tới 2 là công của máy nén. Van tiết lưu từ 3 tới 4 là một đường thẳng đứng.
 :::
 
 ::: check chk:frg-vapour-compression
 1. Vì sao chất lỏng đang sôi hợp với tủ lạnh hơn chất khí luôn ở dạng khí?
 2. Isobutan rời dàn ngưng dưới dạng lỏng bão hoà ở \qty{30}{°C}, với $h = \qty{271.24}{kJ/kg}$, rồi được tiết lưu xuống \qty{-10}{°C}, nơi $h_\mathrm{l} = \qty{177.40}{kJ/kg}$ và $h_\mathrm{v} = \qty{540.93}{kJ/kg}$. Tìm tỉ lệ hơi sau van tiết lưu.
-3. Giải thích vì sao van tiết lưu giữ nguyên enthalpy của chất lỏng, chứ không phải nội năng.
+3. Giải thích vì sao van tiết lưu giữ nguyên entanpi của chất lỏng, chứ không phải nội năng.
 4. Bước nào của chu trình lí tưởng sinh entropy, và điều gì sẽ xoá được tổn thất ấy?
 :::

@@ -72,9 +72,9 @@ phbFigure("bnc-stack", (function () {
       out.push('<polyline class="path" points="' + b.join(" ") + '"/>');
       out.push('<circle class="dot" cx="' + f(PX(v.r)) + '" cy="' + f(PY(m.hh)) + '" r="3.5"/>');
       out.push(ln("axis", X0, YB, X1, YB), ln("axis", X0, YB, X0, YT - 6));
-      out.push(tx("lab", X0 + 4, YT - 10, it("H") + "/" + it("h"), "start"));
-      out.push(tx("lab", X1, YB + 28, it("r") + " = " + it("m") + "/" + it("M"), "end"));
-      out.push(tx("lab", X1, YT - 10, it("e") + " = " + t.num(v.e, 2), "end"));
+      out.push(tx("num", X0 + 4, YT - 10, it("H") + "/" + it("h"), "start"));
+      out.push(tx("num", X1, YB + 28, it("r") + " = " + it("m") + "/" + it("M"), "end"));
+      out.push(tx("num", X1, YT - 10, it("e") + " = " + t.num(v.e, 2), "end"));
       return out.join("");
     },
   };

@@ -1,12 +1,20 @@
 ---
 title: "Ghi chú"
 source: content/T1-thermal-physics/10-free-energies/notes.md
-source_hash: "51e019fb"
+source_hash: "2dc770e1"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
+
+::: note {for=history}
+Năm 1800, Alessandro Volta viết thư sang London kể rằng ông đã xếp chồng những đĩa bạc và đĩa kẽm, ở giữa lót giấy bồi ướt [@volta1800]. Chồng đĩa ấy làm tay ông giật, và giật hết lần này tới lần khác. Ông cho rằng chỗ hai kim loại chạm nhau đẩy dòng điện đi, và nó có thể chạy mãi không thôi. Phải có hai nguyên lí về nhiệt người ta mới thấy ai trả tiền. Đó là kẽm, và khi kẽm hết thì chồng đĩa cũng tắt.
+:::
+
+::: note {for=history}
+Năm 1842, William Robert Grove cho hiđro và oxi vào những ống thuỷ tinh, bên trong có dải platin nhúng trong axit loãng [@grove1842]. Năm mươi cặp ống như thế làm năm người nắm tay nhau cùng bị giật. Với 26 cặp, ông tách được nước thành chính hai khí ấy. Ông gọi nó là pin khí, còn ngày nay ta gọi là pin nhiên liệu. Những con tàu đưa người lên Mặt Trăng có mang loại pin này, và phi hành đoàn uống nước mà nó tạo ra.
+:::
 
 ::: note {for=history}
 Người đầu tiên nghĩ ra rằng một hàm duy nhất có thể chứa mọi điều về một chất khí là François Massieu, một kĩ sư mỏ người Pháp, năm 1869 [@massieu1869]. Ông tìm được hai *hàm đặc trưng*, và chỉ ra cách lấy áp suất, năng lượng và các nhiệt dung từ độ dốc của chúng. Theo kí hiệu của ta, đó là $-F/T$ và $-G/T$.
