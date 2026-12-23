@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.41pt" height="188.78pt" viewBox="0 0 254.41 188.78">
 <!-- figure f1-11-lab-data from figs/F1/f1-11-lab-data.py, function lab_data; fig:phe-lab-data -->
-<metadata id="m3-figure">{"name": "f1-11-lab-data", "source": "figs/F1/f1-11-lab-data.py", "function": "lab_data", "labels": ["fig:phe-lab-data"], "sha256": "157b465649f5d8a113bd8a75823dd4d950f4a792fa62031b722ea198b4dcae81", "sidecar": "0330cb97eed2e871609f0308e2675b440be806faed8132d53562c32368533e62", "alt": "A graph of the mass of one drop in milligrams, from 0 to 70 up, against the surface tension in newtons per metre, from 0 to 0.08 across, marked simulated. A dashed straight line from the origin, marked Tate's law, passes 60.6 mg at 0.0728. A solid line in the accent, marked 0.62 times Tate's law, rises less steeply. Two dots lie on or near the solid line: soapy water, 16.0 mg at 0.030, and water, 37.6 mg at 0.0728. Their bars of one standard error are shorter than the dots are wide."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-lab-data", "source": "figs/F1/f1-11-lab-data.py", "function": "lab_data", "labels": ["fig:phe-lab-data"], "sha256": "b8d53e8dddc8f573d6efe17ceb210a013c6185614e70f41aba9d29d597e52a8c", "sidecar": "0330cb97eed2e871609f0308e2675b440be806faed8132d53562c32368533e62", "alt": "A graph of the mass of one drop in milligrams, from 0 to 70 up, against the surface tension in newtons per metre, from 0 to 0.08 across, marked simulated. A dashed straight line from the origin, marked Tate's law, passes 60.6 mg at 0.0728. A solid line in the accent, marked 0.62 times Tate's law, rises less steeply. Two dots lie on or near the solid line: soapy water, 16.0 mg at 0.030, and water, 37.6 mg at 0.0728. Their bars of one standard error are shorter than the dots are wide."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -318,10 +318,10 @@
 <use xlink:href="#glyph-1-16" x="232.689" y="121.58"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="194.799" y="88.232"/>
-<use xlink:href="#glyph-1-21" x="199.648" y="88.232"/>
-<use xlink:href="#glyph-1-22" x="204.398" y="88.232"/>
-<use xlink:href="#glyph-1-23" x="208.88" y="88.232"/>
+<use xlink:href="#glyph-1-8" x="196.525" y="79.26"/>
+<use xlink:href="#glyph-1-21" x="201.373" y="79.26"/>
+<use xlink:href="#glyph-1-22" x="206.123" y="79.26"/>
+<use xlink:href="#glyph-1-23" x="210.605" y="79.26"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-8" x="106.159" y="141.631"/>

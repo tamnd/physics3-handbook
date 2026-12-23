@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/solutions.md
-source_hash: "432418c2"
+source_hash: "ff613d6b"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -265,7 +265,7 @@ Với $g = GM/R^{2}$, đó là $\rho g h R/(R + h)$.
 :::
 
 ::: answer exr:phe-kelvin
-(a) $\frac{3}{5}GM_\odot^{2}/R_\odot = \qty{2.3e41}{J}$. (b) Khoảng $\qty{5.9e14}{s}$, tức 19 triệu năm. (c) Các nhà địa chất. Mặt Trời đốt hydro bằng các phản ứng hạt nhân, và vào thời Kelvin không ai biết đến chúng.
+(a) $\frac{3}{5}GM_\odot^{2}/R_\odot = \qty{2.3e41}{J}$. (b) Khoảng $\qty{5.9e14}{s}$, tức 19 triệu năm. (c) Các nhà địa chất: thời Kelvin chưa ai biết các phản ứng hạt nhân trong Mặt Trời.
 :::
 
 ::: hint exr:phe-kelvin

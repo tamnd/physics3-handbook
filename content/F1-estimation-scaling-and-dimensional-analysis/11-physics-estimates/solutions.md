@@ -261,7 +261,7 @@ With $g = GM/R^{2}$, this is $\rho g h R/(R + h)$.
 :::
 
 ::: answer exr:phe-kelvin
-(a) $\frac{3}{5}GM_\odot^{2}/R_\odot = \qty{2.3e41}{J}$. (b) About $\qty{5.9e14}{s}$, or 19 million years. (c) The geologists. The Sun burns hydrogen by nuclear reactions, and nobody knew of these in Kelvin's time.
+(a) $\frac{3}{5}GM_\odot^{2}/R_\odot = \qty{2.3e41}{J}$. (b) About $\qty{5.9e14}{s}$, or 19 million years. (c) The geologists: the nuclear reactions in the Sun were not known in Kelvin's time.
 :::
 
 ::: hint exr:phe-kelvin
