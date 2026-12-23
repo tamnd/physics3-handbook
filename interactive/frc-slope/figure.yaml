@@ -1,0 +1,96 @@
+# S14, chapter 10, fig:frc-slope-tilts and fig:frc-slip. The book of ex:frc-book-parts, m = 2.0 kg, so
+# F_g = 19.62 N with g = 9.81 m/s^2, on a straight board of length L = 1.0 m. The reader lifts the top of the board
+# to the height h; the base is d = sqrt(L^2 - h^2). The parts of the weight are F_par = F_g h / L along the slope
+# and F_perp = F_g d / L into it (eq:frc-parts). The model of sec:frc-slopes: at rest the normal force is F_perp and
+# static friction equals F_par, up the slope, with the limit mu_s F_perp. So the block rests while h / d <= mu_s and
+# slips when h / d > mu_s (eq:frc-slip); the model takes h / d within 1e-9 of mu_s as the edge, where the block
+# still rests. The start values, h = 0.60 m, are panel (b) of the still figs/S14/s14-10-slope-tilts.py and
+# ex:frc-book-parts (d = 0.80 m, F_par = 11.8 N, F_perp = 15.7 N). The start value mu_s = 0.50 is the one of
+# fig:frc-slip, so at the start the block slips; mu_s = 0.75 puts it on the edge, as in ex:frc-book-rest.
+inputs:
+  - key: h
+    label:
+      en: "Height of the top of the board, <var>h</var> (m)"
+      vi: "Độ cao của đầu trên tấm ván, <var>h</var> (m)"
+    min: 0
+    max: 0.95
+    step: 0.01
+    start: 0.6
+  - key: mus
+    label:
+      en: "Coefficient of static friction, <var>μ</var><sub>s</sub>"
+      vi: "Hệ số ma sát nghỉ, <var>μ</var><sub>s</sub>"
+    min: 0.3
+    max: 1.0
+    step: 0.01
+    start: 0.5
+readout:
+  - key: d
+    label:
+      en: "Base of the slope, <var>d</var>"
+      vi: "Cạnh đáy của mặt dốc, <var>d</var>"
+    unit: "m"
+    digits: 2
+  - key: hd
+    label:
+      en: "Steepness, <var>h</var>/<var>d</var>"
+      vi: "Độ dốc, <var>h</var>/<var>d</var>"
+    digits: 2
+  - key: par
+    label:
+      en: "Part of the weight along the slope, <var>F</var><sub>∥</sub>"
+      vi: "Thành phần của trọng lực dọc theo mặt dốc, <var>F</var><sub>∥</sub>"
+    unit: "N"
+    digits: 1
+  - key: perp
+    label:
+      en: "Part of the weight into the slope, <var>F</var><sub>⊥</sub>"
+      vi: "Thành phần của trọng lực vuông góc với mặt dốc, <var>F</var><sub>⊥</sub>"
+    unit: "N"
+    digits: 1
+  - key: lim
+    label:
+      en: "Limit of static friction, <var>μ</var><sub>s</sub><var>F</var><sub>N</sub>"
+      vi: "Ma sát giới hạn, <var>μ</var><sub>s</sub><var>F</var><sub>N</sub>"
+    unit: "N"
+    digits: 1
+say:
+  level:
+    en: "The board lies flat, so the whole weight of {perp} N presses into it. No part of the weight acts along the board, and there is no friction."
+    vi: "Tấm ván nằm ngang, nên cả trọng lực {perp} N ép vuông góc vào nó. Không có thành phần nào dọc theo tấm ván, và không có ma sát."
+  rests:
+    en: "The block rests on this straight slope, since h/d = {hd} is less than μs = {mus}. Static friction holds it with {par} N up the slope, equal to the part along the slope."
+    vi: "Khối vật đứng yên trên mặt dốc thẳng này, vì h/d = {hd} nhỏ hơn μs = {mus}. Lực ma sát nghỉ giữ nó bằng {par} N hướng lên dốc, bằng thành phần dọc theo mặt dốc."
+  edge:
+    en: "The block is on the point of slipping, since h/d = {hd} equals μs on this straight slope. Static friction, {par} N up the slope, has reached its limit."
+    vi: "Khối vật sắp trượt, vì h/d = {hd} bằng μs trên mặt dốc thẳng này. Lực ma sát nghỉ, {par} N hướng lên dốc, đã đạt tới ma sát giới hạn."
+  slips:
+    en: "The block slides down this straight slope, since h/d = {hd} is more than μs = {mus}. The part along the slope, {par} N, is more than the limit of static friction, {lim} N."
+    vi: "Khối vật trượt xuống mặt dốc thẳng này, vì h/d = {hd} lớn hơn μs = {mus}. Thành phần dọc theo mặt dốc, {par} N, lớn hơn ma sát giới hạn, {lim} N."
+# The values, from python3 with F_g = 2.0 * 9.81 = 19.62 N and L = 1.0 m: at h = 0.6, d = 0.8,
+# F_par = 11.772, F_perp = 15.696000000000002, h / d = 0.7499999999999999. The slip height for mu_s = 0.5 is
+# 0.5 / sqrt(1.25) = 0.4472135954999579 m, where F_par = 8.774330743709175 N.
+checks:
+  # the start values, ex:frc-book-parts: d = 0.80 m, F_par = 11.8 N, F_perp = 15.7 N; with mu_s = 0.50 the block slips
+  - in: {}
+    out: {d: 0.8, par: 11.772, perp: 15.696000000000002, hd: 0.7499999999999999, lim: 7.848000000000001, ff: null, say: slips}
+  # ex:frc-book-rest: the least mu_s that holds the book at h = 0.60 m is h / d = 0.75, the edge
+  - in: {mus: 0.75}
+    out: {lim: 11.772000000000002, ff: 11.772, say: edge}
+  # fig:frc-slip: with mu_s = 0.5 the slip comes at h / d = 0.5, h = 0.4472135954999579 m, F_par = 8.774 N
+  - in: {h: 0.4472135954999579, mus: 0.5}
+    out: {hd: 0.5, par: 8.774330743709175, lim: 8.774330743709175, hs: 0.4472135954999579, Fs: 8.774330743709175, say: edge}
+  # a flat board: the whole weight into it
+  - in: {h: 0}
+    out: {d: 1.0, par: 0, perp: 19.62, ff: 0, say: level}
+  # a gentle slope, h = 0.3 m: the block rests, friction equals F_par
+  - in: {h: 0.3}
+    out: {d: 0.9539392014169457, par: 5.886, perp: 18.716287131800474, hd: 0.3144854510165755, ff: 5.886, say: rests}
+  # panel (c) of the still, h = 0.9 m: it slips even with mu_s = 1.0
+  - in: {h: 0.9, mus: 1.0}
+    out: {d: 0.4358898943540673, par: 17.658, perp: 8.552159727226801, hd: 2.0647416048350564, ff: null, say: slips}
+  # the ends of the sliders
+  - in: {h: 0.95, mus: 0.3}
+    out: {par: 18.639, perp: 6.12634303642883, lim: 1.8379029109286489, say: slips}
+  - in: {h: 0.7, mus: 1.0}
+    out: {hd: 0.9801960588196068, ff: 13.734, say: rests}

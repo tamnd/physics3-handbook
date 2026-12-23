@@ -1,0 +1,58 @@
+# E3, chapter 2, fig:rfr-time-curve. The lifeguard runs 20 m to the waterline at 6.0 m/s and swims to the swimmer,
+# 10 m out and 30 m along the shore, at 1.5 m/s (eq:rfr-lifeguard). The reader moves the point x where she enters the
+# water. At the start value, x = 20 m, the path is the straight line of the still picture, figs/E3/e3-02-time-curve.py,
+# and takes 14.14 s. The least time, 12.53 s, is at x = 27.9 m, where sin(theta_1)/v1 = sin(theta_2)/v2
+# (eq:rfr-stationary).
+inputs:
+  - key: x
+    label:
+      en: "Point where she enters the water, <var>x</var> (m)"
+      vi: "Điểm cô xuống nước, <var>x</var> (m)"
+    min: 0
+    max: 30
+    step: 0.1
+    start: 20
+readout:
+  - key: T
+    label:
+      en: "time <var>T</var>"
+      vi: "thời gian <var>T</var>"
+    unit: "s"
+    digits: 2
+  - key: th1
+    label: "<var>θ</var><sub>1</sub>"
+    unit: "°"
+    digits: 1
+  - key: th2
+    label: "<var>θ</var><sub>2</sub>"
+    unit: "°"
+    digits: 1
+  - key: r1
+    label: "sin <var>θ</var><sub>1</sub>/<var>v</var><sub>1</sub>"
+    unit: "s/m"
+    digits: 4
+  - key: r2
+    label: "sin <var>θ</var><sub>2</sub>/<var>v</var><sub>2</sub>"
+    unit: "s/m"
+    digits: 4
+say:
+  before:
+    en: "She enters the water before the best point, and the time is {T} s, {dT} s more than the least. Here sin θ1/v1 = {r1} s/m is less than sin θ2/v2 = {r2} s/m, so running on along the sand saves time."
+    vi: "Cô xuống nước trước điểm tốt nhất, và thời gian là {T} s, hơn thời gian ít nhất {dT} s. Ở đây sin θ1/v1 = {r1} s/m nhỏ hơn sin θ2/v2 = {r2} s/m, nên chạy thêm trên cát thì đỡ tốn thời gian."
+  best:
+    en: "She enters the water at the best point, x = {xbest} m, and the time is least, {T} s. Here sin θ1/v1 = sin θ2/v2. This is Snell's law with 1/v in place of the index."
+    vi: "Cô xuống nước ở điểm tốt nhất, x = {xbest} m, và thời gian ít nhất, {T} s. Ở đây sin θ1/v1 = sin θ2/v2. Đó là định luật Snell với 1/v thay cho chiết suất."
+  after:
+    en: "She enters the water after the best point, and the time is {T} s, {dT} s more than the least. Here sin θ1/v1 = {r1} s/m is more than sin θ2/v2 = {r2} s/m, so going into the water sooner saves time."
+    vi: "Cô xuống nước sau điểm tốt nhất, và thời gian là {T} s, hơn thời gian ít nhất {dT} s. Ở đây sin θ1/v1 = {r1} s/m lớn hơn sin θ2/v2 = {r2} s/m, nên xuống nước sớm hơn thì đỡ tốn thời gian."
+# The still picture and the text: the straight line enters at x = 20 m and takes 14.14 s; the least time is 12.53 s
+# at x = 27.9 m (figs/E3/_e3_02.py), with theta_1 = 54.4 and theta_2 = 11.7 degrees; at x = 30 m it is 12.68 s.
+checks:
+  - in: {x: 20}
+    out: {T: 14.142135623730951, dT: 1.6087441685768074, th1: 45, th2: 45, r1: 0.1178511301977579, r2: 0.4714045207910316, xbest: 27.924204804364948, tbest: 12.533391455154144, say: before}
+  - in: {x: 27.9}
+    out: {T: 12.53341026008864, r1: 0.13545802625340864, r2: 0.13701148952427597, say: best}
+  - in: {x: 30}
+    out: {T: 12.675918792439983, r1: 0.13867504905630726, r2: 0, say: after}
+  - in: {x: 0}
+    out: {T: 24.415184401122527, r1: 0, r2: 0.6324555320336759, say: before}
