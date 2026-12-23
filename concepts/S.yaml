@@ -567,3 +567,31 @@
     en: [Atwood machines]
   home: S14/13-laws-at-work/03-nla-atwood
   prerequisites: [connected-bodies]
+# S15 Energy, Momentum and Rotation (the plan in docs/plan/volumes/S15.md, section 2.5).
+# M1 and F3 home the university concepts of the same terms, and they are not prerequisites of S15, so S15 cannot
+# link to them (C006). A concept of S15 whose term is already the term of a concept of another volume has the id of
+# that concept with the suffix -s15. A concept with a new term has a plain id. S15 links to the concepts of S14.
+# Each chapter adds its concepts in its own pull request.
+- id: component-of-a-force
+  term:
+    en: component
+    vi: thành phần
+  forms:
+    en: [components]
+    vi: [các thành phần]
+  home: S15/01-forces-at-an-angle/02-fan-components
+  prerequisites: [perpendicular-parts, force-s14]
+- id: launch-angle
+  term:
+    en: launch angle
+    vi: góc ném
+  forms:
+    en: [launch angles]
+  home: S15/01-forces-at-an-angle/05-fan-launch-angle
+  prerequisites: [projectile]
+- id: time-of-flight
+  term:
+    en: time of flight
+    vi: thời gian bay
+  home: S15/01-forces-at-an-angle/05-fan-launch-angle
+  prerequisites: [projectile, launch-angle]

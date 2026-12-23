@@ -1,0 +1,3 @@
+# The labels of figs/S15/s15-01-exr-phone.py in Vietnamese.
+'$\text{along } y\;(\mathrm{m/s^2})$': '$\text{dọc } y\;(\mathrm{m/s^2})$'
+'A graph of simulated readings: the reading along y in metres per second squared, from 0 to 8, against sine theta, from 0 to 0.8. Five dots rise from about 1.7 at sine theta of 0.17 to about 7.5 at 0.77, close to a straight line through the origin. The error bars are smaller than the dots.': 'Đồ thị các số đọc mô phỏng: số đọc dọc trục y tính bằng mét trên giây bình phương, từ 0 đến 8, theo sin theta, từ 0 đến 0,8. Năm chấm đi lên từ khoảng 1,7 tại sin theta bằng 0,17 tới khoảng 7,5 tại 0,77, gần một đường thẳng qua gốc tọa độ. Các thanh sai số nhỏ hơn các chấm.'

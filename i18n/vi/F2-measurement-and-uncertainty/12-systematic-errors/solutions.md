@@ -41,7 +41,7 @@ reviewed_by: ""
 
 ::: answer chk:sys-neutron
 1. Quá ngắn. Bình chứa đo tổng tốc độ mất mát, $1/\tau_\mathrm{n}$ cộng với tốc độ của các mất mát khác. Một mất mát không ai hiệu chính làm tổng đó quá lớn.
-2. Một mất mát bị bỏ sót làm bình chứa rỗng nhanh hơn và làm $\tau_\mathrm{n}$ của nó ngắn. Một proton bị bỏ sót, hoặc một bộ giám sát đếm thừa nơtron, làm $\tau_\mathrm{n}$ của chùm tia dài. Vậy một hiệu ứng mà một trong hai phương pháp bỏ sót sẽ đẩy bình chứa xuống thấp hoặc chùm tia lên cao.
+2. Một mất mát bị bỏ sót làm bình chứa rỗng nhanh hơn và làm $\tau_\mathrm{n}$ của nó ngắn. Một proton bị bỏ sót, hoặc một bộ giám sát đếm thừa neutron, làm $\tau_\mathrm{n}$ của chùm tia dài. Vậy một hiệu ứng mà một trong hai phương pháp bỏ sót sẽ đẩy bình chứa xuống thấp hoặc chùm tia lên cao.
 3. Không. Bảy kết quả còn lại cho 878,126 s với $u = \qty{0.271}{s}$, và $\zeta = -4{,}79$ so với các chùm tia. Khoảng cách tăng lên một chút.
 :::
 
@@ -165,7 +165,7 @@ Mỗi nửa góp một nửa tỉ lệ của riêng nó. Với nửa có độ l
 (a) Vôn quy ước lớn hơn vôn SI theo thừa số $K_\mathrm{J\text{-}90}/K_\mathrm{J}$, vì $K_\mathrm{J\text{-}90}$ lớn hơn giá trị đúng $1{,}067 \times 10^{-7}$ lần giá trị của nó. Vậy pin có $1{,}018 \times (1 + 1{,}067 \times 10^{-7})$ V $= 1{,}018\,000\,109$ V, nhiều hơn 0,109 µV. (b) $V^2$ tăng $2 \times 1{,}067 \times 10^{-7}$ và $R$ tăng $1{,}78 \times 10^{-8}$, nên công suất tăng $1{,}96 \times 10^{-7}$. (c) Hai hiệu ứng tái tạo vôn và ôm tốt hơn nhiều so với khả năng liên hệ chúng với SI. Mọi phòng thí nghiệm nhận cùng một kết quả từ các giá trị quy ước, và sự thống nhất đó quan trọng hơn độ lệch nhỏ.
 :::
 
-## Nơtron, phân tích mù và bài thực hành
+## Neutron, phân tích mù và bài thực hành
 
 ::: answer exr:sys-neutron-drop
 (a) 878,126 s với $u = \qty{0.271}{s}$, $\chi^2 = 11{,}4$ với 6 bậc tự do, $R_\mathrm{B} = 1{,}38$. (b) $d = \qty{-9.840}{s}$, $u(d) = \qty{2.056}{s}$, $\zeta = -4{,}79$. (c) Không, nếu không tìm ra một nguyên nhân trong chính thí nghiệm đó.

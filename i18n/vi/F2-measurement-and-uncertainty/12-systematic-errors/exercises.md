@@ -74,7 +74,7 @@ Hai phép đo của cùng một hằng số chênh nhau hơn $z$ thường đế
 Từ 1990 đến 2019, điện áp được đo theo $K_\mathrm{J\text{-}90} = \qty{483597.9}{GHz/V}$, và điện trở theo $R_\mathrm{K\text{-}90} = \qty{25812.807}{\Omega}$. Từ 2019, SI cho $K_\mathrm{J} = 2e/h = \qty{483597.848}{GHz/V}$ tới chín chữ số. (a) Một dãy Josephson cho $V = nf/K_\mathrm{J}$. Một pin được gán $1{,}018\,000\,00$ V theo giá trị quy ước. Điện áp của nó trong SI là bao nhiêu? (b) $R_\mathrm{K\text{-}90}$ quy ước nhỏ hơn giá trị đúng 1,78 phần $10^8$. Một công suất $V^2/R$ đo bằng cả hai giá trị quy ước đã đổi bao nhiêu phần vào năm 2019? (c) Vì sao các phòng thí nghiệm giữ các giá trị quy ước suốt 29 năm, dù họ biết chúng không chính xác?
 :::
 
-## Nơtron, phân tích mù và bài thực hành
+## Neutron, phân tích mù và bài thực hành
 
 ::: exercise exr:sys-neutron-drop {level=2 kind=data}
 Tám kết quả bình chứa của @sec:sys-neutron được cho dưới đây, với $u$ như ở đó [@navas2024; @serebrov2018; @ezhov2018; @serebrov2005].

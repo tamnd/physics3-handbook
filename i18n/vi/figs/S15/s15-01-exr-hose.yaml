@@ -1,0 +1,4 @@
+# The labels of figs/S15/s15-01-exr-hose.py in Vietnamese.
+'flowerpot': 'chậu hoa'
+'nozzle': 'vòi phun'
+'A graph to scale of height y in metres, from 0 to 7, against distance x in metres, from 0 to 12. Two curves leave a nozzle at the origin and both land in a flowerpot at 10 m. The low curve rises to about 1 m. The high curve rises to about 6.4 m.': 'Đồ thị đúng tỉ lệ của độ cao y tính bằng mét, từ 0 đến 7, theo khoảng cách x tính bằng mét, từ 0 đến 12. Hai đường cong rời một vòi phun ở gốc tọa độ và cùng rơi vào một chậu hoa tại 10 m. Đường cong thấp lên tới khoảng 1 m. Đường cong cao lên tới khoảng 6,4 m.'

@@ -15,7 +15,7 @@ Hai bài thực hành của cuốn sách này kết thúc bằng một hiệu ch
 
 *Các bước.*
 
-1. Treo điện thoại như ở Chương 5. Đo năm lượt, mỗi lượt hai mươi chu kì, ở mỗi biên độ 0,10, 0,20, 0,30, 0,40 và 0,50 rad, khoảng 6 đến 29 độ.
+1. Treo điện thoại như ở Chương 5. Đo năm lượt, mỗi lượt hai mươi chu kì, ở mỗi biên độ 0,10; 0,20; 0,30; 0,40 và 0,50 rad, khoảng 6 đến 29 độ.
 2. Với mỗi lượt, đọc biên độ lúc bắt đầu và lúc kết thúc hai mươi chu kì, rồi lấy trung bình. Tìm $\bar{T}$ và $s(\bar{T})$ cho mỗi biên độ.
 3. Dựng phép thả của Chương 8 với $H = \qty{1.000}{m}$. Thả mười lần với điện thoại trên sàn cạnh điểm chạm. Rồi thả mười lần với điện thoại trên ghế đẩu, ở nửa độ cao, và mười lần với nó trên bàn. Mỗi lần giữ điện thoại cách đường rơi khoảng 20 cm.
 4. Tìm $\bar{t}$ và $u(\bar{t})$ cho mỗi độ cao của điện thoại, $h_\mathrm{p}$.

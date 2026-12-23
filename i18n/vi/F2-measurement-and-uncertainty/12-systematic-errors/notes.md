@@ -14,7 +14,7 @@ Raymond Birge thực hiện lần điều chỉnh các hằng số đầu tiên 
 
 ## Đi tiếp về đâu
 
-Các thí nghiệm bình chứa và chùm tia vẫn tiếp tục đo thời gian sống của nơtron, và khoảng cách của @sec:sys-neutron vẫn chưa được giải thích. Chương 13 báo cáo giá trị đã hiệu chính của $g$ từ bài thực hành với độ bất định mở rộng của nó. Một sai số hệ thống là độ chệch của một ước lượng, được trình bày trong math3:P2, Chương 3. Những lỗi thường gặp trong thống kê, trong đó có các độ bất định quá nhỏ, được tập hợp trong math3:S22, Chương 11.
+Các thí nghiệm bình chứa và chùm tia vẫn tiếp tục đo thời gian sống của neutron, và khoảng cách của @sec:sys-neutron vẫn chưa được giải thích. Chương 13 báo cáo giá trị đã hiệu chính của $g$ từ bài thực hành với độ bất định mở rộng của nó. Một sai số hệ thống là độ chệch của một ước lượng, được trình bày trong math3:P2, Chương 3. Những lỗi thường gặp trong thống kê, trong đó có các độ bất định quá nhỏ, được tập hợp trong math3:S22, Chương 11.
 
 ## Các sách khác
 

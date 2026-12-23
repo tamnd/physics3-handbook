@@ -21,7 +21,7 @@ Sự khớp có thể đến từ một sai số được bù bởi một sai s�
 :::
 
 ::: misconception mis:sys-average-conflict (Khi hai phương pháp lệch nhau, hãy lấy trung bình và nới rộng độ bất định)
-Một tỉ số Birge lớn hơn 1 nhiều trong một phương pháp đòi hỏi một độ bất định rộng hơn, như PDG làm với các bình chứa. Một khoảng cách giữa hai phương pháp thì khác: nó nói rằng ít nhất một bảng ngân sách thiếu một hiệu ứng. Các bình chứa và các chùm tia của thời gian sống nơtron lệch nhau với $\zeta = -4{,}66$ (@sec:sys-neutron). Một giá trị trung bình sẽ che mâu thuẫn sau một con số, nên PDG để các chùm tia ra ngoài giá trị trung bình của mình và nói rõ điều đó. Bỏ đi kết quả bình chứa đóng góp nhiều nhất vào $\chi^2$ cũng không giúp gì: @exr:sys-neutron-drop cho thấy khoảng cách tăng lên $\zeta = -4{,}79$. Hãy báo cáo mâu thuẫn, và tìm hiệu ứng còn thiếu.
+Một tỉ số Birge lớn hơn 1 nhiều trong một phương pháp đòi hỏi một độ bất định rộng hơn, như PDG làm với các bình chứa. Một khoảng cách giữa hai phương pháp thì khác: nó nói rằng ít nhất một bảng ngân sách thiếu một hiệu ứng. Các bình chứa và các chùm tia của thời gian sống neutron lệch nhau với $\zeta = -4{,}66$ (@sec:sys-neutron). Một giá trị trung bình sẽ che mâu thuẫn sau một con số, nên PDG để các chùm tia ra ngoài giá trị trung bình của mình và nói rõ điều đó. Bỏ đi kết quả bình chứa đóng góp nhiều nhất vào $\chi^2$ cũng không giúp gì: @exr:sys-neutron-drop cho thấy khoảng cách tăng lên $\zeta = -4{,}79$. Hãy báo cáo mâu thuẫn, và tìm hiệu ứng còn thiếu.
 :::
 
 ::: misconception mis:sys-correction-free (Một hiệu chính loại bỏ sai số và không thêm độ bất định nào)

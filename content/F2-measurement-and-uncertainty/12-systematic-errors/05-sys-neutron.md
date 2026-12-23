@@ -29,7 +29,7 @@ The two beam results are YUE 13, $887.7 \pm 1.2 \pm 1.9$ s [@yue2013], and BYRNE
 
 Their weighted mean is 887.966 s with $u = 2.038$ s, and $\chi^2 = 0.079$ for one degree of freedom, so the two beams agree. The bottles minus the beams give
 $$ d = 878.394 - 887.966 = -9.572\ \mathrm{s}, \qquad u(d) = \sqrt{0.260^2 + 2.038^2} = 2.055\ \mathrm{s} . $$
-The two means share no input, so $\zeta = d/u(d) = -4.66$ (@sec:cmb-two-results). Suppose we scale the bottle uncertainty by its Birge ratio first, to $0.479$ s. Then $u(d) = 2.094$ s and $\zeta = -4.57$. Both methods cannot be right within their budgets. At least one of them has an effect that its budget lacks.
+The two means share no input, so $\zeta = d/u(d) = -4.66$ (@sec:cmb-two-results). Suppose we scale the bottle uncertainty by its Birge ratio first, to $0.479$ s. Then $u(d) = 2.094$ s and $\zeta = -4.57$. The two methods cannot both be right within their budgets. At least one of them has an effect that its budget lacks.
 :::
 
 ## Where is the error?
