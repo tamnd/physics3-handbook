@@ -1,0 +1,27 @@
+code: R1
+title: Special Relativity
+description: >-
+  Muons made by cosmic rays high in the air live about two microseconds, yet they reach the ground in great numbers. The clocks of the navigation satellites would put your phone kilometres off its place in a day if nobody corrected them. Both facts come from one discovery about light and time. This volume starts where Newton's mechanics and Maxwell's light could not both be right, and follows Einstein's two postulates to their end. You find that moving clocks run slow and moving rods are short, and you test it with a muon counter on two floors. You draw events in spacetime, settle the twin paradox with numbers, and learn the few quantities on which all observers agree. Then you derive E = mc², weigh the energy of nuclear reactions from atomic masses, and find the J/ψ and the Z in open collider data. The Doppler shift of light, the magnetic force seen as an electric force from a moving frame, and the clocks on a tower close the volume and lead to general relativity. Each chapter has a lab, with a microcontroller and a cable, a muon detector, a phone, a coil and a magnet, or real data from the experiments.
+slug: special-relativity
+level: undergraduate
+year: 2
+budget: 350
+# The budget of the plan, docs/plan/volumes/R1.md: chapters of 316 pages and an apparatus of 34 pages, against the 300 pages of the roadmap; the sizes measured in T1 and S15 give the reason. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build.
+prerequisites: [E1]
+math3: [A1, N1]
+units: SI
+status: draft
+# lean_lib: R1 has no Lean library yet; the Lean targets of each chapter are in the plan.
+chapters:
+  - 01-the-problem
+  - 02-the-two-postulates
+  - 03-time-dilation-and-length-contraction
+  - 04-the-lorentz-transformation
+  - 05-spacetime-diagrams
+  - 06-the-twin-paradox
+  - 07-four-vectors
+  - 08-energy-and-momentum
+  - 09-collisions-and-decays
+  - 10-light-and-doppler
+  - 11-electromagnetism-and-relativity
+  - 12-towards-gravity
