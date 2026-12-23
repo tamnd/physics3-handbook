@@ -1,7 +1,7 @@
 ---
 title: Một ngọn núi có thể cao đến đâu?
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/02-phe-mountains.md
-source_hash: "e18c2e82"
+source_hash: "90b8d5aa"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Với cùng một loại đá, $h_\mathrm{max}$ tỉ lệ với $1/g$. Một hà
 Một cột đá có độ cao $h$ trên mặt đất của một thiên thể có gia tốc trọng trường $g$. Trọng lượng của cột, $\rho g h$ trên mỗi đơn vị diện tích đáy, ép lên lớp đá dưới nó. Ở nơi áp suất này lớn hơn giới hạn chảy $\sigma_\mathrm{y}$, đá ở chân cột chảy sang hai bên.
 :::
 
-Đá granit có khối lượng riêng $\qty{2700}{kg/m^3}$. Dưới máy ép trong phòng thí nghiệm, nó vỡ ở 1 đến $\qty{3e8}{Pa}$. Đá nằm sâu trong núi bị giữ chặt từ hai bên, và điều đó làm nó bền hơn. Hãy lấy $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ làm giá trị tròn cho đá bền.
+Đá granit có khối lượng riêng $\qty{2700}{kg/m^3}$. Dưới máy ép trong phòng thí nghiệm, nó vỡ ở $\qty{1e8}{Pa}$ đến $\qty{3e8}{Pa}$. Đá nằm sâu trong núi bị giữ chặt từ hai bên, và điều đó làm nó bền hơn. Hãy lấy $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ làm giá trị tròn cho đá bền.
 
 ::: example ex:phe-earth-peak (Ngọn núi cao nhất trên Trái Đất và trên Sao Hỏa)
 Hãy tìm $h_\mathrm{max}$ trên Trái Đất và trên Sao Hỏa cho đá có $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ và $\rho = \qty{2700}{kg/m^3}$.

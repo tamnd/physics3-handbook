@@ -67,7 +67,7 @@ Find the mass of a drop of water that falls from a tip of radius 1 mm, and its r
 
 *The size.* The volume is $m/\rho = \qty{4.7e-8}{m^3}$, and a ball of this volume has the radius $(3V/(4\pi))^{1/3} = \qty{2.2}{mm}$.
 
-*Check.* The radius of the drop is near $\ell_\mathrm{c}$. That is no chance: @eq:phe-tate gives $V = 2\pi r \ell_\mathrm{c}^{2}$, so a drop from a narrow tip is a little smaller than $\ell_\mathrm{c}$ and grows as $r^{1/3}$. Soapy water, with $\gamma = \qty{0.03}{N/m}$, gives drops of 0.41 times this mass.
+*Check.* The radius of the drop is near $\ell_\mathrm{c}$. This is not by chance: @eq:phe-tate gives $V = 2\pi r \ell_\mathrm{c}^{2}$, so a drop from a narrow tip is a little smaller than $\ell_\mathrm{c}$ and grows as $r^{1/3}$. Soapy water, with $\gamma = \qty{0.03}{N/m}$, gives drops of 0.41 times this mass.
 :::
 
 Real drops are lighter than @eq:phe-tate says, often by a third or more. When the neck breaks, a part of the hanging drop stays on the tip. The law gives the right order of magnitude and the right ratios. Two liquids from the same tip give drops in the ratio of their surface tensions, as long as their densities are near. The lab at the end of this chapter tests this.

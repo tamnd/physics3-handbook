@@ -1,7 +1,7 @@
 ---
 title: Giọt và độ dài mao dẫn
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/01-phe-capillary.md
-source_hash: "de159842"
+source_hash: "95babb54"
 translator: agent:f1
 reviewed_by: ""
 ---
