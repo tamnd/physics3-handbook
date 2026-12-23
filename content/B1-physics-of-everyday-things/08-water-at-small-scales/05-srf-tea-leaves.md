@@ -20,7 +20,7 @@ The bottom of the cup does not turn. The water that touches it stands still, and
 $$ \delta = \sqrt{\frac{\nu}{\Omega}} , $$ {#eq:srf-layer}
 where $\nu = \eta/\rho$ is the *kinematic viscosity*, $\qty{1.00e-6}{m^2/s}$ for water at $\qty{20}{°C}$. In the stirred cup $\delta$ is $\qty{0.40}{mm}$, about the thickness of a tea leaf.
 
-Now compare the water in this layer with the water above it. Both feel the same push of $\qty{31.5}{Pa}$ towards the centre, since the pressure step is the same at every depth. The fast water above needs all of that push to bend its path into a circle. The slow water near the bottom needs much less. So the push wins, and the slow water flows inwards along the bottom, towards the centre.
+Now compare the water in this layer with the water above it. Both feel the same step of $\qty{31.5}{Pa}$ from the wall to the centre, since the step is the same at every depth. The fast water above needs all of that push to bend its path into a circle. The slow water near the bottom needs much less. So the push wins, and the slow water flows inwards along the bottom, towards the centre.
 
 At the centre this water has nowhere to go but up. It rises in the middle, flows outwards near the surface and sinks again along the wall (@fig:srf-tea-cup). The loop turns in the plane through the axis, while the main flow turns round the axis.
 

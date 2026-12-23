@@ -13,7 +13,7 @@ Drops, straws, honey and tea are part of every day, so everyone has ideas about 
 :::
 
 ::: misconception mis:srf-wide-tube (Water climbs higher in a wide tube)
-"A wider tube has more wall to pull with, so the water climbs higher." The pull grows with the edge, as $2\pi r$, but the weight of the column grows with its area, as $\pi r^2$. So the height goes as $1/r$ (@sec:srf-capillary-rise). Water climbs $\qty{2.97}{cm}$ in a tube of radius $\qty{0.50}{mm}$ and hardly at all in a tube as wide as a finger. The plates of @sec:srf-plates-lab show the same: the narrower the gap, the higher the water.
+"A wider tube has more wall to pull with, so the water climbs higher." The pull grows with the edge, as $2\pi r$, but the weight grows with the area, as $\pi r^2$. So the height goes as $1/r$ (@sec:srf-capillary-rise). Water climbs $\qty{2.97}{cm}$ in a tube of radius $\qty{0.50}{mm}$ and hardly at all in a tube as wide as a finger. The plates of @sec:srf-plates-lab show the same: the narrower the gap, the higher the water.
 :::
 
 ::: misconception mis:srf-trees (Trees lift water by capillary rise)
@@ -25,5 +25,5 @@ Drops, straws, honey and tea are part of every day, so everyone has ideas about 
 :::
 
 ::: misconception mis:srf-centrifugal (Tea leaves should fly out to the wall)
-"In a spinning cup everything is thrown outwards, so the leaves should end up at the wall." Each bit of the spinning water is pushed inwards by a pressure step, $\qty{31.5}{Pa}$ in a cup stirred once each second (@sec:srf-tea-leaves). Near the bottom, viscosity slows the water, and the same step pushes it inwards along the bottom. The leaves ride on this secondary flow to the centre and stay there.
+"In a spinning cup everything is thrown outwards, so the leaves should end up at the wall." A pressure step pushes each bit of the spinning water inwards. In a cup stirred once each second it is $\qty{31.5}{Pa}$ (@sec:srf-tea-leaves). Near the bottom, viscosity slows the water, and the same step pushes it inwards along the bottom. The leaves ride on this secondary flow to the centre and stay there.
 :::

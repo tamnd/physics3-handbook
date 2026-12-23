@@ -112,5 +112,5 @@ title: Summary
 | $H$ | the depth of the water in a cup | @sec:srf-tea-leaves |
 | $\tau$ | the spin-down time | @sec:srf-tea-leaves |
 | $w$ | the width of a river | @sec:srf-tea-leaves |
-| $k$ | the product $h x$ of the fitted hyperbola | @sec:srf-plates-lab |
-| $s$ | the product $h d$ of the fit for parallel plates | @sec:srf-plates-lab |
+| $k$ | the constant of the fitted hyperbola, the product of height and distance | @sec:srf-plates-lab |
+| $s$ | the constant of the fit of height against one over the gap | @sec:srf-plates-lab |
