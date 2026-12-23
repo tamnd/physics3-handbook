@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: định luật Hubble từ quang phổ SDSS"
 source: content/A1-astronomy/11-galaxies-and-hubble-law/06-hub-sdss-lab.md
-source_hash: "043c13d2"
+source_hash: "c645e875"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Nếu các sai số đúng, mỗi số hạng trung bình chừng 1. Với $n$ �
 
 *Phương pháp.* (1) Với thiên hà đầu tiên, tìm vạch H-alpha trong quang phổ gần $656{,}46\,(1 + z)$ nm. Lấy tâm vạch là bước sóng trung bình, có trọng số là thông lượng trên nền liên tục. (2) Tìm $z$ theo @eq:spc-redshift và so với `z_sdss`. (3) Đặt $v = c z$ cho mỗi thiên hà, từ `z_sdss`. (4) Vẽ $v$ theo $d$, kèm sai số của $d$. (5) Khớp đường thẳng qua gốc tọa độ theo @eq:hub-slope, rồi theo @eq:hub-weighted-slope với $\sigma_\mathrm{p} = \qty{300}{km/s}$. (6) Tìm các phần dư $v - H d$, $\chi^2$ theo @eq:hub-chi2 và $t_H = 1/H$ theo @eq:hub-hubble-time. Bảng tính làm được các bước 3 đến 6, và chương trình `hubblefit` của @sim:hub-hubblefit làm các bước đó bằng Go.
 
-*Kết quả.* Vạch H-alpha của 11 thiên hà cho $z$ lệch không quá $\qty{18}{km/s}$ so với $z$ của SDSS. Độ chênh căn quân phương là $\qty{7}{km/s}$, chừng phần mười điểm ảnh. Phép khớp thường cho $H = \qty{70.21}{km/(s Mpc)} \pm \qty{0.93}{km/(s Mpc)}$. Phép khớp có trọng số cho $H = \qty{69.68}{km/(s Mpc)} \pm \qty{1.24}{km/(s Mpc)}$, với $\chi^2 = 6{,}9$ cho 10 bậc tự do. Giá trị này nằm trong $10 \pm 4{,}5$, nên các sai số của @eq:hub-lab-variance giải thích được độ tản. Thời gian Hubble là $1/H = \qty{14.0}{Gyr}$.
+*Kết quả.* Vạch H-alpha của 11 thiên hà cho $z$ lệch không quá $\qty{18}{km/s}$ so với $z$ của SDSS. Độ chênh căn quân phương là $\qty{7}{km/s}$, chừng phần mười điểm ảnh. Phép khớp thường cho $H = \qty{70.21}{km/(s Mpc)} \pm \qty{0.93}{km/(s Mpc)}$. Phép khớp có trọng số cho $H = \qty{69.68}{km/(s Mpc)} \pm \qty{1.24}{km/(s Mpc)}$, với $\chi^2 = 6{,}9$ cho 10 bậc tự do. Giá trị này nằm trong $10 \pm 4{,}5$, nên các sai số của @eq:hub-lab-variance giải thích được độ tản. Thời gian Hubble là $1/H = \qty{1.40e10}{yr}$.
 
 @fig:hub-lab-fit trình bày các điểm và các phần dư. Phần dư căn quân phương là $\qty{487}{km/s}$, và các phần dư trải từ $\qty{-729}{km/s}$ đến $\qty{+1004}{km/s}$. Phần dư lớn nhất, $\qty{+1004}{km/s}$, thuộc về PGC 4401478 ở $\qty{225.2}{Mpc}$. Khoảng cách của thiên hà này có sai số lớn nhất trong mẫu, $\qty{13.5}{Mpc}$, tương ứng $\qty{941}{km/s}$, nên điểm nằm cách đường thẳng chừng bằng độ lệch chuẩn. NGC 4332, ở $\qty{44.9}{Mpc}$, chuyển động chậm hơn đường thẳng $\qty{364}{km/s}$. Đó là phần dư lớn nhất so với vận tốc của thiên hà, 12 phần trăm, đúng như phép cắt ở $\qty{40}{Mpc}$ dự kiến.
 

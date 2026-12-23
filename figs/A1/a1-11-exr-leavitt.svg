@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="305.82pt" height="191.02pt" viewBox="0 0 305.82 191.02">
 <!-- figure a1-11-exr-leavitt from figs/A1/a1-11-exr-leavitt.py, function read; fig:hub-exr-leavitt -->
-<metadata id="m3-figure">{"name": "a1-11-exr-leavitt", "source": "figs/A1/a1-11-exr-leavitt.py", "function": "read", "labels": ["fig:hub-exr-leavitt"], "sha256": "923d5e65283c8e3cf6f7c0cee79b6c57277620dd9cb8fde6844165f3a00ce6f9", "alt": "A graph of the mean photographic magnitude of 25 Cepheids, 17 at the bottom and 11 at the top, against the logarithm of the period from 0 to 2.2, on a fine grid. The dots follow a straight line that rises from magnitude 16.2 at log P = 0 to about 11.7 at log P = 2.2."}</metadata>
+<metadata id="m3-figure">{"name": "a1-11-exr-leavitt", "source": "figs/A1/a1-11-exr-leavitt.py", "function": "read", "labels": ["fig:hub-exr-leavitt"], "sha256": "9a72288687cbfd200494a9c90e97b6bf57947013fddf6bafba9fcac155302b5b", "alt": "A graph of the mean photographic magnitude of 25 Cepheids, 17 at the bottom and 11 at the top, against the logarithm of the period from 0 to 2.2, on a fine grid. The dots follow a straight line that rises from magnitude 16.2 at log P = 0 to about 11.7 at log P = 2.2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
