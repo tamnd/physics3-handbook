@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-optics/06-fresnel/exercises.md
-source_hash: "e2f5e70c"
+source_hash: "682d3219"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,4 +66,62 @@ Chồng $N$ tấm thủy tinh, $n = 1{,}5168$, đặt trong chùm sáng tới vu
 ::: figure fig:frs-exr-plates {fig=e3-06-exr-plates width=0.8}
 Chồng bốn tấm thủy tinh trong chùm sáng. Mỗi bề mặt trong tám bề mặt phản xạ một phần ánh sáng. Một phần ánh sáng phản xạ nảy ngược về phía cảm biến và cộng vào ánh sáng đi qua. Hình vẽ chùm sáng nghiêng đi để các chùm tách nhau.
 :::
+:::
+
+## Góc Brewster
+
+::: exercise exr:frs-brewster-pairs {level=1 kind=computation}
+(a) Tìm góc Brewster với ánh sáng đi từ nước, $n = 1{,}333$, vào thủy tinh, $n = 1{,}517$, và với ánh sáng đi từ thủy tinh vào nước. Chứng tỏ rằng tổng hai góc bằng $90^\circ$. (b) Tìm góc Brewster với ánh sáng từ không khí tới kim cương, $n = 2{,}417$. (c) Giải thích vì sao không có góc nào mà ở đó bề mặt không phản xạ ánh sáng s.
+:::
+
+::: exercise exr:frs-brewster-proof {level=2 kind=derivation}
+(a) Dùng định luật Snell để chứng tỏ rằng $\sin\theta_2 = \cos\theta_1$ khi $\tan\theta_1 = n_2/n_1$. Sau đó, từ @eq:frs-p và không dùng định luật tang, chứng tỏ rằng $r_\mathrm{p} = 0$ ở góc này. (b) Chứng tỏ rằng $t_\mathrm{p} = n_1/n_2$ ở góc Brewster. (c) Dùng @eq:frs-rt để chứng tỏ rằng $T_\mathrm{p} = 1$, đúng như phải thế.
+:::
+
+::: exercise exr:frs-sunglasses {level=2 kind=context}
+Mặt Trời ở độ cao $20^\circ$ trên đường chân trời, phía trên mặt hồ lặng, $n = 1{,}3334$. Ánh nắng gặp mặt nước ở $70^\circ$ so với pháp tuyến, và $\theta_2 = 44{,}808^\circ$. (a) Tìm $R_\mathrm{s}$, $R_\mathrm{p}$ và độ phân cực của ánh chói. (b) Kính râm phân cực lí tưởng cho qua trường thẳng đứng. Kính loại bỏ bao nhiêu phần ánh chói? (c) So sánh với ánh chói ở góc Brewster, và cho biết kính có tác dụng tốt nhất khi Mặt Trời ở độ cao nào.
+:::
+
+::: exercise exr:frs-brewster-window {level=2 kind=computation}
+Cửa sổ của laser heli-neon là bản thủy tinh N-BK7 dày \qty{3.0}{mm}, với $n = 1{,}51509$ ở \qty{632.8}{nm} (@fig:frs-exr-brewster-window). (a) Tìm góc Brewster và góc của chùm tia bên trong bản. (b) Tìm $R_\mathrm{s}$ ở mỗi bề mặt. Ống có hai cửa sổ, và trong một vòng đi về, ánh sáng qua mỗi cửa sổ hai lần. Sau một vòng đi về, còn lại bao nhiêu phần ánh sáng s? (c) Dùng @eq:rfr-plate để tìm độ dời ngang của chùm tia do bản gây ra.
+
+::: figure fig:frs-exr-brewster-window {fig=e3-06-exr-brewster-window width=0.8}
+Bản dày $t$ đặt trong chùm laser ở góc Brewster. Chùm tia khúc xạ ở góc $\theta_2$ bên trong, đi ra song song với hướng ban đầu, và bị dời ngang một đoạn $s$. Ánh sáng p đi qua hai bề mặt mà không mất gì, còn một phần ánh sáng s phản xạ ở mỗi bề mặt.
+:::
+:::
+
+::: exercise exr:frs-pile-derive {level=3 kind=derivation}
+(a) Hai lớp không hấp thụ cho qua $T_1$ và $T_2$, và phản xạ $R_1 = 1 - T_1$ và $R_2 = 1 - T_2$. Cộng công suất của mọi lần nảy giữa hai lớp, và chứng tỏ rằng cả hai lớp cho qua $T_1T_2/(1 - R_1R_2)$. (b) Chứng tỏ rằng $m$ bề mặt, mỗi bề mặt có độ phản xạ $R$, cho qua $(1 - R)/(1 + (m - 1)R)$. Dùng phép quy nạp theo $m$. Với $m = 2N$, đây là @eq:frs-pile. (c) Cần bao nhiêu bản kính ở góc Brewster của thủy tinh, với $R_\mathrm{s} = 0{,}1553$, để ánh sáng đi qua có độ phân cực 0,9?
+:::
+
+## Bên trong phản xạ toàn phần
+
+::: exercise exr:frs-tir-water {level=1 kind=computation}
+Ánh sáng trong nước, $n = 1{,}3334$, gặp mặt phân cách với không khí ở $60^\circ$. (a) Kiểm tra rằng ánh sáng bị phản xạ toàn phần. (b) Tìm $\delta_\mathrm{s}$, $\delta_\mathrm{p}$ và hiệu $\Delta$ của chúng từ @eq:frs-tir-phase. (c) Kiểm tra $\Delta$ bằng @eq:frs-tir-delta.
+:::
+
+::: exercise exr:frs-rhomb-silica {level=2 kind=computation}
+Khối thoi bằng silica nung chảy, $n = 1{,}4570$, được dùng để biến ánh sáng phân cực thẳng thành ánh sáng phân cực tròn. (a) Tìm hiệu $\Delta$ lớn nhất mà một lần phản xạ toàn phần có thể tạo ra, và góc ứng với hiệu đó. (b) Giải thích vì sao hai lần phản xạ không thể cho $90^\circ$. (c) Tìm các góc mà ở đó ba lần phản xạ, mỗi lần có $\Delta = 30^\circ$, cho $90^\circ$. Bạn sẽ chọn góc nào trong hai góc cho lăng kính ngắn?
+:::
+
+::: exercise exr:frs-tirf {level=2 kind=context}
+Kính hiển vi huỳnh quang phản xạ toàn phần chiếu sáng tế bào từ bên dưới qua lá kính, $n = 1{,}518$ (@fig:frs-exr-tirf). Tế bào nằm trong nước, $n = 1{,}333$, và ánh sáng có bước sóng \qty{488}{nm}. (a) Tìm góc giới hạn phản xạ toàn phần từ thủy tinh vào nước. (b) Ở $65^\circ$, tìm độ dài mà sau đó độ rọi năng lượng trong nước giảm $e$ lần. (c) Ở \qty{100}{nm} và \qty{1}{\micro m} trong nước, còn lại bao nhiêu phần độ rọi năng lượng tại mặt kính? Giải thích vì sao kính hiển vi thấy đáy tế bào chứ không thấy bên trong tế bào.
+
+::: figure fig:frs-exr-tirf {fig=e3-06-exr-tirf width=0.8}
+Tế bào trên lá kính, nhìn từ bên cạnh và không theo tỉ lệ. Ánh sáng gặp mặt phân cách từ thủy tinh vào nước ở góc quá góc giới hạn và phản xạ toàn phần. Trường phù du chỉ chiếu sáng một lớp nước mỏng, nơi có đáy tế bào.
+:::
+:::
+
+::: exercise exr:frs-fingerprint {level=2 kind=context}
+Máy đọc vân tay chiếu ánh sáng qua lăng kính thủy tinh, $n = 1{,}52$, tới mặt đặt ngón tay, ở $45^\circ$ so với pháp tuyến (@fig:frs-exr-fingerprint). Camera ghi ánh sáng phản xạ. (a) Tìm góc giới hạn phản xạ toàn phần của thủy tinh tiếp giáp không khí, và tiếp giáp da có $n = 1{,}40$. Những phần nào của mặt lăng kính phản xạ toàn phần? (b) Tìm độ dài suy giảm của trường trong không khí với ánh sáng \qty{550}{nm}. (c) Các rãnh giữa các đường vân sâu khoảng \qty{50}{\micro m}. Dùng @eq:frs-ftir để chứng tỏ rằng không có ánh sáng nào vượt qua các rãnh. Giải thích vì sao các đường vân hiện màu tối trong ảnh.
+
+::: figure fig:frs-exr-fingerprint {fig=e3-06-exr-fingerprint width=0.8}
+Ngón tay trên mặt lăng kính, nhìn từ bên cạnh và không theo tỉ lệ. Ánh sáng gặp mặt lăng kính ở $45^\circ$. Dưới rãnh da, ánh sáng phản xạ toàn phần về phía camera. Dưới đường vân, da chạm vào thủy tinh, và ánh sáng đi vào da.
+:::
+:::
+
+## Thực hành: góc Brewster từ màn hình
+
+::: exercise exr:frs-lab-height {level=2 kind=computation}
+Trong bài thực hành ở @sec:frs-brewster-lab, một bạn đứng ở $x = \qty{50.0}{cm}$ và thấy ảnh phản xạ tối nhất ở $h = \qty{33.0}{cm}$. (a) Tìm $n$ và $\theta_\mathrm{B}$. (b) Các độ cao bạn đọc được tản mát \qty{2.0}{cm} giữa các lần đọc. Bạn cần bao nhiêu số đọc để sai số của $n$ là 0,02? (c) Vì sao các số đọc nên lần lượt đi từ trên xuống và từ dưới lên?
 :::
