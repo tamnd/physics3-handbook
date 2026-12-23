@@ -251,6 +251,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the constant of the fitted hyperbola, the product of height and distance
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the number of steps of equal temperament from A4
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -1053,6 +1056,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the number of intervals in a record'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the mass of the bucket and its water in the lab
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -2018,6 +2024,9 @@ symbols:
       # T1 chapter 9, Fridges and heat pumps
       - scope: T1/09-fridges-and-heat-pumps
         meaning: the specific entropy, the entropy of one kilogram
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the slope of the pitch against the square root of the tension
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -4210,6 +4219,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'a trial exponent of the growth, or the exponent of an inward shock'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the pluck point, as a fraction of the length of a string
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -6841,6 +6853,10 @@ symbols:
     macro: 'b_n'
     meaning: 'the Fourier coefficient of $\sin n\omega t$'
     volume: F3
+    local:
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: 'the amplitude of mode $n$ of a plucked string'
   - latex: 'A_n'
     macro: 'A_n'
     meaning: 'the harmonic amplitude, $\sqrt{a_n^2 + b_n^2}$'
@@ -8191,6 +8207,10 @@ symbols:
     macro: 'C_L'
     meaning: 'the heat capacity of a band at a fixed length'
     volume: T1
+  - latex: 'f_2'
+    macro: 'f_2'
+    meaning: 'the frequency of a second tone, which beats with a tone at $f_1$'
+    volume: B1
   # T1 Thermal Physics, chapter 12
   - latex: 'p_\mathrm{c}'
     macro: 'p_\mathrm{c}'
