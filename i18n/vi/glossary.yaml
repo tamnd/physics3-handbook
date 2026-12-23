@@ -5134,3 +5134,18 @@ entries:
     home: F4
     source: university textbooks
     note: a smooth function that is zero outside a bounded interval
+  - en: transfer function
+    vi: hàm truyền
+    home: F4
+    source: university textbooks
+    note: the ratio Y(s)/X(s) of the Laplace transforms of the output and the input of a linear system at rest
+  - en: pole of a response
+    vi: cực của đáp ứng
+    home: F4
+    source: translation of the English term
+    note: a root of the denominator of a transfer function; each pole gives a mode e^{pt} of the response
+  - en: step response
+    vi: đáp ứng bậc thang
+    home: F4
+    source: university textbooks
+    note: the answer of a linear system at rest to an input that switches on at t = 0 and stays on

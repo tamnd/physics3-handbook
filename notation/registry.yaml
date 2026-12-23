@@ -922,6 +922,9 @@ symbols:
       # F3 chapter 6, Divergence and curl
       - scope: F3/06-divergence-curl
         meaning: the rate of turning of a paddle wheel
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the imaginary part of $s$ or of a pole, an angular frequency'
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the angular speed of the turning mirror; the angular frequency of light'
@@ -1198,6 +1201,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the width of a Gaussian pulse'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the real part of $s$ or of a pole'
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the Stefan-Boltzmann constant
@@ -1410,6 +1416,9 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the decay time of the amplitude of a mode'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the time constant $RC$ of an RC circuit'
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the time constant of the cooling of a body
@@ -1541,6 +1550,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the distance between the centres of two slits'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the complex variable of the Laplace transform'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the side of a cube'
@@ -3646,6 +3658,9 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the resistance of a sensor
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the resistance'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the radius of a turn
@@ -3716,6 +3731,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the fine-structure constant'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the decay rate $R/2L$ of an RLC circuit'
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the angle by which a mirror turns; the angle of a ray from the horizontal'
@@ -5571,6 +5589,10 @@ symbols:
     macro: 'V(\lambda)'
     meaning: 'the luminous efficiency function of the eye'
     volume: E3
+    local:
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the transform of a voltage $v(t)$'
   - latex: 'K_\mathrm{cd}'
     macro: 'K_\mathrm{cd}'
     meaning: 'the luminous efficacy of light of 540 THz, 683 lm/W, fixed by the SI'
@@ -5858,6 +5880,32 @@ symbols:
   - latex: '\langle T, \varphi\rangle'
     macro: '\langle T, \varphi\rangle'
     meaning: 'the number that the distribution $T$ gives the test function $\varphi$'
+    volume: F4
+  # F4 chapter 5, The Laplace transform
+  - latex: 'F(s)'
+    macro: 'F(s)'
+    meaning: 'the Laplace transform of $f(t)$'
+    volume: F4
+  - latex: '\mathcal{L}'
+    macro: '\mathcal{L}'
+    meaning: 'the Laplace transform'
+    volume: F4
+  - latex: 'v_C'
+    macro: 'v_C'
+    meaning: 'the voltage on the capacitor'
+    volume: F4
+  - latex: 'H(s)'
+    macro: 'H(s)'
+    meaning: 'the transfer function'
+    concept: transfer-function
+    volume: F4
+  - latex: 'X(s)'
+    macro: 'X(s)'
+    meaning: 'the transform of the input $x(t)$'
+    volume: F4
+  - latex: 'Y(s)'
+    macro: 'Y(s)'
+    meaning: 'the transform of the output $y(t)$'
     volume: F4
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
   - latex: '\sigma_\text{max}'

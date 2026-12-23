@@ -823,6 +823,16 @@ pressure of the blood: áp suất của máu
 volume flow rate, the cardiac output: lưu lượng thể tích, cung lượng tim
 respiratory quotient: thương số hô hấp
 energy set free by each litre of oxygen: năng lượng giải phóng bởi mỗi lít oxi
+complex rate, the variable of the Laplace transform: tốc độ phức, biến của phép biến đổi Laplace
+real part of a complex rate or of a pole: phần thực của tốc độ phức hay của cực
+decay rate of an exponential: tốc độ tắt của hàm mũ
+decay rate of an RLC circuit: tốc độ tắt của mạch RLC
+pole of a transform: cực của ảnh
+voltage across a capacitor: hiệu điện thế trên tụ
+voltage of a step: hiệu điện thế của bậc thang
+initial voltage: hiệu điện thế ban đầu
+angular frequency: tần số góc
+voltage: hiệu điện thế
 lean angle of a bicycle: góc nghiêng của xe đạp
 distance of the centre of mass from the contact line: khoảng cách từ khối tâm đến đường tiếp xúc
 time constant of the fall of a still bicycle: hằng số thời gian của sự đổ của xe đạp đứng yên
