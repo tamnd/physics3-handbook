@@ -76,7 +76,7 @@ import urllib.request
 TAP = "https://gea.esac.esa.int/tap-server/tap/async"
 HERE = os.path.dirname(os.path.abspath(__file__))
 EXTRACT = os.path.join(HERE, "extract")
-UA = {"User-Agent": "physics3-handbook data"}
+UA = {"User-Agent": "Mozilla/5.0 (data check)"}
 LIMIT = 40000000
 TOTAL = 574531
 

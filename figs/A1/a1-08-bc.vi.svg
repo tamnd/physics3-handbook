@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.51pt" height="200.13pt" viewBox="0 0 303.51 200.13">
 <!-- figure a1-08-bc from figs/A1/a1-08-bc.py, function bc; fig:hrd-bc -->
-<metadata id="m3-figure">{"name": "a1-08-bc", "source": "figs/A1/a1-08-bc.py", "function": "bc", "labels": ["fig:hrd-bc"], "sha256": "e8f4bb88a23b346e994f87b9d1f8c11e46c52f57da18e510ba801f96984ab7c3", "sidecar": "a9ff8663b1e3c524f9c0b54e414992e88374e322c0e7729111b3ec3ed89f7325", "alt": "A graph of the bolometric correction, from minus 6 at the bottom to 0.6 at the top, against temperature on a log scale from 50 000 kelvin at the left to 2400 kelvin at the right. A chain of blue dots for main-sequence stars forms an arch: from minus 4 at 45 000 kelvin it rises to a top near 0 between 7000 and 8000 kelvin and falls again to minus 5.6 at 2570 kelvin. The Sun sits near the top at minus 0.07. Five hollow circles for red supergiant models run from minus 0.9 at 4000 kelvin to minus 2.2 at 3500 kelvin, a little below the dwarfs, and Betelgeuse sits among them at minus 1.6. Rigel sits at minus 0.8 at 12 000 kelvin, close to the dwarfs."}</metadata>
+<metadata id="m3-figure">{"name": "a1-08-bc", "source": "figs/A1/a1-08-bc.py", "function": "bc", "labels": ["fig:hrd-bc"], "sha256": "c45fb0b6c4c8fb16f3600fe601f6d060ccbc6d7bfc506bd7c19c8b59a9d66dc6", "sidecar": "a9ff8663b1e3c524f9c0b54e414992e88374e322c0e7729111b3ec3ed89f7325", "alt": "A graph of the bolometric correction, from minus 6 at the bottom to 0.6 at the top, against temperature on a log scale from 50 000 kelvin at the left to 2400 kelvin at the right. A chain of blue dots for main-sequence stars forms an arch: from minus 4 at 45 000 kelvin it rises to a top near 0 between 7000 and 8000 kelvin and falls again to minus 5.6 at 2570 kelvin. The Sun sits near the top at minus 0.07. Five hollow circles for red supergiant models run from minus 0.9 at 4000 kelvin to minus 2.2 at 3500 kelvin, a little below the dwarfs, and Betelgeuse sits among them at minus 1.6. Rigel sits at minus 0.8 at 12 000 kelvin, close to the dwarfs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -334,44 +334,44 @@
 <use xlink:href="#glyph-2-9" x="122.229" y="62.602"/>
 <use xlink:href="#glyph-2-10" x="126.22" y="62.602"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 130.77 53.06 L 93.66 53.06 C 93.11 53.06 92.67 53.5 92.67 54.05 L 92.67 63.34 C 92.67 63.89 93.11 64.34 93.66 64.34 L 130.77 64.34 C 131.31 64.34 131.76 63.89 131.76 63.34 L 131.76 54.05 C 131.76 53.5 131.31 53.06 130.77 53.06 Z M 130.77 53.06 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 135.48 96.23 L 98.38 96.23 C 97.83 96.23 97.38 96.68 97.38 97.23 L 97.38 106.52 C 97.38 107.07 97.83 107.52 98.38 107.52 L 135.48 107.52 C 136.03 107.52 136.47 107.07 136.47 106.52 L 136.47 97.23 C 136.47 96.68 136.03 96.23 135.48 96.23 Z M 135.48 96.23 "/>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-15" x="94.158" y="60.777"/>
-<use xlink:href="#glyph-2-16" x="98.675" y="60.777"/>
-<use xlink:href="#glyph-2-17" x="102.755" y="60.777"/>
+<use xlink:href="#glyph-2-15" x="98.871" y="103.955"/>
+<use xlink:href="#glyph-2-16" x="103.389" y="103.955"/>
+<use xlink:href="#glyph-2-17" x="107.468" y="103.955"/>
 </g>
 <g fill="#1d4ed8">
-<use xlink:href="#glyph-2-18" x="109.584" y="60.777"/>
-<use xlink:href="#glyph-2-19" x="113.405" y="60.777"/>
-<use xlink:href="#glyph-2-20" x="118.208" y="60.777"/>
-<use xlink:href="#glyph-2-21" x="120.628" y="60.777"/>
-<use xlink:href="#glyph-2-19" x="125.467" y="60.777"/>
+<use xlink:href="#glyph-2-18" x="114.298" y="103.955"/>
+<use xlink:href="#glyph-2-19" x="118.119" y="103.955"/>
+<use xlink:href="#glyph-2-20" x="122.922" y="103.955"/>
+<use xlink:href="#glyph-2-21" x="125.341" y="103.955"/>
+<use xlink:href="#glyph-2-19" x="130.18" y="103.955"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 269.79 92.7 L 194.12 92.7 C 193.57 92.7 193.13 93.15 193.13 93.7 L 193.13 103.54 C 193.13 104.09 193.57 104.54 194.12 104.54 L 269.79 104.54 C 270.34 104.54 270.78 104.09 270.78 103.54 L 270.78 93.7 C 270.78 93.15 270.34 92.7 269.79 92.7 Z M 269.79 92.7 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 214.05 83.12 L 138.39 83.12 C 137.84 83.12 137.4 83.56 137.4 84.11 L 137.4 93.96 C 137.4 94.5 137.84 94.95 138.39 94.95 L 214.05 94.95 C 214.61 94.95 215.05 94.5 215.05 93.96 L 215.05 84.11 C 215.05 83.56 214.61 83.12 214.05 83.12 Z M 214.05 83.12 "/>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-13" x="194.619" y="100.922"/>
-<use xlink:href="#glyph-2-22" x="198.101" y="100.922"/>
-<use xlink:href="#glyph-2-23" x="202.181" y="100.922"/>
-</g>
-<g fill="#b45309">
-<use xlink:href="#glyph-2-13" x="208.912" y="100.922"/>
-<use xlink:href="#glyph-2-7" x="212.394" y="100.922"/>
-<use xlink:href="#glyph-2-24" x="214.813" y="100.922"/>
-<use xlink:href="#glyph-2-12" x="218.804" y="100.922"/>
+<use xlink:href="#glyph-2-13" x="138.889" y="91.336"/>
+<use xlink:href="#glyph-2-22" x="142.371" y="91.336"/>
+<use xlink:href="#glyph-2-23" x="146.45" y="91.336"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-25" x="225.776" y="100.922"/>
-<use xlink:href="#glyph-2-19" x="230.347" y="100.922"/>
-<use xlink:href="#glyph-2-26" x="235.15" y="100.922"/>
-<use xlink:href="#glyph-2-21" x="239.65" y="100.922"/>
-<use xlink:href="#glyph-2-11" x="244.489" y="100.922"/>
+<use xlink:href="#glyph-2-13" x="153.182" y="91.336"/>
+<use xlink:href="#glyph-2-7" x="156.664" y="91.336"/>
+<use xlink:href="#glyph-2-24" x="159.083" y="91.336"/>
+<use xlink:href="#glyph-2-12" x="163.074" y="91.336"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-10" x="251.184" y="100.922"/>
-<use xlink:href="#glyph-2-27" x="253.541" y="100.922"/>
+<use xlink:href="#glyph-2-25" x="170.046" y="91.336"/>
+<use xlink:href="#glyph-2-19" x="174.617" y="91.336"/>
+<use xlink:href="#glyph-2-26" x="179.42" y="91.336"/>
+<use xlink:href="#glyph-2-21" x="183.919" y="91.336"/>
+<use xlink:href="#glyph-2-11" x="188.758" y="91.336"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-28" x="260.273" y="100.922"/>
-<use xlink:href="#glyph-2-29" x="264.79" y="100.922"/>
+<use xlink:href="#glyph-2-10" x="195.454" y="91.336"/>
+<use xlink:href="#glyph-2-27" x="197.811" y="91.336"/>
+</g>
+<g fill="#b45309">
+<use xlink:href="#glyph-2-28" x="204.542" y="91.336"/>
+<use xlink:href="#glyph-2-29" x="209.059" y="91.336"/>
 </g>
 </svg>

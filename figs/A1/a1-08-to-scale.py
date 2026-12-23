@@ -24,11 +24,11 @@ R_BET = t.BETELGEUSE["r_joyce"] * t.R_SUN / t.AU   # au
 assert abs(R_B - 5634) < 5 and abs(R_B / R_E - 0.884) < 0.002
 assert abs(R_BET - 3.553) < 0.005 and p3.A["Mars"] < R_BET < p3.A["Jupiter"]
 
-ALT = ("Three panels of stars to scale. (a) The white dwarf Sirius B, a pale disc, beside the blue Earth: the two are "
-       "nearly the same size, Sirius B a little smaller; scale bar 5000 kilometres. (b) The Sun, an orange disc, beside "
-       "Sirius A, a pale disc 1.7 times wider; scale bar one solar radius, 695 700 kilometres. (c) Betelgeuse as a "
-       "large pale orange disc with the Sun as a dot at its centre: the circular orbits of the Earth and Mars lie inside the "
-       "disc, and the orbit of Jupiter lies outside it; scale bar 1 astronomical unit.")
+ALT = ("Three panels of stars to scale. (a) The white dwarf Sirius B, a pale disk, beside the blue Earth: the two are "
+       "nearly the same size, Sirius B a little smaller; scale bar 5000 kilometres. (b) The Sun, an orange disk, beside "
+       "Sirius A, a pale disk 1.7 times wider; scale bar one solar radius, 695 700 kilometres. (c) Betelgeuse as a "
+       "large pale orange disk with the Sun as a dot at its centre: the circular orbits of the Earth and Mars lie inside the "
+       "disk, and the orbit of Jupiter lies outside it; scale bar 1 astronomical unit.")
 
 
 def bar(c, x, y, length, words, h, math_label=False):
@@ -43,7 +43,7 @@ def dwarf(c):
     c.circle((8.5, 0.5), R_B / KM, color="ink", width=0.6, fill=tint("muted", 0.88))
     c.text((-8.5, 0.5 - R_E / KM), "Earth", pos="below", gap=2)
     c.text((8.5, 0.5 - R_B / KM), "Sirius B", pos="below", gap=2)
-    bar(c, -0.5, 8.2, 5.0, "5000 km", 0.25)
+    bar(c, -2.5, 9.3, 5.0, "5000 km", 0.25)
     c.view(-15, 15, -10, 10)
     c.caption = "a white dwarf and the Earth"
 
@@ -72,7 +72,8 @@ def betelgeuse(c):
         c.text(at, name, pos="left", gap=1.5)
     w = math.radians(-35)
     c.text((p3.A["Jupiter"] * math.cos(w), p3.A["Jupiter"] * math.sin(w)), "Jupiter", pos="below right", gap=1)
-    c.text((0, R_BET), "Betelgeuse", pos="above", gap=1.5, halo=True)
+    c.segment((0, R_BET), (0, 5.6), color="ink", width=0.4)
+    c.text((0, 5.6), "Betelgeuse", pos="above", gap=1.5, halo=True)
     bar(c, -9.6, -5.6, 1.0, "1 au", 0.12)
     c.view(-10.5, 10.5, -7.0, 7.0)
     c.caption = "Betelgeuse and the orbits"

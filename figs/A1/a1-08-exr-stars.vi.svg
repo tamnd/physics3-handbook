@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.14pt" height="250.98pt" viewBox="0 0 302.14 250.98">
 <!-- figure a1-08-exr-stars from figs/A1/a1-08-exr-stars.py, function exr_stars; fig:hrd-exr-stars -->
-<metadata id="m3-figure">{"name": "a1-08-exr-stars", "source": "figs/A1/a1-08-exr-stars.py", "function": "exr_stars", "labels": ["fig:hrd-exr-stars"], "sha256": "c80a733dccd37590f25acc7240c8b9ebb8aa972eb3a1ba7994cbbf88dea372ce", "sidecar": "edc09a7f507526e84e0d1083f3cdc87d2d0ac459ac4fb61c20e585d185467cdc", "alt": "A graph of luminosity in solar units, on a log scale from 0.0001 to a million, against temperature on a log scale from 50 000 kelvin at the left to 2200 kelvin at the right, with the main sequence as a line from upper left to lower right. Five dots carry letters. A sits low at 20 000 kelvin and 0.001 solar luminosity, far below the line. B sits at 4000 kelvin and 300 solar luminosities, above the line. C sits at the top right, 3500 kelvin and 200 000 solar luminosities. D sits on the line at 6000 kelvin and 1.2 solar luminosities, and E on the line at 3200 kelvin and 0.005 solar luminosity."}</metadata>
+<metadata id="m3-figure">{"name": "a1-08-exr-stars", "source": "figs/A1/a1-08-exr-stars.py", "function": "exr_stars", "labels": ["fig:hrd-exr-stars"], "sha256": "ebb8695a7bfa143e1c56daba6bd9dc4468ca68fb4908592dd382a2df13c95a94", "sidecar": "edc09a7f507526e84e0d1083f3cdc87d2d0ac459ac4fb61c20e585d185467cdc", "alt": "A graph of luminosity in solar units, on a log scale from 0.0001 to a million, against temperature on a log scale from 50 000 kelvin at the left to 2200 kelvin at the right, with the main sequence as a line from upper left to lower right. Five dots carry letters. A sits low at 20 000 kelvin and 0.001 solar luminosity, far below the line. B sits at 4000 kelvin and 300 solar luminosities, above the line. C sits at the top right, 3500 kelvin and 200 000 solar luminosities. D sits on the line at 6000 kelvin and 1.2 solar luminosities, and E on the line at 3200 kelvin and 0.005 solar luminosity."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -224,18 +224,18 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="42.232" y="12.221"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 99.68 106.98 L 62.52 106.98 C 61.97 106.98 61.52 107.43 61.52 107.98 L 61.52 117.29 C 61.52 117.83 61.97 118.28 62.52 118.28 L 99.68 118.28 C 100.23 118.28 100.67 117.83 100.67 117.29 L 100.67 107.98 C 100.67 107.43 100.23 106.98 99.68 106.98 Z M 99.68 106.98 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 124.1 103.93 L 86.94 103.93 C 86.39 103.93 85.95 104.38 85.95 104.92 L 85.95 114.23 C 85.95 114.78 86.39 115.23 86.94 115.23 L 124.1 115.23 C 124.65 115.23 125.09 114.78 125.09 114.23 L 125.09 104.92 C 125.09 104.38 124.65 103.93 124.1 103.93 Z M 124.1 103.93 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="63.014" y="114.714"/>
-<use xlink:href="#glyph-3-2" x="67.538" y="114.714"/>
-<use xlink:href="#glyph-3-3" x="71.624" y="114.714"/>
+<use xlink:href="#glyph-3-1" x="87.436" y="111.661"/>
+<use xlink:href="#glyph-3-2" x="91.96" y="111.661"/>
+<use xlink:href="#glyph-3-3" x="96.046" y="111.661"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="78.463" y="114.714"/>
-<use xlink:href="#glyph-3-5" x="82.29" y="114.714"/>
-<use xlink:href="#glyph-3-6" x="87.1" y="114.714"/>
-<use xlink:href="#glyph-3-7" x="89.523" y="114.714"/>
-<use xlink:href="#glyph-3-5" x="94.369" y="114.714"/>
+<use xlink:href="#glyph-3-4" x="102.886" y="111.661"/>
+<use xlink:href="#glyph-3-5" x="106.713" y="111.661"/>
+<use xlink:href="#glyph-3-6" x="111.523" y="111.661"/>
+<use xlink:href="#glyph-3-7" x="113.946" y="111.661"/>
+<use xlink:href="#glyph-3-5" x="118.792" y="111.661"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 102.14 196.63 L 94.94 196.63 C 94.39 196.63 93.95 197.08 93.95 197.62 L 93.95 204.52 C 93.95 205.07 94.39 205.51 94.94 205.51 L 102.14 205.51 C 102.7 205.51 103.14 205.07 103.14 204.52 L 103.14 197.62 C 103.14 197.08 102.7 196.63 102.14 196.63 Z M 102.14 196.63 "/>
 <g fill="#1f2328">

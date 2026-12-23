@@ -22,7 +22,8 @@ from phb.figlib import physics as ph
 import _a1_07 as s
 import _a1_08 as t
 
-XR, YR = (-0.6, 4.6), (-2.5, 16.5)          # BP-RP; M_G from bright (top) to faint
+XR, YG = (-0.6, 4.6), (-2.5, 16.5)          # BP-RP; M_G of the grid rows, bright to faint
+YR = (YG[1], YG[0])                          # the frame: faint at the bottom, bright at the top
 DX, DY = 0.05, 0.1
 BOX = (0.0, 0.0, 7.6, 4.6)
 EDGES = (1, 2, 4, 10, 30, 100)
@@ -37,7 +38,7 @@ assert 0.93 < (N - WD - GIANTS) / N < 0.95 and 0.05 < WD / N < 0.06 and GIANTS /
 SUN = t.dwarf("G2V")
 assert (SUN["bprp"], SUN["mg"]) == (0.823, 4.635)
 
-GRID = t.hess_grid(DX, DY, XR, YR)
+GRID = t.hess_grid(DX, DY, XR, YG)
 LEV = np.searchsorted(EDGES, GRID, side="right") - 1          # -1 for an empty cell
 assert GRID.sum() > 0.998 * N
 
@@ -55,7 +56,7 @@ ALT = ("A diagram of absolute magnitude in the Gaia G band, from minus 2.5 at th
 def opening(c):
     f = ph.Frame(c, XR, YR, box=BOX)
     for j, i, e, lev in s.runs(LEV):
-        y0 = YR[0] + j * DY
+        y0 = YG[0] + j * DY
         x0 = XR[0] + i * DX
         x1 = XR[0] + (e + 1) * DX
         c.polygon([f(x0, y0), f(x1 + 0.3 * DX, y0), f(x1 + 0.3 * DX, y0 + 1.3 * DY), f(x0, y0 + 1.3 * DY)],
@@ -63,11 +64,11 @@ def opening(c):
     f.axes(r"G_\mathrm{BP} - G_\mathrm{RP}", r"M_G", "", "", xticks=[0, 1, 2, 3, 4],
            yticks=[0, 4, 8, 12, 16], grid=False, over=(0.2, 0.15))
     c.circle(f(SUN["bprp"], SUN["mg"]), 0.09, color="accent", width=style.VECTOR)
-    c.segment(f(SUN["bprp"], SUN["mg"]) + (-0.09, 0.03), f(0.1, 3.2), color="accent", width=style.CTRL)
-    c.text(f(0.1, 3.2), "Sun", pos="above left", gap=1, color="accent", size="footnotesize")
+    c.segment(f(SUN["bprp"], SUN["mg"]) + (0.09, 0), f(1.2, SUN["mg"]), color="accent", width=style.CTRL)
+    c.text(f(1.2, SUN["mg"]), "Sun", pos="right", gap=1, color="accent", size="footnotesize")
     c.text(f(2.6, 7.6), "main sequence", pos="right", gap=2, size="footnotesize", halo=True)
     c.text(f(1.55, 0.4), "giants", pos="right", gap=2, size="footnotesize", halo=True)
-    c.text(f(0.75, 14.6), "white dwarfs", pos="below right", gap=2, size="footnotesize", halo=True)
+    c.text(f(-0.5, 15.0), "white dwarfs", pos="right", gap=0, size="footnotesize", halo=True)
     for k, n in enumerate(EDGES):
         p = f(3.25 + 0.2 * k, -1.2)
         c.polygon([p + (-0.06, -0.06), p + (0.06, -0.06), p + (0.06, 0.06), p + (-0.06, 0.06)], fill=SHADES[k],

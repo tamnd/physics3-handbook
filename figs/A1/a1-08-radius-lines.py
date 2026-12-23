@@ -78,7 +78,7 @@ def radius_lines(c):
     c.path([f(*p) for p in ms], color="series1", width=style.VECTOR)
     for p in ms:
         c.point(f(*p), color="series1", r=1.2)
-    c.text(f(math.log10(42000), 1.2), "main sequence", pos="right", gap=0, size="footnotesize", halo=True)
+    c.text(f(math.log10(12500), 1.75), "main sequence", pos="left", gap=3, size="footnotesize", halo=True)
     for name, temp, lum, pos in STARS:
         p = f(math.log10(temp), math.log10(lum))
         c.point(p, color="ink", r=1.9)

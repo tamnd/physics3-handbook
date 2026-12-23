@@ -50,7 +50,7 @@ def exr_stars(c):
            xticklabels=[r"40\,000", r"20\,000", r"10\,000", "5000", "3000"], yticks=[-4, -2, 0, 2, 4, 6],
            yticklabels=[r"10^{-4}", r"10^{-2}", "1", r"10^{2}", r"10^{4}", r"10^{6}"], over=(0.2, 0.15))
     c.path([f(*p) for p in MS], color="series1", width=style.VECTOR)
-    c.text(f(math.log10(30000), 1.6), "main sequence", pos="right", gap=0, size="footnotesize", halo=True)
+    c.text(f(math.log10(12500), 1.75), "main sequence", pos="left", gap=3, size="footnotesize", halo=True)
     for k, (temp, lum) in STARS.items():
         p = f(math.log10(temp), math.log10(lum))
         c.point(p, color="ink", r=1.9)

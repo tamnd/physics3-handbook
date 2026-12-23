@@ -54,7 +54,7 @@ def bc(c):
         p = f(math.log10(temp), b)
         c.point(p, color="ink", r=1.8)
         c.text(p, name, pos=pos, gap=3, size="footnotesize", halo=True)
-    c.text(f(math.log10(20000), -1.3), "main sequence", pos="above right", gap=2, size="footnotesize",
+    c.text(f(math.log10(19000), -2.7), "main sequence", pos="right", gap=2, size="footnotesize",
            color="series1", halo=True)
-    c.text(f(math.log10(3500), -2.18), "red supergiants", pos="below", gap=4, size="footnotesize", color="series2",
+    c.text(f(math.log10(4200), -2.2), "red supergiants", pos="left", gap=2, size="footnotesize", color="series2",
            halo=True)

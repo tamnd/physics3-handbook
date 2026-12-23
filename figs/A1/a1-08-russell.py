@@ -10,7 +10,7 @@ and 95 percent of the near stars (226 of 237) lie within 2 mag of the line of th
 Mamajek (2013), so the near stars make one band; the bright stars spread far above it, up to M_V = -7.2 (Alnilam).
 """
 
-from phb.figlib import figure
+from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
 import _a1_08 as t
@@ -52,7 +52,8 @@ ALT = ("A graph of absolute magnitude, from 20.5 at the bottom to minus 9.5 at t
        "O at the left to M at the right. Filled blue dots for the stars within 10 parsecs form one narrow band that "
        "falls from Vega near magnitude 0.6 at class A down to magnitude 19.6 at late M, crowded at M with "
        "magnitudes from 8 to 19.6. Hollow amber circles for the brightest stars of the sky sit partly on the "
-       "upper end of this band and partly far above it, at magnitudes 0 to minus 7, from class O to M.")
+       "upper end of this band and partly far above it, at magnitudes 0 to minus 7, from class O to M. "
+       "A solid dark line, the mean main sequence, runs along the middle of the band of dots.")
 
 
 @figure("a1-08-russell", size=(4.25, 3.5), aspect="auto", alt=ALT)
@@ -64,6 +65,8 @@ def russell(c):
         c.point(f(x, y), color="series1", r=1.5)
     for x, y in BRIGHT:
         c.point(f(x, y), color="series2", r=2.0, hollow=True)
+    c.path([f(x, y) for x, y in MS if XR[0] <= x <= XR[1] and YR[1] <= y <= YR[0]], color="ink",
+           width=style.VECTOR)
     c.text(f(30.0, 11.0), "main sequence", pos="right", gap=0, size="footnotesize", halo=True)
     c.text(f(50.0, -3.0), "giants", pos="right", gap=2, size="footnotesize", halo=True)
     for k, (words, col, hollow) in enumerate((("within 10 pc", "series1", False),

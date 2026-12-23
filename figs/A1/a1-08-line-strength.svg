@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="324.86pt" height="207.6pt" viewBox="0 0 324.86 207.6">
 <!-- figure a1-08-line-strength from figs/A1/a1-08-line-strength.py, function line_strength; fig:hrd-line-strength -->
-<metadata id="m3-figure">{"name": "a1-08-line-strength", "source": "figs/A1/a1-08-line-strength.py", "function": "line_strength", "labels": ["fig:hrd-line-strength"], "sha256": "507a804a68d6656f9532a97748e7d981d6ac736e00de3e73370ba544b300119b", "alt": "A graph of the strength of five kinds of absorption line, each scaled to a peak of 1, against temperature on a log scale from 50 000 kelvin at the left to 2500 kelvin at the right. The letters O, B, A, F, G, K and M run along the top from left to right over their ranges of temperature. Ionized helium peaks near 34 000 kelvin, in O. Neutral helium peaks near 16 000 kelvin, in B. Hydrogen peaks near 10 000 kelvin, at the border of A and B. Ionized calcium peaks near 6300 kelvin, in F, and is strong from 4500 to 8500 kelvin. Neutral calcium grows towards the coolest stars and is largest at the right edge, in M."}</metadata>
+<metadata id="m3-figure">{"name": "a1-08-line-strength", "source": "figs/A1/a1-08-line-strength.py", "function": "line_strength", "labels": ["fig:hrd-line-strength"], "sha256": "eca95c6fa37c4b6c82945c7697026f65cdbb8178f77503151c86cc984dddadc2", "alt": "A graph of the strength of five kinds of absorption line, each scaled to a peak of 1, against temperature on a log scale from 50 000 kelvin at the left to 2500 kelvin at the right. The letters O, B, A, F, G, K and M run along the top from left to right over their ranges of temperature. Ionized helium peaks near 34 000 kelvin, in O. Neutral helium peaks near 16 000 kelvin, in B. Hydrogen peaks near 10 000 kelvin, at the border of A and B. Ionized calcium peaks near 6300 kelvin, in F, and is strong from 4500 to 8500 kelvin. Neutral calcium grows towards the coolest stars and is largest at the right edge, in M."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -229,24 +229,24 @@
 <use xlink:href="#glyph-2-9" x="279.499" y="49.034"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-12" x="43.865" y="28.392"/>
+<use xlink:href="#glyph-2-12" x="36.855" y="28.392"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-13" x="115.133" y="22.228"/>
+<use xlink:href="#glyph-2-13" x="109.284" y="28.378"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-14" x="170.737" y="21.577"/>
+<use xlink:href="#glyph-2-14" x="170.737" y="28.427"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-15" x="194.509" y="21.577"/>
+<use xlink:href="#glyph-2-15" x="194.509" y="28.387"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-16" x="209.995" y="21.505"/>
+<use xlink:href="#glyph-2-16" x="209.995" y="28.392"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-0" x="237.894" y="22.228"/>
+<use xlink:href="#glyph-2-0" x="231.797" y="28.378"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-17" x="270.628" y="22.156"/>
+<use xlink:href="#glyph-2-17" x="263.627" y="28.342"/>
 </g>
 </svg>

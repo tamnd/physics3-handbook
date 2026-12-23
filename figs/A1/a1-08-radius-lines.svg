@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.14pt" height="250.98pt" viewBox="0 0 302.14 250.98">
 <!-- figure a1-08-radius-lines from figs/A1/a1-08-radius-lines.py, function radius_lines; fig:hrd-radius-lines -->
-<metadata id="m3-figure">{"name": "a1-08-radius-lines", "source": "figs/A1/a1-08-radius-lines.py", "function": "radius_lines", "labels": ["fig:hrd-radius-lines"], "sha256": "59ae542aad395f06fd80c31254df8ea8b6a612e152161fea4c39afb61f7816bd", "alt": "A graph of luminosity in solar units, on a log scale from 0.0001 at the bottom to a million at the top, against temperature on a log scale from 50 000 kelvin at the left to 2200 kelvin at the right. Seven grey parallel lines run from upper left to lower right, labelled 0.001, 0.01, 0.1, 1, 10, 100 and 1000 solar radii from the lower left to the upper right. A chain of blue dots, the main sequence, runs from hot bright stars at the upper left near 10 solar radii down to cool faint stars at the lower right near 0.1 solar radii. The Sun sits on it at 5772 kelvin on the line of 1 solar radius, and Sirius A a little above it at 9845 kelvin. Sirius B sits far below at 25 000 kelvin, between the 0.001 and 0.01 lines. Rigel sits high at 12 000 kelvin near 100 solar radii, and Betelgeuse at the top right, at 3650 kelvin, near 1000 solar radii."}</metadata>
+<metadata id="m3-figure">{"name": "a1-08-radius-lines", "source": "figs/A1/a1-08-radius-lines.py", "function": "radius_lines", "labels": ["fig:hrd-radius-lines"], "sha256": "1e1181b5f63f361bf38350ecb828eed7479ea9201fd9aa58f5c83f0c63805aef", "alt": "A graph of luminosity in solar units, on a log scale from 0.0001 at the bottom to a million at the top, against temperature on a log scale from 50 000 kelvin at the left to 2200 kelvin at the right. Seven grey parallel lines run from upper left to lower right, labelled 0.001, 0.01, 0.1, 1, 10, 100 and 1000 solar radii from the lower left to the upper right. A chain of blue dots, the main sequence, runs from hot bright stars at the upper left near 10 solar radii down to cool faint stars at the lower right near 0.1 solar radii. The Sun sits on it at 5772 kelvin on the line of 1 solar radius, and Sirius A a little above it at 9845 kelvin. Sirius B sits far below at 25 000 kelvin, between the 0.001 and 0.01 lines. Rigel sits high at 12 000 kelvin near 100 solar radii, and Betelgeuse at the top right, at 3650 kelvin, near 1000 solar radii."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -364,24 +364,24 @@
 <g fill="#4b5563">
 <use xlink:href="#glyph-1-4" x="288.193" y="60.39"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 91.9 115.43 L 36.79 115.43 C 36.25 115.43 35.8 115.87 35.8 116.42 L 35.8 125.29 C 35.8 125.84 36.25 126.29 36.79 126.29 L 91.9 126.29 C 92.45 126.29 92.89 125.84 92.89 125.29 L 92.89 116.42 C 92.89 115.87 92.45 115.43 91.9 115.43 Z M 91.9 115.43 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 124.1 104.15 L 69 104.15 C 68.45 104.15 68 104.59 68 105.14 L 68 114.01 C 68 114.56 68.45 115.01 69 115.01 L 124.1 115.01 C 124.65 115.01 125.09 114.56 125.09 114.01 L 125.09 105.14 C 125.09 104.59 124.65 104.15 124.1 104.15 Z M 124.1 104.15 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="37.291" y="122.703"/>
-<use xlink:href="#glyph-3-2" x="44.354" y="122.703"/>
-<use xlink:href="#glyph-3-3" x="48.44" y="122.703"/>
-<use xlink:href="#glyph-3-4" x="50.863" y="122.703"/>
+<use xlink:href="#glyph-3-1" x="69.491" y="111.424"/>
+<use xlink:href="#glyph-3-2" x="76.555" y="111.424"/>
+<use xlink:href="#glyph-3-3" x="80.641" y="111.424"/>
+<use xlink:href="#glyph-3-4" x="83.064" y="111.424"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-5" x="57.945" y="122.703"/>
-<use xlink:href="#glyph-3-6" x="61.432" y="122.703"/>
+<use xlink:href="#glyph-3-5" x="90.145" y="111.424"/>
+<use xlink:href="#glyph-3-6" x="93.632" y="111.424"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="65.491" y="122.703"/>
-<use xlink:href="#glyph-3-8" x="69.988" y="122.703"/>
-<use xlink:href="#glyph-3-6" x="74.736" y="122.703"/>
-<use xlink:href="#glyph-3-4" x="78.732" y="122.703"/>
-<use xlink:href="#glyph-3-9" x="83.578" y="122.703"/>
-<use xlink:href="#glyph-3-6" x="87.405" y="122.703"/>
+<use xlink:href="#glyph-3-7" x="97.691" y="111.424"/>
+<use xlink:href="#glyph-3-8" x="102.188" y="111.424"/>
+<use xlink:href="#glyph-3-6" x="106.936" y="111.424"/>
+<use xlink:href="#glyph-3-4" x="110.933" y="111.424"/>
+<use xlink:href="#glyph-3-9" x="115.779" y="111.424"/>
+<use xlink:href="#glyph-3-6" x="119.605" y="111.424"/>
 </g>
 <path fill="#ffffff" fill-opacity="0.85" d="M 184.05 147.82 L 169.13 147.82 C 168.58 147.82 168.14 148.27 168.14 148.82 L 168.14 155.81 C 168.14 156.36 168.58 156.8 169.13 156.8 L 184.05 156.8 C 184.6 156.8 185.05 156.36 185.05 155.81 L 185.05 148.82 C 185.05 148.27 184.6 147.82 184.05 147.82 Z M 184.05 147.82 "/>
 <g fill="#1f2328">

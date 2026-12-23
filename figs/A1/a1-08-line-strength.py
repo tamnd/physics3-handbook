@@ -67,4 +67,4 @@ def line_strength(c):
         a, b = math.log10(min(hi, 50000)), math.log10(max(lo, 2500))
         if lo > 2500:
             c.path([f(b, 1.12), f(b, 1.25)], color="muted", width=style.CONSTR)
-        c.label(f((a + b) / 2, 1.185), letter, size="small", math=False)
+        c.label(f((a + b) / 2, 1.185), letter, pos="center", gap=0, size="small", math=False)
