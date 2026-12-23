@@ -1,7 +1,7 @@
 """Fetch modern distances from Cosmicflows-4 for the Hubble law of A1 Chapter 11.
 
 Source, fetched on 2026-12-23: Cosmicflows-4 (Tully et al. 2023, ApJ 944, 94), table 2 in VizieR
-(J/ApJ/944/94/table2), from the mirror https://vizier.cfa.harvard.edu/viz-bin/asu-tsv. Two queries:
+(J/ApJ/944/94/table2), from the mirror https://vizier.cfa.harvard.edu/viz-bin/asu-tsv. Three queries:
 
 1. All the galaxies with a distance modulus from a type Ia supernova (DMsnIa > 0) and Vcmb <= 40000 km/s, on the
    whole sky. The extract cf4-snia.csv keeps those with d = 10^(DMsnIa/5 - 5) Mpc <= 400.
@@ -12,6 +12,9 @@ Source, fetched on 2026-12-23: Cosmicflows-4 (Tully et al. 2023, ApJ 944, 94), t
    takes the PGC number of the galaxy from HyperLEDA in VizieR (VII/237, within 2 arcmin of the position of its
    name), then the group of table "groups" (J/ApJ/944/94/groups) whose main galaxy (1PGC) it is, and the distance
    modulus of that group, DMzp.
+3. The distance moduli of every galaxy of table 2 from each of its eight methods. The extract cf4-methods.csv keeps,
+   for each method, the number of galaxies and the spread of their distances (least, 5th percentile, median,
+   95th percentile, largest), the range over which the method works.
 
 Run: python fetch.py  (standard library only; the cache is $XDG_CACHE_HOME/physics3/cf4-hubble)
 """
@@ -35,6 +38,7 @@ VIZIER = "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv"
 METHODS = ["snIa", "tf", "fp", "sbf", "snII", "trgb", "ceph", "mas"]
 OUT = "PGC,Vcmb,DM,e_DM," + ",".join(f"DM{m},e_DM{m}" for m in METHODS) + ",RAJ2000,DEJ2000"
 Q_SN = f"-source=J/ApJ/944/94/table2&-out={OUT}&-out.max=50000&Vcmb=..40000&DMsnIa=>0"
+Q_ALL = "-source=J/ApJ/944/94/table2&-out=PGC," + ",".join(f"DM{m}" for m in METHODS) + "&-out.max=60000"
 Q_ONE = "-source=J/ApJ/944/94/table2&-out={out}&-c={c}&-c.r{u}={r}&-sort=_r&-out.add=_r"
 Q_LEDA = "-source=VII/237/pgc&-out=PGC&-c={c}&-c.rm=2&-sort=_r&-out.add=_r"
 Q_GROUP = "-source=J/ApJ/944/94/groups&-out=1PGC,Ngal,DMzp,e_DMzp&1PGC={pgc}"
@@ -126,6 +130,21 @@ def main() -> None:
     sums += write("hubble1929-cf4.csv", "# The 24 objects of Hubble (1929) in Cosmicflows-4 (Tully et al. 2023): distance "
                   "modulus from all methods; sep in arcmin (deg for SMC and LMC); d in Mpc",
                   ["object", "pgc", "sep", "dm", "e_dm", "d_mpc", "e_d_mpc", "methods"], hub)
+    # The range of each method: the distances of all the galaxies of table 2 that have a modulus from it.
+    every = vizier(Q_ALL, "cf4-all.tsv")
+    if len(every) < 50000:
+        sys.exit(f"only {len(every)} galaxies in table 2")
+    meth = []
+    for m in METHODS:
+        d = sorted(10 ** (float(r[f"DM{m}"]) / 5 - 5) for r in every if r.get(f"DM{m}"))
+        q = lambda f: d[min(len(d) - 1, int(f * len(d)))]
+        meth.append([m, len(d), f"{d[0]:.2f}", f"{q(0.05):.2f}", f"{q(0.5):.2f}", f"{q(0.95):.2f}", f"{d[-1]:.2f}"])
+        print(f"{m}: {len(d)} galaxies, d from {d[0]:.2f} to {d[-1]:.2f} Mpc, 90 percent between {q(0.05):.2f} and "
+              f"{q(0.95):.2f}")
+    sums += write("cf4-methods.csv", f"# The distances of the {len(every)} galaxies of table 2 of Cosmicflows-4 (Tully "
+                  "et al. 2023) by method: number of galaxies with a modulus from the method, and the least, 5th "
+                  "percentile, median, 95th percentile and largest distance in Mpc",
+                  ["method", "n", "d_min", "d_p05", "d_med", "d_p95", "d_max"], meth)
     path = os.path.join(HERE, "SHA256SUMS")
     if os.path.exists(path):
         old = open(path).read()
