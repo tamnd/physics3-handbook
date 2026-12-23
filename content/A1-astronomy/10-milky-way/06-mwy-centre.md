@@ -18,9 +18,9 @@ Sgr A* sits still at the centre. Against the far quasars, it moves only as the S
 
 ## The stars around Sgr A*
 
-From 1992 a group from Garching, in Germany, took images of the centre in the infrared, first with the NTT and then with the VLT in Chile [@gillessen2017]. From 1995 a group from Los Angeles did the same with the Keck telescopes on Hawaii [@ghez2008]. At $\qty{8.3}{kpc}$ an arcsecond spans 8300 au, and within one arcsecond of Sgr A* both groups found a few dozen stars. They are now called the S-stars, and they move fast across the sky.
+From 1992 a group from Garching, in Germany, took infrared images of the centre. They used the NTT first and then the VLT, both in Chile [@gillessen2017]. From 1995 a group from Los Angeles did the same with the Keck telescopes on Hawaii [@ghez2008]. At $\qty{8.3}{kpc}$ an arcsecond spans 8300 au, and within one arcsecond of Sgr A* both groups found a few dozen stars. They are now called the S-stars, and they move fast across the sky.
 
-In 2002 one of them, S2, passed close to Sgr A* and swung around it. Rainer Schödel and the Garching group could fit a whole orbit, with a period of 15.2 years [@schoedel2002]. More than 25 years of data now give the orbit of @fig:mwy-s2-orbit. S2 moves on an ellipse with a period of 16.0 years and a semi-major axis of 0.125 arcseconds, and Sgr A* sits at one focus [@gillessen2017; @gravity2020].
+In 2002 one of them, S2, passed close to Sgr A* and swung around it. Rainer Schödel and the Garching group could fit a whole orbit, with a period of 15.2 years [@schoedel2002]. More than 25 years of data now give the orbit of @fig:mwy-s2-orbit. S2 moves on an ellipse with a period of 16.0 years and a semi-major axis of 0.125 arcseconds. Sgr A* sits at one focus [@gillessen2017; @gravity2020].
 
 ::: figure fig:mwy-s2-orbit {fig=a1-10-s2-orbit width=1}
 The orbit of the star S2 around Sgr A* on the sky, north up and east to the left [@gillessen2017]. The dots are the positions measured from 1992 to 2016, hollow with the NTT and filled with the VLT. The curve is the Kepler ellipse of the fitted orbit. The orbit is tilted to us, so Sgr A* is at a focus of the true orbit, not of the ellipse on the sky. The box on the right enlarges the pericentre, where the error bars show. The bar is $50\ \mathrm{mas}$, 415 au at $\qty{8.3}{kpc}$.
@@ -28,7 +28,7 @@ The orbit of the star S2 around Sgr A* on the sky, north up and east to the left
 
 ## Kepler's law in solar units
 
-The third law of M1 links the period $T$ and the semi-major axis $a$ of an orbit to the mass $m_1 + m_2$ of the two bodies (@eq:kepler-third-law). Chapter 3 divided it by the law for the Earth and found @eq:kep-third-years for the bodies that go around the Sun. Keep the mass in the law this time. With $P = T$ in years, $a$ in astronomical units and $M = m_1 + m_2$ in solar masses, the constants cancel again:
+The third law of M1 links the period $T$ and the semi-major axis $a$ of an orbit to the total mass $m_1 + m_2$ (@eq:kepler-third-law). Chapter 3 divided it by the law for the Earth and found @eq:kep-third-years for the bodies that go around the Sun. Keep the mass in the law this time. With $P = T$ in years, $a$ in astronomical units and $M = m_1 + m_2$ in solar masses, the constants cancel again:
 $$ M = \frac{a^3}{P^2} . $$ {#eq:mwy-kepler-solar}
 The mass of the star itself is far too small to count here.
 

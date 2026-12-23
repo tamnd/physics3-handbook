@@ -1,7 +1,7 @@
 ---
 title: Những hiểu lầm về Ngân Hà
 source: content/A1-astronomy/10-milky-way/08-mwy-misconceptions.md
-source_hash: 9e617ae2
+source_hash: b892d68c
 translator: agent:m1ch08
 reviewed_by: ""
 ---

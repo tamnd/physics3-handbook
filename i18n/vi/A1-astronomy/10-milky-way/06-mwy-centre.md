@@ -1,7 +1,7 @@
 ---
 title: Tâm thiên hà
 source: content/A1-astronomy/10-milky-way/06-mwy-centre.md
-source_hash: db8eb3ed
+source_hash: 7a53aa03
 translator: agent:m1ch08
 reviewed_by: ""
 ---

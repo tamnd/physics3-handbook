@@ -2,7 +2,7 @@
 title: Misconceptions about the Milky Way
 ---
 
-We live inside the galaxy, so we never see it whole, and much of what people say about it comes from the picture of the band on a dark night. Each box below names one wrong idea, says why it fails and points to the section that settles it.
+We live inside the galaxy, so we never see it whole. Much of what people say about it comes from the picture of the band on a dark night. Each box below names one wrong idea, says why it fails and points to the section that settles it.
 
 ::: misconception mis:mwy-cloud (The Milky Way is a cloud in the air)
 "The pale band is a thin cloud, high in the sky." A cloud in the air would move with the wind and hide the stars behind it. The band stays in the same place among the stars, night after night and year after year. It rises and sets with them, so it is far beyond the air. Galileo's telescope broke it up into stars in 1610 [@galilei1880]. Its light is the light of billions of stars too faint to see one by one, @sec:mwy-band-of-light.
