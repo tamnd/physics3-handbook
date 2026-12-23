@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Each of the six common wrong ideas below comes with the evidence against it.
+The square wave and the two phones have shown you enough to answer all six ideas below. Try to answer each one yourself before you read on.
 
 ::: misconception mis:fsr-every-harmonic (A square wave has every harmonic)
 A square wave that is $+A$ for half a period and $-A$ for the other half has only the odd harmonics. Its second half is its first half turned over, and by @sec:fsr-coefficients this half-wave symmetry makes every even coefficient zero. In @lab:fsr-square-wave the lines at 400, 800 and \qty{1200}{Hz} are 36 dB or more below the harmonic 3. They come from the speaker, not from the wave. A square wave that is high for a third of the period is different: it has the harmonics 2, 4 and 5 too (@exr:fsr-pulse).
@@ -17,7 +17,7 @@ The square wave and the sawtooth have jumps, and their series converge (@sec:fsr
 :::
 
 ::: misconception mis:fsr-pitch (The highest note in a sound is its pitch)
-The pitch of a steady note is set by its period, the time after which the whole wave repeats. That is the frequency of the fundamental, the lowest harmonic, even when the fundamental is weak or missing (@exr:fsr-missing-fundamental). In @lab:fsr-square-wave the line at \qty{200}{Hz} is the weakest of the four, and the wave that the microphone records does not look like a square wave (@fig:fsr-misc-pitch). It still repeats every \qty{5}{ms}, and you hear a tone of \qty{200}{Hz}.
+The pitch of a steady note is set by its period, the time after which the whole wave repeats. So the pitch is the frequency of the fundamental, even when the fundamental is weak or missing (@exr:fsr-missing-fundamental). In @lab:fsr-square-wave the line at \qty{200}{Hz} is the weakest of the four, and the wave that the microphone records does not look like a square wave (@fig:fsr-misc-pitch). It still repeats every \qty{5}{ms}, and you hear a tone of \qty{200}{Hz}.
 :::
 
 ::: figure fig:fsr-misc-pitch {fig=f3-14-misc-pitch width=1}
