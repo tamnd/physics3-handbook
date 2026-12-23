@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: ánh nắng và ngọn nến rắc muối"
 source: content/Q1-modern-physics/08-bohr-model/08-bhr-spectra-lab.md
-source_hash: "867f3739"
+source_hash: "3a7c77a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,7 +88,7 @@ Quang phổ mô phỏng, không phải số đo, như camera mô hình của b�
 
 Cả bốn hiệu đều nhỏ hơn độ bất định của chúng, @fig:bhr-lab-results. Vạch D sáng của ngọn lửa và vạch D tối của Mặt Trời chênh nhau $\qty{-0.15(39)}{nm}$, nên chúng nằm cùng một chỗ. Trong hiệu này, phần do đường khớp chỉ là $\qty{0.0006}{nm}$, vì hai điểm ảnh cách nhau một điểm và chịu chung sai số của phép chuẩn hoá. Nếu coi hai số đọc là độc lập, bạn sẽ được $\qty{0.44}{nm}$ thay vì $\qty{0.39}{nm}$.
 
-::: figure fig:bhr-lab-results {fig=q1-08-lab-results width=0.8}
+::: figure fig:bhr-lab-results {fig=q1-08-lab-results width=0.85}
 Các bước sóng của bản ghi mẫu mô phỏng, không phải một phép đo, trừ đi các vạch NIST trong không khí [@kramida2026] và tâm của cặp D. Các thanh là một độ lệch chuẩn.
 :::
 

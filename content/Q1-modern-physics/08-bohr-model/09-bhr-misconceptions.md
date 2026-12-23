@@ -13,11 +13,11 @@ By Bohr's first postulate a stationary state sends out nothing (@law:bhr-postula
 :::
 
 ::: misconception mis:bhr-photon-level (The energy of a photon is the energy of the level it comes from)
-A photon carries the difference of two levels, not the energy of one. H$\alpha$ starts on $n = 3$ at $\qty{-1.51}{eV}$ and ends on $n = 2$ at $\qty{-3.40}{eV}$, and its photon has $\qty{1.89}{eV}$ (@ex:bhr-halpha-energy). From the same level $n = 3$ the jump to $n = 1$ gives $\qty{12.09}{eV}$, Lyman-beta, in the ultraviolet. So one level takes part in three series: the Lyman and the Balmer lines start from $n = 3$, and the Paschen lines end on it. The energy of a level also depends on where the zero is put, and a photon cannot depend on that choice.
+A photon carries the difference of two levels, not the energy of one. H$\alpha$ starts on $n = 3$ at $\qty{-1.51}{eV}$ and ends on $n = 2$ at $\qty{-3.40}{eV}$, and its photon has $\qty{1.89}{eV}$ (@ex:bhr-halpha-energy, @sec:bhr-bohr-model). From the same level $n = 3$ the jump to $n = 1$ gives $\qty{12.09}{eV}$, Lyman-beta, in the ultraviolet. So one level takes part in three series: the Lyman and the Balmer lines start from $n = 3$, and the Paschen lines end on it. The energy of a level also depends on where the zero is put, and a photon cannot depend on that choice.
 :::
 
 ::: misconception mis:bhr-large-n-tight (A larger n means a more tightly bound electron)
-It is the other way round. The level $n$ lies at $-hcR/n^2$, so the energy that frees the electron falls as $1/n^2$ (@eq:bhr-energy). From $n = 1$ it is $\qty{13.6}{eV}$, from $n = 5$ only $\qty{0.544}{eV}$. The orbit also grows as $n^2$, from $a_0$ to $25a_0$ (@eq:bhr-radius). So in a flame or in the Sun the atoms in high levels are the first to lose their electrons. The minus sign is easy to forget: a lower level, with a more negative energy, binds the electron more tightly.
+It is the other way round. The level $n$ lies at $-hcR/n^2$, so the energy that frees the electron falls as $1/n^2$ (@eq:bhr-energy, @sec:bhr-bohr-model). From $n = 1$ it is $\qty{13.6}{eV}$, from $n = 5$ only $\qty{0.544}{eV}$. The orbit also grows as $n^2$, from $a_0$ to $25a_0$ (@eq:bhr-radius). So in a flame or in the Sun the atoms in high levels are the first to lose their electrons. The minus sign is easy to forget: a lower level, with a more negative energy, binds the electron more tightly.
 :::
 
 ::: misconception mis:bhr-all-atoms (The Bohr model is correct for all atoms)

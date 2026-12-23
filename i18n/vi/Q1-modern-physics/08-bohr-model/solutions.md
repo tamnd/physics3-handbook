@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/08-bohr-model/solutions.md
-source_hash: "b51294c0"
+source_hash: "8f357400"
 translator: agent
 reviewed_by: ""
 ---
@@ -309,5 +309,5 @@ Thừa số đầu bằng $\qty{27.211}{eV}$, và $r_\mathrm{p}/a_0 = 1{,}590 \t
 :::
 
 ::: solution exr:bhr-lab-d-pair
-(a) Với $x = 542\ \mathrm{px}$ thì $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x + 3b_3x^2 = 0{,}18513 - 0{,}02062 - 0{,}00988 = \qty{0.1546}{nm/px}$. (b) Hai vạch cách nhau $\qty{0.597}{nm}$, tức $0{,}597/0{,}1546 = 3{,}9$ px. (c) Độ nhoè là $6 \times 0{,}1546 = \qty{0.93}{nm}$, rộng hơn khoảng cách, nên hai đỉnh nhập làm một. Chúng hiện ra tách biệt khi độ nhoè hẹp hơn khoảng 3,9 px. Một khe hẹp hơn, một cách tử có nhiều vạch hơn trên mỗi milimét hoặc một hộp dài hơn sẽ làm được điều đó, nhưng ánh sáng sẽ yếu đi.
+(a) Với $x = 542\ \mathrm{px}$ thì $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x + 3b_3x^2 = 0{,}18513 - 0{,}02062 - 0{,}00988 = 0.1546\ \mathrm{nm/px}$. (b) Hai vạch cách nhau $\qty{0.597}{nm}$, tức $0{,}597/0{,}1546 = 3{,}9$ px. (c) Độ nhoè là $6 \times 0{,}1546 = \qty{0.93}{nm}$, rộng hơn khoảng cách, nên hai đỉnh nhập làm một. Chúng hiện ra tách biệt khi độ nhoè hẹp hơn khoảng 3,9 px. Một khe hẹp hơn, một cách tử có nhiều vạch hơn trên mỗi milimét hoặc một hộp dài hơn sẽ làm được điều đó, nhưng ánh sáng sẽ yếu đi.
 :::

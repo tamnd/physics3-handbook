@@ -865,8 +865,7 @@
     vi: điều kiện chuẩn hoá
   home: Q1/13-schrodinger-equation/02-sch-born
   prerequisites: [wave-function, born-rule]
-- id: time-indeptar: i18n/vi/concepts/Q.yaml: Cannot stat: No such file or directory
-endent-schrodinger-equation
+- id: time-independent-schrodinger-equation
   term:
     en: time-independent Schrödinger equation
     vi: phương trình Schrödinger dừng
@@ -905,4 +904,5 @@ endent-schrodinger-equation
     en: free-electron model of dyes
     vi: mô hình electron tự do của chất màu
   home: Q1/13-schrodinger-equation/06-sch-nature
-  prerequisites: [p
+  prerequisites: [particle-in-a-box]
+# Q2 Quantum Mechanics: its plan adds its concepts

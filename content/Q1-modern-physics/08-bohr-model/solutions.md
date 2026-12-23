@@ -305,5 +305,5 @@ The first factor is $\qty{27.211}{eV}$, and $r_\mathrm{p}/a_0 = 1.590 \times 10^
 :::
 
 ::: solution exr:bhr-lab-d-pair
-(a) With $x = 542\ \mathrm{px}$, $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x + 3b_3x^2 = 0.18513 - 0.02062 - 0.00988 = \qty{0.1546}{nm/px}$. (b) The pair is $\qty{0.597}{nm}$ apart, which is $0.597/0.1546 = 3.9$ px. (c) The blur is $6 \times 0.1546 = \qty{0.93}{nm}$, wider than the gap, so the two peaks merge into one. They show apart when the blur is narrower than about 3.9 px. A narrower slit, a grating with more lines per millimetre or a longer box would do it, at the cost of light.
+(a) With $x = 542\ \mathrm{px}$, $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x + 3b_3x^2 = 0.18513 - 0.02062 - 0.00988 = 0.1546\ \mathrm{nm/px}$. (b) The pair is $\qty{0.597}{nm}$ apart, which is $0.597/0.1546 = 3.9$ px. (c) The blur is $6 \times 0.1546 = \qty{0.93}{nm}$, wider than the gap, so the two peaks merge into one. They show apart when the blur is narrower than about 3.9 px. A narrower slit, a grating with more lines per millimetre or a longer box would do it, at the cost of light.
 :::

@@ -84,7 +84,7 @@ Simulated spectra, not measurements, as the model camera of the sample record se
 
 All four differences are smaller than their uncertainties, @fig:bhr-lab-results. The bright D line of the flame and the dark D line of the Sun differ by $\qty{-0.15(39)}{nm}$, so they lie at one place. In this difference the part from the fit is only $\qty{0.0006}{nm}$, because the two pixels are one apart and share the error of the calibration. If you treated the two readings as independent, you would get $\qty{0.44}{nm}$ instead of $\qty{0.39}{nm}$.
 
-::: figure fig:bhr-lab-results {fig=q1-08-lab-results width=0.8 alt="A plot with four rows, labelled H beta Sun, D Sun, H alpha Sun and D flame. Each row has a dot with a horizontal error bar for the measured minus the reference wavelength, on an axis from minus 1 to plus 1 nm. The dots lie at minus 0.05, plus 0.23, minus 0.20 and plus 0.13 nm, with bars of 0.47, 0.34, 0.28 and 0.27 nm on each side. A vertical dashed line marks zero, and every bar crosses it."}
+::: figure fig:bhr-lab-results {fig=q1-08-lab-results width=0.85 alt="A plot with four rows, labelled H beta Sun, D Sun, H alpha Sun and D flame. Each row has a dot with a horizontal error bar for the measured minus the reference wavelength, on an axis from minus 1 to plus 1 nm. The dots lie at minus 0.05, plus 0.23, minus 0.20 and plus 0.13 nm, with bars of 0.47, 0.34, 0.28 and 0.27 nm on each side. A vertical dashed line marks zero, and every bar crosses it."}
 The wavelengths of the simulated sample record, not a measurement, less the NIST lines in air [@kramida2026] and the centres of the D pair. The bars are one standard deviation.
 :::
 

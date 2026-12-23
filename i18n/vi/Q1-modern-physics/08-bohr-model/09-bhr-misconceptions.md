@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/Q1-modern-physics/08-bohr-model/09-bhr-misconceptions.md
-source_hash: "9ba9ad0f"
+source_hash: "7249303e"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,11 +17,11 @@ Theo tiên đề thứ nhất của Bohr, trạng thái dừng không phát ra g
 :::
 
 ::: misconception mis:bhr-photon-level (Năng lượng của photon là năng lượng của mức mà nó xuất phát)
-Photon mang hiệu năng lượng của hai mức, không phải năng lượng của một mức. H$\alpha$ bắt đầu ở $n = 3$, tại $\qty{-1.51}{eV}$, và kết thúc ở $n = 2$, tại $\qty{-3.40}{eV}$, nên photon của nó có $\qty{1.89}{eV}$ (@ex:bhr-halpha-energy). Cũng từ mức $n = 3$, bước nhảy xuống $n = 1$ cho $\qty{12.09}{eV}$, tức vạch Lyman-beta trong vùng tử ngoại. Vậy một mức tham gia vào ba dãy: các vạch Lyman và Balmer xuất phát từ $n = 3$, còn các vạch Paschen kết thúc ở đó. Năng lượng của một mức còn tuỳ thuộc vào chỗ đặt mốc không, mà photon thì không thể phụ thuộc vào cách chọn ấy.
+Photon mang hiệu năng lượng của hai mức, không phải năng lượng của một mức. H$\alpha$ bắt đầu ở $n = 3$, tại $\qty{-1.51}{eV}$, và kết thúc ở $n = 2$, tại $\qty{-3.40}{eV}$, nên photon của nó có $\qty{1.89}{eV}$ (@ex:bhr-halpha-energy, @sec:bhr-bohr-model). Cũng từ mức $n = 3$, bước nhảy xuống $n = 1$ cho $\qty{12.09}{eV}$, tức vạch Lyman-beta trong vùng tử ngoại. Vậy một mức tham gia vào ba dãy: các vạch Lyman và Balmer xuất phát từ $n = 3$, còn các vạch Paschen kết thúc ở đó. Năng lượng của một mức còn tuỳ thuộc vào chỗ đặt mốc không, mà photon thì không thể phụ thuộc vào cách chọn ấy.
 :::
 
 ::: misconception mis:bhr-large-n-tight (n càng lớn thì electron liên kết càng chặt)
-Thực ra là ngược lại. Mức $n$ nằm tại $-hcR/n^2$, nên năng lượng cần để giải phóng electron giảm theo $1/n^2$ (@eq:bhr-energy). Từ $n = 1$ năng lượng ấy là $\qty{13.6}{eV}$, còn từ $n = 5$ chỉ là $\qty{0.544}{eV}$. Quỹ đạo cũng lớn lên theo $n^2$, từ $a_0$ đến $25a_0$ (@eq:bhr-radius). Vì thế trong ngọn lửa hay trong Mặt Trời, các nguyên tử ở mức cao là những nguyên tử mất electron trước tiên. Dấu trừ rất dễ bị quên: mức thấp hơn, với năng lượng âm hơn, mới liên kết electron chặt hơn.
+Thực ra là ngược lại. Mức $n$ nằm tại $-hcR/n^2$, nên năng lượng cần để giải phóng electron giảm theo $1/n^2$ (@eq:bhr-energy, @sec:bhr-bohr-model). Từ $n = 1$ năng lượng ấy là $\qty{13.6}{eV}$, còn từ $n = 5$ chỉ là $\qty{0.544}{eV}$. Quỹ đạo cũng lớn lên theo $n^2$, từ $a_0$ đến $25a_0$ (@eq:bhr-radius). Vì thế trong ngọn lửa hay trong Mặt Trời, các nguyên tử ở mức cao là những nguyên tử mất electron trước tiên. Dấu trừ rất dễ bị quên: mức thấp hơn, với năng lượng âm hơn, mới liên kết electron chặt hơn.
 :::
 
 ::: misconception mis:bhr-all-atoms (Mô hình Bohr đúng cho mọi nguyên tử)
