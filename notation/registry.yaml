@@ -878,6 +878,9 @@ symbols:
     meaning: time
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'a time, or the life of the Sun'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the time of fall of a ball'
@@ -986,7 +989,7 @@ symbols:
     local:
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
-        meaning: 'the mass of an insect or of a drop'
+        meaning: 'the mass of an insect, a drop, a fuel or a car'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the whole number of the lower level of a line'
@@ -1200,6 +1203,9 @@ symbols:
     concept: speed-of-light
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the speed of sound, or the speed of light in $mc^{2}$'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'a correction, the value added to compensate for a systematic effect'
@@ -2199,6 +2205,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'a power'
       # A1 chapter 11, sections 01 to 03 (part A)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the period of a Cepheid'
@@ -3009,6 +3018,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'an energy, or the energy of a fuel'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the electric field of the waves
@@ -3469,6 +3481,9 @@ symbols:
     meaning: the wave speed
     volume: M2
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the speed of a car'
       # S14 Motion and Newton's Laws
       - scope: S14
         meaning: velocity at an instant

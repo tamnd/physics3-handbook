@@ -1,7 +1,7 @@
 # F1, chapter 11, fig:phe-drops. A drop of water on wax from the equation of Young and Laplace, with the contact
 # angle 105 degrees, as figs/F1/f1-11-drops.py. The reader sets the widest half width a of the drop. The figure draws
-# the drop to a scale that fits it, with a scale bar, and dashes the thickness 2 l_c sin(theta/2) = 4.33 mm of a wide
-# puddle when it fits. At the start value, 2 mm, the drop is the second drop of the still picture, 2.18 mm high.
+# the drop to a scale that fits it, with a scale bar. When it fits, a dashed line gives the thickness of a wide
+# puddle, 2 l_c sin(theta/2) = 4.33 mm. At the start value, 2 mm, the drop is the second drop of the still picture, 2.18 mm high.
 inputs:
   - key: a
     label:

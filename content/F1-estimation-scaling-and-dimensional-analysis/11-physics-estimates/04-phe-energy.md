@@ -6,7 +6,7 @@ A kilogram of butter, of petrol or of uranium holds energy, but the amounts diff
 
 ## Energy for each kilogram
 
-A chemical reaction moves electrons from one bond to another. Each bond holds a few electronvolts, as @sec:phe-atoms found, and the atoms that carry the bonds have masses of some ten atomic mass units. So a chemical fuel holds about
+The energy that a store holds for each kilogram of its mass is its **specific energy**. A chemical reaction moves electrons from one bond to another. Each bond holds a few electronvolts, as @sec:phe-atoms found, and the atoms that carry the bonds have masses of some ten atomic mass units. So a chemical fuel holds about
 $$ \frac{E}{m} \approx \frac{\qty{1}{eV}}{10\,m_\mathrm{u}} = \qty{9.6e6}{J/kg} $$ {#eq:phe-chem-rule}
 for each electronvolt that each group of 10 u gives. A good fuel gives a few electronvolts, so chemical fuels lie near $\qty{1e7}{J/kg}$ to $\qty{1e8}{J/kg}$. Butter holds $\qty{3.0e7}{J/kg}$ [@usda2019sr] and petrol $\qty{4.3e7}{J/kg}$ [@heywood1988].
 

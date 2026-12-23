@@ -1,11 +1,11 @@
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/chapter.yaml
-source_hash: "6d6efd62"
+source_hash: "11da4739"
 translator: agent:f1
 reviewed_by: ""
 title: Ước lượng bằng vật lí
 budget: 20
-concepts: [bond-number, tates-law, yield-stress, weisskopf-estimate]
-figures: [f1-11-opening, f1-11-drops, f1-11-height, f1-11-skater, f1-11-dropper, f1-11-column, f1-11-peaks, f1-11-round, f1-11-atom, f1-11-iron, f1-11-exr-puddle, f1-11-exr-tate, f1-11-exr-cone, f1-11-exr-pair]
+concepts: [bond-number, tates-law, yield-stress, weisskopf-estimate, specific-energy, drop-weight-method]
+figures: [f1-11-opening, f1-11-drops, f1-11-height, f1-11-skater, f1-11-dropper, f1-11-column, f1-11-peaks, f1-11-round, f1-11-atom, f1-11-iron, f1-11-ladder, f1-11-power, f1-11-sun, f1-11-lab-setup, f1-11-lab-data, f1-11-exr-puddle, f1-11-exr-tate, f1-11-exr-cone, f1-11-exr-pair, f1-11-exr-stairs, f1-11-exr-liquids]
 sims: []
 data: [planet-peaks, nasa-planets]
-sources: [weisskopf1975, tate1864, degennes2004, kittel2005, wikipeaks2026]
+sources: [weisskopf1975, tate1864, degennes2004, kittel2005, wikipeaks2026, usda2019sr, heywood1988, energizer2026, williams2024sun, thomson1862sun, bethe1939]

@@ -747,7 +747,7 @@ length of an edge or size of a drop: độ dài của một cạnh hoặc kích 
 Bond number: số Bond
 density of a liquid, of rock or of a solid: khối lượng riêng của chất lỏng, của đá hoặc của chất rắn
 gravity at the surface of a body: gia tốc trọng trường ở bề mặt một thiên thể
-mass of an insect or of a drop: khối lượng của một con côn trùng hoặc của một giọt
+mass of an insect, a drop, a fuel or a car: khối lượng của một con côn trùng, một giọt, một nhiên liệu hoặc một ô tô
 radius of a tip or of a region: bán kính của một đầu ống hoặc của một vùng
 volume of a drop: thể tích của một giọt
 pressure at the base of a column: áp suất ở chân một cột
@@ -763,6 +763,10 @@ mass number: số khối
 energy of the bonds of one atom: năng lượng liên kết của một nguyên tử
 bulk modulus: suất nén khối
 speed of sound in a solid: tốc độ âm thanh trong chất rắn
+energy of a fuel or of a moving body: năng lượng của một nhiên liệu hoặc của một vật chuyển động
+speed of a car: tốc độ của một ô tô
+power of a person or of the Sun: công suất của một người hoặc của Mặt Trời
+time of an effort or life of the Sun: thời gian của một nỗ lực hoặc thời gian sống của Mặt Trời
 
 # T1 Thermal Physics (the other names of T1 are the names above)
 
