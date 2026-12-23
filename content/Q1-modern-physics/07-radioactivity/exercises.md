@@ -90,3 +90,33 @@ Potassium-40 decays in two ways: by beta-minus decay to calcium-40 and by electr
 1. Find the Q value of each branch from the atomic masses.
 2. A positron decay creates a positron and leaves the daughter atom with one electron too many. Show that it can happen only if the difference of the atomic masses exceeds $2m_ec^2 = \qty{1022.0}{keV}$. Can potassium-40 emit positrons, and with what largest kinetic energy?
 :::
+
+## Dating and doses
+
+::: exercise exr:dcy-charcoal (Charcoal from a hearth) {level=1 kind=computation}
+The charcoal of an old hearth gives $\qty{0.085}{Bq}$ per gram of carbon, and living carbon gives $\qty{0.226}{Bq}$ per gram. Find its age with the half-life of 5700 years. Then find its conventional radiocarbon age, which uses the Libby half-life of 5568 years.
+:::
+
+::: exercise exr:dcy-young-lava (A young lava) {level=1 kind=computation}
+A lava holds $1.0 \times 10^{-5}$ atoms of argon-40 made by decay for each atom of potassium-40. Find its age with the decay constants of @sec:dcy-dating.
+:::
+
+::: exercise exr:dcy-kar-short (Short times on the potassium clock) {level=2 kind=derivation}
+Show that @eq:dcy-kar-age becomes $t \approx N_{\mathrm{Ar}}/(\lambda_{\mathrm{e}} N_{\mathrm{K}})$ when $\lambda t \ll 1$, and explain this short form in words. How large is its error for the basalt of @ex:dcy-imnaha?
+:::
+
+::: exercise exr:dcy-patterson-slope (Patterson's own line) {level=2 kind=computation}
+Patterson's own fit gave the slope 0.5927. Find the age that @eq:dcy-isochron gives for it with his decay constants. A table of trial values or a short program helps.
+:::
+
+::: exercise exr:dcy-background-energy (The energy of the background) {level=1 kind=computation}
+A person of $\qty{70}{kg}$ gets $\qty{2.4}{mSv}$ in a year. Suppose that all of it came from gamma rays spread evenly through the body. How much energy does the body absorb in the year?
+:::
+
+::: exercise exr:dcy-alpha-weight (An alpha dose) {level=1 kind=computation}
+The alpha particles of radon daughters leave an absorbed dose of $\qty{1}{mGy}$ in the tissue of the airways. Find the equivalent dose. What absorbed dose of gamma rays gives the same equivalent dose?
+:::
+
+::: exercise exr:dcy-c14-inventory (All the carbon-14 on Earth) {level=3 kind=estimation}
+Estimate the mass of all the carbon-14 on Earth from the production rate of @sec:dcy-dating.
+:::

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q1-modern-physics/07-radioactivity/summary.md
-source_hash: "e1fb5e9c"
+source_hash: "a218df3f"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,7 @@ reviewed_by: ""
 - Phân rã ngẫu nhiên và số đếm Poisson. Với $n$ hạt nhân độc lập, mỗi hạt nhân phân rã với xác suất nhỏ $p$, số phân rã $k$ tuân theo định luật Poisson $P(k) = \mu^ke^{-\mu}/k!$ với $\mu = np$ (@thm:dcy-poisson). Giá trị trung bình và phương sai của định luật này đều bằng $\mu$, nên số đếm $N$ có độ bất định khoảng $\sqrt{N}$. Các số đếm năm 1910 trong 2608 khoảng cho $\chi^2 = 12{,}96$ với 10 bậc tự do khi so với định luật Poisson có $\mu = 3{,}87$ (@eq:dcy-chi2), ứng với $p = 0{,}23$. Bốn phần của chúng tản mạn nhiều hơn một chút so với mức các số đếm cho phép, với $\chi^2 = 8{,}56$ cho 3 bậc tự do. Khi $\mu$ lớn, định luật Poisson dần tới phân bố Gauss với độ lệch chuẩn $\sqrt{\mu}$.
 - Chuỗi phân rã. Hạt nhân mẹ có hằng số phóng xạ $\lambda_1$ sinh ra hạt nhân con cũng phóng xạ, với $\lambda_2$; khi đó ta có nghiệm Bateman @eq:dcy-bateman và tỉ số độ phóng xạ @eq:dcy-activity-ratio. Nếu $\lambda_1 \ll \lambda_2$, độ phóng xạ của hạt nhân con tăng theo $1 - e^{-\lambda_2 t}$ cho tới bằng độ phóng xạ của hạt nhân mẹ. Đó là cân bằng thế kỉ, với $N_2/N_1 = t_{1/2,2}/t_{1/2,1}$. Radon trong nguồn radi kín đạt 0,9957 độ phóng xạ của radi sau 30 ngày. Một tấn urani 238 trong quặng lâu đời chứa $\qty{0.340}{g}$ radi. Nếu hạt nhân mẹ chỉ sống lâu gấp chừng mười lần hạt nhân con, tỉ số ổn định ở $\lambda_2/(\lambda_2 - \lambda_1)$, bằng 1,105 với chì 212 và bitmut 212. Hạt nhân con nhiều nhất ở thời điểm $t_{\max}$ (@eq:dcy-tmax). Urani 238 đi tới chì 206 qua 8 phân rã alpha và 6 phân rã beta. Radon của nó thấm vào nhà ở, nơi WHO đặt mức tham chiếu $\qty{100}{Bq/m^3}$.
 - Năng lượng của phân rã. Năng lượng toả ra Q tính được từ khối lượng các nguyên tử trung hoà (@eq:dcy-q-alpha, @eq:dcy-q-beta). Poloni 210 có $Q_\alpha = \qty{5407.5}{keV}$, và hạt alpha mang đi $\qty{5304}{keV}$ trong số đó. Ở các đồng vị chẵn của poloni, $Q_\alpha$ tăng chưa tới hai lần, trong khi chu kì bán rã giảm $10^{14}$ lần. Lôgarit của chu kì bán rã nằm gần một đường thẳng theo $1/\sqrt{Q_\alpha}$ (@fig:dcy-geiger-nuttall), và hiệu ứng đường hầm lượng tử giải thích điều đó. Electron beta có phổ liên tục tới một điểm cuối bằng năng lượng toả ra Q. Ellis và Wooster đo được $\qty{0.344(40)}{MeV}$ nhiệt cho mỗi phân rã của bitmut 210, trong khi Q bằng $\qty{1.16}{MeV}$. Pauli giải thích phần thiếu hụt bằng neutrino (@eq:dcy-beta-neutrino). Tia gamma có các vạch sắc nét, như hai vạch của coban 60 ở $\qty{1173.2}{keV}$ và $\qty{1332.5}{keV}$.
+- Đồng hồ trong đá và xương. Cacbon sống chứa cacbon 14 với độ phóng xạ cố định, $\qty{0.226}{Bq}$ cho mỗi gam, và sau khi sinh vật chết, @eq:dcy-age cho thời gian đã trôi qua; độ phóng xạ còn một phần tư ứng với $\qty{11400}{yr}$. Các phòng thí nghiệm báo cáo tuổi quy ước tính với chu kì bán rã Libby 5568 năm. Đường cong IntCal20 chuyển các tuổi này thành tuổi lịch, và 11 136 BP trở thành 13 091 năm trước năm 1950. Phép định tuổi kali-argon đếm lượng argon bị giữ lại kể từ khi dung nham đông cứng (@eq:dcy-kar-age), và một mẫu bazan của sông Columbia cho $\qty{1.744e7}{yr}$. Chì của năm thiên thạch do Patterson đo nằm trên một đường đẳng thời (@eq:dcy-isochron) với hệ số góc $0{,}603 \pm 0{,}009$, ứng với tuổi $(4{,}58 \pm 0{,}02) \times 10^{9}$ năm. Liều hấp thụ $D$ được tính bằng gray, $\qty{1}{Gy} = \qty{1}{J/kg}$, còn liều tương đương $H = w_R D$ được tính bằng sievert, với trọng số 20 cho hạt alpha. Các nguồn tự nhiên cho trung bình $\qty{2.4}{mSv}$ mỗi năm, khoảng một nửa trong đó đến từ radon. Kali 40 trong cơ thể phân rã khoảng bốn nghìn lần mỗi giây.
 
 ## Kí hiệu
 
@@ -55,3 +56,12 @@ reviewed_by: ""
 | $M$ | khối lượng của nguyên tử trung hoà | @sec:dcy-energy |
 | $\Delta$ | độ dư khối, $(M - A\,\mathrm{u})c^2$ | @sec:dcy-energy |
 | $K_\alpha$ | động năng của hạt alpha | @sec:dcy-energy |
+| $A_0$ | độ phóng xạ trên mỗi gam cacbon sống | @sec:dcy-dating |
+| $\lambda_{\mathrm{e}}$ | hằng số phóng xạ của nhánh kali 40 thành argon 40 | @sec:dcy-dating |
+| $N_{\mathrm{K}}$ | số hạt nhân kali 40 còn lại | @sec:dcy-dating |
+| $N_{\mathrm{Ar}}$ | số nguyên tử argon 40 sinh ra do phân rã | @sec:dcy-dating |
+| $\lambda_{235}$, $\lambda_{238}$ | hằng số phóng xạ của urani 235 và của urani 238 | @sec:dcy-dating |
+| $a_0$, $b_0$ | tỉ số của chì 206 và của chì 207 so với chì 204 lúc ban đầu | @sec:dcy-dating |
+| $D$ | liều hấp thụ | @sec:dcy-dating |
+| $w_R$ | trọng số bức xạ | @sec:dcy-dating |
+| $H$ | liều tương đương | @sec:dcy-dating |
