@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/07-optical-interference/solutions.md
-source_hash: "ea175281"
+source_hash: "66524059"
 translator: agent
 reviewed_by: ""
 ---
@@ -287,11 +287,11 @@ Thay sự phản xạ bằng ảnh của chảo ăng-ten dưới mặt biển. S
 :::
 
 ::: answer exr:ifr-mm-speed
-(a) $v < \qty{9.4}{km/s}$. (b) $v < \qty{10.3}{km/s}$. (c) $\sqrt{1/20} = 0{,}22$ và $\sqrt{1/40} = 0{,}16$.
+(a) $v < \qty{9.9}{km/s}$. (b) $v < \qty{10.3}{km/s}$. (c) $\sqrt{1/20} = 0{,}22$ và $\sqrt{1/40} = 0{,}16$.
 :::
 
 ::: solution exr:ifr-mm-speed
-(a) Buổi trưa $A + 2\sigma = 0{,}008 + 0{,}012 = 0{,}020$ vân. Biên độ tỉ lệ với $v^2$, nên $v < \qty{29.8}{km/s} \times \sqrt{0{,}020/0{,}20} = \qty{9.4}{km/s}$.
+(a) Buổi trưa $A + 2\sigma = 0{,}008 + 0{,}014 = 0{,}022$ vân. Biên độ tỉ lệ với $v^2$, nên $v < \qty{29.8}{km/s} \times \sqrt{0{,}022/0{,}20} = \qty{9.9}{km/s}$.
 
 (b) Buổi tối $A + 2\sigma = 0{,}012 + 0{,}012 = 0{,}024$ vân, nên $v < \qty{29.8}{km/s} \times \sqrt{0{,}024/0{,}20} = \qty{10.3}{km/s}$.
 

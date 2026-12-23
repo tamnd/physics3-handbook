@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/07-optical-interference/summary.md
-source_hash: "73b66534"
+source_hash: "a99136ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ reviewed_by: ""
 - Gương dịch chuyển $x$ làm $N = 2x/\lambda$ vân đi qua tâm. Vậy số vân đo độ dài theo nửa bước sóng: 31,6 vân với \qty{10}{\micro m} ở \qty{632.8}{nm}. Cảm biến ánh sáng đọc được một phần của vân, xuống tới vài nanômét.
 - Ánh sáng trắng chỉ tạo ra vân ở chỗ hai nhánh bằng nhau trong khoảng một micrômét. Điều này tìm ra vị trí hai đường đi bằng nhau.
 - Michelson và Morley dự kiến độ dịch vân $N = 2L\beta^2/\lambda = 0{,}40$ khi quay $90^\circ$, với các nhánh \qty{11}{m} và tốc độ quỹ đạo của Trái Đất. Các vân phải dao động hai lần trong mỗi vòng quay với biên độ 0,20 vân.
-- Các số đọc năm 1887 trôi theo nhiệt độ nhưng không có dao động. Các phép khớp cho biên độ $0{,}008 \pm 0{,}006$ và $0{,}012 \pm 0{,}006$ vân, dưới khoảng 0,02 vân. Vậy tốc độ đi qua ête dưới khoảng \qty{9}{km/s}, và thuyết tương đối hẹp giải thích vì sao không thấy tốc độ nào.
+- Các số đọc năm 1887 trôi theo nhiệt độ nhưng không có dao động. Các phép khớp cho biên độ $0{,}008 \pm 0{,}007$ và $0{,}012 \pm 0{,}006$ vân, dưới khoảng 0,02 vân. Vậy tốc độ đi qua ête dưới khoảng \qty{9}{km/s}, và thuyết tương đối hẹp giải thích vì sao không thấy tốc độ nào.
 - Giao thoa kế Michelson tự làm tìm bước sóng của bút laser từ hệ số góc của $N$ theo độ dịch của vít. Nó tìm hệ số nở dài của nhôm, \qty{23e-6}{K^{-1}}, từ số vân khi thanh nguội đi.
 
 ## Kí hiệu

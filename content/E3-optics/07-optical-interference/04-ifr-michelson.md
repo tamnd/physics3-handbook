@@ -26,12 +26,12 @@ $$ 2d\cos\theta = m\lambda , \qquad m = 0, 1, 2, \ldots $$ {#eq:ifr-rings}
 These are fringes of equal inclination, with the highest order $m$ at the centre, where $\cos\theta = 1$ (@fig:ifr-rings).
 
 ::: figure fig:ifr-rings {fig=e3-07-rings width=1}
-Circular fringes of light of \qty{632.8}{nm}, computed from @eq:ifr-michelson-path and @eq:ifr-two-beam for two equal beams. (a) The rings on the screen for $d = \qty{0.10}{mm}$ and (b) for $d = \qty{0.05}{mm}$, over the same field of view. With the smaller distance the rings are fewer and wider. (c) The irradiance across the middle of (a) and (b) against the angle $\theta$.
+Circular fringes of light of \qty{632.8}{nm}, computed from @eq:ifr-michelson-path and @eq:ifr-two-beam for two equal beams. (a) The rings on the screen for $d = \qty{0.10}{mm}$ and (b) for $d = \qty{0.05}{mm}$, over the same field of view. With the smaller distance the rings are fewer and wider. (c) The irradiance from the centre out in (a) and (b), against the angle $\theta$.
 :::
 
 How large are the rings? Let the centre be bright, with the order $m_0 = 2d/\lambda$. The $p$-th bright ring from the centre has the order $m_0 - p$. For small angles $\cos\theta \approx 1 - \theta^2/2$, and @eq:ifr-rings gives $d\theta^2 = p\lambda$, so the ring lies at the angle
 $$ \theta_p = \sqrt{\frac{p\lambda}{d}} , \qquad p = 1, 2, 3, \ldots $$ {#eq:ifr-ring-angle}
-For $d = \qty{0.10}{mm}$ and red light of \qty{632.8}{nm}, the first ring lies at $\theta_1 = 0.080$ rad, or $4.6^\circ$. The rings crowd together farther out, like Newton's rings. As $d$ shrinks, they grow wider and fewer. At $d = 0$ the whole field has one shade, because every ray then has the same path in both arms.
+Take $d$ close to \qty{0.10}{mm}, with a bright centre, in red light of \qty{632.8}{nm}. The first ring then lies at $\theta_1 = 0.080$ rad, or $4.6^\circ$. The rings crowd together farther out, like Newton's rings. As $d$ shrinks, they grow wider and fewer. At $d = 0$ the whole field has one shade, because every ray then has the same path in both arms.
 
 ## The count of fringes
 

@@ -23,7 +23,7 @@ title: Summary
 - A move $x$ of one mirror makes $N = 2x/\lambda$ fringes pass the centre. So a count measures a length in half wavelengths: 31.6 fringes for \qty{10}{\micro m} at \qty{632.8}{nm}. A light sensor reads a fraction of a fringe, down to a few nanometres.
 - White light makes fringes only where the arms are equal within about a micrometre. This finds the place of equal paths.
 - Michelson and Morley expected a fringe shift $N = 2L\beta^2/\lambda = 0.40$ for a turn of $90^\circ$, with arms of \qty{11}{m} and the orbital speed of the Earth. The fringes should swing twice in each turn with the amplitude 0.20 fringe.
-- The readings of 1887 creep with temperature but show no swing. Fits give amplitudes of $0.008 \pm 0.006$ and $0.012 \pm 0.006$ fringe, below about 0.02 fringe. So the speed through the ether is below about \qty{9}{km/s}, and special relativity explains why it shows none.
+- The readings of 1887 creep with temperature but show no swing. Fits give amplitudes of $0.008 \pm 0.007$ and $0.012 \pm 0.006$ fringe, below about 0.02 fringe. So the speed through the ether is below about \qty{9}{km/s}, and special relativity explains why it shows none.
 - A home Michelson finds the wavelength of a laser pointer from the slope of $N$ against the move of a screw. It finds the expansion coefficient of aluminium, \qty{23e-6}{K^{-1}}, from the count as a rod cools.
 
 ## Symbols

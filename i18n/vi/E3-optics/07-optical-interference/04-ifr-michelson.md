@@ -1,7 +1,7 @@
 ---
 title: Giao thoa kế Michelson
 source: content/E3-optics/07-optical-interference/04-ifr-michelson.md
-source_hash: "b74400ec"
+source_hash: "5fc2274f"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,12 +30,12 @@ $$ 2d\cos\theta = m\lambda , \qquad m = 0, 1, 2, \ldots $$ {#eq:ifr-rings}
 Đây là vân cùng độ nghiêng, với bậc $m$ cao nhất ở tâm, nơi $\cos\theta = 1$ (@fig:ifr-rings).
 
 ::: figure fig:ifr-rings {fig=e3-07-rings width=1}
-Vân tròn của ánh sáng \qty{632.8}{nm}, tính theo @eq:ifr-michelson-path và @eq:ifr-two-beam cho hai chùm bằng nhau. (a) Các vân tròn trên màn với $d = \qty{0.10}{mm}$ và (b) với $d = \qty{0.05}{mm}$, trên cùng một trường nhìn. Khi khoảng cách nhỏ hơn, vân tròn ít hơn và rộng hơn. (c) Độ rọi năng lượng dọc đường giữa của (a) và (b) theo góc $\theta$.
+Vân tròn của ánh sáng \qty{632.8}{nm}, tính theo @eq:ifr-michelson-path và @eq:ifr-two-beam cho hai chùm bằng nhau. (a) Các vân tròn trên màn với $d = \qty{0.10}{mm}$ và (b) với $d = \qty{0.05}{mm}$, trên cùng một trường nhìn. Khi khoảng cách nhỏ hơn, vân tròn ít hơn và rộng hơn. (c) Độ rọi năng lượng từ tâm ra ngoài trong (a) và (b), theo góc $\theta$.
 :::
 
 Các vân tròn lớn cỡ nào? Cho tâm sáng, với bậc $m_0 = 2d/\lambda$. Vân sáng thứ $p$ tính từ tâm có bậc $m_0 - p$. Với góc nhỏ $\cos\theta \approx 1 - \theta^2/2$, và @eq:ifr-rings cho $d\theta^2 = p\lambda$, nên vân tròn nằm ở góc
 $$ \theta_p = \sqrt{\frac{p\lambda}{d}} , \qquad p = 1, 2, 3, \ldots $$ {#eq:ifr-ring-angle}
-Với $d = \qty{0.10}{mm}$ và ánh sáng đỏ \qty{632.8}{nm}, vân tròn thứ nhất ở góc $\theta_1 = 0{,}080$ rad, tức $4{,}6^\circ$. Càng ra xa, các vân tròn càng sít nhau, giống vân tròn Newton. Khi $d$ giảm, chúng rộng ra và ít đi. Ở $d = 0$ cả trường nhìn có cùng một độ sáng, vì khi đó mọi tia có cùng đường đi trong hai nhánh.
+Lấy $d$ gần \qty{0.10}{mm}, với tâm sáng, trong ánh sáng đỏ \qty{632.8}{nm}. Khi đó vân tròn thứ nhất ở góc $\theta_1 = 0{,}080$ rad, tức $4{,}6^\circ$. Càng ra xa, các vân tròn càng sít nhau, giống vân tròn Newton. Khi $d$ giảm, chúng rộng ra và ít đi. Ở $d = 0$ cả trường nhìn có cùng một độ sáng, vì khi đó mọi tia có cùng đường đi trong hai nhánh.
 
 ## Đếm vân
 

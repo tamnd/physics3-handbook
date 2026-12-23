@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-07-mm-layout.py in Vietnamese.
+'lamp': 'đèn'
+'telescope': 'ống ngắm'
+'compensator': 'bản bù'
+'not to scale': 'không theo tỉ lệ'
+'(a)~the plan of the stone': '(a)~sơ đồ phiến đá'
+'(b)~the expected shift': '(b)~độ dịch vân dự kiến'
+'Two panels. (a) A plan of the square stone of Michelson and Morley, not to scale. Light from the lamp at one corner comes in along a diagonal and splits at the plate b near the centre. The two beams go toward two neighbouring corners. Mirrors at the corners send each beam to and fro across the stone, between its corner and the opposite one, before it returns to b. A compensator plate sits in one beam. The telescope at another corner receives both beams. (b) The expected fringe shift against the angle phi of the turn, from 0 to 360 degrees. It is a cosine of 2 phi with an amplitude of 0.20 fringe, so it swings by 0.40 fringe, twice in each turn.': 'Hai hình. (a) Sơ đồ phiến đá vuông của Michelson và Morley, không theo tỉ lệ. Ánh sáng từ đèn ở một góc đi vào theo đường chéo và tách ra tại bản b gần tâm. Hai chùm đi về phía hai góc kề nhau. Các gương ở các góc đưa mỗi chùm đi lại qua phiến đá, giữa góc của nó và góc đối diện, trước khi quay về b. Bản bù nằm trên một chùm. Ống ngắm ở một góc khác nhận cả hai chùm. (b) Độ dịch vân dự kiến theo góc quay phi, từ 0 đến 360 độ. Đó là hàm cosin của 2 phi với biên độ 0,20 vân, nên nó dao động 0,40 vân, hai lần trong mỗi vòng quay.'

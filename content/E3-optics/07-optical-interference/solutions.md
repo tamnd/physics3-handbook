@@ -283,11 +283,11 @@ The phase difference is $2\pi$ times the path difference divided by $\lambda$, a
 :::
 
 ::: answer exr:ifr-mm-speed
-(a) $v < \qty{9.4}{km/s}$. (b) $v < \qty{10.3}{km/s}$. (c) $\sqrt{1/20} = 0.22$ and $\sqrt{1/40} = 0.16$.
+(a) $v < \qty{9.9}{km/s}$. (b) $v < \qty{10.3}{km/s}$. (c) $\sqrt{1/20} = 0.22$ and $\sqrt{1/40} = 0.16$.
 :::
 
 ::: solution exr:ifr-mm-speed
-(a) At noon $A + 2\sigma = 0.008 + 0.012 = 0.020$ fringe. The amplitude goes as $v^2$, so $v < \qty{29.8}{km/s} \times \sqrt{0.020/0.20} = \qty{9.4}{km/s}$.
+(a) At noon $A + 2\sigma = 0.008 + 0.014 = 0.022$ fringe. The amplitude goes as $v^2$, so $v < \qty{29.8}{km/s} \times \sqrt{0.022/0.20} = \qty{9.9}{km/s}$.
 
 (b) In the evening $A + 2\sigma = 0.012 + 0.012 = 0.024$ fringe, so $v < \qty{29.8}{km/s} \times \sqrt{0.024/0.20} = \qty{10.3}{km/s}$.
 

@@ -1,7 +1,7 @@
 ---
 title: Michelson và Morley
 source: content/E3-optics/07-optical-interference/05-ifr-michelson-morley.md
-source_hash: "b436ad80"
+source_hash: "c0830a01"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ $$ N = \frac{2L\beta^2}{\lambda} $$ {#eq:ifr-mm-shift}
 vân. Ở góc $\varphi$ giữa nhánh và chuyển động, cùng các bước tính cho hiệu đường đi $L\beta^2\cos 2\varphi$. Vì vậy khi dụng cụ quay, các vân phải dao động qua lại hai lần trong mỗi vòng, với biên độ $L\beta^2/\lambda$ (@fig:ifr-mm-layout (b)).
 
 ::: figure fig:ifr-mm-layout {fig=e3-07-mm-layout width=1}
-Dụng cụ của Michelson và Morley. (a) Sơ đồ phiến đá nhìn từ trên xuống, không theo tỉ lệ. Ánh sáng từ đèn tách ra ở bản b. Các gương ở các góc phiến đá gửi mỗi chùm qua lại trên phiến đá trước khi nó trở về. Bản bù c nằm trên một chùm, và ống ngắm nhận cả hai chùm. (b) Độ dịch vân dự kiến theo góc quay $\varphi$, với $L = \qty{11}{m}$, $v = \qty{29.8}{km/s}$ và $\lambda = \qty{550}{nm}$. Nó dao động 0,4 vân, hai lần trong mỗi vòng.
+Dụng cụ của Michelson và Morley. (a) Sơ đồ phiến đá nhìn từ trên xuống, không theo tỉ lệ. Ánh sáng từ đèn tách ra ở bản b. Các gương ở các góc phiến đá gửi mỗi chùm qua lại trên phiến đá trước khi nó trở về. Bản bù nằm trên một chùm, và ống ngắm nhận cả hai chùm. (b) Độ dịch vân dự kiến theo góc quay $\varphi$, với $L = \qty{11}{m}$, $v = \qty{29.8}{km/s}$ và $\lambda = \qty{550}{nm}$. Nó dao động 0,4 vân, hai lần trong mỗi vòng.
 :::
 
 ::: example ex:ifr-mm-expected (Độ dịch mà Michelson và Morley dự kiến)
@@ -61,11 +61,11 @@ Các số đọc của Michelson và Morley (1887), đổi ra vân, theo vạch 
 | --- | --- | --- | --- | --- | --- | --- |
 | Độ trôi trong một vòng (vân) | $-0{,}65$ | $+0{,}34$ | $-0{,}36$ | $+0{,}20$ | $+0{,}37$ | $-0{,}25$ |
 | Biên độ $A$ (vân) | 0,011 | 0,010 | 0,017 | 0,009 | 0,009 | 0,031 |
-| Sai số của $A$ (vân) | 0,008 | 0,010 | 0,008 | 0,012 | 0,007 | 0,015 |
+| Sai số của $A$ (vân) | 0,008 | 0,010 | 0,009 | 0,012 | 0,007 | 0,016 |
 
-: Dao động hai lần trong mỗi vòng trong sáu loạt năm 1887, khớp cùng đường thẳng cho độ trôi. Biên độ dự kiến là 0,20 vân. {#tbl:ifr-mm-fits}
+: Dao động hai lần trong mỗi vòng trong sáu loạt năm 1887, khớp cùng đường thẳng cho độ trôi. Sai số của $A$ suy ra từ độ tản mát của các số đọc quanh đường khớp. Biên độ dự kiến là 0,20 vân. {#tbl:ifr-mm-fits}
 
-Trung bình của ba loạt buổi trưa và của ba loạt buổi tối cho $A = 0{,}008 \pm 0{,}006$ và $A = 0{,}012 \pm 0{,}006$ vân (@tbl:ifr-mm-fits). Nhiễu có cùng độ tản mát mà không có dao động nào cũng cho biên độ khoảng 0,007 do ngẫu nhiên. Vậy các số đọc không cho thấy dao động, và chúng đặt biên độ của nó dưới khoảng 0,02 vân, bằng một phần mười của 0,20 dự kiến. Tính theo độ dài, 0,01 vân là \qty{5.5}{nm} quang lộ trong các nhánh \qty{11}{m}, tức 5 phần $10^{10}$.
+Trung bình của ba loạt buổi trưa và của ba loạt buổi tối cho $A = 0{,}008 \pm 0{,}007$ và $A = 0{,}012 \pm 0{,}006$ vân (@tbl:ifr-mm-fits). Nhiễu có cùng độ tản mát mà không có dao động nào cũng cho biên độ khoảng 0,007 do ngẫu nhiên. Vậy các số đọc không cho thấy dao động, và chúng đặt biên độ của nó dưới khoảng 0,02 vân, bằng một phần mười của 0,20 dự kiến. Tính theo độ dài, 0,01 vân là \qty{5.5}{nm} quang lộ trong các nhánh \qty{11}{m}, tức 5 phần $10^{10}$.
 
 ## Ý nghĩa của kết quả
 

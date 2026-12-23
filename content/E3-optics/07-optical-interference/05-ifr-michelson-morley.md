@@ -22,7 +22,7 @@ $$ N = \frac{2L\beta^2}{\lambda} $$ {#eq:ifr-mm-shift}
 fringes. At an angle $\varphi$ between the arm and the motion, the same steps give the path difference $L\beta^2\cos 2\varphi$. So as the apparatus turns, the fringes should swing to and fro twice in each turn, with the amplitude $L\beta^2/\lambda$ (@fig:ifr-mm-layout (b)).
 
 ::: figure fig:ifr-mm-layout {fig=e3-07-mm-layout width=1}
-The apparatus of Michelson and Morley. (a) The plan of the stone, not to scale. Light from the lamp splits at the plate b. Mirrors at the corners of the stone send each beam to and fro across the stone before it returns. The compensator c sits in one beam, and the telescope receives both beams. (b) The expected fringe shift against the angle $\varphi$ of the turn, for $L = \qty{11}{m}$, $v = \qty{29.8}{km/s}$ and $\lambda = \qty{550}{nm}$. It swings by 0.4 fringe, twice in each turn.
+The apparatus of Michelson and Morley. (a) The plan of the stone, not to scale. Light from the lamp splits at the plate b. Mirrors at the corners of the stone send each beam to and fro across the stone before it returns. A compensator plate sits in one beam, and the telescope receives both beams. (b) The expected fringe shift against the angle $\varphi$ of the turn, for $L = \qty{11}{m}$, $v = \qty{29.8}{km/s}$ and $\lambda = \qty{550}{nm}$. It swings by 0.4 fringe, twice in each turn.
 :::
 
 ::: example ex:ifr-mm-expected (The shift that Michelson and Morley expected)
@@ -57,11 +57,11 @@ The creep is not the ether. It runs in one direction through a whole turn, while
 | --- | --- | --- | --- | --- | --- | --- |
 | Creep in one turn (fringe) | $-0.65$ | $+0.34$ | $-0.36$ | $+0.20$ | $+0.37$ | $-0.25$ |
 | Amplitude $A$ (fringe) | 0.011 | 0.010 | 0.017 | 0.009 | 0.009 | 0.031 |
-| Error of $A$ (fringe) | 0.008 | 0.010 | 0.008 | 0.012 | 0.007 | 0.015 |
+| Error of $A$ (fringe) | 0.008 | 0.010 | 0.009 | 0.012 | 0.007 | 0.016 |
 
-: The swing twice in each turn in the six sets of 1887, fitted with a straight line for the creep. The expected amplitude is 0.20 fringe. {#tbl:ifr-mm-fits}
+: The swing twice in each turn in the six sets of 1887, fitted with a straight line for the creep. The error of $A$ comes from the scatter of the readings about the fit. The expected amplitude is 0.20 fringe. {#tbl:ifr-mm-fits}
 
-The means of the three noon sets and of the three evening sets give $A = 0.008 \pm 0.006$ and $A = 0.012 \pm 0.006$ fringe (@tbl:ifr-mm-fits). Noise of the same scatter with no swing at all gives an amplitude of about 0.007 by chance. So the readings show no swing, and they put its amplitude below about 0.02 fringe, a tenth of the 0.20 expected. As a length, 0.01 fringe is \qty{5.5}{nm} of path in arms of \qty{11}{m}, 5 parts in $10^{10}$.
+The means of the three noon sets and of the three evening sets give $A = 0.008 \pm 0.007$ and $A = 0.012 \pm 0.006$ fringe (@tbl:ifr-mm-fits). Noise of the same scatter with no swing at all gives an amplitude of about 0.007 by chance. So the readings show no swing, and they put its amplitude below about 0.02 fringe, a tenth of the 0.20 expected. As a length, 0.01 fringe is \qty{5.5}{nm} of path in arms of \qty{11}{m}, 5 parts in $10^{10}$.
 
 ## What the result means
 
