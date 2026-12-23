@@ -28,6 +28,6 @@ def height_curve(c):
     c.curve(f.pts([a * 1e3 for a in CURVE_A], [h * 1e3 for h in CURVE_H]))
     for a, h in zip(DROP_A, DROP_H):
         f.mark(a * 1e3, h * 1e3, r=2.0)
-    c.text(f(0.12, 0.12 * CAP), "part of a sphere", pos="above left", gap=4)
+    c.text(f(0.2, 0.2 * CAP), "part of a sphere", pos="below right", gap=4)
     c.text(f(60, PUDDLE * 1e3), "wide puddle", pos="below", gap=4)
     c.label(f(LC_W * 1e3, 0.07), r"\ell_\mathrm{c}", pos="right", gap=3)

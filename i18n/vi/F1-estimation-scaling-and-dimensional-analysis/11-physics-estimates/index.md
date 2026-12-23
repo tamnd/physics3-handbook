@@ -1,13 +1,13 @@
 ---
 title: Ước lượng bằng vật lí
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/index.md
-source_hash: "7a1ccb14"
+source_hash: "69c03716"
 translator: agent:f1
 reviewed_by: ""
 ---
 
 ::: figure fig:phe-opening {fig=f1-11-opening width=1}
-Ngọn núi cao nhất của năm thiên thể trong hệ Mặt Trời, vẽ theo cùng một thang độ cao, từ chân đến đỉnh. Dưới mỗi ngọn núi là gia tốc trọng trường ở bề mặt thiên thể của nó. Các bề rộng không theo thang.
+Ngọn núi cao nhất của năm thiên thể trong hệ Mặt Trời, vẽ theo cùng một thang độ cao, từ chân đến đỉnh. Dải màu xanh ở Trái Đất là biển, phủ 6 km phía dưới của Mauna Kea. Dưới mỗi ngọn núi là gia tốc trọng trường ở bề mặt thiên thể của nó. Các bề rộng không theo thang.
 :::
 
 Đỉnh Everest cao 8,8 km so với mực nước biển, còn Mauna Kea cao 10,2 km tính từ đáy đại dương. Olympus Mons trên Sao Hỏa cao khoảng 22 km tính từ chân. @fig:phe-opening đặt các ngọn núi cao nhất của năm thiên thể cạnh nhau. Hai ngọn cao nhất nằm trên Sao Hỏa và Io, nơi trọng trường chưa bằng một nửa trọng trường của chúng ta. Nhưng trọng trường của Mặt Trăng còn yếu hơn, và ngọn núi cao nhất của nó lại thấp hơn ngọn núi cao nhất của Trái Đất. Các giọt nước trên mặt bàn cho thấy một giới hạn cùng loại: giọt nhỏ giữ dạng tròn, còn giọt lớn loang thành vũng dẹt. Trọng trường có quyết định độ cao của ngọn núi cao nhất không, và nếu có thì tại sao Mặt Trăng không có ngọn núi như vậy?

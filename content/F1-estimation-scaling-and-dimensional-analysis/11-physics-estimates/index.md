@@ -3,7 +3,7 @@ title: Estimation with physics
 ---
 
 ::: figure fig:phe-opening {fig=f1-11-opening width=1}
-The tallest mountain of five bodies of the solar system, drawn to one scale of height, from base to peak. Under each mountain is the gravity at the surface of its body. The widths are not to scale.
+The tallest mountain of five bodies of the solar system, drawn to one scale of height, from base to peak. The blue band on the Earth is the sea, over the lower 6 km of Mauna Kea. Under each mountain is the gravity at the surface of its body. The widths are not to scale.
 :::
 
 Mount Everest stands 8.8 km above the sea, and Mauna Kea rises 10.2 km from the floor of the ocean. Olympus Mons on Mars rises about 22 km from its base. @fig:phe-opening puts the tallest mountains of five bodies side by side. The two tallest stand on Mars and Io, where gravity is less than half of ours. But the Moon has weaker gravity still, and its tallest mountain is lower than that of the Earth. Drops of water on a table show a limit of the same kind: small drops stay round, but large ones spread into flat puddles. Does gravity set the height of the tallest mountain, and why then does the Moon not have it?

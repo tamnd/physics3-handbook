@@ -9,7 +9,7 @@ from phb.figlib import WIDE, figure, style
 from _f1_01 import Frame
 from _f1_11 import ICY, PEAKS, R_ROUND, h_over_r, mass_radius
 
-NAMED = {"Vesta": "right", "Ceres": "below", "Iapetus": "right", "Mars": "above", "Earth": "right"}
+NAMED = {"Vesta": "left", "Ceres": "right", "Iapetus": "right", "Mars": "below", "Earth": "below right"}
 
 ALT = ("A graph on log axes of the height of the tallest mountain as a part of the radius of its body, from 0.0001 "
        "to 10 up, against the radius in kilometres, from 100 to 10000 across. A straight line in the accent falls "

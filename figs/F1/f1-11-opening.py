@@ -68,7 +68,6 @@ def opening(c):
             ys = Y0 + K * SEA
             c.polygon([(x0 - HALF, Y0), (x0 + HALF, Y0), (x0 + HALF, ys), (x0 - HALF, ys)], fill=tint("series1", 0.8),
                       color=None)
-            c.text((x0 + HALF - 0.04, ys - 0.02), "sea", pos="below left", color="series1")
         c.polygon(pts, fill=tint("series2", 0.72), color="series2", width=0.8)
         peak = max(pts, key=lambda p: p[1])
         c.label(peak, rf"{H[b]:.1f}\ \mathrm{{km}}", pos="above", gap=3)
