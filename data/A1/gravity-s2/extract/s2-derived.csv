@@ -1,0 +1,29 @@
+fit,quantity,value,unit
+gillessen2017,a,1044.2,AU
+gillessen2017,r_peri,121.2,AU
+gillessen2017,r_apo,1967,AU
+gillessen2017,M_kepler,4.447,1e6 Msun
+gillessen2017,v_peri,7681,km/s
+gillessen2017,tperi_2018,2018.330,yr
+gillessen2017,tperi_2018_date,2018-05-01,
+gravity2018-kepler,a,1019.0,AU
+gravity2018-kepler,r_peri,117.5,AU
+gravity2018-kepler,r_apo,1920,AU
+gravity2018-kepler,M_kepler,4.106,1e6 Msun
+gravity2018-kepler,v_peri,7645,km/s
+gravity2018-kepler,tperi_2018,2018.380,yr
+gravity2018-kepler,tperi_2018_date,2018-05-19,
+gravity2018-precession,a,1018.5,AU
+gravity2018-precession,r_peri,117.5,AU
+gravity2018-precession,r_apo,1920,AU
+gravity2018-precession,M_kepler,4.101,1e6 Msun
+gravity2018-precession,v_peri,7639,km/s
+gravity2018-precession,tperi_2018,2018.380,yr
+gravity2018-precession,tperi_2018_date,2018-05-19,
+gravity2020,a,1031.3,AU
+gravity2020,r_peri,119.0,AU
+gravity2020,r_apo,1944,AU
+gravity2020,M_kepler,4.261,1e6 Msun
+gravity2020,v_peri,7739,km/s
+gravity2020,tperi_2018,2018.379,yr
+gravity2020,tperi_2018_date,2018-05-19,

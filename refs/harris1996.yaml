@@ -1,0 +1,12 @@
+key: harris1996
+type: article
+authors: [William E. Harris]
+title: "A Catalog of Parameters for Globular Clusters in the Milky Way"
+journal: Astronomical Journal
+volume: 112
+year: 1996
+pages: "1487"
+doi: 10.1086/118116
+url: https://physics.mcmaster.ca/~harris/Databases.html
+open: true
+note: "The catalogue of the Milky Way globular clusters, kept up to date on the web; its 2010 edition (157 clusters, file mwgc.dat, revision of December 2010) is to be cited as \"Harris 1996 (2010 edition)\". A1 Chapter 10 takes from it the data set globular-clusters: the places, distances, metallicities and magnitudes of the clusters, of which 86 lie within 30 degrees of the direction of the Galactic centre."
