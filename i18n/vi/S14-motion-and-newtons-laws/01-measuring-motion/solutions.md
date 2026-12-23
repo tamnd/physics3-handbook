@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-motion-and-newtons-laws/01-measuring-motion/solutions.md
-source_hash: "effbb599"
+source_hash: "9525dc70"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ reviewed_by: ""
 1. Một nửa độ chia, \qty{0.5}{mm}.
 2. Giá trị trung bình là $\qty{2.37}{s} / 4 = \qty{0.5925}{s}$, khoảng biến thiên là $\qty{0.63}{s} - \qty{0.55}{s} = \qty{0.08}{s}$, và một nửa khoảng biến thiên là \qty{0.04}{s}. Kết quả là $\qty{0.59}{s} \pm \qty{0.04}{s}$.
 3. \qty{0.050}{m} có hai chữ số có nghĩa, và \qty{4.20e3}{m} có ba.
-4. Các thời gian của cô ấy có thể chụm, nếu chúng khớp tốt với nhau, nhưng chúng không chính xác: tất cả đều sai cùng \qty{0.3}{s}.
+4. Các thời gian của cô ấy có thể chụm, nếu chúng khớp tốt với nhau, nhưng chúng không chính xác. Tất cả đều lệch cùng \qty{0.3}{s}.
 :::
 
 ::: answer chk:msr-graphs
@@ -87,7 +87,7 @@ Một năm có $60 \times 24 \times 365 = 525\,600$ phút. Vậy số hơi thở
 :::
 
 ::: solution exr:msr-ruler
-(a) Đầu của chìa khóa nằm giữa các vạch 63 mm và 64 mm, gần chính giữa, nên số đọc là \qty{63.5}{mm}, với độ bất định \qty{0.5}{mm}. (b) Độ dài là $\qty{63.5}{mm} - \qty{20.0}{mm} = \qty{43.5}{mm}$. Mỗi đầu có độ bất định \qty{0.5}{mm}, và hai độ bất định có thể cộng lại, nên độ dài có độ bất định \qty{1}{mm}. Chữ số của độ bất định này ở hàng milimét, nên hãy làm tròn độ dài tới cùng hàng đó: $\qty{44}{mm} \pm \qty{1}{mm}$.
+(a) Đầu chìa khóa nằm gần chính giữa hai vạch 63 mm và 64 mm, nên số đọc là \qty{63.5}{mm}, với độ bất định \qty{0.5}{mm}. (b) Độ dài là $\qty{63.5}{mm} - \qty{20.0}{mm} = \qty{43.5}{mm}$. Mỗi đầu có độ bất định \qty{0.5}{mm}, và hai độ bất định có thể cộng lại, nên độ dài có độ bất định \qty{1}{mm}. Chữ số của độ bất định này ở hàng milimét, nên hãy làm tròn độ dài tới cùng hàng đó: $\qty{44}{mm} \pm \qty{1}{mm}$.
 :::
 
 ::: answer exr:msr-speedometer
@@ -119,7 +119,7 @@ Một năm có $60 \times 24 \times 365 = 525\,600$ phút. Vậy số hơi thở
 :::
 
 ::: solution exr:msr-two-classes
-(a) Với A, tổng là \qty{24.56}{s}, nên giá trị trung bình là \qty{2.456}{s}; khoảng biến thiên là $\qty{2.51}{s} - \qty{2.41}{s} = \qty{0.10}{s}$, và một nửa của nó là \qty{0.05}{s}. Vậy A cho $\qty{2.46}{s} \pm \qty{0.05}{s}$. Với B, tổng là \qty{23.07}{s} và giá trị trung bình là \qty{2.307}{s}; khoảng biến thiên là $\qty{2.45}{s} - \qty{2.14}{s} = \qty{0.31}{s}$, và một nửa của nó, \qty{0.155}{s}, làm tròn thành \qty{0.2}{s}. Vậy B cho $\qty{2.3}{s} \pm \qty{0.2}{s}$. (b) A có khoảng biến thiên nhỏ hơn, nên A chụm hơn. (c) Khoảng của B, từ \qty{2.1}{s} đến \qty{2.5}{s}, chứa thời gian đo bằng âm thanh \qty{2.31}{s}. Khoảng của A, từ \qty{2.41}{s} đến \qty{2.51}{s}, thì không. Vậy B chính xác hơn. (d) Mọi thời gian của A đều dài quá khoảng \qty{0.15}{s}. Lớp này có thể lần nào cũng bấm dừng muộn, chẳng hạn vì người bấm giờ chờ nghe tiếng bóng chạm đất mà không nhìn quả bóng. Việc lặp lại không cho thấy một sai số như vậy; chỉ phép so sánh với thời gian đo bằng âm thanh mới cho thấy nó.
+(a) Với A, tổng là \qty{24.56}{s}, nên giá trị trung bình là \qty{2.456}{s}; khoảng biến thiên là $\qty{2.51}{s} - \qty{2.41}{s} = \qty{0.10}{s}$, và một nửa của nó là \qty{0.05}{s}. Vậy A cho $\qty{2.46}{s} \pm \qty{0.05}{s}$. Với B, tổng là \qty{23.07}{s} và giá trị trung bình là \qty{2.307}{s}; khoảng biến thiên là $\qty{2.45}{s} - \qty{2.14}{s} = \qty{0.31}{s}$, và một nửa của nó, \qty{0.155}{s}, làm tròn thành \qty{0.2}{s}. Vậy B cho $\qty{2.3}{s} \pm \qty{0.2}{s}$. (b) A có khoảng biến thiên nhỏ hơn, nên A chụm hơn. (c) Khoảng của B, từ \qty{2.1}{s} đến \qty{2.5}{s}, chứa thời gian đo bằng âm thanh \qty{2.31}{s}. Khoảng của A, từ \qty{2.41}{s} đến \qty{2.51}{s}, thì không. Vậy B chính xác hơn. (d) Mọi thời gian của A đều dài quá khoảng \qty{0.15}{s}. Người bấm giờ có thể đã chờ nghe tiếng bóng chạm đất thay vì nhìn quả bóng, nên lần nào cũng bấm dừng muộn. Việc lặp lại không cho thấy một sai số như vậy; chỉ phép so sánh với thời gian đo bằng âm thanh mới cho thấy nó.
 :::
 
 ::: answer exr:msr-paper

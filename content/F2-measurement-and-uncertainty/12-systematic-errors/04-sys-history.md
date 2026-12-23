@@ -22,8 +22,8 @@ $$ z = \frac{x_2 - x_1}{u_1} . $$ {#eq:sys-shift}
 
 Suppose that $u_1$ described every error of the old value, and that the new value is much more accurate. Then $x_2$ is close to the true value, and $z$ closely follows a standard normal distribution. A shift larger than 1 in size then has the chance 0.32, larger than 2 the chance 0.046, and larger than 3 the chance 0.0027. Suppose instead that the new adjustment keeps all the data of the old one and adds more. Its error then shares part of the old error, and the standard deviation of $z$ is $\sqrt{1 - (u_2/u_1)^2}$, below 1. Either way, large shifts should be rare.
 
-::: example ex:sys-shift
-**The fine-structure constant from 2006 to 2010.** CODATA recommended $\alpha^{-1} = 137.035\,999\,679(94)$ in 2006 and $137.035\,999\,074(44)$ in 2010 [@mohr2008; @mohr2012]. How far did it move?
+::: example ex:sys-shift (The fine-structure constant from 2006 to 2010)
+CODATA recommended $\alpha^{-1} = 137.035\,999\,679(94)$ in 2006 and $137.035\,999\,074(44)$ in 2010 [@mohr2008; @mohr2012]. How far did it move?
 
 The change is $x_2 - x_1 = -6.05 \times 10^{-7}$, or $-4.41$ parts in $10^9$. With @eq:sys-shift,
 $$ z = \frac{-6.05 \times 10^{-7}}{9.4 \times 10^{-8}} = -6.44 . $$

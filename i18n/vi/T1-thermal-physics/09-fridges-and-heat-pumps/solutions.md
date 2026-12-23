@@ -130,7 +130,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:frg-compressor
-Mỗi giây chất lỏng nhận thêm $0{,}30 \times 10^{-3} \times (640 - 520{,}99) \times 10^3 = \qty{35.7}{W}$ enthalpy. Theo @eq:frg-steady-flow, $q + w = \qty{35.7}{W}$ với $q = \qty{-2}{W}$, nên $w = 35{,}7 + 2 = \qty{37.7}{W}$.
+Mỗi giây chất lỏng nhận thêm $0{,}30 \times 10^{-3} \times (640 - 520{,}99) \times 10^3 = \qty{35.7}{W}$ entanpi. Theo @eq:frg-steady-flow, $q + w = \qty{35.7}{W}$ với $q = \qty{-2}{W}$, nên $w = 35{,}7 + 2 = \qty{37.7}{W}$.
 :::
 
 ::: answer exr:frg-low-pressure

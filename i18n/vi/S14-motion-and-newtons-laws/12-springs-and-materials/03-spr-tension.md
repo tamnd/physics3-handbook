@@ -1,7 +1,7 @@
 ---
 title: Dây và lực căng
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/03-spr-tension.md
-source_hash: "c79d3208"
+source_hash: "897792af"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Dây thừng, dây treo, dây cáp và dây mảnh đều truyền lực kéo t�
 
 Sợi dây kéo vì nó bị kéo giãn. Khi chịu tải, dây dài ra một chút như lò xo cứng (@sec:spr-hooke), và nó kéo ngược lại mọi vật giữ hai đầu dây. Lực kéo của sợi dây bị kéo giãn lên vật ở đầu dây là **lực căng** của dây. Kí hiệu của nó là $F_T$, và đơn vị là niutơn. Mỗi đoạn dây cũng kéo các đoạn bên cạnh với lực căng này.
 
-Dây chỉ có thể kéo. Dây không thể đẩy: thử đẩy thùng bằng sợi dây, và dây sẽ chùng xuống. Lực kéo của dây lên vật hướng dọc theo dây, ra xa vật. Trong giản đồ lực, mũi tên của nó bắt đầu ở điểm buộc dây. Ở @ex:trd-lamp, sợi dây giữ cái đèn \qty{12}{N} với lực căng \qty{12}{N}.
+Dây chỉ có thể kéo, không thể đẩy: thử đẩy thùng bằng sợi dây, và dây sẽ chùng xuống. Lực kéo của dây lên vật hướng dọc theo dây, ra xa vật. Trong giản đồ lực, mũi tên của nó bắt đầu ở điểm buộc dây. Ở @ex:trd-lamp, sợi dây giữ cái đèn \qty{12}{N} với lực căng \qty{12}{N}.
 
 ## Như nhau tại mọi điểm
 
@@ -36,7 +36,7 @@ Ròng rọc là bánh xe có rãnh để vắt dây, quay quanh một trục. D�
 
 Cái xô treo đứng yên, nên lực căng của dây giữ nó bằng trọng lượng của nó, $mg = \qty{49}{N}$. Ròng rọc nhẹ và trơn đổi hướng dây mà không làm thay đổi lực căng. "Nhẹ" nghĩa là ròng rọc gần như không cần lực để bắt đầu quay. "Trơn" nghĩa là trục của nó gần như không có ma sát. Khi đó người phải kéo xuống với \qty{49}{N}, và lực căng là \qty{49}{N} ở cả hai bên ròng rọc.
 
-Vật nào giữ ròng rọc ở trên? Bản thân ròng rọc chịu hai lực kéo của dây, mỗi lực \qty{49}{N}. Khi hai nhánh dây thõng thẳng xuống, cả hai lực kéo đều hướng xuống. Ròng rọc đứng yên, nên giá đỡ phải kéo nó lên với \qty{98}{N}, gấp đôi lực căng. Dây vắt qua ròng rọc không kéo cái xô mạnh gấp đôi, nhưng hai nhánh dây kéo ròng rọc với lực gấp đôi lực căng. Chương 13 nối hai vật bằng dây vắt qua ròng rọc, rồi dùng các quy tắc này để tìm chúng chuyển động nhanh thế nào.
+Vật nào giữ ròng rọc ở trên? Bản thân ròng rọc chịu hai lực kéo của dây, mỗi lực \qty{49}{N}. Khi hai nhánh dây thõng thẳng xuống, cả hai lực kéo đều hướng xuống. Ròng rọc đứng yên, nên giá đỡ phải kéo nó lên với \qty{98}{N}, gấp đôi lực căng. Dây không kéo cái xô mạnh gấp đôi, nhưng hai nhánh dây kéo ròng rọc với lực gấp đôi lực căng. Chương 13 nối hai vật bằng dây vắt qua ròng rọc, rồi dùng các quy tắc này để tìm chúng chuyển động nhanh thế nào.
 
 ## Dây kéo thùng
 

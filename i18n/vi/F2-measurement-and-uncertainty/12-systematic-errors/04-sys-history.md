@@ -1,7 +1,7 @@
 ---
 title: Những hằng số đã dịch chuyển
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/04-sys-history.md
-source_hash: "97d445e1"
+source_hash: "f802546c"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,8 +26,8 @@ $$ z = \frac{x_2 - x_1}{u_1} . $$ {#eq:sys-shift}
 
 Giả sử $u_1$ mô tả mọi sai số của giá trị cũ, và giá trị mới chính xác hơn nhiều. Khi đó $x_2$ gần giá trị thật, và $z$ tuân theo gần đúng một phân bố chuẩn tắc. Một dịch chuyển có độ lớn trên 1 khi ấy có xác suất 0,32. Trên 2 thì xác suất là 0,046, và trên 3 là 0,0027. Giả sử ngược lại rằng lần điều chỉnh mới giữ mọi dữ liệu của lần cũ và thêm dữ liệu khác. Khi đó sai số của nó chung một phần với sai số cũ. Độ lệch chuẩn của $z$ là $\sqrt{1 - (u_2/u_1)^2}$, nhỏ hơn 1. Dù theo cách nào, các dịch chuyển lớn cũng phải hiếm.
 
-::: example ex:sys-shift
-**Hằng số cấu trúc tinh tế từ 2006 đến 2010.** CODATA khuyến nghị $\alpha^{-1} = 137{,}035\,999\,679(94)$ năm 2006 và $137{,}035\,999\,074(44)$ năm 2010 [@mohr2008; @mohr2012]. Nó đã dịch chuyển bao xa?
+::: example ex:sys-shift (Hằng số cấu trúc tinh tế từ 2006 đến 2010)
+CODATA khuyến nghị $\alpha^{-1} = 137{,}035\,999\,679(94)$ năm 2006 và $137{,}035\,999\,074(44)$ năm 2010 [@mohr2008; @mohr2012]. Nó đã dịch chuyển bao xa?
 
 Sự thay đổi là $x_2 - x_1 = -6{,}05 \times 10^{-7}$, tức $-4{,}41$ phần $10^9$. Với @eq:sys-shift,
 $$ z = \frac{-6.05 \times 10^{-7}}{9.4 \times 10^{-8}} = -6.44 . $$

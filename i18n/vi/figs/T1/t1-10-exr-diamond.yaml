@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-10-exr-diamond.py in Vietnamese.
+'graphite': 'than chì'
+'diamond': 'kim cương'
+'$1.54\,\mathrm{GPa}$': '$1{,}54\,\mathrm{GPa}$'
+'A graph of the Gibbs energy of one mole, from 0 to 14 kilojoules, against the pressure, from 0 to 2.5 gigapascals. The line of graphite starts at 0 and rises faster. The line of diamond starts at 2.9 and rises more gently. They cross at 1.54 gigapascals. The lower line is drawn strong: graphite to the left of the crossing, diamond to the right.': 'Đồ thị năng lượng Gibbs của một mol, từ 0 tới 14 kilôjun, theo áp suất, từ 0 tới 2,5 gigapascal. Đường của than chì bắt đầu ở 0 và tăng nhanh hơn. Đường của kim cương bắt đầu ở 2,9 và tăng chậm hơn. Hai đường cắt nhau ở 1,54 gigapascal. Đường thấp hơn được vẽ đậm: than chì ở bên trái giao điểm, kim cương ở bên phải.'

@@ -127,7 +127,7 @@ title: Solutions
 
 (c) From 0 to 4 s, $\bar v = \qty{8.0}{m} / \qty{4}{s} = \qty{2.0}{m/s}$. The two intervals are equally long, so this is the mean of the two answers of (b).
 
-(d) The slope of a chord is the average velocity. The chord from 2 to 4 s is less steep than the chord from 0 to 2 s, so the ball moves more slowly in the second interval.
+(d) The slope of a chord is the average velocity. The chord from 2 to 4 s is less steep than the one from 0 to 2 s. So the ball is slower in the second interval.
 :::
 
 ::: answer exr:vel-two-legs
@@ -191,7 +191,7 @@ Find how far the first cyclist rides in the first \qty{2.0}{min}. From then on b
 :::
 
 ::: solution exr:vel-lab-frames
-(a) 15 frames at 30 frames per second take $15 / 30 = \qty{0.50}{s}$. The velocity is $\qty{0.12}{m} / \qty{0.50}{s} = \qty{0.24}{m/s}$. (b) Tracker now takes 15 frames to last $15 / 60 = \qty{0.25}{s}$, half the true time. The same \qty{0.12}{m} in half the time gives $\qty{0.12}{m} / \qty{0.25}{s} = \qty{0.48}{m/s}$, twice the true velocity. Each time in the table is wrong by the same factor, so the points still lie on a straight line and the graph does not show the mistake.
+(a) 15 frames at 30 frames per second take $15 / 30 = \qty{0.50}{s}$. The velocity is $\qty{0.12}{m} / \qty{0.50}{s} = \qty{0.24}{m/s}$. (b) Tracker now takes 15 frames to last $15 / 60 = \qty{0.25}{s}$, half the true time. The same \qty{0.12}{m} in half the time gives $\qty{0.12}{m} / \qty{0.25}{s} = \qty{0.48}{m/s}$, twice the true velocity. Each time in the table is wrong by the same factor. So the points still lie on a straight line, and the graph does not show the mistake.
 :::
 
 ::: answer exr:vel-lab-fit

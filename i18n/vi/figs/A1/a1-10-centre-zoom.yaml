@@ -1,0 +1,12 @@
+# The labels of figs/A1/a1-10-centre-zoom.py in Vietnamese.
+'Sun': 'Mặt Trời'
+'10 kpc': '10 kpc'
+'0.5 pc = $12''''$': '0,5 pc = $12''''$'
+'$0.5''''$ = 0.02 pc': '$0{,}5''''$ = 0,02 pc'
+'Sgr A*': 'Sgr A*'
+'1000 au = $0.12''''$': '1000 au = $0{,}12''''$'
+'the Galaxy': 'Ngân Hà'
+'the central parsec': 'parsec trung tâm'
+'the S-stars': 'các sao S'
+'the orbit of S2': 'quỹ đạo của S2'
+'Four square panels in a row, each a zoom into the middle of the one before. First, a sketch of the Galaxy seen from above, a disk with spiral arms, the Sun marked 8.2 kiloparsecs from the centre, with a bar of 10 kpc. Second, the central parsec: a crowd of stars, densest in the middle, round Sgr A*, with a bar of half a parsec, about 12 arcseconds. Third, the S-stars: ten orbits of many shapes round Sgr A*, about one arcsecond across, with a bar of 0.5 arcseconds, 0.02 parsecs. Fourth, the orbit of S2 by itself, a long ellipse 0.2 arcseconds tall with Sgr A* near its lower end, with a bar of 1000 au, 0.12 arcseconds.': 'Bốn ô vuông xếp thành hàng, mỗi ô phóng to phần giữa của ô trước. Thứ nhất, hình phác Ngân Hà nhìn từ trên xuống, một đĩa có các nhánh xoắn ốc, Mặt Trời được đánh dấu cách tâm 8,2 kiloparsec, với thước 10 kpc. Thứ hai, parsec trung tâm: một đám sao đông nhất ở giữa, quanh Sgr A*, với thước nửa parsec, khoảng 12 giây cung. Thứ ba, các sao S: mười quỹ đạo đủ hình dạng quanh Sgr A*, rộng khoảng một giây cung, với thước 0,5 giây cung, tức 0,02 parsec. Thứ tư, riêng quỹ đạo của S2, một elip dài cao 0,2 giây cung với Sgr A* gần đầu dưới của nó, với thước 1000 au, tức 0,12 giây cung.'

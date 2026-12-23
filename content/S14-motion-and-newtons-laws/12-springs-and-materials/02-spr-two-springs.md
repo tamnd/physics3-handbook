@@ -6,7 +6,7 @@ A spring that is too stiff or too soft for a job can be changed: join a second s
 
 ## Springs in series
 
-Hang one spring from a hook, hang a second spring from its lower end, and put the load on the second spring. Two springs joined end to end in this way are *in series*. @fig:spr-series-parallel (b) shows two equal springs in series under a load.
+Hang one spring from a hook, hang a second spring from its lower end, and put the load on the second spring. Two springs joined end to end in this way are *in series*, as in @fig:spr-series-parallel (b).
 
 How far does the pair stretch? Each spring in the pair carries the whole load. The lower spring holds the load, and the upper spring holds the lower spring and, through it, the load. If the springs are light, the upper spring feels the same force $F$ as the lower one. Each spring stretches by its own amount, and the stretches add:
 $$ x = \frac{F}{k_1} + \frac{F}{k_2} , $$

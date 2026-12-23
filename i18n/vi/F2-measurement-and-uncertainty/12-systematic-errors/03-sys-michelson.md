@@ -1,7 +1,7 @@
 ---
 title: Tốc độ ánh sáng của Michelson
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/03-sys-michelson.md
-source_hash: "a882cac7"
+source_hash: "35a60d43"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Michelson không nêu một độ bất định chuẩn. Ông liệt kê sai s�
 
 Vậy có điều gì đó thay đổi từ ngày này sang ngày khác, và 100 giá trị không độc lập. Thay vào đó, hãy coi mỗi ngày là một số đọc. 18 trung bình ngày cho $u = 58{,}6/\sqrt{18}$ km/s $= \qty{13.8}{km/s}$, gần gấp đôi giá trị của @ex:sys-michelson. Dù vậy, kết quả vẫn cách $c$ 11 lần độ bất định này.
 
-Chính Michelson đã tìm những hiệu ứng như thế, bằng phép thử đầu tiên của @sec:sys-finding. Ông xếp các giá trị theo bán kính, tốc độ quay của gương, nhiệt độ và chất lượng của ảnh [@michelson1880, tr. 139]. 54 bộ số với bán kính 28,5 foot cho 299 870 km/s, và 46 bộ số với 33,3 foot cho 299 830 km/s. Hiệu là 45 km/s, gấp ba lần độ bất định chuẩn của nó. Nhưng bán kính thứ hai chỉ được dùng trong những ngày sau. Một thay đổi điều kiện trùng với một thay đổi ngày thì không thể tách khỏi nó.
+Chính Michelson đã tìm những hiệu ứng như thế, bằng phép thử đầu tiên của @sec:sys-finding. Ông xếp các giá trị theo bán kính, tốc độ quay của gương, nhiệt độ và chất lượng của ảnh [@michelson1880, tr. 139]. 54 bộ số với bán kính 28,5 foot cho 299 873 km/s, và 46 bộ số với 33,3 foot cho 299 828 km/s. Hiệu là 45 km/s, gấp ba lần độ bất định chuẩn của nó. Nhưng bán kính thứ hai chỉ được dùng trong những ngày sau. Một thay đổi điều kiện trùng với một thay đổi ngày thì không thể tách khỏi nó.
 
 ## Hiệu chính mà ông bỏ sót
 

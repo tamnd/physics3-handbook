@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-10-water.py in Vietnamese.
+'$2.7\,\mathrm{kJ}$': '$2{,}7\,\mathrm{kJ}$'
+'(a)~available work': '(a)~công khả dụng'
+'(b)~energy': '(b)~năng lượng'
+'Two graphs against the temperature of the water, from 0 to 100 degrees Celsius. (a) The available work, from minus 10 to 40 kilojoules. The curve starts at 3.0 at 0 degrees, falls to 0 at 20 degrees, and rises ever steeper through 2.7 at 40 degrees and 23 at 80 degrees to 39 at 100 degrees. (b) The energy above that at 20 degrees, from minus 100 to 400 kilojoules. A straight line rises from minus 84 at 0 degrees through 0 at 20 degrees and 251 at 80 degrees to 335 at 100 degrees.': 'Hai đồ thị theo nhiệt độ của nước, từ 0 tới 100 độ C. (a) Công khả dụng, từ âm 10 tới 40 kilôjun. Đường cong bắt đầu ở 3,0 tại 0 độ, giảm về 0 tại 20 độ, rồi đi lên mỗi lúc một dốc hơn qua 2,7 tại 40 độ và 23 tại 80 độ tới 39 tại 100 độ. (b) Phần năng lượng hơn so với ở 20 độ, từ âm 100 tới 400 kilôjun. Một đường thẳng đi lên từ âm 84 tại 0 độ, qua 0 tại 20 độ và 251 tại 80 độ, tới 335 tại 100 độ.'

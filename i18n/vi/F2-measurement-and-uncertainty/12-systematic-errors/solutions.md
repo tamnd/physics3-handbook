@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/solutions.md
-source_hash: "7f524d5f"
+source_hash: "b5eb084c"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ reviewed_by: ""
 ::: answer chk:sys-michelson
 1. Theo @eq:sys-michelson, $\varphi$ tỉ lệ nghịch với $V$, nên nó đổi $150/299\,852 = 5{,}0 \times 10^{-4}$ giá trị của nó. Với góc nhỏ, độ lệch của ảnh đổi cùng tỉ lệ đó, $114 \times 5{,}0 \times 10^{-4}$ mm $= \qty{0.057}{mm}$.
 2. Các giá trị của một ngày chung một sai số thay đổi từ ngày này sang ngày khác. Vì vậy các trung bình ngày tản nhiều hơn mức $s/\sqrt{n}$ của các giá trị trong một ngày, và 100 giá trị mang ít thông tin hơn 100 số đọc độc lập.
-3. Rằng các sai số được liệt kê là tất cả các sai số, và rằng 100 giá trị là độc lập, để trung bình của chúng có sai số khả dĩ nhỏ. Hiệu ứng từ ngày này sang ngày khác và hai sai số tìm ra năm 1891 phá vỡ cả hai giả thiết.
+3. Rằng các sai số được liệt kê là tất cả các sai số, và rằng 100 giá trị là độc lập, để trung bình của chúng có sai số xác suất nhỏ. Hiệu ứng từ ngày này sang ngày khác và hai sai số tìm ra năm 1891 phá vỡ cả hai giả thiết.
 :::
 
 ::: answer chk:sys-history
@@ -124,7 +124,7 @@ Lấy đạo hàm của $a_\mathrm{e}$ theo $\alpha$ và theo hệ số. Trong �
 :::
 
 ::: solution exr:sys-rydberg
-(a) $(3 - 351)/65 = -5{,}35$. (b) Mỗi lần điều chỉnh dùng phần lớn các đại lượng vào của lần trước, cùng các phổ hydro và cùng bán kính của proton. Các giá trị chung đại lượng vào thì chung sai số, nên sự khớp nhau của chúng không kiểm tra được gì. (c) $\lvert\zeta\rvert = 351/\sqrt{65^2 + 12^2} = 5{,}31$.
+(a) $(3 - 351)/65 = -5{,}35$. (b) Mỗi lần điều chỉnh dùng phần lớn các đại lượng vào của lần trước, cùng các phổ hiđrô và cùng bán kính của proton. Các giá trị chung đại lượng vào thì chung sai số, nên sự khớp nhau của chúng không kiểm tra được gì. (c) $\lvert\zeta\rvert = 351/\sqrt{65^2 + 12^2} = 5{,}31$.
 :::
 
 ::: answer exr:sys-tails
@@ -144,5 +144,5 @@ Mỗi nửa góp một nửa tỉ lệ của riêng nó. Với nửa có độ l
 :::
 
 ::: solution exr:sys-kj
-(a) Vôn quy ước nhỏ hơn vôn SI theo thừa số $K_\mathrm{J}/K_\mathrm{J\text{-}90}$, vì $K_\mathrm{J\text{-}90}$ lớn hơn giá trị đúng $1{,}067 \times 10^{-7}$ lần giá trị của nó. Vậy pin có $1{,}018 \times (1 + 1{,}067 \times 10^{-7})$ V $= 1{,}018\,000\,109$ V, nhiều hơn 0,109 µV. (b) $V^2$ tăng $2 \times 1{,}067 \times 10^{-7}$ và $R$ tăng $1{,}78 \times 10^{-8}$, nên công suất tăng $1{,}96 \times 10^{-7}$. (c) Hai hiệu ứng tái tạo vôn và ôm tốt hơn nhiều so với khả năng liên hệ chúng với SI. Mọi phòng thí nghiệm nhận cùng một kết quả từ các giá trị quy ước, và sự thống nhất đó quan trọng hơn độ lệch nhỏ.
+(a) Vôn quy ước lớn hơn vôn SI theo thừa số $K_\mathrm{J\text{-}90}/K_\mathrm{J}$, vì $K_\mathrm{J\text{-}90}$ lớn hơn giá trị đúng $1{,}067 \times 10^{-7}$ lần giá trị của nó. Vậy pin có $1{,}018 \times (1 + 1{,}067 \times 10^{-7})$ V $= 1{,}018\,000\,109$ V, nhiều hơn 0,109 µV. (b) $V^2$ tăng $2 \times 1{,}067 \times 10^{-7}$ và $R$ tăng $1{,}78 \times 10^{-8}$, nên công suất tăng $1{,}96 \times 10^{-7}$. (c) Hai hiệu ứng tái tạo vôn và ôm tốt hơn nhiều so với khả năng liên hệ chúng với SI. Mọi phòng thí nghiệm nhận cùng một kết quả từ các giá trị quy ước, và sự thống nhất đó quan trọng hơn độ lệch nhỏ.
 :::

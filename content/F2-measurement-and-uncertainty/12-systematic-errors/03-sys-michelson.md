@@ -48,7 +48,7 @@ Michelson's 100 values in air, as printed, in km/s from 299 600 to 300 100, agai
 
 So something changed from day to day, and the 100 values are not independent. Treat each day as one reading instead. The 18 daily means give $u = 58.6/\sqrt{18}$ km/s $= \qty{13.8}{km/s}$, nearly twice the value of @ex:sys-michelson. Even so, the result is still 11 of these from $c$.
 
-Michelson looked for such effects himself, by the first test of @sec:sys-finding. He sorted his values by the radius, the rate of the mirror, the temperature and the quality of the image [@michelson1880, p. 139]. The 54 sets with a radius of 28.5 feet gave 299 870 km/s, and the 46 with 33.3 feet gave 299 830 km/s. The difference is 45 km/s, three times its standard uncertainty. But the second radius was used only in the later days. A change of condition that coincides with a change of day cannot be told from it.
+Michelson looked for such effects himself, by the first test of @sec:sys-finding. He sorted his values by the radius, the rate of the mirror, the temperature and the quality of the image [@michelson1880, p. 139]. The 54 sets with a radius of 28.5 feet gave 299 873 km/s, and the 46 with 33.3 feet gave 299 828 km/s. The difference is 45 km/s, three times its standard uncertainty. But the second radius was used only in the later days. A change of condition that coincides with a change of day cannot be told from it.
 
 ## The correction he missed
 

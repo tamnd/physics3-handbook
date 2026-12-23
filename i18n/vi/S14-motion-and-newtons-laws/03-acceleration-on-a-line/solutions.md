@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-motion-and-newtons-laws/03-acceleration-on-a-line/solutions.md
-source_hash: "f79af0d5"
+source_hash: "62a69910"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,13 +37,13 @@ reviewed_by: ""
 ::: answer chk:acc-equations
 1. @eq:acc-v2, $v^2 = v_0^2 + 2a\,\Delta x$. Phương trình này không chứa $t$, đại lượng mà bạn không biết.
 2. Với @eq:acc-v, $v = \qty{2.0}{m/s} + \qty{0.50}{m/s^2} \times \qty{4.0}{s} = \qty{4.0}{m/s}$.
-3. Không. Bốn phương trình chỉ đúng khi gia tốc không đổi. Hãy vẽ đồ thị vận tốc - thời gian và tìm diện tích dưới nó, chẳng hạn bằng các dải mỏng như trong @fig:acc-strips.
+3. Không. Bốn phương trình chỉ đúng khi gia tốc không đổi. Hãy vẽ đồ thị vận tốc theo thời gian và tìm diện tích dưới nó, chẳng hạn bằng các dải mỏng như trong @fig:acc-strips.
 :::
 
 ::: answer chk:acc-stopping
 1. $\qty{26.82}{m/s} \times \qty{0.67}{s} = \qty{18.0}{m}$. Bảng cho \qty{18}{m}.
 2. $(\qty{20}{m/s})^2 / (2 \times \qty{5.0}{m/s^2}) = \qty{40}{m}$. Từ \qty{10}{m/s} thì quãng đường là $(\qty{10}{m/s})^2 / (2 \times \qty{5.0}{m/s^2}) = \qty{10}{m}$, chỉ bằng một phần tư.
-3. Quãng đường phản xạ tăng gấp đôi, vì nó tỉ lệ với $v$. Quãng đường phanh tăng gấp bốn, vì nó tỉ lệ với $v^2$. Tổng là tổng của hai phần, nên nó tăng lên một số lần nằm giữa 2 và 4, nếu thời gian phản xạ và gia tốc hãm không đổi.
+3. Quãng đường phản xạ tăng gấp đôi, vì nó tỉ lệ với $v$. Quãng đường phanh tăng gấp bốn, vì nó tỉ lệ với $v^2$. Tổng là tổng của hai phần. Vì vậy nó tăng lên một số lần nằm giữa 2 và 4, nếu thời gian phản xạ và gia tốc hãm không đổi.
 :::
 
 ::: answer chk:acc-ramp-lab
@@ -91,7 +91,7 @@ D: các chấm đi sang trái, nên $v < 0$. Các khoảng cách nhỏ dần, n�
 
 (b) $a = \Delta v / \Delta t = \qty{-10}{m/s} / \qty{0.050}{s} = \qty{-200}{m/s^2}$. Gia tốc hướng ra xa tường, theo chiều mà tường đẩy quả bóng.
 
-(c) Bạn ấy đã trừ các tốc độ, mà tốc độ thì không có dấu. Quả bóng trước hết mất \qty{6.0}{m/s} hướng vào tường, rồi được thêm \qty{4.0}{m/s} hướng ra xa tường, nên tổng cộng vận tốc của nó thay đổi $\qty{6.0}{m/s} + \qty{4.0}{m/s} = \qty{10}{m/s}$. Kiểm tra: một quả bóng dừng hẳn ở tường chỉ thay đổi vận tốc \qty{6.0}{m/s}, còn một quả bóng bật lại thì thay đổi nhiều hơn.
+(c) Bạn ấy đã trừ các tốc độ, mà tốc độ thì không có dấu. Quả bóng trước hết mất \qty{6.0}{m/s} hướng vào tường, rồi được thêm \qty{4.0}{m/s} hướng ra xa tường. Vậy tổng cộng vận tốc của nó thay đổi $\qty{6.0}{m/s} + \qty{4.0}{m/s} = \qty{10}{m/s}$. Kiểm tra: một quả bóng dừng hẳn ở tường chỉ thay đổi vận tốc \qty{6.0}{m/s}. Quả bóng bật lại thì thay đổi nhiều hơn.
 :::
 
 ::: answer exr:acc-graph-read
@@ -125,13 +125,13 @@ D: các chấm đi sang trái, nên $v < 0$. Các khoảng cách nhỏ dần, n�
 :::
 
 ::: solution exr:acc-match
-Độ dốc của mỗi đồ thị vị trí - thời gian là vận tốc, nên hãy so sánh độ dốc của (d), (e) và (f) với độ cao của (a), (b) và (c).
+Độ dốc của mỗi đồ thị vị trí theo thời gian là vận tốc. Vì vậy hãy so sánh độ dốc của (d), (e) và (f) với độ cao của (a), (b) và (c).
 
-(a) Vận tốc không đổi và dương, nên đồ thị vị trí - thời gian có cùng một độ dốc dương ở mọi chỗ. Đó là đường thẳng (e).
+(a) Vận tốc không đổi và dương, nên đồ thị vị trí theo thời gian có cùng một độ dốc dương ở mọi chỗ. Đó là đường thẳng (e).
 
-(b) Vận tốc bắt đầu từ 0 và tăng dần. Đồ thị vị trí - thời gian bắt đầu nằm ngang rồi dốc dần lên, nên nó cong lên: (f).
+(b) Vận tốc bắt đầu từ 0 và tăng dần. Đồ thị vị trí theo thời gian bắt đầu nằm ngang rồi dốc dần lên, nên nó cong lên: (f).
 
-(c) Vận tốc bắt đầu dương rồi giảm về 0. Đồ thị vị trí - thời gian bắt đầu dốc rồi thoải dần, cho đến khi tiếp tuyến của nó nằm ngang ở cuối: (d). Kiểm tra: trong (d) vị trí không bao giờ giảm, vì vận tốc trong (c) không bao giờ âm.
+(c) Vận tốc bắt đầu dương rồi giảm về 0. Đồ thị vị trí theo thời gian bắt đầu dốc rồi thoải dần, cho đến khi tiếp tuyến của nó nằm ngang ở cuối: (d). Kiểm tra: trong (d) vị trí không bao giờ giảm, vì vận tốc trong (c) không bao giờ âm.
 :::
 
 ::: answer exr:acc-train
@@ -139,7 +139,7 @@ D: các chấm đi sang trái, nên $v < 0$. Các khoảng cách nhỏ dần, n�
 :::
 
 ::: solution exr:acc-train
-(a) Tăng tốc mất $t = \qty{20}{m/s} / \qty{0.50}{m/s^2} = \qty{40}{s}$, và phanh mất $t = \qty{20}{m/s} / \qty{1.0}{m/s^2} = \qty{20}{s}$. Đồ thị đi lên theo một đường thẳng từ 0 đến \qty{20}{m/s} lúc \qty{40}{s}, nằm ngang đến \qty{100}{s}, rồi đi xuống theo một đường thẳng về 0 lúc \qty{120}{s}.
+(a) Tăng tốc mất $t = \qty{20}{m/s} / \qty{0.50}{m/s^2} = \qty{40}{s}$, và phanh mất $t = \qty{20}{m/s} / \qty{1.0}{m/s^2} = \qty{20}{s}$. Đồ thị đi lên theo một đường thẳng từ 0 đến \qty{20}{m/s} lúc \qty{40}{s} và nằm ngang đến \qty{100}{s}. Sau đó nó đi xuống theo một đường thẳng về 0 lúc \qty{120}{s}.
 
 (b) $\qty{40}{s} + \qty{60}{s} + \qty{20}{s} = \qty{120}{s}$.
 
@@ -165,7 +165,7 @@ D: các chấm đi sang trái, nên $v < 0$. Các khoảng cách nhỏ dần, n�
 
 (b) Dùng @eq:acc-x với $\Delta x = \qty{2.4}{m}$: $2{,}4 = 3{,}0\,t - 0{,}6\,t^2$, với $t$ tính bằng giây. Chuyển mọi số hạng về một vế và chia cho 0,6: $t^2 - 5t + 4 = 0$. Phương trình này phân tích được thành $(t - 1)(t - 4) = 0$, nên $t = \qty{1.0}{s}$ hoặc $t = \qty{4.0}{s}$. Cả hai nghiệm đều sau lúc xuất phát, nên cả hai đều là đáp số. Bóng đi qua điểm cách \qty{2.4}{m} theo chiều lên dốc một lần khi đi lên và một lần nữa khi lăn xuống.
 
-(c) Với @eq:acc-v: lúc \qty{1.0}{s}, $v = \qty{3.0}{m/s} - \qty{1.2}{m/s^2} \times \qty{1.0}{s} = +\qty{1.8}{m/s}$, hướng lên dốc. Lúc \qty{4.0}{s}, $v = \qty{3.0}{m/s} - \qty{1.2}{m/s^2} \times \qty{4.0}{s} = \qty{-1.8}{m/s}$, hướng xuống dốc. Kiểm tra: bóng có cùng tốc độ ở cùng một điểm khi đi lên và khi lăn xuống, và nó ở điểm cao nhất lúc $t = \qty{3.0}{m/s} / \qty{1.2}{m/s^2} = \qty{2.5}{s}$, đúng giữa hai thời điểm đó.
+(c) Với @eq:acc-v: lúc \qty{1.0}{s}, $v = \qty{3.0}{m/s} - \qty{1.2}{m/s^2} \times \qty{1.0}{s} = +\qty{1.8}{m/s}$, hướng lên dốc. Lúc \qty{4.0}{s}, $v = \qty{3.0}{m/s} - \qty{1.2}{m/s^2} \times \qty{4.0}{s} = \qty{-1.8}{m/s}$, hướng xuống dốc. Kiểm tra: bóng có cùng tốc độ ở cùng một điểm khi đi lên và khi lăn xuống. Bóng ở điểm cao nhất lúc $t = \qty{3.0}{m/s} / \qty{1.2}{m/s^2} = \qty{2.5}{s}$, đúng giữa hai thời điểm đó.
 :::
 
 ::: answer exr:acc-catch-up
@@ -173,7 +173,7 @@ D: các chấm đi sang trái, nên $v < 0$. Các khoảng cách nhỏ dần, n�
 :::
 
 ::: hint exr:acc-catch-up
-Đặt $x = 0$ ở chỗ đèn và $t = 0$ lúc đèn chuyển xanh. Viết vị trí của mỗi xe theo $t$ và cho hai biểu thức bằng nhau: một nghiệm là lúc xuất phát. Với câu (b), vẽ cả hai đồ thị vận tốc - thời gian trên cùng một hệ trục. Khi hai xe có cùng độ dịch chuyển, tam giác dưới đường của ô tô có cùng diện tích với hình chữ nhật dưới đường của người đi xe đạp.
+Đặt $x = 0$ ở chỗ đèn và $t = 0$ lúc đèn chuyển xanh. Viết vị trí của mỗi xe theo $t$ và cho hai biểu thức bằng nhau: một nghiệm là lúc xuất phát. Với câu (b), vẽ cả hai đồ thị vận tốc theo thời gian trên cùng một hệ trục. Hai xe có cùng độ dịch chuyển khi hai diện tích bằng nhau. Đó là tam giác dưới đường của ô tô và hình chữ nhật dưới đường của người đi xe đạp.
 :::
 
 ::: answer exr:acc-think
@@ -183,7 +183,7 @@ D: các chấm đi sang trái, nên $v < 0$. Các khoảng cách nhỏ dần, n�
 ::: solution exr:acc-think
 (a) Ô tô giữ nguyên tốc độ trong lúc người lái xe phản xạ, nên quãng đường phản xạ là $v t_r = \qty{22.35}{m/s} \times \qty{0.67}{s} = \qty{15.0}{m}$. Bảng cho \qty{15}{m}.
 
-(b) $v t_r = \qty{22.35}{m/s} \times \qty{2.0}{s} = \qty{44.7}{m}$. Ô tô đi gần \qty{45}{m} trước khi phanh bắt đầu tác dụng, gần bằng cả quãng đường dừng xe của bảng ở tốc độ này, \qty{53}{m}.
+(b) $v t_r = \qty{22.35}{m/s} \times \qty{2.0}{s} = \qty{44.7}{m}$. Ô tô đi gần \qty{45}{m} trước khi phanh bắt đầu tác dụng. Quãng đường này gần bằng cả quãng đường dừng xe của bảng ở tốc độ này, \qty{53}{m}.
 :::
 
 ::: answer exr:acc-stop-graph
@@ -209,7 +209,7 @@ D: các chấm đi sang trái, nên $v < 0$. Các khoảng cách nhỏ dần, n�
 
 (b) Bảng cho \qty{18}{m}, \qty{55}{m} và \qty{73}{m}. Các dự đoán khớp đến \qty{1}{m}, đúng bằng mức làm tròn của bảng.
 
-(c) Người lái xe phải có cùng thời gian phản xạ ở cả hai tốc độ, và ô tô phải phanh với cùng gia tốc hãm không đổi, trên cùng mặt đường và trong cùng thời tiết. Các hệ số 3 và 9 chỉ đúng khi đó.
+(c) Người lái xe phải có cùng thời gian phản xạ ở cả hai tốc độ. Ô tô phải phanh với cùng gia tốc hãm không đổi, trên cùng mặt đường và trong cùng thời tiết. Các hệ số 3 và 9 chỉ đúng khi đó.
 :::
 
 ::: answer exr:acc-hazard
@@ -235,11 +235,11 @@ Chia mỗi quãng đường dừng xe cho tốc độ của nó: $\qty{12}{m} / 
 
 $$\qty{2.371}{s} - \qty{1.342}{s} = \frac{1}{2a} \times (\qty{22.35}{m/s} - \qty{8.94}{m/s})$$
 
-Vậy $1/(2a) = \qty{1.029}{s} / \qty{13.41}{m/s} = \qty{0.0767}{s^2/m}$ và $a = \qty{6.52}{m/s^2}$. Khi đó $t_r = \qty{1.342}{s} - \qty{0.0767}{s^2/m} \times \qty{8.94}{m/s} = \qty{0.66}{s}$. Đường xu hướng đi qua cả sáu hàng cho \qty{0.66}{s} và \qty{6.52}{m/s^2}. Hai hàng 30 mph và 70 mph trong @ex:acc-two-rows cho \qty{0.70}{s} và \qty{6.61}{m/s^2}: hai hàng cho các giá trị phụ thuộc vào việc bạn chọn hàng nào.
+Vậy $1/(2a) = \qty{1.029}{s} / \qty{13.41}{m/s} = \qty{0.0767}{s^2/m}$ và $a = \qty{6.52}{m/s^2}$. Khi đó $t_r = \qty{1.342}{s} - \qty{0.0767}{s^2/m} \times \qty{8.94}{m/s} = \qty{0.66}{s}$. Đường xu hướng đi qua cả sáu hàng cho \qty{0.66}{s} và \qty{6.52}{m/s^2}. Hai hàng 30 mph và 70 mph trong @ex:acc-two-rows cho \qty{0.70}{s} và \qty{6.61}{m/s^2}. Hai hàng cho các giá trị phụ thuộc vào việc bạn chọn hàng nào.
 :::
 
 ::: answer exr:acc-two-second
-(a) \qty{62.6}{m}, ngắn hơn \qty{96}{m} của bảng. (b) Xe phía trước cũng cần quãng đường phanh của nó; khi phanh như nhau, khoảng cách chỉ ngắn đi một quãng đường phản xạ, \qty{21}{m}, và còn lại khoảng \qty{42}{m}. (c) \qty{125}{m}.
+(a) \qty{62.6}{m}, ngắn hơn \qty{96}{m} của bảng. (b) Xe phía trước cũng cần quãng đường phanh. Khi phanh như nhau, khoảng cách chỉ ngắn đi một quãng đường phản xạ, \qty{21}{m}, nên còn lại khoảng \qty{42}{m}. (c) \qty{125}{m}.
 :::
 
 ::: hint exr:acc-two-second

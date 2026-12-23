@@ -6,9 +6,9 @@ title: Weight and apparent weight
 A person stands on a bathroom scale in a lift. (a) The lift starts to move up. (b) It moves up at a steady speed. (c) It slows down to stop at a floor. The thin arrow beside the lift is its acceleration. Look at the reading of the scale in each panel.
 :::
 
-Step on a bathroom scale in a lift and ride up. As the lift starts, the number on the scale goes up, and you feel heavier. In @fig:wgt-opening the scale under a person of \qty{60}{kg} shows \qty{67.3}{kg} as the lift starts up. While the lift moves up at a steady speed, the scale shows \qty{60.0}{kg}. As the lift slows down to stop, it shows \qty{52.7}{kg}. Her mass did not change, and the pull of the Earth on her did not change. So what does a scale measure?
+Step on a bathroom scale in a lift and ride up. As the lift starts, the number on the scale goes up, and you feel heavier. In @fig:wgt-opening the scale under a person of \qty{60}{kg} shows \qty{67.3}{kg} as the lift starts up. The scale shows \qty{60.0}{kg} while the lift moves up at a steady speed and \qty{52.7}{kg} as it slows down to stop. Her mass did not change, and the pull of the Earth on her did not change. So what does a scale measure?
 
-This chapter answers with the three laws of motion. It starts with the pull of the Earth on a body, its weight. Then it looks at the push of a floor or a table, which is called the normal force. A scale measures this push, not the weight and not the mass. The second law gives the push in a lift that speeds up or slows down, and in a lift that falls. The chapter ends with a lab in which a phone records a ride in a lift.
+This chapter answers with the three laws of motion, starting with the pull of the Earth on a body, its weight. Then it looks at the push of a floor or a table, which is called the normal force. A scale measures this push, not the weight and not the mass. The second law gives the push in a lift that speeds up or slows down, and in a lift that falls. The chapter ends with a lab in which a phone records a ride in a lift.
 
 ::: note {for=teachers}
 Goal: a scale reads the normal force, and the second law sets the normal force. Learners bring three wrong ideas: a still table cannot push; a surface always pushes with the weight; there is no gravity in orbit. How to help: use the bridging analogy of Clement [@clement1993]. Start from a book on a spring, which every learner agrees pushes up. Then go to a book on a flexible board, and last to a book on a table. Each step looks like the one before, and the table becomes a stiff spring. Ask for the Predict in the first lesson, as an interactive lecture demonstration [@sokoloff1997]. Keep the answers of the class on the board until @sec:wgt-lifts.
@@ -28,7 +28,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-This chapter uses free fall from Chapter 4 and the net force of Chapter 6. It also uses the second law of Chapter 7 and the force pairs and free-body diagrams of Chapter 8. Try the questions. If an answer is wrong, read again the place named after the question.
+This chapter uses free fall from Chapter 4 and the net force of Chapter 6. It also uses the second law of Chapter 7 and the force pairs and free-body diagrams of Chapter 8. Try the questions, and if an answer is wrong, read again the place named after the question.
 
 ::: check chk:wgt-ready
 1. A stone falls with no air to slow it. What are the size and the direction of its acceleration? (@sec:ffa-g)

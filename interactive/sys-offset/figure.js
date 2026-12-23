@@ -123,7 +123,7 @@ phbFigure("sys-offset", (function () {
       }
       out.push(tx("lab", XR + 8, YB + 4, it("n"), "start"));
       out.push(tx("num", XL - 6, YT - 10, it("x̄") + " − " + it("L") + " (mm)", "start"));
-      out.push(tx("num", 8, 262, it("b") + " = " + t.num(m.b, 2) + " mm, " + it("σ") + " = 1.5 mm", "start"));
+      out.push(tx("num", 8, 262, it("b") + " = " + t.num(m.b, 2) + " mm, " + it("σ") + " = " + t.num(1.5, 1) + " mm", "start"));
       out.push(tx("num", 8, 278, (vi ? "trung bình của " : "mean of ") + m.n + (vi ? " số đọc: " : " readings: ") +
         t.num(m.mean, 2) + " mm, ± 2" + it("u") + " = ± " + t.num(2 * m.u, 2) + " mm", "start"));
       out.push(tx("num", 8, 294, (vi ? "cách chiều dài thật " : "distance from the true length: ") +

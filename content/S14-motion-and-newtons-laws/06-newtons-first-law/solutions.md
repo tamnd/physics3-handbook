@@ -44,9 +44,9 @@ title: Solutions
 :::
 
 ::: answer chk:inr-coasting-lab
-1. The weight of the cart, down; the push of the carpet up on the wheels; the backward push of the carpet on the wheels; and the drag of the air. The last two point backward. The friction in the axles acts inside the cart, but it makes the backward push of the carpet larger.
+1. Four forces act: the weight of the cart, down, and the push of the carpet up on the wheels. The carpet also pushes back on the wheels, and the air drags on the cart. The last two point backward. The friction in the axles acts inside the cart, but it makes the backward push of the carpet larger.
 2. $t = \qty{0.65}{m/s} / \qty{0.097}{m/s^2} = \qty{6.7}{s}$.
-3. The table is not level. The cart slows down more when it rolls to the east, so it rolls uphill to the east: the table is higher at its east end. She uses the mean of the two values, $(0.13 + 0.07)/2 = \qty{0.10}{m/s^2}$, because the tilt adds to the slowing in one direction and takes away from it in the other.
+3. The table is not level. The cart slows down more when it rolls to the east, so it rolls uphill to the east. The table is higher at its east end. She uses the mean of the two values, $(0.13 + 0.07)/2 = \qty{0.10}{m/s^2}$. This is because the tilt adds to the slowing in one direction and takes away from it in the other.
 :::
 
 ## Problems
@@ -56,7 +56,7 @@ title: Solutions
 :::
 
 ::: solution exr:inr-which-forces
-For each force, find the body that it acts on. That is the second body in the name of the force: "the push of the hands *on the trolley*". The hands, the Earth and the floor each exert a force on the trolley: (a), (c), (e) and (h). The push of the trolley on her hands, (b), acts on the girl, as do her weight, (d), and the push of the floor up on her shoes, (f). The pull of the trolley on the Earth, (g), acts on the Earth. Chapter 8 pairs these forces up.
+For each force, find the body that it acts on. That is the second body in the name of the force: "the push of the hands *on the trolley*". The hands, the Earth and the floor each exert a force on the trolley: (a), (c), (e) and (h). The push of the trolley on her hands, (b), acts on the girl. So do her weight, (d), and the push of the floor up on her shoes, (f). The pull of the trolley on the Earth, (g), acts on the Earth. Chapter 8 pairs these forces up.
 :::
 
 ::: answer exr:inr-wardrobe
@@ -112,7 +112,7 @@ The parts are 500 north for 1200 east, that is 5 north for 12 east.
 
 (c) No. It stops \qty{2.6}{cm} from where it stood, far from the edge \qty{30}{cm} away.
 
-(d) The cloth speeds the plate up only while it slides under the plate. A fast pull makes this time short, so the change of velocity of the plate is small: the plate stays nearly at rest, by its inertia. A slow pull lets the friction act for longer, the plate gains more speed, and it can move along with the cloth.
+(d) The cloth speeds the plate up only while it slides under the plate. A fast pull makes this time short, so the change of velocity of the plate is small. By its inertia, the plate stays nearly at rest. A slow pull lets the friction act for longer, the plate gains more speed, and it can move along with the cloth.
 
 (e) Smooth silk. Its friction on the plate is smaller, so the plate gains less speed in the same time. A rough cloth gives a larger friction and drags the plate with it.
 :::
@@ -138,7 +138,7 @@ The parts are 500 north for 1200 east, that is 5 north for 12 east.
 :::
 
 ::: solution exr:inr-train-toy
-(a) The wheels of the toy are free, so the net force on it along the track is close to zero. It stays at rest relative to the carriage, so the first law holds in the carriage: the carriage is an inertial frame in this time. A carriage at rest and a carriage that moves at a steady velocity give the same result, so you cannot tell from the toy whether the train moves.
+(a) The wheels of the toy are free, so the net force on it along the track is close to zero. It stays at rest relative to the carriage, so the first law holds in the carriage: the carriage is an inertial frame in this time. A carriage at rest and a carriage that moves at a steady velocity give the same result. So you cannot tell from the toy whether the train moves.
 
 (b) From the track, the net force on the toy along the track is still zero, so the toy keeps its velocity. The toy moves back relative to the carriage, so the carriage moves ahead of the toy: the train speeds up.
 
@@ -170,7 +170,7 @@ about half a metre. With a hand from \qty{0.5}{m} to \qty{1.0}{m} high and a bra
 :::
 
 ::: hint exr:inr-cabin-test
-(a) Use the test of @sec:inr-frames: a body with a zero net force keeps its velocity in an inertial frame. A hanging lamp or a glass of water also shows a tilt when the ship rolls or speeds up. (b) A frame that moves at a steady velocity relative to an inertial frame is inertial too, so no test inside the cabin can tell it from a frame at rest. Newton wrote this as the fifth corollary to his laws; the Notes of this chapter say more. (c) The body starts at rest relative to the cabin, so @eq:acc-x gives $a = 2\Delta x / t^2$. (d) On the smoothest surface of the lab, the cart slows down at about \qty{0.1}{m/s^2}. Compare this with (c).
+(a) Use the test of @sec:inr-frames: a body with a zero net force keeps its velocity in an inertial frame. A hanging lamp or a glass of water also shows a tilt when the ship rolls or speeds up. (b) A frame that moves at a steady velocity relative to an inertial frame is inertial too. So no test inside the cabin can tell it from a frame at rest. Newton wrote this as the fifth corollary to his laws; the Notes of this chapter say more. (c) The body starts at rest relative to the cabin, so @eq:acc-x gives $a = 2\Delta x / t^2$. (d) On the smoothest surface of the lab, the cart slows down at about \qty{0.1}{m/s^2}. Compare this with (c).
 :::
 
 ::: answer exr:inr-tug-of-war
@@ -197,7 +197,7 @@ about half a metre. With a hand from \qty{0.5}{m} to \qty{1.0}{m} high and a bra
 (c) The two pulls are at a right angle, so by @eq:inr-net-right, with $F$ the size of each pull,
 $$ \sqrt{F^2 + F^2} = \qty{19.62}{N} , \qquad 2F^2 = (\qty{19.62}{N})^2 , \qquad F = \frac{\qty{19.62}{N}}{\sqrt{2}} = \qty{13.9}{N} . $$
 
-(d) Draw the sum of the pulls as an arrow $19.62/5 = \qty{3.9}{cm}$ long, straight up. From its tail draw a line at 45° from the vertical, to one side, and from its head a line at 45° to the other side, with a protractor. They meet at a right angle. Each of the two sides measures about \qty{2.8}{cm}, which is $2.8 \times 5 = \qty{14}{N}$.
+(d) Draw the sum of the pulls as an arrow $19.62/5 = \qty{3.9}{cm}$ long, straight up. From its tail, draw a line at 45° from the vertical to one side, with a protractor. From its head, draw a line at 45° to the other side. They meet at a right angle. Each of the two sides measures about \qty{2.8}{cm}, which is $2.8 \times 5 = \qty{14}{N}$.
 
 (e) $2 \times \qty{13.87}{N} = \qty{27.7}{N}$, more than the weight. The two pulls point in different directions. Their sideways parts cancel each other and do not help to hold the lamp up. The sizes of two forces add up to the size of their sum only when the forces point the same way.
 :::
@@ -267,5 +267,5 @@ in the direction 80 north for 150 east, that is 8 north for 15 east.
 :::
 
 ::: hint exr:inr-voyager-drop
-(a) Divide the fall of the speed in each period by 5 years. (b) For example, $(39.921 + 58.086)/2$ for the first period. (c) If the pull falls as $1/r^2$, a distance 3.20 times larger gives a pull $3.20^2$ times smaller; compare each rule with the ratio of (a). The speeds of the data set are relative to the Sun, and the Sun itself moves a little as the planets pull on it. This adds a small wiggle to the drop of each year, so do not expect an exact match. (d) Turn the distance into kilometres and the time into seconds, then divide.
+(a) Divide the fall of the speed in each period by 5 years. (b) For example, $(39.921 + 58.086)/2$ for the first period. (c) If the pull falls as $1/r^2$, a distance 3.20 times larger gives a pull $3.20^2$ times smaller. Compare each rule with the ratio of (a). The speeds of the data set are relative to the Sun, and the Sun itself moves a little as the planets pull on it. This adds a small wiggle to the drop of each year, so do not expect an exact match. (d) Turn the distance into kilometres and the time into seconds, then divide.
 :::

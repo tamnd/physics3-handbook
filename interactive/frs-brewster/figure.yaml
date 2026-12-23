@@ -1,0 +1,96 @@
+# E3, chapter 6, fig:frs-lab-setup. The lab of Brewster's angle with a laptop screen (lab:frs-brewster-screen),
+# computed from the Fresnel formulas, not simulated. As the caption asks, the reader raises and lowers the eye (the
+# height h above the glass, at x = 40 cm from O, so tan theta_1 = x / h) and turns the polarizer (its axis at phi
+# from the vertical); the index of the glass can be set too. The reflection through the polarizer is darkest at
+# theta_B = arctan n with the axis vertical. At the start values, h = 26.75 cm (the mean of the simulated readings),
+# phi = 0 and n = 1.52, theta_1 = 56.2 degrees, as in the still picture figs/E3/e3-06-lab-setup.py.
+inputs:
+  - key: h
+    label:
+      en: "Height of the eye above the glass, <var>h</var> (cm)"
+      vi: "Độ cao của mắt so với tấm kính, <var>h</var> (cm)"
+    min: 20
+    max: 40
+    step: 0.05
+    start: 26.75
+  - key: phi
+    label:
+      en: "Axis of the polarizer from the vertical, <var>φ</var> (degrees)"
+      vi: "Trục kính phân cực so với phương thẳng đứng, <var>φ</var> (độ)"
+    min: 0
+    max: 180
+    step: 1
+    start: 0
+  - key: n
+    label:
+      en: "Index of the glass, <var>n</var>"
+      vi: "Chiết suất của tấm kính, <var>n</var>"
+    min: 1.3
+    max: 1.8
+    step: 0.01
+    start: 1.52
+readout:
+  - key: th1
+    label:
+      en: "angle of incidence <var>θ</var><sub>1</sub>"
+      vi: "góc tới <var>θ</var><sub>1</sub>"
+    unit: "°"
+    digits: 1
+  - key: thB
+    label:
+      en: "Brewster's angle <var>θ</var><sub>B</sub>"
+      vi: "góc Brewster <var>θ</var><sub>B</sub>"
+    unit: "°"
+    digits: 1
+  - key: Rs
+    label:
+      en: "reflectance <var>R</var><sub>s</sub>"
+      vi: "độ phản xạ <var>R</var><sub>s</sub>"
+    unit: ""
+    digits: 4
+  - key: Rp
+    label:
+      en: "reflectance <var>R</var><sub>p</sub>"
+      vi: "độ phản xạ <var>R</var><sub>p</sub>"
+    unit: ""
+    digits: 4
+  - key: B
+    label:
+      en: "seen through the polarizer"
+      vi: "nhìn qua kính phân cực"
+    unit: ""
+    digits: 4
+say:
+  dark:
+    en: "θ₁ is close to Brewster's angle and the polarizer passes p light, so the reflection is nearly dark. This is the height to read."
+    vi: "θ₁ gần góc Brewster và kính phân cực cho ánh sáng p đi qua, nên ảnh phản xạ gần như tối hẳn. Đây là độ cao cần đọc."
+  pdim:
+    en: "The polarizer passes p light, but θ₁ is far from Brewster's angle and some p light still reflects. Move the eye up or down until the reflection is darkest."
+    vi: "Kính phân cực cho ánh sáng p đi qua, nhưng θ₁ còn xa góc Brewster nên vẫn có một ít ánh sáng p phản xạ. Đưa mắt lên hoặc xuống cho tới khi ảnh phản xạ tối nhất."
+  s:
+    en: "The polarizer passes s light, which reflects at every height: the reflection stays bright."
+    vi: "Kính phân cực cho ánh sáng s đi qua, mà ánh sáng s phản xạ ở mọi độ cao: ảnh phản xạ vẫn sáng."
+  mix:
+    en: "The polarizer passes a mix of s and p light. Turn it until the reflection is darkest; its axis is then vertical."
+    vi: "Kính phân cực cho đi qua một hỗn hợp ánh sáng s và p. Xoay nó cho tới khi ảnh phản xạ tối nhất; khi đó trục của nó thẳng đứng."
+# The values come from the formulas of figure.js and match the text: for n = 1.52, theta_B = 56.659 degrees,
+# R_p = 0.000725 at exactly 54 degrees (the check at h = 29 cm, 54.058 degrees, gives 0.000695), R_s about
+# 0.15 near theta_B; the mean height 26.75 cm
+# gives theta_1 = 56.227 degrees; h = 26 cm gives 56.976 degrees and h = 29 cm gives 54.058 degrees.
+checks:
+  - in: {h: 26.75, phi: 0, n: 1.52}
+    out: {th1: 56.22737377105256, thB: 56.659292653523, Rs: 0.15362503269763822, Rp: 0.000021234149156351282,
+          B: 0.000010617074578175641, say: dark}
+  - in: {h: 29, phi: 0, n: 1.52}
+    out: {th1: 54.057888128617655, Rs: 0.13940475350219533, Rp: 0.0006954585341511511, say: dark}
+  - in: {h: 26, phi: 0, n: 1.52}
+    out: {th1: 56.97613244420336, Rp: 0.000011843828848771188, say: dark}
+  - in: {h: 26.75, phi: 90, n: 1.52}
+    out: {B: 0.07681251634881911, say: s}
+  - in: {h: 26.75, phi: 45, n: 1.52}
+    out: {B: 0.03841156671169864, say: mix}
+  - in: {h: 20, phi: 0, n: 1.52}
+    out: {th1: 63.434948822922, Rs: 0.21752422029395413, Rp: 0.007486725377086463, say: pdim}
+  - in: {h: 26.75, phi: 0, n: 1.5}
+    out: {thB: 56.309932474020215, Rp: 7.4908967869738e-7, say: dark}
+

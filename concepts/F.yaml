@@ -230,11 +230,37 @@
     en: [blast waves]
   home: F1/10-self-similarity/03-ssm-blast
   prerequisites: [self-similar-solution, buckingham-pi-theorem]
+- id: lucas-washburn-law
+  term:
+    en: law of Lucas and Washburn
+    vi: định luật Lucas và Washburn
+  home: F1/10-self-similarity/04-ssm-rising-liquids
+  prerequisites: [self-similar-solution, laplace-pressure, contact-angle]
+- id: tanner-law
+  term:
+    en: law of Tanner
+    vi: định luật Tanner
+  home: F1/10-self-similarity/04-ssm-rising-liquids
+  prerequisites: [self-similar-solution, contact-angle]
+- id: intermediate-asymptotic
+  term:
+    en: intermediate asymptotic
+    vi: tiệm cận trung gian
+  forms:
+    en: [intermediate asymptotics]
+  home: F1/10-self-similarity/05-ssm-limits
+  prerequisites: [self-similar-solution]
+- id: self-similarity-second-kind
+  term:
+    en: self-similarity of the second kind
+    vi: tự đồng dạng loại hai
+  home: F1/10-self-similarity/05-ssm-limits
+  prerequisites: [self-similar-solution, dimensionless-group]
 - id: bond-number
   term:
     en: Bond number
     vi: số Bond
-  home: F1/11-physics-estimates
+  home: F1/11-physics-estimates/01-phe-capillary
   prerequisites: [capillary-length, dimensionless-group]
 - id: weisskopf-estimate
   term:
@@ -242,8 +268,20 @@
     vi: ước lượng Weisskopf
   forms:
     en: [Weisskopf estimates]
-  home: F1/11-physics-estimates
+  home: F1/11-physics-estimates/03-phe-atoms
   prerequisites: [order-of-magnitude]
+- id: tates-law
+  term:
+    en: Tate's law
+    vi: định luật Tate
+  home: F1/11-physics-estimates/01-phe-capillary
+  prerequisites: [surface-tension, weight]
+- id: yield-stress
+  term:
+    en: yield stress
+    vi: giới hạn chảy
+  home: F1/11-physics-estimates/02-phe-mountains
+  prerequisites: [stress, pressure]
 - id: unit-check
   term:
     en: unit check
@@ -1100,14 +1138,16 @@
 - id: mode-decay-rate
   term:
     en: decay rate of a mode
+    vi: tốc độ tắt dần của mode
   forms:
     en: [decay rates of the modes]
-  home: F4/07-separation
+  home: F4/07-separation/01-sep-modes
   prerequisites: [mode-shape]
 - id: steady-plus-transient
   term:
     en: steady state plus transient
-  home: F4/07-separation
+    vi: trạng thái dừng cộng phần quá độ
+  home: F4/07-separation/03-sep-ends
   prerequisites: [mode-decay-rate]
 - id: weighted-orthogonality
   term:

@@ -1,0 +1,74 @@
+# T1, chapter 10, fig:fre-minimum. 0.010 mol of an ideal gas in a cylinder of 10 cm^2 carries a block of the mass m under
+# air at 101.325 kPa. The load presses with p1 = 101.325 kPa + m g/A. At the height h of the piston U = p1 A h, and the
+# entropy term, counted from its value at 20 cm, is -T S = -n R T ln(h/20 cm). F = U - T S is lowest at h0 = n R T/(p1 A).
+# At 25 °C and 2.3 kg the curves are those of the still picture, figs/T1/t1-10-minimum.py.
+inputs:
+  - key: h
+    label:
+      en: "Height of the piston, in cm"
+      vi: "Độ cao của pit-tông, theo cm"
+    min: 5
+    max: 40
+    step: 0.5
+    start: 32
+  - key: q
+    label:
+      en: "Temperature of the room, in °C"
+      vi: "Nhiệt độ của phòng, theo °C"
+    min: 0
+    max: 200
+    step: 5
+    start: 25
+  - key: m
+    label:
+      en: "Mass of the block and the piston, in kg"
+      vi: "Khối lượng của khối nặng và pit-tông, theo kg"
+    min: 0
+    max: 10
+    step: 0.1
+    start: 2.3
+readout:
+  - key: U
+    label:
+      en: "Energy U"
+      vi: "Năng lượng U"
+    unit: "J"
+    digits: 1
+  - key: ts
+    label:
+      en: "Entropy term −TS"
+      vi: "Số hạng entropy −TS"
+    unit: "J"
+    digits: 1
+  - key: F
+    label:
+      en: "Helmholtz energy F"
+      vi: "Năng lượng Helmholtz F"
+    unit: "J"
+    digits: 1
+  - key: h0
+    label:
+      en: "Height at which F is lowest"
+      vi: "Độ cao mà F thấp nhất"
+    unit: "cm"
+    digits: 1
+say:
+  low:
+    en: "The gas presses harder than the load. If you let go, the block rises, and F falls."
+    vi: "Khí đẩy mạnh hơn tải. Nếu bạn buông ra, khối nặng đi lên và F giảm."
+  high:
+    en: "The load presses harder than the gas. If you let go, the block sinks, and F falls."
+    vi: "Tải ép mạnh hơn khí. Nếu bạn buông ra, khối nặng đi xuống và F giảm."
+  rest:
+    en: "Here F is lowest and the forces balance. The block stays. Now warm the room, or change the block."
+    vi: "Ở đây F thấp nhất và các lực cân bằng. Khối nặng nằm yên. Bây giờ hãy làm căn phòng ấm lên, hoặc đổi khối nặng."
+checks:
+  # ex:fre-piston: the lowest F at 20 cm in the cool room and at 25 cm at 100 °C
+  - in: {h: 20}
+    out: {U: 24.7776, ts: 0, F: 24.7776, h0: 20.00966219130747, say: rest}
+  - in: {h: 25, q: 100}
+    out: {h0: 25.043117379461286, say: rest}
+  - in: {h: 10}
+    out: {U: 12.3888, ts: 17.182820757664835, F: 29.57162075766484, say: low}
+  - in: {h: 40}
+    out: {U: 49.5552, ts: -17.182820757664835, F: 32.37237924233517, say: high}

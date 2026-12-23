@@ -1,5 +1,5 @@
 # The labels of figs/F1/f1-10-spread.py in Vietnamese.
 'root mean square of $x$': 'căn quân phương của $x$'
-'slope 1/2': 'độ dốc 1/2'
+'slope 1/2': 'hệ số góc 1/2'
 'simulated, 2000 walkers': 'mô phỏng, 2000 phần tử'
-'A graph on log axes of the root mean square distance, from 2 to 60 up, against the number of steps N, from 5 to 2000 across, marked simulated, 2000 walkers. Seven dots at 10, 20, 50, 100, 200, 500 and 1000 steps rise from about 3 to about 31. A straight line in the accent, marked slope 1/2, runs through them.': 'Đồ thị trên các trục logarit của khoảng cách căn quân phương, từ 2 đến 60 theo chiều dọc, theo số bước N, từ 5 đến 2000 theo chiều ngang, ghi mô phỏng, 2000 phần tử. Bảy chấm tại 10, 20, 50, 100, 200, 500 và 1000 bước đi lên từ khoảng 3 tới khoảng 31. Một đường thẳng màu nhấn, ghi độ dốc 1/2, chạy qua chúng.'
+'A graph on log axes of the root mean square distance, from 2 to 60 up, against the number of steps N, from 5 to 2000 across, marked simulated, 2000 walkers. Seven dots at 10, 20, 50, 100, 200, 500 and 1000 steps rise from about 3 to about 31. A straight line in the accent, marked slope 1/2, runs through them.': 'Đồ thị trên các trục logarit của khoảng cách căn quân phương, từ 2 đến 60 theo chiều dọc, theo số bước N, từ 5 đến 2000 theo chiều ngang, ghi mô phỏng, 2000 phần tử. Bảy chấm tại 10, 20, 50, 100, 200, 500 và 1000 bước đi lên từ khoảng 3 tới khoảng 31. Một đường thẳng màu nhấn, ghi hệ số góc 1/2, chạy qua chúng.'

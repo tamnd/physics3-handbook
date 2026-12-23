@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-09-stiff.py in Vietnamese.
+'high E, 0.254 mm': 'E cao, 0.254 mm'
+'steel low E, 0.995 mm': 'E trầm bằng thép, 0.995 mm'
+? 'A graph of the frequency of mode n over n times the fundamental, from 0.98 to 1.18, against n from 0 to 10. Dots for the high E string lie on a flat line at 1 for all ten modes. Dots for a plain steel wire tuned to low E start near 1 and climb faster and faster, to about 1.15 at mode 10. The two rows are labelled high E, 0.254 mm and steel low E, 0.995 mm.'
+: 'Một đồ thị của tần số của mode n chia cho n lần tần số cơ bản, từ 0,98 tới 1,18, theo n từ 0 tới 10. Các chấm của dây E cao nằm trên một đường phẳng ở mức 1 với cả mười mode. Các chấm của một sợi thép trơn lên ở E trầm bắt đầu gần 1 và leo lên ngày càng nhanh, tới khoảng 1,15 ở mode 10. Hai hàng có nhãn E cao, 0,254 mm và E trầm bằng thép, 0,995 mm.'

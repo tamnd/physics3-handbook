@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S14-motion-and-newtons-laws/11-drag-and-terminal-speed/notes.md
-source_hash: "9502d60a"
+source_hash: "9ed692c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Năm 1949, Ross Gunn và Gilbert Kinzer đo tốc độ giới hạn của các 
 
 ## Ứng dụng ngày nay
 
-Dù được chế tạo để có thừa số cản lớn. Tán dù hướng về phía không khí một diện tích lớn, và hứng không khí trong vòm của nó. Tán của dù thể thao được làm để mở ra trong vài giây. Nhờ vậy lực cản không tăng quá nhanh và không giật mạnh người nhảy dù.
+Chiếc dù được chế tạo để có thừa số cản lớn. Tán dù hướng về phía không khí một diện tích lớn, và hứng không khí trong vòm của nó. Tán của dù thể thao mở ra trong vài giây, để lực cản không tăng quá nhanh và giật mạnh người nhảy dù.
 
 Các hãng ô tô thử xe trong ống khí động. Ở tốc độ trên đường cao tốc, lực cản là phần lớn sức cản mà động cơ phải thắng. Đầu xe bo tròn, gầm xe phẳng nhẵn và gương chiếu hậu có hình dạng tính toán kĩ đều làm $b$ nhỏ đi, nên tiết kiệm nhiên liệu. Các tay đua xe đạp chạy thành hàng, sát sau nhau. Người đi sau gặp không khí đã chuyển động cùng cả nhóm, nên chịu lực cản nhỏ hơn và đỡ tốn sức [@wilson2020].
 
