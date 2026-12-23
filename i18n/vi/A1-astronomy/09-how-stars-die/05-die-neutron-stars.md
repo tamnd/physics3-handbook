@@ -1,7 +1,7 @@
 ---
 title: Sao neutron và sao xung
 source: content/A1-astronomy/09-how-stars-die/05-die-neutron-stars.md
-source_hash: d06e67eb
+source_hash: 22ba285a
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -32,8 +32,8 @@ Một thìa cà phê chứa $\qty{6.6e17}{kg/m^3} \times \qty{5e-6}{m^3} = \qty{
 
 @fig:die-density-ladder đặt các khối lượng riêng này trên cùng một thang. Mỗi bậc đi lên từ nước tới Mặt Trời, tới sao lùn trắng rồi sao neutron là một lần ép. Bậc cuối cùng biến cả ngôi sao thành một hạt nhân khổng lồ.
 
-::: figure fig:die-density-ladder {fig=a1-09-density-ladder width=1}
-Khối lượng riêng trung bình của vật chất, từ nước tới sao neutron, trên thang logarit tính bằng kilôgam trên mét khối. Nước, đá, Mặt Trời nói chung, tâm Mặt Trời, Sirius B, một hạt nhân nguyên tử và một sao neutron $1.4\,M_\odot$ bán kính $\qty{10}{km}$. Mỗi vạch đi lên là đặc hơn mười lần.
+::: figure fig:die-density-ladder {fig=a1-09-density-ladder width=0.5}
+Khối lượng riêng trung bình của vật chất, từ nước tới sao neutron, trên thang logarit tính bằng kilôgam trên mét khối. Các mốc là nước, Mặt Trời nói chung [@prsa2016], tâm Mặt Trời [@vinyoles2017], Sirius B [@bond2017], hạt nhân nguyên tử [@krane1988] và sao neutron $1.4\,M_\odot$ bán kính $\qty{12}{km}$. Giữa sao lùn trắng và hạt nhân là một quãng trống 140 triệu lần.
 :::
 
 ## Sao xung đầu tiên
@@ -41,7 +41,7 @@ Khối lượng riêng trung bình của vật chất, từ nước tới sao ne
 Nguồn của các xung mà Jocelyn Bell tìm thấy được đặt tên CP 1919, và những nguồn loại này về sau được gọi là **sao xung**. Hewish, Bell và các đồng nghiệp công bố nó vào tháng 2 năm 1968 [@hewish1968]. Họ nghĩ các xung có thể đến từ dao động của một sao lùn trắng hoặc một sao neutron. @fig:die-first-pulsar vẽ lại bản ghi tháng 11 năm 1967.
 
 ::: figure fig:die-first-pulsar {fig=a1-09-first-pulsar width=1}
-Các xung của CP 1919, nay là PSR B1919+21, ghi ở Cambridge ngày 28 tháng 11 năm 1967, vẽ lại theo @hewish1968. Các vạch chia bên dưới cách nhau một giây. Mỗi xung chỉ kéo dài một phần nhỏ của chu kì 1,337 giây, và độ cao các xung khác nhau, nhưng thời điểm của chúng vẫn đều nhịp.
+Sơ đồ các xung của CP 1919, nay là PSR B1919+21, theo bản ghi ngày 28 tháng 11 năm 1967 trong @hewish1968. Mỗi xung chỉ kéo dài một phần nhỏ của chu kì 1,337 giây. Độ cao các xung khác nhau, nhưng thời điểm của chúng vẫn đều nhịp.
 :::
 
 Cuối năm 1968, người ta tìm thấy xung từ Tinh vân Con Cua [@staelin1968], và chẳng bao lâu đo được chu kì của chúng, chỉ $\qty{33}{ms}$ [@richards1969]. Điều đó loại bỏ sao lùn trắng. Một vật quay hay dao động ba mươi lần mỗi giây phải nhỏ, và sao lùn trắng không thể quay nhanh như vậy mà không văng ra từng mảnh. @ex:die-breakup đưa ra con số.
@@ -60,20 +60,20 @@ Với sao neutron, $GM = \qty{1.86e20}{m^3/s^2}$, và $P \geq 2\pi \sqrt{(\qty{1
 Sao lùn trắng không thể quay nhanh hơn khoảng một vòng mỗi bảy giây, chậm hơn xa so với ba mươi vòng mỗi giây. Sao neutron có thể quay hơn hai nghìn vòng mỗi giây. Sao xung nhanh nhất từng biết quay 716 vòng mỗi giây [@hessels2006].
 :::
 
-Năm 1968, Thomas Gold lập luận rằng sao xung là những sao neutron đang quay [@gold1968]. Ông dự đoán sao xung mất năng lượng, nên chu kì của nó phải dài ra chậm rãi. Chỉ vài tháng sau, người ta thấy chu kì của sao xung Con Cua dài thêm khoảng 36 nano giây mỗi ngày [@richards1969]. Một ngôi sao dao động sẽ giữ nguyên chu kì. Bức tranh của Gold là bức tranh ta vẫn dùng ngày nay.
+Năm 1968, Thomas Gold lập luận rằng sao xung là những sao neutron đang quay [@gold1968]. Ông dự đoán sao xung mất năng lượng, nên chu kì của nó phải dài ra chậm rãi. Chỉ vài tháng sau, người ta thấy chu kì của sao xung Con Cua dài thêm khoảng 36 nanô giây mỗi ngày [@richards1969]. Một ngôi sao dao động sẽ giữ nguyên chu kì. Bức tranh của Gold là bức tranh ta vẫn dùng ngày nay.
 
 ## Ngọn hải đăng
 
-Sao neutron có từ trường mạnh, bị ép lại cùng ngôi sao trong cú sụp đổ. Từ $P$ và $\dot P$, từ trường của sao xung Con Cua tính ra cỡ $\qty{4e8}{T}$ [@lorimer2004]. Từ trường ở bề mặt Trái Đất khoảng $\qty{5e-5}{T}$, yếu hơn gần $10^{13}$ lần. Các hạt nhanh tuôn ra dọc theo hai cực từ và phát ra hai chùm sóng vô tuyến hẹp. Trục từ nghiêng so với trục quay. Vì thế các chùm tia quét quanh bầu trời, như chùm sáng của ngọn hải đăng. Mỗi lần một chùm quét qua Trái Đất, ta thấy một xung. Ánh sáng không bật tắt; ta chỉ thấy nó khi nó chĩa vào ta.
+Sao neutron có từ trường mạnh, bị ép lại cùng ngôi sao trong cú sụp đổ. Từ $P$ và $\dot P$, từ trường của sao xung Con Cua tính ra cỡ $\qty{4e8}{T}$ [@lorimer2004]. Từ trường ở bề mặt Trái Đất khoảng $\qty{5e-5}{T}$, yếu hơn gần $10^{13}$ lần. Các hạt nhanh tuôn ra dọc theo hai cực từ và phát ra hai chùm sóng vô tuyến hẹp. Trục từ nghiêng so với trục quay. Vì thế các chùm tia quét quanh bầu trời, như chùm sáng của ngọn hải đăng (@fig:die-lighthouse). Mỗi lần một chùm quét qua Trái Đất, ta thấy một xung. Ánh sáng không bật tắt; ta chỉ thấy nó khi nó chĩa vào ta.
 
 ::: figure fig:die-lighthouse {fig=a1-09-lighthouse width=1 interactive=die-lighthouse}
-Mô hình ngọn hải đăng của sao xung. (a) Sao neutron quay quanh trục của nó, và hai chùm tia đi ra dọc theo trục từ, trục này nghiêng. (b) Mỗi lần một chùm quét qua Trái Đất, một xung tới nơi. Nếu các chùm tia không quét qua Trái Đất, ta không thấy xung nào. Trong bản hình động, bạn đặt độ nghiêng và hướng của Trái Đất, rồi xem dãy xung thay đổi.
+Mô hình ngọn hải đăng của sao xung. (a) Sao neutron quay quanh trục của nó, và hai chùm tia đi ra dọc theo trục từ, trục này nghiêng. (b) Mỗi lần một chùm quét qua Trái Đất, một xung tới nơi. Nếu các chùm tia không quét qua Trái Đất, ta không thấy xung nào. Trong bản hình động, bạn đặt chu kì, độ nghiêng và hướng của Trái Đất, rồi xem dãy xung thay đổi; độ rộng của các chùm tia lấy theo @rankin1993.
 :::
 
 Vậy ta chỉ thấy những sao xung có chùm tia quét qua Trái Đất. Hiện đã biết hơn ba nghìn sao xung [@manchester2005]. @fig:die-ppdot xếp chúng theo chu kì và theo tốc độ chu kì dài ra.
 
-::: figure fig:die-ppdot {fig=a1-09-ppdot width=1}
-Các sao xung đã biết theo chu kì $P$ và tốc độ $\dot P$ mà chu kì dài ra, cả hai trên thang logarit, theo danh mục ATNF [@manchester2005]. Phần lớn nằm trong một đám mây với chu kì gần một giây. Sao xung Con Cua còn trẻ, quay nhanh và chậm lại nhanh. Các sao xung mili giây ở góc dưới bên trái quay nhanh nhất và chậm lại ít nhất; phần lớn nằm trong hệ sao đôi.
+::: figure fig:die-ppdot {fig=a1-09-ppdot width=0.8}
+Các sao xung đã biết theo chu kì $P$ và tốc độ $\dot P$ mà chu kì dài ra, cả hai trên thang logarit, với 2898 sao xung của danh mục ATNF đã đo được $\dot P$ [@manchester2005]. Các đường nét đứt đánh dấu tuổi đặc trưng từ $10^3$ đến $10^9$ năm. Phần lớn sao xung nằm trong một đám mây với chu kì gần một giây, như CP 1919. Sao xung Con Cua còn trẻ, quay nhanh và chậm lại nhanh. Các sao xung mili giây ở góc dưới bên trái quay nhanh nhất và chậm lại ít nhất; phần lớn nằm trong hệ sao đôi.
 :::
 
 ## Sao xung Con Cua quay chậm dần
@@ -110,7 +110,7 @@ $$ {#eq:die-characteristic-age}
 
 ## Hai sao xung quay quanh nhau
 
-Năm 2003, người ta tìm thấy một sao xung chu kì $\qty{22.7}{ms}$ trên quỹ đạo chỉ 2,4 giờ quanh một sao neutron khác [@burgay2003]. Một năm sau, sao đồng hành cũng được thấy phát xung, với chu kì $\qty{2.8}{s}$ [@lyne2004]. Đó là cặp sao xung duy nhất từng biết, sao xung kép PSR J0737$-$3039.
+Năm 2003, người ta tìm thấy một sao xung chu kì $\qty{22.7}{ms}$ trên quỹ đạo chỉ 2,4 giờ quanh một sao neutron khác [@burgay2003]. Một năm sau, sao đồng hành cũng được thấy phát xung, với chu kì $\qty{2.8}{s}$ [@lyne2004]. Đó là cặp sao xung duy nhất từng biết, sao xung kép PSR J0737-3039.
 
 Mỗi sao xung là một chiếc đồng hồ chuyển động nhanh trong trường hấp dẫn mạnh. Xung của nó tới sớm hay muộn một chút khi nó đi quanh quỹ đạo, nên quỹ đạo đo được tới vài mét. Quỹ đạo co lại khoảng 7 milimét mỗi ngày [@kramer2021]. Hai ngôi sao mất năng lượng vì sóng hấp dẫn, những gợn sóng của không gian mà @sec:die-black-holes sẽ gặp lại. Thuyết tương đối rộng của Einstein dự đoán quỹ đạo như vậy phải co nhanh đến đâu, và tốc độ đo được khớp với dự đoán tới cỡ một phần mười nghìn [@kramer2021]. Khoảng 85 triệu năm nữa hai ngôi sao sẽ va vào nhau [@burgay2003]. Những va chạm như vậy tạo ra một phần các nguyên tố nặng của @sec:die-supernovae.
 

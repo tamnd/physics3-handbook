@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/09-how-stars-die/solutions.md
-source_hash: 98773559
+source_hash: d9384ddb
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -197,6 +197,10 @@ nên $\beta = G M^{2/3} (2 m_\mathrm{p})^{4/3} / (\hbar c)$. Theo @eq:die-chandr
 
 ::: answer exr:die-neutrino-mass
 (a) $\qty{5.15e12}{s}$, chừng 163 000 năm. (b) Chừng 2,3 s. (c) Chừng 17 eV. (d) Các neutrino rời lõi trong vài giây, không phải cùng một lúc.
+:::
+
+::: hint exr:die-neutrino-mass
+Ở (a), lấy khoảng cách chia cho $c$ là đủ, vì neutrino đi gần bằng tốc độ ánh sáng. Ở (b), lấy hiệu của hai giá trị $\Delta t$. Ở (c), neutrino chậm nhất và nhanh nhất phải tới cách nhau không quá 13 s.
 :::
 
 ::: solution exr:die-neutrino-mass

@@ -195,6 +195,10 @@ so $\beta = G M^{2/3} (2 m_\mathrm{p})^{4/3} / (\hbar c)$. By @eq:die-chandrasek
 (a) $\qty{5.15e12}{s}$, about 163 000 years. (b) About 2.3 s. (c) About 17 eV. (d) The neutrinos leave over a few seconds, not at one moment.
 :::
 
+::: hint exr:die-neutrino-mass
+For (a), the distance divided by $c$ is close enough, since the neutrinos move at nearly the speed of light. For (b), take the difference of two values of $\Delta t$. For (c), the slowest and the fastest neutrinos must arrive at most 13 s apart.
+:::
+
 ::: solution exr:die-neutrino-mass
 (a) $t = 50\,000 \times \qty{3.086e16}{m} / \const{c} = \qty{5.15e12}{s}$, or 163 000 years. (b) Each neutrino falls behind light by its own $\Delta t$, so the gap is
 $$ \frac{t}{2} (mc^2)^2 \left( \frac{1}{E_1^2} - \frac{1}{E_2^2} \right) = \frac{\qty{5.15e12}{s}}{2} \times (\qty{1e-5}{MeV})^2 \times \left( \frac{1}{100} - \frac{1}{900} \right) \unit{MeV^{-2}} = \qty{2.3}{s} . $$

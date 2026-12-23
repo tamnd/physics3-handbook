@@ -21,7 +21,7 @@ Siêu tân tinh, sao xung và lỗ đen nằm xa ngoài đời sống hằng ng�
 :::
 
 ::: misconception mis:die-pulsar-blinks (Sao xung bật tắt ánh sáng của nó)
-"Sao xung nhấp nháy như một ngọn đèn." Nó phát sáng liên tục, theo hai chùm hẹp quay cùng ngôi sao. Ta thấy một xung mỗi lần một chùm quét qua Trái Đất, như con tàu thấy ánh đèn của ngọn hải đăng, @fig:die-lighthouse. Chỉ một vật đang quay mới giữ nhịp chính xác đến thế. Sao xung đầu tiên giữ chu kì tới chữ số thập phân thứ tám [@hewish1968], và sao xung Con Cua chỉ chậm đi 36 nano giây mỗi ngày [@richards1969]. Một sao xung có chùm không bao giờ quét qua Trái Đất vẫn ở đó, nhưng ta không thấy nó phát xung, @sec:die-neutron-stars.
+"Sao xung nhấp nháy như một ngọn đèn." Nó phát sáng liên tục, theo hai chùm hẹp quay cùng ngôi sao. Ta thấy một xung mỗi lần một chùm quét qua Trái Đất, như con tàu thấy ánh đèn của ngọn hải đăng, @fig:die-lighthouse. Chỉ một vật đang quay mới giữ nhịp chính xác đến thế. Sao xung đầu tiên giữ chu kì tới chữ số thập phân thứ tám [@hewish1968], và sao xung Con Cua chỉ chậm đi 36 nanô giây mỗi ngày [@richards1969]. Một sao xung có chùm không bao giờ quét qua Trái Đất vẫn ở đó, nhưng ta không thấy nó phát xung, @sec:die-neutron-stars.
 :::
 
 ::: misconception mis:die-supernova-birth (Siêu tân tinh là một ngôi sao mới)

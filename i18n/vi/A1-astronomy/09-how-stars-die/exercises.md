@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/09-how-stars-die/exercises.md
-source_hash: 307fa036
+source_hash: 8cf5270e
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -85,7 +85,7 @@ Sao xung nhanh nhất từng biết quay 716 vòng mỗi giây [@hessels2006]. (
 :::
 
 ::: exercise exr:die-double-pulsar (Quỹ đạo của sao xung kép) {level=2 kind=computation}
-Hai sao neutron của PSR J0737$-$3039 có khối lượng $1.338\,M_\odot$ và $1.249\,M_\odot$, và quay quanh nhau mỗi $\qty{8835}{s}$ [@kramer2021]. (a) Tìm bán trục lớn của quỹ đạo bằng @eq:kepler-third-law, theo mét và theo bán kính Mặt Trời. (b) Tìm tốc độ trên quỹ đạo, $2\pi a/P$, theo phần của $c$. (c) Quỹ đạo co lại chừng 7 mm mỗi ngày (@sec:die-neutron-stars). Với tốc độ đó, bao lâu thì nó co lại hết? (d) Thuyết tương đối rộng cho biết tốc độ co tăng theo $a^{-3}$, nên thời gian còn lại bằng một phần tư đáp số ở (c). So với 85 triệu năm ở @sec:die-neutron-stars.
+Hai sao neutron của PSR J0737-3039 có khối lượng $1.338\,M_\odot$ và $1.249\,M_\odot$, và quay quanh nhau mỗi $\qty{8835}{s}$ [@kramer2021]. (a) Tìm bán trục lớn của quỹ đạo bằng @eq:kepler-third-law, theo mét và theo bán kính Mặt Trời. (b) Tìm tốc độ trên quỹ đạo, $2\pi a/P$, theo phần của $c$. (c) Quỹ đạo co lại chừng 7 mm mỗi ngày (@sec:die-neutron-stars). Với tốc độ đó, bao lâu thì nó co lại hết? (d) Thuyết tương đối rộng cho biết tốc độ co tăng theo $a^{-3}$, nên thời gian còn lại bằng một phần tư đáp số ở (c). So với 85 triệu năm ở @sec:die-neutron-stars.
 :::
 
 ## Lỗ đen

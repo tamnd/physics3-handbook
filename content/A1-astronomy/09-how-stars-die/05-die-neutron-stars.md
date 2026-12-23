@@ -28,8 +28,8 @@ A teaspoon holds $\qty{6.6e17}{kg/m^3} \times \qty{5e-6}{m^3} = \qty{3.3e12}{kg}
 
 @fig:die-density-ladder puts these densities on one scale. Each step up from water to the Sun, to a white dwarf and to a neutron star is a squeeze. The last step makes the whole star a single giant nucleus.
 
-::: figure fig:die-density-ladder {fig=a1-09-density-ladder width=1}
-The mean density of matter, from water to a neutron star, on a log scale in kilograms per cubic metre. Water, rock, the Sun as a whole, the centre of the Sun, Sirius B, an atomic nucleus and a neutron star of $1.4\,M_\odot$ and $\qty{10}{km}$. Each mark up is ten times denser.
+::: figure fig:die-density-ladder {fig=a1-09-density-ladder width=0.5}
+The mean density of matter, from water to a neutron star, on a log scale in kilograms per cubic metre. The marks are water, the Sun as a whole [@prsa2016], the centre of the Sun [@vinyoles2017], Sirius B [@bond2017], an atomic nucleus [@krane1988] and a neutron star of $1.4\,M_\odot$ and $\qty{12}{km}$. A gap of 140 million times lies between the white dwarf and the nucleus.
 :::
 
 ## The first pulsar
@@ -37,7 +37,7 @@ The mean density of matter, from water to a neutron star, on a log scale in kilo
 The source of Jocelyn Bell's pulses was named CP 1919, and sources of this kind came to be called **pulsars**. Hewish, Bell and their colleagues reported the first in February 1968 [@hewish1968]. They thought the pulses might come from the vibrations of a white dwarf or a neutron star. @fig:die-first-pulsar redraws the record of November 1967.
 
 ::: figure fig:die-first-pulsar {fig=a1-09-first-pulsar width=1}
-The pulses of CP 1919, now PSR B1919+21, as recorded at Cambridge on 28 November 1967, redrawn after @hewish1968. The ticks below are one second apart. Each pulse lasts a small part of the period of 1.337 seconds, and they vary in height, but their times keep step.
+A sketch of the pulses of CP 1919, now PSR B1919+21, after the record of 28 November 1967 in @hewish1968. Each pulse lasts a small part of the period of 1.337 seconds. The pulses vary in height, but their times keep step.
 :::
 
 In late 1968 pulses were found from the Crab Nebula [@staelin1968], and their period was soon measured, only $\qty{33}{ms}$ [@richards1969]. That ruled out white dwarfs. Something that turns or vibrates thirty times a second must be small, and a white dwarf cannot turn that fast without flying apart. @ex:die-breakup puts numbers on it.
@@ -60,16 +60,16 @@ Thomas Gold argued in 1968 that pulsars are turning neutron stars [@gold1968]. H
 
 ## The lighthouse
 
-A neutron star has a strong magnetic field, squeezed with the star in its collapse. From $P$ and $\dot P$ the field of the Crab pulsar comes out near $\qty{4e8}{T}$ [@lorimer2004]. The field at the surface of the Earth is about $\qty{5e-5}{T}$, nearly $10^{13}$ times weaker. Fast particles stream out along the magnetic poles and send out two narrow beams of radio waves. The magnetic axis is tilted from the axis of turning. So the beams sweep around the sky, like the beam of a lighthouse. Each time a beam crosses the Earth, we see a pulse. The light does not switch on and off; we see it only when it points at us.
+A neutron star has a strong magnetic field, squeezed with the star in its collapse. From $P$ and $\dot P$ the field of the Crab pulsar comes out near $\qty{4e8}{T}$ [@lorimer2004]. The field at the surface of the Earth is about $\qty{5e-5}{T}$, nearly $10^{13}$ times weaker. Fast particles stream out along the magnetic poles and send out two narrow beams of radio waves. The magnetic axis is tilted from the axis of turning. So the beams sweep around the sky, like the beam of a lighthouse (@fig:die-lighthouse). Each time a beam crosses the Earth, we see a pulse. The light does not switch on and off; we see it only when it points at us.
 
 ::: figure fig:die-lighthouse {fig=a1-09-lighthouse width=1 interactive=die-lighthouse}
-The lighthouse model of a pulsar. (a) The neutron star turns about its axis, and two beams leave along its magnetic axis, which is tilted. (b) Each time a beam sweeps across the Earth, a pulse arrives. If the beams miss the Earth, we see no pulses at all. In the moving version you set the tilt and the direction of the Earth, and watch the pulse train change.
+The lighthouse model of a pulsar. (a) The neutron star turns about its axis, and two beams leave along its magnetic axis, which is tilted. (b) Each time a beam sweeps across the Earth, a pulse arrives. If the beams miss the Earth, we see no pulses at all. In the moving version you set the period, the tilt and the direction of the Earth, and watch the pulse train change; the width of the beams follows @rankin1993.
 :::
 
 So we see only the pulsars whose beams sweep across the Earth. More than three thousand are known [@manchester2005]. @fig:die-ppdot shows them by their period and by how fast the period grows.
 
-::: figure fig:die-ppdot {fig=a1-09-ppdot width=1}
-Known pulsars by their period $P$ and the rate $\dot P$ at which it grows, both on log scales, from the ATNF catalogue [@manchester2005]. Most lie in a cloud with periods near one second. The Crab is young, fast and slows quickly. The millisecond pulsars at the lower left turn fastest and slow least; most are in binaries.
+::: figure fig:die-ppdot {fig=a1-09-ppdot width=0.8}
+Known pulsars by their period $P$ and the rate $\dot P$ at which it grows, both on log scales, for the 2898 pulsars of the ATNF catalogue with a measured $\dot P$ [@manchester2005]. The dashed lines mark characteristic ages of $10^3$ to $10^9$ years. Most pulsars lie in a cloud with periods near one second, like CP 1919. The Crab is young, fast and slows quickly. The millisecond pulsars at the lower left turn fastest and slow least; most are in binaries.
 :::
 
 ## The Crab slows down
@@ -106,7 +106,7 @@ This is the characteristic age. It is also the time that the pulsar would need t
 
 ## Two pulsars in orbit
 
-In 2003 a pulsar with a period of $\qty{22.7}{ms}$ was found in an orbit of only 2.4 hours around another neutron star [@burgay2003]. A year later the companion was seen to pulse too, with a period of $\qty{2.8}{s}$ [@lyne2004]. It is the only known pair of pulsars, the double pulsar PSR J0737$-$3039.
+In 2003 a pulsar with a period of $\qty{22.7}{ms}$ was found in an orbit of only 2.4 hours around another neutron star [@burgay2003]. A year later the companion was seen to pulse too, with a period of $\qty{2.8}{s}$ [@lyne2004]. It is the only known pair of pulsars, the double pulsar PSR J0737-3039.
 
 Each pulsar is a clock in fast motion in strong gravity. Its pulses arrive a little early or late as it moves around the orbit, so the orbit can be measured to a few metres. The orbit shrinks by about 7 millimetres a day [@kramer2021]. The two stars lose energy to gravitational waves, ripples of space that @sec:die-black-holes meets again. Einstein's general relativity predicts how fast such an orbit must shrink, and the measured rate agrees with it to about one part in ten thousand [@kramer2021]. In about 85 million years the two stars will collide [@burgay2003]. Such collisions make some of the heavy elements of @sec:die-supernovae.
 

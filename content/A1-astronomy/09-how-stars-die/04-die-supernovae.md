@@ -16,10 +16,10 @@ Fewer electrons means less pressure. At the same time the heat breaks some iron 
 
 The fall takes less than a second. The outer part of the core falls at up to about $\qty{70000}{km/s}$, nearly a quarter of the speed of light [@carroll2007]. A core a few thousand kilometres across shrinks to a ball a few tens of kilometres across. Its protons have become neutrons, and it is now a young neutron star, the subject of @sec:die-neutron-stars.
 
-The fall stops when the centre reaches the density of an atomic nucleus, about $\qty{2e17}{kg/m^3}$ [@carroll2007]. There the nuclei touch, and the matter becomes stiff. The inner core overshoots a little and springs back, and the gas still falling in hits it. A shock wave forms and runs outward. @fig:die-collapse shows the steps.
+The fall stops when the centre reaches the density of an atomic nucleus, about $\qty{2e17}{kg/m^3}$ [@carroll2007]. There the nuclei touch, and the matter becomes stiff. The inner core overshoots to about twice that, $\qty{4e17}{kg/m^3}$ to $\qty{5e17}{kg/m^3}$, and springs back [@woosley2005]. The gas still falling in hits it. A shock wave forms and runs outward. @fig:die-collapse shows the steps.
 
 ::: figure fig:die-collapse {fig=a1-09-collapse width=1}
-The collapse of an iron core in four steps, not to scale. (a) The iron core, a few thousand kilometres across, at the centre of the onion of @fig:die-onion. (b) The core loses its pressure and falls in, in less than a second. (c) The centre reaches the density of a nucleus, stiffens and springs back, and a shock wave runs outward. (d) Neutrinos from the hot new neutron star heat the gas behind the shock and push it through the star.
+The collapse of an iron core in four steps, not to scale. (a) The iron core, of about $1.5\,M_\odot$ and about as large as the Earth, at the centre of the onion of @fig:die-onion. (b) The core loses its pressure and falls in, in less than a second. (c) The centre reaches the density of a nucleus, stiffens and springs back, and a shock wave runs outward. (d) Neutrinos from the hot new neutron star heat the gas behind the shock and push it through the star. The numbers follow @woosley2005.
 :::
 
 In the models the shock does not get far by itself [@janka2012]. It spends its energy breaking up the iron that falls through it, and it stalls 100 to 200 kilometres from the centre. The neutrinos start it again. The new neutron star is so hot that it pours out neutrinos. A small part of them is caught in the gas behind the shock, and heats it. The heated gas pushes the shock outward again, and it runs through the whole star. How exactly this happens is still worked out with large computer models.
@@ -35,7 +35,7 @@ $$ {#eq:die-collapse-energy}
 For a ball of the same density everywhere, a careful sum gives three fifths of this. The rough form is enough here, because the radius before the fall is a hundred times larger and adds almost nothing.
 
 ::: example ex:die-collapse-energy (The energy of a collapsing core)
-A core of $1.4\,M_\odot$ collapses into a ball of radius $\qty{10}{km}$. Estimate the energy that it gives up, and compare it with all the light of the Sun over its life of ten billion years.
+The inner $1.4\,M_\odot$ of the core collapses into a neutron star of radius $\qty{10}{km}$ [@woosley2005]. Estimate the energy that it gives up, and compare it with all the light of the Sun over its life of ten billion years.
 
 $M = 1.4 \times \qty{1.989e30}{kg} = \qty{2.78e30}{kg}$. Then
 $$
@@ -52,10 +52,10 @@ Almost all of this energy leaves as neutrinos. The gas that is thrown out carrie
 
 Old photographs of the Large Magellanic Cloud showed the star that exploded, Sanduleak $-69^\circ\,202$. It was a blue supergiant of about $20\,M_\odot$ [@arnett1989]. The Cloud is about 50 kiloparsecs away [@pietrzynski2019], so its light and its neutrinos had travelled for about 160 000 years.
 
-Two detectors caught the neutrinos. Kamiokande II, a tank of water in a mine in Japan, recorded 11 events within 13 seconds [@hirata1987]. They began at 7:35:35 UT on 23 February, give or take a minute. The IMB detector, in a salt mine in Ohio, recorded 8 events within 6 seconds, at the same time within the errors of its clock [@bionta1987]. In each event a neutrino hit a particle in the water and sent it off at high speed, and the tank saw its flash. The energies were 7.5 to 36 MeV in Kamiokande and 20 to 40 MeV in IMB. Nineteen neutrinos were the first ever caught from outside the Solar System. @fig:die-sn1987a puts them beside the light of the star.
+Two detectors caught the neutrinos. Kamiokande II, a tank of water in a mine in Japan, recorded 11 events within 13 seconds [@hirata1987]. They began at 7:35:35 UT on 23 February, give or take a minute. The IMB detector, in a salt mine in Ohio, recorded 8 events within 6 seconds, at the same time within the errors of its clock [@bionta1987]. In each event a neutrino hit a particle in the water and sent it off at high speed, and the tank saw its flash. The energies were 7.5 to 36 MeV in Kamiokande and 19 to 39 MeV in IMB. Nineteen neutrinos were the first ever caught from outside the Solar System. @fig:die-sn1987a shows each event with its energy.
 
 ::: figure fig:die-sn1987a {fig=a1-09-sn1987a width=1}
-SN 1987A. (a) The neutrino events of Kamiokande II and IMB against the time after the first event, with the energy of each, from @hirata1987 and @bionta1987. (b) The brightness of the star in the visible over its first year. It rose for nearly three months, then faded at a steady rate.
+The neutrinos of SN 1987A: the energy of each event against the time after the first event at its detector, 11 at Kamiokande II [@hirata1987] and 8 at IMB [@bionta1987], as listed by @fiorillo2023.
 :::
 
 The number and the energies of the events fit a burst of a few times $\qty{1e46}{J}$, as the collapse of a core into a neutron star predicts [@arnett1989]. @ex:die-sn1987a-neutrinos shows why so few were caught out of so many.
@@ -79,7 +79,7 @@ A neutron star should be left at the centre, but for decades none was seen. In 2
 Astronomers sort supernovae by their spectra. Those with lines of hydrogen are type II, and those without are type I [@carroll2007]. SN 1987A showed hydrogen. A type II supernova is a **core-collapse supernova**, the collapse of a massive star that still has its envelope of hydrogen. The guest star of 1054, which opened this chapter, was one too, and the Crab Nebula is its remnant [@hester2008]. @fig:die-crab-1054 shows where it stood among the stars of the Bull.
 
 ::: figure fig:die-crab-1054 {fig=a1-09-crab-1054 width=0.8}
-The place of the guest star of 1054 in the sky, at the tip of a horn of the Bull, where the Crab Nebula is today. The Chinese record put the guest star near zeta Tauri [@stephenson2002].
+The place of the guest star of 1054 in the sky, at the tip of a horn of the Bull, where the Crab Nebula is today. The Chinese record put the guest star near zeta Tauri [@stephenson2002]. The stars are placed from the Bright Star Catalogue [@hoffleit1991].
 :::
 
 The nebula is still growing. If we measure how fast, we can run it backwards to its start.
@@ -87,7 +87,7 @@ The nebula is still growing. If we measure how fast, we can run it backwards to 
 ::: example ex:die-crab-age (The age of the Crab Nebula from its growth)
 In late 1969 the Crab Nebula was 290 by 420 arcseconds across. Its edges moved outward at 0.175 and 0.253 arcseconds a year along the short and the long axis [@trimble1973]. If the gas has always moved at this speed, when did it start?
 
-Along the short axis the edge is $\qty{145}{arcsec}$ from the centre. At $\qty{0.175}{arcsec}$ a year it took $145 / 0.175 = 829$ years. Along the long axis, $210 / 0.253 = 830$ years. Both give a start about 830 years before 1969.9, around the year 1140.
+Along the short axis the edge is 145 arcseconds from the centre. At 0.175 arcseconds a year it took $145 / 0.175 = 829$ years. Along the long axis, $210 / 0.253 = 830$ years. Both give a start about 830 years before 1969.9, around the year 1140.
 :::
 
 The answer is not 1054. It is near, but later by about 90 years. The gas has sped up since the explosion. The pulsar at the centre blows out a wind of fast particles that pushes the gas from inside [@hester2008]. @sec:die-neutron-stars finds the power of that wind.
@@ -96,7 +96,7 @@ The answer is not 1054. It is near, but later by about 90 years. The gas has spe
 
 Not every supernova is a collapse. A white dwarf in a close binary can pull gas off its companion, or merge with a second white dwarf [@maoz2014]. Its mass grows towards the Chandrasekhar limit of @sec:die-white-dwarfs, and its centre heats as it shrinks. Near the limit, carbon ignites at the centre.
 
-In an ordinary star that would be harmless. The core would heat, expand and cool, and the burning would slow. But a white dwarf is held up by its electrons, not by its heat, as in the helium flash of @sec:die-giants. The burning heats the star without making it expand, and the heat speeds the burning. In about a second the burning runs through the whole star, and it blows apart. Nothing is left behind.
+In an ordinary star that would be harmless. The core would heat, expand and cool, and the burning would slow. But a white dwarf is held up by its electrons, not by its heat, as in the helium flash of @sec:die-giants. The burning heats the star without making it expand, and the heat speeds the burning. In about a second the burning runs through the whole star, and it blows apart (@fig:die-type-ia). Nothing is left behind.
 
 ::: figure fig:die-type-ia {fig=a1-09-type-ia width=0.8}
 A type Ia supernova. (a) A white dwarf pulls gas off a companion star, and its mass grows towards $1.44\,M_\odot$. (b) Carbon ignites at the centre, and the burning runs through the star. (c) The star blows apart and leaves nothing behind.

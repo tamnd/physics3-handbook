@@ -1,7 +1,7 @@
 ---
 title: Lỗ đen, cái nhìn đầu tiên
 source: content/A1-astronomy/09-how-stars-die/06-die-black-holes.md
-source_hash: 68a27599
+source_hash: 9bcec38e
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -34,8 +34,8 @@ Muốn thành lỗ đen, Mặt Trời phải co lại thành một quả cầu r
 
 $R_\mathrm{S}$ tăng tỉ lệ với khối lượng. @fig:die-rs-mass vẽ nó cho Trái Đất, Mặt Trời và lỗ đen ở tâm thiên hà của chúng ta, cạnh kích thước thật của từng vật.
 
-::: figure fig:die-rs-mass {fig=a1-09-rs-mass width=1 interactive=die-schwarzschild}
-Bán kính Schwarzschild theo khối lượng, trên thang logarit: một đường thẳng, $R_\mathrm{S} = 2GM/c^2$. Các điểm đánh dấu Trái Đất, Mặt Trời, một sao neutron $1.4\,M_\odot$, Cygnus X-1 và Sgr A*. Trái Đất và Mặt Trời lớn hơn nhiều so với bán kính Schwarzschild của chúng; một sao neutron chỉ lớn hơn chừng hai lần rưỡi. Trong bản chuyển động, một thanh trượt đặt khối lượng, và chân trời co lại cho tới khi nằm gọn trong vật.
+::: figure fig:die-rs-mass {fig=a1-09-rs-mass width=0.8 interactive=die-schwarzschild}
+Bán kính Schwarzschild theo khối lượng, trên thang logarit: một đường thẳng, $R_\mathrm{S} = 2GM/c^2$. Các chấm đặc trên đường đánh dấu Trái Đất, Mặt Trời, Sgr A* [@gravity2022] và M87* [@eht2019]. Các chấm rỗng là bán kính thật. Trái Đất và Mặt Trời lớn hơn nhiều so với bán kính Schwarzschild của chúng; một sao neutron $1.4\,M_\odot$ bán kính $\qty{12}{km}$ chỉ lớn hơn chừng ba lần [@riley2019; @miller2019]. Trong bản chuyển động, một thanh trượt đặt khối lượng, và chân trời co lại cho tới khi nằm gọn trong vật.
 :::
 
 Một sao neutron $1.4\,M_\odot$ có $R_\mathrm{S} = \qty{4.1}{km}$, nên bán kính chừng 10 km của nó không cao hơn bao nhiêu. Các neutron đỡ nó, nhưng chỉ tới một giới hạn. Sao neutron nặng nhất có khối lượng đo được chính xác nặng khoảng $2.1\,M_\odot$ [@fonseca2021]. Khi lõi đang sụp của một ngôi sao nặng nặng hơn chừng hai đến ba khối lượng Mặt Trời, không thứ gì ta biết có thể chặn nó lại, và nó thành một lỗ đen.
@@ -46,8 +46,8 @@ Lỗ đen không phát ra ánh sáng, nên ta tìm nó qua lực hút của nó 
 
 Bạn đồng hành ấy nhỏ, vì tia X của nó chập chờn trong vòng một phần trăm giây [@carroll2007], và trong thời gian đó ánh sáng chỉ đi được 3000 km. Khí bị kéo khỏi sao siêu khổng lồ xoáy vào nó thành một đĩa, và nóng tới mức phát ra tia X, @fig:die-cygx1. Khối lượng của nó suy ra từ quỹ đạo, như với các sao đôi của Chương 8. Giá trị tốt nhất hiện có là $21.2 \pm 2.2\,M_\odot$, từ quỹ đạo và một khoảng cách đo bằng thị sai [@millerjones2021]. Con số này vượt xa khối lượng lớn nhất của một sao neutron. Bạn đồng hành là một lỗ đen.
 
-::: figure fig:die-cygx1 {fig=a1-09-cygx1 width=1}
-Cygnus X-1, hình phác không theo tỉ lệ. Sao siêu khổng lồ xanh HDE 226868, chừng $40\,M_\odot$, và một lỗ đen $21\,M_\odot$ quay quanh nhau mỗi 5,6 ngày [@millerjones2021]. Khí từ sao siêu khổng lồ rơi vào một đĩa quanh lỗ đen và nóng lên tới khi phát sáng trong tia X.
+::: figure fig:die-cygx1 {fig=a1-09-cygx1 width=0.8}
+Cygnus X-1 nhìn từ phía trên quỹ đạo. Sao siêu khổng lồ xanh HDE 226868, $40.6\,M_\odot$ và $22\,R_\odot$, được vẽ đúng tỉ lệ. Quỹ đạo của lỗ đen $21.2\,M_\odot$ và vạch thước cũng vậy. Riêng lỗ đen và đĩa của nó thì không. Hai thiên thể quay quanh nhau mỗi 5,6 ngày [@millerjones2021]. Khí từ sao siêu khổng lồ rơi vào một đĩa quanh lỗ đen và nóng lên tới khi phát sáng trong tia X.
 :::
 
 ## Sóng từ hai lỗ đen
@@ -55,7 +55,7 @@ Cygnus X-1, hình phác không theo tỉ lệ. Sao siêu khổng lồ xanh HDE 2
 Tín hiệu ở đầu mục, GW150914, là một sóng hấp dẫn: một gợn sóng của chính không gian, phát ra khi các khối lượng chuyển động nhanh. Thuyết tương đối rộng tiên đoán các sóng này, và @sec:die-neutron-stars đã thấy chúng làm quỹ đạo của sao xung kép co lại. Ở đây sóng được bắt trực tiếp. @fig:die-gw150914 cho thấy hai bản ghi.
 
 ::: figure fig:die-gw150914 {fig=a1-09-gw150914 width=1}
-GW150914 tại hai máy dò LIGO, độ biến dạng (độ dãn của cánh tay chia cho chiều dài của nó) theo thời gian, vẽ lại từ dữ liệu mở của Gravitational Wave Open Science Center [@abbott2016]. Bản ghi ở Livingston được dời 7 mili giây và lật ngược để khớp với bản ghi ở Hanford. Trong hai phần mười giây, sóng lớn dần và tần số tăng từ khoảng 35 lên 250 héc; rồi nó dừng.
+GW150914 tại hai máy dò LIGO, độ biến dạng (độ dãn của cánh tay chia cho chiều dài của nó) theo thời gian, vẽ lại từ dữ liệu mở của Gravitational Wave Open Science Center [@abbott2016]. Hai bản ghi dùng chung một trục thời gian. Sóng tới Livingston trước; bản ghi ở Hanford đi sau chừng 7 mili giây và ngược dấu so với nó. Trong hai phần mười giây, sóng lớn dần và tần số tăng từ khoảng 35 lên 250 héc; rồi nó dừng.
 :::
 
 Độ biến dạng lớn nhất là $10^{-21}$ [@abbott2016]. Trên một cánh tay dài 4 km, đó là một thay đổi chiều dài $\qty{4e-18}{m}$, vài phần nghìn bề rộng một proton. Hình dạng của sóng cho biết các khối lượng. Hai lỗ đen chừng 36 và 29 khối lượng Mặt Trời xoắn vào nhau rồi thành một lỗ đen 62 khối lượng Mặt Trời [@abbott2016]. Ba khối lượng Mặt Trời đã mất. Chúng ra đi dưới dạng năng lượng của sóng, $3 M_\odot c^2 = \qty{5.4e47}{J}$, trong chưa tới nửa giây. Con số đó gấp vài nghìn lần toàn bộ ánh sáng Mặt Trời phát ra trong cả đời nó. Cú hợp nhất ở xa chừng 410 megaparsec, nên sóng đã đi hơn một tỉ năm.
@@ -68,8 +68,8 @@ Bản thân lỗ đen thì tối, nhưng khí nóng quanh nó phát sáng. Ánh 
 
 Năm 2019, Kính thiên văn Chân trời Sự kiện (Event Horizon Telescope) cho thấy vòng này quanh lỗ đen ở tâm thiên hà M87, @fig:die-eht. Vòng rộng $42 \pm 3$ phần triệu giây cung [@eht2019]. Khối lượng của lỗ đen, $6.5 \times 10^9\,M_\odot$, cho $R_\mathrm{S} = \qty{1.9e13}{m}$, tức 128 au. Ở khoảng cách của M87, 16,8 megaparsec hay $\qty{5.2e23}{m}$, bán kính đó ứng với một góc 7,6 phần triệu giây cung. Nhân với 5,2, ta được một vòng 40 phần triệu giây cung, nằm trong khoảng đo được. Năm 2022, cũng kính thiên văn ấy cho thấy vòng của Sgr A*, lỗ đen bốn triệu khối lượng Mặt Trời ở tâm thiên hà của chính chúng ta. Vòng của nó rộng $51.8 \pm 2.3$ phần triệu giây cung [@eht2022].
 
-::: figure fig:die-eht {fig=a1-09-eht width=1}
-Vòng sáng quanh hai lỗ đen, do Kính thiên văn Chân trời Sự kiện chụp ở bước sóng 1,3 milimét. (a) M87*, $6.5 \times 10^9\,M_\odot$, trong thiên hà M87 [@eht2019]. (b) Sgr A*, $4 \times 10^6\,M_\odot$, ở tâm Ngân Hà [@eht2022]. Vạch thước trong mỗi ảnh dài 50 phần triệu giây cung. Hai vòng trông lớn gần bằng nhau: Sgr A* nhẹ hơn chừng 1600 lần, và gần hơn chừng 2000 lần.
+::: figure fig:die-eht {fig=a1-09-eht width=0.8}
+Vòng sáng quanh hai lỗ đen, do Kính thiên văn Chân trời Sự kiện chụp ở bước sóng 1,3 milimét. (a) M87*, $6.5 \times 10^9\,M_\odot$, trong thiên hà M87 [@eht2019]. (b) Sgr A*, $4 \times 10^6\,M_\odot$, ở tâm Ngân Hà [@eht2022]. Vạch thước trong mỗi ảnh dài 50 phần triệu giây cung. Hai vòng trông lớn gần bằng nhau: Sgr A* nhẹ hơn chừng 1600 lần, và gần hơn chừng 2000 lần. Ảnh: EHT Collaboration, ảnh ESO eso1907a và eso2208-eht-mwa [@eso2019m87; @eso2022sgra], CC BY 4.0; đổi sang xám, cắt còn 100 phần triệu giây cung, lấy trung bình theo khối và in âm bản.
 :::
 
 Vậy lỗ đen không còn chỉ là một nghiệm của phương trình. Ta cân lỗ đen bằng lực hút của chúng lên các ngôi sao, ta nghe chúng hợp nhất, và ta thấy bóng của chúng. Chương 10 cân lỗ đen ở tâm thiên hà của chúng ta từ quỹ đạo của một ngôi sao.

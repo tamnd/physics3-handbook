@@ -81,7 +81,7 @@ The fastest pulsar known turns 716 times a second [@hessels2006]. (a) Find the s
 :::
 
 ::: exercise exr:die-double-pulsar (The orbit of the double pulsar) {level=2 kind=computation}
-The two neutron stars of PSR J0737$-$3039 have masses of $1.338\,M_\odot$ and $1.249\,M_\odot$, and orbit each other every $\qty{8835}{s}$ [@kramer2021]. (a) Find the semi-major axis of the orbit with @eq:kepler-third-law, in metres and in solar radii. (b) Find the speed of the orbit, $2\pi a/P$, as a fraction of $c$. (c) The orbit shrinks by about 7 mm each day (@sec:die-neutron-stars). At that rate, how long would it take to shrink to nothing? (d) General relativity says the shrinking goes as $a^{-3}$, so the time left is a quarter of the answer of (c). Compare it with the 85 million years of @sec:die-neutron-stars.
+The two neutron stars of PSR J0737-3039 have masses of $1.338\,M_\odot$ and $1.249\,M_\odot$, and orbit each other every $\qty{8835}{s}$ [@kramer2021]. (a) Find the semi-major axis of the orbit with @eq:kepler-third-law, in metres and in solar radii. (b) Find the speed of the orbit, $2\pi a/P$, as a fraction of $c$. (c) The orbit shrinks by about 7 mm each day (@sec:die-neutron-stars). At that rate, how long would it take to shrink to nothing? (d) General relativity says the shrinking goes as $a^{-3}$, so the time left is a quarter of the answer of (c). Compare it with the 85 million years of @sec:die-neutron-stars.
 :::
 
 ## Black holes
