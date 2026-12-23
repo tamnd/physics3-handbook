@@ -42,8 +42,8 @@ The step grows as $1/R$, so small drops are squeezed hard. A drop of fog with a 
 
 Blow two soap bubbles of different sizes on the two ends of one tube, with a tap in the middle. Then open the tap. You might expect the air to flow until the two are the same size. It does the opposite. The small bubble shrinks, and the large one grows (@fig:srf-two-bubbles).
 
-::: figure fig:srf-two-bubbles {fig=b1-08-two-bubbles width=0.85}
-Two soap bubbles on the ends of one tube. Before: radii $\qty{1}{cm}$ and $\qty{2}{cm}$, with the pressure steps $\qty{14.8}{Pa}$ and $\qty{7.4}{Pa}$ by @eq:srf-bubble, with $\gamma = \qty{0.0370}{N/m}$. The arrow shows the air flowing from the small bubble to the large one when the tap opens. After: the small bubble has become a flat cap, curved with the same radius as the large bubble.
+::: figure fig:srf-two-bubbles {fig=b1-08-two-bubbles width=0.85 interactive=srf-bubbles}
+Two soap bubbles on the ends of one tube. Before: radii $\qty{1}{cm}$ and $\qty{2}{cm}$, with the pressure steps $\qty{14.8}{Pa}$ and $\qty{7.4}{Pa}$ by @eq:srf-bubble, with $\gamma = \qty{0.0370}{N/m}$. The arrow shows the air flowing from the small bubble to the large one when the tap opens. After: the small bubble has become a flat cap, curved with the same radius as the large bubble. In the moving figure, sliders set the two radii, and the arrow points from the smaller bubble to the larger.
 :::
 
 @eq:srf-bubble explains it. The bubble of $\qty{1}{cm}$ has a step of $\qty{14.8}{Pa}$, and the bubble of $\qty{2}{cm}$ only $\qty{7.4}{Pa}$. Air flows from high pressure to low, so it leaves the small bubble. As the small bubble loses air, its radius falls and its pressure rises further, so it empties faster. The flow stops only when the small bubble has shrunk to a cap on the end of its tube. The cap then curves with the same radius as the large bubble. Then the two pressures are equal.
@@ -75,8 +75,8 @@ $$ \ell_\mathrm{c} = \sqrt{\frac{\qty{0.465}{N/m}}{\qty{13600}{kg/m^3} \times \q
 
 How far a drop is from round depends on the square of its size over $\ell_\mathrm{c}$. A drop of water of radius $\qty{0.1}{mm}$ has $(R/\ell_\mathrm{c})^2 = 0.0013$, and its weight changes its shape by about a tenth of a percent. At $\qty{1}{mm}$ the ratio is 0.13, and the drop is slightly flattened. At $\qty{1}{cm}$ the ratio is 13, and gravity has won. @fig:srf-drop-size shows the whole range.
 
-::: figure fig:srf-drop-size {fig=b1-08-drop-size width=1}
-Drops of water on wax, from a radius of $\qty{0.1}{mm}$ to $\qty{10}{cm}$. Each panel has its own scale bar. The capillary length $\ell_\mathrm{c} = \qty{2.72}{mm}$ is marked. Drops well below $\ell_\mathrm{c}$ are round, drops near it sag, and drops well above it are flat puddles of one thickness.
+::: figure fig:srf-drop-size {fig=b1-08-drop-size width=1 interactive=srf-drop-size}
+Drops of water on wax, from a bead of radius $\qty{0.1}{mm}$ to a puddle $\qty{10}{cm}$ wide. Each panel has its own scale bar. The capillary length $\ell_\mathrm{c} = \qty{2.72}{mm}$ is marked. Drops well below $\ell_\mathrm{c}$ are round, drops near it sag, and drops well above it are flat puddles of one thickness. In the moving figure, a slider sets the radius of the drop from $\qty{0.1}{mm}$ to $\qty{10}{cm}$, and the shape changes from round to flat.
 :::
 
 A puddle that is much wider than $\ell_\mathrm{c}$ does not get thicker when you pour in more water. It spreads, and its thickness stays a few millimetres. At its edge the surface curves over with a radius near $\ell_\mathrm{c}$, so its thickness is a small multiple of $\ell_\mathrm{c}$, as @sec:srf-capillary-rise finds. Gravity sets this scale too. On the Moon, where $g$ is a sixth of ours, the capillary length of water is $\qty{6.71}{mm}$, and drops stay round up to larger sizes. In a space station drops of any size float as balls.

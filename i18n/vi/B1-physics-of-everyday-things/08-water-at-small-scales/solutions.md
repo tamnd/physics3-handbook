@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/08-water-at-small-scales/solutions.md
-source_hash: "4e107f11"
+source_hash: "aca34c77"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,18 @@ reviewed_by: ""
 1. Theo @eq:srf-jurin, $h = 2 \times \qty{0.0727}{N/m}/(\qty{998.2}{kg/m^3} \times \qty{9.81}{m/s^2} \times \qty{1.0e-3}{m}) = \qty{0.0148}{m}$, hay $\qty{1.48}{cm}$.
 2. Chiều cao đi như $1/r$, nên nó tăng gấp đôi, thành $\qty{6.0}{cm}$.
 3. Không dâng cũng không hạ. Nước gặp bạc dưới góc $\qty{90}{°}$, nên $\cos\theta_\mathrm{c} = 0$ và $h = 0$. Mặt nước gặp thành ống nằm ngang và không kéo lên cũng không kéo xuống.
+:::
+
+::: answer chk:srf-viscosity
+1. Theo @eq:srf-viscosity, $F = \qty{0.08}{Pa.s} \times \qty{0.010}{m^2} \times \qty{0.020}{m/s}/\qty{5.0e-4}{m} = \qty{0.032}{N}$.
+2. Tốc độ giới hạn tăng như $r^2$, nên giọt rộng hơn rơi nhanh hơn 4 lần.
+3. Nhanh hơn ở $\qty{60}{°C}$. Tốc độ đi như $1/\eta$, nên nó tăng theo thừa số $\qty{1.00e-3}{Pa.s}/\qty{4.66e-4}{Pa.s} = 2{,}15$.
+:::
+
+::: answer chk:srf-tea-leaves
+1. Bây giờ $\Omega = \qty{12.6}{rad/s}$, nhanh gấp đôi, nên theo @eq:srf-dip độ trũng lớn gấp bốn lần: $(\qty{12.6}{rad/s})^2 \times (\qty{0.040}{m})^2/(2 \times \qty{9.81}{m/s^2}) = \qty{0.0129}{m}$, hay $\qty{12.9}{mm}$.
+2. Bậc áp suất hướng vào tâm như nhau ở mọi độ sâu. Nước nhanh phía trên cần toàn bộ bậc ấy để chuyển động trên vòng tròn của nó. Nước chậm gần đáy cần ít hơn, nên bậc áp suất đẩy nó vào trong.
+3. Theo @eq:srf-layer, $\delta = \sqrt{\qty{7e-3}{m^2/s}/\qty{6.28}{rad/s}} = \qty{0.033}{m}$, hay $\qty{3.3}{cm}$. Đó cỡ độ sâu của mật ong trong cốc, nên không có lớp mỏng nào cả. Đáy làm chậm cả cốc mật ong, và nó dừng gần như ngay lập tức.
 :::
 
 ## Bài tập
@@ -201,4 +213,121 @@ $$ h x = \frac{2 \times \qty{0.0727}{N/m} \times \qty{0.12}{m}}{\qty{998.2}{kg/m
 (b) $e = 2 \times \qty{2.72}{mm} \times \sin\qty{45}{°} = \qty{3.85}{mm}$.
 
 (c) Diện tích là $\pi \times (\qty{0.10}{m})^2 = \qty{0.0314}{m^2}$, nên thể tích là $\qty{0.0314}{m^2} \times \qty{4.37e-3}{m} = \qty{1.37e-4}{m^3}$, hay $\qty{137}{mL}$. Cách tính này bỏ qua mép tròn của vũng, nơi chứa ít nước hơn một chút.
+:::
+
+::: answer exr:srf-honey-plate
+(a) $\qty{1.0}{N}$. (b) $\qty{1.0e-4}{N}$. (c) $\qty{1.0}{cm}$.
+:::
+
+::: solution exr:srf-honey-plate
+(a) Theo @eq:srf-viscosity,
+$$ F = \frac{\qty{10}{Pa.s} \times \qty{2.0e-3}{m^2} \times \qty{0.050}{m/s}}{\qty{1.0e-3}{m}} = \qty{1.0}{N} . $$
+
+(b) Nước có $\eta = \qty{1.00e-3}{Pa.s}$, nhỏ hơn mười nghìn lần, nên $F = \qty{1.0e-4}{N}$. Bạn sẽ không cảm thấy lực ấy.
+
+(c) Lực đi như $1/d$. Để giảm từ $\qty{1.0}{N}$ xuống $\qty{0.10}{N}$, lớp mật ong phải dày gấp mười lần, tức $\qty{10}{mm}$ hay $\qty{1.0}{cm}$. Một lớp mật ong dày dễ phết hơn một lớp mỏng.
+:::
+
+::: answer exr:srf-viscosity-data
+(a) Ở $\qty{20}{°C}$: $\qty{1.00e-3}{Pa.s}$ và $\qty{998.2}{kg/m^3}$; ở $\qty{80}{°C}$: $\qty{3.54e-4}{Pa.s}$ và $\qty{971.8}{kg/m^3}$. (b) 2,82. (c) 2,87.
+:::
+
+::: solution exr:srf-viscosity-data
+(a) Các hàng ở $\qty{19.953}{°C}$ và $\qty{20.576}{°C}$ cho $\eta = \qty{1.00e-3}{Pa.s}$ và $\rho = \qty{998.2}{kg/m^3}$ ở $\qty{20}{°C}$. Các hàng ở $\qty{79.783}{°C}$ và $\qty{80.406}{°C}$ có $\eta$ từ $\qty{3.5500e-4}{Pa.s}$ tới $\qty{3.5225e-4}{Pa.s}$. Vậy ở $\qty{80}{°C}$, $\eta = \qty{3.54e-4}{Pa.s}$ và $\rho = \qty{971.8}{kg/m^3}$.
+
+(b) $\qty{1.00e-3}{Pa.s}/\qty{3.54e-4}{Pa.s} = 2{,}82$.
+
+(c) Theo @eq:srf-terminal, tốc độ đi như $(\rho_\mathrm{s} - \rho_\mathrm{f})/\eta$. Tỉ số của hai tốc độ là
+$$ \frac{\qty{2650}{kg/m^3} - \qty{971.8}{kg/m^3}}{\qty{2650}{kg/m^3} - \qty{998.2}{kg/m^3}} \times 2.82 = 1.016 \times 2.82 = 2.87 . $$
+Gần như toàn bộ thay đổi đến từ độ nhớt; nước nóng nhẹ hơn chỉ thêm chưa tới 2 phần trăm.
+:::
+
+::: answer exr:srf-fog-fall
+(a) $\qty{3.00e-3}{m/s}$. (b) $\qty{3.33e5}{s}$, khoảng bốn ngày. (c) $\mathrm{Re} = 0{,}0020$.
+:::
+
+::: solution exr:srf-fog-fall
+(a) Theo @eq:srf-terminal,
+$$ v_\mathrm{t} = \frac{2 \times (\qty{998.2}{kg/m^3} - \qty{1.20}{kg/m^3}) \times \qty{9.81}{m/s^2} \times (\qty{5.0e-6}{m})^2}{9 \times \qty{1.81e-5}{Pa.s}} = \qty{3.00e-3}{m/s} , $$
+bằng một phần tư tốc độ của giọt $\qty{10}{µm}$, vì bán kính chỉ bằng một nửa.
+
+(b) $t = \qty{1000}{m}/\qty{3.00e-3}{m/s} = \qty{3.33e5}{s}$. Tức là $3{,}33 \times 10^{5}/86400 = 3{,}9$ ngày. Từ lâu trước đó, những luồng khí bốc lên yếu ớt trong đám mây đã đưa giọt nước lên xuống.
+
+(c) $\mathrm{Re} = \qty{1.20}{kg/m^3} \times \qty{3.00e-3}{m/s} \times \qty{1.0e-5}{m}/\qty{1.81e-5}{Pa.s} = 0{,}0020$, nhỏ hơn rất xa 1, nên định luật Stokes đúng.
+:::
+
+::: answer exr:srf-falling-ball
+(a) $\qty{0.0102}{m/s}$. (b) $\qty{1.41}{Pa.s}$. (c) $\mathrm{Re} = 0{,}018$.
+:::
+
+::: solution exr:srf-falling-ball
+(a) $v_\mathrm{t} = \qty{0.100}{m}/\qty{9.8}{s} = \qty{0.0102}{m/s}$.
+
+(b) Giải @eq:srf-terminal theo $\eta$:
+$$ \eta = \frac{2(\rho_\mathrm{s} - \rho_\mathrm{f})g r^2}{9 v_\mathrm{t}} = \frac{2 \times (\qty{7850}{kg/m^3} - \qty{1261}{kg/m^3}) \times \qty{9.81}{m/s^2} \times (\qty{1.0e-3}{m})^2}{9 \times \qty{0.0102}{m/s}} = \qty{1.41}{Pa.s} . $$
+
+(c) Tính với đường kính, $\mathrm{Re} = \qty{1261}{kg/m^3} \times \qty{0.0102}{m/s} \times \qty{2.0e-3}{m}/\qty{1.41}{Pa.s} = 0{,}018$. Con số này nhỏ hơn hẳn 1, nên định luật đúng. Trong một bình thật, thành bình làm viên bi chậm đi một chút, nên bình phải rộng vài xentimét.
+:::
+
+::: hint exr:srf-coast
+Khối lượng bằng khối lượng riêng nhân với thể tích $4\pi r^3/3$. Lực cản lúc đầu là $6\pi\eta r v$, và thời gian là động lượng chia cho lực cản này. Với (d), hãy viết $\mathrm{Re} = \rho v (2r)/\eta$.
+:::
+
+::: answer exr:srf-coast
+(a) $m = 4\pi r^3\rho/3$ và $m v$. (b) $\tau = 2\rho r^2/(9\eta)$. (c) $\qty{2.22e-7}{s}$ và $\qty{6.7e-12}{m}$. (d) Quãng đường bằng $\mathrm{Re}/18$ lần đường kính.
+:::
+
+::: solution exr:srf-coast
+(a) Thể tích là $4\pi r^3/3$, nên $m = 4\pi r^3\rho/3$ và động lượng là $m v = 4\pi r^3\rho v/3$.
+
+(b) Lực cản lúc đầu là $6\pi\eta r v$. Động lượng chia cho lực cản là
+$$ \tau = \frac{4\pi r^3\rho v/3}{6\pi\eta r v} = \frac{2\rho r^2}{9\eta} . $$
+Tốc độ triệt tiêu, nên thời gian dừng không phụ thuộc vào việc hình cầu chuyển động nhanh tới đâu. Lực cản giảm khi hình cầu chậm lại, nên đây là một thang thời gian, không phải thời điểm nó dừng hẳn.
+
+(c) $\tau = 2 \times \qty{998.2}{kg/m^3} \times (\qty{1.0e-6}{m})^2/(9 \times \qty{1.00e-3}{Pa.s}) = \qty{2.22e-7}{s}$, và $v\tau = \qty{3.0e-5}{m/s} \times \qty{2.22e-7}{s} = \qty{6.7e-12}{m}$.
+
+(d) Quãng đường chia cho đường kính là
+$$ \frac{v\tau}{2r} = \frac{2\rho r^2 v}{9\eta \times 2r} = \frac{\rho v r}{9\eta} = \frac{1}{18}\,\frac{\rho v (2r)}{\eta} = \frac{\mathrm{Re}}{18} . $$
+Với con vi khuẩn $\mathrm{Re} = 6{,}0 \times 10^{-5}$, nên nó lướt được $3{,}3 \times 10^{-6}$ lần kích thước của chính nó, như ở (c). Ở số Reynolds thấp không có gì lướt cả: một vật chỉ chuyển động khi nó còn đẩy.
+:::
+
+::: answer exr:srf-spin-down
+(a) $\qty{9.42}{rad/s}$ và $\qty{11.3}{mm}$. (b) $\qty{111}{Pa}$. (c) $\qty{0.326}{mm}$ và $\qty{26.1}{s}$. (d) 245 lần.
+:::
+
+::: solution exr:srf-spin-down
+(a) $\Omega = 2\pi \times 1{,}5$ vòng mỗi giây $= \qty{9.42}{rad/s}$. Theo @eq:srf-dip,
+$$ \Delta z = \frac{(\qty{9.42}{rad/s})^2 \times (\qty{0.050}{m})^2}{2 \times \qty{9.81}{m/s^2}} = \qty{0.0113}{m} = \qty{11.3}{mm} . $$
+
+(b) $\rho g\,\Delta z = \qty{998.2}{kg/m^3} \times \qty{9.81}{m/s^2} \times \qty{0.0113}{m} = \qty{111}{Pa}$.
+
+(c) Theo @eq:srf-layer, $\delta = \sqrt{\qty{1.00e-6}{m^2/s}/\qty{9.42}{rad/s}} = \qty{3.26e-4}{m}$, hay $\qty{0.326}{mm}$. Khi đó
+$$ \tau = \frac{H}{\Omega\delta} = \frac{\qty{0.080}{m}}{\qty{9.42}{rad/s} \times \qty{3.26e-4}{m}} = \qty{26.1}{s} . $$
+
+(d) $H^2/\nu = (\qty{0.080}{m})^2/\qty{1.00e-6}{m^2/s} = \qty{6400}{s}$, lâu hơn $6400/26{,}1 = 245$ lần. Cốc sâu hơn xoay lâu hơn cốc trà một chút, nhưng vẫn chưa tới một phút.
+:::
+
+::: answer exr:srf-river-bend
+(a) $\qty{6.9}{cm}$. (b) $\qty{27.5}{cm}$. (c) Bãi cát nằm ở bờ trong; nước sâu nhất dọc theo bờ ngoài.
+:::
+
+::: solution exr:srf-river-bend
+(a) $v^2 w/(gR) = (\qty{1.5}{m/s})^2 \times \qty{30}{m}/(\qty{9.81}{m/s^2} \times \qty{100}{m}) = \qty{0.069}{m}$, hay $\qty{6.9}{cm}$.
+
+(b) Độ nghiêng đi như $v^2$, nên tốc độ gấp đôi cho độ nghiêng gấp bốn: $(\qty{3.0}{m/s})^2 \times \qty{30}{m}/(\qty{9.81}{m/s^2} \times \qty{100}{m}) = \qty{0.275}{m}$, hay $\qty{27.5}{cm}$.
+
+(c) Độ nghiêng đẩy nước chậm gần lòng sông về phía bờ trong. Nước mang cát tới đó và thả lại thành một bãi bồi, nên bãi cát nằm ở bờ trong. Nước nhanh ở mặt sông chuyển sang bờ ngoài và lặn xuống dọc theo bờ ấy. Ở đó nó xói lòng sông, nên nước sâu nhất dọc theo bờ ngoài. Một trận lũ, với độ nghiêng gấp bốn, chuyển đi nhiều cát hơn hẳn.
+:::
+
+::: answer exr:srf-lab-fit
+(a) $\qty{8.0}{cm^2}$, $\qty{7.8}{cm^2}$, $\qty{8.0}{cm^2}$, $\qty{8.4}{cm^2}$ và $\qty{8.0}{cm^2}$, với giá trị trung bình $k = \qty{8.04}{cm^2}$. (b) $\qty{0.0656}{N/m}$. (c) Khoảng $\qty{26}{°}$.
+:::
+
+::: solution exr:srf-lab-fit
+(a) Các tích là $4{,}0 \times 2 = 8{,}0$, $2{,}6 \times 3 = 7{,}8$, $2{,}0 \times 4 = 8{,}0$, $1{,}4 \times 6 = 8{,}4$ và $1{,}0 \times 8 = 8{,}0$, đều tính bằng xentimét vuông. Chúng tản vài phần trăm quanh giá trị trung bình $k = \qty{8.04}{cm^2}$, nên đường mặt nước là một hypebol trong phạm vi sai số đọc.
+
+(b) Như trong bài thực hành,
+$$ \gamma\cos\theta_\mathrm{c} = \frac{k\rho g d_0}{2x_0} = \frac{\qty{8.04e-4}{m^2} \times \qty{998.2}{kg/m^3} \times \qty{9.81}{m/s^2} \times \qty{2.0e-3}{m}}{2 \times \qty{0.12}{m}} = \qty{0.0656}{N/m} . $$
+
+(c) $\cos\theta_\mathrm{c} = 0{,}0656/0{,}0727 = 0{,}902$, nên $\theta_\mathrm{c}$ vào khoảng $\qty{26}{°}$. Kính sạch của @exr:srf-plates sẽ cho $k = \qty{8.91}{cm^2}$. Hai tấm kính này còn dính một chút dầu mỡ.
 :::
