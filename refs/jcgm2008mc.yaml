@@ -1,0 +1,10 @@
+key: jcgm2008mc
+type: standard
+title: "Evaluation of measurement data: Supplement 1 to the Guide to the expression of uncertainty in measurement: Propagation of distributions using a Monte Carlo method"
+publisher: Joint Committee for Guides in Metrology
+year: 2008
+number: JCGM 101:2008
+url: https://www.bipm.org/en/committees/jc/jcgm/publications
+accessed: 2026-12-23
+open: true
+note: The first supplement to the GUM, free from the BIPM. It gives the Monte Carlo method step by step, with the rules for the number of trials, the numerical tolerance, the adaptive procedure, the coverage intervals from the sorted outputs and the validation of the law of propagation, and it works examples such as the sums of rectangles and the loss of a microwave power meter.

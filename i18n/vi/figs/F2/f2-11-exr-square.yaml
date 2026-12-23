@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-11-exr-square.py in Vietnamese.
+'$\text{law}$': '$\text{luật}$'
+'$\text{symmetric}$': '$\text{đối xứng}$'
+'$\text{shortest}$': '$\text{ngắn nhất}$'
+'A histogram of Y, from 0 to 8, drawn as a density from 0 to 3. The first bar, at the left edge, is the tallest at about 2.5; the bars fall steeply after it and then slowly toward zero by 8. An arrow at Y = 0 points up to the top of the plot, labelled law. Under the plot, two horizontal bars: symmetric, from 0.00098 to 5.019, and shortest, from 0 to 3.833.': 'Một biểu đồ tần suất của Y, từ 0 đến 8, vẽ dưới dạng mật độ từ 0 đến 3. Cột đầu tiên, ở mép trái, cao nhất với khoảng 2,5; sau nó các cột giảm dốc rồi giảm chậm về không ở 8. Một mũi tên tại Y = 0 chỉ lên mép trên của đồ thị, ghi luật. Bên dưới đồ thị có hai thanh nằm ngang: đối xứng, từ 0,00098 đến 5,019, và ngắn nhất, từ 0 đến 3,833.'
