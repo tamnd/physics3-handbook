@@ -1,7 +1,7 @@
 title: Drag
 budget: 20
 concepts: [drag-force-s14, drag-factor, terminal-speed-s14]
-figures: []
+figures: [s14-11-opening, s14-11-predict, s14-11-hand-window, s14-11-drag-speed, s14-11-cyclist, s14-11-fall-fbd, s14-11-steps, s14-11-vt-curve, s14-11-stacked, s14-11-drop-shapes, s14-11-raindrops, s14-11-parachute, s14-11-parachute-fbd, s14-11-lab-setup, s14-11-lab-track, s14-11-lab-balance, s14-11-lab-fit, s14-11-mis-speeds, s14-11-mis-linear, s14-11-exr-wind, s14-11-exr-tunnel, s14-11-exr-steps, s14-11-exr-descent, s14-11-exr-cargo, s14-11-exr-filters]
 sims: []
 data: [gunn-kinzer-1949]
-sources: [gunn1949]
+sources: [ling2016, gunn1949, newton1999, wilson2020, sokoloff1997, hestenes1992, feynman1963]
