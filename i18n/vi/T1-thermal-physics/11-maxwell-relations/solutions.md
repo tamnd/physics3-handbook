@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/11-maxwell-relations/solutions.md
-source_hash: "f87e5f9d"
+source_hash: "d26ccadb"
 translator: agent
 reviewed_by: ""
 ---
@@ -212,7 +212,7 @@ Dùng $(\partial T/\partial L)_S = (T/C_L)(\partial f/\partial T)_L$ của @sec:
 :::
 
 ::: answer exr:mxr-lab-ratio
-(a) \qty{0.435}{MPa}. (b) \qty{9.06}{cm} và \qty{0.440}{MPa}. (c) 1,088 và 1,099, so với 1,102.
+(a) \qty{0.435}{MPa}. (b) \qty{9.06}{cm} và \qty{0.440}{MPa}. (c) 1,088 và 1,100, so với 1,102.
 :::
 
 ::: solution exr:mxr-lab-ratio
@@ -220,5 +220,5 @@ Dùng $(\partial T/\partial L)_S = (T/C_L)(\partial f/\partial T)_L$ của @sec:
 
 (b) Chiều dài tự nhiên là $9{,}0 \times (1 + 2{,}2 \times 10^{-4} \times 30) = \qty{9.06}{cm}$. Khi đó $\lambda = 1{,}877$, $\lambda - \lambda^{-2} = 1{,}593$ và $\mu = \qty{0.440}{MPa}$.
 
-(c) So với \qty{0.400}{MPa} ở \qty{22}{°C}, các tỉ số là $0{,}435/0{,}400 = 1{,}088$ và $0{,}440/0{,}400 = 1{,}099$. Các nhiệt độ tuyệt đối cho $325{,}15/295{,}15 = 1{,}102$. Với chiều dài tự nhiên lúc ấm, độ cứng theo sát $T$.
+(c) So với \qty{0.400}{MPa} ở \qty{22}{°C}, các tỉ số là $0{,}435/0{,}400 = 1{,}088$ và $0{,}440/0{,}400 = 1{,}100$. Các nhiệt độ tuyệt đối cho $325{,}15/295{,}15 = 1{,}102$. Với chiều dài tự nhiên lúc ấm, độ cứng theo sát $T$.
 :::

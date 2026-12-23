@@ -1,7 +1,7 @@
 ---
 title: "Bốn hệ thức"
 source: content/T1-thermal-physics/11-maxwell-relations/02-mxr-relations.md
-source_hash: "0cfa3433"
+source_hash: "42225c78"
 translator: agent
 reviewed_by: ""
 ---

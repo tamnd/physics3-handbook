@@ -303,6 +303,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the angular speed of the water in a cup
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the number of shapes of a chain'
   - latex: 'q_\text{enc}'
     macro: 'q_\text{enc}'
     meaning: the charge enclosed by a closed surface
@@ -1259,6 +1262,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'a factor of a change of scale'
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the stretch $L/L_0$ of a band'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1589,6 +1595,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the thickness of the steak'
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the length of a band, stretched and unstretched'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -3010,6 +3019,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the viscosity of the liquid'
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the shear modulus of rubber'
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -4658,6 +4670,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the profile of the speed'
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the tension of a rubber band'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -5085,6 +5100,10 @@ symbols:
     macro: 'L_0'
     meaning: the rest length of the leg
     volume: B1
+    local:
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the length of a band, stretched and unstretched'
   - latex: 's_\mathrm{e}'
     macro: 's_\mathrm{e}'
     meaning: the sag of the leg under the weight
@@ -5807,6 +5826,10 @@ symbols:
     macro: 'A_0'
     meaning: 'the activity per gram of living carbon'
     volume: Q1
+    local:
+      # T1 chapter 11, Maxwell relations
+      - scope: T1/11-maxwell-relations
+        meaning: 'the cross-section of the unstretched band'
   - latex: '\lambda_{\mathrm{e}}'
     macro: '\lambda_{\mathrm{e}}'
     meaning: 'the decay constant of the branch of potassium-40 to argon-40'
@@ -7636,3 +7659,22 @@ symbols:
     macro: '\mathsf{W}(\Gamma)'
     meaning: 'the Jones matrix of a plate with its fast axis along $x$'
     volume: E3
+  # T1 Thermal Physics, chapter 11
+  - latex: '(\partial x/\partial y)_z'
+    macro: '(\partial x/\partial y)_z'
+    meaning: 'the slope of $x$ along $y$ with $z$ held'
+    volume: T1
+  - latex: '\alpha_V'
+    macro: '\alpha_V'
+    meaning: 'the volume expansivity'
+    concept: volume-expansivity
+    volume: T1
+  - latex: '\kappa_T'
+    macro: '\kappa_T'
+    meaning: 'the isothermal compressibility'
+    concept: isothermal-compressibility
+    volume: T1
+  - latex: 'C_L'
+    macro: 'C_L'
+    meaning: 'the heat capacity of a band at a fixed length'
+    volume: T1

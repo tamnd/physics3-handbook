@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/T1-thermal-physics/11-maxwell-relations/06-mxr-misconceptions.md
-source_hash: "7c06a064"
+source_hash: "8eb18ad3"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Ma sát sẽ làm dây ấm lên cả khi kéo lẫn khi thả. Trong @lab:mxr-r
 :::
 
 ::: misconception mis:mxr-new-laws (Các hệ thức Maxwell là những định luật mới)
-Mỗi hệ thức là đẳng thức giữa hai đạo hàm hỗn hợp cấp hai của cùng một hàm, như trong @der:mxr-maxwell. Toán học bảo đảm đẳng thức ấy cho mọi hàm trơn hai biến. Phần vật lí nằm ở nguyên lí thứ nhất và nguyên lí thứ hai, vốn cho ta hàm ấy trong @eq:ent-fundamental. Các hệ thức không thêm sự thật mới nào về vật chất. Chúng cho thấy những điều ta đã biết ràng buộc các độ dốc với nhau.
+Mỗi hệ thức là đẳng thức giữa hai đạo hàm hỗn hợp cấp hai của cùng một hàm, như trong @der:mxr-maxwell. Toán học bảo đảm đẳng thức ấy cho mọi hàm trơn hai biến (@sec:mxr-relations). Phần vật lí nằm ở nguyên lí thứ nhất và nguyên lí thứ hai, vốn cho ta hàm ấy trong @eq:ent-fundamental. Các hệ thức không thêm sự thật mới nào về vật chất. Chúng cho thấy những điều ta đã biết ràng buộc các độ dốc với nhau.
 :::
 
 ::: misconception mis:mxr-solid-gap ($C_p$ và $C_V$ của chất rắn khác nhau nhiều)

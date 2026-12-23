@@ -1,7 +1,7 @@
 ---
 title: "Dây cao su"
 source: content/T1-thermal-physics/11-maxwell-relations/04-mxr-rubber.md
-source_hash: "333ab324"
+source_hash: "b671e334"
 translator: agent
 reviewed_by: ""
 ---
@@ -77,7 +77,7 @@ Một dây cao su tự nhiên ở \qty{295}{K} bị kéo nhanh tới gấp đôi
 
 *Giải.* Theo @eq:mxr-band-work với $\lambda = 2$,
 $$ \frac{W}{V_0} = 0.40 \times 10^6 \times \left(2 + 0.5 - 1.5\right) = \qty{0.40e6}{J/m^3} . $$
-Mỗi mét khối cao su có nhiệt dung $\rho c = 920 \times 1880 = \qty{1.73e6}{J/(m^3.K)}$. Toàn bộ công làm ấm dây, nên
+Mỗi mét khối cao su có nhiệt dung $\rho c = 920 \times 1880 = \qty{1.73e6}{J/(m^3 K)}$. Toàn bộ công làm ấm dây, nên
 $$ \Delta T = \frac{0.40 \times 10^6}{1.73 \times 10^6} = \qty{0.23}{K} . $$
 Với $\lambda = 4$, biểu thức trong ngoặc là $8 + 0{,}25 - 1{,}5 = 6{,}75$, nên $W/V_0 = \qty{2.70e6}{J/m^3}$ và $\Delta T = \qty{1.56}{K}$.
 
@@ -87,7 +87,7 @@ Với $\lambda = 4$, biểu thức trong ngoặc là $8 + 0{,}25 - 1{,}5 = 6{,}7
 @fig:mxr-band-warming vẽ độ tăng nhiệt độ theo độ giãn. Lúc đầu nó tăng chậm, rồi tăng vọt, theo bình phương của $\lambda$. Quá khoảng bốn lần chiều dài, cao su tự nhiên bắt đầu kết tinh, và nhiệt tỏa ra khi kết tinh làm dây ấm hơn cả mô hình. Khi thả ra, dây làm điều ngược lại: entropy giữ nguyên, lực căng sinh công lên tay, và dây lạnh đi đúng chừng ấy.
 
 ::: figure fig:mxr-band-warming {fig=t1-11-band-warming width=0.8 interactive=mxr-band}
-Độ tăng nhiệt độ của dây cao su tự nhiên bị kéo nhanh từ chiều dài tự nhiên tới $\lambda$ lần chiều dài ấy, theo @eq:mxr-band-work với $\mu = \qty{0.40}{MPa}$ và $\rho c = \qty{1.73e6}{J/(m^3.K)}$. Mô hình. Các chấm đánh dấu \qty{0.23}{K} tại $\lambda = 2$ và \qty{1.56}{K} tại $\lambda = 4$.
+Độ tăng nhiệt độ của dây cao su tự nhiên bị kéo nhanh từ chiều dài tự nhiên tới $\lambda$ lần chiều dài ấy, theo @eq:mxr-band-work với $\mu = \qty{0.40}{MPa}$ và $\rho c = \qty{1.73e6}{J/(m^3 K)}$. Mô hình. Các chấm đánh dấu \qty{0.23}{K} tại $\lambda = 2$ và \qty{1.56}{K} tại $\lambda = 4$.
 :::
 
 ## Dây ngắn lại khi bị nung nóng

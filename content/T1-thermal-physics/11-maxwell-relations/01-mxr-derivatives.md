@@ -4,7 +4,7 @@ title: Partial derivatives of thermodynamics
 
 How fast does the energy of a gas change as it expands? The question has no answer until you say what else stays fixed. Take one mole of nitrogen at \qty{300}{K} in \qty{24.94}{L}, where its pressure is \qty{1.000}{bar}. It is close to an ideal gas, and its energy depends only on its temperature.
 
-Let it expand in a cylinder that stands in a water bath, so that the temperature stays at \qty{300}{K}. Its energy does not change at all. Now let the same gas expand slowly from the same state behind an insulated wall, so that no heat enters and no entropy is made. Its entropy stays fixed. The gas pushes the piston and does work, so its energy falls. By @eq:ent-fundamental with $\mathrm{d}S = 0$, $\mathrm{d}U = -p\,\mathrm{d}V$. The energy falls by \qty{100}{J} for each litre, since \qty{1}{bar} times \qty{1}{L} is \qty{100}{J}. @fig:mxr-held shows the two paths.
+Let it expand in a cylinder that stands in a water bath, so that the temperature stays at \qty{300}{K}. Its energy does not change at all. Now let the same gas expand slowly from the same state behind an insulated wall, so that no heat enters and no entropy is made. Its entropy stays fixed, but the gas pushes the piston and does work, so its energy falls. By @eq:ent-fundamental with $\mathrm{d}S = 0$, $\mathrm{d}U = -p\,\mathrm{d}V$. The energy falls by \qty{100}{J} for each litre, since \qty{1}{bar} times \qty{1}{L} is \qty{100}{J}. @fig:mxr-held shows the two paths.
 
 ::: figure fig:mxr-held {fig=t1-11-held width=1}
 One mole of nitrogen, as an ideal gas, expands from the state A at \qty{300}{K} and \qty{24.94}{L}. (a) The isotherm and the adiabat through A on a $p$-$V$ diagram. (b) The energy along each. At a fixed temperature it stays at \qty{6.24}{kJ}. At a fixed entropy it falls, with a slope of $-p = \qty{-100}{J/L}$ at A.
@@ -12,7 +12,7 @@ One mole of nitrogen, as an ideal gas, expands from the state A at \qty{300}{K} 
 
 So "the slope of $U$ along $V$" means nothing by itself. A state of a gas has two free variables, and a slope along one of them must say which other one is held. Thermodynamics writes the variable held fixed as a subscript:
 $$ \left(\frac{\partial U}{\partial V}\right)_T = 0 , \qquad \left(\frac{\partial U}{\partial V}\right)_S = -p \qquad\text{for an ideal gas.} $$
-Each is a partial derivative (math3:N2). The first holds $T$ and the second holds $S$. In mechanics the other variables of a function are usually plain, so the subscript is left out. In thermodynamics you can never leave it out.
+Each is a partial derivative (math3:N2): the first holds $T$ and the second holds $S$. In mechanics the variables held are usually plain and the subscript is left out, but in thermodynamics you can never leave it out.
 
 ## Two rules for three variables
 
@@ -29,7 +29,7 @@ Turn the slope at the bottom over with @eq:mxr-reciprocal, and move everything t
 $$ \left(\frac{\partial x}{\partial y}\right)_z \left(\frac{\partial y}{\partial z}\right)_x \left(\frac{\partial z}{\partial x}\right)_y = -1 . $$ {#eq:mxr-cyclic}
 :::
 
-The minus sign surprises everyone once. Check it on an ideal gas, with $p = nRT/V$. At a fixed $T$, $(\partial p/\partial V)_T = -p/V$. At a fixed $p$, $V = nRT/p$, so $(\partial V/\partial T)_p = V/T$. At a fixed $V$, $(\partial T/\partial p)_V = T/p$. The product is $(-p/V)(V/T)(T/p) = -1$.
+The minus sign surprises everyone once, so check it on an ideal gas, with $p = nRT/V$. At a fixed $T$, $(\partial p/\partial V)_T = -p/V$. At a fixed $p$, $V = nRT/p$, so $(\partial V/\partial T)_p = V/T$. At a fixed $V$, $(\partial T/\partial p)_V = T/p$, and the product is $(-p/V)(V/T)(T/p) = -1$.
 
 ## How a body answers heat and pressure
 
@@ -41,7 +41,7 @@ $$ \alpha_V = \frac{1}{V}\left(\frac{\partial V}{\partial T}\right)_p , \qquad \
 The minus sign makes $\kappa_T$ positive, since a body shrinks when squeezed. Older books call $\alpha_V$ the coefficient of volume expansion.
 :::
 
-For an ideal gas, the slopes above give $\alpha_V = 1/T$ and $\kappa_T = 1/p$. At \qty{300}{K} and \qty{1}{bar} that is \qty{3.3e-3}{K^{-1}} and \qty{1.0e-5}{Pa^{-1}}. Liquid water at \qty{25}{°C} is far stiffer. The NIST data of @fig:mxr-water-alpha give $\alpha_V = \qty{2.57e-4}{K^{-1}}$ and $\kappa_T = \qty{4.52e-10}{Pa^{-1}}$ [@lemmon2026]. Water also has a famous oddity. Below \qty{3.98}{°C} its volume shrinks as it warms, and $\alpha_V$ is negative.
+For an ideal gas, the slopes above give $\alpha_V = 1/T$ and $\kappa_T = 1/p$. At \qty{300}{K} and \qty{1}{bar} that is \qty{3.3e-3}{K^{-1}} and \qty{1.0e-5}{Pa^{-1}}. Liquid water at \qty{25}{°C} is far stiffer: the NIST data of @fig:mxr-water-alpha give $\alpha_V = \qty{2.57e-4}{K^{-1}}$ and $\kappa_T = \qty{4.52e-10}{Pa^{-1}}$ [@lemmon2026]. Water also has a famous oddity: below \qty{3.98}{°C} its volume shrinks as it warms, and $\alpha_V$ is negative.
 
 ::: figure fig:mxr-water-alpha {fig=t1-11-water-alpha width=1}
 Liquid water at \qty{0.101325}{MPa}, from the NIST WebBook [@lemmon2026]. (a) The density against the temperature, with its largest value, \qty{999.975}{kg/m^3}, near \qty{277.13}{K}. (b) The volume expansivity $\alpha_V$, from the slope of the density. It is negative below \qty{277.13}{K}, which is \qty{3.98}{°C}.

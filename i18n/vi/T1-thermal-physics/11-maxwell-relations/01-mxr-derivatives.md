@@ -1,7 +1,7 @@
 ---
 title: "Đạo hàm riêng trong nhiệt động lực học"
 source: content/T1-thermal-physics/11-maxwell-relations/01-mxr-derivatives.md
-source_hash: "1cac1dc9"
+source_hash: "2bbeb1a3"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Dấu trừ làm ai cũng ngạc nhiên một lần. Hãy kiểm tra nó với k
 Hai độ dốc của thể tích mô tả cách mọi vật đáp lại thế giới quanh nó. Người ta đo chúng trên bàn thí nghiệm bằng nhiệt kế, áp kế và cân.
 
 ::: definition def:mxr-response (Hệ số nở khối và hệ số nén đẳng nhiệt)
-**Hệ số nở khối** của một vật là phần thể tích tăng thêm cho mỗi kelvin, ở áp suất không đổi. **Hệ số nén đẳng nhiệt** là phần thể tích giảm đi cho mỗi pascal, ở nhiệt độ không đổi:
+Phần thể tích của một vật tăng thêm cho mỗi kelvin, ở áp suất không đổi, gọi là **hệ số nở khối**. Phần thể tích giảm đi cho mỗi pascal, ở nhiệt độ không đổi, gọi là **hệ số nén đẳng nhiệt**:
 $$ \alpha_V = \frac{1}{V}\left(\frac{\partial V}{\partial T}\right)_p , \qquad \kappa_T = -\frac{1}{V}\left(\frac{\partial V}{\partial p}\right)_T . $$ {#eq:mxr-alpha-kappa}
 Dấu trừ làm $\kappa_T$ dương, vì vật co lại khi bị nén. Sách cũ gọi $\alpha_V$ là hệ số giãn nở thể tích.
 :::

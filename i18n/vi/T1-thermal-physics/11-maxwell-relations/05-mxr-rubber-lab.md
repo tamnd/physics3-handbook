@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: dây cao su ấm lên"
 source: content/T1-thermal-physics/11-maxwell-relations/05-mxr-rubber-lab.md
-source_hash: "adeef717"
+source_hash: "fb567500"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Dây cao su có thể đứt và bật vào mắt. Kéo dây hướng ra xa mặ
 
 *Độ ấm lên.* Đầu dò tăng \qty{0.50}{K} trong vòng \qty{12}{s}, và ngay sau khi thả thì giảm \qty{0.56}{K} xuống dưới giá trị trước đó. @fig:mxr-lab-readings vẽ lần đo này. Độ tăng và độ giảm gần bằng nhau, đúng như mô hình của @sec:mxr-rubber. Ma sát thì làm dây ấm lên cả hai lần. Ấm lên khi kéo và lạnh đi đúng chừng ấy khi thả cho thấy thay đổi này diễn ra được theo cả hai chiều, như một thay đổi ở entropy không đổi.
 
-Đầu dò đọc thấp hơn nhiệt độ của dây. Nó cần khoảng \qty{8}{s} để bám theo dây, và trong lúc ấy dây đã bắt đầu nguội. Trong mô hình, số đọc cao nhất bằng 0,67 độ ấm lên, nên dây đã ấm lên khoảng $0{,}50/0{,}67 = \qty{0.75}{K}$. Với độ giãn ba lần, @eq:mxr-band-work cho $\qty{1.33e6}{J/m^3}/\qty{1.73e6}{J/(m^3.K)} = \qty{0.77}{K}$.
+Đầu dò đọc thấp hơn nhiệt độ của dây. Nó cần khoảng \qty{8}{s} để bám theo dây, và trong lúc ấy dây đã bắt đầu nguội. Trong mô hình, số đọc cao nhất bằng 0,67 độ ấm lên, nên dây đã ấm lên khoảng $0{,}50/0{,}67 = \qty{0.75}{K}$. Với độ giãn ba lần, @eq:mxr-band-work cho $\qty{1.33e6}{J/m^3}/\qty{1.73e6}{J/(m^3 K)} = \qty{0.77}{K}$.
 
 | không khí (°C) | chiều dài sợi (cm) |
 | --- | --- |

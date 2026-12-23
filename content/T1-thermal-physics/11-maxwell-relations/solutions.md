@@ -208,7 +208,7 @@ Use $(\partial T/\partial L)_S = (T/C_L)(\partial f/\partial T)_L$ from @sec:mxr
 :::
 
 ::: answer exr:mxr-lab-ratio
-(a) \qty{0.435}{MPa}. (b) \qty{9.06}{cm} and \qty{0.440}{MPa}. (c) 1.088 and 1.099, against 1.102.
+(a) \qty{0.435}{MPa}. (b) \qty{9.06}{cm} and \qty{0.440}{MPa}. (c) 1.088 and 1.100, against 1.102.
 :::
 
 ::: solution exr:mxr-lab-ratio
@@ -216,5 +216,5 @@ Use $(\partial T/\partial L)_S = (T/C_L)(\partial f/\partial T)_L$ from @sec:mxr
 
 (b) The natural length is $9.0 \times (1 + 2.2 \times 10^{-4} \times 30) = \qty{9.06}{cm}$. Then $\lambda = 1.877$, $\lambda - \lambda^{-2} = 1.593$ and $\mu = \qty{0.440}{MPa}$.
 
-(c) Against \qty{0.400}{MPa} at \qty{22}{°C}, the ratios are $0.435/0.400 = 1.088$ and $0.440/0.400 = 1.099$. The absolute temperatures give $325.15/295.15 = 1.102$. With the warm natural length the stiffness follows $T$ closely.
+(c) Against \qty{0.400}{MPa} at \qty{22}{°C}, the ratios are $0.435/0.400 = 1.088$ and $0.440/0.400 = 1.100$. The absolute temperatures give $325.15/295.15 = 1.102$. With the warm natural length the stiffness follows $T$ closely.
 :::

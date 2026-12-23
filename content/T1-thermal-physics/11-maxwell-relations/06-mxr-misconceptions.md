@@ -17,7 +17,7 @@ Friction would warm the band on the stretch and on the release. In @lab:mxr-rubb
 :::
 
 ::: misconception mis:mxr-new-laws (The Maxwell relations are new laws)
-Each relation is the equality of two mixed second derivatives of one function, as in @der:mxr-maxwell. Mathematics gives that equality for any smooth function of two variables. The physics lies in the first and the second laws, which give the function in @eq:ent-fundamental. The relations add no new fact about matter. They show that the facts we know already tie slopes together.
+Each relation is the equality of two mixed second derivatives of one function, as in @der:mxr-maxwell. Mathematics gives that equality for any smooth function of two variables (@sec:mxr-relations). The physics lies in the first and the second laws, which give the function in @eq:ent-fundamental. The relations add no new fact about matter. They show that the facts we know already tie slopes together.
 :::
 
 ::: misconception mis:mxr-solid-gap ($C_p$ and $C_V$ of a solid differ widely)

@@ -53,7 +53,7 @@ A rubber band can snap into the eye. Stretch it away from the face, and wear gla
 
 *The warming.* The probe rose by \qty{0.50}{K} within \qty{12}{s}, and fell by \qty{0.56}{K} below its last value soon after the release. @fig:mxr-lab-readings draws the run. The rise and the fall have nearly the same size, as the model of @sec:mxr-rubber says. Friction would warm the band both times. A rise on the stretch and an equal fall on the release show that the change runs both ways, like a change at a fixed entropy.
 
-The probe reads less than the band. It needs about \qty{8}{s} to follow the band, and in that time the band has started to cool. In the model the highest reading is 0.67 of the warming, so the band warmed by about $0.50/0.67 = \qty{0.75}{K}$. @eq:mxr-band-work gives $\qty{1.33e6}{J/m^3}/\qty{1.73e6}{J/(m^3.K)} = \qty{0.77}{K}$ for a stretch of three times.
+The probe reads less than the band. It needs about \qty{8}{s} to follow the band, and in that time the band has started to cool. In the model the highest reading is 0.67 of the warming, so the band warmed by about $0.50/0.67 = \qty{0.75}{K}$. @eq:mxr-band-work gives $\qty{1.33e6}{J/m^3}/\qty{1.73e6}{J/(m^3 K)} = \qty{0.77}{K}$ for a stretch of three times.
 
 | air (°C) | strand length (cm) |
 | --- | --- |
