@@ -1,0 +1,65 @@
+# A1, chapter 8, fig:hrd-lab-diagram. The colour-magnitude diagram of the random sample of the stars within 100 pc
+# (lab:hrd-gaia), as the still program figs/A1/a1-08-lab-diagram.py with the rules of the simulation sims/A1/hrdiagram
+# and the numbers of figs/A1/_a1_08_gaia.py. The reader sets the cut on the relative error of the parallax, from 0.5
+# to 30 percent; from 30 percent on, the cut keeps 10 959 of the 11 011 stars with G and BP-RP or more, and at 42.5
+# percent it keeps them all. The figure draws one star in six; the readouts count all 11 011 stars: the number kept,
+# the number below the white-dwarf line M_G = 10 + 2.5 (BP-RP) and the median error of M_G, (5/ln 10) times the
+# relative error of the parallax. The words compare the share below the line with the 5 to 6 percent of the filtered
+# sample of 227 629 stars of fig:hrd-gaia-100pc. At the start, the cut of 10 percent, the figure is the still.
+inputs:
+  - key: c
+    label:
+      en: "Largest relative error of the parallax, <var>σ</var><sub><var>ϖ</var></sub>/<var>ϖ</var> (%)"
+      vi: "Sai số tương đối lớn nhất của thị sai, <var>σ</var><sub><var>ϖ</var></sub>/<var>ϖ</var> (%)"
+    min: 0.5
+    max: 30
+    step: 0.5
+    start: 10
+readout:
+  - key: n
+    label:
+      en: "Stars kept, of 11 011"
+      vi: "Số sao giữ lại, trong 11 011"
+    unit: ""
+    digits: 0
+  - key: wd
+    label:
+      en: "Below the white-dwarf line"
+      vi: "Dưới đường sao lùn trắng"
+    unit: ""
+    digits: 0
+  - key: sig
+    label:
+      en: "Median error of <var>M</var><sub><var>G</var></sub>"
+      vi: "Sai số trung vị của <var>M</var><sub><var>G</var></sub>"
+    unit: "mag"
+    digits: 4
+say:
+  few:
+    en: "A cut at {c_en} % keeps {n_en} of the 11 011 stars. Only {p_en} % of them lie below the white-dwarf line, fewer than the 5 to 6 % of the filtered 100 pc sample: the faint white dwarfs have the least precise parallaxes, and a tight cut loses them first."
+    vi: "Ngưỡng cắt {c_vi} % giữ lại {n_vi} trong 11 011 sao. Chỉ {p_vi} % trong số đó nằm dưới đường sao lùn trắng, ít hơn mức 5 đến 6 % của mẫu 100 pc đã lọc: các sao lùn trắng mờ có thị sai kém chính xác nhất, nên ngưỡng cắt chặt loại chúng trước tiên."
+  clean:
+    en: "A cut at {c_en} % keeps {n_en} of the 11 011 stars, with a median error of M_G of {s_en} mag. {p_en} % of them lie below the white-dwarf line, close to the 5 to 6 % of the filtered 100 pc sample."
+    vi: "Ngưỡng cắt {c_vi} % giữ lại {n_vi} trong 11 011 sao, với sai số trung vị của M_G là {s_vi} mag. {p_vi} % trong số đó nằm dưới đường sao lùn trắng, gần mức 5 đến 6 % của mẫu 100 pc đã lọc."
+  smear:
+    en: "A cut at {c_en} % keeps {n_en} of the 11 011 stars. {wd_en} of them, {p_en} %, lie below the white-dwarf line, far more than the 5 to 6 % of the filtered 100 pc sample: faint sources with poor parallaxes fill the gap between the white dwarfs and the main sequence."
+    vi: "Ngưỡng cắt {c_vi} % giữ lại {n_vi} trong 11 011 sao. {wd_vi} sao trong số đó, tức {p_vi} %, nằm dưới đường sao lùn trắng, nhiều hơn hẳn mức 5 đến 6 % của mẫu 100 pc đã lọc: các nguồn mờ có thị sai kém lấp đầy khoảng trống giữa các sao lùn trắng và dãy chính."
+checks:
+  # The start, lab:hrd-gaia and fig:hrd-lab-diagram: the cut of 10 percent keeps 7765 stars, 1218 of them below the
+  # white-dwarf line (15.7 percent), with the median error 0.0084 mag (sims/A1/hrdiagram/out/cuts.csv); the figure
+  # draws 1302 of its 1836 stars dark.
+  - in: {}
+    out: {n: 7765, wd: 1218, sig: 0.00839, drawn: 1302, out: 3246, p_en: "15.7", c_en: "10", say: smear}
+  # lab:hrd-gaia, the cuts of the text: 1 percent keeps 5381 stars and 169 below the line (3.1 percent), 2 percent
+  # 6019 and 265 (4.4 percent), 5 percent 6515 and 392 (6.0 percent), 20 percent 10 479 and 3209.
+  - in: {c: 1}
+    out: {n: 5381, wd: 169, sig: 0.00469, p_en: "3.1", say: few}
+  - in: {c: 2}
+    out: {n: 6019, wd: 265, sig: 0.00546, p_en: "4.4", say: clean}
+  - in: {c: 5}
+    out: {n: 6515, wd: 392, sig: 0.00621, p_en: "6.0", s_vi: "0,0062", say: clean}
+  - in: {c: 20}
+    out: {n: 10479, wd: 3209, sig: 0.01956, n_en: "10 479", wd_en: "3209", say: smear}
+  # The tightest cut of the slider, 0.5 percent: 4382 stars and 85 below the line (cuts.csv).
+  - in: {c: 0.5}
+    out: {n: 4382, wd: 85, sig: 0.00383, c_vi: "0,5", say: few}
