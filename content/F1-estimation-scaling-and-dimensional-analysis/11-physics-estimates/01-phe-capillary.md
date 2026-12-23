@@ -18,11 +18,11 @@ It is a group of the kind that Chapter 5 found, with no unit. It is 1 at the [[c
 $$ \ell_\mathrm{c} = \sqrt{\frac{\gamma}{\rho g}} . $$ {#eq:phe-capillary-length}
 For water $\ell_\mathrm{c} = \qty{2.7}{mm}$, and for mercury 1.9 mm, as B1 finds. With it the Bond number is $(L/\ell_\mathrm{c})^{2}$. A drop of 1 mm has $\mathrm{Bo} = 0.13$, and a drop of 1 cm has $\mathrm{Bo} = 13$.
 
+@fig:phe-drops shows the change of shape. Each drop is scaled to one width, so only its shape changes. At $\mathrm{Bo} = 0.03$ the surface holds the drop into a part of a sphere. At $\mathrm{Bo} = 54$ the top is flat, and only the edge, about $\ell_\mathrm{c}$ wide, is curved. @fig:phe-height gives the height against the half width. A small drop grows in height with its width. A wide puddle stops at a thickness of about $2\ell_\mathrm{c}\sin(\theta/2)$, which is 4.3 mm on wax [@degennes2004].
+
 ::: figure fig:phe-drops {fig=f1-11-drops width=1}
 Drops of water on wax, with the contact angle 105°, from the equation of Young and Laplace. Their half widths are 0.5 mm, 2 mm, 5 mm and 20 mm, and each drop is scaled to the same width. The Bond number of each half width is under it. The smallest drop is a part of a sphere, and the largest is a flat puddle.
 :::
-
-@fig:phe-drops shows the change of shape. Each drop is scaled to one width, so only its shape changes. At $\mathrm{Bo} = 0.03$ the surface holds the drop into a part of a sphere. At $\mathrm{Bo} = 54$ the top is flat, and only the edge, about $\ell_\mathrm{c}$ wide, is curved. @fig:phe-height gives the height against the half width. A small drop grows in height with its width. A wide puddle stops at a thickness of about $2\ell_\mathrm{c}\sin(\theta/2)$, which is 4.3 mm on wax [@degennes2004].
 
 ::: figure fig:phe-height {fig=f1-11-height width=0.8}
 The height of a drop of water on wax against its half width, on log axes, from the same solutions. The dashed line is a part of a sphere, and the dotted line is the thickness of a wide puddle, 4.3 mm. The curve turns from one to the other near the capillary length, 2.7 mm. A wide drop is a little higher than the puddle, and comes down to it slowly. The four dots are the drops of @fig:phe-drops.
@@ -30,7 +30,7 @@ The height of a drop of water on wax against its half width, on log axes, from t
 
 ## Insects on water
 
-A pond skater stands on water. Its legs press small dents into the surface, and the surface pulls up on each side of each leg. With all its legs in contact over a length $L$, the force of the surface can be as large as $2\gamma L$.
+A pond skater stands on water. Its legs press small dents into the surface, and the surface pulls up on each side of each leg. With all its legs in contact over a length $L$, the force of the surface can be as large as $2\gamma L$. @fig:phe-skater shows a cut across one leg.
 
 ::: figure fig:phe-skater {fig=f1-11-skater width=0.8}
 A leg of a pond skater on water, in a cut across the leg. The leg presses a dent into the surface. On each side the surface pulls with the force $\gamma$ per length along the leg. The upward parts of the two pulls carry the weight.
@@ -52,7 +52,7 @@ A pond skater has a mass of 10 mg, and its legs touch the water over 4 cm in all
 
 A drop grows at the tip of a dropper until its weight is larger than the pull of the surface around the tip. With the tip of radius $r$, the surface pulls up along the length $2\pi r$, so the drop falls when
 $$ m g = 2\pi r \gamma . $$ {#eq:phe-tate}
-This is **Tate's law** [@tate1864]. Tate weighed drops from tubes of different widths, and found that their weight was in proportion to the width of the tube.
+This is **Tate's law** [@tate1864]. Tate weighed drops from tubes of different widths, and found that their weight was in proportion to the width of the tube. @fig:phe-dropper shows the two forces on the drop.
 
 ::: figure fig:phe-dropper {fig=f1-11-dropper width=0.8}
 A drop hangs from the tip of a dropper of radius $r$. The surface pulls up all around the tip with the force $\gamma$ per length, $2\pi r\gamma$ in all, and the weight $mg$ pulls down. The drop falls when the weight is the larger.

@@ -10,7 +10,7 @@ Take a column of rock of height $h$ and density $\rho$, on a body with the gravi
 $$ p = \rho g h , $$ {#eq:phe-column-pressure}
 the same law as for a column of water. Rock carries a pressure up to a limit $\sigma_\mathrm{y}$, the **yield stress**. Above it the rock crushes or flows. So a mountain stands only while $\rho g h \le \sigma_\mathrm{y}$, and from this bound
 $$ h \le h_\mathrm{max} = \frac{\sigma_\mathrm{y}}{\rho g} . $$ {#eq:phe-hmax}
-For a given rock, $h_\mathrm{max}$ goes as $1/g$. A planet with half of our gravity can carry mountains twice as high.
+For a given rock, $h_\mathrm{max}$ goes as $1/g$. A planet with half of our gravity can carry mountains twice as high. @fig:phe-column shows the column and the pressure at its base.
 
 ::: figure fig:phe-column {fig=f1-11-column width=0.8}
 A column of rock of height $h$ on the ground of a body with the gravity $g$. The weight of the column, $\rho g h$ for each area of its base, presses on the rock under it. Where this pressure is larger than the yield stress $\sigma_\mathrm{y}$, the rock at the base flows to the sides.

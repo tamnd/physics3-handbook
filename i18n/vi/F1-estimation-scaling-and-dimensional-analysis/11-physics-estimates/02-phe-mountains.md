@@ -1,7 +1,7 @@
 ---
 title: Một ngọn núi có thể cao đến đâu?
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/02-phe-mountains.md
-source_hash: "02479bfa"
+source_hash: "172a509e"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy lấy một cột đá có độ cao $h$ và khối lượng riêng $\rho$,
 $$ p = \rho g h , $$ {#eq:phe-column-pressure}
 cùng định luật như với một cột nước. Đá chịu được áp suất đến một giới hạn $\sigma_\mathrm{y}$, gọi là **giới hạn chảy**. Trên giới hạn đó, đá bị nghiền vỡ hoặc chảy. Vậy một ngọn núi chỉ đứng vững khi $\rho g h \le \sigma_\mathrm{y}$, và từ cận này
 $$ h \le h_\mathrm{max} = \frac{\sigma_\mathrm{y}}{\rho g} . $$ {#eq:phe-hmax}
-Với cùng một loại đá, $h_\mathrm{max}$ tỉ lệ với $1/g$. Một hành tinh có trọng trường bằng một nửa của chúng ta có thể mang những ngọn núi cao gấp đôi.
+Với cùng một loại đá, $h_\mathrm{max}$ tỉ lệ với $1/g$. Một hành tinh có trọng trường bằng một nửa của chúng ta có thể mang những ngọn núi cao gấp đôi. @fig:phe-column cho thấy cột đá và áp suất ở chân của nó.
 
 ::: figure fig:phe-column {fig=f1-11-column width=0.8}
 Một cột đá có độ cao $h$ trên mặt đất của một thiên thể có gia tốc trọng trường $g$. Trọng lượng của cột, $\rho g h$ trên mỗi đơn vị diện tích đáy, ép lên lớp đá dưới nó. Ở nơi áp suất này lớn hơn giới hạn chảy $\sigma_\mathrm{y}$, đá ở chân cột chảy sang hai bên.

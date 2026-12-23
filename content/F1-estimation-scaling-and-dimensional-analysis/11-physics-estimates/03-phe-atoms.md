@@ -40,11 +40,11 @@ Estimate the density, the bulk modulus and the speed of sound of iron, and compa
 *Check.* Iron has $\rho = \qty{7874}{kg/m^3}$ and $B = \qty{1.68e11}{Pa}$ [@kittel2005], so $\sqrt{B/\rho} = \qty{4.6}{km/s}$. The estimates are low by the factors 1.3, 3.8 and 1.7, and all three are within a factor of 4.
 :::
 
+@fig:phe-iron puts the three ratios on one log axis. The stiffness is the worst, because @eq:phe-bulk uses the depth of the energy of the bond and not its curvature. The bond is stiffer than its depth says, by a factor of a few, for most solids. The estimates have no free number in them, and they are all near the measured values.
+
 ::: figure fig:phe-iron {fig=f1-11-iron width=0.8}
 The Weisskopf estimates of the density, the bulk modulus and the speed of sound of iron, on a log axis. Each is a part of the measured value of Kittel. A dot at 1 would be exact. The shaded band runs from a third to three times the measured value.
 :::
-
-@fig:phe-iron puts the three ratios on one log axis. The stiffness is the worst, because @eq:phe-bulk uses the depth of the energy of the bond and not its curvature. The bond is stiffer than its depth says, by a factor of a few, for most solids. The estimates have no free number in them, and they are all near the measured values.
 
 ## The strength of rock
 

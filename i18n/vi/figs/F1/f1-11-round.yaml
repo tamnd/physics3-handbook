@@ -1,6 +1,7 @@
 # The labels of figs/F1/f1-11-round.py in Vietnamese.
 '$R$ (km)': '$R$ (km)'
 '$h/R$': '$h/R$'
+'$R_\mathrm{round}$': '$R_\mathrm{round}$'
 'Vesta': 'Vesta'
 'Ceres': 'Ceres'
 'Iapetus': 'Iapetus'

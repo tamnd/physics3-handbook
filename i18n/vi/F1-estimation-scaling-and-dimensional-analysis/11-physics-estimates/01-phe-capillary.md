@@ -1,7 +1,7 @@
 ---
 title: Giọt và độ dài mao dẫn
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/01-phe-capillary.md
-source_hash: "99b87e6e"
+source_hash: "edcd8dac"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -22,11 +22,11 @@ Nó là một nhóm thuộc loại mà Chương 5 đã tìm, không có đơn v�
 $$ \ell_\mathrm{c} = \sqrt{\frac{\gamma}{\rho g}} . $$ {#eq:phe-capillary-length}
 Với nước $\ell_\mathrm{c} = \qty{2.7}{mm}$, và với thủy ngân là 1,9 mm, như B1 đã tìm. Với độ dài này, số Bond bằng $(L/\ell_\mathrm{c})^{2}$. Một giọt 1 mm có $\mathrm{Bo} = 0.13$, và một giọt 1 cm có $\mathrm{Bo} = 13$.
 
+@fig:phe-drops cho thấy sự thay đổi của hình dạng. Mỗi giọt được thu phóng về một bề rộng, nên chỉ hình dạng của nó thay đổi. Ở $\mathrm{Bo} = 0.03$, mặt ngoài giữ giọt thành một phần của mặt cầu. Ở $\mathrm{Bo} = 54$, đỉnh giọt phẳng, và chỉ có mép, rộng khoảng $\ell_\mathrm{c}$, là cong. @fig:phe-height cho độ cao theo nửa bề rộng. Một giọt nhỏ cao lên theo bề rộng của nó. Một vũng rộng dừng ở bề dày vào khoảng $2\ell_\mathrm{c}\sin(\theta/2)$, tức là 4,3 mm trên sáp [@degennes2004].
+
 ::: figure fig:phe-drops {fig=f1-11-drops width=1}
 Các giọt nước trên sáp, với góc tiếp xúc 105°, từ phương trình Young-Laplace. Nửa bề rộng của chúng là 0,5 mm, 2 mm, 5 mm và 20 mm, và mỗi giọt được thu phóng về cùng một bề rộng. Số Bond của mỗi nửa bề rộng ghi dưới giọt. Giọt nhỏ nhất là một phần của mặt cầu, còn giọt lớn nhất là một vũng dẹt.
 :::
-
-@fig:phe-drops cho thấy sự thay đổi của hình dạng. Mỗi giọt được thu phóng về một bề rộng, nên chỉ hình dạng của nó thay đổi. Ở $\mathrm{Bo} = 0.03$, mặt ngoài giữ giọt thành một phần của mặt cầu. Ở $\mathrm{Bo} = 54$, đỉnh giọt phẳng, và chỉ có mép, rộng khoảng $\ell_\mathrm{c}$, là cong. @fig:phe-height cho độ cao theo nửa bề rộng. Một giọt nhỏ cao lên theo bề rộng của nó. Một vũng rộng dừng ở bề dày vào khoảng $2\ell_\mathrm{c}\sin(\theta/2)$, tức là 4,3 mm trên sáp [@degennes2004].
 
 ::: figure fig:phe-height {fig=f1-11-height width=0.8}
 Độ cao của một giọt nước trên sáp theo nửa bề rộng của nó, trên các trục logarit, từ cùng các nghiệm đó. Đường nét đứt là một phần của mặt cầu, còn đường chấm là bề dày của một vũng rộng, 4,3 mm. Đường cong chuyển từ đường này sang đường kia gần độ dài mao dẫn, 2,7 mm. Một giọt rộng cao hơn vũng một chút, và hạ dần về nó. Bốn điểm là các giọt của @fig:phe-drops.
@@ -34,7 +34,7 @@ Các giọt nước trên sáp, với góc tiếp xúc 105°, từ phương trì
 
 ## Côn trùng trên mặt nước
 
-Một con nhện nước đứng trên mặt nước. Chân của nó ấn những vết lõm nhỏ vào mặt nước, và mặt nước kéo lên ở mỗi bên của mỗi chân. Khi tất cả các chân tiếp xúc trên một độ dài $L$, lực của mặt ngoài có thể lớn tới $2\gamma L$.
+Một con nhện nước đứng trên mặt nước. Chân của nó ấn những vết lõm nhỏ vào mặt nước, và mặt nước kéo lên ở mỗi bên của mỗi chân. Khi tất cả các chân tiếp xúc trên một độ dài $L$, lực của mặt ngoài có thể lớn tới $2\gamma L$. @fig:phe-skater cho thấy một mặt cắt ngang qua một chân.
 
 ::: figure fig:phe-skater {fig=f1-11-skater width=0.8}
 Một chân của con nhện nước trên mặt nước, trong một mặt cắt ngang qua chân. Chân ấn một vết lõm vào mặt nước. Ở mỗi bên, mặt ngoài kéo với lực $\gamma$ trên mỗi độ dài dọc theo chân. Các thành phần hướng lên của hai lực kéo đỡ trọng lượng.
@@ -56,7 +56,7 @@ Một con nhện nước có khối lượng 10 mg, và chân của nó chạm m
 
 Một giọt lớn dần ở đầu ống nhỏ giọt cho đến khi trọng lượng của nó lớn hơn lực kéo của mặt ngoài quanh đầu ống. Với đầu ống có bán kính $r$, mặt ngoài kéo lên dọc theo độ dài $2\pi r$, nên giọt rơi khi
 $$ m g = 2\pi r \gamma . $$ {#eq:phe-tate}
-Đây là **định luật Tate** [@tate1864]. Tate đã cân các giọt từ các ống có bề rộng khác nhau, và thấy rằng trọng lượng của chúng tỉ lệ với bề rộng của ống.
+Đây là **định luật Tate** [@tate1864]. Tate đã cân các giọt từ các ống có bề rộng khác nhau, và thấy rằng trọng lượng của chúng tỉ lệ với bề rộng của ống. @fig:phe-dropper cho thấy hai lực tác dụng lên giọt.
 
 ::: figure fig:phe-dropper {fig=f1-11-dropper width=0.8}
 Một giọt treo ở đầu một ống nhỏ giọt có bán kính $r$. Mặt ngoài kéo lên quanh đầu ống với lực $\gamma$ trên mỗi độ dài, tổng cộng $2\pi r\gamma$, còn trọng lượng $mg$ kéo xuống. Giọt rơi khi trọng lượng lớn hơn.

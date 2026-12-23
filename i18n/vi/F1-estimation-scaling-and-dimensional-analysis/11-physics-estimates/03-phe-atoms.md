@@ -1,7 +1,7 @@
 ---
 title: Ước lượng từ nguyên tử
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/03-phe-atoms.md
-source_hash: "a1e316ba"
+source_hash: "b42611d0"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -44,11 +44,11 @@ Hãy ước lượng khối lượng riêng, suất nén khối và tốc độ 
 *Kiểm tra.* Sắt có $\rho = \qty{7874}{kg/m^3}$ và $B = \qty{1.68e11}{Pa}$ [@kittel2005], nên $\sqrt{B/\rho} = \qty{4.6}{km/s}$. Các ước lượng thấp hơn theo các hệ số 1,3, 3,8 và 1,7, và cả ba đều nằm trong phạm vi hệ số 4.
 :::
 
+@fig:phe-iron đặt ba tỉ số trên một trục logarit. Độ cứng sai nhiều nhất, vì @eq:phe-bulk dùng độ sâu của năng lượng liên kết chứ không dùng độ cong của nó. Với hầu hết các chất rắn, liên kết cứng hơn mức độ sâu của nó cho biết, theo một hệ số vài lần. Các ước lượng không có con số tự do nào, và tất cả đều gần các giá trị đo.
+
 ::: figure fig:phe-iron {fig=f1-11-iron width=0.8}
 Các ước lượng Weisskopf của khối lượng riêng, suất nén khối và tốc độ âm của sắt, trên một trục logarit. Mỗi ước lượng được tính theo phần của giá trị đo của Kittel. Một điểm ở 1 sẽ là chính xác. Dải tô màu chạy từ một phần ba đến ba lần giá trị đo.
 :::
-
-@fig:phe-iron đặt ba tỉ số trên một trục logarit. Độ cứng sai nhiều nhất, vì @eq:phe-bulk dùng độ sâu của năng lượng liên kết chứ không dùng độ cong của nó. Với hầu hết các chất rắn, liên kết cứng hơn mức độ sâu của nó cho biết, theo một hệ số vài lần. Các ước lượng không có con số tự do nào, và tất cả đều gần các giá trị đo.
 
 ## Độ bền của đá
 
