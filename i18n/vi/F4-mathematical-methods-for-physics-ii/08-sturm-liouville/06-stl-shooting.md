@@ -44,7 +44,7 @@ Một hạt có khối lượng bằng sợi xích treo ở đầu dưới một
 $$ \lambda_1 L = 1.11603 , \qquad f_1 = \frac{1}{2\pi}\sqrt{\frac{g\,\lambda_1 L}{L}} = \frac{1}{2\pi}\sqrt{\frac{\qty{9.81}{m/s^2}\times1.11603}{\qty{0.80}{m}}} = \qty{0.5888}{Hz} . $$
 Hạt hạ tần số từ \qty{0.6701}{Hz} xuống \qty{0.5888}{Hz}.
 
-*Kiểm tra.* Dạng thử thẳng của @exr:stl-bead cho $(1/2 + 1)/(1/3 + 1) = 1{,}125$, cao hơn $1{,}11603$ là \qty{0.80}{\%}, ở phía trên như một cận Rayleigh phải thế. Giá trị riêng thứ hai nhảy từ $7{,}6178$ lên $16{,}660$, vì hạt nặng gần như đứng yên trong mode 2.
+*Kiểm tra.* Dạng thử thẳng của @exr:stl-bead cho $(1/2 + 1)/(1/3 + 1) = 1{,}125$, cao hơn $1{,}11603$ là \qty{0.80}{\%}, nằm về phía cao, đúng như một cận Rayleigh phải có. Giá trị riêng thứ hai nhảy từ $7{,}6178$ lên $16{,}660$, vì hạt nặng gần như đứng yên trong mode 2.
 :::
 
 ## Bao nhiêu bước

@@ -111,7 +111,7 @@ Xét sợi xích của @ex:stl-shoot-bead, với hạt nặng bằng cả sợi 
 ## Bài thực hành
 
 ::: exercise exr:stl-lab-g {level=2 kind=computation}
-Dùng các số khung hình mẫu của @sec:stl-chain-lab. (a) Khớp đường thẳng $T^2 = sL + b$ với năm điểm, để hệ số chặn $b$ tự do. Tìm $g$ từ $s$ với $\lambda_1 L = 1{,}4458$. (b) Một bạn dùng định luật con lắc $T = 2\pi\sqrt{L/g}$ với cùng hệ số góc. Bạn ấy được $g$ bằng bao nhiêu, và vì sao giá trị đó sai đúng $1{,}4458$ lần? (c) Mỗi chiều dài đều bị đo ngắn đi \qty{5}{mm}. Trong $s$ và $b$, đại lượng nào thay đổi, và giá trị $g$ nào vẫn đáng tin?
+Dùng các số khung hình mẫu của @sec:stl-chain-lab. (a) Khớp đường thẳng $T^2 = sL + b$ với năm điểm, để tung độ gốc $b$ tự do. Tìm $g$ từ $s$ với $\lambda_1 L = 1{,}4458$. (b) Một bạn dùng định luật con lắc $T = 2\pi\sqrt{L/g}$ với cùng hệ số góc. Bạn ấy được $g$ bằng bao nhiêu, và vì sao giá trị đó sai đúng $1{,}4458$ lần? (c) Mỗi chiều dài đều bị đo ngắn đi \qty{5}{mm}. Trong $s$ và $b$, đại lượng nào thay đổi, và giá trị $g$ nào vẫn đáng tin?
 :::
 
 ::: exercise exr:stl-lab-node {level=2 kind=computation}

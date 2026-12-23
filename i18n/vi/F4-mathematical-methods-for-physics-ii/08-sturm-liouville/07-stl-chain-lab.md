@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: quay video một sợi xích treo"
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/07-stl-chain-lab.md
-source_hash: "18bef956"
+source_hash: "d5f34fc2"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,14 +31,14 @@ Tỉ số tần số là $f_2/f_1 = \sqrt{7{,}6178/1{,}4458} = 2{,}2954$, khác 
 
 1. Trước khi bắt đầu, hãy ghi lại dự đoán. Sợi xích dài \qty{80}{cm} lắc nhanh hơn hay chậm hơn một hòn bi nhỏ treo trên sợi chỉ cùng chiều dài, và hơn kém bao nhiêu?
 2. Cho sợi xích treo \qty{30}{cm} dưới kẹp, và đo $L$ từ kẹp tới đáy bi cuối cùng. Kéo đầu dưới sang ngang chừng một phần mười $L$, giữ sợi xích thẳng, rồi thả. Sợi xích thẳng gần với mode thứ nhất (@sec:stl-expansion). Để nó lắc hai lần cho cú giật lúc thả tắt đi, rồi quay hai mươi dao động.
-3. Trong video, tìm khung hình mà đầu dưới đi qua dải băng dính theo chiều sang phải. Đếm số khung hình tới lần đi qua giống thế sau hai mươi dao động. Bấm giờ lúc đi qua ở giữa, nơi đầu dưới chuyển động nhanh nhất, chứ không phải ở chỗ quay đầu, nơi nó chậm lại lâu.
+3. Trong video, tìm khung hình mà đầu dưới đi qua dải băng dính theo chiều sang phải. Đếm số khung hình tới lần đi qua giống thế sau hai mươi dao động. Bấm giờ lúc đi qua ở giữa, nơi đầu dưới chuyển động nhanh nhất, chứ không phải ở chỗ quay đầu, nơi nó gần như dừng lại.
 4. Lặp lại với $L = \qty{45}{cm}$, \qty{60}{cm}, \qty{80}{cm} và \qty{100}{cm}. Mỗi chu kì tính bằng giây là $T = (\text{số khung})/(30 \times 20)$.
 5. Khớp $T = C\sqrt{L}$ với năm điểm. Tìm $g$ từ $C$ với $\lambda_1 L = 1{,}4458$, hoặc tìm $\lambda_1 L$ từ $C$ với $g$ tại nơi bạn ở.
 6. Với $L = \qty{80}{cm}$, tháo kẹp khỏi giá và cầm nó trong tay. Đặt máy đếm nhịp ở $92$ nhịp mỗi phút, và đưa tay sang phải vài milimét ở mỗi nhịp. Chỉnh nhịp một chút tới khi đầu dưới lắc ngược chiều với phần giữa sợi xích, với một điểm đứng yên ở giữa chúng.
 7. Quay sợi xích với thước phía sau. Đọc độ cao của điểm đứng yên. Rồi giữ tay yên và đếm số khung hình của mười dao động của đầu dưới, trong lúc sợi xích lắc tự do với dạng ấy.
 
 ::: safety
-Giữ dao động nhỏ và để sợi xích tránh xa mắt; sợi xích vung mạnh có thể quất như roi. Nếu giá cao, hãy dùng một bậc đứng vững, đừng dùng ghế có bánh xe.
+Giữ dao động nhỏ và để sợi xích tránh xa mắt; sợi xích vung mạnh có thể quất như roi. Nếu giá cao, hãy đứng trên một chiếc thang nhỏ vững chắc, đừng dùng ghế có bánh xe.
 :::
 :::
 
@@ -74,7 +74,7 @@ Mode thứ hai của sợi xích dài \qty{80}{cm}, độ cao hướng lên trê
 
 ## Bài thực hành cho thấy gì
 
-Con số nào của bài thực hành chính xác nhất? Nhờ phép đếm khung hình, đó là chu kì. Một khung hình là \qty{33}{ms}, nhưng hai mươi dao động trải nó ra trên tới \qty{33}{s}, nên chu kì chính xác tới \qty{0.1}{\%} đến \qty{0.2}{\%}. Khi đó $g$ từ mỗi chiều dài chính xác tới gấp đôi mức ấy, và tốt hơn khi khớp cả năm. Chiều dài là nguồn sai số tiếp theo. Sai \qty{2}{mm} trên $L = \qty{30}{cm}$ dời chu kì dự đoán đi \qty{0.3}{\%}. Hãy đo tới đáy bi cuối cùng, vì mô hình tính cả sợi xích.
+Con số nào của bài thực hành chính xác nhất? Nhờ phép đếm khung hình, đó là chu kì. Một khung hình là \qty{33}{ms}, nhưng hai mươi dao động trải nó ra trên tới \qty{33}{s}, nên chu kì chính xác tới \qty{0.1}{\%} đến \qty{0.2}{\%}. Khi đó sai số phần trăm của $g$ tính từ mỗi chiều dài lớn gấp đôi, và nhỏ hơn khi khớp cả năm chiều dài. Chiều dài là nguồn sai số tiếp theo. Sai \qty{2}{mm} trên $L = \qty{30}{cm}$ dời chu kì dự đoán đi \qty{0.3}{\%}. Hãy đo tới đáy bi cuối cùng, vì mô hình tính cả sợi xích.
 
 Sợi xích bi gần với mô hình, nhưng không trùng với nó. Sợi xích dài \qty{30}{cm} có chừng một trăm bi, nên mỗi bậc của nó nhỏ so với chiều dài của mọi mode thấp. Nó uốn gần như không có độ cứng, và không khí làm dao động tắt dần mà không đổi chu kì bao nhiêu. Dao động rộng thì không còn tuyến tính, và nó kéo dài chu kì như ở con lắc, nên hãy giữ đầu dưới trong phạm vi một phần mười $L$. Kẹp không được xê dịch. Một cái kẹp trên giá lỏng thêm vào dao động của chính nó và hạ cả hai tần số.
 

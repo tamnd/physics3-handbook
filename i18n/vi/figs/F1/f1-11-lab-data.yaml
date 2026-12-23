@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-11-lab-data.py in Vietnamese.
+'$\gamma$ (N/m)': '$\gamma$ (N/m)'
+'$m$ (mg)': '$m$ (mg)'
+'Tate''s law': 'định luật Tate'
+'0.62 $\times$ Tate''s law': '0,62 $\times$ định luật Tate'
+'water': 'nước'
+'soapy water': 'nước xà phòng'
+'simulated': 'mô phỏng'
+'A graph of the mass of one drop in milligrams, from 0 to 70 up, against the surface tension in newtons per metre, from 0 to 0.08 across, marked simulated. A dashed straight line from the origin, marked Tate''s law, passes 60.6 mg at 0.0728. A solid line in the accent, marked 0.62 times Tate''s law, rises less steeply. Two dots lie on or near the solid line: soapy water, 16.0 mg at 0.030, and water, 37.6 mg at 0.0728. Their bars of one standard error are shorter than the dots are wide.': 'Đồ thị của khối lượng của một giọt tính bằng miligam, từ 0 đến 70 theo chiều dọc, theo sức căng mặt ngoài tính bằng niutơn trên mét, từ 0 đến 0,08 theo chiều ngang, ghi mô phỏng. Một đường thẳng nét đứt từ gốc, ghi định luật Tate, đi qua 60,6 mg ở 0,0728. Một đường liền màu nhấn, ghi 0,62 lần định luật Tate, đi lên thoải hơn. Hai điểm nằm trên hoặc gần đường liền: nước xà phòng, 16,0 mg ở 0,030, và nước, 37,6 mg ở 0,0728. Các thanh một sai số chuẩn của chúng ngắn hơn bề rộng của các điểm.'

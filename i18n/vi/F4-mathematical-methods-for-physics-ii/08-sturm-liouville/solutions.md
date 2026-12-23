@@ -43,7 +43,7 @@ reviewed_by: ""
 ::: answer chk:stl-polynomials
 1. $\lambda = 3 \times 4 = 12$, và có ba không điểm, tại $0$ và $\pm 0{,}7746$.
 2. $H_1 H_3 = 16x^4 - 24x^2$, và $16 \times 3\sqrt{\pi}/4 - 24 \times \sqrt{\pi}/2 = 12\sqrt{\pi} - 12\sqrt{\pi} = 0$.
-3. Ở đó $p = 1 - x^2 = 0$, nên ngoặc vuông của @eq:stl-green bằng không với hai nghiệm hữu hạn bất kỳ. Điều kiện chỉ còn là nghiệm phải hữu hạn.
+3. Ở đó $p = 1 - x^2 = 0$, nên ngoặc vuông của @eq:stl-green bằng không với hai nghiệm hữu hạn bất kì. Điều kiện chỉ còn là nghiệm phải hữu hạn.
 :::
 
 ::: answer chk:stl-shooting
@@ -309,15 +309,15 @@ Với (a), dùng quy tắc ở @sec:stl-shooting: phát bắn có $k$ không đi
 :::
 
 ::: solution exr:stl-lab-g
-(a) Năm điểm $(L, T^2)$ của bảng cho hệ số góc $s = \qty{2.7820}{s^2/m}$ và hệ số chặn $b = \qty{0.0013}{s^2}$, gần bằng không như @eq:stl-lab-period dự đoán. Vì $T^2 = 4\pi^2 L/(g\,\lambda_1 L)$, hệ số góc cho $g = 4\pi^2/(1{,}4458 \times \qty{2.7820}{s^2/m}) = \qty{9.815}{m/s^2}$. Phép khớp qua gốc toạ độ ở @sec:stl-chain-lab cho \qty{9.808}{m/s^2}; để hệ số chặn tự do thì mất bớt độ chính xác.
+(a) Năm điểm $(L, T^2)$ của bảng cho hệ số góc $s = \qty{2.7820}{s^2/m}$ và tung độ gốc $b = \qty{0.0013}{s^2}$, gần bằng không như @eq:stl-lab-period dự đoán. Vì $T^2 = 4\pi^2 L/(g\,\lambda_1 L)$, hệ số góc cho $g = 4\pi^2/(1{,}4458 \times \qty{2.7820}{s^2/m}) = \qty{9.815}{m/s^2}$. Phép khớp qua gốc toạ độ ở @sec:stl-chain-lab cho \qty{9.808}{m/s^2}; để tung độ gốc tự do thì mất bớt độ chính xác.
 
 (b) Định luật con lắc cho $g = 4\pi^2/s = \qty{14.19}{m/s^2}$, sai $1{,}4458$ lần. Định luật ấy dồn toàn bộ khối lượng về đầu dưới, nơi $\lambda_1 L = 1$. Sợi xích mang khối lượng trải dọc cả chiều dài, nên nó dao động nhanh hơn, và hệ số góc $s$ của nó nhỏ hơn $1{,}4458$ lần.
 
-(c) Chiều dài ngắn đi \qty{5}{mm} dời mọi điểm sang trái cùng một lượng. Hệ số góc giữ nguyên, còn hệ số chặn tăng thêm $s \times \qty{0.005}{m} = \qty{0.0139}{s^2}$, thành \qty{0.0152}{s^2}. Vậy giá trị $g$ lấy từ hệ số góc của phép khớp tự do vẫn đáng tin. Một phép khớp qua gốc toạ độ lúc này sẽ cho \qty{9.742}{m/s^2}, thấp hơn \qty{0.7}{\%}.
+(c) Chiều dài ngắn đi \qty{5}{mm} dời mọi điểm sang trái cùng một lượng. Hệ số góc giữ nguyên, còn tung độ gốc tăng thêm $s \times \qty{0.005}{m} = \qty{0.0139}{s^2}$, thành \qty{0.0152}{s^2}. Vậy giá trị $g$ lấy từ hệ số góc của phép khớp tự do vẫn đáng tin. Một phép khớp qua gốc toạ độ lúc này sẽ cho \qty{9.742}{m/s^2}, thấp hơn \qty{0.7}{\%}.
 :::
 
 ::: answer exr:stl-lab-node
-(a) $S(\lambda_n x) = 0$ khi $\lambda_n x$ là một không điểm $\lambda_k L$ của $S$, với $k < n$. (b) Cao hơn đầu dưới \qty{6.18}{cm} và \qty{32.55}{cm}. (c) $f_3 = \qty{2.4115}{Hz}$, máy đếm nhịp đặt $145$ nhịp mỗi phút. (d) Nó tắt nhanh hơn, nút dưới nằm gần đầu xích, và tay phải đẩy nhanh hơn, nhẹ hơn.
+(a) $S(\lambda_n x) = 0$ khi $\lambda_n x$ là một không điểm $\lambda_k L$ của $S$, với $k < n$. (b) Cao hơn đầu dưới \qty{6.18}{cm} và \qty{32.55}{cm}. (c) $f_3 = \qty{2.4115}{Hz}$, máy đếm nhịp đặt $145$ nhịp mỗi phút. (d) Nó tắt nhanh hơn, nút dưới nằm gần đầu xích, và mỗi cú đẩy phải nhanh hơn, nhẹ hơn.
 :::
 
 ::: solution exr:stl-lab-node

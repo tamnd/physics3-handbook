@@ -32,7 +32,7 @@ def guitar_strings(c):
                   yticklabels=["%g" % y for y in YT], grid=False)
     c.segment((3.5, math.log10(0.2)), (3.5, 1.0), color="muted", width=0.7, dash="dashed")
     c.text((2.0, 0.85), "plain", pos="center", halo=True)
-    c.text((5.0, 0.85), "wound", pos="center", halo=True)
+    c.text((4.5, 0.85), "wound", pos="center", halo=True)
     pts = [(i + 1, math.log10(g)) for i, g in enumerate(G)]
     c.polyline(pts, color="accent", width=0.9)
     for (x, y), g in zip(pts, G):

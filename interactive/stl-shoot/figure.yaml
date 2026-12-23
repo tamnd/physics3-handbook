@@ -40,8 +40,8 @@ readout:
     digits: 0
 say:
   lands:
-    en: "Computed by stepping the equation. The shot lands on the hook: this value of Λ is a mode, and its shape has {zeros} zeros inside the chain."
-    vi: "Tính bằng cách đi từng bước theo phương trình. Phát bắn rơi đúng vào móc: giá trị Λ này là một mode, và dạng của nó có {zeros} không điểm trong sợi xích."
+    en: "Computed by stepping the equation. The shot lands on the hook: this value of Λ is a mode. Zeros of its shape inside the chain: {zeros}."
+    vi: "Tính bằng cách đi từng bước theo phương trình. Phát bắn rơi đúng vào móc: giá trị Λ này là một mode. Số không điểm của nó trong sợi xích: {zeros}."
   right:
     en: "Computed by stepping the equation. The shot passes the hook on the right. Change Λ until the miss changes sign: a mode lies in between."
     vi: "Tính bằng cách đi từng bước theo phương trình. Phát bắn đi qua bên phải móc. Đổi Λ tới khi độ lệch đổi dấu: giữa hai giá trị đó có một mode."

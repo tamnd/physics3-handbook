@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.64pt" height="208.68pt" viewBox="0 0 372.64 208.68">
 <!-- figure b1-09-opening from figs/B1/b1-09-opening.py, function opening; fig:mus-opening -->
-<metadata id="m3-figure">{"name": "b1-09-opening", "source": "figs/B1/b1-09-opening.py", "function": "opening", "labels": ["fig:mus-opening"], "sha256": "2f4ea41b2468b43ce76b03d78d3ff6a79d9f5b508e751da91a675492f7f33e6e", "sidecar": "d21083511882178e31e669d275aa47b5111b896429230883142e7051d4fd7607", "alt": "Two panels. Top: a string stretched between a nut on the left and a bridge on the right, bent into a smooth shape with a broad hump and a gentle dip, much larger than on a real string. Bottom: a bar chart of the spectrum of the note, with bars at 110, 220, 330 and more hertz up to 1100. The first bar is tallest and the bars get shorter towards the right; the bars at 550 Hz and 1100 Hz are missing."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-opening", "source": "figs/B1/b1-09-opening.py", "function": "opening", "labels": ["fig:mus-opening"], "sha256": "045390c10c59dcc9e99fd075efcca62d6616e01257e84ce818c2cbf216b75007", "sidecar": "d21083511882178e31e669d275aa47b5111b896429230883142e7051d4fd7607", "alt": "Two panels. Top: a string stretched between a nut on the left and a bridge on the right, bent into a smooth shape with a broad hump and a gentle dip, much larger than on a real string. Bottom: a bar chart of the spectrum of the note, with bars at 110, 220, 330 and more hertz up to 1100. The first bar is tallest and the bars get shorter towards the right; the bars at 550 Hz and 1100 Hz are missing."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

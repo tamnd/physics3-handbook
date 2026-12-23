@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-11-power.py in Vietnamese.
+'$t$ (s)': '$t$ (s)'
+'$P$ (W)': '$P$ (W)'
+'food of a day, 97 W': 'thức ăn của một ngày, 97 W'
+'1050 W at 10 s': '1050 W trong 10 s'
+'256 W at 1 h': '256 W trong 1 h'
+'A graph on log axes of the power in watts, from 50 to 3000 up, against the time of the effort in seconds, from 1 to 100 000 across. A curve in the accent falls from near 1500 W at 1 s, through a dot at 1050 W at 10 s, and levels out toward 250 W, with a dot at 256 W at 3600 s. A dotted level line near 100 W is marked food of a day, 97 W.': 'Đồ thị trên các trục logarit của công suất tính bằng oát, từ 50 đến 3000 theo chiều dọc, theo thời gian của nỗ lực tính bằng giây, từ 1 đến 100 000 theo chiều ngang. Một đường cong màu nhấn đi xuống từ gần 1500 W ở 1 s, qua một điểm ở 1050 W ở 10 s, rồi chững lại về phía 250 W, với một điểm ở 256 W ở 3600 s. Một đường nằm ngang chấm chấm gần 100 W ghi thức ăn của một ngày, 97 W.'

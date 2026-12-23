@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="309.35pt" height="186.51pt" viewBox="0 0 309.35 186.51">
 <!-- figure b1-09-guitar-strings from figs/B1/b1-09-guitar-strings.py, function guitar_strings; fig:mus-guitar-strings -->
-<metadata id="m3-figure">{"name": "b1-09-guitar-strings", "source": "figs/B1/b1-09-guitar-strings.py", "function": "guitar_strings", "labels": ["fig:mus-guitar-strings"], "sha256": "2ca6e7cd4f90f76ba07092389a17a7bbe79e9805cd84f45b519ee12102bd4c90", "sidecar": "40a80b09dee2528eec35ac570c6b7870ef6af4932a528abf267d29882cc8946c", "alt": "A graph of the mass per length in grams per metre, on a log axis from 0.2 to 10, for the six strings of a guitar, from E4 on the left to E2 on the right. Six dots rise along a nearly straight line: 0.381, 0.679, 1.078, 1.921, 3.423 and 6.099. The steps between neighbours are labelled times 1.78, except times 1.59 from B3 to G3. A dashed vertical line splits the three plain strings on the left from the three wound strings on the right, and the two groups are labelled plain and wound."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-guitar-strings", "source": "figs/B1/b1-09-guitar-strings.py", "function": "guitar_strings", "labels": ["fig:mus-guitar-strings"], "sha256": "bbe6fe1c2c95e8100c8d3dc7bb6e10be5ee58ff7c595948de14e5279101c2e73", "sidecar": "9266b98ffbc64ea550c40bddf04d94f986c93fa9b326b9bccd210e85ba4d4a97", "alt": "A graph of the mass per length in grams per metre, on a log axis from 0.2 to 10, for the six strings of a guitar, from E4 on the left to E2 on the right. Six dots rise along a nearly straight line: 0.381, 0.679, 1.078, 1.921, 3.423 and 6.099. The steps between neighbours are labelled times 1.78, except times 1.59 from B3 to G3. A dashed vertical line splits the three plain strings on the left from the three wound strings on the right, and the two groups are labelled plain and wound."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -238,17 +238,17 @@
 <use xlink:href="#glyph-3-7" x="103.398" y="32.988"/>
 <use xlink:href="#glyph-3-8" x="107.878" y="32.988"/>
 </g>
-<path fill="#ffffff" fill-opacity="0.85" d="M 235.04 25.17 L 200.41 25.17 C 199.86 25.17 199.42 25.61 199.42 26.16 L 199.42 35.64 C 199.42 36.19 199.86 36.64 200.41 36.64 L 235.04 36.64 C 235.59 36.64 236.04 36.19 236.04 35.64 L 236.04 26.16 C 236.04 25.61 235.59 25.17 235.04 25.17 Z M 235.04 25.17 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 214.96 25.17 L 180.34 25.17 C 179.79 25.17 179.34 25.61 179.34 26.16 L 179.34 35.64 C 179.34 36.19 179.79 36.64 180.34 36.64 L 214.96 36.64 C 215.52 36.64 215.96 36.19 215.96 35.64 L 215.96 26.16 C 215.96 25.61 215.52 25.17 214.96 25.17 Z M 214.96 25.17 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-2" x="200.909" y="33.055"/>
-<use xlink:href="#glyph-3-3" x="205.434" y="33.055"/>
-<use xlink:href="#glyph-3-4" x="209.521" y="33.055"/>
+<use xlink:href="#glyph-3-2" x="180.835" y="33.055"/>
+<use xlink:href="#glyph-3-3" x="185.36" y="33.055"/>
+<use xlink:href="#glyph-3-4" x="189.447" y="33.055"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-9" x="216.362" y="33.055"/>
-<use xlink:href="#glyph-3-10" x="220.86" y="33.055"/>
-<use xlink:href="#glyph-3-11" x="225.609" y="33.055"/>
-<use xlink:href="#glyph-3-8" x="229.696" y="33.055"/>
+<use xlink:href="#glyph-3-9" x="196.288" y="33.055"/>
+<use xlink:href="#glyph-3-10" x="200.787" y="33.055"/>
+<use xlink:href="#glyph-3-11" x="205.535" y="33.055"/>
+<use xlink:href="#glyph-3-8" x="209.622" y="33.055"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-12" x="32.889" y="141.031"/>

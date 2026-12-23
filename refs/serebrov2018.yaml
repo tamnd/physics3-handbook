@@ -1,0 +1,13 @@
+key: serebrov2018
+type: article
+authors: [A. P. Serebrov, E. A. Kolomensky, A. K. Fomin, I. A. Krasnoschekova, A. V. Vassiljev, D. M. Prudnikov, others]
+title: Neutron lifetime measurements with a large gravitational trap for ultracold neutrons
+journal: Physical Review C
+volume: 97
+year: 2018
+pages: "055503"
+doi: 10.1103/PhysRevC.97.055503
+open: true
+url: https://arxiv.org/abs/1712.05663
+accessed: 2026-12-23
+note: Ultracold neutrons stored in a large open-topped trap with a cold fluoropolymer coating, extrapolated to zero wall collisions. It gives 881.5 s with 0.7 s statistical and 0.6 s systematic uncertainty, and a table of the measurements since 2000. F2 uses it in Chapter 12.
