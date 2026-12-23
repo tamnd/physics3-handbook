@@ -1,0 +1,82 @@
+# E3, chapter 1, fig:lit-square-law. A square-law detector and red light of 650 nm. The reader sets the amplitude A
+# of the wave in (c), in units of E0, the time tau over which the detector takes the mean of E^2 (as lg of the number
+# of periods) and how much time is slowed down (as lg of the factor). At the start values, A = 0.5, tau = 10 periods
+# and a factor of 10^14, the panels are the still picture, figs/E3/e3-01-square-law.py: the mean is 1/2 in (b) and
+# 1/8 in (c), and one period takes 0.22 s when slowed down, as the caption says.
+inputs:
+  - key: A
+    label:
+      en: "Amplitude of the wave in (c), in units of <var>E</var><sub>0</sub>"
+      vi: "Biên độ của sóng ở (c), theo đơn vị <var>E</var><sub>0</sub>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.5
+  - key: lt
+    label:
+      en: "Time of the mean, log<sub>10</sub>(<var>τ</var>/period)"
+      vi: "Thời gian lấy trung bình, log<sub>10</sub>(<var>τ</var>/chu kì)"
+    min: -2
+    max: 2
+    step: 0.01
+    start: 1
+  - key: k
+    label:
+      en: "Slowing of time, log<sub>10</sub> of the factor"
+      vi: "Độ làm chậm thời gian, log<sub>10</sub> của hệ số"
+    min: 13
+    max: 15
+    step: 0.1
+    start: 14
+readout:
+  - key: np
+    label:
+      en: "<var>τ</var> in periods"
+      vi: "<var>τ</var> tính theo chu kì"
+    unit: ""
+    digits: 2
+  - key: tfs
+    label:
+      en: "time of the mean <var>τ</var>"
+      vi: "thời gian lấy trung bình <var>τ</var>"
+    unit: "fs"
+    digits: 2
+  - key: swing
+    label:
+      en: "swing of the reading"
+      vi: "độ dao động của số đọc"
+    unit: "<var>E</var><sub>0</sub><sup>2</sup>"
+    digits: 3
+  - key: mc
+    label:
+      en: "mean in (c), <var>A</var><sup>2</sup>/2"
+      vi: "giá trị trung bình ở (c), <var>A</var><sup>2</sup>/2"
+    unit: "<var>E</var><sub>0</sub><sup>2</sup>"
+    digits: 3
+  - key: pslow
+    label:
+      en: "one period, slowed down"
+      vi: "một chu kì, khi làm chậm"
+    unit: "s"
+    digits: 3
+say:
+  flat:
+    en: "The detector takes the mean over {np} periods, so its reading stays at {mb} E0² in (b) and {mc} E0² in (c). The reading goes as the square of the amplitude, A² = {ratio}."
+    vi: "Đầu thu lấy trung bình qua {np} chu kì, nên số đọc đứng yên ở {mb} E0² trong (b) và {mc} E0² trong (c). Số đọc tỉ lệ với bình phương biên độ, A² = {ratio}."
+  follow:
+    en: "The time of the mean, {tfs} fs, is a small part of a period. The reading goes up and down with E², as the curve in (b) does."
+    vi: "Thời gian lấy trung bình, {tfs} fs, chỉ là một phần nhỏ của chu kì. Số đọc lên xuống theo E², giống đường cong trong (b)."
+  swing:
+    en: "The time of the mean, {np} periods, is not a whole number of half periods. The reading swings by {swing} E0² about the mean, {mb} E0². A real detector takes millions of periods, and the swing is gone."
+    vi: "Thời gian lấy trung bình, {np} chu kì, không phải là một số nguyên lần nửa chu kì. Số đọc dao động {swing} E0² quanh giá trị trung bình {mb} E0². Đầu thu thật lấy trung bình qua hàng triệu chu kì, và dao động này mất đi."
+# The still picture and the text: the mean of E^2 is E0^2/2, and half the amplitude gives a quarter of it, 1/8. The
+# frequency is c/(650 nm) = 461 THz, so a period is 2.17 fs; slowed down by 10^14 it takes 0.22 s.
+checks:
+  - in: {A: 0.5, lt: 1, k: 14}
+    out: {np: 10, tfs: 21.681666187879884, pslow: 0.21681666187879883, swing: 1.949085916259688e-17, mb: 0.5, mc: 0.125, ratio: 0.25, say: flat}
+  - in: {lt: -1.5}
+    out: {np: 0.03162277660168379, swing: 0.4967166197049932, mc: 0.125, pslow: 0.21681666187879883, say: follow}
+  - in: {lt: 0.1}
+    out: {np: 1.2589254117941673, swing: 0.06311126082915375, mc: 0.125, pslow: 0.21681666187879883, say: swing}
+  - in: {A: 1, lt: 2, k: 15}
+    out: {np: 100, swing: 3.1264185722547967e-18, mc: 0.5, pslow: 2.168166618787988, say: flat}

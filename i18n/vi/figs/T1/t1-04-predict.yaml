@@ -1,0 +1,9 @@
+# The labels of figs/T1/t1-04-predict.py in Vietnamese.
+'(a)~copper': '(a)~đồng'
+'(b)~aluminium': '(b)~nhôm'
+'copper': 'đồng'
+'aluminium': 'nhôm'
+'water': 'nước'
+'$1\ \mathrm{kg},\ 100\,^\circ\mathrm{C}$': '$1\ \mathrm{kg};\ 100\,^\circ\mathrm{C}$'
+'$1\ \mathrm{kg},\ 20\,^\circ\mathrm{C}$': '$1\ \mathrm{kg};\ 20\,^\circ\mathrm{C}$'
+'Two drawings of the same flask, each holding 1 kilogram of water at 20 degrees Celsius. Above each flask a block of 1 kilogram at 100 degrees Celsius hangs on a thread, ready to go in, with an arrow down. (a) The block is copper. (b) The block is aluminium, and it is larger, since aluminium is less dense. A question mark stands for the final temperature.': 'Hai hình vẽ cùng một bình, mỗi bình chứa 1 kilôgam nước ở 20 độ Celsius. Phía trên mỗi bình, một khối 1 kilôgam ở 100 độ Celsius treo trên sợi chỉ, sắp được thả vào, với một mũi tên hướng xuống. (a) Khối bằng đồng. (b) Khối bằng nhôm, và to hơn vì khối lượng riêng của nhôm nhỏ hơn. Dấu hỏi chỉ nhiệt độ cuối.'

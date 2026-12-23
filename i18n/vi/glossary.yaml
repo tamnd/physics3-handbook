@@ -62,6 +62,11 @@ entries:
     home: S14
     source: university textbooks
     note: the largest static friction that the two surfaces can give
+  - en: parts of the weight
+    vi: các thành phần của trọng lượng
+    home: S14
+    source: GDPT 2018
+    note: the weight split into a part along a slope and a part across it; S14 calls the weight trọng lượng
   - en: elastic limit
     vi: giới hạn đàn hồi
     home: S14
@@ -3950,7 +3955,7 @@ entries:
     home: F3
     source: university textbooks
   - en: thermal conductivity
-    vi: hệ số dẫn nhiệt
+    vi: độ dẫn nhiệt
     home: F3
     source: GDPT 2018
   - en: thermal resistance

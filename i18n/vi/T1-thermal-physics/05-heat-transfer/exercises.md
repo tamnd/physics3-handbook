@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/05-heat-transfer/exercises.md
-source_hash: "5c76b0a7"
+source_hash: "5bcb00bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 Một thùng giữ lạnh mang đi dã ngoại có thành bằng xốp polystyren dày \qty{3.0}{cm}, với $k = \qty{0.027}{W/(m.K)}$ và tổng diện tích \qty{0.90}{m^2}. Nước đá giữ bên trong ở \qty{0}{°C}, còn mặt ngoài ở \qty{30}{°C}. (a) Tìm dòng nhiệt đi vào thùng. (b) Trong một ngày bao nhiêu nhiệt đi vào? (c) Làm tan \qty{1}{kg} nước đá cần \qty{334}{kJ}. Mỗi ngày bao nhiêu nước đá tan?
 :::
 
-::: figure fig:htr-exr-profile {fig=t1-05-exr-profile width=0.7}
+::: figure fig:htr-exr-profile {fig=t1-05-exr-profile width=0.75}
 Nhiệt độ qua một bức tường ba lớp, dùng cho @exr:htr-read-profile. Mỗi lớp dày \qty{10}{cm}.
 :::
 
@@ -33,7 +33,7 @@ Tấm tường ở @fig:htr-exr-bridge có \qty{1.0}{m^2} bông thủy tinh dày
 :::
 
 ::: exercise exr:htr-wind-window {level=2 kind=computation}
-Khi có bão, lớp không khí bên ngoài tòa nhà mỏng đi, và $h$ ở đó tăng từ \qty{25}{W/(m^2.K)} lên \qty{60}{W/(m^2.K)}. (a) Tổn thất nhiệt của cửa sổ một lớp kính tăng bao nhiêu phần trăm, và của cửa sổ hai lớp kính? Dùng các giá trị của @ex:htr-window. (b) Bức tường gạch của @ex:htr-room-wall đã có \qty{10}{cm} bông thủy tinh. Tổn thất của nó tăng bao nhiêu? (c) Một ngôi nhà cũ cần sưởi nhiều hơn hẳn vào ngày có gió so với ngày lặng gió. Nếu tường và kính không giải thích được, thì điều gì giải thích?
+Khi có bão, lớp không khí bên ngoài tòa nhà mỏng đi, và $h$ ở đó tăng từ \qty{25}{W/(m^2 K)} lên \qty{60}{W/(m^2 K)}. (a) Tổn thất nhiệt của cửa sổ một lớp kính tăng bao nhiêu phần trăm, và của cửa sổ hai lớp kính? Dùng các giá trị của @ex:htr-window. (b) Bức tường gạch của @ex:htr-room-wall đã có \qty{10}{cm} bông thủy tinh. Tổn thất của nó tăng bao nhiêu? (c) Một ngôi nhà cũ cần sưởi nhiều hơn hẳn vào ngày có gió so với ngày lặng gió. Nếu tường và kính không giải thích được, thì điều gì giải thích?
 :::
 
 ## Tiếp xúc
@@ -67,7 +67,7 @@ Chiếc phích ở @fig:htr-exr-flask có hai lớp vỏ thép, ở giữa là c
 :::
 
 ::: exercise exr:htr-steel-ball {level=3 kind=computation}
-Một viên bi thép đường kính \qty{10}{mm} ra khỏi lò ở \qty{300}{°C} và nguội đi trong luồng không khí ở \qty{20}{°C}, với $h = \qty{50}{W/(m^2.K)}$. Thép có $k = \qty{14.9}{W/(m.K)}$, $\rho = \qty{7900}{kg/m^3}$ và $c = \qty{477}{J/(kg.K)}$. (a) Chứng tỏ rằng hằng số thời gian của viên bi bán kính $r$ là $\tau = \rho c r/(3h)$, và tính nó. (b) Khi nào viên bi ở \qty{50}{°C}? (c) Định luật Newton cần cả viên bi có một nhiệt độ duy nhất. Hãy so sánh chênh lệch nhiệt độ bên trong viên bi với chênh lệch giữa bề mặt viên bi và không khí. (d) Trong bể dầu có $h = \qty{1000}{W/(m^2.K)}$, định luật còn đúng không?
+Một viên bi thép đường kính \qty{10}{mm} ra khỏi lò ở \qty{300}{°C} và nguội đi trong luồng không khí ở \qty{20}{°C}, với $h = \qty{50}{W/(m^2 K)}$. Thép có $k = \qty{14.9}{W/(m.K)}$, $\rho = \qty{7900}{kg/m^3}$ và $c = \qty{477}{J/(kg.K)}$. (a) Chứng tỏ rằng hằng số thời gian của viên bi bán kính $r$ là $\tau = \rho c r/(3h)$, và tính nó. (b) Khi nào viên bi ở \qty{50}{°C}? (c) Định luật Newton cần cả viên bi có một nhiệt độ duy nhất. Hãy so sánh chênh lệch nhiệt độ bên trong viên bi với chênh lệch giữa bề mặt viên bi và không khí. (d) Trong bể dầu có $h = \qty{1000}{W/(m^2 K)}$, định luật còn đúng không?
 :::
 
 ::: figure fig:htr-exr-can {fig=t1-05-exr-can width=0.85}

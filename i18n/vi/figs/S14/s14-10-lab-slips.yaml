@@ -1,0 +1,6 @@
+# The labels of figs/S14/s14-10-lab-slips.py in Vietnamese.
+'wood': 'gỗ'
+'paper': 'giấy'
+'cloth': 'vải'
+'wood, two books': 'gỗ, hai quyển sách'
+'A plot of the ratio h over d, from 0.30 to 0.65 on the upright axis, for four sets of slips side by side: wood, paper, cloth, and wood with two books. Each set has five dots in a short row, a short line across them at their mean, and to their right a hollow point with an error bar. The sets on wood lie near 0.35, paper near 0.45 and cloth near 0.60. The two sets on wood lie at the same height.': 'Đồ thị của tỉ số h trên d, từ 0,30 đến 0,65 trên trục đứng, cho bốn loạt lần trượt đặt cạnh nhau: gỗ, giấy, vải, và gỗ với hai quyển sách. Mỗi loạt có năm chấm trên một hàng ngắn, một đoạn thẳng ngắn cắt ngang chúng ở giá trị trung bình, và bên phải chúng là một điểm rỗng có thanh sai số. Các loạt trên gỗ nằm gần 0,35, giấy gần 0,45 và vải gần 0,60. Hai loạt trên gỗ nằm ở cùng một độ cao.'

@@ -544,6 +544,9 @@ symbols:
       # S14 Motion and Newton's Laws, chapter 3
       - scope: S14/03-acceleration-on-a-line
         meaning: stopping distance of a car, thinking distance plus braking distance
+      # S14 Motion and Newton's Laws, chapter 10
+      - scope: S14/10-friction-and-slopes
+        meaning: the base of a slope, along the level floor
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the diameter of a grain of sand; the diameter of the image of the Sun
@@ -736,6 +739,9 @@ symbols:
         meaning: height of the table top above the floor, in the lab
       - scope: B1/03-bounces-and-collisions
         meaning: the height of the rise of the top ball
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the enthalpy
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the first principal plane'
@@ -942,6 +948,9 @@ symbols:
       # T1 chapter 3, Heat and work
       - scope: T1/03-heat-and-work
         meaning: the specific heat capacity of the shot
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the specific heat capacity
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the trail
@@ -1128,6 +1137,9 @@ symbols:
       # F4 chapter 2, Contour integration
       - scope: F4/02-contour
         meaning: 'a path in the complex plane'
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity of a body
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the centre of curvature'
@@ -1238,6 +1250,9 @@ symbols:
       # Q1 chapter 2, Energy and momentum of light and fast particles
       - scope: Q1/02-light-and-fast-particles
         meaning: the length of a flight path; the length of Einstein's box
+      # S14 Motion and Newton's Laws, chapter 10
+      - scope: S14/10-friction-and-slopes
+        meaning: the length of a slope, along it
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the sound level in decibels; the distance from the pinhole to the card
@@ -1268,6 +1283,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the side of a cubic box
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the latent heat of a change of phase
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the size of a body, any one of its lengths'
@@ -2030,6 +2048,13 @@ symbols:
     macro: 'L_\mathrm{v}'
     meaning: the latent heat of evaporation of water
     volume: B1
+    local:
+      - scope: T1
+        meaning: the latent heat of vaporisation
+  - latex: 'C_\mathrm{k}'
+    macro: 'C_\mathrm{k}'
+    meaning: the heat capacity of the kettle
+    volume: T1
   - latex: 'R_\mathrm{cl}'
     macro: 'R_\mathrm{cl}'
     meaning: the thermal resistance of the clothes
@@ -2621,6 +2646,9 @@ symbols:
       # S14 Motion and Newton's Laws, chapter 3
       - scope: S14
         meaning: acceleration on a line, with a sign
+      # S14 Motion and Newton's Laws, chapter 10
+      - scope: S14/10-friction-and-slopes
+        meaning: the size of the deceleration of a braking car
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the coefficient of a number in scientific notation
@@ -2805,6 +2833,9 @@ symbols:
       # S14 chapter 4, Free fall
       - scope: S14/04-falling-bodies
         meaning: height of a fall from rest, or maximum height of a throw above the point of release
+      # S14 Motion and Newton's Laws, chapter 10
+      - scope: S14/10-friction-and-slopes
+        meaning: the height of a slope, straight up
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the Planck constant
@@ -3556,6 +3587,19 @@ symbols:
   - latex: '\Delta h'
     macro: '\Delta h'
     meaning: the height of a ride, from the fall of the air pressure
+    volume: S14
+  # S14 Motion and Newton's Laws, chapter 10
+  - latex: 'F_f'
+    macro: 'F_f'
+    meaning: the friction of a surface, the force along it
+    volume: S14
+  - latex: 'F_{f,s}'
+    macro: 'F_{f,s}'
+    meaning: static friction, while the surfaces do not slide
+    volume: S14
+  - latex: 'F_{f,k}'
+    macro: 'F_{f,k}'
+    meaning: kinetic friction, while the surfaces slide
     volume: S14
   # F3 Mathematical Methods for Physics I, chapter 4
   - latex: 'J'
@@ -4318,6 +4362,17 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the temperature of a fluid away from a surface
+      - scope: T1
+        meaning: the final temperature of a mixture
+  - latex: 'C_\mathrm{cal}'
+    macro: 'C_\mathrm{cal}'
+    meaning: the heat capacity of the vessel
+    volume: T1
+  - latex: 'L_\mathrm{f}'
+    macro: 'L_\mathrm{f}'
+    meaning: the latent heat of fusion
+    concept: latent-heat
+    volume: T1
   - latex: '\phi_0'
     macro: '\phi_0'
     meaning: the lean at the start of a fall
@@ -4338,6 +4393,17 @@ symbols:
     macro: '\mu_s'
     meaning: the coefficient of static friction
     volume: M1
+    local:
+      - scope: S14
+        meaning: the coefficient of static friction of two surfaces, with no unit
+  - latex: '\mu_k'
+    macro: '\mu_k'
+    meaning: the coefficient of kinetic friction of two surfaces, with no unit
+    volume: S14
+  - latex: 'F_\parallel'
+    macro: 'F_\parallel'
+    meaning: the part of the weight along the slope, down the slope
+    volume: S14
   - latex: 'R_\mathrm{min}'
     macro: 'R_\mathrm{min}'
     meaning: the smallest radius of a turn at a speed
@@ -4428,10 +4494,18 @@ symbols:
     macro: 'C_V'
     meaning: the molar heat capacity at constant volume
     volume: Q1
+    local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity at a fixed volume
   - latex: 'C_p'
     macro: 'C_p'
     meaning: the molar heat capacity at constant pressure
     volume: Q1
+    local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity at a fixed pressure
   - latex: 'N(\nu)'
     macro: 'N(\nu)'
     meaning: the number of modes of a cavity below the frequency $\nu$
@@ -4731,6 +4805,9 @@ symbols:
     macro: 'F_\perp'
     meaning: 'the force across the line of the particle'
     volume: Q1
+    local:
+      - scope: S14
+        meaning: the part of the weight across the slope, into it
   - latex: '\theta_\mathrm{max}'
     macro: '\theta_\mathrm{max}'
     meaning: 'the largest angle of turn by one Thomson atom'
@@ -5706,6 +5783,12 @@ symbols:
     volume: T1
   - latex: 'W'''
     meaning: the work done by a system, in books on engines
+    volume: T1
+  # T1 Thermal Physics, chapter 4
+  - latex: 'C_\mathrm{m}'
+    macro: 'C_\mathrm{m}'
+    meaning: the molar heat capacity
+    concept: molar-heat-capacity
     volume: T1
   # A1 Astronomy, chapter 7
   - latex: 'F_\oplus'

@@ -8,7 +8,7 @@ title: Exercises
 A cool box for a picnic has walls of polystyrene foam, \qty{3.0}{cm} thick, with $k = \qty{0.027}{W/(m.K)}$ and a total area of \qty{0.90}{m^2}. The inside is held at \qty{0}{°C} by ice, and the outer face is at \qty{30}{°C}. (a) Find the heat flow rate into the box. (b) How much heat comes in during one day? (c) Melting \qty{1}{kg} of ice takes \qty{334}{kJ}. How much ice melts in a day?
 :::
 
-::: figure fig:htr-exr-profile {fig=t1-05-exr-profile width=0.7}
+::: figure fig:htr-exr-profile {fig=t1-05-exr-profile width=0.75}
 The temperature through a wall of three layers, for @exr:htr-read-profile. Each layer is \qty{10}{cm} thick.
 :::
 
@@ -29,7 +29,7 @@ The panel of @fig:htr-exr-bridge has \qty{1.0}{m^2} of glass wool, \qty{10}{cm} 
 :::
 
 ::: exercise exr:htr-wind-window {level=2 kind=computation}
-In a storm the layer of air outside a building thins, and its $h$ rises from \qty{25}{W/(m^2.K)} to \qty{60}{W/(m^2.K)}. (a) By how many percent does the heat loss of a single pane grow, and that of a double pane? Use the values of @ex:htr-window. (b) The brick wall of @ex:htr-room-wall has its \qty{10}{cm} of glass wool. By how much does its loss grow? (c) An old house needs far more heating on a windy day than on a calm one. If the walls and the panes do not explain it, what does?
+In a storm the layer of air outside a building thins, and its $h$ rises from \qty{25}{W/(m^2 K)} to \qty{60}{W/(m^2 K)}. (a) By how many percent does the heat loss of a single pane grow, and that of a double pane? Use the values of @ex:htr-window. (b) The brick wall of @ex:htr-room-wall has its \qty{10}{cm} of glass wool. By how much does its loss grow? (c) An old house needs far more heating on a windy day than on a calm one. If the walls and the panes do not explain it, what does?
 :::
 
 ## Contact
@@ -63,7 +63,7 @@ The flask of @fig:htr-exr-flask has two walls of steel with a vacuum between the
 :::
 
 ::: exercise exr:htr-steel-ball {level=3 kind=computation}
-A steel ball of \qty{10}{mm} diameter comes out of an oven at \qty{300}{°C} and cools in a jet of air at \qty{20}{°C}, with $h = \qty{50}{W/(m^2.K)}$. The steel has $k = \qty{14.9}{W/(m.K)}$, $\rho = \qty{7900}{kg/m^3}$ and $c = \qty{477}{J/(kg.K)}$. (a) Show that the time constant of a ball of radius $r$ is $\tau = \rho c r/(3h)$, and find it. (b) When is the ball at \qty{50}{°C}? (c) Newton's law needs one temperature all through the ball. Compare the difference of temperature inside the ball with the difference between its surface and the air. (d) In a bath of oil with $h = \qty{1000}{W/(m^2.K)}$, does the law still hold?
+A steel ball of \qty{10}{mm} diameter comes out of an oven at \qty{300}{°C} and cools in a jet of air at \qty{20}{°C}, with $h = \qty{50}{W/(m^2 K)}$. The steel has $k = \qty{14.9}{W/(m.K)}$, $\rho = \qty{7900}{kg/m^3}$ and $c = \qty{477}{J/(kg.K)}$. (a) Show that the time constant of a ball of radius $r$ is $\tau = \rho c r/(3h)$, and find it. (b) When is the ball at \qty{50}{°C}? (c) Newton's law needs one temperature all through the ball. Compare the difference of temperature inside the ball with the difference between its surface and the air. (d) In a bath of oil with $h = \qty{1000}{W/(m^2 K)}$, does the law still hold?
 :::
 
 ::: figure fig:htr-exr-can {fig=t1-05-exr-can width=0.85}

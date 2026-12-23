@@ -37,7 +37,7 @@ The time has dropped out. So $T_\mathrm{c}$ is reached at once and then stays, w
 ::: example ex:htr-spoons (A finger on steel and on oak)
 A finger at \qty{33}{°C} touches stainless steel at \qty{20}{°C}, and then oak at \qty{20}{°C}. Find the contact temperature in each case. The values are in the table. Those of the skin are from a study of the heating of tissue [@carluccio2013], the others from Bergman and co-authors [@bergman2011].
 
-| Material | $k$ in \unit{W/(m.K)} | $\rho$ in \unit{kg/m^3} | $c$ in \unit{J/(kg.K)} | $b$ in \unit{J/(m^2.K.s^{0.5})} |
+| Material | $k$ in \unit{W/(m.K)} | $\rho$ in \unit{kg/m^3} | $c$ in \unit{J/(kg.K)} | $b$ in \unit{J/(m^2 K s^{1/2})} |
 | --- | --- | --- | --- | --- |
 | skin | 0.37 | 1109 | 3391 | 1180 |
 | stainless steel | 14.9 | 7900 | 477 | 7490 |

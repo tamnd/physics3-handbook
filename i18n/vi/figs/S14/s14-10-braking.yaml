@@ -1,0 +1,13 @@
+# The labels of figs/S14/s14-10-braking.py in Vietnamese.
+'Highway Code': 'Bộ luật Giao thông Đường bộ Anh'
+'dry, rolling, $\mu_s = 1.0$': 'khô, bánh lăn, $\mu_s = 1{,}0$'
+'dry, locked, $\mu_k = 0.7$': 'khô, bánh bó cứng, $\mu_k = 0{,}7$'
+'wet, rolling, $\mu_s = 0.6$': 'ướt, bánh lăn, $\mu_s = 0{,}6$'
+'wet, locked, $\mu_k = 0.4$': 'ướt, bánh bó cứng, $\mu_k = 0{,}4$'
+'$70.9\,\mathrm{m}$': '$70{,}9\,\mathrm{m}$'
+'$92.3\,\mathrm{m}$': '$92{,}3\,\mathrm{m}$'
+'$104.2\,\mathrm{m}$': '$104{,}2\,\mathrm{m}$'
+'$145.8\,\mathrm{m}$': '$145{,}8\,\mathrm{m}$'
+'thinking distance': 'quãng đường phản xạ'
+'braking distance': 'quãng đường phanh'
+'A bar chart of the stopping distance of a car at 70 mph, one bar under the other. The top bar is marked Highway Code and has a total of 96 m. The four bars below it are the four cases: dry road with rolling wheels, coefficient 1.0; dry road with locked wheels, 0.7; wet road with rolling wheels, 0.6; wet road with locked wheels, 0.4. Each bar has a grey part, the thinking distance, of the same length in each bar, and a shaded part, the braking distance. The totals of the four cases are written at the ends: 70.9, 92.3, 104.2 and 145.8 m. A key at the top names the thinking distance and the braking distance. An axis under the bars gives the distance x from 0 to 150 m.': 'Biểu đồ cột của quãng đường dừng của một ô tô ở 70 mph, cột này dưới cột kia. Cột trên cùng ghi Bộ luật Giao thông Đường bộ Anh và có tổng 96 m. Bốn cột bên dưới là bốn trường hợp: đường khô với bánh lăn, hệ số 1,0; đường khô với bánh bó cứng, 0,7; đường ướt với bánh lăn, 0,6; đường ướt với bánh bó cứng, 0,4. Mỗi cột có một phần xám, quãng đường phản xạ, dài như nhau ở mọi cột, và một phần tô màu, quãng đường phanh. Tổng của bốn trường hợp được ghi ở đầu cột: 70,9, 92,3, 104,2 và 145,8 m. Một chú giải ở trên cùng gọi tên quãng đường phản xạ và quãng đường phanh. Một trục dưới các cột cho quãng đường x từ 0 đến 150 m.'

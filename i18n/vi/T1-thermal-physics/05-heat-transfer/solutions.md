@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/05-heat-transfer/solutions.md
-source_hash: "f91bbdb7"
+source_hash: "0fb119bd"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ reviewed_by: ""
 ::: answer chk:htr-contact
 1. Hai khối có cùng $b$, nên nhiệt độ tiếp xúc nằm đúng giữa, ở \qty{50}{°C}.
 2. Gạch men có hệ số thâm nhập nhiệt lớn hơn nhiều so với tấm thảm chứa đầy không khí. Vì vậy nó kéo da về gần \qty{20}{°C} hơn. Nhiệt kế chỉ \qty{20}{°C} trên cả hai.
-3. $b = \sqrt{1{,}4 \times 2300 \times 880} = \qty{1680}{J/(m^2.K.s^{0.5})}$. Khi đó $T_\mathrm{c} = (1180 \times 33 + 1680 \times 20)/(1180 + 1680) = \qty{25.4}{°C}$.
+3. $b = \sqrt{1{,}4 \times 2300 \times 880} = \qty{1680}{J/(m^2 K s^{1/2})}$. Khi đó $T_\mathrm{c} = (1180 \times 33 + 1680 \times 20)/(1180 + 1680) = \qty{25.4}{°C}$.
 4. Thời gian tăng theo bình phương độ sâu, nên cần $9t$.
 5. Khi phòng có nhiệt độ của da, khoảng \qty{33}{°C}. Lúc ấy nhiệt không đi vào chiếc thìa nào.
 :::
@@ -63,7 +63,7 @@ Khoảng \qty{-5}{°C}. Vách lều không tan.
 :::
 
 ::: solution exr:htr-igloo
-Với một mét vuông, các nhiệt trở là \qty{0.13}{m^2.K/W} ở phía trong, $0{,}30/0{,}19 = \qty{1.58}{m^2.K/W}$ trong tuyết và \qty{0.04}{m^2.K/W} ở phía ngoài, cộng lại được \qty{1.75}{m^2.K/W}. Với \qty{14}{m^2}, đó là $1{,}75/14 = \qty{0.125}{K/W}$. Ở trạng thái dừng, \qty{200}{W} của hai người đi qua vách, nên trong lều ấm hơn ngoài trời $200 \times 0{,}125 = \qty{25}{K}$, tức vào khoảng \qty{-5}{°C}. Mặt trong của tuyết còn lạnh hơn khoảng \qty{2}{K}, thấp hơn nhiều so với điểm nóng chảy. Nếu có đèn hay bếp, mặt trong sẽ tan.
+Với một mét vuông, các nhiệt trở là \qty{0.13}{m^2 K/W} ở phía trong, $0{,}30/0{,}19 = \qty{1.58}{m^2 K/W}$ trong tuyết và \qty{0.04}{m^2 K/W} ở phía ngoài, cộng lại được \qty{1.75}{m^2 K/W}. Với \qty{14}{m^2}, đó là $1{,}75/14 = \qty{0.125}{K/W}$. Ở trạng thái dừng, \qty{200}{W} của hai người đi qua vách, nên trong lều ấm hơn ngoài trời $200 \times 0{,}125 = \qty{25}{K}$, tức vào khoảng \qty{-5}{°C}. Mặt trong của tuyết còn lạnh hơn khoảng \qty{2}{K}, thấp hơn nhiều so với điểm nóng chảy. Nếu có đèn hay bếp, mặt trong sẽ tan.
 :::
 
 ::: answer exr:htr-bridge
@@ -79,7 +79,7 @@ Với một mét vuông, các nhiệt trở là \qty{0.13}{m^2.K/W} ở phía tr
 :::
 
 ::: solution exr:htr-wind-window
-(a) Nhiệt trở của lớp không khí ngoài giảm từ \qty{0.040}{m^2.K/W} xuống $1/60 = \qty{0.0167}{m^2.K/W}$. Với một lớp kính, tổng nhiệt trở giảm từ \qty{0.1729}{m^2.K/W} xuống \qty{0.1495}{m^2.K/W}, nên tổn thất tăng $0{,}1729/0{,}1495 = 1{,}16$ lần. Với hai lớp kính, tổng giảm từ \qty{0.3457}{m^2.K/W} xuống \qty{0.3224}{m^2.K/W}, và tổn thất tăng 1,07 lần. (b) Gạch, bông thủy tinh và hai lớp không khí có tổng cộng \qty{3.107}{m^2.K/W}, và tổng này giảm xuống \qty{3.084}{m^2.K/W}. Tổn thất tăng \qty{0.8}{\%}. Lớp không khí ngoài chỉ là một phần rất nhỏ của toàn bộ. (c) Gió ép không khí lạnh vào qua các khe quanh cửa sổ và cửa ra vào, còn không khí ấm thoát ra ở phía bên kia nhà. Tổn thất này không hề đi qua tường, nên những dải xốp dán vào khe có ích hơn là kính dày hơn.
+(a) Nhiệt trở của lớp không khí ngoài giảm từ \qty{0.040}{m^2 K/W} xuống $1/60 = \qty{0.0167}{m^2 K/W}$. Với một lớp kính, tổng nhiệt trở giảm từ \qty{0.1729}{m^2 K/W} xuống \qty{0.1495}{m^2 K/W}, nên tổn thất tăng $0{,}1729/0{,}1495 = 1{,}16$ lần. Với hai lớp kính, tổng giảm từ \qty{0.3457}{m^2 K/W} xuống \qty{0.3224}{m^2 K/W}, và tổn thất tăng 1,07 lần. (b) Gạch, bông thủy tinh và hai lớp không khí có tổng cộng \qty{3.107}{m^2 K/W}, và tổng này giảm xuống \qty{3.084}{m^2 K/W}. Tổn thất tăng \qty{0.8}{\%}. Lớp không khí ngoài chỉ là một phần rất nhỏ của toàn bộ. (c) Gió ép không khí lạnh vào qua các khe quanh cửa sổ và cửa ra vào, còn không khí ấm thoát ra ở phía bên kia nhà. Tổn thất này không hề đi qua tường, nên những dải xốp dán vào khe có ích hơn là kính dày hơn.
 :::
 
 ::: answer exr:htr-floors
@@ -141,9 +141,9 @@ Cả viên bi gần như có một nhiệt độ, và định luật đúng. (d)
 :::
 
 ::: answer exr:htr-can
-(a) Khoảng 60 phút và 20 phút. (b) Khoảng 87 và 29 phút. (c) Khoảng 9 và \qty{26}{W/(m^2.K)}. (d) Khoảng 3 giờ và 1 giờ.
+(a) Khoảng 60 phút và 20 phút. (b) Khoảng 87 và 29 phút. (c) Khoảng 9 và \qty{26}{W/(m^2 K)}. (d) Khoảng 3 giờ và 1 giờ.
 :::
 
 ::: solution exr:htr-can
-(a) Lúc đầu phần vượt là \qty{40}{K}, nên khi lon ở \qty{40}{°C} thì còn lại một nửa. Hai đường cong đi qua \qty{40}{°C} sau khoảng 60 phút trong không khí lặng và khoảng 20 phút trước quạt. (b) Phần vượt giảm còn một nửa sau $\tau\ln 2$, nên $\tau = 60/0{,}693 = 87$ phút và $\tau = 20/0{,}693 = 29$ phút. (c) $C = 0{,}33 \times 4186 = \qty{1380}{J/K}$. Theo @eq:htr-tau, $h = C/(A\tau)$. Từ đó có $1380/(0{,}030 \times 87 \times 60) = \qty{8.8}{W/(m^2.K)}$ trong không khí lặng và $1380/(0{,}030 \times 29 \times 60) = \qty{26}{W/(m^2.K)}$ khi có quạt. (d) Ở \qty{25}{°C} còn lại phần vượt \qty{5}{K}, bằng một phần tám của \qty{40}{K}. Vậy cần ba lần giảm còn một nửa: 180 phút, và 60 phút.
+(a) Lúc đầu phần vượt là \qty{40}{K}, nên khi lon ở \qty{40}{°C} thì còn lại một nửa. Hai đường cong đi qua \qty{40}{°C} sau khoảng 60 phút trong không khí lặng và khoảng 20 phút trước quạt. (b) Phần vượt giảm còn một nửa sau $\tau\ln 2$, nên $\tau = 60/0{,}693 = 87$ phút và $\tau = 20/0{,}693 = 29$ phút. (c) $C = 0{,}33 \times 4186 = \qty{1380}{J/K}$. Theo @eq:htr-tau, $h = C/(A\tau)$. Từ đó có $1380/(0{,}030 \times 87 \times 60) = \qty{8.8}{W/(m^2 K)}$ trong không khí lặng và $1380/(0{,}030 \times 29 \times 60) = \qty{26}{W/(m^2 K)}$ khi có quạt. (d) Ở \qty{25}{°C} còn lại phần vượt \qty{5}{K}, bằng một phần tám của \qty{40}{K}. Vậy cần ba lần giảm còn một nửa: 180 phút, và 60 phút.
 :::

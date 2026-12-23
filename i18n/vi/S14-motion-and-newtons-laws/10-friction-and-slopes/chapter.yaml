@@ -1,0 +1,11 @@
+title: Ma sát và mặt dốc
+budget: 38
+concepts: [static-friction-s14, limiting-friction, kinetic-friction-s14, coefficient-of-friction-s14, parts-of-the-weight-on-a-slope]
+figures: [s14-10-opening, s14-10-predict, s14-10-push-box, s14-10-friction-graph, s14-10-coefficients, s14-10-faces, s14-10-contacts, s14-10-slope-sides, s14-10-similar, s14-10-slope-tilts, s14-10-rest-fbd, s14-10-slip, s14-10-slide-down, s14-10-push-up, s14-10-rolling-wheel, s14-10-wheel-friction, s14-10-braking-fbd, s14-10-braking, s14-10-lab-setup, s14-10-lab-slips, s14-10-mis-direction, s14-10-mis-heavy, s14-10-exr-probe, s14-10-exr-broom, s14-10-exr-ramp, s14-10-exr-parked-car, s14-10-exr-slide, s14-10-exr-van, s14-10-exr-skid, s14-10-exr-downhill, s14-10-exr-lab-phone]
+sims: []
+data: [highway-code-stopping]
+sources: [ling2016, persson2000, bowden2001, dft-highway-code, dft-highway-code-weather, rimoldini2005, staacks2018, sokoloff1997, hestenes1992, hutchings2016, feynman1963]
+source: content/S14-motion-and-newtons-laws/10-friction-and-slopes/chapter.yaml
+source_hash: "85d7aece"
+translator: agent
+reviewed_by: ""
