@@ -1,0 +1,10 @@
+# The labels of figs/T1/t1-11-lab-setup.py in Vietnamese.
+'clamp': 'kẹp'
+'probe': 'đầu dò'
+'stretch': 'kéo'
+'Arduino': 'Arduino'
+'hair dryer': 'máy sấy tóc'
+'card tube': 'ống bìa'
+'(a)~part 1': '(a)~phần 1'
+'(b)~part 2': '(b)~phần 2'
+'Two drawings, not to scale. (a) A table seen from above. At its left edge a clamp holds the ends of two strips of rubber, one on the other. A small steel probe lies between them at their middle, held by two small rubber rings, and its cable runs to an Arduino. Far to the right a mark on the table lies at three times the free length of the strips, and a dashed arrow runs from their end to the mark. (b) From the side: a beam with a hook, and a loop of rubber band hanging from the hook inside a tube of card. A bottle of 1.00 kilogram hangs from the loop below the tube. A hair dryer on the left blows wavy arrows of warm air into the bottom of the tube. A second probe hangs inside the tube near the band, and its cable leaves at the top.': 'Hai hình vẽ, không theo tỉ lệ. (a) Một mặt bàn nhìn từ trên xuống. Ở mép trái, một cái kẹp giữ đầu của hai dải cao su, dải này nằm trên dải kia. Một đầu dò nhỏ bằng thép nằm giữa hai dải ở khoảng giữa chiều dài, được hai vòng cao su nhỏ giữ chặt, và dây của nó chạy tới một bo Arduino. Xa về bên phải, một vạch trên bàn nằm ở ba lần chiều dài tự do của hai dải, và một mũi tên nét đứt chạy từ đầu dải tới vạch. (b) Nhìn từ bên cạnh: một thanh ngang có móc, và một vòng dây cao su treo trên móc bên trong một ống bìa. Một chai 1,00 kilôgam treo vào vòng dây, ở dưới ống. Bên trái, một máy sấy tóc thổi các mũi tên lượn sóng của khí ấm vào đáy ống. Đầu dò thứ hai treo trong ống gần dây cao su, và dây của nó ra ở đầu trên.'

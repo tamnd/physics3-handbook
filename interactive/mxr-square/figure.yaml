@@ -1,0 +1,42 @@
+# T1, chapter 11, fig:mxr-square. The four Maxwell relations on the square of fig:fre-square (sec:mxr-relations).
+# The slider picks the potential, 1 for U, 2 for H, 3 for F and 4 for G; the picture draws the two paths of its
+# relation and the readout gives the sign, +1 or -1. The start value, 3, gives the relation from F that the text
+# reads off the square, (dS/dV)_T = (dp/dT)_V, as in panel (c) of the still picture figs/T1/t1-11-square.py.
+inputs:
+  - key: k
+    label:
+      en: "Potential: 1 for <var>U</var>, 2 for <var>H</var>, 3 for <var>F</var>, 4 for <var>G</var>"
+      vi: "Thế nhiệt động: 1 là <var>U</var>, 2 là <var>H</var>, 3 là <var>F</var>, 4 là <var>G</var>"
+    min: 1
+    max: 4
+    step: 1
+    start: 3
+readout:
+  - key: sign
+    label:
+      en: "Sign of the relation"
+      vi: "Dấu của hệ thức"
+    digits: 0
+say:
+  rel1:
+    en: "From U: the slope of T along V at a fixed S is minus the slope of p along S at a fixed V."
+    vi: "Từ U: độ dốc của T theo V khi S không đổi bằng trừ độ dốc của p theo S khi V không đổi."
+  rel2:
+    en: "From H: the slope of T along p at a fixed S is the slope of V along S at a fixed p."
+    vi: "Từ H: độ dốc của T theo p khi S không đổi bằng độ dốc của V theo S khi p không đổi."
+  rel3:
+    en: "From F: the slope of S along V at a fixed T is the slope of p along T at a fixed V."
+    vi: "Từ F: độ dốc của S theo V khi T không đổi bằng độ dốc của p theo T khi V không đổi."
+  rel4:
+    en: "From G: the slope of S along p at a fixed T is minus the slope of V along T at a fixed p."
+    vi: "Từ G: độ dốc của S theo p khi T không đổi bằng trừ độ dốc của V theo T khi p không đổi."
+checks:
+  # the relation from F, which the text reads off the square
+  - in: {}
+    out: {sign: 1, say: rel3}
+  - in: {k: 1}
+    out: {sign: -1, say: rel1}
+  - in: {k: 2}
+    out: {sign: 1, say: rel2}
+  - in: {k: 4}
+    out: {sign: -1, say: rel4}
