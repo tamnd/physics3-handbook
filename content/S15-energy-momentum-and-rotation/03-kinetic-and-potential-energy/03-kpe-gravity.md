@@ -2,7 +2,7 @@
 title: Gravitational potential energy
 ---
 
-Lift a book from a table onto a high shelf, and leave it there. It sits at rest, with no kinetic energy. Yet if it slides off, gravity speeds it up, and it lands hard on the floor. The work that you did to lift it is not lost. It waits in the height of the book, ready to come back as kinetic energy. This section names that store and shows how to measure it.
+Lift a book from a table onto a high shelf and leave it there, at rest, with no kinetic energy. Yet if it slides off, gravity speeds it up, and it lands hard on the floor. The work that you did to lift it is not lost. It waits in the height of the book, ready to come back as kinetic energy. This section names that store and shows how to measure it.
 
 ## The energy of height
 
@@ -48,7 +48,7 @@ Check: each change equals $m g$ times the rise of \qty{1.20}{m}, \qty{23.544}{J}
 The book of @ex:kpe-shelf on the table, drawn dashed, and on the shelf, with three choices of the level of zero. (a) The floor. (b) The table top. (c) The shelf. The numbers are the values of $U_g$ in joules: they differ from part to part, but compare the change from the table to the shelf.
 :::
 
-A negative potential energy is no problem. It only says that the body is below the level of zero. Pick the level that makes the work easiest, often the lowest point of the motion, so that no value is negative.
+A negative potential energy is no problem: it only says that the body is below the level of zero. Pick the level that makes the work easiest, often the lowest point of the motion, so that no value is negative.
 
 ## A climb
 
