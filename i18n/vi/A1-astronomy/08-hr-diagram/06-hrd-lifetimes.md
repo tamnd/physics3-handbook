@@ -1,7 +1,7 @@
 ---
 title: Thời gian sống và cụm sao
 source: content/A1-astronomy/08-hr-diagram/06-hrd-lifetimes.md
-source_hash: "f5ee9068"
+source_hash: "316b0f7b"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -43,8 +43,8 @@ $$ \frac{M_\mathrm{to}}{M_\odot} = \left( \frac{t}{\qty{1.0e10}{yr}} \right)^{-0
 
 @fig:hrd-clusters cho thấy ba cụm sao mở từ Gaia DR3: Tua Rua, Hyades và M67. Các thành viên là của Gaia Collaboration, Babusiaux và cộng sự, và mỗi cấp sao tuyệt đối dùng môđun khoảng cách mà họ tìm được cho cụm [@babusiaux2018; @vallenari2023]. Ba biểu đồ có chung dãy chính ở phần dưới, nhưng phần đỉnh của chúng khác nhau.
 
-::: figure fig:hrd-clusters {fig=a1-08-clusters width=1}
-Biểu đồ HR của ba cụm sao mở, cấp sao tuyệt đối $M_G$ theo màu $G_\mathrm{BP} - G_\mathrm{RP}$ từ Gaia DR3 [@vallenari2023]. Các thành viên và các môđun khoảng cách 5,667 (Tua Rua), 3,389 (Hyades) và 9,726 (M67) là của Babusiaux và cộng sự [@babusiaux2018]. Không có hiệu chỉnh cho bụi, vốn làm Tua Rua và M67 đỏ hơn vài phần trăm cấp sao. Đường màu xám là dãy chính của các sao lùn trung bình [@pecaut2013]. Đường nét đứt là một phác họa của điểm rẽ. Độ trưng của nó suy ra từ tuổi của Babusiaux và cộng sự, theo @eq:hrd-turn-off-mass và @eq:hrd-mass-luminosity với $a = 3{,}5$. Nó được vẽ tại $M_G$ của một sao lùn trung bình có độ trưng ấy.
+::: figure fig:hrd-clusters {fig=a1-08-clusters width=1 interactive=hrd-cluster-age}
+Biểu đồ HR của ba cụm sao mở, cấp sao tuyệt đối $M_G$ theo màu $G_\mathrm{BP} - G_\mathrm{RP}$ từ Gaia DR3 [@vallenari2023]. Các thành viên và các môđun khoảng cách 5,667 (Tua Rua), 3,389 (Hyades) và 9,726 (M67) là của Babusiaux và cộng sự [@babusiaux2018]. Không có hiệu chỉnh cho bụi, vốn làm Tua Rua và M67 đỏ hơn vài phần trăm cấp sao. Đường màu xám là dãy chính của các sao lùn trung bình [@pecaut2013]. Đường nét đứt là một phác họa của điểm rẽ. Độ trưng của nó suy ra từ tuổi của Babusiaux và cộng sự, theo @eq:hrd-turn-off-mass và @eq:hrd-mass-luminosity với $a = 3{,}5$. Nó được vẽ tại $M_G$ của một sao lùn trung bình có độ trưng ấy. Trong hình động, một thanh trượt đặt tuổi, và điểm rẽ di chuyển dọc theo dãy chính của cả ba cụm.
 :::
 
 Tua Rua trẻ nhất, khoảng 110 triệu năm tuổi [@babusiaux2018]. Dãy chính của nó chạy lên tới ngôi sao sáng nhất trong danh sách, Pleione, ở $M_G = -0{,}5$, và chưa có sao khổng lồ nào xuất hiện. Theo @eq:hrd-turn-off-mass, điểm rẽ nằm ở khoảng $6\,M_\odot$, cao hơn đỉnh của danh sách. Sáu ngôi sao sáng nhất của cụm, Alcyone, Atlas, Electra, Maia, Merope và Taygeta, không nằm trong các thành viên của danh sách. Chúng sẽ kéo dài đỉnh của biểu đồ về phía điểm rẽ ấy.
