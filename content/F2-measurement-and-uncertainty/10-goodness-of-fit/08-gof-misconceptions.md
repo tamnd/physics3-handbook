@@ -9,11 +9,11 @@ The chi-square tests the model and the stated $u$ together, so a wrong model can
 :::
 
 ::: misconception mis:gof-small-good (A small chi-square is always good news)
-A chi-square far below $\nu$ is as rare as one far above it, and it has causes of its own. This answers the second question of the Predict. A reduced chi-square of 0.2 with $\nu = 8$, $\chi^2 = 1.6$, has a probability of only 0.009 of being so small (@ex:gof-small). The usual cause is $u$ about $1/\sqrt{0.2} = 2.2$ times too large, which makes every result's uncertainty too large and every test of compatibility too lenient. Other causes are readings that are not independent, or readings that were adjusted toward the line. Find which before you report the fit.
+A chi-square far below $\nu$ is as rare as one far above it, and it has causes of its own. This answers the second question of the Predict. A reduced chi-square of 0.2 with $\nu = 8$, $\chi^2 = 1.6$, has a probability of only 0.009 of being so small (@ex:gof-small in @sec:gof-reading). The usual cause is $u$ about $1/\sqrt{0.2} = 2.2$ times too large, which makes every result's uncertainty too large and every test of compatibility too lenient. Other causes are readings that are not independent, or readings that were adjusted toward the line. Find which before you report the fit.
 :::
 
 ::: misconception mis:gof-plot-optional (A fit that passes the chi-square needs no residual plot)
-The chi-square adds the squares and so forgets their order, and a pattern can hide in a fit that passes. The step of @fig:gof-patterns passes with a probability of 0.10, and its residuals show 8 runs where about 11 are expected. A drift in time hides even better: the residuals of @exr:gof-patterns (d) look random against $x$, with 10 runs where 11 are expected. Plotted against the order of reading, the same residuals form only 2 runs. The chi-square asks whether the misfit is large, and the plot asks what shape it has. Use both.
+The chi-square adds the squares and so forgets their order, and a pattern can hide in a fit that passes. The step of @fig:gof-patterns in @sec:gof-residual-patterns passes with a probability of 0.10, and its residuals show 8 runs where about 11 are expected. A drift in time hides even better: the residuals of @exr:gof-patterns (d) look random against $x$, with 10 runs where 11 are expected. Plotted against the order of reading, the same residuals form only 2 runs. The chi-square asks whether the misfit is large, and the plot asks what shape it has. Use both.
 :::
 
 ::: misconception mis:gof-more-terms (A model with more parameters is a better model)

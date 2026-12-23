@@ -1,7 +1,7 @@
 ---
 title: Khi bình phương
 source: content/F2-measurement-and-uncertainty/10-goodness-of-fit/01-gof-chi-square.md
-source_hash: "dc419379"
+source_hash: "6d68eef9"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Con lắc của Chương 9 cho một đường thẳng qua sáu điểm, và cá
 
 ## Tổng bình phương các phần dư chuẩn hóa
 
-Một phép khớp $y = f(x)$ với $n$ điểm để lại các phần dư $d_i = y_i - f(x_i)$. Chia cho $u(y_i)$, mỗi phần dư trở thành một phần dư chuẩn hóa $z_i = d_i/u(y_i)$, một số thuần túy. Tổng bình phương của chúng là **khi bình phương** của phép khớp:
+Một phép khớp $y = f(x)$ với $n$ điểm để lại các phần dư $d_i = y_i - f(x_i)$. Chia cho $u(y_i)$, mỗi phần dư trở thành một phần dư chuẩn hóa $z_i = d_i/u(y_i)$, một số thuần túy. Tổng bình phương của chúng là khi bình phương của phép khớp:
 $$ \chi^2 = \sum_{i=1}^{n} z_i^2 = \sum_{i=1}^{n} \frac{(y_i - f(x_i))^2}{u^2(y_i)} . $$ {#eq:gof-chi2}
 Đây chính là tổng có trọng số mà phép khớp đã làm cho nhỏ nhất (@eq:lsq-chi2), nay được đọc tại cực tiểu của nó. Nó là thước đo thông dụng của **độ phù hợp của phép khớp**: một mô hình cùng các độ bất định đã nêu giải thích các điểm tốt đến đâu. Với đường thẳng, $f(x_i) = A + Bx_i$. Khi $x$ cũng có độ bất định, $u_\mathrm{eff}$ của @eq:lsq-effective-variance thay cho $u(y_i)$.
 

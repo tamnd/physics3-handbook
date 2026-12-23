@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-measurement-and-uncertainty/10-goodness-of-fit/solutions.md
-source_hash: "1f4cb001"
+source_hash: "3684b940"
 translator: agent
 reviewed_by: ""
 ---
@@ -176,4 +176,8 @@ Câu trả lời phụ thuộc vào chiếc cốc của bạn.
 
 ::: solution exr:gof-lab-own
 (a) Báo cáo $u$, mức nền, điểm cắt, $A$, $B$ và $u$ của chúng, $\chi^2$, $\nu$, xác suất và số loạt, như ở @sec:gof-sound-decay-lab. (b) Một sóng có chu kì $T_\mathrm{b}$ trong các phần dư là một phách có tần số $1/T_\mathrm{b}$. Chọn điểm cuối của phép khớp cách điểm đầu một số nguyên chu kì, và so sánh $\tau$ với $\tau$ của phép khớp đầy đủ. (c) Với ba giá trị, độ lệch chuẩn thực nghiệm của trung bình của chúng chỉ có hai bậc tự do, nên hãy so sánh nó với $u(\tau)$ bằng phép kiểm tra của Chương 8, không phải bằng mắt. Một độ tản lớn hơn nhiều so với $u(\tau)$ có nghĩa là mỗi lần gõ làm cốc ngân hơi khác nhau, chẳng hạn vì nó gõ vào cốc ở một điểm khác và kích thích hai mode theo một tỉ lệ khác.
+:::
+
+::: hint exr:gof-lab-own
+Chỉ khớp các số đọc cao hơn mức nền của căn phòng vài đêxiben, với $u$ lấy từ độ tản của âm ổn định. Vẽ các phần dư theo thời gian trước khi đánh giá $\chi^2$. Một dạng sóng trong đó là một phách, và chu kì của nó quyết định điểm cuối của một phép khớp công bằng.
 :::

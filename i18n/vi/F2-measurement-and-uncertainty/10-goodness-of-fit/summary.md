@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F2-measurement-and-uncertainty/10-goodness-of-fit/summary.md
-source_hash: "d45dd2ad"
+source_hash: "7192060b"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,8 @@ reviewed_by: ""
 | $\varphi_\nu$ | mật độ khi bình phương với $\nu$ bậc tự do | @sec:gof-reading |
 | $\chi^2_\mathrm{obs}$ | khi bình phương mà một phép khớp tìm được | @sec:gof-reading |
 | $P(\dots)$ | xác suất của biến cố trong ngoặc | @sec:gof-reading |
-| $n_+$, $n_-$ | số phần dư dương và số phần dư âm | @sec:gof-residual-patterns |
+| $n_+$ | số phần dư dương | @sec:gof-residual-patterns |
+| $n_-$ | số phần dư âm | @sec:gof-residual-patterns |
 | $R$ | số loạt cùng một dấu trong các phần dư | @sec:gof-residual-patterns |
 | $C$ | hệ số của số hạng bậc hai | @sec:gof-model-choice |
 | $\Delta\chi^2$ | độ giảm của $\chi^2$ khi thêm một tham số | @sec:gof-model-choice |

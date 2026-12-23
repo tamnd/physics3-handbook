@@ -6,7 +6,7 @@ The pendulum of Chapter 9 gave a line through six points, and its residuals look
 
 ## The sum of squared normalized residuals
 
-A fit of $y = f(x)$ to $n$ points leaves the residuals $d_i = y_i - f(x_i)$. Divided by $u(y_i)$, each becomes a normalized residual $z_i = d_i/u(y_i)$, a pure number. Their sum of squares is the **chi-square** of the fit:
+A fit of $y = f(x)$ to $n$ points leaves the residuals $d_i = y_i - f(x_i)$. Divided by $u(y_i)$, each becomes a normalized residual $z_i = d_i/u(y_i)$, a pure number. Their sum of squares is the chi-square of the fit:
 $$ \chi^2 = \sum_{i=1}^{n} z_i^2 = \sum_{i=1}^{n} \frac{(y_i - f(x_i))^2}{u^2(y_i)} . $$ {#eq:gof-chi2}
 This is the same weighted sum that the fit made smallest (@eq:lsq-chi2), now read at its minimum. It is the usual measure of the **goodness of fit**: how well a model with its stated uncertainties accounts for the points. For the line, $f(x_i) = A + Bx_i$. When $x$ also has an uncertainty, $u_\mathrm{eff}$ of @eq:lsq-effective-variance takes the place of $u(y_i)$.
 

@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai
 source: content/F2-measurement-and-uncertainty/10-goodness-of-fit/08-gof-misconceptions.md
-source_hash: "3f91e274"
+source_hash: "a6b0d6f4"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,11 +13,11 @@ Khi bình phương kiểm tra đồng thời mô hình và các $u$ đã nêu, n
 :::
 
 ::: misconception mis:gof-small-good (Khi bình phương nhỏ luôn là tin tốt)
-Một khi bình phương thấp hơn $\nu$ nhiều cũng hiếm như một khi bình phương cao hơn $\nu$ nhiều, và nó có những nguyên nhân riêng. Đây là lời giải cho câu hỏi thứ hai của phần Dự đoán. Khi bình phương rút gọn bằng 0,2 với $\nu = 8$, tức $\chi^2 = 1{,}6$, chỉ có xác suất 0,009 để nhỏ như vậy (@ex:gof-small). Nguyên nhân thường gặp là các $u$ lớn quá khoảng $1/\sqrt{0{,}2} = 2{,}2$ lần, khiến độ bất định của mọi kết quả quá lớn và mọi phép kiểm tra tính tương thích quá dễ dãi. Những nguyên nhân khác là các số đọc không độc lập, hoặc các số đọc đã bị chỉnh về phía đường thẳng. Hãy tìm ra nguyên nhân trước khi báo cáo phép khớp.
+Một khi bình phương thấp hơn $\nu$ nhiều cũng hiếm như một khi bình phương cao hơn $\nu$ nhiều, và nó có những nguyên nhân riêng. Đây là lời giải cho câu hỏi thứ hai của phần Dự đoán. Khi bình phương rút gọn bằng 0,2 với $\nu = 8$, tức $\chi^2 = 1{,}6$, chỉ có xác suất 0,009 để nhỏ như vậy (@ex:gof-small ở @sec:gof-reading). Nguyên nhân thường gặp là các $u$ lớn quá khoảng $1/\sqrt{0{,}2} = 2{,}2$ lần, khiến độ bất định của mọi kết quả quá lớn và mọi phép kiểm tra tính tương thích quá dễ dãi. Những nguyên nhân khác là các số đọc không độc lập, hoặc các số đọc đã bị chỉnh về phía đường thẳng. Hãy tìm ra nguyên nhân trước khi báo cáo phép khớp.
 :::
 
 ::: misconception mis:gof-plot-optional (Một phép khớp qua được phép kiểm tra khi bình phương thì không cần đồ thị phần dư)
-Khi bình phương cộng các bình phương nên quên mất thứ tự của chúng, và một dạng có hệ thống có thể ẩn trong một phép khớp qua được phép kiểm tra. Bước nhảy của @fig:gof-patterns qua với xác suất 0,10, và các phần dư của nó có 8 loạt trong khi kì vọng khoảng 11. Một độ trôi theo thời gian còn ẩn kĩ hơn: các phần dư của @exr:gof-patterns (d) trông ngẫu nhiên theo $x$, với 10 loạt trong khi kì vọng là 11. Vẽ theo thứ tự đọc, cũng các phần dư ấy chỉ tạo thành 2 loạt. Khi bình phương hỏi chỗ lệch có lớn không, còn đồ thị hỏi chỗ lệch có hình dạng gì. Hãy dùng cả hai.
+Khi bình phương cộng các bình phương nên quên mất thứ tự của chúng, và một dạng có hệ thống có thể ẩn trong một phép khớp qua được phép kiểm tra. Bước nhảy của @fig:gof-patterns ở @sec:gof-residual-patterns qua với xác suất 0,10, và các phần dư của nó có 8 loạt trong khi kì vọng khoảng 11. Một độ trôi theo thời gian còn ẩn kĩ hơn: các phần dư của @exr:gof-patterns (d) trông ngẫu nhiên theo $x$, với 10 loạt trong khi kì vọng là 11. Vẽ theo thứ tự đọc, cũng các phần dư ấy chỉ tạo thành 2 loạt. Khi bình phương hỏi chỗ lệch có lớn không, còn đồ thị hỏi chỗ lệch có hình dạng gì. Hãy dùng cả hai.
 :::
 
 ::: misconception mis:gof-more-terms (Mô hình có nhiều tham số hơn là mô hình tốt hơn)

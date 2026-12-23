@@ -24,7 +24,8 @@ title: Summary
 | $\varphi_\nu$ | the chi-square density with $\nu$ degrees of freedom | @sec:gof-reading |
 | $\chi^2_\mathrm{obs}$ | the chi-square found by a fit | @sec:gof-reading |
 | $P(\dots)$ | the probability of the event in brackets | @sec:gof-reading |
-| $n_+$, $n_-$ | the numbers of positive and negative residuals | @sec:gof-residual-patterns |
+| $n_+$ | the number of positive residuals | @sec:gof-residual-patterns |
+| $n_-$ | the number of negative residuals | @sec:gof-residual-patterns |
 | $R$ | the number of runs of one sign among the residuals | @sec:gof-residual-patterns |
 | $C$ | the coefficient of the quadratic term | @sec:gof-model-choice |
 | $\Delta\chi^2$ | the drop of $\chi^2$ when a parameter is added | @sec:gof-model-choice |

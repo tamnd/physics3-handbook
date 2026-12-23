@@ -173,3 +173,7 @@ Answers depend on your glass.
 ::: solution exr:gof-lab-own
 (a) Report $u$, the floor, the cut, $A$, $B$ and their $u$, $\chi^2$, $\nu$, the probability and the runs, as in @sec:gof-sound-decay-lab. (b) A wave of period $T_\mathrm{b}$ in the residuals is a beat of frequency $1/T_\mathrm{b}$. Choose the end of the fit at a whole number of periods from the start, and compare $\tau$ with that of the full fit. (c) With three values, the experimental standard deviation of their mean has only two degrees of freedom, so compare it with $u(\tau)$ by the test of Chapter 8, not by eye. A spread much larger than $u(\tau)$ means that each tap rings a little differently, for example because it strikes the glass at a different point and excites the two modes in a different ratio.
 :::
+
+::: hint exr:gof-lab-own
+Fit only the readings a few decibels above the floor of the room, with $u$ from the scatter of the steady tone. Plot the residuals against time before you judge $\chi^2$. A wave in them is a beat, and its period sets the end of a fair fit.
+:::
