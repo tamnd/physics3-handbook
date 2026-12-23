@@ -1,7 +1,7 @@
 ---
 title: Ống và chai
 source: content/B1-physics-of-everyday-things/09-music/03-mus-pipes.md
-source_hash: "ed930545"
+source_hash: "9cb22d2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Một sóng âm có thể chạy dọc bên trong một ống, như nó chạy q
 
 Ở một đầu kín, không khí không chuyển động được. Vậy chuyển động của không khí có một nút ở đó, như ở đầu cố định của một dây. Áp suất dao động mạnh nhất ở một đầu kín, vì không khí dồn lại sát nó rồi lại loãng ra. Ở một đầu hở, không khí bên trong gặp căn phòng, và căn phòng giữ áp suất gần bằng áp suất của phòng. Vậy áp suất có một nút ở một đầu hở, và không khí chuyển động mạnh nhất ở đó. @fig:mus-pipes cho thấy ba mode đầu tiên của một ống hở cả hai đầu và của một ống kín một đầu.
 
-::: figure fig:mus-pipes {fig=b1-09-pipes width=1}
+::: figure fig:mus-pipes {fig=b1-09-pipes width=1 interactive=mus-pipes}
 Ba mode đầu tiên của (a) một ống hở cả hai đầu và (b) một ống kín ở đầu bên trái. Trong mỗi mode, đường màu mực là chuyển động lớn nhất của không khí dọc theo ống. Đường màu nhấn là thay đổi lớn nhất của áp suất. Một đầu hở không có thay đổi áp suất, và một đầu kín không có chuyển động. Ống hở chứa $1$, $2$ và $3$ nửa bước sóng; ống kín chứa $1$, $3$ và $5$ phần tư bước sóng.
 :::
 

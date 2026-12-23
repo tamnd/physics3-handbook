@@ -1,0 +1,6 @@
+# The labels of figs/S15/s15-01-sledge-net.py in Vietnamese.
+'(a)~from $0^\circ$ to $60^\circ$': '(a)~từ $0^\circ$ đến $60^\circ$'
+'(b)~the top of the curve': '(b)~đỉnh của đường cong'
+'$F_\text{net}\;(\mathrm{N})$': '$F_\text{net}\;(\mathrm{N})$'
+'$5.7^\circ$': '$5{,}7^\circ$'
+'Two graphs of the net forward force in newtons against the angle theta of the rope in degrees. (a) Angle 0 to 60, force 0 to 100. The curve starts near 95 N, stays nearly level for the first few degrees and then falls to about 46 N at 60 degrees. Dots at 0, 15, 30 and 45 degrees. (b) Angle 0 to 12, force 95 to 96.5. The curve rises from 95.5 N to a top of about 96.1 N and falls to about 95.3 N. Dots every 2 degrees, and a dashed vertical line at the top, marked 5.7 degrees.': 'Hai đồ thị của hợp lực theo phương tới tính bằng niutơn theo góc theta của dây tính bằng độ. (a) Góc từ 0 đến 60, lực từ 0 đến 100. Đường cong bắt đầu gần 95 N, gần như nằm ngang trong vài độ đầu rồi giảm xuống khoảng 46 N ở 60 độ. Các chấm ở 0, 15, 30 và 45 độ. (b) Góc từ 0 đến 12, lực từ 95 đến 96,5. Đường cong đi lên từ 95,5 N đến đỉnh khoảng 96,1 N rồi giảm xuống khoảng 95,3 N. Các chấm cách nhau 2 độ, và một đường nét đứt thẳng đứng ở đỉnh, ghi 5,7 độ.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.08pt" height="195.69pt" viewBox="0 0 273.08 195.69">
 <!-- figure f1-11-exr-puddle from figs/F1/f1-11-exr-puddle.py, function exr_puddle; fig:phe-exr-puddle -->
-<metadata id="m3-figure">{"name": "f1-11-exr-puddle", "source": "figs/F1/f1-11-exr-puddle.py", "function": "exr_puddle", "labels": ["fig:phe-exr-puddle"], "sha256": "171ce590b9ff6a84cfb8e9d67163b632cf984c16cfa4f448571081e0c8b18a49", "sidecar": "8a275411d98daefc71e17ff6c4032d85d281d1066c6d6cf37dbef51ba71ce018", "alt": "A graph on log axes of the height of a drop of glycerol, in millimetres, from 0.3 to 10 up, against its half width, in millimetres, from 0.3 to 50 across. Seven dots with short vertical bars rise along a straight line from 0.5 mm at a half width of 0.5 mm to 2.7 mm at 4 mm, and then level off: 3.35 mm at 8 mm, 3.4 mm at 16 mm and 3.3 mm at 32 mm."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-exr-puddle", "source": "figs/F1/f1-11-exr-puddle.py", "function": "exr_puddle", "labels": ["fig:phe-exr-puddle"], "sha256": "2dcebbe8620280cff3edbd89a1c47bd79753a7f4cdc9acf486ab21300834e7c5", "sidecar": "8a275411d98daefc71e17ff6c4032d85d281d1066c6d6cf37dbef51ba71ce018", "alt": "A graph on log axes of the height of a drop of glycerol, in millimetres, from 0.3 to 10 up, against its half width, in millimetres, from 0.3 to 50 across. Seven dots with short vertical bars rise along a straight line from 0.5 mm at a half width of 0.5 mm to 2.7 mm at 4 mm, and then level off: 3.35 mm at 8 mm, 3.4 mm at 16 mm and 3.3 mm at 32 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

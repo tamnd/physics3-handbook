@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T1-thermal-physics/12-phase-equilibria/notes.md
-source_hash: "3fde5435"
+source_hash: "8d5fa12b"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,13 +21,17 @@ Josiah Willard Gibbs đưa ra thế hóa học, điều kiện các thế bằng
 :::
 
 ::: note {for=history}
+Năm 1849, James Thomson nhận ra rằng nước nở ra khi đông đặc thì dưới áp suất phải đông ở nhiệt độ thấp hơn. Nếu không, một chu trình Carnot có thể làm nó đông rồi tan và sinh công từ nhiệt ở một nhiệt độ duy nhất [@thomson1849]. Ông dự đoán \qty{0.0075}{°C} cho mỗi atmôtphe. Năm 1850, em trai ông là William, về sau là Lord Kelvin, kiểm chứng điều đó bằng một nhiệt kế nhạy đặt trong hỗn hợp nước đá và nước dưới 16,8 atmôtphe [@thomson1850]. Nhiệt độ giảm \qty{0.232}{°F}, gần với giá trị dự đoán \qty{0.227}{°F}.
+:::
+
+::: note {for=history}
 Vào thập niên 1860, Thomas Andrews tìm ra điểm tới hạn của cacbon điôxit, với một ống thủy tinh chứa khí bị nén bằng thủy ngân. Chương 13 kể câu chuyện ấy.
 :::
 
 ## Đi tiếp về đâu
 
-Các mục sau của chương này chuyển sang đường giữa nước đá và nước. Tiếp theo là một bài thực hành, trong đó nước sôi ở nhiệt độ phòng trong một ống tiêm. Chương 13 dựng một mô hình khí thực, khí van der Waals. Các đường đẳng nhiệt của nó có một điểm tới hạn, và điều kiện các thế hóa học bằng nhau cắt vòng của chúng. Chương 14 bắt đầu việc đếm trạng thái, và cuốn T2, Cơ học thống kê, dùng cách đếm ấy để tìm thế hóa học của khí lí tưởng.
+Đường cong của @fig:phs-melting cần phương trình trạng thái đầy đủ của nước và nước đá, như các văn bản của IAPWS đưa ra [@iapws2011]. Các nhà băng hà học dùng sự tan ở đáy để mô hình hoá cách sông băng trượt [@cuffey2010]. Chương 13 dựng một mô hình khí thực, khí van der Waals. Các đường đẳng nhiệt của nó có một điểm tới hạn, và điều kiện các thế hóa học bằng nhau cắt vòng của chúng. Chương 14 bắt đầu việc đếm trạng thái, và cuốn T2, Cơ học thống kê, dùng cách đếm ấy để tìm thế hóa học của khí lí tưởng.
 
 ## Các sách khác
 
-Schroeder [@schroeder2000] suy ra phương trình Clausius-Clapeyron từ năng lượng Gibbs và trình bày giản đồ pha của nước, cacbon điôxit và heli. Blundell và Blundell [@blundell2010] đưa ra cùng phương trình từ thế hóa học và từ đó tìm ẩn nhiệt của nước. Cả hai sách đều đi tiếp tới khí van der Waals.
+Schroeder [@schroeder2000] suy ra phương trình Clausius-Clapeyron từ năng lượng Gibbs và trình bày giản đồ pha của nước, cacbon điôxit và heli. Blundell và Blundell [@blundell2010] đưa ra cùng phương trình từ thế hóa học và từ đó tìm ẩn nhiệt của nước. Cả hai sách đều đi tiếp tới khí van der Waals. Rosenberg [@rosenberg2005] kể câu chuyện giày trượt trên nước đá tan đã ra đời thế nào, và vì sao màng nước trên nước đá có những nguyên nhân khác. Cuffey và Paterson [@cuffey2010] trình bày nhiệt độ nóng chảy ở đáy sông băng và sự trượt nhờ tái đông.

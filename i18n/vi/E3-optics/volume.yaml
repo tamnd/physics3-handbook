@@ -1,5 +1,5 @@
 source: content/E3-optics/volume.yaml
-source_hash: "30f729c1"
+source_hash: "c9f981d0"
 translator: agent
 reviewed_by: ""
 code: E3
@@ -21,7 +21,7 @@ chapters:
   - 04-instruments
   - 05-polarization
   - 06-fresnel
-  - 07-interference
+  - 07-optical-interference
   - 08-coherence
   - 09-fabry-perot
   - 10-diffraction

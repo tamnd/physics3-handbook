@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/exercises.md
-source_hash: "37f08c20"
+source_hash: "8d3aa7c8"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -78,4 +78,48 @@ Hãy ước lượng khối lượng riêng của liti ($A = 7$), nhôm ($A = 27
 
 ::: figure fig:phe-exr-pair {fig=f1-11-exr-pair width=0.8}
 Năng lượng của một cặp nguyên tử giả định theo khoảng cách giữa chúng, cho @exr:phe-pair-curve. Đường nét đứt là một parabol khớp với đáy.
+:::
+
+## Ước lượng năng lượng
+
+::: exercise exr:phe-chocolate {level=1 kind=estimation}
+Nhãn của một thanh sô-cô-la ghi 2200 kJ cho 100 g. Một người leo núi 70 kg ăn thanh sô-cô-la đó. Cơ bắp biến khoảng một phần tư năng lượng của thức ăn thành công. (a) Với năng lượng của thanh sô-cô-la, người leo núi có thể lên cao bao nhiêu? (b) Một lần leo Everest từ trại chân núi ở 5400 m cần bao nhiêu thanh, nếu chỉ tính công chống lại trọng lực?
+:::
+
+::: exercise exr:phe-phone {level=1 kind=computation}
+Pin của một điện thoại tích $\qty{15}{W.h}$ và có khối lượng 45 g. (a) Hãy tìm năng lượng của nó tính bằng jun và cho mỗi kilôgam. (b) Hãy so sánh nó với pin AA và với xăng trên @fig:phe-ladder. (c) Theo @eq:phe-chem-rule, mỗi nhóm 10 u của pin cho bao nhiêu electronvôn?
+:::
+
+::: exercise exr:phe-stairs {level=2 kind=estimation}
+@fig:phe-exr-stairs cho thấy một người 60 kg chạy lên một cầu thang 20 bậc, mỗi bậc cao 17 cm, trong 6 s. (a) Hãy tìm công suất của công chống lại trọng lực. (b) Hãy so sánh nó với @fig:phe-power ở 6 s. Hãy nêu hai lí do vì sao hai giá trị có thể khác nhau. (c) Hãy tìm công suất của thức ăn mà lần chạy này dùng.
+:::
+
+::: figure fig:phe-exr-stairs {fig=f1-11-exr-stairs width=1}
+Một người chạy lên một cầu thang 20 bậc, mỗi bậc cao 17 cm, trong 6 s, cho @exr:phe-stairs.
+:::
+
+::: exercise exr:phe-brakes {level=2 kind=estimation}
+Một ô tô 1500 kg ở 100 km/h dừng lại bằng phanh. Mỗi bánh trong bốn bánh của nó có một đĩa phanh bằng thép 6 kg, với nhiệt dung riêng $\qty{450}{J/(kg.K)}$. (a) Hãy tìm độ tăng nhiệt độ của các đĩa, nếu chúng giữ toàn bộ năng lượng. (b) Một ô tô dừng mười lần trong một thời gian ngắn trên một con đường đèo. Câu (a) nói gì về các phanh?
+:::
+
+::: exercise exr:phe-sun-mass {level=2 kind=computation}
+Mặt Trời cho ra công suất $L_\odot = \qty{3.83e26}{W}$. (a) Theo $E = mc^{2}$, hãy tìm khối lượng mà nó mất mỗi giây dưới dạng ánh sáng. (b) Hãy tìm khối lượng mà nó mất trong 10 tỉ năm, theo phần của khối lượng của nó. (c) Hãy so sánh con số này với khối lượng mà các phản ứng mất khi một phần mười Mặt Trời cháy. Hãy dùng 0,71 % từ @sec:phe-energy.
+:::
+
+::: exercise exr:phe-kelvin {level=3 kind=derivation}
+Kelvin lấy năng lượng hấp dẫn làm nhiên liệu của Mặt Trời. (a) Hãy xây một quả cầu đồng chất có khối lượng riêng $\rho$ từng lớp vỏ một. Một lớp vỏ bán kính $r$ và bề dày $\mathrm{d}r$ đi từ rất xa tới một quả cầu có khối lượng $\frac{4}{3}\pi\rho r^{3}$. Hãy chứng tỏ rằng năng lượng mà cả quả cầu giải phóng là $\frac{3}{5}GM^{2}/R$. (b) Hãy tìm thời gian sống của Mặt Trời ở công suất hiện nay với năng lượng này. (c) Kelvin tìm được hàng chục triệu năm. Các nhà địa chất thời ông đòi hàng trăm triệu năm. Ai đúng, và vì sao Kelvin không thể biết điều đó?
+:::
+
+## Thí nghiệm: cân các giọt
+
+::: exercise exr:phe-eye-drops {level=1 kind=data}
+Hãy dùng khối lượng của một giọt nước của bạn từ @lab:phe-drop-mass, hoặc 37,6 mg của các số đọc mô phỏng. (a) Một lọ thuốc nhỏ mắt chứa 10 mL một chất lỏng giống nước. Từ đầu ống của bạn, nó cho bao nhiêu giọt? (b) Đầu của lọ có bán kính bằng một nửa đầu ống của bạn. Nó cho bao nhiêu giọt? (c) Vì sao một lọ thuốc nhỏ mắt có đầu hẹp?
+:::
+
+::: exercise exr:phe-alcohol {level=2 kind=data}
+Một học sinh dùng đầu ống của các số đọc mô phỏng ở @lab:phe-drop-mass, cho 37,6 mg với một giọt nước. Sau đó học sinh này cho ba lần 100 giọt cồn sát trùng rơi xuống. @fig:phe-exr-liquids cho thấy khối lượng của một giọt của ba chất lỏng. (a) Hãy tìm khối lượng của một giọt cồn và sai số chuẩn của nó. (b) Hãy tìm sức căng mặt ngoài của cồn bằng phương pháp trọng lượng giọt. (c) Các bảng cho $\qty{0.023}{N/m}$. Giá trị của bạn có khớp không? (d) Cồn có khối lượng riêng $\qty{786}{kg/m^3}$. Vì sao định luật Tate không cần đến nó?
+:::
+
+::: figure fig:phe-exr-liquids {fig=f1-11-exr-liquids width=0.8}
+Khối lượng của một giọt từ một đầu ống với ba chất lỏng, cho @exr:phe-alcohol. Nước và nước xà phòng là các số đọc mô phỏng của @sec:phe-drops-lab. Ba lần đo của cồn, 1,19 g, 1,22 g và 1,20 g cho 100 giọt, là giả định. Các thanh là một sai số chuẩn.
 :::

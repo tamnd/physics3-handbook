@@ -1,0 +1,10 @@
+key: cuffey2010
+type: book
+authors: [Kurt M. Cuffey, W. S. B. Paterson]
+title: The Physics of Glaciers
+edition: 4
+publisher: Butterworth-Heinemann
+year: 2010
+isbn: 978-0-12-369461-4
+open: false
+note: "Gives the fall of the melting point with pressure, 7.42e-8 K/Pa for pure ice and 9.8e-8 K/Pa for ice in water that holds dissolved air, and treats sliding at the bed by regelation. T1 Chapter 12 uses it for the glacier."

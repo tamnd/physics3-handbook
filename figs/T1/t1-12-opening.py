@@ -28,14 +28,15 @@ def y_of(z):
 def opening(c):
     ground = [(-0.3, -0.2), (-0.3, 0.0), (1.3, 0.0), (2.0, 0.5), (2.4, y_of(1500)), (3.0, y_of(1500)), (3.6, 1.1),
               (4.4, y_of(3143)), (5.0, y_of(3143)), (5.6, 1.4), (6.3, y_of(3640)), (6.9, y_of(3640)),
-              (7.6, 2.6), (8.0, 2.3), (8.8, y_of(8849)), (9.2, y_of(8849)), (10.0, 3.0), (10.0, -0.2)]
+              (7.6, 2.6), (8.0, 2.3), (8.4, y_of(8849)), (9.6, y_of(8849)), (10.0, 3.0), (10.0, -0.2)]
     c.region(ground, color="muted", k=0.75)
     c.path(ground[1:-1], color="muted", width=style.VECTOR)
-    c.region([(-0.3, -0.2), (1.2, -0.2), (1.2, 0.0), (-0.3, 0.0)], color="series1", k=0.6)
+    c.region([(-0.3, -0.2), (0.2, -0.2), (0.2, 0.0), (-0.3, 0.0)], color="series1", k=0.6)
     for (name, z), x, t in zip(PLACES, XS, TB):
         y = y_of(z)
         top = pot(c, x, y)
         c.label((top[0], top[1] + 0.3), rf"{t:.1f}\,^\circ\mathrm{{C}}", pos="above", gap=2)
-        c.text((x, y - 0.05), name, pos="below", gap=2)
-        c.label((x, y - 0.33), rf"{z:.0f}\,\mathrm{{m}}", pos="below", gap=2, size="footnotesize")
+        drop = 0.2 if z < 100 else 0.0
+        c.text((x, y - 0.05 - drop), name, pos="below", gap=2)
+        c.label((x, y - 0.33 - drop), rf"{z:.0f}\,\mathrm{{m}}", pos="below", gap=2, size="footnotesize")
     c.view(-0.3, 10.0, -0.9, 5.6)

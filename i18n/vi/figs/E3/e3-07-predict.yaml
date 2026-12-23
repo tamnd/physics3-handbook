@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-07-predict.py in Vietnamese.
+'laser': 'laser'
+'two slits': 'hai khe'
+'wall': 'tường'
+'card': 'tấm bìa'
+'(a)~two slits': '(a)~hai khe'
+'(b)~one slit covered': '(b)~một khe bị che'
+'Two panels, seen from the side. (a) A laser on the left shines on a screen with two narrow slits close together. The light spreads out from the slits to a wall on the right, where it makes a strip of bright and dark fringes. (b) The same, but a card covers the lower slit, so the light spreads from the upper slit alone. The wall is left blank, with a question mark where the first dark fringe was in (a).': 'Hai hình, nhìn từ bên cạnh. (a) Một nguồn laser ở bên trái chiếu vào một tấm chắn có hai khe hẹp nằm sát nhau. Ánh sáng tỏa ra từ hai khe tới một bức tường ở bên phải, tạo thành một dải vân sáng và vân tối. (b) Cũng như vậy, nhưng một tấm bìa che khe dưới, nên ánh sáng chỉ tỏa ra từ khe trên. Bức tường để trống, với một dấu hỏi ở chỗ có vân tối thứ nhất trong (a).'
