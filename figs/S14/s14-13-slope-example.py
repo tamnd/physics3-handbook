@@ -64,7 +64,7 @@ def slope_example(a, b, c):
     b.view(-1.05, 1.25, -0.3, 2.25)
 
     c.caption = "on the hanging mass"
-    hb = weight_block(c, (0.0, 1.6), 0.22, 0.22)
+    hb = weight_block(c, (0.0, 1.4), 0.22, 0.22)
     tw = ph.force(c, hb.center, (0.0, -K * SP_W2), kind="weight")
     c.point(tuple(hb.center), r=1.6)
     c.label(tuple(tw), "m_2 g", pos="right", gap=3, color="series1")

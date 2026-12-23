@@ -37,7 +37,7 @@ def slope_band(c):
         y = a(m - 1e-9) if m == SP_LOW else a(m + 1e-9)
         c.path([f(m, y), f(m, 0)], color="ink", width=style.CTRL, dash="dashed")
         f.point(m, y, r=2.0, color="ink")
-    c.text(f(0.36, -0.6), "slides down", pos="center")
+    c.text(f(0.3, -0.85), "slides down", pos="center")
     c.text(f(1.2, 1.6), "at rest", pos="center")
     c.text(f(2.5, 0.9), "pulled up", pos="center")
     c.text(f(1.95, 2.6), "no friction", pos="center", color="muted")

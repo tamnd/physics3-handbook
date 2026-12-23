@@ -26,7 +26,7 @@ ALT = ("Three panels, each with the same ramp that rises to the right, a pulley 
        "slope.")
 
 S = 2.0                  # units of the drawing for each metre of the ramp
-K = 0.06                 # units of the drawing for each newton of friction
+K = 0.08                 # units of the drawing for each newton of friction
 BW, BH = 0.24, 0.14      # the block on the slope
 
 
@@ -51,7 +51,7 @@ def scene(c, m2, friction, up, moves):
         y0 = hb.center[1] + moves * 0.17
         x = hx + side / 2 + 0.11
         open_arrow(c, (x, y0), (x, y0 - moves * 0.34), color="ink", w=0.025, head=0.08)
-    c.view(-0.15, 1.4, -0.12, 1.0)
+    c.view(-0.12, 1.32, -0.12, 0.95)
 
 
 @figure("s14-13-slope-pulley", size=(5.25, 1.75), panels=3, alt=ALT)
