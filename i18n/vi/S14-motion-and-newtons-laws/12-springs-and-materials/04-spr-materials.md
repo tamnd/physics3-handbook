@@ -1,7 +1,7 @@
 ---
 title: "Ứng suất, biến dạng tỉ đối và suất Young"
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/04-spr-materials.md
-source_hash: "00000000"
+source_hash: "e4cec359"
 translator: agent
 reviewed_by: ""
 ---

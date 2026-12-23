@@ -6,6 +6,6 @@ sims: []
 data: []
 sources: [ling2016, hooke1678, urone2022, young1807, sokoloff1997, hestenes1992]
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/chapter.yaml
-source_hash: "00000000"
+source_hash: "b5bde01e"
 translator: agent
 reviewed_by: ""

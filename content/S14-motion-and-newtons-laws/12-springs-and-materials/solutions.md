@@ -167,7 +167,7 @@ title: Solutions
 
 (c) The tension is proportional to $1/h$ when $F_g$ and $L$ stay the same. Half the tension needs twice the sag, \qty{1.00}{m}.
 
-(d) $F_T = 90 \times \const{g} \times \qty{5.00}{m} / (2 \times \qty{0.50}{m}) = \qty{4410}{N}$.
+(d) $F_T = \qty{90}{kg} \times \const{g} \times \qty{5.00}{m} / (2 \times \qty{0.50}{m}) = \qty{4410}{N}$.
 
 (e) The vertical parts of the two pulls must hold up the weight of the walker. On a straight line the pulls are level and have no vertical part. A smaller sag needs a larger tension, and no tension is large enough for a sag of zero.
 :::
@@ -177,7 +177,7 @@ title: Solutions
 :::
 
 ::: solution exr:spr-two-wires
-(a) By @eq:spr-stretch, $\Delta L = F L / (EA)$. So $F = (EA/L) \Delta L$, which has the form of Hooke's law with $k = EA/L$. Twice the length doubles $L$ and halves $k$. Twice the diameter makes the area $\pi d^2/4$ four times as large, and so it makes $k$ four times as large. Wire B has both changes, so it is $4/2 = 2$ times as stiff as wire A. In numbers, A has $A = \qty{1.963e-7}{m^2}$ and $k = \qty{39300}{N/m}$, and B has $A = \qty{7.854e-7}{m^2}$ and $k = \qty{78500}{N/m}$.
+(a) By @eq:spr-stretch, $\Delta L = F L / (EA)$. So $F = (EA/L) \Delta L$, which has the form of Hooke's law with $k = EA/L$. Twice the length doubles $L$ and halves $k$. Twice the diameter makes the area $\pi d^2/4$ four times as large, and so it makes $k$ four times as large. Wire B has both changes, so it is $4/2 = 2$ times as stiff as wire A. In numbers, wire A has the area $A = \qty{1.963e-7}{m^2}$ and $k = \qty{39300}{N/m}$, and B has $A = \qty{7.854e-7}{m^2}$ and $k = \qty{78500}{N/m}$.
 
 (b) Each wire carries the whole \qty{30}{N}, as two springs in series do. In A, $\sigma = \qty{30}{N} / \qty{1.963e-7}{m^2} = \qty{1.53e8}{Pa}$ and $\varepsilon = \sigma / E = 0.00076$. In B, $\sigma = \qty{30}{N} / \qty{7.854e-7}{m^2} = \qty{3.82e7}{Pa}$ and $\varepsilon = 0.00019$.
 
@@ -205,7 +205,7 @@ title: Solutions
 
 (c) The area is $\pi (\qty{0.25e-3}{m})^2 = \qty{1.963e-7}{m^2}$. As in @ex:spr-lab-modulus, $E = L / (A \times \text{slope}) = \qty{1.80}{m} / (\qty{1.963e-7}{m^2} \times \qty{2.53e-3}{m/N}) = \qty{3.6e9}{Pa}$. A fit by least squares gives \qty{2.55}{mm/N} and also \qty{3.6}{GPa}.
 
-(d) The line from the origin through the last point has the slope $\qty{67}{mm} / \qty{24.525}{N} = \qty{2.73}{mm/N}$. It gives $E = \qty{3.4e9}{Pa}$, about 7 percent too small. The line passes below the first points and above the middle ones, and its slope is too large. A zero reading taken with no bucket is a systematic error. More readings would not remove it, but the intercept of the best line does.
+(d) The line from the origin through the last point has the slope $\qty{67}{mm} / \qty{24.525}{N} = \qty{2.73}{mm/N}$. It gives $E = \qty{3.4e9}{Pa}$, about 7 percent too small. The line passes below all the other points, and its slope is too large. A zero reading taken with no bucket is a systematic error. More readings would not remove it, but the intercept of the best line does.
 
 (e) The diameter is sure to $\qty{0.01}{mm} / \qty{0.50}{mm} = 2$ percent, so the area is sure to 4 percent. The length adds 0.6 percent, and the slope 2 percent. In all, $E$ is sure to 6.6 percent, so $E = \qty{3.6}{GPa} \pm \qty{0.2}{GPa}$. The diameter adds the most.
 :::

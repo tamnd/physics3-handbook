@@ -1,7 +1,7 @@
 ---
 title: Định luật Hooke
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/01-spr-hooke.md
-source_hash: "00000000"
+source_hash: "275da326"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Dây và lực căng
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/03-spr-tension.md
-source_hash: "00000000"
+source_hash: "c79d3208"
 translator: agent
 reviewed_by: ""
 ---

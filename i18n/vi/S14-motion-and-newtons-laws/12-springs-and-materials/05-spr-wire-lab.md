@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một sợi dây chịu tải"
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/05-spr-wire-lab.md
-source_hash: "00000000"
+source_hash: "3e9c7ef2"
 translator: agent
 reviewed_by: ""
 ---
