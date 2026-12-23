@@ -1,0 +1,59 @@
+# F1, chapter 8, fig:bio-network. The network of West, Brown and Enquist (1997) that splits each tube into two at each
+# level, as figs/F1/f1-08-network.py. The reader sets the last level N, the capillaries; the levels 0 to 4 are drawn.
+# The readouts give the N_c = 2^N capillaries, the volume of blood V_b in volumes of one capillary, as sec:bio-models
+# sums it, and the exponent of N_c against V_b from N - 1 to N levels, which tends to 3/4 (eq:bio-network). At the
+# start value, N = 3, the picture is the still picture.
+inputs:
+  - key: N
+    label:
+      en: "Level of the capillaries, <var>N</var>"
+      vi: "Cấp của các mao mạch, <var>N</var>"
+    min: 1
+    max: 30
+    step: 1
+    start: 3
+readout:
+  - key: Nc
+    label:
+      en: "capillaries, <var>N</var><sub>c</sub> = 2<sup><var>N</var></sup>"
+      vi: "số mao mạch, <var>N</var><sub>c</sub> = 2<sup><var>N</var></sup>"
+    unit: ""
+    digits: 0
+  - key: V
+    label:
+      en: "volume of blood, in volumes of one capillary"
+      vi: "thể tích máu, tính bằng thể tích của một mao mạch"
+    unit: ""
+    digits: 0
+  - key: vr
+    label:
+      en: "factor of the volume of blood from <var>N</var> − 1 to <var>N</var> levels"
+      vi: "thừa số của thể tích máu từ <var>N</var> − 1 đến <var>N</var> cấp"
+    unit: ""
+    digits: 3
+  - key: ex
+    label:
+      en: "exponent of <var>N</var><sub>c</sub> against <var>V</var><sub>b</sub> from <var>N</var> − 1 to <var>N</var> levels"
+      vi: "số mũ của <var>N</var><sub>c</sub> theo <var>V</var><sub>b</sub> từ <var>N</var> − 1 đến <var>N</var> cấp"
+    unit: ""
+    digits: 3
+say:
+  drawn:
+    en: "One more level doubles the capillaries and multiplies the volume of blood by {vr}. So here the capillaries grow as the volume of blood to the power {ex}. With many levels this power tends to 3/4."
+    vi: "Thêm một cấp thì số mao mạch tăng gấp đôi và thể tích máu nhân với {vr}. Vì vậy ở đây số mao mạch tăng theo thể tích máu mũ {ex}. Với nhiều cấp, số mũ này tiến tới 3/4."
+  hidden:
+    en: "Only the levels 0 to 4 are drawn. One more level doubles the capillaries and multiplies the volume of blood by {vr}, so the capillaries grow as the volume of blood to the power {ex}."
+    vi: "Chỉ các cấp 0 đến 4 được vẽ. Thêm một cấp thì số mao mạch tăng gấp đôi và thể tích máu nhân với {vr}, nên số mao mạch tăng theo thể tích máu mũ {ex}."
+checks:
+  # The start value, the still: 8 capillaries, V_b = 46.8 volumes of one capillary, exponent 0.62 from 2 to 3 levels
+  - in: {}
+    out: {Nc: 8, V: 46.77857681490458, vr: 3.0396841995794928, ex: 0.6234719302125131, say: drawn}
+  # One level: two capillaries
+  - in: {N: 1}
+    out: {Nc: 2, V: 4.519842099789747, ex: 0.45950130707492154, say: drawn}
+  # 10 levels: the exponent is 0.732
+  - in: {N: 10}
+    out: {Nc: 1024, V: 46090.87806689331, ex: 0.7321999952445131, say: hidden}
+  # 30 levels: the factor is near 2^(4/3) = 2.52 and the exponent near 3/4
+  - in: {N: 30}
+    out: {Nc: 1073741824, vr: 2.5203502543349954, ex: 0.7498364008577753, say: hidden}
