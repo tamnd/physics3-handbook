@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-10-lab-kepler.py in Vietnamese.
+'$P\;(\mathrm{\mathrm{yr}})$': '$P\;(\text{năm})$'
+'S2': 'S2'
+'Jupiter, $9.5 \times 10^{-4}\,M_\odot$': 'Sao Mộc, $9{,}5 \times 10^{-4}\,M_\odot$'
+'Sun, $1\,M_\odot$': 'Mặt Trời, $1\,M_\odot$'
+'Sgr A*, $4.4 \times 10^{6}\,M_\odot$': 'Sgr A*, $4{,}4 \times 10^{6}\,M_\odot$'
+'A graph on logarithmic scales of the period, from 0.001 to 1000 years, against the semi-major axis, from 0.001 to 10 000 au. Three parallel straight lines of slope 3/2 cross it. The upper left line, for Jupiter of about one thousandth of a solar mass, carries its four large moons, at a few thousandths of an au and periods of days. The middle line, for the Sun, carries the eight planets. The lowest line, for 4.4 million solar masses, carries ten S-stars round Sgr A*, at about 900 to 3000 au and periods of 13 to 80 years; S2, in red, is at 1040 au and 16 years.': 'Đồ thị theo thang logarit của chu kì, từ 0,001 đến 1000 năm, theo bán trục lớn, từ 0,001 đến 10 000 au. Ba đường thẳng song song có hệ số góc 3/2 cắt qua đồ thị. Đường trên cùng bên trái, ứng với Sao Mộc có khối lượng cỡ một phần nghìn khối lượng Mặt Trời, mang bốn vệ tinh lớn của nó, ở cách vài phần nghìn au và có chu kì vài ngày. Đường ở giữa, ứng với Mặt Trời, mang tám hành tinh. Đường thấp nhất, ứng với 4,4 triệu lần khối lượng Mặt Trời, mang mười sao S quanh Sgr A*, ở cách khoảng 900 đến 3000 au với chu kì 13 đến 80 năm; S2, màu đỏ, ở 1040 au và 16 năm.'

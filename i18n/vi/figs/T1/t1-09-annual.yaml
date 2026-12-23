@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-09-annual.py in Vietnamese.
+'trial': 'thử nghiệm'
+'older trial': 'thử nghiệm cũ hơn'
+'A histogram of the seasonal performance factor of 356 air source heat pumps, from 2 to 5.5, in bins a quarter wide. The counts rise from 1 near 2.2 to a peak of 74 between 3.75 and 4, and fall to 2 between 5.25 and 5.5. A solid line marks the median at 3.94. Two dashed lines further left mark 2.80, the median of a British trial in a wider mix of homes, and 2.44, that of an older trial.': 'Biểu đồ cột của hệ số hiệu năng theo mùa của 356 bơm nhiệt nguồn không khí, từ 2 đến 5,5, chia thành các khoảng rộng một phần tư. Số hệ thống tăng từ 1 ở gần 2,2 lên đỉnh 74 giữa 3,75 và 4, rồi giảm còn 2 giữa 5,25 và 5,5. Một đường liền đánh dấu trung vị 3,94. Hai đường nét đứt xa hơn về bên trái đánh dấu 2,80, trung vị của một thử nghiệm ở Anh trên nhiều kiểu nhà hơn, và 2,44, trung vị của một thử nghiệm cũ hơn.'

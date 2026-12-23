@@ -4,17 +4,17 @@ title: Notes
 
 ## History
 
-Near 1608 Galileo rolled a ball down a ramp and off a table, and wrote five start heights and landing distances on folio 116v of his notes on motion. Stillman Drake published and read the folio in 1973 [@drake1973]. He took it as Galileo's test that a ball keeps its speed across while it falls. Naylor read the folios on projectiles again, repeated the experiments and followed how Galileo came to the parabolic path [@naylor1976].
+Near 1608 Galileo rolled a ball down a ramp and off a table. He wrote five start heights and landing distances on folio 116v of his notes on motion. Stillman Drake published and read the folio in 1973 [@drake1973]. He took it as Galileo's test that a ball keeps its speed across while it falls. Naylor read the folios on projectiles again, repeated the experiments and followed how Galileo came to the parabolic path [@naylor1976].
 
-Galileo published the result in 1638, in the Fourth Day of *Two New Sciences*. The Fourth Day opens with a motion on a level plane with no obstacle, which goes on at a constant speed, and adds the fall to it [@galilei1914, pp. 244-245]. Later in the same day he finds the speed of the combined motion from the two speeds at a right angle, with the rule of Pythagoras [@galilei1914, p. 257]. This is the rule of @sec:tdm-pythagoras, more than two centuries before the word vector.
+Galileo published the result in 1638, in the Fourth Day of *Two New Sciences*. The Fourth Day opens with a motion at a constant speed on a level plane with no obstacle, and adds the fall to it [@galilei1914, pp. 244-245]. Later that day he finds the speed of the combined motion from the two speeds at a right angle, by the rule of Pythagoras [@galilei1914, p. 257]. This is the rule of @sec:tdm-pythagoras, more than two centuries before the word vector.
 
-Newton states the rule of the parallelogram as the first corollary of his laws of motion. A body pushed by two forces at once moves along the diagonal of a parallelogram in the time in which each force by itself would move it along a side [@newton1999, Corollary 1]. This is the head-to-tail sum of @sec:tdm-vectors. The bold letters and the name vector came later. Josiah Willard Gibbs and Oliver Heaviside built the vector analysis of today in the 1880s, from older work on quaternions [@crowe1967].
+Newton states the rule of the parallelogram as the first corollary of his laws of motion. A body pushed by two forces at once moves along the diagonal of a parallelogram. It does so in the time in which each force by itself would move it along a side [@newton1999, Corollary 1]. This is the head-to-tail sum of @sec:tdm-vectors. The bold letters and the name vector came later. Josiah Willard Gibbs and Oliver Heaviside built the vector analysis of today in the 1880s, from older work on quaternions [@crowe1967].
 
 The curved tube of @mis:tdm-curved-tube comes from a study of the ideas of students. Many students drew a curved path for the ball after it left the tube [@mccloskey1980].
 
 ## Uses today
 
-A plane that lands in a side wind points its nose a little into the wind, as in @ex:tdm-plane, so that its path over the ground stays on the line of the runway. A ferry on a fast river points up the river to reach the landing straight across.
+A plane that lands in a side wind points its nose a little into the wind, as in @ex:tdm-plane. Its path over the ground then stays on the line of the runway. A ferry on a fast river points up the river to reach the landing straight across.
 
 A running app adds the sizes of many small displacements to find the length of the path. The "straight-line distance" that it also shows is the size of one displacement, from the start to the end.
 

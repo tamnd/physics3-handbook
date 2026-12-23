@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-10-exr-tube.py in Vietnamese.
+'$t$ (s)': '$t$ (s)'
+'$h^{2}$ ($\mathrm{cm^2}$)': '$h^{2}$ ($\mathrm{cm^2}$)'
+'made-up readings': 'số đọc giả định'
+'A graph of the square of the height, h squared in square centimetres, from 0 to 10 up, against the time t in seconds, from 0 to 0.6 across, marked made-up readings. Five dots at 0.1, 0.2, 0.3, 0.4 and 0.5 s lie close to a straight line through the origin; they rise from about 1.8 to about 8.9.': 'Đồ thị của bình phương của độ cao, h bình phương tính bằng xentimét vuông, từ 0 đến 10 theo chiều dọc, theo thời gian t tính bằng giây, từ 0 đến 0,6 theo chiều ngang, đánh dấu số đọc giả định. Năm chấm tại 0,1, 0,2, 0,3, 0,4 và 0,5 s nằm gần một đường thẳng qua gốc tọa độ; chúng đi lên từ khoảng 1,8 tới khoảng 8,9.'

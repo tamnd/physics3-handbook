@@ -20,7 +20,7 @@ ALT = ("Two panels. Panel (a): dots of the counts in each interval of 10 seconds
        "between 0 and 10 about a horizontal line labelled 3.84; after it they scatter between 2 and 15 about a line "
        "labelled 7.28. Panel (b): a bar chart of the number of intervals, from 0 to 45, against the count k, from 0 "
        "to 10. The bars rise to 43 at k equal to 4 and fall to 0 and 1 at 9 and 10. Dots for the Poisson law with "
-       "the mean 3.844 lie close to the tops of the bars.")
+       "the mean 3.844 scatter about the tops of the bars.")
 
 
 def draw(rng, mu):
@@ -60,7 +60,7 @@ def lab_counts(c):
     for i, n in enumerate(BACK + SALT):
         g.point((i + 0.5) / 6, n, color="series1", r=0.9)
     c.segment(g(30, 0), g(30, 16), color="muted", width=style.CTRL, dash="dashed")
-    c.text(g(30, 16) + (0.05, -0.05), "salt in", pos="below right")
+    c.text(g(30, 16) + (-0.05, -0.05), "salt in", pos="below left")
     c.segment(g(0, MB), g(30, MB), color="ink", width=style.VECTOR)
     c.segment(g(30, MS), g(45, MS), color="ink", width=style.VECTOR)
     c.label(g(15, MB) + (0, 0.05), f"{MB:.2f}", pos="above", halo=True)

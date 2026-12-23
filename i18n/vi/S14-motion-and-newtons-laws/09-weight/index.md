@@ -1,7 +1,7 @@
 ---
 title: Trọng lượng và trọng lượng biểu kiến
 source: content/S14-motion-and-newtons-laws/09-weight/index.md
-source_hash: "14344bc1"
+source_hash: "0ceae892"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,19 +10,19 @@ reviewed_by: ""
 Người đứng trên cân sức khỏe trong thang máy. (a) Thang máy bắt đầu đi lên. (b) Thang máy đi lên với tốc độ đều. (c) Thang máy chậm dần để dừng ở một tầng. Mũi tên mảnh bên cạnh thang máy là gia tốc của nó. Hãy nhìn số chỉ của cân ở từng hình.
 :::
 
-Hãy đứng trên cân sức khỏe trong thang máy và đi lên. Khi thang máy bắt đầu chạy, con số trên cân tăng lên, và bạn thấy mình nặng hơn. Ở @fig:wgt-opening, cân dưới chân người \qty{60}{kg} chỉ \qty{67.3}{kg} khi thang máy bắt đầu đi lên. Khi thang máy đi lên với tốc độ đều, cân chỉ \qty{60.0}{kg}. Khi thang máy chậm dần để dừng, cân chỉ \qty{52.7}{kg}. Khối lượng của cô không đổi, và lực hút của Trái Đất lên cô cũng không đổi. Vậy cân đo cái gì?
+Hãy đứng trên cân sức khỏe trong thang máy và đi lên. Khi thang máy bắt đầu chạy, con số trên cân tăng lên, và bạn thấy mình nặng hơn. Ở @fig:wgt-opening, cân dưới chân người \qty{60}{kg} chỉ \qty{67.3}{kg} khi thang máy bắt đầu đi lên. Cân chỉ \qty{60.0}{kg} khi thang máy đi lên với tốc độ đều, và chỉ \qty{52.7}{kg} khi thang máy chậm dần để dừng. Khối lượng của cô không đổi, và lực hút của Trái Đất lên cô cũng không đổi. Vậy cân đo cái gì?
 
-Chương này trả lời bằng ba định luật chuyển động. Chương bắt đầu với lực hút của Trái Đất lên vật, tức trọng lượng của vật. Sau đó chương xét lực đẩy của sàn nhà hay mặt bàn, gọi là phản lực pháp tuyến. Cân đo lực đẩy này, không đo trọng lượng và cũng không đo khối lượng. Định luật 2 cho lực đẩy này trong thang máy nhanh dần hay chậm dần, và trong thang máy đang rơi. Cuối chương là bài thực hành trong đó điện thoại ghi lại một chuyến đi thang máy.
+Chương này trả lời bằng ba định luật chuyển động, bắt đầu với lực hút của Trái Đất lên vật, tức trọng lượng. Sau đó chương xét lực đẩy của sàn nhà hay mặt bàn, gọi là phản lực pháp tuyến. Cân đo lực đẩy này, không đo trọng lượng và cũng không đo khối lượng. Định luật 2 cho lực đẩy này trong thang máy nhanh dần hay chậm dần, và trong thang máy đang rơi. Cuối chương là bài thực hành trong đó điện thoại ghi lại một chuyến đi thang máy.
 
 ::: note {for=teachers}
-Mục tiêu: cân chỉ phản lực pháp tuyến, và định luật 2 quyết định phản lực pháp tuyến. Học sinh thường mang tới ba ý sai: mặt bàn đứng yên thì không đẩy được; bề mặt luôn đẩy bằng trọng lượng; trên quỹ đạo không có lực hấp dẫn. Cách giúp: dùng phép so sánh bắc cầu của Clement [@clement1993]. Bắt đầu từ quyển sách đặt trên lò xo, ai cũng đồng ý là lò xo đẩy lên. Tiếp theo là quyển sách trên tấm ván dẻo, cuối cùng là quyển sách trên mặt bàn. Mỗi bước giống bước trước, và mặt bàn trở thành lò xo cứng. Hãy cho học sinh làm phần Dự đoán ngay trong bài đầu, theo kiểu thí nghiệm biểu diễn tương tác [@sokoloff1997]. Giữ câu trả lời của cả lớp trên bảng cho tới @sec:wgt-lifts.
+Mục tiêu: cân chỉ phản lực pháp tuyến, và định luật 2 quyết định phản lực pháp tuyến. Học sinh thường mang tới ba ý sai. Đó là: mặt bàn đứng yên thì không đẩy được; bề mặt luôn đẩy bằng trọng lượng; trên quỹ đạo không có lực hấp dẫn. Cách giúp: dùng phép so sánh bắc cầu của Clement [@clement1993]. Bắt đầu từ quyển sách đặt trên lò xo, ai cũng đồng ý là lò xo đẩy lên. Tiếp theo là quyển sách trên tấm ván dẻo, cuối cùng là quyển sách trên mặt bàn. Mỗi bước giống bước trước, và mặt bàn trở thành lò xo cứng. Hãy cho học sinh làm phần Dự đoán ngay trong bài đầu, theo kiểu thí nghiệm biểu diễn tương tác [@sokoloff1997]. Giữ câu trả lời của cả lớp trên bảng cho tới @sec:wgt-lifts.
 :::
 
 ## Mục tiêu
 
 Sau chương này bạn có thể:
 
-- tìm trọng lượng $F_g = m g$ của vật trên Trái Đất, trên Mặt Trăng và trên Sao Hỏa, và hiểu $g$ là lực tác dụng lên mỗi kilôgam;
+- tìm trọng lượng $F_g = m g$ của vật trên Trái Đất, Mặt Trăng và Sao Hỏa, và hiểu $g$ là lực lên mỗi kilôgam;
 - nói $g$ thay đổi thế nào trên bề mặt Trái Đất, và thay đổi bao nhiêu;
 - giải thích phản lực pháp tuyến là lực đẩy của bề mặt bị ép lõm xuống một chút;
 - tìm phản lực pháp tuyến bằng định luật 2, và dùng ví dụ chứng tỏ nó không phải lúc nào cũng bằng trọng lượng;
@@ -32,7 +32,7 @@ Sau chương này bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-Chương này dùng sự rơi tự do ở Chương 4 và hợp lực ở Chương 6. Chương cũng dùng định luật 2 ở Chương 7, cùng các cặp lực và giản đồ lực ở Chương 8. Hãy thử trả lời các câu hỏi. Câu nào sai, hãy đọc lại phần được nêu sau câu hỏi đó.
+Chương này dùng sự rơi tự do ở Chương 4 và hợp lực ở Chương 6. Chương cũng dùng định luật 2 ở Chương 7, cùng các cặp lực và giản đồ lực ở Chương 8. Hãy thử trả lời các câu hỏi, câu nào sai thì đọc lại phần nêu sau câu đó.
 
 ::: check chk:wgt-ready
 1. Hòn đá rơi, không có không khí làm nó chậm lại. Gia tốc của hòn đá có độ lớn và hướng thế nào? (@sec:ffa-g)

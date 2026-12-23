@@ -41,8 +41,8 @@ with the capillary length of @eq:srf-capillary-length. A puddle of water on wax 
 
 Now stand a narrow glass tube of inner radius $r$ in water. The water wets the glass, so near the wall its surface turns up. In a tube narrower than $\ell_\mathrm{c}$ the whole surface across the tube curves into a hollow, the *meniscus*. The surface pulls the wall down all round the contact line, and the wall pulls the water up in return. The water climbs until the weight of the column balances this pull (@fig:srf-tubes).
 
-::: figure fig:srf-tubes {fig=b1-08-tubes width=1}
-Capillary rise in three glass tubes of different inner radii. The water stands highest in the narrowest tube. Right: the forces on the raised column of radius $r$ and height $h$. At the wall the column is pulled up with $\gamma\cos\theta_\mathrm{c}$ on each metre of the contact line of length $2\pi r$, and the weight $\rho g\,\pi r^2 h$ pulls down. The widths are not to scale.
+::: figure fig:srf-tubes {fig=b1-08-tubes width=1 interactive=srf-capillary}
+Capillary rise in three glass tubes of different inner radii. The water stands highest in the narrowest tube. Right: the forces on the raised column of radius $r$ and height $h$. At the wall the column is pulled up with $\gamma\cos\theta_\mathrm{c}$ on each metre of the contact line of length $2\pi r$. The weight $\rho g\,\pi r^2 h$ pulls down. The widths are not to scale. In the moving figure, sliders set the radius, the contact angle and the liquid, and the column rises or sinks.
 :::
 
 The contact line runs round the inside of the tube, with the length $2\pi r$. On each metre of it the surface pulls with $\gamma$ along itself. The surface leaves the wall at the angle $\theta_\mathrm{c}$, so the upward part of the wall's pull on the water is $\gamma\cos\theta_\mathrm{c}$. The column above the outside level has the volume $\pi r^2 h$ and the weight $\rho g\,\pi r^2 h$. At rest the two are equal: $2\pi r\,\gamma\cos\theta_\mathrm{c} = \rho g\,\pi r^2 h$. So the height of the rise is

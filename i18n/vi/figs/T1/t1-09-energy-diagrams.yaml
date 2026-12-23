@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-09-energy-diagrams.py in Vietnamese.
+'kitchen': 'căn bếp'
+'box': 'khoang tủ'
+'house': 'ngôi nhà'
+'air outside': 'không khí ngoài trời'
+'(a)~a fridge': '(a)~tủ lạnh'
+'(b)~a heat pump': '(b)~bơm nhiệt'
+'Two energy diagrams side by side, each with a hot reservoir above, a cold one below and a circle, the machine, between them. Every arrow points upward or into the machine. (a) A fridge: 100 joules of work come in from the left, 150 joules of heat come up from the box below, and 250 joules go up to the kitchen above. (b) A heat pump: 100 joules of work come in from the left, 290 joules come up from the air outside, and 390 joules go up to the house.': 'Hai sơ đồ năng lượng đặt cạnh nhau, mỗi sơ đồ có nguồn nóng ở trên, nguồn lạnh ở dưới và một hình tròn, cỗ máy, ở giữa. Mọi mũi tên đều chỉ lên hoặc đi vào cỗ máy. (a) Tủ lạnh: 100 jun công đi vào từ bên trái, 150 jun nhiệt đi lên từ khoang tủ bên dưới, và 250 jun đi lên căn bếp ở trên. (b) Bơm nhiệt: 100 jun công đi vào từ bên trái, 290 jun đi lên từ không khí ngoài trời, và 390 jun đi lên ngôi nhà.'

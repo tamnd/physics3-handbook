@@ -1,7 +1,7 @@
 ---
 title: "Thang máy, rơi tự do và quỹ đạo"
 source: content/S14-motion-and-newtons-laws/09-weight/04-wgt-lifts.md
-source_hash: "43d68fd3"
+source_hash: "318b1163"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,17 +12,17 @@ Hãy bước vào thang máy ở tầng trệt và bấm nút lên tầng trên 
 
 Người khối lượng $m$ đứng trên cân sức khỏe đặt trên sàn thang máy, @fig:wgt-lift-stages. Thang máy xuất phát từ tầng trệt và đi lên qua ba giai đoạn. Đầu tiên nó nhanh dần: vận tốc hướng lên và tăng, nên gia tốc hướng lên. Sau đó nó chuyển động với tốc độ đều, và gia tốc bằng không. Cuối cùng nó chậm dần tới khi dừng: vận tốc vẫn hướng lên nhưng giảm, nên gia tốc hướng xuống (@sec:acc-changing-velocity).
 
-Hãy làm theo năm bước của @sec:snd-method. Vật là người. Có hai lực tác dụng lên người. Trọng lượng $F_g = mg$, tức lực hút của Trái Đất, hướng xuống. Phản lực pháp tuyến của cân $F_N$ hướng lên. Người chuyển động cùng thang máy, nên người có gia tốc $a$ của thang máy. Chọn trục hướng lên. Hợp lực là $F_N - mg$, và định luật 2, @eq:snd-second-law, cho $F_N - mg = ma$, nên
+Hãy làm theo năm bước của @sec:snd-method, và chọn vật là người. Có hai lực tác dụng lên người. Trọng lượng $F_g = mg$, tức lực hút của Trái Đất, hướng xuống, còn phản lực pháp tuyến của cân $F_N$ hướng lên. Người chuyển động cùng thang máy, nên người có gia tốc $a$ của thang máy. Với trục hướng lên, hợp lực là $F_N - mg$, và định luật 2, @eq:snd-second-law, cho $F_N - mg = ma$, nên
 
 $$ F_N = m(g + a). $$ {#eq:wgt-lift}
 
-Quy tắc này đúng khi người đứng yên trên cân, chuyển động cùng thang máy, và cân nằm ngang. Trục hướng lên, nên $a$ dương khi gia tốc hướng lên và âm khi gia tốc hướng xuống. Theo định luật 3 (@law:trd-third-law), người ép cân xuống với lực cùng độ lớn $F_N$. Cân chỉ lực ép này. Vậy số chỉ là phản lực pháp tuyến, tức trọng lượng biểu kiến ở @sec:wgt-scales.
+Quy tắc này đúng khi người đứng yên trên cân, chuyển động cùng thang máy, và cân nằm ngang. Trục hướng lên, nên $a$ dương khi gia tốc hướng lên và âm khi gia tốc hướng xuống. Theo định luật 3 (@law:trd-third-law), người ép cân xuống với lực cùng độ lớn $F_N$. Cân chỉ lực ép này, nên số chỉ là phản lực pháp tuyến, tức trọng lượng biểu kiến ở @sec:wgt-scales.
 
 ::: figure fig:wgt-lift-stages {fig=s14-09-lift-stages width=1 interactive=wgt-lift}
-Người trên cân sức khỏe trong thang máy đi lên, qua ba giai đoạn. Hàng trên: thang máy với vận tốc của nó (mũi tên rỗng) và gia tốc của nó (mũi tên mảnh). Hàng dưới: các lực tác dụng lên người, vẽ theo cùng một tỉ lệ. (a) Thang máy nhanh dần. (b) Thang máy chuyển động với tốc độ đều. (c) Thang máy chậm dần tới khi dừng. Ở mỗi giai đoạn, hãy so sánh mũi tên phản lực pháp tuyến với mũi tên trọng lượng.
+Người trên cân sức khỏe trong thang máy đi lên, qua ba giai đoạn. Hàng trên: thang máy với vận tốc của nó (mũi tên rỗng) và gia tốc của nó (mũi tên mảnh). Hàng dưới: các lực tác dụng lên người, vẽ theo cùng một tỉ lệ. Thang máy (a) nhanh dần, (b) chuyển động với tốc độ đều và (c) chậm dần tới khi dừng. Ở mỗi giai đoạn, hãy so sánh mũi tên phản lực pháp tuyến với mũi tên trọng lượng.
 :::
 
-Giờ hãy đọc @eq:wgt-lift cho từng giai đoạn. Khi thang máy nhanh dần, $a > 0$, và cân chỉ nhiều hơn $mg$. Hợp lực phải hướng lên, nên cân đẩy lên mạnh hơn lực Trái Đất kéo xuống. Khi tốc độ đều, $a = 0$, và cân chỉ $mg$, như trên sàn nhà (@law:inr-first-law). Khi thang máy chậm dần, $a < 0$, và cân chỉ ít hơn $mg$. Số chỉ phụ thuộc vào gia tốc, không phụ thuộc vào vận tốc. Thang máy đi xuống cũng có hai kiểu giai đoạn ấy, theo thứ tự ngược lại. Lúc bắt đầu, gia tốc hướng xuống, nên bạn thấy nhẹ hơn. Lúc dừng, gia tốc hướng lên, nên bạn thấy nặng hơn.
+Giờ hãy đọc @eq:wgt-lift cho từng giai đoạn. Khi thang máy nhanh dần, $a > 0$, và cân chỉ nhiều hơn $mg$. Hợp lực phải hướng lên, nên cân đẩy lên mạnh hơn lực Trái Đất kéo xuống. Khi tốc độ đều, $a = 0$, và cân chỉ $mg$, như trên sàn nhà (@law:inr-first-law). Khi thang máy chậm dần, $a < 0$, và cân chỉ ít hơn $mg$. Số chỉ phụ thuộc vào gia tốc, không phụ thuộc vào vận tốc. Thang máy đi xuống cũng có hai kiểu giai đoạn ấy, theo thứ tự ngược lại. Lúc bắt đầu, gia tốc hướng xuống, nên bạn thấy nhẹ hơn, còn lúc dừng, gia tốc hướng lên, nên bạn thấy nặng hơn.
 
 ::: example ex:wgt-lift-60 (Cân trong thang máy)
 Người khối lượng $m = \qty{60}{kg}$ đứng trên cân sức khỏe trong thang máy đang đi lên. Thang máy nhanh dần với \qty{1.2}{m/s^2}, rồi chuyển động với tốc độ đều, rồi chậm dần với \qty{1.2}{m/s^2}. Lấy $g = \const{g}$. Tìm số chỉ của cân ở mỗi giai đoạn, theo niutơn, và số chỉ của cân chia độ theo kilôgam.
@@ -43,10 +43,10 @@ Kiểm tra: đơn vị của $m(g + a)$ là $\mathrm{kg\,m/s^2} = \mathrm{N}$. S
 
 ## Trọn một chuyến đi
 
-@fig:wgt-lift-ride theo dõi thang máy của @ex:wgt-lift-60 trong trọn một chuyến đi. Thang máy đi lên, mở cửa chờ, rồi đi xuống. Mỗi giai đoạn nhanh dần hay chậm dần kéo dài \qty{1.5}{s}, nên tốc độ đều là $\qty{1.2}{m/s^2} \times \qty{1.5}{s} = \qty{1.8}{m/s}$. Đồ thị số chỉ là các bậc phẳng, mỗi giai đoạn một bậc. Đồ thị chỉ trọng lượng, \qty{588.6}{N}, mỗi khi đồ thị vận tốc nằm ngang, dù thang máy đứng yên hay chuyển động. Đồ thị nằm phía trên mức trọng lượng ở những chỗ đồ thị vận tốc dốc lên, và nằm phía dưới mức đó ở những chỗ đồ thị dốc xuống. Trên đường đi xuống, bậc thấp hơn trọng lượng đến trước, và bậc cao hơn đến sau cùng. Thang máy thật thay đổi gia tốc trơn tru, nên các bậc trong bản ghi thật có cạnh bo tròn. Bài thực hành ở @sec:wgt-lift-lab cho thấy điều này.
+@fig:wgt-lift-ride theo dõi thang máy của @ex:wgt-lift-60 trong trọn một chuyến đi. Thang máy đi lên, mở cửa chờ, rồi đi xuống. Mỗi giai đoạn nhanh dần hay chậm dần kéo dài \qty{1.5}{s}, nên tốc độ đều là $\qty{1.2}{m/s^2} \times \qty{1.5}{s} = \qty{1.8}{m/s}$. Đồ thị số chỉ là các bậc phẳng, mỗi giai đoạn một bậc. Đồ thị chỉ trọng lượng, \qty{588.6}{N}, mỗi khi đồ thị vận tốc nằm ngang, dù thang máy đứng yên hay chuyển động. Đồ thị nằm trên mức trọng lượng ở nơi đồ thị vận tốc dốc lên, và dưới mức đó ở nơi nó dốc xuống. Trên đường đi xuống, bậc thấp hơn trọng lượng đến trước, và bậc cao hơn đến sau cùng. Thang máy thật thay đổi gia tốc trơn tru, nên các bậc trong bản ghi thật có cạnh bo tròn. Bài thực hành ở @sec:wgt-lift-lab cho thấy điều này.
 
 ::: figure fig:wgt-lift-ride {fig=s14-09-lift-ride width=1}
-Chuyến đi lên và đi xuống của thang máy ở @ex:wgt-lift-60 (số liệu giả định). (a) Vận tốc của thang máy theo thời gian, chiều dương hướng lên. (b) Số chỉ của cân dưới chân người \qty{60}{kg}. Đường nét đứt đánh dấu trọng lượng. Tại mỗi thời điểm, hãy so sánh độ dốc của đồ thị (a) với bậc của đồ thị (b).
+Chuyến đi lên và đi xuống của thang máy ở @ex:wgt-lift-60 (số liệu giả định). (a) Vận tốc của thang máy theo thời gian, chiều dương hướng lên. (b) Số chỉ của cân dưới chân người \qty{60}{kg}, với nét đứt đánh dấu trọng lượng. Tại mỗi thời điểm, hãy so sánh độ dốc của đồ thị (a) với bậc của đồ thị (b).
 :::
 
 ## Khi số chỉ bằng không
@@ -62,27 +62,27 @@ Với gia tốc nào của thang máy thì cân dưới chân người ở @ex:w
 $$ a = -g = \qty{-9.81}{m/s^2}. $$
 Dấu trừ cho biết gia tốc hướng xuống. Khối lượng bị triệt tiêu, nên câu trả lời như nhau với mọi người, và với cả túi đồ đi chợ đặt trên cân.
 
-Kiểm tra: $a$ có đơn vị của $g$, $\mathrm{m/s^2}$. Gia tốc $g$ hướng xuống là gia tốc rơi tự do (@sec:ffa-g).
+Kiểm tra: $a$ có đơn vị của $g$, $\mathrm{m/s^2}$, và gia tốc $g$ hướng xuống là gia tốc rơi tự do (@sec:ffa-g).
 :::
 
 ## Khi cáp bị đứt
 
-Gia tốc ở @ex:wgt-zero là gia tốc rơi tự do. Giả sử cáp thang máy bị đứt, và không khí cùng các thanh ray không làm thang máy chậm lại. Khi đó thang máy, cái cân và người đều rơi với gia tốc $g$, hướng xuống, vì mọi vật rơi như nhau (@sec:ffa-galileo). Cân rơi nhanh bằng bàn chân ở phía trên nó, nên cân không ép lên bàn chân, và cân chỉ số không, @fig:wgt-free-fall. Lực duy nhất tác dụng lên người là trọng lượng. Trọng lượng vẫn bằng $mg$, và nó cho người gia tốc $g$.
+Gia tốc ở @ex:wgt-zero là gia tốc rơi tự do. Giả sử cáp thang máy bị đứt, và không khí cùng các thanh ray không làm thang máy chậm lại. Khi đó thang máy, cái cân và người đều rơi với gia tốc $g$, hướng xuống, vì mọi vật rơi như nhau (@sec:ffa-galileo). Cân rơi nhanh bằng bàn chân ở phía trên nó, nên cân không ép lên bàn chân, và cân chỉ số không, @fig:wgt-free-fall. Lực duy nhất tác dụng lên người là trọng lượng, vẫn bằng $mg$, và nó cho người gia tốc $g$.
 
 ::: figure fig:wgt-free-fall {fig=s14-09-free-fall width=1}
-Thang máy của @ex:wgt-lift-60 (a) khi đứng yên và (b) sau khi đứt cáp (một thí nghiệm tưởng tượng). Bên trái mỗi hình: thang máy và gia tốc của nó. Bên phải: các lực tác dụng lên người, vẽ theo cùng một tỉ lệ. Hãy so sánh trọng lượng ở hai hình, và tìm phản lực pháp tuyến ở (b).
+Thang máy của @ex:wgt-lift-60 (a) khi đứng yên và (b) sau khi đứt cáp (một thí nghiệm tưởng tượng). Bên trái mỗi hình: thang máy và gia tốc của nó; bên phải: các lực tác dụng lên người, vẽ theo cùng một tỉ lệ. Hãy so sánh trọng lượng ở hai hình, và tìm phản lực pháp tuyến ở (b).
 :::
 
-Người lơ lửng trên sàn và không cảm thấy trọng lượng. Vật ở **trạng thái không trọng lượng** khi trọng lượng biểu kiến của nó bằng không. Khi đó không bề mặt hay vật đỡ nào đẩy lên vật, và lực hấp dẫn là lực duy nhất tác dụng lên nó. Vậy vật không trọng lượng khi nó rơi tự do. Trạng thái không trọng lượng không có nghĩa là trọng lượng bằng không. Chính trọng lượng là nguyên nhân của sự rơi.
+Người lơ lửng trên sàn và không cảm thấy trọng lượng. Vật ở **trạng thái không trọng lượng** khi trọng lượng biểu kiến của nó bằng không. Khi đó không bề mặt hay vật đỡ nào đẩy lên vật, và lực hấp dẫn là lực duy nhất tác dụng lên nó. Vậy vật không trọng lượng khi nó rơi tự do. Trạng thái không trọng lượng không có nghĩa là trọng lượng bằng không, vì chính trọng lượng là nguyên nhân của sự rơi.
 
-Thang máy thật không rơi tự do. Nó treo trên nhiều sợi cáp thép, và phanh an toàn kẹp chặt các thanh ray nếu nó đi xuống quá nhanh. Bạn gặp những khoảnh khắc không trọng lượng ngắn ở đỉnh cú nhảy, trên bạt nhún, hay khi trò chơi ở hội chợ lao xuống.
+Thang máy thật không rơi tự do: nó treo trên cáp thép, và phanh an toàn kẹp ray nếu nó đi xuống quá nhanh. Bạn gặp những khoảnh khắc không trọng lượng ngắn ở đỉnh cú nhảy, trên bạt nhún, hay khi trò chơi ở hội chợ lao xuống.
 
 ## Nhà du hành vũ trụ trên quỹ đạo
 
 Các nhà du hành vũ trụ trong Trạm Vũ trụ Quốc tế lơ lửng trong khoang, và cân dưới chân họ chỉ số không. Nhiều người nghĩ rằng trên đó không có lực hấp dẫn. Nhưng trạm ở gần Trái Đất: nó bay cách mặt đất khoảng \qty{420}{km}, còn bán kính Trái Đất hơn \qty{6000}{km}.
 
 ::: example ex:wgt-iss (Lực hấp dẫn ở độ cao của trạm vũ trụ)
-Trạm vũ trụ bay ở độ cao $h = \qty{420}{km}$. Lực hấp dẫn yếu đi theo khoảng cách $r$ tới tâm Trái Đất. Cường độ trường $g$ giảm theo $1/r^2$: ở khoảng cách gấp đôi, nó nhỏ đi bốn lần (M1, Chương 11). Lấy bán kính Trái Đất $R = \const{R_E_mean}$ và $g = \const{g}$ ở mặt đất. Tìm $g$ ở trạm và trọng lượng tại đó của nhà du hành \qty{60}{kg}.
+Trạm vũ trụ bay ở độ cao $h = \qty{420}{km}$, và lực hấp dẫn yếu đi theo khoảng cách $r$ tới tâm Trái Đất. Cường độ trường $g$ giảm theo $1/r^2$: ở khoảng cách gấp đôi, nó nhỏ đi bốn lần (M1, Chương 11). Lấy bán kính Trái Đất $R = \const{R_E_mean}$ và $g = \const{g}$ ở mặt đất. Tìm $g$ ở trạm và trọng lượng tại đó của nhà du hành \qty{60}{kg}.
 
 *Ước lượng.* Khoảng cách tới tâm tăng thêm $420/6400$, khoảng 7 phần trăm. Bình phương của nó tăng khoảng 14 phần trăm, và $1/1{,}14 \approx 0{,}88$, nên $g$ vào khoảng $0{,}88 \times \qty{10}{m/s^2} \approx \qty{9}{m/s^2}$.
 
@@ -101,7 +101,7 @@ Vậy trọng lượng của nhà du hành còn xa mới bằng không. Vì sao 
 Rơi vòng quanh Trái Đất. (a) Quả bóng ném ngang từ đỉnh tháp cao, mỗi lần nhanh hơn (không theo tỉ lệ). Mỗi đường đi đều cong xuống, nhưng ở một tốc độ nào đó, mặt đất cong đi nhanh đúng bằng quả bóng rơi. (b) Trạm vũ trụ trên quỹ đạo (không theo tỉ lệ): trạm và nhà du hành cùng rơi về phía tâm Trái Đất. Hãy so sánh đường đi của quả bóng nhanh nhất ở (a) với quỹ đạo ở (b).
 :::
 
-Vì cân chỉ số không trên quỹ đạo, các nhà du hành không tự cân được. Thay vào đó, họ đo khối lượng bằng định luật 2, nhờ một lực kéo đã biết và gia tốc mà lực đó gây ra, @sec:snd-mass. Vì sao đường đi của trạm là đường tròn, và vật phải chuyển động nhanh bao nhiêu để ở trên đường tròn đó? Đây là những câu hỏi về chuyển động tròn và lực hấp dẫn. Tập S17, Dao động, chuyển động tròn và hấp dẫn, trả lời các câu hỏi này, và Chương 11 và 12 của Tập M1 cũng vậy.
+Vì cân chỉ số không trên quỹ đạo, các nhà du hành không tự cân được. Thay vào đó, họ đo khối lượng bằng định luật 2, nhờ lực kéo đã biết và gia tốc mà lực đó gây ra, @sec:snd-mass. Vì sao đường đi của trạm là đường tròn, và vật phải chuyển động nhanh bao nhiêu để ở trên đường tròn đó? Đây là những câu hỏi về chuyển động tròn và lực hấp dẫn. Tập S17, Dao động, chuyển động tròn và hấp dẫn, trả lời các câu hỏi này, và Chương 11, 12 của Tập M1 cũng vậy.
 
 ::: check chk:wgt-lifts
 1. Thang máy đi xuống và chậm dần tới khi dừng ở tầng trệt. Cân dưới chân hành khách chỉ nhiều hơn hay ít hơn trọng lượng? Cho biết hướng của gia tốc.

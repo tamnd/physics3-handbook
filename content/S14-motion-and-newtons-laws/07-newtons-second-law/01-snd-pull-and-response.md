@@ -2,25 +2,25 @@
 title: A pull and a response
 ---
 
-In @sec:inr-force a net force changed the velocity of a box. This section asks by how much. A class experiment pulls a cart with a steady force and measures its acceleration. Then it changes the pull, and then the mass of the cart.
+In @sec:inr-force a net force changed the velocity of a box, and this section asks by how much. A class experiment pulls a cart with a steady force and measures its acceleration, and then it changes first the pull and then the mass.
 
 ## A steady pull
 
-@fig:snd-class-setup shows the set-up. A dynamics cart runs on a level track. Its wheels turn on ball bearings, so the friction on the cart is small next to the pulls of this section, and we leave it out. A force sensor is fixed on top of the cart. A student pulls the hook of the sensor with a string along the track. She watches the reading of the sensor on a screen and keeps it as steady as she can. A motion sensor at the end of the track reads the velocity of the cart every \qty{0.1}{s}.
+In the set-up of @fig:snd-class-setup, a dynamics cart runs on a level track. Its wheels turn on ball bearings, so the friction is small next to the pulls of this section, and we leave it out. A force sensor is fixed on top of the cart, and a student pulls its hook along the track with a string. She watches the reading on a screen and keeps it as steady as she can. A motion sensor at the end of the track reads the velocity of the cart every \qty{0.1}{s}.
 
 ::: figure fig:snd-class-setup {fig=s14-07-class-setup width=1}
 The class experiment, not to scale. The force sensor rides on the cart and reads the pull of the string on the cart. The motion sensor reads the velocity of the cart. Metal bars on the cart change its mass.
 :::
 
-The cart with the force sensor has a mass of \qty{0.500}{kg}, and each metal bar adds \qty{0.250}{kg}. The cart starts from rest, and each run ends when the cart has moved \qty{1.0}{m}. The readings in this section are simulated: a computer made them from the rules that the section finds, and added random errors of the size that a real class sees.
+The cart with the force sensor has a mass of \qty{0.500}{kg}, and each metal bar adds \qty{0.250}{kg}. The cart starts from rest, and each run ends when the cart has moved \qty{1.0}{m}. These readings are simulated: a computer made them from the rules of this section and added random errors like those of a real class.
 
-@fig:snd-one-run shows one run. In panel (a) the reading of the force sensor wobbles a little, because no hand pulls perfectly steadily. Its mean over the run is \qty{0.295}{N}. In panel (b) the velocity readings lie close to a straight line. A straight velocity-time graph means a constant acceleration, and its slope is the acceleration (@sec:acc-velocity-graphs). The line fitted to the readings has a slope of \qty{0.60}{m/s^2}.
+@fig:snd-one-run shows one run. In panel (a) the reading of the force sensor wobbles a little, because no hand pulls perfectly steadily. Its mean over the run is \qty{0.295}{N}. In panel (b) the velocity readings lie close to a straight line, and the line fitted to them has a slope of \qty{0.60}{m/s^2}. A straight velocity-time graph means a constant acceleration, and its slope is the acceleration (@sec:acc-velocity-graphs).
 
 ::: figure fig:snd-one-run {fig=s14-07-one-run width=1}
 One run of the class experiment (simulated readings). (a) The pull of the string on the cart against the time, with its mean as a dashed line. (b) The velocity of the cart against the time, with the straight line fitted to the readings.
 :::
 
-So a steady pull does not give a steady velocity. It gives a steady acceleration: the velocity grows by the same amount in each second, for as long as the pull lasts. This is the first result of the experiment.
+So the first result of the experiment is that a steady pull gives a steady acceleration, not a steady velocity. The velocity grows by the same amount in each second, for as long as the pull lasts.
 
 ## Twice the pull
 
@@ -34,7 +34,7 @@ In part A of the experiment the mass stays at \qty{0.500}{kg}, and the student p
 | A4 | 0.409 | 0.82 | 2.00 |
 | A5 | 0.498 | 0.98 | 1.97 |
 
-@fig:snd-a-against-f plots the acceleration against the pull. The points lie close to a straight line through the origin. Compare runs A2 and A4: the pull of A4 is about twice the pull of A2, and its acceleration is about twice as large. The last column says the same thing in another way. The ratio $a/F$ is close to 2.0 in every run, while the pull grows five times.
+@fig:snd-a-against-f plots the acceleration against the pull, and the points lie close to a straight line through the origin. Compare runs A2 and A4: the pull of A4 is about twice the pull of A2, and its acceleration is about twice as large. The last column shows it another way: the ratio $a/F$ stays close to 2.0 in every run, while the pull grows five times.
 
 ::: figure fig:snd-a-against-f {fig=s14-07-a-against-f width=1}
 Part A of the class experiment (simulated readings): the acceleration of the cart against the pull, at a fixed mass. The bars show the uncertainty of each acceleration. The line is fitted to the five points; see where it meets the vertical axis.
@@ -56,7 +56,7 @@ In part B the student keeps the pull close to \qty{0.40}{N} and puts 0 to 4 bars
 | B4 | 1.25 | 0.402 | 0.33 | 0.41 |
 | B5 | 1.50 | 0.396 | 0.26 | 0.39 |
 
-A larger mass gives a smaller acceleration. From B1 to B3 the mass doubles, and the acceleration falls from 0.80 to \qty{0.40}{m/s^2}, half as much. From B1 to B5 the mass triples, and the acceleration falls to about a third. In @fig:snd-a-against-m (a) the points of $a$ against $m$ lie on a curve, not on a line, and a curve is hard to test by eye. So panel (b) plots $a$ against $1/m$, the number 1 divided by the mass. Now the points lie close to a straight line through the origin.
+A larger mass gives a smaller acceleration: from B1 to B3 the mass doubles, and the acceleration falls from 0.80 to \qty{0.40}{m/s^2}, half as much. From B1 to B5 the mass triples, and the acceleration falls to about a third. In @fig:snd-a-against-m (a) the points of $a$ against $m$ lie on a curve, and a curve is hard to test by eye. So panel (b) plots $a$ against $1/m$, the number 1 divided by the mass. Now the points lie close to a straight line through the origin.
 
 ::: figure fig:snd-a-against-m {fig=s14-07-a-against-m width=1 interactive=snd-a-against-m}
 Part B of the class experiment (simulated readings), with the same pull on more and more mass. (a) The acceleration against the mass: the points fall along a curve. (b) The same accelerations against 1 divided by the mass: the points lie close to a straight line through the origin.
@@ -64,7 +64,7 @@ Part B of the class experiment (simulated readings), with the same pull on more 
 
 So at a fixed pull the acceleration is proportional to $1/m$:
 $$ a \propto \frac{1}{m}. $$
-We say that $a$ is *inversely proportional* to $m$. Twice the mass gives half the acceleration. The last column of the table shows it in another way. The product $m a$ stays close to 0.40 in every run, the same number as the pull in newtons.
+We say that $a$ is *inversely proportional* to $m$: twice the mass gives half the acceleration. In the last column the product $m a$ stays close to 0.40 in every run, the same number as the pull in newtons.
 
 ## Pull and mass together
 
@@ -72,7 +72,7 @@ The two results combine into one rule: the acceleration is proportional to the p
 $$ a \propto \frac{F}{m}. $$
 Try it with run A3. The pull divided by the mass is $0.295 / 0.500 = 0.590$, and the measured acceleration is \qty{0.60}{m/s^2}. With these units the rule is more than a proportion: the acceleration in m/s² is the pull in newtons divided by the mass in kilograms. @sec:snd-law shows that this is no accident, and turns the rule into a law.
 
-@fig:snd-cart shows the rule at work for the class cart. A pull of \qty{0.40}{N} on \qty{0.50}{kg} gives \qty{0.80}{m/s^2}. Twice the pull, \qty{0.80}{N}, makes the velocity-time line twice as steep, \qty{1.6}{m/s^2}. Twice the mass, \qty{1.00}{kg}, makes it half as steep, \qty{0.40}{m/s^2}. This answers the prediction of the chapter opening. In the moving figure you set the pull and the mass, and the graph draws as the cart moves.
+@fig:snd-cart shows the rule at work for the class cart, where a pull of \qty{0.40}{N} on \qty{0.50}{kg} gives \qty{0.80}{m/s^2}. Twice the pull, \qty{0.80}{N}, makes the velocity-time line twice as steep, \qty{1.6}{m/s^2}. Twice the mass, \qty{1.00}{kg}, makes it half as steep, \qty{0.40}{m/s^2}. This answers the prediction of the chapter opening. In the moving figure you set the pull and the mass, and the graph draws as the cart moves.
 
 ::: figure fig:snd-cart {fig=s14-07-cart width=1 interactive=snd-cart}
 (a) The cart at equal steps of time under a steady pull: the gaps between the pictures grow. (b) The velocity against the time for three settings of the pull and the mass. Compare the slopes of the three lines.

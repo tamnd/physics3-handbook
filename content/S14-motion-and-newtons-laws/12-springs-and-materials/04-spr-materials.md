@@ -14,7 +14,7 @@ The thickness works the other way. All the chains share the load, so a wire with
 A model of two wires as chains of atoms joined by springs (not to scale). The two wires have the same material, length and load. (a) A thin wire. (b) A wire with twice the area of cross-section. The dashed lines mark the lower end of each wire with no load. Compare the stretches of the two wires.
 :::
 
-The extension $\Delta L$ of a wire therefore grows in proportion to the load $F$ and to the length $L$. It shrinks in proportion to the area $A$ of the cross-section. A wire of twice the diameter has four times the area, so it stretches a quarter as much.
+The extension $\Delta L$ of a wire therefore grows in proportion to the load $F$ and to the length $L$. It is inversely proportional to the area $A$ of the cross-section. A wire of twice the diameter has four times the area, so it stretches a quarter as much.
 
 ## Stress and strain
 
@@ -97,9 +97,9 @@ Check: the result lies close to the estimate. The stress is about an eighth of t
 
 What happens to a wire past its limit of proportionality? Pull a copper wire harder and harder until it breaks, and plot the stress against the strain. @fig:spr-copper sketches the shape of this graph. Here the stress is the force divided by the area of the wire before the pull.
 
-At first the graph is a straight line through the origin, and its slope is Young's modulus. For most materials the straight part holds up to a strain of about 0.001 [@urone2022, Section 5.3]. Past the limit of proportionality the graph bends, as the graph of the spring did in @sec:spr-hooke. A little further lies the elastic limit. Up to it the wire goes back to its length when the load comes off.
+At first the graph is a straight line through the origin, and its slope is Young's modulus. For most materials the straight part holds up to a strain of about 0.001 [@urone2022, Section 5.3]. Past the limit of proportionality the graph bends, as the graph of the spring did in @sec:spr-hooke. A little further lies the elastic limit, up to which the wire goes back to its length when the load comes off.
 
-Past the elastic limit, layers of atoms in the copper slide over each other, and the wire stretches for good. Take the load off, and the graph comes down along a line parallel to the first straight part. The wire keeps a permanent strain. Pull on, and the stress grows more slowly, reaches a largest value, and the wire grows thin at one place. There it breaks. The stress at the break is the breaking stress of the material [@ling2016, Section 12.4]. A designer keeps the stress in a lift cable far below the elastic limit, so that the cable always goes back to its length.
+Past the elastic limit, layers of atoms in the copper slide over each other, and the wire stretches for good. Take the load off, and the graph comes down along a line parallel to the first straight part: the wire keeps a permanent strain. Pull on, and the stress grows more slowly, reaches a largest value, and the wire grows thin at one place, where it breaks. The stress at the break is the breaking stress of the material [@ling2016, Section 12.4]. A designer keeps the stress in a lift cable far below the elastic limit, so that the cable always goes back to its length.
 
 ::: figure fig:spr-copper {fig=s14-12-copper width=0.9}
 The stress against the strain of a copper wire that is pulled until it breaks. The graph is sketched and not to scale: on a real graph the straight part is much steeper and shorter. The dashed line shows the wire as the load comes off past the elastic limit. Follow the graph from the straight part to the break.

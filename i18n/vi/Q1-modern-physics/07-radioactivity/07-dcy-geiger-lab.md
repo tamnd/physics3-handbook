@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: đếm phông phóng xạ"
 source: content/Q1-modern-physics/07-radioactivity/07-dcy-geiger-lab.md
-source_hash: "dcb2e65c"
+source_hash: "28694923"
 translator: agent
 reviewed_by: ""
 ---

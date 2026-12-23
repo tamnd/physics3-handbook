@@ -6,7 +6,7 @@ A drawing gives a vector sum to the width of a pencil line. When two vectors are
 
 ## Parts on a grid
 
-Let the axis $x$ point to the right, or east, and the axis $y$ up, or north. Each vector $\mathbf{v}$ in the plane is the sum of a vector along $x$ and a vector along $y$. These two vectors are the **perpendicular parts** of $\mathbf{v}$. We write them as numbers with a sign, $v_x$ and $v_y$. A part is positive along its axis and negative against it, as on the line of Chapter 2. On squared paper with one square for \qty{1}{m/s}, you count the squares to read the parts, @fig:tdm-grid-parts. To add two vectors, add their parts: in @fig:tdm-head-to-tail, $3 + 1 = 4$ across and $1 + 2 = 3$ up.
+Let the axis $x$ point to the right, or east, and the axis $y$ up, or north. Each vector $\mathbf{v}$ in the plane is the sum of a vector along $x$ and a vector along $y$. These two vectors are the **perpendicular parts** of $\mathbf{v}$, and we write them as numbers with a sign, $v_x$ and $v_y$. A part is positive along its axis and negative against it, as on the line of Chapter 2. On squared paper with one square for \qty{1}{m/s}, you count the squares to read the parts, @fig:tdm-grid-parts. To add two vectors, add their parts: in @fig:tdm-head-to-tail, $3 + 1 = 4$ across and $1 + 2 = 3$ up.
 
 ## The size with Pythagoras
 
@@ -14,7 +14,7 @@ The vector and its two parts make a right triangle, and the vector is the long s
 $$ v = \sqrt{v_x^2 + v_y^2} . $$ {#eq:tdm-pythagoras}
 The rule holds only when the two parts are perpendicular.
 
-A drone flies forward at $v_x = \qty{8}{m/s}$ and climbs at $v_y = \qty{6}{m/s}$ (made up), panel (a). Its speed is $v = \sqrt{8^2 + 6^2} = \sqrt{100} = \qty{10}{m/s}$. In panel (b) the parts are $v_x = \qty{-4}{m/s}$ and $v_y = \qty{-3}{m/s}$. Their squares are positive, so $v = \sqrt{16 + 9} = \qty{5}{m/s}$. The signs of the parts give the direction; the size is never negative. For the walk of @ex:tdm-walk, $\sqrt{3.0^2 + 4.0^2} = \qty{5.0}{km}$, the length that the ruler gave.
+A drone flies forward at $v_x = \qty{8}{m/s}$ and climbs at $v_y = \qty{6}{m/s}$ (made up), panel (a). Its speed is $v = \sqrt{8^2 + 6^2} = \sqrt{100} = \qty{10}{m/s}$. In panel (b) the parts are $v_x = \qty{-4}{m/s}$ and $v_y = \qty{-3}{m/s}$, but their squares are positive, so $v = \sqrt{16 + 9} = \qty{5}{m/s}$. The signs of the parts give the direction; the size is never negative. For the walk of @ex:tdm-walk, $\sqrt{3.0^2 + 4.0^2} = \qty{5.0}{km}$, the length that the ruler gave.
 
 ::: figure fig:tdm-grid-parts {fig=s14-05-grid-parts width=0.9}
 A velocity and its perpendicular parts on squared paper, one square for \qty{1}{m/s}. (a) The parts \qty{8}{m/s} and \qty{6}{m/s} give the size \qty{10}{m/s}. (b) The parts \qty{-4}{m/s} and \qty{-3}{m/s} give the size \qty{5}{m/s}.
@@ -30,16 +30,16 @@ Three right triangles with the parts 4 and 3, 8 and 6, and 12 and 9. Each has th
 
 ## From the size and the direction to the parts
 
-You can also go the other way. When you know the size of a vector and the ratio of its parts, a triangle of the same shape gives the parts.
+Can you also go the other way, from the size and the direction to the parts? Yes: when you know the size of a vector and the ratio of its parts, a triangle of the same shape gives them.
 
 ::: example ex:tdm-climb (Parts from a size and a ratio)
-A drone climbs at \qty{6.5}{m/s} along a straight line. The line rises 5 m for each 12 m across (made up). Find $v_x$ across and $v_y$ up.
+A drone climbs at \qty{6.5}{m/s} along a straight line that rises 5 m for each 12 m across (made up). Find $v_x$ across and $v_y$ up.
 
 Shape: a triangle with the parts 12 and 5 has the long side $\sqrt{12^2 + 5^2} = \sqrt{169} = 13$.
 
 Scale: the velocity triangle has the same shape, with the long side 6.5 instead of 13. So each side is $6.5/13 = 0.5$ times as long: $v_x = 0.5 \times 12 = \qty{6.0}{m/s}$ and $v_y = 0.5 \times 5 = \qty{2.5}{m/s}$.
 
-Check: $\sqrt{6.0^2 + 2.5^2} = \sqrt{42.25} = \qty{6.5}{m/s}$, the speed of the drone. Each part is smaller than the size, as it must be.
+Check: $\sqrt{6.0^2 + 2.5^2} = \sqrt{42.25} = \qty{6.5}{m/s}$, the speed of the drone, and each part is smaller than the size, as it must be.
 :::
 
 Each part of a vector is shorter than the vector, or as long when the other part is zero. Pythagoras shows why: $v^2 = v_x^2 + v_y^2$ is at least $v_x^2$. Chapter 10 splits the weight of a body on a slope into perpendicular parts in the same way.

@@ -1,0 +1,78 @@
+# S14, chapter 8, fig:trd-two-blocks (sec:trd-systems, ex:trd-blocks). Two blocks pushed together on a smooth floor.
+# The reader sets the masses m_A and m_B and the push F of the hand. A positive F pushes A to the right; a negative F
+# pushes B to the left, from the other side. Three rows show the forces along the floor on three systems: both
+# blocks, B, and A. The push between the blocks speeds up only the block that the hand does not touch. The start
+# values are those of the example: 2.0 kg, 3.0 kg and 10 N on A.
+inputs:
+  - key: mA
+    label:
+      en: "Mass of block A, <var>m</var><sub>A</sub> (kg)"
+      vi: "Khối lượng khối A, <var>m</var><sub>A</sub> (kg)"
+    min: 0.5
+    max: 5
+    step: 0.5
+    start: 2
+  - key: mB
+    label:
+      en: "Mass of block B, <var>m</var><sub>B</sub> (kg)"
+      vi: "Khối lượng khối B, <var>m</var><sub>B</sub> (kg)"
+    min: 0.5
+    max: 5
+    step: 0.5
+    start: 3
+  - key: F
+    label:
+      en: "Push of the hand, <var>F</var> (N): on A if positive, on B if negative"
+      vi: "Lực đẩy của tay, <var>F</var> (N): lên A nếu dương, lên B nếu âm"
+    min: -15
+    max: 15
+    step: 0.5
+    start: 10
+readout:
+  - key: a
+    label:
+      en: "Acceleration, <var>a</var>"
+      vi: "Gia tốc, <var>a</var>"
+    unit: "m/s²"
+    digits: 2
+  - key: Fc
+    label:
+      en: "Push between the blocks"
+      vi: "Lực đẩy giữa hai khối"
+    unit: "N"
+    digits: 2
+say:
+  none:
+    en: "With no push of the hand, no external force acts along the floor. The blocks stay at rest and do not push on each other."
+    vi: "Khi tay không đẩy, không có ngoại lực nào dọc theo sàn. Hai khối đứng yên và không đẩy nhau."
+  equal:
+    en: "The blocks have the same mass, so the push between them is half the push of the hand, {Fc} N. This is true from either side."
+    vi: "Hai khối có cùng khối lượng, nên lực đẩy giữa chúng bằng một nửa lực đẩy của tay, {Fc} N. Điều này đúng khi đẩy từ cả hai phía."
+  on-a:
+    en: "The hand pushes A, and the push of A speeds up only B. So the push between the blocks is the mass of B times the acceleration, {Fc} N. It is less than the push of the hand."
+    vi: "Tay đẩy A, và lực đẩy của A chỉ làm B tăng tốc. Nên lực đẩy giữa hai khối bằng khối lượng của B nhân với gia tốc, {Fc} N. Nó nhỏ hơn lực đẩy của tay."
+  on-b:
+    en: "Now the hand pushes B from the right, and the push of B speeds up only A. So the push between the blocks is the mass of A times the acceleration, {Fc} N."
+    vi: "Giờ tay đẩy B từ bên phải, và lực đẩy của B chỉ làm A tăng tốc. Nên lực đẩy giữa hai khối bằng khối lượng của A nhân với gia tốc, {Fc} N."
+# The values, from python3: a = F/(m_A + m_B); the push between the blocks is m_B |a| for F > 0 and m_A |a| for F < 0.
+# The say is none when F = 0; else equal when m_A = m_B; else on-a for F > 0 and on-b for F < 0.
+checks:
+  # the start values: the example, 2.0 m/s^2 and 6.0 N
+  - in: {}
+    out: {a: 2, Fc: 6, say: on-a}
+  # the same push on B from the other side: 4.0 N
+  - in: {F: -10}
+    out: {a: -2, Fc: 4, say: on-b}
+  - in: {F: 0}
+    out: {a: 0, Fc: 0, say: none}
+  - in: {mA: 3, F: 15}
+    out: {a: 2.5, Fc: 7.5, say: equal}
+  - in: {mA: 3, F: -9}
+    out: {a: -1.5, Fc: 4.5, say: equal}
+  # check 3 of the section: 1.0 kg and 4.0 kg with 15 N on the light cart
+  - in: {mA: 1, mB: 4, F: 15}
+    out: {a: 3, Fc: 12, say: on-a}
+  - in: {mA: 0.5, mB: 5, F: 11}
+    out: {a: 2, Fc: 10, say: on-a}
+  - in: {mA: 5, mB: 0.5, F: -5.5}
+    out: {a: -1, Fc: 5, say: on-b}

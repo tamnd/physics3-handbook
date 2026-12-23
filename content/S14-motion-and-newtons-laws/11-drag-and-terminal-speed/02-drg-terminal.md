@@ -2,13 +2,13 @@
 title: Terminal speed
 ---
 
-Drop a badminton shuttlecock from above your head. It turns cork first, speeds up for a moment, and then falls at a steady speed of about \qty{7}{m/s}, much more slowly than a stone. The drag of @sec:drg-air-pushes explains this, and this section follows the fall from the release to the steady speed. It uses one body all the way through: a shuttlecock of mass $m = \qty{5.0}{g}$ with the drag factor $b = \qty{1.0e-3}{kg/m}$. These values are close to those of a real one.
+Drop a badminton shuttlecock from above your head. It turns cork first, speeds up for a moment, and then falls at a steady speed of about \qty{7}{m/s}, much more slowly than a stone. The drag of @sec:drg-air-pushes explains this, and this section follows the fall from the release to the steady speed. It uses one shuttlecock all the way, with the mass $m = \qty{5.0}{g}$ and the drag factor $b = \qty{1.0e-3}{kg/m}$, values close to those of a real one.
 
 ## Three moments of a fall
 
-Take down as the positive direction. Two forces act on the falling shuttlecock: its weight $F_g = mg$ (@eq:wgt-weight), down, and the drag of the air $F_D = b v^2$, up, against its velocity. The weight stays the same during the fall, but the drag grows with the speed. So the net force down, $F_\text{net} = mg - b v^2$, shrinks as the shuttlecock speeds up. @fig:drg-fall-fbd shows the free-body diagram at three moments.
+What happens to the forces on the shuttlecock as it falls? Take down as the positive direction. Two forces act on the falling shuttlecock: its weight $F_g = mg$ (@eq:wgt-weight), down, and the drag of the air $F_D = b v^2$, up, against its velocity. The weight stays the same during the fall, but the drag grows with the speed. So the net force down, $F_\text{net} = mg - b v^2$, shrinks as the shuttlecock speeds up. @fig:drg-fall-fbd shows the free-body diagram at three moments.
 
-What happens to these two forces during the fall? At the release the speed is zero, so there is no drag. The net force is the weight, and the acceleration is $g$, as in free fall. Midway, at about \qty{5}{m/s}, the drag has grown to half the weight. The net force is half the weight, and the acceleration is $g/2$: the shuttlecock still speeds up, but more slowly. Later the drag equals the weight, so the net force is zero, the acceleration is zero, and the speed stops growing.
+At the release the speed is zero, so there is no drag. The net force is the weight, and the acceleration is $g$, as in free fall. Midway, at about \qty{5}{m/s}, the drag has grown to half the weight. The net force is half the weight, and the acceleration is $g/2$: the shuttlecock still speeds up, but more slowly. Later the drag equals the weight, so the net force is zero, the acceleration is zero, and the speed stops growing.
 
 ::: figure fig:drg-fall-fbd {fig=s14-11-fall-fbd width=1 interactive=drg-fall}
 The free-body diagram of a falling shuttlecock at three moments, with the forces to one scale. (a) At the release: the weight only. (b) Midway: the drag of the air is half the weight. (c) At the terminal speed: the drag equals the weight. Look at how the drag arrow grows while the weight arrow stays the same.
@@ -18,7 +18,7 @@ In the last panel the shuttlecock still moves down, fast, with no net force on i
 
 ## The terminal speed
 
-The steady speed at which the drag of the air on a falling body equals its weight is the **terminal speed** of the body, $v_t$. A body that falls from rest through still air speeds up toward this speed and then stays close to it. The balance of the two forces gives it.
+The steady speed at which the drag of the air on a falling body equals its weight is the **terminal speed** of the body, $v_t$. A body that falls from rest through still air speeds up toward this speed and then stays close to it. The balance of the two forces gives its value.
 
 ::: derivation der:drg-terminal-speed (The terminal speed)
 A body of mass $m$ falls straight down through still air, and the drag on it follows @eq:drg-quadratic, with $b > 0$. At the terminal speed the net force is zero, so the drag equals the weight:
@@ -42,12 +42,12 @@ which is about \qty{202}{km/h}.
 
 Units: $\mathrm{kg} \times \mathrm{m/s^2} / (\mathrm{kg/m}) = \mathrm{m^2/s^2}$, and its square root is $\mathrm{m/s}$.
 
-Check: the result lies close to the estimate. Skydivers in this position fall at about \qty{200}{km/h} [@ling2016, Section 6.4].
+Check: the result lies close to the estimate, and skydivers in this position do fall at about \qty{200}{km/h} [@ling2016, Section 6.4].
 :::
 
 ## A fall step by step
 
-The terminal speed is where the fall ends up. How does the speed grow on the way? The equations of motion of Chapter 3 hold only for a constant acceleration, and here the acceleration shrinks as the speed grows. @sec:snd-changing-force met this problem: over a short time step $\Delta t$ the acceleration is nearly constant, so the velocity changes by $a\,\Delta t$. Do this again and again, and you follow the whole fall.
+The terminal speed is where the fall ends up, but how does the speed grow on the way there? The equations of motion of Chapter 3 hold only for a constant acceleration, and here the acceleration shrinks as the speed grows. @sec:snd-changing-force met this problem: over a short time step $\Delta t$ the acceleration is nearly constant, so the velocity changes by $a\,\Delta t$. Do this again and again, and you follow the whole fall.
 
 Each step has four parts, and it begins with the speed $v$ at the start of the step. Find the drag $b v^2$, then the net force $mg - b v^2$, then the acceleration $a = F_\text{net}/m$ (@law:snd-second-law). Last, take this acceleration as constant over the step: the speed at the end is $v + a\,\Delta t$, and it starts the next step. The table gives the first six steps for the shuttlecock, whose weight is $mg = \qty{49.05}{mN}$, with $\Delta t = \qty{0.1}{s}$.
 
@@ -60,7 +60,7 @@ Each step has four parts, and it begins with the speed $v$ at the start of the s
 | 0.4 | 3.67 | 13.45 | 35.60 | 7.12 | 4.38 |
 | 0.5 | 4.38 | 19.18 | 29.87 | 5.97 | 4.98 |
 
-The table carries all the digits and rounds only what it prints. So a step done by hand from the printed values can differ in the last digit. Read down the columns: the drag grows faster and faster, the net force shrinks, and the speed grows by less in each step. @fig:drg-steps draws each step as a bar, split into the drag and the net force. In the moving version of the figure, a slider adds the steps one at a time.
+The table keeps all the digits and rounds only what it prints, so a step worked by hand can differ in the last digit. Read down the columns: the drag grows faster and faster, the net force shrinks, and the speed grows by less in each step. @fig:drg-steps draws each step as a bar, split into the drag and the net force. In the moving version of the figure, a slider adds the steps one at a time.
 
 ::: figure fig:drg-steps {fig=s14-11-steps width=1 interactive=drg-steps}
 The step-by-step computation of the fall of the shuttlecock, with steps of \qty{0.1}{s}, for the first two seconds. Each bar has the height of the weight. The drag of the air at the start of the step is on top, and the net force is below it. Look at how the net force shrinks from step to step as the drag grows.
