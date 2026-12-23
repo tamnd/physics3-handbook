@@ -38,8 +38,8 @@ which is $\qty{14.380}{V}$ on the axis and half of that, with the opposite sign,
 *Check.* Each step in $\ell$ brings a factor $(d/r)^2 = 0.04$ times a ratio of the $P_\ell$. On the axis the ratio of the $P_\ell$ is $1$, and the errors \qty{4.0}{\%} and \qty{0.16}{\%} differ by that factor.
 :::
 
-::: figure fig:lgd-three-charges {fig=f4-09-three-charges width=1}
-The potential of @ex:lgd-three-charges on the circle $r = \qty{5}{cm}$, against $\theta$. (a) The exact value (accent), the quadrupole term (dashed) and the sum up to $\ell = 4$ (thin), which lies on the exact curve. (b) The errors of the two sums, in percent of the largest value, \qty{14.979}{V}.
+::: figure fig:lgd-three-charges {fig=f4-09-three-charges width=1 interactive=lgd-three-charges}
+The potential of @ex:lgd-three-charges on the circle $r = \qty{5}{cm}$, against $\theta$. (a) The exact value (accent), the quadrupole term (dashed) and the sum up to $\ell = 4$ (thin), which lies on the exact curve. (b) The errors of the two sums, in percent of the largest value, \qty{14.979}{V}. In the moving figure, you set the radius of the circle and the last term of the sum, and watch the error grow as the circle shrinks toward the charges.
 :::
 
 ## Where the series fails
@@ -51,7 +51,7 @@ The closed form is exact for $r > d$. As $r$ comes down to $d$, the ratio $d^2/r
 The rule holds for every cloud. The series of @eq:lgd-multipole converges outside the sphere through the farthest charge, and the closer a point is to that sphere, the more terms it needs. Inside the charges the expansion must use the powers $r^\ell$ instead. The terms that fit depend on where you stand, as in @eq:lgd-axial.
 
 ::: figure fig:lgd-range {fig=f4-09-range width=1}
-The series of @ex:lgd-three-charges on the axis, against $r/d$ on log scales. (a) The terms $\ell = 2$, $4$ and $6$ fall as $(d/r)^{\ell+1}$, with slopes $-3$, $-5$ and $-7$, and all meet at $r = d$. (b) The sums up to $\ell = 2$, $4$ and $10$ divided by the exact value. They close in on $1$ far away and fall short more and more as $r$ comes down to $d$ (dashed line).
+The series of @ex:lgd-three-charges on the axis, against $r/d$. (a) On log scales, the terms $\ell = 2$, $4$ and $6$ fall as $(d/r)^{\ell+1}$, with slopes $-3$, $-5$ and $-7$, and all meet at $r = d$. (b) The sums up to $\ell = 2$, $4$ and $10$ divided by the exact value, for $r$ from $d$ to $4d$. They close in on $1$ far away and fall short more and more as $r$ comes down to $d$ (dashed line).
 :::
 
 The moments depend on where the centre is put. One charge $q$ at $z = s$ has $Q_1 = qs$, a dipole, though nothing about it is a dipole. Only the first moment that is not zero is the same for every centre. For the Earth this matters: the best centre for its dipole sits a few hundred kilometres from the centre of the Earth. The second part of this chapter finds it from the coefficients of degree 2.

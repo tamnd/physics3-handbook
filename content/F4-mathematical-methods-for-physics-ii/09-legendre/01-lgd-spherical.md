@@ -50,7 +50,7 @@ A thin shell of radius $a = \qty{10}{cm}$ holds the potential $V = V_0\cos\theta
 
 *Solution.* Inside, only $A_1$ survives, and $A_1a = V_0$. Outside, only $B_1$ survives, and $B_1/a^2 = V_0$. So
 $$ V = V_0\,\frac{r}{a}\cos\theta = V_0\,\frac{z}{a} \quad (r < a) , \qquad V = V_0\,\frac{a^2}{r^2}\cos\theta \quad (r > a) . $$ {#eq:lgd-cos-sphere}
-Inside, the field is uniform, $\mathbf{E} = -\nabla V = -(V_0/a)\,\hat{\mathbf{z}}$, of size \qty{100}{V/m} and pointing to the south pole. Outside, the potential is that of a dipole, $p\cos\theta/(4\pi\varepsilon_0 r^2)$, with $p = 4\pi\varepsilon_0 a^2 V_0 = \qty{1.11e-11}{C.m}$. The charge sits on the shell, where the radial field jumps. Just outside $E_r = 2V_0\cos\theta/a$, and just inside $E_r = -V_0\cos\theta/a$, so
+Inside, the field is uniform, $\mathbf{E} = -\nabla V = -(V_0/a)\,\hat{\mathbf{z}}$, of size \qty{100}{V/m} and pointing to the south pole. Outside, the potential is that of a dipole, $p\cos\theta/(4\pi\varepsilon_0 r^2)$, with $p = 4\pi\varepsilon_0 a^2 V_0 = \qty{1.11e-11}{C.m}$. The charge sits on the shell, where the radial field jumps. Right outside the shell $E_r = 2V_0\cos\theta/a$, and right inside $E_r = -V_0\cos\theta/a$, so
 $$ \sigma = \varepsilon_0\left(E_r^\mathrm{out} - E_r^\mathrm{in}\right) = \frac{3\varepsilon_0 V_0}{a}\cos\theta , $$
 which is \qty{2.66e-9}{C/m^2} at the north pole (@fig:lgd-cos-sphere).
 

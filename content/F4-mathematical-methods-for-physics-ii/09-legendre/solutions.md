@@ -43,7 +43,7 @@ title: Solutions
 :::
 
 ::: solution exr:lgd-predict-check
-(a) By @eq:lgd-ball-sigma the field just outside is $3E_0\cos\theta$. At P, $\theta = 0$, and the field is $3E_0$. At Q, $\theta = \qty{90}{°}$, and it is zero.
+(a) By @eq:lgd-ball-sigma the field right outside is $3E_0\cos\theta$. At P, $\theta = 0$, and the field is $3E_0$. At Q, $\theta = \qty{90}{°}$, and it is zero.
 
 (b) $\phi$ is $U\,rP_1 + \tfrac{1}{2}Ua^3P_1/r^2$, a sum of two terms of @eq:lgd-axial, so $\nabla^2\phi = 0$. The radial velocity is $\partial\phi/\partial r = U(1 - a^3/r^3)\cos\theta$, which is zero on $r = a$ for every $\theta$. No water goes through the ball.
 
@@ -89,7 +89,7 @@ title: Solutions
 
 (b) By @eq:lgd-sphere with $c_0 = V_0/3$ and $c_2 = 2V_0/3$, $V = \tfrac{1}{3}V_0\bigl(1 + 2(r/a)^2P_2\bigr)$ inside and $V = \tfrac{1}{3}V_0\bigl(a/r + 2(a/r)^3P_2\bigr)$ outside.
 
-(c) For the term $\ell$, $E_r$ is $(\ell + 1)c_\ell P_\ell/a$ just outside and $-\ell c_\ell P_\ell/a$ just inside. The jump is $(2\ell + 1)c_\ell P_\ell/a$. So
+(c) For the term $\ell$, $E_r$ is $(\ell + 1)c_\ell P_\ell/a$ right outside and $-\ell c_\ell P_\ell/a$ right inside. The jump is $(2\ell + 1)c_\ell P_\ell/a$. So
 $$ \sigma = \frac{\varepsilon_0}{a}\left(\frac{V_0}{3} + 5\cdot\frac{2V_0}{3}P_2\right) = \frac{\varepsilon_0V_0}{3a}\bigl(1 + 10P_2\bigr) . $$
 At a pole $P_2 = 1$, and $\sigma = 11\varepsilon_0V_0/(3a) = \qty{3.25e-9}{C/m^2}$. On the equator $P_2 = -\tfrac{1}{2}$, and $\sigma = -4\varepsilon_0V_0/(3a) = \qty{-1.18e-9}{C/m^2}$.
 
@@ -200,7 +200,7 @@ $$ \frac{a_{k+1}}{a_k} = \frac{k(k + 1) - \nu(\nu + 1)}{(k + 1)^2} = \frac{(k - 
 :::
 
 ::: hint exr:lgd-image-force
-Outside the ball the field is that of $q$ and its image, so the force on $q$ is the pull of the image alone. For (c), a charge $+qa/d$ at the centre keeps the surface an equipotential and makes the total charge zero.
+Outside the ball the field is that of $q$ and its image, so the force on $q$ is the pull of the image and nothing else. For (c), a charge $+qa/d$ at the centre keeps the surface an equipotential and makes the total charge zero.
 :::
 
 ::: answer exr:lgd-image-force

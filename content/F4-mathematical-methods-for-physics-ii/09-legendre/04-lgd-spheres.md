@@ -8,7 +8,7 @@ A sphere in a problem gives one condition on $r = a$, and @eq:lgd-axial gives on
 
 Let the potential on the sphere $r = a$ be a pattern $f(\theta)$, and let there be no charge off the sphere. Write the pattern as in @eq:lgd-coefficients, $f = \sum c_\ell P_\ell(\cos\theta)$. Each band then carries itself in and out with its own power of $r$:
 $$ V = \sum_{\ell=0}^{\infty} c_\ell\left(\frac{r}{a}\right)^\ell P_\ell(\cos\theta) \quad (r < a) , \qquad V = \sum_{\ell=0}^{\infty} c_\ell\left(\frac{a}{r}\right)^{\ell+1} P_\ell(\cos\theta) \quad (r > a) . $$ {#eq:lgd-sphere}
-@ex:lgd-cos-sphere was the case with $c_1$ alone. The fine bands, those of large $\ell$, fade fast on both sides of the sphere. At half the radius the band $\ell = 9$ keeps $0.5^9 = 0.002$ of its weight. So the potential inside is smoother than the pattern on the surface, and far outside only the first terms are left.
+@ex:lgd-cos-sphere was the case with only $c_1$. The fine bands, those of large $\ell$, fade fast on both sides of the sphere. At half the radius the band $\ell = 9$ keeps $0.5^9 = 0.002$ of its weight. So the potential inside is smoother than the pattern on the surface, and far outside only the first terms are left.
 
 Take a ball made of two metal halves, split at the equator by a thin layer of insulator. The northern half is held at $+V_0$ and the southern half at $-V_0$. The pattern is that of @ex:lgd-step times $V_0$, so its weights are those of @eq:lgd-step. At the centre only the term $\ell = 1$ has a slope, and the field there is $1.5\,V_0/a$, pointing from the northern half to the southern half. That is \qty{50}{\%} more than $V_0/a$. Far outside, the ball looks like a dipole with $p = 4\pi\varepsilon_0 a^2 \times 1.5\,V_0$.
 
@@ -20,16 +20,16 @@ The ball of two halves at $\pm V_0$, from the first five terms of @eq:lgd-sphere
 
 ## A metal ball in a uniform field
 
-Now go back to the question of @fig:lgd-predict. An insulated metal ball of radius $a$ sits in a field $E_0$ along $z$. Far away the potential is that of the field alone, $-E_0 z = -E_0 r\cos\theta$. The ball is a conductor, so its surface is one equipotential, and with no net charge on it we may call that potential $0$.
+Now go back to the question of @fig:lgd-predict. An insulated metal ball of radius $a$ sits in a field $E_0$ along $z$. Far away the potential is that of the field by itself, $-E_0 z = -E_0 r\cos\theta$. The ball is a conductor, so its surface is one equipotential, and with no net charge on it we may call that potential $0$.
 
 Far away the potential is a pure $P_1$. So only $\ell = 1$ can appear, and outside the ball
 $$ V = -E_0\left(r - \frac{a^3}{r^2}\right)\cos\theta . $$ {#eq:lgd-ball}
-The first term is the field that was there; the second is a dipole with $p = 4\pi\varepsilon_0 a^3 E_0$. The sum vanishes at $r = a$ for every $\theta$. The field just outside the surface is radial, as on any conductor:
+The first term is the field that was there; the second is a dipole with $p = 4\pi\varepsilon_0 a^3 E_0$. The sum vanishes at $r = a$ for every $\theta$. The field right outside the surface is radial, as on any conductor:
 $$ E_r = -\frac{\partial V}{\partial r}\bigg|_{r=a} = 3E_0\cos\theta , \qquad \sigma = \varepsilon_0 E_r = 3\varepsilon_0 E_0\cos\theta . $$ {#eq:lgd-ball-sigma}
 Where the field meets the ball head on, at P, it is three times $E_0$. At Q, on the side, it is zero. The charge $\sigma \propto \cos\theta$ is the charge on the shell of @ex:lgd-cos-sphere, and again it makes a uniform field inside, here $-E_0$, which cancels the field that was there (@fig:lgd-sphere-field).
 
 ::: figure fig:lgd-sphere-field {fig=f4-09-sphere-field width=1}
-A metal ball in a uniform field $E_0$ along $z$. (a) The field lines bend to meet the surface at right angles, crowded where the field meets the ball head on and missing at the sides; the equipotentials are thin. (b) The charge on the surface, $\sigma = 3\varepsilon_0E_0\cos\theta$ (accent), and the field just outside, $3E_0\cos\theta$, against $\theta$.
+A metal ball in a uniform field $E_0$ along $z$. (a) The field lines bend to meet the surface at right angles, crowded where the field meets the ball head on and missing at the sides; the equipotentials are thin. (b) The field strength along the axis (accent), from $3E_0$ at the surface down toward $E_0$, and along the equator (dashed), from $0$ at the surface up toward $E_0$, against the distance $r$ from the centre.
 :::
 
 ::: example ex:lgd-ball (A ball in the field of fair weather)
@@ -68,11 +68,11 @@ and the far side, $\theta = \pi$, has $\sigma(\pi) = -q(d - a)/\bigl(4\pi a(d + 
 :::
 
 ::: figure fig:lgd-image {fig=f4-09-image width=1}
-A grounded ball of radius \qty{5}{cm} near a charge of \qty{1}{nC} at \qty{10}{cm}, as in @ex:lgd-image. (a) Equipotentials of the charge and its image, \qty{-0.5}{nC} at \qty{2.5}{cm} (open circle), in a plane through the axis; the ball is the equipotential $0$. (b) The charge density on the ball against $\theta$, from \qty{-9.55e-8}{C/m^2} on the near side to \qty{-3.54e-9}{C/m^2} on the far side.
+A grounded ball of radius \qty{5}{cm} near a charge of \qty{1}{nC} at \qty{10}{cm}, as in @ex:lgd-image. (a) Equipotentials of the charge and its image, \qty{-0.5}{nC} at \qty{2.5}{cm} (open circle), in a plane through the axis, with their values in volts; the ball is the equipotential $0$. (b) The charge density on the ball against $\theta$, from \qty{-9.55e-8}{C/m^2} on the near side to \qty{-3.54e-9}{C/m^2} on the far side.
 :::
 
 ::: check chk:lgd-spheres
 1. The potential on a sphere is $V_0\cos^2\theta$. Which $\ell$ appear in @eq:lgd-sphere?
-2. A metal ball sits in a field of \qty{200}{V/m}. How strong is the field just outside it at P? And at Q?
+2. A metal ball sits in a field of \qty{200}{V/m}. How strong is the field right outside it at P? And at Q?
 3. In @ex:lgd-image, what charge does the ball hold if $d$ is \qty{1}{m}?
 :::

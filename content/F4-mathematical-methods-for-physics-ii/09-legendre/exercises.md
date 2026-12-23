@@ -5,7 +5,7 @@ title: Exercises
 ## The opening
 
 ::: exercise exr:lgd-predict-check {level=1 kind=computation}
-Go back to @fig:lgd-predict and to your prediction. (a) Use @eq:lgd-ball-sigma to find the field just outside the metal ball at P and at Q, as multiples of $E_0$. (b) Water flowing past a ball at the far speed $U$ has the velocity $\nabla\phi$ with $\phi = U\bigl(r + a^3/(2r^2)\bigr)\cos\theta$. Show that $\nabla^2\phi = 0$ and that the velocity has no radial part at $r = a$. (c) Find the speed at P and at Q. (d) Why do the two answers swap?
+Go back to @fig:lgd-predict and to your prediction. (a) Use @eq:lgd-ball-sigma to find the field right outside the metal ball at P and at Q, as multiples of $E_0$. (b) Water flowing past a ball at the far speed $U$ has the velocity $\nabla\phi$ with $\phi = U\bigl(r + a^3/(2r^2)\bigr)\cos\theta$. Show that $\nabla^2\phi = 0$ and that the velocity has no radial part at $r = a$. (c) Find the speed at P and at Q. (d) Why do the two answers swap?
 :::
 
 ::: exercise exr:lgd-earth-ratio {level=1 kind=computation}
@@ -23,7 +23,7 @@ A thin shell of radius $a = \qty{10}{cm}$ holds the potential $V_0\cos^2\theta$ 
 :::
 
 ::: figure fig:lgd-exr-shell {fig=f4-09-exr-shell width=0.8}
-The shell of @exr:lgd-shell, with $V_0\cos^2\theta$ on it, in a plane through the axis. Inside, the equipotentials are those of $\tfrac{1}{3}V_0 + \tfrac{2}{3}V_0(r/a)^2P_2$; outside, the monopole $\tfrac{1}{3}V_0\,a/r$ soon wins and they turn into circles. The values are in volts.
+The shell of @exr:lgd-shell, with $V_0\cos^2\theta$ on it, in a plane through the axis. Inside, the equipotentials are those of $\tfrac{1}{3}V_0 + \tfrac{2}{3}V_0(r/a)^2P_2$; outside, they come off the shell and curve back to the axis, and only far away, beyond the frame, does the monopole $\tfrac{1}{3}V_0\,a/r$ make them round. The values are in volts.
 :::
 
 ::: exercise exr:lgd-non-integer {level=3 kind=derivation}
@@ -51,7 +51,7 @@ The pattern $|x|$ of @exr:lgd-abs (dashed) and its sums up to $\ell = 0$, $2$ an
 ## Multipoles
 
 ::: exercise exr:lgd-axis-charges {level=1 kind=computation}
-A charge $q$ sits at $z = d$ and a charge $-q$ at $z = -d$. (a) Find $Q_0$ to $Q_3$ of @eq:lgd-axial-moments. Which moments vanish, and why? (b) On the axis at $r = 3d$, find the potential in units of $kq/d$, exactly, from the dipole alone, and with the octupole added. (c) What do all three give on the equator?
+A charge $q$ sits at $z = d$ and a charge $-q$ at $z = -d$. (a) Find $Q_0$ to $Q_3$ of @eq:lgd-axial-moments. Which moments vanish, and why? (b) On the axis at $r = 3d$, find the potential in units of $kq/d$, exactly, from the dipole only, and with the octupole added. (c) What do all three give on the equator?
 :::
 
 ::: exercise exr:lgd-magnet-phone {level=2 kind=computation}

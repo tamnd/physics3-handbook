@@ -6,7 +6,7 @@ the value at its centre in grey steps of 5 microtesla, from light (20 to 25) to 
 strengths 30, 40, 50 and 60 microtesla, by marching squares on the bilinear interpolation of the 1 degree values.
 (a) The whole model to degree 13: the weakest field 22.094 microtesla near 26 S, 60 W (South America) and the
 strongest 66.644 near 59 S, 134 E (south of Australia), found on a grid of 0.05 degree round the extremes of the 1
-degree grid (asserted, with the places to 1 degree). (b) The degree-1 part alone, g10, g11 and h11: a centred dipole
+degree grid (asserted, with the places to 1 degree). (b) Only the degree-1 part, g10, g11 and h11: a centred dipole
 with B0 = 29.733 microtesla, so the field runs from B0 on its equator to 2 B0 = 59.467 at its poles (asserted); the
 poles 80.79 N, 72.76 W and 80.79 S, 107.24 E are crosses.
 """
@@ -86,7 +86,7 @@ ALT = ("Two world maps side by side, longitude from -180 to 180 degrees across a
        "up, shaded grey by the strength of the Earth's magnetic field at the ground in 2025, darker for a stronger "
        "field, with lines at 30, 40, 50 and 60 microtesla. (a) The whole model: a weak patch of 22.1 microtesla "
        "over South America and strong patches near both poles, the strongest, 66.6 microtesla, south of Australia; "
-       "both are marked with dots. (b) The first three coefficients alone: smooth bands round a tilted axis, from "
+       "both are marked with dots. (b) Only the first three coefficients: smooth bands round a tilted axis, from "
        "29.7 microtesla on a tilted equator to 59.5 at the two poles of the magnet, marked with crosses near the "
        "geographic poles.")
 
