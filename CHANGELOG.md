@@ -4,6 +4,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.21] - 2026-12-23
+
 ### Added
 
 - A1 chapter 11, "Galaxies and the Hubble law", part 1 (en, vi): the opening with the Andromeda Galaxy seen by eye from Vietnam, at 783 kpc, and three sections. Island universes: the spiral nebulae, the debate of 1920, the novae and van Maanen's rotation that was not there, Hubble's Cepheids in M31 (275 kpc in 1929 against 783 kpc today) and how to find Andromeda by eye. Leavitt's law: the 25 Cepheids of the Small Magellanic Cloud from Harvard Circular 173 (at mean light $m = 16.16 - 2.03\,x$), why the stars pulse, the zero point from Hertzsprung to Baade, the law $M_V = -3.96 - 2.42[\log_{10}(P/1\,\mathrm{d}) - 1]$ fitted to 230 Cepheids of our Galaxy with Gaia DR3 parallaxes, and standard candles. A zoo of galaxies: Hubble's classes and the tuning fork, sizes and masses, the Local Group to scale with 102 galaxies, clusters of galaxies and the cosmic web in a slice of 5704 SDSS galaxies. Also 12 exercises with solutions, the summary, notes, 13 figures, the data sets `leavitt1912`, `cepheids-gaia`, `andromeda-field`, `local-group`, `sdss-slice` and `jwst-smacs0723`, 15 new refs, the concept homes of the chapter, five vi glossary terms and the local symbols in the notation registry.
