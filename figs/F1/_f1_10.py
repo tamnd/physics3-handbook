@@ -361,3 +361,13 @@ assert abs(LAB_N - 0.498) < 5e-4 and abs(LAB_UN - 0.014) < 5e-4 and abs(10 ** LA
 assert abs(10 ** (2 * LAB_K) - 0.20) < 5e-3 and abs(LAB_NA - 0.41) < 5e-3 and abs(LAB_UNA - 0.02) < 5e-3
 for _t, _h in LAB:
     assert abs(rise_height(_t, PAPER_HJ * 100, PAPER_TAU) - _h) < 0.25
+
+# ------------------------------------------------------------------------------------------ exercises of part 2, made up
+EXR_DROP = [(10, 2.27), (30, 2.55), (100, 2.85), (300, 3.18), (1000, 3.57), (3000, 4.01)]   # s, mm; V = 2 mm^3
+EXR_TUBE = [(2, 3.9), (4, 5.4), (6, 6.7), (8, 7.6), (10, 8.5)]                                # ms, mm; r = 0.2 mm
+EXR_GUD = [(1, 0.96), (2, 1.52), (5, 3.09), (10, 5.05), (20, 8.3), (50, 15.32)]              # us before t_c, mm
+DROP_N, DROP_UN, _, _ = fit([lg(t) for t, _ in EXR_DROP], [lg(r) for _, r in EXR_DROP])
+GUD_N, GUD_UN, _, _ = fit([lg(t) for t, _ in EXR_GUD], [lg(r) for _, r in EXR_GUD])
+TUBE_K = sum(t * h * h for t, h in EXR_TUBE) / sum(t * t for t, _ in EXR_TUBE) * 1e-3        # m^2/s, h^2 = k t
+assert abs(DROP_N - 0.099) < 5e-4 and abs(GUD_N - 0.716) < 5e-4 and abs(TUBE_K - 7.28e-3) < 5e-5
+assert abs(jurin(0.2e-3) - 0.0735) < 5e-4 and abs(tau_jurin(0.2e-3) - 1.50) < 5e-3
