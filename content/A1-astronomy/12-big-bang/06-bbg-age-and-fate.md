@@ -31,7 +31,7 @@ The age of a star comes from a separate branch of physics, the theory of how sta
 In the 1990s these clocks seemed to break the model. The clusters came out at 12 to 16 billion years. A universe of matter only, with $H_0$ near $\qty{70}{km/s/Mpc}$, would be only about 9 billion years old. Today the ages agree. @fig:bbg-oldest-stars compares the oldest clusters and stars with the age of the universe. They are all younger than 13.8 billion years within their uncertainties, as they must be, and they formed within the first billion years or so.
 
 ::: figure fig:bbg-oldest-stars {fig=a1-12-oldest-stars width=0.8}
-The ages of the oldest clusters and stars, with their uncertainties, against the age of the universe in the Planck model (band) [@planck2020]. The Hubble time and the age of a universe of matter only are drawn as lines. The oldest objects formed within the first billion years or so.
+The ages of the oldest clusters and stars, with their uncertainties, against the age of the universe in the Planck model (band) [@valcin2020; @ying2023; @bond2013; @tang2021; @hansen2004; @planck2020]. For the white dwarfs of M4 only a lower limit is drawn. The Hubble time and the age of a universe of matter only are drawn as lines. The oldest objects formed within the first billion years or so.
 :::
 
 ## The supernovae of 1998
@@ -77,7 +77,7 @@ In such a future the far galaxies drift out of sight. Their light is stretched m
 The model of the Planck team fits the CMB, the light elements, the supernovae and the clustering of galaxies with six numbers. Several questions remain open, all the same. The first is the Hubble constant itself. The CMB with the model gives $\qty{67.4}{km/s/Mpc}$, with an uncertainty of 0.5 [@planck2020]. Cepheids and supernovae, the distance ladder of Chapter 11, give $\qty{73.0}{km/s/Mpc}$, with an uncertainty of 1.0 [@riess2022]. @fig:bbg-tension shows the two values and some others. The gap is larger than the uncertainties allow, and nobody yet knows whether a measurement or the model is at fault.
 
 ::: figure fig:bbg-tension {fig=a1-12-tension width=0.8}
-Measurements of the Hubble constant with their uncertainties. The CMB with the Planck model gives a lower value than the distance ladder of Cepheids and supernovae [@planck2020; @riess2022].
+Measurements of the Hubble constant with their uncertainties. The CMB with the Planck model gives a lower value than the distance ladder of Cepheids and supernovae, and the other two methods lie between them [@planck2020; @desi2025; @freedman2025; @riess2022].
 :::
 
 The second question is what dark energy is. The simplest answer is Einstein's constant. In 2025, though, a large survey of galaxies found hints that the density of dark energy changes with time [@desi2025]. The hints are not yet strong enough to settle the matter. The third question is what dark matter is, since no experiment has caught a particle of it. And the theory says how the universe grew from a hot dense state, but not where that state came from. Those questions belong to the physics of the coming decades.

@@ -1,7 +1,7 @@
 ---
 title: Tuổi và số phận
 source: content/A1-astronomy/12-big-bang/06-bbg-age-and-fate.md
-source_hash: b79ae1ff
+source_hash: 7b831f30
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -35,7 +35,7 @@ Tuổi của một ngôi sao đến từ một nhánh vật lí riêng, lí thuy
 Trong những năm 1990 các đồng hồ ấy dường như phá vỡ mô hình. Các cụm sao cho tuổi từ 12 tới 16 tỉ năm. Một vũ trụ chỉ có vật chất, với $H_0$ gần $\qty{70}{km/s/Mpc}$, sẽ chỉ khoảng 9 tỉ năm tuổi. Ngày nay các tuổi đã khớp nhau. @fig:bbg-oldest-stars so sánh những cụm sao và ngôi sao già nhất với tuổi của vũ trụ. Trong phạm vi độ bất định, tất cả đều trẻ hơn 13,8 tỉ năm, như chúng phải thế, và chúng hình thành trong khoảng một tỉ năm đầu tiên.
 
 ::: figure fig:bbg-oldest-stars {fig=a1-12-oldest-stars width=0.8}
-Tuổi của những cụm sao và ngôi sao già nhất, cùng độ bất định, so với tuổi của vũ trụ trong mô hình Planck (dải) [@planck2020]. Thời gian Hubble và tuổi của một vũ trụ chỉ có vật chất được vẽ bằng các đường. Những thiên thể già nhất hình thành trong khoảng một tỉ năm đầu tiên.
+Tuổi của những cụm sao và ngôi sao già nhất, cùng độ bất định, so với tuổi của vũ trụ trong mô hình Planck (dải) [@valcin2020; @ying2023; @bond2013; @tang2021; @hansen2004; @planck2020]. Với các sao lùn trắng của M4 chỉ có một giới hạn dưới được vẽ. Thời gian Hubble và tuổi của một vũ trụ chỉ có vật chất được vẽ bằng các đường. Những thiên thể già nhất hình thành trong khoảng một tỉ năm đầu tiên.
 :::
 
 ## Những siêu tân tinh của năm 1998
@@ -81,7 +81,7 @@ Trong một tương lai như thế các thiên hà ở xa dần khuất khỏi t
 Mô hình của nhóm Planck khớp với CMB, các nguyên tố nhẹ, các siêu tân tinh và sự tụ đám của các thiên hà chỉ với sáu con số. Dù vậy vẫn còn vài câu hỏi bỏ ngỏ. Câu hỏi đầu tiên là chính hằng số Hubble. CMB cùng mô hình cho $\qty{67.4}{km/s/Mpc}$, với độ bất định 0,5 [@planck2020]. Các sao Cepheid và siêu tân tinh, tức thang khoảng cách của Chương 11, cho $\qty{73.0}{km/s/Mpc}$, với độ bất định 1,0 [@riess2022]. @fig:bbg-tension cho thấy hai giá trị ấy và vài giá trị khác. Khoảng cách giữa chúng lớn hơn mức các độ bất định cho phép, và chưa ai biết lỗi nằm ở một phép đo hay ở mô hình.
 
 ::: figure fig:bbg-tension {fig=a1-12-tension width=0.8}
-Các phép đo hằng số Hubble cùng độ bất định. CMB cùng mô hình Planck cho một giá trị thấp hơn thang khoảng cách của các sao Cepheid và siêu tân tinh [@planck2020; @riess2022].
+Các phép đo hằng số Hubble cùng độ bất định. CMB cùng mô hình Planck cho một giá trị thấp hơn thang khoảng cách của các sao Cepheid và siêu tân tinh, còn hai phương pháp kia nằm ở giữa [@planck2020; @desi2025; @freedman2025; @riess2022].
 :::
 
 Câu hỏi thứ hai là năng lượng tối là gì. Câu trả lời đơn giản nhất là hằng số của Einstein. Tuy vậy năm 2025 một cuộc khảo sát lớn về các thiên hà đã tìm thấy dấu hiệu rằng khối lượng riêng của năng lượng tối thay đổi theo thời gian [@desi2025]. Các dấu hiệu ấy chưa đủ mạnh để giải quyết vấn đề. Câu hỏi thứ ba là vật chất tối là gì, vì chưa thí nghiệm nào bắt được một hạt của nó. Và lí thuyết cho biết vũ trụ đã lớn lên từ một trạng thái nóng và đặc ra sao, nhưng không cho biết trạng thái ấy từ đâu mà có. Những câu hỏi đó thuộc về vật lí của các thập kỉ tới.
