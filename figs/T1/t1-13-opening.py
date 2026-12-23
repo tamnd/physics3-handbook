@@ -58,6 +58,6 @@ def opening(a, b):
         for q in d:
             f.point(*q, color=col, r=1.5)
     for x, y, col, s in ((150, 44.5, "series1", "13.1"), (100, 55.5, "series3", "21.5"), (75, 71, "series5", "31.1"),
-                         (150, 84.5, "series2", "35.5"), (150, 96, "series4", r"48.1\ ^\circ\mathrm{C}")):
+                         (83, 90, "series2", "35.5"), (150, 96, "series4", r"48.1\ ^\circ\mathrm{C}")):
         b.label(f(x, y), s, pos="right", gap=2, color=col, size="footnotesize")
     b.caption = "his readings"
