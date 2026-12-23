@@ -25,7 +25,7 @@ The compressibility factor of five gases at \qty{300}{K} against the pressure [@
 - *Attraction.* Two molecules that pass each other at a short distance pull on one another. The molecules hold together a little, so they press less on the walls. This makes $Z$ smaller.
 - *Size.* A molecule takes up room, and no other molecule can be there. The room that is left is less than the volume of the bottle, so the molecules hit the walls more often. This makes $Z$ larger.
 
-At a low density both effects are small, and at the start of each line the stronger one wins. At a high density the molecules are packed closely, and the size wins always.
+At a low density both effects are small, and at the start of each line the stronger one wins. At a high density the molecules are packed closely, and the size always wins.
 
 ## The virial expansion
 
