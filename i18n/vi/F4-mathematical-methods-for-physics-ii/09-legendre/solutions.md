@@ -31,7 +31,7 @@ reviewed_by: ""
 ::: answer chk:lgd-multipoles
 1. $Q_0 = 0$ và $Q_1 = 0$, nhưng $Q_2 = -2qd^2$. Tứ cực chiếm ưu thế, và điện thế giảm như $1/r^3$.
 2. Lưỡng cực. Một mét là xa so với kích thước nam châm, và mỗi số hạng bậc cao hơn mang thêm một thừa số kích thước chia khoảng cách.
-3. Điểm đó nằm trong mặt cầu $r = d$ đi qua hai điện tích ngoài. Ở đó $d^2/r^2 = 4$, và chuỗi cấp số nhân phân kỳ.
+3. Điểm đó nằm trong mặt cầu $r = d$ đi qua hai điện tích ngoài. Ở đó $d^2/r^2 = 4$, và chuỗi cấp số nhân phân kì.
 :::
 
 ::: answer chk:lgd-spheres
@@ -51,7 +51,7 @@ reviewed_by: ""
 
 (b) $\phi$ bằng $U\,rP_1 + \tfrac{1}{2}Ua^3P_1/r^2$, tổng của hai số hạng trong @eq:lgd-axial, nên $\nabla^2\phi = 0$. Vận tốc xuyên tâm là $\partial\phi/\partial r = U(1 - a^3/r^3)\cos\theta$, bằng không trên $r = a$ với mọi $\theta$. Không có nước chảy xuyên qua quả cầu.
 
-(c) Trên mặt cầu, vận tốc nằm hòan toàn dọc theo mặt: $(1/r)\,\partial\phi/\partial\theta = -U(1 + a^3/(2r^3))\sin\theta$, bằng $-1{,}5U\sin\theta$ tại $r = a$. Tại P tốc độ bằng $0$; tại Q tốc độ bằng $1{,}5U$.
+(c) Trên mặt cầu, vận tốc nằm hoàn toàn dọc theo mặt: $(1/r)\,\partial\phi/\partial\theta = -U(1 + a^3/(2r^3))\sin\theta$, bằng $-1{,}5U\sin\theta$ tại $r = a$. Tại P tốc độ bằng $0$; tại Q tốc độ bằng $1{,}5U$.
 
 (d) Cả hai đều tuân theo phương trình Laplace với số hạng $P_1$ ở xa, nhưng điều kiện trên quả cầu thì khác nhau. Trên kim loại điện thế cố định, nên điện trường không có thành phần dọc mặt và gặp mặt theo góc vuông. Với nước, vận tốc không có thành phần xuyên qua mặt, nên nước chảy dọc theo mặt. Số hạng lưỡng cực đổi dấu và độ lớn, $-a^3$ so với $+a^3/2$, và thừa số $3$ tại P trở thành $1{,}5$ tại Q.
 :::

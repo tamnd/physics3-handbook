@@ -28,7 +28,7 @@ Ba đa cực đầu tiên, mỗi đa cực gồm các điện tích điểm trê
 
 Số hạng $\ell$ giảm như $1/r^{\ell+1}$. Mỗi bước tăng $\ell$ thêm một thừa số $r_i/r$, nên ở xa các điện tích, các số hạng co lại như một cấp số nhân. Mômen khác không đầu tiên quyết định trường ở xa. Một phân tử trung hòa như nước có $Q_0 = 0$ và có lưỡng cực, nên thế giảm như $1/r^2$. Phân tử cacbon điôxit không có lưỡng cực do đối xứng, và thế giảm như $1/r^3$.
 
-Từ trường tĩnh hòan toàn không có đơn cực. Bên ngoài các nguồn, $\mathbf{B} = -\mu_0\nabla\Phi$ với $\nabla^2\Phi = 0$, nên @eq:lgd-multipole đúng cho $\Phi$, chỉ thiếu số hạng $\ell = 0$. Ở xa một nam châm, hay xa lõi Trái Đất, lưỡng cực thắng. Ở gần hơn, các số hạng cao lộ ra, và đó là lí do từ trường trên Nam Mỹ yếu đến vậy.
+Từ trường tĩnh hoàn toàn không có đơn cực. Bên ngoài các nguồn, $\mathbf{B} = -\mu_0\nabla\Phi$ với $\nabla^2\Phi = 0$, nên @eq:lgd-multipole đúng cho $\Phi$, chỉ thiếu số hạng $\ell = 0$. Ở xa một nam châm, hay xa lõi Trái Đất, lưỡng cực thắng. Ở gần hơn, các số hạng cao lộ ra, và đó là lí do từ trường trên Nam Mỹ yếu đến vậy.
 
 ::: example ex:lgd-three-charges (Tứ cực thẳng)
 Các điện tích $q$, $-2q$ và $q$ nằm trên trục $z$ tại $z = d$, $0$ và $-d$, với $q = \qty{1}{nC}$ và $d = \qty{1}{cm}$. Tìm thế tại $r = \qty{5}{cm}$ trên trục và trên xích đạo, tính chính xác và tính từ các đa cực.

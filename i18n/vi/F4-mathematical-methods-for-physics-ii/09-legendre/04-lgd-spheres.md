@@ -12,9 +12,9 @@ Một mặt cầu trong bài toán cho một điều kiện trên $r = a$, và @
 
 Cho thế trên mặt cầu $r = a$ là hình $f(\theta)$, và ngoài mặt cầu không có điện tích. Viết hình ấy như trong @eq:lgd-coefficients, $f = \sum c_\ell P_\ell(\cos\theta)$. Khi đó mỗi dải tự lan vào trong và ra ngoài theo lũy thừa riêng của $r$:
 $$ V = \sum_{\ell=0}^{\infty} c_\ell\left(\frac{r}{a}\right)^\ell P_\ell(\cos\theta) \quad (r < a) , \qquad V = \sum_{\ell=0}^{\infty} c_\ell\left(\frac{a}{r}\right)^{\ell+1} P_\ell(\cos\theta) \quad (r > a) . $$ {#eq:lgd-sphere}
-@ex:lgd-cos-sphere là trường hợp chỉ có $c_1$. Các dải mịn, tức các dải có $\ell$ lớn, tắt nhanh ở cả hai phía mặt cầu. Tại nửa bán kính, dải $\ell = 9$ chỉ còn $0{,}5^9 = 0{,}002$ trọng số. Vì thế thế bên trong trơn hơn hình trên mặt, còn ở xa bên ngoài chỉ còn vài số hạng đầu.
+@ex:lgd-cos-sphere là trường hợp chỉ có $c_1$. Các dải mịn, tức các dải có $\ell$ lớn, tắt nhanh ở cả hai phía mặt cầu. Tại nửa bán kính, dải $\ell = 9$ chỉ còn $0{,}5^9 = 0{,}002$ trọng số. Do đó thế bên trong trơn hơn hình trên mặt, còn ở xa bên ngoài chỉ còn vài số hạng đầu.
 
-Lấy một quả cầu gồm hai nửa bằng kim loại, ngăn tại xích đạo bởi một lớp cách điện mỏng. Nửa bắc giữ ở $+V_0$ và nửa nam ở $-V_0$. Hình thế là hình của @ex:lgd-step nhân với $V_0$, nên các trọng số là của @eq:lgd-step. Tại tâm chỉ số hạng $\ell = 1$ có độ dốc, và điện trường ở đó bằng $1{,}5\,V_0/a$, hướng từ nửa bắc sang nửa nam. Giá trị này lớn hơn $V_0/a$ tới \qty{50}{\%}. Ở xa bên ngoài, quả cầu trông như một lưỡng cực với $p = 4\pi\varepsilon_0 a^2 \times 1{,}5\,V_0$.
+Lấy một quả cầu gồm hai nửa bằng kim loại, ngăn tại xích đạo bởi một lớp cách điện mỏng. Nửa bắc giữ ở $+V_0$ và nửa nam ở $-V_0$. Hình thế là hình của @ex:lgd-step nhân với $V_0$, nên các trọng số là của @eq:lgd-step. Tại tâm chỉ riêng số hạng $\ell = 1$ có độ dốc, và điện trường ở đó bằng $1{,}5\,V_0/a$, hướng từ nửa bắc sang nửa nam. Giá trị này lớn hơn $V_0/a$ tới \qty{50}{\%}. Ở xa bên ngoài, quả cầu trông như một lưỡng cực với $p = 4\pi\varepsilon_0 a^2 \times 1{,}5\,V_0$.
 
 @fig:lgd-hemispheres cho thấy tổng của năm số hạng đầu trên mặt cầu và dọc trục. Trên mặt, tổng còn gồ ghề. Nó tăng tới $1{,}23\,V_0$ tại $\theta = \qty{49}{°}$ rồi giảm về $0{,}625\,V_0$ ở cực. Dọc trục gần tâm, tổng đã gần với chuỗi đầy đủ, vì ở đó các số hạng cao tắt đi.
 
