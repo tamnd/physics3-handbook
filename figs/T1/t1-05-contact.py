@@ -32,8 +32,8 @@ def panel(c, body, name):
         f.curve(lambda x, a=lb: tc + (20 - tc) * math.erf(x / a), 0, 3, color=col, dash=dash, n=80)
     c.point(f(0, tc), color="ink", r=2.2)
     c.label(f(0, tc), rf"T_\mathrm{{c}} = {tc:.1f}\ {{}}^\circ\mathrm{{C}}", pos="above right", gap=4)
-    c.text(f(-1.5, 18), "skin", pos="above", gap=3)
-    c.text(f(1.5, 18), name, pos="above", gap=3)
+    c.text(f(-2.0, 25.4), "skin")
+    c.text(f(2.0, 25.4), name)
     return f
 
 

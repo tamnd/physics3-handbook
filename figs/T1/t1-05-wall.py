@@ -24,9 +24,9 @@ def panel(c, widths, temps, fills, names):
     f = ph.Frame(c, (-7, 41), (0, 22), box=(0, 0, 2.15, 1.55))
     x = 0.0
     for w, fill, name in zip(widths, fills, names):
-        if fill:
+        if fill:  # the word stands left of the middle, clear of the falling line
             rect(c, *f(x, 0), *f(x + w, 22), fill=fill, color="muted", width=style.CONSTR)
-            c.text(f(x + w / 2, 1.0), name, pos="above", gap=2)
+            c.text(f(x + 0.4 * w, 1.0), name, pos="above", gap=2)
         x += w
     f.axes("x", "T", "", r"^\circ\mathrm{C}", xticks=[], yticks=[0, 5, 10, 15, 20], over=0.15)
     xs, ts = [-7.0, 0.0], [20.0, 20.0]
