@@ -70,7 +70,7 @@ The second mode of the chain of \qty{80}{cm}, with the height up the page. The a
 
 ## What the lab shows
 
-The frame count makes the period the most precise number of the lab. One frame is \qty{33}{ms}, but twenty swings spread it over up to \qty{33}{s}, so the period is good to \qty{0.1}{\%} to \qty{0.2}{\%}. Then $g$ is good to twice that from each length, and better from the fit of five. The length is the next error. An error of \qty{2}{mm} in $L = \qty{30}{cm}$ moves the expected period by \qty{0.3}{\%}. Measure to the bottom of the last ball, since the model counts the whole chain.
+Which number of the lab is the most precise? The frame count makes it the period. One frame is \qty{33}{ms}, but twenty swings spread it over up to \qty{33}{s}, so the period is good to \qty{0.1}{\%} to \qty{0.2}{\%}. Then $g$ is good to twice that from each length, and better from the fit of five. The length is the next error. An error of \qty{2}{mm} in $L = \qty{30}{cm}$ moves the expected period by \qty{0.3}{\%}. Measure to the bottom of the last ball, since the model counts the whole chain.
 
 A ball chain is close to the model, but not equal to it. A chain \qty{30}{cm} long has about a hundred balls, so its steps are small next to the length of any low mode. It bends with almost no stiffness, and the air slows the swing without changing its period much. A wide swing is not linear, and it lengthens the period as it does for a pendulum, so keep the end within a tenth of $L$. The clip must not move. A clip on a loose shelf adds its own swing and lowers both frequencies.
 

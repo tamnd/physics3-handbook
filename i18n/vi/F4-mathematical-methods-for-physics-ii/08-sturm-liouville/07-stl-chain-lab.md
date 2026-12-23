@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: quay video một sợi xích treo"
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/07-stl-chain-lab.md
-source_hash: "e4a0170c"
+source_hash: "18bef956"
 translator: agent
 reviewed_by: ""
 ---
@@ -74,7 +74,7 @@ Mode thứ hai của sợi xích dài \qty{80}{cm}, độ cao hướng lên trê
 
 ## Bài thực hành cho thấy gì
 
-Phép đếm khung hình làm chu kì thành con số chính xác nhất của bài. Một khung hình là \qty{33}{ms}, nhưng hai mươi dao động trải nó ra trên tới \qty{33}{s}, nên chu kì chính xác tới \qty{0.1}{\%} đến \qty{0.2}{\%}. Khi đó $g$ từ mỗi chiều dài chính xác tới gấp đôi mức ấy, và tốt hơn khi khớp cả năm. Chiều dài là nguồn sai số tiếp theo. Sai \qty{2}{mm} trên $L = \qty{30}{cm}$ dời chu kì dự đoán đi \qty{0.3}{\%}. Hãy đo tới đáy bi cuối cùng, vì mô hình tính cả sợi xích.
+Con số nào của bài thực hành chính xác nhất? Nhờ phép đếm khung hình, đó là chu kì. Một khung hình là \qty{33}{ms}, nhưng hai mươi dao động trải nó ra trên tới \qty{33}{s}, nên chu kì chính xác tới \qty{0.1}{\%} đến \qty{0.2}{\%}. Khi đó $g$ từ mỗi chiều dài chính xác tới gấp đôi mức ấy, và tốt hơn khi khớp cả năm. Chiều dài là nguồn sai số tiếp theo. Sai \qty{2}{mm} trên $L = \qty{30}{cm}$ dời chu kì dự đoán đi \qty{0.3}{\%}. Hãy đo tới đáy bi cuối cùng, vì mô hình tính cả sợi xích.
 
 Sợi xích bi gần với mô hình, nhưng không trùng với nó. Sợi xích dài \qty{30}{cm} có chừng một trăm bi, nên mỗi bậc của nó nhỏ so với chiều dài của mọi mode thấp. Nó uốn gần như không có độ cứng, và không khí làm dao động tắt dần mà không đổi chu kì bao nhiêu. Dao động rộng thì không còn tuyến tính, và nó kéo dài chu kì như ở con lắc, nên hãy giữ đầu dưới trong phạm vi một phần mười $L$. Kẹp không được xê dịch. Một cái kẹp trên giá lỏng thêm vào dao động của chính nó và hạ cả hai tần số.
 

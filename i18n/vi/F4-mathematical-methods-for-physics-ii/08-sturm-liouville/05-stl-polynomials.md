@@ -1,7 +1,7 @@
 ---
 title: Các mode đa thức
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/05-stl-polynomials.md
-source_hash: "39c8722d"
+source_hash: "fe787673"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Trên $0 < x < \infty$ lấy $p = x\,e^{-x}$ và $w = e^{-x}$. Phương trình t
 
 ## Hàm trọng quyết định họ đa thức
 
-Trong cả ba bài toán, toán tử giữ nguyên bậc của đa thức. Vậy mode bậc $n$ trực giao với mọi đa thức bậc thấp hơn, vì các đa thức ấy là tổng của các mode trước. Điều đó cho cách thứ hai để dựng cả họ mà không cần phương trình nào. Bắt đầu từ $1$, $x$, $x^2$, $x^3$, và từ mỗi luỹ thừa bỏ đi tích phân chồng với các đa thức đã dựng, dùng hàm trọng. Đa thức trực giao và cách dựng này có trong math3:N23.
+Ba họ này có chung điều gì? Trong cả ba bài toán, toán tử giữ nguyên bậc của đa thức. Vậy mode bậc $n$ trực giao với mọi đa thức bậc thấp hơn, vì các đa thức ấy là tổng của các mode trước. Điều đó cho cách thứ hai để dựng cả họ mà không cần phương trình nào. Bắt đầu từ $1$, $x$, $x^2$, $x^3$, và từ mỗi luỹ thừa bỏ đi tích phân chồng với các đa thức đã dựng, dùng hàm trọng. Đa thức trực giao và cách dựng này có trong math3:N23.
 
 ::: example ex:stl-gram (Đa thức Hermite từ hàm trọng)
 Làm cho $x^2$ trực giao với $1$ theo hàm trọng $e^{-x^2}$ trên cả trục số, rồi so với $H_2$.

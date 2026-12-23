@@ -45,7 +45,7 @@ The bead lowers the frequency from \qty{0.6701}{Hz} to \qty{0.5888}{Hz}.
 
 ## How many steps
 
-A result from a program needs a check, and the plain chain has one: its $\lambda_1 L = 1.44580$ from the series of @sec:stl-form. Shoot it with different numbers of steps, and compare (@fig:stl-shoot-error). With Runge-Kutta the error is $5.7 \times 10^{-5}$ for $N = 10$ and $4.3 \times 10^{-6}$ for $N = 20$. Each doubling of $N$ divides it by about 14, near the $2^4 = 16$ of a method of order four. The plain Euler step, $X \to X + hX'$, has the error $0.17$ for $N = 10$ and only halves it with each doubling. With $N = 160$ it is still $0.012$, a frequency \qty{0.4}{\%} off.
+How many steps does a shot need? A result from a program needs a check, and the plain chain has one: its $\lambda_1 L = 1.44580$ from the series of @sec:stl-form. Shoot it with different numbers of steps, and compare (@fig:stl-shoot-error). With Runge-Kutta the error is $5.7 \times 10^{-5}$ for $N = 10$ and $4.3 \times 10^{-6}$ for $N = 20$. Each doubling of $N$ divides it by about 14, near the $2^4 = 16$ of a method of order four. The plain Euler step, $X \to X + hX'$, has the error $0.17$ for $N = 10$ and only halves it with each doubling. With $N = 160$ it is still $0.012$, a frequency \qty{0.4}{\%} off.
 
 ::: figure fig:stl-shoot-error {fig=f4-08-shoot-error width=0.8}
 The error of $\lambda_1 L$ for the plain chain found by shooting, against the number of steps $N$ from $10$ to $160$, on logarithmic scales. Runge-Kutta of order four (accent) falls by about 14 per doubling, and the Euler step (dashed) only by 2.

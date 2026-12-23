@@ -97,7 +97,7 @@ phbFigure("stl-shoot", (function () {
       out.push(tx("num", BX0 + 6, BT - 10, it("X") + "(1)/" + it("X") + '<tspan class="sub" dy="3">max</tspan>',
                   "start"));
       out.push(tx("lab", 8, 14, "(a)", "start"), tx("lab", BX0 - 40, 14, "(b)", "start"));
-      out.push(tx("lab a", BX1, 14, "Λ = " + tr.num(lam, 2) + ", " + it("m") + " = " + tr.num(mb, 2), "end"));
+      out.push(tx("lab a", BX1, H - 10, "Λ = " + tr.num(lam, 2) + ", " + it("m") + " = " + tr.num(mb, 2), "end"));
       return out.join("");
     },
   };

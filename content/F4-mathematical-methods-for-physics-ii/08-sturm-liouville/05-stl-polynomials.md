@@ -42,7 +42,7 @@ On $0 < x < \infty$ take $p = x\,e^{-x}$ and $w = e^{-x}$. The equation becomes 
 
 ## The weight fixes the family
 
-In all three problems the operator keeps the degree of a polynomial. So the mode of degree $n$ is orthogonal to every polynomial of lower degree, since those are sums of the earlier modes. That gives a second way to build the family, with no equation at all. Start from $1$, $x$, $x^2$, $x^3$, and from each power remove its overlaps with the ones already made, using the weight. Orthogonal polynomials and this construction are in math3:N23.
+What do the three families share? In all three problems the operator keeps the degree of a polynomial. So the mode of degree $n$ is orthogonal to every polynomial of lower degree, since those are sums of the earlier modes. That gives a second way to build the family, with no equation at all. Start from $1$, $x$, $x^2$, $x^3$, and from each power remove its overlaps with the ones already made, using the weight. Orthogonal polynomials and this construction are in math3:N23.
 
 ::: example ex:stl-gram (Hermite polynomials from the weight)
 Make $x^2$ orthogonal to $1$ with the weight $e^{-x^2}$ on the whole line, and compare with $H_2$.

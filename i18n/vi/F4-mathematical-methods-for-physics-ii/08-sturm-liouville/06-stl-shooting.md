@@ -1,7 +1,7 @@
 ---
 title: Tìm mode bằng phép bắn
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/06-stl-shooting.md
-source_hash: "ba98deee"
+source_hash: "dad63059"
 translator: agent
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Hạt hạ tần số từ \qty{0.6701}{Hz} xuống \qty{0.5888}{Hz}.
 
 ## Bao nhiêu bước
 
-Kết quả từ một chương trình cần được kiểm tra, và sợi xích trơn có sẵn một phép kiểm tra: $\lambda_1 L = 1{,}44580$ từ chuỗi của @sec:stl-form. Bắn nó với các số bước khác nhau rồi so sánh (@fig:stl-shoot-error). Với Runge-Kutta, sai số là $5{,}7 \times 10^{-5}$ khi $N = 10$ và $4{,}3 \times 10^{-6}$ khi $N = 20$. Mỗi lần gấp đôi $N$ chia sai số cho khoảng 14, gần với $2^4 = 16$ của một phương pháp bậc bốn. Bước Euler đơn giản, $X \to X + hX'$, có sai số $0{,}17$ khi $N = 10$ và chỉ giảm một nửa mỗi lần gấp đôi. Với $N = 160$ sai số vẫn còn $0{,}012$, tức tần số lệch \qty{0.4}{\%}.
+Một phát bắn cần bao nhiêu bước? Kết quả từ một chương trình cần được kiểm tra, và sợi xích trơn có sẵn một phép kiểm tra: $\lambda_1 L = 1{,}44580$ từ chuỗi của @sec:stl-form. Bắn nó với các số bước khác nhau rồi so sánh (@fig:stl-shoot-error). Với Runge-Kutta, sai số là $5{,}7 \times 10^{-5}$ khi $N = 10$ và $4{,}3 \times 10^{-6}$ khi $N = 20$. Mỗi lần gấp đôi $N$ chia sai số cho khoảng 14, gần với $2^4 = 16$ của một phương pháp bậc bốn. Bước Euler đơn giản, $X \to X + hX'$, có sai số $0{,}17$ khi $N = 10$ và chỉ giảm một nửa mỗi lần gấp đôi. Với $N = 160$ sai số vẫn còn $0{,}012$, tức tần số lệch \qty{0.4}{\%}.
 
 ::: figure fig:stl-shoot-error {fig=f4-08-shoot-error width=0.8}
 Sai số của $\lambda_1 L$ của sợi xích trơn tìm bằng phép bắn, theo số bước $N$ từ $10$ tới $160$, trên thang logarit. Runge-Kutta bậc bốn (màu nhấn) giảm khoảng 14 lần mỗi lần gấp đôi, còn bước Euler (nét đứt) chỉ giảm 2 lần.
