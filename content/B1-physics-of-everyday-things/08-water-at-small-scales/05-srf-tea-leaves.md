@@ -29,7 +29,7 @@ A **secondary flow** is a slow flow across the main direction of a flow. It aris
 :::
 
 ::: figure fig:srf-tea-cup {fig=b1-08-tea-cup width=0.85 interactive=srf-tea-cup}
-A stirred cup cut through its axis. The water turns round the axis, and its surface dips at the centre by $\Delta z$. The slow layer of thickness $\delta$ at the bottom flows inwards, rises at the centre, flows outwards near the top and sinks along the wall. The leaves gather at the centre of the bottom. The dip and the layer are not to scale.
+A stirred cup cut through its axis. The water turns round the axis, and its surface dips at the centre by $\Delta z$. The slow layer of thickness $\delta$ at the bottom flows inwards, rises at the centre, flows outwards near the top and sinks along the wall. The leaves gather at the centre of the bottom. The dip and the layer are not to scale. The moving figure draws the dip to scale and leaves out the layer. It lets the spin fade by a factor $e$ in each time $\tau$ of @ex:srf-spin-down, a simple guess.
 :::
 
 The leaves are a little denser than water and lie on the bottom. The inward flow along the bottom sweeps them to the centre. There the water turns upwards, but it rises too slowly to lift them. So they stay in a heap in the middle, as Einstein explained in 1926 [@einstein1926]. A stone on a turning plate is pushed by nothing but the plate, and it slides out. A leaf in tea is pushed by the water, and the water near the bottom moves inwards.

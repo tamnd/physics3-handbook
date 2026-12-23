@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Give each answer with the number of significant figures of the data. Unless a problem gives other values, take $g = \qty{9.81}{m/s^2}$, and for water at $\qty{20}{°C}$ take $\gamma = \qty{0.0727}{N/m}$ $\rho = \qty{998.2}{kg/m^3}$ and $\eta = \qty{1.00e-3}{Pa.s}$. Take the contact angle of water on clean glass as zero.
+Give each answer with the number of significant figures of the data. Unless a problem gives other values, take $g = \qty{9.81}{m/s^2}$, and for water at $\qty{20}{°C}$ take $\gamma = \qty{0.0727}{N/m}$, $\rho = \qty{998.2}{kg/m^3}$ and $\eta = \qty{1.00e-3}{Pa.s}$. Take the contact angle of water on clean glass as zero.
 
 ## Surface tension
 
