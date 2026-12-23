@@ -13,7 +13,7 @@ Ai cũng đã thấy đồ vật rơi, nên ai cũng đến với rơi tự do b
 :::
 
 ::: misconception mis:ffa-zero-top (Gia tốc bằng không ở điểm cao nhất của một cú ném)
-"Ở điểm cao nhất quả bóng dừng lại, nên gia tốc của nó ở đó bằng không." Vận tốc bằng không trong một khoảnh khắc, nhưng nó vẫn thay đổi với tốc độ $g$. Trước điểm cao nhất nó hướng lên, và sau điểm cao nhất nó hướng xuống. Với trục $y$ hướng lên, $a_y = -g$ khi đi lên, ở điểm cao nhất và khi đi xuống. Nếu gia tốc bằng không ở điểm cao nhất, vận tốc sẽ ngừng thay đổi, và quả bóng sẽ ở yên trên không. Trowbridge và McDermott đã thấy nhiều sinh viên nhầm vận tốc với sự thay đổi của vận tốc [@trowbridge1981], và ý này là một dạng của sự nhầm lẫn đó. @sec:ffa-throw-up giải quyết nó bằng đường thẳng vận tốc - thời gian, có cùng một độ dốc ở chỗ nó cắt giá trị không.
+"Ở điểm cao nhất quả bóng dừng lại, nên gia tốc của nó ở đó bằng không." Vận tốc bằng không trong một khoảnh khắc, nhưng nó vẫn thay đổi với tốc độ $g$. Trước điểm cao nhất nó hướng lên, và sau điểm cao nhất nó hướng xuống. Với trục $y$ hướng lên, $a_y = -g$ khi đi lên, ở điểm cao nhất và khi đi xuống. Nếu gia tốc bằng không ở điểm cao nhất, vận tốc sẽ ngừng thay đổi, và quả bóng sẽ ở yên trên không. Trowbridge và McDermott đã thấy nhiều sinh viên nhầm vận tốc với sự thay đổi của vận tốc [@trowbridge1981], và ý này là một dạng của sự nhầm lẫn đó. @sec:ffa-throw-up giải quyết nó bằng đường thẳng vận tốc theo thời gian, có cùng một độ dốc ở chỗ nó cắt giá trị không.
 :::
 
 ::: misconception mis:ffa-no-gravity (Không có trọng lực trong chân không hay trên Mặt Trăng)

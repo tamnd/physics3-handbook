@@ -2,17 +2,17 @@
 title: Velocity relative to what?
 ---
 
-A passenger who sits in a train at \qty{20}{m/s} has a velocity of zero relative to the train and of \qty{20}{m/s} relative to the ground. Both answers are right. A velocity is always measured in a frame of reference, as a position is (@sec:vel-position). This section finds the velocity of one motion in two frames, on one straight line.
+A passenger who sits in a train at \qty{20}{m/s} has a velocity of zero relative to the train and of \qty{20}{m/s} relative to the ground. Both answers are right, because a velocity is always measured in a frame of reference, as a position is (@sec:vel-position). This section finds the velocity of one motion in two frames, on one straight line.
 
 ## A walker on a train
 
 A train moves along a straight track at a steady \qty{20}{m/s}. A passenger walks along the aisle toward the back of the train at \qty{1.5}{m/s}, measured by a passenger who sits. How fast does the walker move for a person who stands beside the track?
 
-Take one line along the track and one positive direction for both frames: the direction in which the train moves. Write $v_\text{WT}$ for the velocity of the walker relative to the train, $v_\text{TG}$ for the velocity of the train relative to the ground, and $v_\text{WG}$ for the velocity of the walker relative to the ground. In each second, the train carries the walker \qty{20}{m} forward over the ground, and the walker moves \qty{1.5}{m} back along the train. So the walker moves \qty{18.5}{m} forward over the ground in each second, @fig:vel-train-walker.
+Take one line along the track and one positive direction for both frames: the direction in which the train moves. Write $v_\text{WT}$ for the velocity of the walker relative to the train and $v_\text{TG}$ for that of the train relative to the ground. Then $v_\text{WG}$ is the velocity of the walker relative to the ground. In each second, the train carries the walker \qty{20}{m} forward over the ground, and the walker moves \qty{1.5}{m} back along the train. So the walker moves \qty{18.5}{m} forward over the ground in each second, @fig:vel-train-walker.
 
 The rule in general: for two frames on one line with the same positive direction,
 $$ v_\text{WG} = v_\text{WT} + v_\text{TG}. $$
-Each velocity has its sign. The rule holds at each instant, also while the train speeds up or slows down. It needs all three velocities along the same line, and all much smaller than the speed of light. At speeds close to that of light the rule fails, and relativity replaces it. In Chapter 5 the same rule works with arrows, for motions that are not on one line.
+Each velocity has its sign, and the rule holds at each instant, also while the train speeds up or slows down. It needs all three velocities along the same line, and all much smaller than the speed of light. At speeds close to that of light the rule fails, and relativity replaces it. In Chapter 5 the same rule works with arrows, for motions that are not on one line.
 
 ::: figure fig:vel-train-walker {fig=s14-02-train-walker width=0.9 interactive=vel-train-walker}
 A walker moves toward the back of a train at \qty{1.5}{m/s}, while the train moves forward at \qty{20}{m/s}. The arrows show the velocity of the train relative to the ground, the velocity of the walker relative to the train, and their sum, the velocity of the walker relative to the ground. The arrows are not to scale.
@@ -28,11 +28,11 @@ That is $v_\text{WG} = \qty{66.6}{km/h}$, from $18.5 \times 3.6$. The walker mov
 Check: if the walker stood still, $v_\text{WG}$ would be the \qty{20}{m/s} of the train. Walking back takes away the walking speed, so the answer is less than \qty{20}{m/s}. A walker toward the front would move at $\qty{20}{m/s} + \qty{1.5}{m/s} = \qty{21.5}{m/s}$.
 :::
 
-A moving walkway at an airport works the same way. A passenger who stands on it moves at the speed of the belt, and a passenger who walks on it in the same direction moves at the walking speed plus the speed of the belt. A passenger who walks against the belt moves at the difference, and goes nowhere if the two speeds are equal.
+A moving walkway at an airport works the same way. A passenger who stands on it moves at the speed of the belt. A passenger who walks on it in the same direction moves at the walking speed plus the speed of the belt. A passenger who walks against the belt moves at the difference, and goes nowhere if the two speeds are equal.
 
 ## Two cars on one road
 
-Two cars on a straight road drive toward each other. In the frame of the road, each has its own velocity. In the frame of one car, that car is at rest, and the other car comes toward it at the *closing speed*. For two objects that move toward each other on one line, the closing speed is the sum of their speeds. For two objects that move the same way, it is the difference.
+Two cars on a straight road drive toward each other, and in the frame of the road each has its own velocity. In the frame of one car, that car is at rest, and the other car comes toward it at the *closing speed*. For two objects that move toward each other on one line, the closing speed is the sum of their speeds. For two objects that move the same way, it is the difference.
 
 ::: example ex:vel-cars-meet (When do two cars meet?)
 Car A leaves a town at \qty{20}{m/s}. At the same moment, car B is \qty{900}{m} along the same straight road and drives toward A at \qty{25}{m/s}. When and where do the cars meet?

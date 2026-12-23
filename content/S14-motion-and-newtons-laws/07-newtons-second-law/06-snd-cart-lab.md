@@ -2,9 +2,9 @@
 title: "Lab: a cart and a rubber band"
 ---
 
-The class experiment of @sec:snd-pull-and-response used a track, a force sensor and a motion sensor. This lab tests the same law at home, with a toy cart, a rubber band and a phone. A band that keeps the same stretch pulls with the same force. The phone rides on the cart and reads its acceleration. If the second law is right, @eq:snd-second-law, the same pull on a larger mass gives a smaller acceleration, and the graph of $a$ against $1/m$ is a straight line through the origin.
+The class experiment of @sec:snd-pull-and-response used a track, a force sensor and a motion sensor. This lab tests the same law at home, with a toy cart, a rubber band and a phone. A band that keeps the same stretch pulls with the same force, and the phone rides on the cart and reads its acceleration. If the second law is right, @eq:snd-second-law, the same pull on a larger mass gives a smaller acceleration.
 
-Why $1/m$? The second law gives $a = F/m = F \times (1/m)$. If you plot $a$ against $1/m$, the points lie on a straight line through the origin, and the slope of the line is the force $F$. So the lab measures the pull of the band in two ways: from the slope of the graph, and from a bottle that hangs on the band at the same stretch.
+Why plot against $1/m$? By the second law, $a = F/m = F \times (1/m)$, so a graph of $a$ against $1/m$ is a straight line through the origin, whose slope is the force $F$. So the lab finds the pull twice: from the slope, and from a bottle that hangs on the band at the same stretch.
 
 ## The lab
 
@@ -16,7 +16,7 @@ Why $1/m$? The second law gives $a = F/m = F \times (1/m)$. If you plot $a$ agai
 *Set-up.* @fig:snd-lab-setup shows the set-up. Tape the box to the cart, and lay the phone flat in it with its top edge pointing forward. Tie one end of the band to the front of the cart, at the height of the axles if you can. Tape the ruler to the cart so that it sticks out forward beside the band. Stretch the band by a few centimetres and mark the ruler where the free end of the band is. This mark is the stretch for every run. Put the cushion across the path about \qty{1}{m} ahead of the cart, with the wall or the box behind it.
 
 ::: figure fig:snd-lab-setup {fig=s14-07-lab-setup width=1}
-The set-up of the lab, seen from the side (not to scale). The phone lies in a box on the cart. A ruler taped to the cart sticks out forward beside the band, and the hand keeps the free end of the band at the mark on the ruler. The cushion stops the cart at the end of each run.
+The set-up of the lab, seen from the side (not to scale). The phone lies in a box on the cart. A ruler taped to the cart sticks out beside the band, and the hand keeps the free end of the band at its mark. The cushion stops the cart at the end of each run.
 :::
 
 *Steps.*
@@ -40,9 +40,9 @@ Write the prediction first, before any run. In classes where students wrote pred
 
 ## Results
 
-The readings in this section are simulated: a computer made them to show what a lab of this kind gives. It used a pull of \qty{1.20}{N} and moving masses of 0.812, 1.214 and \qty{1.607}{kg}. The pull changed by about 4 % from one run to the next, as a hand does. The phone gave 50 readings each second, each with a scatter of about \qty{0.06}{m/s^2}. Your own readings will differ.
+These readings are simulated: a computer made them with a pull of \qty{1.20}{N} and moving masses of 0.812, 1.214 and \qty{1.607}{kg}. The pull changed by about 4 % from one run to the next, as a hand does. The phone gave 50 readings each second, each with a scatter of about \qty{0.06}{m/s^2}. Your own readings will differ.
 
-@fig:snd-lab-trace shows the readings of the phone in the first run with the lightest load. Before the pull starts, the reading scatters about zero. As the band stretches, the reading rises within a tenth of a second. Then it stays level while the hand keeps the stretch, which is the first result of the lab: a steady pull gives a steady acceleration, not a steady velocity. The cushion stops the cart with a large negative acceleration. The mean over the level part, from 0.6 to \qty{1.2}{s}, is \qty{1.48}{m/s^2}.
+@fig:snd-lab-trace shows the readings of the phone in the first run with the lightest load. Before the pull starts, the reading scatters about zero, and as the band stretches, it rises within a tenth of a second. Then it stays level while the hand keeps the stretch. This is the first result of the lab: a steady pull gives a steady acceleration, not a steady velocity. The cushion stops the cart with a large negative acceleration. The mean over the level part, from 0.6 to \qty{1.2}{s}, is \qty{1.48}{m/s^2}.
 
 ::: figure fig:snd-lab-trace {fig=s14-07-lab-trace width=1}
 The acceleration that the phone reads in the first run with the moving mass \qty{0.812}{kg}, against the time (simulated readings). The shaded strip is the part that gives the mean, marked by the dashed line. Compare the level part with the dip at the end, where the cart runs into the cushion.
@@ -60,7 +60,7 @@ The table gives the acceleration of each run, its mean for each mass, and half t
 | half range (m/s²) | 0.035 | 0.025 | 0.020 |
 | $m a$ (N) | 1.17 | 1.17 | 1.21 |
 
-@fig:snd-lab-fit plots the mean accelerations against $1/m$. The three points lie close to a straight line through the origin. The best line through the origin has the slope \qty{1.18}{N}. The steepest line through the origin and all the error bars has the slope \qty{1.200}{N}, and the least steep line \qty{1.173}{N}. Half the difference is \qty{0.013}{N}, so the pull from the graph is $F = \qty{1.18}{N} \pm \qty{0.01}{N}$.
+@fig:snd-lab-fit plots the mean accelerations against $1/m$, and the three points lie close to a straight line through the origin. The best line through the origin has the slope \qty{1.18}{N}. The steepest line through the origin and all the error bars has the slope \qty{1.200}{N}, and the least steep line \qty{1.173}{N}. Half the difference is \qty{0.013}{N}, so the pull from the graph is $F = \qty{1.18}{N} \pm \qty{0.01}{N}$.
 
 ::: figure fig:snd-lab-fit {fig=s14-07-lab-fit width=1}
 The mean acceleration of the cart against $1/m$ for the three masses (simulated readings), with half the range of the three runs as error bars. The solid line is the best line through the origin. The dashed lines are the steepest and the least steep lines through the origin that pass through all the error bars.
@@ -70,15 +70,15 @@ The bottle that stretches the band to the mark has a mass of \qty{0.122}{kg}. It
 
 ## What the lab shows
 
-The phone reads a level acceleration while the stretch is the same. A steady pull does not give a steady velocity. It gives a steady change of the velocity, as the second law says.
+The phone reads a level acceleration while the stretch stays the same: a steady pull changes the velocity at a steady rate.
 
-The bottom row of the table shows the second law in a short form. The mass grows by about twice from the first column to the third, and the acceleration falls by about half. The product $m a$ stays close to the same value, 1.17 to \qty{1.21}{N}. This is the pull of the band, because no other force along the path is large on a level floor.
+The bottom row of the table shows the second law in a short form. The mass about doubles from the first column to the third, and the acceleration falls by about half. The product $m a$ stays close to the same value, 1.17 to \qty{1.21}{N}. This is the pull of the band, because no other force along the path is large on a level floor.
 
 The graph gives the pull as \qty{1.18}{N}, and the bottle gives \qty{1.20}{N}. The steepest line of the graph has the slope \qty{1.200}{N}, so the two values agree at the edge of the uncertainty. The bottle measures the pull of the band in a way that has nothing to do with the acceleration. So the agreement tests the second law: $F_\text{net} = m a$ holds with the force and the mass measured by different means.
 
-Four effects can change all the runs in the same way. They are systematic errors, and more runs do not remove them.
+Four effects, called systematic errors, can change all the runs in the same way, and more runs do not remove them.
 
-- The wheels and the axles hold the cart back a little. The slope of the graph is the net force, the pull minus this backward force, so it comes out a little less than the pull of the band. A larger mass presses the wheels harder, so the effect grows with the mass.
+- The wheels and the axles hold the cart back a little. The slope of the graph is the net force, the pull minus this backward force, so it comes out a little below the pull. A larger mass presses the wheels harder, so the effect grows with the mass.
 - If the floor tilts a little, the weight of the cart pulls it along the slope. Run the cart in both directions, and use the mean.
 - If the band is not level, only a part of its pull acts along the path. Keep the hand at the height of the hook.
 - If the axis of the phone does not point along the path, the phone reads only a part of the acceleration. Check the axis with a push by hand, as in step 3.
@@ -88,6 +88,6 @@ Forgetting the mass of the phone is a mistake, not a systematic error, but it ha
 ::: check chk:snd-cart-lab
 1. Show that the slope of the graph of $a$ against $1/m$ has the unit of a force.
 2. With the band at the same stretch, a student pulls a cart whose moving mass is \qty{0.60}{kg}. Which acceleration should the phone read? Use the pull from the bottle.
-3. Why does the reading of a run come from the level part of the graph, and not from the start of the pull or from the end?
+3. Why does the reading of a run come from the level part of the graph, and not from its start or its end?
 4. A student weighs the cart without the phone. Do her points of $a$ against $1/m$ move to the left or to the right? Does her slope come out too large or too small?
 :::

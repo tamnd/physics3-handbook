@@ -2,13 +2,13 @@
 title: Stopping distances
 ---
 
-A child runs into the road, and the driver of a car stops. The car does not stop at once. First the driver sees the danger and moves a foot to the brake, and in that time the car keeps its speed. Then the brakes slow the car down to rest. This section gives each part a formula from @sec:acc-equations and tests the formula against the table of the Highway Code, the rules of the road in Great Britain [@dft-highway-code].
+A child runs into the road, and the driver of a car stops. The car does not stop at once. First the driver sees the danger and moves a foot to the brake, and in that time the car keeps its speed. Then the brakes slow the car down to rest. This section gives each part a formula from @sec:acc-equations. Then it tests the formula against the table of the Highway Code, the rules of the road in Great Britain [@dft-highway-code].
 
 ## Thinking and braking
 
 The **thinking distance** is the distance that a car travels while the driver reacts, before the brakes work. The time that this takes is the thinking time $t_r$. During it the car keeps its speed $v$, so the thinking distance is $v t_r$.
 
-The **braking distance** is the distance that the car travels from the moment the brakes work until it stops. In this section $a$ is the size of the deceleration, a positive number, as in the Highway Code; on an axis in the direction of the motion the acceleration is $-a$. The equation $v^2 = v_0^2 + 2a\,\Delta x$ of @sec:acc-equations, with the start velocity $v$, the final velocity zero and the acceleration $-a$, gives $0 = v^2 - 2a\,\Delta x$. So the braking distance is $v^2/(2a)$.
+The **braking distance** is the distance that the car travels from the moment the brakes work until it stops. In this section $a$ is the size of the deceleration, a positive number. On an axis in the direction of the motion, the acceleration is $-a$. The equation $v^2 = v_0^2 + 2a\,\Delta x$ of @sec:acc-equations, with the start velocity $v$, the final velocity zero and the acceleration $-a$, gives $0 = v^2 - 2a\,\Delta x$. So the braking distance is $v^2/(2a)$.
 
 The **stopping distance** $d$ is the sum of the two parts:
 $$ d = v t_r + \frac{v^2}{2a}. $$
@@ -20,7 +20,7 @@ The velocity of a car that stops from 30 mph (\qty{13.4}{m/s}), with the distanc
 
 ## The table of the Highway Code
 
-Rule 126 of the Highway Code gives the typical stopping distances of a car at six speeds, in metres and in feet [@dft-highway-code]. The speeds are in miles per hour (mph); one mile per hour is exactly \qty{0.44704}{m/s}. The table gives the distances in metres, with the speeds also in m/s, and @fig:acc-stopping-bars draws them as bars. The code calls the distances a general guide: they depend on the attention of the driver, the road surface, the weather and the condition of the car.
+Rule 126 of the Highway Code gives the typical stopping distances of a car at six speeds, in metres and in feet [@dft-highway-code]. The speeds are in miles per hour (mph); one mile per hour is exactly \qty{0.44704}{m/s}. The table gives the distances in metres, with the speeds also in m/s, and @fig:acc-stopping-bars draws them as bars. The code calls the distances a general guide. They depend on the attention of the driver, the road surface, the weather and the condition of the car.
 
 | Speed (mph) | 20 | 30 | 40 | 50 | 60 | 70 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Rule 126 of the Highway Code gives the typical stopping distances of a car at si
 The typical stopping distances of the Highway Code at six speeds. Each bar is the thinking distance (grey) and the braking distance (shaded), with the stopping distance at its end [@dft-highway-code].
 :::
 
-Two patterns show in the bars. The thinking distance grows in step with the speed: each thinking distance divided by its speed gives the same time, \qty{0.67}{s}. The braking distance grows faster. From 30 mph to 60 mph the speed doubles, and the braking distance grows from \qty{14}{m} to \qty{55}{m}, about four times. This is what the formula $v^2/(2a)$ says for a constant $a$.
+How does each part grow with the speed? The thinking distance grows in step with the speed: each thinking distance divided by its speed gives the same time, \qty{0.67}{s}. The braking distance grows faster. From 30 mph to 60 mph the speed doubles, and the braking distance grows from \qty{14}{m} to \qty{55}{m}, about four times. This is what the formula $v^2/(2a)$ says for a constant $a$.
 
 ## A fit to the table
 
@@ -65,7 +65,7 @@ Check: the second equation gives the same $t_r$, $\qty{3.068}{s} - \qty{0.0757}{
 
 ## Speed and safety
 
-The braking distance grows as the square of the speed, so a small rise in speed costs a large rise in distance. At 30 mph a car needs \qty{23}{m} to stop; at 40 mph it needs \qty{36}{m}. If a child runs out \qty{25}{m} ahead, the first car stops in time and the second does not. Rule 126 tells drivers to leave enough space to stop in, and to keep a gap of at least two seconds behind the vehicle in front on fast roads and in tunnels [@dft-highway-code]. The code asks for at least twice that gap on wet roads, and up to ten times on icy roads. A wet or icy road gives a smaller deceleration, so a longer braking distance. A tired driver, or a driver who looks at a phone, has a longer thinking time, so a longer thinking distance. Chapter 10 finds the deceleration from the friction between the tyres and the road.
+Why does a small rise in speed matter so much? The braking distance grows as the square of the speed, so it costs a large rise in distance. At 30 mph a car needs \qty{23}{m} to stop; at 40 mph it needs \qty{36}{m}. If a child runs out \qty{25}{m} ahead, the first car stops in time and the second does not. Rule 126 tells drivers to leave enough space to stop in. On fast roads and in tunnels, they should keep a gap of at least two seconds behind the vehicle in front [@dft-highway-code]. The code asks for at least twice that gap on wet roads, and up to ten times on icy roads. A wet or icy road gives a smaller deceleration, so a longer braking distance. A tired driver, or a driver who looks at a phone, has a longer thinking time, so a longer thinking distance. Chapter 10 finds the deceleration from the friction between the tyres and the road.
 
 ::: check chk:acc-stopping
 1. Use a thinking time of \qty{0.67}{s} to find the thinking distance at 60 mph (\qty{26.82}{m/s}). Compare it with the table.

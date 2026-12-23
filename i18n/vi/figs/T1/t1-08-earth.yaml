@@ -1,0 +1,7 @@
+# The labels of figs/T1/t1-08-earth.py in Vietnamese.
+'sunlight': 'ánh nắng'
+'infrared': 'hồng ngoại'
+'$0.04\,\mathrm{W/K}$': '$0{,}04\,\mathrm{W/K}$'
+'$0.94\,\mathrm{W/K}$': '$0{,}94\,\mathrm{W/K}$'
+'(a)~energy': '(a)~năng lượng'
+'Two panels, each with a strip of ground at the bottom. In each a broad arrow of sunlight points down to the ground and an arrow of infrared light points up from it, with widths in proportion to the numbers. (a) Energy: 238 watts in and 238 watts out, arrows of the same width. (b) Entropy: 0.04 watts per kelvin in, an arrow as thin as a line, and 0.94 watts per kelvin out, a broad one.': 'Hai hình, mỗi hình có một dải đất ở dưới cùng. Ở mỗi hình, một mũi tên rộng vẽ ánh nắng chỉ xuống mặt đất và một mũi tên vẽ tia hồng ngoại chỉ lên, bề rộng tỉ lệ với các con số. (a) Năng lượng: vào 238 oát và ra 238 oát, hai mũi tên rộng bằng nhau. (b) Entropy: vào 0,04 oát trên kelvin, mũi tên mảnh như một sợi chỉ, và ra 0,94 oát trên kelvin, mũi tên rộng.'

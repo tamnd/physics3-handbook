@@ -1,7 +1,7 @@
 ---
 title: Áp suất trong giọt và bong bóng
 source: content/B1-physics-of-everyday-things/08-water-at-small-scales/02-srf-pressure-in-drops.md
-source_hash: "6f588c88"
+source_hash: "ee9a4a21"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,8 +46,8 @@ $$ \Delta p = \frac{4 \times \qty{0.0370}{N/m}}{\qty{0.010}{m}} = \qty{14.8}{Pa}
 
 Thổi hai bong bóng xà phòng có kích thước khác nhau ở hai đầu của một ống, với một van ở giữa. Rồi mở van. Bạn có thể nghĩ không khí sẽ chảy cho tới khi hai bong bóng bằng nhau. Điều ngược lại xảy ra. Bong bóng nhỏ co lại, còn bong bóng lớn phồng thêm (@fig:srf-two-bubbles).
 
-::: figure fig:srf-two-bubbles {fig=b1-08-two-bubbles width=0.85}
-Hai bong bóng xà phòng ở hai đầu một ống. Trước: bán kính $\qty{1}{cm}$ và $\qty{2}{cm}$, với độ chênh áp suất $\qty{14.8}{Pa}$ và $\qty{7.4}{Pa}$ theo @eq:srf-bubble, với $\gamma = \qty{0.0370}{N/m}$. Mũi tên chỉ không khí chảy từ bong bóng nhỏ sang bong bóng lớn khi van mở. Sau: bong bóng nhỏ đã thành một chỏm dẹt, cong với cùng bán kính như bong bóng lớn.
+::: figure fig:srf-two-bubbles {fig=b1-08-two-bubbles width=0.85 interactive=srf-bubbles}
+Hai bong bóng xà phòng ở hai đầu một ống. Trước: bán kính $\qty{1}{cm}$ và $\qty{2}{cm}$, với độ chênh áp suất $\qty{14.8}{Pa}$ và $\qty{7.4}{Pa}$ theo @eq:srf-bubble, với $\gamma = \qty{0.0370}{N/m}$. Mũi tên chỉ không khí chảy từ bong bóng nhỏ sang bong bóng lớn khi van mở. Sau: bong bóng nhỏ đã thành một chỏm dẹt, cong với cùng bán kính như bong bóng lớn. Trong hình động, các thanh trượt đặt hai bán kính, và mũi tên chỉ từ bong bóng nhỏ hơn sang bong bóng lớn hơn.
 :::
 
 @eq:srf-bubble giải thích điều này. Bong bóng $\qty{1}{cm}$ có độ chênh $\qty{14.8}{Pa}$, còn bong bóng $\qty{2}{cm}$ chỉ có $\qty{7.4}{Pa}$. Không khí chảy từ áp suất cao sang áp suất thấp, nên nó rời bong bóng nhỏ. Khi bong bóng nhỏ mất không khí, bán kính của nó giảm và áp suất của nó còn tăng thêm, nên nó xẹp nhanh hơn. Dòng chảy chỉ dừng khi bong bóng nhỏ đã co lại thành một chỏm ở đầu ống của nó. Lúc ấy chỏm cong với cùng bán kính như bong bóng lớn. Khi đó hai áp suất bằng nhau.
@@ -79,8 +79,8 @@ $$ \ell_\mathrm{c} = \sqrt{\frac{\qty{0.465}{N/m}}{\qty{13600}{kg/m^3} \times \q
 
 Một giọt lệch khỏi hình tròn bao nhiêu tùy vào bình phương của tỉ số giữa kích thước của nó và $\ell_\mathrm{c}$. Một giọt nước bán kính $\qty{0.1}{mm}$ có $(R/\ell_\mathrm{c})^2 = 0{,}0013$, và trọng lượng làm hình dạng của nó thay đổi khoảng một phần mười phần trăm. Ở $\qty{1}{mm}$ tỉ số là 0,13, và giọt hơi dẹt. Ở $\qty{1}{cm}$ tỉ số là 13, và trọng lực đã thắng. @fig:srf-drop-size cho thấy cả dải ấy.
 
-::: figure fig:srf-drop-size {fig=b1-08-drop-size width=1}
-Các giọt nước trên sáp, từ bán kính $\qty{0.1}{mm}$ đến $\qty{10}{cm}$. Mỗi ô có thang đo riêng. Độ dài mao dẫn $\ell_\mathrm{c} = \qty{2.72}{mm}$ được đánh dấu. Những giọt nhỏ hơn hẳn $\ell_\mathrm{c}$ thì tròn, những giọt gần cỡ nó thì xệ, và những giọt lớn hơn hẳn nó là những vũng phẳng có cùng một độ dày.
+::: figure fig:srf-drop-size {fig=b1-08-drop-size width=1 interactive=srf-drop-size}
+Các giọt nước trên sáp, từ một hạt bán kính $\qty{0.1}{mm}$ đến một vũng rộng $\qty{10}{cm}$. Mỗi ô có thang đo riêng. Độ dài mao dẫn $\ell_\mathrm{c} = \qty{2.72}{mm}$ được đánh dấu. Những giọt nhỏ hơn hẳn $\ell_\mathrm{c}$ thì tròn, những giọt gần cỡ nó thì xệ, và những giọt lớn hơn hẳn nó là những vũng phẳng có cùng một độ dày. Trong hình động, một thanh trượt đặt bán kính của giọt từ $\qty{0.1}{mm}$ đến $\qty{10}{cm}$, và hình dạng đổi từ tròn sang dẹt.
 :::
 
 Một vũng nước rộng hơn nhiều so với $\ell_\mathrm{c}$ không dày lên khi bạn đổ thêm nước. Nó loang rộng ra, và độ dày của nó vẫn chỉ vài milimét. Ở mép vũng, mặt nước cong xuống với bán kính gần $\ell_\mathrm{c}$, nên độ dày của nó là một bội nhỏ của $\ell_\mathrm{c}$, như @sec:srf-capillary-rise sẽ tìm ra. Trọng lực cũng đặt ra thang này. Trên Mặt Trăng, nơi $g$ bằng một phần sáu của ta, độ dài mao dẫn của nước là $\qty{6.71}{mm}$, và các giọt vẫn tròn tới kích thước lớn hơn. Trong một trạm vũ trụ, giọt nước cỡ nào cũng trôi lơ lửng thành những quả cầu.

@@ -47,7 +47,7 @@ $$ a = \mu_s g. $$ {#eq:frc-braking}
 Với bánh bị bó cứng, $\mu_k$ thay cho $\mu_s$. Quy tắc này đúng trên đường nằm ngang, khi mọi lốp có cùng hệ số ma sát. Lực cản của không khí cũng phải nhỏ so với lực ma sát. Hệ số ma sát cũng phải không đổi ở mọi tốc độ, như mô hình của @sec:frc-friction nói. Khi đó gia tốc hãm không đổi cho tới khi xe dừng, và quãng đường phanh là $v^2/(2a)$ (@sec:acc-stopping). Ô tô nặng và ô tô nhẹ có cùng loại lốp, trên cùng mặt đường, dừng lại trong cùng một quãng đường.
 
 ::: figure fig:frc-braking-fbd {fig=s14-10-braking-fbd width=1}
-Ô tô phanh trên đường nằm ngang, với mức tốt nhất mà mặt đường cho phép. (a) Ô tô chuyển động sang phải, và gia tốc của nó hướng sang trái. (b) Giản đồ lực của ô tô, vẽ theo tỉ lệ với $a/g = 0{,}67$. Hãy so sánh lực ma sát của mặt đường với trọng lượng.
+Ô tô phanh trên đường nằm ngang, với mức tốt nhất mà mặt đường cho phép. (a) Ô tô chuyển động sang phải, còn gia tốc hướng sang trái. (b) Giản đồ lực của ô tô, vẽ theo tỉ lệ với $a/g = 0{,}67$. Hãy so sánh lực ma sát của mặt đường với trọng lượng.
 :::
 
 ## Hệ số ma sát đằng sau Bộ luật Giao thông Đường bộ Anh

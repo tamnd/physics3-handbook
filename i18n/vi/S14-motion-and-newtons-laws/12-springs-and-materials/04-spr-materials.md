@@ -1,7 +1,7 @@
 ---
 title: "Ứng suất, biến dạng tỉ đối và suất Young"
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/04-spr-materials.md
-source_hash: "e4cec359"
+source_hash: "4666d8ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Hình động của @fig:spr-wire cho bạn chọn chiều dài, đường kính
 
 ## Suất Young
 
-Hãy đo ứng suất và biến dạng tỉ đối của một dây dưới các tải ngày càng lớn. Dưới giới hạn tỉ lệ, biến dạng tỉ đối tăng tỉ lệ thuận với ứng suất. Độ giãn của lò xo cũng tăng như vậy theo lực (@law:spr-hooke). Khi đó tỉ số của ứng suất và biến dạng tỉ đối là một hằng số của vật liệu, gọi là **suất Young** $E$:
+Hãy đo ứng suất và biến dạng tỉ đối của một dây dưới các tải ngày càng lớn. Dưới giới hạn tỉ lệ, biến dạng tỉ đối tăng tỉ lệ thuận với ứng suất. Độ giãn của lò xo cũng tăng như vậy theo lực (@law:spr-hooke). Khi đó tỉ số của ứng suất và biến dạng tỉ đối là một hằng số của vật liệu, gọi là **suất Young** $E$ (còn gọi là suất đàn hồi):
 
 $$ E = \frac{\sigma}{\varepsilon} . $$ {#eq:spr-modulus}
 
@@ -101,9 +101,9 @@ Kiểm tra: kết quả gần với ước lượng. Ứng suất này vào kho�
 
 Điều gì xảy ra với dây khi đã qua giới hạn tỉ lệ? Kéo một dây đồng ngày càng mạnh tới khi nó đứt, và vẽ đồ thị ứng suất theo biến dạng tỉ đối. @fig:spr-copper phác họa dạng của đồ thị này. Ở đây ứng suất là lực chia cho diện tích của dây trước khi kéo.
 
-Lúc đầu đồ thị là đường thẳng đi qua gốc tọa độ, và độ dốc của nó là suất Young. Với hầu hết vật liệu, phần thẳng kéo dài tới biến dạng tỉ đối khoảng 0,001 [@urone2022, Section 5.3]. Qua giới hạn tỉ lệ, đồ thị uốn cong, như đồ thị của lò xo ở @sec:spr-hooke. Xa hơn một chút là giới hạn đàn hồi. Tới giới hạn này, dây vẫn trở về chiều dài cũ khi bỏ tải ra.
+Lúc đầu đồ thị là đường thẳng đi qua gốc tọa độ, và độ dốc của nó là suất Young. Với hầu hết vật liệu, phần thẳng kéo dài tới biến dạng tỉ đối khoảng 0,001 [@urone2022, Section 5.3]. Qua giới hạn tỉ lệ, đồ thị uốn cong, như đồ thị của lò xo ở @sec:spr-hooke. Xa hơn một chút là giới hạn đàn hồi: tới giới hạn này, dây vẫn trở về chiều dài cũ khi bỏ tải ra.
 
-Qua giới hạn đàn hồi, các lớp nguyên tử trong đồng trượt lên nhau, và dây bị giãn vĩnh viễn. Khi bỏ tải ra, đồ thị đi xuống theo một đường song song với phần thẳng đầu tiên. Dây giữ lại một biến dạng tỉ đối còn lại. Kéo tiếp thì ứng suất tăng chậm hơn, đạt một giá trị lớn nhất, và dây thắt lại ở một chỗ. Dây đứt ở chỗ đó. Ứng suất lúc dây đứt là ứng suất làm đứt của vật liệu [@ling2016, Section 12.4]. Người thiết kế giữ ứng suất trong cáp thang máy thấp hơn giới hạn đàn hồi rất nhiều. Nhờ vậy cáp luôn trở về chiều dài cũ.
+Qua giới hạn đàn hồi, các lớp nguyên tử trong đồng trượt lên nhau, và dây bị giãn vĩnh viễn. Khi bỏ tải ra, đồ thị đi xuống theo một đường song song với phần thẳng đầu tiên, và dây giữ lại một biến dạng tỉ đối còn lại. Kéo tiếp thì ứng suất tăng chậm hơn, đạt một giá trị lớn nhất, và dây thắt lại ở một chỗ rồi đứt tại đó. Ứng suất lúc dây đứt là ứng suất làm đứt của vật liệu [@ling2016, Section 12.4]. Người thiết kế giữ ứng suất trong cáp thang máy thấp hơn giới hạn đàn hồi rất nhiều. Nhờ vậy cáp luôn trở về chiều dài cũ.
 
 ::: figure fig:spr-copper {fig=s14-12-copper width=0.9}
 Ứng suất theo biến dạng tỉ đối của một dây đồng bị kéo tới khi đứt. Đồ thị chỉ là phác họa, không theo tỉ lệ: trên đồ thị thật, phần thẳng dốc hơn và ngắn hơn nhiều. Đường nét đứt cho thấy dây khi bỏ tải ra sau khi đã qua giới hạn đàn hồi. Hãy dõi theo đồ thị từ phần thẳng tới chỗ đứt.

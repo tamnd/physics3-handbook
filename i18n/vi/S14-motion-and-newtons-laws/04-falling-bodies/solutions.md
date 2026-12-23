@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-motion-and-newtons-laws/04-falling-bodies/solutions.md
-source_hash: "138248eb"
+source_hash: "25d31f9b"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ffa-strobe-photo
-(a) Lấy mỗi số đọc trừ đi số đọc trước nó: $1{,}2 - 0 = 1{,}2$, $4{,}9 - 1{,}2 = 3{,}7$, $11{,}0 - 4{,}9 = 6{,}1$, $19{,}6 - 11{,}0 = 8{,}6$ và $30{,}7 - 19{,}6 = 11{,}1$, tính bằng xentimét. Chia cho khoảng đầu tiên, ta được 1; 3,1; 5,1; 7,2 và 9,3. Thước được đọc đến \qty{0.1}{cm}, nên khoảng đầu tiên chỉ được biết với độ chính xác khoảng một phần mười hai, và các tỉ số khớp với 1, 3, 5, 7 và 9 trong giới hạn đó.
+(a) Lấy mỗi số đọc trừ đi số đọc trước nó: $1{,}2 - 0 = 1{,}2$, $4{,}9 - 1{,}2 = 3{,}7$, $11{,}0 - 4{,}9 = 6{,}1$, $19{,}6 - 11{,}0 = 8{,}6$ và $30{,}7 - 19{,}6 = 11{,}1$, tính bằng xentimét. Chia cho khoảng đầu tiên, ta được 1; 3,1; 5,1; 7,2 và 9,3. Thước được đọc đến \qty{0.1}{cm}, nên khoảng đầu tiên chỉ được biết với độ chính xác khoảng một phần mười hai. Các tỉ số khớp với 1, 3, 5, 7 và 9 trong giới hạn đó.
 
 (b) Vị trí cuối cùng ở $y = \qty{-0.307}{m}$, năm lần chớp sau lúc bắt đầu, tức là ở $t = 5 \times \qty{0.05}{s} = \qty{0.25}{s}$. @eq:ffa-drop-y cho $g = -2y/t^2 = 2 \times \qty{0.307}{m} / (\qty{0.25}{s})^2 = \qty{9.82}{m/s^2}$, tức là khoảng \qty{9.8}{m/s^2}. Kiểm tra bằng @eq:ffa-odd-gaps: các khoảng tăng thêm $(\qty{11.1}{cm} - \qty{1.2}{cm})/4 = \qty{2.48}{cm}$ sau mỗi lần chớp, và $\qty{0.0248}{m} / (\qty{0.05}{s})^2 = \qty{9.9}{m/s^2}$.
 :::
@@ -97,7 +97,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ffa-drips
-(a) Mỗi giọt bắt đầu từ trạng thái đứng yên ở vòi. Ở thời điểm của hình, B đã rơi trong một khoảng thời gian, C trong hai, D trong ba và E trong bốn. Các quãng đường tính từ vòi có tỉ lệ như 1, 4, 9 và 16, nên các khoảng AB, BC, CD và DE có tỉ lệ như các số lẻ 1, 3, 5 và 7, đúng như @eq:ffa-odd-gaps nói.
+(a) Mỗi giọt bắt đầu từ trạng thái đứng yên ở vòi. Ở thời điểm của hình, B đã rơi trong một khoảng thời gian, C trong hai, D trong ba và E trong bốn. Các quãng đường tính từ vòi có tỉ lệ như 1, 4, 9 và 16. Vì vậy các khoảng AB, BC, CD và DE có tỉ lệ như các số lẻ 1, 3, 5 và 7, đúng như @eq:ffa-odd-gaps nói.
 
 (b) Giọt E đã rơi trong bốn khoảng thời gian. @eq:ffa-fall-time cho $4\,\Delta t = \sqrt{2 \times \qty{0.785}{m} / \const{g}} = \qty{0.400}{s}$, nên $\Delta t = \qty{0.100}{s}$.
 
@@ -179,7 +179,7 @@ Lấy trục $y$ hướng lên, gốc tọa độ ở tay, nên $a_y = -g$.
 
 (b) $t = \sqrt{2h/g_\mathrm{M}} = \sqrt{2 \times \qty{1.13}{m} / \qty{1.62}{m/s^2}} = \qty{1.181}{s}$, tức là $1{,}181 \times 30 = 35{,}4$ khung hình.
 
-(c) Phim chụp một hình mỗi $\frac{1}{30}$ s. Lúc thả và lúc chạm đất có thể rơi vào bất kỳ thời điểm nào giữa hai khung hình, nên một lần đếm chỉ cho thời gian với độ chính xác khoảng một khung hình ở mỗi đầu. Thay đổi một khung hình làm $g_\mathrm{M}$ thay đổi khoảng 6 phần trăm.
+(c) Phim chụp một hình mỗi $\frac{1}{30}$ s. Lúc thả và lúc chạm đất có thể rơi vào bất kỳ thời điểm nào giữa hai khung hình. Vì vậy một lần đếm chỉ cho thời gian với độ chính xác khoảng một khung hình ở mỗi đầu. Thay đổi một khung hình làm $g_\mathrm{M}$ thay đổi khoảng 6 phần trăm.
 :::
 
 ::: answer exr:ffa-video
@@ -189,7 +189,7 @@ Lấy trục $y$ hướng lên, gốc tọa độ ở tay, nên $a_y = -g$.
 ::: solution exr:ffa-video
 (a) Hiệu của các số đọc là $0{,}050 - 0 = 0{,}050$, $0{,}195 - 0{,}050 = 0{,}145$, $0{,}440 - 0{,}195 = 0{,}245$ và $0{,}785 - 0{,}440 = 0{,}345$, tính bằng mét. Chia cho \qty{0.050}{m}, chúng là 1; 2,9; 4,9 và 6,9, gần với 1, 3, 5 và 7.
 
-(b) Các thời điểm là 0,1; 0,2; 0,3 và \qty{0.4}{s}, nên $t^2$ là 0,01; 0,04; 0,09 và \qty{0.16}{s^2}. Các điểm nằm trên một đường thẳng đi qua gốc tọa độ. Độ dốc của đường thẳng tốt nhất đi qua gốc tọa độ là $\sum t^2 d / \sum t^4 = \qty{4.90}{m/s^2}$; một đường vẽ bằng mắt cho kết quả gần như vậy, và riêng điểm cuối cùng cho $\qty{0.785}{m} / \qty{0.16}{s^2} = \qty{4.91}{m/s^2}$.
+(b) Các thời điểm là 0,1; 0,2; 0,3 và \qty{0.4}{s}, nên $t^2$ là 0,01; 0,04; 0,09 và \qty{0.16}{s^2}. Các điểm nằm trên một đường thẳng đi qua gốc tọa độ. Độ dốc của đường thẳng tốt nhất đi qua gốc tọa độ là $\sum t^2 d / \sum t^4 = \qty{4.90}{m/s^2}$. Một đường vẽ bằng mắt cho kết quả gần như vậy, và riêng điểm cuối cùng cho $\qty{0.785}{m} / \qty{0.16}{s^2} = \qty{4.91}{m/s^2}$.
 
 (c) Với trục $y$ hướng lên, một lần thả rơi từ trạng thái đứng yên đi được $d = \frac{1}{2} g t^2$, nên độ dốc của $d$ theo $t^2$ là $g/2$, và $g = 2 \times \qty{4.901}{m/s^2} = \qty{9.80}{m/s^2}$.
 :::
@@ -199,7 +199,7 @@ Lấy trục $y$ hướng lên, gốc tọa độ ở tay, nên $a_y = -g$.
 :::
 
 ::: solution exr:ffa-steel-paper
-(a) Các khoảng của quả bóng thép là 0,012; 0,037; 0,061; 0,086; 0,111 và \qty{0.134}{m}. Mỗi khoảng dài hơn khoảng trước nó khoảng \qty{0.024}{m}, nên tốc độ tăng cùng một lượng trong mỗi khoảng thời gian bằng nhau: gia tốc không đổi. Từ trạng thái đứng yên, $d = \frac{1}{2} a t^2$, nên ở \qty{0.30}{s} gia tốc là $a = 2 \times \qty{0.441}{m} / (\qty{0.30}{s})^2 = \qty{9.80}{m/s^2}$, bằng $g$ trong giới hạn của các số đọc. Quả bóng thép rơi tự do.
+(a) Các khoảng của quả bóng thép là 0,012; 0,037; 0,061; 0,086; 0,111 và \qty{0.134}{m}. Mỗi khoảng dài hơn khoảng trước nó khoảng \qty{0.024}{m}. Vì vậy tốc độ tăng cùng một lượng trong mỗi khoảng thời gian bằng nhau, và gia tốc không đổi. Từ trạng thái đứng yên, $d = \frac{1}{2} a t^2$, nên ở \qty{0.30}{s} gia tốc là $a = 2 \times \qty{0.441}{m} / (\qty{0.30}{s})^2 = \qty{9.80}{m/s^2}$, bằng $g$ trong giới hạn của các số đọc. Quả bóng thép rơi tự do.
 
 (b) Thép: $(\qty{0.441}{m} - \qty{0.307}{m}) / \qty{0.05}{s} = \qty{2.68}{m/s}$. Giấy: $(\qty{0.338}{m} - \qty{0.251}{m}) / \qty{0.05}{s} = \qty{1.74}{m/s}$.
 
@@ -241,7 +241,7 @@ Lấy trục $y$ hướng lên, gốc tọa độ ở tay, nên $a_y = -g$.
 
 (c) Sai. Trọng lượng của quả bóng tác dụng ở mọi nơi, kể cả ở điểm cao nhất. Lực của tay chỉ tác dụng trong lúc tay chạm vào quả bóng.
 
-(d) Đúng. Rơi tự do là chuyển động chỉ dưới tác dụng của trọng lượng, bỏ qua không khí, và điều đó đúng trên đường lên, ở điểm cao nhất và trên đường xuống.
+(d) Đúng. Rơi tự do là chuyển động chỉ dưới tác dụng của trọng lượng, bỏ qua không khí. Điều đó đúng trên đường lên, ở điểm cao nhất và trên đường xuống.
 :::
 
 ::: answer exr:ffa-deep-well

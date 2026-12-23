@@ -1,0 +1,33 @@
+# the cooling of the systems of annual.csv that cooled 500 kWh or more, by data/T1/heatpumpmonitor/fetch.py; heat taken out and electricity in kWh, temperatures in degrees C
+id,type,cool_kWh,elec_kWh,cop,outside_C,flow_C
+53,Air Source,1788,273,6.541,24.3,14.8
+74,Air Source,3181,605,5.255,19.7,16.2
+78,Air Source,697,131,5.328,25.4,13.6
+82,Air Source,1074,289,3.719,,14.3
+109,Air Source,1238,221,5.604,22.5,14.3
+163,Air Source,6002,1544,3.888,24.1,9.9
+197,Air Source,1578,301,5.246,25.1,14.9
+275,Air Source,2514,564,4.460,28.2,15.3
+337,Air Source,1329,180,7.367,18.3,14.4
+345,Air Source,2305,381,6.043,20.3,13.2
+408,Air Source,2509,563,4.456,25.7,13.8
+420,Air Source,1926,339,5.675,28.1,17.2
+477,Air Source,4569,689,6.628,22.2,14.8
+479,Air Source,7724,1183,6.530,22.6,15.2
+521,Air Source,2304,556,4.145,23.7,8.4
+525,Air Source,1106,273,4.056,20.2,13.7
+548,Air Source,698,149,4.700,26.2,14.5
+552,Air Source,2107,377,5.587,22.2,14.0
+574,Air Source,5675,954,5.947,24.7,14.6
+600,Air Source,1105,207,5.343,,14.0
+709,Air Source,1586,250,6.356,19.1,14.7
+743,Air Source,2044,424,4.820,22.7,14.9
+745,Air Source,959,193,4.981,24.8,9.0
+768,Air Source,1761,303,5.816,22.6,14.3
+790,Air Source,2195,507,4.331,19.8,8.7
+864,Air Source,6670,1311,5.086,29.2,15.1
+867,Air Source,1839,311,5.911,22.1,13.8
+876,Air Source,4469,638,7.004,21.5,15.9
+881,Air Source,3259,711,4.583,20.8,17.6
+931,Air Source,2134,648,3.294,24.2,9.3
+932,Air Source,684,129,5.292,,13.6

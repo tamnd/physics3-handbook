@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-10-s2-rv.py in Vietnamese.
+'$t\;(\mathrm{\mathrm{yr}})$': '$t\;(\text{năm})$'
+'pericentre': 'cận điểm'
+'predicted': 'dự đoán'
+'VLT': 'VLT'
+'Keck': 'Keck'
+'A graph of the velocity of S2 along the line of sight, in kilometres per second, against the year, from 2000 to 2020. Points with error bars, from 2000 to 2016, follow a curve that stays between about minus 400 and plus 400 for most of the orbit, falling slowly, and swings sharply near 2002: up to about plus 1200 in 2000 and down to about minus 1500 in 2003. The curve continues dashed past the last point to the next pericentre in 2018, where it shoots up to about plus 4000 and then down to about minus 1900 within a few months. Dashed vertical lines mark the pericentres of 2002 and 2018.': 'Đồ thị vận tốc xuyên tâm của S2, tính bằng kilômét mỗi giây, theo năm, từ 2000 đến 2020. Các điểm có thanh sai số, từ 2000 đến 2016, bám theo một đường cong nằm giữa khoảng âm 400 và cộng 400 trong phần lớn quỹ đạo, giảm chậm, và vọt mạnh gần năm 2002: lên khoảng cộng 1200 năm 2000 và xuống khoảng âm 1500 năm 2003. Đường cong tiếp tục bằng nét đứt sau điểm cuối cùng tới cận điểm kế tiếp năm 2018, ở đó nó vọt lên khoảng cộng 4000 rồi xuống khoảng âm 1900 chỉ trong vài tháng. Các đường thẳng đứng nét đứt đánh dấu các cận điểm năm 2002 và 2018.'

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q1-modern-physics/07-radioactivity/summary.md
-source_hash: "a218df3f"
+source_hash: "05cc146d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,8 @@ reviewed_by: ""
 - Chuỗi phân rã. Hạt nhân mẹ có hằng số phóng xạ $\lambda_1$ sinh ra hạt nhân con cũng phóng xạ, với $\lambda_2$; khi đó ta có nghiệm Bateman @eq:dcy-bateman và tỉ số độ phóng xạ @eq:dcy-activity-ratio. Nếu $\lambda_1 \ll \lambda_2$, độ phóng xạ của hạt nhân con tăng theo $1 - e^{-\lambda_2 t}$ cho tới bằng độ phóng xạ của hạt nhân mẹ. Đó là cân bằng thế kỉ, với $N_2/N_1 = t_{1/2,2}/t_{1/2,1}$. Radon trong nguồn radi kín đạt 0,9957 độ phóng xạ của radi sau 30 ngày. Một tấn urani 238 trong quặng lâu đời chứa $\qty{0.340}{g}$ radi. Nếu hạt nhân mẹ chỉ sống lâu gấp chừng mười lần hạt nhân con, tỉ số ổn định ở $\lambda_2/(\lambda_2 - \lambda_1)$, bằng 1,105 với chì 212 và bitmut 212. Hạt nhân con nhiều nhất ở thời điểm $t_{\max}$ (@eq:dcy-tmax). Urani 238 đi tới chì 206 qua 8 phân rã alpha và 6 phân rã beta. Radon của nó thấm vào nhà ở, nơi WHO đặt mức tham chiếu $\qty{100}{Bq/m^3}$.
 - Năng lượng của phân rã. Năng lượng toả ra Q tính được từ khối lượng các nguyên tử trung hoà (@eq:dcy-q-alpha, @eq:dcy-q-beta). Poloni 210 có $Q_\alpha = \qty{5407.5}{keV}$, và hạt alpha mang đi $\qty{5304}{keV}$ trong số đó. Ở các đồng vị chẵn của poloni, $Q_\alpha$ tăng chưa tới hai lần, trong khi chu kì bán rã giảm $10^{14}$ lần. Lôgarit của chu kì bán rã nằm gần một đường thẳng theo $1/\sqrt{Q_\alpha}$ (@fig:dcy-geiger-nuttall), và hiệu ứng đường hầm lượng tử giải thích điều đó. Electron beta có phổ liên tục tới một điểm cuối bằng năng lượng toả ra Q. Ellis và Wooster đo được $\qty{0.344(40)}{MeV}$ nhiệt cho mỗi phân rã của bitmut 210, trong khi Q bằng $\qty{1.16}{MeV}$. Pauli giải thích phần thiếu hụt bằng neutrino (@eq:dcy-beta-neutrino). Tia gamma có các vạch sắc nét, như hai vạch của coban 60 ở $\qty{1173.2}{keV}$ và $\qty{1332.5}{keV}$.
 - Đồng hồ trong đá và xương. Cacbon sống chứa cacbon 14 với độ phóng xạ cố định, $\qty{0.226}{Bq}$ cho mỗi gam, và sau khi sinh vật chết, @eq:dcy-age cho thời gian đã trôi qua; độ phóng xạ còn một phần tư ứng với $\qty{11400}{yr}$. Các phòng thí nghiệm báo cáo tuổi quy ước tính với chu kì bán rã Libby 5568 năm. Đường cong IntCal20 chuyển các tuổi này thành tuổi lịch, và 11 136 BP trở thành 13 091 năm trước năm 1950. Phép định tuổi kali-argon đếm lượng argon bị giữ lại kể từ khi dung nham đông cứng (@eq:dcy-kar-age), và một mẫu bazan của sông Columbia cho $\qty{1.744e7}{yr}$. Chì của năm thiên thạch do Patterson đo nằm trên một đường đẳng thời (@eq:dcy-isochron) với hệ số góc $0{,}603 \pm 0{,}009$, ứng với tuổi $(4{,}58 \pm 0{,}02) \times 10^{9}$ năm. Liều hấp thụ $D$ được tính bằng gray, $\qty{1}{Gy} = \qty{1}{J/kg}$, còn liều tương đương $H = w_R D$ được tính bằng sievert, với trọng số 20 cho hạt alpha. Các nguồn tự nhiên cho trung bình $\qty{2.4}{mSv}$ mỗi năm, khoảng một nửa trong đó đến từ radon. Kali 40 trong cơ thể phân rã khoảng bốn nghìn lần mỗi giây.
+- Đếm phông phóng xạ. Ống Geiger đếm một phần cố định $\varepsilon$ của các phân rã gần nó, và một bản ghi phông theo các khoảng 10 s kiểm tra được định luật Poisson. Trong bản ghi mẫu mô phỏng, phông cho $s^2/\bar{n} = 1{,}00$ và $\chi^2 = 8{,}98$ với 5 bậc tự do. Một đĩa $\qty{200}{g}$ muối ăn kiêng chứa $\qty{3327}{Bq}$ kali 40 và làm tốc độ đếm tăng thêm $(0{,}343 \pm 0{,}032)\ \mathrm{s^{-1}}$, nên $\varepsilon = 1{,}03 \times 10^{-4}$. Độ bất định của hiệu hai số đếm đến từ tổng các phương sai của chúng.
+- Các quan niệm sai. Mẫu không hết sạch sau hai chu kì bán rã, và hạt nhân đã già không gần lúc phân rã hơn hạt nhân mới. Phần lớn nguồn phóng xạ không phát sáng, và thực phẩm được chiếu tia gamma không trở nên phóng xạ. Độ tản mạn của số đếm thuộc về các phân rã, không thuộc về máy đếm. Chu kì bán rã dài làm một gam chất phóng xạ yếu đi, chứ không mạnh lên.
 
 ## Kí hiệu
 
@@ -65,3 +67,10 @@ reviewed_by: ""
 | $D$ | liều hấp thụ | @sec:dcy-dating |
 | $w_R$ | trọng số bức xạ | @sec:dcy-dating |
 | $H$ | liều tương đương | @sec:dcy-dating |
+| $\bar{n}$ | số đếm trung bình trong một khoảng của bản ghi | @sec:dcy-geiger-lab |
+| $s$ | độ lệch chuẩn của số đếm trong các khoảng của bản ghi | @sec:dcy-geiger-lab |
+| $m$ | số khoảng trong một bản ghi | @sec:dcy-geiger-lab |
+| $\varepsilon$ | hiệu suất của máy đếm | @sec:dcy-geiger-lab |
+| $R_\mathrm{b}$ | tốc độ đếm của phông | @sec:dcy-geiger-lab |
+| $R_\mathrm{s}$ | tốc độ đếm của muối cùng phông | @sec:dcy-geiger-lab |
+| $A_\mathrm{KCl}$ | độ phóng xạ trên mỗi gam kali clorua | @sec:dcy-geiger-lab |

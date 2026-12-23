@@ -1,0 +1,10 @@
+# The labels of figs/B1/b1-08-reynolds.py in Vietnamese.
+'viscosity rules': 'độ nhớt thắng'
+'push of the fluid rules': 'lực đẩy chất lưu thắng'
+'bacterium': 'vi khuẩn'
+'drop of fog': 'giọt sương mù'
+'bee': 'ong'
+'fish': 'cá'
+'swimmer': 'người bơi'
+? 'A horizontal log axis of the Reynolds number from 10^-5 to 10^7. A shaded band from 10^-5 to 1 is labelled viscosity rules, and a shaded band from 1000 to 10^7 is labelled push of the fluid rules. Five dots on the axis are labelled: bacterium near 10^-4, drop of fog near 0.02, bee near 2000, fish near 5000 and swimmer near 3 million.'
+: 'Một trục lôgarit nằm ngang của số Reynolds từ 10^-5 tới 10^7. Một dải tô màu từ 10^-5 tới 1 có nhãn độ nhớt thắng, và một dải tô màu từ 1000 tới 10^7 có nhãn lực đẩy chất lưu thắng. Năm chấm trên trục có nhãn: vi khuẩn gần 10^-4, giọt sương mù gần 0,02, ong gần 2000, cá gần 5000 và người bơi gần 3 triệu.'

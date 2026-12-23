@@ -3,15 +3,15 @@ title: Measuring motion
 ---
 
 ::: figure fig:msr-opening {fig=s14-01-opening width=1}
-The start and the finish of the men's 100 m final at the World Championships in Berlin in 2009, drawn from above. The blocks of each lane measure when the runner first pushes, and the timing screen at the finish shows the result of the winner to a hundredth of a second.
+The start and the finish of the men's 100 m final at the World Championships in Berlin in 2009, drawn from above. The blocks of each lane sense the first push of the runner. The timing screen at the finish shows the result of the winner to a hundredth of a second.
 :::
 
-In the final of the men's 100 m in Berlin in 2009, Usain Bolt ran the 100 m in \qty{9.58}{s}, @fig:msr-opening. The clock started with the gun. Sensors in his blocks found that he pushed \qty{0.146}{s} after the gun [@graubner2011]. The clock at the finish line stopped when his torso crossed the line. These clocks read to a thousandth of a second for the start and to a hundredth for the result. A person with a stopwatch at the finish also gets a time, but a person reacts late and the delay changes from one try to the next.
+In the final of the men's 100 m in Berlin in 2009, Usain Bolt ran the 100 m in \qty{9.58}{s}, @fig:msr-opening. The clock started with the gun, and sensors in his blocks found that he pushed \qty{0.146}{s} after the gun [@graubner2011]. The clock at the finish line stopped when his torso crossed the line. These clocks read to a thousandth of a second for the start and to a hundredth for the result. A person with a stopwatch at the finish also gets a time, but reacts late, and the delay changes from one try to the next.
 
-The question of this chapter is: how precise is a phone stopwatch? The screen of the phone shows two digits after the point. This chapter shows that the hand on the button cannot give all of them. To answer the question you need units, large and small numbers, a way to say how sure a measurement is, and a graph. The lab at the end of the chapter gives the answer with your own phone.
+The question of this chapter is: how precise is a phone stopwatch? The phone shows two digits after the point, but this chapter shows that a hand on the button cannot give both. To answer the question you need units, large and small numbers, a way to say how sure a measurement is, and a graph. The lab at the end of the chapter gives the answer with your own phone.
 
 ::: note {for=teachers}
-Goal: a number with a unit and an uncertainty is the language of the whole volume. Ideas that learners bring: many copy all the digits of the calculator, and many think that an uncertainty and a mistake are the same thing. How to help: before the lab, have each student time the same event, for example a ball that rolls down a ramp, and write the times on the board. The spread of the times on the board teaches the uncertainty better than a definition.
+Goal: a number with a unit and an uncertainty is the language of the whole volume. Ideas that learners bring: many copy all the digits of the calculator, and many think that an uncertainty and a mistake are the same thing. How to help: before the lab, have each student time the same event, such as a ball rolling down a ramp. Write the times on the board. The spread of the times on the board teaches the uncertainty better than a definition.
 :::
 
 ## Goals

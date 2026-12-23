@@ -97,7 +97,7 @@ In a city with a square grid of streets, a trip goes $\Delta x$ east and $\Delta
 :::
 
 ::: exercise exr:tdm-plan-target (A marble into a cup) {level=3 kind=context}
-You want the marble of @lab:tdm-table-launch to land in a cup on the floor, \qty{0.50}{m} out from the point below the edge of the table, \qty{0.762}{m} high. (a) What launch speed does it need? (b) From the results of the lab, choose a start height on the ramp. How sure can you be of it? (c) How would you test your choice?
+You want the marble of @lab:tdm-table-launch to land in a cup on the floor, \qty{0.50}{m} out from the point below the edge of the table. The table is \qty{0.762}{m} high. (a) What launch speed does it need? (b) From the results of the lab, choose a start height on the ramp. How sure can you be of it? (c) How would you test your choice?
 :::
 
 ::: exercise exr:tdm-lab-second (A second run of the lab) {level=3 kind=data}
@@ -105,5 +105,5 @@ A student does the lab on a bench \qty{0.905}{m} high. The report gives the mean
 :::
 
 ::: figure fig:tdm-exr-lab-second {fig=s14-05-exr-lab-second width=0.9}
-A student's graph of a second run of the table launch, from a bench \qty{0.905}{m} high (simulated readings): the range against the launch speed, with the predicted line (@exr:tdm-lab-second).
+A student's graph of a second run of the table launch, from a bench \qty{0.905}{m} high (simulated readings). It shows the range against the launch speed, with the predicted line (@exr:tdm-lab-second).
 :::

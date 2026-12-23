@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S14-motion-and-newtons-laws/06-newtons-first-law/exercises.md
-source_hash: "6568d2a0"
+source_hash: "c41481c0"
 translator: agent
 reviewed_by: ""
 ---
@@ -27,7 +27,7 @@ Một tàu kéo kéo một sà lan dọc theo một con kênh thẳng chạy the
 :::
 
 ::: figure fig:inr-exr-barge {fig=s14-06-exr-barge width=0.9}
-Một sà lan được kéo dọc theo một con kênh, nhìn từ trên xuống, với lực kéo của dây kéo và lực đẩy của gió tác dụng lên nó (tình huống giả định, @exr:inr-barge).
+Một sà lan được kéo dọc theo một con kênh, nhìn từ trên xuống, với lực kéo của dây và lực đẩy của gió (tình huống giả định, @exr:inr-barge).
 :::
 
 ## Quán tính và định luật 1 Newton
@@ -37,7 +37,7 @@ Một sà lan được kéo dọc theo một con kênh, nhìn từ trên xuống
 :::
 
 ::: exercise exr:inr-tablecloth (Trò rút khăn trải bàn) {level=2 kind=computation}
-Một cái đĩa ăn đặt trên một tấm khăn trải bàn, cách mép bàn \qty{30}{cm}. Một người bồi bàn giật mạnh và nhanh tấm khăn ra qua mép bàn đó, @fig:inr-exr-tablecloth. Trong khi tấm khăn trượt dưới cái đĩa, trong \qty{0.10}{s}, lực ma sát của tấm khăn làm cái đĩa nhanh thêm \qty{3.0}{m/s} trong mỗi giây về phía mép bàn. Sau khi tấm khăn đã rút ra, lực ma sát của mặt bàn làm cái đĩa chậm đi \qty{4.0}{m/s} trong mỗi giây (số liệu giả định). (a) Tìm tốc độ của cái đĩa khi tấm khăn rời khỏi nó, và quãng đường mà cái đĩa đã đi được. (b) Sau đó cái đĩa trượt trên mặt bàn được bao xa trước khi dừng lại? Tổng cộng nó đi được bao xa? (c) Cái đĩa có rơi khỏi bàn không? (d) Vì sao phải giật nhanh? (e) Một tấm khăn bằng lụa trơn hay bằng len nhám thì tốt hơn? Hãy giải thích bằng các lực tác dụng lên cái đĩa.
+Một cái đĩa ăn đặt trên một tấm khăn trải bàn, cách mép bàn \qty{30}{cm}. Một người bồi bàn giật mạnh và nhanh tấm khăn ra qua mép bàn đó, @fig:inr-exr-tablecloth. Tấm khăn trượt dưới cái đĩa trong \qty{0.10}{s}. Trong thời gian này, lực ma sát của tấm khăn làm cái đĩa nhanh thêm \qty{3.0}{m/s} trong mỗi giây về phía mép bàn. Sau khi tấm khăn đã rút ra, lực ma sát của mặt bàn làm cái đĩa chậm đi \qty{4.0}{m/s} trong mỗi giây (số liệu giả định). (a) Tìm tốc độ của cái đĩa khi tấm khăn rời khỏi nó, và quãng đường mà cái đĩa đã đi được. (b) Sau đó cái đĩa trượt trên mặt bàn được bao xa trước khi dừng lại? Tổng cộng nó đi được bao xa? (c) Cái đĩa có rơi khỏi bàn không? (d) Vì sao phải giật nhanh? (e) Một tấm khăn bằng lụa trơn hay bằng len nhám thì tốt hơn? Hãy giải thích bằng các lực tác dụng lên cái đĩa.
 :::
 
 ::: figure fig:inr-exr-tablecloth {fig=s14-06-exr-tablecloth width=0.9}
@@ -67,7 +67,7 @@ Một hành khách trong một ô tô cầm một cây bút ở phía trên sàn
 :::
 
 ::: exercise exr:inr-cabin-test (Một phép thử trong một khoang kín) {level=3 kind=context}
-Bạn ở trong một khoang kín của một con tàu lớn, không có cửa sổ. (a) Hãy lập kế hoạch cho một phép thử cho biết khoang tàu có phải là một hệ quy chiếu quán tính hay không. Hãy nói bạn quan sát gì, và kết quả nào cho thấy khoang tàu không phải là hệ quy chiếu quán tính. (b) Con tàu đi với một vận tốc không đổi trên một mặt biển lặng. Một phép thử bên trong khoang có thể phân biệt điều này với một con tàu đứng yên không? Hãy giải thích bằng quy tắc của @sec:inr-frames. (c) Trong phép thử của bạn, một vật có hợp lực tác dụng lên nó bằng không bắt đầu từ trạng thái đứng yên và trôi đi \qty{1}{cm} trong \qty{2.0}{s} (số liệu giả định). Điều này cho thấy khoang tàu có gia tốc bao nhiêu, nếu gia tốc là không đổi? (d) Vì sao một ô tô đồ chơi trên sàn là một vật kém cho phép thử này, khi gia tốc của khoang tàu nhỏ như trong (c)? Hãy dùng các kết quả của @sec:inr-coasting-lab.
+Bạn ở trong một khoang kín của một con tàu lớn, không có cửa sổ. (a) Hãy lập kế hoạch cho một phép thử cho biết khoang tàu có phải là một hệ quy chiếu quán tính hay không. Hãy nói bạn quan sát gì, và kết quả nào cho thấy khoang tàu không phải là hệ quy chiếu quán tính. (b) Con tàu đi với một vận tốc không đổi trên một mặt biển lặng. Một phép thử bên trong khoang có thể phân biệt điều này với một con tàu đứng yên không? Hãy giải thích bằng quy tắc của @sec:inr-frames. (c) Trong phép thử của bạn, một vật có hợp lực tác dụng lên nó bằng không bắt đầu từ trạng thái đứng yên và trôi đi \qty{1}{cm} trong \qty{2.0}{s} (số liệu giả định). Điều này cho thấy khoang tàu có gia tốc bao nhiêu, nếu gia tốc là không đổi? (d) Gia tốc của khoang tàu nhỏ như trong (c). Vì sao một ô tô đồ chơi trên sàn là một vật kém cho phép thử này? Hãy dùng các kết quả của @sec:inr-coasting-lab.
 :::
 
 ## Cân bằng
@@ -97,7 +97,7 @@ Một thùng hàng được hai sợi dây kéo trên một sàn nhà bằng ph�
 :::
 
 ::: exercise exr:inr-three-forces (Ba lực cân bằng) {level=2 kind=derivation}
-Ba lực tác dụng lên một vật đứng yên, như lên cái vòng của @fig:inr-ring, và không có lực nào khác tác dụng lên nó trong mặt phẳng của hình vẽ. (a) Chứng tỏ rằng bất kì lực nào trong ba lực cũng cân bằng với tổng của hai lực kia: nó có cùng độ lớn và hướng ngược lại. (b) Khi được vẽ nối đầu với đuôi, ba lực khép kín thành một tam giác. Dùng điều này để chứng tỏ rằng độ lớn của mỗi lực nhiều nhất bằng tổng độ lớn của hai lực kia. (c) Hai lực kế kéo cái vòng với \qty{0.9}{N} về phía đông và \qty{1.2}{N} về phía bắc. Tìm độ lớn của lực kéo của lực kế thứ ba, và cho hướng của nó bằng một tỉ số. (d) Ba lực kéo \qty{1.0}{N}, \qty{2.0}{N} và \qty{4.0}{N} có thể giữ một cái vòng đứng yên không? Hãy giải thích.
+Ba lực tác dụng lên một vật đứng yên, như lên cái vòng của @fig:inr-ring. Không có lực nào khác tác dụng lên nó trong mặt phẳng của hình vẽ. (a) Chứng tỏ rằng bất kì lực nào trong ba lực cũng cân bằng với tổng của hai lực kia: nó có cùng độ lớn và hướng ngược lại. (b) Khi được vẽ nối đầu với đuôi, ba lực khép kín thành một tam giác. Dùng điều này để chứng tỏ rằng độ lớn của mỗi lực nhiều nhất bằng tổng độ lớn của hai lực kia. (c) Hai lực kế kéo cái vòng với \qty{0.9}{N} về phía đông và \qty{1.2}{N} về phía bắc. Tìm độ lớn của lực kéo của lực kế thứ ba, và cho hướng của nó bằng một tỉ số. (d) Ba lực kéo \qty{1.0}{N}, \qty{2.0}{N} và \qty{4.0}{N} có thể giữ một cái vòng đứng yên không? Hãy giải thích.
 :::
 
 ## Bài thực hành và số liệu
@@ -115,7 +115,7 @@ Vận tốc của một con trượt trên một máng đệm khí nằm ngang t
 :::
 
 ::: exercise exr:inr-voyager-drop (Vì sao độ giảm nhỏ dần) {level=3 kind=data}
-Bốn hàng của số liệu Voyager 1 ở @fig:inr-voyager-speed cho khoảng cách $r$ của tàu thăm dò tới Mặt Trời và tốc độ $v$ của nó so với Mặt Trời vào ngày đầu tiên của năm [@horizons2026].
+Bốn hàng của số liệu Voyager 1 ở @fig:inr-voyager-speed cho khoảng cách $r$ của tàu thăm dò tới Mặt Trời và tốc độ $v$ so với Mặt Trời. Mỗi hàng ứng với ngày đầu tiên của năm [@horizons2026].
 
 | năm | 1990 | 1995 | 2020 | 2025 |
 | --- | --- | --- | --- | --- |
