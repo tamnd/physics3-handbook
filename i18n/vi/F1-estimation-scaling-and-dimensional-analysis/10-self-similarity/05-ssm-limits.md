@@ -1,7 +1,7 @@
 ---
 title: Nơi tự đồng dạng kết thúc
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/05-ssm-limits.md
-source_hash: "03fef891"
+source_hash: "fa0f3f9c"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -16,11 +16,11 @@ với áp suất $p_0$. Với 16,6 kt của Trinity, $E = \qty{6.9e13}{J}$, và 
 
 Ở xa, mặt sóng là một sóng áp suất yếu, và một sóng áp suất yếu đi với tốc độ âm thanh, 343 m/s ở 20 °C. Khi đó $R$ tăng thêm khoảng 343 m mỗi giây, và hình dạng của sóng không còn co giãn theo $R$. Theo @eq:ssm-blast, $U = \frac{2}{5} R/t$ giảm xuống bằng tốc độ âm thanh tại 0,53 s và 450 m, vào khoảng một nửa $R_0$. Mặt sóng thật chuyển từ định luật này sang định luật kia trong khoảng thời gian đó.
 
-::: figure fig:ssm-blast-end {fig=f1-10-blast-end width=0.8 interactive=ssm-blast-front}
+@fig:ssm-blast-end cho thấy hai giới hạn. Mọi điểm trong bảng của Taylor đều dưới 190 m, tức là nằm sâu bên trong $R_0$. Đó là lí do định luật khớp với chúng tốt đến vậy. Định luật cũng sai ở lúc đầu, vì một lí do khác. Quả bom có kích thước khoảng một mét và khối lượng vài tấn. Khi mặt sóng mới quét được ít không khí hơn khối lượng này, vật liệu của quả bom mang năng lượng, và danh sách thiếu nó. Không khí trong một quả cầu 10 m nặng khoảng 5 t. Vậy định luật đúng trong khoảng từ chừng 10 m tới chừng 400 m, tức là bán kính thay đổi khoảng 40 lần.
+
+::: figure fig:ssm-blast-end {fig=f1-10-blast-end width=0.84 interactive=ssm-blast-front}
 Bán kính của mặt sóng của một vụ nổ 16,6 kt theo thời gian, trên các thang logarit. Nét liền: định luật của vụ nổ mạnh, @eq:ssm-blast. Nét đứt: một mặt sóng tiếp tục với tốc độ âm thanh từ điểm mà định luật cho tốc độ này, chấm rỗng. Các điểm: các bán kính trong bảng của Taylor. Đường chấm đánh dấu $R_0 = (E/p_0)^{1/3}$.
 :::
-
-@fig:ssm-blast-end cho thấy hai giới hạn. Mọi điểm trong bảng của Taylor đều dưới 190 m, tức là nằm sâu bên trong $R_0$. Đó là lí do định luật khớp với chúng tốt đến vậy. Định luật cũng sai ở lúc đầu, vì một lí do khác. Quả bom có kích thước khoảng một mét và khối lượng vài tấn. Khi mặt sóng mới quét được ít không khí hơn khối lượng này, vật liệu của quả bom mang năng lượng, và danh sách thiếu nó. Không khí trong một quả cầu 10 m nặng khoảng 5 t. Vậy định luật đúng trong khoảng từ chừng 10 m tới chừng 400 m, tức là bán kính thay đổi khoảng 40 lần.
 
 ## Cột nước dừng ở độ cao Jurin
 
@@ -28,11 +28,11 @@ Bán kính của mặt sóng của một vụ nổ 16,6 kt theo thời gian, tr�
 $$ \frac{t}{\tau_\text{J}} = -x - \ln(1 - x) , $$ {#eq:ssm-rise-full}
 với $h_\text{J}$ từ @eq:ssm-jurin và $\tau_\text{J}$ từ @eq:ssm-tau-jurin. Với $x$ nhỏ, vế phải bằng $x^{2}/2$ ở bậc thấp nhất, và @eq:ssm-washburn trở lại. Gần $x = 1$, logarit tăng không giới hạn, và cột nước tiến sát $h_\text{J}$ nhưng không bao giờ vượt qua nó.
 
+@fig:ssm-wick-stop dùng các giá trị giống một tờ giấy ăn. Mặt ướt đạt 1,2 cm sau 6 s và 3 cm sau 43 s, gần với định luật căn bậc hai. Ở 6 cm, một nửa $h_\text{J}$, nó thấp hơn định luật căn bậc hai 1,2 lần, và ở 9 cm nó thấp hơn 1,5 lần. Một dải giấy thật còn mất nước do bay hơi ở hai mặt, nên nó có thể dừng thấp hơn $h_\text{J}$. Ở đầu kia, vài milimét đầu tiên mất chưa tới một giây. Ở đó khối lượng của nước và hình dạng của mặt khum vẫn quan trọng, và định luật căn bậc hai cần vài giây để bắt đầu đúng.
+
 ::: figure fig:ssm-wick-stop {fig=f1-10-wick-stop width=0.8 interactive=ssm-wick-front}
 Độ cao của mặt ướt trong một dải giấy ăn theo thời gian, từ @eq:ssm-rise-full. Các giá trị $h_\text{J} = \qty{12}{cm}$ và $\tau_\text{J} = \qty{1150}{s}$ được chọn để giống một tờ giấy ăn. Nét đứt: định luật Lucas và Washburn. Nét chấm: $h_\text{J}$.
 :::
-
-@fig:ssm-wick-stop dùng các giá trị giống một tờ giấy ăn. Mặt ướt đạt 1,2 cm sau 6 s và 3 cm sau 43 s, gần với định luật căn bậc hai. Ở 6 cm, một nửa $h_\text{J}$, nó thấp hơn định luật căn bậc hai 1,2 lần, và ở 9 cm nó thấp hơn 1,5 lần. Một dải giấy thật còn mất nước do bay hơi ở hai mặt, nên nó có thể dừng thấp hơn $h_\text{J}$. Ở đầu kia, vài milimét đầu tiên mất chưa tới một giây. Ở đó khối lượng của nước và hình dạng của mặt khum vẫn quan trọng, và định luật căn bậc hai cần vài giây để bắt đầu đúng.
 
 ## Một cửa sổ thời gian
 

@@ -1,7 +1,7 @@
 ---
 title: Chất lỏng dâng lên và giọt chất lỏng loang ra
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/04-ssm-rising-liquids.md
-source_hash: "ec2f0da6"
+source_hash: "8a7e3001"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -20,14 +20,14 @@ Vế phải là một hằng số, nên $h^{2}$ tăng tỉ lệ với thời gia
 $$ h = \sqrt{\frac{\gamma_\mathrm{s} r_\text{t} \cos\theta}{2 \mu}\, t} . $$ {#eq:ssm-washburn}
 Đây là **định luật Lucas và Washburn**. Lucas tìm ra nó năm 1918 [@lucas1918], và Washburn tìm lại nó năm 1921 [@washburn1921].
 
-Nhóm dưới dấu căn có đơn vị của $D$, mét vuông trên giây. Vậy mặt của cột nước đi giống như mặt của đám mực trong @eq:ssm-sigma, với hệ số $\gamma_\mathrm{s} r_\text{t} \cos\theta/(2\mu)$ thay cho $2D$. Lí do cũng giống như với khuếch tán. Lực đẩy không đổi, còn lực cản tăng tỉ lệ với quãng đường đã đi. Mỗi milimét mới mất nhiều thời gian hơn milimét trước.
+Nhóm dưới dấu căn có đơn vị của $D$, mét vuông trên giây. Vậy mặt của cột nước đi giống như mặt của đám mực trong @eq:ssm-width, với hệ số $\gamma_\mathrm{s} r_\text{t} \cos\theta/(2\mu)$ thay cho $2D$. Lí do cũng giống như với khuếch tán. Lực đẩy không đổi, còn lực cản tăng tỉ lệ với quãng đường đã đi. Mỗi milimét mới mất nhiều thời gian hơn milimét trước.
 
 ::: example ex:ssm-tube-rise (Nước trong một ống mảnh)
 Nước ở 20 °C dâng lên trong một ống thủy tinh sạch có bán kính trong 0,25 mm. Hãy tìm thời gian để nước lên tới 1 cm và thời gian để nước lên tới 4 cm, khi trọng lượng của cột nước còn nhỏ.
 
 *Lời giải.* Với nước, $\gamma_\mathrm{s} = \qty{0.072}{N/m}$ và $\mu = \qty{1.0e-3}{Pa.s}$, và $\theta$ gần bằng không trong thủy tinh sạch. Hệ số của @eq:ssm-washburn là
 $$ \frac{\gamma_\mathrm{s} r_\text{t}}{2 \mu} = \frac{\qty{0.072}{N/m} \times \qty{0.25e-3}{m}}{2 \times \qty{1.0e-3}{Pa.s}} = \qty{9.0e-3}{m^2/s} . $$
-Với 1 cm, $t = h^{2}/\qty{9.0e-3}{m^2/s} = \qty{1.1e-2}{s}$. Với 4 cm, $t$ tăng theo thừa số $4^{2} = 16$, thành 0,18 s. Nước lấp đầy centimét đầu tiên trong khoảng một phần trăm giây.
+Với 1 cm, $t = h^{2}/\qty{9.0e-3}{m^2/s} = \qty{1.1e-2}{s}$. Với 4 cm, $t$ tăng theo thừa số $4^{2} = 16$, thành 0,18 s. Nước lấp đầy xentimét đầu tiên trong khoảng một phần trăm giây.
 :::
 
 ## Trọng lực làm cột nước dừng lại
@@ -38,20 +38,20 @@ Khi có trọng lượng, bài toán có một chiều dài riêng, $h_\text{J}$
 $$ \tau_\text{J} = \frac{8 \mu h_\text{J}}{w r_\text{t}^{2}} , $$ {#eq:ssm-tau-jurin}
 thời gian mà cột nước cần để dâng lên một khoảng cỡ $h_\text{J}$ với tốc độ lúc đầu.
 
+@fig:ssm-tubes vẽ sự dâng lên trong các ống có bán kính 0,25 mm và 0,5 mm. Trong ống hẹp, $h_\text{J} = \qty{5.9}{cm}$ và $\tau_\text{J} = \qty{0.77}{s}$. Với ống rộng, $h_\text{J}$ chỉ bằng một nửa, và $\tau_\text{J}$ ngắn hơn 8 lần. Trong vài phần trăm giây đầu, ống hẹp đi theo @eq:ssm-washburn. Sau 1 s nước đứng ở 5,2 cm, gần $h_\text{J}$, trong khi @eq:ssm-washburn sẽ cho 9,5 cm. Lúc đầu ống rộng đầy nhanh hơn, nhưng nó dừng thấp hơn và sớm hơn.
+
 ::: figure fig:ssm-tubes {fig=f1-10-tubes width=0.8}
 Độ cao của nước trong hai ống thủy tinh sạch theo thời gian, từ phương trình của dòng chảy có tính trọng lượng của cột nước. Nét đứt: định luật Lucas và Washburn, @eq:ssm-washburn. Nét chấm: các độ cao Jurin, 5,9 cm và 2,9 cm.
 :::
 
-@fig:ssm-tubes vẽ sự dâng lên trong các ống có bán kính 0,25 mm và 0,5 mm. Trong ống hẹp, $h_\text{J} = \qty{5.9}{cm}$ và $\tau_\text{J} = \qty{0.77}{s}$. Với ống rộng, $h_\text{J}$ chỉ bằng một nửa, và $\tau_\text{J}$ ngắn hơn 8 lần. Trong vài phần trăm giây đầu, ống hẹp đi theo @eq:ssm-washburn. Sau 1 s nước đứng ở 5,2 cm, gần $h_\text{J}$, trong khi @eq:ssm-washburn sẽ cho 9,5 cm. Lúc đầu ống rộng đầy nhanh hơn, nhưng nó dừng thấp hơn và sớm hơn.
+Một tờ giấy ăn là một mớ sợi đan rối, với các khe rộng vài chục micrômét giữa chúng. Nó giống như một bó ống hẹp và cong queo. Định luật giữ dạng $h \propto \sqrt{t}$ của nó. Nhưng hệ số phụ thuộc vào kích thước và hình dạng của các khe, và một cây thước không cho được hệ số đó. Bạn đo nó trong @sec:ssm-wicking-lab. Các khe hẹp cho một $h_\text{J}$ lớn, nên giấy ở trong chế độ tự đồng dạng trong nhiều phút, và một điện thoại quay phim được.
 
-Một tờ giấy ăn là một mớ sợi đan rối, với các khe rộng vài chục micromét giữa chúng. Nó giống như một bó ống hẹp và cong queo. Định luật giữ dạng $h \propto \sqrt{t}$ của nó. Nhưng hệ số phụ thuộc vào kích thước và hình dạng của các khe, và một cây thước không cho được hệ số đó. Bạn đo nó trong @sec:ssm-wicking-lab. Các khe hẹp cho một $h_\text{J}$ lớn, nên giấy ở trong chế độ tự đồng dạng trong nhiều phút, và một điện thoại quay phim được.
-
-::: example ex:ssm-strip-five (Năm centimét giấy)
+::: example ex:ssm-strip-five (Năm xentimét giấy)
 Mặt ướt trong một dải giấy ăn ở cao 1 cm trên mặt nước sau 4 s. Hãy tìm lúc nó ở cao 5 cm trên mặt nước, nếu dải giấy vẫn ở trong chế độ tự đồng dạng.
 
 *Lời giải.* Theo @eq:ssm-washburn, $t$ tăng theo $h^{2}$. Độ cao gấp năm lần cần thời gian gấp $5^{2} = 25$ lần, nên $t = 25 \times \qty{4}{s} = \qty{100}{s}$. Không cần biết hệ số. Một số đọc cố định hệ số, và định luật cho mọi thời điểm khác.
 
-*Kiểm tra.* Mặt ướt đi hết centimét đầu tiên trong 4 s và centimét thứ năm trong $100 - 64 = 36$ s. Sự dâng lên chậm dần, đúng như định luật căn bậc hai nói.
+*Kiểm tra.* Mặt ướt đi hết xentimét đầu tiên trong 4 s và xentimét thứ năm trong $100 - 64 = 36$ s. Sự dâng lên chậm dần, đúng như định luật căn bậc hai nói.
 :::
 
 ## Một giọt loang ra
@@ -66,11 +66,11 @@ Thử tìm số mũ từ thứ nguyên. Bán kính phụ thuộc vào thể tíc
 $$ R^{9} \frac{\mathrm{d}R}{\mathrm{d}t} = \frac{\gamma_\mathrm{s}}{C \mu} \left( \frac{4V}{\pi} \right)^{3} , $$
 và $R^{10}$ tăng tỉ lệ với thời gian. Số mũ đến từ lũy thừa 3 trong định luật của mép và lũy thừa 3 trong góc của chỏm.
 
+@fig:ssm-tanner cho thấy sự loang này chậm đến mức nào. Với một giọt $\qty{1}{mm^3}$ của một loại dầu có $\gamma_\mathrm{s}/\mu = \qty{0.2}{m/s}$, bán kính là 2,3 mm sau 100 s và 2,9 mm sau 1000 s. Thời gian gấp mười lần chỉ cho bán kính lớn hơn 26 %, vì $10^{1/10} = 1.26$. Trong cùng thời gian đó, góc ở mép giảm từ khoảng 6° xuống khoảng 3°. Sự loang là tự đồng dạng, vì hình dạng của chỏm giữ nguyên trong khi nó rộng ra. Nhưng thứ nguyên không cho số mũ của nó, như @sec:ssm-limits giải thích.
+
 ::: figure fig:ssm-tanner {fig=f1-10-tanner width=0.8}
 Bán kính của một giọt dầu silicone $\qty{1}{mm^3}$ trên kính theo thời gian, trên các thang logarit. Đường cong được tính từ định luật của mép với $C = 90$. Đường thẳng có hệ số góc 1/10. Góc ở mép được ghi tại bốn thời điểm.
 :::
-
-@fig:ssm-tanner cho thấy sự loang này chậm đến mức nào. Với một giọt $\qty{1}{mm^3}$ của một loại dầu có $\gamma_\mathrm{s}/\mu = \qty{0.2}{m/s}$, bán kính là 2,3 mm sau 100 s và 2,9 mm sau 1000 s. Thời gian gấp mười lần chỉ cho bán kính lớn hơn 26 %, vì $10^{1/10} = 1.26$. Trong cùng thời gian đó, góc ở mép giảm từ khoảng 6° xuống khoảng 3°. Sự loang là tự đồng dạng, vì hình dạng của chỏm giữ nguyên trong khi nó rộng ra. Nhưng thứ nguyên không cho số mũ của nó, như @sec:ssm-limits giải thích.
 
 ::: check chk:ssm-rising-liquids
 1. Nước dâng 1 cm trong một ống sau 0,01 s. Nước cần bao lâu để dâng 3 cm, khi trọng lượng còn nhỏ?

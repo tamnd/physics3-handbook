@@ -12,11 +12,11 @@ with the pressure $p_0$. For the 16.6 kt of Trinity, $E = \qty{6.9e13}{J}$, and 
 
 Far out, the front is a weak pressure wave, and a weak pressure wave moves at the speed of sound, 343 m/s at 20 °C. Then $R$ grows by about 343 m in each second, and the shape of the wave no longer scales with $R$. By @eq:ssm-blast, $U = \frac{2}{5} R/t$ falls to the speed of sound at 0.53 s and 450 m, about half of $R_0$. The real front passes from one law to the other over this range of times.
 
-::: figure fig:ssm-blast-end {fig=f1-10-blast-end width=0.8 interactive=ssm-blast-front}
+@fig:ssm-blast-end shows the two limits. All the points of Taylor's table lie below 190 m, so well inside $R_0$. That is why the law fits them so well. The law also fails at the start, for another reason. The bomb had a size of about a metre and a mass of a few tonnes. While the front has swept up less air than this mass, the material of the bomb carries the energy, and the list lacks it. The air in a ball of 10 m holds about 5 t. So the law holds between some 10 m and some 400 m, a factor of about 40 in the radius.
+
+::: figure fig:ssm-blast-end {fig=f1-10-blast-end width=0.84 interactive=ssm-blast-front}
 The radius of the front of a blast of 16.6 kt against the time, on log scales. Solid: the law of the strong blast, @eq:ssm-blast. Dashed: a front that goes on at the speed of sound from the point where the law gives this speed, the hollow dot. Points: the radii of Taylor's table. The dotted line marks $R_0 = (E/p_0)^{1/3}$.
 :::
-
-@fig:ssm-blast-end shows the two limits. All the points of Taylor's table lie below 190 m, so well inside $R_0$. That is why the law fits them so well. The law also fails at the start, for another reason. The bomb had a size of about a metre and a mass of a few tonnes. While the front has swept up less air than this mass, the material of the bomb carries the energy, and the list lacks it. The air in a ball of 10 m holds about 5 t. So the law holds between some 10 m and some 400 m, a factor of about 40 in the radius.
 
 ## The rise stops at the height of Jurin
 
@@ -24,11 +24,11 @@ The tube of @sec:ssm-rising-liquids has the same two limits. With the weight in 
 $$ \frac{t}{\tau_\text{J}} = -x - \ln(1 - x) , $$ {#eq:ssm-rise-full}
 with $h_\text{J}$ from @eq:ssm-jurin and $\tau_\text{J}$ from @eq:ssm-tau-jurin. For small $x$, the right side is $x^{2}/2$ to the lowest order, and @eq:ssm-washburn comes back. Near $x = 1$, the logarithm grows without a limit, and the column comes close to $h_\text{J}$ but never passes it.
 
+@fig:ssm-wick-stop uses values that look like a paper towel. The front reaches 1.2 cm in 6 s and 3 cm in 43 s, close to the root law. At 6 cm, half of $h_\text{J}$, it is 1.2 times below the root law, and at 9 cm it is 1.5 times below. A real strip also loses water by evaporation from its sides, so it can stop below $h_\text{J}$. At the other end, the first millimetres take less than a second. There the mass of the water and the shape of the meniscus still matter, and the root law needs a few seconds to set in.
+
 ::: figure fig:ssm-wick-stop {fig=f1-10-wick-stop width=0.8 interactive=ssm-wick-front}
 The height of the wet front in a strip of paper towel against the time, from @eq:ssm-rise-full. The values $h_\text{J} = \qty{12}{cm}$ and $\tau_\text{J} = \qty{1150}{s}$ are chosen to look like a paper towel. Dashed: the law of Lucas and Washburn. Dotted: $h_\text{J}$.
 :::
-
-@fig:ssm-wick-stop uses values that look like a paper towel. The front reaches 1.2 cm in 6 s and 3 cm in 43 s, close to the root law. At 6 cm, half of $h_\text{J}$, it is 1.2 times below the root law, and at 9 cm it is 1.5 times below. A real strip also loses water by evaporation from its sides, so it can stop below $h_\text{J}$. At the other end, the first millimetres take less than a second. There the mass of the water and the shape of the meniscus still matter, and the root law needs a few seconds to set in.
 
 ## A window of time
 

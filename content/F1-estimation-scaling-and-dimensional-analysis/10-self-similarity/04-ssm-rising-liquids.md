@@ -16,7 +16,7 @@ The right side is a constant, so $h^{2}$ grows in proportion to the time. With $
 $$ h = \sqrt{\frac{\gamma_\mathrm{s} r_\text{t} \cos\theta}{2 \mu}\, t} . $$ {#eq:ssm-washburn}
 This is the **law of Lucas and Washburn**. Lucas found it in 1918 [@lucas1918], and Washburn found it again in 1921 [@washburn1921].
 
-The group under the root has the unit of $D$, square metres per second. So the front of the column moves as the front of the ink in @eq:ssm-sigma, with the coefficient $\gamma_\mathrm{s} r_\text{t} \cos\theta/(2\mu)$ in place of $2D$. The reason is the same as for diffusion. The push is fixed, and the resistance grows in proportion to the distance already covered. Each new millimetre takes longer than the one before.
+The group under the root has the unit of $D$, square metres per second. So the front of the column moves as the front of the ink in @eq:ssm-width, with the coefficient $\gamma_\mathrm{s} r_\text{t} \cos\theta/(2\mu)$ in place of $2D$. The reason is the same as for diffusion. The push is fixed, and the resistance grows in proportion to the distance already covered. Each new millimetre takes longer than the one before.
 
 ::: example ex:ssm-tube-rise (Water in a thin tube)
 Water at 20 °C rises in a clean glass tube of the inner radius 0.25 mm. Find the time to reach 1 cm and the time to reach 4 cm, if the weight of the column is small.
@@ -34,11 +34,11 @@ With the weight, the problem has a length of its own, $h_\text{J}$. It also has 
 $$ \tau_\text{J} = \frac{8 \mu h_\text{J}}{w r_\text{t}^{2}} , $$ {#eq:ssm-tau-jurin}
 the time that the column needs to rise a distance of the order of $h_\text{J}$ at the speed of the start.
 
+@fig:ssm-tubes plots the rise in tubes of the radii 0.25 mm and 0.5 mm. In the narrow tube, $h_\text{J} = \qty{5.9}{cm}$ and $\tau_\text{J} = \qty{0.77}{s}$. For the wide tube, $h_\text{J}$ is half as large, and $\tau_\text{J}$ is 8 times shorter. In the first hundredths of a second the narrow tube follows @eq:ssm-washburn. After 1 s it stands at 5.2 cm, near $h_\text{J}$, while @eq:ssm-washburn would give 9.5 cm. The wide tube fills faster at the start, but it stops lower and sooner.
+
 ::: figure fig:ssm-tubes {fig=f1-10-tubes width=0.8}
 The height of water in two clean glass tubes against the time, from the equation of the flow with the weight of the column. Dashed: the law of Lucas and Washburn, @eq:ssm-washburn. Dotted: the heights of Jurin, 5.9 cm and 2.9 cm.
 :::
-
-@fig:ssm-tubes plots the rise in tubes of the radii 0.25 mm and 0.5 mm. In the narrow tube, $h_\text{J} = \qty{5.9}{cm}$ and $\tau_\text{J} = \qty{0.77}{s}$. For the wide tube, $h_\text{J}$ is half as large, and $\tau_\text{J}$ is 8 times shorter. In the first hundredths of a second the narrow tube follows @eq:ssm-washburn. After 1 s it stands at 5.2 cm, near $h_\text{J}$, while @eq:ssm-washburn would give 9.5 cm. The wide tube fills faster at the start, but it stops lower and sooner.
 
 A paper towel is a tangle of fibres, with gaps of a few tens of micrometres between them. It acts like a bundle of narrow, crooked tubes. The law keeps its form $h \propto \sqrt{t}$. But the coefficient depends on the size and the shape of the gaps, and a ruler cannot give it. You measure it, in @sec:ssm-wicking-lab. The narrow gaps give a high $h_\text{J}$, so the paper stays in the self-similar regime for minutes, and a phone can film it.
 
@@ -62,11 +62,11 @@ The fact is the law of the moving edge. Near the edge of a spreading drop, the a
 $$ R^{9} \frac{\mathrm{d}R}{\mathrm{d}t} = \frac{\gamma_\mathrm{s}}{C \mu} \left( \frac{4V}{\pi} \right)^{3} , $$
 and $R^{10}$ grows in proportion to the time. The exponent comes from the power 3 in the law of the edge and the power 3 in the angle of the cap.
 
+@fig:ssm-tanner shows how slow this is. For a drop of $\qty{1}{mm^3}$ of an oil with $\gamma_\mathrm{s}/\mu = \qty{0.2}{m/s}$, the radius is 2.3 mm after 100 s and 2.9 mm after 1000 s. Ten times more time gives only 26 % more radius, since $10^{1/10} = 1.26$. The angle at the edge falls from about 6° to about 3° in the same time. The spreading is self-similar, since the shape of the cap stays the same while it widens. But the dimensions do not give its exponent, as @sec:ssm-limits explains.
+
 ::: figure fig:ssm-tanner {fig=f1-10-tanner width=0.8}
 The radius of a drop of silicone oil of $\qty{1}{mm^3}$ on glass against the time, on log scales. The curve comes from the law of the edge with $C = 90$. The line has the slope 1/10. The angle at the edge is given at four times.
 :::
-
-@fig:ssm-tanner shows how slow this is. For a drop of $\qty{1}{mm^3}$ of an oil with $\gamma_\mathrm{s}/\mu = \qty{0.2}{m/s}$, the radius is 2.3 mm after 100 s and 2.9 mm after 1000 s. Ten times more time gives only 26 % more radius, since $10^{1/10} = 1.26$. The angle at the edge falls from about 6° to about 3° in the same time. The spreading is self-similar, since the shape of the cap stays the same while it widens. But the dimensions do not give its exponent, as @sec:ssm-limits explains.
 
 ::: check chk:ssm-rising-liquids
 1. Water rises 1 cm in a tube in 0.01 s. How long does it take to rise 3 cm, while the weight is small?

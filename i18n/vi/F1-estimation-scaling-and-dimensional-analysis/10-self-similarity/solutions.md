@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/solutions.md
-source_hash: "bc5c4233"
+source_hash: "528d9430"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -244,7 +244,7 @@ Theo @eq:ssm-tanner, thời gian tỉ lệ với $R^{10}$.
 :::
 
 ::: solution exr:ssm-drop-data
-(a) $n = \log_{10}(4.01/2.27)/\log_{10}(3000/10) = 0.247/2.477 = 0.0998$. Một phép khớp với cả sáu điểm cho 0,099.
+(a) $n = \log_{10}(4.01/2.27)/\log_{10}(3000/10) = 0.2472/2.4771 = 0.0998$. Một phép khớp với cả sáu điểm cho 0,099.
 
 (b) @eq:ssm-tanner có số mũ $1/10$. Dữ liệu khớp với nó.
 
@@ -284,7 +284,7 @@ Theo @eq:ssm-tanner, thời gian tỉ lệ với $R^{10}$.
 
 (b) Nó thấp hơn 0,717 khoảng 1 %. Một phép khớp với cả sáu điểm cho 0,716.
 
-(c) Viết $\tau = t_\text{c} - t$, khi đó $R = K\tau^{\beta}$. Mặt sóng chạy vào trong, và tốc độ của nó là $U = -\mathrm{d}R/\mathrm{d}t = \beta K \tau^{\beta - 1} = \beta R/\tau$. Tại $\qty{10}{\mu s}$, $U = 0.708 \times \qty{5.05}{mm}/\qty{10}{\mu s} = \qty{357}{m/s}$.
+(c) Viết $\tau = t_\text{c} - t$, khi đó $R = K\tau^{\beta}$. Mặt sóng chạy vào trong, và tốc độ của nó là $U = -\mathrm{d}R/\mathrm{d}t = \beta K \tau^{\beta - 1} = \beta R/\tau$. Tại $\qty{10}{\mu s}$, $U = 0.708 \times \qty{5.05}{mm}/\qty{10}{\mu s} = \qty{358}{m/s}$.
 
 (d) Từ $R = K\tau^{\beta}$, ta có $\tau = (R/K)^{1/\beta}$. Vậy $U = \beta R/\tau = \beta K^{1/\beta} R^{1 - 1/\beta}$. Với $\beta = 0.708$, số mũ là $1 - 1/0.708 = -0.41$. Tốc độ tăng khi bán kính nhỏ đi, và nó không có giới hạn tại $R = 0$.
 :::

@@ -240,7 +240,7 @@ By @eq:ssm-tanner, the time goes as $R^{10}$.
 :::
 
 ::: solution exr:ssm-drop-data
-(a) $n = \log_{10}(4.01/2.27)/\log_{10}(3000/10) = 0.247/2.477 = 0.0998$. A fit of all six points gives 0.099.
+(a) $n = \log_{10}(4.01/2.27)/\log_{10}(3000/10) = 0.2472/2.4771 = 0.0998$. A fit of all six points gives 0.099.
 
 (b) @eq:ssm-tanner has the exponent $1/10$. The data agree with it.
 
@@ -280,7 +280,7 @@ By @eq:ssm-tanner, the time goes as $R^{10}$.
 
 (b) It lies 1 % below 0.717. A fit of all six points gives 0.716.
 
-(c) Write $\tau = t_\text{c} - t$, so $R = K\tau^{\beta}$. The front moves inward, and its speed is $U = -\mathrm{d}R/\mathrm{d}t = \beta K \tau^{\beta - 1} = \beta R/\tau$. At $\qty{10}{\mu s}$, $U = 0.708 \times \qty{5.05}{mm}/\qty{10}{\mu s} = \qty{357}{m/s}$.
+(c) Write $\tau = t_\text{c} - t$, so $R = K\tau^{\beta}$. The front moves inward, and its speed is $U = -\mathrm{d}R/\mathrm{d}t = \beta K \tau^{\beta - 1} = \beta R/\tau$. At $\qty{10}{\mu s}$, $U = 0.708 \times \qty{5.05}{mm}/\qty{10}{\mu s} = \qty{358}{m/s}$.
 
 (d) From $R = K\tau^{\beta}$, $\tau = (R/K)^{1/\beta}$. So $U = \beta R/\tau = \beta K^{1/\beta} R^{1 - 1/\beta}$. With $\beta = 0.708$, the exponent is $1 - 1/0.708 = -0.41$. The speed grows as the radius gets smaller, and it has no limit at $R = 0$.
 :::

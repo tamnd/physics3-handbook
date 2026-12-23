@@ -48,7 +48,7 @@ Cách bố trí của @lab:ssm-wicking. Một dải giấy ăn treo từ một c
 
 @fig:ssm-lab-data vẽ 12 số đọc. Độ cao cuối cùng là 12,0 cm, và một phần ba của nó là 4 cm. Bảy điểm tới 120 s nằm dưới 4,7 cm, gần như trong giới hạn này. Một phép khớp $\log_{10} h = k + n \log_{10} t$ với bảy điểm này cho
 $$ n = 0.498 \pm 0.014 , $$
-với $10^{k} = 0.45$ khi $h$ tính bằng centimét và $t$ tính bằng giây. Giá trị 1/2 nằm trong phạm vi một độ bất định. Hằng số cho $h^{2}/t = \qty{0.20}{cm^2/s}$, tức là $\qty{2.0e-5}{m^2/s}$.
+với $10^{k} = 0.45$ khi $h$ tính bằng xentimét và $t$ tính bằng giây. Giá trị 1/2 nằm trong phạm vi một độ bất định. Hằng số cho $h^{2}/t = \qty{0.20}{cm^2/s}$, tức là $\qty{2.0e-5}{m^2/s}$.
 
 ::: figure fig:ssm-lab-data {fig=f1-10-lab-data width=0.8}
 Độ cao của mặt ướt theo thời gian, trên các trục logarit, từ các số đọc mô phỏng của mục này. Nét liền: phép khớp với bảy điểm đầu, có hệ số góc 0,498. Nét đứt: phép khớp với cả 12 điểm, có hệ số góc 0,41. Nét chấm: độ cao cuối cùng, 12,0 cm.

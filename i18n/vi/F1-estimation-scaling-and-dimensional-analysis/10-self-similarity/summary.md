@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/summary.md
-source_hash: "3da0edf6"
+source_hash: "086b51c9"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -11,6 +11,8 @@ reviewed_by: ""
 - Phía sau một mặt sóng nổ mạnh, dòng chảy là tự đồng dạng theo $\xi = r/R$. Một sóng xung kích mạnh trong một chất khí có tỉ số $\gamma$ cho $\rho_2 = \rho_0(\gamma + 1)/(\gamma - 1)$, $u_2 = 2U/(\gamma + 1)$ và $p_2 = 2\rho_0 U^{2}/(\gamma + 1)$, khi $p_2$ lớn hơn nhiều so với $p_0$. Phần lớn không khí nằm trong một lớp vỏ mỏng và đặc, còn vùng tâm thì nóng và loãng. Tích phân năng lượng cho $E = \alpha \rho_0 R^{5}/t^{2}$, với $\alpha = 0.851$ khi $\gamma = 1.4$, nên $R = \xi_0 (E t^{2}/\rho_0)^{1/5}$ với $\xi_0 = 1.033$. Năng lượng tỉ lệ với $\xi_0^{-5}$. Các bán kính của Taylor cho $E = 16.6 \pm 0.4$ kt từ độ phân tán, còn các điểm sớm và các điểm muộn cho 17,8 và 15,3 kt, nên $E = 17 \pm 1$ kt. Đó là hai phần ba của 24,8 kt của Selby và các cộng sự. Một $\gamma$ nhỏ hơn của không khí nóng và năng lượng mất đi dưới dạng ánh sáng có thể giải thích khoảng cách này.
 - Nước dâng lên trong một ống hẹp vì mặt cong tạo ra hiệu áp suất $\Delta p = 2\gamma_\mathrm{s}\cos\theta/r_\text{t}$. Khi trọng lượng của cột nước còn nhỏ, dòng chảy Poiseuille cho định luật Lucas và Washburn, $h = \sqrt{\gamma_\mathrm{s} r_\text{t} \cos\theta\, t/(2\mu)}$. Lực đẩy không đổi và lực cản tăng theo $h$, nên mặt nước dịch chuyển theo $\sqrt{t}$, như trong khuếch tán. Một tờ giấy ăn tuân theo cùng định luật đó với một hệ số mà bạn đo. Một giọt dầu làm ướt một tấm phẳng loang ra theo $R \propto t^{1/10}$, định luật Tanner. Riêng các thứ nguyên chỉ để lại một hàm của hai nhóm. Định luật của mép chuyển động, $\mathrm{d}R/\mathrm{d}t \approx (\gamma_\mathrm{s}/\mu)\theta^{3}/C$, xác định số mũ.
 - Một nghiệm tự đồng dạng đúng trong một cửa sổ thời gian, $t_1 \ll t \ll t_2$, một tiệm cận trung gian. Sóng nổ trở thành một sóng âm gần $R_0 = (E/p_0)^{1/3}$, tức là 890 m với Trinity, và bản thân quả bom có ảnh hưởng ở dưới khoảng 10 m. Các điểm của Taylor nằm giữa hai giới hạn đó, vì thế định luật khớp với chúng. Ống dừng lại ở độ cao Jurin $h_\text{J} = 2\gamma_\mathrm{s}\cos\theta/(w r_\text{t})$, với thang thời gian $\tau_\text{J}$, và $t/\tau_\text{J} = -x - \ln(1 - x)$ với $x = h/h_\text{J}$. Một phép khớp trên các điểm ngoài cửa sổ cho một số mũ sai. Trong một sóng xung kích chạy vào trong, $R \propto (t_\text{c} - t)^{\beta}$ với $\beta = 0.717$ khi $\gamma = 1.4$. Các thứ nguyên không thể cho $\beta$, và các phương trình của dòng chảy xác định nó: tự đồng dạng loại hai.
+- Trong thí nghiệm, một điện thoại quay một dải giấy ăn nhúng trong nước màu. Một phép khớp $\log_{10} h$ theo $\log_{10} t$ kiểm tra định luật căn bậc hai. Các số đọc mô phỏng cho $n = 0.498 \pm 0.014$ và $h^{2}/t = \qty{0.20}{cm^2/s}$ từ các điểm sớm. Các điểm muộn uốn xuống dưới đường thẳng khi gần $h_\text{J}$, và cả mười hai điểm cho 0,41.
+- Một định luật tự đồng dạng chỉ đúng trong cửa sổ của nó, và các thứ nguyên không cho toàn bộ nghiệm cũng không cho mọi số mũ. Khuếch tán không phải là một dòng chảy với tốc độ cố định, và một ống rộng hơn không nâng nước lên cao hơn. Các bức ảnh của một vụ nổ chỉ cho năng lượng của nó với một giá trị của $\gamma$.
 
 ## Kí hiệu
 
