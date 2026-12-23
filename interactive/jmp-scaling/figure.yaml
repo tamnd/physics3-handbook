@@ -1,0 +1,45 @@
+# B1, chapter 2, fig:jmp-animals. The jump height against the body mass, on a logarithmic axis of mass, with the
+# four jumpers of the still picture and the line of the model of eq:jmp-height-size, d + h = w phi/g, with
+# w = 50 J/kg. The reader sets the fraction phi of the mass that is jump muscle, which moves the line, and the mass
+# of a jumper of the model. At that mass the picture gives the work of the muscles, w phi m, the weight m g and
+# their ratio, the total rise d + h, which does not depend on the mass. The readout gives w phi and d + h. At
+# phi = 0.10 it is the still picture.
+inputs:
+  - key: phi
+    label:
+      en: "Fraction of the mass that is jump muscle, <var>φ</var>"
+      vi: "Phần khối lượng là cơ nhảy, <var>φ</var>"
+    min: 0.05
+    max: 0.2
+    step: 0.01
+    start: 0.1
+  - key: lm
+    label:
+      en: "Mass of a jumper of the model, log<sub>10</sub>(<var>m</var>/kg)"
+      vi: "Khối lượng của một người nhảy trong mô hình, log<sub>10</sub>(<var>m</var>/kg)"
+    min: -7
+    max: 2
+    step: 0.1
+    start: -2.8
+readout:
+  - key: wp
+    label:
+      en: "work per kilogram of body, <var>wφ</var>"
+      vi: "công trên mỗi kilôgam cơ thể, <var>wφ</var>"
+    unit: "J/kg"
+    digits: 1
+  - key: h
+    label: "<var>d</var> + <var>h</var>"
+    unit: "m"
+    digits: 2
+say:
+  flat:
+    en: "At every mass the muscles do {wp} J of work per kilogram of body, so the total rise d + h is {h} m."
+    vi: "Ở mọi khối lượng, cơ sinh công {wp} J trên mỗi kilôgam cơ thể, nên tổng độ cao d + h là {h} m."
+# ex:jmp-locust-person: with w = 50 J/kg and phi = 0.10, d + h = 5.0 J/kg/g = 0.51 m, the dashed line of
+# fig:jmp-animals; the person of M1 needs phi = 0.18, or 9.0 J/kg and 0.92 m at the same w.
+checks:
+  - in: {phi: 0.1}
+    out: {wp: 5, h: 0.509683995922528, say: flat}
+  - in: {phi: 0.18, lm: 1.8}
+    out: {wp: 9, h: 0.9174311926605504, say: flat}
