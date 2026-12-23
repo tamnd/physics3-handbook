@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-09-crumpled.py in Vietnamese.
+'$d$ (mm)': '$d$ (mm)'
+'slope $0.41$': 'độ dốc $0.41$'
+'simulated readings': 'số đọc mô phỏng'
+'A graph on log axes of the diameter d of a paper ball in millimetres, from 15 to 80 up, against its mass m in grams, from 0.2 to 8 across, marked simulated readings. Five groups of three dots, at 0.31, 0.62, 1.25, 2.5 and 5.0 g, rise from about 20 mm to about 60 mm. A straight line in the accent, marked slope 0.41, passes through the groups; the dots of each group lie within a few millimetres of it.': 'Đồ thị trên các trục logarit của đường kính d của một quả bóng giấy tính bằng milimét, từ 15 đến 80 theo chiều dọc, theo khối lượng m của nó tính bằng gam, từ 0,2 đến 8 theo chiều ngang, đánh dấu số đọc mô phỏng. Năm nhóm ba chấm, tại 0,31, 0,62, 1,25, 2,5 và 5,0 g, đi lên từ khoảng 20 mm đến khoảng 60 mm. Một đường thẳng màu nhấn, đánh dấu độ dốc 0,41, đi qua các nhóm; các chấm của mỗi nhóm nằm cách nó trong vòng vài milimét.'

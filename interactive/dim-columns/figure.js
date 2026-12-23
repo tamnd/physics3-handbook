@@ -70,7 +70,7 @@ phbFigure("dim-columns", (function () {
       out.push(tx("lab", 250, Y3 + 4, "="));
       var r = [m.rl, m.rm, m.rt], rn = "", k;
       for (k = 0; k < 10; k++) if (Q[k][0] === m.say) rn = name(k);
-      if (m.say === "none") rn = en ? "pure number" : "số thuần";
+      if (m.say === "none") rn = en ? "pure number" : "số thuần túy";
       if (m.say === "other") rn = "?";
       bars(out, 310, Y3, r, rn, LOW3, "fill-ink", "lab a", t);
       return out.join("");

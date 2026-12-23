@@ -80,6 +80,12 @@ phbFigure("oom-zoom", (function () {
         if (k % every === 0 && X(k) > X0 + 8 && X(k) < X1 - 8) out.push(tx("num", X(k), AY + 17, k === 0 ? "1" : "10" + sup(t.num(k, 0))));
       }
       out.push(tx("lab", X1, AY + 30, "m", "end"));
+      // the stems that reach the upper row
+      var tall = [];
+      THINGS.forEach(function (th) {
+        var l = lg(th[1]);
+        if (th[2] === 1 && l >= m.lo && l <= m.hi) tall.push(X(l));
+      });
       THINGS.forEach(function (th) {
         var l = lg(th[1]);
         if (l < m.lo || l > m.hi) return;
@@ -88,8 +94,14 @@ phbFigure("oom-zoom", (function () {
         out.push(circ(you ? "dot-a" : "dot", x, AY, 2.4));
         out.push(icon(th[0], x, top - S - 2));
         var anchor = x < X0 + 40 ? "start" : x > X1 - 40 ? "end" : "middle";
-        out.push(tx(you ? "lab a" : "lab", x + (anchor === "start" ? -4 : anchor === "end" ? 4 : 0), top - 2 * S - 8,
-          names[th[0]], anchor));
+        var lx = x + (anchor === "start" ? -4 : anchor === "end" ? 4 : 0), hw = 3.1 * names[th[0]].length;
+        // a name on the lower row moves off the stems of the upper row
+        if (th[2] === 0) tall.forEach(function (sx) {
+          var a = anchor === "start" ? lx : anchor === "end" ? lx - 2 * hw : lx - hw;
+          if (sx < a - 3 || sx > a + 2 * hw + 3) return;
+          if (sx > x) { anchor = "end"; lx = sx - 4; } else { anchor = "start"; lx = sx + 4; }
+        });
+        out.push(tx(you ? "lab a" : "lab", lx, top - 2 * S - 8, names[th[0]], anchor));
       });
       return out.join("");
     },

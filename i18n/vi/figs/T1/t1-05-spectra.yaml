@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-05-spectra.py in Vietnamese.
+'A graph of the scaled radiation against the wavelength on a logarithmic axis from 0.1 to 100 micrometres. Two humps of equal height stand apart. The hump of the Sun, at 5772 kelvins, has its peak at 0.50 micrometres inside a narrow band that marks the visible light. The hump of a body at 20 degrees Celsius has its peak near 10 micrometres. They meet only near 3 to 4 micrometres, where both are close to zero.': 'Đồ thị bức xạ đã co giãn theo bước sóng, trên trục lôgarit từ 0,1 đến 100 micrômét. Hai đường cong hình bướu cao bằng nhau đứng tách rời. Đường của Mặt Trời, ở 5772 kelvin, có đỉnh ở 0,50 micrômét, trong một dải hẹp đánh dấu ánh sáng nhìn thấy. Đường của vật ở 20 độ Celsius có đỉnh gần 10 micrômét. Chúng chỉ gặp nhau gần 3 đến 4 micrômét, nơi cả hai gần bằng không.'
+'Sun': 'Mặt Trời'
+'body at 20 °C': 'vật ở 20 °C'
+'visible light': 'ánh sáng nhìn thấy'

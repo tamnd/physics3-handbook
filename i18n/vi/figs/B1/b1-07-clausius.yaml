@@ -1,0 +1,4 @@
+# The labels of figs/B1/b1-07-clausius.py in Vietnamese.
+'$\ln(p_\mathrm{s}/\mathrm{kPa})$': '$\ln(p_\mathrm{s}/\mathrm{kPa})$'
+? 'A graph of the natural logarithm of the saturation vapour pressure, from -1 to 7, against 1/T in units of 10^-3 per kelvin, from 2.3 to 3.7. Twenty-five dots fall from about 6.15 at the left, 150 °C, to about -0.49 at the right, 0 °C, along a line that bends a little. A straight line passes through the dots near 100 °C and lies a little above them at the right. Labels mark 0 °C, 20 °C, 100 °C and 150 °C.'
+: 'Một đồ thị của lôgarit tự nhiên của áp suất hơi bão hòa, từ -1 tới 7, theo 1/T tính theo đơn vị 10^-3 trên kelvin, từ 2,3 tới 3,7. Hai mươi lăm chấm giảm từ khoảng 6,15 ở bên trái, 150 °C, tới khoảng -0,49 ở bên phải, 0 °C, dọc một đường hơi cong. Một đường thẳng đi qua các chấm gần 100 °C và nằm hơi cao hơn chúng ở bên phải. Các nhãn ghi 0 °C, 20 °C, 100 °C và 150 °C.'

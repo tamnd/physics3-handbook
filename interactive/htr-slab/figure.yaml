@@ -1,0 +1,72 @@
+# T1, chapter 5, fig:htr-slab-times. A slab at 20 °C whose left face is held at 40 °C from t = 0, and its right face at
+# 20 °C. The series solution of the heat equation (eq:htr-heat-equation) with D = k/(rho c); the materials are 1 copper,
+# 2 stainless steel, 3 brick, 4 oak, 5 polystyrene foam, with the numbers of figs/T1/_t1_05.py. ratio = t/(d²/D). The
+# start values are the curve of 2 h in figs/T1/t1-05-slab-times.py: 22 cm of brick.
+inputs:
+  - key: mat
+    label:
+      en: "Material (1 copper, 2 stainless steel, 3 brick, 4 oak, 5 polystyrene foam)"
+      vi: "Vật liệu (1 đồng, 2 thép không gỉ, 3 gạch, 4 gỗ sồi, 5 xốp polystyren)"
+    min: 1
+    max: 5
+    step: 1
+    start: 3
+  - key: d
+    label:
+      en: "Thickness (cm)"
+      vi: "Bề dày (cm)"
+    min: 2
+    max: 50
+    step: 1
+    start: 22
+  - key: h
+    label:
+      en: "Time (h)"
+      vi: "Thời gian (h)"
+    min: 0
+    max: 48
+    step: 0.5
+    start: 2
+readout:
+  - key: mid
+    label:
+      en: "Temperature in the middle"
+      vi: "Nhiệt độ ở giữa tấm"
+    unit: "°C"
+    digits: 1
+  - key: td
+    label:
+      en: "Time d²/D"
+      vi: "Thời gian d²/D"
+    unit: "h"
+    digits: 2
+say:
+  start:
+    en: "The left face has only now been brought to 40 °C. The rest of the slab is still at 20 °C. Let some time pass."
+    vi: "Mặt trái vừa được đưa lên 40 °C. Phần còn lại của tấm vẫn ở 20 °C. Hãy cho thời gian trôi."
+  skin:
+    en: "Only the part near the left face has warmed. The middle is still at {mid} °C."
+    vi: "Chỉ phần gần mặt trái đã ấm lên. Chính giữa tấm vẫn ở {mid} °C."
+  way:
+    en: "The curve still bends upward, so every place in the slab is warming. The middle is at {mid} °C and will end at 30 °C."
+    vi: "Đường cong còn cong lên, nên mọi chỗ trong tấm đều đang ấm lên. Chính giữa tấm ở {mid} °C và cuối cùng sẽ tới 30 °C."
+  steady:
+    en: "The curve is almost a straight line. The slab has reached its steady state, and as much heat leaves it as enters."
+    vi: "Đường cong gần như là đường thẳng. Tấm đã tới trạng thái dừng, và nhiệt ra bằng nhiệt vào."
+checks:
+  # 22 cm of brick, d²/D = 29.9 h: after 2 h the middle has begun to warm, after 24 h the profile is almost straight
+  - in: {}
+    out: {mid: 23.426355760171024, td: 29.936296296296298, say: way}
+  - in: {h: 0}
+    out: {mid: 20, td: 29.936296296296298, say: start}
+  - in: {h: 0.5}
+    out: {mid: 20.124494139314045, say: skin}
+  - in: {h: 24}
+    out: {mid: 29.99533811671154, say: steady}
+  # 10 cm of copper need a minute and a half, of brick 6.2 h, of oak 21 h
+  - in: {mat: 1, d: 10}
+    out: {mid: 30, td: 0.023823808534220007, say: steady}
+  - in: {d: 10}
+    out: {td: 6.185185185185187}
+  - in: {mat: 4, d: 10}
+    out: {td: 21.238970588235297}
