@@ -52,7 +52,7 @@ The tap of the finger starts the clock at the height $H$ of the table, and the l
 $$ \bar{t} = t_\mathrm{f} + \frac{2 h_\mathrm{p} - H}{c_\text{s}} , $$ {#eq:sys-phone-height}
 where $t_\mathrm{f}$ is the true time of fall. The reading is a straight line in $h_\mathrm{p}$ with the slope $2/c_\text{s}$. At $h_\mathrm{p} = H/2$ the two sounds travel equally far, and $\bar{t} = t_\mathrm{f}$.
 
-*Simulated readings.* The readings of this section are simulated readings, not a measurement. They were made as in Chapter 8, for $g = \qty{9.8100}{m/s^2}$, $H = \qty{1.0000}{m}$, $c_\text{s} = \qty{343}{m/s}$ and a scatter of 2 ms. The ten drops with the phone on the table are those of Chapter 8. The times, in s:
+*Simulated readings.* These readings are simulated too, not a measurement. They were made as in Chapter 8, for $g = \qty{9.8100}{m/s^2}$, $H = \qty{1.0000}{m}$, $c_\text{s} = \qty{343}{m/s}$ and a scatter of 2 ms. The ten drops with the phone on the table are those of Chapter 8. The times, in s:
 
 | $h_\mathrm{p}$ | Drops 1 to 10 | $\bar{t}$, ms | $u(\bar{t})$, ms |
 | --- | --- | --- | --- |
@@ -80,6 +80,6 @@ The simulation used $g = \qty{9.8100}{m/s^2}$, which lies 0.85 standard uncertai
 
 ::: check chk:sys-lab
 1. Why does the error of the clock cancel in $k$ but not in $T_0$?
-2. Where must the phone be for the two sounds to cancel, and why is $t_\mathrm{f}$ from the line better than the mean of the drops there?
+2. Where must the phone be for the two sounds to cancel? Why is $t_\mathrm{f}$ from the line better than the mean of the drops there?
 3. The slope gave $c_\text{s} = \qty{279.8}{m/s}$. Is that a reason to doubt $g_\text{ball}$?
 :::

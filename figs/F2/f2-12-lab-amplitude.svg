@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.35pt" height="140.96pt" viewBox="0 0 367.35 140.96">
-<!-- figure f2-12-lab-amplitude from figs/F2/f2-12-lab-amplitude.py, function amplitude; no label -->
-<metadata id="m3-figure">{"name": "f2-12-lab-amplitude", "source": "figs/F2/f2-12-lab-amplitude.py", "function": "amplitude", "labels": [], "sha256": "10773bea2ff8210240b480f1cd9fc8930c2c5fdc7b5d25ed6386e1de5c47ed12", "alt": "Two panels against the square of the amplitude in square radians, from 0 to 0.27. (a) The period in seconds, from 1.795 to 1.830. Five dots at 0.01, 0.04, 0.09, 0.16 and 0.25 rise from 1.7997 to 1.8277 and lie on a straight line that starts near 1.7986 at zero. (b) The residuals from the line in milliseconds, from minus 1.2 to plus 1.2, five dots within 0.5 of zero with vertical bars that grow from 0.17 at the left to 0.67 at the right. A dashed line marks zero."}</metadata>
+<!-- figure f2-12-lab-amplitude from figs/F2/f2-12-lab-amplitude.py, function amplitude; fig:sys-lab-amplitude -->
+<metadata id="m3-figure">{"name": "f2-12-lab-amplitude", "source": "figs/F2/f2-12-lab-amplitude.py", "function": "amplitude", "labels": ["fig:sys-lab-amplitude"], "sha256": "551ba46e4edd3f0f1e262ac52283beefd6262c869b2ed8dd4129a8a26f4c396b", "alt": "Two panels against the square of the amplitude in square radians, from 0 to 0.27. (a) The period in seconds, from 1.795 to 1.830. Five dots at 0.01, 0.04, 0.09, 0.16 and 0.25 rise from 1.7997 to 1.8277 and lie on a straight line that starts near 1.7986 at zero. (b) The residuals from the line in milliseconds, from minus 1.2 to plus 1.2, five dots within 0.5 of zero with vertical bars that grow from 0.17 at the left to 0.67 at the right. A dashed line marks zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

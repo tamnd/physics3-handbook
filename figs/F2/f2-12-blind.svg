@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.68pt" height="44.31pt" viewBox="0 0 368.68 44.31">
-<!-- figure f2-12-blind from figs/F2/f2-12-blind.py, function blind; no label -->
-<metadata id="m3-figure">{"name": "f2-12-blind", "source": "figs/F2/f2-12-blind.py", "function": "blind", "labels": [], "sha256": "bff75ad573d7f5b4a3b5c1aef16649c368b1787ce620e8b42b6087c60e5fd45d", "alt": "A horizontal arrow pointing right, labelled time, with six marks. From left to right they are labelled plan the analysis, add a secret offset, corrections and checks, freeze, remove the offset, and publish, the labels alternately below and above the arrow. A shaded band along the arrow runs from the mark add a secret offset to the mark remove the offset and is labelled result hidden."}</metadata>
+<!-- figure f2-12-blind from figs/F2/f2-12-blind.py, function blind; fig:sys-blind -->
+<metadata id="m3-figure">{"name": "f2-12-blind", "source": "figs/F2/f2-12-blind.py", "function": "blind", "labels": ["fig:sys-blind"], "sha256": "bff75ad573d7f5b4a3b5c1aef16649c368b1787ce620e8b42b6087c60e5fd45d", "alt": "A horizontal arrow pointing right, labelled time, with six marks. From left to right they are labelled plan the analysis, add a secret offset, corrections and checks, freeze, remove the offset, and publish, the labels alternately below and above the arrow. A shaded band along the arrow runs from the mark add a secret offset to the mark remove the offset and is labelled result hidden."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

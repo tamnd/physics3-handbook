@@ -5,7 +5,7 @@ title: Misconceptions
 Systematic errors hide in the parts of a measurement that look finished. Six wrong ideas about them turn up in lab reports and in the history of the constants. Each comes here with the evidence of this chapter that settles it, and together they answer the Predict.
 
 ::: misconception mis:sys-more-readings (More readings reduce a systematic error)
-The mean of $n$ readings tends to $\mu + b$, not to $\mu$ (@sec:sys-what). This answers the first question of the Predict: a scale that reads 0.25 g too high still does so in the mean of a thousand readings. More readings shrink only the random part, as $\sigma/\sqrt{n}$. In @fig:sys-offset the mean of 1000 readings of the tape in the sun settles near $b = \qty{-4.908}{mm}$, and its narrow band never reaches zero. Only a correction, a better instrument or a change of method removes $b$.
+The mean of $n$ readings tends to $\mu + b$, not to $\mu$ (@sec:sys-what). This answers the first question of the Predict. A scale that reads 0.25 g too high still does so in the mean of a thousand readings. More readings shrink only the random part, as $\sigma/\sqrt{n}$. In @fig:sys-offset the mean of 1000 readings of the tape in the sun settles near $b = \qty{-4.908}{mm}$, and its narrow band never reaches zero. Only a correction, a better instrument or a change of method removes $b$.
 :::
 
 ::: misconception mis:sys-covers (A stated uncertainty covers the true value about two times in three)
@@ -25,5 +25,5 @@ A correction is an estimate, and its uncertainty enters the budget like any othe
 :::
 
 ::: misconception mis:sys-kind (An error is random or systematic by its nature)
-The same effect can be either, depending on the measurement. The class of a steel tape varies from tape to tape, so over many tapes it is random. For one tape it is the same in every reading, so it is systematic. In the lab it enters $\ell$, $d$ and $H$ alike, and it makes the two values of $g$ correlate (@sec:sys-amplitude-lab). For this reason the GUM sorts the uncertainties by how they are evaluated, Type A or Type B, and not by the kind of error [@jcgm2008gum]. Ask which readings an effect is common to, and treat it as a covariance there.
+The same effect can be either, depending on the measurement. The class of a steel tape varies from tape to tape, so over many tapes it is random. For one tape it is the same in every reading, so it is systematic. In the lab it enters $\ell$, $d$ and $H$ alike, and it makes the two values of $g$ correlate (@sec:sys-amplitude-lab). For this reason the GUM sorts the uncertainties by how they are evaluated, Type A or Type B [@jcgm2008gum]. It does not sort them by the kind of error. Ask which readings an effect is common to, and treat it as a covariance there.
 :::

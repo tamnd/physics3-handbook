@@ -186,6 +186,9 @@ symbols:
     concept: coulomb-constant
     volume: E1
     local:
+      # F2 chapter 12, Systematic errors and the history of constants
+      - scope: F2/12-systematic-errors
+        meaning: 'the coefficient of $\theta_0^2$ in the period of a pendulum, $1/16$ in theory'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the ratio of uranium-238 to uranium-235'
@@ -7944,6 +7947,14 @@ symbols:
   - latex: 'R_\mathrm{K}'
     macro: 'R_\mathrm{K}'
     meaning: 'the von Klitzing constant $h/e^2$'
+    volume: F2
+  - latex: '\tau_\mathrm{n}'
+    macro: '\tau_\mathrm{n}'
+    meaning: 'the mean life of the free neutron'
+    volume: F2
+  - latex: 'h_\mathrm{p}'
+    macro: 'h_\mathrm{p}'
+    meaning: 'the height of the phone above the floor'
     volume: F2
   # B1 chapter 8, Water at small scales
   - latex: '\ell_\mathrm{c}'

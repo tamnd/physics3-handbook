@@ -1,0 +1,11 @@
+# The labels of figs/F2/f2-12-neutron-methods.py in Vietnamese.
+'$\text{(a)}$': '$\text{(a)}$'
+'$\text{(b)}$': '$\text{(b)}$'
+'$\text{neutrons}$': '$\text{nơtron}$'
+'$\text{store for } t\text{, then count}$': '$\text{giữ trong } t\text{, rồi đếm}$'
+'$\text{loss}$': '$\text{mất mát}$'
+'$\text{neutron beam}$': '$\text{chùm nơtron}$'
+'$\text{proton trap}$': '$\text{bẫy proton}$'
+'$\text{proton detector}$': '$\text{đầu dò proton}$'
+'$\text{neutron monitor}$': '$\text{bộ giám sát nơtron}$'
+'Two schematics side by side. (a) A bowl drawn as three walls, open at the top, holds eight dots labelled neutrons. The words store for t, then count sit above it. A grey arrow leaves through the right wall, labelled loss. (b) A long horizontal arrow labelled neutron beam passes from left to right through a rectangle labelled proton trap. An arrow goes up from the rectangle to a small box labelled proton detector. Further right the beam crosses a thin vertical bar labelled neutron monitor.': 'Hai sơ đồ đặt cạnh nhau. (a) Một cái bình vẽ bằng ba thành, hở phía trên, chứa tám chấm có nhãn nơtron. Dòng chữ giữ trong t, rồi đếm nằm phía trên nó. Một mũi tên xám đi ra qua thành bên phải, có nhãn mất mát. (b) Một mũi tên nằm ngang dài có nhãn chùm nơtron đi từ trái sang phải qua một hình chữ nhật có nhãn bẫy proton. Một mũi tên đi lên từ hình chữ nhật tới một hộp nhỏ có nhãn đầu dò proton. Xa hơn về bên phải, chùm tia cắt một thanh thẳng đứng mảnh có nhãn bộ giám sát nơtron.'

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.14pt" height="164.31pt" viewBox="0 0 378.14 164.31">
-<!-- figure f2-12-lab-sound from figs/F2/f2-12-lab-sound.py, function sound; no label -->
-<metadata id="m3-figure">{"name": "f2-12-lab-sound", "source": "figs/F2/f2-12-lab-sound.py", "function": "sound", "labels": [], "sha256": "8b79520b1889895482d5415c95690d2a0d1a64c115d75877a9aa7bbb9455a23b", "alt": "Time in milliseconds, from 440 to 460, against the height of the phone in metres, from 0 to 1. At each of the heights 0, 0.5 and 1 ten small grey dots to the left spread over a few milliseconds, and a coloured dot with a short bar marks their mean: 447.1, 451.2 and 454.3. A straight line rises through the three means. A dashed vertical line at 0.5 is labelled H over 2, and a hollow circle on the line there marks 450.9."}</metadata>
+<!-- figure f2-12-lab-sound from figs/F2/f2-12-lab-sound.py, function sound; fig:sys-lab-sound -->
+<metadata id="m3-figure">{"name": "f2-12-lab-sound", "source": "figs/F2/f2-12-lab-sound.py", "function": "sound", "labels": ["fig:sys-lab-sound"], "sha256": "60e15f8939d2b0b28f342f505cb858edc664bc24f81bc597c4848c56ae8ae8d8", "alt": "Time in milliseconds, from 440 to 460, against the height of the phone in metres, from 0 to 1. At each of the heights 0, 0.5 and 1 ten small grey dots to the left spread over a few milliseconds, and a coloured dot with a short bar marks their mean: 447.1, 451.2 and 454.3. A straight line rises through the three means. A dashed vertical line at 0.5 is labelled H over 2, and a hollow circle on the line there marks 450.9."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

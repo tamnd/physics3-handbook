@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.62pt" height="186.61pt" viewBox="0 0 374.62 186.61">
 <!-- figure f2-12-exr-tails from figs/F2/f2-12-exr-tails.py, function exr_tails; fig:sys-exr-tails -->
-<metadata id="m3-figure">{"name": "f2-12-exr-tails", "source": "figs/F2/f2-12-exr-tails.py", "function": "exr_tails", "labels": ["fig:sys-exr-tails"], "sha256": "f70826b89cb52a5192bdb9de9ebb3f4f0441ec9a7c4567c6dac182d5d69ab3a4", "sidecar": "eb83963463dce3703aba366c0b3fe70fad7bfb9109bbec98e1efd09416074a17", "alt": "A plot of the chance of a disagreement larger than z against z from 0 to 10, on a scale of powers of ten from 10 to the minus 24 up to 1. Five dots, labelled constants, lie at 0.42, 0.22, 0.14, 0.078 and 0.029 for z equal to 1, 2, 3, 5 and 10; they fall slowly. A curve labelled normal starts at 1 and falls to 10 to the minus 23 at z equal to 10."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-exr-tails", "source": "figs/F2/f2-12-exr-tails.py", "function": "exr_tails", "labels": ["fig:sys-exr-tails"], "sha256": "c346bbb7e1893c6391f7be69083683fbb9ded919e62cc689930c72974d714211", "sidecar": "eb83963463dce3703aba366c0b3fe70fad7bfb9109bbec98e1efd09416074a17", "alt": "A plot of the chance of a disagreement larger than z against z from 0 to 10, on a scale of powers of ten from 10 to the minus 24 up to 1. Five dots, labelled constants, lie at 0.42, 0.22, 0.14, 0.078 and 0.029 for z equal to 1, 2, 3, 5 and 10; they fall slowly. A curve labelled normal starts at 1 and falls to 10 to the minus 23 at z equal to 10."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

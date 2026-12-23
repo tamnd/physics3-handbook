@@ -73,7 +73,20 @@ From 1990 to 2019 voltages were measured in terms of $K_\mathrm{J\text{-}90} = \
 ## The neutron, blind analysis and the lab
 
 ::: exercise exr:sys-neutron-drop {level=2 kind=data}
-The eight bottle results of @sec:sys-neutron, in s, with $u$ as there: GONZALEZ 21 $877.75 \pm 0.339$, EZHOV 18 $878.3 \pm 1.887$ [@ezhov2018], PATTIE 18 $877.7 \pm 0.767$, SEREBROV 18 $881.5 \pm 0.922$ [@serebrov2018], ARZUMANOV 15 $880.2 \pm 1.2$, STEYERL 12 $882.5 \pm 2.052$, PICHLMAIER 10 $880.7 \pm 1.769$ and SEREBROV 05 $878.5 \pm 0.762$ [@serebrov2005]. (a) Leave out SEREBROV 18, which adds most to $\chi^2$. Find the weighted mean of the other seven, its $u$, $\chi^2$ and the Birge ratio. (b) Test the new mean against the beams, $887.966 \pm 2.038$ s. (c) Is it fair to leave out a result because it adds most to $\chi^2$?
+The eight bottle results of @sec:sys-neutron are below, with $u$ as there [@navas2024; @serebrov2018; @ezhov2018; @serebrov2005].
+
+| Result | $\tau_\mathrm{n}$, s | $u$, s |
+| --- | --- | --- |
+| GONZALEZ 21 | 877.75 | 0.339 |
+| EZHOV 18 | 878.3 | 1.887 |
+| PATTIE 18 | 877.7 | 0.767 |
+| SEREBROV 18 | 881.5 | 0.922 |
+| ARZUMANOV 15 | 880.2 | 1.200 |
+| STEYERL 12 | 882.5 | 2.052 |
+| PICHLMAIER 10 | 880.7 | 1.769 |
+| SEREBROV 05 | 878.5 | 0.762 |
+
+(a) Leave out SEREBROV 18, which adds most to $\chi^2$. Find the weighted mean of the other seven, its $u$, $\chi^2$ and the Birge ratio. (b) Test the new mean against the beams, $887.966 \pm 2.038$ s. (c) Is it fair to leave out a result because it adds most to $\chi^2$?
 :::
 
 ::: exercise exr:sys-phone-height {level=2 kind=derivation}

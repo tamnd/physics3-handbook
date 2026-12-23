@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/exercises.md
-source_hash: "3e9076d5"
+source_hash: "0b6f0883"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Sai số hệ thống và cách tìm chúng
 
 ::: exercise exr:sys-predict-check {level=1 kind=context}
-Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Trung bình của một nghìn số đọc có loại bỏ được một sai số giống nhau trong mọi số đọc không? (b) Khoảng của Michelson năm 1879 có chứa tốc độ ánh sáng ngày nay không? (c) Các giá trị khuyến nghị của các hằng số có nằm trong các khoảng trước đó của chúng không?
+Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Trung bình của một nghìn số đọc có loại bỏ được một sai số giống nhau trong mọi số đọc không? (b) Khoảng của Michelson năm 1879 có chứa tốc độ ánh sáng ngày nay không? (c) Các giá trị khuyến nghị của các hằng số có nằm trong các khoảng trước đó của chúng không? (d) Sự khớp với giá trị được chấp nhận có cho thấy một kết quả không có sai số hệ thống không?
 :::
 
 ::: exercise exr:sys-mse {level=2 kind=derivation}
@@ -72,4 +72,31 @@ Hai phép đo của cùng một hằng số chênh nhau hơn $z$ thường đế
 
 ::: exercise exr:sys-kj {level=2 kind=computation}
 Từ 1990 đến 2019, điện áp được đo theo $K_\mathrm{J\text{-}90} = \qty{483597.9}{GHz/V}$, và điện trở theo $R_\mathrm{K\text{-}90} = \qty{25812.807}{\Omega}$. Từ 2019, SI cho $K_\mathrm{J} = 2e/h = \qty{483597.848}{GHz/V}$ tới chín chữ số. (a) Một dãy Josephson cho $V = nf/K_\mathrm{J}$. Một pin được gán $1{,}018\,000\,00$ V theo giá trị quy ước. Điện áp của nó trong SI là bao nhiêu? (b) $R_\mathrm{K\text{-}90}$ quy ước nhỏ hơn giá trị đúng 1,78 phần $10^8$. Một công suất $V^2/R$ đo bằng cả hai giá trị quy ước đã đổi bao nhiêu phần vào năm 2019? (c) Vì sao các phòng thí nghiệm giữ các giá trị quy ước suốt 29 năm, dù họ biết chúng không chính xác?
+:::
+
+## Nơtron, phân tích mù và bài thực hành
+
+::: exercise exr:sys-neutron-drop {level=2 kind=data}
+Tám kết quả bình chứa của @sec:sys-neutron được cho dưới đây, với $u$ như ở đó [@navas2024; @serebrov2018; @ezhov2018; @serebrov2005].
+
+| Kết quả | $\tau_\mathrm{n}$, s | $u$, s |
+| --- | --- | --- |
+| GONZALEZ 21 | 877,75 | 0,339 |
+| EZHOV 18 | 878,3 | 1,887 |
+| PATTIE 18 | 877,7 | 0,767 |
+| SEREBROV 18 | 881,5 | 0,922 |
+| ARZUMANOV 15 | 880,2 | 1,200 |
+| STEYERL 12 | 882,5 | 2,052 |
+| PICHLMAIER 10 | 880,7 | 1,769 |
+| SEREBROV 05 | 878,5 | 0,762 |
+
+(a) Bỏ SEREBROV 18 ra, kết quả đóng góp nhiều nhất vào $\chi^2$. Tìm giá trị trung bình có trọng số của bảy kết quả còn lại, $u$ của nó, $\chi^2$ và tỉ số Birge. (b) Kiểm tra giá trị trung bình mới với các chùm tia, $887{,}966 \pm 2{,}038$ s. (c) Bỏ một kết quả ra vì nó đóng góp nhiều nhất vào $\chi^2$ có công bằng không?
+:::
+
+::: exercise exr:sys-phone-height {level=2 kind=derivation}
+(a) Suy ra @eq:sys-phone-height cho một điện thoại ở độ cao $h_\mathrm{p}$ trên đường rơi. (b) Điện thoại của Chương 8 nằm trên bàn, tại $h_\mathrm{p} = H = \qty{1.000}{m}$. Mỗi thời gian dài quá bao nhiêu, với $c_\text{s} = \qty{343}{m/s}$? (c) Trong bài thực hành, điện thoại đặt cách đường rơi 20 cm về một bên, ở độ cao $H/2$. Hai âm thanh có còn đi xa như nhau không?
+:::
+
+::: exercise exr:sys-blind-plan {level=2 kind=context}
+Hãy lập kế hoạch một phân tích mù cho Phần A của bài thực hành. Một người bạn cộng một số bí mật $\delta$, giữa $-5$ và $+5$ ms, vào cả năm chu kì trung bình trước khi bạn thấy chúng. (a) Những kết quả nào của Phần A thay đổi, và thay đổi nhiều nhất bao nhiêu? Hãy xét $T_0$, hệ số góc, $k$ và $g$. (b) Bạn còn có thể làm những phép kiểm tra nào? (c) Khi nào bạn nên hỏi người bạn giá trị $\delta$?
 :::
