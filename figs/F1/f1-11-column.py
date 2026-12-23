@@ -6,7 +6,7 @@ larger than the yield stress sigma_y, the rock under the base flows out to the s
 from phb.figlib import WIDE, figure, style, tint
 
 X0, X1 = 1.7, 2.5                                  # the sides of the column
-YG, YT = 0.8, 2.6                                  # the ground and the top of the column
+YG, YT = 0.95, 2.6                                 # the ground and the top of the column
 
 ALT = ("A tall rectangle of rock in light brown stands on a wide band of ground, also light brown. A double arrow at "
        "the left of the rectangle, from the ground to its top, is marked h. An arrow at the right points down, marked "
@@ -17,7 +17,7 @@ ALT = ("A tall rectangle of rock in light brown stands on a wide band of ground,
 
 @figure("f1-11-column", size=(WIDE, 2.9), alt=ALT)
 def column(c):
-    c.polygon([(0.3, 0.2), (3.9, 0.2), (3.9, YG), (0.3, YG)], fill=tint("series2", 0.82), color=None)
+    c.polygon([(0.3, 0.06), (3.9, 0.06), (3.9, YG), (0.3, YG)], fill=tint("series2", 0.82), color=None)
     c.path([(0.3, YG), (3.9, YG)], color="series2", width=0.8)
     c.polygon([(X0, YG), (X1, YG), (X1, YT), (X0, YT)], fill=tint("series2", 0.68), color="series2", width=0.8)
     c.arrow((X0 - 0.2, YG), (X0 - 0.2, YT), both=True, width=style.CTRL)
