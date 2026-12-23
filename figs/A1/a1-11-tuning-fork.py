@@ -1,9 +1,9 @@
-"""A1, Chapter 11, fig:hub-tuning-fork. The tuning fork of Hubble's classes of galaxies (hubble1926; the fork as he
-drew it in 1936), a sketch. The handle holds the ellipticals E0, E3 and E7, ovals with b/a = 1 - n/10, so 1, 0.7
-and 0.3. At the fork sits S0, a disc with a large bulge and no arms. The upper prong holds the spirals Sa, Sb and Sc,
-the lower one the barred spirals SBa, SBb and SBc: from a to c the bulge shrinks and the arms open out and grow
-patchy. The irregulars, Irr, stand apart. The arms are logarithmic spirals r = r0 exp(k theta), with k = 0.18, 0.30
-and 0.45 for a, b and c.
+"""A1, Chapter 11, fig:hub-tuning-fork. The tuning fork of Hubble's classes of galaxies (hubble1926; the fork shape
+that Hubble gave them later), a sketch. The handle holds the ellipticals E0, E3 and E7, ovals with b/a = 1 - n/10,
+so 1, 0.7 and 0.3. At the fork sits S0, a disc with a large bulge and no arms. The upper prong holds the spirals Sa,
+Sb and Sc, the lower one the barred spirals SBa, SBb and SBc: from a to c the bulge shrinks and the arms open out
+and grow patchy. The irregulars, Irr, stand apart. The arms are logarithmic spirals r = r0 exp(k theta), with k =
+0.18, 0.30 and 0.45 for a, b and c.
 """
 
 import math

@@ -1,14 +1,13 @@
 """A1, Chapter 11, fig:hub-finder. A chart for finding the Andromeda Galaxy: the stars brighter than V = 4.6 within
-28 degrees of M31 from the Bright Star Catalogue (hoffleit1991), and the places of M31 and M33 of McConnachie (2012),
-data/A1/andromeda-field. The gnomonic projection about RA 14 degrees, Dec 46 degrees, north up and east to the left,
-as the sky looks to a person who faces it with the chart held up. The size of a dot grows with the brightness of
-the star.
+28 degrees of M31 from the Bright Star Catalogue (hoffleit1991), and the places of M31 and M33 of McConnachie
+(2012), data/A1/andromeda-field. The gnomonic projection about RA 14 degrees, Dec 46 degrees, north up and east to
+the left, as the sky looks to a person who faces it with the chart held up. The size of a dot grows with the
+brightness of the star.
 
 The lines join the W of Cassiopeia (beta, alpha, gamma, delta, epsilon Cas), the chain of Andromeda (Alpheratz,
-delta, Mirach and gamma And), and the two steps from Mirach through mu And to nu And, with M31 1.3 degrees beyond
-nu And. The oval of M31 is 3 by 1 degrees at the position angle 38 degrees, the size of the part seen with
-binoculars from a dark place. The program checks that M31 lies within 1.5 degrees of nu And and 7.7 degrees
-from Mirach, as the lab says.
+delta, Mirach and gamma And), and the two steps from Mirach through mu And to nu And, with M31 1.3 degrees beyond nu
+And. The ovals of M31 and M33 are sketches of their shapes, not measured sizes. The program checks that M31 lies
+within 1.5 degrees of nu And and 7.7 degrees from Mirach, as the lab says.
 """
 
 import math
