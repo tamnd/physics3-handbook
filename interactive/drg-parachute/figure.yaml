@@ -55,7 +55,7 @@ readout:
   - key: vt2
     label:
       en: "<var>v</var><sub><var>t</var></sub>, parachute open"
-      vi: "<var>v</var><sub><var>t</var></sub>, dù mở"
+      vi: "<var>v</var><sub><var>t</var></sub>, dù đã mở"
     unit: "m/s"
     digits: 2
 say:

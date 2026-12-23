@@ -2,7 +2,7 @@
 title: Raindrops and parachutes
 ---
 
-The chapter opening asked how fast a raindrop falls. With no air, a drop from a cloud \qty{1}{km} up would land at about \qty{140}{m/s}. Real drops land at a few metres per second, at their terminal speeds. This section uses the model of @sec:drg-terminal on three falls: a stack of paper cases, real raindrops, and a skydiver whose parachute opens.
+The chapter opening asked how fast a raindrop falls. With no air, a drop from a cloud \qty{1}{km} up would land at about \qty{140}{m/s}. Real drops land at less than \qty{10}{m/s}, at their terminal speeds. This section uses the model of @sec:drg-terminal on three falls: a stack of paper cases, real raindrops, and a skydiver whose parachute opens.
 
 ## Four cases against one
 
