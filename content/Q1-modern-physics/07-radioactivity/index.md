@@ -12,7 +12,7 @@ The question of this chapter: no one can say when one nucleus of radon will deca
 
 The answer is that each nucleus has the same chance to decay in each second, whatever its age. From that one assumption follow the exponential law of decay, the half-life and the scatter of the counts in a detector. The rule for one nucleus is a chance. The law for many nuclei is exact enough to date a rock that is billions of years old.
 
-Section 1 sorts the rays into alpha, beta and gamma by their charge and their range, and writes a decay as an equation (@sec:dcy-three-rays). Section 2 derives the decay law from a constant chance per second and fits it to Rutherford's data of 1900 (@sec:dcy-decay-law). Section 3 counts the decays in short intervals and tests the Poisson law on the counts of 1910 (@sec:dcy-poisson). Section 4 follows chains of decays, and Section 5 finds the energy of a decay from the masses. Section 6 dates rocks and bones. In the lab of Section 7 you count the background radiation of your room, and Section 8 collects six misconceptions.
+Section 1 sorts the rays into alpha, beta and gamma by their charge and their range, and writes a decay as an equation (@sec:dcy-three-rays). Section 2 derives the decay law from a constant chance per second and fits it to Rutherford's data of 1900 (@sec:dcy-decay-law). Section 3 counts the decays in short intervals and tests the Poisson law on the counts of 1910 (@sec:dcy-poisson). Section 4 follows chains of decays (@sec:dcy-chains), and Section 5 finds the energy of a decay from the masses (@sec:dcy-energy). Section 6 dates rocks and bones (@sec:dcy-dating). In the lab of Section 7 you count the background radiation of your room, and Section 8 collects six misconceptions.
 
 ## Goals
 

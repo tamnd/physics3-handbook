@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/07-radioactivity/notes.md
-source_hash: "31662647"
+source_hash: "402910d4"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,6 +18,8 @@ Năm 1902 và 1903, ở Đại học McGill tại Montreal, Rutherford và Frede
 
 Bateman giải xong các chuỗi phân rã năm 1910 [@bateman1910], cũng là năm ông viết ghi chú về định luật Poisson. Năm 1928, Gamow giải thích quy tắc Geiger và Nuttall bằng hiệu ứng đường hầm [@gamow1928]. Ronald Gurney và Edward Condon cũng tìm ra cách giải thích ấy cùng lúc. Frederick Reines được trao chung giải Nobel vật lí năm 1995 nhờ việc phát hiện neutrino. Clyde Cowan đã mất từ năm 1974.
 
+Willard Libby đo những tuổi cacbon phóng xạ đầu tiên vào năm 1949, trên gỗ lấy từ các lăng mộ Ai Cập đã biết niên đại. Ông nhận giải Nobel hoá học năm 1960. Trong lúc đo chì của các thiên thạch, Clair Patterson phát hiện ra rằng chì trong không khí của phòng thí nghiệm làm hỏng các mẫu của ông. Ông xây dựng một phòng sạch, rồi tiếp tục chứng tỏ rằng chì trong xăng đã lan ra khắp thế giới. Công trình của ông góp phần chấm dứt việc dùng xăng pha chì.
+
 ## Ứng dụng ngày nay
 
 Thiết bị báo khói chứa một nguồn americi 241. Tia alpha của nguồn làm không khí trong một buồng nhỏ dẫn điện, còn khói làm giảm dòng điện. Các nguồn coban 60 chữa khối u bằng tia gamma, và bệnh viện cho bệnh nhân dùng iot 131 để điều trị tuyến giáp. Bác sĩ lập kế hoạch cho từng liều bằng @eq:dcy-decay-law, vì độ phóng xạ giảm dần trong lúc nguồn nằm chờ trong kho.
@@ -30,9 +32,13 @@ Bệnh viện dùng cân bằng nhất thời hằng ngày. Một máy chiết c
 
 Ở nhiều nước, radon là nguyên nhân thứ hai gây ung thư phổi, sau thuốc lá [@who2009]. Để đo radon trong nhà, người ta đặt một máy dò nhỏ trong phòng vài ngày hoặc vài tháng. Máy cho biết độ phóng xạ trung bình của radon trong mỗi mét khối không khí.
 
+Ngày nay các phòng thí nghiệm đếm trực tiếp các nguyên tử cacbon 14 bằng máy khối phổ gia tốc, và chỉ cần một miligam cacbon là đủ. Bác sĩ cân nhắc mỗi lần chụp với liều mà nó gây ra: theo @fig:dcy-doses, một lần chụp CT ngực cho liều xấp xỉ ba năm phông nền tự nhiên.
+
 ## Sách khác
 
 Krane trình bày định luật phóng xạ, độ phóng xạ và ba loại phân rã ở mức của chương này [@krane2019]. Eisberg và Resnick nói thêm về lí thuyết phân rã alpha và phân rã beta [@eisberg1985]. Knoll là cuốn sách chuẩn về máy dò, và chương về thống kê số đếm trong sách của ông đi xa hơn @sec:dcy-poisson [@knoll2000]. F2 trình bày định luật Poisson và phép kiểm định $\chi^2$ như những công cụ phân tích số liệu (@sec:dis-poisson).
+
+A1 dùng cùng đường đẳng thời của Patterson để tìm tuổi của Mặt Trời (@sec:str-energy-source).
 
 ## Thảo luận
 
@@ -44,7 +50,9 @@ Krane trình bày định luật phóng xạ, độ phóng xạ và ba loại ph
 - Giá trị $\chi^2$ bằng 12,96 với 10 bậc tự do không chứng minh chắc chắn rằng các phân rã là ngẫu nhiên. Nếu $\chi^2$ bằng 40 thì kết quả ấy có thể cho Rutherford biết điều gì?
 - Radon là khí hiếm. Vì sao điều đó khiến radon, chứ không phải radi, là mắt xích nguy hiểm của họ urani?
 - Ellis và Wooster đo nhiệt, không đo electron. Vì sao nhiệt lượng kế là dụng cụ đúng để tìm xem năng lượng của phân rã beta đi đâu?
+- Tuổi cacbon phóng xạ được tính ngược từ năm 1950, chứ không phải từ hôm nay. Điều gì đã xảy ra với cacbon 14 trong khí quyển sau năm 1950 khiến việc chọn một năm cố định trở nên hữu ích?
+- Đường đẳng thời của Patterson giả thiết rằng trong hàng tỉ năm không có chì hay urani nào đi vào hoặc đi ra. Một thiên thạch đã mất một ít chì sẽ làm đường thẳng thay đổi thế nào?
 
 ## Đi tiếp đến đâu
 
-Chương này đã gọi tên ba loại tia, thiết lập định luật phóng xạ và kiểm tra tính ngẫu nhiên của từng phân rã riêng lẻ. Sau đó chương lần theo các hạt nhân con của một phân rã dọc xuống chuỗi phân rã, và tìm năng lượng của mỗi phân rã từ các khối lượng trong AME2020. Các mục tiếp theo dùng định luật phóng xạ làm đồng hồ. Chương 8 đặt các electron lên những quỹ đạo quanh hạt nhân. Các tập sau xem phân rã alpha là một hiệu ứng đường hầm, và phân rã beta là một tác dụng của tương tác yếu.
+Chương này đã gọi tên ba loại tia, thiết lập định luật phóng xạ và kiểm tra tính ngẫu nhiên của từng phân rã riêng lẻ. Sau đó chương lần theo các hạt nhân con của một phân rã dọc xuống chuỗi phân rã, và tìm năng lượng của mỗi phân rã từ các khối lượng trong AME2020. Trong @sec:dcy-dating, định luật phóng xạ trở thành đồng hồ cho xương, dung nham và thiên thạch, và ta đặt ra các đơn vị đo liều bức xạ. Chương 8 đặt các electron lên những quỹ đạo quanh hạt nhân. Các tập sau xem phân rã alpha là một hiệu ứng đường hầm, và phân rã beta là một tác dụng của tương tác yếu.

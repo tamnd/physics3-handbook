@@ -835,6 +835,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the scale height
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the equivalent dose'
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -5455,6 +5458,34 @@ symbols:
     macro: 'K_\alpha'
     meaning: 'the kinetic energy of the alpha particle'
     volume: Q1
+  - latex: 'A_0'
+    macro: 'A_0'
+    meaning: 'the activity per gram of living carbon'
+    volume: Q1
+  - latex: '\lambda_{\mathrm{e}}'
+    macro: '\lambda_{\mathrm{e}}'
+    meaning: 'the decay constant of the branch of potassium-40 to argon-40'
+    volume: Q1
+  - latex: 'N_{\mathrm{K}}'
+    macro: 'N_{\mathrm{K}}'
+    meaning: 'the number of nuclei of potassium-40 left'
+    volume: Q1
+  - latex: 'N_{\mathrm{Ar}}'
+    macro: 'N_{\mathrm{Ar}}'
+    meaning: 'the number of atoms of argon-40 made by decay'
+    volume: Q1
+  - latex: '\lambda_{235}'
+    macro: '\lambda_{235}'
+    meaning: 'the decay constant of uranium-235'
+    volume: Q1
+  - latex: '\lambda_{238}'
+    macro: '\lambda_{238}'
+    meaning: 'the decay constant of uranium-238'
+    volume: Q1
+  - latex: 'w_R'
+    macro: 'w_R'
+    meaning: 'the radiation weighting factor'
+    volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -5820,6 +5851,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the diameter of the objective'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the absorbed dose'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -5846,6 +5880,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the length term of the maximum permissible error of a tape
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the ratio of lead-207 to lead-204 at the start'
   - latex: 'b_1'
     macro: 'b_1'
     meaning: a coefficient of a calibration
@@ -5864,6 +5901,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the constant term of the maximum permissible error of a tape
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the ratio of lead-206 to lead-204 at the start'
   - latex: 'l_\mathrm{P}'
     macro: 'l_\mathrm{P}'
     meaning: the Planck length

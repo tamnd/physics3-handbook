@@ -4812,6 +4812,31 @@
   dim: M L^2 T^-2
   unit: J
   home: Q1/07-radioactivity
+- symbol: 'D'
+  name: absorbed dose
+  dim: L^2 T^-2
+  unit: Gy
+  home: Q1/07-radioactivity
+- symbol: 'H'
+  name: equivalent dose
+  dim: L^2 T^-2
+  unit: Sv
+  home: Q1/07-radioactivity
+- symbol: 'w_R'
+  name: radiation weighting factor
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: 'a_0'
+  name: ratio of lead-206 to lead-204 at the start
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: 'b_0'
+  name: ratio of lead-207 to lead-204 at the start
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
 
 # T1 Thermal Physics
 - symbol: T
