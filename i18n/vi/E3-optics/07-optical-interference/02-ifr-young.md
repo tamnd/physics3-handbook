@@ -1,16 +1,12 @@
 ---
 title: Hai khe Young
 source: content/E3-optics/07-optical-interference/02-ifr-young.md
-source_hash: "7ba80ebf"
+source_hash: "6d9ead01"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy cắt hai khe sát nhau trên miếng giấy bạc và chiếu bút laser qua chúng. Một hàng vạch đỏ chạy ngang bức tường ở xa, lần lượt sáng và tối. Năm 1804, Young tách một chùm ánh sáng Mặt Trời bằng tấm bìa mỏng, và các dạng sau này của thí nghiệm dùng hai khe (@sec:itf-split). Các vạch cách nhau bao xa, và khoảng cách đó cho ta biết gì về ánh sáng? Mục này tìm khoảng vân và xem xét các vân trong ánh sáng trắng và với gương. Sau đó mục theo chân Young khi ông biến những số đo cũ thành bước sóng.
-
-::: safety
-Dùng bút laser loại 2 hoặc thấp hơn, có công suất dưới \qty{1}{mW}. Không bao giờ nhìn vào chùm tia, và không bao giờ chiếu nó vào người, con vật hay xe cộ. Hãy nhìn vết sáng trên tường, không nhìn bút, và để gương và thủy tinh ngoài đường đi của chùm tia.
-:::
+Hãy cắt hai khe sát nhau trên miếng giấy bạc và chiếu bút laser qua chúng. Hãy dùng bút loại 2 hoặc thấp hơn, và không bao giờ nhìn vào chùm tia hay chiếu nó vào người khác. Một hàng vạch đỏ chạy ngang bức tường ở xa, lần lượt sáng và tối. Năm 1804, Young tách một chùm ánh sáng Mặt Trời bằng tấm bìa mỏng, và các dạng sau này của thí nghiệm dùng hai khe (@sec:itf-split). Các vạch cách nhau bao xa, và khoảng cách đó cho ta biết gì về ánh sáng? Mục này tìm khoảng vân và xem xét các vân trong ánh sáng trắng và với gương. Sau đó mục theo chân Young khi ông biến những số đo cũ thành bước sóng.
 
 ## Hai khe
 
