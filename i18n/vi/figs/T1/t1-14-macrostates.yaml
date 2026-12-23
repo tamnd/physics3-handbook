@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-14-macrostates.py in Vietnamese.
+'(a)~4 coins': '(a)~4 đồng xu'
+'(b)~20 coins': '(b)~20 đồng xu'
+'(c)~100 coins': '(c)~100 đồng xu'
+'Three bar charts of the chance against the share of heads from 0 to 1. (a) Four coins: five wide bars, with 0.375 at one half and 0.06 at both ends. (b) Twenty coins: a hill with 0.18 at its top, and nothing to see below 0.2 or above 0.8. (c) One hundred coins: a narrow hill with 0.08 at its top that lies between 0.35 and 0.65.': 'Ba biểu đồ cột cho xác suất theo tỉ lệ mặt ngửa từ 0 tới 1. (a) Bốn đồng xu: năm cột rộng, 0,375 ở một nửa và 0,06 ở hai đầu. (b) Hai mươi đồng xu: một quả đồi có đỉnh 0,18, và không thấy gì ở dưới 0,2 hay trên 0,8. (c) Một trăm đồng xu: một quả đồi hẹp có đỉnh 0,08, nằm giữa 0,35 và 0,65.'

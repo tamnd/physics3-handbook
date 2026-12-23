@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-thermal-physics/14-statistics/summary.md
-source_hash: "00000000"
+source_hash: "7f9b171f"
 translator: agent
 reviewed_by: ""
 ---

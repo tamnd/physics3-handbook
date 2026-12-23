@@ -1,7 +1,7 @@
 ---
 title: Entropy là một phép đếm
 source: content/T1-thermal-physics/14-statistics/02-stt-boltzmann-entropy.md
-source_hash: "00000000"
+source_hash: "4f34a426"
 translator: agent
 reviewed_by: ""
 ---

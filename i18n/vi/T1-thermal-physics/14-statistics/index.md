@@ -1,7 +1,7 @@
 ---
 title: Bước đầu với thống kê
 source: content/T1-thermal-physics/14-statistics/index.md
-source_hash: "00000000"
+source_hash: "3b616456"
 translator: agent
 reviewed_by: ""
 ---

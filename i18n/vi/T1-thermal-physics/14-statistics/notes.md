@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T1-thermal-physics/14-statistics/notes.md
-source_hash: "00000000"
+source_hash: "fe3d187f"
 translator: agent
 reviewed_by: ""
 ---

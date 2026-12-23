@@ -1,7 +1,7 @@
 ---
 title: Tốc độ của các phân tử
 source: content/T1-thermal-physics/14-statistics/03-stt-maxwell-boltzmann.md
-source_hash: "00000000"
+source_hash: "ee7ca8f7"
 translator: agent
 reviewed_by: ""
 ---

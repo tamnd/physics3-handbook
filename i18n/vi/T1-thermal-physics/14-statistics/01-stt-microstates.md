@@ -1,7 +1,7 @@
 ---
 title: Trạng thái vi mô và trạng thái vĩ mô
 source: content/T1-thermal-physics/14-statistics/01-stt-microstates.md
-source_hash: "00000000"
+source_hash: "101edd3f"
 translator: agent
 reviewed_by: ""
 ---
