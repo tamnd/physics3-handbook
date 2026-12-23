@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-12-olbers-sum.py in Vietnamese.
+'$R\;(\mathrm{Gly})$': '$R\;(\text{tỉ năm ánh sáng})$'
+'13.8 Gly': '13,8 tỉ năm ánh sáng'
+'endless': 'vô tận'
+'finite age': 'tuổi hữu hạn'
+'$\log_{10} t\;(\mathrm{yr})$': '$\log_{10} t\;(\text{năm})$'
+'today': 'ngày nay'
+'13.8 Gyr': '13,8 tỉ năm'
+'$t_\mathrm{cover}$': '$t_\text{phủ}$'
+'Two panels. Left: the light of the sky, in units of a millionth of a billionth of the surface brightness of the Sun, against the distance out to which shells of stars are added, from 0 to 40 billion light-years. A dashed straight line rises without end. A solid line follows it to 13.8 billion light-years, at 3.7 units, and stays flat after that: light from farther away has not had time to arrive. Right: the fraction of the sky covered by stars, from 0 to 1, against the age of the universe on a log scale from a thousand to ten to the 26 years. The curve stays at 0 until about ten to the 23 years and rises to 1 near ten to the 25. The age of our universe, 13.8 billion years, is marked far to the left, where the fraction is 4 times ten to the minus 15.': 'Hai khung. Bên trái: độ sáng của bầu trời, theo đơn vị một phần triệu của một phần tỉ độ sáng bề mặt Mặt Trời, theo khoảng cách mà các lớp vỏ sao được cộng vào, từ 0 đến 40 tỉ năm ánh sáng. Một đường thẳng nét đứt tăng mãi không dừng. Một đường liền đi theo nó đến 13,8 tỉ năm ánh sáng, ở 3,7 đơn vị, rồi nằm ngang từ đó: ánh sáng từ xa hơn chưa kịp tới. Bên phải: phần bầu trời bị sao che phủ, từ 0 đến 1, theo tuổi của vũ trụ trên thang logarit từ một nghìn đến mười mũ 26 năm. Đường cong nằm ở 0 cho đến khoảng mười mũ 23 năm rồi tăng lên 1 gần mười mũ 25. Tuổi của vũ trụ chúng ta, 13,8 tỉ năm, được đánh dấu ở xa bên trái, nơi phần bị che là 4 nhân mười mũ trừ 15.'
