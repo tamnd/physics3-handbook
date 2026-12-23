@@ -1,16 +1,14 @@
 /* F1, chapter 10, fig:ssm-profiles. The concentration of sugar above a layer at the bottom of still water, as
-   figs/F1/f1-10-profiles.py: c/c_s = erfc(eta/2) with eta = x/sqrt(D t) and D = 1e-9 m^2/s.
-   On the left against the height x in millimetres, on the right against eta, with the four curves of 1, 4, 16 and
-   64 hours of the still in grey with their dashes. The reader sets the time t and a height x. The profile at t is the
-   curve in the accent on both sides, and a ring marks the height x on it: at x on the left and at eta = x/sqrt(D t)
-   on the right, where all profiles lie on one curve. erfc is the rational form 7.1.26 of Abramowitz and Stegun, to
-   1.5e-7. At the start values, 16 h and 10 mm, the graph is the still with the profile of 16 h in the accent. */
+   figs/F1/f1-10-profiles.py: c/c_s = erfc(eta/2) with eta = x/sqrt(D t) and D = 1e-9 m^2/s. On the left against the
+   height x in millimetres, on the right against eta, with the four curves of 1, 4, 16 and 64 hours of the still in
+   grey with their dashes and a key. The reader sets the time t and a height x. The profile at t is the curve in the
+   accent on both sides, and a ring marks the height x on it: at x on the left and at eta = x/sqrt(D t) on the right,
+   where all profiles lie on one curve. erfc is the rational form 7.1.26 of Abramowitz and Stegun, to 1.5e-7. At the
+   start values, 16 h and 10 mm, the graph is the still with the profile of 16 h in the accent. */
 phbFigure("ssm-collapse", (function () {
   var W = 400, H = 214, L0 = 40, L1 = 190, R0 = 242, R1 = 392, YT = 20, YB = 168, D = 1e-9, TS = [1, 4, 16, 64];
   var DASH = ["", "stroke-dasharray:4 3", "stroke-dasharray:1.2 2;stroke-linecap:round", "stroke-dasharray:5 2 1.2 2"];
-  // the place of the names of the four profiles on the left, in eta, as the still
-  var ELAB = [1.2, 0.9, 1.2, 1.5];
-  function erfc(z) {
+    function erfc(z) {
     var s = 1 / (1 + 0.3275911 * Math.abs(z));
     var y = s * (0.254829592 + s * (-0.284496736 + s * (1.421413741 + s * (-1.453152027 + s * 1.061405429))));
     var r = y * Math.exp(-z * z);
@@ -46,56 +44,13 @@ phbFigure("ssm-collapse", (function () {
     for (var i = 0; i <= 100; i++) pts.push([XR(i / 20), Y(c(i / 20))]);
     return pts;
   }
-  // does the segment from p to q cross the box b = [x0, y0, x1, y1] (Liang and Barsky)
-  function seg(p, q, b) {
-    var t0 = 0, t1 = 1, dx = q[0] - p[0], dy = q[1] - p[1];
-    var pq = [[-dx, p[0] - b[0]], [dx, b[2] - p[0]], [-dy, p[1] - b[1]], [dy, b[3] - p[1]]];
-    for (var i = 0; i < 4; i++) {
-      var u = pq[i][0], w = pq[i][1];
-      if (u === 0) { if (w < 0) return false; continue; }
-      var r = w / u;
-      if (u < 0) { if (r > t1) return false; if (r > t0) t0 = r; }
-      else { if (r < t0) return false; if (r < t1) t1 = r; }
-    }
-    return true;
-  }
-  // the names of the four grey profiles on the left: of the boxes on a grid of 2 px (0.56 em a character, 0.75 em
-  // above the base line and 0.22 em below) that meet no grey curve, no axis, no name before and not the time at the
-  // upper right, and that lie within 6 px of the own curve, the one nearest to the place of the name in the still;
-  // found once for each language
-  var PLACED = {};
-  function place(en) {
-    var key = en ? "en" : "vi";
-    if (PLACED[key]) return PLACED[key];
-    var curves = TS.map(left), boxes = [[L1 - 60, YT - 6, L1, YT + 7]], res = [];
-    function free(b) {
-      if (boxes.some(function (q) { return q[2] > b[0] && q[0] < b[2] && q[3] > b[1] && q[1] < b[3]; })) return false;
-      return !curves.some(function (pts) {
-        for (var i = 0; i + 1 < pts.length; i++) if (seg(pts[i], pts[i + 1], b)) return true;
-        return false;
-      });
-    }
-    function gap(pts, b) {
-      return pts.reduce(function (d, p) {
-        var dx = Math.max(b[0] - p[0], 0, p[0] - b[2]), dy = Math.max(b[1] - p[1], 0, p[1] - b[3]);
-        return Math.min(d, Math.sqrt(dx * dx + dy * dy));
-      }, 1e9);
-    }
+  // the key of the four grey profiles at the upper right of the left graph, as the still
+  function key(out, en) {
     TS.forEach(function (th, j) {
-      var name = th + (en ? " h" : " giờ"), w = 6.16 * name.length, best = null, score = 1e9;
-      var sx = XL(ELAB[j] * scale(th)), sy = Y(c(ELAB[j]));
-      for (var x0 = L0 + 2; x0 + w <= L1; x0 += 2) {
-        for (var y = YT + 9; y + 2.42 <= YB - 2; y += 2) {
-          var b = [x0, y - 8.25, x0 + w, y + 2.42], cx = x0 + w / 2 - sx, cy = y - 3 - sy, d = cx * cx + cy * cy;
-          if (d < score && free(b) && gap(curves[j], b) <= 6) { best = { x: x0, y: y, b: b }; score = d; }
-        }
-      }
-      best = best || { x: sx + 4, y: sy - 5, b: [sx + 4, sy - 13.25, sx + 4 + w, sy - 2.58] };
-      boxes.push(best.b);
-      res.push({ x: best.x, y: best.y, anchor: "start", name: name });
+      var y = Y(0.9 - 0.12 * j);
+      out.push(ln("muted", XL(17), y, XL(20.5), y, "stroke-width:1;" + DASH[j]));
+      out.push(tx("lab", XL(20.5) + 4, y + 3.5, th + (en ? " h" : " giờ"), "start", "fill:var(--ink-3,#6b6b6b)"));
     });
-    PLACED[key] = res;
-    return res;
   }
   function frame(out, X0, X1, X, xt, xl, t) {
     xt.forEach(function (x) {
@@ -124,7 +79,7 @@ phbFigure("ssm-collapse", (function () {
         out.push(poly("muted", left(th), "stroke-width:1;" + DASH[j]));
         out.push(poly("muted", right(), "stroke-width:1;" + DASH[j]));
       });
-      place(en).forEach(function (b) { out.push(tx("lab", b.x, b.y, b.name, b.anchor, "fill:var(--ink-3,#6b6b6b)")); });
+      key(out, en);
       out.push(tx("lab", XR(1.6) + 5, Y(c(1.6)) - 7, en ? "1, 4, 16 and 64 h" : "1, 4, 16 và 64 giờ", "start",
         "fill:var(--ink-3,#6b6b6b)"));
       // the profile of the reader and the ring at the height x
