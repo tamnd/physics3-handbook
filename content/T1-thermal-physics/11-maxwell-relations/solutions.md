@@ -13,7 +13,7 @@ title: Solutions
 :::
 
 ::: answer chk:mxr-derivatives
-1. The energy of an ideal gas depends on $T$ alone, so $(\partial U/\partial V)_T = 0$. Along an adiabat $\mathrm{d}U = -p\,\mathrm{d}V$, so $(\partial U/\partial V)_S = -p = -8.314 \times 400/0.020 = \qty{-1.66e5}{Pa}$, or \qty{-166}{J} for each litre.
+1. The energy of an ideal gas depends on $T$ only, so $(\partial U/\partial V)_T = 0$. Along an adiabat $\mathrm{d}U = -p\,\mathrm{d}V$, so $(\partial U/\partial V)_S = -p = -8.314 \times 400/0.020 = \qty{-1.66e5}{Pa}$, or \qty{-166}{J} for each litre.
 2. $(\partial V/\partial p)_T = -nRT/p^2 = -V/p$, and $(\partial p/\partial V)_T = -nRT/V^2 = -p/V$. Each is the inverse of the other.
 3. $\alpha_V = 1/T = \qty{2.86e-3}{K^{-1}}$ and $\kappa_T = 1/p = \qty{5.0e-6}{Pa^{-1}}$.
 4. The pressure falls, since $(\partial p/\partial T)_V = \alpha_V/\kappa_T$ is negative. The water would shrink if it could, so the walls push on it less.
@@ -42,8 +42,8 @@ title: Solutions
 
 ::: answer chk:mxr-rubber-lab
 1. The probe needs about \qty{8}{s} to follow the band, and in that time the band has started to lose its warmth to the air. The probe and the rings also take a little of the heat.
-2. $\lambda = 17.3/9.0 = 1.922$, so $\lambda - \lambda^{-2} = 1.652$ and $G = 4.90/(7.0 \times 10^{-6} \times 1.652) = \qty{0.424}{MPa}$.
-3. The natural length grows as the rubber warms. With the cold length the stretch comes out too large at the warm readings, so $G$ comes out too small there. The line is then less steep and meets zero below \qty{0}{K}.
+2. $\lambda = 17.3/9.0 = 1.922$, so $\lambda - \lambda^{-2} = 1.652$ and $\mu = 4.90/(7.0 \times 10^{-6} \times 1.652) = \qty{0.424}{MPa}$.
+3. The natural length grows as the rubber warms. With the cold length the stretch comes out too large at the warm readings, so $\mu$ comes out too small there. The line is then less steep and meets zero below \qty{0}{K}.
 4. Friction makes heat whichever way the band moves. It would have warmed the band on the release too.
 :::
 
@@ -92,7 +92,7 @@ $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{\alpha_V - \alpha_\mathrm{g}}{\kappa_
 :::
 
 ::: solution exr:mxr-enthalpy
-(a) $\mathrm{d}H = T\,\mathrm{d}S + V\,\mathrm{d}p$ gives $T = (\partial H/\partial S)_p$ and $V = (\partial H/\partial p)_S$. The slope of $T$ along $p$ and the slope of $V$ along $S$ are the two mixed second derivatives of $H$, which are equal by @eq:mxr-mixed.
+(a) $\mathrm{d}H = T\,\mathrm{d}S + V\,\mathrm{d}p$ gives $T = (\partial H/\partial S)_p$ and $V = (\partial H/\partial p)_S$. The slope of $T$ along $p$ and the slope of $V$ along $S$ are the two mixed second derivatives of $H$. They are equal by @eq:mxr-mixed.
 
 (b) At a fixed pressure, $(\partial V/\partial T)_p = V\alpha_V$ and $(\partial S/\partial T)_p = C_p/T$. Their ratio is $TV\alpha_V/C_p$, which is @eq:mxr-dt-dp.
 
@@ -136,13 +136,13 @@ $$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{\alpha_V - \alpha_\mathrm{g}}{\kappa_
 :::
 
 ::: answer exr:mxr-deep-squeeze
-(a) About \qty{0.7}{K}. (b) To remove the warming that the depth alone causes.
+(a) About \qty{0.7}{K}. (b) To remove the warming that the squeeze of the depth causes.
 :::
 
 ::: solution exr:mxr-deep-squeeze
 (a) With $(\partial T/\partial p)_S = \qty{1.84e-8}{K/Pa}$ and a rise of about \qty{3.99e7}{Pa}, the warming is $1.84 \times 10^{-8} \times 3.99 \times 10^7 = \qty{0.73}{K}$. The expansivity changes with the pressure and the salt of the sea, so take it as about \qty{0.7}{K}.
 
-(b) Water that sinks without any heat warms by the squeeze alone. Two deep waters are the same water only if they reach the same temperature when brought back to the surface without heat. Oceanographers call that corrected value the potential temperature.
+(b) Water that sinks without any heat warms by the squeeze only. Two deep waters are the same water only if they reach the same temperature when brought back to the surface without heat. Oceanographers call that corrected value the potential temperature.
 :::
 
 ::: answer exr:mxr-aluminium
@@ -192,7 +192,7 @@ Find $(\partial p/\partial T)_V$ first; the term with $a$ holds no $T$. For (b),
 :::
 
 ::: hint exr:mxr-steel-wire
-Use $(\partial T/\partial L)_S = (T/C_L)(\partial f/\partial T)_L$ from @sec:mxr-rubber, with $C_L = \rho c A L$. A stretch $\mathrm{d}L$ raises the stress by $\mathrm{d}\sigma = E\,\mathrm{d}L/L$. The stress of the band of @ex:mxr-band-twice is $G(\lambda - \lambda^{-2})$.
+Use $(\partial T/\partial L)_S = (T/C_L)(\partial f/\partial T)_L$ from @sec:mxr-rubber, with $C_L = \rho c A L$. A stretch $\mathrm{d}L$ raises the stress by $\mathrm{d}\sigma = E\,\mathrm{d}L/L$. The stress of the band of @ex:mxr-band-twice is $\mu(\lambda - \lambda^{-2})$.
 :::
 
 ::: answer exr:mxr-chain-four
@@ -212,9 +212,9 @@ Use $(\partial T/\partial L)_S = (T/C_L)(\partial f/\partial T)_L$ from @sec:mxr
 :::
 
 ::: solution exr:mxr-lab-ratio
-(a) $\lambda = 17.0/9.0 = 1.889$, so $\lambda - \lambda^{-2} = 1.609$ and $G = 4.90/(7.0 \times 10^{-6} \times 1.609) = \qty{0.435}{MPa}$.
+(a) $\lambda = 17.0/9.0 = 1.889$, so $\lambda - \lambda^{-2} = 1.609$ and $\mu = 4.90/(7.0 \times 10^{-6} \times 1.609) = \qty{0.435}{MPa}$.
 
-(b) The natural length is $9.0 \times (1 + 2.2 \times 10^{-4} \times 30) = \qty{9.06}{cm}$. Then $\lambda = 1.877$, $\lambda - \lambda^{-2} = 1.593$ and $G = \qty{0.440}{MPa}$.
+(b) The natural length is $9.0 \times (1 + 2.2 \times 10^{-4} \times 30) = \qty{9.06}{cm}$. Then $\lambda = 1.877$, $\lambda - \lambda^{-2} = 1.593$ and $\mu = \qty{0.440}{MPa}$.
 
 (c) Against \qty{0.400}{MPa} at \qty{22}{°C}, the ratios are $0.435/0.400 = 1.088$ and $0.440/0.400 = 1.099$. The absolute temperatures give $325.15/295.15 = 1.102$. With the warm natural length the stiffness follows $T$ closely.
 :::

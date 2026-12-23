@@ -2,7 +2,7 @@
 title: The four relations
 ---
 
-Why should the way entropy changes with volume have anything to do with the way pressure changes with temperature? Both come from one function of state, and the slopes of one function are tied to each other. This section finds the tie.
+The way entropy changes with volume seems to have nothing to do with the way pressure changes with temperature. Yet both come from one function of state, and the slopes of one function are tied to each other. This section finds the tie.
 
 ## Two slopes of one surface
 

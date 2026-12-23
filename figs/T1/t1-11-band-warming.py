@@ -1,6 +1,6 @@
 """T1, Chapter 11, fig:mxr-band-warming. The warming of a band of rubber stretched fast, against the stretch.
 
-The rise of the temperature W/(rho c) of eq:mxr-band-work, from warming() of _t1_11, with G = 0.40 MPa and
+The rise of the temperature W/(rho c) of eq:mxr-band-work, from warming() of _t1_11, with mu = 0.40 MPa and
 rho c = 920 x 1880 = 1.73e6 J/(m3 K), for lam from 1 to 5. The dots mark lam = 2 and 4. Asserted: rho c and the two
 rises, 0.23 K and 1.56 K, as in ex:mxr-band-twice.
 """

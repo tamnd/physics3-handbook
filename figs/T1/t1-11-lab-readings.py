@@ -1,10 +1,10 @@
 """T1, Chapter 11, fig:mxr-lab-readings. Simulated readings of lab:mxr-rubber-band, from its two tables.
 
 The readings come from a model, not from a measurement. (a) The probe between the strips of tbl:mxr-lab-stretch:
-the strips are stretched at 0 s and let go at 120 s. (b) The stiffness G = f/(A0 (lam - 1/lam^2)) from the lengths
+the strips are stretched at 0 s and let go at 120 s. (b) The stiffness mu = f/(A0 (lam - 1/lam^2)) from the lengths
 of tbl:mxr-lab-heat, with f = 4.90 N on each strand, A0 = 7.0 mm2 and the natural length 9.0 cm, as dots, with the
-straight line of least squares. The dashed line is G proportional to T through 0.400 MPa at 295.15 K. Asserted:
-the rise and the fall of the probe, 0.50 K and 0.56 K, G at 22 °C and 62 °C, the slope of the fit,
+straight line of least squares. The dashed line is mu proportional to T through 0.400 MPa at 295.15 K. Asserted:
+the rise and the fall of the probe, 0.50 K and 0.56 K, mu at 22 °C and 62 °C, the slope of the fit,
 1.17e-3 MPa/K, and the temperature where it meets zero, near -49 K.
 """
 
@@ -48,11 +48,11 @@ def lab_readings(a, b):
         f.point(t, x, color="series5", r=1.7)
     a.caption = "probe"
     g = ph.Frame(b, (290, 340), (0.38, 0.47), box=(0, 0, 2.0, 1.6))
-    g.axes("T", "G", r"\mathrm{K}", r"\mathrm{MPa}", xticks=[290, 300, 310, 320, 330, 340],
+    g.axes("T", r"\mu", r"\mathrm{K}", r"\mathrm{MPa}", xticks=[290, 300, 310, 320, 330, 340],
            yticks=[0.38, 0.40, 0.42, 0.44, 0.46], grid=True, over=0.12)
     g.curve(lambda t: 0.400 * t / 295.15, 290, 340, color="ink", width=style.VECTOR, dash="dashed")
     g.curve(lambda t: ICEPT + SLOPE * t, 290, 340, color="series1", width=style.VECTOR)
     for t, x in zip(TK, G):
         g.point(t, x, color="series1", r=1.9)
-    b.label(g(318, 0.400 * 318 / 295.15), r"G \propto T", pos="above left", gap=4)
+    b.label(g(318, 0.400 * 318 / 295.15), r"\mu \propto T", pos="above left", gap=4)
     b.caption = "stiffness"

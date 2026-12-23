@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-11-lab-readings.py in Vietnamese.
+'stretch': 'kéo'
+'let go': 'thả'
+'(a)~probe': '(a)~đầu dò'
+'(b)~stiffness': '(b)~độ cứng'
+'Simulated readings, two graphs. (a) The probe between the strips in degrees Celsius against the time in seconds, from 0 to 240. From 22.0 it rises within 12 seconds to 22.5, then sinks slowly back to 22.06 at 120 seconds, when the strips are let go. It then drops to 21.5 at 136 seconds and creeps back up to 21.94 at 240. (b) The stiffness in megapascals against the temperature in kelvin, from 290 to 340. Five dots rise from 0.400 at 295 kelvin to 0.448 at 335, along a straight line. A dashed line, the stiffness in proportion to the temperature, passes through 0.400 at 295 kelvin and reaches 0.454 at 335, above the last dot.': 'Số đọc mô phỏng, hai đồ thị. (a) Đầu dò giữa hai dải, tính bằng độ C, theo thời gian tính bằng giây, từ 0 đến 240. Từ 22,0 nó tăng trong 12 giây lên 22,5, rồi giảm chậm về 22,06 ở 120 giây, lúc hai dải được thả. Sau đó nó tụt xuống 21,5 ở 136 giây rồi nhích dần lên 21,94 ở 240. (b) Độ cứng tính bằng megapascal theo nhiệt độ tính bằng kelvin, từ 290 đến 340. Năm chấm tăng từ 0,400 ở 295 kelvin lên 0,448 ở 335, dọc một đường thẳng. Một đường nét đứt, độ cứng tỉ lệ với nhiệt độ, đi qua 0,400 ở 295 kelvin và đạt 0,454 ở 335, cao hơn chấm cuối.'

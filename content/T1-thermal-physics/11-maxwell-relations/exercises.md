@@ -55,7 +55,7 @@ At \qty{80}{°C} and \qty{1}{atm} water has $\rho = \qty{971.79}{kg/m^3}$, $\alp
 ## Rubber
 
 ::: exercise exr:mxr-band-heat {level=2 kind=computation}
-A band of natural rubber has $L_0 = \qty{9.0}{cm}$ and $A_0 = \qty{7.0}{mm^2}$, and $G = \qty{0.40}{MPa}$ at \qty{295}{K}. It is stretched slowly to twice its length, at a fixed temperature of \qty{295}{K}. (a) Find its tension at the end. (b) Find the work on it. (c) Its energy does not change. Find the heat that it gives to the air and the change of its entropy.
+A band of natural rubber has $L_0 = \qty{9.0}{cm}$ and $A_0 = \qty{7.0}{mm^2}$, and $\mu = \qty{0.40}{MPa}$ at \qty{295}{K}. It is stretched slowly to twice its length, at a fixed temperature of \qty{295}{K}. (a) Find its tension at the end. (b) Find the work on it. (c) Its energy does not change. Find the heat that it gives to the air and the change of its entropy.
 :::
 
 ::: exercise exr:mxr-steel-wire {level=3 kind=computation}
@@ -67,5 +67,5 @@ A toy chain has $N = 4$ links of length $b$, each pointing to the right or the l
 :::
 
 ::: exercise exr:mxr-lab-ratio {level=2 kind=data}
-Use @tbl:mxr-lab-heat. (a) Find $G$ at \qty{52}{°C} with the natural length of \qty{9.0}{cm}. (b) The natural length grows by $2.2 \times 10^{-4}$ of itself for each kelvin. Find the natural length at \qty{52}{°C}, and $G$ again. (c) Compare both ratios $G(\qty{52}{°C})/G(\qty{22}{°C})$ with the ratio of the absolute temperatures.
+Use @tbl:mxr-lab-heat. (a) Find $\mu$ at \qty{52}{°C} with the natural length of \qty{9.0}{cm}. (b) The natural length grows by $2.2 \times 10^{-4}$ of itself for each kelvin. Find the natural length at \qty{52}{°C}, and $\mu$ again. (c) Compare both ratios $\mu(\qty{52}{°C})/\mu(\qty{22}{°C})$ with the ratio of the absolute temperatures.
 :::

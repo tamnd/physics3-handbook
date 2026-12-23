@@ -23,7 +23,7 @@ This is the energy equation @eq:mxr-energy of the band. The tension has two part
 Hold a band of natural rubber at a fixed length, stretched by more than about \qty{10}{\%}, and warm it. Its tension rises in proportion to the absolute temperature, as Meyer and Ferri found in 1935 [@meyer1935; @anthony1942]. @fig:mxr-band-tension draws this law for three stretches. Each line, carried down, passes near the origin.
 
 ::: figure fig:mxr-band-tension {fig=t1-11-band-tension width=0.8}
-The tension for each square metre of the unstretched cross-section against the temperature, for a band held at 1.5, 2 and 3 times its length. Model of @eq:mxr-band-law with $G = \qty{0.40}{MPa}$ at \qty{295}{K}. The solid lines cover the range of a room and a hair dryer, and the dashed lines carry them to \qty{0}{K}.
+The tension for each square metre of the unstretched cross-section against the temperature, for a band held at 1.5, 2 and 3 times its length. Model of @eq:mxr-band-law with $\mu = \qty{0.40}{MPa}$ at \qty{295}{K}. The solid lines cover the range of a room and a hair dryer, and the dashed lines carry them to \qty{0}{K}.
 :::
 
 If $f$ is proportional to $T$ at a fixed $L$, then $T(\partial f/\partial T)_L = f$. By @eq:mxr-band-f the energy part is then zero, $(\partial U/\partial L)_T = 0$. The whole pull of the band comes from its entropy. This is **entropic elasticity**. The Maxwell relation then gives
@@ -64,12 +64,12 @@ $$ \left(\frac{\partial T}{\partial L}\right)_S = -\frac{(\partial S/\partial L)
 For a band whose tension grows as $T$, this is $f/C_L$, so $C_L\,\mathrm{d}T = f\,\mathrm{d}L$. All the work of the hand goes into warming the band. It has no other place to go, since the energy does not depend on the length.
 
 A real band stretches far, and its tension is not proportional to $L$. A net of chains that keeps its volume gives the law
-$$ f = G A_0 \left(\lambda - \frac{1}{\lambda^2}\right) , \qquad \lambda = \frac{L}{L_0} , $$ {#eq:mxr-band-law}
-where $L_0$ and $A_0$ are the length and the cross-section of the unstretched band. The shear modulus $G$ grows in proportion to $T$, and the rubber of Treloar had $G$ near \qty{0.4}{MPa} [@treloar1944]. The work to stretch the band from $L_0$ to $\lambda L_0$ is $\int f\,\mathrm{d}L$ with $\mathrm{d}L = L_0\,\mathrm{d}\lambda$. For each unit of the volume $V_0 = A_0 L_0$, it is
-$$ \frac{W}{V_0} = G \int_1^\lambda \left(\lambda' - \frac{1}{\lambda'^2}\right) \mathrm{d}\lambda' = G\left(\frac{\lambda^2}{2} + \frac{1}{\lambda} - \frac{3}{2}\right) . $$ {#eq:mxr-band-work}
+$$ f = \mu A_0 \left(\lambda - \frac{1}{\lambda^2}\right) , \qquad \lambda = \frac{L}{L_0} , $$ {#eq:mxr-band-law}
+where $L_0$ and $A_0$ are the length and the cross-section of the unstretched band. The shear modulus $\mu$ grows in proportion to $T$, and the rubber of Treloar had $\mu$ near \qty{0.4}{MPa} [@treloar1944]. The work to stretch the band from $L_0$ to $\lambda L_0$ is $\int f\,\mathrm{d}L$ with $\mathrm{d}L = L_0\,\mathrm{d}\lambda$. For each unit of the volume $V_0 = A_0 L_0$, it is
+$$ \frac{W}{V_0} = \mu \int_1^\lambda \left(\lambda' - \frac{1}{\lambda'^2}\right) \mathrm{d}\lambda' = \mu\left(\frac{\lambda^2}{2} + \frac{1}{\lambda} - \frac{3}{2}\right) . $$ {#eq:mxr-band-work}
 
 ::: example ex:mxr-band-twice (A band stretched to twice its length)
-A band of natural rubber at \qty{295}{K} is stretched fast to twice its length. Take $G = \qty{0.40}{MPa}$, a density of \qty{920}{kg/m^3}, and the specific heat of \qty{1880}{J/(kg.K)} at \qty{298}{K} [@bekkedahl1935]. Find its warming. Repeat for four times its length.
+A band of natural rubber at \qty{295}{K} is stretched fast to twice its length. Take $\mu = \qty{0.40}{MPa}$, a density of \qty{920}{kg/m^3}, and the specific heat of \qty{1880}{J/(kg.K)} at \qty{298}{K} [@bekkedahl1935]. Find its warming. Repeat for four times its length.
 
 *Solve.* By @eq:mxr-band-work with $\lambda = 2$,
 $$ \frac{W}{V_0} = 0.40 \times 10^6 \times \left(2 + 0.5 - 1.5\right) = \qty{0.40e6}{J/m^3} . $$
@@ -77,24 +77,24 @@ Each cubic metre of rubber has the heat capacity $\rho c = 920 \times 1880 = \qt
 $$ \Delta T = \frac{0.40 \times 10^6}{1.73 \times 10^6} = \qty{0.23}{K} . $$
 For $\lambda = 4$, the bracket is $8 + 0.25 - 1.5 = 6.75$, so $W/V_0 = \qty{2.70e6}{J/m^3}$ and $\Delta T = \qty{1.56}{K}$.
 
-*Check.* The lips sense a change of about a kelvin, so a band stretched twice its length feels barely warm, and one stretched four times feels warm. That fits the opening experiment of @fig:mxr-opening.
+*Check.* The lips sense a change of about a kelvin. A band stretched to twice its length feels barely warm, and one stretched four times feels warm. That fits the opening experiment of @fig:mxr-opening.
 :::
 
 @fig:mxr-band-warming draws the warming against the stretch. It rises slowly at first and then steeply, as the square of $\lambda$. Beyond about four times its length, natural rubber starts to crystallise, and the heat that this gives off warms it still more than the model. On release the band does the reverse: its entropy is fixed, its tension does the work on the hand, and it cools by the same amount.
 
 ::: figure fig:mxr-band-warming {fig=t1-11-band-warming width=0.8 interactive=mxr-band}
-The warming of a band of natural rubber stretched fast from its natural length to $\lambda$ times that length, from @eq:mxr-band-work with $G = \qty{0.40}{MPa}$ and $\rho c = \qty{1.73e6}{J/(m^3.K)}$. Model. The dots mark \qty{0.23}{K} at $\lambda = 2$ and \qty{1.56}{K} at $\lambda = 4$.
+The warming of a band of natural rubber stretched fast from its natural length to $\lambda$ times that length, from @eq:mxr-band-work with $\mu = \qty{0.40}{MPa}$ and $\rho c = \qty{1.73e6}{J/(m^3.K)}$. Model. The dots mark \qty{0.23}{K} at $\lambda = 2$ and \qty{1.56}{K} at $\lambda = 4$.
 :::
 
 ## The band that shortens when heated
 
-Now the answer to the Predict question. The bottle pulls with a fixed force. If the band is warmed, $G$ grows with $T$, so the band needs a smaller $\lambda - \lambda^{-2}$ to pull the same force. The band shortens, and the bottle rises. John Gough found this in 1805, with a strip of rubber and a weight [@gough1805]. He also felt the warmth of a fast stretch on his lips, as in the opening. Joule measured both effects with care in 1859 [@joule1859].
+Now the answer to the Predict question. The bottle pulls with a fixed force. If the band is warmed, $\mu$ grows with $T$, so the band needs a smaller $\lambda - \lambda^{-2}$ to pull the same force. The band shortens, and the bottle rises. John Gough found this in 1805, with a strip of rubber and a weight [@gough1805]. He also felt the warmth of a fast stretch on his lips, as in the opening. Joule measured both effects with care in 1859 [@joule1859].
 
 A wire of steel behaves the other way. Held at a fixed length and warmed, it tries to expand, so its tension falls. By @eq:mxr-band-maxwell its entropy then rises as it is stretched, and a fast stretch cools it. Rubber itself does both. Stretched by less than about \qty{10}{\%}, it behaves like the wire, since its ordinary thermal expansion beats the pull of its chains [@anthony1942].
 
 ::: check chk:mxr-rubber
 1. A band held at a fixed length pulls with \qty{2.00}{N} at \qty{290}{K}. Its tension is proportional to $T$. Find its tension at \qty{320}{K}.
 2. For the band of question 1 at \qty{290}{K}, find $(\partial S/\partial L)_T$.
-3. Use @eq:mxr-band-work to find the work per cubic metre to stretch a band to 1.5 times its length, with $G = \qty{0.40}{MPa}$.
+3. Use @eq:mxr-band-work to find the work per cubic metre to stretch a band to 1.5 times its length, with $\mu = \qty{0.40}{MPa}$.
 4. Why must a band give heat to the air while it is stretched slowly at a fixed temperature?
 :::

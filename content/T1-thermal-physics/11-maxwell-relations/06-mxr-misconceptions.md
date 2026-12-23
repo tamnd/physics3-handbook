@@ -20,7 +20,7 @@ Friction would warm the band on the stretch and on the release. In @lab:mxr-rubb
 Each relation is the equality of two mixed second derivatives of one function, as in @der:mxr-maxwell. Mathematics gives that equality for any smooth function of two variables. The physics lies in the first and the second laws, which give the function in @eq:ent-fundamental. The relations add no new fact about matter. They show that the facts we know already tie slopes together.
 :::
 
-::: misconception mis:mxr-solid-gap ($C_p$ and $C_V$ of a solid differ a lot)
+::: misconception mis:mxr-solid-gap ($C_p$ and $C_V$ of a solid differ widely)
 For a gas the gap is $nR$, about \qty{40}{\%} of $C_V$ for air. For a solid, @eq:mxr-cp-cv gives a gap of a few per cent, since a solid hardly expands. Copper at \qty{25}{°C} has $c_p - c_V = \qty{11.2}{J/(kg.K)}$, \qty{2.9}{\%} of $c_p$ (@ex:mxr-copper). Water has \qty{43.75}{J/(kg.K)}, about \qty{1}{\%} (@sec:mxr-uses).
 :::
 

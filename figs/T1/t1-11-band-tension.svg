@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="278.94pt" height="164.54pt" viewBox="0 0 278.94 164.54">
 <!-- figure t1-11-band-tension from figs/T1/t1-11-band-tension.py, function band_tension; fig:mxr-band-tension -->
-<metadata id="m3-figure">{"name": "t1-11-band-tension", "source": "figs/T1/t1-11-band-tension.py", "function": "band_tension", "labels": ["fig:mxr-band-tension"], "sha256": "2bc19656aa56eb78892076b86f09183ca01cd34a95850fb439a82369b8c06aa3", "alt": "A graph of the tension for each square metre of the unstretched cross-section, in megapascals, against the temperature in kelvin, from 0 to 360. Three straight lines rise from the origin, for a band held at 1.5, 2 and 3 times its length. At 295 kelvin they reach 0.42, 0.70 and 1.16. They are solid from 290 to 340 kelvin and dashed below."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-band-tension", "source": "figs/T1/t1-11-band-tension.py", "function": "band_tension", "labels": ["fig:mxr-band-tension"], "sha256": "9085a2974e6074d2d9bee0ab18303843f504d51b1a9d415e95ddd94fb31dfd5b", "alt": "A graph of the tension for each square metre of the unstretched cross-section, in megapascals, against the temperature in kelvin, from 0 to 360. Three straight lines rise from the origin, for a band held at 1.5, 2 and 3 times its length. At 295 kelvin they reach 0.42, 0.70 and 1.16. They are solid from 290 to 340 kelvin and dashed below."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

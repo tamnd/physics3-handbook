@@ -8,7 +8,7 @@ A wide rubber band, drawn. (a) At rest, at the temperature of the room. (b) Stre
 
 Take a wide rubber band, stretch it fast and touch it to your lips. It is warm. Hold it stretched for half a minute, let it go back fast and touch it again. Now it is cool (@fig:mxr-opening). Nothing rubbed against the band, so friction did not warm it. Where did the warmth come from, and where did it go?
 
-The answer comes from an unexpected place: the rules of partial derivatives. A function of two variables has two slopes, and the slope of one along the other variable equals the slope of the other along the first. Applied to the energies of Chapter 10, this simple fact gives four equations, the Maxwell relations. Each ties a change of entropy to a change of pressure, volume or temperature. The entropy cannot be read on any meter, while the others can. So the relations find the entropy from measurements on a bench.
+The answer comes from an unexpected place: the rules of partial derivatives. A function of two variables has two slopes. The slope of one along the other variable equals the slope of the other along the first. Applied to the energies of Chapter 10, this simple fact gives four equations, the Maxwell relations. Each ties a change of entropy to a change of pressure, volume or temperature. The entropy cannot be read on any meter, while the others can. So the relations find the entropy from measurements on a bench.
 
 The chapter starts with the partial derivatives themselves, and with the question of what is held fixed. Then it derives the four relations and puts them to work on water and on copper. Last comes the rubber band, whose tension is mostly a matter of entropy, and a lab in which you feel and measure it.
 

@@ -2,7 +2,7 @@
 title: Using the relations
 ---
 
-The relations earn their keep when a slope of the entropy is wanted. This section uses them four times: for the entropy of a squeezed liquid, for its warming, for the gap between the two heat capacities and for the energy of a liquid as it expands.
+The relations earn their keep when a slope of the entropy is wanted. This section uses them four times. They give the entropy and the warming of a squeezed liquid, the gap between the two heat capacities and the energy of an expanding liquid.
 
 ## Entropy against pressure
 
@@ -36,7 +36,7 @@ since heat at a fixed pressure gives $T\,\mathrm{d}S = C_p\,\mathrm{d}T$, as in 
 
 ## The two heat capacities
 
-@sec:cal-cp-cv found that a gas needs more heat to warm at a fixed pressure than at a fixed volume, and that $C_p - C_V = nR$ for an ideal gas. Liquids and solids are hard to hold at a fixed volume, as @ex:mxr-vessel showed, so $C_V$ is hard to measure. The relations give it from $C_p$.
+@sec:cal-cp-cv found that a gas needs more heat to warm at a fixed pressure than at a fixed volume. For an ideal gas, $C_p - C_V = nR$. Liquids and solids are hard to hold at a fixed volume, as @ex:mxr-vessel showed, so $C_V$ is hard to measure. The relations give it from $C_p$.
 
 ::: derivation der:mxr-cp-cv (The gap between the heat capacities)
 Write the entropy as a function of $T$ and $V$. By @eq:mxr-dz,
@@ -54,7 +54,7 @@ $$ c_p - c_V = \frac{T\alpha_V^2}{\rho\kappa_T} = \frac{298.15 \times (2.573 \ti
 The WebBook lists the two capacities apart, \qty{4181.32}{J/(kg.K)} and \qty{4137.56}{J/(kg.K)}, a gap of \qty{43.75}{J/(kg.K)}. The formula from the expansion and the compressibility agrees with it to four figures. @fig:mxr-water-cp-cv shows that the agreement holds from \qty{2}{°C} to \qty{98}{°C}.
 
 ::: figure fig:mxr-water-cp-cv {fig=t1-11-water-cp-cv width=1}
-Water at \qty{0.101325}{MPa}, from the NIST WebBook [@lemmon2026]. (a) The specific heat capacities $c_p$ and $c_V$ against the temperature. They meet at \qty{277.13}{K} and part above it. (b) The gap $c_p - c_V$ of the data, as dots, and $T\alpha_V^2/(\rho\kappa_T)$ of @eq:mxr-cp-cv from the density alone, as a line.
+Water at \qty{0.101325}{MPa}, from the NIST WebBook [@lemmon2026]. (a) The specific heat capacities $c_p$ and $c_V$ against the temperature. They meet at \qty{277.13}{K} and part above it. (b) The gap $c_p - c_V$ of the data, as dots, and $T\alpha_V^2/(\rho\kappa_T)$ of @eq:mxr-cp-cv from the density data only, as a line.
 :::
 
 ::: example ex:mxr-copper (The two heat capacities of copper)
@@ -86,5 +86,5 @@ The energy of water rises by \qty{170}{J} for each cubic centimetre that it grow
 1. A metal block has $\alpha_V = \qty{3.6e-5}{K^{-1}}$ and a volume of \qty{1.0e-4}{m^3}. Find $(\partial S/\partial p)_T$.
 2. Why does water at \qty{2}{°C} take in heat when it is squeezed at a fixed temperature?
 3. Use @eq:mxr-cp-cv to show that $C_p - C_V = nR$ for an ideal gas.
-4. Show with @eq:mxr-energy that $(\partial U/\partial V)_T = 0$ for any gas with $p = Tg(V)$, where $g$ is a function of $V$ alone.
+4. Show with @eq:mxr-energy that $(\partial U/\partial V)_T = 0$ for any gas with $p = Tg(V)$, where $g$ is a function of $V$ only.
 :::

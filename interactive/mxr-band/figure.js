@@ -1,7 +1,7 @@
 /* T1, chapter 11, fig:mxr-band-warming. The warming of a band of ideal rubber stretched fast from rest to
    lambda times its length (sec:mxr-rubber). The tension over the unstretched cross-section is
-   f/A0 = G (lambda - 1/lambda^2) (eq:mxr-band-law), the work for each cubic metre is
-   W/V0 = G (lambda^2/2 + 1/lambda - 3/2) (eq:mxr-band-work), and the warming is W/(V0 rho c), with G = 0.40 MPa,
+   f/A0 = mu (lambda - 1/lambda^2) (eq:mxr-band-law), the work for each cubic metre is
+   W/V0 = mu (lambda^2/2 + 1/lambda - 3/2) (eq:mxr-band-work), and the warming is W/(V0 rho c), with mu = 0.40 MPa,
    rho = 920 kg/m3 and c = 1880 J/(kg K). The strip at the top shows the band at rest and stretched. At the start
    value, lambda = 4, the warming is 1.56 K, as in ex:mxr-band-twice and the still picture
    figs/T1/t1-11-band-warming.py. */

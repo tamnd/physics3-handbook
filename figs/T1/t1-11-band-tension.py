@@ -1,6 +1,6 @@
 """T1, Chapter 11, fig:mxr-band-tension. The tension of an ideal rubber held at a fixed length, against T.
 
-The law of eq:mxr-band-law, f/A0 = G (lam - 1/lam^2), with G proportional to T and G = 0.40 MPa at 295 K, from
+The law of eq:mxr-band-law, f/A0 = mu (lam - 1/lam^2), with mu proportional to T and mu = 0.40 MPa at 295 K, from
 tension() of _t1_11, for lam = 1.5, 2 and 3. The solid lines run from 290 K to 340 K, the range of a room and a hair
 dryer, and the dashed lines carry them back to 0 K. Asserted: the three tensions at 295 K, 0.422, 0.700 and
 1.156 MPa, and their rise from 290 K to 340 K, 17 per cent of the tension at 295 K.

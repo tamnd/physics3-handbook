@@ -8,8 +8,8 @@ eq:mxr-cp-cv, beside the c_p and c_V of the WebBook. isotherm() reads the isothe
 
 gas_T(s, v) is the temperature of one mole of nitrogen, an ideal gas with C_V = 5R/2, at the entropy s (J/K, from the
 state A at 300 K and 24.94 L) and the volume v (litres), and gas_U its energy C_V T. The band model is the ideal
-rubber of sec:mxr-rubber: the tension f = G A0 (lam - 1/lam^2) with G proportional to T, G = 0.40 MPa at 295 K
-[@treloar1944], the work of the stretch W/V0 = G (lam^2/2 + 1/lam - 3/2), and the warming W/(rho c) of a fast stretch,
+rubber of sec:mxr-rubber: the tension f = mu A0 (lam - 1/lam^2) with mu proportional to T, mu = 0.40 MPa at 295 K
+[@treloar1944], the work of the stretch W/V0 = mu (lam^2/2 + 1/lam - 3/2), and the warming W/(rho c) of a fast stretch,
 with rho = 920 kg/m3 and c = 1880 J/(kg K) [@bekkedahl1935]. chain_omega(N, n) is the number of shapes of a chain of N
 links with n links to the right.
 

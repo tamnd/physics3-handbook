@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.2pt" height="108.23pt" viewBox="0 0 375.2 108.23">
 <!-- figure t1-11-opening from figs/T1/t1-11-opening.py, function opening; fig:mxr-opening -->
-<metadata id="m3-figure">{"name": "t1-11-opening", "source": "figs/T1/t1-11-opening.py", "function": "opening", "labels": ["fig:mxr-opening"], "sha256": "705cbca5b879a8a26e7155c897b54399be97008ff8d624edf16d1e960270c5a7", "alt": "Two drawings of a wide rubber band, one above the other. (a) The band at rest, a short flat loop around two pegs, in a plain brown. (b) The same band stretched to four times its length around two pegs far apart, a little narrower. It is drawn in the false colours of a thermal camera: the band glows a warm red against the dark blue of the room. A colour scale beside it runs from 22.0 degrees Celsius at the bottom to 23.6 at the top."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-opening", "source": "figs/T1/t1-11-opening.py", "function": "opening", "labels": ["fig:mxr-opening"], "sha256": "2d3cb42ac16327d1cfae8f6d0b6ac4e4beaa4905ba6dfbbb843b2bfc12793a31", "alt": "Two drawings of a wide rubber band, one above the other. (a) The band at rest, a short flat loop around two pegs, in a plain brown. (b) The same band stretched to four times its length around two pegs far apart, a little narrower. It is drawn in the false colours of a thermal camera: the band glows a warm red against the dark blue of the room. A colour scale beside it runs from 22.0 degrees Celsius at the bottom to 23.6 at the top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.32pt" height="164.31pt" viewBox="0 0 258.32 164.31">
 <!-- figure t1-11-band-warming from figs/T1/t1-11-band-warming.py, function band_warming; fig:mxr-band-warming -->
-<metadata id="m3-figure">{"name": "t1-11-band-warming", "source": "figs/T1/t1-11-band-warming.py", "function": "band_warming", "labels": ["fig:mxr-band-warming"], "sha256": "d41605144027295754bab258249ea1ba7f5bf54d331f6e65805047d93a4ad3de", "alt": "A graph of the warming of a band of natural rubber in kelvin, from 0 to 3, against the stretch, from 1 to 5 times its natural length. The curve starts flat at zero and bends upward, to about 2.6 kelvin at 5 times. Two dots mark 0.23 kelvin at twice the length and 1.56 kelvin at four times."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-band-warming", "source": "figs/T1/t1-11-band-warming.py", "function": "band_warming", "labels": ["fig:mxr-band-warming"], "sha256": "4361eac6e7b75439a0fde4a33522d7206009dfa9adb9450c7f9d256818a10a3f", "alt": "A graph of the warming of a band of natural rubber in kelvin, from 0 to 3, against the stretch, from 1 to 5 times its natural length. The curve starts flat at zero and bends upward, to about 2.6 kelvin at 5 times. Two dots mark 0.23 kelvin at twice the length and 1.56 kelvin at four times."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

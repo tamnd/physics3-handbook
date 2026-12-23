@@ -1,5 +1,5 @@
 # T1, chapter 11, fig:mxr-band-warming. The warming of a band of ideal rubber stretched fast from rest
-# (sec:mxr-rubber, eq:mxr-band-law and eq:mxr-band-work), with G = 0.40 MPa and rho c = 920 x 1880 J/(m3 K). The
+# (sec:mxr-rubber, eq:mxr-band-law and eq:mxr-band-work), with mu = 0.40 MPa and rho c = 920 x 1880 J/(m3 K). The
 # slider sets the stretch lambda. At the start value, 4, the band warms by 1.56 K, as in ex:mxr-band-twice and the
 # still picture figs/T1/t1-11-band-warming.py.
 inputs:

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.99pt" height="164.54pt" viewBox="0 0 296.99 164.54">
 <!-- figure t1-11-squeeze from figs/T1/t1-11-squeeze.py, function squeeze; fig:mxr-squeeze -->
-<metadata id="m3-figure">{"name": "t1-11-squeeze", "source": "figs/T1/t1-11-squeeze.py", "function": "squeeze", "labels": ["fig:mxr-squeeze"], "sha256": "61c64e3ae8a8248cd5e81ebb7b237bc0ff467ba1b659aef58d25d0dc15cd19b5", "alt": "A graph of the specific entropy of water at 298.15 kelvin, in joules per kilogram kelvin, against the pressure in megapascals, from 0 to 10. The dots of the data fall almost in a straight line, from 367.20 at 0.1 megapascals to 364.57 at 10.1. A dashed straight line from the first dot falls with the slope minus 0.258 for each megapascal and ends a little above the last dot."}</metadata>
+<metadata id="m3-figure">{"name": "t1-11-squeeze", "source": "figs/T1/t1-11-squeeze.py", "function": "squeeze", "labels": ["fig:mxr-squeeze"], "sha256": "7f05dcd5d8883d12968763c48c0730920c70d4f2c8f6cd7df4d5cfb8f4dc07f6", "alt": "A graph of the specific entropy of water at 298.15 kelvin, in joules per kilogram kelvin, against the pressure in megapascals, from 0 to 10. The dots of the data fall almost in a straight line, from 367.20 at 0.1 megapascals to 364.57 at 10.1. A dashed straight line from the first dot falls with the slope minus 0.258 for each megapascal and ends a little above the last dot."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
