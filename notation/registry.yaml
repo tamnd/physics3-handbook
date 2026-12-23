@@ -672,6 +672,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the displacement of the point where a force acts, or its size'
       # S15 Energy, Momentum and Rotation, chapter 1
       - scope: S15/01-forces-at-an-angle
         meaning: 'the base of a slope, along the level'
@@ -990,6 +993,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the mass of a body'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the mass of an insect or of a drop'
@@ -1563,6 +1569,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the length of a ramp or a board along it'
       # S15 Energy, Momentum and Rotation, chapter 1
       - scope: S15/01-forces-at-an-angle
         meaning: 'the length of a slope, along the slope'
@@ -3576,6 +3585,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the change of height of a body'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the heat transfer coefficient
@@ -4602,6 +4614,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the extension of a spring from its natural length'
       # A1 chapter 11, sections 01 to 03 (part A)
       - scope: A1/11-galaxies-and-hubble-law
         meaning: 'the logarithm of the period of a Cepheid in days'
@@ -4669,6 +4684,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # S15 Energy, Momentum and Rotation, chapter 2
+      - scope: S15/02-work-done-by-a-force
+        meaning: 'the angle of a ramp or a board to the level'
       # Q1 chapter 8, The hydrogen spectrum and the Bohr model
       - scope: Q1/08-bohr-model
         meaning: 'the fine-structure constant'
@@ -8177,4 +8195,34 @@ symbols:
     macro: 'v_{0y}'
     meaning: 'the vertical component of the launch velocity'
     concept: launch-angle
+    volume: S15
+  # S15 Energy, Momentum and Rotation, chapter 2
+  - latex: 'W_f'
+    macro: 'W_f'
+    meaning: 'the work of kinetic friction on a body that slides'
+    volume: S15
+  - latex: 'W_\text{net}'
+    macro: 'W_\text{net}'
+    meaning: 'the net work: the sum of the works of all the forces on a body'
+    concept: net-work
+    volume: S15
+  - latex: 'F_{\text{net},\parallel}'
+    macro: 'F_{\text{net},\parallel}'
+    meaning: 'the component of the net force along the displacement'
+    volume: S15
+  - latex: 'W_g'
+    macro: 'W_g'
+    meaning: 'the work of gravity on a body'
+    volume: S15
+  - latex: 'F_\text{lift}'
+    macro: 'F_\text{lift}'
+    meaning: 'the reading of the scale for the bag hung straight down'
+    volume: S15
+  - latex: 'W_\text{lift}'
+    macro: 'W_\text{lift}'
+    meaning: 'the work to lift the bag straight up by $h$'
+    volume: S15
+  - latex: 'W_\text{board}'
+    macro: 'W_\text{board}'
+    meaning: 'the work to drag the bag up the board to the mark'
     volume: S15

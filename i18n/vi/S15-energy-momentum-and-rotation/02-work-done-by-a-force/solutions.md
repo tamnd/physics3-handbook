@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/02-work-done-by-a-force/solutions.md
-source_hash: "377a99cb"
+source_hash: "323625a8"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,7 +93,7 @@ reviewed_by: ""
 ::: solution exr:wrk-handle
 (a) Theo @eq:wrk-angle, $W = \qty{30}{N} \times \qty{150}{m} \times \cos\qty{50}{°} = \qty{2893}{J}$, tức \qty{2.89}{kJ}.
 
-(b) $F\cos\theta = \qty{30}{N} \times \cos\qty{50}{°} = \qty{19.3}{N}$. Để kiểm tra, $\qty{19.28}{N} \times \qty{150}{m} = \qty{2893}{J}$, đúng bằng công ở (a).
+(b) $F\cos\theta = \qty{30}{N} \times \cos\qty{50}{°} = \qty{19.3}{N}$. Để kiểm tra, $\qty{19.284}{N} \times \qty{150}{m} = \qty{2893}{J}$, đúng bằng công ở (a).
 
 (c) $W = \qty{30}{N} \times \qty{150}{m} \times \cos\qty{35}{°} = \qty{3686}{J}$, tức \qty{3.69}{kJ}. Khi cần kéo thấp hơn, thành phần của lực kéo dọc theo chuyển động lớn hơn.
 

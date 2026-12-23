@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="159.97pt" height="152.69pt" viewBox="0 0 159.97 152.69">
 <!-- figure s15-02-ex-lift from figs/S15/s15-02-ex-lift.py, function ex_lift; fig:wrk-ex-lift -->
-<metadata id="m3-figure">{"name": "s15-02-ex-lift", "source": "figs/S15/s15-02-ex-lift.py", "function": "ex_lift", "labels": ["fig:wrk-ex-lift"], "sha256": "82a5b69e6174efcbba5d1df208a471e46d55b0a8bed48f081c965b081caf45dc", "sidecar": "e4a82099158bec37b29e0ff652ffdfac274991db2985afc7edbaa1b612774f2e", "alt": "A table stands on the floor at the right. At the left a dashed outline of a bag sits on the floor, and straight above it the bag, marked 12 kg, is held level with the table top. A solid arrow points up from its handle, marked F equals m g. At the left an open arrow points straight up, from the middle of the dashed bag to the middle of the bag, marked 0.80 m."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-ex-lift", "source": "figs/S15/s15-02-ex-lift.py", "function": "ex_lift", "labels": ["fig:wrk-ex-lift"], "sha256": "6a24df7162741b0ef65b2054299d5b7ac5c2a0e4938fa088fbdc7226cb83cbc4", "sidecar": "e4a82099158bec37b29e0ff652ffdfac274991db2985afc7edbaa1b612774f2e", "alt": "A table stands on the floor at the right. At the left a dashed outline of a bag sits on the floor, and straight above it the bag, marked 12 kg, is held level with the table top. A solid arrow points up from its handle, marked F equals m g. At the left an open arrow points straight up, from the middle of the dashed bag to the middle of the bag, marked 0.80 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

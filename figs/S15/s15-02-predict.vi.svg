@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="179.47pt" height="131.98pt" viewBox="0 0 179.47 131.98">
 <!-- figure s15-02-predict from figs/S15/s15-02-predict.py, function predict; fig:wrk-predict -->
-<metadata id="m3-figure">{"name": "s15-02-predict", "source": "figs/S15/s15-02-predict.py", "function": "predict", "labels": ["fig:wrk-predict"], "sha256": "93bb47b79bb62bff240e4cf9a88fcebf15cd2ef19a41aac95246e4e9bbedb41c", "sidecar": "205001883cc055c3585cfc108fd3c31708d3c503d0e5ea29b531b950e8f8b0fe", "alt": "A stick figure walks to the right on a level platform, holding a bag marked 15 kg by its handle in front of him. A solid arrow points straight up from the handle, marked push. An open arrow points to the right from the bag along the platform, marked 40 m."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-predict", "source": "figs/S15/s15-02-predict.py", "function": "predict", "labels": ["fig:wrk-predict"], "sha256": "e798f74704ab3b5eeee9d4c7e5af09cbec13db635969fca65c9c6c926991fbda", "sidecar": "205001883cc055c3585cfc108fd3c31708d3c503d0e5ea29b531b950e8f8b0fe", "alt": "A stick figure walks to the right on a level platform, holding a bag marked 15 kg by its handle in front of him. A solid arrow points straight up from the handle, marked push. An open arrow points to the right from the bag along the platform, marked 40 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
