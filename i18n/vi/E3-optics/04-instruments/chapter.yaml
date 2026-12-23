@@ -1,0 +1,11 @@
+source: content/E3-optics/04-instruments/chapter.yaml
+source_hash: "9ae1d719"
+translator: agent
+reviewed_by: ""
+title: Dụng cụ quang học
+budget: 28  # the first budget of the plan; the draft build sets it when the chapter is complete
+concepts: [accommodation, near-point, angular-magnification, aperture-stop, exit-pupil, field-of-view]
+figures: [e3-04-opening, e3-04-predict, e3-04-eye, e3-04-accommodation, e3-04-myopia, e3-04-exr-bifocal, e3-04-magnifier, e3-04-microscope, e3-04-exr-immersion, e3-04-telescope, e3-04-galileo, e3-04-reflector, e3-04-exr-erector]
+sims: []
+data: []
+sources: [galilei1880, williams2024jupiter, williams2023jovian, atchison2000, newton1704, kepler1611, hecht2017, pedrotti2017]

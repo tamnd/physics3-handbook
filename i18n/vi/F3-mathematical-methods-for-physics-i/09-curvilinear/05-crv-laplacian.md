@@ -39,7 +39,7 @@ Chứng tỏ rằng $\nabla^2(1/r) = 0$ tại mọi điểm trừ gốc, trướ
 :::
 
 ::: example ex:crv-shell-temperature (Một lớp vỏ cách nhiệt)
-Một quả cầu nước nóng bán kính $a = \qty{10.0}{cm}$ nằm trong một lớp vỏ xốp dày tới $b = \qty{15.0}{cm}$, với hệ số dẫn nhiệt $\lambda = \qty{0.040}{W/(m K)}$. Mặt trong của lớp xốp ở \qty{90}{°C}, mặt ngoài ở \qty{20}{°C}, và nhiệt truyền dừng (@fig:crv-shell). Tìm nhiệt độ ở giữa lớp xốp, tại $r = \qty{12.5}{cm}$, và nhiệt lượng truyền ra ngoài trong mỗi giây.
+Một quả cầu nước nóng bán kính $a = \qty{10.0}{cm}$ nằm trong một lớp vỏ xốp dày tới $b = \qty{15.0}{cm}$, với độ dẫn nhiệt $\lambda = \qty{0.040}{W/(m K)}$. Mặt trong của lớp xốp ở \qty{90}{°C}, mặt ngoài ở \qty{20}{°C}, và nhiệt truyền dừng (@fig:crv-shell). Tìm nhiệt độ ở giữa lớp xốp, tại $r = \qty{12.5}{cm}$, và nhiệt lượng truyền ra ngoài trong mỗi giây.
 
 *Ước lượng.* Ở giữa một bức tường phẳng cùng độ dày, nhiệt độ bằng trung bình của hai mặt, \qty{55}{°C}. Trong lớp vỏ, các lớp phía trong có diện tích nhỏ hơn, nên mỗi mét vuông ở đó phải cho nhiều nhiệt đi qua hơn, và nhiệt độ giảm nhanh hơn. Vì thế điểm giữa của lớp vỏ phải nguội hơn \qty{55}{°C}.
 

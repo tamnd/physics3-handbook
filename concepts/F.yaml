@@ -188,25 +188,25 @@
     vi: luật lũy thừa
   forms:
     en: [power laws]
-  home: F1/09-power-laws
+  home: F1/09-power-laws/01-pwl-log-log
   prerequisites: [scaling-exponent, logarithmic-scale]
 - id: power-law-tail
   term:
     en: power-law tail
     vi: đuôi lũy thừa
-  home: F1/09-power-laws
+  home: F1/09-power-laws/04-pwl-likelihood
   prerequisites: [power-law]
 - id: gutenberg-richter-law
   term:
     en: Gutenberg-Richter law
     vi: định luật Gutenberg-Richter
-  home: F1/09-power-laws
+  home: F1/09-power-laws/03-pwl-gutenberg-richter
   prerequisites: [power-law-tail]
 - id: fractal-dimension
   term:
     en: fractal dimension
     vi: số chiều fractal
-  home: F1/09-power-laws
+  home: F1/09-power-laws/05-pwl-fractals
   prerequisites: [power-law]
 - id: similarity-variable
   term:
@@ -591,21 +591,24 @@
 - id: linearized-law
   term:
     en: linearized law
+    vi: định luật tuyến tính hóa
   forms:
     en: [linearized laws]
-  home: F2/09-straight-line-fit
+  home: F2/09-straight-line-fit/01-lsq-linear-laws
   prerequisites: [measurement-model]
 - id: weighted-least-squares-fit
   term:
     en: weighted least-squares fit
+    vi: phép khớp bình phương tối thiểu có trọng số
   forms:
     en: [weighted least-squares fits]
-  home: F2/09-straight-line-fit
+  home: F2/09-straight-line-fit/03-lsq-weighted
   prerequisites: [weighted-mean, linearized-law]
 - id: fit-parameter-covariance
   term:
     en: covariance of the fit parameters
-  home: F2/09-straight-line-fit
+    vi: hiệp phương sai của các tham số khớp
+  home: F2/09-straight-line-fit/04-lsq-parameter-uncertainty
   prerequisites: [weighted-least-squares-fit, covariance-of-estimates]
 - id: goodness-of-fit
   term:
@@ -1034,23 +1037,26 @@
 - id: transfer-function
   term:
     en: transfer function
+    vi: hàm truyền
   forms:
     en: [transfer functions]
-  home: F4/05-laplace
+  home: F4/05-laplace/04-lpl-transfer
   prerequisites: [impulse-response]
 - id: pole-of-a-response
   term:
     en: pole of a response
+    vi: cực của đáp ứng
   forms:
-    en: [poles of a response]
-  home: F4/05-laplace
+    en: [poles of a response, pole of the response, poles of the response]
+  home: F4/05-laplace/04-lpl-transfer
   prerequisites: [transfer-function]
 - id: step-response
   term:
     en: step response
+    vi: đáp ứng bậc thang
   forms:
     en: [step responses]
-  home: F4/05-laplace
+  home: F4/05-laplace/04-lpl-transfer
   prerequisites: [transfer-function]
 - id: square-root-spreading
   term:

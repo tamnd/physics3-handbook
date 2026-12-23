@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-06-lab-speed.py in Vietnamese.
+'$\text{bar}$': '$\text{thanh}$'
+'$\text{mean}$': '$\text{trung bình}$'
+'$\text{light}$': '$\text{ánh sáng}$'
+? 'A graph of simulated readings: the speed v in units of 10 to the 8 metres per second, from 2.4 to 3.4, against the number of the bar, 1 to 5. Five dots at 3.09, 2.65, 2.84, 2.99 and 3.28. A solid line at the mean 2.97 lies inside a shaded band from 2.85 to 3.09, and a dashed line at 3.00, the speed of light, lies inside the band.'
+: 'Một đồ thị của các số đọc mô phỏng: tốc độ v theo đơn vị 10 mũ 8 mét trên giây, từ 2,4 tới 3,4, theo số thứ tự của thanh sô cô la, từ 1 tới 5. Năm chấm ở 3,09, 2,65, 2,84, 2,99 và 3,28. Một đường liền ở giá trị trung bình 2,97 nằm trong một dải tô màu từ 2,85 tới 3,09, và một đường nét đứt ở 3,00, tốc độ ánh sáng, nằm trong dải đó.'

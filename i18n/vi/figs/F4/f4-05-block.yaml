@@ -1,0 +1,3 @@
+# The labels of figs/F4/f4-05-block.py in Vietnamese.
+'transform': 'biến đổi'
+'A diagram of two rows. In the top row an arrow labelled x of t enters a box labelled h of t, and an arrow leaves it labelled y equals h convolved with x. In the bottom row an arrow labelled X of s enters a box labelled H of s, and an arrow leaves it labelled Y equals H times X. Arrows between the rows are marked transform.': 'Sơ đồ hai hàng. Ở hàng trên, mũi tên ghi x của t đi vào hộp ghi h của t, và mũi tên đi ra ghi y bằng h tích chập với x. Ở hàng dưới, mũi tên ghi X của s đi vào hộp ghi H của s, và mũi tên đi ra ghi Y bằng H nhân X. Các mũi tên nối hai hàng ghi biến đổi.'

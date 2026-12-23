@@ -1,0 +1,11 @@
+source: content/F2-measurement-and-uncertainty/09-straight-line-fit/chapter.yaml
+source_hash: "91a0cc0d"
+translator: agent
+reviewed_by: ""
+title: Khớp một đường thẳng
+budget: 36  # set from the draft build of phb v0.1.7
+concepts: [linearized-law, weighted-least-squares-fit, fit-parameter-covariance]
+figures: [f2-09-opening, f2-09-period-line, f2-09-cooling, f2-09-by-eye, f2-09-residuals, f2-09-surface, f2-09-projection, f2-09-weighted, f2-09-pendulum-fit, f2-09-cloud, f2-09-band, f2-09-residual-plots, f2-09-both-errors, f2-09-millikan, f2-09-norris, f2-09-lab-setup, f2-09-lab-periods, f2-09-lab-result, f2-09-exr-ohm, f2-09-exr-design, f2-09-exr-residuals, f2-09-exr-eye, f2-09-exr-phone, f2-09-exr-seconds]
+sims: []
+data: [millikan1916, nist-strd-norris]
+sources: [jcgm2008gum, taylor1997, hughes2010, millikan1916, nist-strd-norris, orear1982, stigler1986, staacks2018]

@@ -24,6 +24,7 @@ def dots(n: int = 22, seed: int = 6):
     while len(out) < n:
         x, y = rnd.uniform(-RS, RS), rnd.uniform(-RS, RS)
         if (math.hypot(x, y) < RS - 0.15 and abs(y - Y0) > 0.18
+                and not (abs(x - 0.35) < 1.1 and abs(y + 0.55) < 0.25)
                 and all(math.hypot(x - a, y - b) > 0.42 for a, b in out)):
             out.append((x, y))
     return out

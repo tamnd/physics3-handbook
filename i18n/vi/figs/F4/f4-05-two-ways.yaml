@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-05-two-ways.py in Vietnamese.
+'solve and fit (F3)': 'giải rồi khớp (F3)'
+'transform': 'biến đổi'
+'algebra': 'đại số'
+'table': 'bảng'
+'A diagram of four boxes in a square. Top left, the equation of the charging capacitor with its start of 1 volt; top right, the answer, 5 minus 4 times a decaying exponential. Bottom left, the same equation after the transform, with the start inside it; bottom right, V solved as two simple fractions. Arrows run down from the equation to its transform, across the bottom by algebra, and up from the fractions to the answer by the table. A dashed arrow across the top marks the longer way of solving in time and fitting the start.': 'Sơ đồ bốn hộp xếp thành hình vuông. Trên bên trái, phương trình của tụ đang nạp với điều kiện đầu 1 vôn; trên bên phải, đáp số, 5 trừ 4 lần một hàm mũ tắt dần. Dưới bên trái, cùng phương trình sau phép biến đổi, với điều kiện đầu nằm bên trong; dưới bên phải, V được giải thành hai phân thức đơn giản. Các mũi tên đi xuống từ phương trình tới biến đổi của nó, đi ngang ở hàng dưới bằng đại số, và đi lên từ các phân thức tới đáp số nhờ bảng. Một mũi tên nét đứt ngang hàng trên chỉ con đường dài hơn: giải theo thời gian rồi khớp điều kiện đầu.'

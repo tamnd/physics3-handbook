@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-05-exr-can.py in Vietnamese.
+'Simulated readings of the temperature of two cans of water in a room at 20 degrees Celsius against the time, from 0 to 120 minutes. Both start at 60 degrees. The can in still air reaches 40 degrees after about 60 minutes and is near 30 degrees at the end. The can in front of a fan reaches 40 degrees after about 20 minutes and is close to 20 degrees at the end.': 'Số đọc mô phỏng của nhiệt độ hai lon nước trong căn phòng 20 độ Celsius theo thời gian, từ 0 đến 120 phút. Cả hai bắt đầu ở 60 độ. Lon trong không khí lặng xuống 40 độ sau khoảng 60 phút và cuối cùng còn gần 30 độ. Lon trước quạt xuống 40 độ sau khoảng 20 phút và cuối cùng gần 20 độ.'
+'fan': 'quạt'
+'still air': 'không khí lặng'

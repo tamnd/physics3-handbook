@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-05-rc-charge.py in Vietnamese.
+'from 1 V': 'từ 1 V'
+'from 0 V': 'từ 0 V'
+'A graph of the capacitor voltage against time from 0 to 50 milliseconds. A coloured curve starts at 1 volt and bends up towards a dotted level at 5 volts, passing a dot at 4 volts near 14 milliseconds. A dashed curve starts at 0 and rises the same way, always below the coloured one, towards the same level.': 'Đồ thị điện áp trên tụ theo thời gian từ 0 tới 50 mili giây. Một đường màu bắt đầu ở 1 vôn và uốn lên về mức chấm ở 5 vôn, đi qua một chấm ở 4 vôn gần 14 mili giây. Một đường nét đứt bắt đầu ở 0 và tăng theo cùng cách, luôn nằm dưới đường màu, về cùng mức đó.'

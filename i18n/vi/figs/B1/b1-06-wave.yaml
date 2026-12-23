@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-06-wave.py in Vietnamese.
+'(a)~the field': '(a)~điện trường'
+'(b)~the mean of $E^2$': '(b)~trung bình của $E^2$'
+? 'Two graphs against x over lambda, from 0 to 1.5. (a) E over E_0, from minus 2 to 2: three sine curves with zeros at 0, 0.5, 1 and 1.5, of heights 2, 1 and minus 1, for omega t = 0, pi over 3 and 2 pi over 3. (b) The mean of E squared over E_0 squared, from 0 to 2: a row of three humps that touch zero at 0, 0.5, 1 and 1.5 and peak at 2 at 0.25, 0.75 and 1.25. An arrow between two peaks is marked lambda over 2.'
+: 'Hai đồ thị theo x chia lambda, từ 0 tới 1,5. (a) E chia E_0, từ trừ 2 tới 2: ba đường hình sin có các điểm không ở 0, 0,5, 1 và 1,5, với độ cao 2, 1 và trừ 1, ứng với omega t bằng 0, pi chia 3 và 2 pi chia 3. (b) Trung bình của E bình phương chia E_0 bình phương, từ 0 tới 2: một hàng ba cái bướu chạm 0 ở 0, 0,5, 1 và 1,5 và cao nhất bằng 2 ở 0,25, 0,75 và 1,25. Một mũi tên giữa hai đỉnh được ghi lambda chia 2.'
