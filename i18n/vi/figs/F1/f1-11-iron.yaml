@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-11-iron.py in Vietnamese.
+'estimate / measured': 'ước lượng / giá trị đo'
+'density': 'khối lượng riêng'
+'bulk modulus': 'suất nén khối'
+'speed of sound': 'tốc độ âm'
+'A chart with three rows, marked density, bulk modulus and speed of sound, and a log axis across from 0.1 to 10, marked estimate over measured value. A vertical line stands at 1, and a shaded band runs from a third to 3. The dot of the density is at 0.75, the dot of the bulk modulus at 0.26, just left of the band, and the dot of the speed of sound at 0.59.': 'Một biểu đồ có ba hàng, ghi khối lượng riêng, suất nén khối và tốc độ âm, và một trục logarit nằm ngang từ 0,1 đến 10, ghi ước lượng chia cho giá trị đo. Một đường thẳng đứng nằm ở 1, và một dải tô màu chạy từ một phần ba đến 3. Điểm của khối lượng riêng ở 0,75, điểm của suất nén khối ở 0,26, ngay bên trái dải, và điểm của tốc độ âm ở 0,59.'

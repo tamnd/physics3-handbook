@@ -1,0 +1,10 @@
+# The labels of figs/F1/f1-11-round.py in Vietnamese.
+'$R$ (km)': '$R$ (km)'
+'$h/R$': '$h/R$'
+'$R_\mathrm{round}$': '$R_\mathrm{round}$'
+'Vesta': 'Vesta'
+'Ceres': 'Ceres'
+'Iapetus': 'Iapetus'
+'Mars': 'Sao Hỏa'
+'Earth': 'Trái Đất'
+'A graph on log axes of the height of the tallest mountain as a part of the radius of its body, from 0.0001 to 10 up, against the radius in kilometres, from 100 to 10000 across. A straight line in the accent falls with slope minus 2 and crosses a dashed horizontal line at 1 above a vertical line at 384 km, marked R_round. Eleven dots lie under the line. The dot of Vesta, at a radius of 261 km and 0.077, is the highest; Iapetus, Ceres, Mars and the Earth are marked, and the dots fall to near 0.001 for the large bodies.': 'Đồ thị trên các trục logarit của độ cao của ngọn núi cao nhất tính theo phần của bán kính thiên thể của nó, từ 0,0001 đến 10 theo chiều dọc, theo bán kính tính bằng kilômét, từ 100 đến 10 000 theo chiều ngang. Một đường thẳng màu nhấn đi xuống với độ dốc âm 2 và cắt một đường nằm ngang nét đứt ở 1, phía trên một đường thẳng đứng ở 384 km, ghi R_round. Mười một điểm nằm dưới đường thẳng. Điểm của Vesta, ở bán kính 261 km và 0,077, là cao nhất; Iapetus, Ceres, Sao Hỏa và Trái Đất được ghi tên, và các điểm giảm tới gần 0,001 với các thiên thể lớn.'
