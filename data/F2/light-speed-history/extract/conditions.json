@@ -1,0 +1,1416 @@
+{
+ "c_si_km_s": "299792.458",
+ "c_si_status": "exact since the 17th CGPM of 1983, Resolution 1 (refs/cgpm1983.yaml)",
+ "z_definition": "z = (value_km_s - 299792.458) / uncertainty_km_s, with the uncertainty as the source states it. An interval misses c when |z| > 1. Rows with no stated uncertainty have no z.",
+ "z_standard_definition": "The same z with the uncertainty turned into one standard deviation where the source says how: probable error x 1.48 (Henrion and Fischhoff p. 793), NAS-NRC 1963 limits / 3 (p. 175), Cohen and Taylor and the DuMond and Cohen standard errors as printed. Kinds 'not stated', 'limiting error', 'maximum correction' and the others are not converted.",
+ "fizeau_1849": {
+  "printed": "70948 lieues de 25 au degré (p. 92)",
+  "km_s_computed_here": "315324.4444444444444444444444444444444444",
+  "assumption": "1 lieue = 1/25 of a degree of meridian, a degree = 10000/90 km. Not printed in the source."
+ },
+ "measured": {
+  "all_rows": {
+   "rows": 67,
+   "with_uncertainty": 57,
+   "interval_misses_c": 29,
+   "misses_by_more_than_2_stated": 17,
+   "missing_ids": [
+    "foucault1862",
+    "michelson1879-p141",
+    "michelson1879-1891",
+    "michelson1882-1891",
+    "newcomb1882",
+    "birge-michelson1879",
+    "birge-newcomb",
+    "birge-michelson1882",
+    "birge-perrotin",
+    "birge-mpp",
+    "birge-anderson1936",
+    "birge-huttel",
+    "birge-anderson1940",
+    "bokulich-rosadorsey",
+    "bokulich-mercier",
+    "aslakson-t1-michelson1879",
+    "aslakson-t1-newcomb1882",
+    "aslakson-t1-perrotin1902",
+    "aslakson-t2-michelson1926",
+    "aslakson-t3-mpp1935",
+    "aslakson-t3-anderson1937",
+    "aslakson-t3-huttel1940",
+    "aslakson-t3-anderson1941",
+    "aslakson-t6-bergstrand1948",
+    "aslakson-bol1950",
+    "aslakson-t7-bergstrand1951",
+    "aslakson-hiran1951",
+    "aslakson-t8-froome1953",
+    "cohen-evenson1972"
+   ],
+   "with_standard_uncertainty": 19,
+   "one_sd_interval_misses_c": 7,
+   "one_sd_missing_ids": [
+    "birge-michelson1879",
+    "birge-newcomb",
+    "birge-mpp",
+    "birge-anderson1936",
+    "birge-huttel",
+    "birge-anderson1940",
+    "cohen-evenson1972"
+   ]
+  },
+  "main_series": {
+   "rows": 40,
+   "with_uncertainty": 36,
+   "interval_misses_c": 15,
+   "misses_by_more_than_2_stated": 9,
+   "missing_ids": [
+    "foucault1862",
+    "birge-michelson1879",
+    "birge-newcomb",
+    "birge-michelson1882",
+    "birge-perrotin",
+    "birge-mpp",
+    "birge-anderson1936",
+    "birge-huttel",
+    "birge-anderson1940",
+    "aslakson-t6-bergstrand1948",
+    "aslakson-bol1950",
+    "aslakson-t7-bergstrand1951",
+    "aslakson-hiran1951",
+    "aslakson-t8-froome1953",
+    "cohen-evenson1972"
+   ],
+   "with_standard_uncertainty": 16,
+   "one_sd_interval_misses_c": 7,
+   "one_sd_missing_ids": [
+    "birge-michelson1879",
+    "birge-newcomb",
+    "birge-mpp",
+    "birge-anderson1936",
+    "birge-huttel",
+    "birge-anderson1940",
+    "cohen-evenson1972"
+   ]
+  },
+  "main_series_ids": [
+   "fizeau1849",
+   "foucault1862",
+   "newcomb-cornu1878",
+   "youngforbes1881",
+   "birge-cornu",
+   "birge-michelson1879",
+   "birge-newcomb",
+   "birge-michelson1882",
+   "birge-perrotin",
+   "birge-rosadorsey",
+   "birge-mercier",
+   "birge-michelson1926",
+   "birge-mittelstaedt",
+   "birge-mpp",
+   "birge-anderson1936",
+   "birge-huttel",
+   "birge-anderson1940",
+   "aslakson-t2-michelson1924",
+   "aslakson-essen1947",
+   "aslakson-t6-smith1947",
+   "aslakson-t6-jones1947",
+   "aslakson-t6-essen1948",
+   "aslakson-t6-bergstrand1948",
+   "aslakson-t6-aslakson1949",
+   "aslakson-essen1950",
+   "aslakson-bol1950",
+   "aslakson-t7-essen1950",
+   "aslakson-t7-bergstrand1950",
+   "aslakson-t7-bergstrand1951",
+   "aslakson-hiran1951",
+   "aslakson-t8-froome1952",
+   "aslakson-t8-froome1953",
+   "aslakson-t10-ridgeway1953",
+   "aslakson-t10-australia1954",
+   "aslakson-t10-oland1955",
+   "aslakson-t8-froome1958",
+   "aslakson-t10-velichko1958",
+   "cohen-evenson1972",
+   "cohen-baird1972",
+   "cohen-bay1972"
+  ],
+  "by_source": {
+   "fizeau1849": {
+    "rows": 1,
+    "with_uncertainty": 0,
+    "interval_misses_c": 0,
+    "misses_by_more_than_2_stated": 0,
+    "missing_ids": [],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "foucault1862": {
+    "rows": 1,
+    "with_uncertainty": 1,
+    "interval_misses_c": 1,
+    "misses_by_more_than_2_stated": 1,
+    "missing_ids": [
+     "foucault1862"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "newcomb1891": {
+    "rows": 9,
+    "with_uncertainty": 1,
+    "interval_misses_c": 1,
+    "misses_by_more_than_2_stated": 1,
+    "missing_ids": [
+     "newcomb1882"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "michelson1880": {
+    "rows": 1,
+    "with_uncertainty": 1,
+    "interval_misses_c": 1,
+    "misses_by_more_than_2_stated": 1,
+    "missing_ids": [
+     "michelson1879-p141"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "michelson1891": {
+    "rows": 2,
+    "with_uncertainty": 2,
+    "interval_misses_c": 2,
+    "misses_by_more_than_2_stated": 1,
+    "missing_ids": [
+     "michelson1879-1891",
+     "michelson1882-1891"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "birge1941": {
+    "rows": 13,
+    "with_uncertainty": 13,
+    "interval_misses_c": 8,
+    "misses_by_more_than_2_stated": 6,
+    "missing_ids": [
+     "birge-michelson1879",
+     "birge-newcomb",
+     "birge-michelson1882",
+     "birge-perrotin",
+     "birge-mpp",
+     "birge-anderson1936",
+     "birge-huttel",
+     "birge-anderson1940"
+    ],
+    "with_standard_uncertainty": 13,
+    "one_sd_interval_misses_c": 6,
+    "one_sd_missing_ids": [
+     "birge-michelson1879",
+     "birge-newcomb",
+     "birge-mpp",
+     "birge-anderson1936",
+     "birge-huttel",
+     "birge-anderson1940"
+    ]
+   },
+   "bokulich2022": {
+    "rows": 4,
+    "with_uncertainty": 4,
+    "interval_misses_c": 2,
+    "misses_by_more_than_2_stated": 2,
+    "missing_ids": [
+     "bokulich-rosadorsey",
+     "bokulich-mercier"
+    ],
+    "with_standard_uncertainty": 2,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "aslakson1964": {
+    "rows": 32,
+    "with_uncertainty": 31,
+    "interval_misses_c": 13,
+    "misses_by_more_than_2_stated": 5,
+    "missing_ids": [
+     "aslakson-t1-michelson1879",
+     "aslakson-t1-newcomb1882",
+     "aslakson-t1-perrotin1902",
+     "aslakson-t2-michelson1926",
+     "aslakson-t3-mpp1935",
+     "aslakson-t3-anderson1937",
+     "aslakson-t3-huttel1940",
+     "aslakson-t3-anderson1941",
+     "aslakson-t6-bergstrand1948",
+     "aslakson-bol1950",
+     "aslakson-t7-bergstrand1951",
+     "aslakson-hiran1951",
+     "aslakson-t8-froome1953"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "cohen1973": {
+    "rows": 4,
+    "with_uncertainty": 4,
+    "interval_misses_c": 1,
+    "misses_by_more_than_2_stated": 0,
+    "missing_ids": [
+     "cohen-evenson1972"
+    ],
+    "with_standard_uncertainty": 4,
+    "one_sd_interval_misses_c": 1,
+    "one_sd_missing_ids": [
+     "cohen-evenson1972"
+    ]
+   }
+  },
+  "by_uncertainty_kind": {
+   "none": {
+    "rows": 10,
+    "with_uncertainty": 0,
+    "interval_misses_c": 0,
+    "misses_by_more_than_2_stated": 0,
+    "missing_ids": [],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "maximum correction": {
+    "rows": 1,
+    "with_uncertainty": 1,
+    "interval_misses_c": 1,
+    "misses_by_more_than_2_stated": 1,
+    "missing_ids": [
+     "foucault1862"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "limiting error": {
+    "rows": 3,
+    "with_uncertainty": 3,
+    "interval_misses_c": 1,
+    "misses_by_more_than_2_stated": 1,
+    "missing_ids": [
+     "michelson1879-p141"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "not stated": {
+    "rows": 30,
+    "with_uncertainty": 30,
+    "interval_misses_c": 14,
+    "misses_by_more_than_2_stated": 6,
+    "missing_ids": [
+     "michelson1879-1891",
+     "bokulich-mercier",
+     "aslakson-t1-michelson1879",
+     "aslakson-t1-newcomb1882",
+     "aslakson-t1-perrotin1902",
+     "aslakson-t2-michelson1926",
+     "aslakson-t3-mpp1935",
+     "aslakson-t3-anderson1937",
+     "aslakson-t3-huttel1940",
+     "aslakson-t3-anderson1941",
+     "aslakson-t6-bergstrand1948",
+     "aslakson-t7-bergstrand1951",
+     "aslakson-hiran1951",
+     "aslakson-t8-froome1953"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "total error bound": {
+    "rows": 1,
+    "with_uncertainty": 1,
+    "interval_misses_c": 1,
+    "misses_by_more_than_2_stated": 0,
+    "missing_ids": [
+     "michelson1882-1891"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "liberal allowance for probable error": {
+    "rows": 1,
+    "with_uncertainty": 1,
+    "interval_misses_c": 1,
+    "misses_by_more_than_2_stated": 1,
+    "missing_ids": [
+     "newcomb1882"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "probable error": {
+    "rows": 15,
+    "with_uncertainty": 15,
+    "interval_misses_c": 8,
+    "misses_by_more_than_2_stated": 6,
+    "missing_ids": [
+     "birge-michelson1879",
+     "birge-newcomb",
+     "birge-michelson1882",
+     "birge-perrotin",
+     "birge-mpp",
+     "birge-anderson1936",
+     "birge-huttel",
+     "birge-anderson1940"
+    ],
+    "with_standard_uncertainty": 15,
+    "one_sd_interval_misses_c": 6,
+    "one_sd_missing_ids": [
+     "birge-michelson1879",
+     "birge-newcomb",
+     "birge-mpp",
+     "birge-anderson1936",
+     "birge-huttel",
+     "birge-anderson1940"
+    ]
+   },
+   "maximum uncertainty": {
+    "rows": 1,
+    "with_uncertainty": 1,
+    "interval_misses_c": 1,
+    "misses_by_more_than_2_stated": 1,
+    "missing_ids": [
+     "bokulich-rosadorsey"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "mean square error": {
+    "rows": 1,
+    "with_uncertainty": 1,
+    "interval_misses_c": 1,
+    "misses_by_more_than_2_stated": 1,
+    "missing_ids": [
+     "aslakson-bol1950"
+    ],
+    "with_standard_uncertainty": 0,
+    "one_sd_interval_misses_c": 0,
+    "one_sd_missing_ids": []
+   },
+   "one standard deviation": {
+    "rows": 4,
+    "with_uncertainty": 4,
+    "interval_misses_c": 1,
+    "misses_by_more_than_2_stated": 0,
+    "missing_ids": [
+     "cohen-evenson1972"
+    ],
+    "with_standard_uncertainty": 4,
+    "one_sd_interval_misses_c": 1,
+    "one_sd_missing_ids": [
+     "cohen-evenson1972"
+    ]
+   }
+  }
+ },
+ "recommended": {
+  "all_rows": {
+   "rows": 13,
+   "with_uncertainty": 11,
+   "interval_misses_c": 4,
+   "misses_by_more_than_2_stated": 2,
+   "missing_ids": [
+    "birge1934",
+    "birge1941",
+    "dorsey1944",
+    "cohen1955"
+   ],
+   "with_standard_uncertainty": 8,
+   "one_sd_interval_misses_c": 2,
+   "one_sd_missing_ids": [
+    "birge1941",
+    "cohen1955"
+   ]
+  },
+  "values": [
+   {
+    "id": "birge1929",
+    "year": "1929",
+    "value_km_s": "299796",
+    "uncertainty_km_s": "4",
+    "kind": "probable error",
+    "z": "0.8855",
+    "z_standard": "0.5983108108108108108108108108108108108108"
+   },
+   {
+    "id": "birge1934",
+    "year": "1934",
+    "value_km_s": "299776",
+    "uncertainty_km_s": "4",
+    "kind": "not stated",
+    "z": "-4.1145",
+    "z_standard": ""
+   },
+   {
+    "id": "birge1941",
+    "year": "1941",
+    "value_km_s": "299776",
+    "uncertainty_km_s": "4",
+    "kind": "probable error",
+    "z": "-4.1145",
+    "z_standard": "-2.780067567567567567567567567567567567568"
+   },
+   {
+    "id": "dorsey1944",
+    "year": "1944",
+    "value_km_s": "299773",
+    "uncertainty_km_s": "14",
+    "kind": "not stated",
+    "z": "-1.389857142857142857142857142857142857143",
+    "z_standard": ""
+   },
+   {
+    "id": "dumond1953",
+    "year": "1953",
+    "value_km_s": "299792.9",
+    "uncertainty_km_s": "0.8",
+    "kind": "standard error",
+    "z": "0.5525",
+    "z_standard": "0.5525"
+   },
+   {
+    "id": "cohen1955",
+    "year": "1955",
+    "value_km_s": "299793.0",
+    "uncertainty_km_s": "0.3",
+    "kind": "standard error",
+    "z": "1.806666666666666666666666666666666666667",
+    "z_standard": "1.806666666666666666666666666666666666667"
+   },
+   {
+    "id": "iugg-helsinki",
+    "year": "",
+    "value_km_s": "299792.5",
+    "uncertainty_km_s": "0.4",
+    "kind": "not stated",
+    "z": "0.105",
+    "z_standard": ""
+   },
+   {
+    "id": "nasnrc1963",
+    "year": "1963",
+    "value_km_s": "299792.5",
+    "uncertainty_km_s": "0.3",
+    "kind": "three standard errors",
+    "z": "0.14",
+    "z_standard": "0.42"
+   },
+   {
+    "id": "tpl1969",
+    "year": "1969",
+    "value_km_s": "299792.500",
+    "uncertainty_km_s": "0.100",
+    "kind": "one standard deviation",
+    "z": "0.42",
+    "z_standard": "0.42"
+   },
+   {
+    "id": "ccdm1973",
+    "year": "1973",
+    "value_km_s": "299792.458",
+    "uncertainty_km_s": "0.0012",
+    "kind": "one standard deviation",
+    "z": "0",
+    "z_standard": "0"
+   },
+   {
+    "id": "codata1973",
+    "year": "1973",
+    "value_km_s": "299792.458",
+    "uncertainty_km_s": "0.0012",
+    "kind": "one standard deviation",
+    "z": "0",
+    "z_standard": "0"
+   },
+   {
+    "id": "cgpm1975",
+    "year": "1975",
+    "value_km_s": "299792.458",
+    "uncertainty_km_s": "",
+    "kind": "none",
+    "z": "",
+    "z_standard": ""
+   },
+   {
+    "id": "cgpm1983",
+    "year": "1983",
+    "value_km_s": "299792.458",
+    "uncertainty_km_s": "0",
+    "kind": "exact by definition",
+    "z": "",
+    "z_standard": ""
+   }
+  ],
+  "shifts_between_successive_values": [
+   {
+    "from": "birge1929",
+    "to": "birge1934",
+    "shift_km_s": "-20",
+    "in_units_of_earlier_uncertainty": "-5"
+   },
+   {
+    "from": "birge1934",
+    "to": "birge1941",
+    "shift_km_s": "0",
+    "in_units_of_earlier_uncertainty": "0"
+   },
+   {
+    "from": "birge1941",
+    "to": "dorsey1944",
+    "shift_km_s": "-3",
+    "in_units_of_earlier_uncertainty": "-0.75"
+   },
+   {
+    "from": "dorsey1944",
+    "to": "dumond1953",
+    "shift_km_s": "19.9",
+    "in_units_of_earlier_uncertainty": "1.421428571428571428571428571428571428571"
+   },
+   {
+    "from": "dumond1953",
+    "to": "cohen1955",
+    "shift_km_s": "0.1",
+    "in_units_of_earlier_uncertainty": "0.125"
+   },
+   {
+    "from": "cohen1955",
+    "to": "nasnrc1963",
+    "shift_km_s": "-0.5",
+    "in_units_of_earlier_uncertainty": "-1.666666666666666666666666666666666666667"
+   },
+   {
+    "from": "nasnrc1963",
+    "to": "tpl1969",
+    "shift_km_s": "0.000",
+    "in_units_of_earlier_uncertainty": "0.00"
+   },
+   {
+    "from": "tpl1969",
+    "to": "ccdm1973",
+    "shift_km_s": "-0.042",
+    "in_units_of_earlier_uncertainty": "-0.42"
+   },
+   {
+    "from": "ccdm1973",
+    "to": "codata1973",
+    "shift_km_s": "0.000",
+    "in_units_of_earlier_uncertainty": "0"
+   }
+  ]
+ },
+ "z_each_measured": [
+  {
+   "id": "fizeau1849",
+   "year": "1849",
+   "value_km_s": "315324.4444444444444444444444444444444444",
+   "uncertainty_km_s": "",
+   "kind": "none",
+   "z": "",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "foucault1862",
+   "year": "1862",
+   "value_km_s": "298000",
+   "uncertainty_km_s": "500",
+   "kind": "maximum correction",
+   "z": "-3.584916",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "newcomb-foucault1862",
+   "year": "1862",
+   "value_km_s": "298000",
+   "uncertainty_km_s": "",
+   "kind": "none",
+   "z": "",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "newcomb-cornu1874",
+   "year": "1874",
+   "value_km_s": "298500",
+   "uncertainty_km_s": "",
+   "kind": "none",
+   "z": "",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "newcomb-cornu1878",
+   "year": "1878",
+   "value_km_s": "300400",
+   "uncertainty_km_s": "",
+   "kind": "none",
+   "z": "",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "newcomb-listing1878",
+   "year": "1878",
+   "value_km_s": "299990",
+   "uncertainty_km_s": "",
+   "kind": "none",
+   "z": "",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "michelson1879-p141",
+   "year": "1879",
+   "value_km_s": "299944",
+   "uncertainty_km_s": "51",
+   "kind": "limiting error",
+   "z": "2.971411764705882352941176470588235294118",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "michelson1879-1891",
+   "year": "1879",
+   "value_km_s": "299910",
+   "uncertainty_km_s": "50",
+   "kind": "not stated",
+   "z": "2.35084",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "newcomb-michelson1879",
+   "year": "1879",
+   "value_km_s": "299910",
+   "uncertainty_km_s": "",
+   "kind": "none",
+   "z": "",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "youngforbes1881",
+   "year": "1881",
+   "value_km_s": "301382",
+   "uncertainty_km_s": "",
+   "kind": "none",
+   "z": "",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "michelson1882-1891",
+   "year": "1882",
+   "value_km_s": "299853",
+   "uncertainty_km_s": "60",
+   "kind": "total error bound",
+   "z": "1.009033333333333333333333333333333333333",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "newcomb-michelson1882",
+   "year": "1882",
+   "value_km_s": "299853",
+   "uncertainty_km_s": "",
+   "kind": "none",
+   "z": "",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "newcomb1882",
+   "year": "1882",
+   "value_km_s": "299860",
+   "uncertainty_km_s": "30",
+   "kind": "liberal allowance for probable error",
+   "z": "2.2514",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "newcomb1882-all",
+   "year": "1882",
+   "value_km_s": "299810",
+   "uncertainty_km_s": "",
+   "kind": "none",
+   "z": "",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "birge-cornu",
+   "year": "1874.8",
+   "value_km_s": "299990",
+   "uncertainty_km_s": "200",
+   "kind": "probable error",
+   "z": "0.98771",
+   "z_standard": "0.6673716216216216216216216216216216216216",
+   "main": "1"
+  },
+  {
+   "id": "birge-michelson1879",
+   "year": "1879.5",
+   "value_km_s": "299910",
+   "uncertainty_km_s": "50",
+   "kind": "probable error",
+   "z": "2.35084",
+   "z_standard": "1.588405405405405405405405405405405405405",
+   "main": "1"
+  },
+  {
+   "id": "birge-newcomb",
+   "year": "1882.7",
+   "value_km_s": "299860",
+   "uncertainty_km_s": "30",
+   "kind": "probable error",
+   "z": "2.2514",
+   "z_standard": "1.521216216216216216216216216216216216216",
+   "main": "1"
+  },
+  {
+   "id": "birge-michelson1882",
+   "year": "1882.8",
+   "value_km_s": "299853",
+   "uncertainty_km_s": "60",
+   "kind": "probable error",
+   "z": "1.009033333333333333333333333333333333333",
+   "z_standard": "0.6817792792792792792792792792792792792791",
+   "main": "1"
+  },
+  {
+   "id": "birge-perrotin",
+   "year": "1902.4",
+   "value_km_s": "299901",
+   "uncertainty_km_s": "84",
+   "kind": "probable error",
+   "z": "1.292166666666666666666666666666666666667",
+   "z_standard": "0.8730855855855855855855855855855855855858",
+   "main": "1"
+  },
+  {
+   "id": "birge-rosadorsey",
+   "year": "1906.0",
+   "value_km_s": "299784",
+   "uncertainty_km_s": "10",
+   "kind": "probable error",
+   "z": "-0.8458",
+   "z_standard": "-0.5714864864864864864864864864864864864865",
+   "main": "1"
+  },
+  {
+   "id": "birge-mercier",
+   "year": "1923.0",
+   "value_km_s": "299782",
+   "uncertainty_km_s": "30",
+   "kind": "probable error",
+   "z": "-0.3486",
+   "z_standard": "-0.2355405405405405405405405405405405405405",
+   "main": "1"
+  },
+  {
+   "id": "birge-michelson1926",
+   "year": "1926.5",
+   "value_km_s": "299798",
+   "uncertainty_km_s": "15",
+   "kind": "probable error",
+   "z": "0.3694666666666666666666666666666666666667",
+   "z_standard": "0.2496396396396396396396396396396396396397",
+   "main": "1"
+  },
+  {
+   "id": "birge-mittelstaedt",
+   "year": "1928.0",
+   "value_km_s": "299786",
+   "uncertainty_km_s": "10",
+   "kind": "probable error",
+   "z": "-0.6458",
+   "z_standard": "-0.4363513513513513513513513513513513513514",
+   "main": "1"
+  },
+  {
+   "id": "birge-mpp",
+   "year": "1932.5",
+   "value_km_s": "299774",
+   "uncertainty_km_s": "4",
+   "kind": "probable error",
+   "z": "-4.6145",
+   "z_standard": "-3.117905405405405405405405405405405405405",
+   "main": "1"
+  },
+  {
+   "id": "birge-anderson1936",
+   "year": "1936.8",
+   "value_km_s": "299771",
+   "uncertainty_km_s": "10",
+   "kind": "probable error",
+   "z": "-2.1458",
+   "z_standard": "-1.449864864864864864864864864864864864865",
+   "main": "1"
+  },
+  {
+   "id": "birge-huttel",
+   "year": "1937.0",
+   "value_km_s": "299771",
+   "uncertainty_km_s": "10",
+   "kind": "probable error",
+   "z": "-2.1458",
+   "z_standard": "-1.449864864864864864864864864864864864865",
+   "main": "1"
+  },
+  {
+   "id": "birge-anderson1940",
+   "year": "1940.0",
+   "value_km_s": "299776",
+   "uncertainty_km_s": "6",
+   "kind": "probable error",
+   "z": "-2.743",
+   "z_standard": "-1.853378378378378378378378378378378378378",
+   "main": "1"
+  },
+  {
+   "id": "bokulich-rosadorsey",
+   "year": "1907",
+   "value_km_s": "299710",
+   "uncertainty_km_s": "30",
+   "kind": "maximum uncertainty",
+   "z": "-2.7486",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "bokulich-rosadorsey-birge",
+   "year": "1907",
+   "value_km_s": "299790",
+   "uncertainty_km_s": "10",
+   "kind": "probable error",
+   "z": "-0.2458",
+   "z_standard": "-0.1660810810810810810810810810810810810811",
+   "main": "0"
+  },
+  {
+   "id": "bokulich-mercier",
+   "year": "1924",
+   "value_km_s": "299700",
+   "uncertainty_km_s": "30",
+   "kind": "not stated",
+   "z": "-3.081933333333333333333333333333333333333",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "bokulich-michelson",
+   "year": "1927",
+   "value_km_s": "299796",
+   "uncertainty_km_s": "4",
+   "kind": "probable error",
+   "z": "0.8855",
+   "z_standard": "0.5983108108108108108108108108108108108108",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-t1-michelson1879",
+   "year": "1879",
+   "value_km_s": "299910",
+   "uncertainty_km_s": "50",
+   "kind": "not stated",
+   "z": "2.35084",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-t1-newcomb1882",
+   "year": "1882",
+   "value_km_s": "299860",
+   "uncertainty_km_s": "30",
+   "kind": "not stated",
+   "z": "2.2514",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-t1-michelson1882",
+   "year": "1882",
+   "value_km_s": "299850",
+   "uncertainty_km_s": "60",
+   "kind": "not stated",
+   "z": "0.9590333333333333333333333333333333333333",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-t1-perrotin1902",
+   "year": "1902",
+   "value_km_s": "299880",
+   "uncertainty_km_s": "60",
+   "kind": "not stated",
+   "z": "1.459033333333333333333333333333333333333",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-rosadorsey",
+   "year": "1906",
+   "value_km_s": "299784",
+   "uncertainty_km_s": "30",
+   "kind": "not stated",
+   "z": "-0.2819333333333333333333333333333333333333",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-mercier",
+   "year": "1923",
+   "value_km_s": "299782",
+   "uncertainty_km_s": "30",
+   "kind": "not stated",
+   "z": "-0.3486",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-t2-michelson1924",
+   "year": "1924",
+   "value_km_s": "299802",
+   "uncertainty_km_s": "30",
+   "kind": "not stated",
+   "z": "0.3180666666666666666666666666666666666667",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t2-michelson1926",
+   "year": "1926",
+   "value_km_s": "299798",
+   "uncertainty_km_s": "4",
+   "kind": "not stated",
+   "z": "1.3855",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-t2-karolus1928",
+   "year": "1928",
+   "value_km_s": "299786",
+   "uncertainty_km_s": "30",
+   "kind": "not stated",
+   "z": "-0.2152666666666666666666666666666666666667",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-t3-mpp1935",
+   "year": "1935",
+   "value_km_s": "299774",
+   "uncertainty_km_s": "11",
+   "kind": "not stated",
+   "z": "-1.678",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-t3-anderson1937",
+   "year": "1937",
+   "value_km_s": "299771",
+   "uncertainty_km_s": "15",
+   "kind": "not stated",
+   "z": "-1.430533333333333333333333333333333333333",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-t3-huttel1940",
+   "year": "1940",
+   "value_km_s": "299771",
+   "uncertainty_km_s": "10",
+   "kind": "not stated",
+   "z": "-2.1458",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-t3-anderson1941",
+   "year": "1941",
+   "value_km_s": "299776",
+   "uncertainty_km_s": "14",
+   "kind": "not stated",
+   "z": "-1.175571428571428571428571428571428571429",
+   "z_standard": "",
+   "main": "0"
+  },
+  {
+   "id": "aslakson-essen1947",
+   "year": "1947",
+   "value_km_s": "299793",
+   "uncertainty_km_s": "9",
+   "kind": "not stated",
+   "z": "0.06022222222222222222222222222222222222222",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t6-smith1947",
+   "year": "1947",
+   "value_km_s": "299786",
+   "uncertainty_km_s": "50",
+   "kind": "not stated",
+   "z": "-0.12916",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t6-jones1947",
+   "year": "1947",
+   "value_km_s": "299782",
+   "uncertainty_km_s": "25",
+   "kind": "not stated",
+   "z": "-0.41832",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t6-essen1948",
+   "year": "1948",
+   "value_km_s": "299792",
+   "uncertainty_km_s": "3",
+   "kind": "not stated",
+   "z": "-0.1526666666666666666666666666666666666667",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t6-bergstrand1948",
+   "year": "1948",
+   "value_km_s": "299796",
+   "uncertainty_km_s": "2",
+   "kind": "not stated",
+   "z": "1.771",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t6-aslakson1949",
+   "year": "1949",
+   "value_km_s": "299792.4",
+   "uncertainty_km_s": "2.4",
+   "kind": "not stated",
+   "z": "-0.02416666666666666666666666666666666666667",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-essen1950",
+   "year": "1950",
+   "value_km_s": "299792.5",
+   "uncertainty_km_s": "3",
+   "kind": "limiting error",
+   "z": "0.014",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-bol1950",
+   "year": "1950",
+   "value_km_s": "299789.3",
+   "uncertainty_km_s": "0.4",
+   "kind": "mean square error",
+   "z": "-7.895",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t7-essen1950",
+   "year": "1950",
+   "value_km_s": "299792.5",
+   "uncertainty_km_s": "1",
+   "kind": "limiting error",
+   "z": "0.042",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t7-bergstrand1950",
+   "year": "1950",
+   "value_km_s": "299792.7",
+   "uncertainty_km_s": "0.25",
+   "kind": "not stated",
+   "z": "0.968",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t7-bergstrand1951",
+   "year": "1951",
+   "value_km_s": "299793.1",
+   "uncertainty_km_s": "0.2",
+   "kind": "not stated",
+   "z": "3.21",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-hiran1951",
+   "year": "1951",
+   "value_km_s": "299794.2",
+   "uncertainty_km_s": "1",
+   "kind": "not stated",
+   "z": "1.742",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t8-froome1952",
+   "year": "1952",
+   "value_km_s": "299792.6",
+   "uncertainty_km_s": "0.7",
+   "kind": "not stated",
+   "z": "0.2028571428571428571428571428571428571429",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t8-froome1953",
+   "year": "1953",
+   "value_km_s": "299793.0",
+   "uncertainty_km_s": "0.3",
+   "kind": "not stated",
+   "z": "1.806666666666666666666666666666666666667",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t10-ridgeway1953",
+   "year": "1953",
+   "value_km_s": "299792.3",
+   "uncertainty_km_s": "0.5",
+   "kind": "not stated",
+   "z": "-0.316",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t10-australia1954",
+   "year": "1954",
+   "value_km_s": "299792.35",
+   "uncertainty_km_s": "",
+   "kind": "none",
+   "z": "",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t10-oland1955",
+   "year": "1955",
+   "value_km_s": "299792.4",
+   "uncertainty_km_s": "0.4",
+   "kind": "not stated",
+   "z": "-0.145",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t8-froome1958",
+   "year": "1958",
+   "value_km_s": "299792.50",
+   "uncertainty_km_s": "0.10",
+   "kind": "not stated",
+   "z": "0.42",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "aslakson-t10-velichko1958",
+   "year": "1958",
+   "value_km_s": "299792.7",
+   "uncertainty_km_s": "0.3",
+   "kind": "not stated",
+   "z": "0.8066666666666666666666666666666666666667",
+   "z_standard": "",
+   "main": "1"
+  },
+  {
+   "id": "cohen-froome1957",
+   "year": "1957",
+   "value_km_s": "299792.500",
+   "uncertainty_km_s": "0.100",
+   "kind": "one standard deviation",
+   "z": "0.42",
+   "z_standard": "0.42",
+   "main": "0"
+  },
+  {
+   "id": "cohen-evenson1972",
+   "year": "1972",
+   "value_km_s": "299792.4562",
+   "uncertainty_km_s": "0.0011",
+   "kind": "one standard deviation",
+   "z": "-1.636363636363636363636363636363636363636",
+   "z_standard": "-1.636363636363636363636363636363636363636",
+   "main": "1"
+  },
+  {
+   "id": "cohen-baird1972",
+   "year": "1972",
+   "value_km_s": "299792.460",
+   "uncertainty_km_s": "0.006",
+   "kind": "one standard deviation",
+   "z": "0.3333333333333333333333333333333333333333",
+   "z_standard": "0.3333333333333333333333333333333333333333",
+   "main": "1"
+  },
+  {
+   "id": "cohen-bay1972",
+   "year": "1972",
+   "value_km_s": "299792.462",
+   "uncertainty_km_s": "0.018",
+   "kind": "one standard deviation",
+   "z": "0.2222222222222222222222222222222222222222",
+   "z_standard": "0.2222222222222222222222222222222222222222",
+   "main": "1"
+  }
+ ],
+ "birge_1941_table_1": {
+  "five_older_1874_1902": {
+   "ids": [
+    "birge-cornu",
+    "birge-michelson1879",
+    "birge-newcomb",
+    "birge-michelson1882",
+    "birge-perrotin"
+   ],
+   "weighted_mean": "299873.8658434066730440328144476331275184",
+   "internal_probable_error": "22.61302308273388895331627590211035313871",
+   "sqrt_chi2_over_n_minus_1_with_probable_errors": "0.5697277655195866293910378570719903504569",
+   "ratio_of_external_to_internal_probable_error": "0.3842813778429611815242550345950574913832"
+  },
+  "eight_later_1906_1940": {
+   "ids": [
+    "birge-rosadorsey",
+    "birge-mercier",
+    "birge-michelson1926",
+    "birge-mittelstaedt",
+    "birge-mpp",
+    "birge-anderson1936",
+    "birge-huttel",
+    "birge-anderson1940"
+   ],
+   "weighted_mean": "299776.4376278118609406952965235173824130",
+   "internal_probable_error": "2.713293789876807476078627082444276517536",
+   "sqrt_chi2_over_n_minus_1_with_probable_errors": "0.8066771852979533221852226991541587206987",
+   "ratio_of_external_to_internal_probable_error": "0.5441037614834695158139327105794800571113"
+  },
+  "note": "Henrion and Fischhoff (p. 794) give 0.544 for the Birge ratio of Birge's 1941 analysis. The eight later results give 0.6745 x sqrt(chi2/(n - 1)) = 0.544 with the probable errors as weights, so 0.544 is the ratio of the external to the internal probable error.",
+  "printed": {
+   "five_older": "299,873 (Birge 1941 p. 100, quoted by Bokulich and Bocchi p. 10)",
+   "eight_later": "299,776 ± 4 (Bokulich and Bocchi p. 10; Aslakson Table V)"
+  }
+ },
+ "aslakson_group_means": {
+  "tables_I_to_III": {
+   "Table I": {
+    "printed": "299 875 ± 55",
+    "plain_mean_of_rows": "299875",
+    "n": 4
+   },
+   "Table II": {
+    "printed": "299 795 ± 18",
+    "plain_mean_of_rows": "299795.3333333333333333333333333333333333",
+    "n": 3
+   },
+   "Table III": {
+    "printed": "299 773 ± 12.5",
+    "plain_mean_of_rows": "299773",
+    "n": 4
+   }
+  },
+  "table_IV": [
+   {
+    "dates": "1879-1902",
+    "mean": "299 875",
+    "error": "55",
+    "methods": 2,
+    "observers": 3,
+    "observations": 4
+   },
+   {
+    "dates": "1924-1928",
+    "mean": "299 795",
+    "error": "18",
+    "methods": 2,
+    "observers": 2,
+    "observations": 3
+   },
+   {
+    "dates": "1935-1941",
+    "mean": "299 773",
+    "error": "12.5",
+    "methods": 2,
+    "observers": 3,
+    "observations": 3
+   }
+  ]
+ },
+ "henrion_fischhoff_1986": {
+  "source": "M. Henrion and B. Fischhoff, Assessing uncertainty in physical constants, Am. J. Phys. 54 (1986) 791-798.",
+  "probable_error_to_sd": "s.e. = 1.48 x probable error (Fig. 1 caption, p. 793; note 21, p. 797).",
+  "overestimate_1876_1902": "about 70 km/s (p. 793)",
+  "underestimate_1905_1950": "about 15 km/s on the average (p. 793)",
+  "birge_ratio_c_1875_1941": "1.47, N = 13 (Table I, p. 794)",
+  "birge_ratio_c_1947_1958": "1.32, N = 14 (Table I, p. 794)",
+  "birge_ratio_c_1875_1958": "1.42, N = 27 (Table I, p. 794)",
+  "birge_ratio_recommended_1928_1973": "7.42, N = 40 (Table I, p. 794)",
+  "birge_1941_own_ratio": "Birge's 1941 analysis gave a Birge ratio of 0.544 (p. 794).",
+  "recommended_values_figure": "Fig. 2 (p. 793) plots the recommended values of 1929-1973; it gives no table."
+ },
+ "not_found": [
+  "The recommended value of Cohen, Crowe and DuMond 1957 was not found in any source read. The 1963 value is the NAS-NRC one, from the adjustment of DuMond and Cohen (NBS Technical News Bulletin p. 175).",
+  "The page of eq. (7) in Cohen and others 1955 was not fixed; the same value is in Table XII, p. 377.",
+  "Fizeau 1849 states no uncertainty. Several rows of Newcomb's list have none.",
+  "The year of the IUGG resolution quoted by Aslakson is not printed there.",
+  "Aslakson does not say what kind of error his tables give, except for Essen (limiting) and Bol (mean square).",
+  "Birge 1941 and Birge 1929 were not read; Table 1 of Birge 1941 was read in the reprint of Bokulich and Bocchi."
+ ],
+ "sources_read": {
+  "date": "2026-12-23",
+  "sha256": {
+   "https://archive.org/download/comptes-rendus-hebdomadaires-academie-des-sciences_1849-07-23_29_4/comptes-rendus-hebdomadaires-academie-des-sciences_1849-07-23_29_4_djvu.txt": "8771916e9e658fe648c8c299f4f972a7823cf143fdab120813255357d74503b3",
+   "https://archive.org/download/comptes-rendus-hebdomadaires-academie-des-sciences_1849-07-23_29_4/comptes-rendus-hebdomadaires-academie-des-sciences_1849-07-23_29_4.pdf": "1edcdd41984f31930994047bc2a6d2b02d5a4fd4238ef563753e7f9c736dec8b",
+   "https://archive.org/download/comptes-rendus-hebdomadaires-academie-des-sciences_1862-09-22_55_12/comptes-rendus-hebdomadaires-academie-des-sciences_1862-09-22_55_12_djvu.txt": "b4e8f09629dedaa6adef778d1e5e8424c3bc737b3f42461b94a17ebee86dd691",
+   "https://archive.org/download/comptes-rendus-hebdomadaires-academie-des-sciences_1862-09-22_55_12/comptes-rendus-hebdomadaires-academie-des-sciences_1862-09-22_55_12.pdf": "184dd4e2c986838adffd6fa86e05f1e33f8389fc8db0bbee857150feefde327a",
+   "https://archive.org/download/02aAstronomicalPapersPreparedForTheUse/02a-Astronomical_Papers_Prepared_for_the_use_djvu.txt": "c92e3228b1b89ae072e9835b238e9774ab2639644aba75e7e78be5ce021d03f4",
+   "https://archive.org/download/02aAstronomicalPapersPreparedForTheUse/02a-Astronomical_Papers_Prepared_for_the_use.pdf": "20955cd4c9f881673352259a3059cbaedc99ba7fff1ec169eea138a4c08ab4a6",
+   "https://archive.org/download/01Astronomicalpap00newcgoog/01-astronomicalpap00newcgoog.pdf": "cc00ba80efade0ae3c6eb4388a3a58f9a21b6bf91c19d02b75915149c2df8811",
+   "https://journals.lib.unb.ca/index.php/ihr/article/download/24143/27928/0": "870a90263efd70743c3b6c932dfeb7462e01c55ba3fea6652b6ef39f4fb57d2f",
+   "https://journals.lib.unb.ca/index.php/ihr/article/view/24143": "4b51f3b4e19e28ba7ba8f97c09039a868b200c2763ddd46d4992599935bfe45f",
+   "https://bokulich.org/wp-content/uploads/2022/11/kuhns-5th-law-thermo-preprint.pdf": "e9a9713fc43daee72a5e50ae832cc6a248d8ce06208b7f216011495abd950e04",
+   "https://archive.org/download/technicalnewsbul4710nati/technicalnewsbul4710nati_djvu.txt": "6628cc26df831c45600b7cfcb449b6d4c127fc579610a83a43251af5d03dbe3d",
+   "https://archive.org/download/technicalnewsbul4710nati/technicalnewsbul4710nati.pdf": "562e1030b36d9aa311800c3b5e6aaff713e5acead688c14b74038f922dfc86fc",
+   "https://srd.nist.gov/jpcrdreprint/1.3253130.pdf": "6020927598f583377b94866adad159990922fdba928b95adb15fbc73d0e5360c",
+   "https://www.bipm.org/en/committees/cg/cgpm/17-1983/resolution-1": "c433a8a57082180919c33452858eaada5d7e44ec4ded00e6156958aca3361da9",
+   "https://gwern.net/doc/statistics/bias/1986-henrion.pdf": "82c493a6a3e396ac7b47fd7343f2bfcbb75fe7d021329f69be06a2146cac07d6",
+   "https://archive.org/download/zrxf_reviews-of-modern-physics-vol.-25-ed.-by-s.-a.-goudsmit-j.-w.-buchta-1953-americ/Reviews%20of%20Modern%20Physics%20Vol.%2025%20%20Ed.%20by%20S.%20A.%20Goudsmit%2C%20J.%20W.%20Buchta%201953%20-%20American%20Instittute%20of%20Physics.pdf": "d90e7de65a1d55a53b90f9aa61c78b9f3c3dc39c8bdf26045f342154a3762932",
+   "https://archive.org/download/zrxf_reviews-of-modern-physics-vol.-25-ed.-by-s.-a.-goudsmit-j.-w.-buchta-1953-americ/Reviews%20of%20Modern%20Physics%20Vol.%2025%20%20Ed.%20by%20S.%20A.%20Goudsmit%2C%20J.%20W.%20Buchta%201953%20-%20American%20Instittute%20of%20Physics_djvu.txt": "bea111ddc57b572c2313853e6fb2e33ee3410269a258e9c6722dd5a935fae1a2",
+   "https://archive.org/download/ybfp_reviews-of-modern-physics-vol.-27-ed.-by-j.-w-buchta-r.-c-rehman-r.-f-chirsty-j./Reviews%20of%20Modern%20Physics%20Vol.%2027%20Ed.%20by%20J.%20W%20Buchta%2C%20R.C%20Rehman%2C%20R.%20F%20Chirsty%2C%20J.%20W.%20M.%20Dumond%201955%20-%20American%20Instittute%20of%20Physica.pdf": "40bff9d18e323807a885da12ffe993f26519e9d3ffd57760b4a29ce6d6f12f4e",
+   "https://archive.org/download/ybfp_reviews-of-modern-physics-vol.-27-ed.-by-j.-w-buchta-r.-c-rehman-r.-f-chirsty-j./Reviews%20of%20Modern%20Physics%20Vol.%2027%20Ed.%20by%20J.%20W%20Buchta%2C%20R.C%20Rehman%2C%20R.%20F%20Chirsty%2C%20J.%20W.%20M.%20Dumond%201955%20-%20American%20Instittute%20of%20Physica_djvu.txt": "48faf2d934442fb198399a2ee87c5d46ce904ad56f88fa81d75d45b9f788ccea"
+  }
+ }
+}

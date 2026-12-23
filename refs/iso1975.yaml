@@ -1,0 +1,9 @@
+key: iso1975
+type: standard
+title: "Acoustics: Standard tuning frequency (Standard musical pitch)"
+publisher: International Organization for Standardization
+year: 1975
+number: ISO 16:1975
+url: https://www.iso.org/standard/3601.html
+open: false
+note: Sets the frequency of the note A in the treble stave, A4, at 440 Hz. B1 Chapter 9 uses it to tie the notes of the equal-tempered scale to frequencies.

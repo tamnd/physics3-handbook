@@ -1,0 +1,73 @@
+# B1, chapter 6, fig:cok-egg-profile. The model egg of sec:cok-egg: a sphere of water of the mass m with
+# D = 1.5e-7 m^2/s, from T0, in water at Tw. The reader sets m, T0 and Tw. The times come from the full series
+# eq:cok-sphere-series: soft-boiled when the edge of the yolk, 0.70 R, reaches 63 °C, hard-boiled when the centre
+# reaches 85 °C. Left: the egg in section at the two times; right: the temperature against r at the two times. At
+# 60 g, 4 °C and 100 °C it is the still picture.
+inputs:
+  - key: m
+    label:
+      en: "Mass of the egg, <var>m</var> (g)"
+      vi: "Khối lượng quả trứng, <var>m</var> (g)"
+    min: 40
+    max: 80
+    step: 1
+    start: 60
+  - key: t0
+    label:
+      en: "Start temperature, <var>T</var><sub>0</sub> (°C)"
+      vi: "Nhiệt độ ban đầu, <var>T</var><sub>0</sub> (°C)"
+    min: 4
+    max: 25
+    step: 1
+    start: 4
+  - key: tw
+    label:
+      en: "Water temperature, <var>T</var><sub>w</sub> (°C)"
+      vi: "Nhiệt độ nước, <var>T</var><sub>w</sub> (°C)"
+    min: 86
+    max: 120
+    step: 0.5
+    start: 100
+readout:
+  - key: R
+    label: "<var>R</var>"
+    unit: "cm"
+    digits: 2
+  - key: ts
+    label:
+      en: "soft-boiled"
+      vi: "luộc lòng đào"
+    unit: "min"
+    digits: 1
+  - key: th
+    label:
+      en: "hard-boiled"
+      vi: "luộc chín"
+    unit: "min"
+    digits: 1
+say:
+  boil:
+    en: "The edge of the yolk reaches 63 °C at {ts} min, and the centre reaches 85 °C at {th} min."
+    vi: "Mép lòng đỏ đạt 63 °C lúc {ts} min, còn tâm đạt 85 °C lúc {th} min."
+  slow:
+    en: "The water is not far above 85 °C, so the centre needs long to get there: {th} min."
+    vi: "Nước không nóng hơn 85 °C bao nhiêu, nên tâm cần lâu mới đạt mức đó: {th} min."
+# sec:cok-egg: R = 2.43 cm for 60 g. ex:cok-egg-60: from 4 °C hard 16.9 min (1016 s by the first term), soft
+# 4.8 min; from 20 °C hard 15.7 min and soft 3.8 min. sec:cok-egg, large and small eggs: hard 14.0 min at 45 g and
+# 18.8 min at 70 g. ex:cok-fansipan: Tw = 89.5 °C gives hard 24.2 min and soft 6.0 min. exr:cok-pressure-cooker:
+# 120 °C gives 754 s, 12.6 min, by the first term; the full series gives 752 s, which rounds to 12.5 min.
+checks:
+  - in: {m: 60, t0: 4, tw: 100}
+    out: {R: 2.4285900630052812, ts: 4.778151514253087, th: 16.925070136908595, say: boil}
+  - in: {m: 60, t0: 20, tw: 100}
+    out: {ts: 3.800732589518647, th: 15.712144813858572}
+  - in: {m: 45, t0: 4, tw: 100}
+    out: {th: 13.971337568627801}
+  - in: {m: 70, t0: 4, tw: 100}
+    out: {th: 18.756926220970588}
+  - in: {m: 60, t0: 4, tw: 89.5}
+    out: {ts: 6.0391858547502, th: 24.153345036352583, say: slow}
+  - in: {m: 60, t0: 4, tw: 120}
+    out: {ts: 3.494225951504701, th: 12.535694220317351, say: boil}
+  - in: {m: 40, t0: 25, tw: 86}
+    out: {R: 2.121568835894111, ts: 3.7401317004893313, th: 24.343154267025685, say: slow}

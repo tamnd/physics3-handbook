@@ -733,6 +733,17 @@ radius of the orbit n: bán kính của quỹ đạo n
 speed of the electron on the orbit n: tốc độ của electron trên quỹ đạo n
 orbit frequency of the orbit n: tần số quỹ đạo của quỹ đạo n
 charge radius of the proton: bán kính điện tích của proton
+mass of the nucleus: khối lượng của hạt nhân
+Rydberg constant for a nucleus of mass M: hằng số Rydberg cho hạt nhân có khối lượng M
+mass of the deuteron: khối lượng của hạt nhân đơteri
+Rydberg constant of deuterium: hằng số Rydberg của đơteri
+wavelength of a line of hydrogen: bước sóng của một vạch của hiđrô
+wavelength of the same line of deuterium: bước sóng của cùng vạch đó của đơteri
+Rydberg constant of ionized helium: hằng số Rydberg của heli ion hoá
+mass of the nucleus of helium: khối lượng của hạt nhân heli
+wavelength in air: bước sóng trong không khí
+wave number in inverse micrometres in the formula of Edlén: số sóng tính bằng nghịch đảo micrômét trong công thức Edlén
+charge number of the nucleus: số điện tích của hạt nhân
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng
@@ -758,6 +769,31 @@ position of a line on a photo, in pixels: vị trí của một vạch trên ả
 centre of a calibration, in pixels: tâm của phép hiệu chuẩn, tính bằng điểm ảnh
 coefficient of a calibration: hệ số của phép hiệu chuẩn
 standard deviation of the residuals of a fit: độ lệch chuẩn của các phần dư của phép khớp
+
+# F1 chapter 11, Estimation with physics
+
+force of a surface on an edge: lực của một mặt lên một cạnh
+surface tension of a liquid: sức căng mặt ngoài của chất lỏng
+length of an edge or size of a drop: độ dài của một cạnh hoặc kích thước của một giọt
+Bond number: số Bond
+density of a liquid, of rock or of a solid: khối lượng riêng của chất lỏng, của đá hoặc của chất rắn
+gravity at the surface of a body: gia tốc trọng trường ở bề mặt một thiên thể
+mass of an insect or of a drop: khối lượng của một con côn trùng hoặc của một giọt
+radius of a tip or of a region: bán kính của một đầu ống hoặc của một vùng
+volume of a drop: thể tích của một giọt
+pressure at the base of a column: áp suất ở chân một cột
+height of a column or a mountain: độ cao của một cột hoặc một ngọn núi
+yield stress of rock: giới hạn chảy của đá
+highest column that does not crush its base: cột cao nhất không nghiền nát chân của nó
+constant of gravitation: hằng số hấp dẫn
+mass of a body of the solar system: khối lượng của một thiên thể trong hệ Mặt Trời
+radius of a body of the solar system: bán kính của một thiên thể trong hệ Mặt Trời
+radius at which a body becomes round: bán kính mà ở đó một thiên thể trở nên tròn
+distance between atoms in a solid: khoảng cách giữa các nguyên tử trong chất rắn
+mass number: số khối
+energy of the bonds of one atom: năng lượng liên kết của một nguyên tử
+bulk modulus: suất nén khối
+speed of sound in a solid: tốc độ âm thanh trong chất rắn
 
 # T1 Thermal Physics (the other names of T1 are the names above)
 

@@ -1,0 +1,11 @@
+key: sturm1836
+type: article
+authors: [Charles François Sturm]
+title: Mémoire sur les équations différentielles linéaires du second ordre
+journal: Journal de Mathématiques Pures et Appliquées
+volume: 1
+year: 1836
+pages: "106-186"
+url: https://www.numdam.org/item/JMPA_1836_1_1__106_0.pdf
+open: true
+note: The paper, in French, that compares the solutions of two equations of the form (p y')' + (lambda w - q) y = 0 and counts their zeros. It shows that the zeros move as the parameter grows, which gives the count of zeros of each mode. It was sent to the Academy in 1833. Chapter 8 cites it in its history note.

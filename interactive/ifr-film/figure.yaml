@@ -7,7 +7,7 @@ inputs:
   - key: d
     label:
       en: "Thickness of the film, <var>d</var> (nm)"
-      vi: "Bề dày của màng, <var>d</var> (nm)"
+      vi: "Độ dày của màng, <var>d</var> (nm)"
     min: 0
     max: 1500
     step: 1
@@ -24,13 +24,13 @@ readout:
   - key: nmax
     label:
       en: "visible maxima"
-      vi: "số cực đại thấy được"
+      vi: "số cực đại nhìn thấy"
     unit: ""
     digits: 0
   - key: R550
     label:
       en: "reflectance at 550 nm, <var>R</var>"
-      vi: "hệ số phản xạ ở 550 nm, <var>R</var>"
+      vi: "độ phản xạ ở 550 nm, <var>R</var>"
     unit: ""
     digits: 4
 say:
@@ -39,10 +39,13 @@ say:
     vi: "Màng quá mỏng nên không phản xạ: hai sóng phản xạ triệt tiêu nhau, và màng trông đen."
   coloured:
     en: "The two reflections add at some wavelengths and cancel at others, so the film looks coloured. Visible maxima (nm): {peaks}."
-    vi: "Hai sóng phản xạ tăng cường nhau ở một số bước sóng và triệt tiêu nhau ở các bước sóng khác, nên màng có màu. Các cực đại thấy được (nm): {peaks}."
+    vi: "Hai sóng phản xạ tăng cường nhau ở một số bước sóng và triệt tiêu nhau ở các bước sóng khác, nên màng có màu. Các cực đại nhìn thấy (nm): {peaks}."
+  nomax:
+    en: "No maximum lies in the visible, but the film still reflects some wavelengths more than others, and these give it its colour."
+    vi: "Không có cực đại nào trong vùng nhìn thấy, nhưng màng vẫn phản xạ một số bước sóng mạnh hơn các bước sóng khác, và chúng cho màng màu sắc."
   pale:
     en: "Many orders overlap, the colour fades: the visible maxima ({peaks} nm) lie close together and cover the whole spectrum."
-    vi: "Nhiều bậc chồng lên nhau, màu nhạt dần: các cực đại thấy được ({peaks} nm) nằm sát nhau và phủ khắp quang phổ."
+    vi: "Nhiều bậc chồng lên nhau, màu nhạt dần: các cực đại nhìn thấy ({peaks} nm) nằm sát nhau và phủ khắp quang phổ."
 # The values come from the formulas of figure.js; the colours are those of film_rgb in figs/E3/_e3_07.py (checked
 # against it), and R at 550 nm for soap is 0.00195 at 10 nm, 0.00758 at 20 nm and 0.01626 at 30 nm.
 checks:
@@ -53,9 +56,9 @@ checks:
   - in: {d: 19, n: 1.333}
     out: {nmax: 0, R550: 0.006865224689641939, col: "#495466", peaks: "none", say: "black"}
   - in: {d: 20, n: 1.333}
-    out: {nmax: 0, R550: 0.007578417724155934, col: "#4C586B", peaks: "none", say: "coloured"}
+    out: {nmax: 0, R550: 0.007578417724155934, col: "#4C586B", peaks: "none", say: "nomax"}
   - in: {d: 30, n: 1.333}
-    out: {nmax: 0, R550: 0.016255144325038186, col: "#6F7E97", peaks: "none", say: "coloured"}
+    out: {nmax: 0, R550: 0.016255144325038186, col: "#6F7E97", peaks: "none", say: "nomax"}
   - in: {d: 100, n: 1.333}
     out: {nmax: 1, R550: 0.07810501391344117, col: "#F9FFF5", peaks: "533", say: "coloured"}
   - in: {d: 1500, n: 1.333}

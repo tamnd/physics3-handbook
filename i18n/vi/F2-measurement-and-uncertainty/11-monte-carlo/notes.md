@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Stanislaw Ulam nảy ra ý tưởng này năm 1946, khi ông chơi trò xếp bài trong một lần bị ốm. Thay vì đếm các cách một ván bài có thể kết thúc, hãy chia nhiều ván và đếm số ván thắng. Cùng John von Neumann, ông dùng ý tưởng đó trên máy tính ENIAC cho đường đi của các nơtron qua vật chất. Nicholas Metropolis đặt tên nó theo sòng bạc Monte Carlo. Metropolis và Ulam mô tả phương pháp này cho các nhà thống kê năm 1949 [@metropolis1949]. Box và Muller đưa ra quy tắc của họ cho các lần rút có phân bố chuẩn năm 1958 [@box1958]. Năm 1968, Marsaglia chỉ ra rằng các bộ sinh thời đó đặt các số của chúng trên các mặt phẳng [@marsaglia1968]. Phương pháp đến với đo lường học muộn hơn nhiều. JCGM 101, bản bổ sung thứ nhất của GUM, biến nó thành một cách chuẩn để đánh giá độ bất định năm 2008 [@jcgm2008mc].
+Stanislaw Ulam nảy ra ý tưởng này năm 1946, khi ông chơi trò xếp bài trong một lần bị ốm. Thay vì đếm các cách một ván bài có thể kết thúc, hãy chia nhiều ván và đếm số ván thắng. Cùng John von Neumann, ông dùng ý tưởng đó trên máy tính ENIAC cho đường đi của các neutron qua vật chất. Nicholas Metropolis đặt tên nó theo sòng bạc Monte Carlo. Metropolis và Ulam mô tả phương pháp này cho các nhà thống kê năm 1949 [@metropolis1949]. Box và Muller đưa ra quy tắc của họ cho các lần rút có phân bố chuẩn năm 1958 [@box1958]. Năm 1968, Marsaglia chỉ ra rằng các bộ sinh thời đó đặt các số của chúng trên các mặt phẳng [@marsaglia1968]. Phương pháp đến với đo lường học muộn hơn nhiều. JCGM 101, bản bổ sung thứ nhất của GUM, biến nó thành một cách chuẩn để đánh giá độ bất định năm 2008 [@jcgm2008mc].
 :::
 
 ## Đi tiếp về đâu

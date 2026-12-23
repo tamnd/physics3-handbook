@@ -1,0 +1,4 @@
+# The labels of figs/B1/b1-09-exr-phone.py in Vietnamese.
+'$\text{level}\;(\mathrm{dB})$': '$\text{mức}\;(\mathrm{dB})$'
+? 'A graph of the level in decibels, from minus 70 to 0, against the frequency in hertz, from 0 to 1300. A noisy floor near minus 62 dB carries eight narrow peaks, evenly spaced from about 147 to 1176 hertz. The first, third, fifth and seventh peaks are tall, falling from 0 to about minus 17 dB. The second, fourth, sixth and eighth are short, near minus 34 to minus 43 dB.'
+: 'Một đồ thị của mức tính bằng đêxiben, từ âm 70 tới 0, theo tần số tính bằng héc, từ 0 tới 1300. Một nền nhiễu gần âm 62 dB mang tám đỉnh hẹp, cách đều từ khoảng 147 tới 1176 héc. Các đỉnh thứ nhất, thứ ba, thứ năm và thứ bảy cao, giảm từ 0 tới khoảng âm 17 dB. Các đỉnh thứ hai, thứ tư, thứ sáu và thứ tám thấp, ở gần âm 34 tới âm 43 dB.'
