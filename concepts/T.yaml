@@ -691,7 +691,7 @@
 - id: boltzmann-entropy
   term:
     en: Boltzmann entropy
-    vi: entropi Boltzmann
+    vi: entropy Boltzmann
   forms:
     en: ["Boltzmann's entropy formula"]
   home: T1/14-statistics/02-stt-boltzmann-entropy
