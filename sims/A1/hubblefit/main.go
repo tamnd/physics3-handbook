@@ -236,10 +236,15 @@ func run(args []string, w io.Writer) error {
 	sets = append(sets, s, Set{Name: "cf4-snia-200", Source: "the same galaxies within 200 Mpc",
 		Fits: []model.Fit{nw}, Points: near})
 
-	lp, err := readPoints(*lab, model.Columns{Name: "name", D: "d_mpc", SigD: "e_d_mpc", V: "z_sdss", SigV: "zerr_sdss",
-		VScale: model.C})
+	lt, err := readTable(*lab)
 	if err != nil {
 		return err
+	}
+	nameByPGC(lt)
+	lp, err := lt.Points(model.Columns{Name: "name", D: "d_mpc", SigD: "e_d_mpc", V: "z_sdss", SigV: "zerr_sdss",
+		VScale: model.C})
+	if err != nil {
+		return fmt.Errorf("%s: %v", *lab, err)
 	}
 	s, err = both("lab", "the galaxies of the lab: v = cz from the heliocentric SDSS redshift", lp, *pec)
 	if err != nil {
@@ -326,4 +331,18 @@ func print(w io.Writer, s Summary) error {
 
 func write(dir, name, text string) error {
 	return os.WriteFile(filepath.Join(dir, name), []byte(text), 0o644)
+}
+
+// nameByPGC names each galaxy of the table that has no name by its number in the PGC, as PGC4401478.
+func nameByPGC(t model.Table) {
+	n, okn := t.Cols["name"]
+	p, okp := t.Cols["pgc"]
+	if !okn || !okp {
+		return
+	}
+	for _, row := range t.Rows {
+		if n < len(row) && p < len(row) && strings.TrimSpace(row[n]) == "" && strings.TrimSpace(row[p]) != "" {
+			row[n] = "PGC" + strings.TrimSpace(row[p])
+		}
+	}
 }

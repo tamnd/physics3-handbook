@@ -84,6 +84,13 @@ func TestOutput(t *testing.T) {
 	if len(lines) != 24+2 || !strings.HasPrefix(lines[0], "# go run ./A1/hubblefit") {
 		t.Errorf("residuals-hubble1929.csv has %d lines, first %q", len(lines), lines[0])
 	}
+	lab, err := os.ReadFile(filepath.Join(dir, "residuals-lab.csv"))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(string(lab), "\nNGC4332,44.9,") || !strings.Contains(string(lab), "\nPGC4401478,225.2,") {
+		t.Errorf("residuals-lab.csv names:\n%s", lab)
+	}
 }
 
 // With -in the command fits the reader's own table and prints it; it refuses a negative pec and a missing file.

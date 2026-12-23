@@ -36,7 +36,7 @@ The first line of each CSV file is a comment with the command that wrote it. `ou
 - Hubble's numbers with the motion of the Sun: K = 465 +- 56 km/s/Mpc, X = -69 +- 79, Y = 235 +- 152, Z = -200 +- 82 km/s, a speed of 317 km/s and an rms of 187 km/s. Hubble gave 465 +- 50, -65, 226 and -195.
 - Hubble's velocities against the distances of Cosmicflows-4: 51.1 +- 4.0 km/s/Mpc plain and 51.0 +- 6.5 weighted (chi^2 8.8 for 23 degrees of freedom); with the motion of the Sun, K = 53 +- 5. His distances were short by a factor of about 8. At these distances the peculiar velocities are a large part of each velocity.
 - The 988 SN Ia galaxies: 73.39 +- 0.17 km/s/Mpc weighted (chi^2 1106 for 987), 72.88 +- 0.19 plain, 75.77 +- 0.18 corrected with q0 = -0.55, and 73.83 +- 0.22 for the 771 galaxies within 200 Mpc. These errors hold the scatter only; the zero point of the distances is worth about 4 percent.
-- The lab: 69.68 +- 1.24 km/s/Mpc weighted (chi^2 6.9 for 10), 70.21 +- 0.93 plain; the largest residual is -364 km/s, NGC 4332 at 44.9 Mpc.
+- The lab: 69.68 +- 1.24 km/s/Mpc weighted (chi^2 6.9 for 10), 70.21 +- 0.93 plain, rms 487 km/s. The residuals run from -729 to +1004 km/s; the largest, +1004 km/s for PGC 4401478 at 225.2 Mpc, has the largest error of the distance (13.5 Mpc) and a pull of only 1.02. In the residual file a galaxy with no name is named by its PGC number.
 
 ## Tests
 
@@ -47,4 +47,4 @@ The first line of each CSV file is a comment with the command that wrote it. `ou
 - The fitted velocity and the residual add up to v, and the pulls are r/sigma. The correction is 1.0775 at z = 0.1 with q0 = -0.55, and nothing at z = 0.
 - The solar fit of 24 synthetic points made with K = 465, X = -65, Y = 226 and Z = -195 gives them back to 1e-8, and refuses four points.
 - The fits refuse one point, a zero distance, a negative spread and points with no error when the spread is 0. A table reads its comment, skips a row with an empty distance, turns redshifts into cz and refuses a missing column.
-- The command writes the files: H of Hubble's plain fit from 400 to 550, his K within 465 +- 50 with 24 objects, the fit with Cosmicflows-4 distances from 40 to 80, the SN Ia galaxies from 65 to 80 with an error at most 1, and the lab from 60 to 80 with an error at most 5. A table given with `-in` prints its fit, and the command refuses a negative `-pec` and a missing file.
+- The command writes the files: H of Hubble's plain fit from 400 to 550, his K within 465 +- 50 with 24 objects, the fit with Cosmicflows-4 distances from 40 to 80, the SN Ia galaxies from 65 to 80 with an error at most 1, and the lab from 60 to 80 with an error at most 5; the residuals of the lab name NGC4332 and PGC4401478. A table given with `-in` prints its fit, and the command refuses a negative `-pec` and a missing file.
