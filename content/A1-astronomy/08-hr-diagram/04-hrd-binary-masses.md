@@ -21,7 +21,7 @@ In a *visual binary* a telescope shows the two stars apart, and their orbit can 
 @fig:hrd-sirius-orbit draws the orbit of Sirius B around Sirius A, as Bond and his colleagues fit it to the measures of 150 years [@bond2017]. The plane of the orbit is tilted to the sky, so we see a squashed ellipse. A tilted ellipse still looks like an ellipse, but Sirius A no longer sits at its focus. The offset fixes the tilt, and from it follows the true orbit, with $P = \qty{50.1284}{yr}$, a semi-major axis of $\qty{7.4957}{″}$ and the eccentricity 0.591.
 
 ::: figure fig:hrd-sirius-orbit {fig=a1-08-sirius-orbit width=0.8}
-The orbit of Sirius B around Sirius A on the sky, from the elements of Bond and others [@bond2017]. North is up and east to the left, and the offsets are in arcseconds. The dots mark Sirius B in the years given. It was nearest to Sirius A in 1994 and farthest in 2019, and it was first seen in 1862.
+The orbit of Sirius B around Sirius A on the sky, from the elements of Bond and others [@bond2017]. North is up and east to the left, and the bar shows 5 arcseconds. The dots mark Sirius B in the years given. It was nearest to Sirius A in space in 1994 and farthest in 2019, and it was first seen in 1862. The tilt of the orbit shifts the nearest and farthest points on the sky to 1993 and 2023.
 :::
 
 The motions of both stars around the barycentre were also measured, against the far stars of the field. Sirius A moves on an ellipse with a semi-major axis of $\qty{2.4761}{″}$, and Sirius B on one of $\qty{7.4957}{″} - \qty{2.4761}{″} = \qty{5.0196}{″}$ [@bond2017]. @fig:hrd-barycentre draws the two ellipses. At every moment the two stars lie on opposite sides of the barycentre, on one line through it.
@@ -49,7 +49,7 @@ The rough numbers of @ex:binary-masses, $\qty{20}{au}$ and 50 years, describe th
 Most binaries are too far away, or their stars too close together, for a telescope to split them. Their spectra split them. In 1889 Edward Pickering found that the lines of Mizar A, in the handle of the Big Dipper, doubled and merged again with a steady period [@fraknoi2022, Section 18.2]. A **spectroscopic binary** is a binary seen as one point of light, whose spectral lines shift back and forth with the period of the orbit. Each shift is the Doppler effect of @eq:spc-radial-velocity.
 
 ::: derivation der:hrd-sb-mass (Masses from two velocity curves)
-Take circular orbits, and let the plane of the orbit make the inclination $i$ with the plane of the sky: $i = 90°$ when we see the orbit edge on. Star 1 moves on a circle of radius $a_1$ at the speed $2\pi a_1/P$. Only the part of its velocity along the line of sight shifts its lines. That part swings between $+K_1$ and $-K_1$ about the velocity of the barycentre, with
+Take circular orbits, and let the plane of the orbit make the inclination $i$ with the plane of the sky: $i = \qty{90}{°}$ when we see the orbit edge on. Star 1 moves on a circle of radius $a_1$ at the speed $2\pi a_1/P$. Only the part of its velocity along the line of sight shifts its lines. That part swings between $+K_1$ and $-K_1$ about the velocity of the barycentre, with
 $$ K_1 = \frac{2 \pi a_1 \sin i}{P} , \qquad K_2 = \frac{2 \pi a_2 \sin i}{P} . $$
 The half swings $K_1$ and $K_2$ are read from the two curves. Their ratio gives the ratio of the masses by @eq:hrd-orbit-ratio, with $\sin i$ and $P$ cancelling:
 $$ \frac{m_1}{m_2} = \frac{K_2}{K_1} . $$ {#eq:hrd-mass-ratio}
@@ -63,10 +63,10 @@ $$ (m_1 + m_2) \sin^3 i = \frac{P\,(K_1 + K_2)^3}{2 \pi G} . $$ {#eq:hrd-sb-mass
 A spectroscopic binary with circular orbits seen edge on, with the numbers of @ex:hrd-sb-masses. Top: the radial velocities of star 1 (solid) and star 2 (dashed) against the time, over two periods; the velocity of the barycentre is taken as 0. Bottom: the line H$\alpha$ in the light of the pair at the four moments a, b, c and d. At a and c the line splits in two; at b and d the stars move across the line of sight and the two lines merge.
 :::
 
-The shifts give only $\sin i$ times the speeds, so @eq:hrd-sb-mass gives the masses times $\sin^3 i$. These are lower limits: an orbit seen at $i = 30°$ hides seven eighths of the mass. The ratio of @eq:hrd-mass-ratio needs no inclination. To get the masses themselves, we need $i$, and an eclipse gives it.
+The shifts give only $\sin i$ times the speeds, so @eq:hrd-sb-mass gives the masses times $\sin^3 i$. These are lower limits: an orbit seen at $i = \qty{30}{°}$ hides seven eighths of the mass. The ratio of @eq:hrd-mass-ratio needs no inclination. To get the masses themselves, we need $i$, and an eclipse gives it.
 
 ::: example ex:hrd-sb-masses (A pair weighed by its lines)
-A spectroscopic binary has the period $P = \qty{5.00}{d}$, and its velocity curves have the half swings $K_1 = \qty{81.0}{km/s}$ and $K_2 = \qty{108.0}{km/s}$. Its orbit is seen edge on, $i = 90°$. Find the masses of the two stars and the distance between them.
+A spectroscopic binary has the period $P = \qty{5.00}{d}$, and its velocity curves have the half swings $K_1 = \qty{81.0}{km/s}$ and $K_2 = \qty{108.0}{km/s}$. Its orbit is seen edge on, $i = \qty{90}{°}$. Find the masses of the two stars and the distance between them.
 
 In SI units, $P = \qty{4.320e5}{s}$ and $K_1 + K_2 = \qty{1.890e5}{m/s}$. By @eq:hrd-sb-mass with $\sin i = 1$,
 $$ m_1 + m_2 = \frac{\qty{4.320e5}{s} \times (\qty{1.890e5}{m/s})^3}{2\pi \times \const{G}} = \qty{6.955e30}{kg} . $$
@@ -97,7 +97,7 @@ $$ R_\mathrm{L} = \frac{\qty{1.890e5}{m/s} \times \qty{26500}{s}}{4} = \qty{1.25
 With $R_\odot = \const{R_sun}$, the radii are $1.80\,R_\odot$ and $1.40\,R_\odot$. The velocity curves tell which star is in front at each dip, and here the star of $2.00\,M_\odot$ is the larger one.
 :::
 
-An eclipse also fixes the inclination. The stars of @ex:hrd-eclipse-radii are $18.7\,R_\odot$ apart, and their radii add up to $3.2\,R_\odot$. They can hide each other only if the orbit is tilted from edge on by less than the angle whose sine is $3.2/18.7$, about $10°$. So $i$ lies above $80°$, and $\sin^3 i$ above 0.95. The shape of the dips fixes $i$ more closely, and the masses of @eq:hrd-sb-mass become masses, not lower limits.
+An eclipse also fixes the inclination. The stars of @ex:hrd-eclipse-radii are $18.7\,R_\odot$ apart, and their radii add up to $3.2\,R_\odot$. They can hide each other only if the orbit is tilted from edge on by less than the angle whose sine is $3.2/18.7$, about $\qty{10}{°}$. So $i$ lies above $\qty{80}{°}$, and $\sin^3 i$ above 0.95. The shape of the dips fixes $i$ more closely, and the masses of @eq:hrd-sb-mass become masses, not lower limits.
 
 ## The masses and radii of the stars
 

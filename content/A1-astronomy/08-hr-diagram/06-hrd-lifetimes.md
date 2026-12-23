@@ -45,7 +45,7 @@ The HR diagrams of three open clusters, absolute magnitude $M_G$ against colour 
 
 The Pleiades are the youngest, at about 110 million years [@babusiaux2018]. Their main sequence runs up to the brightest star of the list, Pleione, at $M_G = -0.5$, and no giant has yet appeared. By @eq:hrd-turn-off-mass the turn-off lies at about $6\,M_\odot$, above the top of the list. The six brightest stars of the cluster, Alcyone, Atlas, Electra, Maia, Merope and Taygeta, are not among the members of the list. They would extend the top of the diagram towards that turn-off.
 
-The Hyades, at about 790 million years [@babusiaux2018], have lost their heavier stars. Their main sequence ends near $M_G = 0.8$ at $G_\mathrm{BP} - G_\mathrm{RP} = 0.2$, among the A stars. A few giants sit at the upper right, near $M_G = 0$. M67 is older still, at about 3.5 billion years [@babusiaux2018]. Its main sequence ends near $M_G = 3$, at stars only a little hotter than the Sun. Above the turn-off a branch of stars leads to the right, towards the giants.
+The Hyades, at about 790 million years [@babusiaux2018], have lost their heavier stars. Their main sequence ends near $M_G = 0.8$ at $G_\mathrm{BP} - G_\mathrm{RP} = 0.2$, among the A stars. Two giants sit at the upper right, near $M_G = 0$. M67 is older still, at about 3.5 billion years [@babusiaux2018]. Its main sequence ends near $M_G = 3$, at stars only a little hotter than the Sun. Above the turn-off a branch of stars leads to the right, towards the giants.
 
 ::: example ex:hrd-cluster-age (The age of M67 from its turn-off)
 In @fig:hrd-clusters the main sequence of M67 ends near $M_G = 3.0$, at $G_\mathrm{BP} - G_\mathrm{RP} = 0.7$. Find the age of the cluster.
