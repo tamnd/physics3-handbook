@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/exercises.md
-source_hash: "00000000"
+source_hash: "3b80bee2"
 translator: agent:f1
 reviewed_by: ""
 ---

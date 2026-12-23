@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/solutions.md
-source_hash: "00000000"
+source_hash: "3fba3f73"
 translator: agent:f1
 reviewed_by: ""
 ---

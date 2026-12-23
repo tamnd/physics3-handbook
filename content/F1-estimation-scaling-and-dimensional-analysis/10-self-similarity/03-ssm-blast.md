@@ -16,7 +16,7 @@ with $f = g = h = 1$ at the front. The flow at one time is the flow at another t
 
 The front is a shock, a thin layer in which the air is pushed from rest to a high speed. Mass, momentum and energy are conserved across it. For a strong shock in a gas with the ratio $\gamma$ of the heat capacities, they give the values right behind the front [@kamm2007]:
 $$ \rho_2 = \frac{\gamma + 1}{\gamma - 1}\, \rho_0 , \qquad u_2 = \frac{2 U}{\gamma + 1} , \qquad p_2 = \frac{2 \rho_0 U^{2}}{\gamma + 1} . $$ {#eq:ssm-jump}
-For air with $\gamma = 1.4$, the density right behind the front is $6\rho_0$, and the air moves at $0.83\,U$. A strong shock can make the air only 6 times denser, however strong it is. These values hold when $p_2$ is much larger than $p_0$, the condition of a strong shock.
+For air with $\gamma = 1.4$, the density right behind the front is $6\rho_0$, and the air moves at $0.83\,U$. No shock, however strong, can make the air more than 6 times denser. These values hold when $p_2$ is much larger than $p_0$, the condition of a strong shock.
 
 ## The profiles behind the front
 
@@ -66,13 +66,13 @@ The radius of the Trinity fireball divided by $t^{2/5}$, against the time on a l
 
 So the energy depends on the part of the range that you fit. The 13 points from 0.24 ms to 1.93 ms give 17.8 kt, and the 11 points from 3.26 ms to 62 ms give 15.3 kt. This difference of 2.5 kt is larger than the uncertainty from the scatter. An honest result is $E = 17 \pm 1$ kt for $\gamma = 1.4$, with the uncertainty set by the trend.
 
-@fig:ssm-yields compares the estimates. The blast law gives two thirds of the yield of Selby and colleagues, $24.8 \pm 2.0$ kt [@selby2021]. Their value is higher than the value of 21 kt that the Department of Energy gave before [@selby2021]. The gap from the blast law is far larger than the uncertainty of the fit. So one of the conditions of the law must fail.
+@fig:ssm-yields compares the estimates. The blast law gives two thirds of the yield of Selby and colleagues, $24.8 \pm 2.0$ kt [@selby2021]. Their value is higher than the value of 21 kt that the Department of Energy gave before [@selby2021]. The gap from the blast law is far larger than the uncertainty of the fit. So at least one condition of the law fails at Trinity.
 
 ::: figure fig:ssm-yields {fig=f1-10-yields width=0.8}
 Estimates of the energy of the Trinity test, in kilotons of TNT. From the top: the blast law with $\xi_0 = 1$ from Chapter 5, and with $\xi_0 = 1.033$ of this section. The bar of the second is the range of the early and the late points. Then come Taylor's estimate of 1950, the value of the Department of Energy, and the value of Selby and colleagues with its uncertainty.
 :::
 
-Two conditions are weak. The first is the gas. In the fireball the air is hot enough to break its molecules apart. That takes energy, and the air then acts as a gas with a smaller $\gamma$. With $\gamma = 1.3$ and $\xi_0 = 0.974$, the same fit gives 22.3 kt. The second is the energy itself. The law counts only the energy that the air carries. Energy that leaves the fireball as light is not in $E$. The photographs by themselves cannot tell these two apart. Still, they give the energy to within about a third, from one page of reasoning and a table of radii.
+Two conditions are weak. The first is the gas. In the fireball the air is hot enough to break its molecules apart. That takes energy, and the air then acts as a gas with a smaller $\gamma$. With $\gamma = 1.3$ and $\xi_0 = 0.974$, the same fit gives 22.3 kt. The second is the energy itself. The law counts only the energy that the air carries. Energy that leaves the fireball as light is not in $E$. The photographs cannot tell these two apart. Still, they give the energy to within about a third, from one page of reasoning and a table of radii.
 
 ::: example ex:ssm-fireball-later (The fireball at 0.1 s)
 Use @eq:ssm-blast with $E = 16.6$ kt, $\rho_0 = \qty{1.2}{kg/m^3}$ and $\xi_0 = 1.033$. Find the radius of the front at $t = \qty{0.1}{s}$, and test the condition of a strong shock there, with $p_0 = \qty{1e5}{Pa}$.

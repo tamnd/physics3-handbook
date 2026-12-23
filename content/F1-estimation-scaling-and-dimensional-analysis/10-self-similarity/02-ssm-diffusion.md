@@ -45,7 +45,7 @@ A drop of ink goes into still water. Take $D = \qty{1e-9}{m^2/s}$, the round val
 *Check.* A day is 24 times an hour, and $\sqrt{24} = 4.9$. So $2.7 \times 4.9 = \qty{13}{mm}$, as found.
 :::
 
-This answers the question of the Predict box. One hour is 60 times one minute, so the cloud is $\sqrt{60} = 7.7$ times wider, about 15 mm. The cloud grows fast at first and then more and more slowly. To spread to $\sigma = \qty{1}{m}$ the ink needs $t = \sigma^{2}/(2D) = \qty{5e8}{s}$, about 16 years. Over a large distance diffusion is slow, and a current or a stir always wins.
+This answers the question of the Predict box. One hour is 60 times one minute, so the cloud is $\sqrt{60} = 7.7$ times wider, about 15 mm. The cloud grows fast at first and then more and more slowly. To spread to $\sigma = \qty{1}{m}$ the ink needs $t = \sigma^{2}/(2D) = \qty{5e8}{s}$, about 16 years. Over a large distance diffusion is slow, and a current or a stir carries the ink much farther.
 
 ## Heat in a steak
 

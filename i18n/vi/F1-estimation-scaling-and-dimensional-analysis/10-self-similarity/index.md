@@ -1,7 +1,7 @@
 ---
 title: Nghiệm tự đồng dạng
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/index.md
-source_hash: "00000000"
+source_hash: "36ffa302"
 translator: agent:f1
 reviewed_by: ""
 ---

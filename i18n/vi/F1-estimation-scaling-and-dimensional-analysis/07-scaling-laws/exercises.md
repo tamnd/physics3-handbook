@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/F1-estimation-scaling-and-dimensional-analysis/07-scaling-laws/exercises.md
-source_hash: "62f32067"
+source_hash: "d85c731d"
 translator: agent:f1
 reviewed_by: ""
 ---

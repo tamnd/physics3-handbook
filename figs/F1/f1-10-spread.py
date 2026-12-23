@@ -19,7 +19,7 @@ ALT = ("A graph on log axes of the root mean square distance, from 2 to 60 up, a
 @figure("f1-10-spread", size=(WIDE, 2.7), alt=ALT)
 def spread(c):
     f = Frame(c, XR, YR, (0, 0, 3.6, 2.2), logx=True, logy=True)
-    f.axes(xlabel=r"$N$", ylabel=r"$x_\text{rms}$", xticks=[10, 100, 1000], yticks=[3, 10, 30],
+    f.axes(xlabel=r"$N$", ylabel=r"root mean square of $x$", xticks=[10, 100, 1000], yticks=[3, 10, 30],
            xticklabels=["10", "100", "1000"], yticklabels=["3", "10", "30"])
     c.path([f(6, math.sqrt(6)), f(1800, math.sqrt(1800))], color="accent", width=1.0)
     for n, r in zip(RMS_N, RMS):

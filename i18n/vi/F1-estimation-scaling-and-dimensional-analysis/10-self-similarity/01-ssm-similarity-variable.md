@@ -1,7 +1,7 @@
 ---
 title: Một bài toán không có thang đo
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/01-ssm-similarity-variable.md
-source_hash: "00000000"
+source_hash: "d927880f"
 translator: agent:f1
 reviewed_by: ""
 ---

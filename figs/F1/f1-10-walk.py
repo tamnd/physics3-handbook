@@ -36,8 +36,8 @@ def walk(c):
     ns = list(range(0, WALK_N + 1, 10))
     for sgn in (1, -1):
         c.path(f.pts(ns, [sgn * math.sqrt(n) for n in ns]), color="ink", width=1.2)
-    c.label(f(1000, math.sqrt(1000)), r"+\sqrt{N}", pos="above left", gap=9, color="ink")
-    c.label(f(1000, -math.sqrt(1000)), r"-\sqrt{N}", pos="below left", gap=9, color="ink")
+    c.label(f(1000, math.sqrt(1000)), r"+\sqrt{N}", pos="above left", gap=9, color="ink", halo=True)
+    c.label(f(1000, -math.sqrt(1000)), r"-\sqrt{N}", pos="below left", gap=9, color="ink", halo=True)
     top = 280
     g = Frame(c, (-120, 120), (0, top), (3.0, 0, 5.1, 2.0))
     g.axes(xlabel="end", ylabel="walkers", xticks=[-100, 0, 100], yticks=[0, 100, 200],

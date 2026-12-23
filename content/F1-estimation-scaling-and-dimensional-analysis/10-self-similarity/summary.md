@@ -25,7 +25,8 @@ title: Summary
 | $M$ | the amount of a point release | @sec:ssm-diffusion |
 | $\sigma$ | the standard deviation of the cloud | @sec:ssm-diffusion |
 | $L$ | the thickness of the steak | @sec:ssm-diffusion |
-| $T_0, T_\mathrm{s}$ | the temperatures of the steak at the start and of the bath | @sec:ssm-diffusion |
+| $T_0$ | the temperature of the steak at the start | @sec:ssm-diffusion |
+| $T_\mathrm{s}$ | the temperature of the bath | @sec:ssm-diffusion |
 | $a$ | the length of a step of a random walk | @sec:ssm-diffusion |
 | $\tau$ | the time of a step | @sec:ssm-diffusion |
 | $N$ | the number of steps | @sec:ssm-diffusion |
@@ -35,10 +36,14 @@ title: Summary
 | $E$ | the energy of the blast | @sec:ssm-blast |
 | $\rho_0, p_0$ | the density and the pressure of the air ahead of the front | @sec:ssm-blast |
 | $\rho, p$ | the density and the pressure behind the front | @sec:ssm-blast |
-| $\rho_2, u_2, p_2$ | the values right behind the front | @sec:ssm-blast |
+| $\rho_2$ | the density right behind the front | @sec:ssm-blast |
+| $u_2$ | the speed of the gas right behind the front | @sec:ssm-blast |
+| $p_2$ | the pressure right behind the front | @sec:ssm-blast |
 | $\gamma$ | the ratio of the heat capacities of the gas | @sec:ssm-blast |
 | $\xi$ | the similarity variable of the blast, $r/R$ | @sec:ssm-blast |
-| $f, g, h$ | the profiles of the speed, the density and the pressure | @sec:ssm-blast |
+| $f$ | the profile of the speed | @sec:ssm-blast |
+| $g$ | the profile of the density | @sec:ssm-blast |
+| $h$ | the profile of the pressure | @sec:ssm-blast |
 | $\alpha$ | the number in the energy of the blast | @sec:ssm-blast |
 | $\xi_0$ | the constant of the blast law | @sec:ssm-blast |
 | $A$ | the intercept of the fit with the exponent fixed | @sec:ssm-blast |

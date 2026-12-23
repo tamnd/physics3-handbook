@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/notes.md
-source_hash: "00000000"
+source_hash: "1c84e2d5"
 translator: agent:f1
 reviewed_by: ""
 ---

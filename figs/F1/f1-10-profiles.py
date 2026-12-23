@@ -41,5 +41,5 @@ def profiles(c):
         c.path(f.pts(xs, [step_profile(x / s) for x in xs]), color=col, width=1.0, dash=dash)
         es = [5 * i / 200 for i in range(201)]
         c.path(g.pts(es, [step_profile(e) for e in es]), color=col, width=1.0, dash=dash)
-        c.text(f(e_lab * s, step_profile(e_lab)), f"{t} h", pos=pos, gap=2, color=col)
+        c.text(f(e_lab * s, step_profile(e_lab)), f"{t} h", pos=pos, gap=3, color=col, halo=True)
     c.text(g(1.6, step_profile(1.6)), "1, 4, 16 and 64 h", pos="above right", gap=4)

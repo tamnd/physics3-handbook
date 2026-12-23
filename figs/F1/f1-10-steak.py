@@ -55,5 +55,5 @@ def steak(c):
         c.path(f.pts(xs, [arrived_fronts(x, t) for x in xs]), color=col, width=0.8, dash="dashed")
         level, pos = LABEL_AT[m]
         xl = HALF_L if level is None else depth_at(level, t)
-        c.text(f(xl, arrived_series(xl, t)), f"{m} min", pos=pos, gap=4, color=col)
+        c.text(f(xl, arrived_series(xl, t)), f"{m} min", pos=pos, gap=4, color=col, halo=True)
     assert abs(STEAK_L - 0.030) < 1e-12

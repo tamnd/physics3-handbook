@@ -1,7 +1,7 @@
 ---
 title: Khuếch tán và căn bậc hai của thời gian
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/02-ssm-diffusion.md
-source_hash: "00000000"
+source_hash: "1cf4e969"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -49,7 +49,7 @@ Một giọt mực rơi vào nước đứng yên. Lấy $D = \qty{1e-9}{m^2/s}$
 *Kiểm tra.* Một ngày bằng 24 lần một giờ, và $\sqrt{24} = 4.9$. Vậy $2.7 \times 4.9 = \qty{13}{mm}$, đúng như đã tìm.
 :::
 
-Điều này trả lời câu hỏi của ô Dự đoán. Một giờ bằng 60 lần một phút, nên đám mây rộng gấp $\sqrt{60} = 7.7$ lần, vào khoảng 15 mm. Lúc đầu đám mây lớn nhanh, rồi càng lúc càng chậm. Để lan tới $\sigma = \qty{1}{m}$, mực cần $t = \sigma^{2}/(2D) = \qty{5e8}{s}$, vào khoảng 16 năm. Trên một khoảng cách lớn, khuếch tán chậm, và một dòng chảy hay một lần khuấy luôn thắng.
+Điều này trả lời câu hỏi của ô Dự đoán. Một giờ bằng 60 lần một phút, nên đám mây rộng gấp $\sqrt{60} = 7.7$ lần, vào khoảng 15 mm. Lúc đầu đám mây lớn nhanh, rồi càng lúc càng chậm. Để lan tới $\sigma = \qty{1}{m}$, mực cần $t = \sigma^{2}/(2D) = \qty{5e8}{s}$, vào khoảng 16 năm. Trên một khoảng cách lớn, khuếch tán chậm, và một dòng chảy hay một lần khuấy mang mực đi xa hơn nhiều.
 
 ## Nhiệt trong miếng thịt bò
 

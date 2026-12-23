@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/summary.md
-source_hash: "00000000"
+source_hash: "889437f6"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -29,7 +29,8 @@ reviewed_by: ""
 | $M$ | lượng chất thả tại một điểm | @sec:ssm-diffusion |
 | $\sigma$ | độ lệch chuẩn của đám mây | @sec:ssm-diffusion |
 | $L$ | bề dày của miếng thịt bò | @sec:ssm-diffusion |
-| $T_0, T_\mathrm{s}$ | nhiệt độ ban đầu của miếng thịt và nhiệt độ của bể | @sec:ssm-diffusion |
+| $T_0$ | nhiệt độ ban đầu của miếng thịt | @sec:ssm-diffusion |
+| $T_\mathrm{s}$ | nhiệt độ của bể | @sec:ssm-diffusion |
 | $a$ | độ dài một bước của bước đi ngẫu nhiên | @sec:ssm-diffusion |
 | $\tau$ | thời gian của một bước | @sec:ssm-diffusion |
 | $N$ | số bước | @sec:ssm-diffusion |
@@ -39,10 +40,14 @@ reviewed_by: ""
 | $E$ | năng lượng của vụ nổ | @sec:ssm-blast |
 | $\rho_0, p_0$ | khối lượng riêng và áp suất của không khí phía trước mặt sóng | @sec:ssm-blast |
 | $\rho, p$ | khối lượng riêng và áp suất phía sau mặt sóng | @sec:ssm-blast |
-| $\rho_2, u_2, p_2$ | các giá trị ngay phía sau mặt sóng | @sec:ssm-blast |
+| $\rho_2$ | khối lượng riêng ngay phía sau mặt sóng | @sec:ssm-blast |
+| $u_2$ | tốc độ của chất khí ngay phía sau mặt sóng | @sec:ssm-blast |
+| $p_2$ | áp suất ngay phía sau mặt sóng | @sec:ssm-blast |
 | $\gamma$ | tỉ số các nhiệt dung của chất khí | @sec:ssm-blast |
 | $\xi$ | biến đồng dạng của sóng nổ, $r/R$ | @sec:ssm-blast |
-| $f, g, h$ | các phân bố của tốc độ, khối lượng riêng và áp suất | @sec:ssm-blast |
+| $f$ | phân bố của tốc độ | @sec:ssm-blast |
+| $g$ | phân bố của khối lượng riêng | @sec:ssm-blast |
+| $h$ | phân bố của áp suất | @sec:ssm-blast |
 | $\alpha$ | con số trong năng lượng của vụ nổ | @sec:ssm-blast |
 | $\xi_0$ | hằng số của định luật sóng nổ | @sec:ssm-blast |
 | $A$ | tung độ gốc của phép khớp với số mũ cố định | @sec:ssm-blast |

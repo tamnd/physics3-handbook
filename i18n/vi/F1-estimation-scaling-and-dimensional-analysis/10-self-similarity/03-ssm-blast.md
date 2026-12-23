@@ -1,7 +1,7 @@
 ---
 title: Sóng nổ
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/03-ssm-blast.md
-source_hash: "00000000"
+source_hash: "01350a94"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ với $f = g = h = 1$ ở mặt sóng. Dòng chảy tại một thời điểm l
 
 Mặt sóng là một sóng xung kích, một lớp mỏng trong đó không khí bị đẩy từ trạng thái nghỉ lên một tốc độ cao. Khối lượng, động lượng và năng lượng được bảo toàn qua lớp này. Với một sóng xung kích mạnh trong một chất khí có tỉ số $\gamma$ của các nhiệt dung, chúng cho các giá trị ngay phía sau mặt sóng [@kamm2007]:
 $$ \rho_2 = \frac{\gamma + 1}{\gamma - 1}\, \rho_0 , \qquad u_2 = \frac{2 U}{\gamma + 1} , \qquad p_2 = \frac{2 \rho_0 U^{2}}{\gamma + 1} . $$ {#eq:ssm-jump}
-Với không khí có $\gamma = 1.4$, khối lượng riêng ngay phía sau mặt sóng là $6\rho_0$, và không khí chuyển động với tốc độ $0.83\,U$. Một sóng xung kích mạnh chỉ làm không khí đặc hơn tối đa 6 lần, dù nó mạnh đến đâu. Các giá trị này đúng khi $p_2$ lớn hơn nhiều so với $p_0$, là điều kiện của một sóng xung kích mạnh.
+Với không khí có $\gamma = 1.4$, khối lượng riêng ngay phía sau mặt sóng là $6\rho_0$, và không khí chuyển động với tốc độ $0.83\,U$. Không sóng xung kích nào, dù mạnh đến đâu, làm không khí đặc hơn quá 6 lần. Các giá trị này đúng khi $p_2$ lớn hơn nhiều so với $p_0$, là điều kiện của một sóng xung kích mạnh.
 
 ## Các phân bố phía sau mặt sóng
 
@@ -70,13 +70,13 @@ Bán kính của quả cầu lửa Trinity chia cho $t^{2/5}$, theo thời gian 
 
 Vậy năng lượng phụ thuộc vào phần của khoảng mà bạn khớp. 13 điểm từ 0,24 ms đến 1,93 ms cho 17,8 kt, và 11 điểm từ 3,26 ms đến 62 ms cho 15,3 kt. Hiệu 2,5 kt này lớn hơn độ bất định do độ phân tán. Một kết quả trung thực là $E = 17 \pm 1$ kt với $\gamma = 1.4$, với độ bất định do xu hướng quyết định.
 
-@fig:ssm-yields so sánh các ước lượng. Định luật sóng nổ cho hai phần ba đương lượng nổ của Selby và các cộng sự, $24.8 \pm 2.0$ kt [@selby2021]. Giá trị của họ cao hơn giá trị 21 kt mà Bộ Năng lượng Hoa Kỳ đã công bố trước đó [@selby2021]. Khoảng cách tới định luật sóng nổ lớn hơn nhiều so với độ bất định của phép khớp. Vậy một trong các điều kiện của định luật phải không thỏa mãn.
+@fig:ssm-yields so sánh các ước lượng. Định luật sóng nổ cho hai phần ba đương lượng nổ của Selby và các cộng sự, $24.8 \pm 2.0$ kt [@selby2021]. Giá trị của họ cao hơn giá trị 21 kt mà Bộ Năng lượng Hoa Kỳ đã công bố trước đó [@selby2021]. Khoảng cách tới định luật sóng nổ lớn hơn nhiều so với độ bất định của phép khớp. Vậy ít nhất một điều kiện của định luật không thỏa mãn ở Trinity.
 
 ::: figure fig:ssm-yields {fig=f1-10-yields width=0.8}
 Các ước lượng năng lượng của vụ thử Trinity, theo kilôtấn TNT. Từ trên xuống: định luật sóng nổ với $\xi_0 = 1$ của Chương 5, và với $\xi_0 = 1.033$ của mục này. Thanh của ước lượng thứ hai là khoảng giữa các điểm sớm và các điểm muộn. Tiếp theo là ước lượng năm 1950 của Taylor, giá trị của Bộ Năng lượng Hoa Kỳ, và giá trị của Selby và các cộng sự cùng độ bất định của nó.
 :::
 
-Hai điều kiện là yếu. Điều kiện thứ nhất là chất khí. Trong quả cầu lửa, không khí đủ nóng để các phân tử của nó bị tách ra. Việc đó tốn năng lượng, và khi đó không khí hoạt động như một chất khí có $\gamma$ nhỏ hơn. Với $\gamma = 1.3$ và $\xi_0 = 0.974$, cùng phép khớp đó cho 22,3 kt. Điều kiện thứ hai là chính năng lượng. Định luật chỉ tính năng lượng mà không khí mang. Năng lượng rời quả cầu lửa dưới dạng ánh sáng không nằm trong $E$. Riêng các bức ảnh không phân biệt được hai điều này. Dù vậy, chúng cho năng lượng sai khác trong khoảng một phần ba, chỉ từ một trang lập luận và một bảng các bán kính.
+Hai điều kiện là yếu. Điều kiện thứ nhất là chất khí. Trong quả cầu lửa, không khí đủ nóng để các phân tử của nó bị tách ra. Việc đó tốn năng lượng, và khi đó không khí hoạt động như một chất khí có $\gamma$ nhỏ hơn. Với $\gamma = 1.3$ và $\xi_0 = 0.974$, cùng phép khớp đó cho 22,3 kt. Điều kiện thứ hai là chính năng lượng. Định luật chỉ tính năng lượng mà không khí mang. Năng lượng rời quả cầu lửa dưới dạng ánh sáng không nằm trong $E$. Các bức ảnh không phân biệt được hai điều này. Dù vậy, chúng cho năng lượng sai khác trong khoảng một phần ba, chỉ từ một trang lập luận và một bảng các bán kính.
 
 ::: example ex:ssm-fireball-later (Quả cầu lửa tại 0,1 s)
 Dùng @eq:ssm-blast với $E = 16.6$ kt, $\rho_0 = \qty{1.2}{kg/m^3}$ và $\xi_0 = 1.033$. Hãy tìm bán kính của mặt sóng tại $t = \qty{0.1}{s}$, và kiểm tra điều kiện sóng xung kích mạnh tại đó, với $p_0 = \qty{1e5}{Pa}$.
