@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/09-music/solutions.md
-source_hash: "e008e9a5"
+source_hash: "4a8817f9"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 ::: answer chk:mus-ready
 1. Chu kì là $T_\mathrm{p} = \qty{60}{s}/25 = \qty{2.4}{s}$, và tần số là $f = 1/T_\mathrm{p} = \qty{0.42}{Hz}$.
 2. $v = \qty{1000}{m}/\qty{2.9}{s} = \qty{340}{m/s}$, với hai chữ số có nghĩa.
-3. Sợi dây giữ trọng lượng, nên $F_\mathrm{T} = mg = \qty{7.0}{kg} \times \qty{9.81}{m/s^2} = \qty{68.7}{N}$.
+3. Sợi dây giữ trọng lượng, nên $F_\mathrm{T} = mg = \qty{7.0}{kg} \times \const{g} = \qty{68.7}{N}$.
 4. Tại $x = 0$, $\pi$ và $2\pi$.
 5. $\log_{10} 1000 = 3$. Mỗi thừa số 10 ở $x$ thêm 1 vào $\log_{10} x$.
 :::
@@ -86,7 +86,7 @@ $$ \frac{\qty{343.36}{m/s}}{\qty{20}{Hz}} = \qty{17}{m} , \qquad \frac{\qty{343.
 
 (b) Hai mức chênh nhau 50 dB, nên $p_1/p_2 = 10^{50/20} = 316$.
 
-(c) Ở 120 dB, $p = \qty{20}{µPa} \times 10^{6} = \qty{20}{Pa}$, và $\qty{20}{Pa}/\qty{101325}{Pa} = 1{,}97 \times 10^{-4}$. Ngay cả một âm làm đau tai cũng chỉ thay đổi áp suất của không khí hai phần mười nghìn.
+(c) Ở 120 dB, $p = \qty{20}{µPa} \times 10^{6} = \qty{20}{Pa}$, và $\qty{20}{Pa}/\const{atm} = 1{,}97 \times 10^{-4}$. Ngay cả một âm làm đau tai cũng chỉ thay đổi áp suất của không khí hai phần mười nghìn.
 :::
 
 ::: answer exr:mus-bass
@@ -98,7 +98,7 @@ $$ \frac{\qty{343.36}{m/s}}{\qty{20}{Hz}} = \qty{17}{m} , \qquad \frac{\qty{343.
 
 (b) Theo @eq:mus-string-speed, $F_\mathrm{T} = \mu v^2 = \qty{0.020}{kg/m} \times (\qty{71.2}{m/s})^2 = \qty{101}{N}$, tức $\qty{1.0e2}{N}$ với hai chữ số của khối lượng.
 
-(c) $m = F_\mathrm{T}/g = \qty{101}{N}/\qty{9.81}{m/s^2} = \qty{10}{kg}$. Đó là $101/70 = 1{,}4$ lần lực căng của một dây guitar. Dây bass kêu thấp hơn dây E trầm của guitar một quãng tám. Nó đạt tới đó nhờ thêm chiều dài và thêm khối lượng, không phải nhờ một dây chùng.
+(c) $m = F_\mathrm{T}/g = \qty{101}{N}/\const{g} = \qty{10}{kg}$. Đó là $101/70 = 1{,}4$ lần lực căng của một dây guitar. Dây bass kêu thấp hơn dây E trầm của guitar một quãng tám. Nó đạt tới đó nhờ thêm chiều dài và thêm khối lượng, không phải nhờ một dây chùng.
 :::
 
 ::: answer exr:mus-frets

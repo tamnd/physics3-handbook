@@ -1,7 +1,7 @@
 ---
 title: Ống và chai
 source: content/B1-physics-of-everyday-things/09-music/03-mus-pipes.md
-source_hash: "f31e4a3b"
+source_hash: "ed930545"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Cả hai nhạc cụ đổi nốt bằng các lỗ. Một lỗ mở để áp su
 
 Một cái chai không phải là một ống có một độ rộng. Nó có thân rộng và cổ hẹp, và nốt của nó thấp hơn nhiều so với nốt của một ống dài bằng cái chai. Không khí của nó dao động theo một cách khác. Không khí trong cổ chai chuyển động ra vào như một cái nút, có khối lượng. Không khí trong thân chai hoạt động như một lò xo: đẩy cái nút vào, và không khí trong thân bị nén và đẩy nó ra. Một vật trên một lò xo dao động với một tần số, như M2 cho thấy (@sec:sho-restoring-force). Loại bộ cộng hưởng này được gọi là bình cộng hưởng Helmholtz, và M6 bàn đầy đủ về nó.
 
-Mô hình cho tần số. Gọi tiết diện của cổ chai là $A$ và chiều dài của nó là $L_\mathrm{n}$, và thể tích của thân chai là $V$. Cái nút dài hơn cổ chai một chút, vì không khí ngay sát mỗi đầu chuyển động cùng nó. Với một cổ tròn bán kính $r$, nó dài khoảng $L_\mathrm{n} + 1{,}4r$, với $0{,}6r$ ở ngoài và khoảng $0{,}8r$ ở trong [@rayleigh1878]. Với độ cứng của không khí, ta dùng một sự thật của âm học. Trong một chất lưu khối lượng riêng $\rho$, tốc độ âm thanh là $\sqrt{K/\rho}$. Suất đàn hồi khối $K$ là mức tăng áp suất ứng với mỗi phần mà thể tích co lại. Vậy $K = \rho v^2$. Đẩy cái nút vào một đoạn $x$ nén thân chai đi $Ax$, và điều đó nâng áp suất của nó thêm $\rho v^2 Ax/V$. Trên cái nút, đó là một lực $\rho v^2 A^2 x/V$, trong khi khối lượng của cái nút là $\rho A L_\mathrm{eff}$. Tỉ số của chúng cho tần số:
+Mô hình cho tần số. @fig:mus-bottle cho thấy các phần của cái chai. Gọi tiết diện của cổ chai là $A$ và chiều dài của nó là $L_\mathrm{n}$, và thể tích của thân chai là $V$. Cái nút dài hơn cổ chai một chút, vì không khí ngay sát mỗi đầu chuyển động cùng nó. Với một cổ tròn bán kính $r$, nó dài khoảng $L_\mathrm{n} + 1{,}4r$, với $0{,}6r$ ở ngoài và khoảng $0{,}8r$ ở trong [@rayleigh1878]. Với độ cứng của không khí, ta dùng một sự thật của âm học. Trong một chất lưu khối lượng riêng $\rho$, tốc độ âm thanh là $\sqrt{K/\rho}$. Suất đàn hồi khối $K$ là mức tăng áp suất ứng với mỗi phần mà thể tích co lại. Vậy $K = \rho v^2$. Đẩy cái nút vào một đoạn $x$ nén thân chai đi $Ax$, và điều đó nâng áp suất của nó thêm $\rho v^2 Ax/V$. Trên cái nút, đó là một lực $\rho v^2 A^2 x/V$, trong khi khối lượng của cái nút là $\rho A L_\mathrm{eff}$. Tỉ số của chúng cho tần số:
 $$ f = \frac{v}{2\pi}\sqrt{\frac{A}{V L_\mathrm{eff}}} . $$ {#eq:mus-helmholtz}
 Mô hình đúng khi cái chai nhỏ hơn bước sóng nhiều, để áp suất trong thân chai như nhau ở mọi chỗ. Khối lượng riêng của không khí bị triệt tiêu.
 

@@ -7,7 +7,7 @@ title: Solutions
 ::: answer chk:mus-ready
 1. The period is $T_\mathrm{p} = \qty{60}{s}/25 = \qty{2.4}{s}$, and the frequency is $f = 1/T_\mathrm{p} = \qty{0.42}{Hz}$.
 2. $v = \qty{1000}{m}/\qty{2.9}{s} = \qty{340}{m/s}$, to two significant figures.
-3. The cord holds the weight, so $F_\mathrm{T} = mg = \qty{7.0}{kg} \times \qty{9.81}{m/s^2} = \qty{68.7}{N}$.
+3. The cord holds the weight, so $F_\mathrm{T} = mg = \qty{7.0}{kg} \times \const{g} = \qty{68.7}{N}$.
 4. At $x = 0$, $\pi$ and $2\pi$.
 5. $\log_{10} 1000 = 3$. Each factor of 10 in $x$ adds 1 to $\log_{10} x$.
 :::
@@ -82,7 +82,7 @@ $$ \frac{\qty{343.36}{m/s}}{\qty{20}{Hz}} = \qty{17}{m} , \qquad \frac{\qty{343.
 
 (b) The levels differ by 50 dB, so $p_1/p_2 = 10^{50/20} = 316$.
 
-(c) At 120 dB, $p = \qty{20}{µPa} \times 10^{6} = \qty{20}{Pa}$, and $\qty{20}{Pa}/\qty{101325}{Pa} = 1.97 \times 10^{-4}$. Even a sound that hurts changes the pressure of the air by two parts in ten thousand.
+(c) At 120 dB, $p = \qty{20}{µPa} \times 10^{6} = \qty{20}{Pa}$, and $\qty{20}{Pa}/\const{atm} = 1.97 \times 10^{-4}$. Even a sound that hurts changes the pressure of the air by two parts in ten thousand.
 :::
 
 ::: answer exr:mus-bass
@@ -94,7 +94,7 @@ $$ \frac{\qty{343.36}{m/s}}{\qty{20}{Hz}} = \qty{17}{m} , \qquad \frac{\qty{343.
 
 (b) By @eq:mus-string-speed, $F_\mathrm{T} = \mu v^2 = \qty{0.020}{kg/m} \times (\qty{71.2}{m/s})^2 = \qty{101}{N}$, or $\qty{1.0e2}{N}$ to the two figures of the mass.
 
-(c) $m = F_\mathrm{T}/g = \qty{101}{N}/\qty{9.81}{m/s^2} = \qty{10}{kg}$. That is $101/70 = 1.4$ times the tension of a guitar string. The bass string sounds an octave below the low E of a guitar. It gets there with more length and more mass, not with a slack string.
+(c) $m = F_\mathrm{T}/g = \qty{101}{N}/\const{g} = \qty{10}{kg}$. That is $101/70 = 1.4$ times the tension of a guitar string. The bass string sounds an octave below the low E of a guitar. It gets there with more length and more mass, not with a slack string.
 :::
 
 ::: answer exr:mus-frets
