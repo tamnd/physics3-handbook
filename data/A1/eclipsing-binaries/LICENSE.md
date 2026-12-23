@@ -1,0 +1,7 @@
+# Licence
+
+The numbers come from Tables 1 and 2 of Torres, Andersen and Giménez (2010), as the Centre de Données astronomiques de Strasbourg (CDS) gives them in its VizieR catalogue J/other/A+ARV/18.67. The VOTable of the catalogue names the page of the rules of VizieR as its licence (<https://cds.unistra.fr/vizier-org/licences_vizier.html>). That page could not be opened when the extract was made (it gave 404 on 2026-12-23). Its text of earlier years says: "Retrieved data are free of usage in a scientific context, but the original authors and publication references, including the publisher, must be cited", and "The copyrights of a catalogue depend on the data origin." The article is © Springer-Verlag and carries no open licence. Its preprint on arXiv (0908.2624) carries only the licence of arXiv to distribute it.
+
+The file in `extract/` is a selection of 14 columns of the two tables: the measured masses, radii, temperatures and luminosities of 190 stars, with their uncertainties, names and spectral types. Measured values of this kind are facts. The extract stays under the terms of its source above, and not under the licence of the book (LICENSE). It is used here, with the full citation, for teaching and for the figures and the lab of A1 Chapter 8.
+
+`fetch.py` is under the code licence of this repository (LICENSE-CODE). The raw downloads are not in the repository; `fetch.py` downloads them again and checks the extract against SHA256SUMS.

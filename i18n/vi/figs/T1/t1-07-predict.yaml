@@ -1,0 +1,7 @@
+# The labels of figs/T1/t1-07-predict.py in Vietnamese.
+'supply': 'nguồn điện'
+'cup': 'cốc'
+'module': 'mô-đun'
+'heat sink': 'tản nhiệt'
+'bowl': 'bát'
+'A drawing in cross-section. A steel cup of water sits on a thin square module. The module sits on the flat top of a metal heat sink whose fins stand in a bowl of water. Two wires lead from the module to a box on the right, a supply of 5 volts. The water in the cup and in the bowl is at 21 degrees Celsius.': 'Hình vẽ mặt cắt. Một cốc thép đựng nước đặt trên một mô-đun vuông mỏng. Mô-đun đặt trên mặt phẳng phía trên của một khối tản nhiệt kim loại, các lá tản nhiệt nhúng trong một bát nước. Hai dây dẫn đi từ mô-đun tới một hộp bên phải, nguồn điện 5 vôn. Nước trong cốc và trong bát đều ở 21 độ C.'

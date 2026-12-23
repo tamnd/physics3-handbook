@@ -27,7 +27,7 @@ phbFigure("wsp-swing-doppler", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   function head(c, x, y, ux, uy) {
     return '<polygon class="' + c + '" points="' + f(x) + "," + f(y) + " " + f(x - 7 * ux - 3 * uy) + "," +
       f(y - 7 * uy + 3 * ux) + " " + f(x - 7 * ux + 3 * uy) + "," + f(y - 7 * uy - 3 * ux) + '"/>';

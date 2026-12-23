@@ -1,0 +1,63 @@
+# F1, chapter 8, fig:bio-opening. The resting power of the 422 mammals of AnAge (data/F1/mammal-bmr) against their
+# mass on log axes, with Kleiber's law P = 3.475 W (m/kg)^(3/4) and the line of slope 1 through the person, as
+# figs/F1/f1-08-opening.py. The reader sets the mass from 10 g to 5 t. A ring marks it on Kleiber's line, and a smaller
+# ring the nearest of 11 named mammals of the data. The readouts give the power at rest by Kleiber's law, the power
+# for each kilogram, the heart rate by Brody's law and the dry food of a day with the assumptions of exr:bio-mouse-food.
+# At the start value, 20 g, the graph is the still picture with the rings on the line and on the house mouse.
+inputs:
+  - key: lm
+    label:
+      en: "Mass, log<sub>10</sub>(<var>m</var>/kg)"
+      vi: "Khối lượng, log<sub>10</sub>(<var>m</var>/kg)"
+    min: -2
+    max: 3.7
+    step: 0.1
+    start: -1.7
+readout:
+  - key: P
+    label:
+      en: "power at rest by Kleiber's law, <var>P</var>"
+      vi: "công suất lúc nghỉ theo định luật Kleiber, <var>P</var>"
+    unit: "W"
+    digits: 2
+  - key: pk
+    label:
+      en: "power for each kilogram, <var>P</var>/<var>m</var>"
+      vi: "công suất cho mỗi kilôgam, <var>P</var>/<var>m</var>"
+    unit: "W/kg"
+    digits: 2
+  - key: f
+    label:
+      en: "heart rate at rest by Brody's law, beats per minute"
+      vi: "nhịp tim lúc nghỉ theo định luật Brody, số nhịp mỗi phút"
+    unit: ""
+    digits: 0
+  - key: food
+    label:
+      en: "dry food in a day, at 3 times the power at rest and 15 kJ for each gram"
+      vi: "thức ăn khô trong một ngày, với công suất gấp 3 lần lúc nghỉ và 15 kJ cho mỗi gam"
+    unit: "g"
+    digits: 0
+  - key: share
+    label:
+      en: "that food as a share of the mass"
+      vi: "lượng thức ăn đó so với khối lượng"
+    unit: "%"
+    digits: 1
+say:
+  rate:
+    en: "Each kilogram of this animal uses {rel} times the power of each kilogram of a person of 70 kg."
+    vi: "Mỗi kilôgam của con vật này dùng công suất gấp {rel} lần mỗi kilôgam của một người 70 kg."
+checks:
+  # The start value, 20 g: the mouse of exr:bio-mouse-food, 0.185 W at rest and about 3.2 g of dry food, 16 % of its mass
+  - in: {}
+    out: {m: 0.0199526231496888, P: 0.1845049890259956, pk: 9.247154504036896, f: 624.3954559976403, food: 3.188246210369204, share: 15.979082982975756, rel: 7.696167479645435, say: rate}
+  # 1 kg: the constant of Kleiber's law, 3.475 W, and Brody's 217 beats per minute
+  - in: {lm: 0}
+    out: {P: 3.4754265458514224, f: 217, food: 60.05537071231257}
+  # 10 g, the small end
+  - in: {lm: -2}
+    out: {P: 0.10990263725502109, pk: 10.990263725502109, f: 752.4189654819937, share: 18.991175717667645}
+  # 5 t, the large end: 2.07 kW, 22 beats per minute and 0.7 % of the mass in dry food
+  - in: {lm: 3.7}
+    out: {P: 2070.1800259794836, pk: 0.4130552191038158, f: 21.750023666290417, food: 35772.710848925475, share: 0.7137594186113937}

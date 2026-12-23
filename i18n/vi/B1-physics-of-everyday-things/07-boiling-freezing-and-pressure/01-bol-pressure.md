@@ -1,12 +1,12 @@
 ---
 title: Áp suất của không khí
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/01-bol-pressure.md
-source_hash: "6bd7683f"
+source_hash: "f01e24bb"
 translator: agent
 reviewed_by: ""
 ---
 
-Một gói bim bim kín mua ở Hà Nội phồng lên trên chuyến xe lên Đà Lạt. Không có gì lọt vào gói. Không khí bên trong vẫn như cũ, nhưng không khí bên ngoài ép lên gói yếu hơn. Nhiệt độ sôi của nước phụ thuộc vào lực ép này, nên ta cần biết độ lớn của nó ở mọi độ cao. Trong mục này ta tìm nó từ trọng lượng của lớp không khí phía trên.
+Mua một gói bim bim kín ở Hà Nội, mang lên xe khách đi Đà Lạt, và gói phồng lên như một cái gối. Không có gì lọt vào gói. Không khí bên trong vẫn là chỗ không khí ấy, nhưng không khí bên ngoài ép lên gói yếu hơn. Nhiệt độ sôi của nước tùy vào lực ép này, nên ta cần biết độ lớn của nó ở mọi độ cao. Trọng lượng của lớp không khí phía trên cho ta điều đó.
 
 ## Trọng lượng của không khí
 
@@ -32,7 +32,7 @@ Trọng lượng của mười tấn không khí ép lên mỗi mét vuông da c
 
 ## Không khí loãng hơn ở trên cao
 
-Leo lên một chút, và một phần không khí đã ở dưới bạn. Vì vậy áp suất giảm khi bạn lên cao. Nó giảm nhanh hay chậm tùy vào lượng không khí trong một lớp mỏng. Xét lớp mỏng của @fig:bol-column, dày $\mathrm{d}z$ và có khối lượng riêng $\rho$. Trọng lượng của nó trên mỗi mét vuông là $\rho g\,\mathrm{d}z$. Áp suất ở dưới lớp phải đỡ trọng lượng này cùng với áp suất ở trên lớp, nên
+Leo lên một chút, và một phần không khí đã ở dưới bạn, nên áp suất giảm khi bạn lên cao. Nó giảm nhanh hay chậm tùy vào lượng không khí trong một lớp mỏng. Xét lớp mỏng của @fig:bol-column, dày $\mathrm{d}z$ và có khối lượng riêng $\rho$. Trọng lượng của nó trên mỗi mét vuông là $\rho g\,\mathrm{d}z$. Áp suất ở dưới lớp phải đỡ trọng lượng này cùng với áp suất ở trên lớp, nên
 $$ \frac{\mathrm{d}p}{\mathrm{d}z} = -\rho g . $$ {#eq:bol-hydrostatic}
 Trong nước, $\rho$ hầu như không đổi, và áp suất tăng tỉ lệ với độ sâu. Không khí thì khác, vì nó là chất khí. Nén nó lại thì nó đặc hơn. Gần mặt đất, không khí gần với khí lí tưởng, với $\rho = pM/(RT)$ (T1, @eq:gas-density), trong đó $M = \qty{0.0289644}{kg/mol}$ là khối lượng mol của không khí khô. Khi đó @eq:bol-hydrostatic trở thành
 $$ \frac{\mathrm{d}p}{\mathrm{d}z} = -\frac{Mg}{RT}\,p . $$
@@ -46,7 +46,7 @@ F3 giải phương trình này bằng cách tách biến (@eq:fod-barometric). �
 
 ## Khí quyển chuẩn
 
-Không khí lạnh dần khi bạn leo lên. Trung bình nó lạnh đi $\qty{6.5}{K}$ sau mỗi kilômét, cho tới khoảng $\qty{11}{km}$. Không khí lạnh đặc hơn, nên áp suất của nó giảm nhanh hơn so với @eq:bol-isothermal. Khí quyển chuẩn Hoa Kỳ năm 1976 cố định giá trị trung bình này: nhiệt độ là $T = T_0 - Lz$ với $T_0 = \qty{288.15}{K}$ và $L = \qty{0.0065}{K/m}$ [@ussa1976]. Thay $T$ này vào phương trình của $\mathrm{d}p/\mathrm{d}z$ rồi giải. Dưới $\qty{11}{km}$, kết quả là
+Ai từng đi xe lên Đà Lạt đều biết không khí lạnh dần khi leo lên cao. Trung bình nó lạnh đi $\qty{6.5}{K}$ sau mỗi kilômét, cho tới khoảng $\qty{11}{km}$. Không khí lạnh đặc hơn, nên áp suất của nó giảm nhanh hơn so với @eq:bol-isothermal. Khí quyển chuẩn Hoa Kỳ năm 1976 cố định giá trị trung bình này: nhiệt độ là $T = T_0 - Lz$ với $T_0 = \qty{288.15}{K}$ và $L = \qty{0.0065}{K/m}$ [@ussa1976]. Thay $T$ này vào phương trình của $\mathrm{d}p/\mathrm{d}z$ rồi giải. Dưới $\qty{11}{km}$, kết quả là
 $$ p = p_0\left(1 - \frac{Lz}{T_0}\right)^{gM/(RL)} , $$ {#eq:bol-standard}
 với số mũ $gM/(RL) = 5{,}2558$. Khí quyển chuẩn đo $z$ bằng độ cao địa thế vị, nhỏ hơn độ cao trên bản đồ một lượng $z^2/r_0$, với $r_0 = \qty{6357}{km}$. Trên Phan Xi Păng, hiệu này là $\qty{1.6}{m}$. @fig:bol-pressure-height so sánh hai mô hình.
 
@@ -74,7 +74,7 @@ Khí quyển chuẩn là giá trị trung bình theo năm và theo các vĩ đ�
 
 Nhiều điện thoại có một khí áp kế nhỏ, và một ứng dụng như phyphox hiển thị số đọc của nó [@staacks2018]. Gần mặt đất, không khí có khối lượng riêng $\qty{1.225}{kg/m^3}$, nên theo @eq:bol-hydrostatic áp suất giảm $\rho g = \qty{12.0}{Pa}$ khi lên cao mỗi mét. Các chip khí áp kế loại này phân biệt tốt những thay đổi nhỏ. Một chip như vậy, BMP280, đọc được thay đổi áp suất chính xác tới $\qty{12}{Pa}$, bằng áp suất của một mét không khí [@bosch2021bmp280]. Vì vậy điện thoại có thể phân biệt các tầng của một ngôi nhà.
 
-Điện thoại đọc áp suất không khí ở nơi nó đang ở. Thời tiết làm áp suất này thay đổi theo ngày, nên điện thoại không thể cho độ cao từ một lần đọc. Nó có thể cho sự thay đổi độ cao trong vài phút, và cho chính áp suất, là thứ mà @sec:bol-boiling-point cần để tìm nhiệt độ sôi.
+Điện thoại đọc áp suất không khí ở nơi nó đang ở, và thời tiết làm áp suất này thay đổi theo ngày. Vì vậy điện thoại không thể cho độ cao từ một lần đọc. Nó có thể cho sự thay đổi độ cao trong vài phút, và cho chính áp suất, là thứ mà @sec:bol-boiling-point cần để tìm nhiệt độ sôi.
 
 ::: check chk:bol-pressure
 1. Một bể bơi có nước sâu tới $\qty{2.0}{m}$. Áp suất ở đáy bể cao hơn ở mặt nước bao nhiêu?

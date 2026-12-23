@@ -63,3 +63,49 @@ A bubble of radius $r$ in water has a pressure inside that is larger by $2\gamma
 ::: exercise exr:bol-everest-tea (Tea on Everest) {level=2 kind=computation}
 A climber on the top of Everest, where the pressure is $\qty{33.7}{kPa}$, melts snow at $\qty{-10}{°C}$ to make $\qty{0.50}{kg}$ of boiling water. Take $c = \qty{2100}{J/(kg K)}$ for ice. (a) Use @sec:bol-boiling-point to find the boiling point there. (b) Find the energy that turns the snow into boiling water. (c) The stove gives $\qty{1.5}{kW}$, and half of it goes into the pot. How long does it take? (d) Why is tea made on Everest weak?
 :::
+
+## The pressure cooker
+
+::: exercise exr:bol-valve (An electric cooker in Đà Lạt) {level=1 kind=computation}
+An electric pressure cooker has no weight on its valve. A spring and a sensor hold the steam at a gauge pressure of $\qty{70}{kPa}$, a model value. (a) In Đà Lạt the standard atmosphere gives $\qty{84.56}{kPa}$. Find the pressure inside. (b) Use @eq:bol-cc-boiling from $\qty{99.97}{°C}$ at $\qty{101.325}{kPa}$ to find the boiling point inside. The data give $\qty{112.25}{°C}$. (c) Do the same on Fansipan, at $\qty{68.86}{kPa}$ outside, where the data give $\qty{109.04}{°C}$. (d) Why does a cooker that holds a gauge pressure lose some of its heat on a mountain?
+:::
+
+::: exercise exr:bol-cooker-egg (An egg in a cooker on Fansipan) {level=1 kind=computation}
+On Fansipan the cooker of @ex:bol-cooker boils at $\qty{114.9}{°C}$. (a) Use @eq:cok-egg-time with $\tau = \qty{398.4}{s}$ to find when the centre of the egg of @ex:cok-egg-60 reaches $\qty{85}{°C}$, from $\qty{4}{°C}$. (b) Compare with $\qty{24.2}{min}$ in an open pot on Fansipan and $\qty{16.9}{min}$ in an open pot at $\qty{100}{°C}$.
+:::
+
+::: exercise exr:bol-flash (Opening a cooker on Fansipan) {level=2 kind=computation}
+A cooker on Fansipan holds $\qty{2.0}{kg}$ of water at $\qty{114.9}{°C}$, and its lid is forced open. The data give the enthalpy of the liquid as $\qty{482.2}{kJ/kg}$ at $\qty{114.9}{°C}$ and $\qty{374.9}{kJ/kg}$ at $\qty{89.5}{°C}$ [@lemmon2026]. At $\qty{89.5}{°C}$ they give $L_\mathrm{v} = \qty{2283.8}{kJ/kg}$ and a vapour density of $\qty{0.416}{kg/m^3}$. (a) What fraction of the water turns to steam? (b) Find the mass and the volume of the steam. (c) Estimate the fraction again with $c = \qty{4184}{J/(kg K)}$ in place of the enthalpies. (d) Why is the fraction larger than in Hanoi?
+:::
+
+::: exercise exr:bol-rate (How fast does food soften?) {level=2 kind=derivation}
+@sec:bol-pressure-cooker took a rate that doubles for each $\qty{10}{K}$. Suppose instead that the rate grows as $e^{-E/(RT)}$. (a) Find $E$ such that the rate doubles from $\qty{100}{°C}$ to $\qty{110}{°C}$. (b) With this $E$, find the factor by which the rate grows from $\qty{99.94}{°C}$ to $\qty{120.38}{°C}$, the open pot and the cooker in Hanoi. Compare with $2^{2.05} = 4.1$. (c) Do the same for Fansipan, from $\qty{89.50}{°C}$ to $\qty{114.92}{°C}$. Where does the cooker save more time?
+:::
+
+## Freezing and salt
+
+::: exercise exr:bol-skater (Does the skate melt the ice?) {level=1 kind=computation}
+A skater of $\qty{60}{kg}$ stands on one blade, $\qty{10}{cm}$ long and $\qty{3}{mm}$ wide. (a) Find the pressure under the blade. (b) Use $\mathrm{d}T/\mathrm{d}p = \qty{-7.41e-8}{K/Pa}$ from @sec:bol-freezing to find the change of the melting point. (c) On a turn the skater leans onto an edge only $\qty{1}{mm}$ wide. Find the change now. (d) Can pressure melt the ice of a rink at $\qty{-5}{°C}$?
+:::
+
+::: exercise exr:bol-sea (Sea water) {level=1 kind=computation}
+Sea water holds about 3.5 percent salt by mass. Take all of it as table salt, with $M = \qty{0.05844}{kg/mol}$ and $i = 2$. (a) Find $b$. (b) Use @eq:bol-freezing to find the freezing point, and compare with the data, $\qty{-2.07}{°C}$. (c) With $K_\mathrm{b} = \qty{0.513}{K kg/mol}$, find the boiling point of sea water at $\qty{101.325}{kPa}$.
+:::
+
+::: exercise exr:bol-freezing-derive (The freezing point from the vapour pressure) {level=3 kind=derivation}
+In salt water the water molecules are the fraction $x_\mathrm{w}$ of all the particles, and the ions the fraction $x_\mathrm{s} = 1 - x_\mathrm{w}$. By Raoult's rule the vapour pressure of the water is $x_\mathrm{w}\,p_\mathrm{s}(T)$. Ice stays in balance with the solution where its own vapour pressure equals this value. Near $T_\mathrm{f}$ the vapour pressure of ice divided by that of pure water is $\exp[-(L_\mathrm{f}M/R)(1/T - 1/T_\mathrm{f})]$. (a) Show that the balance gives $\ln x_\mathrm{w} = -(L_\mathrm{f}M/R)(1/T - 1/T_\mathrm{f})$. (b) For small $x_\mathrm{s}$, show that $\Delta T_\mathrm{f} \approx RT_\mathrm{f}^2 x_\mathrm{s}/(L_\mathrm{f}M)$. (c) In a weak solution $x_\mathrm{s} \approx i b M$. Show that this gives @eq:bol-freezing. (d) Evaluate $x_\mathrm{s}$ and $\Delta T_\mathrm{f}$ by (b) for brine with 5 percent salt, and compare with $\qty{3.34}{K}$ from @ex:bol-brine.
+:::
+
+::: exercise exr:bol-can-ice (A can in ice) {level=1 kind=computation}
+A can holds $\qty{0.35}{kg}$ of soft drink at $\qty{30}{°C}$. Take the drink as water, and leave out the can. (a) Find the heat that leaves the drink as it cools to $\qty{0}{°C}$. (b) What mass of ice melts to take up this heat? (c) Why does the can cool faster in ice with salt than in plain ice?
+:::
+
+## The lab
+
+::: exercise exr:bol-lab-i (Salt from the lab) {level=2 kind=data}
+In @sec:bol-lab the brine with 5 percent salt froze at $\qty{-2.8}{°C}$, a simulated reading. (a) Use @eq:bol-freezing with $b = \qty{0.9006}{mol/kg}$ to find the value of $i$ that this reading gives. (b) Find $i$ from the data, $\qty{-3.03}{°C}$. (c) Why does salt in water act like fewer than two particles for each formula unit?
+:::
+
+::: exercise exr:bol-lab-pot (The bottom of the pot) {level=1 kind=computation}
+A tall stock pot holds water to a depth of $\qty{20}{cm}$, with the density $\qty{958}{kg/m^3}$ at $\qty{100}{°C}$. (a) By how much does the pressure at the bottom exceed the pressure at the surface? (b) With the slope $\qty{3.62}{kPa/K}$ of @sec:bol-boiling-point, by how much is the boiling point at the bottom higher? (c) Could the thermometer of @sec:bol-lab see this difference?
+:::

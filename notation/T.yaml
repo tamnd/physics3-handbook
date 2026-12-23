@@ -597,3 +597,40 @@ symbols:
     concept: ""
     volume: T1/06-engines
     local: false
+  - latex: 'W_\mathrm{in}'
+    macro: ""
+    meaning: work into a fridge in one cycle
+    concept: second-law-of-thermodynamics
+    volume: T1/07-the-second-law
+    local: false
+  # T1 Thermal Physics, chapter 8
+  - latex: 'S'
+    macro: ""
+    meaning: entropy of a system
+    concept: entropy
+    volume: T1/08-entropy
+    local: false
+  - latex: '\delta Q_\mathrm{rev}'
+    macro: ""
+    meaning: small heat on a reversible path
+    concept: entropy
+    volume: T1/08-entropy
+    local: true
+  - latex: 'Q_i'
+    macro: ""
+    meaning: heat that a system takes from the body number i
+    concept: clausius-inequality
+    volume: T1/08-entropy
+    local: true
+  - latex: 'T_i'
+    macro: ""
+    meaning: temperature of the body number i
+    concept: clausius-inequality
+    volume: T1/08-entropy
+    local: true
+  - latex: 'T_0'
+    macro: ""
+    meaning: temperature of the surroundings, or of one large reservoir
+    concept: ""
+    volume: T1/08-entropy
+    local: true

@@ -26,7 +26,7 @@ phbFigure("smy-reynolds", (function () {
     return '<text class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || "middle") + '">' +
       s + "</text>";
   }
-  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4"></tspan>'; }
+  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">\u200b</tspan>'; }
   function pts(list) { return list.map(function (p) { return f(p[0]) + "," + f(p[1]); }).join(" "); }
 
   // a point of panel i, at (x, y) from the centre of its cylinder in units of the still, y up

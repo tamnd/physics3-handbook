@@ -17,7 +17,7 @@ Chạy đều ở \qty{100}{km/h}, một ô tô tốn \qty{6.0}{L} xăng cho m�
 :::
 
 ::: exercise exr:eng-inventors {level=1 kind=context}
-Hai nhà phát minh mang động cơ của mình tới cơ quan cấp bằng sáng chế. Mỗi chu trình, động cơ thứ nhất lấy \qty{1000}{J} từ nguồn nóng, sinh công \qty{1000}{J} và nhả \qty{100}{J} cho nguồn lạnh. Động cơ thứ hai chạy giữa \qty{400}{K} và \qty{300}{K}. Nó lấy \qty{1000}{J}, sinh công \qty{400}{J} và nhả \qty{600}{J} cho nguồn lạnh. (a) Động cơ thứ nhất vi phạm định luật nào? (b) Động cơ thứ hai có thoả mãn định luật I không? So hiệu suất của nó với @eq:eng-limit. (c) Trong hai lời khẳng định, lời nào chỉ bác bỏ được bằng định luật mà chương này coi là giả thiết?
+Hai nhà phát minh mang động cơ của mình tới cơ quan cấp bằng sáng chế. Mỗi chu trình, động cơ thứ nhất lấy \qty{1000}{J} từ nguồn nóng, sinh công \qty{1000}{J} và nhả \qty{100}{J} cho nguồn lạnh. Động cơ thứ hai chạy giữa \qty{400}{K} và \qty{300}{K}. Nó lấy \qty{1000}{J}, sinh công \qty{400}{J} và nhả \qty{600}{J} cho nguồn lạnh. (a) Động cơ thứ nhất vi phạm định luật nào? (b) Động cơ thứ hai có thoả mãn nguyên lí thứ nhất không? So hiệu suất của nó với @eq:eng-limit. (c) Trong hai lời khẳng định, lời nào chỉ bác bỏ được bằng định luật mà chương này coi là giả thiết?
 :::
 
 ::: exercise exr:eng-watt-duty {level=2 kind=data source=thurston1878}

@@ -66,6 +66,9 @@ symbols:
       # F4 chapter 5, The Laplace transform
       - scope: F4/05-laplace
         meaning: 'the quality factor $\omega_0/2\alpha$ of an RLC circuit'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the Q value of a decay'
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -139,6 +142,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the yearly number of earthquakes of magnitude M or more'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the neutron number, the number of nuclei, or a number of counts'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -221,6 +227,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal conductivity
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the number of decays or counts in one interval'
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -504,6 +513,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the distance from the centre of the egg
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the radius of a track in a magnetic field'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the radius of a bubble
@@ -646,6 +658,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thickness of a slab
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the diameter of a wire'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the diameter of a ball'
@@ -660,6 +675,9 @@ symbols:
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the brightness of the disk at a point'
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'the moment of inertia of a pulsar'
       - scope: E1/13-em-waves
         meaning: the intensity of a wave, the mean power per area
       - scope: M2/07-travelling-waves
@@ -685,6 +703,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the moment of inertia of the front wheel about its axle
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the intensity of a beam of gamma rays, or the current of the thoron chamber'
   - latex: '\mathrm{d}\boldsymbol{\ell}'
     macro: '\mathrm{d}\boldsymbol{\ell}'
     meaning: a short piece of wire, in the direction of the current
@@ -899,7 +920,7 @@ symbols:
         meaning: 'the mass of an animal'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
-        meaning: the mass of the air in a column, or of water
+        meaning: the mass of the air in a column, of water, or of the weight on a valve
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -917,6 +938,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # F2 chapter 10, Goodness of fit
+      - scope: F2/10-goodness-of-fit
+        meaning: 'the number of points of a fit'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the number of results'
@@ -983,6 +1007,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the number of points of the data'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the number of throws of the dice game, or the number of nuclei watched'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -1136,6 +1163,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the wavelength of a wave on water'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the decay constant'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1213,6 +1243,10 @@ symbols:
     meaning: the bound current per length on the surface of a magnetized body
     concept: bound-current
     volume: E1
+    local:
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the boiling-point constant
   - latex: '\mathbf{H}'
     macro: '\mathbf{H}'
     meaning: the magnetic field strength
@@ -1232,6 +1266,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # F2 chapter 10, Goodness of fit
+      - scope: F2/10-goodness-of-fit
+        meaning: 'the coefficient of the quadratic term'
       - scope: E1/09-magnetism-in-matter
         meaning: the Curie constant
       - scope: M2/01-harmonic-oscillator
@@ -1329,6 +1366,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the real part of an eigenvalue, the rate of growth of a swing
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the stress, $F/A$, in pascals'
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the Stefan-Boltzmann constant
@@ -1429,6 +1469,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the tube length of a microscope'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the length of a rope, or of a wire with no load'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the length of a walk along a curve'
@@ -1451,6 +1494,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the mass of a star'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the mass of a star or a ball of gas'
@@ -1499,6 +1545,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the molar mass
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the mass of a neutral atom'
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -1524,6 +1573,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # F2 chapter 10, Goodness of fit
+      - scope: F2/10-goodness-of-fit
+        meaning: 'the decay time of the amplitude of the sound'
       - scope: E1/10-faraday-law
         meaning: a time constant
       - scope: M2
@@ -1556,6 +1608,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the time constant of the cooling of a body
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the mean life'
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1612,6 +1667,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the factor of the length of a tube from one level to the next'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the photon of a gamma ray'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the surface tension
@@ -1708,6 +1766,12 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the standard deviation of the residuals'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the slope of a line of $\ln p$ against $1/T$
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the scatter of points about a fitted line'
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the distance of a point that is not in focus'
@@ -1779,6 +1843,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the compressibility factor of a gas
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the charge number, the number of protons'
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -1811,6 +1878,9 @@ symbols:
       # A1 chapter 4, sections 03 and 04 (part B)
       - scope: A1/04-light-and-telescopes
         meaning: the intensity at the centre of the image of a star
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the intensity before the absorber, or the current at $t = 0$'
   - latex: '\omega_\pm'
     macro: '\omega_\pm'
     meaning: the half-power points of a resonance
@@ -1874,14 +1944,23 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the parameter of the hyperbola, $2b^2/d$, or the power in the angle law $N \propto 1/\sin^p(\theta/2)$'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the momentum of a particle, or the probability that one nucleus decays in $\Delta t$'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
-        meaning: the pressure of the air
+        meaning: the pressure of the air, or of the steam in a cooker
   - latex: 'P'
     meaning: the mean power
     concept: power
     volume: E1
     local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the period of a binary'
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'the period of a pulsar, or a pressure'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the pressure of the gas at the radius $r$'
@@ -2170,6 +2249,9 @@ symbols:
         meaning: the frequency of light
       - scope: F1
         meaning: the kinematic viscosity of a fluid, its viscosity over its density
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the neutrino'
   - latex: '\mathrm{Ma}'
     macro: '\mathrm{Ma}'
     meaning: 'the Mach number'
@@ -2453,6 +2535,9 @@ symbols:
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the width of a bin'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the mass excess, $(M - A\,\mathrm{u})c^2$'
   - latex: 'A'
     meaning: the amplitude
     concept: amplitude
@@ -2522,9 +2607,15 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the area that the heat crosses
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the area of the cross-section of a wire'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the mass number, or the activity'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
-        meaning: the area of the base of a column
+        meaning: the area of the base of a column, or of a vent
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2580,6 +2671,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the entropy of radiation
+      # T1 chapter 8, Entropy
+      - scope: T1/08-entropy
+        meaning: the entropy of a system
       # F2 chapter 9, Fitting a straight line
       - scope: F2/09-straight-line-fit
         meaning: 'the sum of the squared residuals'
@@ -2619,6 +2713,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the electric field of the waves
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'an energy, as that set free by a collapse or stored in the nuclei'
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the elongation of the Moon from the Sun
@@ -2640,6 +2737,12 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the energy of an earthquake'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'Young''s modulus of a material, $\sigma/\varepsilon$, in pascals'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the energy per mole that a chemical change needs
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -2663,6 +2766,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the temperature of a body at the start of its cooling
+      # T1 chapter 8, Entropy
+      - scope: T1/08-entropy
+        meaning: the temperature of the surroundings, or of one large reservoir
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the temperature of the standard atmosphere at sea level
@@ -2710,6 +2816,9 @@ symbols:
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the proper motion of a star
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the attenuation coefficient, or the mean number of counts in one interval'
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -2886,6 +2995,9 @@ symbols:
       # A1 chapter 9, How stars die
       - scope: A1/09-how-stars-die
         meaning: 'the radius of the orbit of a planet'
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the semi-major axis of a relative orbit; the exponent of the mass-luminosity relation'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the weight of the first of two results'
@@ -3154,6 +3266,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat transfer coefficient
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the rise of a sloping rope from the lamp to its hook'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -3262,6 +3377,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal effusivity
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the amount of dissolved substance per kilogram of water
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the diameter of a blur disc'
@@ -3387,6 +3505,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the energy of the photon in units of $m_\mathrm{e}c^2$'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the strain, $\Delta L/L$, with no unit'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the side of a box'
@@ -3563,6 +3684,13 @@ symbols:
     macro: 'i'
     meaning: the imaginary unit
     volume: F3
+    local:
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the number of particles from each formula unit
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the inclination of the orbit of a binary'
   - latex: 'z'
     macro: 'z'
     meaning: a complex number
@@ -3827,6 +3955,10 @@ symbols:
     macro: '\Delta v'
     meaning: change of velocity, v_\text{final} - v_\text{initial}
     volume: S14
+    local:
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the change in volume per kilogram in a change of phase
   - latex: 't_r'
     macro: 't_r'
     meaning: thinking time of the driver, from seeing a hazard to the start of braking
@@ -3931,6 +4063,10 @@ symbols:
     macro: '\Delta h'
     meaning: the height of a ride, from the fall of the air pressure
     volume: S14
+    local:
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the latent heat of a change of phase, per kilogram
   # S14 Motion and Newton's Laws, chapter 10
   - latex: 'F_f'
     macro: 'F_f'
@@ -3963,6 +4099,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # F2 chapter 10, Goodness of fit
+      - scope: F2/10-goodness-of-fit
+        meaning: 'the number of runs of one sign among the residuals'
       # F2 chapter 6, Propagation of uncertainty
       - scope: F2/06-propagation
         meaning: 'the mean radius of the Earth'
@@ -4050,6 +4189,12 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the first quantity of a power law'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the extension of a spring: its length minus its natural length'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the thickness of an absorber'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -4687,6 +4832,10 @@ symbols:
     macro: '\Delta L'
     meaning: the largest shortening of the leg
     volume: B1
+    local:
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the extension of a wire'
   - latex: 'k_\mathrm{leg}'
     macro: 'k_\mathrm{leg}'
     meaning: the leg stiffness
@@ -4747,6 +4896,9 @@ symbols:
         meaning: the temperature of a fluid away from a surface
       - scope: T1
         meaning: the final temperature of a mixture
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the freezing point of pure water
   - latex: 'C_\mathrm{cal}'
     macro: 'C_\mathrm{cal}'
     meaning: the heat capacity of the vessel
@@ -4847,10 +4999,18 @@ symbols:
     macro: 'A_1'
     meaning: the size of the first peak of the roll rate
     volume: B1
+    local:
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the activity of the parent'
   - latex: 'A_2'
     macro: 'A_2'
     meaning: the size of the second peak of the roll rate
     volume: B1
+    local:
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the activity of the daughter'
   # B1 Physics of Everyday Things, chapter 6
   - latex: 'c_p'
     macro: 'c_p'
@@ -4908,6 +5068,10 @@ symbols:
     meaning: the number of modes of a cavity below the frequency $\nu$
     concept: mode-counting
     volume: Q1
+    local:
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the number of nuclei left at the time $t$'
   - latex: 'g(\nu)'
     macro: 'g(\nu)'
     meaning: the density of modes, per unit volume and unit frequency
@@ -4961,6 +5125,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the binding energy of a nucleus'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the magnetic field'
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
@@ -5009,6 +5176,9 @@ symbols:
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the weighted sum of the squared residuals of a weighted mean'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the sum of $(O_k - E_k)^2/E_k$ over the classes of a table of counts'
   # Q1 Modern Physics, chapter 3
   - latex: '\alpha_\nu'
     macro: '\alpha_\nu'
@@ -5199,6 +5369,39 @@ symbols:
     macro: 'T_\odot'
     meaning: 'the effective temperature of the Sun'
     volume: A1
+  # A1 chapter 8, sections 04 to 06 (part B)
+  - latex: 'K_1'
+    macro: 'K_1'
+    meaning: 'the amplitude of the radial velocity of the first star of a binary'
+    volume: A1
+  - latex: 'K_2'
+    macro: 'K_2'
+    meaning: 'the amplitude of the radial velocity of the second star of a binary'
+    volume: A1
+  - latex: 'a_1'
+    macro: 'a_1'
+    meaning: 'the semi-major axis of the orbit of the first star of a binary around the centre of mass'
+    volume: A1
+  - latex: 'a_2'
+    macro: 'a_2'
+    meaning: 'the semi-major axis of the orbit of the second star of a binary around the centre of mass'
+    volume: A1
+  - latex: 't_{14}'
+    macro: 't_{14}'
+    meaning: 'the time from the first to the fourth contact of an eclipse'
+    volume: A1
+  - latex: 't_{23}'
+    macro: 't_{23}'
+    meaning: 'the time from the second to the third contact of an eclipse'
+    volume: A1
+  - latex: 'R_\mathrm{L}'
+    macro: 'R_\mathrm{L}'
+    meaning: 'the radius of the larger star of an eclipsing binary'
+    volume: A1
+  - latex: '\sigma_{M_G}'
+    macro: '\sigma_{M_G}'
+    meaning: 'the error of $M_G$ from the error of the parallax'
+    volume: A1
   - latex: '\lambda_8'
     macro: '\lambda_8'
     meaning: 'the decay constant of uranium-238'
@@ -5226,6 +5429,10 @@ symbols:
     macro: 'n_\mathrm{p}'
     meaning: 'the refractive index of the plastic of a disc'
     volume: Q1
+    local:
+      # F2 chapter 10, Goodness of fit
+      - scope: F2/10-goodness-of-fit
+        meaning: 'the number of free parameters of a fit'
   - latex: 'u_d'
     macro: 'u_d'
     meaning: 'the standard uncertainty of the spacing $d$'
@@ -5250,6 +5457,62 @@ symbols:
     local:
       - scope: S14
         meaning: the part of the weight across the slope, into it
+  # Q1 Modern Physics, chapter 7
+  - latex: '\bar{\nu}'
+    macro: '\bar{\nu}'
+    meaning: 'the antineutrino'
+    volume: Q1
+  - latex: 'N_0'
+    macro: 'N_0'
+    meaning: 'the number of nuclei at $t = 0$'
+    volume: Q1
+  - latex: 't_{1/2}'
+    macro: 't_{1/2}'
+    meaning: 'the half-life'
+    concept: half-life
+    volume: Q1
+  - latex: 'O_k'
+    macro: 'O_k'
+    meaning: 'the observed number of intervals in the class $k$'
+    volume: Q1
+  - latex: 'E_k'
+    macro: 'E_k'
+    meaning: 'the expected number of intervals in the class $k$'
+    volume: Q1
+  - latex: '\lambda_1'
+    macro: '\lambda_1'
+    meaning: 'the decay constant of the parent'
+    volume: Q1
+  - latex: '\lambda_2'
+    macro: '\lambda_2'
+    meaning: 'the decay constant of the daughter'
+    volume: Q1
+  - latex: 'N_1'
+    macro: 'N_1'
+    meaning: 'the number of nuclei of the parent'
+    volume: Q1
+  - latex: 'N_2'
+    macro: 'N_2'
+    meaning: 'the number of nuclei of the daughter'
+    volume: Q1
+  - latex: 't_{\max}'
+    macro: 't_{\max}'
+    meaning: 'the time at which the daughter has the most nuclei'
+    volume: Q1
+  - latex: 'Q_\alpha'
+    macro: 'Q_\alpha'
+    meaning: 'the Q value of an alpha decay'
+    concept: q-value
+    volume: Q1
+  - latex: 'Q_{\beta^-}'
+    macro: 'Q_{\beta^-}'
+    meaning: 'the Q value of a beta-minus decay'
+    concept: q-value
+    volume: Q1
+  - latex: 'K_\alpha'
+    macro: 'K_\alpha'
+    meaning: 'the kinetic energy of the alpha particle'
+    volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
     macro: 'F_D'
@@ -5366,6 +5629,38 @@ symbols:
     macro: 'M_\mathrm{Ch}'
     meaning: 'the Chandrasekhar limit'
     concept: chandrasekhar-limit
+    volume: A1
+  - latex: '\dot P'
+    macro: '\dot P'
+    meaning: 'the rate at which the period of a pulsar grows'
+    volume: A1
+  - latex: '\dot E'
+    macro: '\dot E'
+    meaning: 'the power a pulsar loses as it slows'
+    volume: A1
+  - latex: 'E_\mathrm{rot}'
+    macro: 'E_\mathrm{rot}'
+    meaning: 'the kinetic energy of the spin of a pulsar'
+    volume: A1
+  - latex: '\tau_\mathrm{c}'
+    macro: '\tau_\mathrm{c}'
+    meaning: 'the characteristic age of a pulsar'
+    volume: A1
+  - latex: 'R_\mathrm{S}'
+    macro: 'R_\mathrm{S}'
+    meaning: 'the Schwarzschild radius'
+    volume: A1
+    local:
+      - scope: A1/08-hr-diagram
+        meaning: 'the radius of the smaller star of an eclipsing binary'
+  - latex: 't_\mathrm{MS}'
+    macro: 't_\mathrm{MS}'
+    meaning: 'the main-sequence lifetime of a star'
+    volume: A1
+  - latex: 'M_\mathrm{to}'
+    macro: 'M_\mathrm{to}'
+    meaning: 'the mass of the stars at the main-sequence turn-off of a cluster'
+    concept: main-sequence-turn-off
     volume: A1
   - latex: '\rho_\mathrm{c}'
     macro: '\rho_\mathrm{c}'
@@ -5912,10 +6207,18 @@ symbols:
     macro: 'm_1'
     meaning: 'the first of two masses'
     volume: F1
+    local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the mass of the first star of a binary'
   - latex: 'm_2'
     macro: 'm_2'
     meaning: 'the second of two masses'
     volume: F1
+    local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the mass of the second star of a binary'
   - latex: 't_\text{r}'
     macro: 't_\text{r}'
     meaning: 'the reaction time of a driver'
@@ -6420,6 +6723,12 @@ symbols:
     macro: '\eta_\mathrm{CA}'
     meaning: the Curzon-Ahlborn efficiency
     volume: T1
+  # T1 Thermal Physics, chapter 7
+  - latex: 'W_\mathrm{in}'
+    macro: 'W_\mathrm{in}'
+    meaning: the work into a fridge in one cycle
+    concept: second-law-of-thermodynamics
+    volume: T1
   # A1 Astronomy, chapter 7
   - latex: 'F_\oplus'
     macro: 'F_\oplus'
@@ -6564,6 +6873,34 @@ symbols:
   - latex: 'u_\mathrm{eff}'
     meaning: 'the effective standard uncertainty of a point with errors in $x$ and $y$'
     volume: F2
+  # F2 Measurement and Uncertainty, chapter 10
+  - latex: 'z_i'
+    meaning: 'the normalized residual of the $i$th point, $d_i/u(y_i)$'
+    volume: F2
+  - latex: '\chi^2/\nu'
+    meaning: 'the reduced chi-square'
+    volume: F2
+  - latex: '\varphi_\nu'
+    meaning: 'the chi-square density with $\nu$ degrees of freedom'
+    volume: F2
+  - latex: '\chi^2_\mathrm{obs}'
+    meaning: 'the chi-square found by a fit'
+    volume: F2
+  - latex: 'n_+'
+    meaning: 'the number of positive residuals'
+    volume: F2
+  - latex: 'n_-'
+    meaning: 'the number of negative residuals'
+    volume: F2
+  - latex: '\Delta\chi^2'
+    meaning: 'the drop of $\chi^2$ when a parameter is added'
+    volume: F2
+  - latex: 's_\mathrm{pe}'
+    meaning: 'the pure-error standard deviation from repeated readings'
+    volume: F2
+  - latex: 'L_p'
+    meaning: 'the sound pressure level of the glass, in decibels'
+    volume: F2
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 8
   - latex: 'c_0'
     macro: 'c_0'
@@ -6601,6 +6938,19 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the sum of the squares of the deviations of X from its mean'
+  # T1 Thermal Physics, chapter 8
+  - latex: '\delta Q_\mathrm{rev}'
+    macro: '\delta Q_\mathrm{rev}'
+    meaning: a small heat on a reversible path
+    volume: T1
+  - latex: 'Q_i'
+    macro: 'Q_i'
+    meaning: 'the heat that a system takes from the body number $i$'
+    volume: T1
+  - latex: 'T_i'
+    macro: 'T_i'
+    meaning: 'the temperature of the body number $i$'
+    volume: T1
   # T1 Thermal Physics, chapter 5
   - latex: 'T_\mathrm{m}'
     macro: 'T_\mathrm{m}'
@@ -6623,6 +6973,20 @@ symbols:
     macro: 'r_i'
     meaning: 'the residual of a point'
     volume: F1
+  # S14 Motion and Newton's Laws, chapter 12
+  - latex: 'F_T'
+    macro: 'F_T'
+    meaning: the tension in a rope, the pull of the rope on the body at its end
+    concept: tension-s14
+    volume: S14
+  - latex: 'k_1'
+    macro: 'k_1'
+    meaning: the spring constant of the first of two springs that are joined
+    volume: S14
+  - latex: 'k_2'
+    macro: 'k_2'
+    meaning: the spring constant of the second of two springs that are joined
+    volume: S14
   - latex: 'x_\text{min}'
     macro: 'x_\text{min}'
     meaning: 'the lower limit of a power-law tail'
@@ -6655,6 +7019,22 @@ symbols:
   - latex: 'h_\mathrm{l}'
     macro: 'h_\mathrm{l}'
     meaning: the enthalpy per kilogram of the liquid
+    volume: B1
+  - latex: 'p_\mathrm{a}'
+    macro: 'p_\mathrm{a}'
+    meaning: the pressure of the air outside a cooker
+    volume: B1
+  - latex: '\Delta T_\mathrm{f}'
+    macro: '\Delta T_\mathrm{f}'
+    meaning: the fall of the freezing point
+    volume: B1
+  - latex: '\Delta T_\mathrm{b}'
+    macro: '\Delta T_\mathrm{b}'
+    meaning: the rise of the boiling point
+    volume: B1
+  - latex: 'K_\mathrm{f}'
+    macro: 'K_\mathrm{f}'
+    meaning: the freezing-point constant
     volume: B1
   - latex: 'p_1'
     macro: 'p_1'

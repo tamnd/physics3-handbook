@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-06-backward.py in Vietnamese.
+'(a)~the data now': '(a)~số liệu hiện tại'
+'(b)~run back by s = 0.01': '(b)~lùi lại s = 0,01'
+'(a) A smooth single hump of height 1 across a bar, the profile now; it looks perfect. (b) The profile an earlier time back, computed from the data. Without the tiny ripple it is a slightly taller smooth hump, dashed. With the ripple it is a wild coloured wave of ten half waves that swings from about minus 1.7 to about 3.': '(a) Một gờ trơn duy nhất cao 1 chạy dọc thanh, là phân bố hiện tại; trông hoàn hảo. (b) Phân bố ở một thời điểm trước đó, tính từ số liệu. Không có gợn nhỏ, đó là một gờ trơn cao hơn một chút, nét đứt. Có gợn, đó là một sóng màu dữ dội gồm mười nửa sóng, dao động từ khoảng âm 1,7 tới khoảng 3.'

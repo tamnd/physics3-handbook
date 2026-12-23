@@ -1,11 +1,11 @@
 title: Biểu đồ Hertzsprung-Russell
 budget: 54
-concepts: [colour-index, bolometric-correction, spectral-class, luminosity-class, hertzsprung-russell-diagram, main-sequence, giant-star]
-figures: [a1-08-opening, a1-08-planck-bands, a1-08-colour-temperature, a1-08-bc, a1-08-class-spectra, a1-08-line-strength, a1-08-luminosity-classes, a1-08-russell, a1-08-radius-lines, a1-08-to-scale, a1-08-exr-bv, a1-08-exr-spectra, a1-08-exr-stars]
-sims: []
-data: [gaia-dr3-100pc, nearby-stars, passbands]
-sources: [vallenari2023, babusiaux2018, pecaut2013, riello2021, bessell1990, hoffleit1991, ballesteros2012, przybilla2006, levesque2005, mamajek2015, joyce2020, kramida2026, hearnshaw2010, fraknoi2022, vanleeuwen2007, saha1921, morgan1943, reyle2021, russell1914, bond2017, carroll2007]
+concepts: [colour-index, bolometric-correction, spectral-class, luminosity-class, hertzsprung-russell-diagram, main-sequence, giant-star, binary-star, spectroscopic-binary, eclipsing-binary, mass-luminosity-relation, star-cluster, main-sequence-turn-off]
+figures: [a1-08-opening, a1-08-planck-bands, a1-08-colour-temperature, a1-08-bc, a1-08-class-spectra, a1-08-line-strength, a1-08-luminosity-classes, a1-08-russell, a1-08-radius-lines, a1-08-to-scale, a1-08-exr-bv, a1-08-exr-spectra, a1-08-exr-stars, a1-08-sirius-orbit, a1-08-barycentre, a1-08-velocity-curves, a1-08-light-curve, a1-08-mass-radius, a1-08-mass-luminosity, a1-08-ms-mass, a1-08-lifetime, a1-08-clusters, a1-08-lab-flow, a1-08-lab-diagram, a1-08-lab-hyades, a1-08-exr-visual, a1-08-exr-eclipse, a1-08-exr-cluster]
+sims: [hrdiagram]
+data: [gaia-dr3-100pc, gaia-dr3-hyades, nearby-stars, passbands, eclipsing-binaries, gaia-dr3-clusters]
+sources: [vallenari2023, babusiaux2018, pecaut2013, riello2021, bessell1990, hoffleit1991, ballesteros2012, przybilla2006, levesque2005, mamajek2015, joyce2020, kramida2026, hearnshaw2010, fraknoi2022, vanleeuwen2007, saha1921, morgan1943, reyle2021, russell1914, bond2017, carroll2007, torres2010, figer2005, planck2020]
 source: content/A1-astronomy/08-hr-diagram/chapter.yaml
-source_hash: "35eb6489"
+source_hash: "a3c00c06"
 translator: agent:m1ch12
 reviewed_by: ""

@@ -40,7 +40,7 @@ phbFigure("bpi-drain", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s, after) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "") + "</tspan>"; }
+  function sub(s, after) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "\u200b") + "</tspan>"; }
   // the half width (px) of the bottle at the height y (mm) above the hole: the neck widens from the cap to D
   function half(y) { return y >= NECK ? HD / 2 : CAP / 2 + (HD / 2 - CAP / 2) * y / NECK; }
   function by(y) { return BY - S * y; }

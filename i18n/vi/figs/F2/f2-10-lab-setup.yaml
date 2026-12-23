@@ -1,0 +1,10 @@
+# The labels of figs/F2/f2-10-lab-setup.py in Vietnamese.
+'$\text{table}$': '$\text{bàn}$'
+'$\text{towel}$': '$\text{khăn}$'
+'$\text{wine glass}$': '$\text{ly rượu vang}$'
+'$\text{pencil}$': '$\text{bút chì}$'
+'$\text{mic}$': '$\text{micrô}$'
+'$\text{phone}$': '$\text{điện thoại}$'
+'$\text{tap}$': '$\text{gõ}$'
+'$\text{room}$': '$\text{ồn phòng}$'
+'Two panels, side on, not to scale. (a) A wine glass, labelled wine glass, stands on a folded towel, labelled towel, on a table, labelled table. A pencil, labelled pencil, comes in from the upper left and touches the rim of the glass. A phone, labelled phone, lies flat on the table to the right; a dot at its end toward the glass is labelled mic. A double arrow from the stem of the glass to a dotted line above the mic is labelled about 20 cm. (b) A sketch with no numbers on the axes: the level L_p in dB against the time t in s. The line runs flat at a low level, labelled room, jumps straight up at a moment labelled tap, falls along a straight slope, and bends into the flat room level again at the right.': 'Hai hình, nhìn từ bên cạnh, không theo tỉ lệ. (a) Một ly rượu vang, ghi ly rượu vang, đứng trên một chiếc khăn gấp đôi, ghi khăn, đặt trên bàn, ghi bàn. Một cây bút chì, ghi bút chì, đi vào từ phía trên bên trái và chạm vào miệng ly. Một chiếc điện thoại, ghi điện thoại, nằm phẳng trên bàn ở bên phải; một chấm ở đầu hướng về phía ly ghi micrô. Một mũi tên hai đầu từ chân ly tới một đường chấm chấm phía trên micrô ghi khoảng 20 cm. (b) Một hình phác không có số trên các trục: mức L_p tính bằng dB theo thời gian t tính bằng s. Đường vẽ nằm ngang ở một mức thấp, ghi ồn phòng, nhảy thẳng lên tại một thời điểm ghi gõ, giảm theo một đường dốc thẳng, rồi cong vào mức ồn phòng nằm ngang ở bên phải.'

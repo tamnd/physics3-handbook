@@ -1,7 +1,7 @@
 ---
 title: Kính phân cực và định luật Malus
 source: content/E3-optics/05-polarization/02-pol-polarizers.md
-source_hash: "edbd8bd0"
+source_hash: "9691e934"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,11 +43,11 @@ Nếu tấm thứ hai đặt bắt chéo, hai phần đổi chỗ cho nhau, và 
 
 *Lời giải.* Với các tấm lí tưởng, tấm thứ nhất cho qua $\tfrac12 I_\mathrm{u}$. Mỗi tấm còn lại cho qua $\cos^2 45^\circ = \tfrac12$ ánh sáng chiếu vào nó, nên $I = I_\mathrm{u}/8 = 0{,}125\,I_\mathrm{u}$. Với các tấm thật, tạm bỏ qua $T_2$. Khi đó mỗi tấm cho qua $T_1 = 0{,}76$ lần lượng lí tưởng, nên $I = 0{,}76^3\,I_\mathrm{u}/8 = 0{,}055\,I_\mathrm{u}$.
 
-*Kiểm tra.* Đáp số với các tấm thật nhỏ hơn một nửa đáp số lí tưởng, vì ba lần mất \qty{24}{\%} nhân với nhau. Phần nhỏ lọt qua theo hướng vuông góc với trục làm đáp số thay đổi vài phần trăm. @exr:pol-real-sheet-matrix tìm được $0{,}051\,I_\mathrm{u}$ bằng các ma trận ở @sec:pol-jones.
+*Kiểm tra.* Đáp số với các tấm thật nhỏ hơn một nửa đáp số lí tưởng, vì ba lần mất \qty{24}{\%} nhân với nhau. Phần nhỏ lọt qua theo hướng vuông góc với trục làm đáp số giảm khoảng \qty{7}{\%}. @exr:pol-real-sheet-matrix tìm được $0{,}051\,I_\mathrm{u}$ bằng các ma trận ở @sec:pol-jones.
 :::
 
 ::: figure fig:pol-three-polarizers {fig=e3-05-three-polarizers width=1}
-Ba kính phân cực trong ánh sáng không phân cực. (a) Tấm thứ nhất và tấm thứ ba bắt chéo, và không có ánh sáng nào đi qua. (b) Một tấm thứ ba đặt giữa chúng ở góc $45^\circ$ lại cho ánh sáng đi qua. Các vạch ngắn trên mỗi tấm cho biết trục, và các mũi tên cho $\mathbf{E}$ phía sau mỗi tấm. Các con số cho độ rọi năng lượng tính theo phần của $I_\mathrm{u}$, với các tấm lí tưởng.
+Ba kính phân cực trong ánh sáng không phân cực. (a) Hai tấm bắt chéo không cho ánh sáng nào đi qua. (b) Thêm một tấm ở góc $45^\circ$ vào giữa hai tấm đó, ánh sáng lại đi qua. Các vạch ngắn trên mỗi tấm cho biết trục, và các mũi tên cho $\mathbf{E}$ phía sau mỗi tấm. Các con số cho độ rọi năng lượng tính theo phần của $I_\mathrm{u}$, với các tấm lí tưởng.
 :::
 
 ## Màn hình tinh thể lỏng

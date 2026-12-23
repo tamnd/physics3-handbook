@@ -1,0 +1,43 @@
+# T1, chapter 7, fig:sdl-chain. A chain of reversible engines below a reservoir at 400 K; the first takes 100 J and
+# each gives out the work w. Equal works make equal steps of 4w kelvins, and the chain must stop before 0 K
+# (sec:sdl-thermodynamic-temperature). At the start value, 20 J, it is the chain of the still picture
+# figs/T1/t1-07-chain.py: four engines and reservoirs at 320, 240, 160 and 80 K.
+inputs:
+  - key: w
+    label:
+      en: "Work of each engine, <var>w</var> (J)"
+      vi: "Công của mỗi động cơ, <var>w</var> (J)"
+    min: 10
+    max: 50
+    step: 5
+    start: 20
+readout:
+  - key: step
+    label:
+      en: "Step of temperature"
+      vi: "Bước nhiệt độ"
+    unit: "K"
+    digits: 0
+  - key: n
+    label:
+      en: "Engines in the chain"
+      vi: "Số động cơ trong chuỗi"
+    unit: ""
+    digits: 0
+say:
+  zero:
+    en: "The last reservoir is at {tlast} K. One more engine would take {qlast} J there and give it all out as work, to a reservoir at 0 K. Kelvin forbids it."
+    vi: "Nguồn cuối ở {tlast} K. Thêm một động cơ nữa sẽ lấy {qlast} J ở đó và biến hết thành công, với nguồn lạnh ở 0 K. Phát biểu Kelvin cấm điều này."
+  short:
+    en: "The last reservoir, at {tlast} K, holds only {qlast} J, less than the work of one engine. The chain stops above 0 K."
+    vi: "Nguồn cuối, ở {tlast} K, chỉ nhận {qlast} J, ít hơn công của một động cơ. Chuỗi dừng lại trên 0 K."
+checks:
+  # the still picture: steps of 80 K, four engines, the last reservoir at 80 K with 20 J
+  - in: {}
+    out: {step: 80, n: 4, tlast: 80, qlast: 20, say: zero}
+  - in: {w: 30}
+    out: {step: 120, n: 3, tlast: 40, qlast: 10, say: short}
+  - in: {w: 10}
+    out: {step: 40, n: 9, tlast: 40, qlast: 10, say: zero}
+  - in: {w: 50}
+    out: {n: 1, tlast: 200, say: zero}

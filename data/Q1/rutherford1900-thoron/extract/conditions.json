@@ -1,0 +1,13 @@
+{
+  "source": "Rutherford 1900, Phil. Mag. (5) 49, 1-14, doi:10.1080/14786440009463821",
+  "scan": "archive.org item londonedinburgh549190lond, page 6 (leaf n21)",
+  "table": "III",
+  "potential_difference_V": 100,
+  "method": "ionization current between a brass cylinder and an insulated electrode, read with a Thomson electrometer, after a slow current of air that carried the emanation from thorium oxide was stopped",
+  "normalization": "the current just before the flow of air was stopped is taken as 1",
+  "text": "the intensity of the radiation has fallen to one-half its value after an interval of about one minute (page 7)",
+  "columns": {
+    "t_s": "time after the flow stopped, s",
+    "current": "ionization current, relative"
+  }
+}

@@ -1,7 +1,7 @@
 ---
 title: Sôi, đông đặc và áp suất
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/index.md
-source_hash: "d0d01fd6"
+source_hash: "f7cfb8ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Một nồi nước đang sôi trên bếp du lịch ở đỉnh Phan Xi Păng, độ cao $\qty{3143}{m}$, với một nhiệt kế trong nước. Nhiệt kế chỉ $\qty{89.5}{°C}$, là nhiệt độ sôi ở áp suất của khí quyển chuẩn tại đó. Bên phải, một thang độ cao đánh dấu Hà Nội, Đà Lạt, Phan Xi Păng và Everest, kèm nhiệt độ sôi của nước ở mỗi nơi. Hình vẽ không theo tỉ lệ.
 :::
 
-Những người nấu ăn trên Phan Xi Păng thấy nước sôi sớm hơn ở nhà, vậy mà cơm vẫn sượng. Một nhiệt kế trong nồi cho biết lí do: nước sôi ở khoảng $\qty{90}{°C}$, không phải $\qty{100}{°C}$ (@fig:bol-opening). Nồi nước đang sôi không phải lúc nào cũng ở cùng một nhiệt độ. Con số trên nhiệt kế phụ thuộc vào không khí phía trên nồi.
+Những người nấu ăn trên Phan Xi Păng thấy nước sôi sớm hơn ở nhà, vậy mà cơm vẫn sượng. Một nhiệt kế trong nồi cho biết lí do: nước sôi ở khoảng $\qty{90}{°C}$, không phải $\qty{100}{°C}$ (@fig:bol-opening). Nồi nước đang sôi không phải lúc nào cũng ở cùng một nhiệt độ, vì con số trên nhiệt kế phụ thuộc vào không khí phía trên nồi.
 
 Vậy câu hỏi của chương này là: vì sao nước sôi ở khoảng $\qty{90}{°C}$ trên Phan Xi Păng? Câu trả lời cần ba ý. Không khí ép lên mặt nước bằng trọng lượng của lớp không khí phía trên, và trên núi lớp ấy ít hơn. Các phân tử rời khỏi nước ở mọi nhiệt độ, và hơi của chúng có một áp suất tăng nhanh theo nhiệt độ. Nước sôi khi áp suất hơi của nó bằng áp suất không khí.
 

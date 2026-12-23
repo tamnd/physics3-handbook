@@ -39,11 +39,11 @@ Unpolarized light falls on three sheets (@fig:pol-three-polarizers). The second 
 
 *Solution.* For ideal sheets the first passes $\tfrac12 I_\mathrm{u}$, and the other two each pass $\cos^2 45^\circ = \tfrac12$ of their light, so $I = I_\mathrm{u}/8 = 0.125\,I_\mathrm{u}$. For the real sheets, neglect $T_2$ for now. Each sheet then passes $T_1 = 0.76$ times the ideal amount, so $I = 0.76^3\,I_\mathrm{u}/8 = 0.055\,I_\mathrm{u}$.
 
-*Check.* The answer for the real sheets is less than half of the ideal answer, because three losses of \qty{24}{\%} multiply. The small leak across the axes changes the answer by a few per cent. @exr:pol-real-sheet-matrix finds $0.051\,I_\mathrm{u}$ with the matrices of @sec:pol-jones.
+*Check.* The answer for the real sheets is less than half of the ideal answer, because three losses of \qty{24}{\%} multiply. The small leak across the axes lowers the answer by about \qty{7}{\%}. @exr:pol-real-sheet-matrix finds $0.051\,I_\mathrm{u}$ with the matrices of @sec:pol-jones.
 :::
 
 ::: figure fig:pol-three-polarizers {fig=e3-05-three-polarizers width=1}
-Three polarizers in unpolarized light. (a) The first and the third sheets are crossed, and no light passes. (b) A third sheet at $45^\circ$ between them lets light pass again. Short lines on each sheet show its axis, and the arrows show $\mathbf{E}$ behind each sheet. The numbers give the irradiance as a fraction of $I_\mathrm{u}$ for ideal sheets.
+Three polarizers in unpolarized light. (a) Two crossed sheets let no light pass. (b) One more sheet at $45^\circ$ between them lets light pass again. Short lines on each sheet show its axis, and the arrows show $\mathbf{E}$ behind each sheet. The numbers give the irradiance as a fraction of $I_\mathrm{u}$ for ideal sheets.
 :::
 
 ## The liquid-crystal screen

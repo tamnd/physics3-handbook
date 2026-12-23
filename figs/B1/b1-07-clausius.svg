@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="312.82pt" height="178.94pt" viewBox="0 0 312.82 178.94">
 <!-- figure b1-07-clausius from figs/B1/b1-07-clausius.py, function clausius; fig:bol-clausius -->
-<metadata id="m3-figure">{"name": "b1-07-clausius", "source": "figs/B1/b1-07-clausius.py", "function": "clausius", "labels": ["fig:bol-clausius"], "sha256": "88f58eb14a8b4a683089232d88281f76ccf1dbe5925c499f48d958093b5ca1ee", "alt": "A graph of the natural logarithm of the saturation vapour pressure, from -1 to 7, against 1/T in units of 10^-3 per kelvin, from 2.3 to 3.7. Twenty-five dots fall from about 6.15 at the left, 150 °C, to about -0.49 at the right, 0 °C, along a line that bends a little. A straight line passes through the dots near 100 °C and lies a little above them at the right. Labels mark 0 °C, 20 °C, 100 °C and 150 °C."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-clausius", "source": "figs/B1/b1-07-clausius.py", "function": "clausius", "labels": ["fig:bol-clausius"], "sha256": "3c2f54c91a25aa124e402741318e35491c1f387564c9f08f28badc6195b7027c", "alt": "A graph of the natural logarithm of the saturation vapour pressure, from -1 to 7, against 1/T in units of 10^-3 per kelvin, from 2.3 to 3.7. Twenty-five dots fall from about 6.15 at the left, 150 °C, to about -0.49 at the right, 0 °C, along a line that bends a little. A straight line passes through the dots near 100 °C and lies a little above them at the right. Labels mark 0 °C, 20 °C, 100 °C and 150 °C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

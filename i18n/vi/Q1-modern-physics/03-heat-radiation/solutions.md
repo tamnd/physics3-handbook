@@ -47,7 +47,7 @@ reviewed_by: ""
 ::: answer chk:bbr-solids
 1. Khi $k_\mathrm{B}T$ lớn so với bậc $h\nu_\mathrm{E}$, nhiều mức của mỗi dao động tử được lấp đầy. Vậy năng lượng trung bình của mỗi dao động tử tiến đến $k_\mathrm{B}T$, như sự phân bố đều nói. Khi đó $U \to 3RT$ và $C_V \to 3R$. Giá trị của $\Theta_\mathrm{E}$ chỉ đặt nhiệt độ mà tại đó điều này xảy ra.
 2. Kim cương. $\Theta_\mathrm{E} = \qty{1296}{K}$ của nó đặt nhiệt độ phòng tại $T/\Theta_\mathrm{E} = 0{,}23$, nơi $C_V = 0{,}25 \times 3R$. Chì, với $\Theta_\mathrm{E} = \qty{50}{K}$, ở $T/\Theta_\mathrm{E} = 6$ và gần $3R$. Các liên kết cứng và các nguyên tử nhẹ cho kim cương một bậc $h\nu_\mathrm{E}$ lớn.
-3. Độ bất định hình thức giả thiết rằng các phần dư là tản mát ngẫu nhiên quanh một đường cong đúng. Một quy luật cho thấy đường cong có hình dạng sai, nên các phần dư không độc lập. Khi đó giá trị của $\Theta_\mathrm{E}$ phụ thuộc vào các điểm bạn dùng: $\qty{1296}{K}$ từ cả mười hai điểm, $\qty{1302}{K}$ khi bỏ một điểm, và $\qty{1317}{K}$ từ một điểm.
+3. Độ bất định hình thức giả thiết rằng các phần dư là tản mạn ngẫu nhiên quanh một đường cong đúng. Một quy luật cho thấy đường cong có hình dạng sai, nên các phần dư không độc lập. Khi đó giá trị của $\Theta_\mathrm{E}$ phụ thuộc vào các điểm bạn dùng: $\qty{1296}{K}$ từ cả mười hai điểm, $\qty{1302}{K}$ khi bỏ một điểm, và $\qty{1317}{K}$ từ một điểm.
 :::
 
 ## Bài tập
@@ -277,7 +277,7 @@ Với $g(x) = 5(1 - e^{-x})$, các bước là $4{,}966310$; $4{,}965156$; $4{,}
 :::
 
 ::: solution exr:bbr-einstein-weber
-(a) Cực tiểu của $S$ ở $\Theta_\mathrm{E} = \qty{1296.0}{K}$, với $S_\mathrm{min} = 2{,}953\ (\mathrm{J/(mol\,K)})^2$. Căn quân phương của phần dư là $\sqrt{2{,}953/12} = \qty{0.50}{J/(mol.K)}$. (b) Không có điểm tại $\qty{879.7}{K}$, cực tiểu dịch đến $\qty{1301.9}{K}$. (c) Phép khớp có $12 - 1 = 11$ bậc tự do, nên $s = \sqrt{2{,}953/11} = \qty{0.518}{J/(mol.K)}$. Các đạo hàm $J_i$, tính với một bước nhỏ của $\Theta_\mathrm{E}$, cho $s/\sqrt{\sum J_i^2} = \qty{14.7}{K}$. Con số này giả thiết rằng các phần dư tản mát ngẫu nhiên quanh một đường cong đúng. Các phần dư của @fig:bbr-einstein-solid có một quy luật, nên mô hình có hình dạng sai, và kết quả phụ thuộc vào các điểm bạn dùng. Độ phân tán của các giá trị, $\qty{1296}{K}$, $\qty{1302}{K}$ và $\qty{1317}{K}$ từ một điểm, cho thấy mô hình xác định $\Theta_\mathrm{E}$ đến mức nào.
+(a) Cực tiểu của $S$ ở $\Theta_\mathrm{E} = \qty{1296.0}{K}$, với $S_\mathrm{min} = 2{,}953\ (\mathrm{J/(mol\,K)})^2$. Căn quân phương của phần dư là $\sqrt{2{,}953/12} = \qty{0.50}{J/(mol.K)}$. (b) Không có điểm tại $\qty{879.7}{K}$, cực tiểu dịch đến $\qty{1301.9}{K}$. (c) Phép khớp có $12 - 1 = 11$ bậc tự do, nên $s = \sqrt{2{,}953/11} = \qty{0.518}{J/(mol.K)}$. Các đạo hàm $J_i$, tính với một bước nhỏ của $\Theta_\mathrm{E}$, cho $s/\sqrt{\sum J_i^2} = \qty{14.7}{K}$. Con số này giả thiết rằng các phần dư tản mạn ngẫu nhiên quanh một đường cong đúng. Các phần dư của @fig:bbr-einstein-solid có một quy luật, nên mô hình có hình dạng sai, và kết quả phụ thuộc vào các điểm bạn dùng. Độ phân tán của các giá trị, $\qty{1296}{K}$, $\qty{1302}{K}$ và $\qty{1317}{K}$ từ một điểm, cho thấy mô hình xác định $\Theta_\mathrm{E}$ đến mức nào.
 :::
 
 ::: answer exr:bbr-filament-slope
