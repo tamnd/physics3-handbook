@@ -1,7 +1,7 @@
 ---
 title: Biểu đồ Hertzsprung-Russell
 source: content/A1-astronomy/08-hr-diagram/03-hrd-the-diagram.md
-source_hash: "2d7750d8"
+source_hash: "ae1c1f44"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -17,10 +17,10 @@ Năm 1913, nhà thiên văn người Mỹ Henry Norris Russell vẽ độ trưng
 @fig:hrd-russell là một biểu đồ theo cách của Russell, cấp sao tuyệt đối theo loại quang phổ, gộp hai nhóm sao. Các chấm đặc là các sao trong vòng $\qty{10}{pc}$ quanh Mặt Trời, tất cả các sao của một thể tích nhỏ [@reyle2021]. Các vòng tròn rỗng là các sao sáng nhất bầu trời, cùng các sao của chòm Lạp Hộ và chòm Bắc Đẩu, lấy từ Hipparcos [@vanleeuwen2007].
 
 ::: figure fig:hrd-russell {fig=a1-08-russell width=0.8}
-Cấp sao tuyệt đối $M_V$ theo loại quang phổ, theo cách của Russell [@russell1914]. Chấm đặc: 237 sao trong vòng $\qty{10}{pc}$ quanh Mặt Trời [@reyle2021] có cấp sao $V$ và lớp từ O đến M. Vòng tròn rỗng: 34 sao sáng của bầu trời, của chòm Lạp Hộ và của chòm Bắc Đẩu, với kiểu phổ và thị sai của Hipparcos [@vanleeuwen2007]. $M_V$ được tính từ $V$ và thị sai, không hiệu chỉnh bụi. Đường liền là dãy chính của các sao lùn trung bình [@pecaut2013]. Ngôi sao sáng nhất trên đồ thị là Alnilam, với $M_V = -7{,}2$.
+Cấp sao tuyệt đối $M_V$ theo loại quang phổ, theo cách của Russell [@russell1914]. Chấm đặc: 237 sao trong vòng $\qty{10}{pc}$ quanh Mặt Trời [@reyle2021] có cấp sao $V$ và loại quang phổ từ O đến M. Vòng tròn rỗng: 34 sao sáng của bầu trời, của chòm Lạp Hộ và của chòm Bắc Đẩu, với loại quang phổ và thị sai của Hipparcos [@vanleeuwen2007]. $M_V$ được tính từ $V$ và thị sai, không hiệu chỉnh bụi. Đường liền là dãy chính của các sao lùn trung bình [@pecaut2013]. Ngôi sao sáng nhất trên đồ thị là Alnilam, với $M_V = -7{,}2$.
 :::
 
-Hai nhóm trông khác nhau. Trong 237 sao gần, 172 sao thuộc lớp M, và tất cả các sao này đều mờ hơn $M_V = 8$. Trong cả 237 sao, 226 sao nằm trong khoảng 2 cấp quanh đường liền, nên các sao gần tạo thành một dải hẹp. Các sao sáng trải xa lên phía trên dải ấy. Sao sáng nhất, Alnilam ở thắt lưng chòm Lạp Hộ, phát ra ánh sáng trong $V$ khoảng 65 000 lần Mặt Trời.
+Hai nhóm trông khác nhau. Trong 237 sao gần, 172 sao thuộc loại M, và tất cả các sao này đều mờ hơn $M_V = 8$. Trong cả 237 sao, 226 sao nằm trong khoảng 2 cấp quanh đường liền, nên các sao gần tạo thành một dải hẹp. Các sao sáng trải xa lên phía trên dải ấy. Sao sáng nhất, Alnilam ở thắt lưng chòm Lạp Hộ, phát ra ánh sáng trong $V$ khoảng 65 000 lần Mặt Trời.
 
 Vì sao hai nhóm khác nhau? Các sao gần là một cuộc điều tra toàn bộ: mọi ngôi sao trong một quả cầu nhỏ, mờ hay không. Một sao sáng trên bầu trời là một mẫu khác. Một ngôi sao có độ trưng lớn trông sáng từ xa, nên nó lọt vào danh sách từ một thể tích khổng lồ. Vì vậy các sao sáng trên bầu trời phần lớn là những sao hiếm, có độ trưng lớn, nhìn thấy qua hàng trăm parsec. Muốn biết sao nào phổ biến, hãy đếm mọi ngôi sao trong một thể tích, còn muốn thấy những loại hiếm, hãy nhìn ra xa.
 
@@ -34,7 +34,7 @@ Vì sao hai nhóm khác nhau? Các sao gần là một cuộc điều tra toàn 
 
 Nhóm thứ ba nằm ở phía dưới bên trái, bên dưới dãy chính. Ở cùng cấp sao, chúng xanh hơn nhiều so với các sao dãy chính, tức là nóng hơn nhiều. Vậy mà trong dải $G$ chúng mờ hơn Mặt Trời khoảng một trăm đến mười nghìn lần. Đó là các sao lùn trắng, chiếm từ 5 đến 6 phần trăm số sao của hình. Chương 9 giải thích chúng là gì, còn ở đây ta chỉ hỏi chúng phải lớn đến đâu.
 
-Các tỉ lệ này khớp với tỉ lệ của một cuộc điều tra lớn hơn [@fraknoi2022, Section 18.4]. Nó cho 90 phần trăm số sao nằm trên dãy chính, khoảng 10 phần trăm là sao lùn trắng và dưới 1 phần trăm là sao khổng lồ. Các con số chính xác phụ thuộc vào chỗ vạch ranh giới giữa các nhóm và vào việc một cuộc khảo sát thấy được những sao mờ nào. Ngôi sao phổ biến gần Mặt Trời là một sao lùn dãy chính lạnh và mờ, chứ không phải một ngôi sao như Sirius hay Rigel.
+Các tỉ lệ này gần với tỉ lệ của một cuộc điều tra lớn hơn [@fraknoi2022, Section 18.4]. Nó cho 90 phần trăm số sao nằm trên dãy chính, khoảng 10 phần trăm là sao lùn trắng và dưới 1 phần trăm là sao khổng lồ. Các con số chính xác phụ thuộc vào chỗ vạch ranh giới giữa các nhóm và vào việc một cuộc khảo sát thấy được những sao mờ nào. Ngôi sao phổ biến gần Mặt Trời là một sao lùn dãy chính lạnh và mờ, chứ không phải một ngôi sao như Sirius hay Rigel.
 
 ## Các đường cùng bán kính
 

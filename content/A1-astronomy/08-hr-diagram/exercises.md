@@ -59,5 +59,5 @@ The eye sees stars down to about $m_V = 6$ in a dark sky. Neglect the dust. (a) 
 :::
 
 ::: exercise exr:hrd-betelgeuse-angle (The angle of Betelgeuse) {level=3 kind=computation}
-Betelgeuse has a radius of $764\,R_\odot$ and lies at $\qty{168}{pc}$ [@joyce2020]. (a) Find the angle that its diameter spans in the sky, in arcseconds. (b) Stars twinkle and blur to about 1 arcsecond in the air above a good site. How many times smaller is the disc of Betelgeuse? (c) The Sun at the same distance would span how many arcseconds?
+Betelgeuse has a radius of $764\,R_\odot$ and lies at $\qty{168}{pc}$ [@joyce2020]. (a) Find the angle that its diameter spans in the sky, in arcseconds. (b) Stars twinkle and blur to about 1 arcsecond in the air above a good site. How many times smaller is the disk of Betelgeuse? (c) The Sun at the same distance would span how many arcseconds?
 :::

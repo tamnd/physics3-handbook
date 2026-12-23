@@ -94,7 +94,7 @@ Only star 3 shows the line of ionized helium at $\qty{468.6}{nm}$ and lines of n
 :::
 
 ::: solution exr:hrd-five-stars
-(a) A is hot and faint, far below the main sequence, so a white dwarf. B lies above the main sequence at a cool temperature, among the giants. C is near the top right, a supergiant. D and E lie on the main sequence. (b) By @eq:hrd-radius: A, $\sqrt{0.001} \times (5772/20000)^2 = 0.0316 \times 0.0833 = 0.0026$; B, $\sqrt{300} \times (5772/4000)^2 = 17.3 \times 2.08 = 36$; C, $\sqrt{2 \times 10^5} \times (5772/3500)^2 = 447 \times 2.72 = 1200$; D, $\sqrt{1.2} \times (5772/6000)^2 = 1.10 \times 0.925 = 1.0$; E, $\sqrt{0.005} \times (5772/3200)^2 = 0.0707 \times 3.25 = 0.23$. (c) D is a star much like the Sun. C has $1200\,R_\odot$, and one solar radius is $0.004651$ au, so C reaches $\qty{5.7}{au}$, past the orbit of Jupiter as well.
+(a) A is hot and faint, far below the main sequence, so a white dwarf. B lies above the main sequence at a cool temperature, among the giants. C is near the top right, a supergiant. D and E lie on the main sequence. (b) By @eq:hrd-radius: A, $\sqrt{0.001} \times (5772/20000)^2 = 0.0316 \times 0.0833 = 0.0026$; B, $\sqrt{300} \times (5772/4000)^2 = 17.3 \times 2.08 = 36$; C, $\sqrt{2 \times 10^5} \times (5772/3500)^2 = 447 \times 2.72 = 1200$; D, $\sqrt{1.2} \times (5772/6000)^2 = 1.10 \times 0.925 = 1.0$; E, $\sqrt{0.005} \times (5772/3200)^2 = 0.0707 \times 3.25 = 0.23$. (c) D is a star much like the Sun. C has $1200\,R_\odot$, and one solar radius is $0.004651$ au, so C reaches $\qty{5.6}{au}$, past the orbit of Jupiter as well.
 :::
 
 ::: answer exr:hrd-how-far
@@ -124,5 +124,5 @@ Put the diameter and the distance in metres. Their ratio is the angle in radians
 :::
 
 ::: solution exr:hrd-betelgeuse-angle
-(a) The diameter is $2 \times 764 \times \const{R_sun} = \qty{1.063e12}{m}$, and the distance $168 \times \qty{3.0857e16}{m} = \qty{5.184e18}{m}$. The angle is $\qty{1.063e12}{m} / \qty{5.184e18}{m} = \qty{2.05e-7}{rad}$, and with $\qty{206265}{″}$ in a radian, $\qty{0.042}{″}$. (b) $1/0.042 = 24$. The air blurs the disc into a spot 24 times wider, so a telescope on the ground needs special methods to measure it. (c) The Sun is 764 times smaller: $\qty{0.0423}{″}/764 = \qty{5.5e-5}{″}$.
+(a) The diameter is $2 \times 764 \times \const{R_sun} = \qty{1.063e12}{m}$, and the distance $168 \times \qty{3.0857e16}{m} = \qty{5.184e18}{m}$. The angle is $\qty{1.063e12}{m} / \qty{5.184e18}{m} = \qty{2.05e-7}{rad}$, and with $\qty{206265}{″}$ in a radian, $\qty{0.042}{″}$. (b) $1/0.042 = 24$. The air blurs the disk into a spot 24 times wider, so a telescope on the ground needs special methods to measure it. (c) The Sun is 764 times smaller: $\qty{0.0423}{″}/764 = \qty{5.5e-5}{″}$.
 :::

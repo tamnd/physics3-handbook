@@ -1,7 +1,7 @@
 ---
 title: Màu và nhiệt độ
 source: content/A1-astronomy/08-hr-diagram/01-hrd-colour-temperature.md
-source_hash: "ed621126"
+source_hash: "5a339f4e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,10 +26,10 @@ Tàu vũ trụ Gaia của @sec:dst-gaia đo màu theo cách riêng. Hai thiết 
 
 ## Nhiệt kế cho các ngôi sao
 
-@fig:hrd-colour-temperature đặt cả hai chỉ số màu theo nhiệt độ hiệu dụng của @eq:str-teff. Mỗi chấm là ngôi sao trung bình của một kiểu phổ, lấy từ một bảng các sao giống Mặt Trời mà @sec:hrd-the-diagram gọi là dãy chính [@pecaut2013]. $B - V$ giảm khi nhiệt độ tăng: 1,42 ở $\qty{3850}{K}$, 0,65 ở $\qty{5770}{K}$, 0 ở $\qty{9700}{K}$ và $-0{,}33$ ở $\qty{44900}{K}$.
+@fig:hrd-colour-temperature đặt cả hai chỉ số màu theo nhiệt độ hiệu dụng của @eq:str-teff. Mỗi chấm là ngôi sao trung bình của một loại quang phổ, lấy từ một bảng các sao giống Mặt Trời mà @sec:hrd-the-diagram gọi là dãy chính [@pecaut2013]. $B - V$ giảm khi nhiệt độ tăng: 1,42 ở $\qty{3850}{K}$, 0,65 ở $\qty{5770}{K}$, 0 ở $\qty{9700}{K}$ và $-0{,}33$ ở $\qty{44900}{K}$.
 
 ::: figure fig:hrd-colour-temperature {fig=a1-08-colour-temperature width=0.8}
-Chỉ số màu theo nhiệt độ hiệu dụng, với nhiệt độ trên thang lôgarit tăng về bên trái. Chấm đặc: $B - V$ của các sao lùn trung bình từ lớp O3 đến M8. Vòng tròn rỗng: $G_\mathrm{BP} - G_\mathrm{RP}$ của cùng các sao lùn ấy từ lớp B9 trở xuống. Cả hai lấy từ bảng của Pecaut và Mamajek [@pecaut2013]. Đường liền: $B - V$ của một vật đen qua các dải của @fig:tel-passbands. Đường nét đứt: công thức khớp @eq:hrd-ballesteros [@ballesteros2012], từ 3800 đến $\qty{10500}{K}$.
+Chỉ số màu theo nhiệt độ hiệu dụng, với nhiệt độ trên thang lôgarit tăng về bên trái. Chấm đặc: $B - V$ của các sao lùn trung bình từ loại O3 đến M8. Vòng tròn rỗng: $G_\mathrm{BP} - G_\mathrm{RP}$ của cùng các sao lùn ấy từ loại B9 trở xuống. Cả hai lấy từ bảng của Pecaut và Mamajek [@pecaut2013]. Đường liền: $B - V$ của một vật đen qua các dải của @fig:tel-passbands. Đường nét đứt: công thức khớp @eq:hrd-ballesteros [@ballesteros2012], từ 3800 đến $\qty{10500}{K}$.
 :::
 
 Đường liền của @fig:hrd-colour-temperature là một vật đen nhìn qua hai dải. Ở $\qty{5772}{K}$ nó có $B - V = 0{,}60$, gần với 0,65 của Mặt Trời. Nhưng một ngôi sao không phải là vật đen: các vạch của nó lấy bớt ánh sáng ở một số bước sóng, và khí quyển của nó phát thêm ánh sáng ở các bước sóng khác. So với vật đen cùng nhiệt độ, các sao xanh hơn 0,14 ở $\qty{9700}{K}$ và đỏ hơn khoảng 0,25 gần $\qty{3800}{K}$.
@@ -39,7 +39,7 @@ $$ T_\mathrm{eff} = \qty{4600}{K} \left( \frac{1}{0.92\,(B - V) + 1.7} + \frac{1
 Với Mặt Trời, $B - V = 0{,}65$ cho $\qty{5778}{K}$, lệch 6 kelvin so với giá trị danh định $\qty{5772}{K}$.
 
 ::: example ex:hrd-colour-temperature (Hai nhiệt độ từ hai chỉ số màu)
-Tìm nhiệt độ hiệu dụng của hai sao dãy chính có $B - V = 0{,}0$ và $B - V = 1{,}5$ từ @eq:hrd-ballesteros. So sánh với bảng của @fig:hrd-colour-temperature, bảng này đặt $B - V = 0{,}0$ ở $\qty{9700}{K}$ và $B - V = 1{,}5$ giữa $\qty{3660}{K}$ (lớp M1, 1,485) và $\qty{3560}{K}$ (lớp M2, 1,505).
+Tìm nhiệt độ hiệu dụng của hai sao dãy chính có $B - V = 0{,}0$ và $B - V = 1{,}5$ từ @eq:hrd-ballesteros. So sánh với bảng của @fig:hrd-colour-temperature, bảng này đặt $B - V = 0{,}0$ ở $\qty{9700}{K}$ và $B - V = 1{,}5$ giữa $\qty{3660}{K}$ (loại M1, 1,485) và $\qty{3560}{K}$ (loại M2, 1,505).
 
 Với $B - V = 0{,}0$, cả hai số hạng chỉ còn hằng số:
 $$ T_\mathrm{eff} = \qty{4600}{K} \left( \frac{1}{1.7} + \frac{1}{0.62} \right) = \qty{4600}{K} \times (0.5882 + 1.6129) = \qty{10125}{K} . $$
@@ -48,7 +48,7 @@ $$ T_\mathrm{eff} = \qty{4600}{K} \left( \frac{1}{3.08} + \frac{1}{2.00} \right)
 Bảng cho $\qty{9700}{K}$ với sao thứ nhất, nên công thức khớp nóng hơn 4 phần trăm. Với sao thứ hai, nội suy tuyến tính giữa M1 và M2 cho $\qty{3585}{K}$, và công thức khớp nóng hơn 6 phần trăm. Một sao trắng gần 0 và một sao đỏ gần 1,5 có nhiệt độ khác nhau 2,7 lần.
 :::
 
-Công thức khớp và bảng lệch nhau vài phần trăm, và đó gần như là mức tốt nhất mà một chỉ số màu đạt được. Hai giới hạn nữa hiện ra ở hai đầu của @fig:hrd-colour-temperature. Ở đầu nóng, các chấm nằm ngang dần: từ $\qty{26000}{K}$ đến $\qty{44900}{K}$, $B - V$ chỉ đổi 0,05. Khi đó cả hai dải nằm xa về phía bước sóng dài của đỉnh đường cong Planck, nơi hình dạng của đường cong không còn đổi theo nhiệt độ. Vậy $B - V$ không phân biệt được một sao nóng với một sao nóng hơn, và các loại quang phổ của @sec:hrd-spectral-classes thay thế nó. Ở đầu lạnh, $B - V$ dừng lại gần 1,5: từ lớp M0 đến M3 nó chỉ tăng 0,11. Trên cùng khoảng ấy $G_\mathrm{BP} - G_\mathrm{RP}$ tăng 0,66, vì dải đỏ của nó vươn tới hồng ngoại. Các sao lùn M là những sao phổ biến nhất gần Mặt Trời (@sec:dst-luminosity), và đây là một lí do Gaia dùng chỉ số màu riêng.
+Công thức khớp và bảng lệch nhau vài phần trăm, và đó gần như là mức tốt nhất mà một chỉ số màu đạt được. Hai giới hạn nữa hiện ra ở hai đầu của @fig:hrd-colour-temperature. Ở đầu nóng, các chấm nằm ngang dần: từ $\qty{26000}{K}$ đến $\qty{44900}{K}$, $B - V$ chỉ đổi 0,05. Khi đó cả hai dải nằm xa về phía bước sóng dài của đỉnh đường cong Planck, nơi hình dạng của đường cong không còn đổi theo nhiệt độ. Vậy $B - V$ không phân biệt được một sao nóng với một sao nóng hơn, và các loại quang phổ của @sec:hrd-spectral-classes thay thế nó. Ở đầu lạnh, $B - V$ dừng lại gần 1,5: từ loại M0 đến M3 nó chỉ tăng 0,11. Trên cùng khoảng ấy $G_\mathrm{BP} - G_\mathrm{RP}$ tăng 0,66, vì dải đỏ của nó vươn tới hồng ngoại. Các sao lùn M là những sao phổ biến nhất gần Mặt Trời (@sec:dst-luminosity), và đây là một lí do Gaia dùng chỉ số màu riêng.
 
 Công thức khớp dành cho các sao lùn chưa bị bụi làm đỏ. Rigel có $B - V = -0{,}03$, cho $\qty{10500}{K}$ theo @eq:hrd-ballesteros, trong khi một mô hình phổ của nó cho $\qty{12000}{K}$ [@przybilla2006]. Betelgeuse có $B - V = 1{,}85$ [@hoffleit1991], cho $\qty{3330}{K}$, so với $\qty{3650}{K}$ từ phổ của nó [@levesque2005]. Cả hai đều là sao siêu khổng lồ, lớn hơn nhiều so với các sao lùn của công thức khớp, với khí quyển loãng hơn. Bụi còn làm Betelgeuse mờ đi $A_V = 0{,}62$ cấp [@levesque2005], và làm nó đỏ hơn.
 
@@ -65,10 +65,10 @@ Với Mặt Trời, $M_V = 4{,}81$ theo @ex:dst-sun-absolute, nên $BC_{V,\odot}
 @fig:hrd-bc cho thấy hiệu chỉnh theo nhiệt độ hiệu dụng. Nó gần 0 trong khoảng từ 6000 đến $\qty{8000}{K}$, và giảm dốc ở cả hai phía. Định luật Wien, @eq:spc-wien, cho biết vì sao. Một ngôi sao ở $\qty{40000}{K}$ có đỉnh ở $b/T = \qty{72}{nm}$, xa trong vùng tử ngoại, và một ngôi sao ở $\qty{3000}{K}$ có đỉnh ở $\qty{966}{nm}$, trong vùng hồng ngoại. Cả hai phát phần lớn ánh sáng ra ngoài $V$, nên $M_V$ của chúng chỉ đếm một phần nhỏ công suất và hiệu chỉnh âm mạnh.
 
 ::: figure fig:hrd-bc {fig=a1-08-bc width=0.8}
-Hiệu chỉnh toàn phần $BC_V = M_\mathrm{bol} - M_V$ theo nhiệt độ hiệu dụng, trên thang lôgarit tăng về bên trái. Chấm đặc: các sao lùn trung bình từ lớp O3 đến M8 [@pecaut2013]. Vòng tròn rỗng: các mô hình sao siêu khổng lồ đỏ ở 3500 đến $\qty{4000}{K}$ [@levesque2005]. Mặt Trời có $-0{,}07$, Rigel $-0{,}78$ [@przybilla2006] và Betelgeuse $-1{,}57$ [@levesque2005]. Hiệu chỉnh gần 0 với các sao ở 6000 đến $\qty{8000}{K}$, vốn phát nhiều ánh sáng trong $V$. Nó xuống tới $-4$ với các sao lùn nóng nhất và $-5{,}7$ với các sao lùn lạnh nhất.
+Hiệu chỉnh toàn phần $BC_V = M_\mathrm{bol} - M_V$ theo nhiệt độ hiệu dụng, trên thang lôgarit tăng về bên trái. Chấm đặc: các sao lùn trung bình từ loại O3 đến M8 [@pecaut2013]. Vòng tròn rỗng: các mô hình sao siêu khổng lồ đỏ ở 3500 đến $\qty{4000}{K}$ [@levesque2005]. Mặt Trời có $-0{,}07$, Rigel $-0{,}78$ [@przybilla2006] và Betelgeuse $-1{,}57$ [@levesque2005]. Hiệu chỉnh gần 0 với các sao ở 6000 đến $\qty{8000}{K}$, vốn phát nhiều ánh sáng trong $V$. Nó xuống tới $-4$ với các sao lùn nóng nhất và $-5{,}7$ với các sao lùn lạnh nhất.
 :::
 
-Với một thị sai, một cấp sao và một hiệu chỉnh toàn phần, ta cân được toàn bộ ánh sáng của một ngôi sao, và Betelgeuse cho thấy chuỗi tính này đi xa đến đâu.
+Với một thị sai, một cấp sao và một hiệu chỉnh toàn phần, ta tìm được toàn bộ công suất phát ra của một ngôi sao, và Betelgeuse cho thấy chuỗi tính này đi xa đến đâu.
 
 ::: example ex:hrd-betelgeuse-luminosity (Độ trưng của Betelgeuse)
 Betelgeuse có $m_V = 0{,}50$ [@hoffleit1991]. Một mô hình dao động của nó, khớp với kích thước góc đo được, đặt nó ở $d = \qty{168}{pc}$ [@joyce2020]. Ánh sáng của nó bị bụi làm mờ $A_V = 0{,}62$, và hiệu chỉnh toàn phần của nó là $BC_V = -1{,}57$ [@levesque2005]. Tìm $M_V$, $M_\mathrm{bol}$ và $L/L_\odot$.
@@ -77,7 +77,7 @@ Có bụi, môđun khoảng cách của @sec:dst-luminosity là $m_V - M_V = 5 \
 $$ M_V = 0.50 - 6.13 - 0.62 = -6.25 . $$
 Theo @eq:hrd-bc, $M_\mathrm{bol} = -6{,}25 - 1{,}57 = -7{,}82$. Theo @eq:hrd-bol-luminosity,
 $$ \frac{L}{L_\odot} = 10^{-0.4\,(-7.82 - 4.74)} = 10^{5.02} = 1.05 \times 10^5 . $$
-Betelgeuse phát ra công suất khoảng một trăm nghìn lần Mặt Trời. Nếu bỏ qua hiệu chỉnh, ta sẽ được $10^{-0{,}4\,(-6{,}25 - 4{,}81)} = 2{,}7 \times 10^4$ lần Mặt Trời trong $V$, ít đi bốn lần.
+Betelgeuse phát ra công suất khoảng một trăm nghìn lần Mặt Trời. Nếu bỏ qua hiệu chỉnh, ta sẽ được $10^{-0{,}4\,(-6{,}25 - 4{,}81)} = 2{,}7 \times 10^4$ lần Mặt Trời trong $V$, nhỏ hơn bốn lần.
 :::
 
 Đáp số chỉ tốt bằng khoảng cách. Mô hình cho $\qty{168}{pc}$ với khoảng từ 153 đến $\qty{195}{pc}$ [@joyce2020], và $L$ tăng theo $d^2$. Vậy độ trưng nằm trong khoảng $0{,}87 \times 10^5$ đến $1{,}42 \times 10^5 L_\odot$. Betelgeuse còn thay đổi độ sáng, nên $m_V = 0{,}50$ chỉ là một thời điểm của một ngôi sao biến đổi. @sec:hrd-the-diagram dùng độ trưng này và nhiệt độ của sao để tìm kích thước của nó.
@@ -87,9 +87,9 @@ Betelgeuse phát ra công suất khoảng một trăm nghìn lần Mặt Trời.
 Bài thực hành dưới đây thực hiện phép đo đầu tiên của mục này, bằng mắt và bằng điện thoại, trên bốn ngôi sao sáng của chòm Lạp Hộ và chòm Kim Ngưu.
 
 ::: lab lab:hrd-orion-colours (Màu của chòm Lạp Hộ) {kind=home kit=phone}
-*Mục tiêu.* Xếp bốn ngôi sao theo màu bằng mắt, rồi xếp lại từ một bức ảnh chụp các sao bị lệch tiêu cự. So sánh thứ tự đó với $B - V$ của chúng.
+*Mục tiêu.* Xếp bốn ngôi sao theo màu bằng mắt, rồi xếp lại từ một bức ảnh chụp lệch nét các sao. So sánh thứ tự đó với $B - V$ của chúng.
 
-*Dụng cụ.* Một điện thoại có ứng dụng máy ảnh với chế độ chỉnh tay, chỉnh được tiêu cự và thời gian phơi sáng. Một chân máy, hoặc một bức tường để tựa điện thoại, và một chương trình cho biết các giá trị đỏ, lục và lam của một điểm ảnh. Một đèn pin đỏ, một cuốn sổ và một người đi cùng.
+*Dụng cụ.* Một điện thoại có ứng dụng máy ảnh với chế độ chỉnh tay, cho phép lấy nét và chỉnh thời gian phơi sáng. Một chân máy, hoặc một bức tường để tựa điện thoại, và một chương trình cho biết các giá trị đỏ, lục và lam của một điểm ảnh. Một đèn pin đỏ, một cuốn sổ và một người đi cùng.
 
 *Chuẩn bị.* Chọn một buổi tối trời quang từ tháng 1 đến tháng 3, khi chòm Lạp Hộ lên cao ở phía nam. Betelgeuse và Rigel nằm ở hai góc đối nhau của chòm Lạp Hộ, và Bellatrix ở góc trên còn lại. Aldebaran, trong chòm Kim Ngưu, nằm ở phía trên bên phải chòm Lạp Hộ. Chỉ số màu của chúng là $-0{,}22$ với Bellatrix, $-0{,}03$ với Rigel, 1,54 với Aldebaran và 1,85 với Betelgeuse [@hoffleit1991]. Đừng tra lại các số này cho đến khi em làm xong.
 
@@ -101,7 +101,7 @@ Bài thực hành dưới đây thực hiện phép đo đầu tiên của mục
 
 *Bằng điện thoại.*
 
-1. Chỉnh tiêu cự bằng tay về khoảng cách gần nhất. Khi đó mỗi ngôi sao loe thành một đĩa rộng nhiều điểm ảnh. Một ngôi sao nét chỉ chiếm vài điểm ảnh, các điểm này bão hoà và thành màu trắng.
+1. Lấy nét bằng tay ở khoảng $\qty{1}{m}$. Khi đó mỗi ngôi sao loe thành một đĩa rộng chừng 20 điểm ảnh. Một ngôi sao nét chỉ chiếm vài điểm ảnh, các điểm này bão hoà và thành màu trắng. Nếu lấy nét ở khoảng cách gần nhất, đĩa rộng hơn 100 điểm ảnh và mỗi điểm ảnh nhận quá ít ánh sáng.
 2. Đặt thời gian phơi sáng khoảng $\qty{1}{s}$ và độ nhạy ISO 400 hoặc 800, và giữ nguyên cho mọi bức ảnh.
 3. Chụp ba ảnh cho mỗi ngôi sao khi nó cao hơn đường chân trời quá $\qty{30}{°}$. Ở thấp, không khí làm mọi ngôi sao đỏ đi.
 

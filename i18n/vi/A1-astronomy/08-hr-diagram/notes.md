@@ -8,13 +8,13 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Hearnshaw kể lại thế kỉ đầu tiên của quang phổ học sao, bắt đầu từ lời khẳng định năm 1835 của Comte rằng ta sẽ không bao giờ biết các ngôi sao làm bằng gì [@hearnshaw2010]. Các trang của ông về Harvard theo dõi các tấm ảnh của Pickering, các lớp của Fleming và Cannon, và các vạch hẹp mà Maury tách riêng. Chúng cũng nói về lí thuyết ion hoá của Saha và luận án của Payne [@hearnshaw2010, pp. 92-95].
+Hearnshaw kể lại thế kỉ đầu tiên của quang phổ học sao, bắt đầu từ lời khẳng định năm 1835 của Comte rằng ta sẽ không bao giờ biết các ngôi sao làm bằng gì [@hearnshaw2010]. Các trang của ông về Harvard theo dõi các tấm ảnh của Pickering, các loại của Fleming và Cannon, và các vạch hẹp mà Maury tách riêng. Chúng cũng nói về lí thuyết ion hoá của Saha và luận án của Payne [@hearnshaw2010, pp. 92-95].
 
-Bài báo năm 1921 của Saha xếp các lớp Harvard theo một thang nhiệt độ bằng phương trình ion hoá của ông [@saha1921].
+Bài báo năm 1921 của Saha xếp các loại Harvard theo một thang nhiệt độ bằng phương trình ion hoá của ông [@saha1921].
 
 Bài báo của Russell trên Nature ra làm ba phần vào năm 1914. Nó đặt các sao đã biết thị sai lên một đồ thị cấp sao tuyệt đối theo loại quang phổ [@russell1914]. Những đồ thị như vậy nay mang tên ông và tên Hertzsprung.
 
-Atlas năm 1943 của Morgan, Keenan và Kellman là một cuốn sách ảnh chụp phổ, kèm ghi chú ngắn cho mỗi lớp [@morgan1943]. Nó được đọc miễn phí, và các lớp độ trưng của nó vẫn còn được dùng.
+Atlas năm 1943 của Morgan, Keenan và Kellman là một cuốn sách ảnh chụp phổ, kèm ghi chú ngắn cho mỗi loại quang phổ [@morgan1943]. Nó được đọc miễn phí, và các lớp độ trưng của nó vẫn còn được dùng.
 
 ## Ứng dụng ngày nay
 
@@ -31,7 +31,7 @@ Bond và các đồng nghiệp đo quỹ đạo của Sirius A và B bằng Kín
 
 ## Thảo luận
 
-- Thứ tự O B A F G K M của Cannon trông ngẫu nhiên với một người mới đọc. Ngày nay bạn có đặt lại tên các lớp không? Điều gì sẽ mất đi?
+- Thứ tự O B A F G K M của Cannon trông ngẫu nhiên với một người mới đọc. Ngày nay em có đặt lại tên các loại không? Điều gì sẽ mất đi?
 - Các phụ nữ ở Harvard phân loại hàng trăm nghìn phổ bằng mắt. Bao nhiêu phần khoa học của một danh mục nằm trong công việc phân loại?
 - Payne nghi ngờ chính kết quả của mình rằng các sao phần lớn là hiđrô. Khi nào một nhà khoa học nên tin một kết quả trái với điều mọi người đều tin?
 - Các sao sáng nhất trên bầu trời là những loại sao hiếm. Hãy nêu một lĩnh vực khác mà các ví dụ dễ thấy nhất cho một bức tranh sai về toàn thể.

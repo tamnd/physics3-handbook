@@ -64,7 +64,7 @@ For the Sun, $M_V = 4.81$ by @ex:dst-sun-absolute, so $BC_{V,\odot} = 4.74 - 4.8
 The bolometric correction $BC_V = M_\mathrm{bol} - M_V$ against the effective temperature, on a log scale that grows to the left. Filled dots: the mean dwarfs from class O3 to M8 [@pecaut2013]. Hollow circles: models of red supergiants at 3500 to $\qty{4000}{K}$ [@levesque2005]. The Sun has $-0.07$, Rigel $-0.78$ [@przybilla2006] and Betelgeuse $-1.57$ [@levesque2005]. The correction is near 0 for stars of 6000 to $\qty{8000}{K}$, which send much of their light in $V$. It reaches $-4$ for the hottest dwarfs and $-5.7$ for the coolest.
 :::
 
-With a parallax, a magnitude and a bolometric correction we can weigh the whole light of a star, and Betelgeuse shows how far this reaches.
+With a parallax, a magnitude and a bolometric correction we can find the whole output of a star, and Betelgeuse shows how far this reaches.
 
 ::: example ex:hrd-betelgeuse-luminosity (The luminosity of Betelgeuse)
 Betelgeuse has $m_V = 0.50$ [@hoffleit1991]. A model of its pulsation, matched to its angular size, puts it at $d = \qty{168}{pc}$ [@joyce2020]. Its light is dimmed by dust by $A_V = 0.62$, and its bolometric correction is $BC_V = -1.57$ [@levesque2005]. Find $M_V$, $M_\mathrm{bol}$ and $L/L_\odot$.
@@ -97,7 +97,7 @@ The lab below makes the first measure of this section, with the eye and with a p
 
 *The phone.*
 
-1. Set the focus by hand to the nearest distance. Each star then spreads into a disk many pixels wide. A sharp star fills a few pixels, which saturate and turn white.
+1. Set the focus by hand to about $\qty{1}{m}$. Each star then spreads into a disk some 20 pixels wide. A sharp star fills a few pixels, which saturate and turn white. At the nearest distance the disk grows past 100 pixels, and each pixel gets too little light.
 2. Set the exposure to about $\qty{1}{s}$ and the sensitivity to ISO 400 or 800, and keep them the same for all photos.
 3. Take three photos of each star while it is more than $\qty{30}{°}$ above the horizon. Low down, the air reddens every star.
 

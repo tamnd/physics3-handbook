@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/08-hr-diagram/solutions.md
-source_hash: "709bf161"
+source_hash: "19fa2209"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ reviewed_by: ""
 ::: answer chk:hrd-spectral-classes
 1. B5, A0, F2, G8, K2, M5.
 2. Ở $\qty{30000}{K}$ gần như toàn bộ hiđrô bị ion hoá, và một ion không có electron để hấp thụ vạch Balmer. Ở $\qty{4000}{K}$ hiđrô trung hoà, nhưng gần như không nguyên tử nào có electron ở $n = 2$.
-3. Lớp O. Chỉ các sao nóng nhất mới nâng được electron của $\text{He}^+$ lên mức hấp thụ vạch ấy.
+3. Loại O. Chỉ các sao nóng nhất mới nâng được electron của $\text{He}^+$ lên mức hấp thụ vạch ấy.
 4. Sao khổng lồ K0 III lớn hơn. Chất khí của nó loãng hơn và các nguyên tử ít va chạm hơn, nên nó có vạch hẹp hơn.
 :::
 
@@ -40,7 +40,7 @@ reviewed_by: ""
 ## Bài tập
 
 ::: answer exr:hrd-two-colours
-(a) Sao có $B - V = 0{,}30$. (b) $\qty{7460}{K}$ và $\qty{5280}{K}$. (c) Lớp F và G, sao thứ nhất gần ranh giới với A và sao thứ hai gần ranh giới với K.
+(a) Sao có $B - V = 0{,}30$. (b) $\qty{7460}{K}$ và $\qty{5280}{K}$. (c) Loại F và G, sao thứ nhất gần ranh giới với A và sao thứ hai gần ranh giới với K.
 :::
 
 ::: solution exr:hrd-two-colours
@@ -60,7 +60,7 @@ $$ T_\mathrm{eff} = \qty{4600}{K} \left( \frac{1}{2.436} + \frac{1}{1.356} \righ
 :::
 
 ::: answer exr:hrd-bolometric
-(a) P: $M_\mathrm{bol} = -4{,}5$ và $L = 5{,}0 \times 10^3 L_\odot$. Q: $M_\mathrm{bol} = 7{,}8$ và $L = 0{,}060\,L_\odot$. (b) Thấp đi 10 lần với P và 3,0 lần với Q.
+(a) P: $M_\mathrm{bol} = -4{,}5$ và $L = 5{,}0 \times 10^3 L_\odot$. Q: $M_\mathrm{bol} = 7{,}8$ và $L = 0{,}060\,L_\odot$. (b) Nhỏ hơn 10 lần với P và 3,0 lần với Q.
 :::
 
 ::: solution exr:hrd-bolometric
@@ -74,7 +74,7 @@ Với Q, $M_\mathrm{bol} = 9{,}0 - 1{,}2 = 7{,}8$ và $L/L_\odot = 10^{-0{,}4\,(
 :::
 
 ::: solution exr:hrd-four-spectra
-Chỉ có sao 3 cho thấy vạch heli ion hoá ở $\qty{468.6}{nm}$ và các vạch heli trung hoà, với các vạch hiđrô mảnh. Nó nóng nhất, thuộc lớp O. Sao 2 có các vạch Balmer rộng nhất và chỉ có các vạch canxi mảnh, nên nó là một sao A. Sao 1 không có vạch Balmer, có các vạch H và K rộng của canxi ion hoá, và một vạch của canxi trung hoà. Nó lạnh hơn Mặt Trời, là một sao K. Ở sao 4, vạch canxi trung hoà rộng nhất, canxi ion hoá yếu hơn và không có hiđrô. Nó lạnh nhất, là một sao M. Thứ tự từ nóng đến lạnh là 3, 2, 1, 4.
+Chỉ có sao 3 cho thấy vạch heli ion hoá ở $\qty{468.6}{nm}$ và các vạch heli trung hoà, với các vạch hiđrô mảnh. Nó nóng nhất, thuộc loại O. Sao 2 có các vạch Balmer rộng nhất và chỉ có các vạch canxi mảnh, nên nó là một sao A. Sao 1 không có vạch Balmer, có các vạch H và K rộng của canxi ion hoá, và một vạch của canxi trung hoà. Nó lạnh hơn Mặt Trời, là một sao K. Ở sao 4, vạch canxi trung hoà rộng nhất, canxi ion hoá yếu hơn và không có hiđrô. Nó lạnh nhất, là một sao M. Thứ tự từ nóng đến lạnh là 3, 2, 1, 4.
 :::
 
 ::: answer exr:hrd-hot-hydrogen
@@ -98,7 +98,7 @@ Chỉ có sao 3 cho thấy vạch heli ion hoá ở $\qty{468.6}{nm}$ và các v
 :::
 
 ::: solution exr:hrd-five-stars
-(a) A nóng và mờ, nằm xa bên dưới dãy chính, nên là một sao lùn trắng. B nằm trên dãy chính ở nhiệt độ thấp, giữa các sao khổng lồ. C ở gần góc trên bên phải, là một sao siêu khổng lồ. D và E nằm trên dãy chính. (b) Theo @eq:hrd-radius: A, $\sqrt{0{,}001} \times (5772/20000)^2 = 0{,}0316 \times 0{,}0833 = 0{,}0026$; B, $\sqrt{300} \times (5772/4000)^2 = 17{,}3 \times 2{,}08 = 36$; C, $\sqrt{2 \times 10^5} \times (5772/3500)^2 = 447 \times 2{,}72 = 1200$; D, $\sqrt{1{,}2} \times (5772/6000)^2 = 1{,}10 \times 0{,}925 = 1{,}0$; E, $\sqrt{0{,}005} \times (5772/3200)^2 = 0{,}0707 \times 3{,}25 = 0{,}23$. (c) D là một ngôi sao giống Mặt Trời. C có $1200\,R_\odot$, và một bán kính Mặt Trời bằng $0{,}004651$ au, nên C vươn tới $\qty{5.7}{au}$, vượt cả quỹ đạo của Sao Mộc.
+(a) A nóng và mờ, nằm xa bên dưới dãy chính, nên là một sao lùn trắng. B nằm trên dãy chính ở nhiệt độ thấp, giữa các sao khổng lồ. C ở gần góc trên bên phải, là một sao siêu khổng lồ. D và E nằm trên dãy chính. (b) Theo @eq:hrd-radius: A, $\sqrt{0{,}001} \times (5772/20000)^2 = 0{,}0316 \times 0{,}0833 = 0{,}0026$; B, $\sqrt{300} \times (5772/4000)^2 = 17{,}3 \times 2{,}08 = 36$; C, $\sqrt{2 \times 10^5} \times (5772/3500)^2 = 447 \times 2{,}72 = 1200$; D, $\sqrt{1{,}2} \times (5772/6000)^2 = 1{,}10 \times 0{,}925 = 1{,}0$; E, $\sqrt{0{,}005} \times (5772/3200)^2 = 0{,}0707 \times 3{,}25 = 0{,}23$. (c) D là một ngôi sao giống Mặt Trời. C có $1200\,R_\odot$, và một bán kính Mặt Trời bằng $0{,}004651$ au, nên C vươn tới $\qty{5.6}{au}$, vượt cả quỹ đạo của Sao Mộc.
 :::
 
 ::: answer exr:hrd-how-far

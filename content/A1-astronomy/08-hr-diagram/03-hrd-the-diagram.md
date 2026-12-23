@@ -2,7 +2,7 @@
 title: The Hertzsprung-Russell diagram
 ---
 
-Each star now carries two numbers that we can measure without seeing its disc. Its parallax and its magnitude give its luminosity, as in @ex:hrd-betelgeuse-luminosity, and its colour or its spectrum gives the temperature of its surface. Two numbers for each star invite a graph, with one number on each axis. This section draws that graph and reads it: which stars are common, which are rare, and how large each one is.
+Each star now carries two numbers that we can measure without seeing its disk. Its parallax and its magnitude give its luminosity, as in @ex:hrd-betelgeuse-luminosity, and its colour or its spectrum gives the temperature of its surface. Two numbers for each star invite a graph, with one number on each axis. This section draws that graph and reads it: which stars are common, which are rare, and how large each one is.
 
 ## Two numbers on two axes
 
@@ -30,7 +30,7 @@ A **giant star** is a star far more luminous than a main-sequence star of the sa
 
 The third group lies at the lower left, below the main sequence. At the same magnitude they are far bluer than the stars of the main sequence, so far hotter. Yet in the band $G$ they are about a hundred to ten thousand times fainter than the Sun. They are the white dwarfs, between 5 and 6 percent of the stars of the figure. Chapter 9 explains what they are, and here we ask only how large they must be.
 
-The shares agree with those of a larger census [@fraknoi2022, Section 18.4]. It puts 90 percent of stars on the main sequence, about 10 percent among the white dwarfs and under 1 percent among the giants. The exact numbers depend on where the borders between the groups are drawn and on which faint stars a survey can see. The common star near the Sun is a cool, faint dwarf of the main sequence, and not a star like Sirius or Rigel.
+The shares are close to those of a larger census [@fraknoi2022, Section 18.4]. It puts 90 percent of stars on the main sequence, about 10 percent among the white dwarfs and under 1 percent among the giants. The exact numbers depend on where the borders between the groups are drawn and on which faint stars a survey can see. The common star near the Sun is a cool, faint dwarf of the main sequence, and not a star like Sirius or Rigel.
 
 ## Lines of equal radius
 
