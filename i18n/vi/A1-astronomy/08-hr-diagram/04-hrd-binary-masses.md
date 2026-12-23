@@ -1,7 +1,7 @@
 ---
 title: Cân các ngôi sao
 source: content/A1-astronomy/08-hr-diagram/04-hrd-binary-masses.md
-source_hash: "288c3dae"
+source_hash: "7b94857a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Kích thước và chu kì của quỹ đạo tương đối cho tổng khối l
 
 Trong một *sao đôi thị giác*, kính thiên văn cho thấy hai ngôi sao tách rời, và quỹ đạo của chúng có thể được vẽ lại qua nhiều năm. Nổi tiếng nhất là Sirius, ngôi sao sáng nhất của bầu trời đêm. Năm 1844 Friedrich Wilhelm Bessel nhận ra rằng Sirius không đi qua bầu trời với tốc độ đều. Đường đi của nó lắc lư, như thể một sao đồng hành không thấy được đang kéo nó. Năm 1862 hai người làm kính thiên văn, Alvan Graham Clark và cha ông, lần đầu tiên nhìn thấy sao đồng hành [@bond2017]. Đó là Sirius B, sao lùn trắng của @ex:hrd-sirius-b-radius.
 
-@fig:hrd-sirius-orbit vẽ quỹ đạo của Sirius B quanh Sirius A, như Bond và cộng sự khớp nó với các phép đo trong 150 năm [@bond2017]. Mặt phẳng quỹ đạo nghiêng so với bầu trời, nên ta thấy một elip bị ép dẹt. Một elip bị nghiêng vẫn trông như một elip, nhưng Sirius A không còn nằm ở tiêu điểm của nó. Độ lệch ấy xác định độ nghiêng, và từ đó suy ra quỹ đạo thật, với $P = \qty{50.1284}{yr}$, bán trục lớn $\qty{7.4957}{″}$ và tâm sai 0,591.
+@fig:hrd-sirius-orbit vẽ quỹ đạo của Sirius B quanh Sirius A, như Bond và cộng sự khớp nó với các phép đo trong 150 năm [@bond2017]. Mặt phẳng quỹ đạo nghiêng so với bầu trời, nên ta thấy một elip bị ép dẹt. Làm sao phân biệt nó với một quỹ đạo thật sự hẹp như thế? Một elip bị nghiêng vẫn trông như một elip, nhưng Sirius A không còn nằm ở tiêu điểm của nó. Độ lệch ấy xác định độ nghiêng, và từ đó suy ra quỹ đạo thật, với $P = \qty{50.1284}{yr}$, bán trục lớn $\qty{7.4957}{″}$ và tâm sai 0,591.
 
 ::: figure fig:hrd-sirius-orbit {fig=a1-08-sirius-orbit width=0.8}
 Quỹ đạo của Sirius B quanh Sirius A trên bầu trời, từ các yếu tố quỹ đạo của Bond và cộng sự [@bond2017]. Hướng bắc ở trên và hướng đông ở bên trái, còn thanh ngang dài 5 giây cung. Các chấm đánh dấu Sirius B trong các năm ghi bên cạnh. Trong không gian nó gần Sirius A nhất vào năm 1994 và xa nhất vào năm 2019, và nó được nhìn thấy lần đầu vào năm 1862. Độ nghiêng của quỹ đạo dời các điểm gần nhất và xa nhất trên bầu trời sang năm 1993 và 2023.
@@ -67,7 +67,7 @@ $$ (m_1 + m_2) \sin^3 i = \frac{P\,(K_1 + K_2)^3}{2 \pi G} . $$ {#eq:hrd-sb-mass
 Một sao đôi quang phổ có quỹ đạo tròn nhìn từ cạnh bên, với các số của @ex:hrd-sb-masses. Trên: vận tốc xuyên tâm của sao 1 (nét liền) và sao 2 (nét đứt) theo thời gian, trong hai chu kì. Vận tốc của khối tâm được lấy bằng 0. Dưới: vạch H$\alpha$ trong ánh sáng của cặp sao ở bốn thời điểm a, b, c và d. Ở a và c vạch tách làm hai. Ở b và d hai sao chuyển động ngang qua đường ngắm, và hai vạch nhập lại. Trong hình động, các thanh trượt đặt tỉ số khối lượng và góc nghiêng, còn các quỹ đạo, các đường cong vận tốc và đường cong ánh sáng thay đổi theo.
 :::
 
-Các độ dịch chỉ cho tốc độ nhân với $\sin i$, nên @eq:hrd-sb-mass cho khối lượng nhân với $\sin^3 i$. Đó là các cận dưới: một quỹ đạo nhìn ở $i = \qty{30}{°}$ giấu đi bảy phần tám khối lượng. Tỉ số của @eq:hrd-mass-ratio không cần độ nghiêng. Để có chính các khối lượng, ta cần $i$, và một lần che khuất cho ta biết nó.
+Các độ dịch chỉ cho tốc độ nhân với $\sin i$, nên @eq:hrd-sb-mass cho khối lượng nhân với $\sin^3 i$. Đó là các cận dưới: một quỹ đạo nhìn ở $i = \qty{30}{°}$ giấu đi bảy phần tám khối lượng. Tỉ số của @eq:hrd-mass-ratio không cần độ nghiêng. Vậy làm sao có được chính các khối lượng? Ta cần $i$, và một lần che khuất cho ta biết nó.
 
 ::: example ex:hrd-sb-masses (Một cặp sao được cân bằng các vạch của nó)
 Một sao đôi quang phổ có chu kì $P = \qty{5.00}{d}$, và các đường cong vận tốc của nó có biên độ $K_1 = \qty{81.0}{km/s}$ và $K_2 = \qty{108.0}{km/s}$. Quỹ đạo của nó được nhìn từ cạnh bên, $i = \qty{90}{°}$. Hãy tìm khối lượng của hai ngôi sao và khoảng cách giữa chúng.
@@ -87,7 +87,7 @@ Nếu ta nhìn quỹ đạo gần như từ cạnh bên, mỗi sao đi qua phía
 Ánh sáng của sao đôi trong @ex:hrd-sb-masses và @ex:hrd-eclipse-radii, với quỹ đạo nhìn từ cạnh bên và bỏ qua sự tối ở rìa đĩa. (a) Ánh sáng theo thời gian trong một chu kì, tính theo phần của ánh sáng bên ngoài các lần giảm sáng. Bên cạnh mỗi lần giảm sáng là hai đĩa sao như ta thấy ở giữa lần ấy. Trong lần giảm sâu, sao lạnh hơn đi qua phía trước sao nóng hơn, còn trong lần giảm nông nó đi ra phía sau. (b) Lần giảm sâu trên một thang thời gian lớn hơn, với bốn lần tiếp xúc từ 1 đến 4 và hai đĩa sao ở mỗi lần.
 :::
 
-Hai lần giảm sáng có độ sâu khác nhau. Ở giữa mỗi lần giảm sáng trong @fig:hrd-light-curve, sao nhỏ hơn che một diện tích đĩa bằng diện tích của chính nó. Trong lần giảm sâu, diện tích ấy bị lấy từ sao nóng hơn, còn trong lần giảm nông thì từ sao lạnh hơn. Mỗi mét vuông của một sao nóng hơn phát ra nhiều ánh sáng hơn, theo @eq:str-luminosity-radius, nên lần giảm sâu hơn che sao nóng hơn. Tỉ số độ sâu cho tỉ số nhiệt độ của hai bề mặt.
+Hai lần giảm sáng có độ sâu khác nhau. Vì sao một lần lại che nhiều ánh sáng hơn lần kia? Ở giữa mỗi lần giảm sáng trong @fig:hrd-light-curve, sao nhỏ hơn che một diện tích đĩa bằng diện tích của chính nó. Trong lần giảm sâu, diện tích ấy bị lấy từ sao nóng hơn, còn trong lần giảm nông thì từ sao lạnh hơn. Mỗi mét vuông của một sao nóng hơn phát ra nhiều ánh sáng hơn, theo @eq:str-luminosity-radius, nên lần giảm sâu hơn che sao nóng hơn. Tỉ số độ sâu cho tỉ số nhiệt độ của hai bề mặt.
 
 Thời gian cho kích thước. Lần che khuất bắt đầu ở lần tiếp xúc thứ nhất, khi mép hai đĩa chạm nhau. Ở lần tiếp xúc thứ hai, đĩa nhỏ nằm trọn phía trước đĩa lớn, và ở lần thứ ba nó bắt đầu rời đi. Ở lần tiếp xúc thứ tư, lần che khuất kết thúc. Xét một quỹ đạo được nhìn đúng từ cạnh bên, để đĩa nhỏ đi qua chính giữa đĩa lớn. Trong khoảng thời gian ngắn của một lần che khuất, hai sao đi gần như theo đường thẳng, với tốc độ $v = K_1 + K_2$ của sao này so với sao kia. Từ lần tiếp xúc thứ nhất đến thứ tư, sao nhỏ đi qua một quãng $2(R_\mathrm{L} + R_\mathrm{S})$, và từ lần thứ hai đến thứ ba một quãng $2(R_\mathrm{L} - R_\mathrm{S})$. Ở đây $R_\mathrm{L}$ và $R_\mathrm{S}$ là bán kính của sao lớn hơn và sao nhỏ hơn. Cộng và trừ hai khoảng thời gian:
 $$ R_\mathrm{L} = \frac{v}{4} \left( t_{14} + t_{23} \right) , \qquad R_\mathrm{S} = \frac{v}{4} \left( t_{14} - t_{23} \right) , $$ {#eq:hrd-eclipse-radii}

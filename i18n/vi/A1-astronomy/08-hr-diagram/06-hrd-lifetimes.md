@@ -1,7 +1,7 @@
 ---
 title: Thời gian sống và cụm sao
 source: content/A1-astronomy/08-hr-diagram/06-hrd-lifetimes.md
-source_hash: "316b0f7b"
+source_hash: "cba41bdb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Chương 7 đã định nghĩa thời gian sống trên dãy chính là khoảng
 $$ t_\mathrm{MS} \propto \frac{M}{L} \propto M^{-2.5} , \qquad t_\mathrm{MS} \approx \qty{1.0e10}{yr} \times \left( \frac{M}{M_\odot} \right)^{-2.5} . $$ {#eq:hrd-lifetime}
 Một ngôi sao nặng gấp đôi Mặt Trời sống lâu bằng $2^{-2{,}5} = 0{,}18$ lần, và một ngôi sao nặng gấp mười lần sống lâu bằng $10^{-2{,}5} = 0{,}003$ lần.
 
-Phép khớp của @lab:hrd-mass-luminosity cho 3,86, không phải 3,5. Quy tắc $t \propto M/L$ giả thiết rằng mọi ngôi sao đều đốt cùng một tỉ lệ hiđrô của nó như Mặt Trời, và điều này chỉ đúng gần đúng. Các mô hình sao theo dõi quá trình đốt một cách chi tiết. Thời gian sống mà chúng tính được giảm theo $M^{-2{,}5}$ từ 1,7 đến $40\,M_\odot$ [@fraknoi2022, Table 22.1], nên @eq:hrd-lifetime dùng giá trị tròn 3,5. @fig:hrd-lifetime so sánh hai cách.
+Vì sao lấy 3,5, khi phép khớp của @lab:hrd-mass-luminosity cho 3,86? Quy tắc $t \propto M/L$ giả thiết rằng mọi ngôi sao đều đốt cùng một tỉ lệ hiđrô của nó như Mặt Trời, và điều này chỉ đúng gần đúng. Các mô hình sao theo dõi quá trình đốt một cách chi tiết. Thời gian sống mà chúng tính được giảm theo $M^{-2{,}5}$ từ 1,7 đến $40\,M_\odot$ [@fraknoi2022, Table 22.1], nên @eq:hrd-lifetime dùng giá trị tròn 3,5. @fig:hrd-lifetime so sánh hai cách.
 
 ::: figure fig:hrd-lifetime {fig=a1-08-lifetime width=0.8}
 Thời gian sống trên dãy chính theo khối lượng, cả hai trên thang lôgarit. Đường thẳng là @eq:hrd-lifetime. Các chấm là thời gian sống trong sách OpenStax cho các sao loại O5 đến M0, tính bằng các mô hình sao [@fraknoi2022, Table 22.1]. Đường nét đứt là tuổi của Vũ trụ, 13,8 tỉ năm [@planck2020]. Hai hình vuông rỗng là các ngôi sao của @ex:hrd-lifetimes.
@@ -47,7 +47,7 @@ $$ \frac{M_\mathrm{to}}{M_\odot} = \left( \frac{t}{\qty{1.0e10}{yr}} \right)^{-0
 Biểu đồ HR của ba cụm sao mở, cấp sao tuyệt đối $M_G$ theo màu $G_\mathrm{BP} - G_\mathrm{RP}$ từ Gaia DR3 [@vallenari2023]. Các thành viên và các môđun khoảng cách 5,667 (Tua Rua), 3,389 (Hyades) và 9,726 (M67) là của Babusiaux và cộng sự [@babusiaux2018]. Không có hiệu chỉnh cho bụi, vốn làm Tua Rua và M67 đỏ hơn vài phần trăm cấp sao. Đường màu xám là dãy chính của các sao lùn trung bình [@pecaut2013]. Đường nét đứt là một phác họa của điểm rẽ. Độ trưng của nó suy ra từ tuổi của Babusiaux và cộng sự, theo @eq:hrd-turn-off-mass và @eq:hrd-mass-luminosity với $a = 3{,}5$. Nó được vẽ tại $M_G$ của một sao lùn trung bình có độ trưng ấy. Trong hình động, một thanh trượt đặt tuổi, và điểm rẽ di chuyển dọc theo dãy chính của cả ba cụm.
 :::
 
-Tua Rua trẻ nhất, khoảng 110 triệu năm tuổi [@babusiaux2018]. Dãy chính của nó chạy lên tới ngôi sao sáng nhất trong danh sách, Pleione, ở $M_G = -0{,}5$, và chưa có sao khổng lồ nào xuất hiện. Theo @eq:hrd-turn-off-mass, điểm rẽ nằm ở khoảng $6\,M_\odot$, cao hơn đỉnh của danh sách. Sáu ngôi sao sáng nhất của cụm, Alcyone, Atlas, Electra, Maia, Merope và Taygeta, không nằm trong các thành viên của danh sách. Chúng sẽ kéo dài đỉnh của biểu đồ về phía điểm rẽ ấy.
+Tua Rua trẻ nhất, khoảng 110 triệu năm tuổi [@babusiaux2018]. Dãy chính của nó chạy lên tới ngôi sao sáng nhất trong danh sách, Pleione, ở $M_G = -0{,}5$, và chưa có sao khổng lồ nào xuất hiện. Theo @eq:hrd-turn-off-mass, điểm rẽ nằm ở khoảng $6\,M_\odot$, cao hơn đỉnh của danh sách. Vậy các sao nặng hơn của cụm ở đâu? Sáu ngôi sao sáng nhất của cụm, Alcyone, Atlas, Electra, Maia, Merope và Taygeta, không nằm trong các thành viên của danh sách. Chúng sẽ kéo dài đỉnh của biểu đồ về phía điểm rẽ ấy.
 
 Hyades, khoảng 790 triệu năm tuổi [@babusiaux2018], đã mất các sao nặng hơn của nó. Dãy chính của nó kết thúc gần $M_G = 0{,}8$ tại $G_\mathrm{BP} - G_\mathrm{RP} = 0{,}2$, giữa các sao A. Hai sao khổng lồ nằm ở phía trên bên phải, gần $M_G = 0$. M67 còn già hơn, khoảng 3,5 tỉ năm tuổi [@babusiaux2018]. Dãy chính của nó kết thúc gần $M_G = 3$, tại các sao chỉ nóng hơn Mặt Trời một chút. Phía trên điểm rẽ, một nhánh sao dẫn sang phải, về phía các sao khổng lồ.
 
