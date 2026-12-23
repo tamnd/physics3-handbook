@@ -6,9 +6,9 @@ title: The hydrogen spectrum and the Bohr model
 The visible lines of hydrogen, with their wavelengths in air from the NIST Atomic Spectra Database [@kramida2026], drawn in their colours. The lines below $\qty{400}{nm}$ are in the near ultraviolet, where the eye sees little. They crowd towards the limit of the series at $\qty{364.6}{nm}$.
 :::
 
-A glass tube of hydrogen glows pink when a current passes through it. Through a grating the pink light splits into four sharp lines: red, blue-green, blue and violet, @fig:bhr-opening. Beyond the violet more lines follow, fainter and closer together, up to an edge at $\qty{364.6}{nm}$. Between the lines the gas sends out nothing, so a hydrogen tube never glows at $\qty{600}{nm}$.
+A glass tube of hydrogen glows pink when a current passes through it. Through a grating the pink light splits into four sharp lines: red, blue-green, blue and violet, @fig:bhr-opening. Beyond the violet more lines follow, fainter and closer together, up to an edge at $\qty{364.6}{nm}$. Between the lines the atoms send out nothing. The faint light between them, near $\qty{600}{nm}$ for example, comes from hydrogen molecules that the current has not split.
 
-The question of this chapter: hydrogen glows at $\qty{656.28}{nm}$ in air and never at $\qty{600}{nm}$. Why these numbers, and can we compute them to four figures?
+The question of this chapter: a hydrogen atom glows at $\qty{656.28}{nm}$ in air and never at $\qty{600}{nm}$. Why these numbers, and can we compute them to four figures?
 
 Niels Bohr gave the answer in 1913 [@bohr1913]. He kept the nucleus of Chapter 6, and he broke classical physics in two places. The electron stays only on certain orbits, and it sends out light only when it jumps from one orbit to another. With these rules and the Planck constant he computed the constant of Balmer's formula, which had waited 28 years for a reason. Bohr's picture of an electron on a circle is wrong, as Volume Q2 shows. But his energies of hydrogen are right to about one part in $10^5$. The constant of his formula is now one of the most precisely known constants of physics.
 

@@ -12,7 +12,7 @@ In 1949 Ross Gunn and Gilbert Kinzer measured the terminal speeds of water drops
 
 ## Uses today
 
-A parachute is built to have a large drag factor. Its canopy faces the air with a large area and catches the air in its dome. The canopy of a sport parachute is made to open over a few seconds. Then the drag does not grow too fast and jerk the skydiver.
+A parachute is built to have a large drag factor. Its canopy faces the air with a large area and catches the air in its dome. The canopy of a sport parachute opens over a few seconds, so that the drag does not grow too fast and jerk the skydiver.
 
 Car makers test their cars in wind tunnels, because at motorway speeds the drag is most of what the engine works against. A rounded front, a smooth floor and mirrors of a careful shape all make $b$ smaller, and so save fuel. Racing cyclists ride in a line, close behind each other. The riders behind meet air that already moves with the group, so they feel less drag and save their strength [@wilson2020].
 

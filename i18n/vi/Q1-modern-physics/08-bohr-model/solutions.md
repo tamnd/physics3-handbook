@@ -33,7 +33,7 @@ $\qty{434.1692}{nm}$, $\qty{23032.50}{cm^{-1}}$, $\qty{6.90497e14}{Hz}$ và $\qt
 :::
 
 ::: solution exr:bhr-hgamma
-Trong chân không, bước sóng là $n_\mathrm{air}\lambda_\mathrm{air} = 1{,}000281 \times \qty{434.0472}{nm} = \qty{434.1692}{nm}$. Theo @eq:bhr-wave-number, số sóng là $1/(\qty{434.1692e-7}{cm}) = \qty{23032.50}{cm^{-1}}$. Tần số là $c/\lambda_\mathrm{vac} = \qty{6.90497e14}{Hz}$. Năng lượng của một phôtôn là $h\nu = \qty{4.57528e-19}{J}$, chia cho $e$ được $\qty{2.85567}{eV}$. Hãy dùng bước sóng trong chân không cho cả ba: trong không khí tần số không đổi, nhưng bước sóng thì đổi.
+Trong chân không, bước sóng là $n_\mathrm{air}\lambda_\mathrm{air} = 1{,}000281 \times \qty{434.0472}{nm} = \qty{434.1692}{nm}$. Theo @eq:bhr-wave-number, số sóng là $1/(\qty{434.1692e-7}{cm}) = \qty{23032.50}{cm^{-1}}$. Tần số là $c/\lambda_\mathrm{vac} = \qty{6.90497e14}{Hz}$. Năng lượng của một photon là $h\nu = \qty{4.57528e-19}{J}$, chia cho $e$ được $\qty{2.85567}{eV}$. Hãy dùng bước sóng trong chân không cho cả ba: trong không khí tần số không đổi, nhưng bước sóng thì đổi.
 :::
 
 ::: answer exr:bhr-balmer-constant
@@ -89,11 +89,11 @@ Theo @eq:bhr-radius, $r_3 = 9a_0 = \qty{4.763e-10}{m}$. Theo @eq:bhr-speed, $v_3
 :::
 
 ::: answer exr:bhr-virial
-(a) Xem lời giải. (b) Nhanh hơn: tốc độ tăng gấp đôi, và động năng tăng $\qty{10.20}{eV}$. Thế năng giảm $\qty{20.41}{eV}$, và phôtôn mang đi nửa còn lại.
+(a) Xem lời giải. (b) Nhanh hơn: tốc độ tăng gấp đôi, và động năng tăng $\qty{10.20}{eV}$. Thế năng giảm $\qty{20.41}{eV}$, và photon mang đi nửa còn lại.
 :::
 
 ::: solution exr:bhr-virial
-(a) @eq:bhr-force cho $m_\mathrm{e}v^2 = e^2/(4\pi\varepsilon_0 r)$. Vậy $K = \frac{1}{2}m_\mathrm{e}v^2 = e^2/(8\pi\varepsilon_0 r)$, còn $U = -e^2/(4\pi\varepsilon_0 r) = -2K$. Khi đó $E = K + U = -K$, nên $K_n = -E_n$ và $U_n = 2E_n$. (b) Theo @eq:bhr-speed, tốc độ tăng gấp đôi từ $n = 2$ xuống $n = 1$. Động năng đi từ $\qty{3.4014}{eV}$ lên $\qty{13.6057}{eV}$, tăng $\qty{10.2043}{eV}$. Thế năng đi từ $\qty{-6.8028}{eV}$ xuống $\qty{-27.2114}{eV}$, giảm $\qty{20.4085}{eV}$. Một nửa phần giảm đi vào chuyển động, nửa kia, $\qty{10.2043}{eV}$, ra đi cùng phôtôn. (c) Với một lực hút $C/r^2$, thế năng là $U = -C/r$. Quỹ đạo tròn đòi hỏi $m v^2/r = C/r^2$, nên $K = \frac{1}{2}mv^2 = C/(2r) = -U/2$. Điều này cũng đúng cho một hành tinh trên quỹ đạo tròn quanh Mặt Trời.
+(a) @eq:bhr-force cho $m_\mathrm{e}v^2 = e^2/(4\pi\varepsilon_0 r)$. Vậy $K = \frac{1}{2}m_\mathrm{e}v^2 = e^2/(8\pi\varepsilon_0 r)$, còn $U = -e^2/(4\pi\varepsilon_0 r) = -2K$. Khi đó $E = K + U = -K$, nên $K_n = -E_n$ và $U_n = 2E_n$. (b) Theo @eq:bhr-speed, tốc độ tăng gấp đôi từ $n = 2$ xuống $n = 1$. Động năng đi từ $\qty{3.4014}{eV}$ lên $\qty{13.6057}{eV}$, tăng $\qty{10.2043}{eV}$. Thế năng đi từ $\qty{-6.8028}{eV}$ xuống $\qty{-27.2114}{eV}$, giảm $\qty{20.4085}{eV}$. Một nửa phần giảm đi vào chuyển động, nửa kia, $\qty{10.2043}{eV}$, ra đi cùng photon. (c) Với một lực hút $C/r^2$, thế năng là $U = -C/r$. Quỹ đạo tròn đòi hỏi $m v^2/r = C/r^2$, nên $K = \frac{1}{2}mv^2 = C/(2r) = -U/2$. Điều này cũng đúng cho một hành tinh trên quỹ đạo tròn quanh Mặt Trời.
 :::
 
 ::: answer exr:bhr-big-atom
@@ -125,11 +125,11 @@ Hằng số $\alpha$ triệt tiêu, nên kết quả là $R_\infty$ dù $\alpha$
 :::
 
 ::: answer exr:bhr-1s2s
-(a) $\qty{121.5673}{nm}$, và $\qty{243.1346}{nm}$ cho mỗi phôtôn trong hai phôtôn. (b) $R_\mathrm{H} = \qty{1.0967861e7}{m^{-1}}$, cao hơn giá trị ở Mục 4 9,3 phần triệu.
+(a) $\qty{121.5673}{nm}$, và $\qty{243.1346}{nm}$ cho mỗi photon trong hai photon. (b) $R_\mathrm{H} = \qty{1.0967861e7}{m^{-1}}$, cao hơn giá trị ở Mục 4 là 9,3 phần triệu.
 :::
 
 ::: solution exr:bhr-1s2s
-(a) Một phôtôn sẽ có $\lambda = c/\nu = \qty{121.5673}{nm}$, gần Lyman-alpha, vạch nối cùng hai mức $n = 1$ và $n = 2$. Mỗi phôtôn trong hai phôtôn mang một nửa năng lượng, nên bước sóng của nó dài gấp đôi, $\qty{243.1346}{nm}$. (b) $R_\mathrm{H} = 4\nu/(3c) = \qty{1.0967861e7}{m^{-1}}$. Giá trị này cao hơn giá trị có tính chuyển động của proton $9{,}3 \times 10^{-6}$. Mẫu Bohr có tính chuyển động của proton đúng tới 9 phần triệu. Phần còn lại thuộc về thuyết tương đối và điện động lực học lượng tử, như @sec:bhr-rydberg-constant đã nói.
+(a) Một photon sẽ có $\lambda = c/\nu = \qty{121.5673}{nm}$, gần Lyman-alpha, vạch nối cùng hai mức $n = 1$ và $n = 2$. Mỗi photon trong hai photon mang một nửa năng lượng, nên bước sóng của nó dài gấp đôi, $\qty{243.1346}{nm}$. (b) $R_\mathrm{H} = 4\nu/(3c) = \qty{1.0967861e7}{m^{-1}}$. Giá trị này cao hơn giá trị có tính chuyển động của proton $9{,}3 \times 10^{-6}$. Mẫu Bohr có tính chuyển động của proton đúng tới 9 phần triệu. Phần còn lại thuộc về thuyết tương đối và điện động lực học lượng tử, như @sec:bhr-rydberg-constant đã nói.
 :::
 
 ::: answer exr:bhr-proton-shift

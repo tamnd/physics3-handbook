@@ -30,7 +30,7 @@ $$ {#eq:bhr-rydberg}
 with one constant $R_\mathrm{H}$ for all the lines. The formula holds to about one part in $10^5$. Lines with the same $m$ form a series.
 :::
 
-This law is the **Rydberg formula**. Take $R_\mathrm{H}$ from H-alpha, the line with $m = 2$ and $n = 3$. Then $R_\mathrm{H} = 36/(5 \times \qty{656.460}{nm}) = \qty{1.096791e7}{m^{-1}}$. This one number gives every other line. H-beta, H-gamma, H-delta and H-epsilon come out within 9 parts in a million of the measured lines in air. The infrared line with $m = 3$ and $n = 5$ comes out at $\qty{1281.798}{nm}$ in air, and NIST gives $\qty{1281.8072(8)}{nm}$. So the formula holds far beyond the four lines that Balmer fitted, to five figures or better.
+This law is the **Rydberg formula**. Take $R_\mathrm{H}$ from H-alpha, the line with $m = 2$ and $n = 3$. Then $R_\mathrm{H} = 36/(5 \times \qty{656.4603}{nm}) = \qty{1.096791e7}{m^{-1}}$. This one number gives every other line. H-beta, H-gamma, H-delta and H-epsilon come out within 9 parts in a million of the measured lines in air. The infrared line with $m = 3$ and $n = 5$ comes out at $\qty{1281.798}{nm}$ in air, and NIST gives $\qty{1281.8072(8)}{nm}$. So the formula holds far beyond the four lines that Balmer fitted, to five figures or better.
 
 ::: example ex:bhr-lyman-alpha (The wavelength of Lyman-alpha)
 Predict the strongest line of hydrogen, with $m = 1$ and $n = 2$, from $R_\mathrm{H} = \qty{1.096791e7}{m^{-1}}$.

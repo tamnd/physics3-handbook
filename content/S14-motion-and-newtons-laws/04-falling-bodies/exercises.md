@@ -45,7 +45,7 @@ From a balcony \qty{10.0}{m} above the ground, a ball is thrown straight up at \
 :::
 
 ::: figure fig:ffa-exr-balcony {fig=s14-04-exr-balcony width=0.9}
-The velocity-time graph of a ball thrown straight up from a balcony, from the throw to the landing on the ground, with the axis $y$ up (@exr:ffa-balcony).
+The velocity-time graph of a ball thrown straight up from a balcony, with the axis $y$ up (@exr:ffa-balcony). It runs from the throw to the landing on the ground.
 :::
 
 ::: exercise exr:ffa-juggler (A juggler) {level=2 kind=context}
@@ -71,7 +71,7 @@ Two readers step through the film of the Apollo 15 drop at 30 frames per second.
 :::
 
 ::: figure fig:ffa-exr-video {fig=s14-04-exr-video width=0.9}
-A ball dropped from rest beside a metre rule, at every third frame of a film at 30 frames per second, so at times \qty{0.1}{s} apart (@exr:ffa-video). The scale reads the distance below the release. The readings are made up for the problem.
+A ball dropped from rest beside a metre rule, shown at every third frame of a film at 30 frames per second (@exr:ffa-video). So the times are \qty{0.1}{s} apart. The scale reads the distance below the release. The readings are made up for the problem.
 :::
 
 ::: exercise exr:ffa-steel-paper (A steel ball and a paper ball) {level=2 kind=data}
@@ -87,11 +87,11 @@ A ball falls from rest through \qty{1.000}{m}, and the acoustic stopwatch on the
 :::
 
 ::: exercise exr:ffa-lab-second (A second run of the lab) {level=2 kind=data}
-A second group does the lab of @sec:ffa-sound-lab with the same heights, 0.315, 0.452, 0.628, 0.786 and \qty{1.497}{m}. Their mean times, with the delay of the sound already added, are 0.251, 0.303, 0.359, 0.401 and \qty{0.552}{s}, each with $\delta t = \qty{0.004}{s}$ (simulated readings). @fig:ffa-exr-lab-second plots their results. (a) Find $t^2$ and its uncertainty for the highest point. (b) Find the slope of the best line through the origin. (c) The steepest and the least steep lines through the origin and all the error bars both pass through the error bar of the highest point. Find their slopes, and give $g$ with its uncertainty.
+A second group does the lab of @sec:ffa-sound-lab with the same heights, 0.315, 0.452, 0.628, 0.786 and \qty{1.497}{m}. Their mean times, with the delay of the sound already added, are 0.251, 0.303, 0.359, 0.401 and \qty{0.552}{s}, each with $\delta t = \qty{0.004}{s}$ (simulated readings). @fig:ffa-exr-lab-second plots their results. (a) Find $t^2$ and its uncertainty for the highest point. (b) Find the slope of the best line through the origin. (c) The steepest and the least steep lines through the origin and all the error bars both pass through the bar of the highest point. Find their slopes, and give $g$ with its uncertainty.
 :::
 
 ::: figure fig:ffa-exr-lab-second {fig=s14-04-exr-lab-second width=0.9}
-Twice the height of the fall against the square of the time for a second run of the lab, with the uncertainties of $t^2$ as error bars (@exr:ffa-lab-second). The readings are simulated, from a true $g$ equal to \const{g}, with times that scatter by about \qty{0.003}{s}.
+Twice the height of the fall against the square of the time for a second run of the lab (@exr:ffa-lab-second). The error bars are the uncertainties of $t^2$. The readings are simulated, from a true $g$ equal to \const{g}, with times that scatter by about \qty{0.003}{s}.
 :::
 
 ::: exercise exr:ffa-top (At the top) {level=1 kind=context}
@@ -113,7 +113,7 @@ A test of reaction time with a ruler, which falls from rest when the friend lets
 :::
 
 ::: exercise exr:ffa-report-height (The height of the report) {level=3 kind=data}
-An early NASA report gave the height of the Apollo 15 drop as about \qty{1.6}{m}, and the film shows a fall of 36 frames at 30 frames per second. Take $g_\mathrm{M} = \qty{1.62}{m/s^2}$. Use the film to decide whether the height of the report can be right, and say which value of the height the film supports.
+An early NASA report gave the height of the Apollo 15 drop as about \qty{1.6}{m}. The film shows a fall of 36 frames at 30 frames per second. Take $g_\mathrm{M} = \qty{1.62}{m/s^2}$. Use the film to decide whether the height of the report can be right, and say which value of the height the film supports.
 :::
 
 ::: exercise exr:ffa-phone-ledge (The phone on the ledge) {level=3 kind=computation}

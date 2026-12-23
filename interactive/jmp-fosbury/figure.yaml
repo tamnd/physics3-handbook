@@ -1,0 +1,51 @@
+# B1, chapter 2, fig:jmp-fosbury. The Fosbury flop in the uniform arc model of eq:jmp-arc-gap: a body of length
+# 1.8 m bent into an arc through the angle 2 alpha, its top over the bar. The reader sets alpha and the height of
+# the back above the bar. The readout gives the gap delta between the top of the arc and the centre of mass, and
+# the height of the centre of mass above the bar, the back less delta. Left: the body over the bar; right: delta
+# against alpha. At 1.0 rad and 8 cm it is the still picture.
+inputs:
+  - key: alpha
+    label:
+      en: "Half angle of the arc, <var>α</var> (rad)"
+      vi: "Nửa góc của cung, <var>α</var> (rad)"
+    min: 0.2
+    max: 1.4
+    step: 0.05
+    start: 1
+  - key: back
+    label:
+      en: "Height of the back above the bar (cm)"
+      vi: "Độ cao của lưng trên xà (cm)"
+    min: 2
+    max: 14
+    step: 1
+    start: 8
+readout:
+  - key: delta
+    label: "<var>δ</var>"
+    unit: "m"
+    digits: 3
+  - key: cm
+    label:
+      en: "centre of mass above the bar"
+      vi: "khối tâm trên xà"
+    unit: "m"
+    digits: 3
+say:
+  under:
+    en: "The back passes over the bar, and the centre of mass passes below it."
+    vi: "Lưng đi qua phía trên xà, còn khối tâm đi qua phía dưới xà."
+  over:
+    en: "The arc is too flat for this height of the back: the centre of mass passes above the bar."
+    vi: "Cung quá phẳng với độ cao này của lưng: khối tâm đi qua phía trên xà."
+# ex:jmp-fosbury: at alpha = 1.0 rad, delta = 0.143 m, and with the back 8 cm above the bar the centre of mass passes
+# 0.063 m below it. chk:jmp-scaling: at 0.6 rad, delta = 0.088 m; figs/B1/b1-02-fosbury.py: at 1.2 rad, 0.167 m.
+checks:
+  - in: {alpha: 1, back: 8}
+    out: {delta: 0.14267611367289315, cm: -0.06267611367289315, say: under}
+  - in: {alpha: 0.6, back: 8}
+    out: {delta: 0.08839381651241146, say: under}
+  - in: {alpha: 1.2, back: 8}
+    out: {delta: 0.16747557127048354, say: under}
+  - in: {alpha: 0.6, back: 10}
+    out: {say: over}

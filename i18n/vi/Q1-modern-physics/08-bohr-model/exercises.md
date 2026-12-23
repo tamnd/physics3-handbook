@@ -11,7 +11,7 @@ Bài tập mức 1 dùng một ý của một mục, còn bài tập mức 2 k�
 ## Các vạch của hiđrô
 
 ::: exercise exr:bhr-hgamma (H-gamma trong chân không) {level=1 kind=computation}
-Vạch H-gamma có bước sóng $\qty{434.0472}{nm}$ trong không khí, nơi $n_\mathrm{air} = 1{,}000281$. Tìm bước sóng của nó trong chân không, số sóng tính bằng $\mathrm{cm^{-1}}$, tần số và năng lượng phôtôn tính bằng electronvôn.
+Vạch H-gamma có bước sóng $\qty{434.0472}{nm}$ trong không khí, nơi $n_\mathrm{air} = 1{,}000281$. Tìm bước sóng của nó trong chân không, số sóng tính bằng $\mathrm{cm^{-1}}$, tần số và năng lượng photon tính bằng electronvôn.
 :::
 
 ::: exercise exr:bhr-balmer-constant (Hằng số Balmer) {level=1 kind=computation}
@@ -41,7 +41,7 @@ Tìm bán kính, tốc độ, năng lượng và chu kì của electron trên qu
 :::
 
 ::: exercise exr:bhr-virial (Động năng và thế năng) {level=2 kind=derivation}
-(a) Chứng tỏ rằng trên mọi quỹ đạo của mẫu Bohr, động năng là $K_n = -E_n$ và thế năng là $U_n = 2E_n$. (b) Một nguyên tử rơi từ $n = 2$ xuống $n = 1$. Electron chạy nhanh lên hay chậm đi? Động năng của nó thay đổi bao nhiêu, và năng lượng của phôtôn lấy từ đâu? (c) Chứng tỏ rằng cùng tỉ số $U = -2K$ đúng cho mọi quỹ đạo tròn trong một lực giảm theo $1/r^2$.
+(a) Chứng tỏ rằng trên mọi quỹ đạo của mẫu Bohr, động năng là $K_n = -E_n$ và thế năng là $U_n = 2E_n$. (b) Một nguyên tử rơi từ $n = 2$ xuống $n = 1$. Electron chạy nhanh lên hay chậm đi? Động năng của nó thay đổi bao nhiêu, và năng lượng của photon lấy từ đâu? (c) Chứng tỏ rằng cùng tỉ số $U = -2K$ đúng cho mọi quỹ đạo tròn trong một lực giảm theo $1/r^2$.
 :::
 
 ::: exercise exr:bhr-big-atom (Nguyên tử rộng một micrômét) {level=2 kind=computation}
@@ -59,7 +59,7 @@ Trong hệ đơn vị Gauss của năm 1913, @eq:bhr-rinf có dạng $R_\infty c
 :::
 
 ::: exercise exr:bhr-1s2s (Vạch 1S-2S) {level=1 kind=computation}
-Dùng tần số ở @eq:bhr-1s2s. (a) Một phôtôn có tần số này sẽ có bước sóng bao nhiêu? Mỗi phôtôn trong hai phôtôn mà phép đo dùng có bước sóng bao nhiêu? (b) Tìm giá trị $R_\mathrm{H}$ làm cho $\frac{3}{4}R_\mathrm{H}c$ bằng tần số đo được. So nó với $R_\mathrm{H} = R_\infty/(1 + m_\mathrm{e}/m_\mathrm{p}) = \qty{1.0967758e7}{m^{-1}}$.
+Dùng tần số ở @eq:bhr-1s2s. (a) Một photon có tần số này sẽ có bước sóng bao nhiêu? Mỗi photon trong hai photon mà phép đo dùng có bước sóng bao nhiêu? (b) Tìm giá trị $R_\mathrm{H}$ làm cho $\frac{3}{4}R_\mathrm{H}c$ bằng tần số đo được. So nó với $R_\mathrm{H} = R_\infty/(1 + m_\mathrm{e}/m_\mathrm{p}) = \qty{1.0967758e7}{m^{-1}}$.
 :::
 
 ::: exercise exr:bhr-proton-shift (Kích thước của proton quan trọng đến mức nào?) {level=3 kind=estimation}

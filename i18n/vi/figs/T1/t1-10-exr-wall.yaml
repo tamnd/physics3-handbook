@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-10-exr-wall.py in Vietnamese.
+'start': 'lúc đầu'
+'(a)~the cylinder': '(a)~xilanh'
+'(b)~the Helmholtz energy': '(b)~năng lượng Helmholtz'
+'(a) A closed cylinder lies on its side, with a wall in the middle that can slide. One mole of gas is on the left and two moles on the right. (b) The Helmholtz energy, from 0 to 2 kilojoules, against the share x of the volume on the left, from 0 to 1. The curve falls from 2 at the left edge to 0 at one third, and rises again through 0.42 at one half to 2 near 0.7.': '(a) Một xilanh kín nằm ngang, ở giữa có một vách trượt được. Bên trái có một mol khí, bên phải có hai mol. (b) Năng lượng Helmholtz, từ 0 tới 2 kilôjun, theo phần thể tích x ở bên trái, từ 0 tới 1. Đường cong đi xuống từ 2 ở mép trái tới 0 tại một phần ba, rồi lại đi lên qua 0,42 tại một nửa tới 2 ở gần 0,7.'

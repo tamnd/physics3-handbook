@@ -1,7 +1,7 @@
 ---
 title: Các vạch của hiđrô
 source: content/Q1-modern-physics/08-bohr-model/01-bhr-hydrogen-lines.md
-source_hash: "2eb88f0f"
+source_hash: "2b40561b"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ $$ {#eq:bhr-rydberg}
 với cùng một hằng số $R_\mathrm{H}$ cho mọi vạch. Công thức đúng tới khoảng một phần $10^5$. Các vạch có cùng $m$ hợp thành một dãy.
 :::
 
-Định luật này là **công thức Rydberg**. Lấy $R_\mathrm{H}$ từ H-alpha, vạch có $m = 2$ và $n = 3$. Khi đó $R_\mathrm{H} = 36/(5 \times \qty{656.460}{nm}) = \qty{1.096791e7}{m^{-1}}$. Chỉ một con số này cho mọi vạch khác. H-beta, H-gamma, H-delta và H-epsilon tính ra lệch không quá 9 phần triệu so với các vạch đo trong không khí. Vạch hồng ngoại có $m = 3$ và $n = 5$ tính ra $\qty{1281.798}{nm}$ trong không khí, còn NIST cho $\qty{1281.8072(8)}{nm}$. Vậy công thức đúng xa hơn nhiều so với bốn vạch mà Balmer đã khớp, tới năm chữ số hoặc hơn.
+Định luật này là **công thức Rydberg**. Lấy $R_\mathrm{H}$ từ H-alpha, vạch có $m = 2$ và $n = 3$. Khi đó $R_\mathrm{H} = 36/(5 \times \qty{656.4603}{nm}) = \qty{1.096791e7}{m^{-1}}$. Chỉ một con số này cho mọi vạch khác. H-beta, H-gamma, H-delta và H-epsilon tính ra lệch không quá 9 phần triệu so với các vạch đo trong không khí. Vạch hồng ngoại có $m = 3$ và $n = 5$ tính ra $\qty{1281.798}{nm}$ trong không khí, còn NIST cho $\qty{1281.8072(8)}{nm}$. Vậy công thức đúng xa hơn nhiều so với bốn vạch mà Balmer đã khớp, tới năm chữ số hoặc hơn.
 
 ::: example ex:bhr-lyman-alpha (Bước sóng của Lyman-alpha)
 Dự đoán vạch mạnh nhất của hiđrô, có $m = 1$ và $n = 2$, từ $R_\mathrm{H} = \qty{1.096791e7}{m^{-1}}$.

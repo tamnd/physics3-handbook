@@ -18,13 +18,13 @@ Bohr giữ cơ học Newton và định luật Coulomb cho electron trên quỹ 
 $$
 L = m_\mathrm{e}vr = n\hbar, \qquad n = 1, 2, 3, \ldots
 $$ {#eq:bhr-quant}
-3. Nguyên tử chỉ phát xạ hay hấp thụ ánh sáng khi nó nhảy từ trạng thái dừng này sang trạng thái dừng khác. Ánh sáng ấy là một phôtôn, mang hiệu năng lượng của hai trạng thái:
+3. Nguyên tử chỉ phát xạ hay hấp thụ ánh sáng khi nó nhảy từ trạng thái dừng này sang trạng thái dừng khác. Ánh sáng ấy là một photon, mang hiệu năng lượng của hai trạng thái:
 $$
 h\nu = E_i - E_f.
 $$ {#eq:bhr-frequency}
 :::
 
-Tiên đề thứ nhất giữ cơ học cổ điển và bỏ bức xạ cổ điển. Tiên đề thứ hai chọn ra các quỹ đạo, @fig:bhr-orbits. Tiên đề thứ ba nối nguyên tử với phôtôn của Einstein ở Chương 4 (@eq:pho-photon-energy). Tần số của ánh sáng không phải là tần số của quỹ đạo, như với một ăngten. Năm 1913, Bohr chưa có lí do sâu xa nào cho các quy tắc này. Ông đánh giá chúng qua những gì chúng dự đoán. Ở đây ta coi hạt nhân đứng yên; Mục 4 cho nó chuyển động.
+Tiên đề thứ nhất giữ cơ học cổ điển và bỏ bức xạ cổ điển. Tiên đề thứ hai chọn ra các quỹ đạo, @fig:bhr-orbits. Tiên đề thứ ba nối nguyên tử với photon của Einstein ở Chương 4 (@eq:pho-photon-energy). Tần số của ánh sáng không phải là tần số của quỹ đạo, như với một ăngten. Năm 1913, Bohr chưa có lí do sâu xa nào cho các quy tắc này. Ông đánh giá chúng qua những gì chúng dự đoán. Ở đây ta coi hạt nhân đứng yên; Mục 4 cho nó chuyển động.
 
 ::: figure fig:bhr-orbits {fig=q1-08-orbits width=1}
 Các quỹ đạo Bohr của hiđrô. (a) Trên đường tròn bán kính $r$, lực Coulomb $F$ tạo cho electron gia tốc hướng tâm, còn vận tốc $v$ dọc theo đường tròn. (b) Các quỹ đạo với $n = 1$ đến 4, vẽ đúng tỉ lệ. Bán kính của chúng là $n^2a_0$, nên quỹ đạo $n = 4$ rộng gấp 16 lần quỹ đạo $n = 1$.
@@ -77,16 +77,16 @@ Các năng lượng được phép là các **mức năng lượng** của nguy�
 @eq:bhr-lines có dạng công thức Rydberg, @eq:bhr-rydberg, với $m = n_f$ và $n = n_i$. Các số hạng của Ritz chính là các mức: $T_n = -E_n/(hc)$. Một dãy là tập các bước nhảy kết thúc trên cùng một mức. Các vạch Lyman kết thúc trên $n = 1$, các vạch Balmer trên $n = 2$ và các vạch Paschen trên $n = 3$. Hằng số trước dấu ngoặc chỉ gồm $m_\mathrm{e}$, $e$, $\varepsilon_0$, $h$ và $c$. Mục 3 tính hằng số ấy và so nó với $R_\mathrm{H}$.
 
 ::: figure fig:bhr-levels {fig=q1-08-levels width=1}
-Các mức năng lượng của hiđrô theo @eq:bhr-energy, với các bước nhảy của ba dãy đầu vẽ bằng mũi tên. Các bước nhảy Lyman kết thúc trên trạng thái cơ bản, các bước nhảy Balmer trên $n = 2$ và các bước nhảy Paschen trên $n = 3$. Mỗi mũi tên là một phôtôn có năng lượng bằng độ dài của mũi tên.
+Các mức năng lượng của hiđrô theo @eq:bhr-energy, với các bước nhảy của ba dãy đầu vẽ bằng mũi tên. Các bước nhảy Lyman kết thúc trên trạng thái cơ bản, các bước nhảy Balmer trên $n = 2$ và các bước nhảy Paschen trên $n = 3$. Mỗi mũi tên là một photon có năng lượng bằng độ dài của mũi tên.
 :::
 
-::: example ex:bhr-halpha-energy (Phôtôn của H-alpha)
-Tìm năng lượng và bước sóng của phôtôn phát ra khi nhảy từ $n = 3$ xuống $n = 2$.
+::: example ex:bhr-halpha-energy (Photon của H-alpha)
+Tìm năng lượng và bước sóng của photon phát ra khi nhảy từ $n = 3$ xuống $n = 2$.
 
 Theo @eq:bhr-energy, $E_3 - E_2 = \qty{13.6057}{eV} \times (1/4 - 1/9) = \qty{1.8897}{eV}$. Vậy $\lambda = hc/(E_3 - E_2) = \qty{656.11}{nm}$ trong chân không. Vạch đo được nằm ở $\qty{656.46}{nm}$ trong chân không. Mẫu cho kết quả ngắn hơn $\qty{0.35}{nm}$, sai 5 phần $10^4$. Sai số này lớn hơn nhiều so với độ bất định của vạch, và Mục 4 tìm ra nguyên nhân của nó.
 :::
 
-Các mức cũng giải thích vì sao hiđrô lạnh hấp thụ rất ít vạch. Nguyên tử chỉ hấp thụ một phôtôn nếu phôtôn ấy nâng nó từ mức đang có lên một mức cao hơn. Ở nhiệt độ phòng, $k_\mathrm{B}T = \qty{0.026}{eV}$, nhỏ hơn rất nhiều so với $\qty{10.2}{eV}$ để đi từ $n = 1$ lên $n = 2$. Chưa tới $10^{-170}$ số nguyên tử ở trạng thái $n = 2$, nên hiđrô lạnh chỉ hấp thụ các vạch Lyman, trong vùng tử ngoại xa. Nó không thể hấp thụ các vạch Balmer, vì hầu như không nguyên tử nào xuất phát từ $n = 2$.
+Các mức cũng giải thích vì sao hiđrô lạnh hấp thụ rất ít vạch. Nguyên tử chỉ hấp thụ một photon nếu photon ấy nâng nó từ mức đang có lên một mức cao hơn. Ở nhiệt độ phòng, $k_\mathrm{B}T = \qty{0.026}{eV}$, nhỏ hơn rất nhiều so với $\qty{10.2}{eV}$ để đi từ $n = 1$ lên $n = 2$. Chưa tới $10^{-170}$ số nguyên tử ở trạng thái $n = 2$, nên hiđrô lạnh chỉ hấp thụ các vạch Lyman, trong vùng tử ngoại xa. Nó không thể hấp thụ các vạch Balmer, vì hầu như không nguyên tử nào xuất phát từ $n = 2$.
 
 ## Các quỹ đạo lớn
 

@@ -1,7 +1,7 @@
 ---
 title: Hai lò xo
 source: content/S14-motion-and-newtons-laws/12-springs-and-materials/02-spr-two-springs.md
-source_hash: "dd51af7a"
+source_hash: "3a1a8b4e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Lò xo quá cứng hay quá mềm cho một việc có thể được thay đổ
 
 ## Lò xo mắc nối tiếp
 
-Treo một lò xo vào móc, treo lò xo thứ hai vào đầu dưới của nó, rồi treo vật vào lò xo thứ hai. Hai lò xo nối đuôi nhau theo cách này là *mắc nối tiếp*. @fig:spr-series-parallel (b) vẽ hai lò xo giống nhau mắc nối tiếp, có vật treo bên dưới.
+Treo một lò xo vào móc, treo lò xo thứ hai vào đầu dưới của nó, rồi treo vật vào lò xo thứ hai. Hai lò xo nối đuôi nhau theo cách này là *mắc nối tiếp*, như ở @fig:spr-series-parallel (b).
 
 Cặp lò xo giãn bao nhiêu? Mỗi lò xo trong cặp chịu toàn bộ vật treo. Lò xo dưới giữ vật treo, còn lò xo trên giữ lò xo dưới, và qua nó, giữ vật treo. Nếu các lò xo nhẹ, lò xo trên chịu cùng lực $F$ như lò xo dưới. Mỗi lò xo giãn một lượng riêng, và các độ giãn cộng lại:
 $$ x = \frac{F}{k_1} + \frac{F}{k_2} , $$

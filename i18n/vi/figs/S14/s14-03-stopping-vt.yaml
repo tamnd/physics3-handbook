@@ -1,6 +1,6 @@
 # The labels of figs/S14/s14-03-stopping-vt.py in Vietnamese.
-'thinking': 'phản ứng'
+'thinking': 'phản xạ'
 'braking': 'phanh'
 'hazard seen': 'thấy nguy hiểm'
 'brakes on': 'đạp phanh'
-'A graph of velocity v from 0 to 15 m/s against time t from 0 to 3 s. The line is flat at 13.4 m/s from 0 to 0.67 s and then falls in a straight line to zero at 2.76 s. The rectangle under the flat part is grey and is marked thinking, 9 m. The triangle under the falling part is shaded and is marked braking, 14 m. Words above the line mark the hazard seen at the start and the brakes on at the corner.': 'Đồ thị vận tốc v từ 0 đến 15 m/s theo thời gian t từ 0 đến 3 s. Đường đồ thị nằm ngang ở 13,4 m/s từ 0 đến 0,67 s, rồi giảm theo một đường thẳng về không ở 2,76 s. Hình chữ nhật dưới phần nằm ngang có màu xám và ghi phản ứng, 9 m. Tam giác dưới phần đi xuống được tô màu và ghi phanh, 14 m. Các chữ trên đường đồ thị ghi thấy nguy hiểm ở lúc đầu và đạp phanh ở chỗ gấp khúc.'
+'A graph of velocity v from 0 to 15 m/s against time t from 0 to 3 s. The line is flat at 13.4 m/s from 0 to 0.67 s and then falls in a straight line to zero at 2.76 s. The rectangle under the flat part is grey and is marked thinking, 9 m. The triangle under the falling part is shaded and is marked braking, 14 m. Words above the line mark the hazard seen at the start and the brakes on at the corner.': 'Đồ thị vận tốc v từ 0 đến 15 m/s theo thời gian t từ 0 đến 3 s. Đường đồ thị nằm ngang ở 13,4 m/s từ 0 đến 0,67 s, rồi giảm theo một đường thẳng về không ở 2,76 s. Hình chữ nhật dưới phần nằm ngang có màu xám và ghi phản xạ, 9 m. Tam giác dưới phần đi xuống được tô màu và ghi phanh, 14 m. Các chữ trên đường đồ thị ghi thấy nguy hiểm ở lúc đầu và đạp phanh ở chỗ gấp khúc.'

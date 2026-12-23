@@ -1,0 +1,59 @@
+# B1, chapter 8, fig:srf-drop-size. A drop of water at 20 °C on paraffin wax (theta_c = 107°, tbl:srf-contact), cut
+# through its axis. The reader sets the largest half-width R of the drop on a log scale, from 0.1 mm to 10 cm (the
+# slider gives log10 of R in mm). The shape is the sessile drop of figs/B1/_b1_08.py, the model of the still picture
+# figs/B1/b1-08-drop-size.py: the Young-Laplace equation with gravity, followed by RK4 from the apex to the contact
+# angle, with the apex radius found by bisection to give the half-width R. l_c = 2.72 mm (eq:srf-capillary-length,
+# gamma = 0.0727 N/m, rho = 998.2 kg/m^3, g = 9.81 m/s^2). A drop well below l_c is a round cap, a drop near it sags,
+# and a drop well above it is a flat puddle whose thickness tends to e = 2 l_c sin(theta_c/2) = 4.37 mm from above
+# (eq:srf-puddle). Each setting is drawn at its own scale, with a scale bar.
+inputs:
+  - key: lg
+    label:
+      en: "Size of the drop, log<sub>10</sub> of <var>R</var> in mm (from 0.1 mm to 10 cm)"
+      vi: "Cỡ của giọt, log<sub>10</sub> của <var>R</var> tính bằng mm (từ 0,1 mm đến 10 cm)"
+    min: -1
+    max: 2
+    step: 0.01
+    start: 0.43
+readout:
+  - key: r
+    label:
+      en: "largest half-width, <var>R</var>"
+      vi: "nửa bề rộng lớn nhất, <var>R</var>"
+    unit: "mm"
+    digits: 2
+  - key: ratio
+    label: "<var>R</var>/<var>ℓ</var><sub>c</sub>"
+    digits: 2
+  - key: hgt
+    label:
+      en: "height of the drop"
+      vi: "chiều cao của giọt"
+    unit: "mm"
+    digits: 2
+  - key: e
+    label:
+      en: "thickness of a wide puddle, <var>e</var>"
+      vi: "độ dày của một vũng rộng, <var>e</var>"
+    unit: "mm"
+    digits: 2
+say:
+  round:
+    en: "The drop is much smaller than ℓc, so surface tension wins over weight. It is a round cap {hgt} mm high."
+    vi: "Giọt nhỏ hơn hẳn ℓc, nên sức căng mặt ngoài thắng trọng lượng. Nó là một chỏm tròn cao {hgt} mm."
+  sag:
+    en: "The drop is about as wide as ℓc, so its weight starts to flatten it. It sags to a height of {hgt} mm."
+    vi: "Giọt rộng cỡ ℓc, nên trọng lượng bắt đầu làm nó dẹt đi. Nó xệ xuống còn cao {hgt} mm."
+  puddle:
+    en: "The drop is many times wider than ℓc, so it is a flat puddle {hgt} mm thick, near the limit e = 4.37 mm."
+    vi: "Giọt rộng gấp nhiều lần ℓc, nên nó là một vũng phẳng dày {hgt} mm, gần giới hạn e = 4,37 mm."
+# The puddle limit e = 2 x 2.72 mm x sin(53.5°) = 4.37 mm (eq:srf-puddle, sec:srf-capillary-rise) is the readout e
+# at every setting. The panels of the still picture: 0.1, 1, 2.72 and 10 mm, and the puddle, whose thickness stays
+# within 3 percent above 4.37 mm (the assert of b1-08-drop-size.py).
+checks:
+  - in: {lg: 0.43}
+    out: {e: 4.3729813217576625, say: sag}
+  - in: {lg: -1}
+    out: {r: 0.1, say: round}
+  - in: {lg: 2}
+    out: {r: 100, hgt: 4.429767632707007, e: 4.3729813217576625, say: puddle}

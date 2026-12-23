@@ -1,7 +1,7 @@
 ---
 title: Quang phổ hiđrô và mẫu nguyên tử Bohr
 source: content/Q1-modern-physics/08-bohr-model/index.md
-source_hash: "1aed7964"
+source_hash: "90b10643"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ reviewed_by: ""
 Các vạch nhìn thấy của hiđrô, vẽ bằng màu của chúng, với bước sóng trong không khí lấy từ Cơ sở dữ liệu Phổ nguyên tử của NIST [@kramida2026]. Các vạch dưới $\qty{400}{nm}$ thuộc vùng tử ngoại gần, nơi mắt gần như không thấy. Chúng dồn về giới hạn của dãy tại $\qty{364.6}{nm}$.
 :::
 
-Cho dòng điện chạy qua một ống thuỷ tinh chứa hiđrô, ống phát ánh sáng hồng. Qua cách tử, ánh sáng hồng ấy tách thành bốn vạch sắc nét: đỏ, lam lục, lam và tím, @fig:bhr-opening. Sau vạch tím còn nhiều vạch nữa, mờ dần và sít lại, tới một bờ tại $\qty{364.6}{nm}$. Giữa các vạch, khí không phát ra gì, nên ống hiđrô không bao giờ sáng ở $\qty{600}{nm}$.
+Cho dòng điện chạy qua một ống thuỷ tinh chứa hiđrô, ống phát ánh sáng hồng. Qua cách tử, ánh sáng hồng ấy tách thành bốn vạch sắc nét: đỏ, lam lục, lam và tím, @fig:bhr-opening. Sau vạch tím còn nhiều vạch nữa, mờ dần và sít lại, tới một bờ tại $\qty{364.6}{nm}$. Giữa các vạch, các nguyên tử không phát ra gì. Ánh sáng yếu ở giữa, chẳng hạn gần $\qty{600}{nm}$, đến từ những phân tử hiđrô mà dòng điện chưa tách ra.
 
-Câu hỏi của chương: hiđrô phát sáng ở $\qty{656.28}{nm}$ trong không khí mà không bao giờ ở $\qty{600}{nm}$. Vì sao lại là những con số này, và ta có tính được chúng tới bốn chữ số không?
+Câu hỏi của chương: nguyên tử hiđrô phát sáng ở $\qty{656.28}{nm}$ trong không khí mà không bao giờ ở $\qty{600}{nm}$. Vì sao lại là những con số này, và ta có tính được chúng tới bốn chữ số không?
 
 Năm 1913 Niels Bohr đưa ra câu trả lời [@bohr1913]. Ông giữ hạt nhân của Chương 6 và phá vỡ vật lí cổ điển ở hai chỗ. Electron chỉ ở trên những quỹ đạo nhất định, và chỉ phát sáng khi nhảy từ quỹ đạo này sang quỹ đạo khác. Với hai quy tắc ấy và hằng số Planck, ông tính ra hằng số trong công thức Balmer, một hằng số đã chờ lời giải thích suốt 28 năm. Hình ảnh electron chạy trên đường tròn của Bohr là sai, như Tập Q2 sẽ cho thấy. Nhưng các năng lượng của hiđrô mà ông tìm ra đúng tới khoảng một phần $10^5$. Hằng số trong công thức của ông nay là một trong những hằng số được biết chính xác nhất của vật lí.
 

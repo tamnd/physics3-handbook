@@ -1,0 +1,112 @@
+# S14, chapter 5, fig:tdm-head-to-tail (sec:tdm-vectors). Adding two vectors head to tail on squared paper. The reader
+# sets the parts of A and B, in squares across and up. (a) B from the head of A, and the sum from the tail of A to the
+# head of B. (b) Both orders make a parallelogram, and the sum is its diagonal. The readouts compare the size of the
+# sum with the sum of the sizes. The start values are those of the still: A = (3, 1) and B = (1, 2).
+inputs:
+  - key: Ax
+    label:
+      en: "<b>A</b> across (squares)"
+      vi: "<b>A</b> theo chiều ngang (ô)"
+    min: -3
+    max: 3
+    step: 1
+    start: 3
+  - key: Ay
+    label:
+      en: "<b>A</b> up (squares)"
+      vi: "<b>A</b> theo chiều lên (ô)"
+    min: -3
+    max: 3
+    step: 1
+    start: 1
+  - key: Bx
+    label:
+      en: "<b>B</b> across (squares)"
+      vi: "<b>B</b> theo chiều ngang (ô)"
+    min: -3
+    max: 3
+    step: 1
+    start: 1
+  - key: By
+    label:
+      en: "<b>B</b> up (squares)"
+      vi: "<b>B</b> theo chiều lên (ô)"
+    min: -3
+    max: 3
+    step: 1
+    start: 2
+readout:
+  - key: a
+    label:
+      en: "Size of <b>A</b>"
+      vi: "Độ lớn của <b>A</b>"
+    unit:
+      en: "squares"
+      vi: "ô"
+    digits: 2
+  - key: b
+    label:
+      en: "Size of <b>B</b>"
+      vi: "Độ lớn của <b>B</b>"
+    unit:
+      en: "squares"
+      vi: "ô"
+    digits: 2
+  - key: s
+    label:
+      en: "Size of <b>A</b> + <b>B</b>"
+      vi: "Độ lớn của <b>A</b> + <b>B</b>"
+    unit:
+      en: "squares"
+      vi: "ô"
+    digits: 2
+  - key: ab
+    label:
+      en: "Sum of the two sizes"
+      vi: "Tổng hai độ lớn"
+    unit:
+      en: "squares"
+      vi: "ô"
+    digits: 2
+say:
+  one:
+    en: "One of the two vectors has the size zero, so the sum is the other vector. Give both vectors some length."
+    vi: "Một trong hai vectơ có độ lớn bằng không, nên tổng chính là vectơ còn lại. Hãy cho cả hai vectơ một độ dài."
+  zero:
+    en: "B is the opposite of A, so the head of B comes back to the tail of A. The sum is zero."
+    vi: "B là vectơ đối của A, nên đầu của B quay về đúng gốc của A. Tổng bằng không."
+  parallel:
+    en: "A and B point the same way, so the sum lies along them. Only now is the size of the sum the sum of the sizes, {s} squares."
+    vi: "A và B cùng hướng, nên tổng nằm dọc theo chúng. Chỉ trong trường hợp này độ lớn của tổng mới bằng tổng các độ lớn, {s} ô."
+  opposite:
+    en: "A and B point opposite ways, so the size of the sum is the difference of the sizes, {s} squares. This is the smallest sum they can have."
+    vi: "A và B ngược hướng, nên độ lớn của tổng bằng hiệu các độ lớn, {s} ô. Đây là tổng nhỏ nhất mà chúng có thể có."
+  right-angle:
+    en: "A and B are at a right angle, so the parallelogram is a rectangle. The sum is {sx} across and {sy} up, and it is {s} squares long."
+    vi: "A và B vuông góc với nhau, nên hình bình hành là một hình chữ nhật. Tổng là {sx} ô ngang và {sy} ô lên, dài {s} ô."
+  base:
+    en: "The sum is {sx} across and {sy} up, and it is {s} squares long. This is less than the sum of the sizes, {ab} squares."
+    vi: "Tổng là {sx} ô ngang và {sy} ô lên, dài {s} ô. Độ dài này nhỏ hơn tổng các độ lớn, {ab} ô."
+# The values, from python3: the parts of the sum add, and each size is sqrt(x^2 + y^2). The say is one when A or B is
+# zero; else zero when the sum is zero; else parallel or opposite when A and B lie on one line; else right-angle when
+# they are perpendicular; else base.
+checks:
+  # the start values: the still, 4 across and 3 up, 5 squares
+  - in: {}
+    out: {sx: 4, sy: 3, a: 3.1622776601683795, b: 2.23606797749979, s: 5, ab: 5.39834563766817, say: base}
+  - in: {Bx: 2, By: 0}
+    out: {sx: 5, sy: 1, s: 5.0990195135927845, say: base}
+  - in: {Ax: 3, Ay: 0, Bx: 2, By: 0}
+    out: {s: 5, ab: 5, say: parallel}
+  - in: {Ax: 3, Ay: 0, Bx: -2, By: 0}
+    out: {sx: 1, sy: 0, s: 1, ab: 5, say: opposite}
+  - in: {Bx: -3, By: -1}
+    out: {s: 0, say: zero}
+  - in: {Ax: 3, Ay: 0, Bx: 0, By: 3}
+    out: {sx: 3, sy: 3, s: 4.242640687119285, say: right-angle}
+  - in: {Ax: 2, Ay: 1, Bx: -1, By: 2}
+    out: {s: 3.1622776601683795, say: right-angle}
+  - in: {Ax: 0, Ay: 0}
+    out: {a: 0, s: 2.23606797749979, say: one}
+  - in: {Ax: 1, Ay: 1, Bx: 3, By: 3}
+    out: {s: 5.656854249492381, say: parallel}

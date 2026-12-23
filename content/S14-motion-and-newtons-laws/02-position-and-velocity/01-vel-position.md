@@ -2,17 +2,17 @@
 title: Position on a line
 ---
 
-A car on a straight road, a lift in its shaft and a runner on the straight of a track all move along a line. This chapter studies motion of this kind. To describe it, you first need a way to say where the object is.
+A car on a straight road, a lift in its shaft and a runner on the straight of a track all move along a line. This chapter studies motion of this kind, and to describe it you first need a way to say where the object is.
 
 ## Origin and positive direction
 
-Choose one point of the line and call it the *origin*. Then choose one direction along the line and call it positive; the other direction is negative. The **position** $x$ of an object is its distance from the origin, with a plus sign if the object is on the positive side and a minus sign if it is on the negative side. The unit of position is the metre. @fig:vel-number-line shows a line with an origin and a positive direction.
+Choose one point of the line and call it the *origin*. Then choose one direction along the line and call it positive; the other direction is negative. The **position** $x$ of an object is its distance from the origin, with a sign. The sign is plus on the positive side and minus on the negative side. The unit of position is the metre, and @fig:vel-number-line shows a line with an origin and a positive direction.
 
 ::: figure fig:vel-number-line {fig=s14-02-number-line width=0.9}
 A line with its origin and its positive direction, to the right. Three people stand on the line at A, B and C. A and C are \qty{3}{m} from the origin, on opposite sides.
 :::
 
-In @fig:vel-number-line the person at A is at $x = \qty{-3}{m}$, the person at B at $x = +\qty{1}{m}$, and the person at C at $x = +\qty{3}{m}$. A and C are at the same distance from the origin, but their positions are not the same. The sign tells you the side. A position with no sign, as \qty{3}{m}, means a positive position.
+In @fig:vel-number-line the person at A is at $x = \qty{-3}{m}$, the person at B at $x = +\qty{1}{m}$, and the person at C at $x = +\qty{3}{m}$. A and C are at the same distance from the origin, but their positions are not the same. The sign tells you the side, and a position with no sign, as \qty{3}{m}, is positive.
 
 ## A frame of reference
 
@@ -36,7 +36,7 @@ The first two positions are negative, because the student starts on the far side
 The table of positions of the student in the corridor and its position-time graph (made-up readings). The origin is at the door, so the positions before the door are negative. The time axis is drawn at $x = 0$, and the five points lie on a straight line.
 :::
 
-A position-time graph is not a picture of the path. The student walks along a straight line on the floor, but the graph is drawn in the plane of $t$ and $x$. The height of the graph at a time is the position at that time. A point below the time axis is a position on the negative side of the origin.
+A position-time graph is not a picture of the path. The student walks along a straight line on the floor, but the graph is drawn in the plane of $t$ and $x$. The height of the graph at a time is the position at that time. What does a point below the time axis mean? It is a position on the negative side of the origin.
 
 ::: example ex:vel-read-graph (Reading the graph)
 Use @fig:vel-table-graph. Where is the student at $t = \qty{5.0}{s}$, and when does the student pass the door?

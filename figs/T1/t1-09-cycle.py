@@ -4,10 +4,11 @@ The states come from cycle() of _t1_09, on the NIST saturation table of isobutan
 the box and 40 °C behind the fridge, as in tbl:frg-states. (a) The loop, not to scale: the evaporator in the box
 takes the heat Q_c, the compressor takes the work W_in, the condenser gives the heat Q_h to the kitchen, and the
 throttle drops the pressure. The fluid flows from 1 to 2 to 3 to 4 and back to 1. (b) The same cycle on a T-s
-diagram, with the saturation curve of the table: 4 to 1 boils at T_c, 1 to 2 is the isentropic compression, 2 to 3
-condenses at T_h, and the throttle 3 to 4 is dashed, since it is not reversible and has no line of states. The
-shaded area under 4 to 1 is T_c (s1 - s4), the heat taken from the box. Asserted: the states of tbl:frg-states, the
-coefficient 2.75, and that the shaded area is q_c = h1 - h4.
+diagram, with the saturation curve of the table, left open at its last row, 403.15 K, since the critical point near
+407.8 K is not in the table: 4 to 1 boils at T_c, 1 to 2 is the isentropic compression, 2 to 3 condenses at T_h, and
+the throttle 3 to 4 is dashed, since it is not reversible and has no line of states. The shaded area under 4 to 1 is
+T_c (s1 - s4), the heat taken from the box. Asserted: the states of tbl:frg-states, the coefficient 2.75, and that
+the shaded area is q_c = h1 - h4.
 """
 
 from _t1_09 import INSIDE, cycle, isobutane
@@ -31,7 +32,8 @@ ALT = ("Two panels. (a) A rectangular loop of pipe, not to scale. Along the bott
        "arrow Q h up to the kitchen. On the left a narrow throttle. Arrows show the fluid going round from 1 at the "
        "bottom right to 2 at the top right, 3 at the top left and 4 at the bottom left. (b) A graph of the "
        "temperature, from 0 to 420 kelvins, against the specific entropy, from 0 to 2.6 kilojoules per kilogram "
-       "kelvin. A curve shaped like a dome rises from the left to a peak near 408 kelvins and falls on the right. "
+       "kelvin. A curve shaped like a dome rises from the left to about 403 kelvins, where it is left open, and "
+       "falls on the right. "
        "The cycle runs along a level line at 248 kelvins from 4 to 1, straight up from 1 to 2 at 313 kelvins, along "
        "a level line back to 3 on the left side of the dome, and down a dashed line to 4. The area under the line "
        "from 4 to 1, down to zero, is shaded.")
@@ -67,7 +69,7 @@ def cycle_fig(a, b):
         a.point(p, r=1.6)
         a.label(p, n, pos=pos, gap=3)
     a.arrow((1.5, -0.72), (1.5, -0.12), color="series1", width=style.CURVE)
-    a.label((1.5, -0.42), r"Q_\mathrm{c}", pos="right", gap=3)
+    a.label((1.5, -0.66), r"Q_\mathrm{c}", pos="right", gap=3)
     a.arrow((1.0, 1.72), (1.0, 2.25), color="series5", width=style.CURVE)
     a.label((1.0, 2.05), r"Q_\mathrm{h}", pos="right", gap=3)
     a.arrow((2.7, 0.8), (2.24, 0.8), color="muted", width=style.CURVE)
@@ -84,8 +86,8 @@ def cycle_fig(a, b):
     f = ph.Frame(b, (0, 2.6), (0, 420), box=(0, 0, 2.0, 2.0))
     f.axes("s", "T", r"\mathrm{kJ/(kg\,K)}", "K", xticks=[0, 1, 2], yticks=[0, 100, 200, 300, 400], grid=True,
            over=0.12)
-    dome = [(TAB[t]["s_l"], t) for t in TS] + [(TAB[t]["s_v"], t) for t in reversed(TS)]
-    b.path([f(s, t) for s, t in dome], color="muted", width=style.VECTOR)
+    for side in ("s_l", "s_v"):
+        b.path([f(TAB[t][side], t) for t in TS], color="muted", width=style.VECTOR)
     s1, s4 = ST[0]["s"], ST[3]["s"]
     b.polygon([f(s4, 0), f(s1, 0), f(s1, TC), f(s4, TC)], fill=tint("series1", 0.75), color=None)
     b.path([f(s4, TC), f(s1, TC), f(s1, TH), f(ST[2]["s"], TH)], color="series5", width=style.CURVE)

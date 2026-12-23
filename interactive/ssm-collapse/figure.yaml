@@ -1,0 +1,65 @@
+# F1, chapter 10, fig:ssm-profiles. The concentration of sugar above a layer at the bottom of still water, as
+# figs/F1/f1-10-profiles.py: c/c_s = erfc(eta/2) with eta = x/sqrt(D t) and D = 1e-9 m^2/s, against the height x on
+# the left and against eta on the right, with the four profiles of 1, 4, 16 and 64 hours in grey. The reader sets the
+# time t and a height x. The profile at t is drawn in the accent on both sides, and a ring marks the height x on it.
+# On the right the ring moves along the one curve of all profiles. At the start values, 16 h and 10 mm, the graph is
+# the still picture with the profile of 16 h in the accent.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var> (h)"
+      vi: "Thời gian, <var>t</var> (giờ)"
+    min: 1
+    max: 128
+    step: 1
+    start: 16
+  - key: x
+    label:
+      en: "Height, <var>x</var> (mm)"
+      vi: "Độ cao, <var>x</var> (mm)"
+    min: 0
+    max: 30
+    step: 0.5
+    start: 10
+readout:
+  - key: s
+    label:
+      en: "length of diffusion, √(<var>D</var><var>t</var>)"
+      vi: "độ dài khuếch tán, √(<var>D</var><var>t</var>)"
+    unit: "mm"
+    digits: 2
+  - key: xh
+    label:
+      en: "height where <var>c</var> is half of <var>c</var><sub>s</sub>"
+      vi: "độ cao tại đó <var>c</var> bằng một nửa <var>c</var><sub>s</sub>"
+    unit: "mm"
+    digits: 2
+  - key: eta
+    label:
+      en: "similarity variable at the height, <var>η</var>"
+      vi: "biến đồng dạng tại độ cao đó, <var>η</var>"
+    unit: ""
+    digits: 2
+  - key: c
+    label:
+      en: "concentration at the height, <var>c</var>/<var>c</var><sub>s</sub>"
+      vi: "nồng độ tại độ cao đó, <var>c</var>/<var>c</var><sub>s</sub>"
+    unit: ""
+    digits: 3
+say:
+  law:
+    en: "At {t} h the half level stands at {xh} mm, and the ring at η = {eta} has c/c_s = {c}. Four times the time moves every level twice as high."
+    vi: "Tại {t} giờ, mức một nửa ở độ cao {xh} mm, và vòng tròn tại η = {eta} có c/c_s = {c}. Thời gian gấp bốn lần đưa mọi mức lên cao gấp đôi."
+  far:
+    en: "At {t} h the half level stands at {xh} mm. The ring lies at η = {eta}, beyond 4, where c/c_s = {c}: the sugar has hardly reached this height yet."
+    vi: "Tại {t} giờ, mức một nửa ở độ cao {xh} mm. Vòng tròn nằm tại η = {eta}, quá 4, nơi c/c_s = {c}: đường hầu như chưa tới độ cao này."
+checks:
+  # The start values, 16 h and 10 mm: the half level at 7.24 mm, as _f1_10.sugar_half, and the ring at eta = 1.318
+  - in: {}
+    out: {t: 16, s: 7.58946638440411, xh: 7.239383671445548, eta: 1.3176156917368247, c: 0.351494141951166, say: law}
+  # 1 h: the half level at 1.81 mm, a quarter of the 7.24 mm of 16 h; 10 mm lies beyond eta = 4
+  - in: {t: 1}
+    out: {s: 1.8973665961010275, xh: 1.809845917861387, eta: 5.270462766947299, say: far}
+  # 64 h and 20 mm: four times the time and twice the height give the same eta and the same c as the start
+  - in: {t: 64, x: 20}
+    out: {xh: 14.478767342891096, eta: 1.3176156917368247, c: 0.351494141951166, say: law}

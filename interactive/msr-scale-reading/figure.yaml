@@ -1,0 +1,67 @@
+# S14, chapter 1, fig:msr-scale-reading (sec:msr-how-sure). The end of a pencil on a ruler. The reader moves the end
+# of the pencil and chooses a ruler with marks every millimetre or every centimetre. The reading is the end rounded
+# to half a division, with an uncertainty of half a division; the accent band shows the lengths that agree with it.
+# The last slider hides the reading, so that the reader can read the ruler first. The start values are those of the
+# still and the text: 147.5 mm on the millimetre ruler, read as 147.5 mm ± 0.5 mm.
+inputs:
+  - key: e
+    label:
+      en: "End of the pencil (mm)"
+      vi: "Đầu bút chì (mm)"
+    min: 133
+    max: 162
+    step: 0.1
+    start: 147.5
+  - key: div
+    label:
+      en: "Ruler marks every 1 mm or 10 mm"
+      vi: "Vạch chia mỗi 1 mm hay 10 mm"
+    min: 1
+    max: 10
+    step: 9
+    start: 1
+  - key: show
+    label:
+      en: "Show the reading: no (0) or yes (1)"
+      vi: "Hiện số đọc: không (0) hay có (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+say:
+  hidden:
+    en: "Read the ruler yourself. Is the end at a mark, or between two marks near the middle? Then set the last slider to 1 to check."
+    vi: "Hãy tự đọc thước. Đầu bút ở ngay một vạch, hay ở giữa hai vạch, gần điểm giữa? Sau đó đặt thanh trượt cuối về 1 để kiểm tra."
+  example:
+    en: "This is the reading of the text. The end is between the marks at 147 mm and 148 mm, near the middle, so the reading is 147.5 mm ± 0.5 mm."
+    vi: "Đây là số đọc trong bài. Đầu bút nằm giữa các vạch 147 mm và 148 mm, gần điểm giữa, nên số đọc là 147,5 mm ± 0,5 mm."
+  mm-mark:
+    en: "The end is close to the mark at {rw} mm, so you read {rw}.0 mm ± 0.5 mm. The true end can be anywhere in the band."
+    vi: "Đầu bút ở gần vạch {rw} mm, nên bạn đọc {rw},0 mm ± 0,5 mm. Đầu bút thật có thể ở bất kì đâu trong dải."
+  mm-mid:
+    en: "The end is between the marks at {rw} mm and {rn} mm, near the middle, so you read {rw}.5 mm ± 0.5 mm. The true end can be anywhere in the band."
+    vi: "Đầu bút nằm giữa các vạch {rw} mm và {rn} mm, gần điểm giữa, nên bạn đọc {rw},5 mm ± 0,5 mm. Đầu bút thật có thể ở bất kì đâu trong dải."
+  cm-mark:
+    en: "With marks every centimetre, half a division is 5 mm. The end is close to the mark at {rw} mm, so the reading is {rw} mm ± 5 mm, ten times less sure."
+    vi: "Với vạch chia mỗi xentimét, nửa độ chia là 5 mm. Đầu bút ở gần vạch {rw} mm, nên số đọc là {rw} mm ± 5 mm, kém chắc chắn hơn mười lần."
+  cm-mid:
+    en: "With marks every centimetre, half a division is 5 mm. The end is near the middle between {lo} mm and {rn} mm, so the reading is {rw} mm ± 5 mm."
+    vi: "Với vạch chia mỗi xentimét, nửa độ chia là 5 mm. Đầu bút ở gần điểm giữa của {lo} mm và {rn} mm, nên số đọc là {rw} mm ± 5 mm."
+# The values: half a division h is 0.5 mm or 5 mm; the reading r is the end rounded to a whole number of h, rw is
+# its whole number of millimetres and rd its tenths. The marks next to a reading in the middle are lo and rn. The say
+# is hidden when the reading is hidden; else example at 147.5 mm on the millimetre ruler; else mm- or cm-, then mark
+# when the reading is on a mark and mid when it is in the middle between two marks.
+checks:
+  # the start values: the still and the text, 147.5 mm ± 0.5 mm
+  - in: {}
+    out: {r: 147.5, u: 0.5, rw: 147, rd: 5, say: example}
+  - in: {e: 147.1}
+    out: {r: 147, rw: 147, rd: 0, say: mm-mark}
+  - in: {e: 152.3}
+    out: {r: 152.5, rw: 152, rn: 153, say: mm-mid}
+  - in: {e: 147.5, div: 10}
+    out: {r: 150, u: 5, rw: 150, say: cm-mark}
+  - in: {e: 144, div: 10}
+    out: {r: 145, rw: 145, lo: 140, rn: 150, say: cm-mid}
+  - in: {show: 0}
+    out: {r: 147.5, say: hidden}

@@ -32,7 +32,7 @@ Phép thử năm 1913 dùng các hằng số độc lập. Bohr lấy $e = 4{,}7
 
 Độ bất định chuẩn tương đối của $R_\infty$ là $1{,}1 \times 10^{-12}$ [@mohr2025]. Ít hằng số đo được nào được biết tốt như vậy. Lí do là tần số là đại lượng mà vật lí đo tốt nhất. Đồng hồ xêsi hiện thực hoá giây tới vài phần $10^{16}$. Các vạch của hiđrô là những tần số, và hằng số Rydberg đặt thang cho chúng.
 
-Vạch được đo tốt nhất là bước nhảy giữa trạng thái cơ bản và trạng thái $n = 2$. Một laser ở $\qty{243}{nm}$ nâng nguyên tử lên bằng hai phôtôn cùng lúc, nên tần số của bước nhảy gấp đôi tần số của laser. Năm 2011, Parthey và các cộng sự đo tần số này so với một đồng hồ xêsi [@parthey2011]:
+Vạch được đo tốt nhất là bước nhảy giữa trạng thái cơ bản và trạng thái $n = 2$. Một laser ở $\qty{243}{nm}$ nâng nguyên tử lên bằng hai photon cùng lúc, nên tần số của bước nhảy gấp đôi tần số của laser. Năm 2011, Parthey và các cộng sự đo tần số này so với một đồng hồ xêsi [@parthey2011]:
 $$
 \nu_\mathrm{1S\text{-}2S} = \qty{2466061413187035(10)}{Hz},
 $$ {#eq:bhr-1s2s}
@@ -58,6 +58,6 @@ CODATA 2018 đưa các phép đo với muon vào, và bán kính giảm xuống 
 
 ::: check chk:bhr-rydberg-constant
 1. Chứng tỏ rằng đơn vị của $m_\mathrm{e}e^4/(\varepsilon_0^2h^3c)$ là $\mathrm{m^{-1}}$.
-2. Năng lượng Rydberg là $\qty{13.606}{eV}$. Bước sóng của phôtôn có năng lượng này là bao nhiêu, và nó gần vạch nào của hiđrô?
+2. Năng lượng Rydberg là $\qty{13.606}{eV}$. Bước sóng của photon có năng lượng này là bao nhiêu, và nó gần vạch nào của hiđrô?
 3. Vì sao giá trị đo được của một vạch hiđrô không thể tự nó cho hằng số Rydberg tới mười hai chữ số?
 :::
