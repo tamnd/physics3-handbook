@@ -54,7 +54,7 @@ def disks(c, centre, scale: float, dx: float, cool_front: bool):
 
 ALT = ("Two panels. (a) The light of the pair against time in hours over one period of 120 hours. The light stays at "
        "1 except for two narrow dips: a deep one at 30 hours down to about 0.52, and a shallow one at 90 hours down to "
-       "0.80; both have flat bottoms. Beside the deep dip, a small yellow-tinted disk sits in front of the middle of a "
+       "0.80; both have flat bottoms. Beside the deep dip, a small orange-tinted disk sits in front of the middle of a "
        "large blue-tinted disk; beside the shallow dip, the small disk is hidden behind the large one, drawn dashed. "
        "(b) The deep dip from minus 5 to plus 5 hours. The light falls from 1 at contact 1, at minus 3.27 hours, to "
        "0.52 at contact 2, stays flat until contact 3, and rises again to 1 at contact 4, at plus 3.27 hours. Above "

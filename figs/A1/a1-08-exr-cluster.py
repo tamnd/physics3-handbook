@@ -26,7 +26,7 @@ BRANCH = [(0.35, 1.9), (0.5, 2.0), (0.65, 2.1), (0.8, 2.2), (0.95, 2.2), (1.05, 
 
 ALT = ("An HR diagram of a cluster, absolute magnitude in the Gaia G band from 11 at the bottom to minus 1.5 at the "
        "top, against the colour BP minus RP from minus 0.2 to 3, with a grid. About 80 dots form a main sequence "
-       "from magnitude 11 at colour 2.5 up to magnitude 2 at colour 0.2, where it stops. From its top a dozen dots "
+       "from magnitude 11 at colour 2.8 up to magnitude 2 at colour 0.3, where it stops. From its top a dozen dots "
        "lead to the right at magnitude 2 and then up, to a few giants near colour 1.1 to 1.5 and magnitude 1 to "
        "minus 1.")
 

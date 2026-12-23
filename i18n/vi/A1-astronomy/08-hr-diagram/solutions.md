@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/08-hr-diagram/solutions.md
-source_hash: "19fa2209"
+source_hash: "9a5a543c"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -35,6 +35,26 @@ reviewed_by: ""
 2. Một sao có độ trưng lớn trông sáng từ xa, nên nó được thấy từ một thể tích lớn hơn nhiều so với một sao mờ. Vì vậy danh sách các sao sáng nhất gom các sao có độ trưng lớn của một thể tích khổng lồ.
 3. Ở cùng nhiệt độ, $R \propto \sqrt{L}$, nên gấp $\sqrt{400} = 20$ lần.
 4. $R/R_\odot = \sqrt{4 \times 10^{-4}} \times (5772/11544)^2 = 0{,}02 \times 0{,}25 = 0{,}005$, khoảng $\qty{3500}{km}$. Nó nóng và mờ, nằm ở phía dưới bên trái, giữa các sao lùn trắng.
+:::
+
+::: answer chk:hrd-binary-masses
+1. Theo @eq:hrd-orbit-ratio, các khối lượng tỉ lệ nghịch với các quỹ đạo, nên tỉ số là 3 trên 1. Sao trên elip nhỏ hơn nặng hơn 3 lần.
+2. $(m_1 + m_2)/M_\odot = 4^3/4^2 = 4$, nên $4\,M_\odot$.
+3. Sao 1 nặng hơn, gấp $K_2/K_1 = 2$ lần. Cả hai tốc độ ta đo được đều là tốc độ thật nhân với $\sin i$, nên thừa số này triệt tiêu trong tỉ số.
+4. Sao X. Trong hai lần giảm sáng, cùng một diện tích bị che, nên lần giảm sáng sâu che phần bề mặt sáng hơn, thuộc về sao nóng hơn.
+:::
+
+::: answer chk:hrd-mass-luminosity
+1. $2^{3{,}9} = 15$ lần.
+2. $M/M_\odot = 100^{1/3{,}9} = 10^{0{,}513} = 3{,}3$.
+3. Sirius B là một sao lùn trắng, không phải sao dãy chính, và hệ thức chỉ đúng trên dãy chính. Với khối lượng xấp xỉ Mặt Trời, nó chỉ phát ra $0{,}024\,L_\odot$.
+:::
+
+::: answer chk:hrd-lifetimes
+1. $t \propto M^{-2{,}5}$, nên Q sống lâu hơn $4^{2{,}5} = 32$ lần.
+2. Cụm sống càng lâu thì càng nhiều sao nặng của nó dùng hết hiđrô ở tâm. Các sao còn lại trên dãy chính có khối lượng nhỏ hơn, nên có độ trưng thấp hơn.
+3. $M_\mathrm{to}/M_\odot = (\qty{1e9}{yr}/\qty{1.0e10}{yr})^{-0{,}4} = 10^{0{,}4} = 2{,}5$.
+4. Các sao của một cụm có chung một tuổi, một khoảng cách và một thành phần, nên chúng khác nhau chủ yếu ở khối lượng. Các sao gần Mặt Trời trộn lẫn mọi tuổi và mọi thành phần.
 :::
 
 ## Bài tập
@@ -129,4 +149,120 @@ Với $R$ cố định, hai số hạng cuối là hằng số, nên $\log_{10} 
 
 ::: solution exr:hrd-betelgeuse-angle
 (a) Đường kính là $2 \times 764 \times \const{R_sun} = \qty{1.063e12}{m}$, và khoảng cách là $168 \times \qty{3.0857e16}{m} = \qty{5.184e18}{m}$. Góc là $\qty{1.063e12}{m} / \qty{5.184e18}{m} = \qty{2.05e-7}{rad}$, và với $\qty{206265}{″}$ trong một radian, là $\qty{0.042}{″}$. (b) $1/0{,}042 = 24$. Không khí làm đĩa nhoè thành một vết rộng gấp 24 lần, nên một kính thiên văn trên mặt đất cần các phương pháp đặc biệt để đo nó. (c) Mặt Trời nhỏ hơn 764 lần: $\qty{0.0423}{″}/764 = \qty{5.5e-5}{″}$.
+:::
+
+::: answer exr:hrd-visual-binary
+(a) $a = \qty{2.00}{″} = \qty{20}{au}$. (b) $\qty{40}{yr}$. (c) $5{,}0\,M_\odot$. (d) $m_\mathrm{A} = 3{,}5\,M_\odot$ và $m_\mathrm{B} = 1{,}5\,M_\odot$. (e) Sao B chuyển động nhanh nhất ở gần sao A.
+:::
+
+::: hint exr:hrd-visual-binary
+Ở khoảng cách $d$ parsec, một góc một giây cung chắn $d$ đơn vị thiên văn.
+:::
+
+::: solution exr:hrd-visual-binary
+(a) Elip trải từ $x = \qty{-3.0}{″}$ đến $x = \qty{1.0}{″}$, nên trục lớn của nó là $\qty{4.00}{″}$ và $a = \qty{2.00}{″}$. Thị sai $\qty{0.100}{″}$ đặt cặp sao ở $\qty{10.0}{pc}$, nơi một giây cung chắn $\qty{10.0}{au}$, nên $a = \qty{20}{au}$.
+
+(b) Tám bước 5 năm đưa sao B đi hết một vòng quỹ đạo, nên $P = \qty{40}{yr}$.
+
+(c) Theo @eq:hrd-third-law, $(m_\mathrm{A} + m_\mathrm{B})/M_\odot = 20^3/40^2 = 8000/1600 = 5{,}0$.
+
+(d) Theo @eq:hrd-orbit-ratio, sao A đi trên elip nhỏ hơn, chiếm phần $m_\mathrm{B}/(m_\mathrm{A} + m_\mathrm{B})$ của quỹ đạo tương đối. Phần ấy là $0{,}60/2{,}00 = 0{,}30$, nên $m_\mathrm{B} = 0{,}30 \times 5{,}0\,M_\odot = 1{,}5\,M_\odot$ và $m_\mathrm{A} = 3{,}5\,M_\odot$.
+
+(e) Theo định luật thứ hai của Kepler, đoạn thẳng từ A đến B quét những diện tích bằng nhau trong những khoảng thời gian bằng nhau. Gần A, đoạn thẳng ngắn, nên B phải đi một cung dài hơn trong mỗi 5 năm.
+:::
+
+::: answer exr:hrd-tilted-orbit
+(a) $3{,}08\,M_\odot$ và $2{,}31\,M_\odot$. (b) Không, nó vẫn là $4/3$. (c) $\sin^3 i \leq 1$.
+:::
+
+::: solution exr:hrd-tilted-orbit
+(a) @ex:hrd-sb-masses đã tìm được $(m_1 + m_2) \sin^3 i = 3{,}50\,M_\odot$, và các khối lượng $2{,}00$ và $1{,}50\,M_\odot$ với $i = \qty{90}{°}$. Với $\sin^3 \qty{60}{°} = 0{,}866^3 = 0{,}650$, tổng là $3{,}50/0{,}650 = 5{,}39\,M_\odot$. Tỉ số $m_1/m_2 = K_2/K_1 = 4/3$ chia nó thành $m_1 = 3{,}08\,M_\odot$ và $m_2 = 2{,}31\,M_\odot$, mỗi khối lượng gấp $1/0{,}650 = 1{,}54$ lần khối lượng ứng với $i = \qty{90}{°}$.
+
+(b) Không. Tỉ số $K_2/K_1$ không phụ thuộc vào $i$, vì cả hai tốc độ đều mang cùng thừa số $\sin i$.
+
+(c) Các đường cong cho $(m_1 + m_2) \sin^3 i$. Vì $\sin^3 i$ không lớn hơn 1, các khối lượng thật ít nhất bằng các giá trị tìm được với $i = \qty{90}{°}$, và chúng tăng lên khi quỹ đạo quay dần về phía nhìn chính diện.
+:::
+
+::: answer exr:hrd-eclipse-times
+(a) $\qty{1.0}{h}$, $\qty{2.5}{h}$, $\qty{3.5}{h}$ và $\qty{5.0}{h}$. (b) $R_\mathrm{L} = 0{,}970\,R_\odot$ và $R_\mathrm{S} = 0{,}582\,R_\odot$. (c) 0,83.
+:::
+
+::: solution exr:hrd-eclipse-times
+(a) Ánh sáng bắt đầu giảm ở $\qty{1.0}{h}$ (lần tiếp xúc 1) và chạm đáy phẳng ở $\qty{2.5}{h}$ (lần tiếp xúc 2). Nó bắt đầu tăng ở $\qty{3.5}{h}$ (lần tiếp xúc 3) và trở lại 1 ở $\qty{5.0}{h}$ (lần tiếp xúc 4). Vậy $t_{14} = \qty{4.0}{h}$ và $t_{23} = \qty{1.0}{h}$.
+
+(b) Theo @eq:hrd-eclipse-radii, $R_\mathrm{L} = \qty{150}{km/s} \times \qty{18000}{s}/4 = \qty{6.75e5}{km} = 0{,}970\,R_\odot$ và $R_\mathrm{S} = \qty{150}{km/s} \times \qty{10800}{s}/4 = \qty{4.05e5}{km} = 0{,}582\,R_\odot$.
+
+(c) Ở đáy, đĩa nhỏ che phần $(0{,}582/0{,}970)^2 = 0{,}36$ của đĩa lớn. Mọi phần của một đĩa sáng như nhau, nên ánh sáng giảm 0,36 lần phần của sao lớn. Phần ấy là $0{,}30/0{,}36 = 0{,}83$.
+:::
+
+::: answer exr:hrd-eclipse-chance
+(b) 0,17, khoảng 1 trên 6. (c) $4{,}0 \times 10^{-4}$, khoảng 1 trên 2500. (d) Các cặp sao gần nhau che khuất thường hơn rất nhiều.
+:::
+
+::: solution exr:hrd-eclipse-chance
+(a) Vì $\cos i$ phân bố đều từ 0 đến 1, xác suất để nó nhỏ hơn một số $x$ giữa 0 và 1 là $x$. Ở đây $x = (R_1 + R_2)/a$.
+
+(b) $(1{,}80 + 1{,}40)/18{,}7 = 0{,}17$.
+
+(c) $a = 19{,}8 \times 215\,R_\odot = 4260\,R_\odot$, và $(1{,}71 + 0{,}008)/4260 = 4{,}0 \times 10^{-4}$.
+
+(d) Theo @eq:hrd-third-law, chu kì ngắn nghĩa là quỹ đạo nhỏ, và quỹ đạo nhỏ cho xác suất che khuất lớn. Một cặp sao có chu kì vài ngày cũng cho thấy các lần giảm sáng thường xuyên, nên một cuộc khảo sát tìm ra nó trong thời gian ngắn.
+:::
+
+::: answer exr:hrd-sirius-relation
+(a) $19{,}4\,L_\odot$. (b) 0,11, nhỏ hơn độ tản.
+:::
+
+::: solution exr:hrd-sirius-relation
+(a) $\log_{10}(L/L_\odot) = 0{,}074 + 3{,}857 \times \log_{10} 2{,}063 = 0{,}074 + 3{,}857 \times 0{,}3145 = 1{,}287$, nên $L = 19{,}4\,L_\odot$.
+
+(b) $\log_{10} 24{,}74 = 1{,}393$, cao hơn đường thẳng $0{,}106$. Đó là hai phần ba độ tản $s = 0{,}161$, nên Sirius A là một sao dãy chính bình thường với khối lượng của nó.
+:::
+
+::: answer exr:hrd-slopes
+(a) $4{,}17 \pm 0{,}11$ dưới $1{,}5\,M_\odot$ (78 sao), $3{,}99 \pm 0{,}10$ từ 1,5 đến $5\,M_\odot$ (73 sao), $3{,}19 \pm 0{,}10$ trên $5\,M_\odot$ (29 sao). (c) 9,1, so với 14,5.
+:::
+
+::: solution exr:hrd-slopes
+(a) Khớp mỗi nhóm như trong @lab:hrd-mass-luminosity, với $x = \log_{10}(M/M_\odot)$ và $y = \log_{10}(L/L_\odot)$. Ba hệ số góc và độ bất định của chúng là $4{,}17 \pm 0{,}11$, $3{,}99 \pm 0{,}10$ và $3{,}19 \pm 0{,}10$.
+
+(b) Hệ số góc giảm khi khối lượng tăng, nên trên thang lôgarit của @fig:hrd-mass-luminosity các điểm uốn xuống dưới so với một đường thẳng. Mức giảm từ nhóm giữa đến nhóm nặng nhất là $0{,}80$, khoảng sáu lần độ bất định 0,14 của nó.
+
+(c) Với $a = 3{,}19$, $2^{3{,}19} = 9{,}1$. Với $a = 3{,}86$, $2^{3{,}86} = 14{,}5$, nên hệ số góc đơn phóng đại tỉ số lên 1,6 lần với các sao nặng nhất.
+:::
+
+::: answer exr:hrd-b-star-life
+(a) Nhiên liệu gấp 6 lần, độ trưng gấp 529 lần. (b) $\qty{1.1e8}{yr}$, 110 triệu năm. (c) Xấp xỉ bằng tuổi của Tua Rua.
+:::
+
+::: solution exr:hrd-b-star-life
+(a) Nhiên liệu tăng theo khối lượng, nên nó gấp 6 lần của Mặt Trời. Độ trưng gấp $6^{3{,}5} = 216 \times \sqrt{6} = 529$ lần của Mặt Trời.
+
+(b) $t_\mathrm{MS} = \qty{1.0e10}{yr} \times 6/529 = \qty{1.1e8}{yr}$, hoặc $\qty{1.0e10}{yr} \times 6^{-2{,}5}$, cũng vậy.
+
+(c) Thời gian sống của các sao $6\,M_\odot$ bằng tuổi của Tua Rua. Vì vậy các sao này nằm ở điểm rẽ của cụm, ở đỉnh dãy chính của nó, và vừa bắt đầu rời khỏi dãy chính.
+:::
+
+::: answer exr:hrd-mystery-cluster
+(a) $M_G = 2{,}0$. (b) $L = 11{,}4\,L_\odot$, $M = 2{,}0\,M_\odot$, tuổi $\qty{1.8e9}{yr}$. (c) Tuổi tăng khoảng một phần năm, lên $\qty{2.2e9}{yr}$.
+:::
+
+::: solution exr:hrd-mystery-cluster
+(a) Dãy chính kết thúc ở phía trên gần $M_G = 2{,}0$, tại màu 0,2. Phía trên đó, các sao dẫn sang phải, rời xa dãy chính.
+
+(b) $L/L_\odot = 10^{-0{,}4\,(2{,}0 - 4{,}64)} = 10^{1{,}056} = 11{,}4$. Khối lượng là $11{,}4^{1/3{,}5}\,M_\odot = 2{,}0\,M_\odot$, và $t_\mathrm{MS} = \qty{1.0e10}{yr} \times 2{,}0/11{,}4 = \qty{1.8e9}{yr}$. Cụm có tuổi khoảng 1,8 tỉ năm.
+
+(c) Một điểm rẽ mờ hơn 0,3 cấp sao có $L$ nhỏ hơn $10^{-0{,}12} = 0{,}76$ lần. Tuổi tỉ lệ với $M/L \propto L^{1/3{,}5 - 1} = L^{-0{,}71}$, nên nó tăng $0{,}76^{-0{,}71} = 1{,}22$ lần, lên $\qty{2.2e9}{yr}$.
+:::
+
+::: answer exr:hrd-globular
+(a) $\qty{1.3e10}{yr}$, 13 tỉ năm. (b) Nhỏ hơn một chút. (c) Khoảng 11 đến 15 tỉ năm.
+:::
+
+::: solution exr:hrd-globular
+(a) $t_\mathrm{MS} = \qty{1.0e10}{yr} \times 0{,}9^{-2{,}5} = \qty{1.0e10}{yr} \times 1{,}30 = \qty{1.3e10}{yr}$.
+
+(b) 13 tỉ năm nhỏ hơn 13,8 tỉ năm một chút, nên cụm hình thành sớm trong lịch sử của Vũ trụ.
+
+(c) 15 phần trăm của 13 tỉ năm là 2 tỉ năm, nên quy tắc cho phép 11 đến 15 tỉ năm. Đầu trên già hơn Vũ trụ, nên quy tắc quá thô để định tuổi các cụm già nhất. Với các cụm ấy, các nhà thiên văn khớp các mô hình sao với toàn bộ biểu đồ.
 :::
