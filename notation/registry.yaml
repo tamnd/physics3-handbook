@@ -730,6 +730,9 @@ symbols:
         meaning: height of the table top above the floor, in the lab
       - scope: B1/03-bounces-and-collisions
         meaning: the height of the rise of the top ball
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the enthalpy
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the first principal plane'
@@ -936,6 +939,9 @@ symbols:
       # T1 chapter 3, Heat and work
       - scope: T1/03-heat-and-work
         meaning: the specific heat capacity of the shot
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the specific heat capacity
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the trail
@@ -1119,6 +1125,9 @@ symbols:
       # F4 chapter 2, Contour integration
       - scope: F4/02-contour
         meaning: 'a path in the complex plane'
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity of a body
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the centre of curvature'
@@ -1259,6 +1268,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the side of a cubic box
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the latent heat of a change of phase
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the size of a body, any one of its lengths'
@@ -2012,6 +2024,13 @@ symbols:
     macro: 'L_\mathrm{v}'
     meaning: the latent heat of evaporation of water
     volume: B1
+    local:
+      - scope: T1
+        meaning: the latent heat of vaporisation
+  - latex: 'C_\mathrm{k}'
+    macro: 'C_\mathrm{k}'
+    meaning: the heat capacity of the kettle
+    volume: T1
   - latex: 'R_\mathrm{cl}'
     macro: 'R_\mathrm{cl}'
     meaning: the thermal resistance of the clothes
@@ -4294,6 +4313,18 @@ symbols:
     macro: 'T_\mathrm{f}'
     meaning: the time constant of the fall of a still bicycle
     volume: B1
+    local:
+      - scope: T1
+        meaning: the final temperature of a mixture
+  - latex: 'C_\mathrm{cal}'
+    macro: 'C_\mathrm{cal}'
+    meaning: the heat capacity of the vessel
+    volume: T1
+  - latex: 'L_\mathrm{f}'
+    macro: 'L_\mathrm{f}'
+    meaning: the latent heat of fusion
+    concept: latent-heat
+    volume: T1
   - latex: '\phi_0'
     macro: '\phi_0'
     meaning: the lean at the start of a fall
@@ -4415,10 +4446,18 @@ symbols:
     macro: 'C_V'
     meaning: the molar heat capacity at constant volume
     volume: Q1
+    local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity at a fixed volume
   - latex: 'C_p'
     macro: 'C_p'
     meaning: the molar heat capacity at constant pressure
     volume: Q1
+    local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity at a fixed pressure
   - latex: 'N(\nu)'
     macro: 'N(\nu)'
     meaning: the number of modes of a cavity below the frequency $\nu$
@@ -5689,6 +5728,12 @@ symbols:
     volume: T1
   - latex: 'W'''
     meaning: the work done by a system, in books on engines
+    volume: T1
+  # T1 Thermal Physics, chapter 4
+  - latex: 'C_\mathrm{m}'
+    macro: 'C_\mathrm{m}'
+    meaning: the molar heat capacity
+    concept: molar-heat-capacity
     volume: T1
   # A1 Astronomy, chapter 7
   - latex: 'F_\oplus'

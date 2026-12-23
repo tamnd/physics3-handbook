@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-04-cold-solids.py in Vietnamese.
+'lead': 'chì'
+'copper': 'đồng'
+'A graph of the molar heat capacity in joules per mole and kelvin, from 0 to 30, against the temperature in kelvins, from 0 to 650, for solid copper and solid lead. A dashed horizontal line marks 3 R, 24.9. Lead starts at 24.4 at 100 kelvins, close to the line, and rises slowly to 29.4 at 600 kelvins. Copper starts far below, at 16.0 at 100 kelvins, rises to 22.6 at 200 kelvins and 24.4 at room temperature, and ends at 26.5 at 600 kelvins.': 'Đồ thị nhiệt dung mol tính bằng jun trên mol kelvin, từ 0 đến 30, theo nhiệt độ tính bằng kelvin, từ 0 đến 650, của đồng rắn và chì rắn. Một đường nét đứt nằm ngang đánh dấu 3 R, tức 24,9. Chì bắt đầu ở 24,4 tại 100 kelvin, sát đường ấy, rồi tăng chậm đến 29,4 tại 600 kelvin. Đồng bắt đầu thấp hơn nhiều, 16,0 tại 100 kelvin, tăng lên 22,6 tại 200 kelvin và 24,4 ở nhiệt độ phòng, rồi đạt 26,5 tại 600 kelvin.'
+'$C_{p,\mathrm{m}}\;(\mathrm{J/(mol\,K)})$': '$C_{p,\mathrm{m}}\;(\mathrm{J/(mol\,K)})$'

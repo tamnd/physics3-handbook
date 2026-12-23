@@ -294,3 +294,76 @@ symbols:
     concept: specific-heat-capacity
     volume: T1/03-heat-and-work
     local: true
+  # T1 Thermal Physics, chapter 4
+  - latex: 'C'
+    macro: ""
+    meaning: heat capacity of a body
+    concept: heat-capacity
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: false
+  - latex: 'c'
+    macro: ""
+    meaning: specific heat capacity
+    concept: specific-heat-capacity
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: false
+  - latex: 'C_\mathrm{m}'
+    macro: ""
+    meaning: molar heat capacity
+    concept: molar-heat-capacity
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: false
+  - latex: 'T_\mathrm{f}'
+    macro: ""
+    meaning: final temperature of a mixture
+    concept: calorimetry
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: true
+  - latex: 'C_\mathrm{cal}'
+    macro: ""
+    meaning: heat capacity of the vessel
+    concept: calorimetry
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: true
+  - latex: 'C_V'
+    macro: ""
+    meaning: heat capacity at a fixed volume
+    concept: heat-capacity
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: false
+  - latex: 'C_p'
+    macro: ""
+    meaning: heat capacity at a fixed pressure
+    concept: heat-capacity
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: false
+  - latex: 'H'
+    macro: ""
+    meaning: enthalpy
+    concept: enthalpy
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: false
+  - latex: 'L'
+    macro: ""
+    meaning: latent heat of a change of phase
+    concept: latent-heat
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: false
+  - latex: 'L_\mathrm{f}'
+    macro: ""
+    meaning: latent heat of fusion
+    concept: latent-heat
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: false
+  - latex: 'L_\mathrm{v}'
+    macro: ""
+    meaning: latent heat of vaporisation
+    concept: latent-heat
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: false
+  - latex: 'C_\mathrm{k}'
+    macro: ""
+    meaning: heat capacity of the kettle
+    concept: ""
+    volume: T1/04-heat-capacity-and-latent-heat
+    local: true

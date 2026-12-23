@@ -207,45 +207,51 @@
     vi: nhiệt dung
   forms:
     en: [heat capacities]
-  home: T1/04-heat-capacity-and-latent-heat
+  home: T1/04-heat-capacity-and-latent-heat/01-cal-heat-capacity
   prerequisites: [heat, temperature]
 - id: specific-heat-capacity
   term:
     en: specific heat capacity
+    vi: nhiệt dung riêng
   forms:
     en: [specific heat capacities]
-  home: T1/04-heat-capacity-and-latent-heat
+  home: T1/04-heat-capacity-and-latent-heat/01-cal-heat-capacity
   prerequisites: [heat-capacity]
 - id: molar-heat-capacity
   term:
     en: molar heat capacity
+    vi: nhiệt dung mol
   forms:
     en: [molar heat capacities]
-  home: T1/04-heat-capacity-and-latent-heat
+  home: T1/04-heat-capacity-and-latent-heat/01-cal-heat-capacity
   prerequisites: [heat-capacity, amount-of-substance]
 - id: calorimetry
   term:
     en: calorimetry
-  home: T1/04-heat-capacity-and-latent-heat
+    vi: phép đo nhiệt lượng
+  home: T1/04-heat-capacity-and-latent-heat/02-cal-calorimetry
   prerequisites: [heat-capacity]
 - id: enthalpy
   term:
     en: enthalpy
-  home: T1/04-heat-capacity-and-latent-heat
+    vi: entanpi
+  home: T1/04-heat-capacity-and-latent-heat/03-cal-cp-cv
   prerequisites: [internal-energy, pressure]
 - id: heat-capacity-ratio
   term:
     en: heat capacity ratio
+    vi: tỉ số nhiệt dung
   forms:
     en: [ratio of the heat capacities]
-  home: T1/04-heat-capacity-and-latent-heat
+  home: T1/04-heat-capacity-and-latent-heat/03-cal-cp-cv
   prerequisites: [heat-capacity]
 - id: latent-heat
   term:
     en: latent heat
+    vi: ẩn nhiệt
   forms:
     en: [latent heats]
-  home: T1/04-heat-capacity-and-latent-heat
+  home: T1/04-heat-capacity-and-latent-heat/04-cal-latent-heat
   prerequisites: [heat]
 # Chapter 5, 05-heat-transfer
 - id: thermal-conduction
