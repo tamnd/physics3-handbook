@@ -1,7 +1,7 @@
 ---
 title: Các vạch của hiđrô
 source: content/Q1-modern-physics/08-bohr-model/01-bhr-hydrogen-lines.md
-source_hash: ""
+source_hash: "58487180"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Theo @eq:bhr-rydberg, $\tilde{\nu} = R_\mathrm{H}(1 - 1/4) = \frac{3}{4}R_\mathr
 
 ## Các dãy
 
-Các vạch có $m = 1$ là dãy Lyman, trong vùng tử ngoại xa. Dãy Balmer có $m = 2$, còn dãy Paschen, với $m = 3$, nằm trong vùng hồng ngoại. Các dãy Brackett ($m = 4$) và Pfund ($m = 5$) nằm xa hơn trong vùng hồng ngoại, @fig:bhr-series. Mỗi dãy bắt đầu bằng bước sóng dài nhất của nó, vạch có $n = m + 1$. Khi $n$ tăng, $1/n^2$ giảm về 0, và các vạch dồn về *giới hạn của dãy* $\tilde{\nu} = R_\mathrm{H}/m^2$.
+Mỗi giá trị của $m$ cho một họ vạch, và mỗi họ mang tên người tìm ra nó. Các vạch có $m = 1$ là dãy Lyman, trong vùng tử ngoại xa. Dãy Balmer có $m = 2$, còn dãy Paschen, với $m = 3$, nằm trong vùng hồng ngoại. Các dãy Brackett ($m = 4$) và Pfund ($m = 5$) nằm xa hơn trong vùng hồng ngoại, @fig:bhr-series. Mỗi dãy bắt đầu bằng bước sóng dài nhất của nó, vạch có $n = m + 1$. Khi $n$ tăng, $1/n^2$ giảm về 0, và các vạch dồn về *giới hạn của dãy* $\tilde{\nu} = R_\mathrm{H}/m^2$.
 
 | Dãy | $m$ | Năm tìm ra | Vùng | Vạch đầu (chân không) | Giới hạn (chân không) |
 | --- | --- | --- | --- | --- | --- |

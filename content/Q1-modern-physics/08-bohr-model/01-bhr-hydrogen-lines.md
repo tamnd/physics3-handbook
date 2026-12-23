@@ -40,7 +40,7 @@ By @eq:bhr-rydberg, $\tilde{\nu} = R_\mathrm{H}(1 - 1/4) = \frac{3}{4}R_\mathrm{
 
 ## The series
 
-The lines with $m = 1$ are the Lyman series, in the far ultraviolet. The Balmer series has $m = 2$, and the Paschen series, with $m = 3$, is in the infrared. The series of Brackett ($m = 4$) and of Pfund ($m = 5$) lie further in the infrared, @fig:bhr-series. Each series begins with its longest wavelength, the line with $n = m + 1$. As $n$ grows, $1/n^2$ falls to zero, and the lines crowd towards the *series limit* $\tilde{\nu} = R_\mathrm{H}/m^2$.
+Each value of $m$ gives a family of lines, and each family carries the name of its finder. The lines with $m = 1$ are the Lyman series, in the far ultraviolet. The Balmer series has $m = 2$, and the Paschen series, with $m = 3$, is in the infrared. The series of Brackett ($m = 4$) and of Pfund ($m = 5$) lie further in the infrared, @fig:bhr-series. Each series begins with its longest wavelength, the line with $n = m + 1$. As $n$ grows, $1/n^2$ falls to zero, and the lines crowd towards the *series limit* $\tilde{\nu} = R_\mathrm{H}/m^2$.
 
 | Series | $m$ | Found | Region | First line (vacuum) | Limit (vacuum) |
 | --- | --- | --- | --- | --- | --- |

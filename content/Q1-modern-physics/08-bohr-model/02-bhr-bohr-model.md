@@ -55,7 +55,7 @@ By @eq:bhr-speed, $v_1 = e^2/(4\pi\varepsilon_0\hbar) = \qty{2.188e6}{m/s}$. Tha
 
 ## The energy levels
 
-The energy of the atom is the kinetic energy of the electron plus the potential energy of the pair. Multiply @eq:bhr-force by $r/2$: the kinetic energy is $K = \frac{1}{2}m_\mathrm{e}v^2 = e^2/(8\pi\varepsilon_0 r)$. The potential energy is $U = -e^2/(4\pi\varepsilon_0 r)$, twice as large and negative. So $E = K + U = -e^2/(8\pi\varepsilon_0 r)$, and on the orbit $n$, with $r_n$ from @eq:bhr-radius:
+A line is a difference of two energies, so we need the energy of each orbit. It is the kinetic energy of the electron plus the potential energy of the pair. Multiply @eq:bhr-force by $r/2$: the kinetic energy is $K = \frac{1}{2}m_\mathrm{e}v^2 = e^2/(8\pi\varepsilon_0 r)$. The potential energy is $U = -e^2/(4\pi\varepsilon_0 r)$, twice as large and negative. So $E = K + U = -e^2/(8\pi\varepsilon_0 r)$, and on the orbit $n$, with $r_n$ from @eq:bhr-radius:
 
 ::: theorem thm:bhr-levels (The energy levels of hydrogen) {lean="none: the levels and the transition frequencies are a target of the Lean list of Q1 (Physlib Hydrogen/Rydberg.lean, energyLevel and transitionFrequency) that is not written yet"}
 Under Bohr's postulates, with the nucleus at rest, the hydrogen atom has the energies

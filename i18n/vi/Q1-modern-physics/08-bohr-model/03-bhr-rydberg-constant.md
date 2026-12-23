@@ -1,7 +1,7 @@
 ---
 title: Hằng số Rydberg
 source: content/Q1-modern-physics/08-bohr-model/03-bhr-rydberg-constant.md
-source_hash: ""
+source_hash: "bb4984c4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Rydberg và Ritz lấy hằng số của họ từ các vạch. Mẫu của Bohr
 
 ## Hằng số tính từ các hằng số
 
-Hằng số đứng trước dấu ngoặc trong @eq:bhr-lines là **hằng số Rydberg**
+Mẫu của Bohr cho hằng số của các vạch một công thức. Hằng số đứng trước dấu ngoặc trong @eq:bhr-lines là **hằng số Rydberg**
 $$
 R_\infty = \frac{m_\mathrm{e}e^4}{8\varepsilon_0^2h^3c}.
 $$ {#eq:bhr-rinf}

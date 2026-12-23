@@ -1,7 +1,7 @@
 ---
 title: Quang phổ hiđrô và mẫu nguyên tử Bohr
 source: content/Q1-modern-physics/08-bohr-model/index.md
-source_hash: ""
+source_hash: "1aed7964"
 translator: agent
 reviewed_by: ""
 ---

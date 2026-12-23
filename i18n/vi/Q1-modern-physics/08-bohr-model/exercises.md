@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/08-bohr-model/exercises.md
-source_hash: ""
+source_hash: "acd8d33f"
 translator: agent
 reviewed_by: ""
 ---

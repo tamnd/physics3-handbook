@@ -1,7 +1,7 @@
 ---
 title: Mẫu nguyên tử Bohr
 source: content/Q1-modern-physics/08-bohr-model/02-bhr-bohr-model.md
-source_hash: ""
+source_hash: "75d75f0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -59,7 +59,7 @@ Theo @eq:bhr-speed, $v_1 = e^2/(4\pi\varepsilon_0\hbar) = \qty{2.188e6}{m/s}$. T
 
 ## Các mức năng lượng
 
-Năng lượng của nguyên tử là động năng của electron cộng với thế năng của cặp hạt. Nhân @eq:bhr-force với $r/2$: động năng là $K = \frac{1}{2}m_\mathrm{e}v^2 = e^2/(8\pi\varepsilon_0 r)$. Thế năng là $U = -e^2/(4\pi\varepsilon_0 r)$, lớn gấp đôi và mang dấu âm. Vậy $E = K + U = -e^2/(8\pi\varepsilon_0 r)$, và trên quỹ đạo $n$, với $r_n$ từ @eq:bhr-radius:
+Mỗi vạch là hiệu của hai năng lượng, nên ta cần năng lượng của từng quỹ đạo. Đó là động năng của electron cộng với thế năng của cặp hạt. Nhân @eq:bhr-force với $r/2$: động năng là $K = \frac{1}{2}m_\mathrm{e}v^2 = e^2/(8\pi\varepsilon_0 r)$. Thế năng là $U = -e^2/(4\pi\varepsilon_0 r)$, lớn gấp đôi và mang dấu âm. Vậy $E = K + U = -e^2/(8\pi\varepsilon_0 r)$, và trên quỹ đạo $n$, với $r_n$ từ @eq:bhr-radius:
 
 ::: theorem thm:bhr-levels (Các mức năng lượng của hiđrô) {lean="none: the levels and the transition frequencies are a target of the Lean list of Q1 (Physlib Hydrogen/Rydberg.lean, energyLevel and transitionFrequency) that is not written yet"}
 Theo các tiên đề của Bohr, với hạt nhân đứng yên, nguyên tử hiđrô có các năng lượng

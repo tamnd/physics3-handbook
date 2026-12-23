@@ -6,7 +6,7 @@ Rydberg and Ritz took their constant from the lines. Bohr's model makes a strong
 
 ## The constant from the constants
 
-The constant in front of the bracket of @eq:bhr-lines is the **Rydberg constant**
+Bohr's model gives the constant of the lines a formula. The constant in front of the bracket of @eq:bhr-lines is the **Rydberg constant**
 $$
 R_\infty = \frac{m_\mathrm{e}e^4}{8\varepsilon_0^2h^3c}.
 $$ {#eq:bhr-rinf}
