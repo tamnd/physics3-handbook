@@ -18,7 +18,7 @@ phbFigure("sho-complex-sum", (function () {
       s + "</text>";
   }
   function IT(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   function arrow(c, x1, y1, x2, y2) {
     var dx = x2 - x1, dy = y2 - y1, L = Math.sqrt(dx * dx + dy * dy);
     if (L < 1.5) return "";

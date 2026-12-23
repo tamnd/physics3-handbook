@@ -42,7 +42,7 @@ phbFigure("superposition-drag", (function () {
   }
   function vec(name, sub) {
     return '<tspan font-weight="bold">' + name + "</tspan>" + (sub ? '<tspan class="sub" dy="3">' + sub +
-      '</tspan><tspan dy="-3"></tspan>' : "");
+      '</tspan><tspan dy="-3">\u200b</tspan>' : "");
   }
 
   return {

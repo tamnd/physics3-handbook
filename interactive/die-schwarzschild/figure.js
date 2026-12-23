@@ -47,7 +47,7 @@ phbFigure("die-schwarzschild", (function () {
     return '<circle class="' + c + '" cx="' + f(x) + '" cy="' + f(y) + '" r="' + f(r) + '"/>';
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   function mark(s, vi) { return vi ? s.replace(".", ",") : s; }
   function grp(x) {
     var s = String(Math.round(x));

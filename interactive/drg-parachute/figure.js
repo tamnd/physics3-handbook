@@ -59,7 +59,7 @@ phbFigure("drg-parachute", (function () {
       [x + w, y2 - h], [x + w, y1]], ' style="stroke-width:1.1"');
   }
   function sym(s, i) {
-    return '<tspan class="it">' + s + '</tspan><tspan class="sub it" dy="3">' + i + '</tspan><tspan dy="-3"></tspan>';
+    return '<tspan class="it">' + s + '</tspan><tspan class="sub it" dy="3">' + i + '</tspan><tspan dy="-3">\u200b</tspan>';
   }
   // a point of the drawing of the still, (x, y) in its units with y up, from the middle of the skydiver
   function P(x, y) { return [CX + U * x, CY - U * y]; }
