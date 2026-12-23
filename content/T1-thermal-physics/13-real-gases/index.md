@@ -12,7 +12,7 @@ Now he lets warmer water run around the tube, at \qty{31.1}{°C}, and turns the 
 
 You can find the same limit in other words on a bottle for a soda machine. Below \qty{31}{°C} it holds a liquid that you can hear when you shake it. Above that, no pressure on Earth gives you two layers. Why does squeezing work on one side of this temperature and fail on the other?
 
-The ideal gas of Chapter 2 is no help. Its molecules are points that feel nothing from one another, so it can be squeezed for ever and never turns to liquid. Real molecules have a size, and they attract each other. In this chapter you let both facts into the gas law. The first step corrects the law a little, for a gas that is not too dense. The second step is bolder. In 1873 a Dutch schoolteacher put both facts into one short equation with two numbers, and his equation holds for the gas and for the liquid. It has a temperature above which the two are the same. It also says something that nobody had asked for: measured in the right units, all simple gases are alike.
+The ideal gas of Chapter 2 is no help. Its molecules are points that feel nothing from one another, so it can be squeezed for ever and never turns to liquid. Real molecules have a size, and they attract each other. In this chapter you let both facts into the gas law. The first step corrects the law a little, for a gas that is not too dense. The second step is bolder. In 1873 a Dutch schoolteacher put both facts into one short equation with two numbers, and his equation holds for the gas and for the liquid. It has a temperature above which the two are the same. It also says something that nobody had asked for: measured in the right units, all simple gases are alike. At the end the same two numbers explain how air becomes a liquid.
 
 The chapter uses the ideal gas of Chapter 2, the Helmholtz energy of Chapter 10 and the energy equation of Chapter 11. It also takes the critical point and the balance of two phases from Chapter 12.
 
@@ -24,7 +24,9 @@ After this chapter you can:
 - use the van der Waals equation, and explain what its two constants stand for;
 - find the pressure at which gas and liquid live together from an isotherm with a loop;
 - find the critical point of a van der Waals gas from its two constants, and the constants from the critical point;
-- predict properties of one gas from those of another with the law of corresponding states.
+- predict properties of one gas from those of another with the law of corresponding states;
+- find $a$ and $b$ from measured pressures and volumes, and say how far to trust them;
+- say whether a gas cools or warms in a throttle, and explain how a machine turns air into a liquid.
 
 ## Are you ready?
 
