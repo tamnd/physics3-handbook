@@ -1176,9 +1176,10 @@
 - id: multipole-expansion-method
   term:
     en: multipole expansion
+    vi: khai triển đa cực
   forms:
     en: [multipole expansions]
-  home: F4/09-legendre
+  home: F4/09-legendre/03-lgd-multipoles
   prerequisites: []
 - id: geomagnetic-gauss-coefficients
   term:

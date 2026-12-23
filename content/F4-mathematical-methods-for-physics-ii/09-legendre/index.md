@@ -33,14 +33,14 @@ This chapter builds on five earlier tools. Try the questions. If an answer is wr
 1. Use the Laplacian in spherical coordinates to show that $f = r\cos\theta$ and $f = \cos\theta/r^2$ both have $\nabla^2 f = 0$ for $r > 0$. (F3, Chapter 9, The Laplacian)
 2. Check that $P_3 = \tfrac{1}{2}(5x^3 - 3x)$ solves $\bigl((1 - x^2)X'\bigr)' + 12X = 0$. (Chapter 8, Polynomial modes)
 3. Expand $(1 + u)^{-1/2}$ in powers of $u$ up to $u^2$. (F3, Chapter 2, Taylor series)
-4. A charge of \qty{1.0}{nC} sits at the origin, and a charge of \qty{-1.0}{nC} at \qty{1.0}{cm} from it. Find the potential \qty{20}{cm} away on the line through them, exactly and from the dipole formula. (E1, Chapter 4, Electric potential)
+4. A charge of \qty{1.0}{nC} sits at the origin, and a charge of \qty{-1.0}{nC} at \qty{1.0}{cm} from it. Find the potential on the line through them, \qty{20}{cm} from the point midway between them on the side of the positive charge, exactly and from the dipole formula. (E1, Chapter 4, Electric potential)
 5. A shape $f(x)$ on $-1 < x < 1$ is a sum of modes $X_n$ that are orthogonal with the weight $1$. Write the coefficient $c_n$ as a ratio of two integrals. (Chapter 8, Expanding in modes)
 :::
 
 ## Predict
 
+Before you read on, write down your answer to this question about @fig:lgd-predict. The ball bends the field near it. Just outside its surface, is the field at P larger than $E_0$, equal to it or smaller? And at Q? Water that flows past a ball runs fastest over its top, at 1.5 times its far speed. Does the electric field do the same? @exr:lgd-predict-check answers it with numbers.
+
 ::: figure fig:lgd-predict {fig=f4-09-predict width=0.8}
 A metal ball in a uniform electric field $E_0$ that points to the right, drawn as the field lines before the ball was put in. The point P is on the surface where the field meets it head on, and Q is on the surface at the top, a quarter of the way round.
 :::
-
-Before you read on, write down your answer to this question about @fig:lgd-predict. The ball bends the field near it. Just outside its surface, is the field at P larger than $E_0$, equal to it or smaller? And at Q? Water that flows past a ball runs fastest over its top, at 1.5 times its far speed. Does the electric field do the same? @exr:lgd-predict-check answers it with numbers.

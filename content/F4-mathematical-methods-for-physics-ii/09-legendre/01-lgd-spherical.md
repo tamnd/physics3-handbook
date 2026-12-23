@@ -28,7 +28,7 @@ with $P_0 = 1$, $P_1 = x$, $P_2 = \tfrac{1}{2}(3x^2 - 1)$ and so on.
 What goes wrong for other values? Take $\lambda = \nu(\nu + 1)$ with $\nu$ not a whole number, and follow the solution that is finite at the north pole, scaled to $1$ there. Toward the south pole it grows without bound, like the logarithm of $1 + x$ (@fig:lgd-ends). The pole is a single point on the sphere, but the same factor sits on every sphere round the centre. So the potential would be infinite all along the negative $z$ axis. That is the potential of a line of charge on the axis, and none is there. Only the whole numbers $\nu = \ell$ give a solution that is finite at both poles, and that solution is a polynomial.
 
 ::: figure fig:lgd-ends {fig=f4-09-ends width=1}
-Solutions of the angle equation of @eq:lgd-separated with $\lambda = \nu(\nu + 1)$, each finite at the north pole $x = 1$ and scaled to $1$ there. For $\nu = 2$ (accent) the solution is $P_2$, finite at both poles. For $\nu = 1.8$ and $\nu = 2.2$ (dashed) it runs off to $+\infty$ and to $-\infty$ at the south pole $x = -1$, as the logarithm of $1 + x$.
+Solutions of the angle equation of @eq:lgd-separated with $\lambda = \nu(\nu + 1)$, each finite at the north pole $x = 1$ and scaled to $1$ there. For $\nu = 2$ (accent) the solution is $P_2$, finite at both poles. For $\nu = 1.8$ and $\nu = 2.2$ (dashed) it runs off to $+\infty$ and to $-\infty$ at the south pole $x = -1$. (a) The whole range. (b) Near the south pole, against $1 + x$ on a log scale from $10^{-6}$ to $1$. There the two run off along straight lines, as a logarithm of $1 + x$ does.
 :::
 
 ## The radial powers
