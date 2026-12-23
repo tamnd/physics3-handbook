@@ -1,0 +1,12 @@
+# The labels of figs/E3/e3-07-film-rays.py in Vietnamese.
+'no change': 'không đổi'
+'air': 'không khí'
+'water, $n = 1.333$': 'nước, $n = 1{,}333$'
+'glass, $n = 1.52$': 'thủy tinh, $n = 1{,}52$'
+'$n = 1.333$': '$n = 1{,}333$'
+'$n = 1.47$': '$n = 1{,}47$'
+'$n = 1.38$': '$n = 1{,}38$'
+'(a)~a soap film in air': '(a)~màng xà phòng'
+'(b)~oil on water': '(b)~dầu trên nước'
+'(c)~$\mathrm{MgF_2}$ on glass': '(c)~$\mathrm{MgF_2}$ trên thủy tinh'
+'Three panels, each a thin film seen edge on, with light coming in from the upper left. Ray 1 reflects at the top face; the rest crosses the film, reflects at the bottom face and comes back out as ray 2, parallel to ray 1. The film''s thickness d is marked. (a) A soap film, n = 1.333, in air: ray 1 is marked 180 degrees, ray 2 no change. (b) Oil, n = 1.47, on water, n = 1.333: the same, 180 degrees for ray 1 and no change for ray 2. (c) Magnesium fluoride, n = 1.38, on glass, n = 1.52: both reflections are marked 180 degrees.': 'Ba hình, mỗi hình là một màng mỏng nhìn từ cạnh, ánh sáng đi tới từ phía trên bên trái. Tia 1 phản xạ ở mặt trên; phần còn lại đi qua màng, phản xạ ở mặt dưới rồi đi ra thành tia 2, song song với tia 1. Bề dày d của màng được đánh dấu. (a) Một màng xà phòng, n = 1,333, trong không khí: tia 1 được ghi 180 độ, tia 2 không đổi. (b) Dầu, n = 1,47, trên nước, n = 1,333: cũng vậy, 180 độ cho tia 1 và không đổi cho tia 2. (c) Magie florua, n = 1,38, trên thủy tinh, n = 1,52: cả hai lần phản xạ đều được ghi 180 độ.'

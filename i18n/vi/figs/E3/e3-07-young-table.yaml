@@ -1,0 +1,10 @@
+# The labels of figs/E3/e3-07-young-table.py in Vietnamese.
+'Extreme': 'Giới hạn'
+'Violet': 'Tím'
+'Indigo': 'Chàm'
+'Blue': 'Lam'
+'Green': 'Lục'
+'Yellow': 'Vàng'
+'Orange': 'Cam'
+'Red': 'Đỏ'
+'A graph of the sensitivity of the eye, V of lambda, from 0 to 1, against the wavelength from 380 to 780 nanometres: a hump that peaks at 555 nanometres. Fifteen dots sit on the curve at the wavelengths of Young''s table of 1802. Seven are named: violet at 442, indigo at 469.9, blue at 497.8, green at 535.9, yellow at 576.6, orange at 609.6 and red at 650.2 nanometres, with unnamed intermediate values between them. Dotted vertical lines at 424.2 and 675.6 nanometres mark Young''s two extremes, where the curve is almost zero.': 'Đồ thị độ nhạy của mắt, V của lambda, từ 0 đến 1, theo bước sóng từ 380 đến 780 nanômét: một cái bướu có đỉnh tại 555 nanômét. Mười lăm chấm nằm trên đường cong tại các bước sóng trong bảng của Young năm 1802. Bảy chấm có tên: tím tại 442, chàm tại 469,9, lam tại 497,8, lục tại 535,9, vàng tại 576,6, cam tại 609,6 và đỏ tại 650,2 nanômét, xen giữa là các giá trị trung gian không có tên. Các đường thẳng đứng chấm chấm tại 424,2 và 675,6 nanômét đánh dấu hai giới hạn của Young, nơi đường cong gần bằng không.'
