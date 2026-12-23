@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.85pt" height="133.5pt" viewBox="0 0 358.85 133.5">
 <!-- figure f4-07-tent from figs/F4/f4-07-tent.py, function tent; fig:sep-tent -->
-<metadata id="m3-figure">{"name": "f4-07-tent", "source": "figs/F4/f4-07-tent.py", "function": "tent", "labels": ["fig:sep-tent"], "sha256": "f0fb09ee2611f607a7631d583f1c40e4ab4f5081a5709aef5343474b1a5e9339", "sidecar": "7dce07c25ce066c656141f85aa0a444cbaa10ffa6eb67977453fe4734cee7387", "alt": "(a) Temperature along a rod 30 centimetres long. A dashed tent peaks at 60 degrees at the middle; after 10 seconds the profile has a rounded top near 46 degrees, after 30 seconds (highlighted) a smooth arch near 36 degrees, and after 120 seconds a low arch near 13 degrees. (b) The middle temperature against time from 0 to 200 seconds: the full curve (highlighted) starts at 60 and falls steeply at first, while the dashed first mode starts at 48.6; the two merge within about a minute and fall together towards zero."}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-tent", "source": "figs/F4/f4-07-tent.py", "function": "tent", "labels": ["fig:sep-tent"], "sha256": "e675bce1f9a206437c6c6d753bee55523c9d22c82ed046c1d794f7639e3b987c", "sidecar": "0f71d5388287811374a3042e5db0a4fdb8da09e6f47b192a78b4ea7a21876cb8", "alt": "(a) Temperature along a rod 30 centimetres long. A dashed tent peaks at 60 degrees at the middle; after 10 seconds the profile has a rounded top near 46 degrees, after 30 seconds (highlighted) a smooth arch near 36 degrees, and after 120 seconds a low arch near 13 degrees. (b) The middle temperature against time from 0 to 200 seconds: the full curve (highlighted) starts at 60 and falls steeply at first, while the dashed first mode starts at 48.6; the two merge within about a minute and fall together towards zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -209,18 +209,18 @@
 <use xlink:href="#glyph-1-2" x="40.619" y="10.814"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="62.248" y="40.609"/>
-<use xlink:href="#glyph-1-5" x="66.402" y="40.609"/>
+<use xlink:href="#glyph-1-4" x="62.248" y="55.481"/>
+<use xlink:href="#glyph-1-5" x="66.402" y="55.481"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="72.045" y="40.609"/>
+<use xlink:href="#glyph-2-3" x="72.045" y="55.481"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-6" x="62.248" y="52.866"/>
-<use xlink:href="#glyph-1-5" x="66.402" y="52.866"/>
+<use xlink:href="#glyph-1-6" x="62.248" y="66.75"/>
+<use xlink:href="#glyph-1-5" x="66.402" y="66.75"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-3" x="72.045" y="52.866"/>
+<use xlink:href="#glyph-2-3" x="72.045" y="66.75"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="60.171" y="79.102"/>
