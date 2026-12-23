@@ -1,7 +1,7 @@
 ---
 title: Công thức Fresnel
 source: content/E3-optics/06-fresnel/index.md
-source_hash: "67996e2f"
+source_hash: "f4240f72"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Sự phản xạ trên thủy tinh và trên mặt nước. (a) Cửa sổ ban n
 
 Chương 2 cho biết ánh sáng phản xạ và ánh sáng khúc xạ đi về đâu (@sec:rfr-reflection, @sec:rfr-snell). Chương đó không cho biết bao nhiêu ánh sáng đi theo mỗi hướng. Vậy ban đêm cửa sổ có phản xạ mạnh hơn không, và bao nhiêu ánh hoàng hôn từ mặt hồ hắt trở lại? Chương 5 thấy rằng ánh chói trên mặt hồ bị phân cực, nhưng chưa nói vì sao (@sec:pol-nature). Câu trả lời đến từ các trường của sóng ánh sáng. Tại mặt phân cách, các trường ở hai bên phải khớp nhau. Sự khớp này quyết định sóng phản xạ và sóng truyền qua.
 
-Trước hết, chương tìm các quy tắc mà trường tuân theo tại mặt phân cách (@sec:frs-boundary). Từ các quy tắc này, chương dẫn ra công thức Fresnel cho biên độ của sóng phản xạ và sóng truyền qua (@sec:frs-coefficients). Sau đó, chương đổi biên độ thành công suất. Chương tìm xem cửa sổ, mặt hồ và ống kính máy ảnh phản xạ bao nhiêu ánh sáng (@sec:frs-energy). Nửa sau của chương tìm góc mà ở đó một phân cực hoàn toàn không bị phản xạ. Nửa sau cũng nhìn vào bên trong hiện tượng phản xạ toàn phần. Chương kết thúc bằng bài thực hành tìm góc này nhờ màn hình điện thoại.
+Trước hết, chương tìm các quy tắc mà trường tuân theo tại mặt phân cách (@sec:frs-boundary). Từ các quy tắc này, chương dẫn ra công thức Fresnel cho biên độ của sóng phản xạ và sóng truyền qua (@sec:frs-coefficients). Sau đó, chương đổi biên độ thành công suất. Chương tìm xem cửa sổ, mặt hồ và ống kính máy ảnh phản xạ bao nhiêu ánh sáng (@sec:frs-energy). Tiếp theo, chương tìm góc mà ở đó một phân cực hoàn toàn không bị phản xạ (@sec:frs-brewster). Chương cũng nhìn vào bên trong hiện tượng phản xạ toàn phần (@sec:frs-tir). Chương kết thúc bằng bài thực hành tìm góc này nhờ màn hình máy tính xách tay (@sec:frs-brewster-lab).
 
 ## Mục tiêu
 

@@ -1,7 +1,7 @@
 ---
 title: Năng lượng đi đâu
 source: content/B1-physics-of-everyday-things/03-bounces-and-collisions/02-bnc-where-energy-goes.md
-source_hash: "85f17030"
+source_hash: "2b97bc80"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ $$ m\ddot{x} = -kx - b\dot{x} , $$ {#eq:bnc-spring-damper}
 trong đó $x$ được tính theo chiều đi xuống vào sàn. Đây là dao động tử tắt dần của M2 (@eq:dmp-equation), với $\omega_0 = \sqrt{k/m}$ và $\gamma = b/m$ theo @eq:dmp-gamma.
 
 ::: figure fig:bnc-spring-damper {fig=b1-03-spring-damper width=1 interactive=bnc-spring-damper}
-Bên trái: mô hình của một lần nảy, một khối lượng $m$ trên một lò xo $k$ và một bộ giảm chấn $b$ đặt cạnh nhau, chạm sàn trong lúc tiếp xúc. Bên phải: lực của sàn lên quả bóng theo thời gian đối với quả bóng quần vợt của @ex:bnc-tennis-contact. Lực nhảy lên $bv$ lúc chạm, đạt đỉnh $\qty{236}{N}$ và kết thúc ở $t_\mathrm{c} = \qty{4.83}{ms}$. Đường nét đứt không có bộ giảm chấn; nó đối xứng, và quả bóng rời sàn với tốc độ lúc tới.
+Bên trái: mô hình của một lần nảy, một khối lượng $m$ trên một lò xo $k$ và một bộ giảm chấn $b$ đặt cạnh nhau, chạm sàn trong lúc tiếp xúc. Bên phải: lực của sàn lên quả bóng theo thời gian đối với quả bóng quần vợt của @ex:bnc-tennis-contact. Lực nhảy lên $bv$ lúc chạm, đạt đỉnh $\qty{236}{N}$ và kết thúc ở $t_\mathrm{c} = \qty{4.83}{ms}$. Đường nét đứt không có bộ giảm chấn; nó đối xứng, và quả bóng rời sàn với tốc độ lúc tới. Trong hình động, các thanh trượt đặt độ cứng $k$ và hệ số cản $b$. Độ nén, lực và $e$ thay đổi theo.
 :::
 
 ::: derivation der:bnc-contact (Thời gian tiếp xúc và $e$ của mô hình)

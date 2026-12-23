@@ -1,0 +1,14 @@
+key: mohr2012
+type: article
+authors: [Peter J. Mohr, Barry N. Taylor, David B. Newell]
+title: "CODATA recommended values of the fundamental physical constants: 2010"
+journal: Reviews of Modern Physics
+volume: 84
+number: 4
+year: 2012
+pages: "1527-1605"
+doi: 10.1103/RevModPhys.84.1527
+url: https://physics.nist.gov/cuu/pdf/RevModPhysCODATA2010.pdf
+accessed: 2026-12-23
+open: true
+note: The CODATA 2010 adjustment. Table XL gives the recommended values, the same as the NIST list allascii_2010.txt. F2 uses it in Chapter 12 through the data set codata-history.

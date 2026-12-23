@@ -5494,6 +5494,33 @@ entries:
     home: E3
     source: university textbooks
     note: the older name of Brewster angle
+  - en: Fresnel rhomb
+    vi: khối thoi Fresnel
+    home: E3
+    source: university textbooks
+    note: a glass block that makes circular light by two total internal reflections
+  - en: frustrated total internal reflection
+    vi: phản xạ toàn phần bị cản trở
+    home: E3
+    source: translation of the English term
+  - en: decay length
+    vi: độ dài suy giảm
+    home: E3
+    source: translation of the English term
+    note: the distance in which the evanescent field falls by the factor e
+  - en: pile of plates
+    vi: chồng bản kính
+    home: E3
+    source: translation of the English term
+  - en: Brewster window
+    vi: cửa sổ Brewster
+    home: E3
+    source: university textbooks
+  - en: phase shift
+    vi: độ dịch pha
+    home: E3
+    source: university textbooks
+    note: the phase that reflection adds to a wave; not độ lệch pha, the phase difference of two waves
   # F4, chapter 1
   - en: analytic function
     vi: hàm giải tích
