@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-06-exr-cold-snap.py in Vietnamese.
+'1 day': '1 ngày'
+'1 week': '1 tuần'
+'4 weeks': '4 tuần'
+'The temperature in the ground against the depth from 0 to 2 metres. Three curves start at minus 5 degrees at the surface and rise to plus 5 degrees further down: after 1 day the rise is over within about half a metre, after 1 week within about 1.5 metres, and after 4 weeks (highlighted) it is still going on at 2 metres. A dot on each curve marks where it crosses 0 degrees: at about 0.2, 0.5 and 1.05 metres.': 'Nhiệt độ trong đất theo độ sâu từ 0 tới 2 mét. Ba đường bắt đầu ở âm 5 độ tại mặt đất và tăng lên cộng 5 độ ở sâu hơn: sau 1 ngày sự tăng xong trong khoảng nửa mét, sau 1 tuần trong khoảng 1,5 mét, và sau 4 tuần (tô màu) nó vẫn còn tiếp diễn ở 2 mét. Một chấm trên mỗi đường đánh dấu chỗ nó cắt 0 độ: ở khoảng 0,2, 0,5 và 1,05 mét.'

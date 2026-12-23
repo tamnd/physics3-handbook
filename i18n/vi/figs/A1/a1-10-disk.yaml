@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-10-disk.py in Vietnamese.
+'centre': 'tâm'
+'Sun': 'Mặt Trời'
+'no dust': 'không bụi'
+'dust': 'có bụi'
+'1 mag/kpc': '1 cấp/kpc'
+'Two panels. Left: a disk of stars seen from above, darkest at the centre and fading outward, with the Sun marked about halfway out below the centre. A large dashed circle around the Sun, of radius 10 kiloparsecs, marks how far the counts reach without dust; it takes in the centre of the disk. A small solid circle, of radius 2.8 kiloparsecs, marks how far they reach through the dust. Right: the number of stars counted toward each galactic longitude from minus 180 to 180 degrees, on a log scale. Without dust the count has a tall peak toward the centre at 0 degrees, 125 times the count toward 180 degrees. With dust the curve is low and nearly flat, only 4 times higher toward the centre than away from it.': 'Hai hình. Bên trái: một đĩa sao nhìn từ trên xuống, đậm nhất ở tâm và nhạt dần ra ngoài, với Mặt Trời ở khoảng nửa đường ra mép, phía dưới tâm. Một vòng tròn lớn nét đứt quanh Mặt Trời, bán kính 10 kiloparsec, cho biết phép đếm với tới đâu khi không có bụi; nó bao cả tâm đĩa. Một vòng tròn nhỏ nét liền, bán kính 2,8 kiloparsec, cho biết phép đếm với tới đâu qua lớp bụi. Bên phải: số sao đếm được theo mỗi kinh độ thiên hà từ âm 180 đến 180 độ, trên thang logarit. Khi không có bụi, số đếm có một đỉnh cao về phía tâm ở 0 độ, gấp 125 lần số đếm về phía 180 độ. Khi có bụi, đường cong thấp và gần như phẳng, về phía tâm chỉ cao gấp 4 lần so với phía ngược lại.'

@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-05-quarter-wave.py in Vietnamese.
+'fast axis': 'trục nhanh'
+'slow axis': 'trục chậm'
+'left circular': 'phân cực tròn trái'
+'(a)~in front of the plate': '(a)~phía trước bản'
+'(b)~the slow part held back': '(b)~thành phần chậm bị giữ lại'
+'(c)~behind the plate': '(c)~phía sau bản'
+'Three panels. (a) In front of the plate, as the receiver sees the light: the x axis to the right, marked fast axis, and the y axis up, marked slow axis. The tip of the field swings both ways along a line at 45 degrees, and its two equal parts, E x and E y, swing along the two axes. (b) The two parts against the phase omega t from 0 to 360 degrees: two cosine curves of the same height, the slow part E y a quarter of a period, 90 degrees, behind the fast part E x. (c) Behind the plate, in the same view: the tip goes round a circle anticlockwise, starting on the x axis; the light is left circular.': 'Ba hình. (a) Phía trước bản, như người nhận nhìn thấy ánh sáng: trục x hướng sang phải, ghi trục nhanh, và trục y hướng lên, ghi trục chậm. Đầu mút của điện trường dao động qua lại trên một đường thẳng nghiêng 45 độ, và hai thành phần bằng nhau của nó, E x và E y, dao động dọc theo hai trục. (b) Hai thành phần theo pha omega t từ 0 đến 360 độ: hai đường cosin cùng độ cao, thành phần chậm E y trễ một phần tư chu kì, tức 90 độ, so với thành phần nhanh E x. (c) Phía sau bản, cùng cách nhìn đó: đầu mút chạy trên một đường tròn ngược chiều kim đồng hồ, bắt đầu từ trục x; ánh sáng phân cực tròn trái.'

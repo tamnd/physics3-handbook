@@ -14,6 +14,10 @@ At Manchester, Rutherford and Geiger counted alpha particles one by one in 1908 
 
 Bateman solved the decay chains in 1910 [@bateman1910], the year of his note on the Poisson law. In 1928 Gamow explained the rule of Geiger and Nuttall by tunnelling [@gamow1928]. Ronald Gurney and Edward Condon found the same explanation at the same time. Frederick Reines shared the Nobel Prize in physics of 1995 for the detection of the neutrino. Clyde Cowan had died in 1974.
 
+Willard Libby measured the first radiocarbon ages in 1949, on wood from Egyptian tombs of known age. He received the Nobel Prize in chemistry in 1960. Clair Patterson found, while he measured the lead of meteorites, that lead from the air of his laboratory spoiled his samples. He built a clean room, and went on to show that the lead of petrol had spread around the whole world. His work helped to end leaded petrol.
+
+Hans Geiger and Walther Müller built the sealed tube with a thin wire in 1928 at Kiel. It was cheap and loud, and within a few years it became the tool of every laboratory that counted decays.
+
 ## Uses today
 
 A smoke alarm holds a source of americium-241. Its alpha rays make the air in a small chamber conduct, and smoke lowers the current. Cobalt-60 sources treat tumours with gamma rays, and hospitals give iodine-131 to treat the thyroid. A doctor plans each dose with @eq:dcy-decay-law, since the activity falls while the source waits in its store.
@@ -26,9 +30,15 @@ Hospitals use transient equilibrium every day. A generator holds molybdenum-99, 
 
 In many countries radon is the second cause of lung cancer after smoking [@who2009]. A test for a house leaves a small detector in a room for days or months. It reports the mean activity of radon per cubic metre of air.
 
+Laboratories now count the carbon-14 atoms themselves with an accelerator mass spectrometer, and a milligram of carbon is enough. Doctors weigh each scan against its dose: by @fig:dcy-doses a CT of the chest gives about as much as three years of natural background.
+
+Hospitals and laboratories check benches, hands and waste with Geiger counters every day. After the accident at Fukushima in 2011, many people bought small counters and published their own records of the background.
+
 ## Other books
 
 Krane treats the decay law, the activity and the three kinds of decay at the level of this chapter [@krane2019]. Eisberg and Resnick give more on the theory of alpha and beta decay [@eisberg1985]. Knoll is the standard book on detectors, and his chapter on counting statistics goes further than @sec:dcy-poisson [@knoll2000]. F2 treats the Poisson law and the $\chi^2$ test as tools of data analysis (@sec:dis-poisson).
+
+A1 uses the same isochron of Patterson for the age of the Sun (@sec:str-energy-source).
 
 ## Talk about it
 
@@ -40,7 +50,11 @@ Krane treats the decay law, the activity and the three kinds of decay at the lev
 - A $\chi^2$ of 12.96 with 10 degrees of freedom does not show for certain that decays are random. What could a $\chi^2$ of 40 have told Rutherford?
 - Radon is a noble gas. Why does that make radon, and not radium, the dangerous link of the uranium series?
 - Ellis and Wooster measured heat, not electrons. Why was a calorimeter the right tool to find where the energy of a beta decay went?
+- Radiocarbon ages count back from 1950, not from today. What happened to the carbon-14 of the air after 1950 that made a fixed year useful?
+- Patterson's isochron assumes that no lead and no uranium came in or went out for thousands of millions of years. What would a meteorite that lost some of its lead do to the line?
+- The simulated record of the lab has a ratio $s^2/\bar{n}$ of 1.17 with the salt. What would you need to decide whether this is chance?
+- Bananas, salt substitute and granite all hold potassium-40 or uranium. Why is it hard to make a dose from them sound large or small to a friend?
 
 ## Where it goes
 
-This chapter named the three rays, set up the decay law and tested the randomness of single decays. It then followed the daughters of a decay down a chain and found the energy of each decay from the masses of AME2020. The next sections use the decay law as a clock. Chapter 8 puts the electrons on orbits around the nucleus. Later volumes treat alpha decay as a tunnel effect and beta decay as an effect of the weak force.
+This chapter named the three rays, set up the decay law and tested the randomness of single decays. It then followed the daughters of a decay down a chain and found the energy of each decay from the masses of AME2020. In @sec:dcy-dating the decay law became a clock for bones, lavas and meteorites, and we set up the units of dose. The lab of @sec:dcy-geiger-lab tested the same Poisson law on the clicks of your own room. Chapter 8 puts the electrons on orbits around the nucleus. Later volumes treat alpha decay as a tunnel effect and beta decay as an effect of the weak force.

@@ -34,6 +34,18 @@ title: Solutions
 3. Two bodies with a total momentum of zero can share a fixed energy in one way only. So each alpha particle gets the same energy. An electron with a spread of energies means that a third body takes the rest in each decay.
 :::
 
+::: answer chk:dcy-dating
+1. The production of carbon-14 has changed over time, so the activity at the start was not always $\qty{0.226}{Bq}$ per gram. And the Libby half-life is 2 percent too short. The curve, measured on tree rings and other samples of known age, corrects both. After 50 000 years only 0.23 percent of the carbon-14 is left, and the background of the counter hides its decays.
+2. Molten lava loses its argon, so the clock starts with no argon-40 when the lava sets. A rock that lost half of its argon shows half the ratio $N_{\mathrm{Ar}}/N_{\mathrm{K}}$. For a young rock that means about half the true age: the basalt of @ex:dcy-imnaha would give $\qty{8.74e6}{yr}$ instead of $\qty{1.744e7}{yr}$.
+3. The irons hold almost no uranium, so their lead has hardly grown since they formed. Their ratios lie close to $a_0$ and $b_0$, the lead at the start, and fix the low end of the line. The stones, with more uranium, have moved far up the line and fix its slope.
+:::
+
+::: answer chk:dcy-lab
+1. The rate is $1200/\qty{3600}{s} = \qty{0.333}{s^{-1}}$. The count has the uncertainty $\sqrt{1200} = 34.6$, so the rate is $(0.333 \pm 0.010)\ \mathrm{s^{-1}}$.
+2. The two counts are independent, so their variances add, and the variance of a difference is the sum of the two variances. The uncertainties themselves add only when the two errors always go the same way.
+3. No. For $m = 100$ the ratio has the spread $\sqrt{2/99} = 0.142$, and 1.25 lies 1.76 spreads above 1. A value this far from 1 comes by chance in about one record in thirteen. Count longer before you decide.
+:::
+
 ## Problems
 
 ::: answer exr:dcy-equations
@@ -207,4 +219,112 @@ By @eq:dcy-q-beta, $Q_{\beta^-} = \qty{3019.89}{keV} - \qty{2863.42}{keV} = \qty
 ::: solution exr:dcy-potassium-branches
 1. For the beta-minus branch, @eq:dcy-q-beta gives $Q = -33535.5 + 34846.4 = \qty{1310.9}{keV}$. For electron capture the atom of potassium-40 turns into an atom of argon-40, and the electron numbers on both sides agree. So $Q = -33535.5 + 35039.9 = \qty{1504.4}{keV}$.
 2. In positron decay the nucleus loses one charge, so the daughter atom must shed one electron of its $Z$ electrons. That electron and the created positron both come out of the mass difference. The atomic masses must therefore differ by more than $2m_ec^2$, and the largest kinetic energy of the positron is $\qty{1504.4}{keV} - \qty{1022.0}{keV} = \qty{482.4}{keV}$. Potassium-40 can emit positrons, and NUBASE2020 lists this branch together with electron capture in 10.72 percent of its decays [@kondev2021].
+:::
+
+::: answer exr:dcy-charcoal
+$\qty{8041}{yr}$, and the conventional age $\qty{7855}{yr}$ BP.
+:::
+
+::: solution exr:dcy-charcoal
+The ratio is $A_0/A = 0.226/0.085 = 2.6588$, and $\ln 2.6588 = 0.97788$. By @eq:dcy-age, $t = (\qty{5700}{yr}/0.693147) \times 0.97788 = \qty{8041}{yr}$. The same formula with 5568 years gives $\qty{7855}{yr}$ BP. The conventional age is 2.3 percent shorter, as the half-lives are.
+:::
+
+::: answer exr:dcy-young-lava
+$\qty{1.72e5}{yr}$.
+:::
+
+::: solution exr:dcy-young-lava
+With $\lambda/\lambda_{\mathrm{e}} = 5.543/0.581 = 9.540$, @eq:dcy-kar-age gives $t = \ln(1 + 9.540 \times 10^{-5})/\qty{5.543e-10}{yr^{-1}} = \qty{1.721e5}{yr}$.
+:::
+
+::: answer exr:dcy-kar-short
+The short form gives $\qty{1.752e7}{yr}$ against $\qty{1.744e7}{yr}$, so it is 0.5 percent too large.
+:::
+
+::: solution exr:dcy-kar-short
+Write $x = (\lambda/\lambda_{\mathrm{e}})(N_{\mathrm{Ar}}/N_{\mathrm{K}})$. When $\lambda t \ll 1$, $x$ is small too, and $\ln(1 + x) \approx x$. Then $t \approx x/\lambda = N_{\mathrm{Ar}}/(\lambda_{\mathrm{e}} N_{\mathrm{K}})$. In a short time the potassium hardly decreases, so argon builds up at the steady rate $\lambda_{\mathrm{e}} N_{\mathrm{K}}$. For the basalt, $N_{\mathrm{Ar}}/N_{\mathrm{K}} = 1.0179 \times 10^{-3}$, and the short form gives $1.0179 \times 10^{-3}/\qty{5.81e-11}{yr^{-1}} = \qty{1.752e7}{yr}$. The full formula gives $\qty{1.744e7}{yr}$, so the short form is 0.5 percent too large, because $x = 0.0097$ is small but not zero.
+:::
+
+::: answer exr:dcy-patterson-slope
+$t = \qty{4.557e9}{yr}$.
+:::
+
+::: solution exr:dcy-patterson-slope
+Call the right side of @eq:dcy-isochron $f(t)$, with $\lambda_{235} = \qty{9.72e-10}{yr^{-1}}$ and $\lambda_{238} = \qty{1.537e-10}{yr^{-1}}$. Then $f(\qty{4.55e9}{yr}) = 0.5900$ and $f(\qty{4.56e9}{yr}) = 0.5940$. The slope 0.5927 lies between them, and halving the interval a few more times gives $t = \qty{4.557e9}{yr}$. Patterson's paper gives $(4.55 \pm 0.07) \times 10^{9}$ years.
+:::
+
+::: answer exr:dcy-background-energy
+$\qty{0.168}{J}$.
+:::
+
+::: solution exr:dcy-background-energy
+For gamma rays $w_R = 1$, and for a dose spread evenly through the body the effective dose equals the equivalent dose. So $D = \qty{2.4}{mGy} = \qty{2.4e-3}{J/kg}$, and the body absorbs $\qty{2.4e-3}{J/kg} \times \qty{70}{kg} = \qty{0.168}{J}$ in the year. That is the energy needed to lift an apple of $\qty{100}{g}$ by $\qty{17}{cm}$. So little energy can still do harm, because each ray leaves its energy in a few molecules and can break them.
+:::
+
+::: answer exr:dcy-alpha-weight
+$\qty{20}{mSv}$; $\qty{20}{mGy}$ of gamma rays.
+:::
+
+::: solution exr:dcy-alpha-weight
+With $w_R = 20$ for alpha particles, $H = 20 \times \qty{1}{mGy} = \qty{20}{mSv}$. Gamma rays have $w_R = 1$, so they need an absorbed dose of $\qty{20}{mGy}$ for the same equivalent dose.
+:::
+
+::: answer exr:dcy-c14-inventory
+About $2.2 \times 10^{30}$ atoms, or 50 tonnes.
+:::
+
+::: hint exr:dcy-c14-inventory
+Take the production and the decay to balance. In that steady state the number of atoms made each second equals the activity $\lambda N$.
+:::
+
+::: solution exr:dcy-c14-inventory
+The Earth, with the radius $\qty{6371}{km}$, has the area $4\pi R^2 = \qty{5.10e18}{cm^2}$. So it makes $P = 1.64 \times 5.10 \times 10^{18} = \qty{8.37e18}{s^{-1}}$ atoms of carbon-14 each second. In the steady state $\lambda N = P$, so $N = P\tau$ with the mean life $\tau = \qty{5700}{yr}/0.693147 = \qty{8223}{yr} = \qty{2.595e11}{s}$. That gives $N = 2.17 \times 10^{30}$ atoms. With the molar mass $\qty{14.003}{g/mol}$ their mass is $\qty{5.05e7}{g}$, about 50 tonnes.
+:::
+
+::: answer exr:dcy-lab-time
+About $\qty{26000}{s}$, or 7.2 hours.
+:::
+
+::: solution exr:dcy-lab-time
+A count $N$ has the relative uncertainty $\sqrt{N}/N = 1/\sqrt{N}$. For 1 percent you need $N = 10\,000$ counts. At $\qty{0.384}{s^{-1}}$ they take $10\,000/0.384 = \qty{26042}{s}$, which is 7.23 hours.
+:::
+
+::: answer exr:dcy-lab-dead-time
+$\qty{556}{s^{-1}}$; the tube loses 10 percent of the pulses.
+:::
+
+::: solution exr:dcy-lab-dead-time
+In a long time $T$ the tube counts $R_\mathrm{c}T$ pulses and is dead for $R_\mathrm{c}T\tau_\mathrm{d}$ of the time. It is alive for $T(1 - R_\mathrm{c}\tau_\mathrm{d})$, and in that time the true rate gives $RT(1 - R_\mathrm{c}\tau_\mathrm{d})$ counts. These are the counted pulses, so $R(1 - R_\mathrm{c}\tau_\mathrm{d}) = R_\mathrm{c}$. Solved for $R_\mathrm{c}$, this is $R_\mathrm{c} = R/(1 + R\tau_\mathrm{d})$. Solved for $R$, it is $R = R_\mathrm{c}/(1 - R_\mathrm{c}\tau_\mathrm{d})$. With $R_\mathrm{c}\tau_\mathrm{d} = 500 \times 0.0002 = 0.1$, $R = 500/0.9 = \qty{555.6}{s^{-1}}$. At the $\qty{0.73}{s^{-1}}$ of the lab the loss is only $R_\mathrm{c}\tau_\mathrm{d} = 1.5 \times 10^{-4}$.
+:::
+
+::: answer exr:dcy-lab-lite-salt
+About $\qty{2200}{Bq}$, and an extra rate of $\qty{0.23}{s^{-1}}$.
+:::
+
+::: solution exr:dcy-lab-lite-salt
+The salt holds $0.66 \times \qty{200}{g} = \qty{132}{g}$ of KCl. By @eq:dcy-kcl-activity its activity is $132 \times \qty{16.634}{Bq} = \qty{2196}{Bq}$. The sample record gave $\varepsilon = 0.3433/3327 = 1.032 \times 10^{-4}$. So the extra rate is about $1.032 \times 10^{-4} \times \qty{2196}{s^{-1}} = \qty{0.227}{s^{-1}}$. This holds if the salt fills the dish to the same depth and has the same density, so that the tube sees the same layer.
+:::
+
+::: answer exr:dcy-lab-1910-ratio
+Mean 3.872, variance 3.696, ratio 0.955; the ratio lies 1.6 spreads below 1.
+:::
+
+::: solution exr:dcy-lab-1910-ratio
+The 2608 intervals hold 10 097 particles, so $\bar{n} = 10\,097/2608 = 3.8715$. The sum of $(k - \bar{n})^2$ over the classes, weighted by their numbers of intervals, is 9636.0. Divided by $m - 1 = 2607$ this gives $s^2 = 3.6962$. The ratio is $s^2/\bar{n} = 0.9547$. Its spread is $\sqrt{2/2607} = 0.0277$, so the ratio lies $(1 - 0.9547)/0.0277 = 1.6$ spreads below 1. A value this far from 1 comes by chance in about one record in ten, so the counts of 1910 agree with the Poisson law.
+:::
+
+::: answer exr:dcy-old-radon
+0.166 in both cases.
+:::
+
+::: solution exr:dcy-old-radon
+A nucleus survives one day with the probability $2^{-1/3.8215} = 0.8341$, so it decays within the day with the probability $0.1659$. The law has no memory (@sec:dcy-decay-law), so the nucleus that has lived 10 days has the same probability, 0.1659.
+:::
+
+::: answer exr:dcy-two-grams
+$\qty{1.24e4}{Bq}$, about three million times smaller.
+:::
+
+::: solution exr:dcy-two-grams
+The decay constant is $\lambda = 0.693147/(\qty{4.468e9}{yr} \times \qty{3.1557e7}{s/yr}) = \qty{4.916e-18}{s^{-1}}$. One gram holds $N = 6.02214 \times 10^{23}/238.051 = 2.5298 \times 10^{21}$ nuclei. So $A = \lambda N = \qty{1.244e4}{Bq}$. The ratio to the $\qty{3.658e10}{Bq}$ of radium is $2.94 \times 10^{6}$.
 :::

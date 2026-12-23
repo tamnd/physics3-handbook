@@ -39,4 +39,4 @@ def geiger_nuttall(c):
     g.curve(lambda x: B0 + B1 * x, (-8 - B0) / B1, 0.445, color="series1")
     for a, x, y in zip(AS, X, Y, strict=True):
         g.point(x, y, color="ink", r=1.8)
-        c.label(g(x, y), rf"{{}}^{{{a}}}\mathrm{{Po}}", pos="above left" if a != 208 else "below right")
+        c.label(g(x, y), rf"{{}}^{{{a}}}\mathrm{{Po}}", pos="below right" if a in (208, 216, 218) else "above left")

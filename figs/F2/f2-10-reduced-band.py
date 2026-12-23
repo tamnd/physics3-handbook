@@ -40,6 +40,6 @@ def reduced_band(c):
     p, d = f(PE_NU, PE_RED), 0.05
     c.segment(p + (-d, -d), p + (d, d), color="ink", width=style.VECTOR)
     c.segment(p + (-d, d), p + (d, -d), color="ink", width=style.VECTOR)
-    c.label(p + (d, 0), r"\text{pendulum}", pos="right", gap=3)
+    c.label(f(PE_NU + 1.5, 0.64), r"\text{pendulum}", pos="right", gap=0)
     c.label(f(30, RD_HI[29]), r"95\%", pos="above", gap=3)
     c.label(f(X1, RD_MED[-1]), r"\text{median}", pos="right", gap=4)

@@ -1,0 +1,4 @@
+# The labels of figs/A1/a1-10-exr-trumpler.py in Vietnamese.
+'true diameter': 'đường kính thật'
+'model clusters': 'các cụm mô hình'
+'A graph of 40 model clusters, not measurements. The horizontal axis is the distance with the dust left out, from 0 to 7 kiloparsecs; the vertical axis is the diameter worked out from that distance, from 0 to 14 parsecs. A dashed horizontal line marks the true diameter of 4 parsecs. The dots start near 4 parsecs for the near clusters and rise, steeply at first and then more slowly, to about 10 parsecs near 7 kiloparsecs.': 'Đồ thị của 40 cụm sao mô hình, không phải số đo. Trục ngang là khoảng cách khi bỏ qua bụi, từ 0 đến 7 kiloparsec; trục đứng là đường kính tính từ khoảng cách đó, từ 0 đến 14 parsec. Một đường nằm ngang nét đứt đánh dấu đường kính thật 4 parsec. Các chấm bắt đầu gần 4 parsec với các cụm gần và tăng lên, lúc đầu nhanh rồi chậm dần, tới khoảng 10 parsec ở gần 7 kiloparsec.'

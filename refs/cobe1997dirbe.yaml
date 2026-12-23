@@ -1,0 +1,10 @@
+key: cobe1997dirbe
+type: web
+authors: [COBE Team]
+title: "COBE DIRBE Zodi-Subtracted Mission Average (ZSMA) maps"
+publisher: NASA LAMBDA
+url: https://lambda.gsfc.nasa.gov/product/cobe/c_zsma.html
+year: 1997
+accessed: 2026-12-23
+open: true
+note: "The whole sky from the Diffuse Infrared Background Experiment on COBE in ten bands from 1.25 to 240 microns, averaged over the cryogenic mission (11 December 1989 to 21 September 1990) after the zodiacal light is taken away; FITS tables of 393216 pixels of 0.32 degrees, version Pass 3B, files of 29 May 1997, described in the COBE/DIRBE Explanatory Supplement (ed. M. G. Hauser, T. Kelsall, D. Leisawitz and J. Weiland, COBE Ref. Pub. No. 97-A). SkyView gives the resolution as about 0.75 degrees and the copyright as public domain (https://skyview.gsfc.nasa.gov/current/cgi/survey.pl, COBEZSMA). The data set milky-way-images of A1 Chapter 10 puts the 2.2 micron map on the grid of eso0932a."

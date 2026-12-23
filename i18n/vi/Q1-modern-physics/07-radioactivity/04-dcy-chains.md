@@ -1,7 +1,7 @@
 ---
 title: Chuỗi phân rã và cân bằng
 source: content/Q1-modern-physics/07-radioactivity/04-dcy-chains.md
-source_hash: "2747a30e"
+source_hash: "041048f5"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Có một mắt xích của họ phóng xạ này khác hẳn các mắt xích c
 Radon vào nhà như thế nào, hình phác không theo tỉ lệ. Khí này bốc lên từ radi trong lòng đất và đi vào ở những chỗ sàn nhà hở. Các hạt nhân con sống ngắn của nó là kim loại, bám vào bụi trong không khí của căn phòng.
 :::
 
-Bản thân radon được hít vào rồi phần lớn lại được thở ra. Các hạt nhân con của nó, poloni 218, chì 214, bitmut 214 và poloni 214, thì khác. Chúng là kim loại, bám vào bụi và vào niêm mạc phổi, rồi phân rã ngay tại đó trong vòng một giờ. Hai trong số chúng bắn hạt alpha vào các tế bào phổi. Tổ chức Y tế Thế giới khuyến nghị mức tham chiếu $\qty{100}{Bq/m^3}$ cho radon trong nhà ở [@who2009]. Mức này ứng với rất ít nguyên tử: $N = A/\lambda = \qty{100}{Bq} \times \qty{3.8215}{d} \times \qty{86400}{s/d}/0{,}693147 = 4{,}8 \times 10^{7}$ nguyên tử radon trong một mét khối không khí. Một quạt hút tốt đặt dưới sàn đưa được phần lớn các ngôi nhà xuống dưới mức này. Mục 6 so sánh liều do radon với các liều khác trong đời sống hằng ngày.
+Bản thân radon được hít vào rồi phần lớn lại được thở ra. Các hạt nhân con của nó, poloni 218, chì 214, bitmut 214 và poloni 214, thì khác. Chúng là kim loại, bám vào bụi và vào niêm mạc phổi, rồi phân rã ngay tại đó trong vòng một giờ. Hai trong số chúng bắn hạt alpha vào các tế bào phổi. Tổ chức Y tế Thế giới khuyến nghị mức tham chiếu $\qty{100}{Bq/m^3}$ cho radon trong nhà ở [@who2009]. Mức này ứng với rất ít nguyên tử: $N = A/\lambda = \qty{100}{Bq} \times \qty{3.8215}{d} \times \qty{86400}{s/d}/0{,}693147 = 4{,}8 \times 10^{7}$ nguyên tử radon trong một mét khối không khí. Một quạt hút tốt đặt dưới sàn đưa được phần lớn các ngôi nhà xuống dưới mức này. @sec:dcy-dating so sánh liều do radon với các liều khác trong đời sống hằng ngày.
 
 ::: check chk:dcy-chains
 1. Ở cân bằng thế kỉ, vì sao độ phóng xạ của hạt nhân mẹ và hạt nhân con bằng nhau, trong khi số hạt nhân của chúng thì không?

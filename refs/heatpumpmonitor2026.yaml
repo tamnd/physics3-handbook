@@ -1,0 +1,10 @@
+key: heatpumpmonitor2026
+type: web
+authors: [Open Energy Monitor]
+title: "HeatpumpMonitor.org: an open database of heat pump performance"
+publisher: Open Energy Monitor
+year: 2026
+url: "https://heatpumpmonitor.org/"
+accessed: 2026-12-23
+open: true
+note: "An open list of heat pumps in homes, most of them in Britain, each with a meter of the electricity in and a meter of the heat out, and the readings published every day. The owners join by choice. T1 Chapter 9 takes the year from 1 December 2025 to 30 November 2026 for 421 systems, and the daily readings of system 372, as data/T1/heatpumpmonitor. The data are under the licence CC BY 4.0."

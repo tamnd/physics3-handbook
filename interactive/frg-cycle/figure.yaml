@@ -1,0 +1,66 @@
+# T1, chapter 9, fig:frg-cycle. The ideal vapour-compression cycle of isobutane on a T-s diagram
+# (sec:frg-vapour-compression), from the NIST saturation table. The sliders set the evaporator and the condenser in
+# steps of 5 °C, the steps of the table. At the start values, -25 °C and 40 °C, it is the cycle of tbl:frg-states,
+# ex:frg-isobutane and the still picture figs/T1/t1-09-cycle.py (b).
+inputs:
+  - key: tc
+    label:
+      en: "Evaporator, <var>T</var><sub>c</sub> (°C)"
+      vi: "Dàn bay hơi, <var>T</var><sub>c</sub> (°C)"
+    min: -30
+    max: 0
+    step: 5
+    start: -25
+  - key: th
+    label:
+      en: "Condenser, <var>T</var><sub>h</sub> (°C)"
+      vi: "Dàn ngưng tụ, <var>T</var><sub>h</sub> (°C)"
+    min: 30
+    max: 60
+    step: 5
+    start: 40
+readout:
+  - key: qc
+    label:
+      en: "Heat taken from the box"
+      vi: "Nhiệt lấy từ khoang tủ"
+    unit: "kJ/kg"
+    digits: 1
+  - key: w
+    label:
+      en: "Work of the compressor"
+      vi: "Công của máy nén"
+    unit: "kJ/kg"
+    digits: 1
+  - key: k
+    label:
+      en: "Coefficient of the cycle"
+      vi: "Hệ số của chu trình"
+    unit: ""
+    digits: 2
+  - key: carnot
+    label:
+      en: "Carnot limit"
+      vi: "Giới hạn Carnot"
+    unit: ""
+    digits: 2
+  - key: x4
+    label:
+      en: "Vapour fraction after the throttle"
+      vi: "Tỉ lệ hơi sau van tiết lưu"
+    unit: ""
+    digits: 2
+say:
+  cycle:
+    en: "Each kilogram takes {qc} kJ from the box for {w} kJ of work, so the cycle reaches {share} % of the Carnot limit. The rest is lost in the throttle and in the hot vapour."
+    vi: "Mỗi kilôgam lấy {qc} kJ từ khoang tủ với {w} kJ công, nên chu trình đạt {share} % giới hạn Carnot. Phần còn lại mất ở van tiết lưu và ở hơi nóng."
+checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
+  # tbl:frg-states and ex:frg-isobutane
+  - in: {}
+    out: {qc: 224.71000000000004, w: 81.70568154402895, k: 2.750237140839588, carnot: 3.8176923076923095, x4: 0.403255789250053, share: 72, say: cycle}
+  # chk:frg-vapour-compression: the throttle from 30 °C to -10 °C
+  - in: {tc: -10, th: 30}
+    out: {x4: 0.2581355046351058, k: 5.48673484469507}
+  - in: {tc: -30, th: 60}
+    out: {k: 1.527518748239802}

@@ -1,0 +1,11 @@
+key: feistel2006
+type: article
+authors: [Rainer Feistel, Wolfgang Wagner]
+title: "A New Equation of State for H2O Ice Ih"
+journal: Journal of Physical and Chemical Reference Data
+volume: 35
+year: 2006
+pages: 1021-1047
+doi: 10.1063/1.2183324
+open: false
+note: "Gives the melting enthalpy 333.43 kJ/kg and the melting entropy 1220.67 J/(kg K) of ice at normal pressure, and the melting point 273.152519 K. The reference values of the ice lab of T1 Chapter 8."

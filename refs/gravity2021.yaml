@@ -1,0 +1,12 @@
+key: gravity2021
+type: article
+authors: [GRAVITY Collaboration, R. Abuter, others]
+title: "Improved GRAVITY astrometric accuracy from modeling optical aberrations"
+journal: Astronomy & Astrophysics
+volume: 647
+year: 2021
+pages: A59
+doi: 10.1051/0004-6361/202040208
+url: https://arxiv.org/abs/2101.12098
+open: true
+note: The distance to Sgr A* after a correction for optical aberrations, R0 = 8275 +- 9 (stat) +- 33 (sys) pc. A1 Chapter 10 quotes it among the values of R0.

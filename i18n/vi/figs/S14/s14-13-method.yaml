@@ -1,0 +1,12 @@
+# The labels of figs/S14/s14-13-method.py in Vietnamese.
+'1 the bodies': '1 các vật'
+'2 the diagrams': '2 các giản đồ lực'
+'3 the axes': '3 các trục'
+'4 the second law': '4 định luật II'
+'5 the link': '5 mối liên hệ'
+'6 solve': '6 giải'
+'7 check': '7 kiểm tra'
+'units': 'đơn vị'
+'limiting cases': 'các trường hợp giới hạn'
+'$= 2.19\,\mathrm{m/s^2}$': '$= 2{,}19\,\mathrm{m/s^2}$'
+'A flow chart of seven boxes in two rows, joined by arrows. Row one: 1 the bodies, 2 the diagrams, 3 the axes, 4 the second law. Row two: 5 the link, 6 solve, 7 check. Under each box, what the step gives for a bucket on a rope. Under 1, a bucket hangs from a rope over a pulley, with a dashed circle round the bucket. Under 2, a dot with an arrow up marked F T and a shorter arrow down marked m g. Under 3, an arrow up marked plus, beside a thin arrow up marked a. Under 4, the equation F T minus m g equals m a. Under 5, F T equals F equals 60 N. Under 6, a equals F T minus m g, over m, equals 2.19 metres per second squared. Under 7, the units N per kg equal metres per second squared, and two limiting cases: F T equals m g gives a equals 0, and F T equals 0 gives a equals minus g.': 'Một sơ đồ khối gồm bảy ô trên hai hàng, nối với nhau bằng các mũi tên. Hàng một: 1 các vật, 2 các giản đồ lực, 3 các trục, 4 định luật II. Hàng hai: 5 mối liên hệ, 6 giải, 7 kiểm tra. Dưới mỗi ô là kết quả của bước đó cho một cái xô treo trên dây. Dưới ô 1, một cái xô treo vào một sợi dây vắt qua ròng rọc, với một đường tròn nét đứt bao quanh cái xô. Dưới ô 2, một chấm với một mũi tên hướng lên ghi F T và một mũi tên ngắn hơn hướng xuống ghi m g. Dưới ô 3, một mũi tên hướng lên ghi dấu cộng, bên cạnh một mũi tên mảnh hướng lên ghi a. Dưới ô 4, phương trình F T trừ m g bằng m a. Dưới ô 5, F T bằng F bằng 60 N. Dưới ô 6, a bằng F T trừ m g, chia cho m, bằng 2,19 mét trên giây bình phương. Dưới ô 7, đơn vị N trên kg bằng mét trên giây bình phương, và hai trường hợp giới hạn: F T bằng m g cho a bằng 0, và F T bằng 0 cho a bằng âm g.'

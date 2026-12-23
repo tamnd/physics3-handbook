@@ -6,7 +6,7 @@ Why does a pluck on a string run away and keep its shape, when a hot spot stays 
 
 ## The string
 
-Where does the second derivative in time come from? Let a string with the mass per length $\mu$ be stretched with the tension $F_\mathrm{T}$, and let $u(x, t)$ be its small sideways displacement. We write $F_\mathrm{T}$ for the tension, as M2 does, because $T$ is a temperature in this chapter. Take the piece between $x$ and $x + \Delta x$ (@fig:pde-string). For small slopes the tension has the same size along the string. Its sideways part at a point is $F_\mathrm{T}$ times the slope $\partial u/\partial x$ there. The piece feels the difference of the pulls at its two ends, so Newton's law reads
+The second derivative in time comes from Newton's law. Let a string with the mass per length $\mu$ be stretched with the tension $F_\mathrm{T}$, and let $u(x, t)$ be its small sideways displacement. We write $F_\mathrm{T}$ for the tension, as M2 does, because $T$ is a temperature in this chapter. Take the piece between $x$ and $x + \Delta x$ (@fig:pde-string). For small slopes the tension has the same size along the string. Its sideways part at a point is $F_\mathrm{T}$ times the slope $\partial u/\partial x$ there. The piece feels the difference of the pulls at its two ends, so Newton's law reads
 $$ \mu\,\Delta x\,\frac{\partial^2 u}{\partial t^2} = F_\mathrm{T}\,\frac{\partial u}{\partial x}(x + \Delta x, t) - F_\mathrm{T}\,\frac{\partial u}{\partial x}(x, t) . $$
 Divide by $\Delta x$ and let the piece shrink. Then
 $$ \frac{\partial^2 u}{\partial t^2} = c^2\,\frac{\partial^2 u}{\partial x^2} , \qquad c = \sqrt{\frac{F_\mathrm{T}}{\mu}} , $$ {#eq:pde-wave}
@@ -32,7 +32,7 @@ By @eq:pde-wave the tension is $F_\mathrm{T} = \mu c^2 = \qty{3.9777e-4}{kg/m}\t
 
 ## d'Alembert's solution
 
-Which shapes solve @eq:pde-wave? Any shape that moves at the speed $c$ does. Let $u = f(x - ct)$. By the chain rule, $\partial^2 u/\partial t^2 = c^2 f''$ and $\partial^2 u/\partial x^2 = f''$, so the equation holds for every $f$ with two derivatives. A shape $g(x + ct)$ moving to the left works too, and so does the sum. In fact every solution has this form,
+Any shape that moves at the speed $c$ solves @eq:pde-wave. Let $u = f(x - ct)$. By the chain rule, $\partial^2 u/\partial t^2 = c^2 f''$ and $\partial^2 u/\partial x^2 = f''$, so the equation holds for every $f$ with two derivatives. A shape $g(x + ct)$ moving to the left works too, and so does the sum. In fact every solution has this form,
 $$ u(x, t) = f(x - ct) + g(x + ct) , $$ {#eq:pde-dalembert-general}
 as d'Alembert found in 1747 [@dalembert1747]. Let the string start with the shape $u_0(x)$ and the velocity $u_1(x)$. Fitting $f$ and $g$ to these, as M2, Chapter 6 does, gives
 $$ u(x, t) = \tfrac{1}{2}\bigl[u_0(x - ct) + u_0(x + ct)\bigr] + \frac{1}{2c}\int_{x - ct}^{x + ct} u_1(s)\,\mathrm{d}s . $$ {#eq:pde-dalembert}
@@ -45,7 +45,7 @@ A bump \qty{2.0}{mm} high and \qty{1.5}{cm} wide, held still at the middle of th
 
 ## Two kinds of motion
 
-How do the two motions differ? Set the two equations side by side, as in @fig:pde-xt. A bump on the copper rod stays centred where it was. Its width grows as $\sqrt{t}$, fast at first and then slower and slower, and its height falls. The halves of the bump on the string keep their height and their width, and they move at the speed $c$ for ever. A wave carries a shape and a signal, which arrives at a definite time. Diffusion carries no shape. A little heat arrives at every distance at once, and the bulk of it arrives late.
+The two motions differ most plainly when the two equations stand side by side, as in @fig:pde-xt. A bump on the copper rod stays centred where it was. Its width grows as $\sqrt{t}$, fast at first and then slower and slower, and its height falls. The halves of the bump on the string keep their height and their width, and they move at the speed $c$ for ever. A wave carries a shape and a signal, which arrives at a definite time. Diffusion carries no shape. A little heat arrives at every distance at once, and the bulk of it arrives late.
 
 ::: figure fig:pde-xt {fig=f4-06-xt width=1}
 The two kinds of motion in the plane of $x$ and $t$. (a) Heat on the copper rod of @fig:pde-profiles. The band within one width $\sigma$ of the centre (dark) and within two widths (light) widens as $\sqrt{t}$. (b) The bump on the guitar string of @fig:pde-dalembert: two bands of fixed width run along the lines $x = \pm ct$.
@@ -53,7 +53,7 @@ The two kinds of motion in the plane of $x$ and $t$. (a) Heat on the copper rod 
 
 ## Sound in a pipe
 
-Does the air in a pipe obey the same equation as a string? It does, for small changes of pressure. Let $p$ be the small change of pressure and $v$ the speed of the air along the pipe. Newton's law on a slab of air of density $\rho_0$ gives $\rho_0\,\partial v/\partial t = -\partial p/\partial x$. Air that flows apart lowers the pressure. For a fast compression without heat flow, $\partial p/\partial t = -\gamma p_0\,\partial v/\partial x$, with the ratio of the specific heats $\gamma$ and the mean pressure $p_0$. Differentiate the first in $x$ and the second in $t$, and $v$ drops out:
+The air in a pipe obeys the same equation as a string, for small changes of pressure. Let $p$ be the small change of pressure and $v$ the speed of the air along the pipe. Newton's law on a slab of air of density $\rho_0$ gives $\rho_0\,\partial v/\partial t = -\partial p/\partial x$. Air that flows apart lowers the pressure. For a fast compression without heat flow, $\partial p/\partial t = -\gamma p_0\,\partial v/\partial x$, with the ratio of the specific heats $\gamma$ and the mean pressure $p_0$. Differentiate the first in $x$ and the second in $t$, and $v$ drops out:
 $$ \frac{\partial^2 p}{\partial t^2} = c^2\,\frac{\partial^2 p}{\partial x^2} , \qquad c = \sqrt{\frac{\gamma p_0}{\rho_0}} . $$ {#eq:pde-sound}
 Dry air at \qty{20}{°C} has $\gamma = 1.400$, $p_0 = \qty{101325}{Pa}$ and $\rho_0 = \qty{1.204}{kg/m^3}$, so $c = \qty{343.25}{m/s}$.
 

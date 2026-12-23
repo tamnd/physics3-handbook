@@ -4812,6 +4812,61 @@
   dim: M L^2 T^-2
   unit: J
   home: Q1/07-radioactivity
+- symbol: 'D'
+  name: absorbed dose
+  dim: L^2 T^-2
+  unit: Gy
+  home: Q1/07-radioactivity
+- symbol: 'H'
+  name: equivalent dose
+  dim: L^2 T^-2
+  unit: Sv
+  home: Q1/07-radioactivity
+- symbol: 'w_R'
+  name: radiation weighting factor
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: 'a_0'
+  name: ratio of lead-206 to lead-204 at the start
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: 'b_0'
+  name: ratio of lead-207 to lead-204 at the start
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: '\bar{n}'
+  name: mean number of counts in an interval of a record
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: '\varepsilon'
+  name: efficiency of a counter
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: 'R_\mathrm{b}'
+  name: count rate of the background
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: 'R_\mathrm{s}'
+  name: count rate of the salt with the background
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: 'R_\mathrm{c}'
+  name: counted rate of a counter with a dead time
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: 'A_\mathrm{KCl}'
+  name: activity per gram of potassium chloride
+  dim: M^-1 T^-1
+  unit: Bq/kg
+  home: Q1/07-radioactivity
 
 # T1 Thermal Physics
 - symbol: T
@@ -5800,7 +5855,7 @@
   unit: N
   home: F4/06-pde
 - symbol: d
-  name: diameter of a string
+  name: diameter of a string; also the thermal skin depth of a periodic wave of heat
   dim: L
   unit: m
   home: F4/06-pde
@@ -5828,6 +5883,31 @@
   name: heat transfer coefficient of a face
   dim: M T^-3 Θ^-1
   unit: W/(m^2 K)
+  home: F4/06-pde
+- symbol: G
+  name: heat kernel, the profile of a unit point release
+  dim: L^-1
+  unit: 1/m
+  home: F4/06-pde
+- symbol: '\omega'
+  name: angular frequency of the swing of the surface temperature
+  dim: T^-1
+  unit: 1/s
+  home: F4/06-pde
+- symbol: 'A_0'
+  name: swing of the surface temperature, half the range from the coldest to the warmest
+  dim: Θ
+  unit: K
+  home: F4/06-pde
+- symbol: 'r'
+  name: ratio of the time step to the time in which heat crosses one grid cell
+  dim: 1
+  unit: 1
+  home: F4/06-pde
+- symbol: 'g'
+  name: factor by which one time step multiplies a pattern on a grid
+  dim: 1
+  unit: 1
   home: F4/06-pde
 - symbol: 'T_\mathrm{a}'
   name: temperature of the air beyond a face

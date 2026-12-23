@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.94pt" height="164.41pt" viewBox="0 0 279.94 164.41">
 <!-- figure q1-07-tritium-spectrum from figs/Q1/q1-07-tritium-spectrum.py, function tritium; fig:dcy-tritium-spectrum -->
-<metadata id="m3-figure">{"name": "q1-07-tritium-spectrum", "source": "figs/Q1/q1-07-tritium-spectrum.py", "function": "tritium", "labels": ["fig:dcy-tritium-spectrum"], "sha256": "cc589e58dd0c2b292759b876cb0bcae83f3ed0f1c98dbef9a21b9597d0ca26d2", "alt": "A plot of the number of electrons per keV, in arbitrary units, against the kinetic energy of the electron from 0 to 20 keV. A smooth curve starts at 0.8 of its peak at zero energy and rises to a peak near 2.5 keV. It falls to zero at 18.6 keV, which is marked as the end point Q. A dashed vertical line at 5.7 keV is labelled mean. A vertical arrow at 18.6 keV is labelled one line without a neutrino."}</metadata>
+<metadata id="m3-figure">{"name": "q1-07-tritium-spectrum", "source": "figs/Q1/q1-07-tritium-spectrum.py", "function": "tritium", "labels": ["fig:dcy-tritium-spectrum"], "sha256": "720c0a36a4454d65ec75be0c3930b888eed7af2e822367924f5ad5429832df0a", "alt": "A plot of the number of electrons per keV, in arbitrary units, against the kinetic energy of the electron from 0 to 20 keV. A smooth curve starts at 0.8 of its peak at zero energy and rises to a peak near 2.5 keV. It falls to zero at 18.6 keV, which is marked as the end point Q. A dashed vertical line at 5.7 keV is labelled mean. A vertical arrow at 18.6 keV is labelled one line without a neutrino."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -177,6 +177,7 @@
 <use xlink:href="#glyph-2-5" x="92.498" y="124.61"/>
 <use xlink:href="#glyph-2-6" x="96.581" y="124.61"/>
 </g>
+<path fill="#ffffff" fill-opacity="0.85" d="M 210.56 32.66 L 109.3 32.66 C 108.75 32.66 108.31 33.1 108.31 33.65 L 108.31 41 C 108.31 41.54 108.75 41.99 109.3 41.99 L 210.56 41.99 C 211.11 41.99 211.55 41.54 211.55 41 L 211.55 33.65 C 211.55 33.1 211.11 32.66 210.56 32.66 Z M 210.56 32.66 "/>
 <g fill="#b45309">
 <use xlink:href="#glyph-2-7" x="109.8" y="40.383"/>
 <use xlink:href="#glyph-2-6" x="114.303" y="40.383"/>
