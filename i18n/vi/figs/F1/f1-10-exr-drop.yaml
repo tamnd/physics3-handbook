@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-10-exr-drop.py in Vietnamese.
+'$t$ (s)': '$t$ (s)'
+'$R$ (mm)': '$R$ (mm)'
+'made-up readings': 'số đọc giả định'
+'A graph on log axes of the radius R of a drop in millimetres, from 2 to 5 up, against the time t in seconds, from 5 to 5000 across, marked made-up readings. Six dots at 10, 30, 100, 300, 1000 and 3000 s rise slowly along a straight line from 2.27 mm to 4.01 mm.': 'Đồ thị trên các trục logarit của bán kính R của một giọt tính bằng milimét, từ 2 đến 5 theo chiều dọc, theo thời gian t tính bằng giây, từ 5 đến 5000 theo chiều ngang, đánh dấu số đọc giả định. Sáu chấm tại 10, 30, 100, 300, 1000 và 3000 s đi lên chậm dọc theo một đường thẳng, từ 2,27 mm tới 4,01 mm.'

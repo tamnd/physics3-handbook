@@ -1,0 +1,59 @@
+# F4, chapter 7, fig:sep-energy. A string pulled aside at d and let go from rest. Mode n holds the share
+# sin^2(n pi d/L)/n^2 divided by pi^2 (d/L)(1 - d/L)/2 of the work of the pluck. The reader sets d/L. Computed from
+# the formula, not simulated. At the start, d = 0.2 L, the figure is the still picture figs/F4/f4-07-energy.py.
+inputs:
+  - key: d
+    label:
+      en: "Place of the pluck, <var>d</var>/<var>L</var>"
+      vi: "Chỗ gảy, <var>d</var>/<var>L</var>"
+    min: 0.02
+    max: 0.5
+    step: 0.01
+    start: 0.2
+readout:
+  - key: s1
+    label:
+      en: "share of mode 1"
+      vi: "phần của mode 1"
+    unit: "%"
+    digits: 3
+  - key: s3
+    label:
+      en: "share of mode 3"
+      vi: "phần của mode 3"
+    unit: "%"
+    digits: 3
+  - key: ratio
+    label:
+      en: "amplitude ratio, <var>A</var><sub>3</sub>/<var>A</var><sub>1</sub>"
+      vi: "tỉ số biên độ, <var>A</var><sub>3</sub>/<var>A</var><sub>1</sub>"
+    unit: ""
+    digits: 4
+  - key: gone
+    label:
+      en: "lowest missing mode (0 if none up to 12)"
+      vi: "mode thấp nhất bị thiếu (0 nếu không có tới mode 12)"
+    unit: ""
+    digits: 0
+say:
+  spread:
+    en: "Computed from the formula. Mode 1 holds {s1} % of the energy and mode 3 holds {s3} %. The nearer the pluck is to an end, the more energy goes into the high modes."
+    vi: "Tính từ công thức. Mode 1 giữ {s1} % năng lượng và mode 3 giữ {s3} %. Chỗ gảy càng gần một đầu thì càng nhiều năng lượng đi vào các mode cao."
+  node:
+    en: "Computed from the formula. Mode {gone} has a node at the place of the pluck, so it gets no energy, and nor do its multiples. Mode 1 holds {s1} %."
+    vi: "Tính từ công thức. Mode {gone} có một nút ngay chỗ gảy, nên nó không nhận năng lượng, các bội của nó cũng vậy. Mode 1 giữ {s1} %."
+# d = 0.2: 43.757 % in mode 1, 12.729 % in mode 3, A3/A1 = 0.17978, mode 5 missing. d = 0.5: 8/pi^2 = 81.057 %, the
+# even modes missing. d = 0.02: only 4.08 % in mode 1.
+checks:
+  - in: {d: 0.2}
+    out: {s1: 43.75701000416904, s3: 12.72859327077597, ratio: 0.17978155430554388, gone: 5, say: node}
+  - in: {d: 0.5}
+    out: {s1: 81.05694691387022, s3: 9.006327434874468, ratio: -0.1111111111111111, gone: 2, say: node}
+  - in: {d: 0.02}
+    out: {s1: 4.07626426627794, s3: 4.033520164017448, ratio: 0.33158104473655065, gone: 0, say: spread}
+  - in: {d: 0.25}
+    out: {s1: 54.0379646092468, s3: 6.004218289916314, gone: 4, say: node}
+  - in: {d: 0.33}
+    out: {s1: 67.90277527198943, s3: 0.01004745018821553, gone: 0, say: spread}
+  - in: {d: 0.37}
+    out: {s1: 73.22192478505761, s3: 1.1083402389150485, ratio: -0.041010467984153004, gone: 0, say: spread}

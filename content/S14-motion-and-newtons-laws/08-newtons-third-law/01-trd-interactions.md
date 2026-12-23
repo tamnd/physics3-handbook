@@ -2,29 +2,29 @@
 title: Forces come in pairs
 ---
 
-Two skaters stand at rest on smooth ice, face to face, with their hands together, @fig:trd-skaters. Skater A pushes on skater B. B does not push: she only keeps her arms stiff. Then both skaters slide away, B to the right and A to the left. A pushed on B, so it is no surprise that B moves. But A moves too, so a force acted on A. Only B touched A, so this force came from B. When A pushes on B, B pushes back on A.
+Two skaters stand at rest on smooth ice, face to face, with their hands together, @fig:trd-skaters. Skater A pushes on skater B, but B does not push: she only keeps her arms stiff. Then both skaters slide away, B to the right and A to the left. A pushed on B, so it is no surprise that B moves. But A moves too, so a force acted on A, and since only B touched A, this force came from B. When A pushes on B, B pushes back on A.
 
 ::: figure fig:trd-skaters {fig=s14-08-skaters width=1}
 Two skaters on smooth ice. (a) A pushes on B, and B pushes back on A. The two arrows are drawn a little apart so that both can be seen. (b) A moment later both skaters slide apart, and the open arrows are their velocities. Look at which skater moves faster.
 :::
 
-Does every force come with a second force in this way? This section shows that it does. It also gives each of the two forces a name, so that you can keep them apart.
+Does every force come with a second force in this way? This section shows that it does, and it gives each of the two forces a name so that you can keep them apart.
 
 ## Interactions
 
-A force is a push or a pull of one body on another (@sec:inr-force). In Chapters 6 and 7 a second body always did the pushing or the pulling: a hand, a rope, the floor, the Earth. The skaters show that this second body feels a force too. Two bodies that push or pull on each other have an **interaction**. Each interaction gives two forces, one on each body. These two forces are an **interaction pair**.
+A force is a push or a pull of one body on another (@sec:inr-force). In Chapters 6 and 7 a second body always did the pushing or the pulling: a hand, a rope, the floor, the Earth. The skaters show that this second body feels a force too. Two bodies that push or pull on each other have an **interaction**. Each interaction gives two forces, one on each body, and these two forces are an **interaction pair**.
 
-Some interactions need contact. A hand pushes a box, and the box pushes back on the hand, @fig:trd-interactions (a). You feel this push of the box on your palm. Other interactions act at a distance, across a gap. A magnet pulls an iron nail, and the nail pulls the magnet (b). Put the magnet on a toy cart and hold the nail near it: the cart rolls toward the nail. The Earth pulls an apple down, and the apple pulls the Earth up (c). The pull of the Earth on a body is its weight, and Chapter 9 explains it.
+Some interactions need contact. A hand pushes a box, and the box pushes back on the hand, @fig:trd-interactions (a), and you feel this push on your palm. Other interactions act at a distance, across a gap: a magnet pulls an iron nail, and the nail pulls the magnet (b). Put the magnet on a toy cart and hold the nail near it: the cart rolls toward the nail. The Earth pulls an apple down, and the apple pulls the Earth up (c). The pull of the Earth on a body is its weight, and Chapter 9 explains it.
 
 ::: figure fig:trd-interactions {fig=s14-08-interactions width=1 interactive=trd-pairs}
 Three interactions, each with its two forces. (a) A hand pushes a box, by contact. The hand and the box are drawn a little apart so that each arrow sits on its own body. (b) A magnet pulls an iron nail, at a distance. (c) The Earth pulls an apple, at a distance; the Earth is not to scale. In each panel the two arrows carry the same mark.
 :::
 
-In each panel of @fig:trd-interactions the two arrows have the same length and opposite directions. @sec:trd-third-law shows that this is always true, and it is the third law. This section looks first at the names of the forces.
+In each panel of @fig:trd-interactions the two arrows have the same length and opposite directions. This is always true, and @sec:trd-third-law states it as the third law, but this section looks first at the names of the forces.
 
 ## Naming the two forces
 
-Each force of an interaction has two bodies in its name: the body that exerts the force and the body that it acts on. We write the force of body A on body B as $\mathbf{F}_\text{AB}$. The first letter is the body that pushes or pulls. The second letter is the body that feels the force. So in @fig:trd-skaters (a), $\mathbf{F}_\text{AB}$ is the push of skater A on skater B, and it acts on B. Its partner $\mathbf{F}_\text{BA}$ is the push of B on A, and it acts on A.
+Each force of an interaction has two bodies in its name: the body that exerts the force and the body that it acts on. We write the force of body A on body B as $\mathbf{F}_\text{AB}$. The first letter is the body that pushes or pulls, and the second is the body that feels the force. So in @fig:trd-skaters (a), $\mathbf{F}_\text{AB}$ is the push of skater A on skater B, and it acts on B. Its partner $\mathbf{F}_\text{BA}$ is the push of B on A, and it acts on A.
 
 In words, name each force "the push of A on B" or "the pull of A on B". A short name such as "the push of the table" is enough when it is clear which body the force acts on. To find the partner of a force, swap the two names. The partner of "the pull of the Earth on the apple" is "the pull of the apple on the Earth".
 
@@ -38,7 +38,7 @@ Two bodies act on the book. The Earth pulls it down: this is the weight of the b
 - The partner of the weight is the pull of the book on the Earth. It acts on the Earth, and it points up.
 - The partner of the push of the table is the push of the book on the table. It acts on the table, and it points down.
 
-The weight and the push of the table are not a pair. Both act on one body, the book, and the two forces of a pair always act on two different bodies. They are also of different types: one is a pull of gravity, the other a push of contact. They are equal for another reason: the book is at rest, so the net force on it is zero (@sec:inr-equilibrium). Press down on the book with your hand. The push of the table grows, but the weight stays the same.
+The weight and the push of the table are not a pair. Both act on one body, the book, and the two forces of a pair always act on two different bodies. They are also of different types: one is a pull of gravity, the other a push of contact. They are equal for another reason: the book is at rest, so the net force on it is zero (@sec:inr-equilibrium). Press down on the book with your hand: the push of the table grows, but the weight stays the same.
 
 Check: each force of the answer has two bodies in its name, and each partner has the same two names in the other order.
 :::

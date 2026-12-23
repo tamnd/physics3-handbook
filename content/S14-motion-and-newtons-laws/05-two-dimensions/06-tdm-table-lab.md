@@ -11,11 +11,11 @@ This holds for a horizontal launch, with the air left out, onto a level floor.
 ## The lab
 
 ::: lab lab:tdm-table-launch (Where a marble off a table lands) {kind=home kit=phone}
-*Goal.* Measure the launch speed of a marble with Tracker for four heights of the start on a ramp, predict each landing distance with @eq:tdm-range, and compare the prediction with the measured landing distance.
+*Goal.* Measure the launch speed of a marble with Tracker for four start heights on a ramp. Predict each landing distance with @eq:tdm-range, and compare it with the measured one.
 
 *Kit.* A marble. A ruler with a groove, or two rulers taped side by side, as a track. Books to raise one end of the track. A table with a straight edge. A phone that films at 60 frames per second, on a stack of books. A computer with Tracker. A tape measure. A sheet of white paper, a sheet of carbon paper and tape, or chalk on the marble. A thread with a small weight, such as a key, as a plumb line.
 
-*Set-up.* @fig:tdm-lab-setup shows the set-up. Raise one end of the track on books and let its lower end rest on the table, about \qty{20}{cm} from the edge, so that the marble rolls the last part on the flat table. Mark start points on the track at the heights $h$ = 2, 4, 6 and 8 cm above the table. Put a second ruler on the table along the path of the marble, near the edge, for the scale of the video. Set the phone beside the table, level with the top, so that it films the last \qty{15}{cm} of the path from the side. Measure the height $H$ of the table top above the floor. Hang the plumb line from the edge, where the marble leaves it, and mark the point below it on the floor. Tape the white paper to the floor in front of this point, with the carbon paper on top.
+*Set-up.* @fig:tdm-lab-setup shows the set-up. Raise one end of the track on books. Let its lower end rest on the table, about \qty{20}{cm} from the edge. The marble then rolls the last part on the flat table. Mark start points on the track at the heights $h$ = 2, 4, 6 and 8 cm above the table. For the scale of the video, put a second ruler on the table along the path, near the edge. Set the phone beside the table, level with its top, to film the last \qty{15}{cm} from the side. Measure the height $H$ of the table top above the floor. Hang the plumb line from the edge, where the marble leaves it, and mark the point below it on the floor. Tape the white paper to the floor in front of this point, with the carbon paper on top.
 
 ::: figure fig:tdm-lab-setup {fig=s14-05-lab-setup width=1}
 The set-up of the lab (not to scale). The marble starts at the height $h$ on the track, rolls onto the table and leaves the edge horizontally. The phone films the last part of the path beside a ruler. The marble falls the height $H$ and marks the paper on the floor at the range $R$ from the point below the edge.
@@ -23,18 +23,18 @@ The set-up of the lab (not to scale). The marble starts at the height $h$ on the
 
 *Steps.*
 
-1. Before you start, write down your prediction: if the marble lands \qty{20}{cm} from the point below the edge when it starts at \qty{2}{cm}, where does it land when it starts at \qty{8}{cm}?
+1. Before you start, write down your prediction. If the marble lands \qty{20}{cm} from the point below the edge when it starts at \qty{2}{cm}, where does it land from \qty{8}{cm}?
 2. Start the video. Let the marble go from rest at the lowest mark, with no push.
 3. Catch the marble after it lands, and number its mark on the paper.
 4. Do three runs from each of the four marks.
-5. In Tracker, set the scale with the ruler on the table. Mark the marble in each frame of its last \qty{10}{cm} on the table, and read its speed from the slope of the graph of $x$ against $t$, to \qty{0.01}{m/s}.
+5. In Tracker, set the scale with the ruler on the table. Mark the marble in each frame of its last \qty{10}{cm} on the table. Read its speed from the slope of the graph of $x$ against $t$, to \qty{0.01}{m/s}.
 6. Measure the range of each run from the point below the edge to the middle of the mark, to \qty{1}{mm}.
-7. For each start height, find the mean and half the range of the three speeds, and the same for the three landing distances. Use the largest half range of each kind as its uncertainty, as in the lab of Chapter 3.
+7. For each start height, find the mean and half the range of the three speeds. Do the same for the three landing distances. Use the largest half range of each kind as its uncertainty, as in the lab of Chapter 3.
 8. Find the predicted range $R = v\sqrt{2H/g}$ from each mean speed. Its uncertainty is the uncertainty of the speed times $\sqrt{2H/g}$.
 9. Plot the predicted and the measured ranges against the start height $h$, with error bars.
 
 ::: safety
-The marble lands on the floor beside the table. Keep the floor clear, and catch or pick up the marble after each run, so that nobody steps on it and slips. Keep the marble away from small children, who can swallow it.
+The marble lands on the floor beside the table. Keep the floor clear. Catch or pick up the marble after each run, so that nobody steps on it and slips. Keep the marble away from small children, who can swallow it.
 :::
 :::
 
@@ -62,11 +62,11 @@ The range of a marble launched horizontally from a table \qty{0.762}{m} high aga
 
 ## What the lab shows
 
-The measured minus the predicted range is $+0.27$, $-0.23$, $-0.39$ and $-0.11$ cm for the four start heights. Each difference is smaller than the sum of the two uncertainties, \qty{1.5}{cm}, so at each height the measurement agrees with the prediction. For a horizontal launch onto a level floor, with the air left out, the rule $R = v\sqrt{2H/g}$ predicts where the marble lands to better than \qty{1}{cm} in \qty{20}{cm} to \qty{42}{cm}.
+The measured minus the predicted range is $+0.27$, $-0.23$, $-0.39$ and $-0.11$ cm for the four start heights. Each difference is smaller than the sum of the two uncertainties, \qty{1.5}{cm}, so at each height the measurement agrees with the prediction. The rule $R = v\sqrt{2H/g}$ holds for a horizontal launch onto a level floor, with the air left out. It predicts where the marble lands to better than \qty{1}{cm} in \qty{20}{cm} to \qty{42}{cm}.
 
 The table shows Galileo's result as well. From the lowest start to the highest, the start height grows four times, and the mean speed and the range both grow about two times: $\qty{1.063}{m/s} / \qty{0.527}{m/s} = 2.02$, and $\qty{41.80}{cm} / \qty{21.03}{cm} = 1.99$. The speed grows as $\sqrt{h}$, as in @sec:tdm-horizontal-launch, and the range follows the speed.
 
-Three effects can push all the ranges the same way. They are systematic errors, and more runs do not remove them. If the edge of the table is rounded, the marble can leave it moving a little down, and it lands short. If you measure from the leg of the table, not from the point below the edge, every range is off by the same distance. If the marble slows down on the table, a speed measured far from the edge is too large. So measure the speed in the last \qty{10}{cm}, and measure the range from the mark of the plumb line.
+Three effects can push all the ranges the same way, and more runs do not remove them: they are systematic errors. If the edge of the table is rounded, the marble can leave it moving a little down, and it lands short. If you measure from the leg of the table, not from the point below the edge, every range is off by the same distance. If the marble slows down on the table, a speed measured far from the edge is too large. So measure the speed in the last \qty{10}{cm}, and measure the range from the mark of the plumb line.
 
 ::: check chk:tdm-table-lab
 1. Why is the fall time the same for all twelve runs?

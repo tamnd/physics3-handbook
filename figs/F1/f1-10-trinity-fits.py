@@ -38,6 +38,6 @@ def trinity_fits(c):
     c.path(f.pts([t * 1e3 for t in ts], [10 ** A * t ** (B - 0.4) for t in ts]), color="muted", width=1.0)
     for i, (t, r) in enumerate(TRINITY):
         f.mark(t * 1e3, comp(t, r), color="ink", hollow=(i == 0), r=2.0)
-    c.text(f(0.2, level), "exponent 2/5", pos="below right", gap=12, color="accent")
+    c.text(f(70, level), "exponent 2/5", pos="above left", gap=4, color="accent")
     c.text(f(70, 10 ** A * 0.07 ** (B - 0.4)), f"exponent free, {B:.3f}", pos="below left", gap=6,
            color="mutedtext")

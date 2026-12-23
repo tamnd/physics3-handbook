@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/solutions.md
-source_hash: "a6564cb8"
+source_hash: "7eed99ca"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,12 +20,12 @@ reviewed_by: ""
 1. Một đường thẳng dốc lên. Gia tốc không đổi; vận tốc thì thay đổi.
 2. Lực kéo gấp ba cho gia tốc gấp ba: $3 \times \qty{0.50}{m/s^2} = \qty{1.5}{m/s^2}$.
 3. Khối lượng gấp đôi cho gia tốc bằng một nửa: \qty{0.40}{m/s^2}.
-4. Nếu $a$ tỉ lệ thuận với $1/m$, đồ thị của $a$ theo $1/m$ là một đường thẳng đi qua gốc tọa độ, và một đường thẳng thì dễ kiểm tra bằng mắt. Đồ thị của $a$ theo $m$ là một đường cong, và nhiều đường cong trông giống nhau.
+4. Nếu $a$ tỉ lệ thuận với $1/m$, đồ thị của $a$ theo $1/m$ là một đường thẳng đi qua gốc tọa độ. Một đường thẳng thì dễ kiểm tra bằng mắt. Đồ thị của $a$ theo $m$ là một đường cong, và nhiều đường cong trông giống nhau.
 5. Đồ thị vận tốc ở @fig:snd-one-run là một đường thẳng dốc, nên tốc độ đã tăng với một tốc độ đều. Một lực kéo đều đã cho một gia tốc đều, không phải một tốc độ đều.
 :::
 
 ::: answer chk:snd-law
-1. Trong một hệ quy chiếu quán tính, gia tốc của một vật có hướng của hợp lực tác dụng lên nó, và độ lớn của gia tốc bằng độ lớn của hợp lực chia cho khối lượng.
+1. Trong một hệ quy chiếu quán tính, gia tốc của một vật có hướng của hợp lực tác dụng lên nó. Độ lớn của gia tốc bằng độ lớn của hợp lực chia cho khối lượng.
 2. $a = \qty{6.0}{N} / \qty{3.0}{kg} = \qty{2.0}{m/s^2}$.
 3. Sang trái. Xe đẩy chậm lại trong khi chuyển động sang phải, nên gia tốc của nó hướng sang trái. Theo định luật 2 Newton, hợp lực hướng cùng chiều với gia tốc.
 4. $\qty{1}{N/kg} = \qty{1}{kg\,m/s^2} / \qty{1}{kg} = \qty{1}{m/s^2}$.
@@ -41,7 +41,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:snd-method
-1. Một vật: cái hộp. Các lực tác dụng lên nó: lực đẩy của người, \qty{80}{N} hướng về phía trước; lực ma sát của sàn nhà, \qty{55}{N} hướng về phía sau; trọng lượng của nó và lực đẩy của sàn nhà, hai lực này cân bằng nhau. Một trục: dọc theo sàn nhà, chiều dương hướng về phía trước. Tổng: $F_\text{net} = \qty{80}{N} - \qty{55}{N} = \qty{25}{N}$. Giải: $a = \qty{25}{N} / \qty{25}{kg} = \qty{1.0}{m/s^2}$, hướng về phía trước.
+1. Một vật: cái hộp. Các lực tác dụng lên nó: lực đẩy của người, \qty{80}{N} hướng về phía trước, và lực ma sát của sàn nhà, \qty{55}{N} hướng về phía sau. Trọng lượng của nó và lực đẩy của sàn nhà cân bằng nhau. Một trục: dọc theo sàn nhà, chiều dương hướng về phía trước. Tổng: $F_\text{net} = \qty{80}{N} - \qty{55}{N} = \qty{25}{N}$. Giải: $a = \qty{25}{N} / \qty{25}{kg} = \qty{1.0}{m/s^2}$, hướng về phía trước.
 2. $a = (0 - \qty{20}{m/s}) / \qty{4.0}{s} = \qty{-5.0}{m/s^2}$, nên $F_\text{net} = \qty{1500}{kg} \times (\qty{-5.0}{m/s^2}) = \qty{-7500}{N}$.
 3. \qty{20}{N}. Ở tốc độ đều, hợp lực bằng không, theo định luật 1 Newton, @law:inr-first-law.
 4. Bolt không chuyển động trong thời gian phản ứng \qty{0.146}{s} của anh. Gia tốc của anh bắt đầu từ cú đạp. Nếu tính thời gian từ tiếng súng, cùng một quãng đường có vẻ mất nhiều thời gian hơn, và gia tốc tính ra quá nhỏ.
@@ -50,7 +50,7 @@ reviewed_by: ""
 ::: answer chk:snd-changing-force
 1. Cả hai đồ thị là các hình chữ nhật từ 0 tới \qty{0.50}{s}: một hình cao \qty{6.0}{N}, và hình kia cao $\qty{6.0}{N} / \qty{4.0}{kg} = \qty{1.5}{m/s^2}$. Tốc độ thu được là diện tích, $\qty{1.5}{m/s^2} \times \qty{0.50}{s} = \qty{0.75}{m/s}$.
 2. Lực đẩy lớn nhất, \qty{4.0}{N}, từ 2,0 tới \qty{4.0}{s}. Vận tốc lớn nhất, \qty{6.0}{m/s}, từ \qty{4.0}{s} trở đi, sau khi lực đẩy đã ngừng.
-3. Đồ thị gia tốc - thời gian là một tam giác có đỉnh $\qty{900}{N} / \qty{0.43}{kg} = \qty{2.09e3}{m/s^2}$. Diện tích của nó là $\frac{1}{2} \times \qty{0.010}{s} \times \qty{2.09e3}{m/s^2} = \qty{10}{m/s}$.
+3. Đồ thị gia tốc theo thời gian là một tam giác có đỉnh $\qty{900}{N} / \qty{0.43}{kg} = \qty{2.09e3}{m/s^2}$. Diện tích của nó là $\frac{1}{2} \times \qty{0.010}{s} \times \qty{2.09e3}{m/s^2} = \qty{10}{m/s}$.
 4. Từ lúc bàn tay buông ra, gia tốc âm và gần như không đổi, do lực ma sát của tấm thảm. Khi xe đẩy dừng lại, gia tốc nhảy lên bằng không và giữ nguyên ở đó.
 :::
 
@@ -138,7 +138,7 @@ Một vật: người lướt ván và tấm ván. Dọc theo mặt nước, l�
 ::: solution exr:snd-cargo-bag
 (a) $a = \qty{0.40}{m/s} / \qty{0.60}{s} = \qty{0.67}{m/s^2}$. Khi đó $m = F/a = F t / \Delta v = \qty{8.0}{N} \times \qty{0.60}{s} / \qty{0.40}{m/s} = \qty{12}{kg}$.
 
-(b) Một cân nhà bếp đo lực ép của một vật lên đĩa cân và đổi nó thành một khối lượng bằng giá trị của $g$ trên Trái Đất, @mis:snd-mass-weight. Trên trạm, cái túi lơ lửng, nên nó không ép lên đĩa cân. Một lực đẩy đo quán tính, thứ mà cái túi có ở mọi nơi.
+(b) Một cân nhà bếp đo lực ép của một vật lên đĩa cân, @mis:snd-mass-weight. Nó đổi lực ép này thành khối lượng bằng cách chia cho giá trị của $g$ trên Trái Đất. Trên trạm, cái túi lơ lửng, nên nó không ép lên đĩa cân. Một lực đẩy đo quán tính, thứ mà cái túi có ở mọi nơi.
 
 (c) Cùng một lực trong cùng một thời gian cho một tốc độ tỉ lệ nghịch với khối lượng: $m_2 = \qty{12}{kg} \times 0{,}40/0{,}25 = \qty{19}{kg}$.
 :::

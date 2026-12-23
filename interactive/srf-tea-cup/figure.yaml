@@ -1,0 +1,70 @@
+# B1, chapter 8, fig:srf-tea-cup (sec 05-srf-tea-leaves.md). A cut through a stirred cup of tea along its axis:
+# R = 4.0 cm, depth H = 6.0 cm, nu = 1.00e-6 m^2/s (water near 20 °C, tbl:srf-viscosity), rho = 998.2 kg/m^3,
+# g = 9.81 m/s^2. The reader sets the stir rate when the spoon stops and the time since then. The spin is taken to
+# fall as Omega = Omega0 exp(-t/tau), with the scale tau = H/sqrt(nu Omega0) of ex:srf-spin-down. The bottom layer
+# delta = sqrt(nu/Omega) (eq:srf-layer); the rim speed Omega R; the dip dz = Omega^2 R^2/(2 g) (eq:srf-dip); the
+# extra pressure at the wall rho g dz. The surface is drawn
+# to scale. The secondary loop (in along the bottom, up at the middle, out under the surface, down the wall) is drawn
+# with arrows whose length follows Omega. The leaves are an illustration, not a model: a smooth rule moves a leaf
+# from r0 to r0 exp(-phi/40), where phi = Omega0 tau (1 - exp(-t/tau)) is the angle the tea has turned, and the leaves
+# near the middle pile up.
+inputs:
+  - key: n0
+    label:
+      en: "Stir rate when the spoon stops (turns/s)"
+      vi: "Tốc độ khuấy khi thìa dừng (vòng/s)"
+    min: 0.5
+    max: 2
+    step: 0.05
+    start: 1
+  - key: t
+    label:
+      en: "Time since the stirring stopped, <var>t</var> (s)"
+      vi: "Thời gian từ khi ngừng khuấy, <var>t</var> (s)"
+    min: 0
+    max: 90
+    step: 1
+    start: 0
+readout:
+  - key: om
+    label: "<var>Ω</var>"
+    unit: "rad/s"
+    digits: 2
+  - key: tau
+    label:
+      en: "spin-down time, <var>τ</var>"
+      vi: "thời gian quay chậm lại, <var>τ</var>"
+    unit: "s"
+    digits: 1
+  - key: rim
+    label:
+      en: "speed at the wall, <var>Ω</var><var>R</var>"
+      vi: "tốc độ ở thành cốc, <var>Ω</var><var>R</var>"
+    unit: "m/s"
+    digits: 3
+  - key: dz
+    label:
+      en: "dip of the surface, Δ<var>z</var>"
+      vi: "độ trũng của mặt nước, Δ<var>z</var>"
+    unit: "mm"
+    digits: 2
+  - key: dp
+    label:
+      en: "extra pressure at the wall, <var>ρ</var><var>g</var>Δ<var>z</var>"
+      vi: "áp suất dư ở thành cốc, <var>ρ</var><var>g</var>Δ<var>z</var>"
+    unit: "Pa"
+    digits: 1
+  - key: delta
+    label:
+      en: "bottom layer, <var>δ</var>"
+      vi: "lớp đáy, <var>δ</var>"
+    unit: "mm"
+    digits: 2
+# At 1 turn/s (sec 05-srf-tea-leaves.md and ex:srf-spin-down): Omega0 = 6.28 rad/s, tau = 0.060/sqrt(1.00e-6 x 6.28) = 23.9 s,
+# delta = sqrt(1.00e-6/6.28) = 0.40 mm, Omega R = 0.251 m/s, dz = 6.28^2 x 0.040^2/(2 x 9.81) = 3.22 mm, and
+# rho g dz = 31.5 Pa. At t = 24 s, near one tau, Omega has fallen to 2.31 rad/s, about 6.28/e.
+checks:
+  - in: {n0: 1, t: 0}
+    out: {om: 6.283185307179586, tau: 23.93653682408596, delta: 0.39894228040143265, rim: 0.25132741228718347, dz: 3.2194428219659477, dp: 31.525885162135676}
+  - in: {n0: 1, t: 24}
+    out: {om: 2.3053344339089756}

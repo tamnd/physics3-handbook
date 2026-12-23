@@ -1,7 +1,7 @@
 ---
 title: Ngân Hà
 source: content/A1-astronomy/10-milky-way/index.md
-source_hash: 9d7389c2
+source_hash: bc7e64ba
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hãy ra ngoài vào một đêm quang đầu tháng 8, xa ánh đèn của thị
 
 Dải sáng ấy là **thiên hà** của chúng ta, **Ngân Hà**, một đĩa gồm sao, khí và bụi, nhìn từ bên trong. Câu hỏi của chương này là: Mặt Trời ở đâu trong thiên hà? Phải mất gần 150 năm mới trả lời được, từ những phép đếm sao năm 1785 đến bụi năm 1930. Các nhà thiên văn đếm sao theo mọi hướng, và hai lần họ đặt Mặt Trời gần tâm của đĩa. Cả hai lần họ đều sai, và lí do là bụi, thứ che phần lớn đĩa khỏi mắt chúng ta.
 
-@sec:mwy-band-of-light theo những phép đếm sao đó, từ Galileo đến Kapteyn. @sec:mwy-dust cho thấy bụi làm mờ và làm đỏ ánh sáng sao như thế nào, và Trumpler đã tìm ra nó năm 1930 ra sao. @sec:mwy-globular-clusters theo các cụm sao cầu của Shapley đến một tâm ở rất xa trong chòm Nhân Mã, và cho kích thước cùng hình dạng của thiên hà ngày nay. @sec:mwy-rotation đo xem Mặt Trời đi quanh tâm đó nhanh đến đâu, và khí ở các bán kính khác đi nhanh đến đâu. Các mục sau cân thiên hà từ chuyển động quay của nó và tìm thấy nhiều khối lượng hơn những gì ánh sáng cho thấy. Rồi chúng cân lỗ đen ở tâm thiên hà từ quỹ đạo của một ngôi sao.
+@sec:mwy-band-of-light theo những phép đếm sao đó, từ Galileo đến Kapteyn. @sec:mwy-dust cho thấy bụi làm mờ và làm đỏ ánh sáng sao như thế nào, và Trumpler đã tìm ra nó năm 1930 ra sao. @sec:mwy-globular-clusters theo các cụm sao cầu của Shapley đến một tâm ở rất xa trong chòm Nhân Mã, và cho kích thước cùng hình dạng của thiên hà ngày nay. @sec:mwy-rotation đo xem Mặt Trời đi quanh tâm đó nhanh đến đâu, và khí ở các bán kính khác đi nhanh đến đâu. @sec:mwy-dark-matter cân thiên hà từ chuyển động quay của nó và tìm thấy nhiều khối lượng hơn những gì ánh sáng cho thấy. @sec:mwy-centre cân lỗ đen ở tâm thiên hà từ quỹ đạo của một ngôi sao, và @sec:mwy-s2-lab để bạn tự làm điều đó từ dữ liệu.
 
 ## Mục tiêu
 

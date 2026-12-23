@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-10-push.py in Vietnamese.
+'for the machine': 'cho máy'
+'for the air': 'cho không khí'
+'$3.48\,\mathrm{kJ}$': '$3{,}48\,\mathrm{kJ}$'
+'$2.23\,\mathrm{kJ}$': '$2{,}23\,\mathrm{kJ}$'
+'A graph of the pressure, from 0 to 10 bars, against the volume, from 0 to 25 litres. The curve starts at 10 bars and 2.5 litres, falls fast and then slowly, and ends at 1 bar and 24.8 litres. The area under it is cut by a level line at 1 bar. The strip below the line is grey and marked 2.23 kilojoules. The area between the line and the curve is coloured and marked 3.48 kilojoules.': 'Đồ thị áp suất, từ 0 tới 10 bar, theo thể tích, từ 0 tới 25 lít. Đường cong bắt đầu ở 10 bar và 2,5 lít, đi xuống nhanh rồi chậm dần, và kết thúc ở 1 bar và 24,8 lít. Diện tích dưới đường cong bị một đường nằm ngang ở 1 bar chia làm hai. Dải bên dưới màu xám, ghi 2,23 kilôjun. Phần giữa đường ngang và đường cong được tô màu, ghi 3,48 kilôjun.'

@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-08-terminal.py in Vietnamese.
+'Stokes''s law': 'định luật Stokes'
+'Gunn and Kinzer': 'Gunn và Kinzer'
+'drop of fog': 'giọt sương mù'
+? 'A graph on log axes of the terminal speed of drops of water, from 0.0001 to 100 m/s, against their radius, from 0.001 to 10 mm. A straight line labelled Stokes''s law rises steeply from the lower left to the top edge near a radius of 1 mm. A hollow dot on the line at 0.01 mm and about 0.01 m/s is labelled drop of fog. A row of dots, labelled Gunn and Kinzer, starts just below the line at 0.05 mm and 0.27 m/s, falls further below it as the radius grows, and levels off near 9 m/s at a radius near 3 mm.'
+: 'Một đồ thị trên các trục lôgarit của tốc độ giới hạn của các giọt nước, từ 0,0001 tới 100 m/s, theo bán kính của chúng, từ 0,001 tới 10 mm. Một đường thẳng có nhãn định luật Stokes đi lên dốc từ góc dưới bên trái tới mép trên gần bán kính 1 mm. Một chấm rỗng trên đường ở 0,01 mm và khoảng 0,01 m/s có nhãn giọt sương mù. Một dãy chấm, có nhãn Gunn và Kinzer, bắt đầu ngay dưới đường ở 0,05 mm và 0,27 m/s, càng xa dần phía dưới đường khi bán kính tăng, và chững lại gần 9 m/s ở bán kính gần 3 mm.'

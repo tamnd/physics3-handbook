@@ -1,7 +1,7 @@
 ---
 title: Định luật 2 Newton
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/02-snd-law.md
-source_hash: "0052565e"
+source_hash: "3ebc63dd"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Thí nghiệm trên lớp của @sec:snd-pull-and-response đã tìm ra một qu
 
 ## Định luật
 
-Trong thí nghiệm trên lớp, lực kéo của sợi dây không phải là lực duy nhất tác dụng lên xe đẩy. Lực kéo của Trái Đất và lực đẩy của đường ray cũng tác dụng lên nó, nhưng chúng hướng lên và xuống, và chúng cân bằng nhau. Ta đã bỏ qua lực ma sát nhỏ. Vì vậy lực kéo của sợi dây là hợp lực tác dụng lên xe đẩy (@sec:inr-force). Nói chung một vật có nhiều lực tác dụng lên nó, và gia tốc của nó đi theo tổng của các lực đó. Các phép đo trên xe đẩy, ô tô, quả bóng và hành tinh đều phù hợp với một định luật.
+Trong thí nghiệm trên lớp, lực kéo của sợi dây không phải là lực duy nhất tác dụng lên xe đẩy. Lực kéo của Trái Đất và lực đẩy của đường ray cũng tác dụng lên nó, nhưng chúng hướng lên và xuống, và cân bằng nhau. Khi bỏ qua lực ma sát nhỏ, lực kéo của sợi dây là hợp lực tác dụng lên xe (@sec:inr-force). Nói chung một vật có nhiều lực tác dụng, và gia tốc của vật đi theo tổng các lực đó. Các phép đo trên xe đẩy, ô tô, quả bóng và hành tinh đều phù hợp với một định luật.
 
 ::: law law:snd-second-law (Định luật 2 Newton) {evidence=lab:snd-band-cart lean="none: an empirical law; the evidence is the class cart of section 1, the band and cart of the lab, and every body whose forces and acceleration are measured"}
 Trong một hệ quy chiếu quán tính, gia tốc của một vật có hướng của hợp lực tác dụng lên nó. Độ lớn của gia tốc bằng độ lớn của hợp lực chia cho khối lượng của vật.
@@ -22,18 +22,18 @@ Phát biểu này là **định luật 2 Newton**. Trong đó $F_\text{net}$ là
 
 Hãy đọc kĩ các điều kiện của định luật.
 
-- Lực là hợp lực. Nó là tổng của tất cả các lực tác dụng lên vật, mỗi lực với dấu của nó (@eq:inr-net-line), không phải lực lớn nhất hay lực mà ta nhìn thấy. Một lực đẩy \qty{10}{N} lên một cái hộp ngược với một lực ma sát \qty{4}{N} cho cái hộp gia tốc của một hợp lực \qty{6}{N}.
+- Lực là hợp lực. Nó là tổng của tất cả các lực tác dụng lên vật, mỗi lực với dấu của nó (@eq:inr-net-line), không phải lực lớn nhất hay lực ta nhìn thấy. Một lực đẩy \qty{10}{N} lên một cái hộp ngược với một lực ma sát \qty{4}{N} cho cái hộp gia tốc của một hợp lực \qty{6}{N}.
 - Các lực tác dụng lên một vật, và $m$ là khối lượng của vật đó. Một lực mà vật tác dụng lên một thứ khác thì không được tính. Chương 8 cho thấy cách chọn ra các lực tác dụng lên một vật.
 - Gia tốc được đo trong một hệ quy chiếu quán tính (@sec:inr-frames). Trong một xe buýt đang phanh, một xe đẩy trên sàn tăng tốc về phía đầu xe mà không có hợp lực nào tác dụng lên nó. Định luật không đúng trong hệ quy chiếu gắn với xe buýt.
-- Khối lượng giữ nguyên. Một xe đẩy, một ô tô hay một quả bóng giữ nguyên khối lượng của nó khi chuyển động. Một tên lửa đốt nhiên liệu của nó thì mất khối lượng khi bay, và nó cần được xét cẩn thận hơn.
+- Khối lượng giữ nguyên. Xe đẩy, ô tô hay quả bóng đều giữ nguyên khối lượng khi chuyển động. Tên lửa đốt nhiên liệu thì mất khối lượng khi bay, nên cần được xét cẩn thận hơn.
 
 ## Hướng của gia tốc
 
 Một lực có hướng, và một gia tốc cũng vậy. Ở dạng vectơ, định luật là
 $$ \mathbf{F}_\text{net} = m\mathbf{a}. $$
-Khối lượng là một số dương. Vì vậy $\mathbf{a}$ hướng cùng chiều với $\mathbf{F}_\text{net}$, và nó dài bằng $1/m$ lần. Gia tốc có hướng của hợp lực, không phải hướng của vận tốc.
+Vì khối lượng là một số dương, $\mathbf{a}$ hướng cùng chiều với $\mathbf{F}_\text{net}$ và dài bằng $1/m$ lần. Gia tốc có hướng của hợp lực, không phải hướng của vận tốc.
 
-@fig:snd-law-picture cho thấy ba trường hợp. Ở (a) một cái đĩa trượt ngang qua trang giấy, và một hợp lực đẩy nó sang phải. Gia tốc của nó hướng sang phải, không dọc theo chuyển động của nó, nên đường đi của nó cong sang phải. Ở (b) một xe đẩy lăn sang phải, và hợp lực tác dụng lên nó hướng sang trái. Gia tốc của nó cũng hướng sang trái, nên xe đẩy chậm lại, như ở @sec:acc-changing-velocity. Ở (c) các lực tác dụng lên xe đẩy cân bằng nhau. Hợp lực bằng không, và gia tốc cũng vậy.
+@fig:snd-law-picture cho thấy ba trường hợp. Ở (a) một cái đĩa trượt ngang qua trang giấy, và một hợp lực đẩy nó sang phải. Gia tốc của nó hướng sang phải, không dọc theo chuyển động của nó, nên đường đi của nó cong sang phải. Ở (b) một xe đẩy lăn sang phải, và hợp lực tác dụng lên nó hướng sang trái. Gia tốc của nó cũng hướng sang trái, nên xe đẩy chậm lại, như ở @sec:acc-changing-velocity. Ở (c) các lực tác dụng lên xe đẩy cân bằng nhau, nên hợp lực bằng không, và gia tốc cũng vậy.
 
 ::: figure fig:snd-law-picture {fig=s14-07-law-picture width=1}
 Định luật 2 Newton dưới dạng một hình vẽ. Mũi tên rỗng là vận tốc, các mũi tên đặc là các lực, và mũi tên mảnh là gia tốc. (a) Một hợp lực vuông góc với chuyển động. (b) Một hợp lực ngược chiều chuyển động. (c) Các lực cân bằng.
@@ -41,19 +41,19 @@ Khối lượng là một số dương. Vì vậy $\mathbf{a}$ hướng cùng ch
 
 ## Định luật 1 Newton là một trường hợp riêng
 
-Hãy đặt $F_\text{net} = 0$ vào định luật 2 Newton. Khi đó $m a = 0$, và vì khối lượng khác không, $a = 0$. Một vật không có hợp lực tác dụng lên nó thì giữ nguyên vận tốc. Đây là định luật 1 Newton (@law:inr-first-law), và trường hợp (c) của @fig:snd-law-picture cho thấy nó. Vậy định luật 2 Newton chứa định luật 1 Newton. Định luật 1 Newton vẫn có việc riêng của nó: nó chọn ra các hệ quy chiếu trong đó định luật 2 Newton đúng, các hệ quy chiếu quán tính của @sec:inr-frames.
+Hãy đặt $F_\text{net} = 0$ vào định luật 2 Newton. Khi đó $m a = 0$, và vì khối lượng khác không, $a = 0$. Vật không có hợp lực tác dụng thì giữ nguyên vận tốc; đó là định luật 1 Newton (@law:inr-first-law) và là trường hợp (c) của @fig:snd-law-picture. Vậy định luật 2 Newton chứa định luật 1 Newton. Định luật 1 Newton vẫn có việc riêng của nó: nó chọn ra các hệ quy chiếu trong đó định luật 2 Newton đúng, các hệ quy chiếu quán tính của @sec:inr-frames.
 
 ## Niutơn
 
-Cảm biến lực của thí nghiệm trên lớp đọc các lực theo niutơn. Đơn vị này từ đâu ra? @sec:inr-force đã dùng một lực kế để đo một lực, và nói rằng chương này sẽ định nghĩa niutơn. Định luật 2 Newton cho định nghĩa đó. Ta chọn đơn vị của lực sao cho định luật không có thêm một con số nào trong đó. Một **niutơn** (\qty{1}{N}) là hợp lực làm cho một khối lượng \qty{1}{kg} có gia tốc \qty{1}{m/s^2}.
+Cảm biến lực của thí nghiệm trên lớp đọc các lực theo niutơn. Đơn vị này từ đâu ra? @sec:inr-force đã dùng một lực kế để đo một lực, và nói rằng chương này sẽ định nghĩa niutơn. Định luật 2 Newton cho định nghĩa đó: ta chọn đơn vị của lực sao cho trong định luật không có thêm hệ số nào. Một **niutơn** (\qty{1}{N}) là hợp lực làm cho một khối lượng \qty{1}{kg} có gia tốc \qty{1}{m/s^2}.
 
-Vậy $\qty{1}{N} = \qty{1}{kg\,m/s^2}$, như @sec:msr-units đã nói. @fig:snd-newton cho thấy định nghĩa này hoạt động. Một hợp lực \qty{1}{N} tác dụng lên một vật \qty{1}{kg} xuất phát từ trạng thái đứng yên. Sau mỗi giây, vận tốc của nó lớn hơn \qty{1}{m/s}. Một lực kế hay một cảm biến lực đọc theo niutơn vì thang chia của nó đã được chỉnh theo các lực đã biết theo đơn vị này.
+Vậy $\qty{1}{N} = \qty{1}{kg\,m/s^2}$, như @sec:msr-units đã nói. Ở @fig:snd-newton, hợp lực \qty{1}{N} tác dụng lên vật \qty{1}{kg} lúc đầu đứng yên, và mỗi giây vận tốc của vật tăng thêm \qty{1}{m/s}. Một lực kế hay một cảm biến lực đọc theo niutơn vì thang chia của nó đã được chỉnh theo các lực đã biết theo đơn vị này.
 
 ::: figure fig:snd-newton {fig=s14-07-newton width=1}
 Định nghĩa của niutơn. Một hợp lực 1 N tác dụng lên một vật 1 kg trên mặt băng không có ma sát. Các hình được vẽ sau những khoảng thời gian bằng nhau, và các mũi tên rỗng chỉ vận tốc.
 :::
 
-Niutơn là một lực nhỏ. Ở @sec:inr-force một bàn tay giữ yên một quả táo nhỏ \qty{100}{g} bằng một lực đẩy khoảng \qty{1}{N}.
+Niutơn là một lực nhỏ: ở @sec:inr-force, một bàn tay giữ yên một quả táo nhỏ \qty{100}{g} bằng một lực đẩy khoảng \qty{1}{N}.
 
 ## Kiểm tra đơn vị
 

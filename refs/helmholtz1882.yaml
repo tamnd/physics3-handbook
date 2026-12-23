@@ -1,0 +1,10 @@
+key: helmholtz1882
+type: article
+authors: [Hermann von Helmholtz]
+last_names: [Helmholtz]
+title: "Die Thermodynamik chemischer Vorgänge"
+journal: Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin
+year: 1882
+pages: 22-39
+open: true
+note: "Splits the energy into the free energy and the bound energy, and uses the free energy for the voltage of cells. T1 Chapter 10 tells the story."

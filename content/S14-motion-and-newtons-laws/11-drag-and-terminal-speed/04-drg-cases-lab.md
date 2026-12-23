@@ -4,7 +4,7 @@ title: "Lab: falling paper cases"
 
 A paper cupcake case falls slowly and steadily, open side up, like a small parachute. Nest four cases into one stack, and the stack has four times the weight but the same shape and size. By @eq:drg-terminal its terminal speed should then be twice that of one case. In this lab you test that claim with a phone video, and you measure the drag factor $b$ of a case.
 
-The test needs a straight-line graph. Square both sides of @eq:drg-terminal, and you get $v_t^2 = (g/b)\, m$. If every stack has the same $b$, a graph of $v_t^2$ against the mass $m$ of the stack is a straight line through the origin. Its slope is $g/b$. The slope gives $b$.
+The test needs a straight-line graph. Square both sides of @eq:drg-terminal, and you get $v_t^2 = (g/b)\, m$. If every stack has the same $b$, a graph of $v_t^2$ against the mass $m$ of the stack is a straight line through the origin. Its slope is $g/b$, so the slope gives $b$.
 
 ## The lab
 

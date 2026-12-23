@@ -1,0 +1,65 @@
+# B1, chapter 2, fig:jmp-spring-run. One contact of the spring-mass runner of figs/B1/b1-02-spring-run.py: a body of
+# 70 kg on a leg of rest length L_0 = 0.90 m, landing at the downward speed 0.535 m/s at every forward speed. The
+# reader sets the stiffness k of the leg and the forward speed at touch-down. The model finds the touch-down angle
+# theta_0 of the symmetric contact, the contact time t_c, the peak force over the weight, the drop Delta y of the
+# centre of mass, the vertical stiffness k_vert = F_max/Delta y and its ratio to k. Left: the path and the leg at
+# five instants; right: the leg force against the time. At the start values it is the still picture.
+inputs:
+  - key: k
+    label:
+      en: "Stiffness of the leg, <var>k</var> (kN/m)"
+      vi: "Độ cứng của chân, <var>k</var> (kN/m)"
+    min: 5
+    max: 20
+    step: 0.5
+    start: 10
+  - key: u
+    label:
+      en: "Forward speed at touch-down (m/s)"
+      vi: "Tốc độ tiến lúc chạm đất (m/s)"
+    min: 2
+    max: 7
+    step: 0.5
+    start: 5
+readout:
+  - key: th
+    label: "<var>θ</var><sub>0</sub>"
+    unit: "°"
+    digits: 1
+  - key: tc
+    label: "<var>t</var><sub>c</sub>"
+    unit: "s"
+    digits: 3
+  - key: fw
+    label: "<var>F</var><sub>max</sub>/<var>mg</var>"
+    unit: ""
+    digits: 2
+  - key: dy
+    label: "<var>Δy</var>"
+    unit: "cm"
+    digits: 1
+  - key: kv
+    label: "<var>k</var><sub>vert</sub>"
+    unit: "kN/m"
+    digits: 1
+  - key: kr
+    label: "<var>k</var><sub>vert</sub>/<var>k</var>"
+    unit: ""
+    digits: 1
+say:
+  run:
+    en: "The leg turns through {sw}° during the contact, and the vertical stiffness is {kr} times the stiffness of the leg."
+    vi: "Chân quay một góc {sw}° trong pha tiếp xúc, và độ cứng thẳng đứng gấp {kr} lần độ cứng của chân."
+  fail:
+    en: "The model finds no symmetric contact for this leg and speed."
+    vi: "Mô hình không tìm được pha tiếp xúc đối xứng cho chân và tốc độ này."
+# fig:jmp-spring-run: at 10 kN/m and 5 m/s the leg lands at theta_0 = 30.9 degrees, the contact lasts 0.191 s, the
+# peak is 2.52 mg and k_vert = 38.1 kN/m (the section on stiffness from two times). fig:jmp-stiffness-speed: at 2
+# and 7 m/s the vertical stiffness is 15.6 and 57.4 kN/m, and the contact time is 0.330 and 0.149 s.
+checks:
+  - in: {k: 10, u: 5}
+    out: {th: 30.895453559134385, tc: 0.19116799059514997, fw: 2.5225524615570913, kv: 38.05545676966473, say: run}
+  - in: {k: 10, u: 2}
+    out: {tc: 0.32958686627392586, kv: 15.557156715724288, say: run}
+  - in: {k: 10, u: 7}
+    out: {tc: 0.14918598645914827, kv: 57.380167796569374, say: run}

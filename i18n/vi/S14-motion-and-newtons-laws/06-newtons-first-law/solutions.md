@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-motion-and-newtons-laws/06-newtons-first-law/solutions.md
-source_hash: "4657af47"
+source_hash: "6ac2a655"
 translator: agent
 reviewed_by: ""
 ---
@@ -48,9 +48,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:inr-coasting-lab
-1. Trọng lượng của xe đẩy, hướng xuống; lực đẩy lên của tấm thảm lên các bánh xe; lực đẩy về phía sau của tấm thảm lên các bánh xe; và lực cản của không khí. Hai lực sau cùng hướng về phía sau. Lực ma sát ở các trục bánh xe tác dụng bên trong xe đẩy, nhưng nó làm cho lực đẩy về phía sau của tấm thảm lớn hơn.
+1. Bốn lực tác dụng: trọng lượng của xe đẩy, hướng xuống, và lực đẩy lên của tấm thảm lên các bánh xe. Tấm thảm còn đẩy các bánh xe về phía sau, và không khí cản xe đẩy. Hai lực sau cùng hướng về phía sau. Lực ma sát ở các trục bánh xe tác dụng bên trong xe đẩy, nhưng nó làm cho lực đẩy về phía sau của tấm thảm lớn hơn.
 2. $t = \qty{0.65}{m/s} / \qty{0.097}{m/s^2} = \qty{6.7}{s}$.
-3. Cái bàn không nằm ngang. Xe đẩy chậm dần nhiều hơn khi nó lăn về phía đông, nên nó lăn lên dốc về phía đông: cái bàn cao hơn ở đầu phía đông. Cô dùng giá trị trung bình của hai giá trị, $(0{,}13 + 0{,}07)/2 = \qty{0.10}{m/s^2}$, vì độ nghiêng làm tăng sự chậm dần theo một chiều và làm giảm nó theo chiều kia.
+3. Cái bàn không nằm ngang. Xe đẩy chậm dần nhiều hơn khi nó lăn về phía đông, nên nó lăn lên dốc về phía đông. Cái bàn cao hơn ở đầu phía đông. Cô dùng giá trị trung bình của hai giá trị, $(0{,}13 + 0{,}07)/2 = \qty{0.10}{m/s^2}$. Đó là vì độ nghiêng làm tăng sự chậm dần theo một chiều và làm giảm nó theo chiều kia.
 :::
 
 ## Bài tập
@@ -60,7 +60,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:inr-which-forces
-Với mỗi lực, hãy tìm vật mà nó tác dụng lên. Đó là vật thứ hai trong tên của lực: "lực đẩy của hai bàn tay *lên xe đẩy*". Hai bàn tay, Trái Đất và sàn nhà đều tác dụng một lực lên xe đẩy: (a), (c), (e) và (h). Lực đẩy của xe đẩy lên hai bàn tay cô bé, (b), tác dụng lên cô bé, cũng như trọng lượng của cô bé, (d), và lực đẩy hướng lên của sàn nhà lên đôi giày của cô bé, (f). Lực kéo của xe đẩy lên Trái Đất, (g), tác dụng lên Trái Đất. Chương 8 ghép các lực này thành từng cặp.
+Với mỗi lực, hãy tìm vật mà nó tác dụng lên. Đó là vật thứ hai trong tên của lực: "lực đẩy của hai bàn tay *lên xe đẩy*". Hai bàn tay, Trái Đất và sàn nhà đều tác dụng một lực lên xe đẩy: (a), (c), (e) và (h). Lực đẩy của xe đẩy lên hai bàn tay cô bé, (b), tác dụng lên cô bé. Trọng lượng của cô bé, (d), và lực đẩy hướng lên của sàn nhà lên đôi giày của cô bé, (f), cũng vậy. Lực kéo của xe đẩy lên Trái Đất, (g), tác dụng lên Trái Đất. Chương 8 ghép các lực này thành từng cặp.
 :::
 
 ::: answer exr:inr-wardrobe
@@ -116,7 +116,7 @@ Các thành phần là 500 về phía bắc ứng với 1200 về phía đông, 
 
 (c) Không. Nó dừng lại cách chỗ nó đã đặt \qty{2.6}{cm}, còn xa mép bàn ở cách đó \qty{30}{cm}.
 
-(d) Tấm khăn chỉ làm cái đĩa nhanh lên trong khi nó trượt dưới cái đĩa. Một cú giật nhanh làm thời gian này ngắn, nên sự thay đổi vận tốc của cái đĩa nhỏ: cái đĩa gần như vẫn đứng yên, nhờ quán tính của nó. Một cú giật chậm để lực ma sát tác dụng lâu hơn, cái đĩa thu được nhiều tốc độ hơn, và nó có thể chuyển động theo tấm khăn.
+(d) Tấm khăn chỉ làm cái đĩa nhanh lên trong khi nó trượt dưới cái đĩa. Một cú giật nhanh làm thời gian này ngắn, nên sự thay đổi vận tốc của cái đĩa nhỏ. Nhờ quán tính, cái đĩa gần như vẫn đứng yên. Một cú giật chậm để lực ma sát tác dụng lâu hơn, cái đĩa thu được nhiều tốc độ hơn, và nó có thể chuyển động theo tấm khăn.
 
 (e) Lụa trơn. Lực ma sát của nó lên cái đĩa nhỏ hơn, nên cái đĩa thu được ít tốc độ hơn trong cùng một thời gian. Một tấm khăn nhám cho một lực ma sát lớn hơn và kéo cái đĩa đi theo nó.
 :::
@@ -142,7 +142,7 @@ Các thành phần là 500 về phía bắc ứng với 1200 về phía đông, 
 :::
 
 ::: solution exr:inr-train-toy
-(a) Các bánh của món đồ chơi quay tự do, nên hợp lực tác dụng lên nó dọc theo đường ray gần bằng không. Nó đứng yên so với toa tàu, nên định luật 1 Newton đúng trong toa tàu: toa tàu là một hệ quy chiếu quán tính trong khoảng thời gian này. Một toa tàu đứng yên và một toa tàu chuyển động với vận tốc không đổi cho cùng một kết quả, nên từ món đồ chơi bạn không thể biết đoàn tàu có chuyển động hay không.
+(a) Các bánh của món đồ chơi quay tự do, nên hợp lực tác dụng lên nó dọc theo đường ray gần bằng không. Nó đứng yên so với toa tàu, nên định luật 1 Newton đúng trong toa tàu: toa tàu là một hệ quy chiếu quán tính trong khoảng thời gian này. Một toa tàu đứng yên và một toa tàu chuyển động với vận tốc không đổi cho cùng một kết quả. Vì vậy từ món đồ chơi, bạn không thể biết đoàn tàu có chuyển động hay không.
 
 (b) Nhìn từ đường ray, hợp lực tác dụng lên món đồ chơi dọc theo đường ray vẫn bằng không, nên món đồ chơi giữ nguyên vận tốc của nó. Món đồ chơi chuyển động về phía sau so với toa tàu, nên toa tàu chuyển động vượt lên trước món đồ chơi: đoàn tàu tăng tốc.
 
@@ -174,7 +174,7 @@ khoảng nửa mét. Với bàn tay cao từ \qty{0.5}{m} tới \qty{1.0}{m} và
 :::
 
 ::: hint exr:inr-cabin-test
-(a) Dùng phép thử của @sec:inr-frames: trong một hệ quy chiếu quán tính, một vật có hợp lực bằng không giữ nguyên vận tốc của nó. Một ngọn đèn treo hay một cốc nước cũng cho thấy một độ nghiêng khi con tàu lắc ngang hay tăng tốc. (b) Một hệ quy chiếu chuyển động với vận tốc không đổi so với một hệ quy chiếu quán tính cũng là hệ quy chiếu quán tính, nên không phép thử nào bên trong khoang có thể phân biệt nó với một hệ quy chiếu đứng yên. Newton viết điều này thành hệ quả thứ năm của các định luật của ông; phần Ghi chú của chương này nói thêm về điều đó. (c) Vật bắt đầu từ trạng thái đứng yên so với khoang tàu, nên @eq:acc-x cho $a = 2\Delta x / t^2$. (d) Trên bề mặt nhẵn nhất của bài thực hành, xe đẩy chậm dần với khoảng \qty{0.1}{m/s^2}. Hãy so sánh điều này với (c).
+(a) Dùng phép thử của @sec:inr-frames: trong một hệ quy chiếu quán tính, một vật có hợp lực bằng không giữ nguyên vận tốc. Một ngọn đèn treo hay một cốc nước cũng cho thấy một độ nghiêng khi con tàu lắc ngang hay tăng tốc. (b) Một hệ quy chiếu chuyển động với vận tốc không đổi so với một hệ quy chiếu quán tính cũng là hệ quy chiếu quán tính. Vì vậy không phép thử nào bên trong khoang có thể phân biệt nó với một hệ quy chiếu đứng yên. Newton viết điều này thành hệ quả thứ năm của các định luật của ông; phần Ghi chú của chương này nói thêm về điều đó. (c) Vật bắt đầu từ trạng thái đứng yên so với khoang tàu, nên @eq:acc-x cho $a = 2\Delta x / t^2$. (d) Trên bề mặt nhẵn nhất của bài thực hành, xe đẩy chậm dần với khoảng \qty{0.1}{m/s^2}. Hãy so sánh điều này với (c).
 :::
 
 ::: answer exr:inr-tug-of-war
@@ -201,7 +201,7 @@ khoảng nửa mét. Với bàn tay cao từ \qty{0.5}{m} tới \qty{1.0}{m} và
 (c) Hai lực kéo vuông góc với nhau, nên theo @eq:inr-net-right, với $F$ là độ lớn của mỗi lực kéo,
 $$ \sqrt{F^2 + F^2} = \qty{19.62}{N} , \qquad 2F^2 = (\qty{19.62}{N})^2 , \qquad F = \frac{\qty{19.62}{N}}{\sqrt{2}} = \qty{13.9}{N} . $$
 
-(d) Hãy vẽ tổng của các lực kéo thành một mũi tên dài $19{,}62/5 = \qty{3.9}{cm}$, thẳng đứng lên trên. Từ gốc của nó, hãy vẽ một đường lệch 45° so với phương thẳng đứng về một bên, và từ đầu của nó một đường lệch 45° về bên kia, bằng một thước đo góc. Chúng gặp nhau theo một góc vuông. Mỗi cạnh trong hai cạnh đo được khoảng \qty{2.8}{cm}, tức là $2{,}8 \times 5 = \qty{14}{N}$.
+(d) Hãy vẽ tổng của các lực kéo thành một mũi tên dài $19{,}62/5 = \qty{3.9}{cm}$, thẳng đứng lên trên. Từ gốc mũi tên, hãy vẽ một đường lệch 45° so với phương thẳng đứng về một bên, bằng một thước đo góc. Từ đầu mũi tên, hãy vẽ một đường lệch 45° về bên kia. Chúng gặp nhau theo một góc vuông. Mỗi cạnh trong hai cạnh đo được khoảng \qty{2.8}{cm}, tức là $2{,}8 \times 5 = \qty{14}{N}$.
 
 (e) $2 \times \qty{13.87}{N} = \qty{27.7}{N}$, lớn hơn trọng lượng. Hai lực kéo hướng theo hai hướng khác nhau. Các thành phần nằm ngang của chúng triệt tiêu nhau và không giúp giữ ngọn đèn lên. Độ lớn của hai lực chỉ cộng lại bằng độ lớn của tổng của chúng khi hai lực cùng hướng.
 :::
@@ -271,5 +271,5 @@ theo hướng 80 về phía bắc ứng với 150 về phía đông, tức là 8
 :::
 
 ::: hint exr:inr-voyager-drop
-(a) Chia độ giảm của tốc độ trong mỗi giai đoạn cho 5 năm. (b) Chẳng hạn, $(39{,}921 + 58{,}086)/2$ cho giai đoạn thứ nhất. (c) Nếu lực kéo giảm theo $1/r^2$, một khoảng cách lớn hơn 3,20 lần cho một lực kéo nhỏ hơn $3{,}20^2$ lần; hãy so sánh mỗi quy tắc với tỉ số của (a). Các tốc độ của bộ số liệu là so với Mặt Trời, và bản thân Mặt Trời chuyển động một chút khi các hành tinh kéo nó. Điều này thêm một dao động nhỏ vào độ giảm của mỗi năm, nên đừng mong đợi một sự khớp chính xác. (d) Đổi khoảng cách ra kilômét và thời gian ra giây, rồi chia.
+(a) Chia độ giảm của tốc độ trong mỗi giai đoạn cho 5 năm. (b) Chẳng hạn, $(39{,}921 + 58{,}086)/2$ cho giai đoạn thứ nhất. (c) Nếu lực kéo giảm theo $1/r^2$, một khoảng cách lớn hơn 3,20 lần cho một lực kéo nhỏ hơn $3{,}20^2$ lần. Hãy so sánh mỗi quy tắc với tỉ số của (a). Các tốc độ của bộ số liệu là so với Mặt Trời, và bản thân Mặt Trời chuyển động một chút khi các hành tinh kéo nó. Điều này thêm một dao động nhỏ vào độ giảm của mỗi năm, nên đừng mong đợi một sự khớp chính xác. (d) Đổi khoảng cách ra kilômét và thời gian ra giây, rồi chia.
 :::

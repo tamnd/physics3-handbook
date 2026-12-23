@@ -1,0 +1,78 @@
+# F1, chapter 10, fig:ssm-wick-stop. The height of the wet front in a strip of paper towel against the time, as
+# figs/F1/f1-10-wick-stop.py: t/tau_J = -x - ln(1 - x) with x = h/h_J, the root law dashed and h_J dotted. The reader
+# sets the time and h_J. A paper with finer pores has a larger h_J and a much longer tau_J, so the figure takes
+# tau_J = 1150 s (h_J/12 cm)^3. A ring marks the front, and a smaller ring the root law, at the time of the reader. At
+# the start values, 4 minutes and 12 cm, the graph is the still picture with the rings near 6 cm.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var> (min)"
+      vi: "Thời gian, <var>t</var> (phút)"
+    min: 0.25
+    max: 60
+    step: 0.25
+    start: 4
+  - key: hj
+    label:
+      en: "Height of Jurin, <var>h</var><sub>J</sub> (cm)"
+      vi: "Độ cao Jurin, <var>h</var><sub>J</sub> (cm)"
+    min: 6
+    max: 15
+    step: 0.5
+    start: 12
+readout:
+  - key: h
+    label:
+      en: "height of the front, <var>h</var>"
+      vi: "độ cao của mặt ướt, <var>h</var>"
+    unit: "cm"
+    digits: 2
+  - key: hr
+    label:
+      en: "height by the root law"
+      vi: "độ cao theo định luật căn bậc hai"
+    unit: "cm"
+    digits: 2
+  - key: ratio
+    label:
+      en: "root law over the true height"
+      vi: "định luật căn bậc hai chia cho độ cao thật"
+    unit: ""
+    digits: 2
+  - key: tauj
+    label:
+      en: "time of Jurin, <var>τ</var><sub>J</sub>"
+      vi: "thời gian Jurin, <var>τ</var><sub>J</sub>"
+    unit: "s"
+    digits: 0
+  - key: share
+    label:
+      en: "height as a share of <var>h</var><sub>J</sub>"
+      vi: "độ cao so với <var>h</var><sub>J</sub>"
+    unit: "%"
+    digits: 0
+say:
+  root:
+    en: "After {t} min the front is at {h} cm, and the root law gives {hr} cm. The two agree within 10 %: the weight of the water does not matter yet."
+    vi: "Sau {t} phút, mặt ướt ở {h} cm, và định luật căn bậc hai cho {hr} cm. Hai giá trị khớp trong phạm vi 10 %: trọng lượng của nước chưa quan trọng."
+  bend:
+    en: "After {t} min the front is at {h} cm, and the root law gives {hr} cm, {ratio} times more. The weight of the water slows the front."
+    vi: "Sau {t} phút, mặt ướt ở {h} cm, và định luật căn bậc hai cho {hr} cm, gấp {ratio} lần. Trọng lượng của nước làm mặt ướt chậm lại."
+  near:
+    en: "After {t} min the front is at {h} cm, within 5 % of h_J. It now creeps up, and the last millimetres take many times τ_J."
+    vi: "Sau {t} phút, mặt ướt ở {h} cm, cách h_J không quá 5 %. Bây giờ nó nhích lên chậm, và vài milimét cuối cùng cần nhiều lần τ_J."
+checks:
+  # The start values, 4 minutes and 12 cm: the front near 6 cm, as the still
+  - in: {}
+    out: {h: 6.181008601606294, hr: 7.752699389637582, ratio: 1.2542773986146605, tauj: 1150, say: bend}
+  # sec:ssm-limits: 1.2 cm after 6.2 s, where the root law is 4 % high
+  - in: {t: 0.10333333333333333}
+    out: {h: 1.2033200742825567, ratio: 1.0355283819395, say: root}
+  # sec:ssm-limits: at 6 cm the root law is 1.24 times too high, and at 9 cm 1.50 times
+  - in: {t: 3.7019876273989514}
+    out: {h: 5.999999999999999, ratio: 1.2430516660539748, say: bend}
+  - in: {t: 12.195641921464569}
+    out: {h: 8.999999999999998, ratio: 1.5041209893650511, say: bend}
+  # A paper with h_J = 6 cm has tau_J = 1150/8 s and stands at h_J after an hour
+  - in: {t: 60, hj: 6}
+    out: {h: 5.999999999970649, tauj: 143.75, say: near}
