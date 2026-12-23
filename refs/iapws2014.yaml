@@ -1,0 +1,9 @@
+key: iapws2014
+type: standard
+title: "IAPWS R1-76(2014): Revised Release on the Surface Tension of Ordinary Water Substance"
+publisher: International Association for the Properties of Water and Steam
+year: 2014
+url: https://iapws.org/technical-guidance/release/Surf-H2O
+accessed: 2026-12-23
+open: true
+note: "The formula for the surface tension of water against its vapour, gamma = B tau^mu (1 + b tau) with tau = 1 - T/T_c, T_c = 647.096 K, B = 235.8 mN/m, b = -0.625 and mu = 1.256, from the triple point to the critical point. It gives 72.74 mN/m at 20 °C. The NIST WebBook uses it, and B1 Chapter 8 takes its values from the WebBook as data/B1/water-properties/extract/water-surface.csv."
