@@ -63,6 +63,9 @@ symbols:
     meaning: a whole number of elementary charges
     volume: E1
     local:
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'the number of nuclei in a white dwarf'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the number of steps of a random walk'
@@ -477,6 +480,9 @@ symbols:
     meaning: a distance
     volume: E1
     local:
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'the spacing between neighbouring electrons'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the difference of two results, $x_2 - x_1$'
@@ -1485,6 +1491,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'the momentum of an electron'
       # S14 Motion and Newton's Laws, chapter 9
       - scope: S14/09-weight
         meaning: the pressure of the air, in pascals
@@ -2024,6 +2033,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'the mass number, the number of nucleons'
       - scope: E1
         meaning: an area
       # F3 chapter 4, Multiple integrals
@@ -2364,6 +2376,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'the radius of the orbit of a planet'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the weight of the first of two results'
@@ -4398,6 +4413,31 @@ symbols:
   - latex: '\bar m'
     macro: '\bar m'
     meaning: 'the mean mass of a particle of a gas'
+    volume: A1
+  - latex: 'T_\odot'
+    macro: 'T_\odot'
+    meaning: 'the effective temperature of the Sun'
+    volume: A1
+  - latex: 'n_\mathrm{e}'
+    macro: 'n_\mathrm{e}'
+    meaning: 'the number of electrons in each cubic metre'
+    volume: A1
+  - latex: 'P_\mathrm{deg}'
+    macro: 'P_\mathrm{deg}'
+    meaning: 'the degeneracy pressure of the electrons'
+    volume: A1
+  - latex: 'M_\mathrm{Ch}'
+    macro: 'M_\mathrm{Ch}'
+    meaning: 'the Chandrasekhar limit'
+    concept: chandrasekhar-limit
+    volume: A1
+  - latex: '\rho_\mathrm{c}'
+    macro: '\rho_\mathrm{c}'
+    meaning: 'the density at the centre of a star'
+    volume: A1
+  - latex: 'B/A'
+    macro: 'B/A'
+    meaning: 'the binding energy of a nucleus for each nucleon'
     volume: A1
   - latex: 'K_\mathrm{A}'
     macro: 'K_\mathrm{A}'

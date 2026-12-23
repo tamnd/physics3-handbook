@@ -56,11 +56,11 @@ title: Solutions
 :::
 
 ::: answer exr:die-core-growth
-(a) $\qty{1.4e15}{kg}$ each second. (b) $2.3 \times 10^{-8}\,M_\odot$ each year. (c) About $\qty{4.4e5}{yr}$. (d) 0.7 percent of the mass leaves the star as energy.
+(a) $\qty{1.4e15}{kg}$ each second. (b) $2.3 \times 10^{-8}\,M_\odot$ each year. (c) About $\qty{4.3e5}{yr}$. (d) 0.7 percent of the mass leaves the star as energy.
 :::
 
 ::: solution exr:die-core-growth
-(a) The shell makes $2400 \times \qty{3.828e26}{W} = \qty{9.19e29}{W}$, so it burns $\qty{9.19e29}{W} / \qty{6.4e14}{J/kg} = \qty{1.4e15}{kg/s}$. (b) In a year that is $\qty{1.4e15}{kg/s} \times \qty{3.156e7}{s} = \qty{4.5e22}{kg}$, or $\qty{4.5e22}{kg} / \qty{1.988e30}{kg} = 2.3 \times 10^{-8}$ solar masses. (c) $0.01 / (2.3 \times 10^{-8}) = 4.4 \times 10^5$, so about 440 000 years. Near the top of the branch the core grows fast, and the star does not stay there long. (d) When hydrogen fuses to helium, 0.7 percent of the mass turns into energy. It leaves as light and neutrinos, so one kilogram of hydrogen leaves 0.993 kg of helium.
+(a) The shell makes $2400 \times \qty{3.828e26}{W} = \qty{9.19e29}{W}$, so it burns $\qty{9.19e29}{W} / \qty{6.4e14}{J/kg} = \qty{1.44e15}{kg/s}$. (b) In a year that is $\qty{1.44e15}{kg/s} \times \qty{3.156e7}{s} = \qty{4.5e22}{kg}$, or $\qty{4.5e22}{kg} / \qty{1.988e30}{kg} = 2.3 \times 10^{-8}$ solar masses. (c) $0.01 / (2.3 \times 10^{-8}) = 4.3 \times 10^5$, so about 430 000 years. Near the top of the branch the core grows fast, and the star does not stay there long. (d) When hydrogen fuses to helium, 0.7 percent of the mass turns into energy. It leaves as light and neutrinos, so one kilogram of hydrogen leaves 0.993 kg of helium.
 :::
 
 ::: answer exr:die-ring-age
@@ -68,7 +68,7 @@ title: Solutions
 :::
 
 ::: solution exr:die-ring-age
-(a) The radius is half the long axis, 44 arcseconds. At 790 parsecs this spans $44 \times 790 = 34800$ au, so $\qty{3.5e4}{au}$. In metres, $34800 \times \const{au} = \qty{5.2e15}{m}$. (b) $t = \qty{5.2e15}{m} / \qty{1.9e4}{m/s} = \qty{2.7e11}{s}$, or $\qty{2.7e11}{s} / \qty{3.156e7}{s} = 8700$ years. (c) $v = \qty{5.2e15}{m} / (4000 \times \qty{3.156e7}{s}) = \qty{4.1e4}{m/s}$, about $\qty{41}{km/s}$. (d) The images measure the motion across the sky, as a fraction of the distance from the star each year. That age needs no distance. The speed of $\qty{19}{km/s}$ comes from the Doppler shift, so it is only the part of the motion along the line of sight. The gas at the edge of the ring moves mostly across the sky, and it can move faster than the gas whose shift we measure. The speed may also have changed since the gas left the star, so the speed today need not be its mean. Finally, the distance enters (a) and (b) and has its own error.
+(a) The radius is half the long axis, 44 arcseconds. At 790 parsecs this spans $44 \times 790 = 34800$ au, so $\qty{3.5e4}{au}$. In metres, $34800 \times \const{au} = \qty{5.2e15}{m}$. (b) $t = \qty{5.2e15}{m} / \qty{1.9e4}{m/s} = \qty{2.74e11}{s}$, or $\qty{2.74e11}{s} / \qty{3.156e7}{s} = 8700$ years. (c) $v = \qty{5.2e15}{m} / (4000 \times \qty{3.156e7}{s}) = \qty{4.1e4}{m/s}$, about $\qty{41}{km/s}$. (d) The images measure the motion across the sky, as a fraction of the distance from the star each year. That age needs no distance. The speed of $\qty{19}{km/s}$ comes from the Doppler shift, so it is only the part of the motion along the line of sight. The gas at the edge of the ring moves mostly across the sky, and it can move faster than the gas whose shift we measure. The speed may also have changed since the gas left the star, so the speed today need not be its mean. Finally, the distance enters (a) and (b) and has its own error.
 :::
 
 ::: answer exr:die-sirius-b-gravity
@@ -100,7 +100,7 @@ title: Solutions
 :::
 
 ::: solution exr:die-betelgeuse-size
-(a) The radius is half the angle, 21.3 thousandths of an arcsecond. At 168 parsecs this spans $0.0213 \times 168 = 3.58$ au. In metres, $3.58 \times \const{au} = \qty{5.35e11}{m}$, and $\qty{5.35e11}{m} / \qty{6.957e8}{m} = 770\,R_\odot$. Joyce and her colleagues give $764\,R_\odot$ from their models [@joyce2020]. (b) At 3.58 au it would swallow Mercury, Venus, the Earth and Mars. Jupiter, at 5.2 au, would stay outside. (c) The radius grows in proportion to the distance. At 153 parsecs it is $0.0213 \times 153 = 3.26$ au, or $700\,R_\odot$. At 195 parsecs it is 4.15 au, or $890\,R_\odot$. (d) $T_\mathrm{eff} = \qty{5772}{K} \times (85000/770^2)^{1/4} = \qty{5772}{K} \times 0.616 = \qty{3550}{K}$, about $\qty{3600}{K}$. That is a red star, as the eye sees.
+(a) The radius is half the angle, 21.3 thousandths of an arcsecond. At 168 parsecs this spans $0.0213 \times 168 = 3.58$ au. In metres, $3.58 \times \const{au} = \qty{5.35e11}{m}$, and $\qty{5.35e11}{m} / \qty{6.957e8}{m} = 770\,R_\odot$. Joyce and her colleagues give $764\,R_\odot$ from their models [@joyce2020]. (b) At 3.58 au it would swallow Mercury, Venus, the Earth and Mars. Jupiter, at 5.2 au, would stay outside. (c) The radius grows in proportion to the distance. At 153 parsecs it is $0.0213 \times 153 = 3.26$ au, or $700\,R_\odot$. At 195 parsecs it is 4.15 au, or $890\,R_\odot$. (d) $T_\mathrm{eff} = \qty{5772}{K} \times (85000/770^2)^{1/4} = \qty{5772}{K} \times 0.615 = \qty{3550}{K}$, about $\qty{3600}{K}$. That is a red star, as the eye sees.
 :::
 
 ::: answer exr:die-stage-energy
@@ -108,11 +108,11 @@ title: Solutions
 :::
 
 ::: solution exr:die-stage-energy
-(a) The gain for each nucleon is the rise in $B/A$: $7.68 - 7.07 = 0.61$ MeV, $7.98 - 7.68 = 0.30$ MeV and $8.79 - 7.98 = 0.81$ MeV. One MeV for each nucleon is $\qty{1.602e-13}{J} / \qty{1.661e-27}{kg} = \qty{9.65e13}{J/kg}$. So the three steps give $\qty{5.9e13}{J/kg}$, $\qty{2.9e13}{J/kg}$ and $\qty{7.8e13}{J/kg}$. The first agrees with the $\qty{5.8e13}{J/kg}$ of @ex:die-fuel-energy. (b) $6.4 \times 10^{14}$ divided by each gives 11, 22 and 8. (c) From helium to iron $B/A$ climbs $8.79 - 7.07 = 1.72$ MeV, and $0.61/1.72 = 0.35$. The two later steps share the rest. (d) $B/A$ compares helium 4 with two free protons and two free neutrons. But hydrogen brings four protons, and two of them must become neutrons. Each costs 0.78 MeV, or $2 \times 0.78/4 = 0.39$ MeV for each nucleon. Then $7.07 - 0.39 = 6.68$ MeV, as the masses give.
+(a) The gain for each nucleon is the rise in $B/A$: $7.68 - 7.07 = 0.61$ MeV, $7.98 - 7.68 = 0.30$ MeV and $8.79 - 7.98 = 0.81$ MeV. One MeV for each nucleon is $\qty{1.602e-13}{J} / \qty{1.661e-27}{kg} = \qty{9.64e13}{J/kg}$. So the three steps give $\qty{5.9e13}{J/kg}$, $\qty{2.9e13}{J/kg}$ and $\qty{7.8e13}{J/kg}$. The first agrees with the $\qty{5.8e13}{J/kg}$ of @ex:die-fuel-energy. (b) $6.4 \times 10^{14}$ divided by each gives 11, 22 and 8. (c) From helium to iron $B/A$ climbs $8.79 - 7.07 = 1.72$ MeV, and $0.61/1.72 = 0.35$. The two later steps share the rest. (d) $B/A$ compares helium 4 with two free protons and two free neutrons. But hydrogen brings four protons, and two of them must become neutrons. Each costs 0.78 MeV, or $2 \times 0.78/4 = 0.39$ MeV for each nucleon. Then $7.07 - 0.39 = 6.68$ MeV, as the masses give.
 :::
 
 ::: answer exr:die-chandrasekhar-iron
-(a) $M \approx (\hbar c/G)^{3/2} / (\mu_\mathrm{e} m_\mathrm{p})^2$. (b) $\mu_\mathrm{e} = 2.15$; $0.40\,M_\odot$ from the estimate and $1.24\,M_\odot$ from the full value. (c) The heat of the core adds to the pressure of its electrons.
+(a) $M \approx (\hbar c/G)^{3/2} / (\mu_\mathrm{e} m_\mathrm{p})^2$. (b) $\mu_\mathrm{e} = 2.154$; $0.40\,M_\odot$ from the estimate and $1.24\,M_\odot$ from the full value. (c) The heat of the core adds to the pressure of its electrons.
 :::
 
 ::: hint exr:die-chandrasekhar-iron
@@ -124,5 +124,5 @@ Put $n_\mathrm{e} = M/(\mu_\mathrm{e} m_\mathrm{p} R^3)$ into $\hbar c\, n_\math
 $$ \hbar\, c \left( \frac{M}{\mu_\mathrm{e} m_\mathrm{p} R^3} \right)^{4/3} = \frac{G M^2}{R^4} . $$
 Both sides go as $R^{-4}$, so $\hbar c\, M^{4/3} / (\mu_\mathrm{e} m_\mathrm{p})^{4/3} = G M^2$. Then $M^{2/3} = (\hbar c/G) (\mu_\mathrm{e} m_\mathrm{p})^{-4/3}$, and
 $$ M \approx \left( \frac{\hbar c}{G} \right)^{3/2} \frac{1}{(\mu_\mathrm{e} m_\mathrm{p})^2} \propto \mu_\mathrm{e}^{-2} . $$
-Fewer electrons for each nucleon give less pressure for the same weight, so the limit falls. (b) Iron 56 has 56 nucleons and 26 electrons, so $\mu_\mathrm{e} = 56/26 = 2.15$. The factor is $(2/2.15)^2 = 0.862$. The estimate gives $0.86 \times 0.46\,M_\odot = 0.40\,M_\odot$, and the full value scales to $0.862 \times 1.44\,M_\odot = 1.24\,M_\odot$. (c) The core of iron is not cold: silicon burns at about $\qty{3e9}{K}$ (@tbl:die-stages). Its heat adds to the pressure of the electrons, so a hot core can carry more than a cold one. The silicon shell keeps adding iron until even the hot core can no longer be held up.
+Fewer electrons for each nucleon give less pressure for the same weight, so the limit falls. (b) Iron 56 has 56 nucleons and 26 electrons, so $\mu_\mathrm{e} = 56/26 = 2.154$. The factor is $(2/2.154)^2 = 0.862$. The estimate gives $0.86 \times 0.46\,M_\odot = 0.40\,M_\odot$, and the full value scales to $0.862 \times 1.44\,M_\odot = 1.24\,M_\odot$. (c) The core of iron is not cold: silicon burns at about $\qty{3e9}{K}$ (@tbl:die-stages). Its heat adds to the pressure of the electrons, so a hot core can carry more than a cold one. The silicon shell keeps adding iron until even the hot core can no longer be held up.
 :::

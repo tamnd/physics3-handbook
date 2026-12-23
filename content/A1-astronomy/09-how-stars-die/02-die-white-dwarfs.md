@@ -59,9 +59,9 @@ The power $-1/3$ is the surprise. A heavier white dwarf is smaller. More mass we
 Most white dwarfs have masses near $0.6\,M_\odot$ [@carroll2007]. Estimate the radius of one from @eq:die-wd-radius, and compare it with the Earth.
 
 The constant in front is
-$$ \frac{\hbar^2}{G\, m_\mathrm{e}\, (2 m_\mathrm{p})^{5/3}} = \frac{(\qty{1.0546e-34}{J.s})^2}{\const{G} \times \qty{9.109e-31}{kg} \times (\qty{3.345e-27}{kg})^{5/3}} = \qty{2.45e16}{m.kg^{1/3}} . $$
+$$ \frac{\hbar^2}{G\, m_\mathrm{e}\, (2 m_\mathrm{p})^{5/3}} = \frac{(\qty{1.0546e-34}{J.s})^2}{\const{G} \times \qty{9.109e-31}{kg} \times (\qty{3.345e-27}{kg})^{5/3}} = \qty{2.44e16}{m.kg^{1/3}} . $$
 With $M = 0.6 \times \qty{1.988e30}{kg} = \qty{1.193e30}{kg}$, $M^{1/3} = \qty{1.06e10}{kg^{1/3}}$, so
-$$ R \approx \frac{\qty{2.45e16}{m.kg^{1/3}}}{\qty{1.06e10}{kg^{1/3}}} = \qty{2.3e6}{m} , $$
+$$ R \approx \frac{\qty{2.44e16}{m.kg^{1/3}}}{\qty{1.06e10}{kg^{1/3}}} = \qty{2.3e6}{m} , $$
 about $\qty{2300}{km}$, a third of the radius of the Earth.
 :::
 

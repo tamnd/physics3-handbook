@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/09-how-stars-die/solutions.md
-source_hash: c9c7562b
+source_hash: 25fa1f57
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -60,11 +60,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:die-core-growth
-(a) $\qty{1.4e15}{kg}$ mỗi giây. (b) $2.3 \times 10^{-8}\,M_\odot$ mỗi năm. (c) Khoảng $\qty{4.4e5}{yr}$. (d) 0,7 phần trăm khối lượng rời ngôi sao dưới dạng năng lượng.
+(a) $\qty{1.4e15}{kg}$ mỗi giây. (b) $2.3 \times 10^{-8}\,M_\odot$ mỗi năm. (c) Khoảng $\qty{4.3e5}{yr}$. (d) 0,7 phần trăm khối lượng rời ngôi sao dưới dạng năng lượng.
 :::
 
 ::: solution exr:die-core-growth
-(a) Lớp vỏ tỏa ra $2400 \times \qty{3.828e26}{W} = \qty{9.19e29}{W}$, nên nó đốt $\qty{9.19e29}{W} / \qty{6.4e14}{J/kg} = \qty{1.4e15}{kg/s}$. (b) Một năm là $\qty{1.4e15}{kg/s} \times \qty{3.156e7}{s} = \qty{4.5e22}{kg}$, tức $\qty{4.5e22}{kg} / \qty{1.988e30}{kg} = 2.3 \times 10^{-8}$ khối lượng Mặt Trời. (c) $0.01 / (2.3 \times 10^{-8}) = 4.4 \times 10^5$, tức khoảng 440 000 năm. Gần đỉnh nhánh, lõi lớn nhanh, và ngôi sao không ở đó lâu. (d) Khi hiđrô nhiệt hạch thành heli, 0,7 phần trăm khối lượng biến thành năng lượng. Phần này rời đi dưới dạng ánh sáng và neutrino, nên một kilôgam hiđrô để lại 0,993 kg heli.
+(a) Lớp vỏ tỏa ra $2400 \times \qty{3.828e26}{W} = \qty{9.19e29}{W}$, nên nó đốt $\qty{9.19e29}{W} / \qty{6.4e14}{J/kg} = \qty{1.44e15}{kg/s}$. (b) Một năm là $\qty{1.44e15}{kg/s} \times \qty{3.156e7}{s} = \qty{4.5e22}{kg}$, tức $\qty{4.5e22}{kg} / \qty{1.988e30}{kg} = 2.3 \times 10^{-8}$ khối lượng Mặt Trời. (c) $0.01 / (2.3 \times 10^{-8}) = 4.3 \times 10^5$, tức khoảng 430 000 năm. Gần đỉnh nhánh, lõi lớn nhanh, và ngôi sao không ở đó lâu. (d) Khi hiđrô nhiệt hạch thành heli, 0,7 phần trăm khối lượng biến thành năng lượng. Phần này rời đi dưới dạng ánh sáng và neutrino, nên một kilôgam hiđrô để lại 0,993 kg heli.
 :::
 
 ::: answer exr:die-ring-age
@@ -72,7 +72,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:die-ring-age
-(a) Bán kính bằng nửa trục dài, tức 44 giây cung. Ở 790 parsec, góc này trải ra $44 \times 790 = 34800$ au, tức $\qty{3.5e4}{au}$. Đổi ra mét, $34800 \times \const{au} = \qty{5.2e15}{m}$. (b) $t = \qty{5.2e15}{m} / \qty{1.9e4}{m/s} = \qty{2.7e11}{s}$, tức $\qty{2.7e11}{s} / \qty{3.156e7}{s} = 8700$ năm. (c) $v = \qty{5.2e15}{m} / (4000 \times \qty{3.156e7}{s}) = \qty{4.1e4}{m/s}$, khoảng $\qty{41}{km/s}$. (d) Các ảnh đo chuyển động ngang qua bầu trời, tính bằng phần khoảng cách đến ngôi sao mà khí đi thêm mỗi năm. Tuổi này không cần đến khoảng cách. Tốc độ $\qty{19}{km/s}$ đến từ dịch chuyển Doppler, nên nó chỉ là phần chuyển động dọc đường ngắm. Khí ở mép vành chủ yếu đi ngang qua bầu trời, và có thể nhanh hơn phần khí mà ta đo được độ dịch chuyển. Tốc độ của khí cũng có thể đã thay đổi từ khi rời ngôi sao, nên tốc độ hôm nay chưa chắc là tốc độ trung bình. Cuối cùng, khoảng cách có mặt trong câu (a) và (b), và nó cũng có sai số.
+(a) Bán kính bằng nửa trục dài, tức 44 giây cung. Ở 790 parsec, góc này trải ra $44 \times 790 = 34800$ au, tức $\qty{3.5e4}{au}$. Đổi ra mét, $34800 \times \const{au} = \qty{5.2e15}{m}$. (b) $t = \qty{5.2e15}{m} / \qty{1.9e4}{m/s} = \qty{2.74e11}{s}$, tức $\qty{2.74e11}{s} / \qty{3.156e7}{s} = 8700$ năm. (c) $v = \qty{5.2e15}{m} / (4000 \times \qty{3.156e7}{s}) = \qty{4.1e4}{m/s}$, khoảng $\qty{41}{km/s}$. (d) Các ảnh đo chuyển động ngang qua bầu trời, tính bằng phần khoảng cách đến ngôi sao mà khí đi thêm mỗi năm. Tuổi này không cần đến khoảng cách. Tốc độ $\qty{19}{km/s}$ đến từ dịch chuyển Doppler, nên nó chỉ là phần chuyển động dọc đường ngắm. Khí ở mép vành chủ yếu đi ngang qua bầu trời, và có thể nhanh hơn phần khí mà ta đo được độ dịch chuyển. Tốc độ của khí cũng có thể đã thay đổi từ khi rời ngôi sao, nên tốc độ hôm nay chưa chắc là tốc độ trung bình. Cuối cùng, khoảng cách có mặt trong câu (a) và (b), và nó cũng có sai số.
 :::
 
 ::: answer exr:die-sirius-b-gravity
@@ -104,7 +104,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:die-betelgeuse-size
-(a) Bán kính ứng với nửa góc, 21,3 phần nghìn giây cung. Ở 168 parsec, góc này trải ra $0.0213 \times 168 = 3.58$ au. Đổi ra mét, $3.58 \times \const{au} = \qty{5.35e11}{m}$, và $\qty{5.35e11}{m} / \qty{6.957e8}{m} = 770\,R_\odot$. Từ các mô hình của mình, Joyce và cộng sự cho $764\,R_\odot$ [@joyce2020]. (b) Ở 3,58 au, sao sẽ nuốt Sao Thủy, Sao Kim, Trái Đất và Sao Hỏa. Sao Mộc, ở 5,2 au, vẫn ở bên ngoài. (c) Bán kính tỉ lệ với khoảng cách. Ở 153 parsec nó là $0.0213 \times 153 = 3.26$ au, tức $700\,R_\odot$. Ở 195 parsec nó là 4,15 au, tức $890\,R_\odot$. (d) $T_\mathrm{eff} = \qty{5772}{K} \times (85000/770^2)^{1/4} = \qty{5772}{K} \times 0.616 = \qty{3550}{K}$, khoảng $\qty{3600}{K}$. Đó là một ngôi sao đỏ, đúng như mắt ta thấy.
+(a) Bán kính ứng với nửa góc, 21,3 phần nghìn giây cung. Ở 168 parsec, góc này trải ra $0.0213 \times 168 = 3.58$ au. Đổi ra mét, $3.58 \times \const{au} = \qty{5.35e11}{m}$, và $\qty{5.35e11}{m} / \qty{6.957e8}{m} = 770\,R_\odot$. Từ các mô hình của mình, Joyce và cộng sự cho $764\,R_\odot$ [@joyce2020]. (b) Ở 3,58 au, sao sẽ nuốt Sao Thủy, Sao Kim, Trái Đất và Sao Hỏa. Sao Mộc, ở 5,2 au, vẫn ở bên ngoài. (c) Bán kính tỉ lệ với khoảng cách. Ở 153 parsec nó là $0.0213 \times 153 = 3.26$ au, tức $700\,R_\odot$. Ở 195 parsec nó là 4,15 au, tức $890\,R_\odot$. (d) $T_\mathrm{eff} = \qty{5772}{K} \times (85000/770^2)^{1/4} = \qty{5772}{K} \times 0.615 = \qty{3550}{K}$, khoảng $\qty{3600}{K}$. Đó là một ngôi sao đỏ, đúng như mắt ta thấy.
 :::
 
 ::: answer exr:die-stage-energy
@@ -112,11 +112,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:die-stage-energy
-(a) Năng lượng thu được trên mỗi nucleon bằng độ tăng của $B/A$: $7.68 - 7.07 = 0.61$ MeV, $7.98 - 7.68 = 0.30$ MeV và $8.79 - 7.98 = 0.81$ MeV. Một MeV trên mỗi nucleon ứng với $\qty{1.602e-13}{J} / \qty{1.661e-27}{kg} = \qty{9.65e13}{J/kg}$. Vậy ba bước cho $\qty{5.9e13}{J/kg}$, $\qty{2.9e13}{J/kg}$ và $\qty{7.8e13}{J/kg}$. Giá trị đầu khớp với $\qty{5.8e13}{J/kg}$ ở @ex:die-fuel-energy. (b) Lấy $6.4 \times 10^{14}$ chia cho từng giá trị, được 11, 22 và 8. (c) Từ heli đến sắt, $B/A$ tăng $8.79 - 7.07 = 1.72$ MeV, và $0.61/1.72 = 0.35$. Hai bước sau chia nhau phần còn lại. (d) $B/A$ so heli 4 với hai proton tự do và hai neutron tự do. Nhưng hiđrô mang vào bốn proton, và hai trong số đó phải biến thành neutron. Mỗi lần như vậy tốn 0,78 MeV, tức $2 \times 0.78/4 = 0.39$ MeV trên mỗi nucleon. Khi đó $7.07 - 0.39 = 6.68$ MeV, đúng như khối lượng cho.
+(a) Năng lượng thu được trên mỗi nucleon bằng độ tăng của $B/A$: $7.68 - 7.07 = 0.61$ MeV, $7.98 - 7.68 = 0.30$ MeV và $8.79 - 7.98 = 0.81$ MeV. Một MeV trên mỗi nucleon ứng với $\qty{1.602e-13}{J} / \qty{1.661e-27}{kg} = \qty{9.64e13}{J/kg}$. Vậy ba bước cho $\qty{5.9e13}{J/kg}$, $\qty{2.9e13}{J/kg}$ và $\qty{7.8e13}{J/kg}$. Giá trị đầu khớp với $\qty{5.8e13}{J/kg}$ ở @ex:die-fuel-energy. (b) Lấy $6.4 \times 10^{14}$ chia cho từng giá trị, được 11, 22 và 8. (c) Từ heli đến sắt, $B/A$ tăng $8.79 - 7.07 = 1.72$ MeV, và $0.61/1.72 = 0.35$. Hai bước sau chia nhau phần còn lại. (d) $B/A$ so heli 4 với hai proton tự do và hai neutron tự do. Nhưng hiđrô mang vào bốn proton, và hai trong số đó phải biến thành neutron. Mỗi lần như vậy tốn 0,78 MeV, tức $2 \times 0.78/4 = 0.39$ MeV trên mỗi nucleon. Khi đó $7.07 - 0.39 = 6.68$ MeV, đúng như khối lượng cho.
 :::
 
 ::: answer exr:die-chandrasekhar-iron
-(a) $M \approx (\hbar c/G)^{3/2} / (\mu_\mathrm{e} m_\mathrm{p})^2$. (b) $\mu_\mathrm{e} = 2.15$; $0.40\,M_\odot$ theo phép ước lượng và $1.24\,M_\odot$ theo giá trị đầy đủ. (c) Nhiệt của lõi cộng thêm vào áp suất của các electron.
+(a) $M \approx (\hbar c/G)^{3/2} / (\mu_\mathrm{e} m_\mathrm{p})^2$. (b) $\mu_\mathrm{e} = 2.154$; $0.40\,M_\odot$ theo phép ước lượng và $1.24\,M_\odot$ theo giá trị đầy đủ. (c) Nhiệt của lõi cộng thêm vào áp suất của các electron.
 :::
 
 ::: hint exr:die-chandrasekhar-iron
@@ -128,5 +128,5 @@ Thay $n_\mathrm{e} = M/(\mu_\mathrm{e} m_\mathrm{p} R^3)$ vào $\hbar c\, n_\mat
 $$ \hbar\, c \left( \frac{M}{\mu_\mathrm{e} m_\mathrm{p} R^3} \right)^{4/3} = \frac{G M^2}{R^4} . $$
 Cả hai vế tỉ lệ với $R^{-4}$, nên $\hbar c\, M^{4/3} / (\mu_\mathrm{e} m_\mathrm{p})^{4/3} = G M^2$. Khi đó $M^{2/3} = (\hbar c/G) (\mu_\mathrm{e} m_\mathrm{p})^{-4/3}$, và
 $$ M \approx \left( \frac{\hbar c}{G} \right)^{3/2} \frac{1}{(\mu_\mathrm{e} m_\mathrm{p})^2} \propto \mu_\mathrm{e}^{-2} . $$
-Mỗi nucleon có ít electron hơn thì áp suất nhỏ hơn với cùng sức nặng, nên giới hạn giảm. (b) Sắt 56 có 56 nucleon và 26 electron, nên $\mu_\mathrm{e} = 56/26 = 2.15$. Thừa số là $(2/2.15)^2 = 0.862$. Phép ước lượng cho $0.86 \times 0.46\,M_\odot = 0.40\,M_\odot$, còn giá trị đầy đủ thành $0.862 \times 1.44\,M_\odot = 1.24\,M_\odot$. (c) Lõi sắt không lạnh: silic cháy ở khoảng $\qty{3e9}{K}$ (@tbl:die-stages). Nhiệt của lõi cộng thêm vào áp suất của electron, nên lõi nóng đỡ được nhiều hơn lõi lạnh. Lớp vỏ silic tiếp tục thêm sắt vào, cho đến khi cả lõi nóng cũng không còn đứng vững được.
+Mỗi nucleon có ít electron hơn thì áp suất nhỏ hơn với cùng sức nặng, nên giới hạn giảm. (b) Sắt 56 có 56 nucleon và 26 electron, nên $\mu_\mathrm{e} = 56/26 = 2.154$. Thừa số là $(2/2.154)^2 = 0.862$. Phép ước lượng cho $0.86 \times 0.46\,M_\odot = 0.40\,M_\odot$, còn giá trị đầy đủ thành $0.862 \times 1.44\,M_\odot = 1.24\,M_\odot$. (c) Lõi sắt không lạnh: silic cháy ở khoảng $\qty{3e9}{K}$ (@tbl:die-stages). Nhiệt của lõi cộng thêm vào áp suất của electron, nên lõi nóng đỡ được nhiều hơn lõi lạnh. Lớp vỏ silic tiếp tục thêm sắt vào, cho đến khi cả lõi nóng cũng không còn đứng vững được.
 :::

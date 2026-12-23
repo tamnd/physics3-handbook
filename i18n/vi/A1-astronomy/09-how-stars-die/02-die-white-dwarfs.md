@@ -1,7 +1,7 @@
 ---
 title: Sao lùn trắng
 source: content/A1-astronomy/09-how-stars-die/02-die-white-dwarfs.md
-source_hash: 6a79ed9f
+source_hash: 613bf3f1
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -63,9 +63,9 @@ $$ R \approx \frac{\hbar^2}{G\, m_\mathrm{e}\, (2 m_\mathrm{p})^{5/3}} \, M^{-1/
 Phần lớn sao lùn trắng có khối lượng gần $0.6\,M_\odot$ [@carroll2007]. Ước lượng bán kính của một sao như thế từ @eq:die-wd-radius, và so với Trái Đất.
 
 Hằng số phía trước là
-$$ \frac{\hbar^2}{G\, m_\mathrm{e}\, (2 m_\mathrm{p})^{5/3}} = \frac{(\qty{1.0546e-34}{J.s})^2}{\const{G} \times \qty{9.109e-31}{kg} \times (\qty{3.345e-27}{kg})^{5/3}} = \qty{2.45e16}{m.kg^{1/3}} . $$
+$$ \frac{\hbar^2}{G\, m_\mathrm{e}\, (2 m_\mathrm{p})^{5/3}} = \frac{(\qty{1.0546e-34}{J.s})^2}{\const{G} \times \qty{9.109e-31}{kg} \times (\qty{3.345e-27}{kg})^{5/3}} = \qty{2.44e16}{m.kg^{1/3}} . $$
 Với $M = 0.6 \times \qty{1.988e30}{kg} = \qty{1.193e30}{kg}$, $M^{1/3} = \qty{1.06e10}{kg^{1/3}}$, nên
-$$ R \approx \frac{\qty{2.45e16}{m.kg^{1/3}}}{\qty{1.06e10}{kg^{1/3}}} = \qty{2.3e6}{m} , $$
+$$ R \approx \frac{\qty{2.44e16}{m.kg^{1/3}}}{\qty{1.06e10}{kg^{1/3}}} = \qty{2.3e6}{m} , $$
 khoảng $\qty{2300}{km}$, bằng một phần ba bán kính Trái Đất.
 :::
 

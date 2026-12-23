@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/09-how-stars-die/notes.md
-source_hash: 67082c06
+source_hash: 01aeeee6
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Năng lượng liên kết ở @fig:die-binding lấy từ Bảng Đánh giá Kh
 
 ## Sách khác
 
-- Giáo trình miễn phí của OpenStax theo một ngôi sao từ dãy chính tới sao khổng lồ đỏ ở Chương 22, và cái chết của các ngôi sao ở Chương 23, với sao lùn trắng ở Mục 23.1 và sao khối lượng lớn ở Mục 23.2 [@fraknoi2022, Chương 22 và 23].
+- Giáo trình miễn phí của OpenStax theo một ngôi sao từ dãy chính tới sao khổng lồ đỏ ở Chương 22. Chương 23 bàn về cái chết của các ngôi sao, với sao lùn trắng ở Mục 23.1 và sao khối lượng lớn ở Mục 23.2 [@fraknoi2022, Chương 22 và 23].
 - Carroll và Ostlie bàn về các giai đoạn cuối của sao ở Chương 13, còn sao lùn trắng, electron suy biến và giới hạn Chandrasekhar ở Chương 16, ở mức một khóa học thứ hai [@carroll2007, Chương 13 và 16].
 - Woosley, Heger và Weaver tổng quan đời sống và vụ nổ của sao khối lượng lớn cho giới nghiên cứu. Bảng I của bài cho các giai đoạn ở @tbl:die-stages [@woosley2002].
 

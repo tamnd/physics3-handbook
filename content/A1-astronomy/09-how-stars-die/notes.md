@@ -24,7 +24,7 @@ The binding energies of @fig:die-binding come from the Atomic Mass Evaluation. T
 
 ## Other books
 
-- The free OpenStax text follows a star from the main sequence to a red giant in Chapter 22, and the death of stars in Chapter 23, with white dwarfs in Section 23.1 and massive stars in Section 23.2 [@fraknoi2022, Chapters 22 and 23].
+- The free OpenStax text follows a star from the main sequence to a red giant in Chapter 22. Chapter 23 treats the death of stars, with white dwarfs in Section 23.1 and massive stars in Section 23.2 [@fraknoi2022, Chapters 22 and 23].
 - Carroll and Ostlie treat the late stages of stars in Chapter 13, and white dwarfs, degenerate electrons and the Chandrasekhar limit in Chapter 16, at the level of a second course [@carroll2007, Chapters 13 and 16].
 - Woosley, Heger and Weaver review the life and the explosion of massive stars for researchers. Table I of the review gives the stages of @tbl:die-stages [@woosley2002].
 
