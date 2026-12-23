@@ -2,13 +2,13 @@
 title: "A block on a table and a hanging mass"
 ---
 
-Lay a book on a table and tie a string to it. Run the string over a pulley clamped to the edge of the table, and hang a small bag from its end. With a light bag the book stays where it is. Add sugar to the bag a spoon at a time: at some load the book starts to slide, and then it speeds up all the way to the pulley. This section finds that load and the acceleration after the start, with the method of @sec:nla-method.
+Lay a book on a table and tie a string to it. Run the string over a pulley clamped to the edge of the table, and hang a small bag from its end. With a light bag the book stays where it is. Add sugar to the bag a spoon at a time. At some load the book starts to slide, and then it speeds up all the way to the pulley. This section finds that load and the acceleration after the start, with the method of @sec:nla-method.
 
 ## Two bodies, two diagrams
 
 @fig:nla-table-pulley (a) shows the set-up, with a block of mass $m_1$ on a level table and a hanging mass $m_2$. Two conditions keep the problem short. The string is light, does not stretch and stays tight, so the two bodies have accelerations of the same size $a$ (@sec:nla-connected). The pulley is light and smooth, so the string pulls on each body with the same tension $F_T$ (@sec:spr-tension). The air drag on both bodies is too small to count.
 
-Draw a free-body diagram for each body (@sec:trd-fbd), as in @fig:nla-table-pulley (b) and (c). Four forces act on the block: its weight $m_1 g$, the normal force $F_N$ of the table, the pull $F_T$ of the string toward the pulley, and the friction $F_f$ of the table against the motion. Two forces act on the hanging mass: its weight $m_2 g$ down, and the pull $F_T$ of the string up.
+Draw a free-body diagram for each body (@sec:trd-fbd), as in @fig:nla-table-pulley (b) and (c). Four forces act on the block. Its weight $m_1 g$ pulls down and the table pushes up with $F_N$. The string pulls it toward the pulley with $F_T$, and the friction $F_f$ of the table acts against the motion. Two forces act on the hanging mass: its weight $m_2 g$ down, and the pull $F_T$ of the string up.
 
 Give each body its own axis along its own motion: toward the pulley for the block, and down for the hanging mass. Then a positive $a$ means the same thing for both bodies, and one value of $a$ fits both equations. The block does not move up or down, so $F_N = m_1 g$. While it slides, the friction is $F_f = \mu_k F_N = \mu_k m_1 g$ (@eq:frc-kinetic). The second law, @eq:snd-second-law, for each body gives
 $$ F_T - \mu_k m_1 g = m_1 a , \qquad m_2 g - F_T = m_2 a . $$ {#eq:nla-table-pair}
@@ -55,7 +55,7 @@ Both sides are masses, and $g$ has dropped out, so the rule would hold on the Mo
 The block of @ex:nla-table, with $\mu_s = 0.30$ and $\mu_k = 0.20$, against the hanging mass. (a) The acceleration, with the dashed curve for a table with no friction. (b) The tension, with the dashed line for the weight of the hanging mass. Look at the jump where the block starts.
 :::
 
-In the moving version of @fig:nla-table-pulley you set the two masses and the coefficients of friction, and you see whether the block starts and how fast it then speeds up.
+In the moving version of @fig:nla-table-pulley you set the two masses and the coefficients of friction. You see whether the block starts and how fast it then speeds up.
 
 ::: check chk:nla-table-pulley
 1. A block of \qty{3.0}{kg} on a smooth, level table is pulled by a hanging mass of \qty{1.0}{kg}. Find the acceleration and the tension.

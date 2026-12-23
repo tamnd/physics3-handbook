@@ -8,10 +8,10 @@ over a light smooth pulley. A person pulls the free end down with 60 N, so the r
 F_T = 60 N. The weight is 49.05 N, the net force 10.95 N up and a = 2.19 m/s^2 up. From rest the bucket rises
 2.0 m in 1.351 s. Limiting cases: F_T = mg gives a = 0; F_T = 0 gives a = -g.
 
-TRAIN (ex:nla-train, fig:nla-train): three carts on a smooth level track, 2.0 kg (front), 1.5 kg (middle) and 0.50 kg
+TRAIN (ex:nla-train, fig:nla-train): three carts on a smooth level track, 1.0 kg (front), 1.5 kg (middle) and 1.5 kg
 (rear), 4.0 kg in all, linked by light strings that do not stretch. A pull of 12 N on the front cart gives
-a = 3.0 m/s^2. The string between the front and the middle cart pulls with 6.0 N (it speeds up 2.0 kg), and the
-string between the middle and the rear cart with 1.5 N. The weights are 19.62 N, 14.715 N and 4.905 N.
+a = 3.0 m/s^2. The string between the front and the middle cart pulls with 9.0 N (it speeds up 3.0 kg), and the
+string between the middle and the rear cart with 4.5 N. The weights are 9.81 N, 14.715 N and 14.715 N.
 
 TWO BLOCKS (fig:nla-two-blocks): blocks of 3.0 kg and 1.0 kg on a smooth level table, linked by a light string that
 does not stretch, pulled by 6.0 N: a = 1.5 m/s^2. Pulled at the 3.0 kg block, the string pulls with 1.5 N; pulled at
@@ -50,13 +50,13 @@ BUCKET_TIME = math.sqrt(2 * BUCKET_H / BUCKET_A)
 assert abs(BUCKET_A - 2.19) < 1e-9 and round(BUCKET_TIME, 2) == 1.35
 
 # ------------------------------------------------------------------------------------------------ 02: the train
-TRAIN_M = (2.0, 1.5, 0.5)                    # kg, front to rear
+TRAIN_M = (1.0, 1.5, 1.5)                    # kg, front to rear
 TRAIN_P = 12.0                               # N
 TRAIN_A = TRAIN_P / sum(TRAIN_M)
 TRAIN_T12 = (TRAIN_M[1] + TRAIN_M[2]) * TRAIN_A
 TRAIN_T23 = TRAIN_M[2] * TRAIN_A
 TRAIN_W = tuple(m * G for m in TRAIN_M)
-assert TRAIN_A == 3.0 and TRAIN_T12 == 6.0 and TRAIN_T23 == 1.5
+assert TRAIN_A == 3.0 and TRAIN_T12 == 9.0 and TRAIN_T23 == 4.5
 assert abs(TRAIN_P - TRAIN_T12 - TRAIN_M[0] * TRAIN_A) < 1e-12
 assert abs(TRAIN_T12 - TRAIN_T23 - TRAIN_M[1] * TRAIN_A) < 1e-12
 

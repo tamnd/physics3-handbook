@@ -19,7 +19,9 @@ The same block, m1 = 2.0 kg, on the slope; a hanging mass m2 = 1.8 kg. F_g1 = 19
 F_perp = F_g1 d/L = 15.696 N, m2 g = 17.658 N. Without friction: a = (m2 - m1 h/L) g / (m1 + m2) = 1.549 m/s^2, F_T =
 14.870 N. With mu_k = 0.20: friction 3.139 N down the slope, a = (m2 - m1 (h + mu_k d)/L) g / (m1 + m2) = 0.7228
 m/s^2, F_T = 16.357 N. With mu_s = 0.30 the block stays at rest for 0.72 kg <= m2 <= 1.68 kg; below 0.72 kg it slides
-down, above 1.68 kg it is pulled up (fig:nla-slope-band). At m2 = 0, a = -4.316 m/s^2 (the block slides down alone).
+down, above 1.68 kg it is pulled up (fig:nla-slope-band). At m2 = 0, a = -4.316 m/s^2 (the block slides down by itself). The three
+cases of fig:nla-slope-pulley use m2 = 1.8 kg (pulled up), 0.4 kg (slides down, a = -1.962 m/s^2) and 1.0 kg (at rest;
+static friction F_par - m2 g = 1.962 N up the slope).
 
 MILESTONE (06). Problem 1 (fig:nla-ms-slope): two books of 1.0 kg each on the wooden board of the tilt lab
 (lab:frc-tilt-board), L = 1.000 m. One book gave mu_s = 0.35 +- 0.02; so the pair is predicted to slip at h/d = 0.35
@@ -220,8 +222,9 @@ if __name__ == "__main__":
     print(f"05 slope: F_g {SP_FG:.4f} N, F_par {SP_PAR:.4f} N, F_perp {SP_PERP:.4f} N, m2 g {SP_W2:.4f} N, "
           f"friction {SP_FK:.4f} N")
     print(f"05 no friction: a {SP_A0:.4f} m/s^2, F_T {SP_T0:.4f} N; mu_k 0.20: a {SP_A:.4f} m/s^2, F_T {SP_T:.4f} N")
-    print(f"05 rest for {SP_LOW:.2f} kg to {SP_HIGH:.2f} kg; alone a {SP_A_ALONE:.4f} m/s^2; cases "
-          + ", ".join(f"{m} kg: {slope_a(SP_M1, m, SP_MUS, SP_MUK):.4f}" for m in SP_CASES))
+    print(f"05 rest for {SP_LOW:.2f} kg to {SP_HIGH:.2f} kg; by itself a {SP_A_ALONE:.4f} m/s^2; cases "
+          + ", ".join(f"{m} kg: {slope_a(SP_M1, m, SP_MUS, SP_MUK):.4f}" for m in SP_CASES)
+          + f"; static friction in (c) {SP_STATIC:.4f} N")
     print(f"06 p1: h {MS_H:.4f} m, d {MS_D:.4f} m, h from {MS_H_LO:.4f} to {MS_H_HI:.4f} m, F_par {MS_PAR:.4f} N, "
           f"F_perp {MS_PERP:.4f} N, a after slip {MS_A:.4f} m/s^2")
     print(f"06 p3: a {LF_A} m/s^2, F_N {LF_FN:.2f} N, scale {LF_KG:.3f} kg; lab: v {LAB_V:.3f} m/s, a {LAB_APRED:.4f}"

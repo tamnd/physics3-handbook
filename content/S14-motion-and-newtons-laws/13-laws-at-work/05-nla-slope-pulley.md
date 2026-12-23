@@ -13,7 +13,7 @@ As in @sec:frc-slope-parts, the weight of the block has a part $F_\parallel = m_
 Compare $m_2 g$ with $F_\parallel$. If $m_2 g$ is larger by more than $\mu_s F_\perp$, the hanging mass pulls the block up the slope, @fig:nla-slope-pulley (a). If $F_\parallel$ is larger by more than $\mu_s F_\perp$, the block slides down and lifts the hanging mass, (b). In between, static friction holds both bodies at rest, (c). Divide by $g$, and the case of rest becomes a band of hanging masses:
 $$ \frac{m_1 (h - \mu_s d)}{L} \le m_2 \le \frac{m_1 (h + \mu_s d)}{L} . $$ {#eq:nla-slope-rest}
 
-Friction always acts against the motion, or against the start of motion. So it points down the slope in case (a) and up the slope in case (b). In case (c) it points whichever way holds the block. When $h/d$ is less than $\mu_s$, the left side of @eq:nla-slope-rest is negative: the block rests on the slope by itself, as in @eq:frc-slip, and it can never slide down.
+Friction always acts against the motion, or against the start of motion. So it points down the slope in case (a) and up the slope in case (b). In case (c) it points whichever way holds the block. When $h/d$ is less than $\mu_s$, the left side of @eq:nla-slope-rest is negative. The block then rests on the slope by itself, as in @eq:frc-slip, and it can never slide down.
 
 ::: figure fig:nla-slope-pulley {fig=s14-13-slope-pulley width=1 interactive=nla-slope-pulley}
 The same block on the same slope, with three different hanging masses. (a) A heavy hanging mass pulls the block up the slope. (b) A light one is pulled up as the block slides down. (c) Between the two, static friction holds both at rest. The open arrows show the motion. Look at the direction of the friction on the block in each case.
@@ -21,7 +21,7 @@ The same block on the same slope, with three different hanging masses. (a) A hea
 
 ## The acceleration
 
-Take case (a). Give the block an axis up the slope and the hanging mass an axis down, so that a positive $a$ means the same motion for both. While the block slides, the friction is $\mu_k F_\perp$, down the slope. The second law for each body gives
+Take case (a). Give the block an axis up the slope and the hanging mass an axis down. Then a positive $a$ means the same motion for both. While the block slides, the friction is $\mu_k F_\perp$, down the slope. The second law for each body gives
 $$ F_T - F_\parallel - \mu_k F_\perp = m_1 a , \qquad m_2 g - F_T = m_2 a . $$
 
 Add the two equations. The tension drops out again, and
@@ -63,7 +63,7 @@ The free-body diagrams of @ex:nla-slope with friction, to one scale. (a) The blo
 The acceleration of the block of @ex:nla-slope up the slope, against the hanging mass, with $\mu_s = 0.30$ and $\mu_k = 0.20$. The dashed curve is for a slope with no friction. Look at the band of masses where both bodies stay at rest.
 :::
 
-In the moving version of @fig:nla-slope-pulley you set the slope, the two masses and the coefficients of friction, and you see whether the block goes up, goes down or stays at rest.
+In the moving version of @fig:nla-slope-pulley you set the slope, the two masses and the coefficients of friction. You see whether the block goes up, goes down or stays at rest.
 
 ::: check chk:nla-slope-pulley
 1. With no friction, which hanging mass keeps the block of @ex:nla-slope at rest?
