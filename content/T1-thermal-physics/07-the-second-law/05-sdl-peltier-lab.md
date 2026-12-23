@@ -29,7 +29,7 @@ The kit of @lab:sdl-peltier, not to scale. A heat sink stands in a bowl of water
 9. Log the two temperatures for \qty{10}{min}, and write down the current every two minutes.
 
 ::: safety
-Never drive the module without the heat sink in water. Its hot face passes \qty{100}{°C} within seconds, and the module fails. Keep to \qty{5}{V}. Water from the kettle scalds, so set the bowl on a flat, steady table. Keep the water away from the Arduino, the supply and the meter, and dry your hands before you touch them.
+Never drive the module without the heat sink in water. Without it the hot face soon passes \qty{100}{°C}, and the module fails. Keep to \qty{5}{V}. Water from the kettle scalds, so set the bowl on a flat, steady table. Keep the water away from the Arduino, the supply and the meter, and dry your hands before you touch them.
 :::
 :::
 
@@ -64,7 +64,7 @@ $$ \eta = \frac{P}{\Phi_\mathrm{h}} = \frac{0.320}{23.4} = 0.0137 . $$
 Simulated readings of @lab:sdl-peltier. (a) Part 1: the temperatures of the cup and the bowl against the time. (b) Part 1: the voltage across the resistor. (c) Part 2: the module driven as a fridge. The cup falls below the bowl after a few seconds and ends at \qty{10.5}{°C}, while the bowl warms to \qty{22.5}{°C}.
 :::
 
-*The errors.* The probes read in steps of \qty{0.0625}{K}, which is \qty{1}{\%} of the fall of \qty{5.625}{K}. Each probe may be off by up to \qty{0.5}{K} [@maxim2019ds18b20], but a fall is a difference of one probe, so the offset cancels. The loss to the air is the larger doubt. On the foam the cup loses heat through its base as well, and on the module it does not. A loss of \qty{4}{W} instead of \qty{6}{W} would give $\eta = 0.320/25.4 = 0.0126$, still less than a tenth of the limit.
+*The errors.* The probes read in steps of \qty{0.0625}{K}, which is \qty{1}{\%} of the fall of \qty{5.625}{K}. Each probe may be off by up to \qty{0.5}{K} [@maxim2019ds18b20], but a fall is a difference of one probe, so the offset cancels. The loss to the air is the larger doubt. On the foam the cup loses heat through its base as well, and on the module it does not. A loss of \qty{4}{W} instead of \qty{6}{W} would give $\eta = 0.320/25.4 = 0.0126$, still less than a tenth of the limit. The simulated cup is water only. A real steel cup of \qty{100}{g} holds about \qty{50}{J/K} more, \qty{8}{\%} of the \qty{628}{J/K} of the water, so weigh yours empty and add its heat capacity.
 
 ## The analysis of part 2
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/01-problems-of-1900/solutions.md
-source_hash: "8514ceb5"
+source_hash: "2d51f054"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Tự kiểm tra
 
 ::: answer chk:cri-classical-physics
-1. Mỗi lí thuyết đều giả thiết rằng năng lượng có thể nhận mọi giá trị, nhỏ bao nhiêu cũng được: một con lắc có thể dao động với mọi biên độ, một sóng có thể yếu bao nhiêu cũng được, và một phân tử có thể chuyển động với mọi tốc độ. Cơ học và thuyết động học cũng giả thiết rằng một vật có vị trí và vận tốc xác định tại mỗi thời điểm.
+1. Mỗi lí thuyết đều giả thiết rằng năng lượng có thể nhận mọi giá trị, nhỏ bao nhiêu cũng được. Con lắc có thể dao động với mọi biên độ, sóng có thể yếu bao nhiêu cũng được, và phân tử có thể chuyển động với mọi tốc độ. Cơ học và thuyết động học cũng giả thiết rằng một vật có vị trí và vận tốc xác định tại mỗi thời điểm.
 2. $v_\mathrm{rms} = \sqrt{3RT/M}$ tăng theo $\sqrt{T}$, nên tăng $\sqrt{2} = 1{,}41$ lần.
 3. Đám mây thứ nhất là ête, mà thí nghiệm của Michelson và Morley không phát hiện được; nó dẫn tới thuyết tương đối. Đám mây thứ hai là sự phân bố đều năng lượng, vốn dự đoán những nhiệt dung không đo được; nó dẫn tới vật lí lượng tử.
 :::
@@ -22,7 +22,7 @@ reviewed_by: ""
 
 ::: answer chk:cri-cavity
 1. $g(\nu) \propto \nu^2$, nên số mode tăng 4 lần.
-2. Lập luận của Kirchhoff: nếu hai hốc ở cùng nhiệt độ, nối với nhau qua một bộ lọc, chứa bức xạ khác nhau, thì năng lượng sẽ truyền từ hốc này sang hốc kia mà không cần công, và định luật thứ hai cấm điều đó.
+2. Lập luận của Kirchhoff dùng hai hốc ở cùng nhiệt độ, nối với nhau qua một bộ lọc. Nếu chúng chứa bức xạ khác nhau, năng lượng sẽ truyền từ hốc này sang hốc kia mà không cần công, và định luật thứ hai cấm điều đó.
 3. Các tần số thấp nhất. Ở điểm thấp nhất của FIRAS, định luật lớn hơn giá trị đúng 1,93 lần, và ở các tần số cao hơn thì lớn hơn nhiều.
 :::
 
@@ -39,9 +39,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:cri-new-rays
-1. Hai tính chất bất kì trong số này: chúng xuyên qua bìa đen, giấy, gỗ và thịt; xương và kim loại chặn chúng lại; nam châm không làm chúng lệch; chúng đi theo đường thẳng từ chỗ tia âm cực đập vào thuỷ tinh; Röntgen không thể làm chúng phản xạ hay khúc xạ.
+1. Hai tính chất bất kì trong số này. Chúng xuyên qua bìa đen, giấy, gỗ và thịt; xương và kim loại chặn chúng lại. Nam châm không làm chúng lệch. Chúng đi theo đường thẳng từ chỗ tia âm cực đập vào thuỷ tinh. Röntgen không thể làm chúng phản xạ hay khúc xạ.
 2. Ông giữ các muối trong bóng tối, và chúng vẫn làm đen các kính ảnh được bọc kín.
-3. Một gam rađi toả nhiệt liên tục, mà không có thay đổi nào mà một nhà hoá học có thể thấy và không có nguồn năng lượng nào mà người ta biết.
+3. Một gam rađi toả nhiệt liên tục. Nhà hoá học không thấy nó thay đổi gì, và không ai biết năng lượng đến từ đâu.
 :::
 
 ## Bài tập
@@ -67,7 +67,7 @@ $\qty{106}{g/mol}$: bạc, $\qty{107.9}{g/mol}$.
 :::
 
 ::: solution exr:cri-atomic-weight
-Định luật cho $C \approx 3R = \qty{24.94}{J/(mol.K)}$ cho mỗi mol. Khi đó $M = C/c = 24{,}94/0{,}235\ \mathrm{g/mol} = \qty{106}{g/mol}$. Kim loại màu trắng có khối lượng mol gần nhất là bạc, $\qty{107.9}{g/mol}$. Định luật chỉ xác định nguyên tử khối với sai số vài phần trăm, nhưng như vậy là đủ để chọn giữa các giá trị khác nhau 2 hay 3 lần.
+Định luật cho $C \approx 3R = \qty{24.94}{J/(mol.K)}$ cho mỗi mol. Khi đó $M = C/c = 24{,}94/0{,}235\ \mathrm{g/mol} = \qty{106}{g/mol}$. Kim loại màu trắng có khối lượng mol gần nhất là bạc, $\qty{107.9}{g/mol}$. Định luật chỉ xác định nguyên tử khối với sai số vài phần trăm. Như vậy là đủ để chọn giữa các giá trị khác nhau 2 hay 3 lần.
 :::
 
 ::: answer exr:cri-hydrogen-half
@@ -75,7 +75,7 @@ $\qty{106}{g/mol}$: bạc, $\qty{107.9}{g/mol}$.
 :::
 
 ::: solution exr:cri-hydrogen-half
-(a) $C_V/R = \qty{12.509}{J/(mol.K)}/\const[4]{R} = 1{,}50$ ở $\qty{50}{K}$: chỉ có chuyển động tịnh tiến. Ở $\qty{150}{K}$, $2{,}05$: chuyển động tịnh tiến và khoảng một nửa chuyển động quay. Ở $\qty{400}{K}$, $2{,}51$: chuyển động tịnh tiến và chuyển động quay, không có dao động. (b) Tệp cho $1{,}992$ ở $\qty{140}{K}$ và $2{,}023$ ở $\qty{145}{K}$, nên $C_V/R = 2{,}0$ ở gần $\qty{141}{K}$, tức $\qty{140}{K}$ khi làm tròn đến $\qty{5}{K}$. (c) Với cùng tốc độ góc, mômen quán tính lớn hơn cho năng lượng lớn hơn, nên với cùng năng lượng, một phân tử có mômen quán tính lớn hơn quay chậm hơn. Nếu năng lượng nhỏ nhất được phép của một chuyển động quay giảm khi mômen quán tính tăng, thì chuyển động quay của nitơ bắt đầu ở nhiệt độ thấp hơn nhiều so với của hiđrô. Chương 9 cho thấy năng lượng nhỏ nhất tỉ lệ nghịch với mômen quán tính.
+(a) $C_V/R = \qty{12.509}{J/(mol.K)}/\const[4]{R} = 1{,}50$ ở $\qty{50}{K}$: chỉ có chuyển động tịnh tiến. Ở $\qty{150}{K}$, $2{,}05$: chuyển động tịnh tiến và khoảng một nửa chuyển động quay. Ở $\qty{400}{K}$, $2{,}51$: chuyển động tịnh tiến và chuyển động quay, không có dao động. (b) Tệp cho $1{,}992$ ở $\qty{140}{K}$ và $2{,}023$ ở $\qty{145}{K}$, nên $C_V/R = 2{,}0$ ở gần $\qty{141}{K}$, tức $\qty{140}{K}$ khi làm tròn đến $\qty{5}{K}$. (c) Với cùng tốc độ góc, mômen quán tính lớn hơn cho năng lượng lớn hơn. Vì vậy với cùng năng lượng, phân tử có mômen quán tính lớn hơn quay chậm hơn. Giả sử năng lượng nhỏ nhất được phép của chuyển động quay giảm khi mômen quán tính tăng. Khi đó chuyển động quay của nitơ bắt đầu ở nhiệt độ thấp hơn nhiều so với của hiđrô. Chương 9 cho thấy năng lượng nhỏ nhất tỉ lệ nghịch với mômen quán tính.
 :::
 
 ::: answer exr:cri-equipartition-cond
@@ -83,7 +83,7 @@ $\qty{106}{g/mol}$: bạc, $\qty{107.9}{g/mol}$.
 :::
 
 ::: solution exr:cri-equipartition-cond
-(a) Quả bóng đang lăn không ở trạng thái cân bằng nhiệt: năng lượng của nó truyền vào cái bát và không khí. Khi nó đã dừng lại, nó ở trạng thái cân bằng, và động năng trung bình của nó là $\frac{1}{2}k_\mathrm{B}T$ cho mỗi số hạng, quá nhỏ để có thể thấy. (b) Dao động được tạo ra bằng tay, không phải bởi các va chạm của phân tử, nên nó không ở trạng thái cân bằng; và ở $60^\circ$, năng lượng là $mgl(1 - \cos\theta)$, không phải là một bình phương của $\theta$. (c) Không có điều kiện nào không thoả mãn: hạt bụi ở trạng thái cân bằng với không khí, chuyển động của nó là cổ điển, và động năng của nó là một tổng các bình phương. Nó chuyển động một cách ngẫu nhiên, tức chuyển động Brown, với động năng trung bình $\frac{3}{2}k_\mathrm{B}T$. (d) Dao động của hiđrô không được tính ở $\qty{300}{K}$ (@fig:cri-hydrogen): điều kiện cơ học cổ điển đúng không thoả mãn.
+(a) Quả bóng đang lăn không ở trạng thái cân bằng nhiệt: năng lượng của nó truyền vào cái bát và không khí. Khi nó đã dừng lại, nó ở trạng thái cân bằng, và động năng trung bình của nó là $\frac{1}{2}k_\mathrm{B}T$ cho mỗi số hạng, quá nhỏ để có thể thấy. (b) Dao động được tạo ra bằng tay, không phải bởi các va chạm của phân tử, nên nó không ở trạng thái cân bằng. Ngoài ra, ở $60^\circ$, năng lượng là $mgl(1 - \cos\theta)$, không phải là bình phương của $\theta$. (c) Không có điều kiện nào không thoả mãn: hạt bụi ở trạng thái cân bằng với không khí, chuyển động của nó là cổ điển, và động năng của nó là một tổng các bình phương. Nó chuyển động một cách ngẫu nhiên, tức chuyển động Brown, với động năng trung bình $\frac{3}{2}k_\mathrm{B}T$. (d) Dao động của hiđrô không được tính ở $\qty{300}{K}$ (@fig:cri-hydrogen): điều kiện cơ học cổ điển đúng không thoả mãn.
 :::
 
 ::: answer exr:cri-modes-red
@@ -91,7 +91,7 @@ $1{,}0 \times 10^{11}$, bằng 0,26 lần số mode của ánh sáng xanh lục.
 :::
 
 ::: solution exr:cri-modes-red
-$\Delta N = (8\pi V/3)(1/\lambda_1^3 - 1/\lambda_2^3)$ với $\lambda_1 = \qty{700}{nm}$, $\lambda_2 = \qty{701}{nm}$ và $V = \qty{1e-6}{m^3}$ cho $1{,}04 \times 10^{11}$. Tỉ số với dải xanh lục là $0{,}261$. Với một dải hẹp, $\Delta N \approx 8\pi V\Delta\lambda/\lambda^4$, nên tỉ số là $(500/700)^4 = 0{,}260$. Mật độ mode trên một đơn vị tần số tăng theo $\nu^2$, và một dải có độ rộng cố định theo bước sóng thì rộng hơn theo tần số ở bước sóng ngắn, thêm một thừa số $\nu^2$ nữa.
+$\Delta N = (8\pi V/3)(1/\lambda_1^3 - 1/\lambda_2^3)$ với $\lambda_1 = \qty{700}{nm}$, $\lambda_2 = \qty{701}{nm}$ và $V = \qty{1e-6}{m^3}$ cho $1{,}04 \times 10^{11}$. Tỉ số với dải xanh lục là $0{,}261$. Với một dải hẹp, $\Delta N \approx 8\pi V\Delta\lambda/\lambda^4$, nên tỉ số là $(500/700)^4 = 0{,}260$. Mật độ mode trên một đơn vị tần số tăng theo $\nu^2$. Một dải có độ rộng cố định theo bước sóng cũng rộng hơn theo tần số ở bước sóng ngắn, thêm một thừa số $\nu^2$ nữa.
 :::
 
 ::: answer exr:cri-membrane
@@ -119,15 +119,15 @@ $$
 u_\lambda = u_\nu\frac{c}{\lambda^2} = \frac{8\pi}{c^3}\frac{c^2}{\lambda^2}k_\mathrm{B}T\frac{c}{\lambda^2} = \frac{8\pi k_\mathrm{B}T}{\lambda^4}.
 $$
 
-$u_\nu$ là năng lượng trên một đơn vị tần số và $u_\lambda$ là năng lượng trên một đơn vị bước sóng, với các đơn vị khác nhau. Một dải $\qty{1}{nm}$ ở $\qty{400}{nm}$ bao phủ nhiều tần số hơn một dải $\qty{1}{nm}$ ở $\qty{800}{nm}$, nên phép đổi biến cần thừa số $|\mathrm{d}\nu/\mathrm{d}\lambda|$.
+$u_\nu$ là năng lượng trên một đơn vị tần số và $u_\lambda$ là năng lượng trên một đơn vị bước sóng, với các đơn vị khác nhau. Một dải $\qty{1}{nm}$ ở $\qty{400}{nm}$ bao phủ nhiều tần số hơn một dải $\qty{1}{nm}$ ở $\qty{800}{nm}$. Vì vậy phép đổi biến cần thừa số $|\mathrm{d}\nu/\mathrm{d}\lambda|$.
 :::
 
 ::: answer exr:cri-firas-ratio
-(a) $\qty{68.1}{GHz}$: 1,93; $\qty{81.5}{GHz}$: 2,23; $\qty{95.3}{GHz}$: 2,60; $\qty{163.4}{GHz}$: 5,83. (b) Tỉ số giảm đều khi tần số giảm, tiến về 1, phù hợp với nhận định; FIRAS không đạt tới các tần số mà ở đó tỉ số gần bằng 1.
+(a) $\qty{68.1}{GHz}$: 1,93; $\qty{81.5}{GHz}$: 2,23; $\qty{95.3}{GHz}$: 2,60; $\qty{163.4}{GHz}$: 5,83. (b) Tỉ số giảm đều về 1 khi tần số giảm, phù hợp với nhận định. FIRAS không đạt tới các tần số mà ở đó tỉ số gần bằng 1.
 :::
 
 ::: solution exr:cri-firas-ratio
-(a) $\nu = c \times (1/\lambda)$: với $\qty{2.27}{cm^{-1}} = \qty{227}{m^{-1}}$, $\nu = \qty{6.805e10}{Hz}$. Độ chói theo Rayleigh-Jeans là $2\nu^2k_\mathrm{B}T/c^2 = \qty{3.877e-18}{W/(m^2 Hz sr)} = 387{,}7\ \mathrm{MJy/sr}$, và tỉ số của nó với $200{,}723\ \mathrm{MJy/sr}$ là $1{,}93$. Tương tự, $\qty{2.72}{cm^{-1}}$ ($\qty{81.5}{GHz}$) cho $2{,}23$, $\qty{3.18}{cm^{-1}}$ ($\qty{95.3}{GHz}$) cho $2{,}60$, và $\qty{5.45}{cm^{-1}}$ ($\qty{163.4}{GHz}$) cho $5{,}83$. (b) Tỉ số tăng theo tần số, nhanh hơn một đường thẳng, và giảm về 1 khi tần số giảm. Số liệu phù hợp với nhận định, nhưng không chứng minh được nó: điểm thấp nhất của FIRAS vẫn còn cách định luật 2 lần. Các phép đo vô tuyến ở vài gigahéc kiểm tra giới hạn này.
+(a) $\nu = c \times (1/\lambda)$: với $\qty{2.27}{cm^{-1}} = \qty{227}{m^{-1}}$, $\nu = \qty{6.805e10}{Hz}$. Độ chói theo Rayleigh-Jeans là $2\nu^2k_\mathrm{B}T/c^2 = \qty{3.877e-18}{W/(m^2 Hz sr)} = 387{,}7\ \mathrm{MJy/sr}$, và tỉ số của nó với $200{,}723\ \mathrm{MJy/sr}$ là $1{,}93$. Tương tự, $\qty{2.72}{cm^{-1}}$ ($\qty{81.5}{GHz}$) cho $2{,}23$ và $\qty{3.18}{cm^{-1}}$ ($\qty{95.3}{GHz}$) cho $2{,}60$. Hàng ở $\qty{5.45}{cm^{-1}}$ ($\qty{163.4}{GHz}$) cho $5{,}83$. (b) Tỉ số tăng theo tần số, nhanh hơn một đường thẳng, và giảm về 1 khi tần số giảm. Số liệu phù hợp với nhận định, nhưng chưa đủ để khẳng định nó. Điểm thấp nhất của FIRAS vẫn còn cách định luật 2 lần. Các phép đo vô tuyến ở vài gigahéc kiểm tra giới hạn này.
 :::
 
 ::: answer exr:cri-cutoff
@@ -135,7 +135,7 @@ $u_\nu$ là năng lượng trên một đơn vị tần số và $u_\lambda$ là
 :::
 
 ::: hint exr:cri-cutoff
-(a) Lấy tích phân @eq:cri-rayleigh-jeans từ 0 đến $\nu_c$. (b) Cho kết quả bằng $aT^4$ và giải ra $\nu_c$. (c) Viết $\nu_c^3$ dưới dạng một luỹ thừa của $T$: có vẻ một mode chỉ được tính khi $k_\mathrm{B}T$ lớn hơn một năng lượng nào đó tăng theo tần số của mode.
+(a) Lấy tích phân @eq:cri-rayleigh-jeans từ 0 đến $\nu_c$. (b) Cho kết quả bằng $aT^4$ và giải ra $\nu_c$. (c) Viết $\nu_c^3$ dưới dạng luỹ thừa của $T$. Có vẻ một mode chỉ được tính khi $k_\mathrm{B}T$ lớn hơn một năng lượng nào đó tăng theo tần số của mode.
 :::
 
 ::: answer exr:cri-balmer-fit
@@ -183,7 +183,7 @@ $\qty{3.2e7}{s}$, khoảng một năm.
 :::
 
 ::: solution exr:cri-delay-dim
-Công suất chiếu vào một nguyên tử là $\qty{1e-6}{W/m^2} \times \qty{1e-20}{m^2} = \qty{1e-26}{W}$, nên $t = \qty{3.2e-19}{J}/\qty{1e-26}{W} = \qty{3.2e7}{s}$, khoảng một năm. Một camera ghi được hình ảnh của một cảnh như vậy trong chưa đến một giây, nên một số nguyên tử của nó nhận cả một phần năng lượng một lần. Trong bức tranh sóng, không nguyên tử nào có thể thu năng lượng nhanh như vậy.
+Công suất chiếu vào một nguyên tử là $\qty{1e-6}{W/m^2} \times \qty{1e-20}{m^2} = \qty{1e-26}{W}$, nên $t = \qty{3.2e-19}{J}/\qty{1e-26}{W} = \qty{3.2e7}{s}$, khoảng một năm. Camera ghi được hình ảnh của một cảnh như vậy trong chưa đến một giây. Vậy một số nguyên tử của nó nhận cả một phần năng lượng một lần. Trong bức tranh sóng, không nguyên tử nào có thể thu năng lượng nhanh như vậy.
 :::
 
 ::: answer exr:cri-radium-life
@@ -199,7 +199,7 @@ $\tau = 1600\ \mathrm{years}/\ln 2 = 2300$ năm $= \qty{7.3e10}{s}$. Tổng năn
 :::
 
 ::: solution exr:cri-dvd-orders
-(a) $\sin\theta = \lambda/d$ cho $\sin\theta = 435{,}83/740 = 0{,}58896$, $\theta = \qty{36.08}{°}$, và $579{,}07/740 = 0{,}78253$, $\theta = \qty{51.49}{°}$. (b) $\sin\theta = n\lambda/d$ với $d = \qty{1600}{nm}$. Với $\qty{405}{nm}$ nó là $0{,}2531$, $0{,}5063$ và $0{,}7594$, nên $\theta = \qty{14.66}{°}$, $\qty{30.41}{°}$ và $\qty{49.41}{°}$. Với $\qty{700}{nm}$ nó là $0{,}4375$ và $0{,}8750$, nên $\theta = \qty{25.94}{°}$ và $\qty{61.04}{°}$; bậc ba sẽ cần $\sin\theta = 1{,}31$, và nó không tồn tại. (c) Bậc hai của $\qty{700}{nm}$, ở $\qty{61.04}{°}$, nằm xa hơn bậc ba của $\qty{405}{nm}$, ở $\qty{49.41}{°}$, nên hai bậc chồng lên nhau. Cùng một góc cần $2\lambda_2 = 3\lambda_3$. Bậc ba bắt đầu ở $\lambda_3 = \qty{405}{nm}$, ứng với $\lambda_2 = 3 \times 405/2 = \qty{607.5}{nm}$; bậc hai kết thúc ở $\lambda_2 = \qty{700}{nm}$, ứng với $\lambda_3 = 2 \times 700/3 = \qty{466.7}{nm}$. Trên một đĩa CD, màu cam và màu đỏ của bậc hai rơi vào màu tím và màu lam của bậc ba, và một vạch trong khoảng đó có hai bước sóng có thể. Đĩa DVD chỉ có bậc một trong vùng nhìn thấy, nên không có hai bậc nào chồng lên nhau, và các vạch của nó gần nhau hơn, nên bậc một trải ra trên một góc rộng hơn.
+(a) $\sin\theta = \lambda/d$ cho $\sin\theta = 435{,}83/740 = 0{,}58896$, $\theta = \qty{36.08}{°}$, và $579{,}07/740 = 0{,}78253$, $\theta = \qty{51.49}{°}$. (b) $\sin\theta = n\lambda/d$ với $d = \qty{1600}{nm}$. Với $\qty{405}{nm}$ nó là $0{,}2531$, $0{,}5063$ và $0{,}7594$, nên $\theta = \qty{14.66}{°}$, $\qty{30.41}{°}$ và $\qty{49.41}{°}$. Với $\qty{700}{nm}$ nó là $0{,}4375$ và $0{,}8750$, nên $\theta = \qty{25.94}{°}$ và $\qty{61.04}{°}$; bậc ba sẽ cần $\sin\theta = 1{,}31$, và nó không tồn tại. (c) Bậc hai của $\qty{700}{nm}$, ở $\qty{61.04}{°}$, nằm xa hơn bậc ba của $\qty{405}{nm}$, ở $\qty{49.41}{°}$. Vì vậy hai bậc chồng lên nhau. Cùng một góc cần $2\lambda_2 = 3\lambda_3$. Bậc ba bắt đầu ở $\lambda_3 = \qty{405}{nm}$, ứng với $\lambda_2 = 3 \times 405/2 = \qty{607.5}{nm}$; bậc hai kết thúc ở $\lambda_2 = \qty{700}{nm}$, ứng với $\lambda_3 = 2 \times 700/3 = \qty{466.7}{nm}$. Trên đĩa CD, màu cam và màu đỏ của bậc hai rơi vào màu tím và màu lam của bậc ba. Khi đó một vạch trong khoảng này có hai bước sóng có thể. Đĩa DVD chỉ có bậc một trong vùng nhìn thấy, nên không có hai bậc nào chồng lên nhau. Các vạch của nó cũng gần nhau hơn, nên bậc một trải ra trên một góc rộng hơn.
 :::
 
 ::: answer exr:cri-lab-phosphor
@@ -207,11 +207,11 @@ $\tau = 1600\ \mathrm{years}/\ln 2 = 2300$ năm $= \qty{7.3e10}{s}$. Tổng năn
 :::
 
 ::: solution exr:cri-lab-phosphor
-(a) $x = 1549 - 1600 = -51\ \mathrm{px}$, và @eq:cri-calibration cho $\lambda = 496{,}48 + 0{,}18308 \times (-51) - 1{,}86 \times 10^{-5} \times 51^2 = \qty{487.09}{nm}$. (b) Với $\mathbf{J} = (1, x, x^2) = (1, -51, 2601)$, các số hạng trên đường chéo là $\sigma_0^2 = 0{,}5476$, $x^2\sigma_1^2 = 0{,}0012$ và $x^4\sigma_2^2 = \qty{0.0001}{nm^2}$. Các số hạng ngoài đường chéo là $2x\,r_{01}\sigma_0\sigma_1 = -0{,}0010$, $2x^2r_{02}\sigma_0\sigma_2 = -0{,}0147$ và $2x^3r_{12}\sigma_1\sigma_2 = \qty{0.0001}{nm^2}$. Tổng là $\qty{0.5333}{nm^2}$, nên $\sigma_\mathrm{fit} = \qty{0.73}{nm}$; các số hạng trên đường chéo cho $\qty{0.5489}{nm^2}$ và $\qty{0.74}{nm}$. Độ dốc là $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x = 0{,}1850\ \mathrm{nm/px}$, nên sai số đọc $3\ \mathrm{px}$ thêm $\qty{0.555}{nm}$. Hai phần độc lập với nhau, và $\sqrt{0{,}5333 + 0{,}555^2}\ \mathrm{nm} = \qty{0.92}{nm}$: $\lambda = \qty{487.1(9)}{nm}$. (c) Gần tâm, $x$ nhỏ, nên mọi số hạng có $x$ đều nhỏ và $\sigma_0^2$ quyết định kết quả. Hệ số tương quan lớn $r_{02}$ đi vào qua $2x^2$, ở đây là $5202$ và với đèn LED ở $x = -236\ \mathrm{px}$ là $111\,392$. (d) Không. Đỉnh của một bột huỳnh quang là một dải, không phải một vạch nhọn của một nguyên tử, bước sóng của nó phụ thuộc vào hãng sản xuất đèn, và không bảng nào cho nó chính xác hơn vài nanômét. Một vạch của phép hiệu chuẩn cần một bước sóng được biết rõ hơn số đọc.
+(a) $x = 1549 - 1600 = -51\ \mathrm{px}$, và @eq:cri-calibration cho $\lambda = 496{,}48 + 0{,}18308 \times (-51) - 1{,}86 \times 10^{-5} \times 51^2 = \qty{487.09}{nm}$. (b) Với $\mathbf{J} = (1, x, x^2) = (1, -51, 2601)$, các số hạng trên đường chéo là $\sigma_0^2 = 0{,}5476$, $x^2\sigma_1^2 = 0{,}0012$ và $x^4\sigma_2^2 = \qty{0.0001}{nm^2}$. Các số hạng ngoài đường chéo là $2x\,r_{01}\sigma_0\sigma_1 = -0{,}0010$, $2x^2r_{02}\sigma_0\sigma_2 = -0{,}0147$ và $2x^3r_{12}\sigma_1\sigma_2 = \qty{0.0001}{nm^2}$. Tổng là $\qty{0.5333}{nm^2}$, nên $\sigma_\mathrm{fit} = \qty{0.73}{nm}$; các số hạng trên đường chéo cho $\qty{0.5489}{nm^2}$ và $\qty{0.74}{nm}$. Độ dốc là $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x = 0{,}1850\ \mathrm{nm/px}$, nên sai số đọc $3\ \mathrm{px}$ thêm $\qty{0.555}{nm}$. Hai phần độc lập với nhau, và $\sqrt{0{,}5333 + 0{,}555^2}\ \mathrm{nm} = \qty{0.92}{nm}$: $\lambda = \qty{487.1(9)}{nm}$. (c) Gần tâm, $x$ nhỏ, nên mọi số hạng có $x$ đều nhỏ và $\sigma_0^2$ quyết định kết quả. Hệ số tương quan lớn $r_{02}$ đi vào qua $2x^2$, ở đây là $5202$ và với đèn LED ở $x = -236\ \mathrm{px}$ là $111\,392$. (d) Không. Đỉnh của bột huỳnh quang là một dải, không phải vạch nhọn của nguyên tử. Bước sóng của nó phụ thuộc vào hãng sản xuất đèn, và không bảng nào cho nó chính xác hơn vài nanômét. Một vạch của phép hiệu chuẩn cần một bước sóng được biết rõ hơn số đọc.
 :::
 
 ::: answer exr:cri-lab-extrapolate
-(a) $F = 2900\ \mathrm{px}$ và $X_0 = 1998\ \mathrm{px}$. (b) $\qty{423.0}{nm}$ và $\qty{677.5}{nm}$: mô hình khớp với phép khớp ở đầu lam, và phép khớp dài hơn $\qty{18}{nm}$ ở đầu đỏ. (c) Đầu lam nằm giữa các vạch của phép hiệu chuẩn còn đầu đỏ thì không.
+(a) $F = 2900\ \mathrm{px}$ và $X_0 = 1998\ \mathrm{px}$. (b) $\qty{423.0}{nm}$ và $\qty{677.5}{nm}$. Mô hình khớp với phép khớp ở đầu lam, còn phép khớp dài hơn $\qty{18}{nm}$ ở đầu đỏ. (c) Đầu lam nằm giữa các vạch của phép hiệu chuẩn còn đầu đỏ thì không.
 :::
 
 ::: hint exr:cri-lab-extrapolate
@@ -219,5 +219,5 @@ Viết mô hình cho hai vạch rồi trừ cho nhau: hiệu của hai vị trí
 :::
 
 ::: solution exr:cri-lab-extrapolate
-(a) @eq:cri-grating cho $\theta = \arcsin(404{,}66/740) = \qty{33.150}{°}$ và $\arcsin(579{,}07/740) = \qty{51.493}{°}$, nên $\tan(\theta - \qty{50}{°}) = -0{,}30286$ và $0{,}026056$. Hiệu của hai vị trí cho $F = (2074 - 1120)/(0{,}026056 + 0{,}30286) = 2900{,}4\ \mathrm{px}$, rồi $X_0 = 1120 + 2900{,}4 \times 0{,}30286 = 1998{,}4\ \mathrm{px}$. (b) Tại $X = 2846\ \mathrm{px}$, $\theta - \qty{50}{°} = \arctan(847{,}6/2900{,}4) = \qty{16.290}{°}$, nên $\theta = \qty{66.290}{°}$ và $\lambda = 740 \sin\theta = \qty{677.5}{nm}$. Tại $X = 1214\ \mathrm{px}$, $\theta = \qty{34.866}{°}$ và $\lambda = \qty{423.0}{nm}$. Hàm bậc hai cho $\qty{423.0}{nm}$ và $\qty{695.7}{nm}$. (c) Tại $X = 1214\ \mathrm{px}$, phép khớp nội suy giữa các vạch, nơi các phần dư của nó nhỏ hơn $\qty{0.6}{nm}$. Tại $X = 2846\ \mathrm{px}$, nó ngoại suy xa hơn vạch cuối $772\ \mathrm{px}$, và một hàm bậc hai không thể bám theo hàm tang và hàm sin của đường cong thật ở đó. Ngược lại, mô hình giả thiết rằng ánh sáng tới vuông góc với cách tử, rằng camera quay đúng $\qty{50}{°}$ và rằng thấu kính của nó không làm cong đường thẳng nào; trong hộp của bạn không điều nào trong số đó được biết. Trước khi tin mô hình, hãy thử nó trên một vạch đã biết ở vùng đỏ, như vạch neon ở $\qty{640.2}{nm}$ của một đèn báo neon.
+(a) @eq:cri-grating cho $\theta = \arcsin(404{,}66/740) = \qty{33.150}{°}$ và $\arcsin(579{,}07/740) = \qty{51.493}{°}$, nên $\tan(\theta - \qty{50}{°}) = -0{,}30286$ và $0{,}026056$. Hiệu của hai vị trí cho $F = (2074 - 1120)/(0{,}026056 + 0{,}30286) = 2900{,}4\ \mathrm{px}$, rồi $X_0 = 1120 + 2900{,}4 \times 0{,}30286 = 1998{,}4\ \mathrm{px}$. (b) Tại $X = 2846\ \mathrm{px}$, $\theta - \qty{50}{°} = \arctan(847{,}6/2900{,}4) = \qty{16.290}{°}$, nên $\theta = \qty{66.290}{°}$ và $\lambda = 740 \sin\theta = \qty{677.5}{nm}$. Tại $X = 1214\ \mathrm{px}$, $\theta = \qty{34.866}{°}$ và $\lambda = \qty{423.0}{nm}$. Hàm bậc hai cho $\qty{423.0}{nm}$ và $\qty{695.7}{nm}$. (c) Tại $X = 1214\ \mathrm{px}$, phép khớp nội suy giữa các vạch, nơi các phần dư của nó nhỏ hơn $\qty{0.6}{nm}$. Tại $X = 2846\ \mathrm{px}$, nó ngoại suy xa hơn vạch cuối $772\ \mathrm{px}$, và một hàm bậc hai không thể bám theo hàm tang và hàm sin của đường cong thật ở đó. Ngược lại, mô hình giả thiết rằng ánh sáng tới vuông góc với cách tử và camera quay đúng $\qty{50}{°}$. Nó cũng giả thiết rằng thấu kính không làm cong đường thẳng nào, và trong hộp của bạn không điều nào trong số đó được biết. Trước khi tin mô hình, hãy thử nó trên một vạch đã biết ở vùng đỏ, như vạch neon ở $\qty{640.2}{nm}$ của một đèn báo neon.
 :::

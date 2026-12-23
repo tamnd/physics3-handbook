@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: bia ẩn và những viên bi lăn"
 source: content/Q1-modern-physics/06-nucleus/08-rth-marble-lab.md
-source_hash: "e565e859"
+source_hash: "360af37b"
 translator: agent
 reviewed_by: ""
 ---

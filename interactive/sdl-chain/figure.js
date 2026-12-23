@@ -63,7 +63,7 @@ phbFigure("sdl-chain", (function () {
       out.push('<line class="ref" x1="' + (X0 - BW / 2) + '" y1="' + y(0) + '" x2="' + (X0 + BW / 2) + '" y2="' + y(0) + '"/>');
       out.push(tx("lab", X0 + BW / 2 + 6, y(0) + 4, "0 K", "start"));
       out.push(tx("lab a", W - 6, 40, it("w") + " = " + t.num(v.w, 0) + " J", "end"));
-      out.push(tx("lab", W - 6, 58, (vi ? "bước " : "step ") + t.num(m.step, 0) + " K", "end"));
+      out.push(tx("lab", W - 6, 58, (vi ? "bậc " : "step ") + t.num(m.step, 0) + " K", "end"));
       return out.join("");
     },
   };

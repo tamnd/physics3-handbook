@@ -17,7 +17,7 @@ phbFigure("fer-cancel", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4"></tspan>'; }
+  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">\u200b</tspan>'; }
   function lg(x) { return Math.log(x) / Math.LN10; }
   function poly(c, pts, extra) {
     return '<polyline class="' + c + '"' + (extra || "") + ' points="' +

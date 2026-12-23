@@ -1,0 +1,45 @@
+# F1, chapter 9, fig:pwl-koch. Four steps of the Koch curve, as figs/F1/f1-09-koch.py. The reader sets the last step k
+# shown, and the four curves are the steps k - 3 to k. Step k has 4^k segments of length 3^-k, so its length is
+# (4/3)^k, sec:pwl-fractals. At the start value, k = 3, the picture is the still picture with the steps 0 to 3.
+inputs:
+  - key: k
+    label:
+      en: "Last step shown, <var>k</var>"
+      vi: "Bước cuối được vẽ, <var>k</var>"
+    min: 3
+    max: 6
+    step: 1
+    start: 3
+readout:
+  - key: n
+    label:
+      en: "segments of step <var>k</var>, 4<sup><var>k</var></sup>"
+      vi: "số đoạn của bước <var>k</var>, 4<sup><var>k</var></sup>"
+    unit: ""
+    digits: 0
+  - key: d
+    label:
+      en: "one segment is 1 part in 3<sup><var>k</var></sup>"
+      vi: "mỗi đoạn bằng 1 phần 3<sup><var>k</var></sup>"
+    unit: ""
+    digits: 0
+  - key: L
+    label:
+      en: "length of the curve, (4/3)<sup><var>k</var></sup>"
+      vi: "độ dài của đường cong, (4/3)<sup><var>k</var></sup>"
+    unit: ""
+    digits: 3
+say:
+  grow:
+    en: "Step {k} has {n} segments, each 1/{d} of the first. So the curve is {L} times as long as the first segment. Each step multiplies the length by 4/3."
+    vi: "Bước {k} có {n} đoạn, mỗi đoạn bằng 1/{d} đoạn đầu tiên. Vì vậy đường cong dài gấp {L} lần đoạn đầu tiên. Mỗi bước nhân độ dài với 4/3."
+checks:
+  # The start value: the still with the steps 0 to 3; step 3 has 64 segments of 1/27, length 64/27
+  - in: {}
+    out: {k: 3, n: 64, d: 27, L: 2.37037037037037, say: grow}
+  # Step 4: 256 segments of 1/81, length 256/81
+  - in: {k: 4}
+    out: {k: 4, n: 256, d: 81, L: 3.160493827160494, say: grow}
+  # Step 6: 4096 segments of 1/729, length (4/3)^6
+  - in: {k: 6}
+    out: {k: 6, n: 4096, d: 729, L: 5.618655692729766, say: grow}

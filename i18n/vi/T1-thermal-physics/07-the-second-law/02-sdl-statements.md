@@ -1,7 +1,7 @@
 ---
 title: Kelvin và Clausius
 source: content/T1-thermal-physics/07-the-second-law/02-sdl-statements.md
-source_hash: "ebf0c985"
+source_hash: "5d94e7e0"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Kelvin và Clausius tìm ra định luật ấy vào quãng năm 1850, mỗi ng�
 
 Con tàu vi phạm phát biểu Kelvin: nó lấy nhiệt từ một nguồn nhiệt duy nhất là biển, và biến hết thành công. @fig:sdl-violators a vẽ cỗ máy như thế. Phát biểu Kelvin là dạng mà Chương 6 đã dùng. Động cơ chạy theo chu trình phải nhả một phần nhiệt lượng cho một vật lạnh hơn, nên hiệu suất của nó nhỏ hơn 1.
 
-Mấy chữ *kết quả duy nhất* gánh rất nhiều việc. Khí lí tưởng giãn nở ở nhiệt độ không đổi nhận nhiệt và biến hết thành công, như @ex:sdl-undo chạy xuôi. Nhưng cuối cùng khí có thể tích lớn hơn, đó là kết quả thứ hai, và muốn dùng lại khí thì phải tốn công nén nó về. Tủ lạnh đúng là chuyển nhiệt từ bên trong lạnh ra căn bếp ấm hơn, nhưng nó cần điện năng, và đó cũng là kết quả thứ hai. Cả hai đều không vi phạm định luật.
+Mấy chữ *kết quả duy nhất* gánh rất nhiều việc. Khí lí tưởng giãn nở ở nhiệt độ không đổi nhận nhiệt và biến hết thành công, như @ex:sdl-undo chạy ngược. Nhưng cuối cùng khí có thể tích lớn hơn, đó là kết quả thứ hai, và muốn dùng lại khí thì phải tốn công nén nó về. Tủ lạnh đúng là chuyển nhiệt từ bên trong lạnh ra căn bếp ấm hơn, nhưng nó cần điện năng, và đó cũng là kết quả thứ hai. Cả hai đều không vi phạm định luật.
 
 ::: figure fig:sdl-violators {fig=t1-07-violators width=1}
 Hai cỗ máy mà nguyên lí thứ hai cấm, vẽ thành giản đồ năng lượng. (a) Cỗ máy trái với Kelvin lấy nhiệt lượng $Q$ từ một nguồn nhiệt duy nhất và cho ra toàn bộ dưới dạng công $W_\mathrm{out} = Q$. (b) Cỗ máy trái với Clausius lấy nhiệt lượng $Q$ từ nguồn lạnh và đưa cho nguồn nóng, không cần công.

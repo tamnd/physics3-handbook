@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-The second law is quoted more often than any other law of physics, and it is often quoted wrong. Words like "lost", "disorder" and "never" stretch it further than it goes. Here are six common slips, each with the evidence against it.
+The second law is quoted far outside physics, and often wrongly. Words like "lost", "disorder" and "never" stretch it further than it goes. Here are six common slips, each with the evidence against it.
 
 ::: misconception mis:sdl-energy-lost (The second law says that energy is lost)
 The first law still holds in every process, and no energy is lost. What the second law limits is the share that can become work. A cup of \qty{0.25}{kg} of water at \qty{90}{°C} in a room at \qty{20}{°C} gives the room \qty{73.3}{kJ} as it cools. Run through reversible engines, at most \qty{7.56}{kJ} of it could become work (@ex:sdl-max-work in @sec:sdl-carnot-theorem). Once the cup has cooled, the energy is all still there in the air of the room. No engine can get any work from it.

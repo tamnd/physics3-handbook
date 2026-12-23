@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: mô-đun Peltier"
 source: content/T1-thermal-physics/07-the-second-law/05-sdl-peltier-lab.md
-source_hash: "5c4a686b"
+source_hash: "f684b4fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Bộ dụng cụ của @lab:sdl-peltier, không theo tỉ lệ. Tấm tản nhi�
 9. Ghi hai nhiệt độ trong \qty{10}{min}, và cứ hai phút ghi cường độ dòng điện một lần.
 
 ::: safety
-Không bao giờ chạy mô-đun khi tấm tản nhiệt không nằm trong nước. Mặt nóng của nó vượt \qty{100}{°C} chỉ trong vài giây, và mô-đun hỏng. Chỉ dùng \qty{5}{V}. Nước từ ấm có thể gây bỏng, nên hãy đặt bát trên một mặt bàn phẳng và chắc. Để nước tránh xa Arduino, nguồn điện và ampe kế, và lau khô tay trước khi chạm vào chúng.
+Không bao giờ chạy mô-đun khi tấm tản nhiệt không nằm trong nước. Khi ấy mặt nóng sẽ sớm vượt \qty{100}{°C}, và mô-đun hỏng. Chỉ dùng \qty{5}{V}. Nước từ ấm có thể gây bỏng, nên hãy đặt bát trên một mặt bàn phẳng và chắc. Để nước tránh xa Arduino, nguồn điện và ampe kế, và lau khô tay trước khi chạm vào chúng.
 :::
 :::
 
@@ -68,7 +68,7 @@ $$ \eta = \frac{P}{\Phi_\mathrm{h}} = \frac{0.320}{23.4} = 0.0137 . $$
 Số đọc mô phỏng của @lab:sdl-peltier. (a) Phần 1: nhiệt độ của cốc và của bát theo thời gian. (b) Phần 1: hiệu điện thế giữa hai đầu điện trở. (c) Phần 2: mô-đun chạy như tủ lạnh. Cốc xuống dưới nhiệt độ của bát sau vài giây và kết thúc ở \qty{10.5}{°C}, còn bát ấm lên tới \qty{22.5}{°C}.
 :::
 
-*Các sai số.* Đầu dò đọc theo bước \qty{0.0625}{K}, bằng \qty{1}{\%} của độ giảm \qty{5.625}{K}. Mỗi đầu dò có thể lệch tới \qty{0.5}{K} [@maxim2019ds18b20], nhưng độ giảm là hiệu hai số đọc của cùng một đầu dò, nên độ lệch triệt tiêu. Nhiệt lượng mất vào không khí là chỗ đáng ngờ hơn. Trên miếng xốp, cốc còn mất nhiệt qua đáy, còn trên mô-đun thì không. Nếu lượng mất là \qty{4}{W} chứ không phải \qty{6}{W}, ta được $\eta = 0{,}320/25{,}4 = 0{,}0126$, vẫn chưa tới một phần mười giới hạn.
+*Các sai số.* Đầu dò đọc theo bước \qty{0.0625}{K}, bằng \qty{1}{\%} của độ giảm \qty{5.625}{K}. Mỗi đầu dò có thể lệch tới \qty{0.5}{K} [@maxim2019ds18b20], nhưng độ giảm là hiệu hai số đọc của cùng một đầu dò, nên độ lệch triệt tiêu. Nhiệt lượng mất vào không khí là chỗ đáng ngờ hơn. Trên miếng xốp, cốc còn mất nhiệt qua đáy, còn trên mô-đun thì không. Nếu lượng mất là \qty{4}{W} chứ không phải \qty{6}{W}, ta được $\eta = 0{,}320/25{,}4 = 0{,}0126$, vẫn chưa tới một phần mười giới hạn. Mô hình của các số đọc này chỉ tính nước. Một cốc thép thật nặng \qty{100}{g} có thêm nhiệt dung khoảng \qty{50}{J/K}, bằng \qty{8}{\%} của \qty{628}{J/K} của nước, nên hãy cân cốc rỗng của bạn và cộng thêm nhiệt dung của nó.
 
 ## Phân tích phần 2
 

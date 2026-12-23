@@ -386,6 +386,78 @@ symbols:
     concept: ""
     volume: T1/05-heat-transfer
     local: false
+  - latex: '\varepsilon'
+    macro: ""
+    meaning: emissivity of a surface
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: '\sigma'
+    macro: ""
+    meaning: Stefan-Boltzmann constant
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: 'M'
+    macro: ""
+    meaning: power that a surface radiates per unit area
+    concept: thermal-radiation
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'T_\mathrm{w}'
+    macro: ""
+    meaning: temperature of the walls around a body
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'T_\mathrm{m}'
+    macro: ""
+    meaning: mean of two temperatures
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'h_\mathrm{r}'
+    macro: ""
+    meaning: radiative heat transfer coefficient
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: 'D'
+    macro: ""
+    meaning: thermal diffusivity
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: '\tau_d'
+    macro: ""
+    meaning: time in which an arch of temperature in a slab falls to 1/e
+    concept: heat-equation
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'a'
+    macro: ""
+    meaning: swing of the temperature of a surface about its mean
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: '\omega'
+    macro: ""
+    meaning: angular frequency
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: 'P'
+    macro: ""
+    meaning: period of the temperature of a surface
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: '\ell'
+    macro: ""
+    meaning: depth at which a swing of the temperature has fallen to 1/e
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
   - latex: 'C_\mathrm{m}'
     macro: ""
     meaning: molar heat capacity
@@ -531,3 +603,34 @@ symbols:
     concept: second-law-of-thermodynamics
     volume: T1/07-the-second-law
     local: false
+  # T1 Thermal Physics, chapter 8
+  - latex: 'S'
+    macro: ""
+    meaning: entropy of a system
+    concept: entropy
+    volume: T1/08-entropy
+    local: false
+  - latex: '\delta Q_\mathrm{rev}'
+    macro: ""
+    meaning: small heat on a reversible path
+    concept: entropy
+    volume: T1/08-entropy
+    local: true
+  - latex: 'Q_i'
+    macro: ""
+    meaning: heat that a system takes from the body number i
+    concept: clausius-inequality
+    volume: T1/08-entropy
+    local: true
+  - latex: 'T_i'
+    macro: ""
+    meaning: temperature of the body number i
+    concept: clausius-inequality
+    volume: T1/08-entropy
+    local: true
+  - latex: 'T_0'
+    macro: ""
+    meaning: temperature of the surroundings, or of one large reservoir
+    concept: ""
+    volume: T1/08-entropy
+    local: true

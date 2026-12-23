@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/05-heat-transfer/solutions.md
-source_hash: "0fb119bd"
+source_hash: "f3f8c1fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,29 @@ reviewed_by: ""
 3. Theo $\delta = k/h$, lớp này dày $0{,}026/8{,}0 = \qty{3.3}{mm}$ khi chưa bật quạt và $0{,}026/40 = \qty{0.65}{mm}$ khi đã bật.
 4. $C = 0{,}33 \times 4186 = \qty{1380}{J/K}$, nên $\tau = 1380/(10 \times 0{,}030) = \qty{4600}{s}$, khoảng 77 phút.
 5. Xe vẫn ở \qty{10}{°C}. Gió làm $h$ tăng, nhưng không có chênh lệch nhiệt độ thì không có dòng nhiệt.
+:::
+
+::: answer chk:htr-radiation
+1. $1{,}1^4 = 1{,}46$, vậy tăng \qty{46}{\%}.
+2. $\Phi = 0{,}92 \times \const{sigma} \times 1{,}5 \times (333{,}15^4 - 293{,}15^4) = \qty{386}{W}$.
+3. Bức tường ấm hơn những gì má bạn quen gặp, và nó phát ra bức xạ. Bức xạ vượt qua khoảng cách rồi được da bạn hấp thụ ngay.
+4. Lớp màng sáng bóng hấp thụ ít bức xạ của cơ thể và phát ra ít về phía không gian lạnh bên ngoài. Tấm màng còn chặn gió và hơi ẩm từ da. Nó chỉ có tác dụng khi giữa màng và da còn một ít không khí.
+5. Chiếc ấm bằng kim loại sáng bóng, nên phần lớn những gì thấu kính nhận được là bức xạ phản xạ của căn bếp. Hãy dán một mẩu băng giấy lên ấm rồi đo băng giấy.
+:::
+
+::: answer chk:htr-heat-equation
+1. Không ấm lên cũng không nguội đi. Trên đường thẳng, $\partial^2T/\partial x^2 = 0$, nên ở mỗi chỗ nhiệt ra bằng nhiệt vào.
+2. Bề dày gấp ba thì thời gian gấp chín, khoảng 90 phút.
+3. $e^{-x/\ell} = 0{,}05$ khi $x = \ell\ln 20 = 3{,}0 \times \qty{10}{cm} = \qty{30}{cm}$. Dưới độ sâu ấy hầu như không còn phân biệt được ngày đêm, và hang giữ gần như một nhiệt độ.
+4. Bức tường đá. Chính nó phải ấm lên, nên nhiệt của buổi chiều đi qua muộn mất nhiều giờ, khi đêm đã mát. Xốp hầu như không trữ nhiệt, và mặt trong bám sát mặt ngoài.
+5. Ở $x/\ell = \pi/2$, chỗ đầu tiên cos bằng không. Với chu kì một năm, đó là \qty{3.0}{m} trong đất khô.
+:::
+
+::: answer chk:htr-cup-lab
+1. Nhiệt mất qua thành cốc phụ thuộc vào nhiệt độ của cốc. Ở cùng nhiệt độ, hai thành cốc mất nhiệt như nhau, và hiệu của hai tốc độ chỉ do bay hơi mà ra.
+2. Cốc có nắp mất từ phút 20 đến phút 50, tức 30 phút. Cốc để hở đi qua hai nhiệt độ ấy gần phút 11 và phút 31, nên mất khoảng 19 phút.
+3. Ngắn hơn. Một nửa lượng nước chỉ có nhiệt dung hơn một nửa cốc đầy một chút, còn bề mặt thì giảm ít hơn nhiều.
+4. Nước trong cốc có nắp đi tới nhiệt độ của căn phòng. Cốc để hở dừng ở thấp hơn một chút, vì nước vẫn tiếp tục bay hơi chừng nào không khí chưa bão hòa.
 :::
 
 ## Bài tập
@@ -146,4 +169,74 @@ Cả viên bi gần như có một nhiệt độ, và định luật đúng. (d)
 
 ::: solution exr:htr-can
 (a) Lúc đầu phần vượt là \qty{40}{K}, nên khi lon ở \qty{40}{°C} thì còn lại một nửa. Hai đường cong đi qua \qty{40}{°C} sau khoảng 60 phút trong không khí lặng và khoảng 20 phút trước quạt. (b) Phần vượt giảm còn một nửa sau $\tau\ln 2$, nên $\tau = 60/0{,}693 = 87$ phút và $\tau = 20/0{,}693 = 29$ phút. (c) $C = 0{,}33 \times 4186 = \qty{1380}{J/K}$. Theo @eq:htr-tau, $h = C/(A\tau)$. Từ đó có $1380/(0{,}030 \times 87 \times 60) = \qty{8.8}{W/(m^2 K)}$ trong không khí lặng và $1380/(0{,}030 \times 29 \times 60) = \qty{26}{W/(m^2 K)}$ khi có quạt. (d) Ở \qty{25}{°C} còn lại phần vượt \qty{5}{K}, bằng một phần tám của \qty{40}{K}. Vậy cần ba lần giảm còn một nửa: 180 phút, và 60 phút.
+:::
+
+::: answer exr:htr-frost
+(a) \qty{80}{W/m^2}. (b) Cả hai vào khoảng \qty{44}{W/m^2}. (c) Mái che ở phía trên bức xạ như không khí, ở khoảng \qty{3}{°C}. (d) Gió làm $h$ tăng.
+:::
+
+::: solution exr:htr-frost
+(a) Theo @eq:htr-radiation, $q = 0{,}90 \times \const{sigma} \times (276{,}15^4 - 255{,}15^4) = \qty{80}{W/m^2}$. (b) Ở \qty{-6}{°C}, nóc xe bức xạ tổng cộng $0{,}90 \times \const{sigma} \times (267{,}15^4 - 255{,}15^4) = \qty{44}{W/m^2}$. Không khí cho nó $5 \times 9 = \qty{45}{W/m^2}$. Hai số chỉ lệch nhau vài phần trăm, nên điểm cân bằng ở gần nhiệt độ này. Nó nằm dưới \qty{0}{°C}, và hơi nước trong không khí đọng lên kim loại thành sương muối. (c) Mái che ở phía trên có nhiệt độ của không khí. Nó gửi xuống đúng bằng phần chiếc xe gửi lên, nên ở \qty{3}{°C} dòng tổng cộng bằng không và xe vẫn ở \qty{3}{°C}. (d) Với $h = \qty{30}{W/(m^2 K)}$, cứ mỗi kelvin không khí cho nóc xe nhiều gấp sáu lần. Khi đó điểm cân bằng chỉ thấp hơn không khí khoảng \qty{2}{K}, vẫn trên điểm đóng băng.
+:::
+
+::: answer exr:htr-ir-pan
+(a) Số đọc của thép. (b) 0,13. (c) \qty{88}{°C}, nếu căn phòng vẫn như cũ. (d) Hệ số phát xạ của kim loại sáng bóng nhỏ và không chắc chắn, nên số đọc cũng sẽ như vậy.
+:::
+
+::: solution exr:htr-ir-pan
+(a) Thép sáng bóng không thể ở \qty{33}{°C} khi sau nó là nước \qty{88}{°C}. Hệ số phát xạ của nó thấp, và thấu kính nhận chủ yếu bức xạ phản xạ của căn bếp. Nước, gỗ và nước đá có $\varepsilon$ từ 0,8 đến 0,98, nên số đọc của chúng gần đúng. (b) Như trong bài thực hành,
+$$ \varepsilon = 0.95 \times \frac{306.15^4 - 294.15^4}{361.15^4 - 294.15^4} = 0.13 . $$
+(c) Bây giờ máy dùng đúng hệ số phát xạ, và nó chỉ đúng \qty{88}{°C}. (d) Với $\varepsilon = 0{,}13$, chỉ một phần tám tín hiệu đến từ cái nồi. Một vết xước, một lớp mỡ mỏng hay một người ấm nóng soi bóng trên thép cũng làm số đọc đổi nhiều độ. Băng giấy có $\varepsilon$ gần 0,95, dù dưới nó là gì.
+:::
+
+::: answer exr:htr-shield
+(a) $J_1 = \varepsilon\sigma T_1^4 + (1 - \varepsilon)J_2$, và phương trình kia có 1 và 2 đổi chỗ. (b) Xem lời giải. (c) 2 lần. (d) Dòng nhiệt giảm 21 lần.
+:::
+
+::: hint exr:htr-shield
+Mật độ dòng nhiệt tổng cộng là $q = J_1 - J_2$. Hãy trừ hai phương trình cho nhau. Với câu (c), tấm mỏng ổn định ở nhiệt độ mà nó nhận vào bằng cho đi. Viết dòng nhiệt qua mỗi khe rồi cộng lại.
+:::
+
+::: solution exr:htr-shield
+(a) Những gì rời khỏi vách thứ nhất là bức xạ của chính nó và phần nó phản xạ từ những gì vách thứ hai gửi sang: $J_1 = \varepsilon\sigma T_1^4 + (1 - \varepsilon)J_2$. Tương tự, $J_2 = \varepsilon\sigma T_2^4 + (1 - \varepsilon)J_1$. (b) Mật độ dòng nhiệt tổng cộng là $q = J_1 - J_2$. Hiệu của hai phương trình là $q = \varepsilon\sigma(T_1^4 - T_2^4) - (1 - \varepsilon)q$. Vậy $q\,(2 - \varepsilon) = \varepsilon\sigma(T_1^4 - T_2^4)$, và chia cho $\varepsilon$ ta được công thức. (c) Cho tấm mỏng ở $T_\mathrm{m}$. Cùng một $q'$ đi qua cả hai khe, nên $q'(2/\varepsilon - 1)$ bằng $\sigma(T_1^4 - T_\mathrm{m}^4)$ và cũng bằng $\sigma(T_\mathrm{m}^4 - T_2^4)$. Cộng hai vế, $T_\mathrm{m}$ mất đi: $2q'(2/\varepsilon - 1) = \sigma(T_1^4 - T_2^4)$. Dòng nhiệt giảm còn một nửa. (d) Mỗi khe hoạt động như một nhiệt trở đối với hiệu của các lũy thừa bậc bốn. Hai mươi tấm tạo ra 21 khe, nên dòng nhiệt giảm còn $1/21$ so với khi không có tấm nào.
+:::
+
+::: answer exr:htr-rod
+(a) A nguội đi, B không đổi, C ấm lên. (b) Ở B, khoảng \qty{8.5e4}{W/m^2}. (c) Chỗ nhô lên thấp dần và rộng ra. Cuối cùng cả thanh có cùng một nhiệt độ.
+:::
+
+::: solution exr:htr-rod
+(a) Theo @eq:htr-heat-equation, chiều cong của đường biểu diễn quyết định. Ở A đường cong cong xuống, nên A nguội đi. Ở C nó cong lên, nên C ấm lên. B nằm ở chỗ đường cong đổi chiều cong. Ở đó $\partial^2T/\partial x^2 = 0$, và nhiệt độ tạm thời giữ nguyên. (b) Mật độ dòng nhiệt tỉ lệ với độ dốc. Độ dốc bằng không ở A, nhỏ ở C và lớn nhất ở B. Đường đứt nét giảm khoảng \qty{3.6}{K} trên mỗi xentimét, nên $q = 237 \times 360 = \qty{8.5e4}{W/m^2}$. (c) Đỉnh hạ xuống và hai chân dâng lên, còn diện tích dưới đường cong giữ nguyên, vì không có nhiệt rời khỏi thanh bọc cách nhiệt. Sau một thời gian dài, đường ấy nằm ngang, cao hơn nhiệt độ ban đầu của hai đầu thanh một chút.
+:::
+
+::: answer exr:htr-pipe
+(a) \qty{-10}{°C}. (b) Ít nhất \qty{2.1}{m}. (c) Khoảng 64 ngày.
+:::
+
+::: solution exr:htr-pipe
+(a) $5 - 15 = \qty{-10}{°C}$. (b) Ở độ sâu của ống, biên độ phải nhỏ hơn \qty{5}{K}, một phần ba biên độ ở mặt đất. Vậy $e^{-x/\ell} = 1/3$, và $x = \ell\ln 3 = 1{,}9 \times 1{,}10 = \qty{2.1}{m}$. (c) Độ trễ là $x/\ell = 1{,}10$ radian, tức $1{,}10/(2\pi) \times 365 = \qty{64}{d}$. Ống lạnh nhất vào khoảng hai tháng sau ngày lạnh nhất của mùa đông.
+:::
+
+::: answer exr:htr-well
+(a) Xem lời giải. (b) \qty{6.0}{m} và \qty{31}{cm}. (c) \qty{4}{\%}. (d) \qty{8.5}{m}.
+:::
+
+::: solution exr:htr-well
+(a) Ở $x = \pi\ell$, cos trong @eq:htr-ground là $\cos(\omega t - \pi) = -\cos\omega t$. Vậy đất ở đó ấm hơn trung bình khi mặt đất lạnh hơn trung bình, và nó đạt giá trị lớn nhất khi mặt đất lạnh nhất. (b) $\pi \times \qty{1.9}{m} = \qty{6.0}{m}$ cho chu kì một năm và $\pi \times \qty{10}{cm} = \qty{31}{cm}$ cho chu kì một ngày. (c) $e^{-\pi} = 0{,}043$, khoảng \qty{4}{\%}. Nếu mặt đất dao động với biên độ \qty{10}{K} thì ở đó còn \qty{0.4}{K}. (d) Theo @eq:htr-ell, $\ell$ tăng theo $\sqrt{D}$, nên độ sâu tăng $\sqrt{2} = 1{,}41$ lần, tới $6{,}0 \times 1{,}41 = \qty{8.5}{m}$.
+:::
+
+::: answer exr:htr-lab-scale
+(a) \qty{19}{kJ}. (b) \qty{54}{kJ}. (c) Khoảng \qty{35(2)}{\%}. (d) Có.
+:::
+
+::: solution exr:htr-lab-scale
+(a) $\qty{0.008}{kg} \times \qty{2.36e6}{J/kg} = \qty{18.9}{kJ}$. (b) Cốc nguội từ \qty{72.94}{°C} xuống \qty{30.13}{°C}, nên nó mất $1270 \times 42{,}81 = \qty{54.4}{kJ}$. (c) $18{,}9/54{,}4 = 0{,}35$. Cân có thể sai nửa gam, tức \qty{6}{\%} của \qty{8}{g}, nên phần này là \qty{35(2)}{\%}. (d) Các phần tính từ tốc độ nguội đi từ \qty{41}{\%} khi nước còn nóng đến \qty{28}{\%} lúc cuối. Giá trị trung bình của cả lần đo phải nằm gần giữa khoảng này, và đúng là như thế.
+:::
+
+::: answer exr:htr-oil
+(a) Khoảng 25, 40 và 39 phút. (b) Người thứ hai. (c) Hơn một phần ba một chút. (d) Màng mỡ ngăn sự bay hơi.
+:::
+
+::: solution exr:htr-oil
+(a) Các đường cong đi qua \qty{50}{°C} sau khoảng 25 phút với cốc để hở, 40 phút với cốc có nắp và 39 phút với cốc có dầu. (b) Màng dầu dày chưa tới một milimét và không giữ được không khí ấm nào. Thế mà nó làm chậm sự nguội gần bằng chiếc nắp. Điểm chung của hai cách là đều chặn hơi nước, nên người thứ hai đúng. (c) Trên cùng một khoảng nhiệt độ, mỗi cốc tỏa ra cùng một lượng nhiệt, dù trong 25 hay 40 phút. Nếu không có bay hơi, trong 25 phút cốc để hở chỉ mất khoảng $25/40 = 0{,}63$ lượng nhiệt này. Phần còn lại, khoảng \qty{37}{\%}, đã đi theo hơi nước. (d) Các giọt mỡ loang ra thành một màng, và canh ở dưới không bay hơi được nữa. Canh giữ nhiệt lại, và cũng không có hơi bốc lên để báo cho bạn.
 :::

@@ -303,11 +303,13 @@
 - id: thermal-radiation
   term:
     en: thermal radiation
+    vi: bức xạ nhiệt
   home: T1/05-heat-transfer/04-htr-radiation
   prerequisites: [heat, temperature]
 - id: heat-equation
   term:
     en: heat equation
+    vi: phương trình truyền nhiệt
   home: T1/05-heat-transfer/05-htr-heat-equation
   prerequisites: [fouriers-law, heat-capacity]
 # Chapter 6, 06-engines
@@ -432,34 +434,40 @@
 - id: entropy
   term:
     en: entropy
-  home: T1/08-entropy
+    vi: entropy
+  home: T1/08-entropy/02-ent-state-function
   prerequisites: [heat, temperature]
 - id: clausius-inequality
   term:
-    en: Clausius inequality
-  home: T1/08-entropy
+    en: "Clausius's inequality"
+    vi: bất đẳng thức Clausius
+  forms:
+    en: [Clausius inequality]
+  home: T1/08-entropy/01-ent-clausius
   prerequisites: [carnot-theorem]
 - id: principle-of-entropy-increase
   term:
     en: principle of entropy increase
-  home: T1/08-entropy
+  home: T1/08-entropy/04-ent-increase
   prerequisites: [entropy, irreversible-process]
 - id: ts-diagram
   term:
     en: temperature-entropy diagram
+    vi: giản đồ nhiệt độ - entropy
   forms:
     en: [T-S diagram]
-  home: T1/08-entropy
+    vi: [giản đồ T-S]
+  home: T1/08-entropy/03-ent-changes
   prerequisites: [entropy]
 - id: caratheodory-principle
   term:
     en: "Carathéodory's principle"
-  home: T1/08-entropy
+  home: T1/08-entropy/05-ent-caratheodory
   prerequisites: [adiabatic-process, entropy]
 - id: arrow-of-time
   term:
     en: arrow of time
-  home: T1/08-entropy
+  home: T1/08-entropy/04-ent-increase
   prerequisites: [principle-of-entropy-increase]
 # Chapter 9, 09-fridges-and-heat-pumps
 - id: refrigerator

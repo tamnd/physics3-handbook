@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-05-lab-curves.py in Vietnamese.
+'(a)~the temperature': '(a)~nhiệt độ'
+'(b)~the logarithm of the excess': '(b)~lôgarit của phần vượt'
+'Simulated readings of the two mugs over 90 minutes, in two graphs. (a) The temperatures. The mug with the lid falls from 74 to 37 degrees Celsius along a fitted curve. The open mug falls faster, from 73 to 30 degrees. (b) The logarithm of the excess over the room. The points of the mug with the lid lie on a straight line from 4.0 to 2.8. The points of the open mug fall more steeply at first and bend, down to 2.2.': 'Số đọc mô phỏng của hai cốc trong 90 phút, trên hai đồ thị. (a) Nhiệt độ. Cốc có nắp giảm từ 74 xuống 37 độ Celsius dọc theo một đường khớp. Cốc để hở giảm nhanh hơn, từ 73 xuống 30 độ. (b) Lôgarit của phần vượt so với căn phòng. Các điểm của cốc có nắp nằm trên một đường thẳng từ 4,0 xuống 2,8. Các điểm của cốc để hở lúc đầu giảm dốc hơn rồi cong đi, xuống tới 2,2.'
+'open': 'để hở'
+'with the lid': 'có nắp'

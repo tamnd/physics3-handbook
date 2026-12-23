@@ -22,7 +22,7 @@ phbFigure("cpl-beats-energy", (function () {
       s + "</text>";
   }
   function E(n, sub) {
-    return '<tspan class="it">E</tspan><tspan class="sub" dy="3">' + n + '</tspan><tspan dy="-3">' + (sub || "") +
+    return '<tspan class="it">E</tspan><tspan class="sub" dy="3">' + n + '</tspan><tspan dy="-3">' + (sub || "\u200b") +
       "</tspan>";
   }
   function X(t) { return X0 + (X1 - X0) * t / TMAX; }

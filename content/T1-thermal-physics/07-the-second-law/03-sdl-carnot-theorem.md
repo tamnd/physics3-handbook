@@ -6,7 +6,7 @@ Chapter 6 found the efficiency $1 - T_\mathrm{c}/T_\mathrm{h}$ for a Carnot cycl
 
 ## Engines that can run backward
 
-The proof needs one property of a reversible engine: every step of its cycle is reversible, so the whole cycle can be run backward. Run backward, the engine takes in the work $W_\mathrm{out}$ and the heat $Q_\mathrm{c}$ from the cold reservoir, and gives $Q_\mathrm{h}$ to the hot one. It is then a fridge, with the same three energies as the engine and all three arrows turned round. The Carnot cycle of @sec:eng-carnot is such an engine. Its isotherms take in heat across a difference that tends to zero, and its adiabats have no heat at all.
+The proof needs one property of a reversible engine: every step of its cycle is reversible, so the whole cycle can be run backward. Run backward, the engine takes in the work $W_\mathrm{out}$ and the heat $Q_\mathrm{c}$ from the cold reservoir, and gives $Q_\mathrm{h}$ to the hot one. It is then a fridge, with the same three energies as the engine and all three arrows turned round. The Carnot cycle of @sec:eng-carnot is such an engine. On its isotherms heat crosses a difference that tends to zero, and its adiabats have no heat at all.
 
 Can an irreversible engine do the same? Run a petrol engine backward, and it does not suck burnt gas in through its exhaust and give fuel back.
 

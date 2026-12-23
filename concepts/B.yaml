@@ -187,27 +187,32 @@
 - id: saturation-vapour-pressure
   term:
     en: saturation vapour pressure
-  home: B1/07-boiling-freezing-and-pressure
+    vi: áp suất hơi bão hòa
+  home: B1/07-boiling-freezing-and-pressure/03-bol-boiling-point
   prerequisites: [temperature, ideal-gas]
 - id: boiling-point
   term:
     en: boiling point
-  home: B1/07-boiling-freezing-and-pressure
+    vi: nhiệt độ sôi
+  home: B1/07-boiling-freezing-and-pressure/03-bol-boiling-point
   prerequisites: [saturation-vapour-pressure]
 - id: pressure-cooker
   term:
     en: pressure cooker
-  home: B1/07-boiling-freezing-and-pressure
+    vi: nồi áp suất
+  home: B1/07-boiling-freezing-and-pressure/04-bol-pressure-cooker
   prerequisites: [boiling-point]
 - id: freezing-point-depression
   term:
     en: freezing-point depression
-  home: B1/07-boiling-freezing-and-pressure
+    vi: độ hạ điểm đông đặc
+  home: B1/07-boiling-freezing-and-pressure/05-bol-freezing
   prerequisites: [temperature]
 - id: eutectic-point
   term:
     en: eutectic point
-  home: B1/07-boiling-freezing-and-pressure
+    vi: điểm cùng tinh
+  home: B1/07-boiling-freezing-and-pressure/05-bol-freezing
   prerequisites: [freezing-point-depression]
 - id: surface-tension
   term:

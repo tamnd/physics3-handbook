@@ -2,7 +2,7 @@
 title: The cross section
 ---
 
-Section 3 links the angle to the impact parameter, but no one can aim an alpha particle at a nucleus. An impact parameter of $\qty{15}{fm}$ is ten thousand times smaller than an atom. A beam falls on the foil at random, with every impact parameter. What a counter measures is the share of particles that arrive at a given angle. This section turns the orbit into that share. The tool is the cross section, an area that each nucleus offers to the beam.
+Section 3 links the angle to the impact parameter, but no one can aim an alpha particle at a nucleus. An impact parameter of $\qty{15}{fm}$ is ten thousand times smaller than an atom. A beam falls on the foil at random, with every impact parameter. What a counter measures is the share of particles that arrive at a given angle. Here we turn the orbit into that share. The tool is the cross section, an area that each nucleus offers to the beam.
 
 ## Beam, target and count
 

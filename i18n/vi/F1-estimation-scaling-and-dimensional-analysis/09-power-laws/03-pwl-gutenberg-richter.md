@@ -1,7 +1,7 @@
 ---
 title: Định luật Gutenberg-Richter
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/03-pwl-gutenberg-richter.md
-source_hash: "adb244e2"
+source_hash: "49569a6f"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -38,19 +38,19 @@ Trong một vùng và một khoảng thời gian, số trận động đất có
 
 Với số trận $N$ mỗi năm có độ lớn từ $M$ trở lên, định luật là
 $$ \log_{10} N = a - b M . $$ {#eq:pwl-gr}
-Hằng số $a$ phụ thuộc vào kích thước của vùng và vào mức hoạt động của nó. Giá trị $b$ mô tả cách các trận động đất chia nhau giữa nhỏ và lớn.
+Hằng số $a$ phụ thuộc vào kích thước của vùng và vào mức hoạt động của nó. Giá trị $b$ mô tả tỉ lệ giữa các trận nhỏ và các trận lớn.
 
 Vì sao đây là một luật lũy thừa? Theo @eq:pwl-energy, $M = (\log_{10} E)/1.5 + \text{const}$. Thay vào @eq:pwl-gr: số trận động đất có năng lượng từ $E$ trở lên là $N \propto E^{-b/1.5}$. Với $b = 1$ số mũ là $-2/3$. Một luật hàm mũ theo độ lớn là một luật lũy thừa theo năng lượng.
 
 ## Giá trị b của năm năm
 
-@fig:pwl-gr-cumulative vẽ số trận động đất mỗi năm có độ lớn từ $M$ trở lên, từ các số đếm của `usgs-comcat`. Trên trục logarit, các chấm nằm trên một đường thẳng trên phần lớn khoảng. Dưới độ lớn 4,5 chúng cong xuống, vì danh mục bỏ sót nhiều trận động đất nhỏ, như ở @fig:pwl-opening.
+@fig:pwl-gr-cumulative vẽ số trận động đất mỗi năm có độ lớn từ $M$ trở lên, từ các số đếm của `usgs-comcat`. Trên trục logarit, các chấm nằm trên một đường thẳng từ 5,5 trở lên. Dưới 5,3 chúng nằm trên phần nét đứt của đường thẳng, cao hơn nó tới 1,6 lần. Dưới 4,5 chúng còn thoải dần ra, vì danh mục bỏ sót nhiều trận động đất nhỏ, như ở @fig:pwl-opening.
 
 ::: figure fig:pwl-gr-cumulative {fig=f1-09-gr-cumulative width=0.8}
 Số trận động đất có độ lớn từ $M$ trở lên trong một năm, trung bình của 2019 đến 2023 lấy từ `usgs-comcat`. Đường màu nhấn là phép khớp @eq:pwl-gr với các chấm đen, từ 5,5 đến 7,5. Ngoài khoảng đó nó được vẽ đứt nét.
 :::
 
-Phép khớp nên bắt đầu từ đâu? Không phải từ 4,5, nơi số đếm vẫn còn cong. Có một lí do thứ hai để bắt đầu cao hơn. Từ độ lớn 5,0 đến 5,4 chỉ 52 % số trận động đất có độ lớn mômen, và phần lớn các trận còn lại có độ lớn loại mb, tìm từ sóng khối. Từ 5,5 trở lên, 94 % có độ lớn mômen. Hai loại độ lớn trong một phép khớp cho một độ dốc không thuộc về loại nào. Vậy phép khớp bắt đầu từ 5,5, nơi gần như mọi độ lớn cùng một loại, và kết thúc ở 7,5, nơi chỉ còn 21 trận có độ lớn từ 7,5 trở lên.
+Phép khớp nên bắt đầu từ đâu? Không phải từ 4,5, nơi số đếm vẫn còn cong. Các chấm nằm trên đường nét đứt cho một lí do thứ hai để bắt đầu cao hơn. Từ 4,4 đến 5,2, mỗi khoảng một phần mười độ lớn ở @fig:pwl-opening có số trận động đất nhiều gấp 1,2 đến 2 lần số mà luật khớp từ 5,5 trở lên cho. Bộ dữ liệu chỉ cho loại của mỗi độ lớn từ 5,0 trở lên. Từ độ lớn 5,0 đến 5,4 chỉ 52 % số trận động đất có độ lớn mômen. Phần lớn các trận còn lại có độ lớn loại mb, tìm từ sóng khối. Từ 5,5 trở lên, 94 % có độ lớn mômen. Hai loại độ lớn trong một phép khớp cho một độ dốc không thuộc về loại nào. Dữ liệu không cho thấy các độ lớn mb gây ra phần dư này. Chúng chỉ cho thấy số đếm dưới 5,3 không theo luật của khoảng từ 5,5 trở lên. Vậy phép khớp bắt đầu từ 5,5, nơi gần như mọi độ lớn cùng một loại. Nó kết thúc ở 7,5, nơi chỉ còn 21 trận có độ lớn từ 7,5 trở lên.
 
 ::: example ex:pwl-b-value (Giá trị b của thế giới và các trận động đất độ lớn 8)
 Khớp @eq:pwl-gr với số trận mỗi năm có độ lớn từ $M$ trở lên của `usgs-comcat`, ở 21 độ lớn 5,5, 5,6, và cứ thế đến 7,5. Rồi dự đoán số trận mỗi năm có độ lớn từ 8 trở lên.
@@ -70,9 +70,9 @@ Giá trị $b$ của thế giới gần bằng 1, cao hơn một chút so với 
 
 ## Độ bất định quá nhỏ
 
-Phép khớp cho $b = 1.030 \pm 0.007$. Độ bất định này có đúng không? Hãy nhìn các điểm của phép khớp. Mỗi điểm đếm mọi trận động đất có độ lớn từ $M$ trở lên. Vậy điểm ở 6,0 chứa mọi trận động đất của điểm ở 6,1, cộng thêm 31 trận. Các điểm dùng chung dữ liệu của chúng, và độ tản mát của chúng không độc lập. Điều này phá điều kiện 2 của @sec:pwl-least-squares.
+Phép khớp cho $b = 1.030 \pm 0.007$. Độ bất định này có đúng không? Hãy nhìn các điểm của phép khớp. Mỗi điểm đếm mọi trận động đất có độ lớn từ $M$ trở lên. Vậy điểm ở 6,0 chứa mọi trận động đất của điểm ở 6,1, cộng thêm 31 trận. Các điểm dùng chung dữ liệu của chúng, và độ tản mát của chúng không độc lập. Điều này vi phạm điều kiện 2 của @sec:pwl-least-squares.
 
-Dữ liệu cho thấy hệ quả. Hãy khớp riêng từng năm của danh mục, từ 5,5 đến 7,0. Năm năm cho các giá trị $b$ từ 0,94 đến 1,13, và bình phương tối thiểu cho mỗi giá trị một độ bất định chỉ 0,01 đến 0,03. Năm giá trị có độ lệch chuẩn 0,08, khoảng năm lần độ bất định điển hình của một giá trị. Clauset, Shalizi và Newman cảnh báo rằng độ bất định của một phép khớp bình phương tối thiểu với một số đếm tích lũy thường nhỏ quá nhiều [@clauset2009]. Một mục sau của chương này cho một phương pháp tốt hơn, phương pháp hợp lí cực đại, với một độ bất định trung thực.
+Dữ liệu cho thấy hệ quả. Hãy khớp riêng từng năm của danh mục, từ 5,5 đến 7,0. Năm năm cho các giá trị $b$ từ 0,94 đến 1,13, và bình phương tối thiểu cho mỗi giá trị một độ bất định chỉ 0,01 đến 0,03. Năm giá trị có độ lệch chuẩn 0,08, khoảng năm lần độ bất định điển hình của một giá trị. Clauset, Shalizi và Newman cảnh báo rằng độ bất định của một phép khớp bình phương tối thiểu với một số đếm tích lũy thường nhỏ hơn thực tế rất nhiều [@clauset2009]. Một mục sau của chương này cho một phương pháp tốt hơn, phương pháp hợp lí cực đại, với một độ bất định đáng tin cậy.
 
 ## Chu kì lặp lại
 

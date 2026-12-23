@@ -1,7 +1,7 @@
 ---
 title: Biểu đồ Hertzsprung-Russell
 source: content/A1-astronomy/08-hr-diagram/03-hrd-the-diagram.md
-source_hash: "ae1c1f44"
+source_hash: "2d805b85"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Lấy lôgarit của $L/L_\odot = (R/R_\odot)^2 (T_\mathrm{eff}/T_\odot)^4$:
 $$ \log_{10} \frac{L}{L_\odot} = 2 \log_{10} \frac{R}{R_\odot} + 4 \log_{10} \frac{T_\mathrm{eff}}{T_\odot} . $$
 Trên một biểu đồ $\log L$ theo $\log T_\mathrm{eff}$, mọi ngôi sao cùng một bán kính nằm trên một đường thẳng. Mỗi bước gấp 10 lần về bán kính đẩy đường ấy lên 2 đơn vị trong $\log L$. @fig:hrd-radius-lines vẽ các đường này từ $0{,}001$ đến $1000\,R_\odot$.
 
-::: figure fig:hrd-radius-lines {fig=a1-08-radius-lines width=0.8}
+::: figure fig:hrd-radius-lines {fig=a1-08-radius-lines width=0.8 interactive=hrd-diagram}
 Độ trưng theo nhiệt độ hiệu dụng, cả hai trên thang lôgarit, với nhiệt độ tăng về bên trái. Các đường xám nối các điểm cùng bán kính theo @eq:hrd-radius, từ $0{,}001$ đến $1000\,R_\odot$. Các chấm được nối là các sao lùn trung bình của dãy chính [@pecaut2013]. Các sao có tên là Mặt Trời, Sirius A và B [@bond2017], Rigel [@przybilla2006] và Betelgeuse, với độ trưng của @ex:hrd-betelgeuse-luminosity và nhiệt độ của [@levesque2005].
 :::
 

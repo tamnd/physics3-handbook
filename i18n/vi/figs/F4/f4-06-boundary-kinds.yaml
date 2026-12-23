@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-06-boundary-kinds.py in Vietnamese.
+'(a)~value': '(a)~giá trị'
+'(b)~flux': '(b)~thông lượng'
+'air': 'không khí'
+'(c)~mixed': '(c)~hỗn hợp'
+'Three small graphs of a profile u against the depth x into a body, with the face of the body at the vertical axis. (a) The curve starts from a dot on the face at a given height and rises: the value at the face is given. (b) The curve leaves the face flat, along a dashed level line, and rises: the slope at the face is given, here zero. (c) The curve leaves the face with some slope; a dashed line continues that slope out of the body and meets the axis, the level of the air, a short distance outside, marked k over h by a brace.': 'Ba đồ thị nhỏ của phân bố u theo độ sâu x vào trong vật, mặt của vật nằm ở trục thẳng đứng. (a) Đường cong xuất phát từ một chấm trên mặt ở độ cao cho trước rồi đi lên: giá trị tại mặt được cho. (b) Đường cong rời mặt theo phương nằm ngang, dọc một đường mức nét đứt, rồi đi lên: độ dốc tại mặt được cho, ở đây bằng không. (c) Đường cong rời mặt với một độ dốc nào đó; một đường nét đứt kéo dài độ dốc ấy ra ngoài vật và gặp trục, tức mức của không khí, ở một khoảng ngắn bên ngoài, đánh dấu k chia h bằng một dấu ngoặc.'

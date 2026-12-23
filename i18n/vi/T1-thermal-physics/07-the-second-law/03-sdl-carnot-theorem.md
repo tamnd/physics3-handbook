@@ -1,7 +1,7 @@
 ---
 title: Định lí Carnot
 source: content/T1-thermal-physics/07-the-second-law/03-sdl-carnot-theorem.md
-source_hash: "712613cf"
+source_hash: "c2010358"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Chương 6 tìm được hiệu suất $1 - T_\mathrm{c}/T_\mathrm{h}$ cho chu t
 
 ## Động cơ chạy ngược được
 
-Chứng minh cần một tính chất của động cơ thuận nghịch: mọi bước trong chu trình của nó đều thuận nghịch, nên cả chu trình chạy ngược được. Khi chạy ngược, động cơ nhận công $W_\mathrm{out}$ và nhiệt lượng $Q_\mathrm{c}$ từ nguồn lạnh, rồi nhả $Q_\mathrm{h}$ cho nguồn nóng. Lúc ấy nó là một tủ lạnh, với đúng ba năng lượng của động cơ và cả ba mũi tên quay ngược. Chu trình Carnot ở @sec:eng-carnot là động cơ như thế. Các đường đẳng nhiệt của nó nhận nhiệt qua một độ chênh tiến tới không, còn các đường đoạn nhiệt không có nhiệt nào cả.
+Chứng minh cần một tính chất của động cơ thuận nghịch: mọi bước trong chu trình của nó đều thuận nghịch, nên cả chu trình chạy ngược được. Khi chạy ngược, động cơ nhận công $W_\mathrm{out}$ và nhiệt lượng $Q_\mathrm{c}$ từ nguồn lạnh, rồi nhả $Q_\mathrm{h}$ cho nguồn nóng. Lúc ấy nó là một tủ lạnh, với đúng ba năng lượng của động cơ và cả ba mũi tên quay ngược. Chu trình Carnot ở @sec:eng-carnot là động cơ như thế. Trên các đường đẳng nhiệt của nó, nhiệt đi qua một độ chênh tiến tới không, còn các đường đoạn nhiệt không có nhiệt nào cả.
 
 Động cơ không thuận nghịch có làm được như thế không? Cho động cơ xăng chạy ngược, nó không hút khí cháy vào qua ống xả rồi trả lại xăng.
 

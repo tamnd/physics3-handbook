@@ -1,12 +1,12 @@
 ---
 title: Những quan niệm sai
 source: content/T1-thermal-physics/07-the-second-law/06-sdl-misconceptions.md
-source_hash: "9a46eca3"
+source_hash: "47065fd8"
 translator: agent
 reviewed_by: ""
 ---
 
-Nguyên lí thứ hai được trích dẫn nhiều hơn mọi định luật vật lí khác, và thường bị trích sai. Những chữ như "mất đi", "mất trật tự" và "không bao giờ" kéo nó ra xa hơn tầm của nó. Dưới đây là sáu chỗ hay nhầm, kèm bằng chứng bác bỏ từng chỗ.
+Nguyên lí thứ hai hay được trích dẫn cả ở ngoài vật lí, và thường bị trích sai. Những chữ như "mất đi", "mất trật tự" và "không bao giờ" kéo nó ra xa hơn tầm của nó. Dưới đây là sáu chỗ hay nhầm, kèm bằng chứng bác bỏ từng chỗ.
 
 ::: misconception mis:sdl-energy-lost (Nguyên lí thứ hai nói rằng năng lượng bị mất đi)
 Nguyên lí thứ nhất vẫn đúng trong mọi quá trình, và không có năng lượng nào mất đi. Điều nguyên lí thứ hai giới hạn là phần có thể thành công. Cốc \qty{0.25}{kg} nước ở \qty{90}{°C} trong căn phòng ở \qty{20}{°C} nhả cho căn phòng \qty{73.3}{kJ} khi nguội. Cho chạy qua các động cơ thuận nghịch, nhiều nhất \qty{7.56}{kJ} trong số đó có thể thành công (@ex:sdl-max-work trong @sec:sdl-carnot-theorem). Khi cốc đã nguội, năng lượng vẫn còn nguyên trong không khí của căn phòng. Không động cơ nào lấy được chút công nào từ nó.

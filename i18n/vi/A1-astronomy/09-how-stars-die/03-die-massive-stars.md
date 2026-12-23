@@ -1,7 +1,7 @@
 ---
 title: Sao có khối lượng lớn
 source: content/A1-astronomy/09-how-stars-die/03-die-massive-stars.md
-source_hash: 359feb61
+source_hash: c0b92238
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ Mọi việc này xảy ra trong lõi, còn các lớp ngoài hầu như không 
 
 ## Củ hành
 
-Khi mỗi nhiên liệu cạn trong lõi, nó vẫn tiếp tục cháy trong một lớp vỏ bao quanh lõi. Sau giai đoạn cháy silic, ngôi sao có cấu trúc từng lớp như một củ hành, @fig:die-onion. Ở tâm là một lõi sắt khoảng $1.4\,M_\odot$, rộng vài nghìn kilômét. Nó được bọc trong các lớp vỏ silic, ôxi, neon, cacbon, heli và hiđrô, mỗi lớp cháy ở mép trong của nó.
+Khi mỗi nhiên liệu cạn trong lõi, nó vẫn tiếp tục cháy trong một lớp vỏ bao quanh lõi. Sau giai đoạn cháy silic, ngôi sao có cấu trúc từng lớp như một củ hành, @fig:die-onion. Ở tâm là một lõi sắt khoảng $1.5\,M_\odot$, lớn cỡ Trái Đất [@woosley2005]. Nó được bọc trong các lớp vỏ silic, ôxi, neon, cacbon, heli và hiđrô, mỗi lớp cháy ở mép trong của nó.
 
 ::: figure fig:die-onion {fig=a1-09-onion width=0.8}
 Các lớp của một sao khối lượng lớn ở cuối giai đoạn cháy silic, không theo tỉ lệ. Lõi sắt ở tâm, rộng vài nghìn kilômét, được bọc trong các lớp vỏ gồm những nguyên tố nhẹ hơn; mỗi lớp cháy ở mép trong. Cả ngôi sao lớn hơn Mặt Trời hàng trăm lần, và củ hành chỉ chiếm phần tâm.

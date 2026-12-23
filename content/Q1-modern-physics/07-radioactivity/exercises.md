@@ -1,0 +1,63 @@
+---
+title: Exercises
+---
+
+Level 1 exercises use one idea of a section, and level 2 exercises join two or three. Level 3 exercises need a plan of your own. The solutions are at the end of the chapter.
+
+## Alpha, beta and gamma
+
+::: exercise exr:dcy-equations (Four decays) {level=1 kind=computation}
+Write each decay as an equation with $Z$ and $A$, and name the nucleus that it gives. (a) Uranium-238 decays by alpha decay. (b) Thorium-234 decays by beta decay. (c) Sodium-22 sends out a positron. (d) Potassium-40 decays by beta decay with an electron. The charge numbers are U 92, Th 90, Pa 91, Na 11, Ne 10, K 19, Ar 18 and Ca 20.
+:::
+
+::: exercise exr:dcy-lead-brick (A lead brick) {level=1 kind=computation}
+A lead brick $\qty{5.0}{cm}$ thick stands in a narrow beam of the gamma rays of cobalt-60, with $\mu = \qty{0.6669}{cm^{-1}}$. (a) What share of the rays passes the brick? (b) How thick must the lead be to cut the rays by a factor of 1000?
+:::
+
+::: exercise exr:dcy-royds-helium (Enough helium to see?) {level=3 kind=estimation}
+Estimate the volume of helium, at $\qty{0}{°C}$ and one atmosphere, that collected in the tube T of @xp:dcy-royds in six days. The emanation of $\qty{140}{mg}$ of radium had the same activity as the radium, $\qty{3.658e10}{Bq}$ per gram. Each decay of radon is soon followed by two more alpha decays of its products. Assume that every alpha particle ends in T, and use $2.687 \times 10^{19}$ atoms per $\mathrm{cm^3}$ of gas. Is it plausible that a discharge tube shows the lines of so little gas?
+:::
+
+## The decay law
+
+::: exercise exr:dcy-c14-times (The times of carbon-14) {level=1 kind=computation}
+Carbon-14 has the half-life $\qty{5700}{yr}$ [@kondev2021]. Find its decay constant per year and per second, its mean life, and the share of it that is left after $\qty{1000}{yr}$.
+:::
+
+::: exercise exr:dcy-co60-source (An old cobalt source) {level=1 kind=computation}
+A source of cobalt-60 had the activity $\qty{3.7e10}{Bq}$ when it was made. Cobalt-60 has the half-life $\qty{5.2714}{yr}$ [@kondev2021]. (a) Find its activity ten years later. (b) How many nuclei of cobalt-60 did it hold when it was made, and what was their mass? Take the molar mass $\qty{59.934}{g/mol}$ and $\qty{1}{yr} = \qty{3.1557e7}{s}$.
+:::
+
+::: exercise exr:dcy-dice-lambda (Dice and the decay constant) {level=2 kind=derivation}
+Each die of a game is taken away with the probability $p$ at each throw. (a) Show that the expected number left after $n$ throws is $N_0(1 - p)^n = N_0e^{-\lambda n}$ with $\lambda = -\ln(1 - p)$. (b) Show that $\lambda \approx p$ when $p$ is small. (c) Find the half-life in throws for $p = 1/6$ and $p = 1/20$, and compare each with $\ln 2/p$.
+:::
+
+::: exercise exr:dcy-memory (No memory) {level=2 kind=derivation}
+(a) A nucleus has survived to the time $t$. Use @eq:dcy-decay-law to show that the probability that it survives a further time $s$ does not depend on $t$. (b) Show that half of all nuclei live less than $t_{1/2}$, so the half-life is the median life. (c) Why is the mean life longer than the median life?
+:::
+
+::: exercise exr:dcy-two-point (A half-life from two readings) {level=1 kind=data}
+Use the table of @xp:dcy-thoron. (a) Find $\lambda$ and $t_{1/2}$ from only the readings at $t = 0$ and $t = \qty{155}{s}$. (b) Do the same with the readings at 28 s and 360 s. (c) Why does a fit to all eight points give a better value than either pair?
+:::
+
+::: exercise exr:dcy-thoron-offset (A steady current under the decay) {level=3 kind=data}
+Suppose that the current of @xp:dcy-thoron is $I = I_0e^{-\lambda t} + C$, where $C$ is a steady current from the active deposit on the walls. (a) For a fixed $\lambda$ the model is linear in $I_0$ and $C$. Fit them by least squares with the weights $1/I^2$, which give each reading the same relative uncertainty. Then repeat over a range of $\lambda$ and keep the best. (b) Compare the half-life with $\qty{60.6}{s}$ and with $\qty{55.6}{s}$. (c) With eight readings of two figures, can the data decide whether $C$ is there?
+:::
+
+## Random decays and Poisson counts
+
+::: exercise exr:dcy-zero-count (A quiet interval) {level=1 kind=computation}
+The source of 1910 gave a mean of 3.87 counts in 7.5 s. Find the probability of no count in an interval of 15 s, and the expected number of such intervals in 1304 intervals of 15 s.
+:::
+
+::: exercise exr:dcy-poisson-mean (The sum, the mean and the variance) {level=2 kind=derivation}
+Use the series $e^{\mu} = \sum_{k=0}^{\infty}\mu^k/k!$. Show that the Poisson probabilities @eq:dcy-poisson add up to 1, that their mean is $\mu$, and that their variance is $\mu$. For the variance, first find the mean of $k(k - 1)$.
+:::
+
+::: exercise exr:dcy-background (A source above the background) {level=2 kind=computation}
+A counter gives 1200 counts in $\qty{10}{min}$ near a source, and 400 counts in $\qty{10}{min}$ with the source taken away. (a) Find the net count of the source in $\qty{10}{min}$ and its standard uncertainty. (b) The two counts are independent. Why do their variances add, although the counts are subtracted?
+:::
+
+::: exercise exr:dcy-count-time (How long to count?) {level=2 kind=computation}
+A source gives about 5 counts per second over a background that you may neglect. (a) How long must you count to measure the rate to 1 percent? (b) The background is in fact 5 counts per second as well, measured for as long as the source. How long must each count last now for a net rate uncertain by 1 percent?
+:::

@@ -18,7 +18,7 @@ The **Clausius statement**: no process is possible whose only result is that hea
 
 The ship breaks the Kelvin statement: it takes heat from one reservoir, the sea, and turns all of it into work. @fig:sdl-violators a draws such a machine. The Kelvin statement is the form that Chapter 6 used. An engine that works in a cycle must give some of its heat to a colder body, so its efficiency is less than 1.
 
-The words *only result* do a great deal of work. An ideal gas that expands at a fixed temperature takes in heat and turns all of it into work, as in @ex:sdl-undo run forward. But the gas ends with a larger volume, a second result, and to use it again you must squeeze it back with work. A fridge does move heat from its cold inside to the warmer kitchen, but it needs electrical energy, and that too is a second result. Neither breaks the law.
+The words *only result* do a great deal of work. An ideal gas that expands at a fixed temperature takes in heat and turns all of it into work, as in @ex:sdl-undo run backward. But the gas ends with a larger volume, a second result, and to use it again you must squeeze it back with work. A fridge does move heat from its cold inside to the warmer kitchen, but it needs electrical energy, and that too is a second result. Neither breaks the law.
 
 ::: figure fig:sdl-violators {fig=t1-07-violators width=1}
 Two machines that the second law forbids, drawn as energy diagrams. (a) A machine against Kelvin takes the heat $Q$ from a single reservoir and gives it all out as the work $W_\mathrm{out} = Q$. (b) A machine against Clausius takes the heat $Q$ from a cold reservoir and gives it to a hot one, with no work.

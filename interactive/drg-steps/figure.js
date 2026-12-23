@@ -40,7 +40,7 @@ phbFigure("drg-steps", (function () {
       f(Math.max(h, 0)) + '"' + (extra || "") + "/>";
   }
   function sym(s, i) {
-    return '<tspan class="it">' + s + '</tspan><tspan class="sub" dy="3">' + i + '</tspan><tspan dy="-3"></tspan>';
+    return '<tspan class="it">' + s + '</tspan><tspan class="sub" dy="3">' + i + '</tspan><tspan dy="-3">\u200b</tspan>';
   }
   function head(s) { return s === "F_D" ? sym("F", "D") : s === "F_net" ? sym("F", "net") : s; }
   var THIN = ' style="stroke:var(--ink, #1a1a1a);stroke-width:0.6"';

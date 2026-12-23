@@ -12,7 +12,7 @@ phbFigure("eng-energy-flows", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="2">' + s + '</tspan><tspan dy="-2"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="2">' + s + '</tspan><tspan dy="-2">\u200b</tspan>'; }
   function poly(c, pts) {
     return '<polygon class="' + c + '" points="' + pts.map(function (p) { return f(p[0]) + "," + f(p[1]); }).join(" ") +
       '"/>';

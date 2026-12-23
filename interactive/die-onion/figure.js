@@ -110,7 +110,7 @@ phbFigure("die-onion", (function () {
   }
   function circ(c, x, y, r) { return '<circle class="' + c + '" cx="' + f(x) + '" cy="' + f(y) + '" r="' + f(r) + '"/>'; }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   // the x of a time left of 10^lg years: the clock c = -lg, from C_MIN on the left to C_MAX on the right
   function XL(lg) { return AX0 + (-lg - C_MIN) / (C_MAX - C_MIN) * (AX1 - AX0); }
 
