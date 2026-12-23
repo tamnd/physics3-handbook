@@ -17,7 +17,7 @@ ALT = ("Two panels. (a) In series: a spring marked k 1 hangs from a ceiling, a s
        "of a level bar. The block of 0.600 kg hangs from the bar, closer to spring 2 than to spring 1.")
 
 TOP = 2.2
-W, H = 0.42, 0.24        # the block
+W, H = 0.6, 0.24         # the block
 
 
 def load(c, p):

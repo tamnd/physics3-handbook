@@ -19,7 +19,8 @@ reviewed_by: ""
 | --- | --- | --- |
 | $x$ | độ giãn của lò xo: chiều dài của lò xo trừ chiều dài tự nhiên | @sec:spr-hooke |
 | $k$ | độ cứng của lò xo, tính bằng N/m, trong $F = kx$ | @sec:spr-hooke |
-| $k_1$, $k_2$ | độ cứng của hai lò xo được nối với nhau | @sec:spr-two-springs |
+| $k_1$ | độ cứng của lò xo thứ nhất trong hai lò xo được nối với nhau | @sec:spr-two-springs |
+| $k_2$ | độ cứng của lò xo thứ hai trong hai lò xo được nối với nhau | @sec:spr-two-springs |
 | $F_T$ | lực căng của dây, tức lực kéo của dây lên vật ở đầu dây | @sec:spr-tension |
 | $h$ | độ cao mà dây nghiêng đi lên, từ đèn tới móc treo | @sec:spr-tension |
 | $L$ | chiều dài của dây, hoặc của dây kim loại khi không có vật treo | @sec:spr-tension |

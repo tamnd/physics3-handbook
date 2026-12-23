@@ -640,6 +640,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thickness of a slab
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the diameter of a wire'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -1297,6 +1300,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the real part of an eigenvalue, the rate of growth of a swing
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the stress, $F/A$, in pascals'
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -1394,6 +1400,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the tube length of a microscope'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the length of a rope, or of a wire with no load'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -2443,6 +2452,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the area that the heat crosses
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the area of the cross-section of a wire'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2558,6 +2570,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the energy of an earthquake'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'Young''s modulus of a material, $\sigma/\varepsilon$, in pascals'
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -3059,6 +3074,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat transfer coefficient
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the rise of a sloping rope from the lamp to its hook'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -3280,6 +3298,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the energy of the photon in units of $m_\mathrm{e}c^2$'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the strain, $\Delta L/L$, with no unit'
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -3918,6 +3939,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the first quantity of a power law'
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the extension of a spring: its length minus its natural length'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -4555,6 +4579,10 @@ symbols:
     macro: '\Delta L'
     meaning: the largest shortening of the leg
     volume: B1
+    local:
+      # S14 chapter 12, Springs, ropes and materials
+      - scope: S14/12-springs-and-materials
+        meaning: 'the extension of a wire'
   - latex: 'k_\mathrm{leg}'
     macro: 'k_\mathrm{leg}'
     meaning: the leg stiffness
@@ -6441,3 +6469,17 @@ symbols:
     macro: 'r_i'
     meaning: 'the residual of a point'
     volume: F1
+  # S14 Motion and Newton's Laws, chapter 12
+  - latex: 'F_T'
+    macro: 'F_T'
+    meaning: the tension in a rope, the pull of the rope on the body at its end
+    concept: tension-s14
+    volume: S14
+  - latex: 'k_1'
+    macro: 'k_1'
+    meaning: the spring constant of the first of two springs that are joined
+    volume: S14
+  - latex: 'k_2'
+    macro: 'k_2'
+    meaning: the spring constant of the second of two springs that are joined
+    volume: S14

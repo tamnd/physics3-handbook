@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="273.25pt" height="177.02pt" viewBox="0 0 273.25 177.02">
 <!-- figure s14-12-exr-unequal from figs/S14/s14-12-exr-unequal.py, function unequal; fig:spr-exr-unequal -->
-<metadata id="m3-figure">{"name": "s14-12-exr-unequal", "source": "figs/S14/s14-12-exr-unequal.py", "function": "unequal", "labels": ["fig:spr-exr-unequal"], "sha256": "a61199235baa297ae4aa57284d8675ae8d11968b74319845f067de6d75a42f46", "alt": "Two panels. (a) In series: a spring marked k 1 hangs from a ceiling, a second spring marked k 2 hangs from its lower end, and a block marked 0.600 kg hangs from the second spring. The upper spring is drawn longer. (b) In parallel: the two springs, k 1 on the left and k 2 on the right, hang side by side from a ceiling to the ends of a level bar. The block of 0.600 kg hangs from the bar, closer to spring 2 than to spring 1."}</metadata>
+<metadata id="m3-figure">{"name": "s14-12-exr-unequal", "source": "figs/S14/s14-12-exr-unequal.py", "function": "unequal", "labels": ["fig:spr-exr-unequal"], "sha256": "91a1ff45dead37cf5475d8a46e65220356abd74cbc1c388715c9a28e41eab8f1", "alt": "Two panels. (a) In series: a spring marked k 1 hangs from a ceiling, a second spring marked k 2 hangs from its lower end, and a block marked 0.600 kg hangs from the second spring. The upper spring is drawn longer. (b) In parallel: the two springs, k 1 on the left and k 2 on the right, hang side by side from a ceiling to the ends of a level bar. The block of 0.600 kg hangs from the bar, closer to spring 2 than to spring 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -63,7 +63,7 @@
 </g>
 </g>
 </defs>
-<path fill="#eaebed" d="M 29.48 141.5 L 58.09 141.5 L 58.09 125.15 L 29.48 125.15 Z M 29.48 141.5 "/>
+<path fill="#eaebed" d="M 23.34 141.5 L 64.21 141.5 L 64.21 125.15 L 23.34 125.15 Z M 23.34 141.5 "/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 86.15 -13.72 L 45.04 -13.72 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 86.15 -13.72 L 91.9 -5.5 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 75.89 -13.72 L 81.64 -5.5 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
@@ -73,7 +73,7 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 65.59 -13.72 L 65.59 -17.83 L 70.72 -19.59 L 60.46 -23.13 L 70.72 -26.7 L 60.46 -30.25 L 70.72 -33.79 L 60.46 -37.36 L 70.72 -40.9 L 60.46 -44.45 L 70.72 -48.02 L 60.46 -51.56 L 70.72 -55.11 L 60.46 -58.68 L 70.72 -62.22 L 60.46 -65.77 L 70.72 -69.34 L 60.46 -72.88 L 65.59 -74.67 L 65.59 -78.78 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 65.59 -78.78 L 65.59 -82.18 L 70.72 -83.74 L 60.46 -86.8 L 70.72 -89.89 L 60.46 -92.98 L 70.72 -96.07 L 60.46 -99.13 L 70.72 -102.22 L 60.46 -105.31 L 70.72 -108.37 L 60.46 -111.46 L 65.59 -113.02 L 65.59 -116.42 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 65.59 -116.42 L 65.59 -123.28 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 51.22 -139.72 L 79.99 -139.72 L 79.99 -123.28 L 51.22 -123.28 Z M 51.22 -139.72 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 45.04 -139.72 L 86.15 -139.72 L 86.15 -123.28 L 45.04 -123.28 Z M 45.04 -139.72 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
 <path fill="#1f2328" d="M 45.16 80.89 C 45.16 80.12 44.54 79.5 43.77 79.5 C 43.01 79.5 42.39 80.12 42.39 80.89 C 42.39 81.66 43.01 82.28 43.77 82.28 C 44.54 82.28 45.16 81.66 45.16 80.89 Z M 45.16 80.89 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="56.226" y="50.698"/>
@@ -117,7 +117,7 @@
 <use xlink:href="#glyph-2-8" x="57.135" y="168.677"/>
 <use xlink:href="#glyph-2-7" x="61.121" y="168.677"/>
 </g>
-<path fill="#eaebed" d="M 205.9 93.83 L 234.51 93.83 L 234.51 77.48 L 205.9 77.48 Z M 205.9 93.83 "/>
+<path fill="#eaebed" d="M 199.78 93.83 L 240.63 93.83 L 240.63 77.48 L 199.78 77.48 Z M 199.78 93.83 "/>
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 272.1 -13.72 L 183.07 -13.72 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 272.1 -13.72 L 277.86 -5.5 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 262.21 -13.72 L 267.96 -5.5 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
@@ -133,7 +133,7 @@
 <path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 258.41 -13.72 L 258.41 -17.12 L 263.54 -18.85 L 253.28 -22.28 L 263.54 -25.68 L 253.28 -29.11 L 263.54 -32.54 L 253.28 -35.97 L 263.54 -39.37 L 253.28 -42.8 L 263.54 -46.23 L 253.28 -49.66 L 263.54 -53.09 L 253.28 -56.5 L 263.54 -59.93 L 253.28 -63.35 L 258.41 -65.06 L 258.41 -68.48 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
 <path fill="none" stroke-width="1.196" stroke="#1f2328" stroke-miterlimit="10" d="M 192.67 -68.48 L 262.52 -68.48 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 242.99 -68.48 L 242.99 -75.35 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
-<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 228.62 -91.79 L 257.39 -91.79 L 257.39 -75.35 L 228.62 -75.35 Z M 228.62 -91.79 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
+<path fill="none" stroke-width="0.897" stroke="#1f2328" stroke-miterlimit="10" d="M 222.47 -91.79 L 263.54 -91.79 L 263.54 -75.35 L 222.47 -75.35 Z M 222.47 -91.79 " transform="matrix(0.994, 0, 0, -0.994, -21.46, 2.549)"/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="154.665" y="45.596"/>
 </g>

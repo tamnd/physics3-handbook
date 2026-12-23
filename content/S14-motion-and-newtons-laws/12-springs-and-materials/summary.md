@@ -15,7 +15,8 @@ title: Summary
 | --- | --- | --- |
 | $x$ | the extension of a spring: its length minus its natural length | @sec:spr-hooke |
 | $k$ | the spring constant, in N/m, in $F = kx$ | @sec:spr-hooke |
-| $k_1$, $k_2$ | the spring constants of two springs that are joined | @sec:spr-two-springs |
+| $k_1$ | the spring constant of the first of two springs that are joined | @sec:spr-two-springs |
+| $k_2$ | the spring constant of the second of two springs that are joined | @sec:spr-two-springs |
 | $F_T$ | the tension in a rope, the pull of the rope on the body at its end | @sec:spr-tension |
 | $h$ | the rise of a sloping rope from the lamp to its hook | @sec:spr-tension |
 | $L$ | the length of a rope, or of a wire with no load | @sec:spr-tension |
