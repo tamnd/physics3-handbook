@@ -61,3 +61,32 @@ A counter gives 1200 counts in $\qty{10}{min}$ near a source, and 400 counts in 
 ::: exercise exr:dcy-count-time (How long to count?) {level=2 kind=computation}
 A source gives about 5 counts per second over a background that you may neglect. (a) How long must you count to measure the rate to 1 percent? (b) The background is in fact 5 counts per second as well, measured for as long as the source. How long must each count last now for a net rate uncertain by 1 percent?
 :::
+
+## Chains and the energy of a decay
+
+::: exercise exr:dcy-tmax (The largest amount of daughter) {level=2 kind=derivation}
+Derive @eq:dcy-tmax from @eq:dcy-bateman. Then show that at $t_{\max}$ the activities of parent and daughter are equal, for any two decay constants.
+:::
+
+::: exercise exr:dcy-actinium-series (The actinium series) {level=1 kind=computation}
+Uranium-235 decays through a chain to lead-207. How many alpha decays and how many beta-minus decays does the chain hold?
+:::
+
+::: exercise exr:dcy-basement (Radon in a basement) {level=1 kind=computation}
+A basement of $\qty{50}{m^3}$ has a radon-222 activity of $\qty{300}{Bq/m^3}$. Find the number of radon atoms in its air and their mass. Use $t_{1/2} = \qty{3.8215}{d}$ and the molar mass $\qty{222.02}{g/mol}$.
+:::
+
+::: exercise exr:dcy-radium-alpha (The alpha particle of radium) {level=1 kind=computation}
+Find the Q value of the alpha decay of radium-226 and the energy of its alpha particle. The mass excesses are $\qty{23667.6}{keV}$ for radium-226, $\qty{16372.0}{keV}$ for radon-222 and $\qty{2424.9}{keV}$ for helium-4 [@wang2021]. The atomic masses of radon-222 and helium-4 are $\qty{222.0176}{u}$ and $\qty{4.0026}{u}$.
+:::
+
+::: exercise exr:dcy-c14-q (The end point of carbon-14) {level=1 kind=computation}
+The mass excesses of carbon-14 and nitrogen-14 are $\qty{3019.89}{keV}$ and $\qty{2863.42}{keV}$ [@wang2021]. Find the end point of the beta spectrum of carbon-14.
+:::
+
+::: exercise exr:dcy-potassium-branches (Two ways for potassium-40) {level=2 kind=computation}
+Potassium-40 decays in two ways: by beta-minus decay to calcium-40 and by electron capture or positron emission to argon-40. The mass excesses are $\qty{-33535.5}{keV}$ for potassium-40, $\qty{-34846.4}{keV}$ for calcium-40 and $\qty{-35039.9}{keV}$ for argon-40 [@wang2021].
+
+1. Find the Q value of each branch from the atomic masses.
+2. A positron decay creates a positron and leaves the daughter atom with one electron too many. Show that it can happen only if the difference of the atomic masses exceeds $2m_ec^2 = \qty{1022.0}{keV}$. Can potassium-40 emit positrons, and with what largest kinetic energy?
+:::
