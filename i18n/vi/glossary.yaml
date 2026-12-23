@@ -5738,3 +5738,38 @@ entries:
     home: F4
     source: university textbooks
     note: the split of a solution with fixed end values into the steady profile and a rest that dies away; F4 Chapter 6 calls the steady state of a field trạng thái dừng
+  - en: Sturm-Liouville problem
+    vi: bài toán Sturm-Liouville
+    home: F4
+    source: university textbooks
+    note: the equation (p X')' - q X + lambda w X = 0 with one condition at each end; the term of Math 3.0
+  - en: weight function
+    vi: hàm trọng
+    home: F4
+    source: university textbooks
+    note: the function w of a Sturm-Liouville problem, such as the mass per length of a string
+  - en: eigenfunction
+    vi: hàm riêng
+    home: F4
+    source: university textbooks
+    note: a solution of a Sturm-Liouville problem that is not zero; F4 calls it a mode
+  - en: self-adjoint
+    vi: tự liên hợp
+    home: F4
+    source: university textbooks
+    note: an operator with the integral of v L u equal to the integral of u L v under the end conditions
+  - en: weighted orthogonality
+    vi: tính trực giao có trọng số
+    home: F4
+    source: university textbooks
+    note: the zero overlap of two modes once each point is counted with the weight w
+  - en: Rayleigh quotient
+    vi: thương Rayleigh
+    home: F4
+    source: university textbooks
+    note: the ratio of the energy integrals of a trial shape, never below the lowest eigenvalue
+  - en: Rayleigh quotient estimate
+    vi: ước lượng bằng thương Rayleigh
+    home: F4
+    source: university textbooks
+    note: an upper bound on the lowest frequency from a guessed shape

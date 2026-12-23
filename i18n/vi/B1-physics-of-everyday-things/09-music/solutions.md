@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/09-music/solutions.md
-source_hash: "4a8817f9"
+source_hash: "3853ecf2"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,6 +32,18 @@ reviewed_by: ""
 1. Theo @eq:mus-closed-pipe, ống kín có $L = v/(4f_1) = \qty{343}{m/s}/(4 \times \qty{220}{Hz}) = \qty{0.390}{m}$. Theo @eq:mus-open-pipe, ống hở có $L = v/(2f_1) = \qty{0.780}{m}$. Ống hở dài hơn, gấp 2 lần.
 2. Một ống nghiệm kín ở đáy, nên nó là một ống kín có một đầu hở. Theo @eq:mus-end-correction, $L_\mathrm{eff} = \qty{0.15}{m} + 0{,}6 \times \qty{0.0080}{m} = \qty{0.1548}{m}$, và $f_1 = \qty{343}{m/s}/(4 \times \qty{0.1548}{m}) = \qty{554}{Hz}$.
 3. Tần số tỉ lệ với $1/\sqrt{V}$. Nửa tần số cần thể tích gấp bốn lần.
+:::
+
+::: answer chk:mus-timbre
+1. Một cú gảy ở $\beta = 1/3$ cho $\sin(n\pi/3) = 0$ khi $n$ là bội của 3. Các hoạ âm 3, 6, 9 và 12 bị thiếu.
+2. Ở giữa dây, $\beta = 1/2$ và $\sin(5\pi/2) = 1$, nên $b_5/b_1 = 1/25$. Mức là $20\log_{10}(1/25) = -28{,}0$ dB.
+3. Các đỉnh là các hoạ âm của $\qty{196}{Hz}$, nên cao độ là cao độ của $\qty{196}{Hz}$, nốt G3. Một cây guitar và một cây violin cho các đỉnh ở cùng bốn tần số. Độ cao của các đỉnh khác nhau, như ở @fig:mus-spectra.
+:::
+
+::: answer chk:mus-scales
+1. Theo @eq:mus-beats, dây cách âm thoa $\qty{4}{Hz}$, ở $\qty{436}{Hz}$ hoặc $\qty{444}{Hz}$. Các phách không cho biết là bên nào.
+2. Với $k = 3$, $f = \qty{440}{Hz} \times 2^{3/12} = \qty{523.25}{Hz}$. Đó là C5.
+3. Bốn bước phía trên A3 cho $\qty{220}{Hz} \times 2^{4/12} = \qty{277.18}{Hz}$. Quãng ba bình quân cao hơn quãng ba thuần $\qty{2.18}{Hz}$.
 :::
 
 ## Bài tập
@@ -212,4 +224,127 @@ $$ V = \frac{A}{L_\mathrm{eff}}\left(\frac{v}{2\pi f}\right)^2 = \frac{\qty{2.54
 tức $\qty{0.19}{L}$.
 
 (c) Nước phải chiếm $\qty{0.50}{L} - \qty{0.19}{L} = \qty{0.31}{L}$. Quá nhiều nước để lại ít không khí hơn, nên nốt vượt lên trên A3, và bạn đổ bớt ra một chút. Khi thân chai gần đầy, không khí không còn hoạt động như một lò xo dưới một cái nút, và mô hình không còn đúng.
+:::
+
+::: answer exr:mus-pluck-fifth
+(a) Các hoạ âm 5 và 10. (b) $-7{,}9$ dB và $-14{,}9$ dB. (c) Cách một trong hai đầu $\qty{217}{mm}$.
+:::
+
+::: solution exr:mus-pluck-fifth
+(a) Cú gảy ở $\beta = \qty{130}{mm}/\qty{650}{mm} = 0{,}2 = 1/5$. Trong @eq:mus-pluck, $\sin(n\pi/5) = 0$ khi $n$ là bội của 5. Trong mười hai hoạ âm đầu tiên, các hoạ âm 5 và 10 bị thiếu.
+
+(b) Thừa số đứng trước hàm sin như nhau với mọi $n$, nên nó triệt tiêu trong một tỉ số. Còn lại
+$$ \frac{b_n}{b_1} = \frac{\sin(n\pi\beta)}{n^2 \sin(\pi\beta)} . $$
+Với $\sin 36° = 0{,}5878$ và $\sin 72° = \sin 108° = 0{,}9511$, hoạ âm thứ hai có $0{,}9511/(4 \times 0{,}5878) = 0{,}405$. Hoạ âm thứ ba có $0{,}9511/(9 \times 0{,}5878) = 0{,}180$. Tính bằng đêxiben, chúng là $20\log_{10} 0{,}405 = -7{,}9$ dB và $20\log_{10} 0{,}180 = -14{,}9$ dB.
+
+(c) Hoạ âm thứ ba bị thiếu khi $\sin(3\pi\beta) = 0$, nên $\beta = 1/3$ hoặc $2/3$. Cả hai đều ở một phần ba quãng đường tính từ một đầu: cách ngựa đàn hoặc cách lược đàn $\qty{650}{mm}/3 = \qty{217}{mm}$.
+:::
+
+::: answer exr:mus-spectra-data
+(a) Sáo 4, clarinet 5, violin 7, guitar 7. (b) Mười trong mười hai hoạ âm cho $\qty{442.50}{Hz}$; các hoạ âm 2 và 9 cho nhiều hơn 0,1 phần trăm. (c) 0,56.
+:::
+
+::: solution exr:mus-spectra-data
+(a) Một mức từ $-20$ dB trở lên nằm trong khoảng 20 dB dưới hoạ âm mạnh nhất, hoạ âm này ở 0 dB.
+
+- Sáo có các hoạ âm 1, 2, 3 và 6 trên $-20$ dB. Hoạ âm thứ tư của nó ở $-20{,}3$ dB, nằm ngoài 0,3 dB. Vậy là 4.
+- Clarinet có năm hoạ âm đầu tiên, từ 0 dB tới $-18{,}5$ dB. Vậy là 5.
+- Violin có bảy hoạ âm đầu tiên, từ 0 dB tới $-14{,}8$ dB. Vậy là 7.
+- Guitar có các hoạ âm từ 1 tới 6 và hoạ âm thứ tám, ở $-19{,}7$ dB. Vậy là 7.
+
+Sáo có ít hoạ âm mạnh nhất, nên nó nghe trong nhất trong bốn nhạc cụ.
+
+(b) Mười thương số bằng $\qty{442.50}{Hz}$, tần số cơ bản đo được. Các hoạ âm 2 và 9 cho $\qty{885.9}{Hz}/2 = \qty{442.95}{Hz}$ và $\qty{3986.5}{Hz}/9 = \qty{442.94}{Hz}$. Chúng lệch $\qty{0.45}{Hz}$, tức 0,1 phần trăm. Các hoạ âm của một dây được kéo vĩ là bội nguyên của tần số cơ bản, tới độ chính xác này.
+
+(c) Một mức $-5{,}0$ dB nghĩa là $20\log_{10}(b_1/b_\mathrm{max}) = -5{,}0$, nên $b_1/b_\mathrm{max} = 10^{-5{,}0/20} = 0{,}56$. Hoạ âm thứ nhất của sáo có biên độ lớn hơn một nửa biên độ hoạ âm thứ hai của nó một chút.
+:::
+
+::: answer exr:mus-decay-data
+(a) 13,9 dB mỗi giây. (b) $\qty{4.3}{s}$. (c) Ở $\qty{1.175}{s}$ và $\qty{1.275}{s}$; tần số cơ bản kéo dài lâu nhất, tới $\qty{3.075}{s}$.
+:::
+
+::: solution exr:mus-decay-data
+(a) Bảng cho $-13{,}9$ dB ở $\qty{0.525}{s}$ và $-41{,}7$ dB ở $\qty{2.525}{s}$. Mức giảm là 27,8 dB trong $\qty{2.000}{s}$, tức 13,9 dB mỗi giây.
+
+(b) Với tốc độ này, giảm 60 dB mất $\qty{1}{s} \times 60/13{,}9 = \qty{4.3}{s}$. Bản thu chạm tới mức nhiễu của nó sớm hơn, vì ở $\qty{0.525}{s}$ nốt chỉ cao hơn mức nhiễu khoảng 46 dB.
+
+(c) Cột `h2_dB` lần đầu đọc $-60$ ở $\qty{1.175}{s}$, và `h3_dB` lần đầu đọc $-60$ ở $\qty{1.275}{s}$. Tần số cơ bản lần đầu đọc $-60$ ở $\qty{3.075}{s}$, nên nó kéo dài lâu nhất. Các hoạ âm cao tắt trước, như @sec:mus-timbre nói.
+:::
+
+::: answer exr:mus-phone
+(a) $\qty{147}{Hz}$. (b) D3. (c) Một cây clarinet, nhạc cụ hoạt động như một ống kín một đầu.
+:::
+
+::: solution exr:mus-phone
+(a) Các đỉnh ở 147, 294, 441 Hz và tiếp tục, mỗi đỉnh cao hơn đỉnh trước $\qty{147}{Hz}$. Chúng là các bội nguyên của $\qty{147}{Hz}$, nên đó là tần số cơ bản.
+
+(b) Giải @eq:mus-equal để tìm số bước:
+$$ k = 12\log_2\frac{\qty{147}{Hz}}{\qty{440}{Hz}} = -18.98 . $$
+Số nguyên gần nhất là $k = -19$, cho $\qty{440}{Hz} \times 2^{-19/12} = \qty{146.83}{Hz}$. Đó là D3, thấp hơn A4 mười chín bước.
+
+(c) Một ống kín một đầu chỉ có các hoạ âm lẻ, theo @eq:mus-closed-pipe. Một cây clarinet hoạt động như một ống như thế, kín ở lưỡi gà, như @sec:mus-pipes nói. Nốt thấp nhất của nó gần D3, nên nó có thể đã chơi nốt này. Một cây sáo hở cả hai đầu và sẽ cho các hoạ âm chẵn mạnh.
+:::
+
+::: answer exr:mus-fork-tuning
+(a) $\qty{109.5}{Hz}$ hoặc $\qty{110.5}{Hz}$. (b) $\qty{110.5}{Hz}$. (c) Giảm lực căng 0,90 phần trăm.
+:::
+
+::: solution exr:mus-fork-tuning
+(a) Hai phách mỗi giây đặt hoạ âm thứ tư cách âm thoa $\qty{2}{Hz}$, ở $\qty{438}{Hz}$ hoặc $\qty{442}{Hz}$. Tần số cơ bản bằng một phần tư số đó, $\qty{109.5}{Hz}$ hoặc $\qty{110.5}{Hz}$.
+
+(b) Lực căng lớn hơn làm cao độ tăng. Nếu hoạ âm thứ tư đã ở $\qty{438}{Hz}$, nó sẽ dịch về phía âm thoa, và các phách sẽ chậm lại. Chúng nhanh hơn, nên hoạ âm đã ở $\qty{442}{Hz}$, và dây ở $\qty{110.5}{Hz}$.
+
+(c) Theo @eq:mus-fundamental, tần số tỉ lệ với $\sqrt{F_\mathrm{T}}$, nên lực căng tỉ lệ với $f^2$. Lực căng mới bằng $(110{,}00/110{,}5)^2 = 0{,}991$ lần lực căng cũ. Từ $\qty{110.5}{Hz}$, cô phải giảm nó 0,90 phần trăm, và thêm một chút nữa để bù lại lần vặn khóa đầu tiên.
+:::
+
+::: answer exr:mus-thirds
+(a) $\qty{275.00}{Hz}$ và $\qty{277.18}{Hz}$. (b) Lên dây thuần không có phách; luật bình quân cho $\qty{8.73}{Hz}$. (c) Lên dây thuần không có phách; luật bình quân cho $\qty{0.74}{Hz}$.
+:::
+
+::: solution exr:mus-thirds
+(a) Quãng ba thuần là $\qty{220}{Hz} \times 5/4 = \qty{275.00}{Hz}$. Theo @eq:mus-equal, bốn bước lên cho $\qty{220}{Hz} \times 2^{4/12} = \qty{277.18}{Hz}$.
+
+(b) Hoạ âm thứ năm của A3 là $5 \times \qty{220}{Hz} = \qty{1100}{Hz}$. Khi lên dây thuần, hoạ âm thứ tư của C thăng 4 cũng là $4 \times \qty{275}{Hz} = \qty{1100}{Hz}$, và không có phách. Theo luật bình quân, nó là $4 \times \qty{277.183}{Hz} = \qty{1108.73}{Hz}$. Theo @eq:mus-beats, chúng tạo phách ở $\qty{8.73}{Hz}$.
+
+(c) Hoạ âm thứ ba của A3 là $\qty{660}{Hz}$. Nốt E4 thuần là $\qty{330}{Hz}$, hoạ âm thứ hai của nó cũng là $\qty{660}{Hz}$, không có phách. Bảy bước bình quân cho $\qty{220}{Hz} \times 2^{7/12} = \qty{329.63}{Hz}$, với hoạ âm thứ hai ở $\qty{659.26}{Hz}$. Chúng tạo phách ở $\qty{0.74}{Hz}$, một lần trong hơn một giây. Đó là một đợt to lên chậm, khó nghe. Quãng ba bình quân tạo hơn tám phách mỗi giây, và tai nghe điều đó thành độ gợn.
+:::
+
+::: answer exr:mus-comma
+(a) Một số lẻ không thể bằng một số chẵn. (b) 1,013643, tức 0,235 của một bước. (c) Hẹp hơn theo hệ số 1,00113, tức 0,113 phần trăm.
+:::
+
+::: hint exr:mus-comma
+Với (a), hãy viết chồng quãng năm thành $(3/2)^p = 2^q$ và khử các phân số. Rồi hỏi mỗi vế là số lẻ hay số chẵn.
+:::
+
+::: solution exr:mus-comma
+(a) Giả sử $(3/2)^p = 2^q$. Nhân cả hai vế với $2^p$:
+$$ 3^p = 2^{p+q} . $$
+Vế trái là một tích của các số 3, nên nó lẻ. Vế phải có $p + q \ge 1$, nên nó chẵn. Không số lẻ nào bằng một số chẵn, nên không có $p$ và $q$ nào như thế.
+
+(b) Hệ số là $(3/2)^{12}/2^7 = 3^{12}/2^{19} = 531441/524288 = 1{,}013643$. Một bước của luật bình quân là hệ số $2^{1/12}$. Số bước là lôgarit theo cơ số đó:
+$$ 12\log_2 1.013643 = 0.235 . $$
+Vậy mười hai quãng năm thuần vượt bảy quãng tám ít hơn một phần tư bước một chút, như @fig:mus-fifths cho thấy.
+
+(c) Chia một quãng năm thuần cho một quãng năm bình quân, rồi nâng kết quả lên lũy thừa mười hai:
+$$ \left(\frac{3/2}{2^{7/12}}\right)^{12} = \frac{(3/2)^{12}}{2^7} = 1.013643 . $$
+Vậy tỉ số là căn bậc mười hai của hệ số ở (b), $1{,}013643^{1/12} = 1{,}00113$. Mỗi quãng năm bình quân hẹp hơn $3/2$ một lượng 0,113 phần trăm. Giá trị của nó là $1{,}5/1{,}00113 = 1{,}49831$, giống như ở @sec:mus-scales, nơi hiệu được làm tròn thành 0,11 phần trăm.
+:::
+
+::: answer exr:mus-lab-high-e
+(a) $\qty{0.398}{g/m}$. (b) $\qty{2.83}{kg}$, nằm trong tải an toàn $\qty{6}{kg}$. (c) $\qty{41.8}{Hz/N^{1/2}}$.
+:::
+
+::: solution exr:mus-lab-high-e
+(a) Như trong bài thực hành, $\mu = \rho\pi d^2/4$ với $\rho = \qty{7850}{kg/m^3}$:
+$$ \mu = \qty{7850}{kg/m^3} \times \frac{\pi \times (\qty{0.254e-3}{m})^2}{4} = \qty{3.98e-4}{kg/m} , $$
+tức $\qty{0.398}{g/m}$.
+
+(b) Giải @eq:mus-fundamental để tìm lực căng:
+$$ F_\mathrm{T} = \mu\,(2Lf_1)^2 = \qty{3.98e-4}{kg/m} \times (2 \times \qty{0.600}{m} \times \qty{220}{Hz})^2 = \qty{27.7}{N} . $$
+Cái xô và vật nặng trong nó phải có khối lượng $m = F_\mathrm{T}/g = \qty{27.7}{N}/\const{g} = \qty{2.83}{kg}$. Số đó nhỏ hơn một nửa tải an toàn $\qty{6}{kg}$.
+
+(c) Theo @eq:mus-fundamental, $f_1 = \sqrt{F_\mathrm{T}}/(2L\sqrt{\mu})$. Hệ số góc là
+$$ s = \frac{1}{2L\sqrt{\mu}} = \frac{1}{2 \times \qty{0.600}{m} \times \sqrt{\qty{3.98e-4}{kg/m}}} = \qty{41.8}{Hz/N^{1/2}} . $$
+Dây mảnh có mật độ khối lượng dài bằng 0,346 lần của dây G trong bài thực hành, nên hệ số góc của nó dốc gấp $1/\sqrt{0{,}346} = 1{,}70$ lần.
 :::
