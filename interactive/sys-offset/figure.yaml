@@ -36,7 +36,7 @@ readout:
   - key: mean
     label:
       en: "mean minus the true length"
-      vi: "trung bình trừ độ dài thật"
+      vi: "trung bình trừ chiều dài thật"
     unit: "mm"
     digits: 2
   - key: u
@@ -48,10 +48,10 @@ readout:
 say:
   covered:
     en: "Simulated readings. The bar of ± 2u still covers the true length, so the readings give no sign of the offset."
-    vi: "Các số đọc mô phỏng. Thanh ± 2u vẫn phủ độ dài thật, nên các số đọc không để lộ độ lệch."
+    vi: "Các số đọc mô phỏng. Thanh ± 2u vẫn phủ chiều dài thật, nên các số đọc không để lộ độ lệch."
   missed:
     en: "Simulated readings. The bar of ± 2u misses the true length. More readings shorten the bar but do not move it back."
-    vi: "Các số đọc mô phỏng. Thanh ± 2u không phủ độ dài thật. Thêm số đọc làm thanh ngắn lại nhưng không kéo nó về."
+    vi: "Các số đọc mô phỏng. Thanh ± 2u không phủ chiều dài thật. Thêm số đọc làm thanh ngắn lại nhưng không kéo nó về."
 checks:
   # the start: the ten readings of ex:sys-tape at 35 degrees C, on the curve of the still picture
   - in: {}

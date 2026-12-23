@@ -45,7 +45,7 @@ The coin of Chapter 7 failed such a test. Its density came out 7.26 g/cm³, with
 :::
 
 ::: figure fig:sys-coin {fig=f2-12-coin width=1}
-The density of the coin of Chapter 7 by three routes, in g/cm³, on a line from 7.0 to 9.2, each value with a bar of $\pm 2$ standard uncertainties. The stack as a cylinder (simulated): $7.256 \pm 0.051$. The coins in water (simulated): $8.912 \pm 0.092$. A dashed line marks about 8.9, the density of the alloy of 75 percent copper and 25 percent nickel. The cylinder lies far to the left of the other two.
+The density of the coin of Chapter 7 by two routes, in g/cm³, on a line from 7.0 to 9.2, each value with a bar of $\pm 2$ standard uncertainties. The stack as a cylinder (simulated): $7.256 \pm 0.051$. The coins in water (simulated): $8.912 \pm 0.092$. A dashed line marks about 8.9, the density of the alloy of 75 percent copper and 25 percent nickel. The cylinder lies far to the left of the water and of the alloy.
 :::
 
 ## Plot against time

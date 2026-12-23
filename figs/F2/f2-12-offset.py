@@ -22,8 +22,8 @@ assert abs(OFF_RUN[-1] - OFF_B) < 2 * OFF_SIGMA / math.sqrt(OFF_N)
 assert -9 < OFF_RUN.min() and OFF_RUN.max() < 0
 
 ALT = ("A plot of the mean of the readings minus the true length, in mm from -9 to 1, against the number of readings "
-       "n from 1 to 1000 on a logarithmic axis. A red curve starts near -5.5, wanders over the first ten readings and "
-       "settles near -4.9. A shaded band around -4.91 is about 6 mm wide at n = 1 and narrows to a thin strip at 1000."
+       "n from 1 to 1000 on a logarithmic axis. A red curve starts near -4.5, wanders over the first ten readings and "
+       "settles near -4.96. A shaded band around -4.91 is about 6 mm wide at n = 1 and narrows to a thin strip at 1000."
        " A dashed horizontal line at 0 is labelled true length; the band stays below it everywhere.")
 
 

@@ -25,12 +25,12 @@ Ten simulated readings of one length with a steel tape, as dots on a line in mil
 @fig:sys-offset shows @eq:sys-mean at work. The mean of the simulated readings settles as $n$ grows, and it settles on the wrong value. Its band of $\pm 2\sigma/\sqrt{n}$ narrows round $\mu + b$, and it never covers $\mu$.
 
 ::: figure fig:sys-offset {fig=f2-12-offset width=1 interactive=sys-offset}
-The running mean of up to 1000 simulated readings of the tape at 35 °C, with $\sigma = 1.5$ mm and $b = -4.91$ mm, against the number of readings $n$ on a logarithmic axis from 1 to 1000. The mean wanders at first and settles near $-4.91$ mm. A shaded band of $\pm 2\sigma/\sqrt{n}$ about $b$ narrows as $n$ grows. A dashed line at zero marks the true length, and the band never reaches it.
+The running mean of up to 1000 simulated readings of the tape at 35 °C, with $\sigma = 1.5$ mm and $b = -4.91$ mm, against the number of readings $n$ on a logarithmic axis from 1 to 1000. The mean wanders at first and settles near $b$. A shaded band of $\pm 2\sigma/\sqrt{n}$ about $b$ narrows as $n$ grows. A dashed line at zero marks the true length, and the band never reaches it.
 :::
 
 ## The correction and its uncertainty
 
-A systematic effect that you know gets a **correction**, a value added to the result to compensate for it [@jcgm2012vim]. The GUM asks that a result be corrected for every known systematic effect that matters [@jcgm2008gum]. The correction is never known exactly, since it comes from a model and from inputs that have uncertainties of their own. So it enters the measurement model as an input, with an estimate and a standard uncertainty. The correction removes the known part of $b$, and its uncertainty stays in the budget.
+A systematic effect that you know gets a correction, the value added to the result to compensate for it (@sec:ins-calibration). The GUM asks that a result be corrected for every known systematic effect that matters [@jcgm2008gum]. The correction is never known exactly, since it comes from a model and from inputs that have uncertainties of their own. So it enters the measurement model as an input, with an estimate and a standard uncertainty. The correction removes the known part of $b$, and its uncertainty stays in the budget.
 
 ::: example ex:sys-tape (A steel tape in the sun)
 A steel tape was calibrated at 20 °C. In the sun it reads a length ten times, with the mean $\bar{x} = \qty{28.4500}{m}$ and $s = \qty{1.5}{mm}$. A thermometer gives the tape a temperature of $t = 35.0$ °C, with $u(t) = 1.0$ °C. The steel expands by $\alpha = 11.5 \times 10^{-6}$ per kelvin, with $u(\alpha) = 1.0 \times 10^{-6}$ per kelvin. Find the corrected length and its standard uncertainty.

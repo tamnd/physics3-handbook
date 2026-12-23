@@ -106,7 +106,7 @@ phbFigure("sys-offset", (function () {
       out.push('<polyline class="path" points="' + cv.join(" ") + '"/>');
       out.push('<line class="ref" x1="' + f(XL) + '" y1="' + f(Y(0)) + '" x2="' + f(XR) + '" y2="' + f(Y(0)) +
         '"/>');
-      out.push(tx("num", XL + 6, Y(0) - 5, vi ? "độ dài thật" : "true length", "start"));
+      out.push(tx("num", XL + 6, Y(0) - 5, vi ? "chiều dài thật" : "true length", "start"));
       out.push(tx("lab", XR + 4, Y(m.b) + 4, it("b"), "start"));
       // the mean of the first n readings with +- 2 u
       var xn = X(m.n);
@@ -126,7 +126,7 @@ phbFigure("sys-offset", (function () {
       out.push(tx("num", 8, 262, it("b") + " = " + t.num(m.b, 2) + " mm, " + it("σ") + " = 1.5 mm", "start"));
       out.push(tx("num", 8, 278, (vi ? "trung bình của " : "mean of ") + m.n + (vi ? " số đọc: " : " readings: ") +
         t.num(m.mean, 2) + " mm, ± 2" + it("u") + " = ± " + t.num(2 * m.u, 2) + " mm", "start"));
-      out.push(tx("num", 8, 294, (vi ? "cách độ dài thật " : "distance from the true length: ") +
+      out.push(tx("num", 8, 294, (vi ? "cách chiều dài thật " : "distance from the true length: ") +
         t.num(m.z, 1) + " " + it("u"), "start"));
       return out.join("");
     },
