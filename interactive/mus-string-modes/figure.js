@@ -54,7 +54,7 @@ phbFigure("mus-string-modes", (function () {
       out.push('<polyline class="path" points="' + pts.join(" ") + '"/>');
       out.push(rect("body", X0 - 3, YS - 12, 6, 24), rect("body", X1 - 3, YS - 12, 6, 24));
       out.push(tx("lab", X0 - 9, YS + 4, vi ? "lược đàn" : "nut", "end"), tx("lab", X1 + 9, YS + 4, vi ? "ngựa đàn" : "bridge", "start"));
-      out.push(tx("lab", xp, YS - HS - 10, it("β") + "L"));
+      out.push(tx("lab", xp, YS - HS - 10, it("βL")));
       // the levels of the harmonics
       for (k = 0; k >= -50; k -= 25) {
         out.push(ln("grid", BX0, BY(k), BX1, BY(k)));

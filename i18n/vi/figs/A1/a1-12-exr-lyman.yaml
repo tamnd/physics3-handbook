@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-12-exr-lyman.py in Vietnamese.
+'ultraviolet': 'tử ngoại'
+'visible': 'nhìn thấy'
+'infrared': 'hồng ngoại'
+'Ly$\alpha$, 121.6 nm': 'Ly$\alpha$, 121,6 nm'
+'H$\alpha$, 656.3 nm': 'H$\alpha$, 656,3 nm'
+'Ly$\alpha$, 1580 nm': 'Ly$\alpha$, 1580 nm'
+'rest': 'đứng yên'
+'observed': 'quan sát'
+'A wavelength axis on a log scale from 0.1 to 10 micrometres, shaded into three bands: ultraviolet, visible and infrared. On a lower strip marked rest, two lines: Lyman alpha at 121.6 nanometres in the ultraviolet and H alpha at 656.3 nanometres in the visible. On an upper strip marked observed, one line: Lyman alpha at 1580 nanometres in the infrared.': 'Một trục bước sóng theo thang logarit từ 0,1 đến 10 micrômét, chia thành ba vùng tô màu: tử ngoại, nhìn thấy và hồng ngoại. Trên dải dưới ghi đứng yên có hai vạch: Lyman alpha ở 121,6 nanômét trong vùng tử ngoại và H alpha ở 656,3 nanômét trong vùng nhìn thấy. Trên dải trên ghi quan sát có một vạch: Lyman alpha ở 1580 nanômét trong vùng hồng ngoại.'

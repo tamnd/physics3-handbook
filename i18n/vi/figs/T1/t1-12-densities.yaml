@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-12-densities.py in Vietnamese.
+'liquid': 'lỏng'
+'vapour': 'hơi'
+'(a)~water': '(a)~nước'
+'(b)~carbon dioxide': '(b)~cacbon điôxit'
+'Two graphs of the density in kilograms per cubic metre against the temperature in degrees Celsius. (a) Water. The liquid starts near 1000 at 1 degree and falls slowly, then faster, to 322 at 374 degrees. The vapour stays near zero up to about 250 degrees and then rises steeply to the same point, the critical point, marked with a dot. (b) Carbon dioxide from minus 56 to 31 degrees. The liquid falls from about 1180 and the vapour rises from about 14, and they meet at 467.6 at 31 degrees, marked with a dot.': 'Hai đồ thị khối lượng riêng tính bằng kilôgam trên mét khối theo nhiệt độ tính bằng độ C. (a) Nước. Chất lỏng bắt đầu gần 1000 ở 1 độ và giảm chậm, rồi nhanh hơn, xuống 322 ở 374 độ. Hơi ở gần 0 cho tới khoảng 250 độ rồi tăng vọt tới cùng điểm ấy, điểm tới hạn, đánh dấu bằng một chấm. (b) Cacbon điôxit từ âm 56 tới 31 độ. Chất lỏng giảm từ khoảng 1180 và hơi tăng từ khoảng 14, và chúng gặp nhau ở 467,6 tại 31 độ, đánh dấu bằng một chấm.'

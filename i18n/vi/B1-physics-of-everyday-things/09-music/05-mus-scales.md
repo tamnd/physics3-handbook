@@ -1,7 +1,7 @@
 ---
 title: Thang âm
 source: content/B1-physics-of-everyday-things/09-music/05-mus-scales.md
-source_hash: "ee68dfe6"
+source_hash: "a9d5842f"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Bấm dây A của một cây guitar, lên dây ở $\qty{110}{Hz}$, ở phím �
 *Lời giải.* Theo @eq:mus-equal, bảy bước lên từ $\qty{110}{Hz}$ cho
 $$ f = \qty{110}{Hz} \times 2^{7/12} = \qty{164.81}{Hz} , $$
 là nốt E3. Nó thấp hơn quãng năm thuần $\qty{0.19}{Hz}$. Hoạ âm thứ ba của A2 ở $\qty{330.00}{Hz}$, và hoạ âm thứ hai của E3 ở $\qty{329.63}{Hz}$. Theo @eq:mus-beats, chúng tạo phách với tần số $\qty{0.37}{Hz}$, một lần trong 2,7 s. Tần số tỉ lệ nghịch với chiều dài dao động, nên chiều dài từ phím đàn tới ngựa đàn là $\qty{650}{mm} \times 2^{-7/12} = \qty{433.8}{mm}$. Khi đó khoảng cách từ lược đàn tới phím đàn là
-$$ \qty{650}{mm} \times (1 - 2^{-7/12}) = \qty{216.2}{mm} $$
+$$ \qty{650}{mm} \times (1 - 2^{-7/12}) = \qty{216.2}{mm} . $$
 
 *Kiểm tra.* Phím đàn nằm ở một phần ba chiều dài, và $\qty{433.8}{mm}/\qty{650}{mm} = 0{,}667$ là hai phần ba. Đó là chiều dài mà một quãng năm thuần cần, sai khác 0,11 phần trăm. Một phách khoảng ba giây một lần là một sự chập chờn chậm mà ít người nghe nhận ra, nên một quãng năm trên guitar nghe thuần.
 :::

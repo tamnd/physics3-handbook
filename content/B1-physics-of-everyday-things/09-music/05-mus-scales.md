@@ -58,7 +58,7 @@ Press the A string of a guitar, tuned to $\qty{110}{Hz}$, at the seventh fret. F
 *Solution.* By @eq:mus-equal, seven steps up from $\qty{110}{Hz}$ give
 $$ f = \qty{110}{Hz} \times 2^{7/12} = \qty{164.81}{Hz} , $$
 the note E3. It is $\qty{0.19}{Hz}$ below the pure fifth. The third harmonic of A2 is at $\qty{330.00}{Hz}$, and the second harmonic of E3 is at $\qty{329.63}{Hz}$. By @eq:mus-beats they beat at $\qty{0.37}{Hz}$, once in 2.7 s. The frequency goes as one over the swinging length, so the length from the fret to the bridge is $\qty{650}{mm} \times 2^{-7/12} = \qty{433.8}{mm}$. The distance from the nut to the fret is then
-$$ \qty{650}{mm} \times (1 - 2^{-7/12}) = \qty{216.2}{mm} $$
+$$ \qty{650}{mm} \times (1 - 2^{-7/12}) = \qty{216.2}{mm} . $$
 
 *Check.* The fret lies a third of the way along, and $\qty{433.8}{mm}/\qty{650}{mm} = 0.667$ is two thirds. That is the length that a pure fifth would need, to 0.11 percent. A beat once in about three seconds is a slow waver that few listeners notice, so a fifth on a guitar sounds pure.
 :::

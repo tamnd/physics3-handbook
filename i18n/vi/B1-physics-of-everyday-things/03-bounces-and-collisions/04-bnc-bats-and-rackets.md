@@ -1,7 +1,7 @@
 ---
 title: Gậy và vợt
 source: content/B1-physics-of-everyday-things/03-bounces-and-collisions/04-bnc-bats-and-rackets.md
-source_hash: "1883023a"
+source_hash: "b83f1db3"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ $$ q_\mathrm{c} = \frac{\frac13 mL^2}{m\,L/2} = \frac23 L = \qty{0.60}{m} . $$
 :::
 
 ::: figure fig:bnc-percussion {fig=b1-03-percussion width=0.8 interactive=bnc-sweet-spot}
-Xung lượng tại bàn tay, $J_\mathrm{P}/J$, theo điểm đánh, $q/L$, đối với một thanh đồng chất được cầm ở một đầu, từ @eq:bnc-hand-impulse. Đường thẳng cắt không tại tâm va chạm, $q = 2L/3$. Bên trái điểm này bàn tay phải giữ thanh lại; bên phải điểm này cán đẩy về phía trước vào bàn tay.
+Xung lượng tại bàn tay, $J_\mathrm{P}/J$, theo điểm đánh, $q/L$, đối với một thanh đồng chất được cầm ở một đầu, từ @eq:bnc-hand-impulse. Đường thẳng cắt không tại tâm va chạm, $q = 2L/3$. Bên trái điểm này bàn tay phải giữ thanh lại; bên phải điểm này cán đẩy về phía trước vào bàn tay. Trong hình động, các thanh trượt đặt điểm đánh và chỗ cầm. Xung lượng tại bàn tay, tâm va chạm và dao động của thanh thay đổi theo.
 :::
 
 ## Quả bóng bật ra nhanh tới mức nào

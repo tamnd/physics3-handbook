@@ -59,7 +59,7 @@ phbFigure("mus-tension", (function () {
       var xd = PX(Math.sqrt(v.F)), yd = PY(m.f);
       out.push(ln("ref", xd, YB, xd, yd), '<circle class="dot-a" cx="' + f(xd) + '" cy="' + f(yd) + '" r="4.5"/>');
       out.push(tx("lab", xd - 8, yd - 8, t.num(m.f, 1) + " Hz", "end"));
-      out.push(tx("num", X1, YB - 12, vi ? "vòng tròn: bài thực hành, mô phỏng" : "circles: the lab, simulated", "end"));
+      out.push(tx("num", X0 + 10, YT + 22, vi ? "vòng tròn: bài thực hành, mô phỏng" : "circles: the lab, simulated", "start"));
       return out.join("");
     },
   };

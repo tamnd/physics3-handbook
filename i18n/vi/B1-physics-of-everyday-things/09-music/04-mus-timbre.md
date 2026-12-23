@@ -1,7 +1,7 @@
 ---
 title: Âm sắc
 source: content/B1-physics-of-everyday-things/09-music/04-mus-timbre.md
-source_hash: "9b6b135b"
+source_hash: "9a78503a"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Cây guitar của @fig:mus-spectra chơi A4 ở phím đàn thứ năm, nên dâ
 
 Một phổ mô tả phần ổn định của một nốt, nhưng một nốt còn bắt đầu và dừng lại. Bấm nút ghi âm trên điện thoại và gảy một dây guitar. Âm vọt lên trong vài phần nghìn giây rồi tắt dần. Sáo hay violin bắt đầu chậm hơn. Hơi thổi hay cây vĩ cần vài phần trăm giây để dựng nên dao động. Sau đó nó giữ nốt chừng nào người chơi còn tiếp tục. Lúc bắt đầu của một nốt là [phần khởi âm]{.idx} của nó, và tai dùng nó, cùng với phổ, để phân biệt các nhạc cụ.
 
-@fig:mus-decay theo dõi ba hoạ âm đầu tiên của nốt guitar sau cú gảy. Trong 0,3 s đầu tiên, tần số cơ bản giảm 13 dB. Rồi nó giảm đều, khoảng 14 dB mỗi giây từ 0,5 s tới 2,5 s, và thấp hơn 60 dB sau 3,1 s. Hoạ âm thứ hai và thứ ba tắt nhanh hơn và chạm tới nhiễu của bản thu, ở $-60$ dB, trong vòng 1,3 s. Vậy nốt tối dần khi nó tắt.
+@fig:mus-decay theo dõi ba hoạ âm đầu tiên của nốt guitar sau cú gảy. Trong 0,3 s đầu tiên, tần số cơ bản giảm 13 dB. Rồi nó giảm đều, khoảng 14 dB mỗi giây từ 0,5 s tới 2,5 s, sau đó nhanh hơn, và thấp hơn 60 dB sau 3,1 s. Hoạ âm thứ hai và thứ ba tắt nhanh hơn và chạm tới nhiễu của bản thu, ở $-60$ dB, trong vòng 1,3 s. Vậy nốt tối dần khi nó tắt.
 
 ::: figure fig:mus-decay {fig=b1-09-decay width=0.85}
 Mức của ba hoạ âm đầu tiên của nốt guitar A4 theo thời gian sau cú gảy, từ bộ dữ liệu `instrument-notes` [@fritts2026]. Mỗi mức được đo trên một khoảng 0,05 s và ghi bằng đêxiben so với mức lớn nhất của tần số cơ bản. Các mức ở $-60$ dB nằm ở nhiễu của bản thu.

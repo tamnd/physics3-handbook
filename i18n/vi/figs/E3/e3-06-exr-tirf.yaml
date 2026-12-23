@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-06-exr-tirf.py in Vietnamese.
+'glass': 'thủy tinh'
+'water': 'nước'
+'cell': 'tế bào'
+'evanescent wave': 'sóng phù du'
+'A cell on a cover glass, seen from the side. Glass, labelled n = 1.518, lies below and water, labelled n = 1.333, above. A beam of light comes up through the glass from the lower left, meets the surface under the cell at the angle theta 1 from the normal, and reflects totally back down to the right. Just above the surface a thin shaded band, darkest at the glass, marks the evanescent wave. The cell sits on the glass with its base inside the band and its nucleus above it.': 'Một tế bào trên lam kính, nhìn từ bên cạnh. Thủy tinh, ghi n = 1,518, ở dưới và nước, ghi n = 1,333, ở trên. Một chùm sáng đi lên trong thủy tinh từ phía dưới bên trái, gặp mặt phân cách ngay dưới tế bào dưới góc theta 1 so với pháp tuyến, rồi phản xạ toàn phần trở xuống về bên phải. Ngay trên mặt phân cách có một dải mỏng được tô đậm, đậm nhất sát thủy tinh, biểu diễn sóng phù du. Tế bào nằm trên thủy tinh với phần đáy nằm trong dải này và nhân tế bào ở phía trên dải.'

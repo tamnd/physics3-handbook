@@ -16,7 +16,7 @@ inputs:
   - key: t
     label:
       en: "Time after the release, as a fraction of a period, <var>t</var>/<var>T</var><sub>1</sub>"
-      vi: "Thời gian sau khi buông, tính theo phần của một chu kỳ, <var>t</var>/<var>T</var><sub>1</sub>"
+      vi: "Thời gian sau khi buông, tính theo phần của một chu kì, <var>t</var>/<var>T</var><sub>1</sub>"
     min: 0
     max: 1
     step: 0.01

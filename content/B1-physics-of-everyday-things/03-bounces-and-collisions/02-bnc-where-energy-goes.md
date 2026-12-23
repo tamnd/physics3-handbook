@@ -11,7 +11,7 @@ $$ m\ddot{x} = -kx - b\dot{x} , $$ {#eq:bnc-spring-damper}
 where $x$ is counted down into the floor. This is the damped oscillator of M2 (@eq:dmp-equation), with $\omega_0 = \sqrt{k/m}$ and $\gamma = b/m$ by @eq:dmp-gamma.
 
 ::: figure fig:bnc-spring-damper {fig=b1-03-spring-damper width=1 interactive=bnc-spring-damper}
-Left: the model of a bounce, a mass $m$ on a spring $k$ and a damper $b$ side by side, which touch the floor during the contact. Right: the force of the floor on the ball against time for the tennis ball of @ex:bnc-tennis-contact. It jumps to $bv$ at the touch, peaks at $\qty{236}{N}$ and ends at $t_\mathrm{c} = \qty{4.83}{ms}$. The dashed curve has no damper; it is symmetric, and the ball leaves at its speed of arrival.
+Left: the model of a bounce, a mass $m$ on a spring $k$ and a damper $b$ side by side, which touch the floor during the contact. Right: the force of the floor on the ball against time for the tennis ball of @ex:bnc-tennis-contact. It jumps to $bv$ at the touch, peaks at $\qty{236}{N}$ and ends at $t_\mathrm{c} = \qty{4.83}{ms}$. The dashed curve has no damper; it is symmetric, and the ball leaves at its speed of arrival. In the moving figure, sliders set the stiffness $k$ and the damping $b$. The squash, the force and $e$ change with them.
 :::
 
 ::: derivation der:bnc-contact (The contact time and $e$ of the model)

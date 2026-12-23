@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-11-height.py in Vietnamese.
+'$a$ (mm)': '$a$ (mm)'
+'$h$ (mm)': '$h$ (mm)'
+'part of a sphere': 'phần của mặt cầu'
+'wide puddle': 'vũng rộng'
+'A graph on log axes of the height h of a drop of water on wax, in millimetres, from 0.05 to 10 up, against its half width a, in millimetres, from 0.05 to 100 across. A curve in the accent rises along a dashed straight line of slope 1, marked part of a sphere, bends near a vertical line at 2.7 mm marked l_c, and levels off near a dotted horizontal line at 4.3 mm, marked wide puddle. It goes a little above the dotted line near 15 mm and comes back down to it. Four dots on the curve, at 0.5, 2, 5 and 20 mm, are the drops of the figure before.': 'Đồ thị trên các trục logarit của độ cao h của một giọt nước trên sáp, tính bằng milimét, từ 0,05 đến 10 theo chiều dọc, theo nửa bề rộng a của nó, tính bằng milimét, từ 0,05 đến 100 theo chiều ngang. Một đường màu nhấn đi lên dọc theo một đường thẳng nét đứt có độ dốc 1, ghi phần của mặt cầu, uốn cong gần một đường thẳng đứng ở 2,7 mm ghi l_c, và chững lại gần một đường nằm ngang chấm chấm ở 4,3 mm, ghi vũng rộng. Nó đi lên cao hơn đường chấm một chút gần 15 mm rồi hạ trở lại về đường đó. Bốn điểm trên đường cong, ở 0,5, 2, 5 và 20 mm, là các giọt của hình trước.'

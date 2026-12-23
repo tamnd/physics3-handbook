@@ -1,0 +1,14 @@
+key: mohr2016
+type: article
+authors: [Peter J. Mohr, David B. Newell, Barry N. Taylor]
+title: "CODATA recommended values of the fundamental physical constants: 2014"
+journal: Reviews of Modern Physics
+volume: 88
+number: 3
+year: 2016
+pages: "035009"
+doi: 10.1103/RevModPhys.88.035009
+url: https://physics.nist.gov/cuu/pdf/CODATA_RMP2016.pdf
+accessed: 2026-12-23
+open: true
+note: The CODATA 2014 adjustment, the last before the revised SI. Table XXXII on p. 035009-56 gives the recommended values. F2 uses it in Chapter 12 through the data set codata-history.

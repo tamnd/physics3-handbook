@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-12-distances.py in Vietnamese.
+'$D\;(\mathrm{Gly})$': '$D\;(\text{tỉ năm ánh sáng})$'
+'edge of the observable universe, 46 Gly': 'rìa vũ trụ quan sát được, 46 tỉ năm ánh sáng'
+'$c/H_0 = 14.5$ Gly': '$c/H_0 = 14.5$ tỉ năm ánh sáng'
+'distance now': 'khoảng cách bây giờ'
+'light-travel distance': 'quãng đường ánh sáng đi'
+'distance then': 'khoảng cách khi phát ra'
+'A graph of distance, from 0 to 50 billion light-years, against redshift on a log scale from 0.01 to 1100. The distance now rises from almost 0 through 11 billion light-years at a redshift of 1 to 45 billion at 1100, under a dashed line at 46 billion light-years, the edge of the observable universe. The light-travel distance rises with it at first, then levels off a little under 13.8 billion light-years, below a dashed line at 14.5, the Hubble distance. The distance then rises to a peak of 5.9 billion light-years at a redshift of 1.6 and falls again toward 0.': 'Đồ thị khoảng cách, từ 0 đến 50 tỉ năm ánh sáng, theo dịch chuyển đỏ trên thang logarit từ 0,01 đến 1100. Khoảng cách bây giờ tăng từ gần 0, qua 11 tỉ năm ánh sáng ở dịch chuyển đỏ 1, đến 45 tỉ ở 1100, dưới một đường nét đứt ở 46 tỉ năm ánh sáng, rìa của vũ trụ quan sát được. Quãng đường ánh sáng đi lúc đầu tăng cùng nó, rồi chững lại ngay dưới 13,8 tỉ năm ánh sáng, dưới một đường nét đứt ở 14,5, khoảng cách Hubble. Khoảng cách khi phát ra tăng đến đỉnh 5,9 tỉ năm ánh sáng ở dịch chuyển đỏ 1,6 rồi lại giảm về 0.'

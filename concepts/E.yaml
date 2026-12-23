@@ -1405,11 +1405,14 @@
   term:
     en: Brewster angle
     vi: góc Brewster
+  forms:
+    en: ["Brewster's angle"]
   home: E3/06-fresnel/04-frs-brewster
   prerequisites: [fresnel-equations]
 - id: evanescent-wave
   term:
     en: evanescent wave
+    vi: sóng phù du
   forms:
     en: [evanescent waves]
   home: E3/06-fresnel/05-frs-tir
@@ -1417,6 +1420,7 @@
 - id: frustrated-total-internal-reflection
   term:
     en: frustrated total internal reflection
+    vi: phản xạ toàn phần bị cản trở
   home: E3/06-fresnel/05-frs-tir
   prerequisites: [evanescent-wave]
 - id: two-beam-interference

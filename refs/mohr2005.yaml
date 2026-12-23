@@ -1,0 +1,14 @@
+key: mohr2005
+type: article
+authors: [Peter J. Mohr, Barry N. Taylor]
+title: "CODATA recommended values of the fundamental physical constants: 2002"
+journal: Reviews of Modern Physics
+volume: 77
+number: 1
+year: 2005
+pages: "1-107"
+doi: 10.1103/RevModPhys.77.1
+url: https://physics.nist.gov/cuu/pdf/CODATA_RMP2005.pdf
+accessed: 2026-12-23
+open: true
+note: The CODATA 2002 adjustment. Tables XXV and XXVI on pp. 62 and 63 give the recommended values. Its Boltzmann constant, 1.380 6505(24), differs in the last digit from the 1.380 6504(24) of the NIST list. F2 uses it in Chapter 12 through the data set codata-history.
