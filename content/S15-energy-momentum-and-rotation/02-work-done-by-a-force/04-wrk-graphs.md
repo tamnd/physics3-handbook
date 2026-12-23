@@ -2,11 +2,11 @@
 title: Work from a graph
 ---
 
-Stretch a spring, and its pull on your hand grows as it gets longer. Which force goes into $W = F d$, the small one at the start or the large one at the end? Neither one gives the answer. This section finds the work of a changing force from the area under a graph. S14 found a distance in the same way, from the area under a velocity graph (@sec:acc-area).
+Stretch a spring, and its pull on your hand grows as it gets longer. Which force goes into $W = F d$, the small one at the start or the large one at the end? Neither of them gives the right answer, and this section finds the work of a changing force from the area under a graph. S14 found a distance in the same way, from the area under a velocity graph (@sec:acc-area).
 
 ## The area under the graph
 
-Plot the force along the displacement against the distance moved, @fig:wrk-areas. A constant force gives a level line at the height $F$. Over the distance $d$, the region under the line is a rectangle, $F$ high and $d$ wide. Its area is $F d$, the work of @eq:wrk-along. So for a constant force, the work is the area under the force against distance graph.
+Plot the force along the displacement against the distance moved, @fig:wrk-areas. A constant force gives a level line at the height $F$. Over the distance $d$, the region under the line is a rectangle, $F$ high and $d$ wide. Its area is $F d$, the work of @eq:wrk-along. So for a constant force, the work is the area under the **force against distance graph**.
 
 ::: figure fig:wrk-areas {fig=s15-02-areas width=1}
 Force against distance. (a) A constant force $F$ over the distance $d$: the shaded rectangle has the area $F d$, the work. (b) A force that changes, cut into thin strips. Over each strip the force is nearly constant, so each strip is a small rectangle, and the strips together fill the area under the curve.
@@ -52,11 +52,11 @@ Check: the whole stretch to \qty{0.20}{m} takes $\tfrac12 \times \qty{200}{N/m} 
 The pull of the hand on the spring of @ex:wrk-spring against the extension. The triangle from 0 to \qty{0.10}{m} has the area \qty{1.0}{J}. The trapezoid from \qty{0.10}{m} to \qty{0.20}{m} has the area \qty{3.0}{J}.
 :::
 
-Double the extension, and the work grows four times, because $x$ is squared in @eq:wrk-spring. Each new centimetre of stretch takes more work than the one before. Chapter 3 returns to this work, stored in the spring as elastic energy.
+Each new centimetre of stretch takes more work than the one before, since the pull grows as the spring stretches. What happens to the work when the extension doubles? It grows four times, because $x$ is squared in @eq:wrk-spring. Chapter 3 returns to this work, stored in the spring as elastic energy.
 
 ## A push that changes
 
-The area rule works for any graph that you can cut into shapes with known areas. Triangles, rectangles and trapezoids are enough for the graphs of this book (math3:S7, Chapter 7).
+How do you find the area under a graph with a corner in it? The area rule works for any graph that you can cut into shapes with known areas. Triangles, rectangles and trapezoids are enough for the graphs of this book (math3:S7, Chapter 7).
 
 ::: example ex:wrk-push (A push that builds up)
 A shopper starts to push a heavy trolley from rest. The push along the floor grows steadily from 0 to \qty{40}{N} over the first \qty{0.50}{m}, then stays at \qty{40}{N} up to \qty{2.00}{m}, @fig:wrk-ex-push. Find the work of the push over the \qty{2.00}{m}.

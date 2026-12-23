@@ -9,7 +9,7 @@ A body usually feels several forces at once, and each force does its own work. T
 Take a body that moves as a whole, without turning, so that every force acts at a point with the same displacement $d$. Each force does the work of its component along the displacement, times $d$. Add these works, and the components along the displacement add first:
 $$ W_\text{net} = W_1 + W_2 + W_3 + \dots = F_{\text{net},\parallel}\, d . $$ {#eq:wrk-net}
 
-Here $F_{\text{net},\parallel}$ is the component of the net force along the displacement. So the sum of the works of all the forces equals the work of the net force. The rule holds for constant forces and a straight displacement, the same for every force. The components across the displacement do no work, and they drop out.
+Here $F_{\text{net},\parallel}$ is the component of the net force along the displacement. So the sum of the works of all the forces, the **net work**, equals the work of the net force. The rule holds for constant forces and a straight displacement, the same for every force. The components across the displacement do no work, and they drop out.
 
 ::: example ex:wrk-net-sledge (The net work on the sledge)
 Find the net work on the sledge of @ex:wrk-sledge in two ways: from the table of works, and from the net force of @ex:fan-sledge.
@@ -29,19 +29,19 @@ Check: the two ways agree to the last digit, as @eq:wrk-net says they must.
 The works of the four forces on the sledge of @ex:wrk-sledge over \qty{50}{m}, and their sum. The tension does $+\qty{5196}{J}$, friction $-\qty{926}{J}$, and the weight and the normal force do none. The net work is $+\qty{4270}{J}$.
 :::
 
-A body that moves at a steady velocity has zero net force (@sec:inr-equilibrium). By @eq:wrk-net its net work is zero too. The bag of @ex:wrk-lift rose at a steady speed. The hands did $+\qty{94.2}{J}$ of work on it, and gravity did $-\qty{94.2}{J}$, so the net work was zero.
+A body that moves at a steady velocity has zero net force (@sec:inr-equilibrium). What is its net work? By @eq:wrk-net it is zero too, since the net force is zero. The bag of @ex:wrk-lift rose at a steady speed. The hands did $+\qty{94.2}{J}$ of work on it, and gravity did $-\qty{94.2}{J}$, so the net work was zero.
 
 ## The work of gravity
 
-The weight of a body points straight down. When the body rises by a height $h$, the component of its displacement along the weight is $-h$, so the weight does the work
+The weight of a body points straight down, so only a change of height counts. When the body rises by a height $h$, the component of its displacement along the weight is $-h$, so the weight does the work
 $$ W_g = -m g h . $$ {#eq:wrk-gravity}
 
 When the body falls by $h$, the work of gravity is $+m g h$. The rule holds near the surface of the Earth, where the weight stays the same.
 
-Now push the body up a smooth ramp, at the angle $\alpha$ to the horizontal, to the same height $h$. The path is longer: the ramp has the length $L = h/\sin\alpha$, by @eq:fan-slope-ratios. But the weight pulls against the motion with only its component along the ramp, $m g\sin\alpha$, by @eq:fan-slope-parts. The work of gravity is then
+Now push the body up a smooth ramp, at the angle $\alpha$ to the horizontal, to the same height $h$. Does gravity do less work along the gentler path? The path is longer: the ramp has the length $L = h/\sin\alpha$, by @eq:fan-slope-ratios. But the weight pulls against the motion with only its component along the ramp, $m g\sin\alpha$, by @eq:fan-slope-parts. The work of gravity is then
 $$ W_g = -m g\sin\alpha \times \frac{h}{\sin\alpha} = -m g h . $$
 
-The $\sin\alpha$ cancels. The work of gravity depends only on the change of height, not on the slope of the path.
+The $\sin\alpha$ cancels, so the work of gravity depends only on the change of height, not on the slope of the path.
 
 ::: example ex:wrk-ramps (Three ramps of the same height)
 The bag of @ex:wrk-lift, \qty{12}{kg}, is pushed at a steady speed up a smooth ramp to a table \qty{0.80}{m} high, @fig:wrk-ramps. The push acts along the ramp. Compare ramps at \qty{15}{°}, \qty{30}{°} and \qty{60}{°} with a straight lift. For each, find the push, the length of the path and the work of the push.
@@ -74,7 +74,7 @@ Three smooth ramps of the same height, \qty{0.80}{m}, at \qty{15}{°}, \qty{30}{
 
 In the moving version of @fig:wrk-ramps, one slider sets the angle of the ramp and another sets its height. The push, the length and the two works change with them. At a fixed height the work of the push stays the same at every angle.
 
-A ramp does not save work. It trades force for distance: a smaller push over a longer path. This is why a ramp helps a person who cannot lift a load straight up. A real ramp has friction, and then the push does more work than $m g h$, as the lab of @sec:wrk-ramp-lab shows.
+A ramp does not save work, but it trades force for distance: a smaller push over a longer path. This is why a ramp helps a person who cannot lift a load straight up. A real ramp has friction, and then the push does more work than $m g h$, as the lab of @sec:wrk-ramp-lab shows.
 
 ::: check chk:wrk-net-work
 1. Three forces on a box do $+\qty{40}{J}$, $-\qty{15}{J}$ and \qty{0}{J}. Find the net work.

@@ -18,7 +18,7 @@ A hand pushes a box along a level floor with a steady force $F$. The box moves t
 The unit of work is the newton metre, and it has its own name. One **joule**, \qty{1}{J}, is the work of a force of \qty{1}{N} that acts along a displacement of \qty{1}{m}:
 $$ \qty{1}{J} = \qty{1}{N} \times \qty{1}{m} = \qty{1}{N\,m} . $$ {#eq:wrk-joule}
 
-The unit is named after James Prescott Joule, a brewer near Manchester who measured heat in the 1840s. A joule is a small amount. An apple of about \qty{100}{g} has a weight of about \qty{1}{N}. So you do about \qty{1}{J} of work on it when you lift it slowly by \qty{1}{m}.
+The unit is named after James Prescott Joule, a brewer near Manchester who measured heat in the 1840s. A joule is a small amount: an apple of about \qty{100}{g} has a weight of about \qty{1}{N}. So you do about \qty{1}{J} of work on it when you lift it slowly by \qty{1}{m}.
 
 ::: example ex:wrk-lift (Lifting a bag)
 You lift a bag of \qty{12}{kg} at a steady speed from the floor onto a table \qty{0.80}{m} high, @fig:wrk-ex-lift. Find the work of your hands on the bag.
@@ -44,7 +44,7 @@ The bag of @ex:wrk-lift lifted from the floor onto a table at a steady speed. Th
 
 ## No displacement, no work
 
-Push hard on the wall of a room for a minute, @fig:wrk-wall. The wall does not move, so the point where your hands push does not move either. The displacement is zero, and by @eq:wrk-along the work of your push on the wall is zero. This holds however hard you push and however long you push.
+Push hard on the wall of a room for a minute, @fig:wrk-wall. How much work does your push do on the wall? The wall does not move, so the point where your hands push does not move either. The displacement is zero, and by @eq:wrk-along the work of your push on the wall is zero. This holds however hard you push and however long you push.
 
 ::: figure fig:wrk-wall {fig=s15-02-wall width=0.6}
 A person pushes on a wall that does not move. The solid arrow is the push of the hands. No displacement arrow is drawn, because the wall stays where it is.
@@ -54,9 +54,9 @@ The same holds for a bag that you hold still. Your hands push up on the bag with
 
 ## A force across the motion
 
-Now go back to the porter of @fig:wrk-predict on the flat platform. The bag moves \qty{40}{m}, so its displacement is not zero. But the hand pushes straight up, and the bag moves straight along. The bag does not move up at all, so the push has nothing to act along. A force at right angles to the displacement does no work. So the push of the porter does no work on the bag on the flat, and the answer to the prediction is "no".
+Now go back to the porter of @fig:wrk-predict on the flat platform. Does the push of his hand do work on the bag? The bag moves \qty{40}{m}, so its displacement is not zero. But the hand pushes straight up, and the bag moves straight along. The bag does not move up at all, so the push has nothing to act along. A force at right angles to the displacement does no work. So the push of the porter does no work on the bag on the flat, and the answer to the prediction is "no".
 
-@fig:wrk-three-cases sets the three cases side by side. A bag held still has a force and no displacement. A bag carried along a level floor has a force and a displacement, but at right angles. Only a bag that is lifted has a displacement along the push. Only the third push does work on the bag.
+@fig:wrk-three-cases sets the three cases side by side: a bag held still has a force and no displacement. A bag carried along a level floor has a force and a displacement, but at right angles. Only a bag that is lifted has a displacement along the push. Only the third push does work on the bag.
 
 ::: figure fig:wrk-three-cases {fig=s15-02-three-cases width=1}
 Three ways to deal with a bag. (a) Held still: a push and no displacement. (b) Carried along a level floor at a steady speed: the push is up and the displacement is along the floor. (c) Lifted at a steady speed: the push and the displacement both point up. Look at the angle between the two arrows in each part.
@@ -64,9 +64,9 @@ Three ways to deal with a bag. (a) Held still: a push and no displacement. (b) C
 
 ## Work in everyday words and in physics
 
-The porter still feels tired after the flat platform. The tiredness is real, but it is not work done on the bag. Inside a muscle that holds a load, tiny fibres keep pulling and letting go, many times a second. Each pull uses some of the energy that the body gets from food, and that energy ends up warming the body. The bag gains nothing from it. In physics, "work" always means the work of one force on one body, and it needs a displacement along the force.
+The porter still feels tired after the flat platform, so where did his effort go? Inside a muscle that holds a load, tiny fibres keep pulling and letting go, many times a second. Each pull uses some of the energy that the body gets from food, and that energy ends up warming the body. The tiredness is real, but the bag gains nothing from it. In physics, "work" always means the work of one force on one body, and it needs a displacement along the force.
 
-So the word needs care. Say whose force does the work, and on which body. "The hands do \qty{94.2}{J} of work on the bag" is a sentence of physics. "Lifting is hard work" is a sentence of everyday speech, and it may be true as well.
+So the word needs care: say whose force does the work, and on which body. "The hands do \qty{94.2}{J} of work on the bag" is a sentence of physics. "Lifting is hard work" is a sentence of everyday speech, and it may be true as well.
 
 ::: check chk:wrk-force-and-distance
 1. A trolley is pushed \qty{15}{m} along a level floor with a steady force of \qty{40}{N} along the floor. Find the work of the push.

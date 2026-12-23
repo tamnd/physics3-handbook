@@ -24,7 +24,7 @@ PUSH (ex:wrk-push, fig:wrk-ex-push): a push that grows from 0 to 40 N over the f
 2.00 m: the area is 10 J (triangle) + 60 J (rectangle) = 70 J.
 LAB (sec:wrk-ramp-lab, fig:wrk-lab-setup, fig:wrk-lab-plot): simulated readings. A bag of books of 1.80 kg
 (weight 17.658 N) and a board with its mark at L = 1.200 m from its lower end. The computer took mu_k = 0.30 for the
-bag on the bare board and mu_k = 0.12 with a slippery cloth under the bag, and a steady pull F = m g (sin(alpha) +
+bag on the bare board and mu_k = 0.12 on a smooth plastic sheet taped along the board, and a steady pull F = m g (sin(alpha) +
 mu_k cos(alpha)) with sin(alpha) = h / L. It added a scatter of about 2 mm to each height and of about 0.15 N to each
 scale reading, and rounded the readings to 0.1 N as a luggage scale shows them.
 """
