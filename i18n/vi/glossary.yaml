@@ -4996,6 +4996,82 @@ entries:
     vi: quang trục của tinh thể
     home: E3
     source: university textbooks
+  - en: degree of polarization
+    vi: độ phân cực
+    home: E3
+    source: university textbooks
+  - en: extinction ratio
+    vi: tỉ số dập tắt
+    home: E3
+    source: university textbooks
+    note: T1/T2 of a polarizer, the fractions of the irradiance that it passes along and across its axis
+  - en: liquid crystal
+    vi: tinh thể lỏng
+    home: E3
+    source: GDPT 2018
+  - en: liquid-crystal display
+    vi: màn hình tinh thể lỏng
+    home: E3
+    source: university textbooks
+    note: LCD
+  - en: twisted nematic cell
+    vi: ô nematic xoắn
+    home: E3
+    source: translation of the English term
+    note: the pixel of a common LCD, a layer of liquid crystal that twists by 90 degrees between crossed polarizers
+  - en: rotator
+    vi: bộ quay phân cực
+    home: E3
+    source: translation of the English term
+    note: an element that turns linear light by an angle and keeps its irradiance
+  - en: calcite
+    vi: canxit
+    home: E3
+    source: university textbooks
+  - en: quartz
+    vi: thạch anh
+    home: E3
+    source: GDPT 2018
+  - en: uniaxial crystal
+    vi: tinh thể đơn trục
+    home: E3
+    source: university textbooks
+  - en: ordinary ray
+    vi: tia thường
+    home: E3
+    source: university textbooks
+  - en: extraordinary ray
+    vi: tia bất thường
+    home: E3
+    source: university textbooks
+  - en: ordinary index
+    vi: chiết suất thường
+    home: E3
+    source: university textbooks
+    note: n_o, the index for light with E at a right angle to the optic axis
+  - en: extraordinary index
+    vi: chiết suất bất thường
+    home: E3
+    source: university textbooks
+    note: n_e, the index for light with E along the optic axis
+  - en: principal plane of a crystal
+    vi: mặt phẳng chính của tinh thể
+    home: E3
+    source: university textbooks
+    note: the plane that holds the wave vector and the optic axis; not the principal planes of a lens
+  - en: walk-off angle
+    vi: góc lệch tia
+    home: E3
+    source: translation of the English term
+    note: the angle between the ray of the extraordinary wave and its wave vector
+  - en: fast axis
+    vi: trục nhanh
+    home: E3
+    source: university textbooks
+  - en: slow axis
+    vi: trục chậm
+    home: E3
+    source: university textbooks
   - en: s-polarization
     vi: phân cực s
     home: E3
