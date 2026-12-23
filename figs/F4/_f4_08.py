@@ -114,3 +114,64 @@ def knot(n, x):
     s = math.sin(k2 * (L_KN - A_KN))
     c = math.sin(k1 * A_KN) / s if abs(s) > 1e-9 else -k1 * math.cos(k1 * A_KN) / (k2 * math.cos(k2 * (L_KN - A_KN)))
     return np.where(x < A_KN, np.sin(k1 * x), c * np.sin(k2 * (L_KN - x)))
+
+
+H_KN = 5.0e-3
+
+
+def knot_pluck(n):
+    """The weight c_n (in metres) of mode n of the string of two densities pulled aside H_KN at the knot:
+    F_T Delta X_n(a)/(omega_n^2 N_n), with Delta = H/a + H/(L - a)."""
+    th = THETA[n - 1]
+    amp = math.sin(th) / math.sin(2 * th) if n % 3 else -math.cos(th) / (2 * math.cos(2 * th))
+    norm = MU1 * A_KN * (0.5 - math.sin(2 * th) / (4 * th))
+    norm += MU2 * amp * amp * A_KN * (0.5 - math.sin(4 * th) / (8 * th))
+    om = 2 * math.pi * F_KN[n - 1]
+    delta = H_KN / A_KN + H_KN / (L_KN - A_KN)
+    return T_KN * delta * float(knot(n, A_KN - 1e-12)) / (om * om * norm), norm
+
+
+C_KN = [knot_pluck(n)[0] for n in range(1, 6)]
+assert [round(1e3 * c, 4) for c in C_KN] == [4.4733, 0.8541, 0.0, -0.2432, -0.1438]
+_E_KN = 0.5 * T_KN * (H_KN / A_KN) ** 2 * L_KN
+SHARE_KN = [0.5 * (2 * math.pi * F_KN[n - 1]) ** 2 * C_KN[n - 1] ** 2 * knot_pluck(n)[1] / _E_KN for n in range(1, 6)]
+assert [round(100 * s, 2) for s in SHARE_KN] == [73.05, 13.95, 0.0, 3.97, 2.35]
+SHARE_TILT = [Z[n - 1] * C_TILT[n - 1] ** 2 * _NORM[n - 1] / 0.5 for n in range(1, 6)]
+assert [round(100 * s, 2) for s in SHARE_TILT] == [95.68, 3.45, 0.57, 0.17, 0.06]
+
+
+def bead_solve(lam, m, steps=400):
+    """X along the chain with a bead of the mass ratio m at the lower end, ((u + m) X')' + lam X = 0 in units of L,
+    with X(0) = 1 and X'(0) = -lam (RK4); gives back u and X."""
+    h = 1.0 / steps
+    x, p = 1.0, -lam * m
+    us, xs = [0.0], [1.0]
+    u = 0.0
+    if m == 0:
+        u = 1e-6
+        x = float(S(lam * u))
+        p = -lam * u * (1 - lam * u / 2)
+        h = (1.0 - u) / steps
+
+    def fn(uu, xx, pp):
+        return pp / (uu + m), -lam * xx
+
+    for _ in range(steps):
+        k1 = fn(u, x, p)
+        k2 = fn(u + h / 2, x + h / 2 * k1[0], p + h / 2 * k1[1])
+        k3 = fn(u + h / 2, x + h / 2 * k2[0], p + h / 2 * k2[1])
+        k4 = fn(u + h, x + h * k3[0], p + h * k3[1])
+        x += h / 6 * (k1[0] + 2 * k2[0] + 2 * k3[0] + k4[0])
+        p += h / 6 * (k1[1] + 2 * k2[1] + 2 * k3[1] + k4[1])
+        u += h
+        us.append(u)
+        xs.append(x)
+    return np.array(us), np.array(xs)
+
+
+def bead_lam(m):
+    """The lowest lam L of the chain with a bead of the mass ratio m, by bisection on X(1) = 0."""
+    return _root(lambda q: float(bead_solve(q, m)[1][-1]), 0.5, 1.6)
+
+
+assert [round(bead_lam(m), 5) for m in (0.5, 1.0, 2.0, 10.0)] == [1.18083, 1.11603, 1.06807, 1.01593]
