@@ -58,7 +58,7 @@ Both the weight and the pull grow in proportion to $L$, so $L$ cancels. The boun
 :::
 
 ::: answer exr:srf-bubble-energy
-(a) $\qty{0.0628}{m^2}$. (b) $\qty{2.32}{mJ}$. (c) $\qty{23.7}{cm}$.
+(a) $\qty{0.0628}{m^2}$. (b) $\qty{2.32}{mJ}$. (c) $\qty{23.6}{cm}$.
 :::
 
 ::: solution exr:srf-bubble-energy
@@ -66,21 +66,21 @@ Both the weight and the pull grow in proportion to $L$, so $L$ cancels. The boun
 
 (b) By @eq:srf-energy, $E = \gamma A = \qty{0.0370}{N/m} \times \qty{0.0628}{m^2} = \qty{2.32e-3}{J}$, or $\qty{2.32}{mJ}$.
 
-(c) $h = E/(mg) = \qty{2.32e-3}{J}/(\qty{1.0e-3}{kg} \times \qty{9.81}{m/s^2}) = \qty{0.237}{m}$, or $\qty{23.7}{cm}$. A bubble the size of a large orange stores enough energy to lift two or three paper clips by about a hand span.
+(c) $h = E/(mg) = \qty{2.32e-3}{J}/(\qty{1.0e-3}{kg} \times \qty{9.81}{m/s^2}) = \qty{0.236}{m}$, or $\qty{23.6}{cm}$. A bubble the size of a large orange stores enough energy to lift two or three paper clips by about a hand span.
 :::
 
 ::: answer exr:srf-temperature
-(a) At $\qty{20}{°C}$: $\qty{0.0727}{N/m}$ and $\qty{998}{kg/m^3}$; at $\qty{60}{°C}$: $\qty{0.0662}{N/m}$ and $\qty{983}{kg/m^3}$. (b) $\qty{2.72}{mm}$ and $\qty{2.62}{mm}$. (c) 7.55 percent lower.
+(a) At $\qty{20}{°C}$: $\qty{0.0727}{N/m}$ and $\qty{998.2}{kg/m^3}$; at $\qty{60}{°C}$: $\qty{0.0662}{N/m}$ and $\qty{983.2}{kg/m^3}$. (b) $\qty{2.72}{mm}$ and $\qty{2.62}{mm}$. (c) 7.55 percent lower.
 :::
 
 ::: solution exr:srf-temperature
-(a) The extract has rows at $\qty{19.953}{°C}$ and $\qty{20.576}{°C}$. Between them $\gamma$ goes from $\qty{0.072743}{N/m}$ to $\qty{0.072649}{N/m}$, so at $\qty{20}{°C}$ it is $\qty{0.0727}{N/m}$, and the density is $\qty{998}{kg/m^3}$. The rows at $\qty{59.840}{°C}$ and $\qty{60.463}{°C}$ give $\qty{0.0662}{N/m}$ and $\qty{983}{kg/m^3}$ at $\qty{60}{°C}$.
+(a) The extract has rows at $\qty{19.953}{°C}$ and $\qty{20.576}{°C}$. Between them $\gamma$ goes from $\qty{0.072743}{N/m}$ to $\qty{0.072649}{N/m}$, so at $\qty{20}{°C}$ it is $\qty{0.0727}{N/m}$, and the density is $\qty{998.2}{kg/m^3}$. The rows at $\qty{59.840}{°C}$ and $\qty{60.463}{°C}$ give $\qty{0.0662}{N/m}$ and $\qty{983.2}{kg/m^3}$ at $\qty{60}{°C}$.
 
 (b) By @eq:srf-capillary-length,
-$$ \ell_\mathrm{c} = \sqrt{\frac{\qty{0.0727}{N/m}}{\qty{998}{kg/m^3} \times \qty{9.81}{m/s^2}}} = \qty{2.72}{mm} , \qquad \ell_\mathrm{c} = \sqrt{\frac{\qty{0.0662}{N/m}}{\qty{983}{kg/m^3} \times \qty{9.81}{m/s^2}}} = \qty{2.62}{mm} . $$
+$$ \ell_\mathrm{c} = \sqrt{\frac{\qty{0.0727}{N/m}}{\qty{998.2}{kg/m^3} \times \qty{9.81}{m/s^2}}} = \qty{2.72}{mm} , \qquad \ell_\mathrm{c} = \sqrt{\frac{\qty{0.0662}{N/m}}{\qty{983.2}{kg/m^3} \times \qty{9.81}{m/s^2}}} = \qty{2.62}{mm} . $$
 
 (c) By @eq:srf-jurin, $h$ goes as $\gamma/\rho$ when the tube and $\theta_\mathrm{c}$ stay the same. The ratio is
-$$ \frac{h_{60}}{h_{20}} = \frac{0.0662/983}{0.0727/998} = 0.9245 , $$
+$$ \frac{h_{60}}{h_{20}} = \frac{0.0662/983.2}{0.0727/998.2} = 0.9245 , $$
 so the rise at $\qty{60}{°C}$ is 7.55 percent lower. In the tube of $\qty{0.50}{mm}$ the water stands $\qty{2.97}{cm}$ high at $\qty{20}{°C}$ and $\qty{2.75}{cm}$ high at $\qty{60}{°C}$.
 :::
 

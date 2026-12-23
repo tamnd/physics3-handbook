@@ -23,7 +23,7 @@ A soap bubble of radius $\qty{5.0}{cm}$ is made of soap water with $\gamma = \qt
 :::
 
 ::: exercise exr:srf-temperature (Hot water in a tube) {level=2 kind=data}
-Use the extract `water-surface.csv` of the data set `water-properties` [@lemmon2026]. (a) Read the surface tension and the density of water at $\qty{20}{°C}$ and at $\qty{60}{°C}$, and give each to three significant figures. (b) Find the capillary length at both temperatures. (c) A clean glass tube of inner radius $\qty{0.50}{mm}$ stands in the water. By what percent does the rise at $\qty{60}{°C}$ differ from the rise at $\qty{20}{°C}$?
+Use the extract `water-surface.csv` of the data set `water-properties` [@lemmon2026]. (a) Read the surface tension and the density of water at $\qty{20}{°C}$ and at $\qty{60}{°C}$. Give the surface tension to three significant figures and the density to four. (b) Find the capillary length at both temperatures. (c) A clean glass tube of inner radius $\qty{0.50}{mm}$ stands in the water. By what percent does the rise at $\qty{60}{°C}$ differ from the rise at $\qty{20}{°C}$?
 :::
 
 ## Pressure in drops and bubbles

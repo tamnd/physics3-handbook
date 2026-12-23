@@ -3,7 +3,7 @@ title: Water at small scales
 ---
 
 ::: figure fig:srf-opening {fig=b1-08-opening width=1}
-Left: a drop of water of radius $\qty{1}{mm}$ sits round on a leaf, and a puddle of $\qty{3}{cm}$ lies flat beside it. Right: a pond skater stands on water, and each foot presses a small dimple into the surface. A scale bar of $\qty{5}{mm}$ runs under both, and a mark shows the capillary length of water, $\qty{2.7}{mm}$. The drawing is to scale, except for the skater.
+Left: a drop of water of radius $\qty{1}{mm}$ sits round on a leaf, and a puddle of $\qty{3}{cm}$ lies flat beside it. Right: a pond skater stands on water, and each foot presses a small dimple into the surface. A scale bar of $\qty{5}{mm}$ sits below the drawing, and a mark shows the capillary length of water, $\qty{2.7}{mm}$. The drawing is to scale, except for the skater.
 :::
 
 Dip the corner of a paper towel into a cup of tea. The brown line creeps up the towel, a few centimetres in a minute. Nothing pumps it. The water climbs against its own weight, the same weight that pulls rain down and keeps the sea in its bed. Near the leaf of @fig:srf-opening a drop of water stays round as a bead, while a larger puddle lies flat. A small insect walks on a pond without getting wet.
