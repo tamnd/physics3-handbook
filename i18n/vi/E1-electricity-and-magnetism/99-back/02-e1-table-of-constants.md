@@ -31,7 +31,7 @@ Bảng này cho các hằng số mà cuốn sách dùng, với đầy đủ các
 | magneton Bohr | $\mu_\mathrm{B}$ | $\const[full]{mu_B}$ | CODATA 2022 |
 | hằng số hấp dẫn Newton | $G$ | $\const[full]{G}$ | CODATA 2022 |
 
-Từ SI năm 2019, $c$ và $e$ là chính xác, còn $\varepsilon_0$ và $\mu_0$ là đo được. Hai hằng số này không độc lập với nhau: $\varepsilon_0\mu_0 c^2 = 1$ đúng một cách chính xác, nên phép đo một hằng số cho hằng số kia. Giá trị của $\mu_0$ khác giá trị chính xác cũ $4\pi \times 10^{-7}$ tính bằng $\mathrm{N/A^2}$ ít hơn một phần $10^9$.
+Từ SI năm 2019, $c$ và $e$ là chính xác, còn $\varepsilon_0$ và $\mu_0$ là đo được. Hai hằng số này không độc lập với nhau: $\varepsilon_0\mu_0 c^2 = 1$ đúng một cách chính xác, nên phép đo một hằng số cho hằng số kia. Giá trị của $\mu_0$ khác giá trị chính xác cũ $4\pi \times 10^{-7}$ tính bằng $\mathrm{N/A^2}$ chưa đến một phần $10^9$.
 
 ## Chính xác theo quy ước
 

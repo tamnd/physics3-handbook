@@ -71,7 +71,7 @@ Một dây dẫn được uốn thành nửa đường tròn bán kính $R$ tron
 :::
 
 ::: exercise exr:mag-voice-coil {level=2 kind=context}
-Bạn thiết kế một cuộn dây loa cho loa của ô tô. Màng loa cần một lực cực đại $\qty{5.0}{N}$. Khe của nam châm có $B = \qty{1.2}{T}$ và cuộn dây có bán kính $\qty{1.9}{cm}$. Bộ khuếch đại cho dòng điện tối đa $\qty{2.0}{A}$. (a) Độ dài dây nằm trong từ trường phải bằng bao nhiêu? (b) Cuộn dây cần bao nhiêu vòng? (c) Nhiều vòng hơn cho lực lớn hơn với cùng dòng điện. Nêu một lý do không nên dùng nhiều vòng hơn hẳn.
+Bạn thiết kế một cuộn dây loa cho loa của ô tô. Màng loa cần một lực cực đại $\qty{5.0}{N}$. Khe của nam châm có $B = \qty{1.2}{T}$ và cuộn dây có bán kính $\qty{1.9}{cm}$. Bộ khuếch đại cho dòng điện tối đa $\qty{2.0}{A}$. (a) Độ dài dây nằm trong từ trường phải bằng bao nhiêu? (b) Cuộn dây cần bao nhiêu vòng? (c) Nhiều vòng hơn cho lực lớn hơn với cùng dòng điện. Nêu một lí do không nên dùng nhiều vòng hơn hẳn.
 :::
 
 ## Mômen lực tác dụng lên một vòng dây

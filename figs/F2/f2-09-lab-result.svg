@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.74pt" height="178.75pt" viewBox="0 0 268.74 178.75">
 <!-- figure f2-09-lab-result from figs/F2/f2-09-lab-result.py, function lab_result; fig:lsq-lab-result -->
-<metadata id="m3-figure">{"name": "f2-09-lab-result", "source": "figs/F2/f2-09-lab-result.py", "function": "lab_result", "labels": ["fig:lsq-lab-result"], "sha256": "7f27731805bdf36cd420a408f48fb91acecd7c938b6d7009bebdfcc88b5e023e", "alt": "A plot of c in mm, from 79 to 84, against g in m/s^2, from 9.79 to 9.84. A shaded ellipse, tilted up to the right, surrounds a dot at g = 9.8152 and c = 81.3, joined by a thin line to the label fit above it. A note in the lower right corner reads r = +0.90. A cross labelled used to simulate stands at g = 9.8100 and c = 80.0, just outside the lower right edge of the ellipse."}</metadata>
+<metadata id="m3-figure">{"name": "f2-09-lab-result", "source": "figs/F2/f2-09-lab-result.py", "function": "lab_result", "labels": ["fig:lsq-lab-result"], "sha256": "d4b8938fcd1d602a85464a5fe1f5f3e8b268e4322f5b2af34b94e55c131f5a27", "alt": "A plot of c in mm, from 79 to 84, against g in m/s^2, from 9.79 to 9.84. A shaded ellipse, tilted up to the right, surrounds a dot at g = 9.8152 and c = 81.3, joined by a thin line to the label fit above it. A note in the lower right corner reads r = +0.90. A cross labelled used to simulate stands at g = 9.8100 and c = 80.0, just outside the lower right edge of the ellipse."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

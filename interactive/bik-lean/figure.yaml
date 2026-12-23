@@ -1,0 +1,61 @@
+# B1, chapter 5, fig:bik-lean-speed. A bicycle and its rider in a steady turn on a flat road, from behind, with the
+# centre of the turn to the left. The reader sets the speed and the radius of the turn; the lean comes from
+# tan(phi) = v^2/(g R), eq:bik-lean, and the friction that the turn needs is F_N tan(phi). The dashed line of the plot
+# is the largest lean on a dry road, arctan(0.8) = 38.7 degrees (mu_s = 0.8, a model value). At the start values,
+# 20 km/h and 10 m, it is the turn of ex:bik-lean-20 on the curve for 10 m of the still picture,
+# figs/B1/b1-05-lean-speed.py.
+inputs:
+  - key: v
+    label:
+      en: "Speed, <var>v</var> (km/h)"
+      vi: "Tốc độ, <var>v</var> (km/h)"
+    min: 0
+    max: 40
+    step: 1
+    start: 20
+  - key: r
+    label:
+      en: "Radius of the turn, <var>R</var> (m)"
+      vi: "Bán kính vòng rẽ, <var>R</var> (m)"
+    min: 3
+    max: 30
+    step: 1
+    start: 10
+readout:
+  - key: phi
+    label: "<var>φ</var>"
+    unit: "°"
+    digits: 1
+  - key: tan
+    label: "tan <var>φ</var> = <var>F</var><sub>f</sub>/<var>F</var><sub>N</sub>"
+    digits: 3
+  - key: rmin
+    label:
+      en: "smallest <var>R</var> at this speed"
+      vi: "<var>R</var> nhỏ nhất ở tốc độ này"
+    unit: "m"
+    digits: 2
+say:
+  still:
+    en: "At rest there is no turn, and the bicycle balances upright only for a moment."
+    vi: "Khi xe đứng yên thì không có vòng rẽ, và xe chỉ đứng thẳng được trong chốc lát."
+  holds:
+    en: "The bicycle leans by {phi}°. The turn needs a friction of {pct} percent of the weight, no more than the 80 percent of a dry road, so the turn holds."
+    vi: "Xe nghiêng {phi}°. Vòng rẽ cần một lực ma sát bằng {pct} phần trăm trọng lượng, không vượt quá 80 phần trăm của mặt đường khô, nên xe rẽ được."
+  slides:
+    en: "The turn needs a friction of {pct} percent of the weight, more than the 80 percent of a dry road. The tyres slide out; at this speed the turn needs a radius of at least {rmin} m."
+    vi: "Vòng rẽ cần một lực ma sát bằng {pct} phần trăm trọng lượng, lớn hơn 80 phần trăm của mặt đường khô. Lốp xe trượt ra; ở tốc độ này vòng rẽ cần bán kính ít nhất {rmin} m."
+# ex:bik-lean-20: 20 km/h = 5.5556 m/s, v^2 = 30.86 m^2/s^2, tan(phi) = 0.315 and phi = 17.5 degrees for R = 10 m.
+# Its check: at 40 km/h tan(phi) = 1.259 and phi = 51.5 degrees. ex:bik-min-radius: R_min = 3.93 m at 20 km/h.
+# The still picture: 32.2 and 8.9 degrees at 20 km/h for 5 m and 20 m.
+checks:
+  - in: {v: 20, r: 10}
+    out: {phi: 17.464605120361416, tan: 0.31461975056946173, rmin: 3.932746882118271, pct: 31, say: holds}
+  - in: {v: 40, r: 10}
+    out: {phi: 51.528994949073365, tan: 1.258479002277847, say: slides}
+  - in: {v: 20, r: 5}
+    out: {phi: 32.17972411507553, say: holds}
+  - in: {v: 20, r: 20}
+    out: {phi: 8.939928684027862, say: holds}
+  - in: {v: 0, r: 10}
+    out: {phi: 0, tan: 0, rmin: 0, say: still}

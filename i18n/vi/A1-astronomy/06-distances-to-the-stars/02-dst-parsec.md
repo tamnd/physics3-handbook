@@ -1,12 +1,12 @@
 ---
 title: Parsec
 source: content/A1-astronomy/06-distances-to-the-stars/02-dst-parsec.md
-source_hash: "e0c2c203"
+source_hash: "bad4e571"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Bessel đặt 61 Cygni ở cách 657 700 au. Một con số lớn như vậy theo đơn vị thiên văn cho thấy đơn vị này quá nhỏ đối với các sao. Các nhà thiên văn dùng một đơn vị tạo ra từ chính thị sai, đó là parsec. Mục này định nghĩa nó, liên hệ nó với mét và năm ánh sáng, và dùng nó để đo sao gần nhất và vùng không gian quanh Mặt Trời.
+Bessel đặt 61 Cygni ở cách 657 700 au, và con số lớn như vậy cho thấy đơn vị thiên văn quá nhỏ đối với các sao. Vì thế các nhà thiên văn dùng một đơn vị tạo ra từ chính thị sai, đó là parsec. Tính theo parsec, khoảng cách đến các sao gần thành những số nhỏ, và vùng không gian quanh Mặt Trời có một kích thước ta hình dung được.
 
 ## Một đơn vị từ một góc
 
@@ -21,7 +21,7 @@ Parsec. Trong tam giác vuông của Mặt Trời, Trái Đất và một sao, c
 Một sao ở 2 pc có thị sai bằng một nửa, $\qty{0.5}{″}$, và một sao ở 10 pc có $\qty{0.1}{″}$. Thị sai và khoảng cách tỉ lệ nghịch, nên với khoảng cách theo parsec và thị sai theo giây cung
 <!-- phb:allow U003 the distance is in parsecs and the parallax in arcseconds -->
 $$ d = \frac{1}{\varpi} . $$ {#eq:dst-parallax}
-Quy tắc này đúng với các góc nhỏ của @eq:dst-au, điều mà mọi sao đều thỏa: sai số là $\varpi^2/3$, nhỏ hơn $10^{-11}$ với mọi sao. Giới hạn của @eq:dst-parallax nằm ở chỗ khác, ở độ bất định của thị sai đo được (@sec:dst-gaia).
+Quy tắc này đúng với mọi sao, vì sai số của góc nhỏ trong @eq:dst-au, $\varpi^2/3$, nhỏ hơn $10^{-11}$. Giới hạn của @eq:dst-parallax nằm ở chỗ khác, ở độ bất định của thị sai đo được (@sec:dst-gaia).
 
 Gaia đo thị sai theo phần nghìn giây cung, tức mili giây cung, viết là mas. Thị sai 1 mas ứng với khoảng cách 1000 pc, một kiloparsec. Với thị sai theo mas, khoảng cách theo parsec bằng 1000 chia cho thị sai.
 
@@ -47,19 +47,19 @@ Theo năm ánh sáng, $d = 1{,}3020 \times \qty{3.2616}{ly} = \qty{4.247}{ly}$, 
 Độ bất định tương đối của thị sai là $0{,}05/768{,}07 = 6{,}5 \times 10^{-5}$. Với một độ bất định tương đối nhỏ, khoảng cách có cùng độ bất định tương đối, nên $d = \qty{1.3020}{pc}$ chính xác hơn một phần mười nghìn.
 :::
 
-Một mô hình theo tỉ lệ cho thấy không gian giữa các sao trống trải đến mức nào. Thu nhỏ $\qty{1}{au}$ thành $\qty{1}{m}$. Mặt Trời thành một hạt cườm rộng $\qty{9.3}{mm}$, và Trái Đất đi quanh nó ở khoảng cách $\qty{1}{m}$. Khi đó Proxima Centauri, sao gần nhất, ở cách $\qty{269}{km}$.
+Một mô hình theo tỉ lệ cho thấy không gian giữa các sao trống trải đến mức nào. Thu nhỏ $\qty{1}{au}$ thành $\qty{1}{m}$: Mặt Trời thành một hạt cườm rộng $\qty{9.3}{mm}$, và Trái Đất đi quanh nó ở khoảng cách $\qty{1}{m}$. Khi đó Proxima Centauri, sao gần nhất, ở cách $\qty{269}{km}$.
 
 ## Kích thước của vùng lân cận
 
-Có bao nhiêu sao ở gần Mặt Trời? Năm 2021, Reylé và các cộng sự đã liệt kê mọi vật thể đã biết trong vòng 10 pc [@reyle2021]. Họ tìm được 540 vật thể trong 339 hệ. Theo cách đếm của họ, 375 là sao, trong đó 20 là sao lùn trắng, 85 là sao lùn nâu, quá nhỏ để đốt hiđrô, và 77 là hành tinh. @fig:dst-census xếp các vật thể theo loại quang phổ. Chừng 61 phần trăm số sao và sao lùn nâu là sao lùn đỏ, nhỏ, lạnh và mờ như Proxima [@reyle2021].
+Có bao nhiêu sao ở gần Mặt Trời? Năm 2021, Reylé và các cộng sự đã liệt kê mọi vật thể đã biết trong vòng 10 pc [@reyle2021], và họ tìm được 540 vật thể trong 339 hệ. Theo cách đếm của họ, 375 là sao, trong đó 20 là sao lùn trắng, và 77 là hành tinh. 85 vật thể khác là sao lùn nâu, quá nhỏ để đốt hiđrô. @fig:dst-census xếp các vật thể theo loại quang phổ. Chừng 61 phần trăm số sao và sao lùn nâu là sao lùn đỏ, nhỏ, lạnh và mờ như Proxima [@reyle2021].
 
 ::: figure fig:dst-census {fig=a1-06-census width=1}
 Các vật thể trong vòng 10 pc quanh Mặt Trời, theo cuộc điều tra của Reylé và các cộng sự [@reyle2021]. (a) 540 vật thể theo loại quang phổ. Có 68 vật thuộc các loại từ A đến K, 249 thuộc loại M, 85 thuộc các loại lạnh L, T và Y, 20 sao lùn trắng, 41 vật chưa có loại và 77 hành tinh. (b) 339 hệ theo số sao và sao lùn nâu trong hệ: 246 hệ đơn, 69 hệ đôi, 19 hệ ba, 3 hệ bốn và 2 hệ năm.
 :::
 
-Hình cầu bán kính 10 pc có thể tích $\frac{4}{3}\pi \times (\qty{10}{pc})^3 = \qty{4189}{pc^3}$. Với 375 sao trong đó, mỗi sao có chừng $\qty{11}{pc^3}$ cho riêng mình, một hình lập phương cạnh $\qty{2.2}{pc}$. Vậy các sao gần Mặt Trời cách nhau chừng 2 pc, và Mặt Trời với láng giềng gần nhất ở 1,30 pc là một trường hợp điển hình (@exr:dst-neighbourhood). Nhiều sao gần Mặt Trời có bạn đồng hành. Trong 339 hệ, 93 hệ chứa hai sao hay sao lùn nâu trở lên, và 217 trong số 463 vật thể không phải hành tinh sống trong các hệ đó.
+Hình cầu bán kính 10 pc có thể tích $\frac{4}{3}\pi \times (\qty{10}{pc})^3 = \qty{4189}{pc^3}$. Với 375 sao trong đó, mỗi sao có chừng $\qty{11}{pc^3}$ cho riêng mình, một hình lập phương cạnh $\qty{2.2}{pc}$. Vậy các sao gần Mặt Trời cách nhau chừng 2 pc. Mặt Trời, với láng giềng gần nhất ở 1,30 pc, là một trường hợp điển hình (@exr:dst-neighbourhood). Nhiều sao gần Mặt Trời có bạn đồng hành, và trong 339 hệ, 93 hệ chứa hai sao hay sao lùn nâu trở lên. Các hệ này chứa 217 trong số 463 vật thể không phải hành tinh.
 
-Cuộc điều tra chỉ với tới 10 pc, khoảng cách mà ánh sáng đi hết trong 33 năm. Gaia đi xa hơn nhiều. @sec:dst-gaia cho thấy nó đã đo thị sai của hơn một tỉ sao như thế nào, và độ bất định tăng theo khoảng cách ra sao.
+Cuộc điều tra chỉ với tới 10 pc, khoảng cách mà ánh sáng đi hết trong 33 năm, nhưng Gaia đi xa hơn nhiều. @sec:dst-gaia cho thấy nó đã đo thị sai của hơn một tỉ sao như thế nào, và độ bất định tăng theo khoảng cách ra sao.
 
 ::: check chk:dst-parsec
 1. Một sao có thị sai $\qty{0.050}{″}$. Tìm khoảng cách đến nó theo parsec và theo năm ánh sáng.

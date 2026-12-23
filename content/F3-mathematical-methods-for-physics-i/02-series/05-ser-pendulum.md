@@ -18,7 +18,7 @@ This is exact for any amplitude below $180^\circ$. No small-angle rule has been 
 A pendulum of length $L$ with a mass $m$, released from rest at the amplitude $\theta_0$. At the angle $\theta$ the mass is at the height $L(\cos\theta - \cos\theta_0)$ below the release point (accent), and its speed is $L\dot\theta$.
 :::
 
-The integral of @eq:ser-period-angle is hard to compute as it stands. At the end, $\theta = \theta_0$, the root in the denominator is zero and the integrand is infinite: the mass stops there, and it spends a long time near the turning point. The integral is finite, but a computer and a series both have trouble with an infinite integrand.
+The integral of @eq:ser-period-angle is hard to compute as it stands. At the end, $\theta = \theta_0$, the root in the denominator is zero and the integrand is infinite. The mass stops there, and it spends a long time near the turning point. The integral is finite, but a computer and a series both have trouble with an infinite integrand.
 
 ## A better variable
 
@@ -42,7 +42,7 @@ This is already a usable series in the small parameter $\kappa = \sin(\theta_0/2
 
 The series in the amplitude itself is more useful in practice. Expand $\kappa^2 = \sin^2(\theta_0/2)$ with @eq:ser-sin: $\kappa^2 = \theta_0^2/4 - \theta_0^4/48 + \dots$, and $\kappa^4 = \theta_0^4/16 + \dots$ Collect the powers of $\theta_0$. The term in $\theta_0^4$ has the coefficient $-\tfrac{1}{192} + \tfrac{9}{1024} = \tfrac{11}{3072}$, and
 $$ T = T_0\left(1 + \frac{\theta_0^2}{16} + \frac{11\,\theta_0^4}{3072} + \frac{173\,\theta_0^6}{737280} + \dots\right) , $$ {#eq:ser-period-series}
-with $\theta_0$ in radians. The small parameter is $\theta_0$, the leading order is $T_0$, and the first correction is $\theta_0^2/16$, the term of M2, Chapter 1. The correction has no term in $\theta_0$: a swing to the left and a swing to the right of the same size have the same period, so only even powers can appear.
+with $\theta_0$ in radians. The small parameter is $\theta_0$, the leading order is $T_0$, and the first correction is $\theta_0^2/16$, the term of M2, Chapter 1. The correction has no term in $\theta_0$. Swings of the same size to the left and to the right have the same period, so only even powers can appear.
 
 ::: example ex:ser-pendulum-thirty (A pendulum at thirty degrees)
 A pendulum of length $L = \qty{1.00}{m}$ is released at $\theta_0 = 30^\circ$. Find its period, and how much longer it is than the small-swing period.
@@ -73,7 +73,7 @@ So the rule $T = T_0$ is good to 0.1 percent up to $7.2^\circ$, and to 1 percent
 (a) The ratio $T/T_0$ against the amplitude from $0^\circ$ to $180^\circ$: the exact period (solid), the series to $\theta_0^2$ and to $\theta_0^4$ (dashed, two dash patterns), and $T = T_0$ (dotted). The exact curve goes to infinity at $180^\circ$; the series stay finite. (b) The relative error of the two series in percent, on a log scale, with the 1 percent line (accent), which they cross at $74^\circ$ and $106^\circ$.
 :::
 
-Near $180^\circ$ the series fails. A pendulum released upside down, on a rigid rod, balances there for ever, so its period is infinite, and no polynomial in $\theta_0$ is infinite at a finite angle. In the language of @sec:ser-taylor, the series of $T/T_0$ in $\theta_0$ has the radius of convergence $\pi$. Near that end a different approximation works, and @exr:ser-large-amplitude derives it.
+Near $180^\circ$ the series fails. A pendulum released upside down, on a rigid rod, balances there for ever, so its period is infinite. No polynomial in $\theta_0$ is infinite at a finite angle. In the language of @sec:ser-taylor, the series of $T/T_0$ in $\theta_0$ has the radius of convergence $\pi$. Near that end a different approximation works, and @exr:ser-large-amplitude derives it.
 
 ## The exact period by the AGM
 
@@ -90,7 +90,7 @@ The program sums the series of $\sin x$, $\cos x$, $e^x$, $(1 + x)^n$ and $\ln(1
 
 ## The answers to the prediction
 
-Now go back to @fig:ser-predict. The four pendulums do not stay in step. Their periods are longer than $T_0$ by 0.19 percent at $10^\circ$, 1.7 percent at $30^\circ$, 7.3 percent at $60^\circ$ and 18 percent at $90^\circ$. The pendulum released at $90^\circ$ falls behind by 18 percent of a period in each swing, so after less than three swings it moves in the opposite direction to the pendulum at $10^\circ$ (@fig:ser-swing-apart). Of the four amplitudes, only $10^\circ$ is below the 1 percent limit of $22.8^\circ$. If you guessed that $30^\circ$ is still a small angle, you were close: the error there is 1.7 percent.
+Now go back to @fig:ser-predict. The four pendulums do not stay in step. Their periods are longer than $T_0$ by 0.19 percent at $10^\circ$, 1.7 percent at $30^\circ$, 7.3 percent at $60^\circ$ and 18 percent at $90^\circ$. The pendulum released at $90^\circ$ falls behind by 18 percent of a period in each swing. After less than three swings the two move in opposite directions (@fig:ser-swing-apart). Of the four amplitudes, only $10^\circ$ is below the 1 percent limit of $22.8^\circ$. If you guessed that $30^\circ$ is still a small angle, you were close: the error there is 1.7 percent.
 
 ::: figure fig:ser-swing-apart {fig=f3-02-swing-apart width=1 interactive=small-angle}
 The angle $\theta$ against the time from 0 to $5T_0$ for pendulums released at $10^\circ$ and $90^\circ$, divided by their amplitudes so that both start at 1. The exact motion (solid) and the small-angle motion $\cos(2\pi t/T_0)$ (dashed). At $t = 3.3\,T_0$, after 2.8 of its own periods, the pendulum at $90^\circ$ is half a period behind the one at $10^\circ$ (accent mark). On the site a slider sets the amplitude, and the two pendulums swing side by side.

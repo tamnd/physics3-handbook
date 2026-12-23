@@ -1,0 +1,13 @@
+key: hoof2021
+type: article
+authors: [Sebastian Hoof, Joerg Jaeckel, Lennert J. Thormaehlen]
+title: "Quantifying uncertainties in the solar axion flux and their impact on determining axion model parameters"
+journal: Journal of Cosmology and Astroparticle Physics
+volume: 2021
+number: 9
+year: 2021
+pages: "006"
+doi: 10.1088/1475-7516/2021/09/006
+url: https://arxiv.org/abs/2101.08789
+open: true
+note: The paper of the SolarAxionFlux code (https://github.com/sebhoof/SolarAxionFlux, BSD 3-clause), which re-distributes standard solar models. data/A1/ssm-profile reads its copy of the B16-GS98 structure file (commit bea5b9c), since the authors' page could not be reached; the model belongs to Vinyoles et al. 2017.

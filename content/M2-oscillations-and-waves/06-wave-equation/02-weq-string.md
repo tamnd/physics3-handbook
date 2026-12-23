@@ -2,7 +2,7 @@
 title: The wave equation of a string
 ---
 
-@sec:weq-continuum got the wave equation as the limit of a chain. This section derives it again, straight from Newton's second law for a small piece of a string. The derivation shows which conditions the equation needs, and it gives the wave speed in terms of two numbers that we can measure: the tension and the mass per length. Then it treats waves in which the medium moves along the direction of the wave.
+Tap a clothesline near one post, and a bump runs along it. Pull the line tighter, and the bump runs faster. Put a heavy rope in its place, with the same pull, and the bump is slower. In this section we find out why. @sec:weq-continuum got the wave equation as the limit of a chain. Here we derive it again, straight from Newton's second law for a small piece of a string. The derivation shows which conditions the equation needs. It also gives the wave speed in terms of two numbers that we can measure: the tension and the mass per length. At the end we treat waves in which the medium moves along the direction of the wave.
 
 ## A small piece of string
 

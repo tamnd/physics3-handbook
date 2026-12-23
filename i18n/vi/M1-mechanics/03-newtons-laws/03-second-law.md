@@ -1,12 +1,12 @@
 ---
 title: Định luật 2
 source: content/M1-mechanics/03-newtons-laws/03-second-law.md
-source_hash: "f7be5e47"
+source_hash: "0f041f67"
 translator: agent:m1ch03
 reviewed_by: ""
 ---
 
-Bây giờ ta đã đo được lực bằng lò xo và đo được khối lượng bằng tỉ số các gia tốc. Các thí nghiệm của @sec:force-and-mass cho thêm một kết quả nữa. Kéo các xe có khối lượng khác nhau bằng các lực khác nhau. Gia tốc của mỗi xe cùng hướng với hợp lực tác dụng lên xe, và độ lớn của nó tỉ lệ thuận với lực, tỉ lệ nghịch với khối lượng. Kết quả này là định luật 2.
+Bây giờ ta đã đo được lực bằng lò xo và đo được khối lượng bằng tỉ số các gia tốc. Các thí nghiệm của @sec:force-and-mass còn cho một kết quả nữa. Hãy kéo các xe có khối lượng khác nhau bằng các lực khác nhau. Gia tốc của mỗi xe cùng hướng với hợp lực tác dụng lên xe, và độ lớn của nó tỉ lệ thuận với lực, tỉ lệ nghịch với khối lượng. Kết quả này là định luật 2.
 
 ## Định luật
 
@@ -15,10 +15,10 @@ Trong một hệ quy chiếu quán tính, hợp lực tác dụng lên một v�
 $$ \mathbf{F}_\text{net} = m\mathbf{a}. $$ {#eq:second-law}
 :::
 
-Phát biểu trên là **định luật 2 Newton**. Đây là một phương trình vectơ, nên nó đúng cho từng thành phần: $F_{\text{net},x} = ma_x$, $F_{\text{net},y} = ma_y$ và $F_{\text{net},z} = ma_z$. Gia tốc cùng hướng với hợp lực, không phải cùng hướng với vận tốc. Một quả bóng ném lên có vận tốc hướng lên và hợp lực hướng xuống, nên tốc độ của nó giảm.
+Phát biểu trên là **định luật 2 Newton**. Đây là một phương trình vectơ, nên nó đúng cho từng thành phần: $F_{\text{net},x} = ma_x$, $F_{\text{net},y} = ma_y$ và $F_{\text{net},z} = ma_z$. Gia tốc cùng hướng với hợp lực, chứ không phải với vận tốc. Một quả bóng ném lên có vận tốc hướng lên và hợp lực hướng xuống, nên tốc độ của nó giảm.
 
 ::: lean law:newton-second
-Lean phát biểu định luật 2 như một định nghĩa: một vật khối lượng $m$ tuân theo định luật này dưới hợp lực $\mathbf{F}_\text{net}(t)$ khi $\mathbf{F}_\text{net}(t) = m\mathbf{a}(t)$ tại mỗi thời điểm. Ở đây $\mathbf{a}$ là đạo hàm của vận tốc, và $\mathbf{v}$ là đạo hàm của vị trí. Một định luật không phải một định lý, nên Lean không có gì để chứng minh ở đây. Lean dùng phát biểu này làm giả thiết của định luật 1 và của @prop:zero-force-motion. Với mệnh đề này, Lean kiểm tra một chứng minh bằng định lý của Mathlib rằng một hàm có đạo hàm bằng không là hằng số. Trên một đường thẳng, Lean cũng chứng tỏ rằng một chuyển động như vậy là một hạt tự do của Physlib (ClassicalMechanics.FreeParticle). Các thí nghiệm, như @lab:cart-second-law, kiểm tra xem tự nhiên có tuân theo định luật này không.
+Lean phát biểu định luật 2 như một định nghĩa: một vật khối lượng $m$ tuân theo định luật này dưới hợp lực $\mathbf{F}_\text{net}(t)$ khi $\mathbf{F}_\text{net}(t) = m\mathbf{a}(t)$ tại mỗi thời điểm. Ở đây $\mathbf{a}$ là đạo hàm của vận tốc, và $\mathbf{v}$ là đạo hàm của vị trí. Một định luật không phải một định lí, nên Lean không có gì để chứng minh ở đây. Lean dùng phát biểu này làm giả thiết của định luật 1 và của @prop:zero-force-motion. Với mệnh đề này, Lean kiểm tra một chứng minh bằng định lí của Mathlib rằng một hàm có đạo hàm bằng không là hằng số. Trên một đường thẳng, Lean cũng chứng tỏ rằng một chuyển động như vậy là một hạt tự do của Physlib (ClassicalMechanics.FreeParticle). Các thí nghiệm, như @lab:cart-second-law, kiểm tra xem tự nhiên có tuân theo định luật này không.
 :::
 
 Định luật này xác định đơn vị lực từ các đơn vị khối lượng, độ dài và thời gian.
@@ -30,13 +30,13 @@ $$ \qty{1}{N} = \qty{1}{kg}\,\text{m/s}^2. $$
 
 Một quả táo \qty{100}{g} có trọng lượng khoảng \qty{1}{N}. Một người \qty{70}{kg} có trọng lượng khoảng \qty{690}{N}. Động cơ ô tô đẩy xe về phía trước với một lực vài nghìn niutơn.
 
-Trong văn bản năm 1687, Newton phát biểu định luật cho "sự biến đổi của chuyển động", mà ngày nay ta gọi là sự biến đổi của động lượng $\mathbf{p} = m\mathbf{v}$ [@newton1999, Law 2]. Với một vật có khối lượng không đổi, $\mathrm{d}\mathbf{p}/\mathrm{d}t = m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = m\mathbf{a}$, và hai dạng này trùng nhau. Chương 5 dùng dạng theo động lượng cho các hệ có khối lượng thay đổi, chẳng hạn tên lửa.
+Trong cuốn sách năm 1687, Newton phát biểu định luật cho "sự biến đổi của chuyển động", mà ngày nay ta gọi là sự biến đổi của động lượng $\mathbf{p} = m\mathbf{v}$ [@newton1999, Law 2]. Với một vật có khối lượng không đổi, $\mathrm{d}\mathbf{p}/\mathrm{d}t = m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = m\mathbf{a}$, và hai dạng này trùng nhau. Chương 5 dùng dạng theo động lượng cho các hệ có khối lượng thay đổi, chẳng hạn tên lửa.
 
 ## Trọng lượng
 
 Mọi vật ở gần mặt đất đều rơi với cùng gia tốc $\mathbf{g}$ khi có thể bỏ qua không khí (Chương 1 của tập này). Khi đó định luật 2 cho biết hợp lực tác dụng lên một vật đang rơi là $m\mathbf{g}$. Trong rơi tự do, lực duy nhất là lực hút của Trái Đất, nên lực hút của Trái Đất lên một vật khối lượng $m$ là
 $$ \mathbf{F}_g = m\mathbf{g}. $$ {#eq:weight}
-Lực này là trọng lượng của vật. Nó tác dụng lên vật dù vật đang rơi, nằm yên trên bàn hay treo vào một sợi dây. Trong chương này $g = \const{g}$, và Chương 11 cho thấy $g$ thay đổi thế nào trên Trái Đất.
+Lực này là trọng lượng của vật. Nó tác dụng lên vật dù vật đang rơi, nằm yên trên bàn hay treo vào một sợi dây. Trong chương này $g = \const{g}$, và Chương 11 cho thấy $g$ thay đổi thế nào từ nơi này sang nơi khác trên Trái Đất.
 
 ## Hai ví dụ có lời giải
 
@@ -61,7 +61,7 @@ Một ô tô hãm phanh. (a) Ô tô chuyển động sang phải và gia tốc c
 ::: example ex:lift-scale (Cân trong thang máy)
 Một người khối lượng $m = \qty{60}{kg}$ đứng trên một cái cân sức khỏe trong thang máy. Thang máy bắt đầu đi lên với gia tốc $a_y = \qty{1.5}{m/s^2}$. Cân chỉ bao nhiêu?
 
-Cân sức khỏe đo lực mà nó đẩy lên bàn chân, tức là phản lực pháp tuyến $\mathbf{F}_N$. Nó hiển thị lực này chia cho $g = \const{g}$, dưới dạng một khối lượng tính bằng kilôgam. Giản đồ lực của người ở @fig:lift-scale-fbd. Chọn trục $y$ hướng lên. Thành phần $y$ của định luật 2 là
+Cân sức khỏe đo lực mà chính nó đẩy lên bàn chân, tức là phản lực pháp tuyến $\mathbf{F}_N$. Mặt cân hiện lực này chia cho $g = \const{g}$, dưới dạng một khối lượng tính bằng kilôgam. Giản đồ lực của người ở @fig:lift-scale-fbd. Chọn trục $y$ hướng lên. Thành phần $y$ của định luật 2 là
 $$ F_N - mg = ma_y, \qquad F_N = m(g + a_y). $$
 Vậy $F_N = m(g + a_y) = \qty{679}{N}$, và cân chỉ $F_N/g = \qty{69.2}{kg}$, nhiều hơn 15 phần trăm so với khi đứng yên. Khi thang máy chậm dần ở gần đỉnh, $a_y$ âm và cân chỉ ít hơn \qty{60}{kg}. Trong một thang máy rơi tự do, $a_y = -g$ và cân chỉ số không. Ở trường phổ thông bạn đã gặp kết quả này như một quy tắc (S14); ở đây nó suy ra từ giản đồ lực.
 :::
@@ -72,9 +72,9 @@ Cái cân trong một thang máy đang đi lên nhanh dần. (a) Người, cái 
 
 ## Định luật dưới dạng phương trình vi phân
 
-Gia tốc là đạo hàm cấp hai của vị trí. Với một vật chuyển động dọc trục $x$, định luật 2 là
+Trong hai ví dụ trên, các lực đều không đổi. Nhiều lực thì không như vậy: lò xo kéo yếu dần khi nó co lại, và không khí cản người đi xe đạp mạnh dần khi cô tăng tốc. Khi đó định luật 2 cho ta một phương trình của chuyển động, vì gia tốc là đạo hàm cấp hai của vị trí. Với một vật chuyển động dọc trục $x$, định luật là
 $$ m\frac{\mathrm{d}^2x}{\mathrm{d}t^2} = F(t, x, v), \qquad v = \frac{\mathrm{d}x}{\mathrm{d}t}, $$ {#eq:equation-of-motion}
-trong đó $F$ là hợp lực. Lực có thể phụ thuộc vào thời gian (một cú đẩy yếu dần), vào vị trí (một lò xo) và vào vận tốc (lực cản của không khí). @eq:equation-of-motion là một [phương trình vi phân]{.idx} cấp hai cho $x(t)$, gọi là [phương trình chuyển động]{.idx}. Muốn giải nó cần thêm hai số: vị trí $x_0$ và vận tốc $v_0$ tại một thời điểm $t_0$. Với các lực trong tập này, mỗi cặp $(x_0, v_0)$ cho một và chỉ một chuyển động (math3:N1, Chương 17). Đó là ý nghĩa của việc cơ học Newton dự đoán: biết các lực và trạng thái lúc này, bạn biết chuyển động ở mọi thời điểm sau đó. Mục 3.6 giải phương trình này cho từng loại lực. @fig:initial-state cho thấy ba chuyển động dưới tác dụng của cùng một lực, trọng lượng của một quả bóng, từ cùng một $x_0$. Chỉ $v_0$ khác nhau, và ba chuyển động khác nhau.
+trong đó $F$ là hợp lực. Lực có thể phụ thuộc vào thời gian (một cú đẩy yếu dần), vào vị trí (một lò xo) và vào vận tốc (lực cản của không khí). @eq:equation-of-motion là một [phương trình vi phân]{.idx} cấp hai cho $x(t)$, gọi là [phương trình chuyển động]{.idx}. Muốn giải nó cần thêm hai số: vị trí $x_0$ và vận tốc $v_0$ tại một thời điểm $t_0$. Với các lực trong tập này, mỗi cặp $(x_0, v_0)$ cho một và chỉ một chuyển động (math3:N1, Chương 17). Cơ học Newton dự đoán được chuyển động là theo nghĩa đó: biết các lực và trạng thái lúc này, bạn biết chuyển động ở mọi thời điểm về sau. Mục 3.6 giải phương trình này cho từng loại lực. @fig:initial-state cho thấy ba chuyển động dưới tác dụng của cùng một lực, trọng lượng của một quả bóng, từ cùng một $x_0$. Chỉ $v_0$ khác nhau, nhưng thế là đủ để có ba chuyển động khác nhau.
 
 ::: figure fig:initial-state {fig=m1-03-initial-state width=0.9}
 Độ cao $x$ của một quả bóng theo thời gian trong ba lần ném lên từ $x_0 = \qty{1.5}{m}$, với $v_0 = 0$, 4 và \qty{8}{m/s}, và $g = \const{g}$. Các đường nét đứt là các tiếp tuyến tại $t = 0$: hệ số góc của chúng là ba giá trị của $v_0$. Các quả bóng chạm đất sau \qty{0.55}{s}, \qty{1.09}{s} và \qty{1.80}{s}. Quả nhanh nhất lên tới \qty{4.76}{m}.
@@ -87,20 +87,20 @@ Nếu $\mathbf{F}_\text{net} = \mathbf{0}$ tại mọi thời điểm, thì $\ma
 :::
 
 ::: proof
-Từ @eq:second-law, $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = \mathbf{0}$ với $m > 0$, nên mỗi thành phần của $\mathbf{v}$ có đạo hàm bằng không và là hằng số: $\mathbf{v}(t) = \mathbf{v}_0$. Khi đó mỗi thành phần của $\mathbf{r}$ có đạo hàm không đổi $\mathbf{v}_0$, và định lý giá trị trung bình cho $\mathbf{r}(t) - \mathbf{r}_0 = \mathbf{v}_0 t$.
+Từ @eq:second-law, $m\,\mathrm{d}\mathbf{v}/\mathrm{d}t = \mathbf{0}$ với $m > 0$, nên mỗi thành phần của $\mathbf{v}$ có đạo hàm bằng không và là hằng số: $\mathbf{v}(t) = \mathbf{v}_0$. Khi đó mỗi thành phần của $\mathbf{r}$ có đạo hàm không đổi $\mathbf{v}_0$, và định lí giá trị trung bình cho $\mathbf{r}(t) - \mathbf{r}_0 = \mathbf{v}_0 t$.
 :::
 
 Mệnh đề này không biến định luật 1 thành một trường hợp riêng của định luật 2. Định luật 2 chỉ đúng trong các hệ quy chiếu quán tính, và chính định luật 1 cho ta biết đó là những hệ nào.
 
-## Làm sao ta biết định luật đúng
+## Vì sao ta biết định luật đúng
 
-Phép thử định luật là một loạt phép đo $a$ theo $F$ với một khối lượng, và $a$ theo $m$ với một lực. @lab:cart-second-law là một phép thử như vậy: một vật nặng treo kéo một xe qua một sợi dây, và một điện thoại đặt trên xe ghi lại gia tốc của xe. Đồ thị của $a$ theo lực kéo là một đường thẳng, và hệ số góc của nó là $1/m$, với $m$ là tổng khối lượng chuyển động. Bài thí nghiệm đạt độ chính xác khoảng 2 phần trăm với một xe đồ chơi và một điện thoại, như @fig:cart-a-vs-force cho thấy. Đệm không khí trong phòng thí nghiệm dạy học đạt 1 phần trăm. Chuyển động của các hành tinh và của tàu vũ trụ kiểm tra định luật này, cùng với định luật hấp dẫn, đến nhiều chữ số hơn nhiều (Chương 11 và 12).
+Muốn kiểm tra định luật, ta đo $a$ theo $F$ khi giữ nguyên khối lượng, và đo $a$ theo $m$ khi giữ nguyên lực. @lab:cart-second-law là một phép thử như vậy: một vật nặng treo kéo một xe qua một sợi dây, và một điện thoại đặt trên xe ghi lại gia tốc của xe. Đồ thị của $a$ theo lực kéo là một đường thẳng, và hệ số góc của nó là $1/m$, với $m$ là tổng khối lượng chuyển động. Bài thí nghiệm đạt độ chính xác khoảng 2 phần trăm với một xe đồ chơi và một điện thoại, như @fig:cart-a-vs-force cho thấy. Đệm khí trong phòng thí nghiệm của trường học đạt 1 phần trăm. Chuyển động của các hành tinh và của tàu vũ trụ kiểm tra định luật này, cùng với định luật hấp dẫn, chính xác hơn thế rất nhiều chữ số (Chương 11 và 12).
 
 ## Định luật không còn đúng ở đâu
 
-Định luật không còn đúng ở hai nơi, và cả hai đều nằm ngoài tập này.
+Định luật không còn đúng trong hai trường hợp, và cả hai đều nằm ngoài tập này.
 
-- **Tốc độ gần tốc độ ánh sáng.** Động lượng của một vật là $\gamma m\mathbf{v}$ với $\gamma = 1/\sqrt{1 - v^2/c^2}$, và lực là tốc độ biến đổi của động lượng này. Ở một phần mười tốc độ ánh sáng, $\gamma = 1{,}005$. Khi đó $m\mathbf{a}$ lệch khỏi lực 0,5 phần trăm với lực vuông góc với chuyển động và 1,5 phần trăm với lực dọc theo chuyển động, như @fig:relativity-error cho thấy. Với một ô tô chạy \qty{30}{m/s}, sai số khoảng 1 phần $10^{14}$. Nhóm tập R nghiên cứu các vật chuyển động nhanh.
+- **Tốc độ gần tốc độ ánh sáng.** Động lượng của một vật là $\gamma m\mathbf{v}$ với $\gamma = 1/\sqrt{1 - v^2/c^2}$, và lực là tốc độ biến thiên của động lượng này. Ở một phần mười tốc độ ánh sáng, $\gamma = 1{,}005$. Khi đó $m\mathbf{a}$ lệch khỏi lực 0,5 phần trăm với lực vuông góc với chuyển động và 1,5 phần trăm với lực dọc theo chuyển động, như @fig:relativity-error cho thấy. Với một ô tô chạy \qty{30}{m/s}, sai số khoảng 1 phần $10^{14}$. Nhóm tập R nghiên cứu các vật chuyển động nhanh.
 - **Nguyên tử.** Một êlectron trong nguyên tử không có quỹ đạo $x(t)$ nào để ta đặt vào @eq:equation-of-motion. Chuyển động của nó tuân theo [cơ học lượng tử]{.idx} (tập Q1). Với một vật lớn, độ trải của vị trí lượng tử rất nhỏ, và vị trí trung bình tuân theo định luật Newton với độ chính xác cao (tập Q1).
 
 ::: figure fig:relativity-error {fig=m1-03-relativity-error width=0.9 alt="Đồ thị log-log của sai số tương đối của F bằng m a theo tốc độ tính bằng phần của tốc độ ánh sáng, từ mười mũ trừ tám đến 0,9. Hai đường thẳng đi lên với hệ số góc 2 và cong lên gần tốc độ ánh sáng. Các dấu đánh dấu một ô tô, một vệ tinh trên quỹ đạo thấp và Trái Đất trên quỹ đạo của nó."}

@@ -13,7 +13,7 @@ Cuộn dây cản trở sự thay đổi của dòng điện, chứ không cản
 :::
 
 ::: misconception mis:lac-voltages-add (Các điện áp của một mạch xoay chiều nối tiếp cộng với nhau như những con số)
-Trong @ex:lac-driven ở $\qty{2.00}{kHz}$, điện trở, cuộn dây và tụ điện có các biên độ $\qty{0.212}{V}$, $\qty{2.66}{V}$ và $\qty{1.69}{V}$. Tổng của chúng là $\qty{4.56}{V}$, nhưng nguồn chỉ có $\qty{1.0}{V}$. Ba điện áp đạt cực đại vào những thời điểm khác nhau, nên các biên độ của chúng không cộng với nhau. Các phasor của chúng cộng như những mũi tên, và mũi tên tổng có độ dài bằng điện áp của nguồn (@fig:lac-phasors, @sec:lac-ac). Định luật Kirchhoff về vòng mạch đúng tại mỗi thời điểm, chứ không đúng cho các biên độ.
+Trong @ex:lac-driven ở $\qty{2.00}{kHz}$, điện trở, cuộn dây và tụ điện có các biên độ $\qty{0.212}{V}$, $\qty{2.66}{V}$ và $\qty{1.69}{V}$. Tổng của chúng là $\qty{4.56}{V}$, nhưng nguồn chỉ có $\qty{1.0}{V}$. Ba điện áp đạt cực đại vào những thời điểm khác nhau, nên các biên độ của chúng không cộng với nhau. Các phasor của chúng cộng như những mũi tên, và mũi tên tổng có độ dài bằng điện áp của nguồn (@fig:lac-phasors, @sec:lac-ac). Quy tắc vòng mạch của Kirchhoff đúng tại mỗi thời điểm, chứ không đúng cho các biên độ.
 :::
 
 ::: misconception mis:lac-infinite-current (Khi cộng hưởng, dòng điện là vô hạn)

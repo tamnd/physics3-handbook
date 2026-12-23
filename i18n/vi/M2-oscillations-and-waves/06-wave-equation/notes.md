@@ -14,7 +14,7 @@ Brook Taylor tìm ra tần số của mode thấp nhất của một sợi dây 
 
 ## Đi tiếp về đâu
 
-Chương này coi sợi dây dài đến mức các đầu của nó không có vai trò gì. Chương 7 thêm các đầu vào. Một xung tới một đầu cố định thì quay lại và bị lộn ngược. Một xung tới chỗ nối với một sợi dây khác thì một phần đi tiếp và một phần quay lại, theo những lượng do trở kháng $Z = \sqrt{F_\mathrm{T}\mu}$ quyết định. Chương 7 cũng tìm năng lượng và công suất mà một sóng mang theo. Chương 8 đặt hai đầu cho sợi dây và tìm các sóng dừng của nó, các mode $\omega_n = n\pi v/L$ của @sim:weq-chain, và âm thanh của một ống. Chương 9 viết mọi hình dạng của một sợi dây thành một tổng của các sóng điều hoà của @sec:weq-harmonic. Chương 10 bỏ điều kiện mọi bước sóng chuyển động với cùng một tốc độ: chuỗi của @sec:weq-continuum, một sợi dây kim loại cứng và sóng trên mặt nước có tán sắc, và một xung trên chúng loe rộng ra. Ngoài tập này, Chương 13 của E1 đã giải cùng phương trình đó cho ánh sáng, và M6 dẫn ra tốc độ âm thanh từ các định luật chất khí. Các tập về cơ học lượng tử gặp một phương trình sóng bậc nhất theo thời gian.
+Chương này coi sợi dây dài đến mức các đầu của nó không có vai trò gì. Chương 7 thêm các đầu vào. Một xung tới một đầu cố định thì quay lại và bị lộn ngược. Một xung tới chỗ nối với một sợi dây khác thì một phần đi tiếp và một phần quay lại, theo những lượng do trở kháng $Z = \sqrt{F_\mathrm{T}\mu}$ quyết định. Chương 7 cũng tìm năng lượng và công suất mà một sóng mang theo. Chương 8 đặt hai đầu cho sợi dây và tìm các sóng dừng của nó, các mode $\omega_n = n\pi v/L$ của @sim:weq-chain, và âm thanh của một ống. Chương 9 viết mọi hình dạng của một sợi dây thành một tổng của các sóng điều hòa của @sec:weq-harmonic. Chương 10 bỏ điều kiện mọi bước sóng chuyển động với cùng một tốc độ: chuỗi của @sec:weq-continuum, một sợi dây kim loại cứng và sóng trên mặt nước có tán sắc, và một xung trên chúng trải rộng ra. Ngoài tập này, Chương 13 của E1 đã giải cùng phương trình đó cho ánh sáng, và M6 dẫn ra tốc độ âm thanh từ các định luật chất khí. Các tập về cơ học lượng tử gặp một phương trình sóng bậc nhất theo thời gian.
 
 ## Một chuỗi trên máy tính
 
@@ -30,7 +30,7 @@ Vậy một bước thời gian nhỏ hơn không phải lúc nào cũng tốt h
 
 ## Khối lượng chính xác của một lò xo
 
-Ghi chú của Chương 1 đã hứa điều kiện chính xác cho mode thấp nhất của một lò xo mang tải. @exr:weq-spring-mass dẫn ra nó từ phương trình sóng của lò xo: $\beta\tan\beta = M/m$, với $\beta = \omega\sqrt{M/k_\mathrm{s}}$. Với một lò xo nhẹ nó cho lại khối lượng hiệu dụng $M/3$ của @eq:sho-spring-mass. Phép dẫn ra không giả thiết gì về dạng của chuyển động. Dạng đó đi ra từ phương trình: một phần tư sóng sin hoặc ít hơn, gần với một đường thẳng khi lò xo nhẹ.
+Ghi chú của Chương 1 đã hứa điều kiện chính xác cho mode thấp nhất của một lò xo mang tải. @exr:weq-spring-mass dẫn ra nó từ phương trình sóng của lò xo: $\beta\tan\beta = M/m$, với $\beta = \omega\sqrt{M/k_\mathrm{s}}$. Với một lò xo nhẹ nó cho lại khối lượng hiệu dụng $M/3$ của @eq:sho-spring-mass. Phép dẫn ra không giả thiết gì về dạng của chuyển động. Dạng đó là kết quả của phương trình: một phần tư sóng sin hoặc ít hơn, gần với một đường thẳng khi lò xo nhẹ.
 
 ## Các sách khác
 

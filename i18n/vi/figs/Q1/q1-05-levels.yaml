@@ -1,0 +1,8 @@
+# The labels of figs/Q1/q1-05-levels.py in Vietnamese.
+'free electron, 0': 'electron tự do, 0'
+'$-20.0$ keV': '$-20{,}0$ keV'
+'K edge': 'mép hấp thụ K'
+'20.0 keV': '20,0 keV'
+'17.4 keV': '17,4 keV'
+'19.6 keV': '19,6 keV'
+'An energy diagram with horizontal lines. The top line, labelled free electron 0, is at zero. Below it are short lines labelled M and L, and far below a line labelled K at minus 20.0 keV. An arrow labelled K edge 20.0 keV goes up from K to zero. Two downward arrows end on K: a short one from L labelled K alpha 17.4 keV and a longer one from M labelled K beta 19.6 keV. A short downward arrow from M to L is labelled L alpha.': 'Một giản đồ năng lượng với các đường nằm ngang. Đường trên cùng, có nhãn electron tự do 0, ở mức không. Phía dưới là các đường ngắn có nhãn M và L, và ở xa phía dưới là một đường có nhãn K ở trừ 20,0 keV. Một mũi tên có nhãn mép hấp thụ K 20,0 keV đi lên từ K tới mức không. Hai mũi tên hướng xuống kết thúc trên K: một mũi tên ngắn từ L có nhãn K alpha 17,4 keV và một mũi tên dài hơn từ M có nhãn K beta 19,6 keV. Một mũi tên ngắn hướng xuống từ M tới L có nhãn L alpha.'

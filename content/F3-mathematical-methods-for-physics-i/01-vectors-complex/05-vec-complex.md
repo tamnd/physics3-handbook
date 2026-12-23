@@ -2,7 +2,7 @@
 title: Complex numbers
 ---
 
-Vectors in the plane add well, but a turn is awkward with them. To turn the vector $(a_x, a_y)$ by the angle $\varphi$, you need four products and a rule to remember: $(a_x\cos\varphi - a_y\sin\varphi,\ a_x\sin\varphi + a_y\cos\varphi)$. Two turns in a row need the rule twice. Complex numbers make each turn one multiplication. They were invented for the roots of equations, and physicists now use them for every oscillation, every wave and every alternating current. This section gives the rules that the rest of the book uses. The proofs are in math3:S23, Chapters 6 to 9.
+Turn a map on the table, and every arrow on it turns with it. With components this is awkward work. To turn the vector $(a_x, a_y)$ by the angle $\varphi$, you need four products and a rule to remember: $(a_x\cos\varphi - a_y\sin\varphi,\ a_x\sin\varphi + a_y\cos\varphi)$. Two turns in a row need the rule twice. Complex numbers make each turn one multiplication. They were invented for the roots of equations, and physicists now use them for every oscillation, every wave and every alternating current. This section gives the rules that the rest of the book uses. The proofs are in math3:S23, Chapters 6 to 9.
 
 ## A number whose square is $-1$
 

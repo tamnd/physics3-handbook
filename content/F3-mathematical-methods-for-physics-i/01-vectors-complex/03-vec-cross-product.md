@@ -17,7 +17,7 @@ The cross product of $\mathbf{a}$ and $\mathbf{b}$ is the vector $\mathbf{a} \ti
 - its length is $\lvert \mathbf{a} \times \mathbf{b} \rvert = ab\sin\theta$, where $\theta$ is the angle between the two arrows, from $0^\circ$ to $180^\circ$;
 - it is at a right angle to both $\mathbf{a}$ and $\mathbf{b}$, on the side that the right-hand rule gives.
 
-The **right-hand rule** fixes the direction of a cross product: point the fingers of your right hand along $\mathbf{a}$ and curl them toward $\mathbf{b}$ through the smaller angle; your thumb then points along $\mathbf{a} \times \mathbf{b}$ (@fig:vec-right-hand). The same rule, with the hand held the other way, says: curl the fingers in the direction of a turn, and the thumb points along the axis of the turn. A left hand gives the opposite direction, so the rule must name the hand. The axes $x$, $y$ and $z$ of this book obey the same rule: curl the fingers from $x$ to $y$, and the thumb points along $z$. Axes of this kind are a right-handed set.
+The **right-hand rule** fixes the direction of a cross product. Point the fingers of your right hand along $\mathbf{a}$ and curl them toward $\mathbf{b}$ through the smaller angle: your thumb points along $\mathbf{a} \times \mathbf{b}$ (@fig:vec-right-hand). The rule also gives a turn its axis. Curl the fingers in the direction of the turn, and the thumb points along the axis. A left hand gives the opposite direction, so the rule must name the hand. The axes $x$, $y$ and $z$ of this book obey the same rule: curl the fingers from $x$ to $y$, and the thumb points along $z$. Axes of this kind are a right-handed set.
 
 ::: figure fig:vec-right-hand {fig=f3-01-right-hand width=0.9}
 The right-hand rule. (a) The fingers point along $\mathbf{a}$ and curl toward $\mathbf{b}$; the thumb gives $\mathbf{a} \times \mathbf{b}$. (b) The axes of a right-handed set: $\hat{\mathbf{x}} \times \hat{\mathbf{y}} = \hat{\mathbf{z}}$.
@@ -27,7 +27,7 @@ The torque of a force about a point is the cross product
 $$ \boldsymbol{\tau} = \mathbf{r} \times \mathbf{F} , $$ {#eq:vec-torque}
 with $\mathbf{r}$ from the point to the place where the force acts. Its length is @eq:vec-torque-size. Its direction is the axis about which the force turns the body, with the turn counterclockwise when the axis points at you. A spanner in the plane of the page that turns counterclockwise has its torque out of the page.
 
-The length $ab\sin\theta$ has a picture. Draw $\mathbf{a}$ and $\mathbf{b}$ from one point, and complete the parallelogram. Its base is $a$ and its height is $b\sin\theta$, so its area is $ab\sin\theta$ (@fig:vec-cross-parallelogram). The cross product is a vector at a right angle to the parallelogram, with the area as its length. Physicists use this to give a flat surface a direction: the area vector, which E1 uses for the flux of a field.
+You can see the length $ab\sin\theta$ as an area. Draw $\mathbf{a}$ and $\mathbf{b}$ from one point, and complete the parallelogram. Its base is $a$ and its height is $b\sin\theta$, so its area is $ab\sin\theta$ (@fig:vec-cross-parallelogram). The cross product is a vector at a right angle to the parallelogram, with the area as its length. Physicists use this to give a flat surface a direction: the area vector, which E1 uses for the flux of a field.
 
 ::: figure fig:vec-cross-parallelogram {fig=f3-01-cross-parallelogram width=0.85 interactive=cross-drag}
 The vectors $\mathbf{a}$ and $\mathbf{b}$ in the $xy$ plane and their parallelogram. The cross product $\mathbf{a} \times \mathbf{b}$ points along $z$, at a right angle to both, and its length is the area of the parallelogram. $\mathbf{b} \times \mathbf{a}$ has the same length and points the other way.
@@ -45,7 +45,7 @@ The proof of rule 3 is in math3:A1, Chapter 1. The cross product has no rule of 
 
 ## The cross product from components
 
-The rules give the products of the unit vectors. Each one with itself gives zero. The others follow from $\hat{\mathbf{x}} \times \hat{\mathbf{y}} = \hat{\mathbf{z}}$ by the cycle $x \to y \to z \to x$:
+The rules give the products of the unit vectors. The product of each one with itself is zero. The others follow from $\hat{\mathbf{x}} \times \hat{\mathbf{y}} = \hat{\mathbf{z}}$ by the cycle $x \to y \to z \to x$:
 $$ \hat{\mathbf{x}} \times \hat{\mathbf{y}} = \hat{\mathbf{z}} , \qquad \hat{\mathbf{y}} \times \hat{\mathbf{z}} = \hat{\mathbf{x}} , \qquad \hat{\mathbf{z}} \times \hat{\mathbf{x}} = \hat{\mathbf{y}} , $$ {#eq:vec-unit-cross}
 and each product in the other order has the minus sign. Spread $\mathbf{a} \times \mathbf{b}$ over the nine pairs of terms. The three pairs of equal unit vectors give zero, and the other six give
 $$ \mathbf{a} \times \mathbf{b} = (a_y b_z - a_z b_y)\,\hat{\mathbf{x}} + (a_z b_x - a_x b_z)\,\hat{\mathbf{y}} + (a_x b_y - a_y b_x)\,\hat{\mathbf{z}} . $$ {#eq:vec-cross-components}

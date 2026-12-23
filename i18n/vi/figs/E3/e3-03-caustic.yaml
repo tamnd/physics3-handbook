@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-03-caustic.py in Vietnamese.
+'(a)~rays near the focus': '(a)~các tia gần tiêu điểm'
+'(b)~aberration against height': '(b)~quang sai theo độ cao'
+'paraxial focus': 'tiêu điểm cận trục'
+'circle of least confusion': 'vòng tán xạ nhỏ nhất'
+'caustic': 'tụ quang'
+'exact': 'chính xác'
+'Two parts. (a) Parallel rays at several heights pass through a glass ball with its centre C. Behind the ball they cross the axis at different points. An inset magnifies the region of the crossings ten times. The rays far from the axis cross closest to the ball. The envelope of the rays, the caustic, ends in a tip at the paraxial focus. The narrowest waist of the bundle is the circle of least confusion. (b) A graph of the longitudinal spherical aberration against the height h, from 0 to 4.5 millimetres. The exact curve rises to about 1.9 millimetres. The dashed h squared law agrees with it below about 1.5 millimetres and falls below it above.': 'Hai phần. (a) Các tia song song ở nhiều độ cao đi qua quả cầu thủy tinh có tâm C. Sau quả cầu chúng cắt trục tại các điểm khác nhau. Hình nhỏ phóng to vùng các giao điểm lên mười lần. Các tia xa trục cắt trục gần quả cầu nhất. Đường bao của các tia, tụ quang, kết thúc bằng một đỉnh tại tiêu điểm cận trục. Chỗ thắt hẹp nhất của chùm tia là vòng tán xạ nhỏ nhất. (b) Đồ thị quang sai cầu dọc theo độ cao h, từ 0 đến 4,5 milimét. Đường chính xác tăng tới khoảng 1,9 milimét. Đường nét đứt của định luật h bình phương khớp với nó dưới khoảng 1,5 milimét và nằm dưới nó ở trên mức đó.'

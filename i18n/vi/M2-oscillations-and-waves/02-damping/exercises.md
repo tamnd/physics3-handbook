@@ -119,7 +119,7 @@ Hai chai nhựa cùng hình dạng treo trên hai sợi dây dài \qty{1}{m}. M�
 ## Bài thực hành
 
 ::: exercise exr:dmp-lab-q {level=1 kind=data}
-Dùng các số đo mô phỏng của lần chạy trong không khí, tệp `extract/air.csv` của bộ dữ liệu `dmp-pendulum-decay`. (a) Chỉ từ lần đưa 0 và lần đưa 100, tìm giảm lượng lôga và $Q$. Sai số của mỗi biên độ là \qty{0.8}{mm}; sai số của $Q$ bạn tìm được là bao nhiêu? (b) Làm lại với lần đưa 0 và 50, rồi với lần đưa 50 và 100. (c) So sánh với phép khớp của cả 101 lần đưa trong @sec:dmp-decay-lab, $Q \approx 620$, và với hai nửa của nó. Các giá trị từ hai điểm cho thấy điều gì, và che giấu điều gì?
+Dùng các số đọc mô phỏng của lần chạy trong không khí, tệp `extract/air.csv` của bộ dữ liệu `dmp-pendulum-decay`. (a) Chỉ từ lần đưa 0 và lần đưa 100, tìm giảm lượng lôga và $Q$. Sai số của mỗi biên độ là \qty{0.8}{mm}; sai số của $Q$ bạn tìm được là bao nhiêu? (b) Làm lại với lần đưa 0 và 50, rồi với lần đưa 50 và 100. (c) So sánh với phép khớp của cả 101 lần đưa trong @sec:dmp-decay-lab, $Q \approx 620$, và với hai nửa của nó. Các giá trị từ hai điểm cho thấy điều gì, và che giấu điều gì?
 :::
 
 ::: exercise exr:dmp-lab-water-period {level=3 kind=context}
@@ -131,5 +131,5 @@ Một bạn đọc làm một lần chạy thật của @lab:dmp-pendulum-decay 
 :::
 
 ::: figure fig:dmp-exr-lab-mixed {fig=m2-02-exr-lab-mixed width=0.85}
-Số đo mô phỏng, không phải một phép đo. Giảm lượng lôga $\Lambda$ của mỗi khối 20 lần đưa của lần chạy trong không khí theo biên độ trung bình của khối, cùng với sai số chuẩn của mỗi khối (@exr:dmp-lab-mixed).
+Số đọc mô phỏng, không phải một phép đo. Giảm lượng lôga $\Lambda$ của mỗi khối 20 lần đưa của lần chạy trong không khí theo biên độ trung bình của khối, cùng với sai số chuẩn của mỗi khối (@exr:dmp-lab-mixed).
 :::

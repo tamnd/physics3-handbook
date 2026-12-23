@@ -1,0 +1,11 @@
+source: content/E3-optics/03-lenses-mirrors/chapter.yaml
+source_hash: "e2be3756"
+translator: agent
+reviewed_by: ""
+title: Thấu kính và gương
+budget: 38  # the draft build of phb v0.1.7 counts 37 pages, rounded up to an even number; the figures stay
+concepts: [paraxial-approximation, focal-length, thin-lens-equation, optical-power, real-image, virtual-image, lateral-magnification, ray-transfer-matrix, principal-planes, spherical-aberration, chromatic-aberration]
+figures: [e3-03-opening, e3-03-predict, e3-03-surface, e3-03-paraxial, e3-03-ball, e3-03-lensmaker, e3-03-principal-rays, e3-03-image-distance, e3-03-real-virtual, e3-03-camera, e3-03-concave, e3-03-convex, e3-03-exr-bowl, e3-03-exr-bessel, e3-03-exr-spoon, e3-03-matrices, e3-03-two-lenses, e3-03-caustic, e3-03-chromatic, e3-03-lab-setup, e3-03-lab-record, e3-03-exr-telephoto, e3-03-exr-drop, e3-03-exr-achromat]
+sims: []
+data: []
+sources: [hecht2017, pedrotti2017, haynes2016, ilardi2007, kepler1611, rashed1990, schott2014nbk7, schott2017nf2]

@@ -15,15 +15,15 @@ Hai vật \qty{0.25}{kg} được nối bằng các lò xo ngoài \qty{40}{N/m} 
 :::
 
 ::: exercise exr:cpl-start-31 {level=2 kind=derivation}
-Các vật của @ex:cpl-modes bắt đầu từ trạng thái nghỉ với $x_1 = \qty{3.0}{cm}$ và $x_2 = \qty{1.0}{cm}$. (a) Tìm $q_1(0)$ và $q_2(0)$, và viết $x_1(t)$ và $x_2(t)$ thành tổng của hai mode. (b) Độ dời lớn nhất mà vật 2 có thể đạt tới là bao nhiêu? (c) Vật 1 có thể đứng yên tại $x_1 = 0$ trong trọn một lần lắc không? Giải thích bằng biên độ của hai mode.
+Các vật của @ex:cpl-modes bắt đầu từ trạng thái nghỉ với $x_1 = \qty{3.0}{cm}$ và $x_2 = \qty{1.0}{cm}$. (a) Tìm $q_1(0)$ và $q_2(0)$, và viết $x_1(t)$ và $x_2(t)$ thành tổng của hai mode. (b) Độ dịch chuyển lớn nhất mà vật 2 có thể đạt tới là bao nhiêu? (c) Vật 1 có thể đứng yên tại $x_1 = 0$ trong trọn một lần lắc không? Giải thích bằng biên độ của hai mode.
 :::
 
 ::: exercise exr:cpl-trace {level=2 kind=data}
-@fig:cpl-exr-trace là bản ghi độ dời của một trong hai con lắc liên kết giống nhau, khi chỉ con lắc này bắt đầu dao động. (a) Đọc chu kì của các dao động nhanh và chu kì phách từ bản ghi. (b) Tìm $\bar\omega$ và $\omega_2 - \omega_1$, rồi tìm $\omega_1$ và $\omega_2$. (c) Tìm tỉ số liên kết $\varepsilon$ và chiều dài của các con lắc.
+@fig:cpl-exr-trace là bản ghi độ dịch chuyển của một trong hai con lắc liên kết giống nhau, khi chỉ con lắc này bắt đầu dao động. (a) Đọc chu kì của các dao động nhanh và chu kì phách từ bản ghi. (b) Tìm $\bar\omega$ và $\omega_2 - \omega_1$, rồi tìm $\omega_1$ và $\omega_2$. (c) Tìm tỉ số liên kết $\varepsilon$ và chiều dài của các con lắc.
 :::
 
 ::: figure fig:cpl-exr-trace {fig=m2-04-exr-trace width=1}
-Độ dời $x_1$ của một con lắc theo thời gian, trong \qty{90}{s} (@exr:cpl-trace).
+Độ dịch chuyển $x_1$ của một con lắc theo thời gian, trong \qty{90}{s} (@exr:cpl-trace).
 :::
 
 ::: exercise exr:cpl-hanging {level=2 kind=derivation}
@@ -55,7 +55,7 @@ $$ \omega^2 = \frac{k_1 + k_2 + 2k_\mathrm{c} \pm \sqrt{(k_1 - k_2)^2 + 4k_\math
 :::
 
 ::: exercise exr:cpl-decompose {level=2 kind=computation}
-Các vật của @ex:cpl-unequal bắt đầu từ trạng thái nghỉ với $x_1 = \qty{1.0}{cm}$ và $x_2 = 0$. (a) Dùng @eq:cpl-coefficients để tìm biên độ $c_1$ và $c_2$ của hai mode. (b) Viết $x_2(t)$, và tìm độ dời lớn nhất mà vật 2 có thể đạt tới.
+Các vật của @ex:cpl-unequal bắt đầu từ trạng thái nghỉ với $x_1 = \qty{1.0}{cm}$ và $x_2 = 0$. (a) Dùng @eq:cpl-coefficients để tìm biên độ $c_1$ và $c_2$ của hai mode. (b) Viết $x_2(t)$, và tìm độ dịch chuyển lớn nhất mà vật 2 có thể đạt tới.
 :::
 
 ::: exercise exr:cpl-double-unequal {level=2 kind=derivation}
@@ -89,7 +89,7 @@ Mỗi nốt ở khoảng giữa đàn piano có ba dây, và người lên dây 
 :::
 
 ::: figure fig:cpl-exr-damped {fig=m2-04-exr-damped width=1}
-Độ dời $x_1$ của một con lắc trong không khí theo thời gian, trong \qty{120}{s} (@exr:cpl-damped-beats).
+Độ dịch chuyển $x_1$ của một con lắc trong không khí theo thời gian, trong \qty{120}{s} (@exr:cpl-damped-beats).
 :::
 
 ## Phân tử

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.92pt" height="115.68pt" viewBox="0 0 303.92 115.68">
 <!-- figure f2-09-exr-design from figs/F2/f2-09-exr-design.py, function exr_design; fig:lsq-exr-design -->
-<metadata id="m3-figure">{"name": "f2-09-exr-design", "source": "figs/F2/f2-09-exr-design.py", "function": "exr_design", "labels": ["fig:lsq-exr-design"], "sha256": "5f4c9e011e19a412a4b28073f8ea8dfa61be1c9df87a519092e080e04e05a40b", "sidecar": "8df002ec38b382697e598f84402d29edee1e699ec194d598667439146be072c4", "alt": "An axis of length L in m from 0.3 to 1.5, with ticks at 0.3, 0.6, 0.9, 1.2 and 1.5. Above it two rows of dots. The upper row, labelled six lengths spread evenly, has six dots at 0.30, 0.54, 0.78, 1.02, 1.26 and 1.50 m. The lower row, labelled three at each end, has three dots stacked one above another at 0.3 m and three at 1.5 m, and nothing between."}</metadata>
+<metadata id="m3-figure">{"name": "f2-09-exr-design", "source": "figs/F2/f2-09-exr-design.py", "function": "exr_design", "labels": ["fig:lsq-exr-design"], "sha256": "8cbad11c5305bc5e9d64027236635bd652e4e10e082f30561958cb31d06a8a14", "sidecar": "8df002ec38b382697e598f84402d29edee1e699ec194d598667439146be072c4", "alt": "An axis of length L in m from 0.3 to 1.5, with ticks at 0.3, 0.6, 0.9, 1.2 and 1.5. Above it two rows of dots. The upper row, labelled six lengths spread evenly, has six dots at 0.30, 0.54, 0.78, 1.02, 1.26 and 1.50 m. The lower row, labelled three at each end, has three dots stacked one above another at 0.3 m and three at 1.5 m, and nothing between."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

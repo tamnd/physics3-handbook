@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-05-kirchhoff-cases.py in Vietnamese.
+'hot dense body': 'vật nóng đặc'
+'continuous spectrum': 'quang phổ liên tục'
+'hot thin gas': 'khí loãng nóng'
+'bright lines': 'vạch sáng'
+'hot body': 'vật nóng'
+'cooler thin gas': 'khí loãng nguội hơn'
+'dark lines': 'vạch tối'
+'not to scale': 'không theo tỉ lệ'
+'A sketch, not to scale, in three rows, each with a source on the left and its spectrum as a coloured strip from 380 nm to 700 nm on the right. Top row: a hot dense body, drawn as a sun, gives a continuous strip of all the colours from violet to red. Middle row: a hot thin gas, a cloud, gives four bright coloured lines on a pale strip, at 410, 434, 486 and 656 nm. Bottom row: the hot body seen through a cooler cloud of the same gas gives the continuous strip crossed by four dark lines at the same four wavelengths.': 'Một hình vẽ phác, không theo tỉ lệ, gồm ba hàng, mỗi hàng có một nguồn ở bên trái và phổ của nó là một dải màu từ 380 nanômét đến 700 nanômét ở bên phải. Hàng trên: một vật nóng đặc, vẽ như một mặt trời, cho một dải liên tục đủ mọi màu từ tím đến đỏ. Hàng giữa: một khí loãng nóng, vẽ như một đám mây, cho bốn vạch màu sáng trên một dải nhạt, ở 410, 434, 486 và 656 nanômét. Hàng dưới: vật nóng nhìn qua một đám mây nguội hơn của cùng chất khí đó cho dải liên tục bị cắt bởi bốn vạch tối ở đúng bốn bước sóng ấy.'

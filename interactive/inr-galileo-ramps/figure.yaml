@@ -1,0 +1,54 @@
+# S14, chapter 6, fig:inr-galileo-ramps. Galileo's two ramps, with no friction and no air: a ball starts from rest
+# h = 0.30 m above the bottom of the first ramp and rolls up the second ramp to the same height, whatever its slope.
+# The reader sets the slope of the second ramp as its rise s for each metre along it, from 0.6 (as steep as the first
+# ramp) to 0 (flat). The ball rolls d = h / s along the second ramp; a flat ramp never reaches the height, and the ball
+# rolls on. The start value s = 0.25 (1 cm for each 4 cm along the ramp) and s = 0.05 and 0.001 are the ramps of the
+# exercise on fig:inr-galileo-ramps (GAL_H and GAL_SLOPES of figs/S14/_s14_06c.py): 1.2 m, 6 m and 300 m. The still
+# figs/S14/s14-06-galileo-ramps.py is a sketch with three sloped second ramps and a flat one; the drawing is to scale.
+inputs:
+  - key: s
+    label:
+      en: "Rise of the second ramp for each metre along it, <var>s</var> (m)"
+      vi: "Độ lên cao của máng thứ hai ứng với mỗi mét dọc theo máng, <var>s</var> (m)"
+    min: 0
+    max: 0.6
+    step: 0.001
+    start: 0.25
+readout:
+  - key: n
+    label:
+      en: "Length along the second ramp for each 1 cm of rise"
+      vi: "Chiều dài dọc theo máng thứ hai ứng với mỗi 1 cm lên cao"
+    unit: "cm"
+    digits: 1
+  - key: d
+    label:
+      en: "Distance the ball rolls along the second ramp, <var>d</var> = <var>h</var>/<var>s</var>"
+      vi: "Quãng đường quả bóng lăn dọc theo máng thứ hai, <var>d</var> = <var>h</var>/<var>s</var>"
+    unit: "m"
+    digits: 2
+say:
+  same:
+    en: "The second ramp is as steep as the first. With no friction the ball rolls {d} m up it, back to the height of the start, {h} m."
+    vi: "Máng thứ hai dốc như máng thứ nhất. Khi không có ma sát, quả bóng lăn lên {d} m dọc theo máng, trở về độ cao xuất phát {h} m."
+  slope:
+    en: "With no friction the ball rolls up the second ramp until it is back at the height of the start, {h} m. The ramp rises 1 cm for each {n} cm, so the ball rolls {d} m along it."
+    vi: "Khi không có ma sát, quả bóng lăn lên máng thứ hai cho tới khi trở về độ cao xuất phát {h} m. Máng lên 1 cm ứng với mỗi {n} cm, nên quả bóng lăn {d} m dọc theo máng."
+  flat:
+    en: "The second ramp is flat, so the ball never gets back to the height of the start. With no friction nothing slows it, and it rolls on at a steady speed."
+    vi: "Máng thứ hai nằm ngang, nên quả bóng không bao giờ trở về độ cao xuất phát. Khi không có ma sát, không có gì làm nó chậm lại, và nó lăn mãi với tốc độ không đổi."
+checks:
+  # exercise (a): 1 cm for each 4 cm along the ramp, d = 4 x 0.30 m = 1.2 m
+  - in: {}
+    out: {h: 0.3, n: 4, d: 1.2, say: slope}
+  # exercise (b): 1 cm for each 20 cm, 6 m, and 1 cm for each 1000 cm, 300 m
+  - in: {s: 0.05}
+    out: {n: 20, d: 5.999999999999999, say: slope}
+  - in: {s: 0.001}
+    out: {n: 1000, d: 300, say: slope}
+  # as steep as the first ramp: 0.30 m / 0.6 = 0.5 m, as far as the ball rolled down
+  - in: {s: 0.6}
+    out: {d: 0.5, say: same}
+  # exercise (c): a flat ramp, the ball never stops (no distance)
+  - in: {s: 0}
+    out: {n: null, d: null, say: flat}

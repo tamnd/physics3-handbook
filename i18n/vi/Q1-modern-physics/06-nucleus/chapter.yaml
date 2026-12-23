@@ -1,0 +1,11 @@
+title: Hạt nhân nguyên tử
+budget: 52
+concepts: [thomson-model, atomic-nucleus, rutherford-model, distance-of-closest-approach, cross-section, differential-cross-section, rutherford-scattering]
+figures: [q1-06-opening, q1-06-thomson-atom, q1-06-sphere-field, q1-06-one-atom, q1-06-random-walk, q1-06-angle-tail, q1-06-gm1909, q1-06-two-atoms, q1-06-gm1909-counts, q1-06-orbit-geometry, q1-06-orbits, q1-06-b-theta, q1-06-ring-cone, q1-06-cross-section]
+sims: []
+data: []
+sources: [geiger1913, rutherford1938, thomson1904, rutherford1899, rutherford1911, geiger1910, geiger1909, krane2019, eisberg1985]
+source: content/Q1-modern-physics/06-nucleus/chapter.yaml
+source_hash: "06ef264a"
+translator: agent
+reviewed_by: ""

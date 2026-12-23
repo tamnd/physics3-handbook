@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/08-integral-theorems/solutions.md
-source_hash: "83568bd5"
+source_hash: "6d0c91b9"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,9 +23,9 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ith-gauss-law
-1. Thông lượng ra khỏi hình lập phương là $q/\varepsilon_0$, và sáu mặt như nhau, nên mỗi mặt cho $q/(6\varepsilon_0)$. Với điện tích ở một góc bên trong hình lập phương, ba mặt gần nhất nhận phần lớn thông lượng, nhưng định luật Gauss chỉ đếm điện tích bên trong, nên tổng vẫn là $q/\varepsilon_0$.
+1. Thông lượng ra khỏi hình lập phương là $q/\varepsilon_0$, và sáu mặt như nhau, nên mỗi mặt cho $q/(6\varepsilon_0)$. Với điện tích ở sát một góc bên trong hình lập phương, ba mặt gần nhất nhận phần lớn thông lượng, nhưng định luật Gauss chỉ đếm điện tích bên trong, nên tổng vẫn là $q/\varepsilon_0$.
 2. $\rho_q = \varepsilon_0\,\partial E_x/\partial x = 2\varepsilon_0 E_0 x/a^2$. Tích phân của nó trên hình lập phương là $(2\varepsilon_0 E_0/a^2)(a^2/2)\,a^2 = \varepsilon_0 E_0 a^2$. Theo thông lượng: mặt $x = a$ cho $E_0 a^2$, mặt $x = 0$ cho 0, và các mặt khác song song với trường. Vậy $Q_\text{enc} = \varepsilon_0 E_0 a^2$ theo cả hai cách.
-3. Trong Trái Đất thực, đường cong của @fig:ith-earth-gravity đi lên ngay dưới bề mặt: PREM cho \qty{9.829}{m/s^2} ở độ sâu \qty{3}{km}, so với \qty{9.822}{m/s^2} tại bề mặt. Lớp \qty{3}{km} trên cùng của nó là đại dương, nhẹ hơn nhiều so với hai phần ba khối lượng riêng trung bình (@exr:ith-core-planet). Trong đá có khối lượng riêng \qty{2600}{kg/m^3}, $g$ tăng khoảng 0,03 phần trăm khi đi xuống \qty{3}{km}. Trong một Trái Đất đồng chất, $g \propto r$ giảm $3/6371$, tức 0,05 phần trăm.
+3. Trong Trái Đất thực, đường cong của @fig:ith-earth-gravity đi lên ngay dưới bề mặt: PREM cho \qty{9.829}{m/s^2} ở độ sâu \qty{3}{km}, so với \qty{9.822}{m/s^2} tại bề mặt. Lớp \qty{3}{km} trên cùng của mô hình này là đại dương, nhẹ hơn nhiều so với hai phần ba khối lượng riêng trung bình (@exr:ith-core-planet). Trong đá có khối lượng riêng \qty{2600}{kg/m^3}, $g$ tăng khoảng 0,03 phần trăm khi đi xuống \qty{3}{km}. Trong một Trái Đất đồng chất, $g \propto r$ giảm $3/6371$, tức 0,05 phần trăm.
 :::
 
 ::: answer chk:ith-continuity
@@ -48,7 +48,7 @@ reviewed_by: ""
 ::: answer chk:ith-no-monopoles
 1. Trường thứ nhất có divergence $B_0(1 + 1 - 2)/a = 0$ và có thể là một từ trường. Trường thứ hai có $3B_0/a$, và không phải là từ trường.
 2. Thông lượng ra khỏi hộp kín bằng không, nên mặt đáy cho $0 - 1{,}2 + 0{,}3$ tính bằng micrôvêbe, \qty{-0.9}{\mu Wb}: đi vào hộp.
-3. Từ kế có nhiễu và một độ lệch không, nó được giữ ở những vị trí và góc hơi sai, và một vài số đo đại diện cho cả một mặt, đó là sai số của một lưới thô. Hãy tìm độ bất định của mỗi mặt, cộng chúng theo căn bậc hai của tổng bình phương, và chấp nhận giá trị không nếu tổng nằm trong khoảng hai lần độ bất định đó.
+3. Từ kế có nhiễu và độ lệch, vị trí và góc đặt máy hơi sai, và chỉ vài số đọc phải đại diện cho cả một mặt, tức là sai số của một lưới thô. Hãy tìm độ bất định của mỗi mặt, cộng chúng theo căn bậc hai của tổng bình phương, và chấp nhận giá trị không nếu tổng nằm trong khoảng hai lần độ bất định đó.
 :::
 
 ## Bài tập
@@ -58,11 +58,11 @@ reviewed_by: ""
 :::
 
 ::: solution exr:ith-box-sphere
-(a) Thành phần pháp tuyến hướng ra ngoài là $2y$ trên $x = 2$, $-y$ trên $x = 1$, $2z$ trên $y = 2$ và $x$ trên $z = 1$, chúng cho 4, $-2$, 1 và 3. Các mặt $y = 0$ và $z = 0$ cho 0, nên thông lượng là 6. Divergence $x + y + z$ có tích phân bằng 2 nhân với giá trị trung bình $1{,}5 + 1 + 0{,}5$, lại bằng 6. (b) Tại tâm $(1{,}5;\ 1;\ 0{,}5)$, divergence là 3, và $3 \times 2 = 6$. Giá trị trung bình của một hàm tuyến tính trên một miền đối xứng qua tâm của nó là giá trị của hàm tại tâm. Một divergence như $3r^2$ của @chk:ith-divergence có giá trị trung bình lớn hơn. (c) Trên quả cầu có tâm tại gốc, $x + y + z$ âm cũng thường như dương, nên thông lượng là 0. Với tâm tại $(1, 1, 1)$, thông lượng là $3 \times 4\pi/3 = 4\pi$.
+(a) Thành phần pháp tuyến hướng ra ngoài là $2y$ trên $x = 2$, $-y$ trên $x = 1$, $2z$ trên $y = 2$ và $x$ trên $z = 1$, chúng cho 4, $-2$, 1 và 3. Các mặt $y = 0$ và $z = 0$ cho 0, nên thông lượng là 6. Divergence $x + y + z$ có tích phân bằng 2 nhân với giá trị trung bình $1{,}5 + 1 + 0{,}5$, lại bằng 6. (b) Tại tâm $(1{,}5;\ 1;\ 0{,}5)$, divergence là 3, và $3 \times 2 = 6$. Giá trị trung bình của một hàm tuyến tính trên một miền đối xứng qua tâm của nó là giá trị của hàm tại tâm. Một divergence như $3r^2$ của @chk:ith-divergence có giá trị trung bình lớn hơn. (c) Trên quả cầu có tâm tại gốc, $x + y + z$ âm và dương bù trừ nhau, nên thông lượng là 0. Với tâm tại $(1, 1, 1)$, thông lượng là $3 \times 4\pi/3 = 4\pi$.
 :::
 
 ::: answer exr:ith-cone-volume
-(a) $V = Ah/3$. (b) $\ell^3$. (c) Một phép dời gốc thêm vào $\mathbf{c}\cdot\oint_S\hat{\mathbf{n}}\,\mathrm{d}A = 0$; quả cầu cho $4\pi a^3/3$ theo cả hai cách.
+(a) $V = Ah/3$. (b) $\ell^3$. (c) Dời gốc tọa độ thì tích phân thay đổi thêm $\mathbf{c}\cdot\oint_S\hat{\mathbf{n}}\,\mathrm{d}A = 0$; quả cầu cho $4\pi a^3/3$ theo cả hai cách.
 :::
 
 ::: solution exr:ith-cone-volume
@@ -76,7 +76,7 @@ reviewed_by: ""
 ::: solution exr:ith-cloud-layer
 (a) Theo tính đối xứng, trường thẳng đứng, hướng ra xa mặt phẳng giữa, và có cùng độ lớn tại $\pm z$. Một hộp có hai mặt nằm ngang diện tích $A$ tại $\pm z$ cho $2E A = Q_\text{enc}/\varepsilon_0$, với $Q_\text{enc} = \rho_q \cdot 2zA$ bên trong lớp:
 $$ E_z = \frac{\rho_q z}{\varepsilon_0} \quad (\lvert z \rvert \le d) , \qquad \lvert E_z \rvert = \frac{\rho_q d}{\varepsilon_0} \quad (\lvert z \rvert \ge d) . $$
-(b) Tại mép và xa hơn, trường là \qty{5.65e4}{V/m}. Tại $z = \qty{250}{m}$, nó bằng một nửa giá trị đó, \qty{2.82e4}{V/m}. (c) $\nabla\cdot\mathbf{E} = \mathrm{d}E_z/\mathrm{d}z = \rho_q/\varepsilon_0$ bên trong, và 0 bên ngoài, nơi không có điện tích. (d) Điện tích trên một đơn vị diện tích là $2\rho_q d = \qty{1.0e-6}{C/m^2}$, và một đĩa bán kính \qty{2.5}{km} chứa \qty{19.6}{C}. Tại \qty{20}{km}, nó cho $Q/(4\pi\varepsilon_0 r^2) = \qty{441}{V/m}$, yếu hơn hơn một trăm lần. Mô hình tấm phẳng đúng ở gần lớp và xa các mép của nó, trong phạm vi nhỏ hơn nhiều so với \qty{2.5}{km}. Ở xa hơn, mặt đất, một vật dẫn, và điện tích âm ở thấp hơn trong đám mây làm thay đổi trường.
+(b) Tại mép và xa hơn, trường là \qty{5.65e4}{V/m}. Tại $z = \qty{250}{m}$, nó bằng một nửa giá trị đó, \qty{2.82e4}{V/m}. (c) $\nabla\cdot\mathbf{E} = \mathrm{d}E_z/\mathrm{d}z = \rho_q/\varepsilon_0$ bên trong, và 0 bên ngoài, nơi không có điện tích. (d) Điện tích trên một đơn vị diện tích là $2\rho_q d = \qty{1.0e-6}{C/m^2}$, và một đĩa bán kính \qty{2.5}{km} chứa \qty{19.6}{C}. Tại \qty{20}{km}, nó cho $Q/(4\pi\varepsilon_0 r^2) = \qty{441}{V/m}$, yếu hơn trên một trăm lần. Mô hình tấm phẳng đúng ở gần lớp và xa các mép của nó, trong phạm vi nhỏ hơn nhiều so với \qty{2.5}{km}. Ở xa hơn, mặt đất, một vật dẫn, và điện tích âm ở thấp hơn trong đám mây làm thay đổi trường.
 :::
 
 ::: hint exr:ith-shell-hole
@@ -88,7 +88,7 @@ Vỏ có lỗ là vỏ nguyên vẹn cộng với một đĩa nhỏ có điện 
 :::
 
 ::: solution exr:ith-shell-hole
-(a) Với vỏ nguyên vẹn, tính đối xứng làm trường hướng theo bán kính với một độ lớn duy nhất trên mỗi mặt cầu, nên thông lượng bằng không buộc trường bằng không. Với lỗ, không còn tính đối xứng, và thông lượng bằng không chỉ nói rằng trường đi vào mặt cầu nhiều bằng trường đi ra. (b) $\sigma = Q/(4\pi R^2) = \qty{3.537e-8}{C/m^2}$. Vỏ có lỗ là vỏ nguyên vẹn, không có trường bên trong, cộng với điện tích $-\sigma\pi b^2 = \qty{-1.111e-11}{C}$ tại lỗ. Tại tâm, điện tích này cho
+(a) Với vỏ nguyên vẹn, tính đối xứng làm trường hướng theo bán kính với một độ lớn duy nhất trên mỗi mặt cầu, nên thông lượng bằng không buộc trường bằng không. Khi có lỗ, tính đối xứng này không còn, và thông lượng bằng không chỉ cho biết thông lượng đi vào mặt cầu bằng thông lượng đi ra. (b) $\sigma = Q/(4\pi R^2) = \qty{3.537e-8}{C/m^2}$. Vỏ có lỗ là vỏ nguyên vẹn, không có trường bên trong, cộng với điện tích $-\sigma\pi b^2 = \qty{-1.111e-11}{C}$ tại lỗ. Tại tâm, điện tích này cho
 $$ E = \frac{\sigma\pi b^2}{4\pi\varepsilon_0 R^2} = \frac{\sigma b^2}{4\varepsilon_0 R^2} = \qty{4.44}{V/m} , $$
 hướng về phía lỗ, vì điện tích là âm. (c) Ngay bên ngoài vỏ nguyên vẹn, trường là $\sigma/\varepsilon_0 = \qty{3994}{V/m}$, và bên trong nó bằng không. Riêng đĩa nhỏ cho $\sigma/(2\varepsilon_0)$ hướng ra xa nó ở mỗi phía, theo định luật Gauss trên một hộp dẹt. Vậy phần còn lại của vỏ cho $\sigma/(2\varepsilon_0)$ hướng ra ngoài ở cả hai phía. Trong lỗ chỉ có phần còn lại tác dụng, vì đĩa không cho gì trong chính mặt phẳng của nó: \qty{1997}{V/m}, hướng ra ngoài.
 :::
@@ -128,7 +128,7 @@ vì $M = \tfrac43\pi r^3\bar\rho$. Vậy $g$ tăng theo hướng ra ngoài ở n
 :::
 
 ::: solution exr:ith-vortex
-(a) $\partial F_y/\partial x$ và $\partial F_x/\partial y$ đều bằng $(y^2 - x^2)/(x^2 + y^2)^2$, nên rôta bằng không ở xa gốc. (b) Trên cạnh phải, $F_y = 1/(1 + y^2)$, điều này cho $\int_{-1}^1 \mathrm{d}y/(1 + y^2) = \pi/2$. Bốn cạnh như nhau, và tổng là $2\pi$. (c) Cạnh dưới cho 0, cạnh phải cho $\int_0^1 3\,\mathrm{d}y/(9 + y^2) = \arctan\tfrac13$, cạnh trên cho $\arctan 3 - \arctan 2$, và cạnh trái cho $-\arctan\tfrac12$. Tổng bằng không, vì $\arctan\tfrac13 = \pi/2 - \arctan 3$ và $\arctan\tfrac12 = \pi/2 - \arctan 2$, đúng như định lí Green nói cho một hình vuông không chứa gốc. (d) Biên của miền giữa hai vòng là hình vuông theo chiều ngược chiều kim đồng hồ và đường tròn theo chiều kim đồng hồ. Rôta bằng không trong miền, nên định lí Green cho $\Gamma_\text{square} - \Gamma_\text{circle} = 0$. Trên đường tròn bán kính $s$, trường có độ lớn $1/s$ dọc theo đường tròn, nên $\Gamma_\text{circle} = 2\pi$. Mọi vòng đi một lần quanh gốc đều so sánh được với một đường tròn nhỏ theo cùng cách đó. Đây là trường bên ngoài một dây dẫn thẳng, @ex:ith-wire.
+(a) $\partial F_y/\partial x$ và $\partial F_x/\partial y$ đều bằng $(y^2 - x^2)/(x^2 + y^2)^2$, nên rôta bằng không ở mọi nơi ngoài gốc. (b) Trên cạnh phải, $F_y = 1/(1 + y^2)$, điều này cho $\int_{-1}^1 \mathrm{d}y/(1 + y^2) = \pi/2$. Bốn cạnh như nhau, và tổng là $2\pi$. (c) Cạnh dưới cho 0, cạnh phải cho $\int_0^1 3\,\mathrm{d}y/(9 + y^2) = \arctan\tfrac13$, cạnh trên cho $\arctan 3 - \arctan 2$, và cạnh trái cho $-\arctan\tfrac12$. Tổng bằng không, vì $\arctan\tfrac13 = \pi/2 - \arctan 3$ và $\arctan\tfrac12 = \pi/2 - \arctan 2$, đúng như định lí Green nói cho một hình vuông không chứa gốc. (d) Biên của miền giữa hai vòng là hình vuông theo chiều ngược chiều kim đồng hồ và đường tròn theo chiều kim đồng hồ. Rôta bằng không trong miền, nên định lí Green cho $\Gamma_\text{vuông} - \Gamma_\text{tròn} = 0$. Trên đường tròn bán kính $s$, trường có độ lớn $1/s$ dọc theo đường tròn, nên $\Gamma_\text{tròn} = 2\pi$. Mọi vòng đi một lần quanh gốc đều so sánh được với một đường tròn nhỏ theo cùng cách đó. Đây là trường bên ngoài một dây dẫn thẳng, @ex:ith-wire.
 :::
 
 ::: answer exr:ith-bowl
@@ -174,13 +174,13 @@ $$ B = \frac{\mu_0 I s}{2\pi a^2} \quad (s < a) , \qquad B = \frac{\mu_0 I}{2\pi
 :::
 
 ::: answer exr:ith-lab-touch
-(a) Lấy tích phân của $B_z\,2\pi s\,\mathrm{d}s$. (b) Tại $s = \sqrt{2}\,d = \qty{8.5}{mm}$, $\Phi = \mu_0 m/(3\sqrt{3}\,d) = \qty{10.1}{\mu Wb}$; trường tại tâm là \qty{0.23}{T}, gấp 50 đến 100 lần thang đo. (c) $\Phi(s)$ giảm tới không; hộp chứa toàn bộ nam châm. (d) \qty{93}{\mu Wb}, lớn gấp mười lần.
+(a) Lấy tích phân của $B_z\,2\pi s\,\mathrm{d}s$. (b) Tại $s = \sqrt{2}\,d = \qty{8.5}{mm}$, $\Phi = \mu_0 m/(3\sqrt{3}\,d) = \qty{10.1}{\mu Wb}$; trường tại tâm là \qty{0.23}{T}, gấp 50 đến 100 lần thang đo. (c) $\Phi(s)$ giảm tới không; hộp chứa toàn bộ nam châm. (d) \qty{93}{\mu Wb}, gấp mười lần giá trị đúng.
 :::
 
 ::: solution exr:ith-lab-touch
 (a) Vành khăn giữa $s$ và $s + \mathrm{d}s$ có diện tích $2\pi s\,\mathrm{d}s$, nên $\Phi(s) = \int_0^s B_z\,2\pi s'\,\mathrm{d}s'$. Đạo hàm của $s^2/(s^2 + d^2)^{3/2}$ là
 $$ \frac{2s}{(s^2 + d^2)^{3/2}} - \frac{3s^3}{(s^2 + d^2)^{5/2}} = \frac{s\,(2d^2 - s^2)}{(s^2 + d^2)^{5/2}} , $$
-và $\mu_0 m/2$ nhân với nó bằng $2\pi s\,B_z$. Tại $s = 0$ cả hai vế bằng không, nên $\Phi(s) = \mu_0 m s^2/\bigl(2(s^2 + d^2)^{3/2}\bigr)$. (b) $\Phi$ tăng khi $B_z > 0$, cho đến $s = \sqrt{2}\,d = \qty{8.5}{mm}$, tại đó $\Phi = \mu_0 m/(3\sqrt{3}\,d) = \qty{10.1}{\mu Wb}$. Giá trị này gấp tám lần từ thông lớn nhất qua một mặt trong bài thực hành. Trường tại tâm là $B_z = \mu_0 m/(2\pi d^3) = \qty{0.23}{T}$, gấp 50 đến 100 lần thang đo, nên điện thoại bị bão hòa ở đó. (c) Khi $s \gg d$, $\Phi \approx \mu_0 m/(2s)$, giảm tới không: từ thông rời khỏi vùng bán kính \qty{8.5}{mm} quay vào trở lại qua phần còn lại của mặt phẳng, nơi $B_z < 0$. Hộp không cắt qua nam châm, nên mỗi đường sức rời khỏi hộp đều quay vào trở lại qua phần còn lại của mặt hoặc qua các mặt khác, dù nam châm ở gần đến đâu. (d) Quy tắc điểm giữa lấy trường tại tâm cho cả ô: $\qty{0.23}{T} \times \qty{4e-4}{m^2} = \qty{93}{\mu Wb}$, gấp mười lần giá trị đúng \qty{9.57}{\mu Wb}. Trường thay đổi trên \qty{8.5}{mm}, ít hơn một ô, và cảm biến cũng bị bão hòa. Một nam châm sát một mặt làm hỏng phép đo, không làm hỏng định luật, nên bài thực hành giữ nó cách mỗi mặt hơn \qty{3}{cm}.
+và $\mu_0 m/2$ nhân với nó bằng $2\pi s\,B_z$. Tại $s = 0$ cả hai vế bằng không, nên $\Phi(s) = \mu_0 m s^2/\bigl(2(s^2 + d^2)^{3/2}\bigr)$. (b) $\Phi$ tăng khi $B_z > 0$, cho đến $s = \sqrt{2}\,d = \qty{8.5}{mm}$, tại đó $\Phi = \mu_0 m/(3\sqrt{3}\,d) = \qty{10.1}{\mu Wb}$. Giá trị này gấp tám lần từ thông lớn nhất qua một mặt trong bài thực hành. Trường tại tâm là $B_z = \mu_0 m/(2\pi d^3) = \qty{0.23}{T}$, gấp 50 đến 100 lần thang đo, nên điện thoại bị bão hòa ở đó. (c) Khi $s \gg d$, $\Phi \approx \mu_0 m/(2s)$, giảm tới không: từ thông rời khỏi vùng bán kính \qty{8.5}{mm} quay vào trở lại qua phần còn lại của mặt phẳng, nơi $B_z < 0$. Hộp không cắt qua nam châm, nên mỗi đường sức rời khỏi hộp đều quay vào trở lại qua phần còn lại của mặt hoặc qua các mặt khác, dù nam châm ở gần đến đâu. (d) Quy tắc điểm giữa lấy trường tại tâm cho cả ô: $\qty{0.23}{T} \times \qty{4e-4}{m^2} = \qty{93}{\mu Wb}$, gấp mười lần giá trị đúng \qty{9.57}{\mu Wb}. Trường đã thay đổi nhiều trong khoảng \qty{8.5}{mm}, nhỏ hơn một ô, và cảm biến cũng bị bão hòa. Đặt nam châm sát một mặt làm hỏng phép đo chứ không làm hỏng định luật. Vì vậy bài thực hành giữ nam châm cách mỗi mặt hơn \qty{3}{cm}.
 :::
 
 ::: hint exr:ith-lab-grid
@@ -192,5 +192,5 @@ Viết trường của lưỡng cực như một hàm của một điểm, và c
 :::
 
 ::: solution exr:ith-lab-grid
-(a) Các tổng là \qty{-1.27570}{\mu Wb}, \qty{-1.26611}{\mu Wb} và \qty{-1.26359}{\mu Wb} với $n = 5$, 10 và 20, nên các sai số là \qty{-0.01295}{\mu Wb}, \qty{-0.00337}{\mu Wb} và \qty{-0.00085}{\mu Wb}. Sai số giảm 3,8 lần rồi 4,0 lần, như với quy tắc điểm giữa, có sai số tỉ lệ với bình phương của bước. Tại $n = 5$ nó khoảng một phần ba phần vị trí, \qty{0.038}{\mu Wb}, nên lưới của bài thực hành đủ mịn trên mặt này. (b) Một độ dời $\delta = \qty{2}{mm}$ làm số đọc của một điểm thay đổi khoảng $g\,\delta$, với $g$ là gradient, và làm từ thông thay đổi $g\,\delta\,(L/n)^2$. Các sai số của $n^2$ điểm là độc lập, nên chúng cộng theo căn bậc hai của tổng bình phương thành $\sqrt{n^2}\,\bar{g}\,\delta\,(L/n)^2 = \bar{g}\,\delta L^2/n$, với $\bar{g}$ là căn bậc hai của trung bình bình phương của gradient trên mặt. Vậy phần vị trí giảm theo $1/n$: \qty{0.019}{\mu Wb} tại $n = 10$ và \qty{0.0095}{\mu Wb} tại $n = 20$. (c) Với từ thông tổng, bài thực hành có nhiễu \qty{0.004}{\mu Wb}, vị trí \qty{0.056}{\mu Wb} và lưới \qty{0.023}{\mu Wb}, tất cả là \qty{0.061}{\mu Wb}. Lưới 10 nhân 10 làm phần vị trí giảm một nửa, còn \qty{0.028}{\mu Wb}, và làm phần lưới giảm bốn lần, còn khoảng \qty{0.006}{\mu Wb}. Khi đó tổng khoảng \qty{0.029}{\mu Wb}, một nửa. Bốn số đọc ở mỗi điểm tại những vị trí mới cũng làm phần vị trí giảm một nửa, nhưng phần lưới vẫn là \qty{0.023}{\mu Wb}, và tổng khoảng \qty{0.036}{\mu Wb}. Lưới mịn hơn giảm cả hai phần lớn.
+(a) Các tổng là \qty{-1.27570}{\mu Wb}, \qty{-1.26611}{\mu Wb} và \qty{-1.26359}{\mu Wb} với $n = 5$, 10 và 20, nên các sai số là \qty{-0.01295}{\mu Wb}, \qty{-0.00337}{\mu Wb} và \qty{-0.00085}{\mu Wb}. Sai số giảm 3,8 lần rồi 4,0 lần, như với quy tắc điểm giữa, có sai số tỉ lệ với bình phương của bước. Tại $n = 5$ nó khoảng một phần ba phần vị trí, \qty{0.038}{\mu Wb}, nên lưới của bài thực hành đủ mịn trên mặt này. (b) Một độ dịch chuyển $\delta = \qty{2}{mm}$ làm số đọc của một điểm thay đổi khoảng $g\,\delta$, với $g$ là gradient, và làm từ thông thay đổi $g\,\delta\,(L/n)^2$. Các sai số của $n^2$ điểm là độc lập, nên chúng cộng theo căn bậc hai của tổng bình phương thành $\sqrt{n^2}\,\bar{g}\,\delta\,(L/n)^2 = \bar{g}\,\delta L^2/n$, với $\bar{g}$ là căn bậc hai của trung bình bình phương của gradient trên mặt. Vậy phần vị trí giảm theo $1/n$: \qty{0.019}{\mu Wb} tại $n = 10$ và \qty{0.0095}{\mu Wb} tại $n = 20$. (c) Với từ thông tổng, bài thực hành có nhiễu \qty{0.004}{\mu Wb}, vị trí \qty{0.056}{\mu Wb} và lưới \qty{0.023}{\mu Wb}, tất cả là \qty{0.061}{\mu Wb}. Lưới 10 nhân 10 làm phần vị trí giảm một nửa, còn \qty{0.028}{\mu Wb}, và làm phần lưới giảm bốn lần, còn khoảng \qty{0.006}{\mu Wb}. Khi đó tổng khoảng \qty{0.029}{\mu Wb}, một nửa. Bốn số đọc ở mỗi điểm tại những vị trí mới cũng làm phần vị trí giảm một nửa, nhưng phần lưới vẫn là \qty{0.023}{\mu Wb}, và tổng khoảng \qty{0.036}{\mu Wb}. Lưới mịn hơn giảm cả hai phần lớn.
 :::

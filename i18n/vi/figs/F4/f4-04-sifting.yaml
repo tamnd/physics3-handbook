@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-04-sifting.py in Vietnamese.
+'(a)~the function and the pulse': '(a)~hàm và xung'
+'(b)~their product': '(b)~tích của chúng'
+'$\text{area } 0.5165$': '$\text{diện tích } 0.5165$'
+'(a) A graph against x from minus 1 to 3: a cosine curve that falls from 1 at x equals 0 and crosses zero near 1.57, a narrow coloured bell of height about 1.3 centred on x equals 1, and a dot on the cosine at x equals 1, at the height 0.54. (b) Their product: a narrow shaded bump centred on x equals 1, of height about 0.7, whose area is 0.5165.': '(a) Đồ thị theo x từ âm 1 tới 3: đường cosin giảm từ 1 tại x bằng 0 và cắt không gần 1,57, một chuông hẹp có màu cao khoảng 1,3 có tâm tại x bằng 1, và một chấm trên đường cosin tại x bằng 1, ở độ cao 0,54. (b) Tích của chúng: một bướu hẹp tô bóng có tâm tại x bằng 1, cao khoảng 0,7, có diện tích 0,5165.'

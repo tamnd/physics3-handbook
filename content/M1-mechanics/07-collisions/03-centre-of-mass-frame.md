@@ -2,7 +2,7 @@
 title: The centre-of-mass frame
 ---
 
-In @ex:elastic-two-carts a cart of \qty{2.0}{kg} at \qty{3.0}{m/s} hits a cart of \qty{1.0}{kg} at rest, and the result is not easy to guess. The collision looks simpler to an observer who moves along with the centre of mass of the two carts. This section uses that observer. It gives a short way to solve each collision on a line. It shows how much kinetic energy a collision can turn into other forms. And it turns the motion of two bodies into the motion of one.
+In @ex:elastic-two-carts a cart of \qty{2.0}{kg} at \qty{3.0}{m/s} hits a cart of \qty{1.0}{kg} at rest, and the result is not easy to guess. Now walk along the track at \qty{2.0}{m/s}, as fast as the centre of mass of the two carts. You see the heavy cart come from behind at \qty{1.0}{m/s} and the light one from the front at \qty{2.0}{m/s}. After the collision each cart goes back the way it came, with the speed it came with. For you the collision is simple. This section uses such an observer to solve each collision on a line in a short way. The same observer also tells us how much kinetic energy a collision can turn into other forms. At the end the same idea turns the motion of two bodies into the motion of one.
 
 ## The frame of the centre of mass
 
@@ -102,11 +102,11 @@ into other forms. That is the kinetic energy of each car at \qty{50}{km/h}, twic
 (a) Two equal cars at \qty{50}{km/h} each collide head on and stop. (b) One car hits a rigid wall at \qty{50}{km/h}. (c) One car hits a rigid wall at \qty{100}{km/h}. The bars give the kinetic energy that each car must lose, in units of $\tfrac12 mv^2$ at \qty{50}{km/h}: 1, 1 and 4. A wall that does not move acts like the mirror image of the car.
 :::
 
-In the head-on collision of two equal cars, the middle plane between them does not move, by symmetry, and no part of either car crosses it. So each car meets something like a rigid wall at the middle plane. This argument is only as good as the symmetry: when the cars have different masses or different stiffness, the lighter or softer car takes more of the damage.
+In the head-on collision of two equal cars, the middle plane between them does not move, by symmetry, and no part of either car crosses it. So each car meets something like a rigid wall at the middle plane. This argument is only as good as the symmetry. When the cars differ, the lighter one gets the larger change of velocity, and the softer one bends more.
 
 ## Two bodies as one
 
-The reduced mass does more than describe collisions. [Two bodies that pull or push on each other]{.idx key="two-body problem"} with a force that depends only on their separation move like one body of mass $\mu$.
+The Moon pulls on the Earth as hard as the Earth pulls on the Moon, so both of them move. It looks as if you must follow two bodies at once. The reduced mass saves you this work. [Two bodies that pull or push on each other]{.idx key="two-body problem"} with a force that depends only on their separation move like one body of mass $\mu$.
 
 ::: derivation der:two-body-reduction (The motion of two bodies as one body)
 Two bodies at $\mathbf{r}_1$ and $\mathbf{r}_2$ act on each other and on nothing else. Body 2 pulls on body 1 with the force $\mathbf{F}(\mathbf{r})$, which depends on the separation $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$. By the third law body 1 pulls on body 2 with $-\mathbf{F}$. The second law for each body gives
@@ -116,7 +116,7 @@ $$ \ddot{\mathbf{r}} = \left( \frac{1}{m_1} + \frac{1}{m_2} \right) \mathbf{F} ,
 The separation moves like one body of mass $\mu$ under the force $\mathbf{F}$ of a fixed centre. The centre of mass moves at a constant velocity.
 :::
 
-@fig:two-body-reduction shows the idea. Two problems that look different are the same problem. To find how the two bodies move, solve @eq:two-body for $\mathbf{r}(t)$, as for one body. Then put the two bodies back with $\mathbf{r}_1 = \mathbf{R} + (m_2/M)\,\mathbf{r}$ and $\mathbf{r}_2 = \mathbf{R} - (m_1/M)\,\mathbf{r}$, where $\mathbf{R}$ is the position of the centre of mass.
+@fig:two-body-reduction shows the two problems side by side. To find how the two bodies move, solve @eq:two-body for $\mathbf{r}(t)$, as for one body. Then put the two bodies back with $\mathbf{r}_1 = \mathbf{R} + (m_2/M)\,\mathbf{r}$ and $\mathbf{r}_2 = \mathbf{R} - (m_1/M)\,\mathbf{r}$, where $\mathbf{R}$ is the position of the centre of mass.
 
 ::: figure fig:two-body-reduction {fig=m1-07-two-body-reduction width=1}
 (a) Two bodies of masses $m_1$ and $m_2$ pull on each other with equal and opposite forces, and move about their centre of mass. (b) The same motion as one body of mass $\mu$ that moves about a fixed centre, at the separation $\mathbf{r} = \mathbf{r}_1 - \mathbf{r}_2$. The paths of the two bodies in (a) are copies of the path in (b), made smaller by the factors $m_2/M$ and $m_1/M$.
@@ -125,7 +125,7 @@ The separation moves like one body of mass $\mu$ under the force $\mathbf{F}$ of
 For the two argon atoms of @ex:lennard-jones-frequency, both of mass $m = \qty{6.63e-26}{kg}$, the reduced mass is $m/2 = \qty{3.32e-26}{kg}$. That is the mass that Chapter 6 used for the vibration of the pair. The spring of the bond acts on the separation of the atoms, and the separation moves like a body of mass $m/2$ on that spring.
 
 ::: example ex:earth-moon-reduced-mass (The Earth and the Moon as one body)
-The mass of the Moon is $m_M/M_E = 0.0123000371$ of the mass of the Earth [@pitjeva2009], and their mean distance is $r = \qty{384400}{km}$ [@williams2024], as in @ex:earth-moon-cm. With $GM_E = \const{GM_E}$ and $G = \const[4]{G}$, the mass of the Earth is $M_E = \qty{5.972e24}{kg}$. Find the reduced mass of the pair. What period of the Moon around the Earth follows from @eq:two-body, for a circular orbit?
+The ratio of the mass of the Moon to that of the Earth is $m_M/M_E = 0.0123000371$ [@pitjeva2009], and their mean distance is $r = \qty{384400}{km}$ [@williams2024], as in @ex:earth-moon-cm. With $GM_E = \const{GM_E}$ and $G = \const[4]{G}$, the mass of the Earth is $M_E = \qty{5.972e24}{kg}$. Find the reduced mass of the pair. What period of the Moon around the Earth follows from @eq:two-body, for a circular orbit?
 
 *Estimate.* The Moon is about 1 percent of the mass of the Earth, so $\mu$ is about 1 percent less than the mass of the Moon. The period changes by about half of that.
 

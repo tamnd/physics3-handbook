@@ -1,7 +1,7 @@
 ---
 title: Khoảng cách đến các sao
 source: content/A1-astronomy/06-distances-to-the-stars/index.md
-source_hash: "530a4cb8"
+source_hash: "2b448125"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ reviewed_by: ""
 Toàn bộ bầu trời trong Gaia DR3, vẽ từ số nguồn trong mỗi ô của 12 288 ô có diện tích bằng nhau [@vallenari2023]. Bản đồ dùng tọa độ thiên hà, trong một phép chiếu giữ diện tích: mặt phẳng của Ngân Hà chạy ngang qua giữa bản đồ, tâm của nó ở chính giữa, và kinh độ thiên hà tăng về bên trái. Ô càng sẫm thì càng có nhiều nguồn trên mỗi độ vuông, theo thang lôgarit từ khoảng 2300 đến khoảng 1,3 triệu. Đường nhạt hơn dọc giữa dải sáng là bụi trong mặt phẳng Ngân Hà, nó che các sao phía sau. Hai mảng sẫm bên dưới mặt phẳng, phía bên phải, là Đám Mây Magellan Lớn và Đám Mây Magellan Nhỏ. Các số đếm lấy từ một truy vấn đến kho dữ liệu Gaia của ESA.
 :::
 
-Năm 2022, sứ mệnh Gaia của Cơ quan Vũ trụ châu Âu (ESA) công bố vị trí của 1 811 709 771 nguồn trên bầu trời, gần như tất cả đều là sao [@vallenari2023]. @fig:dst-opening đếm chúng trong các ô có diện tích bằng nhau. Dải Ngân Hà chứa phần lớn số nguồn: dải trời trong vòng $\qty{10}{°}$ quanh mặt phẳng của nó phủ chừng một phần sáu bầu trời nhưng chứa hơn hai phần ba số nguồn. Một ô trong mặt phẳng có thể chứa nhiều gấp hơn 400 lần một ô gần cực bắc thiên hà. Gaia không chỉ cho vị trí. Với 1 467 744 818 nguồn trong số đó, nó còn đo được chúng ở xa bao nhiêu.
+Năm 2022, sứ mệnh Gaia của Cơ quan Vũ trụ châu Âu (ESA) công bố vị trí của 1 811 709 771 nguồn trên bầu trời, gần như tất cả đều là sao [@vallenari2023]. @fig:dst-opening đếm chúng trong các ô có diện tích bằng nhau. Dải Ngân Hà chứa phần lớn số nguồn. Dải trời trong vòng $\qty{10}{°}$ quanh mặt phẳng Ngân Hà chỉ phủ chừng một phần sáu bầu trời, nhưng chứa hơn hai phần ba số nguồn. Một ô trong mặt phẳng có thể chứa nhiều nguồn gấp hơn 400 lần ô gần cực bắc thiên hà. Gaia không chỉ cho vị trí: với 1 467 744 818 nguồn trong số đó, nó còn đo được chúng ở xa bao nhiêu.
 
-Một bản đồ bầu trời chỉ cho biết các hướng. Nó không nói gì về khoảng cách, như Chương 1 đã lưu ý: hai sao nằm cạnh nhau trên bầu trời có thể ở những khoảng cách rất khác nhau. Vậy câu hỏi của chương này là: sao gần nhất ở xa bao nhiêu? Không thước dây nào với tới nó, và không tiếng vọng radar nào từ nó quay về. Câu trả lời đến từ hình học. Khi Trái Đất đi quanh Mặt Trời, các sao gần dịch đi một chút so với các sao xa, và độ lớn của sự dịch chuyển đó cho biết khoảng cách.
+Nhưng bản đồ bầu trời chỉ cho biết hướng. Như Chương 1 đã lưu ý, hai sao nằm cạnh nhau trên bầu trời có thể ở những khoảng cách rất khác nhau. Vậy chương này hỏi: sao gần nhất ở xa bao nhiêu? Không thước dây nào với tới nó, và không tiếng vọng radar nào từ nó quay về. Câu trả lời đến từ hình học: khi Trái Đất đi quanh Mặt Trời, các sao gần dịch đi một chút so với các sao xa. Độ dịch ấy lớn hay nhỏ cho biết khoảng cách.
 
-@sec:dst-parallax đo khoảng cách bằng sự dịch chuyển này, tức thị sai, từ ngón tay cái ở cách một sải tay cho đến các sao, và kể vì sao các sao đã giấu thị sai của chúng lâu đến thế. @sec:dst-parsec định nghĩa parsec, đơn vị khoảng cách sinh ra từ thị sai, và đo sao gần nhất. @sec:dst-gaia theo chân Hipparcos và Gaia đến một tỉ thị sai, và @sec:dst-motions thêm vào chuyển động của các sao. @sec:dst-luminosity biến thông lượng của Chương 4 và khoảng cách thành độ sáng thật của một sao. Trong bài thực hành ở @sec:dst-parallax-lab, bạn đo khoảng cách đến một tòa tháp ở xa bằng một điện thoại, và @sec:dst-misconceptions sửa những hiểu lầm thường gặp.
+@sec:dst-parallax đo khoảng cách bằng sự dịch chuyển này, tức thị sai, từ ngón tay cái cách mắt một sải tay cho đến các sao. Mục đó cũng kể các sao đã giấu thị sai lâu đến mức nào. @sec:dst-parsec định nghĩa parsec, đơn vị khoảng cách sinh ra từ thị sai, và đo sao gần nhất. @sec:dst-gaia theo chân Hipparcos và Gaia đến một tỉ thị sai, và @sec:dst-motions thêm chuyển động của các sao. @sec:dst-luminosity dùng thông lượng của Chương 4 và khoảng cách để tìm độ sáng thật của sao. Trong bài thực hành ở @sec:dst-parallax-lab, bạn đo khoảng cách đến một tòa tháp ở xa bằng điện thoại, và @sec:dst-misconceptions sửa những hiểu lầm thường gặp.
 
 ## Mục tiêu
 

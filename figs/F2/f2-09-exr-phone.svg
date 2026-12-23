@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="107.48pt" height="251.13pt" viewBox="0 0 107.48 251.13">
 <!-- figure f2-09-exr-phone from figs/F2/f2-09-exr-phone.py, function exr_phone; fig:lsq-exr-phone -->
-<metadata id="m3-figure">{"name": "f2-09-exr-phone", "source": "figs/F2/f2-09-exr-phone.py", "function": "exr_phone", "labels": ["fig:lsq-exr-phone"], "sha256": "1563d14aebb937f6a940d1ad198dbc030a2d74b9a9ece094ba0b1ae141b7f1e3", "alt": "A rectangle, taller than it is wide, hangs by two threads that run from a pivot, just under a hatched ceiling, to its upper corners. Dimension lines give its height, 0.160 m, on the left, and its width, 0.075 m, below. A dashed line runs straight down from the pivot to a dot at the centre of the rectangle, labelled l."}</metadata>
+<metadata id="m3-figure">{"name": "f2-09-exr-phone", "source": "figs/F2/f2-09-exr-phone.py", "function": "exr_phone", "labels": ["fig:lsq-exr-phone"], "sha256": "9130828885995c4fc066daf152f8068c2eb937c49d5e6d2124a5cdd829aef492", "alt": "A rectangle, taller than it is wide, hangs by two threads that run from a pivot, just under a hatched ceiling, to its upper corners. Dimension lines give its height, 0.160 m, on the left, and its width, 0.075 m, below. A dashed line runs straight down from the pivot to a dot at the centre of the rectangle, labelled l."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

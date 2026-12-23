@@ -1,0 +1,46 @@
+# E3, chapter 2, fig:rfr-deviation. A glass prism, A = 60 degrees and n = 1.52 (eq:rfr-deviation). The reader turns
+# the prism, which sets the angle of incidence theta_1. Below theta_1 = 29.4 degrees the light does not leave by the
+# second face. At the start value, theta_1 = 49.5 degrees, the ring sits at the least deviation of the still picture,
+# figs/E3/e3-02-deviation.py, 38.9 degrees, and the ray goes through the prism symmetrically.
+inputs:
+  - key: th
+    label:
+      en: "Angle of incidence, <var>θ</var><sub>1</sub> (degrees)"
+      vi: "Góc tới, <var>θ</var><sub>1</sub> (độ)"
+    min: 20
+    max: 90
+    step: 0.1
+    start: 49.5
+readout:
+  - key: th2
+    label: "<var>θ</var><sub>2</sub>"
+    unit: "°"
+    digits: 1
+  - key: th3
+    label: "<var>θ</var><sub>3</sub> = <var>A</var> − <var>θ</var><sub>2</sub>"
+    unit: "°"
+    digits: 1
+say:
+  least:
+    en: "The ray goes through the prism symmetrically: θ2 = θ3 = {th3}° and θ4 = {th4}°, equal to θ1. The deviation has its least value, δ = {dev}°."
+    vi: "Tia đi qua lăng kính một cách đối xứng: θ2 = θ3 = {th3}° và θ4 = {th4}°, bằng θ1. Góc lệch có giá trị cực tiểu, δ = {dev}°."
+  other:
+    en: "The ray leaves at θ4 = {th4}°, and the deviation is δ = θ1 + θ4 − A = {dev}°. This is more than the least value, {dmin}° at θ1 = {t1min}°."
+    vi: "Tia ló ra ở θ4 = {th4}°, và góc lệch là δ = θ1 + θ4 − A = {dev}°. Giá trị này lớn hơn giá trị cực tiểu {dmin}°, đạt tại θ1 = {t1min}°."
+  noexit:
+    en: "The ray meets the second face at θ3 = {th3}°, more than the critical angle of {tc}°. It is totally reflected, and no light leaves by the second face."
+    vi: "Tia gặp mặt thứ hai ở θ3 = {th3}°, lớn hơn góc giới hạn {tc}°. Tia phản xạ toàn phần, và không có ánh sáng ló ra ở mặt thứ hai."
+# The still pictures and the text (figs/E3/_e3_02.py): no exit below theta_1 = 29.4 degrees; the least deviation is
+# 38.9 degrees at theta_1 = 49.5 degrees; theta_1 = 45 degrees gives theta_2 = 27.7, theta_3 = 32.3, theta_4 = 54.3
+# and delta = 39.3 degrees (figs/E3/e3-02-prism.py).
+checks:
+  - in: {th: 49.5}
+    out: {th2: 30.017671618352974, th3: 29.982328381647026, th4: 49.42841554988703, dev: 38.928415549887035, tc: 41.139510414899156, t1exit: 29.43018720581475, dmin: 38.92839577736687, t1min: 49.46419788868344, say: least}
+  - in: {th: 45}
+    out: {th2: 27.723284903216268, th3: 32.27671509678373, th4: 54.261709172623576, dev: 39.26170917262357, say: other}
+  - in: {th: 29.3}
+    out: {th2: 18.781628333735416, th3: 41.21837166626459, th4: null, dev: null, say: noexit}
+  - in: {th: 29.5}
+    out: {th2: 18.902752533102383, th3: 41.09724746689761, th4: 87.64490905162383, dev: 57.14490905162383, say: other}
+  - in: {th: 90}
+    out: {th2: 41.139510414899156, th3: 18.860489585100844, th4: 29.43018720581475, dev: 59.43018720581475, say: other}

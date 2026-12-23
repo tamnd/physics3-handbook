@@ -14,7 +14,7 @@ from phb.figlib import physics as ph
 
 assert NO_N == 36 == len(NO_X) == len(NO_Y)
 assert (f"{min(NO_FIT.res):.2f}", f"{max(NO_FIT.res):.2f}") == ("-2.35", "1.79")
-KEYS = ["B0", "B1", "u_B0", "u_B1", "s"]
+KEYS = ["A", "B", "u_A", "u_B", "s"]
 NAMES = ["A", "B", "u(A)", "u(B)", "s"]
 assert [f"{v:+.2f}" for v in (min(NO_RES_LO), max(NO_RES_LO), min(NO_RES_HI), max(NO_RES_HI))] == [
     "-0.66", "+0.56", "-2.35", "+1.79"]

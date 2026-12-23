@@ -2,7 +2,7 @@
 title: Electric potential
 ---
 
-The potential energy of @eq:pot-pair-energy belongs to a pair of charges, and it is proportional to each of them. In Chapter 2 we divided the force on a test charge by its charge and got the field, a property of the place. Here we do the same with the energy.
+Hold a small charge at one point near a charged ball, and then a charge twice as large at the same point. By @eq:pot-pair-energy the energy is twice as large too. Divide each energy by its charge, and you get one number, which belongs to the point. In Chapter 2 we divided the force on a test charge by its charge in the same way and got the field.
 
 ## Energy per charge
 
@@ -15,7 +15,7 @@ $$ V_B - V_A = -\int_A^B \mathbf{E}\cdot\mathrm{d}\mathbf{l} . $$ {#eq:pot-diffe
 
 The potential, like the field, is a property of the place, made by the other charges. It does not depend on $q_0$. Unlike the field, it is a number with no direction, so it is easier to compute and to draw. Only differences of $V$ have a meaning: we may add the same constant to $V$ everywhere, and no force changes. The choice of the point where $V = 0$ is the choice of the zero of the potential. For charges in a finite region we choose $V = 0$ far away. In a circuit we choose $V = 0$ at one wire, called the ground.
 
-The SI unit of potential is the **volt**, $\qty{1}{V} = \qty{1}{J/C}$. A potential difference is also called a [voltage]{.idx}. The unit of the field, N/C, is the same as V/m: $\qty{1}{N/C} = \qty{1}{N m/(C m)} = \qty{1}{J/(C m)} = \qty{1}{V/m}$. From now on we give fields in V/m.
+In the SI, the unit of potential is the **volt**, $\qty{1}{V} = \qty{1}{J/C}$. A potential difference is also called a [voltage]{.idx}. We can now write the unit of the field, N/C, as V/m: $\qty{1}{N/C} = \qty{1}{N m/(C m)} = \qty{1}{J/(C m)} = \qty{1}{V/m}$. From now on we give fields in V/m.
 
 Now we can answer the question of the chapter. The "1.5 V" on a cell is the potential difference between its two terminals. Each coulomb of charge that moves through a lamp from the positive terminal to the negative terminal gets $\qty{1.5}{J}$ from the electric force, and the lamp turns it into light and heat. Inside the cell, chemical reactions push each coulomb back up to the positive terminal and give it $\qty{1.5}{J}$ again. So the number on a [battery]{.idx} is an energy per charge. A large cell and a small cell give the same energy per coulomb, because the same chemical reaction drives both. The large cell can move more coulombs before it is flat.
 
@@ -42,7 +42,7 @@ The electron has the charge $-e$, and it moves from $V = 0$ to $V = \qty{100}{V}
 $$ v = \sqrt{\frac{2K}{m_\mathrm{e}}} = \sqrt{\frac{2 \times \qty{1.602e-17}{J}}{\const[4]{m_e}}} = \qty{5.93e6}{m/s} . $$
 This is 1.98 % of the speed of light. The kinetic energy is $\qty{100}{eV}$ and the rest energy of the electron is $m_\mathrm{e}c^2 = \qty{511}{keV}$, so their ratio is $2.0 \times 10^{-4}$, and Newton's formula for $K$ is good to a few parts in $10^4$.
 
-The proton gains the same energy, $\qty{100}{eV}$, because its charge has the same size. Its mass is 1836 times larger, so its speed is $\sqrt{1836} = 42.85$ times smaller, $\qty{1.38e5}{m/s}$. The same voltage gives the same energy to the two particles, but not the same speed.
+The proton gains the same energy, $\qty{100}{eV}$, because its charge has the same size. Its mass is 1836 times larger, so its speed is $\sqrt{1836} = 42.85$ times smaller, $\qty{1.38e5}{m/s}$. One voltage gives the same energy to the two particles, but not the same speed.
 :::
 
 ::: figure fig:pot-electron-gun {fig=e1-04-electron-gun width=1}
@@ -53,7 +53,7 @@ The proton gains the same energy, $\qty{100}{eV}$, because its charge has the sa
 
 A point charge $q$ at the origin and a test charge $q_0$ at the distance $r$ have the energy $U = kqq_0/r$ by @eq:pot-pair-energy, with $U = 0$ far apart. Divide by $q_0$:
 $$ V = \frac{kq}{r} = \frac{1}{4\pi\varepsilon_0}\frac{q}{r} . $$ {#eq:pot-point}
-The potential of a positive charge is positive, and it rises without limit as you come closer. The potential of a negative charge is negative. Both go to zero far away, @fig:pot-point-surface. The potential falls as $1/r$, more slowly than the field, which falls as $1/r^2$.
+Round a positive charge the potential is positive, and it rises without limit as you come closer. Round a negative charge it is negative. Both go to zero far away, @fig:pot-point-surface. They fall in size as $1/r$, more slowly than the field, which falls as $1/r^2$.
 
 ::: figure fig:pot-point-surface {fig=e1-04-point-surface width=1 interactive=potential-surface}
 The potential $V = kq/r$ of a positive point charge, drawn as a height over the plane, with the contour lines of equal $V$ below. The surface is cut at a largest height near the charge, where $V$ grows without limit. The steeper the surface, the stronger the field.

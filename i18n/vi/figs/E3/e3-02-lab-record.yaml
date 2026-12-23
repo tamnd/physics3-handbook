@@ -1,0 +1,12 @@
+# The labels of figs/E3/e3-02-lab-record.py in Vietnamese.
+'(a)~sines and the fitted line': '(a)~các sin và đường thẳng khớp'
+'(b)~residuals': '(b)~các phần dư'
+'slope $1/n$': 'hệ số góc $1/n$'
+'residual': 'phần dư'
+'$0.2$': '$0{,}2$'
+'$0.4$': '$0{,}4$'
+'$0.6$': '$0{,}6$'
+'$0.8$': '$0{,}8$'
+'$0.005$': '$0{,}005$'
+'$-0.005$': '$-0{,}005$'
+'Two graphs of simulated readings. (a) The sine of the angle of refraction, from 0 to 0.8, against the sine of the angle of incidence, from 0 to 1. Eight points lie on a straight line from the origin to about 0.74 at 0.98; the line is the best fit through the origin, and its slope is 1 over n. (b) The residuals, the distance of each point from the line, from minus 0.005 to plus 0.005, against the sine of the angle of incidence. The eight points scatter above and below the zero line, by less than 0.005, with no trend.': 'Hai đồ thị của các số đọc mô phỏng. (a) Sin của góc khúc xạ, từ 0 đến 0,8, theo sin của góc tới, từ 0 đến 1. Tám điểm nằm trên một đường thẳng từ gốc tọa độ tới khoảng 0,74 tại 0,98; đường thẳng là đường khớp nhất qua gốc, và hệ số góc của nó là 1 chia n. (b) Các phần dư, tức khoảng cách từ mỗi điểm tới đường thẳng, từ âm 0,005 đến cộng 0,005, theo sin của góc tới. Tám điểm phân tán trên và dưới đường không, lệch ít hơn 0,005, không có xu hướng nào.'

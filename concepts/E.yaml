@@ -1058,47 +1058,89 @@
     vi: mô hình sóng
   home: E3/01-what-light-is/03-lit-waves
   prerequisites: [interference, diffraction, ray-model-of-light]
+- id: irradiance
+  term:
+    en: irradiance
+    vi: độ rọi năng lượng
+  home: E3/01-what-light-is/04-lit-em-wave
+  prerequisites: [intensity-of-wave, poynting-vector]
+- id: square-law-detector
+  term:
+    en: square-law detector
+    vi: đầu thu bậc hai
+  forms:
+    en: [square-law detectors]
+  home: E3/01-what-light-is/04-lit-em-wave
+  prerequisites: [irradiance]
+- id: refractive-index
+  term:
+    en: refractive index
+    vi: chiết suất
+  forms:
+    en: [refractive indices]
+  home: E3/01-what-light-is/05-lit-matter
+  prerequisites: [speed-of-light, wave-speed]
+- id: optical-path-length
+  term:
+    en: optical path length
+    vi: quang lộ
+  forms:
+    en: [optical path lengths]
+  home: E3/01-what-light-is/05-lit-matter
+  prerequisites: [refractive-index]
+- id: illuminance
+  term:
+    en: illuminance
+    vi: độ rọi
+  home: E3/01-what-light-is/06-lit-measuring
+  prerequisites: [irradiance]
+- id: luminous-efficacy
+  term:
+    en: luminous efficacy
+    vi: hiệu suất phát sáng
+  home: E3/01-what-light-is/06-lit-measuring
+  prerequisites: [illuminance, irradiance]
 - id: law-of-reflection
   term:
     en: law of reflection
     vi: định luật phản xạ ánh sáng
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/01-rfr-reflection
   prerequisites: [ray-model-of-light]
 - id: refraction
   term:
     en: refraction
     vi: sự khúc xạ ánh sáng
-  home: E3/02-reflection-refraction
-  prerequisites: [ray-model-of-light, wave-model-of-light]
+  home: E3/02-reflection-refraction/02-rfr-snell
+  prerequisites: [refractive-index]
 - id: snells-law
   term:
     en: "Snell's law"
     vi: định luật khúc xạ ánh sáng
-  home: E3/02-reflection-refraction
-  prerequisites: [refraction]
+  home: E3/02-reflection-refraction/02-rfr-snell
+  prerequisites: [refraction, refractive-index]
 - id: principle-of-least-time
   term:
     en: principle of least time
-    vi: nguyên lý Fermat
-  home: E3/02-reflection-refraction
-  prerequisites: [snells-law, light-time]
+    vi: nguyên lí Fermat
+  home: E3/02-reflection-refraction/03-rfr-least-time
+  prerequisites: [optical-path-length]
 - id: apparent-depth
   term:
     en: apparent depth
     vi: độ sâu biểu kiến
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/04-rfr-plates-prisms
   prerequisites: [snells-law]
 - id: angle-of-minimum-deviation
   term:
     en: angle of minimum deviation
     vi: góc lệch cực tiểu
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/04-rfr-plates-prisms
   prerequisites: [snells-law]
 - id: total-internal-reflection
   term:
     en: total internal reflection
     vi: phản xạ toàn phần
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/05-rfr-tir
   prerequisites: [snells-law]
 - id: critical-angle
   term:
@@ -1106,7 +1148,7 @@
     vi: góc giới hạn phản xạ toàn phần
   forms:
     en: [critical angles]
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/05-rfr-tir
   prerequisites: [total-internal-reflection]
 - id: optical-fibre
   term:
@@ -1114,19 +1156,19 @@
     vi: sợi quang
   forms:
     en: [optical fibres]
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/06-rfr-fibres
   prerequisites: [total-internal-reflection]
 - id: numerical-aperture
   term:
     en: numerical aperture
     vi: khẩu độ số
-  home: E3/02-reflection-refraction
+  home: E3/02-reflection-refraction/06-rfr-fibres
   prerequisites: [critical-angle, optical-fibre]
 - id: paraxial-approximation
   term:
     en: paraxial approximation
     vi: gần đúng cận trục
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/01-lns-surface
   prerequisites: [snells-law]
 - id: focal-length
   term:
@@ -1134,19 +1176,19 @@
     vi: tiêu cự
   forms:
     en: [focal lengths]
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/02-lns-thin-lens
   prerequisites: [paraxial-approximation]
 - id: optical-power
   term:
     en: optical power
     vi: độ tụ
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/02-lns-thin-lens
   prerequisites: [focal-length]
 - id: thin-lens-equation
   term:
     en: thin lens equation
     vi: công thức thấu kính mỏng
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/02-lns-thin-lens
   prerequisites: [focal-length]
 - id: real-image
   term:
@@ -1154,7 +1196,7 @@
     vi: ảnh thật
   forms:
     en: [real images]
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/03-lns-images
   prerequisites: [thin-lens-equation]
 - id: virtual-image
   term:
@@ -1162,13 +1204,13 @@
     vi: ảnh ảo
   forms:
     en: [virtual images]
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/03-lns-images
   prerequisites: [thin-lens-equation]
 - id: lateral-magnification
   term:
     en: lateral magnification
     vi: số phóng đại ảnh
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/03-lns-images
   prerequisites: [thin-lens-equation]
 - id: ray-transfer-matrix
   term:
@@ -1176,26 +1218,26 @@
     vi: ma trận truyền tia
   forms:
     en: [ray transfer matrices]
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/05-lns-matrices
   prerequisites: [paraxial-approximation]
 - id: principal-planes
   term:
     en: principal planes
     vi: mặt phẳng chính
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/05-lns-matrices
   prerequisites: [ray-transfer-matrix, focal-length]
 - id: spherical-aberration
   term:
     en: spherical aberration
     vi: quang sai cầu
-  home: E3/03-lenses-mirrors
+  home: E3/03-lenses-mirrors/06-lns-aberrations
   prerequisites: [paraxial-approximation]
 - id: chromatic-aberration
   term:
     en: chromatic aberration
     vi: sắc sai
-  home: E3/03-lenses-mirrors
-  prerequisites: [focal-length]
+  home: E3/03-lenses-mirrors/06-lns-aberrations
+  prerequisites: [focal-length, refractive-index]
 - id: accommodation
   term:
     en: accommodation
@@ -1307,7 +1349,7 @@
     en: birefringence
     vi: lưỡng chiết
   home: E3/05-polarization
-  prerequisites: [linear-polarization]
+  prerequisites: [refractive-index, linear-polarization]
 - id: optic-axis
   term:
     en: optic axis
@@ -1349,13 +1391,13 @@
     en: reflectance
     vi: độ phản xạ
   home: E3/06-fresnel
-  prerequisites: [fresnel-equations]
+  prerequisites: [fresnel-equations, irradiance]
 - id: transmittance
   term:
     en: transmittance
     vi: độ truyền qua
   home: E3/06-fresnel
-  prerequisites: [fresnel-equations]
+  prerequisites: [fresnel-equations, irradiance]
 - id: brewster-angle
   term:
     en: Brewster angle
@@ -1379,7 +1421,7 @@
     en: two-beam interference
     vi: giao thoa hai chùm
   home: E3/07-interference
-  prerequisites: [interference]
+  prerequisites: [interference, irradiance]
 - id: fringe-visibility
   term:
     en: fringe visibility
@@ -1403,7 +1445,7 @@
     en: thin-film interference
     vi: giao thoa trên bản mỏng
   home: E3/07-interference
-  prerequisites: [amplitude-division]
+  prerequisites: [amplitude-division, optical-path-length]
 - id: newtons-rings
   term:
     en: "Newton's rings"
@@ -1543,7 +1585,7 @@
 - id: huygens-fresnel-principle
   term:
     en: Huygens-Fresnel principle
-    vi: nguyên lý Huygens-Fresnel
+    vi: nguyên lí Huygens-Fresnel
   home: E3/10-diffraction
   prerequisites: [huygens-principle, interference]
 - id: fresnel-number
@@ -1579,7 +1621,7 @@
 - id: babinet-principle
   term:
     en: "Babinet's principle"
-    vi: nguyên lý Babinet
+    vi: nguyên lí Babinet
   home: E3/10-diffraction
   prerequisites: [fraunhofer-diffraction]
 - id: fresnel-diffraction
@@ -1703,7 +1745,7 @@
     en: Lorentz oscillator model
     vi: mẫu dao động tử Lorentz
   home: E3/13-light-in-matter
-  prerequisites: [driven-oscillator]
+  prerequisites: [driven-oscillator, refractive-index]
 - id: complex-refractive-index
   term:
     en: complex refractive index
@@ -1741,13 +1783,13 @@
     en: Beer-Lambert law
     vi: định luật Beer-Lambert
   home: E3/13-light-in-matter
-  prerequisites: [complex-refractive-index]
+  prerequisites: [complex-refractive-index, irradiance]
 - id: group-index
   term:
     en: group index
     vi: chiết suất nhóm
   home: E3/13-light-in-matter
-  prerequisites: [group-velocity]
+  prerequisites: [group-velocity, refractive-index]
 - id: plasma-frequency
   term:
     en: plasma frequency

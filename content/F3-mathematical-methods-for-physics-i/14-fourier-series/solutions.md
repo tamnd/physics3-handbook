@@ -67,7 +67,7 @@ title: Solutions
 :::
 
 ::: solution exr:fsr-missing-fundamental
-(a) The sines repeat after \qty{5}{ms}, \qty{3.33}{ms} and \qty{2.5}{ms}. The first time at which all three repeat is \qty{10}{ms}, which is 2, 3 and 4 of their periods.
+(a) The sines repeat after \qty{5}{ms}, \qty{3.33}{ms} and \qty{2.5}{ms}. The first time at which all three repeat is \qty{10}{ms}, after 2, 3 and 4 of their periods.
 
 (b) The sum has the period \qty{10}{ms}, so its fundamental is \qty{100}{Hz}, and the three sines are its harmonics 2, 3 and 4. The harmonic 1 has the amplitude zero.
 
@@ -173,7 +173,7 @@ The signal is even, so only the $a_n$ remain. For $a_n$, integrate $t^2\cos nt$ 
 
 (b) $L_3 = 20\log_{10}(0.176/1.171) = 20\log_{10}0.150 = -16.5$ dB.
 
-(c) The input is a pure sine and has no harmonics. The clipped output has the harmonics 3, 5, 7 and more, which a pure tone does not have. The flat tops are near a square wave. They make the sound buzz, and with a chord the many harmonics of the notes clash.
+(c) The input is a pure sine and has no harmonics. The clipped output has the harmonics 3, 5, 7 and more, which a pure tone does not have. With its flat tops the output is closer to a square wave, so it buzzes. With a chord, the many harmonics of the notes clash too.
 :::
 
 ::: answer exr:fsr-phase
@@ -185,7 +185,7 @@ The signal is even, so only the $a_n$ remain. For $a_n$, integrate $t^2\cos nt$ 
 
 (b) For $s_1$, the derivative is $\cos x + \cos 3x = 2\cos 2x\cos x$. It is zero at $x = \pi/4$ and $x = \pi/2$. $s_1(\pi/4) = (\sqrt{2}/2)(1 + 1/3) = 2\sqrt{2}/3 = 0.943$, and $s_1(\pi/2) = 1 - 1/3 = 2/3$, a dip between two peaks. For $s_2$ the two harmonics both have their maximum at $x = \pi/2$, so $s_2(\pi/2) = 1 + 1/3 = 4/3$.
 
-(c) $s_2$ needs $(4/3)/(2\sqrt{2}/3) = \sqrt{2} = 1.41$ times the range of $s_1$. $s_1$ has the signs of @eq:fsr-square-series, so it is the start of a square wave. Its harmonic 3 lowers the top in the middle and raises its sides, so the top gets flatter.
+(c) $s_2$ needs $(4/3)/(2\sqrt{2}/3) = \sqrt{2} = 1.41$ times the range of $s_1$. $s_1$ has the signs of @eq:fsr-square-series, so it is the start of the series of a square wave. Its harmonic 3 lowers the top in the middle and raises its sides, so the top gets flatter.
 :::
 
 ::: answer exr:fsr-scope
@@ -219,7 +219,7 @@ The signal is even, so only the $a_n$ remain. For $a_n$, integrate $t^2\cos nt$ 
 ::: solution exr:fsr-decibel-spectrum
 (a) $A_n/A_1 = 10^{L_n/20}$: $10^{-19.1/20} = 0.111 = 1/9$, $10^{-28.0/20} = 0.040 = 1/25$ and $10^{-33.8/20} = 0.020 = 1/49$. Only odd harmonics with $1/n^2$: this is the triangle wave.
 
-(b) $A_2/A_1 = 10^{-40/20} = 0.01$. An even harmonic means that $s(t + T/2)$ is no longer $-s(t)$. The two halves of each period differ a little, for example if the wave rises a little faster than it falls.
+(b) $A_2/A_1 = 10^{-40/20} = 0.01$. An even harmonic means that $s(t + T/2)$ is no longer $-s(t)$. The second half of each period is not exactly the first half turned over. This happens if the wave rises a little faster than it falls.
 :::
 
 ## Sampled data
@@ -233,7 +233,7 @@ The signal is even, so only the $a_n$ remain. For $a_n$, integrate $t^2\cos nt$ 
 
 (b) $\cos A\cos B = \tfrac{1}{2}\left[\cos(A - B) + \cos(A + B)\right]$. For $m \ne n$ the numbers $\lvert m - n\rvert$ and $m + n$ are from 1 to 9, so by (a) both sums are zero. For $m = n$ the first term is $\tfrac{1}{2}$ at each sample, 6 in all, and the second sum is zero because $2n \le 10$.
 
-(c) $2\pi \times 7t_k = 2\pi \times 12t_k - 2\pi \times 5t_k$, and $2\pi \times 12t_k = 2\pi k - \pi$. So $\cos(2\pi \times 7t_k) = \cos(-\pi - 2\pi \times 5t_k) = -\cos(2\pi \times 5t_k)$. A record with 12 samples a year cannot tell a harmonic 7 from a harmonic 5. Any harmonic 7 in the air would show up in $a_5$. This is aliasing, and M2, Chapter 9 treats it.
+(c) $2\pi \times 7t_k = 2\pi \times 12t_k - 2\pi \times 5t_k$, and $2\pi \times 12t_k = 2\pi k - \pi$. So $\cos(2\pi \times 7t_k) = \cos(-\pi - 2\pi \times 5t_k) = -\cos(2\pi \times 5t_k)$. A record with 12 samples a year cannot tell a harmonic 7 from a harmonic 5. Any harmonic 7 in the air would show up in $a_5$. This is aliasing, which you meet in M2, Chapter 9.
 :::
 
 ::: answer exr:fsr-co2-quadratic

@@ -1,0 +1,9 @@
+# The labels of figs/F4/f4-04-opening.py in Vietnamese.
+'(a)~the tap': '(a)~cú gõ'
+'(b)~the force of the tap': '(b)~lực của cú gõ'
+'(c)~the ring, over one second': '(c)~tiếng ngân trong một giây'
+'(d)~its first five milliseconds': '(d)~năm mili giây đầu'
+'pencil': 'bút chì'
+'phone': 'điện thoại'
+'glass': 'ly'
+'(a) A sketch of a wine glass on its stem, with the point of a pencil touching its rim and a phone a short way off. (b) A graph of the force of the tap against time in milliseconds: a single hump shaped as half a sine, rising from 0 to about 157 newtons and back to 0 within 0.1 milliseconds. (c) A graph of the ring over one second: a shaded band between two curves that start at plus and minus 1 and close in towards 0, falling by e in 0.4 seconds. (d) A graph of the first 5 milliseconds of the ring: a sine wave of 880 hertz with about four and a half cycles, its height slowly falling.': '(a) Hình phác chiếc ly rượu vang trên chân ly, với đầu bút chì chạm vào miệng ly và chiếc điện thoại đặt gần đó. (b) Đồ thị lực của cú gõ theo thời gian tính bằng mili giây: một bướu dạng nửa hình sin, tăng từ 0 lên khoảng 157 niutơn rồi về 0 trong 0,1 mili giây. (c) Đồ thị tiếng ngân trong một giây: một dải tô bóng giữa hai đường bắt đầu tại cộng và trừ 1 rồi khép dần về 0, giảm e lần sau 0,4 giây. (d) Đồ thị 5 mili giây đầu của tiếng ngân: sóng sin 880 héc với khoảng bốn chu kì rưỡi, độ cao giảm chậm.'

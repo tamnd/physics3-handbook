@@ -2,11 +2,11 @@
 title: Projectiles in air
 ---
 
-Throw a table tennis ball at $\qty{20}{m/s}$ and 45°. The formula of @der:projectile-range says that it lands $\qty{40.8}{m}$ away, but it lands less than $\qty{10}{m}$ away. The air pushes on every body that moves through it, and for a light ball this push is larger than its weight. This section adds the air to the model of @sec:projectiles. We solve one law of the air exactly and solve a second law with a computer. Then we see what the air does to the shape of the path and to the best angle.
+Throw a table tennis ball at $\qty{20}{m/s}$ and 45°. The formula of @der:projectile-range says that it lands $\qty{40.8}{m}$ away, but it lands less than $\qty{10}{m}$ away. The air pushes on every body that moves through it, and for a light ball at this speed the push is larger than its weight. This section adds the air to the model of @sec:projectiles. We solve one law of the air exactly and solve a second law with a computer. Then we see what the air does to the shape of the path and to the best angle.
 
 ## A model of the air {#sec:drag-model}
 
-The air pushes on a moving body in the direction opposite to its velocity. Chapter 3 calls such a push a force, and Chapter 4 studies the drag force in detail. Here we need only the acceleration that the air gives to the body. Two simple laws describe it well in two different ranges of size and speed.
+Ride a bicycle fast on a day with no wind, and you feel the air push you back. The push is opposite to your velocity, and it grows with your speed. Chapter 3 calls such a push a force, and Chapter 4 studies the drag force in detail. Here we need only the acceleration that the air gives to the body. Two simple laws describe it well in two different ranges of size and speed.
 
 ::: model mod:air-drag (Linear and quadratic drag)
 A body moves through still air with the velocity $\mathbf{v}$ and the speed $v$. Its acceleration is $\mathbf{g}$ plus a part from the air that points opposite to $\mathbf{v}$. The size of this part grows with the speed, in one of two ways:
@@ -34,7 +34,7 @@ A football has a mass of $\qty{410}{g}$ to $\qty{450}{g}$ and a circumference of
 
 ## Linear drag: an exact solution {#sec:linear-drag}
 
-Under linear drag the two components of @eq:drag-laws are $a_x = -(g/v_t)\,v_x$ and $a_y = -g - (g/v_t)\,v_y$. Each contains only its own component of the velocity, so the components still do not affect each other, as in @sec:independent-components.
+Under linear drag the two components of @eq:drag-laws are $a_x = -(g/v_t)\,v_x$ and $a_y = -g - (g/v_t)\,v_y$. Each contains only its own component of the velocity, so the components still do not affect each other, as in @sec:independent-components. That is why we can solve this law exactly.
 
 ::: derivation der:linear-drag-path (The path under linear drag)
 The body leaves the origin at $t = 0$ with the velocity components $v_{0x} = v_0\cos\theta$ and $v_{0y} = v_0\sin\theta$. The equation $\dot{v}_x = -(g/v_t)\,v_x$ says that $v_x$ changes at a rate proportional to itself. Its solution is $v_x = v_{0x}\,e^{-gt/v_t}$ (math3:N1, Chapter 17). For the vertical part, put $u = v_y + v_t$. Then $\dot{u} = \dot{v}_y = -g - (g/v_t)\,v_y = -(g/v_t)\,u$, so $u = (v_{0y} + v_t)\,e^{-gt/v_t}$. Integrate once more from $x = y = 0$:
@@ -48,7 +48,7 @@ The path follows when you take $t$ from $x(t)$ and put it into $y(t)$:
 
 $$ y = \frac{v_{0y} + v_t}{v_{0x}}\,x + \frac{v_t^2}{g}\ln\!\left(1 - \frac{g x}{v_{0x}v_t}\right). $$ {#eq:linear-drag-path}
 
-For weak drag, expand the logarithm as $\ln(1 - w) = -w - w^2/2 - w^3/3 - \dotsb$. The first two terms give the parabola @eq:projectile-path again. The third term adds $-g^2x^3/(3v_{0x}^3 v_t)$, which pulls the path down more and more as $x$ grows. If you put this term into the condition $y(R) = 0$, the range becomes
+In this form the parabola is hard to see. For weak drag, expand the logarithm as $\ln(1 - w) = -w - w^2/2 - w^3/3 - \dotsb$. The first two terms give the parabola @eq:projectile-path again. The third term adds $-g^2x^3/(3v_{0x}^3 v_t)$, which pulls the path down more and more as $x$ grows. If you put this term into the condition $y(R) = 0$, the range becomes
 
 $$ R \approx \frac{v_0^2\sin 2\theta}{g}\left(1 - \frac{4 v_0\sin\theta}{3 v_t}\right). $$ {#eq:linear-drag-range}
 
@@ -66,7 +66,7 @@ $$ a_x = -\frac{g}{v_t^2}\,v\,v_x, \qquad a_y = -g - \frac{g}{v_t^2}\,v\,v_y, \q
 
 Each component now contains the speed $v$, and $v$ contains both components. The horizontal motion depends on the vertical motion, and the result of @sec:independent-components fails. These equations have no solution in terms of the usual functions, so we solve them with a computer.
 
-The state of the ball is the four numbers $(x, y, v_x, v_y)$, and @eq:quadratic-drag-components gives their rates of change. A numerical method moves the state forward in small time steps $\Delta t$. Our figures use the fourth-order [Runge-Kutta method]{.idx} with $\Delta t = \qty{1}{ms}$ (math3:N1, Chapter 13). We test it in two ways. With no drag, it gives the parabola of @eq:projectile-path to \qty{1e-6}{m}. When we halve the step, the range of the table tennis ball changes by only \qty{2e-7}{m}. @fig:quadratic-drag-paths shows the paths for three terminal speeds.
+The state of the ball is the four numbers $(x, y, v_x, v_y)$, and @eq:quadratic-drag-components gives their rates of change. A numerical method moves the state forward in small time steps $\Delta t$. Our figures use the fourth-order [Runge-Kutta method]{.idx} with $\Delta t = \qty{1}{ms}$ (math3:N1, Chapter 13). A computer also gives numbers when the program is wrong, so we test it in two ways. With no drag, it gives the parabola of @eq:projectile-path to \qty{1e-6}{m}. When we halve the step, the range of the table tennis ball changes by only \qty{2e-7}{m}. @fig:quadratic-drag-paths shows the paths for three terminal speeds.
 
 ::: figure fig:quadratic-drag-paths {fig=m1-02-quadratic-drag-paths interactive=quadratic-drag-paths width=0.9}
 Paths under quadratic drag at $\qty{20}{m/s}$ and 45°, and in vacuum (dashed). The terminal speeds are $\qty{32.4}{m/s}$ (a golf ball), $\qty{16}{m/s}$ and $\qty{8.4}{m/s}$ (a table tennis ball). A dot marks the top of each path. As the drag grows, the top moves to a larger fraction of the range, from 53 to 62 percent, and the fall becomes steeper.

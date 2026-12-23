@@ -214,7 +214,7 @@ $$ X = kI = \frac{k\mathcal{E}A/\rho}{rA/\rho + x} . $$
 ::: solution exr:cur-meter-design
 (a) Khi lệch hết thang đo, cuộn dây nhận $\qty{1.0}{mA}$ và có hiệu điện thế $\qty{1.0e-3}{A} \times \qty{50}{Ω} = \qty{0.050}{V}$. Điện trở mắc song song có cùng hiệu điện thế và phải nhận phần dòng điện còn lại, $\qty{0.999}{A}$. Vậy nó bằng $\qty{0.050}{V}/\qty{0.999}{A} = \qty{0.050}{Ω}$.
 
-(b) Khi lệch hết thang đo, cường độ dòng điện là $\qty{1.0}{mA}$ ứng với $\qty{10}{V}$, nên điện trở tổng cộng là $\qty{10}{V}/\qty{1.0e-3}{A} = \qty{10.0}{kΩ}$, và điện trở mắc nối tiếp là $\qty{10.0}{kΩ} - \qty{50}{Ω} = \qty{9.95}{kΩ}$.
+(b) Khi lệch hết thang đo, cường độ dòng điện là $\qty{1.0}{mA}$ ứng với $\qty{10}{V}$, nên điện trở tổng là $\qty{10}{V}/\qty{1.0e-3}{A} = \qty{10.0}{kΩ}$, và điện trở mắc nối tiếp là $\qty{10.0}{kΩ} - \qty{50}{Ω} = \qty{9.95}{kΩ}$.
 
 (c) Ampe kế gồm $\qty{50}{Ω}$ và $\qty{0.050}{Ω}$ mắc song song, tức là $\qty{0.050}{Ω}$. Giá trị này nhỏ, nên dụng cụ đo làm thay đổi rất ít dòng điện của một nhánh. Vôn kế có $\qty{10.0}{kΩ}$. Giá trị này lớn so với phần lớn các điện trở của một mạch, nên nó lấy rất ít dòng điện. Một đồng hồ số $\qty{10}{MΩ}$ tốt hơn một nghìn lần.
 :::
@@ -246,7 +246,7 @@ Với các suất điện động tính bằng vôn và các điện trở tính
 
 (b) Khi không có bóng đèn, chỉ còn một mạch vòng, với hai suất điện động ngược nhau: $I = (\qty{1.60}{V} - \qty{1.45}{V})/(\qty{0.20}{Ω} + \qty{0.80}{Ω}) = \qty{0.15}{A}$. Các điện trở trong nhận $I^2(r_1 + r_2) = \qty{0.023}{W}$. Pin mới cung cấp $\mathcal{E}_1I = \qty{0.24}{W}$, và pin cũ nhận $\mathcal{E}_2I = \qty{0.22}{W}$, phần này chỉ làm nó nóng lên, vì một pin khô không thể nạp điện được.
 
-(c) Pin cũ không góp thêm gì cho bóng đèn và làm cạn pin mới ngay cả khi đèn pin đã tắt. Với $\qty{0.15}{A}$, một pin AA mới có khoảng $\qty{2.5}{A h}$ sẽ hết điện trong chưa tới một ngày, và một pin khô bị ép nhận dòng điện có thể bị chảy nước.
+(c) Pin cũ không góp thêm gì cho bóng đèn và làm cạn pin mới ngay cả khi đèn pin đã tắt. Với $\qty{0.15}{A}$, một pin AA mới có khoảng $\qty{2.5}{A h}$ sẽ hết điện trong chưa tới một ngày, và một pin khô bị ép nhận dòng điện có thể bị chảy dịch.
 :::
 
 ## Mạch RC

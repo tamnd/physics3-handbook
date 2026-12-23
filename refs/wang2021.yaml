@@ -1,0 +1,13 @@
+key: wang2021
+type: article
+authors: [Meng Wang, W. J. Huang, F. G. Kondev, G. Audi, S. Naimi]
+title: "The AME 2020 atomic mass evaluation (II). Tables, graphs and references"
+journal: Chinese Physics C
+volume: 45
+number: 3
+year: 2021
+pages: "030003"
+doi: 10.1088/1674-1137/abddaf
+url: https://doi.org/10.1088/1674-1137/abddaf
+open: true
+note: The tables of AME2020, the atomic mass evaluation of 2020, with the mass excess and the binding energy per nucleon of every known nuclide. Open access under CC BY 3.0. A1 Chapter 9 uses the electronic table mass_1.mas20 through data/A1/binding-energy for the curve of binding energy (62Ni 8794.56 keV, 56Fe 8790.36 keV per nucleon).

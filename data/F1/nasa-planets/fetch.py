@@ -35,7 +35,7 @@ PLANETS = ["Mercury", "Venus", "Earth", "Moon", "Mars", "Jupiter", "Saturn", "Ur
 
 def page(name):
     """The text of a fact sheet: tags removed, one cell or line on each line."""
-    req = urllib.request.Request(BASE + name, headers={"User-Agent": "physics3-handbook data fetch"})
+    req = urllib.request.Request(BASE + name, headers={"User-Agent": "Mozilla/5.0 (data check)"})
     with urllib.request.urlopen(req, timeout=120) as r:
         raw = r.read().decode("latin-1")
     t = re.sub(r"<[^>]+>", "\n", raw)

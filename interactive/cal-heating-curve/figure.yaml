@@ -1,0 +1,86 @@
+# T1, chapter 4, fig:cal-heating-curve. A mass m of ice from theta0 on a heater of 2.0 kW, with no heat lost: the
+# ice warms (2100 J/(kg K)), melts (334 kJ/kg), the water warms (4186 J/(kg K)) and boils (2256 kJ/kg). At the start
+# values, 1.0 kg from -20 °C at t = 1600 s, it is the still picture figs/T1/t1-04-heating-curve.py: the stages end at
+# 21, 188, 397 and 1525 s. The time t moves the dot along the curve.
+inputs:
+  - key: t
+    label:
+      en: "Time on the heater, <var>t</var> (s)"
+      vi: "Thời gian trên bếp, <var>t</var> (s)"
+    min: 0
+    max: 2400
+    step: 1
+    start: 1600
+  - key: m
+    label:
+      en: "Mass of the ice, <var>m</var> (kg)"
+      vi: "Khối lượng nước đá, <var>m</var> (kg)"
+    min: 0.5
+    max: 1.5
+    step: 0.1
+    start: 1
+  - key: theta0
+    label:
+      en: "Temperature of the ice at the start (°C)"
+      vi: "Nhiệt độ ban đầu của nước đá (°C)"
+    min: -40
+    max: -5
+    step: 1
+    start: -20
+readout:
+  - key: theta
+    label:
+      en: "Temperature, <var>θ</var>"
+      vi: "Nhiệt độ, <var>θ</var>"
+    unit: "°C"
+    digits: 1
+  - key: q
+    label:
+      en: "Heat given so far, <var>Q</var>"
+      vi: "Nhiệt lượng đã nhận, <var>Q</var>"
+    unit: "kJ"
+    digits: 0
+  - key: ice
+    label:
+      en: "Ice left"
+      vi: "Nước đá còn lại"
+    unit: "kg"
+    digits: 2
+  - key: steam
+    label:
+      en: "Steam made"
+      vi: "Hơi nước đã tạo ra"
+    unit: "kg"
+    digits: 2
+say:
+  ice-warms:
+    en: "The heat warms the ice, which needs only 2.1 kJ for each kelvin of each kilogram. The ice reaches 0 °C at {t1} s."
+    vi: "Nhiệt lượng làm nóng nước đá, cần 2,1 kJ cho mỗi kelvin của mỗi kilôgam. Nước đá tới 0 °C lúc {t1} s."
+  melting:
+    en: "The temperature stays at 0 °C while the ice melts. {ice} kg of ice is left, and the last of it melts at {t2} s."
+    vi: "Nhiệt độ đứng yên ở 0 °C trong khi nước đá nóng chảy. Còn {ice} kg nước đá, và phần cuối cùng tan hết lúc {t2} s."
+  water-warms:
+    en: "All the ice has melted, and the water warms, more slowly than the ice did. It reaches 100 °C at {t3} s."
+    vi: "Nước đá đã tan hết, và nước nóng lên, chậm hơn nước đá lúc trước. Nước tới 100 °C lúc {t3} s."
+  boiling:
+    en: "The temperature stays at 100 °C while the water boils. {steam} kg is steam so far, and the last water boils away at {t4} s."
+    vi: "Nhiệt độ đứng yên ở 100 °C trong khi nước sôi. Đã có {steam} kg hóa hơi, và chỗ nước cuối cùng hóa hơi hết lúc {t4} s."
+  steam:
+    en: "All the water has turned to steam, at {t4} s. The model stops here: the boiling took the longest part of the time."
+    vi: "Toàn bộ nước đã hóa hơi, lúc {t4} s. Mô hình dừng ở đây: quá trình sôi chiếm phần thời gian dài nhất."
+checks:
+  # the still picture: the stages end at 21, 188, 397 and 1525 s, and the heater has given 3050.6 kJ
+  - in: {}
+    out: {theta: 100, ice: 0, steam: 1, q: 3050.6, t1: 21, t2: 188, t3: 397, t4: 1525, say: steam}
+  # at 10 s the ice is at -20 + 20000/2100 = -10.48 °C
+  - in: {t: 10}
+    out: {theta: -10.476190476190476, ice: 1, say: ice-warms}
+  # at 100 s, 200 kJ: 42 kJ warmed the ice and 158 kJ melted 0.473 kg of it
+  - in: {t: 100}
+    out: {theta: 0, ice: 0.5269461077844312, say: melting}
+  # at 300 s the water has 224 kJ more than at 0 °C: 53.5 °C
+  - in: {t: 300}
+    out: {theta: 53.51170568561873, steam: 0, say: water-warms}
+  # at 1000 s, 1205.4 kJ of boiling has made 0.534 kg of steam
+  - in: {t: 1000}
+    out: {theta: 100, steam: 0.5343085106382979, say: boiling}

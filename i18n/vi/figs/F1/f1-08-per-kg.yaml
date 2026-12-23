@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-08-per-kg.py in Vietnamese.
+'$m$ (kg)': '$m$ (kg)'
+'$P/m$ (W/kg)': '$P/m$ (W/kg)'
+'shrew': 'chuột chù'
+'elephant': 'voi'
+'A graph on log axes of the power per kilogram in watts per kilogram, from 0.1 to 100 up, against the mass m in kilograms, from 0.001 to 10 000 across. About four hundred grey dots form a band that falls from about 20 at a few grams to about 0.6 at a few tonnes, with a straight line in the accent through it. A dashed grey line runs close to the accent line. Two black dots on the dashed line are marked shrew, at 0.01 kg, and elephant, at 5000 kg.': 'Đồ thị trên các trục logarit của công suất trên mỗi kilôgam tính bằng oát trên kilôgam, từ 0,1 đến 100 theo chiều dọc, theo khối lượng m tính bằng kilôgam, từ 0,001 đến 10 000 theo chiều ngang. Khoảng bốn trăm chấm xám tạo thành một dải đi xuống từ khoảng 20 ở vài gam đến khoảng 0,6 ở vài tấn, với một đường thẳng màu nhấn chạy qua. Một đường nét đứt màu xám chạy sát đường màu nhấn. Hai chấm đen trên đường nét đứt được ghi chuột chù, tại 0,01 kg, và voi, tại 5000 kg.'

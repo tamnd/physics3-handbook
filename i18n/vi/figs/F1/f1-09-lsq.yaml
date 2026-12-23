@@ -1,0 +1,10 @@
+# The labels of figs/F1/f1-09-lsq.py in Vietnamese.
+'$P$ (W)': '$P$ (W)'
+'$m$ (kg)': '$m$ (kg)'
+'residual': 'phần dư'
+'mouse': 'chuột nhắt'
+'rat': 'chuột cống'
+'rabbit': 'thỏ'
+'person': 'người'
+'cow': 'bò'
+'Two graphs, one above the other, with the mass m in kilograms on a log axis from 0.01 to 1000 across. The upper graph has the power P in watts on a log axis from 0.1 to 1000. Five dots, marked mouse, rat, rabbit, person and cow, rise from about 0.3 W at 0.02 kg to about 300 W at 350 kg. A straight line in the accent passes close to all five. The lower graph has the residual from minus 0.06 to 0.06, with a line in the accent at zero and dashed grey lines at about plus and minus 0.04. The five dots lie at about plus 0.02, minus 0.01, minus 0.02, minus 0.04 and plus 0.04, from left to right.': 'Hai đồ thị, một ở trên và một ở dưới, với khối lượng m tính bằng kilôgam trên trục logarit từ 0,01 đến 1000 theo chiều ngang. Đồ thị trên có công suất P tính bằng oát trên trục logarit từ 0,1 đến 1000. Năm chấm, đánh dấu chuột nhắt, chuột cống, thỏ, người và bò, đi lên từ khoảng 0,3 W tại 0,02 kg đến khoảng 300 W tại 350 kg. Một đường thẳng màu nhấn đi gần cả năm chấm. Đồ thị dưới có phần dư từ âm 0,06 đến 0,06, với một đường màu nhấn tại không và các đường xám nét đứt tại khoảng cộng và âm 0,04. Năm chấm nằm tại khoảng cộng 0,02, âm 0,01, âm 0,02, âm 0,04 và cộng 0,04, từ trái sang phải.'

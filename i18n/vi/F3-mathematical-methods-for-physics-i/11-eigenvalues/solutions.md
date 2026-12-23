@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/11-eigenvalues/solutions.md
-source_hash: "2d3ad5bc"
+source_hash: "73c8dadb"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,8 +41,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:eig-molecules
-1. Khối tâm dời một đoạn $(m_\mathrm{O} \cdot 1 + m_\mathrm{C} \cdot (-2m_\mathrm{O}/m_\mathrm{C}) + m_\mathrm{O} \cdot 1)/M = 0$.
-2. Một độ dời của cả phân tử không kéo giãn liên kết nào, nên nó không tốn năng lượng. Khi đó mỗi hàng của $\mathsf{K}$ có tổng bằng không, và $\mathsf{K}(1, 1, \dots, 1) = \mathbf{0}$.
+1. Khối tâm dịch chuyển một đoạn $(m_\mathrm{O} \cdot 1 + m_\mathrm{C} \cdot (-2m_\mathrm{O}/m_\mathrm{C}) + m_\mathrm{O} \cdot 1)/M = 0$.
+2. Một độ dịch chuyển của cả phân tử không kéo giãn liên kết nào, nên nó không tốn năng lượng. Khi đó mỗi hàng của $\mathsf{K}$ có tổng bằng không, và $\mathsf{K}(1, 1, \dots, 1) = \mathbf{0}$.
 3. $\mathbf{L} = \omega(-0{,}0150; 0{,}0300)$ tính bằng \unit{kg m^2}, hợp với $\boldsymbol{\omega}$ một góc $\arctan(0{,}0150/0{,}0300) = 26{,}6^\circ$.
 :::
 
@@ -61,9 +61,9 @@ reviewed_by: ""
 ::: solution exr:eig-shear
 (a) Vết là 2 và định thức là 1, nên @eq:eig-char2 cho $\lambda^2 - 2\lambda + 1 = (\lambda - 1)^2 = 0$.
 
-(b) $\mathsf{S} - \mathsf{I}$ có các hàng $(0; 0{,}5)$ và $(0, 0)$, nên $0{,}5\,v_y = 0$, và mọi vectơ riêng đều có $v_y = 0$. Hướng duy nhất vẫn nằm trên đường của nó là trục $x$.
+(b) $\mathsf{S} - \mathsf{I}$ có các hàng $(0; 0{,}5)$ và $(0, 0)$, nên $0{,}5\,v_y = 0$, và mọi vectơ riêng đều có $v_y = 0$. Phương duy nhất không bị đổi là phương của trục $x$.
 
-(c) Phép trượt dời mỗi điểm sang phải một đoạn bằng nửa độ cao của nó và giữ nguyên độ cao. Một vectơ có $v_y \ne 0$ giữ nguyên độ cao và dài thêm theo $x$, nên nó nghiêng về phía trục $x$. Chỉ các vectơ có $v_y = 0$ là không bị nghiêng. Một ma trận 2 nhân 2 có trị riêng kép và chỉ một hướng vectơ riêng thì không đối xứng. @sec:eig-symmetric chỉ bảo đảm hai hướng vuông góc với nhau cho các ma trận đối xứng, mà $\mathsf{S}$ thì không đối xứng.
+(c) Phép trượt dời mỗi điểm theo phương ngang một đoạn bằng nửa độ cao của nó và giữ nguyên độ cao. Ngọn của một vectơ có $v_y \ne 0$ dịch ngang mà không lên xuống, nên vectơ bị nghiêng đi. Chỉ các vectơ có $v_y = 0$ là không bị nghiêng. Một ma trận 2 × 2 có trị riêng kép và chỉ một phương vectơ riêng thì không đối xứng. @sec:eig-symmetric chỉ bảo đảm hai phương vuông góc với nhau cho các ma trận đối xứng, mà $\mathsf{S}$ thì không đối xứng.
 :::
 
 ::: answer exr:eig-rotation-3d
@@ -71,7 +71,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:eig-rotation-3d
-(a) $\mathsf{R}_z(\theta)$ giữ trục $z$ ở nguyên chỗ, nên $\mathsf{R}_z(0, 0, 1) = (0, 0, 1)$ và $\lambda = 1$. Hai trị riêng còn lại đến từ khối 2 nhân 2 của phép quay trong mặt phẳng $xy$, chính là $\mathsf{R}(\theta)$ của @eq:eig-rotation: $\mathrm{e}^{\pm i\theta}$.
+(a) $\mathsf{R}_z(\theta)$ giữ trục $z$ ở nguyên chỗ, nên $\mathsf{R}_z(0, 0, 1) = (0, 0, 1)$ và $\lambda = 1$. Hai trị riêng còn lại là của khối 2 × 2 ứng với phép quay trong mặt phẳng $xy$, chính là $\mathsf{R}(\theta)$ của @eq:eig-rotation: $\mathrm{e}^{\pm i\theta}$.
 
 (b) Ma trận đưa $(x, y, z)$ thành $(z, x, y)$. Để kết quả này bằng $(x, y, z)$, ta cần $x = y = z$, nên trục quay nằm dọc theo $(1, 1, 1)$.
 
@@ -91,7 +91,7 @@ $$ (2 - \lambda)\big[(2 - \lambda)^2 - 1\big] + 1 \times \big[-(2 - \lambda)\big
 
 (c) $\omega = \sqrt{\lambda k/m}$: $\sqrt{0{,}586} = 0{,}765$, $\sqrt{2} = 1{,}414$ và $\sqrt{3{,}414} = 1{,}848$. Vết là 6, và $0{,}586 + 2 + 3{,}414 = 6$. Định thức là $2(4 - 1) - 2 = 4$, và $(2 - \sqrt{2})(2 + \sqrt{2}) \times 2 = 2 \times 2 = 4$.
 
-(d) Trong mode $(1, 0, -1)$. Hai vật ở hai đầu dời ngược chiều nhau những đoạn bằng nhau, nên hai lò xo nối với vật ở giữa cùng bị kéo giãn hoặc cùng bị nén một lượng như nhau, và lực của chúng lên vật này triệt tiêu nhau.
+(d) Trong mode $(1, 0, -1)$. Hai vật ở hai đầu dịch chuyển ngược chiều nhau những đoạn bằng nhau. Vì thế hai lò xo nối với vật ở giữa cùng bị kéo giãn hoặc cùng bị nén một lượng như nhau, và hai lực của chúng lên vật này triệt tiêu nhau.
 :::
 
 ::: answer exr:eig-unequal-carts
@@ -101,7 +101,7 @@ $$ (2 - \lambda)\big[(2 - \lambda)^2 - 1\big] + 1 \times \big[-(2 - \lambda)\big
 ::: solution exr:eig-unequal-carts
 (a) $\mathsf{K} - \omega^2\mathsf{M}$ có các hàng $(2k - m\omega^2,\ -k)$ và $(-k,\ 2k - 2m\omega^2)$. Định thức của nó chia cho $k^2$ là $(2 - u)(2 - 2u) - 1 = 2u^2 - 6u + 3$. Các nghiệm là $u = (3 \mp \sqrt{3})/2 = 0{,}634$ và 2,366. Với $k/m = \qty{40}{s^-2}$, $\omega = \sqrt{40u}$ cho \qty{5.04}{rad/s} và \qty{9.73}{rad/s}.
 
-(b) Hàng thứ nhất cho $x_2 = (2 - u)\,x_1$: $(1; 1{,}366)$ và $(1; -0{,}366)$. Trong mode chậm, xe nặng dời nhiều hơn. Tích vô hướng là $1 - 0{,}500 = 0{,}500$, khác không: các dạng mode không vuông góc với nhau.
+(b) Hàng thứ nhất cho $x_2 = (2 - u)\,x_1$: $(1; 1{,}366)$ và $(1; -0{,}366)$. Trong mode chậm, xe nặng dịch chuyển nhiều hơn. Tích vô hướng là $1 - 0{,}500 = 0{,}500$, khác không: các dạng mode không vuông góc với nhau.
 
 (c) $\mathbf{a}_1^\mathsf{T}\mathsf{M}\,\mathbf{a}_2 = m \times 1 \times 1 + 2m \times 1{,}366 \times (-0{,}366) = m(1 - 1{,}000) = 0$. Chính xác thì $1{,}366 \times 0{,}366 = (\sqrt{3} + 1)(\sqrt{3} - 1)/4 = \tfrac{1}{2}$.
 :::
@@ -165,7 +165,7 @@ Dải phổ đo được nằm tại \qty{2284.5}{cm^-1}, cao hơn \qty{2.5}{cm^
 :::
 
 ::: solution exr:eig-go-tower
-Hàm `Jacobi` của `examples/F3/towermodes` quét qua các phần tử ngoài đường chéo. Với mỗi phần tử $b_{pq}$, nó quay mặt phẳng của các trục $p$ và $q$ một góc sao cho phần tử đó bằng không, theo bước dưới đây, và nó dừng khi mọi phần tử ngoài đường chéo đều nhỏ hơn $10^{-14}$ lần phần tử lớn nhất. Một phép quay làm hỏng các số không đã tạo ra trước đó, nhưng mỗi lượt quét làm chúng nhỏ đi, và vài lượt quét là đủ: bốn lượt với tòa tháp ba tầng, sáu lượt với tòa tháp mười tầng. Các cột của `v` tích lũy các phép quay, nên cuối cùng chúng trở thành các dạng mode.
+Hàm `Jacobi` của `examples/F3/towermodes` quét qua các phần tử ngoài đường chéo. Với mỗi phần tử $b_{pq}$, nó quay mặt phẳng của các trục $p$ và $q$ một góc sao cho phần tử đó bằng không, theo bước dưới đây. Nó dừng khi mọi phần tử ngoài đường chéo đều nhỏ hơn $10^{-14}$ lần phần tử lớn nhất. Một phép quay làm hỏng các số không đã tạo ra trước đó, nhưng mỗi lượt quét làm chúng nhỏ đi, và vài lượt quét là đủ: bốn lượt với tòa tháp ba tầng, sáu lượt với tòa tháp mười tầng. Các cột của `v` tích lũy các phép quay, nên cuối cùng chúng trở thành các dạng mode.
 
 ```go file=examples/F3/towermodes/towermodes.go region=rotate
 // The angle that sets b[p][q] to zero: tan 2t = 2 b_pq / (b_qq - b_pp).
@@ -189,7 +189,7 @@ for k := 0; k < n; k++ {
 
 (b) Với mười tầng, ba tần số thấp nhất là 1,50; 4,48 và \qty{7.35}{Hz}, nên $f_2/f_1 = 2{,}98$ và $f_3/f_1 = 4{,}89$.
 
-(c) Các tỉ số của tòa tháp mười tầng gần với $3$ và $5$. Một bức tường biến dạng do cắt là giới hạn của một tòa tháp có rất nhiều tầng mỏng. Các mode thấp nhất của một tòa tháp nhiều tầng biến đổi chậm từ tầng này sang tầng khác, nên chúng không nhận ra rằng khối lượng tập trung thành từng khối riêng. Với ba tầng, mode thứ hai và mode thứ ba đổi dấu từ tầng này sang tầng kế tiếp, việc khối lượng tập trung thành khối trở nên quan trọng, và các tỉ số giảm xuống 2,80 và 4,05.
+(c) Các tỉ số của tòa tháp mười tầng gần với $3$ và $5$. Một bức tường biến dạng do cắt là giới hạn của một tòa tháp có rất nhiều tầng mỏng. Các mode thấp nhất của một tòa tháp nhiều tầng biến đổi chậm từ tầng này sang tầng khác, nên chúng không nhận ra rằng khối lượng tập trung thành từng khối riêng. Với ba tầng, mode thứ hai và mode thứ ba thay đổi nhiều từ tầng này sang tầng kế tiếp. Khi đó việc khối lượng tập trung thành khối trở nên quan trọng, và các tỉ số giảm xuống 2,80 và 4,05.
 :::
 
 ## Thực hành tòa tháp
@@ -207,7 +207,7 @@ for k := 0; k < n; k++ {
 :::
 
 ::: solution exr:eig-lab-ratios
-(a) $\mathsf{K}$ trở thành $s\mathsf{K}$ và $\mathsf{M}$ trở thành $\mu\mathsf{M}$, nên $s\mathsf{K}\mathbf{a} = \omega'^2\mu\mathsf{M}\mathbf{a}$ đúng với các dạng mode cũ, với $\omega'^2 = (s/\mu)\,\omega^2$. Mọi tần số được nhân với $\sqrt{s/\mu}$, và hệ số này bị triệt tiêu trong một tỉ số. (b) Các độ dời tầng cột lớn hơn \qty{2}{\%}, nên mỗi $k = F/d$ nhỏ hơn \qty{2}{\%}, $s = 0{,}98$. Các tần số của mô hình giảm \qty{1}{\%}, khoảng $\sqrt{0{,}98} = 0{,}990$; các tỉ số không đổi. (c) Chương trình cho:
+(a) $\mathsf{K}$ trở thành $s\mathsf{K}$ và $\mathsf{M}$ trở thành $\mu\mathsf{M}$, nên $s\mathsf{K}\mathbf{a} = \omega'^2\mu\mathsf{M}\mathbf{a}$ đúng với các dạng mode cũ, với $\omega'^2 = (s/\mu)\,\omega^2$. Mọi tần số được nhân với $\sqrt{s/\mu}$, và hệ số này bị triệt tiêu trong một tỉ số. (b) Các độ dịch chuyển tầng cột lớn hơn \qty{2}{\%}, nên mỗi $k = F/d$ nhỏ hơn \qty{2}{\%}, $s = 0{,}98$. Các tần số của mô hình giảm \qty{1}{\%}, khoảng $\sqrt{0{,}98} = 0{,}990$; các tỉ số không đổi. (c) Chương trình cho:
 
 | Tầng cột cứng | $f_1$ (Hz) | $f_2/f_1$ | $f_3/f_1$ |
 | --- | --- | --- | --- |
@@ -220,9 +220,9 @@ Mỗi lựa chọn làm các tỉ số dịch đi từ 0,8 đến \qty{2.0}{\%},
 :::
 
 ::: answer exr:eig-lab-shape
-(a) $(0{,}439, 0{,}802, 1)$ và $(0{,}775, 1, 0{,}463)$. (b) Từ pha của mỗi tầng tại đỉnh của mode 3. (c) Cửa sổ nhân mọi tầng với cùng một hệ số.
+(a) $(0{,}439; 0{,}802; 1)$ và $(0{,}775; 1; 0{,}463)$. (b) Từ pha của mỗi tầng tại đỉnh của mode 3. (c) Cửa sổ nhân mọi tầng với cùng một hệ số.
 :::
 
 ::: solution exr:eig-lab-shape
-(a) Mode 1: $(765{,}2, 1396{,}6, 1742{,}3)/1742{,}3 = (0{,}439, 0{,}802, 1)$, so với $(0{,}445, 0{,}802, 1)$. Mode 3: $(50{,}5, 65{,}2, 30{,}2)/65{,}2 = (0{,}775, 1, 0{,}463)$, so với $(0{,}802, 1, 0{,}445)$ cho độ lớn các thành phần của $\mathbf{a}_3$. Các dạng mode khớp nhau tới khoảng 0,03; mode 3 kém chắc chắn hơn, vì các đỉnh của nó nhỏ, từ 30 đến \qty{65}{\mu m}, và nhiễu làm chúng dịch nhiều hơn. (b) So sánh các tầng theo thời gian. Lọc mỗi bản ghi trong một dải hẹp quanh đỉnh của mode 3, hoặc lấy pha của phép biến đổi Fourier tại đỉnh đó trên mỗi tầng: các tầng chuyển động cùng pha có cùng pha, và các tầng chuyển động ngược nhau lệch nhau nửa vòng. Tầng giữa chuyển động ngược với các tầng 1 và 3, nên $\mathbf{a}_3 = (0{,}802, -1, 0{,}445)$, sai khác một dấu. (c) Cửa sổ nhân bản ghi của mọi tầng với cùng một hàm của thời gian. Trong một mode, mọi tầng chuyển động với cùng một thừa số thời gian, nên cửa sổ làm thấp đỉnh của mode đó trên mọi tầng theo cùng một hệ số, và hệ số này bị triệt tiêu khi dạng mode được chia tỉ lệ.
+(a) Mode 1: $(765{,}2; 1396{,}6; 1742{,}3)/1742{,}3 = (0{,}439; 0{,}802; 1)$, so với $(0{,}445; 0{,}802; 1)$. Mode 3: $(50{,}5; 65{,}2; 30{,}2)/65{,}2 = (0{,}775; 1; 0{,}463)$, so với $(0{,}802; 1; 0{,}445)$ cho độ lớn các thành phần của $\mathbf{a}_3$. Các dạng mode khớp nhau tới khoảng 0,03; mode 3 kém chắc chắn hơn, vì các đỉnh của nó nhỏ, từ 30 đến \qty{65}{\mu m}, và nhiễu làm chúng dịch nhiều hơn. (b) So sánh các tầng theo thời gian. Lọc mỗi bản ghi trong một dải hẹp quanh đỉnh của mode 3, hoặc lấy pha của phép biến đổi Fourier tại đỉnh đó trên mỗi tầng. Các tầng chuyển động cùng chiều có pha bằng nhau, còn các tầng chuyển động ngược chiều lệch pha nhau nửa vòng. Tầng giữa chuyển động ngược với các tầng 1 và 3, nên $\mathbf{a}_3 = (0{,}802; -1; 0{,}445)$, sai khác một dấu. (c) Cửa sổ nhân bản ghi của mọi tầng với cùng một hàm của thời gian. Trong một mode, chuyển động của mọi tầng phụ thuộc thời gian theo cùng một hàm, nên cửa sổ làm thấp đỉnh của mode đó ở mọi tầng theo cùng một hệ số. Hệ số này triệt tiêu khi dạng mode được chia tỉ lệ.
 :::

@@ -55,7 +55,7 @@ The periodic parabola of @exr:fsr-parabola. The dots mark $t = 0$ and $t = \pi$.
 :::
 
 ::: exercise exr:fsr-clipped {level=2 kind=context}
-An amplifier can give out at most \qty{1}{V} of either sign. Its input is a sine of amplitude \qty{1.5}{V}, so the tops and the bottoms of the output are cut off, as in @fig:fsr-exr-clipped. (a) Which harmonics can the output have? Use its symmetry. (b) A computer gives $b_1 = \qty{1.171}{V}$ and $b_3 = \qty{0.176}{V}$. Find the level of the harmonic 3 in decibels. (c) A guitar player turns the input up until it clips. Why does the sound get harsher?
+An amplifier can give out at most \qty{1}{V} of either sign. Its input is a sine of amplitude \qty{1.5}{V}, so the tops and the bottoms of the output are cut off, as in @fig:fsr-exr-clipped. (a) Which harmonics can the output have? Use its symmetry. (b) A computer gives $b_1 = \qty{1.171}{V}$ and $b_3 = \qty{0.176}{V}$. Find the level of the harmonic 3 in decibels. (c) A guitar player turns the input up until the output clips. Why does the sound get harsher?
 :::
 
 ::: figure fig:fsr-exr-clipped {fig=f3-14-exr-clipped width=0.7}

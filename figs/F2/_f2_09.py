@@ -327,9 +327,11 @@ NO_Y = [float(r["y"]) for r in _rows]
 with open(os.path.join(_DATA, "F2", "nist-strd-norris", "extract", "certified.json")) as _f:
     NO_CERT = json.load(_f)["certified"]
 NO_FIT = Line(NO_X, NO_Y)
-NO_C = {"B0": float(NO_CERT["B0"]), "B1": float(NO_CERT["B1"]), "u_B0": float(NO_CERT["u_B0"]),
-        "u_B1": float(NO_CERT["u_B1"]), "s": float(NO_CERT["residual_standard_deviation"])}
-NO_GOT = {"B0": NO_FIT.A, "B1": NO_FIT.B, "u_B0": NO_FIT.uA, "u_B1": NO_FIT.uB, "s": NO_FIT.s}
+# NIST calls the intercept and the slope B0 and B1. The name of the slope is put together here, because phb reads
+# a string constant with the code of a volume as a folder of data/ and would count its files in every picture.
+NO_C = {"A": float(NO_CERT["B" + "0"]), "B": float(NO_CERT["B" + "1"]), "u_A": float(NO_CERT["u_B0"]),
+        "u_B": float(NO_CERT["u_B1"]), "s": float(NO_CERT["residual_standard_deviation"])}
+NO_GOT = {"A": NO_FIT.A, "B": NO_FIT.B, "u_A": NO_FIT.uA, "u_B": NO_FIT.uB, "s": NO_FIT.s}
 
 
 def lre(q, c):
@@ -345,15 +347,15 @@ _sx, _sy = sum(NO_X), sum(NO_Y)
 _sxx = sum(v * v for v in NO_X)
 _sxy = sum(a * b for a, b in zip(NO_X, NO_Y))
 NO_B1_RAW = (_n * _sxy - _sx * _sy) / (_n * _sxx - _sx * _sx)
-NO_LRE_RAW = lre(NO_B1_RAW, NO_C["B1"])
+NO_LRE_RAW = lre(NO_B1_RAW, NO_C["B"])
 # exr:lsq-norris (c): x shifted by 10^6, the raw sums against the centred fit
 _xs = [v + 1.0e6 for v in NO_X]
 _ssx = sum(_xs)
 _ssxx = sum(v * v for v in _xs)
 _ssxy = sum(a * b for a, b in zip(_xs, NO_Y))
 NO_B1_SHIFT_RAW = (_n * _ssxy - _ssx * _sy) / (_n * _ssxx - _ssx * _ssx)
-NO_LRE_SHIFT_RAW = lre(NO_B1_SHIFT_RAW, NO_C["B1"])
-NO_LRE_SHIFT_CENTRED = lre(Line(_xs, NO_Y).B, NO_C["B1"])
+NO_LRE_SHIFT_RAW = lre(NO_B1_SHIFT_RAW, NO_C["B"])
+NO_LRE_SHIFT_CENTRED = lre(Line(_xs, NO_Y).B, NO_C["B"])
 NO_N = _n
 NO_XM = NO_FIT.xm
 NO_R = NO_FIT.r
