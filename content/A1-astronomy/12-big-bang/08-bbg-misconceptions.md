@@ -5,7 +5,7 @@ title: Misconceptions about the Big Bang
 The name "Big Bang" was coined in 1949 by Fred Hoyle, who did not believe in the theory, and it suggests the wrong picture. Many of the common errors about the early universe come from that picture of a bomb going off. Each box below names one wrong idea, says why it fails and points to the section that settles it.
 
 ::: misconception mis:bbg-explosion (The Big Bang was an explosion at one point in space)
-"Everything flew out from one spot, and we are somewhere in the cloud of pieces." An explosion has a centre, and the pieces near the edge of the cloud would see the rest on one side only. Every galaxy sees the same Hubble law instead, with no centre and no edge, @fig:bbg-grid. The CMB is the same in every direction to one part in 100 000, @sec:bbg-cmb, which a cloud with an edge could not give. The Big Bang happened everywhere at once: space itself was dense and hot at every place, @fig:bbg-explosion.
+"Everything flew out from one spot, and we are somewhere in the cloud of pieces." An explosion has a centre, and pieces near the edge would see the rest on one side only. Every galaxy sees the same Hubble law instead, with no centre and no edge, @fig:bbg-grid. The CMB is the same in every direction to one part in 100 000, @sec:bbg-cmb, which a cloud with an edge could not give. The Big Bang happened everywhere at once: space itself was dense and hot at every place, @fig:bbg-explosion.
 :::
 
 ::: figure fig:bbg-explosion {fig=a1-12-explosion width=0.8}
@@ -13,7 +13,7 @@ Left: an explosion, with a centre, an edge and empty space around it. Right: the
 :::
 
 ::: misconception mis:bbg-into-what (The universe expands into something)
-"If space grows, there must be room outside for it to grow into." The expansion is a growth of the distances between galaxies, measured within space, @eq:bbg-scale. It needs nothing outside. The balloon of @fig:bbg-balloon misleads on this point, since a balloon grows into the room around it, and its inside and outside are not part of the analogy. A universe without an edge can grow without having anything around it, @sec:bbg-expansion.
+"If space grows, there must be room outside for it to grow into." The expansion is a growth of the distances between galaxies, measured within space, @eq:bbg-scale. It needs nothing outside. The balloon of @fig:bbg-balloon misleads on this point, since a balloon grows into the room around it. Its inside and outside are not part of the analogy. A universe without an edge can grow without having anything around it, @sec:bbg-expansion.
 :::
 
 ::: misconception mis:bbg-atoms-grow (Galaxies, the Solar System and atoms expand too)
@@ -25,11 +25,11 @@ Between two times the grid of far galaxies doubles in size. A galaxy and a bound
 :::
 
 ::: misconception mis:bbg-cmb-one-place (The CMB comes from one place far away)
-"The background is the glow of the place where the Big Bang happened, far off in some direction." The CMB comes from every direction with the same temperature, apart from the small dipole of our own motion, @sec:bbg-cmb. It was sent out everywhere at once, when the whole universe turned clear, @sec:bbg-hot-past. What reaches us today comes from the sphere around us whose light has been travelling for 13.8 billion years, the surface of last scattering of @fig:bbg-last-scattering. An observer in another galaxy sees her own sphere, of the same temperature.
+"The background is the glow of the place where the Big Bang happened, far off in some direction." The CMB comes from every direction at one temperature, apart from the dipole of our motion, @sec:bbg-cmb. It was sent out everywhere at once, when the whole universe turned clear, @sec:bbg-hot-past. What reaches us today comes from the surface of last scattering of @fig:bbg-last-scattering, the sphere whose light has travelled for 13.8 billion years. An observer in another galaxy sees her own sphere, of the same temperature.
 :::
 
 ::: misconception mis:bbg-nothing-before (The Big Bang theory says that nothing came before)
-"The theory says time began at the Big Bang, and nothing existed before it." The theory describes how the universe grew from a hot, dense state, and its evidence reaches back to the first second, @sec:bbg-light-elements. It says nothing about what came before that state, or whether "before" has a meaning there. The models trace $a$ back toward zero, but the physics known today fails at densities far above any that has been tested. The beginning is an open question, @sec:bbg-age-and-fate.
+"The theory says time began at the Big Bang, and nothing existed before it." The theory describes how a hot, dense universe grew, with evidence back to the first second, @sec:bbg-light-elements. It says nothing about what came before that state, or whether "before" has a meaning there. The models trace $a$ back toward zero, but the physics known today fails at densities far above any that has been tested. The beginning is an open question, @sec:bbg-age-and-fate.
 :::
 
 ::: misconception mis:bbg-faster-than-light (Galaxies cannot recede faster than light)

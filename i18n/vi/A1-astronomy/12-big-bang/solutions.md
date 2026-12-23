@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/12-big-bang/solutions.md
-source_hash: fe311ed3
+source_hash: dadc8668
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -145,7 +145,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bbg-helium-energy
-(a) $E = 3 \times 10^{10} \times \qty{3.83e26}{W} \times 10^{10} \times \qty{3.156e7}{s} = \qty{3.6e54}{J}$. (b) Mỗi kilôgam heli được tạo ra giải phóng $0.00685 \times c^2 = 0.00685 \times (\qty{3.00e8}{m/s})^2 = \qty{6.2e14}{J}$. Vậy khối lượng heli là $\qty{3.6e54}{J}/\qty{6.2e14}{J/kg} = \qty{5.9e39}{kg}$, tức $5.9 \times 10^{39}/1.99 \times 10^{30} = 3.0 \times 10^9$ khối lượng Mặt Trời. (c) $3.0 \times 10^9 / 6 \times 10^{10} = 0.05$, khoảng một phần năm của $Y_\mathrm{p} = 0.245$. (d) Ngay cả một thiên hà sáng gấp năm lần trong quá khứ cũng chỉ vừa đủ tạo ra lượng heli ấy, và phần lớn những gì các ngôi sao tạo ra bị giữ lại trong tàn dư của chúng. Phần lớn heli phải có từ trước các ngôi sao, từ những phút đầu tiên.
+(a) $E = 3 \times 10^{10} \times \qty{3.83e26}{W} \times 10^{10} \times \qty{3.156e7}{s} = \qty{3.63e54}{J}$. (b) Mỗi kilôgam heli được tạo ra giải phóng $0.00685 \times c^2 = 0.00685 \times (\qty{3.00e8}{m/s})^2 = \qty{6.17e14}{J}$. Vậy khối lượng heli là $\qty{3.63e54}{J}/\qty{6.17e14}{J/kg} = \qty{5.88e39}{kg}$, tức $5.88 \times 10^{39}/1.99 \times 10^{30} = 3.0 \times 10^9$ khối lượng Mặt Trời. (c) $3.0 \times 10^9 / 6 \times 10^{10} = 0.05$, khoảng một phần năm của $Y_\mathrm{p} = 0.245$. (d) Ngay cả một thiên hà sáng gấp năm lần trong quá khứ cũng chỉ vừa đủ tạo ra lượng heli ấy, và phần lớn những gì các ngôi sao tạo ra bị giữ lại trong tàn dư của chúng. Phần lớn heli phải có từ trước các ngôi sao, từ những phút đầu tiên.
 :::
 
 ::: answer exr:bbg-np-freeze
@@ -161,7 +161,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bbg-helium-ratio
-(a) $2(1/5)/(6/5) = 1/3 = 0.333$, $2(1/6)/(7/6) = 2/7 = 0.286$ và $2(1/7)/(8/7) = 1/4 = 0.250$. (b) $Y(1 + x) = 2x$, nên $Y = x(2 - Y)$ và $x = Y/(2 - Y)$. (c) $x = 0.245/1.755 = 0.140$, và $1/0.140 = 7.2$.
+(a) $2(1/5)/(6/5) = 1/3 = 0.333$, $2(1/6)/(7/6) = 2/7 = 0.286$ và $2(1/7)/(8/7) = 1/4 = 0.250$. (b) $Y(1 + x) = 2x$, nên $Y = x(2 - Y)$ và $x = Y/(2 - Y)$. (c) $x = 0.245/1.755 = 0.140$, và $1.755/0.245 = 7.16$ prôton cho mỗi nơtron.
 :::
 
 ::: answer exr:bbg-deuterium
@@ -193,7 +193,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bbg-doubling
-(a) $1/H_\Lambda = (1/H_0)/\sqrt{0.685} = \qty{14.5e9}{yr}/0.828 = \qty{17.5e9}{yr}$. (b) $a$ tăng gấp đôi khi $H_\Lambda t = \ln 2$, nên $t = 0.693 \times \qty{17.5e9}{yr} = \qty{12.2e9}{yr}$. (c) $e^{50/17.5} = e^{2.85} = 17$ và $e^{100/17.5} = e^{5.70} = 300$.
+(a) $1/H_\Lambda = (1/H_0)/\sqrt{0.685} = \qty{14.51e9}{yr}/0.8276 = \qty{17.53e9}{yr}$. (b) $a$ tăng gấp đôi khi $H_\Lambda t = \ln 2$, nên $t = 0.6931 \times \qty{17.53e9}{yr} = \qty{12.15e9}{yr}$. (c) $e^{50/17.5} = e^{2.85} = 17$ và $e^{100/17.5} = e^{5.70} = 300$.
 :::
 
 ::: answer exr:bbg-program
@@ -209,11 +209,11 @@ Hãy bước theo $\ln a$ thay vì theo thời gian: một bước $h$ theo $\ln
 :::
 
 ::: answer exr:bbg-sensitive
-(a) $\qty{160.2}{GHz}$, tức $\qty{5.34}{cm^{-1}}$, gần nhất với điểm ở $\qty{5.45}{cm^{-1}}$. (b) 1,1 phần trăm. (c) Khoảng 235 lần.
+(a) $\qty{160.2}{GHz}$, tức $\qty{5.34}{cm^{-1}}$, gần nhất với điểm ở $\qty{5.45}{cm^{-1}}$. (b) 1,1 phần trăm. (c) Khoảng 236 lần.
 :::
 
 ::: solution exr:bbg-sensitive
-(a) $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times \qty{2.725}{K} = \qty{160.2}{GHz}$, và $\qty{160.2}{GHz}/\qty{29.98}{GHz.cm} = \qty{5.34}{cm^{-1}}$. Các điểm gần nó nằm ở 4,99 và $\qty{5.45}{cm^{-1}}$, và điểm thứ hai gần hơn. (b) $(2.735/2.725)^3 = 1.011$, tức tăng 1,1 phần trăm. (c) $0.011 \times 383.5 = 4.2$ megajansky trên steradian, tức 4240 kilojansky trên steradian, và $4240/18 = 235$. Một thay đổi 10 milikelvin sẽ nổi bật ngay, vì thế phép khớp ghim nhiệt độ tới vài micrôkelvin.
+(a) $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times \qty{2.725}{K} = \qty{160.2}{GHz}$, và $\qty{160.2}{GHz}/\qty{29.98}{GHz.cm} = \qty{5.34}{cm^{-1}}$. Các điểm gần nó nằm ở 4,99 và $\qty{5.45}{cm^{-1}}$, và điểm thứ hai gần hơn. (b) $(2.735/2.725)^3 = 1.01105$, tức tăng 1,1 phần trăm. (c) $0.01105 \times 383.5 = 4.24$ megajansky trên steradian, tức 4240 kilojansky trên steradian, và $4240/18 = 236$. Một thay đổi 10 milikelvin sẽ nổi bật ngay, vì thế phép khớp ghim nhiệt độ tới vài micrôkelvin.
 :::
 
 ::: answer exr:bbg-chi2-errors

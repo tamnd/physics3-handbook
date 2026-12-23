@@ -141,7 +141,7 @@ title: Solutions
 :::
 
 ::: solution exr:bbg-helium-energy
-(a) $E = 3 \times 10^{10} \times \qty{3.83e26}{W} \times 10^{10} \times \qty{3.156e7}{s} = \qty{3.6e54}{J}$. (b) Each kilogram of helium made releases $0.00685 \times c^2 = 0.00685 \times (\qty{3.00e8}{m/s})^2 = \qty{6.2e14}{J}$. So the mass of helium is $\qty{3.6e54}{J}/\qty{6.2e14}{J/kg} = \qty{5.9e39}{kg}$, or $5.9 \times 10^{39}/1.99 \times 10^{30} = 3.0 \times 10^9$ solar masses. (c) $3.0 \times 10^9 / 6 \times 10^{10} = 0.05$, about a fifth of $Y_\mathrm{p} = 0.245$. (d) Even a galaxy five times brighter in the past would barely make the helium, and much of what stars make stays locked in their remains. Most of the helium must come from before the stars, from the first minutes.
+(a) $E = 3 \times 10^{10} \times \qty{3.83e26}{W} \times 10^{10} \times \qty{3.156e7}{s} = \qty{3.63e54}{J}$. (b) Each kilogram of helium made releases $0.00685 \times c^2 = 0.00685 \times (\qty{3.00e8}{m/s})^2 = \qty{6.17e14}{J}$. So the mass of helium is $\qty{3.63e54}{J}/\qty{6.17e14}{J/kg} = \qty{5.88e39}{kg}$, or $5.88 \times 10^{39}/1.99 \times 10^{30} = 3.0 \times 10^9$ solar masses. (c) $3.0 \times 10^9 / 6 \times 10^{10} = 0.05$, about a fifth of $Y_\mathrm{p} = 0.245$. (d) Even a galaxy five times brighter in the past would barely make the helium, and much of what stars make stays locked in their remains. Most of the helium must come from before the stars, from the first minutes.
 :::
 
 ::: answer exr:bbg-np-freeze
@@ -157,7 +157,7 @@ title: Solutions
 :::
 
 ::: solution exr:bbg-helium-ratio
-(a) $2(1/5)/(6/5) = 1/3 = 0.333$, $2(1/6)/(7/6) = 2/7 = 0.286$ and $2(1/7)/(8/7) = 1/4 = 0.250$. (b) $Y(1 + x) = 2x$, so $Y = x(2 - Y)$ and $x = Y/(2 - Y)$. (c) $x = 0.245/1.755 = 0.140$, and $1/0.140 = 7.2$.
+(a) $2(1/5)/(6/5) = 1/3 = 0.333$, $2(1/6)/(7/6) = 2/7 = 0.286$ and $2(1/7)/(8/7) = 1/4 = 0.250$. (b) $Y(1 + x) = 2x$, so $Y = x(2 - Y)$ and $x = Y/(2 - Y)$. (c) $x = 0.245/1.755 = 0.140$, and $1.755/0.245 = 7.16$ protons for each neutron.
 :::
 
 ::: answer exr:bbg-deuterium
@@ -189,7 +189,7 @@ title: Solutions
 :::
 
 ::: solution exr:bbg-doubling
-(a) $1/H_\Lambda = (1/H_0)/\sqrt{0.685} = \qty{14.5e9}{yr}/0.828 = \qty{17.5e9}{yr}$. (b) $a$ doubles when $H_\Lambda t = \ln 2$, so $t = 0.693 \times \qty{17.5e9}{yr} = \qty{12.2e9}{yr}$. (c) $e^{50/17.5} = e^{2.85} = 17$ and $e^{100/17.5} = e^{5.70} = 300$.
+(a) $1/H_\Lambda = (1/H_0)/\sqrt{0.685} = \qty{14.51e9}{yr}/0.8276 = \qty{17.53e9}{yr}$. (b) $a$ doubles when $H_\Lambda t = \ln 2$, so $t = 0.6931 \times \qty{17.53e9}{yr} = \qty{12.15e9}{yr}$. (c) $e^{50/17.5} = e^{2.85} = 17$ and $e^{100/17.5} = e^{5.70} = 300$.
 :::
 
 ::: answer exr:bbg-program
@@ -205,11 +205,11 @@ Step in $\ln a$ rather than in time: a step $h$ in $\ln a$ takes the time $h\,a/
 :::
 
 ::: answer exr:bbg-sensitive
-(a) $\qty{160.2}{GHz}$, or $\qty{5.34}{cm^{-1}}$, nearest to the point at $\qty{5.45}{cm^{-1}}$. (b) 1.1 percent. (c) About 235 times.
+(a) $\qty{160.2}{GHz}$, or $\qty{5.34}{cm^{-1}}$, nearest to the point at $\qty{5.45}{cm^{-1}}$. (b) 1.1 percent. (c) About 236 times.
 :::
 
 ::: solution exr:bbg-sensitive
-(a) $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times \qty{2.725}{K} = \qty{160.2}{GHz}$, and $\qty{160.2}{GHz}/\qty{29.98}{GHz.cm} = \qty{5.34}{cm^{-1}}$. The points near it lie at 4.99 and $\qty{5.45}{cm^{-1}}$, and the second is nearer. (b) $(2.735/2.725)^3 = 1.011$, a rise of 1.1 percent. (c) $0.011 \times 383.5 = 4.2$ megajanskys per steradian, which is 4240 kilojanskys per steradian, and $4240/18 = 235$. A change of 10 millikelvins would stand out at once, which is why the fit pins the temperature to a few microkelvins.
+(a) $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times \qty{2.725}{K} = \qty{160.2}{GHz}$, and $\qty{160.2}{GHz}/\qty{29.98}{GHz.cm} = \qty{5.34}{cm^{-1}}$. The points near it lie at 4.99 and $\qty{5.45}{cm^{-1}}$, and the second is nearer. (b) $(2.735/2.725)^3 = 1.01105$, a rise of 1.1 percent. (c) $0.01105 \times 383.5 = 4.24$ megajanskys per steradian, which is 4240 kilojanskys per steradian, and $4240/18 = 236$. A change of 10 millikelvins would stand out at once, which is why the fit pins the temperature to a few microkelvins.
 :::
 
 ::: answer exr:bbg-chi2-errors
