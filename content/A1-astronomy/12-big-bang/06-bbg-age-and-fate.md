@@ -56,10 +56,10 @@ The rate of growth of the scale factor, $\dot a$, in units of $H_0$, against tim
 
 What pushes the expansion on? Matter and radiation both thin out as space grows, and their gravity slows the growth. To speed it up, the universe needs something whose density stays the same as space grows. Einstein had added such a term to his equations in 1917, the cosmological constant, and later dropped it. The supernovae brought it back. In general relativity, an energy that stays the same in every cubic metre pushes the expansion on rather than holding it back. That energy is called **dark energy**. It does not shine or absorb light, and its only known effect is on the expansion.
 
-Its density is the flat line of @fig:bbg-density-a. Long ago matter was far denser, but matter thins out as $1/a^3$ and dark energy does not. The two became equal at $a = 0.77$, about 3.5 billion years ago, and dark energy has ruled since. @fig:bbg-makeup shows the make-up of the universe today, from the CMB and other data [@planck2020]. Dark energy is 68.5 percent, dark matter 26.5 percent, and the ordinary matter of the light elements of @sec:bbg-light-elements only 4.9 percent. All the stars, planets and gas that astronomers see belong to that last small part.
+Its density is the flat line of @fig:bbg-density-a. Long ago matter was far denser, but matter thins out as $1/a^3$ and dark energy does not. The two became equal at $a = 0.77$, about 3.5 billion years ago, and dark energy has ruled since. @fig:bbg-makeup shows the make-up of the universe today, from the CMB and other data [@planck2020]. Dark energy is 68.5 percent, dark matter 26.4 percent, and the ordinary matter of the light elements of @sec:bbg-light-elements only 4.9 percent. All the stars, planets and gas that astronomers see belong to that last small part.
 
 ::: figure fig:bbg-makeup {fig=a1-12-makeup width=0.8}
-The make-up of the universe today, from the Planck results [@planck2020]: dark energy 68.5 percent, dark matter 26.5 percent and ordinary matter 4.9 percent. Radiation and neutrinos are too small to show.
+The make-up of the universe today, from the Planck results [@planck2020]: dark energy 68.5 percent, dark matter 26.4 percent and ordinary matter 4.9 percent. Radiation and neutrinos are too small to show.
 :::
 
 ## The fate

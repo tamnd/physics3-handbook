@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/12-big-bang/summary.md
-source_hash: ee050918
+source_hash: 1f9cfa30
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ reviewed_by: ""
 - Đơteri và liti. Tỉ phần đơteri giảm mạnh theo khối lượng riêng của vật chất thường (@fig:bbg-abundances). Giá trị đo được $\mathrm{D/H} = 2.53 \times 10^{-5}$ cho cùng khối lượng riêng như CMB, khoảng 5 phần trăm của vũ trụ. Liti hiếm hơn dự đoán ba lần, một bài toán còn mở.
 - Tuổi. Thời gian Hubble là $1/H_0 = \qty{14.5e9}{yr}$ (@eq:bbg-hubble-time, @ex:bbg-hubble-time). Mô hình đầy đủ cho $\qty{13.79e9}{yr}$ (@fig:bbg-hubble-time), và những ngôi sao già nhất trẻ hơn (@fig:bbg-oldest-stars).
 - Sự tăng tốc. Năm 1998 các siêu tân tinh loại Ia ở xa hóa ra mờ hơn mức mọi sự giãn nở chậm dần cho phép (@fig:bbg-sn-hubble). Sự giãn nở chậm lại trong 7,7 tỉ năm và từ đó nhanh dần lên (@fig:bbg-speed).
-- Năng lượng tối. Một năng lượng có khối lượng riêng giữ nguyên khi không gian lớn lên gây ra sự tăng tốc. Ngày nay nó chiếm 68,5 phần trăm của vũ trụ, vật chất tối 26,5 phần trăm và vật chất thường 4,9 phần trăm (@fig:bbg-makeup).
+- Năng lượng tối. Một năng lượng có khối lượng riêng giữ nguyên khi không gian lớn lên gây ra sự tăng tốc. Ngày nay nó chiếm 68,5 phần trăm của vũ trụ, vật chất tối 26,4 phần trăm và vật chất thường 4,9 phần trăm (@fig:bbg-makeup).
 - Số phận. Nếu năng lượng tối giữ nguyên, sự giãn nở tiếp diễn mãi mãi và $a$ tăng gấp đôi sau khoảng mỗi 12 tỉ năm (@fig:bbg-fate). Căng thẳng Hubble (@fig:bbg-tension) và bản chất của năng lượng tối và vật chất tối là những câu hỏi mở.
 - Bài thực hành. Khớp đường cong Planck với 43 điểm FIRAS cho $T = \qty{2.725015}{K}$ với độ phân tán $\qty{8}{\micro K}$, và $\chi^2 = 45.1$ với 42 bậc tự do (@fig:bbg-lab-fit, @fig:bbg-lab-chi2). Nhiệt kế của FIRAS giới hạn độ bất định thật ở khoảng 1 milikelvin.
 

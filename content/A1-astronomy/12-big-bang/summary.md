@@ -22,7 +22,7 @@ title: Summary
 - Deuterium and lithium. The share of deuterium falls steeply with the density of ordinary matter (@fig:bbg-abundances). The measured $\mathrm{D/H} = 2.53 \times 10^{-5}$ gives the same density as the CMB, about 5 percent of the universe. Lithium is three times rarer than predicted, an open problem.
 - The age. The Hubble time is $1/H_0 = \qty{14.5e9}{yr}$ (@eq:bbg-hubble-time, @ex:bbg-hubble-time). The full model gives $\qty{13.79e9}{yr}$ (@fig:bbg-hubble-time), and the oldest stars are younger (@fig:bbg-oldest-stars).
 - The acceleration. In 1998 far type Ia supernovae turned out fainter than any slowing expansion allows (@fig:bbg-sn-hubble). The expansion slowed for 7.7 billion years and has sped up since (@fig:bbg-speed).
-- Dark energy. An energy whose density stays the same as space grows drives the acceleration. Today it makes up 68.5 percent of the universe, dark matter 26.5 percent and ordinary matter 4.9 percent (@fig:bbg-makeup).
+- Dark energy. An energy whose density stays the same as space grows drives the acceleration. Today it makes up 68.5 percent of the universe, dark matter 26.4 percent and ordinary matter 4.9 percent (@fig:bbg-makeup).
 - The fate. If dark energy stays the same, the expansion goes on forever and $a$ doubles about every 12 billion years (@fig:bbg-fate). The Hubble tension (@fig:bbg-tension) and the nature of dark energy and dark matter are open questions.
 - The lab. A fit of the Planck curve to the 43 FIRAS points gives $T = \qty{2.725015}{K}$ with a scatter of $\qty{8}{\micro K}$, and $\chi^2 = 45.1$ for 42 degrees of freedom (@fig:bbg-lab-fit, @fig:bbg-lab-chi2). The thermometer of FIRAS limits the true uncertainty to about 1 millikelvin.
 

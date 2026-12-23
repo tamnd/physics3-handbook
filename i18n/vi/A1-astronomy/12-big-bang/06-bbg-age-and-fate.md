@@ -1,7 +1,7 @@
 ---
 title: Tuổi và số phận
 source: content/A1-astronomy/12-big-bang/06-bbg-age-and-fate.md
-source_hash: 7b831f30
+source_hash: 4837802f
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -60,10 +60,10 @@ Tốc độ tăng của hệ số tỉ lệ, $\dot a$, theo đơn vị $H_0$, th
 
 Cái gì đẩy sự giãn nở nhanh lên? Vật chất và bức xạ đều loãng đi khi không gian lớn lên, và hấp dẫn của chúng làm sự tăng trưởng chậm lại. Để làm nó nhanh lên, vũ trụ cần một thứ có khối lượng riêng giữ nguyên khi không gian lớn lên. Năm 1917 Einstein đã thêm một số hạng như thế vào các phương trình của ông, gọi là hằng số vũ trụ học, rồi sau bỏ nó đi. Các siêu tân tinh đã đưa nó trở lại. Trong thuyết tương đối rộng, một năng lượng giữ nguyên trong mỗi mét khối sẽ đẩy sự giãn nở tiến lên thay vì kìm nó lại. Năng lượng ấy được gọi là **năng lượng tối**. Nó không phát sáng hay hấp thụ ánh sáng, và tác dụng duy nhất ta biết của nó là lên sự giãn nở.
 
-Khối lượng riêng của nó là đường nằm ngang ở @fig:bbg-density-a. Từ lâu vật chất đặc hơn nhiều, nhưng vật chất loãng đi theo $1/a^3$ còn năng lượng tối thì không. Hai thứ bằng nhau ở $a = 0.77$, khoảng 3,5 tỉ năm trước, và từ đó năng lượng tối chiếm ưu thế. @fig:bbg-makeup cho thấy thành phần của vũ trụ ngày nay, từ CMB và các dữ liệu khác [@planck2020]. Năng lượng tối chiếm 68,5 phần trăm, vật chất tối 26,5 phần trăm, và vật chất thường của các nguyên tố nhẹ ở @sec:bbg-light-elements chỉ 4,9 phần trăm. Mọi ngôi sao, hành tinh và chất khí mà các nhà thiên văn nhìn thấy đều thuộc phần nhỏ sau cùng ấy.
+Khối lượng riêng của nó là đường nằm ngang ở @fig:bbg-density-a. Từ lâu vật chất đặc hơn nhiều, nhưng vật chất loãng đi theo $1/a^3$ còn năng lượng tối thì không. Hai thứ bằng nhau ở $a = 0.77$, khoảng 3,5 tỉ năm trước, và từ đó năng lượng tối chiếm ưu thế. @fig:bbg-makeup cho thấy thành phần của vũ trụ ngày nay, từ CMB và các dữ liệu khác [@planck2020]. Năng lượng tối chiếm 68,5 phần trăm, vật chất tối 26,4 phần trăm, và vật chất thường của các nguyên tố nhẹ ở @sec:bbg-light-elements chỉ 4,9 phần trăm. Mọi ngôi sao, hành tinh và chất khí mà các nhà thiên văn nhìn thấy đều thuộc phần nhỏ sau cùng ấy.
 
 ::: figure fig:bbg-makeup {fig=a1-12-makeup width=0.8}
-Thành phần của vũ trụ ngày nay, theo các kết quả của Planck [@planck2020]: năng lượng tối 68,5 phần trăm, vật chất tối 26,5 phần trăm và vật chất thường 4,9 phần trăm. Bức xạ và nơtrinô quá nhỏ để vẽ.
+Thành phần của vũ trụ ngày nay, theo các kết quả của Planck [@planck2020]: năng lượng tối 68,5 phần trăm, vật chất tối 26,4 phần trăm và vật chất thường 4,9 phần trăm. Bức xạ và nơtrinô quá nhỏ để vẽ.
 :::
 
 ## Số phận
