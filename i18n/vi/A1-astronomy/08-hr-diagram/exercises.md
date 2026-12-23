@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/08-hr-diagram/exercises.md
-source_hash: "a87479e8"
+source_hash: "bb6c0d86"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -118,4 +118,18 @@ Biểu đồ HR của một cụm sao mở giả định, cấp sao tuyệt đ�
 
 ::: exercise exr:hrd-globular (Một điểm rẽ già) {level=2 kind=computation}
 Các sao tại điểm rẽ của một cụm sao cầu có khối lượng $0{,}9\,M_\odot$. (a) Tìm tuổi của cụm từ @eq:hrd-lifetime. (b) So sánh nó với tuổi của Vũ trụ, 13,8 tỉ năm [@planck2020]. (c) Gần $1\,M_\odot$, @eq:hrd-lifetime chính xác tới khoảng 15 phần trăm. Điều đó cho phép khoảng tuổi nào, và khoảng ấy nói gì về quy tắc?
+:::
+
+## Bài thực hành
+
+::: exercise exr:hrd-faint-source (Một nguồn nằm giữa các nhóm) {level=1 kind=computation sim=hrdiagram}
+Một nguồn của Gaia DR3 có $G = 19{,}50$, $\varpi = 12{,}5$ mas, $\sigma_\varpi = 1{,}0$ mas và $G_\mathrm{BP} - G_\mathrm{RP} = 2{,}23$. (a) Tìm $M_G$ và $\sigma_{M_G}$ từ @eq:hrd-gaia-mg và @eq:hrd-gaia-error. (b) Nó có qua được phép cắt của @lab:hrd-gaia không, và các ranh giới của bài thực hành xếp nó vào nhóm nào? (c) Sao lùn M2 V trung bình có cùng màu và $M_G = 9{,}29$ [@pecaut2013]. Tìm xem nguồn nằm dưới sao đó bao nhiêu lần $\sigma_{M_G}$, và nói điều đó gợi ý gì.
+:::
+
+::: exercise exr:hrd-cut-shares (Tỉ lệ sao lùn trắng) {level=2 kind=data sim=hrdiagram}
+Dùng bảng các phép cắt trong @lab:hrd-gaia. (a) Tìm tỉ lệ sao lùn trắng trong số các sao được giữ ở mỗi phép cắt trong năm phép cắt. (b) Từ phép cắt 5 phần trăm đến phép cắt 10 phần trăm, tìm số sao được thêm vào. Tìm tỉ lệ của chúng rơi xuống dưới đường của các sao lùn trắng. (c) Chạy chương trình `hrdiagram` với `-cut 0.075` và với `-cut 0.08`. Tìm tỉ lệ ở mỗi phép cắt, và so sánh với 5 đến 6 phần trăm của @fig:hrd-gaia-100pc.
+:::
+
+::: exercise exr:hrd-hyades-depth (Mỗi ngôi sao cần thị sai riêng) {level=2 kind=estimation}
+Cụm Hyades ở cách $\qty{47.15}{pc}$ và trải ra theo chiều sâu $\qty{5.4}{pc}$ về mỗi phía, @lab:dst-hyades. (a) Giả sử bạn gán cho mọi thành viên khoảng cách của cụm. Tìm độ trải của $M_G$ mà chiều sâu gây ra, từ @eq:hrd-gaia-error với $\sigma_d/d$ thay cho $\sigma_\varpi/\varpi$. (b) So sánh nó với độ trải khoảng 0,16 mag về mỗi phía trong @lab:hrd-gaia. (c) Một cặp hai sao giống nhau mà Gaia thấy như một nguồn nằm cách các sao đơn cùng màu 0,75 mag. Nói xem nó nằm ở phía nào của dải, và tìm những cặp như vậy trong @fig:hrd-lab-hyades.
 :::

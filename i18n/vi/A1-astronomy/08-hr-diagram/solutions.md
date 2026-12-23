@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/08-hr-diagram/solutions.md
-source_hash: "02211afa"
+source_hash: "b0a30036"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -273,4 +273,28 @@ Chọn các sao của mỗi nhóm theo khối lượng, rồi khớp $\log_{10} 
 (b) 13 tỉ năm nhỏ hơn 13,8 tỉ năm một chút, nên cụm hình thành sớm trong lịch sử của Vũ trụ.
 
 (c) 15 phần trăm của 13 tỉ năm là 2 tỉ năm, nên quy tắc cho phép 11 đến 15 tỉ năm. Đầu trên già hơn Vũ trụ, nên quy tắc quá thô để định tuổi các cụm già nhất. Với các cụm ấy, các nhà thiên văn khớp các mô hình sao với toàn bộ biểu đồ.
+:::
+
+::: answer exr:hrd-faint-source
+(a) $M_G = 14{,}98$ và $\sigma_{M_G} = 0{,}17$. (b) Có; theo các ranh giới nó nằm trên dãy chính. (c) Khoảng 33 lần; nguồn này nhiều khả năng là một nguồn mờ bị hỏng, không phải một sao lùn đỏ.
+:::
+
+::: solution exr:hrd-faint-source
+(a) Theo @eq:hrd-gaia-mg, $M_G = 19{,}50 + 5 \log_{10} 12{,}5 - 10 = 19{,}50 + 5{,}4846 - 10 = 14{,}98$. Sai số tương đối là $1{,}0/12{,}5 = 0{,}080$, nên theo @eq:hrd-gaia-error $\sigma_{M_G} = 2{,}17 \times 0{,}080 = 0{,}17$. (b) Sai số tương đối 0,080 nhỏ hơn 0,1, nên nguồn qua được phép cắt. Đường của các sao lùn trắng nằm ở $10 + 2{,}5 \times 2{,}23 = 15{,}58$, phía dưới nguồn, và $M_G > 2{,}5$, nên các ranh giới coi nó là một sao của dãy chính. (c) Nó nằm dưới sao lùn trung bình $14{,}98 - 9{,}29 = 5{,}69$ mag, bằng $5{,}69/0{,}17 = 33$ lần sai số của nó. Không sai số thị sai nào giải thích được điều đó. Với $G = 19{,}50$ nó ở gần giới hạn mờ của Gaia, giống các nguồn lấp khoảng trống dưới dãy chính trong @fig:hrd-lab-diagram. Thị sai hay màu của nó nhiều khả năng bị lẫn ánh sáng của một nguồn bên cạnh, và một giá trị `ruwe` lớn cũng sẽ chỉ về phía đó.
+:::
+
+::: answer exr:hrd-cut-shares
+(a) 3,1; 4,4; 6,0; 15,7 và 30,6 phần trăm. (b) Có thêm 1250 sao, và 826 sao trong số đó, 66 phần trăm, rơi xuống dưới đường. (c) 8,8 phần trăm và 10,3 phần trăm.
+:::
+
+::: solution exr:hrd-cut-shares
+(a) Các tỉ lệ là $169/5381 = 3{,}1$ phần trăm, $265/6019 = 4{,}4$ phần trăm, $392/6515 = 6{,}0$ phần trăm, $1218/7765 = 15{,}7$ phần trăm và $3209/10479 = 30{,}6$ phần trăm. (b) Có thêm $7765 - 6515 = 1250$ sao, và $1218 - 392 = 826$ sao trong số đó là sao lùn trắng theo ranh giới, bằng $826/1250 = 66$ phần trăm. (c) Chương trình giữ 6896 sao với 610 sao lùn trắng ở 7,5 phần trăm, và 7063 sao với 731 sao lùn trắng ở 8 phần trăm. Các tỉ lệ là $610/6896 = 8{,}8$ phần trăm và $731/7063 = 10{,}3$ phần trăm. Tỉ lệ ở gần 5 đến 6 phần trăm của biểu đồ đã lọc cho đến phép cắt khoảng 6 phần trăm, rồi tăng nhanh. Phần lớn các sao mà một phép cắt lỏng hơn thêm vào là những nguồn mờ bị hỏng, không phải sao lùn trắng.
+:::
+
+::: answer exr:hrd-hyades-depth
+(a) Khoảng 0,25 mag về mỗi phía. (b) Nó lớn hơn toàn bộ độ trải 0,16 mag, nên thị sai riêng của từng sao loại bỏ nó. (c) Phía trên dải, về phía sáng.
+:::
+
+::: solution exr:hrd-hyades-depth
+(a) $\sigma_{M_G} = 2{,}17 \times 5{,}4/47{,}15 = 0{,}25$ mag về mỗi phía. (b) Dải quan sát được hẹp hơn thế, khoảng 0,16 mag về mỗi phía. Chiều sâu của cụm sẽ làm dải rộng ra nhiều hơn mọi nguyên nhân khác cộng lại. Mỗi thành viên có thị sai riêng, biết chính xác hơn 3 phần trăm, nên $M_G$ của nó mang sai số nhiều nhất 0,055 mag và không chứa phần nào của chiều sâu. (c) Một cặp phát ra gấp đôi ánh sáng của một sao, nhiều hơn $2{,}5 \log_{10} 2 = 0{,}75$ mag, nên nó nằm phía trên dải. Trong @fig:hrd-lab-hyades vài chấm đỏ nằm phía trên dãy chính của cụm Hyades, giữa màu 2 và 3,5, và dải rộng hơn về phía sáng.
 :::

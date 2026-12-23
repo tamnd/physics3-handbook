@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/08-hr-diagram/notes.md
-source_hash: "34c50784"
+source_hash: "38005a64"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -21,6 +21,8 @@ Bessel tìm ra sự lắc lư của Sirius năm 1844 và nhà Clark nhìn thấy
 ## Ứng dụng ngày nay
 
 Gaia biến biểu đồ HR thành một bản đồ với hàng triệu ngôi sao. Các biểu đồ đầu tiên của Gaia DR2, của Gaia Collaboration, Babusiaux và cộng sự, cho thấy dãy chính, các sao khổng lồ và các sao lùn trắng thật chi tiết [@babusiaux2018]. Các bộ lọc trong bài báo của họ làm sạch biểu đồ của @fig:hrd-gaia-100pc.
+
+Kho dữ liệu của Gaia trả lời các truy vấn viết bằng ADQL, một dạng SQL cho các bảng của bầu trời, và ai cũng có thể gửi một truy vấn [@vallenari2023]. Trường `random_index` của nó cho phép một truy vấn rút ra một mẫu công bằng với kích thước bất kì. Bài thực hành của @sec:hrd-gaia-lab dùng nó để đưa các ngôi sao trong $\qty{100}{pc}$ vào một tệp nhỏ. Chương trình `hrdiagram` và phiên bản trên trang web của @fig:hrd-lab-diagram tái tạo mọi số đếm của bài thực hành.
 
 Pecaut và Mamajek liệt kê chỉ số màu, nhiệt độ và hiệu chỉnh toàn phần của sao lùn trung bình ở mỗi loại quang phổ [@pecaut2013]. Nhiều hình trong chương này dùng bảng của họ. Điểm không của $M_\mathrm{bol}$, do IAU ấn định năm 2015, biến mọi cấp sao toàn phần thành một số đo công suất tính bằng oát [@mamajek2015].
 
@@ -44,6 +46,7 @@ Babusiaux và cộng sự cũng vẽ biểu đồ HR của hàng chục cụm sa
 - Hầu như mọi khối lượng của một ngôi sao đều đến từ một sao đôi. Hãy nêu một đại lượng khác mà ta chỉ đo được theo cặp hoặc theo nhóm.
 - Các sao sáng nhất trên bầu trời là những loại sao hiếm. Hãy nêu một lĩnh vực khác mà các ví dụ dễ thấy nhất cho một bức tranh sai về toàn thể.
 - Biểu đồ HR vẽ hai con số mà ta đo được. Vì sao các sao lại dồn vào một dải, chứ không lấp đầy đồ thị?
+- Một phép cắt theo sai số của thị sai giữ lại các sao sạch và làm mất các sao thật. Khi nào bạn muốn một mẫu sạch, và khi nào một mẫu đầy đủ?
 
 ## Đi tiếp đến đâu
 

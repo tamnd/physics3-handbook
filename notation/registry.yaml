@@ -5220,6 +5220,10 @@ symbols:
     macro: 'R_\mathrm{L}'
     meaning: 'the radius of the larger star of an eclipsing binary'
     volume: A1
+  - latex: '\sigma_{M_G}'
+    macro: '\sigma_{M_G}'
+    meaning: 'the error of $M_G$ from the error of the parallax'
+    volume: A1
   - latex: '\lambda_8'
     macro: '\lambda_8'
     meaning: 'the decay constant of uranium-238'
