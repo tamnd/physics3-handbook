@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/Q1-modern-physics/07-radioactivity/08-dcy-misconceptions.md
-source_hash: "d24c4639"
+source_hash: "8d8bcb16"
 translator: agent
 reviewed_by: ""
 ---

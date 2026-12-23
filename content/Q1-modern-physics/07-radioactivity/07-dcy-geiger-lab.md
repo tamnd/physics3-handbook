@@ -20,9 +20,9 @@ $$
 A_\mathrm{KCl} = \qty{31.717}{Bq/g} \times \frac{39.098}{74.551} = \qty{16.634}{Bq/g}.
 $$ {#eq:dcy-kcl-activity}
 
-Of these decays 89.3 percent send out a beta with up to $\qty{1.31}{MeV}$, and the rest a gamma ray of $\qty{1.46}{MeV}$ [@kondev2021]. A jar of $\qty{200}{g}$ holds about 3300 Bq, close to the 4000 Bq of the potassium in your body. Most of its betas stop in the salt itself, so the tube counts only the betas from the top millimetres.
+Of these decays 89.3 percent send out a beta with up to $\qty{1.31}{MeV}$, and the rest a gamma ray of $\qty{1.46}{MeV}$ [@kondev2021]. A jar of $\qty{200}{g}$ holds about 3300 Bq, close to the 4000 Bq of the potassium in your body. Most of its betas stop in the salt itself, so the tube counts only the betas from the top millimetres. @fig:dcy-geiger-kit shows the tube above the dish.
 
-::: figure fig:dcy-geiger-kit {fig=q1-07-geiger-kit width=0.9 alt="A sketch. On the left a horizontal cylinder labelled Geiger-Müller tube, with a thin wire along its axis labelled wire at about 400 V, is held by a stand. Below it a flat dish holds a layer of salt, labelled 200 g of salt substitute, and a double arrow between the tube and the salt is labelled 1 cm. A cable leads from the tube to a box on the right labelled counter, and an arrow labelled counts leads from the box to a phone labelled log of counts in 10 s."}
+::: figure fig:dcy-geiger-kit {fig=q1-07-geiger-kit width=1 alt="A sketch. On the left a horizontal cylinder labelled Geiger-Müller tube, with a thin wire along its axis labelled wire at about 400 V, is held by a stand. Below it a flat dish holds a layer of salt, labelled 200 g of salt substitute, and a double arrow between the tube and the salt is labelled 1 cm. A cable leads from the tube to a box on the right labelled counter, and an arrow labelled counts leads from the box to a phone labelled log of counts in 10 s."}
 The kit of the lab, a sketch not to scale. The tube hangs at a fixed height above a flat dish of salt substitute. The counter board makes a click for each pulse and sends the counts to a phone.
 :::
 

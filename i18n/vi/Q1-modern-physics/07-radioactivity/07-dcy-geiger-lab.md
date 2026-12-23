@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: đếm phông phóng xạ"
 source: content/Q1-modern-physics/07-radioactivity/07-dcy-geiger-lab.md
-source_hash: "789fa11a"
+source_hash: "dcb2e65c"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,12 +21,12 @@ Nếu mỗi phân rã gần ống độc lập với các phân rã khác, thì 
 Muối ăn kiêng chủ yếu là kali clorua, KCl, dành cho những người phải ăn ít natri. Kali chiếm 52,4 phần trăm khối lượng của muối, và 0,0117 phần trăm số nguyên tử kali là kali 40 [@kondev2021]. Như trong @ex:dcy-body-potassium, một gam kali có độ phóng xạ $\qty{31.717}{Bq}$. Do đó một gam KCl có
 
 $$
-A_\mathrm{KCl} = \qty{31.717}{Bq/g} \times \frac{39{,}098}{74{,}551} = \qty{16.634}{Bq/g}.
+A_\mathrm{KCl} = \qty{31.717}{Bq/g} \times \frac{39.098}{74.551} = \qty{16.634}{Bq/g}.
 $$ {#eq:dcy-kcl-activity}
 
-Trong các phân rã này, 89,3 phần trăm phát ra hạt beta có năng lượng tới $\qty{1.31}{MeV}$, số còn lại phát ra tia gamma $\qty{1.46}{MeV}$ [@kondev2021]. Một lọ $\qty{200}{g}$ chứa khoảng 3300 Bq, gần bằng 4000 Bq của kali trong cơ thể bạn. Phần lớn hạt beta dừng lại ngay trong muối, nên ống chỉ đếm được các hạt beta từ vài milimét trên cùng.
+Trong các phân rã này, 89,3 phần trăm phát ra hạt beta có năng lượng tới $\qty{1.31}{MeV}$, số còn lại phát ra tia gamma $\qty{1.46}{MeV}$ [@kondev2021]. Một lọ $\qty{200}{g}$ chứa khoảng 3300 Bq, gần bằng 4000 Bq của kali trong cơ thể bạn. Phần lớn hạt beta dừng lại ngay trong muối, nên ống chỉ đếm được các hạt beta từ vài milimét trên cùng. @fig:dcy-geiger-kit cho thấy ống đặt trên đĩa muối.
 
-::: figure fig:dcy-geiger-kit {fig=q1-07-geiger-kit width=0.9}
+::: figure fig:dcy-geiger-kit {fig=q1-07-geiger-kit width=1}
 Bộ dụng cụ của thí nghiệm, hình vẽ phác không theo tỉ lệ. Ống đếm được treo ở một độ cao cố định phía trên một đĩa phẳng đựng muối ăn kiêng. Bảng mạch đếm kêu một tiếng cho mỗi xung và gửi số đếm sang điện thoại.
 :::
 
