@@ -2,11 +2,11 @@
 title: Braking distances
 ---
 
-In S14 the Highway Code showed that a car at twice the speed needs about four times the braking distance (@sec:acc-stopping). The equations of motion gave the reason, the braking distance $v^2/(2a)$. Energy gives the same rule in one line, and it says what the brakes have to do: take away all the kinetic energy of the car.
+In S14 the Highway Code showed that a car at twice the speed needs about four times the braking distance (@sec:acc-stopping). The equations of motion gave the reason, the braking distance $v^2/(2a)$. Energy gives the same rule in one line. It also says what the brakes have to do: take away all the kinetic energy of the car.
 
 ## The work that stops a car
 
-A driver brakes hard on a level road. The road pushes back on the tyres, and this braking force slows the car. Air drag is small at town speeds, so take the braking force as the net force on the car, with a size $F$ that stays the same. The force points against the motion, so over the braking distance $d$ its work is $-F d$. The car starts at the speed $v$ and ends at rest, so its kinetic energy falls from $\frac{1}{2} m v^2$ to zero. The work-energy theorem, @eq:kpe-work-energy, gives
+A driver brakes hard on a level road. The road pushes back on the tyres, and this braking force slows the car. Air drag is small at town speeds, so take the braking force as the net force on the car. Its size $F$ stays the same. The force points against the motion, so over the braking distance $d$ its work is $-F d$. The car starts at the speed $v$ and ends at rest, so its kinetic energy falls from $\frac{1}{2} m v^2$ to zero. The work-energy theorem, @eq:kpe-work-energy, gives
 $$ -F d = 0 - \frac{1}{2} m v^2 , \qquad \text{so} \qquad d = \frac{m v^2}{2 F} . $$ {#eq:kpe-braking}
 
 With $a = F/m$ this is the braking distance $v^2/(2a)$ of S14. Here the car moves as a whole, and the energy of its turning wheels is left out. The new form shows what the distance depends on. For the same braking force, the braking distance grows as the square of the speed. The same force needs the same road, the same tyres and the same brakes, and no skid in one case but not the other. A heavier car with the same braking force needs a longer distance too, in step with its mass.
@@ -35,7 +35,7 @@ Check: the code gives \qty{55}{m}, \qty{1}{m} less. The table rounds to whole me
 @fig:kpe-braking draws all six braking distances of the code with the curve that grows as $v^2$ through the point at \qty{48}{km/h}. Every point lies within \qty{1.3}{m} of the curve, a little below it. In the moving version a slider sets the speed of the car, and its braking distance and kinetic energy follow.
 
 ::: figure fig:kpe-braking {fig=s15-03-braking width=1 interactive=kpe-braking}
-The braking distances of the Highway Code at six speeds (dots), and the curve that grows as the square of the speed through the point at \qty{48}{km/h} [@dft-highway-code]. Look at how the gap between two points grows from one speed to the next.
+The braking distances of the Highway Code at six speeds (dots) [@dft-highway-code]. The curve grows as the square of the speed and passes through the point at \qty{48}{km/h}. Look at how the gap between two points grows from one speed to the next.
 :::
 
 ## The braking force

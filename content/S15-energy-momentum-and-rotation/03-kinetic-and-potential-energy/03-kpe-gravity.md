@@ -2,7 +2,7 @@
 title: Gravitational potential energy
 ---
 
-Lift a book from a table onto a high shelf, and leave it there. It sits at rest, with no kinetic energy. Yet if it slides off, gravity speeds it up, and it lands hard on the floor. The work that you did to lift it is not lost: it waits in the height of the book, ready to come back as kinetic energy. This section names that store and shows how to measure it.
+Lift a book from a table onto a high shelf, and leave it there. It sits at rest, with no kinetic energy. Yet if it slides off, gravity speeds it up, and it lands hard on the floor. The work that you did to lift it is not lost. It waits in the height of the book, ready to come back as kinetic energy. This section names that store and shows how to measure it.
 
 ## The energy of height
 
@@ -11,17 +11,17 @@ $$ U_g = m g h . $$ {#eq:kpe-gravity}
 
 Here $h$ is the height of the body above a level of zero that you choose, such as the floor. The rule holds near the surface of the Earth, where $g$ stays the same. This energy comes from the pull between the body and the Earth, so it belongs to the two of them together. People often say "the potential energy of the book" for short, and this chapter does too.
 
-When the body moves up or down, its potential energy changes by $\Delta U_g = m g\,\Delta h$, where $\Delta h$ is the change of height, final minus initial. A rise makes $\Delta h$ positive, and gravity then does negative work. So the work of gravity is the change of potential energy with its sign reversed:
+When the body moves up or down, its potential energy changes by $\Delta U_g = m g\,\Delta h$. Here $\Delta h$ is the change of height, final minus initial. A rise makes $\Delta h$ positive, and gravity then does negative work. So the work of gravity is the change of potential energy with its sign reversed:
 $$ W_g = -\Delta U_g . $$ {#eq:kpe-work-gravity}
 
-Gravity does positive work on a falling body, and its potential energy falls by the same amount. Lift a book at a steady speed, and your hands do $+m g h$ while gravity does $-m g h$, so the kinetic energy stays the same. The work of your hands goes into the potential energy. Count the effect of gravity once only: either as the work of gravity, or as the change of potential energy, never both. They are two ways to write the same thing.
+Gravity does positive work on a falling body, and its potential energy falls by the same amount. Lift a book at a steady speed, and your hands do $+m g h$ while gravity does $-m g h$. The kinetic energy stays the same. The work of your hands goes into the potential energy. Count the effect of gravity once only: either as the work of gravity, or as the change of potential energy, never both. They are two ways to write the same thing.
 
 ## The level of zero
 
 Where is the height zero? Anywhere you like, as long as you keep the same level for the whole problem. A different level changes every value of $U_g$, but it changes them all by the same amount. So the change of $U_g$, the only part that the work of gravity sees, stays the same.
 
 ::: example ex:kpe-shelf (One shelf, three levels of zero)
-A book of \qty{2.0}{kg} is moved from a table top \qty{0.80}{m} above the floor to a shelf \qty{2.00}{m} above the floor, @fig:kpe-shelf. Find its potential energy on the table and on the shelf, with the level of zero at the floor, at the table top and at the shelf. Find the change each time.
+A book of \qty{2.0}{kg} is moved from a table top \qty{0.80}{m} above the floor to a shelf \qty{2.00}{m} above the floor, @fig:kpe-shelf. Find its potential energy on the table and on the shelf. Put the level of zero at the floor, then at the table top, then at the shelf. Find the change each time.
 
 Inputs: $m = \qty{2.0}{kg}$; the table top \qty{0.80}{m} and the shelf \qty{2.00}{m} above the floor; $g = \const{g}$.
 
@@ -73,7 +73,7 @@ Check: the result is close to the estimate. Neither the level of zero nor the pa
 The hiker of @ex:kpe-hiker at the foot of the hill and at the top, \qty{300}{m} higher. Two paths lead up, a long gentle one and a short steep one. Only the rise counts for the change of $U_g$.
 :::
 
-Her legs do at least this much work to lift her, and her body uses more energy from food than that, since working muscles also warm the body. Chapter 4 follows that energy, and Chapter 5 asks how fast it is used.
+Her legs do at least this much work to lift her. Her body uses more energy from food than that, since working muscles also warm the body. Chapter 4 follows that energy, and Chapter 5 asks how fast it is used.
 
 ::: check chk:kpe-gravity
 1. A box of \qty{3.0}{kg} sits on a shelf \qty{1.5}{m} above the floor. Find its potential energy, with the level of zero at the floor.
