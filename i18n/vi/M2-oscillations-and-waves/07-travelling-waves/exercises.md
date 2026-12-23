@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:trw-wire {level=1 kind=computation}
-Một sợi dây kim loại có $\mu = \qty{5.0}{g/m}$ được kéo với $F_\mathrm{T} = \qty{80}{N}$. Một đầu được kích thích lên xuống ở \qty{200}{Hz} với biên độ \qty{2.0}{mm}, và sợi dây dài đến mức không có sóng nào quay lại. (a) Tìm tốc độ truyền sóng, mật độ năng lượng dài trung bình và công suất trung bình. (b) Tìm trở kháng của sợi dây, và tìm lại công suất trung bình từ $\tfrac12 Z\omega^2A^2$.
+Một sợi dây kim loại có $\mu = \qty{5.0}{g/m}$ được kéo với $F_\mathrm{T} = \qty{80}{N}$. Một đầu được rung lên xuống ở \qty{200}{Hz} với biên độ \qty{2.0}{mm}, và sợi dây dài đến mức không có sóng nào quay lại. (a) Tìm tốc độ truyền sóng, mật độ năng lượng dài trung bình và công suất trung bình. (b) Tìm trở kháng của sợi dây, và tìm lại công suất trung bình từ $\tfrac12 Z\omega^2A^2$.
 :::
 
 ::: exercise exr:trw-triangle {level=2 kind=derivation}
@@ -23,7 +23,7 @@ Trong @fig:trw-opening lò xo mềm có mật độ khối lượng dài bằng 
 :::
 
 ::: exercise exr:trw-bead {level=3 kind=derivation}
-Một hạt nhỏ khối lượng $m$ được gắn chặt vào một sợi dây dài tại $x = 0$. Sợi dây có trở kháng $Z$ ở cả hai phía của hạt. Một sóng điều hoà $\operatorname{Re}(\tilde{w}_\mathrm{i}\,e^{i\omega t})$ của vận tốc đi tới từ bên trái. (a) Chứng tỏ rằng hạt thay đổi điều kiện thứ hai của @der:trw-join thành $Z(w_\mathrm{i} - w_\mathrm{r}) - Zw_\mathrm{t} = m\,\mathrm{d}w_\mathrm{t}/\mathrm{d}t$. (b) Tìm các hệ số phức $\mathcal{T} = 2Z/(2Z + i\omega m)$ và $\mathcal{R} = \mathcal{T} - 1$. (c) Chứng tỏ rằng $|\mathcal{R}|^2 = \omega^2m^2/(4Z^2 + \omega^2m^2)$, và cho biết những tần số nào đi qua hạt và những tần số nào bị nó phản xạ. (d) Với $Z = \qty{0.10}{kg/s}$ và $m = \qty{1.0}{g}$, tìm tần số mà tại đó một nửa năng lượng quay lại.
+Một hạt nhỏ khối lượng $m$ được gắn chặt vào một sợi dây dài tại $x = 0$. Sợi dây có trở kháng $Z$ ở cả hai phía của hạt. Một sóng điều hòa $\operatorname{Re}(\tilde{w}_\mathrm{i}\,e^{i\omega t})$ của vận tốc đi tới từ bên trái. (a) Chứng tỏ rằng hạt thay đổi điều kiện thứ hai của @der:trw-join thành $Z(w_\mathrm{i} - w_\mathrm{r}) - Zw_\mathrm{t} = m\,\mathrm{d}w_\mathrm{t}/\mathrm{d}t$. (b) Tìm các hệ số phức $\mathcal{T} = 2Z/(2Z + i\omega m)$ và $\mathcal{R} = \mathcal{T} - 1$. (c) Chứng tỏ rằng $|\mathcal{R}|^2 = \omega^2m^2/(4Z^2 + \omega^2m^2)$, và cho biết những tần số nào đi qua hạt và những tần số nào bị nó phản xạ. (d) Với $Z = \qty{0.10}{kg/s}$ và $m = \qty{1.0}{g}$, tìm tần số mà tại đó một nửa năng lượng quay lại.
 :::
 
 ::: exercise exr:trw-probe {level=2 kind=context}
@@ -41,11 +41,11 @@ Một người hét lên bên một hồ nước yên tĩnh, và một người 
 :::
 
 ::: exercise exr:trw-power-history {level=1 kind=data}
-Một sóng điều hoà chuyển động dọc theo một sợi thừng dài \qty{0.10}{kg/m} với lực căng \qty{40}{N}. Một cảm biến đo công suất đi qua một điểm của sợi thừng, và @fig:trw-exr-power cho thấy công suất đó trong nửa giây. (a) Đọc chu kì của công suất trên đồ thị. Tần số của sóng là bao nhiêu? (b) Đọc công suất lớn nhất, và tìm công suất trung bình. (c) Tìm biên độ của sóng. (d) Tìm mật độ năng lượng dài trung bình của sợi thừng.
+Một sóng điều hòa chuyển động dọc theo một sợi thừng dài \qty{0.10}{kg/m} với lực căng \qty{40}{N}. Một cảm biến đo công suất đi qua một điểm của sợi thừng, và @fig:trw-exr-power cho thấy công suất đó trong nửa giây. (a) Đọc chu kì của công suất trên đồ thị. Tần số của sóng là bao nhiêu? (b) Đọc công suất lớn nhất, và tìm công suất trung bình. (c) Tìm biên độ của sóng. (d) Tìm mật độ năng lượng dài trung bình của sợi thừng.
 :::
 
 ::: figure fig:trw-exr-power {fig=m2-07-exr-power width=0.8}
-Công suất mà một sóng điều hoà mang qua một điểm của sợi thừng, theo thời gian. Lưới giúp bạn đọc đồ thị.
+Công suất mà một sóng điều hòa mang qua một điểm của sợi thừng, theo thời gian. Lưới giúp bạn đọc đồ thị.
 :::
 
 ::: exercise exr:trw-sketch-join {level=1 kind=computation}
@@ -65,7 +65,7 @@ Một sợi dây nhẹ có một đoạn nặng dài $L$ ở giữa, và một x
 :::
 
 ::: exercise exr:trw-speaker {level=1 kind=computation}
-Một nguồn nhỏ phát âm thanh đều theo mọi hướng với công suất \qty{0.10}{W}. Coi không khí không làm mất năng lượng. (a) Dùng @fig:trw-exr-sphere để giải thích vì sao cường độ giảm theo $1/r^2$ với khoảng cách $r$ tới nguồn. (b) Tìm cường độ tại \qty{1.0}{m} và tại \qty{3.0}{m}. (c) Lỗ tai có diện tích \qty{0.50}{cm^2}. Tìm công suất đi vào tai tại \qty{3.0}{m}. (d) Các con tàu xưa có ống truyền tiếng giữa buồng lái và buồng máy. Vì sao âm thanh trong một ống dài có tiết diện không đổi không yếu đi theo $1/r^2$?
+Một nguồn nhỏ phát âm thanh đều theo mọi hướng với công suất \qty{0.10}{W}. Coi không khí không làm mất năng lượng. (a) Dùng @fig:trw-exr-sphere để giải thích vì sao cường độ giảm theo $1/r^2$ với khoảng cách $r$ tới nguồn. (b) Tìm cường độ tại \qty{1.0}{m} và tại \qty{3.0}{m}. (c) Lỗ tai có diện tích \qty{0.50}{cm^2}. Tìm công suất đi vào tai tại \qty{3.0}{m}. (d) Các con tàu xưa có ống truyền tiếng giữa buồng lái và buồng máy. Vì sao âm thanh trong một ống dài có diện tích mặt cắt không đổi không yếu đi theo $1/r^2$?
 :::
 
 ::: figure fig:trw-exr-sphere {fig=m2-07-exr-sphere width=0.6}
@@ -77,11 +77,11 @@ Một cái roi thon dần dọc theo chiều dài \qty{2.0}{m} của nó, từ \
 :::
 
 ::: figure fig:trw-exr-whip {fig=m2-07-exr-whip width=1}
-(a) Một cái roi và một xung chuyển động dọc theo nó về phía ngọn. (b) Mật độ khối lượng dài của roi theo khoảng cách tới cán, trên thang lôga.
+(a) Một cái roi và một xung chuyển động dọc theo nó về phía ngọn. (b) Mật độ khối lượng dài của roi theo khoảng cách tới cán, trên thang logarit.
 :::
 
 ::: exercise exr:trw-ring-mass {level=3 kind=derivation}
-Một sợi dây có trở kháng $Z$ kết thúc ở một vòng khối lượng $m$ trượt dọc theo một cột nhẵn, như trong @fig:trw-exr-ring. Sợi dây nằm dọc theo $x < 0$, và vòng ở $x = 0$. (a) Chứng tỏ rằng chuyển động của vòng tuân theo $m\,\mathrm{d}^2y/\mathrm{d}t^2 = -F_\mathrm{T}\,\partial y/\partial x$ tại $x = 0$. (b) Một sóng điều hoà $\operatorname{Re}(a\,e^{i(\omega t - kx)})$ đi tới từ bên trái, và sóng phản xạ là $\operatorname{Re}(b\,e^{i(\omega t + kx)})$. Chứng tỏ rằng $\mathcal{R} = b/a = (Z - i\omega m)/(Z + i\omega m)$, và $|\mathcal{R}| = 1$. (c) Vòng làm gì ở tần số thấp và ở tần số cao? So sánh với đầu tự do và đầu cố định. (d) Với $Z = \qty{0.20}{kg/s}$ và $m = \qty{2.0}{g}$, tìm tần số tại đó $\mathcal{R} = -i$.
+Một sợi dây có trở kháng $Z$ kết thúc ở một vòng khối lượng $m$ trượt dọc theo một cột nhẵn, như trong @fig:trw-exr-ring. Sợi dây nằm dọc theo $x < 0$, và vòng ở $x = 0$. (a) Chứng tỏ rằng chuyển động của vòng tuân theo $m\,\mathrm{d}^2y/\mathrm{d}t^2 = -F_\mathrm{T}\,\partial y/\partial x$ tại $x = 0$. (b) Một sóng điều hòa $\operatorname{Re}(a\,e^{i(\omega t - kx)})$ đi tới từ bên trái, và sóng phản xạ là $\operatorname{Re}(b\,e^{i(\omega t + kx)})$. Chứng tỏ rằng $\mathcal{R} = b/a = (Z - i\omega m)/(Z + i\omega m)$, và $|\mathcal{R}| = 1$. (c) Vòng làm gì ở tần số thấp và ở tần số cao? So sánh với đầu tự do và đầu cố định. (d) Với $Z = \qty{0.20}{kg/s}$ và $m = \qty{2.0}{g}$, tìm tần số tại đó $\mathcal{R} = -i$.
 :::
 
 ::: figure fig:trw-exr-ring {fig=m2-07-exr-ring width=0.6}

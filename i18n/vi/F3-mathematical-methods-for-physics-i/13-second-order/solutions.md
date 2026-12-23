@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/13-second-order/solutions.md
-source_hash: "036d8acd"
+source_hash: "a2fa6dcc"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:sod-ready
 1. $e^{-t}(\cos 2t + i\sin 2t)$.
-2. $\lvert 3 + 4i \rvert = 5$ và $\arg(3 + 4i) = \arctan(4/3) = \qty{0.9273}{rad}$; $1/(3 + 4i)$ có môđun $0{,}2$ và argumen $\qty{-0.9273}{rad}$.
+2. $\lvert 3 + 4i \rvert = 5$ và $\arg(3 + 4i) = \arctan(4/3) = \qty{0.9273}{rad}$; $1/(3 + 4i)$ có môđun $0{,}2$ và acgumen $\qty{-0.9273}{rad}$.
 3. $X = 5$ và $\varphi = \arctan(4/3) = \qty{0.9273}{rad}$, nên $5\cos(\omega t - 0{,}9273)$.
 4. $\dot x = (1 - 2t)\,e^{-2t}$ và $\ddot x = (4t - 4)\,e^{-2t}$.
 5. $y = 3(1 - e^{-2t})$.
@@ -20,7 +20,7 @@ reviewed_by: ""
 1. $s^2 + 6s + 9 = (s + 3)^2$, một nghiệm kép $s = -3$, và $x = (C_1 + C_2 t)\,e^{-3t}$.
 2. $b^2 - 4ac = 1 - 24 = -23 < 0$: một cặp nghiệm phức.
 3. $\ddot x = -4\cos 2t = -4x$. Nghiệm tổng quát là $A\cos 2t + B\sin 2t$; $x(0) = A = 0$ và $\dot x(0) = 2B = 1$ cho $x = \tfrac12\sin 2t$.
-4. Phương trình cho đạo hàm cấp hai từ $x$ và $\dot x$, nên nó cần cả hai lúc bắt đầu, và nghiệm tổng quát của nó có hai hằng số cần xác định.
+4. Phương trình cho đạo hàm cấp hai từ $x$ và $\dot x$, nên phải biết cả hai lúc bắt đầu, và nghiệm tổng quát có hai hằng số cần xác định.
 :::
 
 ::: answer chk:sod-damped
@@ -239,7 +239,7 @@ Khi không có cản, phần tự do là $A\cos 20t + B\sin 20t$ và trạng th�
 
 (b) Đường bao lớn nhất, $1/38 = \qty{0.0263}{m}$, tại $t = \pi/2 + n\pi$, và bằng không tại $t = n\pi$, cứ mỗi \qty{3.14}{s}, như hình cho thấy. Đây là hiện tượng phách: phần chuyển tiếp và trạng thái ổn định, ở các tần số gần nhau, lúc cùng nhịp lúc lệch nhịp, và dao động đến rồi đi với chu kì phách $2\pi/(\omega_0 - \omega) = \qty{3.14}{s}$, thời gian giữa hai lần lặng.
 
-(c) Khi $\omega$ tiến gần $\omega_0$ các phách dài hơn và cao hơn. Ở giới hạn, $(\cos\omega t - \cos\omega_0 t)/(\omega_0^2 - \omega^2)$ tiến tới giới hạn của thương đó, $t\sin(\omega_0 t)/(2\omega_0)$ theo đơn vị $F_0/m$: một dao động tăng tỉ lệ với thời gian, trường hợp không cản của @mis:sod-infinite.
+(c) Khi $\omega$ tiến gần $\omega_0$ các phách dài hơn và cao hơn. Ở giới hạn, $(\cos\omega t - \cos\omega_0 t)/(\omega_0^2 - \omega^2)$ là một tỉ số của hai số gia, và nó tiến tới $t\sin(\omega_0 t)/(2\omega_0)$, theo đơn vị $F_0/m$. Dao động này lớn dần tỉ lệ với thời gian, đó là trường hợp không cản của @mis:sod-infinite.
 
 (d) Một độ cản nhỏ làm phần chuyển tiếp tắt với tốc độ $\gamma$. Các phách mờ dần, và sau vài lần $1/\gamma$ chỉ còn lại trạng thái ổn định, ở tần số cưỡng bức \qty{18}{s^{-1}} với biên độ gần $1/76 = \qty{0.0132}{m}$, một nửa độ cao của phách lớn nhất.
 :::
@@ -281,7 +281,7 @@ So sánh phương trình đặc trưng với $s^2 + 2\gamma s + \omega_0^2 = 0$.
 ::: solution exr:sod-lab-resistor
 (a) Vòng mạch bây giờ có $R = 470 + 38 = \qty{508}{Ω}$. Khi đó $2\gamma = R/L + 1/(R_\mathrm{d}C)$ cho $\gamma = 2540 + 53{,}19 = \qty{2593.2}{s^{-1}}$, và $\omega_0^2 = (1 + 508/94000)/(LC) = \qty{1.005404e8}{s^{-2}}$ cho $\omega_0 = \qty{10027.0}{s^{-1}}$. Vậy $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \gamma^2} = \qty{9685.9}{s^{-1}}$ và $Q = \omega_0/(2\gamma) = 1{,}93$.
 
-(b) Các cực trị của $e^{-\gamma t}\cos(\omega_\mathrm{d} t - \alpha)$ đến sau mỗi nửa chu kì, $\pi/\omega_\mathrm{d}$, và mỗi cực trị bằng $e^{-\gamma\pi/\omega_\mathrm{d}} = e^{-0{,}8411} = 0{,}431$ cực trị trước. Từ \qty{2.1}{V}: 0,906, 0,391 và \qty{0.168}{V}, nên chỉ có ba cực trị cách giá trị cuối hơn \qty{0.20}{V}, quá ít để khớp tốt $\gamma$.
+(b) Các cực trị của $e^{-\gamma t}\cos(\omega_\mathrm{d} t - \alpha)$ đến sau mỗi nửa chu kì, $\pi/\omega_\mathrm{d}$, và mỗi cực trị bằng $e^{-\gamma\pi/\omega_\mathrm{d}} = e^{-0{,}8411} = 0{,}431$ cực trị trước. Từ \qty{2.1}{V}: 0,906; 0,391 và \qty{0.168}{V}, nên chỉ có ba cực trị cách giá trị cuối hơn \qty{0.20}{V}, quá ít để khớp tốt $\gamma$.
 
 (c) Theo gợi ý, $u^2 + 2au + a^2 = 1/(LC) + 4au$, tức là $(u - a)^2 = 1/(LC)$, nên $u = a + 1/\sqrt{LC} = 53{,}19 + 10000 = \qty{10053.2}{s^{-1}}$ và $R = 2Lu = \qty{2010.6}{Ω}$ cho vòng mạch. Trừ đi cuộn dây, điện trở là \qty{1972.6}{Ω}, gần giá trị chuẩn \qty{2.0}{kΩ}, giá trị này cho một mạch hơi cản mạnh. Nếu không có bộ chia, đáp số sẽ là $2\sqrt{L/C} - 38 = \qty{1962}{Ω}$.
 :::

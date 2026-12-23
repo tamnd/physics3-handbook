@@ -38,7 +38,7 @@ def sha(path):
 def get(name, url):
     path = os.path.join(RAW, name)
     if not os.path.exists(path):
-        req = urllib.request.Request(url, headers={"User-Agent": "physics3-data-fetch"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as f:
             f.write(r.read())
     return path

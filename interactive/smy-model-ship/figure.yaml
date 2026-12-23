@@ -1,0 +1,61 @@
+# F1, chapter 6, fig:smy-model-speeds. The speed of a model over the speed of its body against the scale factor, on
+# log-log axes as figs/F1/f1-06-model-speeds.py, with the line of the same Re, the line of the same Fr and the dots at
+# the scale factor 50 of the model of the ship. The reader sets the scale factor. On the left the ship and its model
+# are drawn to one scale, with the speeds of the same Fr, and on the graph a ring moves along each line. The readout
+# is that of the text: the ship of 300 m at 12 m/s in sea water and its model in fresh water. At the start value, 50,
+# the graph is the still picture with the rings on the dots.
+inputs:
+  - key: lam
+    label:
+      en: "Scale factor, <var>λ</var> = <var>L</var>/<var>L</var><sub>m</sub>"
+      vi: "Hệ số tỉ lệ, <var>λ</var> = <var>L</var>/<var>L</var><sub>m</sub>"
+    min: 1
+    max: 100
+    step: 1
+    start: 50
+readout:
+  - key: vF
+    label:
+      en: "speed of the model for the same Fr, <var>v</var><sub>m</sub>"
+      vi: "tốc độ của mô hình để có cùng Fr, <var>v</var><sub>m</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: vR
+    label:
+      en: "speed of the model for the same Re, in fresh water"
+      vi: "tốc độ của mô hình để có cùng Re, trong nước ngọt"
+    unit: "m/s"
+    digits: 0
+  - key: gap
+    label:
+      en: "Re of the ship over Re of the model at the same Fr"
+      vi: "Re của tàu chia cho Re của mô hình khi có cùng Fr"
+    unit: ""
+    digits: 1
+  - key: nuX
+    label:
+      en: "factor by which <var>ν</var> must be smaller for both groups, <var>λ</var><sup>3/2</sup>"
+      vi: "số lần <var>ν</var> phải nhỏ đi để có cả hai nhóm, <var>λ</var><sup>3/2</sup>"
+    unit: ""
+    digits: 0
+say:
+  apart:
+    en: "The same Fr needs a model at {vF} m/s, and the same Re needs it at {vR} m/s. At the speed of the same Fr, the Re of the model is {gap} times too small, so a model in a tank has only one of the two groups of its ship."
+    vi: "Cùng Fr đòi hỏi mô hình chạy {vF} mét trên giây, còn cùng Re đòi hỏi nó chạy {vR} mét trên giây. Ở tốc độ cho cùng Fr, Re của mô hình nhỏ hơn {gap} lần, nên một mô hình trong bể chỉ có được một trong hai nhóm của con tàu."
+  one:
+    en: "At the scale factor 1 the model is as long as the ship. The same Fr needs the speed of the ship, 12 m/s, and in fresh water the same Re needs {vR} m/s, close to it. Only here do the two lines meet."
+    vi: "Với hệ số tỉ lệ 1, mô hình dài bằng con tàu. Cùng Fr đòi hỏi tốc độ của con tàu, 12 mét trên giây, còn trong nước ngọt cùng Re đòi hỏi {vR} mét trên giây, gần với nó. Hai đường chỉ gặp nhau ở đây."
+checks:
+  # The start value, 50: sec Two conditions that cannot both hold, v_m = 12/sqrt(50) = 1.70 m/s (factor 7.07), the same
+  # Re in fresh water gives 506 m/s, the ship has 298 times the Re of the model, and nu must be 354 times smaller
+  # (figs/F1/_f1_06.py: MODEL_V, V_SAME_RE, RE_SHIP/RE_MODEL, LAM^1.5)
+  - in: {}
+    out: {vF: 1.697056274847714, vR: 506.21848739495795, gap: 298.29210433247636, nuX: 353.5533905932738, say: apart}
+  # The meeting point of the two lines of the still, lambda = 1, with the fresh water over the sea water
+  - in: {lam: 1}
+    out: {vF: 12, vR: 10.12436974789916, gap: 0.8436974789915966, nuX: 1, say: one}
+  # The other end of the slider, and lambda = 10 on the grid line of the still
+  - in: {lam: 100}
+    out: {vF: 1.2, vR: 1012.4369747899159, gap: 843.6974789915967, nuX: 1000, say: apart}
+  - in: {lam: 10}
+    out: {vF: 3.794733192202055, vR: 101.2436974789916, gap: 26.68005689755507, nuX: 31.622776601683793, say: apart}

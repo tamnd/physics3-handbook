@@ -14,7 +14,7 @@ with $\theta_0$ in radians. The first term is the clock of Galileo, and the seco
 
 Physicists use series in almost every calculation. A formula has a small number in it, as a height divided by the radius of the Earth, a speed divided by the speed of light, or an angle. Expand in that small number, keep the first terms, and the formula becomes simple enough to understand. The size of the next term says how good the simple formula is. This chapter teaches that method: find the small number, expand, and check the error.
 
-The mathematics behind the chapter is in Math 3.0. The derivative is in math3:N1, Chapter 7, the mean value theorem in Chapter 8, and Taylor's theorem and its remainder in Chapter 9. Series and power series are in Chapters 4 and 15, and the elementary functions in Chapter 16. Here each tool starts from a measurement or a formula of physics. In the lab, you hang a nut on a thread and time its swing at five amplitudes, from $10^\circ$ to $80^\circ$, and compare the periods with the series and with the exact period.
+The mathematics behind the chapter is in Math 3.0. The derivative is in math3:N1, Chapter 7, the mean value theorem in Chapter 8, and Taylor's theorem and its remainder in Chapter 9. Series and power series are in Chapters 4 and 15, and the elementary functions in Chapter 16. Here each tool starts from a measurement or a formula of physics. In the lab, you hang a nut on a thread and time its swing at five amplitudes, from $10^\circ$ to $80^\circ$. You then compare the periods with the series and with the exact period.
 
 ## Goals
 

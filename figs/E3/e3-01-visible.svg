@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.83pt" height="87.64pt" viewBox="0 0 368.83 87.64">
 <!-- figure e3-01-visible from figs/E3/e3-01-visible.py, function visible; fig:lit-visible -->
-<metadata id="m3-figure">{"name": "e3-01-visible", "source": "figs/E3/e3-01-visible.py", "function": "visible", "labels": ["fig:lit-visible"], "sha256": "ee23c5e6f2f0a113c1d9d659490412f268337deea44d757f85b26677baf8977c", "alt": "A horizontal band from 380 to 750 nanometres, cut into six parts named violet, blue, green, yellow, orange and red, with ultraviolet beyond the left end and infrared beyond the right end. A scale of wavelength runs below it and a scale of frequency above it, from 789 terahertz on the left to 400 terahertz on the right. An arrow marks 650 nanometres, the red of a laser pointer."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-visible", "source": "figs/E3/e3-01-visible.py", "function": "visible", "labels": ["fig:lit-visible"], "sha256": "f43efabf088e9a1c07d205ad259c1e310b5f905c62e48e7bc758a8f888d44596", "alt": "A horizontal band from 380 to 750 nanometres, cut into six parts named violet, blue, green, yellow, orange and red, with ultraviolet beyond the left end and infrared beyond the right end. A scale of wavelength runs below it and a scale of frequency above it, from 789 terahertz on the left to 400 terahertz on the right. An arrow marks 650 nanometres, the red of a laser pointer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

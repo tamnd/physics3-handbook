@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-06-exr-clad.py in Vietnamese.
+'$\text{aluminium, } k_1$': '$\text{nhôm, } k_1$'
+'$\text{steel, } k_2$': '$\text{thép, } k_2$'
+? 'On the left, the bottom of a pan in section with two layers: a lower layer of thickness d_1 named aluminium, k_1, and an upper layer of thickness d_2 named steel, k_2. An arrow q points up through both. On the right, a graph of the height z against the temperature T: a line rises almost straight up through the aluminium, falling by only about 1 kelvin, and then slants across the steel, falling by about 13 kelvin.'
+: 'Bên trái, đáy một cái chảo nhìn theo mặt cắt, có hai lớp: lớp dưới dày d_1 ghi nhôm, k_1, và lớp trên dày d_2 ghi thép, k_2. Một mũi tên q chỉ lên xuyên qua cả hai lớp. Bên phải, một đồ thị của độ cao z theo nhiệt độ T: một đường đi lên gần như thẳng đứng qua lớp nhôm, chỉ giảm khoảng 1 kelvin, rồi chạy xiên qua lớp thép, giảm khoảng 13 kelvin.'

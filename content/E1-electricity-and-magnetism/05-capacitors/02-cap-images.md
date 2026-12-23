@@ -2,7 +2,7 @@
 title: The method of images
 ---
 
-A charge $q$ is at the height $a$ above a large flat sheet of metal joined to the ground. The charge pulls electrons of the opposite sign into the sheet below it, if $q > 0$, or pushes them away, if $q < 0$. These induced charges change the field above the sheet. What is the field, and how is the [induced charge]{.idx} spread out? The induced charges move until the sheet has one potential, and we do not know in advance where they go. But [uniqueness]{.idx key="uniqueness theorem"} gives a short way to the answer.
+A charged balloon is pulled toward a metal door, though nobody charged the door. As a model, take a charge $q$ at the height $a$ above a large flat sheet of metal joined to the ground. If $q > 0$, it pulls electrons into the part of the sheet below it; if $q < 0$, it pushes them away. These induced charges change the field above the sheet. What is the field, and how is the [induced charge]{.idx} spread out? The induced charges move until the sheet has one potential, and we do not know in advance where they go. But [uniqueness]{.idx key="uniqueness theorem"} gives a short way to the answer.
 
 ## The image charge
 
@@ -38,7 +38,7 @@ The induced surface density of @eq:cap-induced against the distance $r$ from the
 
 The induced charge pulls on $q$. Above the plane the field is the field of the pair, so the force is the force of the image, at the distance $2a$:
 $$ F = \frac{kq^2}{(2a)^2} , $$ {#eq:cap-image-force}
-toward the plane, for either sign of $q$. A charged body is always pulled toward a nearby sheet of metal.
+toward the plane, for either sign of $q$. So the door pulls the balloon, whatever the sign of its charge.
 
 ::: example ex:cap-image-electron (The image force on an electron near a metal)
 An electron is \qty{1.0}{nm} from the flat surface of a metal. Find the force on it, and the work needed to pull it far away.

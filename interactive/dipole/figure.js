@@ -61,7 +61,7 @@ phbFigure("dipole", (function () {
       });
       out.push(poly("muted", LIM), poly("path", p.pts));
       out.push(tx("lab", AX0 + 4, Y1 - 4, it("ρ"), "start"));
-      out.push(tx("lab", AX(0.12), AY(96.8) + 4, "−" + it("p") + it("δ") + "′", "start"));
+      out.push(tx("lab", AX(-0.11), AY(-96.8) + 4, "−" + it("p") + it("δ") + "′", "end"));
       out.push(tx("num", AX1, Y0 + 28, it("x"), "end"));
       // panel (b): the energy of the pair as a fraction of p V0/a
       out.push(ln("axis", BX0, Y0, BX1, Y0), ln("axis", BX0, Y0, BX0, Y1 - 6));

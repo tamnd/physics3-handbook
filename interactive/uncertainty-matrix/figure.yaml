@@ -1,0 +1,87 @@
+# F2, chapter 7, fig:cov-matrix. The uncertainty matrix of the two lengths ell and d of the pendulum of Chapter 5
+# (ex:cov-pendulum), computed from a formula, not simulated: V = [[u(ell)^2, r u(ell) u(d)], [r u(ell) u(d), u(d)^2]]
+# in mm^2 (eq:cov-matrix), the ellipse of the errors of ell and d, and u(L) = sqrt(V11 + V22 + 2 V12) for L = ell + d.
+# g depends on ell and d through L, with c_ell = c_d = 12.161 s^-2, so u_c(g)^2 = (the five other terms of Chapter 5,
+# 7.6728e-5 m^2/s^4) + c^T V c (eq:cov-matrix-law). The start, u(ell) = 0.500 mm, u(d) = 1.2583 mm and r = 0.1325, is
+# the still picture figs/F2/f2-07-matrix.py: 0.250, 0.083 and 1.583 mm^2, u(L) = 1.414 mm and u_c(g) = 0.019301 m/s^2,
+# 3.5 percent more than with r = 0.
+inputs:
+  - key: uell
+    label:
+      en: "Uncertainty of the length to the pivot, <var>u</var>(<var>ℓ</var>) in mm"
+      vi: "Độ bất định của chiều dài tới trục, <var>u</var>(<var>ℓ</var>) theo mm"
+    min: 0
+    max: 2
+    step: 0.01
+    start: 0.5
+  - key: ud
+    label:
+      en: "Uncertainty of the depth of the centre of mass, <var>u</var>(<var>d</var>) in mm"
+      vi: "Độ bất định của độ sâu khối tâm, <var>u</var>(<var>d</var>) theo mm"
+    min: 0
+    max: 3
+    step: 0.0001
+    start: 1.2583
+  - key: r
+    label:
+      en: "Correlation coefficient, <var>r</var>(<var>ℓ</var>, <var>d</var>)"
+      vi: "Hệ số tương quan, <var>r</var>(<var>ℓ</var>, <var>d</var>)"
+    min: -1
+    max: 1
+    step: 0.0001
+    start: 0.1325
+readout:
+  - key: v11
+    label: "<var>u</var>(<var>ℓ</var>)<sup>2</sup>"
+    unit: "mm²"
+    digits: 3
+  - key: v12
+    label: "<var>u</var>(<var>ℓ</var>, <var>d</var>)"
+    unit: "mm²"
+    digits: 3
+  - key: v22
+    label: "<var>u</var>(<var>d</var>)<sup>2</sup>"
+    unit: "mm²"
+    digits: 3
+  - key: uL
+    label: "<var>u</var>(<var>L</var>)"
+    unit: "mm"
+    digits: 3
+  - key: ucg
+    label: "<var>u</var><sub>c</sub>(<var>g</var>)"
+    unit: "m/s²"
+    digits: 6
+  - key: rise
+    label:
+      en: "change from <var>r</var> = 0"
+      vi: "thay đổi so với <var>r</var> = 0"
+    unit: "%"
+    digits: 1
+say:
+  positive:
+    en: "Computed from a formula. With r = {r} the errors of ℓ and d tend to have the same sign, the ellipse leans to the right, and u(L) = {uL} mm. The cross term raises u_c(g) to {ucg} m/s², {rise} percent more than with r = 0."
+    vi: "Tính từ công thức. Với r = {r} sai số của ℓ và d thường cùng dấu, elip nghiêng sang phải, và u(L) = {uL} mm. Số hạng chéo nâng u_c(g) lên {ucg} m/s², nhiều hơn {rise} phần trăm so với khi r = 0."
+  negative:
+    en: "Computed from a formula. With r = {r} the errors of ℓ and d tend to have opposite signs and partly cancel in L = ℓ + d: u(L) = {uL} mm, and u_c(g) = {ucg} m/s², {rise} percent from its value with r = 0."
+    vi: "Tính từ công thức. Với r = {r} sai số của ℓ và d thường trái dấu và triệt tiêu một phần trong L = ℓ + d: u(L) = {uL} mm, và u_c(g) = {ucg} m/s², thay đổi {rise} phần trăm so với khi r = 0."
+  zero:
+    en: "Computed from a formula. With r = 0 the matrix is diagonal, the ellipse is upright, and u_c(g) = {ucg} m/s² is the root sum of squares of Chapter 5."
+    vi: "Tính từ công thức. Với r = 0 ma trận là ma trận chéo, elip đứng thẳng, và u_c(g) = {ucg} m/s² là căn của tổng bình phương của Chương 5."
+  line:
+    en: "Computed from a formula. With r = {r} one error fixes the other: the ellipse is a line, and the matrix is on the edge of what an uncertainty matrix may be. u(L) = {uL} mm."
+    vi: "Tính từ công thức. Với r = {r} một sai số xác định sai số kia: elip thành một đoạn thẳng, và ma trận ở ngay biên của một ma trận độ bất định. u(L) = {uL} mm."
+  one:
+    en: "Computed from a formula. One of the two lengths has no uncertainty, so the covariance is zero whatever r is, and the ellipse is a line along one axis. u(L) = {uL} mm."
+    vi: "Tính từ công thức. Một trong hai chiều dài không có độ bất định, nên hiệp phương sai bằng không với mọi r, và elip là một đoạn thẳng dọc theo một trục. u(L) = {uL} mm."
+checks:
+  # the start: the numbers of ex:cov-pendulum
+  - in: {}
+    out: {v11: 0.25, v12: 0.083362375, v22: 1.58331889, uL: 1.414228991358896, ucg: 0.019301034455942796, rise: 3.483481478341388, say: positive}
+  - in: {r: 0}
+    out: {v12: 0, uL: 1.354001067207851, ucg: 0.018651319205937628, rise: 0, say: zero}
+  - in: {r: -0.5}
+    out: {uL: 1.0973462944759051, ucg: 0.015963139108768024, say: negative}
+  - in: {r: 1}
+    out: {uL: 1.7583, say: line}
+  - in: {uell: 0}
+    out: {v12: 0, say: one}

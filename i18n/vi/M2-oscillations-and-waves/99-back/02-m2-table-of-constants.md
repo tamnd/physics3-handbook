@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Bảng này cho các hằng số mà cuốn sách dùng, với đầy đủ các chữ số của chúng. Các giá trị lấy từ `constants.yaml`, cũng là tệp cho các giá trị trong văn bản (@sec:m2-how-to-use). Một giá trị chính xác không có độ bất định. Với một giá trị đo được, các chữ số trong ngoặc là độ bất định chuẩn của các chữ số cuối.
+Bảng này cho các hằng số dùng trong cuốn sách, với đầy đủ các chữ số. Các giá trị lấy từ `constants.yaml`, cũng là tệp cung cấp các giá trị cho phần lời của sách (@sec:m2-how-to-use). Một giá trị chính xác không có độ bất định. Với một giá trị đo được, các chữ số trong ngoặc là độ bất định chuẩn của các chữ số cuối.
 
 ## Chính xác theo định nghĩa của SI
 
@@ -30,4 +30,4 @@ Hằng số khối lượng nguyên tử bằng một phần mười hai khối 
 
 ## Các giá trị không phải là hằng số
 
-Tốc độ âm thanh trong không khí không phải là một hằng số của cuốn sách. Nó thay đổi theo nhiệt độ và theo lượng hơi nước trong không khí, nên mỗi giá trị chỉ đúng ở một nhiệt độ. Trong không khí khô ở $\qty{20}{°C}$, nó bằng $\qty{343.4}{m/s}$, và nó tăng khoảng $\qty{0.6}{m/s}$ cho mỗi độ. Các giá trị này lấy từ bộ dữ liệu `speed-of-sound-air`, dùng công thức của Cramer [@cramer1993]. Khối lượng riêng của nước, lực căng của một sợi dây và độ sâu của một cái ao cũng là các giá trị cho một trường hợp, không phải hằng số.
+Tốc độ âm thanh trong không khí không phải là một hằng số của cuốn sách. Nó thay đổi theo nhiệt độ và theo lượng hơi nước trong không khí, nên mỗi giá trị chỉ đúng ở một nhiệt độ. Trong không khí khô ở $\qty{20}{°C}$, nó bằng $\qty{343.4}{m/s}$, và nó tăng khoảng $\qty{0.6}{m/s}$ cho mỗi độ. Các giá trị này lấy từ bộ dữ liệu `speed-of-sound-air`, dùng công thức của Cramer [@cramer1993]. Khối lượng riêng của nước, lực căng của một sợi dây và độ sâu của một cái ao cũng chỉ là giá trị của một trường hợp cụ thể, không phải hằng số.

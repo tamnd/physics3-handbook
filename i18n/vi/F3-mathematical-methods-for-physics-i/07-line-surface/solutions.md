@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F3-mathematical-methods-for-physics-i/07-line-surface/solutions.md
-source_hash: "5ec104e1"
+source_hash: "50a149c2"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ reviewed_by: ""
 ::: answer chk:lsi-flux
 1. $\Phi = vA\cos\theta = (\qty{8.0}{m/s})(\qty{1.2}{m^2})\cos 40^\circ = \qty{7.35}{m^3/s}$.
 2. Bằng không. Pháp tuyến của một mặt trong mặt phẳng $xz$ hướng dọc $\hat{\mathbf{y}}$, vuông góc với $\mathbf{E}$.
-3. Nó đổi dấu và giữ nguyên độ lớn.
+3. Thông lượng đổi dấu và giữ nguyên độ lớn.
 :::
 
 ::: answer chk:lsi-curved
@@ -48,8 +48,8 @@ reviewed_by: ""
 
 ::: answer chk:lsi-paths-data
 1. Mỗi bước dài $\sqrt{30^2 + 40^2}\ \mathrm{m} = \qty{50}{m}$, nên $L = \qty{100}{m}$.
-2. Độ cao tăng thực là $\qty{12.5}{m} - \qty{12.0}{m} = \qty{0.5}{m}$. Tổng độ cao leo được là $0{,}4 + 0{,}4\ \mathrm{m} = \qty{0.8}{m}$.
-3. Mỗi dao động nhỏ làm một bước dài thêm, nên độ dài tăng theo nhiễu. Công của trọng lực chỉ phụ thuộc vào độ cao của hai đầu, và nhiễu của các bước ở giữa triệt tiêu nhau.
+2. Độ lên cao ròng là $\qty{12.5}{m} - \qty{12.0}{m} = \qty{0.5}{m}$. Tổng độ cao leo được là $0{,}4 + 0{,}4\ \mathrm{m} = \qty{0.8}{m}$.
+3. Mỗi lần lệch qua lại làm một bước dài thêm, nên chiều dài tăng theo nhiễu. Công của trọng lực chỉ phụ thuộc vào độ cao của hai đầu, và nhiễu của các bước ở giữa triệt tiêu nhau.
 :::
 
 ## Công dọc theo một đường đi
@@ -59,7 +59,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lsi-predict-check
-(a) Trên đường tròn, $\mathbf{r}' = -\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}}$. Trường xoáy ở đó là $-\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}}$, nên $\mathbf{F} \cdot \mathbf{r}' = \sin^2 t + \cos^2 t = 1$, và tích phân từ 0 đến $2\pi$ là $2\pi$. Trường nguồn ở đó là $\cos t\,\hat{\mathbf{x}} + \sin t\,\hat{\mathbf{y}}$, nên $\mathbf{F} \cdot \mathbf{r}' = -\cos t\sin t + \sin t\cos t = 0$, và tích phân là 0. (b) Với $t$ từ 0 đến $-2\pi$, các hàm dưới dấu tích phân không đổi, và các tích phân là $-2\pi$ và 0. (c) Hạt cườm nhận công trong trường xoáy, vì trường đẩy nó dọc theo đường tròn tại mỗi điểm. Học sinh đó sai: một vòng kín chỉ cho không với một trường có thế, như trường nguồn, là gradient của $\tfrac12(x^2 + y^2)$.
+(a) Trên đường tròn, $\mathbf{r}' = -\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}}$. Trường xoáy ở đó là $-\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}}$, nên $\mathbf{F} \cdot \mathbf{r}' = \sin^2 t + \cos^2 t = 1$, và tích phân từ 0 đến $2\pi$ là $2\pi$. Trường nguồn ở đó là $\cos t\,\hat{\mathbf{x}} + \sin t\,\hat{\mathbf{y}}$, nên $\mathbf{F} \cdot \mathbf{r}' = -\cos t\sin t + \sin t\cos t = 0$, và tích phân là 0. (b) Với $t$ từ 0 đến $-2\pi$, các hàm dưới dấu tích phân không đổi, và các tích phân là $-2\pi$ và 0. (c) Hạt cườm nhận công trong trường xoáy, vì trường đẩy nó dọc theo đường tròn tại mỗi điểm. Học sinh đó sai: tích phân quanh một vòng kín luôn bằng không chỉ khi trường có thế, chẳng hạn trường nguồn, là gradient của $\tfrac12(x^2 + y^2)$.
 :::
 
 ::: answer exr:lsi-parabola-work
@@ -67,7 +67,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lsi-parabola-work
-(a) Lấy $\mathbf{r} = t\,\hat{\mathbf{x}} + t^2\,\hat{\mathbf{y}}$, với $t$ từ 0 đến 1. Khi đó $\mathbf{r}' = \hat{\mathbf{x}} + 2t\,\hat{\mathbf{y}}$ và $\mathbf{F} = t^2\,\hat{\mathbf{x}} + t^3\,\hat{\mathbf{y}}$, nên $\mathbf{F} \cdot \mathbf{r}' = t^2 + 2t^4$, với tích phân $1/3 + 2/5 = 11/15 = 0{,}733$. (b) Với $\mathbf{r} = t\,\hat{\mathbf{x}} + t\,\hat{\mathbf{y}}$, $\mathbf{F} \cdot \mathbf{r}' = t^2 + t^2$, với tích phân $2/3$. (c) Hai đường đi giữa cùng hai điểm cho hai giá trị, nên $\mathbf{F}$ không có tính độc lập với đường đi và không phải là một gradient. Phép thử cho $\partial(xy)/\partial x - \partial(x^2)/\partial y = y - 0 = y$, khác không.
+(a) Lấy $\mathbf{r} = t\,\hat{\mathbf{x}} + t^2\,\hat{\mathbf{y}}$, với $t$ từ 0 đến 1. Khi đó $\mathbf{r}' = \hat{\mathbf{x}} + 2t\,\hat{\mathbf{y}}$ và $\mathbf{F} = t^2\,\hat{\mathbf{x}} + t^3\,\hat{\mathbf{y}}$, nên $\mathbf{F} \cdot \mathbf{r}' = t^2 + 2t^4$, với tích phân $1/3 + 2/5 = 11/15 = 0{,}733$. (b) Với $\mathbf{r} = t\,\hat{\mathbf{x}} + t\,\hat{\mathbf{y}}$, $\mathbf{F} \cdot \mathbf{r}' = t^2 + t^2$, với tích phân $2/3$. (c) Hai đường đi giữa cùng hai điểm cho hai giá trị, nên tích phân của $\mathbf{F}$ phụ thuộc vào đường đi, và $\mathbf{F}$ không phải là một gradient. Phép thử cho $\partial(xy)/\partial x - \partial(x^2)/\partial y = y - 0 = y$, khác không.
 :::
 
 ::: answer exr:lsi-helix
@@ -75,7 +75,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lsi-helix
-(a) Lấy $\mathbf{r}(t) = 3{,}0\cos(8\pi t)\,\hat{\mathbf{x}} + 3{,}0\sin(8\pi t)\,\hat{\mathbf{y}} + 16t\,\hat{\mathbf{z}}$ tính bằng mét, với $t$ từ 0 đến 1. Trọng lượng là $-mg\,\hat{\mathbf{z}}$, nên $\mathbf{F} \cdot \mathbf{r}' = -mg \times \qty{16}{m}$, và tích phân theo $t$ là $W = -(\qty{60}{kg})(\const{g})(\qty{16}{m}) = \qty{-9417.6}{J}$, với $g = \const{g}$. Đây là $-mg\,\Delta z$, như @eq:lsi-gravity-work cho biết. (b) $\lvert \mathbf{r}' \rvert = \sqrt{(24\pi)^2 + 16^2}\ \mathrm{m} = \qty{77.08}{m}$ cho mỗi đơn vị của $t$, nên đường dốc dài \qty{77.08}{m}. (c) Lực cản lăn hướng ngược chiều chuyển động với độ lớn không đổi, nên $W = -\qty{15}{N} \times \qty{77.08}{m} = \qty{-1156}{J}$.
+(a) Lấy $\mathbf{r}(t) = 3{,}0\cos(8\pi t)\,\hat{\mathbf{x}} + 3{,}0\sin(8\pi t)\,\hat{\mathbf{y}} + 16t\,\hat{\mathbf{z}}$ tính bằng mét, với $t$ từ 0 đến 1. Trọng lực là $-mg\,\hat{\mathbf{z}}$, nên $\mathbf{F} \cdot \mathbf{r}' = -mg \times \qty{16}{m}$, và tích phân theo $t$ là $W = -(\qty{60}{kg})(\const{g})(\qty{16}{m}) = \qty{-9417.6}{J}$, với $g = \const{g}$. Đây là $-mg\,\Delta z$, như @eq:lsi-gravity-work cho biết. (b) $\lvert \mathbf{r}' \rvert = \sqrt{(24\pi)^2 + 16^2}\ \mathrm{m} = \qty{77.08}{m}$ cho mỗi đơn vị của $t$, nên đường dốc dài \qty{77.08}{m}. (c) Lực cản lăn hướng ngược chiều chuyển động với độ lớn không đổi, nên $W = -\qty{15}{N} \times \qty{77.08}{m} = \qty{-1156}{J}$.
 :::
 
 ## Trường có thế
@@ -101,7 +101,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lsi-gradient-test
-Phép thử @eq:lsi-curl-test cho (a) $2y - 2y = 0$, (b) $0 - 0 = 0$, (c) $2 - 1 = 1$, và (d) $-\sin y - (-\sin y) = 0$. Mặt phẳng không có lỗ thủng, nên các trường (a), (b) và (d) là gradient. Lấy tích phân $F_x$ theo $x$ và kiểm tra $F_y$ cho $\varphi = xy^2$, $\varphi = (x^3 + y^3)/3$ và $\varphi = x\cos y$. Với (c), các chặng đi dọc $x$ trước cho $2XY$, và đi dọc $y$ trước cho $XY$, nên không có thế nào.
+Phép thử @eq:lsi-curl-test cho (a) $2y - 2y = 0$, (b) $0 - 0 = 0$, (c) $2 - 1 = 1$, và (d) $-\sin y - (-\sin y) = 0$. Mặt phẳng không có lỗ, nên các trường (a), (b) và (d) là gradient. Lấy tích phân $F_x$ theo $x$ rồi kiểm tra lại với $F_y$, ta được $\varphi = xy^2$, $\varphi = (x^3 + y^3)/3$ và $\varphi = x\cos y$. Với (c), đi dọc $x$ trước thì được $2XY$, còn đi dọc $y$ trước thì được $XY$, nên không có thế nào.
 :::
 
 ::: answer exr:lsi-spring-2d
@@ -109,7 +109,7 @@ $W = \qty{-0.75}{J}$, trên mọi đường đi.
 :::
 
 ::: solution exr:lsi-spring-2d
-Lực là $-\nabla U$ với $U = \tfrac12 k(x^2 + y^2)$, nên theo @eq:lsi-work-potential $W = U(\mathrm{A}) - U(\mathrm{B}) = \tfrac12(\qty{50}{N/m})\bigl[(\qty{0.10}{m})^2 - (\qty{0.20}{m})^2\bigr] = \qty{-0.75}{J}$. Các lò xo cho một trường có thế, nên đường đi không quan trọng.
+Lực là $-\nabla U$ với $U = \tfrac12 k(x^2 + y^2)$, nên theo @eq:lsi-work-potential $W = U(\mathrm{A}) - U(\mathrm{B}) = \tfrac12(\qty{50}{N/m})\bigl[(\qty{0.10}{m})^2 - (\qty{0.20}{m})^2\bigr] = \qty{-0.75}{J}$. Lực của các lò xo là một trường có thế, nên đường đi không quan trọng.
 :::
 
 ::: answer exr:lsi-satellite
@@ -121,21 +121,21 @@ Lực là $-\nabla U$ với $U = \tfrac12 k(x^2 + y^2)$, nên theo @eq:lsi-work-
 :::
 
 ::: answer exr:lsi-closed-zero
-(a) Hàm dưới dấu tích phân là $-\mathrm{d}U/\mathrm{d}t$. (b) Một đường đi kín có $\mathrm{A} = \mathrm{B}$. (c) Ma sát cho công âm quanh một vòng.
+(a) Hàm dưới dấu tích phân là $-\mathrm{d}U/\mathrm{d}t$. (b) Một đường đi kín có $\mathrm{A} = \mathrm{B}$. (c) Công của lực ma sát quanh một vòng là âm.
 :::
 
 ::: solution exr:lsi-closed-zero
-(a) Dọc theo $\mathbf{r}(t)$ từ A tại $t_0$ đến B tại $t_1$, quy tắc đạo hàm hàm hợp cho $\mathrm{d}U(\mathbf{r}(t))/\mathrm{d}t = \nabla U \cdot \mathbf{r}'(t)$. Vậy $\mathbf{F} \cdot \mathbf{r}' = -\mathrm{d}U/\mathrm{d}t$, và theo định lí cơ bản của Chương 3, tích phân là $-[U(\mathrm{B}) - U(\mathrm{A})]$. (b) Một đường đi kín kết thúc ở nơi nó bắt đầu, nên $U(\mathrm{A}) - U(\mathrm{B}) = 0$. (c) Đẩy một cái hộp quanh một vòng kín trên sàn. Ở mỗi bước, ma sát sinh công $-\mu mg\,\mathrm{d}\ell < 0$, nên công quanh vòng bằng $-\mu mg$ nhân với độ dài của vòng, khác không. Theo (b), ma sát không thể là $-\nabla U$.
+(a) Dọc theo $\mathbf{r}(t)$ từ A tại $t_0$ đến B tại $t_1$, quy tắc đạo hàm hàm hợp cho $\mathrm{d}U(\mathbf{r}(t))/\mathrm{d}t = \nabla U \cdot \mathbf{r}'(t)$. Vậy $\mathbf{F} \cdot \mathbf{r}' = -\mathrm{d}U/\mathrm{d}t$, và theo định lí cơ bản của Chương 3, tích phân là $-[U(\mathrm{B}) - U(\mathrm{A})]$. (b) Một đường đi kín kết thúc ở chính nơi bắt đầu, nên $U(\mathrm{A}) - U(\mathrm{B}) = 0$. (c) Đẩy một cái hộp quanh một vòng kín trên sàn. Ở mỗi bước, ma sát sinh công $-\mu mg\,\mathrm{d}\ell < 0$, nên công quanh vòng bằng $-\mu mg$ nhân với độ dài của vòng, khác không. Theo (b), ma sát không thể là $-\nabla U$.
 :::
 
 ## Lưu số
 
 ::: answer exr:lsi-shear
-(a) $\Gamma = \qty{-0.80}{m^2/s}$. (b) Cạnh trên. (c) Nó quay theo chiều kim đồng hồ, với \qty{0.10}{rad/s}.
+(a) $\Gamma = \qty{-0.80}{m^2/s}$. (b) Cạnh trên. (c) Bánh xe quay theo chiều kim đồng hồ, với \qty{0.10}{rad/s}.
 :::
 
 ::: solution exr:lsi-shear
-(a) Đi vòng từ góc ở gốc tọa độ. Dọc theo bờ, $v = 0$. Đi lên cạnh phải, dòng chảy dọc theo $x$ còn các bước dọc theo $y$, nên $\mathbf{v} \cdot \mathrm{d}\boldsymbol{\ell} = 0$. Dọc cạnh trên, $y = \qty{2.0}{m}$ và $v = \qty{0.40}{m/s}$, và các bước đi ngược dòng chảy trên \qty{2.0}{m}, cho $\qty{-0.80}{m^2/s}$. Đi xuống cạnh trái, lại bằng 0. (b) Chỉ cạnh trên cho lưu số đó. Dòng chảy dọc cạnh trên nhanh hơn dọc theo bờ. (c) Tỉ số $\Gamma/A = \qty{-0.80}{m^2/s}/\qty{4.0}{m^2} = \qty{-0.20}{s^{-1}}$ bằng $2\omega$, nên bánh guồng quay với $\omega = \qty{-0.10}{rad/s}$, theo chiều kim đồng hồ trên hình. Nước ở xa bờ đẩy các cánh phía trên của nó mạnh hơn.
+(a) Đi vòng từ góc ở gốc tọa độ. Dọc theo bờ, $v = 0$. Đi lên cạnh phải, dòng chảy dọc theo $x$ còn các bước dọc theo $y$, nên $\mathbf{v} \cdot \mathrm{d}\boldsymbol{\ell} = 0$. Dọc cạnh trên, $y = \qty{2.0}{m}$ và $v = \qty{0.40}{m/s}$, và các bước đi ngược dòng chảy trên \qty{2.0}{m}, cho $\qty{-0.80}{m^2/s}$. Đi xuống cạnh trái, lại bằng 0. (b) Lưu số đó chỉ do cạnh trên. Nước chảy dọc cạnh trên nhanh hơn ở sát bờ, nơi nước đứng yên. (c) Tỉ số $\Gamma/A = \qty{-0.80}{m^2/s}/\qty{4.0}{m^2} = \qty{-0.20}{s^{-1}}$ bằng $2\omega$, nên bánh xe cánh gạt quay với $\omega = \qty{-0.10}{rad/s}$, theo chiều kim đồng hồ trên hình. Nước ở xa bờ đẩy các cánh phía trên mạnh hơn.
 :::
 
 ::: answer exr:lsi-wire-square
@@ -143,15 +143,15 @@ Lực là $-\nabla U$ với $U = \tfrac12 k(x^2 + y^2)$, nên theo @eq:lsi-work-
 :::
 
 ::: solution exr:lsi-wire-square
-(a) Trên cạnh $x = d$, với $y$ từ $-d$ đến $d$, bước đi là $\hat{\mathbf{y}}\,\mathrm{d}y$, và trường của @eq:lsi-wire-b bằng $\mu_0 I/(2\pi)$ nhân với @eq:lsi-wire-field. Vậy $\mathbf{B} \cdot \mathrm{d}\boldsymbol{\ell} = \frac{\mu_0 I}{2\pi}\,\frac{d}{d^2 + y^2}\,\mathrm{d}y$, và tích phân là $\frac{\mu_0 I}{2\pi}\bigl[\arctan(y/d)\bigr]_{-d}^{d} = \frac{\mu_0 I}{2\pi} \times \frac{\pi}{2} = \frac{\mu_0 I}{4}$. Với $I = \qty{5.0}{A}$, giá trị này là \qty{1.571e-6}{T m}. (b) Bốn cạnh giống nhau, nên lưu số là $\mu_0 I = \qty{6.283e-6}{T m}$, như @eq:lsi-ampere cho biết. (c) Đáp số không chứa $d$. Mỗi cạnh nhìn dây dẫn dưới một góc vuông, một phần tư vòng, với mọi $d$.
+(a) Trên cạnh $x = d$, với $y$ từ $-d$ đến $d$, bước đi là $\hat{\mathbf{y}}\,\mathrm{d}y$, và trường của @eq:lsi-wire-b bằng $\mu_0 I/(2\pi)$ nhân với @eq:lsi-wire-field. Vậy $\mathbf{B} \cdot \mathrm{d}\boldsymbol{\ell} = \frac{\mu_0 I}{2\pi}\,\frac{d}{d^2 + y^2}\,\mathrm{d}y$, và tích phân là $\frac{\mu_0 I}{2\pi}\bigl[\arctan(y/d)\bigr]_{-d}^{d} = \frac{\mu_0 I}{2\pi} \times \frac{\pi}{2} = \frac{\mu_0 I}{4}$. Với $I = \qty{5.0}{A}$, giá trị này là \qty{1.571e-6}{T m}. (b) Bốn cạnh giống nhau, nên lưu số là $\mu_0 I = \qty{6.283e-6}{T m}$, như @eq:lsi-ampere cho biết. (c) Đáp số không chứa $d$. Nhìn từ dây dẫn, mỗi cạnh chiếm một góc vuông, tức một phần tư vòng, với mọi $d$.
 :::
 
 ::: answer exr:lsi-wire-any-circle
-(a) $\mathbf{F} \cdot \mathbf{r}' = 1$ với mọi $R$. (b) Trên một đường tròn như vậy, $\mathbf{F}$ là gradient của góc cực. (c) Mặt phẳng bỏ đi gốc tọa độ có một lỗ thủng.
+(a) $\mathbf{F} \cdot \mathbf{r}' = 1$ với mọi $R$. (b) Trên một đường tròn như vậy, $\mathbf{F}$ là gradient của góc cực. (c) Mặt phẳng bỏ đi gốc tọa độ có một lỗ.
 :::
 
 ::: solution exr:lsi-wire-any-circle
-(a) Với $\mathbf{r} = R\cos t\,\hat{\mathbf{x}} + R\sin t\,\hat{\mathbf{y}}$, trường là $(-\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}})/R$ và $\mathbf{r}' = R(-\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}})$, nên $\mathbf{F} \cdot \mathbf{r}' = 1$ và lưu số là $2\pi$. (b) Một đường tròn không bao quanh gốc tọa độ nằm trong một nửa mặt phẳng không chứa gốc tọa độ. Trên nửa mặt phẳng đó, góc cực $\theta$ có một giá trị trơn tại mỗi điểm, và $\nabla\theta = \mathbf{F}$. Vậy lưu số bằng không theo @eq:lsi-closed-zero. (c) Phép thử đúng tại mọi điểm của mặt phẳng bỏ đi gốc tọa độ, nhưng miền đó có một lỗ thủng. Mọi thế đều phải là góc cực cộng một hằng số. Góc cực không thể trơn trên cả một vòng quanh gốc tọa độ, vì nó tăng thêm $2\pi$ sau mỗi vòng.
+(a) Với $\mathbf{r} = R\cos t\,\hat{\mathbf{x}} + R\sin t\,\hat{\mathbf{y}}$, trường là $(-\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}})/R$ và $\mathbf{r}' = R(-\sin t\,\hat{\mathbf{x}} + \cos t\,\hat{\mathbf{y}})$, nên $\mathbf{F} \cdot \mathbf{r}' = 1$ và lưu số là $2\pi$. (b) Một đường tròn không bao quanh gốc tọa độ nằm trong một nửa mặt phẳng không chứa gốc tọa độ. Trên nửa mặt phẳng đó, góc cực $\theta$ có một giá trị trơn tại mỗi điểm, và $\nabla\theta = \mathbf{F}$. Vậy lưu số bằng không theo @eq:lsi-closed-zero. (c) Phép thử đúng tại mọi điểm của mặt phẳng bỏ đi gốc tọa độ, nhưng miền đó có một lỗ. Mọi thế đều phải là góc cực cộng một hằng số. Góc cực không thể trơn trên cả một vòng quanh gốc tọa độ, vì nó tăng thêm $2\pi$ sau mỗi vòng.
 :::
 
 ## Thông lượng
@@ -177,15 +177,15 @@ Lực là $-\nabla U$ với $U = \tfrac12 k(x^2 + y^2)$, nên theo @eq:lsi-work-
 :::
 
 ::: solution exr:lsi-pipe
-(a) Dòng chảy dọc theo trục, vuông góc với tiết diện, nên $\Phi = \int v\,\mathrm{d}A$ với $\mathrm{d}A = s\,\mathrm{d}s\,\mathrm{d}\varphi$. Khi đó $\Phi = 2\pi v_0 \int_0^a (1 - s^2/a^2)\,s\,\mathrm{d}s = 2\pi v_0\,(a^2/2 - a^2/4) = \pi a^2 v_0/2 = \qty{6.28e-5}{m^3/s}$. (b) Nhân với $60\,000$ lít trên mỗi mét khối trên mỗi phút, được $\qty{3.77}{L/min}$. (c) Tốc độ trung bình là $\Phi/(\pi a^2) = v_0/2 = \qty{0.20}{m/s}$, bằng một nửa tốc độ trên trục.
+(a) Dòng chảy dọc theo trục, vuông góc với tiết diện, nên $\Phi = \int v\,\mathrm{d}A$ với $\mathrm{d}A = s\,\mathrm{d}s\,\mathrm{d}\varphi$. Khi đó $\Phi = 2\pi v_0 \int_0^a (1 - s^2/a^2)\,s\,\mathrm{d}s = 2\pi v_0\,(a^2/2 - a^2/4) = \pi a^2 v_0/2 = \qty{6.28e-5}{m^3/s}$. (b) Nhân với $60\,000$, hệ số đổi từ mét khối mỗi giây ra lít mỗi phút, ta được $\qty{3.77}{L/min}$. (c) Tốc độ trung bình là $\Phi/(\pi a^2) = v_0/2 = \qty{0.20}{m/s}$, bằng một nửa tốc độ trên trục.
 :::
 
 ::: answer exr:lsi-windscreen
-(a) Khoảng \qty{8.7}{L/h}. (b) Khoảng \qty{30}{L/h}. (c) Chuyển động thêm một thông lượng lớn qua kính.
+(a) Khoảng \qty{8.7}{L/h}. (b) Khoảng \qty{30}{L/h}. (c) Chuyển động của xe thêm một thông lượng lớn qua kính.
 :::
 
 ::: solution exr:lsi-windscreen
-(a) Kính nghiêng về phía sau $60^\circ$ so với phương thẳng đứng, nên pháp tuyến của nó chỉ về phía trước và lên trên, ở $60^\circ$ trên phương nằm ngang: $\hat{\mathbf{n}} = 0{,}5\,\hat{\mathbf{x}} + 0{,}866\,\hat{\mathbf{z}}$. Khi xe đỗ, chỉ sự rơi được tính: $\qty{10}{L/h}$ trên mỗi mét vuông mặt đất nằm ngang nhân với $0{,}866$, khoảng \qty{8.7}{L/h}. (b) Pháp tuyến nghiêng về phía trước một góc $\alpha = 30^\circ$. Theo @eq:lsi-umbrella với $c = (\qty{10}{mm/h})/(\qty{6.0}{m/s}) = 4{,}63 \times 10^{-7}$, $\Phi = c\,(\qty{12.5}{m/s} + \qty{5.20}{m/s})(\qty{1.0}{m^2}) = \qty{8.19e-6}{m^3/s}$, khoảng \qty{29.5}{L/h}. (c) Khi chạy nhanh, kính quét qua mưa, và lượng nước trên kính tăng lên 3,4 lần.
+(a) Kính nghiêng về phía sau $60^\circ$ so với phương thẳng đứng, nên pháp tuyến hướng về phía trước và lên trên, hợp với phương ngang một góc $60^\circ$: $\hat{\mathbf{n}} = 0{,}5\,\hat{\mathbf{x}} + 0{,}866\,\hat{\mathbf{z}}$. Khi xe đỗ, chỉ có chuyển động rơi của mưa đóng góp: $\qty{10}{L/h}$ trên mỗi mét vuông mặt đất nằm ngang nhân với $0{,}866$, khoảng \qty{8.7}{L/h}. (b) Pháp tuyến nghiêng về phía trước một góc $\alpha = 30^\circ$. Theo @eq:lsi-umbrella với $c = (\qty{10}{mm/h})/(\qty{6.0}{m/s}) = 4{,}63 \times 10^{-7}$, $\Phi = c\,(\qty{12.5}{m/s} + \qty{5.20}{m/s})(\qty{1.0}{m^2}) = \qty{8.19e-6}{m^3/s}$, khoảng \qty{29.5}{L/h}. (c) Khi xe chạy nhanh, kính quét qua mưa, và mỗi giây kính nhận lượng nước gấp 3,4 lần.
 :::
 
 ## Mặt cong và mặt kín
@@ -203,7 +203,7 @@ Lực là $-\nabla U$ với $U = \tfrac12 k(x^2 + y^2)$, nên theo @eq:lsi-work-
 :::
 
 ::: solution exr:lsi-cube-face
-(a) Theo @eq:lsi-gauss, $\Phi = \qty{2.0e-9}{C}/\varepsilon_0 = \qty{225.9}{N m^2/C}$. Nhìn từ tâm, sáu mặt giống nhau, nên mỗi mặt nhận một phần sáu, \qty{37.6}{N m^2/C}. (b) Tổng vẫn là $q/\varepsilon_0$ với mọi điểm bên trong. Mặt mà điện tích dịch về phía nó chiếm một phần lớn hơn của các hướng quanh điện tích, và thông lượng của nó tăng.
+(a) Theo @eq:lsi-gauss, $\Phi = \qty{2.0e-9}{C}/\varepsilon_0 = \qty{225.9}{N m^2/C}$. Nhìn từ tâm, sáu mặt giống nhau, nên mỗi mặt nhận một phần sáu, \qty{37.6}{N m^2/C}. (b) Tổng vẫn là $q/\varepsilon_0$ với mọi điểm bên trong. Khi điện tích dịch về phía một mặt, mặt đó chiếm một phần lớn hơn trong các hướng quanh điện tích, và thông lượng qua mặt đó tăng.
 :::
 
 ::: answer exr:lsi-line-charge
@@ -219,7 +219,7 @@ Lực là $-\nabla U$ với $U = \tfrac12 k(x^2 + y^2)$, nên theo @eq:lsi-work-
 :::
 
 ::: hint exr:lsi-sphere-flux
-Với (a), đặt $\mathrm{d}\mathbf{A}$ của @eq:lsi-sphere-area vào tích phân, và thấy rằng $r$ bị khử. Với (c), cắt hình lập phương thành các mảnh mà một hình nón hẹp từ gốc tọa độ cắt ra, và so sánh mỗi mảnh với mảnh của một mặt cầu trong cùng hình nón đó.
+Với (a), đặt $\mathrm{d}\mathbf{A}$ của @eq:lsi-sphere-area vào tích phân, và bạn sẽ thấy $r$ bị khử. Với (c), cắt hình lập phương thành các mảnh mà một hình nón hẹp từ gốc tọa độ cắt ra, và so sánh mỗi mảnh với mảnh của một mặt cầu trong cùng hình nón đó.
 :::
 
 ::: solution exr:lsi-sphere-flux
@@ -233,7 +233,7 @@ Với (a), đặt $\mathrm{d}\mathbf{A}$ của @eq:lsi-sphere-area vào tích ph
 :::
 
 ::: solution exr:lsi-track
-(a) Các bước trên bản đồ là \qty{41.23}{m}, \qty{43.01}{m}, \qty{43.01}{m}, \qty{39.05}{m} và \qty{42.72}{m}, với tổng \qty{209.0}{m} theo @eq:lsi-track-length. Với các độ cao tăng thêm 3,5; 5,5; 5,5; 3,5 và \qty{3.0}{m}, các bước dọc theo mặt đất cộng lại thành \qty{210.1}{m}. (b) Độ cao tăng thêm là $\qty{33.0}{m} - \qty{12.0}{m} = \qty{21.0}{m}$, và theo @eq:lsi-track-work, $W = -(\qty{70}{kg})(\const{g})(\qty{21.0}{m}) = \qty{-14.4}{kJ}$, với $g = \const{g}$. (c) Nếu sai số của các điểm định vị không phụ thuộc vào nhau, sai số của một bước có $\sigma_\delta^2 = 2 \times (\qty{3}{m})^2 = \qty{18}{m^2}$ theo mỗi hướng. Với các bước dài khoảng \qty{42}{m}, @eq:lsi-length-bias cho $18/(2 \times 42^2) = 0{,}005$, khoảng 0,5 phần trăm, hay \qty{1}{m} trên cả vết đi. Các bước dài giữ cho sai số nhỏ.
+(a) Các bước trên bản đồ là \qty{41.23}{m}, \qty{43.01}{m}, \qty{43.01}{m}, \qty{39.05}{m} và \qty{42.72}{m}, với tổng \qty{209.0}{m} theo @eq:lsi-track-length. Với các độ lên cao 3,5; 5,5; 5,5; 3,5 và \qty{3.0}{m}, các bước dọc theo mặt đất cộng lại thành \qty{210.1}{m}. (b) Độ lên cao là $\qty{33.0}{m} - \qty{12.0}{m} = \qty{21.0}{m}$, và theo @eq:lsi-track-work, $W = -(\qty{70}{kg})(\const{g})(\qty{21.0}{m}) = \qty{-14.4}{kJ}$, với $g = \const{g}$. (c) Nếu sai số của các điểm định vị không phụ thuộc vào nhau, sai số của một bước có $\sigma_\delta^2 = 2 \times (\qty{3}{m})^2 = \qty{18}{m^2}$ theo mỗi hướng. Với các bước dài khoảng \qty{42}{m}, @eq:lsi-length-bias cho $18/(2 \times 42^2) = 0{,}005$, khoảng 0,5 phần trăm, hay \qty{1}{m} trên cả vết đường đi. Nhờ các bước dài, sai số nhỏ.
 :::
 
 ::: answer exr:lsi-climb
@@ -247,11 +247,11 @@ Với (a), đặt $\mathrm{d}\mathbf{A}$ của @eq:lsi-sphere-area vào tích ph
 ## Bài thực hành trên ngọn đồi
 
 ::: answer exr:lsi-lab-heights
-(a) \qty{0.305}{Pa} mỗi phút; số đọc ở giữa tại A cách số đọc đầu tiên \qty{0.1}{Pa}. (b) \qty{23.96}{m} và \qty{24.03}{m}; \qty{-14.10}{kJ} và \qty{-14.14}{kJ}. (c) \qty{0.07(11)}{m}, không phải một hiệu thật. (d) \qty{25.2}{m} so với \qty{24.0}{m}.
+(a) \qty{0.305}{Pa} mỗi phút; số đọc thứ hai tại A lệch số đọc đầu tiên \qty{0.1}{Pa}. (b) \qty{23.96}{m} và \qty{24.03}{m}; \qty{-14.10}{kJ} và \qty{-14.14}{kJ}. (c) \qty{0.07(11)}{m}, không phải một hiệu thật. (d) \qty{25.2}{m} so với \qty{24.0}{m}.
 :::
 
 ::: solution exr:lsi-lab-heights
-(a) Số đọc cuối cùng ở A cao hơn số đọc đầu tiên $\qty{100907.0}{Pa} - \qty{100900.3}{Pa} = \qty{6.7}{Pa}$, sau \qty{22}{min}, nên độ trôi là \qty{0.305}{Pa} mỗi phút. Trừ đi $0{,}305\,t$ pascal, với $t$ tính bằng phút: số đọc ở giữa tại A trở thành $\qty{100902.2}{Pa} - \qty{1.8}{Pa} = \qty{100900.4}{Pa}$, cách số đọc đầu tiên \qty{0.1}{Pa}. Một độ trôi đều phù hợp với ba số đọc. (b) Ở đây $\rho g = \qty{11.248}{Pa/m}$. Ở B theo các bậc thang, số đọc đã hiệu chỉnh là $\qty{100632.0}{Pa} - \qty{1.2}{Pa} = \qty{100630.8}{Pa}$, và theo @eq:lsi-lab-height, $h = \qty{269.5}{Pa}/\qty{11.248}{Pa/m} = \qty{23.96}{m}$. Theo lối đi, $\qty{100634.9}{Pa} - \qty{4.9}{Pa} = \qty{100630.0}{Pa}$, và $h = \qty{270.3}{Pa}/\qty{11.248}{Pa/m} = \qty{24.03}{m}$. Công của trọng lực là $-mgh$: $-(\qty{60}{kg})(\const{g})(\qty{23.96}{m}) = \qty{-14.10}{kJ}$ theo các bậc thang và \qty{-14.14}{kJ} theo lối đi. (c) Hiệu dùng hai số đọc ở B, mỗi số đọc có sai số \qty{0.8}{Pa}, và độ trôi trong \qty{12}{min} giữa chúng. Độ trôi đến từ hai số đọc cách nhau \qty{22}{min}, nên sai số của nó là $\sqrt{2}\,\qty{0.8}{Pa}/22 = \qty{0.051}{Pa}$ mỗi phút, và \qty{0.62}{Pa} trong \qty{12}{min}. Gộp lại, $\sqrt{0{,}8^2 + 0{,}8^2 + 0{,}62^2} = \qty{1.29}{Pa}$, tức \qty{0.11}{m}. Hiệu là \qty{0.07(11)}{m}, nhỏ hơn một độ bất định, nên bài thực hành không thấy hiệu nào. Theo công, nó là \qty{0.04(7)}{kJ}. (d) Trên lối đi, các đoạn lên giữa các lần dừng là 5,07, 4,42, 7,70 và \qty{8.02}{m}, với một đoạn xuống \qty{1.18}{m} từ P2 tới P3. Các đoạn lên cộng lại được \qty{25.2}{m}. Công của trọng lực dùng các đoạn lên trừ các đoạn xuống, \qty{24.0}{m}, như trên các bậc thang, nơi mỗi bậc đều đi lên.
+(a) Số đọc cuối cùng ở A cao hơn số đọc đầu tiên $\qty{100907.0}{Pa} - \qty{100900.3}{Pa} = \qty{6.7}{Pa}$, sau \qty{22}{min}, nên độ trôi là \qty{0.305}{Pa} mỗi phút. Trừ đi $0{,}305\,t$ pascal, với $t$ tính bằng phút: số đọc thứ hai tại A trở thành $\qty{100902.2}{Pa} - \qty{1.8}{Pa} = \qty{100900.4}{Pa}$, lệch số đọc đầu tiên \qty{0.1}{Pa}. Một độ trôi đều phù hợp với ba số đọc. (b) Ở đây $\rho g = \qty{11.248}{Pa/m}$. Ở B theo các bậc thang, số đọc đã hiệu chỉnh là $\qty{100632.0}{Pa} - \qty{1.2}{Pa} = \qty{100630.8}{Pa}$, và theo @eq:lsi-lab-height, $h = \qty{269.5}{Pa}/\qty{11.248}{Pa/m} = \qty{23.96}{m}$. Theo lối đi, $\qty{100634.9}{Pa} - \qty{4.9}{Pa} = \qty{100630.0}{Pa}$, và $h = \qty{270.3}{Pa}/\qty{11.248}{Pa/m} = \qty{24.03}{m}$. Công của trọng lực là $-mgh$: $-(\qty{60}{kg})(\const{g})(\qty{23.96}{m}) = \qty{-14.10}{kJ}$ theo các bậc thang và \qty{-14.14}{kJ} theo lối đi. (c) Hiệu dùng hai số đọc ở B, mỗi số đọc có sai số \qty{0.8}{Pa}, và độ trôi trong \qty{12}{min} giữa chúng. Độ trôi được tính từ hai số đọc cách nhau \qty{22}{min}, nên sai số của nó là $\sqrt{2}\,\qty{0.8}{Pa}/22 = \qty{0.051}{Pa}$ mỗi phút, và \qty{0.62}{Pa} trong \qty{12}{min}. Gộp lại, $\sqrt{0{,}8^2 + 0{,}8^2 + 0{,}62^2} = \qty{1.29}{Pa}$, tức \qty{0.11}{m}. Hiệu là \qty{0.07(11)}{m}, nhỏ hơn một độ bất định, nên bài thực hành không thấy khác biệt nào. Tính theo công, hiệu là \qty{0.04(7)}{kJ}. (d) Trên lối đi, các đoạn lên giữa các lần dừng là 5,07, 4,42, 7,70 và \qty{8.02}{m}, với một đoạn xuống \qty{1.18}{m} từ P2 tới P3. Các đoạn lên cộng lại được \qty{25.2}{m}. Công của trọng lực dùng các đoạn lên trừ các đoạn xuống, \qty{24.0}{m}, như trên các bậc thang, nơi bước nào cũng đi lên.
 :::
 
 ::: answer exr:lsi-lab-noise
@@ -267,5 +267,5 @@ Với (a), đặt $\mathrm{d}\mathbf{A}$ của @eq:lsi-sphere-area vào tích ph
 :::
 
 ::: solution exr:lsi-lab-drag
-(a) $F = \tfrac12 (\qty{1.147}{kg/m^3})(\qty{0.24}{m^2})(\qty{3.0}{m/s})^2 = \qty{1.24}{N}$. (b) Lực cản hướng ngược với mỗi bước và có cùng độ lớn trên mỗi bước, nên công của nó bằng $-F$ nhân với chiều dài của tuyến đường: $-(\qty{1.24}{N})(\qty{62}{m}) = \qty{-77}{J}$ trên các bậc thang và $-(\qty{1.24}{N})(\qty{360}{m}) = \qty{-446}{J}$ trên lối đi. Công của trọng lực là $-(\qty{60}{kg})(\const{g})(\qty{24.0}{m}) = \qty{-14.1}{kJ}$ trên cả hai tuyến đường. Trên lối đi, lực cản thêm 3,2 phần trăm vào nó. (c) Lên và xuống theo lối đi là \qty{720}{m}, và lực cản thực hiện $-(\qty{1.24}{N})(\qty{720}{m}) = \qty{-892}{J}$. Trọng lực thực hiện \qty{-14.1}{kJ} khi lên và \qty{14.1}{kJ} khi xuống, tổng cộng 0. (d) Trọng lực có thế, $mgh$: công của nó chỉ phụ thuộc vào hai đầu và bằng không quanh vòng. Công của lực cản tăng theo chiều dài của tuyến đường và khác không quanh một vòng, nên lực cản không có thế.
+(a) $F = \tfrac12 (\qty{1.147}{kg/m^3})(\qty{0.24}{m^2})(\qty{3.0}{m/s})^2 = \qty{1.24}{N}$. (b) Lực cản hướng ngược với mỗi bước và có cùng độ lớn trên mỗi bước, nên công của nó bằng $-F$ nhân với chiều dài của tuyến đường: $-(\qty{1.24}{N})(\qty{62}{m}) = \qty{-77}{J}$ trên các bậc thang và $-(\qty{1.24}{N})(\qty{360}{m}) = \qty{-446}{J}$ trên lối đi. Công của trọng lực là $-(\qty{60}{kg})(\const{g})(\qty{24.0}{m}) = \qty{-14.1}{kJ}$ trên cả hai tuyến đường. Trên lối đi, công của lực cản bằng 3,2 phần trăm công của trọng lực. (c) Lên và xuống theo lối đi là \qty{720}{m}, và công của lực cản là $-(\qty{1.24}{N})(\qty{720}{m}) = \qty{-892}{J}$. Trọng lực thực hiện \qty{-14.1}{kJ} khi lên và \qty{14.1}{kJ} khi xuống, tổng cộng 0. (d) Trọng lực có thế, $mgh$: công của nó chỉ phụ thuộc vào hai đầu và bằng không quanh vòng. Công của lực cản tăng theo chiều dài của tuyến đường và khác không quanh một vòng, nên lực cản không có thế.
 :::

@@ -1,0 +1,9 @@
+# The labels of figs/T1/t1-04-opening.py in Vietnamese.
+'(a)~the lake': '(a)~mặt hồ'
+'(b)~temperature': '(b)~nhiệt độ'
+'air': 'không khí'
+'ice': 'băng'
+'water': 'nước'
+'heat': 'nhiệt'
+'$\text{depth}\ (\mathrm{m})$': '$\text{độ sâu}\ (\mathrm{m})$'
+'Two panels. (a) A cross-section of a frozen lake. Above is air at minus 15 degrees Celsius. A layer of ice 10 centimetres thick lies on the water, and wavy arrows of heat go up through it. The water under the ice is at 0 degrees Celsius, and near the bottom it is at 4 degrees. (b) A graph of the temperature, from minus 15 to 5 degrees Celsius, against the depth from 0 to 2 metres, with the depth growing downward. In the ice the temperature climbs steeply from minus 15 to 0 degrees. In the water it rises slowly to 4 degrees.': 'Hai hình. (a) Mặt cắt của một hồ đã đóng băng. Bên trên là không khí ở âm 15 độ Celsius. Một lớp băng dày 10 xentimét nằm trên mặt nước, và những mũi tên lượn sóng chỉ nhiệt đi lên qua lớp băng. Nước dưới lớp băng ở 0 độ Celsius, còn gần đáy thì ở 4 độ. (b) Đồ thị nhiệt độ, từ âm 15 đến 5 độ Celsius, theo độ sâu từ 0 đến 2 mét, độ sâu tăng dần xuống dưới. Trong lớp băng, nhiệt độ tăng vọt từ âm 15 lên 0 độ. Trong nước, nhiệt độ tăng chậm đến 4 độ.'

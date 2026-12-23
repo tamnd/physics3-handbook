@@ -9,11 +9,11 @@ A steady field makes no current in a loop at rest, however strong it is. Faraday
 :::
 
 ::: misconception mis:far-oppose-field (The induced current always makes a field opposite to the applied field)
-Lenz's rule says that the induced current opposes the change of the flux, not the flux (@sec:far-lenz). When the flux through a loop grows, the field of the induced current is opposite to the applied field. When the flux falls, the field of the induced current is in the same direction as the applied field, and it tries to keep the flux. In @fig:far-coil-pulse the emf has one sign while the magnet comes near and the other sign while it leaves, although the field of the magnet points the same way through the coil all the time.
+Lenz's rule says that the induced current opposes the change of the flux, not the flux (@sec:far-lenz). When the flux through a loop grows, the field of the induced current is opposite to the applied field. When the flux falls, the field of the induced current is in the same direction as the applied field, and it makes the flux fall more slowly. In @fig:far-coil-pulse the emf has one sign while the magnet comes near and the other sign while it leaves, although the field of the magnet points the same way through the coil all the time.
 :::
 
 ::: misconception mis:far-field-work (The magnetic field does the work that drives the current)
-The magnetic force on a moving charge is at right angles to its velocity, so it does no work. In the rod on rails, the energy that becomes heat in the resistor comes from the agent that pushes the rod (@sec:far-motional). The power of the push, $Fv$, is equal to the power $\mathcal{E}I$ in the circuit, @eq:far-rod-power. The magnetic force turns the push along the rod into a push along the wire, as @fig:far-rod-charges shows. Without the push the rod slows down, and its kinetic energy becomes the heat (@der:far-coast).
+The magnetic force on a moving charge is at right angles to its velocity, so it does no work. In the rod on rails, the energy that becomes heat in the resistor comes from the agent that pushes the rod (@sec:far-motional). The power of the push, $Fv$, is equal to the power $\mathcal{E}I$ in the circuit, @eq:far-rod-power. The magnetic force turns the push along the rails into a push on the charges along the rod, as @fig:far-rod-charges shows. Without the push the rod slows down, and its kinetic energy becomes the heat (@der:far-coast).
 :::
 
 ::: misconception mis:far-voltmeter (A voltmeter across two points in a changing field measures one definite voltage)

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.99pt" height="129.46pt" viewBox="0 0 295.99 129.46">
 <!-- figure e3-01-fizeau-curve from figs/E3/e3-01-fizeau-curve.py, function curve; fig:lit-fizeau-curve -->
-<metadata id="m3-figure">{"name": "e3-01-fizeau-curve", "source": "figs/E3/e3-01-fizeau-curve.py", "function": "curve", "labels": ["fig:lit-fizeau-curve"], "sha256": "c5a0600bae03b643de49be13bbccc4e02992608cb39d0b68804ab39d6bcd068a", "alt": "A graph of the fraction of light that comes back through the wheel against the turning rate, from 0 to 70 turns per second. It is a zigzag: 1 at rest, falling in a straight line to 0 at 12.06, rising to 1 at 24.1, falling to 0 at 36.2, and again to 0 at 60.3. A dot marks Fizeau's 12.6 turns per second, close to the first zero."}</metadata>
+<metadata id="m3-figure">{"name": "e3-01-fizeau-curve", "source": "figs/E3/e3-01-fizeau-curve.py", "function": "curve", "labels": ["fig:lit-fizeau-curve"], "sha256": "7d6f4b7bac8aa20f16b612cf4f2842695ca7d8e14e3f23d4cd5ee0517d3fd337", "alt": "A graph of the fraction of light that comes back through the wheel against the turning rate, from 0 to 70 turns per second. It is a zigzag: 1 at rest, falling in a straight line to 0 at 12.06, rising to 1 at 24.1, falling to 0 at 36.2, and again to 0 at 60.3. A dot marks Fizeau's 12.6 turns per second, close to the first zero."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

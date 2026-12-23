@@ -2,13 +2,13 @@
 title: The true brightness of a star
 ---
 
-Sirius is the brightest star of the night sky, with $m_V = -1.46$. Rigel, in Orion, has $m_V = 0.18$ in the Hipparcos catalogue [@esa1997] and looks 1.6 magnitudes fainter. Yet Rigel is about 100 times farther away. Brought to the distance of Sirius, it would outshine it by more than 8 magnitudes. An apparent magnitude mixes two things, the light that a star sends out and its distance. With the distances of the parallax, this section separates the two.
+Sirius is the brightest star of the night sky, with $m_V = -1.46$. Rigel, in Orion, has $m_V = 0.18$ in the Hipparcos catalogue [@esa1997] and looks 1.6 magnitudes fainter. Yet Rigel is about 100 times farther away. Brought to the distance of Sirius, it would outshine it by more than 8 magnitudes. An apparent magnitude mixes two things, the light that a star sends out and its distance. The parallax gives the distance, so the two can be pulled apart.
 
 ## Absolute magnitude
 
-To compare the light of stars, put them all at one distance. The astronomers' choice is 10 parsecs. The **absolute magnitude** $M_X$ of a star in the band $X$ is the apparent magnitude $m_X$ that it would have at $\qty{10}{pc}$, with nothing between it and us that dims its light. It belongs to the star, like the luminosity of @sec:tel-flux-and-luminosity, and it does not depend on where we stand.
+To compare the light of stars, put them all at one distance, and the astronomers' choice is 10 parsecs. The **absolute magnitude** $M_X$ of a star in the band $X$ is the apparent magnitude $m_X$ that it would have at $\qty{10}{pc}$. This assumes that nothing between it and us dims its light. It belongs to the star, like the luminosity of @sec:tel-flux-and-luminosity, and it does not depend on where we stand.
 
-The distance of 10 parsecs is a convention. Any fixed distance would do, and 10 pc gives absolute magnitudes in the same range as the apparent magnitudes of the stars we see. Like $m_X$, the absolute magnitude runs backwards: a star with the smaller $M_X$ sends out more light in the band $X$.
+The distance of 10 parsecs is a convention. Any fixed distance would do, but 10 pc gives absolute magnitudes in the same range as the apparent magnitudes of the stars we see. Like $m_X$, the absolute magnitude runs backwards: a star with the smaller $M_X$ sends out more light in the band $X$.
 
 ## The distance modulus
 
@@ -19,24 +19,24 @@ and the luminosity cancels. Since $-2.5 \times 2 = -5$ and the log of a reciproc
 $$ m_X - M_X = 5 \log_{10} \frac{d}{\qty{10}{pc}} . $$ {#eq:dst-distance-modulus}
 :::
 
-The difference $m_X - M_X$ is the **distance modulus** of a star. It depends only on the distance: $-5$ at 1 pc, 0 at 10 pc, 5 at 100 pc and 10 at 1000 pc. @fig:dst-modulus plots it on a log scale of distance, where it is a straight line that rises 5 magnitudes for each factor of 10 in distance.
+The difference $m_X - M_X$ is the **distance modulus** of a star. It depends only on the distance: $-5$ at 1 pc, 0 at 10 pc, 5 at 100 pc and 10 at 1000 pc. @fig:dst-modulus plots it on a log scale of distance. There it is a straight line that rises 5 magnitudes for each factor of 10 in distance.
 
 ::: figure fig:dst-modulus {fig=a1-06-modulus width=0.8}
 The distance modulus $m_V - M_V$ of @eq:dst-distance-modulus against the distance on a log scale, from 1 pc to 10 kpc. Six stars sit on the line at their distances from the parallax: Proxima Centauri [@reyle2021], and Sirius, Vega, Aldebaran, Betelgeuse and Deneb [@vanleeuwen2007]. The bars span the distances for the parallax plus and minus its standard error.
 :::
 
-@eq:dst-distance-modulus holds only in space that dims nothing, the condition of @eq:tel-inverse-square. Dust between the stars dims and reddens their light, and near the plane of the Galaxy it takes about 1 magnitude in $V$ for each kiloparsec of path [@carroll2007, Section 12.1]. With a dimming of $A_X$ magnitudes on the way, the star looks fainter by $A_X$, and $m_X - M_X = 5 \log_{10}(d/\qty{10}{pc}) + A_X$. For the stars of this section, all within a few hundred parsecs, the text takes $A_X = 0$. Chapter 10 returns to the dust.
+@eq:dst-distance-modulus holds only in space that dims nothing, the condition of @eq:tel-inverse-square. Dust between the stars dims and reddens their light. Near the plane of the Galaxy it takes about 1 magnitude in $V$ for each kiloparsec of path [@carroll2007, Section 12.1]. With a dimming of $A_X$ magnitudes on the way, the star looks fainter by $A_X$, and $m_X - M_X = 5 \log_{10}(d/\qty{10}{pc}) + A_X$. The stars of this section all lie within a few hundred parsecs, so the text takes $A_X = 0$. Chapter 10 returns to the dust.
 
 The parallax gives the distance, and with it the absolute magnitude. By @eq:dst-parsec a star of parallax $\varpi$ in arcseconds is at $d = 1/\varpi$ parsecs (@sec:dst-parsec). Put this into @eq:dst-distance-modulus with no dust: $5 \log_{10}(d/\qty{10}{pc}) = -5 \log_{10} \varpi - 5$, and
 $$ M_X = m_X + 5 + 5 \log_{10} \varpi . $$
-Here $\varpi$ is in arcseconds. A parallax measured with the standard error $\sigma_\varpi$ gives $M_X$ with the standard error $(5/\ln 10)\, \sigma_\varpi / \varpi = 2.17\, \sigma_\varpi/\varpi$ magnitudes. This rule holds when $\sigma_\varpi/\varpi$ is small, say below 0.1. For larger errors $1/\varpi$ itself is biased, @sec:dst-gaia.
+Here $\varpi$ is in arcseconds. A parallax measured with the standard error $\sigma_\varpi$ gives $M_X$ with the standard error $(5/\ln 10)\, \sigma_\varpi / \varpi = 2.17\, \sigma_\varpi/\varpi$ magnitudes. This rule holds when $\sigma_\varpi/\varpi$ is small, say below 0.1, but for larger errors $1/\varpi$ itself is biased, @sec:dst-gaia.
 
 ::: example ex:dst-sirius (The absolute magnitude of Sirius)
 Sirius A has $m_V = -1.46$ and the parallax $\varpi = \qty{0.37921}{″} \pm \qty{0.00158}{″}$ [@reyle2021]. Find its distance, its distance modulus and its absolute magnitude, with the uncertainty from the parallax.
 
 By @eq:dst-parsec, $d = \qty{1}{pc}/0.37921 = \qty{2.637}{pc}$, or 8.60 light-years. By @eq:dst-distance-modulus,
 $$ m_V - M_V = 5 \log_{10} 0.2637 = -2.894 , $$
-so $M_V = -1.46 + 2.894 = 1.43$. The relative error of the parallax is $0.00158/0.37921 = 0.0042$, so the error of $M_V$ is $2.17 \times 0.0042 = 0.009$, and $M_V = 1.43 \pm 0.01$. Sirius is nearer than 10 pc, so its modulus is negative: moved out to 10 pc it would fade by 2.89 magnitudes to $m_V = 1.43$, still a bright star.
+so $M_V = -1.46 + 2.894 = 1.43$. The relative error of the parallax is $0.00158/0.37921 = 0.0042$, so the error of $M_V$ is $2.17 \times 0.0042 = 0.009$, and $M_V = 1.43 \pm 0.01$. Sirius is nearer than 10 pc, so its modulus is negative. Moved out to 10 pc it would fade by 2.89 magnitudes to $m_V = 1.43$, still a bright star.
 :::
 
 ## The Sun at ten parsecs
@@ -57,7 +57,7 @@ The IAU gives the Sun the absolute magnitude 4.74 over all wavelengths, the bolo
 
 The absolute magnitude is a measure of the light that a star sends out. Two stars at the same distance of 10 pc have the flux ratio of their luminosities, by @eq:tel-inverse-square. Then @eq:tel-flux-ratio, with the absolute magnitudes in the place of the apparent ones, gives the luminosity in the band $X$ against that of the Sun:
 $$ \frac{L_X}{L_{X,\odot}} = 10^{-0.4 (M_X - M_{X,\odot})} . $$ {#eq:dst-absolute-luminosity}
-Both sides belong to one band. $L_X$ is the power that the star sends out in the band $X$, not its whole luminosity, and a red star and a blue star of the same $M_V$ differ in their total power. Chapter 8 adds the light of the other bands. Each $M_X$ also carries the condition of @eq:dst-distance-modulus: no dust, or a known $A_X$.
+Both sides belong to one band. $L_X$ is the power that the star sends out in the band $X$, not its whole luminosity. So a red star and a blue star of the same $M_V$ differ in their total power. Chapter 8 adds the light of the other bands. Each $M_X$ also carries the condition of @eq:dst-distance-modulus: no dust, or a known $A_X$.
 
 ::: example ex:dst-procyon (The luminosity of Procyon)
 Procyon A has $m_V = 0.37$ and $\varpi = \qty{0.28456}{″} \pm \qty{0.00126}{″}$ [@reyle2021]. Find the power it sends out in the band $V$, and compare it with that of the Sun, in two ways. Take the zero point $F_{V,0} = \qty{3.24e-9}{W/m^2}$ and the flux of the Sun in $V$ at 1 au, $\qty{164}{W/m^2}$ (@sec:tel-magnitudes).
@@ -74,7 +74,7 @@ Both ways agree: Procyon sends out 7.4 times as much light in $V$ as the Sun. Th
 
 ## The nearest and the brightest stars
 
-The 10 parsec sample is a census of all known stars, white dwarfs and brown dwarfs within 10 pc of the Sun, with the parallaxes of Gaia [@reyle2021]. Its version of 2023 lists 477 of them, in 354 systems. Of the 261 that have a $V$ magnitude in the sample, only 50 are of magnitude 6 or brighter.
+The 10 parsec sample counts all known stars, white dwarfs and brown dwarfs within 10 pc of the Sun. It uses the parallaxes of Gaia [@reyle2021], and its version of 2023 lists 477 of them, in 354 systems. Of the 261 that have a $V$ magnitude in the sample, only 50 are of magnitude 6 or brighter.
 
 @fig:dst-neighbourhood maps the 72 objects of the sample within 5 pc, to scale, as seen from above the plane of the Galaxy. Most of them are M dwarfs, small cool stars too faint for the eye. Only ten are stars of types A to K, like the Sun or hotter. In the whole sample, M stars make up about 61 percent of the stars and brown dwarfs [@reyle2021].
 
@@ -88,7 +88,7 @@ The 72 stars, white dwarfs and brown dwarfs within 5 pc of the Sun, to scale, se
 Absolute against apparent magnitude in $V$, with the brighter stars up. Filled dots: the 20 nearest stars and white dwarfs that have a $V$ magnitude [@reyle2021]. Hollow circles: the 22 stars of the sky of $m_V$ 1.5 or brighter, with the parallaxes of Hipparcos [@vanleeuwen2007; @esa1997]. Each sloping line holds the stars at one distance, by @eq:dst-distance-modulus. The dashed line marks the Sun, $M_V = 4.81$. The bars span the absolute magnitudes for the parallax plus and minus its standard error.
 :::
 
-The 22 brightest stars of the sky tell the other side of the story. Their apparent magnitudes in the Hipparcos catalogue lie between $-1.44$ and 1.50, but their absolute magnitudes run from 4.4 for Alpha Centauri to $-6.9$ for Rigel and Deneb. Only six of them lie within 10 pc, and six lie beyond 100 pc. Deneb, at 433 pc, sends out about 50000 times as much light in $V$ as the Sun. Proxima sends out about 20000 times less.
+The 22 brightest stars of the sky tell the other side of the story. Their apparent magnitudes in the Hipparcos catalogue lie between $-1.44$ and 1.50. Their absolute magnitudes, though, run from 4.4 for Alpha Centauri to $-6.9$ for Rigel and Deneb. Only six of them lie within 10 pc, and six lie beyond 100 pc. Deneb, at 433 pc, sends out about 50000 times as much light in $V$ as the Sun. Proxima sends out about 20000 times less.
 
 From Rigel at $M_V = -6.93$ to Wolf 359 at 16.60 is 23.53 magnitudes, a factor of $10^{0.4 \times 23.53} = 2.6 \times 10^9$ in light. The bright stars of our sky are a few rare giants seen from far away, and a few ordinary stars that happen to be near. The common stars are faint and near, and we see none of them with the eye. Chapter 8 sorts the stars by their absolute magnitude and their colour.
 

@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-04-two-heatings.py in Vietnamese.
+'(a)~fixed volume': '(a)~thể tích không đổi'
+'(b)~fixed pressure': '(b)~áp suất không đổi'
+'pins': 'chốt'
+'weight': 'quả nặng'
+'A sketch in two panels. Each shows a gas in a cylinder on a hot plate, with an arrow labelled Q going up into the gas. (a) Two pins lock the piston, so the volume stays fixed. The label reads Q equals C V delta T, and W equals 0. (b) The piston is free and carries a weight. It has risen from its old place, shown dashed, and the gas has done the work W prime equals p delta V. The label reads Q equals C p delta T.': 'Một hình phác gồm hai hình. Mỗi hình là khí trong xilanh đặt trên bếp điện, với một mũi tên ghi Q đi lên vào khối khí. (a) Hai chốt giữ chặt pit-tông, nên thể tích không đổi. Nhãn ghi Q bằng C V nhân delta T, và W bằng 0. (b) Pit-tông tự do và mang một quả nặng. Nó đã nâng lên khỏi vị trí cũ, vẽ bằng nét đứt, và khí đã thực hiện công W phẩy bằng p nhân delta V. Nhãn ghi Q bằng C p nhân delta T.'

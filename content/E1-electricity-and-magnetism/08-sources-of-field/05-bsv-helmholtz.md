@@ -21,9 +21,9 @@ $$ B_0 = \mu_0 N I R^2 \left(R^2 + \frac{R^2}{4}\right)^{-3/2} = \left(\frac{4}{
 
 A pair of coils at this spacing is a **Helmholtz coil**, after Hermann von Helmholtz, who used it about 1849 to make the field of a tangent galvanometer more even. Because the $z^2$ term is zero, the field differs from $B_0$ only by the $z^4$ term near the centre:
 $$ \frac{B(z)}{B_0} \approx 1 - \frac{144}{125}\,\frac{z^4}{R^4} . $$
-A fourth power stays small for a long way and then grows quickly. The field is within 1 percent of $B_0$ out to $z = 0.31R$ on the axis, a third of the way from the centre to each coil.
+A fourth power stays small for a long way and then grows quickly. On the axis the field is within 1 percent of $B_0$ out to $z = 0.31R$. This is more than half of the way from the centre to each coil.
 
-@fig:bsv-helmholtz-spacing shows @eq:bsv-two-coils for three spacings. At $d = R/2$ the field has one peak, at $d = 3R/2$ it has a dip at the centre, and at $d = R$ it is flat over the middle third. @fig:bsv-helmholtz shows the field lines of the pair and the region where the field is within 1 percent of $B_0$.
+@fig:bsv-helmholtz-spacing shows @eq:bsv-two-coils for three spacings. At $d = R/2$ the field has one peak, at $d = 3R/2$ it has a dip at the centre, and at $d = R$ it is flat in the middle. @fig:bsv-helmholtz shows the field lines of the pair and the region where the field is within 1 percent of $B_0$.
 
 ::: figure fig:bsv-helmholtz-spacing {fig=e1-08-helmholtz-spacing width=0.9 interactive=helmholtz-spacing}
 The field on the axis of two coils of radius $R$, in units of $\mu_0 N I/R$, against $z/R$, for the spacings $d = R/2$, $d = R$ and $d = 3R/2$. At $d = R$ the top is flat: the band shows where the field is within 1 percent of its centre value. On the site a slider sets the spacing.
@@ -45,7 +45,7 @@ The field is within 1 percent for $|z| < 0.31R = \qty{4.7}{cm}$, over \qty{9.4}{
 
 ## The magnet of an MRI scanner
 
-A scanner for magnetic resonance imaging (MRI) puts the body in a field of \qty{1.5}{T} or \qty{3}{T} that must be uniform to a few parts in a million over a sphere of about \qty{40}{cm}. The reason is that the protons of the body turn their spins round the field at a rate proportional to $B$, and the scanner finds where each signal comes from by its rate. A field that is not uniform would put a signal in the wrong place.
+A scanner for magnetic resonance imaging (MRI) puts the body in a field of \qty{1.5}{T} or \qty{3}{T} that must be uniform to a few parts in a million over a sphere of about \qty{40}{cm}. In the field, the spins of the protons of the body turn round it at a rate proportional to $B$. The scanner finds where each signal comes from by its rate. A field that is not uniform would put a signal in the wrong place.
 
 No pair of coils is flat enough. The [magnet]{.idx key="MRI magnet"} is a short, wide solenoid of wire that superconducts at \qty{4}{K}, with a current of a few hundred amperes that flows for years without a source. Its turns are not evenly spaced: like the Helmholtz pair, which cancels the $z^2$ term with two coils, a magnet with six groups of turns (three pairs) can cancel the terms in $z^2$ and $z^4$, and magnets with more groups also cancel $z^6$ and higher terms. Small extra coils, and pieces of iron set in place at the hospital, correct what is left. Inside it, [three more coils]{.idx key="MRI magnet!gradient coils"} change the field by small amounts that grow linearly along $x$, $y$ and $z$. They are pairs with opposite currents, whose fields cancel at the centre and grow in the two directions. @fig:bsv-mri shows such a magnet and its field on the axis.
 

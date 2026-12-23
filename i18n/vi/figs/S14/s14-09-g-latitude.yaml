@@ -1,0 +1,7 @@
+# The labels of figs/S14/s14-09-g-latitude.py in Vietnamese.
+'latitude (degrees)': 'vĩ độ (độ)'
+'Ho Chi Minh City': 'TP. Hồ Chí Minh'
+'Hanoi': 'Hà Nội'
+'Oslo': 'Oslo'
+'North Pole': 'Bắc Cực'
+'A graph of the acceleration of free fall g in metres per second squared, from 9.78 to 9.83, against the latitude in degrees, from 0 to 90. A smooth curve starts flat at 9.780 at the equator, rises most steeply near 45 degrees, and levels off at 9.832 at the pole. Dots on the curve mark Ho Chi Minh City, Hanoi, Oslo and the North Pole.': 'Đồ thị của gia tốc rơi tự do g tính bằng mét trên giây bình phương, từ 9,78 đến 9,83, theo vĩ độ tính bằng độ, từ 0 đến 90. Một đường cong trơn bắt đầu nằm ngang ở 9,780 tại xích đạo, dốc nhất gần 45 độ, và nằm ngang trở lại ở 9,832 tại cực. Các chấm trên đường cong đánh dấu TP. Hồ Chí Minh, Hà Nội, Oslo và Bắc Cực.'

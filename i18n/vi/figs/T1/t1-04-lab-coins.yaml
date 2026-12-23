@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-04-lab-coins.py in Vietnamese.
+'(a)~the flask': '(a)~bình'
+'(b)~the readings': '(b)~số đọc'
+'probe': 'đầu dò'
+'water': 'nước'
+'coins': 'đồng xu'
+'coins in': 'thả xu'
+'Two panels. (a) A vacuum flask with a double wall, closed by a stopper. A probe goes through the stopper into the water. A small pile of coins lies on the bottom. (b) Simulated readings, a graph of the temperature of the water in degrees Celsius, from 19.5 to 25, against the time in seconds, from 0 to 300. The readings stay at 20.0 up to 60 seconds, when the coins go in. They jump to 24.4 within a minute, then fall slowly in a straight line, to 24.06 at 300 seconds. The straight line through the late readings, carried back to 60 seconds, meets it at 24.58.': 'Hai hình. (a) Bình giữ nhiệt có hai lớp vỏ, đậy bằng nút. Đầu dò xuyên qua nút, cắm vào nước. Một đống đồng xu nhỏ nằm dưới đáy. (b) Số đọc mô phỏng, đồ thị nhiệt độ của nước tính bằng độ Celsius, từ 19,5 đến 25, theo thời gian tính bằng giây, từ 0 đến 300. Số đọc giữ ở 20,0 đến giây thứ 60, lúc thả xu vào. Trong vòng một phút nó vọt lên 24,4, rồi giảm chậm theo đường thẳng, còn 24,06 ở giây thứ 300. Đường thẳng qua các số đọc muộn, kéo ngược về giây thứ 60, cắt trục thời điểm ấy ở 24,58.'

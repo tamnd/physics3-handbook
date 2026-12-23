@@ -1,0 +1,8 @@
+# The labels of figs/F2/f2-07-opening.py in Vietnamese.
+'$\text{shelf}$': '$\text{kệ}$'
+'$\text{tape}$': '$\text{thước dây}$'
+'$\text{box}$': '$\text{hộp}$'
+'(a)~one tape, two lengths': '(a)~một thước dây, hai chiều dài'
+'$\text{slope } 0.800/1.200$': '$\text{hệ số góc } 0.800/1.200$'
+'(b)~the errors of 400 simulated tapes': '(b)~sai số của 400 thước dây mô phỏng'
+'Two panels. (a) A sketch of a shelf, a long plank, with a tape laid along its top, and below it a box with a second stretch of tape along its top. Dimension lines give 1.200 m for the shelf and 0.800 m for the box. (b) A scatter plot of delta 2 against delta 1, both in mm from -3.5 to 3.5, with 400 dots. The dots form a narrow cloud along a dashed line through the origin labelled slope 0.800/1.200. A note reads r = 0.93.': 'Hai hình. (a) Hình vẽ một cái kệ, một tấm ván dài, với một thước dây đặt dọc mặt trên, và bên dưới là một cái hộp với một đoạn thước dây khác dọc mặt trên. Các đường kích thước ghi 1,200 m cho cái kệ và 0,800 m cho cái hộp. (b) Đồ thị phân tán của delta 2 theo delta 1, cả hai tính bằng mm từ -3,5 đến 3,5, với 400 chấm. Các chấm tạo thành một đám hẹp dọc theo một đường nét đứt qua gốc tọa độ ghi hệ số góc 0,800/1,200. Một ghi chú ghi r = 0,93.'

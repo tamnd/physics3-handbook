@@ -13,11 +13,11 @@ Lấy $\mathbf{F} = xy\,\hat{\mathbf{x}} + yz\,\hat{\mathbf{y}} + zx\,\hat{\math
 :::
 
 ::: exercise exr:ith-cone-volume {level=1 kind=derivation}
-Dùng @eq:ith-volume. (a) Một hình nón hay hình chóp có đỉnh tại gốc và một đáy phẳng diện tích $A$ cách đỉnh một khoảng $h$. Chứng tỏ rằng $V = Ah/3$, dù đáy có hình dạng nào. (b) Làm tương tự với một hình lập phương cạnh $\ell$ có một góc tại gốc. (c) Chứng tỏ rằng kết quả không phụ thuộc vào gốc. Kiểm tra trên một quả cầu bán kính $a$, với gốc ở tâm và trên mặt cầu.
+Dùng @eq:ith-volume. (a) Một hình nón hay hình chóp có đỉnh tại gốc và một đáy phẳng diện tích $A$ cách đỉnh một khoảng $h$. Chứng tỏ rằng $V = Ah/3$, dù đáy có hình dạng nào. (b) Làm tương tự với một hình lập phương cạnh $\ell$ có một đỉnh tại gốc. (c) Chứng tỏ rằng kết quả không phụ thuộc vào gốc. Kiểm tra trên một quả cầu bán kính $a$, với gốc ở tâm và trên mặt cầu.
 :::
 
 ::: exercise exr:ith-cloud-layer {level=1 kind=context}
-Mô hình hóa lớp điện tích dương của một đám mây dông như một tấm rộng có bề dày $2d$, với $d = \qty{500}{m}$ và $\rho_q = \qty{1.0}{nC/m^3}$ đều, đứng một mình trong không gian. (a) Dùng một hộp cắt ngang lớp, và tính đối xứng, để tìm trường bên trong và bên ngoài theo độ cao $z$ tính từ giữa lớp. (b) Tìm trường tại mép lớp và tại $z = \qty{250}{m}$ (@fig:ith-exr-slab). (c) Kiểm tra trường bên trong bằng dạng vi phân của định luật Gauss. (d) Lớp thực có bề ngang khoảng \qty{5}{km}. Tìm điện tích của nó, và trường của nó tại \qty{20}{km}, nơi nó trông như một điểm. Mô hình tấm rộng đúng ở đâu?
+Mô hình hóa lớp điện tích dương của một đám mây dông như một tấm rộng có bề dày $2d$, với $d = \qty{500}{m}$ và $\rho_q = \qty{1.0}{nC/m^3}$ đều, và không có điện tích nào khác ở gần. (a) Dùng một hộp cắt ngang lớp, và tính đối xứng, để tìm trường bên trong và bên ngoài theo độ cao $z$ tính từ giữa lớp. (b) Tìm trường tại mép lớp và tại $z = \qty{250}{m}$ (@fig:ith-exr-slab). (c) Kiểm tra trường bên trong bằng dạng vi phân của định luật Gauss. (d) Lớp thực có bề ngang khoảng \qty{5}{km}. Tìm điện tích của nó, và trường của nó tại \qty{20}{km}, nơi nó trông như một điểm. Mô hình tấm rộng đúng ở đâu?
 :::
 
 ::: figure fig:ith-exr-slab {fig=f3-08-exr-slab width=0.7}
@@ -25,7 +25,7 @@ Trường $E_z$ của một lớp điện tích dày \qty{1}{km} với $\rho_q =
 :::
 
 ::: exercise exr:ith-shell-hole {level=3 kind=derivation}
-Một vỏ cầu mỏng bán kính $R = \qty{0.15}{m}$ mang điện tích $Q = \qty{10}{nC}$, phân bố đều. Một lỗ tròn bán kính $b = \qty{1.0}{cm}$ được khoét trên vỏ, và điện tích của mẩu bị khoét bị lấy đi cùng với nó (@fig:ith-exr-shell-hole). (a) Một mặt cầu bên trong vỏ, có tâm tại tâm của vỏ, vẫn có thông lượng bằng không. Chứng tỏ rằng dù vậy trường bên trong không bằng không, và cho biết bước nào của lập luận cho vỏ nguyên vẹn không còn đúng. (b) Tìm độ lớn và hướng của trường tại tâm. (c) Tìm trường tại tâm của lỗ, và so sánh với trường ngay bên ngoài vỏ nguyên vẹn.
+Một vỏ cầu mỏng bán kính $R = \qty{0.15}{m}$ mang điện tích $Q = \qty{10}{nC}$, phân bố đều. Một lỗ tròn bán kính $b = \qty{1.0}{cm}$ được khoét trên vỏ, và điện tích trên mẩu bị khoét cũng mất theo (@fig:ith-exr-shell-hole). (a) Một mặt cầu bên trong vỏ, có tâm tại tâm của vỏ, vẫn có thông lượng bằng không. Chứng tỏ rằng dù vậy trường bên trong không bằng không, và cho biết bước nào của lập luận cho vỏ nguyên vẹn không còn đúng. (b) Tìm độ lớn và hướng của trường tại tâm. (c) Tìm trường tại tâm của lỗ, và so sánh với trường ngay bên ngoài vỏ nguyên vẹn.
 :::
 
 ::: figure fig:ith-exr-shell-hole {fig=f3-08-exr-shell-hole width=0.6}
@@ -43,7 +43,7 @@ Gia tốc trọng trường bên trong một Trái Đất mô hình gồm hai l�
 ## Tính liên tục
 
 ::: exercise exr:ith-capacitor {level=2 kind=derivation}
-Hai bản vuông diện tích $A = \qty{0.010}{m^2}$ cách nhau $d = \qty{1.0}{mm}$. Từ $t = 0$, dòng điện $I = I_0 e^{-t/\tau}$, với $I_0 = \qty{8.0}{nA}$ và $\tau = \qty{0.10}{s}$, chạy vào một bản và rời khỏi bản kia. (a) Với một mặt kín bao quanh bản thứ nhất, tìm $Q(t)$, $Q(\tau)$ và điện tích cuối cùng. (b) Với một hộp dẹt có một mặt trong kim loại và một mặt trong khe, chứng tỏ rằng $E = Q/(\varepsilon_0 A)$. Bạn giả thiết điều gì? Tìm trường cuối cùng và hiệu điện thế $Ed$. (c) Chứng tỏ rằng $\varepsilon_0 A\,\partial E/\partial t = I$, và tìm $\partial E/\partial t$ tại $t = 0$. Điều này giải quyết thế nào câu đố về hai mặt ở cuối @sec:ith-faraday-ampere?
+Hai bản vuông diện tích $A = \qty{0.010}{m^2}$ cách nhau $d = \qty{1.0}{mm}$. Từ $t = 0$, dòng điện $I = I_0 e^{-t/\tau}$, với $I_0 = \qty{8.0}{nA}$ và $\tau = \qty{0.10}{s}$, chạy vào một bản và rời khỏi bản kia. (a) Với một mặt kín bao quanh bản thứ nhất, tìm $Q(t)$, $Q(\tau)$ và điện tích cuối cùng. (b) Với một hộp dẹt có một mặt trong kim loại và một mặt trong khe, chứng tỏ rằng $E = Q/(\varepsilon_0 A)$. Bạn đã giả thiết những gì? Tìm trường cuối cùng và hiệu điện thế $Ed$. (c) Chứng tỏ rằng $\varepsilon_0 A\,\partial E/\partial t = I$, và tìm $\partial E/\partial t$ tại $t = 0$. Điều này giải quyết thế nào câu đố về hai mặt ở cuối @sec:ith-faraday-ampere?
 :::
 
 ## Green, Stokes, Faraday và Ampère
@@ -75,7 +75,7 @@ Một cáp đồng trục có một dây bán kính $a = \qty{0.50}{mm}$ nằm t
 ## Không có từ tích, dữ liệu và tính toán
 
 ::: exercise exr:ith-magnet-end {level=2 kind=context}
-Một nam châm hình trụ bán kính $a = \qty{5.0}{mm}$ có từ trường khoảng \qty{0.40}{T} bên trong, dọc theo trục từ S đến N. Một mặt cầu bao quanh đầu bắc cắt ngang nam châm ở giữa (@fig:ith-exr-magnet-end). (a) Các đường sức rời mặt cầu qua phần nằm bên ngoài nam châm. Tìm từ thông đó, và cho biết các đường sức đi vào trở lại ở đâu. (b) Một mô hình có một từ tích ở mỗi đầu, giống như một lưỡng cực điện, cho trường bên trong hướng từ N sang S. Mô hình đó cho từ thông ra khỏi mặt cầu bằng bao nhiêu? Phép đo nào quyết định? (c) Một điện thoại được mang đi trên phần mặt cầu bên ngoài nam châm tìm được \qty{3.1e-5}{Wb} đi ra. Điều này có chứng tỏ có một từ tích không?
+Một nam châm hình trụ bán kính $a = \qty{5.0}{mm}$ có từ trường khoảng \qty{0.40}{T} bên trong, dọc theo trục từ S đến N. Một mặt cầu bao quanh đầu bắc cắt ngang nam châm ở giữa (@fig:ith-exr-magnet-end). (a) Các đường sức rời mặt cầu qua phần nằm bên ngoài nam châm. Tìm từ thông đó, và cho biết các đường sức đi vào trở lại ở đâu. (b) Một mô hình có một từ tích ở mỗi đầu, giống như một lưỡng cực điện, cho trường bên trong hướng từ N sang S. Mô hình đó cho từ thông ra khỏi mặt cầu bằng bao nhiêu? Phép đo nào phân biệt được hai mô hình? (c) Một điện thoại được mang đi trên phần mặt cầu bên ngoài nam châm tìm được \qty{3.1e-5}{Wb} đi ra. Điều này có chứng tỏ có một từ tích không?
 :::
 
 ::: figure fig:ith-exr-magnet-end {fig=f3-08-exr-magnet-end width=0.7}
@@ -89,7 +89,7 @@ Tệp `br-sphere.csv` của `wmm2025` cho $B_r$ và diện tích các ô trên m
 ## Bài thực hành hộp nam châm
 
 ::: exercise exr:ith-lab-earth {level=1 kind=estimation}
-Trong @lab:ith-magnet-box, từ trường của Trái Đất là \qty{50}{\mu T}, hướng 60° dưới phương nằm ngang, và mỗi mặt có diện tích \qty{0.01}{m^2}. (a) Giữ hộp đứng yên và mang điện thoại quanh nó, mặt lưng lần lượt áp lên từng mặt. Chứng tỏ rằng từ trường của Trái Đất thêm một từ thông vào mỗi mặt nhưng không thêm gì vào từ thông tổng. (b) Trong bài thực hành, hộp xoay dưới một điện thoại nằm phẳng ở trên. Nếu bỏ bước trừ nền, từ trường của Trái Đất thêm bao nhiêu vào mỗi mặt và vào từ thông tổng? So sánh với độ bất định \qty{0.061}{\mu Wb} của bài thực hành. (c) Thép trong một điện thoại làm nó đọc thừa \qty{5}{\mu T} dọc theo trục $z$ của nó. Điều này làm gì với từ thông tổng theo cách của (a), và trong bài thực hành? Bước nào của bài thực hành loại bỏ nó?
+Trong @lab:ith-magnet-box, từ trường của Trái Đất là \qty{50}{\mu T}, hướng 60° dưới phương nằm ngang, và mỗi mặt có diện tích \qty{0.01}{m^2}. (a) Giữ hộp đứng yên và mang điện thoại quanh nó, mặt lưng lần lượt áp lên từng mặt. Chứng tỏ rằng từ trường của Trái Đất thêm một từ thông vào mỗi mặt nhưng không thêm gì vào từ thông tổng. (b) Trong bài thực hành, hộp xoay dưới một điện thoại nằm phẳng ở trên. Nếu bỏ bước trừ nền, từ trường của Trái Đất thêm bao nhiêu vào mỗi mặt và vào từ thông tổng? So sánh với độ bất định \qty{0.061}{\mu Wb} của bài thực hành. (c) Thép trong một điện thoại làm nó đọc thừa \qty{5}{\mu T} dọc theo trục $z$ của nó. Điều này ảnh hưởng thế nào đến từ thông tổng khi đo theo cách của (a), và khi đo như trong bài thực hành? Bước nào của bài thực hành loại bỏ nó?
 :::
 
 ::: exercise exr:ith-lab-touch {level=2 kind=derivation}
@@ -99,5 +99,5 @@ $$ B_z = \frac{\mu_0 m}{4\pi}\,\frac{2d^2 - s^2}{(s^2 + d^2)^{5/2}} . $$
 :::
 
 ::: exercise exr:ith-lab-grid {level=3 kind=computation}
-Lấy mô hình của @lab:ith-magnet-box không có nhiễu và không có sai số vị trí: một lưỡng cực \qty{0.25}{A.m^2} tại $(1{,}5;\ 0{,}5;\ -1{,}0)$ cm tính từ tâm hộp, nghiêng 30° từ $+z$ về phía $+x$. Một lưới mịn cho \qty{-1.26275}{\mu Wb} qua hình vuông cạnh \qty{10}{cm} nằm ở \qty{4}{mm} bên ngoài mặt $-z$. (a) Với một chương trình, tìm từ thông này bằng quy tắc điểm giữa trên $n$ nhân $n$ ô, với $n = 5$, 10 và 20, và sai số của mỗi kết quả. Sai số giảm theo thừa số nào khi $n$ tăng gấp đôi? (b) Mỗi điểm lưới lệch \qty{2}{mm} theo mỗi hướng. Chứng tỏ rằng phần này của độ bất định giảm theo $1/n$, và tìm nó với $n = 10$ và 20 từ \qty{0.038}{\mu Wb} tại $n = 5$. (c) Bạn có thời gian cho 600 số đọc: 10 nhân 10 điểm trên mỗi mặt, hoặc 5 nhân 5 điểm đọc bốn lần, mỗi lần đặt lại điện thoại. Với các phần của từ thông tổng trong bảng của bài thực hành, lựa chọn nào làm độ bất định của nó giảm một nửa?
+Lấy mô hình của @lab:ith-magnet-box không có nhiễu và không có sai số vị trí: một lưỡng cực \qty{0.25}{A.m^2} tại $(1{,}5;\ 0{,}5;\ -1{,}0)$ cm tính từ tâm hộp, nghiêng 30° từ $+z$ về phía $+x$. Một lưới mịn cho \qty{-1.26275}{\mu Wb} qua hình vuông cạnh \qty{10}{cm} nằm ở \qty{4}{mm} bên ngoài mặt $-z$. (a) Với một chương trình, tìm từ thông này bằng quy tắc điểm giữa trên $n$ nhân $n$ ô, với $n = 5$, 10 và 20, và sai số của mỗi kết quả. Sai số giảm theo thừa số nào khi $n$ tăng gấp đôi? (b) Mỗi điểm lưới lệch \qty{2}{mm} theo mỗi hướng. Chứng tỏ rằng phần này của độ bất định giảm theo $1/n$, và tìm nó với $n = 10$ và 20 từ \qty{0.038}{\mu Wb} tại $n = 5$. (c) Bạn có thời gian cho 600 số đọc: 10 nhân 10 điểm trên mỗi mặt, hoặc 5 nhân 5 điểm đọc bốn lần, mỗi lần đặt lại điện thoại. Với các phần của từ thông tổng trong bảng của bài thực hành, lựa chọn nào làm độ bất định của từ thông tổng giảm một nửa?
 :::

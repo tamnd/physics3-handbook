@@ -64,7 +64,7 @@ def get(name: str, query: dict) -> list[dict]:
     path = os.path.join(RAW, name)
     if not os.path.exists(path):
         url = MIRROR + urllib.parse.urlencode(query, safe=",")
-        req = urllib.request.Request(url, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as f:
             f.write(r.read())
     lines = [ln.rstrip("\n").split("\t") for ln in open(path, encoding="utf-8")

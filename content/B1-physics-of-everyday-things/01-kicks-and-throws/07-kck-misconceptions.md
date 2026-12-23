@@ -5,7 +5,7 @@ title: Misconceptions about balls in flight
 Everyone who has kicked or thrown a ball has ideas about its flight. Each box below names a common idea, says why it fails and points to the section that settles it.
 
 ::: misconception mis:kck-always-45 (The best angle is always 45 degrees)
-"Throw at 45 degrees and the ball goes farthest." This holds only for a ball launched from the ground that lands at the same height. It also needs no air, and a speed that does not depend on the angle. A shot leaves the hand about $\qty{2}{m}$ up, and @eq:kck-best-angle then gives a best angle below $\qty{45}{°}$, near $\qty{42}{°}$ for a fixed speed. An athlete also throws more slowly at a high angle, and for Athlete 1 of @sec:kck-sports the best angle falls to about $\qty{31}{°}$. For a football the drag lowers the best angle as well, to $\qty{41.5}{°}$ (@sec:kck-flight-without-air).
+"Throw at 45 degrees and the ball goes farthest." This holds only for a ball launched from the ground that lands at the same height. It also needs no air, and a speed that does not depend on the angle. A shot leaves the hand about $\qty{2}{m}$ up, and @eq:kck-best-angle then gives a best angle below $\qty{45}{°}$, near $\qty{42}{°}$ for a fixed speed. An athlete also throws more slowly at a high angle, and for Athlete 1 of @sec:kck-sports the best angle falls to about $\qty{31}{°}$. For a football the drag lowers the best angle as well, to $\qty{41.4}{°}$ (@sec:kck-flight-without-air).
 :::
 
 ::: misconception mis:kck-no-spin-straight (A ball with no spin flies straight)

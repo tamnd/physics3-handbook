@@ -139,42 +139,48 @@
 - id: countersteering
   term:
     en: countersteering
-  home: B1/05-bicycles-and-balance
+    vi: đánh lái ngược
+  home: B1/05-bicycles-and-balance/02-bik-turning
   prerequisites: [torque, centripetal-force]
 - id: trail
   term:
     en: trail
-  home: B1/05-bicycles-and-balance
+    vi: khoảng vết
+  home: B1/05-bicycles-and-balance/03-bik-steering-geometry
   prerequisites: [torque]
 - id: self-stability
   term:
     en: self-stability
-  home: B1/05-bicycles-and-balance
+    vi: tự ổn định
+  home: B1/05-bicycles-and-balance/04-bik-self-stability
   prerequisites: [trail, gyroscope]
 - id: rolling-resistance
   term:
     en: rolling resistance
-  home: B1/05-bicycles-and-balance
+    vi: lực cản lăn
+  home: B1/05-bicycles-and-balance/05-bik-power-and-braking
   prerequisites: [normal-force, rolling-without-slipping]
 - id: thermal-diffusivity
   term:
     en: thermal diffusivity
-  home: B1/06-cooking
+    vi: hệ số khuếch tán nhiệt
+  home: B1/06-cooking/02-cok-diffusion
   prerequisites: [heat, heat-capacity]
 - id: diffusion-time
   term:
     en: diffusion time
-  home: B1/06-cooking
+    vi: thời gian khuếch tán
+  home: B1/06-cooking/02-cok-diffusion
   prerequisites: [thermal-diffusivity]
 - id: biot-number
   term:
     en: Biot number
-  home: B1/06-cooking
+  home: B1/06-cooking/04-cok-surface
   prerequisites: [thermal-diffusivity, newtons-law-of-cooling]
 - id: dielectric-heating
   term:
     en: dielectric heating
-  home: B1/06-cooking
+  home: B1/06-cooking/05-cok-microwave
   prerequisites: [electric-dipole, electromagnetic-wave]
 - id: saturation-vapour-pressure
   term:

@@ -39,7 +39,7 @@ In the lowest \qty{11}{km} of the standard atmosphere the temperature falls in a
 ## Linear equations
 
 ::: exercise exr:fod-bleeder {level=1 kind=computation}
-The capacitor of a camera flash, \qty{470}{\micro F} charged to \qty{300}{V}, has a resistor of \qty{100}{kΩ} across it, which discharges it when the power is cut. (a) Find the time constant. (b) How long does the voltage take to fall to \qty{30}{V}? (c) Find the energy $\tfrac12 CV^2$ stored at the start and the power in the resistor at the start.
+The capacitor of a camera flash, \qty{470}{\micro F} charged to \qty{300}{V}, has a resistor of \qty{100}{kΩ} across it, which empties it when the power is cut. (a) Find the time constant. (b) How long does the voltage take to fall to \qty{30}{V}? (c) Find the energy $\tfrac12 CV^2$ stored at the start and the power in the resistor at the start.
 :::
 
 ::: exercise exr:fod-house {level=3 kind=derivation}
@@ -61,11 +61,11 @@ The emf of @exr:fod-square, \qty{9.0}{V} and zero in turn for a second each (das
 ## Drag
 
 ::: exercise exr:fod-fog {level=2 kind=computation}
-A droplet of fog is a sphere of water, of density \qty{1000}{kg/m^3} and radius \qty{10}{\micro m}, in air of viscosity $\eta = \qty{1.8e-5}{Pa.s}$ and density \qty{1.2}{kg/m^3}. Its drag is $6\pi\eta r v$, and $g = \const{g}$. (a) Find its terminal speed. (b) Find the time constant of @eq:fod-linear-drag. (c) How long does it take to settle by \qty{100}{m} in still air? (d) Find its Reynolds number $\rho_\mathrm{air}v\,(2r)/\eta$, and say whether linear drag was the right choice.
+A droplet of fog is a sphere of water, of density \qty{1000}{kg/m^3} and radius \qty{10}{\micro m}, in air of viscosity $\eta = \qty{1.8e-5}{Pa.s}$ and density \qty{1.2}{kg/m^3}. Its drag is $6\pi\eta r v$, and $g = \const{g}$. (a) Find its terminal speed. (b) Find the time constant of @eq:fod-linear-drag. (c) How long does it take to settle by \qty{100}{m} in still air? (d) Find its Reynolds number $\rho_\text{air}v\,(2r)/\eta$, and say whether linear drag was the right choice.
 :::
 
 ::: exercise exr:fod-skydiver {level=2 kind=computation}
-A skydiver of \qty{80}{kg} falls at the terminal speed \qty{55}{m/s} and opens a canopy, after which the terminal speed is \qty{5.0}{m/s}. Take quadratic drag and $g = \const{g}$, and the canopy open at once. (a) Find the drag constant $c$ before and after. (b) Show that $v = v_\mathrm{t}\coth(gt/v_\mathrm{t} + x_0)$ solves @eq:fod-quadratic-drag for $v > v_\mathrm{t}$. Find $x_0$ for the start at \qty{55}{m/s}, and the time to slow to \qty{6.0}{m/s}. (c) Find the deceleration right after the opening, in units of $g$. What does it say about how a canopy must open?
+A skydiver of \qty{80}{kg} falls at the terminal speed \qty{55}{m/s} and opens a canopy, after which the terminal speed is \qty{5.0}{m/s}. Take quadratic drag and $g = \const{g}$, and let the canopy open at once. (a) Find the drag constant $c$ before and after. (b) Show that $v = v_\mathrm{t}\coth(gt/v_\mathrm{t} + x_0)$ solves @eq:fod-quadratic-drag for $v > v_\mathrm{t}$. Find $x_0$ for the start at \qty{55}{m/s}, and the time to slow to \qty{6.0}{m/s}. (c) Find the deceleration right after the opening, in units of $g$. What does it say about how a canopy must open?
 :::
 
 ## Solving by computer

@@ -10,7 +10,7 @@ First check the units. The factor $\tanh(kh)$ is a pure number, because $kh$ has
 
 ## Deep and shallow water {#sec:dsp-deep-shallow}
 
-@fig:dsp-water-tanh shows the factor $\tanh(kh)$. For small $kh$ it is close to $kh$, and for large $kh$ it is close to 1. At $h = \lambda/2$, that is at $kh = \pi$, it is already $0.996$. So the water is deep for a wave when the depth is more than about half the wavelength. Then the wave does not feel the bottom, and
+@fig:dsp-water-tanh shows the factor $\tanh(kh)$. For small $kh$ it is close to $kh$, and for large $kh$ it is close to 1. At $h = \lambda/2$, that is at $kh = \pi$, it is already $0.996$. So the water is deep for a wave when the depth is more than about half the wavelength. Then the bottom has almost no effect on the wave, and
 $$ \omega^2 = g k + \frac{\gamma_\mathrm{s} k^3}{\rho} \qquad (kh \gg 1). $$ {#eq:dsp-water-deep}
 
 ::: figure fig:dsp-water-tanh {fig=m2-10-water-tanh width=0.9}

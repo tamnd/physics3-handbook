@@ -27,7 +27,7 @@ Một quả bóng thật dừng lại thấp hơn độ cao ban đầu một ch�
 Một cây gậy khúc côn cầu truyền cho một cái đĩa một vận tốc \qty{2.0}{m/s}, rồi cây gậy rời khỏi đĩa. Cái đĩa trượt trên cát, trên thảm hoặc trên băng. Lực ma sát làm nó chậm lại, với một mức khác nhau trên mỗi mặt.
 
 ::: example ex:inr-puck (Cái đĩa trượt được bao xa?)
-Trên băng, cái đĩa chậm đi \qty{0.50}{m/s} trong mỗi giây (bịa ra). Nó trượt được bao xa trước khi dừng lại?
+Trên băng, cái đĩa chậm đi \qty{0.50}{m/s} trong mỗi giây (số liệu giả định). Nó trượt được bao xa trước khi dừng lại?
 
 Chọn chiều dương theo chiều chuyển động. Cái đĩa bắt đầu với $v_0 = \qty{2.0}{m/s}$, kết thúc với $v = \qty{0}{m/s}$, và có một gia tốc không đổi $a = \qty{-0.50}{m/s^2}$. @eq:acc-v2, $v^2 = v_0^2 + 2a\,\Delta x$, cho
 $$ \Delta x = \frac{v^2 - v_0^2}{2a} = \qty{4.0}{m}. $$

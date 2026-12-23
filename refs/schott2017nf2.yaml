@@ -1,0 +1,11 @@
+key: schott2017nf2
+type: report
+authors: [SCHOTT AG]
+title: "SCHOTT optical glass catalogue: N-F2"
+publisher: SCHOTT AG, Mainz
+year: 2017
+number: Zemax catalogue of 2017-01-20
+url: https://refractiveindex.info/?shelf=specs&book=SCHOTT-optical&page=N-F2
+accessed: 2026-12-23
+open: true
+note: The flint glass N-F2, glass code 620364. The entry gives n_d = 1.62005, the Abbe number V_d = 36.43 and the Sellmeier coefficients, taken by the refractiveindex.info database from the SCHOTT Zemax catalogue of 2017-01-20.

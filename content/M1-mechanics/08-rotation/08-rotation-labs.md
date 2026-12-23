@@ -2,7 +2,7 @@
 title: Labs
 ---
 
-This chapter has two labs. In the first you run the race of the opening on a board at home, and you test @eq:rolling-acceleration with a phone. In the second you find how fast the Crab pulsar, a spinning neutron star, loses its rotational kinetic energy, from the record of more than forty years of radio timing.
+In the first lab you run the race of the opening on a board at home, and you test @eq:rolling-acceleration with a phone. The second lab is about a body that you cannot touch, the Crab pulsar, a spinning neutron star. From the record of more than forty years of radio timing you find how fast it loses its rotational kinetic energy.
 
 ::: lab lab:rolling-race (A rolling race) {kind=home kit=phone}
 *Goal.* Measure the times of four round bodies down one board, and compare them with the prediction $t = \sqrt{2L(1 + I_\mathrm{cm}/MR^2)/(g\sin\theta)}$ to 3 percent.
@@ -96,5 +96,5 @@ This is about $10^5$ times the light of the Sun. The light of the whole nebula, 
 Three powers on a scale of powers of ten: the light of the Sun, the light of the Crab Nebula and the loss of rotational kinetic energy of the Crab pulsar, for $I = \qty{1e38}{kg m^2}$.
 :::
 
-*Doubts.* The moment of inertia is the largest uncertainty. It depends on the mass and the radius of the neutron star and on the matter inside it. So the power is only known to a factor of about 2. The power of the nebula is uncertain too, because it depends on the distance to the nebula, about 2000 parsecs. Sometimes the frequency jumps up a little. These jumps are glitches, sudden small changes of the rate of turn of the star. The three largest in the record came in 1989, 2004 and 2017, with jumps between $\qty{3e-6}{Hz}$ and $\qty{1.5e-5}{Hz}$, and there are smaller ones. They change $f$ by less than one part in a million, so they do not change the results above. The ratio of the two numbers of step 5 depends on how the braking torque changes with $f$, which this lab does not measure.
+*Doubts.* The largest uncertainty comes from the moment of inertia. It depends on the mass and the radius of the neutron star and on the matter inside it. So the power is only known to a factor of about 2. The power of the nebula is uncertain too, because it depends on the distance to the nebula, about 2000 parsecs. Sometimes the frequency jumps up a little. These jumps are glitches, sudden small changes of the rate of turn of the star. The three largest in the record came in 1989, 2004 and 2017, with jumps between $\qty{3e-6}{Hz}$ and $\qty{1.5e-5}{Hz}$, and there are smaller ones. They change $f$ by less than one part in a million, so they do not change the results above. The ratio of the two numbers of step 5 depends on how the braking torque changes with $f$, which this lab does not measure.
 :::

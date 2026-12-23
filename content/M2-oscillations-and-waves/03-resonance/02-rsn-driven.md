@@ -2,7 +2,7 @@
 title: The driven oscillator
 ---
 
-We now push the damped oscillator of Chapter 2 with a force that swings back and forth at a frequency of our choice, and find how it moves. The complex exponential of Chapter 2 turns the problem into the division of two complex numbers.
+Hang a heavy nut on a rubber band, hold the top, and move your hand up and down in any rhythm you choose. After a confused start, the nut keeps the rhythm of your hand, not its own. How far it moves is another matter, for that depends on the rhythm you chose. To see how, we push the damped oscillator of Chapter 2 with a force that swings back and forth at a frequency of our choice. The complex exponential of Chapter 2 turns the problem into the division of two complex numbers.
 
 ## The equation of motion
 
@@ -64,7 +64,7 @@ The three terms of @eq:rsn-standard become, for $z = \tilde{x}e^{i\omega t}$, th
 The equation of motion in the complex plane, per unit of the amplitude, with $\tilde{x}$ along the real axis and $Q = 2$. The spring term $\omega_0^2\tilde{x}$, the inertia term $-\omega^2\tilde{x}$ and the drag term $i\gamma\omega\tilde{x}$, tip to tail, add up to the force $F_0/m$, which leads $\tilde{x}$ by $\delta$. (a) Below resonance the spring term wins over the inertia term, and $\delta = 48^\circ$. (b) Above resonance the inertia term wins, and $\delta = 132^\circ$.
 :::
 
-The picture reads the solution at a glance. The arrows of the spring and the inertia lie on one line and partly cancel. What is left of them, $(\omega_0^2 - \omega^2)\tilde{x}$, and the drag arrow $\gamma\omega\tilde{x}$ form the two sides of a right triangle whose long side is the force. Pythagoras gives @eq:rsn-amplitude. At $\omega = \omega_0$ the spring and the inertia cancel exactly. Then the drag arrow by itself must equal the force, and $\delta = \pi/2$.
+You can read the solution off the picture. The arrows of the spring and the inertia lie on one line and partly cancel. What is left of them, $(\omega_0^2 - \omega^2)\tilde{x}$, and the drag arrow $\gamma\omega\tilde{x}$ form the two sides of a right triangle whose long side is the force. Pythagoras gives @eq:rsn-amplitude. At $\omega = \omega_0$ the spring and the inertia cancel exactly. Then the drag arrow by itself must equal the force, and $\delta = \pi/2$.
 
 ## Units of the static stretch
 

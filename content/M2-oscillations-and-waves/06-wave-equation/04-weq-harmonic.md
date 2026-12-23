@@ -2,7 +2,7 @@
 title: Harmonic waves
 ---
 
-Move the end of a long string up and down in simple harmonic motion, and keep doing it. The shape that runs along the string is then a cosine. Waves of this kind are the building blocks of the rest of the volume: Chapter 8 builds standing waves from them, and Chapter 9 builds every other wave as a sum of them. This section describes them by a few numbers and finds the rule that joins the numbers.
+Move the end of a long string up and down in simple harmonic motion, and keep doing it. The shape that runs along the string is then a cosine. Waves of this kind are the building blocks of the rest of the volume. Chapter 8 builds standing waves from them, and Chapter 9 builds every other wave as a sum of them. In this section we describe them by a few numbers and find the rule that joins the numbers.
 
 ## A cosine that moves
 
