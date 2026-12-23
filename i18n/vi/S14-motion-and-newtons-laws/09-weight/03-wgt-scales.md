@@ -1,32 +1,32 @@
 ---
 title: Cân chỉ cái gì
 source: content/S14-motion-and-newtons-laws/09-weight/03-wgt-scales.md
-source_hash: "c5ec3fd9"
+source_hash: "3af82078"
 translator: agent
 reviewed_by: ""
 ---
 
-Bạn bước lên cân sức khỏe, và cân chỉ \qty{60.0}{kg}. Nhưng cân không thể nhìn thấy khối lượng của bạn. Nó chỉ cảm nhận lực ép của bàn chân bạn lên mặt cân. Vậy cân đo cái gì, và khi nào nó chỉ khối lượng của bạn? Mục này trả lời bằng phản lực pháp tuyến và định luật 3.
+Bạn bước lên cân sức khỏe, và cân chỉ \qty{60.0}{kg}. Nhưng cân không thể nhìn thấy khối lượng của bạn, mà chỉ cảm nhận lực ép của bàn chân bạn lên mặt cân. Vậy cân đo cái gì, và khi nào nó chỉ khối lượng của bạn? Mục này trả lời bằng phản lực pháp tuyến và định luật 3.
 
 ## Cân sức khỏe
 
-Bên trong cân sức khỏe có lò xo, hoặc một chi tiết kim loại nhỏ bị uốn cong như lò xo cứng. Bàn chân bạn ép mặt cân xuống. Lò xo ngắn lại một chút, cho tới khi nó đẩy bạn lên mạnh đúng bằng bạn ép nó xuống. Cân đo xem lò xo bị nén bao nhiêu. Vậy cân đo lực ép của bàn chân bạn lên mặt cân.
+Bên trong cân sức khỏe có lò xo, hoặc một chi tiết kim loại nhỏ bị uốn cong như lò xo cứng. Bàn chân bạn ép mặt cân xuống. Lò xo ngắn lại một chút, cho tới khi nó đẩy bạn lên mạnh đúng bằng bạn ép nó xuống. Cân đo xem lò xo bị nén bao nhiêu, nên nó đo lực ép của bàn chân bạn lên mặt cân.
 
-Lực ép của bàn chân lên cân và phản lực pháp tuyến của cân lên bạn là một cặp lực theo định luật 3 (@law:trd-third-law). Hai lực có cùng độ lớn. Vậy cân sức khỏe đo độ lớn của phản lực pháp tuyến tác dụng lên bạn, @fig:wgt-bathroom-scale.
+Lực ép của bàn chân lên cân và phản lực pháp tuyến của cân lên bạn là một cặp lực theo định luật 3 (@law:trd-third-law). Hai lực có cùng độ lớn, nên cân sức khỏe đo độ lớn của phản lực pháp tuyến tác dụng lên bạn, @fig:wgt-bathroom-scale.
 
 ::: figure fig:wgt-bathroom-scale {fig=s14-09-bathroom-scale width=1}
 Người đứng yên trên cân sức khỏe. Ở giữa là các lực tác dụng lên người: phản lực pháp tuyến của cân hướng lên và trọng lượng hướng xuống. Bên phải là các lực tác dụng lên cân: lực ép của bàn chân hướng xuống và phản lực pháp tuyến của sàn hướng lên. Trọng lượng của cân nhỏ nên được bỏ qua. Các gạch nhỏ đánh dấu một cặp lực theo định luật 3. Mọi mũi tên vẽ theo cùng một tỉ lệ.
 :::
 
-Khi bạn đứng yên trên cân nằm ngang, chỉ có hai lực tác dụng lên bạn: trọng lượng của bạn và phản lực pháp tuyến của cân. Hợp lực bằng không, nên phản lực pháp tuyến bằng trọng lượng của bạn. Khi đó cân đo trọng lượng của bạn. Với người \qty{60.0}{kg}, trọng lượng là $\qty{60.0}{kg} \times \const{g} = \qty{588.6}{N}$.
+Khi bạn đứng yên trên cân nằm ngang, chỉ có hai lực tác dụng lên bạn: trọng lượng và phản lực pháp tuyến của cân. Hợp lực bằng không, nên phản lực pháp tuyến bằng trọng lượng của bạn, và khi đó cân đo trọng lượng của bạn. Với người \qty{60.0}{kg}, trọng lượng là $\qty{60.0}{kg} \times \const{g} = \qty{588.6}{N}$.
 
 Màn hình hiện kilôgam, không hiện niutơn. Cân chia lực ép cho \qty{9.81}{N/kg} theo cách nhà sản xuất cài đặt, rồi hiện kết quả. Kết quả này là khối lượng của bạn, nhưng chỉ khi lực ép bằng trọng lượng của bạn và $g$ bằng \qty{9.81}{N/kg}.
 
 ## Trọng lượng biểu kiến
 
-Độ lớn của lực mà cân hay vật đỡ khác đẩy bạn lên là **trọng lượng biểu kiến** của bạn. Đó là số chỉ của cân, và là cái bạn cảm thấy ở bàn chân và đôi chân. Trọng lượng biểu kiến bằng trọng lượng khi bạn đứng yên trên cân nằm ngang và không có gì khác đẩy hay kéo bạn lên hoặc xuống. Ở các trường hợp khác, nó có thể lớn hơn hoặc nhỏ hơn.
+Độ lớn của lực mà cân hay vật đỡ khác đẩy bạn lên là **trọng lượng biểu kiến** của bạn. Đó là số chỉ của cân, và là cái bạn cảm thấy ở bàn chân và đôi chân. Trọng lượng biểu kiến bằng trọng lượng khi bạn đứng yên trên cân nằm ngang và không gì khác đẩy hay kéo bạn lên xuống. Ở các trường hợp khác, nó có thể lớn hơn hoặc nhỏ hơn.
 
-Hãy đứng trên cân sức khỏe cạnh cái bàn, rồi lấy hai tay ấn xuống mặt bàn. Mặt bàn đẩy hai tay bạn lên. Giờ cân phải đỡ ít hơn, và số chỉ giảm. Khuỵu gối thật nhanh, và số chỉ thay đổi trong lúc chuyển động, vì bạn nhanh dần hay chậm dần. @sec:wgt-lifts tìm số chỉ khi cả cái cân nhanh dần, trong thang máy. @sec:wgt-misconceptions quay lại ý cho rằng cân đo khối lượng.
+Hãy đứng trên cân sức khỏe cạnh cái bàn, rồi lấy hai tay ấn xuống mặt bàn. Mặt bàn đẩy hai tay bạn lên, nên cân phải đỡ ít hơn, và số chỉ giảm. Khuỵu gối thật nhanh, và số chỉ thay đổi trong lúc chuyển động, vì bạn nhanh dần hay chậm dần. @sec:wgt-lifts tìm số chỉ khi cả cái cân nhanh dần, trong thang máy. @sec:wgt-misconceptions quay lại ý cho rằng cân đo khối lượng.
 
 ## Cân nhà bếp
 
@@ -64,7 +64,7 @@ Cái cân hai đĩa kiểu cũ hoạt động theo cách khác. Nó so sánh tr�
 Người đứng yên trên cân sức khỏe. (a) Trên sàn nằm ngang: mũi tên phản lực pháp tuyến của cân dài bằng mũi tên trọng lượng. (b) Trên mặt dốc: phản lực pháp tuyến của cân nghiêng và ngắn hơn trọng lượng. Lực ma sát của cân lên giày hướng lên phía trên dốc. Mọi mũi tên vẽ theo cùng một tỉ lệ.
 :::
 
-Phản lực pháp tuyến và lực ma sát chia nhau việc đỡ trọng lượng của bạn. Vì vậy phản lực pháp tuyến nhỏ hơn trọng lượng của bạn. Cân chỉ đo lực đẩy vuông góc với mặt cân, nên nó chỉ ít hơn so với trên sàn nằm ngang. Dốc càng đứng, cân chỉ càng ít. Khối lượng và trọng lượng của bạn không hề thay đổi. Chương 10 tìm xem cân chỉ ít hơn bao nhiêu.
+Phản lực pháp tuyến và lực ma sát chia nhau việc đỡ trọng lượng của bạn, nên phản lực pháp tuyến nhỏ hơn trọng lượng. Cân chỉ đo lực đẩy vuông góc với mặt cân, nên nó chỉ ít hơn so với trên sàn nằm ngang. Dốc càng đứng, cân chỉ càng ít, dù khối lượng và trọng lượng của bạn không hề thay đổi. Chương 10 tìm xem cân chỉ ít hơn bao nhiêu.
 
 ::: check chk:wgt-scales
 1. Cân sức khỏe đo cái gì? Vì sao nó chỉ khối lượng của bạn khi bạn đứng yên trên cân đặt trên sàn nằm ngang?

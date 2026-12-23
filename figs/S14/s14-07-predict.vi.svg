@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="329.95pt" height="159.92pt" viewBox="0 0 329.95 159.92">
 <!-- figure s14-07-predict from figs/S14/s14-07-predict.py, function predict; fig:snd-predict -->
-<metadata id="m3-figure">{"name": "s14-07-predict", "source": "figs/S14/s14-07-predict.py", "function": "predict", "labels": ["fig:snd-predict"], "sha256": "256a97122b3587f168e821016435bd807710c1f84d8379489423013adba37295", "sidecar": "a8e66f626c2d88fc30ab5f8d3511161ddaf3a20547f2dd6c8e7086e6059c771a", "alt": "Three rows on the left, (a) to (c). (a) A cart on a track, pulled to the right by one stretched rubber band held by a hand. (b) The same cart pulled by two bands side by side, each as long as the band in (a). (c) Two carts, one on top of the other, pulled by one band as long as the band in (a). On the right, axes of v against t with one straight line from the origin, marked (a)."}</metadata>
+<metadata id="m3-figure">{"name": "s14-07-predict", "source": "figs/S14/s14-07-predict.py", "function": "predict", "labels": ["fig:snd-predict"], "sha256": "256a97122b3587f168e821016435bd807710c1f84d8379489423013adba37295", "sidecar": "05798d32e3de2d2e34012814cf0c620400b30425c93eb42b0b9d9b1e13fbdd77", "alt": "Three rows on the left, (a) to (c). (a) A cart on a track, pulled to the right by one stretched rubber band held by a hand. (b) The same cart pulled by two bands side by side, each as long as the band in (a). (c) Two carts, one on top of the other, pulled by one band as long as the band in (a). On the right, axes of v against t with one straight line from the origin, marked (a)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

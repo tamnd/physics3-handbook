@@ -1,0 +1,102 @@
+# F4, chapter 7, fig:sep-mix. The aluminium rod of ex:sep-aluminium (L = 30 cm, both ends at 0 C, tau1 = 93.145 s)
+# started as a sum of its first five sine modes. The reader sets the five weights and the time; mode n fades as
+# exp(-n^2 t/tau1). Computed from the formula, not simulated. At the start, w = (20, 0, 8, 0, 5) K and t = 5 s, the
+# figure is the still picture figs/F4/f4-07-mix.py.
+inputs:
+  - key: w1
+    label:
+      en: "Weight of mode 1, <var>b</var><sub>1</sub> (K)"
+      vi: "Trọng số của mode 1, <var>b</var><sub>1</sub> (K)"
+    min: -20
+    max: 20
+    step: 1
+    start: 20
+  - key: w2
+    label:
+      en: "Weight of mode 2, <var>b</var><sub>2</sub> (K)"
+      vi: "Trọng số của mode 2, <var>b</var><sub>2</sub> (K)"
+    min: -20
+    max: 20
+    step: 1
+    start: 0
+  - key: w3
+    label:
+      en: "Weight of mode 3, <var>b</var><sub>3</sub> (K)"
+      vi: "Trọng số của mode 3, <var>b</var><sub>3</sub> (K)"
+    min: -20
+    max: 20
+    step: 1
+    start: 8
+  - key: w4
+    label:
+      en: "Weight of mode 4, <var>b</var><sub>4</sub> (K)"
+      vi: "Trọng số của mode 4, <var>b</var><sub>4</sub> (K)"
+    min: -20
+    max: 20
+    step: 1
+    start: 0
+  - key: w5
+    label:
+      en: "Weight of mode 5, <var>b</var><sub>5</sub> (K)"
+      vi: "Trọng số của mode 5, <var>b</var><sub>5</sub> (K)"
+    min: -20
+    max: 20
+    step: 1
+    start: 5
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 120
+    step: 1
+    start: 5
+readout:
+  - key: mid
+    label:
+      en: "temperature at the middle"
+      vi: "nhiệt độ ở giữa thanh"
+    unit: "°C"
+    digits: 3
+  - key: first
+    label:
+      en: "mode 1 by itself at the middle"
+      vi: "riêng mode 1 ở giữa thanh"
+    unit: "°C"
+    digits: 3
+  - key: rest
+    label:
+      en: "most that modes 2 to 5 can add"
+      vi: "phần lớn nhất mà các mode 2 tới 5 có thể thêm vào"
+    unit: "K"
+    digits: 3
+say:
+  start:
+    en: "Computed from the formula. At t = 0 the profile is the sum of the five modes with the weights you set. Move the time slider to let it fade."
+    vi: "Tính từ công thức. Tại t = 0 phân bố là tổng của năm mode với các trọng số bạn đặt. Kéo thanh trượt thời gian để nó tắt dần."
+  mixed:
+    en: "Computed from the formula. The higher modes can still add up to {rest} K, so the shape still changes. Mode n fades n² times as fast as mode 1."
+    vi: "Tính từ công thức. Các mode cao vẫn còn có thể thêm tới {rest} K, nên hình dạng vẫn đang đổi. Mode n tắt nhanh gấp n² lần mode 1."
+  first:
+    en: "Computed from the formula. Modes 2 to 5 add less than 0.1 K, so only mode 1 is left: a sine arch that sinks by the factor e every 93.1 s."
+    vi: "Tính từ công thức. Các mode 2 tới 5 thêm chưa tới 0,1 K, nên chỉ còn mode 1: một vòm sin hạ xuống, cứ 93,1 s lại nhỏ đi e lần."
+  gone:
+    en: "Computed from the formula. Without a first mode the profile fades fast: the higher modes now add less than 0.1 K."
+    vi: "Tính từ công thức. Không có mode 1 thì phân bố tắt nhanh: các mode cao giờ thêm chưa tới 0,1 K."
+# tau1 = 0.09/(pi^2 * 9.79e-5) = 93.145 s. At the start the weights become 18.955, 0, 4.9349, 0 and 1.3066 K, the
+# middle reads 18.955 - 4.9349 + 1.3066 = 15.326 C. After 60 s mode 3 keeps 0.30 % and mode 1 keeps 52.5 %.
+checks:
+  - in: {w1: 20, w2: 0, w3: 8, w4: 0, w5: 5, t: 5}
+    out: {mid: 15.32647509254067, first: 18.95471269879485, rest: 6.241483405962594, say: mixed}
+  - in: {w1: 20, w2: 0, w3: 8, w4: 0, w5: 5, t: 0}
+    out: {mid: 17, first: 20, rest: 13, say: start}
+  - in: {w1: 20, w2: 0, w3: 8, w4: 0, w5: 5, t: 60}
+    out: {mid: 10.47782613851439, first: 10.502108987806904, rest: 0.024283863584822745, say: first}
+  - in: {w1: 0, w2: 10, w3: 0, w4: 0, w5: 0, t: 60}
+    out: {first: 0, rest: 0.7603019444170707, say: mixed}
+  - in: {w1: 0, w2: 10, w3: 0, w4: 0, w5: 0, t: 120}
+    out: {first: 0, rest: 0.05780590466843784, say: gone}
+  - in: {w1: -20, w2: 0, w3: 0, w4: 0, w5: 20, t: 30}
+    out: {mid: -14.48646242174595, first: -14.492832012968966, rest: 0.0063695912230166485, say: first}
+  - in: {w1: 20, w2: 20, w3: 20, w4: 20, w5: 20, t: 120}
+    out: {mid: 5.514530384151457, first: 5.514714659588728, rest: 0.11579610710610552, say: mixed}

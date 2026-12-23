@@ -8,7 +8,7 @@ Ropes, cords, cables and strings pass a pull from one place to another. A rope h
 
 A rope pulls because it is stretched. Under a load it gets a little longer, as a stiff spring would (@sec:spr-hooke), and it pulls back on whatever holds its ends. The pull of a stretched rope on a body at its end is the **tension** in the rope. Its symbol is $F_T$, and its unit is the newton. Each part of the rope also pulls on the parts next to it with the tension.
 
-A rope can only pull. It cannot push: try to push a box with a rope, and the rope goes slack. The pull of a rope on a body points along the rope, away from the body. In a free-body diagram it starts at the point where the rope is tied. In @ex:trd-lamp, a cord holds up a lamp of \qty{12}{N} with a tension of \qty{12}{N}.
+A rope can only pull, not push: try to push a box with a rope, and the rope goes slack. The pull of a rope on a body points along the rope, away from the body. In a free-body diagram it starts at the point where the rope is tied. In @ex:trd-lamp, a cord holds up a lamp of \qty{12}{N} with a tension of \qty{12}{N}.
 
 ## The same at each point
 
@@ -32,7 +32,7 @@ A pulley is a wheel with a groove for a rope, and it turns on an axle. A rope ov
 
 The bucket hangs at rest, so the tension in the rope that holds it equals its weight, $mg = \qty{49}{N}$. A light smooth pulley turns the rope without a change in its tension. "Light" means that the pulley needs almost no force to start it turning, and "smooth" means that its axle has almost no friction. The person must then pull down with \qty{49}{N}, and the tension is \qty{49}{N} on both sides of the pulley.
 
-What holds the pulley up? The pulley itself feels two pulls of the rope, each of \qty{49}{N}. When the two parts of the rope hang straight down, both pulls point down. The pulley is at rest, so its support must pull it up with \qty{98}{N}, twice the tension. A rope over a pulley does not pull twice as hard on the bucket, but its two parts pull on the pulley with twice the tension. Chapter 13 joins two bodies with a rope over a pulley, and uses these rules to find how fast they move.
+What holds the pulley up? The pulley itself feels two pulls of the rope, each of \qty{49}{N}. When the two parts of the rope hang straight down, both pulls point down. The pulley is at rest, so its support must pull it up with \qty{98}{N}, twice the tension. The rope does not pull twice as hard on the bucket, but its two parts pull on the pulley with twice the tension. Chapter 13 joins two bodies with a rope over a pulley, and uses these rules to find how fast they move.
 
 ## A rope that pulls a box
 

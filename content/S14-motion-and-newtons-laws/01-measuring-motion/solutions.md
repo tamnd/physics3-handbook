@@ -27,7 +27,7 @@ title: Solutions
 1. Half a division, \qty{0.5}{mm}.
 2. The mean is $\qty{2.37}{s} / 4 = \qty{0.5925}{s}$, the range is $\qty{0.63}{s} - \qty{0.55}{s} = \qty{0.08}{s}$, and half the range is \qty{0.04}{s}. The result is $\qty{0.59}{s} \pm \qty{0.04}{s}$.
 3. \qty{0.050}{m} has two significant figures, and \qty{4.20e3}{m} has three.
-4. Her times can be precise, if they agree well with each other, but they are not accurate: all of them are wrong by the same \qty{0.3}{s}.
+4. Her times can be precise, if they agree well with each other, but they are not accurate. All of them are off by the same \qty{0.3}{s}.
 :::
 
 ::: answer chk:msr-graphs
@@ -83,7 +83,7 @@ A year has $60 \times 24 \times 365 = 525\,600$ minutes. So the number of breath
 :::
 
 ::: solution exr:msr-ruler
-(a) The end of the key is between the marks of 63 mm and 64 mm, near the middle, so the reading is \qty{63.5}{mm}, uncertain by \qty{0.5}{mm}. (b) The length is $\qty{63.5}{mm} - \qty{20.0}{mm} = \qty{43.5}{mm}$. Each end is uncertain by \qty{0.5}{mm}, and the two can add, so the length is uncertain by \qty{1}{mm}. This uncertainty has its digit in the millimetres, so round the length to the same place: $\qty{44}{mm} \pm \qty{1}{mm}$.
+(a) The key ends near the middle between the 63 mm and 64 mm marks, so the reading is \qty{63.5}{mm}, uncertain by \qty{0.5}{mm}. (b) The length is $\qty{63.5}{mm} - \qty{20.0}{mm} = \qty{43.5}{mm}$. Each end is uncertain by \qty{0.5}{mm}, and the two can add, so the length is uncertain by \qty{1}{mm}. This uncertainty has its digit in the millimetres, so round the length to the same place: $\qty{44}{mm} \pm \qty{1}{mm}$.
 :::
 
 ::: answer exr:msr-speedometer
@@ -115,7 +115,7 @@ A year has $60 \times 24 \times 365 = 525\,600$ minutes. So the number of breath
 :::
 
 ::: solution exr:msr-two-classes
-(a) For A the sum is \qty{24.56}{s}, so the mean is \qty{2.456}{s}; the range is $\qty{2.51}{s} - \qty{2.41}{s} = \qty{0.10}{s}$, and half of it is \qty{0.05}{s}. So A gives $\qty{2.46}{s} \pm \qty{0.05}{s}$. For B the sum is \qty{23.07}{s} and the mean \qty{2.307}{s}; the range is $\qty{2.45}{s} - \qty{2.14}{s} = \qty{0.31}{s}$, and half of it, \qty{0.155}{s}, rounds to \qty{0.2}{s}. So B gives $\qty{2.3}{s} \pm \qty{0.2}{s}$. (b) A has the smaller range, so it is more precise. (c) The interval of B, from \qty{2.1}{s} to \qty{2.5}{s}, holds the acoustic time \qty{2.31}{s}. The interval of A, from \qty{2.41}{s} to \qty{2.51}{s}, does not. So B is more accurate. (d) All the times of A are about \qty{0.15}{s} too long. The class may have stopped the watch late each time, for example because the timers waited to hear the ball land and did not watch it. Repeating does not show such an error; only the comparison with the acoustic time does.
+(a) For A the sum is \qty{24.56}{s}, so the mean is \qty{2.456}{s}; the range is $\qty{2.51}{s} - \qty{2.41}{s} = \qty{0.10}{s}$, and half of it is \qty{0.05}{s}. So A gives $\qty{2.46}{s} \pm \qty{0.05}{s}$. For B the sum is \qty{23.07}{s} and the mean \qty{2.307}{s}; the range is $\qty{2.45}{s} - \qty{2.14}{s} = \qty{0.31}{s}$, and half of it, \qty{0.155}{s}, rounds to \qty{0.2}{s}. So B gives $\qty{2.3}{s} \pm \qty{0.2}{s}$. (b) A has the smaller range, so it is more precise. (c) The interval of B, from \qty{2.1}{s} to \qty{2.5}{s}, holds the acoustic time \qty{2.31}{s}. The interval of A, from \qty{2.41}{s} to \qty{2.51}{s}, does not. So B is more accurate. (d) All the times of A are about \qty{0.15}{s} too long. The timers may have waited to hear the ball land, instead of watching it, and so stopped the watch late each time. Repeating does not show such an error; only the comparison with the acoustic time does.
 :::
 
 ::: answer exr:msr-paper

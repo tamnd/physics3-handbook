@@ -11,34 +11,34 @@ This holds for a fall from rest at a constant acceleration, with the air left ou
 ## The lab
 
 ::: lab lab:ffa-acoustic-g (The acceleration of free fall from the sound of a fall) {kind=home kit=phone}
-*Goal.* Time the fall of a ball from rest from five heights with the acoustic stopwatch, plot $2h$ against $t^2$, and find $g$ with an uncertainty from the slope.
+*Goal.* Time the fall of a ball from rest from five heights with the acoustic stopwatch. Plot $2h$ against $t^2$, and find $g$ with an uncertainty from the slope.
 
 *Kit.* A phone with phyphox and its experiment "Acoustic stopwatch". A small hard ball that is heavy for its size, such as a rubber ball or a marble. A tape measure. A cushion with a hard plate or a book on top, so that the landing is loud. A ruler to tap the ball off the edge, as in the lab of Chapter 1.
 
-*Set-up.* @fig:ffa-lab-setup shows the set-up. Find five flat ledges at heights from about \qty{0.3}{m} to \qty{1.5}{m}, such as a box, a stool, a low table, a table and a shelf at the height of your shoulder. Put the cushion on the floor below the edge of the ledge, with the book on top, and the phone on the floor beside the cushion. Set the threshold of the stopwatch so that a tap of the ruler starts it and talking does not, and set the minimum delay to \qty{0.1}{s}. For each ledge, measure the height $h$ from the top of the book to the bottom of the ball on the ledge.
+*Set-up.* @fig:ffa-lab-setup shows the set-up. Find five flat ledges at heights from about \qty{0.3}{m} to \qty{1.5}{m}. A box, a stool, a low table, a table and a shelf at the height of your shoulder will do. Put the cushion on the floor below the edge of the ledge, with the book on top. Put the phone on the floor beside the cushion. Set the threshold of the stopwatch so that a tap of the ruler starts it and talking does not. Set the minimum delay to \qty{0.1}{s}. For each ledge, measure the height $h$ from the top of the book to the bottom of the ball on the ledge.
 
 ::: figure fig:ffa-lab-setup {fig=s14-04-lab-setup width=1}
-The set-up of the lab (not to scale). A sharp tap of the ruler pushes the ball off the edge of a ledge, and the tap starts the acoustic stopwatch of the phone on the floor. The ball falls the height $h$ and lands on a book on a cushion, and the sound of the landing stops the stopwatch.
+The set-up of the lab (not to scale). A sharp tap of the ruler pushes the ball off the edge of a ledge. The tap starts the acoustic stopwatch of the phone on the floor. The ball falls the height $h$ and lands on a book on a cushion, and the sound of the landing stops the stopwatch.
 :::
 
 *Steps.*
 
-1. Before you start, write down your prediction: if the ball takes \qty{0.25}{s} to fall from the lowest ledge, about \qty{0.3}{m}, how long does it take to fall from \qty{1.2}{m}?
-2. Put the ball on the edge of the lowest ledge. Tap it off with the ruler, with a short sharp tap from the side. The tap gives the ball a small sideways speed, but its vertical motion starts from rest, and Chapter 5 shows that the sideways motion does not change the time of the fall.
+1. Before you start, write down your prediction. If the ball takes \qty{0.25}{s} to fall from the lowest ledge, about \qty{0.3}{m}, how long does it take from \qty{1.2}{m}?
+2. Put the ball on the edge of the lowest ledge. Tap it off with the ruler, with a short sharp tap from the side. The tap gives the ball a small sideways speed, but its vertical motion starts from rest. Chapter 5 shows that the sideways motion does not change the time of the fall.
 3. Read the time on the screen and write it down to \qty{0.001}{s}. Do three drops from each of the five ledges.
 4. Find the mean time and half the range for each height. Use the largest half range of the five sets as the uncertainty $\delta t$ of every mean, as in the lab of Chapter 3.
-5. The sound of the tap needs the time $h/c$ to reach the phone on the floor, where $c = \qty{343}{m/s}$ is the speed of sound in air at \qty{20}{°C}. The landing is beside the phone. So the stopwatch starts late by $h/c$: add $h/c$ to each mean time.
+5. The sound of the tap needs the time $h/c$ to reach the phone on the floor. Here $c = \qty{343}{m/s}$ is the speed of sound in air at \qty{20}{°C}. The landing is beside the phone, so the stopwatch starts late by $h/c$: add $h/c$ to each mean time.
 6. Work out $2h$ and $t^2$ for each height, and the uncertainty $2t\,\delta t$ of $t^2$. Plot $2h$ against $t^2$ with error bars.
 7. Draw the best straight line through the origin, and find its slope. Then draw the steepest and the least steep lines through the origin that still pass through all the error bars. The slope is $g$, and half the difference of the extreme slopes is its uncertainty.
 
 ::: safety
-Drop the ball only from a ledge that you reach while you stand on the floor, never from a chair, a stool or a stair that you stand on. Let the ball land on the book on the cushion, not on a glass table or a tile floor. Keep your feet and the feet of other people clear of the place where the ball lands, and keep the phone beside the cushion, not under the ball.
+Drop the ball only from a ledge that you reach while you stand on the floor. Never stand on a chair, a stool or a stair to drop it. Let the ball land on the book on the cushion, not on a glass table or a tile floor. Keep your feet and the feet of other people clear of the place where the ball lands. Keep the phone beside the cushion, not under the ball.
 :::
 :::
 
 ## Results
 
-The readings in this section are simulated: a computer made them to show what a lab of this kind gives. It used a true $g$ equal to \const{g}, a delay of the start sound of $h/c$, and a scatter of about \qty{0.003}{s} in each time. Your own readings will differ. The table gives the heights, the three times, their mean and half their range, the delay of the sound, the mean with the delay added, and its square.
+The readings in this section are simulated: a computer made them to show what a lab of this kind gives. It used a true $g$ equal to \const{g}, a delay of the start sound of $h/c$, and a scatter of about \qty{0.003}{s} in each time. Your own readings will differ. The table gives the heights, the three times, and their mean and half their range. It also gives the delay of the sound, the mean with the delay added, and its square.
 
 | $h$ (m) | 0.315 | 0.452 | 0.628 | 0.786 | 1.497 |
 | --- | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ The readings in this section are simulated: a computer made them to show what a 
 The largest half range is \qty{0.004}{s}, so each mean time has the uncertainty $\delta t = \qty{0.004}{s}$. The tape measure gives each height to about \qty{3}{mm}, so $2h$ has the uncertainty \qty{6}{mm}. @fig:ffa-lab-graph plots $2h$ against $t^2$.
 
 ::: figure fig:ffa-lab-graph {fig=s14-04-lab-graph width=1}
-Twice the height of the fall against the square of the time, for a ball dropped from rest (simulated readings, from a true $g$ equal to \const{g}, with times that scatter by about \qty{0.003}{s}). The times include the delay of the start sound. The horizontal error bars are the uncertainties of $t^2$. The solid line through the origin has the slope \qty{9.83}{m/s^2}. The dashed lines are the steepest and the least steep lines through the origin and all the error bars.
+Twice the height of the fall against the square of the time, for a ball dropped from rest. The readings are simulated, from a true $g$ equal to \const{g}, with times that scatter by about \qty{0.003}{s}. The times include the delay of the start sound. The horizontal error bars are the uncertainties of $t^2$. The solid line through the origin has the slope \qty{9.83}{m/s^2}. The dashed lines are the steepest and the least steep lines through the origin and all the error bars.
 :::
 
 The points lie close to a straight line through the origin. So the height of a fall from rest grows as the square of the time, and the acceleration is constant. The best line through the origin has a slope of \qty{9.832}{m/s^2}.

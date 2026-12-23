@@ -5,7 +5,7 @@ title: Misconceptions about measurement
 Everyone has measured a length or a time before this chapter, and everyone brings ideas about it. Each box below names a common idea, says why it fails and points to the section that settles it.
 
 ::: misconception mis:msr-more-digits (More digits make a result more accurate)
-"My calculator gives 1.633986928 m/s, so my result is accurate to the last digit." The digits of a result can be no better than the measurements that went into it. In @ex:msr-speed-figures the time is uncertain by about 5 percent, so the third figure of the speed is already uncertain, and the seven digits after it come only from the division. Extra digits make a result look precise without making it so, and a reader who trusts them is misled. @sec:msr-how-sure gives the rules for the digits to keep.
+"My calculator gives 1.633986928 m/s, so my result is accurate to the last digit." The digits of a result can be no better than the measurements that went into it. In @ex:msr-speed-figures the time is uncertain by about 5 percent, so the third figure of the speed is already uncertain. The seven digits after it come only from the division. Extra digits make a result look precise without making it so, and a reader who trusts them is misled. @sec:msr-how-sure gives the rules for the digits to keep.
 :::
 
 ::: misconception mis:msr-one-reading (One careful measurement needs no repeat)
