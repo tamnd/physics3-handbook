@@ -646,6 +646,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thickness of a slab
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the diameter of a ball'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the depth of a bubble under the surface
@@ -1412,6 +1415,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the tube length of a microscope'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the length of a walk along a curve'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the rate at which the standard air cools with height
@@ -3342,6 +3348,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the energy of the photon in units of $m_\mathrm{e}c^2$'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the side of a box'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the energy of a molecule
@@ -3646,6 +3655,9 @@ symbols:
       # F1 chapter 4, Dimensional analysis
       - scope: F1/04-dimensional-analysis
         meaning: 'the constant of gravitation'
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the opening of the dividers'
   - latex: '\bar{f}'
     macro: '\bar{f}'
     meaning: the mean of f over an interval
@@ -3697,6 +3709,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2
         meaning: a probability density
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the density of a power-law tail'
   - latex: '\operatorname{erf}'
     macro: '\operatorname{erf}'
     meaning: the error function
@@ -6406,6 +6421,10 @@ symbols:
     macro: '\mathcal{L}'
     meaning: 'the Laplace transform'
     volume: F4
+    local:
+      # F1 chapter 9, Power laws in data
+      - scope: F1/09-power-laws
+        meaning: 'the likelihood'
   - latex: 'v_C'
     macro: 'v_C'
     meaning: 'the voltage on the capacitor'
@@ -6526,6 +6545,26 @@ symbols:
   - latex: 'r_i'
     macro: 'r_i'
     meaning: 'the residual of a point'
+    volume: F1
+  - latex: 'x_\text{min}'
+    macro: 'x_\text{min}'
+    meaning: 'the lower limit of a power-law tail'
+    volume: F1
+  - latex: '\hat{\alpha}'
+    macro: '\hat{\alpha}'
+    meaning: 'the maximum-likelihood exponent'
+    volume: F1
+  - latex: 'M_\text{c}'
+    macro: 'M_\text{c}'
+    meaning: 'the lowest magnitude of a fit'
+    volume: F1
+  - latex: '\bar{M}'
+    macro: '\bar{M}'
+    meaning: 'the mean magnitude'
+    volume: F1
+  - latex: 'D_\text{f}'
+    macro: 'D_\text{f}'
+    meaning: 'the fractal dimension'
     volume: F1
   # B1 chapter 7, Boiling, freezing and pressure
   - latex: 'p_\mathrm{s}'

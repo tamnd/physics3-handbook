@@ -9,7 +9,8 @@ phbFigure("oom-ladder-time", (function () {
   var W = 380, H = 146, X0 = 16, X1 = 364, LO = -25, HI = 18, AY = 120;
   var C = 299792458, YEAR = 365.25 * 86400;
   // key, time (s), row of the name, anchor of the name
-  var RUNGS = [["quark", 4.6e-25, 0, "start"], ["atom", 1e-10 / C, 1, "start"], ["green", 550e-9 / C, 0, "start"],
+  // the name of the top quark starts left of its stem, to keep it off the stem of the atom
+  var RUNGS = [["quark", 4.6e-25, 0, "start", -17], ["atom", 1e-10 / C, 1, "start"], ["green", 550e-9 / C, 0, "start"],
     ["heart", 60 / 70, 0, "middle"], ["day", 86400, 0, "middle"], ["year", YEAR, 1, "middle"],
     ["life", 2.5e9, 2, "middle"], ["universe", 13.787e9 * YEAR, 3, "end"]];
   var NAMES = {
@@ -49,17 +50,29 @@ phbFigure("oom-ladder-time", (function () {
         if (k % 5 === 0 && k < HI) out.push(tx("num", X(k), AY + 17, k === 0 ? "1" : "10" + sup(t.num(k, 0))));
       }
       out.push(tx("lab", X1, AY + 17, "s", "end"));
-      // the rungs with their stems and names
+      // the rungs with their stems and names; the marker of the reader breaks where it meets a name
+      // a name that would run into the name before it in its row moves right, as long as it stays over its stem
+      var cx = X(v.lt), gaps = [], ends = [-1e9, -1e9, -1e9, -1e9];
       RUNGS.forEach(function (r) {
         var x = X(lg(r[1])), y = AY - ROWS[r[2]], on = r[0] === m.say;
         out.push(ln("soft", x, AY, x, y));
         out.push('<circle class="' + (on ? "dot-a" : "dot") + '" cx="' + f(x) + '" cy="' + AY + '" r="2.6"/>');
-        var dx = r[3] === "start" ? -3 : r[3] === "end" ? 3 : 0;
+        var dx = r[4] !== undefined ? r[4] : r[3] === "start" ? -3 : r[3] === "end" ? 3 : 0;
+        var w = 6.2 * names[r[0]].length, a = r[3] === "start" ? x + dx : r[3] === "end" ? x + dx - w : x - w / 2;
+        var push = Math.min(Math.max(ends[r[2]] + 3 - a, 0), x - 4 - a);
+        if (push > 0) { a += push; dx += push; }
+        ends[r[2]] = a + w;
         out.push(tx(on ? "lab a" : "lab", x + dx, y - 3, names[r[0]], r[3]));
+        if (cx > a - 3 && cx < a + w + 3) gaps.push([y - 15, y + 1]);
       });
       // the time of the reader
-      var cx = X(v.lt);
-      out.push(ln("path", cx, AY + 2, cx, 24, ' style="stroke-width:1.5"'));
+      gaps.sort(function (p, q) { return q[0] - p[0]; });
+      var y0 = AY + 2;
+      gaps.forEach(function (g) {
+        if (g[1] < y0) out.push(ln("path", cx, y0, cx, g[1], ' style="stroke-width:1.5"'));
+        y0 = Math.min(y0, g[0]);
+      });
+      if (y0 > 24) out.push(ln("path", cx, y0, cx, 24, ' style="stroke-width:1.5"'));
       var s = "<tspan class=\"it\">t</tspan> = 10" + sup(t.num(v.lt, 1)) + " s";
       var anchor = cx < 50 ? "start" : cx > W - 50 ? "end" : "middle";
       out.push(tx("lab a", cx + (anchor === "start" ? -3 : anchor === "end" ? 3 : 0), 16, s, anchor));

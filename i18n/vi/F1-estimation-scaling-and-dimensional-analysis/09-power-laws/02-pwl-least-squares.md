@@ -1,7 +1,7 @@
 ---
 title: Khớp một đường thẳng trên các thang logarit
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/02-pwl-least-squares.md
-source_hash: "1446a59d"
+source_hash: "c54ed672"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ nhỏ nhất có thể. Độ dốc $b$ của đường tốt nhất là số m�
 $$ b = \frac{S_{XY}}{S_{XX}} , \qquad a = \bar{Y} - b \bar{X} . $$ {#eq:pwl-lsq}
 :::
 
-Độ tản mát của các điểm quanh đường thẳng cho độ bất định. Phần dư của một điểm là $r_i = Y_i - a - b X_i$. Hai con số rút từ dữ liệu xác định đường thẳng, nên các phần dư có $n - 2$ bậc tự do, và độ lệch chuẩn của chúng là $s = \sqrt{\sum r_i^{2} / (n - 2)}$. Độ bất định chuẩn của độ dốc và của tung độ gốc là
+Độ tản mát của các điểm quanh đường thẳng cho độ bất định. Phần dư của một điểm là $r_i = Y_i - a - b X_i$. Đường thẳng có hai con số tìm từ dữ liệu, nên các phần dư có $n - 2$ bậc tự do, và độ lệch chuẩn của chúng là $s = \sqrt{\sum r_i^{2} / (n - 2)}$. Độ bất định chuẩn của độ dốc và của tung độ gốc là
 $$ u(b) = \frac{s}{\sqrt{S_{XX}}} , \qquad u(a) = s \sqrt{\frac{1}{n} + \frac{\bar{X}^{2}}{S_{XX}}} . $$ {#eq:pwl-lsq-u}
 Độ dốc được xác định tốt hơn khi các điểm ít tản mát hơn và khi chúng trải trên nhiều bậc mười của $x$ hơn. Math 3.0 rút ra các độ bất định này ở math3:P2.
 
@@ -63,12 +63,12 @@ Các con số của @eq:pwl-lsq-u chỉ đúng khi dữ liệu thỏa mãn một
 
 1. Các giá trị của $x$ được biết rõ, và mọi độ tản mát nằm ở $y$.
 2. Độ tản mát của một điểm không phụ thuộc vào độ tản mát của các điểm khác.
-3. Độ tản mát của $\log y$ có cùng một cỡ ở mọi $x$. Vậy $y$ tản mát cùng một số lần ở mọi kích thước, như với một độ trải log-chuẩn có một độ rộng.
+3. Độ tản mát của $\log y$ có cùng một cỡ ở mọi $x$. Vậy $y$ tản mát cùng một số lần ở mọi kích thước, ví dụ 20 % với một con chuột nhắt và 20 % với một con bò.
 4. Luật là một đường thẳng trên các trục logarit trên toàn khoảng của dữ liệu.
 
-Đồ thị phần dư theo $X$ kiểm tra hai điều kiện cuối. Khi chúng đúng, các phần dư tản mát quanh số không mà không có dạng nào, như ở khung dưới của @fig:pwl-lsq. Một đường cong trong các phần dư phá điều kiện 4, và một độ trải tăng theo $X$ phá điều kiện 3. Đồ thị này không kiểm tra được điều kiện 2, vì điều kiện đó phụ thuộc vào cách dữ liệu được tạo ra. @exr:pwl-residual-patterns cho ba đồ thị không đạt.
+Đồ thị phần dư theo $X$ kiểm tra hai điều kiện cuối. Khi chúng đúng, các phần dư tản mát quanh số không mà không có dạng nào, như ở khung dưới của @fig:pwl-lsq. Một đường cong trong các phần dư vi phạm điều kiện 4, và một độ trải tăng theo $X$ vi phạm điều kiện 3. Đồ thị này không kiểm tra được điều kiện 2, vì điều kiện đó phụ thuộc vào cách dữ liệu được tạo ra. @exr:pwl-residual-patterns cho ba đồ thị không đạt.
 
-Khi điều kiện 3 sai, các điểm tản mát nhiều nhất kéo đường thẳng quá mạnh. Khi điều kiện 4 sai, độ dốc phụ thuộc vào khoảng của dữ liệu, như với các loài thú của Chương 8. Khi điều kiện 2 sai, độ tản mát của các phần dư không đo được độ bất định, và $u(b)$ có thể nhỏ quá nhiều. @sec:pwl-gutenberg-richter gặp trường hợp này.
+Khi điều kiện 3 sai, các điểm tản mát nhiều nhất kéo đường thẳng quá mạnh. Khi điều kiện 4 sai, độ dốc phụ thuộc vào khoảng của dữ liệu, như với các loài thú của Chương 8. Khi điều kiện 2 sai, độ tản mát của các phần dư không đo được độ bất định, và $u(b)$ có thể nhỏ hơn thực tế rất nhiều. @sec:pwl-gutenberg-richter gặp trường hợp này.
 
 ## Đường thẳng đi xa được đến đâu?
 

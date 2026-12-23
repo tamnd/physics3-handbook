@@ -1331,6 +1331,18 @@ symbols:
     concept: gutenberg-richter-law
     volume: F1
     local: true
+  - latex: 'M_\text{c}'
+    macro: ""
+    meaning: lowest magnitude of a fit of the b-value
+    concept: gutenberg-richter-law
+    volume: F1
+    local: true
+  - latex: 'G'
+    macro: ""
+    meaning: opening of the dividers on a curve
+    concept: fractal-dimension
+    volume: F1
+    local: true
   - latex: 'D_\text{f}'
     macro: ""
     meaning: fractal dimension

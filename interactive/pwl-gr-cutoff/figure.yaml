@@ -1,0 +1,65 @@
+# F1, chapter 9, fig:pwl-b-cutoff. The b-value by the maximum likelihood, eq:pwl-b-mle, from the earthquakes of
+# magnitude M_c or more of the five years of data/F1/usgs-comcat, against M_c from 4.0 to 7.0, as
+# figs/F1/f1-09-b-cutoff.py. The reader sets M_c. Its dot is in the accent, and the readouts give the number of the
+# earthquakes, their mean magnitude and b with its standard uncertainty b/sqrt(n). At the start value, 5.5, the start of
+# the fit of sec:pwl-gutenberg-richter, the graph is the still picture.
+inputs:
+  - key: mc
+    label:
+      en: "Lowest magnitude of the fit, <var>M</var><sub>c</sub>"
+      vi: "Độ lớn nhỏ nhất của phép khớp, <var>M</var><sub>c</sub>"
+    min: 4
+    max: 7
+    step: 0.1
+    start: 5.5
+readout:
+  - key: n
+    label:
+      en: "earthquakes of magnitude <var>M</var><sub>c</sub> or more, <var>n</var>"
+      vi: "số trận động đất có độ lớn từ <var>M</var><sub>c</sub> trở lên, <var>n</var>"
+    unit: ""
+    digits: 0
+  - key: mean
+    label:
+      en: "mean magnitude"
+      vi: "độ lớn trung bình"
+    unit: ""
+    digits: 3
+  - key: b
+    label:
+      en: "<var>b</var>-value"
+      vi: "giá trị <var>b</var>"
+    unit: ""
+    digits: 3
+  - key: u
+    label:
+      en: "standard uncertainty of <var>b</var>"
+      vi: "độ bất định chuẩn của <var>b</var>"
+    unit: ""
+    digits: 3
+say:
+  incomplete:
+    en: "Below 4.5 the catalogue misses many small earthquakes. So the mean magnitude, {mean}, is too high, and b = {b} is too low."
+    vi: "Dưới 4,5 danh mục bỏ sót nhiều trận động đất nhỏ. Vì vậy độ lớn trung bình, {mean}, quá cao, và b = {b} quá thấp."
+  unsteady:
+    en: "Here b = {b} ± {u}. From 4.5 to 5.1 the b-value changes by more than its uncertainty from one tenth to the next, so the fit should not start here."
+    vi: "Ở đây b = {b} ± {u}. Từ 4,5 đến 5,1 giá trị b thay đổi nhiều hơn độ bất định của nó từ một phần mười sang phần mười kế tiếp, nên phép khớp không nên bắt đầu ở đây."
+  steady:
+    en: "From {n} earthquakes, b = {b} ± {u}. From 5.2 to 6.7 the values agree with each other within their uncertainties."
+    vi: "Từ {n} trận động đất, b = {b} ± {u}. Từ 5,2 đến 6,7 các giá trị phù hợp với nhau trong phạm vi độ bất định của chúng."
+  few:
+    en: "Only {n} earthquakes remain, so the uncertainty of b, ± {u}, is large."
+    vi: "Chỉ còn {n} trận động đất, nên độ bất định của b, ± {u}, lớn."
+checks:
+  # The start value: ex:pwl-b-mle, 2377 earthquakes of magnitude 5.5 or more, the mean 5.859, b = 1.06 +- 0.02
+  - in: {}
+    out: {n: 2377, mean: 5.859150189314262, b: 1.061454921067328, u: 0.021771430425578102, say: steady}
+  # exr:pwl-b-six: 697 earthquakes of magnitude 6.0 or more, b = 1.054 +- 0.040
+  - in: {mc: 6}
+    out: {n: 697, mean: 6.3619799139167865, b: 1.0541642134304943, u: 0.03992931683265353, say: steady}
+  # The whole catalogue from 4.0: b near 0.76, too low
+  - in: {mc: 4}
+    out: {n: 76783, mean: 4.523466131826055, b: 0.7573149621240111, u: 0.0027330274830240212, say: incomplete}
+  # Above 6.7 few earthquakes remain: 68 of magnitude 7.0 or more, b = 1.22 +- 0.15
+  - in: {mc: 7}
+    out: {n: 68, mean: 7.30735294117647, b: 1.2153096612930532, u: 0.14737794415720237, say: few}
