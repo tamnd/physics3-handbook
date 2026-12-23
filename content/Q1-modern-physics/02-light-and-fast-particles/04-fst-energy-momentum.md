@@ -25,7 +25,7 @@ This is the **energy-momentum relation**. It holds for a free body, at each spee
 The relation has the form of Pythagoras's theorem. Draw a right triangle with the sides $pc$ and $mc^2$; the third side is $E$, @fig:fst-triangle. For a body at rest, $p = 0$ and the triangle is flat, with $E = mc^2$. As the body speeds up, $pc$ grows, and $E$ grows with it. For a fast body, $pc$ is much longer than $mc^2$, and $E$ is nearly equal to $pc$.
 
 ::: figure fig:fst-triangle {fig=q1-02-triangle width=0.8 interactive=energy-triangle alt="Three right triangles for an electron, one above the other, all to one scale. Each has a vertical side m c squared of the same length 0.511 MeV, a horizontal side p c, and a slanted side E. In the first, p c is 0.3 MeV; in the second, 1.42 MeV; in the third, 5.49 MeV. The longer p c is, the closer the slanted side E is to p c in length."}
-The energy-momentum relation as a right triangle, for an electron at three momenta. The side $mc^2 = \qty{0.511}{MeV}$ stays the same; $pc$ grows with the speed; $E$ is the longest side. In the moving version you drag $pc$ and the triangle changes; a switch sets $m = 0$, and the triangle becomes a line with $E = pc$.
+The energy-momentum relation as a right triangle, for an electron at three momenta. The side $mc^2 = \qty{0.511}{MeV}$ stays the same; $pc$ grows with the speed; $E$ is the longest side. In the moving version you set $pc$ and the triangle changes; a second control sets $m = 0$, and the triangle becomes a line with $E = pc$.
 :::
 
 ## The speed from energy and momentum

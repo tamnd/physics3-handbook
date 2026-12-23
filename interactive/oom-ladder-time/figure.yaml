@@ -1,0 +1,61 @@
+# F1, chapter 2, fig:oom-ladder-time. The ladder of times on a log axis from 10^-25 s to 10^18 s, as
+# figs/F1/f1-02-ladder-time.py, with a time t that the reader moves along the axis by lg(t/s). The readouts give the
+# order of magnitude of t and the factor from the nearest rung of the ladder (sec Time). At the start value, t = 1 s,
+# the nearest rung is the heartbeat.
+inputs:
+  - key: lt
+    label:
+      en: "Time, lg(<var>t</var>/s)"
+      vi: "Thời gian, lg(<var>t</var>/s)"
+    min: -25
+    max: 18
+    step: 0.1
+    start: 0
+readout:
+  - key: order
+    label:
+      en: "order of magnitude of <var>t</var>, in powers of ten of 1 s"
+      vi: "bậc độ lớn của <var>t</var>, theo lũy thừa của mười của 1 s"
+    unit: ""
+    digits: 0
+  - key: fac
+    label:
+      en: "<var>t</var> over the time of the nearest rung"
+      vi: "<var>t</var> chia cho thời gian của bậc gần nhất"
+    unit: ""
+    digits: 2
+say:
+  quark:
+    en: "The nearest rung is the life of the top quark, and t is {fac} times it."
+    vi: "Bậc gần nhất là đời sống của quark top, và t gấp {fac} lần nó."
+  atom:
+    en: "The nearest rung is the time of light across an atom, and t is {fac} times it."
+    vi: "Bậc gần nhất là thời gian ánh sáng đi qua một nguyên tử, và t gấp {fac} lần nó."
+  green:
+    en: "The nearest rung is one period of green light, and t is {fac} times it."
+    vi: "Bậc gần nhất là một chu kỳ của ánh sáng xanh lục, và t gấp {fac} lần nó."
+  heart:
+    en: "The nearest rung is one heartbeat, and t is {fac} times it."
+    vi: "Bậc gần nhất là một nhịp tim, và t gấp {fac} lần nó."
+  day:
+    en: "The nearest rung is one day, and t is {fac} times it."
+    vi: "Bậc gần nhất là một ngày, và t gấp {fac} lần nó."
+  year:
+    en: "The nearest rung is one year, and t is {fac} times it."
+    vi: "Bậc gần nhất là một năm, và t gấp {fac} lần nó."
+  life:
+    en: "The nearest rung is a human life, and t is {fac} times it."
+    vi: "Bậc gần nhất là một đời người, và t gấp {fac} lần nó."
+  universe:
+    en: "The nearest rung is the age of the universe, and t is {fac} times it."
+    vi: "Bậc gần nhất là tuổi của vũ trụ, và t gấp {fac} lần nó."
+checks:
+  # The start value, t = 1 s: a heartbeat of 60/70 s is the nearest rung, and 1 s is 70/60 of it
+  - in: {}
+    out: {order: 0, fac: 1.1666666666666667, say: heart}
+  # t = 10^17.6 s: the age of the universe, 4.35 x 10^17 s
+  - in: {lt: 17.6}
+    out: {order: 18, say: universe}
+  # t = 10^-24.3 s: the life of the top quark, 4.6 x 10^-25 s
+  - in: {lt: -24.3}
+    out: {order: -24, say: quark}

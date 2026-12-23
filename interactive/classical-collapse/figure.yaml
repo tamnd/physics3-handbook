@@ -1,0 +1,61 @@
+# Q1, chapter 1, fig:cri-collapse. The reader moves the time t through the life of a classical hydrogen atom,
+# t_c = a_0^3/(4 r_e^2 c) = 15.56 ps of eq:cri-collapse and ex:cri-collapse. The radius is r = a_0 (1 - t/t_c)^(1/3);
+# the orbit frequency, which is also the frequency of the light, is f = f_0 (1 - t/t_c)^(-1/2) with f_0 = 6.58e15 Hz;
+# the number of turns made so far is (omega_0 t_c/pi) (1 - sqrt(1 - t/t_c)), about 205 000 in all. The slider stops
+# at 15.5 ps, before r reaches zero.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var> (ps)"
+      vi: "Thời gian, <var>t</var> (ps)"
+    min: 0
+    max: 15.5
+    step: 0.05
+    start: 0
+readout:
+  - key: r
+    label: "<var>r</var>/<var>a</var><sub>0</sub>"
+    unit: ""
+    digits: 3
+  - key: f
+    label:
+      en: "Orbit frequency, <var>f</var>"
+      vi: "Tần số quay, <var>f</var>"
+    unit: "10<sup>15</sup> Hz"
+    digits: 2
+  - key: lam
+    label:
+      en: "Wavelength of the light, <var>λ</var>"
+      vi: "Bước sóng của ánh sáng, <var>λ</var>"
+    unit: "nm"
+    digits: 1
+  - key: n
+    label:
+      en: "Turns so far"
+      vi: "Số vòng đã đi"
+    unit: ""
+    digits: 0
+say:
+  slow:
+    en: "In the first half of its life the orbit shrinks slowly. The electron has gone round {n} times and sends out light at the frequency of its orbit."
+    vi: "Trong nửa đầu thời gian sống, quỹ đạo co lại chậm. Electron đã đi {n} vòng và phát ra ánh sáng có tần số bằng tần số quay trên quỹ đạo."
+  fast:
+    en: "Now the orbit shrinks fast. The frequency of the orbit and of the light rises as r falls, so the light sweeps through all frequencies and shows no lines."
+    vi: "Bây giờ quỹ đạo co lại nhanh. Tần số quay và tần số của ánh sáng tăng khi r giảm, nên ánh sáng quét qua mọi tần số và không cho vạch nào."
+  end:
+    en: "Less than 0.8 ps is left, and r is below 0.37 a₀. As r goes to 0, the frequency of the orbit grows without limit."
+    vi: "Chỉ còn chưa đến 0,8 ps, và r đã nhỏ hơn 0,37 a₀. Khi r tiến về 0, tần số quay tăng không giới hạn."
+checks:
+  # computed in Python with the constants of figs/Q1/_q1_01.py; t = 0 gives f_0 = 6.58e15 Hz of ex:cri-collapse
+  - in: {}
+    out: {r: 1, f: 6.579683920494899, lam: 45.56335252916689, n: 0, say: slow}
+  - in: {t: 5}
+    out: {r: 0.8788051464221714, f: 7.986677421914575, lam: 37.53656773183327, n: 36076.14267960934, say: slow}
+  - in: {t: 8}
+    out: {r: 0.7861791756136104, f: 9.438929170435946, lam: 31.76127848686397, n: 62033.0063651459, say: fast}
+  - in: {t: 12}
+    out: {r: 0.61169618435249, f: 13.7531244850914, lam: 21.79813454935129, n: 106812.05691930928, say: fast}
+  - in: {t: 15}
+    out: {r: 0.33049710989605374, f: 34.630082970983516, lam: 8.656995082893552, n: 165874.5127262792, say: end}
+  - in: {t: 15.5}
+    out: {r: 0.15833745805708202, f: 104.4310220504637, lam: 2.8707222443454854, n: 191880.74184256876, say: end}

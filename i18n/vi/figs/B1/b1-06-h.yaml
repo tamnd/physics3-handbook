@@ -1,0 +1,9 @@
+# The labels of figs/B1/b1-06-h.py in Vietnamese.
+'still air': 'không khí lặng'
+'oven': 'lò nướng'
+'fan oven': 'lò có quạt'
+'frying oil': 'dầu rán'
+'boiling water': 'nước sôi'
+'condensing steam': 'hơi nước ngưng tụ'
+? 'A horizontal bar chart of the heat transfer coefficient in watts per square metre kelvin, on a logarithmic axis from 1 to 100000. From the top: still air 8, oven 20, fan oven 40, frying oil 400, boiling water 1500 and condensing steam 10000.'
+: 'Một biểu đồ cột nằm ngang của hệ số truyền nhiệt tính bằng oát trên mét vuông kelvin, trên một trục lôgarit từ 1 tới 100000. Từ trên xuống: không khí lặng 8, lò nướng 20, lò có quạt 40, dầu rán 400, nước sôi 1500 và hơi nước ngưng tụ 10000.'

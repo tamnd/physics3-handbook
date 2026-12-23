@@ -1,0 +1,10 @@
+# The labels of figs/T1/t1-05-contact.py in Vietnamese.
+'$0.1\ \mathrm{s}$': '$0{,}1\ \mathrm{s}$'
+'$T_\mathrm{c} = 21.8\ {}^\circ\mathrm{C}$': '$T_\mathrm{c} = 21{,}8\ {}^\circ\mathrm{C}$'
+'$T_\mathrm{c} = 29.3\ {}^\circ\mathrm{C}$': '$T_\mathrm{c} = 29{,}3\ {}^\circ\mathrm{C}$'
+'(a)~a finger on steel': '(a)~ngón tay trên thép'
+'(b)~a finger on oak': '(b)~ngón tay trên gỗ sồi'
+'Two graphs of the temperature against the position, with the skin on the left of the surface of contact and the touched body on the right, after 0.1, 1 and 3 seconds. All curves of a graph pass through the contact temperature at the surface. (a) Steel: the contact is at 21.8 degrees. The skin near it falls from 33 degrees, and the change reaches further in as time goes on. The steel is hardly warmer than 20 degrees. (b) Oak: the contact is at 29.3 degrees, and the wood falls to 20 degrees within about a millimetre.': 'Hai đồ thị nhiệt độ theo vị trí, với da ở bên trái mặt tiếp xúc và vật được chạm vào ở bên phải, sau 0,1, 1 và 3 giây. Mọi đường cong của một đồ thị đều đi qua nhiệt độ tiếp xúc tại bề mặt. (a) Thép: chỗ tiếp xúc ở 21,8 độ. Lớp da gần đó giảm từ 33 độ, và sự thay đổi vào sâu dần theo thời gian. Thép hầu như không ấm hơn 20 độ. (b) Gỗ sồi: chỗ tiếp xúc ở 29,3 độ, và trong gỗ nhiệt độ giảm xuống 20 độ chỉ trong khoảng một milimét.'
+'oak': 'gỗ sồi'
+'skin': 'da'
+'steel': 'thép'

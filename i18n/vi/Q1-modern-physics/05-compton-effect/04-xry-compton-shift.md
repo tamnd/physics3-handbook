@@ -1,7 +1,7 @@
 ---
 title: "Độ dịch Compton"
 source: content/Q1-modern-physics/05-compton-effect/04-xry-compton-shift.md
-source_hash: "7c6303d5"
+source_hash: "dd6173c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ {#eq:xry-photon}
 theo @eq:pho-momentum. Một photon gặp một electron. Sau va chạm, photon bay theo góc $\theta$ với bước sóng mới $\lambda'$, còn electron giật lùi, @fig:xry-compton-collision. Electron mang đi một phần năng lượng nên photon còn ít hơn, và năng lượng nhỏ hơn nghĩa là bước sóng dài hơn.
 
 ::: figure fig:xry-compton-collision {fig=q1-05-compton-collision width=1 interactive=compton-collision}
-Photon có động lượng $\mathbf{p}$ gặp electron đứng yên (trái). Sau va chạm, photon có động lượng $\mathbf{p}'$ theo góc $\theta$. Electron có $\mathbf{p}_\mathrm{e}$ theo góc $\varphi$ ở phía bên kia (phải). Các mũi tên vẽ cho $\theta = 60°$ và photon $\qty{17.4}{keV}$; độ dài của $\mathbf{p}$ và $\mathbf{p}'$ chênh nhau chưa tới 2 phần trăm. Trong bản động, bạn chọn $\theta$ và đọc $\lambda'$.
+Photon có động lượng $\mathbf{p}$ gặp electron đứng yên (trái). Sau va chạm, photon có động lượng $\mathbf{p}'$ theo góc $\theta$. Electron có $\mathbf{p}_\mathrm{e}$ theo góc $\varphi$ ở phía bên kia (phải). Các mũi tên vẽ cho $\theta = 60°$ và photon $\qty{17.4}{keV}$; độ dài của $\mathbf{p}$ và $\mathbf{p}'$ chênh nhau chưa tới 2 phần trăm. Trong bản động, bạn chọn $\theta$ và năng lượng của photon, rồi đọc $\lambda'$ và $\varphi$.
 :::
 
 Hai điều kiện làm phép tính đơn giản. Electron được coi là tự do, nghĩa là trong lúc va chạm không có lực nào của nguyên tử tác dụng lên nó. Điều này đúng khi năng lượng electron nhận được lớn hơn nhiều so với năng lượng liên kết. Electron cũng được coi là đứng yên, điều này đúng khi động lượng sẵn có trong nguyên tử nhỏ so với động lượng nó nhận. Với các electron ngoài của cacbon, cả hai điều kiện đều thoả mãn tốt. Nguyên tử cacbon mất electron đầu tiên ở $\qty{11.26}{eV}$ [@kramida2026], còn ở $90°$ electron nhận khoảng $\qty{580}{eV}$, như ví dụ dưới đây cho thấy. Hai electron trong cùng của cacbon là trường hợp khác, phần cuối mục này sẽ bàn đến.

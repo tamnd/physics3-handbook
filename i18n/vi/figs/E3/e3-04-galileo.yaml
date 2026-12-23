@@ -1,0 +1,4 @@
+# The labels of figs/E3/e3-04-galileo.py in Vietnamese.
+'objective': 'vật kính'
+'eyepiece': 'thị kính'
+"Galileo's telescope, not to scale. A parallel beam from a far point comes down at a small angle to the axis. The objective makes it converge towards a point I below the axis. Before the rays get there, a diverging eyepiece, at the distance of its focal length in front of I, makes them parallel again. They leave going down at a larger angle, on the same side of the axis as the beam that came in, so the image is upright.": 'Kính thiên văn của Galileo, không theo tỉ lệ. Một chùm tia song song từ một điểm ở xa đi xuống, hợp với trục một góc nhỏ. Vật kính làm chùm tia hội tụ về một điểm I ở dưới trục. Trước khi các tia tới đó, một thị kính phân kì đặt trước I một khoảng bằng độ lớn tiêu cự của nó lại làm chúng song song. Chúng ra đi xuống với góc lớn hơn, ở cùng phía của trục với chùm tia tới, nên ảnh cùng chiều.'
