@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="279.94pt" height="164.41pt" viewBox="0 0 279.94 164.41">
-<!-- figure q1-07-tritium-spectrum from figs/Q1/q1-07-tritium-spectrum.py, function tritium; no label -->
-<metadata id="m3-figure">{"name": "q1-07-tritium-spectrum", "source": "figs/Q1/q1-07-tritium-spectrum.py", "function": "tritium", "labels": [], "sha256": "cc589e58dd0c2b292759b876cb0bcae83f3ed0f1c98dbef9a21b9597d0ca26d2", "sidecar": "7c979b1f0a2c9eb688ed9d173413b241fbe341eaa963fde80b5171bb2c0f2b28", "alt": "A plot of the number of electrons per keV, in arbitrary units, against the kinetic energy of the electron from 0 to 20 keV. A smooth curve starts at 0.8 of its peak at zero energy and rises to a peak near 2.5 keV. It falls to zero at 18.6 keV, which is marked as the end point Q. A dashed vertical line at 5.7 keV is labelled mean. A vertical arrow at 18.6 keV is labelled one line without a neutrino."}</metadata>
+<!-- figure q1-07-tritium-spectrum from figs/Q1/q1-07-tritium-spectrum.py, function tritium; fig:dcy-tritium-spectrum -->
+<metadata id="m3-figure">{"name": "q1-07-tritium-spectrum", "source": "figs/Q1/q1-07-tritium-spectrum.py", "function": "tritium", "labels": ["fig:dcy-tritium-spectrum"], "sha256": "cc589e58dd0c2b292759b876cb0bcae83f3ed0f1c98dbef9a21b9597d0ca26d2", "sidecar": "7c979b1f0a2c9eb688ed9d173413b241fbe341eaa963fde80b5171bb2c0f2b28", "alt": "A plot of the number of electrons per keV, in arbitrary units, against the kinetic energy of the electron from 0 to 20 keV. A smooth curve starts at 0.8 of its peak at zero energy and rises to a peak near 2.5 keV. It falls to zero at 18.6 keV, which is marked as the end point Q. A dashed vertical line at 5.7 keV is labelled mean. A vertical arrow at 18.6 keV is labelled one line without a neutrino."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

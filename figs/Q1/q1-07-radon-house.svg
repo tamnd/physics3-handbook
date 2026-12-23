@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.56pt" height="225.51pt" viewBox="0 0 302.56 225.51">
-<!-- figure q1-07-radon-house from figs/Q1/q1-07-radon-house.py, function house; no label -->
-<metadata id="m3-figure">{"name": "q1-07-radon-house", "source": "figs/Q1/q1-07-radon-house.py", "function": "house", "labels": [], "sha256": "655ae370b63ad34a9f4f6663e1da9e614a3ad888fb24504f762c5adc9ba5e000", "alt": "A sketch in cut of a house on soil. Below the house, rock labelled uranium and radium. Wavy arrows labelled Rn-222 rise from the rock through the soil. They enter the house through a crack in the floor slab and through a gap around a pipe. Inside, a room labelled Rn and its daughters Po-218, Pb-214, Bi-214, Po-214. A small figure of a person stands in the room. A dashed arrow labelled warm air rises inside the house and leaves through a gap in the roof."}</metadata>
+<!-- figure q1-07-radon-house from figs/Q1/q1-07-radon-house.py, function house; fig:dcy-radon-house -->
+<metadata id="m3-figure">{"name": "q1-07-radon-house", "source": "figs/Q1/q1-07-radon-house.py", "function": "house", "labels": ["fig:dcy-radon-house"], "sha256": "655ae370b63ad34a9f4f6663e1da9e614a3ad888fb24504f762c5adc9ba5e000", "alt": "A sketch in cut of a house on soil. Below the house, rock labelled uranium and radium. Wavy arrows labelled Rn-222 rise from the rock through the soil. They enter the house through a crack in the floor slab and through a gap around a pipe. Inside, a room labelled Rn and its daughters Po-218, Pb-214, Bi-214, Po-214. A small figure of a person stands in the room. A dashed arrow labelled warm air rises inside the house and leaves through a gap in the roof."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

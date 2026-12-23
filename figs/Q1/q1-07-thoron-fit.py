@@ -35,7 +35,7 @@ def thoron_fit(c):
     for t, i in zip(TH_T, TH_I, strict=True):
         g.point(t, math.log10(i), color="ink", r=1.8)
     c.text(g(150, -0.55), f"fit, $t_{{1/2}} = {TH_HALF:.1f}$ s", pos="right", color="series1")
-    c.text(g(225, -1.62), f"{RN220_HALF:.1f} s, NUBASE2020", pos="left", color="series2")
+    c.text(g(40, -1.75), f"{RN220_HALF:.1f} s, NUBASE2020", pos="right", color="series2")
     c.text(g(400, 0) + (-0.05, 0.1), "(a)", pos="below left")
     h = ph.Frame(c, (0, 400), (-0.3, 0.3), box=(4.7, 0, 7.9, 2.8))
     h.axes("t", r"\ln I - \ln I_\mathrm{fit}", "s", "", xticks=[0, 100, 200, 300, 400],

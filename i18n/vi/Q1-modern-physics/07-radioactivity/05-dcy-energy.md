@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của phân rã
 source: content/Q1-modern-physics/07-radioactivity/05-dcy-energy.md
-source_hash: "7ac2ebbc"
+source_hash: "2f5eff18"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Các bảng cho độ dư khối (mass excess) $\Delta = (M - A\,\mathrm{u})c^2$
 ::: example ex:dcy-polonium-q (Phân rã alpha của poloni 210)
 Poloni 210 phân rã thành chì 206 và hạt alpha. Theo AME2020 [@wang2021], độ dư khối của poloni 210 là $\qty{-15953.1}{keV}$, của chì 206 là $\qty{-23785.5}{keV}$ và của heli 4 là $\qty{2424.9}{keV}$. Tìm năng lượng toả ra Q và năng lượng của hạt alpha.
 
-Theo @eq:dcy-q-alpha, $Q_\alpha = -15953{,}1 + 23785{,}5 - 2424{,}9 = \qty{5407.5}{keV}$. Hạt nhân chì giật lùi với động lượng bằng động lượng của hạt alpha, nên năng lượng được chia theo tỉ lệ nghịch với khối lượng. Hạt alpha nhận $K_\alpha = Q_\alpha\, M_{\mathrm{Pb}}/(M_{\mathrm{Pb}} + M_{\mathrm{He}}) = \qty{5407.5}{keV} \times 205{,}974/209{,}977 = \qty{5304.5}{keV}$. Chì giữ lại $\qty{103.1}{keV}$, đủ để bật nó ra khỏi bề mặt nguồn.
+Theo @eq:dcy-q-alpha, $Q_\alpha = -15953{,}1 + 23785{,}5 - 2424{,}9 = \qty{5407.5}{keV}$. Hạt nhân chì giật lùi với động lượng bằng động lượng của hạt alpha, nên năng lượng được chia theo tỉ lệ nghịch với khối lượng. Hạt alpha nhận $K_\alpha = Q_\alpha\, M_{\mathrm{Pb}}/(M_{\mathrm{Pb}} + M_{\mathrm{He}}) = \qty{5407.5}{keV} \times 205{,}974/209{,}977 = \qty{5304}{keV}$. Chì giữ lại $\qty{103.1}{keV}$, đủ để bật nó ra khỏi bề mặt nguồn.
 :::
 
 Mọi hạt alpha của poloni 210 đều có đúng năng lượng này, vì hai vật chỉ chia một năng lượng toả ra Q cố định theo một cách duy nhất. Đó là lí do các vết alpha trên @fig:dcy-opening dừng lại ở vài độ dài nhất định, mỗi độ dài ứng với một chất phát alpha trong nguồn.

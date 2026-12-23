@@ -25,7 +25,7 @@ The tables give the mass excess $\Delta = (M - A\,\mathrm{u})c^2$ in keV, so tha
 ::: example ex:dcy-polonium-q (The alpha decay of polonium-210)
 Polonium-210 decays to lead-206 and an alpha particle. The mass excesses in AME2020 [@wang2021] are $\qty{-15953.1}{keV}$ for polonium-210, $\qty{-23785.5}{keV}$ for lead-206 and $\qty{2424.9}{keV}$ for helium-4. Find the Q value and the energy of the alpha particle.
 
-By @eq:dcy-q-alpha, $Q_\alpha = -15953.1 + 23785.5 - 2424.9 = \qty{5407.5}{keV}$. The lead nucleus recoils with the same momentum as the alpha particle, so the energy is shared in the inverse ratio of the masses. The alpha particle gets $K_\alpha = Q_\alpha\, M_{\mathrm{Pb}}/(M_{\mathrm{Pb}} + M_{\mathrm{He}}) = \qty{5407.5}{keV} \times 205.974/209.977 = \qty{5304.5}{keV}$. The lead keeps $\qty{103.1}{keV}$, enough to knock it out of the surface of a source.
+By @eq:dcy-q-alpha, $Q_\alpha = -15953.1 + 23785.5 - 2424.9 = \qty{5407.5}{keV}$. The lead nucleus recoils with the same momentum as the alpha particle, so the energy is shared in the inverse ratio of the masses. The alpha particle gets $K_\alpha = Q_\alpha\, M_{\mathrm{Pb}}/(M_{\mathrm{Pb}} + M_{\mathrm{He}}) = \qty{5407.5}{keV} \times 205.974/209.977 = \qty{5304}{keV}$. The lead keeps $\qty{103.1}{keV}$, enough to knock it out of the surface of a source.
 :::
 
 Every alpha particle of polonium-210 has this one energy, because two bodies share a fixed Q value in one way only. That is why the alpha tracks of @fig:dcy-opening end at a few sharp ranges, one for each alpha emitter in the source.

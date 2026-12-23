@@ -14,7 +14,7 @@ Một nhúm muối radi phát ra hạt alpha không ngừng, năm này qua năm 
 
 Câu hỏi của chương này: không ai nói được khi nào một hạt nhân radon sẽ phân rã. Vậy làm sao ta có thể nói rằng sau 3,8 ngày một nửa mẫu radon đã mất đi?
 
-Câu trả lời là mọi hạt nhân đều có cùng xác suất phân rã trong mỗi giây, dù nó đã tồn tại bao lâu. Từ giả thiết duy nhất ấy suy ra định luật phân rã theo hàm mũ, chu kì bán rã và độ tản mát của số đếm trong máy dò. Với từng hạt nhân, quy tắc chỉ là một xác suất. Với nhiều hạt nhân, định luật đủ chính xác để định tuổi một tảng đá hàng tỉ năm tuổi.
+Câu trả lời là mọi hạt nhân đều có cùng xác suất phân rã trong mỗi giây, dù nó đã tồn tại bao lâu. Từ giả thiết duy nhất ấy suy ra định luật phân rã theo hàm mũ, chu kì bán rã và độ tản mạn của số đếm trong máy dò. Với từng hạt nhân, quy tắc chỉ là một xác suất. Với nhiều hạt nhân, định luật đủ chính xác để định tuổi một tảng đá hàng tỉ năm tuổi.
 
 Mục 1 phân loại các tia thành alpha, beta và gamma theo điện tích và quãng chạy, rồi viết mỗi phân rã thành một phương trình (@sec:dcy-three-rays). Mục 2 suy ra định luật phóng xạ từ một xác suất không đổi trong mỗi giây, rồi khớp nó với số liệu năm 1900 của Rutherford (@sec:dcy-decay-law). Mục 3 đếm số phân rã trong những khoảng thời gian ngắn và kiểm tra định luật Poisson bằng các số đếm năm 1910 (@sec:dcy-poisson). Mục 4 lần theo các chuỗi phân rã, và Mục 5 tìm năng lượng của phân rã từ các khối lượng. Mục 6 định tuổi đá và xương. Trong thí nghiệm của Mục 7, bạn đếm bức xạ phông trong phòng mình, và Mục 8 điểm lại sáu quan niệm sai.
 

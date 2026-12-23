@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.12pt" height="179.44pt" viewBox="0 0 302.12 179.44">
-<!-- figure q1-07-geiger-nuttall from figs/Q1/q1-07-geiger-nuttall.py, function geiger_nuttall; no label -->
-<metadata id="m3-figure">{"name": "q1-07-geiger-nuttall", "source": "figs/Q1/q1-07-geiger-nuttall.py", "function": "geiger_nuttall", "labels": [], "sha256": "38ffdedd101dc379dcb8bb89a82707b4899e94980a9e0d29b5d8d2fbebe2e21d", "alt": "The vertical axis is the base-ten logarithm of the half-life in seconds, from minus 8 to 9. The horizontal axis is one over the square root of the Q value in MeV, from 0.32 to 0.45. Six dots labelled Po-212, Po-214, Po-216, Po-218, Po-210 and Po-208 rise from the lower left to the upper right. A straight fitted line passes among them; the dots lie within 0.7 of it."}</metadata>
+<!-- figure q1-07-geiger-nuttall from figs/Q1/q1-07-geiger-nuttall.py, function geiger_nuttall; fig:dcy-geiger-nuttall -->
+<metadata id="m3-figure">{"name": "q1-07-geiger-nuttall", "source": "figs/Q1/q1-07-geiger-nuttall.py", "function": "geiger_nuttall", "labels": ["fig:dcy-geiger-nuttall"], "sha256": "38ffdedd101dc379dcb8bb89a82707b4899e94980a9e0d29b5d8d2fbebe2e21d", "alt": "The vertical axis is the base-ten logarithm of the half-life in seconds, from minus 8 to 9. The horizontal axis is one over the square root of the Q value in MeV, from 0.32 to 0.45. Six dots labelled Po-212, Po-214, Po-216, Po-218, Po-210 and Po-208 rise from the lower left to the upper right. A straight fitted line passes among them; the dots lie within 0.7 of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
