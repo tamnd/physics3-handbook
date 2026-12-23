@@ -1,0 +1,67 @@
+{
+  "source": "Geiger and Marsden 1913, Phil. Mag. (6) 25, 604-623, doi:10.1080/14786440408634197",
+  "scan": "archive.org item londonedinburg6251913lond",
+  "detector": "zinc sulphide screen viewed with a microscope; each scintillation counted by eye",
+  "counted_total": "over 100,000 scintillations (page 606)",
+  "table1": {
+    "page": 609,
+    "foil": "silver",
+    "hours_since_filling": 51,
+    "decay_factor": 0.683,
+    "counted": "about 2500 scintillations"
+  },
+  "table2": {
+    "page": 610,
+    "series1_foils_cm_air": {
+      "Ag": 0.45,
+      "Au": 0.3
+    },
+    "series2_foils_cm_air": {
+      "Ag": 0.45,
+      "Au": 0.1
+    },
+    "corrections": "decay of the emanation, natural effect, change of diaphragm; at small angles a correction of at most 20 percent for the finite width of the beam",
+    "beam": "about 15 degrees radius at large angles, narrower at small angles",
+    "note": "counts of the two series are in different units; compare ratios within one series"
+  },
+  "table3": {
+    "page": 615,
+    "foil": "gold",
+    "source": "Ra C on a glass tube",
+    "correction": "slowing in the foil, 9 percent for the thickest foil"
+  },
+  "table4": {
+    "page": 617,
+    "source": "Ra C",
+    "printed_value_off": "Al ratio 0.24, while 34.6 / 141 = 0.245"
+  },
+  "table5": {
+    "page": 617,
+    "source": "Ra C",
+    "ratio_units": "arbitrary, as printed",
+    "note1": "scattering per atom divided by A^2, with masses per unit area per cm of air equivalent from Richardson and Geiger"
+  },
+  "table6": {
+    "page": 619,
+    "source": "about 30 mCi of radium emanation in a glass cone behind 0.62 cm air of mica",
+    "standard_thickness_cm_air": 0.6,
+    "carbon": "paraffin wax, 85.2 percent carbon; carbon taken as 78 percent of the stopping power",
+    "printed_value_off": "Au ratio 0.85, while 2400 / 2770 = 0.866"
+  },
+  "table7": {
+    "page": 620,
+    "foil": "gold or silver of about 3 mm air",
+    "velocity_law": "v^3 = a R (Geiger 1910)",
+    "printed_value_off": "sheet 3: 1/v^4 = 1.91, while (5.5 / 3.32)^(4/3) = 1.96"
+  },
+  "absolute": {
+    "page": 622,
+    "foil": "gold of 1 mm air equivalent, 2.1e-5 cm thick",
+    "angle_deg": 45,
+    "screen": "1 mm^2 at 1 cm from the foil",
+    "alpha": "Ra C, v = 2.06e9 cm/s",
+    "fraction": 3.7e-07,
+    "screen_efficiency": "counts corrected, as the screens showed only about 85 percent of the alphas",
+    "result": "central charge about half the atomic weight times e, probably correct to 20 percent"
+  }
+}

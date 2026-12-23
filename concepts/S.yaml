@@ -442,13 +442,13 @@
   term:
     en: static friction
     vi: lực ma sát nghỉ
-  home: S14/10-friction-and-slopes
+  home: S14/10-friction-and-slopes/01-frc-friction
   prerequisites: [normal-force-s14]
 - id: kinetic-friction-s14
   term:
     en: kinetic friction
     vi: lực ma sát trượt
-  home: S14/10-friction-and-slopes
+  home: S14/10-friction-and-slopes/01-frc-friction
   prerequisites: [normal-force-s14]
 - id: coefficient-of-friction-s14
   term:
@@ -456,18 +456,19 @@
     vi: hệ số ma sát
   forms:
     en: [coefficients of friction]
-  home: S14/10-friction-and-slopes
+  home: S14/10-friction-and-slopes/01-frc-friction
   prerequisites: [static-friction-s14, kinetic-friction-s14]
 - id: limiting-friction
   term:
     en: limiting friction
     vi: lực ma sát nghỉ cực đại
-  home: S14/10-friction-and-slopes
+  home: S14/10-friction-and-slopes/01-frc-friction
   prerequisites: [static-friction-s14]
 - id: parts-of-the-weight-on-a-slope
   term:
     en: parts of the weight
-  home: S14/10-friction-and-slopes
+    vi: các thành phần của trọng lượng
+  home: S14/10-friction-and-slopes/02-frc-slope-parts
   prerequisites: [weight-s14, vector-sum]
 - id: drag-force-s14
   term:

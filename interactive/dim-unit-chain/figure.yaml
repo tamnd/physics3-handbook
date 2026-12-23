@@ -1,0 +1,57 @@
+# F1, chapter 3, fig:dim-unit-chain. The chain of ex:dim-70-mph, as figs/F1/f1-03-unit-chain.py: a speed times
+# fractions that equal 1 gives the speed in m/s, and each unit above and below the line cancels. The reader sets the
+# number and its unit: mile/h, km/h, ft/s or the knot, nmi/h; each is exact in SI units (sec Units outside the SI). At
+# the start values, 70 mile/h, the graph is the still picture.
+inputs:
+  - key: v
+    label:
+      en: "Speed, the number"
+      vi: "Tốc độ, con số"
+    min: 0
+    max: 200
+    step: 1
+    start: 70
+  - key: unit
+    label:
+      en: "Unit: mile/h (0), km/h (1), ft/s (2), knot (3)"
+      vi: "Đơn vị: mile/h (0), km/h (1), ft/s (2), nút (3)"
+    min: 0
+    max: 3
+    step: 1
+    start: 0
+readout:
+  - key: res
+    label:
+      en: "speed in SI units"
+      vi: "tốc độ theo đơn vị SI"
+    unit: "m/s"
+    digits: 2
+  - key: fac
+    label:
+      en: "one unit of the speed in SI units"
+      vi: "một đơn vị của tốc độ theo đơn vị SI"
+    unit: "m/s"
+    digits: 5
+say:
+  mph:
+    en: "The mile cancels the mile and the hour cancels the hour. One mile per hour is {fac} m/s."
+    vi: "Dặm triệt tiêu dặm và giờ triệt tiêu giờ. Một dặm một giờ là {fac} m/s."
+  kmh:
+    en: "The kilometre cancels the kilometre and the hour cancels the hour. One kilometre per hour is {fac} m/s."
+    vi: "Kilômét triệt tiêu kilômét và giờ triệt tiêu giờ. Một kilômét một giờ là {fac} m/s."
+  fts:
+    en: "The second is already the unit of SI, so one fraction is enough. One foot per second is {fac} m/s."
+    vi: "Giây đã là đơn vị SI, nên một phân số là đủ. Một foot một giây là {fac} m/s."
+  knot:
+    en: "The nautical mile cancels the nautical mile and the hour cancels the hour. One knot is {fac} m/s."
+    vi: "Hải lý triệt tiêu hải lý và giờ triệt tiêu giờ. Một nút là {fac} m/s."
+checks:
+  # The start values: 70 mile/h is 31.29 m/s, and one mile per hour is 0.44704 m/s exactly (ex:dim-70-mph)
+  - in: {}
+    out: {res: 31.2928, fac: 0.44704, say: mph}
+  # 100 km/h is 27.8 m/s (sec The answer to the prediction of the lab)
+  - in: {v: 100, unit: 1}
+    out: {res: 27.77777777777778, say: kmh}
+  # One foot per second is 0.3048 m/s exactly
+  - in: {v: 1, unit: 2}
+    out: {res: 0.3048, fac: 0.3048, say: fts}

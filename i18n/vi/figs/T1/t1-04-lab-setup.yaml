@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-04-lab-setup.py in Vietnamese.
+'energy meter': 'ổ cắm đo điện năng'
+'Arduino': 'Arduino'
+'probe': 'đầu dò'
+'water': 'nước'
+'kettle': 'ấm đun nước điện'
+'scale': 'cân'
+'A drawing of the kit. On the left, a box on the wall, the energy meter, with a display; the kettle''s cable runs from it to the base of the kettle. The kettle stands on its base and holds water up to about two thirds of its height. A thin probe goes down through the open lid into the water, and its cable leads to a small board, the Arduino. On the right stands a kitchen scale.': 'Hình vẽ bộ dụng cụ. Bên trái, một hộp trên tường là ổ cắm đo điện năng, có màn hiển thị; dây của ấm chạy từ đó tới đế ấm. Ấm đứng trên đế, chứa nước đến khoảng hai phần ba chiều cao. Một đầu dò mảnh đi qua nắp đang mở, cắm xuống nước, và dây của nó nối tới một bảng mạch nhỏ, Arduino. Bên phải là cái cân nhà bếp.'

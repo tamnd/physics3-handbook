@@ -1,0 +1,13 @@
+key: clauset2009
+type: article
+authors: [Aaron Clauset, Cosma Rohilla Shalizi, M. E. J. Newman]
+title: Power-law distributions in empirical data
+journal: SIAM Review
+volume: 51
+number: 4
+year: 2009
+pages: 661-703
+doi: 10.1137/070710111
+url: https://arxiv.org/abs/0706.1062
+open: true
+note: The paper shows that a least-squares line through a log-log histogram or a cumulative plot gives a biased exponent and an uncertainty that is much too small, and gives the maximum-likelihood estimate with a lower bound found from the data and a test of goodness of fit. It notes that a log-normal can look like a power law over several decades. F1 Chapter 9 cites it for the traps of a straight line on log-log axes.

@@ -63,3 +63,49 @@ When the temperature in a sphere depends only on the distance $r$ from the centr
 $$ \frac{\partial T}{\partial t} = \frac{D}{r^2}\,\frac{\partial}{\partial r}\!\left(r^2\,\frac{\partial T}{\partial r}\right) . $$
 (a) Show that $\theta_1 = \dfrac{\sin(\beta r)}{\beta r}\,e^{-D\beta^2 t}$ solves it for any number $\beta$. Hint: first show that $u = r\theta_1$ satisfies $\partial u/\partial t = D\,\partial^2 u/\partial r^2$. (b) What value of $\beta$ makes $\theta_1$ zero at the surface $r = R$, with no zero inside? Show that it gives the first term of @eq:cok-sphere-series and the time $\tau = R^2/(\pi^2 D)$. (c) Show that the second term of the series falls by the factor $e^{-3t/\tau}$ against the first. What is this factor at $t = 2\tau$?
 :::
+
+## The surface
+
+::: exercise exr:cok-potato-oven (A potato in the oven and in the pot) {level=1 kind=computation}
+A potato has a radius of $\qty{3.0}{cm}$ and $k = \qty{0.6}{W/(m K)}$, model values. (a) Find its Biot number in an oven, with $h = \qty{20}{W/(m^2 K)}$. (b) Find it in boiling water, with $h = \qty{1500}{W/(m^2 K)}$. (c) For which of the two does the model of @sec:cok-egg hold? What sets the pace in the other?
+:::
+
+::: exercise exr:cok-grape (A grape in the fridge and in ice water) {level=2 kind=computation}
+A grape has a radius of $\qty{1.0}{cm}$, $\rho = \qty{1000}{kg/m^3}$, $c_p = \qty{3700}{J/(kg K)}$ and $k = \qty{0.6}{W/(m K)}$, model values. It starts at $\qty{25}{°C}$, and you want it at $\qty{10}{°C}$. (a) In the still air of a fridge at $\qty{4}{°C}$, $h = \qty{8}{W/(m^2 K)}$. Find $\mathrm{Bi}$ and $\tau$ by @eq:cok-lumped-tau, and the time to reach $\qty{10}{°C}$. (b) In ice water at $\qty{0}{°C}$, $h = \qty{500}{W/(m^2 K)}$. Find $\mathrm{Bi}$, and use @eq:cok-egg-time with $D = \qty{1.6e-7}{m^2/s}$ to find when the centre reaches $\qty{10}{°C}$. (c) By what factor is the ice water faster?
+:::
+
+::: exercise exr:cok-tea-60 (Waiting for the tea) {level=1 kind=computation}
+Take the tea of @ex:cok-tea, with $\tau = \qty{25}{min}$ in a room at $\qty{20}{°C}$. You like to drink it at $\qty{60}{°C}$. (a) How long does the tea without milk take to cool from $\qty{90}{°C}$ to $\qty{60}{°C}$? (b) How long does it take with the milk first, from $\qty{82.27}{°C}$, with the $\tau = \qty{27.5}{min}$ of the mixture? (c) With the milk last, at what temperature must you add the milk, so that the mixture is at $\qty{60}{°C}$? When is that?
+:::
+
+::: exercise exr:cok-two-times (The lumped time and the diffusion time) {level=3 kind=derivation}
+A sphere of radius $R$ can be slow for two reasons. Its surface may pass heat slowly, with the time $\tau_\mathrm{l} = \rho c_p R/(3h)$ of @eq:cok-lumped-tau. Its inside may conduct slowly, with the time $\tau_\mathrm{d} = R^2/(\pi^2 D)$ of @sec:cok-egg. (a) Show that $\tau_\mathrm{l}/\tau_\mathrm{d} = \pi^2/(3\,\mathrm{Bi})$, with $D = k/(\rho c_p)$. (b) At what Biot number are the two times equal? (c) Find the ratio for the pea in air of @ex:cok-pea. Which time does the pea follow?
+:::
+
+## The microwave oven
+
+::: exercise exr:cok-ready-meal (A ready meal) {level=1 kind=computation}
+A ready meal of $\qty{0.40}{kg}$ is 79 percent water. It goes from the fridge at $\qty{5}{°C}$ into an oven of $\qty{800}{W}$, and the food takes up 70 percent of this power, a model value. (a) Find $c_p$ with @eq:cok-mix and the energy that brings the meal to $\qty{75}{°C}$. (b) Find the time. (c) The label says to stir the meal halfway and let it stand for a minute. Give a reason for each from @sec:cok-microwave.
+:::
+
+::: exercise exr:cok-defrost (Why ice thaws slowly) {level=2 kind=computation}
+Take $\varepsilon'' = 0.003$ for ice at $\qty{2.45}{GHz}$, a model value inside the range of @sec:cok-microwave. (a) Find the power per unit volume in ice in the field of @ex:cok-mug-water, $E^2 = \qty{2.21e6}{V^2/m^2}$, with @eq:cok-dielectric. (b) By what factor is it smaller than in water at the same field? (c) A frozen meal has a few spots of melted water. Where does the power go, and why does the oven pause between bursts?
+:::
+
+::: exercise exr:cok-depth (How much of the power the skin takes) {level=2 kind=computation}
+Model the power of the waves in water as falling with the depth $z$ as $P/P_0 = e^{-z/\delta}$, where $\delta$ is the depth of @sec:cok-microwave at which the power has fallen to $1/e$ (@fig:cok-exr-depth). (a) What share of the power that enters water at $\qty{23}{°C}$ is taken up in the first $\qty{10}{mm}$? (b) In the first $\qty{20}{mm}$? (c) What share is taken up in the first $\qty{20}{mm}$ of water at $\qty{120}{°C}$? What does the difference mean for a thick dish?
+:::
+
+::: figure fig:cok-exr-depth {fig=b1-06-exr-depth width=0.75}
+The power of the waves against the depth in water, as $e^{-z/\delta}$, with $\delta = \qty{19}{mm}$ at $\qty{23}{°C}$ and $\delta = \qty{118}{mm}$ at $\qty{120}{°C}$ [@gezahegn2021]. The shaded strip is the first $\qty{20}{mm}$. The dotted line marks $z = \qty{19}{mm}$.
+:::
+
+## The lab
+
+::: exercise exr:cok-lab-predict (Using the measured diffusivity) {level=2 kind=data}
+The lab of @sec:cok-egg-lab gives $D = \qty{1.53(5)e-7}{m^2/s}$ from simulated readings. (a) The model egg of $\qty{60}{g}$ is soft-boiled after $\qty{4.8}{min}$ and hard-boiled after $\qty{1016}{s}$ from the fridge, with $D = \qty{1.5e-7}{m^2/s}$. Find both times with the measured $D$. (b) What uncertainty does the uncertainty of $D$ give to the hard time? (c) Which egg of the table of simulated readings lies furthest from the model, and by how many times the reading error of $\qty{1}{mm}$?
+:::
+
+::: exercise exr:cok-other-chocolate (A second bar of chocolate) {level=2 kind=data}
+A second reader does part 2 of the lab with an oven labelled $\qty{2.45}{GHz}$ and finds the spacings 5.8, 6.0, 5.6, 5.9 and $\qty{5.7}{cm}$. (a) Find the mean, the standard deviation and the standard error of $\ell$. (b) Find $v$ with @eq:cok-chocolate, and its uncertainty with the 2.0 percent of the frequency, as in the lab. (c) How many uncertainties is $v$ from $\const[4]{c}$? What may have gone wrong?
+:::

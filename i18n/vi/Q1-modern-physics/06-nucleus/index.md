@@ -1,7 +1,7 @@
 ---
 title: Hạt nhân nguyên tử
 source: content/Q1-modern-physics/06-nucleus/index.md
-source_hash: "2028010d"
+source_hash: "96c9d660"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Câu hỏi của chương này: chiếu các hạt alpha mang năng lượng và
 
 Ông nhận ra rằng điện tích dương của nguyên tử và gần như toàn bộ khối lượng của nguyên tử tập trung trong một hạt nhân nhỏ nằm ở tâm. Hạt alpha đi qua gần hạt nhân chịu một lực mạnh gấp khoảng ba mươi triệu lần lực lớn nhất trong nguyên tử Thomson. Hạt đi theo một đường hypebol, giống như sao chổi khi bay gần Mặt Trời, nhưng ở đây lực đẩy hạt ra xa. Góc của hypebol quyết định tỉ lệ hạt alpha bị lệch theo từng góc. Số đếm của Geiger và Marsden tuân theo đúng tỉ lệ này, và vì thế chúng cho phép đo điện tích và kích thước của hạt nhân.
 
-Mục 1 tính xem nguyên tử Thomson tác động lên hạt alpha ra sao (@sec:rth-thomson-atom). Mỗi nguyên tử chỉ làm hạt lệch chưa tới một phần trăm độ, và nhiều nguyên tử gộp lại cũng không thể làm hạt quay ngược lại. Mục 2 mô tả những góc lệch lớn mà Geiger và Marsden thấy năm 1909 và ý tưởng mà Rutherford đưa ra năm 1911 (@sec:rth-large-angles). Mục 3 giải bài toán quỹ đạo của hạt alpha gần hạt nhân (@sec:rth-orbits). Mục 4 chuyển từ quỹ đạo sang tiết diện tán xạ, đại lượng mà máy đếm đo được (@sec:rth-cross-section). Mục 5 kiểm tra công thức bằng các số đếm năm 1913. Mục 6 hỏi hạt nhân lớn cỡ nào, và Mục 7 hỏi hạt nhân được cấu tạo từ những gì. Trong thí nghiệm của Mục 8, bạn dùng các viên bi để tìm ra một hình dạng bị giấu kín, và Mục 9 điểm lại sáu quan niệm sai.
+Mục 1 tính xem nguyên tử Thomson tác động lên hạt alpha ra sao (@sec:rth-thomson-atom). Mỗi nguyên tử chỉ làm hạt lệch chưa tới một phần trăm độ, và nhiều nguyên tử gộp lại cũng không thể làm hạt quay ngược lại. Mục 2 mô tả những góc lệch lớn mà Geiger và Marsden thấy năm 1909 và ý tưởng mà Rutherford đưa ra năm 1911 (@sec:rth-large-angles). Mục 3 giải bài toán quỹ đạo của hạt alpha gần hạt nhân (@sec:rth-orbits). Mục 4 chuyển từ quỹ đạo sang tiết diện tán xạ, đại lượng mà máy đếm đo được (@sec:rth-cross-section). Mục 5 kiểm tra công thức bằng các số đếm năm 1913 (@sec:rth-data). Mục 6 hỏi hạt nhân lớn cỡ nào (@sec:rth-size), và Mục 7 hỏi hạt nhân được cấu tạo từ những gì (@sec:rth-protons-neutrons). Trong thí nghiệm của Mục 8, bạn dùng các viên bi để tìm ra hình dạng bị giấu kín (@sec:rth-marble-lab), và Mục 9 điểm lại sáu quan niệm sai (@sec:rth-misconceptions).
 
 ## Mục tiêu
 

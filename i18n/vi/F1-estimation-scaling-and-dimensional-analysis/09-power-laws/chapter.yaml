@@ -1,0 +1,11 @@
+source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/chapter.yaml
+source_hash: "e1d2c8c3"
+translator: agent:f1
+reviewed_by: ""
+title: Luật lũy thừa trong dữ liệu
+budget: 20
+concepts: [power-law, gutenberg-richter-law]
+figures: [f1-09-opening, f1-09-planets, f1-09-three-laws, f1-09-lsq, f1-09-slope-band, f1-09-map, f1-09-gr-cumulative, f1-09-exr-residuals]
+sims: []
+data: [usgs-comcat, mammal-bmr, nasa-planets]
+sources: [williams2026, clauset2009, demagalhaes2024, gutenberg1949, usgs2017comcat]

@@ -1,0 +1,61 @@
+# F1, chapter 3, fig:dim-lab-rule. The stopping distances of the Highway Code against the speed, with the rule
+# d = v + v^2/20 (d in feet, v in mph) and its first term, as figs/F1/f1-03-lab-rule.py. The reader picks the units of
+# the axes and whether the rule keeps its constants with their units, 1 ft/mph = 0.682 s and 0.05 ft/mph^2 =
+# 0.07626 s^2/m (ex:dim-rule-constants), or keeps only the bare numbers 1 and 1/20 (sec The answer to the
+# prediction). At the start values, feet and mph, the graph is the still picture.
+inputs:
+  - key: u
+    label:
+      en: "Units: ft and mph (0), m and m/s (1), m and km/h (2)"
+      vi: "Đơn vị: ft và mph (0), m và m/s (1), m và km/h (2)"
+    min: 0
+    max: 2
+    step: 1
+    start: 0
+  - key: bare
+    label:
+      en: "Constants with their units (0) or bare numbers 1 and 1/20 (1)"
+      vi: "Hằng số kèm đơn vị (0) hay chỉ các số 1 và 1/20 (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: c1
+    label:
+      en: "first constant, in the units of the axes"
+      vi: "hằng số thứ nhất, theo đơn vị của các trục"
+    unit: ""
+    digits: 4
+  - key: c2
+    label:
+      en: "second constant, in the units of the axes"
+      vi: "hằng số thứ hai, theo đơn vị của các trục"
+    unit: ""
+    digits: 5
+  - key: gap
+    label:
+      en: "largest gap between the rule and the table, in the distance unit"
+      vi: "độ lệch lớn nhất giữa quy tắc và bảng, theo đơn vị độ dài"
+    unit: ""
+    digits: 1
+say:
+  right-ft:
+    en: "In feet and miles per hour the rule stays within {gap} ft of the table."
+    vi: "Theo feet và dặm một giờ, quy tắc lệch khỏi bảng không quá {gap} ft."
+  right-m:
+    en: "With its constants written in these units, the rule stays within {gap} m of the table."
+    vi: "Khi các hằng số được viết theo các đơn vị này, quy tắc lệch khỏi bảng không quá {gap} m."
+  wrong-m:
+    en: "The bare numbers 1 and 1/20 hold only in feet and miles per hour. In these units the rule misses the table by up to {gap} m."
+    vi: "Các số 1 và 1/20 chỉ đúng với feet và dặm một giờ. Theo các đơn vị này, quy tắc lệch khỏi bảng tới {gap} m."
+checks:
+  # The start values: the rule in feet and mph agrees with the table to within 2 ft (sec The rule in feet)
+  - in: {}
+    out: {c1: 1, c2: 0.05, gap: 2, say: right-ft}
+  # Metres and m/s: the constants 0.682 s and 0.07626 s^2/m of ex:dim-rule-constants
+  - in: {u: 1}
+    out: {c1: 0.6818181818181819, c2: 0.0762591917745819, gap: 0.5760000000000005, say: right-m}
+  # Metres and km/h with the bare numbers: at 70 mph, 112.65 km/h, the rule gives 747 m against the 96 m of the table
+  - in: {u: 2, bare: 1}
+    out: {c1: 1, c2: 0.05, gap: 651.20116703232, say: wrong-m}

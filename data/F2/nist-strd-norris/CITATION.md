@@ -1,0 +1,9 @@
+# How to cite the data
+
+National Institute of Standards and Technology, Information Technology Laboratory, Statistical Reference Datasets (StRD), Linear Least Squares Regression, data set Norris (reference: J. Norris, NIST, Calibration of Ozone Monitors), https://www.itl.nist.gov/div898/strd/lls/data/LINKS/DATA/Norris.dat. Read on 2026-12-22.
+
+The extract has two files. `norris.csv` holds the 36 pairs (x, y) of the file, digit for digit as printed and in the order of the file; the file prints each pair as y then x, and the CSV has the columns x, y. `certified.json` gives the model y = B0 + B1*x + e, the certified B0 and B1 with their certified standard deviations, the residual standard deviation, R-squared, the analysis of variance (degrees of freedom 1 and 34, the sums of squares, the mean squares and the F statistic), the URL, the date read and the SHA-256 sum of the file as read.
+
+The uncertainty. The certified values are not measurements: NIST computed them from the data in multiple precision, accurate to 500 digits, and rounded them only then to 15 significant digits (the page of the certification method, https://www.itl.nist.gov/div898/strd/lls/data/LINKS/c-Norris.shtml), so they carry only the rounding of the last digit. The standard deviations of B0 and B1 are those of the ordinary unweighted fit, with s the residual standard deviation for 34 degrees of freedom; they describe the scatter of the readings about the line, not an uncertainty of the ozone readings that the data set states. `python fetch.py --check` refits the line in exact rational arithmetic from `norris.csv` and finds every certified digit.
+
+In the book: `refs/nist-strd-norris.yaml`. F2 uses the data in Chapter 9 (fitting a straight line: the check of a fitting program against the certified values).

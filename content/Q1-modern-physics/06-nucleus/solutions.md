@@ -28,6 +28,30 @@ title: Solutions
 3. In a thin foil a particle meets at most one strong push, so $nt\sigma \ll 1$ and @eq:rth-count holds. The particles also lose little energy in a thin foil, so $K$ is the same for all.
 :::
 
+::: answer chk:rth-data
+1. The angle law compares counts at different angles with the same source and the same foil. The size of the beam and the number of nuclei $nt$ enter every count alike, so they cancel in the ratios.
+2. By the rule of the time, one atom slows alpha particles in proportion to $\sqrt{A}$. A heavy atom slows them more, so fewer heavy atoms give the same slowing as a layer of air.
+3. A count of $N$ flashes is uncertain by $\sqrt{N}$, so 5 percent needs $1/\sqrt{N} = 0.05$, or $N = 400$. At 33.1 per minute this takes $400/33.1 = 12.1$ minutes, if the count with no foil is small.
+:::
+
+::: answer chk:rth-size
+1. At $150°$ the counts still follow the formula, so down to $\qty{30.07}{fm}$ the particle feels only the Coulomb force. The two nuclei together are smaller than this, but the data cannot say by how much.
+2. The alpha particle feels the nuclear force, so it departs where the edges of the two nuclei and the reach of the force meet. The electron feels only the charge, so it gives only the radius of the charge of lead.
+3. By @eq:rth-radius-law the radius grows as $A^{1/3}$, so by $(216/27)^{1/3} = 8^{1/3} = 2$.
+:::
+
+::: answer chk:rth-protons-neutrons
+1. Uranium has $Z = 92$, so it holds 92 protons and $238 - 92 = 146$ neutrons.
+2. The $Z$ hydrogen atoms bring $Z$ electrons, and the atom $m(A, Z)$ holds $Z$ electrons too. Their masses cancel in the difference. Only the small binding energies of the electrons are left out.
+3. $B = 56 \times \qty{8.79}{MeV} = \qty{492}{MeV}$. With the unrounded $B/A = \qty{8.7904}{MeV}$ it is $\qty{492.26}{MeV}$.
+:::
+
+::: answer chk:rth-marble-lab
+1. $f = 30/150 = 0.20$. By @eq:rth-marble-hits, $2(R + r) = fW = \qty{8}{cm}$, so $R + r = \qty{4}{cm}$ and $R = \qty{3}{cm}$.
+2. The hit share depends only on the width of the target across the lines of the marbles. A disc of diameter $\qty{10}{cm}$ and a square of side $\qty{10}{cm}$ that faces the marbles are both $\qty{10}{cm}$ wide.
+3. The sides. Each face of a diamond makes $45°$ with the lines of the marbles, so a mirror bounce turns a marble through $90°$. Only the hits near the rounded corners leave by another edge.
+:::
+
 ## Problems
 
 ::: answer exr:rth-thick-thomson
@@ -140,4 +164,68 @@ Solve @eq:rth-sigma-beyond for $\cot(\theta/2)$ with $nt\sigma$ given, using $nt
 
 ::: solution exr:rth-single
 From @eq:rth-count and @eq:rth-sigma-beyond, $\cot^2(\theta/2) = nt\sigma/(nt\pi(d/2)^2)$, and $nt\pi(d/2)^2 = 1.620 \times 10^{-5}$. For $nt\sigma = 1$ this gives $\cot(\theta/2) = 248.4$ and $\theta = 0.46°$. For 0.1 and 0.01 it gives $\theta = 1.46°$ and $4.6°$. The value $nt\sigma(>\theta)$ is the mean number of pushes beyond $\theta$ that a particle gets. Where it is 0.01, about one particle in a hundred of those turned beyond $\theta$ also gets a second such push. So above about $5°$ the formula holds to a few percent. Geiger and Marsden measured from $5°$ upwards. A screened atom turns only the particles with $b < R$. They cover the disc $\pi R^2$, so its total cross section is about $\pi R^2$. With @eq:rth-impact, $b = R$ belongs to $\theta = 0.0106°$, and $\sigma(>0.0106°) = \pi R^2$.
+:::
+
+::: answer exr:rth-z-precision
+(a) $Z \propto K\sqrt{N_\mathrm{c}/N_\mathrm{in}}$ for a fixed foil and screen. (b) 5 percent. (c) 7.1 percent.
+:::
+
+::: solution exr:rth-z-precision
+(a) Call the count $N_\mathrm{c}$. By @eq:rth-detector, $\mathrm{d}\sigma/\mathrm{d}\Omega = N_\mathrm{c}/(N_\mathrm{in}\,nt\,\Delta\Omega)$. By @eq:rth-rutherford it is $(d/4)^2/\sin^4(\theta/2)$, and $d \propto Z/K$ by @eq:rth-closest. So $Z^2/K^2 \propto N_\mathrm{c}/(N_\mathrm{in}\,nt)$, and $Z \propto K\sqrt{N_\mathrm{c}/(N_\mathrm{in}\,nt)}$. (b) A square root halves a relative error, so 10 percent in $N_\mathrm{in}$ gives 5 percent in $Z$. (c) For independent errors the relative errors of the product $N_\mathrm{in}\,nt$ add in quadrature, $\sqrt{0.1^2 + 0.1^2} = 0.141$. Half of this is 7.1 percent. If one calibration set both, the errors would be correlated and could add to 10 percent in $Z$. The energy enters without a root: the change from $\qty{8.80}{MeV}$ to $\qty{7.69}{MeV}$ moves $Z$ from 97.7 to 85.4.
+:::
+
+::: answer exr:rth-radii
+$R = \qty{3.485}{fm}$, $\qty{4.490}{fm}$ and $\qty{7.102}{fm}$, against $\qty{3.086}{fm}$, $\qty{4.189}{fm}$ and $\qty{7.257}{fm}$ from the law. Oxygen 16 lies farthest, 12.9 percent above the law.
+:::
+
+::: solution exr:rth-radii
+@eq:rth-equivalent-radius multiplies $r_\mathrm{rms}$ by $\sqrt{5/3} = 1.2910$. This gives $\qty{3.485}{fm}$ for oxygen 16, $\qty{4.490}{fm}$ for calcium 40 and $\qty{7.102}{fm}$ for lead 208. @eq:rth-radius-law gives $1.2248 \times 16^{1/3} = \qty{3.086}{fm}$, $1.2248 \times 40^{1/3} = \qty{4.189}{fm}$ and $1.2248 \times 208^{1/3} = \qty{7.257}{fm}$. The data lie 12.9 percent above the law for oxygen, 7.2 percent above for calcium and 2.1 percent below for lead. The law was fitted to $A \ge 40$, and light nuclei lie above it, as @fig:rth-charge-radii shows.
+:::
+
+::: answer exr:rth-departure-scaling
+(a) $r_1 = \qty{1.7145}{fm}$. (b) About $\qty{26.9}{MeV}$ for gold and $\qty{18.7}{MeV}$ for silver. (c) The departure distance holds the reach of the nuclear force and the soft edges, as well as the radii.
+:::
+
+::: solution exr:rth-departure-scaling
+(a) $208^{1/3} = 5.9250$ and $4^{1/3} = 1.5874$, so $r_1 = \qty{12.88}{fm}/7.5124 = \qty{1.7145}{fm}$. (b) At $60°$, @eq:rth-rmin gives $r_\mathrm{min} = 1.5d$ with $d = 2Z \times \qty{1.440}{MeV.fm}/K$, so $K = 3Z \times \qty{1.440}{MeV.fm}/r_\mathrm{min}$. For gold 197, $r_\mathrm{min} = \qty{1.7145}{fm} \times (5.8186 + 1.5874) = \qty{12.698}{fm}$, and $K = \qty{341.27}{MeV.fm}/\qty{12.698}{fm} = \qty{26.9}{MeV}$. For silver 108, $r_\mathrm{min} = \qty{10.886}{fm}$ and $K = \qty{203.03}{MeV.fm}/\qty{10.886}{fm} = \qty{18.7}{MeV}$. The recoil of the nucleus, left out here, shifts these values by a few percent. (c) $r_0$ gives only the radius of the charge. The alpha particle feels the nuclear force a few femtometres beyond the edges, so the sum of the two radii is too small by itself.
+:::
+
+::: answer exr:rth-neutron-recoil
+(a) $\qty{5.35}{MeV}$; the exact value is 0.9 percent larger. (b) At least $\qty{5.35}{MeV}$. (c) $\qty{1.34}{MeV}$, 3.4 times $\qty{0.4}{MeV}$.
+:::
+
+::: solution exr:rth-neutron-recoil
+(a) With $m_\mathrm{p}c^2 = \qty{938.27}{MeV}$ and $v/c = 0.10674$, $mv^2/2 = \frac{1}{2} \times \qty{938.27}{MeV} \times 0.011394 = \qty{5.345}{MeV}$. The relativistic $(\gamma - 1)m_\mathrm{p}c^2$ gives $\qty{5.391}{MeV}$, 0.9 percent more, so $mv^2/2$ is good to 1 percent. (b) In a head-on elastic hit the neutron gives the share $4mM/(m + M)^2$ of its energy. With $m = \qty{1.008665}{u}$ and $M = \qty{1.007276}{u}$ the share is 0.9999995. So the neutron had at least $\qty{5.345}{MeV}$. (c) With $M = \qty{13.9992}{u}$ the share is $4 \times 1.008665 \times 13.9992/15.0079^2 = 0.2508$. The nitrogen nucleus gets at most $0.2508 \times \qty{5.345}{MeV} = \qty{1.34}{MeV}$. This is 3.4 times what the gamma ray could give, as Chadwick's nitrogen tracks showed.
+:::
+
+::: answer exr:rth-deuteron-helium
+(a) $B = \qty{2.2246}{MeV}$, or $\qty{1.1123}{MeV}$ per nucleon. (b) $\qty{20.578}{MeV}$, 2.9 times $B/A$ of helium 4.
+:::
+
+::: solution exr:rth-deuteron-helium
+(a) By @eq:rth-mass-defect, $\Delta m = \qty{1.007825031898}{u} + \qty{1.00866491590}{u} - \qty{2.014101777844}{u} = \qty{0.00238817}{u}$. Times $\qty{931.494}{MeV}$ this is $B = \qty{2.2246}{MeV}$, and $B/A = \qty{1.1123}{MeV}$. (b) The parts after the change are helium 3 and a free neutron. The energy needed is $\left(m(^{3}\mathrm{He}) + m_\mathrm{n} - m(^{4}\mathrm{He})\right)c^2$. The masses give $\qty{3.01602932197}{u} + \qty{1.00866491590}{u} - \qty{4.00260325413}{u} = \qty{0.02209098}{u}$, or $\qty{20.578}{MeV}$. This is 2.9 times the mean $\qty{7.074}{MeV}$ per nucleon. Helium 4 is bound much more tightly than its neighbours, which is why it stands above the curve of @fig:rth-binding.
+:::
+
+::: answer exr:rth-fission-estimate
+(a) $2 \times 46 = 92$ protons and $2 \times 73 = 146$ neutrons. (b) $\qty{190.1}{MeV}$. (c) $\qty{7.71e13}{J/kg}$.
+:::
+
+::: solution exr:rth-fission-estimate
+(a) Palladium has $Z = 46$, so palladium 119 has 73 neutrons. Two of them hold 92 protons and 146 neutrons, as uranium 238 does. (b) The energy set free is the gain in binding energy, $2 \times 119 \times \qty{8.3690}{MeV} - 238 \times \qty{7.5701}{MeV} = 238 \times \qty{0.7989}{MeV} = \qty{190.1}{MeV}$. (c) One atom has the mass $238.05 \times \qty{1.66054e-27}{kg} = \qty{3.9530e-25}{kg}$. So 1 kg holds $2.530 \times 10^{24}$ atoms, and the energy is $2.530 \times 10^{24} \times \qty{190.14}{MeV} \times \qty{1.60218e-13}{J/MeV} = \qty{7.71e13}{J/kg}$. A real split gives two unequal nuclei and a few free neutrons, but the energy is close to this.
+:::
+
+::: answer exr:rth-marble-square
+(a) 0.232. (b) 0.862 of the hits.
+:::
+
+::: solution exr:rth-marble-square
+(a) A marble hits when its centre line passes within $S/2 + r$ of the middle line of the square. So the target is $S + 2r = \qty{11.6}{cm}$ wide, and $f = \qty{11.6}{cm}/\qty{50}{cm} = 0.232$. (b) The centre line crosses the flat face over a width $S$. The share of the hits is $S/(S + 2r) = 10/11.6 = 0.862$. The other hits meet a rounded corner. Some of these also leave by the near edge, so @tbl:rth-marble-shares gives it the larger share 0.916.
+:::
+
+::: answer exr:rth-marble-rolls
+About 1230 rolls.
+:::
+
+::: solution exr:rth-marble-rolls
+With $n$ rolls, $R = fW/2 - r$ and $u_N = \sqrt{nf(1 - f)}$, so $u_R = (W/2)\,u_N/n = (W/2)\sqrt{f(1 - f)/n}$. For $n = 200$ this is the $u_N W/400$ of the lab. Solving for $n$ gives $n = (W/2)^2 f(1 - f)/u_R^2 = 625 \times 0.1771/0.09 = 1230$. The uncertainty falls only as $1/\sqrt{n}$, so a 2.5 times smaller $u_R$ costs about 6 times as many rolls.
 :::
