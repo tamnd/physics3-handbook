@@ -96,7 +96,7 @@ The phone measured $a = \qty{0.91}{m/s^2}$ on the flat top, so $F_N = \qty{643.2
 :::
 
 ::: figure fig:nla-ms-lift {fig=s14-13-ms-lift width=1}
-Problem 3 of the milestone, @ex:nla-ms-lift. (a) The forces on the person while the lift speeds up, to one scale; the open arrow shows the acceleration. (b) The check on the ride of @lab:wgt-phone-lift, with simulated readings. The hollow point is the push of the floor predicted from the speed and the time, and the filled point is the value from the accelerometer of the phone. Compare the widths of the two bars.
+Problem 3 of the milestone, @ex:nla-ms-lift. (a) The forces on the person while the lift speeds up, to one scale; the open arrow shows the acceleration. (b) The check on the ride of @lab:wgt-phone-lift, with simulated readings. The hollow point is the push of the floor predicted from the speed and the time. The filled point is the value from the accelerometer of the phone. Compare the widths of the two bars.
 :::
 
 ## What the three checks show
