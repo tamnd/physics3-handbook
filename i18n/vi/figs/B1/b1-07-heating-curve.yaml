@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-07-heating-curve.py in Vietnamese.
+'warming, 167 s': 'đun nóng, 167 s'
+'boiling, 1128 s': 'sôi, 1128 s'
+? 'A graph of the temperature in degrees Celsius, from 0 to 120, against the time in seconds, from 0 to 1500. A line rises from 20 °C at 0 s to 100 °C at 167 s, then runs flat at 100 °C until 1295 s, where it ends. A dashed line goes on from the corner at 167 s with the slope of the rise and leaves the top of the graph. Labels mark the parts: warming, 167 s, and boiling, 1128 s.'
+: 'Một đồ thị của nhiệt độ tính bằng độ C, từ 0 tới 120, theo thời gian tính bằng giây, từ 0 tới 1500. Một đường đi lên từ 20 °C ở 0 s tới 100 °C ở 167 s, rồi chạy ngang ở 100 °C cho tới 1295 s, nơi nó dừng. Một đường nét đứt đi tiếp từ góc ở 167 s với độ dốc của đoạn đi lên và ra khỏi đỉnh đồ thị. Các nhãn ghi hai phần: đun nóng, 167 s, và sôi, 1128 s.'

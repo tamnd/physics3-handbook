@@ -33,7 +33,7 @@ How many modes does a box of $\qty{1}{cm^3}$ have with wavelengths between $\qty
 :::
 
 ::: exercise exr:cri-membrane (Modes of a drum) {level=2 kind=derivation}
-A square drum of side $L$ has waves of speed $v$ that are zero at the edges, with $k_x = n_x\pi/L$ and $k_y = n_y\pi/L$. Follow @der:cri-mode-count in two dimensions: show that the number of modes with a frequency below $\nu$ is $N(\nu) = \pi A\nu^2/v^2$ for a large drum of area $A$ and one direction of vibration, and find the number of modes per unit area per unit frequency.
+A square drum of side $L$ has waves of speed $v$ that are zero at the edges, with $k_x = n_x\pi/L$ and $k_y = n_y\pi/L$. Follow @der:cri-mode-count in two dimensions. Show that the number of modes with a frequency below $\nu$ is $N(\nu) = \pi A\nu^2/v^2$ for a large drum of area $A$ and one direction of vibration. Then find the number of modes per unit area per unit frequency.
 :::
 
 ::: exercise exr:cri-rj-wavelength (The law per unit wavelength) {level=2 kind=derivation}
@@ -41,7 +41,7 @@ The energy between $\lambda$ and $\lambda + \mathrm{d}\lambda$ equals the energy
 :::
 
 ::: exercise exr:cri-firas-ratio (How wrong is the law?) {level=2 kind=data}
-Use the file `cobe-firas/extract/firas-monopole.csv` and $T = \qty{2.725}{K}$. (a) For the first three rows and for the row at $\qty{5.45}{cm^{-1}}$, find the frequency in gigahertz and the ratio of the Rayleigh-Jeans brightness, @eq:cri-rj-radiance, to the measured brightness. (b) Plot the ratio against the frequency for the first ten rows. Does the trend agree with the claim that the law is right in the limit of low frequency?
+Use the file `cobe-firas/extract/firas-monopole.csv` and $T = \qty{2.725}{K}$. (a) For the first three rows and for the row at $\qty{5.45}{cm^{-1}}$, find the frequency in gigahertz. Also find the ratio of the Rayleigh-Jeans brightness, @eq:cri-rj-radiance, to the measured brightness. (b) Plot the ratio against the frequency for the first ten rows. Does the trend agree with the claim that the law is right in the limit of low frequency?
 :::
 
 ::: exercise exr:cri-cutoff (A cut-off saves the energy) {level=3 kind=derivation}
@@ -87,7 +87,7 @@ Take light that meets the grating at right angles, so that @eq:cri-grating holds
 :::
 
 ::: exercise exr:cri-lab-phosphor (A peak of the phosphor) {level=2 kind=data}
-In the simulated photo of the lamp, @fig:cri-lab-lamp, a peak of the phosphor stands at $X = 1549\ \mathrm{px}$, and you can read its top to $3\ \mathrm{px}$. Use the calibration of the sample record: the coefficients and their standard deviations in @sec:cri-spectrometer-lab, and the correlations $r_{01} = 0.02$, $r_{02} = -0.93$ and $r_{12} = -0.10$ of $b_0$, $b_1$ and $b_2$, so that $C_{ij} = r_{ij}\sigma_i\sigma_j$. (a) Find the wavelength of the peak. (b) Find its uncertainty from the fit, with all six terms of $\mathbf{J}\mathbf{C}\mathbf{J}^\mathsf{T}$ and then without the terms off the diagonal, and add the reading error. (c) For the blue peak of the LED the terms off the diagonal made $\sigma_\mathrm{fit}$ 40 percent smaller. Why do they change it so little here? (d) Would you use this peak as a line of the calibration?
+In the simulated photo of the lamp, @fig:cri-lab-lamp, a peak of the phosphor stands at $X = 1549\ \mathrm{px}$. You can read its top to $3\ \mathrm{px}$. Use the calibration of the sample record in @sec:cri-spectrometer-lab, with its coefficients and their standard deviations. The correlations of $b_0$, $b_1$ and $b_2$ are $r_{01} = 0.02$, $r_{02} = -0.93$ and $r_{12} = -0.10$, so that $C_{ij} = r_{ij}\sigma_i\sigma_j$. (a) Find the wavelength of the peak. (b) Find its uncertainty from the fit, first with all six terms of $\mathbf{J}\mathbf{C}\mathbf{J}^\mathsf{T}$ and then without the terms off the diagonal. Add the reading error. (c) For the blue peak of the LED the terms off the diagonal made $\sigma_\mathrm{fit}$ 40 percent smaller. Why do they change it so little here? (d) Would you use this peak as a line of the calibration?
 :::
 
 ::: exercise exr:cri-lab-extrapolate (Beyond the last line) {level=3 kind=computation}

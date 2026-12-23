@@ -1,0 +1,19 @@
+{
+ "source": "Natural Earth, 1:10m physical vectors, Coastline, version 5.1.2, public domain",
+ "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_coastline.geojson",
+ "source_sha256": "6f75ae0e0de157b14946e2255eb1f5486d9a13819032e26d4610852d296788f6",
+ "downloaded_utc": "2026-12-23",
+ "selection": "the one closed line of the layer that goes round 2.0 degrees West, 53.0 degrees North",
+ "gb.csv": {
+  "points": 3707,
+  "closed": true,
+  "longitude_deg": [
+   -6.236399,
+   1.771169
+  ],
+  "latitude_deg": [
+   49.959133,
+   58.677069
+  ]
+ }
+}

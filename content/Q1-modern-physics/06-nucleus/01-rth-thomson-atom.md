@@ -2,7 +2,7 @@
 title: Thomson's atom and what it predicts
 ---
 
-To see inside something too small for a microscope, you can throw things at it and watch how they come out. In 1909 the best thing to throw was an alpha particle from a radioactive source. So before the experiments, this section asks what Thomson's atom does to an alpha particle. One atom turns it by less than a hundredth of a degree. A thousand atoms in a row turn it by a few tenths of a degree, and almost never by more than a few degrees.
+To see inside something too small for a microscope, you can throw things at it and watch how they come out. In 1909 the best thing to throw was an alpha particle from a radioactive source. So before we turn to the experiments, we ask what Thomson's atom does to an alpha particle. One atom turns it by less than a hundredth of a degree. A thousand atoms in a row turn it by a few tenths of a degree, and almost never by more than a few degrees.
 
 ## The plum pudding
 
@@ -44,7 +44,7 @@ Inside the ball the field grows in proportion to $r$, as in @eq:gau-ball-inside,
 The field of a uniform ball of charge against the distance from its centre, @eq:rth-ball-field. The field grows linearly inside the ball and falls as $1/r^2$ outside. It is largest at the surface.
 :::
 
-In a neutral atom the electrons cancel the field of the sphere outside it, and part of it inside. This section leaves the electrons out of the push of the sphere. That gives the largest push that the model allows, so it is fair to the model.
+In a neutral atom the electrons cancel the field of the sphere outside it, and part of it inside. We leave the electrons out of the push of the sphere. That gives the largest push that the model allows, so it is fair to the model.
 
 ## The push of one atom
 
@@ -60,7 +60,7 @@ $$
 \theta(b) = \frac{2Ze^2}{4\pi\varepsilon_0 K R}\,\frac{b}{R}\sqrt{1 - \frac{b^2}{R^2}}, \qquad b \leq R.
 $$ {#eq:rth-thomson-deflection}
 
-The result assumes a straight path at a constant speed, which holds while the angle is small, and the angle turns out tiny. The factor $(b/R)\sqrt{1 - b^2/R^2}$ is zero at the centre and at the edge, and it has its largest value $\frac{1}{2}$ at $b = R/\sqrt{2}$, @fig:rth-one-atom. So no atom of the model turns an alpha particle by more than
+The result assumes a straight path at a constant speed. That holds while the angle is small, and the angle turns out tiny. The factor $(b/R)\sqrt{1 - b^2/R^2}$ is zero at the centre and at the edge, and it has its largest value $\frac{1}{2}$ at $b = R/\sqrt{2}$, @fig:rth-one-atom. So no atom of the model turns an alpha particle by more than
 
 $$
 \theta_\mathrm{max} = \frac{Ze^2}{4\pi\varepsilon_0 K R}.
@@ -94,7 +94,7 @@ Each atom turns the particle by a small angle. The push lies in the plane that h
 A simulation of the angle of eight alpha particles of $\qty{7.7}{MeV}$ in a gold foil of Thomson atoms. The plot shows one component of the angle across the beam. Each step is the push of one atom, @eq:rth-thomson-deflection, with a random impact parameter and a random direction. The dashed curves show the root mean square of one component, $\theta_0/\sqrt{2}$, which grows as $\sqrt{N}$.
 :::
 
-What is the mean square of one step? The impact parameter is random over the disc of the atom, so $u = b^2/R^2$ is spread evenly from 0 to 1. By @eq:rth-thomson-deflection, the square of the angle is $4\theta_\mathrm{max}^2\,u(1 - u)$. The mean of $u(1 - u)$ over this range is $\frac{1}{2} - \frac{1}{3} = \frac{1}{6}$. So the mean square of one step is $\frac{2}{3}\theta_\mathrm{max}^2$, and after $N$ atoms the mean square angle is
+We still need the mean square of one step. The impact parameter is random over the disc of the atom, so $u = b^2/R^2$ is spread evenly from 0 to 1. By @eq:rth-thomson-deflection, the square of the angle is $4\theta_\mathrm{max}^2\,u(1 - u)$. The mean of $u(1 - u)$ over this range is $\frac{1}{2} - \frac{1}{3} = \frac{1}{6}$. So the mean square of one step is $\frac{2}{3}\theta_\mathrm{max}^2$, and after $N$ atoms the mean square angle is
 
 $$
 \theta_0^2 = \frac{2}{3}N\theta_\mathrm{max}^2.

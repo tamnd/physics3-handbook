@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-optics/04-instruments/exercises.md
-source_hash: "7a13e302"
+source_hash: "3631e4a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -84,4 +84,58 @@ Kính thiên văn dùng trên mặt đất, không theo tỉ lệ. Vật kính t
 
 ::: exercise exr:opi-galileo-tube {level=2 kind=context}
 (a) Kính thiên văn Galileo ở @sec:opi-telescope có $f_\mathrm{o} = \qty{1000}{mm}$ và $f_\mathrm{e} = -\qty{50}{mm}$. Tìm $M_\mathrm{A}$ và chiều dài ống kính. (b) Tìm chiều dài của kính thiên văn khúc xạ có hai thấu kính hội tụ, cùng vật kính và cùng $|M_\mathrm{A}|$. (c) Tìm ảnh của vật kính qua thị kính ở (a). Giải thích vì sao mắt không thể đặt đồng tử ở đó, và điều này có ý nghĩa gì với thị trường.
+:::
+
+## Camera
+
+::: exercise exr:opi-stops-ring {level=1 kind=computation}
+Một ống kính có $f = \qty{50}{mm}$ và màn chắn mở tới \qty{25}{mm}. (a) Tìm số f của ống kính. (b) Màn chắn khép lại còn \qty{12.5}{mm}. Tìm số f mới, và cho biết thời gian phơi sáng phải thay đổi thế nào để giữ nguyên độ phơi sáng. (c) Thay đổi này bằng bao nhiêu nấc?
+:::
+
+::: exercise exr:opi-sunny-sixteen {level=2 kind=context}
+Người chụp ảnh có một quy tắc cũ cho trời nắng gắt ở f/16. Khi đó thời gian phơi sáng đúng, tính bằng giây, bằng một chia cho độ nhạy của phim. Với độ nhạy 100, thời gian là \qty{10}{ms}. (a) Tìm thời gian ở f/5,6 và ở f/2,8 dưới cùng ánh sáng. (b) Điện thoại ở f/1,8 làm việc với cùng độ nhạy. Tìm thời gian của điện thoại. (c) Một đám mây làm ánh sáng yếu đi bốn lần. Những thiết lập nào ở (a) giữ được độ phơi sáng, nếu thời gian không được dài hơn \qty{2}{ms}?
+:::
+
+::: exercise exr:opi-hyperfocal {level=2 kind=computation}
+Camera lớn ở @ex:opi-dof có $f = \qty{26}{mm}$ và $b_\mathrm{c} = \qty{29}{\micro m}$. (a) Tìm khoảng cách siêu tiêu ở f/8, và vùng trông rõ nét khi ống kính lấy nét ở đó. (b) Làm lại như vậy ở f/1,8. (c) Người chụp phải trả giá gì cho độ sâu trường ảnh của f/8? So sánh thời gian phơi sáng, và so sánh bán kính đĩa Airy ở @sec:opi-resolution với $b_\mathrm{c}$.
+:::
+
+::: exercise exr:opi-blur-exact {level=3 kind=derivation}
+(a) Cảm biến đặt ở $s_\mathrm{i}$ sau ống kính lấy nét ở $s_\mathrm{o}$. Một điểm ở $s$ có ảnh ở $s'_\mathrm{i}$. Chứng minh rằng đĩa nhòe có đường kính đúng bằng $b = D s_\mathrm{i}\,|1/s - 1/s_\mathrm{o}|$, và biểu thức này trở thành @eq:opi-blur khi $s_\mathrm{i} \approx f$. (b) Dùng @eq:opi-dof và @eq:opi-hyperfocal để chứng minh rằng vùng rõ nét trải từ $s_\mathrm{o}s_\mathrm{H}/(s_\mathrm{H} + s_\mathrm{o})$ tới $s_\mathrm{o}s_\mathrm{H}/(s_\mathrm{H} - s_\mathrm{o})$, với $s_\mathrm{o} < s_\mathrm{H}$. (c) Chứng minh rằng vùng này kéo ra sau điểm lấy nét xa hơn ra trước. Tìm hai giới hạn khi $s_\mathrm{o} = s_\mathrm{H}$ và khi $s_\mathrm{o} = s_\mathrm{H}/3$.
+:::
+
+## Chi tiết nhỏ tới đâu
+
+::: exercise exr:opi-double-star {level=1 kind=computation}
+Hai ngôi sao như nhau cách nhau $2{,}5''$ trên bầu trời (@fig:opi-exr-double-star). (a) Xét ống nhòm có vật kính \qty{50}{mm}, kính thiên văn khúc xạ ở @ex:opi-telescope với $D = \qty{70}{mm}$, và kính thiên văn phản xạ \qty{200}{mm}. Tìm giới hạn Rayleigh của mỗi kính ở \qty{550}{nm}. Kính nào cho thấy hai ngôi sao tách rời? (b) Mắt thấy hai điểm tách rời khi chúng cách nhau $1'$. Tìm số bội giác nhỏ nhất để mắt thấy cặp sao thành hai ngôi.
+
+::: figure fig:opi-exr-double-star {fig=e3-04-exr-double-star width=1}
+Hai ngôi sao như nhau cách nhau $2{,}5''$, nhìn qua lỗ tròn \qty{50}{mm} và \qty{70}{mm} ở \qty{550}{nm}. Trên: các ảnh, đậm hơn ở chỗ nhiều ánh sáng hơn. Dưới: ánh sáng dọc theo đường qua hai ngôi sao, hai hình nhiễu xạ đơn (nét đứt) và tổng của chúng (nét liền).
+:::
+:::
+
+::: exercise exr:opi-satellite {level=1 kind=context}
+Một vệ tinh ở độ cao \qty{250}{km} mang gương rộng \qty{2.4}{m}, lớn bằng gương của Kính thiên văn Không gian Hubble. (a) Tìm khoảng cách nhỏ nhất trên mặt đất mà vệ tinh cho thấy tách rời ở \qty{500}{nm}. Bỏ qua không khí. (b) Chữ trên biển số xe cao khoảng \qty{80}{mm}, với nét rộng khoảng \qty{14}{mm}. Vệ tinh có đọc được các chữ đó không? (c) Tìm bề rộng gương đủ để cho thấy các nét chữ tách rời.
+:::
+
+::: exercise exr:opi-phone-pixels {level=2 kind=context}
+Ống kính điện thoại làm việc ở f/1,8, và ánh sáng có $\lambda = \qty{550}{nm}$. Cảm biến có các điểm ảnh cách nhau \qty{1.41}{\micro m} hoặc \qty{0.70}{\micro m} (@fig:opi-exr-pixels). (a) Tìm bán kính đĩa Airy trên cảm biến. (b) Trong mỗi trường hợp, đường kính đĩa trùm bao nhiêu điểm ảnh? (c) Khi thiếu sáng, điện thoại có điểm ảnh nhỏ gộp mỗi ô vuông bốn điểm ảnh thành một. Tìm khoảng cách mới giữa các điểm ảnh. Điện thoại mất bao nhiêu chi tiết?
+
+::: figure fig:opi-exr-pixels {fig=e3-04-exr-pixels width=0.8}
+Đĩa Airy của ống kính điện thoại ở f/1,8 và \qty{550}{nm}, vẽ theo tỉ lệ trên lưới điểm ảnh. Các điểm ảnh cách nhau \qty{1.41}{\micro m} (trái) và \qty{0.70}{\micro m} (phải). Vòng tròn đánh dấu vòng tối đầu tiên.
+:::
+:::
+
+::: exercise exr:opi-microscope-colour {level=2 kind=computation}
+Một vật kính dầu có $\mathrm{NA} = 1{,}25$. (a) Tìm khoảng cách nhỏ nhất mà vật kính cho thấy tách rời trong ánh sáng lam \qty{450}{nm} và trong ánh sáng đỏ \qty{650}{nm}. (b) Tìm số bội giác nhỏ nhất cho thấy khoảng cách ứng với ánh sáng lam dưới góc $1'$, với mắt ở \qty{25}{cm}. (c) Giải thích vì sao kính hiển vi dành cho chi tiết nhỏ nhất dùng ánh sáng lam và dầu.
+:::
+
+::: exercise exr:opi-snellen-room {level=1 kind=computation}
+(a) Tìm chiều cao chữ của dòng 6/12 trên bảng Snellen ở \qty{6}{m}. (b) Một phòng khám mắt chỉ dài \qty{3.0}{m}. Chữ của dòng 6/6 phải cao bao nhiêu? (c) Một bệnh nhân ở \qty{6}{m} chỉ đọc được các chữ cao \qty{44}{mm}. Viết thị lực của người này dưới dạng phân số.
+:::
+
+## Bài thực hành
+
+::: exercise exr:opi-kit-microscope {level=2 kind=computation}
+Các thấu kính trong bài thực hành ở @sec:opi-telescope-lab có $f = \qty{101.8}{mm}$ và $f = \qty{25.9}{mm}$. Dùng chúng làm kính hiển vi, với thấu kính mạnh hơn làm vật kính và vật đặt trước nó \qty{30.0}{mm}. (a) Tìm ảnh do vật kính tạo ra và số phóng đại ảnh của vật kính. (b) Thấu kính yếu hơn làm thị kính, với ảnh cuối cùng ở vô cực. Tìm số bội giác của kính hiển vi và khoảng cách giữa hai thấu kính. (c) So sánh với thấu kính mạnh hơn dùng riêng làm kính lúp. Điều gì sẽ làm kính hiển vi tốt hơn?
 :::

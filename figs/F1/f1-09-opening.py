@@ -21,8 +21,8 @@ ALT = ("A graph of the number of earthquakes in five years, on a log axis from 1
        "M from 4 to 8 across. One dot for each tenth of magnitude. Four grey dots rise from about 3500 at 4.0 to "
        "about 10 000 at 4.3, marked catalogue incomplete. From the peak of about 11 000 at 4.4 the dots fall along a "
        "nearly straight line to about 20 at 7.0 and to 1 or 2 at 8.0 to 8.2, with more scatter at the right. A line in "
-       "the accent follows the dots from 5.5 to 7.5, and dashed parts of it go on to 4.4 and to 8.2. It is marked "
-       "fitted law.")
+       "the accent, marked fitted law, follows the dots from 5.5 to 7.5, and dashed parts of it go on to 4.4 and to "
+       "8.2. From 4.4 to 5.2 the dots lie above the dashed part, by up to about 2 times.")
 
 
 @figure("f1-09-opening", size=(FULL, 3.2), alt=ALT)

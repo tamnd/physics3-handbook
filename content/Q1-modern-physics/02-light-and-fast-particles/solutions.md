@@ -19,7 +19,7 @@ title: Solutions
 ::: answer chk:fst-momentum-energy
 1. $\gamma = 1/\sqrt{1 - 0.36} = 1.25$, and $p = \gamma m_\mathrm{p}v = 1.25 \times 0.6\,m_\mathrm{p}c = 0.75\,m_\mathrm{p}c$.
 2. $K = (\gamma - 1)m_\mathrm{e}c^2 = 2m_\mathrm{e}c^2$.
-3. No outside force acts, so the centre of mass of the box and its contents does not move. The box moves to the left, so mass must move to the right, and the only thing that moves to the right is the energy of the flash.
+3. No outside force acts, so the centre of mass of the box and its contents does not move. The box moves to the left, so mass must move to the right. The only thing that moves to the right is the energy of the flash.
 :::
 
 ::: answer chk:fst-energy-momentum
@@ -49,7 +49,7 @@ By @eq:fst-light-force for a black surface, $F = P/c = \qty{5.0e-3}{W}/\const{c}
 :::
 
 ::: hint exr:fst-tilted-sail
-(a) Two things change with the tilt: the power that falls on the sail, and the part of the momentum of the light that turns round. (c) Set the derivative of $\cos^2\theta\sin\theta$ by $\theta$ to zero.
+(a) Two things change with the tilt. One is the power that falls on the sail; the other is the part of the momentum of the light that turns round. (c) Set the derivative of $\cos^2\theta\sin\theta$ by $\theta$ to zero.
 :::
 
 ::: solution exr:fst-tilted-sail
@@ -61,7 +61,7 @@ By @eq:fst-light-force for a black surface, $F = P/c = \qty{5.0e-3}{W}/\const{c}
 :::
 
 ::: solution exr:fst-ikaros
-(a) $A = \qty{196}{m^2}$, and by @eq:fst-light-force $F = 2IA/c = 2 \times \qty{1361}{W/m^2} \times \qty{196}{m^2}/\const{c} = \qty{1.78e-3}{N}$. Then $a = F/m = \qty{5.93e-6}{m/s^2}$. (b) In 30 days, $\qty{2.59e6}{s}$, the speed changes by $\qty{15.4}{m/s}$, or $\qty{15}{m/s}$ to the precision of the mass. (c) The film absorbed a part of the light and did not reflect it as a perfect mirror, and the sail did not always face the Sun: by @exr:fst-tilted-sail a tilt reduces the force as $\cos^2\theta$. As the craft moved toward Venus, $I$ also changed.
+(a) $A = \qty{196}{m^2}$, and by @eq:fst-light-force $F = 2IA/c = 2 \times \qty{1361}{W/m^2} \times \qty{196}{m^2}/\const{c} = \qty{1.78e-3}{N}$. Then $a = F/m = \qty{5.93e-6}{m/s^2}$. (b) In 30 days, $\qty{2.59e6}{s}$, the speed changes by $\qty{15.4}{m/s}$, or $\qty{15}{m/s}$ to the precision of the mass. (c) The film absorbed a part of the light and did not reflect it as a perfect mirror. Also, the sail did not always face the Sun: by @exr:fst-tilted-sail a tilt reduces the force as $\cos^2\theta$. As the craft moved toward Venus, $I$ also changed.
 :::
 
 ::: answer exr:fst-newton-time
@@ -77,7 +77,7 @@ By @eq:fst-newton-speed, $v/c = \sqrt{2K/(m_\mathrm{e}c^2)} = \sqrt{2 \times 4.5
 :::
 
 ::: solution exr:fst-v2-ratio
-(a) In units of $\qty{1e16}{m^2/s^2}$, $v = L/t$ gives $v^2 = 6.76$, $7.44$, $8.28$, $8.75$ and $9.00$, and Newton's $2K/m_\mathrm{e}$ is $17.6$, $35.2$, $52.8$, $158$ and $528$. The ratios are 0.385, 0.211, 0.157, 0.0553 and 0.0171. (b) The ratio falls nearly as $1/K$ above $\qty{1}{MeV}$. (c) $c^2/(2K/m_\mathrm{e})$ is 0.170, 0.0568 and 0.0170 at $\qty{1.5}{MeV}$, $\qty{4.5}{MeV}$ and $\qty{15}{MeV}$, close to the measured ratios. So at these energies $v^2$ is nearly $c^2$ whatever $K$ is: more energy does not give more speed.
+(a) In units of $\qty{1e16}{m^2/s^2}$, $v = L/t$ gives $v^2 = 6.76$, $7.44$, $8.28$, $8.75$ and $9.00$. Newton's $2K/m_\mathrm{e}$ is $17.6$, $35.2$, $52.8$, $158$ and $528$. The ratios are 0.385, 0.211, 0.157, 0.0553 and 0.0171. (b) The ratio falls nearly as $1/K$ above $\qty{1}{MeV}$. (c) $c^2/(2K/m_\mathrm{e})$ is 0.170, 0.0568 and 0.0170 at $\qty{1.5}{MeV}$, $\qty{4.5}{MeV}$ and $\qty{15}{MeV}$, close to the measured ratios. So at these energies $v^2$ is nearly $c^2$ whatever $K$ is: more energy does not give more speed.
 :::
 
 ::: answer exr:fst-gamma-values
@@ -137,7 +137,7 @@ By @eq:fst-energy-momentum, $E = \sqrt{(pc)^2 + (m_\mathrm{p}c^2)^2} = \sqrt{1.0
 :::
 
 ::: solution exr:fst-k-from-p
-(a) $E = \sqrt{1.00^2 + 0.511^2}\ \mathrm{MeV} = \qty{1.123}{MeV}$, $K = E - m_\mathrm{e}c^2 = \qty{0.612}{MeV}$, and $v/c = pc/E = 0.890$. (b) $p^2/(2m_\mathrm{e}) = (pc)^2/(2m_\mathrm{e}c^2) = 1.00^2/(2 \times 0.511)\ \mathrm{MeV} = \qty{0.978}{MeV}$, and $0.978/0.612 = 1.60$. (c) Too large. For a given momentum the true speed, $p/(\gamma m)$, is less than Newton's $p/m$, and the work needed to reach the momentum is $\int v\,\mathrm{d}p$, which is less when $v$ is less.
+(a) $E = \sqrt{1.00^2 + 0.511^2}\ \mathrm{MeV} = \qty{1.123}{MeV}$, $K = E - m_\mathrm{e}c^2 = \qty{0.612}{MeV}$, and $v/c = pc/E = 0.890$. (b) $p^2/(2m_\mathrm{e}) = (pc)^2/(2m_\mathrm{e}c^2) = 1.00^2/(2 \times 0.511)\ \mathrm{MeV} = \qty{0.978}{MeV}$, and $0.978/0.612 = 1.60$. (c) Too large. For a given momentum the true speed, $p/(\gamma m)$, is less than Newton's $p/m$. The work needed to reach the momentum is $\int v\,\mathrm{d}p$, which is less when $v$ is less.
 :::
 
 ::: answer exr:fst-lhc-lap
@@ -169,7 +169,7 @@ By @eq:fst-energy-momentum, $E = \sqrt{(pc)^2 + (m_\mathrm{p}c^2)^2} = \sqrt{1.0
 :::
 
 ::: solution exr:fst-lab-one-run
-(a) The table of @lab:fst-bertozzi gives $\gamma - 1 = 2.553$ and $\sigma_\gamma = 0.707$. Then $mc^2 = \qty{1.5}{MeV}/2.553 = \qty{0.588}{MeV}$, and its relative uncertainty is that of $\gamma - 1$, $0.707/2.553 = 0.277$, so $\sigma = \qty{0.163}{MeV}$. (b) $\gamma - 1 = 5.129$ and $\sigma_\gamma = 3.94$ give $mc^2 = \qty{0.877}{MeV}$ and $\sigma = 0.877 \times 3.94/5.129 = \qty{0.675}{MeV}$. (c) $t = \qty{2.79e-8}{s}$ gives $ct = \qty{8.364}{m}$ and $\beta = 8.4/8.364 = 1.0043$: no $\gamma$ at all. A time one $\sigma_t$ shorter takes the run past the speed of light, so the uncertainty of $\gamma$ is not small compared with $\gamma - 1$, and @eq:fst-lab-sigma, a first-order formula, does not hold. The uncertainty of (b) is only a rough guide. This is one more reason why the fit gives this run little weight.
+(a) The table of @lab:fst-bertozzi gives $\gamma - 1 = 2.553$ and $\sigma_\gamma = 0.707$. Then $mc^2 = \qty{1.5}{MeV}/2.553 = \qty{0.588}{MeV}$, and its relative uncertainty is that of $\gamma - 1$, $0.707/2.553 = 0.277$, so $\sigma = \qty{0.163}{MeV}$. (b) $\gamma - 1 = 5.129$ and $\sigma_\gamma = 3.94$ give $mc^2 = \qty{0.877}{MeV}$ and $\sigma = 0.877 \times 3.94/5.129 = \qty{0.675}{MeV}$. (c) $t = \qty{2.79e-8}{s}$ gives $ct = \qty{8.364}{m}$ and $\beta = 8.4/8.364 = 1.0043$: no $\gamma$ at all. A time one $\sigma_t$ shorter takes the run past the speed of light. So the uncertainty of $\gamma$ is not small compared with $\gamma - 1$, and @eq:fst-lab-sigma, a first-order formula, does not hold. The uncertainty of (b) is only a rough guide. This is one more reason why the fit gives this run little weight.
 :::
 
 ::: answer exr:fst-lab-newton-mass

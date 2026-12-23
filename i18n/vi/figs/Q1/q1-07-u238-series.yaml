@@ -1,0 +1,13 @@
+# The labels of figs/Q1/q1-07-u238-series.py in Vietnamese.
+'gas': 'khí'
+'stable': 'bền'
+'$4.46\times 10^{9}\ \mathrm{yr}$': '$4{,}46\times 10^{9}\ \mathrm{yr}$'
+'$24.1\ \mathrm{d}$': '$24{,}1\ \mathrm{d}$'
+'$1.16\ \mathrm{min}$': '$1{,}16\ \mathrm{min}$'
+'$3.82\ \mathrm{d}$': '$3{,}82\ \mathrm{d}$'
+'$3.10\ \mathrm{min}$': '$3{,}10\ \mathrm{min}$'
+'$27.1\ \mathrm{min}$': '$27{,}1\ \mathrm{min}$'
+'$19.9\ \mathrm{min}$': '$19{,}9\ \mathrm{min}$'
+'$22.2\ \mathrm{yr}$': '$22{,}2\ \mathrm{yr}$'
+'$5.01\ \mathrm{d}$': '$5{,}01\ \mathrm{d}$'
+'A chart with the neutron number N, from 124 to 146, across and the charge number Z, from 82 to 92, up. Fifteen boxes mark the members of the uranium-238 series, each with its symbol and half-life. They run from U-238 at the top right, 4.46 billion years, to Pb-206 at the bottom left, marked stable. Long arrows that go two down and two to the left mark the 8 alpha decays. Short arrows that go one up and one to the left mark the 6 beta decays. The box of Rn-222, 3.82 days, is shaded and labelled gas. A legend at the upper left gives the alpha step as minus 2 in N and in Z. It gives the beta minus step as minus 1 in N and plus 1 in Z.': 'Biểu đồ với số neutron N, từ 124 đến 146, theo chiều ngang và số điện tích Z, từ 82 đến 92, theo chiều đứng. Mười lăm ô đánh dấu các thành viên của chuỗi urani-238, mỗi ô có kí hiệu và chu kì bán rã. Chúng đi từ U-238 ở góc trên bên phải, 4,46 tỉ năm, tới Pb-206 ở góc dưới bên trái, ghi bền. Các mũi tên dài đi xuống hai ô và sang trái hai ô đánh dấu 8 phân rã alpha. Các mũi tên ngắn đi lên một ô và sang trái một ô đánh dấu 6 phân rã beta. Ô của Rn-222, 3,82 ngày, được tô màu và ghi khí. Chú giải ở góc trên bên trái cho bước alpha là trừ 2 với N và với Z. Nó cho bước beta trừ là trừ 1 với N và cộng 1 với Z.'

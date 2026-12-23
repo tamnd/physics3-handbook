@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-05-lab-setup.py in Vietnamese.
+'A sketch. Two equal mugs of hot water stand on two wooden boards. The mug on the left has a lid, and a probe goes through the lid into the water. The mug on the right is open, vapour rises from it, and a probe hangs in its water from a clip on the rim. The cables of both probes go to an Arduino on the right.': 'Một hình phác. Hai cốc nước nóng giống nhau đặt trên hai miếng gỗ. Cốc bên trái có nắp, và một đầu đo xuyên qua nắp vào nước. Cốc bên phải để hở, hơi nước bốc lên từ nó, và một đầu đo treo trong nước, kẹp vào miệng cốc. Dây cáp của cả hai đầu đo đi tới một Arduino ở bên phải.'
+'Arduino': 'Arduino'
+'lid': 'nắp'
+'open': 'để hở'
+'with the lid': 'có nắp'

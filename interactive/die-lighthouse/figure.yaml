@@ -1,0 +1,117 @@
+# A1, chapter 9, fig:die-lighthouse. The lighthouse model of a pulsar (gold1968), as the still program
+# figs/A1/a1-09-lighthouse.py. A beam leaves each magnetic pole of a turning neutron star; the magnetic axis is
+# tilted by alpha from the rotation axis, and the Earth lies at the angle zeta from it. The Earth sees a pulse each
+# time a beam passes within rho of it. The beam half-width is rho = 5.75 deg (P / 1 s)^(-1/2), the outer cone of
+# Rankin (1993) at 1 GHz, so the period runs from 10 ms to 10 s. Over a turn the north beam passes within
+# |zeta - alpha| of the Earth and the south beam within |180 - zeta - alpha|. The reader turns the star with phi.
+# At the start values (P = 33.1 ms, alpha = 45 deg, zeta = 50 deg) the Earth sees one pulse per turn, 7.9 ms wide.
+inputs:
+  - key: lgP
+    label:
+      en: "Period: <var>P</var> = 10<sup><var>x</var></sup> s, from 10 ms (−2) to 10 s (1)"
+      vi: "Chu kì: <var>P</var> = 10<sup><var>x</var></sup> s, từ 10 ms (−2) đến 10 s (1)"
+    min: -2
+    max: 1
+    step: 0.01
+    start: -1.48
+  - key: alpha
+    label:
+      en: "Magnetic tilt, <var>α</var>: the angle between the magnetic axis and the rotation axis (degrees)"
+      vi: "Độ nghiêng của trục từ, <var>α</var>: góc giữa trục từ và trục quay (độ)"
+    min: 0
+    max: 90
+    step: 1
+    start: 45
+  - key: zeta
+    label:
+      en: "Line of sight, <var>ζ</var>: the angle between the rotation axis and the direction of the Earth (degrees)"
+      vi: "Hướng nhìn, <var>ζ</var>: góc giữa trục quay và hướng tới Trái Đất (độ)"
+    min: 0
+    max: 180
+    step: 1
+    start: 50
+  - key: phase
+    label:
+      en: "Turn the star, <var>φ</var> (degrees)"
+      vi: "Quay sao, <var>φ</var> (độ)"
+    min: 0
+    max: 360
+    step: 1
+    start: 0
+readout:
+  - key: P_ms
+    label:
+      en: "Period, <var>P</var>"
+      vi: "Chu kì, <var>P</var>"
+    unit: "ms"
+    digits: 1
+  - key: rho
+    label:
+      en: "Beam half-width, <var>ρ</var>"
+      vi: "Nửa bề rộng chùm, <var>ρ</var>"
+    unit: "°"
+    digits: 1
+  - key: n
+    label:
+      en: "Pulses each turn"
+      vi: "Số xung mỗi vòng quay"
+    unit: ""
+    digits: 0
+  - key: w_ms
+    label:
+      en: "Width of the main pulse"
+      vi: "Bề rộng xung chính"
+    unit: "ms"
+    digits: 1
+say:
+  one:
+    en: "One beam sweeps across the Earth each turn, so the Earth sees one pulse every {P_en}, {w_en} wide. The other beam passes {miss_en} from the Earth, more than the half-width of {rho_en}, and misses it."
+    vi: "Mỗi vòng quay, một chùm quét qua Trái Đất, nên Trái Đất thấy một xung sau mỗi {P_vi}, rộng {w_vi}. Chùm kia đi cách Trái Đất {miss_vi}, lớn hơn nửa bề rộng {rho_vi}, nên trượt qua."
+  two:
+    en: "Both beams sweep across the Earth, so each turn of {P_en} gives a main pulse and a second one, the interpulse, half a turn later."
+    vi: "Cả hai chùm đều quét qua Trái Đất, nên mỗi vòng quay {P_vi} cho một xung chính và một xung phụ, cách nhau nửa vòng."
+  none:
+    en: "Both beams miss the Earth: the nearer one passes {miss_en} from it, more than the half-width of {rho_en}. The star turns and shines, but the Earth sees no pulses."
+    vi: "Cả hai chùm đều trượt Trái Đất: chùm gần hơn đi cách Trái Đất {miss_vi}, lớn hơn nửa bề rộng {rho_vi}. Sao vẫn quay và vẫn phát sóng, nhưng Trái Đất không thấy xung nào."
+  steady:
+    en: "The Earth stays inside a beam all through the turn, so the signal does not rise and fall: no pulses."
+    vi: "Trái Đất nằm trong chùm suốt cả vòng quay, nên tín hiệu không lên xuống: không có xung."
+checks:
+  # The start values: P = 10^-1.48 s = 33.1 ms, rho = 5.75 deg / sqrt(0.0331) = 31.6 deg. The north beam passes
+  # |50 - 45| = 5 deg from the Earth and gives a pulse; cos dphi = (cos 31.6 - cos 45 cos 50)/(sin 45 sin 50) = 0.733,
+  # dphi = 42.8 deg, so the pulse lasts 33.1 ms x 42.8/180 = 7.88 ms. The south beam passes 180 - 95 = 85 deg away.
+  - in: {}
+    out: {P_ms: 33.11311214825911, rho: 31.598600246813408, n: 1, w_ms: 7.879947473621442, b1: 5, b2: 85, lit: 1, P_en: "33.1 ms", P_vi: "33,1 ms", w_en: "7.88 ms", w_vi: "7,88 ms", miss_en: "85.0°", rho_vi: "31,6°", say: one}
+  # Half a turn later the north beam points 95 deg from the Earth: dark between pulses.
+  - in: {phase: 180}
+    out: {n: 1, lit: 0, say: one}
+  # alpha = 20, zeta = 80: the beams pass 60 and 80 deg from the Earth, both more than 31.6 deg: no pulses.
+  - in: {alpha: 20, zeta: 80}
+    out: {n: 0, b1: 60, b2: 80, lit: 0, miss_en: "60.0°", say: none}
+  # An orthogonal rotator seen edge on: both beams cross the Earth, each for 2 x 31.6 deg of the turn,
+  # 33.1 ms x 31.6/180 = 5.81 ms; the south beam is on the Earth at phi = 180.
+  - in: {alpha: 90, zeta: 90, phase: 180}
+    out: {n: 2, w_ms: 5.812933298337446, lit: 1, say: two}
+  # alpha = zeta = 5 deg: the north beam stays within 10 deg of the Earth, inside 31.6 deg, all through the turn.
+  - in: {alpha: 5, zeta: 5, phase: 90}
+    out: {n: 0, w_ms: 0, lit: 1, say: steady}
+  # P = 1 s: rho = 5.75 deg; the north beam, 5 deg off, grazes the Earth: cos dphi = 0.9977, dphi = 3.86 deg, 21.4 ms.
+  - in: {lgP: 0}
+    out: {P_ms: 1000, rho: 5.75, n: 1, w_ms: 21.421737146159312, w_en: "21.4 ms", lit: 1, say: one}
+  # P = 1 s and zeta = 60: the north beam passes 15 deg off, more than 5.75 deg: the slow pulsar is missed,
+  # where with P = 33.1 ms (rho = 31.6 deg) the same geometry gives pulses.
+  - in: {lgP: 0, zeta: 60}
+    out: {n: 0, b1: 15, lit: 0, miss_en: "15.0°", say: none}
+  - in: {zeta: 60}
+    out: {n: 1, say: one}
+  # An aligned rotator (alpha = 0): the beams do not sweep; the Earth is dark (zeta = 50) or always lit (zeta = 10).
+  - in: {alpha: 0}
+    out: {n: 0, lit: 0, say: none}
+  - in: {alpha: 0, zeta: 10}
+    out: {n: 0, lit: 1, say: steady}
+  # Seen from below (zeta = 160) the south beam gives the pulses: it passes |180 - 190| = 10 deg off.
+  - in: {alpha: 30, zeta: 160, phase: 180}
+    out: {n: 1, b1: 130, b2: 10, lit: 1, w_ms: 14.198367577728678, miss_en: "130.0°", say: one}
+  # P = 10 s: rho = 5.75 deg / sqrt(10) = 1.82 deg, and 5 deg off is a miss.
+  - in: {lgP: 1}
+    out: {P_ms: 10000, rho: 1.818309654596818, n: 0, P_en: "10 s", miss_vi: "5,0°", say: none}

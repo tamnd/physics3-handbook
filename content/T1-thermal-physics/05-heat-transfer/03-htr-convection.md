@@ -36,7 +36,7 @@ Typical ranges of the heat transfer coefficient, on a logarithmic axis [@bergman
 
 The number has a simple picture. At the surface itself the fluid sticks and does not move, so heat must cross a thin layer by conduction. A layer of thickness $\delta$ would pass the flux density $k(T_\mathrm{s} - T_\mathrm{f})/\delta$. Compare that with @eq:htr-convection, and $h = k/\delta$. Indoors, the air beside a wall has $h$ of about \qty{2.5}{W/(m^2 K)} by convection. With $k = \qty{0.026}{W/(m.K)}$ for air, that is as if \qty{10}{mm} of still air covered the wall. A wind makes this layer thinner.
 
-By @eq:htr-resistance a surface has the resistance $R = 1/(hA)$. So the values that the builders gave us in @sec:htr-conduction are coefficients in another form. Outdoors \qty{0.04}{m^2 K/W} means $h = 1/0.04 = \qty{25}{W/(m^2 K)}$, a windy place. Indoors \qty{0.13}{m^2 K/W} means \qty{7.7}{W/(m^2 K)}. Only about \qty{2.5}{W/(m^2 K)} of it is convection. The rest is radiation between the wall and the room, which acts like a coefficient of its own. Section 4 computes it.
+By @eq:htr-resistance a surface has the resistance $R = 1/(hA)$. So the values that the builders gave us in @sec:htr-conduction are coefficients in another form. Outdoors \qty{0.04}{m^2 K/W} means $h = 1/0.04 = \qty{25}{W/(m^2 K)}$, a windy place. Indoors \qty{0.13}{m^2 K/W} means \qty{7.7}{W/(m^2 K)}. Only about \qty{2.5}{W/(m^2 K)} of it is convection. The rest is radiation between the wall and the room, which acts like a coefficient of its own. @sec:htr-radiation computes it.
 
 ## Wind and clothes
 
@@ -71,7 +71,7 @@ which is 76 minutes. The excess falls from \qty{60}{K} to \qty{30}{K}, to one ha
 $$ t = \tau \ln 2 = \qty{4540}{s} \times 0.693 = \qty{3150}{s} , $$
 or 52 minutes.
 
-*Check.* At the start the mug loses $10 \times 0.028 \times 60 = \qty{17}{W}$, as much as a small lamp gives. A mug without a lid cools far sooner than this. Its open surface also loses water vapour, and each gram that evaporates takes over \qty{2}{kJ} with it. The lab of this chapter measures that share.
+*Check.* At the start the mug loses $10 \times 0.028 \times 60 = \qty{17}{W}$, as much as a small lamp gives. A mug without a lid cools far sooner than this. Its open surface also loses water vapour, and each gram that evaporates takes over \qty{2}{kJ} with it. In @lab:htr-cup-cooling you measure that share.
 :::
 
 ::: check chk:htr-convection

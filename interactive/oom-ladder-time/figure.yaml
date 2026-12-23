@@ -33,7 +33,7 @@ say:
     vi: "Bậc gần nhất là thời gian ánh sáng đi qua một nguyên tử, và t gấp {fac} lần nó."
   green:
     en: "The nearest rung is one period of green light, and t is {fac} times it."
-    vi: "Bậc gần nhất là một chu kỳ của ánh sáng xanh lục, và t gấp {fac} lần nó."
+    vi: "Bậc gần nhất là một chu kì của ánh sáng xanh lục, và t gấp {fac} lần nó."
   heart:
     en: "The nearest rung is one heartbeat, and t is {fac} times it."
     vi: "Bậc gần nhất là một nhịp tim, và t gấp {fac} lần nó."

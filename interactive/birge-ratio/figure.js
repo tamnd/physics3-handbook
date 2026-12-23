@@ -33,7 +33,7 @@ phbFigure("birge-ratio", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="2">' + s + '</tspan><tspan dy="-2"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="2">' + s + '</tspan><tspan dy="-2">\u200b</tspan>'; }
   function ln(c, x1, y1, x2, y2) {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"/>';
   }
@@ -144,7 +144,7 @@ phbFigure("birge-ratio", (function () {
       out.push(tx("num", X1, YT + 28, it("G") + (vi ? " theo " : " in ") + "10<tspan class=\"sup\" dy=\"-4\">−11</tspan>" +
         '<tspan dy="4"> m</tspan><tspan class="sup" dy="-4">3</tspan><tspan dy="4"> kg</tspan>' +
         '<tspan class="sup" dy="-4">−1</tspan><tspan dy="4"> s</tspan><tspan class="sup" dy="-4">−2</tspan>' +
-        '<tspan dy="4"></tspan>', "end"));
+        '<tspan dy="4">\u200b</tspan>', "end"));
       var line = m.n === 0 ? (vi ? "không có giá trị nào được bật" : "no value is on")
         : (vi ? "trung bình có trọng số " : "weighted mean ") + t.num(m.wm, 6) + " ± " + t.num(m.uwm, 6) + ", " +
           it("n") + " = " + m.n;

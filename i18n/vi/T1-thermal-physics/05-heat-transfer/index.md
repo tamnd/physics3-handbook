@@ -1,7 +1,7 @@
 ---
 title: Truyền nhiệt
 source: content/T1-thermal-physics/05-heat-transfer/index.md
-source_hash: "e72dd99e"
+source_hash: "47ff0c71"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Hai ngôi nhà cạnh nhau trong đêm đông, nhìn qua máy ảnh nhiệt. Kh�
 
 Ngăn kéo trong bếp cũng giấu một câu đố như thế, nhỏ hơn. Thìa kim loại và thìa gỗ nằm cạnh nhau trong đó từ hôm qua. Nhiệt kế cho biết hai chiếc có cùng nhiệt độ, nhưng cầm lên thì chiếc kim loại lại lạnh. Xem ra bàn tay không phải là nhiệt kế. Vậy nó đo cái gì?
 
-Chương 3 định nghĩa nhiệt là năng lượng đi qua biên của vật vì có chênh lệch nhiệt độ. Chương đó chưa hỏi nhiệt đi nhanh đến đâu, và đấy là câu hỏi của chương này. Nhiệt có ba cách đi. Khi dẫn nhiệt, nó truyền từ phân tử này sang phân tử kia trong một vật đứng yên. Khi đối lưu, một chất lưu chuyển động chở nó theo. Khi bức xạ, nó vượt qua cả khoảng không, như ánh sáng và tia hồng ngoại. Ta xét lần lượt ba cách, và dừng lại sau cách thứ nhất để giải câu đố hai chiếc thìa. Tiếp đó, một phương trình theo dõi nhiệt độ bên trong vật khi thời gian trôi qua. Nó cho biết hơi ấm mùa hè mất bao lâu mới xuống tới căn hầm. Cuối chương, hai cốc nước nóng nguội dần trên bàn, một cốc có nắp đậy, và số đọc của chúng giúp ta tách riêng từng cách mất nhiệt.
+Chương 3 định nghĩa nhiệt là năng lượng đi qua biên của vật vì có chênh lệch nhiệt độ. Chương đó chưa hỏi nhiệt đi nhanh đến đâu, và đấy là câu hỏi của chương này. Nhiệt có ba cách đi. Khi dẫn nhiệt, nó truyền từ phân tử này sang phân tử kia trong một vật đứng yên. Khi đối lưu, một chất lưu chuyển động chở nó theo. Khi bức xạ, nó vượt qua cả khoảng không, như ánh sáng và tia hồng ngoại. Ta xét lần lượt ba cách, và dừng lại sau cách thứ nhất để giải câu đố hai chiếc thìa. Tiếp đó, một phương trình theo dõi nhiệt độ bên trong vật khi thời gian trôi qua (@sec:htr-heat-equation). Nó cho biết hơi ấm mùa hè mất bao lâu mới xuống tới căn hầm. Cuối chương, hai cốc nước nóng nguội dần trên bàn, một cốc có nắp đậy (@sec:htr-cup-lab). Số đọc của chúng giúp ta tách riêng từng cách mất nhiệt.
 
 Chương này dùng nhiệt độ của Chương 1 và nhiệt lượng của Chương 3. B1 theo nhiệt đi vào thức ăn với cùng những định luật này (@sec:cok-heat-flow). Ở đây các ví dụ là tường, cửa sổ, quần áo và mặt đất.
 

@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-07-rgb1910.py in Vietnamese.
+'$\chi^2 = 12.96$': '$\chi^2 = 12{,}96$'
+'10 degrees of freedom': '10 bậc tự do'
+'all parts': 'cả bốn phần'
+'$\mathrm{mean\ count}$': '$\text{số đếm trung bình}$'
+'Two panels. Panel (a): a bar chart of the term of chi squared, from 0 to 8, for each class k from 0 to 10 and a last class labelled 11 or more. All bars are below 1.5 except the bar at k equal to 8, which reaches 7.8. A note reads chi squared 12.96, 10 degrees of freedom. Panel (b): the mean count per interval, from 3.5 to 4.2, for the parts I, II, III and IV, as four dots with error bars of about plus or minus 0.08. A horizontal line at 3.87 is labelled all parts. The dot of part I lies above the line by more than its error bar, and the dot of part III lies below it.': 'Hai ô. Ô (a): biểu đồ cột của các số hạng của chi bình phương, từ 0 đến 8, cho mỗi lớp k từ 0 đến 10 và lớp cuối ghi 11 trở lên. Mọi cột đều thấp hơn 1,5 trừ cột ở k bằng 8, cao tới 7,8. Ghi chú viết chi bình phương 12,96, 10 bậc tự do. Ô (b): số đếm trung bình mỗi khoảng, từ 3,5 đến 4,2, cho các phần I, II, III và IV, là bốn chấm với thanh sai số khoảng cộng trừ 0,08. Đường nằm ngang ở 3,87 ghi cả bốn phần. Chấm của phần I nằm trên đường này một khoảng lớn hơn thanh sai số, còn chấm của phần III nằm dưới đường.'

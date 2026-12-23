@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-09-lighthouse.py in Vietnamese.
+'rotation axis': 'trục quay'
+'magnetic axis': 'trục từ'
+'neutron star': 'sao neutron'
+'Earth': 'Trái Đất'
+'not to scale': 'không theo tỉ lệ'
+'signal at the Earth': 'tín hiệu tới Trái Đất'
+'Two panels. Left, a diagram not to scale: a small dark sphere, the neutron star, with a vertical dashed rotation axis through it. A magnetic axis tilted by the angle alpha from the rotation axis carries two narrow beams, one up and to the right, one down and to the left. A dashed ellipse around the rotation axis shows where the tip of the upper beam goes as the star turns, with an arrow for the sense of turning. The upper beam points at a small Earth. Right: the signal at the Earth against time, one narrow pulse each period P, evenly spaced.': 'Hai hình. Bên trái, sơ đồ không theo tỉ lệ: một quả cầu nhỏ màu sẫm là sao neutron, có trục quay thẳng đứng nét đứt đi qua. Trục từ nghiêng một góc alpha so với trục quay và mang hai chùm tia hẹp, một chùm hướng lên bên phải, một chùm hướng xuống bên trái. Một hình elip nét đứt quanh trục quay cho thấy đầu chùm tia phía trên đi đâu khi sao quay, với một mũi tên chỉ chiều quay. Chùm tia phía trên chĩa vào Trái Đất nhỏ xíu. Bên phải: tín hiệu tới Trái Đất theo thời gian, mỗi chu kì P có một xung hẹp, cách đều nhau.'

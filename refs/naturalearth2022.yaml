@@ -1,0 +1,10 @@
+key: naturalearth2022
+type: web
+authors: [Natural Earth]
+title: "1:10m Physical Vectors: Coastline, version 5.1.2"
+publisher: Natural Earth
+year: 2022
+url: https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2
+accessed: 2026-12-23
+open: true
+note: A public-domain map of the world at the scale 1:10m, by Tom Patterson, Nathaniel Vaughn Kelso and other contributors. Its terms of use (https://www.naturalearthdata.com/about/terms-of-use/) put all versions of the data in the public domain. The coastline of Great Britain from this layer is the data set coastline-gb of F1 Chapter 9.

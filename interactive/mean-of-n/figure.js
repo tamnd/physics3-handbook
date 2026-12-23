@@ -96,7 +96,7 @@ phbFigure("mean-of-n", (function () {
       }
       out.push('<polyline class="line" points="' + pts.join(" ") + '"/>');
       out.push(ln("axis", XL - 4, YA, XR + 4, YA));
-      for (k = 0; k <= 5; k += 1) {
+      for (k = 0; k <= 4; k += 1) {
         out.push(ln("tick", X(1.6 + k * 0.1), YA, X(1.6 + k * 0.1), YA + 4));
         out.push(tx("num", X(1.6 + k * 0.1), YA + 15, t.num(1.6 + k * 0.1, 1)));
       }

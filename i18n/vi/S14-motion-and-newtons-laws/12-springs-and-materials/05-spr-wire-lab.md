@@ -37,7 +37,7 @@ Cách lắp đặt bài thực hành, nhìn từ bên cạnh (không theo tỉ l
 10. Vẽ độ giãn theo tải, với thanh sai số. Kẻ đường thẳng tốt nhất đi qua gốc tọa độ, cùng đường dốc nhất và đường ít dốc nhất.
 
 ::: safety
-Đeo kính bảo hộ suốt bài thực hành. Móc phải chịu được tải lớn hơn nhiều so với tải thí nghiệm, nên một người lớn kiểm tra móc trước khi bắt đầu. Chỉ trèo lên ghế để sửa móc hay dây khi có người lớn giữ ghế. Dây bị đứt sẽ quật ngược lại rất nhanh. Vì vậy hãy giữ mặt ở bên cạnh dây, không bao giờ thẳng hàng với dây. Treo xô thấp, ngay trên tấm đệm, và không để chân ở dưới xô. Không bao giờ cho dây chịu tải quá sức chịu tải in trên ống cuộn. Bài thực hành này chỉ dùng dưới một phần năm mức đó. Hạ từng túi vào xô, không bao giờ thả rơi túi.
+Đeo kính bảo hộ suốt bài thực hành. Móc phải chịu được tải lớn hơn nhiều so với tải thí nghiệm, nên một người lớn kiểm tra móc trước khi bắt đầu. Chỉ trèo lên ghế để gắn móc hay buộc dây khi có người lớn giữ ghế. Dây bị đứt sẽ quật ngược lại rất nhanh. Vì vậy hãy giữ mặt ở bên cạnh dây, không bao giờ thẳng hàng với dây. Treo xô thấp, ngay trên tấm đệm, và không để chân ở dưới xô. Không bao giờ cho dây chịu tải quá sức chịu tải in trên ống cuộn. Bài thực hành này chỉ dùng dưới một phần năm mức đó. Hạ từng túi vào xô, không bao giờ thả rơi túi.
 :::
 :::
 

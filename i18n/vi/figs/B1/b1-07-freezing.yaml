@@ -1,0 +1,7 @@
+# The labels of figs/B1/b1-07-freezing.py in Vietnamese.
+'eutectic point': 'điểm cùng tinh'
+'salt water': 'nước muối'
+'ice and salt water': 'nước đá và nước muối'
+'ice and salt': 'nước đá và muối'
+? 'A graph of the freezing temperature of salt water in degrees Celsius, from 0 down to -25, against the salt by mass in percent, from 0 to 25. A solid curve falls from 0 °C at no salt, bending down, to a dot at 23.2 % and -21.2 °C, labelled eutectic point under the dot. A dashed curve starts at the same place and runs close to the solid one, a little below it up to about 16 % and above it beyond. A horizontal line at -21.2 °C runs across the plot. The region above the solid curve is labelled salt water, the region between the curve and the line ice and salt water, and the strip below the line ice and salt.'
+: 'Một đồ thị của nhiệt độ đông đặc của nước muối tính bằng độ C, từ 0 xuống -25, theo lượng muối tính theo khối lượng bằng phần trăm, từ 0 tới 25. Một đường liền đi xuống từ 0 °C khi không có muối, cong dần xuống, tới một chấm ở 23,2 % và -21,2 °C, có nhãn điểm cùng tinh dưới chấm. Một đường nét đứt bắt đầu ở cùng chỗ và chạy gần đường liền, hơi thấp hơn nó cho tới khoảng 16 % và cao hơn nó sau đó. Một đường ngang ở -21,2 °C chạy ngang qua đồ thị. Vùng phía trên đường liền có nhãn nước muối, vùng giữa đường cong và đường ngang có nhãn nước đá và nước muối, và dải dưới đường ngang có nhãn nước đá và muối.'

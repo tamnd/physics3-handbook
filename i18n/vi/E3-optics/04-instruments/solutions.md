@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/04-instruments/solutions.md
-source_hash: "c8421692"
+source_hash: "bc6c7f6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,6 +44,28 @@ reviewed_by: ""
 3. $M_\mathrm{A} = -400/(-40) = +10$, và ống kính dài $400 - 40 = \qty{360}{mm}$.
 4. Khoảng $60^\circ/30 = 2^\circ$.
 5. Đường kính của vật kính quyết định lượng ánh sáng mà kính thiên văn thu được. Số bội giác là $-f_\mathrm{o}/f_\mathrm{e}$, nên $f_\mathrm{e}$ ngắn hơn cho số bội giác lớn hơn.
+:::
+
+::: answer chk:opi-camera
+1. $N = 35/10 = 3{,}5$, nên ống kính ở f/3,5.
+2. Theo @eq:opi-exposure, $t = \qty{16}{ms} \times (4/8)^2 = \qty{4.0}{ms}$.
+3. f/2 cho vào nhiều ánh sáng hơn $(16/2)^2 = 64 = 2^6$ lần, tức nhiều hơn sáu nấc.
+4. Theo @eq:opi-dof, $1/s$ trải từ $0{,}25 - 0{,}10 = 0{,}15\ \mathrm{m}^{-1}$ tới $0{,}35\ \mathrm{m}^{-1}$. Vùng rõ nét trải từ \qty{2.9}{m} tới \qty{6.7}{m}.
+:::
+
+::: answer chk:opi-resolution
+1. $\theta_\mathrm{R} = 1{,}22 \times 550 \times 10^{-9}/0{,}100 = 6{,}7 \times 10^{-6}$ rad, tức $1{,}4''$.
+2. Theo @eq:opi-airy-radius, $r_\mathrm{A} = 1{,}22 \times 0{,}55 \times 4 = \qty{2.7}{\micro m}$.
+3. Theo @eq:opi-microscope-limit, $d_\mathrm{min} = 0{,}61 \times 550/0{,}25 = \qty{1340}{nm}$, tức \qty{1.3}{\micro m}.
+4. $\qty{3.0}{m} \times 5 \times 2{,}91 \times 10^{-4} = \qty{4.4}{mm}$.
+5. Ống kính làm nhòe mỗi điểm thành đĩa Airy. Khi điểm ảnh đã nhỏ hơn đĩa, điểm ảnh nhỏ hơn nữa chỉ lấy mẫu cùng vết nhòe ấy mịn hơn.
+:::
+
+::: answer chk:opi-telescope-lab
+1. Bức tường không ở vô cực, nên vật kính tạo ảnh hơi xa hơn mặt phẳng tiêu, ở sau vật kính \qty{102.2}{mm} thay vì \qty{101.8}{mm}.
+2. $|M_\mathrm{A}| = 7{,}88/2 = 3{,}94$.
+3. $|M_\mathrm{A}| = 40/10 = 4{,}0$.
+4. Vật kính tạo ảnh thật lộn ngược, và thị kính, vốn là kính lúp, không lật ảnh lại. Vì vậy $M_\mathrm{A}$ âm, như @eq:opi-telescope cho biết.
 :::
 
 ## Mắt
@@ -179,4 +201,94 @@ Giá trị $x$ này không phụ thuộc vào $\alpha$, nên mọi tia từ tâm
 (b) Với $f_\mathrm{e} = +\qty{50}{mm}$, hai thấu kính cách nhau $1000 + 50 = \qty{1050}{mm}$, và $M_\mathrm{A} = -20$.
 
 (c) Vật kính ở trước thị kính \qty{950}{mm}. Khi đó $1/s_\mathrm{i} = 1/(-50) - 1/950 = -20/950$, nên $s_\mathrm{i} = -\qty{47.5}{mm}$. Ảnh là ảnh ảo, nằm trước thị kính \qty{47.5}{mm}, trong ống kính. Mắt không thể tới chỗ đó. Khi đó đồng tử của mắt giới hạn các chùm tia. Mắt chỉ thấy các chùm đi qua cả vật kính lẫn đồng tử của chính nó. Vì vậy thị trường nhỏ.
+:::
+
+## Camera
+
+::: solution exr:opi-stops-ring
+(a) $N = 50/25 = 2{,}0$, nên ống kính ở f/2.
+
+(b) $N = 50/12{,}5 = 4{,}0$. Theo @eq:opi-exposure, thời gian phải tăng $(4/2)^2 = 4$ lần.
+
+(c) Mỗi nấc giảm ánh sáng một nửa, và $4 = 2^2$, nên thay đổi này là hai nấc.
+:::
+
+::: solution exr:opi-sunny-sixteen
+(a) Theo @eq:opi-exposure, $t = \qty{10}{ms} \times (5{,}6/16)^2 = \qty{1.2}{ms}$ ở f/5,6, và $t = \qty{10}{ms} \times (2{,}8/16)^2 = \qty{0.31}{ms}$ ở f/2,8.
+
+(b) $t = \qty{10}{ms} \times (1{,}8/16)^2 = \qty{0.13}{ms}$, khoảng 1/8000 giây.
+
+(c) Mỗi thời gian tăng bốn lần: \qty{40}{ms} ở f/16, \qty{4.9}{ms} ở f/5,6 và \qty{1.2}{ms} ở f/2,8. Chỉ f/2,8 còn dưới \qty{2}{ms}.
+:::
+
+::: solution exr:opi-hyperfocal
+(a) Theo @eq:opi-hyperfocal, $s_\mathrm{H} = (0{,}026)^2/(8 \times 29 \times 10^{-6}) = \qty{2.9}{m}$. Khi lấy nét ở đó, ống kính cho mọi thứ từ \qty{1.5}{m} tới vô cực đều rõ nét.
+
+(b) $s_\mathrm{H} = (0{,}026)^2/(1{,}8 \times 29 \times 10^{-6}) = \qty{13}{m}$, và vùng rõ nét trải từ \qty{6.5}{m} tới vô cực.
+
+(c) Thời gian phơi sáng tăng $(8/1{,}8)^2 = 20$ lần, hơn bốn nấc. Vì vậy vật chuyển động hay tay rung làm ảnh nhòe hơn. Theo @eq:opi-airy-radius, đĩa Airy ở f/8 có bán kính \qty{5.4}{\micro m} và đường kính \qty{11}{\micro m}. Giá trị này vẫn nhỏ hơn nhiều so với $b_\mathrm{c} = \qty{29}{\micro m}$, nên ở f/8 nhiễu xạ gây thiệt hại ít.
+:::
+
+::: solution exr:opi-blur-exact
+(a) Nón ánh sáng từ điểm đó rộng $D$ ở ống kính và có đỉnh ở $s'_\mathrm{i}$. Ở cảm biến, tại $s_\mathrm{i}$, hai tam giác đồng dạng cho
+$$ b = D\,\frac{|s_\mathrm{i} - s'_\mathrm{i}|}{s'_\mathrm{i}} = D s_\mathrm{i} \left| \frac{1}{s'_\mathrm{i}} - \frac{1}{s_\mathrm{i}} \right| . $$
+Công thức thấu kính mỏng viết cho hai điểm cho $1/s'_\mathrm{i} - 1/s_\mathrm{i} = 1/s_\mathrm{o} - 1/s$. Vậy $b = D s_\mathrm{i}\,|1/s - 1/s_\mathrm{o}|$, không cần phép gần đúng nào. Với $s_\mathrm{i} \approx f$ và $D = f/N$, đây là @eq:opi-blur.
+
+(b) Theo @eq:opi-hyperfocal, @eq:opi-dof trở thành $|1/s - 1/s_\mathrm{o}| \le 1/s_\mathrm{H}$. Hai giới hạn là $1/s = 1/s_\mathrm{o} \pm 1/s_\mathrm{H} = (s_\mathrm{H} \pm s_\mathrm{o})/(s_\mathrm{o}s_\mathrm{H})$. Vậy vùng rõ nét trải từ $s_\mathrm{o}s_\mathrm{H}/(s_\mathrm{H} + s_\mathrm{o})$ tới $s_\mathrm{o}s_\mathrm{H}/(s_\mathrm{H} - s_\mathrm{o})$.
+
+(c) Phía sau điểm lấy nét, vùng này kéo dài $s_\mathrm{o}^2/(s_\mathrm{H} - s_\mathrm{o})$, còn phía trước là $s_\mathrm{o}^2/(s_\mathrm{H} + s_\mathrm{o})$, ngắn hơn. Với $s_\mathrm{o} = s_\mathrm{H}$, vùng này trải từ $s_\mathrm{H}/2$ tới vô cực. Với $s_\mathrm{o} = s_\mathrm{H}/3$, nó trải từ $s_\mathrm{H}/4$ tới $s_\mathrm{H}/2$. Nó kéo ra trước điểm lấy nét $s_\mathrm{H}/12$ và ra sau $s_\mathrm{H}/6$, xa gấp đôi.
+:::
+
+::: hint exr:opi-blur-exact
+Ở (a), viết $s_\mathrm{i}/s'_\mathrm{i} - 1 = s_\mathrm{i}(1/s'_\mathrm{i} - 1/s_\mathrm{i})$, và dùng công thức thấu kính mỏng cho cả hai điểm. Ở (b), hai giới hạn là $1/s = 1/s_\mathrm{o} \pm 1/s_\mathrm{H}$.
+:::
+
+## Chi tiết nhỏ tới đâu
+
+::: solution exr:opi-double-star
+(a) Theo @eq:tel-rayleigh, với ống nhòm, $\theta_\mathrm{R} = 1{,}22 \times 550 \times 10^{-9}/0{,}050 = 1{,}34 \times 10^{-5}$ rad, tức $2{,}77''$. Kính khúc xạ cho $1{,}98''$ và kính phản xạ cho $0{,}69''$. Kính khúc xạ và kính phản xạ cho thấy cặp sao tách rời. Với ống nhòm, cặp sao cách nhau $0{,}90\,\theta_\mathrm{R}$. Tổng vẫn hơi lõm xuống giữa hai ngôi sao, như @fig:opi-exr-double-star cho thấy. Vì vậy mắt tinh có thể vừa đủ thấy hai ngôi sao.
+
+(b) $1' = 60''$, nên các góc phải tăng ít nhất $60/2{,}5 = 24$ lần.
+:::
+
+::: solution exr:opi-satellite
+(a) $\theta_\mathrm{R} = 1{,}22 \times 500 \times 10^{-9}/2{,}4 = 2{,}54 \times 10^{-7}$ rad. Ở \qty{250}{km}, góc này ứng với $\qty{2.5e5}{m} \times 2{,}54 \times 10^{-7} = \qty{6.4}{cm}$.
+
+(b) Không. Các nét rộng \qty{14}{mm}, nhỏ hơn nhiều so với \qty{6.4}{cm}. Ngay cả nguyên một chữ cũng chỉ chiếm cỡ một đĩa Airy, nên mỗi chữ là một vết nhòe.
+
+(c) $D = 1{,}22 \times 500 \times 10^{-9} \times \qty{2.5e5}{m}/\qty{0.014}{m} = \qty{11}{m}$, lớn hơn mọi gương mà vệ tinh mang theo được.
+:::
+
+::: solution exr:opi-phone-pixels
+(a) Theo @eq:opi-airy-radius, $r_\mathrm{A} = 1{,}22 \times 0{,}55 \times 1{,}8 = \qty{1.21}{\micro m}$.
+
+(b) Đĩa rộng \qty{2.42}{\micro m}, nên trùm $2{,}42/1{,}41 = 1{,}7$ điểm ảnh lớn hoặc $2{,}42/0{,}70 \approx 3{,}4$ điểm ảnh nhỏ.
+
+(c) Bốn điểm ảnh xếp thành ô vuông tạo thành một điểm ảnh rộng $2 \times 0{,}70 = \qty{1.40}{\micro m}$, bằng điểm ảnh lớn. Khi đó điện thoại lấy mẫu ảnh như cảm biến 12 triệu điểm ảnh. Nó mất các chi tiết mịn nhất mà điểm ảnh nhỏ có thể ghi lại, tới cỡ đĩa Airy. Dù sao, khi thiếu sáng, nhiễu cũng che mất các chi tiết ấy.
+:::
+
+::: solution exr:opi-microscope-colour
+(a) Theo @eq:opi-microscope-limit, trong ánh sáng lam $d_\mathrm{min} = 0{,}61 \times 450/1{,}25 = \qty{220}{nm}$, tức \qty{0.22}{\micro m}. Trong ánh sáng đỏ, nó là $0{,}61 \times 650/1{,}25 = \qty{320}{nm}$.
+
+(b) Ở \qty{25}{cm}, $1'$ ứng với \qty{73}{\micro m}. Vậy $M_\mathrm{A} = 73/0{,}22 \approx 330$ là tối thiểu.
+
+(c) $d_\mathrm{min}$ tỉ lệ với $\lambda/\mathrm{NA}$. Bước sóng ngắn làm tử số nhỏ, còn dầu làm khẩu độ số lớn.
+:::
+
+::: solution exr:opi-snellen-room
+(a) Chữ có kích thước góc $5'$ ở \qty{12}{m}, nên chữ cao $\qty{12}{m} \times 5 \times 2{,}91 \times 10^{-4} = \qty{17.5}{mm}$.
+
+(b) $\qty{3.0}{m} \times 5 \times 2{,}91 \times 10^{-4} = \qty{4.4}{mm}$.
+
+(c) Chữ cao \qty{44}{mm} có kích thước góc $5'$ ở $44/8{,}7 \times \qty{6}{m} = \qty{30}{m}$. Thị lực là 6/30.
+:::
+
+## Bài thực hành
+
+::: solution exr:opi-kit-microscope
+(a) $1/s_\mathrm{i} = 1/25{,}9 - 1/30{,}0$, nên $s_\mathrm{i} = \qty{190}{mm}$. Số phóng đại ảnh là $m_\mathrm{o} = -190/30{,}0 = -6{,}3$.
+
+(b) Thị kính cho $d_\mathrm{np}/f_\mathrm{e} = 250/101{,}8 = 2{,}46$, nên $M_\mathrm{A} = -6{,}3 \times 2{,}46 = -15{,}5$. Ảnh do vật kính tạo ra là vật của thị kính, nên hai thấu kính cách nhau $190 + 102 = \qty{292}{mm}$.
+
+(c) Riêng thấu kính mạnh hơn cho $250/25{,}9 = 9{,}7$. Kính hiển vi chỉ hơn nó 1,6 lần, trong một ống dài khoảng \qty{30}{cm}. Vật kính có tiêu cự vài milimét và thị kính mạnh hơn sẽ làm kính hiển vi tốt hơn, như ở @sec:opi-microscope.
 :::

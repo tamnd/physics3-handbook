@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-08-water-curve.py in Vietnamese.
+'ice melts': 'nước đá tan'
+'water boils': 'nước sôi'
+'water': 'nước lỏng'
+'steam': 'hơi nước'
+'$1.22\,\mathrm{kJ/K}$': '$1{,}22\,\mathrm{kJ/K}$'
+'$6.05\,\mathrm{kJ/K}$': '$6{,}05\,\mathrm{kJ/K}$'
+'A graph of the entropy of one kilogram of water, from 0 to 10 kilojoules per kelvin, against the temperature from minus 20 to 140 degrees Celsius. It starts at zero with ice at minus 20 degrees and rises slowly to 0.16 at 0 degrees. There it jumps up by 1.22, where the ice melts. It rises slowly to 2.69 at 100 degrees, and jumps by 6.05 where the water boils. The steam then warms with a slow rise to 8.9.': 'Đồ thị entropy của một kilôgam nước, từ 0 đến 10 kilôjun trên kelvin, theo nhiệt độ từ âm 20 đến 140 độ C. Nó bắt đầu từ số không với nước đá ở âm 20 độ và tăng chậm tới 0,16 ở 0 độ. Ở đó nó nhảy lên 1,22, khi nước đá tan. Nó tăng chậm tới 2,69 ở 100 độ, rồi nhảy lên 6,05 khi nước sôi. Sau đó hơi nước nóng lên và entropy tăng chậm tới 8,9.'

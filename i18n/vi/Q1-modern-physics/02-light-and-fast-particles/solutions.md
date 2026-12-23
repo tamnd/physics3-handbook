@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/02-light-and-fast-particles/solutions.md
-source_hash: "76e2faf0"
+source_hash: "4a451a74"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ reviewed_by: ""
 ::: answer chk:fst-momentum-energy
 1. $\gamma = 1/\sqrt{1 - 0{,}36} = 1{,}25$, và $p = \gamma m_\mathrm{p}v = 1{,}25 \times 0{,}6\,m_\mathrm{p}c = 0{,}75\,m_\mathrm{p}c$.
 2. $K = (\gamma - 1)m_\mathrm{e}c^2 = 2m_\mathrm{e}c^2$.
-3. Không có ngoại lực nào tác dụng, nên khối tâm của hộp và những gì bên trong nó không dịch chuyển. Hộp dịch sang trái, nên phải có khối lượng dịch sang phải, và thứ duy nhất dịch sang phải là năng lượng của chớp sáng.
+3. Không có ngoại lực nào tác dụng, nên khối tâm của hộp và những gì bên trong nó không dịch chuyển. Hộp dịch sang trái, nên phải có khối lượng dịch sang phải. Thứ duy nhất dịch sang phải là năng lượng của chớp sáng.
 :::
 
 ::: answer chk:fst-energy-momentum
@@ -53,7 +53,7 @@ Theo @eq:fst-light-force cho một mặt đen, $F = P/c = \qty{5.0e-3}{W}/\const
 :::
 
 ::: hint exr:fst-tilted-sail
-(a) Hai thứ thay đổi theo góc nghiêng: công suất chiếu lên cánh buồm, và phần động lượng của ánh sáng bị đổi chiều. (c) Cho đạo hàm của $\cos^2\theta\sin\theta$ theo $\theta$ bằng không.
+(a) Hai thứ thay đổi theo góc nghiêng. Một là công suất chiếu lên cánh buồm; hai là phần động lượng của ánh sáng bị đổi chiều. (c) Cho đạo hàm của $\cos^2\theta\sin\theta$ theo $\theta$ bằng không.
 :::
 
 ::: solution exr:fst-tilted-sail
@@ -65,7 +65,7 @@ Theo @eq:fst-light-force cho một mặt đen, $F = P/c = \qty{5.0e-3}{W}/\const
 :::
 
 ::: solution exr:fst-ikaros
-(a) $A = \qty{196}{m^2}$, và theo @eq:fst-light-force $F = 2IA/c = 2 \times \qty{1361}{W/m^2} \times \qty{196}{m^2}/\const{c} = \qty{1.78e-3}{N}$. Khi đó $a = F/m = \qty{5.93e-6}{m/s^2}$. (b) Trong 30 ngày, $\qty{2.59e6}{s}$, tốc độ thay đổi $\qty{15.4}{m/s}$, hay $\qty{15}{m/s}$ với độ chính xác của khối lượng. (c) Màng đã hấp thụ một phần ánh sáng và không phản xạ như một gương hoàn hảo, và cánh buồm không luôn hướng về phía Mặt Trời: theo @exr:fst-tilted-sail một góc nghiêng làm giảm lực theo $\cos^2\theta$. Khi con tàu đi về phía Sao Kim, $I$ cũng thay đổi.
+(a) $A = \qty{196}{m^2}$, và theo @eq:fst-light-force $F = 2IA/c = 2 \times \qty{1361}{W/m^2} \times \qty{196}{m^2}/\const{c} = \qty{1.78e-3}{N}$. Khi đó $a = F/m = \qty{5.93e-6}{m/s^2}$. (b) Trong 30 ngày, $\qty{2.59e6}{s}$, tốc độ thay đổi $\qty{15.4}{m/s}$, hay $\qty{15}{m/s}$ với độ chính xác của khối lượng. (c) Màng đã hấp thụ một phần ánh sáng và không phản xạ như một gương hoàn hảo. Ngoài ra, cánh buồm không luôn hướng về phía Mặt Trời: theo @exr:fst-tilted-sail một góc nghiêng làm giảm lực theo $\cos^2\theta$. Khi con tàu đi về phía Sao Kim, $I$ cũng thay đổi.
 :::
 
 ::: answer exr:fst-newton-time
@@ -81,7 +81,7 @@ Theo @eq:fst-newton-speed, $v/c = \sqrt{2K/(m_\mathrm{e}c^2)} = \sqrt{2 \times 4
 :::
 
 ::: solution exr:fst-v2-ratio
-(a) Theo đơn vị $\qty{1e16}{m^2/s^2}$, $v = L/t$ cho $v^2 = 6{,}76$, $7{,}44$, $8{,}28$, $8{,}75$ và $9{,}00$, và giá trị $2K/m_\mathrm{e}$ của Newton là $17{,}6$, $35{,}2$, $52{,}8$, $158$ và $528$. Các tỉ số là 0,385, 0,211, 0,157, 0,0553 và 0,0171. (b) Trên $\qty{1}{MeV}$ tỉ số giảm gần như theo $1/K$. (c) $c^2/(2K/m_\mathrm{e})$ bằng 0,170, 0,0568 và 0,0170 ở $\qty{1.5}{MeV}$, $\qty{4.5}{MeV}$ và $\qty{15}{MeV}$, gần với các tỉ số đo được. Vậy ở các năng lượng này $v^2$ gần bằng $c^2$ dù $K$ là bao nhiêu: thêm năng lượng không cho thêm tốc độ.
+(a) Theo đơn vị $\qty{1e16}{m^2/s^2}$, $v = L/t$ cho $v^2 = 6{,}76$, $7{,}44$, $8{,}28$, $8{,}75$ và $9{,}00$. Giá trị $2K/m_\mathrm{e}$ của Newton là $17{,}6$, $35{,}2$, $52{,}8$, $158$ và $528$. Các tỉ số là 0,385, 0,211, 0,157, 0,0553 và 0,0171. (b) Trên $\qty{1}{MeV}$ tỉ số giảm gần như theo $1/K$. (c) $c^2/(2K/m_\mathrm{e})$ bằng 0,170, 0,0568 và 0,0170 ở $\qty{1.5}{MeV}$, $\qty{4.5}{MeV}$ và $\qty{15}{MeV}$, gần với các tỉ số đo được. Vậy ở các năng lượng này $v^2$ gần bằng $c^2$ dù $K$ là bao nhiêu: thêm năng lượng không cho thêm tốc độ.
 :::
 
 ::: answer exr:fst-gamma-values
@@ -141,7 +141,7 @@ Theo @eq:fst-energy-momentum, $E = \sqrt{(pc)^2 + (m_\mathrm{p}c^2)^2} = \sqrt{1
 :::
 
 ::: solution exr:fst-k-from-p
-(a) $E = \sqrt{1{,}00^2 + 0{,}511^2}\ \mathrm{MeV} = \qty{1.123}{MeV}$, $K = E - m_\mathrm{e}c^2 = \qty{0.612}{MeV}$, và $v/c = pc/E = 0{,}890$. (b) $p^2/(2m_\mathrm{e}) = (pc)^2/(2m_\mathrm{e}c^2) = 1{,}00^2/(2 \times 0{,}511)\ \mathrm{MeV} = \qty{0.978}{MeV}$, và $0{,}978/0{,}612 = 1{,}60$. (c) Quá lớn. Với một động lượng cho trước, tốc độ thật, $p/(\gamma m)$, nhỏ hơn giá trị $p/m$ của Newton, và công cần để đạt đến động lượng đó là $\int v\,\mathrm{d}p$, nhỏ hơn khi $v$ nhỏ hơn.
+(a) $E = \sqrt{1{,}00^2 + 0{,}511^2}\ \mathrm{MeV} = \qty{1.123}{MeV}$, $K = E - m_\mathrm{e}c^2 = \qty{0.612}{MeV}$, và $v/c = pc/E = 0{,}890$. (b) $p^2/(2m_\mathrm{e}) = (pc)^2/(2m_\mathrm{e}c^2) = 1{,}00^2/(2 \times 0{,}511)\ \mathrm{MeV} = \qty{0.978}{MeV}$, và $0{,}978/0{,}612 = 1{,}60$. (c) Quá lớn. Với một động lượng cho trước, tốc độ thật, $p/(\gamma m)$, nhỏ hơn giá trị $p/m$ của Newton. Công cần để đạt đến động lượng đó là $\int v\,\mathrm{d}p$, nhỏ hơn khi $v$ nhỏ hơn.
 :::
 
 ::: answer exr:fst-lhc-lap
@@ -173,7 +173,7 @@ Theo @eq:fst-energy-momentum, $E = \sqrt{(pc)^2 + (m_\mathrm{p}c^2)^2} = \sqrt{1
 :::
 
 ::: solution exr:fst-lab-one-run
-(a) Bảng của @lab:fst-bertozzi cho $\gamma - 1 = 2{,}553$ và $\sigma_\gamma = 0{,}707$. Khi đó $mc^2 = \qty{1.5}{MeV}/2{,}553 = \qty{0.588}{MeV}$, và độ bất định tương đối của nó bằng độ bất định tương đối của $\gamma - 1$, $0{,}707/2{,}553 = 0{,}277$, nên $\sigma = \qty{0.163}{MeV}$. (b) $\gamma - 1 = 5{,}129$ và $\sigma_\gamma = 3{,}94$ cho $mc^2 = \qty{0.877}{MeV}$ và $\sigma = 0{,}877 \times 3{,}94/5{,}129 = \qty{0.675}{MeV}$. (c) $t = \qty{2.79e-8}{s}$ cho $ct = \qty{8.364}{m}$ và $\beta = 8{,}4/8{,}364 = 1{,}0043$: không có $\gamma$ nào cả. Một thời gian ngắn hơn một $\sigma_t$ đưa lần chạy vượt quá tốc độ ánh sáng, nên độ bất định của $\gamma$ không nhỏ so với $\gamma - 1$, và @eq:fst-lab-sigma, một công thức bậc một, không đúng. Độ bất định ở (b) chỉ là một chỉ dẫn thô. Đây là thêm một lí do khiến phép khớp cho lần chạy này ít trọng số.
+(a) Bảng của @lab:fst-bertozzi cho $\gamma - 1 = 2{,}553$ và $\sigma_\gamma = 0{,}707$. Khi đó $mc^2 = \qty{1.5}{MeV}/2{,}553 = \qty{0.588}{MeV}$, và độ bất định tương đối của nó bằng độ bất định tương đối của $\gamma - 1$, $0{,}707/2{,}553 = 0{,}277$, nên $\sigma = \qty{0.163}{MeV}$. (b) $\gamma - 1 = 5{,}129$ và $\sigma_\gamma = 3{,}94$ cho $mc^2 = \qty{0.877}{MeV}$ và $\sigma = 0{,}877 \times 3{,}94/5{,}129 = \qty{0.675}{MeV}$. (c) $t = \qty{2.79e-8}{s}$ cho $ct = \qty{8.364}{m}$ và $\beta = 8{,}4/8{,}364 = 1{,}0043$: không có $\gamma$ nào cả. Một thời gian ngắn hơn một $\sigma_t$ đưa lần chạy vượt quá tốc độ ánh sáng. Vì vậy độ bất định của $\gamma$ không nhỏ so với $\gamma - 1$, và @eq:fst-lab-sigma, một công thức bậc một, không đúng. Độ bất định ở (b) chỉ là một chỉ dẫn thô. Đây là thêm một lí do khiến phép khớp cho lần chạy này ít trọng số.
 :::
 
 ::: answer exr:fst-lab-newton-mass

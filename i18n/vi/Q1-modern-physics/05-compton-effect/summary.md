@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q1-modern-physics/05-compton-effect/summary.md
-source_hash: "02f42f18"
+source_hash: "14baa7e7"
 translator: agent
 reviewed_by: ""
 ---

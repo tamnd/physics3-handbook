@@ -2,7 +2,7 @@
 title: "Bragg's law"
 ---
 
-How do you measure a wavelength of $\qty{70}{pm}$? For visible light we use a grating, with lines about a micrometre apart, close to the wavelength. X-rays have wavelengths thousands of times shorter, and no one can rule lines that close. But nature has made such gratings already. In a crystal the atoms sit in rows and planes a few tenths of a nanometre apart. This section shows why the planes of a crystal reflect X-rays only at some angles. Then it shows how the Braggs turned this reflection into a spectrometer for X-rays.
+The molybdenum lines of the last section lie near $\qty{70}{pm}$, and no ruler measures a length that small. For visible light we use a grating, with lines about a micrometre apart, close to the wavelength. X-rays have wavelengths thousands of times shorter, and no one can rule lines that close. But nature has made such gratings already. In a crystal the atoms sit in rows and planes a few tenths of a nanometre apart. We show why the planes of a crystal reflect X-rays only at some angles. Then we follow the Braggs, who turned this reflection into a spectrometer for X-rays.
 
 ## Laue's spots
 
@@ -16,7 +16,7 @@ But the pattern of Laue is hard to read. A crystal has many lattice directions, 
 
 ## Reflection from planes
 
-The waves that its atoms scatter show how a plane of atoms can act as a mirror. Think of the crystal as a stack of parallel planes of atoms, a distance $d$ apart, @fig:xry-bragg-planes. A parallel beam of X-rays with the wavelength $\lambda$ falls on the planes at the glancing angle $\theta$. This is the angle between the ray and the plane. Each atom scatters a small part of the wave in all directions. Now look in the direction of the mirror reflection. There the path in and out has the same length for every atom of the plane. So the waves from all these atoms arrive in phase, and one plane acts as a weak mirror.
+Bragg thought of the crystal as a stack of parallel planes of atoms, a distance $d$ apart, @fig:xry-bragg-planes. A parallel beam of X-rays with the wavelength $\lambda$ falls on the planes at the glancing angle $\theta$. This is the angle between the ray and the plane. Look first at one plane. Each atom in it scatters a small part of the wave in all directions. Now look in the direction of the mirror reflection. There the path in and out has the same length for every atom of the plane. So the waves from all these atoms arrive in phase, and one plane acts as a weak mirror.
 
 A weak mirror is not enough, because the beam meets thousands of planes. Their reflections do not have the same path. A ray that reflects from the second plane goes farther than a ray from the first plane. In @fig:xry-bragg-planes the extra path is the two short segments on either side of the lower atom. Each has the length $d\sin\theta$, so the path difference is $2d\sin\theta$. The waves from all the planes add when this is a whole number of wavelengths.
 
@@ -32,7 +32,7 @@ $$ {#eq:xry-bragg}
 The reflected beam leaves at the same glancing angle on the other side. So it is turned through the angle $2\theta$ from the direction of the incident beam. A reflection of order $n$ exists only if $n\lambda \leq 2d$.
 :::
 
-The proof is the geometry of @fig:xry-bragg-planes. The dashed lines are wave fronts. The extra path of the lower ray is two sides of right triangles with the hypotenuse $d$ and the angle $\theta$, so it is $2d\sin\theta$. Waves add in phase when their paths differ by a whole number of wavelengths. Any whole number $n$ of wavelengths gives the same phase, so each $n$ gives a reflection, of order $n$. Since $\sin\theta \leq 1$, the orders stop at $n\lambda \leq 2d$. This is **Bragg's law**.
+The proof is the geometry of @fig:xry-bragg-planes. The dashed lines are wave fronts. The extra path of the lower ray is two sides of right triangles. Each triangle has the hypotenuse $d$ and the angle $\theta$, so the extra path is $2d\sin\theta$. Waves add in phase when their paths differ by a whole number of wavelengths. Any whole number $n$ of wavelengths gives the same phase, so each $n$ gives a reflection, of order $n$. Since $\sin\theta \leq 1$, the orders stop at $n\lambda \leq 2d$. This is **Bragg's law**.
 
 The law has its conditions. The planes must be flat, parallel and equally spaced over many planes, and a good crystal gives this. The beam must be parallel. At one angle only one wavelength obeys the law in each order, so a continuum is reflected at each angle with those wavelengths. Take care with the angle: $\theta$ is measured from the planes, not from the normal as in optics, @fig:xry-bragg-angle. The law gives the angles of the reflections but not their strength. The strength depends on the kinds of atoms in the planes.
 
@@ -79,7 +79,7 @@ The X-ray spectrometer of the Braggs (1913), a view from above, a scheme not to 
 So the chamber gave a number for the intensity at each setting, where the plate of Laue gave only spots. The Braggs turned the crystal step by step and read the current at each step. In this way they recorded the spectrum of the tube, the intensity against the angle.
 
 ::: experiment xp:xry-bragg1913 (The rays of a platinum target in three orders, 1913)
-The Braggs reflected the rays of a tube with a platinum target from the cube face of a crystal of rock salt [@bragg1913]. The current had three sharp peaks, which they called A, B and C. They were at the chamber settings $2\theta = \qty{27.3}{°}$, $\qty{23.1}{°}$ and $\qty{19.9}{°}$. Did the rays come from the tube or from the crystal? A screen of aluminium absorbed the rays of a peak in the same way before and after the crystal. And the peaks did not depend on the kind of crystal. So the rays came from the tube. At larger angles they found the peaks again. The peak B appeared at
+The Braggs reflected the rays of a tube with a platinum target from the cube face of a crystal of rock salt [@bragg1913]. The current had three sharp peaks, which they called A, B and C. They were at the chamber settings $2\theta = \qty{27.3}{°}$, $\qty{23.1}{°}$ and $\qty{19.9}{°}$. The rays could come from the tube or from the crystal. A screen of aluminium absorbed the rays of a peak in the same way before and after the crystal. And the peaks did not depend on the kind of crystal. So the rays came from the tube. At larger angles they found the peaks again. The peak B appeared at
 
 | Order $n$ | 1 | 2 | 3 |
 | --- | --- | --- | --- |

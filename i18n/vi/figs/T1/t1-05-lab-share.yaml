@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-05-lab-share.py in Vietnamese.
+'A graph of the rate of cooling, in kelvins per minute from 0 to 1.2, against the temperature of the mug from 20 to 75 degrees Celsius. Nine dots for the open mug rise from 0.19 at 31 degrees to 1.05 at 67.5 degrees and bend upward. A dashed straight line for the mug with the lid rises from zero at 21 degrees to 0.61 at 67.5 degrees. A double arrow at 67.5 degrees marks the gap between them as evaporation.': 'Đồ thị tốc độ nguội, tính bằng kelvin trên phút từ 0 đến 1,2, theo nhiệt độ của cốc từ 20 đến 75 độ Celsius. Chín chấm của cốc để hở đi lên từ 0,19 ở 31 độ đến 1,05 ở 67,5 độ và cong lên. Một đường thẳng đứt nét cho cốc có nắp đi lên từ không ở 21 độ đến 0,61 ở 67,5 độ. Một mũi tên hai đầu ở 67,5 độ đánh dấu khoảng cách giữa chúng là do bay hơi.'
+'cooling (K/min)': 'tốc độ nguội (K/min)'
+'evaporation': 'bay hơi'
+'open': 'để hở'
+'with the lid': 'có nắp'

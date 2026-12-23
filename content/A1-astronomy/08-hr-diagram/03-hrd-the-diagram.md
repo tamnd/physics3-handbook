@@ -42,7 +42,7 @@ Take the logarithm of $L/L_\odot = (R/R_\odot)^2 (T_\mathrm{eff}/T_\odot)^4$:
 $$ \log_{10} \frac{L}{L_\odot} = 2 \log_{10} \frac{R}{R_\odot} + 4 \log_{10} \frac{T_\mathrm{eff}}{T_\odot} . $$
 On a diagram of $\log L$ against $\log T_\mathrm{eff}$, all the stars of one radius lie on a straight line. Each step of a factor 10 in radius moves the line up by 2 in $\log L$. @fig:hrd-radius-lines draws these lines from $0.001$ to $1000\,R_\odot$.
 
-::: figure fig:hrd-radius-lines {fig=a1-08-radius-lines width=0.8}
+::: figure fig:hrd-radius-lines {fig=a1-08-radius-lines width=0.8 interactive=hrd-diagram}
 Luminosity against effective temperature, both on log scales, with the temperature growing to the left. The grey lines join the points of equal radius by @eq:hrd-radius, from $0.001$ to $1000\,R_\odot$. The joined dots are the mean dwarfs of the main sequence [@pecaut2013]. The named stars are the Sun, Sirius A and B [@bond2017], Rigel [@przybilla2006] and Betelgeuse, with the luminosity of @ex:hrd-betelgeuse-luminosity and the temperature of [@levesque2005].
 :::
 

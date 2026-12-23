@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-07-vapour-pressure.py in Vietnamese.
+'$p_\mathrm{s}\;(\mathrm{kPa})$': '$p_\mathrm{s}\;(\mathrm{kPa})$'
+'Hanoi': 'Hà Nội'
+'Đà Lạt': 'Đà Lạt'
+'Fansipan': 'Phan Xi Păng'
+'Everest': 'Everest'
+? 'A graph of the saturation vapour pressure of water in kilopascals, from 0 to 240, against the temperature in degrees Celsius, from 0 to 125. The curve stays near zero up to about 40 °C, then rises more and more steeply, through 101 kPa at 100 °C to about 232 kPa at 125 °C. Four dotted horizontal lines run from the left at 101.2, 84.6, 68.9 and 31.5 kPa to dots on the curve. From each dot a dotted line drops to the temperature axis: at 99.9, 95.0, 89.5 and 70.2 °C. The names Hanoi, Đà Lạt and Fansipan stand in a column to the right of the curve, each at the height of its line, and Everest stands to the right of and below its dot.'
+: 'Một đồ thị của áp suất hơi bão hòa của nước tính bằng kilôpascal, từ 0 tới 240, theo nhiệt độ tính bằng độ C, từ 0 tới 125. Đường cong nằm gần không cho tới khoảng 40 °C, rồi đi lên ngày càng dốc, qua 101 kPa ở 100 °C tới khoảng 232 kPa ở 125 °C. Bốn đường ngang chấm chấm chạy từ bên trái ở 101,2, 84,6, 68,9 và 31,5 kPa tới các chấm trên đường cong. Từ mỗi chấm, một đường chấm chấm đi xuống trục nhiệt độ: ở 99,9, 95,0, 89,5 và 70,2 °C. Các tên Hà Nội, Đà Lạt và Phan Xi Păng đứng thành một cột bên phải đường cong, mỗi tên ở độ cao của đường của nó, và Everest đứng bên phải và phía dưới chấm của nó.'

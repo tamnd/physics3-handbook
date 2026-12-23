@@ -22,7 +22,7 @@ phbFigure("wsp-doppler", (function () {
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
   // v_src, then the text that follows it back on the line
-  function vsrc(after) { return it("v") + '<tspan class="sub" dy="3">src</tspan><tspan dy="-3">' + (after || "") + "</tspan>"; }
+  function vsrc(after) { return it("v") + '<tspan class="sub" dy="3">src</tspan><tspan dy="-3">' + (after || "\u200b") + "</tspan>"; }
   // a spacing on the axis: two short ticks and a line between them
   function gap(c, x1, x2) {
     return ln(c, x1, Y0 - 4, x1, Y0 + 4) + ln(c, x2, Y0 - 4, x2, Y0 + 4) + ln(c, x1, Y0, x2, Y0);

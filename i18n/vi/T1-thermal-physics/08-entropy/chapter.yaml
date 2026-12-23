@@ -1,0 +1,11 @@
+source: content/T1-thermal-physics/08-entropy/chapter.yaml
+source_hash: "e2ed458e"
+translator: agent
+reviewed_by: ""
+title: Entropy
+budget: 26
+concepts: [entropy, clausius-inequality, ts-diagram]
+figures: [t1-08-opening, t1-08-predict, t1-08-three-engines, t1-08-reservoirs, t1-08-two-paths, t1-08-water-curve, t1-08-ts-carnot, t1-08-mixing, t1-08-exr-path, t1-08-exr-otto]
+sims: []
+data: [nist-webbook-fluids]
+sources: [clausius1854, clausius1865, trouton1884, lemmon2026, fermi1937, schroeder2000, blundell2010, callen1985, feynman1963]

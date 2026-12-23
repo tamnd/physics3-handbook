@@ -13,8 +13,9 @@ XR, YR = (3.8, 8.6), (0.1, 3e4)
 ALT = ("A graph on a log axis of the number of earthquakes of magnitude M or more in one year, from 0.1 to 10 000 up, "
        "against M from 4 to 8 across. Dots at each tenth of magnitude fall from about 15 000 at 4.0 to 0.8 at 8.0 and "
        "0.2 at 8.2. The black dots from 5.5 to 7.5 lie on a straight line in the accent, marked b = 1.03. The grey "
-       "dots at the left bend below the dashed part of the line below about 4.8, and lie a little above it from 4.8 "
-       "to 5.4. At the right the dashed line passes 1.2 at 8.0, above the dot at 0.8.")
+       "dots at the left lie above the dashed part of the line from 4.1 to 5.2, by up to about 1.6 times at 4.4. Below "
+       "4.5 they flatten, and the dot at 4.0 is near the line. At the right the dashed line passes 1.2 at 8.0, "
+       "above the dot at 0.8.")
 
 
 @figure("f1-09-gr-cumulative", size=(WIDE, 2.9), alt=ALT)

@@ -1,0 +1,13 @@
+key: woosley2005
+type: article
+authors: [S. Woosley, T. Janka]
+title: "The physics of core-collapse supernovae"
+journal: Nature Physics
+volume: 1
+number: 3
+year: 2005
+pages: 147-154
+doi: 10.1038/nphys172
+url: https://arxiv.org/abs/astro-ph/0601261
+open: true
+note: An iron core of about 1.5 solar masses, the size of the Earth, falls in at about a quarter of the speed of light, overshoots to nearly twice the density of a nucleus (4 to 5e17 kg/m^3) and bounces at a radius of about 30 km; the neutron star left has about 1.4 solar masses and a radius of 10 km. A1 Chapter 9 takes these numbers and the steps of fig:die-collapse from it.

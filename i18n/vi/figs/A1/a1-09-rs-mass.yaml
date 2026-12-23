@@ -1,0 +1,9 @@
+# The labels of figs/A1/a1-09-rs-mass.py in Vietnamese.
+'Earth': 'Trái Đất'
+'Sun': 'Mặt Trời'
+'neutron star': 'sao neutron'
+'Sgr A*': 'Sgr A*'
+'M87*': 'M87*'
+'Schwarzschild radius': 'bán kính Schwarzschild'
+'true radius': 'bán kính thật'
+'A log-log plot of radius in metres, from a thousandth of a metre to 10 to the 14, against mass in solar masses, from a millionth to 10 to the 11. A straight line rising to the right is the Schwarzschild radius. Filled dots on it mark the Earth at 9 millimetres, the Sun at 3 kilometres, Sgr A* at about 10 to the 10 metres and M87* at about 2 times 10 to the 13 metres. Hollow dots above the line mark the true radii of the Earth and the Sun, far above their Schwarzschild radii, and of a neutron star of 1.4 solar masses, 12 kilometres, only a little above the line. Thin vertical lines join each true radius to the line.': 'Đồ thị log-log của bán kính tính bằng mét, từ một phần nghìn mét đến 10 mũ 14, theo khối lượng tính bằng khối lượng Mặt Trời, từ một phần triệu đến 10 mũ 11. Một đường thẳng đi lên về bên phải là bán kính Schwarzschild. Các chấm đặc trên đường đánh dấu Trái Đất ở 9 milimét, Mặt Trời ở 3 kilômét, Sgr A* ở khoảng 10 mũ 10 mét và M87* ở khoảng 2 nhân 10 mũ 13 mét. Các chấm rỗng phía trên đường là bán kính thật của Trái Đất và Mặt Trời, cao hơn bán kính Schwarzschild của chúng rất nhiều, và của một sao neutron 1,4 khối lượng Mặt Trời, 12 kilômét, chỉ cao hơn đường một chút. Các đoạn thẳng đứng mảnh nối mỗi bán kính thật với đường.'

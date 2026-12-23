@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/04-instruments/summary.md
-source_hash: "29bafa41"
+source_hash: "fcaf18a1"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,6 +21,16 @@ reviewed_by: ""
 - Thị trường là góc của khung cảnh mà dụng cụ cho thấy. Thị trường thật của kính thiên văn xấp xỉ bằng thị trường biểu kiến của thị kính chia cho $|M_\mathrm{A}|$.
 - Kính thiên văn Galileo có thị kính phân kì. $M_\mathrm{A} = -f_\mathrm{o}/f_\mathrm{e}$ là số dương, nên ảnh cùng chiều với vật. Nhưng đồng tử ra của nó là ảnh ảo và thị trường nhỏ.
 - Kính thiên văn phản xạ dùng gương cầu lõm với $f = R/2$ làm vật kính. Nó không có sắc sai, và mọi kính thiên văn lớn đều là kính thiên văn phản xạ.
+- Ống kính camera có màn chắn làm lỗ chắn. Ảnh của màn chắn nhìn từ phía trước là đồng tử vào, đường kính $D$. Nó quyết định bề rộng mọi chùm tia tới cảm biến.
+- Số f $N = f/D$ quyết định độ rọi năng lượng trên cảm biến, tỉ lệ với $1/N^2$, nên độ phơi sáng tỉ lệ với $t/N^2$. Mỗi bước của dãy 1,4; 2; 2,8; 4; 5,6; 8; 11; 16 là một nấc và giảm ánh sáng một nửa.
+- Điểm không được lấy nét cho đĩa nhòe đường kính $b = (f^2/N)\,|1/s - 1/s_\mathrm{o}|$. Độ sâu trường ảnh là dải $|1/s - 1/s_\mathrm{o}| \le N b_\mathrm{c}/f^2$. Khi lấy nét ở khoảng cách siêu tiêu $s_\mathrm{H} = f^2/(N b_\mathrm{c})$, ống kính cho mọi thứ từ $s_\mathrm{H}/2$ tới vô cực đều rõ nét.
+- Ở f/1,8 và lấy nét ở \qty{2.0}{m}, điện thoại có $f = \qty{4.25}{mm}$ rõ nét từ \qty{1.03}{m} tới khoảng \qty{33}{m}. Camera lớn có $f = \qty{26}{mm}$ chỉ rõ nét từ \qty{1.73}{m} tới \qty{2.36}{m}.
+- Nhiễu xạ ở lỗ chắn trải mỗi điểm thành đĩa Airy. Giới hạn Rayleigh là $\theta_\mathrm{R} = 1{,}22\,\lambda/D$. Trên cảm biến, đĩa có bán kính $r_\mathrm{A} = 1{,}22\,\lambda N$, tức \qty{1.2}{\micro m} ở f/1,8 và \qty{5.4}{\micro m} ở f/8.
+- Kính hiển vi cho thấy tách rời các điểm cách nhau $d_\mathrm{min} = 0{,}61\,\lambda/\mathrm{NA}$, tức \qty{0.27}{\micro m} với vật kính dầu có $\mathrm{NA} = 1{,}25$. Số bội giác vượt quá khoảng 1000 lần khẩu độ số là vô ích.
+- Với đồng tử \qty{3}{mm}, mắt có $\theta_\mathrm{R} = 0{,}77'$, và đĩa Airy trên màng lưới có bán kính \qty{3.7}{\micro m}. Các tế bào nón ở giữa điểm vàng cách nhau \qty{2.4}{\micro m}, tức $0{,}50'$. Vậy mẫu vạch mịn nhất mà chúng ghi nhận có chu kì khoảng $1'$.
+- Chữ của bảng Snellen có kích thước góc $5'$, với nét $1'$. Mắt bình thường đọc được chúng: thị lực 6/6, tức 20/20 theo đơn vị foot. Phút góc này khớp với tế bào nón và với giới hạn nhiễu xạ của đồng tử.
+- Cảm biến điện thoại 12 triệu điểm ảnh có các điểm ảnh cách nhau \qty{1.41}{\micro m}, gần bằng bán kính đĩa Airy ở f/1,8. Với 48 triệu điểm ảnh, ống kính, chứ không phải điểm ảnh, quyết định chi tiết nhỏ nhất.
+- Bài thực hành dựng kính thiên văn từ hai thấu kính \qty{101.8}{mm} và \qty{25.9}{mm}. Số liệu mô phỏng cho $|M_\mathrm{A}| = 3{,}94 \pm 0{,}04$ từ các viên gạch và $3{,}92 \pm 0{,}07$ từ đồng tử ra, so với $f_\mathrm{o}/f_\mathrm{e} = 3{,}93 \pm 0{,}08$.
 
 ## Kí hiệu
 
@@ -28,7 +38,7 @@ reviewed_by: ""
 | --- | --- | --- |
 | $R$ | bán kính mặt cầu của mắt rút gọn | @sec:opi-eye |
 | $n$ | chiết suất phía sau mặt cầu của mắt rút gọn | @sec:opi-eye |
-| $N$ | tâm cong của mắt rút gọn | @sec:opi-eye |
+| $N$ | tâm cong của mắt rút gọn; số f của ống kính | @sec:opi-eye |
 | $\theta$ | kích thước góc của vật ở mắt | @sec:opi-eye |
 | $h'$ | chiều cao ảnh trên màng lưới | @sec:opi-eye |
 | $P$ | độ tụ của mắt hay của thấu kính, tính theo điôp | @sec:opi-eye |
@@ -50,3 +60,13 @@ reviewed_by: ""
 | $D$ | đường kính của vật kính | @sec:opi-telescope |
 | $D_\mathrm{ep}$ | đường kính của đồng tử ra | @sec:opi-telescope |
 | $E$ | đồng tử ra | @sec:opi-telescope |
+| $t$ | thời gian phơi sáng | @sec:opi-camera |
+| $H$ | độ phơi sáng, năng lượng mà cảm biến nhận trên mỗi đơn vị diện tích | @sec:opi-camera |
+| $s$ | khoảng cách của một điểm không được lấy nét | @sec:opi-camera |
+| $s'_\mathrm{i}$ | khoảng cách ảnh của một điểm không được lấy nét | @sec:opi-camera |
+| $b$ | đường kính đĩa nhòe | @sec:opi-camera |
+| $b_\mathrm{c}$ | vòng tròn nhòe, đĩa nhòe lớn nhất trông như một điểm | @sec:opi-camera |
+| $s_\mathrm{H}$ | khoảng cách siêu tiêu | @sec:opi-camera |
+| $\theta_\mathrm{R}$ | giới hạn Rayleigh của một khẩu độ | @sec:opi-resolution |
+| $r_\mathrm{A}$ | bán kính đĩa Airy trên cảm biến | @sec:opi-resolution |
+| $d_\mathrm{min}$ | khoảng cách nhỏ nhất giữa hai điểm mà kính hiển vi cho thấy tách rời | @sec:opi-resolution |

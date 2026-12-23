@@ -16,7 +16,7 @@ Năm 1767, kĩ sư John Smeaton đi xem mười lăm máy hơi nước bơm nư�
 
 Chương này trả lời bằng vật lí của chính động cơ. Động cơ lấy nhiệt từ một vật nóng, biến một phần thành công và nhả phần còn lại cho một vật lạnh. Nó làm như vậy lặp đi lặp lại, theo một chu trình. Mục đầu tiên dựng nên bức tranh này và định nghĩa hiệu suất. Sau đó ta theo một khối khí đi qua chu trình của ba loại động cơ thật: động cơ xăng, động cơ diesel và động cơ Stirling, loại chạy được trên một cốc nước nóng. Chu trình Carnot đặt ra giới hạn cho mọi động cơ chạy giữa hai nhiệt độ. Tiếp theo là các nhà máy điện thật, được so với giới hạn ấy. Chương kết thúc bằng bài thực hành với một động cơ Stirling đồ chơi.
 
-Chương này dùng định luật I, công $W = -\int p\,\mathrm{d}V$ và đường đẳng nhiệt của Chương 3. Nó cũng dùng nhiệt dung đẳng tích $C_V$, tỉ số $\gamma$ và đường đoạn nhiệt của Chương 4.
+Chương này dùng nguyên lí thứ nhất, công $W = -\int p\,\mathrm{d}V$ và đường đẳng nhiệt của Chương 3. Nó cũng dùng nhiệt dung đẳng tích $C_V$, tỉ số $\gamma$ và đường đoạn nhiệt của Chương 4.
 
 ## Mục tiêu
 

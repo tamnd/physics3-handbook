@@ -1,0 +1,12 @@
+# The labels of figs/T1/t1-08-three-engines.py in Vietnamese.
+'in': 'vào'
+'out': 'ra'
+'$0.55$': '$0{,}55$'
+'$1.22$': '$1{,}22$'
+'$2.28$': '$2{,}28$'
+'$2.50$': '$2{,}50$'
+'$2.00$': '$2{,}00$'
+'(a)~Carnot cycle': '(a)~chu trình Carnot'
+'(b)~coal station': '(b)~nhà máy điện than'
+'(c)~inventor': '(c)~nhà phát minh'
+'Three pairs of upright bars on one scale, in joules per kelvin. In each pair the left bar is the heat in over the temperature of the hot reservoir, and the right bar the heat out over the temperature of the cold one. (a) A Carnot cycle: 0.55 and 0.55, equal. (b) A coal station: 1.22 in and 2.28 out. (c) The claim of an inventor: 2.50 in and 2.00 out.': 'Ba cặp thanh đứng theo cùng một tỉ lệ, tính bằng jun trên kelvin. Trong mỗi cặp, thanh trái là nhiệt lượng nhận vào chia cho nhiệt độ nguồn nóng, thanh phải là nhiệt lượng nhả ra chia cho nhiệt độ nguồn lạnh. (a) Chu trình Carnot: 0,55 và 0,55, bằng nhau. (b) Nhà máy điện than: vào 1,22, ra 2,28. (c) Động cơ mà nhà phát minh khoe: vào 2,50, ra 2,00.'

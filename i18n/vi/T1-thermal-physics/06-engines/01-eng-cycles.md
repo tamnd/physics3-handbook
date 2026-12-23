@@ -36,7 +36,7 @@ Giờ ta ghép nguồn nhiệt với chu trình. Động cơ đặt giữa một
 **Động cơ nhiệt** là thiết bị làm việc theo chu trình. Mỗi vòng, nó lấy nhiệt lượng $Q_\mathrm{h}$ từ nguồn nóng ở $T_\mathrm{h}$, sinh công $W_\mathrm{out}$, và nhả nhiệt lượng $Q_\mathrm{c}$ cho nguồn lạnh ở $T_\mathrm{c}$.
 :::
 
-Trong chương này $Q_\mathrm{h}$, $Q_\mathrm{c}$ và $W_\mathrm{out}$ là những số dương, và mũi tên trên sơ đồ cho biết mỗi đại lượng đi theo chiều nào (@fig:eng-energy-diagram). Sau một vòng, $\Delta U = 0$. Nhiệt lượng thực vào động cơ là $Q_\mathrm{h} - Q_\mathrm{c}$, còn công thực hiện lên nó là $-W_\mathrm{out}$, nên định luật I $\Delta U = Q + W$ cho
+Trong chương này $Q_\mathrm{h}$, $Q_\mathrm{c}$ và $W_\mathrm{out}$ là những số dương, và mũi tên trên sơ đồ cho biết mỗi đại lượng đi theo chiều nào (@fig:eng-energy-diagram). Sau một vòng, $\Delta U = 0$. Nhiệt lượng thực vào động cơ là $Q_\mathrm{h} - Q_\mathrm{c}$, còn công thực hiện lên nó là $-W_\mathrm{out}$, nên nguyên lí thứ nhất $\Delta U = Q + W$ cho
 $$ W_\mathrm{out} = Q_\mathrm{h} - Q_\mathrm{c} . $$ {#eq:eng-first-law}
 Công được lấy ra từ nhiệt lượng. Mỗi jun nguồn nóng cho đi hoặc ra ngoài dưới dạng công, hoặc đi tiếp sang nguồn lạnh.
 
@@ -55,7 +55,7 @@ $$ \eta = \frac{W_\mathrm{out}}{Q_\mathrm{h}} = 1 - \frac{Q_\mathrm{c}}{Q_\mathr
 
 Dạng thứ hai suy ra từ @eq:eng-first-law. Hiệu suất của động cơ là một số thuần tuý, thường được viết theo phần trăm. Nhà máy điện than có $\eta = 0{,}34$: cứ \qty{100}{J} từ nhiên liệu thì \qty{34}{J} ra ngoài dưới dạng điện năng, còn \qty{66}{J} làm ấm dòng sông hay không khí.
 
-Động cơ có thể có $Q_\mathrm{c} = 0$ và $\eta = 1$ không? Định luật I cho phép điều đó. Kinh nghiệm nói không. Mọi động cơ từng được chế tạo đều nhả nhiệt cho một thứ lạnh hơn, và ta coi đó là một định luật. Không động cơ nào làm việc theo chu trình lại có thể lấy nhiệt từ một nguồn và biến hết thành công. Đó là *định luật II của nhiệt động lực học*, theo cách phát biểu của Kelvin. Chương 7 phát biểu nó cẩn thận, nêu các dạng khác của nó và chỉ ra những hệ quả. Trong chương này ta coi nó là một sự thật rút ra từ kinh nghiệm. Nó trả lời một nửa câu hỏi của chương: động cơ phải nhả một phần nhiệt cho vật lạnh, nên $\eta < 1$. Nửa còn lại là $Q_\mathrm{c}$ phải lớn đến đâu, và @sec:eng-carnot sẽ trả lời.
+Động cơ có thể có $Q_\mathrm{c} = 0$ và $\eta = 1$ không? Nguyên lí thứ nhất cho phép điều đó. Kinh nghiệm nói không. Mọi động cơ từng được chế tạo đều nhả nhiệt cho một thứ lạnh hơn, và ta coi đó là một định luật. Không động cơ nào làm việc theo chu trình lại có thể lấy nhiệt từ một nguồn và biến hết thành công. Đó là *nguyên lí thứ hai của nhiệt động lực học*, theo cách phát biểu của Kelvin. Chương 7 phát biểu nó cẩn thận, nêu các dạng khác của nó và chỉ ra những hệ quả. Trong chương này ta coi nó là một sự thật rút ra từ kinh nghiệm. Nó trả lời một nửa câu hỏi của chương: động cơ phải nhả một phần nhiệt cho vật lạnh, nên $\eta < 1$. Nửa còn lại là $Q_\mathrm{c}$ phải lớn đến đâu, và @sec:eng-carnot sẽ trả lời.
 
 ## Newcomen và Watt
 
