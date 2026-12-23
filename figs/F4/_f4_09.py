@@ -6,9 +6,13 @@ coefficients(epoch)  the Gauss coefficients g[(n, m)] and h[(n, m)] of IGRF-14 i
                      data/F4/igrf14/extract/igrf14-coefficients.csv; the epoch is a column name such as "2025.0".
 field(g, h, th, ph)  the parts B_r, B_theta, B_phi in nT on the sphere of the reference radius (r = a), at the
                      colatitude th and the east longitude ph in radians, to the largest degree nmax.
+at_epoch(t)          the coefficients g, h at the decimal year t from 2025.0 to 2030.0, with the rates of change (sv).
+at_place(g, h, lat, lon, height)  the parts X (north), Y (east), Z (down) in nT at a geodetic latitude and east
+                     longitude in degrees and a height in km above the WGS84 ellipsoid, to degree 13.
 
-The field is that of the reference sphere of radius 6371.2 km, not of the ellipsoid; at the ground it differs from
-the field of the WGS84 ellipsoid by under 1 %, which the figures of the chapter do not show.
+field() is that of the reference sphere of radius 6371.2 km, not of the ellipsoid; at the ground it differs from the
+field of the WGS84 ellipsoid by under 1 %, which the maps of the chapter do not show. at_place() is the field on the
+ellipsoid, for the lab.
 """
 
 import csv
@@ -82,3 +86,33 @@ def field(g, h, th, ph, nmax=13):
 def strength(g, h, th, ph, nmax=13):
     br, bt, bp = field(g, h, th, ph, nmax)
     return np.sqrt(br ** 2 + bt ** 2 + bp ** 2)
+
+
+def at_epoch(t):
+    g, h = coefficients("2025.0")
+    rate = {}
+    with open(TABLE, newline="", encoding="utf-8") as fh:
+        for row in csv.DictReader(fh):
+            rate[(row["kind"], int(row["n"]), int(row["m"]))] = float(row["sv"])
+    g = {k: v + rate[("g",) + k] * (t - 2025.0) for k, v in g.items()}
+    h = {k: v + rate.get(("h",) + k, 0.0) * (t - 2025.0) for k, v in h.items()}
+    return g, h
+
+
+WGS_A, WGS_F = 6378.137, 1 / 298.257223563     # the WGS84 ellipsoid, km
+
+
+def at_place(g, h, lat, lon, height=0.0, nmax=13):
+    phi = np.radians(lat)
+    e2 = WGS_F * (2 - WGS_F)
+    nu = WGS_A / np.sqrt(1 - e2 * np.sin(phi) ** 2)
+    rho, z = (nu + height) * np.cos(phi), (nu * (1 - e2) + height) * np.sin(phi)
+    r, latc = np.hypot(rho, z), np.arctan2(z, rho)
+    k = A_REF / r
+    gs = {key: v * k ** (key[0] + 2) for key, v in g.items()}
+    hs = {key: v * k ** (key[0] + 2) for key, v in h.items()}
+    br, bt, bp = field(gs, hs, np.pi / 2 - latc, np.radians(lon), nmax)
+    psi = phi - latc
+    x = -bt * np.cos(psi) - br * np.sin(psi)
+    zz = bt * np.sin(psi) - br * np.cos(psi)
+    return float(x), float(bp), float(zz)

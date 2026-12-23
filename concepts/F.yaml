@@ -1191,6 +1191,9 @@
   term:
     en: zonal coefficient J2
     vi: hệ số đới J2
+  forms:
+    en: [zonal coefficient $J_2$]
+    vi: [hệ số đới $J_2$]
   home: F4/09-legendre/06-lgd-earth
   prerequisites: [multipole-expansion-method]
 - id: membrane-mode
