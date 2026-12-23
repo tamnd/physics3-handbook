@@ -1,7 +1,7 @@
 ---
 title: Vì sao đêm tối?
 source: content/A1-astronomy/12-big-bang/01-bbg-dark-night.md
-source_hash: 3f062b4f
+source_hash: faa1d8b0
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Bóng tối của đêm trông như sự thật tẻ nhạt nhất của thiên 
 
 ## Nghịch lí
 
-Câu đố này đã cũ. Năm 1610 Kepler dùng nó để lập luận rằng các ngôi sao không trải ra mãi. Halley và de Chéseaux bàn lại nó vào những năm 1700 [@harrison1987]. Nó mang tên Wilhelm Olbers, một bác sĩ và nhà thiên văn ở Bremen, người viết về nó năm 1823 [@olbers1823].
+Câu đố này đã cũ: năm 1610 Kepler dùng nó để lập luận rằng các ngôi sao không trải ra mãi. Halley và de Chéseaux bàn lại nó vào những năm 1700 [@harrison1987]. Nó mang tên Wilhelm Olbers, một bác sĩ và nhà thiên văn ở Bremen, người viết về nó năm 1823 [@olbers1823].
 
 Lập luận dựa trên bốn giả thiết. Không gian không có tận cùng, và các ngôi sao lấp đầy nó một cách đều đặn tính trung bình, như cây cối lấp đầy một khu rừng. Các ngôi sao đã chiếu sáng từ muôn đời, và tính trung bình chúng đứng yên. Giờ hãy nhìn theo một hướng bất kì. Đường ngắm của bạn đi mãi cho đến khi gặp bề mặt của một ngôi sao. Trong một khu rừng cũng vậy, mọi đường ngắm đều dừng trên một thân cây (@fig:bbg-forest). Vậy mọi điểm trên bầu trời đều trông như bề mặt của một ngôi sao. Bầu trời đêm lẽ ra phải sáng như bề mặt Mặt Trời. Sự xung đột giữa một lập luận đơn giản và bầu trời tối ấy là **nghịch lí Olbers**.
 
@@ -41,8 +41,8 @@ trước khi gặp một ngôi sao. Đây là quãng đường tự do trung bì
 ::: example ex:bbg-covered (Bầu trời bị phủ kín)
 Hãy rải các ngôi sao của mọi thiên hà đều khắp không gian. Lấy trung bình thô là một ngôi sao giống Mặt Trời trong mỗi hình lập phương cạnh $\qty{4000}{ly}$. Giả sử các ngôi sao đã chiếu sáng trong 10 tỉ năm. Chúng phủ bao nhiêu phần của bầu trời?
 
-Mật độ là $n = 1/(\qty{4000}{ly})^3 = \qty{1.6e-11}{ly^{-3}}$. Mặt Trời có bán kính $\qty{6.96e8}{m} = \qty{7.35e-8}{ly}$, nên $\sigma = \pi R_\star^2 = \qty{1.70e-14}{ly^2}$. Theo @eq:bbg-mean-free-path,
-$$ \lambda = \frac{1}{n \sigma} = \frac{1}{\qty{1.6e-11}{ly^{-3}} \times \qty{1.70e-14}{ly^2}} = \qty{3.8e24}{ly} . $$
+Mật độ là $n = 1/(\qty{4000}{ly})^3 = \qty{1.56e-11}{ly^{-3}}$. Mặt Trời có bán kính $\qty{6.96e8}{m} = \qty{7.35e-8}{ly}$, nên $\sigma = \pi R_\star^2 = \qty{1.70e-14}{ly^2}$. Theo @eq:bbg-mean-free-path,
+$$ \lambda = \frac{1}{n \sigma} = \frac{1}{\qty{1.56e-11}{ly^{-3}} \times \qty{1.70e-14}{ly^2}} = \qty{3.8e24}{ly} . $$
 Trong 10 tỉ năm, ánh sáng chỉ có thể đến với ta từ xa nhất $\qty{1.0e10}{ly}$. Vậy các ngôi sao phủ phần
 $$ f = \frac{R}{\lambda} = \frac{\qty{1.0e10}{ly}}{\qty{3.8e24}{ly}} = 2.6 \times 10^{-15} $$
 của bầu trời. Để phủ kín nó, ánh sáng phải đến từ xa gấp 400 triệu triệu lần quãng đường mà nó đã có thời gian đi.

@@ -12,11 +12,11 @@ In 1964 Arno Penzias and Robert Wilson were radio astronomers at Bell Laboratori
 The horn antenna of Bell Labs at Holmdel, New Jersey, with which Penzias and Wilson found the background in 1964 and 1965. It is drawn to scale from its published size [@crawford1961].
 :::
 
-They found about $\qty{3.5}{K}$ more than they could explain. They checked the receiver and the antenna, and they removed a pair of pigeons and the mess the birds had left inside the horn. The extra noise stayed. It was the same in every direction, by day and by night, and from July 1964 to April 1965 [@penzias1965].
+They found about $\qty{3.5}{K}$ more than they could explain. They checked the receiver and the antenna, and they removed a pair of pigeons and the mess the birds had left inside the horn. The extra noise stayed, the same in every direction, by day and by night, and from July 1964 to April 1965 [@penzias1965].
 
 Fifty kilometres away, at Princeton, Robert Dicke and his group were building a small antenna to look for exactly this signal. They had worked out that a hot early universe should have left a glow of a few kelvin. When they heard of the result from Holmdel, they explained it in a paper in the same issue of the journal [@dicke1965]. Penzias and Wilson shared the Nobel Prize in Physics in 1978.
 
-The idea was older still. In 1948 Ralph Alpher and Robert Herman followed the radiation of the hot early universe to the present day. They found "about 5 K" [@alpher1948]. Their paper was mostly forgotten, and nobody had searched for the glow.
+The idea was older still: in 1948 Ralph Alpher and Robert Herman followed the radiation of the hot early universe to the present day. They found "about 5 K" [@alpher1948], but their paper was mostly forgotten, and nobody had searched for the glow.
 
 This glow is the **cosmic microwave background**, often shortened to CMB. It is the light of the surface of last scattering, stretched by a factor of 1100 since it set out. Your eye cannot see it, but the snow of an old television catches a little of it.
 
@@ -24,7 +24,7 @@ This glow is the **cosmic microwave background**, often shortened to CMB. It is 
 
 Was the glow a black body, as a hot past demands? One point at one wavelength could not tell. The peak of a 3 K body lies near $\qty{1}{mm}$, where the air absorbs strongly, so the answer had to come from space. In 1989 NASA launched the Cosmic Background Explorer, COBE. Its instrument FIRAS compared the sky, wavelength by wavelength, with a black body inside the instrument whose temperature it could set.
 
-Nine minutes of data were enough. In January 1990 John Mather showed the first spectrum to a meeting of astronomers [@mather1990]. The points lay on a Planck curve, and the room stood to applaud. @fig:bbg-firas shows the final result from the whole mission: 43 points from $\qty{68}{GHz}$ to $\qty{640}{GHz}$ [@fixsen1996]. Their error bars are so small that they had to be drawn 100 times larger to be seen. On average the points stray from the Planck curve by less than one part in 10 000 of its peak. No other spectrum in nature is so close to a black body.
+Nine minutes of data were enough, and in January 1990 John Mather showed the first spectrum to a meeting of astronomers [@mather1990]. The points lay on a Planck curve, and the room stood to applaud. @fig:bbg-firas shows the final result from the whole mission: 43 points from $\qty{68}{GHz}$ to $\qty{640}{GHz}$ [@fixsen1996]. Their error bars are so small that, drawn 100 times larger, most still hide behind the dots. Apart from the last, the points stray from the Planck curve by less than one part in 10 000 of its peak on average. No other spectrum in nature is so close to a black body.
 
 ::: figure fig:bbg-firas {fig=a1-12-firas width=1}
 The spectrum measured by FIRAS on COBE [@fixsen1996] and the spectrum of a black body at $\qty{2.725}{K}$. Apart from the last point, the points stray from the curve by less than one part in 10 000 of the peak on average. Data: NASA LAMBDA.
@@ -48,8 +48,8 @@ photons in each unit of volume, where $\zeta(3) = 1.202$ is a pure number and $\
 How many photons of the CMB are in each cubic centimetre around you?
 
 First, $k_\mathrm{B} T/(\hbar c) = (\qty{1.3806e-23}{J/K} \times \qty{2.7255}{K})/(\qty{1.0546e-34}{J.s} \times \qty{2.9979e8}{m/s}) = \qty{1190}{m^{-1}}$. By @eq:bbg-photon-density,
-$$ n_\gamma = \frac{2 \times 1.202}{\pi^2} \times (\qty{1190}{m^{-1}})^3 = \qty{4.11e8}{m^{-3}} = \qty{411}{cm^{-3}} . $$
-About 411 photons from the early universe fill each cubic centimetre, in this room as in space. Ordinary matter averages about one proton in each four cubic metres, so there are about 1.6 billion photons for each proton.
+$$ n_\gamma = \frac{2 \times 1.202}{\pi^2} \times (\qty{1190}{m^{-1}})^3 = \qty{4.10e8}{m^{-3}} = \qty{410}{cm^{-3}} . $$
+About 410 photons from the early universe fill each cubic centimetre, in this room as in space. Ordinary matter averages about one proton in each four cubic metres, so there are about 1.6 billion photons for each proton.
 :::
 
 ## The dipole: our own motion
@@ -81,7 +81,7 @@ The whole sky and a patch $\qty{20}{\degree}$ across, as COBE, WMAP and Planck s
 
 The ripples are not noise. They show where the gas was a little denser and where a little thinner, 370 000 years after the start. The denser places later pulled in more matter by their gravity, and grew into the galaxies and clusters of galaxies of today. Mather and George Smoot, who led the two instruments of COBE, shared the Nobel Prize in Physics in 2006.
 
-The ripples have a favourite size. @fig:bbg-power splits the map into patterns of different angular size, and plots how strong each one is. The strongest patterns are about $\qty{1}{°}$ across, twice the size of the full Moon. They are sound waves in the hot gas, frozen at the moment it turned clear. The height and place of each peak depend on how much ordinary matter, dark matter and dark energy the universe holds. From this curve the Planck team found the age of the universe, 13.8 billion years, and its make-up [@planck2020]. The later sections of this chapter use those numbers.
+The ripples have a favourite size. @fig:bbg-power splits the map into patterns of different angular size, and plots how strong each one is. The strongest patterns are about $\qty{1}{\degree}$ across, twice the size of the full Moon. They are sound waves in the hot gas, frozen at the moment it turned clear. The height and place of each peak depend on how much ordinary matter, dark matter and dark energy the universe holds. From this curve the Planck team found the age of the universe, 13.8 billion years, and its make-up [@planck2020]. The later sections of this chapter use those numbers.
 
 ::: figure fig:bbg-power {fig=a1-12-power width=1}
 The power spectrum of the temperature of the background, measured by Planck in 83 bins, and the model that fits it best [@planck2020v]. The first peak, at $\ell \approx 220$, comes from spots about $\qty{1}{\degree}$ across. Credit: ESA and the Planck Collaboration, CC BY-NC 3.0 IGO.

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/12-big-bang/summary.md
-source_hash: 1c877323
+source_hash: 9229c708
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -16,9 +16,9 @@ reviewed_by: ""
 - Quá khứ nóng. Nhiệt độ của bức xạ vật đen giảm theo $T = T_0/a = T_0 (1 + z)$, và phổ giữ nguyên hình dạng (@eq:bbg-temperature, @fig:bbg-box). Ở $z = 1100$ bức xạ phông ở khoảng $\qty{3000}{K}$ (@ex:bbg-z1100).
 - Vật chất và bức xạ. Vật chất loãng ra theo $1/a^3$ còn bức xạ theo $1/a^4$ (@eq:bbg-density-ratio). Bức xạ thống trị trước $z \approx 3400$ (@fig:bbg-density-a). Một giây sau lúc khởi đầu nhiệt độ vào khoảng $\qty{1e10}{K}$ (@fig:bbg-temp-time).
 - Tái hợp. Với 1,6 tỉ photon cho mỗi nguyên tử, hiđrô vẫn bị ion hóa cho đến khoảng $\qty{3000}{K}$ (@fig:bbg-recombination). Rồi nó tạo thành nguyên tử, ở $z \approx 1090$, 370 000 năm sau lúc khởi đầu, và vũ trụ trở nên trong suốt. Ánh sáng của nó đến với ta từ bề mặt tán xạ cuối cùng (@fig:bbg-last-scattering).
-- CMB. Penzias và Wilson tìm thấy bức xạ phông vi sóng vũ trụ năm 1965, dưới dạng phần dư $\qty{3.5}{K}$ từ mọi hướng (@fig:bbg-horn). FIRAS trên COBE tìm thấy một vật đen ở $\qty{2.725}{K}$, với các điểm lệch khỏi đường cong Planck chưa đến một phần 10 000 giá trị đỉnh của nó (@fig:bbg-firas). Đỉnh của nó nằm ở $\qty{1.06}{mm}$ (@ex:bbg-peak), và nó chứa 411 photon trong mỗi xentimét khối (@eq:bbg-photon-density, @ex:bbg-photons).
+- CMB. Penzias và Wilson tìm thấy bức xạ phông vi sóng vũ trụ năm 1965, dưới dạng phần dư $\qty{3.5}{K}$ từ mọi hướng (@fig:bbg-horn). FIRAS trên COBE tìm thấy một vật đen ở $\qty{2.725}{K}$ (@fig:bbg-firas). Trừ điểm cuối, các điểm của nó lệch khỏi đường cong Planck trung bình chưa đến một phần 10 000 giá trị đỉnh. Đỉnh của nó nằm ở $\qty{1.06}{mm}$ (@ex:bbg-peak), và nó chứa khoảng 410 photon trong mỗi xentimét khối (@eq:bbg-photon-density, @ex:bbg-photons).
 - Lưỡng cực. Chuyển động của ta làm một nửa bầu trời ấm hơn $\qty{3.36}{mK}$ (@eq:bbg-dipole, @fig:bbg-dipole), nên ta chuyển động với $\qty{370}{km/s}$ qua bức xạ phông (@ex:bbg-dipole).
-- Những gợn sóng. Sau khi bỏ lưỡng cực, CMB đồng đều đến một phần 100 000. Những gợn sóng của nó, được COBE, WMAP và Planck lập bản đồ (@fig:bbg-maps), là hạt giống của các thiên hà. Kích thước mạnh nhất của chúng, khoảng $\qty{1}{°}$, cùng phần còn lại của phổ cho biết tuổi và thành phần của vũ trụ (@fig:bbg-power).
+- Những gợn sóng. Sau khi bỏ lưỡng cực, CMB đồng đều đến một phần 100 000. Những gợn sóng của nó, được COBE, WMAP và Planck lập bản đồ (@fig:bbg-maps), là hạt giống của các thiên hà. Kích thước mạnh nhất của chúng, khoảng $\qty{1}{\degree}$, cùng phần còn lại của phổ cho biết tuổi và thành phần của vũ trụ (@fig:bbg-power).
 
 | Đại lượng | Ký hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |

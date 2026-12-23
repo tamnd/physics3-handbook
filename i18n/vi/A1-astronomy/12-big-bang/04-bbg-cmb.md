@@ -1,7 +1,7 @@
 ---
 title: Bức xạ phông vi sóng vũ trụ
 source: content/A1-astronomy/12-big-bang/04-bbg-cmb.md
-source_hash: 74f2aaa0
+source_hash: 6cf90149
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -16,11 +16,11 @@ Năm 1964 Arno Penzias và Robert Wilson là các nhà thiên văn vô tuyến �
 Ăng-ten loa của Bell Labs ở Holmdel, New Jersey, mà Penzias và Wilson đã dùng để phát hiện bức xạ phông vào các năm 1964 và 1965. Hình được vẽ theo tỉ lệ từ các kích thước đã công bố [@crawford1961].
 :::
 
-Họ thấy thừa khoảng $\qty{3.5}{K}$ so với mức họ giải thích được. Họ kiểm tra máy thu và ăng-ten, và họ đuổi một đôi chim bồ câu cùng đống chất bẩn mà chúng để lại trong loa. Nhiễu thừa vẫn còn. Nó như nhau theo mọi hướng, ngày cũng như đêm, và từ tháng 7 năm 1964 đến tháng 4 năm 1965 [@penzias1965].
+Họ thấy thừa khoảng $\qty{3.5}{K}$ so với mức họ giải thích được. Họ kiểm tra máy thu và ăng-ten, và họ đuổi một đôi chim bồ câu cùng đống chất bẩn mà chúng để lại trong loa. Nhiễu thừa vẫn còn, như nhau theo mọi hướng, ngày cũng như đêm, và từ tháng 7 năm 1964 đến tháng 4 năm 1965 [@penzias1965].
 
 Cách đó năm mươi kilômét, ở Princeton, Robert Dicke và nhóm của ông đang chế tạo một ăng-ten nhỏ để tìm đúng tín hiệu này. Họ đã tính ra rằng một vũ trụ sơ khai nóng phải để lại một ánh sáng mờ vài kelvin. Khi nghe về kết quả ở Holmdel, họ giải thích nó trong một bài báo ở cùng số tạp chí [@dicke1965]. Penzias và Wilson cùng nhận giải Nobel Vật lí năm 1978.
 
-Ý tưởng này còn cũ hơn thế. Năm 1948 Ralph Alpher và Robert Herman đã theo bức xạ của vũ trụ sơ khai nóng cho đến ngày nay. Họ tìm được "khoảng 5 K" [@alpher1948]. Bài báo của họ phần lớn bị lãng quên, và không ai tìm kiếm ánh sáng ấy.
+Ý tưởng này còn cũ hơn thế: năm 1948 Ralph Alpher và Robert Herman đã theo bức xạ của vũ trụ sơ khai nóng cho đến ngày nay. Họ tìm được "khoảng 5 K" [@alpher1948], nhưng bài báo của họ phần lớn bị lãng quên, và không ai tìm kiếm ánh sáng ấy.
 
 Ánh sáng này là **bức xạ phông vi sóng vũ trụ**, thường viết tắt là CMB. Đó là ánh sáng của bề mặt tán xạ cuối cùng, bị kéo giãn 1100 lần kể từ khi nó lên đường. Mắt bạn không thấy được nó, nhưng lớp tuyết của một chiếc ti vi đời cũ bắt được một chút.
 
@@ -28,7 +28,7 @@ Cách đó năm mươi kilômét, ở Princeton, Robert Dicke và nhóm của ô
 
 Ánh sáng ấy có phải là bức xạ vật đen, như một quá khứ nóng đòi hỏi? Một điểm ở một bước sóng không thể trả lời. Đỉnh của một vật 3 K nằm gần $\qty{1}{mm}$, nơi không khí hấp thụ mạnh, nên câu trả lời phải đến từ không gian. Năm 1989 NASA phóng vệ tinh Cosmic Background Explorer, COBE. Thiết bị FIRAS của nó so sánh bầu trời, từng bước sóng một, với một vật đen bên trong thiết bị có nhiệt độ điều chỉnh được.
 
-Chín phút dữ liệu là đủ. Tháng 1 năm 1990 John Mather trình bày phổ đầu tiên trước một hội nghị các nhà thiên văn [@mather1990]. Các điểm nằm trên một đường cong Planck, và cả phòng đứng dậy vỗ tay. @fig:bbg-firas cho thấy kết quả cuối cùng của cả sứ mệnh: 43 điểm từ $\qty{68}{GHz}$ đến $\qty{640}{GHz}$ [@fixsen1996]. Các thanh sai số nhỏ đến mức phải vẽ to gấp 100 lần mới thấy được. Tính trung bình, các điểm lệch khỏi đường cong Planck chưa đến một phần 10 000 giá trị đỉnh của nó. Không có phổ nào khác trong tự nhiên gần với vật đen đến thế.
+Chín phút dữ liệu là đủ, và tháng 1 năm 1990 John Mather trình bày phổ đầu tiên trước một hội nghị các nhà thiên văn [@mather1990]. Các điểm nằm trên một đường cong Planck, và cả phòng đứng dậy vỗ tay. @fig:bbg-firas cho thấy kết quả cuối cùng của cả sứ mệnh: 43 điểm từ $\qty{68}{GHz}$ đến $\qty{640}{GHz}$ [@fixsen1996]. Các thanh sai số nhỏ đến mức dù vẽ to gấp 100 lần, phần lớn vẫn khuất sau các chấm. Trừ điểm cuối, tính trung bình các điểm lệch khỏi đường cong Planck chưa đến một phần 10 000 giá trị đỉnh của nó. Không có phổ nào khác trong tự nhiên gần với vật đen đến thế.
 
 ::: figure fig:bbg-firas {fig=a1-12-firas width=1}
 Phổ do FIRAS trên COBE đo được [@fixsen1996] và phổ của vật đen ở $\qty{2.725}{K}$. Trừ điểm cuối, các điểm lệch khỏi đường cong trung bình chưa tới một phần 10 000 của đỉnh. Dữ liệu: NASA LAMBDA.
@@ -52,8 +52,8 @@ photon trong mỗi đơn vị thể tích, với $\zeta(3) = 1.202$ là một s�
 Có bao nhiêu photon của CMB trong mỗi xentimét khối quanh bạn?
 
 Trước hết, $k_\mathrm{B} T/(\hbar c) = (\qty{1.3806e-23}{J/K} \times \qty{2.7255}{K})/(\qty{1.0546e-34}{J.s} \times \qty{2.9979e8}{m/s}) = \qty{1190}{m^{-1}}$. Theo @eq:bbg-photon-density,
-$$ n_\gamma = \frac{2 \times 1.202}{\pi^2} \times (\qty{1190}{m^{-1}})^3 = \qty{4.11e8}{m^{-3}} = \qty{411}{cm^{-3}} . $$
-Khoảng 411 photon từ vũ trụ sơ khai lấp đầy mỗi xentimét khối, trong căn phòng này cũng như trong không gian. Vật chất thường trung bình chỉ có khoảng một proton trong mỗi bốn mét khối, nên có khoảng 1,6 tỉ photon cho mỗi proton.
+$$ n_\gamma = \frac{2 \times 1.202}{\pi^2} \times (\qty{1190}{m^{-1}})^3 = \qty{4.10e8}{m^{-3}} = \qty{410}{cm^{-3}} . $$
+Khoảng 410 photon từ vũ trụ sơ khai lấp đầy mỗi xentimét khối, trong căn phòng này cũng như trong không gian. Vật chất thường trung bình chỉ có khoảng một proton trong mỗi bốn mét khối, nên có khoảng 1,6 tỉ photon cho mỗi proton.
 :::
 
 ## Lưỡng cực: chuyển động của chính ta
@@ -85,7 +85,7 @@ Toàn bầu trời và một mảng rộng $\qty{20}{\degree}$, như COBE, WMAP 
 
 Những gợn sóng không phải là nhiễu. Chúng cho thấy chỗ nào chất khí đặc hơn một chút và chỗ nào loãng hơn một chút, 370 000 năm sau lúc khởi đầu. Những chỗ đặc hơn về sau kéo thêm vật chất bằng lực hấp dẫn của chúng, và lớn lên thành các thiên hà và các đám thiên hà ngày nay. Mather và George Smoot, những người phụ trách hai thiết bị của COBE, cùng nhận giải Nobel Vật lí năm 2006.
 
-Những gợn sóng có một kích thước ưa thích. @fig:bbg-power tách bản đồ thành những kiểu mẫu có kích thước góc khác nhau, và vẽ độ mạnh của mỗi kiểu mẫu. Những kiểu mẫu mạnh nhất rộng khoảng $\qty{1}{°}$, gấp đôi kích thước Mặt Trăng tròn. Chúng là những sóng âm trong chất khí nóng, đóng băng lại ở lúc chất khí trở nên trong suốt. Độ cao và vị trí của mỗi đỉnh phụ thuộc vào lượng vật chất thường, vật chất tối và năng lượng tối mà vũ trụ chứa. Từ đường cong này nhóm Planck tìm ra tuổi của vũ trụ, 13,8 tỉ năm, và thành phần của nó [@planck2020]. Các mục sau của chương này dùng những con số ấy.
+Những gợn sóng có một kích thước ưa thích. @fig:bbg-power tách bản đồ thành những kiểu mẫu có kích thước góc khác nhau, và vẽ độ mạnh của mỗi kiểu mẫu. Những kiểu mẫu mạnh nhất rộng khoảng $\qty{1}{\degree}$, gấp đôi kích thước Mặt Trăng tròn. Chúng là những sóng âm trong chất khí nóng, đóng băng lại ở lúc chất khí trở nên trong suốt. Độ cao và vị trí của mỗi đỉnh phụ thuộc vào lượng vật chất thường, vật chất tối và năng lượng tối mà vũ trụ chứa. Từ đường cong này nhóm Planck tìm ra tuổi của vũ trụ, 13,8 tỉ năm, và thành phần của nó [@planck2020]. Các mục sau của chương này dùng những con số ấy.
 
 ::: figure fig:bbg-power {fig=a1-12-power width=1}
 Phổ công suất của nhiệt độ bức xạ phông do Planck đo theo 83 khoảng, và mô hình khớp nhất [@planck2020v]. Đỉnh thứ nhất, ở $\ell \approx 220$, ứng với các đốm rộng khoảng $\qty{1}{\degree}$. Nguồn: ESA và Nhóm Hợp tác Planck, CC BY-NC 3.0 IGO.

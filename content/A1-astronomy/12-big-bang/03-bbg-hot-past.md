@@ -14,7 +14,7 @@ where $T_0$ is the temperature today, at $a = 1$.
 Thermal radiation in a growing box. When every wavelength doubles, a spectrum at $\qty{3000}{K}$ becomes a spectrum at $\qty{1500}{K}$. It has the same shape, moved to the right and 16 times lower.
 :::
 
-But is the light in the grown box still a black body? Count the photons. The box keeps all its photons while its volume grows as $a^3$, so the number in each cubic metre falls as $1/a^3$. Each photon has the energy $hc/\lambda$ (@eq:spc-photon-energy), which falls as $1/a$. The energy in each cubic metre then falls as $1/a^4$. A black body holds the energy $4\sigma T^4/c$ in each cubic metre, and with $T \propto 1/a$ that falls as $1/a^4$ too. The two agree in every band of wavelength, not only in total. So the stretched spectrum is again a Planck curve, at the lower temperature $T_0/a$, which keeps its shape and slides toward long waves.
+But is the light in the grown box still a black body? Count the photons: the box keeps all its photons while its volume grows as $a^3$, so the number in each cubic metre falls as $1/a^3$. Each photon has the energy $hc/\lambda$ (@eq:spc-photon-energy), which falls as $1/a$. The energy in each cubic metre then falls as $1/a^4$. A black body holds the energy $4\sigma T^4/c$ in each cubic metre, and with $T \propto 1/a$ that falls as $1/a^4$ too. The two agree in every band of wavelength, not only in total. So the stretched spectrum is again a Planck curve, at the lower temperature $T_0/a$, which keeps its shape and slides toward long waves.
 
 ## Matter and radiation
 
@@ -56,7 +56,7 @@ When could the atoms hold on to their electrons? A first guess sets $k_\mathrm{B
 The share of the hydrogen that is ionized, from the Saha equation. Half the hydrogen is ionized at $\qty{3760}{K}$. By $\qty{3000}{K}$, at $z \approx 1100$, almost none is, and light travels freely.
 :::
 
-The joining of electrons and protons into atoms is called **recombination**. The name is odd, since they had never been combined before. Recombination happened at $z \approx 1090$, about 370 000 years after the start [@planck2020]. Once the electrons were bound in atoms, the photons stopped scattering, since neutral hydrogen lets through the light of a 3000 K body. The fog cleared. Since then most of those photons have flown on in straight lines, through a universe that is clear.
+The joining of electrons and protons into atoms is called **recombination**. The name is odd, since they had never been combined before. Recombination happened at $z \approx 1090$, about 370 000 years after the start [@planck2020]. Once the electrons were bound in atoms, the photons stopped scattering, since neutral hydrogen lets through the light of a 3000 K body. The fog cleared, and since then most of those photons have flown on in straight lines through a clear universe.
 
 ## The surface of last scattering
 

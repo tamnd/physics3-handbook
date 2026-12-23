@@ -37,7 +37,7 @@ title: Solutions
 1. Many spectra pass through one point. A black body has a fixed shape over all wavelengths, and to show it one needs many points, mostly near the peak at about $\qty{1}{mm}$.
 2. $T = \qty{2.7255}{K} \times 1091 = \qty{2974}{K}$, so $\lambda_\mathrm{max} = \qty{2.898e-3}{m.K}/\qty{2974}{K} = \qty{974}{nm}$, in the near infrared.
 3. $n_\gamma$ grows as $(1 + z)^3 = 1000$, so $\qty{4.11e5}{cm^{-3}}$.
-4. $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times 600/2.998 \times 10^{5} = \qty{5.45}{mK}$.
+4. $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times \frac{600}{2.998 \times 10^{5}} = \qty{5.45}{mK}$.
 :::
 
 ## Problems
@@ -83,11 +83,11 @@ title: Solutions
 :::
 
 ::: answer exr:bbg-box-energy
-(a) $\qty{2.73}{K}$. (b) $\qty{0.0613}{J/m^3}$ and $\qty{4.19e-14}{J/m^3}$, a ratio of $1.46 \times 10^{12}$. (c) $1.33 \times 10^{9}$, so each photon loses a factor of 1100.
+(a) $\qty{2.73}{K}$. (b) $\qty{0.0612}{J/m^3}$ and $\qty{4.18e-14}{J/m^3}$, a ratio of $1.46 \times 10^{12}$. (c) $1.33 \times 10^{9}$, so each photon loses a factor of 1100.
 :::
 
 ::: solution exr:bbg-box-energy
-(a) $T = \qty{3000}{K}/1100 = \qty{2.73}{K}$, by @eq:bbg-temperature. (b) At the start, $4 \times \qty{5.67e-8}{W/(m^2 K^4)} \times (\qty{3000}{K})^4 / \qty{3.00e8}{m/s} = \qty{0.0613}{J/m^3}$. At the end, $\qty{4.19e-14}{J/m^3}$. The ratio is $1100^4 = 1.46 \times 10^{12}$. (c) The volume grows as $1100^3 = 1.33 \times 10^{9}$, so the number of photons in each cubic metre falls by that factor. The energy per cubic metre falls by $1100^4$, so the energy of each photon falls by $1100^4/1100^3 = 1100$, as its wavelength stretches.
+(a) $T = \qty{3000}{K}/1100 = \qty{2.73}{K}$, by @eq:bbg-temperature. (b) At the start, $4 \times \qty{5.67e-8}{W/(m^2 K^4)} \times (\qty{3000}{K})^4 / \qty{3.00e8}{m/s} = \qty{0.0612}{J/m^3}$. At the end, $\qty{4.18e-14}{J/m^3}$. The ratio is $1100^4 = 1.46 \times 10^{12}$. (c) The volume grows as $1100^3 = 1.33 \times 10^{9}$, so the number of photons in each cubic metre falls by that factor. The energy per cubic metre falls by $1100^4$, so the energy of each photon falls by $1100^4/1100^3 = 1100$, as its wavelength stretches.
 :::
 
 ::: answer exr:bbg-equality
@@ -119,5 +119,5 @@ title: Solutions
 :::
 
 ::: solution exr:bbg-dipole-year
-(a) $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times 29.8/2.998 \times 10^{5} = \qty{2.7e-4}{K} = \qty{0.27}{mK}$. (b) The velocity of the Earth adds to the velocity of the Sun, $\qty{370}{km/s}$. When the Earth moves along with the Sun, the dipole grows. Half a year later the Earth moves the other way, and the dipole shrinks. The change is up to $\qty{0.27}{mK}$, less where the orbit is tilted to the direction of the dipole. (c) The size and timing of the change follow from the orbit of the Earth, which is known to great accuracy. If the instrument finds them, its scale of temperature is right.
+(a) $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times \frac{29.8}{2.998 \times 10^{5}} = \qty{2.7e-4}{K} = \qty{0.27}{mK}$. (b) The velocity of the Earth adds to the velocity of the Sun, $\qty{370}{km/s}$. When the Earth moves along with the Sun, the dipole grows. Half a year later the Earth moves the other way, and the dipole shrinks. The change is up to $\qty{0.27}{mK}$, less where the orbit is tilted to the direction of the dipole. (c) The size and timing of the change follow from the orbit of the Earth, which is known to great accuracy. If the instrument finds them, its scale of temperature is right.
 :::

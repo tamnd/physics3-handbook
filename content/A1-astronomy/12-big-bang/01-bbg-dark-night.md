@@ -6,7 +6,7 @@ The darkness of the night looks like the dullest fact in astronomy, yet it sets 
 
 ## The paradox
 
-The puzzle is old. Kepler used it in 1610 to argue that the stars do not go on forever. Halley and de Chéseaux took it up in the 1700s [@harrison1987]. It carries the name of Wilhelm Olbers, a doctor and astronomer in Bremen, who wrote on it in 1823 [@olbers1823].
+The puzzle is old: Kepler used it in 1610 to argue that the stars do not go on forever. Halley and de Chéseaux took it up in the 1700s [@harrison1987]. It carries the name of Wilhelm Olbers, a doctor and astronomer in Bremen, who wrote on it in 1823 [@olbers1823].
 
 The argument rests on four assumptions. Space goes on without end, and stars fill it evenly on average, as trees fill a forest. The stars have shone forever, and on average they stand still. Now look in any direction. Your line of sight runs on until it meets the surface of a star. In a forest, in the same way, every line of sight ends on a trunk (@fig:bbg-forest). So every point of the sky looks like the surface of a star. The night sky should be as bright as the face of the Sun. This clash between a simple argument and the dark sky is **Olbers's paradox**.
 
@@ -37,8 +37,8 @@ before it meets a star. This is the mean free path, the same quantity as for a m
 ::: example ex:bbg-covered (The covered sky)
 Spread the stars of all the galaxies evenly through space. As a rough mean, take one star like the Sun in each cube $\qty{4000}{ly}$ on a side. Suppose the stars have shone for 10 billion years. What fraction of the sky do they cover?
 
-The density is $n = 1/(\qty{4000}{ly})^3 = \qty{1.6e-11}{ly^{-3}}$. The Sun has the radius $\qty{6.96e8}{m} = \qty{7.35e-8}{ly}$, so $\sigma = \pi R_\star^2 = \qty{1.70e-14}{ly^2}$. By @eq:bbg-mean-free-path,
-$$ \lambda = \frac{1}{n \sigma} = \frac{1}{\qty{1.6e-11}{ly^{-3}} \times \qty{1.70e-14}{ly^2}} = \qty{3.8e24}{ly} . $$
+The density is $n = 1/(\qty{4000}{ly})^3 = \qty{1.56e-11}{ly^{-3}}$. The Sun has the radius $\qty{6.96e8}{m} = \qty{7.35e-8}{ly}$, so $\sigma = \pi R_\star^2 = \qty{1.70e-14}{ly^2}$. By @eq:bbg-mean-free-path,
+$$ \lambda = \frac{1}{n \sigma} = \frac{1}{\qty{1.56e-11}{ly^{-3}} \times \qty{1.70e-14}{ly^2}} = \qty{3.8e24}{ly} . $$
 In 10 billion years, light can reach us from at most $\qty{1.0e10}{ly}$ away. So the stars cover the fraction
 $$ f = \frac{R}{\lambda} = \frac{\qty{1.0e10}{ly}}{\qty{3.8e24}{ly}} = 2.6 \times 10^{-15} $$
 of the sky. To cover it, light would need to come from 400 million million times farther than it has had time to travel.

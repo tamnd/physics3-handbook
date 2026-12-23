@@ -1,7 +1,7 @@
 ---
 title: Một quá khứ nóng
 source: content/A1-astronomy/12-big-bang/03-bbg-hot-past.md
-source_hash: 78e4c417
+source_hash: d6879233
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ với $T_0$ là nhiệt độ ngày nay, ở $a = 1$.
 Bức xạ nhiệt trong một hộp đang giãn nở. Khi mọi bước sóng tăng gấp đôi, phổ ở $\qty{3000}{K}$ trở thành phổ ở $\qty{1500}{K}$. Nó có cùng hình dạng, dịch sang phải và thấp hơn 16 lần.
 :::
 
-Nhưng ánh sáng trong chiếc hộp đã lớn có còn là bức xạ vật đen không? Hãy đếm các photon. Chiếc hộp giữ mọi photon của nó trong khi thể tích tăng theo $a^3$, nên số photon trong mỗi mét khối giảm theo $1/a^3$. Mỗi photon có năng lượng $hc/\lambda$ (@eq:spc-photon-energy), giảm theo $1/a$. Khi đó năng lượng trong mỗi mét khối giảm theo $1/a^4$. Một vật đen chứa năng lượng $4\sigma T^4/c$ trong mỗi mét khối, và với $T \propto 1/a$ năng lượng đó cũng giảm theo $1/a^4$. Hai điều khớp nhau trong từng dải bước sóng, không chỉ trong tổng. Vậy phổ bị kéo giãn lại là một đường cong Planck, ở nhiệt độ thấp hơn $T_0/a$, giữ nguyên hình dạng và trượt về phía sóng dài.
+Nhưng ánh sáng trong chiếc hộp đã lớn có còn là bức xạ vật đen không? Hãy đếm các photon: chiếc hộp giữ mọi photon của nó trong khi thể tích tăng theo $a^3$, nên số photon trong mỗi mét khối giảm theo $1/a^3$. Mỗi photon có năng lượng $hc/\lambda$ (@eq:spc-photon-energy), giảm theo $1/a$. Khi đó năng lượng trong mỗi mét khối giảm theo $1/a^4$. Một vật đen chứa năng lượng $4\sigma T^4/c$ trong mỗi mét khối, và với $T \propto 1/a$ năng lượng đó cũng giảm theo $1/a^4$. Hai điều khớp nhau trong từng dải bước sóng, không chỉ trong tổng. Vậy phổ bị kéo giãn lại là một đường cong Planck, ở nhiệt độ thấp hơn $T_0/a$, giữ nguyên hình dạng và trượt về phía sóng dài.
 
 ## Vật chất và bức xạ
 
@@ -60,7 +60,7 @@ Khi nào các nguyên tử giữ được electron của chúng? Một phỏng �
 Tỉ lệ hiđrô bị ion hóa, theo phương trình Saha. Một nửa lượng hiđrô bị ion hóa ở $\qty{3760}{K}$. Đến $\qty{3000}{K}$, ở $z \approx 1100$, gần như không còn, và ánh sáng đi tự do.
 :::
 
-Sự kết hợp của electron và proton thành nguyên tử được gọi là **tái hợp**. Cái tên thật lạ, vì trước đó chúng chưa từng kết hợp. Sự tái hợp xảy ra ở $z \approx 1090$, khoảng 370 000 năm sau lúc khởi đầu [@planck2020]. Khi các electron đã bị liên kết trong nguyên tử, các photon ngừng tán xạ, vì hiđrô trung hòa để ánh sáng của một vật 3000 K đi qua. Màn sương tan. Từ đó phần lớn các photon ấy đã bay tiếp theo đường thẳng, qua một vũ trụ trong suốt.
+Sự kết hợp của electron và proton thành nguyên tử được gọi là **tái hợp**. Cái tên thật lạ, vì trước đó chúng chưa từng kết hợp. Sự tái hợp xảy ra ở $z \approx 1090$, khoảng 370 000 năm sau lúc khởi đầu [@planck2020]. Khi các electron đã bị liên kết trong nguyên tử, các photon ngừng tán xạ, vì hiđrô trung hòa để ánh sáng của một vật 3000 K đi qua. Màn sương tan, và từ đó phần lớn các photon ấy đã bay tiếp theo đường thẳng qua một vũ trụ trong suốt.
 
 ## Bề mặt tán xạ cuối cùng
 

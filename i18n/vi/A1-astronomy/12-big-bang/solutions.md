@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/12-big-bang/solutions.md
-source_hash: 4ee4c580
+source_hash: 4b0fc7f4
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ reviewed_by: ""
 1. Nhiều phổ đi qua cùng một điểm. Một vật đen có hình dạng cố định trên mọi bước sóng, và để cho thấy điều đó cần nhiều điểm, phần lớn ở gần đỉnh, khoảng $\qty{1}{mm}$.
 2. $T = \qty{2.7255}{K} \times 1091 = \qty{2974}{K}$, nên $\lambda_\mathrm{max} = \qty{2.898e-3}{m.K}/\qty{2974}{K} = \qty{974}{nm}$, trong vùng hồng ngoại gần.
 3. $n_\gamma$ tăng theo $(1 + z)^3 = 1000$, nên bằng $\qty{4.11e5}{cm^{-3}}$.
-4. $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times 600/2.998 \times 10^{5} = \qty{5.45}{mK}$.
+4. $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times \frac{600}{2.998 \times 10^{5}} = \qty{5.45}{mK}$.
 :::
 
 ## Bài tập
@@ -87,11 +87,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:bbg-box-energy
-(a) $\qty{2.73}{K}$. (b) $\qty{0.0613}{J/m^3}$ và $\qty{4.19e-14}{J/m^3}$, tỉ số $1.46 \times 10^{12}$. (c) $1.33 \times 10^{9}$, nên mỗi photon mất 1100 lần năng lượng.
+(a) $\qty{2.73}{K}$. (b) $\qty{0.0612}{J/m^3}$ và $\qty{4.18e-14}{J/m^3}$, tỉ số $1.46 \times 10^{12}$. (c) $1.33 \times 10^{9}$, nên mỗi photon mất 1100 lần năng lượng.
 :::
 
 ::: solution exr:bbg-box-energy
-(a) $T = \qty{3000}{K}/1100 = \qty{2.73}{K}$, theo @eq:bbg-temperature. (b) Lúc đầu, $4 \times \qty{5.67e-8}{W/(m^2 K^4)} \times (\qty{3000}{K})^4 / \qty{3.00e8}{m/s} = \qty{0.0613}{J/m^3}$. Lúc cuối, $\qty{4.19e-14}{J/m^3}$. Tỉ số là $1100^4 = 1.46 \times 10^{12}$. (c) Thể tích tăng $1100^3 = 1.33 \times 10^{9}$ lần, nên số photon trong mỗi mét khối giảm chừng ấy lần. Năng lượng mỗi mét khối giảm $1100^4$ lần, nên năng lượng của mỗi photon giảm $1100^4/1100^3 = 1100$ lần, khi bước sóng của nó bị kéo giãn.
+(a) $T = \qty{3000}{K}/1100 = \qty{2.73}{K}$, theo @eq:bbg-temperature. (b) Lúc đầu, $4 \times \qty{5.67e-8}{W/(m^2 K^4)} \times (\qty{3000}{K})^4 / \qty{3.00e8}{m/s} = \qty{0.0612}{J/m^3}$. Lúc cuối, $\qty{4.18e-14}{J/m^3}$. Tỉ số là $1100^4 = 1.46 \times 10^{12}$. (c) Thể tích tăng $1100^3 = 1.33 \times 10^{9}$ lần, nên số photon trong mỗi mét khối giảm chừng ấy lần. Năng lượng mỗi mét khối giảm $1100^4$ lần, nên năng lượng của mỗi photon giảm $1100^4/1100^3 = 1100$ lần, khi bước sóng của nó bị kéo giãn.
 :::
 
 ::: answer exr:bbg-equality
@@ -123,5 +123,5 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bbg-dipole-year
-(a) $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times 29.8/2.998 \times 10^{5} = \qty{2.7e-4}{K} = \qty{0.27}{mK}$. (b) Vận tốc của Trái Đất cộng vào vận tốc của Mặt Trời, $\qty{370}{km/s}$. Khi Trái Đất chuyển động cùng chiều với Mặt Trời, lưỡng cực lớn lên. Nửa năm sau Trái Đất chuyển động theo chiều ngược lại, và lưỡng cực nhỏ đi. Sự thay đổi tối đa là $\qty{0.27}{mK}$, ít hơn khi quỹ đạo nghiêng so với hướng của lưỡng cực. (c) Độ lớn và thời điểm của sự thay đổi suy ra từ quỹ đạo của Trái Đất, vốn được biết rất chính xác. Nếu thiết bị tìm thấy chúng, thang nhiệt độ của nó là đúng.
+(a) $\Delta T = T_0\, v/c = \qty{2.7255}{K} \times \frac{29.8}{2.998 \times 10^{5}} = \qty{2.7e-4}{K} = \qty{0.27}{mK}$. (b) Vận tốc của Trái Đất cộng vào vận tốc của Mặt Trời, $\qty{370}{km/s}$. Khi Trái Đất chuyển động cùng chiều với Mặt Trời, lưỡng cực lớn lên. Nửa năm sau Trái Đất chuyển động theo chiều ngược lại, và lưỡng cực nhỏ đi. Sự thay đổi tối đa là $\qty{0.27}{mK}$, ít hơn khi quỹ đạo nghiêng so với hướng của lưỡng cực. (c) Độ lớn và thời điểm của sự thay đổi suy ra từ quỹ đạo của Trái Đất, vốn được biết rất chính xác. Nếu thiết bị tìm thấy chúng, thang nhiệt độ của nó là đúng.
 :::
