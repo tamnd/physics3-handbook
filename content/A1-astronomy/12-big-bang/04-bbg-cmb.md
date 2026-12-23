@@ -6,7 +6,7 @@ A hot past is a bold claim, and a claim about the past needs a witness from the 
 
 ## A hiss from every direction
 
-In 1964 Arno Penzias and Robert Wilson were radio astronomers at Bell Laboratories. They had the use of a large horn antenna at Holmdel, New Jersey, built to receive signals bounced off satellites (@fig:bbg-horn). They wanted to measure the faint radio glow of the Milky Way at $\qty{4080}{MHz}$, a wavelength of $\qty{7.35}{cm}$. Radio astronomers give the power that an antenna receives as a temperature, the temperature of a black body that would send the same power.
+In 1964 Arno Penzias and Robert Wilson were radio astronomers at Bell Laboratories. They had the use of a large horn antenna at Holmdel, New Jersey, built to receive signals bounced off satellites (@fig:bbg-horn). They planned to study the faint radio glow of the Milky Way. First they measured the noise of the whole system at $\qty{4080}{MHz}$, a wavelength of $\qty{7.35}{cm}$, where that glow should be tiny. Radio astronomers give the power that an antenna receives as a temperature, the temperature of a black body that would send the same power.
 
 ::: figure fig:bbg-horn {fig=a1-12-horn width=0.8}
 CAPTION.

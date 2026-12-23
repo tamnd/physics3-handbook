@@ -958,17 +958,17 @@
 - id: big-bang-nucleosynthesis
   term:
     en: Big Bang nucleosynthesis
-  home: A1/12-big-bang
+  home: A1/12-big-bang/05-bbg-light-elements
   prerequisites: [big-bang, nuclear-fusion]
 - id: accelerating-expansion
   term:
     en: accelerating expansion
-  home: A1/12-big-bang
+  home: A1/12-big-bang/06-bbg-age-and-fate
   prerequisites: [scale-factor, type-ia-supernova]
 - id: dark-energy
   term:
     en: dark energy
-  home: A1/12-big-bang
+  home: A1/12-big-bang/06-bbg-age-and-fate
   prerequisites: [accelerating-expansion]
 - id: exoplanet
   term:

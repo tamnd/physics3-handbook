@@ -3,7 +3,7 @@ title: Summary
 ---
 
 - The dark night. In a universe without end, filled with stars that have always shone, every line of sight would end on a star (@fig:bbg-forest). This is Olbers's paradox. Each shell of stars gives the same flux, $n L \Delta r$ (@eq:bbg-shell-flux), so the sum grows until the stars cover the sky.
-- The way out. A line of sight runs $\lambda = 1/(n\sigma)$ before it meets a star (@eq:bbg-mean-free-path). For the stars of the universe, $\lambda$ is about $\qty{4e24}{ly}$, and in 10 billion years light comes from only $\qty{1e10}{ly}$. So the stars cover about $\num{3e-15}$ of the sky (@ex:bbg-covered). The night is dark because the universe has a finite age, as Poe guessed and Kelvin showed.
+- The way out. A line of sight runs $\lambda = 1/(n\sigma)$ before it meets a star (@eq:bbg-mean-free-path). For the stars of the universe, $\lambda$ is about $\qty{4e24}{ly}$, and in 10 billion years light comes from only $\qty{1e10}{ly}$. So the stars cover about $3 \times 10^{-15}$ of the sky (@ex:bbg-covered). The night is dark because the universe has a finite age, as Poe guessed and Kelvin showed.
 - The scale factor. Distances between far galaxies grow as $d = a(t)\, d_0$, with $a = 1$ today (@eq:bbg-scale, @fig:bbg-scale-factor). Galaxies and atoms do not grow.
 - The Hubble law. The rate of growth gives $v = H d$ with $H = \dot a/a$ (@eq:bbg-hubble-parameter). Every galaxy sees the same law, so there is no centre and no edge (@fig:bbg-grid). The balloon is an analogy only for its surface (@fig:bbg-balloon).
 - The cosmological redshift. Waves stretch with space, so $1 + z = 1/a$ (@eq:bbg-redshift, @fig:bbg-stretch). Light from $z = 1$ left when the universe was half its size (@ex:bbg-half-size).

@@ -21,14 +21,22 @@ A sky covered with stars like the Sun would fill space with the radiation of a b
 ## Expanding space
 
 ::: exercise exr:bbg-grid-speeds (The view from any galaxy) {level=1 kind=computation}
-Four galaxies A, B, C and D lie on a line, $\qty{10}{Mpc}$ apart today. In the next 145 million years the scale factor grows by 1 percent. (a) By how much does the distance from A to B grow in that time? And from A to D? (b) Find the speeds of B, C and D seen from A, in km/s. (c) Find the speeds of A, B and D seen from C. (d) Show that both observers find the same Hubble constant, and compare it with $H_0$.
+Four galaxies A, B, C and D lie on a line, $\qty{10}{Mpc}$ apart today. In the next 145 million years the scale factor grows by 1 percent. @fig:bbg-exr-grid shows the line. (a) By how much does the distance from A to B grow in that time? And from A to D? (b) Find the speeds of B, C and D seen from A, in km/s. (c) Find the speeds of A, B and D seen from C. (d) Show that both observers find the same Hubble constant, and compare it with $H_0$.
+:::
+
+::: figure fig:bbg-exr-grid {fig=a1-12-exr-grid width=0.8}
+CAPTION.
 :::
 
 ::: exercise exr:bbg-lyman (A galaxy from the dawn) {level=1 kind=computation}
-The Lyman alpha line of hydrogen has the rest wavelength $\qty{121.6}{nm}$. The James Webb Space Telescope finds it in a galaxy at $\qty{1580}{nm}$. (a) Find the redshift $z$. (b) Find the scale factor when the light left. (c) What was the distance between two far galaxies then, if they are $\qty{1}{Mpc}$ apart today? (d) The galaxy's red line of hydrogen has the rest wavelength $\qty{656.3}{nm}$. Where would it be seen today?
+The Lyman alpha line of hydrogen has the rest wavelength $\qty{121.6}{nm}$. The James Webb Space Telescope finds it in a galaxy at $\qty{1580}{nm}$ (@fig:bbg-exr-lyman). (a) Find the redshift $z$. (b) Find the scale factor when the light left. (c) What was the distance between two far galaxies then, if they are $\qty{1}{Mpc}$ apart today? (d) The galaxy's red line of hydrogen has the rest wavelength $\qty{656.3}{nm}$. Where would it be seen today?
 :::
 
-::: exercise exr:bbg-faster (Faster than light?) {level=2 kind=reasoning}
+::: figure fig:bbg-exr-lyman {fig=a1-12-exr-lyman width=0.8}
+CAPTION.
+:::
+
+::: exercise exr:bbg-faster (Faster than light?) {level=2 kind=computation}
 A galaxy is $\qty{20e9}{ly}$ away today. (a) Find its speed of recession by @eq:bbg-hubble-parameter, as a multiple of $c$. (b) A friend says this breaks relativity. Explain why it does not. (c) Light that it sends out today, toward us, at first gets farther from us. Explain why. (d) We see the galaxy all the same, at $z = 2.6$, by light that left it 11.3 billion years ago. How old was the universe then, and what was the scale factor?
 :::
 
@@ -45,7 +53,11 @@ Today the density of radiation is about 1/3500 of the density of matter. (a) By 
 ## The cosmic microwave background
 
 ::: exercise exr:bbg-penzias (Far out in the tail) {level=2 kind=computation}
-Penzias and Wilson measured at $\lambda = \qty{7.35}{cm}$. (a) Find $hc/(\lambda k_\mathrm{B} T)$ for the CMB at that wavelength. Is it large or small? (b) By @eq:spc-planck, find the ratio of $B_\lambda$ at $\qty{7.35}{cm}$ to $B_\lambda$ at the peak, $\qty{1.063}{mm}$. (c) Why was the signal so weak at 7.35 cm, and why was it found there all the same?
+Penzias and Wilson measured at $\lambda = \qty{7.35}{cm}$, far from the peak (@fig:bbg-exr-penzias). (a) Find $hc/(\lambda k_\mathrm{B} T)$ for the CMB at that wavelength. Is it large or small? (b) By @eq:spc-planck, find the ratio of $B_\lambda$ at $\qty{7.35}{cm}$ to $B_\lambda$ at the peak, $\qty{1.063}{mm}$. (c) Why was the signal so weak at 7.35 cm, and why was it found there all the same?
+:::
+
+::: figure fig:bbg-exr-penzias {fig=a1-12-exr-penzias width=0.8}
+CAPTION.
 :::
 
 ::: exercise exr:bbg-cmb-energy (How much does the background weigh?) {level=2 kind=computation}

@@ -56,7 +56,7 @@ The redshift goes as $1/a$ with no limit. The James Webb Space Telescope sees ga
 
 ## Distances in an expanding universe
 
-How far away is a galaxy at $z = 1$? In a growing universe the question has more than one answer, because the distance changes while the light travels. @ex:bbg-z1 compares three of them. To compute them, one needs $a(t)$, which depends on what the universe holds. The numbers here come from the model that fits the data of the Planck satellite [@planck2020], which returns in @fig:bbg-scale-factor and later in the chapter.
+How far away is a galaxy at $z = 1$? In a growing universe the question has more than one answer, because the distance changes while the light travels. @ex:bbg-z1 compares three of them. To compute them, one needs $a(t)$, which depends on what the universe holds. The numbers here come from the model that fits the data of the Planck satellite [@planck2020]. This model returns in @fig:bbg-scale-factor and later in the chapter.
 
 ::: example ex:bbg-z1 (Three distances to one galaxy)
 A galaxy has $z = 1$. In the Planck model its light left 7.95 billion years ago, when the universe was 5.84 billion years old. How far has the light travelled, how far away was the galaxy then, and how far is it now?
