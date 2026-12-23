@@ -90,7 +90,7 @@ The battery of a phone stores $\qty{15}{W.h}$ and has a mass of 45 g. (a) Find i
 @fig:phe-exr-stairs shows a person of 60 kg who runs up a stair of 20 steps, each 17 cm high, in 6 s. (a) Find the power of the work against gravity. (b) Compare it with @fig:phe-power at 6 s. Give two reasons why the two can differ. (c) Find the power of the food that the run uses.
 :::
 
-::: figure fig:phe-exr-stairs {fig=f1-11-exr-stairs width=0.8}
+::: figure fig:phe-exr-stairs {fig=f1-11-exr-stairs width=1}
 A person runs up a stair of 20 steps, each 17 cm high, in 6 s, for @exr:phe-stairs.
 :::
 

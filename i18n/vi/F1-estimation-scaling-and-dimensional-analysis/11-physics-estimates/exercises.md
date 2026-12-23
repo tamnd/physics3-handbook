@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/exercises.md
-source_hash: "9fd71c75"
+source_hash: "1f631be6"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -94,7 +94,7 @@ Pin của một điện thoại tích $\qty{15}{W.h}$ và có khối lượng 45
 @fig:phe-exr-stairs cho thấy một người 60 kg chạy lên một cầu thang 20 bậc, mỗi bậc cao 17 cm, trong 6 s. (a) Hãy tìm công suất của công chống lại trọng lực. (b) Hãy so sánh nó với @fig:phe-power ở 6 s. Hãy nêu hai lí do vì sao hai giá trị có thể khác nhau. (c) Hãy tìm công suất của thức ăn mà lần chạy này dùng.
 :::
 
-::: figure fig:phe-exr-stairs {fig=f1-11-exr-stairs width=0.8}
+::: figure fig:phe-exr-stairs {fig=f1-11-exr-stairs width=1}
 Một người chạy lên một cầu thang 20 bậc, mỗi bậc cao 17 cm, trong 6 s, cho @exr:phe-stairs.
 :::
 
