@@ -15,18 +15,16 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $S$, $S'$ | the frame of the ground and a frame that moves along its $x$ axis | @sec:gal-transformation |
-| $v$ | the velocity of the frame $S'$ relative to $S$; the speed of the Earth through the ether | @sec:gal-transformation |
-| $x$, $y$, $z$, $t$ | the coordinates of an event in $S$ | @sec:gal-transformation |
-| $x'$, $y'$, $z'$, $t'$ | the coordinates of the same event in $S'$ | @sec:gal-transformation |
-| $u$ | the velocity of a body in $S$ | @sec:gal-transformation |
-| $u'$ | the velocity of the same body in $S'$ | @sec:gal-transformation |
+| $v$ | the velocity of one frame relative to another | @sec:gal-transformation |
+| $x'$ | the position of an event on the $x'$ axis of the frame $S'$ | @sec:gal-transformation |
+| $t'$ | the time of an event in the frame $S'$ | @sec:gal-transformation |
+| $u$ | the velocity of a body | @sec:gal-transformation |
+| $u'$ | the velocity of a body in the frame $S'$ | @sec:gal-transformation |
 | $w$ | the velocity of a body after a collision | @sec:gal-transformation |
 | $c$ | the speed of light in vacuum | @sec:gal-light-speed |
-| $E_y$ | the electric field of a wave, along $y$ | @sec:gal-light-speed |
 | $c_\mathrm{s}$ | the speed of sound in air | @sec:gal-light-speed |
-| $\beta$ | a speed in units of $c$, $v/c$ | @sec:gal-ether-wind |
+| $\beta$ | a speed in units of $c$ | @sec:gal-ether-wind |
 | $L$ | the length of an arm | @sec:gal-ether-wind |
-| $t_\parallel$ | the time of a round trip along the ether wind | @sec:gal-ether-wind |
-| $t_\perp$ | the time of a round trip across the ether wind | @sec:gal-ether-wind |
-| $\lambda$ | the wavelength of light | @sec:gal-ether-wind |
+| $t_\parallel$ | the time of a round trip of light along the ether wind | @sec:gal-ether-wind |
+| $t_\perp$ | the time of a round trip of light across the ether wind | @sec:gal-ether-wind |
+| $\lambda$ | the wavelength | @sec:gal-ether-wind |

@@ -56,7 +56,7 @@ t_\perp = \frac{2L}{\sqrt{c^2 - v^2}} = \frac{2L/c}{\sqrt{1 - \beta^2}} .
 $$ {#eq:gal-t-perp}
 :::
 
-Both times exceed the time $2L/c$ that light would take with no wind, and the trip along the wind takes longest, as for the boats. @fig:gal-arms draws the two paths in the frame of the ether, where the apparatus moves and the light moves at $c$ in every direction. That is how Michelson and Morley drew them in 1887 [@michelson1887].
+Both times exceed the time $2L/c$ that light would take with no wind, and the trip along the wind takes longest, as for the boats. @fig:gal-arms draws the two paths in the frame of the ether, where the apparatus moves and the light moves at $c$ in every direction. Michelson and Morley drew them in the same way in 1887.
 
 ::: figure fig:gal-arms {fig=r1-01-arms width=1 interactive=gal-ether-arms}
 The two arms of the apparatus in the frame of the ether, where the apparatus moves to the right at $v$ and light moves at $c$. The speed is drawn at $v = 0.3c$ to make the effect visible. (a) Along the motion, the far mirror runs away from the light on the way out, and the near end runs toward it on the way back. (b) Across the motion, the light runs on a slant to meet the mirror and on a slant back. The round trip along takes $t_\parallel = (2L/c)/(1 - \beta^2)$, the one across $t_\perp = (2L/c)/\sqrt{1 - \beta^2}$. In the moving figure, set the speed of the ether wind from 0 to $0.6c$ and turn the apparatus; the two times and their difference in periods of the light follow.
@@ -89,7 +89,7 @@ The difference of the two round trips, in units of $2L/c$, against $\beta$, on l
 How small is a difference of one part in $10^8$? An example with the numbers of the experiment of 1887 shows it.
 
 ::: example ex:gal-ether-size (The arms of Michelson and Morley)
-*Problem.* Michelson and Morley folded each arm with mirrors to $L = \qty{11}{m}$ [@michelson1887]. Take $\beta = 10^{-4}$. Find the time of a round trip with no wind, and the difference of @eq:gal-difference. Compare the difference with the period of light of wavelength \qty{550}{nm}.
+*Problem.* Michelson and Morley folded each arm with mirrors to $L = \qty{11}{m}$. Take $\beta = 10^{-4}$. Find the time of a round trip with no wind, and the difference of @eq:gal-difference. Compare the difference with the period of light of wavelength \qty{550}{nm}.
 
 *Solution.* With no wind, the round trip takes
 
