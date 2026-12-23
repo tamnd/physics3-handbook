@@ -14,7 +14,7 @@ A blind analysis hides some aspect of the data or the result to prevent the expe
 The steps of a blind analysis with a hidden offset, as a time line. The analysts plan the analysis and add a secret offset to the result. They find the corrections and run the checks on the blinded result, then freeze the analysis. Only then do they remove the offset and publish. The shaded span marks the time in which the result is hidden.
 :::
 
-There are several ways to hide the answer. A search for a rare signal can hide the region of the data where the signal would appear, the signal box, until the cuts are fixed [@klein2005, p. 149]. A measurement of a number can add a secret offset to it [@klein2005, p. 153]. The analysts still see the scatter, the residuals and the tests of consistency, so they can find mistakes. They cannot see whether the result agrees with anyone else.
+There are several ways to hide the answer. A search for a rare signal can hide the signal box, the region of the data where the signal would appear. It stays hidden until the cuts are fixed [@klein2005, p. 149]. A measurement of a number can add a secret offset to it [@klein2005, p. 153]. The analysts still see the scatter, the residuals and the tests of consistency, so they can find mistakes. They cannot see whether the result agrees with anyone else.
 
 ## Blind measurements of the neutron and the muon
 

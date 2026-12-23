@@ -1,7 +1,7 @@
 ---
 title: Thời gian sống của nơtron
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/05-sys-neutron.md
-source_hash: "f257656d"
+source_hash: "2d43f8fd"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,10 +20,10 @@ Một thí nghiệm chùm tia cho các nơtron lạnh đi qua một bẫy proton
 
 ## Các con số
 
-Nhóm Dữ liệu Hạt (PDG) liệt kê 29 kết quả từ 1972 đến 2021 [@navas2024]. @fig:sys-neutron cho thấy những kết quả từ 1989 trở đi có $u$ dưới 6 s. PDG lấy trung bình tám kết quả bình chứa và in $\tau_\mathrm{n} = 878{,}4 \pm 0{,}5$ s với hệ số tỉ lệ 1,8. PDG để các kết quả chùm tia ra ngoài, và cho biết nếu gộp kết quả có sai số tương đương thì được bao nhiêu: 878,6 s với $u = 0{,}6$ s và hệ số tỉ lệ 2,2.
+Nhóm Dữ liệu Hạt (PDG) liệt kê 29 kết quả từ 1972 đến 2021 [@navas2024]. @fig:sys-neutron cho thấy những kết quả từ 1989 trở đi có $u$ dưới 6 s. PDG lấy trung bình tám kết quả bình chứa và in $\tau_\mathrm{n} = 878{,}4 \pm 0{,}5$ s với hệ số tỉ lệ 1,8. PDG để các kết quả chùm tia ra ngoài. Nếu gộp thêm kết quả chùm tia có độ bất định tương đương, giá trị trung bình sẽ là 878,6 s với $u = 0{,}6$ s và hệ số tỉ lệ 2,2.
 
 ::: figure fig:sys-neutron {fig=f2-12-neutron width=1}
-Thời gian sống của nơtron trong danh sách PDG năm 2024, lấy từ `neutron-lifetime` [@navas2024]. Đây là mọi kết quả từ 1989 trở đi có $u$ dưới 6 s, đo bằng bình chứa (chấm đặc) hoặc bằng chùm tia (chấm rỗng), và chưa bị rút lại. Tám kết quả bình chứa mà PDG lấy trung bình và các kết quả chùm tia năm 1996 và 2013 có màu; các kết quả đã bị thay thế và không được dùng có màu xám. Dải hẹp là giá trị trung bình có trọng số của tám bình chứa, dải rộng là của hai chùm tia, mỗi dải $\pm u$.
+Thời gian sống của nơtron trong danh sách PDG năm 2024, lấy từ `neutron-lifetime` [@navas2024]. Đây là các kết quả từ 1989 trở đi có $u$ dưới 6 s và chưa bị rút lại. Chấm đặc là kết quả bình chứa, chấm rỗng là kết quả chùm tia. Tám kết quả bình chứa mà PDG lấy trung bình và các kết quả chùm tia năm 1996 và 2013 có màu; các kết quả đã bị thay thế và không được dùng có màu xám. Dải hẹp là giá trị trung bình có trọng số của tám bình chứa, dải rộng là của hai chùm tia, mỗi dải $\pm u$.
 :::
 
 Với mỗi kết quả, lấy $u$ là trung bình của độ bất định trên và dưới của nó, với phần thống kê và phần hệ thống cộng theo bình phương. Giá trị trung bình có trọng số của tám bình chứa (@sec:cmb-weighted-mean) khi đó là 878,394 s với $u = 0{,}260$ s. Nhưng $\chi^2 = 23{,}76$ với 7 bậc tự do, nên tỉ số Birge là 1,84 (@sec:cmb-consistency). Một $\chi^2$ lớn như thế hoặc lớn hơn có xác suất 0,0013. Một kết quả, SEREBROV 18 tại 881,5 s [@serebrov2018], đóng góp 11,35 vào $\chi^2$. PDG nhân $u$ với hệ số tỉ lệ của mình, một dạng của tỉ số Birge, và $0{,}260 \times 1{,}84 = 0{,}48$ s, in thành 0,5.

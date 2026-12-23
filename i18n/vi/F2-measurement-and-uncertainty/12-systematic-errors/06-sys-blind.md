@@ -1,7 +1,7 @@
 ---
 title: Phân tích mù
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/06-sys-blind.md
-source_hash: "779a4a05"
+source_hash: "16d9e251"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Một phân tích mù giấu một khía cạnh nào đó của dữ liệu ho�
 Các bước của một phân tích mù với một độ lệch được giấu, dưới dạng một trục thời gian. Những người phân tích lập kế hoạch phân tích và cộng một độ lệch bí mật vào kết quả. Họ tìm các hiệu chính và chạy các phép kiểm tra trên kết quả đã bị che, rồi đóng băng phân tích. Chỉ khi đó họ mới gỡ độ lệch ra và công bố. Khoảng tô bóng đánh dấu thời gian kết quả bị giấu.
 :::
 
-Có nhiều cách giấu đáp số. Một cuộc tìm kiếm một tín hiệu hiếm có thể giấu vùng dữ liệu nơi tín hiệu sẽ xuất hiện, gọi là hộp tín hiệu, cho tới khi các điều kiện lọc được ấn định [@klein2005, tr. 149]. Một phép đo một con số có thể cộng một độ lệch bí mật vào nó [@klein2005, tr. 153]. Những người phân tích vẫn thấy độ tản, các phần dư và các phép thử tính nhất quán, nên họ có thể tìm ra lỗi. Họ không thể thấy kết quả có khớp với người khác hay không.
+Có nhiều cách giấu đáp số. Một cuộc tìm kiếm tín hiệu hiếm có thể giấu hộp tín hiệu, tức vùng dữ liệu nơi tín hiệu sẽ xuất hiện. Vùng này bị giấu cho tới khi các điều kiện lọc được ấn định [@klein2005, tr. 149]. Một phép đo một con số có thể cộng một độ lệch bí mật vào nó [@klein2005, tr. 153]. Những người phân tích vẫn thấy độ tản, các phần dư và các phép thử tính nhất quán, nên họ có thể tìm ra lỗi. Họ không thể thấy kết quả có khớp với người khác hay không.
 
 ## Các phép đo mù của nơtron và muon
 

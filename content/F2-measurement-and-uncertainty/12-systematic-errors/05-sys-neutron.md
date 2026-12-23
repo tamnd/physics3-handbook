@@ -16,10 +16,10 @@ A beam experiment sends cold neutrons through a trap for protons. It counts the 
 
 ## The numbers
 
-The Particle Data Group lists 29 results from 1972 to 2021 [@navas2024]. @fig:sys-neutron shows those from 1989 on with $u$ below 6 s. PDG averages eight bottle results and prints $\tau_\mathrm{n} = 878.4 \pm 0.5$ s with the scale factor 1.8. It leaves out the beam results, and says what including the one with a comparable error would give: 878.6 s with $u = 0.6$ s and the scale factor 2.2.
+The Particle Data Group lists 29 results from 1972 to 2021 [@navas2024]. @fig:sys-neutron shows those from 1989 on with $u$ below 6 s. PDG averages eight bottle results and prints $\tau_\mathrm{n} = 878.4 \pm 0.5$ s with the scale factor 1.8. It leaves out the beam results. With the beam result of comparable uncertainty added, the mean would be 878.6 s with $u = 0.6$ s and the scale factor 2.2.
 
 ::: figure fig:sys-neutron {fig=f2-12-neutron width=1}
-The neutron lifetime in the PDG listing of 2024, from `neutron-lifetime` [@navas2024]. These are all results from 1989 on with $u$ below 6 s, made in a bottle (filled dots) or a beam (hollow dots), and not withdrawn. The eight bottle results that PDG averages and the beam results of 1996 and 2013 are in colour; superseded and unused results are grey. The narrow band is the weighted mean of the eight bottles, the wide band that of the two beams, each $\pm u$.
+The neutron lifetime in the PDG listing of 2024, from `neutron-lifetime` [@navas2024]. These are the results from 1989 on with $u$ below 6 s that were not withdrawn. Filled dots are bottle results, hollow dots beam results. The eight bottle results that PDG averages and the beam results of 1996 and 2013 are in colour; superseded and unused results are grey. The narrow band is the weighted mean of the eight bottles, the wide band that of the two beams, each $\pm u$.
 :::
 
 For each result take $u$ as the mean of its upper and lower uncertainties, with the statistical and systematic parts added in quadrature. The weighted mean of the eight bottles (@sec:cmb-weighted-mean) is then 878.394 s with $u = 0.260$ s. But $\chi^2 = 23.76$ for 7 degrees of freedom, so the Birge ratio is 1.84 (@sec:cmb-consistency). A $\chi^2$ this large or larger has the chance 0.0013. One result, SEREBROV 18 at 881.5 s [@serebrov2018], gives 11.35 of the $\chi^2$. PDG scales $u$ by its scale factor, a form of the Birge ratio, and $0.260 \times 1.84 = 0.48$ s, printed as 0.5.

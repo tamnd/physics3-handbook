@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/summary.md
-source_hash: "35c50de2"
+source_hash: "d2f95350"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ reviewed_by: ""
 - Thời gian sống của nơtron $\tau_\mathrm{n}$ được đo bằng bình chứa, đếm các nơtron còn sống sau khi lưu giữ, và bằng chùm tia, đếm các proton của các phân rã. Một mất mát không ai tìm ra làm bình chứa đo ngắn; một proton bị bỏ sót làm chùm tia đo dài. Tám kết quả bình chứa của PDG cho 878,394 s với $u = \qty{0.260}{s}$, nhưng $\chi^2 = 23{,}76$ với 7 bậc tự do và tỉ số Birge là 1,84. Hai chùm tia cho 887,966 s với $u = \qty{2.038}{s}$. Khoảng cách $-9{,}572$ s có $\zeta = -4{,}66$, hoặc $-4{,}57$ khi độ bất định của bình chứa được nhân lên. Ít nhất một phương pháp thiếu một hiệu ứng trong bảng ngân sách của nó, và PDG không lấy trung bình qua khoảng cách.
 - Một cuộc tìm sai số dừng lại khi kết quả trông có vẻ đúng sẽ kéo các kết quả về phía giá trị chờ đợi. Các kết quả so với các giá trị trung bình của thời của chúng cho $\chi^2 = 131{,}2$ với 83 bậc tự do, và 249,7 quanh các giá trị tìm được về sau. Một phân tích mù giấu đáp số, bằng một hộp tín hiệu hoặc một độ lệch bí mật, cho tới khi mọi lựa chọn đã được ấn định. Rồi nó công bố điều mà phân tích đã đóng băng cho ra. Các bẫy nơtron năm 2018 và 2021 nhân đồng hồ của chúng với một hệ số được giấu; thí nghiệm muon $g-2$ cho đồng hồ chạy ở một tần số bí mật. Việc che làm cuộc tìm kiếm như nhau ở cả hai phía, nhưng không tìm ra một hiệu ứng mà không ai nghĩ tới.
 - Bài thực hành đo hai hiệu chính của Chương 5 và Chương 8 bằng số đọc mô phỏng. Các chu kì ở năm biên độ được khớp với $T = T_0(1 + k\theta_0^2)$ bằng phương sai hiệu dụng và cho $k = 0{,}06390$ với $u = 0{,}00128$, cách $1/16$ 1,09 lần độ bất định, và $T_0 = \qty{1.798621}{s}$, nên $g_\text{pend} = \qty{9.808345}{m/s^2}$ với $u = \qty{0.019268}{m/s^2}$. Các lần thả bấm giờ với điện thoại ở ba độ cao được khớp với $\bar{t} = t_\mathrm{f} + (2h_\mathrm{p} - H)/c_\text{s}$; đường thẳng tại $H/2$ cho $t_\mathrm{f} = \qty{450.892}{ms}$ với $u = \qty{0.367}{ms}$ và $g_\text{ball} = \qty{9.837491}{m/s^2}$ với $u = \qty{0.020257}{m/s^2}$. Với hiệp phương sai từ cấp chính xác của thước dây, hai giá trị lệch nhau với $\zeta = 1{,}07$, trong khi Chương 8 tìm được $-3{,}45$. Kết quả gộp của chúng là 9,822150 m/s² với $u = \qty{0.014313}{m/s^2}$.
-- Sáu ý tưởng sai được sửa lại. Thêm số đọc không làm giảm sai số hệ thống. Một độ bất định được công bố phủ giá trị thật hai lần trong ba chỉ khi bảng ngân sách chứa mọi hiệu ứng. Sự khớp với giá trị được chấp nhận không cho thấy rằng không có sai số hệ thống. Hai phương pháp lệch nhau không được giải quyết bằng một giá trị trung bình. Một hiệu chính thêm một độ bất định của riêng nó. Một sai số là ngẫu nhiên hay hệ thống tùy vào phép đo, nên GUM phân loại các độ bất định theo cách chúng được đánh giá, loại A hay loại B.
+- Sáu ý tưởng sai được sửa lại. Thêm số đọc không làm giảm sai số hệ thống. Một độ bất định được công bố phủ giá trị thật hai lần trong ba chỉ khi bảng ngân sách chứa mọi hiệu ứng. Sự khớp với giá trị được chấp nhận không cho thấy rằng không có sai số hệ thống. Hai phương pháp lệch nhau không được giải quyết bằng một giá trị trung bình. Một hiệu chính thêm một độ bất định của riêng nó. Một sai số là ngẫu nhiên hay hệ thống tùy vào phép đo. Vì vậy GUM phân loại các độ bất định theo cách chúng được đánh giá, loại A hay loại B.
 
 ## Kí hiệu
 

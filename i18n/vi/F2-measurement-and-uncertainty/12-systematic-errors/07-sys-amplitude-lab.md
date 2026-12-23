@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đo hai hiệu chính"
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/07-sys-amplitude-lab.md
-source_hash: "2726c9fe"
+source_hash: "b076ecad"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Tiếng gõ của ngón tay khởi động đồng hồ ở độ cao $H$ của 
 $$ \bar{t} = t_\mathrm{f} + \frac{2 h_\mathrm{p} - H}{c_\text{s}} , $$ {#eq:sys-phone-height}
 trong đó $t_\mathrm{f}$ là thời gian rơi thật. Số đọc là một đường thẳng theo $h_\mathrm{p}$ với hệ số góc $2/c_\text{s}$. Tại $h_\mathrm{p} = H/2$ hai âm thanh đi xa như nhau, và $\bar{t} = t_\mathrm{f}$.
 
-*Số đọc mô phỏng.* Các số đọc này cũng là số đọc mô phỏng, không phải một phép đo. Chúng được tạo ra như ở Chương 8, cho $g = \qty{9.8100}{m/s^2}$, $H = \qty{1.0000}{m}$, $c_\text{s} = \qty{343}{m/s}$ và độ tản 2 ms. Mười lần thả với điện thoại trên bàn là các lần thả của Chương 8. Các thời gian, tính bằng s:
+*Số đọc mô phỏng.* Các số đọc này cũng là số đọc mô phỏng, không phải một phép đo. Chúng được tạo ra như ở Chương 8, cho $g = \qty{9.8100}{m/s^2}$, $H = \qty{1.0000}{m}$, $c_\text{s} = \qty{343}{m/s}$ và độ tản 2 ms. Mười lần thả với điện thoại trên bàn là các lần thả của Chương 8. Các thời gian, tính bằng s, có trong bảng dưới đây và trên @fig:sys-lab-sound:
 
 | $h_\mathrm{p}$ | Lần thả 1 đến 10 | $\bar{t}$, ms | $u(\bar{t})$, ms |
 | --- | --- | --- | --- |

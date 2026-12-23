@@ -52,7 +52,7 @@ The tap of the finger starts the clock at the height $H$ of the table, and the l
 $$ \bar{t} = t_\mathrm{f} + \frac{2 h_\mathrm{p} - H}{c_\text{s}} , $$ {#eq:sys-phone-height}
 where $t_\mathrm{f}$ is the true time of fall. The reading is a straight line in $h_\mathrm{p}$ with the slope $2/c_\text{s}$. At $h_\mathrm{p} = H/2$ the two sounds travel equally far, and $\bar{t} = t_\mathrm{f}$.
 
-*Simulated readings.* These readings are simulated too, not a measurement. They were made as in Chapter 8, for $g = \qty{9.8100}{m/s^2}$, $H = \qty{1.0000}{m}$, $c_\text{s} = \qty{343}{m/s}$ and a scatter of 2 ms. The ten drops with the phone on the table are those of Chapter 8. The times, in s:
+*Simulated readings.* These readings are simulated too, not a measurement. They were made as in Chapter 8, for $g = \qty{9.8100}{m/s^2}$, $H = \qty{1.0000}{m}$, $c_\text{s} = \qty{343}{m/s}$ and a scatter of 2 ms. The ten drops with the phone on the table are those of Chapter 8. The times, in s, are in the table below and in @fig:sys-lab-sound:
 
 | $h_\mathrm{p}$ | Drops 1 to 10 | $\bar{t}$, ms | $u(\bar{t})$, ms |
 | --- | --- | --- | --- |
