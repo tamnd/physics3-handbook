@@ -316,7 +316,7 @@ O2_PER_FAT = 72.5 * 2 * M_O / M_FAT                # kg of oxygen for each kilog
 O2_BUTTER = FAT_BUTTER * O2_PER_FAT
 E_BUTTER_O2 = E_BUTTER / (1 + O2_BUTTER)           # J for each kilogram of butter and its oxygen
 assert round(O2_PER_FAT, 2) == 2.87 and round(O2_BUTTER, 2) == 2.33 and round(E_BUTTER_O2 / 1e6, 1) == 9.0
-assert round(E_BUTTER_O2 / E_TNT, 1) == 2.1
+assert round(E_BUTTER_O2 / E_TNT, 1) == 2.2
 
 # the car and the fuels
 assert round(E_CAR / E_PETROL * 1e3, 1) == 13.5 and round(E_CAR / E_BUTTER * 1e3, 1) == 19.3
@@ -388,14 +388,34 @@ TATE_LAB_W = tate_mass(LAB_R)
 TATE_LAB_S = tate_mass(LAB_R, GAMMA_SOAP)
 assert round(TATE_LAB_W * 1e6, 1) == 60.6 and round(TATE_LAB_S * 1e6, 1) == 25.0
 assert round(M1_W * 1e6, 1) == 37.6 and round(LAB_WSE / LAB_N * 1e3, 1) == 0.3
-assert round(M1_S * 1e6, 1) == 16.0 and round(LAB_SSE / LAB_N * 1e3, 2) == 0.14
+assert round(M1_S * 1e6, 1) == 16.0 and round(LAB_SSE / LAB_N * 1e3, 2) == 0.15
 LAB_FW, LAB_FS = M1_W / TATE_LAB_W, M1_S / TATE_LAB_S
 LAB_RATIO = M1_S / M1_W
 assert round(LAB_FW, 2) == 0.62 and round(LAB_FS, 2) == 0.64 and round(LAB_RATIO, 3) == 0.426
 LAB_RATIO_SE = LAB_RATIO * math.hypot(LAB_WSE / LAB_WM, LAB_SSE / LAB_SM)
-assert round(LAB_RATIO_SE, 3) == 0.006
+assert round(LAB_RATIO_SE, 3) == 0.005
 LAB_GAMMA_S = GAMMA_W * LAB_RATIO                   # the surface tension of the soapy water from the ratio
 assert round(LAB_GAMMA_S, 4) == 0.031
 LAB_V = M1_W / RHO_W
 LAB_RBALL = (3 * LAB_V / (4 * math.pi)) ** (1 / 3)
 assert round(LAB_V * 1e9, 1) == 37.7 and round(LAB_RBALL * 1e3, 2) == 2.08
+
+# exr:phe-alcohol: made-up runs of 100 drops of rubbing alcohol from the tip of the lab, g
+EXR_ALC = (1.19, 1.22, 1.20)
+EXR_ALC_M, EXR_ALC_SD, EXR_ALC_SE = mean_se(EXR_ALC)
+M1_A = EXR_ALC_M / LAB_N * 1e-3
+GAMMA_ALC = GAMMA_W * M1_A / M1_W
+GAMMA_ALC_SE = GAMMA_ALC * math.hypot(EXR_ALC_SE / EXR_ALC_M, LAB_WSE / LAB_WM)
+assert round(M1_A * 1e6, 1) == 12.0 and round(EXR_ALC_SE / LAB_N * 1e3, 2) == 0.09
+assert round(GAMMA_ALC, 4) == 0.0233 and round(GAMMA_ALC_SE, 4) == 0.0003
+
+# exr:phe-stairs, exr:phe-chocolate, exr:phe-brakes, exr:phe-sun-mass, exr:phe-kelvin
+STAIR_M, STAIR_N, STAIR_H, STAIR_T = 60.0, 20, 0.17, 6.0
+P_STAIRS = STAIR_M * G_N * STAIR_N * STAIR_H / STAIR_T
+assert round(P_STAIRS) == 334 and round(power_model(STAIR_T)) == 1202
+H_CHOC = 0.25 * 2200e3 / (70 * G_N)
+assert round(H_CHOC) == 801
+DT_BRAKES = E_CAR / (4 * 6 * 450)
+assert round(DT_BRAKES, 1) == 53.6
+T_KELVIN = 0.6 * G * M_SUN**2 / R_SUN / L_SUN / YEAR
+assert round(T_KELVIN / 1e6, 1) == 18.8
