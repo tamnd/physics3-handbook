@@ -28,13 +28,13 @@ Places are not the only thing to count. Molecules also share energy. The simples
 
 In a crystal each atom is held in its place, and it can swing about that place as if it hung on springs. A swinging thing is an oscillator. Quantum physics says that an oscillator cannot have any energy that it likes. It takes energy in equal steps $\varepsilon$, called quanta. Volume Q1 tells how this was found. Here we only need the rule, and it makes the energy as easy to count as coins. The model of a solid as $N$ equal oscillators that share $q$ quanta is called the *Einstein solid*. Its energy is $U = q\varepsilon$.
 
-::: figure fig:stt-einstein-ten {fig=t1-14-einstein-ten width=0.85}
-Three oscillators share three quanta in ten ways. Each box is one microstate, each column in it an oscillator, and each dot a quantum. Below: the same microstates written with dots and bars.
-:::
-
 ::: derivation der:stt-einstein (The multiplicity of an Einstein solid)
 Write each microstate as a row of signs. Put a dot for each quantum, and a bar wherever one oscillator ends and the next begins. With three oscillators, two dots, then a bar, then no dot, a bar and one dot mean that they hold 2, 0 and 1 quanta (@fig:stt-einstein-ten). For $N$ oscillators there are $q$ dots and $N - 1$ bars. Every order of these signs is one microstate, and every microstate is one such order. So we choose which $q$ of the $q + N - 1$ places have dots:
 $$ \Omega(N, q) = \frac{(q + N - 1)!}{q!\,(N - 1)!} . $$ {#eq:stt-einstein}
+:::
+
+::: figure fig:stt-einstein-ten {fig=t1-14-einstein-ten width=0.85}
+Three oscillators share three quanta in ten ways. Each box is one microstate, each column in it an oscillator, and each dot a quantum. Below: the same microstates written with dots and bars.
 :::
 
 ::: example ex:stt-three-three (Three oscillators and three quanta)

@@ -1,7 +1,7 @@
 ---
 title: Entropy là một phép đếm
 source: content/T1-thermal-physics/14-statistics/02-stt-boltzmann-entropy.md
-source_hash: "4f34a426"
+source_hash: "2ff51832"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,13 +32,13 @@ Vị trí không phải là thứ duy nhất để đếm. Các phân tử còn 
 
 Trong tinh thể, mỗi nguyên tử bị giữ ở chỗ của nó, và nó có thể dao động quanh chỗ ấy như thể treo trên những lò xo. Vật dao động như vậy là một dao động tử. Vật lí lượng tử nói rằng một dao động tử không thể có năng lượng tuỳ thích. Nó nhận năng lượng theo từng bậc bằng nhau $\varepsilon$, gọi là lượng tử. Tập Q1 kể chuyện người ta tìm ra điều này thế nào. Ở đây ta chỉ cần quy tắc ấy, và nó làm cho năng lượng dễ đếm như đồng xu. Mô hình coi chất rắn là $N$ dao động tử như nhau cùng chia $q$ lượng tử gọi là *chất rắn Einstein*. Năng lượng của nó là $U = q\varepsilon$.
 
-::: figure fig:stt-einstein-ten {fig=t1-14-einstein-ten width=0.85}
-Ba dao động tử chia nhau ba lượng tử theo mười cách. Mỗi ô là một trạng thái vi mô, mỗi cột trong ô là một dao động tử, và mỗi chấm là một lượng tử. Bên dưới: cũng những trạng thái vi mô ấy, viết bằng chấm và vạch.
-:::
-
 ::: derivation der:stt-einstein (Số trạng thái vi mô của chất rắn Einstein)
 Viết mỗi trạng thái vi mô thành một hàng kí hiệu. Đặt một chấm cho mỗi lượng tử, và một vạch ở chỗ một dao động tử kết thúc và dao động tử kế tiếp bắt đầu. Với ba dao động tử, hai chấm, một vạch, không chấm nào, một vạch rồi một chấm nghĩa là chúng giữ 2, 0 và 1 lượng tử (@fig:stt-einstein-ten). Với $N$ dao động tử có $q$ chấm và $N - 1$ vạch. Mỗi thứ tự của các kí hiệu này là một trạng thái vi mô, và mỗi trạng thái vi mô là một thứ tự như thế. Vậy ta chọn xem $q$ chỗ nào trong $q + N - 1$ chỗ có chấm:
 $$ \Omega(N, q) = \frac{(q + N - 1)!}{q!\,(N - 1)!} . $$ {#eq:stt-einstein}
+:::
+
+::: figure fig:stt-einstein-ten {fig=t1-14-einstein-ten width=0.85}
+Ba dao động tử chia nhau ba lượng tử theo mười cách. Mỗi ô là một trạng thái vi mô, mỗi cột trong ô là một dao động tử, và mỗi chấm là một lượng tử. Bên dưới: cũng những trạng thái vi mô ấy, viết bằng chấm và vạch.
 :::
 
 ::: example ex:stt-three-three (Ba dao động tử và ba lượng tử)
