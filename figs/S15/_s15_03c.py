@@ -1,5 +1,5 @@
 """S15, Chapter 3 (Kinetic and potential energy), part 3: the numbers of the problems (exercises.md and
-solutions.md) and the drawing helpers of the problem figures s15-03-exr-... The numbers need no phb and no numpy, so
+solutions.md) and the paths of the problem figures s15-03-exr-... The numbers need no phb and no numpy, so
 `python3 _s15_03c.py` prints every number that the problems and their solutions give. g is \\const{g}, 9.81 m/s^2.
 All bodies, springs and buildings are made-up cases, and the foam-ball readings are simulated. Each number below is
 computed from unrounded inputs; the asserts pin the rounded values that the text prints.
@@ -35,15 +35,7 @@ LAB_* readings of _s15_03b.py (drag b v^2 with b = 0.30 kg/m^3 x pi r^2, scatter
 import math
 import random
 
-try:
-    import numpy as np
-
-    from phb.figlib import physics as ph
-    from phb.figlib import style
-except ImportError:  # python3 _s15_03c.py prints the numbers with no phb and no numpy
-    np = ph = style = None
-
-from _s15_03a import BAR_COLORS, G, HC_BRAKE, HC_MPH, HC_V
+from _s15_03a import G, HC_BRAKE, HC_MPH, HC_V
 
 KMH = 1 / 3.6
 
@@ -198,7 +190,6 @@ def wi_path(theta, n=60):
 for _th in (90.0, 0.0, -30.0):
     _x, _y = wi_path(_th)[-1]
     assert abs(_y) < 1e-9
-    _t = _x / (WI_V * math.cos(math.radians(_th))) if _th != 90.0 else None
 assert abs(max(y for _, y in wi_path(90.0, 2000)) - WI_TOP) < 1e-3
 
 # ---- HAND ----
@@ -261,14 +252,6 @@ FO_DV = math.sqrt(2) * FO_DY / (2 * FO_DT)
 FO_DSUM = [FO_M * v * FO_DV + FO_M * G * FO_DY for _, _, v, *_ in FO_ROWS]
 FO_LOSS_HIT = FO_M * G * fo_fallen(FO_THIT) - kin(FO_M, fo_speed(FO_THIT))
 assert f(FO_VT, ".1f") == "10.1" and f(FO_U0, ".3f") == "0.392"
-
-
-# ---- the drawing helpers ----
-
-def open_arrow(c, p, q, color="ink", w=0.035, head=0.13):
-    """An open arrow from p to q (as open_arrow of _s15_03a.py, kept here so that a figure needs one import)."""
-    from _s15_03a import open_arrow as _oa
-    _oa(c, p, q, color=color, w=w, head=head)
 
 
 if __name__ == "__main__":
