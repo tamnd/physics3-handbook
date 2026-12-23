@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.4pt" height="149.46pt" viewBox="0 0 369.4 149.46">
 <!-- figure f2-13-overlap from figs/F2/f2-13-overlap.py, function overlap; fig:rpt-overlap -->
-<metadata id="m3-figure">{"name": "f2-13-overlap", "source": "figs/F2/f2-13-overlap.py", "function": "overlap", "labels": ["fig:rpt-overlap"], "sha256": "2a545f931d561321d4f19ae3101ffae60642c6831331f5960f45152e0c5f0413", "alt": "Two panels, one above the other, each a horizontal line marked from -2 to 6 in units of u with two dots on it. (a) Dots at 0 and 2.4, each with a bar of plus or minus 1; the bars leave a gap. The panel reads zeta = 1.70, compatible. (b) Dots at 0 and 3.4, each with a bar of plus or minus 2; the bars overlap. The panel reads zeta = 2.40, not compatible."}</metadata>
+<metadata id="m3-figure">{"name": "f2-13-overlap", "source": "figs/F2/f2-13-overlap.py", "function": "overlap", "labels": ["fig:rpt-overlap"], "sha256": "a947388e61e7ce4ae3d2d3f8f03d482169a86a5955d3ff63f21cdddcf797c66e", "alt": "Two panels, one above the other, each a horizontal line marked from -2 to 6 in units of u with two dots on it. (a) Dots at 0 and 2.4, each with a bar of plus or minus 1; the bars leave a gap. The panel reads zeta = 1.70, compatible. (b) Dots at 0 and 3.4, each with a bar of plus or minus 2; the bars overlap. The panel reads zeta = 2.40, not compatible."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

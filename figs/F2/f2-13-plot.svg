@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.14pt" height="207.51pt" viewBox="0 0 378.14 207.51">
 <!-- figure f2-13-plot from figs/F2/f2-13-plot.py, function plot; fig:rpt-plot -->
-<metadata id="m3-figure">{"name": "f2-13-plot", "source": "figs/F2/f2-13-plot.py", "function": "plot", "labels": ["fig:rpt-plot"], "sha256": "26c7d689b3e2e4769e8dc74dd2114d544c4bc2f3904ab8e8a10a3835fb45ccd1", "alt": "Two stacked plots against the height of the phone in metres, from 0 to 1. (a) Time in milliseconds, marked 445, 450 and 455: three dots with short bars near 447, 451 and 454 at the heights 0, 0.5 and 1, a rising straight line through them, and a shaded band about the line, widest at the two ends and narrowest near 0.54. (b) Residuals z i, marked -1, 0 and 1: three dots near -0.3, 0.5 and -0.3, with dashed horizontal lines at -1 and 1 and a thin line at 0."}</metadata>
+<metadata id="m3-figure">{"name": "f2-13-plot", "source": "figs/F2/f2-13-plot.py", "function": "plot", "labels": ["fig:rpt-plot"], "sha256": "df2775198d9c015c5e28119a046e5b8cc3da2456d95aeaae52dce3a9a894e72a", "alt": "Two stacked plots against the height of the phone in metres, from 0 to 1. (a) Time in milliseconds, marked 445, 450 and 455: three dots with short bars near 447, 451 and 454 at the heights 0, 0.5 and 1, a rising straight line through them, and a shaded band about the line, widest at the two ends and narrowest near 0.54. (b) Residuals z i, marked -1, 0 and 1: three dots near -0.3, 0.5 and -0.3, with dashed horizontal lines at -1 and 1 and a thin line at 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
