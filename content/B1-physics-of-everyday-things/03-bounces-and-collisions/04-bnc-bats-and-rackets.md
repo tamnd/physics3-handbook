@@ -32,7 +32,7 @@ $$ q_\mathrm{c} = \frac{\frac13 mL^2}{m\,L/2} = \frac23 L = \qty{0.60}{m} . $$
 :::
 
 ::: figure fig:bnc-percussion {fig=b1-03-percussion width=0.8 interactive=bnc-sweet-spot}
-The impulse at the hand, $J_\mathrm{P}/J$, against the point of the hit, $q/L$, for a uniform rod held at one end, from @eq:bnc-hand-impulse. The line crosses zero at the centre of percussion, $q = 2L/3$. Left of it the hand must hold the rod back; right of it the handle pushes forward against the hand.
+The impulse at the hand, $J_\mathrm{P}/J$, against the point of the hit, $q/L$, for a uniform rod held at one end, from @eq:bnc-hand-impulse. The line crosses zero at the centre of percussion, $q = 2L/3$. Left of it the hand must hold the rod back; right of it the handle pushes forward against the hand. In the moving figure, sliders set the point of the hit and the place of the hand. The impulse at the hand, the centre of percussion and the vibration of the rod change with them.
 :::
 
 ## How fast the ball leaves

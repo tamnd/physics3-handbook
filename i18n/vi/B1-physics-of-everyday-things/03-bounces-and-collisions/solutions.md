@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/03-bounces-and-collisions/solutions.md
-source_hash: "5af10859"
+source_hash: "c00a7352"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ reviewed_by: ""
 
 ::: answer chk:bnc-stacked-balls
 1. Quả bóng lớn rời sàn với tốc độ $v$ hướng lên và gặp quả bóng nhỏ, vẫn đang đi xuống với tốc độ $v$. Tốc độ tương đối của chúng là $2v$. Trong một va chạm đàn hồi với một quả bóng nặng hơn nhiều, tốc độ tương đối đổi chiều, nên quả bóng nhỏ rời đi với tốc độ $2v$ so với quả bóng lớn, quả bóng này đi lên với tốc độ $v$: tổng cộng $3v$.
-2. Theo @eq:bnc-stack, $v_\mathrm{top} = (3 - 1)v/2 = v$, nên quả bóng trên nảy lên tới độ cao thả. Quả bóng dưới dừng lại: nó truyền toàn bộ tốc độ đi lên của nó cho quả bóng trên.
+2. Theo @eq:bnc-stack, $v_\mathrm{top} = (3 - 1)v/2 = v$, nên quả bóng trên nảy lên tới độ cao thả. Quả bóng dưới không dừng lại. Hai quả bóng cùng khối lượng va chạm đàn hồi thì đổi vận tốc cho nhau, nên nó lại đi xuống với tốc độ $v$, và tổng động lượng vẫn bằng không. Quả bóng dưới dừng lại khi $r = 1/3$, lúc đó quả bóng trên rời đi với tốc độ $2v$.
 3. $H = 9h = \qty{4.5}{m}$.
 :::
 
