@@ -12,8 +12,11 @@ import os
 
 import numpy as np
 
+import _f2_05 as _c5
 import _f2_07 as _c7
-from _f2_11 import normals
+import _f2_08 as _c8
+from _f2_08 import chi2_sf
+from _f2_11 import normals, uniforms
 
 DEG = math.pi / 180
 _DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "F2")
@@ -300,6 +303,142 @@ KJ_CELL = 1.018 * (1 + KJ_EPS)
 KJ_POWER = (1 + KJ_EPS) ** 2 / (1 + RK_EPS) - 1
 
 
+# ---- part 2 ----
+# the neutron lifetime (sec:sys-neutron): the eight bottle results that PDG 2024 averages, and the two beam results
+# that PDG lists and does not average (YUE 13, BYRNE 96), each with u = (u+ + u-)/2 of the quadrature sum
+def _nl_rows():
+    with open(os.path.join(_DATA, "neutron-lifetime", "extract", "measurements.csv"), newline="", encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
+
+
+def wmean(x, u):
+    """The weighted mean, its standard uncertainty, chi^2 about it and the Birge ratio."""
+    x, w = np.asarray(x, float), 1 / np.asarray(u, float) ** 2
+    m = float((w * x).sum() / w.sum())
+    chi2 = float((w * (x - m) ** 2).sum())
+    return m, float(1 / math.sqrt(w.sum())), chi2, math.sqrt(chi2 / (len(x) - 1))
+
+
+NL_ROWS = _nl_rows()
+NL_BOTTLE = [(r["document_id"], int(r["year"]), float(r["value_s"]), float(r["u_s"])) for r in NL_ROWS
+             if r["method"] == "bottle" and r["pdg_used"] == "yes"]
+NL_BEAM = [(r["document_id"], int(r["year"]), float(r["value_s"]), float(r["u_s"])) for r in NL_ROWS
+           if r["document_id"] in ("YUE 13", "BYRNE 96")]
+# the figure: every listed result from 1989 on with u below 6 s, the superseded ones too
+NL_PLOT = [(r["document_id"], int(r["year"]), float(r["value_s"]), float(r["u_s"]), r["method"], r["status"])
+           for r in NL_ROWS if int(r["year"]) >= 1989 and float(r["u_s"]) < 6 and r["method"] in ("bottle", "beam")]
+NL_BO_M, NL_BO_U, NL_BO_CHI2, NL_BO_RB = wmean([v for _, _, v, _ in NL_BOTTLE], [u for _, _, _, u in NL_BOTTLE])
+NL_BE_M, NL_BE_U, NL_BE_CHI2, _ = wmean([v for _, _, v, _ in NL_BEAM], [u for _, _, _, u in NL_BEAM])
+NL_BO_P = chi2_sf(NL_BO_CHI2, len(NL_BOTTLE) - 1)
+NL_TERMS = {i: ((v - NL_BO_M) / u) ** 2 for i, _, v, u in NL_BOTTLE}
+NL_GAP = NL_BO_M - NL_BE_M
+NL_UGAP = math.hypot(NL_BO_U, NL_BE_U)
+NL_UGAP_RB = math.hypot(NL_BO_RB * NL_BO_U, NL_BE_U)          # the bottle u scaled by its Birge ratio
+NL_MISS = 1 - NL_BO_M / NL_BE_M                              # the share of decays a beam would have to miss
+# without SEREBROV 18 (exr:sys-neutron-drop)
+_nb = [t for t in NL_BOTTLE if t[0] != "SEREBROV 18"]
+NL_DR_M, NL_DR_U, NL_DR_CHI2, NL_DR_RB = wmean([v for _, _, v, _ in _nb], [u for _, _, _, u in _nb])
+NL_DR_P = chi2_sf(NL_DR_CHI2, len(_nb) - 1)
+
+# the lab (lab:sys-corrections), simulated readings. A: the bag pendulum of Chapter 5 timed at five amplitudes, each
+# time the mean of five runs of 20 swings with the Type A uncertainty of Chapter 5, the amplitude read to +-0.010 rad.
+# The truth: the period of Chapter 5 without its amplitude factor, made longer by the exact law
+LP_T0_TRUE = _c5.T_TRUE / (1 + _c5.TH_TRUE ** 2 / 16) * (1 + 30e-6)    # s, with the clock of Chapter 5
+LP_TH = np.array([0.10, 0.20, 0.30, 0.40, 0.50])                         # rad, as read
+LP_UTH = 0.010 / math.sqrt(3)
+LP_SEED_TH, LP_SEED_T = 120701, 120702
+_th_true = LP_TH + 0.010 * (2 * uniforms(LP_SEED_TH, 5) - 1)
+LP_UT = _c5.S_MEAN                                                       # s, Type A of each mean
+LP_T = np.round(np.array([LP_T0_TRUE * period_ratio(t / DEG) for t in _th_true])
+                + LP_UT * normals(LP_SEED_T, 6)[:5], 6)
+LP_X = LP_TH ** 2
+
+
+def lp_fit(th=LP_TH, t=LP_T, ut=LP_UT, uth=LP_UTH, n_iter=30):
+    """T = a + b theta0^2 by weighted least squares with the effective variance ut^2 + (b 2 theta0 uth)^2.
+    Returns a, b, u(a), u(b), cov(a, b), chi^2 and the effective u of each point."""
+    x = th ** 2
+    b = 0.0
+    for _ in range(n_iter):
+        w = 1 / (ut ** 2 + (b * 2 * th * uth) ** 2)
+        s, sx, sy, sxx, sxy = w.sum(), (w * x).sum(), (w * t).sum(), (w * x * x).sum(), (w * x * t).sum()
+        d = s * sxx - sx ** 2
+        a, b = (sxx * sy - sx * sxy) / d, (s * sxy - sx * sy) / d
+    chi2 = float((w * (t - a - b * x) ** 2).sum())
+    return float(a), float(b), math.sqrt(sxx / d), math.sqrt(s / d), float(-sx / d), chi2, np.sqrt(1 / w)
+
+
+LP_A, LP_B, LP_UA, LP_UB, LP_CAB, LP_CHI2, LP_UEFF = lp_fit()
+LP_K = LP_B / LP_A
+LP_UK = abs(LP_K) * math.sqrt((LP_UB / LP_B) ** 2 + (LP_UA / LP_A) ** 2 - 2 * LP_CAB / (LP_A * LP_B))
+LP_KZ = (LP_K - 1 / 16) / LP_UK
+LP_R = LP_CAB / (LP_UA * LP_UB)
+# the straight line through the exact periods at the five amplitudes, with no noise: the theta^4 term tilts it
+_xn = np.vstack([np.ones(5), LP_X]).T
+_cn = np.linalg.lstsq(_xn, np.array([LP_T0_TRUE * period_ratio(t / DEG) for t in LP_TH]), rcond=None)[0]
+LP_K_LINE = float(_cn[1] / _cn[0])
+# T0 of Chapter 5, the period at 0.120 rad divided by the amplitude factor, against the T0 of the line
+LP_T0_C5 = _c5.TBAR / (1 + 0.120 ** 2 / 16)
+LP_UT0_C5 = _c5.S_MEAN / (1 + 0.120 ** 2 / 16)            # Type A only, as for the line
+LP_ZT0 = (LP_A - LP_T0_C5) / math.hypot(LP_UA, LP_UT0_C5)
+# g from T0 by the model of Chapter 5 with theta0 = 0: the clock is added to u(T0), the amplitude term goes
+LP_UT0 = math.hypot(LP_UA, _c5.U_CLOCK)
+_xg = dict(_c5.AFTER_X, T=LP_A, th=0.0)
+LP_G, _chg, _ucg = _c5.budget(_xg, dict(_c5.AFTER_U, T=LP_UT0, th=0.0))
+LP_UG = math.sqrt(_ucg ** 2 + _c7.P5_CROSS)                              # with the covariance of ell and d
+
+# B: the falling ball of Chapter 8 with the phone at three heights h_p above the floor. The phone hears the release at
+# height H and the impact on the floor, so it reads t = t_f + (h_p - (H - h_p))/c_s = t_f + (2 h_p - H)/c_s
+LB_H = _c8.FF_H
+LB_HP = np.array([0.0, 0.5, 1.0])                                        # m: floor, half way, the table of Chapter 8
+LB_SEED_FLOOR, LB_SEED_HALF = 120703, 120704
+
+
+def _drops(seed, hp):
+    tt = _c8.FF_T_TRUE + (2 * hp - _c8.FF_H_TRUE) / _c8.FF_C_SOUND
+    return [round(float(tt + 0.0020 * z), 3) for z in normals(seed, 10)]
+
+
+LB_T = [_drops(LB_SEED_FLOOR, 0.0), _drops(LB_SEED_HALF, 0.5), list(_c8.FF_T)]
+LB_M = np.array([sum(v) / len(v) for v in LB_T])
+LB_S = np.array([math.sqrt(sum((t - m) ** 2 for t in v) / (len(v) - 1)) for v, m in zip(LB_T, LB_M)])
+LB_UM = LB_S / math.sqrt(10)
+
+
+def lb_fit(hp=LB_HP, t=LB_M, ut=LB_UM):
+    """The weighted straight line t = a + b h_p: a, b, u(a), u(b), cov(a, b), chi^2."""
+    w = 1 / ut ** 2
+    s, sx, sy, sxx, sxy = w.sum(), (w * hp).sum(), (w * t).sum(), (w * hp * hp).sum(), (w * hp * t).sum()
+    d = s * sxx - sx ** 2
+    a, b = (sxx * sy - sx * sxy) / d, (s * sxy - sx * sy) / d
+    return float(a), float(b), math.sqrt(sxx / d), math.sqrt(s / d), float(-sx / d), float((w * (t - a - b * hp) ** 2).sum())
+
+
+LB_A, LB_B, LB_UA, LB_UB, LB_CAB, LB_CHI2 = lb_fit()
+LB_CS = 2 / LB_B
+LB_UCS = LB_CS * LB_UB / LB_B
+LB_TF = LB_A + LB_B * LB_H / 2                     # the line at h_p = H/2, where the two sounds travel equally far
+LB_UTF = math.sqrt(LB_UA ** 2 + (LB_H / 2) ** 2 * LB_UB ** 2 + LB_H * LB_CAB)
+LB_G = 2 * LB_H / LB_TF ** 2
+LB_UGH = 2 / LB_TF ** 2 * _c8.FF_UH
+LB_UGT = 4 * LB_H / LB_TF ** 3 * LB_UTF
+LB_UG = math.hypot(LB_UGH, LB_UGT)
+LB_HALF_G = 2 * LB_H / LB_M[1] ** 2                 # g from the half-way drops on their own
+LB_HALF_UG = math.hypot(2 / LB_M[1] ** 2 * _c8.FF_UH, 4 * LB_H / LB_M[1] ** 3 * LB_UM[1])
+# C: the two values of g. One tape class error moves ell, d and H together
+LC_COV = (_c8.C_ELL + _c8.C_D) * 2 / LB_TF ** 2 * _c8.U_CLASS ** 2
+LC_D = LB_G - LP_G
+LC_UD = math.sqrt(LB_UG ** 2 + LP_UG ** 2 - 2 * LC_COV)
+LC_ZETA = LC_D / LC_UD
+LC_R = LC_COV / (LB_UG * LP_UG)
+_v = np.array([[LP_UG ** 2, LC_COV], [LC_COV, LB_UG ** 2]])
+_vi = np.linalg.inv(_v)
+LC_W = _vi.sum(axis=1) / _vi.sum()
+LC_G = float(LC_W @ np.array([LP_G, LB_G]))
+LC_UG = float(1 / math.sqrt(_vi.sum()))
+LC_C8_ZETA = _c8.D_AF / _c8.U_D_COV                # the comparison of Chapter 8, before the two corrections
+
+
 # ---- drawing ----
 def numline(c, f, ticks, name, y=0.0, fmt=None):
     """A horizontal number line of the frame f at the data height y, with ticks, their numbers and the name of the
@@ -395,7 +534,67 @@ _is(KJ_EPS * 1e7, "1.067", 3); _is(RK_EPS * 1e8, "1.78", 2); _is((KJ_CELL - 1.01
 _is(KJ_POWER * 1e7, "1.96", 2); _is(MT_B / MT_UB, "2.72", 2); _is(MT_B * 32, "77.4", 1); _is((MT_B - MT_BW) / MT_UBW, "1.9", 1)
 
 
+# part 2: the neutron lifetime
+assert len(NL_ROWS) == 29 and len(NL_BOTTLE) == 8 and len(NL_BEAM) == 2
+_is(NL_BO_M, "878.394", 3); _is(NL_BO_U, "0.260", 3); _is(NL_BO_CHI2, "23.76", 2); _is(NL_BO_RB, "1.84", 2)
+_is(NL_BO_P, "0.0013", 4); _is(NL_TERMS["SEREBROV 18"], "11.35", 2); _is(NL_BO_RB * NL_BO_U, "0.48", 2)
+_is(NL_BO_RB * NL_BO_U, "0.479", 3)
+_is(NL_BE_M, "887.966", 3); _is(NL_BE_U, "2.038", 3); _is(NL_BE_CHI2, "0.079", 3)
+_is(NL_GAP, "-9.572", 3); _is(NL_UGAP, "2.055", 3); _is(NL_GAP / NL_UGAP, "-4.66", 2)
+_is(NL_UGAP_RB, "2.094", 3); _is(NL_GAP / NL_UGAP_RB, "-4.57", 2); _is(100 * NL_MISS, "1.08", 2)
+_is(NL_DR_M, "878.126", 3); _is(NL_DR_U, "0.271", 3); _is(NL_DR_CHI2, "11.43", 2); _is(NL_DR_RB, "1.38", 2)
+_is(NL_DR_P, "0.076", 3); _is(NL_DR_M - NL_BE_M, "-9.840", 3); _is(math.hypot(NL_DR_U, NL_BE_U), "2.056", 3)
+_is((NL_DR_M - NL_BE_M) / math.hypot(NL_DR_U, NL_BE_U), "-4.79", 2)
+# part 2: the lab
+assert [f"{t:.6f}" for t in LP_T] == ["1.799728", "1.803411", "1.808963", "1.816513", "1.827697"]
+_is(LP_UT * 1e3, "0.1109", 4); _is(LP_UTH, "0.0058", 4)
+_is(LP_A, "1.798621", 6); _is(LP_UA * 1e3, "0.165", 3); _is(LP_B, "0.11492", 5); _is(LP_UB, "0.00229", 5)
+_is(LP_R, "-0.595", 3); _is(LP_CHI2, "1.61", 2)
+_is(LP_K, "0.06390", 5); _is(LP_UK, "0.00128", 5); _is(LP_KZ, "1.09", 2); _is(LP_K_LINE, "0.06345", 5)
+_is((LP_K - LP_K_LINE) / LP_UK, "0.35", 2)
+_is(LP_T0_C5, "1.798607", 6); _is(LP_UT0_C5 * 1e3, "0.111", 3); _is((LP_A - LP_T0_C5) * 1e3, "0.014", 3)
+_is(LP_ZT0, "0.07", 2)
+_is(LP_UT0 * 1e3, "0.173", 3); _is(LP_G, "9.808345", 6); _is(LP_UG, "0.019268", 6)
+assert [f"{1e3 * m:.1f}" for m in LB_M] == ["447.1", "451.2", "454.3"]
+assert [f"{1e3 * v:.4f}" for v in LB_S] == ["2.2336", "1.8738", "1.9465"]
+assert [f"{1e3 * v:.5f}" for v in LB_UM] == ["0.70632", "0.59255", "0.61554"]
+_is(LB_A * 1e3, "447.319", 3); _is(LB_UA * 1e3, "0.624", 3); _is(LB_B * 1e3, "7.147", 3); _is(LB_UB * 1e3, "0.934", 3)
+_is(LB_CAB * 1e6, "-0.473", 3); _is(LB_CHI2, "0.44", 2)
+_is(LB_CS, "279.8", 1); _is(LB_UCS, "36.5", 1); _is((LB_CS - 343) / LB_UCS, "-1.73", 2)
+_is(LB_TF * 1e3, "450.892", 3); _is(LB_UTF * 1e3, "0.367", 3)
+_is(LB_G, "9.837491", 6); _is(LB_UG, "0.020257", 6); _is(LB_UGH, "0.012379", 6); _is(LB_UGT, "0.016035", 6)
+_is(LB_HALF_G, "9.824078", 6); _is(LB_HALF_UG, "0.028612", 6)
+_is(LC_COV * 1e5, "1.994", 3); _is(LC_R, "0.051", 3); _is(LC_D, "0.029145", 6); _is(LC_UD, "0.027235", 6)
+_is(LC_ZETA, "1.07", 2); _is(LC_C8_ZETA, "-3.45", 2)
+_is(LC_W[0], "0.526", 3); _is(LC_W[1], "0.474", 3); _is(LC_G, "9.822150", 6); _is(LC_UG, "0.014313", 6)
+_is((LC_G - 9.81) / LC_UG, "0.85", 2)
+# exr:sys-neutron-drop with the rounded inputs it prints, exr:sys-phone-height and exr:sys-blind-plan
+_ri = [(round(v, 3), round(u, 3)) for i, _, v, u in NL_BOTTLE if i != "SEREBROV 18"]
+_rm = wmean([v for v, _ in _ri], [u for _, u in _ri])
+_is(_rm[0], "878.126", 3); _is(_rm[1], "0.271", 3); _is(_rm[2], "11.4", 1); _is(_rm[3], "1.38", 2)
+assert _c8.FF_H_TRUE == 1.0 and _c8.FF_C_SOUND == 343
+_is(1e3 * _c8.FF_H_TRUE / _c8.FF_C_SOUND, "2.9155", 4); _is(math.hypot(0.20, _c8.FF_H_TRUE / 2), "0.539", 3)
+_is(100 * 0.005 / LP_A, "0.278", 3)
+_bg = [LP_G * (LP_A / (LP_A + d)) ** 2 - LP_G for d in (0.005, -0.005)]
+_is(max(abs(x) for x in _bg), "0.055", 3); _is(max(abs(x) for x in _bg) / LP_UG, "2.8", 1)
+_bk = max(abs(LP_K * LP_A / (LP_A + d) - LP_K) for d in (0.005, -0.005))
+_is(_bk, "0.00018", 5); _is(_bk / LP_UK, "0.14", 2)
+
+
 if __name__ == "__main__":
+    print("neutron bottle", NL_BO_M, NL_BO_U, NL_BO_CHI2, NL_BO_RB, NL_BO_P, NL_TERMS)
+    print("neutron beam", NL_BE_M, NL_BE_U, NL_BE_CHI2, "gap", NL_GAP, NL_UGAP, NL_GAP / NL_UGAP, NL_UGAP_RB, NL_GAP / NL_UGAP_RB, "miss", NL_MISS)
+    print("drop serebrov18", NL_DR_M, NL_DR_U, NL_DR_CHI2, NL_DR_RB, NL_DR_P)
+    print("plot rows", [(i, y) for i, y, *_ in NL_PLOT])
+    print("lab th", list(LP_TH), "T", list(LP_T), "T0 true", LP_T0_TRUE)
+    print("lab fit a b ua ub r chi2", LP_A, LP_B, LP_UA, LP_UB, LP_R, LP_CHI2, "ueff ms", LP_UEFF * 1e3)
+    print("k", LP_K, LP_UK, LP_KZ, "k line", LP_K_LINE, "T0 c5", LP_T0_C5, LP_UT0_C5, "zT0", LP_ZT0)
+    print("g pend", LP_G, LP_UG, "uT0", LP_UT0)
+    print("ball sets", LB_T)
+    print("ball m s um", LB_M, LB_S, LB_UM)
+    print("ball fit", LB_A, LB_B, LB_UA, LB_UB, LB_CAB, LB_CHI2, "cs", LB_CS, LB_UCS)
+    print("tf", LB_TF, LB_UTF, "g", LB_G, LB_UG, LB_UGH, LB_UGT, "half g", LB_HALF_G, LB_HALF_UG)
+    print("compare cov", LC_COV, "r", LC_R, "d", LC_D, LC_UD, "zeta", LC_ZETA, "w", LC_W, "g", LC_G, LC_UG, "c8 zeta", LC_C8_ZETA)
     print("dots a", DOTS_A_MEAN, DOTS_A_S, "b", DOTS_B_MEAN, DOTS_B_S)
     print("offset band reaches zero", band_reaches_zero(), "run at 10, 100, 1000", OFF_RUN[9], OFF_RUN[99], OFF_RUN[-1])
     print("amp ucorr 10, 30", amp_ucorr(10), amp_ucorr(30))

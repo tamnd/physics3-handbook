@@ -1,0 +1,9 @@
+# The labels of figs/T1/t1-12-height.py in Vietnamese.
+'Hanoi': 'Hà Nội'
+'Đà Lạt': 'Đà Lạt'
+'Fansipan': 'Fansipan'
+'La Paz': 'La Paz'
+'Everest': 'Everest'
+'(a)~boiling point': '(a)~nhiệt độ sôi'
+'(b)~error': '(b)~sai số'
+'Two graphs against the height in kilometres, from 0 to 9. (a) The boiling point of water in degrees Celsius. It falls almost straight, a little faster near the top, from 100.0 at the sea to 69.7 at 9 kilometres. Dots mark Hanoi, 99.9 degrees; Đà Lạt, 95.0; Fansipan, 89.5; La Paz, 87.8; and Everest, 70.2. An open circle above the dot of Everest marks 71.8 degrees, the boiling point at the pressure measured on the top in 1981. (b) The error of each integrated form in kelvins. Both start at zero at the sea and fall below zero. The dashed line, with a constant latent heat, reaches minus 0.8 at 9 kilometres; the solid line, with a latent heat that changes, reaches minus 0.3.': 'Hai đồ thị theo độ cao tính bằng kilômét, từ 0 tới 9. (a) Nhiệt độ sôi của nước tính bằng độ C. Nó giảm gần như thẳng, nhanh hơn một chút ở gần đỉnh, từ 100,0 ở mặt biển xuống 69,7 ở 9 kilômét. Các chấm đánh dấu Hà Nội, 99,9 độ; Đà Lạt, 95,0; Fansipan, 89,5; La Paz, 87,8; và Everest, 70,2. Một vòng tròn rỗng phía trên chấm của Everest đánh dấu 71,8 độ, nhiệt độ sôi ở áp suất đo được trên đỉnh năm 1981. (b) Sai số của mỗi dạng tích phân tính bằng kelvin. Cả hai bắt đầu từ 0 ở mặt biển và giảm xuống dưới 0. Đường nét đứt, với nhiệt ẩn không đổi, xuống tới âm 0,8 ở 9 kilômét; đường liền, với nhiệt ẩn thay đổi, xuống tới âm 0,3.'

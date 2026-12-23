@@ -1,0 +1,9 @@
+# The labels of figs/S15/s15-01-lab-plot.py in Vietnamese.
+'(a)~the reading along the board': '(a)~số đọc dọc tấm ván'
+'(b)~both readings joined by Pythagoras': '(b)~hai số đọc ghép bằng định lí Pythagoras'
+'$h/L$': '$h/L$'
+'$\text{along}\;(\mathrm{m/s^2})$': '$\text{dọc}\;(\mathrm{m/s^2})$'
+'$\sqrt{\text{along}^2 + \text{across}^2}\;(\mathrm{m/s^2})$': '$\sqrt{\text{dọc}^2 + \text{ngang}^2}\;(\mathrm{m/s^2})$'
+'$\text{slope } 9.83\,\mathrm{m/s^2}$': '$\text{độ dốc } 9{,}83\,\mathrm{m/s^2}$'
+'$9.81\,\mathrm{m/s^2}$': '$9{,}81\,\mathrm{m/s^2}$'
+'Two graphs of simulated readings. (a) The reading along the board in metres per second squared, from 0 to 4.5, against h over L, from 0 to 0.45. Six dots lie on a straight line through the origin, from 0 to about 3.9 at h over L of 0.39. A solid line runs through them, marked slope 9.83 m/s squared. The error bars are smaller than the dots. (b) The two readings joined by Pythagoras, from 9.6 to 10.0, against h over L. Six dots lie close to a dashed horizontal line marked 9.81 m/s squared.': 'Hai đồ thị của số đọc mô phỏng. (a) Số đọc dọc tấm ván tính bằng mét trên giây bình phương, từ 0 đến 4,5, theo h chia L, từ 0 đến 0,45. Sáu chấm nằm trên một đường thẳng qua gốc, từ 0 đến khoảng 3,9 ở h chia L bằng 0,39. Một đường liền chạy qua chúng, ghi hệ số góc 9,83 m/s bình phương. Các thanh sai số nhỏ hơn các chấm. (b) Hai số đọc ghép bằng định lí Pythagoras, từ 9,6 đến 10,0, theo h chia L. Sáu chấm nằm gần một đường nét đứt nằm ngang ghi 9,81 m/s bình phương.'

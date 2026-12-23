@@ -1,0 +1,14 @@
+key: klein2005
+type: article
+authors: [Joshua R. Klein, Aaron Roodman]
+title: Blind analysis in nuclear and particle physics
+journal: Annual Review of Nuclear and Particle Science
+volume: 55
+number: 1
+year: 2005
+pages: "141-163"
+doi: 10.1146/annurev.nucl.55.090704.151521
+open: false
+url: https://www.slac.stanford.edu/pubs/slacpubs/12000/slac-pub-12051.pdf
+accessed: 2026-12-23
+note: The standard review of blind analysis. It defines the method on p. 147. It covers the hidden signal box on p. 149 and the hidden offset on p. 153. Hidden fractions of the data appear on pp. 156-159. Fig. 1 on p. 144 shows the 17 km/s shift in the speed of light. Fig. 2 compares four measurements with the averages published before them. The paper does not use the term bandwagon effect. F2 uses it in Chapter 12.

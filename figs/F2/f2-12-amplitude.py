@@ -25,7 +25,8 @@ def amplitude(c):
     f.axes(r"\theta_0", r"\Delta g/g", r"^\circ", r"\%", xticks=(0, 10, 20, 30), yticks=(-3, -2, -1, 0), grid=False,
            over=0.1)
     c.segment(f(0, 0), f(30, 0), color="muted", width=style.GRID)
-    f.curve(lambda d: g_err(d), 0, 30, color="accent", label=r"\text{without correction}", at=0.8, pos="left")
+    f.curve(lambda d: g_err(d), 0, 30, color="accent")
+    c.label(f(17, -2.6), r"\text{without correction}", pos="left", color="accent")
     f.point(10, g_err(10), color="accent", r=2.0)
     f.curve(lambda d: g_err(d, True), 0, 30, color="ink", label=r"\text{with the correction}", at=0.55,
             pos="above")

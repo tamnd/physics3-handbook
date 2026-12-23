@@ -10,7 +10,7 @@ In 1917 Millikan gave the charge of the electron with an uncertainty of one part
 
 Repeated readings average away the random part of an error, and only that part. An error that is the same in every reading stays in the mean, however many readings there are. The GUM asks for a correction of each such effect that is known. Its uncertainty goes into the budget. The danger is the effect that nobody knows about, which has no line in the budget. Michelson's speed of light of 1879, Millikan's charge and the recommended values of the constants all carried such effects. Their histories show how often it happens and how the errors were found. One guard is a **blind analysis**, in which the analysts do not see the result until every correction is fixed.
 
-We start with what a systematic error is and what a correction does to the uncertainty. Then come the ways to find one: change a condition, use a second method, measure a known value, plot against time. Michelson's 100 values of 1879 are the first case study, and the constants that moved since 1929 the second.
+We start with what a systematic error is and what a correction does to the uncertainty. Then come the ways to find one: change a condition, use a second method, measure a known value, plot against time. Michelson's 100 values of 1879 are the first case study, and the constants that moved since 1929 the second. The neutron lifetime is the third: two methods disagree today, and nobody knows why. Then comes the blind analysis, and a lab that measures the two corrections of Chapters 5 and 8.
 
 ## Goals
 
@@ -19,7 +19,10 @@ After this chapter you can:
 - tell a systematic error from a random one, and a correction from the uncertainty of that correction;
 - find a systematic error by changing a condition, by a second method, by measuring a known value, and by plotting the readings against time;
 - analyse Michelson's 100 values of 1879, find the mean and its uncertainty, and say why the modern value lies outside his interval;
-- measure the shift of a recommended value in units of its old uncertainty, and read the history of the constants as evidence of unknown systematic effects.
+- measure the shift of a recommended value in units of its old uncertainty, and read the history of the constants as evidence of unknown systematic effects;
+- test two methods for the neutron lifetime against each other, and say why a gap between methods is not settled by an average;
+- say what a blind analysis protects against and what it does not;
+- measure a correction by changing one condition, and test two corrected values of $g$ against each other with their covariance.
 
 ## Are you ready?
 
@@ -34,4 +37,4 @@ This chapter uses the standard uncertainty of a mean (@sec:rep-standard-error), 
 
 ## Predict
 
-Before you read on, write down your answers. (1) A scale reads 0.25 g too high. Does the mean of a thousand readings remove that error? (2) Michelson gave the speed of light with a limiting error of 51 km/s. Did his interval cover the modern value? (3) The recommended values of the constants each carry a standard uncertainty. Did the later values stay within one of those uncertainties about two times in three, as a normal law would have it? @sec:sys-what, @sec:sys-michelson and @sec:sys-history give the answers, and @exr:sys-predict-check asks you to check yours.
+Before you read on, write down your answers. (1) A scale reads 0.25 g too high. Does the mean of a thousand readings remove that error? (2) Michelson gave the speed of light with a limiting error of 51 km/s. Did his interval cover the modern value? (3) The recommended values of the constants each carry a standard uncertainty. Did the later values stay within one of those uncertainties about two times in three, as a normal law would have it? (4) A careful result agrees with the accepted value. Does that show it has no systematic error? @sec:sys-what, @sec:sys-michelson, @sec:sys-history and @sec:sys-blind give the answers, @sec:sys-misconceptions collects them, and @exr:sys-predict-check asks you to check yours.

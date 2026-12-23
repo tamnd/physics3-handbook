@@ -79,6 +79,14 @@
   unit: N
   home: S14
 
+# S15 Energy, Momentum and Rotation
+
+- symbol: \theta
+  name: angle
+  dim: 1
+  unit: rad
+  home: S15
+
 # F2 Measurement and Uncertainty
 
 - symbol: m
@@ -5070,6 +5078,71 @@
   name: charge radius of the proton
   dim: L
   unit: m
+  home: Q1/08-bohr-model
+- symbol: M
+  name: mass of the nucleus
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: \mu
+  name: reduced mass
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: 'R_M'
+  name: Rydberg constant for a nucleus of mass M
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: 'm_\mathrm{d}'
+  name: mass of the deuteron
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{D}'
+  name: Rydberg constant of deuterium
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{H}'
+  name: wavelength of a line of hydrogen
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{D}'
+  name: wavelength of the same line of deuterium
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{He}'
+  name: Rydberg constant of ionized helium
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: 'm_\alpha'
+  name: mass of the nucleus of helium
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{air}'
+  name: wavelength in air
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: '\sigma'
+  name: wave number in inverse micrometres in the formula of Edlén
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: Z
+  name: charge number of the nucleus
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: '\alpha'
+  name: fine-structure constant
+  dim: 1
+  unit: 1
   home: Q1/08-bohr-model
 
 # T1 Thermal Physics

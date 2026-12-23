@@ -1,0 +1,49 @@
+# T1, chapter 12, fig:phs-gibbs. The chemical potential of liquid water and of its vapour at the pressure p, against the
+# temperature (sec:phs-equilibrium). The liquid follows the rows of the NIST data each 5 K [@lemmon2026]; the vapour, an
+# ideal gas, lies off it by R T ln(p/p_s) (eq:phs-mu-gas), with p_s from the equation of Wagner and Pruss [@wagner2002].
+# The two cross at the boiling point, where p_s(T) = p. The start value is the pressure of the air, as in the solid line
+# of the still picture figs/T1/t1-12-gibbs.py; at 33.7 kPa the crossing is at 71.79 °C, and the vapour has moved by
+# -3.16 kJ/mol, as in the text.
+inputs:
+  - key: p
+    label:
+      en: "Pressure, <var>p</var> (kPa)"
+      vi: "Áp suất, <var>p</var> (kPa)"
+    min: 15
+    max: 200
+    step: 0.025
+    start: 101.325
+readout:
+  - key: tb
+    label:
+      en: "Boiling point, where the lines cross"
+      vi: "Nhiệt độ sôi, nơi hai đường cắt nhau"
+    unit: "°C"
+    digits: 2
+  - key: dmu
+    label:
+      en: "Move of the vapour from 101.325 kPa"
+      vi: "Độ dời của đường hơi so với 101,325 kPa"
+    unit: "kJ/mol"
+    digits: 2
+  - key: mu
+    label:
+      en: "Chemical potential at the crossing"
+      vi: "Thế hóa học tại chỗ cắt"
+    unit: "kJ/mol"
+    digits: 3
+say:
+  cross:
+    en: "The line of the vapour has moved by {dmu} kJ/mol, and it crosses the line of the liquid at {tb} °C."
+    vi: "Đường của hơi đã dời đi {dmu} kJ/mol và cắt đường của chất lỏng ở {tb} °C."
+checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
+  # the pressure of the air: the normal boiling point
+  - in: {}
+    out: {tb: 99.97429580541166, dmu: 0, mu: -1.2354683354944656, say: cross}
+  # the top of Everest, as the dashed line of fig:phs-gibbs: 71.8 °C and -3.16 kJ/mol
+  - in: {p: 33.7}
+    out: {tb: 71.79134803179727, dmu: -3.157197880825335, mu: -0.6566919476425244}
+  # a pressure cooker at two atmospheres
+  - in: {p: 200}
+    out: {tb: 120.21057029027384, dmu: 2.2239439001049273, mu: -1.7512765874301144}

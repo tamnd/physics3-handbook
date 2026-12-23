@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="237.75pt" height="128.31pt" viewBox="0 0 237.75 128.31">
 <!-- figure f4-07-exr-strip from figs/F4/f4-07-exr-strip.py, function exr_strip; fig:sep-exr-strip -->
-<metadata id="m3-figure">{"name": "f4-07-exr-strip", "source": "figs/F4/f4-07-exr-strip.py", "function": "exr_strip", "labels": ["fig:sep-exr-strip"], "sha256": "b7eb191aa2451769cf93138b1670a2f6a349774dde11a8c1923a403b22655016", "alt": "The excess temperature on the centre line of a long strip in kelvin, on a logarithmic scale from 1 to 100, against the depth from 0 to 20 centimetres. The exact curve (highlighted) starts at 50 at the hot end and bends into a straight falling line. The dashed first mode is a straight line from 64 at the end; it lies well above the exact curve for the first few centimetres and on it beyond about 11."}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-exr-strip", "source": "figs/F4/f4-07-exr-strip.py", "function": "exr_strip", "labels": ["fig:sep-exr-strip"], "sha256": "f66604cbcb8bbfc8d1b8d68b2b66a78cb1017665689496f87a07a833be2ee572", "alt": "The excess temperature on the centre line of a long strip in kelvin, on a logarithmic scale from 1 to 100, against the depth from 0 to 20 centimetres. The exact curve (highlighted) starts at 50 at the hot end and bends into a straight falling line. The dashed first mode is a straight line from 64 at the end; it lies well above the exact curve for the first few centimetres and on it beyond about 11."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -154,14 +154,14 @@
 <use xlink:href="#glyph-2-9" x="72.036" y="31.753"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-9" x="27.676" y="54.549"/>
+<use xlink:href="#glyph-2-9" x="62.525" y="66.024"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-10" x="31.609" y="54.549"/>
+<use xlink:href="#glyph-2-10" x="66.458" y="66.024"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-2-11" x="35.97" y="54.549"/>
-<use xlink:href="#glyph-2-0" x="40.046" y="54.549"/>
-<use xlink:href="#glyph-2-6" x="43.863" y="54.549"/>
+<use xlink:href="#glyph-2-11" x="70.819" y="66.024"/>
+<use xlink:href="#glyph-2-0" x="74.895" y="66.024"/>
+<use xlink:href="#glyph-2-6" x="78.712" y="66.024"/>
 </g>
 </svg>
