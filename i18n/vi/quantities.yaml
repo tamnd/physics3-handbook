@@ -807,7 +807,7 @@ temperature of the walls: nhiệt độ của tường
 wind chill: chỉ số gió lạnh
 convective heat transfer coefficient: hệ số truyền nhiệt đối lưu
 radiative heat transfer coefficient: hệ số truyền nhiệt bức xạ
-emissivity of the skin: độ phát xạ của da
+emissivity of the skin: hệ số phát xạ của da
 latent heat of evaporation of water: nhiệt hoá hơi riêng của nước
 thermal resistance of the clothes: nhiệt trở của quần áo
 air temperature in degrees Celsius, as a pure number: nhiệt độ không khí theo độ C, dưới dạng một số thuần
@@ -851,3 +851,9 @@ temperature of a surface: nhiệt độ của bề mặt
 temperature of a fluid away from a surface: nhiệt độ của chất lưu ở xa bề mặt
 temperature of the air around a body: nhiệt độ của không khí quanh vật
 heat capacity of a body: nhiệt dung của vật
+emissivity of a surface: hệ số phát xạ của một bề mặt
+power that a surface radiates per unit area: công suất bức xạ trên một đơn vị diện tích bề mặt
+thermal diffusivity: hệ số khuếch tán nhiệt
+time constant of an arch of temperature in a slab: hằng số thời gian của nhịp vòm nhiệt độ trong tấm phẳng
+swing of the temperature of a surface: biên độ của nhiệt độ bề mặt
+depth at which a swing of the temperature falls to 1/e: độ sâu mà ở đó biên độ nhiệt độ giảm còn 1/e

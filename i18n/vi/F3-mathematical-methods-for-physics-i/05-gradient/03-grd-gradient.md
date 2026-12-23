@@ -56,7 +56,7 @@ và góc nghiêng của sườn đồi là $\arctan 0{,}2400 = 13{,}50^\circ$. V
 
 Nhúng một đầu chiếc thìa kim loại vào trà nóng, chẳng bao lâu đầu kia cũng ấm lên. Nhiệt truyền từ nóng sang lạnh, và trong một vật rắn đứng yên, nó truyền theo hướng nhiệt độ giảm nhanh nhất. Fourier viết ra định luật dẫn nhiệt này năm 1822 [@fourier1822]. Nhiệt lượng đi qua một đơn vị diện tích trong mỗi giây là mật độ dòng nhiệt $\mathbf{q}$, và
 $$ \mathbf{q} = -\lambda \nabla T , $$ {#eq:grd-fourier}
-trong đó $\lambda$ là hệ số dẫn nhiệt của vật liệu, tính bằng W/(m K). Dấu trừ cho biết nhiệt truyền ngược chiều gradient, từ nơi $T$ cao tới nơi $T$ thấp. Vậy nhiệt truyền vuông góc với các đường đẳng nhiệt, và truyền mạnh nhất ở nơi các đường này sát nhau. Trong một căn phòng, không khí ấm còn bốc lên và mang nhiệt theo, nên nhiệt truyền đi nhiều hơn mức tính theo @eq:grd-fourier. Bản đồ ở @fig:grd-opening cho thấy hướng truyền nhiệt qua lớp không khí gần mặt bàn. Chuyển động của không khí lại là một trường khác.
+trong đó $\lambda$ là độ dẫn nhiệt của vật liệu, tính bằng W/(m K). Dấu trừ cho biết nhiệt truyền ngược chiều gradient, từ nơi $T$ cao tới nơi $T$ thấp. Vậy nhiệt truyền vuông góc với các đường đẳng nhiệt, và truyền mạnh nhất ở nơi các đường này sát nhau. Trong một căn phòng, không khí ấm còn bốc lên và mang nhiệt theo, nên nhiệt truyền đi nhiều hơn mức tính theo @eq:grd-fourier. Bản đồ ở @fig:grd-opening cho thấy hướng truyền nhiệt qua lớp không khí gần mặt bàn. Chuyển động của không khí lại là một trường khác.
 
 ::: example ex:grd-room-gradient (Dòng nhiệt trong một căn phòng)
 Một căn phòng dài có cửa sổ trên bức tường tại $x = 0$ và lò sưởi ở đầu bên kia. Hai bức tường bên, tại $y = \pm\qty{2.0}{m}$, là tường ngoài, lạnh. Gần sàn, nhiệt độ là $T = T_0 + ax - by^2$, với $T_0 = \qty{18.0}{°C}$, $a = \qty{1.2}{K/m}$ và $b = \qty{0.30}{K/m^2}$. Tìm gradient của nhiệt độ tại điểm $x = \qty{2.0}{m}$, $y = \qty{1.0}{m}$, và hướng truyền nhiệt tại đó.
@@ -79,7 +79,7 @@ Các đường đẳng nhiệt của $T = T_0 + ax - by^2$ trong căn phòng c�
 Trong một bức tường phẳng, các mặt đẳng nhiệt là những mặt phẳng song song với hai mặt tường, và nhiệt đi thẳng qua tường. @fig:grd-wall vẽ một bức tường nét đứt. Nhiệt độ giảm theo một đường thẳng từ mặt ấm tới mặt lạnh, và mật độ dòng nhiệt như nhau tại mọi điểm trong tường.
 
 ::: example ex:grd-wall (Nhiệt đi qua một bức tường)
-Một bức tường nét đứt dày $L = \qty{0.25}{m}$, hệ số dẫn nhiệt $\lambda = \qty{0.70}{W/(m K)}$. Mặt trong ở \qty{18}{°C} và mặt ngoài ở \qty{2}{°C}, chênh nhau $\Delta T = \qty{16}{K}$. Tìm mật độ dòng nhiệt, và nhiệt lượng đi qua $A = \qty{10}{m^2}$ tường trong mỗi giây.
+Một bức tường nét đứt dày $L = \qty{0.25}{m}$, độ dẫn nhiệt $\lambda = \qty{0.70}{W/(m K)}$. Mặt trong ở \qty{18}{°C} và mặt ngoài ở \qty{2}{°C}, chênh nhau $\Delta T = \qty{16}{K}$. Tìm mật độ dòng nhiệt, và nhiệt lượng đi qua $A = \qty{10}{m^2}$ tường trong mỗi giây.
 
 *Ước lượng.* Nhiệt độ giảm \qty{16}{K} trên \qty{0.25}{m}, khoảng \qty{60}{K/m}, và mật độ dòng nhiệt gần $(\qty{0.7}{W/(m K)})(\qty{60}{K/m}) = \qty{42}{W/m^2}$.
 

@@ -3886,6 +3886,31 @@ entries:
     vi: cầu nhiệt
     home: T1
     source: university textbooks
+  - en: thermal radiation
+    vi: bức xạ nhiệt
+    home: T1
+    source: GDPT 2018
+  - en: heat equation
+    vi: phương trình truyền nhiệt
+    home: T1
+    source: university textbooks
+  - en: emissivity
+    vi: hệ số phát xạ
+    home: T1
+    source: university textbooks
+  - en: thermal diffusivity
+    vi: hệ số khuếch tán nhiệt
+    home: T1
+    source: university textbooks
+    note: the same words as in B1 Chapter 6
+  - en: infrared thermometer
+    vi: nhiệt kế hồng ngoại
+    home: T1
+    source: common use
+  - en: thermos flask
+    vi: phích nước
+    home: T1
+    source: common use
   # F3, chapter 5
   - en: scalar field
     vi: trường vô hướng
@@ -3950,7 +3975,7 @@ entries:
     home: F3
     source: university textbooks
   - en: thermal conductivity
-    vi: hệ số dẫn nhiệt
+    vi: độ dẫn nhiệt
     home: F3
     source: GDPT 2018
   - en: thermal resistance
