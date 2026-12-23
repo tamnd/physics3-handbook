@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/solutions.md
-source_hash: "509d0c21"
+source_hash: "22a68960"
 translator: agent
 reviewed_by: ""
 ---

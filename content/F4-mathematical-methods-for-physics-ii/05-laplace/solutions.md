@@ -293,7 +293,7 @@ This is @eq:lpl-free with $v'(0) = 0$.
 
 (c) $v_C = 0$ where $\tan\omega_\mathrm{d}t = -3$, first at $\omega_\mathrm{d}t = \pi - \arctan 3 = 1.8925$, so $t = \qty{0.63085}{ms}$. The slope is $-v_0(\omega_0^2/\omega_\mathrm{d})\,e^{-\alpha t}\sin\omega_\mathrm{d}t$, which next vanishes at $t = \pi/\omega_\mathrm{d} = \qty{1.0472}{ms}$. There $v_C = -5\,e^{-\pi/3} = \qty{-1.7546}{V}$, and the charge on the plates has reversed.
 
-(d) From (a), $V_C = v_0/s - v_0 H_C(s)/s$. The second term is the step response of @ex:lpl-rlc-step with $V_0 = v_0$. So the free ring is \qty{5}{V} minus that step, and its lowest point mirrors the peak of \qty{6.7546}{V} about \qty{5}{V}. 
+(d) From (a), $V_C = v_0/s - v_0 H_C(s)/s$. The second term is the step response of @ex:lpl-rlc-step with $V_0 = v_0$. So the free ring is \qty{5}{V} minus that step, and its lowest point mirrors the peak of \qty{6.7546}{V} about \qty{5}{V}.
 :::
 
 ::: hint exr:lpl-overshoot-design

@@ -1,6 +1,6 @@
 title: The Laplace transform
-budget: 34
-concepts: [transfer-function, pole-of-a-response, step-response]
+budget: 38
+concepts: [transfer-function, pole-of-a-response, step-response, critical-resistance, root-locus]
 figures: [f4-05-opening, f4-05-predict, f4-05-weight, f4-05-table, f4-05-converge, f4-05-two-ways, f4-05-rc-charge, f4-05-initial, f4-05-fractions, f4-05-repeated, f4-05-modes, f4-05-block, f4-05-pole-response, f4-05-unstable, f4-05-step, f4-05-delay, f4-05-convolution, f4-05-pulse, f4-05-impedance, f4-05-damping, f4-05-lab-setup, f4-05-lab-ring, f4-05-exr-rl, f4-05-exr-critical, f4-05-exr-control, f4-05-exr-resonance, f4-05-exr-ramp, f4-05-exr-two-pulses, f4-05-exr-charged, f4-05-exr-overshoot, f4-05-exr-sampling]
 sims: []
 data: []

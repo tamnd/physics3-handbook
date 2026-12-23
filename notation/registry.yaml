@@ -4306,3 +4306,11 @@ symbols:
     macro: 'Y(s)'
     meaning: 'the transform of the output $y(t)$'
     volume: F4
+  - latex: 'Z(s)'
+    macro: 'Z(s)'
+    meaning: 'the impedance'
+    volume: F4
+  - latex: 'I(s)'
+    macro: 'I(s)'
+    meaning: 'the transform of a current'
+    volume: F4
