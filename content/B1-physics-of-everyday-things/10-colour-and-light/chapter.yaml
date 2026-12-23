@@ -1,0 +1,7 @@
+title: Colour and light
+budget: 44
+concepts: []
+figures: [b1-10-opening, b1-10-spectrum, b1-10-sun, b1-10-cones, b1-10-metamer, b1-10-scatter, b1-10-paths, b1-10-airmass, b1-10-polar, b1-10-drops, b1-10-snell, b1-10-coin, b1-10-index, b1-10-prism, b1-10-window, b1-10-exr-shell, b1-10-exr-fish, b1-10-exr-fibre]
+sims: []
+data: [solar-g173, cone-fundamentals, refractive-index]
+sources: [astm2003, cie2006, young1802, rayleigh1871, bodhaine1999, kasten1989, pust2008, newton1704, daimon2007, polyanskiy2024, urone2022, hecht2017]

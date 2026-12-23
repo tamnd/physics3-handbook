@@ -8,12 +8,12 @@ On a clear day the sky away from the Sun is a dark blue, and it pales to almost 
 
 Light is a wave of electric field. When it passes a molecule of the air, its field pushes the electrons of the molecule to and fro at the frequency of the light. A charge that swings sends out light of its own, in all directions. So each molecule takes a little of the light out of the beam and throws it sideways. This is called [scattering]{.idx}. Without it the sky would be black in daytime, as it is on the Moon, with the Sun a white disc on it.
 
-A molecule of nitrogen is about $\qty{0.3}{nm}$ across, more than a thousand times smaller than a wave of light. For a scatterer so small, Rayleigh found in 1871 that the scattered power grows as one over the fourth power of the wavelength [@rayleigh1871]. Here is why. For a given swing, the acceleration of the electron grows as the square of the frequency, and the field it sends out grows with its acceleration. The power goes as the square of the field, so as $f^4$, which is $1/\lambda^4$. E4 derives the law in full. For two wavelengths, it gives the ratio of the scattered powers:
+A molecule of nitrogen is about $\qty{0.3}{nm}$ across, more than a thousand times smaller than a wave of light. For a scatterer so small, Rayleigh found in 1871 that the scattered power grows as one over the fourth power of the wavelength [@rayleigh1871]. Here is why. For a given swing, the acceleration of the electron grows as the square of the frequency. The field it sends out grows with its acceleration. The power goes as the square of the field, so as $f^4$, which is $1/\lambda^4$. E4 derives the law in full. For two wavelengths, it gives the ratio of the scattered powers:
 $$ \frac{P_\mathrm{s}(\lambda_1)}{P_\mathrm{s}(\lambda_2)} = \left(\frac{\lambda_2}{\lambda_1}\right)^4 . $$ {#eq:col-rayleigh}
 @fig:col-scatter plots the law across the visible band, and the light of the sky that follows from it.
 
 ::: figure fig:col-scatter {fig=b1-10-scatter width=1}
-(a) The power that a small molecule scatters against the wavelength, as $1/\lambda^4$, scaled to 1 at $\qty{550}{nm}$. It is 2.23 at $\qty{450}{nm}$ and 0.38 at $\qty{700}{nm}$. (b) The spectrum of sunlight above the air from the data set `solar-g173` (upper curve), and the same spectrum times the scattering of panel (a) (lower curve), both scaled to 1 at $\qty{550}{nm}$. The lower curve is a model of the light scattered once by clean air. It rises toward the violet end.
+(a) The power that a small molecule scatters against the wavelength, as $1/\lambda^4$, scaled to 1 at $\qty{550}{nm}$. It is 2.23 at $\qty{450}{nm}$ and 0.38 at $\qty{700}{nm}$. (b) The curve marked sunlight is the spectrum above the air, from the data set `solar-g173`. The curve marked scattered is the same spectrum times the scattering of panel (a). Both are scaled to 1 at $\qty{550}{nm}$. The scattered curve is a model of the light scattered once by clean air. It rises toward the violet end.
 :::
 
 ::: example ex:col-blue-red (Blue against red)
@@ -27,7 +27,7 @@ $$ \frac{P_\mathrm{s}(\qty{450}{nm})}{P_\mathrm{s}(\qty{700}{nm})} = \left(\frac
 *Check.* The factor is larger than 1, so blue is scattered more, as it must be for the shorter wave. The square, 2.42, is close to the estimate of 2.3, and $2.42^2 = 5.86$.
 :::
 
-So the light that reaches you from the sky, away from the Sun, is sunlight with its blue end raised almost six times against its red end. That is the blue of the sky. The lower curve of @fig:col-scatter rises even further into the violet, so why is the sky not violet? The sunlight has less violet to start with, and the band of violet is narrow. The eye also responds weakly to it, as @fig:col-cones shows. The scattered mix excites all three kinds of cone, the S cones more than sunlight does, and the brain names it a pale blue.
+So the light of the sky away from the Sun is sunlight with its blue end raised almost six times against its red end. That is the blue of the sky. The scattered curve of @fig:col-scatter rises even further into the violet, so why is the sky not violet? The sunlight has less violet to start with, and the band of violet is narrow. The eye also responds weakly to it, as @fig:col-cones shows. The scattered mix excites all three kinds of cone, the S cones more than sunlight does, and the brain names it a pale blue.
 
 ## The path through the air
 
@@ -42,11 +42,11 @@ $$ m = \sqrt{\left(\frac{R}{H}\cos z\right)^2 + \frac{2R}{H} + 1} - \frac{R}{H}\
 For $z = 0$ this is 1. For the Sun on the horizon, $z = \qty{90}{°}$, it is $\sqrt{2R/H + 1} = 39.9$. The light then crosses $\qty{319}{km}$ of the shell, against $\qty{8}{km}$ at noon. @fig:col-paths draws the two paths. Real air thins gradually with height, and tables computed for a real atmosphere give 38 on the horizon [@kasten1989], close to the model.
 
 ::: figure fig:col-paths {fig=b1-10-paths width=1}
-The path of sunlight through the air to an observer at noon and at sunset. The Earth is a circle of radius $\qty{6371}{km}$, and the air is a shell $\qty{8}{km}$ thick, drawn ten times thicker than to scale so that it can be seen. The ray from the Sun overhead crosses the shell in $\qty{8}{km}$. The ray from the Sun on the horizon skims the ground and crosses $\qty{319}{km}$ of the shell, 39.9 times as far.
+The path of sunlight through the air to an observer at noon and at sunset. The Earth is a circle of radius $\qty{6371}{km}$, and the air is a shell $\qty{8}{km}$ thick. The shell is drawn ten times thicker than to scale, so that it can be seen. The ray from the Sun overhead crosses the shell in $\qty{8}{km}$. The ray from the Sun on the horizon skims the ground and crosses $\qty{319}{km}$ of the shell, 39.9 times as far.
 :::
 
 ::: example ex:col-sunset (The Sun on the horizon)
-Take the optical depth of @eq:col-tau. What fraction of the light of the Sun at $\qty{450}{nm}$, $\qty{550}{nm}$ and $\qty{700}{nm}$ reaches the ground at noon with the Sun overhead, and at sunset with $m = 40$?
+Take the optical depth of @eq:col-tau. Take the light of the Sun at $\qty{450}{nm}$, $\qty{550}{nm}$ and $\qty{700}{nm}$. What fraction of each reaches the ground at noon with the Sun overhead, and at sunset with $m = 40$?
 
 *Estimate.* At noon $\tau m$ is well below 1 for all three, so most of the light gets through. At sunset $\tau m$ is about 4 for green, so green falls by $e^{-4}$, about a fiftieth.
 
@@ -61,7 +61,7 @@ $$ e^{-8.93} = 1.3 \times 10^{-4} , \qquad e^{-4.00} = 0.018 , \qquad e^{-1.52} 
 @fig:col-airmass shows the whole spectrum of the Sun after one air mass and after forty, by the same model. After forty air masses almost nothing below $\qty{500}{nm}$ is left. The disc of the Sun is then lit only by the orange and red end. Real sunsets are dimmer still, since dust, smoke and water drops in the low air scatter too, and ozone absorbs some of the orange.
 
 ::: figure fig:col-airmass {fig=b1-10-airmass width=1}
-The spectrum of the Sun above the air from the data set `solar-g173`, and the model spectra after one air mass and after forty air masses, with the optical depth of @eq:col-tau. The vertical axis is logarithmic, in watts on each square metre for each nanometre. After one air mass the curve is a little lower than above the air, most at the violet end. After forty air masses it is far lower, and it falls steeply toward the blue.
+The spectrum of the Sun above the air, from the data set `solar-g173`. Below it are the model spectra after one and after forty air masses, with the optical depth of @eq:col-tau. The vertical axis is logarithmic, in watts on each square metre for each nanometre. After one air mass the curve is a little lower than above the air, most at the violet end. After forty air masses it is far lower, and it falls steeply toward the blue.
 :::
 
 ## The polarised sky
@@ -83,7 +83,7 @@ A cloud is made of water drops, typically about $\qty{10}{µm}$ across. That is 
 @fig:col-drops compares the two kinds of scatterer. Between them lie fine particles of smoke and haze, a little smaller than the wavelength. They scatter blue more than red, but less steeply than the molecules. That is why smoke from a wood fire looks bluish against dark trees, while the Sun seen through it looks orange.
 
 ::: figure fig:col-drops {fig=b1-10-drops width=1}
-How strongly small and large scatterers scatter blue, green and red light, scaled to 1 for green. (a) Molecules of air, far smaller than the wavelength: blue at $\qty{450}{nm}$ is scattered 2.23 times and red at $\qty{700}{nm}$ 0.38 times as strongly as green at $\qty{550}{nm}$. (b) Cloud drops, about $\qty{10}{µm}$ across: the three bars are equal.
+How strongly small and large scatterers scatter blue, green and red light, scaled to 1 for green. (a) Molecules of air, far smaller than the wavelength. Against green at $\qty{550}{nm}$, blue at $\qty{450}{nm}$ is scattered 2.23 times as strongly, and red at $\qty{700}{nm}$ 0.38 times. (b) Cloud drops, about $\qty{10}{µm}$ across: the three bars are equal.
 :::
 
 The glass of milky water of the opening is a small sky. The drops of fat in milk are small, many well below a micrometre. Seen from the side, across the beam of the torch, the water scatters blue more than red and looks pale blue. The light that crosses the glass has lost some of its blue, so the spot on the card is yellow or orange. Add more milk, and more of the light is scattered many times. The glass then turns white, like a cloud.

@@ -964,6 +964,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the depth of the water in a cup
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the height of a shell of air of even density
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -1059,6 +1062,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the mass of the bucket and its water in the lab
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the air mass, the path through the air as a multiple of the path straight up
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -1163,6 +1169,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the slope of the line on log scales'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the refractive index
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -1337,6 +1346,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the slope of the latent heat against the temperature'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the wavelength of light
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1839,6 +1851,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the time for a stirred cup to lose its spin
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the optical depth of the air straight up
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1913,6 +1928,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the ratio of the heat capacities of the gas'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the angle from the Sun
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -2279,6 +2297,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the number of phases in the phase rule'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the power of a beam after it crosses the air, or the degree of polarisation
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -2942,6 +2963,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the cross section of a neck
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the angle at the top of a prism
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -3477,6 +3501,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the length of a step of a random walk'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the power of the green line of a metamer
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -3814,6 +3841,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the diameter of a blur disc'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the power of the red line of a metamer
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -4178,6 +4208,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the moles of electrons that go round for one mole of the reaction'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the angle of the Sun from the point overhead
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -4631,6 +4664,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the resistance of the load'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the radius of the Earth
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -4903,6 +4939,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the tension of a rubber band'
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the frequency of light
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -6445,6 +6484,10 @@ symbols:
     macro: 'P_\mathrm{s}'
     meaning: the potential of the emitter at which the current stops
     volume: Q1
+    local:
+      # B1 chapter 10, Colour and light
+      - scope: B1/10-colour-and-light
+        meaning: the power scattered by a molecule
   - latex: 'V_\mathrm{c}'
     macro: 'V_\mathrm{c}'
     meaning: the contact potential of two metals
@@ -8079,6 +8122,11 @@ symbols:
   - latex: '\Delta z'
     macro: '\Delta z'
     meaning: the dip of the surface of a stirred cup
+    volume: B1
+  # B1 chapter 10, Colour and light
+  - latex: 'P_0'
+    macro: 'P_0'
+    meaning: the power of a beam before it crosses the air
     volume: B1
   # E3 chapter 5, Polarization
   - latex: 'E_{0x}'

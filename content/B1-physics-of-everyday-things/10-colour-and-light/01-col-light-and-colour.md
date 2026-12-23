@@ -44,14 +44,14 @@ A cone does not know the wavelength of the light it catches. It reports one numb
 
 ## Two lights that look the same
 
-If the eye has only three numbers to go on, two different spectra that give the same three numbers must look the same. Such a pair is called a [metamer]{.idx}. @fig:col-metamer shows one. On the left is a pure yellow line at $\qty{580}{nm}$. On the right is a mix of a green line at $\qty{540}{nm}$ and a red line at $\qty{630}{nm}$, with no yellow light in it at all.
+If the eye has only three numbers to go on, two different spectra that give the same three numbers must look the same. Such a pair is called a [metamer]{.idx}. @fig:col-metamer shows one. On the left is a pure yellow line at $\qty{580}{nm}$. On the right is a mix of a green line at $\qty{540}{nm}$ and a red line at $\qty{630}{nm}$, with no yellow light in it.
 
 ::: figure fig:col-metamer {fig=b1-10-metamer width=1}
 Two lights that look the same yellow. (a) A single line at $\qty{580}{nm}$ with a power of 1, and below it the responses of the L, M and S cones as bars. (b) A line at $\qty{540}{nm}$ with a power of 0.586 and a line at $\qty{630}{nm}$ with a power of 1.131, and below it their responses. The L bars are equal at 0.97, the M bars are equal at 0.65, and the S bars are both too small to see. The responses come from the data set `cone-fundamentals`.
 :::
 
 ::: example ex:col-metamer (Yellow from green and red)
-Find how much power of a green line at $\qty{540}{nm}$ and of a red line at $\qty{630}{nm}$ gives the same L and M responses as a power of 1 at $\qty{580}{nm}$.
+A yellow line at $\qty{580}{nm}$ has a power of 1. What powers of a green line at $\qty{540}{nm}$ and a red line at $\qty{630}{nm}$ give the same L and M responses?
 
 *Estimate.* The yellow line excites L more than M. Green excites M a little more than L, and red excites almost only L. So we need some of each, with a little more red than green.
 

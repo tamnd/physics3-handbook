@@ -21,7 +21,7 @@ After this chapter you can:
 - explain the blue sky and the red sunset by scattering that grows as $1/\lambda^4$, and the white of clouds;
 - find how much the air dims the Sun from the optical depth and the air mass;
 - use Snell's law and the index of water to follow a ray through a surface, and find the critical angle;
-- derive the angle of the rainbow from the least deviation of a ray in a drop, and explain the second bow and the dark band;
+- derive the rainbow angle from the least turning of a ray in a drop, and explain the second bow and the dark band;
 - explain how a screen makes colours from red, green and blue, and why paints mix in another way.
 
 ## Are you ready?
@@ -37,4 +37,4 @@ This chapter uses the link between the speed, the frequency and the wavelength o
 
 ## Predict
 
-Fill a clear glass with water and stir in a few drops of milk. In a dark room, shine a torch through the glass from one side. Before you read on, write down your guesses. What colour is the glass when you look at it from the side, across the beam? What colour is the spot of the torch on a card behind the glass? Make a second guess: you put a coin at the bottom of an empty mug and move your head back until the coin drops out of sight behind the rim. A friend pours water into the mug. Does the coin stay hidden? @sec:col-scattering answers the first question, and @sec:col-refraction the second.
+Fill a clear glass with water and stir in a few drops of milk. In a dark room, shine a torch through the glass from one side. Before you read on, write down your guesses. What colour is the glass when you look at it from the side, across the beam? What colour is the spot of the torch on a card behind the glass? Make a second guess. Put a coin at the bottom of an empty mug, and move your head back until the coin drops out of sight behind the rim. A friend pours water into the mug. Does the coin stay hidden? @sec:col-scattering answers the first question, and @sec:col-refraction the second.

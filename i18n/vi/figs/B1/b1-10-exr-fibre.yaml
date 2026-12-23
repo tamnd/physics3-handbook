@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-10-exr-fibre.py in Vietnamese.
+'$\text{coat},\ n = 1.46$': '$\text{vỏ},\ n = 1.46$'
+'$\text{core},\ n = 1.48$': '$\text{lõi},\ n = 1.48$'
+? 'A long horizontal strip, the core, labelled core, n = 1.48, between two thinner strips above and below, each labelled coat, n = 1.46. A ray enters at the left and runs along the core in a zigzag, bouncing off the upper and lower walls of the core, and leaves at the right.'
+: 'Một dải dài nằm ngang, là lõi, có nhãn lõi, n = 1,48, nằm giữa hai dải mỏng hơn ở trên và ở dưới, mỗi dải có nhãn vỏ, n = 1,46. Một tia đi vào ở bên trái và chạy dọc lõi theo đường gấp khúc, nảy khỏi thành trên và thành dưới của lõi, rồi ra ở bên phải.'
