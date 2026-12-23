@@ -51,6 +51,9 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the quality factor of an oscillator'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the quality factor $\omega_0/2\alpha$ of an RLC circuit'
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -383,6 +386,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the period of a train of pulses'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the length of a pulse'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -442,6 +448,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the width of a slit or a hair'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the delay of a signal or a pulse'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current

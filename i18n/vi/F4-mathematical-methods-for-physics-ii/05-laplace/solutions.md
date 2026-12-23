@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/solutions.md
-source_hash: "9a246ef3"
+source_hash: "87269c69"
 translator: agent
 reviewed_by: ""
 ---
@@ -185,7 +185,7 @@ Biến đổi phương trình khi hệ đứng yên cho (a), và với giá tr�
 :::
 
 ::: solution exr:lpl-inverted-control
-(a) Khi đứng yên, $s^2\Theta = (4 - K)\Theta - Ds\,\Theta + U$, nên $\Theta = U/\bigl(s^2 + Ds + (K - 4)\bigr)$.
+(a) Ở đây $\Theta(s)$ là biến đổi của góc nghiêng, không phải hàm bậc thang $\Theta(t)$ ở Chương 4. Khi đứng yên, $s^2\Theta = (4 - K)\Theta - Ds\,\Theta + U$, nên $\Theta = U/\bigl(s^2 + Ds + (K - 4)\bigr)$.
 
 (b) Các nghiệm là $-D/2 \pm \sqrt{D^2/4 - (K - 4)}$. Nếu $K - 4 < 0$, nghiệm ứng với dấu cộng là dương. Nếu $K - 4 > 0$, phần thực của cả hai nghiệm âm đúng khi $D > 0$. Vậy gậy ổn định khi $K > 4$ và $D > 0$. Số hạng lò xo $K$ phải thắng trọng lực, và số hạng tắt dần $D$ phải chặn dao động.
 

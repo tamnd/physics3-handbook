@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-05-convolution.py in Vietnamese.
+'(a)~five slices': '(a)~năm lát'
+'sum of kicks': 'tổng các cú hích'
+'one kick': 'một cú hích'
+'(b)~the answers and their sum': '(b)~các đáp ứng và tổng của chúng'
+'(a) A graph of a pulse of 5 volts from 1 to 2 milliseconds, cut by thin lines into five slices. (b) Five thin decaying curves, each starting at 1 volt at the centre of a slice, and their dashed sum, which rises in small steps to about 3.2 volts at 2 milliseconds and then decays. A smooth coloured curve, the exact response, runs through the steps.': '(a) Đồ thị xung 5 vôn từ 1 tới 2 mili giây, được các đường mảnh cắt thành năm lát. (b) Năm đường tắt dần mảnh, mỗi đường bắt đầu ở 1 vôn tại tâm một lát, và tổng nét đứt của chúng, tăng theo các bậc nhỏ tới khoảng 3,2 vôn tại 2 mili giây rồi tắt dần. Một đường màu trơn, đáp ứng chính xác, đi qua các bậc ấy.'
