@@ -14,11 +14,11 @@ In 1815 David Brewster measured the polarizing angle of many transparent bodies 
 
 ## Where it goes
 
-The second half of this chapter finds Brewster's angle, where $r_\mathrm{p} = 0$, and the phase and the evanescent wave of total internal reflection. Chapter 7 adds the fields reflected by the two faces of a thin film, with the change of sign of $r$ at a denser material. This explains coated lenses and soap bubbles. Chapter 13 lets the index change with the wavelength and become complex in a metal, so that a mirror reflects most of the light. E4 derives the boundary conditions in general, with surface charges and currents.
+Brewster's angle polarizes glare and lets a laser keep one polarization (@sec:frs-brewster). The phase of total internal reflection makes the Fresnel rhomb, and its evanescent wave lights a thin layer in microscopes (@sec:frs-tir). Chapter 7 adds the fields reflected by the two faces of a thin film, with the change of sign of $r$ at a denser material. This explains coated lenses and soap bubbles. Chapter 13 lets the index change with the wavelength and become complex in a metal, so that a mirror reflects most of the light. E4 derives the boundary conditions in general, with surface charges and currents.
 
 ## Data
 
-The index of N-BK7 glass, $n = 1.5168$ at \qty{587.6}{nm} and 1.51509 at \qty{632.8}{nm}, comes from the catalogue of Schott [@schott2014nbk7]. The index of water, 1.3334, is that of Daimon and Masumura near \qty{589}{nm} [@daimon2007]. Both are taken from the data set `refractive-index`, which uses the formulas listed on refractiveindex.info [@polyanskiy2024]. The illuminances of the room and the street in @sec:frs-energy and @exr:frs-window are typical values, not measurements.
+The index of N-BK7 glass, $n = 1.5168$ at \qty{587.6}{nm} and 1.51509 at \qty{632.8}{nm}, comes from the catalogue of Schott [@schott2014nbk7]. The index of water, 1.3334, is that of Daimon and Masumura near \qty{589}{nm} [@daimon2007]. Both are taken from the data set `refractive-index`, which uses the formulas listed on refractiveindex.info [@polyanskiy2024]. The index of N-BK7 in blue light, 1.52238 at \qty{486.1}{nm}, and in red light, 1.51432 at \qty{656.3}{nm}, comes from the same catalogue. The index of fused silica, 1.4570 at \qty{632.8}{nm}, comes from Malitson [@malitson1965]. The illuminances of the room and the street in @sec:frs-energy and @exr:frs-window are typical values, not measurements. The readings of @sec:frs-brewster-lab are simulated.
 
 ## Other books
 
