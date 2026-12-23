@@ -2,8 +2,8 @@
    sigma_y = 3e8 Pa and rho = 2700 kg/m^3, against the gravity g at the surface, on log axes. The dots are the tallest
    mountains from base to peak of the eleven bodies of data/F1/planet-peaks, with the gravities of figs/F1/_f1_11.py
    (GRAV); open dots are bodies of ice and rock. The reader sets g; a ring marks the bound at g, and the body with the
-   nearest gravity, within a factor of 1.25, is named. At the start value, the gravity of the Earth, the bound is
-   11.3 km. */
+   nearest gravity, within a factor of 1.25, is named at the top right. At the start value, the gravity of the Earth,
+   the bound is 11.3 km. */
 phbFigure("phe-mountain-gravity", (function () {
   var W = 400, H = 240, X0 = 46, X1 = 380, YT = 24, YB = 196, GLO = 0.1, GHI = 30, HLO = 1, HHI = 1000;
   var SIGMA = 3e8, RHO = 2700;
@@ -73,7 +73,7 @@ phbFigure("phe-mountain-gravity", (function () {
         if (i === n) {
           out.push('<circle class="path" cx="' + f(x) + '" cy="' + f(y) + '" r="7" style="stroke-width:1.3"/>');
           var hs = (en ? b[2].toFixed(1) : b[2].toFixed(1).replace(".", ",")) + " km";
-          out.push(tx("lab a", x + 10, y + 15, (en ? b[4] : b[5]) + ", " + hs, x > 290 ? "end" : "start"));
+          out.push(tx("lab a", X1, YT + 14, (en ? b[4] : b[5]) + ", " + hs, "end"));  // in the empty top right
         }
       });
       var xg = X(v.g), yg = Y(m.hmax);

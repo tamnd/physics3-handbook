@@ -7,7 +7,7 @@ inputs:
     label:
       en: "Gravity at the surface, <var>g</var> (m/s²)"
       vi: "Gia tốc trọng trường ở bề mặt, <var>g</var> (m/s²)"
-    min: 0.1
+    min: 0.12
     max: 30
     step: 0.01
     start: 9.81
