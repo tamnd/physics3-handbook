@@ -4,6 +4,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.19] - 2026-12-23
+
 ### Added
 
 - B1 chapter 8, "Water at small scales", part A (en, vi) (#819): the opening with a round drop and a flat puddle on a leaf and a pond skater, the Predict box with three glass tubes, and three sections on surface tension (the missing neighbours at a surface and an estimate of 0.13 J/m^2 from the latent heat, the soap film on a wire frame with $F = 2\gamma\ell$ and $W = \gamma\,\Delta A$, a table of surface tensions, the fall from 0.0756 to 0.0589 N/m between 0 and 100 °C from the new extract `water-surface.csv` of the data set `water-properties`, soap and the floating paper clip), on pressure in drops and bubbles (the balance of half a drop with $\Delta p = 2\gamma/R$, 145 Pa in a drop of 1 mm and 14.8 Pa in a soap bubble of 1 cm, two joined bubbles, the capillary length $\sqrt{\gamma/(\rho g)}$ of 2.72 mm for water and 1.87 mm for mercury, round drops and flat puddles) and on capillary rise (the contact angle and Young's balance, the puddle thickness $2\ell_\mathrm{c}\sin(\theta_\mathrm{c}/2)$, Jurin's law with 2.97 cm in a tube of 0.50 mm and 0.148 µm for 100 m, mercury 1.07 cm low, the plates and the hyperbola of the wedge, towels, soil and trees); 13 problems with solutions, the summary and notes so far, 12 figures, the refs `urone2022`, `iapws2014`, `young1805`, `laplace1806`, `jurin1718` and `degennes2004`, the concept homes of `surface-tension`, `laplace-pressure`, `capillary-length`, `contact-angle`, `capillary-rise` and `secondary-flow`, and the vi labels of the two lab figures of chapter 7 now say "số đọc mô phỏng".
