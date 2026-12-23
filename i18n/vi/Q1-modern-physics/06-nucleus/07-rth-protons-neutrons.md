@@ -1,7 +1,7 @@
 ---
 title: Proton, neutron và khối lượng hạt nhân
 source: content/Q1-modern-physics/06-nucleus/07-rth-protons-neutrons.md
-source_hash: "12393209"
+source_hash: "849e8d51"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Hạt nhân vàng có điện tích $79e$, nhưng khối lượng của nó gấ
 
 ## Đồng vị
 
-Khối lượng nguyên tử trong hoá học là giá trị trung bình trên rất nhiều nguyên tử. Năm 1919, Francis Aston chế tạo một khối phổ kế phân loại từng ion theo khối lượng. Điện trường và từ trường làm các ion đi cong, và mỗi khối lượng rơi vào một vạch riêng trên kính ảnh. Aston thấy khối lượng các nguyên tử gần với số nguyên, theo thang trong đó oxi bằng 16 [@aston1920]. Hiđrô, với 1,008, là ngoại lệ rõ ràng. Neon có khối lượng nguyên tử 20,2 nhưng cho hai vạch, ở 20 và 22. Clo, với 35,5, là hỗn hợp các nguyên tử khối lượng 35 và 37.
+Khối lượng nguyên tử trong hoá học là giá trị trung bình trên rất nhiều nguyên tử, nên nó không cho biết một nguyên tử nặng bao nhiêu. Năm 1919, Francis Aston chế tạo một khối phổ kế phân loại từng ion theo khối lượng. Điện trường và từ trường làm các ion đi cong, và mỗi khối lượng rơi vào một vạch riêng trên kính ảnh. Aston thấy khối lượng các nguyên tử gần với số nguyên, theo thang trong đó oxi bằng 16 [@aston1920]. Hiđrô, với 1,008, là ngoại lệ rõ ràng. Neon có khối lượng nguyên tử 20,2 nhưng cho hai vạch, ở 20 và 22. Clo, với 35,5, là hỗn hợp các nguyên tử khối lượng 35 và 37.
 
 Những nguyên tử có cùng điện tích hạt nhân nhưng khác khối lượng là các **đồng vị** của một nguyên tố. Chúng có cùng các electron, nên cùng tính chất hoá học, và nằm ở cùng một ô trong bảng tuần hoàn. Số nguyên gần nhất với khối lượng nguyên tử tính theo đơn vị $m_\mathrm{u}$ là **số khối** $A$ của nguyên tử đó. Hạt nhân có điện tích $Ze$ và khối lượng gần bằng $A$ lần khối lượng nguyên tử hiđrô.
 

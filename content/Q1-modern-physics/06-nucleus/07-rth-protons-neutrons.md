@@ -6,7 +6,7 @@ A gold nucleus has the charge $79e$, but its mass is 197 times the mass of a hyd
 
 ## Isotopes
 
-The atomic weights of chemistry are averages over many atoms. In 1919 Francis Aston built a mass spectrograph that sorted single ions by their mass. Electric and magnetic fields bent the ions, and each mass fell on its own line of a photographic plate. Aston found that the masses of atoms are close to whole numbers, on a scale where oxygen has 16 [@aston1920]. Hydrogen, at 1.008, was the clear exception. Neon, with the atomic weight 20.2, showed two lines, at 20 and 22. Chlorine, at 35.5, is a mixture of atoms of masses 35 and 37.
+The atomic weights of chemistry are averages over many atoms, so they cannot show what one atom weighs. In 1919 Francis Aston built a mass spectrograph that sorted single ions by their mass. Electric and magnetic fields bent the ions, and each mass fell on its own line of a photographic plate. Aston found that the masses of atoms are close to whole numbers, on a scale where oxygen has 16 [@aston1920]. Hydrogen, at 1.008, was the clear exception. Neon, with the atomic weight 20.2, showed two lines, at 20 and 22. Chlorine, at 35.5, is a mixture of atoms of masses 35 and 37.
 
 Atoms with the same charge of the nucleus but different masses are **isotopes** of one element. They have the same electrons, so the same chemistry, and they sit in the same place of the periodic table. The whole number nearest to the mass of an atom in units of $m_\mathrm{u}$ is its **mass number** $A$. A nucleus has the charge $Ze$ and a mass close to $A$ times that of a hydrogen atom.
 

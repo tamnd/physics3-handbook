@@ -16,7 +16,7 @@ The tables give counts per minute after these corrections, not raw counts. A cou
 
 ## The angle
 
-The first test is the shape of the law. At a fixed energy and foil, @eq:rth-detector and @eq:rth-rutherford give $N \propto 1/\sin^4(\theta/2)$. So the product $N\sin^4(\theta/2)$ should be the same at every angle. Table II of the paper gives this product for a gold foil and a silver foil at eleven angles from $15°$ to $150°$.
+Do the counts follow the shape of the law? At a fixed energy and foil, @eq:rth-detector and @eq:rth-rutherford give $N \propto 1/\sin^4(\theta/2)$, so the product $N\sin^4(\theta/2)$ should be the same at every angle. Table II of the paper gives this product for a gold foil and a silver foil at eleven angles from $15°$ to $150°$.
 
 ::: lab lab:rth-gm1913-angle (Test the angle law with the counts of 1913) {kind=data data=geiger-marsden1913}
 *Goal.* Find the power $p$ in $N \propto 1/\sin^p(\theta/2)$ from the counts of Geiger and Marsden, and compare it with the 4 of @eq:rth-rutherford.
@@ -75,7 +75,7 @@ $$
 @eq:rth-rutherford with $\sin^4 22.5° = 0.021447$ gives $(d/4)^2 = \qty{0.6397}{b}$, so $d = \qty{32.0}{fm}$. The speed gives $K = mv^2/2 = \qty{8.80}{MeV}$. With $d = 2Ze^2/(4\pi\varepsilon_0K)$ and $e^2/(4\pi\varepsilon_0) = \qty{1.440}{MeV.fm}$, $Z = dK/(2 \times \qty{1.440}{MeV.fm}) = 97.7$. The authors wrote that the charge is about half the atomic weight, 98.5, and probably correct to 20 percent. The alpha particles of radium C have $\qty{7.69}{MeV}$ by today's tables, not $\qty{8.80}{MeV}$. With this energy the same count gives $Z = 85$, 8 percent above 79.
 :::
 
-Rutherford's guess that $Z$ is about $A/2$ made way for the atomic number in the same year. Moseley's X-ray lines put the elements in a row by a whole number $Z$, @sec:xry-moseley. This number was taken to be the charge of the nucleus. In 1920 James Chadwick measured the charge directly, with alpha particles and foils of platinum, silver and copper [@chadwick1920]. He found $77.4 \pm 1.0$, $46.3 \pm 1.0$ and $29.3 \pm 0.5$. The atomic numbers are 78, 47 and 29. The charge of the nucleus is the atomic number, to about 1 percent.
+Rutherford's guess that $Z$ is about $A/2$ made way for the atomic number in the same year. Moseley's X-ray lines put the elements in a row by a whole number $Z$, @sec:xry-moseley. This number was taken to be the charge of the nucleus. In 1920 James Chadwick measured the charge directly, with alpha particles and foils of platinum, silver and copper [@chadwick1920]. He found $77.4 \pm 1.0$, $46.3 \pm 1.0$ and $29.3 \pm 0.5$, where the atomic numbers are 78, 47 and 29. So the charge of the nucleus is the atomic number, to about 1 percent.
 
 ::: check chk:rth-data
 1. Why does a test of the angle law not need the number of particles in the beam?

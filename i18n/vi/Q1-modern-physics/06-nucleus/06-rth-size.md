@@ -1,7 +1,7 @@
 ---
 title: Hạt nhân lớn cỡ nào?
 source: content/Q1-modern-physics/06-nucleus/06-rth-size.md
-source_hash: "d71e16ec"
+source_hash: "abf5b2d7"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Công thức Rutherford coi hạt nhân là một điểm. Số đếm năm 1913
 
 ## Khoảng cách tiến gần nhất là một giới hạn
 
-Hạt alpha bị lệch góc $\theta$ không đến gần hạt nhân hơn $r_\mathrm{min}$ cho bởi @eq:rth-rmin. Ở $150°$, hạt alpha $\qty{7.7}{MeV}$ trên vàng có $r_\mathrm{min} = \qty{30.07}{fm}$. Công thức vẫn đúng ở góc này, nên cho tới khoảng cách ấy hạt alpha chỉ chịu lực Coulomb. Bán kính hạt nhân vàng cộng với bán kính hạt alpha nhỏ hơn $\qty{30}{fm}$. Đây là giới hạn trên, chưa phải kích thước.
+Số đếm khớp với công thức chỉ cho biết hạt đã ở bên ngoài hạt nhân. Hạt alpha bị lệch góc $\theta$ không đến gần hạt nhân hơn $r_\mathrm{min}$ cho bởi @eq:rth-rmin. Ở $150°$, hạt alpha $\qty{7.7}{MeV}$ trên vàng có $r_\mathrm{min} = \qty{30.07}{fm}$. Công thức vẫn đúng ở góc này, nên cho tới khoảng cách ấy hạt alpha chỉ chịu lực Coulomb. Bán kính hạt nhân vàng cộng với bán kính hạt alpha nhỏ hơn $\qty{30}{fm}$. Đây là giới hạn trên, chưa phải kích thước.
 
 Muốn tìm kích thước, hạt phải đến gần hơn. Theo @eq:rth-closest, năng lượng lớn hơn hoặc điện tích nhỏ hơn sẽ làm $d$ nhỏ đi. Năm 1954, Farwell và Wegner bắn hạt alpha từ 13 đến $\qty{42}{MeV}$ vào các hạt nhân nặng và đếm chúng ở $60°$ [@farwell1954]. Cho tới một năng lượng $E_0$, số đếm giảm theo $1/K^2$, đúng như @eq:rth-rutherford. Trên $E_0$, số đếm giảm nhanh hơn, cỡ thừa số $\exp(-0{,}26\,(K - E_0)/\mathrm{MeV})$, @fig:rth-departure. $E_0$ tăng theo điện tích hạt nhân. Với chì, sự lệch khỏi công thức bắt đầu ở gần $\qty{27.5}{MeV}$ [@eisberg1961].
 
@@ -22,7 +22,7 @@ Với hạt alpha $\qty{27.5}{MeV}$ trên chì, @eq:rth-closest cho $d = \qty{8.
 
 ## Electron làm đầu dò
 
-Hạt alpha chịu lực hạt nhân, nên nó đo chỗ lực này bắt đầu tác dụng. Electron chỉ chịu lực điện của hạt nhân. Vì thế electron có thể đo xem điện tích nằm ở đâu.
+Hạt alpha chịu lực hạt nhân, nên nó đo chỗ lực này bắt đầu tác dụng. Electron chỉ chịu lực điện của hạt nhân, nên nó có thể đo xem điện tích nằm ở đâu.
 
 Vào những năm 1950, Robert Hofstadter cho tán xạ các electron năng lượng tới $\qty{550}{MeV}$ từ máy gia tốc thẳng ở Stanford [@hofstadter1956]. Electron như vậy có bước sóng $hc/E = \qty{2.25}{fm}$, nhỏ hơn hạt nhân. Ở các góc lớn, electron tới ít hơn so với khi tán xạ trên điện tích điểm, và số đếm theo góc cho biết điện tích phân bố ra sao. Bên trong hạt nhân nặng, mật độ điện tích gần như không đổi. Ở rìa, nó giảm về không trong vài femtomet. Hofstadter thấy mật độ điện tích ở phần giữa của mọi hạt nhân nặng hơn mà ông đo đều xấp xỉ như nhau.
 
@@ -53,7 +53,7 @@ Bán kính của 908 hạt nhân, $R = \sqrt{5/3}\,r_\mathrm{rms}$, tính từ b
 ::: example ex:rth-uranium (Bán kính của urani 238)
 Tìm bán kính hạt nhân urani 238 từ @eq:rth-radius-law, rồi so sánh với bán kính điện tích $r_\mathrm{rms} = \qty{5.8571}{fm}$ [@angeli2013].
 
-*Lời giải.* $238^{1/3} = 6{,}197$, nên $R = \qty{1.2248}{fm} \times 6{,}197 = \qty{7.59}{fm}$. @eq:rth-equivalent-radius cho $R = 1{,}2910 \times \qty{5.8571}{fm} = \qty{7.56}{fm}$, nhỏ hơn 0,4 phần trăm. Hạt nhân có đường kính khoảng $\qty{15}{fm}$. Hạt alpha $\qty{7.7}{MeV}$ không đến gần hạt nhân vàng bán kính $\qty{7.0}{fm}$ hơn $\qty{29.5}{fm}$, nên số đếm năm 1913 chưa bao giờ thấy được kích thước hạt nhân.
+*Lời giải.* $238^{1/3} = 6{,}197$, nên $R = \qty{1.2248}{fm} \times 6{,}197 = \qty{7.59}{fm}$. @eq:rth-equivalent-radius cho $R = 1{,}2910 \times \qty{5.8571}{fm} = \qty{7.56}{fm}$, nhỏ hơn 0,4 phần trăm. Hạt nhân có đường kính khoảng $\qty{15}{fm}$. Hạt nhân vàng có bán kính $\qty{7.0}{fm}$, còn hạt alpha $\qty{7.7}{MeV}$ không đến gần nó hơn $\qty{29.5}{fm}$. Vì thế số đếm năm 1913 chưa bao giờ thấy được kích thước hạt nhân.
 :::
 
 ::: check chk:rth-size

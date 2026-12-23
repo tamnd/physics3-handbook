@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: bia ẩn và những viên bi lăn"
 source: content/Q1-modern-physics/06-nucleus/08-rth-marble-lab.md
-source_hash: "66b61e09"
+source_hash: "83f94fe3"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Không ai nhìn thấy hạt nhân. Geiger và Marsden bắn hạt vào lá kim 
 
 ## Số lần trúng và góc lệch
 
-Viên bi bán kính $r$ lăn theo đường thẳng và chạm vào hình ẩn khi tâm bi đi qua cách mép hình không quá $r$. Vậy viên bi thấy một hình lớn hơn $r$ về mọi phía. Tương tự, hạt alpha ở @sec:rth-size đã cộng bán kính của chính nó vào bán kính hạt nhân. Do đó đĩa bán kính $R$ bị trúng khi đường đi của bi qua cách tâm đĩa không quá $a = R + r$. Nếu các đường đi trải đều trên tấm bìa bề rộng $W$, tỉ lệ trúng là
+Điều đầu tiên các lần lăn cho biết là kích thước của hình. Viên bi bán kính $r$ lăn theo đường thẳng và chạm vào hình ẩn khi tâm bi đi qua cách mép hình không quá $r$. Vậy viên bi thấy một hình lớn hơn $r$ về mọi phía. Tương tự, hạt alpha ở @sec:rth-size đã cộng bán kính của chính nó vào bán kính hạt nhân. Do đó đĩa bán kính $R$ bị trúng khi đường đi của bi qua cách tâm đĩa không quá $a = R + r$. Nếu các đường đi trải đều trên tấm bìa bề rộng $W$, tỉ lệ trúng là
 
 $$
 f = \frac{2(R + r)}{W}.

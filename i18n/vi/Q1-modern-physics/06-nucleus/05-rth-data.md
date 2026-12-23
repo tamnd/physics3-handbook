@@ -1,7 +1,7 @@
 ---
 title: Đối chiếu công thức với số liệu năm 1913
 source: content/Q1-modern-physics/06-nucleus/05-rth-data.md
-source_hash: "db58e395"
+source_hash: ""
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Các bảng cho số đếm mỗi phút sau những hiệu chỉnh này, không 
 
 ## Góc
 
-Phép thử đầu tiên nhắm vào dạng của định luật. Với năng lượng và lá kim loại cố định, @eq:rth-detector và @eq:rth-rutherford cho $N \propto 1/\sin^4(\theta/2)$. Vậy tích $N\sin^4(\theta/2)$ phải như nhau ở mọi góc. Bảng II của bài báo cho tích này với một lá vàng và một lá bạc ở mười một góc, từ $15°$ đến $150°$.
+Số đếm có theo đúng dạng của định luật không? Với năng lượng và lá kim loại cố định, @eq:rth-detector và @eq:rth-rutherford cho $N \propto 1/\sin^4(\theta/2)$, nên tích $N\sin^4(\theta/2)$ phải như nhau ở mọi góc. Bảng II của bài báo cho tích này với một lá vàng và một lá bạc ở mười một góc, từ $15°$ đến $150°$.
 
 ::: lab lab:rth-gm1913-angle (Kiểm tra định luật góc bằng số đếm năm 1913) {kind=data data=geiger-marsden1913}
 *Mục tiêu.* Tìm số mũ $p$ trong $N \propto 1/\sin^p(\theta/2)$ từ số đếm của Geiger và Marsden, rồi so với số mũ 4 trong @eq:rth-rutherford.
@@ -55,7 +55,7 @@ Số đếm của Geiger và Marsden (1913) với vàng (chấm đặc) và bạ
 
 Phép thử góc kiểm tra dạng của định luật. Ba phép thử nữa kiểm tra các thừa số đứng trước nó: số hạt nhân $nt$, điện tích $Z$ và năng lượng $K$.
 
-Theo @eq:rth-detector, số đếm phải tăng tỉ lệ với bề dày $t$ của lá, chừng nào mỗi hạt bị nhiều nhất một hạt nhân làm lệch. Bảng III cho số đếm ở một góc với từ một đến chín lá vàng, @fig:rth-gm1913-tests a. Bề dày được tính bằng centimét tương đương không khí, tức bề dày lớp không khí làm chậm hạt đúng bằng lá ấy. Với vàng, $\qty{1}{cm}$ không khí ứng với khoảng $\qty{2.1}{\micro m}$. Một đường thẳng qua gốc toạ độ khớp với năm điểm, có hệ số góc 158,3 số đếm mỗi phút trên mỗi centimét không khí. Phần dư lớn nhất là $-6{,}7$ ở tám lá, khoảng 5 phần trăm số đếm. Đường thẳng có tung độ gốc tự do cho $5{,}5 \pm 3{,}7$ ở bề dày bằng không, cách không trong vòng 1,5 sai số chuẩn. Vậy số đếm tăng tỉ lệ với bề dày, từ $\qty{0.23}{\micro m}$ đến $\qty{1.9}{\micro m}$ vàng.
+Theo @eq:rth-detector, số đếm phải tăng tỉ lệ với bề dày $t$ của lá, chừng nào mỗi hạt bị nhiều nhất một hạt nhân làm lệch. Bảng III cho số đếm ở một góc với từ một đến chín lá vàng, @fig:rth-gm1913-tests a. Bề dày được tính bằng xentimét tương đương không khí, tức bề dày lớp không khí làm chậm hạt đúng bằng lá ấy. Với vàng, $\qty{1}{cm}$ không khí ứng với khoảng $\qty{2.1}{\micro m}$. Một đường thẳng qua gốc toạ độ khớp với năm điểm, có hệ số góc 158,3 số đếm mỗi phút trên mỗi xentimét không khí. Phần dư lớn nhất là $-6{,}7$ ở tám lá, khoảng 5 phần trăm số đếm. Đường thẳng có tung độ gốc tự do cho $5{,}5 \pm 3{,}7$ ở bề dày bằng không, cách không trong vòng 1,5 sai số chuẩn. Vậy số đếm tăng tỉ lệ với bề dày, từ $\qty{0.23}{\micro m}$ đến $\qty{1.9}{\micro m}$ vàng.
 
 Số đếm phải tăng theo $Z^2$, bình phương điện tích hạt nhân. Năm 1913 người ta chưa biết điện tích này, nên các tác giả kiểm tra phỏng đoán của Rutherford rằng nó tỉ lệ với $A$. Họ so sánh các lá có cùng tương đương không khí. Theo một quy tắc thời đó, mỗi nguyên tử làm chậm hạt alpha tỉ lệ với $\sqrt{A}$. Vậy lá có cùng tương đương không khí chứa số nguyên tử tỉ lệ với $1/\sqrt{A}$. Khi đó số đếm biến thiên như $A^2/\sqrt{A} = A^{3/2}$. Bảng VI cho số đếm với sáu kim loại và với cacbon dưới dạng sáp parafin, @fig:rth-gm1913-tests b. Khớp $\ln N$ theo $\ln A$ cho hệ số góc $1{,}386 \pm 0{,}035$, gần giá trị dự đoán 1,5. Riêng sáu kim loại cho $1{,}43 \pm 0{,}05$. Vậy số đếm tính trên mỗi nguyên tử tăng xấp xỉ như $A^{1{,}9}$, gần với $A^2$, và điện tích hạt nhân tăng xấp xỉ như $A$.
 
@@ -79,7 +79,7 @@ $$
 Với $\sin^4 22{,}5° = 0{,}021447$, @eq:rth-rutherford cho $(d/4)^2 = \qty{0.6397}{b}$, nên $d = \qty{32.0}{fm}$. Từ tốc độ suy ra $K = mv^2/2 = \qty{8.80}{MeV}$. Với $d = 2Ze^2/(4\pi\varepsilon_0K)$ và $e^2/(4\pi\varepsilon_0) = \qty{1.440}{MeV.fm}$, ta được $Z = dK/(2 \times \qty{1.440}{MeV.fm}) = 97{,}7$. Các tác giả viết rằng điện tích vào khoảng một nửa khối lượng nguyên tử, tức 98,5, và có lẽ chính xác tới 20 phần trăm. Theo các bảng số liệu ngày nay, hạt alpha của radi C có năng lượng $\qty{7.69}{MeV}$ chứ không phải $\qty{8.80}{MeV}$. Với năng lượng này, cùng số đếm ấy cho $Z = 85$, cao hơn 79 khoảng 8 phần trăm.
 :::
 
-Cũng trong năm ấy, phỏng đoán của Rutherford rằng $Z$ vào khoảng $A/2$ nhường chỗ cho số hiệu nguyên tử. Các vạch tia X của Moseley xếp các nguyên tố thành một dãy theo một số nguyên $Z$, @sec:xry-moseley. Số này được coi là điện tích hạt nhân. Năm 1920, James Chadwick đo trực tiếp điện tích này bằng hạt alpha và các lá bạch kim, bạc và đồng [@chadwick1920]. Ông tìm được $77{,}4 \pm 1{,}0$, $46{,}3 \pm 1{,}0$ và $29{,}3 \pm 0{,}5$. Số hiệu nguyên tử của ba nguyên tố này là 78, 47 và 29. Vậy điện tích hạt nhân chính là số hiệu nguyên tử, với sai lệch khoảng 1 phần trăm.
+Cũng trong năm ấy, phỏng đoán của Rutherford rằng $Z$ vào khoảng $A/2$ nhường chỗ cho số hiệu nguyên tử. Các vạch tia X của Moseley xếp các nguyên tố thành một dãy theo một số nguyên $Z$, @sec:xry-moseley. Số này được coi là điện tích hạt nhân. Năm 1920, James Chadwick đo trực tiếp điện tích này bằng hạt alpha và các lá bạch kim, bạc và đồng [@chadwick1920]. Ông tìm được $77{,}4 \pm 1{,}0$, $46{,}3 \pm 1{,}0$ và $29{,}3 \pm 0{,}5$, trong khi số hiệu nguyên tử của ba nguyên tố này là 78, 47 và 29. Vậy điện tích hạt nhân chính là số hiệu nguyên tử, với sai lệch khoảng 1 phần trăm.
 
 ::: check chk:rth-data
 1. Vì sao phép thử định luật góc không cần biết số hạt trong chùm?

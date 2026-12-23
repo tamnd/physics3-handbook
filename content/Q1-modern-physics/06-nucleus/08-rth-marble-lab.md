@@ -6,7 +6,7 @@ Nobody saw the nucleus. Geiger and Marsden fired particles at a foil and counted
 
 ## Hits and angles
 
-A marble of radius $r$ rolls in a straight line and touches the hidden shape when its centre passes within $r$ of the edge. So the marble sees a shape that is larger by $r$ all round. In the same way the alpha particle in @sec:rth-size added its own radius to that of the nucleus. A disc of radius $R$ is then hit when the line of the marble passes within $a = R + r$ of the centre of the disc. If the lines are spread evenly across a board of width $W$, the share of hits is
+The first thing the rolls can tell is the size of the shape. A marble of radius $r$ rolls in a straight line and touches the hidden shape when its centre passes within $r$ of the edge. So the marble sees a shape that is larger by $r$ all round. In the same way the alpha particle in @sec:rth-size added its own radius to that of the nucleus. A disc of radius $R$ is then hit when the line of the marble passes within $a = R + r$ of the centre of the disc. If the lines are spread evenly across a board of width $W$, the share of hits is
 
 $$
 f = \frac{2(R + r)}{W}.
