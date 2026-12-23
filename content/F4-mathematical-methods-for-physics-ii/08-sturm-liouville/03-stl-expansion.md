@@ -48,6 +48,6 @@ Does the error go to zero as $N$ grows? For every Sturm-Liouville problem on a f
 
 ::: check chk:stl-expansion
 1. Why can you find $c_3$ of the tilt without finding $c_1$ and $c_2$ first?
-2. A shape is made of mode 2 alone, $f = X_2$. What are its coefficients $c_n$, and what is $E_1$?
+2. A shape is made of mode 2 and nothing else, $f = X_2$. What are its coefficients $c_n$, and what is $E_1$?
 3. After one mode the mean-square error of the tilt is \qty{0.73}{\percent}, but the energy left out is \qty{4.3}{\percent}. Why are the two different?
 :::
