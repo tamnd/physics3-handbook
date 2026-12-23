@@ -44,8 +44,8 @@ say:
     en: "With {N} times the mean is {mean} s and half the range is {u} s. Each new time moves the mean only a little."
     vi: "Với {N} thời gian, giá trị trung bình là {mean} s và nửa khoảng biến thiên là {u} s. Mỗi thời gian mới chỉ làm giá trị trung bình đổi một chút."
   many:
-    en: "With {N} times the mean is still near 14.37 s, {mean} s, but the range has grown to {range} s. For large sets, later volumes use the standard deviation instead."
-    vi: "Với {N} thời gian, giá trị trung bình vẫn gần 14,37 s, là {mean} s, nhưng khoảng biến thiên đã tăng lên {range} s. Với các tập lớn, các tập sách sau dùng độ lệch chuẩn thay cho nó."
+    en: "With {N} times the mean is still near 14.37 s, at {mean} s, while the range is {range} s and can only grow. For large sets, later volumes use the standard deviation instead."
+    vi: "Với {N} thời gian, giá trị trung bình vẫn gần 14,37 s, là {mean} s, còn khoảng biến thiên là {range} s và chỉ có thể tăng thêm. Với các tập lớn, các tập sách sau dùng độ lệch chuẩn thay cho nó."
 # The values, from python3: the mean, the range and half the range of the first N times. The say is one for a
 # single time; else few under 5 times; else example at the 20 times of the text; else set under 20 and many above.
 checks:

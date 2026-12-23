@@ -8,8 +8,8 @@ inputs:
     label:
       en: "End of the pencil (mm)"
       vi: "Đầu bút chì (mm)"
-    min: 131
-    max: 164
+    min: 133
+    max: 162
     step: 0.1
     start: 147.5
   - key: div
