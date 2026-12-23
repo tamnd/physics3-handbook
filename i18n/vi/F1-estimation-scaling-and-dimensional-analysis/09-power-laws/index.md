@@ -1,7 +1,7 @@
 ---
 title: Luật lũy thừa trong dữ liệu
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/index.md
-source_hash: "a366007a"
+source_hash: "92a9ab1c"
 translator: agent:f1
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/summary.md
-source_hash: "e324ad6a"
+source_hash: "77774c59"
 translator: agent:f1
 reviewed_by: ""
 ---

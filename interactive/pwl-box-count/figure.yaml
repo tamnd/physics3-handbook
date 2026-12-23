@@ -33,7 +33,7 @@ readout:
     digits: 2
 say:
   pair:
-    en: "The coast touches {n} boxes of side {eps} km and {n2} boxes of twice that side. This pair gives the dimension {D}, and the fit of the five sizes gives {slope}. One pair alone can be off, because the count depends on where the lines of the grid fall."
+    en: "The coast touches {n} boxes of side {eps} km and {n2} boxes of twice that side. This pair gives the dimension {D}, and the fit of the five sizes gives {slope}. One pair on its own can be off, because the count depends on where the lines of the grid fall."
     vi: "Bờ biển chạm vào {n} ô cạnh {eps} km và {n2} ô có cạnh gấp đôi. Cặp này cho số chiều {D}, còn đường khớp của năm kích thước cho {slope}. Chỉ một cặp có thể lệch, vì số ô phụ thuộc vào chỗ các đường lưới nằm."
   coarse:
     en: "The coast touches {n} boxes of side {eps} km but only {n2} boxes of twice that side. With so few boxes, one box more or less changes the dimension {D} by much."

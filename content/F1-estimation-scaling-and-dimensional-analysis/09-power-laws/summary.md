@@ -34,7 +34,7 @@ title: Summary
 | $P$ | the power of an animal at rest | @sec:pwl-least-squares |
 | $M$ | the magnitude of an earthquake | @sec:pwl-gutenberg-richter |
 | $E$ | the energy of an earthquake | @sec:pwl-gutenberg-richter |
-| $N$ | the yearly number of earthquakes of magnitude $M$ or more, or a number of boxes | @sec:pwl-gutenberg-richter |
+| $N$ | the yearly number of earthquakes of magnitude $M$ or more, or the count of boxes | @sec:pwl-gutenberg-richter |
 | $p(x)$ | the density of a power-law tail | @sec:pwl-likelihood |
 | $x_\text{min}$ | the lower limit of a power-law tail | @sec:pwl-likelihood |
 | $\hat{\alpha}$ | the maximum-likelihood exponent | @sec:pwl-likelihood |
