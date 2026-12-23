@@ -373,7 +373,7 @@ for _t, _h in LAB:
 # ------------------------------------------------------------------------------------------ exercises of part 2, made up
 EXR_DROP = [(10, 2.27), (30, 2.55), (100, 2.85), (300, 3.18), (1000, 3.57), (3000, 4.01)]   # s, mm; V = 2 mm^3
 EXR_TUBE = [(0.1, 13.5), (0.2, 18.9), (0.3, 23.1), (0.4, 26.9), (0.5, 29.8)]                  # s, mm; r = 0.05 mm
-EXR_GUD = [(1, 0.96), (2, 1.52), (5, 3.09), (10, 5.05), (20, 8.3), (50, 15.32)]              # us before t_c, mm
+EXR_GUD = [(0.1, 0.96), (0.2, 1.52), (0.5, 3.09), (1, 5.05), (2, 8.3), (5, 15.32)]          # us before t_c, mm
 DROP_N, DROP_UN, _, _ = fit([lg(t) for t, _ in EXR_DROP], [lg(r) for _, r in EXR_DROP])
 GUD_N, GUD_UN, _, _ = fit([lg(t) for t, _ in EXR_GUD], [lg(r) for _, r in EXR_GUD])
 TUBE_K = sum(t * h * h for t, h in EXR_TUBE) / sum(t * t for t, _ in EXR_TUBE) * 1e-6        # m^2/s, h^2 = k t

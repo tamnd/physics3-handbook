@@ -266,21 +266,21 @@ By @eq:ssm-tanner, the time goes as $R^{10}$.
 
 (b) $R_0 = (4.2 \times 10^{6}/10^{5})^{1/3}\ \unit{m} = 42^{1/3}\ \unit{m} = \qty{3.48}{m}$.
 
-(c) The window goes from 0.58 m to 1.74 m, a factor of 3. For Trinity the factor is about 40. Both ends of the window go as the cube root of the energy, so their ratio does not depend on the energy. It depends on the energy per mass of the charge. A nuclear charge holds about $10^{6}$ times more energy per mass than TNT, and that makes its window wider.
+(c) The window goes from 0.58 m to 1.74 m, a factor of 3. For Trinity the factor is about 40. Both ends of the window go as the cube root of the energy, so their ratio does not depend on the energy. It depends on the energy per mass of the charge, because the window opens when the front has swept up the mass of the charge. For Trinity that is the whole bomb of about 5 t. Its 16.6 kt from 5 t is about 3000 times the energy per mass of TNT. The ratio of the ends goes as the cube root, and $3000^{1/3} = 14$ turns the factor 3 into about 40. A factor of $10^{6}$ would give 300.
 
 (d) @eq:ssm-blast gives $t = (R/\xi_0)^{5/2} (\rho_0/E)^{1/2}$, with $(\rho_0/E)^{1/2} = \qty{5.35e-4}{s/m^{5/2}}$. At 0.58 m, $t = \qty{1.3e-4}{s}$, and at 1.74 m, $t = \qty{2.0e-3}{s}$. The window lasts less than 2 ms. A camera with $10^{5}$ frames per second takes about 13 frames before the window opens and about 200 in it.
 :::
 
 ::: answer exr:ssm-guderley-data
-(a) $\beta = 0.708$. (b) 1 % below 0.717. (c) About 360 m/s. (d) $U \propto R^{1 - 1/\beta} = R^{-0.41}$.
+(a) $\beta = 0.708$. (b) 1 % below 0.717. (c) About 3600 m/s. (d) $U \propto R^{1 - 1/\beta} = R^{-0.41}$.
 :::
 
 ::: solution exr:ssm-guderley-data
-(a) $\beta = \log_{10}(15.32/0.96)/\log_{10} 50 = 1.203/1.699 = 0.708$.
+(a) $\beta = \log_{10}(15.32/0.96)/\log_{10}(5/0.1) = 1.203/1.699 = 0.708$.
 
 (b) It lies 1 % below 0.717. A fit of all six points gives 0.716.
 
-(c) Write $\tau = t_\text{c} - t$, so $R = K\tau^{\beta}$. The front moves inward, and its speed is $U = -\mathrm{d}R/\mathrm{d}t = \beta K \tau^{\beta - 1} = \beta R/\tau$. At $\qty{10}{\mu s}$, $U = 0.708 \times \qty{5.05}{mm}/\qty{10}{\mu s} = \qty{358}{m/s}$.
+(c) Write $\tau = t_\text{c} - t$, so $R = K\tau^{\beta}$. The front moves inward, and its speed is $U = -\mathrm{d}R/\mathrm{d}t = \beta K \tau^{\beta - 1} = \beta R/\tau$. At $\qty{1}{\mu s}$, $U = 0.708 \times \qty{5.05}{mm}/\qty{1}{\mu s} = \qty{3580}{m/s}$. If the gas ahead is air at 20 °C, that is 10 times the speed of sound, and at $\qty{5}{\mu s}$ it is still 6 times. So the shock is strong, as @eq:ssm-jump needs.
 
 (d) From $R = K\tau^{\beta}$, $\tau = (R/K)^{1/\beta}$. So $U = \beta R/\tau = \beta K^{1/\beta} R^{1 - 1/\beta}$. With $\beta = 0.708$, the exponent is $1 - 1/0.708 = -0.41$. The speed grows as the radius gets smaller, and it has no limit at $R = 0$.
 :::

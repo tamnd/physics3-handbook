@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/exercises.md
-source_hash: "9a635493"
+source_hash: "c649be11"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Một khối thuốc nổ 1 kg TNT, giải phóng $\qty{4.2e6}{J}$, nổ trong k
 :::
 
 ::: exercise exr:ssm-guderley-data {level=2 kind=data}
-@fig:ssm-exr-guderley cho các bán kính giả định của một sóng xung kích chạy vào trong qua một quả cầu khí. Chúng được vẽ theo thời gian $t_\text{c} - t$ còn lại trước khi sóng xung kích tới tâm. (a) Hãy tìm số mũ $\beta$ của @eq:ssm-guderley từ các điểm tại $\qty{1}{\mu s}$ và tại $\qty{50}{\mu s}$. (b) So sánh nó với 0,717. (c) Hãy chứng tỏ rằng tốc độ của mặt sóng là $\beta R/(t_\text{c} - t)$, và tìm nó tại $\qty{10}{\mu s}$. (d) Tốc độ tăng không giới hạn khi $R$ tiến về không. Hãy chứng tỏ rằng nó tăng theo $R^{1 - 1/\beta}$.
+@fig:ssm-exr-guderley cho các bán kính giả định của một sóng xung kích chạy vào trong qua một quả cầu khí. Chúng được vẽ theo thời gian $t_\text{c} - t$ còn lại trước khi sóng xung kích tới tâm. (a) Hãy tìm số mũ $\beta$ của @eq:ssm-guderley từ các điểm tại $\qty{0.1}{\mu s}$ và tại $\qty{5}{\mu s}$. (b) So sánh nó với 0,717. (c) Hãy chứng tỏ rằng tốc độ của mặt sóng là $\beta R/(t_\text{c} - t)$, và tìm nó tại $\qty{1}{\mu s}$. (d) Tốc độ tăng không giới hạn khi $R$ tiến về không. Hãy chứng tỏ rằng nó tăng theo $R^{1 - 1/\beta}$.
 :::
 
 ::: figure fig:ssm-exr-guderley {fig=f1-10-exr-guderley width=0.6}

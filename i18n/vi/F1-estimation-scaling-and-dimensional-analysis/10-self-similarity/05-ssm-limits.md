@@ -50,7 +50,7 @@ trong đó $t_\text{c}$ là thời điểm mặt sóng tới tâm. Với $\gamma
 
 Vì sao thứ nguyên không cho $\beta$? Với vụ nổ đi ra ngoài, năng lượng $E$ ở lại trong dòng chảy, và nó mang đơn vị của mình vào danh sách. Trong sóng xung kích chạy vào trong, không có đại lượng nào loại này giữ cố định. Áp suất tại mặt sóng tăng lên. Nhưng năng lượng trong vùng co lại gần mặt sóng thì giảm, vì phần lớn năng lượng ở lại trong chất khí xa hơn ở phía ngoài. Cái còn lại từ lúc đầu là một hằng số có đơn vị chứa lũy thừa $\beta$. Chưa biết $\beta$ thì chưa biết đơn vị của nó. Số mũ được tìm từ các phương trình của dòng chảy, như giá trị duy nhất làm cho phân bố phía sau mặt sóng trơn. Barenblatt gọi điều này là **tự đồng dạng loại hai** [@barenblatt2003]. Ở loại một, thứ nguyên cho số mũ, như trong @eq:ssm-blast.
 
-Giọt loang của @sec:ssm-rising-liquids nằm giữa hai loại. Thứ nguyên cho một hàm của hai nhóm, và thêm một định luật, định luật của mép, biến nó thành một lũy thừa với số mũ 1/10. Trong những trường hợp như vậy, một phép thu gọn dữ liệu, như ở @sec:ssm-similarity-variable, tìm số mũ từ các phép đo. Bạn thay đổi số mũ cho tới khi các đường cong của mọi thời điểm rơi vào một đường cong.
+Giọt loang của @sec:ssm-rising-liquids nằm giữa hai loại. Thứ nguyên cho một hàm của hai nhóm, và thêm một định luật, định luật của mép, biến nó thành một lũy thừa với số mũ 1/10. Trong những trường hợp như vậy, một phép chập dữ liệu, như ở @sec:ssm-similarity-variable, tìm số mũ từ các phép đo. Bạn thay đổi số mũ cho tới khi các đường cong của mọi thời điểm rơi vào một đường cong.
 
 ::: check chk:ssm-limits
 1. Hãy tìm $R_0$ của @eq:ssm-r0 cho một vụ nổ $\qty{4e9}{J}$ trong không khí với $p_0 = \qty{1e5}{Pa}$.

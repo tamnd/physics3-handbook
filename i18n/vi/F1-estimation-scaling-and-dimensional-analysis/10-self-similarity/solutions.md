@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/solutions.md
-source_hash: "bc705c3b"
+source_hash: "63e24951"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -270,21 +270,21 @@ Theo @eq:ssm-tanner, thời gian tỉ lệ với $R^{10}$.
 
 (b) $R_0 = (4.2 \times 10^{6}/10^{5})^{1/3}\ \unit{m} = 42^{1/3}\ \unit{m} = \qty{3.48}{m}$.
 
-(c) Cửa sổ đi từ 0,58 m tới 1,74 m, một thừa số 3. Với Trinity, thừa số là khoảng 40. Cả hai đầu của cửa sổ tỉ lệ với căn bậc ba của năng lượng, nên tỉ số của chúng không phụ thuộc vào năng lượng. Nó phụ thuộc vào năng lượng trên một đơn vị khối lượng của khối thuốc nổ. Một khối thuốc nổ hạt nhân chứa năng lượng trên một đơn vị khối lượng lớn hơn TNT khoảng $10^{6}$ lần, và điều đó làm cửa sổ của nó rộng hơn.
+(c) Cửa sổ đi từ 0,58 m tới 1,74 m, một thừa số 3. Với Trinity, thừa số là khoảng 40. Cả hai đầu của cửa sổ tỉ lệ với căn bậc ba của năng lượng, nên tỉ số của chúng không phụ thuộc vào năng lượng. Nó phụ thuộc vào năng lượng trên một đơn vị khối lượng của khối thuốc nổ, vì cửa sổ mở ra khi mặt sóng đã quét qua một khối lượng không khí bằng khối lượng của khối thuốc nổ. Với Trinity, đó là cả quả bom, khoảng 5 t. 16,6 kt từ 5 t là khoảng 3000 lần năng lượng trên một đơn vị khối lượng của TNT. Tỉ số giữa hai đầu tỉ lệ với căn bậc ba, và $3000^{1/3} = 14$ biến thừa số 3 thành khoảng 40. Một thừa số $10^{6}$ sẽ cho 300.
 
 (d) @eq:ssm-blast cho $t = (R/\xi_0)^{5/2} (\rho_0/E)^{1/2}$, với $(\rho_0/E)^{1/2} = \qty{5.35e-4}{s/m^{5/2}}$. Tại 0,58 m, $t = \qty{1.3e-4}{s}$, và tại 1,74 m, $t = \qty{2.0e-3}{s}$. Cửa sổ kéo dài ít hơn 2 ms. Một máy quay với $10^{5}$ khung hình mỗi giây chụp khoảng 13 khung hình trước khi cửa sổ mở ra và khoảng 200 khung hình trong cửa sổ.
 :::
 
 ::: answer exr:ssm-guderley-data
-(a) $\beta = 0.708$. (b) Thấp hơn 0,717 khoảng 1 %. (c) Khoảng 360 m/s. (d) $U \propto R^{1 - 1/\beta} = R^{-0.41}$.
+(a) $\beta = 0.708$. (b) Thấp hơn 0,717 khoảng 1 %. (c) Khoảng 3600 m/s. (d) $U \propto R^{1 - 1/\beta} = R^{-0.41}$.
 :::
 
 ::: solution exr:ssm-guderley-data
-(a) $\beta = \log_{10}(15.32/0.96)/\log_{10} 50 = 1.203/1.699 = 0.708$.
+(a) $\beta = \log_{10}(15.32/0.96)/\log_{10}(5/0.1) = 1.203/1.699 = 0.708$.
 
 (b) Nó thấp hơn 0,717 khoảng 1 %. Một phép khớp với cả sáu điểm cho 0,716.
 
-(c) Viết $\tau = t_\text{c} - t$, khi đó $R = K\tau^{\beta}$. Mặt sóng chạy vào trong, và tốc độ của nó là $U = -\mathrm{d}R/\mathrm{d}t = \beta K \tau^{\beta - 1} = \beta R/\tau$. Tại $\qty{10}{\mu s}$, $U = 0.708 \times \qty{5.05}{mm}/\qty{10}{\mu s} = \qty{358}{m/s}$.
+(c) Viết $\tau = t_\text{c} - t$, khi đó $R = K\tau^{\beta}$. Mặt sóng chạy vào trong, và tốc độ của nó là $U = -\mathrm{d}R/\mathrm{d}t = \beta K \tau^{\beta - 1} = \beta R/\tau$. Tại $\qty{1}{\mu s}$, $U = 0.708 \times \qty{5.05}{mm}/\qty{1}{\mu s} = \qty{3580}{m/s}$. Nếu chất khí phía trước là không khí ở 20 °C, tốc độ đó gấp 10 lần tốc độ âm thanh, và tại $\qty{5}{\mu s}$ nó vẫn gấp 6 lần. Vậy sóng xung kích là mạnh, như @eq:ssm-jump cần.
 
 (d) Từ $R = K\tau^{\beta}$, ta có $\tau = (R/K)^{1/\beta}$. Vậy $U = \beta R/\tau = \beta K^{1/\beta} R^{1 - 1/\beta}$. Với $\beta = 0.708$, số mũ là $1 - 1/0.708 = -0.41$. Tốc độ tăng khi bán kính nhỏ đi, và nó không có giới hạn tại $R = 0$.
 :::

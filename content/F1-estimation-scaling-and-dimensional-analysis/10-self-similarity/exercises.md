@@ -97,7 +97,7 @@ A charge of 1 kg of TNT, which releases $\qty{4.2e6}{J}$, goes off in air with $
 :::
 
 ::: exercise exr:ssm-guderley-data {level=2 kind=data}
-@fig:ssm-exr-guderley gives made-up radii of a shock that runs inward through a ball of gas. They are plotted against the time $t_\text{c} - t$ that is left before the shock reaches the centre. (a) Find the exponent $\beta$ of @eq:ssm-guderley from the points at $\qty{1}{\mu s}$ and at $\qty{50}{\mu s}$. (b) Compare it with 0.717. (c) Show that the speed of the front is $\beta R/(t_\text{c} - t)$, and find it at $\qty{10}{\mu s}$. (d) The speed grows without a limit as $R$ goes to zero. Show that it grows as $R^{1 - 1/\beta}$.
+@fig:ssm-exr-guderley gives made-up radii of a shock that runs inward through a ball of gas. They are plotted against the time $t_\text{c} - t$ that is left before the shock reaches the centre. (a) Find the exponent $\beta$ of @eq:ssm-guderley from the points at $\qty{0.1}{\mu s}$ and at $\qty{5}{\mu s}$. (b) Compare it with 0.717. (c) Show that the speed of the front is $\beta R/(t_\text{c} - t)$, and find it at $\qty{1}{\mu s}$. (d) The speed grows without a limit as $R$ goes to zero. Show that it grows as $R^{1 - 1/\beta}$.
 :::
 
 ::: figure fig:ssm-exr-guderley {fig=f1-10-exr-guderley width=0.6}
