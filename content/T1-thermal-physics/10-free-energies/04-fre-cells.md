@@ -37,7 +37,7 @@ The table gives the enthalpy, counted from the elements, and the entropy of one 
 *Solve.* Take the products less what was there at the start. The enthalpy changes by $-350.5 - 959.0 + 2 \times 520.0 = \qty{-269.5}{kJ/mol}$. The entropy changes by $43.2 + 113.7 - 41.63 - 2 \times 52.8 = \qty{9.7}{J/(mol.K)}$, so $T\,\Delta S = \qty{2.9}{kJ/mol}$. Then $\Delta G = -269.5 - 2.9 = \qty{-272.4}{kJ/mol}$, and
 $$ \mathcal{E} = \frac{\qty{272400}{J/mol}}{2 \times \qty{96485}{C/mol}} = \qty{1.41}{V} . $$
 
-*Check.* A joule divided by a coulomb is a volt. A new cell shows up to \qty{1.6}{V}. The table holds the hard black mineral, and the factory uses a powder with other crystals, which has more Gibbs energy to give. A table of energies made in a laboratory for rocks comes within an eighth of the label on a battery.
+*Check.* A joule divided by a coulomb is a volt. A new cell shows up to \qty{1.6}{V}. The table holds the hard black mineral, and the factory uses a powder with other crystals, which has more Gibbs energy to give. A table of energies made in a laboratory for rocks comes within a tenth of the label on a battery.
 :::
 
 ## The heat of a cell

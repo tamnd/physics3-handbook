@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-08-orbits.py in Vietnamese.
+'proton': 'proton'
+'electron': 'electron'
+'Two panels. Panel (a): a dot labelled proton at the centre of a circle of radius r. A smaller dot on the circle, labelled electron, has an arrow along the circle labelled v and an arrow towards the proton labelled F. Panel (b): four circles around the same centre, labelled n equals 1, 2, 3 and 4, with radii in the ratio 1 to 4 to 9 to 16. A scale bar is labelled 0.5 nm.': 'Hai ô. Ô (a): một chấm có nhãn proton ở tâm một đường tròn bán kính r. Một chấm nhỏ hơn trên đường tròn, có nhãn electron, mang một mũi tên dọc theo đường tròn có nhãn v và một mũi tên hướng về proton có nhãn F. Ô (b): bốn đường tròn cùng tâm, có nhãn n bằng 1, 2, 3 và 4, với các bán kính theo tỉ lệ 1 : 4 : 9 : 16. Một thước tỉ lệ có nhãn 0,5 nm.'

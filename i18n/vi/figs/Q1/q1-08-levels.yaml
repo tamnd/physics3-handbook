@@ -1,0 +1,9 @@
+# The labels of figs/Q1/q1-08-levels.py in Vietnamese.
+'Lyman': 'Lyman'
+'Balmer': 'Balmer'
+'Paschen': 'Paschen'
+'ionization': 'ion hoá'
+'ultraviolet': 'tử ngoại'
+'visible': 'nhìn thấy'
+'infrared': 'hồng ngoại'
+'A diagram of horizontal lines, the levels of hydrogen, on a vertical axis of the energy from minus 14 eV to 0. The lowest line, n equals 1, is at minus 13.6 eV. Above it are n equals 2 at minus 3.4 eV, n equals 3 at minus 1.5 eV and more lines that crowd below a dashed line at 0 eV labelled ionization. Downward arrows from the higher levels end on n equals 1 in a group labelled Lyman, ultraviolet, on n equals 2 in a group labelled Balmer, visible, and on n equals 3 in a group labelled Paschen, infrared.': 'Một sơ đồ gồm các đường nằm ngang, các mức của hiđrô, trên một trục năng lượng thẳng đứng từ âm 14 eV đến 0. Đường thấp nhất, n bằng 1, ở âm 13,6 eV. Phía trên là n bằng 2 ở âm 3,4 eV, n bằng 3 ở âm 1,5 eV và nhiều đường nữa dồn lại dưới một đường nét đứt tại 0 eV có nhãn ion hoá. Các mũi tên hướng xuống từ những mức cao hơn dừng trên n bằng 1 trong một nhóm có nhãn Lyman, tử ngoại, trên n bằng 2 trong một nhóm có nhãn Balmer, nhìn thấy, và trên n bằng 3 trong một nhóm có nhãn Paschen, hồng ngoại.'

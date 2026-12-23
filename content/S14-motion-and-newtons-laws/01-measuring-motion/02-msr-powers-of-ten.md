@@ -37,7 +37,7 @@ To change a prefix, replace it by its power of ten: $\qty{250}{ms} = 250 \times 
 How can a camera shutter and a year share one axis? @fig:msr-time-ladder shows the way with some times of this volume. The shortest are a camera shutter, \qty{1}{ms}; the start reaction of Bolt in Berlin, \qty{0.146}{s}; and a blink, a few tenths of a second. Then come the 100 m of Bolt, \qty{9.58}{s}; a school lesson of 45 min; a day; and a year. Each step along the axis multiplies the time by 10, so equal steps are equal factors. An axis of this kind is a *log scale*. A thousandth of a second and a year fit on one page, although the year is about $3 \times 10^{10}$ times as long.
 
 ::: figure fig:msr-time-ladder {fig=s14-01-time-ladder width=1 interactive=msr-powers-of-ten}
-Times from \qty{1}{ms} to one year on a log scale, where each step multiplies the time by 10. The marks are a camera shutter, the start reaction of Bolt, a blink, his 100 m, a school lesson, a day and a year. On the site you can zoom along the axis, and the time under the cursor shows in scientific notation.
+Times from \qty{1}{ms} to one year on a log scale, where each step multiplies the time by 10. The marks are a camera shutter, the start reaction of Bolt, a blink, his 100 m, a school lesson, a day and a year. On the site one slider moves a mark along the axis and shows its time in scientific notation, and another slider zooms in.
 :::
 
 @fig:msr-length-ladder does the same for lengths, from a bacterium to the Earth. Mechanics as this book teaches it works on the whole of both ladders. It fails only at much smaller scales, inside the atom, and at speeds near the speed of light.

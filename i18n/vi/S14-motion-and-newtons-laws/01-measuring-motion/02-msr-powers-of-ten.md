@@ -1,7 +1,7 @@
 ---
 title: Số rất lớn và số rất nhỏ
 source: content/S14-motion-and-newtons-laws/01-measuring-motion/02-msr-powers-of-ten.md
-source_hash: "0de34e42"
+source_hash: "5dbf4de1"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Một **tiền tố** đặt trước một đơn vị nhân đơn vị đó v�
 Làm sao màn trập máy ảnh và một năm cùng nằm được trên một trục? @fig:msr-time-ladder cho thấy cách làm với một số thời gian của cuốn sách này. Ngắn nhất là màn trập máy ảnh, \qty{1}{ms}; phản xạ xuất phát của Bolt ở Berlin, \qty{0.146}{s}; và một cái chớp mắt, vài phần mười giây. Sau đó là 100 m của Bolt, \qty{9.58}{s}; một tiết học 45 phút; một ngày; và một năm. Mỗi bước dọc theo trục nhân thời gian với 10, nên các bước bằng nhau là các thừa số bằng nhau. Một trục kiểu này là một *thang lôga*. Một phần nghìn giây và một năm nằm vừa trên một trang, dù một năm dài gấp khoảng $3 \times 10^{10}$ lần.
 
 ::: figure fig:msr-time-ladder {fig=s14-01-time-ladder width=1 interactive=msr-powers-of-ten}
-Các thời gian từ \qty{1}{ms} đến một năm trên một thang lôga, trong đó mỗi bước nhân thời gian với 10. Các dấu là màn trập máy ảnh, phản xạ xuất phát của Bolt, một cái chớp mắt, 100 m của anh, một tiết học, một ngày và một năm. Trên trang web, bạn có thể phóng to dọc theo trục, và thời gian dưới con trỏ hiện ra bằng kí hiệu khoa học.
+Các thời gian từ \qty{1}{ms} đến một năm trên một thang lôga, trong đó mỗi bước nhân thời gian với 10. Các dấu là màn trập máy ảnh, phản xạ xuất phát của Bolt, một cái chớp mắt, 100 m của anh, một tiết học, một ngày và một năm. Trên trang web, một thanh trượt di chuyển một dấu dọc theo trục và cho thời gian của dấu đó bằng kí hiệu khoa học, còn thanh trượt kia phóng to trục.
 :::
 
 @fig:msr-length-ladder làm điều tương tự cho độ dài, từ một vi khuẩn đến Trái Đất. Cơ học mà cuốn sách này dạy đúng trên toàn bộ cả hai thang. Nó chỉ sai ở những thang nhỏ hơn nhiều, bên trong nguyên tử, và ở những tốc độ gần tốc độ ánh sáng.

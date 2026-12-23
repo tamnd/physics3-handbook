@@ -1,7 +1,7 @@
 ---
 title: "Pin và phản ứng"
 source: content/T1-thermal-physics/10-free-energies/04-fre-cells.md
-source_hash: "675eae4a"
+source_hash: "644123b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Bảng dưới cho entanpi, tính từ các nguyên tố, và entropy của mộ
 *Giải.* Lấy các chất sau phản ứng trừ đi các chất ban đầu. Entanpi biến thiên $-350{,}5 - 959{,}0 + 2 \times 520{,}0 = \qty{-269.5}{kJ/mol}$. Entropy biến thiên $43{,}2 + 113{,}7 - 41{,}63 - 2 \times 52{,}8 = \qty{9.7}{J/(mol.K)}$, nên $T\,\Delta S = \qty{2.9}{kJ/mol}$. Khi đó $\Delta G = -269{,}5 - 2{,}9 = \qty{-272.4}{kJ/mol}$, và
 $$ \mathcal{E} = \frac{\qty{272400}{J/mol}}{2 \times \qty{96485}{C/mol}} = \qty{1.41}{V} . $$
 
-*Kiểm tra.* Jun chia cho culông là vôn. Viên pin mới cho tới \qty{1.6}{V}. Bảng số nói về thứ khoáng vật đen và cứng, còn nhà máy dùng một loại bột có tinh thể khác, sẵn nhiều năng lượng Gibbs hơn để cho đi. Một bảng năng lượng mà phòng thí nghiệm lập ra cho đá lại nói đúng con số trên vỏ pin, chỉ lệch chưa tới một phần tám.
+*Kiểm tra.* Jun chia cho culông là vôn. Viên pin mới cho tới \qty{1.6}{V}. Bảng số nói về thứ khoáng vật đen và cứng, còn nhà máy dùng một loại bột có tinh thể khác, sẵn nhiều năng lượng Gibbs hơn để cho đi. Một bảng năng lượng mà phòng thí nghiệm lập ra cho đá lại nói đúng con số trên vỏ pin, chỉ lệch chưa tới một phần mười.
 :::
 
 ## Nhiệt của viên pin

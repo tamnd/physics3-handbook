@@ -1,0 +1,66 @@
+# S14, chapter 1, fig:msr-dot-plot (sec:msr-how-sure). A dot plot of simulated hand times of one 100 m run. The
+# reader sets how many times are shown, from 1 to 40; the first 20 are the times of the still and the text. The
+# picture gives the mean, the range and the result, the mean plus or minus half the range. As times are added, the
+# mean settles near 14.37 s, while the range can only grow. The start is the 20 times of the text.
+inputs:
+  - key: N
+    label:
+      en: "Number of times"
+      vi: "Số thời gian"
+    min: 1
+    max: 40
+    step: 1
+    start: 20
+readout:
+  - key: mean
+    label:
+      en: "Mean"
+      vi: "Giá trị trung bình"
+    unit: "s"
+    digits: 3
+  - key: range
+    label:
+      en: "Range"
+      vi: "Khoảng biến thiên"
+    unit: "s"
+    digits: 2
+  - key: u
+    label:
+      en: "Half the range"
+      vi: "Nửa khoảng biến thiên"
+    unit: "s"
+    digits: 3
+say:
+  one:
+    en: "With one time there is no range, so you cannot tell how sure the time is. Add more times."
+    vi: "Với một thời gian thì chưa có khoảng biến thiên, nên bạn không biết thời gian đó chắc chắn tới đâu. Hãy thêm thời gian."
+  few:
+    en: "With {N} times the range is {range} s. The rule of half the range is for sets of about 5 to 20 readings, so add a few more."
+    vi: "Với {N} thời gian, khoảng biến thiên là {range} s. Quy tắc nửa khoảng biến thiên dùng cho các tập khoảng 5 tới 20 số đọc, nên hãy thêm vài thời gian nữa."
+  example:
+    en: "These are the 20 times of the text. The mean is {mean} s and the range is {range} s, so the result is 14.4 s ± 0.1 s."
+    vi: "Đây là 20 thời gian trong bài. Giá trị trung bình là {mean} s và khoảng biến thiên là {range} s, nên kết quả là 14,4 s ± 0,1 s."
+  set:
+    en: "With {N} times the mean is {mean} s and half the range is {u} s. Each new time moves the mean only a little."
+    vi: "Với {N} thời gian, giá trị trung bình là {mean} s và nửa khoảng biến thiên là {u} s. Mỗi thời gian mới chỉ làm giá trị trung bình đổi một chút."
+  many:
+    en: "With {N} times the mean is still near 14.37 s, at {mean} s, while the range is {range} s and can only grow. For large sets, later volumes use the standard deviation instead."
+    vi: "Với {N} thời gian, giá trị trung bình vẫn gần 14,37 s, là {mean} s, còn khoảng biến thiên là {range} s và chỉ có thể tăng thêm. Với các tập lớn, các tập sách sau dùng độ lệch chuẩn thay cho nó."
+# The values, from python3: the mean, the range and half the range of the first N times. The say is one for a
+# single time; else few under 5 times; else example at the 20 times of the text; else set under 20 and many above.
+checks:
+  # the start: the 20 times of the text, mean 14.375 s, range 0.25 s
+  - in: {}
+    out: {N: 20, mean: 14.375, range: 0.25, u: 0.125, say: example}
+  - in: {N: 1}
+    out: {mean: 14.37, range: 0, say: one}
+  - in: {N: 2}
+    out: {mean: 14.33, range: 0.08, say: few}
+  - in: {N: 5}
+    out: {mean: 14.372, range: 0.17, say: set}
+  - in: {N: 10}
+    out: {mean: 14.368, range: 0.25, say: set}
+  - in: {N: 30}
+    out: {mean: 14.372333333333334, range: 0.28, say: many}
+  - in: {N: 40}
+    out: {mean: 14.3765, range: 0.28, u: 0.14, say: many}

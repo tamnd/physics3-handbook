@@ -13,7 +13,7 @@ Phần lớn lỗi là ở chữ *tự do*. Nghe nó như thể của cho không
 :::
 
 ::: misconception mis:fre-all-energy (Toàn bộ năng lượng của một vật đều biến thành công được)
-Một kilôgam nước ở \qty{40}{°C} có nhiều hơn \qty{84}{kJ} năng lượng so với ở \qty{20}{°C}, và trong căn phòng \qty{20}{°C} thì nhiều nhất \qty{2.7}{kJ} trong số đó nâng được vật nặng (@sec:fre-available-work). Phần còn lại phải ra phòng dưới dạng nhiệt. Cũng có khi ngược lại. Chất khí nở ra đã sinh công mà năng lượng của nó không hề thay đổi.
+Một kilôgam nước ở \qty{40}{°C} có năng lượng lớn hơn ở \qty{20}{°C} một lượng \qty{84}{kJ}, và trong căn phòng \qty{20}{°C} thì nhiều nhất \qty{2.7}{kJ} trong số đó nâng được vật nặng (@sec:fre-available-work). Phần còn lại phải ra phòng dưới dạng nhiệt. Cũng có khi ngược lại. Chất khí nở ra đã sinh công mà năng lượng của nó không hề thay đổi.
 :::
 
 ::: misconception mis:fre-stored (Năng lượng Gibbs là kho năng lượng nằm trong vật)
