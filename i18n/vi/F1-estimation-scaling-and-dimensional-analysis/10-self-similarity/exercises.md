@@ -63,3 +63,51 @@ Các bán kính giả định của mặt sóng của một vụ nổ nhỏ tron
 ::: exercise exr:ssm-energy-shell {level=3 kind=derivation}
 Hãy lấy một mô hình thô hơn của vụ nổ. Toàn bộ không khí mà mặt sóng đã quét qua chuyển động cùng mặt sóng, trong một lớp vỏ mỏng có bán kính $R$ và tốc độ $U = \mathrm{d}R/\mathrm{d}t$. Năng lượng $E$ chỉ là động năng của lớp vỏ. (a) Hãy viết $E$ theo $\rho_0$, $R$ và $U$. (b) Thử $R = K t^{\beta}$ và tìm $\beta$ và $K$. (c) Hãy viết $K$ dưới dạng một con số nhân với $(E/\rho_0)^{1/5}$, và so sánh con số đó với $\xi_0 = 1.033$. Vì sao nó khác?
 :::
+
+## Chất lỏng dâng lên và giọt chất lỏng loang ra
+
+::: exercise exr:ssm-strip-time {level=1 kind=computation}
+Mặt ướt trong một dải giấy lọc ở cao 2 cm trên mặt nước sau 30 s. (a) Dùng @eq:ssm-washburn để tìm lúc nó ở cao 4 cm và lúc nó ở cao 6 cm trên mặt nước. (b) Độ cao Jurin của loại giấy này là 15 cm. Thời gian nào trong hai thời gian của bạn đáng tin hơn, và thời gian thật dài hơn hay ngắn hơn thời gian của định luật căn bậc hai?
+:::
+
+::: exercise exr:ssm-tanner-wait {level=1 kind=computation}
+Một giọt dầu silicone trên kính có bán kính 3,0 mm sau 10 phút. (a) Dùng @eq:ssm-tanner để tìm lúc bán kính của nó là 4,0 mm. (b) Sau 1 phút, bán kính của nó là bao nhiêu? (c) Thời gian phải tăng lên bao nhiêu lần để bán kính gấp đôi?
+:::
+
+::: exercise exr:ssm-tube-data {level=2 kind=data}
+@fig:ssm-exr-tube cho các số đọc giả định của nước dâng lên trong một ống thủy tinh sạch, trong 10 ms đầu tiên. (a) Hãy tìm hệ số góc của $h^{2}$ theo $t$, theo mét vuông trên giây. (b) Dùng @eq:ssm-washburn với $\gamma_\mathrm{s} = \qty{0.072}{N/m}$, $\mu = \qty{1.0e-3}{Pa.s}$ và $\theta = 0$ để tìm bán kính trong của ống. (c) Hãy tìm độ cao Jurin và $\tau_\text{J}$ của ống này. (d) Các số đọc có nằm trong cửa sổ của định luật căn bậc hai không?
+:::
+
+::: figure fig:ssm-exr-tube {fig=f1-10-exr-tube width=0.6}
+Các số đọc giả định của độ cao của nước trong một ống thủy tinh sạch, vẽ dưới dạng $h^{2}$ theo thời gian, cho @exr:ssm-tube-data.
+:::
+
+::: exercise exr:ssm-drop-data {level=2 kind=data}
+@fig:ssm-exr-drop cho các số đọc giả định của bán kính của một giọt dầu silicone $\qty{2}{mm^3}$ trên kính. (a) Dùng điểm đầu tiên và điểm cuối cùng để tìm số mũ $n$ của $R \propto t^{n}$. (b) So sánh nó với @eq:ssm-tanner. (c) Theo @sec:ssm-rising-liquids, $R^{10}$ tỉ lệ với $V^{3} t$. Hãy tìm bán kính của một giọt $\qty{1}{mm^3}$ của cùng loại dầu sau 1000 s, và so sánh nó với @fig:ssm-tanner.
+:::
+
+::: figure fig:ssm-exr-drop {fig=f1-10-exr-drop width=0.6}
+Các số đọc giả định của bán kính của một giọt dầu silicone đang loang theo thời gian, trên các trục logarit, cho @exr:ssm-drop-data.
+:::
+
+::: exercise exr:ssm-chromatography {level=1 kind=context}
+Trong sắc kí giấy, một dải giấy đứng với một đầu nhúng trong dung môi. Dung môi dâng lên theo dải giấy và mang theo các thành phần của một chấm mực, mỗi thành phần với tốc độ riêng. Một mặt dung môi tới 2 cm sau 1 phút. (a) Nếu định luật căn bậc hai đúng, khi nào nó tới 10 cm? (b) Vì sao hướng dẫn của một phép thử như vậy thường bảo dừng ở khoảng 10 cm, và không chờ mặt dung môi dừng lại?
+:::
+
+## Nơi tự đồng dạng kết thúc
+
+::: exercise exr:ssm-blast-window {level=2 kind=estimation}
+Một khối thuốc nổ 1 kg TNT, giải phóng $\qty{4.2e6}{J}$, nổ trong không khí với $\rho_0 = \qty{1.2}{kg/m^3}$ và $p_0 = \qty{1e5}{Pa}$. (a) Hãy tìm bán kính của quả cầu không khí có khối lượng bằng khối lượng của khối thuốc nổ. (b) Hãy tìm $R_0$ của @eq:ssm-r0. (c) Lấy cửa sổ của vụ nổ mạnh là khoảng từ (a) tới $R_0/2$. Hãy tìm thừa số giữa hai đầu của nó, và so sánh với thừa số khoảng 40 của Trinity. (d) Dùng @eq:ssm-blast với $\xi_0 = 1.033$ để tìm thời điểm của hai đầu. Một máy quay cần gì để quay được cửa sổ này?
+:::
+
+::: exercise exr:ssm-guderley-data {level=2 kind=data}
+@fig:ssm-exr-guderley cho các bán kính giả định của một sóng xung kích chạy vào trong qua một quả cầu khí. Chúng được vẽ theo thời gian $t_\text{c} - t$ còn lại trước khi sóng xung kích tới tâm. (a) Hãy tìm số mũ $\beta$ của @eq:ssm-guderley từ các điểm tại $\qty{1}{\mu s}$ và tại $\qty{50}{\mu s}$. (b) So sánh nó với 0,717. (c) Hãy chứng tỏ rằng tốc độ của mặt sóng là $\beta R/(t_\text{c} - t)$, và tìm nó tại $\qty{10}{\mu s}$. (d) Tốc độ tăng không giới hạn khi $R$ tiến về không. Hãy chứng tỏ rằng nó tăng theo $R^{1 - 1/\beta}$.
+:::
+
+::: figure fig:ssm-exr-guderley {fig=f1-10-exr-guderley width=0.6}
+Các bán kính giả định của một sóng xung kích chạy vào trong, theo thời gian trước khi nó tới tâm, trên các trục logarit, cho @exr:ssm-guderley-data.
+:::
+
+::: exercise exr:ssm-rise-full {level=3 kind=derivation}
+Dòng chảy Poiseuille cho $(8 \mu h/r_\text{t}^{2})\, \mathrm{d}h/\mathrm{d}t = \Delta p - w h$ với một cột nước có tính cả trọng lượng. (a) Viết nó với $x = h/h_\text{J}$ và $s = t/\tau_\text{J}$, với $h_\text{J}$ và $\tau_\text{J}$ của @eq:ssm-jurin và @eq:ssm-tau-jurin. Hãy chứng tỏ rằng nó trở thành $x\, \mathrm{d}x/\mathrm{d}s = 1 - x$. (b) Tách biến và lấy tích phân từ $x = 0$ tại $s = 0$ để tìm @eq:ssm-rise-full. (c) Khai triển logarit với $x$ nhỏ và tìm lại @eq:ssm-washburn. (d) Hãy tìm thời gian, theo đơn vị $\tau_\text{J}$, để cột nước đạt 90 % và 99 % của $h_\text{J}$.
+:::

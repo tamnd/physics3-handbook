@@ -33,8 +33,8 @@ The height of the wet front in a strip of paper towel against the time, from @eq
 ## A window of time
 
 The three cases have the same form. The solution holds while $t$ is long next to each time of the start and short next to each time of the walls:
-$$ t_\text{start} \ll t \ll t_\text{wall} . $$ {#eq:ssm-window}
-In this window the problem has forgotten how it started, and it has not yet felt where it ends. Barenblatt calls such a solution an **intermediate asymptotic** [@barenblatt2003]. For the sugar, $t_\text{start}$ is the time to dissolve, and $t_\text{wall}$ is $H^{2}/D$. For the blast, they are the times for the front to reach about 10 m and about 400 m. For the tube, they are the time of the meniscus and $\tau_\text{J}$.
+$$ t_1 \ll t \ll t_2 . $$ {#eq:ssm-window}
+Here $t_1$ is the longest time of the start, and $t_2$ is the shortest time of the walls. In this window the problem has forgotten how it started, and it has not yet felt where it ends. Barenblatt calls such a solution an **intermediate asymptotic** [@barenblatt2003]. For the sugar, $t_1$ is the time to dissolve, and $t_2$ is $H^{2}/D$. For the blast, they are the times for the front to reach about 10 m and about 400 m. For the tube, they are the time of the meniscus and $\tau_\text{J}$.
 
 The window also tells you how to test a law of growth. On a log-log plot the data follow a straight line only inside the window. A fit over all the points, with the start and the end, gives a wrong exponent, as Chapter 9 found for the tails of distributions.
 

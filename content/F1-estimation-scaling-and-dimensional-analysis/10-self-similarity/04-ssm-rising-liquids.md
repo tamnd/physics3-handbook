@@ -18,10 +18,10 @@ This is the **law of Lucas and Washburn**. Lucas found it in 1918 [@lucas1918], 
 
 The group under the root has the unit of $D$, square metres per second. So the front of the column moves as the front of the ink in @eq:ssm-sigma, with the coefficient $\gamma_\mathrm{s} r_\text{t} \cos\theta/(2\mu)$ in place of $2D$. The reason is the same as for diffusion. The push is fixed, and the resistance grows in proportion to the distance already covered. Each new millimetre takes longer than the one before.
 
-::: example ex:ssm-tube-rise
+::: example ex:ssm-tube-rise (Water in a thin tube)
 Water at 20 °C rises in a clean glass tube of the inner radius 0.25 mm. Find the time to reach 1 cm and the time to reach 4 cm, if the weight of the column is small.
 
-**Solution.** For water, $\gamma_\mathrm{s} = \qty{0.072}{N/m}$ and $\mu = \qty{1.0e-3}{Pa.s}$, and $\theta$ is near zero in clean glass. The coefficient of @eq:ssm-washburn is
+*Solution.* For water, $\gamma_\mathrm{s} = \qty{0.072}{N/m}$ and $\mu = \qty{1.0e-3}{Pa.s}$, and $\theta$ is near zero in clean glass. The coefficient of @eq:ssm-washburn is
 $$ \frac{\gamma_\mathrm{s} r_\text{t}}{2 \mu} = \frac{\qty{0.072}{N/m} \times \qty{0.25e-3}{m}}{2 \times \qty{1.0e-3}{Pa.s}} = \qty{9.0e-3}{m^2/s} . $$
 For 1 cm, $t = h^{2}/\qty{9.0e-3}{m^2/s} = \qty{1.1e-2}{s}$. For 4 cm, $t$ grows by the factor $4^{2} = 16$, to 0.18 s. The water fills the first centimetre in about a hundredth of a second.
 :::
@@ -45,7 +45,7 @@ A paper towel is a tangle of fibres, with gaps of a few tens of micrometres betw
 ::: example ex:ssm-strip-five (Five centimetres of paper)
 The wet front in a strip of paper towel is 1 cm above the water after 4 s. Find when it is 5 cm above the water, if the strip stays in the self-similar regime.
 
-**Solution.** By @eq:ssm-washburn, $t$ grows as $h^{2}$. Five times the height takes $5^{2} = 25$ times the time, so $t = 25 \times \qty{4}{s} = \qty{100}{s}$. The coefficient does not have to be known. One reading fixes it, and the law gives all the other times.
+*Solution.* By @eq:ssm-washburn, $t$ grows as $h^{2}$. Five times the height takes $5^{2} = 25$ times the time, so $t = 25 \times \qty{4}{s} = \qty{100}{s}$. The coefficient does not have to be known. One reading fixes it, and the law gives all the other times.
 
 *Check.* The front covers the first centimetre in 4 s and the fifth in $100 - 64 = 36$ s. The rise slows down, as the root law says.
 :::

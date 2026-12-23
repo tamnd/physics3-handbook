@@ -5029,6 +5029,10 @@ symbols:
     macro: 't_1'
     meaning: the time to fall from one lean to another
     volume: B1
+    local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the longest time of the start'
   - latex: 'F_\mathrm{f}'
     macro: 'F_\mathrm{f}'
     meaning: the friction force of the ground across the wheels
@@ -7153,12 +7157,8 @@ symbols:
     macro: '\tau_\text{J}'
     meaning: 'the time scale of the rise'
     volume: F1
-  - latex: 't_\text{start}'
-    macro: 't_\text{start}'
-    meaning: 'the longest time of the start'
-    volume: F1
-  - latex: 't_\text{wall}'
-    macro: 't_\text{wall}'
+  - latex: 't_2'
+    macro: 't_2'
     meaning: 'the shortest time of the walls'
     volume: F1
   - latex: 't_\text{c}'
