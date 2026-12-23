@@ -1,7 +1,7 @@
 ---
 title: Điểm tới hạn
 source: content/T1-thermal-physics/13-real-gases/03-rgs-critical.md
-source_hash: "00000000"
+source_hash: "8c7e756e"
 translator: agent
 reviewed_by: ""
 ---

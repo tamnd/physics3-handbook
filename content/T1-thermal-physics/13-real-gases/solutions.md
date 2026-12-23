@@ -177,7 +177,7 @@ Find $T_\mathrm{r}$ first, read $p_\mathrm{r}$ on the curve, and multiply by $p_
 
 (b) $T_\mathrm{r} = 150/209.5 = 0.716$ and $p_\mathrm{r} = 0.119$, so $p = \qty{0.66}{MPa}$.
 
-(c) Krypton follows argon to better than one per cent, since both are single round atoms. The molecule of ammonia has electric poles and pulls more strongly in some directions than in others. Its liquid holds together better at the same $T_\mathrm{r}$, and its vapour pressure lies lower. Water shows this clearly: at $T_\mathrm{r} = 0.70$ it has $p_\mathrm{r} = 0.04$ where argon has 0.10.
+(c) Krypton follows argon to better than one per cent, since both are single round atoms. The molecule of ammonia has electric poles and pulls more strongly in some directions than in others. Its liquid holds together better at the same $T_\mathrm{r}$, and its vapour pressure lies lower. Water shows this best: at $T_\mathrm{r} = 0.70$ it has $p_\mathrm{r} = 0.04$ where argon has 0.10.
 :::
 
 ::: answer exr:rgs-sealed

@@ -46,12 +46,12 @@ At \qty{300}{K} carbon dioxide has $B = \qty{-121}{cm^3/mol}$. Find the volume o
 
 *Solve.* At \qty{1.00}{bar} the ideal volume is $RT/p = 8.314 \times 300/10^5 = \qty{24.94}{L}$. With $B$ it is $24.94 - 0.12 = \qty{24.82}{L}$, and $Z = 24.82/24.94 = 0.995$. At \qty{20.0}{bar} the ideal volume is \qty{1.247}{L}, and the shift is still \qty{-0.121}{L}. So the mole takes up \qty{1.126}{L}, and $Z = 0.903$.
 
-*Check.* The measured value at \qty{20.0}{bar} is $Z = 0.893$. The first step alone is off by 0.01. At \qty{50}{bar} it would give 0.76 instead of the measured 0.69, and there the terms with $C$ and more are needed.
+*Check.* The measured value at \qty{20.0}{bar} is $Z = 0.893$. The first step by itself is off by 0.01. At \qty{50}{bar} it would give 0.76 instead of the measured 0.69, and there the terms with $C$ and more are needed.
 :::
 
 ## What $B$ says about the molecules
 
-@fig:rgs-virial shows the second virial coefficient of the five gases. All five lines have the same shape. When it is cold $B$ is large and negative, and as the gas gets warmer $B$ rises, passes through zero, and then stays near a small positive value.
+@fig:rgs-virial shows the second virial coefficient of the five gases. All five lines have the same shape. In the cold $B$ is large and negative. As the gas gets warmer, $B$ rises, passes through zero, and then stays near a small positive value.
 
 ::: figure fig:rgs-virial {fig=t1-13-virial width=0.9}
 The second virial coefficient of five gases against the temperature, worked out from measured densities [@lemmon2026]. The dots mark the Boyle temperatures, where $B = 0$. The one of carbon dioxide lies outside the graph, above \qty{700}{K}.

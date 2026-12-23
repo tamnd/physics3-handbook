@@ -1,7 +1,7 @@
 ---
 title: Khác khí lí tưởng bao xa
 source: content/T1-thermal-physics/13-real-gases/01-rgs-virial.md
-source_hash: "00000000"
+source_hash: "77f7f5e0"
 translator: agent
 reviewed_by: ""
 ---

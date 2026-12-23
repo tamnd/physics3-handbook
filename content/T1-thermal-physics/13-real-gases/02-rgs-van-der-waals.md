@@ -81,7 +81,7 @@ The rectangle under the level line and the area under the loop are equal. So the
 :::
 
 ::: definition def:rgs-maxwell (Maxwell construction)
-The **Maxwell construction** replaces the loop of an isotherm by a level line that cuts off equal areas below and above. The line lies at the pressure $p_\mathrm{s}$ at which the gas and the liquid are in equilibrium, and it ends at their molar volumes $V_\mathrm{l}$ and $V_\mathrm{g}$.
+The **Maxwell construction** replaces the loop of an isotherm by a level line that cuts off equal areas below and above. The line lies at the pressure $p_\mathrm{s}$ at which the gas and the liquid are in equilibrium. It ends at their molar volumes $V_\mathrm{l}$ and $V_\mathrm{g}$.
 :::
 
 ::: figure fig:rgs-maxwell {fig=t1-13-maxwell width=1}
@@ -106,7 +106,7 @@ so 0.706 of the moles are liquid. The liquid of one mole takes $0.706 \times 60.
 
 The parts of the loop between the level line and the maximum, or the minimum, are not nonsense. There the pressure falls when the volume grows, so small disturbances die away. Only the split into two phases would lower $F$ further, and it needs a start: a first droplet, or a first bubble. If the substance is clean and quiet, it can wait there for a long time. Such a state is called **metastable**.
 
-You have seen both kinds. Clean water in a smooth cup in a microwave oven can pass \qty{100}{°C} without boiling, and then boil over when a spoon touches it. Very clean, damp air can be cooled far below the point where dew should form. The path of a fast particle shows up in it as a line of droplets. The minimum of the loop can even lie below zero. A liquid can be stretched, like a rope, and trees do it with the water in their trunks every sunny day.
+You have seen both kinds. Clean water in a smooth cup in a microwave oven can pass \qty{100}{°C} without boiling, and then boil over when a spoon touches it. Damp air without dust can be cooled far below the point where dew should form. The path of a fast particle shows up in it as a line of droplets. The minimum of the loop can even lie below zero. A liquid can be stretched, like a rope, and trees do it with the water in their trunks every sunny day.
 
 ::: check chk:rgs-van-der-waals
 1. Which constant would you change to describe molecules that attract more strongly? Does the pressure go up or down?

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-thermal-physics/13-real-gases/summary.md
-source_hash: "00000000"
+source_hash: "2d24547f"
 translator: agent
 reviewed_by: ""
 ---

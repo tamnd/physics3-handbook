@@ -1,7 +1,7 @@
 ---
 title: Khí thực
 source: content/T1-thermal-physics/13-real-gases/index.md
-source_hash: "00000000"
+source_hash: "8cb9316f"
 translator: agent
 reviewed_by: ""
 ---

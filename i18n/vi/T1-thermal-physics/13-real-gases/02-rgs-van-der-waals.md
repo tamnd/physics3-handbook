@@ -1,7 +1,7 @@
 ---
 title: Phương trình van der Waals
 source: content/T1-thermal-physics/13-real-gases/02-rgs-van-der-waals.md
-source_hash: "00000000"
+source_hash: "379d07b9"
 translator: agent
 reviewed_by: ""
 ---

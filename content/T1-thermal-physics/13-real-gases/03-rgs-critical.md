@@ -24,7 +24,7 @@ $$ a = \frac{27R^2T_\mathrm{c}^2}{64p_\mathrm{c}} , \qquad b = \frac{RT_\mathrm{
 This is how @tbl:rgs-ab was made. The equation has only two constants, so it cannot fit all three of $T_\mathrm{c}$, $p_\mathrm{c}$ and $V_\mathrm{c}$. The volume is the test that is left over.
 
 ::: example ex:rgs-1873 (What van der Waals could predict)
-Van der Waals took his constants from Regnault's measurements of carbon dioxide as a gas, at pressures of no more than \qty{27}{atm}. With the volume at \qty{0}{°C} and \qty{1}{atm} as the unit of volume, and the atmosphere as the unit of pressure, he had $a = 0.00874$ and $b = 0.0023$ [@vanderwaals1890]. Find the critical point.
+Van der Waals took his constants from Regnault's measurements of carbon dioxide as a gas, at pressures of no more than \qty{27}{atm}. His unit of volume was the volume at \qty{0}{°C} and \qty{1}{atm}, and his unit of pressure the atmosphere. In these units he had $a = 0.00874$ and $b = 0.0023$ [@vanderwaals1890]. Find the critical point.
 
 *Solve.* In these units $RT$ is 1.0064 at \qty{273.15}{K}, since $(1+a)(1-b) = 1.0064$. By @eq:rgs-critical, $RT_\mathrm{c} = 8a/(27b) = 0.06992/0.0621 = 1.126$. So $T_\mathrm{c} = 273.15 \times 1.126/1.0064 = \qty{305.6}{K}$, or \qty{32.4}{°C}. The pressure is $0.00874/(27 \times 0.0023^2) = \qty{61}{atm}$.
 
@@ -44,14 +44,14 @@ $$ p_\mathrm{r} = \frac{8T_\mathrm{r}}{3V_\mathrm{r} - 1} - \frac{3}{V_\mathrm{r
 There is no $a$ in it and no $b$. It is the same equation for helium and for water.
 
 ::: law law:rgs-corresponding (Law of corresponding states)
-Two gases that have the same reduced temperature and the same reduced pressure have nearly the same compressibility factor and the same reduced volume. This is the **law of corresponding states**. It holds well for gases of small, round molecules without electric poles. It holds less well for long molecules and for polar ones such as water, and it fails for helium and hydrogen in the cold, where quantum physics counts.
+Two gases that have the same reduced temperature and the same reduced pressure have nearly the same compressibility factor and the same reduced volume. This is the **law of corresponding states**. It holds well for gases of small, round molecules without electric poles. It holds less well for long molecules and for polar ones such as water. It fails for helium and hydrogen in the cold, where quantum physics counts.
 :::
 
 ::: figure fig:rgs-reduced {fig=t1-13-reduced width=1 interactive=rgs-corresponding}
 The law of corresponding states [@lemmon2026]. (a) The densities of liquid and gas in equilibrium against the temperature, for eight fluids. (b) The same points in reduced units. They fall almost on one curve. The dashed curve is the van der Waals equation. In the moving figure you choose the fluids and stretch the axes yourself.
 :::
 
-The law says more than the equation that led to it. @eq:rgs-reduced is only one law that has no constants of the gas left. The real one has another shape, but it too is nearly the same for argon, krypton, methane and oxygen (@fig:rgs-reduced). It is enough that all of them have molecules of one kind of shape and one kind of force. Then a gas has only two scales of its own, one for the size and one for the strength of the force, and two critical values use them up.
+The law says more than the equation that led to it. @eq:rgs-reduced is only one law that has no constants of the gas left. The real one has another shape, but it too is nearly the same for argon, krypton, methane and oxygen (@fig:rgs-reduced). It is enough that all of them have molecules of one kind of shape and one kind of force. Then a gas has only two scales of its own, one for the size and one for the strength of the force. Two critical values use them up.
 
 ::: example ex:rgs-methane (Methane from argon)
 Argon and methane have the critical points \qty{150.7}{K}, \qty{4.863}{MPa} and \qty{190.6}{K}, \qty{4.599}{MPa}. The boiling point of argon is known at every pressure. Predict the boiling point of methane at \qty{1}{atm}.
@@ -61,11 +61,11 @@ Argon and methane have the critical points \qty{150.7}{K}, \qty{4.863}{MPa} and 
 *Check.* The measured value is \qty{111.7}{K}. A gas of single atoms has told us, to within one kelvin, when natural gas boils. The same steps give krypton to \qty{0.02}{K}, and nitrogen to \qty{1.3}{K}.
 :::
 
-When van der Waals found this law in 1880, nobody had seen a glass of liquid hydrogen, and helium was known only from the light of the Sun. The law told the experimenters how cold they had to go. Heike Kamerlingh Onnes in Leiden worked out in advance from the isotherms of helium that its critical temperature must lie at about \qty{5}{K}. In 1908 he had the liquid in a glass. The critical temperature is \qty{5.2}{K}.
+When van der Waals found this law in 1880, nobody had seen a glass of liquid hydrogen. Helium was known only from the light of the Sun. The law told the experimenters how cold they had to go. Heike Kamerlingh Onnes in Leiden worked out in advance from the isotherms of helium that its critical temperature must lie at about \qty{5}{K}. In 1908 he had the liquid in a glass. The critical temperature is \qty{5.2}{K}.
 
 ## Around the critical point
 
-Back to the tube in Belfast. Andrews did one more thing. He took the gas at \qty{50}{°C}, squeezed it to 150 times the pressure of the air, and let it cool to the temperature of the room. In the end there was a liquid in the tube. At no moment had a surface appeared (@fig:rgs-around).
+Back to the tube in Belfast. Andrews did one more thing. He took the gas at \qty{50}{°C} and squeezed it to 150 times the pressure of the air. Then he let it cool to the temperature of the room. In the end there was a liquid in the tube. At no moment had a surface appeared (@fig:rgs-around).
 
 ::: figure fig:rgs-around {fig=t1-13-around width=0.9}
 Two ways from gas to liquid for carbon dioxide, in a plot of pressure against temperature. The solid line is where gas and liquid live together, and it ends at the critical point. Path A crosses the line, and a liquid appears with a surface. Path B goes around its end. The substance changes smoothly, and nobody can say where the gas ended.
@@ -79,7 +79,7 @@ You can watch the end of the line in a thick glass tube. The tube is filled with
 A sealed tube of carbon dioxide at its critical density. The grey tone stands for the density, and the two numbers for each tube give it in \unit{kg/m^3} [@lemmon2026]. As the tube warms, the liquid and the vapour come closer together. At \qty{31}{°C} there is one fluid.
 :::
 
-Close to that moment the tube turns milky. The isotherm is almost level there, so a tiny change of the pressure makes a large change of the density. Heat motion alone makes patches that are thinner and denser. They grow to the size of a wave of light and scatter it. This glow is called **critical opalescence**, and the statistical physics volume returns to it.
+Close to that moment the tube turns milky. The isotherm is almost level there, so a tiny change of the pressure makes a large change of the density. Heat motion by itself makes patches that are thinner and denser. They grow to the size of a wave of light and scatter it. This glow is called **critical opalescence**, and the statistical physics volume returns to it.
 
 Above the critical point the fluid is dense as a liquid and fills its vessel as a gas. Such a **supercritical** fluid is useful. Carbon dioxide at \qty{45}{°C} and \qty{200}{bar} has a density of about \qty{810}{kg/m^3} and dissolves caffeine out of coffee beans. Let the pressure go, and it leaves as a gas, with nothing left in the coffee.
 
