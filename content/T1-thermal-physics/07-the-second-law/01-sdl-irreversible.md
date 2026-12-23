@@ -19,7 +19,7 @@ Three processes that go one way. (a) A block slides and stops, and the block and
 The fourth is the free expansion of a gas. A box with rigid walls that let no heat through has a wall across its middle. The left half holds a gas, and the right half is empty. Pull out the wall, and the gas rushes into the right half and fills the box (@fig:sdl-free-expansion). It pushes nothing, so it does no work, and no heat flows either. By the first law its internal energy stays the same, and for an ideal gas so does its temperature.
 
 ::: figure fig:sdl-free-expansion {fig=t1-07-free-expansion width=0.8 interactive=sdl-free-expansion}
-The free expansion of a gas. (a) The gas fills the left half of a box, and the right half is empty. (b) After the wall is pulled out, the gas fills the whole box, at the same temperature. Each molecule spends half its time in each half, so all $N$ of them are in the left half at one moment with the chance $(1/2)^N$.
+The free expansion of a gas. (a) The gas fills the left half of a box, and the right half is empty. (b) After the wall is pulled out, the gas fills the whole box, at the same temperature. Each molecule spends half its time in each half, so all $N$ are in the left half at one moment with the chance $(1/2)^N$.
 :::
 
 Why does the gas never go back to the left half by itself? Each molecule moves at random, and at any moment it is in the left half with the chance $1/2$. All $N$ molecules are there at once with the chance $(1/2)^N$. For four molecules that is one look in sixteen. For \qty{0.10}{mol}, with $N = 6.0 \times 10^{22}$, the chance is $10^{-1.8 \times 10^{22}}$, and nobody will ever see it. Chapter 14 follows this argument with care.
@@ -39,7 +39,7 @@ The internal energy of the gas does not change, so the gas gives the same \qty{1
 Each of the four processes leaves a mark on the world that cannot be wiped out. We can bring the system back, as in @ex:sdl-undo, but only at the price of a change somewhere else. That is the line between two kinds of process.
 
 ::: definition def:sdl-reversible (Reversible and irreversible processes)
-A **reversible process** is one that can be run backward so that the system and its surroundings both return to their first states, with no change left anywhere. A process that cannot be undone in this way is an **irreversible process**.
+A **reversible process** can be run backward so that the system and its surroundings both return to their first states, leaving no change anywhere. A process that cannot be undone in this way is an **irreversible process**.
 :::
 
 Every real process is irreversible. What makes it so? The first source is friction and its kin, such as a current through a resistor or a plastic bend of a wire. Then heat flows across a finite difference of temperature, different substances mix, and a gas expands freely or leaks through a valve. Chemical reactions, burning above all, run one way too. A process is reversible only if it has none of these.
@@ -50,7 +50,7 @@ A reversible process is a limit, like a frictionless slope in mechanics. Take a 
 
 What does the limit cost? Heat flows at a rate in proportion to $\delta T$, so as $\delta T \to 0$ the flow takes forever. The isotherms of the Carnot cycle of @sec:eng-carnot are reversible for this reason, and so a Carnot engine gives no power.
 
-Slow is needed, but slow is not enough. Heat that leaks from a warm house through a thick wall flows slowly, and it is still irreversible, since the difference across the wall is large. A gas that leaks through a pinhole into an empty box expands slowly, and that too is a free expansion. A process is reversible when it passes through states that are each in equilibrium, with no friction and with no heat across a finite difference.
+Slow is needed, but slow is not enough. Heat that leaks from a warm house through a thick wall flows slowly, yet it is irreversible, since the difference across the wall is large. A gas that leaks through a pinhole into an empty box expands slowly, and that too is a free expansion. A process is reversible when it passes through states that are each in equilibrium, with no friction and with no heat across a finite difference.
 
 ::: check chk:sdl-irreversible
 1. A car brakes to a stop. Name the irreversible process, and say where the kinetic energy goes.

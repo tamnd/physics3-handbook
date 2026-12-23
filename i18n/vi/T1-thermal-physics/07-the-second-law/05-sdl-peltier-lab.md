@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: mô-đun Peltier"
 source: content/T1-thermal-physics/07-the-second-law/05-sdl-peltier-lab.md
-source_hash: "cff942e7"
+source_hash: "5c4a686b"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 ---
 title: Nhiệt độ nhiệt động lực học
 source: content/T1-thermal-physics/07-the-second-law/04-sdl-thermodynamic-temperature.md
-source_hash: "bf2c52f2"
+source_hash: "2dcd58ae"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Chuỗi kéo xuống được tới đâu? Động cơ thứ năm trong @fig:sdl
 
 ## Hai thang đo của Thomson
 
-Thang đo đầu tiên của Thomson, năm 1848, dựa trên Carnot và chất nhiệt [@thomson1848]. Nếu nhiệt lượng rơi qua động cơ được giữ nguyên vẹn, như một chất lưu, thì thang tự nhiên là thang mà mỗi độ rơi của cùng một nhiệt lượng cho cùng một công. Trên thang ấy, \qty{-273}{°C} nằm xa vô tận ở phía dưới, và không có độ không [@chang2004]. Năm 1850, Clausius chỉ ra rằng nhiệt lượng không được giữ nguyên: một phần của nó thành công [@clausius1850]. Ông giữ nguyên lí của Carnot và bỏ chất nhiệt, và năm 1851 Thomson cũng làm như vậy [@thomson1851]. Năm 1854, Joule và Thomson đặt nhiệt độ tỉ lệ với các nhiệt lượng của một động cơ hoàn hảo [@joule1854]. Đó là @eq:sdl-thermodynamic-temperature, và nó đặt độ không gần \qty{-273}{°C}. Kelvin của năm 2019 vẫn dựa trên thang này, nay được đo qua hằng số Boltzmann.
+Thang đo đầu tiên của Thomson, năm 1848, dựa trên Carnot và chất nhiệt [@thomson1848]. Giả sử nhiệt lượng rơi qua động cơ được giữ nguyên vẹn, như chất lưu. Khi đó thang tự nhiên là thang mà mỗi độ rơi của cùng nhiệt lượng cho cùng công. Trên thang ấy, \qty{-273}{°C} nằm xa vô tận ở phía dưới, và không có độ không [@chang2004]. Năm 1850, Clausius chỉ ra rằng nhiệt lượng không được giữ nguyên: một phần của nó thành công [@clausius1850]. Ông giữ nguyên lí của Carnot và bỏ chất nhiệt, và năm 1851 Thomson cũng làm như vậy [@thomson1851]. Năm 1854, Joule và Thomson đặt nhiệt độ tỉ lệ với các nhiệt lượng của một động cơ hoàn hảo [@joule1854]. Đó là @eq:sdl-thermodynamic-temperature, và nó đặt độ không gần \qty{-273}{°C}. Kelvin của năm 2019 vẫn dựa trên thang này, nay được đo qua hằng số Boltzmann.
 
 ::: check chk:sdl-thermodynamic-temperature
 1. Một động cơ thuận nghịch lấy \qty{500}{J} từ một vật và nhả \qty{300}{J} cho một bình điểm ba của nước. Tìm nhiệt độ của vật.

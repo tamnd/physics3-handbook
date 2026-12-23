@@ -38,7 +38,7 @@ Part (b) says something strong: the efficiency of a reversible engine cannot dep
 $$ \eta \le \eta_\mathrm{C} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}} , $$ {#eq:sdl-limit}
 with the equal sign for a reversible engine only. Here $T$ is still the temperature of the ideal-gas thermometer. @sec:sdl-thermodynamic-temperature frees it from the gas.
 
-The same argument limits a fridge. A fridge that moves $Q_\mathrm{c}$ from the cold reservoir with less work than a reversible one would, run against a reversible engine, break the Kelvin statement. The best fridge is a reversible engine run backward. For it, $Q_\mathrm{c}/Q_\mathrm{h} = T_\mathrm{c}/T_\mathrm{h}$ still holds, and the work that it takes in is $W_\mathrm{in} = Q_\mathrm{h} - Q_\mathrm{c}$. So the most heat that any fridge can move for each joule of work is
+The same argument limits a fridge. Suppose a fridge moved $Q_\mathrm{c}$ from the cold reservoir with less work than a reversible one. Run against a reversible engine, it would break the Kelvin statement. The best fridge is a reversible engine run backward. For it, $Q_\mathrm{c}/Q_\mathrm{h} = T_\mathrm{c}/T_\mathrm{h}$ still holds, and the work that it takes in is $W_\mathrm{in} = Q_\mathrm{h} - Q_\mathrm{c}$. So the most heat that any fridge can move for each joule of work is
 $$ \frac{Q_\mathrm{c}}{W_\mathrm{in}} \le \frac{T_\mathrm{c}}{T_\mathrm{h} - T_\mathrm{c}} . $$ {#eq:sdl-fridge-limit}
 Chapter 9 calls this ratio the coefficient of performance and applies it to fridges and heat pumps. A small difference of temperature makes the limit large, which is why a fridge does well when its two sides are close.
 

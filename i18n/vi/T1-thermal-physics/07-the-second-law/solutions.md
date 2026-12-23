@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/07-the-second-law/solutions.md
-source_hash: "aaf74bda"
+source_hash: "9738e200"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:sdl-tea-work
-(a) Ở đây $T_1 = \qty{353.15}{K}$ và $T_0 = \qty{293.15}{K}$, với $\ln(353{,}15/293{,}15) = 0{,}18621$. Biểu thức trong ngoặc của @eq:sdl-max-work là $60 - 293{,}15 \times 0{,}18621 = \qty{5.413}{K}$, nên $W_\mathrm{max} = 0{,}30 \times 4186 \times 5{,}413 = \qty{6.80}{kJ}$. Trà nhả ra $0{,}30 \times 4186 \times 60 = \qty{75.3}{kJ}$ nhiệt. (b) $h = 6800/(0{,}60 \times 9{,}81) = \qty{1155}{m}$. (c) Muốn lấy công ấy, bạn cần một động cơ giữa trà và căn phòng. Riêng cốc trà thì chỉ nhả nhiệt vào không khí, một dòng nhiệt không thuận nghịch qua độ chênh hữu hạn. Năng lượng của trà đi vào chuyển động hỗn loạn của các phân tử không khí, và phát biểu Kelvin cấm gom nó lại thành công của một cú nhảy.
+(a) Ở đây $T_1 = \qty{353.15}{K}$ và $T_0 = \qty{293.15}{K}$, với $\ln(353{,}15/293{,}15) = 0{,}18621$. Biểu thức trong ngoặc của @eq:sdl-max-work là $60 - 293{,}15 \times 0{,}18621 = \qty{5.413}{K}$, nên $W_\mathrm{max} = 0{,}30 \times 4186 \times 5{,}413 = \qty{6.80}{kJ}$. Trà nhả ra $0{,}30 \times 4186 \times 60 = \qty{75.3}{kJ}$ nhiệt. (b) $h = 6800/(0{,}60 \times 9{,}81) = \qty{1155}{m}$. (c) Muốn lấy công ấy, bạn cần một động cơ giữa trà và căn phòng. Riêng cốc trà thì chỉ nhả nhiệt vào không khí, một dòng nhiệt không thuận nghịch qua độ chênh hữu hạn. Năng lượng của trà đi vào chuyển động hỗn loạn của các phân tử không khí. Phát biểu Kelvin cấm gom nó lại thành công của một cú nhảy.
 :::
 
 ::: answer exr:sdl-undo-more
@@ -114,7 +114,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:sdl-two-stage
-(a) $\eta_\mathrm{A} = 1 - 400/600 = 0{,}333$ và $\eta_\mathrm{B} = 1 - 300/400 = 0{,}25$. (b) Với mỗi jun A nhận vào, nó nhả $400/600$ jun cho B, và B nhả $300/400$ lượng ấy cho nguồn lạnh. Tức là $0{,}667 \times 0{,}75 = 0{,}50$ jun, nên $\eta = 0{,}50$, bằng $1 - 300/600$. (c) Với các nhiệt độ $T_1 > T_2 > T_3$, cặp máy nhả ra $(T_2/T_1)(T_3/T_2) = T_3/T_1$ của mỗi jun. Hiệu suất của nó là $1 - T_3/T_1$, hiệu suất Carnot giữa hai nhiệt độ ngoài cùng. Bước lập luận của @der:sdl-ratio dùng đúng điều này.
+(a) $\eta_\mathrm{A} = 1 - 400/600 = 0{,}333$ và $\eta_\mathrm{B} = 1 - 300/400 = 0{,}25$. (b) Với mỗi jun A nhận vào, nó nhả $400/600$ jun cho B. B nhả $300/400$ lượng ấy cho nguồn lạnh. Tức là $0{,}667 \times 0{,}75 = 0{,}50$ jun, nên $\eta = 0{,}50$, bằng $1 - 300/600$. (c) Với các nhiệt độ $T_1 > T_2 > T_3$, cặp máy nhả ra $(T_2/T_1)(T_3/T_2) = T_3/T_1$ của mỗi jun. Hiệu suất của nó là $1 - T_3/T_1$, hiệu suất Carnot giữa hai nhiệt độ ngoài cùng. Bước lập luận của @der:sdl-ratio dùng đúng điều này.
 :::
 
 ::: answer exr:sdl-fridge-limits
@@ -170,7 +170,7 @@ func MaxWork() float64 {
 }
 ```
 
-Với $n = 10$, 100 và 1000, chuỗi cho \qty{6852}{J}, \qty{7493}{J} và \qty{7556}{J}. (b) Giới hạn là \qty{7563}{J}. Mỗi động cơ lấy nhiệt ở đáy bậc của nó, thấp hơn nước cấp nhiệt cho nó một chút, nên mỗi động cơ kém mức tốt nhất một chút. Đó là nhiệt chảy qua một độ chênh hữu hạn, và chuỗi mất công vì nó. (c) Phần thiếu hụt là \qty{711}{J}, \qty{70.7}{J} và \qty{7.06}{J}, nên nó giảm 10 lần mỗi khi $n$ tăng gấp mười. Chuỗi càng mịn càng mất ít, và chỉ một chuỗi vô tận các bước thuận nghịch mới đạt tới giới hạn.
+Với $n = 10$, 100 và 1000, chuỗi cho \qty{6852}{J}, \qty{7493}{J} và \qty{7556}{J}. (b) Giới hạn là \qty{7563}{J}. Mỗi động cơ lấy nhiệt ở đáy bậc của nó, thấp hơn nước cấp nhiệt cho nó một chút. Vì thế mỗi động cơ kém mức tốt nhất một chút. Đó là nhiệt chảy qua một độ chênh hữu hạn, và chuỗi mất công vì nó. (c) Phần thiếu hụt là \qty{711}{J}, \qty{70.7}{J} và \qty{7.06}{J}, nên nó giảm 10 lần mỗi khi $n$ tăng gấp mười. Chuỗi càng mịn càng mất ít, và chỉ một chuỗi vô tận các bước thuận nghịch mới đạt tới giới hạn.
 :::
 
 ::: answer exr:sdl-nitrogen
@@ -190,7 +190,7 @@ Với $n = 10$, 100 và 1000, chuỗi cho \qty{6852}{J}, \qty{7493}{J} và \qty{
 :::
 
 ::: hint exr:sdl-thomson-1848
-Ở phần (b), công cho mỗi đơn vị nhiệt trong một bậc $\mathrm{d}T$ là $\mathrm{d}T/T$, và thang đo đòi hỏi công ấy bằng một hằng số nhân với $\mathrm{d}\theta$. Hãy lấy tích phân.
+Ở phần (b), công cho mỗi đơn vị nhiệt trong một bậc $\mathrm{d}T$ là $\mathrm{d}T/T$. Thang đo đòi hỏi công ấy bằng một hằng số nhân với $\mathrm{d}\theta$. Hãy lấy tích phân.
 :::
 
 ::: answer exr:sdl-thomson-1848

@@ -17,7 +17,7 @@ The kit of @lab:sdl-peltier, not to scale. A heat sink stands in a bowl of water
 
 1. Put both probes in one glass of water at room temperature, and log them for a minute. Write down the difference between their readings, so that you can take it off later.
 2. Stand the heat sink in the bowl, fins down. Pour in \qty{2.0}{kg} of water at about \qty{15}{°C}, up to a little below its top face. Spread thermal paste on both faces of the module, and press it onto the heat sink.
-3. Join the resistor across the two leads of the module, and join the ends of the resistor to the pins A0 and GND of the Arduino.
+3. Join the resistor across the two leads of the module, and its ends to the pins A0 and GND of the Arduino.
 4. Weigh \qty{150}{g} of water at about \qty{80}{°C} into the cup. Put probe 1 in the cup and probe 2 in the bowl, and set the cup on the module.
 5. Log the two temperatures and the voltage across the resistor every \qty{10}{s} for \qty{10}{min}. If the voltage reads zero, swap the two wires at the Arduino.
 6. Weigh \qty{150}{g} of water at about \qty{71}{°C} into the cup again, and stand it on the foam. Log it for \qty{4}{min}. This run gives the heat that the cup loses to the air.

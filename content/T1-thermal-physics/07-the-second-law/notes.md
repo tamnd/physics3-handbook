@@ -5,15 +5,15 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Carnot's book of 1824 rested on the caloric, a fluid of heat that falls from a hot body to a cold one and is never used up [@carnot1824]. The work came from the fall, as the work of a mill wheel comes from falling water. Clapeyron gave the argument equations and a $p$-$V$ diagram in 1834, but for twenty years almost nobody else read it. In 1848 the young William Thomson built a scale of temperature on it [@thomson1848]. A unit of heat falling through one degree was to give the same work at every height. On that scale, as @exr:sdl-thomson-1848 shows, \qty{-273}{°C} lies infinitely far down [@chang2004].
+Carnot's book of 1824 rested on the caloric, a fluid of heat that falls from hot to cold and is never used up [@carnot1824]. The work came from the fall, as the work of a mill wheel comes from falling water. Clapeyron gave the argument equations and a $p$-$V$ diagram in 1834, but for twenty years almost nobody else read it. In 1848 the young William Thomson built a scale of temperature on it [@thomson1848]. A unit of heat falling through one degree was to give the same work at every height. On that scale, as @exr:sdl-thomson-1848 shows, \qty{-273}{°C} lies infinitely far down [@chang2004].
 :::
 
 ::: note {for=history}
-Joule's experiments of the 1840s showed that work makes heat at a fixed rate, and so heat cannot be a fluid that is never used up. Thomson saw the clash and could not resolve it. Rudolf Clausius did so in 1850 [@clausius1850]. Part of the heat that enters an engine becomes work, and the rest falls to the cold body. Carnot's principle, that the best engine depends only on the two temperatures, could be kept if heat never passes by itself from a colder body to a hotter one. In 1854 Clausius put this as a principle of its own [@clausius1854].
+Joule's experiments of the 1840s showed that work makes heat at a fixed rate, so heat cannot be a fluid that is never used up. Thomson saw the clash and could not resolve it. Rudolf Clausius did so in 1850 [@clausius1850]. Part of the heat that enters an engine becomes work, and the rest falls to the cold body. Carnot's principle says that the best engine depends only on the two temperatures. It could be kept if heat never passes by itself from a colder body to a hotter one. In 1854 Clausius put this as a principle of its own [@clausius1854].
 :::
 
 ::: note {for=history}
-Thomson accepted Joule's result in 1851 and gave the second law in his own words: no machine made of inanimate matter can get work from any part of matter by cooling it below the coldest of its surroundings [@thomson1851]. In 1854 he and Joule defined the temperature as proportional to the heats that a perfect engine takes in and gives out [@joule1854]. They compared it with the air thermometer and put its zero near \qty{-273}{°C}. That is the scale of this chapter, and since 2019 its unit has rested on the Boltzmann constant.
+Thomson accepted Joule's result in 1851 and gave the second law in his own words [@thomson1851]. In them, no machine made of inanimate matter can get work from any part of matter by cooling it below the coldest of its surroundings. In 1854 he and Joule defined the temperature as proportional to the heats that a perfect engine takes in and gives out [@joule1854]. They compared it with the air thermometer and put its zero near \qty{-273}{°C}. That is the scale of this chapter, and since 2019 its unit has rested on the Boltzmann constant.
 :::
 
 ::: note {for=history}
@@ -22,7 +22,7 @@ Jean Charles Peltier found in 1834 that a current through a joint of two metals 
 
 ## Where it goes
 
-Chapter 8 turns the ratio $Q_\mathrm{c}/Q_\mathrm{h} = T_\mathrm{c}/T_\mathrm{h}$ into a new quantity, the entropy, and states the second law as a law about it. The irreversible processes of this chapter then each make entropy, and the most work of @ex:sdl-max-work becomes a quick sum. Chapter 9 takes the fridge limit of @sec:sdl-carnot-theorem to real fridges and heat pumps. Chapter 14 explains why the free expansion never runs back: the gas has vastly more ways to fill the box than to fill half of it.
+Chapter 8 turns the ratio $Q_\mathrm{c}/Q_\mathrm{h} = T_\mathrm{c}/T_\mathrm{h}$ into a new quantity, the entropy, and states the second law as a law about it. The irreversible processes of this chapter then each make entropy, and the most work of @ex:sdl-max-work becomes a quick sum. Chapter 9 takes the fridge limit of @sec:sdl-carnot-theorem to real fridges and heat pumps. Chapter 14 explains why the free expansion never runs back: the gas has vastly more ways to fill the box than half of it.
 
 ## Other books
 

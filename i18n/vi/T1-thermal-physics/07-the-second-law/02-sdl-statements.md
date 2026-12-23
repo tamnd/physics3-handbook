@@ -1,7 +1,7 @@
 ---
 title: Kelvin và Clausius
 source: content/T1-thermal-physics/07-the-second-law/02-sdl-statements.md
-source_hash: "390abb38"
+source_hash: "ebf0c985"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Hai cỗ máy mà nguyên lí thứ hai cấm, vẽ thành giản đồ năng l�
 
 ## Hai phát biểu nói cùng một điều
 
-Thoạt nhìn, hai phát biểu nói về hai chuyện khác nhau, vì Kelvin nói về công còn Clausius chỉ nói về nhiệt. Làm sao mỗi phát biểu lại suy ra được từ phát biểu kia? Ta chứng minh bằng phản chứng: một cỗ máy trái với phát biểu này, ghép với một cỗ máy bình thường, cho ra một cỗ máy trái với phát biểu kia.
+Thoạt nhìn, hai phát biểu nói về hai chuyện khác nhau, vì Kelvin nói về công còn Clausius chỉ nói về nhiệt. Làm sao mỗi phát biểu lại suy ra được từ phát biểu kia? Ta chứng minh bằng phản chứng. Cỗ máy trái với phát biểu này, ghép với cỗ máy bình thường, cho ra cỗ máy trái với phát biểu kia.
 
 ::: derivation der:sdl-equivalence (Phát biểu Kelvin và phát biểu Clausius tương đương)
 *Nếu Clausius sai thì Kelvin sai.* Giả sử cỗ máy C chuyển nhiệt lượng $Q$ từ nguồn lạnh sang nguồn nóng, ngoài ra không có gì thay đổi. Cho một động cơ bình thường E chạy giữa hai nguồn ấy. Mỗi chu trình, E lấy $Q_\mathrm{h}$ từ nguồn nóng, sinh công $W_\mathrm{out}$ và nhả $Q_\mathrm{c}$ cho nguồn lạnh. Cho C chuyển đúng $Q = Q_\mathrm{c}$ ngược lên. Khi đó nguồn lạnh trở lại như lúc đầu. Nguồn nóng mất $Q_\mathrm{h} - Q_\mathrm{c}$, và cặp máy sinh công $W_\mathrm{out} = Q_\mathrm{h} - Q_\mathrm{c}$. Cặp máy lấy nhiệt từ một nguồn duy nhất và biến hết thành công, trái với Kelvin.
@@ -43,7 +43,7 @@ Vậy cỗ máy trái với một trong hai phát biểu cho ra cỗ máy trái 
 @fig:sdl-joined vẽ hai cặp máy ghép, và hình động của nó cho bạn thay đổi công mà tủ lạnh cần, từ không có gì trở lên. Chừng nào tủ lạnh cần ít công hơn công mà động cơ sinh ra, cặp máy còn vi phạm phát biểu Kelvin.
 
 ::: figure fig:sdl-joined {fig=t1-07-joined width=1 interactive=sdl-joined}
-Hai nửa của chứng minh, với năng lượng của mỗi chu trình tính bằng jun. (a) Động cơ E lấy \qty{100}{J} và sinh công \qty{25}{J}, được ghép với cỗ máy C trái với Clausius, cỗ máy chuyển \qty{75}{J} của E ngược lên. Cặp máy biến \qty{25}{J} từ nguồn nóng thành công. (b) Cỗ máy K trái với Kelvin biến \qty{25}{J} thành công và chạy một tủ lạnh F chuyển \qty{75}{J} lên trên. Cặp máy chuyển \qty{75}{J} từ lạnh sang nóng mà không cần công.
+Hai nửa của chứng minh, với năng lượng của mỗi chu trình tính bằng jun. (a) Động cơ E lấy \qty{100}{J} và sinh công \qty{25}{J}. Nó được ghép với cỗ máy C trái với Clausius, cỗ máy chuyển \qty{75}{J} của E ngược lên. Cặp máy biến \qty{25}{J} từ nguồn nóng thành công. (b) Cỗ máy K trái với Kelvin biến \qty{25}{J} thành công và chạy một tủ lạnh F chuyển \qty{75}{J} lên trên. Cặp máy chuyển \qty{75}{J} từ lạnh sang nóng mà không cần công.
 :::
 
 ::: example ex:sdl-equivalence (Chứng minh bằng con số)

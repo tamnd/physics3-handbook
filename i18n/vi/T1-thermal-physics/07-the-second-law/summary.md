@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-thermal-physics/07-the-second-law/summary.md
-source_hash: "607612e4"
+source_hash: "2f610ad8"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ reviewed_by: ""
 - Định lí Carnot suy ra từ nguyên lí thứ hai. Không động cơ nào chạy giữa hai nguồn nhiệt vượt được động cơ thuận nghịch giữa hai nguồn ấy, và mọi động cơ thuận nghịch giữa chúng có cùng hiệu suất. Vậy mọi động cơ thuận nghịch có $\eta_\mathrm{C} = 1 - T_\mathrm{c}/T_\mathrm{h}$, và tủ lạnh chuyển được nhiều nhất $T_\mathrm{c}/(T_\mathrm{h} - T_\mathrm{c})$ jun nhiệt cho mỗi jun công. Cốc \qty{0.25}{kg} nước ở \qty{90}{°C} trong căn phòng ở \qty{20}{°C} cho được nhiều nhất \qty{7.56}{kJ} công, một phần mười nhiệt lượng của nó.
 - Tỉ số $Q_\mathrm{c}/Q_\mathrm{h}$ của động cơ thuận nghịch chỉ phụ thuộc vào hai nguồn nhiệt. Nó định nghĩa nhiệt độ nhiệt động lực học, $Q_\mathrm{c}/Q_\mathrm{h} = T_\mathrm{c}/T_\mathrm{h}$, thứ nhiệt độ không cần chất khí hay chất nào cả. Nó bằng nhiệt độ khí lí tưởng của Chương 1 ở mọi nơi cả hai đều có. Động cơ thuận nghịch lấy \qty{1000.0}{J} từ nước sôi và nhả \qty{732.1}{J} cho bình điểm ba cho \qty{373.12}{K}. Không động cơ thuận nghịch nào có nguồn lạnh ở $T = 0$, nên thang đo có một độ không tự nhiên.
 - Thang đo năm 1848 của Thomson dựa trên chất nhiệt và không có độ không. Clausius năm 1850 và Thomson năm 1851 giữ nguyên lí của Carnot và bỏ chất nhiệt. Năm 1854, Joule và Thomson đặt nhiệt độ tỉ lệ với các nhiệt lượng của một động cơ hoàn hảo, và đó là thang đo ngày nay.
-- Trong các số đọc mô phỏng của bài thực hành, mô-đun Peltier giữa cốc ở \qty{71}{°C} và bát ở \qty{16}{°C} làm việc như một động cơ với $\eta = 0{,}0137$, chưa tới một phần mười hiệu suất Carnot. Chạy ở \qty{5}{V}, nó làm lạnh cốc xuống \qty{10.5}{°C} và chuyển 1,16 jun nhiệt cho mỗi jun công, khoảng \qty{5}{\%} giới hạn thuận nghịch.
+- Trong các số đọc mô phỏng của bài thực hành, mô-đun Peltier giữa cốc ở \qty{71}{°C} và bát ở \qty{16}{°C} làm việc như động cơ với $\eta = 0{,}0137$. Hiệu suất ấy chưa tới một phần mười hiệu suất Carnot. Chạy ở \qty{5}{V}, nó làm lạnh cốc xuống \qty{10.5}{°C} và chuyển 1,16 jun nhiệt cho mỗi jun công, khoảng \qty{5}{\%} giới hạn thuận nghịch.
 - Nguyên lí thứ hai không nói rằng năng lượng bị mất đi, và tủ lạnh không vi phạm nó. Thuận nghịch không chỉ có nghĩa là chậm. Nguyên lí này áp dụng cho mọi quá trình, không chỉ cho động cơ. Trật tự có thể tăng ở một chỗ nếu môi trường xung quanh trả giá, và nhiệt có thể chảy từ lạnh sang nóng nhờ công từ bên ngoài.
 
 ## Kí hiệu

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/07-the-second-law/exercises.md
-source_hash: "42433545"
+source_hash: "9bcb2d1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Những quá trình chỉ đi một chiều
 
 ::: exercise exr:sdl-sort {level=1 kind=context}
-Với mỗi quá trình sau, hãy nói nó thuận nghịch hay không thuận nghịch, và gọi tên nguồn gốc của mỗi tính không thuận nghịch. (a) Một cuốn sách trượt trên mặt bàn rồi dừng. (b) Khí lí tưởng trong xilanh có pit-tông không cọ xát bị nén chậm, khi tiếp xúc với một bể ở đúng nhiệt độ của nó. (c) Một thìa đường tan trong trà. (d) Một con lắc dao động trong chân không, trên một trục quay không ma sát.
+Với mỗi quá trình sau, hãy nói nó thuận nghịch hay không thuận nghịch, và gọi tên nguồn gốc của mỗi tính không thuận nghịch. (a) Một cuốn sách trượt trên mặt bàn rồi dừng. (b) Khí lí tưởng dưới pit-tông không cọ xát bị nén chậm, khi tiếp xúc với một bể ở đúng nhiệt độ của nó. (c) Một thìa đường tan trong trà. (d) Một con lắc dao động trong chân không, trên một trục quay không ma sát.
 :::
 
 ::: exercise exr:sdl-tea-work {level=1 kind=estimation}
@@ -49,7 +49,7 @@ Hai nguồn nhiệt ở \qty{600}{K} và \qty{300}{K}. Động cơ X được ch
 :::
 
 ::: exercise exr:sdl-fridge-limits {level=1 kind=computation}
-Căn bếp ở \qty{295}{K}. (a) Dùng @eq:sdl-fridge-limit để tìm nhiệt lượng lớn nhất mà tủ lạnh chuyển được cho mỗi jun công, từ \qty{277}{K} và từ ngăn đá ở \qty{255}{K}. (b) Một tủ đông phải lấy \qty{50}{W} nhiệt từ bên trong. Tìm công suất điện nhỏ nhất mà nó cần. (c) Vì sao tủ đông tốn điện hơn tủ lạnh cùng cỡ?
+Căn bếp ở \qty{295}{K}. (a) Dùng @eq:sdl-fridge-limit để tìm nhiệt lượng lớn nhất chuyển được cho mỗi jun công, từ tủ lạnh ở \qty{277}{K} và từ ngăn đá ở \qty{255}{K}. (b) Một tủ đông phải lấy \qty{50}{W} nhiệt từ bên trong. Tìm công suất điện nhỏ nhất mà nó cần. (c) Vì sao tủ đông tốn điện hơn tủ lạnh cùng cỡ?
 :::
 
 ::: exercise exr:sdl-bath-work {level=2 kind=computation}

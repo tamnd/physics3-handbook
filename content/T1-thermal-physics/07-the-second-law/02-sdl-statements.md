@@ -2,7 +2,7 @@
 title: Kelvin and Clausius
 ---
 
-The sea holds an enormous store of internal energy. A ship could take heat from the water around it, turn that heat into work on its propeller and leave a trail of slightly colder water. The first law allows such a ship, since no energy is made from nothing, so why has nobody built one? A machine of this kind is called a *perpetual motion machine of the second kind*. The first kind makes energy from nothing and breaks the first law, while the second kind breaks a law of its own.
+The sea holds an enormous store of internal energy. A ship could take heat from the sea around it, turn it into work on its propeller and leave a trail of slightly colder water. The first law allows such a ship, since no energy is made from nothing, so why has nobody built one? A machine of this kind is called a *perpetual motion machine of the second kind*. The first kind makes energy from nothing and breaks the first law, while the second kind breaks a law of its own.
 
 ## Two statements
 
@@ -26,7 +26,7 @@ Two machines that the second law forbids, drawn as energy diagrams. (a) A machin
 
 ## The two say the same thing
 
-At first sight the two statements are about different things, since Kelvin speaks of work and Clausius speaks only of heat. How can each follow from the other? The proof is by contradiction: we show that a machine against one statement can be joined to an ordinary machine to make a machine against the other.
+At first sight the two statements are about different things, since Kelvin speaks of work and Clausius speaks only of heat. How can each follow from the other? The proof is by contradiction. A machine against one statement, joined to an ordinary machine, makes a machine against the other.
 
 ::: derivation der:sdl-equivalence (Kelvin and Clausius are equivalent)
 *If Clausius fails, Kelvin fails.* Suppose a machine C moves the heat $Q$ from a cold reservoir to a hot one, with nothing else changed. Run an ordinary engine E between the same two reservoirs. In each cycle it takes $Q_\mathrm{h}$ from the hot reservoir, gives out the work $W_\mathrm{out}$ and gives $Q_\mathrm{c}$ to the cold reservoir. Make C move exactly $Q = Q_\mathrm{c}$ back up. The cold reservoir then ends as it began. The hot reservoir has lost $Q_\mathrm{h} - Q_\mathrm{c}$, and the pair has given out the work $W_\mathrm{out} = Q_\mathrm{h} - Q_\mathrm{c}$. The pair takes heat from a single reservoir and turns it all into work, against Kelvin.
@@ -39,7 +39,7 @@ So a machine against either statement gives a machine against the other. If one 
 @fig:sdl-joined draws the two joined machines, and its moving figure lets you change the work that the fridge needs, from none at all upward. As long as the fridge needs less work than the engine gives, the pair breaks the Kelvin statement.
 
 ::: figure fig:sdl-joined {fig=t1-07-joined width=1 interactive=sdl-joined}
-The two halves of the proof, with the energies of each cycle in joules. (a) An engine E that takes \qty{100}{J} and gives out \qty{25}{J} of work is joined to a machine C against Clausius, which moves its \qty{75}{J} back up. The pair turns \qty{25}{J} from the hot reservoir into work. (b) A machine K against Kelvin turns \qty{25}{J} into work and drives a fridge F that moves \qty{75}{J} up. The pair moves \qty{75}{J} from cold to hot with no work.
+The two halves of the proof, with the energies of each cycle in joules. (a) An engine E takes \qty{100}{J} and gives out \qty{25}{J} of work. It is joined to a machine C against Clausius, which moves its \qty{75}{J} back up. The pair turns \qty{25}{J} from the hot reservoir into work. (b) A machine K against Kelvin turns \qty{25}{J} into work and drives a fridge F that moves \qty{75}{J} up. The pair moves \qty{75}{J} from cold to hot with no work.
 :::
 
 ::: example ex:sdl-equivalence (The proof with numbers)

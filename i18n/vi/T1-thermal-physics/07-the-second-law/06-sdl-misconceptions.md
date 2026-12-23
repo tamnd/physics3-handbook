@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/T1-thermal-physics/07-the-second-law/06-sdl-misconceptions.md
-source_hash: "543e65f0"
+source_hash: "9a46eca3"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,11 +9,11 @@ reviewed_by: ""
 Nguyên lí thứ hai được trích dẫn nhiều hơn mọi định luật vật lí khác, và thường bị trích sai. Những chữ như "mất đi", "mất trật tự" và "không bao giờ" kéo nó ra xa hơn tầm của nó. Dưới đây là sáu chỗ hay nhầm, kèm bằng chứng bác bỏ từng chỗ.
 
 ::: misconception mis:sdl-energy-lost (Nguyên lí thứ hai nói rằng năng lượng bị mất đi)
-Nguyên lí thứ nhất vẫn đúng trong mọi quá trình, và không có năng lượng nào mất đi. Điều nguyên lí thứ hai giới hạn là phần có thể thành công. Cốc \qty{0.25}{kg} nước ở \qty{90}{°C} trong căn phòng ở \qty{20}{°C} nhả cho căn phòng \qty{73.3}{kJ} khi nguội. Cho chạy qua các động cơ thuận nghịch, nhiều nhất \qty{7.56}{kJ} trong số đó có thể thành công (@ex:sdl-max-work trong @sec:sdl-carnot-theorem). Khi cốc đã nguội, năng lượng vẫn còn nguyên trong không khí của căn phòng, nhưng không động cơ nào lấy được chút công nào từ nó.
+Nguyên lí thứ nhất vẫn đúng trong mọi quá trình, và không có năng lượng nào mất đi. Điều nguyên lí thứ hai giới hạn là phần có thể thành công. Cốc \qty{0.25}{kg} nước ở \qty{90}{°C} trong căn phòng ở \qty{20}{°C} nhả cho căn phòng \qty{73.3}{kJ} khi nguội. Cho chạy qua các động cơ thuận nghịch, nhiều nhất \qty{7.56}{kJ} trong số đó có thể thành công (@ex:sdl-max-work trong @sec:sdl-carnot-theorem). Khi cốc đã nguội, năng lượng vẫn còn nguyên trong không khí của căn phòng. Không động cơ nào lấy được chút công nào từ nó.
 :::
 
 ::: misconception mis:sdl-fridge (Tủ lạnh vi phạm nguyên lí thứ hai)
-Tủ lạnh chuyển nhiệt từ bên trong lạnh ra căn bếp ấm hơn, nhưng đó không phải kết quả duy nhất của nó. Nó còn nhận công từ lưới điện, và căn bếp nhận cả nhiệt lượng lẫn công ấy. Phát biểu Clausius chỉ cấm tủ lạnh không cần công (@sec:sdl-statements). Trong @lab:sdl-peltier, mô-đun chuyển \qty{6972}{J} ra khỏi cốc với \qty{6000}{J} công, và bát nhận khoảng \qty{13}{kJ}. Nguyên lí thứ hai đặt giới hạn cho công chứ không cấm hẳn: giữa \qty{270}{K} và \qty{300}{K}, @eq:sdl-fridge-limit cho phép nhiều nhất $270/30 = 9$ jun nhiệt cho mỗi jun công.
+Tủ lạnh chuyển nhiệt từ bên trong lạnh ra căn bếp ấm hơn, nhưng đó không phải kết quả duy nhất của nó. Nó còn nhận công từ lưới điện, và căn bếp nhận cả nhiệt lượng lẫn công ấy. Phát biểu Clausius chỉ cấm tủ lạnh không cần công (@sec:sdl-statements). Trong @lab:sdl-peltier, mô-đun chuyển \qty{6972}{J} ra khỏi cốc với \qty{6000}{J} công, và bát nhận khoảng \qty{13}{kJ}. Nguyên lí thứ hai đặt giới hạn cho công chứ không cấm hẳn. Giữa \qty{270}{K} và \qty{300}{K}, @eq:sdl-fridge-limit cho phép nhiều nhất $270/30 = 9$ jun nhiệt cho mỗi jun công.
 :::
 
 ::: misconception mis:sdl-slow (Thuận nghịch nghĩa là chậm)

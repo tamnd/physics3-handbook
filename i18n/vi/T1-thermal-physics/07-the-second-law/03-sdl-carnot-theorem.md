@@ -1,7 +1,7 @@
 ---
 title: Định lí Carnot
 source: content/T1-thermal-physics/07-the-second-law/03-sdl-carnot-theorem.md
-source_hash: "4b282b18"
+source_hash: "712613cf"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ Phần (b) nói một điều mạnh: hiệu suất của động cơ thuận ng
 $$ \eta \le \eta_\mathrm{C} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}} , $$ {#eq:sdl-limit}
 dấu bằng chỉ xảy ra với động cơ thuận nghịch. Ở đây $T$ vẫn là nhiệt độ đo bằng nhiệt kế khí lí tưởng. @sec:sdl-thermodynamic-temperature sẽ giải phóng nó khỏi chất khí.
 
-Lập luận ấy cũng giới hạn tủ lạnh. Một tủ lạnh lấy $Q_\mathrm{c}$ từ nguồn lạnh với ít công hơn tủ lạnh thuận nghịch, khi ghép với một động cơ thuận nghịch, sẽ vi phạm phát biểu Kelvin. Tủ lạnh tốt nhất là một động cơ thuận nghịch chạy ngược. Với nó, $Q_\mathrm{c}/Q_\mathrm{h} = T_\mathrm{c}/T_\mathrm{h}$ vẫn đúng, và công nó nhận vào là $W_\mathrm{in} = Q_\mathrm{h} - Q_\mathrm{c}$. Vậy nhiệt lượng lớn nhất mà một tủ lạnh bất kì chuyển được cho mỗi jun công là
+Lập luận ấy cũng giới hạn tủ lạnh. Giả sử có tủ lạnh lấy $Q_\mathrm{c}$ từ nguồn lạnh với ít công hơn tủ lạnh thuận nghịch. Ghép với động cơ thuận nghịch, nó sẽ vi phạm phát biểu Kelvin. Tủ lạnh tốt nhất là một động cơ thuận nghịch chạy ngược. Với nó, $Q_\mathrm{c}/Q_\mathrm{h} = T_\mathrm{c}/T_\mathrm{h}$ vẫn đúng, và công nó nhận vào là $W_\mathrm{in} = Q_\mathrm{h} - Q_\mathrm{c}$. Vậy nhiệt lượng lớn nhất mà một tủ lạnh bất kì chuyển được cho mỗi jun công là
 $$ \frac{Q_\mathrm{c}}{W_\mathrm{in}} \le \frac{T_\mathrm{c}}{T_\mathrm{h} - T_\mathrm{c}} . $$ {#eq:sdl-fridge-limit}
 Chương 9 gọi tỉ số này là *hệ số hiệu năng* và áp dụng nó cho tủ lạnh và bơm nhiệt. Độ chênh nhiệt độ nhỏ làm giới hạn này lớn, nên tủ lạnh làm việc tốt khi nhiệt độ hai phía gần nhau.
 

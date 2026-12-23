@@ -5,7 +5,7 @@ title: Exercises
 ## Processes that go one way
 
 ::: exercise exr:sdl-sort {level=1 kind=context}
-Say whether each process is reversible or irreversible, and name the source of each irreversibility. (a) A book slides across a table and stops. (b) An ideal gas in a cylinder with a piston that does not rub is squeezed slowly, in contact with a bath at its own temperature. (c) A spoon of sugar dissolves in tea. (d) A pendulum swings in a vacuum, on a pivot with no friction.
+Say whether each process is reversible or irreversible, and name the source of each irreversibility. (a) A book slides across a table and stops. (b) An ideal gas under a piston that does not rub is squeezed slowly, in contact with a bath at its own temperature. (c) A spoon of sugar dissolves in tea. (d) A pendulum swings in a vacuum, on a pivot with no friction.
 :::
 
 ::: exercise exr:sdl-tea-work {level=1 kind=estimation}
@@ -45,7 +45,7 @@ A reversible engine A works between \qty{600}{K} and \qty{400}{K}. All the heat 
 :::
 
 ::: exercise exr:sdl-fridge-limits {level=1 kind=computation}
-A kitchen is at \qty{295}{K}. (a) Use @eq:sdl-fridge-limit to find the most heat that a fridge can move for each joule of work, from \qty{277}{K} and from a freezer at \qty{255}{K}. (b) A freezer must take \qty{50}{W} of heat from its inside. Find the least electric power that it needs. (c) Why does a freezer cost more to run than a fridge of the same size?
+A kitchen is at \qty{295}{K}. (a) Use @eq:sdl-fridge-limit to find the most heat moved for each joule of work, from a fridge at \qty{277}{K} and from a freezer at \qty{255}{K}. (b) A freezer must take \qty{50}{W} of heat from its inside. Find the least electric power that it needs. (c) Why does a freezer cost more to run than a fridge of the same size?
 :::
 
 ::: exercise exr:sdl-bath-work {level=2 kind=computation}

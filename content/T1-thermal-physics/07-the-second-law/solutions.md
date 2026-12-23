@@ -62,7 +62,7 @@ title: Solutions
 :::
 
 ::: solution exr:sdl-tea-work
-(a) Here $T_1 = \qty{353.15}{K}$ and $T_0 = \qty{293.15}{K}$, with $\ln(353.15/293.15) = 0.18621$. The bracket of @eq:sdl-max-work is $60 - 293.15 \times 0.18621 = \qty{5.413}{K}$, so $W_\mathrm{max} = 0.30 \times 4186 \times 5.413 = \qty{6.80}{kJ}$. The tea gives out $0.30 \times 4186 \times 60 = \qty{75.3}{kJ}$ of heat. (b) $h = 6800/(0.60 \times 9.81) = \qty{1155}{m}$. (c) To get that work you need an engine between the tea and the room. A mug by itself only gives its heat to the air, an irreversible flow across a finite difference. The energy of the tea goes into the random motion of the molecules of the air, and the Kelvin statement forbids gathering it back into the work of a jump.
+(a) Here $T_1 = \qty{353.15}{K}$ and $T_0 = \qty{293.15}{K}$, with $\ln(353.15/293.15) = 0.18621$. The bracket of @eq:sdl-max-work is $60 - 293.15 \times 0.18621 = \qty{5.413}{K}$, so $W_\mathrm{max} = 0.30 \times 4186 \times 5.413 = \qty{6.80}{kJ}$. The tea gives out $0.30 \times 4186 \times 60 = \qty{75.3}{kJ}$ of heat. (b) $h = 6800/(0.60 \times 9.81) = \qty{1155}{m}$. (c) To get that work you need an engine between the tea and the room. A mug by itself only gives its heat to the air, an irreversible flow across a finite difference. The energy of the tea goes into the random motion of the molecules of the air. The Kelvin statement forbids gathering it back into the work of a jump.
 :::
 
 ::: answer exr:sdl-undo-more
@@ -110,7 +110,7 @@ title: Solutions
 :::
 
 ::: solution exr:sdl-two-stage
-(a) $\eta_\mathrm{A} = 1 - 400/600 = 0.333$ and $\eta_\mathrm{B} = 1 - 300/400 = 0.25$. (b) For each joule that A takes in, it gives $400/600$ of a joule to B, and B gives $300/400$ of that to the cold reservoir. That is $0.667 \times 0.75 = 0.50$ of a joule, so $\eta = 0.50$, the same as $1 - 300/600$. (c) For temperatures $T_1 > T_2 > T_3$, the pair gives out $(T_2/T_1)(T_3/T_2) = T_3/T_1$ of each joule. Its efficiency is $1 - T_3/T_1$, the Carnot efficiency between the outer two. The step of @der:sdl-ratio uses the same fact.
+(a) $\eta_\mathrm{A} = 1 - 400/600 = 0.333$ and $\eta_\mathrm{B} = 1 - 300/400 = 0.25$. (b) For each joule that A takes in, it gives $400/600$ of a joule to B. B gives $300/400$ of that to the cold reservoir. That is $0.667 \times 0.75 = 0.50$ of a joule, so $\eta = 0.50$, the same as $1 - 300/600$. (c) For temperatures $T_1 > T_2 > T_3$, the pair gives out $(T_2/T_1)(T_3/T_2) = T_3/T_1$ of each joule. Its efficiency is $1 - T_3/T_1$, the Carnot efficiency between the outer two. The step of @der:sdl-ratio uses the same fact.
 :::
 
 ::: answer exr:sdl-fridge-limits
@@ -166,7 +166,7 @@ func MaxWork() float64 {
 }
 ```
 
-With $n = 10$, 100 and 1000 the chain gives \qty{6852}{J}, \qty{7493}{J} and \qty{7556}{J}. (b) The limit is \qty{7563}{J}. Each engine takes its heat at the bottom of its step, a little below the water that gives it, so each is a little below the best. That is heat across a finite difference, and the chain loses work by it. (c) The shortfall is \qty{711}{J}, \qty{70.7}{J} and \qty{7.06}{J}, so it falls by 10 each time $n$ grows tenfold. A finer chain loses less, and only an endless chain of reversible steps reaches the limit.
+With $n = 10$, 100 and 1000 the chain gives \qty{6852}{J}, \qty{7493}{J} and \qty{7556}{J}. (b) The limit is \qty{7563}{J}. Each engine takes its heat at the bottom of its step, a little below the water that gives it. Each engine therefore falls a little short of the best. That is heat across a finite difference, and the chain loses work by it. (c) The shortfall is \qty{711}{J}, \qty{70.7}{J} and \qty{7.06}{J}, so it falls by 10 each time $n$ grows tenfold. A finer chain loses less, and only an endless chain of reversible steps reaches the limit.
 :::
 
 ::: answer exr:sdl-nitrogen
@@ -186,7 +186,7 @@ With $n = 10$, 100 and 1000 the chain gives \qty{6852}{J}, \qty{7493}{J} and \qt
 :::
 
 ::: hint exr:sdl-thomson-1848
-For (b), the work for each unit of heat in a step $\mathrm{d}T$ is $\mathrm{d}T/T$, and the scale asks that it be a fixed number times $\mathrm{d}\theta$. Integrate.
+For (b), the work for each unit of heat in a step $\mathrm{d}T$ is $\mathrm{d}T/T$. The scale asks that it be a fixed number times $\mathrm{d}\theta$. Integrate.
 :::
 
 ::: answer exr:sdl-thomson-1848

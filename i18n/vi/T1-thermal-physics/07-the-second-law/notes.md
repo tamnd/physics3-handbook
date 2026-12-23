@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T1-thermal-physics/07-the-second-law/notes.md
-source_hash: "98daeb21"
+source_hash: "2170c8c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,15 +9,15 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Cuốn sách năm 1824 của Carnot dựa trên chất nhiệt, một chất lưu của nhiệt rơi từ vật nóng xuống vật lạnh và không bao giờ bị dùng hết [@carnot1824]. Công đến từ sự rơi ấy, như công của bánh xe cối xay đến từ nước rơi. Năm 1834, Clapeyron viết lập luận ấy thành phương trình và vẽ nó trên giản đồ $p$-$V$, nhưng suốt hai mươi năm hầu như không ai khác đọc nó. Năm 1848, William Thomson còn trẻ dựng một thang nhiệt độ dựa trên nó [@thomson1848]. Một đơn vị nhiệt rơi qua một độ phải cho cùng một công ở mọi độ cao. Trên thang ấy, như @exr:sdl-thomson-1848 chỉ ra, \qty{-273}{°C} nằm xa vô tận ở phía dưới [@chang2004].
+Cuốn sách năm 1824 của Carnot dựa trên chất nhiệt, chất lưu của nhiệt rơi từ nóng xuống lạnh và không bao giờ bị dùng hết [@carnot1824]. Công đến từ sự rơi ấy, như công của bánh xe cối xay đến từ nước rơi. Năm 1834, Clapeyron viết lập luận ấy thành phương trình và vẽ nó trên giản đồ $p$-$V$, nhưng suốt hai mươi năm hầu như không ai khác đọc nó. Năm 1848, William Thomson còn trẻ dựng một thang nhiệt độ dựa trên nó [@thomson1848]. Một đơn vị nhiệt rơi qua một độ phải cho cùng một công ở mọi độ cao. Trên thang ấy, như @exr:sdl-thomson-1848 chỉ ra, \qty{-273}{°C} nằm xa vô tận ở phía dưới [@chang2004].
 :::
 
 ::: note {for=history}
-Các thí nghiệm của Joule trong những năm 1840 cho thấy công tạo ra nhiệt theo một tỉ lệ cố định, nên nhiệt không thể là một chất lưu không bao giờ bị dùng hết. Thomson thấy chỗ mâu thuẫn mà không gỡ được, và năm 1850 Rudolf Clausius đã gỡ nó [@clausius1850]. Một phần nhiệt đi vào động cơ thành công, phần còn lại rơi xuống vật lạnh. Nguyên lí của Carnot, rằng động cơ tốt nhất chỉ phụ thuộc vào hai nhiệt độ, vẫn giữ được nếu nhiệt không bao giờ tự truyền từ vật lạnh hơn sang vật nóng hơn. Năm 1854, Clausius nêu điều này thành một nguyên lí riêng [@clausius1854].
+Các thí nghiệm của Joule trong những năm 1840 cho thấy công tạo ra nhiệt theo một tỉ lệ cố định, nên nhiệt không thể là một chất lưu không bao giờ bị dùng hết. Thomson thấy chỗ mâu thuẫn mà không gỡ được. Năm 1850, Rudolf Clausius đã gỡ nó [@clausius1850]. Một phần nhiệt đi vào động cơ thành công, phần còn lại rơi xuống vật lạnh. Nguyên lí của Carnot nói rằng động cơ tốt nhất chỉ phụ thuộc vào hai nhiệt độ. Nó vẫn giữ được nếu nhiệt không bao giờ tự truyền từ vật lạnh hơn sang vật nóng hơn. Năm 1854, Clausius nêu điều này thành một nguyên lí riêng [@clausius1854].
 :::
 
 ::: note {for=history}
-Năm 1851, Thomson chấp nhận kết quả của Joule và phát biểu nguyên lí thứ hai bằng lời của mình: không cỗ máy nào làm bằng vật chất vô tri có thể lấy công từ một phần vật chất nào đó bằng cách làm nó lạnh hơn vật lạnh nhất xung quanh [@thomson1851]. Năm 1854, ông và Joule định nghĩa nhiệt độ tỉ lệ với các nhiệt lượng mà một động cơ hoàn hảo nhận vào và nhả ra [@joule1854]. Họ so nó với nhiệt kế không khí và đặt độ không của nó gần \qty{-273}{°C}. Đó là thang của chương này, và từ năm 2019 đơn vị của nó dựa trên hằng số Boltzmann.
+Năm 1851, Thomson chấp nhận kết quả của Joule và phát biểu nguyên lí thứ hai bằng lời của mình [@thomson1851]. Theo đó, không cỗ máy nào làm bằng vật chất vô tri có thể lấy công từ phần vật chất nào đó bằng cách làm nó lạnh hơn vật lạnh nhất xung quanh. Năm 1854, ông và Joule định nghĩa nhiệt độ tỉ lệ với các nhiệt lượng mà một động cơ hoàn hảo nhận vào và nhả ra [@joule1854]. Họ so nó với nhiệt kế không khí và đặt độ không của nó gần \qty{-273}{°C}. Đó là thang của chương này, và từ năm 2019 đơn vị của nó dựa trên hằng số Boltzmann.
 :::
 
 ::: note {for=history}

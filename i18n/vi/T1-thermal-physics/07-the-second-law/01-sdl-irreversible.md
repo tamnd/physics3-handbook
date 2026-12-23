@@ -1,7 +1,7 @@
 ---
 title: Những quá trình chỉ đi một chiều
 source: content/T1-thermal-physics/07-the-second-law/01-sdl-irreversible.md
-source_hash: "353da7a9"
+source_hash: "e3e2e521"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Nội năng của khí không đổi, nên khí nhả đúng \qty{173}{J} ấy d
 Mỗi quá trình trong bốn quá trình trên để lại trên thế giới một dấu vết không xoá được. Ta có thể đưa hệ về như ở @ex:sdl-undo, nhưng phải trả giá bằng một thay đổi ở chỗ khác. Đó là ranh giới giữa hai loại quá trình.
 
 ::: definition def:sdl-reversible (Quá trình thuận nghịch và quá trình không thuận nghịch)
-**Quá trình thuận nghịch** là quá trình có thể cho chạy ngược sao cho cả hệ lẫn môi trường xung quanh đều trở về trạng thái ban đầu, không để lại thay đổi nào ở bất kì đâu. Quá trình không đảo ngược được theo cách ấy là **quá trình không thuận nghịch**.
+**Quá trình thuận nghịch** có thể cho chạy ngược sao cho cả hệ lẫn môi trường xung quanh đều trở về trạng thái ban đầu, không để lại thay đổi nào. Quá trình không đảo ngược được theo cách ấy là **quá trình không thuận nghịch**.
 :::
 
 Mọi quá trình thật đều không thuận nghịch. Vì đâu mà như vậy? Nguồn gốc thứ nhất là ma sát và những gì giống nó, như dòng điện qua điện trở hay sự uốn dẻo sợi dây kim loại. Rồi nhiệt chảy qua độ chênh nhiệt độ hữu hạn, các chất khác nhau trộn lẫn, chất khí giãn nở tự do hay rò qua van. Các phản ứng hoá học, nhất là sự cháy, cũng chỉ chạy một chiều. Quá trình chỉ thuận nghịch khi không có điều nào trong số này.
