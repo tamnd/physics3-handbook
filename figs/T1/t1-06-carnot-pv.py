@@ -68,7 +68,7 @@ def carnot_pv(c):
     for v, p, k, pos in ((VA, PA, "A", "above right"), (VB, PB, "B", "above right"), (VC, PC, "C", "below"),
                          (VD, PD, "D", "below left")):
         f.point(v, p, r=1.9, color="ink")
-        c.label(f(v, p), k, pos=pos)
+        c.label(f(v, p), r"\mathrm{" + k + "}", pos=pos)
     c.label(f(2.6, ISO(TH)(2.6)), r"500\,\mathrm{K}", pos="above right", gap=3)
     c.label(f(1.3, ISO(TC)(1.3)), r"300\,\mathrm{K}", pos="below left", gap=3)
     c.arrow(f(2.8, 340), f(1.5, ISO(TH)(1.5) + 10), color="ink", width=style.VECTOR)

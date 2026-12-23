@@ -1,0 +1,7 @@
+# The labels of figs/T1/t1-07-violators.py in Vietnamese.
+'reservoir': 'nguồn nhiệt'
+'hot': 'nóng'
+'cold': 'lạnh'
+'(a)~against Kelvin': '(a)~trái Kelvin'
+'(b)~against Clausius': '(b)~trái Clausius'
+'Two energy diagrams. (a) A long box at the top is a single reservoir. A circle K below it takes a broad arrow Q from the reservoir and sends an arrow of the same width to the right, the work W out equal to Q. There is no second reservoir. (b) A hot reservoir at the top and a cold one at the bottom, with a circle C between them. An arrow Q goes up from the cold reservoir into C, and an arrow Q of the same width goes up from C into the hot reservoir. No work goes in or out.': 'Hai sơ đồ năng lượng. (a) Hộp dài ở trên là một nguồn nhiệt duy nhất. Hình tròn K bên dưới nhận mũi tên rộng Q từ nguồn và đưa sang phải một mũi tên rộng bằng thế, công W out bằng Q. Không có nguồn thứ hai. (b) Nguồn nóng ở trên, nguồn lạnh ở dưới, hình tròn C ở giữa. Mũi tên Q đi lên từ nguồn lạnh vào C, và mũi tên Q rộng bằng thế đi lên từ C vào nguồn nóng. Không có công vào hay ra.'

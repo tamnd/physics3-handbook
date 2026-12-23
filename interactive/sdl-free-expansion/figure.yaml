@@ -1,0 +1,54 @@
+# T1, chapter 7, fig:sdl-free-expansion. N molecules spread into a box after its wall is pulled out. At each moment
+# every molecule is in the left half with the chance 1/2, so all N are there once in 2^N looks
+# (sec:sdl-irreversible). The places come from a fixed seed: the same N and time give the same picture.
+inputs:
+  - key: n
+    label:
+      en: "Number of molecules, <var>N</var>"
+      vi: "Số phân tử, <var>N</var>"
+    min: 1
+    max: 40
+    step: 1
+    start: 4
+  - key: time
+    label:
+      en: "Moment after the wall is pulled out"
+      vi: "Thời điểm sau khi rút vách ngăn"
+    min: 0
+    max: 100
+    step: 1
+    start: 0
+readout:
+  - key: left
+    label:
+      en: "Molecules in the left half"
+      vi: "Số phân tử ở nửa trái"
+    unit: ""
+    digits: 0
+  - key: looks
+    label:
+      en: "Looks for one with all in the left half, 2<sup><var>N</var></sup>"
+      vi: "Số lần nhìn để có một lần tất cả ở nửa trái, 2<sup><var>N</var></sup>"
+    unit: ""
+    digits: 0
+say:
+  start:
+    en: "The wall has just been pulled out, and all {left} molecules are still in the left half. Move the time on."
+    vi: "Vách ngăn vừa được rút ra, và cả {left} phân tử vẫn ở nửa trái. Hãy cho thời gian chạy tiếp."
+  all:
+    en: "All the molecules are back in the left half at this moment. With so few that happens once in {looks} looks."
+    vi: "Lúc này tất cả phân tử lại nằm ở nửa trái. Với số phân tử ít như vậy, điều đó xảy ra một lần trong {looks} lần nhìn."
+  some:
+    en: "Molecules in the left half now: {left}. All of them are there at once only once in {looks} looks."
+    vi: "Số phân tử ở nửa trái lúc này: {left}. Tất cả cùng ở đó chỉ một lần trong {looks} lần nhìn."
+checks:
+  - in: {}
+    out: {left: 4, looks: 16, say: start}
+  - in: {n: 40, time: 0}
+    out: {left: 40, looks: 1099511627776, say: start}
+  - in: {time: 1}
+    out: {left: 2, looks: 16, say: some}
+  - in: {time: 54}
+    out: {left: 4, looks: 16, say: all}
+  - in: {n: 40, time: 50}
+    out: {left: 18, looks: 1099511627776, say: some}

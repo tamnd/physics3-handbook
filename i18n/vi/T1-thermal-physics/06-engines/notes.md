@@ -22,7 +22,7 @@ Năm 1816, Robert Stirling được cấp bằng sáng chế cho động cơ kh�
 
 ## Đi tiếp về đâu
 
-Chương 7 phát biểu định luật II theo cách của Kelvin và của Clausius, và chỉ ra rằng hai cách nói cùng một điều. Sau đó nó chứng minh định lí Carnot: không động cơ nào chạy giữa hai nguồn nhiệt vượt được chu trình Carnot. Nó còn dùng tỉ số $Q_\mathrm{c}/Q_\mathrm{h}$ của động cơ Carnot để định nghĩa một thang nhiệt độ không cần đến chất khí, và thấy thang này trùng với thang của Chương 1. Chương 8 định nghĩa entropy. Trên giản đồ nhiệt độ theo entropy, chu trình Carnot thành một hình chữ nhật, và có thể đọc hiệu suất của nó bằng mắt. Một chương sau cho các chu trình của chương này chạy ngược, thành tủ lạnh và bơm nhiệt. Chương 5 cho tốc độ nhiệt chảy vào và chảy ra khỏi động cơ, những tốc độ mà lập luận của Curzon và Ahlborn cần đến.
+Chương 7 phát biểu nguyên lí thứ hai theo cách của Kelvin và của Clausius, và chỉ ra rằng hai cách nói cùng một điều. Sau đó nó chứng minh định lí Carnot: không động cơ nào chạy giữa hai nguồn nhiệt vượt được chu trình Carnot. Nó còn dùng tỉ số $Q_\mathrm{c}/Q_\mathrm{h}$ của động cơ Carnot để định nghĩa một thang nhiệt độ không cần đến chất khí, và thấy thang này trùng với thang của Chương 1. Chương 8 định nghĩa entropy. Trên giản đồ nhiệt độ theo entropy, chu trình Carnot thành một hình chữ nhật, và có thể đọc hiệu suất của nó bằng mắt. Một chương sau cho các chu trình của chương này chạy ngược, thành tủ lạnh và bơm nhiệt. Chương 5 cho tốc độ nhiệt chảy vào và chảy ra khỏi động cơ, những tốc độ mà lập luận của Curzon và Ahlborn cần đến.
 
 ## Các sách khác
 

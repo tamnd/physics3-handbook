@@ -6599,6 +6599,12 @@ symbols:
     macro: '\eta_\mathrm{CA}'
     meaning: the Curzon-Ahlborn efficiency
     volume: T1
+  # T1 Thermal Physics, chapter 7
+  - latex: 'W_\mathrm{in}'
+    macro: 'W_\mathrm{in}'
+    meaning: the work into a fridge in one cycle
+    concept: second-law-of-thermodynamics
+    volume: T1
   # A1 Astronomy, chapter 7
   - latex: 'F_\oplus'
     macro: 'F_\oplus'
