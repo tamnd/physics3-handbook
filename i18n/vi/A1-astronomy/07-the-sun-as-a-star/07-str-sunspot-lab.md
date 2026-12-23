@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: Mặt Trời quay"
 source: content/A1-astronomy/07-the-sun-as-a-star/07-str-sunspot-lab.md
-source_hash: f2b1f1df
+source_hash: 4bb17084
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ $$ \frac{1}{T_\mathrm{sid}} = \frac{1}{T_\mathrm{syn}} + \frac{1}{T_\mathrm{yr}}
 
 *Dụng cụ.* Một chiếc điện thoại hay máy tính có trình sửa ảnh hiển thị vị trí con trỏ theo điểm ảnh. Năm ảnh HMI từ ngày 4 đến ngày 12 tháng 5 năm 2024 trong bộ dữ liệu `sdo-hmi`, hoặc chính những ảnh ấy trên trang web của SDO [@sdo2026]. Một máy tính bỏ túi hay bảng tính có thể khớp đường thẳng. Cho phương án trực tiếp: một cái hộp dài hay ống dài, một mẩu giấy nhôm, một cái ghim, băng dính và một tấm bìa trắng.
 
-*Chuẩn bị.* Mở ảnh đầu tiên ở cỡ đầy đủ. Ghi lại thời điểm chụp, và kiểm tra rằng phía bắc ở trên: trên những ảnh này, các vết của nhóm 13664 nằm phía nam xích đạo, bên dưới giữa đĩa.
+*Chuẩn bị.* Mở ảnh đầu tiên ở cỡ đầy đủ. Ghi lại thời điểm chụp, và kiểm tra rằng phía bắc ở trên. Trên những ảnh này, các vết của nhóm 13664 nằm phía nam xích đạo, bên dưới giữa đĩa.
 
 *Các bước.*
 

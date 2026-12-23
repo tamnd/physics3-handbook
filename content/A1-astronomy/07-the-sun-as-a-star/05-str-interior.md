@@ -2,7 +2,7 @@
 title: Inside the Sun
 ---
 
-No light reaches us from the centre of the Sun, yet @sec:str-fusion used a central temperature of fifteen million kelvin. That number comes from the weight of the Sun. The gas at each depth must hold up all the gas above it. This one condition gives the pressure and the temperature of the core to within a factor of a few. Two messengers then test the result: the light, which takes a long and crooked road out, and the neutrinos, which leave at once.
+No light reaches us from the centre of the Sun, yet @sec:str-fusion used a central temperature of fifteen million kelvin. That number comes from the weight of the Sun, because the gas at each depth must hold up all the gas above it. This one condition gives the pressure and the temperature of the core to within a factor of a few. Two messengers then test the result: the light, which takes a long and crooked road out, and the neutrinos, which leave at once.
 
 ## Gas that holds itself up
 
@@ -30,7 +30,7 @@ A careful model gives $\qty{2.31e16}{Pa}$ [@vinyoles2017], twenty times more. Th
 
 The temperature follows from the gas law. The core is a gas of bare nuclei and free electrons, so $P = \rho\, k_\mathrm{B} T / \bar m$, where $\bar m$ is the mean mass of a particle. In the Sun's mix of hydrogen and helium, with the electrons counted, $\bar m$ is about $0.6\, m_\mathrm{u}$. Put in the estimates for $P_\mathrm{c}$ and $\rho$:
 $$ T_\mathrm{c} \approx \frac{G M_\odot \bar m}{k_\mathrm{B} R_\odot} = \frac{\const{G} \times \qty{1.988e30}{kg} \times 0.6 \times \const{m_u}}{\const{k_B} \times \qty{6.957e8}{m}} = \qty{1.4e7}{K} . $$
-The model gives $\qty{1.56e7}{K}$ [@vinyoles2017]. This is closer than an estimate deserves. Both the pressure and the density of the estimate are about 20 times too low, and in their ratio the two errors cancel.
+The model gives $\qty{1.56e7}{K}$ [@vinyoles2017], which is closer than an estimate deserves. Both the pressure and the density of the estimate are about 20 times too low, so in their ratio the two errors cancel.
 
 ## A model of the Sun
 
@@ -46,7 +46,7 @@ Beyond $0.712\,R_\odot$ the gas boils like water in a pot. Rising and sinking ga
 
 ## The slow walk of light
 
-The energy made in the core leaves as light, but not in a straight line. The gas of the interior is dense and fully ionized. A photon travels only a short way before an electron or an ion scatters or absorbs it, and each time it sets off in a random direction. The photon makes a random walk, @fig:str-random-walk.
+How long does the energy made in the core take to get out? It leaves as light, but not in a straight line. The gas of the interior is dense and fully ionized. A photon travels only a short way before an electron or an ion scatters or absorbs it. Each time it sets off in a random direction, and its path is a random walk, @fig:str-random-walk.
 
 ::: figure fig:str-random-walk {fig=a1-07-random-walk width=0.6 interactive=str-random-walk}
 A random walk of $N = 400$ steps of one length $\ell$, each in a random direction. The path ends near the dashed circle of radius $\sqrt{N}\,\ell = 20\,\ell$, far short of the 400 steps laid end to end.
@@ -56,18 +56,18 @@ After $N$ steps of length $\ell$ in random directions the walk has not gone $N\e
 $$ d = \sqrt{N}\,\ell , $$ {#eq:str-random-walk}
 because the steps cancel each other in part. To get out from the centre the photon needs $d = R_\odot$, so $N = (R_\odot/\ell)^2$ steps. Its whole path is $N\ell = R_\odot^2/\ell$, and at the speed of light it takes $t = R_\odot^2/(\ell c)$.
 
-The step depends on the depth, from well under a millimetre near the centre to much more near the top. Take $\ell = \qty{1}{mm}$ as a trial. Then $t = (\qty{6.957e8}{m})^2 / (\qty{1e-3}{m} \times \const{c}) = \qty{1.6e12}{s}$, or 50 000 years. A careful sum over the layers of a model gives about 170 000 years [@mitalas1992]. The energy that leaves the surface today was made before the first farms on the Earth. Only the last part of the trip, from the surface to us, takes 8.3 minutes.
+The step depends on the depth, from well under a millimetre near the centre to much more near the top. With $\ell = \qty{1}{mm}$ as a trial, $t = (\qty{6.957e8}{m})^2 / (\qty{1e-3}{m} \times \const{c}) = \qty{1.6e12}{s}$, or 50 000 years. A careful sum over the layers of a model gives about 170 000 years [@mitalas1992]. The energy that leaves the surface today was made before the first farms on the Earth. Only the last part of the trip, from the surface to us, takes 8.3 minutes.
 
 ## Neutrinos from the core
 
-Each helium nucleus made by fusion gives two neutrinos, @sec:str-fusion. A neutrino hardly interacts with matter. It leaves the Sun at nearly the speed of light, about two seconds after it is made. These **solar neutrinos** give a picture of the core as it is now.
+Each helium nucleus made by fusion gives two neutrinos, @sec:str-fusion. A neutrino hardly interacts with matter, so it leaves the Sun about two seconds after it is made, at nearly the speed of light. These **solar neutrinos** give a picture of the core as it is now.
 
 ::: example ex:str-neutrinos (Neutrinos through a fingernail)
 How many neutrinos from the Sun pass through a fingernail of $\qty{1}{cm^2}$ each second? Each helium nucleus leaves on average $\qty{26.2}{MeV} = \qty{4.20e-12}{J}$ in the Sun as heat and light, and the two neutrinos carry off the rest.
 
 The Sun makes $\qty{3.828e26}{W} / \qty{4.20e-12}{J} = \qty{9.1e37}{s^-1}$ helium nuclei each second, and twice as many neutrinos. At $\qty{1}{au}$ they spread over a sphere, so the number through each square metre each second is
 $$ \Phi = \frac{2 L_\odot}{4\pi d^2 E} = \frac{2 \times \qty{3.828e26}{W}}{4\pi \times (\qty{1.496e11}{m})^2 \times \qty{4.20e-12}{J}} = \qty{6.5e14}{m^-2 s^-1} . $$
-That is $\qty{6.5e10}{cm^-2 s^-1}$, some 65 billion through a fingernail each second, day and night. At night they come up through the Earth.
+That is $\qty{6.5e10}{cm^-2 s^-1}$, some 65 billion through a fingernail each second, day and night, and at night they come up through the Earth.
 :::
 
 The model gives the same total flux, $\qty{6.5e10}{cm^-2 s^-1}$, and also the energy of each kind of neutrino, @fig:str-nu-spectrum. Most come from the first step of the proton-proton chain and have less than $\qty{0.42}{MeV}$. The rare branch through boron-8 makes fewer than one in ten thousand, but they reach $\qty{15}{MeV}$ and are the easiest to detect.
@@ -78,9 +78,9 @@ The predicted spectrum of the neutrinos of the Sun at the Earth, for each reacti
 
 ## The missing neutrinos
 
-Catching a neutrino needs a huge target. In the 1960s Raymond Davis put about 600 tonnes of cleaning fluid, rich in chlorine, 1500 metres underground in the Homestake gold mine in South Dakota. Now and then a neutrino turns an atom of chlorine-37 into argon-37. Every two months or so Davis swept out the argon and counted its few atoms one by one. Chlorine sees only neutrinos above $\qty{0.814}{MeV}$, mostly those of boron-8 and beryllium-7. Over more than twenty years from 1970, Homestake measured a third of the predicted rate [@cleveland1998].
+Catching a neutrino needs a huge target. In the 1960s Raymond Davis filled a tank with about 600 tonnes of cleaning fluid, rich in chlorine. It stood 1500 metres underground, in the Homestake gold mine in South Dakota. Now and then a neutrino turns an atom of chlorine-37 into argon-37. Every two months or so Davis swept out the argon and counted its few atoms one by one. Chlorine sees only neutrinos above $\qty{0.814}{MeV}$, mostly those of boron-8 and beryllium-7. Over more than twenty years from 1970, Homestake measured a third of the predicted rate [@cleveland1998].
 
-For thirty years this was the solar neutrino problem. Either the model of the Sun was wrong, or something happened to the neutrinos on the way. Later detectors confirmed the shortfall, @fig:str-nu-experiments. Gallium sees even the neutrinos of the first step, and it counted a little over half of the predicted rate [@altmann2005; @abdurashitov2009]. Kamiokande and Super-Kamiokande are tanks of pure water in Japan. They saw the neutrinos of boron-8 come from the direction of the Sun, and found about half or less [@fukuda1996; @hosaka2006].
+For thirty years this was the solar neutrino problem. Was the model of the Sun wrong, or did something happen to the neutrinos on the way? Later detectors confirmed the shortfall, @fig:str-nu-experiments. Gallium sees even the neutrinos of the first step, and it counted a little over half of the predicted rate [@altmann2005; @abdurashitov2009]. Kamiokande and Super-Kamiokande are tanks of pure water in Japan. They saw the neutrinos of boron-8 come from the direction of the Sun, and found about half or less [@fukuda1996; @hosaka2006].
 
 ::: figure fig:str-nu-experiments {fig=a1-07-nu-experiments width=1}
 Measured neutrinos as a fraction of the prediction of the model B16-GS98 [@vinyoles2017], with the errors of each measurement. The grey bands show the error of the prediction. The detectors of electron neutrinos see between a third and a little over half. SNO finds the full flux with the reaction that sees all three kinds of neutrino.

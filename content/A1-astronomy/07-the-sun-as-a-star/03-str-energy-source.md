@@ -2,7 +2,7 @@
 title: What could power the Sun?
 ---
 
-The Sun sends out $\qty{3.83e26}{W}$, and it has done so for a long time. How long, and what feeds it? In the nineteenth century the question set physicists against geologists and biologists. Physics knew two sources of heat, chemistry and gravity. Neither could keep the Sun shining for as long as the rocks and the fossils seemed to need. To settle it, we first date the Earth, then try the two old sources, and then follow the way out that opened in 1920.
+The Sun sends out $\qty{3.83e26}{W}$, and it has done so for a long time, so something must feed it. In the nineteenth century the age of the Sun set physicists against geologists and biologists. Physics knew two sources of heat, chemistry and gravity. Neither could keep the Sun shining for as long as the rocks and the fossils seemed to need. To settle it, we first date the Earth, then try the two old sources, and then follow the way out that opened in 1920.
 
 ## How old is the Earth?
 
@@ -16,7 +16,7 @@ $$ \frac{y - y_0}{x - x_0} = \frac{e^{\lambda_5 t} - 1}{k \left( e^{\lambda_8 t}
 The right side depends only on $t$. So bodies that formed at one time from one lead lie on a straight line through $(x_0, y_0)$, whatever their uranium. The slope of the line gives their age.
 :::
 
-In 1956 Clair Patterson measured the lead in three stony meteorites and two iron ones [@patterson1956]. The iron meteorites hold almost no uranium, so their lead is close to the lead of the start. The five points lie on one line, @fig:str-isochron. Its slope is 0.603. With today's half-lives and $k = 137.88$, @eq:str-isochron gives $t = \qty{4.51e9}{yr}$. Patterson, with the half-lives of his day, gave $\qty{4.55e9}{yr} \pm \qty{0.07e9}{yr}$. He also showed that lead from the floor of the ocean, a mix of the lead of the whole Earth, falls on the same line. So the Earth and the meteorites formed together.
+In 1956 Clair Patterson measured the lead in three stony meteorites and two iron ones [@patterson1956]. The iron meteorites hold almost no uranium, so their lead is close to the lead of the start. The five points lie on one line of slope 0.603, @fig:str-isochron. With today's half-lives and $k = 137.88$, @eq:str-isochron gives $t = \qty{4.51e9}{yr}$, while Patterson, with the half-lives of his day, gave $\qty{4.55e9}{yr} \pm \qty{0.07e9}{yr}$. He also showed that lead from the floor of the ocean, a mix of the lead of the whole Earth, falls on the same line. So the Earth and the meteorites formed together.
 
 ::: figure fig:str-isochron {fig=a1-07-isochron width=0.8}
 The lead isochron of Patterson [@patterson1956]. The ratio of lead-207 to lead-204 against that of lead-206 to lead-204, in three stony meteorites (Nuevo Laredo, Forest City and Modoc) and two iron meteorites (Henbury and Canyon Diablo). The solid line is the fit to the five points, of slope 0.603. The dashed lines show the slopes of @eq:str-isochron for ages of 3.0 and 6.0 billion years, through the lead of the iron meteorites.
@@ -26,7 +26,7 @@ The ages have since become far more precise. The oldest solid grains of the Sola
 
 That takes a great deal of energy. To shine at today's power for $t = \qty{4.57e9}{yr}$, the Sun must give out
 $$ \frac{L_\odot t}{M_\odot} = \frac{\qty{3.828e26}{W} \times \qty{1.44e17}{s}}{\qty{1.988e30}{kg}} = \qty{2.8e13}{J/kg} $$
-for each kilogram of its mass. Models of the Sun say that it was about 30 percent fainter when it was young [@gough1981], which lowers the need a little but does not change its size. This number is the test of every source of power.
+for each kilogram of its mass. Models of the Sun say that it was about 30 percent fainter when it was young [@gough1981]. That lowers the need a little but does not change its size. This number is the test of every source of power.
 
 ## A chemical Sun
 
@@ -40,7 +40,7 @@ $$ t = \frac{E}{L_\odot} = \frac{\qty{6.0e37}{J}}{\qty{3.828e26}{W}} = \qty{1.6e
 or $\qty{4.9e3}{yr}$, as one year is $\qty{3.156e7}{s}$. The oxygen to burn the coal would add 2.7 times its mass and no more energy. So a real Sun of coal and oxygen would last less, about 1300 years.
 :::
 
-A Sun of coal lit when the pyramids of Egypt were built, about 4500 years ago, would be nearly burnt out today. No better fuel can save it, because the best chemical fuels give at most a few times more than coal for each kilogram. Why is chemistry so weak? A reaction moves electrons between atoms and gives a few electronvolts for each atom. But an atom of carbon holds 12 nucleons, so coal gives only $\qty{3e7}{J/kg} \times \const{m_p} = \qty{5.0e-20}{J}$, or $\qty{0.31}{eV}$, for each nucleon. The need of $\qty{2.8e13}{J/kg}$ is, for each nucleon, $\qty{2.8e13}{J/kg} \times \const{m_p} = \qty{4.6e-14}{J}$, or $\qty{0.29}{MeV}$. That is about a million times more than chemistry gives.
+A Sun of coal lit when the pyramids of Egypt were built, about 4500 years ago, would be nearly burnt out today. No better fuel can save it, because the best chemical fuels give at most a few times more than coal for each kilogram. Why is chemistry so weak? A reaction moves electrons between atoms and gives a few electronvolts for each atom. But an atom of carbon holds 12 nucleons, so coal gives only $\qty{3e7}{J/kg} \times \const{m_p} = \qty{5.0e-20}{J}$, or $\qty{0.31}{eV}$, for each nucleon. The need of $\qty{2.8e13}{J/kg}$ is, for each nucleon, $\qty{2.8e13}{J/kg} \times \const{m_p} = \qty{4.6e-14}{J}$, or $\qty{0.29}{MeV}$, about a million times more than chemistry gives.
 
 ## A shrinking Sun
 
@@ -66,15 +66,15 @@ $$ t_\mathrm{KH} = \frac{\const{G} \times (\qty{1.988e30}{kg})^2}{\qty{6.957e8}{
 A uniform ball has $|U| = \frac{3}{5}GM^2/R$, and half of it was radiated, so the Sun could have shone for $\frac{3}{10} t_\mathrm{KH} = \qty{9.4e6}{yr}$.
 :::
 
-The real Sun is much denser at the centre than at the edge, so its gas fell farther and $|U|$ is larger than for a uniform ball. Models of the Sun give two to three times as much, and the time grows to some 20 to 30 million years. Helmholtz and Kelvin found about 20 million years [@kragh2016]. The factor in front of $t_\mathrm{KH}$ changes with the model, and it stays between about 0.3 and 1. The Kelvin-Helmholtz time says that gravity can feed the Sun for some tens of millions of years, and not for billions.
+The real Sun is much denser at the centre than at the edge. Its gas fell farther, so $|U|$ is larger than for a uniform ball. Models of the Sun give two to three times as much, and the time grows to some 20 to 30 million years. Helmholtz and Kelvin found about 20 million years [@kragh2016]. The factor in front of $t_\mathrm{KH}$ changes with the model, but it stays between about 0.3 and 1. So the Kelvin-Helmholtz time says that gravity can feed the Sun for some tens of millions of years, and not for billions.
 
 ## Kelvin and the geologists
 
 In 1862 William Thomson, later Lord Kelvin, took up the contraction. He wrote that it seems "on the whole most probable that the sun has not illuminated the earth for 100,000,000 years, and almost certain that he has not done so for 500,000,000 years" [@thomson1862sun]. In the same year he found an age of the Earth from its cooling. The heat that flows out through the crust, and the rise of the temperature with depth in mines, gave 20 to 400 million years. Later he narrowed it to 20 to 40 million years [@england2007].
 
-The geologists and the biologists needed more. In 1859, in the first edition of *On the Origin of Species*, Charles Darwin looked at the Weald, a valley in the south of England. He estimated that its wearing away took about 300 million years [@darwin1859]. Evolution by natural selection needed long times, and Kelvin's physics seemed to forbid them. Kelvin's numbers came from physics that looked sound, so most physicists sided with him.
+The geologists and the biologists needed more. In 1859, in the first edition of *On the Origin of Species*, Charles Darwin looked at the Weald, a valley in the south of England. He estimated that its wearing away took about 300 million years [@darwin1859]. Evolution by natural selection needed such long times, but Kelvin's physics seemed to forbid them. Kelvin's numbers came from physics that looked sound, so most physicists sided with him.
 
-Yet his physics had two flaws. In 1895 the engineer John Perry showed that the inside of the Earth may carry heat better than its crust, for instance by slow flow. Then the cooling takes far longer, billions of years [@england2007]. In 1896 Henri Becquerel found radioactivity, and in 1903 Pierre Curie and Albert Laborde found that radium gives out heat without pause [@kragh2016]. Radioactive rocks heat the Earth from inside, and they also date it. In 1913 Arthur Holmes gave an age of 1.6 billion years from the decay of uranium [@dalrymple2001]. The ages kept growing until Patterson's, @fig:str-age-history.
+Yet his physics had two flaws. In 1895 the engineer John Perry showed that the inside of the Earth may carry heat better than its crust, for instance by slow flow. The cooling then takes far longer, billions of years [@england2007]. In 1896 Henri Becquerel found radioactivity, and in 1903 Pierre Curie and Albert Laborde found that radium gives out heat without pause [@kragh2016]. Radioactive rocks heat the Earth from inside, and they also date it. In 1913 Arthur Holmes gave an age of 1.6 billion years from the decay of uranium [@dalrymple2001], and the ages kept growing until Patterson's, @fig:str-age-history.
 
 ::: figure fig:str-age-history {fig=a1-07-age-history width=1}
 Estimates of the age of the Earth and of the time the Sun has shone, against the year of the estimate, on a log scale of time. Darwin's time for the Weald (1859) [@darwin1859]. Kelvin's ages of the Sun and of the cooling Earth (1862) and his later range (1897) [@thomson1862sun; @england2007]. Holmes (1913) [@dalrymple2001]; Patterson (1956) [@patterson1956]; the oldest grains of the Solar System (2012) [@connelly2012]. Bars show the ranges that the authors gave.
