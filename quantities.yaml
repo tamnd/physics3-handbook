@@ -3635,6 +3635,104 @@
   unit: lx^-1/2
   home: E3/01-what-light-is
 
+# E3 chapter 7, Interference
+
+- symbol: '\mathcal{V}'
+  name: visibility of fringes
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: '\delta'
+  name: phase difference of two beams
+  dim: 1
+  unit: rad
+  home: E3/07-optical-interference
+- symbol: 'I_1'
+  name: irradiance of the first beam
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/07-optical-interference
+- symbol: 'I_2'
+  name: irradiance of the second beam
+  dim: M T^-3
+  unit: W/m^2
+  home: E3/07-optical-interference
+- symbol: '\lambda'
+  name: wavelength in vacuum
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\ell_\mathrm{c}'
+  name: coherence length
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'd'
+  name: distance between two slits, or thickness of a film
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'L'
+  name: distance from the slits to the screen
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'y'
+  name: height on the screen
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'h'
+  name: height of a slit above a mirror
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\Delta y'
+  name: spacing of the fringes
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\Delta x'
+  name: spacing of the fringes of a wedge
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: '\alpha'
+  name: angle of a wedge
+  dim: 1
+  unit: rad
+  home: E3/07-optical-interference
+- symbol: 'n'
+  name: refractive index
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'n_\mathrm{c}'
+  name: refractive index of a coating
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'n_\mathrm{g}'
+  name: refractive index of glass
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'm'
+  name: order of a fringe
+  dim: 1
+  unit: 1
+  home: E3/07-optical-interference
+- symbol: 'r'
+  name: distance from the axis of a lens
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+- symbol: 'r_m'
+  name: radius of a dark ring
+  dim: L
+  unit: m
+  home: E3/07-optical-interference
+
 # A1 Astronomy
 
 - symbol: h

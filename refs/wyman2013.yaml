@@ -1,0 +1,13 @@
+key: wyman2013
+type: article
+authors: [Chris Wyman, Peter-Pike Sloan, Peter Shirley]
+title: "Simple analytic approximations to the CIE XYZ color matching functions"
+journal: Journal of Computer Graphics Techniques
+volume: 2
+number: 2
+year: 2013
+pages: 1-11
+url: https://jcgt.org/published/0002/02/01/
+accessed: 2026-12-23
+open: true
+note: "Sums of Gaussian pieces that fit the CIE 1931 colour matching functions to within the spread of the tabulated values. The figures of E3 Chapter 7 use the multi-lobe fit to turn a computed spectrum into a colour."
