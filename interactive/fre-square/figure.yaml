@@ -47,28 +47,28 @@ readout:
     unit: "J"
     digits: 1
 say:
-  U:
+  u:
     en: "U stands between S and V. From S go along the arrow to T: plus T dS. From V go against the arrow to p: minus p dV."
     vi: "U đứng giữa S và V. Từ S đi xuôi mũi tên tới T: cộng T dS. Từ V đi ngược mũi tên tới p: trừ p dV."
-  H:
+  h:
     en: "H stands between S and p. Both paths run along the arrows, so both signs are plus."
     vi: "H đứng giữa S và p. Cả hai đường đều đi xuôi mũi tên, nên cả hai đều mang dấu cộng."
-  F:
+  f:
     en: "F stands between T and V. Both paths run against the arrows, so both signs are minus."
     vi: "F đứng giữa T và V. Cả hai đường đều đi ngược mũi tên, nên cả hai đều mang dấu trừ."
-  G:
+  g:
     en: "G stands between T and p. From T go against the arrow to S: minus S dT. From p go along the arrow to V: plus V dp."
     vi: "G đứng giữa T và p. Từ T đi ngược mũi tên tới S: trừ S dT. Từ p đi xuôi mũi tên tới V: cộng V dp."
 checks:
   # 1 % of 100 kPa is 1 kPa, and V dp = 24.94 J
   - in: {}
-    out: {one: 0, two: 24.943387854, sum: 24.943387854, say: G}
+    out: {one: 0, two: 24.943387854, sum: 24.943387854, say: g}
   # 1 % of 300 K is 3 K, and -S dT = -575.4 J
   - in: {a: 1}
-    out: {one: -575.3670282582822, two: 24.943387854, sum: -550.4236404042822, say: G}
+    out: {one: -575.3670282582822, two: 24.943387854, sum: -550.4236404042822, say: g}
   - in: {e: 1, a: 0.5}
-    out: {one: 287.6835141291411, two: -24.943387854, sum: 262.7401262751411, say: U}
+    out: {one: 287.6835141291411, two: -24.943387854, sum: 262.7401262751411, say: u}
   - in: {e: 2, a: -1}
-    out: {one: -575.3670282582822, two: 24.943387854, sum: -550.4236404042822, say: H}
+    out: {one: -575.3670282582822, two: 24.943387854, sum: -550.4236404042822, say: h}
   - in: {e: 3, a: 1, b: -1}
-    out: {one: -575.3670282582822, two: 24.943387854, sum: -550.4236404042822, say: F}
+    out: {one: -575.3670282582822, two: 24.943387854, sum: -550.4236404042822, say: f}

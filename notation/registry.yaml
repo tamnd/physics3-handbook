@@ -552,6 +552,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the distance from the centre of the blast'
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the inner resistance of the cell'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -1642,6 +1645,9 @@ symbols:
         meaning: the electromotive force of a source
       - scope: F3/10-matrices
         meaning: the voltage of a battery
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the electromotive force, the voltage of a cell at rest'
   - latex: '\tau'
     macro: '\tau'
     meaning: the time constant L/R of an LR circuit
@@ -2297,6 +2303,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the pressure at sea level
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the pressure of the surroundings'
   - latex: 't_\text{d}'
     macro: 't_\text{d}'
     meaning: 'the drain time of a bottle'
@@ -2885,6 +2894,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the temperature of the steak at the start'
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the temperature of the surroundings'
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -3876,6 +3888,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the height above sea level
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the moles of electrons that go round for one mole of the reaction'
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -3988,6 +4003,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the opening of the dividers'
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the Gibbs energy, $H - TS$'
   - latex: '\bar{f}'
     macro: '\bar{f}'
     meaning: the mean of f over an interval
@@ -4308,6 +4326,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the radius of a drop or a bubble
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the resistance of the load'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -5338,6 +5359,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the function of the similarity variable'
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the Helmholtz energy, $U - TS$'
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -6963,6 +6987,10 @@ symbols:
     meaning: the temperature of the hot reservoir
     concept: heat-reservoir
     volume: T1
+    local:
+      # T1 chapter 10, Free energies
+      - scope: T1/10-free-energies
+        meaning: 'the temperature of the hot body of an engine'
   - latex: 'Q_\mathrm{h}'
     macro: 'Q_\mathrm{h}'
     meaning: the heat from the hot reservoir in one cycle
@@ -7222,6 +7250,26 @@ symbols:
   - latex: 'C_\mathrm{fl}'
     macro: 'C_\mathrm{fl}'
     meaning: the heat capacity of the flask in the lab
+    volume: T1
+  - latex: 'W_\mathrm{max}'
+    macro: 'W_\mathrm{max}'
+    meaning: 'the most work that a system can give in a room at $T_0$'
+    volume: T1
+  - latex: 'W_\mathrm{use}'
+    macro: 'W_\mathrm{use}'
+    meaning: 'the useful work, without the work that pushes the air away'
+    volume: T1
+  - latex: 'W_\mathrm{av}'
+    macro: 'W_\mathrm{av}'
+    meaning: 'the available work'
+    volume: T1
+  - latex: 'g(m)'
+    macro: 'g(m)'
+    meaning: 'the Legendre transform of a function $f(x)$, with the slope $m$'
+    volume: T1
+  - latex: 'F_\mathrm{c}'
+    macro: 'F_\mathrm{c}'
+    meaning: 'the Faraday constant, the charge of one mole of electrons'
     volume: T1
   - latex: 'Q_i'
     macro: 'Q_i'

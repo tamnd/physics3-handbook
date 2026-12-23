@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T1-thermal-physics/10-free-energies/solutions.md
-source_hash: "64d9f464"
+source_hash: "62da4012"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:fre-bath
-(a) $150 \times 4186 \times 20 = \qty{12.6}{MJ}$, bằng \qty{3.5}{kWh} trên công tơ.
+(a) $150 \times 4186 \times 20 = \qty{12.6}{MJ}$, bằng \qty{3.5}{kW.h} trên công tơ.
 
 (b) Một kilôgam có \qty{2.73}{kJ}, nên bồn nước có $150 \times 2{,}73 = \qty{410}{kJ}$.
 

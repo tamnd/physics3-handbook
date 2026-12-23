@@ -16,12 +16,12 @@ Read it as a list of who pays. The last term, $-\Delta U$, is the energy that th
 ::: example ex:fre-gas-work (A mole of gas at room temperature)
 One mole of an ideal gas at \qty{298.15}{K} expands from \qty{10}{bar} to \qty{1.0}{bar}, in a room at the same temperature. Find the most work that it can give.
 
-*Estimate.* Work at a fixed temperature comes in lots of $RT$, which is about \qty{2.5}{kJ/mol} here. Ten times the volume should give a few of them.
+*Estimate.* Work at a fixed temperature comes in portions of $RT$, which is about \qty{2.5}{kJ/mol} here. Ten times the volume should give a few of them.
 
 *Solve.* The temperature is the same at both ends, so $\Delta U = 0$. The volume grows to ten times its first value, so the entropy grows by $R\ln 10 = 8.314 \times 2.3026 = \qty{19.14}{J/K}$. Then
 $$ W_\mathrm{max} = T_0\,\Delta S = 298.15 \times 19.14 = \qty{5.71}{kJ} . $$
 
-*Check.* The unit is $\unit{K} \times \unit{J/K} = \unit{J}$. The number is 2.3 lots of $RT$, as we guessed. All of it is heat from the room. A gas that only doubles its volume gives \qty{1.72}{kJ} by the same rule.
+*Check.* The unit is $\unit{K} \times \unit{J/K} = \unit{J}$. The number is 2.3 portions of $RT$, as we guessed. All of it is heat from the room. A gas that only doubles its volume gives \qty{1.72}{kJ} by the same rule.
 :::
 
 Hot water is the other way round. A kilogram that cools from \qty{80}{°C} to \qty{20}{°C} gives up \qty{251.2}{kJ}. As it cools its entropy falls by \qty{779}{J/K}, and somebody has to take this entropy. The room takes it at \qty{293}{K}, and with it \qty{228.5}{kJ} of heat. Only \qty{22.7}{kJ} are left as work. @fig:fre-room puts the two cases side by side.
@@ -32,7 +32,7 @@ Who pays for the work, in a room of fixed temperature. (a) A mole of gas goes fr
 
 ## The air takes its share
 
-The drill does not get all of the work. When a piston moves out, it pushes away the air of the room, at the pressure $p_0$. If the volume of the system grows by $\Delta V$, this takes the work $p_0\,\Delta V$. It lifts the atmosphere a little, and it turns no drill. What is left for use is
+The drill does not get all of the work. When a piston moves out, it pushes away the air of the room, at the pressure $p_0$. If the volume of the system grows by $\Delta V$, this takes the work $p_0\,\Delta V$. It lifts the atmosphere a little, and it turns no drill. It is the lower strip in @fig:fre-push. What is left for use is
 $$ W_\mathrm{use} \le T_0\,\Delta S - \Delta U - p_0\,\Delta V . $$ {#eq:fre-useful-work}
 
 ::: figure fig:fre-push {fig=t1-10-push width=0.85}

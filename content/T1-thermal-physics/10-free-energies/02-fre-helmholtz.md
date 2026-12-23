@@ -62,7 +62,7 @@ When it has reached the lowest value that the walls allow, nothing more can happ
 
 For a system with no heat flow the rule was that the entropy grows. The new rule is the same law for a system in a room. If $F$ falls while no work is done, the entropy of the system and the room together grows by $-\Delta F/T$.
 
-A block that rests on a cushion of gas shows how the rule works. A cylinder with an area of \qty{10}{cm^2} holds \qty{0.010}{mol} of gas in a room at \qty{298.15}{K}. A piston with a block on it, \qty{2.3}{kg} in all, closes the gas in. Together with the air above, this load presses on the gas with $p_1 = \qty{123.9}{kPa}$. Take the gas, the block and the air above as one system, with the piston at the height $h$.
+A block that rests on a cushion of gas shows how the rule works (@fig:fre-minimum). A cylinder with an area of \qty{10}{cm^2} holds \qty{0.010}{mol} of gas in a room at \qty{298.15}{K}. A piston with a block on it, \qty{2.3}{kg} in all, closes the gas in. Together with the air above, this load presses on the gas with $p_1 = \qty{123.9}{kPa}$. Take the gas, the block and the air above as one system, with the piston at the height $h$.
 
 - The *energy* wants the block at the bottom. The lower the load, the less energy it has: \qty{12.4}{J} less for each \qty{10}{cm}.
 - The *entropy* wants the block at the top. The more room the gas has, the larger its entropy.
@@ -71,7 +71,7 @@ A block that rests on a cushion of gas shows how the rule works. A cylinder with
 A block that rests on a cushion of gas. (a) The cylinder. (b) The energy $U$ of the load, the term $-TS$ of the gas, counted from its value at \qty{20}{cm}, and their sum $F$, against the height of the piston. The energy pulls to the left and the entropy to the right. The sum has its lowest point at \qty{20}{cm}, and there the block rests.
 :::
 
-Neither of the two gets its way. In @fig:fre-minimum the sum $F$ falls from both sides to a lowest point.
+Neither of the two gets its way. The sum $F$ falls from both sides to a lowest point.
 
 ::: example ex:fre-piston (Where the block rests)
 Find the height at which the Helmholtz energy of @fig:fre-minimum is lowest. Then find the height when the room is at \qty{373.15}{K}.

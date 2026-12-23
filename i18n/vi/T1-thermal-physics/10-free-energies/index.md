@@ -1,7 +1,7 @@
 ---
 title: "Năng lượng tự do"
 source: content/T1-thermal-physics/10-free-energies/index.md
-source_hash: "efe716e6"
+source_hash: "ae6f0e7f"
 translator: agent
 reviewed_by: ""
 ---

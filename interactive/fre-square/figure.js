@@ -27,7 +27,7 @@ phbFigure("fre-square", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v) {
       var e = name(v), one = step(VARS[e][0], v.a), two = step(VARS[e][1], v.b);
-      return { one: one, two: two, sum: one + two, say: e };
+      return { one: one, two: two, sum: one + two, say: e.toLowerCase() };
     },
     draw: function (v, m, t) {
       var e = name(v), on = VARS[e], out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];

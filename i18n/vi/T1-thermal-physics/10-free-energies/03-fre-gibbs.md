@@ -1,7 +1,7 @@
 ---
 title: "Năng lượng Gibbs và entanpi"
 source: content/T1-thermal-physics/10-free-energies/03-fre-gibbs.md
-source_hash: "8eeb9862"
+source_hash: "76222d66"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ và khi $G$ thấp nhất thì không còn gì xảy ra nữa. Số hạng thứ
 
 ## Nước đá hay nước
 
-Tan ra thì phải nhận nhiệt, nên $\Delta H$ dương và ngăn cản việc tan. Tan ra cũng cho các phân tử tự do hơn, nên $\Delta S$ dương và ủng hộ việc tan. Nhiệt độ quyết định sự ủng hộ ấy nặng bao nhiêu.
+Tan ra thì phải nhận nhiệt, nên $\Delta H$ dương và ngăn cản việc tan. Tan ra cũng cho các phân tử tự do hơn, nên $\Delta S$ dương và ủng hộ việc tan. Nhiệt độ quyết định sự ủng hộ ấy nặng bao nhiêu (@fig:fre-ice-water).
 
 ::: example ex:fre-ice (Ba nhiệt độ)
 Một kilôgam nước đá khi tan nhận \qty{333.4}{kJ}, và entropy của nó tăng \qty{1.2207}{kJ/K} [@feistel2006]. Coi cả hai là không đổi ở gần \qty{0}{°C}. Tìm $\Delta G$ của sự tan ở \qty{-10}{°C}, \qty{0}{°C} và \qty{10}{°C}.
@@ -44,7 +44,7 @@ Một kilôgam nước đá khi tan nhận \qty{333.4}{kJ}, và entropy của n�
 Năng lượng Gibbs của một kilôgam nước đá và của một kilôgam nước theo nhiệt độ, ở áp suất của không khí. Cả hai được tính từ giá trị chung của chúng ở \qty{0}{°C}. Độ dốc của mỗi đường là entropy đổi dấu, nên đường của nước đi xuống nhanh hơn. Đường nằm dưới là đường thắng, và nó được vẽ đậm.
 :::
 
-@fig:fre-ice-water vẽ lại điều ấy bằng hai đường thẳng. Cả hai đi xuống khi nhiệt độ tăng, và đường của nước xuống nhanh hơn, vì nước có nhiều entropy hơn. Hai đường cắt nhau một lần. Bên trái giao điểm, nước đá thấp hơn, còn bên phải thì nước thấp hơn. Vậy là ở trong bếp, viên nước đá quả thật đi xuống dốc. Con dốc ấy là dốc của $G$, và căn phòng ấm lên thì dốc nghiêng sang phía kia.
+Hình vẽ lại điều ấy bằng hai đường thẳng. Cả hai đi xuống khi nhiệt độ tăng, và đường của nước xuống nhanh hơn, vì nước có nhiều entropy hơn. Hai đường cắt nhau một lần. Bên trái giao điểm, nước đá thấp hơn, còn bên phải thì nước thấp hơn. Vậy là ở trong bếp, viên nước đá quả thật đi xuống dốc. Con dốc ấy là dốc của $G$, và căn phòng ấm lên thì dốc nghiêng sang phía kia.
 
 ## Bốn năng lượng, một gia đình
 
