@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.9pt" height="176.47pt" viewBox="0 0 370.9 176.47">
 <!-- figure b1-09-ranges from figs/B1/b1-09-ranges.py, function ranges; fig:mus-ranges -->
-<metadata id="m3-figure">{"name": "b1-09-ranges", "source": "figs/B1/b1-09-ranges.py", "function": "ranges", "labels": ["fig:mus-ranges"], "sha256": "997376483cd033fdc613283c8c7a04950de278f0f27652fe11fc28426b4d110b", "sidecar": "6b741089d21646fa33209a4df079e8720eed1eec46abbc79c344c1c11f96f21b", "alt": "A horizontal log axis of frequency from 10 Hz to 20 kHz, with six bars above it. From the top: hearing, from 20 Hz to 20 kHz; piano, from 27.5 Hz to 4186 Hz; guitar, from 82.4 Hz to 1175 Hz; violin, from 196 Hz to 2637 Hz; flute, from 262 Hz to 2093 Hz; and voice, from 82 Hz to 1047 Hz. Each bar has its name above its left end."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-ranges", "source": "figs/B1/b1-09-ranges.py", "function": "ranges", "labels": ["fig:mus-ranges"], "sha256": "997376483cd033fdc613283c8c7a04950de278f0f27652fe11fc28426b4d110b", "sidecar": "fa3afabfa7086ce775441c34d7c5629f21245ab40df613af8e300020ea9c5a37", "alt": "A horizontal log axis of frequency from 10 Hz to 20 kHz, with six bars above it. From the top: hearing, from 20 Hz to 20 kHz; piano, from 27.5 Hz to 4186 Hz; guitar, from 82.4 Hz to 1175 Hz; violin, from 196 Hz to 2637 Hz; flute, from 262 Hz to 2093 Hz; and voice, from 82 Hz to 1047 Hz. Each bar has its name above its left end."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

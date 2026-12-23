@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="253.21pt" height="178.98pt" viewBox="0 0 253.21 178.98">
 <!-- figure b1-09-harmonics from figs/B1/b1-09-harmonics.py, function harmonics; fig:mus-harmonics -->
-<metadata id="m3-figure">{"name": "b1-09-harmonics", "source": "figs/B1/b1-09-harmonics.py", "function": "harmonics", "labels": ["fig:mus-harmonics"], "sha256": "fe3a824962ec920315c9bc9e65d9b0f554782062f76297aab68e943060bba792", "sidecar": "54f8d6348236a6876662f8856746632f93384dc8aca21cb618790a91725609d1", "alt": "A graph of the frequency in hertz, from 0 to 900, against the number of the mode, from 0 to 8. Eight dots at the modes 1 to 8 lie on a straight line through the origin, from 110 Hz at mode 1 to 880 Hz at mode 8. The line is labelled with its slope, 110 Hz."}</metadata>
+<metadata id="m3-figure">{"name": "b1-09-harmonics", "source": "figs/B1/b1-09-harmonics.py", "function": "harmonics", "labels": ["fig:mus-harmonics"], "sha256": "fe3a824962ec920315c9bc9e65d9b0f554782062f76297aab68e943060bba792", "sidecar": "5c433adcfd87185300618adcc12cb6ef86b38eccac9b5692472f49d990d51d67", "alt": "A graph of the frequency in hertz, from 0 to 900, against the number of the mode, from 0 to 8. Eight dots at the modes 1 to 8 lie on a straight line through the origin, from 110 Hz at mode 1 to 880 Hz at mode 8. The line is labelled with its slope, 110 Hz."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
