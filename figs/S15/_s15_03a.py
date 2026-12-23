@@ -171,10 +171,11 @@ def bar_chart(c, p, before, after, work=None, scale=1.0, w=0.32, gap=0.12, sep=0
         groups.append(("work", [("W", work)]))
     groups.append(("after", [(k, after.get(k, 0.0)) for k in keys]))
     low = min([0.0] + [scale * v for _, items in groups for _, v in items])
+    high = max([0.0] + [scale * v for _, items in groups for _, v in items])
     tops, mids, x = {}, {}, x0
     for gi, (g, items) in enumerate(groups):
         if gi:
-            c.path([(x - sep / 2 - gap / 2, y0 + 0.25), (x - sep / 2 - gap / 2, y0 + low - head_drop + 0.1)],
+            c.path([(x - sep / 2, y0 + high + 0.15), (x - sep / 2, y0 + low - head_drop + 0.1)],
                    color="muted", width=style.CONSTR, dash="dashed")
         xs = x
         for k, v in items:

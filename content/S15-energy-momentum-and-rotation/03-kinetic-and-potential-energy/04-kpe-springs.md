@@ -22,7 +22,7 @@ Elastic energy has a level of zero that nobody needs to choose. At its natural l
 A spring launcher turns elastic energy into kinetic energy, @fig:kpe-launcher. While you hold the ball, the squashed spring stores $U_s$ and the ball has no kinetic energy. After you let go, the spring pushes the ball along the tube until the spring reaches its natural length. There the ball leaves, with the energy that the spring gave up as kinetic energy.
 
 ::: figure fig:kpe-launcher {fig=s15-03-launcher width=1 interactive=kpe-spring}
-A spring launcher, level on a table. (a) A hand holds the ball against the spring, squashed by $x$; the bar shows the elastic energy $U_s$. (b) The spring is back at its natural length, and the ball leaves with the speed $v$. The bar of its kinetic energy $K$ has the same height as before.
+A spring launcher, level on a table. (a) A catch holds the ball against the spring, squashed by $x$; the bar shows the elastic energy $U_s$. (b) The spring is back at its natural length, and the ball leaves with the speed $v$. The bar of its kinetic energy $K$ has the same height as before.
 :::
 
 In the moving version of @fig:kpe-launcher, a slider sets the compression, and $U_s$ and the launch speed change with it.

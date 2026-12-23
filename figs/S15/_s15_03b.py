@@ -1,6 +1,7 @@
 """S15, Chapter 3 (Kinetic and potential energy), part 2: the numbers of the sections sec:kpe-springs to
-sec:kpe-misconceptions, shared by their figures s15-03-... It imports nothing from phb, so `python3 _s15_03b.py`
-prints every number that the text gives. g is \\const{g}, 9.81 m/s^2. All bodies and springs are made-up cases, and the
+sec:kpe-misconceptions, and the drawing helpers of their figures s15-03-... The numbers need no phb and no numpy, so
+`python3 _s15_03b.py` prints every number that the text gives; the helpers at the end draw with phb and take the bar
+colours of the chapter from _s15_03a.py. g is \\const{g}, 9.81 m/s^2. All bodies and springs are made-up cases, and the
 lab readings are simulated.
 
 LAUNCHER (ex:kpe-launcher, fig:kpe-launcher, fig:kpe-ex-launcher, the still of the moving figure kpe-spring): a ball of
@@ -30,6 +31,16 @@ intervals, which is the velocity at the middle time t[i] for a steady accelerati
 
 import math
 import random
+
+try:
+    import numpy as np
+
+    from phb.figlib import physics as ph
+    from phb.figlib import style
+except ImportError:  # python3 _s15_03b.py prints the numbers with no phb and no numpy
+    np = ph = style = None
+
+from _s15_03a import BAR_COLORS, BAR_NAMES
 
 G = 9.81
 
@@ -120,7 +131,7 @@ LAB_U0 = LAB_M * G * LAB_Y[0]
 # the uncertainty stated in the text: +-5 mm for each mark
 LAB_DY = 0.005
 LAB_DV = math.sqrt(2) * LAB_DY / (2 * LAB_DT)
-LAB_DSUM = tuple(math.hypot(LAB_M * abs(v) * LAB_DV, LAB_M * G * LAB_DY) for v in LAB_V)
+LAB_DSUM = tuple(LAB_M * abs(v) * LAB_DV + LAB_M * G * LAB_DY for v in LAB_V)  # the two parts added, as the text does
 # the energy that drag takes up to time t: m g (fall) - m v^2 / 2
 LAB_LOSS = tuple(LAB_M * G * lab_fallen(t) - LAB_M * lab_speed(t) ** 2 / 2 for t in LAB_TV)
 LAB_FD_END = LAB_B * lab_speed(LAB_THIT) ** 2
@@ -131,9 +142,105 @@ LAB_LOSS_EST = LAB_B * G * LAB_D**2
 # the distance the ball moves in one frame near the bottom
 LAB_BLUR60 = lab_speed(LAB_THIT) / 60
 LAB_BLUR240 = lab_speed(LAB_THIT) / 240
-for _s, _d in zip(LAB_SUM, LAB_DSUM, strict=True):
-    assert abs(_s - LAB_U0) < 2.2 * _d
+# the table of the text: the speed (positive), K and U_g each rounded to 1 mJ, and their sum from the rounded values
+LAB_TAB = []
+for _i in range(len(LAB_V)):
+    _k, _u = round(LAB_K[_i], 3), round(LAB_UG[_i], 3)
+    LAB_TAB.append((LAB_TV[_i], LAB_YV[_i], -LAB_V[_i], _k, _u, round(_k + _u, 3)))
+LAB_U0R = round(LAB_U0, 3)
+for _row, _d in zip(LAB_TAB, LAB_DSUM, strict=True):
+    assert abs(_row[5] - LAB_U0R) < _d          # every sum lies within its uncertainty of U_g at release
+    assert abs(_row[5] - (_row[3] + _row[4])) < 1e-9
+# the row of ex:kpe-lab, t = 0.40 s
+LAB_EX = 7
+assert abs(LAB_TV[LAB_EX] - 0.40) < 1e-9
+LAB_EX_DK = LAB_M * abs(LAB_V[LAB_EX]) * LAB_DV
+LAB_EX_DU = LAB_M * G * LAB_DY
 assert abs(LAB_YV[0] - LAB_Y0) < 0.03 and 0.2 < LAB_Y[-1] < 0.26
+
+
+# ---- the drawing helpers ----
+
+def stage_bars(c, xs, y0, stages, keys=("K", "Ug", "Us"), scale=1.0, w=0.32, gap=0.12, values=None, heads=None,
+               head_y=None, line=(None, None)):
+    """Energy bars at several stages of one motion, in the style of bar_chart of _s15_03a.py: for stage i a group of
+    one bar for each store of `keys`, centred at xs[i], from the base line y0 (the zero of every bar). stages[i] maps
+    a key of BAR_COLORS to its value (a missing key is 0); a value of 0 draws no bar but keeps its name, set below
+    the base line in the colour of the bar. values[i] maps a key to a label set above its bar. heads[i] is the word
+    under group i, at the height head_y. The base line runs from line[0] to line[1] (default the outer bars), with a
+    thin dashed grey line between the groups. Gives back the top centre of each bar as {(i, key): (x, y)}."""
+    n = len(keys)
+    width = n * w + (n - 1) * gap
+    tops = {}
+    for i, (xc, st) in enumerate(zip(xs, stages, strict=True)):
+        x = xc - width / 2
+        for k in keys:
+            v = st.get(k, 0.0)
+            col = BAR_COLORS[k]
+            if abs(v) > 1e-12:
+                c.path([(x, y0), (x + w, y0), (x + w, y0 + scale * v), (x, y0 + scale * v)], color=col,
+                       width=style.CTRL, closed=True, fill=f"{col}!35")
+            c.label((x + w / 2, y0), BAR_NAMES[k], pos="below", gap=2, color=col)
+            tops[(i, k)] = (x + w / 2, y0 + scale * v)
+            if values and values[i] and k in values[i]:
+                c.label((x + w / 2, y0 + scale * v), values[i][k], pos="above", gap=2)
+            x += w + gap
+        if heads:
+            c.text((xc, y0 - 0.5 if head_y is None else head_y), heads[i], pos="below")
+    for a, b in zip(xs, xs[1:]):
+        xm = (a + b) / 2
+        c.path([(xm, y0 + 0.2), (xm, y0 - 0.45)], color="muted", width=style.CONSTR, dash="dashed")
+    x0 = xs[0] - width / 2 - gap if line[0] is None else line[0]
+    x1 = xs[-1] + width / 2 + gap if line[1] is None else line[1]
+    c.path([(x0, y0), (x1, y0)], color="ink", width=style.AXIS)
+    return tops
+
+
+def tube_launcher(c, x0, y0, length, x_end, r, coils=7, ball=True, catch=False):
+    """A level spring launcher on the table top y = y0: a back plate at x0, a tube of inner radius r up to
+    x0 + length (open on the right), a spring along its axis from the plate to x_end, and the ball of radius r
+    against the end of the spring if `ball`; catch=True draws a small catch in front of the ball. Gives back the
+    centre of the ball."""
+    ya = y0 + r + 0.06
+    ph.wall(c, x0, y0 + 0.02, ya + r + 0.12, side="left")
+    for yy in (ya - r - 0.03, ya + r + 0.03):
+        c.path([(x0, yy), (x0 + length, yy)], color="ink", width=style.VECTOR)
+    ph.spring(c, (x0, ya), (x_end, ya), coils=coils, width=1.3 * r, lead=0.08)
+    cen = (x_end + r, ya)
+    if ball:
+        ph.ball(c, cen, r=r, fill="muted", k=0.7)
+    if catch:
+        xc = x_end + 2 * r + 0.03
+        c.path([(xc, ya + r + 0.03), (xc + 0.07, ya + r + 0.03), (xc + 0.07, ya + 0.1 * r), (xc, ya + 0.1 * r)],
+               color="ink", width=style.CTRL, closed=True, fill="muted!50")
+    return cen
+
+
+def drop_chart(c, numbers=False):
+    """The fall of DROP_* (fig:kpe-drop-bars, fig:kpe-ex-drop): on the left the ball at the top, halfway and at the
+    floor (the level of zero, y = 0), 1 unit of the drawing for each metre, beside a dashed path and the drop of
+    2.0 m; on the right the bars of K and U_g at the three moments on the base line y = 0, scaled so that the bar of
+    U_g stands as high as the ball, and a dashed grey line at the total K + U_g. numbers=True adds the values."""
+    r = 0.13
+    ph.ground(c, -0.55, 1.05, 0.0)
+    c.path([(0.0, DR_H), (0.0, r)], color="muted", width=style.CONSTR, dash="dashed")
+    for s in DR_STEPS:
+        y = max(DR_H - s, r)
+        ph.ball(c, (0.0, y), r=r, fill="muted", k=0.7 if s == 0 else 0.85)
+    ph.dimension(c, (0.45, DR_H), (0.45, 0.0), r"2.0\,\mathrm{m}", offset=0.0)
+    c.text((-0.55, -0.32), "level of zero", pos="right")
+    s = 1.0 / (DR_M * G)
+    xs = [2.35, 3.95, 5.55]
+    st = [{"K": k, "Ug": u} for k, u in zip(DR_K, DR_UG, strict=True)]
+    vals = None
+    if numbers:
+        vals = [{k: rf"{v:g}\,\mathrm{{J}}" for k, v in d.items() if v > 0} for d in st]
+    stage_bars(c, xs, 0.0, st, keys=("K", "Ug"), scale=s, w=0.4, gap=0.3, values=vals,
+               heads=("top", "halfway", "at the floor"), head_y=-0.42)
+    tot = s * DR_M * G * DR_H
+    c.path([(xs[0] - 0.7, tot), (xs[-1] + 0.7, tot)], color="muted", width=style.CONSTR, dash="dashed")
+    c.label((xs[-1] + 0.7, tot), "K + U_g", pos="right", color="muted")
+
 
 if __name__ == "__main__":
     print("launcher Us", LA_US, "v", LA_V, "F", LA_F, "Us(2x)", LA_US2, "v(2x)", LA_V2)
@@ -153,3 +260,7 @@ if __name__ == "__main__":
         print(f"{LAB_TV[i]:.2f} {LAB_YV[i]:.3f} {LAB_V[i]:.3f} {LAB_K[i]:.4f} {LAB_UG[i]:.4f} {LAB_SUM[i]:.4f} "
               f"{LAB_DSUM[i]:.4f} {LAB_LOSS[i]:.4f} {lab_speed(LAB_TV[i]):.3f}")
     print("mean sum", sum(LAB_SUM) / len(LAB_SUM), "min", min(LAB_SUM), "max", max(LAB_SUM))
+    print("table t h v K Ug sum (U0 =", LAB_U0R, ")")
+    for _row in LAB_TAB:
+        print("  %.2f %.3f %.2f %.3f %.3f %.3f" % _row)
+    print("example row", LAB_TAB[LAB_EX], "dK", LAB_EX_DK, "dU", LAB_EX_DU, "dsum", LAB_DSUM[LAB_EX])
