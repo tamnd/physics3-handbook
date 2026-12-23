@@ -80,7 +80,7 @@ Tìm khối lượng riêng của quầng ở $r = R_0$, với $v = \qty{230}{km
 
 Theo @eq:mwy-halo-density,
 $$ \rho = \frac{(\qty{2.30e5}{m/s})^2}{4\pi \times \qty{6.674e-11}{N.m^2/kg^2} \times (\qty{2.53e20}{m})^2} = \qty{9.9e-22}{kg/m^3} . $$
-Theo đơn vị của các nhà thiên văn, đó là $0.015$ khối lượng Mặt Trời trong mỗi parsec khối. Nó bằng khối lượng của khoảng một proton trong mỗi hai centimét khối. Các ngôi sao và khí cũng góp một phần tốc độ, nên khối lượng riêng thật thấp hơn đôi chút.
+Theo đơn vị của các nhà thiên văn, đó là $0.015$ khối lượng Mặt Trời trong mỗi parsec khối. Nó bằng khối lượng của khoảng một proton trong mỗi hai xentimét khối. Các ngôi sao và khí cũng góp một phần tốc độ, nên khối lượng riêng thật thấp hơn đôi chút.
 :::
 
 @fig:mwy-halo-density so quầng với đĩa. Gần Mặt Trời các ngôi sao của đĩa đặc hơn, nhưng chỉ trong một lớp mỏng. Quầng lấp đầy một hình cầu, và khối lượng riêng của nó chỉ giảm theo $1/r^2$. Vậy ở xa nó nặng hơn đĩa, và trên toàn thiên hà nó chứa phần lớn khối lượng.
