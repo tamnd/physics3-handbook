@@ -1,0 +1,11 @@
+key: kamm2007
+type: report
+authors: [James R. Kamm, F. X. Timmes]
+title: On Efficient Generation of Numerically Robust Sedov Solutions
+publisher: Los Alamos National Laboratory
+number: LA-UR-07-2849
+year: 2007
+url: https://cococubed.com/papers/la-ur-07-2849.pdf
+accessed: 2026-12-23
+open: true
+note: The solution of Sedov for a blast wave from a point release of energy in a uniform gas, in plane, cylindrical and spherical form, with the jump conditions of a strong shock and the radius of the front as the fifth root of the energy times the square of the time over the density, with a constant from the energy integral. It says that von Neumann (1941), Taylor (1941) and Sedov (1946) found the solution independently, and it gives a standard test with gamma 1.4, density 1 and energy 0.851072 erg, in which the front is at 1 cm at 1 s. F1 Chapter 10 cites it for the jump conditions, the profiles and the constant.

@@ -1,0 +1,7 @@
+title: Self-similar solutions
+budget: 20
+concepts: [similarity-variable, self-similar-solution, blast-wave]
+figures: [f1-10-opening, f1-10-profiles, f1-10-gauss, f1-10-steak, f1-10-walk, f1-10-spread, f1-10-sedov, f1-10-trinity-fits, f1-10-yields, f1-10-exr-exponent, f1-10-exr-small-blast]
+sims: []
+data: [taylor-trinity]
+sources: [kamm2007, taylor1950a, taylor1950b, selby2021, barenblatt2003]

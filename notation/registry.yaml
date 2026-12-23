@@ -145,6 +145,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the neutron number, the number of nuclei, or a number of counts'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the number of steps'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -162,6 +165,9 @@ symbols:
       # B1 chapter 4, The human body as an engine
       - scope: B1/04-the-body-as-an-engine
         meaning: the muscle efficiency
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the similarity variable of diffusion'
   - latex: 'e_1'
     macro: 'e_1'
     meaning: the apparent charge of a drop from Stokes's law
@@ -313,6 +319,9 @@ symbols:
       # T1 Thermal Physics
       - scope: T1
         meaning: the internal energy of a system
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the speed of the front'
   - latex: 'W'
     meaning: the work done on a charge by the electric force
     volume: E1
@@ -519,6 +528,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the radius of a bubble
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the distance from the centre of the blast'
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -838,6 +850,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the scale height
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the height of the glass'
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -1085,6 +1100,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the specific heat capacity
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the concentration of the sugar'
   - latex: '\nabla^2'
     macro: '\nabla^2'
     meaning: the Laplacian, applied to each component of a vector field
@@ -1166,6 +1184,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the decay constant'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'a factor of a change of scale'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1214,6 +1235,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the standard uncertainty of a fitted value'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the amount per unit length, or the speed of the air'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -1372,6 +1396,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the Stefan-Boltzmann constant
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the standard deviation of the cloud'
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -1478,6 +1505,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the rate at which the standard air cools with height
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the thickness of the steak'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1548,6 +1578,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the mass of a neutral atom'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the amount of a point release'
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -1673,6 +1706,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the surface tension
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the ratio of the heat capacities of the gas'
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -1950,6 +1986,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the pressure of the air, or of the steam in a cooker
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the pressure behind the front'
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -2312,6 +2351,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the temperature of a surface
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the temperature of the bath'
   - latex: 'T_\mathrm{a}'
     macro: 'T_\mathrm{a}'
     meaning: the temperature of the air
@@ -2616,6 +2658,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the area of the base of a column, or of a vent
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the intercept of the fit with the exponent fixed'
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2772,6 +2817,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the temperature of the standard atmosphere at sea level
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the temperature of the steak at the start'
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -3080,6 +3128,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the size of an orbit, or the intercept of a fitted line'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the length of a step of a random walk'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -3188,6 +3239,9 @@ symbols:
       # F3 chapter 4, Multiple integrals
       - scope: F3/04-multiple-integrals
         meaning: a scaled coordinate without unit, as x/a or r/R
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the similarity variable of the blast, $r/R$'
   - latex: 'y_0'
     macro: 'y_0'
     meaning: the shape of a string at the start
@@ -3269,6 +3323,9 @@ symbols:
       # S14 chapter 12, Springs, ropes and materials
       - scope: S14/12-springs-and-materials
         meaning: 'the rise of a sloping rope from the lamp to its hook'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the profile of the pressure'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -3764,6 +3821,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the factor of the radius of a tube from one level to the next'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'a trial exponent of the growth'
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -4195,6 +4255,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the thickness of an absorber'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the height above the layer, or the place along a line'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -4240,6 +4303,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the exponent of a power law'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the number in the energy of the blast'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -4385,6 +4451,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the share of the rolls that hit'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the profile of the speed'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -5155,6 +5224,9 @@ symbols:
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the flux
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the function of the similarity variable'
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -5882,6 +5954,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the diameter of the objective'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the diffusion coefficient'
   - latex: 's_N'
     macro: 's_N'
     meaning: the spread of a product on the log scale
@@ -6159,6 +6234,9 @@ symbols:
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the function $x^5/(e^x - 1)$ of the derivation of Wien's law
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the profile of the density'
   - latex: 'BL'
     meaning: the field times the length of the wire of the coil
     volume: F2
@@ -7007,6 +7085,26 @@ symbols:
     macro: 'D_\text{f}'
     meaning: 'the fractal dimension'
     volume: F1
+  - latex: 'c_\mathrm{s}'
+    macro: 'c_\mathrm{s}'
+    meaning: 'the concentration at the layer'
+    volume: F1
+  - latex: '\eta_{1/2}'
+    macro: '\eta_{1/2}'
+    meaning: 'the value of $\eta$ at the level of one half'
+    volume: F1
+  - latex: '\rho_2'
+    macro: '\rho_2'
+    meaning: 'the density right behind the front'
+    volume: F1
+  - latex: 'u_2'
+    macro: 'u_2'
+    meaning: 'the speed of the gas right behind the front'
+    volume: F1
+  - latex: '\xi_0'
+    macro: '\xi_0'
+    meaning: 'the constant of the blast law'
+    volume: F1
   # B1 chapter 7, Boiling, freezing and pressure
   - latex: 'p_\mathrm{s}'
     macro: 'p_\mathrm{s}'
@@ -7044,6 +7142,11 @@ symbols:
     macro: 'p_2'
     meaning: the pressure of a second point on the saturation curve
     volume: B1
+
+    local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the pressure right behind the front'
   # E3 chapter 5, Polarization
   - latex: 'E_{0x}'
     macro: 'E_{0x}'
