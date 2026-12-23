@@ -1,0 +1,110 @@
+# S14, chapter 2, fig:vel-story-graph (sec:vel-instantaneous, ex:vel-straight-slope). Mai walks along a straight
+# path from a gate, the origin, with the positive direction away from it: away to 30 m at the velocity v1, a stop of
+# the length T_stop, and back to the gate at the velocity v2 (negative). The time slider moves her along the path, and
+# the position-time graph draws itself up to that time. The velocity of each straight part is its slope. The start
+# values, 1.5 m/s, 10 s and -2.0 m/s, are the walk of the text and of the still figs/S14/s14-02-story-graph.py
+# (WALK of figs/S14/_s14_02b.py): 30 m at 20 s, the stop to 30 s, and back at the gate at 45 s.
+inputs:
+  - key: t
+    label:
+      en: "Time since the start, <var>t</var> (s)"
+      vi: "Thời gian từ lúc bắt đầu, <var>t</var> (s)"
+    min: 0
+    max: 60
+    step: 0.5
+    start: 45
+  - key: v1
+    label:
+      en: "Velocity on the way out, <var>v</var><sub>1</sub> (m/s)"
+      vi: "Vận tốc khi đi ra, <var>v</var><sub>1</sub> (m/s)"
+    min: 1.2
+    max: 3
+    step: 0.1
+    start: 1.5
+  - key: stop
+    label:
+      en: "Length of the stop (s)"
+      vi: "Thời gian dừng lại (s)"
+    min: 0
+    max: 15
+    step: 1
+    start: 10
+  - key: v2
+    label:
+      en: "Velocity on the way back, <var>v</var><sub>2</sub> (m/s)"
+      vi: "Vận tốc khi trở về, <var>v</var><sub>2</sub> (m/s)"
+    min: -3
+    max: -1.5
+    step: 0.1
+    start: -2
+readout:
+  - key: x
+    label:
+      en: "Position, <var>x</var>"
+      vi: "Vị trí, <var>x</var>"
+    unit: "m"
+    digits: 2
+  - key: v
+    label:
+      en: "Velocity now, <var>v</var>"
+      vi: "Vận tốc lúc này, <var>v</var>"
+    unit: "m/s"
+    digits: 2
+  - key: s
+    label:
+      en: "Distance walked so far"
+      vi: "Quãng đường đã đi"
+    unit: "m"
+    digits: 2
+  - key: T3
+    label:
+      en: "Back at the gate at"
+      vi: "Về đến cổng lúc"
+    unit: "s"
+    digits: 2
+say:
+  away:
+    en: "Mai walks away from the gate at a steady {v} m/s and is at {x} m. The graph is a straight line that slopes up, and its slope is her velocity. She reaches 30 m at {T1} s."
+    vi: "Mai đi ra xa cổng với vận tốc đều {v} m/s và đang ở {x} m. Đồ thị là một đường thẳng dốc lên, và độ dốc của nó là vận tốc của bạn ấy. Bạn ấy đến 30 m lúc {T1} s."
+  stop:
+    en: "Mai stands at 30 m and talks to a friend. Her position does not change, so the graph is flat and her velocity is zero. The graph is high, but that gives her position, not her velocity."
+    vi: "Mai đứng ở 30 m và nói chuyện với một người bạn. Vị trí của bạn ấy không thay đổi, nên đồ thị nằm ngang và vận tốc của bạn ấy bằng không. Đồ thị ở cao, nhưng độ cao đó cho vị trí, không phải vận tốc."
+  back:
+    en: "Mai walks back toward the gate at {v} m/s and is at {x} m. The line slopes down, so the velocity is negative: she moves in the negative direction. She is back at the gate at {T3} s."
+    vi: "Mai đi trở về phía cổng với {v} m/s và đang ở {x} m. Đường thẳng dốc xuống, nên vận tốc âm: bạn ấy chuyển động theo chiều âm. Bạn ấy về đến cổng lúc {T3} s."
+  home:
+    en: "Mai is back at the gate, at rest, after {T3} s. The slope of each straight part is its velocity: positive on the way out, zero at the stop, negative on the way back. She has walked {s} m, but her displacement is zero."
+    vi: "Mai đã về đến cổng và đứng yên, sau {T3} s. Độ dốc của mỗi phần thẳng là vận tốc của phần đó: dương khi đi ra, bằng không khi dừng, âm khi trở về. Bạn ấy đã đi {s} m, nhưng độ dịch chuyển của bạn ấy bằng không."
+# The values, from python3 with the same steps as the model. The walk of the text: away at 1.5 m/s to 30 m at 20 s,
+# a stop to 30 s, back at -2.0 m/s to the gate at 45 s (ex:vel-straight-slope). At 37.5 s she is at 15 m.
+checks:
+  # the start values: the whole walk of the still, back at the gate at 45 s
+  - in: {}
+    out: {x: 0, v: 0, s: 60, T1: 20, T2: 30, T3: 45, say: home}
+  - in: {t: 0}
+    out: {x: 0, v: 1.5, s: 0, say: away}
+  - in: {t: 10}
+    out: {x: 15, v: 1.5, s: 15, say: away}
+  # the velocity jumps at the corners: at 20 s the stop has begun, at 30 s the walk back
+  - in: {t: 20}
+    out: {x: 30, v: 0, say: stop}
+  - in: {t: 25}
+    out: {x: 30, v: 0, s: 30, say: stop}
+  - in: {t: 30}
+    out: {x: 30, v: -2, say: back}
+  - in: {t: 37.5}
+    out: {x: 15, v: -2, s: 45, say: back}
+  - in: {t: 44.5}
+    out: {x: 1, v: -2, s: 59, say: back}
+  - in: {t: 60}
+    out: {x: 0, v: 0, s: 60, say: home}
+  # a faster walk with no stop: 30 m at 10 s, back at the gate at 20 s
+  - in: {t: 12, v1: 3, stop: 0, v2: -3}
+    out: {x: 24, v: -3, T1: 10, T2: 10, T3: 20, say: back}
+  # the slowest walk ends at 60 s, the end of the time axis
+  - in: {t: 40, v1: 1.2, stop: 15, v2: -1.5}
+    out: {x: 30, v: -1.5, T1: 25, T2: 40, T3: 60, say: back}
+  - in: {t: 59.5, v1: 1.2, stop: 15, v2: -1.5}
+    out: {x: 0.75, v: -1.5, say: back}
+  - in: {t: 15, v1: 1.7}
+    out: {x: 25.5, v: 1.7, T1: 17.647058823529413, T3: 42.64705882352941, say: away}

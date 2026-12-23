@@ -1,0 +1,51 @@
+# Q1, chapter 1, fig:cri-k-space. The modes of a cube as lattice points in the space of wave vectors, with the
+# radius R = KL/pi of the sphere set by the reader. As R grows, the points inside the sphere fill it more evenly,
+# and their number comes closer to the volume pi R^3/6 of one eighth of the sphere: 0.58 of it at R = 5 and 0.94 at
+# R = 40, the ratios of fig:cri-mode-count. The points on the faces of the octant are missing, so the error falls
+# as 1/R.
+inputs:
+  - key: R
+    label:
+      en: "Radius, <var>R</var> = <var>KL</var>/π"
+      vi: "Bán kính, <var>R</var> = <var>KL</var>/π"
+    min: 2
+    max: 40
+    step: 0.1
+    start: 5.3
+readout:
+  - key: N
+    label:
+      en: "Points inside the sphere"
+      vi: "Số điểm trong mặt cầu"
+    unit: ""
+    digits: 0
+  - key: V
+    label:
+      en: "Volume of one eighth, π<var>R</var><sup>3</sup>/6"
+      vi: "Thể tích một phần tám, π<var>R</var><sup>3</sup>/6"
+    unit: ""
+    digits: 1
+  - key: ratio
+    label:
+      en: "Count over volume"
+      vi: "Tỉ số số điểm trên thể tích"
+    unit: ""
+    digits: 3
+say:
+  count:
+    en: "The computer counts {N} points with whole coordinates of at least 1 inside the sphere; one eighth of its volume is {V}, so the count is {ratio} of the volume."
+    vi: "Máy tính đếm được {N} điểm có các tọa độ nguyên từ 1 trở lên trong mặt cầu; một phần tám thể tích của nó là {V}, nên số điểm bằng {ratio} lần thể tích."
+checks:
+  # the count of figs/Q1/q1-01-mode-count.py and pi R^3/6, computed in Python
+  - in: {}
+    out: {N: 48, V: 77.95181491474793, ratio: 0.6157650088390533, say: count}
+  - in: {R: 2}
+    out: {N: 1, V: 4.1887902047863905, ratio: 0.23873241463784303, say: count}
+  - in: {R: 5}
+    out: {N: 38, V: 65.44984694978736, ratio: 0.5805972323992342, say: count}
+  - in: {R: 12.5}
+    out: {N: 853, V: 1022.6538585904274, ratio: 0.8341043187141841, say: count}
+  - in: {R: 20}
+    out: {N: 3719, V: 4188.790204786391, ratio: 0.8878458500381382, say: count}
+  - in: {R: 40}
+    out: {N: 31616, V: 33510.32163829113, ratio: 0.9434705026487555, say: count}

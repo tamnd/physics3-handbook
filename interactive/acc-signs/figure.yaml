@@ -1,0 +1,98 @@
+# S14, chapter 3, fig:acc-signs (sec:acc-changing-velocity). The four cases of the signs of v and a, as the still
+# figs/S14/s14-03-signs.py: a car on a road in each panel, with the axis x to the right. Left column: v and a have the
+# same sign, so the car speeds up. Right column: opposite signs, so the car slows down. Top row: the car starts in the
+# positive direction; bottom row: in the negative direction. The reader sets the starting speed, the size of the
+# acceleration and the time. The cars move to scale, and a dot marks each car at every whole second. A car that brakes
+# stops at t = v0/a and then stays at rest: its brakes hold it, so its acceleration is then zero. At the start values,
+# 6 m/s, 2 m/s^2 and t = 0, the figure is the still; the cars on the right stop at t = 3 s, after 9 m.
+inputs:
+  - key: v0
+    label:
+      en: "Starting speed of each car (m/s)"
+      vi: "Tốc độ ban đầu của mỗi xe (m/s)"
+    min: 1
+    max: 6
+    step: 0.5
+    start: 6
+  - key: a
+    label:
+      en: "Size of the acceleration of each car (m/s²)"
+      vi: "Độ lớn gia tốc của mỗi xe (m/s²)"
+    min: 0.5
+    max: 2
+    step: 0.1
+    start: 2
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 3
+    step: 0.1
+    start: 0
+readout:
+  - key: vL
+    label:
+      en: "Speed of the two cars on the left"
+      vi: "Tốc độ của hai xe bên trái"
+    unit: "m/s"
+    digits: 1
+  - key: vR
+    label:
+      en: "Speed of the two cars on the right"
+      vi: "Tốc độ của hai xe bên phải"
+    unit: "m/s"
+    digits: 1
+  - key: dL
+    label:
+      en: "Distance covered on the left"
+      vi: "Quãng đường đã đi bên trái"
+    unit: "m"
+    digits: 1
+  - key: dR
+    label:
+      en: "Distance covered on the right"
+      vi: "Quãng đường đã đi bên phải"
+    unit: "m"
+    digits: 1
+  - key: ts
+    label:
+      en: "The cars on the right stop at <var>t</var>"
+      vi: "Hai xe bên phải dừng lại tại <var>t</var>"
+    unit: "s"
+    digits: 2
+say:
+  start:
+    en: "At t = 0 each car moves at {vL} m/s. On the left, v and a have the same sign. On the right, they have opposite signs."
+    vi: "Tại t = 0 mỗi xe chạy với tốc độ {vL} m/s. Ở bên trái, v và a cùng dấu. Ở bên phải, chúng trái dấu."
+  move:
+    en: "The cars on the left speed up, so their dots spread out. The cars on the right slow down, so their dots crowd together."
+    vi: "Hai xe bên trái nhanh lên, nên các chấm của chúng giãn ra. Hai xe bên phải chậm lại, nên các chấm của chúng dồn lại gần nhau."
+  stopped:
+    en: "The cars on the right stopped at t = {ts} s, after {dR} m. Their brakes now hold them, so a = 0 and they do not roll back."
+    vi: "Hai xe bên phải đã dừng lại tại t = {ts} s, sau {dR} m. Phanh giữ chúng đứng yên, nên giờ a = 0 và chúng không lùi lại."
+# The values, from python3 with the same steps as the model. Left: v = v0 + a t and d = v0 t + a t^2/2. Right: the car
+# stops at ts = v0/a; before that v = v0 - a t and d = v0 t - a t^2/2, after it v = 0 and d = v0^2/(2a).
+checks:
+  # the start values: the still
+  - in: {}
+    out: {vL: 6, vR: 6, dL: 0, dR: 0, ts: 3, say: start}
+  - in: {t: 1}
+    out: {vL: 8, vR: 4, dL: 7, dR: 5, say: move}
+  - in: {t: 2}
+    out: {vL: 10, vR: 2, dL: 16, dR: 8, say: move}
+  # the cars on the right come to rest at the end of the time range
+  - in: {t: 3}
+    out: {vL: 12, vR: 0, dL: 27, dR: 9, say: stopped}
+  - in: {v0: 4, a: 0.5, t: 2}
+    out: {vL: 5, vR: 3, dL: 9, dR: 7, ts: 8, say: move}
+  # a slow start and a hard brake: stopped after half a second, and then at rest
+  - in: {v0: 1, a: 2, t: 2}
+    out: {vL: 5, vR: 0, dL: 6, dR: 0.25, ts: 0.5, say: stopped}
+  - in: {v0: 6, a: 1.5, t: 3}
+    out: {vL: 10.5, vR: 1.5, dL: 24.75, dR: 11.25, ts: 4, say: move}
+  # the stopping time on a step of the slider
+  - in: {v0: 3, a: 1.2, t: 2.5}
+    out: {vL: 6, vR: 0, dL: 11.25, dR: 3.75, say: stopped}
+  - in: {v0: 5.5, a: 1.9, t: 2.9}
+    out: {vL: 11.01, vR: 0, dL: 23.9395, dR: 7.960526315789474, ts: 2.8947368421052633, say: stopped}
