@@ -1,7 +1,7 @@
 ---
 title: Tâm ở đâu?
 source: content/A1-astronomy/10-milky-way/03-mwy-globular-clusters.md
-source_hash: 13ca9e80
+source_hash: f976a6fc
 translator: agent:m1ch08
 reviewed_by: ""
 ---
