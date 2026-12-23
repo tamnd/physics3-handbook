@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- B1 chapter 7, "Boiling, freezing and pressure", part B (en, vi) (#808): the pressure cooker (the weight on the valve, $p = p_\mathrm{a} + mg/A$ with a gauge pressure of 99.9 kPa, boiling at 120.4 °C in Hanoi and 114.9 °C on Fansipan, the egg in 12.5 min and beans about four times faster, and the flash of 3.8 percent of the water on opening), freezing, pressure and salt (the Clapeyron slope of ice, -0.0075 K per atmosphere, the freezing-point depression $\Delta T_\mathrm{f} = iK_\mathrm{f}b$ with $K_\mathrm{f}$ = 1.857 K kg/mol against the data of Bodnar, the boiling-point rise and the eutectic point at -21.2 °C), a home lab with a pot, a phone barometer and brines (simulated readings), seven misconceptions, 10 more exercises with solutions, the summary as short bullets for each section, notes on Papin, Blagden and Bodnar, six figures, new refs bodnar1993, blagden1788 and papin1681, the labels of the vapour-pressure figure moved beside the curve, a prose pass over the opening and sections 1 to 3, and the page budget of the chapter set to 38 from the draft build (the volume to 554).
+
 ## [0.1.18] - 2026-12-23
 
 ### Added
