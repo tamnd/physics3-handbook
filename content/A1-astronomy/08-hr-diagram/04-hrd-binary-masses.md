@@ -59,8 +59,8 @@ $$ (m_1 + m_2) \sin^3 i = \frac{P\,(K_1 + K_2)^3}{2 \pi G} . $$ {#eq:hrd-sb-mass
 
 @fig:hrd-velocity-curves shows the velocity curves of a binary with circular orbits and the spectrum at four moments. When one star comes towards us, the other moves away, so the curves swing in opposite senses. Each line splits in two at the largest speeds, and the two halves merge when both stars cross the line of sight. The star with the smaller swing is the heavier one, as @eq:hrd-mass-ratio says. Chapter 5 weighed such a pair in @exr:spc-binary.
 
-::: figure fig:hrd-velocity-curves {fig=a1-08-velocity-curves width=1}
-A spectroscopic binary with circular orbits seen edge on, with the numbers of @ex:hrd-sb-masses. Top: the radial velocities of star 1 (solid) and star 2 (dashed) against the time, over two periods. The velocity of the barycentre is taken as 0. Bottom: the line H$\alpha$ in the light of the pair at the four moments a, b, c and d. At a and c the line splits in two. At b and d the stars move across the line of sight, and the two lines merge.
+::: figure fig:hrd-velocity-curves {fig=a1-08-velocity-curves width=1 interactive=hrd-binary}
+A spectroscopic binary with circular orbits seen edge on, with the numbers of @ex:hrd-sb-masses. Top: the radial velocities of star 1 (solid) and star 2 (dashed) against the time, over two periods. The velocity of the barycentre is taken as 0. Bottom: the line H$\alpha$ in the light of the pair at the four moments a, b, c and d. At a and c the line splits in two. At b and d the stars move across the line of sight, and the two lines merge. In the moving figure, sliders set the mass ratio and the inclination, and the orbits, the velocity curves and the light curve follow.
 :::
 
 The shifts give only $\sin i$ times the speeds, so @eq:hrd-sb-mass gives the masses times $\sin^3 i$. These are lower limits: an orbit seen at $i = \qty{30}{°}$ hides seven eighths of the mass. The ratio of @eq:hrd-mass-ratio needs no inclination. To get the masses themselves, we need $i$, and an eclipse gives it.

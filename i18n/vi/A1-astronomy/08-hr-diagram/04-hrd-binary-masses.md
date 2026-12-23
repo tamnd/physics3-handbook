@@ -1,7 +1,7 @@
 ---
 title: Cân các ngôi sao
 source: content/A1-astronomy/08-hr-diagram/04-hrd-binary-masses.md
-source_hash: "8a4e43eb"
+source_hash: "288c3dae"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -63,8 +63,8 @@ $$ (m_1 + m_2) \sin^3 i = \frac{P\,(K_1 + K_2)^3}{2 \pi G} . $$ {#eq:hrd-sb-mass
 
 @fig:hrd-velocity-curves cho thấy các đường cong vận tốc của một sao đôi có quỹ đạo tròn và quang phổ ở bốn thời điểm. Khi một sao tiến về phía ta, sao kia lùi ra xa, nên hai đường cong dao động ngược chiều nhau. Mỗi vạch tách làm hai ở các tốc độ lớn nhất, và hai nửa nhập lại khi cả hai sao cắt ngang đường ngắm. Sao có biên độ nhỏ hơn là sao nặng hơn, như @eq:hrd-mass-ratio cho biết. Chương 5 đã cân một cặp như thế trong @exr:spc-binary.
 
-::: figure fig:hrd-velocity-curves {fig=a1-08-velocity-curves width=1}
-Một sao đôi quang phổ có quỹ đạo tròn nhìn từ cạnh bên, với các số của @ex:hrd-sb-masses. Trên: vận tốc xuyên tâm của sao 1 (nét liền) và sao 2 (nét đứt) theo thời gian, trong hai chu kì. Vận tốc của khối tâm được lấy bằng 0. Dưới: vạch H$\alpha$ trong ánh sáng của cặp sao ở bốn thời điểm a, b, c và d. Ở a và c vạch tách làm hai. Ở b và d hai sao chuyển động ngang qua đường ngắm, và hai vạch nhập lại.
+::: figure fig:hrd-velocity-curves {fig=a1-08-velocity-curves width=1 interactive=hrd-binary}
+Một sao đôi quang phổ có quỹ đạo tròn nhìn từ cạnh bên, với các số của @ex:hrd-sb-masses. Trên: vận tốc xuyên tâm của sao 1 (nét liền) và sao 2 (nét đứt) theo thời gian, trong hai chu kì. Vận tốc của khối tâm được lấy bằng 0. Dưới: vạch H$\alpha$ trong ánh sáng của cặp sao ở bốn thời điểm a, b, c và d. Ở a và c vạch tách làm hai. Ở b và d hai sao chuyển động ngang qua đường ngắm, và hai vạch nhập lại. Trong hình động, các thanh trượt đặt tỉ số khối lượng và góc nghiêng, còn các quỹ đạo, các đường cong vận tốc và đường cong ánh sáng thay đổi theo.
 :::
 
 Các độ dịch chỉ cho tốc độ nhân với $\sin i$, nên @eq:hrd-sb-mass cho khối lượng nhân với $\sin^3 i$. Đó là các cận dưới: một quỹ đạo nhìn ở $i = \qty{30}{°}$ giấu đi bảy phần tám khối lượng. Tỉ số của @eq:hrd-mass-ratio không cần độ nghiêng. Để có chính các khối lượng, ta cần $i$, và một lần che khuất cho ta biết nó.
