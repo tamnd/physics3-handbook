@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hai con số từ các bảng năm 1869"
 source: content/T1-thermal-physics/13-real-gases/04-rgs-andrews-lab.md
-source_hash: "ab9146f7"
+source_hash: "bf61d848"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ Van der Waals không có phòng thí nghiệm. Ông có một cái bàn, một p
 
 Bước 4 dùng phương trình ở dạng
 $$ a = V_\mathrm{m}^2\left(\frac{RT}{V_\mathrm{m} - b} - p\right) . $$ {#eq:rgs-a-of-b}
-Đây là dòng đầu tiên. $l = 231{,}5$ cho $V_\mathrm{m} = \qty{303.2}{cm^3/mol}$, và 62,60 atmôtphe là \qty{63.4}{bar}. Với $T = \qty{321.1}{K}$ và $b = \qty{36}{cm^3/mol}$, dấu ngoặc bằng $99{,}9 - 63{,}4 = \qty{36.5}{bar}$, và $a = \qty{0.335}{Pa.m^6/mol^2}$. @tbl:rgs-lab-a cho cả sáu dòng với ba giá trị của $b$.
+Đây là dòng đầu tiên. $l = 231{,}5$ cho $V_\mathrm{m} = \qty{303.2}{cm^3/mol}$, và 62,60 atmôtphe là \qty{63.4}{bar}. Với $T = \qty{321.1}{K}$ và $b = \qty{36}{cm^3/mol}$, dấu ngoặc bằng $99{,}9 - 63{,}4 = \qty{36.5}{bar}$, và $a = \qty{0.335}{Pa.m^6/mol^2}$. Bảng dưới đây cho cả sáu dòng với ba giá trị của $b$.
 
 | $V_\mathrm{m}$ (\unit{cm^3/mol}) | $p$ (bar) | $a$ với $b = 36$ | $a$ với $b = 40{,}7$ | $a$ với $b = 46$ |
 | --- | --- | --- | --- | --- |
@@ -62,6 +62,6 @@ Sự trôi dạt này mang một thông điệp. Khí càng đặc thì $b$ mà 
 ::: check chk:rgs-andrews-lab
 1. Vì sao bài thực hành bắt đầu từ đường đẳng nhiệt ở \qty{48.1}{°C} mà không phải từ đường ở \qty{13.1}{°C}?
 2. Số đọc nào trong sáu số đọc quyết định $b$, và vì sao không phải số đọc đầu tiên?
-3. Với khí lí tưởng và $b = 0$, @tbl:rgs-lab-a sẽ trông thế nào?
+3. Với khí lí tưởng và $b = 0$, bảng giá trị của $a$ sẽ trông thế nào?
 4. Trên đường đẳng nhiệt \qty{35.5}{°C} có một số đọc với $l = 232{,}5$ và 56,80 atmôtphe. Tính $a$ với $b = \qty{40.7}{cm^3/mol}$.
 :::

@@ -21,7 +21,7 @@ $T_\mathrm{c}$ grows with the attraction and falls with the size. That is easy t
 
 Turn @eq:rgs-critical round, and a measured critical point gives the two constants:
 $$ a = \frac{27R^2T_\mathrm{c}^2}{64p_\mathrm{c}} , \qquad b = \frac{RT_\mathrm{c}}{8p_\mathrm{c}} . $$ {#eq:rgs-ab-critical}
-This is how @tbl:rgs-ab was made. The equation has only two constants, so it cannot fit all three of $T_\mathrm{c}$, $p_\mathrm{c}$ and $V_\mathrm{c}$. The volume is the test that is left over.
+This is how the table of constants in @sec:rgs-van-der-waals was made. The equation has only two constants, so it cannot fit all three of $T_\mathrm{c}$, $p_\mathrm{c}$ and $V_\mathrm{c}$. The volume is the test that is left over.
 
 ::: example ex:rgs-1873 (What van der Waals could predict)
 Van der Waals took his constants from Regnault's measurements of carbon dioxide as a gas, at pressures of no more than \qty{27}{atm}. His unit of volume was the volume at \qty{0}{°C} and \qty{1}{atm}, and his unit of pressure the atmosphere. In these units he had $a = 0.00874$ and $b = 0.0023$ [@vanderwaals1890]. Find the critical point.

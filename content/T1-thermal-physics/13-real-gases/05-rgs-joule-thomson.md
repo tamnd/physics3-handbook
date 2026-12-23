@@ -49,7 +49,7 @@ Nitrogen at \qty{300}{K} has $B = \qty{-4.6}{cm^3/mol}$, and $B$ grows by \qty{0
 
 *Solve.* The bracket in @eq:rgs-jt-virial is $300 \times 0.192 + 4.6 = \qty{62.2}{cm^3/mol}$. So $\mu_\mathrm{JT} = 62.2\times 10^{-6}/29.2 = \qty{2.13e-6}{K/Pa}$, or \qty{0.21}{K} for each bar. For \qty{10}{bar} that is \qty{2.1}{K}.
 
-*Check.* The measured coefficient at \qty{1}{bar} is the same, 0.21 kelvin for each bar [@lemmon2026]. The van der Waals constants of @tbl:rgs-ab give 0.24. Hardly a cold wind, but a bottle at \qty{200}{bar} has 20 times this drop. There the simple product would say \qty{42}{K}. The real gas cools by \qty{31}{K}, since $\mu_\mathrm{JT}$ gets smaller when the gas is dense.
+*Check.* The measured coefficient at \qty{1}{bar} is the same, 0.21 kelvin for each bar [@lemmon2026]. The van der Waals constants in the table of @sec:rgs-van-der-waals give 0.24. Hardly a cold wind, but a bottle at \qty{200}{bar} has 20 times this drop. There the simple product would say \qty{42}{K}. The real gas cools by \qty{31}{K}, since $\mu_\mathrm{JT}$ gets smaller when the gas is dense.
 :::
 
 Joule and Thomson found \qty{0.26}{K} for air and \qty{1.2}{K} for carbon dioxide, for each atmosphere, at the temperature of a cool room [@joule1854]. Both numbers are right to about \qty{10}{\%}. They also saw that air at \qty{0}{°C} cools twice as much as at \qty{100}{°C}. And one gas did the opposite. Hydrogen came out of the plug warmer than it went in [@joule1862].

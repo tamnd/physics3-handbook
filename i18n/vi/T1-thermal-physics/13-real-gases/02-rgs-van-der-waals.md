@@ -1,7 +1,7 @@
 ---
 title: Phương trình van der Waals
 source: content/T1-thermal-physics/13-real-gases/02-rgs-van-der-waals.md
-source_hash: "b9a139ce"
+source_hash: "38f9c8d3"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ Hằng số $a$ đo lực hút giữa các phân tử, còn $b$ đo kích thư�
 
 : Hằng số van der Waals của một số chất khí, tính từ điểm tới hạn đo được [@lemmon2026] theo @eq:rgs-ab-critical của mục sau. Bảng số trong các sách khác hơi khác, vì chúng xuất phát từ những phép đo khác. Giá trị 0,364 của cacbon điôxit trong @exr:mxr-vdw-energy là một giá trị như thế. {#tbl:rgs-ab}
 
-Hãy nhìn dọc hai cột của @tbl:rgs-ab. Các kích thước đều xấp xỉ nhau, chênh không quá hai lần. Còn lực hút chênh nhau tới 160 lần, từ heli, chất khí cuối cùng mà con người hoá lỏng được, tới nước. Chỉ với hai cột, bảng cho biết vì sao heli gần như ở đâu cũng là chất khí, còn nước thì không.
+Hãy nhìn dọc hai cột số. Các kích thước đều xấp xỉ nhau, chênh không quá hai lần. Còn lực hút chênh nhau tới 160 lần, từ heli, chất khí cuối cùng mà con người hoá lỏng được, tới nước. Chỉ với hai cột, bảng cho biết vì sao heli gần như ở đâu cũng là chất khí, còn nước thì không.
 
 Khi khí loãng, cả hai phần hiệu chỉnh đều gộp vào hệ số virial thứ hai. Với $V_\mathrm{m}$ lớn hơn $b$ nhiều, số hạng đầu là $RT/V_\mathrm{m} \cdot (1 + b/V_\mathrm{m})$, nên
 $$ B = b - \frac{a}{RT} . $$ {#eq:rgs-b-vdw}

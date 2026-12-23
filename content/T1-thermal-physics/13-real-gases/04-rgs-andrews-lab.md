@@ -24,7 +24,7 @@ Van der Waals had no laboratory. He had a desk, an equation and other people's t
 
 Step 4 uses the equation in the form
 $$ a = V_\mathrm{m}^2\left(\frac{RT}{V_\mathrm{m} - b} - p\right) . $$ {#eq:rgs-a-of-b}
-Here is the first row. $l = 231.5$ gives $V_\mathrm{m} = \qty{303.2}{cm^3/mol}$, and 62.60 atmospheres are \qty{63.4}{bar}. With $T = \qty{321.1}{K}$ and $b = \qty{36}{cm^3/mol}$, the bracket is $99.9 - 63.4 = \qty{36.5}{bar}$, and $a = \qty{0.335}{Pa.m^6/mol^2}$. @tbl:rgs-lab-a shows all six rows for three values of $b$.
+Here is the first row. $l = 231.5$ gives $V_\mathrm{m} = \qty{303.2}{cm^3/mol}$, and 62.60 atmospheres are \qty{63.4}{bar}. With $T = \qty{321.1}{K}$ and $b = \qty{36}{cm^3/mol}$, the bracket is $99.9 - 63.4 = \qty{36.5}{bar}$, and $a = \qty{0.335}{Pa.m^6/mol^2}$. The next table shows all six rows for three values of $b$.
 
 | $V_\mathrm{m}$ (\unit{cm^3/mol}) | $p$ (bar) | $a$ for $b = 36$ | $a$ for $b = 40.7$ | $a$ for $b = 46$ |
 | --- | --- | --- | --- | --- |
@@ -58,6 +58,6 @@ There is a message in this drift. The denser the gas, the smaller is the $b$ tha
 ::: check chk:rgs-andrews-lab
 1. Why does the lab start from the isotherm at \qty{48.1}{°C} and not from the one at \qty{13.1}{°C}?
 2. Which of the six readings settles $b$, and why not the first?
-3. What would @tbl:rgs-lab-a look like for an ideal gas with $b = 0$?
+3. What would the table of $a$ look like for an ideal gas with $b = 0$?
 4. On the isotherm of \qty{35.5}{°C} there is a reading with $l = 232.5$ and 56.80 atmospheres. Work out $a$ with $b = \qty{40.7}{cm^3/mol}$.
 :::

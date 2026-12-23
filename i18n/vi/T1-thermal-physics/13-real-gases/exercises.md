@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/13-real-gases/exercises.md
-source_hash: "f8d476cb"
+source_hash: "5a99d6c9"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,7 @@ Argon có $b = \qty{32.2}{cm^3/mol}$. (a) Tìm bán kính của nguyên tử arg
 ## Phương trình van der Waals
 
 ::: exercise exr:rgs-methane-bottle {level=1 kind=computation}
-Một bình chứa 10 mol metan trong mỗi lít ở \qty{300}{K}. (a) Tìm áp suất lí tưởng. (b) Dùng @tbl:rgs-ab để tìm hai số hạng của phương trình van der Waals, rồi tìm áp suất. (c) Áp suất đo được là \qty{208}{bar}. Mỗi phương trình sai bao nhiêu?
+Một bình chứa 10 mol metan trong mỗi lít ở \qty{300}{K}. (a) Tìm áp suất lí tưởng. (b) Dùng các hằng số trong bảng ở @sec:rgs-van-der-waals để tìm hai số hạng của phương trình van der Waals, rồi tìm áp suất. (c) Áp suất đo được là \qty{208}{bar}. Mỗi phương trình sai bao nhiêu?
 :::
 
 ::: exercise exr:rgs-size-or-pull {level=1 kind=context}
