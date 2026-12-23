@@ -11,7 +11,7 @@ $$ P(\chi^2 \ge \chi^2_\mathrm{obs}) = \int_{\chi^2_\mathrm{obs}}^{\infty} \varp
 where $\varphi_\nu$ is the chi-square density with $\nu$ degrees of freedom. It is the area of the tail beyond the observed value (@fig:gof-tail). A spreadsheet gives it as `CHISQ.DIST.RT`, and math3:P2, Chapter 6, treats such tail probabilities as tests.
 
 ::: figure fig:gof-tail {fig=f2-10-tail width=0.9 interactive=gof-tail-area}
-The chi-square density for $\nu = 8$, against $\chi^2$ from 0 to 30. The dark shaded tail beyond $\chi^2 = 18$ has the area 0.021. The light shaded area below $\chi^2 = 1.6$ is 0.009. Dashed lines mark the 2.5th and 97.5th percentiles, 2.18 and 17.53. In the moving version, the reader drags the observed value and sets $\nu$, and the two areas update.
+The chi-square density for $\nu = 8$, against $\chi^2$ from 0 to 30. The dark shaded tail beyond $\chi^2 = 18$ has the area 0.021. The light shaded area below $\chi^2 = 1.6$ is 0.009. Dashed lines mark the 2.5th and 97.5th percentiles, 2.18 and 17.53. In the moving version, the reader sets $\nu$ and drags the two observed values, and the two areas update.
 :::
 
 ::: example ex:gof-tail-18 (A chi-square of 18 with 8 degrees of freedom)
