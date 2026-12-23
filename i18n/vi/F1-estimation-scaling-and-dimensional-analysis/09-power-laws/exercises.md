@@ -31,7 +31,7 @@ Số trận động đất mỗi năm có độ lớn từ $M$ trở lên của 
 :::
 
 ::: figure fig:pwl-exr-residuals {fig=f1-09-exr-residuals width=1}
-Phần dư của ba phép khớp với dữ liệu bịa ra, cho @exr:pwl-residual-patterns.
+Phần dư của ba phép khớp với dữ liệu giả định, cho @exr:pwl-residual-patterns.
 :::
 
 ::: exercise exr:pwl-band-width {level=2 kind=computation}

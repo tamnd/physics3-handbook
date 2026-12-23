@@ -1,7 +1,7 @@
 ---
 title: Luật lũy thừa trong dữ liệu
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/index.md
-source_hash: "51a3e1a6"
+source_hash: "f316d69d"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Số trận động đất có độ lớn từ 4,0 trở lên trong năm năm 2
 
 Trong năm năm từ 2019 đến 2023, thế giới có khoảng 8800 trận động đất có độ lớn từ 5 trở lên, khoảng 1800 trận mỗi năm. Các trận động đất lớn hiếm hơn nhiều. Mỗi năm có bao nhiêu trận có độ lớn từ 8 trở lên? Danh mục có thể cho bạn biết, nếu bạn đọc nó đúng cách.
 
-@fig:pwl-opening đếm số trận động đất trong mỗi khoảng một phần mười độ lớn. Trục số đếm là trục logarit, và trên độ lớn 4,4 các chấm nằm dọc theo một đường thẳng. Mỗi bước một đơn vị độ lớn chia số đếm cho khoảng mười. Bản thân độ lớn là một logarit, nên đường thẳng này là một luật lũy thừa. Dưới 4,4 các chấm lại đi xuống, nhưng vì một lí do khác: danh mục bỏ sót nhiều trận động đất nhỏ.
+@fig:pwl-opening đếm số trận động đất trong mỗi khoảng một phần mười độ lớn. Trục số đếm là trục logarit, và trên độ lớn 4,4 các chấm nằm dọc theo một đường gần thẳng. Mỗi bước một đơn vị độ lớn chia số đếm cho khoảng mười. Bản thân độ lớn là một logarit, nên đường thẳng này là một luật lũy thừa. Dưới 4,4 số đếm lại nhỏ đi, vì danh mục bỏ sót nhiều trận động đất nhỏ.
 
 Chương 8 đã khớp các luật lũy thừa cho các loài thú, và thấy rằng số mũ phụ thuộc vào khoảng của dữ liệu. Chương này coi việc khớp một luật lũy thừa với dữ liệu là một phương pháp riêng. Bạn đọc số mũ trên đồ thị log-log, và học khi nào một đường thẳng trên đó là bằng chứng của một luật lũy thừa. Bạn khớp một đường thẳng bằng bình phương tối thiểu kèm độ bất định của độ dốc, và kiểm tra các điều kiện của phép khớp. Sau đó bạn tìm giá trị $b$ của động đất trên toàn thế giới từ năm năm của danh mục.
 

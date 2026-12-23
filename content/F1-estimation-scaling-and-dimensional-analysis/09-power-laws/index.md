@@ -8,7 +8,7 @@ The number of earthquakes of magnitude 4.0 or more in the five years 2019 to 202
 
 In the five years from 2019 to 2023, the world had about 8800 earthquakes of magnitude 5 or more, about 1800 a year. Large earthquakes are much rarer. How many of magnitude 8 or more happen in one year? The catalogue can tell you, if you read it correctly.
 
-@fig:pwl-opening counts the earthquakes of each tenth of magnitude. The axis of the count is logarithmic, and above magnitude 4.4 the dots fall along a straight line. Each step of one unit of magnitude divides the count by about ten. The magnitude itself is a logarithm, so this straight line is a power law. Below 4.4 the dots fall again, but for another reason: the catalogue misses many small earthquakes.
+@fig:pwl-opening counts the earthquakes of each tenth of magnitude. The axis of the count is logarithmic, and above magnitude 4.4 the dots fall along a nearly straight line. Each step of one unit of magnitude divides the count by about ten. The magnitude itself is a logarithm, so this straight line is a power law. Below 4.4 the counts get smaller again, because the catalogue misses many small earthquakes.
 
 Chapter 8 fitted power laws to animals, and found that the exponent depends on the range of the data. This chapter treats the fit of a power law to data as a method of its own. You read the exponent from a log-log plot, and you learn when a straight line there is evidence of a power law. You fit a line by least squares with the uncertainty of its slope, and you check the conditions of the fit. Then you find the $b$-value of the earthquakes of the whole world from five years of the catalogue.
 

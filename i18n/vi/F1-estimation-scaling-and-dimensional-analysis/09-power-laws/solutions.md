@@ -53,13 +53,13 @@ reviewed_by: ""
 :::
 
 ::: solution exr:pwl-close-planets
-(a) Độ chạy là $\log_{10}(1.496/1.082) = 0.1407$ và độ tăng là $\log_{10}(365.2/224.7) = 0.2109$. Vậy $\alpha = 0.2109/0.1407 = 1.499$.
+(a) Độ thay đổi ngang là $\log_{10}(1.496/1.082) = 0.1407$ và độ thay đổi dọc là $\log_{10}(365.2/224.7) = 0.2109$. Vậy $\alpha = 0.2109/0.1407 = 1.499$.
 
-(b) Sai số 1 % ở một chu kì làm độ tăng thay đổi $\log_{10} 1.01 = 0.00432$. Số mũ thay đổi $0.00432/0.1407 = 0.031$.
+(b) Sai số 1 % ở một chu kì làm độ thay đổi dọc lệch đi $\log_{10} 1.01 = 0.00432$. Số mũ thay đổi $0.00432/0.1407 = 0.031$.
 
-(c) Với Trái Đất và Sao Hải Vương, độ chạy là 1,4797, nên độ thay đổi là $0.00432/1.4797 = 0.0029$.
+(c) Với Trái Đất và Sao Hải Vương, độ thay đổi ngang là 1,4797, nên số mũ thay đổi $0.00432/1.4797 = 0.0029$.
 
-(d) Sai số của độ tăng bị chia cho độ chạy. Một độ chạy dài gấp mười lần cho một số mũ kém nhạy với sai số của dữ liệu mười lần.
+(d) Sai số của độ thay đổi dọc bị chia cho độ thay đổi ngang. Một độ thay đổi ngang dài gấp mười lần cho một số mũ ít nhạy với sai số của dữ liệu hơn mười lần.
 :::
 
 ::: answer exr:pwl-local-slopes
@@ -85,7 +85,7 @@ reviewed_by: ""
 
 (b) Các phần dư là 0,0115, $-0.0045$, $-0.0255$ và 0,0185. Tổng bình phương của chúng là 0,001144. Với $n - 2 = 2$, $s = \sqrt{0.001144/2} = 0.0239$, và $u(b) = 0.0239/\sqrt{1.25} = 0.021$.
 
-(c) Hiệu so với $1.030 \pm 0.007$ là 0,004, nằm gọn trong các độ bất định. 21 điểm của ví dụ có $S_{XX} = 7.7$ và 19 bậc tự do, nên chúng xác định độ dốc tốt hơn. Không độ bất định nào trung thực, vì các điểm của một số đếm tích lũy dùng chung dữ liệu.
+(c) Hiệu so với $1.030 \pm 0.007$ là 0,004, nằm gọn trong các độ bất định. 21 điểm của ví dụ có $S_{XX} = 7.7$ và 19 bậc tự do, nên chúng xác định độ dốc tốt hơn. Cả hai độ bất định đều không đáng tin, vì các điểm của một số đếm tích lũy dùng chung dữ liệu.
 :::
 
 ::: answer exr:pwl-residual-patterns
