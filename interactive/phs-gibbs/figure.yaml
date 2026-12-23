@@ -29,7 +29,7 @@ readout:
   - key: mu
     label:
       en: "Chemical potential at the crossing"
-      vi: "Thế hoá học tại chỗ cắt"
+      vi: "Thế hóa học tại chỗ cắt"
     unit: "kJ/mol"
     digits: 3
 say:

@@ -1,0 +1,14 @@
+key: mohr2000
+type: article
+authors: [Peter J. Mohr, Barry N. Taylor]
+title: "CODATA recommended values of the fundamental physical constants: 1998"
+journal: Reviews of Modern Physics
+volume: 72
+number: 2
+year: 2000
+pages: "351-495"
+doi: 10.1103/RevModPhys.72.351
+url: https://physics.nist.gov/cuu/pdf/CODATA_RMP2000.pdf
+accessed: 2026-12-23
+open: true
+note: The CODATA 1998 adjustment. Tables XXIII and XXIV on pp. 447 and 448 give the recommended values, the same as the NIST list allascii_1998.txt. F2 uses it in Chapter 12 through the data set codata-history.

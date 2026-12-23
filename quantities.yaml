@@ -315,6 +315,119 @@
   unit: 1
   home: F1/01-fermi-problems
 
+# F1 chapter 11, Estimation with physics
+
+- symbol: F
+  name: force of a surface on an edge
+  dim: M L T^-2
+  unit: N
+  home: F1/11-physics-estimates
+- symbol: \gamma
+  name: surface tension of a liquid
+  dim: M T^-2
+  unit: N/m
+  home: F1/11-physics-estimates
+- symbol: L
+  name: length of an edge or size of a drop
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: \mathrm{Bo}
+  name: Bond number
+  dim: 1
+  unit: 1
+  home: F1/11-physics-estimates
+- symbol: \rho
+  name: density of a liquid, of rock or of a solid
+  dim: M L^-3
+  unit: kg/m^3
+  home: F1/11-physics-estimates
+- symbol: g
+  name: gravity at the surface of a body
+  dim: L T^-2
+  unit: m/s^2
+  home: F1/11-physics-estimates
+- symbol: m
+  name: mass of an insect or of a drop
+  dim: M
+  unit: kg
+  home: F1/11-physics-estimates
+- symbol: r
+  name: radius of a tip or of a region
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: V
+  name: volume of a drop
+  dim: L^3
+  unit: m^3
+  home: F1/11-physics-estimates
+- symbol: p
+  name: pressure at the base of a column
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F1/11-physics-estimates
+- symbol: h
+  name: height of a column or a mountain
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: \sigma_\mathrm{y}
+  name: yield stress of rock
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F1/11-physics-estimates
+- symbol: h_\mathrm{max}
+  name: highest column that does not crush its base
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: G
+  name: constant of gravitation
+  dim: L^3 M^-1 T^-2
+  unit: m^3/(kg s^2)
+  home: F1/11-physics-estimates
+- symbol: M
+  name: mass of a body of the solar system
+  dim: M
+  unit: kg
+  home: F1/11-physics-estimates
+- symbol: R
+  name: radius of a body of the solar system
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: R_\mathrm{round}
+  name: radius at which a body becomes round
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: d
+  name: distance between atoms in a solid
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: A
+  name: mass number
+  dim: 1
+  unit: 1
+  home: F1/11-physics-estimates
+- symbol: E_\mathrm{b}
+  name: energy of the bonds of one atom
+  dim: M L^2 T^-2
+  unit: J
+  home: F1/11-physics-estimates
+- symbol: B
+  name: bulk modulus
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F1/11-physics-estimates
+- symbol: c
+  name: speed of sound in a solid
+  dim: L T^-1
+  unit: m/s
+  home: F1/11-physics-estimates
+
 # F3 Mathematical Methods for Physics I
 
 - symbol: r
@@ -4957,6 +5070,71 @@
   name: charge radius of the proton
   dim: L
   unit: m
+  home: Q1/08-bohr-model
+- symbol: M
+  name: mass of the nucleus
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: \mu
+  name: reduced mass
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: 'R_M'
+  name: Rydberg constant for a nucleus of mass M
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: 'm_\mathrm{d}'
+  name: mass of the deuteron
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{D}'
+  name: Rydberg constant of deuterium
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{H}'
+  name: wavelength of a line of hydrogen
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{D}'
+  name: wavelength of the same line of deuterium
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{He}'
+  name: Rydberg constant of ionized helium
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: 'm_\alpha'
+  name: mass of the nucleus of helium
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{air}'
+  name: wavelength in air
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: '\sigma'
+  name: wave number in inverse micrometres in the formula of Edlén
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: Z
+  name: charge number of the nucleus
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: '\alpha'
+  name: fine-structure constant
+  dim: 1
+  unit: 1
   home: Q1/08-bohr-model
 
 # T1 Thermal Physics

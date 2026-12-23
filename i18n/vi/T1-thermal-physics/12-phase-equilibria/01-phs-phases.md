@@ -16,7 +16,7 @@ Nước đá, nước lỏng và hơi nước đều gồm cùng những phân t
 Một **pha** là một phần của hệ đồng nhất ở mọi chỗ, về thành phần lẫn trạng thái. Một ranh giới sắc nét ngăn nó với phần còn lại. Một chất tinh khiết có thể có một pha khí, một hoặc nhiều pha lỏng và nhiều pha rắn.
 :::
 
-Nước đá trong tủ đông là một pha rắn của nước, gọi là nước đá Ih, với các phân tử nằm trên một mạng lục giác. Bị nén tới vài trăm megapascal, nước đông thành những chất rắn khác: nước đá III, V, VI và VII. Mỗi loại có mạng riêng và khối lượng riêng riêng. Nước đá VII vẫn rắn ở \qty{100}{°C} dưới \qty{2.45}{GPa}. Cacbon cũng có hai pha rắn quen thuộc, than chì và kim cương. Pha không đồng nghĩa với chất: một cốc nước đá chứa một chất ở hai pha.
+Nước đá trong tủ đông là một pha rắn của nước, gọi là nước đá Ih, với các phân tử nằm trên một mạng lục giác. Bị nén tới vài trăm megapascal, nước đông thành những chất rắn khác: nước đá III, V, VI và VII. Mỗi loại có một kiểu mạng và một khối lượng riêng khác nhau. Nước đá VII vẫn rắn ở \qty{100}{°C} dưới \qty{2.45}{GPa}. Cacbon cũng có hai pha rắn quen thuộc, than chì và kim cương. Pha không đồng nghĩa với chất: một cốc nước đá chứa một chất ở hai pha.
 
 ## Bản đồ của nước
 

@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-12-amplitude.py in Vietnamese.
+'$\text{without correction}$': '$\text{không hiệu chính}$'
+'$\text{with the correction}$': '$\text{có hiệu chính}$'
+'A plot of the relative error of g in percent, from -3.6 to 0.4, against the amplitude in degrees from 0 to 30. A red curve, labelled without correction, starts at 0 and bends down to -3.39 at 30 degrees, with a dot at -0.38 at 10 degrees. A black curve, labelled with the correction, stays on the line at 0 and lies a little below it at 30 degrees.': 'Một đồ thị của sai số tương đối của g tính bằng phần trăm, từ -3,6 đến 0,4, theo biên độ tính bằng độ từ 0 đến 30. Một đường cong đỏ ghi không hiệu chính, bắt đầu tại 0 và cong xuống tới -3,39 ở 30 độ, với một chấm tại -0,38 ở 10 độ. Một đường cong đen ghi có hiệu chính, nằm trên đường 0 và hơi thấp hơn nó ở 30 độ.'

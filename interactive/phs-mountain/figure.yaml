@@ -22,19 +22,19 @@ readout:
   - key: tb
     label:
       en: "Boiling point from the data"
-      vi: "Nhiệt độ sôi theo dữ liệu"
+      vi: "Nhiệt độ sôi theo số liệu"
     unit: "°C"
     digits: 2
   - key: tconst
     label:
       en: "Boiling point with a fixed latent heat"
-      vi: "Nhiệt độ sôi với nhiệt ẩn không đổi"
+      vi: "Nhiệt độ sôi với ẩn nhiệt không đổi"
     unit: "°C"
     digits: 2
   - key: tlin
     label:
       en: "Boiling point with a latent heat that falls"
-      vi: "Nhiệt độ sôi với nhiệt ẩn giảm dần"
+      vi: "Nhiệt độ sôi với ẩn nhiệt giảm dần"
     unit: "°C"
     digits: 2
 say:

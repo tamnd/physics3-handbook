@@ -77,8 +77,8 @@ phbFigure("phs-mountain", (function () {
       PLACES.forEach(function (q, k) {
         var c = boil(q[0]);
         out.push('<circle class="dot" cx="' + f(sx(q[0])) + '" cy="' + f(sy(c)) + '" r="2.6"/>');
-        out.push(tx("lab", sx(q[0]) + (k === 4 ? -6 : 6), sy(c) + (k === 3 ? 13 : -5), vi ? q[2] : q[1],
-          k === 4 ? "end" : "start"));
+        out.push(tx("lab", sx(q[0]) + (k > 2 ? -6 : 6), sy(c) + (k > 2 ? 13 : -5), vi ? q[2] : q[1],
+          k > 2 ? "end" : "start"));
       });
       out.push(ln("ref", sx(v.z), Y0, sx(v.z), sy(m.tb)));
       out.push('<circle class="dot-a" cx="' + f(sx(v.z)) + '" cy="' + f(sy(m.tb)) + '" r="4"/>');

@@ -1,0 +1,1862 @@
+{
+ "title": "Recommended values of eight constants, 1969 to 2022, and the values before them",
+ "read_on": "2026-12-23",
+ "refs": {
+  "taylor1969": "B. N. Taylor, W. H. Parker, D. N. Langenberg, Rev. Mod. Phys. 41, 375 (1969)",
+  "cohen1973": "E. R. Cohen, B. N. Taylor, J. Phys. Chem. Ref. Data 2, 663 (1973)",
+  "cohen1987": "E. R. Cohen, B. N. Taylor, Rev. Mod. Phys. 59, 1121 (1987)",
+  "mohr2000": "P. J. Mohr, B. N. Taylor, Rev. Mod. Phys. 72, 351 (2000)",
+  "mohr2005": "P. J. Mohr, B. N. Taylor, Rev. Mod. Phys. 77, 1 (2005)",
+  "mohr2008": "P. J. Mohr, B. N. Taylor, D. B. Newell, Rev. Mod. Phys. 80, 633 (2008); read as arXiv:0801.0028v1",
+  "mohr2012": "P. J. Mohr, B. N. Taylor, D. B. Newell, Rev. Mod. Phys. 84, 1527 (2012)",
+  "mohr2016": "P. J. Mohr, D. B. Newell, B. N. Taylor, Rev. Mod. Phys. 88, 035009 (2016)",
+  "tiesinga2021": "E. Tiesinga, P. J. Mohr, D. B. Newell, B. N. Taylor, Rev. Mod. Phys. 93, 025010 (2021)",
+  "mohr2025": "P. J. Mohr, D. B. Newell, B. N. Taylor, E. Tiesinga, Rev. Mod. Phys. 97, 025002 (2025)",
+  "birge1929": "R. T. Birge, Rev. Mod. Phys. 1, 1 (1929)",
+  "birge1941": "R. T. Birge, Rep. Prog. Phys. 8, 90 (1941)",
+  "dumond1953": "J. W. M. DuMond, E. R. Cohen, Rev. Mod. Phys. 25, 691 (1953)",
+  "cohen1955": "E. R. Cohen, J. W. M. DuMond, T. W. Layton, J. S. Rollett, Rev. Mod. Phys. 27, 363 (1955)",
+  "nbs1969": "NBS Miscellaneous Publication 253, card 2, General physical constants recommended by NAS-NRC, revised May 1969",
+  "millikan1913": "R. A. Millikan, Phys. Rev. 2, 109 (1913)",
+  "millikan1917": "R. A. Millikan, Proc. Natl. Acad. Sci. 3, 231 (1917)",
+  "bearden1931": "J. A. Bearden, Phys. Rev. 37, 1210 (1931)",
+  "bipm2019": "BIPM, The International System of Units (SI), 9th edition, read in its V4.01 of June 2026",
+  "henrion1986": "M. Henrion, B. Fischhoff, Am. J. Phys. 54, 791 (1986)",
+  "bailey2017": "D. C. Bailey, R. Soc. Open Sci. 4, 160600 (2017); pages are those of arXiv:1612.00778v2"
+ },
+ "values_2022": {
+  "h": {
+   "printed": "6.626 070 15",
+   "value": "6.62607015e-34",
+   "u": "0",
+   "exact": true,
+   "unit": "J s",
+   "where": "NIST list allascii_2022.txt, line 271"
+  },
+  "e": {
+   "printed": "1.602 176 634",
+   "value": "1.602176634e-19",
+   "u": "0",
+   "exact": true,
+   "unit": "C",
+   "where": "NIST list allascii_2022.txt, line 132"
+  },
+  "G": {
+   "printed": "6.674 30(15)",
+   "value": "6.67430e-11",
+   "u": "1.5e-15",
+   "exact": false,
+   "unit": "m^3 kg^-1 s^-2",
+   "where": "NIST list allascii_2022.txt, line 264"
+  },
+  "N_A": {
+   "printed": "6.022 140 76",
+   "value": "6.02214076e+23",
+   "u": "0",
+   "exact": true,
+   "unit": "mol^-1",
+   "where": "NIST list allascii_2022.txt, line 55"
+  },
+  "alpha_inv": {
+   "printed": "137.035 999 177(21)",
+   "value": "1.37035999177e+2",
+   "u": "2.1e-8",
+   "exact": false,
+   "unit": "1",
+   "where": "NIST list allascii_2022.txt, line 169"
+  },
+  "m_e": {
+   "printed": "9.109 383 7139(28)",
+   "value": "9.1093837139e-31",
+   "u": "2.8e-40",
+   "exact": false,
+   "unit": "kg",
+   "where": "NIST list allascii_2022.txt, line 107"
+  },
+  "R_inf": {
+   "printed": "10 973 731.568 157(12)",
+   "value": "1.0973731568157e+7",
+   "u": "1.2e-5",
+   "exact": false,
+   "unit": "m^-1",
+   "where": "NIST list allascii_2022.txt, line 309"
+  },
+  "k": {
+   "printed": "1.380 649",
+   "value": "1.380649e-23",
+   "u": "0",
+   "exact": true,
+   "unit": "J K^-1",
+   "where": "NIST list allascii_2022.txt, line 62"
+  }
+ },
+ "z_definition": "z = (new - old)/u_old for successive adjustments 1973, 1986, 1998, 2002, 2006, 2010, 2014, 2018, 2022; u_ratio = u_new/u_old. Pairs whose old value is exact have no z.",
+ "shifts": {
+  "h": [
+   {
+    "from": 1973,
+    "to": 1986,
+    "old": "6.626176e-34",
+    "u_old": "3.6e-39",
+    "new": "6.6260755e-34",
+    "u_new": "4.0e-40",
+    "z": -2.7916666666666665,
+    "u_ratio": 0.1111111111111111
+   },
+   {
+    "from": 1986,
+    "to": 1998,
+    "old": "6.6260755e-34",
+    "u_old": "4.0e-40",
+    "new": "6.62606876e-34",
+    "u_new": "5.2e-41",
+    "z": -1.685,
+    "u_ratio": 0.13
+   },
+   {
+    "from": 1998,
+    "to": 2002,
+    "old": "6.62606876e-34",
+    "u_old": "5.2e-41",
+    "new": "6.6260693e-34",
+    "u_new": "1.1e-40",
+    "z": 1.0384615384615385,
+    "u_ratio": 2.1153846153846154
+   },
+   {
+    "from": 2002,
+    "to": 2006,
+    "old": "6.6260693e-34",
+    "u_old": "1.1e-40",
+    "new": "6.62606896e-34",
+    "u_new": "3.3e-41",
+    "z": -0.3090909090909091,
+    "u_ratio": 0.3
+   },
+   {
+    "from": 2006,
+    "to": 2010,
+    "old": "6.62606896e-34",
+    "u_old": "3.3e-41",
+    "new": "6.62606957e-34",
+    "u_new": "2.9e-41",
+    "z": 1.8484848484848484,
+    "u_ratio": 0.8787878787878788
+   },
+   {
+    "from": 2010,
+    "to": 2014,
+    "old": "6.62606957e-34",
+    "u_old": "2.9e-41",
+    "new": "6.626070040e-34",
+    "u_new": "8.1e-42",
+    "z": 1.6206896551724137,
+    "u_ratio": 0.2793103448275862
+   },
+   {
+    "from": 2014,
+    "to": 2018,
+    "old": "6.626070040e-34",
+    "u_old": "8.1e-42",
+    "new": "6.62607015e-34",
+    "u_new": "0",
+    "z": 1.3580246913580247,
+    "u_ratio": 0.0,
+    "note": "the new value is exact"
+   },
+   {
+    "from": 2018,
+    "to": 2022,
+    "old": "6.62607015e-34",
+    "u_old": "0",
+    "new": "6.62607015e-34",
+    "u_new": "0",
+    "z": null,
+    "u_ratio": null,
+    "note": "both values exact, no z"
+   }
+  ],
+  "e": [
+   {
+    "from": 1973,
+    "to": 1986,
+    "old": "1.6021892e-19",
+    "u_old": "4.6e-25",
+    "new": "1.60217733e-19",
+    "u_new": "4.9e-26",
+    "z": -2.5804347826086955,
+    "u_ratio": 0.10652173913043478
+   },
+   {
+    "from": 1986,
+    "to": 1998,
+    "old": "1.60217733e-19",
+    "u_old": "4.9e-26",
+    "new": "1.602176462e-19",
+    "u_new": "6.3e-27",
+    "z": -1.7714285714285714,
+    "u_ratio": 0.12857142857142856
+   },
+   {
+    "from": 1998,
+    "to": 2002,
+    "old": "1.602176462e-19",
+    "u_old": "6.3e-27",
+    "new": "1.60217653e-19",
+    "u_new": "1.4e-26",
+    "z": 1.0793650793650793,
+    "u_ratio": 2.2222222222222223
+   },
+   {
+    "from": 2002,
+    "to": 2006,
+    "old": "1.60217653e-19",
+    "u_old": "1.4e-26",
+    "new": "1.602176487e-19",
+    "u_new": "4.0e-27",
+    "z": -0.30714285714285716,
+    "u_ratio": 0.2857142857142857
+   },
+   {
+    "from": 2006,
+    "to": 2010,
+    "old": "1.602176487e-19",
+    "u_old": "4.0e-27",
+    "new": "1.602176565e-19",
+    "u_new": "3.5e-27",
+    "z": 1.95,
+    "u_ratio": 0.875
+   },
+   {
+    "from": 2010,
+    "to": 2014,
+    "old": "1.602176565e-19",
+    "u_old": "3.5e-27",
+    "new": "1.6021766208e-19",
+    "u_new": "9.8e-28",
+    "z": 1.5942857142857143,
+    "u_ratio": 0.28
+   },
+   {
+    "from": 2014,
+    "to": 2018,
+    "old": "1.6021766208e-19",
+    "u_old": "9.8e-28",
+    "new": "1.602176634e-19",
+    "u_new": "0",
+    "z": 1.346938775510204,
+    "u_ratio": 0.0,
+    "note": "the new value is exact"
+   },
+   {
+    "from": 2018,
+    "to": 2022,
+    "old": "1.602176634e-19",
+    "u_old": "0",
+    "new": "1.602176634e-19",
+    "u_new": "0",
+    "z": null,
+    "u_ratio": null,
+    "note": "both values exact, no z"
+   }
+  ],
+  "G": [
+   {
+    "from": 1973,
+    "to": 1986,
+    "old": "6.6720e-11",
+    "u_old": "4.1e-14",
+    "new": "6.67259e-11",
+    "u_new": "8.5e-15",
+    "z": 0.14390243902439023,
+    "u_ratio": 0.2073170731707317
+   },
+   {
+    "from": 1986,
+    "to": 1998,
+    "old": "6.67259e-11",
+    "u_old": "8.5e-15",
+    "new": "6.673e-11",
+    "u_new": "1.0e-13",
+    "z": 0.4823529411764706,
+    "u_ratio": 11.764705882352942
+   },
+   {
+    "from": 1998,
+    "to": 2002,
+    "old": "6.673e-11",
+    "u_old": "1.0e-13",
+    "new": "6.6742e-11",
+    "u_new": "1.0e-14",
+    "z": 0.12,
+    "u_ratio": 0.1
+   },
+   {
+    "from": 2002,
+    "to": 2006,
+    "old": "6.6742e-11",
+    "u_old": "1.0e-14",
+    "new": "6.67428e-11",
+    "u_new": "6.7e-15",
+    "z": 0.08,
+    "u_ratio": 0.67
+   },
+   {
+    "from": 2006,
+    "to": 2010,
+    "old": "6.67428e-11",
+    "u_old": "6.7e-15",
+    "new": "6.67384e-11",
+    "u_new": "8.0e-15",
+    "z": -0.6567164179104478,
+    "u_ratio": 1.1940298507462686
+   },
+   {
+    "from": 2010,
+    "to": 2014,
+    "old": "6.67384e-11",
+    "u_old": "8.0e-15",
+    "new": "6.67408e-11",
+    "u_new": "3.1e-15",
+    "z": 0.3,
+    "u_ratio": 0.3875
+   },
+   {
+    "from": 2014,
+    "to": 2018,
+    "old": "6.67408e-11",
+    "u_old": "3.1e-15",
+    "new": "6.67430e-11",
+    "u_new": "1.5e-15",
+    "z": 0.7096774193548387,
+    "u_ratio": 0.4838709677419355
+   },
+   {
+    "from": 2018,
+    "to": 2022,
+    "old": "6.67430e-11",
+    "u_old": "1.5e-15",
+    "new": "6.67430e-11",
+    "u_new": "1.5e-15",
+    "z": 0.0,
+    "u_ratio": 1.0
+   }
+  ],
+  "N_A": [
+   {
+    "from": 1973,
+    "to": 1986,
+    "old": "6.022045e+23",
+    "u_old": "3.1e+18",
+    "new": "6.0221367e+23",
+    "u_new": "3.6e+17",
+    "z": 2.958064516129032,
+    "u_ratio": 0.11612903225806452
+   },
+   {
+    "from": 1986,
+    "to": 1998,
+    "old": "6.0221367e+23",
+    "u_old": "3.6e+17",
+    "new": "6.02214199e+23",
+    "u_new": "4.7e+16",
+    "z": 1.4694444444444446,
+    "u_ratio": 0.13055555555555556
+   },
+   {
+    "from": 1998,
+    "to": 2002,
+    "old": "6.02214199e+23",
+    "u_old": "4.7e+16",
+    "new": "6.0221415e+23",
+    "u_new": "1.0e+17",
+    "z": -1.0425531914893618,
+    "u_ratio": 2.127659574468085
+   },
+   {
+    "from": 2002,
+    "to": 2006,
+    "old": "6.0221415e+23",
+    "u_old": "1.0e+17",
+    "new": "6.02214179e+23",
+    "u_new": "3.0e+16",
+    "z": 0.29,
+    "u_ratio": 0.3
+   },
+   {
+    "from": 2006,
+    "to": 2010,
+    "old": "6.02214179e+23",
+    "u_old": "3.0e+16",
+    "new": "6.02214129e+23",
+    "u_new": "2.7e+16",
+    "z": -1.6666666666666667,
+    "u_ratio": 0.9
+   },
+   {
+    "from": 2010,
+    "to": 2014,
+    "old": "6.02214129e+23",
+    "u_old": "2.7e+16",
+    "new": "6.022140857e+23",
+    "u_new": "7.4e+15",
+    "z": -1.6037037037037036,
+    "u_ratio": 0.2740740740740741
+   },
+   {
+    "from": 2014,
+    "to": 2018,
+    "old": "6.022140857e+23",
+    "u_old": "7.4e+15",
+    "new": "6.02214076e+23",
+    "u_new": "0",
+    "z": -1.3108108108108107,
+    "u_ratio": 0.0,
+    "note": "the new value is exact"
+   },
+   {
+    "from": 2018,
+    "to": 2022,
+    "old": "6.02214076e+23",
+    "u_old": "0",
+    "new": "6.02214076e+23",
+    "u_new": "0",
+    "z": null,
+    "u_ratio": null,
+    "note": "both values exact, no z"
+   }
+  ],
+  "alpha_inv": [
+   {
+    "from": 1973,
+    "to": 1986,
+    "old": "1.3703604e+2",
+    "u_old": "1.1e-4",
+    "new": "1.370359895e+2",
+    "u_new": "6.1e-6",
+    "z": -0.4590909090909091,
+    "u_ratio": 0.05545454545454546
+   },
+   {
+    "from": 1986,
+    "to": 1998,
+    "old": "1.370359895e+2",
+    "u_old": "6.1e-6",
+    "new": "1.3703599976e+2",
+    "u_new": "5.0e-7",
+    "z": 1.681967213114754,
+    "u_ratio": 0.08196721311475409
+   },
+   {
+    "from": 1998,
+    "to": 2002,
+    "old": "1.3703599976e+2",
+    "u_old": "5.0e-7",
+    "new": "1.3703599911e+2",
+    "u_new": "4.6e-7",
+    "z": -1.3,
+    "u_ratio": 0.92
+   },
+   {
+    "from": 2002,
+    "to": 2006,
+    "old": "1.3703599911e+2",
+    "u_old": "4.6e-7",
+    "new": "1.37035999679e+2",
+    "u_new": "9.4e-8",
+    "z": 1.2369565217391305,
+    "u_ratio": 0.20434782608695654
+   },
+   {
+    "from": 2006,
+    "to": 2010,
+    "old": "1.37035999679e+2",
+    "u_old": "9.4e-8",
+    "new": "1.37035999074e+2",
+    "u_new": "4.4e-8",
+    "z": -6.4361702127659575,
+    "u_ratio": 0.46808510638297873
+   },
+   {
+    "from": 2010,
+    "to": 2014,
+    "old": "1.37035999074e+2",
+    "u_old": "4.4e-8",
+    "new": "1.37035999139e+2",
+    "u_new": "3.1e-8",
+    "z": 1.4772727272727273,
+    "u_ratio": 0.7045454545454546
+   },
+   {
+    "from": 2014,
+    "to": 2018,
+    "old": "1.37035999139e+2",
+    "u_old": "3.1e-8",
+    "new": "1.37035999084e+2",
+    "u_new": "2.1e-8",
+    "z": -1.7741935483870968,
+    "u_ratio": 0.6774193548387096
+   },
+   {
+    "from": 2018,
+    "to": 2022,
+    "old": "1.37035999084e+2",
+    "u_old": "2.1e-8",
+    "new": "1.37035999177e+2",
+    "u_new": "2.1e-8",
+    "z": 4.428571428571429,
+    "u_ratio": 1.0
+   }
+  ],
+  "m_e": [
+   {
+    "from": 1973,
+    "to": 1986,
+    "old": "9.109534e-31",
+    "u_old": "4.7e-36",
+    "new": "9.1093897e-31",
+    "u_new": "5.4e-37",
+    "z": -3.070212765957447,
+    "u_ratio": 0.1148936170212766
+   },
+   {
+    "from": 1986,
+    "to": 1998,
+    "old": "9.1093897e-31",
+    "u_old": "5.4e-37",
+    "new": "9.10938188e-31",
+    "u_new": "7.2e-38",
+    "z": -1.4481481481481482,
+    "u_ratio": 0.13333333333333333
+   },
+   {
+    "from": 1998,
+    "to": 2002,
+    "old": "9.10938188e-31",
+    "u_old": "7.2e-38",
+    "new": "9.1093826e-31",
+    "u_new": "1.6e-37",
+    "z": 1.0,
+    "u_ratio": 2.2222222222222223
+   },
+   {
+    "from": 2002,
+    "to": 2006,
+    "old": "9.1093826e-31",
+    "u_old": "1.6e-37",
+    "new": "9.10938215e-31",
+    "u_new": "4.5e-38",
+    "z": -0.28125,
+    "u_ratio": 0.28125
+   },
+   {
+    "from": 2006,
+    "to": 2010,
+    "old": "9.10938215e-31",
+    "u_old": "4.5e-38",
+    "new": "9.10938291e-31",
+    "u_new": "4.0e-38",
+    "z": 1.6888888888888889,
+    "u_ratio": 0.8888888888888888
+   },
+   {
+    "from": 2010,
+    "to": 2014,
+    "old": "9.10938291e-31",
+    "u_old": "4.0e-38",
+    "new": "9.10938356e-31",
+    "u_new": "1.1e-38",
+    "z": 1.625,
+    "u_ratio": 0.275
+   },
+   {
+    "from": 2014,
+    "to": 2018,
+    "old": "9.10938356e-31",
+    "u_old": "1.1e-38",
+    "new": "9.1093837015e-31",
+    "u_new": "2.8e-40",
+    "z": 1.2863636363636364,
+    "u_ratio": 0.025454545454545455
+   },
+   {
+    "from": 2018,
+    "to": 2022,
+    "old": "9.1093837015e-31",
+    "u_old": "2.8e-40",
+    "new": "9.1093837139e-31",
+    "u_new": "2.8e-40",
+    "z": 4.428571428571429,
+    "u_ratio": 1.0
+   }
+  ],
+  "R_inf": [
+   {
+    "from": 1973,
+    "to": 1986,
+    "old": "1.097373177e+7",
+    "u_old": "8.3e-1",
+    "new": "1.0973731534e+7",
+    "u_new": "1.3e-2",
+    "z": -0.28433734939759037,
+    "u_ratio": 0.01566265060240964
+   },
+   {
+    "from": 1986,
+    "to": 1998,
+    "old": "1.0973731534e+7",
+    "u_old": "1.3e-2",
+    "new": "1.0973731568549e+7",
+    "u_new": "8.3e-5",
+    "z": 2.6576153846153847,
+    "u_ratio": 0.006384615384615384
+   },
+   {
+    "from": 1998,
+    "to": 2002,
+    "old": "1.0973731568549e+7",
+    "u_old": "8.3e-5",
+    "new": "1.0973731568525e+7",
+    "u_new": "7.3e-5",
+    "z": -0.2891566265060241,
+    "u_ratio": 0.8795180722891566
+   },
+   {
+    "from": 2002,
+    "to": 2006,
+    "old": "1.0973731568525e+7",
+    "u_old": "7.3e-5",
+    "new": "1.0973731568527e+7",
+    "u_new": "7.3e-5",
+    "z": 0.0273972602739726,
+    "u_ratio": 1.0
+   },
+   {
+    "from": 2006,
+    "to": 2010,
+    "old": "1.0973731568527e+7",
+    "u_old": "7.3e-5",
+    "new": "1.0973731568539e+7",
+    "u_new": "5.5e-5",
+    "z": 0.1643835616438356,
+    "u_ratio": 0.7534246575342466
+   },
+   {
+    "from": 2010,
+    "to": 2014,
+    "old": "1.0973731568539e+7",
+    "u_old": "5.5e-5",
+    "new": "1.0973731568508e+7",
+    "u_new": "6.5e-5",
+    "z": -0.5636363636363636,
+    "u_ratio": 1.1818181818181819
+   },
+   {
+    "from": 2014,
+    "to": 2018,
+    "old": "1.0973731568508e+7",
+    "u_old": "6.5e-5",
+    "new": "1.0973731568160e+7",
+    "u_new": "2.1e-5",
+    "z": -5.3538461538461535,
+    "u_ratio": 0.3230769230769231
+   },
+   {
+    "from": 2018,
+    "to": 2022,
+    "old": "1.0973731568160e+7",
+    "u_old": "2.1e-5",
+    "new": "1.0973731568157e+7",
+    "u_new": "1.2e-5",
+    "z": -0.14285714285714285,
+    "u_ratio": 0.5714285714285714
+   }
+  ],
+  "k": [
+   {
+    "from": 1973,
+    "to": 1986,
+    "old": "1.380662e-23",
+    "u_old": "4.4e-28",
+    "new": "1.380658e-23",
+    "u_new": "1.2e-28",
+    "z": -0.09090909090909091,
+    "u_ratio": 0.2727272727272727
+   },
+   {
+    "from": 1986,
+    "to": 1998,
+    "old": "1.380658e-23",
+    "u_old": "1.2e-28",
+    "new": "1.3806503e-23",
+    "u_new": "2.4e-29",
+    "z": -0.6416666666666667,
+    "u_ratio": 0.2
+   },
+   {
+    "from": 1998,
+    "to": 2002,
+    "old": "1.3806503e-23",
+    "u_old": "2.4e-29",
+    "new": "1.3806504e-23",
+    "u_new": "2.4e-29",
+    "z": 0.041666666666666664,
+    "u_ratio": 1.0
+   },
+   {
+    "from": 2002,
+    "to": 2006,
+    "old": "1.3806504e-23",
+    "u_old": "2.4e-29",
+    "new": "1.3806504e-23",
+    "u_new": "2.4e-29",
+    "z": 0.0,
+    "u_ratio": 1.0
+   },
+   {
+    "from": 2006,
+    "to": 2010,
+    "old": "1.3806504e-23",
+    "u_old": "2.4e-29",
+    "new": "1.3806488e-23",
+    "u_new": "1.3e-29",
+    "z": -0.6666666666666666,
+    "u_ratio": 0.5416666666666666
+   },
+   {
+    "from": 2010,
+    "to": 2014,
+    "old": "1.3806488e-23",
+    "u_old": "1.3e-29",
+    "new": "1.38064852e-23",
+    "u_new": "7.9e-30",
+    "z": -0.2153846153846154,
+    "u_ratio": 0.6076923076923076
+   },
+   {
+    "from": 2014,
+    "to": 2018,
+    "old": "1.38064852e-23",
+    "u_old": "7.9e-30",
+    "new": "1.380649e-23",
+    "u_new": "0",
+    "z": 0.6075949367088608,
+    "u_ratio": 0.0,
+    "note": "the new value is exact"
+   },
+   {
+    "from": 2018,
+    "to": 2022,
+    "old": "1.380649e-23",
+    "u_old": "0",
+    "new": "1.380649e-23",
+    "u_new": "0",
+    "z": null,
+    "u_ratio": null,
+    "note": "both values exact, no z"
+   }
+  ]
+ },
+ "all_z": [
+  -2.7916666666666665,
+  -1.685,
+  1.0384615384615385,
+  -0.3090909090909091,
+  1.8484848484848484,
+  1.6206896551724137,
+  1.3580246913580247,
+  -2.5804347826086955,
+  -1.7714285714285714,
+  1.0793650793650793,
+  -0.30714285714285716,
+  1.95,
+  1.5942857142857143,
+  1.346938775510204,
+  0.14390243902439023,
+  0.4823529411764706,
+  0.12,
+  0.08,
+  -0.6567164179104478,
+  0.3,
+  0.7096774193548387,
+  0.0,
+  2.958064516129032,
+  1.4694444444444446,
+  -1.0425531914893618,
+  0.29,
+  -1.6666666666666667,
+  -1.6037037037037036,
+  -1.3108108108108107,
+  -0.4590909090909091,
+  1.681967213114754,
+  -1.3,
+  1.2369565217391305,
+  -6.4361702127659575,
+  1.4772727272727273,
+  -1.7741935483870968,
+  4.428571428571429,
+  -3.070212765957447,
+  -1.4481481481481482,
+  1.0,
+  -0.28125,
+  1.6888888888888889,
+  1.625,
+  1.2863636363636364,
+  4.428571428571429,
+  -0.28433734939759037,
+  2.6576153846153847,
+  -0.2891566265060241,
+  0.0273972602739726,
+  0.1643835616438356,
+  -0.5636363636363636,
+  -5.3538461538461535,
+  -0.14285714285714285,
+  -0.09090909090909091,
+  -0.6416666666666667,
+  0.041666666666666664,
+  0.0,
+  -0.6666666666666666,
+  -0.2153846153846154,
+  0.6075949367088608
+ ],
+ "all_z_labels": [
+  "h 1973-1986",
+  "h 1986-1998",
+  "h 1998-2002",
+  "h 2002-2006",
+  "h 2006-2010",
+  "h 2010-2014",
+  "h 2014-2018",
+  "e 1973-1986",
+  "e 1986-1998",
+  "e 1998-2002",
+  "e 2002-2006",
+  "e 2006-2010",
+  "e 2010-2014",
+  "e 2014-2018",
+  "G 1973-1986",
+  "G 1986-1998",
+  "G 1998-2002",
+  "G 2002-2006",
+  "G 2006-2010",
+  "G 2010-2014",
+  "G 2014-2018",
+  "G 2018-2022",
+  "N_A 1973-1986",
+  "N_A 1986-1998",
+  "N_A 1998-2002",
+  "N_A 2002-2006",
+  "N_A 2006-2010",
+  "N_A 2010-2014",
+  "N_A 2014-2018",
+  "alpha_inv 1973-1986",
+  "alpha_inv 1986-1998",
+  "alpha_inv 1998-2002",
+  "alpha_inv 2002-2006",
+  "alpha_inv 2006-2010",
+  "alpha_inv 2010-2014",
+  "alpha_inv 2014-2018",
+  "alpha_inv 2018-2022",
+  "m_e 1973-1986",
+  "m_e 1986-1998",
+  "m_e 1998-2002",
+  "m_e 2002-2006",
+  "m_e 2006-2010",
+  "m_e 2010-2014",
+  "m_e 2014-2018",
+  "m_e 2018-2022",
+  "R_inf 1973-1986",
+  "R_inf 1986-1998",
+  "R_inf 1998-2002",
+  "R_inf 2002-2006",
+  "R_inf 2006-2010",
+  "R_inf 2010-2014",
+  "R_inf 2014-2018",
+  "R_inf 2018-2022",
+  "k 1973-1986",
+  "k 1986-1998",
+  "k 1998-2002",
+  "k 2002-2006",
+  "k 2006-2010",
+  "k 2010-2014",
+  "k 2014-2018"
+ ],
+ "z_counts": {
+  "n": 60,
+  "abs_z_gt_1": 33,
+  "fraction_gt_1": 0.55,
+  "normal_expected_fraction_gt_1": 0.31731050786291415,
+  "normal_expected_count_gt_1": 19.038630471774848,
+  "abs_z_gt_2": 9,
+  "fraction_gt_2": 0.15,
+  "normal_expected_fraction_gt_2": 0.04550026389635844,
+  "normal_expected_count_gt_2": 2.7300158337815064,
+  "abs_z_gt_3": 5,
+  "fraction_gt_3": 0.08333333333333333,
+  "normal_expected_fraction_gt_3": 0.0026997960632601913,
+  "normal_expected_count_gt_3": 0.16198776379561147
+ },
+ "largest_abs_z": [
+  {
+   "z": -6.4361702127659575,
+   "constant": "alpha_inv",
+   "from": 2006,
+   "to": 2010
+  },
+  {
+   "z": -5.3538461538461535,
+   "constant": "R_inf",
+   "from": 2014,
+   "to": 2018
+  },
+  {
+   "z": 4.428571428571429,
+   "constant": "alpha_inv",
+   "from": 2018,
+   "to": 2022
+  },
+  {
+   "z": 4.428571428571429,
+   "constant": "m_e",
+   "from": 2018,
+   "to": 2022
+  },
+  {
+   "z": -3.070212765957447,
+   "constant": "m_e",
+   "from": 1973,
+   "to": 1986
+  },
+  {
+   "z": 2.958064516129032,
+   "constant": "N_A",
+   "from": 1973,
+   "to": 1986
+  },
+  {
+   "z": -2.7916666666666665,
+   "constant": "h",
+   "from": 1973,
+   "to": 1986
+  },
+  {
+   "z": 2.6576153846153847,
+   "constant": "R_inf",
+   "from": 1986,
+   "to": 1998
+  }
+ ],
+ "shifts_K_J_R_K": {
+  "K_J": [
+   {
+    "from": 1998,
+    "to": 2002,
+    "old": "4.83597898e+14",
+    "u_old": "1.9e+7",
+    "new": "4.83597879e+14",
+    "u_new": "4.1e+7",
+    "z": -1.0,
+    "u_ratio": 2.1578947368421053
+   },
+   {
+    "from": 2002,
+    "to": 2006,
+    "old": "4.83597879e+14",
+    "u_old": "4.1e+7",
+    "new": "4.83597891e+14",
+    "u_new": "1.2e+7",
+    "z": 0.2926829268292683,
+    "u_ratio": 0.2926829268292683
+   },
+   {
+    "from": 2006,
+    "to": 2010,
+    "old": "4.83597891e+14",
+    "u_old": "1.2e+7",
+    "new": "4.83597870e+14",
+    "u_new": "1.1e+7",
+    "z": -1.75,
+    "u_ratio": 0.9166666666666666
+   },
+   {
+    "from": 2010,
+    "to": 2014,
+    "old": "4.83597870e+14",
+    "u_old": "1.1e+7",
+    "new": "4.835978525e+14",
+    "u_new": "3.0e+6",
+    "z": -1.5909090909090908,
+    "u_ratio": 0.2727272727272727
+   }
+  ],
+  "R_K": [
+   {
+    "from": 1998,
+    "to": 2002,
+    "old": "2.5812807572e+4",
+    "u_old": "9.5e-5",
+    "new": "2.5812807449e+4",
+    "u_new": "8.6e-5",
+    "z": -1.2947368421052632,
+    "u_ratio": 0.9052631578947369
+   },
+   {
+    "from": 2002,
+    "to": 2006,
+    "old": "2.5812807449e+4",
+    "u_old": "8.6e-5",
+    "new": "2.5812807557e+4",
+    "u_new": "1.8e-5",
+    "z": 1.255813953488372,
+    "u_ratio": 0.20930232558139536
+   },
+   {
+    "from": 2006,
+    "to": 2010,
+    "old": "2.5812807557e+4",
+    "u_old": "1.8e-5",
+    "new": "2.58128074434e+4",
+    "u_new": "8.4e-6",
+    "z": -6.311111111111111,
+    "u_ratio": 0.4666666666666667
+   },
+   {
+    "from": 2010,
+    "to": 2014,
+    "old": "2.58128074434e+4",
+    "u_old": "8.4e-6",
+    "new": "2.58128074555e+4",
+    "u_new": "5.9e-6",
+    "z": 1.4404761904761905,
+    "u_ratio": 0.7023809523809523
+   }
+  ]
+ },
+ "shifts_1969_to_1973": {
+  "h": {
+   "from": 1969,
+   "to": 1973,
+   "old": "6.626196e-34",
+   "u_old": "5.0e-39",
+   "new": "6.626176e-34",
+   "u_new": "3.6e-39",
+   "z": -0.4,
+   "u_ratio": 0.72
+  },
+  "e": {
+   "from": 1969,
+   "to": 1973,
+   "old": "1.6021917e-19",
+   "u_old": "7.0e-25",
+   "new": "1.6021892e-19",
+   "u_new": "4.6e-25",
+   "z": -0.35714285714285715,
+   "u_ratio": 0.6571428571428571
+  },
+  "G": {
+   "from": 1969,
+   "to": 1973,
+   "old": "6.6732e-11",
+   "u_old": "3.1e-14",
+   "new": "6.6720e-11",
+   "u_new": "4.1e-14",
+   "z": -0.3870967741935484,
+   "u_ratio": 1.3225806451612903
+  },
+  "N_A": {
+   "from": 1969,
+   "to": 1973,
+   "old": "6.022169e+23",
+   "u_old": "4.0e+18",
+   "new": "6.022045e+23",
+   "u_new": "3.1e+18",
+   "z": -3.1,
+   "u_ratio": 0.775
+  },
+  "alpha_inv": {
+   "from": 1969,
+   "to": 1973,
+   "old": "1.3703602e+2",
+   "u_old": "2.1e-4",
+   "new": "1.3703604e+2",
+   "u_new": "1.1e-4",
+   "z": 0.09523809523809523,
+   "u_ratio": 0.5238095238095238
+  },
+  "m_e": {
+   "from": 1969,
+   "to": 1973,
+   "old": "9.109558e-31",
+   "u_old": "5.4e-36",
+   "new": "9.109534e-31",
+   "u_new": "4.7e-36",
+   "z": -0.4444444444444444,
+   "u_ratio": 0.8703703703703703
+  },
+  "R_inf": {
+   "from": 1969,
+   "to": 1973,
+   "old": "1.09737312e+7",
+   "u_old": "1.1e+0",
+   "new": "1.097373177e+7",
+   "u_new": "8.3e-1",
+   "z": 0.5181818181818182,
+   "u_ratio": 0.7545454545454545
+  },
+  "k": {
+   "from": 1969,
+   "to": 1973,
+   "old": "1.380622e-23",
+   "u_old": "5.9e-28",
+   "new": "1.380662e-23",
+   "u_new": "4.4e-28",
+   "z": 0.6779661016949152,
+   "u_ratio": 0.7457627118644068
+  }
+ },
+ "shift_1963_to_1969": {
+  "note": "the 1963 values as Taylor et al. 1969 print them (Table XXXVI, p. 480), against their 1969 values; z = (1969 - 1963)/u_1963",
+  "e": {
+   "z": 4.585,
+   "change_ppm_printed": "+57"
+  },
+  "h": {
+   "z": 3.7875,
+   "change_ppm_printed": "+91"
+  }
+ },
+ "distance_from_2022": {
+  "h": {
+   "value_2022": "6.62607015e-34",
+   "unit": "J s",
+   "values": [
+    {
+     "source": "birge1929",
+     "values_as_of": "1929-01-01",
+     "quantity": "h",
+     "unit_printed": "erg sec",
+     "value_si": "6.547e-34",
+     "u_standard_si": "1.186e-36",
+     "uncertainty_kind": "probable error",
+     "d": -6.666602021875,
+     "d_in_stated_uncertainty": -9.88376875
+    },
+    {
+     "source": "birge1941",
+     "values_as_of": "1941-08",
+     "quantity": "h",
+     "unit_printed": "erg sec",
+     "value_si": "6.6242e-34",
+     "u_standard_si": "3.558e-37",
+     "uncertainty_kind": "probable error",
+     "d": -0.5255900729166667,
+     "d_in_stated_uncertainty": -0.7792291666666666
+    },
+    {
+     "source": "dumond1953",
+     "values_as_of": "1952",
+     "quantity": "h",
+     "unit_printed": "erg sec",
+     "value_si": "6.6252e-34",
+     "u_standard_si": "5e-38",
+     "uncertainty_kind": "standard error by external consistency",
+     "d": -1.7403,
+     "d_in_stated_uncertainty": -1.7403
+    },
+    {
+     "source": "cohen1955",
+     "values_as_of": "1955",
+     "quantity": "h",
+     "unit_printed": "erg sec",
+     "value_si": "6.62517e-34",
+     "u_standard_si": "2.3e-38",
+     "uncertainty_kind": "standard error",
+     "d": -3.9136956521739132,
+     "d_in_stated_uncertainty": -3.9136956521739132
+    },
+    {
+     "source": "taylor1969",
+     "values_as_of": "1963",
+     "quantity": "h",
+     "unit_printed": "J sec",
+     "value_si": "6.62559e-34",
+     "u_standard_si": "1.6e-38",
+     "uncertainty_kind": "error in ppm (24 ppm); kind not stated in the table",
+     "d": -3.0009375,
+     "d_in_stated_uncertainty": -3.0009375
+    },
+    {
+     "source": "nbs1969",
+     "values_as_of": "1963",
+     "quantity": "h",
+     "unit_printed": "J s",
+     "value_si": "6.6256e-34",
+     "u_standard_si": "1.667e-38",
+     "uncertainty_kind": "estimated error limit, 3 standard deviations",
+     "d": -2.8209,
+     "d_in_stated_uncertainty": -0.9403
+    },
+    {
+     "source": "taylor1969",
+     "values_as_of": "1969",
+     "quantity": "h",
+     "unit_printed": "J sec",
+     "value_si": "6.626196e-34",
+     "u_standard_si": "5.0e-39",
+     "uncertainty_kind": "one standard deviation, internal consistency",
+     "d": 2.517,
+     "d_in_stated_uncertainty": 2.517
+    },
+    {
+     "source": "taylor1969",
+     "year": 1969,
+     "adjustment": "Taylor, Parker and Langenberg 1969 (not CODATA)",
+     "value": "6.626196e-34",
+     "u": "5.0e-39",
+     "d": 2.517
+    },
+    {
+     "source": "cohen1973",
+     "year": 1973,
+     "adjustment": "CODATA 1973",
+     "value": "6.626176e-34",
+     "u": "3.6e-39",
+     "d": 2.9402777777777778
+    },
+    {
+     "source": "cohen1987",
+     "year": 1986,
+     "adjustment": "CODATA 1986",
+     "value": "6.6260755e-34",
+     "u": "4.0e-40",
+     "d": 1.3375
+    },
+    {
+     "source": "mohr2000",
+     "year": 1998,
+     "adjustment": "CODATA 1998",
+     "value": "6.62606876e-34",
+     "u": "5.2e-41",
+     "d": -2.673076923076923
+    },
+    {
+     "source": "mohr2005",
+     "year": 2002,
+     "adjustment": "CODATA 2002",
+     "value": "6.6260693e-34",
+     "u": "1.1e-40",
+     "d": -0.7727272727272727
+    },
+    {
+     "source": "mohr2008",
+     "year": 2006,
+     "adjustment": "CODATA 2006",
+     "value": "6.62606896e-34",
+     "u": "3.3e-41",
+     "d": -3.606060606060606
+    },
+    {
+     "source": "mohr2012",
+     "year": 2010,
+     "adjustment": "CODATA 2010",
+     "value": "6.62606957e-34",
+     "u": "2.9e-41",
+     "d": -2.0
+    },
+    {
+     "source": "mohr2016",
+     "year": 2014,
+     "adjustment": "CODATA 2014",
+     "value": "6.626070040e-34",
+     "u": "8.1e-42",
+     "d": -1.3580246913580247
+    },
+    {
+     "source": "tiesinga2021",
+     "year": 2018,
+     "adjustment": "CODATA 2018",
+     "value": "6.62607015e-34",
+     "u": "0",
+     "d": null,
+     "note": "exact"
+    },
+    {
+     "source": "mohr2025",
+     "year": 2022,
+     "adjustment": "CODATA 2022",
+     "value": "6.62607015e-34",
+     "u": "0",
+     "d": null,
+     "note": "exact"
+    }
+   ]
+  },
+  "e": {
+   "value_2022": "1.602176634e-19",
+   "unit": "C",
+   "values": [
+    {
+     "source": "birge1929",
+     "values_as_of": "1929-01-01",
+     "quantity": "e",
+     "unit_printed": "abs-es-units",
+     "value_si": "1.591100734e-19",
+     "u_standard_si": "2.473e-22",
+     "uncertainty_kind": "probable error",
+     "d": -4.479315725728576,
+     "d_in_stated_uncertainty": -6.640942514052744
+    },
+    {
+     "source": "birge1941",
+     "values_as_of": "1941-08",
+     "quantity": "e = F/N_0",
+     "unit_printed": "abs-e.m.u.",
+     "value_si": "1.6020330e-19",
+     "u_standard_si": "5.041e-23",
+     "uncertainty_kind": "probable error",
+     "d": -0.2849445088235294,
+     "d_in_stated_uncertainty": -0.4224529411764706
+    },
+    {
+     "source": "birge1941",
+     "values_as_of": "1941-08",
+     "quantity": "e' = ec",
+     "unit_printed": "abs-e.s.u.",
+     "value_si": "1.601944903e-19",
+     "u_standard_si": "4.945e-23",
+     "uncertainty_kind": "probable error",
+     "d": -0.4685836286428791,
+     "d_in_stated_uncertainty": -0.69471257026372
+    },
+    {
+     "source": "dumond1953",
+     "values_as_of": "1952",
+     "quantity": "e",
+     "unit_printed": "esu",
+     "value_si": "1.602068322e-19",
+     "u_standard_si": "7.005e-24",
+     "uncertainty_kind": "standard error by external consistency",
+     "d": -1.546250334589143,
+     "d_in_stated_uncertainty": -1.546250334589143
+    },
+    {
+     "source": "dumond1953",
+     "values_as_of": "1952",
+     "quantity": "e' = e/c",
+     "unit_printed": "emu",
+     "value_si": "1.602070e-19",
+     "u_standard_si": "7.0e-24",
+     "uncertainty_kind": "standard error by external consistency",
+     "d": -1.523342857142857,
+     "d_in_stated_uncertainty": -1.523342857142857
+    },
+    {
+     "source": "cohen1955",
+     "values_as_of": "1955",
+     "quantity": "e",
+     "unit_printed": "esu",
+     "value_si": "1.602061650e-19",
+     "u_standard_si": "3.002e-24",
+     "uncertainty_kind": "standard error",
+     "d": -3.830139669596889,
+     "d_in_stated_uncertainty": -3.830139669596889
+    },
+    {
+     "source": "cohen1955",
+     "values_as_of": "1955",
+     "quantity": "e' = e/c",
+     "unit_printed": "emu",
+     "value_si": "1.602060e-19",
+     "u_standard_si": "3.0e-24",
+     "uncertainty_kind": "standard error",
+     "d": -3.8878,
+     "d_in_stated_uncertainty": -3.8878
+    },
+    {
+     "source": "taylor1969",
+     "values_as_of": "1963",
+     "quantity": "e",
+     "unit_printed": "C",
+     "value_si": "1.60210e-19",
+     "u_standard_si": "2e-24",
+     "uncertainty_kind": "error in ppm (12 ppm); kind not stated in the table",
+     "d": -3.8317,
+     "d_in_stated_uncertainty": -3.8317
+    },
+    {
+     "source": "nbs1969",
+     "values_as_of": "1963",
+     "quantity": "e",
+     "unit_printed": "C",
+     "value_si": "1.60210e-19",
+     "u_standard_si": "2.333e-24",
+     "uncertainty_kind": "estimated error limit, 3 standard deviations",
+     "d": -3.2843142857142857,
+     "d_in_stated_uncertainty": -1.0947714285714285
+    },
+    {
+     "source": "nbs1969",
+     "values_as_of": "1963",
+     "quantity": "e",
+     "unit_printed": "esu",
+     "value_si": "1.602101678e-19",
+     "u_standard_si": "2.224e-24",
+     "uncertainty_kind": "estimated error limit, 3 standard deviations",
+     "d": -3.3706885539558,
+     "d_in_stated_uncertainty": -1.1235628513186
+    },
+    {
+     "source": "taylor1969",
+     "values_as_of": "1969",
+     "quantity": "e",
+     "unit_printed": "C",
+     "value_si": "1.6021917e-19",
+     "u_standard_si": "7.0e-25",
+     "uncertainty_kind": "one standard deviation, internal consistency",
+     "d": 2.152285714285714,
+     "d_in_stated_uncertainty": 2.152285714285714
+    },
+    {
+     "source": "taylor1969",
+     "values_as_of": "1969",
+     "quantity": "e",
+     "unit_printed": "esu",
+     "value_si": "1.602191740e-19",
+     "u_standard_si": "7.005e-25",
+     "uncertainty_kind": "one standard deviation, internal consistency",
+     "d": 2.1565442731561903,
+     "d_in_stated_uncertainty": 2.1565442731561903
+    },
+    {
+     "source": "millikan1913",
+     "year": 1913,
+     "method": "oil drop",
+     "value_si": "1.592434990e-19",
+     "u_stated_si": "3.002e-22",
+     "uncertainty_kind": "estimated limit of uncertainty, not a probable error (p. 143)",
+     "d_in_stated_uncertainty": -3.2449680633626357
+    },
+    {
+     "source": "millikan1917",
+     "year": 1917,
+     "method": "oil drop",
+     "value_si": "1.592434990e-19",
+     "u_stated_si": "1.668e-22",
+     "uncertainty_kind": "estimated uncertainty, no more than 1 part in 1000 (p. 235)",
+     "d_in_stated_uncertainty": -5.840942514052744
+    },
+    {
+     "source": "birge1929",
+     "year": 1928,
+     "method": "X-ray (Backlin, Uppsala dissertation 1928, as Birge prints it)",
+     "value_si": "1.598772708e-19",
+     "u_stated_si": "5.003e-22",
+     "uncertainty_kind": "the mean error of a single observation, which Backlin seems to take as a limit of error (Birge, pp. 41-42)",
+     "d_in_stated_uncertainty": -0.6803141713509147
+    },
+    {
+     "source": "birge1929",
+     "year": 1928,
+     "method": "X-ray (Backlin 1928, recomputed by Birge)",
+     "value_si": "1.599106272e-19",
+     "u_stated_si": "8.006e-22",
+     "uncertainty_kind": "limit of error (straight sum of the limits), as Birge recomputes it",
+     "d_in_stated_uncertainty": -0.383529690427655
+    },
+    {
+     "source": "bearden1931",
+     "year": 1931,
+     "method": "X-ray (ruled grating wavelengths and calcite)",
+     "value_si": "1.603109042e-19",
+     "u_stated_si": "1.001e-22",
+     "uncertainty_kind": "not stated",
+     "d_in_stated_uncertainty": 0.93176247657876
+    },
+    {
+     "source": "taylor1969",
+     "year": 1969,
+     "adjustment": "Taylor, Parker and Langenberg 1969 (not CODATA)",
+     "value": "1.6021917e-19",
+     "u": "7.0e-25",
+     "d": 2.152285714285714
+    },
+    {
+     "source": "cohen1973",
+     "year": 1973,
+     "adjustment": "CODATA 1973",
+     "value": "1.6021892e-19",
+     "u": "4.6e-25",
+     "d": 2.7317391304347827
+    },
+    {
+     "source": "cohen1987",
+     "year": 1986,
+     "adjustment": "CODATA 1986",
+     "value": "1.60217733e-19",
+     "u": "4.9e-26",
+     "d": 1.420408163265306
+    },
+    {
+     "source": "mohr2000",
+     "year": 1998,
+     "adjustment": "CODATA 1998",
+     "value": "1.602176462e-19",
+     "u": "6.3e-27",
+     "d": -2.7301587301587302
+    },
+    {
+     "source": "mohr2005",
+     "year": 2002,
+     "adjustment": "CODATA 2002",
+     "value": "1.60217653e-19",
+     "u": "1.4e-26",
+     "d": -0.7428571428571429
+    },
+    {
+     "source": "mohr2008",
+     "year": 2006,
+     "adjustment": "CODATA 2006",
+     "value": "1.602176487e-19",
+     "u": "4.0e-27",
+     "d": -3.675
+    },
+    {
+     "source": "mohr2012",
+     "year": 2010,
+     "adjustment": "CODATA 2010",
+     "value": "1.602176565e-19",
+     "u": "3.5e-27",
+     "d": -1.9714285714285715
+    },
+    {
+     "source": "mohr2016",
+     "year": 2014,
+     "adjustment": "CODATA 2014",
+     "value": "1.6021766208e-19",
+     "u": "9.8e-28",
+     "d": -1.346938775510204
+    },
+    {
+     "source": "tiesinga2021",
+     "year": 2018,
+     "adjustment": "CODATA 2018",
+     "value": "1.602176634e-19",
+     "u": "0",
+     "d": null,
+     "note": "exact"
+    },
+    {
+     "source": "mohr2025",
+     "year": 2022,
+     "adjustment": "CODATA 2022",
+     "value": "1.602176634e-19",
+     "u": "0",
+     "d": null,
+     "note": "exact"
+    }
+   ]
+  },
+  "G": {
+   "value_2022": "6.67430e-11",
+   "unit": "m^3 kg^-1 s^-2",
+   "values": [
+    {
+     "source": "taylor1969",
+     "year": 1969,
+     "adjustment": "Taylor, Parker and Langenberg 1969 (not CODATA)",
+     "value": "6.6732e-11",
+     "u": "3.1e-14",
+     "d": -0.3548387096774194
+    },
+    {
+     "source": "cohen1973",
+     "year": 1973,
+     "adjustment": "CODATA 1973",
+     "value": "6.6720e-11",
+     "u": "4.1e-14",
+     "d": -0.5609756097560976
+    },
+    {
+     "source": "cohen1987",
+     "year": 1986,
+     "adjustment": "CODATA 1986",
+     "value": "6.67259e-11",
+     "u": "8.5e-15",
+     "d": -2.011764705882353
+    },
+    {
+     "source": "mohr2000",
+     "year": 1998,
+     "adjustment": "CODATA 1998",
+     "value": "6.673e-11",
+     "u": "1.0e-13",
+     "d": -0.13
+    },
+    {
+     "source": "mohr2005",
+     "year": 2002,
+     "adjustment": "CODATA 2002",
+     "value": "6.6742e-11",
+     "u": "1.0e-14",
+     "d": -0.1
+    },
+    {
+     "source": "mohr2008",
+     "year": 2006,
+     "adjustment": "CODATA 2006",
+     "value": "6.67428e-11",
+     "u": "6.7e-15",
+     "d": -0.029850746268656716
+    },
+    {
+     "source": "mohr2012",
+     "year": 2010,
+     "adjustment": "CODATA 2010",
+     "value": "6.67384e-11",
+     "u": "8.0e-15",
+     "d": -0.575
+    },
+    {
+     "source": "mohr2016",
+     "year": 2014,
+     "adjustment": "CODATA 2014",
+     "value": "6.67408e-11",
+     "u": "3.1e-15",
+     "d": -0.7096774193548387
+    },
+    {
+     "source": "tiesinga2021",
+     "year": 2018,
+     "adjustment": "CODATA 2018",
+     "value": "6.67430e-11",
+     "u": "1.5e-15",
+     "d": 0.0
+    },
+    {
+     "source": "mohr2025",
+     "year": 2022,
+     "adjustment": "CODATA 2022",
+     "value": "6.67430e-11",
+     "u": "1.5e-15",
+     "d": 0.0
+    }
+   ]
+  },
+  "c": {
+   "value_2022": "2.99792458e+8",
+   "unit": "m s^-1",
+   "values": [
+    {
+     "source": "birge1929",
+     "values_as_of": "1929-01-01",
+     "value_si": "2.99796e+8",
+     "u_standard_si": "5.930e+3",
+     "uncertainty_kind": "probable error",
+     "d": 0.59726975
+    },
+    {
+     "source": "birge1941",
+     "values_as_of": "1941-08",
+     "value_si": "2.99776e+8",
+     "u_standard_si": "5.930e+3",
+     "uncertainty_kind": "probable error",
+     "d": -2.77523025
+    },
+    {
+     "source": "dumond1953",
+     "values_as_of": "1952",
+     "value_si": "2.997929000e+8",
+     "u_standard_si": "8.000e+2",
+     "uncertainty_kind": "standard error by external consistency",
+     "d": 0.5525
+    },
+    {
+     "source": "cohen1955",
+     "values_as_of": "1955",
+     "value_si": "2.997930000e+8",
+     "u_standard_si": "3.000e+2",
+     "uncertainty_kind": "standard error",
+     "d": 1.8066666666666666
+    },
+    {
+     "source": "nbs1969",
+     "values_as_of": "1963",
+     "value_si": "2.997925e+8",
+     "u_standard_si": "1e+2",
+     "uncertainty_kind": "estimated error limit, 3 standard deviations",
+     "d": 0.42
+    },
+    {
+     "source": "taylor1969",
+     "values_as_of": "1969",
+     "value_si": "2.9979250e+8",
+     "u_standard_si": "1.0e+2",
+     "uncertainty_kind": "one standard deviation, internal consistency",
+     "d": 0.42
+    }
+   ]
+  }
+ },
+ "distance_note": "d = (value - value_2022)/u. For before.csv u is the standard uncertainty u_standard_si (probable error/0.6745 or limit/3); d_in_stated_uncertainty uses the uncertainty as printed. Values in esu are turned into C with 1 C = 2 997 924 580 esu exactly; the c each source used differs from the exact one by at most 5.5e-5 (Birge 1941, c = 2.99776), less than a fifth of the standard uncertainty of any of these e values.",
+ "josephson_klitzing": {
+  "K_J_90": {
+   "value": "483597.9e9",
+   "unit": "Hz V^-1",
+   "exact": true,
+   "printed": "483 597.9 GHz/V exactly",
+   "source": "CIPM 1988, Recommendation 1; SI Brochure, Appendix 1, p. 174; NIST list 2022, line 74, prints 483 597.9 e9 Hz V^-1 (exact)"
+  },
+  "R_K_90": {
+   "value": "25812.807",
+   "unit": "ohm",
+   "exact": true,
+   "printed": "25 812.807 ohm exactly",
+   "source": "CIPM 1988, Recommendation 2; SI Brochure, Appendix 1, pp. 174-175; NIST list 2022, line 77, prints 25 812.807 ohm (exact)"
+  },
+  "uncertainty_1988": "CIPM 1988 estimated that the volt and the ohm kept with K_J-90 and R_K-90 had one-standard-deviation uncertainties of 4 parts in 10^7 and 2 parts in 10^7 with respect to the SI units (SI Brochure, pp. 174 and 175)",
+  "abrogated": "the 26th CGPM in 2018 (Resolution 1) abrogated both conventional values (notes in the SI Brochure, pp. 174 and 175); the revised SI came into force on 20 May 2019",
+  "e_h_exact": {
+   "e": "1.602176634e-19 C",
+   "h": "6.62607015e-34 J Hz^-1",
+   "source": "NIST list 2022, lines 132 and 271 (exact); the same in the 2018 list, lines 131 and 270"
+  },
+  "K_J": {
+   "formula": "2e/h",
+   "exact_fraction": "21362355120000000000000/44173801",
+   "value_40": "4.8359784841698363244765828505452813535335e+14",
+   "printed_by_nist_2022": "483 597.848 4 e9 Hz V^-1, followed by three dots, exact (line 178)"
+  },
+  "R_K": {
+   "formula": "h/e^2",
+   "exact_fraction": "5521725125000000000000/213914163877964163",
+   "value_40": "2.5812807459304506660045516706087443042457e+4",
+   "printed_by_nist_2022": "25 812.807 45 ohm, followed by three dots, exact (line 362)"
+  },
+  "rel_diff_K_J": {
+   "formula": "(K_J-90 - K_J)/K_J",
+   "exact_fraction": "7595393/71207850400000",
+   "value_40": "1.0666510725059044894297216420396254511848e-7",
+   "value": 1.0666510725059045e-07
+  },
+  "rel_diff_R_K": {
+   "formula": "(R_K-90 - R_K)/R_K",
+   "exact_fraction": "-98251739507564459/5521725125000000000000000",
+   "value_40": "-1.7793667247709013584771661374578112487988e-8",
+   "value": -1.7793667247709015e-08
+  }
+ },
+ "k_2002": {
+  "nist_list": "1.380 6504(24) e-23 J K^-1 (allascii_2002.txt, line 58)",
+  "report": "1.380 6505(24) x 10^-23 J K^-1 (Rev. Mod. Phys. 77, 1, Table XXV, p. 62, and Table XXVIII, p. 68)",
+  "kept": "the NIST list"
+ },
+ "literature": {
+  "henrion1986": {
+   "ref": "M. Henrion and B. Fischhoff, Assessing uncertainty in physical constants, Am. J. Phys. 54, 791-798 (1986), doi:10.1119/1.14447",
+   "findings": [
+    {
+     "page": 793,
+     "text": "Fig. 1 shows the measurements of c from 1875 to 1958; the error bars are standard errors, taken as 1.48 times the probable error (the notes, p. 797, say the same factor 1.48 for every probable error)."
+    },
+    {
+     "page": 794,
+     "text": "Table I, calibration of uncertainty. Columns: number of values, Birge ratio R_B, interquartile index (expected 50%), surprise index (expected 2%). c 1875-1941: 13, 1.47, 23%, 8%. c 1947-1958: 14, 1.32, 57%, 14%. c 1875-1958: 27, 1.42, 41%, 11%. G 1798-1983: 14, 1.38, 41%, 29%. Recommended values 1928-1973: 40, 7.42, 22%, 57%."
+    },
+    {
+     "page": 794,
+     "text": "Birge in 1941 thought c had settled down; nine years later the recommended value had shifted by 2.4 of his 1941 standard deviations, and the 1950 value was in turn replaced by a value different by over 2 of its standard deviations."
+    },
+    {
+     "page": 794,
+     "text": "The 306 particle lifetimes and masses from the Particle Data Group have a Birge ratio of 1.24 and a surprise index of 6%."
+    },
+    {
+     "page": 795,
+     "text": "The 1963 to 1969 shift was three to five 1963 standard deviations for all five constants of Fig. 3. For eight reviews from 1929 to 1969, with residuals against the 1973 values, the surprise index is 57%: the later values would have surprised the earlier reviewers in more than half the cases."
+    },
+    {
+     "page": 796,
+     "text": "Millikan's notebooks: of 107 oil drops he observed, he left out 49 that seemed discrepant; this changed e little but raised the apparent precision."
+    },
+    {
+     "page": 796,
+     "text": "A preexisting recommended value can lead workers to discard or adjust unexpected results, which explains what Franklin called the bandwagon effect, the clustering of the measurements of c around particular values in different periods. The Birge ratio of the precise measurements of 1/alpha is 2.95."
+    },
+    {
+     "page": 796,
+     "text": "Remedies proposed: referees could judge an experiment blind, before they know its outcome; workers could ask how their estimate might be off by four standard deviations; and the uncertainty could be built up source by source."
+    }
+   ]
+  },
+  "bailey2017": {
+   "ref": "D. C. Bailey, Not normal: the uncertainties of scientific measurements, R. Soc. Open Sci. 4, 160600 (2017), doi:10.1098/rsos.160600; pages of arXiv:1612.00778v2",
+   "findings": [
+    {
+     "page": 1,
+     "text": "The study covers 41000 measurements of 3200 quantities from medicine, nuclear and particle physics, and interlaboratory comparisons."
+    },
+    {
+     "page": 3,
+     "text": "Eq. (1): for two measurements of the same quantity, z_ij = |x_i - x_j| / sqrt(u_i^2 + u_j^2)."
+    },
+    {
+     "page": 5,
+     "text": "The constants data set has 7 quantities, 320 measurements and 9098 pairs: the Avogadro number, the fine-structure constant, the Planck constant, G, the deuteron binding energy, the Rydberg constant and c (before it was defined)."
+    },
+    {
+     "page": 5,
+     "text": "Table I, chance of a disagreement larger than z = 1, 2, 3, 5, 10: constants 0.42, 0.22, 0.14, 0.078, 0.029; Normal 0.32, 0.046, 0.0027, 5.7e-7, 1.5e-23. The z that bounds 95% is 7.2 for the constants and 1.96 for the Normal."
+    },
+    {
+     "page": 6,
+     "text": "Table II, Student t fit: constants nu = 1.81 ± 0.15, sigma = 0.89 ± 0.06."
+    },
+    {
+     "page": 9,
+     "text": "Table IV: constants nu = 1.8 ± 0.2, sigma = 0.89 ± 0.06 (7 quantities, 320 measurements, 9098 pairs); without G nu = 3.2 ± 0.5, sigma = 0.99 ± 0.11 (6, 231, 5182)."
+    },
+    {
+     "page": 11,
+     "text": "A 6.5 sigma difference between the CODATA 2006 and 2010 values of the fine-structure constant came from a mistake in some eighth-order terms of the theory of the electron magnetic moment anomaly. A PTB value of G differed by 50 sigma, and the cause took 8 years to find."
+    }
+   ]
+  }
+ },
+ "source_sha256_as_read": {
+  "https://physics.nist.gov/cuu/Constants/ArchiveASCII/allascii_1998.txt": "847bee08b633b1f37be41c1c26bf7ddafc40b8d52e300515d49656d339c9523a",
+  "https://physics.nist.gov/cuu/Constants/ArchiveASCII/allascii_2002.txt": "9e80262e7f665d5649078e63713d316397b0e0674ba794d7a318230978a62dda",
+  "https://physics.nist.gov/cuu/Constants/ArchiveASCII/allascii_2006.txt": "4bd54de1b198718b9144a2d5de69b2f112a0ae2ff1dbdba15b349809df53ccf3",
+  "https://physics.nist.gov/cuu/Constants/ArchiveASCII/allascii_2010.txt": "6c9eeedca8693cd2ed772d017c7bb07ba3436cc38143c45f6aa6c0afc0ccebb2",
+  "https://physics.nist.gov/cuu/Constants/ArchiveASCII/allascii_2014.txt": "c0c95610c9e6f01ffe57cc2e64ebc43ccf4958507ca4e83f0d1bf56843d739e0",
+  "https://physics.nist.gov/cuu/Constants/ArchiveASCII/allascii_2018.txt": "8c47c05db62c4d314a5244db51a47b4831616e55a8d357ced373a8620ff43be1",
+  "https://physics.nist.gov/cuu/Constants/Table/allascii.txt": "77fb90e66c40db3e6eb16630bc9c88e4c7c8beddbe5e71be406f2f26e3f67e67",
+  "https://physics.nist.gov/cuu/pdf/1969RMP.pdf": "6bad423013467ba531cf95fc9fff57ecdd4b5f8bb8c7a82968263696b1601a74",
+  "https://physics.nist.gov/cuu/pdf/1973JPCRD.pdf": "c2f646c2a2bc8ff2c655388a069edd3e7cf1ae2502d479fcb0965eb18da68b17",
+  "https://physics.nist.gov/cuu/pdf/1986RMP.pdf": "58b6515681240cb231964d3a618d7e6266db702b2d983f6bc95035577333d633",
+  "https://physics.nist.gov/cuu/pdf/CODATA_RMP2000.pdf": "85b46e0dd87367fdea362e01b3591329407d4085f1fe7528f9d5e612b71d4933",
+  "https://physics.nist.gov/cuu/pdf/CODATA_RMP2005.pdf": "1e14432a762b7b024f885972da778ebeba90f77523a4b35af1c6e7824f3027cd",
+  "https://arxiv.org/pdf/0801.0028": "be9867ded8af495ce244a411926bc9168e0d1e669bc893241c9ad7998093370e",
+  "https://physics.nist.gov/cuu/pdf/RevModPhysCODATA2010.pdf": "d9574553442b05a7d125189f4e8e1502e6edb6ee09f71c8ac2a11fbd7ca2386c",
+  "https://physics.nist.gov/cuu/pdf/CODATA_RMP2016.pdf": "de8757458e8e439a87b2087a775b7d7de43144619aaa8e495b9e40afce91fbd0",
+  "https://archive.org/download/recommendedunitp253unse/recommendedunitp253unse.pdf": "237af388ab440f15b3da2865159daf71d8f93655b14b544d24489c77376fd777",
+  "https://archive.org/download/physicalreviewsu0000ahco/physicalreviewsu0000ahco.pdf": "440d990b6ab6f35c6218db7e831010450511499a7bf6fd67844ae3ec454bfe1a",
+  "https://archive.org/download/sim_reports-on-progress-in-physics_reports-on-progress-in-physics_1941_8/sim_reports-on-progress-in-physics_reports-on-progress-in-physics_1941_8.pdf": "9d509360d3c8debdde5f5b9027dc78fa865a97e0b50790f08ff5d53e067ecde2",
+  "https://archive.org/download/zrxf_reviews-of-modern-physics-vol.-25-ed.-by-s.-a.-goudsmit-j.-w.-buchta-1953-americ/Reviews%20of%20Modern%20Physics%20Vol.%2025%20%20Ed.%20by%20S.%20A.%20Goudsmit%2C%20J.%20W.%20Buchta%201953%20-%20American%20Instittute%20of%20Physics.pdf": "d90e7de65a1d55a53b90f9aa61c78b9f3c3dc39c8bdf26045f342154a3762932",
+  "https://archive.org/download/ybfp_reviews-of-modern-physics-vol.-27-ed.-by-j.-w-buchta-r.-c-rehman-r.-f-chirsty-j./Reviews%20of%20Modern%20Physics%20Vol.%2027%20Ed.%20by%20J.%20W%20Buchta%2C%20R.C%20Rehman%2C%20R.%20F%20Chirsty%2C%20J.%20W.%20M.%20Dumond%201955%20-%20American%20Instittute%20of%20Physica.pdf": "40bff9d18e323807a885da12ffe993f26519e9d3ffd57760b4a29ce6d6f12f4e",
+  "https://archive.org/download/sim_physical-review_1913-08_2_2/sim_physical-review_1913-08_2_2.pdf": "0c028237ea484633ba13f44d2c900e18fbdbbca309f01c1f07f8afd4a5970bc9",
+  "https://archive.org/download/jstor-83663/83663.pdf": "c2ebaeafe57422dbd723d3dff2a60a4d5b8afd4772db3fd62d2486901128e0e9",
+  "https://archive.org/download/sim_physical-review_1931-05-15_37_10/sim_physical-review_1931-05-15_37_10.pdf": "944b7a7a7d2208420558268e6580d558f9e285e93c26b288268dc518ca93f4aa",
+  "https://www.bipm.org/documents/20126/41483022/SI-Brochure-9-EN.pdf": "5442eea2c680caf77a9d96879205a97f57c7c270b98a0bd0126c18fefe47e02c",
+  "https://gwern.net/doc/statistics/bias/1986-henrion.pdf": "82c493a6a3e396ac7b47fd7343f2bfcbb75fe7d021329f69be06a2146cac07d6",
+  "https://arxiv.org/pdf/1612.00778v2": "8d790be218680529c584912c1eb0f6d1dbab76a827348d8a6cbbe2e19333741e",
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5319323/fullTextXML": "c08e3cb577b139918380bacb0e2c5e0494ce703bbeae781004efa9d243cad4dd"
+ },
+ "notes": [
+  "All uncertainties of 1969 to 2022 are standard uncertainties (one standard deviation).",
+  "The 1973 set gives e also as 4.803242(14) x 10^-10 esu (Table 33.1, p. 718).",
+  "The NIST lists of 1998, 2002 and 2006 have no line for e; their line for the electron volt in J has the same digits as the e of the reports.",
+  "The NIST list of 1998 prints the conventional K_J-90 as 483 597 900 000 000.0 GHz V^{-1}, a slip for Hz V^-1; the lists of 2002 to 2022 print 483 597.9 e9 Hz V^-1.",
+  "From 2018 h, e, N_A and k are exact and their z is not defined after 2018.",
+  "z here uses only u_old, as the shift of the recommended value seen from the earlier adjustment; Bailey's z_ij uses both uncertainties in quadrature."
+ ]
+}

@@ -102,7 +102,7 @@ phbFigure("phs-diagram", (function () {
       out.push('<circle class="dot" cx="' + f(sx(TC)) + '" cy="' + f(sy(Math.log(PC) / Math.LN10)) + '" r="2.6"/>');
       out.push(tx("lab", sx(TT) + 6, sy(Math.log(PT) / Math.LN10) + 12, "T", "start"));
       out.push(tx("lab", sx(TC) + 6, sy(Math.log(PC) / Math.LN10) + 4, "C", "start"));
-      out.push(tx("lab", sx(215), sy(6), vi ? "nước đá" : "ice"));
+      out.push(tx("lab", sx(228), sy(6), vi ? "nước đá" : "ice"));
       out.push(tx("lab", sx(470), sy(7.6), vi ? "lỏng" : "liquid"));
       out.push(tx("lab", sx(480), sy(2.4), vi ? "hơi" : "vapour"));
       out.push('<circle class="dot-a" cx="' + f(sx(v.T)) + '" cy="' + f(sy(v.n)) + '" r="4"/>');

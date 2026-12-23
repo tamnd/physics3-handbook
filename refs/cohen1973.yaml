@@ -1,0 +1,14 @@
+key: cohen1973
+type: article
+authors: [E. Richard Cohen, B. N. Taylor]
+title: "The 1973 Least-Squares Adjustment of the Fundamental Constants"
+journal: Journal of Physical and Chemical Reference Data
+volume: 2
+number: 4
+year: 1973
+pages: "663-734"
+doi: 10.1063/1.3253130
+url: https://physics.nist.gov/cuu/pdf/1973JPCRD.pdf
+accessed: 2026-12-23
+open: true
+note: The first CODATA adjustment. Table 33.1 on pp. 717 to 719 gives the recommended values, and Table 34.2 on p. 724 compares them with the 1963 values. F2 uses it in Chapter 12 through the data set codata-history.

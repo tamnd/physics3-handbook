@@ -41,7 +41,7 @@ Một nồi áp suất giữ nước bên trong ở \qty{120}{°C}. (a) Dùng @e
 :::
 
 ::: exercise exr:phs-mountain-estimate {level=1 kind=estimation}
-Gần \qty{100}{°C}, đường áp suất hơi của nước tăng \qty{3.62}{kPa} cho mỗi kelvin. (a) Ước lượng nhiệt độ sôi ở Đà Lạt, nơi áp suất là \qty{84.56}{kPa}. (b) Số liệu cho \qty{94.98}{°C}. Ước lượng của bạn cao hơn hay thấp hơn, và vì sao?
+Gần \qty{100}{°C}, đường áp suất hơi của nước tăng \qty{3.62}{kPa} cho mỗi kelvin. (a) Ước lượng nhiệt độ sôi ở Đà Lạt, nơi áp suất là \qty{84.56}{kPa}. (b) Số liệu cho \qty{94.98}{°C}. Ước lượng của bạn cao hơn hay thấp hơn số liệu, và vì sao?
 :::
 
 ::: exercise exr:phs-sublimation-slope {level=2 kind=computation}
