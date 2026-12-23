@@ -1,0 +1,6 @@
+# The labels of figs/A1/a1-12-np-ratio.py in Vietnamese.
+'equilibrium': 'cân bằng'
+'decay only': 'chỉ còn phân rã'
+'freeze-out': 'đóng băng'
+'deuterium forms': 'đơteri hình thành'
+'A graph of the ratio of neutrons to protons, on a scale of powers of ten from 0.05 to 1, against the time from 0.1 to 1000 seconds, also on a scale of powers of ten. A dashed curve, the equilibrium, starts near 0.6 at 0.1 second and falls steeply as the universe cools. The solid curve of the ratio follows it at first, leaves it at freeze-out, near 2 seconds, and levels off near 0.18. From about 30 seconds the decay of the neutrons bends it slowly down. A dot marks the moment deuterium forms, near 190 seconds, where the ratio is 1/7. A dashed line goes on from there to show the decay if no nuclei formed.': 'Đồ thị tỉ số nơtron trên prôton, theo thang lũy thừa của mười từ 0,05 đến 1, theo thời gian từ 0,1 đến 1000 giây, cũng theo thang lũy thừa của mười. Một đường nét đứt, đường cân bằng, bắt đầu gần 0,6 ở 0,1 giây và giảm dốc khi vũ trụ nguội đi. Đường liền của tỉ số lúc đầu bám theo nó, rời khỏi nó lúc đóng băng, gần 2 giây, rồi chững lại gần 0,18. Từ khoảng 30 giây, sự phân rã của nơtron làm nó cong xuống từ từ. Một chấm đánh dấu lúc đơteri hình thành, gần 190 giây, nơi tỉ số là 1/7. Một đường nét đứt đi tiếp từ đó cho thấy sự phân rã nếu không có hạt nhân nào hình thành.'
