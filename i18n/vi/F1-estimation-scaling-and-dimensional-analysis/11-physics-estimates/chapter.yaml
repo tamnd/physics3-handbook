@@ -1,10 +1,10 @@
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/chapter.yaml
-source_hash: "a0939456"
+source_hash: "2e2e1fa3"
 translator: agent:f1
 reviewed_by: ""
 title: Ước lượng bằng vật lí
 budget: 18
-concepts: [bond-number, weisskopf-estimate]
+concepts: [bond-number, tates-law, yield-stress, weisskopf-estimate]
 figures: [f1-11-opening, f1-11-drops, f1-11-height, f1-11-skater, f1-11-dropper, f1-11-column, f1-11-peaks, f1-11-round, f1-11-atom, f1-11-iron, f1-11-exr-puddle, f1-11-exr-tate, f1-11-exr-cone, f1-11-exr-pair]
 sims: []
 data: [planet-peaks, nasa-planets]

@@ -17,7 +17,7 @@ title: Solutions
 :::
 
 ::: answer chk:phe-mountains
-1. $h_\mathrm{max} = \qty{3e8}{Pa}/(2700 \times 5\ \unit{kg/(m^2.s^2)}) = \qty{22}{km}$.
+1. $h_\mathrm{max} = \qty{3e8}{Pa}/(2700 \times 5\ \unit{N/m^3}) = \qty{22}{km}$.
 2. $R_\mathrm{round}$ goes as $\sqrt{\sigma_\mathrm{y}}/\rho$. The factor is $\sqrt{1/100}/(1/3) = 0.3$, so $R_\mathrm{round}$ is about 115 km.
 3. The bound says how high a mountain can be, not how high it is. Something must build a mountain. The Moon has no moving plates and no young volcanoes, and its high places are the rims of old impact basins.
 :::

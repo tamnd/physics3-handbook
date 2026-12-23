@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/solutions.md
-source_hash: "d264baa2"
+source_hash: "a735c17d"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ reviewed_by: ""
 :::
 
 ::: answer chk:phe-mountains
-1. $h_\mathrm{max} = \qty{3e8}{Pa}/(2700 \times 5\ \unit{kg/(m^2.s^2)}) = \qty{22}{km}$.
+1. $h_\mathrm{max} = \qty{3e8}{Pa}/(2700 \times 5\ \unit{N/m^3}) = \qty{22}{km}$.
 2. $R_\mathrm{round}$ tỉ lệ với $\sqrt{\sigma_\mathrm{y}}/\rho$. Hệ số là $\sqrt{1/100}/(1/3) = 0.3$, nên $R_\mathrm{round}$ vào khoảng 115 km.
 3. Cận cho biết một ngọn núi có thể cao đến đâu, chứ không cho biết nó cao bao nhiêu. Phải có cái gì đó xây nên ngọn núi. Mặt Trăng không có các mảng chuyển động và không có núi lửa trẻ, và những nơi cao của nó là vành của các bồn va chạm cũ.
 :::

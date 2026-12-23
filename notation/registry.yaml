@@ -366,6 +366,9 @@ symbols:
     concept: electric-potential
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the volume of a drop'
       # A1 chapter 8, sections 01 to 03 (part A)
       - scope: A1/08-hr-diagram
         meaning: 'the magnitudes of a star in the bands $B$ and $V$'
@@ -416,6 +419,9 @@ symbols:
     meaning: the breakdown field of air
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the energy of the bonds of one atom'
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the background illuminance'
@@ -487,6 +493,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the radius of the tip of a dropper, or the size of the region of the electron'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'the place of an output in the list of trials or in the sorted list'
@@ -918,6 +927,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the mass of an insect or of a drop'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the mass inside the radius $r$'
@@ -1458,6 +1470,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the length of an edge, or the size of a drop'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the luminosity of a star'
@@ -1575,6 +1590,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the mass of a body'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'the number of trials of a Monte Carlo propagation'
@@ -1728,6 +1746,9 @@ symbols:
     concept: rlc-circuit
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the surface tension'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the half-width of a Cauchy distribution'
@@ -2007,6 +2028,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the pressure at the base of a column'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'the coverage probability'
@@ -2662,6 +2686,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the mass number'
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the area of the surface of a body
@@ -3986,6 +4013,9 @@ symbols:
     meaning: an antiderivative of f
     volume: F3
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the constant of gravitation'
       # F2 chapter 11, Monte Carlo propagation
       - scope: F2/11-monte-carlo
         meaning: 'the distribution function of a quantity'
@@ -5305,6 +5335,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the bulk modulus'
       # A1 chapter 8, sections 01 to 03 (part A)
       - scope: A1/08-hr-diagram
         meaning: 'the magnitudes of a star in the bands $B$ and $V$'
@@ -6431,6 +6464,9 @@ symbols:
     meaning: the local acceleration of free fall
     volume: F2
     local:
+      # F1 chapter 11, Estimation with physics
+      - scope: F1/11-physics-estimates
+        meaning: 'the gravity at the surface'
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the function $x^5/(e^x - 1)$ of the derivation of Wien's law
@@ -7538,3 +7574,16 @@ symbols:
     macro: '\mathsf{W}(\Gamma)'
     meaning: 'the Jones matrix of a plate with its fast axis along $x$'
     volume: E3
+  # F1 Estimation, Scaling and Dimensional Analysis, chapter 11
+  - latex: '\mathrm{Bo}'
+    meaning: 'the Bond number'
+    volume: F1
+  - latex: '\sigma_\mathrm{y}'
+    meaning: 'the yield stress of rock'
+    volume: F1
+  - latex: 'h_\mathrm{max}'
+    meaning: 'the highest column that does not crush its base'
+    volume: F1
+  - latex: 'R_\mathrm{round}'
+    meaning: 'the radius at which $h_\mathrm{max} = R$'
+    volume: F1
