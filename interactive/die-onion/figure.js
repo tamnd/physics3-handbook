@@ -193,7 +193,7 @@ phbFigure("die-onion", (function () {
         "Table I of Woosley, Heger and Weaver (2002)", "start"));
 
       // the onion: the layers made so far, and the region that burns now
-      var cx = 468, cy = 238, top = m.say === "before" ? 0 : CORE[m.stage];
+      var cx = 450, cy = 238, top = m.say === "before" ? 0 : CORE[m.stage];
       out.push(tx("lab", cx, 118, vi ? "lõi lúc này" : "the core now"));
       out.push(tx("num", cx, 132, vi ? "không theo tỉ lệ" : "not to scale"));
       for (k = 0; k <= top; k++) {
@@ -205,7 +205,7 @@ phbFigure("die-onion", (function () {
         var ly = cy - 84 + 22 * k, rm = (RR[k] + RR[k + 1]) / 2, dy = ly - cy;
         var px = cx + Math.sqrt(Math.max(0, rm * rm - dy * dy));
         out.push(ln("muted", px, ly, cx + 108, ly), circ("dot", px, ly, 1.6));
-        out.push(tx("lab", cx + 112, ly + 4, LAYERS[k] + (k === 0 ? (vi ? " (lớp vỏ)" : " (envelope)") : ""), "start"));
+        out.push(tx("lab", cx + 112, ly + 4, LAYERS[k] + (k === 0 ? (vi ? " (lớp bao)" : " (envelope)") : ""), "start"));
       }
       if (burn) {
         if (rb >= 28) out.push(tx("lab a", cx, cy + 4, burn));   // the silicon core is too small for its label

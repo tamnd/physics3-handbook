@@ -25,7 +25,7 @@ title: Solutions
 1. $V = \frac{4}{3}\pi (\qty{8.7e6}{m})^3 = \qty{2.76e21}{m^3}$ and $M = \qty{1.19e30}{kg}$, so $\rho = \qty{4.3e8}{kg/m^3}$. Sirius B is about 6 times denser.
 2. First, at the density of Sirius B a gas at $\qty{1e7}{K}$ gives about two thousand times too little pressure. Second, no fusion replaces the heat that the star loses, so a pressure from heat would fall year by year.
 3. $R \propto M^{-1/3}$, so twice the mass gives $2^{-1/3} = 0.794$ times the radius. The heavier dwarf is 1.26 times smaller.
-4. For the same spacing, a nucleus has the same momentum as an electron, but it is far heavier. A carbon nucleus has about 22000 times the electron mass. So it moves that many times slower, and carries far less momentum through each square metre.
+4. The nuclei are fewer than the electrons, six or eight times fewer, so they sit farther apart, about $\qty{2e-12}{m}$ against $\qty{1.1e-12}{m}$ in Sirius B. Their momentum $\hbar/d$ is therefore smaller. They are also far heavier: a carbon nucleus has about 22\,000 times the electron mass. Even at the same spacing it would move 22\,000 times slower, and it carries far less momentum through each square metre.
 5. Near the speed of light the pressure goes as $n_\mathrm{e}^{4/3}$, so as $R^{-4}$, the same as the pressure that the weight needs. The balance then holds for one mass only, at any radius. A heavier star finds no radius where it is held up, so it collapses.
 :::
 
@@ -33,7 +33,7 @@ title: Solutions
 1. A carbon nucleus has three times the charge of a helium nucleus. At the same distance, two carbon nuclei repel each other 9 times as strongly as two helium nuclei. So they need more heat to come close.
 2. The core gets through its neon faster, in 0.73 years. Oxygen can last longer because the core holds more of it, made by burning helium and neon. Burning it also gives more energy for each kilogram.
 3. About 7.07 MeV for helium 4 and 7.68 MeV for carbon 12. The 12 nucleons gain $12 \times (7.68 - 7.07) = \qty{7.3}{MeV}$, close to the $\qty{7.27}{MeV}$ from the masses.
-4. From the start of carbon burning to the end, the luminosity and the radius hardly change. The surface looks the same whether the core has a hundred thousand years left or a week.
+4. From the start of carbon burning to the collapse, about two thousand years, the luminosity and the radius hardly change. So the light looks the same whether the core has two thousand years left or a week. The pulsations tell more: models of them say that Betelgeuse still burns helium, with more than 100\,000 years left.
 5. The strong light of the star pushed it off the surface as a wind, into space.
 :::
 
@@ -80,7 +80,7 @@ title: Solutions
 :::
 
 ::: answer exr:die-wd-scaling
-(c) About $\qty{9.4e8}{kg/m^3}$ and $\qty{6700}{km}$, about a quarter below the measured radii. The electrons of Sirius B move near the speed of light, so Sirius B is smaller than the rule gives.
+(c) About $\qty{9.4e8}{kg/m^3}$ and $\qty{6700}{km}$, about a quarter below the measured radii. The electrons of Sirius B move at about a third of the speed of light, too fast for the rule, so Sirius B is smaller than the rule gives.
 :::
 
 ::: solution exr:die-wd-scaling

@@ -44,17 +44,17 @@ ALT = ("Two plots against the age of a model star of one solar mass, from 0 to 1
 
 @figure("a1-09-core-history", size=(FULL, 2.2), aspect="auto", alt=ALT)
 def core_history(c):
-    fa = ph.Frame(c, (0.0, 12.0), (0.0, 0.8), box=(0, 0, 3.6, 2.4))
+    fa = ph.Frame(c, (0.0, 12.0), (0.0, 0.8), box=(0, 0, 3.2, 2.4))
     fa.axes(r"t\ (\mathrm{Gyr})", r"X_\mathrm{c}", xticks=[0, 2, 4, 6, 8, 10, 12], yticks=[0, 0.2, 0.4, 0.6, 0.8],
             grid=False, over=(0.2, 0.15))
     fa.curve((AGE, XC), color="accent", width=style.CURVE)
     c.path([fa(OUT, 0), fa(OUT, 0.8)], color="ink", width=style.CTRL, dash="dashed")
     fa.point(NOW, float(np.interp(NOW, AGE, XC)), color="ink")
-    c.text(fa(NOW, float(np.interp(NOW, AGE, XC))), "Sun today", pos="right", gap=4)
+    c.text(fa(NOW, float(np.interp(NOW, AGE, XC))), "Sun today", pos="below left", gap=4)
     c.text(fa(OUT, 0.72), "hydrogen gone", pos="left", gap=3)
     c.text(fa(0, 0.8) + (-0.2, 0.55), "(a)", pos="right", gap=0)
 
-    fb = ph.Frame(c, (0.0, 12.0), (-0.5, 3.5), box=(4.9, 0, 8.5, 2.4))
+    fb = ph.Frame(c, (0.0, 12.0), (-0.5, 3.5), box=(5.4, 0, 8.6, 2.4))
     fb.axes(r"t\ (\mathrm{Gyr})", r"L / L_\odot", xticks=[0, 2, 4, 6, 8, 10, 12], yticks=[0, 1, 2, 3],
             yticklabels=["1", "10", "100", "1000"], grid=False, over=(0.2, 0.15))
     fb.curve((AGE, LL), color="accent", width=style.CURVE)

@@ -49,7 +49,7 @@ A core of helium makes no energy, because helium needs a far higher temperature 
 
 ## The star swells
 
-While the core shrinks, the outer layers do the opposite. The shell burns faster as the core under it grows heavier and hotter, and the luminosity rises. The envelope above it swells to hundreds of times its size, and its surface cools. In the model the star at the top of this climb has $R = 173\,R_\odot$, $L = 2400\,L_\odot$ and $T_\mathrm{eff} = \qty{3070}{K}$.
+While the core shrinks, the outer layers do the opposite. The shell burns faster as the core under it grows heavier and hotter, and the luminosity rises. The envelope above it swells to more than a hundred times its size, and its surface cools. In the model the star at the top of this climb has $R = 173\,R_\odot$, $L = 2400\,L_\odot$ and $T_\mathrm{eff} = \qty{3070}{K}$.
 
 Why does the envelope swell while the core shrinks? Every model of a star does it, from the same equations, but there is no short argument that all astronomers accept. The energy from the shell must get out, and the layers above it arrange themselves into a large, cool envelope that carries it. Explanations differ on which step is the cause.
 
@@ -94,7 +94,7 @@ At the top of the red giant branch $a = \qty{1}{au} / 0.954 = \qty{1.05}{au}$. T
 This rule leaves out the tides. The swollen Sun raises a tide on the side that faces the Earth, and the tide pulls the Earth back and slows it. Schröder and Smith followed both effects in their own model of the Sun. They found that the Earth is probably swallowed near the top of the red giant branch [@schroder2008]. The answer depends on how fast the Sun loses mass, which is not well known, so the fate of the Earth is still open. Venus and Mercury will be swallowed in any case. The next section follows what is left of the Sun.
 
 ::: check chk:die-giants
-1. Why does the core of a star shrink when its hydrogen runs out, although it no longer makes energy?
+1. Why does the core of a star shrink when its hydrogen runs out?
 2. Where does the hydrogen burn in a red giant?
 3. A red giant has 40 times the radius of the Sun and a surface at $\qty{4000}{K}$. Estimate its luminosity in units of the Sun.
 4. Why does a rise in temperature make the burning run away in the core of a red giant, but not in the core of the Sun today?

@@ -1,7 +1,7 @@
 ---
 title: Các ngôi sao chết như thế nào
 source: content/A1-astronomy/09-how-stars-die/index.md
-source_hash: cee06735
+source_hash: ee66d959
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -22,7 +22,7 @@ Sau chương này, bạn có thể:
 
 - theo một ngôi sao như Mặt Trời từ dãy chính đến sao khổng lồ đỏ, tinh vân hành tinh và sao lùn trắng;
 - tính khối lượng riêng của sao lùn trắng, giải thích ở mức ước lượng vì sao nó không sụp đổ, và phát biểu giới hạn Chandrasekhar;
-- giải thích vì sao sao nặng đốt hết nhiên liệu này đến nhiên liệu khác, vì sao mỗi giai đoạn ngắn hơn giai đoạn trước, và vì sao chuỗi ấy dừng ở sắt;
+- giải thích vì sao sao nặng đốt hết nhiên liệu này đến nhiên liệu khác, vì sao các giai đoạn sau ngắn như vậy, và vì sao chuỗi ấy dừng ở sắt;
 - theo một sao nặng đến lúc lõi sụp đổ và thành siêu tân tinh, với các neutrino của SN 1987A làm bằng chứng;
 - tìm tốc độ quay chậm lại của sao xung Con Cua từ chu kì và tốc độ thay đổi của chu kì, cùng công suất nó mất đi;
 - tính bán kính Schwarzschild, và kể ra các bằng chứng về lỗ đen;

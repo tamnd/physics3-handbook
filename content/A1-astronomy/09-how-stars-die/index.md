@@ -18,7 +18,7 @@ After this chapter you can:
 
 - follow a star like the Sun from the main sequence to a red giant, a planetary nebula and a white dwarf;
 - compute the density of a white dwarf, explain at the level of an estimate why it does not collapse, and state the Chandrasekhar limit;
-- explain why a massive star burns one fuel after another, why each stage is shorter, and why the chain stops at iron;
+- explain why a massive star burns one fuel after another, why the later stages are so short, and why the chain stops at iron;
 - follow a massive star to the collapse of its core and a supernova, with the neutrinos of SN 1987A as evidence;
 - get the slowing of the Crab pulsar from its period and its rate of change, and the power it loses;
 - compute the Schwarzschild radius, and name the evidence for black holes;
@@ -26,7 +26,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-This chapter uses the luminosity of a star from its radius and temperature and the lifetime of the Sun. It also uses the rough pressure at the centre of a star and the rest energy. It also uses the escape speed of M1 and the HR diagram of Chapter 8. Try the questions. If an answer is wrong, read again the place named after the question.
+This chapter uses the luminosity of a star from its radius and temperature, and the lifetime of the Sun. It also uses the rough pressure at the centre of a star. From other chapters it takes the rest energy, the escape speed of M1 and the HR diagram of Chapter 8. Try the questions. If an answer is wrong, read again the place named after the question.
 
 ::: check chk:die-ready
 1. A star has twice the radius of the Sun and the same surface temperature. How many times as luminous is it? (@eq:str-luminosity-radius)

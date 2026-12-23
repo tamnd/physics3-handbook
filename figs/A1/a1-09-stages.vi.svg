@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.97pt" height="181.88pt" viewBox="0 0 375.97 181.88">
 <!-- figure a1-09-stages from figs/A1/a1-09-stages.py, function stages_fig; fig:die-stages -->
-<metadata id="m3-figure">{"name": "a1-09-stages", "source": "figs/A1/a1-09-stages.py", "function": "stages_fig", "labels": ["fig:die-stages"], "sha256": "2c1979fcd65d5ecf407633c1cede21ff5f1792872405c2e0411dd76fe8894da9", "sidecar": "5be784fea74fe4d8e02894b3e568a59b6b46c81d9e048e3d0a344d5218d24233", "alt": "Bars on a log axis of time from a quarter of a day to ten million years, two bars for each of six fuels, for stars of 15 and 25 solar masses. Hydrogen lasts about 11 and 7 million years, helium 2 and 0.8 million years, carbon 2000 and 500 years, neon about 0.7 and 0.9 years, oxygen 2.6 and 0.4 years, and silicon 18 days and less than one day."}</metadata>
+<metadata id="m3-figure">{"name": "a1-09-stages", "source": "figs/A1/a1-09-stages.py", "function": "stages_fig", "labels": ["fig:die-stages"], "sha256": "6db46beb9cf0e50c08d7c005a3ab544d44edd247fabbed548f37210ecd4ddc6b", "sidecar": "c8322f8af4ff51faa0eaf74ca397bc322b5e867d8f465c780ccc893d177dd745", "alt": "Bars on a log axis of time from a quarter of a day to ten million years, two bars for each of six fuels, for stars of 15 and 25 solar masses. Hydrogen lasts about 11 and 7 million years, helium 2 and 0.8 million years, carbon 2000 and 500 years, neon about 0.7 and 0.9 years, oxygen 2.6 and 0.4 years, and silicon 18 days and less than one day."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -156,21 +156,6 @@
 <use xlink:href="#glyph-0-1" x="226.955" y="175.912"/>
 <use xlink:href="#glyph-0-5" x="231.812" y="175.912"/>
 <use xlink:href="#glyph-0-6" x="235.907" y="175.912"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="297.303" y="176.055"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="303.71" y="176.055"/>
-<use xlink:href="#glyph-0-9" x="306.542" y="176.055"/>
-<use xlink:href="#glyph-0-10" x="309.875" y="176.055"/>
-<use xlink:href="#glyph-0-11" x="312.303" y="176.055"/>
-<use xlink:href="#glyph-0-12" x="316.308" y="176.055"/>
-</g>
-<g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="323.307" y="176.055"/>
-<use xlink:href="#glyph-0-5" x="328.163" y="176.055"/>
-<use xlink:href="#glyph-0-6" x="332.258" y="176.055"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="326.154" y="176.055"/>

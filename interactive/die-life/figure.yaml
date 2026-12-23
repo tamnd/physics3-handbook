@@ -71,7 +71,7 @@ say:
     vi: "Dãy chính, tuổi {age_vi}. Hiđrô cháy thành heli trong lõi, và sao chỉ đổi rất chậm: giai đoạn này kéo dài {seg_vi}, phần lớn cuộc đời của sao."
   rgb:
     en: "Red giant branch, age {age_en}. The core has run out of hydrogen and shrinks; hydrogen burns in a shell around it, and the envelope swells and cools. From the end of the main sequence to the tip of the branch takes {seg_en}."
-    vi: "Nhánh khổng lồ đỏ, tuổi {age_vi}. Lõi đã hết hiđrô và co lại; hiđrô cháy trong một lớp vỏ bao quanh lõi, còn lớp ngoài phồng to và nguội đi. Từ cuối dãy chính đến đỉnh nhánh mất {seg_vi}."
+    vi: "Nhánh khổng lồ đỏ, tuổi {age_vi}. Lõi đã hết hiđrô và co lại; hiđrô cháy trong một lớp vỏ bao quanh lõi, còn lớp bao phồng to và nguội đi. Từ cuối dãy chính đến đỉnh nhánh mất {seg_vi}."
   cross:
     en: "Age {age_en}. The core has run out of hydrogen; hydrogen burns in a shell around it, and the star swells and moves fast to the right, towards the cool side. This stretch takes only {seg_en}, so few stars are seen in it."
     vi: "Tuổi {age_vi}. Lõi đã hết hiđrô; hiđrô cháy trong một lớp vỏ bao quanh lõi, và sao phồng to, dịch nhanh sang phải, về phía lạnh. Chặng này chỉ mất {seg_vi}, nên ta ít nhìn thấy sao ở chặng này."
@@ -95,10 +95,10 @@ say:
     vi: "Đầu nhánh khổng lồ tiệm cận, tuổi {age_vi}. Lõi cacbon và ôxi đã hết heli; heli và hiđrô cháy trong hai lớp vỏ bao quanh lõi, và sao lại phồng to, đi lên và sang phải, trong {seg_vi}."
   tpagb:
     en: "Thermal pulses, age {age_en}. The helium shell burns in short bursts, and a slow, strong wind blows the envelope away: {mass_en} solar masses are left. This stage lasts {seg_en}."
-    vi: "Xung nhiệt, tuổi {age_vi}. Lớp vỏ heli cháy thành từng đợt ngắn, và một luồng gió chậm mà mạnh thổi bay lớp ngoài: nay còn {mass_vi} lần khối lượng Mặt Trời. Giai đoạn này kéo dài {seg_vi}."
+    vi: "Xung nhiệt, tuổi {age_vi}. Lớp vỏ heli cháy thành từng đợt ngắn, và một luồng gió chậm mà mạnh thổi bay lớp bao: nay còn {mass_vi} lần khối lượng Mặt Trời. Giai đoạn này kéo dài {seg_vi}."
   post:
     en: "Leaving the AGB, age {age_en}. The envelope is almost gone; the star shrinks and heats up fast, first at nearly the same luminosity, then it fades. The gas it has shed can glow as a planetary nebula. This takes {seg_en}."
-    vi: "Rời nhánh khổng lồ tiệm cận, tuổi {age_vi}. Lớp ngoài gần như đã hết; sao co lại và nóng lên rất nhanh, lúc đầu với độ trưng gần như không đổi, rồi mờ dần. Khí nó đã thổi ra có thể phát sáng thành một tinh vân hành tinh. Việc này mất {seg_vi}."
+    vi: "Rời nhánh khổng lồ tiệm cận, tuổi {age_vi}. Lớp bao gần như đã hết; sao co lại và nóng lên rất nhanh, lúc đầu với độ trưng gần như không đổi, rồi mờ dần. Khí nó đã thổi ra có thể phát sáng thành một tinh vân hành tinh. Việc này mất {seg_vi}."
   core:
     en: "Age {age_en}. The core has run out of helium; the core of carbon and oxygen shrinks and heats, while helium and hydrogen burn in shells around it, for {seg_en}."
     vi: "Tuổi {age_vi}. Lõi đã hết heli; lõi cacbon và ôxi co lại và nóng lên, còn heli và hiđrô cháy trong các lớp vỏ bao quanh, trong {seg_vi}."
@@ -106,8 +106,8 @@ say:
     en: "White dwarf, age {age_en}: the bare core of carbon and oxygen, {mass_en} solar masses in a ball of about {Re_en} times the radius of the Earth. Of its {m0} M⊙ at birth the star has lost {lost_en} M⊙; from here on it only cools."
     vi: "Sao lùn trắng, tuổi {age_vi}: lõi cacbon và ôxi trơ trọi, {mass_vi} lần khối lượng Mặt Trời trong một quả cầu có bán kính chừng {Re_vi} lần bán kính Trái Đất. Sao sinh ra với {m0} lần khối lượng Mặt Trời đã mất {lost_vi}; từ đây nó chỉ nguội dần."
   c-burn:
-    en: "Carbon ignites in the core, age {age_en}: the end of this track. The star, born with {m0} solar masses, has kept {mass_en}. Carbon, neon, oxygen and silicon now burn in turn, each faster than the last, and the core collapses within a few thousand years or less."
-    vi: "Cacbon bắt đầu cháy trong lõi, tuổi {age_vi}: hết đường tiến hóa này. Sao sinh ra với {m0} lần khối lượng Mặt Trời nay còn {mass_vi}. Cacbon, neon, ôxi rồi silic lần lượt cháy, chặng sau nhanh hơn chặng trước, và lõi sụp đổ trong vòng vài nghìn năm hoặc ít hơn."
+    en: "Carbon ignites in the core, age {age_en}: the end of this track. The star, born with {m0} solar masses, has kept {mass_en}. Carbon, neon, oxygen and silicon now burn in turn, and the core collapses within a few thousand years or less."
+    vi: "Cacbon bắt đầu cháy trong lõi, tuổi {age_vi}: hết đường tiến hóa này. Sao sinh ra với {m0} lần khối lượng Mặt Trời nay còn {mass_vi}. Cacbon, neon, ôxi rồi silic lần lượt cháy, và lõi sụp đổ trong vòng vài nghìn năm hoặc ít hơn."
 checks:
   # The start values: 1 M_sun at 4.57e9 yr, the Sun today in MIST (linear in age between EEP 354 and 355).
   - in: {}

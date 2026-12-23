@@ -12,7 +12,7 @@ Betelgeuse is not a giant like Arcturus. It is a red supergiant of 16.5 to 19 so
 
 ## One fuel after another
 
-A massive star begins as the Sun does. It burns hydrogen in its core, then helium. But its core is heavier than the Chandrasekhar limit. When the helium runs out, the core of carbon and oxygen does not settle as a white dwarf. It shrinks and heats until carbon nuclei fuse. Each new fuel needs a higher temperature, because heavier nuclei carry more charge and push each other apart more strongly. When the carbon runs out, the core shrinks and heats again, and neon burns, then oxygen, then silicon.
+A massive star begins as the Sun does. It burns hydrogen in its core, then helium. But its core is heavier than the Chandrasekhar limit. When the helium runs out, the core of carbon and oxygen does not settle as a white dwarf. It shrinks and heats until carbon nuclei fuse. Carbon needs a higher temperature than helium, because its nuclei carry more charge and push each other apart more strongly. When the carbon runs out, the core shrinks and heats again, and neon burns, then oxygen, then silicon. Neon burns before oxygen, although its nuclei carry more charge. Neon does not fuse with itself. In the hot core, gamma rays break some neon nuclei apart, and other neon nuclei capture the pieces, which are helium nuclei. Neon gives up a helium nucleus more easily than oxygen, so this starts below the temperature at which oxygen fuses. Silicon burns in the same way, in a still hotter core.
 
 @tbl:die-stages gives the stages of a star born with $15\,M_\odot$, from a model of Woosley, Heger and Weaver [@woosley2002].
 
@@ -27,15 +27,15 @@ A massive star begins as the Sun does. It burns hydrogen in its core, then heliu
 
 : The burning stages of a star of 15 solar masses, from the model in Table I of @woosley2002. For each stage: the main products, the temperature and density at the centre, and how long it lasts. {#tbl:die-stages}
 
-Read down the last column. Hydrogen lasts eleven million years. Silicon, the last fuel, lasts eighteen days. @fig:die-stages draws these times on a log scale, for this star and for one of $25\,M_\odot$, which runs through its silicon in less than a day.
+Read down the last column. Hydrogen lasts eleven million years. Silicon, the last fuel, lasts eighteen days. Only oxygen lasts longer than the stage before it, 2.6 years against 0.73 years for neon. @fig:die-stages draws these times on a log scale, for this star and for one of $25\,M_\odot$, which runs through its silicon in less than a day.
 
 ::: figure fig:die-stages {fig=a1-09-stages width=1 interactive=die-onion}
-The time that each burning stage lasts in stars of 15 and 25 solar masses, on a log scale from six hours to more than ten million years, from Table I of @woosley2002. Each fuel lasts far less than the one before it. In the moving version you choose the star and run the clock through its stages.
+The time that each burning stage lasts in stars of 15 and 25 solar masses, on a log scale from six hours to more than ten million years, from Table I of @woosley2002. The stages shrink from millions of years down to days. Only in the star of 15 solar masses does one stage, oxygen, outlast the one before it. In the moving version you choose the star and run the clock through its stages.
 :::
 
-## Why the stages get shorter
+## Why the later stages are short
 
-Three things shorten each stage. The first is the fuel. Each step gives less energy for each kilogram than the one before, and @ex:die-fuel-energy puts numbers on it.
+Three things make the later stages short. The first is the fuel. Helium and all the later fuels give about ten times less energy for each kilogram than hydrogen, or less still. @ex:die-fuel-energy puts numbers on it.
 
 ::: example ex:die-fuel-energy (The energy of hydrogen and of helium)
 When hydrogen fuses to helium, 0.7 percent of the mass turns into energy (@eq:str-mass-defect). When three helium nuclei fuse into one of carbon, the mass falls from $3 \times \qty{4.0026}{u} = \qty{12.0078}{u}$ to $\qty{12.0000}{u}$. Find the fraction of the mass that turns into energy, and the energy from $\qty{1}{kg}$ of each fuel.
@@ -45,7 +45,7 @@ For helium the fraction is $\qty{0.0078}{u} / \qty{12.0078}{u} = 6.5 \times 10^{
 
 The second is the power. The star grows brighter as it ages. In the model it shines with $28\,000\,L_\odot$ while it burns hydrogen, $41\,000\,L_\odot$ while it burns helium and about $85\,000\,L_\odot$ after that [@woosley2002]. The third, from carbon burning on, is the neutrino. The core is so hot that it makes pairs of neutrinos, which leave the star at once and carry energy away. This loss grows about as the ninth power of the temperature, and it hurries each later stage [@woosley2002].
 
-All this happens in the core, and the outer layers hardly notice. In the model the luminosity stays near $85\,000\,L_\odot$ and the radius near $800\,R_\odot$ from the start of carbon burning to the end [@woosley2002]. So nobody can tell from outside whether Betelgeuse has a hundred thousand years left or a week. Its dimming of 2020 told us about its dust, not about its core.
+All this happens in the core, and the outer layers hardly notice. In the model the luminosity stays near $85\,000\,L_\odot$ and the radius near $800\,R_\odot$ from the start of carbon burning to the collapse, about two thousand years [@woosley2002]. So from its light alone we could not tell whether Betelgeuse has two thousand years left or a week. Its pulsations tell more. Models of them say that it still burns helium in its core, with more than 100\,000 years left [@joyce2020]. Its dimming of 2020 told us about its dust, not about its core.
 
 ## The onion
 
@@ -87,6 +87,6 @@ $1400\,R_\odot = 1400 \times \qty{6.957e8}{m} = \qty{9.74e11}{m}$. In astronomic
 1. Why does carbon burn only at a higher temperature than helium?
 2. A star burns neon for 0.73 years and oxygen for 2.6 years (@tbl:die-stages). In which stage does the core get through its fuel faster, and why might oxygen last longer although it comes later?
 3. From @fig:die-binding, read $B/A$ for helium 4 and for carbon 12. How much energy, in MeV, do three helium nuclei give when they fuse into carbon?
-4. Why can we not tell from the light of Betelgeuse how long it has left?
+4. Why can the light of Betelgeuse not tell us whether it has two thousand years left or a week? What tells us more?
 5. A star of $25\,M_\odot$ ends with half its mass. Where did the other half go?
 :::

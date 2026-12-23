@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/09-how-stars-die/notes.md
-source_hash: 01aeeee6
+source_hash: 6fe71494
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Chandrasekhar thêm giới hạn tốc độ của electron và tìm ra khối l
 
 ## Ứng dụng ngày nay
 
-Các quỹ đạo tiến hóa ở @fig:die-track-sun và @fig:die-tracks-massive lấy từ MIST, thư viện công khai gồm mô hình của các ngôi sao với nhiều khối lượng và thành phần khác nhau [@choi2016; @dotter2016]. Các nhà thiên văn khớp những quỹ đạo này với các cụm sao để tìm tuổi của cụm, và với từng ngôi sao như Arcturus [@ramirez2011].
+Các đường tiến hóa ở @fig:die-track-sun và @fig:die-tracks-massive lấy từ MIST, thư viện công khai gồm mô hình của các ngôi sao với nhiều khối lượng và thành phần khác nhau [@choi2016; @dotter2016]. Các nhà thiên văn khớp những đường tiến hóa này với các cụm sao để tìm tuổi của cụm, và với từng ngôi sao như Arcturus [@ramirez2011].
 
 Khối lượng và bán kính của sao lùn trắng là phép thử cho lí thuyết vật chất suy biến. Bond và cộng sự đo Sirius B bằng Kính viễn vọng Không gian Hubble và vị trí của cặp sao trong suốt một thế kỉ [@bond2017]. Parsons và cộng sự đo những sao lùn trắng che khuất sao đồng hành, khi đó thời gian của lần che khuất cho biết bán kính [@parsons2017].
 
@@ -37,7 +37,7 @@ Năng lượng liên kết ở @fig:die-binding lấy từ Bảng Đánh giá Kh
 - Các nhà thiên văn đồng ý rằng sao khổng lồ đỏ phồng ra, vì mọi mô hình đều cho thấy thế, nhưng họ bất đồng về lí do. Một kết quả tính được mà không giải thích được bằng lời thì đã được hiểu chưa?
 - Ước lượng bán kính sao lùn trắng nhỏ hơn thực tế bốn lần, còn ước lượng giới hạn Chandrasekhar nhỏ hơn ba lần. Mỗi ước lượng đúng ở điểm nào?
 - Bạn có gọi sao lùn trắng là một ngôi sao không? Nó không tạo ra năng lượng mà chỉ nguội dần.
-- Độ sáng của Betelgeuse không phân biệt được một tuần với một trăm nghìn năm, nhưng mô hình dao động của nó nói được nhiều hơn. Vì sao dao động có thể mang nhiều tin về lõi hơn?
+- Ánh sáng của Betelgeuse không phân biệt được một tuần với hai nghìn năm, nhưng mô hình dao động của nó nói được nhiều hơn. Vì sao dao động có thể mang nhiều tin về lõi hơn?
 - Nếu Mặt Trời nuốt Trái Đất thì việc đó xảy ra sau hàng tỉ năm nữa. Ta có nên bận tâm về một số phận xa đến thế?
 - Tinh vân hành tinh tồn tại vài chục nghìn năm, còn ngôi sao thì hàng tỉ năm. Làm sao các nhà thiên văn biết câu chuyện của một ngôi sao từ những ảnh chụp nhanh nhiều ngôi sao ở các giai đoạn khác nhau?
 - Eddington bác bỏ giới hạn của Chandrasekhar. Khi nào nhà khoa học nên tin một kết quả lạ từ phép tính?

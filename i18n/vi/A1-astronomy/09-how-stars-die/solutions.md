@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/09-how-stars-die/solutions.md
-source_hash: 25fa1f57
+source_hash: 5ef2b38e
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ reviewed_by: ""
 1. $V = \frac{4}{3}\pi (\qty{8.7e6}{m})^3 = \qty{2.76e21}{m^3}$ và $M = \qty{1.19e30}{kg}$, nên $\rho = \qty{4.3e8}{kg/m^3}$. Sirius B đặc hơn khoảng 6 lần.
 2. Thứ nhất, ở khối lượng riêng của Sirius B, chất khí ở $\qty{1e7}{K}$ cho áp suất thiếu khoảng hai nghìn lần. Thứ hai, không có nhiệt hạch bù lại phần nhiệt ngôi sao mất đi, nên áp suất do nhiệt sẽ giảm dần qua từng năm.
 3. $R \propto M^{-1/3}$, nên khối lượng gấp đôi cho bán kính bằng $2^{-1/3} = 0.794$ lần. Sao lùn nặng hơn nhỏ hơn 1,26 lần.
-4. Với cùng khoảng cách, hạt nhân có động lượng bằng electron nhưng nặng hơn nhiều. Hạt nhân cacbon nặng gấp khoảng 22 000 lần electron, nên chuyển động chậm hơn chừng ấy lần và mang qua mỗi mét vuông ít động lượng hơn nhiều.
+4. Hạt nhân ít hơn electron sáu hoặc tám lần, nên chúng nằm xa nhau hơn, khoảng $\qty{2e-12}{m}$ so với $\qty{1.1e-12}{m}$ trong Sirius B. Vì thế động lượng $\hbar/d$ của chúng nhỏ hơn. Chúng cũng nặng hơn nhiều: hạt nhân cacbon nặng gấp khoảng 22\,000 lần electron. Ngay cả ở cùng khoảng cách, nó cũng chuyển động chậm hơn 22\,000 lần và mang qua mỗi mét vuông ít động lượng hơn nhiều.
 5. Gần tốc độ ánh sáng, áp suất tỉ lệ với $n_\mathrm{e}^{4/3}$, tức với $R^{-4}$, giống áp suất mà sức nặng đòi hỏi. Khi đó sự cân bằng chỉ đúng với một khối lượng, ở mọi bán kính. Sao nặng hơn không tìm được bán kính nào để đứng vững, nên nó sụp đổ.
 :::
 
@@ -37,7 +37,7 @@ reviewed_by: ""
 1. Hạt nhân cacbon mang điện tích gấp ba hạt nhân heli. Ở cùng khoảng cách, hai hạt nhân cacbon đẩy nhau mạnh gấp 9 lần hai hạt nhân heli, nên cần nóng hơn mới đến gần nhau được.
 2. Lõi dùng hết neon nhanh hơn, trong 0,73 năm. Ôxi có thể kéo dài hơn vì lõi chứa nhiều ôxi hơn, do heli và neon cháy tạo ra, và vì đốt ôxi cho nhiều năng lượng hơn trên mỗi kilôgam.
 3. Khoảng 7,07 MeV với heli 4 và 7,68 MeV với cacbon 12. Mười hai nucleon thu được $12 \times (7.68 - 7.07) = \qty{7.3}{MeV}$, gần với $\qty{7.27}{MeV}$ tính từ khối lượng.
-4. Từ đầu đến cuối giai đoạn cháy cacbon, độ trưng và bán kính hầu như không đổi. Bề mặt trông vẫn thế, dù lõi còn một trăm nghìn năm hay chỉ còn một tuần.
+4. Từ lúc cacbon bắt đầu cháy đến khi lõi sụp đổ, khoảng hai nghìn năm, độ trưng và bán kính hầu như không đổi. Vì vậy ánh sáng trông vẫn thế, dù lõi còn hai nghìn năm hay chỉ còn một tuần. Dao động cho biết nhiều hơn: theo các mô hình dao động, Betelgeuse vẫn đốt heli, còn hơn 100\,000 năm nữa.
 5. Ánh sáng mạnh của ngôi sao đã đẩy nó khỏi bề mặt thành gió sao, bay vào không gian.
 :::
 
@@ -84,7 +84,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:die-wd-scaling
-(c) Khoảng $\qty{9.4e8}{kg/m^3}$ và $\qty{6700}{km}$, nhỏ hơn bán kính đo được khoảng một phần tư. Các electron trong Sirius B chuyển động gần tốc độ ánh sáng, nên Sirius B nhỏ hơn mức quy tắc cho.
+(c) Khoảng $\qty{9.4e8}{kg/m^3}$ và $\qty{6700}{km}$, nhỏ hơn bán kính đo được khoảng một phần tư. Các electron trong Sirius B chuyển động với khoảng một phần ba tốc độ ánh sáng, quá nhanh để quy tắc còn đúng, nên Sirius B nhỏ hơn mức quy tắc cho.
 :::
 
 ::: solution exr:die-wd-scaling

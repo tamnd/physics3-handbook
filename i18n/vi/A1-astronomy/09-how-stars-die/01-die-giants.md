@@ -1,7 +1,7 @@
 ---
 title: Rời dãy chính
 source: content/A1-astronomy/09-how-stars-die/01-die-giants.md
-source_hash: ce6467d7
+source_hash: 24f5430b
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Hãy ra ngoài cùng một người khác, đến một chỗ trống an toàn m
 
 ## Lõi hết hiđrô
 
-Mặt Trời đốt hiđrô thành heli trong lõi, như @sec:str-fusion đã chỉ ra, và @ex:str-lifetime cho nó khoảng mười tỉ năm. Chuyện gì xảy ra khi hiđrô trong lõi đã hết? Ở đây ta theo mô hình một ngôi sao một khối lượng Mặt Trời, lấy từ bộ quỹ đạo tiến hóa MIST [@choi2016; @dotter2016]. Mô hình giải cùng những phương trình như mô hình Mặt Trời ở @sec:str-interior, và cho chúng tiến dần theo thời gian.
+Mặt Trời đốt hiđrô thành heli trong lõi, như @sec:str-fusion đã chỉ ra, và @ex:str-lifetime cho nó khoảng mười tỉ năm. Chuyện gì xảy ra khi hiđrô trong lõi đã hết? Ở đây ta theo mô hình một ngôi sao một khối lượng Mặt Trời, lấy từ bộ đường tiến hóa MIST [@choi2016; @dotter2016]. Mô hình giải cùng những phương trình như mô hình Mặt Trời ở @sec:str-interior, và cho chúng tiến dần theo thời gian.
 
 @fig:die-core-history cho thấy lượng hiđrô ở tâm mô hình và độ trưng của nó theo tuổi. Hiđrô ở tâm giảm chậm và đều, còn độ trưng tăng chậm. Đến 7,9 tỉ năm, hiđrô chỉ còn dưới 1 phần trăm ở tâm, nên lõi gần như là heli tinh khiết. Hiđrô vẫn cháy trong một lớp dày quanh lõi này, và trong hai tỉ năm nữa ngôi sao thay đổi rất ít.
 
@@ -53,14 +53,14 @@ Lõi heli không tạo ra năng lượng, vì heli cần nhiệt độ cao hơn 
 
 ## Ngôi sao phồng lên
 
-Trong khi lõi co lại, các lớp ngoài làm điều ngược lại. Lõi bên dưới càng nặng và nóng thì lớp vỏ cháy càng nhanh, và độ trưng tăng lên. Lớp bao phía trên phồng ra gấp hàng trăm lần, và bề mặt của nó lạnh đi. Trong mô hình, ở đỉnh của đoạn leo này ngôi sao có $R = 173\,R_\odot$, $L = 2400\,L_\odot$ và $T_\mathrm{eff} = \qty{3070}{K}$.
+Trong khi lõi co lại, các lớp ngoài làm điều ngược lại. Lõi bên dưới càng nặng và nóng thì lớp vỏ cháy càng nhanh, và độ trưng tăng lên. Lớp bao phía trên phồng ra hơn một trăm lần, và bề mặt của nó lạnh đi. Trong mô hình, ở đỉnh của đoạn leo này ngôi sao có $R = 173\,R_\odot$, $L = 2400\,L_\odot$ và $T_\mathrm{eff} = \qty{3070}{K}$.
 
 Vì sao lớp bao phồng ra trong khi lõi co lại? Mô hình sao nào cũng cho kết quả đó, từ cùng những phương trình, nhưng chưa có một lập luận ngắn nào được mọi nhà thiên văn chấp nhận. Năng lượng từ lớp vỏ phải thoát ra ngoài, và các lớp phía trên tự sắp xếp thành một lớp bao lớn và lạnh để mang nó đi. Các cách giải thích khác nhau ở chỗ bước nào là nguyên nhân.
 
-@fig:die-track-sun vẽ cuộc đời ngôi sao trên biểu đồ HR của Chương 8. Quỹ đạo tiến hóa rời dãy chính sang phải khi ngôi sao phồng lên và lạnh đi, rồi leo lên khi nó sáng hơn. Đoạn leo này là nhánh khổng lồ đỏ.
+@fig:die-track-sun vẽ cuộc đời ngôi sao trên biểu đồ HR của Chương 8. Đường tiến hóa rời dãy chính sang phải khi ngôi sao phồng lên và lạnh đi, rồi leo lên khi nó sáng hơn. Đoạn leo này là nhánh khổng lồ đỏ.
 
 ::: figure fig:die-track-sun {fig=a1-09-track-sun width=1 interactive=die-life}
-Quỹ đạo tiến hóa của một ngôi sao một khối lượng Mặt Trời trên biểu đồ HR, theo mô hình MIST [@choi2016]: độ trưng trên thang log theo nhiệt độ bề mặt, phía nóng ở bên trái. Các giai đoạn được ghi tên: dãy chính, nhánh khổng lồ đỏ, chớp heli, giai đoạn đốt heli trong lõi, nhánh khổng lồ tiệm cận, và sao lùn trắng. Mặt Trời ngày nay và Arcturus được đánh dấu; Arcturus nằm bên trái quỹ đạo vì nó chứa ít nguyên tố nặng hơn mô hình [@ramirez2011]. Trong bản động, bạn chọn khối lượng và cho quỹ đạo chạy.
+Đường tiến hóa của một ngôi sao một khối lượng Mặt Trời trên biểu đồ HR, theo mô hình MIST [@choi2016]: độ trưng trên thang log theo nhiệt độ bề mặt, phía nóng ở bên trái. Các giai đoạn được ghi tên: dãy chính, nhánh khổng lồ đỏ, chớp heli, giai đoạn đốt heli trong lõi, nhánh khổng lồ tiệm cận, và sao lùn trắng. Mặt Trời ngày nay và Arcturus được đánh dấu; Arcturus nằm bên trái đường tiến hóa vì nó chứa ít nguyên tố nặng hơn mô hình [@ramirez2011]. Trong bản động, bạn chọn khối lượng và cho đường tiến hóa chạy.
 :::
 
 ## Heli cháy
@@ -98,7 +98,7 @@ $$ a = \frac{M_\odot}{M} \times \qty{1}{au} . $$
 Quy tắc này bỏ qua thủy triều. Mặt Trời phồng to tạo ra một ngấn triều ở phía hướng về Trái Đất, và ngấn triều kéo Trái Đất lùi lại, làm nó chậm đi. Schröder và Smith đã theo cả hai hiệu ứng trong mô hình Mặt Trời của riêng họ, và thấy rằng nhiều khả năng Trái Đất bị nuốt ngay gần đỉnh nhánh khổng lồ đỏ [@schroder2008]. Kết quả tùy vào tốc độ Mặt Trời mất khối lượng, điều chưa được biết rõ, nên số phận Trái Đất vẫn còn bỏ ngỏ. Sao Kim và Sao Thủy thì đằng nào cũng bị nuốt. Mục sau theo phần còn lại của Mặt Trời.
 
 ::: check chk:die-giants
-1. Vì sao lõi của một ngôi sao co lại khi hết hiđrô, dù nó không còn tạo ra năng lượng?
+1. Vì sao lõi của một ngôi sao co lại khi hết hiđrô?
 2. Trong sao khổng lồ đỏ, hiđrô cháy ở đâu?
 3. Một sao khổng lồ đỏ có bán kính gấp 40 lần Mặt Trời và bề mặt ở $\qty{4000}{K}$. Ước lượng độ trưng của nó theo đơn vị của Mặt Trời.
 4. Vì sao nhiệt độ tăng làm sự cháy mất kiểm soát trong lõi sao khổng lồ đỏ, nhưng không như thế trong lõi Mặt Trời ngày nay?

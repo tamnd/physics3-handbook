@@ -1,12 +1,12 @@
 ---
 title: Sao lùn trắng
 source: content/A1-astronomy/09-how-stars-die/02-die-white-dwarfs.md
-source_hash: 613bf3f1
+source_hash: 7edd3d14
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Cuối @sec:die-giants, sao khổng lồ đỏ đã ném bỏ các lớp ngoài, chỉ còn lại một lõi nhỏ và nóng. @fig:die-ring cho thấy cảnh đó nhìn từ bên ngoài. Một vành khí phát sáng bao quanh một ngôi sao xanh mờ, là lõi của sao khổng lồ cũ. Trong vài nghìn năm nữa vành khí sẽ mờ đi, chỉ còn lại ngôi sao. Ngôi sao này là gì, và cái gì giữ nó đứng vững khi phản ứng nhiệt hạch đã ngừng?
+Cuối @sec:die-giants, sao khổng lồ đỏ đã ném bỏ các lớp ngoài, chỉ còn lại một lõi nhỏ và nóng. @fig:die-ring cho thấy cảnh đó nhìn từ bên ngoài. Một vành khí phát sáng bao quanh một ngôi sao xanh mờ, là lõi của sao khổng lồ cũ. Trong vài chục nghìn năm nữa vành khí sẽ mờ đi, chỉ còn lại ngôi sao. Ngôi sao này là gì, và cái gì giữ nó đứng vững khi phản ứng nhiệt hạch đã ngừng?
 
 ::: figure fig:die-ring {fig=a1-09-ring width=0.8}
 Tinh vân Chiếc Nhẫn (M57) trong vùng hồng ngoại, do camera NIRCam của Kính viễn vọng Không gian James Webb chụp [@esawebb2023ring]. Vòng tròn nhỏ ở tâm đánh dấu sao lùn trắng, lõi trần của ngôi sao đã tạo ra tinh vân. Vành sáng là khí mà ngôi sao đã ném ra; ánh sáng tử ngoại của sao lùn nóng làm nó phát sáng. Vành có kích thước 88 nhân 60 giây cung [@odell2013a]. Thị sai Gaia của ngôi sao ở tâm, 1,27 phần nghìn giây cung [@vallenari2023], cho khoảng cách 790 parsec, nên vành rộng 1,1 nhân 0,75 năm ánh sáng. Ảnh: ESA/Webb, NASA, CSA, M. Barlow, N. Cox, R. Wesson (CC BY 4.0), vẽ lại thành ảnh âm bản từ một bản sao xám cỡ nhỏ, nên chỗ khí sáng nhất là chỗ tối nhất.
@@ -36,7 +36,7 @@ $$ \rho = \frac{M}{V} = \frac{\qty{2.024e30}{kg}}{\qty{7.49e20}{m^3}} = \qty{2.7
 Con số này gấp 2,7 triệu lần khối lượng riêng của nước. Một thìa cà phê chứa $\qty{2.70e9}{kg/m^3} \times \qty{5e-6}{m^3} = \qty{1.35e4}{kg}$, bằng khối lượng một xe tải chở đầy hàng.
 :::
 
-Khối lượng riêng của Mặt Trời ở @ex:str-density là $\qty{1410}{kg/m^3}$, nên Sirius B đặc hơn Mặt Trời hai triệu lần. Các nguyên tử của nó không thể còn nguyên vẹn. Một nguyên tử rộng khoảng $\qty{1e-10}{m}$, còn ở khối lượng riêng này các hạt nhân chỉ cách nhau khoảng $\qty{1e-12}{m}$. Electron không còn thuộc về một hạt nhân nào. Chúng tạo thành một biển electron lấp đầy cả ngôi sao.
+Khối lượng riêng của Mặt Trời ở @ex:str-density là $\qty{1410}{kg/m^3}$, nên Sirius B đặc hơn Mặt Trời hai triệu lần. Các nguyên tử của nó không thể còn nguyên vẹn. Một nguyên tử rộng khoảng $\qty{1e-10}{m}$, còn ở khối lượng riêng này các hạt nhân chỉ cách nhau khoảng $\qty{2e-12}{m}$. Electron không còn thuộc về một hạt nhân nào. Chúng tạo thành một biển electron lấp đầy cả ngôi sao.
 
 ## Cái gì giữ nó đứng vững
 
@@ -119,6 +119,6 @@ Hai trăm triệu năm là ngắn so với tuổi của Mặt Trời. Nhưng sao
 1. Một sao lùn trắng có khối lượng $0.6\,M_\odot$ và bán kính $\qty{8700}{km}$. Tìm khối lượng riêng trung bình của nó, và so với Sirius B.
 2. Vì sao nhiệt không thể giữ sao lùn trắng đứng vững lâu dài? Nêu hai lí do.
 3. Theo @eq:die-wd-radius, sao lùn trắng $1.2\,M_\odot$ nhỏ hơn sao lùn $0.6\,M_\odot$ bao nhiêu lần?
-4. Trong @eq:die-degeneracy-pressure khối lượng electron nằm ở mẫu số. Vì sao các hạt nhân, có mật độ bằng một nửa mật độ electron, lại cho áp suất nhỏ hơn nhiều?
+4. Trong @eq:die-degeneracy-pressure khối lượng electron nằm ở mẫu số. Mỗi hạt nhân cacbon đi cùng 6 electron, mỗi hạt nhân ôxi đi cùng 8. Vì sao các hạt nhân cho áp suất nhỏ hơn electron nhiều?
 5. Vì sao bán kính bị triệt tiêu trong phép ước lượng giới hạn Chandrasekhar, và điều đó cho bạn biết gì?
 :::

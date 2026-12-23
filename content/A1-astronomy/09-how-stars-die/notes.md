@@ -33,7 +33,7 @@ The binding energies of @fig:die-binding come from the Atomic Mass Evaluation. T
 - Astronomers agree that a red giant swells, because every model does it, but they disagree on why. Is a result that you can compute but not explain in words understood?
 - The estimate of the radius of a white dwarf is four times too small, and the estimate of the Chandrasekhar limit three times too small. What did each get right?
 - Would you call a white dwarf a star? It makes no energy and only cools.
-- The brightness of Betelgeuse cannot tell a week from a hundred thousand years, but models of its pulsations can say more. Why might the pulsations carry more news of the core?
+- The light of Betelgeuse cannot tell a week from two thousand years, but models of its pulsations can say more. Why might the pulsations carry more news of the core?
 - If the Sun swallows the Earth, it will happen billions of years from now. Should we care about a fate so far away?
 - A planetary nebula lasts tens of thousands of years, and a star billions. How can astronomers learn the story of a star from snapshots of many stars at different stages?
 - Eddington rejected Chandrasekhar's limit. When should a scientist trust a strange result from a calculation?

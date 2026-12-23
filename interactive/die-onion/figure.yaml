@@ -50,7 +50,7 @@ readout:
   - key: lrho
     label:
       en: "Central density, log<sub>10</sub> of <var>ρ</var><sub>c</sub> in kg/m³"
-      vi: "Mật độ ở tâm, log<sub>10</sub> của <var>ρ</var><sub>c</sub> theo kg/m³"
+      vi: "Khối lượng riêng ở tâm, log<sub>10</sub> của <var>ρ</var><sub>c</sub> theo kg/m³"
     unit: ""
     digits: 2
   - key: L
@@ -68,19 +68,19 @@ readout:
 say:
   h:
     en: "Hydrogen burns to helium in the core, at {Tc_en} K and {rho_en} kg/m³ at the centre. This stage lasts {dur_en}, by far the longest. Time left until the end of silicon burning: {left_en}."
-    vi: "Hiđrô cháy thành heli trong lõi, ở tâm nhiệt độ {Tc_vi} K và mật độ {rho_vi} kg/m³. Giai đoạn này kéo dài {dur_vi}, lâu hơn hẳn các giai đoạn sau. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
+    vi: "Hiđrô cháy thành heli trong lõi, ở tâm nhiệt độ {Tc_vi} K và khối lượng riêng {rho_vi} kg/m³. Giai đoạn này kéo dài {dur_vi}, lâu hơn hẳn các giai đoạn sau. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
   he:
     en: "Helium burns to carbon and oxygen in the core, at {Tc_en} K and {rho_en} kg/m³; hydrogen burns in a shell around it, and the star swells into a supergiant. This stage lasts {dur_en}. Time left until the end of silicon burning: {left_en}."
     vi: "Heli cháy thành cacbon và ôxi trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³; hiđrô cháy trong một lớp vỏ bao quanh, và sao phồng thành sao siêu khổng lồ. Giai đoạn này kéo dài {dur_vi}. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
   c:
-    en: "Carbon burns to neon and magnesium in the core, at {Tc_en} K and {rho_en} kg/m³. From here on neutrinos carry off most of the energy, so each fuel is used up faster: this stage lasts {dur_en}. Time left until the end of silicon burning: {left_en}."
-    vi: "Cacbon cháy thành neon và magie trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³. Từ đây neutrino mang đi phần lớn năng lượng, nên mỗi nhiên liệu cạn nhanh hơn: giai đoạn này kéo dài {dur_vi}. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
+    en: "Carbon burns to neon and magnesium in the core, at {Tc_en} K and {rho_en} kg/m³. From here on neutrinos carry off most of the energy, so the later fuels are used up fast: this stage lasts {dur_en}. Time left until the end of silicon burning: {left_en}."
+    vi: "Cacbon cháy thành neon và magie trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³. Từ đây neutrino mang đi phần lớn năng lượng, nên các nhiên liệu sau cạn rất nhanh: giai đoạn này kéo dài {dur_vi}. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
   ne:
     en: "Neon breaks up into oxygen and magnesium in the core, at {Tc_en} K and {rho_en} kg/m³, in only {dur_en}. Time left until the end of silicon burning: {left_en}."
     vi: "Neon vỡ thành ôxi và magie trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³, chỉ trong {dur_vi}. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
   o:
     en: "Oxygen burns to silicon and sulphur in the core, at {Tc_en} K and {rho_en} kg/m³, for {dur_en}. Time left until the end of silicon burning: {left_en}."
-    vi: "Oxy cháy thành silic và lưu huỳnh trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³, trong {dur_vi}. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
+    vi: "Ôxi cháy thành silic và lưu huỳnh trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³, trong {dur_vi}. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
   si:
     en: "Silicon burns to iron in the core, at {Tc_en} K and {rho_en} kg/m³, in {dur_en}. Fusing iron gives no energy, so when the silicon is gone the core collapses. Time left until the end of silicon burning: {left_en}."
     vi: "Silic cháy thành sắt trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³, trong {dur_vi}. Tổng hợp sắt không sinh ra năng lượng, nên khi silic cạn, lõi sụp đổ. Thời gian còn lại đến khi silic cháy hết: {left_vi}."

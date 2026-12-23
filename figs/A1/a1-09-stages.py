@@ -37,10 +37,11 @@ def x(t: float) -> float:
 @figure("a1-09-stages", size=(FULL, 2.6), aspect="auto", alt=ALT)
 def stages_fig(c):
     c.path([(0, 0), (W + 0.25, 0)], color="ink", width=style.AXIS, arrow="->")
-    marks = [(DAY, "1 day"), (1.0, "1 yr"), (1e3, "1000 yr"), (1e6, "1 Myr"), (1e7, "10 Myr")]
+    marks = [(DAY, "1 day"), (1.0, "1 yr"), (1e3, "1000 yr"), (1e6, ""), (1e7, "10 Myr")]     # 1 Myr: a bare tick
     for t, lab in marks:
         c.tick((x(t), 0), (0, 1))
-        c.label((x(t), 0), rf"\text{{{lab}}}", pos="below", gap=2.6, tick=True)
+        if lab:
+            c.label((x(t), 0), rf"\text{{{lab}}}", pos="below", gap=2.6, tick=True)
     for j, (a, b) in enumerate(zip(S15, S25)):
         y = 3.3 - 0.55 * j
         for r, dy, col, k in ((a, 0.11, "series1", 0.35), (b, -0.11, "series2", 0.35)):

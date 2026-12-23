@@ -1,7 +1,7 @@
 ---
 title: Sao có khối lượng lớn
 source: content/A1-astronomy/09-how-stars-die/03-die-massive-stars.md
-source_hash: 93a4b254
+source_hash: 20700f57
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Betelgeuse không phải sao khổng lồ như Arcturus. Nó là một sao siêu
 
 ## Hết nhiên liệu này đến nhiên liệu khác
 
-Sao có khối lượng lớn khởi đầu giống Mặt Trời. Nó đốt hiđrô trong lõi, rồi đến heli. Nhưng lõi của nó nặng hơn giới hạn Chandrasekhar, nên khi heli cạn, lõi cacbon và ôxi không lắng xuống thành sao lùn trắng. Lõi co lại và nóng lên cho đến khi các hạt nhân cacbon nhiệt hạch với nhau. Mỗi nhiên liệu mới cần nhiệt độ cao hơn, vì hạt nhân nặng hơn mang điện tích lớn hơn và đẩy nhau mạnh hơn. Khi cacbon cạn, lõi lại co và nóng lên, và neon cháy, rồi đến ôxi, rồi silic.
+Sao có khối lượng lớn khởi đầu giống Mặt Trời. Nó đốt hiđrô trong lõi, rồi đến heli. Nhưng lõi của nó nặng hơn giới hạn Chandrasekhar, nên khi heli cạn, lõi cacbon và ôxi không lắng xuống thành sao lùn trắng. Lõi co lại và nóng lên cho đến khi các hạt nhân cacbon nhiệt hạch với nhau. Cacbon cần nhiệt độ cao hơn heli, vì hạt nhân cacbon mang điện tích lớn hơn và đẩy nhau mạnh hơn. Khi cacbon cạn, lõi lại co và nóng lên, và neon cháy, rồi đến ôxi, rồi silic. Neon cháy trước ôxi, dù hạt nhân neon mang điện tích lớn hơn. Neon không nhiệt hạch với chính nó. Trong lõi nóng, tia gamma làm vỡ một số hạt nhân neon, và các hạt nhân neon khác bắt lấy những mảnh vỡ, tức hạt nhân heli. Neon nhả hạt nhân heli dễ hơn ôxi, nên quá trình này bắt đầu ở nhiệt độ thấp hơn mức ôxi cần để nhiệt hạch. Silic cũng cháy theo cách đó, trong một lõi còn nóng hơn.
 
 @tbl:die-stages cho các giai đoạn của một ngôi sao sinh ra với $15\,M_\odot$, theo mô hình của Woosley, Heger và Weaver [@woosley2002].
 
@@ -31,15 +31,15 @@ Sao có khối lượng lớn khởi đầu giống Mặt Trời. Nó đốt hi�
 
 : Các giai đoạn cháy của ngôi sao 15 khối lượng Mặt Trời, theo mô hình trong Bảng I của @woosley2002: sản phẩm chính, nhiệt độ và khối lượng riêng ở tâm, và thời gian của giai đoạn. {#tbl:die-stages}
 
-Hãy đọc cột cuối từ trên xuống. Hiđrô kéo dài mười một triệu năm. Silic, nhiên liệu cuối cùng, kéo dài mười tám ngày. @fig:die-stages vẽ các khoảng thời gian này theo thang logarit, cho ngôi sao này và cho một sao $25\,M_\odot$, sao này đốt hết silic trong chưa đầy một ngày.
+Hãy đọc cột cuối từ trên xuống. Hiđrô kéo dài mười một triệu năm. Silic, nhiên liệu cuối cùng, kéo dài mười tám ngày. Chỉ ôxi kéo dài hơn giai đoạn trước nó: 2,6 năm, so với 0,73 năm của neon. @fig:die-stages vẽ các khoảng thời gian này theo thang logarit, cho ngôi sao này và cho một sao $25\,M_\odot$, sao này đốt hết silic trong chưa đầy một ngày.
 
 ::: figure fig:die-stages {fig=a1-09-stages width=1 interactive=die-onion}
-Thời gian của mỗi giai đoạn cháy trong các sao 15 và 25 khối lượng Mặt Trời, theo thang logarit từ sáu giờ đến hơn mười triệu năm, theo Bảng I của @woosley2002. Mỗi nhiên liệu kéo dài ngắn hơn nhiều so với nhiên liệu trước nó. Trong bản hình động, bạn chọn ngôi sao và cho đồng hồ chạy qua các giai đoạn của nó.
+Thời gian của mỗi giai đoạn cháy trong các sao 15 và 25 khối lượng Mặt Trời, theo thang logarit từ sáu giờ đến hơn mười triệu năm, theo Bảng I của @woosley2002. Các giai đoạn ngắn dần từ hàng triệu năm xuống còn vài ngày. Chỉ ở sao 15 khối lượng Mặt Trời mới có một giai đoạn, ôxi, kéo dài hơn giai đoạn trước nó. Trong bản hình động, bạn chọn ngôi sao và cho đồng hồ chạy qua các giai đoạn của nó.
 :::
 
-## Vì sao các giai đoạn ngắn dần
+## Vì sao các giai đoạn sau ngắn như vậy
 
-Có ba điều làm mỗi giai đoạn ngắn đi. Thứ nhất là nhiên liệu. Mỗi bước cho ít năng lượng trên mỗi kilôgam hơn bước trước, và @ex:die-fuel-energy tính con số cụ thể.
+Có ba điều làm các giai đoạn sau ngắn như vậy. Thứ nhất là nhiên liệu. Heli và mọi nhiên liệu sau nó cho năng lượng trên mỗi kilôgam ít hơn hiđrô khoảng mười lần, hoặc còn ít hơn nữa. @ex:die-fuel-energy tính con số cụ thể.
 
 ::: example ex:die-fuel-energy (Năng lượng của hiđrô và của heli)
 Khi hiđrô nhiệt hạch thành heli, 0,7 phần trăm khối lượng biến thành năng lượng (@eq:str-mass-defect). Khi ba hạt nhân heli nhiệt hạch thành một hạt nhân cacbon, khối lượng giảm từ $3 \times \qty{4.0026}{u} = \qty{12.0078}{u}$ xuống $\qty{12.0000}{u}$. Tìm phần khối lượng biến thành năng lượng, và năng lượng từ $\qty{1}{kg}$ mỗi loại nhiên liệu.
@@ -49,7 +49,7 @@ Với heli, phần đó là $\qty{0.0078}{u} / \qty{12.0078}{u} = 6.5 \times 10^
 
 Thứ hai là công suất. Ngôi sao sáng dần lên khi già đi: trong mô hình nó có độ trưng $28\,000\,L_\odot$ khi đốt hiđrô, $41\,000\,L_\odot$ khi đốt heli và khoảng $85\,000\,L_\odot$ sau đó [@woosley2002]. Thứ ba, từ lúc cacbon cháy trở đi, là neutrino. Lõi nóng đến mức nó tạo ra các cặp neutrino, chúng rời ngôi sao ngay lập tức và mang năng lượng đi. Sự mất mát này tăng gần theo lũy thừa bậc chín của nhiệt độ, và nó thúc mỗi giai đoạn sau nhanh hơn [@woosley2002].
 
-Mọi việc này xảy ra trong lõi, còn các lớp ngoài hầu như không hay biết. Trong mô hình, độ trưng giữ gần $85\,000\,L_\odot$ và bán kính gần $800\,R_\odot$ từ đầu đến cuối giai đoạn cháy cacbon [@woosley2002]. Vì vậy nhìn từ bên ngoài, không ai biết được Betelgeuse còn một trăm nghìn năm hay một tuần. Đợt mờ đi năm 2020 cho ta biết về bụi của nó, chứ không về lõi.
+Mọi việc này xảy ra trong lõi, còn các lớp ngoài hầu như không hay biết. Trong mô hình, độ trưng giữ gần $85\,000\,L_\odot$ và bán kính gần $800\,R_\odot$ từ lúc cacbon bắt đầu cháy đến khi lõi sụp đổ, khoảng hai nghìn năm [@woosley2002]. Vì vậy chỉ từ ánh sáng của Betelgeuse, ta không biết được nó còn hai nghìn năm hay một tuần. Dao động của nó cho biết nhiều hơn. Theo các mô hình dao động, nó vẫn đốt heli trong lõi, còn hơn 100\,000 năm nữa [@joyce2020]. Đợt mờ đi năm 2020 cho ta biết về bụi của nó, chứ không về lõi.
 
 ## Củ hành
 
@@ -78,7 +78,7 @@ Sao có khối lượng lớn mất nhiều khối lượng trước khi chết.
 @fig:die-tracks-massive theo các sao 15 và 25 khối lượng Mặt Trời trên biểu đồ HR. Chúng rời dãy chính và băng sang phải ở độ trưng gần như không đổi, rồi phình ra thành sao siêu khổng lồ đỏ.
 
 ::: figure fig:die-tracks-massive {fig=a1-09-tracks-massive width=1}
-Quỹ đạo tiến hóa của các sao 15 và 25 khối lượng Mặt Trời trên biểu đồ HR, theo các mô hình MIST [@choi2016]. Mỗi sao rời dãy chính, băng sang phải ở độ trưng gần như không đổi và phình ra thành sao siêu khổng lồ đỏ. Quỹ đạo 25 khối lượng Mặt Trời được trang web MIST nội suy giữa các quỹ đạo 24 và 26 khối lượng Mặt Trời. Cả hai quỹ đạo dừng ở chỗ cacbon bắt đầu cháy.
+Đường tiến hóa của các sao 15 và 25 khối lượng Mặt Trời trên biểu đồ HR, theo các mô hình MIST [@choi2016]. Mỗi sao rời dãy chính, băng sang phải ở độ trưng gần như không đổi và phình ra thành sao siêu khổng lồ đỏ. Đường tiến hóa 25 khối lượng Mặt Trời được trang web MIST nội suy giữa các đường 24 và 26 khối lượng Mặt Trời. Cả hai đường dừng ở chỗ cacbon bắt đầu cháy.
 :::
 
 ::: example ex:die-supergiant (Kích thước sao siêu khổng lồ đỏ)
@@ -91,6 +91,6 @@ $1400\,R_\odot = 1400 \times \qty{6.957e8}{m} = \qty{9.74e11}{m}$. Theo đơn v�
 1. Vì sao cacbon chỉ cháy ở nhiệt độ cao hơn heli?
 2. Một ngôi sao đốt neon trong 0,73 năm và ôxi trong 2,6 năm (@tbl:die-stages). Ở giai đoạn nào lõi dùng hết nhiên liệu nhanh hơn, và vì sao ôxi có thể kéo dài hơn dù đến sau?
 3. Từ @fig:die-binding, đọc $B/A$ của heli 4 và cacbon 12. Ba hạt nhân heli cho bao nhiêu năng lượng, tính bằng MeV, khi nhiệt hạch thành cacbon?
-4. Vì sao ta không thể biết từ ánh sáng của Betelgeuse nó còn sống được bao lâu?
+4. Vì sao ánh sáng của Betelgeuse không cho ta biết nó còn hai nghìn năm hay một tuần? Điều gì cho ta biết nhiều hơn?
 5. Một ngôi sao $25\,M_\odot$ kết thúc với một nửa khối lượng. Nửa kia đã đi đâu?
 :::

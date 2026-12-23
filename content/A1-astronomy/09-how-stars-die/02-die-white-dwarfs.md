@@ -2,7 +2,7 @@
 title: White dwarfs
 ---
 
-At the end of @sec:die-giants a red giant has thrown off its outer layers, and a small hot core is left. @fig:die-ring shows what that looks like from outside. A ring of glowing gas surrounds a faint blue star, the core of the old giant. In a few thousand years the ring will fade, and only the star will be left. What is this star, and what holds it up when its fusion has stopped?
+At the end of @sec:die-giants a red giant has thrown off its outer layers, and a small hot core is left. @fig:die-ring shows what that looks like from outside. A ring of glowing gas surrounds a faint blue star, the core of the old giant. In a few tens of thousands of years the ring will fade, and only the star will be left. What is this star, and what holds it up when its fusion has stopped?
 
 ::: figure fig:die-ring {fig=a1-09-ring width=0.8}
 The Ring Nebula (M57) in the infrared, by the NIRCam camera of the James Webb Space Telescope [@esawebb2023ring]. The small circle at the centre marks the white dwarf, the bare core of the star that made the nebula. The bright ring is gas that the star threw off; ultraviolet light from the hot dwarf makes it glow. The ring is 88 by 60 arcseconds [@odell2013a]. The Gaia parallax of the central star, 1.27 thousandths of an arcsecond [@vallenari2023], puts it 790 parsecs away, so the ring is 1.1 by 0.75 light-years. Image: ESA/Webb, NASA, CSA, M. Barlow, N. Cox, R. Wesson (CC BY 4.0), drawn here as a negative of a small grey copy, so that the brightest gas is darkest.
@@ -32,7 +32,7 @@ $$ \rho = \frac{M}{V} = \frac{\qty{2.024e30}{kg}}{\qty{7.49e20}{m^3}} = \qty{2.7
 That is 2.7 million times the density of water. A teaspoon holds $\qty{2.70e9}{kg/m^3} \times \qty{5e-6}{m^3} = \qty{1.35e4}{kg}$, the mass of a loaded lorry.
 :::
 
-The density of the Sun in @ex:str-density was $\qty{1410}{kg/m^3}$, so Sirius B is two million times denser than the Sun. Its atoms cannot be whole. An atom is about $\qty{1e-10}{m}$ across, and at this density the nuclei sit only about $\qty{1e-12}{m}$ apart. The electrons no longer belong to one nucleus. They form a sea that fills the whole star.
+The density of the Sun in @ex:str-density was $\qty{1410}{kg/m^3}$, so Sirius B is two million times denser than the Sun. Its atoms cannot be whole. An atom is about $\qty{1e-10}{m}$ across, and at this density the nuclei sit only about $\qty{2e-12}{m}$ apart. The electrons no longer belong to one nucleus. They form a sea that fills the whole star.
 
 ## What holds it up
 
@@ -115,6 +115,6 @@ Two hundred million years is short beside the age of the Sun. But a white dwarf 
 1. A white dwarf has the mass $0.6\,M_\odot$ and the radius $\qty{8700}{km}$. Find its mean density, and compare it with Sirius B.
 2. Why can heat not hold up a white dwarf for long? Give two reasons.
 3. By @eq:die-wd-radius, how much smaller is a white dwarf of $1.2\,M_\odot$ than one of $0.6\,M_\odot$?
-4. In @eq:die-degeneracy-pressure the electron mass appears in the denominator. Why do the nuclei, with the same number density as the electrons over two, give far less pressure?
+4. In @eq:die-degeneracy-pressure the electron mass appears in the denominator. A carbon nucleus goes with 6 electrons, an oxygen nucleus with 8. Why do the nuclei give far less pressure than the electrons?
 5. Why does the radius cancel in the estimate of the Chandrasekhar limit, and what does that tell you?
 :::
