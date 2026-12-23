@@ -6,13 +6,13 @@ Look into a kiln or a coal fire through a small hole. Inside, the walls and the 
 
 ## Light in a closed box
 
-Take a closed box with walls at the temperature $T$. The walls send out light and take it in, and after some time the light in the box and the walls are in equilibrium. This light is **cavity radiation**. In 1860 Gustav Kirchhoff showed from the second law of thermodynamics that its colour and its energy per unit volume depend only on $T$, not on the material or on the shape of the walls. If they did depend on the walls, two cavities at the same temperature, joined through a filter, could send energy from one to the other without work, and the second law forbids that. So cavity radiation is a property of light and temperature only, and a theory of light and heat must predict it.
+Take a closed box with walls at the temperature $T$. The walls send out light and take it in, and after some time the light in the box and the walls are in equilibrium. This light is **cavity radiation**. In 1860 Gustav Kirchhoff showed from the second law of thermodynamics that its colour and its energy per unit volume depend only on $T$. They do not depend on the material or on the shape of the walls. Suppose that they did. Then two cavities at the same temperature, joined through a filter, could send energy from one to the other without work. The second law forbids that. So cavity radiation is a property of light and temperature only, and a theory of light and heat must predict it.
 
 A small hole in the wall lets out a sample of the radiation without changing it much. The kiln of the opening paragraph is such a cavity, and @fig:cri-opening shows the light of hot bodies that are near to it.
 
 ## Standing waves in a box
 
-To apply equipartition, we count the ways the field in the box can move. The field in a closed box with conducting walls is a sum of standing waves, the normal modes of the box, as a string fixed at both ends is a sum of its harmonics (M2). @fig:cri-cavity-waves shows the first three modes along one edge of the box.
+To apply equipartition, we count the ways the field in the box can move. A string fixed at both ends vibrates as a sum of its harmonics (M2). In the same way, the field in a closed box with conducting walls is a sum of standing waves, the normal modes of the box. In @fig:cri-cavity-waves you see the first three modes along one edge of the box.
 
 ::: figure fig:cri-cavity-waves {fig=q1-01-cavity-waves width=0.8 alt="A box of width L drawn as two vertical walls. Between the walls three standing waves, one above the other: one half wavelength, two half wavelengths and three half wavelengths fit between the walls. Each wave is zero at both walls. Labels give n equals 1, 2 and 3."}
 The first three standing waves between two conducting walls a distance $L$ apart. The electric field along the walls is zero there, so a whole number $n$ of half wavelengths fits between them: $\lambda = 2L/n$.
@@ -29,7 +29,7 @@ with $n_x$, $n_y$, $n_z$ positive whole numbers. The frequency of the mode is $\
 ::: derivation der:cri-mode-count (Counting the modes)
 Draw each mode as a point $(k_x, k_y, k_z)$ in a space of wave vectors, @fig:cri-k-space. The points lie on a cubic lattice with spacing $\pi/L$ in the octant where all three components are positive. Each point takes up a volume $(\pi/L)^3$ of that space.
 
-The modes with a frequency below $\nu$ are the points inside the sphere of radius $K = 2\pi\nu/c$. When $K$ is much larger than $\pi/L$, their number is the volume of one eighth of the sphere divided by the volume per point, times 2 for the two polarizations:
+The modes with a frequency below $\nu$ are the points inside the sphere of radius $K = 2\pi\nu/c$. When $K$ is much larger than $\pi/L$, we can count them by volume. Their number is the volume of one eighth of the sphere divided by the volume per point, times 2 for the two polarizations:
 
 $$
 N(\nu) = 2 \times \frac{1}{8}\,\frac{4\pi K^3/3}{(\pi/L)^3} = \frac{VK^3}{3\pi^2} = \frac{8\pi V\nu^3}{3c^3},
@@ -42,7 +42,7 @@ g(\nu) = \frac{1}{V}\frac{\mathrm{d}N}{\mathrm{d}\nu} = \frac{8\pi\nu^2}{c^3}.
 $$ {#eq:cri-mode-density}
 :::
 
-The function $g(\nu)$ of @eq:cri-mode-density is the **density of modes**. It does not depend on $L$: a box twice as wide has eight times as many modes in each range of frequency, and eight times the volume. A box of any other shape gives the same $g(\nu)$ when it is large compared with the wavelength. The density grows as $\nu^2$, because the shell of the sphere of radius $K$ grows as $K^2$.
+The function $g(\nu)$ of @eq:cri-mode-density is the **density of modes**. It does not depend on $L$. A box twice as wide has eight times as many modes in each range of frequency, but also eight times the volume. A box of any other shape gives the same $g(\nu)$ when it is large compared with the wavelength. The density grows as $\nu^2$, because the shell of the sphere of radius $K$ grows as $K^2$.
 
 ::: figure fig:cri-k-space {fig=q1-01-k-space width=0.8 interactive=cavity-modes alt="The positive octant of the space of wave vectors, drawn as a square grid of points in the k x, k y plane with spacing pi over L. A quarter circle of radius K is drawn about the origin. The points inside the quarter circle are filled and those outside are open. A thin shell between K and K plus d K is shaded."}
 The modes of a cube as points of a lattice in the space of wave vectors, here the slice $k_z = \pi/L$. The modes with a frequency below $\nu$ lie inside the sphere of radius $K = 2\pi\nu/c$. The shaded shell holds the modes between $\nu$ and $\nu + \mathrm{d}\nu$, and its volume grows as $K^2$.
@@ -68,7 +68,7 @@ A box the size of a sugar cube has four hundred thousand million modes in a band
 
 ## The Rayleigh-Jeans law
 
-Each mode is a field that oscillates as a harmonic oscillator. Its energy has two quadratic terms, one in the electric field and one in the magnetic field, as the kinetic and the potential energy of a mass on a spring. If the radiation is in equilibrium with the walls, the equipartition theorem gives each mode a mean energy $2 \times \frac{1}{2}k_\mathrm{B}T = k_\mathrm{B}T$. Multiply by the density of modes, and the energy per unit volume, per unit frequency, is
+Each mode is a field that oscillates as a harmonic oscillator. Its energy has two quadratic terms, one in the electric field and one in the magnetic field. They play the parts of the kinetic and the potential energy of a mass on a spring. So the equipartition theorem gives each mode a mean energy $2 \times \frac{1}{2}k_\mathrm{B}T = k_\mathrm{B}T$, if the radiation is in equilibrium with the walls. Multiply by the density of modes, and the energy per unit volume, per unit frequency, is
 
 $$
 u_\nu = \frac{8\pi\nu^2}{c^3}\,k_\mathrm{B}T.
@@ -77,7 +77,7 @@ $$ {#eq:cri-rayleigh-jeans}
 This is the **Rayleigh-Jeans law**. Lord Rayleigh found its form in 1900 [@rayleigh1900], and James Jeans corrected its constant factor in 1905 [@jeans1905]. It follows from two results of classical physics with no free constant: the modes of Maxwell's equations and the equipartition theorem.
 
 ::: law law:cri-rayleigh-jeans (The Rayleigh-Jeans law) {evidence=xp:cri-firas lean="none: a classical prediction that holds only when the frequency is low enough; the volume compares it with data, and Planck's law replaces it in Chapter 3"}
-Classical physics predicts that cavity radiation in equilibrium at the temperature $T$ has the energy $u_\nu\,\mathrm{d}\nu = (8\pi\nu^2/c^3)\,k_\mathrm{B}T\,\mathrm{d}\nu$ per unit volume between the frequencies $\nu$ and $\nu + \mathrm{d}\nu$. Measurements agree with it only in the limit of low frequency, for radiation at $\qty{2.7}{K}$ below a few gigahertz. At higher frequencies the prediction is too large, and the error grows with the frequency.
+Take cavity radiation in equilibrium at the temperature $T$. Classical physics predicts that it has the energy $u_\nu\,\mathrm{d}\nu = (8\pi\nu^2/c^3)\,k_\mathrm{B}T\,\mathrm{d}\nu$ per unit volume between the frequencies $\nu$ and $\nu + \mathrm{d}\nu$. Measurements agree with it only in the limit of low frequency, for radiation at $\qty{2.7}{K}$ below a few gigahertz. At higher frequencies the prediction is too large, and the error grows with the frequency.
 :::
 
 Light that comes out of a small hole carries the energy density $u_\nu$ with the speed $c$, spread over all directions. Chapter 3 shows that the power per unit area of the hole, per unit frequency, per unit solid angle, is $B_\nu = cu_\nu/(4\pi)$. For the Rayleigh-Jeans law
@@ -91,7 +91,7 @@ $$ {#eq:cri-rj-radiance}
 The best measured cavity radiation is not in a kiln. The whole universe is filled with radiation left from a time when it was hot and dense, the cosmic microwave background. The instrument FIRAS on the satellite COBE measured its spectrum from 1989 to 1990 against a cavity of known temperature on board.
 
 ::: experiment xp:cri-firas (The spectrum of the cosmic microwave background)
-FIRAS measured the brightness $B_\nu$ of the sky at 43 frequencies from $\qty{68}{GHz}$ to $\qty{640}{GHz}$, with the light of our galaxy taken away [@fixsen1996]. The measurement fits cavity radiation at one temperature, $T = \qty{2.72548(57)}{K}$ [@fixsen2009], so well that the departures are less than 50 parts per million of the peak brightness [@fixsen1996]. The file `data/Q1/cobe-firas/extract/firas-monopole.csv` lists the frequency as a wave number $1/\lambda$ in $\mathrm{cm^{-1}}$, so $\nu = c/\lambda$, and $B_\nu$ in $\mathrm{MJy/sr}$, where $1\ \mathrm{MJy} = \qty{1e-20}{W/(m^2 Hz)}$.
+FIRAS measured the brightness $B_\nu$ of the sky at 43 frequencies from $\qty{68}{GHz}$ to $\qty{640}{GHz}$, with the light of our galaxy taken away [@fixsen1996]. The measurement fits cavity radiation at one temperature, $T = \qty{2.72548(57)}{K}$ [@fixsen2009]. The fit is so good that the departures are less than 50 parts per million of the peak brightness [@fixsen1996]. The file `data/Q1/cobe-firas/extract/firas-monopole.csv` lists the frequency as a wave number $1/\lambda$ in $\mathrm{cm^{-1}}$, so $\nu = c/\lambda$, and $B_\nu$ in $\mathrm{MJy/sr}$, where $1\ \mathrm{MJy} = \qty{1e-20}{W/(m^2 Hz)}$.
 :::
 
 @fig:cri-firas draws the Rayleigh-Jeans law at $\qty{2.725}{K}$ over the FIRAS points.
@@ -112,7 +112,7 @@ $$
 which is $388\ \mathrm{MJy/sr}$, 1.93 times the measured value. At the peak of the spectrum, $\qty{5.45}{cm^{-1}}$, the law gives 5.8 times the measured value, and at $\qty{9.98}{cm^{-1}}$ it gives 37 times.
 :::
 
-The ratio falls towards 1 as the frequency falls. Radio telescopes at lower frequencies, a few gigahertz, find the brightness of the background near the Rayleigh-Jeans law. The law is right in the limit of low frequency and wrong everywhere else, and the error has a clear direction: the modes of high frequency hold far less energy than $k_\mathrm{B}T$. That is the pattern of the hydrogen molecule in @fig:cri-hydrogen: a motion of high frequency at a low temperature does not take its share.
+The ratio falls towards 1 as the frequency falls. Radio telescopes at lower frequencies, a few gigahertz, find the brightness of the background near the Rayleigh-Jeans law. So the law is right in the limit of low frequency and wrong everywhere else. The error also has a clear direction: the modes of high frequency hold far less energy than $k_\mathrm{B}T$. That is the pattern of the hydrogen molecule in @fig:cri-hydrogen: a motion of high frequency at a low temperature does not take its share.
 
 ## The ultraviolet catastrophe
 
@@ -122,7 +122,7 @@ $$
 \frac{U}{V} = \int_0^\infty u_\nu\,\mathrm{d}\nu = \frac{8\pi k_\mathrm{B}T}{c^3}\int_0^\infty \nu^2\,\mathrm{d}\nu.
 $$ {#eq:cri-uv-catastrophe}
 
-The integral has no finite value. The box has modes of every frequency, without limit, and equipartition gives each one $k_\mathrm{B}T$. So the theory predicts that a cavity at any temperature holds an infinite energy, nearly all of it at high frequencies, in the ultraviolet and beyond. Paul Ehrenfest called this the **ultraviolet catastrophe** in 1911. The name is from the high frequencies where the energy goes; the fault is in every part of the spectrum, @fig:cri-catastrophe.
+The integral has no finite value. The box has modes of every frequency, without limit, and equipartition gives each one $k_\mathrm{B}T$. So the theory predicts that a cavity at any temperature holds an infinite energy. Nearly all of it is at high frequencies, in the ultraviolet and beyond. Paul Ehrenfest called this the **ultraviolet catastrophe** in 1911. The name is from the high frequencies where the energy goes; the fault is in every part of the spectrum, @fig:cri-catastrophe.
 
 ::: figure fig:cri-catastrophe {fig=q1-01-catastrophe width=0.8 alt="A plot of the energy per unit volume per unit wavelength in a cavity at 1500 K against the wavelength from 0 to 10 micrometres. The Rayleigh-Jeans curve, 8 pi k T over lambda to the fourth, rises without limit towards short wavelengths. A shaded area under it from 1 micrometre to 10 micrometres is labelled finite, and the region towards zero wavelength is labelled infinite area."}
 The Rayleigh-Jeans law per unit wavelength, $u_\lambda = 8\pi k_\mathrm{B}T/\lambda^4$, for a cavity at $\qty{1500}{K}$. The area under the curve from any wavelength $\lambda_0$ to infinity is finite, but it grows as $1/\lambda_0^3$, and the total is infinite.
