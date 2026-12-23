@@ -40,6 +40,12 @@ title: Solutions
 3. The other electron sits at the distance $2r$ on the far side of the nucleus. It pushes outward with a quarter of the pull of a charge $e$ at the distance $r$. So the net pull is that of $(2 - \frac{1}{4})e$. The charge $2e$ ignores this push, and $e$ would need the other electron between the nucleus and this one.
 :::
 
+::: answer chk:bhr-sun-and-flames
+1. Yes to both. At room temperature nearly every sodium atom sits in the ground level 3s. Both pairs of lines end on 3s, so both are resonance lines. At room temperature the vapour is thin, so a real cell is warmed to absorb strongly.
+2. With $n^* = 7 - 1.35 = 5.65$, @eq:bhr-quantum-defect gives $\qty{13.6054}{eV}/5.65^2 = \qty{0.4262}{eV}$. This matches the NIST value to all four figures.
+3. In the flame most strontium atoms join with OH into SrOH molecules. Their broad bands near $\qty{606}{nm}$ and $\qty{682}{nm}$ give the red, and few free atoms are left for the blue line.
+:::
+
 ## Problems
 
 ::: answer exr:bhr-hgamma
@@ -244,4 +250,60 @@ The first factor is $\qty{27.211}{eV}$, and $r_\mathrm{p}/a_0 = 1.590 \times 10^
 
 ::: solution exr:bhr-lithium-ring
 (a) As for helium, the other electron cancels a quarter of a charge $e$. Each electron feels $(3 - \frac{1}{4})e = 2.75e$. The ring has the energy $-2 \times 2.75^2 \times \qty{13.6057}{eV} = \qty{-205.79}{eV}$. (b) When one electron leaves, Li²⁺ remains in its ground state at $-9 \times \qty{13.6057}{eV} = \qty{-122.45}{eV}$. So the ring needs $\qty{83.33}{eV}$. (c) The two NIST energies add to $\qty{198.09}{eV}$, and the ring is bound 3.9 percent too strongly, against 5.5 percent for helium. The ionization energy of $\qty{83.33}{eV}$ is 10.2 percent above $\qty{75.64}{eV}$, against 18 percent for helium. The repulsion of the two electrons is a smaller part of the pull of a larger nucleus. So the error of the guess about it matters less.
+:::
+
+::: answer exr:bhr-na-uv-pair
+(a) $\qty{330.3319}{nm}$ and $\qty{330.3929}{nm}$, each $\qty{0.0950}{nm}$ longer than in air, so $n_\mathrm{air} = 1.000288$. (b) $1.3 \times 10^{-5}$.
+:::
+
+::: solution exr:bhr-na-uv-pair
+(a) The lines end on 3s at zero, so $\lambda_\mathrm{vac} = 1/(\qty{30272.58}{cm^{-1}}) = \qty{330.3319}{nm}$ and $1/(\qty{30266.99}{cm^{-1}}) = \qty{330.3929}{nm}$. Both exceed the air values by $\qty{0.0950}{nm}$. The index is $330.3319/330.2369 = 1.000288$, a little above the 1.000276 of H$\alpha$, because the index of air grows towards the ultraviolet (@eq:bhr-edlen). (b) The weighted means are $\qty{16967.63}{cm^{-1}}$ for 3p and $\qty{30270.72}{cm^{-1}}$ for 4p, so 4p lies $\qty{1.6494}{eV}$ above 3p. Both pairs have 6 states, and $k_\mathrm{B}T = \qty{0.1465}{eV}$, so $N_\mathrm{4p}/N_\mathrm{3p} = e^{-11.26} = 1.3 \times 10^{-5}$. Each photon at $\qty{330}{nm}$ needs an atom in 4p, and there are about $8 \times 10^4$ times fewer of them than in 3p. The glass of a lamp and the eye also stop most light at $\qty{330}{nm}$.
+:::
+
+::: answer exr:bhr-lithium-defects
+(a) $R_\mathrm{Li} = \qty{109728.74}{cm^{-1}}$. (b) For 2s, $n^* = 1.5885$ and $\delta = 0.411$; for 2p, $n^* = 1.9593$ and $\delta = 0.041$. (c) The defects are about a third and a twentieth of those of sodium.
+:::
+
+::: solution exr:bhr-lithium-defects
+(a) The core has the mass $\qty{7.016003}{u} - m_\mathrm{e} = \qty{7.015455}{u}$, so $m_\mathrm{e}/M = 7.8196 \times 10^{-5}$. @eq:bhr-rm gives $R_\mathrm{Li} = \qty{109737.316}{cm^{-1}}/1.0000782 = \qty{109728.74}{cm^{-1}}$, or $hcR_\mathrm{Li} = \qty{13.60463}{eV}$. (b) The binding energy of 2s is the ionization energy, so $n^* = \sqrt{13.60463/5.391715} = 1.5885$ and $\delta = 0.411$. The weighted mean of 2p is $\qty{14903.89}{cm^{-1}}$, or $\qty{1.84785}{eV}$, so 2p is bound by $\qty{3.54387}{eV}$. Then $n^* = 1.9593$ and $\delta = 0.041$. (c) Sodium has 1.373 for 3s and 0.883 for 3p. The core of lithium has only two electrons and is smaller. An s electron still dips into it and feels more of the charge $3e$, but a p electron hardly reaches it.
+:::
+
+::: answer exr:bhr-hotter-flame
+(a) $1.0 \times 10^{-5}$ at $\qty{1700}{K}$ and $5.6 \times 10^{-4}$ at $\qty{2500}{K}$. (b) About 57 times.
+:::
+
+::: solution exr:bhr-hotter-flame
+(a) At $\qty{1700}{K}$, $k_\mathrm{B}T = \qty{0.14649}{eV}$, and @eq:bhr-populations gives $3e^{-12.615} = 1.0 \times 10^{-5}$. At $\qty{2500}{K}$, $k_\mathrm{B}T = \qty{0.21543}{eV}$, and the share is $3e^{-8.578} = 5.6 \times 10^{-4}$. (b) Each photon of the red line comes from an atom in 2p, so the brightness grows as $N_\mathrm{2p}$. The ratio is $e^{4.037} = 57$. A small change of temperature changes the light a great deal, which is why flame photometers keep their flames steady.
+:::
+
+::: answer exr:bhr-balmer-stars
+(a) About $\qty{9200}{K}$. (b) In hotter stars most hydrogen atoms lose their electron, and fewer are left to absorb.
+:::
+
+::: solution exr:bhr-balmer-stars
+(a) We need $4e^{-x} = 10^{-5}$, so $x = \ln(4 \times 10^5) = 12.90$. With $\qty{10.20}{eV}$ for the step, $k_\mathrm{B}T = \qty{10.20}{eV}/12.90 = \qty{0.7908}{eV}$ and $T = \qty{9176}{K}$, about $\qty{9200}{K}$. (b) Between 5800 and $\qty{10000}{K}$ the share in $n = 2$ grows by a large factor, so the Balmer lines darken. Above about $\qty{10000}{K}$ collisions and light free the electron from most hydrogen atoms. The number of atoms in $n = 2$ then falls, and the lines grow weaker again. Volume A1 follows this in the spectral classes of stars.
+:::
+
+::: answer exr:bhr-lamp-width
+(a) $v = \qty{0.62}{km/s}$ and $\Delta\lambda_\mathrm{D} = \qty{0.0020}{nm}$. (b) About 295 times. (c) No: both are smaller than $\qty{1}{nm}$.
+:::
+
+::: solution exr:bhr-lamp-width
+(a) The mass of a sodium atom is $22.990 \times \qty{1.6605e-27}{kg} = \qty{3.8175e-26}{kg}$. So $v = \sqrt{2k_\mathrm{B}T/m_\mathrm{a}} = \qty{619}{m/s}$. @eq:bhr-doppler-width gives $\Delta\lambda_\mathrm{D} = 1.6651 \times (619/299792458) \times \qty{588.995}{nm} = \qty{0.0020}{nm}$. (b) The gap is $\qty{589.592}{nm} - \qty{588.995}{nm} = \qty{0.597}{nm}$, about 295 times the width. (c) The spectrometer shows each line with its own width of about $\qty{1}{nm}$. It cannot see a width of $\qty{0.002}{nm}$, and it shows the pair as one line.
+:::
+
+::: answer exr:bhr-lab-rydberg
+(a) $\qty{5973}{m^{-1}}$. (b) 1.3 standard deviations. The record lies about half a standard deviation from $R_\infty$ and three quarters from $R_\mathrm{H}$, which decides nothing. (c) About 2 standard deviations, not enough.
+:::
+
+::: solution exr:bhr-lab-rydberg
+(a) $R_\mathrm{H} = R_\infty/(1 + 1/1836.1527) = \qty{10967758}{m^{-1}}$, so $R_\infty - R_\mathrm{H} = \qty{5973}{m^{-1}}$, 5.4 parts in $10^4$. (b) $5973/4700 = 1.3$. The record gives $\qty{10971300}{m^{-1}}$, which lies $\qty{2400}{m^{-1}}$ below $R_\infty$ and $\qty{3500}{m^{-1}}$ above $R_\mathrm{H}$. Both differences are smaller than one standard deviation, so the record fits either constant. (c) Averaging $N$ photos shrinks the reading part, $\qty{0.22}{nm}/\sqrt{N}$, but every photo shares the calibration. The uncertainty cannot fall below the $\qty{0.17}{nm}$ of the fit, which is $\qty{0.17}{nm}/\qty{656.26}{nm} = 2.6 \times 10^{-4}$ of $R_\mathrm{H}$, or $\qty{2840}{m^{-1}}$. The difference is then $5973/2840 = 2.1$ standard deviations. A better calibration, with more lines in the red and several fits, is needed for a clear answer.
+:::
+
+::: answer exr:bhr-lab-d-pair
+(a) $\qty{0.1546}{nm/px}$. (b) 3.9 px. (c) $\qty{0.93}{nm}$; the blur must shrink below about 4 px.
+:::
+
+::: solution exr:bhr-lab-d-pair
+(a) With $x = 542\ \mathrm{px}$, $\mathrm{d}\lambda/\mathrm{d}X = b_1 + 2b_2x + 3b_3x^2 = 0.18513 - 0.02062 - 0.00988 = \qty{0.1546}{nm/px}$. (b) The pair is $\qty{0.597}{nm}$ apart, which is $0.597/0.1546 = 3.9$ px. (c) The blur is $6 \times 0.1546 = \qty{0.93}{nm}$, wider than the gap, so the two peaks merge into one. They show apart when the blur is narrower than about 3.9 px. A narrower slit, a grating with more lines per millimetre or a longer box would do it, at the cost of light.
 :::

@@ -107,3 +107,35 @@ A negative muon falls into the ground state of a lead atom, $Z = 82$. Neglect th
 ::: exercise exr:bhr-lithium-ring (A ring of two electrons in Li⁺) {level=2 kind=data}
 Repeat @ex:bhr-helium-ring for the ion Li⁺, two electrons around a nucleus with $Z = 3$ at rest. (a) Find the charge that each electron feels and the energy of the ring. (b) Find the energy needed to remove one electron. (c) NIST gives $\qty{75.6401}{eV}$ for the ionization energy of Li⁺ and $\qty{122.4544}{eV}$ for that of Li²⁺ [@kramida2026]. Compare as in the example. Does the ring do better for Li⁺ than for helium?
 :::
+
+## Lines in the Sun and in flames
+
+::: exercise exr:bhr-na-uv-pair (The ultraviolet pair of sodium) {level=1 kind=data}
+NIST puts the levels 4p of sodium at $\qty{30266.99}{cm^{-1}}$ and $\qty{30272.58}{cm^{-1}}$ above the ground level, and the two 3p levels at $\qty{16956.17}{cm^{-1}}$ and $\qty{16973.37}{cm^{-1}}$ [@kramida2026]. (a) Find the vacuum wavelengths of the two lines from 4p to 3s. NIST lists them in air at $\qty{330.2369}{nm}$ and $\qty{330.2979}{nm}$. What index of air do the differences give? (b) Find $N_\mathrm{4p}/N_\mathrm{3p}$ in a flame at $\qty{1700}{K}$, with the mean energy of each pair weighted by the numbers of states. Why does a salted flame show the D lines and hardly any light at $\qty{330}{nm}$?
+:::
+
+::: exercise exr:bhr-lithium-defects (The quantum defects of lithium) {level=2 kind=data}
+Lithium has three electrons, two of them in a core around the nucleus. Its ionization energy is $\qty{5.391715}{eV}$, and the red line at $\qty{670.8}{nm}$ ends on the ground level 2s. It starts on the level 2p, whose two parts lie $\qty{14903.66}{cm^{-1}}$ and $\qty{14904.00}{cm^{-1}}$ above 2s, with 2 and 4 states [@kramida2026]. (a) Find $R_\mathrm{Li}$ for lithium 7, with the atomic mass $\qty{7.016003}{u}$ [@wang2021]. (b) Find $n^*$ and $\delta$ for 2s and for 2p. (c) Compare with sodium in @tbl:bhr-sodium-defects. Why are the defects of lithium smaller?
+:::
+
+::: exercise exr:bhr-hotter-flame (A hotter flame) {level=1 kind=computation}
+The level 2p of lithium lies $\qty{1.848}{eV}$ above the ground level 2s and has 6 states against 2. (a) Find the share $N_\mathrm{2p}/N_\mathrm{2s}$ in a candle flame at $\qty{1700}{K}$ and in a gas burner at $\qty{2500}{K}$. (b) With the same number of lithium atoms, how many times brighter is the red line in the burner?
+:::
+
+::: exercise exr:bhr-balmer-stars (The hottest Balmer lines) {level=2 kind=computation}
+In @ex:bhr-who-absorbs, 5 hydrogen atoms in $10^9$ sit in $n = 2$ at $\qty{5772}{K}$. (a) At what temperature is $N_2/N_1 = 10^{-5}$? (b) The Balmer lines are darkest in stars near $\qty{10000}{K}$, not in the hottest stars. What happens to the hydrogen atoms of a much hotter star?
+:::
+
+::: exercise exr:bhr-lamp-width (The width of a sodium lamp) {level=1 kind=computation}
+A low-pressure sodium lamp of a street light holds its vapour at about $\qty{530}{K}$. (a) Find the typical speed $v$ of the sodium atoms and the Doppler width of D2 from @eq:bhr-doppler-width. (b) How many times larger is the gap between D1 and D2? (c) Can the phone spectrometer, with a resolution of about $\qty{1}{nm}$, see either of them?
+:::
+
+## Lab: sunlight and a salted candle
+
+::: exercise exr:bhr-lab-rydberg (Can the phone tell the two Rydberg constants apart?) {level=2 kind=data}
+(a) Find $R_\infty - R_\mathrm{H}$ from @eq:bhr-rm, with $R_\infty = \qty{10973731.568}{m^{-1}}$ and $m_\mathrm{p}/m_\mathrm{e} = 1836.1527$. (b) The sample record of @lab:bhr-sun-and-flame gives $R_\mathrm{H} = \qty{1.09713(47)e7}{m^{-1}}$. How many standard deviations of the record is the difference? Is the record closer to $R_\mathrm{H}$ or to $R_\infty$, and does that decide anything? (c) Of the uncertainty of $\qty{0.28}{nm}$ at H$\alpha$, $\qty{0.17}{nm}$ comes from the fit. Suppose that you average many photos of the Sun with one calibration. What is the best separation you can reach, in standard deviations?
+:::
+
+::: exercise exr:bhr-lab-d-pair (Why the D lines stay one) {level=1 kind=computation}
+In the sample record the D lines fall at $X = 2142\ \mathrm{px}$, with $X_\mathrm{c} = 1600\ \mathrm{px}$ and the coefficients of the cubic fit. (a) Find the slope $\mathrm{d}\lambda/\mathrm{d}X$ there. (b) How many pixels apart are D1 and D2? (c) The model camera blurs each line to a width of $6\ \mathrm{px}$ at half height. How wide is that in nanometres, and what must change for the two lines to show apart?
+:::

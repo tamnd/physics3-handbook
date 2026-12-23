@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/08-bohr-model/exercises.md
-source_hash: "6e540c63"
+source_hash: "52b588c7"
 translator: agent
 reviewed_by: ""
 ---
@@ -110,4 +110,36 @@ Một muon âm rơi vào trạng thái cơ bản của một nguyên tử chì, 
 
 ::: exercise exr:bhr-lithium-ring (Vòng hai electron trong Li⁺) {level=2 kind=data}
 Làm lại @ex:bhr-helium-ring cho ion Li⁺, gồm hai electron quanh một hạt nhân đứng yên có $Z = 3$. (a) Tìm điện tích mà mỗi electron cảm nhận và năng lượng của vòng. (b) Tìm năng lượng cần để bứt một electron. (c) NIST cho $\qty{75.6401}{eV}$ là năng lượng ion hoá của Li⁺ và $\qty{122.4544}{eV}$ là năng lượng ion hoá của Li²⁺ [@kramida2026]. So sánh như trong ví dụ. Với Li⁺, vòng có tốt hơn so với heli không?
+:::
+
+## Các vạch trong Mặt Trời và trong ngọn lửa
+
+::: exercise exr:bhr-na-uv-pair (Cặp vạch tử ngoại của natri) {level=1 kind=data}
+NIST đặt các mức 4p của natri cao hơn mức cơ bản $\qty{30266.99}{cm^{-1}}$ và $\qty{30272.58}{cm^{-1}}$, còn hai mức 3p ở $\qty{16956.17}{cm^{-1}}$ và $\qty{16973.37}{cm^{-1}}$ [@kramida2026]. (a) Tìm bước sóng trong chân không của hai vạch từ 4p xuống 3s. NIST liệt kê chúng trong không khí tại $\qty{330.2369}{nm}$ và $\qty{330.2979}{nm}$. Các hiệu số cho chiết suất của không khí bằng bao nhiêu? (b) Tìm $N_\mathrm{4p}/N_\mathrm{3p}$ trong ngọn lửa ở $\qty{1700}{K}$, lấy năng lượng trung bình của mỗi cặp mức có trọng số là số trạng thái. Vì sao ngọn lửa rắc muối cho thấy các vạch D mà hầu như không có ánh sáng ở $\qty{330}{nm}$?
+:::
+
+::: exercise exr:bhr-lithium-defects (Độ hụt lượng tử của liti) {level=2 kind=data}
+Liti có ba electron, hai trong số đó tạo thành lõi quanh hạt nhân. Năng lượng ion hoá của liti là $\qty{5.391715}{eV}$, và vạch đỏ tại $\qty{670.8}{nm}$ kết thúc ở mức cơ bản 2s. Vạch này bắt đầu từ mức 2p, có hai phần nằm trên 2s các khoảng $\qty{14903.66}{cm^{-1}}$ và $\qty{14904.00}{cm^{-1}}$, lần lượt với 2 và 4 trạng thái [@kramida2026]. (a) Tìm $R_\mathrm{Li}$ cho liti 7, với khối lượng nguyên tử $\qty{7.016003}{u}$ [@wang2021]. (b) Tìm $n^*$ và $\delta$ cho 2s và cho 2p. (c) So với natri trong @tbl:bhr-sodium-defects. Vì sao độ hụt của liti nhỏ hơn?
+:::
+
+::: exercise exr:bhr-hotter-flame (Ngọn lửa nóng hơn) {level=1 kind=computation}
+Mức 2p của liti nằm trên mức cơ bản 2s một khoảng $\qty{1.848}{eV}$ và có 6 trạng thái, so với 2 trạng thái của 2s. (a) Tìm tỉ lệ $N_\mathrm{2p}/N_\mathrm{2s}$ trong ngọn nến ở $\qty{1700}{K}$ và trong đèn khí ở $\qty{2500}{K}$. (b) Với cùng số nguyên tử liti, vạch đỏ trong đèn khí sáng gấp bao nhiêu lần?
+:::
+
+::: exercise exr:bhr-balmer-stars (Khi nào các vạch Balmer đậm nhất) {level=2 kind=computation}
+Trong @ex:bhr-who-absorbs, ở $\qty{5772}{K}$ có 5 trong $10^9$ nguyên tử hiđrô ở mức $n = 2$. (a) Ở nhiệt độ nào thì $N_2/N_1 = 10^{-5}$? (b) Các vạch Balmer tối nhất ở những ngôi sao gần $\qty{10000}{K}$, chứ không phải ở các sao nóng nhất. Điều gì xảy ra với các nguyên tử hiđrô của một ngôi sao nóng hơn nhiều?
+:::
+
+::: exercise exr:bhr-lamp-width (Bề rộng vạch của đèn natri) {level=1 kind=computation}
+Đèn natri áp suất thấp của đèn đường giữ hơi natri ở khoảng $\qty{530}{K}$. (a) Tìm tốc độ điển hình $v$ của các nguyên tử natri và bề rộng Doppler của D2 theo @eq:bhr-doppler-width. (b) Khoảng cách giữa D1 và D2 lớn hơn bề rộng ấy bao nhiêu lần? (c) Quang phổ kế điện thoại, với độ phân giải khoảng $\qty{1}{nm}$, có thấy được điều nào trong hai điều đó không?
+:::
+
+## Thực hành: ánh nắng và ngọn nến rắc muối
+
+::: exercise exr:bhr-lab-rydberg (Điện thoại có phân biệt được hai hằng số Rydberg không?) {level=2 kind=data}
+(a) Tìm $R_\infty - R_\mathrm{H}$ theo @eq:bhr-rm, với $R_\infty = \qty{10973731.568}{m^{-1}}$ và $m_\mathrm{p}/m_\mathrm{e} = 1836{,}1527$. (b) Bản ghi mẫu của @lab:bhr-sun-and-flame cho $R_\mathrm{H} = \qty{1.09713(47)e7}{m^{-1}}$. Hiệu số trên bằng bao nhiêu độ lệch chuẩn của bản ghi? Bản ghi gần $R_\mathrm{H}$ hay gần $R_\infty$ hơn, và điều đó có quyết định được gì không? (c) Trong độ bất định $\qty{0.28}{nm}$ tại H$\alpha$, phần do đường khớp là $\qty{0.17}{nm}$. Giả sử bạn lấy trung bình nhiều ảnh Mặt Trời với cùng một phép chuẩn hoá. Hai hằng số cách nhau tối đa bao nhiêu độ lệch chuẩn?
+:::
+
+::: exercise exr:bhr-lab-d-pair (Vì sao các vạch D vẫn là một) {level=1 kind=computation}
+Trong bản ghi mẫu, các vạch D rơi vào $X = 2142\ \mathrm{px}$, với $X_\mathrm{c} = 1600\ \mathrm{px}$ và các hệ số của đường khớp bậc ba. (a) Tìm độ dốc $\mathrm{d}\lambda/\mathrm{d}X$ tại đó. (b) D1 và D2 cách nhau bao nhiêu điểm ảnh? (c) Camera mô hình làm nhoè mỗi vạch thành bề rộng $6\ \mathrm{px}$ tại nửa chiều cao. Bề rộng ấy bằng bao nhiêu nanômét, và phải thay đổi gì để hai vạch hiện ra tách biệt?
 :::

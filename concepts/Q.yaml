@@ -629,6 +629,22 @@
     vi: nguyên lí tương ứng
   home: Q1/08-bohr-model/06-bhr-limits
   prerequisites: [bohr-model, classical-physics]
+- id: resonance-line
+  term:
+    en: resonance line
+    vi: vạch cộng hưởng
+  forms:
+    en: [resonance lines]
+  home: Q1/08-bohr-model/07-bhr-sun-and-flames
+  prerequisites: [ground-state, absorption-spectrum]
+- id: quantum-defect
+  term:
+    en: quantum defect
+    vi: độ hụt lượng tử
+  forms:
+    en: [quantum defects]
+  home: Q1/08-bohr-model/07-bhr-sun-and-flames
+  prerequisites: [energy-level, rydberg-formula]
 - id: mean-free-path
   term:
     en: mean free path
@@ -849,7 +865,8 @@
     vi: điều kiện chuẩn hoá
   home: Q1/13-schrodinger-equation/02-sch-born
   prerequisites: [wave-function, born-rule]
-- id: time-independent-schrodinger-equation
+- id: time-indeptar: i18n/vi/concepts/Q.yaml: Cannot stat: No such file or directory
+endent-schrodinger-equation
   term:
     en: time-independent Schrödinger equation
     vi: phương trình Schrödinger dừng
@@ -888,5 +905,4 @@
     en: free-electron model of dyes
     vi: mô hình electron tự do của chất màu
   home: Q1/13-schrodinger-equation/06-sch-nature
-  prerequisites: [particle-in-a-box]
-# Q2 Quantum Mechanics: its plan adds its concepts
+  prerequisites: [p
