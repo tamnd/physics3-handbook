@@ -21,7 +21,7 @@ H0 = 0.3
 H1 = -SI / SO * H0
 XE = SI + FE                            # the eyepiece
 XP = XE + thin_image(XE, FE)            # the exit pupil
-S_EYE = 0.17                            # drawing units per mm of the eye
+S_EYE = 0.185                           # drawing units per mm of the eye
 HALF_O, HALF_E = 1.5, 2.4
 
 ALT = ("A compound microscope, not to scale. A small upright object O stands a little to the left of the focal point "
@@ -48,7 +48,7 @@ def microscope(c):
     X_EYE = XP - IRIS_X * S_EYE             # the pupil of the eye at the exit pupil
     P = eye(c, x0=X_EYE, s=S_EYE)
     slope_e = -H1 / FE
-    for y in (1.2, 0.0, -1.2):
+    for y in (1.3, 0.0, -1.3):
         top = np.array([-SO, H0])
         q0 = np.array([0.0, y])
         q1 = np.array([XE, H1 + (XE - SI) * (H1 - y) / SI])

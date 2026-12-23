@@ -1,7 +1,7 @@
 ---
 title: Kính lúp
 source: content/E3-optics/04-instruments/02-opi-magnifier.md
-source_hash: "a9264c25"
+source_hash: "e12283e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Con kiến dài \qty{2.0}{mm} ở \qty{25}{cm} có kích thước góc \qty{8.0}
 Thấu kính hội tụ đặt trước mắt cho phép vật đến gần hơn mà mắt vẫn nhìn rõ. Hãy đặt vật tại tiêu điểm $F$ của thấu kính (@fig:opi-magnifier). Khi đó các tia từ mỗi điểm của vật ló ra khỏi thấu kính song song với nhau, như các tia từ vật ở xa. Tia qua tâm thấu kính đi thẳng. Vậy các tia từ đỉnh của vật ló ra dưới góc $\theta = h/f$, dù mắt đặt ở đâu sau thấu kính.
 
 ::: figure fig:opi-magnifier {fig=e3-04-magnifier width=1}
-(a) Không có thấu kính, vật cao $h$ ở điểm cực cận, cách mắt \qty{25}{cm}, có kích thước góc $\theta_0 = h/d_\mathrm{np}$. (b) Có thấu kính hội tụ, vật nằm tại tiêu điểm $F$. Các tia từ đỉnh của vật ló ra song song, dưới góc $\theta = h/f$, và mắt nghỉ nhìn rõ chúng. Ở đây $f = \qty{100}{mm}$, nên $\theta$ bằng 2,5 lần $\theta_0$.
+(a) Không có thấu kính, vật cao $h$ ở điểm cực cận, cách mắt \qty{25}{cm}, có kích thước góc $\theta_0 = h/d_\mathrm{np}$. (b) Có thấu kính hội tụ, vật nằm tại tiêu điểm $F$. Các tia từ đỉnh của vật ló ra song song, dưới góc $\theta = h/f$, và mắt nghỉ nhìn rõ chúng. Ở đây $f = \qty{100}{mm}$, nên $\theta$ bằng 2,5 lần $\theta_0$. Hai hình vẽ theo tỉ lệ khác nhau.
 :::
 
 **Số bội giác** của một dụng cụ là góc trông ở mắt khi có dụng cụ, chia cho góc lớn nhất khi không có nó:

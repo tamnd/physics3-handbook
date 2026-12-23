@@ -2,10 +2,10 @@
 (a) The relaxed eye (the lens of P_LENS0): parallel rays at 0 and +-1.8 mm meet on the axis at the retina.
 (b) A point 250 mm in front of the cornea, drawn X_OBJ = 28 mm in front, with a break in the axis. Inside the
 eye the rays are traced as if they came from D_TRACE = 100 mm, so that the shift of the focus is larger than for
-250 mm and can be seen. With the relaxed lens they would meet behind the retina (dashed, asserted); the bulged lens has the power
-that brings them to the retina (eye_lens_power). The label gives the extra power of the eye in the text, 1/0.25 m =
-4.0 D (ACC_NP, asserted); for the true point at 250 mm the lens alone needs about 5.8 D more, because it sits behind
-the cornea (asserted between 4 and 6.5 D).
+250 mm and can be seen. With the relaxed lens they would meet behind the retina (dashed, asserted); the bulged lens
+has the power that brings them to the retina (eye_lens_power). The label gives the extra power of the eye in the
+text, 1/0.25 m = 4.0 D (ACC_NP, asserted); for the true point at 250 mm the lens alone needs about 5.8 D more,
+because it sits behind the cornea (asserted between 4 and 6.5 D).
 """
 
 import numpy as np
@@ -22,9 +22,9 @@ H_CORNEA = 2.2              # mm, the height at which the outer rays from the po
 
 ALT = ("Two sections of an eye, light coming from the left. (a) A relaxed eye: three parallel rays from a far object "
        "bend at the cornea and the lens and meet on the retina. (b) Rays spread from a point 25 centimetres in front "
-       "of the eye, drawn closer than it is. With the relaxed lens they would meet behind the retina, shown dashed. The "
-       "lens bulges, its relaxed outline shown dashed, so the power of the eye grows by 4.0 dioptres and the rays meet "
-       "on the retina.")
+       "of the eye, drawn closer than it is. With the relaxed lens they would meet behind the retina, shown dashed. "
+       "The lens bulges, its relaxed outline shown dashed, so the power of the eye grows by 4.0 dioptres and the rays "
+       "meet on the retina.")
 
 
 @figure("e3-04-accommodation", size=(W(1.0), 1.75), panels=2, ratios=(38, 58), alt=ALT)

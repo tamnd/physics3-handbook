@@ -1,7 +1,7 @@
 ---
 title: Mắt
 source: content/E3-optics/04-instruments/01-opi-eye.md
-source_hash: "666e1102"
+source_hash: "3a6675b7"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Mặt Trời rộng \qty{9.3}{mrad} cho ảnh rộng \qty{0.16}{mm}, giá trị 
 Mắt bình thường ở trạng thái nghỉ hội tụ các tia song song trên màng lưới, nên nó thấy rõ các vật ở xa. Các tia từ cuốn sách ở \qty{25}{cm} loe ra khi vào mắt, và chúng sẽ gặp nhau ở sau màng lưới. Khoảng cách từ thể thủy tinh tới màng lưới không đổi được, nên mắt thay đổi độ tụ. Khi cơ mi quanh thể thủy tinh co lại, các sợi giữ thể thủy tinh chùng xuống. Thể thủy tinh khi đó tự phồng lên nhờ tính đàn hồi. Sự thay đổi độ tụ này là **sự điều tiết của mắt** (@fig:opi-accommodation).
 
 ::: figure fig:opi-accommodation {fig=e3-04-accommodation width=1}
-(a) Mắt ở trạng thái nghỉ hội tụ các tia song song từ vật ở xa trên màng lưới. (b) Các tia từ một điểm cách \qty{25}{cm}. Mắt ở trạng thái nghỉ sẽ hội tụ chúng ở sau màng lưới (nét đứt). Thể thủy tinh phồng lên và độ tụ tăng thêm $4{,}0\ \mathrm{D}$, nên các tia gặp nhau trên màng lưới.
+(a) Mắt ở trạng thái nghỉ hội tụ các tia song song từ vật ở xa trên màng lưới. (b) Các tia từ một điểm cách \qty{25}{cm}, không theo tỉ lệ. Mắt ở trạng thái nghỉ sẽ hội tụ chúng ở sau màng lưới (nét đứt). Thể thủy tinh phồng lên và độ tụ tăng thêm $4{,}0\ \mathrm{D}$, nên các tia gặp nhau trên màng lưới.
 :::
 
 Vật ở gần cần độ tụ bao nhiêu? Trong mắt rút gọn, khoảng cách ảnh vẫn là \qty{22.2}{mm}. Với $n_1 = 1$ và $n_2 = 4/3$, @eq:lns-surface cho độ tụ cần để vật ở $s_\mathrm{o}$ hội tụ trên màng lưới:

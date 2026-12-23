@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.35pt" height="148.92pt" viewBox="0 0 361.35 148.92">
 <!-- figure e3-04-eye from figs/E3/e3-04-eye.py, function eye_fig; fig:opi-eye -->
-<metadata id="m3-figure">{"name": "e3-04-eye", "source": "figs/E3/e3-04-eye.py", "function": "eye_fig", "labels": ["fig:opi-eye"], "sha256": "d3e8e818dd6022f3bd2b1081f3d9bedc47e6fcdcb8798c00570b2afb2b5141cb", "alt": "Two drawings of the eye, light coming from the left. (a) A section of a right eye seen from above. The clear cornea bulges at the front. Behind it the iris leaves a round hole, the pupil, and behind the pupil sits the crystalline lens, held by fibres from the ciliary muscle. The retina lines the back of the eye, with a small pit, the fovea, on the axis; the optic nerve leaves the back a little to one side. Three parallel rays bend at the cornea and at the lens and meet at the fovea. (b) The reduced eye: one curved surface of radius 5.56 millimetres, filled behind with a liquid of index 4/3. Parallel rays meet on the retina, 22.2 millimetres behind the surface. A ray at the angle theta goes straight through the centre of curvature N and reaches the retina 16.7 millimetres behind N, at the height h' below the axis."}</metadata>
+<metadata id="m3-figure">{"name": "e3-04-eye", "source": "figs/E3/e3-04-eye.py", "function": "eye_fig", "labels": ["fig:opi-eye"], "sha256": "d7e12b2a2682dec55dab2a5ccae87853b76d67df49964047f751a92015b365ea", "alt": "Two drawings of the eye, light coming from the left. (a) A section of a right eye seen from above. The clear cornea bulges at the front. Behind it the iris leaves a round hole, the pupil, and behind the pupil sits the crystalline lens, held by fibres from the ciliary muscle. The retina lines the back of the eye, with a small pit, the fovea, on the axis; the optic nerve leaves the back a little to one side. Three parallel rays bend at the cornea and at the lens and meet at the fovea. (b) The reduced eye: one curved surface of radius 5.56 millimetres, filled behind with a liquid of index 4/3. Parallel rays meet on the retina, 22.2 millimetres behind the surface. A ray at the angle theta goes straight through the centre of curvature N and reaches the retina 16.7 millimetres behind N, at the height h' below the axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -158,8 +158,8 @@
 <path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 34.55 -70.41 L 50.77 -70.41 " transform="matrix(0.998, 0, 0, -0.998, -4.934, 1.193)"/>
 <path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 50.77 -70.41 L 70.81 -69.25 L 139.27 -63.72 " transform="matrix(0.998, 0, 0, -0.998, -4.934, 1.193)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 53.89 -49.21 L 36.97 -33.96 " transform="matrix(0.998, 0, 0, -0.998, -4.934, 1.193)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 61.34 -46.23 L 48.13 -14.6 " transform="matrix(0.998, 0, 0, -0.998, -4.934, 1.193)"/>
-<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 69.34 -37.67 L 81.61 -14.6 " transform="matrix(0.998, 0, 0, -0.998, -4.934, 1.193)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 61.34 -46.23 L 43.29 -14.6 " transform="matrix(0.998, 0, 0, -0.998, -4.934, 1.193)"/>
+<path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 69.34 -37.67 L 85.32 -14.6 " transform="matrix(0.998, 0, 0, -0.998, -4.934, 1.193)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 120.25 -28.37 L 129.97 -14.6 " transform="matrix(0.998, 0, 0, -0.998, -4.934, 1.193)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 61.15 -71.35 L 38.84 -106.5 " transform="matrix(0.998, 0, 0, -0.998, -4.934, 1.193)"/>
 <path fill="none" stroke-width="0.399" stroke="#6b7280" stroke-miterlimit="10" d="M 73.79 -75.63 L 77.9 -112.82 " transform="matrix(0.998, 0, 0, -0.998, -4.934, 1.193)"/>
@@ -174,29 +174,29 @@
 <use xlink:href="#glyph-0-5" x="24.004" y="37.025"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-6" x="37.276" y="11.806"/>
-<use xlink:href="#glyph-0-2" x="39.702" y="11.806"/>
-<use xlink:href="#glyph-0-6" x="43.032" y="11.806"/>
-<use xlink:href="#glyph-0-7" x="45.457" y="11.806"/>
+<use xlink:href="#glyph-0-6" x="32.438" y="11.806"/>
+<use xlink:href="#glyph-0-2" x="34.863" y="11.806"/>
+<use xlink:href="#glyph-0-6" x="38.193" y="11.806"/>
+<use xlink:href="#glyph-0-7" x="40.618" y="11.806"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="51.052" y="9.819"/>
-<use xlink:href="#glyph-0-6" x="54.883" y="9.819"/>
-<use xlink:href="#glyph-0-8" x="57.309" y="9.819"/>
-<use xlink:href="#glyph-0-6" x="59.671" y="9.819"/>
-<use xlink:href="#glyph-0-5" x="62.097" y="9.819"/>
-<use xlink:href="#glyph-0-2" x="66.187" y="9.819"/>
+<use xlink:href="#glyph-0-0" x="54.759" y="9.819"/>
+<use xlink:href="#glyph-0-6" x="58.59" y="9.819"/>
+<use xlink:href="#glyph-0-8" x="61.015" y="9.819"/>
+<use xlink:href="#glyph-0-6" x="63.378" y="9.819"/>
+<use xlink:href="#glyph-0-5" x="65.804" y="9.819"/>
+<use xlink:href="#glyph-0-2" x="69.894" y="9.819"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-9" x="69.651" y="9.819"/>
+<use xlink:href="#glyph-0-9" x="73.358" y="9.819"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-10" x="76.498" y="9.819"/>
-<use xlink:href="#glyph-0-11" x="83.569" y="9.819"/>
-<use xlink:href="#glyph-0-7" x="88.321" y="9.819"/>
-<use xlink:href="#glyph-0-0" x="91.812" y="9.819"/>
-<use xlink:href="#glyph-0-8" x="95.643" y="9.819"/>
-<use xlink:href="#glyph-0-4" x="98.005" y="9.819"/>
+<use xlink:href="#glyph-0-10" x="80.205" y="9.819"/>
+<use xlink:href="#glyph-0-11" x="87.275" y="9.819"/>
+<use xlink:href="#glyph-0-7" x="92.028" y="9.819"/>
+<use xlink:href="#glyph-0-0" x="95.519" y="9.819"/>
+<use xlink:href="#glyph-0-8" x="99.349" y="9.819"/>
+<use xlink:href="#glyph-0-4" x="101.712" y="9.819"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-2" x="114.076" y="11.806"/>

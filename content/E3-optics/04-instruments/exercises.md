@@ -20,7 +20,7 @@ A short-sighted eye has its far point at \qty{0.50}{m} and its near point at \qt
 A person of 60 has a short-sighted eye with its far point at \qty{0.67}{m} and an amplitude of accommodation of $1.0\ \mathrm{D}$. Bifocal glasses have an upper part for far objects and a lower part for reading (@fig:opi-exr-bifocal). Treat them as contact lenses. (a) Find the near point of the eye without glasses. (b) Find the power of the upper part. (c) The lower part must make a virtual image of a page at \qty{0.25}{m} at the distance \qty{0.50}{m}. Find its power, and show that the eye can focus on that image.
 
 ::: figure fig:opi-exr-bifocal {fig=e3-04-exr-bifocal width=0.7}
-A bifocal lens in front of an eye. The eye looks at far objects through the upper part. It looks down at a page \qty{0.25}{m} away through the lower part, which has a different power.
+A bifocal lens in front of an eye, not to scale. The eye looks at far objects through the upper part. It looks down at a page \qty{0.25}{m} away through the lower part, which has a different power.
 :::
 :::
 

@@ -13,7 +13,7 @@ An ant \qty{2.0}{mm} long at \qty{25}{cm} covers \qty{8.0}{mrad}.
 A converging lens in front of the eye lets the object come closer, and the eye still sees it sharp. Put the object at the focal point $F$ of the lens (@fig:opi-magnifier). The rays from each point of the object then leave the lens parallel, like the rays from a far object. The ray through the centre of the lens goes straight on. So the rays from the top of the object leave at the angle $\theta = h/f$, wherever the eye is behind the lens.
 
 ::: figure fig:opi-magnifier {fig=e3-04-magnifier width=1}
-(a) Without a lens, an object of height $h$ at the near point, \qty{25}{cm} from the eye, covers the angle $\theta_0 = h/d_\mathrm{np}$. (b) With a converging lens, the object sits at the focal point $F$. The rays from the top of the object leave parallel, at the angle $\theta = h/f$, and the relaxed eye sees them sharp. Here $f = \qty{100}{mm}$, so $\theta$ is 2.5 times $\theta_0$.
+(a) Without a lens, an object of height $h$ at the near point, \qty{25}{cm} from the eye, covers the angle $\theta_0 = h/d_\mathrm{np}$. (b) With a converging lens, the object sits at the focal point $F$. The rays from the top of the object leave parallel, at the angle $\theta = h/f$, and the relaxed eye sees them sharp. Here $f = \qty{100}{mm}$, so $\theta$ is 2.5 times $\theta_0$. The two panels are drawn at different scales.
 :::
 
 The **angular magnification** of an instrument is the angle at the eye with the instrument, divided by the largest angle without it:

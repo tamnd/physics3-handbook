@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-optics/04-instruments/exercises.md
-source_hash: "d1d06ebe"
+source_hash: "7a13e302"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ Một mắt cận thị có điểm cực viễn ở \qty{0.50}{m} và điểm c
 Một người 60 tuổi có mắt cận thị với điểm cực viễn ở \qty{0.67}{m} và biên độ điều tiết $1{,}0\ \mathrm{D}$. Kính hai tròng có phần trên để nhìn xa và phần dưới để đọc sách (@fig:opi-exr-bifocal). Hãy coi chúng như kính áp tròng. (a) Tìm điểm cực cận của mắt khi không đeo kính. (b) Tìm độ tụ của phần trên. (c) Phần dưới phải tạo ảnh ảo của trang sách ở \qty{0.25}{m} tại khoảng cách \qty{0.50}{m}. Tìm độ tụ của phần dưới, và chứng tỏ rằng mắt nhìn rõ được ảnh đó.
 
 ::: figure fig:opi-exr-bifocal {fig=e3-04-exr-bifocal width=0.7}
-Thấu kính hai tròng đặt trước mắt. Mắt nhìn vật ở xa qua phần trên. Mắt nhìn xuống trang sách cách \qty{0.25}{m} qua phần dưới, phần này có độ tụ khác.
+Thấu kính hai tròng đặt trước mắt, không theo tỉ lệ. Mắt nhìn vật ở xa qua phần trên. Mắt nhìn xuống trang sách cách \qty{0.25}{m} qua phần dưới, phần này có độ tụ khác.
 :::
 :::
 

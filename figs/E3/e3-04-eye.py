@@ -64,8 +64,8 @@ def eye_fig(a, b):
     parts = eye_parts()
     top = parts["top"]
     leader(a, (1.05, 3.9), (-3.5, 8.0), "cornea", "left")
-    leader(a, (3.05, 4.7), (-0.5, 13.2), "iris", "above")
-    leader(a, (5.2, 7.0), (8.5, 13.2), "ciliary muscle", "above")
+    leader(a, (3.05, 4.7), (-1.8, 13.2), "iris", "above")
+    leader(a, (5.2, 7.0), (9.5, 13.2), "ciliary muscle", "above")
     cx, ra, rb = parts["centre"], parts["a"] - 0.3, parts["b"] - 0.3
     t = math.radians(58)
     leader(a, (cx + ra * math.cos(t), rb * math.sin(t)), (21.5, 13.2), "retina", "above")

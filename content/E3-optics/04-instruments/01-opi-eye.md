@@ -25,7 +25,7 @@ on the retina. The Sun, \qty{9.3}{mrad} wide, gives an image \qty{0.16}{mm} acro
 A relaxed normal eye brings parallel rays to a focus on the retina, so it sees far objects sharp. The rays from a book at \qty{25}{cm} spread out as they enter the eye, and they would meet behind the retina. The distance from the lens to the retina cannot change, so the eye changes its power instead. When the ciliary muscle around the lens tightens, the fibres that hold the lens go slack, and the lens bulges by its own elasticity. This change of the power of the eye is **accommodation** (@fig:opi-accommodation).
 
 ::: figure fig:opi-accommodation {fig=e3-04-accommodation width=1}
-(a) A relaxed eye brings the parallel rays from a far object to a focus on the retina. (b) The rays from a point \qty{25}{cm} away. A relaxed eye would bring them to a focus behind the retina (dashed). The lens bulges and its power grows by $4.0\ \mathrm{D}$, so the rays meet on the retina.
+(a) A relaxed eye brings the parallel rays from a far object to a focus on the retina. (b) The rays from a point \qty{25}{cm} away, not to scale. A relaxed eye would bring them to a focus behind the retina (dashed). The lens bulges and its power grows by $4.0\ \mathrm{D}$, so the rays meet on the retina.
 :::
 
 How much power does a near object need? In the reduced eye the image distance stays at \qty{22.2}{mm}. With $n_1 = 1$ and $n_2 = 4/3$, @eq:lns-surface gives the power that brings an object at $s_\mathrm{o}$ to a focus on the retina:

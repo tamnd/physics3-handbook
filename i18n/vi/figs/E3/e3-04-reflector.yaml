@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-04-reflector.py in Vietnamese.
+'eyepiece': 'thị kính'
+'flat mirror': 'gương phẳng'
+'concave mirror': 'gương cầu lõm'
+"Newton's reflecting telescope, not to scale. Parallel light enters the open end of a tube on the left and travels to a concave mirror at the far end, which sends it back towards its focus. Before the focus, a small flat mirror at 45 degrees to the axis turns the light up through a hole in the side of the tube. The image forms just outside the tube, and an eyepiece above it sends the light out parallel to the eye.": 'Kính thiên văn phản xạ của Newton, không theo tỉ lệ. Ánh sáng song song đi vào đầu hở bên trái của một ống và truyền tới một gương cầu lõm ở đầu kia, gương này phản xạ ánh sáng ngược về phía tiêu điểm của nó. Trước tiêu điểm, một gương phẳng nhỏ đặt nghiêng 45 độ so với trục hắt ánh sáng lên qua một lỗ ở thành ống. Ảnh hiện ra ngay bên ngoài ống, và một thị kính phía trên cho ánh sáng ra song song tới mắt.'

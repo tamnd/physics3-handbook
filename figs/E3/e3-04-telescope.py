@@ -35,7 +35,7 @@ def _after(y, h):
 
 @figure("e3-04-telescope", size=(W(1.0), 1.7), alt=ALT)
 def telescope(c):
-    axis(c, X0 - 0.2, XP + 2.0)
+    axis(c, X0 - 0.2, XP + 2.9)
     lens(c, 0.0, HO)
     lens(c, XE, HE)
     c.text((0.0, -HO), "objective", pos="below")
@@ -55,14 +55,14 @@ def telescope(c):
         assert abs(p_e[1] - MP * y) < 1e-12
         ray(c, (X0, y - X0 * TH), (0.0, y), width=style.VECTOR, at=0.5)
         ray(c, (0.0, y), q, width=style.VECTOR, at=0.35)
-        end = q + (XP + 1.6 - XE) * np.array([1.0, TH2])
+        end = q + (XP + 2.7 - XE) * np.array([1.0, TH2])
         ray(c, q, end, width=style.VECTOR, at=0.75)
     # theta at the objective, theta' at E
     r = 60.0
     mark(c, (0.0, 0.0), (-1.0, 0.0), (X0, -X0 * TH), None, r=r)
     s = 1.0 / 0.36                          # drawing units per inch, about
     c.label((-r / 72.0 * s, r / 72.0 * s * TH), r"\theta", pos="above right")
-    mark(c, (XP, 0.0), (XP + 1.0, 0.0), (XP + 1.0, TH2), r"\theta'", r=26.0)
+    mark(c, (XP, 0.0), (XP + 1.0, 0.0), (XP + 1.0, TH2), r"\theta'", r=40.0)
     # f_o theta in the focal plane
     c.arrow((FO, 0.0), (FO, h), color="ink", width=style.CTRL, both=True)
     c.label((FO, h / 2), r"f_\mathrm{o}\theta", pos="right")
