@@ -412,6 +412,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the volume of a drop
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the volume of the body of a bottle
   - latex: '\Delta V'
     macro: '\Delta V'
     meaning: the potential difference, or voltage, between two points
@@ -573,6 +576,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the distance from the centre of the blast'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the inner radius of a pipe or a neck
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the inner resistance of the cell'
@@ -623,6 +629,9 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the fraction that a plate between crossed polarizers passes'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the absolute temperature of the air
       # E3 chapter 6, The Fresnel equations
       - scope: E3/06-fresnel
         meaning: 'the transmittance, and its values for s and p light'
@@ -739,6 +748,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the gap between two plates
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the width of a wire
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -1112,6 +1124,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the number of throws of the dice game, or the number of nuclei watched'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the number of a mode
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the slope of the line on log scales'
@@ -1277,6 +1292,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'a factor of a change of scale'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the wavelength
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the stretch $L/L_0$ of a band'
@@ -1613,6 +1631,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the thickness of the steak'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the swinging length of a string, or the length of a pipe
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the length of a band, stretched and unstretched'
@@ -2128,6 +2149,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the pressure behind the front'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the pressure amplitude of a sound
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -2834,6 +2858,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the intercept of the fit with the exponent fixed'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the cross section of a neck
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2964,6 +2991,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the energy per mole that a chemical change needs
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the Young modulus of a wire
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -3212,6 +3242,9 @@ symbols:
       # T1 chapter 9, Fridges and heat pumps
       - scope: T1/09-fridges-and-heat-pumps
         meaning: the coefficient of performance
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the bulk modulus of air
   - latex: 'm_\mathrm{d}'
     macro: 'm_\mathrm{d}'
     meaning: the mass of a tuned mass damper
@@ -4535,6 +4568,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the height above the layer, the place along a line, or $h/h_\text{J}$'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: how far the plug is pushed in
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -4734,6 +4770,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the profile of the speed'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the frequency
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the tension of a rubber band'
@@ -5507,6 +5546,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the magnetic field'
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the stiffness number of a string
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
@@ -6013,6 +6055,17 @@ symbols:
     macro: 'f_n'
     meaning: 'the orbit frequency of the orbit $n$'
     volume: Q1
+    local:
+      - scope: B1
+        meaning: the frequency of mode $n$ of a string or a pipe
+  - latex: 'L_\mathrm{eff}'
+    macro: 'L_\mathrm{eff}'
+    meaning: the sounding length of a pipe, or of the plug in a neck
+    volume: B1
+  - latex: 'L_\mathrm{n}'
+    macro: 'L_\mathrm{n}'
+    meaning: the length of the neck of a bottle
+    volume: B1
   - latex: 'R_\infty'
     macro: 'R_\infty'
     meaning: 'the Rydberg constant'
@@ -6933,11 +6986,19 @@ symbols:
     macro: 'f_1'
     meaning: 'the rate of the wheel at the first dark'
     volume: E3
+    local:
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the fundamental frequency, the lowest frequency of a string or a pipe
   # E3 Optics, chapter 1, part 2
   - latex: '\lambda_n'
     macro: '\lambda_n'
     meaning: 'the wavelength of light in a material'
     volume: E3
+    local:
+      # B1 chapter 9, Music
+      - scope: B1/09-music
+        meaning: the wavelength of mode $n$
   - latex: 'L_\mathrm{opt}'
     macro: 'L_\mathrm{opt}'
     meaning: 'the optical path length'
