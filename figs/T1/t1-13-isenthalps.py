@@ -30,7 +30,12 @@ def isenthalps(c):
            yticks=[100, 200, 300, 400, 500, 600, 700], over=0.12)
     low = [(10 * p, N.ends(p)[0]) for p in PS if 2 <= p <= 38]
     high = [(10 * p, N.ends(p)[-1]) for p in PS if p <= 38]
-    rim = [*high, (384.5, 303), (386, 280), (384.5, 257), *reversed(low)]
+    # the tip between the isobars of 360 and 380 bar, a fourth-degree curve through their four ends and (386, 280)
+    tip = [
+        (np.float64(366.1), 349), (np.float64(369.5), 345), (np.float64(373.1), 340), (np.float64(376.0), 335), (np.float64(380.0), 326), (np.float64(381.9), 320), (np.float64(383.5), 313), (np.float64(384.8), 304), (np.float64(385.6), 295),
+        (386, 280),
+        (np.float64(385.8), 265), (np.float64(385.4), 256), (np.float64(384.2), 247), (np.float64(382.4), 240), (np.float64(380.0), 234), (np.float64(377.8), 230), (np.float64(375.1), 226), (np.float64(370.8), 221), (np.float64(366.6), 217)]
+    rim = [*high[:-1], *tip, *reversed(low[:-1])]
     c.polygon([f(0, 100), f(0, 608), *(f(*q) for q in rim), f(20, 100)], fill=tint("series5", 0.88), color=None)
     for t in (150, 200, 250, 350, 400, 450, 500, 550, 600, 650):
         d = [(10 * p, N.t_of(p, N.h(20.0, t))) for p in PS]
@@ -41,5 +46,5 @@ def isenthalps(c):
     f.curve(([q[0] for q in rim], [q[1] for q in rim]), color="series5", width=style.CURVE)
     c.path([f(*q) for q in reversed(d) if q[0] <= 200], color="series1", width=style.CURVE, arrow="->")
     f.point(200, 300, color="series1", r=2.2)
-    c.text(f(95, 435), "cools", pos="center")
+    c.text(f(95, 425), "cools", pos="center")
     c.text(f(330, 573), "warms", pos="center")

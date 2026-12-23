@@ -36,5 +36,5 @@ def inversion(c):
     f.curve(curve, 0.75 * TN, 6.75 * TN, color="series2")
     for q in DOTS:
         f.point(*q, color="series1", r=1.8)
-    c.text(f(125, 330), "measured", pos="center", color="series1", size="footnotesize")
-    c.text(f(690, 200), "van der Waals", pos="center", color="series2", size="footnotesize")
+    c.text(f(100, 330), "measured", pos="center", color="series1", size="footnotesize")
+    c.text(f(760, 215), "van der Waals", pos="center", color="series2", size="footnotesize")
