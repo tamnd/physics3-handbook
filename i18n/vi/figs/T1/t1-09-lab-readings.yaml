@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-09-lab-readings.py in Vietnamese.
+'base use': 'mức dùng nền'
+'(a)~water': '(a)~nước'
+'(b)~meter': '(b)~công tơ'
+'Simulated readings, two graphs against the time in hours, from 0 to 24. (a) The temperature of the water in degrees Celsius falls quickly from 40 and levels off near 4, the temperature of the box: 25.8 at 2 hours, 12.0 at 6, 5.7 at 12 and 4.1 at 24. (b) The reading of the meter in kilowatt hours rises from 0 to 0.84 at 24 hours, steeply at first. A dashed straight line, the base use of the fridge, rises to 0.60. The gap between them at the end is 0.24.': 'Số đọc mô phỏng, hai đồ thị theo thời gian tính bằng giờ, từ 0 đến 24. (a) Nhiệt độ của nước tính bằng độ C giảm nhanh từ 40 rồi chững lại gần 4, nhiệt độ của khoang tủ: 25,8 ở 2 giờ, 12,0 ở 6 giờ, 5,7 ở 12 giờ và 4,1 ở 24 giờ. (b) Số đọc của công tơ tính bằng kilôoát giờ tăng từ 0 lên 0,84 ở 24 giờ, lúc đầu tăng nhanh. Một đường thẳng nét đứt, mức dùng nền của tủ lạnh, tăng lên 0,60. Khoảng cách giữa hai đường ở cuối là 0,24.'

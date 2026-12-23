@@ -1,0 +1,182 @@
+# S14, chapter 13, fig:nla-slope-pulley (sec:nla-slope-pulley). A block m1 on a slope of rise h and base d = 0.40 m,
+# joined by a light string that does not stretch, parallel to the slope, over a light smooth pulley at the top, to a
+# hanging mass m2; no air drag, g = 9.81 m/s^2. As slope_a of figs/S14/_s14_13b.py: up the slope when
+# m2 > m1 (h + mu_s d) / L, down when m2 < m1 (h - mu_s d) / L, at rest in between (eq:nla-slope-rest). While it
+# slides, a = (m2 g - F_par -+ mu_k F_perp) / (m1 + m2) and F_T = m2 (g - a) (eq:nla-slope); at rest a = 0, F_T = m2 g,
+# and static friction F_par - m2 g holds the block. A mu_k above mu_s is taken as mu_s. The start values, 2.0 kg,
+# 1.8 kg, h = 0.30 m, mu_s = 0.30, mu_k = 0.20, are ex:nla-slope with friction and the still
+# figs/S14/s14-13-slope-pulley.py (a) (SP_* of figs/S14/_s14_13b.py).
+inputs:
+  - key: m1
+    label:
+      en: "Mass of the block, <var>m</var><sub>1</sub> (kg)"
+      vi: "Khối lượng của khối, <var>m</var><sub>1</sub> (kg)"
+    min: 1
+    max: 4
+    step: 0.1
+    start: 2
+  - key: m2
+    label:
+      en: "Hanging mass, <var>m</var><sub>2</sub> (kg)"
+      vi: "Khối lượng của vật treo, <var>m</var><sub>2</sub> (kg)"
+    min: 0
+    max: 3
+    step: 0.01
+    start: 1.8
+  - key: h
+    label:
+      en: "Rise of the slope, <var>h</var> (m)"
+      vi: "Độ cao của mặt dốc, <var>h</var> (m)"
+    min: 0
+    max: 0.6
+    step: 0.01
+    start: 0.3
+  - key: mus
+    label:
+      en: "Coefficient of static friction, <var>μ</var><sub>s</sub>"
+      vi: "Hệ số ma sát nghỉ, <var>μ</var><sub>s</sub>"
+    min: 0
+    max: 0.6
+    step: 0.01
+    start: 0.3
+  - key: muk
+    label:
+      en: "Coefficient of kinetic friction, <var>μ</var><sub>k</sub>"
+      vi: "Hệ số ma sát trượt, <var>μ</var><sub>k</sub>"
+    min: 0
+    max: 0.6
+    step: 0.01
+    start: 0.2
+readout:
+  - key: a
+    label:
+      en: "Acceleration up the slope, <var>a</var>"
+      vi: "Gia tốc theo chiều lên dốc, <var>a</var>"
+    unit: "m/s<sup>2</sup>"
+    digits: 3
+  - key: FT
+    label:
+      en: "Tension, <var>F</var><sub>T</sub>"
+      vi: "Lực căng, <var>F</var><sub>T</sub>"
+    unit: "N"
+    digits: 3
+  - key: Fpar
+    label:
+      en: "Part of the weight down the slope, <var>F</var><sub>∥</sub>"
+      vi: "Thành phần trọng lượng hướng xuống dốc, <var>F</var><sub>∥</sub>"
+    unit: "N"
+    digits: 3
+  - key: Ff
+    label:
+      en: "Friction on the block, <var>F</var><sub>f</sub>"
+      vi: "Lực ma sát lên khối, <var>F</var><sub>f</sub>"
+    unit: "N"
+    digits: 3
+  - key: lo0
+    label:
+      en: "Lightest hanging mass at rest"
+      vi: "Vật treo nhẹ nhất vẫn đứng yên"
+    unit: "kg"
+    digits: 2
+  - key: hi
+    label:
+      en: "Heaviest hanging mass at rest"
+      vi: "Vật treo nặng nhất vẫn đứng yên"
+    unit: "kg"
+    digits: 2
+say:
+  up:
+    en: "The hanging mass pulls the block up the slope: m2 g = {W2} N is more than F∥ + μs FN = {upF} N. Kinetic friction, Ff = μk FN = {Ff} N, acts down the slope. So a = {a} m/s² and FT = {FT} N, less than m2 g. This holds for a light string that does not stretch, over a light smooth pulley."
+    vi: "Vật treo kéo khối đi lên dốc: m2 g = {W2} N lớn hơn F∥ + μs FN = {upF} N. Lực ma sát trượt, Ff = μk FN = {Ff} N, hướng xuống dốc. Vậy a = {a} m/s² và FT = {FT} N, nhỏ hơn m2 g. Điều này đúng với dây nhẹ, không giãn, vắt qua ròng rọc nhẹ và trơn."
+  down:
+    en: "The block slides down the slope and lifts the hanging mass: F∥ = {Fpar} N is more than m2 g + μs FN = {dnW} N. Kinetic friction, Ff = μk FN = {Ff} N, acts up the slope. So a = {a} m/s², down the slope, and FT = {FT} N, more than m2 g. This holds for a light string that does not stretch, over a light smooth pulley."
+    vi: "Khối trượt xuống dốc và kéo vật treo đi lên: F∥ = {Fpar} N lớn hơn m2 g + μs FN = {dnW} N. Lực ma sát trượt, Ff = μk FN = {Ff} N, hướng lên dốc. Vậy a = {a} m/s², hướng xuống dốc, và FT = {FT} N, lớn hơn m2 g. Điều này đúng với dây nhẹ, không giãn, vắt qua ròng rọc nhẹ và trơn."
+  by-itself:
+    en: "With no hanging mass, the block slides down the slope by itself: F∥ = {Fpar} N is more than μs FN = {lim} N. Kinetic friction, Ff = μk FN = {Ff} N, acts up the slope, so a = {a} m/s²."
+    vi: "Không có vật treo, khối tự trượt xuống dốc: F∥ = {Fpar} N lớn hơn μs FN = {lim} N. Lực ma sát trượt, Ff = μk FN = {Ff} N, hướng lên dốc, nên a = {a} m/s²."
+  up-smooth:
+    en: "The hanging mass pulls the block up the slope: m2 g = {W2} N is more than F∥ + μs FN = {upF} N. There is no kinetic friction, so a = {a} m/s² and FT = {FT} N, less than m2 g. This holds for a light string that does not stretch, over a light smooth pulley."
+    vi: "Vật treo kéo khối đi lên dốc: m2 g = {W2} N lớn hơn F∥ + μs FN = {upF} N. Không có lực ma sát trượt, nên a = {a} m/s² và FT = {FT} N, nhỏ hơn m2 g. Điều này đúng với dây nhẹ, không giãn, vắt qua ròng rọc nhẹ và trơn."
+  down-smooth:
+    en: "The block slides down the slope and lifts the hanging mass: F∥ = {Fpar} N is more than m2 g + μs FN = {dnW} N. There is no kinetic friction, so a = {a} m/s², down the slope, and FT = {FT} N, more than m2 g. This holds for a light string that does not stretch, over a light smooth pulley."
+    vi: "Khối trượt xuống dốc và kéo vật treo đi lên: F∥ = {Fpar} N lớn hơn m2 g + μs FN = {dnW} N. Không có lực ma sát trượt, nên a = {a} m/s², hướng xuống dốc, và FT = {FT} N, lớn hơn m2 g. Điều này đúng với dây nhẹ, không giãn, vắt qua ròng rọc nhẹ và trơn."
+  by-itself-smooth:
+    en: "With no hanging mass, the block slides down the slope by itself: F∥ = {Fpar} N is more than μs FN = {lim} N. There is no kinetic friction, so a = {a} m/s²."
+    vi: "Không có vật treo, khối tự trượt xuống dốc: F∥ = {Fpar} N lớn hơn μs FN = {lim} N. Không có lực ma sát trượt, nên a = {a} m/s²."
+  stays-up:
+    en: "Both stay at rest, so a = 0 and FT = m2 g = {FT} N. Static friction of {Ff} N up the slope makes up the rest of F∥ = {Fpar} N. It can hold, since static friction is at most μs FN = {lim} N. This holds for a light string that does not stretch, over a light smooth pulley."
+    vi: "Cả hai đứng yên, nên a = 0 và FT = m2 g = {FT} N. Lực ma sát nghỉ {Ff} N hướng lên dốc bù phần còn lại của F∥ = {Fpar} N. Lực ấy giữ được, vì lực ma sát nghỉ không quá μs FN = {lim} N. Điều này đúng với dây nhẹ, không giãn, vắt qua ròng rọc nhẹ và trơn."
+  stays-down:
+    en: "Both stay at rest, so a = 0 and FT = m2 g = {FT} N. F∥ = {Fpar} N is less, and static friction of {Ff} N down the slope makes up the rest. It can hold, since static friction is at most μs FN = {lim} N. This holds for a light string that does not stretch, over a light smooth pulley."
+    vi: "Cả hai đứng yên, nên a = 0 và FT = m2 g = {FT} N. F∥ = {Fpar} N nhỏ hơn, và lực ma sát nghỉ {Ff} N hướng xuống dốc bù phần còn lại. Lực ấy giữ được, vì lực ma sát nghỉ không quá μs FN = {lim} N. Điều này đúng với dây nhẹ, không giãn, vắt qua ròng rọc nhẹ và trơn."
+  edge-up:
+    en: "The block is on the point of moving up the slope: m2 g = {W2} N equals F∥ + μs FN. Static friction is at its limit, μs FN = {lim} N, down the slope. A little more hanging mass starts it."
+    vi: "Khối sắp đi lên dốc: m2 g = {W2} N bằng F∥ + μs FN. Lực ma sát nghỉ đạt giới hạn, μs FN = {lim} N, hướng xuống dốc. Thêm một chút vào vật treo là khối bắt đầu chuyển động."
+  edge-down:
+    en: "The block is on the point of sliding down the slope: m2 g = {W2} N equals F∥ − μs FN. Static friction is at its limit, μs FN = {lim} N, up the slope. A little less hanging mass starts it."
+    vi: "Khối sắp trượt xuống dốc: m2 g = {W2} N bằng F∥ − μs FN. Lực ma sát nghỉ đạt giới hạn, μs FN = {lim} N, hướng lên dốc. Bớt một chút ở vật treo là khối bắt đầu trượt."
+  balance:
+    en: "Both stay at rest with no friction at all, since m2 g = {W2} N equals F∥ = {Fpar} N. So a = 0 and FT = {FT} N. This holds for a light string that does not stretch, over a light smooth pulley."
+    vi: "Cả hai đứng yên mà không cần ma sát, vì m2 g = {W2} N bằng F∥ = {Fpar} N. Vậy a = 0 và FT = {FT} N. Điều này đúng với dây nhẹ, không giãn, vắt qua ròng rọc nhẹ và trơn."
+  capped-up:
+    en: "The block goes up the slope. Kinetic friction is never more than the limit of static friction, so the figure takes μk equal to μs. Then Ff = {Ff} N down the slope, a = {a} m/s² and FT = {FT} N."
+    vi: "Khối đi lên dốc. Lực ma sát trượt không bao giờ lớn hơn giới hạn của lực ma sát nghỉ, nên hình lấy μk bằng μs. Khi đó Ff = {Ff} N hướng xuống dốc, a = {a} m/s² và FT = {FT} N."
+  capped-down:
+    en: "The block slides down the slope. Kinetic friction is never more than the limit of static friction, so the figure takes μk equal to μs. Then Ff = {Ff} N up the slope, a = {a} m/s² and FT = {FT} N."
+    vi: "Khối trượt xuống dốc. Lực ma sát trượt không bao giờ lớn hơn giới hạn của lực ma sát nghỉ, nên hình lấy μk bằng μs. Khi đó Ff = {Ff} N hướng lên dốc, a = {a} m/s² và FT = {FT} N."
+# The values, from python3 with g = 9.81 m/s^2 and L = sqrt(h^2 + d^2), the same steps as the model. Start values:
+# a = 0.7228421052631581, F_T = 16.356884210526317, F_f = 3.1392000000000007; no friction: a = 1.548947368421053,
+# F_T = 14.869894736842104; 0.4 kg: a = -1.9619999999999997, F_T = 4.7088; no hanging mass: a = -4.3164.
+checks:
+  # the start values, ex:nla-slope with friction: a = 0.7228 m/s^2, F_T = 16.36 N, friction 3.1392 N down the slope
+  - in: {}
+    out: {a: 0.7228421052631581, FT: 16.356884210526317, Ff: 3.1392000000000007, fs: -3.1392000000000007, Fpar: 11.772, FN: 15.696000000000002, W2: 17.658, lo: 0.72, hi: 1.68, dir: 1, say: up}
+  # ex:nla-slope with no friction: a = 1.549 m/s^2, F_T = 14.87 N
+  - in: {mus: 0, muk: 0}
+    out: {a: 1.548947368421053, FT: 14.869894736842104, Ff: 0, lo: 1.2, hi: 1.2, dir: 1, say: up-smooth}
+  # fig:nla-slope-pulley (c): 1.0 kg, both at rest, static friction 1.962 N up the slope
+  - in: {m2: 1.0}
+    out: {a: 0, FT: 9.81, Ff: 1.9619999999999997, fs: 1.9619999999999997, dir: 0, say: stays-up}
+  # 1.2 kg = m1 h / L: at rest with no friction needed, with friction or without
+  - in: {m2: 1.2}
+    out: {a: 0, FT: 11.772, Ff: 0, dir: 0, say: balance}
+  - in: {m2: 1.2, mus: 0, muk: 0}
+    out: {a: 0, FT: 11.772, Ff: 0, dir: 0, say: balance}
+  # fig:nla-slope-pulley (b): 0.4 kg, the block slides down, friction 3.1392 N up the slope
+  - in: {m2: 0.4}
+    out: {a: -1.9619999999999997, FT: 4.7088, Ff: 3.1392000000000007, fs: 3.1392000000000007, dir: -1, say: down}
+  # fig:nla-slope-band: with no hanging mass, a = -4.316 m/s^2
+  - in: {m2: 0}
+    out: {a: -4.3164, FT: 0, dir: -1, say: by-itself}
+  # the ends of the band of rest, 0.72 kg and 1.68 kg, and a little outside them
+  - in: {m2: 0.72}
+    out: {a: 0, FT: 7.0632, Ff: 4.7088, dir: 0, say: edge-down}
+  - in: {m2: 1.68}
+    out: {a: 0, FT: 16.4808, Ff: 4.708799999999998, dir: 0, say: edge-up}
+  - in: {m2: 1.69}
+    out: {a: 0.4519512195121949, FT: 15.815102439024392, dir: 1, say: up}
+  - in: {m2: 0.71}
+    out: {a: -0.6153874538745385, FT: 7.402025092250922, dir: -1, say: down}
+  # chk:nla-slope-pulley 2: 3.0 kg on a smooth 3-4-5 slope, 2.0 kg hanging
+  - in: {m1: 3, m2: 2, mus: 0, muk: 0}
+    out: {a: 0.39240000000000036, FT: 18.8352, dir: 1, say: up-smooth}
+  # a flat slope gives back ex:nla-table: 2.0 kg and 1.0 kg, a = 1.962 m/s^2, F_T = 7.848 N
+  - in: {m2: 1, h: 0}
+    out: {a: 1.9619999999999997, FT: 7.848000000000001, Ff: 3.9240000000000004, Fpar: 0, FN: 19.62, dir: 1, say: up}
+  # h/d below mu_s: the block rests by itself; the band starts at zero
+  - in: {m2: 0, h: 0.1}
+    out: {a: 0, FT: 0, Ff: 4.758548963212853, lo: -0.09701425001453312, lo0: 0, dir: 0, say: stays-up}
+  - in: {m2: 0.8, h: 0.1}
+    out: {a: 0, FT: 7.848000000000001, Ff: 3.089451036787148, fs: -3.089451036787148, dir: 0, say: stays-down}
+  # no kinetic friction while it slides: up and down the slope, and the block by itself, a = -g h / L
+  - in: {muk: 0}
+    out: {a: 1.548947368421053, FT: 14.869894736842104, Ff: 0, dir: 1, say: up-smooth}
+  - in: {m2: 0.4, muk: 0}
+    out: {a: -3.27, FT: 5.232, Ff: 0, dir: -1, say: down-smooth}
+  - in: {m1: 4, m2: 0, h: 0.6, muk: 0}
+    out: {a: -8.162413387454245, FT: 0, Ff: 0, dir: -1, say: by-itself-smooth}
+  # mu_k above mu_s is taken as mu_s
+  - in: {muk: 0.5}
+    out: {mk: 0.3, a: 0.30978947368421084, FT: 17.100378947368423, Ff: 4.7088, dir: 1, say: capped-up}
+  - in: {m2: 0.2, muk: 0.5}
+    out: {mk: 0.3, a: -2.3187272727272727, FT: 2.4257454545454546, Ff: 4.7088, dir: -1, say: capped-down}

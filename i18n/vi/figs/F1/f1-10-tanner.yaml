@@ -1,0 +1,9 @@
+# The labels of figs/F1/f1-10-tanner.py in Vietnamese.
+'$t$ (s)': '$t$ (s)'
+'$R$ (mm)': '$R$ (mm)'
+'23°': '23°'
+'12°': '12°'
+'5.8°': '5,8°'
+'2.9°': '2,9°'
+'slope 1/10': 'hệ số góc 1/10'
+'A graph on log axes of the radius R of a drop in millimetres, from 1 to 5 up, against the time t in seconds, from 0.3 to 30000 across. A straight line in the accent rises slowly from about 1.5 mm at 1 s to about 3.7 mm at 10000 s, and is marked slope 1/10. Four dots on the line at 1, 10, 100 and 1000 s are marked with the angle at the edge: 23, 12, 5.8 and 2.9 degrees.': 'Đồ thị trên các trục logarit của bán kính R của một giọt tính bằng milimét, từ 1 đến 5 theo chiều dọc, theo thời gian t tính bằng giây, từ 0,3 đến 30000 theo chiều ngang. Một đường thẳng màu nhấn đi lên chậm từ khoảng 1,5 mm tại 1 s tới khoảng 3,7 mm tại 10000 s, và được đánh dấu hệ số góc 1/10. Bốn chấm trên đường thẳng tại 1, 10, 100 và 1000 s được đánh dấu bằng góc ở mép: 23, 12, 5,8 và 2,9 độ.'

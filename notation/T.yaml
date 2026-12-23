@@ -634,3 +634,27 @@ symbols:
     concept: ""
     volume: T1/08-entropy
     local: true
+  - latex: 'S_\mathrm{made}'
+    macro: ""
+    meaning: entropy made, the sum over all bodies that take part
+    concept: principle-of-entropy-increase
+    volume: T1/08-entropy
+    local: true
+  - latex: 'W_\mathrm{lost}'
+    macro: ""
+    meaning: work lost, the temperature of the surroundings times the entropy made
+    concept: ""
+    volume: T1/08-entropy
+    local: true
+  - latex: 'Q_\mathrm{melt}'
+    macro: ""
+    meaning: heat that melted the ice in the lab
+    concept: ""
+    volume: T1/08-entropy
+    local: true
+  - latex: 'C_\mathrm{fl}'
+    macro: ""
+    meaning: heat capacity of the flask in the lab
+    concept: ""
+    volume: T1/08-entropy
+    local: true

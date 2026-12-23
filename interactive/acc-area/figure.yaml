@@ -1,0 +1,119 @@
+# S14, chapter 3, fig:acc-trapezoid (sec:acc-area). A cart on a line with a constant acceleration: the reader sets the
+# velocity v0 at t = 0, the acceleration a and the time t. (a) The velocity-time graph, v = v0 + a t, with the area
+# between it and the time axis from 0 to t. While v keeps its sign, the area is cut as in the still
+# figs/S14/s14-03-trapezoid.py: a rectangle v0 t and a triangle (1/2) a t^2. When the graph crosses the time axis, the
+# area above the axis counts as positive and the area below as negative, as in figs/S14/s14-03-area-below.py. (b) The
+# position-time graph of the same cart, with x = 0 at the start, drawn up to the time t. The start values, 4 m/s,
+# 2 m/s^2 and 6 s, are the still: 24 m + 36 m = 60 m.
+inputs:
+  - key: v0
+    label:
+      en: "Velocity at the start, <var>v</var><sub>0</sub> (m/s)"
+      vi: "Vận tốc lúc bắt đầu, <var>v</var><sub>0</sub> (m/s)"
+    min: -8
+    max: 8
+    step: 0.5
+    start: 4
+  - key: a
+    label:
+      en: "Acceleration, <var>a</var> (m/s²)"
+      vi: "Gia tốc, <var>a</var> (m/s²)"
+    min: -3
+    max: 3
+    step: 0.5
+    start: 2
+  - key: t
+    label:
+      en: "Time, <var>t</var> (s)"
+      vi: "Thời gian, <var>t</var> (s)"
+    min: 0
+    max: 6
+    step: 0.1
+    start: 6
+readout:
+  - key: v
+    label:
+      en: "Velocity at the time <var>t</var>, <var>v</var>"
+      vi: "Vận tốc tại thời điểm <var>t</var>, <var>v</var>"
+    unit: "m/s"
+    digits: 2
+  - key: rect
+    label:
+      en: "Rectangle, <var>v</var><sub>0</sub><var>t</var>"
+      vi: "Hình chữ nhật, <var>v</var><sub>0</sub><var>t</var>"
+    unit: "m"
+    digits: 2
+  - key: tri
+    label:
+      en: "Triangle, ½<var>at</var>²"
+      vi: "Tam giác, ½<var>at</var>²"
+    unit: "m"
+    digits: 2
+  - key: dx
+    label:
+      en: "Displacement, Δ<var>x</var>"
+      vi: "Độ dịch chuyển, Δ<var>x</var>"
+    unit: "m"
+    digits: 2
+  - key: dist
+    label:
+      en: "Distance travelled"
+      vi: "Quãng đường đi được"
+    unit: "m"
+    digits: 2
+say:
+  zero:
+    en: "At t = 0 no time has passed. There is no area under the graph yet, so the displacement is 0."
+    vi: "Tại t = 0 chưa có thời gian nào trôi qua. Dưới đồ thị chưa có diện tích nào, nên độ dịch chuyển bằng 0."
+  rest:
+    en: "With v0 = 0 and a = 0 the cart stays at rest. The graph lies on the time axis and holds no area."
+    vi: "Với v0 = 0 và a = 0, xe đẩy đứng yên. Đồ thị nằm trên trục thời gian và không có diện tích nào."
+  steady:
+    en: "With a = 0 the graph is flat, and the area under it is a rectangle. The displacement is v0 t = {dx} m."
+    vi: "Với a = 0 đồ thị nằm ngang, và diện tích dưới nó là một hình chữ nhật. Độ dịch chuyển là v0 t = {dx} m."
+  fromrest:
+    en: "From rest the area under the graph is a triangle. The displacement is ½ a t² = {dx} m."
+    vi: "Từ trạng thái đứng yên, diện tích dưới đồ thị là một tam giác. Độ dịch chuyển là ½ a t² = {dx} m."
+  up:
+    en: "The speed grows. The rectangle is the displacement with no acceleration, and the triangle adds to it. In all the displacement is {dx} m."
+    vi: "Tốc độ tăng lên. Hình chữ nhật là độ dịch chuyển khi không có gia tốc, và tam giác cộng thêm vào nó. Tổng cộng độ dịch chuyển là {dx} m."
+  down:
+    en: "The speed falls. The triangle lies inside the rectangle and counts against it. The displacement is {dx} m."
+    vi: "Tốc độ giảm. Tam giác nằm bên trong hình chữ nhật và bị trừ đi khỏi nó. Độ dịch chuyển là {dx} m."
+  back:
+    en: "The graph crosses the time axis, where the cart turns back. The area below the axis counts as negative. The displacement is {dx} m, and the distance is {dist} m."
+    vi: "Đồ thị cắt trục thời gian tại lúc xe đẩy quay lại. Diện tích dưới trục được tính là âm. Độ dịch chuyển là {dx} m, còn quãng đường là {dist} m."
+# The values, from python3 with the same steps as the model: v = v0 + a t, rect = v0 t, tri = (1/2) a t^2 and
+# dx = rect + tri. When v changes sign at tz = -v0/a inside (0, t), the distance adds the sizes of the two triangles
+# (1/2) v0 tz and (1/2) (t - tz) v.
+checks:
+  # the start values: the still, 24 m + 36 m = 60 m
+  - in: {}
+    out: {v: 16, rect: 24, tri: 36, dx: 60, dist: 60, say: up}
+  # the toy car on the ramp of fig:acc-area-below: +4.5 m and -2 m
+  - in: {v0: 3, a: -1, t: 5}
+    out: {v: -2, rect: 15, tri: -12.5, dx: 2.5, dist: 6.5, say: back}
+  # chk:acc-area, questions 1 and 2: the runner and the scooter
+  - in: {v0: 5, a: 0, t: 6}
+    out: {v: 5, rect: 30, tri: 0, dx: 30, say: steady}
+  - in: {v0: 0, a: 2.5, t: 4}
+    out: {v: 10, rect: 0, tri: 20, dx: 20, say: fromrest}
+  - in: {t: 0}
+    out: {v: 4, dx: 0, dist: 0, say: zero}
+  - in: {v0: 0, a: 0}
+    out: {v: 0, dx: 0, say: rest}
+  # braking to rest at the end of the interval
+  - in: {v0: 6, a: -2, t: 3}
+    out: {v: 0, rect: 18, tri: -9, dx: 9, dist: 9, say: down}
+  # all in the negative direction
+  - in: {v0: -4, a: -1, t: 6}
+    out: {v: -10, rect: -24, tri: -18, dx: -42, dist: 42, say: up}
+  - in: {v0: -6, a: 2, t: 5}
+    out: {v: 4, rect: -30, tri: 25, dx: -5, dist: 13, say: back}
+  # back at the start: the two areas cancel
+  - in: {v0: 3, a: -1, t: 6}
+    out: {v: -3, dx: 0, dist: 9, say: back}
+  - in: {t: 2.3}
+    out: {v: 8.6, rect: 9.2, tri: 5.289999999999999, dx: 14.489999999999998, say: up}
+  - in: {v0: 7.5, a: -2.5, t: 4.7}
+    out: {v: -4.25, rect: 35.25, tri: -27.6125, dx: 7.637499999999999, dist: 14.8625, say: back}

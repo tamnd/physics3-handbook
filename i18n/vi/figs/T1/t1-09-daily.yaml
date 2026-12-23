@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-09-daily.py in Vietnamese.
+'(a)~coefficient': '(a)~hệ số'
+'(b)~heat of each day': '(b)~nhiệt mỗi ngày'
+'Dec': 'Th12'
+'Mar': 'Th3'
+'Jun': 'Th6'
+'Sep': 'Th9'
+'Two graphs of one heat pump over a year. (a) Dots for the coefficient of each day, from about 2.4 to 5.3, against the mean outside temperature, from minus 2 to 25 degrees Celsius. The dots rise from about 2.6 on the coldest days to about 4.5 near 10 degrees, then spread lower again, between 3 and 4, on warm summer days. (b) Dots for the heat of each day, in kilowatt hours, against the month from December to November. The heat is near 100 to 150 a day in December and January, falls through the spring, stays near zero from June to August, and rises again in the autumn.': 'Hai đồ thị của một bơm nhiệt trong một năm. (a) Các chấm cho hệ số của mỗi ngày, từ khoảng 2,4 đến 5,3, theo nhiệt độ ngoài trời trung bình, từ âm 2 đến 25 độ C. Các chấm tăng từ khoảng 2,6 vào những ngày lạnh nhất lên khoảng 4,5 ở gần 10 độ, rồi lại tản ra thấp hơn, giữa 3 và 4, vào những ngày hè ấm. (b) Các chấm cho nhiệt của mỗi ngày, tính bằng kilôoát giờ, theo tháng từ tháng Mười hai đến tháng Mười một. Nhiệt ở khoảng 100 đến 150 mỗi ngày vào tháng Mười hai và tháng Một, giảm dần qua mùa xuân, gần bằng 0 từ tháng Sáu đến tháng Tám, rồi lại tăng vào mùa thu.'

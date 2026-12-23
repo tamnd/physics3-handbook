@@ -1,0 +1,47 @@
+# F1, chapter 10, fig:ssm-walk. Simulated random walks of steps of plus or minus 1, as figs/F1/f1-10-walk.py: the
+# first five of 2000 walks of 1000 steps, with the curves plus and minus sqrt(N), and the histogram of the places of
+# all 2000 walkers in bins of 10. The reader sets the number of steps N. The five walks are drawn up to N with a ring
+# at each place, and the histogram shows all walkers after N steps with the Gaussian of the standard deviation
+# sqrt(N). At the start value, N = 1000, the graph is the still picture with the rings at the ends of the walks.
+inputs:
+  - key: N
+    label:
+      en: "Number of steps, <var>N</var>"
+      vi: "Số bước, <var>N</var>"
+    min: 50
+    max: 1000
+    step: 50
+    start: 1000
+readout:
+  - key: sq
+    label:
+      en: "square root of the number of steps, √<var>N</var>"
+      vi: "căn bậc hai của số bước, √<var>N</var>"
+    unit: ""
+    digits: 1
+  - key: rms
+    label:
+      en: "root mean square place of the 2000 walkers"
+      vi: "căn quân phương của vị trí của 2000 phần tử"
+    unit: ""
+    digits: 1
+  - key: share
+    label:
+      en: "walkers between −√<var>N</var> and +√<var>N</var>"
+      vi: "số phần tử giữa −√<var>N</var> và +√<var>N</var>"
+    unit: "%"
+    digits: 0
+say:
+  law:
+    en: "After {N} steps the root mean square place of the walkers is {rms}, and √N is {sq}. Four times as many steps make the cloud twice as wide, and the bars keep the shape of one Gaussian."
+    vi: "Sau {N} bước, căn quân phương của vị trí các phần tử là {rms}, và √N là {sq}. Số bước gấp bốn lần làm đám rộng gấp đôi, và các cột giữ hình dạng của một đường Gauss."
+checks:
+  # The start value, 1000 steps: the still, with the spread 31.2 of the 2000 walkers against sqrt(1000) = 31.6
+  - in: {}
+    out: {N: 1000, sq: 31.622776601683793, rms: 31.221, share: 67.1, say: law}
+  # 250 steps, a quarter of the steps: half the spread, 15.5 against 15.8
+  - in: {N: 250}
+    out: {sq: 15.811388300841896, rms: 15.533, share: 66.5}
+  # 50 steps, the small end
+  - in: {N: 50}
+    out: {sq: 7.0710678118654755, rms: 6.872, share: 69.1}

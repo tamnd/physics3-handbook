@@ -1,0 +1,59 @@
+# A1, chapter 10, fig:mwy-s-stars, moving. Six S-stars (S2, S38, S55, S21, S18, S13) on their Kepler orbits round
+# Sgr A*, with the elements of Table 3 of gillessen2017 (data/A1/gravity-s2; the still figure figs/A1/a1-10-s-stars.py)
+# and 1 arcsec = 8300 au at 8.3 kpc. The reader moves the time t from 2000 to 2030 and may show the path of each star
+# over the last two years. On the right the distance r of S2 from Sgr A* against time. S2: a = 0.1255 x 8300 = 1042 au,
+# P = 16.00 yr, so M = a^3 / P^2 = 4.41 million solar masses; pericentre 2018.33, r = 121 au, v = 7810 km/s;
+# apocentre 2010.33, r = 1962 au, v = 480 km/s.
+inputs:
+  - key: t
+    label:
+      en: "Time, <var>t</var>: the year"
+      vi: "Thời gian, <var>t</var>: năm"
+    min: 2000
+    max: 2030
+    step: 0.01
+    start: 2010
+  - key: trail
+    label:
+      en: "Trails: 0 off, 1 the path of each star over the last two years"
+      vi: "Vết: 0 tắt, 1 đường đi của mỗi sao trong hai năm qua"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: r
+    label:
+      en: "Distance of S2 from Sgr A*, <var>r</var>"
+      vi: "Khoảng cách từ S2 đến Sgr A*, <var>r</var>"
+    unit: "au"
+    digits: 0
+  - key: v
+    label:
+      en: "Speed of S2, <var>v</var>"
+      vi: "Tốc độ của S2, <var>v</var>"
+    unit: "km/s"
+    digits: 0
+say:
+  near:
+    en: "S2 is near pericentre, only {r_en} from Sgr A*, and moves at {v_en}, {c_en} of the speed of light."
+    vi: "S2 ở gần cận điểm, chỉ cách Sgr A* {r_vi}, và chuyển động với tốc độ {v_vi}, bằng {c_vi} tốc độ ánh sáng."
+  far:
+    en: "S2 is {r_en} from Sgr A* and moves at {v_en}. Its next pericentre is in {next_en}."
+    vi: "S2 cách Sgr A* {r_vi} và chuyển động với tốc độ {v_vi}. Cận điểm kế tiếp của nó vào năm {next_vi}."
+checks:
+  # The start, 2010: S2 near apocentre, 1960 au from Sgr A* (0.180 arcsec on the sky) at 490 km/s.
+  - in: {}
+    out: {r: 1960.18533506706, v: 485.96996879657155, sep: 179.98291968459995, M: 4414946.9480161145, next: 2018.33, r_en: "1960 au", v_en: "490 km/s", c_vi: "0,2%", next_en: "2018.3", next_vi: "2018,3", say: far}
+  # Pericentre, 2018.33: r = a (1 - e) = 1041.65 x 0.1161 = 120.9 au, v = 7811 km/s, 2.6 per cent of c; seen on the
+  # sky only 11.0 mas from Sgr A*.
+  - in: {t: 2018.33}
+    out: {r: 120.935565, v: 7811.16693907646, sep: 11.039714643511884, r_en: "121 au", v_en: "7810 km/s", c_en: "2.6%", c_vi: "2,6%", say: near}
+  # Apocentre, 2010.33: r = a (1 + e) = 1962.4 au, v = 481 km/s.
+  - in: {t: 2010.33}
+    out: {r: 1962.3644350000004, v: 481.38249462645405, sep: 179.1362482076834, v_en: "480 km/s", say: far}
+  # The ends: 2000, with no trails, and 2030, when the next pericentre is 2034.33.
+  - in: {t: 2000, trail: 0}
+    out: {r: 1232.5732859183167, v: 1610.9859998037412, sep: 103.5445586088435, next: 2002.33, r_vi: "1233 au", next_vi: "2002,3", say: far}
+  - in: {t: 2030}
+    out: {r: 1680.19281309515, v: 949.8036093496573, sep: 144.49949876408107, next: 2034.33, next_en: "2034.3", say: far}

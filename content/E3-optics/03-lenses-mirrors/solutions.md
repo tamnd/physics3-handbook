@@ -357,7 +357,7 @@ Multiply the two matrices on the right first. For (c), find where a ray that ent
 :::
 
 ::: answer exr:lns-stop-down
-(a) It falls by 8. (b) Four times longer. (c) $\Delta f$ stays the same, but the fringes at the best focus are half as wide.
+(a) It falls by 8. (b) Four times longer. (c) $\Delta f$ stays the same, but the colour fringes at the best focus are half as wide.
 :::
 
 ::: solution exr:lns-stop-down

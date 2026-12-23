@@ -10,7 +10,7 @@ Dip the corner of a paper towel into a cup of tea. The brown line creeps up the 
 
 So the question of this chapter is: how does water climb up a paper towel against gravity? The answer starts at the surface of the water. A molecule there has fewer neighbours than one inside, and the surface behaves as if it were stretched. This pull is small, but its size does not depend on the size of the drop. At large scales the weight wins, and water lies flat. Below a few millimetres the pull of the surface wins, and water does things that a bucket of it never does.
 
-First we meet surface tension, as a force on each metre of an edge and as an energy for each square metre of surface. Then we find the pressure inside a curved surface, such as a drop or a soap bubble. From it comes the scale at which gravity and the surface are equal. Last comes the climb itself, in a narrow tube, between two glass plates, in a towel and in a tree.
+First we meet surface tension, as a force on each metre of an edge and as an energy for each square metre of surface. Then we find the pressure inside a curved surface, such as a drop or a soap bubble. From it comes the scale at which gravity and the surface are equal. Then comes the climb itself, in a narrow tube, between two glass plates, in a towel and in a tree. The second half turns to slow flows, where viscosity rules: honey, a falling drop of fog and a swimming bacterium. It ends with the tea leaves in a stirred cup, a lab with two glass plates and some common wrong ideas.
 
 ## Goals
 
@@ -22,7 +22,9 @@ After this chapter you can:
 - find the capillary length, and use it to say when a drop is round and when it is flat;
 - describe the contact angle, and tell a surface that water wets from one that it does not;
 - find the height of capillary rise in a narrow tube and between two plates with Jurin's law, with its conditions;
-- explain why capillary rise wets a paper towel but cannot lift water to the top of a tree.
+- explain why capillary rise wets a paper towel but cannot lift water to the top of a tree;
+- use the Reynolds number to say when viscosity rules a flow, and find the terminal speed of a small sphere by Stokes's law;
+- explain why tea leaves gather at the centre of a stirred cup, and how the same secondary flow shapes the bends of rivers.
 
 ## Are you ready?
 

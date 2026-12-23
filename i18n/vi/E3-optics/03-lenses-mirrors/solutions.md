@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/03-lenses-mirrors/solutions.md
-source_hash: "0ccd6a7e"
+source_hash: "50ba33ae"
 translator: agent
 reviewed_by: ""
 ---
