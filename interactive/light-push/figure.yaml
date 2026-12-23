@@ -1,0 +1,69 @@
+# Q1, chapter 2, fig:fst-sail. A mirror sail at rest, pushed for one day by a beam of light that falls whole on the
+# sail at the angle theta from its normal. The force (2P/c) cos(theta) of eq:fst-light-force is at a right
+# angle to the sail; the speed after one day is F t/m and the distance F t^2/(2m). For a beam of fixed power the
+# speed grows as P/m, so a sail of a few grams gains a thousand times the speed of a sail of a few kilograms. The
+# start values, 1 kW on 1 kg at a right angle, are those of ex:fst-laser-sail: 6.67 uN and 0.58 m/s.
+inputs:
+  - key: P
+    label:
+      en: "Power of the beam, <var>P</var> (kW)"
+      vi: "Công suất của chùm sáng, <var>P</var> (kW)"
+    min: 0.1
+    max: 10
+    step: 0.1
+    start: 1
+  - key: m
+    label:
+      en: "Mass of the sail, <var>m</var> (g)"
+      vi: "Khối lượng cánh buồm, <var>m</var> (g)"
+    min: 1
+    max: 1000
+    step: 1
+    start: 1000
+  - key: th
+    label:
+      en: "Angle of the beam from the normal, <var>θ</var> (°)"
+      vi: "Góc giữa chùm sáng và pháp tuyến, <var>θ</var> (°)"
+    min: 0
+    max: 80
+    step: 1
+    start: 0
+readout:
+  - key: F
+    label:
+      en: "Force, <var>F</var>"
+      vi: "Lực, <var>F</var>"
+    unit: "µN"
+    digits: 2
+  - key: v
+    label:
+      en: "Speed after one day"
+      vi: "Tốc độ sau một ngày"
+    unit: "m/s"
+    digits: 3
+  - key: d
+    label:
+      en: "Distance after one day"
+      vi: "Quãng đường sau một ngày"
+    unit: "km"
+    digits: 1
+say:
+  face:
+    en: "The beam falls at a right angle, so the sail takes the full force 2P/c. Halve the mass, and the speed after one day doubles."
+    vi: "Chùm sáng chiếu vuông góc, nên cánh buồm nhận toàn bộ lực 2P/c. Khối lượng giảm một nửa thì tốc độ sau một ngày tăng gấp đôi."
+  tilt:
+    en: "The force stays at a right angle to the sail. It is smaller than 2P/c by the factor cos θ = {co}."
+    vi: "Lực vẫn vuông góc với cánh buồm. Nó nhỏ hơn 2P/c một thừa số cos θ = {co}."
+checks:
+  # F = (2P/c) cos(theta), v = F t/m and d = F t^2/(2m) with t = 86 400 s, computed in Python with C of
+  # figs/Q1/_q1_02.py; the start values give the 6.67 uN and 0.58 m/s of ex:fst-laser-sail
+  - in: {}
+    out: {F: 6.671281903963041, v: 0.5763987565024067, d: 24.900426280903968, say: face}
+  - in: {P: 10, m: 1}
+    out: {F: 66.7128190396304, v: 5763.9875650240665, d: 249004.26280903968, say: face}
+  - in: {th: 35}
+    out: {F: 5.464794209659482, v: 0.4721582197145793, d: 20.397235091669824, co: 0.8191520442889918, say: tilt}
+  - in: {P: 0.1, th: 80}
+    out: {F: 0.11584559453255519, v: 0.010009059367612767, d: 0.4323913646808716, say: tilt}
+  - in: {P: 5, m: 20, th: 45}
+    out: {F: 23.586543367496844, v: 101.89386734758637, d: 4401.815069415731, say: tilt}

@@ -1,0 +1,73 @@
+# Q1, chapter 2, fig:fst-triangle. The right triangle of E^2 = (pc)^2 + (mc^2)^2 for the pc that the reader sets,
+# with the rest energy of the electron or with m = 0. The side E is also laid along the line of pc. For the electron
+# the gap E - pc falls from 0.511 MeV at rest to 0.022 MeV at pc = 6 MeV, and v/c = pc/E (der:fst-velocity) nears 1.
+# With m = 0 the triangle is a line, E = pc and v = c. The start value 1.42 MeV is the electron of K = 1 MeV, the
+# middle triangle of the still picture.
+inputs:
+  - key: pc
+    label:
+      en: "Momentum times <var>c</var>, <var>pc</var> (MeV)"
+      vi: "Động lượng nhân <var>c</var>, <var>pc</var> (MeV)"
+    min: 0
+    max: 6
+    step: 0.01
+    start: 1.42
+  - key: e
+    label:
+      en: "Rest energy: 1 for the electron, 0 for a massless particle"
+      vi: "Năng lượng nghỉ: 1 cho electron, 0 cho hạt không có khối lượng"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: E
+    label:
+      en: "Energy, <var>E</var>"
+      vi: "Năng lượng, <var>E</var>"
+    unit: "MeV"
+    digits: 3
+  - key: K
+    label:
+      en: "Kinetic energy, <var>K</var> = <var>E</var> − <var>mc</var><sup>2</sup>"
+      vi: "Động năng, <var>K</var> = <var>E</var> − <var>mc</var><sup>2</sup>"
+    unit: "MeV"
+    digits: 3
+  - key: gap
+    label: "<var>E</var> − <var>pc</var>"
+    unit: "MeV"
+    digits: 3
+  - key: beta
+    label: "<var>v</var>/<var>c</var> = <var>pc</var>/<var>E</var>"
+    unit: ""
+    digits: 4
+say:
+  electron:
+    en: "The side E is longer than pc by {gap} MeV. As pc grows the gap shrinks, and v/c = pc/E nears 1."
+    vi: "Cạnh E dài hơn pc {gap} MeV. Khi pc tăng, hiệu này nhỏ dần và v/c = pc/E tiến tới 1."
+  rest:
+    en: "At rest the triangle is one upright side: E = mc² = 0.511 MeV, K = 0 and v = 0."
+    vi: "Khi đứng yên, tam giác chỉ còn cạnh đứng: E = mc² = 0,511 MeV, K = 0 và v = 0."
+  photon:
+    en: "With m = 0 the triangle closes to a line: E = pc, and v = c at every energy."
+    vi: "Với m = 0, tam giác khép lại thành một đoạn thẳng: E = pc, và v = c ở mọi năng lượng."
+  none:
+    en: "With m = 0 and pc = 0 there is no energy, so there is no particle."
+    vi: "Với m = 0 và pc = 0 thì không có năng lượng, nên không có hạt nào."
+checks:
+  # E = sqrt(pc^2 + (mc^2)^2), K = E - mc^2 and v/c = pc/E, computed in Python with MEC2 of figs/Q1/_q1_02.py;
+  # pc = 1.42 gives the E = 1.51 MeV and pc = 5.49 the E = 5.51 MeV of the still picture
+  - in: {}
+    out: {E: 1.5091454295747249, K: 0.9981464788847249, gap: 0.08914542957472493, beta: 0.9409298614780645, say: electron}
+  - in: {pc: 0}
+    out: {E: 0.51099895069, K: 0, gap: 0.51099895069, beta: 0, say: rest}
+  - in: {pc: 0.3}
+    out: {E: 0.5925537339400377, K: 0.08155478325003773, gap: 0.29255373394003775, beta: 0.5062831990024349, say: electron}
+  - in: {pc: 5.49}
+    out: {E: 5.513730128289404, K: 5.0027311775994034, gap: 0.023730128289403574, beta: 0.9956961752321444, say: electron}
+  - in: {pc: 6}
+    out: {E: 6.021720678311664, K: 5.510721727621664, gap: 0.02172067831166391, beta: 0.9963929448953196, say: electron}
+  - in: {pc: 2, e: 0}
+    out: {E: 2, K: 2, gap: 0, beta: 1, say: photon}
+  - in: {pc: 0, e: 0}
+    out: {E: 0, K: 0, gap: 0, beta: 1, say: none}
