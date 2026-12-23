@@ -130,7 +130,17 @@ The reading along $y$ against $\sin\theta$ for the hinged board of @exr:fan-phon
 ## Misconceptions
 
 ::: exercise exr:fan-claims (Five claims) {level=1 kind=context}
-Each claim below is wrong. For each claim, say what is wrong, and give the correct number. (a) "A box of \qty{80}{N} on a slope of \qty{25}{°} presses on the slope with \qty{80}{N}." (b) "On that slope, the component of the weight along the slope is $F_g\cos\qty{25}{°}$." @fig:fan-exr-claims shows the diagram of the student who made this claim. (c) "A rope that pulls with \qty{50}{N} at \qty{40}{°} puts three forces on a sledge: \qty{50}{N}, \qty{38.3}{N} and \qty{32.1}{N}." (d) "A ball kicked at \qty{18}{m/s} and \qty{35}{°} has no velocity at the top of its path." (e) "A javelin leaves the hand \qty{1.8}{m} above the ground, so it goes furthest at \qty{45}{°}." Give two reasons for this one.
+Each claim below is wrong. For each claim, say what is wrong, and give the correct number.
+
+(a) "A box of \qty{80}{N} on a slope of \qty{25}{°} presses on the slope with \qty{80}{N}."
+
+(b) "On that slope, the component of the weight along the slope is $F_g\cos\qty{25}{°}$." @fig:fan-exr-claims shows the diagram of the student who made this claim.
+
+(c) "A rope that pulls with \qty{50}{N} at \qty{40}{°} puts three forces on a sledge: \qty{50}{N}, \qty{38.3}{N} and \qty{32.1}{N}."
+
+(d) "A ball kicked at \qty{18}{m/s} and \qty{35}{°} has no velocity at the top of its path."
+
+(e) "A javelin leaves the hand \qty{1.8}{m} above the ground, so it goes furthest at \qty{45}{°}." Give two reasons for this one.
 :::
 
 ::: figure fig:fan-exr-claims {fig=s15-01-exr-claims width=0.9}

@@ -189,7 +189,7 @@ A grain on the side of the pile is a body on a slope. It stays at rest up to $\t
 :::
 
 ::: solution exr:fan-suitcase
-(a) Four forces act on the suitcase: the weight, the normal force, the kinetic friction and the tension of the strap. The weight is $F_g = \qty{18}{kg} \times \const{g} = \qty{176.6}{N}$. The strap pulls up with $\qty{80}{N} \times \sin\qty{35}{°} = \qty{45.9}{N}$. By @eq:fan-pull-normal, $F_N = \qty{176.6}{N} - \qty{45.9}{N} = \qty{130.7}{N}$. The friction is $0.40 \times \qty{130.7}{N} = \qty{52.3}{N}$. The forward pull is $\qty{80}{N} \times \cos\qty{35}{°} = \qty{65.5}{N}$. So $F_\text{net} = \qty{65.5}{N} - \qty{52.3}{N} = \qty{13.3}{N}$, and $a = \qty{13.3}{N} / \qty{18}{kg} = \qty{0.74}{m/s^2}$.
+(a) Four forces act on the suitcase: the weight, the normal force, the kinetic friction and the tension of the strap. The weight is $F_g = \qty{18}{kg} \times \const{g} = \qty{176.6}{N}$. The strap pulls up with $\qty{80}{N} \times \sin\qty{35}{°} = \qty{45.9}{N}$. By @eq:fan-pull-normal, $F_N = \qty{176.6}{N} - \qty{45.9}{N} = \qty{130.7}{N}$. The friction is $0.40 \times \qty{130.7}{N} = \qty{52.28}{N}$. The forward pull is $\qty{80}{N} \times \cos\qty{35}{°} = \qty{65.53}{N}$. So $F_\text{net} = \qty{65.53}{N} - \qty{52.28}{N} = \qty{13.25}{N}$, and $a = \qty{13.25}{N} / \qty{18}{kg} = \qty{0.74}{m/s^2}$.
 
 (b) Set $F_\text{net} = 0$ in @eq:fan-pull-net: $F_T\cos\theta - \mu_k F_g + \mu_k F_T\sin\theta = 0$. Collect the terms with $F_T$: $F_T(\cos\theta + \mu_k\sin\theta) = \mu_k F_g$. Divide by the bracket to get the formula.
 
@@ -296,7 +296,7 @@ Five rows agree. Galileo's 8659 is 1 less than 8660, a difference of about 1 par
 :::
 
 ::: hint exr:fan-shot-speed
-Find $v_0$ first for each angle, and then put it into the formula. The best angle lies where two neighbours of the table give about the same range. Near the best angle a change of angle changes the range little, but a change of speed changes it a lot.
+Find $v_0$ first for each angle, and then put it into the formula. The best angle lies where two neighbours of the table give about the same range. Near the best angle a change of angle changes the range little, but a change of speed changes it much more.
 :::
 
 ::: solution exr:fan-shot-speed

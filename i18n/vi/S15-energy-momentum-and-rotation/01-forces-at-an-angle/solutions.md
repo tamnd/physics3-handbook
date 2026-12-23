@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S15-energy-momentum-and-rotation/01-forces-at-an-angle/solutions.md
-source_hash: "668135ef"
+source_hash: "5fbe8758"
 translator: agent
 reviewed_by: ""
 ---
@@ -193,7 +193,7 @@ Hạt cát trên sườn đống cát là một vật trên mặt dốc. Nó đ�
 :::
 
 ::: solution exr:fan-suitcase
-(a) Bốn lực tác dụng lên va li: trọng lượng, phản lực pháp tuyến, lực ma sát trượt và lực căng của quai. Trọng lượng là $F_g = \qty{18}{kg} \times \const{g} = \qty{176.6}{N}$. Quai kéo lên với $\qty{80}{N} \times \sin\qty{35}{°} = \qty{45.9}{N}$. Theo @eq:fan-pull-normal, $F_N = \qty{176.6}{N} - \qty{45.9}{N} = \qty{130.7}{N}$. Lực ma sát là $0{,}40 \times \qty{130.7}{N} = \qty{52.3}{N}$. Lực kéo hướng về phía trước là $\qty{80}{N} \times \cos\qty{35}{°} = \qty{65.5}{N}$. Vậy $F_\text{net} = \qty{65.5}{N} - \qty{52.3}{N} = \qty{13.3}{N}$, và $a = \qty{13.3}{N} / \qty{18}{kg} = \qty{0.74}{m/s^2}$.
+(a) Bốn lực tác dụng lên va li: trọng lượng, phản lực pháp tuyến, lực ma sát trượt và lực căng của quai. Trọng lượng là $F_g = \qty{18}{kg} \times \const{g} = \qty{176.6}{N}$. Quai kéo lên với $\qty{80}{N} \times \sin\qty{35}{°} = \qty{45.9}{N}$. Theo @eq:fan-pull-normal, $F_N = \qty{176.6}{N} - \qty{45.9}{N} = \qty{130.7}{N}$. Lực ma sát là $0{,}40 \times \qty{130.7}{N} = \qty{52.28}{N}$. Lực kéo hướng về phía trước là $\qty{80}{N} \times \cos\qty{35}{°} = \qty{65.53}{N}$. Vậy $F_\text{net} = \qty{65.53}{N} - \qty{52.28}{N} = \qty{13.25}{N}$, và $a = \qty{13.25}{N} / \qty{18}{kg} = \qty{0.74}{m/s^2}$.
 
 (b) Cho $F_\text{net} = 0$ trong @eq:fan-pull-net: $F_T\cos\theta - \mu_k F_g + \mu_k F_T\sin\theta = 0$. Gom các số hạng chứa $F_T$: $F_T(\cos\theta + \mu_k\sin\theta) = \mu_k F_g$. Chia cho biểu thức trong ngoặc để được công thức.
 

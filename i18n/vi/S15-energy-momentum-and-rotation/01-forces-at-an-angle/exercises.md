@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S15-energy-momentum-and-rotation/01-forces-at-an-angle/exercises.md
-source_hash: "c15c2673"
+source_hash: "4dfd483c"
 translator: agent
 reviewed_by: ""
 ---
@@ -134,7 +134,17 @@ Số đọc dọc $y$ theo $\sin\theta$ với tấm ván có bản lề của @e
 ## Các quan niệm sai
 
 ::: exercise exr:fan-claims (Năm khẳng định) {level=1 kind=context}
-Mỗi khẳng định dưới đây đều sai. Với mỗi khẳng định, hãy nói chỗ sai, và cho con số đúng. (a) "Cái hộp nặng \qty{80}{N} trên mặt dốc \qty{25}{°} ép lên mặt dốc với lực \qty{80}{N}." (b) "Trên mặt dốc đó, thành phần của trọng lượng dọc theo mặt dốc là $F_g\cos\qty{25}{°}$." @fig:fan-exr-claims vẽ hình của học sinh đưa ra khẳng định này. (c) "Sợi dây kéo với lực \qty{50}{N} ở góc \qty{40}{°} tác dụng ba lực lên xe trượt tuyết: \qty{50}{N}, \qty{38.3}{N} và \qty{32.1}{N}." (d) "Quả bóng sút với tốc độ \qty{18}{m/s} ở góc \qty{35}{°} không có vận tốc ở đỉnh đường bay." (e) "Cây lao rời tay ở độ cao \qty{1.8}{m} so với mặt đất, nên nó bay xa nhất ở \qty{45}{°}." Hãy nêu hai lí do cho khẳng định này.
+Mỗi khẳng định dưới đây đều sai. Với mỗi khẳng định, hãy nói chỗ sai, và cho con số đúng.
+
+(a) "Cái hộp nặng \qty{80}{N} trên mặt dốc \qty{25}{°} ép lên mặt dốc với lực \qty{80}{N}."
+
+(b) "Trên mặt dốc đó, thành phần của trọng lượng dọc theo mặt dốc là $F_g\cos\qty{25}{°}$." @fig:fan-exr-claims vẽ hình của học sinh đưa ra khẳng định này.
+
+(c) "Sợi dây kéo với lực \qty{50}{N} ở góc \qty{40}{°} tác dụng ba lực lên xe trượt tuyết: \qty{50}{N}, \qty{38.3}{N} và \qty{32.1}{N}."
+
+(d) "Quả bóng sút với tốc độ \qty{18}{m/s} ở góc \qty{35}{°} không có vận tốc ở đỉnh đường bay."
+
+(e) "Cây lao rời tay ở độ cao \qty{1.8}{m} so với mặt đất, nên nó bay xa nhất ở \qty{45}{°}." Hãy nêu hai lí do cho khẳng định này.
 :::
 
 ::: figure fig:fan-exr-claims {fig=s15-01-exr-claims width=0.9}
