@@ -717,6 +717,7 @@
 - id: expanded-uncertainty
   term:
     en: expanded uncertainty
+    vi: độ bất định mở rộng
   forms:
     en: [expanded uncertainties]
   home: F2/13-reporting-a-result
@@ -724,19 +725,22 @@
 - id: coverage-factor
   term:
     en: coverage factor
+    vi: hệ số phủ
   forms:
     en: [coverage factors]
-  home: F2/13-reporting-a-result
+  home: F2/13-reporting-a-result/01-rpt-expanded
   prerequisites: [expanded-uncertainty, coverage-probability]
 - id: effective-degrees-of-freedom
   term:
     en: effective degrees of freedom
-  home: F2/13-reporting-a-result
+    vi: số bậc tự do hiệu dụng
+  home: F2/13-reporting-a-result/02-rpt-dof
   prerequisites: [coverage-factor, type-a-evaluation]
 - id: concise-notation
   term:
     en: concise notation
-  home: F2/13-reporting-a-result
+    vi: cách viết gọn
+  home: F2/13-reporting-a-result/03-rpt-rounding
   prerequisites: [standard-uncertainty, expanded-uncertainty]
 # F3 Mathematical Methods for Physics I
 # The mathematical concepts of F3 (vector, derivative, gradient, divergence, curl, eigenvalue, Fourier coefficient) have their
