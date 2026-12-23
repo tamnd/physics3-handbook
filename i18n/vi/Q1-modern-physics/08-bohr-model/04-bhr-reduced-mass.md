@@ -1,7 +1,7 @@
 ---
 title: Khối lượng rút gọn và hiđrô nặng
 source: content/Q1-modern-physics/08-bohr-model/04-bhr-reduced-mass.md
-source_hash: "4280619b"
+source_hash: "07b76dec"
 translator: agent
 reviewed_by: ""
 ---

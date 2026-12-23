@@ -2,7 +2,7 @@
 title: The reduced mass and heavy hydrogen
 ---
 
-Bohr's H-alpha came out 5 parts in $10^4$ short, and that share is close to $m_\mathrm{e}/m_\mathrm{p}$. The match is no accident. In Section 2 the proton stood still, but the electron pulls on it as hard as it pulls on the electron, so both move. The same small share settled a dispute about helium in 1913. In 1932 it revealed a second kind of hydrogen.
+Bohr's H-alpha came out 5 parts in $10^4$ short, and that share is close to $m_\mathrm{e}/m_\mathrm{p}$. The match is no accident. In Section 2 the proton stood still. But the electron pulls on the proton as hard as the proton pulls on the electron, so both move. The same small share settled a dispute about helium in 1913. In 1932 it revealed a second kind of hydrogen.
 
 ## Two bodies about their centre of mass
 
