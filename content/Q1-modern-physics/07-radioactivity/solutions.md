@@ -22,6 +22,24 @@ title: Solutions
 3. Fifteen classes give 15 terms. The total and the mean both come from the table, so $15 - 2 = 13$ degrees of freedom are left.
 :::
 
+::: answer chk:dcy-chains
+1. Equal activities mean $\lambda_1 N_1 = \lambda_2 N_2$. The decay constants differ, so the numbers differ in the inverse ratio: the member with the shorter life is the rarer one.
+2. The radium is made again from its parent thorium-230, whose half-life of $75\,400$ years keeps its activity nearly constant. So the radium activity grows as $1 - e^{-\lambda t}$ with the radium half-life of 1600 years. After a thousand years it is back to $1 - 2^{-1000/1600} = 35$ percent of its old value.
+3. $A$ falls from 232 to 208, by 24, so there are $24/4 = 6$ alpha decays. These lower $Z$ by 12, but $Z$ falls only from 90 to 82, by 8. So there are 4 beta decays.
+:::
+
+::: answer chk:dcy-energy
+1. The parent atom has $Z$ electrons and the daughter atom $Z + 1$. The emitted electron makes up the difference, so the atomic masses on the two sides hold the same number of electrons. Only the small binding energies of the electrons are left out.
+2. On the line, $\log_{10}(t_{1/2}/\mathrm{s}) = -54.459 + 142.005/\sqrt{Q_\alpha/\mathrm{MeV}}$. It gives 9.05 at $\qty{5}{MeV}$ and $-4.25$ at $\qty{8}{MeV}$. The emitter with $\qty{8}{MeV}$ has the shorter half-life, by a factor of about $10^{13}$. The line holds for polonium, so for other elements this is a rough guide.
+3. Two bodies with a total momentum of zero can share a fixed energy in one way only. So each alpha particle gets the same energy. An electron with a spread of energies means that a third body takes the rest in each decay.
+:::
+
+::: answer chk:dcy-dating
+1. The production of carbon-14 has changed over time, so the activity at the start was not always $\qty{0.226}{Bq}$ per gram. And the Libby half-life is 2 percent too short. The curve, measured on tree rings and other samples of known age, corrects both. After 50 000 years only 0.23 percent of the carbon-14 is left, and the background of the counter hides its decays.
+2. Molten lava loses its argon, so the clock starts with no argon-40 when the lava sets. A rock that lost half of its argon shows half the ratio $N_{\mathrm{Ar}}/N_{\mathrm{K}}$. For a young rock that means about half the true age: the basalt of @ex:dcy-imnaha would give $\qty{8.74e6}{yr}$ instead of $\qty{1.744e7}{yr}$.
+3. The irons hold almost no uranium, so their lead has hardly grown since they formed. Their ratios lie close to $a_0$ and $b_0$, the lead at the start, and fix the low end of the line. The stones, with more uranium, have moved far up the line and fix its slope.
+:::
+
 ## Problems
 
 ::: answer exr:dcy-equations
@@ -146,4 +164,113 @@ In the same way the terms with $k = 0$ and $k = 1$ drop out of $\langle k(k - 1)
 
 ::: solution exr:dcy-count-time
 (a) A relative uncertainty of 1 percent needs $1/\sqrt{N} = 0.01$, so $N = 10\,000$ counts. At 5 counts per second this takes $\qty{2000}{s}$, about 33 minutes. (b) Count for a time $T$ with the source and for $T$ without it. The counts are $10T$ and $5T$ for $T$ in seconds, the net count is $5T$, and its variance is $10T + 5T = 15T$. The relative uncertainty is $\sqrt{15T}/(5T) = 0.01$, so $T = 15/(5 \times 0.01)^2 = \qty{6000}{s}$. The background triples the time for each count, and with the two counts the work takes six times as long.
+:::
+
+::: answer exr:dcy-tmax
+$t_{\max} = \ln(\lambda_2/\lambda_1)/(\lambda_2 - \lambda_1)$, and there $\lambda_1 N_1 = \lambda_2 N_2$.
+:::
+
+::: solution exr:dcy-tmax
+The amount of daughter is largest where $\mathrm{d}N_2/\mathrm{d}t = 0$. By @eq:dcy-bateman this needs $-\lambda_1 e^{-\lambda_1 t} + \lambda_2 e^{-\lambda_2 t} = 0$, or $e^{(\lambda_2 - \lambda_1)t} = \lambda_2/\lambda_1$. Taking the logarithm gives @eq:dcy-tmax. At this moment the second equation of @eq:dcy-chain-rates reads $0 = \lambda_1 N_1 - \lambda_2 N_2$. So $A_1 = A_2$, whatever the two decay constants are. In @fig:dcy-chain-ratios (b) and (c) the two curves cross at $t_{\max}$.
+:::
+
+::: answer exr:dcy-actinium-series
+7 alpha decays and 4 beta-minus decays.
+:::
+
+::: solution exr:dcy-actinium-series
+$A$ falls from 235 to 207, by 28, and only alpha decays change $A$. So there are $28/4 = 7$ alpha decays. They lower $Z$ by 14, from 92 to 78. The chain ends at $Z = 82$, so 4 beta-minus decays raise $Z$ by 4.
+:::
+
+::: answer exr:dcy-basement
+$7.15 \times 10^{9}$ atoms, with a mass of $\qty{2.6e-12}{g}$.
+:::
+
+::: solution exr:dcy-basement
+The whole basement has the activity $A = \qty{300}{Bq/m^3} \times \qty{50}{m^3} = \qty{15000}{Bq}$. The decay constant is $\lambda = 0.693147/(3.8215 \times \qty{86400}{s}) = \qty{2.0993e-6}{s^{-1}}$. So $N = A/\lambda = 7.15 \times 10^{9}$ atoms. Their mass is $N \times \qty{222.02}{g/mol}/(\qty{6.02214e23}{mol^{-1}}) = \qty{2.6e-12}{g}$, a few picograms. A sensitive balance could never find this radon, but a counter finds it with ease.
+:::
+
+::: answer exr:dcy-radium-alpha
+$Q_\alpha = \qty{4870.7}{keV}$ and $K_\alpha = \qty{4784.4}{keV}$.
+:::
+
+::: solution exr:dcy-radium-alpha
+By @eq:dcy-q-alpha, $Q_\alpha = 23667.6 - 16372.0 - 2424.9 = \qty{4870.7}{keV}$. The alpha particle takes the share $M_{\mathrm{Rn}}/(M_{\mathrm{Rn}} + M_{\mathrm{He}}) = 222.0176/226.0202$ of it, so $K_\alpha = \qty{4784.4}{keV}$. The radon atom recoils with the remaining $\qty{86.3}{keV}$.
+:::
+
+::: answer exr:dcy-c14-q
+$\qty{156.5}{keV}$.
+:::
+
+::: solution exr:dcy-c14-q
+By @eq:dcy-q-beta, $Q_{\beta^-} = \qty{3019.89}{keV} - \qty{2863.42}{keV} = \qty{156.47}{keV}$. The nitrogen nucleus is heavy and takes almost no energy, so the end point of the electron spectrum equals the Q value, $\qty{156.5}{keV}$.
+:::
+
+::: answer exr:dcy-potassium-branches
+1. $\qty{1310.9}{keV}$ to calcium-40 and $\qty{1504.4}{keV}$ to argon-40. 2. Yes, with at most $\qty{482.4}{keV}$.
+:::
+
+::: solution exr:dcy-potassium-branches
+1. For the beta-minus branch, @eq:dcy-q-beta gives $Q = -33535.5 + 34846.4 = \qty{1310.9}{keV}$. For electron capture the atom of potassium-40 turns into an atom of argon-40, and the electron numbers on both sides agree. So $Q = -33535.5 + 35039.9 = \qty{1504.4}{keV}$.
+2. In positron decay the nucleus loses one charge, so the daughter atom must shed one electron of its $Z$ electrons. That electron and the created positron both come out of the mass difference. The atomic masses must therefore differ by more than $2m_ec^2$, and the largest kinetic energy of the positron is $\qty{1504.4}{keV} - \qty{1022.0}{keV} = \qty{482.4}{keV}$. Potassium-40 can emit positrons, and NUBASE2020 lists this branch together with electron capture in 10.72 percent of its decays [@kondev2021].
+:::
+
+::: answer exr:dcy-charcoal
+$\qty{8041}{yr}$, and the conventional age $\qty{7855}{yr}$ BP.
+:::
+
+::: solution exr:dcy-charcoal
+The ratio is $A_0/A = 0.226/0.085 = 2.6588$, and $\ln 2.6588 = 0.97788$. By @eq:dcy-age, $t = (\qty{5700}{yr}/0.693147) \times 0.97788 = \qty{8041}{yr}$. The same formula with 5568 years gives $\qty{7855}{yr}$ BP. The conventional age is 2.3 percent shorter, as the half-lives are.
+:::
+
+::: answer exr:dcy-young-lava
+$\qty{1.72e5}{yr}$.
+:::
+
+::: solution exr:dcy-young-lava
+With $\lambda/\lambda_{\mathrm{e}} = 5.543/0.581 = 9.540$, @eq:dcy-kar-age gives $t = \ln(1 + 9.540 \times 10^{-5})/\qty{5.543e-10}{yr^{-1}} = \qty{1.721e5}{yr}$.
+:::
+
+::: answer exr:dcy-kar-short
+The short form gives $\qty{1.752e7}{yr}$ against $\qty{1.744e7}{yr}$, so it is 0.5 percent too large.
+:::
+
+::: solution exr:dcy-kar-short
+Write $x = (\lambda/\lambda_{\mathrm{e}})(N_{\mathrm{Ar}}/N_{\mathrm{K}})$. When $\lambda t \ll 1$, $x$ is small too, and $\ln(1 + x) \approx x$. Then $t \approx x/\lambda = N_{\mathrm{Ar}}/(\lambda_{\mathrm{e}} N_{\mathrm{K}})$. In a short time the potassium hardly decreases, so argon builds up at the steady rate $\lambda_{\mathrm{e}} N_{\mathrm{K}}$. For the basalt, $N_{\mathrm{Ar}}/N_{\mathrm{K}} = 1.0179 \times 10^{-3}$, and the short form gives $1.0179 \times 10^{-3}/\qty{5.81e-11}{yr^{-1}} = \qty{1.752e7}{yr}$. The full formula gives $\qty{1.744e7}{yr}$, so the short form is 0.5 percent too large, because $x = 0.0097$ is small but not zero.
+:::
+
+::: answer exr:dcy-patterson-slope
+$t = \qty{4.557e9}{yr}$.
+:::
+
+::: solution exr:dcy-patterson-slope
+Call the right side of @eq:dcy-isochron $f(t)$, with $\lambda_{235} = \qty{9.72e-10}{yr^{-1}}$ and $\lambda_{238} = \qty{1.537e-10}{yr^{-1}}$. Then $f(\qty{4.55e9}{yr}) = 0.5900$ and $f(\qty{4.56e9}{yr}) = 0.5940$. The slope 0.5927 lies between them, and halving the interval a few more times gives $t = \qty{4.557e9}{yr}$. Patterson's paper gives $(4.55 \pm 0.07) \times 10^{9}$ years.
+:::
+
+::: answer exr:dcy-background-energy
+$\qty{0.168}{J}$.
+:::
+
+::: solution exr:dcy-background-energy
+For gamma rays $w_R = 1$, and for a dose spread evenly through the body the effective dose equals the equivalent dose. So $D = \qty{2.4}{mGy} = \qty{2.4e-3}{J/kg}$, and the body absorbs $\qty{2.4e-3}{J/kg} \times \qty{70}{kg} = \qty{0.168}{J}$ in the year. That is the energy needed to lift an apple of $\qty{100}{g}$ by $\qty{17}{cm}$. So little energy can still do harm, because each ray leaves its energy in a few molecules and can break them.
+:::
+
+::: answer exr:dcy-alpha-weight
+$\qty{20}{mSv}$; $\qty{20}{mGy}$ of gamma rays.
+:::
+
+::: solution exr:dcy-alpha-weight
+With $w_R = 20$ for alpha particles, $H = 20 \times \qty{1}{mGy} = \qty{20}{mSv}$. Gamma rays have $w_R = 1$, so they need an absorbed dose of $\qty{20}{mGy}$ for the same equivalent dose.
+:::
+
+::: answer exr:dcy-c14-inventory
+About $2.2 \times 10^{30}$ atoms, or 50 tonnes.
+:::
+
+::: hint exr:dcy-c14-inventory
+Take the production and the decay to balance. In that steady state the number of atoms made each second equals the activity $\lambda N$.
+:::
+
+::: solution exr:dcy-c14-inventory
+The Earth, with the radius $\qty{6371}{km}$, has the area $4\pi R^2 = \qty{5.10e18}{cm^2}$. So it makes $P = 1.64 \times 5.10 \times 10^{18} = \qty{8.37e18}{s^{-1}}$ atoms of carbon-14 each second. In the steady state $\lambda N = P$, so $N = P\tau$ with the mean life $\tau = \qty{5700}{yr}/0.693147 = \qty{8223}{yr} = \qty{2.595e11}{s}$. That gives $N = 2.17 \times 10^{30}$ atoms. With the molar mass $\qty{14.003}{g/mol}$ their mass is $\qty{5.05e7}{g}$, about 50 tonnes.
 :::

@@ -44,7 +44,7 @@ def lab_setup(c):
            width=style.CTRL, closed=True, fill="ink!60")
     c.path([(-0.12, YT), (0.0, YT)], color="ink", width=style.GRID)
     c.text((-0.12, YT), "tape", pos="left", gap=2)
-    ph.dimension(c, (-0.55, 0.0), (-0.55, YT), r"1.50\,\mathrm{m}", offset=0.0)
+    ph.dimension(c, (-1.3, 0.0), (-1.3, YT), r"1.50\,\mathrm{m}", offset=0.0)
     # the stack at the tape, its path, and two paler cases on the way
     c.path([(XC, YT - 0.02), (XC, 0.06)], color="muted", width=style.CTRL, dash="dashed", arrow="->")
     for y in (0.95, 0.35):
@@ -59,7 +59,7 @@ def lab_setup(c):
     c.text((XP + 0.25, 0.32), "books", pos="right", gap=3)
     c.rounded_rect(XP - 0.03, 0.66, XP + 0.03, 0.98, 0.01, color="ink", width=style.CTRL, fill="ink!70")
     lens = (XP - 0.035, YL)
-    for q in ((0.0, 0.0), (0.0, YT + 0.25)):
+    for q in ((0.0, 0.0), (0.0, YT + 0.4)):
         c.path([lens, q], color="muted", width=style.GRID, dash="dashed")
     c.text((XP + 0.03, 0.9), "phone", pos="right", gap=3)
     ph.dimension(c, (0.0, 0.0), (XP, 0.0), None, offset=-0.2)

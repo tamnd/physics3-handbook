@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-08-jurin-log.py in Vietnamese.
+'tallest tree': 'cây cao nhất'
+'tree vessel': 'mạch gỗ'
+'tube': 'ống'
+? 'A graph on log axes of the height of capillary rise, from 1 mm to 1 km, against the radius of the tube, from 0.1 µm to 1 cm. A straight line falls from the upper left to the lower right, one step in height for each step in radius. Three dots on it are labelled: the tallest tree near 0.13 µm and 112.7 m, a tree vessel at 25 µm and 0.59 m, and a tube at 0.5 mm and 3 cm. A shaded band covers the radii from 1 mm to 1 cm, a dotted vertical line in it is labelled l_c, and the line is dashed inside the band.'
+: 'Một đồ thị trên các trục lôgarit của chiều cao của sự dâng mao dẫn, từ 1 mm tới 1 km, theo bán kính của ống, từ 0,1 µm tới 1 cm. Một đường thẳng đi xuống từ phía trên bên trái tới phía dưới bên phải, chiều cao giảm một bậc khi bán kính tăng một bậc. Ba chấm trên đường có nhãn: cây cao nhất gần 0,13 µm và 112,7 m, mạch gỗ ở 25 µm và 0,59 m, và ống ở 0,5 mm và 3 cm. Một dải tô màu phủ các bán kính từ 1 mm tới 1 cm, một đường thẳng đứng chấm chấm trong dải có nhãn l_c, và đường thẳng là nét đứt bên trong dải.'

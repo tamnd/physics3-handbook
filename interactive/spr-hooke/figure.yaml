@@ -1,0 +1,72 @@
+# S14, chapter 12, fig:spr-hooke-graph (sec:spr-hooke). The test spring of figs/S14/_s14_12a.py: natural length
+# 0.100 m, k = 25 N/m, loads of 100 g, so the force on the spring is n times 0.981 N with g = 9.81 m/s^2. Up to the
+# limit of proportionality, F_P = 5.5 N, the extension is x = F/k (eq:spr-hooke); past it the model of the helper is
+# x = F/k + BEND (F - F_P)^2 with BEND = 0.03 m/N^2. The elastic limit is F_E = 6.0 N; past it, the loads taken off
+# leave the spring longer by x - F/k. The reader adds or takes off loads of 100 g, one to seven. The start value,
+# three loads, is the last spring of the still figs/S14/s14-12-loads.py (11.77 cm), and the graph is the still
+# figs/S14/s14-12-hooke-graph.py.
+inputs:
+  - key: n
+    label:
+      en: "Number of loads of 100 g"
+      vi: "Số quả nặng 100 g"
+    min: 1
+    max: 7
+    step: 1
+    start: 3
+readout:
+  - key: F
+    label:
+      en: "Force on the spring, <var>F</var>"
+      vi: "Lực kéo lò xo, <var>F</var>"
+    unit: "N"
+    digits: 3
+  - key: x
+    label:
+      en: "Extension, <var>x</var>"
+      vi: "Độ giãn, <var>x</var>"
+    unit: "m"
+    digits: 4
+  - key: Fx
+    label: "<var>F</var>/<var>x</var>"
+    unit: "N/m"
+    digits: 1
+  - key: set
+    label:
+      en: "Extension left when the loads come off"
+      vi: "Độ giãn còn lại khi bỏ quả nặng ra"
+    unit: "m"
+    digits: 4
+say:
+  line:
+    en: "The point lies on the straight line, and F/x is the spring constant, {Fx} N/m. Below the limit of proportionality, the force is proportional to the extension: F = kx."
+    vi: "Điểm nằm trên đường thẳng, và F/x bằng độ cứng của lò xo, {Fx} N/m. Dưới giới hạn tỉ lệ, lực tỉ lệ với độ giãn: F = kx."
+  bend:
+    en: "The force is past P, the limit of proportionality, so F = kx no longer holds. The spring stretches more than F/k, and F/x falls to {Fx} N/m. Below E it still goes back to its natural length."
+    vi: "Lực đã vượt quá P, giới hạn tỉ lệ, nên F = kx không còn đúng. Lò xo giãn nhiều hơn F/k, và F/x giảm còn {Fx} N/m. Dưới E, lò xo vẫn trở về chiều dài tự nhiên."
+  set:
+    en: "The force is past E, the elastic limit, and F = kx no longer holds. When the loads come off, the spring stays {set} m longer than before."
+    vi: "Lực đã vượt quá E, giới hạn đàn hồi, và F = kx không còn đúng. Khi bỏ quả nặng ra, lò xo vẫn dài hơn lúc đầu {set} m."
+# The values, from python3 with g = 9.81 m/s^2 and the model of the helper (F = n * 0.1 * 9.81 in this order):
+# n = 3: F = 2.9430000000000005 N, x = F/k = 0.11772000000000002 m; n = 1: 0.039240000000000004 m; n = 5:
+# 0.1962 m; n = 6: x = 0.23990988000000008 m > F/k = 0.23544000000000004 m, F/x = 24.534212596830105 N/m;
+# n = 7: x = 0.3307406700000001 m > F/k = 0.27468000000000004 m, F/x = 20.762490443041063 N/m, and the spring keeps
+# 0.05606067000000009 m when the loads come off. P is at 0.22 m and E at 0.2475 m.
+checks:
+  # the start values: three loads, x = F/k (the last spring of fig:spr-loads, 11.77 cm)
+  - in: {}
+    out: {F: 2.9430000000000005, x: 0.11772000000000002, Fk: 0.11772000000000002, Fx: 25, hooke: true, set: 0,
+      xP: 0.22, xE: 0.2475, say: line}
+  # two other loads below the limit of proportionality: x = F/k
+  - in: {n: 1}
+    out: {F: 0.9810000000000001, x: 0.039240000000000004, Fk: 0.039240000000000004, hooke: true, say: line}
+  - in: {n: 5}
+    out: {F: 4.905, x: 0.1962, Fk: 0.1962, hooke: true, say: line}
+  # past the limit of proportionality, below the elastic limit: x is more than F/k, and nothing is left after
+  - in: {n: 6}
+    out: {x: 0.23990988000000008, Fk: 0.23544000000000004, over: 0.004469880000000037, hooke: false,
+      Fx: 24.534212596830105, set: 0, say: bend}
+  # past the elastic limit: x is more than F/k, and the spring keeps a permanent extension
+  - in: {n: 7}
+    out: {x: 0.3307406700000001, Fk: 0.27468000000000004, hooke: false, Fx: 20.762490443041063,
+      set: 0.05606067000000009, say: set}

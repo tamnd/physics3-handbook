@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.81pt" height="164.58pt" viewBox="0 0 283.81 164.58">
 <!-- figure b1-07-exr-trip from figs/B1/b1-07-exr-trip.py, function trip; fig:bol-exr-trip -->
-<metadata id="m3-figure">{"name": "b1-07-exr-trip", "source": "figs/B1/b1-07-exr-trip.py", "function": "trip", "labels": ["fig:bol-exr-trip"], "sha256": "ade2b4069099c22d7acb960d16d6ed436f6920fdc496d1c471a8a7b89f423bd6", "alt": "A graph of the pressure in kilopascals, from 82 to 102, against the height in metres, from 0 to 1500. A solid curve falls from 101.3 kPa at 0 m to 84.6 kPa at 1500 m. Seven dots, the simulated readings, lie on a curve of the same shape about 0.7 to 0.8 kPa below it, from 100.54 kPa at 0 m to 83.85 kPa at 1500 m."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-exr-trip", "source": "figs/B1/b1-07-exr-trip.py", "function": "trip", "labels": ["fig:bol-exr-trip"], "sha256": "f1536dc2961f4eb41d80b75b4742b920ed373dffb7c103499dd61e5f2dcdccf6", "alt": "A graph of the pressure in kilopascals, from 82 to 102, against the height in metres, from 0 to 1500. A solid curve falls from 101.3 kPa at 0 m to 84.6 kPa at 1500 m. Seven dots, the simulated readings, lie on a curve of the same shape about 0.7 to 0.8 kPa below it, from 100.54 kPa at 0 m to 83.85 kPa at 1500 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

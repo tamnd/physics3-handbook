@@ -50,5 +50,5 @@ Cả hai đều là khoảng 95 phần trăm cho cùng một đầu ra. Khoảng
 ::: check chk:mcp-coverage
 1. Một lượt chạy $M = 2 \times 10^5$ lần thử được sắp xếp. Các vị trí $r$ và $r + q$ nào cho khoảng đối xứng 95 phần trăm?
 2. Vì sao không thể tìm khoảng ngắn nhất của một đầu ra lệch chỉ từ $\tilde{y}$ và $u(\tilde{y})$?
-3. Trong @ex:mcp-intensity, tỉ lệ nào của các tỉ số mô phỏng nằm dưới đầu dưới của khoảng ngắn nhất?
+3. Trong @ex:mcp-intensity, bao nhiêu phần của các tỉ số mô phỏng nằm dưới đầu dưới của khoảng ngắn nhất?
 :::

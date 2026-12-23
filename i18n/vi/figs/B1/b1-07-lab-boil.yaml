@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-07-lab-boil.py in Vietnamese.
+'$p\;(\mathrm{kPa})$': '$p\;(\mathrm{kPa})$'
+'Hanoi': 'Hà Nội'
+'Đà Lạt': 'Đà Lạt'
+'Fansipan': 'Phan Xi Păng'
+'simulated readings': 'số đọc mô phỏng'
+? 'A graph of the boiling point of water in degrees Celsius, from 88 to 102, against the pressure of the air in kilopascals, from 65 to 105. A solid curve rises from about 88 °C at 65 kPa to about 101 °C at 105 kPa, bending down a little. Three groups of dots lie on or close to the curve: four labelled Hanoi near 101 kPa and 100 °C, two labelled Đà Lạt near 84.6 kPa and 94.8 °C, and two labelled Fansipan near 68.9 kPa and 89.5 °C. A dot at the top left explains the dots: simulated readings.'
+: 'Một đồ thị của nhiệt độ sôi của nước tính bằng độ C, từ 88 tới 102, theo áp suất không khí tính bằng kilôpascal, từ 65 tới 105. Một đường liền đi lên từ khoảng 88 °C ở 65 kPa tới khoảng 101 °C ở 105 kPa, hơi cong xuống. Ba nhóm chấm nằm trên hoặc gần đường cong: bốn chấm có nhãn Hà Nội gần 101 kPa và 100 °C, hai chấm có nhãn Đà Lạt gần 84,6 kPa và 94,8 °C, và hai chấm có nhãn Phan Xi Păng gần 68,9 kPa và 89,5 °C. Một chấm ở góc trên bên trái giải thích các chấm: số đọc mô phỏng.'

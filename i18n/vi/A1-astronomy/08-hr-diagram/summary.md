@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/08-hr-diagram/summary.md
-source_hash: "dfceb7c4"
+source_hash: "8636e949"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -19,6 +19,7 @@ reviewed_by: ""
 - Khối lượng và độ trưng. Trên dãy chính $L/L_\odot = (M/M_\odot)^a$ (@eq:hrd-mass-luminosity). Các sao trong danh sách cho $a = 3{,}86$ (@fig:hrd-mass-luminosity), với hệ số góc giảm từ khoảng 4,2 cho các sao nhẹ xuống 3,2 cho các sao nặng. Dãy chính là một dãy khối lượng, từ $0{,}08\,M_\odot$ đến khoảng $150\,M_\odot$ (@fig:hrd-ms-mass).
 - Thời gian sống. Nhiên liệu tỉ lệ với $M$ và được tiêu với tốc độ $L$, nên $t_\mathrm{MS} \propto M^{-2{,}5}$, khoảng mười tỉ năm với Mặt Trời (@eq:hrd-lifetime, @fig:hrd-lifetime). Một ngôi sao $2\,M_\odot$ sống 1,8 tỉ năm, và một ngôi sao $0{,}5\,M_\odot$ sống 57 tỉ năm, lâu hơn tuổi của Vũ trụ (@ex:hrd-lifetimes).
 - Cụm sao. Các sao của một cụm có chung một tuổi và một khoảng cách. Dãy chính của cụm kết thúc ở điểm rẽ, nơi các sao có thời gian sống bằng tuổi của cụm đang rời khỏi nó (@eq:hrd-turn-off-mass, @fig:hrd-clusters). Điểm rẽ của M67 cho tuổi khoảng 3,4 tỉ năm (@ex:hrd-cluster-age).
+- Một biểu đồ HR từ Gaia. Cấp sao tuyệt đối là $M_G = G + 5 \log_{10} \varpi - 10$ khi $\varpi$ tính bằng mas, với sai số $\sigma_{M_G} = 2{,}17\,\sigma_\varpi/\varpi$ (@eq:hrd-gaia-mg, @eq:hrd-gaia-error, @ex:hrd-gaia-star). Bài thực hành lấy 2,21 phần trăm ngẫu nhiên của các ngôi sao trong $\qty{100}{pc}$ và giữ các sao có $\sigma_\varpi/\varpi < 0{,}1$. Còn lại 7765 sao: 6523 sao trên dãy chính, 1218 sao dưới đường của các sao lùn trắng và 24 sao khổng lồ (@fig:hrd-lab-diagram). Ở màu của Mặt Trời, dãy chính trải ra khoảng 0,47 mag về mỗi phía, lớn hơn nhiều so với sai số, và cụm Hyades tạo thành một dải hẹp hơn (@fig:hrd-lab-hyades). Một phép cắt lỏng để các nguồn mờ bị hỏng lấp khoảng trống phía trên các sao lùn trắng, còn một phép cắt chặt làm mất các sao lùn trắng mờ.
 
 | Đại lượng | Kí hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |
@@ -34,6 +35,8 @@ reviewed_by: ""
 | hệ thức khối lượng - độ trưng | $L/L_\odot$ | $(M/M_\odot)^a$ | 1 |
 | thời gian sống trên dãy chính | $t_\mathrm{MS}$ | $\qty{1.0e10}{yr} \times (M/M_\odot)^{-2{,}5}$ | yr |
 | khối lượng tại điểm rẽ | $M_\mathrm{to}/M_\odot$ | $(t/\qty{1.0e10}{yr})^{-0{,}4}$ | 1 |
+| cấp sao tuyệt đối từ Gaia, $\varpi$ tính bằng mas | $M_G$ | $G + 5 \log_{10} \varpi - 10$ | mag |
+| sai số của nó do thị sai | $\sigma_{M_G}$ | $(5/\ln 10)\,\sigma_\varpi/\varpi$ | mag |
 
 ## Kí hiệu
 
@@ -60,3 +63,4 @@ reviewed_by: ""
 | $a$ | số mũ của hệ thức khối lượng - độ trưng | @sec:hrd-mass-luminosity |
 | $t_\mathrm{MS}$ | thời gian sống trên dãy chính của một ngôi sao | @sec:hrd-lifetimes |
 | $M_\mathrm{to}$ | khối lượng của các sao tại điểm rẽ của một cụm | @sec:hrd-lifetimes |
+| $\sigma_{M_G}$ | sai số của $M_G$ do sai số của thị sai | @sec:hrd-gaia-lab |

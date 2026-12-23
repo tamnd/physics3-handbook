@@ -1,16 +1,16 @@
 ---
 title: Nóng chảy, sôi, bay hơi
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/02-bol-phase-changes.md
-source_hash: "24174bed"
+source_hash: "83081011"
 translator: agent
 reviewed_by: ""
 ---
 
-Một ấm điện đun sôi một lít nước trong chưa đầy ba phút. Nếu cứ để đun tiếp, nó cần gần hai mươi phút nữa để nước sôi cạn. Một vũng nước trên đường khô hết trong một buổi chiều ở $\qty{30}{°C}$, mà không hề sôi. Cả ba việc đều cần năng lượng, và lượng năng lượng ấy lớn. Trong mục này ta theo dõi năng lượng đó, bằng nhiệt ẩn của T1 và dữ liệu của nước.
+Một ấm điện đun sôi một lít nước trong chưa đầy ba phút. Nếu cứ để đun tiếp, nó cần gần hai mươi phút nữa để nước sôi cạn. Một vũng nước trên đường khô hết trong một buổi chiều ở $\qty{30}{°C}$, mà không hề sôi. Đun nóng, đun cạn và phơi khô đều cần năng lượng, và lượng năng lượng ấy lớn. Nhiệt ẩn của T1 và dữ liệu của nước cho thấy năng lượng ấy đi về đâu.
 
 ## Đường đun nóng của ấm điện
 
-Đặt một nồi nước có nhiệt kế lên bếp. Số đọc tăng lên trong vài phút rồi dừng lại ở nhiệt độ sôi. Lửa vẫn cháy, nhưng nhiệt độ không tăng nữa. T1 theo dõi nhiệt đi vào nước trong đoạn nằm ngang này (@sec:cal-latent-heat). Nhiệt ấy biến nước thành hơi mà không làm nước nóng thêm. Để làm sôi cạn khối lượng $m$ cần nhiệt $Q = mL_\mathrm{v}$ (@eq:cal-latent), với nhiệt hóa hơi riêng $L_\mathrm{v} = \qty{2256}{kJ/kg}$ ở $\qty{100}{°C}$. Để làm tan nước đá cần $L_\mathrm{f} = \qty{334}{kJ/kg}$ ở $\qty{0}{°C}$.
+Đặt một nồi nước có nhiệt kế lên bếp. Số đọc tăng lên trong vài phút rồi dừng lại ở nhiệt độ sôi, dù lửa vẫn cháy. Nhiệt đi vào nước trong đoạn nằm ngang này không mất đi. Như T1 đã thấy, nó biến nước thành hơi mà không làm nước nóng thêm (@sec:cal-latent-heat). Để làm sôi cạn khối lượng $m$ cần nhiệt $Q = mL_\mathrm{v}$ (@eq:cal-latent), với nhiệt hóa hơi riêng $L_\mathrm{v} = \qty{2256}{kJ/kg}$ ở $\qty{100}{°C}$. Để làm tan nước đá cần $L_\mathrm{f} = \qty{334}{kJ/kg}$ ở $\qty{0}{°C}$.
 
 ::: example ex:bol-boil-away (Đun sôi cạn một lít nước)
 Một ấm điện $\qty{2.0}{kW}$ chứa $\qty{1.00}{kg}$ nước ở $\qty{20}{°C}$. Cần bao nhiêu năng lượng để đun nước tới sôi, và bao nhiêu để nước sôi cạn hết? Mỗi phần kéo dài bao lâu, nếu toàn bộ công suất đi vào nước?
@@ -40,7 +40,7 @@ Nhiệt hóa hơi riêng của nước, $L_\mathrm{v} = h_\mathrm{v} - h_\mathrm
 
 ## Bay hơi dưới nhiệt độ sôi
 
-Vũng nước khô mà không sôi, và quần áo ướt phơi trong bóng râm vẫn khô. Vậy nước biến thành hơi ở nhiệt độ thấp hơn nhiều so với $\qty{100}{°C}$. Để thấy vì sao, hãy nhìn các phân tử gần mặt nước (@fig:bol-evaporation a). Chúng chuyển động theo mọi hướng, với năng lượng trải rộng. Một phân tử trong chất lỏng bị các phân tử bên cạnh giữ lại. Để thoát ra, nó cần năng lượng $L_\mathrm{v}M/N_\mathrm{A}$, với $M = \qty{0.018015}{kg/mol}$ cho nước. Ở $\qty{25}{°C}$, nơi $L_\mathrm{v} = \qty{2442}{kJ/kg}$, năng lượng này là $\qty{7.30e-20}{J}$, hay $\qty{0.456}{eV}$. Năng lượng nhiệt $k_\mathrm{B}T$ chỉ là $\qty{0.0257}{eV}$, khoảng một phần mười tám của nó.
+Vũng nước khô mà không sôi, và quần áo ướt phơi trong bóng râm vẫn khô. Vậy nước biến thành hơi ở nhiệt độ thấp hơn nhiều so với $\qty{100}{°C}$. Để thấy vì sao, hãy nhìn các phân tử gần mặt nước (@fig:bol-evaporation a). Chúng chuyển động theo mọi hướng với năng lượng trải rộng, và mỗi phân tử bị các phân tử bên cạnh giữ lại. Để thoát ra, một phân tử cần năng lượng $L_\mathrm{v}M/N_\mathrm{A}$, với $M = \qty{0.018015}{kg/mol}$ cho nước. Ở $\qty{25}{°C}$, nơi $L_\mathrm{v} = \qty{2442}{kJ/kg}$, năng lượng này là $\qty{7.30e-20}{J}$, hay $\qty{0.456}{eV}$. Năng lượng nhiệt $k_\mathrm{B}T$ chỉ là $\qty{0.0257}{eV}$, khoảng một phần mười tám của nó.
 
 Vì vậy chỉ một số ít phân tử nhanh nhất ở mặt nước thoát ra được, và chúng mang đi nhiều năng lượng hơn phần của mình. Đó là *sự bay hơi*: các phân tử thoát khỏi bề mặt chất lỏng ở bất kì nhiệt độ nào. Các phân tử ở lại trung bình chậm hơn, nên chất lỏng nguội đi. Mồ hôi làm mát da theo cách này (T1, @sec:cal-latent-heat). Khi có gió, các phân tử đã thoát bị thổi đi, và luôn có phân tử mới thoát ra. Vũng nước nhỏ dần cho tới khi hết hẳn.
 

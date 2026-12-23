@@ -127,7 +127,7 @@ For a normal output the end lies at $1.96\,u$ from the mean, where $g = 0.05844/
 :::
 
 ::: answer exr:mcp-short-pendulum
-(a) $g = \qty{9.870}{m/s^2}$, $u(g) = \qty{0.990}{m/s^2}$, from 7.929 m/s² to 11.810 m/s². (b) 0.074 m/s². (c) 0.255 m/s² and 0.334 m/s², below $\delta$ for one digit and above it for two. (d) Time many periods at once.
+(a) $g = \qty{9.870}{m/s^2}$, $u(g) = \qty{0.990}{m/s^2}$, from 7.929 m/s² to 11.810 m/s². (b) 0.074 m/s². (c) 0.255 m/s² and 0.334 m/s², below $\delta$ for one digit and above it for two. (d) Time about 50 periods at once.
 :::
 
 ::: solution exr:mcp-short-pendulum
@@ -137,7 +137,7 @@ For a normal output the end lies at $1.96\,u$ from the mean, where $g = 0.05844/
 
 (c) The lower ends differ by $8.184 - 7.929 = \qty{0.255}{m/s^2}$ and the upper ends by $12.145 - 11.810 = \qty{0.334}{m/s^2}$. To one digit, $u = \qty{1}{m/s^2}$ and $\delta = \qty{0.5}{m/s^2}$, and both differences are smaller. To two digits, $u = \qty{0.99}{m/s^2}$ and $\delta = \qty{0.005}{m/s^2}$, and both are far larger.
 
-(d) Time 20 periods at once. The reaction error stays the same, so $u(T)/T$ falls to 0.25 percent, and $1/T^2$ is then close to a line across the spread of $T$.
+(d) Time 50 periods at once. The reaction error stays the same, so $u(T)$ falls to 0.001 s, or 0.1 percent of $T$, and $u(g)$ to 0.081 m/s². The factor $1/T^2$ is then close to a line across the spread of $T$. The ends of the simulated interval lie less than 0.0002 m/s² above those of the law, well within $\delta = \qty{0.0005}{m/s^2}$. With 20 periods they still lie about 0.0009 m/s² above, which is too much.
 :::
 
 ::: answer exr:mcp-angle

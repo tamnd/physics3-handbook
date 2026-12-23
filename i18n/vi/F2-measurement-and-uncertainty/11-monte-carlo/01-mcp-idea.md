@@ -33,7 +33,7 @@ Hai điện trở 100 Ω được mắc nối tiếp. Mỗi điện trở có du
 
 *Kiểm tra.* Tổng của hai phân bố chữ nhật bằng nhau có phân bố tam giác của @sec:ins-other-shapes, ở đây trên đoạn từ 198 Ω đến 202 Ω. Một phần $(1 - x/a)^2$ của một phân bố tam giác có nửa độ rộng $a$ nằm ngoài $\pm x$. Đặt phần đó bằng 0,05 thì được $x = a(1 - \sqrt{0{,}05}) = \qty{1.553}{\ohm}$, và mô phỏng tái tạo đúng giá trị này.
 
-*Ý nghĩa.* Mô hình là tuyến tính, nên luật lan truyền cho $u(R)$ đúng. Khoảng của nó rộng quá 3 phần trăm, vì đầu ra là một hình tam giác, không phải một hình chuông. Một độ bất định chuẩn chỉ cần phương sai của các đầu vào. Một khoảng phủ cần hình dạng của đầu ra, và mô phỏng cho hình dạng đó.
+*Ý nghĩa.* Mô hình là tuyến tính, nên luật lan truyền cho $u(R)$ đúng. Khoảng của nó rộng hơn mức đúng 3 phần trăm, vì đầu ra là một hình tam giác, không phải một hình chuông. Một độ bất định chuẩn chỉ cần phương sai của các đầu vào. Một khoảng phủ cần hình dạng của đầu ra, và mô phỏng cho hình dạng đó.
 :::
 
 ::: figure fig:mcp-sum {fig=f2-11-sum width=1}

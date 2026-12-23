@@ -14,7 +14,7 @@ Chương 6 đã ngắm một tòa tháp ở 85 độ và thấy rằng luật la
 
 Một máy tính có thể kiểm tra điều này mà không cần đạo hàm nào. Nó rút một khoảng cách và một góc từ phân bố của chúng, tính chiều cao, và làm như vậy một triệu lần. @fig:mcp-opening cho thấy một triệu chiều cao đó dưới dạng biểu đồ tần suất, và đó không phải hình chuông của luật lan truyền. Nó đi lên dốc ở bên trái và thoải dần về bên phải, vì hàm tang tăng ngày càng nhanh khi góc tiến tới 90 độ. Trung bình của các chiều cao mô phỏng là 57,31 m và độ lệch chuẩn của chúng là 6,03 m. Trong các chiều cao đó, 95 phần trăm nằm giữa 47,22 m và 70,74 m. Cả hai đầu đều nằm cao hơn hai đầu của luật lan truyền, đầu dưới cao hơn 1,85 m và đầu trên cao hơn 2,68 m.
 
-Bạn nên báo cáo khoảng nào? Một triệu chiều cao suy ra từ các phân bố đã nêu của $d$ và $\theta$, và phép gần đúng duy nhất là số lượng hữu hạn của chúng. Luật lan truyền chỉ giữ đường tiếp tuyến của $h(\theta)$. Khi hai cách không khớp nhau và mô phỏng đã chạy đủ lâu, mô phỏng là chỉ dẫn tốt hơn. Đây là lan truyền Monte Carlo. JCGM, tổ chức công bố GUM, đưa ra các quy tắc của nó trong một phụ bản của GUM, JCGM 101 [@jcgm2008mc].
+Bạn nên báo cáo khoảng nào? Một triệu chiều cao suy ra từ các phân bố đã nêu của $d$ và $\theta$, và phép gần đúng duy nhất là số lượng hữu hạn của chúng. Luật lan truyền chỉ giữ đường tiếp tuyến của $h(\theta)$. Khi hai cách không khớp nhau và mô phỏng đã chạy đủ lâu, mô phỏng là chỉ dẫn tốt hơn. Đây là lan truyền Monte Carlo. JCGM, tổ chức công bố GUM, đưa ra các quy tắc của nó trong một bản bổ sung của GUM, JCGM 101 [@jcgm2008mc].
 
 Ta bắt đầu với ý tưởng và luật số lớn đứng sau nó. Sau đó ta theo các bước của JCGM 101: số ngẫu nhiên cho từng phân bố, số lần thử, và khoảng phủ của đầu ra. Cuối cùng là các mô hình mà luật lan truyền thất bại, và điều mô phỏng cho thấy ở mỗi mô hình.
 
@@ -33,7 +33,7 @@ Chương này dùng luật lan truyền (@sec:prp-law) và các thất bại c�
 
 ::: check chk:mcp-ready
 1. Hai điện trở mắc nối tiếp, $R = R_1 + R_2$, mỗi điện trở nằm giữa 99 Ω và 101 Ω với phân bố chữ nhật. Tìm $u(R)$ theo luật lan truyền. (@sec:prp-law)
-2. Tỉ lệ nào của một phân bố Gauss nằm trong phạm vi $\pm 1{,}96\sigma$ quanh trung bình của nó? (@sec:dis-gaussian)
+2. Bao nhiêu phần trăm của một phân bố Gauss nằm trong phạm vi $\pm 1{,}96\sigma$ quanh trung bình của nó? (@sec:dis-gaussian)
 3. Một biểu đồ tần suất của 1000 giá trị có một khoảng rộng 0,5 chứa 120 giá trị trong số đó. Khoảng đó cho thấy mật độ bằng bao nhiêu? (@sec:dis-histograms)
 :::
 

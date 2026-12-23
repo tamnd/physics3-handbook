@@ -1,7 +1,7 @@
 title: Radioactivity and the decay law
 budget: 48
-concepts: [radioactivity, alpha-decay, beta-decay, gamma-decay, decay-law, decay-constant, mean-life, half-life, activity, poisson-counting]
-figures: [q1-07-opening, q1-07-ranges, q1-07-bending, q1-07-royds-tube, q1-07-decay-moves, q1-07-dice, q1-07-decay-curve, q1-07-thoron-fit, q1-07-binom-poisson, q1-07-rgb1910, q1-07-normal-limit]
+concepts: [radioactivity, alpha-decay, beta-decay, gamma-decay, decay-law, decay-constant, mean-life, half-life, activity, poisson-counting, decay-chain, secular-equilibrium, q-value, neutrino, radiometric-dating, absorbed-dose]
+figures: [q1-07-opening, q1-07-ranges, q1-07-bending, q1-07-royds-tube, q1-07-decay-moves, q1-07-dice, q1-07-decay-curve, q1-07-thoron-fit, q1-07-binom-poisson, q1-07-rgb1910, q1-07-normal-limit, q1-07-chain-ratios, q1-07-u238-series, q1-07-radon-house, q1-07-geiger-nuttall, q1-07-tritium-spectrum, q1-07-c14-cycle, q1-07-intcal, q1-07-isochron, q1-07-doses]
 sims: []
-data: [rutherford1900-thoron, rutherford1910-counts, nubase2020]
-sources: [rutherford1899, rutherford1900, rutherford1903, rutherford1908, rutherford1909, rutherford1910, hubbell2004, kondev2021, krane2019, eisberg1985, knoll2000]
+data: [rutherford1900-thoron, rutherford1910-counts, nubase2020, ame2020, intcal20, patterson1956]
+sources: [rutherford1899, rutherford1900, rutherford1903, rutherford1908, rutherford1909, rutherford1910, hubbell2004, kondev2021, krane2019, eisberg1985, knoll2000, bateman1910, geiger1911, gamow1928, chadwick1914, ellis1927, brown1978, cowan1956, browne2013, wang2021, who2009, kovaltsov2012, mook1999, stuiver1977, reimer2020, steiger1977, schaen2021, mckee1981, patterson1956, bipm2019, icrp103, unscear2008, mettler2008, bottollier2000, icrp118]

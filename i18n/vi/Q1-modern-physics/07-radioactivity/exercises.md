@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/07-radioactivity/exercises.md
-source_hash: "2d836d88"
+source_hash: "41cf9006"
 translator: agent
 reviewed_by: ""
 ---
@@ -64,4 +64,63 @@ Dùng chuỗi $e^{\mu} = \sum_{k=0}^{\infty}\mu^k/k!$. Chứng tỏ các xác su
 
 ::: exercise exr:dcy-count-time (Đếm trong bao lâu?) {level=2 kind=computation}
 Một nguồn cho khoảng 5 số đếm mỗi giây, trên một phông nền có thể bỏ qua. (a) Phải đếm trong bao lâu để đo tốc độ đếm với độ bất định 1 phần trăm? (b) Thật ra phông nền cũng là 5 số đếm mỗi giây, được đo trong thời gian bằng thời gian đếm nguồn. Bây giờ mỗi lần đếm phải kéo dài bao lâu để tốc độ đếm thực có độ bất định 1 phần trăm?
+:::
+
+## Chuỗi phân rã và năng lượng của phân rã
+
+::: exercise exr:dcy-tmax (Lượng hạt nhân con lớn nhất) {level=2 kind=derivation}
+Suy ra @eq:dcy-tmax từ @eq:dcy-bateman. Sau đó chứng tỏ rằng tại $t_{\max}$, độ phóng xạ của hạt nhân mẹ và hạt nhân con bằng nhau, với hai hằng số phóng xạ bất kì.
+:::
+
+::: exercise exr:dcy-actinium-series (Họ actini) {level=1 kind=computation}
+Urani 235 phân rã qua một chuỗi tới chì 207. Chuỗi gồm bao nhiêu phân rã alpha và bao nhiêu phân rã beta trừ?
+:::
+
+::: exercise exr:dcy-basement (Radon trong tầng hầm) {level=1 kind=computation}
+Tầng hầm thể tích $\qty{50}{m^3}$ có độ phóng xạ radon 222 là $\qty{300}{Bq/m^3}$. Tìm số nguyên tử radon trong không khí của tầng hầm và khối lượng của chúng. Dùng $t_{1/2} = \qty{3.8215}{d}$ và khối lượng mol $\qty{222.02}{g/mol}$.
+:::
+
+::: exercise exr:dcy-radium-alpha (Hạt alpha của radi) {level=1 kind=computation}
+Tìm năng lượng toả ra Q của phân rã alpha của radi 226 và năng lượng của hạt alpha phát ra. Độ dư khối của radi 226 là $\qty{23667.6}{keV}$, của radon 222 là $\qty{16372.0}{keV}$ và của heli 4 là $\qty{2424.9}{keV}$ [@wang2021], còn khối lượng nguyên tử của radon 222 và heli 4 là $\qty{222.0176}{u}$ và $\qty{4.0026}{u}$.
+:::
+
+::: exercise exr:dcy-c14-q (Điểm cuối của cacbon 14) {level=1 kind=computation}
+Độ dư khối của cacbon 14 và nitơ 14 là $\qty{3019.89}{keV}$ và $\qty{2863.42}{keV}$ [@wang2021]. Tìm điểm cuối của phổ beta của cacbon 14.
+:::
+
+::: exercise exr:dcy-potassium-branches (Hai con đường của kali 40) {level=2 kind=computation}
+Kali 40 phân rã theo hai cách: phân rã beta trừ thành canxi 40, và bắt electron hoặc phát pozitron để thành argon 40. Độ dư khối của kali 40 là $\qty{-33535.5}{keV}$, của canxi 40 là $\qty{-34846.4}{keV}$ và của argon 40 là $\qty{-35039.9}{keV}$ [@wang2021].
+
+1. Tìm năng lượng toả ra Q của mỗi nhánh từ các khối lượng nguyên tử.
+2. Phân rã pozitron tạo ra một pozitron và để lại nguyên tử con với một electron thừa. Chứng tỏ rằng phân rã này chỉ xảy ra được nếu hiệu các khối lượng nguyên tử lớn hơn $2m_ec^2 = \qty{1022.0}{keV}$. Kali 40 có phát được pozitron không, và nếu có thì động năng lớn nhất của pozitron là bao nhiêu?
+:::
+
+## Định tuổi và liều bức xạ
+
+::: exercise exr:dcy-charcoal (Than củi trong bếp lửa) {level=1 kind=computation}
+Than củi của một bếp lửa cổ cho $\qty{0.085}{Bq}$ trên mỗi gam cacbon, còn cacbon sống cho $\qty{0.226}{Bq}$ trên mỗi gam. Tìm tuổi của than với chu kì bán rã 5700 năm. Sau đó tìm tuổi cacbon phóng xạ quy ước của nó, tức tuổi tính với chu kì bán rã Libby 5568 năm.
+:::
+
+::: exercise exr:dcy-young-lava (Dung nham trẻ) {level=1 kind=computation}
+Một mẫu dung nham chứa $1{,}0 \times 10^{-5}$ nguyên tử argon 40 sinh ra do phân rã cho mỗi nguyên tử kali 40. Tìm tuổi của nó với các hằng số phóng xạ của @sec:dcy-dating.
+:::
+
+::: exercise exr:dcy-kar-short (Khoảng thời gian ngắn trên đồng hồ kali) {level=2 kind=derivation}
+Chứng tỏ rằng @eq:dcy-kar-age trở thành $t \approx N_{\mathrm{Ar}}/(\lambda_{\mathrm{e}} N_{\mathrm{K}})$ khi $\lambda t \ll 1$, và giải thích dạng rút gọn này bằng lời. Sai số của nó lớn bao nhiêu đối với mẫu bazan của @ex:dcy-imnaha?
+:::
+
+::: exercise exr:dcy-patterson-slope (Đường thẳng của chính Patterson) {level=2 kind=computation}
+Phép khớp của chính Patterson cho hệ số góc 0,5927. Dùng các hằng số phóng xạ của ông, tìm tuổi mà @eq:dcy-isochron cho với hệ số góc này. Một bảng giá trị thử hoặc một chương trình ngắn sẽ giúp ích.
+:::
+
+::: exercise exr:dcy-background-energy (Năng lượng của phông nền) {level=1 kind=computation}
+Một người nặng $\qty{70}{kg}$ nhận $\qty{2.4}{mSv}$ trong một năm. Giả sử toàn bộ liều này đến từ tia gamma phân bố đều khắp cơ thể. Cơ thể hấp thụ bao nhiêu năng lượng trong năm đó?
+:::
+
+::: exercise exr:dcy-alpha-weight (Liều alpha) {level=1 kind=computation}
+Hạt alpha từ các hạt nhân con của radon để lại liều hấp thụ $\qty{1}{mGy}$ trong mô của đường hô hấp. Tìm liều tương đương. Liều hấp thụ của tia gamma phải bằng bao nhiêu để cho cùng liều tương đương?
+:::
+
+::: exercise exr:dcy-c14-inventory (Toàn bộ cacbon 14 trên Trái Đất) {level=3 kind=estimation}
+Ước lượng khối lượng của toàn bộ cacbon 14 trên Trái Đất từ tốc độ tạo thành ở @sec:dcy-dating.
 :::

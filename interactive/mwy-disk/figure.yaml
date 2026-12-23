@@ -1,0 +1,62 @@
+# A1, chapter 10, fig:mwy-disk. Star counts from inside a model disk, with and without dust, as the still program
+# figs/A1/a1-10-disk.py and the model of figs/A1/_a1_10.py: an exponential disk of scale length 2.6 kpc cut at 15 kpc,
+# stars of M = 0 counted to the magnitude 15. The reader sets the dust a (mag/kpc) and the distance r of the observer
+# from the centre. At the start values (a = 1 mag/kpc, r = 8.2 kpc) the counts reach 2.78 kpc and the count toward the
+# centre is 4.1 times the count away from it; without dust they reach 10 kpc and the ratio is 125.
+inputs:
+  - key: a
+    label:
+      en: "Dust, <var>a</var>: the extinction along the plane (magnitudes per kiloparsec)"
+      vi: "Bụi, <var>a</var>: độ tắt sáng dọc mặt phẳng (cấp sao trên mỗi kiloparsec)"
+    min: 0
+    max: 3
+    step: 0.1
+    start: 1
+  - key: r
+    label:
+      en: "Observer, <var>r</var>: the distance from the centre of the disk (kpc)"
+      vi: "Người quan sát, <var>r</var>: khoảng cách tới tâm đĩa (kpc)"
+    min: 0
+    max: 14
+    step: 0.1
+    start: 8.2
+readout:
+  - key: d
+    label:
+      en: "Reach of the counts, <var>d</var>"
+      vi: "Tầm đếm, <var>d</var>"
+    unit: "kpc"
+    digits: 2
+  - key: q
+    label:
+      en: "Count toward the centre over count away from it"
+      vi: "Số sao đếm về phía tâm chia cho số sao đếm về phía ngược lại"
+    unit: ""
+    digits: 1
+say:
+  clear:
+    en: "Without dust the counts reach {d_en}. The count toward the centre is {q_en} times the count away from it, so the observer can tell where the centre lies."
+    vi: "Không có bụi, phép đếm với tới {d_vi}. Số sao về phía tâm gấp {q_vi} lần số sao về phía ngược lại, nên người quan sát biết tâm nằm ở đâu."
+  dust:
+    en: "Through {a_en} of dust the counts reach only {d_en}. The count toward the centre is {q_en} times the count away from it, against {q0_en} without dust."
+    vi: "Qua lớp bụi {a_vi}, phép đếm chỉ với tới {d_vi}. Số sao về phía tâm gấp {q_vi} lần số sao về phía ngược lại, so với {q0_vi} khi không có bụi."
+checks:
+  # The start values: 5 log10(d / 10 pc) + d = 15 at d = 2.78 kpc, and the ratio is 4.1 (the asserts of
+  # figs/A1/a1-10-disk.py; the numbers come from reach and counts of figs/A1/_a1_10.py).
+  - in: {}
+    out: {d: 2.779874248095606, q: 4.147878190930413, q0: 125.00790770040884, d_en: "2.8 kpc", d_vi: "2,8 kpc", q_en: "4.1", q_vi: "4,1", q0_en: "125", a_en: "1.0 mag/kpc", say: dust}
+  # No dust: the counts reach 10 kpc and the centre stands out, 125 times the count away from it.
+  - in: {a: 0}
+    out: {d: 10.000000000000007, q: 125.00790770040884, d_en: "10.0 kpc", q_en: "125", say: clear}
+  # An observer at the centre sees the same count both ways.
+  - in: {r: 0}
+    out: {q: 1, say: dust}
+  # More dust, 3 mag/kpc: the counts reach 1.42 kpc and the ratio falls to 2.1.
+  - in: {a: 3}
+    out: {d: 1.4152685655318162, q: 2.0655174402385743, a_vi: "3,0 mag/kpc", q_vi: "2,1"}
+  # Without dust, 4 kpc from the centre: the ratio is 14.6, smaller than at 8.2 kpc, because the reach of 10 kpc
+  # takes in the far side of the centre too.
+  - in: {a: 0, r: 4}
+    out: {q: 14.595852169807157, q_en: "15", say: clear}
+  - in: {a: 2, r: 12}
+    out: {d: 1.8387143413892013, q: 2.565262467769623}

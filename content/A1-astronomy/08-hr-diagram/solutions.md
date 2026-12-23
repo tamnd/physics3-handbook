@@ -270,3 +270,27 @@ Pick the stars of each group by their mass, then fit $\log_{10} L$ against $\log
 
 (c) 15 percent of 13 billion years is 2 billion years, so the rule allows 11 to 15 billion years. The upper end is older than the Universe, so the rule is too rough to date the oldest clusters. For those, astronomers fit models of stars to the whole diagram.
 :::
+
+::: answer exr:hrd-faint-source
+(a) $M_G = 14.98$ and $\sigma_{M_G} = 0.17$. (b) Yes; it falls on the main sequence by the borders. (c) About 33 times; the source is likely a spoiled faint one, not a red dwarf.
+:::
+
+::: solution exr:hrd-faint-source
+(a) By @eq:hrd-gaia-mg, $M_G = 19.50 + 5 \log_{10} 12.5 - 10 = 19.50 + 5.4846 - 10 = 14.98$. The relative error is $1.0/12.5 = 0.080$, so by @eq:hrd-gaia-error $\sigma_{M_G} = 2.17 \times 0.080 = 0.17$. (b) The relative error 0.080 is below 0.1, so the source passes. The line of the white dwarfs lies at $10 + 2.5 \times 2.23 = 15.58$, below the source, and $M_G > 2.5$, so the borders call it a star of the main sequence. (c) It lies $14.98 - 9.29 = 5.69$ mag below the mean dwarf, and $5.69/0.17 = 33$ times its error. No error of the parallax explains that. With $G = 19.50$ it is near the faint limit of Gaia, like the sources that fill the gap below the main sequence in @fig:hrd-lab-diagram. Its parallax or its colour likely takes in the light of a neighbour, and a large `ruwe` would point the same way.
+:::
+
+::: answer exr:hrd-cut-shares
+(a) 3.1, 4.4, 6.0, 15.7 and 30.6 percent. (b) 1250 stars join, and 826 of them, 66 percent, fall below the line. (c) 8.8 percent and 10.3 percent.
+:::
+
+::: solution exr:hrd-cut-shares
+(a) The shares are $169/5381 = 3.1$ percent, $265/6019 = 4.4$ percent, $392/6515 = 6.0$ percent, $1218/7765 = 15.7$ percent and $3209/10479 = 30.6$ percent. (b) $7765 - 6515 = 1250$ stars join, and $1218 - 392 = 826$ of them are white dwarfs by the border, $826/1250 = 66$ percent. (c) The program keeps 6896 stars with 610 white dwarfs at 7.5 percent, and 7063 with 731 at 8 percent. The shares are $610/6896 = 8.8$ percent and $731/7063 = 10.3$ percent. The share stays near the 5 to 6 percent of the filtered diagram up to a cut of about 5 percent, then climbs fast. Most stars that a looser cut adds are spoiled faint sources, not white dwarfs.
+:::
+
+::: answer exr:hrd-hyades-depth
+(a) About 0.25 mag on each side. (b) It is larger than the whole spread of 0.16 mag, so each star needs its own parallax. (c) Above the band, on the bright side.
+:::
+
+::: solution exr:hrd-hyades-depth
+(a) $\sigma_{M_G} = 2.17 \times 5.4/47.15 = 0.25$ mag on each side. (b) The observed band is narrower than this, about 0.16 mag on each side. The depth of the cluster would widen the band more than everything else together. Each member has its own parallax, known to better than 3 percent, so its $M_G$ carries an error of at most 0.055 mag and no part of the depth. (c) A pair sends out twice the light of one star, $2.5 \log_{10} 2 = 0.75$ mag more, so it sits above the band. In @fig:hrd-lab-hyades a few red dots lie above the main sequence of the Hyades, between colours 2 and 3.5, and the band is wider on its bright side.
+:::

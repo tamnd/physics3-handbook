@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-measurement-and-uncertainty/11-monte-carlo/solutions.md
-source_hash: "d62b5ad9"
+source_hash: "9840d67d"
 translator: agent
 reviewed_by: ""
 ---
@@ -131,7 +131,7 @@ Với một đầu ra chuẩn, đầu mút nằm cách giá trị trung bình $1
 :::
 
 ::: answer exr:mcp-short-pendulum
-(a) $g = \qty{9.870}{m/s^2}$, $u(g) = \qty{0.990}{m/s^2}$, từ 7,929 m/s² đến 11,810 m/s². (b) 0,074 m/s². (c) 0,255 m/s² và 0,334 m/s², nhỏ hơn $\delta$ với một chữ số và lớn hơn nó với hai chữ số. (d) Bấm giờ nhiều chu kì một lần.
+(a) $g = \qty{9.870}{m/s^2}$, $u(g) = \qty{0.990}{m/s^2}$, từ 7,929 m/s² đến 11,810 m/s². (b) 0,074 m/s². (c) 0,255 m/s² và 0,334 m/s², nhỏ hơn $\delta$ với một chữ số và lớn hơn nó với hai chữ số. (d) Bấm giờ liền khoảng 50 chu kì.
 :::
 
 ::: solution exr:mcp-short-pendulum
@@ -141,7 +141,7 @@ Với một đầu ra chuẩn, đầu mút nằm cách giá trị trung bình $1
 
 (c) Các đầu dưới chênh nhau $8{,}184 - 7{,}929 = \qty{0.255}{m/s^2}$ và các đầu trên chênh nhau $12{,}145 - 11{,}810 = \qty{0.334}{m/s^2}$. Với một chữ số, $u = \qty{1}{m/s^2}$ và $\delta = \qty{0.5}{m/s^2}$, và cả hai hiệu đều nhỏ hơn. Với hai chữ số, $u = \qty{0.99}{m/s^2}$ và $\delta = \qty{0.005}{m/s^2}$, và cả hai hiệu đều lớn hơn nhiều.
 
-(d) Bấm giờ 20 chu kì một lần. Sai số do thời gian phản xạ giữ nguyên, nên $u(T)/T$ giảm xuống 0,25 phần trăm, và khi đó $1/T^2$ gần với một đường thẳng trên độ trải của $T$.
+(d) Bấm giờ liền 50 chu kì. Sai số do thời gian phản xạ giữ nguyên, nên $u(T)$ giảm xuống 0,001 s, tức 0,1 phần trăm của $T$, và $u(g)$ giảm xuống 0,081 m/s². Khi đó thừa số $1/T^2$ gần với một đường thẳng trên độ trải của $T$. Hai đầu của khoảng mô phỏng nằm trên hai đầu khoảng của luật lan truyền chưa tới 0,0002 m/s², nằm gọn trong $\delta = \qty{0.0005}{m/s^2}$. Với 20 chu kì, chúng vẫn cao hơn khoảng 0,0009 m/s², như thế là quá nhiều.
 :::
 
 ::: answer exr:mcp-angle

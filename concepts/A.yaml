@@ -798,62 +798,62 @@
     en: interstellar extinction
   forms:
     en: [extinction]
-  home: A1/10-milky-way
+  home: A1/10-milky-way/02-mwy-dust
   prerequisites: [apparent-magnitude]
 - id: interstellar-reddening
   term:
     en: interstellar reddening
   forms:
     en: [reddening]
-  home: A1/10-milky-way
+  home: A1/10-milky-way/02-mwy-dust
   prerequisites: [interstellar-extinction, colour-index]
 - id: open-cluster
   term:
     en: open cluster
   forms:
     en: [open clusters]
-  home: A1/10-milky-way
+  home: A1/10-milky-way/02-mwy-dust
   prerequisites: [star-cluster]
 - id: globular-cluster
   term:
     en: globular cluster
   forms:
     en: [globular clusters]
-  home: A1/10-milky-way
+  home: A1/10-milky-way/03-mwy-globular-clusters
   prerequisites: [star-cluster]
 - id: galactic-disk
   term:
     en: galactic disk
-  home: A1/10-milky-way
+  home: A1/10-milky-way/03-mwy-globular-clusters
   prerequisites: [milky-way]
 - id: galactic-halo
   term:
     en: galactic halo
-  home: A1/10-milky-way
+  home: A1/10-milky-way/03-mwy-globular-clusters
   prerequisites: [milky-way, globular-cluster]
 - id: rotation-curve
   term:
     en: rotation curve
   forms:
     en: [rotation curves]
-  home: A1/10-milky-way
+  home: A1/10-milky-way/04-mwy-rotation
   prerequisites: [galaxy, orbit]
 - id: hydrogen-21-cm-line
   term:
     en: 21 cm line
-  home: A1/10-milky-way
+  home: A1/10-milky-way/04-mwy-rotation
   prerequisites: [emission-spectrum]
 - id: dark-matter
   term:
     en: dark matter
-  home: A1/10-milky-way
+  home: A1/10-milky-way/05-mwy-dark-matter
   prerequisites: [rotation-curve]
 - id: supermassive-black-hole
   term:
     en: supermassive black hole
   forms:
     en: [supermassive black holes]
-  home: A1/10-milky-way
+  home: A1/10-milky-way/06-mwy-centre
   prerequisites: [black-hole, galaxy]
 - id: cepheid-variable
   term:
