@@ -42,6 +42,28 @@ title: Solutions
 5. The diameter of the objective sets how much light the telescope collects. The magnification is $-f_\mathrm{o}/f_\mathrm{e}$, so a shorter $f_\mathrm{e}$ gives a larger magnification.
 :::
 
+::: answer chk:opi-camera
+1. $N = 35/10 = 3.5$, so the lens is at f/3.5.
+2. By @eq:opi-exposure, $t = \qty{16}{ms} \times (4/8)^2 = \qty{4.0}{ms}$.
+3. f/2 lets in $(16/2)^2 = 64 = 2^6$ times more light, six stops more.
+4. By @eq:opi-dof, $1/s$ runs from $0.25 - 0.10 = 0.15\ \mathrm{m}^{-1}$ to $0.35\ \mathrm{m}^{-1}$. The sharp zone runs from \qty{2.9}{m} to \qty{6.7}{m}.
+:::
+
+::: answer chk:opi-resolution
+1. $\theta_\mathrm{R} = 1.22 \times 550 \times 10^{-9}/0.100 = 6.7 \times 10^{-6}$ rad, or $1.4''$.
+2. By @eq:opi-airy-radius, $r_\mathrm{A} = 1.22 \times 0.55 \times 4 = \qty{2.7}{\micro m}$.
+3. By @eq:opi-microscope-limit, $d_\mathrm{min} = 0.61 \times 550/0.25 = \qty{1340}{nm}$, or \qty{1.3}{\micro m}.
+4. $\qty{3.0}{m} \times 5 \times 2.91 \times 10^{-4} = \qty{4.4}{mm}$.
+5. The lens blurs each point into an Airy disc. When the pixels are already smaller than the disc, still smaller pixels only sample the same blur more finely.
+:::
+
+::: answer chk:opi-telescope-lab
+1. The wall is not at infinity, so the objective makes its image a little beyond its focal plane, \qty{102.2}{mm} behind it instead of \qty{101.8}{mm}.
+2. $|M_\mathrm{A}| = 7.88/2 = 3.94$.
+3. $|M_\mathrm{A}| = 40/10 = 4.0$.
+4. The objective makes a real image upside down, and the eyepiece, a magnifier, does not turn it back. So $M_\mathrm{A}$ is negative, as @eq:opi-telescope says.
+:::
+
 ## The eye
 
 ::: solution exr:opi-reduced-eye
@@ -175,4 +197,94 @@ In (b) the ray starts at the height 0. Use the matrix $\mathsf{T}(x)\,\mathsf{L}
 (b) With $f_\mathrm{e} = +\qty{50}{mm}$, the lenses are $1000 + 50 = \qty{1050}{mm}$ apart, and $M_\mathrm{A} = -20$.
 
 (c) The objective is \qty{950}{mm} in front of the eyepiece. Then $1/s_\mathrm{i} = 1/(-50) - 1/950 = -20/950$, so $s_\mathrm{i} = -\qty{47.5}{mm}$. The image is virtual and lies \qty{47.5}{mm} in front of the eyepiece, inside the tube. The eye cannot reach that place. The pupil of the eye then limits the beams. The eye sees only the beams that pass through both the objective and its own pupil. So the field of view is small.
+:::
+
+## The camera
+
+::: solution exr:opi-stops-ring
+(a) $N = 50/25 = 2.0$, so the lens is at f/2.
+
+(b) $N = 50/12.5 = 4.0$. By @eq:opi-exposure the time must grow by $(4/2)^2 = 4$.
+
+(c) Each stop halves the light, and $4 = 2^2$, so the change is two stops.
+:::
+
+::: solution exr:opi-sunny-sixteen
+(a) By @eq:opi-exposure, $t = \qty{10}{ms} \times (5.6/16)^2 = \qty{1.2}{ms}$ at f/5.6, and $t = \qty{10}{ms} \times (2.8/16)^2 = \qty{0.31}{ms}$ at f/2.8.
+
+(b) $t = \qty{10}{ms} \times (1.8/16)^2 = \qty{0.13}{ms}$, about 1/8000 of a second.
+
+(c) Each time grows four times: \qty{40}{ms} at f/16, \qty{4.9}{ms} at f/5.6 and \qty{1.2}{ms} at f/2.8. Only f/2.8 stays below \qty{2}{ms}.
+:::
+
+::: solution exr:opi-hyperfocal
+(a) By @eq:opi-hyperfocal, $s_\mathrm{H} = (0.026)^2/(8 \times 29 \times 10^{-6}) = \qty{2.9}{m}$. Focused there, the lens shows everything from \qty{1.5}{m} to infinity sharp.
+
+(b) $s_\mathrm{H} = (0.026)^2/(1.8 \times 29 \times 10^{-6}) = \qty{13}{m}$, and the sharp zone runs from \qty{6.5}{m} to infinity.
+
+(c) The exposure time grows by $(8/1.8)^2 = 20$, more than four stops, so a moving subject or a shaking hand blurs the photo more. By @eq:opi-airy-radius the Airy disc at f/8 has a radius of \qty{5.4}{\micro m} and a diameter of \qty{11}{\micro m}. That is still well below $b_\mathrm{c} = \qty{29}{\micro m}$, so diffraction costs little at f/8.
+:::
+
+::: solution exr:opi-blur-exact
+(a) The cone of light from the point is $D$ wide at the lens and has its tip at $s'_\mathrm{i}$. At the sensor, at $s_\mathrm{i}$, similar triangles give
+$$ b = D\,\frac{|s_\mathrm{i} - s'_\mathrm{i}|}{s'_\mathrm{i}} = D s_\mathrm{i} \left| \frac{1}{s'_\mathrm{i}} - \frac{1}{s_\mathrm{i}} \right| . $$
+The thin lens equation for the two points gives $1/s'_\mathrm{i} - 1/s_\mathrm{i} = 1/s_\mathrm{o} - 1/s$, so $b = D s_\mathrm{i}\,|1/s - 1/s_\mathrm{o}|$ with no approximation. With $s_\mathrm{i} \approx f$ and $D = f/N$, this is @eq:opi-blur.
+
+(b) By @eq:opi-hyperfocal, @eq:opi-dof reads $|1/s - 1/s_\mathrm{o}| \le 1/s_\mathrm{H}$. The limits are $1/s = 1/s_\mathrm{o} \pm 1/s_\mathrm{H} = (s_\mathrm{H} \pm s_\mathrm{o})/(s_\mathrm{o}s_\mathrm{H})$, so the zone runs from $s_\mathrm{o}s_\mathrm{H}/(s_\mathrm{H} + s_\mathrm{o})$ to $s_\mathrm{o}s_\mathrm{H}/(s_\mathrm{H} - s_\mathrm{o})$.
+
+(c) Behind the focus the zone reaches $s_\mathrm{o}^2/(s_\mathrm{H} - s_\mathrm{o})$, and in front $s_\mathrm{o}^2/(s_\mathrm{H} + s_\mathrm{o})$, which is less. For $s_\mathrm{o} = s_\mathrm{H}$ the zone runs from $s_\mathrm{H}/2$ to infinity. For $s_\mathrm{o} = s_\mathrm{H}/3$ it runs from $s_\mathrm{H}/4$ to $s_\mathrm{H}/2$. It reaches $s_\mathrm{H}/12$ in front of the focus and $s_\mathrm{H}/6$ behind it, twice as far.
+:::
+
+::: hint exr:opi-blur-exact
+In (a) write $s_\mathrm{i}/s'_\mathrm{i} - 1 = s_\mathrm{i}(1/s'_\mathrm{i} - 1/s_\mathrm{i})$, and use the thin lens equation for both points. In (b) the two limits are $1/s = 1/s_\mathrm{o} \pm 1/s_\mathrm{H}$.
+:::
+
+## How fine a detail
+
+::: solution exr:opi-double-star
+(a) By @eq:tel-rayleigh, $\theta_\mathrm{R} = 1.22 \times 550 \times 10^{-9}/0.050 = 1.34 \times 10^{-5}$ rad, or $2.77''$, for the binoculars. The refractor gives $1.98''$ and the reflector $0.69''$. The refractor and the reflector show the pair apart. For the binoculars the pair lies at $0.90\,\theta_\mathrm{R}$. The sum still dips a little between the stars, as @fig:opi-exr-double-star shows, so a sharp eye may barely see two stars.
+
+(b) $1' = 60''$, so the angles must grow by $60/2.5 = 24$ at least.
+:::
+
+::: solution exr:opi-satellite
+(a) $\theta_\mathrm{R} = 1.22 \times 500 \times 10^{-9}/2.4 = 2.54 \times 10^{-7}$ rad. At \qty{250}{km} this covers $\qty{2.5e5}{m} \times 2.54 \times 10^{-7} = \qty{6.4}{cm}$.
+
+(b) No. The strokes, \qty{14}{mm} wide, are far below \qty{6.4}{cm}. Even a whole letter covers only about one Airy disc, so each letter is a blur.
+
+(c) $D = 1.22 \times 500 \times 10^{-9} \times \qty{2.5e5}{m}/\qty{0.014}{m} = \qty{11}{m}$, larger than any mirror that a satellite carries.
+:::
+
+::: solution exr:opi-phone-pixels
+(a) By @eq:opi-airy-radius, $r_\mathrm{A} = 1.22 \times 0.55 \times 1.8 = \qty{1.21}{\micro m}$.
+
+(b) The disc is \qty{2.42}{\micro m} across, so it covers $2.42/1.41 = 1.7$ large pixels or $2.42/0.70 \approx 3.4$ small pixels.
+
+(c) Four pixels in a square make one pixel $2 \times 0.70 = \qty{1.40}{\micro m}$ wide, the same as the large pixels. The phone then samples the image like the sensor of 12 megapixels. It loses the finest detail that the small pixels could record, down to the Airy disc. In dim light the noise hides that detail anyway.
+:::
+
+::: solution exr:opi-microscope-colour
+(a) By @eq:opi-microscope-limit, $d_\mathrm{min} = 0.61 \times 450/1.25 = \qty{220}{nm}$, or \qty{0.22}{\micro m}, in blue light. In red light it is $0.61 \times 650/1.25 = \qty{320}{nm}$.
+
+(b) At \qty{25}{cm}, $1'$ is \qty{73}{\micro m}. So $M_\mathrm{A} = 73/0.22 \approx 330$ at least.
+
+(c) $d_\mathrm{min}$ goes as $\lambda/\mathrm{NA}$. A short wavelength makes the numerator small, and oil makes the numerical aperture large.
+:::
+
+::: solution exr:opi-snellen-room
+(a) The letter covers $5'$ at \qty{12}{m}, so it is $\qty{12}{m} \times 5 \times 2.91 \times 10^{-4} = \qty{17.5}{mm}$ tall.
+
+(b) $\qty{3.0}{m} \times 5 \times 2.91 \times 10^{-4} = \qty{4.4}{mm}$.
+
+(c) A letter \qty{44}{mm} tall covers $5'$ at $44/8.7 \times \qty{6}{m} = \qty{30}{m}$. The sight is 6/30.
+:::
+
+## The lab
+
+::: solution exr:opi-kit-microscope
+(a) $1/s_\mathrm{i} = 1/25.9 - 1/30.0$, so $s_\mathrm{i} = \qty{190}{mm}$. The lateral magnification is $m_\mathrm{o} = -190/30.0 = -6.3$.
+
+(b) The eyepiece gives $d_\mathrm{np}/f_\mathrm{e} = 250/101.8 = 2.46$, so $M_\mathrm{A} = -6.3 \times 2.46 = -15.5$. The image of the objective is the object of the eyepiece, so the lenses stand $190 + 102 = \qty{292}{mm}$ apart.
+
+(c) The stronger lens by itself gives $250/25.9 = 9.7$. The microscope gains only a factor of 1.6 over it, in a tube about \qty{30}{cm} long. An objective of a few millimetres and a stronger eyepiece would make it better, as in @sec:opi-microscope.
 :::

@@ -135,7 +135,7 @@ symbols:
         meaning: the number of turns of the tube
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
-        meaning: 'the centre of curvature of the reduced eye'
+        meaning: 'the centre of curvature of the reduced eye; the f-number of a lens'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the yearly number of earthquakes of magnitude M or more'
@@ -767,6 +767,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'Student''s factor for a band of 95 %'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the exposure time'
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
@@ -808,6 +811,9 @@ symbols:
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the first principal plane'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the exposure, the energy that the sensor receives on each unit of area'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the scale height
@@ -1694,6 +1700,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the standard deviation of the residuals'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the distance of a point that is not in focus'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -2701,6 +2710,10 @@ symbols:
     macro: 'b_\mathrm{c}'
     meaning: the drag constant of critical damping
     volume: M2
+    local:
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the circle of confusion, the largest blur disc that looks like a point'
   - latex: '\Lambda'
     macro: '\Lambda'
     meaning: the logarithmic decrement
@@ -3229,6 +3242,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal effusivity
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the diameter of a blur disc'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -6285,6 +6301,22 @@ symbols:
   - latex: 'D_\mathrm{ep}'
     macro: 'D_\mathrm{ep}'
     meaning: 'the diameter of the exit pupil'
+    volume: E3
+  - latex: 's''_\mathrm{i}'
+    macro: 's''_\mathrm{i}'
+    meaning: 'the image distance of a point that is not in focus'
+    volume: E3
+  - latex: 's_\mathrm{H}'
+    macro: 's_\mathrm{H}'
+    meaning: 'the hyperfocal distance'
+    volume: E3
+  - latex: 'r_\mathrm{A}'
+    macro: 'r_\mathrm{A}'
+    meaning: 'the radius of the Airy disc on a sensor'
+    volume: E3
+  - latex: 'd_\mathrm{min}'
+    macro: 'd_\mathrm{min}'
+    meaning: 'the smallest distance between two points that a microscope shows apart'
     volume: E3
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'
