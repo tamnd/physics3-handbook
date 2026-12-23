@@ -1,7 +1,7 @@
 ---
 title: Động cơ và chu trình
 source: content/T1-thermal-physics/06-engines/01-eng-cycles.md
-source_hash: "f58d24ed"
+source_hash: "fca466ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Dạng thứ hai suy ra từ @eq:eng-first-law. Hiệu suất của động cơ 
 
 Từ năm 1712, máy của Thomas Newcomen bơm nước ra khỏi các mỏ ở Anh [@thurston1878]. Hơi nước ở áp suất xấp xỉ áp suất khí quyển nạp đầy một xilanh lớn dưới pit-tông. Một tia nước lạnh phun vào xilanh làm hơi nước ngưng lại. Khi đó không khí bên trên đẩy pit-tông xuống và kéo máy bơm qua một đòn gánh. Mỗi tia nước làm nguội cả xilanh, và mẻ hơi sau phải làm nó nóng lại. Phần lớn nhiệt của lò đi vào việc làm nóng rồi làm nguội ấy, và không phần nào sinh công.
 
-James Watt thấy chỗ lãng phí. Trong bằng sáng chế năm 1769, ông cho hơi nước ngưng trong một bình riêng luôn giữ lạnh, còn xilanh thì vẫn nóng [@thurston1878]. Phần nóng và phần lạnh của máy giờ tách rời nhau, như trong @fig:eng-energy-diagram. Các kĩ sư thời ấy đánh giá máy bằng *suất công*: số pao nước máy nâng lên cao một bộ cho mỗi giạ than, với một giạ than nặng \qty{84}{lb}.
+James Watt thấy chỗ lãng phí. Trong bằng sáng chế năm 1769, ông cho hơi nước ngưng trong một bình riêng luôn giữ lạnh, còn xilanh thì vẫn nóng [@thurston1878]. Phần nóng và phần lạnh của máy giờ tách rời nhau, như trong @fig:eng-energy-diagram. Các kĩ sư thời ấy đánh giá máy bằng *suất công*: số pao nước máy nâng lên cao một bộ cho mỗi giạ than, với một giạ than nặng 84 pao.
 
 ::: example ex:eng-duty (Suất công của các máy Newcomen)
 Mười lăm máy Smeaton đo có suất công trung bình 5,59 triệu pao nâng lên một bộ [@thurston1878]. Tìm hiệu suất của chúng. Lấy một pao-bộ bằng \qty{1.356}{J}, một pao bằng \qty{0.4536}{kg}, và nhiệt lượng than toả ra khi cháy là \qty{30}{MJ/kg}.

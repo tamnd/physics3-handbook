@@ -45,7 +45,7 @@ with both temperatures in kelvins. It is the efficiency of the Carnot cycle betw
 
 For the cycle of @fig:eng-carnot-pv, $\eta_\mathrm{C} = 1 - 300/500 = 0.40$, and indeed $111/277 = 0.40$. The ideal Stirling cycle with a perfect regenerator of @sec:eng-stirling has the same efficiency. It too takes in heat only at $T_\mathrm{h}$ and gives it out only at $T_\mathrm{c}$, since the regenerator trades the rest inside the engine.
 
-We derived @eq:eng-carnot for an ideal gas. Carnot claimed more. No engine of any kind between the same two reservoirs can do better, and every engine that can run backward does as well. Chapter 7 proves this from the second law, as *Carnot's theorem*. Here we use it as a fact. For any heat engine between $T_\mathrm{h}$ and $T_\mathrm{c}$,
+We derived @eq:eng-carnot for an ideal gas. Carnot claimed more. No engine of any kind between the same two reservoirs can do better, and every engine that can run backward does as well. Chapter 7 derives this from the second law, as *Carnot's theorem*. Here we use it as a fact. For any heat engine between $T_\mathrm{h}$ and $T_\mathrm{c}$,
 $$ \eta \le 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}} . $$ {#eq:eng-limit}
 This is the answer to the question of the chapter. An engine can turn all its heat into work only if $T_\mathrm{c} = 0$. Every real cold reservoir is near \qty{290}{K}, so every engine must give a large share of its heat away.
 

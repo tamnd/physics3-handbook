@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/06-engines/solutions.md
-source_hash: "62a770a3"
+source_hash: "da58637e"
 translator: agent
 reviewed_by: ""
 ---
@@ -230,7 +230,7 @@ func Adiabat(p0, v0, va, vb float64, k int) float64 {
 }
 
 // Otto takes the gas round the cycle with k steps on each adiabat, and
-// returns the work out, the heat in and the heat out, in joules.
+// returns the work out, the heat in and the heat out, each in J.
 func Otto(k int) (w, qh, qc float64) {
     n := P1 * V1 / (R * T1)
     cv := n * R / (Gamma - 1)

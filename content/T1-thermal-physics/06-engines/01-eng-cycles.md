@@ -57,7 +57,7 @@ Could an engine have $Q_\mathrm{c} = 0$ and $\eta = 1$? The first law allows it.
 
 From 1712 the engines of Thomas Newcomen pumped water out of English mines [@thurston1878]. Steam at about the pressure of the air filled a large cylinder under a piston. A jet of cold water into the cylinder condensed the steam. The air above then pushed the piston down and worked the pump through a beam. Each jet cooled the whole cylinder, and the next charge of steam had to warm it again. Most of the heat of the fire went into this warming and cooling, and none of it did work.
 
-James Watt saw the waste. In his patent of 1769 he condensed the steam in a separate vessel, kept cold, while the cylinder stayed hot [@thurston1878]. The hot and the cold parts of the engine were now apart, as in @fig:eng-energy-diagram. The engineers of the time measured an engine by its *duty*. It is the weight of water in pounds that the engine raised by one foot for each bushel of coal, and a bushel was \qty{84}{lb}.
+James Watt saw the waste. In his patent of 1769 he condensed the steam in a separate vessel, kept cold, while the cylinder stayed hot [@thurston1878]. The hot and the cold parts of the engine were now apart, as in @fig:eng-energy-diagram. The engineers of the time measured an engine by its *duty*. It is the weight of water in pounds that the engine raised by one foot for each bushel of coal, and a bushel weighed 84 pounds.
 
 ::: example ex:eng-duty (The duty of the engines of Newcomen)
 Smeaton's fifteen engines had a mean duty of 5.59 million pounds raised one foot [@thurston1878]. Find their efficiency. Take one foot-pound as \qty{1.356}{J}, one pound as \qty{0.4536}{kg} and \qty{30}{MJ/kg} as the heat that coal gives when it burns.

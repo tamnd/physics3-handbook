@@ -1,7 +1,7 @@
 ---
 title: Động cơ Stirling
 source: content/T1-thermal-physics/06-engines/03-eng-stirling.md
-source_hash: "dc908695"
+source_hash: "19be1102"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,10 +43,10 @@ Pit-tông công tác chỉ quét một thể tích nhỏ, vài xentimét khối 
 Một động cơ đồ chơi chứa không khí có thể tích thay đổi giữa \qty{80}{cm^3} và \qty{82}{cm^3}, ở khoảng \qty{101}{kPa}. Tấm nóng của nó ở \qty{70}{°C}, tấm lạnh ở \qty{20}{°C}. Coi nó như một chu trình Stirling lí tưởng, tìm công trong một vòng. Tìm hiệu suất khi có bộ hồi nhiệt hoàn hảo và khi không có bộ hồi nhiệt.
 
 *Giải.* Các nhiệt độ là $T_\mathrm{h} = \qty{343}{K}$ và $T_\mathrm{c} = \qty{293}{K}$. Tính lượng không khí ở nhiệt độ trung bình \qty{318}{K}:
-$$ n = \frac{pV}{RT} = \frac{\qty{101e3}{Pa} \times \qty{82e-6}{m^3}}{\qty{8.314}{J/(mol.K)} \times \qty{318}{K}} = \qty{3.13e-3}{mol} . $$
-Theo @eq:eng-stirling-work, với $\ln(82/80) = 0{,}0247$,
-$$ W_\mathrm{out} = \qty{3.13e-3}{mol} \times \qty{8.314}{J/(mol.K)} \times \qty{50}{K} \times 0.0247 = \qty{0.032}{J} . $$
-Đường đẳng nhiệt nóng nhận vào $nRT_\mathrm{h}\ln(82/80) = \qty{0.221}{J}$, nên với bộ hồi nhiệt hoàn hảo, $\eta = 0{,}032/0{,}221 = 0{,}146$, đúng bằng $1 - 293/343$. Khi không có bộ hồi nhiệt, ngọn lửa còn phải làm không khí nóng thêm \qty{50}{K} ở thể tích không đổi, tốn $C_V\,\Delta T = \tfrac52 nR \times \qty{50}{K} = \qty{3.26}{J}$. Khi đó $\eta = 0{,}032/(0{,}221 + 3{,}26) = 0{,}0093$.
+$$ n = \frac{pV}{RT} = \frac{\qty{101e3}{Pa} \times \qty{82e-6}{m^3}}{\qty{8.314}{J/(mol.K)} \times \qty{318}{K}} = \qty{3.133e-3}{mol} . $$
+Theo @eq:eng-stirling-work, với $\ln(82/80) = 0{,}02469$,
+$$ W_\mathrm{out} = \qty{3.133e-3}{mol} \times \qty{8.314}{J/(mol.K)} \times \qty{50}{K} \times 0.02469 = \qty{0.0322}{J} . $$
+Đường đẳng nhiệt nóng nhận vào $nRT_\mathrm{h}\ln(82/80) = \qty{0.2206}{J}$, nên với bộ hồi nhiệt hoàn hảo, $\eta = 0{,}0322/0{,}2206 = 0{,}146$, đúng bằng $1 - 293/343$. Khi không có bộ hồi nhiệt, ngọn lửa còn phải làm không khí nóng thêm \qty{50}{K} ở thể tích không đổi, tốn $C_V\,\Delta T = \tfrac52 nR \times \qty{50}{K} = \qty{3.26}{J}$. Khi đó $\eta = 0{,}0322/(0{,}2206 + 3{,}26) = 0{,}0093$.
 
 *Kiểm tra.* Ở hai vòng mỗi giây, động cơ lí tưởng cho \qty{64}{mW}, cỡ công suất của một đèn LED nhỏ. Đồ chơi thật cho ít hơn nhiều, vì ma sát ở tay quay và ở chỗ kín khít của pit-tông lấy đi phần lớn công. Vì thế nó dừng ngay khi bạn chạm vào bánh đà.
 :::

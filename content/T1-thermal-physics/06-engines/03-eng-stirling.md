@@ -39,10 +39,10 @@ The power piston sweeps a small volume, a few cubic centimetres against the \qty
 A toy engine holds air between \qty{80}{cm^3} and \qty{82}{cm^3}, at about \qty{101}{kPa}. Its hot plate is at \qty{70}{°C} and its cold plate at \qty{20}{°C}. Treat it as an ideal Stirling cycle, and find the work in one turn. Find the efficiency with a perfect regenerator and with none.
 
 *Solve.* The temperatures are $T_\mathrm{h} = \qty{343}{K}$ and $T_\mathrm{c} = \qty{293}{K}$. Take the amount of air at the mean temperature, \qty{318}{K}:
-$$ n = \frac{pV}{RT} = \frac{\qty{101e3}{Pa} \times \qty{82e-6}{m^3}}{\qty{8.314}{J/(mol.K)} \times \qty{318}{K}} = \qty{3.13e-3}{mol} . $$
-By @eq:eng-stirling-work, with $\ln(82/80) = 0.0247$,
-$$ W_\mathrm{out} = \qty{3.13e-3}{mol} \times \qty{8.314}{J/(mol.K)} \times \qty{50}{K} \times 0.0247 = \qty{0.032}{J} . $$
-The hot isotherm takes in $nRT_\mathrm{h}\ln(82/80) = \qty{0.221}{J}$, so with a perfect regenerator $\eta = 0.032/0.221 = 0.146$, which is $1 - 293/343$. With no regenerator the flame must also warm the air by \qty{50}{K} at a fixed volume, $C_V\,\Delta T = \tfrac52 nR \times \qty{50}{K} = \qty{3.26}{J}$. Then $\eta = 0.032/(0.221 + 3.26) = 0.0093$.
+$$ n = \frac{pV}{RT} = \frac{\qty{101e3}{Pa} \times \qty{82e-6}{m^3}}{\qty{8.314}{J/(mol.K)} \times \qty{318}{K}} = \qty{3.133e-3}{mol} . $$
+By @eq:eng-stirling-work, with $\ln(82/80) = 0.02469$,
+$$ W_\mathrm{out} = \qty{3.133e-3}{mol} \times \qty{8.314}{J/(mol.K)} \times \qty{50}{K} \times 0.02469 = \qty{0.0322}{J} . $$
+The hot isotherm takes in $nRT_\mathrm{h}\ln(82/80) = \qty{0.2206}{J}$, so with a perfect regenerator $\eta = 0.0322/0.2206 = 0.146$, which is $1 - 293/343$. With no regenerator the flame must also warm the air by \qty{50}{K} at a fixed volume, $C_V\,\Delta T = \tfrac52 nR \times \qty{50}{K} = \qty{3.26}{J}$. Then $\eta = 0.0322/(0.2206 + 3.26) = 0.0093$.
 
 *Check.* At two turns a second the ideal engine gives \qty{64}{mW}, about the power of a small LED. A real toy gives much less, since friction in the crank and the seal of the piston takes most of the work. That is why it stops at once if you touch the flywheel.
 :::
