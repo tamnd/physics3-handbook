@@ -33,8 +33,9 @@ def rayleigh_fig(a, b):
     f.curve((1 - U, U), color="ink", width=style.VECTOR, dash="dashed")
     f.curve(((1 - U) * (1 + U), U), color="ink", width=style.VECTOR, dash="dotted")
     f.curve((chain(1, U), U), color="accent", width=style.CURVE)
-    a.label(f(0.5, 0.5), "a = 0", pos="above right", size="small", gap=3)
-    a.label(f(0.84, 0.6), "a = 1", pos="right", size="small", gap=4)
+    for v, dash, name in ((0.95, "dashed", "a = 0"), (0.83, "dotted", "a = 1")):
+        f.curve(([0.6, 0.76], [v, v]), color="ink", width=style.VECTOR, dash=dash)
+        a.label(f(0.76, v), name, pos="right", size="small", gap=3)
     a.caption = "the trials"
 
     g = ph.Frame(b, (-1, 2), (1.4, 2.35), box=(0, 0, 2.5, 1.5))

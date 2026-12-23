@@ -28,7 +28,7 @@ ALT = ("(a) A string 1 metre long, its right half shaded for the heavier cord, p
 @figure("f4-08-exr-knot-pluck", size=(WIDE, 1.6), panels=2, ratios=(2.1, 1.9), share=False, alt=ALT)
 def exr_knot_pluck(a, b):
     f = ph.Frame(a, (0, L_KN), (-0.6, 6.0), box=(0, 0, 1.9, 1.2))
-    a.region([f(A_KN, -0.6), f(L_KN, -0.6), f(L_KN, 6.0), f(A_KN, 6.0)], color="muted")
+    a.region([f(A_KN, 0), f(L_KN, 0), f(L_KN, 6.0), f(A_KN, 6.0)], color="muted")
     f.axes("x", "u", "m", "mm", xticks=[0, 0.5, 1], yticks=[0, 5], grid=False, xat=0)
     f.curve((X, TWO), color="ink", width=style.VECTOR, dash="dashed")
     f.curve((X, START), color="accent", width=style.CURVE)

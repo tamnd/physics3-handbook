@@ -23,18 +23,20 @@ def count(lam):
 assert [count(q) for q in (1.4, 1.5, 7.6, 7.7, 18.7, 18.8, 34.7, 34.8, 40)] == [0, 1, 1, 2, 2, 3, 3, 4, 4]
 assert round(Z[3], 4) == 34.7601
 
-ALT = ("(a) Four curves up the chain from the lower end to the hook, each starting at 1 at the bottom. For lambda L "
-       "= 1 the curve stays to the right of the axis and misses zero at the top. The highlighted curve for 1.4458 "
-       "ends at zero at the top. The curve for 4 crosses zero inside and ends on the left. The dashed curve for "
-       "7.6178 crosses once and ends at zero at the top. (b) The number of zeros inside the chain against lambda L "
-       "from 0 to 40: a staircase, 0 up to 1.45, then 1 up to 7.62, 2 up to 18.72, 3 up to 34.76, and 4 beyond.")
+ALT = ("(a) Four curves up the chain from the lower end to the hook, each starting at 1 at the bottom. For "
+       "lambda L = 1 the curve stays to the right of the dotted line at zero and misses zero at the top. The "
+       "highlighted curve for 1.4458 ends at zero at the top. The curve for 4 crosses zero inside and ends on "
+       "the left. The dashed curve for 7.6178 crosses once and ends at zero at the top. (b) The number of zeros "
+       "inside the chain against lambda L from 0 to 40: a staircase, 0 up to 1.45, then 1 up to 7.62, 2 up to "
+       "18.72, 3 up to 34.76, and 4 beyond.")
 
 
 @figure("f4-08-sweep", size=(FULL, 2.2), panels=2, ratios=(1.4, 2.6), share=False, alt=ALT)
 def sweep(a, b):
-    f = ph.Frame(a, (-0.6, 1.1), (0, 1), box=(0, 0, 1.3, 1.6))
-    f.axes("X", "x/L", "", "", xticks=[-0.5, 0, 0.5, 1], yticks=[0, 0.5, 1], grid=False, yat=0)
-    a.path([f(-0.6, 1), f(1.1, 1)], color="muted", width=style.CTRL, dash="dotted")
+    f = ph.Frame(a, (-0.7, 1.1), (0, 1), box=(0, 0, 1.3, 1.6))
+    f.axes("X", "x/L", "", "", xticks=[-0.5, 0, 0.5, 1], yticks=[0, 0.5, 1], grid=False, yat=-0.7)
+    a.path([f(-0.7, 1), f(1.1, 1)], color="muted", width=style.CTRL, dash="dotted")
+    a.path([f(0, 0), f(0, 1)], color="muted", width=style.CTRL, dash="dotted")
     for lam, color, dash in CASES:
         f.curve((S(lam * U), U), color=color, width=style.CURVE if color == "accent" else style.VECTOR, dash=dash)
     a.label(f(float(S(1.0)), 1), "1", pos="above", size="small", gap=2)

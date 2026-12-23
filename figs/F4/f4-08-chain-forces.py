@@ -14,6 +14,7 @@ from phb.figlib import physics as ph
 
 H, W, K = 3.0, 1.1, 2.4
 U0, U1 = 0.30, 0.42
+OFF = 0.08
 U = np.linspace(0, 1, 401)
 
 
@@ -40,12 +41,12 @@ ALT = ("A chain hangs from a hook, drawn with its swing enlarged, so that it cur
 @figure("f4-08-chain-forces", size=(WIDE, 2.6), alt=ALT)
 def chain_forces(c):
     ph.ceiling(c, -0.4, 0.4, H)
-    c.path([at(u) for u in U], color="ink", width=style.VECTOR)
+    c.path([at(u) for u in U], color="muted", width=style.VECTOR)
     c.path([at(u) for u in np.linspace(U0, U1, 41)], color="accent", width=2.2)
-    ph.force(c, P0, T0, color="ink", width=style.VECTOR)
-    ph.force(c, P1, T1, color="ink", width=style.VECTOR)
-    c.label(P0 + T0, "\\mu g x", pos="right", size="small", gap=3)
-    c.label(P1 + T1, "\\mu g\\,(x + \\Delta x)", pos="right", size="small", gap=3)
+    for p, t, name in ((P0, T0, "\\mu g x"), (P1, T1, "\\mu g\\,(x + \\Delta x)")):
+        q = p + OFF * np.array([t[1], -t[0]]) / np.linalg.norm(t) * np.sign(t[1])
+        ph.force(c, q, t, color="ink", width=style.CURVE)
+        c.label(q + t, name, pos="right", size="small", gap=3)
     xa = -0.75
     c.path([(xa, 0), (xa, H + 0.25)], color="ink", width=style.AXIS, arrow="->")
     c.label((xa, H + 0.25), "x", pos="right", gap=4)

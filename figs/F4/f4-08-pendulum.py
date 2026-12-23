@@ -25,7 +25,7 @@ ALT = ("(a) Three bodies hanging from hooks, each pulled aside by the same amoun
        "rod and 1.492 for the chain.")
 
 
-@figure("f4-08-pendulum", size=(FULL, 2.0), panels=2, ratios=(2.2, 1.8), share=False, alt=ALT)
+@figure("f4-08-pendulum", size=(FULL, 2.0), panels=2, ratios=(2.0, 2.0), share=False, alt=ALT)
 def pendulum(a, b):
     for i, word in enumerate(("bob", "rod", "chain")):
         x0 = 0.8 * i
@@ -41,7 +41,7 @@ def pendulum(a, b):
         a.text((x0 + 0.2, -0.12), word, pos="below", size="small", gap=2)
     a.caption = "the shapes"
 
-    g = ph.Frame(b, (0.4, 3.6), (0, 2.0), box=(0, 0, 1.7, 1.5))
+    g = ph.Frame(b, (0.4, 3.6), (0, 2.0), box=(0, 0, 2.1, 1.5))
     g.axes("", "T", "", "s", xticks=[], yticks=[0, 0.5, 1, 1.5, 2], grid=False)
     for i, (t, word) in enumerate(zip(T, ("bob", "rod", "chain")), 1):
         color = "accent" if i == 3 else "muted"

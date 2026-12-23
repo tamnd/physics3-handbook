@@ -14,11 +14,11 @@ from _f4_08 import A_KN, L_KN, THETA, knot
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
-X = np.linspace(0, L_KN, 40001)
+X = np.concatenate([np.linspace(0, A_KN, 1001), np.linspace(A_KN, L_KN, 1001)])
 X1, X2 = knot(1, X), knot(2, X)
-MU = np.where(X < A_KN, 1.0, 4.0)
+LIGHT = np.arange(X.size) < 1001
+MU = np.where(LIGHT, 1.0, 4.0)
 PROD = MU * X1 * X2
-LIGHT = X <= A_KN
 assert abs(float(knot(1, 0.75)) / math.sin(THETA[0]) - math.sqrt(3) / 2) < 1e-12
 assert abs(float(knot(2, 0.75)) / math.sin(THETA[1]) + math.sqrt(3) / 2) < 1e-12
 assert round(float(np.trapezoid(PROD[LIGHT], X[LIGHT])), 5) == 0.19148
@@ -40,7 +40,7 @@ def weight(a, b):
     f.axes("x", "X", "m", "", xticks=[0, 0.5, 1], yticks=[-1, 0, 1], grid=False, xat=0)
     f.curve((X, X2), color="ink", width=style.VECTOR, dash="dashed")
     f.curve((X, X1), color="accent", width=style.CURVE)
-    a.label(f(0.15, float(knot(1, 0.15))), "X_1", pos="above left", size="small", color="accent", gap=2)
+    a.label(f(0.3, float(knot(1, 0.3))), "X_1", pos="below right", size="small", color="accent", gap=2)
     a.label(f(0.36, 1.0), "X_2", pos="above", size="small", gap=2)
     a.caption = "the modes"
 

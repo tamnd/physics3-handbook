@@ -27,15 +27,17 @@ ALT = ("(a) The straight tilted chain, highlighted, from 1 at the lower end to 0
 @figure("f4-08-expansion", size=(FULL, 2.2), panels=2, share=False, alt=ALT)
 def expansion(a, b):
     f = ph.Frame(a, (-0.1, 1.2), (0, 1), box=(0, 0, 1.6, 1.6))
-    f.axes("f", "x/L", "", "", xticks=[0, 0.5, 1], yticks=[0, 0.5, 1], grid=False, yat=0)
+    f.axes("f", "x/L", "", "", xticks=[0, 0.5, 1], yticks=[0, 0.5, 1], grid=False, yat=-0.1)
     f.curve((tilt_sum(U, 1), U), color="ink", width=style.VECTOR, dash="dashed")
     f.curve((tilt_sum(U, 2), U), color="ink", width=style.VECTOR, dash="dotted")
     f.curve((1 - U, U), color="accent", width=style.CURVE)
     a.label(f(float(tilt_sum(0.0, 1)), 0.0), "1.108", pos="above right", size="small", gap=3)
     a.caption = "the sums"
 
-    g = ph.Frame(b, (-0.12, 0.12), (0, 1), box=(0, 0, 1.6, 1.6))
-    g.axes("f - \\textstyle\\sum", "x/L", "", "", xticks=[-0.1, 0, 0.1], yticks=[0, 0.5, 1], grid=False, yat=0)
+    g = ph.Frame(b, (-0.15, 0.13), (0, 1), box=(0, 0, 1.6, 1.6))
+    g.axes("f - \\textstyle\\sum", "x/L", "", "", xticks=[-0.1, 0, 0.1], yticks=[0, 0.5, 1], grid=False,
+           yat=-0.15)
+    b.path([g(0, 0), g(0, 1)], color="muted", width=style.CTRL, dash="dotted")
     for k, (e, dash) in enumerate(zip(ERR, ("dashed", "dotted", "solid")), 1):
         g.curve((e, U), color="ink", width=style.VECTOR, dash=dash)
         b.label(g(float(e[0]), 0), f"{k}", pos="above left" if e[0] < 0 else "above right", size="small", gap=3)

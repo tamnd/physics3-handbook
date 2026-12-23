@@ -32,7 +32,7 @@ ALT = ("(a) A highlighted curve S of z for z from 0 to 22: it starts at 1, falls
 
 @figure("f4-08-chain-series", size=(FULL, 2.0), panels=2, ratios=(2.7, 1.3), share=False, alt=ALT)
 def chain_series(a, b):
-    f = ph.Frame(a, (0, 22), (LO, HI), box=(0, 0, 2.7, 1.5))
+    f = ph.Frame(a, (0, 22), (LO - 0.25, HI), box=(0, 0, 2.7, 1.5))
     f.axes("z", "S", "", "", xticks=[0, 5, 10, 15, 20], yticks=[-0.5, 0, 0.5, 1], grid=False)
     a.path([f(0, 0), f(22, 0)], color="muted", width=style.CTRL, dash="dotted")
     for count, pos in ((2, "left"), (4, "right"), (8, "right")):
@@ -51,4 +51,4 @@ def chain_series(a, b):
     for k, t in enumerate(TERMS):
         b.polygon([g(k - 0.3, 0), g(k + 0.3, 0), g(k + 0.3, t), g(k - 0.3, t)], fill="accent", color="accent",
                   width=style.CTRL)
-    b.caption = "the terms at z = 1.5"
+    b.caption = "the terms at $z = 1.5$"
