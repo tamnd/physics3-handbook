@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-07-theorem.py in Vietnamese.
+'hot': 'nóng'
+'cold': 'lạnh'
+'(a)~X drives R backward': '(a)~X chạy R theo chiều ngược'
+'(b)~the pair': '(b)~cả cặp'
+'Two energy diagrams between a hot reservoir at 400 kelvins and a cold one at 300 kelvins. (a) The circle X on the left takes 100 joules from the hot reservoir, sends 30 joules of work to the right and 70 joules down to the cold reservoir. The 30 joules of work go into the circle R on the right, which takes 90 joules up from the cold reservoir and gives 120 joules to the hot one. (b) The two circles drawn as one, X plus R. It takes 20 joules up from the cold reservoir and gives 20 joules to the hot one, with no work in or out.': 'Hai sơ đồ năng lượng giữa nguồn nóng 400 kelvin và nguồn lạnh 300 kelvin. (a) Hình tròn X bên trái nhận 100 jun từ nguồn nóng, đưa 30 jun công sang phải và 70 jun xuống nguồn lạnh. 30 jun công đi vào hình tròn R bên phải; R lấy 90 jun từ nguồn lạnh và đưa 120 jun lên nguồn nóng. (b) Hai hình tròn vẽ gộp thành một, X cộng R. Nó lấy 20 jun từ nguồn lạnh và đưa 20 jun lên nguồn nóng, không có công vào hay ra.'

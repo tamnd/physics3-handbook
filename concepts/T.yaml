@@ -373,49 +373,60 @@
 - id: reversible-process
   term:
     en: reversible process
+    vi: quá trình thuận nghịch
   forms:
     en: [reversible processes]
-  home: T1/07-the-second-law
+    vi: [các quá trình thuận nghịch]
+  home: T1/07-the-second-law/01-sdl-irreversible
   prerequisites: [quasi-static-process]
 - id: irreversible-process
   term:
     en: irreversible process
+    vi: quá trình không thuận nghịch
   forms:
     en: [irreversible processes]
-  home: T1/07-the-second-law
+    vi: [các quá trình không thuận nghịch]
+  home: T1/07-the-second-law/01-sdl-irreversible
   prerequisites: [reversible-process]
 - id: second-law-of-thermodynamics
   term:
     en: second law of thermodynamics
+    vi: nguyên lí thứ hai của nhiệt động lực học
   forms:
     en: [second law]
-  home: T1/07-the-second-law
+    vi: [nguyên lí thứ hai]
+  home: T1/07-the-second-law/02-sdl-statements
   prerequisites: [heat-engine]
 - id: kelvin-statement
   term:
     en: Kelvin statement
+    vi: phát biểu Kelvin
   forms:
     en: [Kelvin statement of the second law]
-  home: T1/07-the-second-law
+  home: T1/07-the-second-law/02-sdl-statements
   prerequisites: [second-law-of-thermodynamics, heat-reservoir]
 - id: clausius-statement
   term:
     en: Clausius statement
+    vi: phát biểu Clausius
   forms:
     en: [Clausius statement of the second law]
-  home: T1/07-the-second-law
+  home: T1/07-the-second-law/02-sdl-statements
   prerequisites: [second-law-of-thermodynamics]
 - id: carnot-theorem
   term:
     en: "Carnot's theorem"
-  home: T1/07-the-second-law
+    vi: định lí Carnot
+  home: T1/07-the-second-law/03-sdl-carnot-theorem
   prerequisites: [carnot-efficiency, second-law-of-thermodynamics]
 - id: thermodynamic-temperature
   term:
     en: thermodynamic temperature
+    vi: nhiệt độ nhiệt động lực học
   forms:
     en: [thermodynamic temperature scale]
-  home: T1/07-the-second-law
+    vi: [thang nhiệt độ nhiệt động lực học]
+  home: T1/07-the-second-law/04-sdl-thermodynamic-temperature
   prerequisites: [carnot-theorem, temperature]
 # Chapter 8, 08-entropy
 - id: entropy

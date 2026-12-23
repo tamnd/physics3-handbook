@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-07-joined.py in Vietnamese.
+'hot': 'nóng'
+'cold': 'lạnh'
+'(a)~Clausius fails, so Kelvin fails': '(a)~Clausius sai thì Kelvin sai'
+'(b)~Kelvin fails, so Clausius fails': '(b)~Kelvin sai thì Clausius sai'
+'Two energy diagrams, each with a hot reservoir at the top and a cold one at the bottom, and two circles between them. (a) The circle E on the left takes 100 joules from the hot reservoir, sends 25 joules of work out to the left and 75 joules down to the cold reservoir. The circle C on the right takes 75 joules up from the cold reservoir and gives 75 joules to the hot one. (b) The circle K on the left takes 25 joules from the hot reservoir and sends it all as work to the circle F on the right. F also takes 75 joules from the cold reservoir and gives 100 joules to the hot one.': 'Hai sơ đồ năng lượng, mỗi sơ đồ có nguồn nóng ở trên, nguồn lạnh ở dưới và hai hình tròn ở giữa. (a) Hình tròn E bên trái nhận 100 jun từ nguồn nóng, đưa 25 jun công ra bên trái và 75 jun xuống nguồn lạnh. Hình tròn C bên phải lấy 75 jun từ nguồn lạnh và đưa 75 jun lên nguồn nóng. (b) Hình tròn K bên trái nhận 25 jun từ nguồn nóng và đưa tất cả thành công sang hình tròn F bên phải. F còn lấy 75 jun từ nguồn lạnh và đưa 100 jun lên nguồn nóng.'

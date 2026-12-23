@@ -1,0 +1,7 @@
+title: The second law
+budget: 22
+concepts: [reversible-process, irreversible-process, second-law-of-thermodynamics, kelvin-statement, clausius-statement, carnot-theorem, thermodynamic-temperature]
+figures: [t1-07-opening, t1-07-predict, t1-07-one-way, t1-07-free-expansion, t1-07-violators, t1-07-joined, t1-07-theorem, t1-07-max-work, t1-07-chain, t1-07-lab-setup, t1-07-lab-readings, t1-07-claims]
+sims: []
+data: []
+sources: [carnot1824, thomson1848, clausius1850, thomson1851, clausius1854, joule1854, peltier1834, hebei2004tec, maxim2019ds18b20, chang2004, fermi1937, schroeder2000, blundell2010, feynman1963]

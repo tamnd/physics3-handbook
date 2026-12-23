@@ -4849,6 +4849,12 @@
   dim: 1
   unit: 1
   home: T1
+# T1 chapter 7, The second law
+- symbol: 'W_\mathrm{in}'
+  name: work into a fridge in one cycle
+  dim: M L^2 T^-2
+  unit: J
+  home: T1/07-the-second-law
 # T1 chapter 1, Temperature
 - symbol: X
   name: thermometric property, as a number in its own unit

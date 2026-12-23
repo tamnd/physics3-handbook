@@ -1,0 +1,49 @@
+# T1, chapter 7, fig:sdl-joined. An engine E (100 J in, 25 J of work, 75 J out) and a machine C that moves the 75 J
+# back up from the cold reservoir with the work W_f. With W_f = 0, C is a machine against Clausius, as in the still
+# picture figs/T1/t1-07-joined.py (a), and the pair turns 25 J of heat into work, against Kelvin. The pair breaks
+# Kelvin as long as W_f < 25 J (der:sdl-equivalence).
+inputs:
+  - key: wf
+    label:
+      en: "Work that C needs to move 75 J up, <var>W</var><sub>f</sub> (J)"
+      vi: "Công C cần để đưa 75 J lên, <var>W</var><sub>f</sub> (J)"
+    min: 0
+    max: 50
+    step: 1
+    start: 0
+readout:
+  - key: net
+    label:
+      en: "Net work out of the pair"
+      vi: "Công thực sinh ra của cả cặp"
+    unit: "J"
+    digits: 0
+  - key: hot
+    label:
+      en: "Heat that C gives the hot reservoir"
+      vi: "Nhiệt lượng C đưa cho nguồn nóng"
+    unit: "J"
+    digits: 0
+say:
+  clausius:
+    en: "C moves heat from cold to hot with no work, against Clausius. The cold reservoir comes out even, and the pair turns {net} J of heat from the hot reservoir into work, against Kelvin."
+    vi: "C đưa nhiệt từ lạnh sang nóng mà không cần công, trái phát biểu Clausius. Nguồn lạnh giữ nguyên, còn cả cặp biến {net} J nhiệt của nguồn nóng thành công, trái phát biểu Kelvin."
+  kelvin:
+    en: "C now needs some work, but less than E gives. The pair still turns {net} J of heat from one reservoir into work, against Kelvin."
+    vi: "Giờ C cần một ít công, nhưng ít hơn công E sinh ra. Cả cặp vẫn biến {net} J nhiệt của một nguồn thành công, trái phát biểu Kelvin."
+  even:
+    en: "C needs all 25 J that E gives. Nothing is left over: no reservoir changes, and no work comes out."
+    vi: "C cần cả 25 J mà E sinh ra. Không còn gì dư: không nguồn nào thay đổi, và không có công sinh ra."
+  allowed:
+    en: "C needs more work than E gives, so work must come in from outside and ends as heat in the hot reservoir. The second law allows this."
+    vi: "C cần nhiều công hơn E sinh ra, nên phải lấy thêm công từ bên ngoài, và công ấy thành nhiệt trong nguồn nóng. Nguyên lí thứ hai cho phép điều này."
+checks:
+  # the still picture (a): C against Clausius, 25 J of work out
+  - in: {}
+    out: {net: 25, hot: 75, say: clausius}
+  - in: {wf: 10}
+    out: {net: 15, hot: 85, say: kelvin}
+  - in: {wf: 25}
+    out: {net: 0, hot: 100, say: even}
+  - in: {wf: 40}
+    out: {net: -15, hot: 115, say: allowed}

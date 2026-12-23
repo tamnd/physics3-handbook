@@ -525,3 +525,9 @@ symbols:
     concept: ""
     volume: T1/06-engines
     local: false
+  - latex: 'W_\mathrm{in}'
+    macro: ""
+    meaning: work into a fridge in one cycle
+    concept: second-law-of-thermodynamics
+    volume: T1/07-the-second-law
+    local: false
