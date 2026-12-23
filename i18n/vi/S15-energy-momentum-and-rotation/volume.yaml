@@ -1,0 +1,29 @@
+source: content/S15-energy-momentum-and-rotation/volume.yaml
+source_hash: "815c6a36"
+translator: agent
+reviewed_by: ""
+code: S15
+title: Năng lượng, động lượng và chuyển động quay
+description: >-
+  Có những bài toán khó khi giải bằng lực nhưng dễ khi dùng một quy tắc ghi sổ. Cuốn sách này đem đến ba quy tắc ghi sổ của cơ học: năng lượng, động lượng và mômen động lượng. Trong phần thứ nhất, bạn phân tích một lực thành các thành phần bằng sin và côsin, tìm công của lực, và theo dõi động năng, thế năng và nhiệt năng qua một cú rơi, một lần trượt và một chuyến tàu lượn. Bạn cũng đo công suất của chính mình khi leo cầu thang. Trong phần thứ hai, bạn làm quen với động lượng và xung lượng, thấy vì sao vùng biến dạng của ô tô cứu được người, và giải các bài toán va chạm và nổ theo một chiều và hai chiều. Bạn cũng theo dõi khối tâm của một vận động viên nhảy cầu. Trong phần thứ ba, bạn làm cân bằng thanh dầm và chiếc thang nhờ mômen lực, mô tả một bánh xe đang quay, cho các lon lăn đua trên tấm ván, xoay trên ghế với hai chai nước, và theo dòng nước chảy qua ống và phụt ra khỏi chai. Mỗi chương có một bài thực hành bạn làm được ở nhà với điện thoại và đồ dùng trong nhà.
+slug: energy-momentum-and-rotation
+level: high
+budget: 336
+prerequisites: [S14]
+math3: [S19]
+units: SI
+status: draft
+chapters:
+  - 01-forces-at-an-angle
+  - 02-work-done-by-a-force
+  - 03-kinetic-and-potential-energy
+  - 04-energy-is-conserved
+  - 05-power-and-efficiency
+  - 06-impulse-and-crashes
+  - 07-momentum-is-conserved
+  - 08-centre-of-mass-motion
+  - 09-torque-and-balance
+  - 10-turning-motion
+  - 11-rolling-and-inertia
+  - 12-spin-and-angular-momentum
+  - 13-fluids-in-motion

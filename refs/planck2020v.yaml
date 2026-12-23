@@ -1,0 +1,12 @@
+key: planck2020v
+type: article
+authors: [Planck Collaboration, N. Aghanim, Y. Akrami]
+title: "Planck 2018 results. V. CMB power spectra and likelihoods"
+journal: Astronomy & Astrophysics
+volume: 641
+year: 2020
+pages: A5
+doi: 10.1051/0004-6361/201936386
+url: "https://pla.esac.esa.int/"
+open: true
+note: "The temperature power spectrum of the cosmic microwave background from Planck, binned in multipole, from the Planck Legacy Archive file COM_PowerSpect_CMB-TT-binned_R3.01.txt, which A1 Chapter 12 uses as data/A1/planck-tt."

@@ -1,0 +1,85 @@
+# S15, chapter 1, fig:fan-paths (sec:fan-launch-angle). A ball leaves level ground at 20 m/s, the speed of the still
+# figs/S15/s15-01-paths.py, at the launch angle theta that the reader sets, with no air and g = 9.81 m/s^2. The path
+# is drawn to scale, with the path at 90 degrees - theta faint beside it: the two land at one point. The readouts give
+# the components of the launch velocity (eq:fan-launch-parts), the time of flight (eq:fan-flight-time), the greatest
+# height (eq:fan-height) and the range (eq:fan-range). The start is the kick of ex:fan-kick, 20 m/s at 30 degrees:
+# 2.04 s, 5.10 m and 35.3 m.
+inputs:
+  - key: th
+    label:
+      en: "Launch angle, <var>θ</var> (°)"
+      vi: "Góc ném, <var>θ</var> (°)"
+    min: 5
+    max: 85
+    step: 1
+    start: 30
+readout:
+  - key: v0x
+    label:
+      en: "Component across, <var>v</var><sub>0<var>x</var></sub> = <var>v</var><sub>0</sub> cos <var>θ</var>"
+      vi: "Thành phần ngang, <var>v</var><sub>0<var>x</var></sub> = <var>v</var><sub>0</sub> cos <var>θ</var>"
+    unit: "m/s"
+    digits: 2
+  - key: v0y
+    label:
+      en: "Component up, <var>v</var><sub>0<var>y</var></sub> = <var>v</var><sub>0</sub> sin <var>θ</var>"
+      vi: "Thành phần thẳng đứng, <var>v</var><sub>0<var>y</var></sub> = <var>v</var><sub>0</sub> sin <var>θ</var>"
+    unit: "m/s"
+    digits: 2
+  - key: t
+    label:
+      en: "Time of flight, <var>t</var> = 2<var>v</var><sub>0</sub> sin <var>θ</var> / <var>g</var>"
+      vi: "Thời gian bay, <var>t</var> = 2<var>v</var><sub>0</sub> sin <var>θ</var> / <var>g</var>"
+    unit: "s"
+    digits: 2
+  - key: H
+    label:
+      en: "Greatest height, <var>H</var> = (<var>v</var><sub>0</sub> sin <var>θ</var>)² / (2<var>g</var>)"
+      vi: "Độ cao cực đại, <var>H</var> = (<var>v</var><sub>0</sub> sin <var>θ</var>)² / (2<var>g</var>)"
+    unit: "m"
+    digits: 2
+  - key: R
+    label:
+      en: "Range, <var>R</var> = <var>v</var><sub>0</sub>² sin 2<var>θ</var> / <var>g</var>"
+      vi: "Tầm xa, <var>R</var> = <var>v</var><sub>0</sub>² sin 2<var>θ</var> / <var>g</var>"
+    unit: "m"
+    digits: 1
+# The say is example at 30 degrees; else best at 45 degrees; else low below 45 degrees and high above it.
+say:
+  example:
+    en: "This is the kick of the example, at {v0} m/s and {th}°. On level ground and without air, the ball flies {t} s, rises {H} m and lands {R} m away. The faint path at {th2}° lands at the same point."
+    vi: "Đây là cú đá của ví dụ, ở {v0} m/s và {th}°. Trên mặt đất nằm ngang, không có không khí, quả bóng bay {t} s, lên cao {H} m và chạm đất cách điểm ném {R} m. Đường mờ ở góc {th2}° chạm đất ở cùng điểm đó."
+  best:
+    en: "At {th}° the ball goes furthest, {R} m, because sin 2θ is largest here. This holds on level ground, without air, at any fixed launch speed."
+    vi: "Ở góc {th}°, quả bóng đi xa nhất, {R} m, vì sin 2θ lớn nhất tại đây. Điều này đúng trên mặt đất nằm ngang, không có không khí, với mọi tốc độ ném cho trước."
+  low:
+    en: "At {th}° the path is flatter than at the angle of the longest range. On level ground and without air, the ball flies {t} s and lands {R} m away. The steeper faint path at {th2}° lands at the same point, because the two angles add up to a right angle."
+    vi: "Ở góc {th}°, đường bay thấp hơn đường bay ở góc cho tầm xa lớn nhất. Trên mặt đất nằm ngang, không có không khí, quả bóng bay {t} s và chạm đất cách điểm ném {R} m. Đường mờ dốc hơn ở góc {th2}° chạm đất ở cùng điểm đó, vì tổng hai góc bằng một góc vuông."
+  high:
+    en: "At {th}° the path is steeper than at the angle of the longest range. On level ground and without air, the ball rises {H} m, flies {t} s and lands {R} m away. The flatter faint path at {th2}° lands at the same point, because the two angles add up to a right angle."
+    vi: "Ở góc {th}°, đường bay dốc hơn đường bay ở góc cho tầm xa lớn nhất. Trên mặt đất nằm ngang, không có không khí, quả bóng lên cao {H} m, bay {t} s và chạm đất cách điểm ném {R} m. Đường mờ thoải hơn ở góc {th2}° chạm đất ở cùng điểm đó, vì tổng hai góc bằng một góc vuông."
+checks:
+  # the start values: ex:fan-kick, 2.04 s, 5.10 m and 35.3 m
+  - in: {}
+    out: {v0x: 17.320508075688775, v0y: 9.999999999999998, t: 2.0387359836901116, H: 5.096839959225279, R: 35.311943069701876, th2: 60, say: example}
+  # 45 degrees goes furthest, v0^2 / g = 40.8 m
+  - in: {th: 45}
+    out: {v0x: 14.142135623730951, v0y: 14.14213562373095, t: 2.8832080782326095, H: 10.19367991845056, R: 40.77471967380224, th2: 45, say: best}
+  # 60 degrees lands at the same point as 30 degrees, after 3.53 s and three times as high, 15.3 m
+  - in: {th: 60}
+    out: {v0x: 10.000000000000002, v0y: 17.32050807568877, t: 3.5311943069701877, H: 15.290519877675838, R: 35.31194306970188, th2: 30, say: high}
+  # the ends of the slider, a pair that lands at one point
+  - in: {th: 5}
+    out: {v0x: 19.92389396183491, v0y: 1.7431148549531632, t: 0.3553750978497784, H: 0.15486490303559566, R: 7.080455766235691, th2: 85, say: low}
+  - in: {th: 85}
+    out: {v0x: 1.7431148549531628, v0y: 19.92389396183491, t: 4.061955955521898, H: 20.232494933865524, R: 7.080455766235688, th2: 5, say: high}
+  # beside 45 degrees, on either side
+  - in: {th: 44}
+    out: {t: 2.832450032452588, H: 9.837925619750242, R: 40.74988081627301, th2: 46, say: low}
+  - in: {th: 46}
+    out: {t: 2.9330878709017374, H: 10.549434217150875, R: 40.74988081627301, th2: 44, say: high}
+  # the pair 15 and 75 degrees of the text, 20.4 m
+  - in: {th: 15}
+    out: {t: 1.0553274010296463, H: 1.36569415102509, R: 20.38735983690112, th2: 75, say: low}
+  - in: {th: 75}
+    out: {t: 3.938535479262256, H: 19.02166568587603, R: 20.38735983690112, th2: 15, say: high}

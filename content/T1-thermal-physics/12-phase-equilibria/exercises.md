@@ -9,7 +9,7 @@ Use @fig:phs-water-diagram and the values of @sec:phs-phases. (a) Which phase of
 :::
 
 ::: exercise exr:phs-freeze-dry {level=2 kind=context}
-Instant coffee and food for space flights are dried frozen. The food is frozen to \qty{-30}{°C} and the pressure in its chamber is lowered, so that the ice turns into vapour without melting. At \qty{-30}{°C} ice is in balance with vapour at \qty{38.0}{Pa} [@iapws2011]. (a) Below what pressure must the chamber be kept? (b) Why must this pressure lie below the triple point of water? (c) Why does the food keep its shape and its taste better than food dried warm?
+Instant coffee and food for space flights are often freeze-dried. The food is frozen to \qty{-30}{°C} and the pressure in its chamber is lowered, so that the ice turns into vapour without melting. At \qty{-30}{°C} ice is in balance with vapour at \qty{38.0}{Pa} [@iapws2011]. (a) Below what pressure must the chamber be kept? (b) Why must this pressure lie below the triple point of water? (c) Why does the food keep its shape and its taste better than food dried warm?
 :::
 
 ::: exercise exr:phs-co2-cylinder {level=2 kind=computation}

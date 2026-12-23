@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.42pt" height="181.11pt" viewBox="0 0 374.42 181.11">
 <!-- figure f2-12-light from figs/F2/f2-12-light.py, function light; fig:sys-light -->
-<metadata id="m3-figure">{"name": "f2-12-light", "source": "figs/F2/f2-12-light.py", "function": "light", "labels": ["fig:sys-light"], "sha256": "1e097547e8267d39e3fdebfd4df487533a98b53bbcf81dd4919c398ec404ea5e", "sidecar": "44bfaed4350da70dc52ca974d1634ef3ce281608ed05f767a2aa8134681d0617", "alt": "Two panels of the difference between a measured speed of light and the exact value, in kilometres per second, against the year, each value with a vertical bar. (a) 32 values from 1874 to 1958 on a scale from minus 150 to plus 500. The five values before 1903 lie between plus 60 and plus 200 with long bars; the bar of 1874 reaches from minus 99 to plus 494. The later values lie near zero on this scale. (b) The values from 1920 to 1958 on a scale from minus 60 to plus 50. Four values from 1932 to 1940 lie between minus 22 and minus 16, and their bars end below zero. A hollow circle at 1941 and minus 16.5 is labelled Birge. The values from 1947 on lie within 11 of zero, all but two within 4, most with short bars."}</metadata>
+<metadata id="m3-figure">{"name": "f2-12-light", "source": "figs/F2/f2-12-light.py", "function": "light", "labels": ["fig:sys-light"], "sha256": "0838e8382f157be9734b857ef42f12e4a75979e0c3c67250a8ea3bd834bdb769", "sidecar": "add994d08ca0197988e7fb34af010e717bfa0dfeff9b37aa3952f7d11ca0c78d", "alt": "Two panels of the difference between a measured speed of light and the exact value, in kilometres per second, against the year, each value with a vertical bar. (a) 32 values from 1874 to 1958 on a scale from minus 150 to plus 500. The five values before 1903 lie between plus 60 and plus 200 with long bars; the bar of 1874 reaches from minus 99 to plus 494. The later values lie near zero on this scale. (b) The values from 1920 to 1958 on a scale from minus 60 to plus 50. Four values from 1932 to 1940 lie between minus 22 and minus 16, and their bars end below zero. A hollow circle at 1941 and minus 16.5 is labelled Birge. The values from 1947 on lie within 11 of zero, all but two within 4, most with short bars."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -564,11 +564,11 @@
 <use xlink:href="#glyph-2-4" x="258.34" y="9.988"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-8" x="283.582" y="95.567"/>
-<use xlink:href="#glyph-1-9" x="288.828" y="95.567"/>
-<use xlink:href="#glyph-1-10" x="291.246" y="95.567"/>
-<use xlink:href="#glyph-1-11" x="294.565" y="95.567"/>
-<use xlink:href="#glyph-1-12" x="299.026" y="95.567"/>
+<use xlink:href="#glyph-1-8" x="271.248" y="111.891"/>
+<use xlink:href="#glyph-1-9" x="276.495" y="111.891"/>
+<use xlink:href="#glyph-1-10" x="278.913" y="111.891"/>
+<use xlink:href="#glyph-1-11" x="282.232" y="111.891"/>
+<use xlink:href="#glyph-1-12" x="286.693" y="111.891"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="275.32" y="173.119"/>

@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-12-neutron.py in Vietnamese.
+'$\text{year}$': '$\text{năm}$'
+'$\tau_\mathrm{n}\;(\mathrm{\mathrm{s}})$': '$\tau_\mathrm{n}\;(\mathrm{\mathrm{s}})$'
+'$\text{bottle}$': '$\text{bình chứa}$'
+'$\text{beam}$': '$\text{chùm tia}$'
+'Dots with vertical bars for 18 measurements of the neutron lifetime in seconds, from 870 to 900, against the year from 1988 to 2022. Filled dots are bottle results and hollow dots beam results. A narrow shaded band near 878.4 is labelled bottle; most coloured filled dots from 2005 on lie close to it, one of 2018 near 881.5. A wider shaded band near 888 is labelled beam, and two coloured hollow dots, of 1996 and 2013, lie inside it. Seven grey dots of 1989 to 2005 lie between 882 and 894, and one of 2012 near 881.6.': 'Các chấm với thanh thẳng đứng cho 18 phép đo thời gian sống của nơtron tính bằng giây, từ 870 đến 900, theo năm từ 1988 đến 2022. Chấm đặc là kết quả bình chứa và chấm rỗng là kết quả chùm tia. Một dải tô bóng hẹp gần 878,4 có nhãn bình chứa; phần lớn các chấm đặc có màu từ 2005 trở đi nằm sát nó, một chấm của năm 2018 gần 881,5. Một dải tô bóng rộng hơn gần 888 có nhãn chùm tia, và hai chấm rỗng có màu, của năm 1996 và 2013, nằm trong nó. Bảy chấm xám từ 1989 đến 2005 nằm giữa 882 và 894, và một chấm của năm 2012 gần 881,6.'

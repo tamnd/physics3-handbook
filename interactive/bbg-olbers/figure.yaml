@@ -1,0 +1,56 @@
+# A1, chapter 12, fig:bbg-olbers-sum, moving. The sky of an endless universe of stars that does not change, as it
+# ages from a thousand to 1e25 years. One star like the Sun in each cube 4000 light-years on a side (the estimate
+# of section 01, figs/A1/_a1_12b.py), radius 6.957e8 m (prsa2016): the mean free path of a line of sight is
+# lambda = 1 / (n pi R^2) = 3.77e24 light-years, so the fraction of the sky covered by stars is
+# f = 1 - exp(-t / t_cover), t_cover = 3.77e24 yr. The sky is f times as bright as the surface of the Sun and gives
+# 184 955 f times sunlight: at 13.8 Gyr f = 3.7e-15 and the sky gives 6.8e-10 of sunlight.
+inputs:
+  - key: lt
+    label:
+      en: "Age of the universe of stars: log<sub>10</sub> (<var>t</var> / yr)"
+      vi: "Tuổi của vũ trụ đầy sao: log<sub>10</sub> (<var>t</var> / năm)"
+    min: 3
+    max: 25
+    step: 0.01
+    start: 10.14
+readout:
+  - key: lf
+    label:
+      en: "Fraction of the sky covered by stars: log<sub>10</sub> <var>f</var>"
+      vi: "Phần bầu trời bị sao che: log<sub>10</sub> <var>f</var>"
+    unit: ""
+    digits: 2
+  - key: lsun
+    label:
+      en: "Light of the sky over sunlight, in log<sub>10</sub>"
+      vi: "Ánh sáng bầu trời so với ánh nắng, theo log<sub>10</sub>"
+    unit: ""
+    digits: 2
+say:
+  dark:
+    en: "At an age of {t_en} years stars cover {f_en} of the sky: the night is dark, with {sun_en} of sunlight."
+    vi: "Ở tuổi {t_vi} năm, sao che {f_vi} bầu trời: đêm tối, chỉ có {sun_vi} ánh nắng."
+  grey:
+    en: "At an age of {t_en} years stars cover {f_en} of the sky, which gives {sun_en} times sunlight."
+    vi: "Ở tuổi {t_vi} năm, sao che {f_vi} bầu trời, cho {sun_vi} lần ánh nắng."
+  bright:
+    en: "At an age of {t_en} years most lines of sight end on a star: {f_en} of the sky shines like the surface of the Sun, {sun_en} times sunlight."
+    vi: "Ở tuổi {t_vi} năm, phần lớn đường ngắm kết thúc ở một ngôi sao: {f_vi} bầu trời sáng như bề mặt Mặt Trời, {sun_vi} lần ánh nắng."
+checks:
+  # the start: our universe at 13.8 Gyr, f = 3.7e-15 and 6.8e-10 of sunlight (t_cover = 3.77e24 yr)
+  - in: {}
+    out: {t: 13803842646.028866, f: 3.664076777921166e-15, sun: 6.77690463246716e-10, t_cover: 3.7673453594661095e+24, discs: 0, say: dark}
+  # a thousand years
+  - in: {lt: 3}
+    out: {f: 2.6543889784017977e-22, say: dark}
+  # 1e19 yr: still half the light of the Sun
+  - in: {lt: 19}
+    out: {f: 0.0000026543854555144906, sun: 0.4909426897990792, say: grey}
+  # 1e22 yr: brighter than sunlight, but most lines of sight still miss the stars
+  - in: {lt: 22}
+    out: {f: 0.00265086920295061, sun: 490.2923402094451, discs: 2, say: grey}
+  # at t_cover, f = 1 - 1/e and the patch holds its 928 discs
+  - in: {lt: 24.576}
+    out: {f: 0.6320905431096024, discs: 928, say: bright}
+  - in: {lt: 25}
+    out: {f: 0.9296581941004013, sun: 171945.22124027432, discs: 2464, say: bright}

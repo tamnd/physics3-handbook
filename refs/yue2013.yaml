@@ -1,0 +1,13 @@
+key: yue2013
+type: article
+authors: [A. T. Yue, M. S. Dewey, D. M. Gilliam, G. L. Greene, A. B. Laptev, J. S. Nico, W. M. Snow, F. E. Wietfeldt]
+title: Improved Determination of the Neutron Lifetime
+journal: Physical Review Letters
+volume: 111
+year: 2013
+pages: "222501"
+doi: 10.1103/PhysRevLett.111.222501
+open: true
+url: https://arxiv.org/abs/1309.2623
+accessed: 2026-12-23
+note: The NIST beam experiment, which counts the decay protons of a cold neutron beam in a Penning trap, with a new measurement of the neutron fluence. It gives 887.7 s with 1.2 s statistical and 1.9 s systematic uncertainty, and a beam minus bottle difference of 8.4(2.2) s. F2 uses it in Chapter 12.

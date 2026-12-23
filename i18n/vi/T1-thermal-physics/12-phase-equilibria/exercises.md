@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/12-phase-equilibria/exercises.md
-source_hash: "dec9032e"
+source_hash: "6050e364"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Dùng @fig:phs-water-diagram và các giá trị trong @sec:phs-phases. (a) Pha 
 :::
 
 ::: exercise exr:phs-freeze-dry {level=2 kind=context}
-Cà phê hoà tan và thức ăn cho các chuyến bay vào vũ trụ được sấy ở trạng thái đông lạnh. Thức ăn được làm đông tới \qty{-30}{°C}, rồi áp suất trong buồng được hạ xuống để nước đá biến thành hơi mà không tan. Ở \qty{-30}{°C}, nước đá cân bằng với hơi ở \qty{38.0}{Pa} [@iapws2011]. (a) Phải giữ buồng dưới áp suất nào? (b) Vì sao áp suất này phải nằm dưới điểm ba của nước? (c) Vì sao thức ăn giữ hình dạng và hương vị tốt hơn thức ăn được sấy nóng?
+Cà phê hoà tan và thức ăn cho các chuyến bay vào vũ trụ thường được sấy đông khô. Thức ăn được làm đông tới \qty{-30}{°C}, rồi áp suất trong buồng được hạ xuống để nước đá biến thành hơi mà không tan. Ở \qty{-30}{°C}, nước đá cân bằng với hơi ở \qty{38.0}{Pa} [@iapws2011]. (a) Phải giữ buồng dưới áp suất nào? (b) Vì sao áp suất này phải nằm dưới điểm ba của nước? (c) Vì sao thức ăn giữ hình dạng và hương vị tốt hơn thức ăn được sấy nóng?
 :::
 
 ::: exercise exr:phs-co2-cylinder {level=2 kind=computation}
@@ -65,7 +65,7 @@ Năm 1850, William Thomson nén một hỗn hợp nước đá và nước tới
 :::
 
 ::: exercise exr:phs-glacier {level=2 kind=estimation}
-Phần giữa của một khối băng lục địa dày khoảng \qty{3}{km}, và băng có khối lượng riêng \qty{917}{kg/m^3}. (a) Tìm áp suất ở đáy. (b) Ước lượng nhiệt độ nóng chảy ở đó bằng đường thẳng của @eq:phs-melt-slope. (c) Các nhà băng hà học dùng \qty{0.098}{K/MPa} cho băng trong nước có hoà tan không khí [@cuffey2010]. Giá trị ấy cho nhiệt độ nóng chảy bao nhiêu? (d) Đường IAPWS cho \qty{-2.12}{°C} với nước đá tinh khiết ở áp suất đó [@iapws2011]. Vì sao (b) cho giá trị quá ấm?
+Phần giữa của một khối băng lục địa dày khoảng \qty{3}{km}, và băng có khối lượng riêng \qty{917}{kg/m^3}. (a) Tìm áp suất ở đáy. (b) Ước lượng nhiệt độ nóng chảy ở đó bằng đường thẳng của @eq:phs-melt-slope. (c) Các nhà băng hà học dùng \qty{0.098}{K/MPa} cho băng trong nước có hoà tan không khí [@cuffey2010]. Giá trị ấy cho nhiệt độ nóng chảy bao nhiêu? (d) Đường IAPWS cho \qty{-2.12}{°C} với nước đá tinh khiết ở áp suất đó [@iapws2011]. Vì sao giá trị của (b) ấm hơn thực tế?
 :::
 
 ::: exercise exr:phs-wire {level=1 kind=computation}

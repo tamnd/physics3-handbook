@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: nước sôi trong một xilanh"
 source: content/T1-thermal-physics/12-phase-equilibria/05-phs-syringe-lab.md
-source_hash: "7e9bfc8b"
+source_hash: "cbf8a8ea"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Bộ dụng cụ của @lab:phs-syringe-boil, hình vẽ không theo tỉ lệ. 
 Vì sao dừng ở gần \qty{78}{°C}? Không khí trong chai quyết định cú kéo hạ áp suất xuống thấp được tới đâu. Với \qty{31.5}{mL} không khí ẩn và \qty{50}{mL} khoảng khí ở cuối thang chia, áp suất chỉ giảm tới \qty{39.0}{kPa}. Đó là áp suất hơi bão hoà ở \qty{75.2}{°C}, nên nước nguội hơn không sôi. Giới hạn không nằm ở cảm biến, vì BMP280 đo được tới \qty{30}{kPa} [@bosch2021bmp280].
 
 ::: safety
-Nước gần \qty{90}{°C} gây bỏng trong một giây. Đeo găng tay, cầm xilanh ở thân ống và giữ đầu xilanh hướng ra xa người khác. Đặt bình trên khăn ở chỗ không bị va đổ, và để trẻ em cùng vật nuôi tránh xa. Gần cuối cú kéo, không khí đẩy pit-tông trở lại với lực khoảng \qty{30}{N}. Hãy để nó về từ từ, đừng bao giờ buông tay. Giữ Arduino và cáp của nó tránh xa nước. Xilanh nhựa mềm ra ở trên khoảng \qty{100}{°C}, nên đừng bao giờ thả xilanh vào ấm đang sôi.
+Nước gần \qty{90}{°C} gây bỏng trong một giây, và hơi nước từ ấm cũng vậy. Đeo găng tay, cầm đầu đo ở phần dây cáp trong bước 1, cầm xilanh ở thân ống và giữ đầu xilanh hướng ra xa người khác. Đặt bình trên khăn ở chỗ không bị va đổ, và để trẻ em cùng vật nuôi tránh xa. Gần cuối cú kéo, không khí đẩy pit-tông trở lại với lực khoảng \qty{30}{N}. Hãy để nó về từ từ, đừng bao giờ buông tay. Giữ Arduino và cáp của nó tránh xa nước. Xilanh nhựa mềm ra ở trên khoảng \qty{100}{°C}, nên đừng bao giờ thả xilanh vào ấm đang sôi.
 :::
 :::
 
@@ -58,6 +58,8 @@ với sai số \qty{0.02e6}{J/kg}. Số liệu NIST cho \qty{2297.89}{kJ/kg} ở
 *Cú kéo.* Trước khi nước sôi, số đọc trên vạch chia cho biết không khí đã tràn ra bao xa. Với $V_\mathrm{d} = \qty{31.5}{mL}$ và \qty{10}{mL} nước, lúc đầu không khí chiếm $V_\mathrm{d}$, về sau chiếm $V_\mathrm{d} + V_\mathrm{s} - \qty{10}{mL}$. Trong một căn phòng ở \qty{100.80}{kPa}, định luật Boyle cho số đọc mà tại đó áp suất đạt $p$:
 $$ V_\mathrm{s} = \qty{10}{mL} + V_\mathrm{d} \left(\frac{\qty{100.80}{kPa}}{p} - 1\right) . $$ {#eq:phs-lab-pull}
 Với \qty{67.94}{kPa}, giá trị này là \qty{25.2}{mL}, như trong @tbl:phs-lab-boil. Vậy nước không chọn chỗ bọt bắt đầu. Không khí trong chai chọn, còn nước chỉ quyết định áp suất.
+
+Phương trình này bỏ qua một điều. Trước khi sôi, nước nóng đã tỏa một ít hơi vào khoảng không khí phía trên, và hơi ấy làm áp suất tăng thêm. Vì thế pit-tông thật phải đi xa hơn phương trình cho biết, và càng xa hơn nếu kéo chậm. Nếu nước nguội nhất không sôi trước khi hết thang chia, hãy dùng một chai nhỏ hơn.
 
 ::: figure fig:phs-lab-readings {fig=t1-12-lab-readings width=1}
 Số đọc mô phỏng của @lab:phs-syringe-boil. (a) Áp suất lúc có những bọt đầu tiên theo nhiệt độ của bình, vẽ bằng chấm. Đường cong là áp suất hơi bão hoà theo số liệu NIST [@lemmon2026]. (b) Lôgarit của áp suất theo $1/T$, cùng đường bình phương tối thiểu. Độ dốc của nó cho $L = \qty{2.31(2)}{MJ/kg}$.

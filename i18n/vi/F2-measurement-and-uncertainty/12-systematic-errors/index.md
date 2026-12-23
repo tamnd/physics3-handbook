@@ -1,7 +1,7 @@
 ---
 title: Sai số hệ thống và lịch sử của các hằng số
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/index.md
-source_hash: "462f6181"
+source_hash: "4fb6130b"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Năm 1917 Millikan công bố điện tích của electron với độ bất đ�
 
 Lấy trung bình các số đọc lặp lại thì loại bỏ được phần ngẫu nhiên của sai số, và chỉ phần đó. Một sai số như nhau trong mọi số đọc thì ở lại trong giá trị trung bình, dù có bao nhiêu số đọc. GUM yêu cầu hiệu chính cho mỗi hiệu ứng như thế đã được biết. Độ bất định của hiệu chính đi vào bảng ngân sách. Mối nguy là hiệu ứng mà không ai biết, vốn không có dòng nào trong bảng ngân sách. Tốc độ ánh sáng năm 1879 của Michelson, điện tích của Millikan và các giá trị khuyến nghị của các hằng số đều mang những hiệu ứng như thế. Lịch sử của chúng cho thấy điều đó xảy ra thường đến đâu, và các sai số đã được tìm ra như thế nào. Một cách phòng ngừa là **phân tích mù**, trong đó những người phân tích không được thấy kết quả cho tới khi mọi hiệu chính đã được ấn định.
 
-Chúng ta bắt đầu với câu hỏi sai số hệ thống là gì, và một hiệu chính làm gì với độ bất định. Sau đó là các cách tìm ra nó: thay đổi một điều kiện, dùng một phương pháp thứ hai, đo một giá trị đã biết, vẽ theo thời gian. 100 giá trị năm 1879 của Michelson là trường hợp nghiên cứu thứ nhất. Các hằng số đã dịch chuyển từ năm 1929 là trường hợp thứ hai.
+Chúng ta bắt đầu với câu hỏi sai số hệ thống là gì, và một hiệu chính làm gì với độ bất định. Sau đó là các cách tìm ra nó: thay đổi một điều kiện, dùng một phương pháp thứ hai, đo một giá trị đã biết, vẽ theo thời gian. 100 giá trị năm 1879 của Michelson là trường hợp nghiên cứu thứ nhất. Các hằng số đã dịch chuyển từ năm 1929 là trường hợp thứ hai. Thời gian sống của neutron là trường hợp thứ ba: ngày nay hai phương pháp không khớp nhau, và chưa ai biết vì sao. Tiếp theo là phân tích mù, và một bài thực hành đo hai hiệu chính của Chương 5 và Chương 8.
 
 ## Mục tiêu
 
@@ -23,7 +23,10 @@ Sau chương này bạn có thể:
 - phân biệt một sai số hệ thống với một sai số ngẫu nhiên, và một hiệu chính với độ bất định của hiệu chính đó;
 - tìm một sai số hệ thống bằng cách thay đổi một điều kiện, bằng một phương pháp thứ hai, bằng cách đo một giá trị đã biết và bằng cách vẽ các số đọc theo thời gian;
 - phân tích 100 giá trị năm 1879 của Michelson, tìm giá trị trung bình và độ bất định của nó, và giải thích vì sao giá trị hiện đại nằm ngoài khoảng của ông;
-- đo sự dịch chuyển của một giá trị khuyến nghị theo đơn vị độ bất định cũ của nó, và đọc lịch sử các hằng số như bằng chứng về các hiệu ứng hệ thống chưa biết.
+- đo sự dịch chuyển của một giá trị khuyến nghị theo đơn vị độ bất định cũ của nó, và đọc lịch sử các hằng số như bằng chứng về các hiệu ứng hệ thống chưa biết;
+- kiểm tra hai phương pháp đo thời gian sống của neutron với nhau, và giải thích vì sao một khoảng cách giữa hai phương pháp không được giải quyết bằng một giá trị trung bình;
+- nói được một phân tích mù bảo vệ chống lại điều gì và không bảo vệ chống lại điều gì;
+- đo một hiệu chính bằng cách thay đổi một điều kiện, và kiểm tra hai giá trị đã hiệu chính của $g$ với nhau cùng với hiệp phương sai của chúng.
 
 ## Bạn đã sẵn sàng chưa?
 
@@ -38,4 +41,4 @@ Chương này dùng độ bất định chuẩn của giá trị trung bình (@s
 
 ## Dự đoán
 
-Trước khi đọc tiếp, hãy viết ra các câu trả lời của bạn. (1) Một cái cân đọc cao hơn 0,25 g. Giá trị trung bình của một nghìn số đọc có loại bỏ sai số đó không? (2) Michelson công bố tốc độ ánh sáng với sai số giới hạn 51 km/s. Khoảng của ông có phủ giá trị hiện đại không? (3) Mỗi giá trị khuyến nghị của các hằng số đều mang một độ bất định chuẩn. Các giá trị về sau có nằm trong một độ bất định như thế khoảng hai lần trong ba không, như phân bố chuẩn dự đoán? @sec:sys-what, @sec:sys-michelson và @sec:sys-history đưa ra câu trả lời, và @exr:sys-predict-check yêu cầu bạn kiểm tra câu trả lời của mình.
+Trước khi đọc tiếp, hãy viết ra các câu trả lời của bạn. (1) Một cái cân đọc cao hơn 0,25 g. Giá trị trung bình của một nghìn số đọc có loại bỏ sai số đó không? (2) Michelson công bố tốc độ ánh sáng với sai số giới hạn 51 km/s. Khoảng của ông có phủ giá trị hiện đại không? (3) Mỗi giá trị khuyến nghị của các hằng số đều mang một độ bất định chuẩn. Các giá trị về sau có nằm trong một độ bất định như thế khoảng hai lần trong ba không, như phân bố chuẩn dự đoán? (4) Một kết quả cẩn thận khớp với giá trị được chấp nhận. Điều đó có cho thấy nó không có sai số hệ thống không? @sec:sys-what, @sec:sys-michelson, @sec:sys-history và @sec:sys-blind đưa ra câu trả lời, @sec:sys-misconceptions tập hợp chúng lại, và @exr:sys-predict-check yêu cầu bạn kiểm tra câu trả lời của mình.

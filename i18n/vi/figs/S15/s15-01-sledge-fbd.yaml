@@ -1,0 +1,11 @@
+# The labels of figs/S15/s15-01-sledge-fbd.py in Vietnamese.
+'(a)~the sledge': '(a)~xe trượt tuyết'
+'(b)~its free-body diagram': '(b)~giản đồ lực của nó'
+'$30^\circ$': '$30^\circ$'
+'$F_g = 245.3\,\mathrm{N}$': '$F_g = 245{,}3\,\mathrm{N}$'
+'$F_N = 185.3\,\mathrm{N}$': '$F_N = 185{,}3\,\mathrm{N}$'
+'$F_{f,k} = 18.5\,\mathrm{N}$': '$F_{f,k} = 18{,}5\,\mathrm{N}$'
+'$F_T = 120\,\mathrm{N}$': '$F_T = 120\,\mathrm{N}$'
+'$F_T\cos\theta$': '$F_T\cos\theta$'
+'$F_T\sin\theta$': '$F_T\sin\theta$'
+'Two panels. (a) A child sits on a sledge on level snow. A rope runs from the front of the sledge up to the right, at an angle marked 30 degrees above a dotted horizontal line. (b) A box with five solid arrows and two dashed ones. From the middle a long arrow points down, marked F g equals 245.3 N. From the middle of the bottom a shorter arrow points up, marked F N equals 185.3 N. A very short arrow points back from the lower back corner, marked F f k equals 18.5 N. From the middle of the front an arrow points up to the right, marked F T equals 120 N. A dashed arrow from the same point goes forward, marked F T cos theta, and another goes up, marked F T sin theta.': 'Hai hình. (a) Một em bé ngồi trên xe trượt tuyết trên mặt tuyết phẳng. Một sợi dây chạy từ đầu xe lên về bên phải, theo một góc ghi 30 độ so với một đường chấm nằm ngang. (b) Một hộp với năm mũi tên liền và hai mũi tên nét đứt. Từ tâm, một mũi tên dài chỉ xuống, ghi F g bằng 245,3 N. Từ giữa mặt đáy, một mũi tên ngắn hơn chỉ lên, ghi F N bằng 185,3 N. Một mũi tên rất ngắn chỉ ra sau từ góc dưới phía sau, ghi F f k bằng 18,5 N. Từ giữa mặt trước, một mũi tên chỉ lên về bên phải, ghi F T bằng 120 N. Một mũi tên nét đứt từ cùng điểm đó đi về phía trước, ghi F T cos theta, và một mũi tên khác đi lên, ghi F T sin theta.'

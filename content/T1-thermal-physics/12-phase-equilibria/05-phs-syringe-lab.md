@@ -26,7 +26,7 @@ The kit of @lab:phs-syringe-boil, not to scale. (a) The syringe of \qty{60}{mL} 
 Why stop near \qty{78}{°C}? The air in the bottle sets how low the pull can take the pressure. With \qty{31.5}{mL} of hidden air and \qty{50}{mL} of gas space at the end of the scale, the pressure falls only to \qty{39.0}{kPa}. That is the vapour pressure at \qty{75.2}{°C}, so cooler water does not boil. The sensor is not the limit, since the BMP280 reads down to \qty{30}{kPa} [@bosch2021bmp280].
 
 ::: safety
-Water near \qty{90}{°C} scalds in a second. Wear the gloves, hold the syringe by the barrel and keep the tip pointed away from people. Stand the jar on the towel where it cannot be knocked over, and keep children and pets away. Near the end of the pull the air pushes the plunger back with about \qty{30}{N}. Let it go back slowly, never by letting go. Keep the Arduino and its cable away from the water. Plastic syringes soften above about \qty{100}{°C}, so never put one in the boiling kettle.
+Water near \qty{90}{°C} scalds in a second, and so does the steam of the kettle. Wear the gloves, hold the probe by its cable in step 1, hold the syringe by the barrel and keep the tip pointed away from people. Stand the jar on the towel where it cannot be knocked over, and keep children and pets away. Near the end of the pull the air pushes the plunger back with about \qty{30}{N}. Let it go back slowly, never by letting go. Keep the Arduino and its cable away from the water. Plastic syringes soften above about \qty{100}{°C}, so never put one in the boiling kettle.
 :::
 :::
 
@@ -54,6 +54,8 @@ with an error of \qty{0.02e6}{J/kg}. The NIST data give \qty{2297.89}{kJ/kg} at 
 *The pull.* Before the water boils, the scale reading tells how far the air has spread. With $V_\mathrm{d} = \qty{31.5}{mL}$ and \qty{10}{mL} of water, the air fills $V_\mathrm{d}$ at first and $V_\mathrm{d} + V_\mathrm{s} - \qty{10}{mL}$ later. In a room at \qty{100.80}{kPa}, Boyle's law gives the reading at which the pressure reaches $p$:
 $$ V_\mathrm{s} = \qty{10}{mL} + V_\mathrm{d} \left(\frac{\qty{100.80}{kPa}}{p} - 1\right) . $$ {#eq:phs-lab-pull}
 For \qty{67.94}{kPa} this is \qty{25.2}{mL}, as in @tbl:phs-lab-boil. So the water does not choose where the bubbles start. The air in the bottle does, and the water only sets the pressure.
+
+The equation leaves one thing out. Hot water gives off some vapour into the air above it before it boils, and that vapour adds to the pressure. A real plunger must then go further than the equation says, and further still in a slow pull. If the coolest water does not boil before the end of the scale, use a smaller bottle.
 
 ::: figure fig:phs-lab-readings {fig=t1-12-lab-readings width=1}
 Simulated readings of @lab:phs-syringe-boil. (a) The pressure at the first bubbles against the temperature of the jar, as dots. The curve is the vapour pressure of the NIST data [@lemmon2026]. (b) The logarithm of the pressure against $1/T$, with the least-squares line. Its slope gives $L = \qty{2.31(2)}{MJ/kg}$.
