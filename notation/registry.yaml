@@ -1422,12 +1422,12 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat capacity of a body
-      # F1 chapter 10, Self-similar solutions
-      - scope: F1/10-self-similarity
-        meaning: 'the number in the law of the moving edge'
       # T1 chapter 13, Real gases
       - scope: T1/13-real-gases
         meaning: 'the third virial coefficient'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the number in the law of the moving edge'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -2018,12 +2018,12 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the compressibility factor of a gas
-      # Q1 chapter 7, Radioactivity and the decay law
-      - scope: Q1/07-radioactivity
-        meaning: 'the charge number, the number of protons'
       # T1 chapter 13, Real gases
       - scope: T1/13-real-gases
         meaning: 'the compressibility factor of a gas'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the charge number, the number of protons'
   - latex: '\hat{V}'
     macro: '\hat{V}'
     meaning: the phasor of a voltage
@@ -2930,12 +2930,12 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the take-off speed
-      # Q1 chapter 6, The nucleus
-      - scope: Q1/06-nucleus
-        meaning: 'the speed of the particle far from the nucleus'
       # T1 chapter 13, Real gases
       - scope: T1/13-real-gases
         meaning: 'the volume of one molecule'
+      # Q1 chapter 6, The nucleus
+      - scope: Q1/06-nucleus
+        meaning: 'the speed of the particle far from the nucleus'
   - latex: 'E'
     meaning: the energy of the oscillator
     volume: M2
@@ -3347,12 +3347,12 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the side of the cube that one molecule takes up
-      # F1 chapter 10, Self-similar solutions
-      - scope: F1/10-self-similarity
-        meaning: 'the length of a step of a random walk'
       # T1 chapter 13, Real gases
       - scope: T1/13-real-gases
         meaning: 'the van der Waals constant of the attraction'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the length of a step of a random walk'
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -3681,12 +3681,12 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the amount of dissolved substance per kilogram of water
-      # E3 chapter 4, Optical instruments
-      - scope: E3/04-instruments
-        meaning: 'the diameter of a blur disc'
       # T1 chapter 13, Real gases
       - scope: T1/13-real-gases
         meaning: 'the van der Waals constant of the size'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the diameter of a blur disc'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -4547,12 +4547,12 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the distance from the touching edge of two plates
-      # F1 chapter 10, Self-similar solutions
-      - scope: F1/10-self-similarity
-        meaning: 'the height above the layer, the place along a line, or $h/h_\text{J}$'
       # T1 chapter 13, Real gases
       - scope: T1/13-real-gases
         meaning: 'the share of the moles that is gas'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the height above the layer, the place along a line, or $h/h_\text{J}$'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -5522,12 +5522,12 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the binding energy of a nucleus'
-      # Q1 chapter 7, Radioactivity and the decay law
-      - scope: Q1/07-radioactivity
-        meaning: 'the magnetic field'
       # T1 chapter 13, Real gases
       - scope: T1/13-real-gases
         meaning: 'the second virial coefficient'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the magnetic field'
   - latex: 'r_e'
     macro: 'r_e'
     meaning: the length $e^2/(4\pi\varepsilon_0m_ec^2)$
