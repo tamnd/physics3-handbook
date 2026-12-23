@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/10-milky-way/exercises.md
-source_hash: b9807a3e
+source_hash: 4c8a2e9e
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -105,7 +105,7 @@ Một quầng hình cầu có khối lượng riêng $\rho(r) = \rho_0 (r_0/r)^n
 :::
 
 ::: figure fig:mwy-exr-s38 {fig=a1-10-exr-s38 width=0.8}
-CAPTION.
+Quỹ đạo của ngôi sao S38 trên bầu trời, phía bắc ở trên và phía đông ở bên trái, theo các yếu tố quỹ đạo khớp được [@gillessen2017]. Quỹ đạo chỉ nghiêng 9 độ so với lúc nhìn thẳng, nên Sgr A* nằm gần đúng tiêu điểm của elip. Các chấm đánh dấu vị trí ngôi sao vào đầu mỗi năm chẵn, từ 2004. Dùng cho @exr:mwy-s38.
 :::
 
 ::: exercise exr:mwy-s2-speed (Tốc độ của S2) {level=2 kind=data}
@@ -113,7 +113,7 @@ CAPTION.
 :::
 
 ::: figure fig:mwy-exr-s2-speed {fig=a1-10-exr-s2-speed width=0.8}
-CAPTION.
+Tốc độ của S2 trong một vòng quỹ đạo, từ viễn điểm năm 2010 tới viễn điểm năm 2026, với $a = \qty{1040}{au}$, $e = 0.884$ và chu kì 16,0 năm. Tốc độ lớn nhất ở cận điểm năm 2018, và chỉ vượt $\qty{3000}{km/s}$ trong 1,5 năm của 16 năm. Dùng cho @exr:mwy-s2-speed.
 :::
 
 ::: exercise exr:mwy-redshift (Dịch chuyển đỏ do hấp dẫn) {level=2 kind=computation}

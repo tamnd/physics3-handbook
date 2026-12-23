@@ -11,7 +11,7 @@ The centre is in Sagittarius, $\qty{8.2}{kpc}$ away, behind the dust of the whol
 In February 1974 Bruce Balick and Robert Brown pointed the radio interferometer at Green Bank, in West Virginia, at the centre. They found a tiny, bright source, less than an arcsecond across [@balick1974]. It is now called Sgr A*, said "Sagittarius A star". @fig:mwy-centre-zoom zooms in on it, from the whole galaxy down to the orbits of the stars around it.
 
 ::: figure fig:mwy-centre-zoom {fig=a1-10-centre-zoom width=1}
-CAPTION.
+Four views of the centre of the Galaxy, each a zoom into the small square of the one before. First the Galaxy, a sketch with the Sun. Then the central parsec, crowded with stars; it shows the crowding and is not a map. Then the orbits of the S-stars [@gillessen2017], and last the orbit of S2 around Sgr A*. The bars give the scale at $\qty{8.3}{kpc}$.
 :::
 
 Sgr A* sits still at the centre. Against the far quasars, it moves only as the Sun moves around it [@reid2020]. Its own motion is at most a few kilometres a second, as @exr:mwy-sgr-motion shows. A body as light as a star would be tugged to and fro by the stars around it. So Sgr A* must be far heavier than any star.
@@ -23,7 +23,7 @@ From 1992 a group from Garching, in Germany, took images of the centre in the in
 In 2002 one of them, S2, passed close to Sgr A* and swung around it. Rainer Schödel and the Garching group could fit a whole orbit, with a period of 15.2 years [@schoedel2002]. More than 25 years of data now give the orbit of @fig:mwy-s2-orbit. S2 moves on an ellipse with a period of 16.0 years and a semi-major axis of 0.125 arcseconds, and Sgr A* sits at one focus [@gillessen2017; @gravity2020].
 
 ::: figure fig:mwy-s2-orbit {fig=a1-10-s2-orbit width=1}
-CAPTION.
+The orbit of the star S2 around Sgr A* on the sky, north up and east to the left [@gillessen2017]. The dots are the positions measured from 1992 to 2016, hollow with the NTT and filled with the VLT. The curve is the Kepler ellipse of the fitted orbit. The orbit is tilted to us, so Sgr A* is at a focus of the true orbit, not of the ellipse on the sky. The box on the right enlarges the pericentre, where the error bars show. The bar is $50\ \mathrm{mas}$, 415 au at $\qty{8.3}{kpc}$.
 :::
 
 ## Kepler's law in solar units
@@ -47,7 +47,7 @@ The orbit lies at a slant to the sky, so the ellipse that we see is squashed. Th
 Other S-stars confirm the answer. @fig:mwy-s-stars shows the orbits of several of them. They are tilted every way, but they share one focus. A fit to 17 of them gives $4.28 \times 10^6\,M_\odot$ [@gillessen2017], and the four best orbits give $4.30 \times 10^6\,M_\odot$ [@gravity2022].
 
 ::: figure fig:mwy-s-stars {fig=a1-10-s-stars width=1 interactive=mwy-s2}
-CAPTION.
+The orbits of ten S-stars on the sky, from their fitted elements, north up and east to the left [@gillessen2017]. They are tilted every way, but all go around one point, Sgr A*. The right panel enlarges the middle, with the three stars of the shortest periods: S55 (12.8 years), S2 (16.0 years, in colour) and S38 (19.2 years). At $\qty{8.3}{kpc}$ one arcsecond is 8300 au. In the moving figure you set the year, from 2000 to 2030, and watch six of the stars go around, with the distance and the speed of S2.
 :::
 
 ## The speed along the line of sight
@@ -55,7 +55,7 @@ CAPTION.
 The spectrum of S2 gives its radial velocity by @eq:spc-radial-velocity, and @fig:mwy-s2-rv shows it over the orbit. In May 2018 S2 passed its pericentre, at about 120 au from Sgr A*, at about $\qty{7700}{km/s}$ [@gravity2018; @gravity2020]. Within a few months its radial velocity swung from $\qty{4000}{km/s}$ away from us to $\qty{2000}{km/s}$ toward us.
 
 ::: figure fig:mwy-s2-rv {fig=a1-10-s2-rv width=1}
-CAPTION.
+The radial velocity of S2, positive away from us [@gillessen2017]. The dots are the values measured from 2000 to 2016, hollow with Keck and filled with the VLT. The curve is the velocity of the fitted orbit. After 2016.5 it is dashed: it predicted the swing of 2018, which GRAVITY then measured [@gravity2018]. At each pericentre the velocity swings within months from $\qty{4000}{km/s}$ away from us to $\qty{2000}{km/s}$ toward us.
 :::
 
 The radial velocity is measured in kilometres a second, and the motion on the sky in arcseconds a year. The fit of the orbit must make both agree, and that fixes the distance in kilometres. The GRAVITY instrument at the VLT gave $8.18$ and later $\qty{8.28}{kpc}$ in this way [@gravity2019; @gravity2021]. This is a distance to the centre that rests on no standard candle.
@@ -64,8 +64,8 @@ At pericentre, S2 shows one more shift. Its light is redder by about $\qty{200}{
 
 Relativity also makes the orbit turn. After each pass the ellipse of S2 is turned forward by 12 minutes of arc, as @fig:mwy-precession shows. The GRAVITY group measured this turn in 2020, and it matches the prediction [@gravity2020].
 
-::: figure fig:mwy-precession {fig=a1-10-precession width=0.8}
-CAPTION.
+::: figure fig:mwy-precession {fig=a1-10-precession width=0.5}
+A sketch of the turning of the orbit of S2 in general relativity. Each orbit is turned forward from the one before, in the sense of the motion, and the third is in colour. For S2 the turn is 12 minutes of arc in each orbit; here it is drawn 100 times larger. The dashed lines run from Sgr A* through the apocentres.
 :::
 
 ## A black hole
@@ -85,7 +85,7 @@ That is about 10 millionths of an arcsecond, the width of a coin $\qty{2}{cm}$ a
 A black hole casts a dark shadow, ringed by light, about 5.2 times its Schwarzschild radius across (@sec:die-black-holes). For Sgr A* that is about 54 millionths of an arcsecond. In 2022 the Event Horizon Telescope measured a ring of $51.8 \pm 2.3$ millionths of an arcsecond, @fig:die-eht [@eht2022]. @fig:mwy-angles sets these angles beside the others of this section.
 
 ::: figure fig:mwy-angles {fig=a1-10-angles width=1}
-CAPTION.
+The angles of the Galactic centre on one log scale, from a millionth of an arcsecond to $10^4$ arcseconds. Above, in black, are sizes on the sky at $\qty{8.3}{kpc}$: the Schwarzschild radius and the shadow of Sgr A* [@eht2022], S2 at pericentre and its orbit, and the full Moon. Below, in colour, are the finest angles that the telescopes resolve or measure. Here µas is a millionth and mas a thousandth of an arcsecond.
 :::
 
 The Nobel Prize in Physics for 2020 went in part to Reinhard Genzel and Andrea Ghez, who led the two groups. It was given "for the discovery of a supermassive compact object at the centre of our galaxy" [@nobel2020].

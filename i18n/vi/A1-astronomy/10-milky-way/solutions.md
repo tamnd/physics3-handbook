@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/10-milky-way/solutions.md
-source_hash: a37b4acc
+source_hash: 6a8995a8
 translator: agent:m1ch08
 reviewed_by: ""
 ---

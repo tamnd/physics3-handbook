@@ -59,13 +59,13 @@ a quadratic equation for $a^2$. Its larger root gives $a$.
 The full fits give $4.3 \times 10^6\,M_\odot$ [@gravity2022]. Our $a$ falls 3 percent short of the $125.5\ \mathrm{mas}$ of the full fit [@gillessen2017], and the cube makes the mass about 10 percent low. A plain fit to the positions gets within a tenth of the best value.
 
 ::: figure fig:mwy-lab-s2 {fig=a1-10-lab-s2 width=1}
-CAPTION.
+The lab on the positions of S2 [@gillessen2017]. Left: the ellipse fitted to the 133 VLT positions, with its centre $C$, Sgr A* and the image $Q$ of the pericentre. Then $e = 83.6/95.5 = 0.875$, and the semi-diameters $\mathbf{p}$ and $\mathbf{q}$ give $a = 121.4\ \mathrm{mas}$. Right: the declination of S2 against time. The NTT points of the 1990s, moved later by 16.04 years, fall on the VLT track of 2008 to 2016.
 :::
 
 @fig:mwy-lab-kepler sets the result beside the planets. On log scales every orbit around one mass lies on a line of slope $3/2$, and the line moves with the mass. The planets lie on the line of one solar mass, as in @fig:kep-third-law. The S-stars lie on a line more than a million times higher in mass.
 
 ::: figure fig:mwy-lab-kepler {fig=a1-10-lab-kepler width=0.8}
-CAPTION.
+Kepler's third law on log scales for three masses: the four large moons of Jupiter (hollow), the planets around the Sun, and ten S-stars around Sgr A*. Each dashed line is $P^2 = a^3/M$ for one mass, a line of slope $3/2$. The S-stars lie on the line of $4.4 \times 10^6\,M_\odot$, with S2 in colour. Compare @fig:kep-third-law.
 :::
 
 *What the method cannot do.* The positions by themselves cannot tell which side of the orbit is near us. The two tilts, toward us and away, give the same ellipse on the sky, and the radial velocities of @fig:mwy-s2-rv decide between them. The method also needs the distance. The mass grows as the cube of the distance, so the $\qty{0.1}{kpc}$ between 8.2 and $\qty{8.3}{kpc}$ changes it by 4 percent. The full fits use the radial velocities to find the distance too [@gravity2019]. Finally, Kepler's ellipse is the orbit of Newton's gravity. The turn of 12 minutes of arc in each orbit (@fig:mwy-precession) is too small to show in one and a half orbits.

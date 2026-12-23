@@ -101,7 +101,7 @@ A round halo has the density $\rho(r) = \rho_0 (r_0/r)^n$, with $\rho_0$ and $r_
 :::
 
 ::: figure fig:mwy-exr-s38 {fig=a1-10-exr-s38 width=0.8}
-CAPTION.
+The orbit of the star S38 on the sky, north up and east to the left, from its fitted elements [@gillessen2017]. The tilt is only 9 degrees from face-on, so Sgr A* sits nearly at the focus of the ellipse. The dots mark the star at the start of every second year from 2004. For @exr:mwy-s38.
 :::
 
 ::: exercise exr:mwy-s2-speed (The speed of S2) {level=2 kind=data}
@@ -109,7 +109,7 @@ CAPTION.
 :::
 
 ::: figure fig:mwy-exr-s2-speed {fig=a1-10-exr-s2-speed width=0.8}
-CAPTION.
+The speed of S2 over one orbit, from the apocentre of 2010 to that of 2026, for $a = \qty{1040}{au}$, $e = 0.884$ and a period of 16.0 years. The speed peaks at the pericentre of 2018, and it stays above $\qty{3000}{km/s}$ for only 1.5 of the 16 years. For @exr:mwy-s2-speed.
 :::
 
 ::: exercise exr:mwy-redshift (The redshift of gravity) {level=2 kind=computation}

@@ -1,7 +1,7 @@
 ---
 title: Tâm thiên hà
 source: content/A1-astronomy/10-milky-way/06-mwy-centre.md
-source_hash: 1013d4ef
+source_hash: db8eb3ed
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Tâm nằm trong chòm Nhân Mã, cách ta $\qty{8.2}{kpc}$, sau lớp bụi c�
 Tháng Hai năm 1974, Bruce Balick và Robert Brown hướng giao thoa kế vô tuyến ở Green Bank, bang West Virginia, vào tâm. Họ tìm thấy một nguồn rất nhỏ và sáng, bề ngang chưa tới một giây cung [@balick1974]. Ngày nay nó được gọi là Sgr A*, đọc là "Sagittarius A sao". @fig:mwy-centre-zoom phóng to vào nó, từ toàn bộ thiên hà xuống tới quỹ đạo của các ngôi sao quanh nó.
 
 ::: figure fig:mwy-centre-zoom {fig=a1-10-centre-zoom width=1}
-CAPTION.
+Bốn khung nhìn vào tâm Ngân Hà, mỗi khung phóng to ô vuông nhỏ của khung trước. Đầu tiên là Ngân Hà, một hình phác có Mặt Trời. Tiếp theo là parsec trung tâm, chen chúc các ngôi sao; khung này cho thấy độ chen chúc và không phải bản đồ. Rồi đến quỹ đạo của các sao S [@gillessen2017], và cuối cùng là quỹ đạo của S2 quanh Sgr A*. Các vạch thước cho tỉ lệ ở $\qty{8.3}{kpc}$.
 :::
 
 Sgr A* nằm yên ở tâm. So với các chuẩn tinh ở xa, nó chỉ chuyển động theo kiểu Mặt Trời chuyển động quanh nó [@reid2020]. Chuyển động riêng của nó nhiều nhất là vài kilômét mỗi giây, như @exr:mwy-sgr-motion cho thấy. Một vật nhẹ như một ngôi sao sẽ bị các ngôi sao quanh nó kéo qua kéo lại. Vậy Sgr A* phải nặng hơn mọi ngôi sao rất nhiều.
@@ -27,7 +27,7 @@ Từ năm 1992, một nhóm ở Garching, nước Đức, chụp ảnh vùng tâ
 Năm 2002, một trong số đó, S2, đi qua sát Sgr A* và vòng quanh nó. Rainer Schödel và nhóm Garching đã khớp được cả một quỹ đạo, với chu kì 15,2 năm [@schoedel2002]. Ngày nay hơn 25 năm dữ liệu cho quỹ đạo ở @fig:mwy-s2-orbit. S2 đi trên một elip với chu kì 16,0 năm và bán trục lớn 0,125 giây cung, và Sgr A* nằm ở một tiêu điểm [@gillessen2017; @gravity2020].
 
 ::: figure fig:mwy-s2-orbit {fig=a1-10-s2-orbit width=1}
-CAPTION.
+Quỹ đạo của ngôi sao S2 quanh Sgr A* trên bầu trời, phía bắc ở trên và phía đông ở bên trái [@gillessen2017]. Các chấm là những vị trí đo được từ 1992 tới 2016, chấm rỗng đo bằng NTT và chấm đặc đo bằng VLT. Đường cong là elip Kepler của quỹ đạo khớp được. Quỹ đạo nghiêng so với chúng ta, nên Sgr A* nằm ở một tiêu điểm của quỹ đạo thật, không phải của elip trên bầu trời. Ô bên phải phóng to vùng cận điểm, nơi thấy rõ các thanh sai số. Vạch thước dài $50\ \mathrm{mas}$, bằng 415 au ở $\qty{8.3}{kpc}$.
 :::
 
 ## Định luật Kepler theo đơn vị Mặt Trời
@@ -51,7 +51,7 @@ Quỹ đạo nằm nghiêng so với bầu trời, nên elip mà ta nhìn thấy
 Các sao S khác xác nhận kết quả. @fig:mwy-s-stars cho thấy quỹ đạo của vài sao trong số đó. Chúng nghiêng theo mọi hướng, nhưng có chung một tiêu điểm. Một phép khớp cho 17 sao cho $4.28 \times 10^6\,M_\odot$ [@gillessen2017], và bốn quỹ đạo tốt nhất cho $4.30 \times 10^6\,M_\odot$ [@gravity2022].
 
 ::: figure fig:mwy-s-stars {fig=a1-10-s-stars width=1 interactive=mwy-s2}
-CAPTION.
+Quỹ đạo của mười sao S trên bầu trời, theo các yếu tố quỹ đạo khớp được, phía bắc ở trên và phía đông ở bên trái [@gillessen2017]. Chúng nghiêng theo mọi hướng, nhưng đều quay quanh một điểm, Sgr A*. Ô bên phải phóng to phần giữa, với ba ngôi sao có chu kì ngắn nhất: S55 (12,8 năm), S2 (16,0 năm, có màu) và S38 (19,2 năm). Ở $\qty{8.3}{kpc}$ một giây cung bằng 8300 au. Trong bản động, bạn đặt năm, từ 2000 tới 2030, và xem sáu ngôi sao trong số đó quay quanh, cùng khoảng cách và tốc độ của S2.
 :::
 
 ## Tốc độ dọc đường ngắm
@@ -59,7 +59,7 @@ CAPTION.
 Phổ của S2 cho vận tốc xuyên tâm của nó theo @eq:spc-radial-velocity, và @fig:mwy-s2-rv cho thấy vận tốc đó dọc theo quỹ đạo. Tháng Năm năm 2018, S2 đi qua cận điểm, cách Sgr A* khoảng 120 au, với tốc độ khoảng $\qty{7700}{km/s}$ [@gravity2018; @gravity2020]. Trong vài tháng, vận tốc xuyên tâm của nó đổi từ $\qty{4000}{km/s}$ ra xa ta sang $\qty{2000}{km/s}$ về phía ta.
 
 ::: figure fig:mwy-s2-rv {fig=a1-10-s2-rv width=1}
-CAPTION.
+Vận tốc xuyên tâm của S2, dương khi ra xa chúng ta [@gillessen2017]. Các chấm là những giá trị đo được từ 2000 tới 2016, chấm rỗng đo bằng Keck và chấm đặc đo bằng VLT. Đường cong là vận tốc của quỹ đạo khớp được. Sau năm 2016,5 nó là nét đứt: nó đã dự đoán cú đổi chiều năm 2018, rồi GRAVITY đo được cú đổi chiều đó [@gravity2018]. Ở mỗi cận điểm, chỉ trong vài tháng vận tốc đổi từ $\qty{4000}{km/s}$ ra xa chúng ta sang $\qty{2000}{km/s}$ về phía chúng ta.
 :::
 
 Vận tốc xuyên tâm được đo bằng kilômét mỗi giây, còn chuyển động trên bầu trời bằng giây cung mỗi năm. Phép khớp quỹ đạo phải làm cho hai thứ khớp nhau, và điều đó cố định khoảng cách tính bằng kilômét. Thiết bị GRAVITY ở VLT đã cho 8,18 và sau đó $\qty{8.28}{kpc}$ theo cách này [@gravity2019; @gravity2021]. Đây là một khoảng cách tới tâm không dựa vào ngọn nến chuẩn nào.
@@ -68,8 +68,8 @@ Vận tốc xuyên tâm được đo bằng kilômét mỗi giây, còn chuyển
 
 Thuyết tương đối cũng làm quỹ đạo xoay. Sau mỗi lần đi qua, elip của S2 xoay về phía trước 12 phút cung, như @fig:mwy-precession cho thấy. Nhóm GRAVITY đo được sự xoay này năm 2020, và nó khớp với dự đoán [@gravity2020].
 
-::: figure fig:mwy-precession {fig=a1-10-precession width=0.8}
-CAPTION.
+::: figure fig:mwy-precession {fig=a1-10-precession width=0.5}
+Hình phác sự quay của quỹ đạo S2 theo thuyết tương đối rộng. Mỗi quỹ đạo quay tới so với quỹ đạo trước, theo chiều chuyển động, và quỹ đạo thứ ba có màu. Với S2 góc quay là 12 phút cung mỗi vòng; ở đây nó được vẽ lớn gấp 100 lần. Các đường nét đứt đi từ Sgr A* qua các viễn điểm.
 :::
 
 ## Một lỗ đen
@@ -89,7 +89,7 @@ $$ \theta = \frac{0.087}{8300} = 1.0 \times 10^{-5}\ \mathrm{arcsec} . $$
 Một lỗ đen tạo ra một cái bóng tối, viền bởi ánh sáng, có bề ngang khoảng 5,2 lần bán kính Schwarzschild của nó (@sec:die-black-holes). Với Sgr A*, con số đó vào khoảng 54 phần triệu giây cung. Năm 2022, Kính thiên văn Chân trời Sự kiện đo được một vòng sáng $51.8 \pm 2.3$ phần triệu giây cung, @fig:die-eht [@eht2022]. @fig:mwy-angles đặt các góc này bên cạnh các góc khác của mục này.
 
 ::: figure fig:mwy-angles {fig=a1-10-angles width=1}
-CAPTION.
+Các góc ở tâm thiên hà trên một thang lôgarit, từ một phần triệu giây cung tới $10^4$ giây cung. Phía trên, màu đen, là các kích thước trên bầu trời ở $\qty{8.3}{kpc}$: bán kính Schwarzschild và cái bóng của Sgr A* [@eht2022], S2 ở cận điểm và quỹ đạo của nó, và Mặt Trăng lúc trăng tròn. Phía dưới, có màu, là những góc nhỏ nhất mà các kính thiên văn phân giải hay đo được. Ở đây µas là một phần triệu, còn mas là một phần nghìn giây cung.
 :::
 
 Giải Nobel Vật lí năm 2020 được trao một phần cho Reinhard Genzel và Andrea Ghez, hai người dẫn dắt hai nhóm. Giải được trao "cho việc khám phá một vật thể đặc siêu khối lượng ở tâm thiên hà của chúng ta" [@nobel2020].

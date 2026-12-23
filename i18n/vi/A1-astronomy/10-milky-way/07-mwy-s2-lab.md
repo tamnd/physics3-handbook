@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: cân lỗ đen"
 source: content/A1-astronomy/10-milky-way/07-mwy-s2-lab.md
-source_hash: 503f0758
+source_hash: 3fd5033f
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -60,16 +60,16 @@ một phương trình bậc hai theo $a^2$. Nghiệm lớn hơn của nó cho $a
 
 *Kết quả.* @fig:mwy-lab-s2 cho thấy các vị trí và elip đã khớp. Tâm của elip cách Sgr A* $83.6\ \mathrm{mas}$, và đường qua cả hai cắt elip ở cách tâm $95.5\ \mathrm{mas}$. Từ đó $e = 83.6/95.5 = 0.875$. Rồi @eq:mwy-deproject cho $a = 121.4\ \mathrm{mas}$, với quỹ đạo nghiêng 44 độ so với bầu trời. Các điểm NTT từ 1992 tới 2000 rơi đúng lên vết của VLT 16,04 năm sau, nên $P = \qty{16.04}{yr}$. Ở $\qty{8.3}{kpc}$ bán trục lớn là $0.1214 \times 8300 = \qty{1008}{au}$, và $M = 1008^3/16.04^2 = 4.0 \times 10^6\,M_\odot$.
 
-Các phép khớp đầy đủ cho $4.3 \times 10^6\,M_\odot$ [@gravity2022]. Giá trị $a$ của ta thiếu 3 phần trăm so với $125.5\ \mathrm{mas}$ của phép khớp đầy đủ [@gillessen2017], và lũy thừa ba làm khối lượng thấp đi khoảng 10 phần trăm. Một phép khớp đơn giản chỉ dùng vị trí đã đến gần giá trị tốt nhất trong vòng một phần mười.
+Các phép khớp đầy đủ cho $4.3 \times 10^6\,M_\odot$ [@gravity2022]. Giá trị $a$ của ta thiếu 3 phần trăm so với $125.5\ \mathrm{mas}$ của phép khớp đầy đủ [@gillessen2017], và lũy thừa ba làm khối lượng thấp đi khoảng 10 phần trăm. Một phép khớp đơn giản theo các vị trí đã đến gần giá trị tốt nhất trong vòng một phần mười.
 
 ::: figure fig:mwy-lab-s2 {fig=a1-10-lab-s2 width=1}
-CAPTION.
+Bài thực hành với các vị trí của S2 [@gillessen2017]. Bên trái: elip khớp với 133 vị trí đo bằng VLT, cùng tâm $C$ của nó, Sgr A* và ảnh $Q$ của cận điểm. Từ đó $e = 83.6/95.5 = 0.875$, và hai nửa đường kính $\mathbf{p}$, $\mathbf{q}$ cho $a = 121.4\ \mathrm{mas}$. Bên phải: xích vĩ của S2 theo thời gian. Các điểm NTT của thập niên 1990, dời muộn đi 16,04 năm, rơi đúng lên đường của VLT từ 2008 tới 2016.
 :::
 
 @fig:mwy-lab-kepler đặt kết quả bên cạnh các hành tinh. Trên thang lôgarit, mọi quỹ đạo quanh cùng một khối lượng nằm trên một đường có độ dốc $3/2$, và đường đó dời đi theo khối lượng. Các hành tinh nằm trên đường của một khối lượng Mặt Trời, như ở @fig:kep-third-law. Các sao S nằm trên một đường cao hơn hơn một triệu lần về khối lượng.
 
 ::: figure fig:mwy-lab-kepler {fig=a1-10-lab-kepler width=0.8}
-CAPTION.
+Định luật thứ ba của Kepler trên thang lôgarit cho ba khối lượng: bốn vệ tinh lớn của Sao Mộc (chấm rỗng), các hành tinh quanh Mặt Trời, và mười sao S quanh Sgr A*. Mỗi đường nét đứt là $P^2 = a^3/M$ cho một khối lượng, một đường có độ dốc $3/2$. Các sao S nằm trên đường của $4.4 \times 10^6\,M_\odot$, với S2 có màu. So sánh với @fig:kep-third-law.
 :::
 
 *Điều phương pháp không làm được.* Riêng các vị trí không cho biết phía nào của quỹ đạo ở gần ta. Hai cách nghiêng, về phía ta và ra xa ta, cho cùng một elip trên bầu trời, và các vận tốc xuyên tâm ở @fig:mwy-s2-rv quyết định giữa hai cách. Phương pháp cũng cần khoảng cách. Khối lượng tăng theo lập phương của khoảng cách, nên $\qty{0.1}{kpc}$ giữa 8,2 và $\qty{8.3}{kpc}$ làm nó đổi 4 phần trăm. Các phép khớp đầy đủ dùng cả vận tốc xuyên tâm để tìm khoảng cách [@gravity2019]. Cuối cùng, elip Kepler là quỹ đạo theo hấp dẫn Newton. Sự xoay 12 phút cung sau mỗi vòng (@fig:mwy-precession) quá nhỏ để thấy được trong một vòng rưỡi.

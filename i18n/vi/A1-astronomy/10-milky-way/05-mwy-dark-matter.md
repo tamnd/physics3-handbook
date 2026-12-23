@@ -1,7 +1,7 @@
 ---
 title: Vật chất tối
 source: content/A1-astronomy/10-milky-way/05-mwy-dark-matter.md
-source_hash: b3815cd2
+source_hash: 57e8ed83
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -24,11 +24,11 @@ $$ M = \frac{(\qty{2.30e5}{m/s})^2 \times \qty{2.53e20}{m}}{\qty{6.674e-11}{N.m^
 Khối lượng bên trong quỹ đạo của Mặt Trời vào khoảng một trăm tỉ mặt trời.
 :::
 
-Tất cả các ngôi sao của thiên hà, ở trong và ở ngoài quỹ đạo của Mặt Trời, cộng lại được khoảng $5 \times 10^{10}$ khối lượng Mặt Trời [@blandhawthorn2016]. Vậy ở bên trong quỹ đạo, các ngôi sao và khí có lẽ cho một nửa khối lượng mà Mặt Trời cảm nhận. Khoảng chênh đó đủ nhỏ để lẫn vào sai số. Khoảng chênh ở xa hơn thì không.
+Tất cả các ngôi sao của thiên hà, ở trong và ở ngoài quỹ đạo của Mặt Trời, cộng lại được khoảng $5 \times 10^{10}$ khối lượng Mặt Trời [@blandhawthorn2016]. Vậy ở bên trong quỹ đạo, các ngôi sao và khí có lẽ cho một nửa khối lượng mà Mặt Trời cảm nhận. Khoảng chênh đó đủ nhỏ để lẫn vào sai số, nhưng khoảng chênh ở xa hơn thì không.
 
 ## Một đường cong vẫn phẳng
 
-@fig:mwy-mass-curve(a) lại cho thấy đường cong quay, cùng với tốc độ mà một khối lượng điểm sẽ tạo ra. Nếu toàn bộ khối lượng nằm ở tâm, tốc độ sẽ giảm theo $1/\sqrt{R}$, theo @eq:circular-speed. Nhưng nó không giảm. Hình (b) đổi mỗi điểm của đường cong thành khối lượng bên trong bán kính của nó, theo @eq:mwy-mass.
+@fig:mwy-mass-curve(a) lại cho thấy đường cong quay, cùng với tốc độ mà một khối lượng điểm sẽ tạo ra. Nếu toàn bộ khối lượng nằm ở tâm, tốc độ sẽ giảm theo $1/\sqrt{R}$, theo @eq:circular-speed, nhưng nó không giảm. Hình (b) đổi mỗi điểm của đường cong thành khối lượng bên trong bán kính của nó, theo @eq:mwy-mass.
 
 ::: figure fig:mwy-mass-curve {fig=a1-10-mass-curve width=1}
 (a) Đường cong quay của Ngân Hà, từ các sao khổng lồ đỏ của Gaia và APOGEE (đen) [@eilers2019] và từ vạch 21 cm (xám) [@mccluregriffiths2016]. Đường nét đứt là tốc độ quanh một khối lượng điểm cho $\qty{230}{km/s}$ ở Mặt Trời (vòng tròn rỗng). (b) Khối lượng bên trong mỗi bán kính, theo @eq:mwy-mass. Nó tăng gần như tỉ lệ với $R$, tới $2.3 \times 10^{11}\,M_\odot$ ở $\qty{25}{kpc}$, gấp 4,5 lần khối lượng của tất cả các ngôi sao (đường xám). Các điểm ngoài cùng tản mát, trong phạm vi sai số của chúng.
@@ -36,7 +36,7 @@ Tất cả các ngôi sao của thiên hà, ở trong và ở ngoài quỹ đạ
 
 Nếu tốc độ như nhau ở mọi bán kính, @eq:mwy-mass cho
 $$ M(R) = \frac{v^2}{G}\,R \propto R . $$ {#eq:mwy-flat-mass}
-Khối lượng bên trong một đường cong phẳng tăng tỉ lệ với bán kính. Bán kính gấp đôi chứa khối lượng gấp đôi. Thế nhưng ánh sáng của đĩa giảm nhanh, giảm $e$ lần sau mỗi $\qty{2.6}{kpc}$ [@blandhawthorn2016], và ở $\qty{25}{kpc}$ hầu như không còn ngôi sao nào. Khối lượng vẫn tiếp tục tăng ở nơi ánh sáng đã hết.
+Khối lượng bên trong một đường cong phẳng tăng tỉ lệ với bán kính, nên bán kính gấp đôi chứa khối lượng gấp đôi. Thế nhưng ánh sáng của đĩa giảm nhanh, giảm $e$ lần sau mỗi $\qty{2.6}{kpc}$ [@blandhawthorn2016], và ở $\qty{25}{kpc}$ hầu như không còn ngôi sao nào. Khối lượng vẫn tiếp tục tăng ở nơi ánh sáng đã hết.
 
 ::: example ex:mwy-mass-50 (Khối lượng bên trong 50 kpc)
 Giả sử đường cong quay vẫn phẳng ở $\qty{230}{km/s}$ ra tới $\qty{50}{kpc}$. Tìm khối lượng bên trong bán kính đó, và so nó với các ngôi sao.
@@ -50,7 +50,7 @@ Ngân Hà còn được cân theo cách thứ ba, nhờ quỹ đạo của các 
 
 ## Các thiên hà khác
 
-Ngân Hà có gì lạ không? Các thiên hà xoắn ốc khác dễ đo hơn, vì ta nhìn chúng từ bên ngoài. Năm 1970 Vera Rubin và Kent Ford đo tốc độ của 67 đám khí phát sáng trong thiên hà Tiên Nữ, M31. Tốc độ lên tới $\qty{270}{km/s}$ và không giảm ở rìa ngoài của dữ liệu [@rubin1970]. Năm năm sau, Morton Roberts và Robert Whitehurst theo dõi khí hiđrô của nó bằng vạch 21 cm. Họ thấy tốc độ gần như không đổi từ 20 tới $\qty{30}{kpc}$, ra ngoài phần lớn ánh sáng [@roberts1975]. Năm 1980 Rubin, Ford và Norbert Thonnard đo thêm 21 thiên hà xoắn ốc, và không đường cong nào giảm ở bán kính lớn [@rubin1980].
+Các thiên hà xoắn ốc khác cũng cho thấy như vậy, và chúng dễ đo hơn, vì ta nhìn chúng từ bên ngoài. Năm 1970 Vera Rubin và Kent Ford đo tốc độ của 67 đám khí phát sáng trong thiên hà Tiên Nữ, M31. Tốc độ lên tới $\qty{270}{km/s}$ và không giảm ở rìa ngoài của dữ liệu [@rubin1970]. Năm năm sau, Morton Roberts và Robert Whitehurst theo dõi khí hiđrô của nó bằng vạch 21 cm. Họ thấy tốc độ gần như không đổi từ 20 tới $\qty{30}{kpc}$, ra ngoài phần lớn ánh sáng [@roberts1975]. Năm 1980 Rubin, Ford và Norbert Thonnard đo thêm 21 thiên hà xoắn ốc, và không đường cong nào giảm ở bán kính lớn [@rubin1980].
 
 Khảo sát SPARC thu thập các đường cong như thế cho 175 thiên hà, cùng với ánh sáng hồng ngoại của các ngôi sao của chúng từ kính thiên văn Spitzer [@lelli2016]. @fig:mwy-sparc cho thấy bảy thiên hà trong số đó. Lớn hay nhỏ, tất cả đều đi lên gần tâm rồi giữ phẳng.
 
@@ -72,7 +72,7 @@ Thiên hà NGC 3198 [@lelli2016]. Các chấm đen là tốc độ đo được.
 
 Khối lượng còn thiếu được gọi là **vật chất tối**: vật chất có lực hút nhưng không phát ra ánh sáng nào mà ta phát hiện được. Fritz Zwicky dùng cái tên này đầu tiên, năm 1933. Các thiên hà của cụm Coma, trong chòm Hậu Phát, chuyển động nhanh tới mức cụm cần ít nhất 400 lần khối lượng ứng với ánh sáng của nó để giữ chúng lại [@zwicky1933]. Các đường cong quay xác lập điều này cho từng thiên hà một. Mỗi thiên hà xoắn ốc nằm trong một **quầng tối** hình cầu, trải ra xa hơn nhiều so với các ngôi sao của nó.
 
-Quầng đặc tới đâu ở gần Mặt Trời? Lấy một quầng hình cầu tự nó làm cho đường cong phẳng. Theo @eq:mwy-flat-mass, một lớp vỏ bán kính $r$ và bề dày $\mathrm{d}r$ chứa khối lượng $\mathrm{d}M = (v^2/G)\,\mathrm{d}r$. Thể tích của nó là $4\pi r^2\,\mathrm{d}r$, nên khối lượng riêng là
+Đường cong phẳng cũng cho khối lượng riêng của quầng ở gần Mặt Trời. Lấy một quầng hình cầu tự nó làm cho đường cong phẳng. Theo @eq:mwy-flat-mass, một lớp vỏ bán kính $r$ và bề dày $\mathrm{d}r$ chứa khối lượng $\mathrm{d}M = (v^2/G)\,\mathrm{d}r$. Thể tích của nó là $4\pi r^2\,\mathrm{d}r$, nên khối lượng riêng là
 $$ \rho(r) = \frac{v^2}{4\pi G r^2} . $$ {#eq:mwy-halo-density}
 
 ::: example ex:mwy-halo-density (Vật chất tối gần Mặt Trời)
@@ -89,7 +89,7 @@ Theo đơn vị của các nhà thiên văn, đó là $0.015$ khối lượng M�
 Trên thang lôgarit, khối lượng riêng của một quầng giữ cho đường cong phẳng ở $\qty{230}{km/s}$, theo @eq:mwy-halo-density, và một mô hình các ngôi sao trong mặt phẳng của đĩa. Gần Mặt Trời các ngôi sao đặc hơn, nhưng chúng nằm trong một lớp mỏng. Đĩa giảm nhanh, và ra ngoài khoảng $\qty{13}{kpc}$ thì quầng đặc hơn.
 :::
 
-Vật chất tối là gì, chưa ai biết. Nó không phải bụi hay khí, vì những thứ đó sẽ phát sáng trong hồng ngoại, vô tuyến hay tia X. Lực hút của nó là tất cả những gì ta đo được. Bản chất của nó là một trong những câu hỏi còn mở của vật lí.
+Vật chất tối là gì, chưa ai biết. Nó không phải bụi hay khí, vì những thứ đó sẽ phát sáng trong hồng ngoại, vô tuyến hay tia X. Lực hút của nó là tất cả những gì ta đo được, và bản chất của nó là một trong những câu hỏi còn mở của vật lí.
 
 ::: check chk:mwy-dark-matter
 1. Vì sao khối lượng ở ngoài quỹ đạo của Mặt Trời không làm đổi tốc độ của nó?
