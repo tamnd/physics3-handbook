@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="263.87pt" height="75.67pt" viewBox="0 0 263.87 75.67">
 <!-- figure s14-11-drop-shapes from figs/S14/s14-11-drop-shapes.py, function drop_shapes; fig:drg-drop-shapes -->
-<metadata id="m3-figure">{"name": "s14-11-drop-shapes", "source": "figs/S14/s14-11-drop-shapes.py", "function": "drop_shapes", "labels": ["fig:drg-drop-shapes"], "sha256": "3f8130e11fb103b6f900770bb4d50621564c842f3188582c15fb9873cafe4da3", "sidecar": "1bca7ddcfad128f2317a95479057192692f889dc2df57a4e0da41fcdf4896d12", "alt": "Three drops side by side, drawn to one scale and marked 1 mm, 3 mm and 5 mm below them. The 1 mm drop is a small round ball. The 3 mm drop is round on top and a little flat at the base. The 5 mm drop is round on top and flat at the base, like a bun."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-drop-shapes", "source": "figs/S14/s14-11-drop-shapes.py", "function": "drop_shapes", "labels": ["fig:drg-drop-shapes"], "sha256": "5f621dee3518e612e27530ecdad8a42eae8b93a078f86a3b67a5fe308b0b7209", "sidecar": "1bca7ddcfad128f2317a95479057192692f889dc2df57a4e0da41fcdf4896d12", "alt": "Three drops side by side, drawn to one scale and marked 1 mm, 3 mm and 5 mm below them. The 1 mm drop is a small round ball. The 3 mm drop is round on top and a little flat at the base. The 5 mm drop is round on top and flat at the base, like a bun."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

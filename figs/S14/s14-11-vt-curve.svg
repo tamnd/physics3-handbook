@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="330.14pt" height="157.21pt" viewBox="0 0 330.14 157.21">
 <!-- figure s14-11-vt-curve from figs/S14/s14-11-vt-curve.py, function vt_curve; fig:drg-vt-curve -->
-<metadata id="m3-figure">{"name": "s14-11-vt-curve", "source": "figs/S14/s14-11-vt-curve.py", "function": "vt_curve", "labels": ["fig:drg-vt-curve"], "sha256": "546583543aaf60a591597c60dc6386cc0d757da740628dd15d5e52c6fbb7965b", "alt": "A graph of the speed in metres per second, from 0 to 8, against the time in seconds, from 0 to 2.5. A grey straight line marked no air rises steeply from zero. A curve starts along it, bends over, and comes closer and closer to a dashed level line marked v sub t, near 7. Dots one tenth of a second apart lie on the curve or a little above it."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-vt-curve", "source": "figs/S14/s14-11-vt-curve.py", "function": "vt_curve", "labels": ["fig:drg-vt-curve"], "sha256": "df32934100e1bfa6e506bffbd4b92efebbc938f9cfd66db7f5a51e3abf2c883b", "alt": "A graph of the speed in metres per second, from 0 to 8, against the time in seconds, from 0 to 2.5. A grey straight line marked no air rises steeply from zero. A curve starts along it, bends over, and comes closer and closer to a dashed level line marked v sub t, near 7. Dots one tenth of a second apart lie on the curve or a little above it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

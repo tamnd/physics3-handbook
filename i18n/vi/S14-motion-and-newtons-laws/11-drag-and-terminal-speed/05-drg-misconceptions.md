@@ -13,7 +13,7 @@ Ta cảm thấy lực cản của không khí lên bàn tay đưa ra ngoài cử
 :::
 
 ::: misconception mis:drg-same-speed (Mọi vật đều đạt cùng một tốc độ giới hạn)
-"Lực cản tăng tới khi nó không cho vật rơi nhanh thêm, nên cuối cùng mọi vật đều rơi với cùng tốc độ." Nửa đầu là đúng, nhưng lực cản thôi tăng khi nó bằng trọng lượng của vật. Vật nặng hơn có cùng hình dạng và kích thước cần lực cản lớn hơn. Vì vậy nó tăng tốc lâu hơn và đạt tốc độ giới hạn lớn hơn, @eq:drg-terminal. Trong bài thực hành, bốn cốc rơi với \qty{1.97}{m/s}, còn một cốc với \qty{0.996}{m/s}, @sec:drg-cases-lab. @fig:drg-mis-speeds vẽ hai chuyển động rơi này, tính từng bước. Giọt mưa cũng cho thấy như vậy: giọt có đường kính \qty{1}{mm} rơi với \qty{4.03}{m/s}, còn giọt có đường kính \qty{5}{mm} rơi với \qty{9.09}{m/s} [@gunn1949], @sec:drg-raindrops. Chương 4 đã cho thấy khi không có không khí, mọi vật rơi như nhau, @mis:ffa-heavy-faster. Trong không khí, với hai vật cùng hình dạng và kích thước, vật nặng hơn rơi nhanh hơn khi cả hai đã đạt tốc độ giới hạn.
+"Lực cản tăng tới khi nó không cho vật rơi nhanh thêm, nên cuối cùng mọi vật đều rơi với cùng tốc độ." Nửa đầu là đúng, nhưng lực cản thôi tăng khi nó bằng trọng lượng của vật. Vật nặng hơn có cùng hình dạng và kích thước cần lực cản lớn hơn. Vì vậy nó tăng tốc lâu hơn và đạt tốc độ giới hạn lớn hơn, @eq:drg-terminal. Trong bài thực hành, bốn cốc rơi với \qty{1.97}{m/s}, còn một cốc với \qty{0.996}{m/s}, @sec:drg-cases-lab. @fig:drg-mis-speeds vẽ hai chuyển động rơi này, tính từng bước. Giọt mưa cũng cho thấy như vậy: giọt có đường kính \qty{1}{mm} rơi với \qty{4.03}{m/s}, còn giọt \qty{5}{mm} rơi với \qty{9.09}{m/s} [@gunn1949], @sec:drg-raindrops. Chương 4 đã cho thấy khi không có không khí, mọi vật rơi như nhau, @mis:ffa-heavy-faster. Trong không khí, với hai vật cùng hình dạng và kích thước, vật nặng hơn rơi nhanh hơn khi cả hai đã đạt tốc độ giới hạn.
 :::
 
 ::: figure fig:drg-mis-speeds {fig=s14-11-mis-speeds width=1}
@@ -25,7 +25,7 @@ Tốc độ của một cốc và của chồng bốn cốc theo thời gian, t�
 :::
 
 ::: figure fig:drg-mis-linear {fig=s14-11-mis-linear width=1}
-Lực cản của không khí lên mỗi chồng cốc ở tốc độ giới hạn, bằng trọng lượng của chồng cốc, theo tốc độ giới hạn trung bình (số đọc mô phỏng). Đường cong liền là $F_D = b v^2$ với $b$ đã khớp. Đường nét đứt đi qua gốc tọa độ và điểm của một cốc. Hãy xem đường nào trong hai đường đi qua các điểm còn lại.
+Lực cản của không khí lên mỗi chồng cốc ở tốc độ giới hạn, theo tốc độ giới hạn trung bình (số đọc mô phỏng). Lực cản này bằng trọng lượng của chồng cốc. Đường cong liền là $F_D = b v^2$ với $b$ đã khớp. Đường nét đứt đi qua gốc tọa độ và điểm của một cốc. Hãy xem đường nào trong hai đường đi qua các điểm còn lại.
 :::
 
 ::: misconception mis:drg-parachute-up (Dù kéo người nhảy dù đi lên)

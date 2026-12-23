@@ -476,7 +476,7 @@
     vi: lực cản
   forms:
     en: [drag, drag forces]
-  home: S14/11-drag-and-terminal-speed
+  home: S14/11-drag-and-terminal-speed/01-drg-air-pushes
   prerequisites: [force-s14, velocity-s14]
 - id: drag-factor
   term:
@@ -484,7 +484,7 @@
     vi: thừa số cản
   forms:
     en: [drag factors]
-  home: S14/11-drag-and-terminal-speed
+  home: S14/11-drag-and-terminal-speed/01-drg-air-pushes
   prerequisites: [drag-force-s14]
 - id: terminal-speed-s14
   term:
@@ -492,7 +492,7 @@
     vi: tốc độ giới hạn
   forms:
     en: [terminal speeds]
-  home: S14/11-drag-and-terminal-speed
+  home: S14/11-drag-and-terminal-speed/02-drg-terminal
   prerequisites: [drag-force-s14, weight-s14]
 - id: hookes-law-s14
   term:

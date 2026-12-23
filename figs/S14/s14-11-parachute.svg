@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.51pt" height="164.4pt" viewBox="0 0 358.51 164.4">
 <!-- figure s14-11-parachute from figs/S14/s14-11-parachute.py, function parachute; fig:drg-parachute -->
-<metadata id="m3-figure">{"name": "s14-11-parachute", "source": "figs/S14/s14-11-parachute.py", "function": "parachute", "labels": ["fig:drg-parachute"], "sha256": "d97108c70a09fa9fb918959418871b4de4003921f95230cbfce69f3c723cc887", "alt": "A graph of the speed in metres per second, from 0 to 60, against the time in seconds, from 0 to 45. The curve rises from zero, bends over, and runs along a dashed line marked parachute closed, near 56. At 30 seconds, marked the parachute opens, it falls steeply, and within a few seconds it runs along a second dashed line, marked parachute open, near 5."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-parachute", "source": "figs/S14/s14-11-parachute.py", "function": "parachute", "labels": ["fig:drg-parachute"], "sha256": "294fbccd0bfd74e70fb860463d1626a40157c15849f5239d484facaaf92a9211", "alt": "A graph of the speed in metres per second, from 0 to 60, against the time in seconds, from 0 to 45. The curve rises from zero, bends over, and runs along a dashed line marked parachute closed, near 56. At 30 seconds, marked the parachute opens, it falls steeply, and within a few seconds it runs along a second dashed line, marked parachute open, near 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

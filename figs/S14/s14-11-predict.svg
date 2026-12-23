@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="251.51pt" height="117.8pt" viewBox="0 0 251.51 117.8">
 <!-- figure s14-11-predict from figs/S14/s14-11-predict.py, function predict; fig:drg-predict -->
-<metadata id="m3-figure">{"name": "s14-11-predict", "source": "figs/S14/s14-11-predict.py", "function": "predict", "labels": ["fig:drg-predict"], "sha256": "b57e76b7cbbabc90ecbb7ed57deaf0fe6991bf3946b70f9730aaf9ab1da54dac", "alt": "Two panels. In each, a paper cupcake case hangs in the air above the floor, at the same height, and dashed lines on both sides of it mark this height. The words let go stand above each case. (a) One case. (b) A stack of four cases, one inside the other, with the same outer shape as one case."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-predict", "source": "figs/S14/s14-11-predict.py", "function": "predict", "labels": ["fig:drg-predict"], "sha256": "5a373c3977142e58b3f474602451262b5c8f642813207873fd02c989a84ecd72", "alt": "Two panels. In each, a paper cupcake case hangs in the air above the floor, at the same height, and dashed lines on both sides of it mark this height. The words let go stand above each case. (a) One case. (b) A stack of four cases, one inside the other, with the same outer shape as one case."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

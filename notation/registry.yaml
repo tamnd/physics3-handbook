@@ -239,6 +239,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the ratio of the water of a city to the water of its homes
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the radius of a raindrop
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -963,6 +966,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: an area
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the area of the cross-section of a body, the circle that faces the air
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -1195,6 +1201,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2/01-why-measure
         meaning: the speed of the coil of a Kibble balance
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the speed of a body relative to the air
   - latex: 'F_\mathrm{T}'
     macro: 'F_\mathrm{T}'
     meaning: the tension of a string
@@ -1306,6 +1315,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the upper bound of a guess
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the drag factor of a body in F_D = b v^2, in kg/m
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -1811,11 +1823,6 @@ symbols:
     macro: 'F_D'
     meaning: the drag force of the air on a body, against its velocity relative to the air
     concept: drag-force-s14
-    volume: S14
-  - latex: 'b'
-    macro: 'b'
-    meaning: the drag factor in F_D = b v^2, in kg/m
-    concept: drag-factor
     volume: S14
   - latex: 'v_t'
     macro: 'v_t'

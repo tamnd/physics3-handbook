@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cốc giấy làm bánh rơi chậm và đều, miệng hướng lên, như một chiếc dù nhỏ. Lồng bốn cốc vào nhau thành một chồng: chồng cốc có trọng lượng gấp bốn, nhưng cùng hình dạng và kích thước. Theo @eq:drg-terminal, tốc độ giới hạn của nó khi đó phải gấp đôi tốc độ giới hạn của một cốc. Trong bài thực hành này, bạn kiểm tra nhận định đó bằng video quay bằng điện thoại, và đo thừa số cản $b$ của một cốc.
+Cốc giấy làm bánh rơi chậm và đều, miệng hướng lên, như một chiếc dù nhỏ. Lồng bốn cốc vào nhau thành một chồng: chồng cốc có trọng lượng gấp bốn, nhưng cùng hình dạng và kích thước. Theo @eq:drg-terminal, tốc độ giới hạn của nó khi đó phải gấp đôi tốc độ giới hạn của một cốc. Bài thực hành này kiểm tra nhận định đó bằng video quay bằng điện thoại, và đo thừa số cản $b$ của một cốc.
 
 Phép kiểm tra cần một đồ thị đường thẳng. Bình phương hai vế của @eq:drg-terminal, bạn được $v_t^2 = (g/b)\, m$. Nếu mọi chồng cốc có cùng $b$, đồ thị $v_t^2$ theo khối lượng $m$ của chồng cốc là đường thẳng đi qua gốc tọa độ. Độ dốc của nó là $g/b$. Độ dốc cho ta $b$.
 
@@ -42,18 +42,18 @@ Chỉ thả cốc từ độ cao khi bạn đứng, hai chân trên sàn. Không
 :::
 :::
 
-Hãy viết dự đoán trước, trước lần thả đầu tiên. Ở những lớp học mà học sinh viết dự đoán rồi mới xem kết quả, các em học được nhiều hơn so với giờ giảng thông thường [@sokoloff1997].
+Hãy viết dự đoán trước, trước lần thả đầu tiên. Có những lớp học mà học sinh viết dự đoán rồi mới xem kết quả. Ở đó các em học được nhiều hơn so với giờ giảng thông thường [@sokoloff1997].
 
 ## Kết quả
 
-Các số đọc trong mục này là số đọc mô phỏng: máy tính tạo ra chúng để cho thấy bài thực hành này cho kết quả ra sao. Máy lấy mỗi cốc \qty{0.50}{g} và một thừa số cản chung cho mọi chồng cốc, $b = \qty{0.0050}{kg/m}$. Máy làm mỗi lần thả hơi khác nhau, với độ phân tán 2 phần trăm ở tốc độ giới hạn, vì chồng cốc đang rơi bị nghiêng và chao đảo. Máy cộng vào mỗi vị trí độ phân tán \qty{3}{mm}, như các cú bấm chuột của bạn gây ra. Số đọc của chính bạn sẽ khác.
+Các số đọc trong mục này là số đọc mô phỏng. Máy tính tạo ra chúng để cho thấy bài thực hành này cho kết quả ra sao. Máy lấy mỗi cốc \qty{0.50}{g} và một thừa số cản chung cho mọi chồng cốc, $b = \qty{0.0050}{kg/m}$. Máy làm mỗi lần thả hơi khác nhau, với độ phân tán 2 phần trăm ở tốc độ giới hạn. Lí do là chồng cốc đang rơi bị nghiêng và chao đảo. Máy cộng vào mỗi vị trí độ phân tán \qty{3}{mm}, như các cú bấm chuột của bạn gây ra. Số đọc của chính bạn sẽ khác.
 
 Cả gói 50 cốc chỉ \qty{25}{g} trên cân, nên một cốc có khối lượng \qty{0.50}{g}. Cân đọc tới \qty{1}{g}, nên khối lượng này chính xác tới $\qty{1}{g} / 50 = \qty{0.02}{g}$, tức 4 phần trăm.
 
 @fig:drg-lab-track vẽ lần thả đầu tiên của một cốc và lần thả đầu tiên của bốn cốc. Mỗi đồ thị bắt đầu nằm ngang, vì mỗi chồng cốc xuất phát từ trạng thái đứng yên. Sau đó nó cong xuống và trở thành đường thẳng: chồng cốc thôi tăng tốc và rơi với tốc độ giới hạn. Bốn cốc cần quãng đường dài hơn để tới phần thẳng. Dưới mốc \qty{0.70}{m}, cả hai đồ thị đều thẳng, và các đường thẳng qua những điểm này có độ dốc \qty{-1.01}{m/s} và \qty{-1.96}{m/s}.
 
 ::: figure fig:drg-lab-track {fig=s14-11-lab-track width=1}
-Độ cao của chồng cốc theo thời gian, ở lần thả đầu tiên của một cốc và của bốn cốc (số đọc mô phỏng, cứ \qty{0.05}{s} một điểm). Độ phân tán của các vị trí nhỏ hơn các chấm. Mỗi đường liền được khớp với các điểm nằm dưới mốc nét đứt. Hãy dõi theo mỗi đường ngược về lúc bắt đầu, và xem các điểm rời khỏi nó ở đâu.
+Độ cao của chồng cốc theo thời gian ở lần thả đầu tiên của một cốc và của bốn cốc (số đọc mô phỏng, \qty{0.05}{s} một điểm). Độ phân tán của các vị trí nhỏ hơn các chấm. Mỗi đường liền được khớp với các điểm nằm dưới mốc nét đứt. Hãy dõi theo mỗi đường ngược về lúc bắt đầu, và xem các điểm rời khỏi nó ở đâu.
 :::
 
 Bảng cho tốc độ của mọi lần thả, đọc từ độ dốc của phần thẳng.
@@ -95,7 +95,7 @@ Các bình phương trong bảng cũng mang độ bất định. Nếu $v_t$ ch�
 @fig:drg-lab-fit (a) vẽ các tốc độ trung bình theo khối lượng. Các điểm không nằm trên một đường thẳng đi qua gốc tọa độ: tốc độ tăng chậm hơn khối lượng. @fig:drg-lab-fit (b) vẽ $v_t^2$ theo $m$, và lúc này bốn điểm nằm gần một đường thẳng đi qua gốc tọa độ.
 
 ::: figure fig:drg-lab-fit {fig=s14-11-lab-fit width=1}
-Tốc độ giới hạn của bốn chồng cốc theo khối lượng của chúng (số đọc mô phỏng), với nửa khoảng biến thiên của năm lần thả làm thanh sai số. (a) $v_t$ theo $m$, với một đường nét đứt đi qua gốc tọa độ và điểm của một cốc. (b) $v_t^2$ theo $m$. Đường liền là đường thẳng tốt nhất đi qua gốc tọa độ. Các đường nét đứt là đường dốc nhất và đường ít dốc nhất đi qua gốc tọa độ và mọi thanh sai số. Hãy so sánh dáng của các điểm ở hai hình.
+Tốc độ giới hạn của bốn chồng cốc theo khối lượng (số đọc mô phỏng), với thanh sai số là nửa khoảng biến thiên của năm lần thả. (a) $v_t$ theo $m$, với một đường nét đứt đi qua gốc tọa độ và điểm của một cốc. (b) $v_t^2$ theo $m$. Đường liền là đường thẳng tốt nhất đi qua gốc tọa độ. Các đường nét đứt là đường dốc nhất và đường ít dốc nhất đi qua gốc tọa độ và mọi thanh sai số. Hãy so sánh dáng của các điểm ở hai hình.
 :::
 
 ::: example ex:drg-lab-slope (Thừa số cản từ độ dốc)
@@ -113,7 +113,7 @@ Kiểm tra: độ dốc có đơn vị $\mathrm{m^2/s^2}$ cho mỗi kilôgam. Kh
 
 ## Bài thực hành cho thấy điều gì
 
-Bốn cốc rơi nhanh khoảng gấp đôi một cốc, không phải gấp bốn. Điều này trả lời ô Dự đoán ở đầu chương. Bốn điểm của $v_t^2$ theo $m$ nằm trên cùng một đường thẳng đi qua gốc tọa độ, nên một thừa số cản đúng cho cả bốn chồng cốc. Mô hình $F_D = b v^2$ của @eq:drg-quadratic khớp với các cốc này ở tốc độ từ 1 tới \qty{2}{m/s}. Một cốc cho \qty{0.0049}{kg/m}, còn đường thẳng qua cả bốn chồng cốc cho $\qty{0.0050}{kg/m} \pm \qty{0.0001}{kg/m}$. Hai giá trị phù hợp với nhau, và khoảng này chứa giá trị của mô phỏng, \qty{0.0050}{kg/m}.
+Bốn cốc rơi nhanh khoảng gấp đôi một cốc, không phải gấp bốn. Điều này trả lời ô Dự đoán ở đầu chương. Bốn điểm $v_t^2$ theo $m$ nằm trên một đường thẳng qua gốc tọa độ, nên cả bốn chồng cốc có chung một thừa số cản. Mô hình $F_D = b v^2$ của @eq:drg-quadratic khớp với các cốc này ở tốc độ từ 1 tới \qty{2}{m/s}. Một cốc cho \qty{0.0049}{kg/m}, còn đường thẳng qua cả bốn chồng cốc cho $\qty{0.0050}{kg/m} \pm \qty{0.0001}{kg/m}$. Hai giá trị phù hợp với nhau, và khoảng này chứa giá trị của mô phỏng, \qty{0.0050}{kg/m}.
 
 Chồng cốc phải rơi bao xa thì mới đạt tốc độ giới hạn? Phép tính từng bước như ở @sec:drg-terminal trả lời câu hỏi này, với $b = \qty{0.0050}{kg/m}$ và bước thời gian \qty{0.01}{s}. Một cốc đạt 99 phần trăm tốc độ giới hạn sau khi rơi khoảng \qty{0.2}{m}, còn bốn cốc sau khoảng \qty{0.8}{m}. Quãng đường này tăng tỉ lệ thuận với khối lượng. Mốc \qty{0.70}{m} nằm dưới điểm thả \qty{0.80}{m}. Vậy dưới mốc này, ngay cả chồng bốn cốc cũng đã đạt 99 phần trăm tốc độ giới hạn. Phép khớp bắt đầu cao hơn sẽ trộn phần cong vào đường thẳng, và cho tốc độ quá nhỏ.
 

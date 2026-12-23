@@ -8,7 +8,7 @@ Who first said that the drag grows with the square of the speed? Isaac Newton ar
 
 Slow, small bodies follow a different rule. George Gabriel Stokes found in 1851 that the drag on a slow, small ball grows in proportion to its speed. His rule explains why fog and dust stay in the air so long, as in @sec:drg-raindrops.
 
-In 1949 Ross Gunn and Gilbert Kinzer measured the terminal speeds of water drops in still air [@gunn1949]. They gave each drop a small electric charge and timed it between two rings that sensed the charge. The drop had first fallen far enough to reach its terminal speed. Their table of 34 drops is still in use, and @fig:drg-raindrops plots it.
+In 1949 Ross Gunn and Gilbert Kinzer measured the terminal speeds of water drops in still air [@gunn1949]. They gave each drop a small electric charge and timed it between two rings that sensed the charge. The drop had first fallen far enough to reach its terminal speed. Their table of 34 drop sizes is still in use, and @fig:drg-raindrops plots it.
 
 ## Uses today
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="332.85pt" height="157.22pt" viewBox="0 0 332.85 157.22">
 <!-- figure s14-11-drag-speed from figs/S14/s14-11-drag-speed.py, function drag_speed; fig:drg-drag-speed -->
-<metadata id="m3-figure">{"name": "s14-11-drag-speed", "source": "figs/S14/s14-11-drag-speed.py", "function": "drag_speed", "labels": ["fig:drg-drag-speed"], "sha256": "e46203a0351c5c6abd7eca149e4486e28e0d99c5b4eac5a078df96bed9215961", "alt": "A graph of the drag in newtons, from 0 to 1200 and beyond, against the speed in metres per second, from 0 to 60. A curve starts flat at zero and bends up more and more steeply. Two dots on the curve, at 30 and 60 metres per second, have dashed lines to the two axes, marked v and 2v on the speed axis and F sub D and 4 F sub D on the drag axis. The second dot is four times as high as the first."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-drag-speed", "source": "figs/S14/s14-11-drag-speed.py", "function": "drag_speed", "labels": ["fig:drg-drag-speed"], "sha256": "fc3589d30feaa5ada480b79ac4e54c062b36dd54e45d0b9c2c6611d36ad90498", "alt": "A graph of the drag in newtons, from 0 to 1200 and beyond, against the speed in metres per second, from 0 to 60. A curve starts flat at zero and bends up more and more steeply. Two dots on the curve, at 30 and 60 metres per second, have dashed lines to the two axes, marked v and 2v on the speed axis and F sub D and 4 F sub D on the drag axis. The second dot is four times as high as the first."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

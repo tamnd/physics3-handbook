@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="341.12pt" height="132.55pt" viewBox="0 0 341.12 132.55">
 <!-- figure s14-11-opening from figs/S14/s14-11-opening.py, function opening; fig:drg-opening -->
-<metadata id="m3-figure">{"name": "s14-11-opening", "source": "figs/S14/s14-11-opening.py", "function": "opening", "labels": ["fig:drg-opening"], "sha256": "e819304848e0ff996c5cb89d3c6f731035e361a4bfc50623f5eda42ad6079df2", "alt": "Two panels. (a) A window pane with many small round drops on it, and three larger drops that have run down the pane and left a thin trail above them. (b) A small round drop and a larger drop, flattened at its base. On each drop an arrow marked weight points down from the centre, and an arrow marked drag of the air points up from the top. On each drop the two arrows have the same length; the arrows of the larger drop are longer."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-opening", "source": "figs/S14/s14-11-opening.py", "function": "opening", "labels": ["fig:drg-opening"], "sha256": "6513c30abc8c04db4cd175ce68cd1a91b7618f1765da092e9cc0a3f2ea936785", "alt": "Two panels. (a) A window pane with many small round drops on it, and three larger drops that have run down the pane and left a thin trail above them. (b) A small round drop and a larger drop, flattened at its base. On each drop an arrow marked weight points down from the centre, and an arrow marked drag of the air points up from the top. On each drop the two arrows have the same length; the arrows of the larger drop are longer."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.98pt" height="133.85pt" viewBox="0 0 369.98 133.85">
 <!-- figure s14-11-cyclist from figs/S14/s14-11-cyclist.py, function cyclists; fig:drg-cyclist -->
-<metadata id="m3-figure">{"name": "s14-11-cyclist", "source": "figs/S14/s14-11-cyclist.py", "function": "cyclists", "labels": ["fig:drg-cyclist"], "sha256": "075bad2eca4d21ac4284ecc875d9b19f79bf5c7bd55a9046ff6fef2f5001475c", "sidecar": "d8a3ce3a7970bdb854476371f50a46d71210d3456dd19343247575c3f815b580", "alt": "Two panels. In each, a cyclist rides a racing bicycle to the right on a level road, and an open arrow above her points to the right, marked velocity. A red arrow marked drag of the air points to the left from her body. (a) She sits upright, and her body reaches high. (b) She crouches low over the handlebars, with her back almost level, and the drag arrow is shorter."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-cyclist", "source": "figs/S14/s14-11-cyclist.py", "function": "cyclists", "labels": ["fig:drg-cyclist"], "sha256": "563e89298bc44cfc4577aa65d3ad54eba25ef83a51fed54c471f1aeae18d7314", "sidecar": "d8a3ce3a7970bdb854476371f50a46d71210d3456dd19343247575c3f815b580", "alt": "Two panels. In each, a cyclist rides a racing bicycle to the right on a level road, and an open arrow above her points to the right, marked velocity. A red arrow marked drag of the air points to the left from her body. (a) She sits upright, and her body reaches high. (b) She crouches low over the handlebars, with her back almost level, and the drag arrow is shorter."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
