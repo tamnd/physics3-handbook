@@ -55,7 +55,7 @@ $$ \left(\frac{\partial U}{\partial V}\right)_T = \frac{RT}{V_\mathrm{m} - b} - 
 Only the attraction appears. For one mole the energy is $U = C_VT - a/V_\mathrm{m}$ plus a constant, as @exr:mxr-vdw-energy asked you to show. A gas that expands with no heat and no work must get cooler, because its molecules climb out of each other's pull. This cooling is small in a rare gas and large in a dense one. The same pull cools the air in the machines that make liquid nitrogen, when it streams through a throttle at a high pressure.
 
 ::: figure fig:rgs-isotherms {fig=t1-13-isotherms width=1 interactive=rgs-vdw}
-Isotherms of carbon dioxide. (a) Measured [@lemmon2026]. Under the dashed curve gas and liquid lie together, and the pressure stays level. (b) From the van der Waals equation at the same temperatures. Below the critical temperature the isotherm has a loop. In the moving figure you choose the gas and the temperature.
+Isotherms of carbon dioxide. (a) Measured [@lemmon2026]. Under the dashed curve gas and liquid lie together, and the pressure stays level. (b) From the van der Waals equation at the same temperatures. Below the critical temperature the isotherm has a loop. In the moving figure you choose $a$, $b$ and the temperature.
 :::
 
 ## The loop

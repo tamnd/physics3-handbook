@@ -36,7 +36,8 @@ def z(a, b):
             h.curve(([q[0] for q in d], [q[1] for q in d]), color=col, dash=dash,
                     width=style.CURVE if s == "CO2" else style.VECTOR)
     for s, x, y, pos in (("He", 520, 1.21, "below right"), ("H2", 395, 1.27, "above left"),
-                         ("N2", 540, 1.42, "above left"), ("CH4", 235, 0.84, "below"), ("CO2", 330, 0.6, "below right")):
+                            ("N2", 540, 1.42, "above left"), ("CH4", 235, 0.84, "below"),
+                            ("CO2", 330, 0.6, "below right")):
         a.label(f(x, y), NAME[s], pos=pos, gap=2, color=dict((k, v) for k, v, _ in GASES)[s], size="footnotesize")
     for s, x, y, pos in (("N2", 40, 0.997, "below"), ("CH4", 38, 0.937, "below left"), ("CO2", 30, 0.835, "below left"),
                          ("H2", 40, 1.026, "above")):

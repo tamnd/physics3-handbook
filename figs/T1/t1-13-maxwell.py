@@ -37,9 +37,9 @@ assert abs(fr(VL) - (PS - P1) * (VG - VL)) < 0.1
 ALT = ("(a) The isotherm of carbon dioxide at 280 kelvin from the van der Waals equation, the pressure in bar against "
        "the molar volume. It falls steeply, has a minimum of 42 bar near 98, rises to a maximum of 59 bar near 185 "
        "and falls slowly. A level line at 52.6 bar runs from 81 to 267 cubic centimetres. The area under the line at "
-       "the left and the area above it at the right are shaded and equal. (b) The Helmholtz energy, less a straight term, "
-       "against the volume. The curve has two valleys with a hump between them. A dashed straight line touches it at "
-       "81 and at 267 from below.")
+       "the left and the area above it at the right are shaded and equal. (b) The Helmholtz energy, less a "
+       "straight term, against the volume. The curve has two valleys with a hump between them. A dashed straight "
+       "line touches it at 81 and at 267 from below.")
 
 
 @figure("t1-13-maxwell", size=(FULL, 2.7), panels=2, alt=ALT)
