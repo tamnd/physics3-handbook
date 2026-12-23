@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-07-exr-block.py in Vietnamese.
+'(a)~the sums at the start': '(a)~các tổng lúc đầu'
+'(b)~later': '(b)~về sau'
+'(a) Temperature along a rod 30 centimetres long at the start. The dashed start is flat at 20 degrees and drops to 0 at both ends. Three wavy sums of sines follow it; the sum with the most terms (highlighted) wiggles least but still overshoots to about 23.6 degrees next to each end. (b) The profile after 10, 30 (highlighted) and 60 seconds: smooth arches that sink and round off, with the middle at about 20, 18 and 13 degrees.': '(a) Nhiệt độ dọc một thanh dài 30 xentimét lúc đầu. Hình lúc đầu (nét đứt) nằm ngang ở 20 độ và tụt xuống 0 ở hai đầu. Ba tổng các hàm sin gợn sóng bám theo nó; tổng có nhiều số hạng nhất (tô màu) gợn ít nhất nhưng vẫn vọt lên khoảng 23,6 độ sát mỗi đầu. (b) Phân bố sau 10, 30 (tô màu) và 60 giây: các vòm trơn thấp dần và tròn dần, điểm giữa ở khoảng 20, 18 và 13 độ.'
