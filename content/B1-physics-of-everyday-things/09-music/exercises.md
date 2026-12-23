@@ -110,10 +110,6 @@ Take A3 at $\qty{220}{Hz}$. (a) Find C-sharp 4 a pure major third above it, in t
 (a) Show that no stack of $p \ge 1$ pure fifths can equal a whole number $q$ of octaves. (b) Twelve pure fifths overshoot seven octaves by the factor $(3/2)^{12}/2^7$. Find this factor, and express it as a fraction of one step of equal temperament, $2^{1/12}$. (c) Equal temperament closes the circle: twelve of its fifths, $2^{7/12}$ each, make exactly seven octaves. Show that each of its fifths is narrower than $3/2$ by the twelfth root of the factor of (b), and compare with the 0.11 percent of @sec:mus-scales.
 :::
 
-::: hint
-For (a), write the stack as $(3/2)^p = 2^q$ and clear the fractions. Then ask whether each side is odd or even.
-:::
-
 ## The lab
 
 ::: exercise exr:mus-lab-high-e (The lab with a thinner string) {level=2 kind=computation}

@@ -11,6 +11,11 @@ B = pi^3 E d^4 / (64 F_T L^2) and E = 200 GPa.
 
 A plucked string: the string of length L plucked to a height h at the point beta L has the modes
 y_n = b_n sin(n pi x / L) cos(2 pi n f_1 t) with b_n = 2 h sin(n pi beta) / (n^2 pi^2 beta (1 - beta)).
+
+Recorded notes: data/B1/instrument-notes (University of Iowa MIS, Fritts 2026). extract/harmonics.csv has the levels
+in dB of the first twelve harmonics of A4 on a flute, a clarinet, a violin and a guitar, against the strongest
+harmonic of each note; extract/guitar-envelope.csv has the levels of the harmonics 1 to 3 of the guitar note in
+windows of 0.05 s, in dB against the largest level of the fundamental, with a floor of -60 dB.
 """
 
 from __future__ import annotations
@@ -21,6 +26,7 @@ import os
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "..", "data", "M2", "speed-of-sound-air", "extract", "speed.csv")
+NOTES_DIR = os.path.join(HERE, "..", "..", "data", "B1", "instrument-notes", "extract")
 
 
 def table() -> list[dict]:
@@ -90,3 +96,28 @@ def pluck(n: int, beta: float = 0.2, h: float = 1.0) -> float:
 
 
 assert abs(pluck(5)) < 1e-12 and round(pluck(1), 3) == 0.744
+
+
+# The recorded notes of sec:mus-timbre.
+def _rows(name: str) -> list[dict]:
+    with open(os.path.join(NOTES_DIR, name), newline="", encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
+
+
+INSTRUMENTS = ["flute", "clarinet", "violin", "guitar"]
+HARM: dict[str, list[tuple[int, float, float]]] = {k: [] for k in INSTRUMENTS}
+F_ONE: dict[str, float] = {}
+for _r in _rows("harmonics.csv"):
+    HARM[_r["instrument"]].append((int(_r["n"]), float(_r["f_Hz"]), float(_r["level_dB"])))
+    F_ONE[_r["instrument"]] = float(_r["f1_Hz"])
+assert all([n for n, _, _ in HARM[k]] == list(range(1, 13)) for k in INSTRUMENTS)
+assert F_ONE == {"flute": 444.75, "clarinet": 440.50, "violin": 442.50, "guitar": 434.50}
+assert [lv for _, _, lv in HARM["flute"]][:4] == [-5.0, 0.0, -3.5, -20.3]
+assert max(lv for k in INSTRUMENTS for _, _, lv in HARM[k]) == 0.0
+assert min(lv for k in INSTRUMENTS for _, _, lv in HARM[k]) == -52.3
+
+ENV = [(float(r["t_s"]), float(r["h1_dB"]), float(r["h2_dB"]), float(r["h3_dB"])) for r in _rows("guitar-envelope.csv")]
+assert len(ENV) == 152 and ENV[-1][0] == 7.575
+_E = {round(t, 3): (a, b, c) for t, a, b, c in ENV}
+assert _E[0.075][0] == 0.0 and _E[0.525][0] == -13.9 and _E[2.525][0] == -41.7
+assert [min(t for t, *h in ENV if h[i] <= -60) for i in range(3)] == [3.075, 1.175, 1.275]
