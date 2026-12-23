@@ -26,7 +26,7 @@ def exr_stairs(c):
     pts += [(x1, Y0)]
     c.polygon(pts, fill=tint("ink", 0.85), color="ink", width=0.7)
     c.path([(0.2, Y0), (x1 + 0.85, Y0)], color="ink", width=0.8)
-    a, b = (X0 - 0.15, Y0 + 0.06), (x1 - 0.1, y1 + 0.09)
+    a, b = (X0 - 0.2, Y0 + 0.13), (x1 - 0.1, y1 + 0.09)
     c.point(a, r=2.2)
     c.point(b, r=2.2)
     c.text(a, "60 kg", pos="left", gap=5)

@@ -28,7 +28,7 @@ def lab_data(c):
     c.text(f(0.064, 0.064 * k), "Tate's law", pos="above left", gap=4)
     c.path([f(0, 0), f(0.08, 0.08 * k * LAB_FW)], color="accent", width=1.0)
     c.text(f(0.05, 0.05 * k * LAB_FW), r"0.62 $\times$ Tate's law", pos="below right", gap=6, color="accent")
-    for g, m, se, words, pos in ((GAMMA_W, M1_W, LAB_WSE, "water", "left"),
+    for g, m, se, words, pos in ((GAMMA_W, M1_W, LAB_WSE, "water", "above left"),
                                  (GAMMA_SOAP, M1_S, LAB_SSE, "soapy water", "below right")):
         y, e = m * 1e6, se / LAB_N * 1e3
         p, q = f(g, y - e), f(g, y + e)
