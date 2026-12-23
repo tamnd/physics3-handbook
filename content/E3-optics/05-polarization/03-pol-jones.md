@@ -2,7 +2,7 @@
 title: Jones vectors and matrices
 ---
 
-Light in a screen, a camera or a microscope passes several polarizers, plates and layers in a row. Following the field angle by angle through such a chain soon gets long. In 1941 R. Clark Jones wrote each state as a pair of complex numbers and each element as a $2 \times 2$ matrix [@jones1941]. A chain of elements is then a product of matrices, as with the ray matrices of @sec:lns-matrices.
+Light in a screen, a camera or a microscope passes several polarizers, plates and layers in a row. Following the field through such a chain, angle by angle, soon gets long. In 1941 R. Clark Jones wrote each state as a pair of complex numbers and each element as a $2 \times 2$ matrix [@jones1941]. A chain of elements is then a product of matrices, as with the ray matrices of @sec:lns-matrices.
 
 ## The Jones vector
 
@@ -10,7 +10,7 @@ Write the two parts of @eq:pol-components as the real parts of complex waves:
 $$ E_x = \mathrm{Re}\left[E_{0x}\,e^{i(\omega t - kz)}\right] , \qquad E_y = \mathrm{Re}\left[E_{0y}e^{i\delta}\,e^{i(\omega t - kz)}\right] . $$
 The factor $e^{i(\omega t - kz)}$ is the same in both parts and says nothing about the state. What is left is the **Jones vector**
 $$ \mathbf{J} = \begin{pmatrix} E_{0x} \\ E_{0y}\,e^{i\delta} \end{pmatrix} . $$ {#eq:pol-jones-vector}
-Its two entries give the amplitudes and the phase difference, so they fix the state. The irradiance is proportional to $\lvert J_x \rvert^2 + \lvert J_y \rvert^2$. We usually scale $\mathbf{J}$ so that this sum is 1. A common factor $e^{i\varphi}$ in both entries moves the start of the clock and does not change the state.
+Its two entries give the amplitudes and the phase difference, so they fix the state. The irradiance is proportional to $\lvert J_x \rvert^2 + \lvert J_y \rvert^2$, and we usually scale $\mathbf{J}$ so that this sum is 1. A common factor $e^{i\varphi}$ in both entries moves the start of the clock and does not change the state.
 
 | State | Jones vector |
 | --- | --- |
@@ -23,7 +23,7 @@ Its two entries give the amplitudes and the phase difference, so they fix the st
 
 : Jones vectors in the convention of this book, written as rows to save space. Right circular light turns clockwise as the receiver sees it. {#tbl:pol-jones-vectors}
 
-To read a state from its vector, look at the ratio $J_y/J_x = (E_{0y}/E_{0x})e^{i\delta}$. A real ratio means linear light. A ratio of $+i$ or $-i$ means circular light, right or left. Any other ratio means elliptical light, which is right if the ratio has a positive imaginary part.
+To read a state from its vector, look at the ratio $J_y/J_x = (E_{0y}/E_{0x})e^{i\delta}$. A real ratio means linear light, and a ratio of $+i$ or $-i$ means right or left circular light. Any other ratio means elliptical light, which is right if the ratio has a positive imaginary part.
 
 The two circular states form a pair from which every other state can be made. For example, linear light is a sum of right and left circular light with equal amplitudes:
 $$ \begin{pmatrix} \cos\theta \\ \sin\theta \end{pmatrix} = \frac{e^{-i\theta}}{\sqrt{2}}\,\frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ i \end{pmatrix} + \frac{e^{i\theta}}{\sqrt{2}}\,\frac{1}{\sqrt{2}}\begin{pmatrix} 1 \\ -i \end{pmatrix} . $$ {#eq:pol-linear-circular}
@@ -34,7 +34,7 @@ Many books, Hecht among them, write waves as $e^{i(kz - \omega t)}$ [@hecht2017]
 ::: example ex:pol-read-jones (Reading a Jones vector)
 Light has the Jones vector $\mathbf{J} = (1,\ 1 + i)/\sqrt{3}$. Describe its state.
 
-*Estimate.* The ratio $J_y/J_x = 1 + i$ is not real and not $\pm i$, so the light is elliptical. Its imaginary part is positive, so it is right elliptical.
+*Estimate.* The ratio $J_y/J_x = 1 + i$ is not real and not $\pm i$, so the light is elliptical, and its positive imaginary part makes it right elliptical.
 
 *Solution.* $1 + i = \sqrt{2}\,e^{i\pi/4}$, so $E_{0y}/E_{0x} = \sqrt{2}$ and $\delta = 45^\circ$. @eq:pol-tilt gives $\tan 2\psi = 2\sqrt{2}\cos 45^\circ/(1 - 2) = -2$. The major axis lies between the $x$ and $y$ axes, so $2\psi = 180^\circ - 63.4^\circ = 116.6^\circ$ and $\psi = 58.3^\circ$.
 
@@ -59,13 +59,13 @@ A rotator turns linear light by the angle $\alpha$ and keeps its irradiance. A s
 $$ \mathsf{R}(\alpha) = \begin{pmatrix} \cos\alpha & -\sin\alpha \\ \sin\alpha & \cos\alpha \end{pmatrix} . $$ {#eq:pol-rotator}
 An element turned by the angle $\theta$ has the matrix $\mathsf{R}(\theta)\,\mathsf{M}\,\mathsf{R}(-\theta)$. Read it from right to left: turn the light back by $\theta$, apply the element in its own axes, and turn the light forward again. For a polarizer, $\mathsf{R}(\theta)\,\mathsf{P}(0)\,\mathsf{R}(-\theta)$ gives @eq:pol-polarizer-matrix.
 
-A real sheet with its axis along $x$ passes the fractions $T_1$ and $T_2$ of the irradiance along $x$ and $y$. So it multiplies the two parts of the field by $\sqrt{T_1}$ and $\sqrt{T_2}$. Its matrix has $\sqrt{T_1}$ and $\sqrt{T_2}$ on the diagonal and zeros elsewhere.
+A real sheet with its axis along $x$ passes the fractions $T_1$ and $T_2$ of the irradiance along $x$ and $y$. So it multiplies the two parts of the field by $\sqrt{T_1}$ and $\sqrt{T_2}$, and its matrix is diagonal with these two entries.
 
 ## Chains of elements
 
 Light that passes the elements $\mathsf{M}_1$, $\mathsf{M}_2$ and $\mathsf{M}_3$, in this order, leaves as
 $$ \mathbf{J}_\mathrm{out} = \mathsf{M}_3\,\mathsf{M}_2\,\mathsf{M}_1\,\mathbf{J}_\mathrm{in} . $$ {#eq:pol-chain}
-The first element stands on the right, next to the vector, as with ray matrices. The order matters, because matrices do not commute. Take linear light along $x$ and three ideal polarizers at $0^\circ$, $45^\circ$ and $90^\circ$. Then $\mathsf{P}(0)$ keeps $(1,\ 0)$, $\mathsf{P}(45^\circ)$ gives $\tfrac12(1,\ 1)$, and $\mathsf{P}(90^\circ)$ gives $\tfrac12(0,\ 1)$. A quarter of the irradiance passes, as in @ex:pol-three. Swap the last two sheets, and $\mathsf{P}(45^\circ)\,\mathsf{P}(90^\circ)\,\mathsf{P}(0)$ passes nothing, because $\mathsf{P}(90^\circ)\,\mathsf{P}(0)$ is zero.
+The first element stands on the right, next to the vector, as with ray matrices, and the order matters because matrices do not commute. Take linear light along $x$ and three ideal polarizers at $0^\circ$, $45^\circ$ and $90^\circ$. Then $\mathsf{P}(0)$ keeps $(1,\ 0)$, $\mathsf{P}(45^\circ)$ gives $\tfrac12(1,\ 1)$, and $\mathsf{P}(90^\circ)$ gives $\tfrac12(0,\ 1)$. A quarter of the irradiance passes, as in @ex:pol-three. Swap the last two sheets, and $\mathsf{P}(45^\circ)\,\mathsf{P}(90^\circ)\,\mathsf{P}(0)$ passes nothing, because $\mathsf{P}(90^\circ)\,\mathsf{P}(0)$ is zero.
 
 The LCD pixel of @sec:pol-polarizers is a short chain. With no voltage the layer acts as $\mathsf{R}(90^\circ)$, and
 $$ \mathsf{P}(90^\circ)\,\mathsf{R}(90^\circ)\,\mathsf{P}(0)\begin{pmatrix} 1 \\ 0 \end{pmatrix} = \mathsf{P}(90^\circ)\begin{pmatrix} 0 \\ 1 \end{pmatrix} = \begin{pmatrix} 0 \\ 1 \end{pmatrix} , $$

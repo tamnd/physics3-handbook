@@ -2,13 +2,13 @@
 title: Polarization
 ---
 
-Stand by a lake on a sunny afternoon and look across the water. A bright glare lies on the surface and hides what is below it. Now put on polarizing sunglasses. The glare fades, and you see the stones on the bottom. Tilt your head on one side, and the glare comes back. The trees, the sky and the far shore hardly change (@fig:pol-opening).
+Stand by a lake on a sunny afternoon and look across the water. A bright glare lies on the surface and hides what is below it. Put on polarizing sunglasses, and the glare fades so that you see the stones on the bottom. Tilt your head on one side, and the glare comes back, while the trees, the sky and the far shore hardly change (@fig:pol-opening).
 
 ::: figure fig:pol-opening {fig=e3-05-opening width=1}
-A lake in the afternoon sun, as it looks through a sheet of polarizer. (a) The axis of the sheet is horizontal, as in sunglasses turned on one side. A bright glare covers the water. (b) The axis is vertical, as in sunglasses worn the usual way. The glare is much weaker, and the stones on the bottom show. The trees and the far shore look much the same in both panels. Short lines on each sheet show its axis.
+A lake in the afternoon sun, as it looks through a sheet of polarizer. (a) The axis of the sheet is horizontal, as in sunglasses turned on one side, and a bright glare covers the water. (b) The axis is vertical, as in sunglasses worn the usual way, so the glare is much weaker and the stones on the bottom show. The trees and the far shore look much the same in both panels. Short lines on each sheet show its axis.
 :::
 
-To the eye the glare and the light from the trees look alike. Both are white, and both can be bright. The difference lies in a property that the eye does not see: the direction in which the electric field of the light swings. E1 called this property the polarization of the wave (@def:emw-polarization). In the glare from the water the field swings mostly in the horizontal direction. The sheet in the sunglasses passes the vertical part of the field and absorbs the horizontal part. So it removes most of the glare but only half of the other light.
+To the eye the glare and the light from the trees look alike, since both are white and both can be bright. The difference lies in a property that the eye does not see: the direction in which the electric field of the light swings. E1 called this property the polarization of the wave (@def:emw-polarization). In the glare from the water the field swings mostly in the horizontal direction. The sheet in the sunglasses passes the vertical part of the field and absorbs the horizontal part. So it removes most of the glare but only half of the other light.
 
 So what is different about the glare, and how can a sheet of plastic sort light that looks the same to the eye? This chapter takes the answer further than E1 did. It first describes every state of polarization with three numbers (@sec:pol-states), and then measures what a real polarizer does (@sec:pol-polarizers). Next it writes each state as a vector of two complex numbers and each optical element as a matrix (@sec:pol-jones). Last, it explains why a crystal of calcite shows two images of one dot (@sec:pol-birefringence). The second half turns crystals into wave plates, looks for polarized light in nature, and measures Malus's law with a phone and a laptop.
 
@@ -24,7 +24,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-This chapter uses the plane wave and the polarizer of E1 Chapter 13 and complex numbers. It also uses the $2 \times 2$ matrices of Chapter 3 and the optical path of Chapter 1. Try the questions. If an answer is wrong, read the section that the question names.
+This chapter uses the plane wave and the polarizer of E1 Chapter 13 and complex numbers. It also uses the $2 \times 2$ matrices of Chapter 3 and the optical path of Chapter 1. Try the questions, and if an answer is wrong, read the section that the question names.
 
 ::: check chk:pol-ready
 1. Two ideal polarizers have their axes at $30^\circ$. Unpolarized light with the irradiance \qty{8.0}{W/m^2} falls on the first. Find the irradiance behind each sheet. (E1, Chapter 13, @sec:emw-plane-waves)
@@ -37,7 +37,7 @@ This chapter uses the plane wave and the polarizer of E1 Chapter 13 and complex 
 ## Predict
 
 ::: figure fig:pol-predict {fig=e3-05-predict width=0.75}
-A clear crystal of calcite lies on a page with one black dot. (a) Seen from above, the dot shows twice. (b) The same crystal turned by $90^\circ$ on the page.
+A clear crystal of calcite lies on a page with one black dot. (a) Seen from above, the dot shows twice. (b) The same crystal turned by $90^\circ$ on the page, with the dots left out.
 :::
 
 Before you read on, write down your answer to this question about @fig:pol-predict. First you turn the crystal slowly on the page, and then you turn a polarizer sheet above it. What do the two dots do in each case? @sec:pol-birefringence gives the answer.

@@ -28,7 +28,7 @@ $$ \frac{1}{n^2(\theta)} = \frac{\cos^2\theta}{n_\mathrm{o}^2} + \frac{\sin^2\th
 Along the optic axis, $n(0) = n_\mathrm{o}$ and the two waves are the same. At a right angle to it, $n(90^\circ) = n_\mathrm{e}$. Light in any other state splits into an ordinary and an extraordinary part, which cross the crystal on their own.
 
 ::: figure fig:pol-wavelets {fig=e3-05-wavelets width=0.8}
-The wavelets from one point in calcite, after the same time, in a plane that holds the optic axis. The ordinary wavelet is a circle of radius $c/n_\mathrm{o}$. The extraordinary wavelet is an ellipse that touches the circle on the optic axis and reaches $c/n_\mathrm{e}$ at a right angle to it. Calcite has $n_\mathrm{e} < n_\mathrm{o}$, so the ellipse lies outside the circle. A plane wavefront with the wave vector $\mathbf{k}$ at the angle $\theta$ to the optic axis touches the ellipse at a point $Q$ off the line of $\mathbf{k}$. The energy of the wave moves along the ray to $Q$, at the angle $\rho$ to $\mathbf{k}$.
+The wavelets from one point in calcite, after the same time, in a plane that holds the optic axis. The ordinary wavelet is a circle of radius $c/n_\mathrm{o}$. The extraordinary wavelet is an ellipse that touches the circle on the optic axis and reaches $c/n_\mathrm{e}$ at a right angle to it. Calcite has $n_\mathrm{e} < n_\mathrm{o}$, so the ellipse lies outside the circle. Take a plane wavefront whose wave vector $\mathbf{k}$ is at the angle $\theta$ to the optic axis. It touches the ellipse at a point $Q$ off the line of $\mathbf{k}$. The energy of the wave moves along the ray to $Q$, at the angle $\rho$ to $\mathbf{k}$.
 :::
 
 ## Two images
