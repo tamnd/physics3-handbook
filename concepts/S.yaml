@@ -549,12 +549,12 @@
     en: limiting case
   forms:
     en: [limiting cases]
-  home: S14/13-laws-at-work
+  home: S14/13-laws-at-work/01-nla-method
   prerequisites: []
 - id: connected-bodies
   term:
     en: connected bodies
-  home: S14/13-laws-at-work
+  home: S14/13-laws-at-work/02-nla-connected
   prerequisites: [newtons-second-law-s14, tension-s14]
 - id: atwood-machine
   term:
@@ -562,5 +562,5 @@
     vi: máy Atwood
   forms:
     en: [Atwood machines]
-  home: S14/13-laws-at-work
+  home: S14/13-laws-at-work/03-nla-atwood
   prerequisites: [connected-bodies]
