@@ -1,0 +1,12 @@
+key: templeton2011
+type: article
+authors: [M. Templeton, A. Henden, W. Goff, S. Smith, R. Sabo, G. Walker, R. Buchheim, G. Belcheva, T. Crawford, M. Cook, S. Dvorak, B. Harris]
+title: "Modern Observations of Hubble's First-discovered Cepheid in M31"
+journal: Publications of the Astronomical Society of the Pacific
+volume: 123
+year: 2011
+pages: 1374-1382
+doi: 10.1086/663651
+url: https://arxiv.org/abs/1111.0262
+open: true
+note: New observations of M31-V1, with a period of 31.4 days and a magnitude near V = 19.4, as Massey et al. (2006) measured it. A1 Chapter 11 uses these values in ex:hub-andromeda-distance.

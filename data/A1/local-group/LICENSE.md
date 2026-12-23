@@ -1,0 +1,7 @@
+# Licence
+
+The numbers come from the catalogue of McConnachie (2012), as the Centre de Données astronomiques de Strasbourg (CDS) gives it in its VizieR catalogue J/AJ/144/4. The VOTable of a VizieR catalogue names the page of the rules of VizieR as its licence (<https://cds.unistra.fr/vizier-org/licences_vizier.html>). That page could not be opened when the extract of data/A1/eclipsing-binaries was made (it gave 404 on 2026-12-23). Its text of earlier years says: "Retrieved data are free of usage in a scientific context, but the original authors and publication references, including the publisher, must be cited", and "The copyrights of a catalogue depend on the data origin." The article is © The American Astronomical Society and carries no open licence. Its preprint on arXiv (1204.1562) carries only the licence of arXiv to distribute it.
+
+The file in `extract/` is a selection of 13 columns of the catalogue: the measured distances, velocities, magnitudes, sizes and masses of 102 galaxies, with their names and types. Measured values of this kind are facts. The extract stays under the terms of its source above, and not under the licence of the book (LICENSE). It is used here, with the full citation, for teaching and for the figures of A1 Chapter 11.
+
+`fetch.py` is under the code licence of this repository (LICENSE-CODE). The raw download is not in the repository; `fetch.py` downloads it again and checks the extract against SHA256SUMS.
