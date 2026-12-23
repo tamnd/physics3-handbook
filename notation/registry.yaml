@@ -926,6 +926,10 @@ symbols:
     meaning: the circulation round a closed curve
     concept: circulation
     volume: E1
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the phase difference of a plate'
   - latex: 'I_\text{enc}'
     macro: 'I_\text{enc}'
     meaning: the current through a closed curve
@@ -1011,6 +1015,10 @@ symbols:
     meaning: the current density
     concept: current-density
     volume: E1
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the Jones vector'
   - latex: '\nabla\times\mathbf{F}'
     macro: '\nabla\times\mathbf{F}'
     meaning: the curl of a field
@@ -1991,6 +1999,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the power of an animal at rest'
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the degree of polarization'
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -2052,6 +2063,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: the imaginary part of $\Phi$, constant on a field line
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the tilt of the major axis of the ellipse from the $x$ axis'
   - latex: 'T_\mathrm{syn}'
     macro: 'T_\mathrm{syn}'
     meaning: the synodic month
@@ -2149,6 +2163,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the temperature of a first point on the saturation curve
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the fraction of the irradiance that a sheet passes along its axis'
   - latex: 'L_1'
     macro: 'L_1'
     meaning: 'the length 1 m'
@@ -2913,6 +2930,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the depth that the warmth has reached, or the thickness of a layer of still fluid
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the phase by which the $y$ part leads the $x$ part'
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -3434,6 +3454,9 @@ symbols:
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the ray transfer matrix'
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the Jones matrix of an element'
   - latex: '\bar\omega'
     macro: '\bar\omega'
     meaning: the mean angular frequency of the two modes
@@ -3540,6 +3563,10 @@ symbols:
     macro: '\mathbf{u}'
     meaning: the shape of a normal mode of a chain
     volume: M2
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the unit vector along the axis of a polarizer'
   - latex: 'u_{nj}'
     macro: 'u_{nj}'
     meaning: the displacement of block j in the shape of mode n
@@ -3837,6 +3864,9 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the density of charge'
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the walk-off angle'
   - latex: 'x_\text{cm}'
     macro: 'x_\text{cm}'
     meaning: the position of the centre of mass
@@ -5587,6 +5617,10 @@ symbols:
     macro: 'n_\mathrm{e}'
     meaning: 'the number of electrons in each cubic metre'
     volume: A1
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the extraordinary index of a crystal'
   - latex: 'P_\mathrm{deg}'
     macro: 'P_\mathrm{deg}'
     meaning: 'the degeneracy pressure of the electrons'
@@ -5949,6 +5983,10 @@ symbols:
     macro: '\mathsf{R}(\theta)'
     meaning: 'the rotation by the angle $\theta$'
     volume: F3
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the rotation matrix, the Jones matrix of a rotator'
   - latex: '\mathsf{A}^\mathsf{T}'
     macro: '\mathsf{A}^\mathsf{T}'
     meaning: 'the transpose of $\mathsf{A}$'
@@ -6246,6 +6284,10 @@ symbols:
     macro: '\Delta n'
     meaning: the shift in pixels of a near object against a far one between two photos
     volume: A1
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the birefringence, $n_\mathrm{e} - n_\mathrm{o}$'
   - latex: 'n_\mathrm{A}'
     macro: 'n_\mathrm{A}'
     meaning: the pixels from a mark on a far hill to a tower in the photo from the end A of a baseline
@@ -6454,6 +6496,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the temperature of a second point on the saturation curve
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the fraction of the irradiance that a sheet passes across its axis'
   - latex: '\theta'''
     macro: '\theta'''
     meaning: 'the angle of the ray in the core, from the axis'
@@ -6999,3 +7044,40 @@ symbols:
     macro: 'p_2'
     meaning: the pressure of a second point on the saturation curve
     volume: B1
+  # E3 chapter 5, Polarization
+  - latex: 'E_{0x}'
+    macro: 'E_{0x}'
+    meaning: 'the amplitude of the $x$ part of the field'
+    volume: E3
+  - latex: 'E_{0y}'
+    macro: 'E_{0y}'
+    meaning: 'the amplitude of the $y$ part of the field'
+    volume: E3
+  - latex: 'I_\mathrm{max}'
+    macro: 'I_\mathrm{max}'
+    meaning: 'the largest irradiance behind a turning polarizer'
+    volume: E3
+  - latex: 'I_\mathrm{min}'
+    macro: 'I_\mathrm{min}'
+    meaning: 'the smallest irradiance behind a turning polarizer'
+    volume: E3
+  - latex: 'I_\mathrm{u}'
+    macro: 'I_\mathrm{u}'
+    meaning: 'the irradiance of unpolarized light'
+    volume: E3
+  - latex: '\mathsf{P}(\theta)'
+    macro: '\mathsf{P}(\theta)'
+    meaning: 'the Jones matrix of an ideal polarizer with its axis at $\theta$'
+    volume: E3
+  - latex: 'n_\mathrm{o}'
+    macro: 'n_\mathrm{o}'
+    meaning: 'the ordinary index of a crystal'
+    volume: E3
+  - latex: 'n(\theta)'
+    macro: 'n(\theta)'
+    meaning: 'the index of the extraordinary wave at $\theta$ to the optic axis'
+    volume: E3
+  - latex: '\mathsf{W}(\Gamma)'
+    macro: '\mathsf{W}(\Gamma)'
+    meaning: 'the Jones matrix of a plate with its fast axis along $x$'
+    volume: E3
