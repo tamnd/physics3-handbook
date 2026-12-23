@@ -19,7 +19,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Fixed
 
-- B1 chapter 6 (en, vi): the text of section 4 now names fig:cok-tea before the figure, and the Vietnamese labels of fig:cok-biot now list the label "Newton" of the dotted curve, which stays the same in Vietnamese. Part of #191.
+- B1 chapter 6 (en, vi) (#790): the text of section 4 now names fig:cok-tea before the figure, and the Vietnamese labels of fig:cok-biot now list the label "Newton" of the dotted curve, which stays the same in Vietnamese. Part of #191.
 
 ## [0.1.17] - 2026-12-23
 
