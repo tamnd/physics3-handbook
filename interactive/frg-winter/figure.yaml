@@ -49,12 +49,13 @@ say:
     en: "The heat pump takes {elec} kW.h from the mains to give the house {heat} kW.h. An electric heater would take all {heat} kW.h."
     vi: "Bơm nhiệt lấy {elec} kW.h từ lưới điện để cấp cho ngôi nhà {heat} kW.h. Lò sưởi điện sẽ lấy đủ {heat} kW.h."
 checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
   # the text of sec:frg-real and fig:frg-winter-day
   - in: {}
-    out: {heat: 138, elec: 47.3, k: 2.9, saved: 91, say: day}
+    out: {heat: 138, elec: 47.34685188141992, k: 2.9146605215827344, saved: 90.65314811857994, say: day}
   # radiators that need water at 55 °C
   - in: {flow: 55}
-    out: {heat: 138, elec: 62.9, k: 2.2}
+    out: {heat: 138, elec: 62.91460303166743, k: 2.193449427480913}
   # a day at a mean of -10 °C with the floor heating
   - in: {mean: -10}
-    out: {heat: 186, elec: 74.3, k: 2.5}
+    out: {heat: 186, elec: 74.25621374208315, k: 2.504840883027521}

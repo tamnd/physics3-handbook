@@ -55,11 +55,12 @@ say:
     en: "Each kilogram takes {qc} kJ from the box for {w} kJ of work, so the cycle reaches {share} % of the Carnot limit. The rest is lost in the throttle and in the hot vapour."
     vi: "Mỗi kilôgam lấy {qc} kJ từ khoang tủ với {w} kJ công, nên chu trình đạt {share} % giới hạn Carnot. Phần còn lại mất ở van tiết lưu và ở hơi nóng."
 checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
   # tbl:frg-states and ex:frg-isobutane
   - in: {}
-    out: {qc: 224.7, w: 81.7, k: 2.75, carnot: 3.82, x4: 0.40, share: 72, say: cycle}
+    out: {qc: 224.71000000000004, w: 81.70568154402895, k: 2.750237140839588, carnot: 3.8176923076923095, x4: 0.403255789250053, share: 72, say: cycle}
   # chk:frg-vapour-compression: the throttle from 30 °C to -10 °C
   - in: {tc: -10, th: 30}
-    out: {x4: 0.26, k: 5.49}
+    out: {x4: 0.2581355046351058, k: 5.48673484469507}
   - in: {tc: -30, th: 60}
-    out: {k: 1.53}
+    out: {k: 1.527518748239802}

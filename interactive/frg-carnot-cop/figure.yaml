@@ -43,11 +43,12 @@ say:
     en: "With a lift of {lift} K the limits are {khp} for a heat pump and {kfr} for a fridge. The heat pump is always 1 higher."
     vi: "Với độ chênh {lift} K, giới hạn là {khp} cho bơm nhiệt và {kfr} cho tủ lạnh. Bơm nhiệt luôn cao hơn đúng 1."
 checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
   # the still picture and ex:frg-winter-limit: a lift of 26 K
   - in: {}
-    out: {lift: 26, khp: 11.3, kfr: 10.3, say: limits}
+    out: {lift: 26, khp: 11.313461538461537, kfr: 10.313461538461537, say: limits}
   # the two lifts of fig:frg-lifts
   - in: {th: 40, tc: -11}
-    out: {lift: 51, khp: 6.1, kfr: 5.1}
+    out: {lift: 51, khp: 6.140196078431372, kfr: 5.140196078431372}
   - in: {th: 60, tc: -11}
-    out: {lift: 71, khp: 4.7, kfr: 3.7}
+    out: {lift: 71, khp: 4.69225352112676, kfr: 3.6922535211267604}
