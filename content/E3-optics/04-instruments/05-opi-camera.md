@@ -71,7 +71,7 @@ A phone with $f = \qty{4.25}{mm}$ and a large camera with $f = \qty{26}{mm}$ bot
 *Check.* The ratio of the two bands is $0.47/0.077 = 6.1$, the same as the ratio of the diagonals, $43.3/7.1 = 6.1$.
 :::
 
-So a phone keeps the face and most of the room behind it sharp, while the large camera blurs the wall behind the face. The portrait mode of a phone blurs the background with a program, from a map of the distances. By @eq:opi-hyperfocal the phone has $s_\mathrm{H} = 1/0.47 = \qty{2.1}{m}$. Focused there, it shows everything from \qty{1.1}{m} to infinity sharp, so it rarely needs to focus on a landscape.
+So a phone keeps the face and most of the room behind it sharp, while the large camera blurs the wall behind the face. The portrait mode of a phone blurs the background with a program, from a map of the distances. By @eq:opi-hyperfocal the phone has $s_\mathrm{H} = 1/0.47 = \qty{2.1}{m}$. Focused there, it shows everything from \qty{1.1}{m} to infinity sharp, so it rarely needs to focus for a far view.
 
 ::: check chk:opi-camera
 1. A lens with $f = \qty{35}{mm}$ has an entrance pupil \qty{10}{mm} wide. Find its f-number.

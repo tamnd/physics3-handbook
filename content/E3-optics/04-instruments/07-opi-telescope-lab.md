@@ -46,7 +46,7 @@ The bricks looked sharp with the lenses \qty{128}{mm} apart, as $s_\mathrm{i} + 
 | bare courses beside two courses | 7.6 | 8.1 | 7.8 | 8.0 | 7.9 |
 | exit pupil $D_\mathrm{ep}$ (mm) | 10.5 | 10.0 | 10.0 | 10.5 | 10.0 |
 
-The five counts have the mean 7.88 and the standard deviation 0.19, so the standard error is $0.19/\sqrt{5} = 0.09$. Two telescope courses cover $7.88 \pm 0.09$ bare courses, so
+The five counts have the mean 7.88 and the standard deviation 0.19, so the standard error is $0.19/\sqrt{5} \approx 0.09$. Two telescope courses cover $7.88 \pm 0.09$ bare courses, so
 $$ |M_\mathrm{A}| = 3.94 \pm 0.04 . $$
 The exit pupil had the mean width $10.2 \pm \qty{0.1}{mm}$ and lay about \qty{32}{mm} behind the eyepiece. The thin lens equation puts it \qty{32.5}{mm} behind. With $D = 40.0 \pm \qty{0.5}{mm}$,
 $$ |M_\mathrm{A}| = \frac{D}{D_\mathrm{ep}} = \frac{40.0}{10.2} = 3.92 \pm 0.07 . $$

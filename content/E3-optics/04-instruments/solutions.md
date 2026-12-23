@@ -258,7 +258,7 @@ In (a) write $s_\mathrm{i}/s'_\mathrm{i} - 1 = s_\mathrm{i}(1/s'_\mathrm{i} - 1/
 ::: solution exr:opi-phone-pixels
 (a) By @eq:opi-airy-radius, $r_\mathrm{A} = 1.22 \times 0.55 \times 1.8 = \qty{1.21}{\micro m}$.
 
-(b) The disc is \qty{2.42}{\micro m} across, so it covers $2.42/1.41 = 1.7$ large pixels or $2.42/0.70 = 3.4$ small pixels.
+(b) The disc is \qty{2.42}{\micro m} across, so it covers $2.42/1.41 = 1.7$ large pixels or $2.42/0.70 \approx 3.4$ small pixels.
 
 (c) Four pixels in a square make one pixel $2 \times 0.70 = \qty{1.40}{\micro m}$ wide, the same as the large pixels. The phone then samples the image like the sensor of 12 megapixels. It loses the finest detail that the small pixels could record, down to the Airy disc. In dim light the noise hides that detail anyway.
 :::
