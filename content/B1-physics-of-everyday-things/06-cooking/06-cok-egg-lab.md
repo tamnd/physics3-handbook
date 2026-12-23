@@ -50,7 +50,7 @@ For each egg, find $a/R$, read $Dt/R^2$ from the table by straight-line interpol
 | small | 49 | 4 | 33 | 32.2 |
 | small | 52 | 5 | 29 | 30.5 |
 | small | 50 | 6 | 26 | 26.6 |
-| medium | 59 | 4 | 36 | 35.6 |
+| medium | 59 | 4 | 36 | 35.5 |
 | medium | 61 | 5 | 35 | 33.7 |
 | medium | 60 | 6 | 31 | 30.6 |
 | large | 71 | 4 | 37 | 39.0 |

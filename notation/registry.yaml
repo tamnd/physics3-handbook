@@ -850,6 +850,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: an eigenvalue, the rate of a motion
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the wavelength
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1166,7 +1169,7 @@ symbols:
         meaning: the torque about the steering axis
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
-        meaning: the time constant of a sphere, R^2/(pi^2 D)
+        meaning: the time constant, of a sphere R^2/(pi^2 D) or of a body that warms as a whole mc/(hA)
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1401,6 +1404,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the heat made by each kilogram of a body, as a power'
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the power per unit volume
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1691,7 +1697,7 @@ symbols:
     local:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
-        meaning: the temperature at which the faces of the food are held
+        meaning: the temperature of the surface, held fixed in the models of diffusion
   - latex: 'T_\mathrm{a}'
     macro: 'T_\mathrm{a}'
     meaning: the temperature of the air
@@ -1938,6 +1944,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the area of the surface of a body, or a cross-section'
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the area of the surface of a body
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2014,6 +2023,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the modulus of Young'
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the electric field of the waves
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -2281,6 +2293,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the deceleration
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the radius of the runny core of an egg
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -2418,6 +2433,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the distance of the centre of mass from the contact line
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the heat transfer coefficient
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -2438,6 +2456,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the length of the push of the legs'
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the distance between two hot spots next to each other
   - latex: '\tilde{y}'
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
@@ -3261,6 +3282,9 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the rate of the wheel'
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the frequency of the waves
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -3694,6 +3718,10 @@ symbols:
     macro: 'T_\mathrm{f}'
     meaning: the time constant of the fall of a still bicycle
     volume: B1
+    local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the temperature of the fluid away from the food
   - latex: '\phi_0'
     macro: '\phi_0'
     meaning: the lean at the start of a fall
@@ -3806,6 +3834,20 @@ symbols:
   - latex: 'T_2'
     macro: 'T_2'
     meaning: the temperature of the upper face of a wall
+    volume: B1
+  - latex: '\mathrm{Bi}'
+    macro: '\mathrm{Bi}'
+    meaning: the Biot number, hR/k
+    concept: biot-number
+    volume: B1
+  - latex: '\varepsilon'''
+    macro: '\varepsilon'''
+    meaning: the real part of the relative permittivity
+    volume: B1
+  - latex: '\varepsilon'''''
+    macro: '\varepsilon'''''
+    meaning: the loss part of the relative permittivity
+    concept: dielectric-heating
     volume: B1
   # Q1 Modern Physics, chapter 1
   - latex: 'v_\mathrm{rms}'

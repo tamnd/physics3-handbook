@@ -34,8 +34,8 @@ The turntable carries each part of the food round a circle through the hot and t
 ## Dielectric heating
 
 A water molecule is an electric dipole, with a positive end and a negative end. The field of the wave turns each molecule towards its own direction, 2.45 billion times a second. In liquid water the molecules bump into their neighbours, so they lag behind the field, and the work of the field ends as heat. This is **dielectric heating**. The power that it gives each unit of volume is
-$$ p = \omega\const{epsilon_0}\varepsilon''E^2 , $$ {#eq:cok-dielectric}
-where $E$ is the root mean square of the field in the food [@vollmer2004]. The number $\varepsilon''$ is the loss part of the relative permittivity, and it measures the lag. The other part, $\varepsilon'$, is the usual relative permittivity, which slows the wave in the food. For water at $\qty{23}{°C}$ and $\qty{2450}{MHz}$, Gezahegn and his colleagues measured $\varepsilon' = 78.0$ and $\varepsilon'' = 9.3$ [@gezahegn2021].
+$$ p = \omega\varepsilon_0\varepsilon''E^2 , $$ {#eq:cok-dielectric}
+where $E$ is the root mean square of the field in the food and $\varepsilon_0$ is the vacuum permittivity [@vollmer2004]. The number $\varepsilon''$ is the loss part of the relative permittivity, and it measures the lag. The other part, $\varepsilon'$, is the usual relative permittivity, which slows the wave in the food. For water at $\qty{23}{°C}$ and $\qty{2450}{MHz}$, Gezahegn and his colleagues measured $\varepsilon' = 78.0$ and $\varepsilon'' = 9.3$ [@gezahegn2021].
 
 In ice the molecules are held in a crystal and can hardly turn. At $\qty{2.45}{GHz}$ its $\varepsilon''$ is three to four orders of magnitude below that of liquid water [@vollmer2004]. This is why an oven defrosts in short bursts. The parts that have melted take up the waves, and in the pauses their heat melts the ice next to them. Salt adds a second way to take up the waves: its ions move back and forth in the field and collide, so salty food heats faster than pure water [@vollmer2004].
 
@@ -45,7 +45,7 @@ A mug holds $\qty{0.25}{kg}$ of water at $\qty{23}{°C}$. The water takes up $\q
 *Estimate.* About $\qty{40}{kJ}$ into a quarter of a kilogram of water gives some tens of kelvins.
 
 *Solution.* The energy is $\qty{700}{W} \times \qty{60}{s} = \qty{4.2e4}{J}$, so by @eq:cok-heat $\Delta T = \qty{4.2e4}{J}/(\qty{0.25}{kg} \times \qty{4184}{J/(kg K)}) = \qty{40.2}{K}$. The water fills $\qty{2.5e-4}{m^3}$, so $p = \qty{700}{W}/\qty{2.5e-4}{m^3} = \qty{2.8e6}{W/m^3}$. With $\omega = 2\pi \times \qty{2.45e9}{Hz} = \qty{1.539e10}{s^{-1}}$, @eq:cok-dielectric gives
-$$ E^2 = \frac{p}{\omega\const{epsilon_0}\varepsilon''} = \frac{\qty{2.8e6}{W/m^3}}{\qty{1.539e10}{s^{-1}} \times \qty{8.854e-12}{F/m} \times 9.3} = \qty{2.21e6}{V^2/m^2} , $$
+$$ E^2 = \frac{p}{\omega\varepsilon_0\varepsilon''} = \frac{\qty{2.8e6}{W/m^3}}{\qty{1.539e10}{s^{-1}} \times \const[4]{epsilon_0} \times 9.3} = \qty{2.21e6}{V^2/m^2} , $$
 so $E = \qty{1490}{V/m}$.
 
 *Check.* A field of $\qty{1.5}{kV/m}$ is far below the $\qty{3e6}{V/m}$ at which dry air breaks down and sparks [@purcell2013]. The water warms by $\qty{0.67}{K}$ each second, and in two minutes it would boil.

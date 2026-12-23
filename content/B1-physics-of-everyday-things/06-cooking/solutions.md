@@ -30,6 +30,18 @@ title: Solutions
 3. The start enters @eq:cok-egg-time only through the logarithm. From $\qty{4}{°C}$ to $\qty{20}{°C}$ the logarithm falls by $\ln(96/80) = 0.18$, which saves about $0.18\,\tau = \qty{73}{s}$ for any target. The same saving is a larger part of a short time.
 :::
 
+::: answer chk:cok-surface
+1. $\mathrm{Bi} = \qty{40}{W/(m^2 K)} \times \qty{0.0243}{m}/\qty{0.6}{W/(m K)} = 1.6$. Neither step is small, so both set the pace, the inside a little more. The model of @sec:cok-egg, with the surface held at the temperature of the air, would give too short a time.
+2. By @eq:cok-lumped-tau for a sphere, $\tau = \rho c_p R/(3h)$ grows as $R$, so $\tau = 2 \times \qty{610}{s} = \qty{1220}{s}$.
+3. Both have a large $h$, 1500 and $\qty{10000}{W/(m^2 K)}$, so both have a large Biot number. In both the surface is soon near $\qty{100}{°C}$, and the conduction inside sets the time.
+:::
+
+::: answer chk:cok-microwave
+1. $\lambda = \const[4]{c}/\qty{9.15e8}{Hz} = \qty{0.328}{m} = \qty{32.8}{cm}$.
+2. In ice the molecules are held in a crystal and can hardly turn, so $\varepsilon''$ is three to four orders of magnitude smaller than in water. By @eq:cok-dielectric the same field gives far less power.
+3. $v = 2 \times \qty{0.064}{m} \times \qty{2.45e9}{Hz} = \qty{3.14e8}{m/s}$.
+:::
+
 ## Problems
 
 ::: answer exr:cok-glass-dish
@@ -176,4 +188,123 @@ title: Solutions
 (b) $\sin(\beta R) = 0$ with no zero for $0 < r < R$ needs $\beta R = \pi$, so $\beta = \pi/R$. Then $D\beta^2 = \pi^2 D/R^2 = 1/\tau$, and $\theta_1 = \dfrac{\sin(\pi r/R)}{\pi r/R}\,e^{-t/\tau}$. This is the term $n = 1$ of @eq:cok-sphere-series, apart from the factor 2 that the start at a uniform temperature fixes.
 
 (c) The term $n = 2$ has $\beta = 2\pi/R$, so its rate is $4/\tau$. Against the first term it falls by $e^{-4t/\tau}/e^{-t/\tau} = e^{-3t/\tau}$. At $t = 2\tau$ the factor is $e^{-6} = 0.0025$.
+:::
+
+::: answer exr:cok-potato-oven
+(a) $\mathrm{Bi} = 1.0$. (b) $\mathrm{Bi} = 75$. (c) In boiling water. In the oven both steps set the pace.
+:::
+
+::: solution exr:cok-potato-oven
+(a) By @eq:cok-biot, $\mathrm{Bi} = \qty{20}{W/(m^2 K)} \times \qty{0.030}{m}/\qty{0.6}{W/(m K)} = 1.0$.
+
+(b) $\mathrm{Bi} = \qty{1500}{W/(m^2 K)} \times \qty{0.030}{m}/\qty{0.6}{W/(m K)} = 75$.
+
+(c) The model of @sec:cok-egg holds the surface at the temperature of the fluid, so it needs a large $\mathrm{Bi}$. It holds in boiling water. In the oven $\mathrm{Bi}$ is near 1: the surface and the inside resist the flow about equally, and neither the model of @sec:cok-egg nor the lumped model of @eq:cok-lumped-tau is enough alone.
+:::
+
+::: answer exr:cok-grape
+(a) $\mathrm{Bi} = 0.13$, $\tau = \qty{1542}{s}$, and $t = \qty{1931}{s}$, about 32 minutes. (b) $\mathrm{Bi} = 8.3$, and $t = \qty{102}{s}$. (c) About 19 times faster.
+:::
+
+::: solution exr:cok-grape
+(a) $\mathrm{Bi} = \qty{8}{W/(m^2 K)} \times \qty{0.010}{m}/\qty{0.6}{W/(m K)} = 0.13$, near 0.1, so the grape cools nearly as a whole. For a sphere, @eq:cok-lumped-tau gives
+$$ \tau = \frac{\rho c_p R}{3h} = \frac{\qty{1000}{kg/m^3} \times \qty{3700}{J/(kg K)} \times \qty{0.010}{m}}{3 \times \qty{8}{W/(m^2 K)}} = \qty{1542}{s} . $$
+The step to the air must fall from $\qty{21}{K}$ to $\qty{6}{K}$, so $t = \tau\ln(21/6) = \qty{1542}{s} \times 1.253 = \qty{1931}{s}$, about 32 minutes.
+
+(b) $\mathrm{Bi} = \qty{500}{W/(m^2 K)} \times \qty{0.010}{m}/\qty{0.6}{W/(m K)} = 8.3$, so the surface is soon near $\qty{0}{°C}$. The time constant is $\tau = (\qty{0.010}{m})^2/(\pi^2 \times \qty{1.6e-7}{m^2/s}) = \qty{63.3}{s}$. By @eq:cok-egg-time, $t = \qty{63.3}{s} \times \ln\bigl(2 \times 25/10\bigr) = \qty{63.3}{s} \times 1.609 = \qty{102}{s}$. With $\mathrm{Bi} = 8.3$ the surface lags a little, so the real time is a little longer.
+
+(c) $\qty{1931}{s}/\qty{102}{s} = 19$.
+:::
+
+::: answer exr:cok-tea-60
+(a) $\qty{14.0}{min}$. (b) $\qty{11.07}{min}$. (c) At $\qty{65.5}{°C}$, after $\qty{10.77}{min}$.
+:::
+
+::: solution exr:cok-tea-60
+By Newton's law of cooling, the step to the room falls from $\Delta T_0$ to $\Delta T$ in the time $t = \tau\ln(\Delta T_0/\Delta T)$.
+
+(a) The step falls from $\qty{70}{K}$ to $\qty{40}{K}$, so $t = \qty{25}{min} \times \ln(70/40) = \qty{25}{min} \times 0.5596 = \qty{14.0}{min}$.
+
+(b) $t = \qty{25}{min} \times \ln(62.27/40) = \qty{25}{min} \times 0.4426 = \qty{11.07}{min}$.
+
+(c) The mixture is at $\qty{60}{°C}$ when $(0.25\,T + 0.025 \times 5)/0.275 = 60$, which gives $T = \qty{65.5}{°C}$. The tea reaches it after $\qty{25}{min} \times \ln(70/45.5) = \qty{25}{min} \times 0.4308 = \qty{10.77}{min}$. Milk last again wins, by 18 seconds.
+:::
+
+::: answer exr:cok-two-times
+(a) See the solution. (b) $\mathrm{Bi} = \pi^2/3 = 3.29$. (c) The ratio is 61.7, and the pea follows $\tau_\mathrm{l}$.
+:::
+
+::: hint exr:cok-two-times
+(a) Write $\rho c_p = k/D$ in $\tau_\mathrm{l}$, divide, and use @eq:cok-biot. (b) Set the ratio to 1. (c) The pea has $\mathrm{Bi} = 0.053$ in the air.
+:::
+
+::: solution exr:cok-two-times
+(a) With $\rho c_p = k/D$,
+$$ \frac{\tau_\mathrm{l}}{\tau_\mathrm{d}} = \frac{kR}{3hD} \times \frac{\pi^2 D}{R^2} = \frac{\pi^2 k}{3hR} = \frac{\pi^2}{3\,\mathrm{Bi}} . $$
+
+(b) The two times are equal when $\mathrm{Bi} = \pi^2/3 = 3.29$. Below it the surface is the slower step, and above it the inside.
+
+(c) In the air the pea has $\mathrm{Bi} = \qty{8}{W/(m^2 K)} \times \qty{0.004}{m}/\qty{0.6}{W/(m K)} = 0.0533$, so the ratio is $\pi^2/(3 \times 0.0533) = 61.7$. The slower step sets the time, so the pea follows $\tau_\mathrm{l}$, as in @ex:cok-pea. There $\tau_\mathrm{d}$ came from the rounded $D = \qty{1.5e-7}{m^2/s}$, so $\qty{610}{s}/\qty{10.8}{s}$ is a little smaller than 61.7.
+:::
+
+::: answer exr:cok-ready-meal
+(a) $c_p = \qty{3660}{J/(kg K)}$ and $\qty{1.025e5}{J}$. (b) $\qty{183}{s}$, about 3 minutes. (c) Stirring mixes hot and cold spots, and standing lets conduction even out the inside.
+:::
+
+::: solution exr:cok-ready-meal
+(a) By @eq:cok-mix, $c_p = 0.79 \times \qty{4184}{J/(kg K)} + 0.21 \times \qty{1700}{J/(kg K)} = \qty{3660}{J/(kg K)}$. By @eq:cok-heat the energy is $\qty{0.40}{kg} \times \qty{3660}{J/(kg K)} \times \qty{70}{K} = \qty{1.025e5}{J}$.
+
+(b) The food takes up $0.70 \times \qty{800}{W} = \qty{560}{W}$, so $t = \qty{1.025e5}{J}/\qty{560}{W} = \qty{183}{s}$.
+
+(c) The heating is uneven across the plate, with hot spots and a cold middle, and stirring mixes the hot parts with the cold ones. The waves heat only a layer a few centimetres deep, and in the minute of standing conduction carries heat from that layer to the centre.
+:::
+
+::: answer exr:cok-defrost
+(a) $\qty{903}{W/m^3}$. (b) By the factor 3100. (c) Into the melted spots; the pauses let their heat melt the ice next to them.
+:::
+
+::: solution exr:cok-defrost
+(a) By @eq:cok-dielectric, $p = \qty{1.539e10}{s^{-1}} \times \const[4]{epsilon_0} \times 0.003 \times \qty{2.21e6}{V^2/m^2} = \qty{903}{W/m^3}$.
+
+(b) The power goes as $\varepsilon''$, so the ratio is $9.3/0.003 = 3100$; water at the same field takes up $\qty{2.8e6}{W/m^3}$.
+
+(c) The melted water takes up thousands of times more power than the ice, so it warms fast while the ice next to it hardly warms. Left on, the water spots would boil while the rest stays frozen. In the pauses conduction carries their heat into the ice, which melts it more evenly.
+:::
+
+::: answer exr:cok-depth
+(a) 0.409. (b) 0.651. (c) 0.156; hot water lets the waves through to the inside.
+:::
+
+::: solution exr:cok-depth
+The share taken up between the surface and the depth $z$ is $1 - e^{-z/\delta}$.
+
+(a) $1 - e^{-10/19} = 1 - 0.591 = 0.409$.
+
+(b) $1 - e^{-20/19} = 1 - 0.349 = 0.651$.
+
+(c) $1 - e^{-20/118} = 1 - 0.844 = 0.156$. In cold water two thirds of the power stays in the first $\qty{2}{cm}$, while in hot water most of it goes deeper. As a thick dish warms, the waves reach further into it.
+:::
+
+::: answer exr:cok-lab-predict
+(a) $\qty{4.7}{min}$ and $\qty{996}{s}$, or $\qty{16.6}{min}$. (b) About $\qty{0.5}{min}$. (c) The large egg after $\qty{4}{min}$, $\qty{2.0}{mm}$ off, twice the reading error.
+:::
+
+::: solution exr:cok-lab-predict
+(a) For a fixed egg and fixed temperatures, every time of the model goes as $1/D$, by @eq:cok-egg-time. So the soft time is $\qty{4.8}{min} \times 1.5/1.53 = \qty{4.7}{min}$, and the hard time is $\qty{1016}{s} \times 1.5/1.53 = \qty{996}{s} = \qty{16.6}{min}$.
+
+(b) The uncertainty of $D$ is $0.05/1.53 = 3.3$ percent, and the time has the same share: $0.033 \times \qty{996}{s} = \qty{33}{s}$, about $\qty{0.5}{min}$.
+
+(c) The large egg after $\qty{4}{min}$ reads $\qty{37}{mm}$ against $\qty{39.0}{mm}$ for the model, $\qty{2.0}{mm}$ off. That is twice the reading error. Among nine readings one so far off is expected now and then.
+:::
+
+::: answer exr:cok-other-chocolate
+(a) Mean $\qty{5.80}{cm}$, standard deviation $\qty{0.16}{cm}$, standard error $\qty{0.07}{cm}$. (b) $v = \qty{2.84(7)e8}{m/s}$. (c) About 2.3 uncertainties below; the spots were closer than $\lambda/2$.
+:::
+
+::: solution exr:cok-other-chocolate
+(a) The mean is $\qty{29.0}{cm}/5 = \qty{5.80}{cm}$. The deviations are 0, 0.2, $-0.2$, 0.1 and $\qty{-0.1}{cm}$, their squares add to $\qty{0.10}{cm^2}$, and the standard deviation is $\sqrt{0.10/4}\ \unit{cm} = \qty{0.16}{cm}$. The standard error is $\qty{0.16}{cm}/\sqrt{5} = \qty{0.07}{cm}$, or 1.2 percent.
+
+(b) $v = 2 \times \qty{0.0580}{m} \times \qty{2.45e9}{Hz} = \qty{2.84e8}{m/s}$. The two parts combine as $\sqrt{1.2^2 + 2.0^2} = 2.3$ percent, so $v = \qty{2.84(7)e8}{m/s}$.
+
+(c) The speed of light is $\const[4]{c}$, and $(2.998 - 2.84)/0.07 = 2.3$. A result so far off happens by chance only about once in fifty. The model oven of @sec:cok-microwave suggests a cause: in a box the closest spots can be nearer than $\lambda/2$, as the $\qty{5.7}{cm}$ of @fig:cok-hotspots.
 :::

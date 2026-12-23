@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-06-biot.py in Vietnamese.
+'centre': 'tâm'
+'surface': 'bề mặt'
+? 'Two graphs of theta, from 0 to 1, the part of the step still to come. (a) Biot number 0.1, against D t over R squared from 0 to 10: a solid curve for the centre, a dashed curve for the surface and a dotted curve for Newton''s law all fall together from 1 to about 0.05; the surface starts a little lower. (b) Biot number 10, against D t over R squared from 0 to 0.5: the dashed surface curve drops at once to near 0.1 and on to 0, while the solid centre curve stays at 1 until about 0.03 and then falls in an S shape, to about 0.03 at 0.5.'
+: 'Hai đồ thị của theta, từ 0 tới 1, phần của bước nhảy còn chưa tới. (a) Số Biot 0,1, theo D t chia R bình phương từ 0 tới 10: một đường liền cho tâm, một đường nét đứt cho bề mặt và một đường chấm chấm cho định luật Newton cùng giảm từ 1 xuống khoảng 0,05; đường bề mặt bắt đầu thấp hơn một chút. (b) Số Biot 10, theo D t chia R bình phương từ 0 tới 0,5: đường nét đứt của bề mặt rơi ngay xuống gần 0,1 rồi về 0, còn đường liền của tâm nằm ở 1 tới khoảng 0,03 rồi giảm theo hình chữ S, xuống khoảng 0,03 ở 0,5.'
