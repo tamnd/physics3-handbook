@@ -1,0 +1,9 @@
+# The labels of figs/B1/b1-07-pressure-height.py in Vietnamese.
+'$p\;(\mathrm{kPa})$': '$p\;(\mathrm{kPa})$'
+'$z\;(\mathrm{km})$': '$z\;(\mathrm{km})$'
+'Hanoi': 'Hà Nội'
+'Đà Lạt': 'Đà Lạt'
+'Fansipan': 'Phan Xi Păng'
+'Everest': 'Everest'
+? 'A graph of the pressure of the air in kilopascals, from 0 to 110, against the height in kilometres, from 0 to 10. A solid curve falls from 101 kPa at 0 km to about 26 kPa at 10 km. A dashed curve starts at the same point and stays above it, reaching about 31 kPa at 10 km. Four dots on the solid curve mark Hanoi at 101.2 kPa, Đà Lạt at 84.6 kPa, Fansipan at 68.9 kPa and Everest at 31.5 kPa.'
+: 'Một đồ thị của áp suất không khí tính bằng kilôpascal, từ 0 tới 110, theo độ cao tính bằng kilômét, từ 0 tới 10. Một đường liền giảm từ 101 kPa ở 0 km xuống khoảng 26 kPa ở 10 km. Một đường nét đứt bắt đầu ở cùng điểm và nằm trên nó, tới khoảng 31 kPa ở 10 km. Bốn chấm trên đường liền đánh dấu Hà Nội ở 101,2 kPa, Đà Lạt ở 84,6 kPa, Phan Xi Păng ở 68,9 kPa và Everest ở 31,5 kPa.'
