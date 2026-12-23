@@ -41,11 +41,15 @@ def chain(c):
         c.label((0.8, y), temp, pos="right", gap=4)
     for i in range(4):
         y = 3.5 - i
-        flow(c, (0, y + 0.5 - H / 2), (0, y + R - 0.02), QS[i], "hot" if i == 0 else "cold", s=SW, length=0.1)
-        flow(c, (0, y - R + 0.02), (0, y - 0.5 + H / 2), QS[i + 1], "cold", None if i == 3 else False, s=SW,
+        flow(c, (0, y + 0.5 - H / 2), (0, y + R - 0.02), QS[i], "hot" if i == 0 else "cold", False, s=SW,
              length=0.1)
+        # the label stands clear of the arrowhead, which is 1.6 times as wide as the arrow
+        c.label((-0.8 * SW * QS[i] - 0.03, y + 0.25), joule(QS[i]), pos="left", gap=2)
+        flow(c, (0, y - R + 0.02), (0, y - 0.5 + H / 2), QS[i + 1], "cold", False, s=SW, length=0.1)
+        if i == 3:
+            c.label((-0.8 * SW * QS[4] - 0.03, y - 0.25), joule(QS[4]), pos="left", gap=2)
         flow(c, (R - 0.02, y), (0.7, y), W, "work", False, s=SW, length=0.1)
-        c.label((0.7, y), joule(W), pos="right", gap=2)
+        c.label((0.7, y), joule(W), pos="right", gap=6)
         machine(c, 0, y, r=R)
     # a fifth engine would take the last 20 J and need a cold reservoir at 0 K
     c.path([(0, -H / 2), (0, -0.5 + R)], color="ink", width=style.CTRL, dash="dashed")
