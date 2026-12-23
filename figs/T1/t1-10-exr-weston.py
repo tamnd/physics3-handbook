@@ -25,7 +25,7 @@ ALT = ("A graph of the voltage less its value at 20 degrees Celsius, from minus 
 @figure("t1-10-exr-weston", size=(WIDE, 2.7), alt=ALT)
 def weston(c):
     f = ph.Frame(c, (0, 40), (-1200, 600), box=(0, 0, 3.2, 2.1))
-    f.axes(r"\theta", r"\mathcal{E} - \mathcal{E}_{20}", r"^\circ\mathrm{C}", r"\mu\mathrm{V}",
+    f.axes(r"\theta", r"\mathcal{E} - \mathcal{E}_{20}\ (\mu\mathrm{V})", r"^\circ\mathrm{C}", "",
            xticks=[0, 10, 20, 30, 40], yticks=[-1200, -800, -400, 0, 400], grid=True, over=0.1)
     f.curve(shift, 0, 40, color="accent", width=style.CURVE)
     c.path([f(t, shift(25) + SLOPE * (t - 25)) for t in (10, 40)], color="ink", width=style.VECTOR)
