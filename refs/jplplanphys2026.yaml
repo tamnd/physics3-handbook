@@ -1,0 +1,9 @@
+key: jplplanphys2026
+type: web
+title: Planetary Physical Parameters
+publisher: NASA Jet Propulsion Laboratory, Solar System Dynamics group
+year: 2026
+url: https://ssd.jpl.nasa.gov/planets/phys_par.html
+accessed: 2026-12-22
+open: true
+note: The masses, GM and radii of the planets and of Pluto, and the ratios of the mass of the Sun to the masses of the planets with their moons. A1 Chapter 3 takes the mass of Pluto, 13 024.6e18 kg, and the ratios from it. NASA data are in the public domain.

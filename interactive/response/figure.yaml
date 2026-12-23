@@ -1,0 +1,54 @@
+# F4, chapter 2, fig:ctr-response. The poles of the response of a damped oscillator, its two parts against the
+# frequency, and its answer to a kick, all in units of omega_0. The reader sets the damping gamma/omega_0, from a
+# light damping to twice the critical one. At the start, gamma = 0.2 omega_0, panels (a) and (b) are the still picture
+# figs/F4/f4-02-response.py: the poles at +-0.979796 + 0.2 i, and m omega_0^2 chi'' = 2.5 at omega_0. Panel (c) is
+# the answer to a kick of eq:ctr-kick-response.
+inputs:
+  - key: g
+    label:
+      en: "Damping, <var>γ</var>/<var>ω</var><sub>0</sub>"
+      vi: "Độ tắt dần, <var>γ</var>/<var>ω</var><sub>0</sub>"
+    min: 0.05
+    max: 2
+    step: 0.01
+    start: 0.2
+readout:
+  - key: wd
+    label:
+      en: "real part of the poles, <var>ω</var><sub>d</sub>/<var>ω</var><sub>0</sub>"
+      vi: "phần thực của các cực điểm, <var>ω</var><sub>d</sub>/<var>ω</var><sub>0</sub>"
+    unit: ""
+    digits: 4
+  - key: slow
+    label:
+      en: "height of the lower pole"
+      vi: "độ cao của cực điểm thấp hơn"
+    unit: ""
+    digits: 4
+  - key: fast
+    label:
+      en: "height of the upper pole"
+      vi: "độ cao của cực điểm cao hơn"
+    unit: ""
+    digits: 4
+  - key: pk
+    label: "<var>m</var><var>ω</var><sub>0</sub><sup>2</sup><var>χ</var>″(<var>ω</var><sub>0</sub>)"
+    unit: ""
+    digits: 3
+say:
+  ring:
+    en: "The poles sit at ±{wd} + {slow}i, above the real axis. A kick sets the body ringing at the angular frequency {wd} ω0, and the swing dies at the rate {slow} ω0, the height of the poles; the lower the poles, the longer the ringing and the taller the peak of χ″, {pk} at ω0."
+    vi: "Các cực điểm nằm tại ±{wd} + {slow}i, phía trên trục thực. Một cú hích làm vật dao động với tần số góc {wd} ω0, và dao động tắt với tốc độ {slow} ω0, bằng độ cao của các cực điểm; cực điểm càng thấp thì dao động kéo dài càng lâu và đỉnh của χ″ càng cao, bằng {pk} tại ω0."
+  creep:
+    en: "The poles sit on the imaginary axis, at {slow}i and {fast}i, so a kick no longer sets the body ringing. It rises once and creeps back at the rate {slow} ω0 of the lower pole, which sinks toward 0 as γ grows but never reaches it: the body is causal for every damping."
+    vi: "Các cực điểm nằm trên trục ảo, tại {slow}i và {fast}i, nên một cú hích không còn làm vật dao động. Vật đi lên một lần rồi chậm chạp trở về với tốc độ {slow} ω0 của cực điểm thấp hơn, cực điểm này hạ dần về 0 khi γ tăng nhưng không bao giờ chạm tới: vật nhân quả với mọi độ tắt dần."
+# The still program and the text: at gamma = 0.2 omega_0 the poles are at +-0.979796 + 0.2 i and chi''(omega_0) = 2.5;
+# at gamma = 2 omega_0 they are at i(2 - sqrt 3) = 0.268 i and i(2 + sqrt 3) = 3.732 i. ex:ctr-kick: gamma = 0.40/s and
+# omega_0 = 5/s, so gamma/omega_0 = 0.08 and omega_d/omega_0 = 4.983974/5 = 0.996795.
+checks:
+  - in: {g: 0.2}
+    out: {wd: 0.9797958971132712, slow: 0.2, fast: 0.2, pk: 2.5, say: ring}
+  - in: {g: 2}
+    out: {wd: 0, slow: 0.2679491924311228, fast: 3.732050807568877, pk: 0.25, say: creep}
+  - in: {g: 0.08}
+    out: {wd: 0.996794863550169, slow: 0.08, pk: 6.25, say: ring}

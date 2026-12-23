@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-06-walk-run.py in Vietnamese.
+'$g$ (m/s$^{2}$)': '$g$ (m/s$^{2}$)'
+'$v$ (m/s)': '$v$ (m/s)'
+'$\mathrm{Fr} = 0.5$': '$\mathrm{Fr} = 0.5$'
+'$\mathrm{Fr} = 1$': '$\mathrm{Fr} = 1$'
+'Moon': 'Mặt Trăng'
+'A graph of the speed v of the change from a walk to a run, in metres per second, from 0 to 3.2 up, against the acceleration of gravity g, in metres per second squared, from 0 to 10 across. A curve in the accent rises from the origin like a square root to about 2.1 at the right, marked Fr = 0.5. A dashed curve above it reaches about 3 at the right, marked Fr = 1. Seven black dots lie close to the accent curve from g = 4 to g = 10 and rise above it at g = 2 and g = 1, where they are near the dashed curve. A hollow dot with a vertical bar at g = 1.6 is near 1.4, above the dashed curve, marked Moon.': 'Đồ thị của tốc độ v lúc chuyển từ đi bộ sang chạy, tính bằng mét trên giây, từ 0 đến 3,2 theo chiều dọc, theo gia tốc trọng trường g, tính bằng mét trên giây bình phương, từ 0 đến 10 theo chiều ngang. Một đường cong màu nhấn đi lên từ gốc như một căn bậc hai đến khoảng 2,1 ở bên phải, ghi Fr = 0,5. Một đường cong nét đứt phía trên nó đạt khoảng 3 ở bên phải, ghi Fr = 1. Bảy chấm đen nằm gần đường cong màu nhấn từ g = 4 đến g = 10 và lên cao hơn nó tại g = 2 và g = 1, nơi chúng ở gần đường cong nét đứt. Một chấm rỗng với một thanh thẳng đứng tại g = 1,6 ở gần 1,4, trên đường cong nét đứt, ghi Mặt Trăng.'

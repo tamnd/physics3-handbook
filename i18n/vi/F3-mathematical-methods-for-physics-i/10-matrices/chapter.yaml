@@ -1,11 +1,11 @@
 source: content/F3-mathematical-methods-for-physics-i/10-matrices/chapter.yaml
-source_hash: "477ec3df"
+source_hash: "2430432b"
 translator: agent
 reviewed_by: ""
 title: Ma trận và hệ phương trình tuyến tính
-budget: 28  # the plan; part 2 sets it by the draft build of phb
+budget: 35  # the draft build of phb v0.1.6 counts 35 pages; the figures stay
 concepts: [loop-current-method]
-figures: [f3-10-opening, f3-10-predict, f3-10-two-loop, f3-10-three-loop, f3-10-elimination, f3-10-lines, f3-10-matvec, f3-10-rotation-square, f3-10-rotation-cube, f3-10-det-area, f3-10-det-volume, f3-10-det-zero, f3-10-truss, f3-10-co2-fit, f3-10-near-parallel, f3-10-condition, f3-10-exr-two-cells, f3-10-exr-bridge, f3-10-exr-planes, f3-10-exr-tilted-axes, f3-10-exr-shear-reflect, f3-10-exr-bracket]
+figures: [f3-10-opening, f3-10-predict, f3-10-two-loop, f3-10-three-loop, f3-10-elimination, f3-10-lines, f3-10-matvec, f3-10-rotation-square, f3-10-rotation-cube, f3-10-det-area, f3-10-det-volume, f3-10-det-zero, f3-10-truss, f3-10-co2-fit, f3-10-near-parallel, f3-10-condition, f3-10-lab-setup, f3-10-lab-results, f3-10-misc-det, f3-10-exr-two-cells, f3-10-exr-bridge, f3-10-exr-planes, f3-10-exr-tilted-axes, f3-10-exr-shear-reflect, f3-10-exr-bracket]
 sims: []
 data: [mauna-loa-co2]
 sources: [strang2016, boas2006, riley2006, trefethen1997, horowitz2015, kirchhoff1845, keeling1976, noaagml2026]

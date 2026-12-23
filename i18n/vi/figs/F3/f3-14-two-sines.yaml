@@ -1,0 +1,4 @@
+# The labels of figs/F3/f3-14-two-sines.py in Vietnamese.
+'(a)~a harmonic': '(a)~một hoạ âm'
+'(b)~frequencies in the ratio 2\,:\,3': '(b)~các tần số theo tỉ số 2\,:\,3'
+'Two graphs over two periods T of the fundamental. (a) A sine (grey), a smaller sine of twice the frequency (grey, dashed), and their sum (accent), which has a lopsided shape that repeats after each period T. (b) A sine and a sine of one and a half times the frequency (grey) and their sum (accent), whose shape repeats only once in the two periods shown, after 2T.': 'Hai đồ thị trên hai chu kì T của tần số cơ bản. (a) Một hàm sin (xám), một hàm sin nhỏ hơn có tần số gấp đôi (xám, nét đứt), và tổng của chúng (màu nhấn), có một hình lệch lặp lại sau mỗi chu kì T. (b) Một hàm sin và một hàm sin có tần số gấp rưỡi (xám) và tổng của chúng (màu nhấn), có hình chỉ lặp lại một lần trong hai chu kì được vẽ, sau 2T.'

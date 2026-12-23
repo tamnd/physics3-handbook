@@ -1,0 +1,10 @@
+key: esa2026gaiadr4
+type: web
+authors: [European Space Agency]
+title: Gaia DR4 content
+publisher: ESA
+url: https://www.cosmos.esa.int/web/gaia/dr4
+year: 2026
+accessed: 2026-12-22
+open: true
+note: The content of Gaia DR4. It publishes data for about 2.8 billion sources, with a main table of about 2 billion of high quality, and the single observations as well, about 400 TB against 10 TB for DR3.

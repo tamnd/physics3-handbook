@@ -1,7 +1,7 @@
 ---
 title: Lực ma sát
 source: content/M1-mechanics/04-everyday-forces/02-friction.md
-source_hash: "a78eb371"
+source_hash: "9bedc73b"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ $$ F_{f,k} = \mu_k F_N. $$ {#eq:kinetic-friction}
 Các **hệ số ma sát** $\mu_s$ (nghỉ) và $\mu_k$ (trượt) là các số không thứ nguyên, phụ thuộc vào cặp bề mặt. Thường thì $\mu_k < \mu_s$.
 :::
 
-Hãy để ý chữ "cho tới" trong @eq:static-friction. Phương trình không nói rằng $F_{f,s} = \mu_s F_N$. Điều đó chỉ đúng ở thời điểm ngay trước khi vật bắt đầu trượt. Một quyển sách nằm yên trên mặt bàn nằm ngang không chịu lực ma sát nào cả, dù $\mu_s$ bằng bao nhiêu, vì không có gì làm nó trượt.
+Hãy đọc kĩ @eq:static-friction. Phương trình không nói rằng $F_{f,s} = \mu_s F_N$. Điều đó chỉ đúng ở thời điểm ngay trước khi vật bắt đầu trượt. Một quyển sách nằm yên trên mặt bàn nằm ngang không chịu lực ma sát nào cả, dù $\mu_s$ bằng bao nhiêu, vì không có gì làm nó trượt.
 
 Hãy để ý cả chiều của lực. Lực ma sát chống lại sự trượt giữa hai bề mặt, chứ không chống lại chuyển động của vật. Khi bạn đi bộ, bàn chân đẩy sàn về phía sau, và lực ma sát nghỉ của sàn đẩy bàn chân về phía trước. Khi một xe tải tăng tốc, lực ma sát của sàn thùng xe đẩy một cái hộp trên đó về phía trước, cùng chiều chuyển động của hộp. Các quan niệm sai ở Mục 4.9 quay lại điểm này.
 
@@ -41,7 +41,7 @@ Các hệ số phụ thuộc vào cả hai bề mặt và tình trạng của ch
 Theo mô hình, một viên gạch chịu cùng lực ma sát khi nằm trên mặt rộng và khi nằm trên mặt hẹp, như trên @fig:friction-area. Thoạt nghe điều này có vẻ lạ. Mặt rộng hơn có nhiều bề mặt tiếp xúc hơn, vậy sao độ bám không lớn hơn?
 
 ::: figure fig:friction-area {fig=m1-04-friction-area width=1.0}
-Một viên gạch trọng lượng 20 N được kéo với tốc độ không đổi trên một tấm ván, với $\mu_k = 0{,}35$. (a) Nằm trên mặt rộng. (b) Nằm trên mặt hẹp. Lực kế lò xo chỉ 7,0 N cả hai lần: lực ma sát không phụ thuộc vào diện tích tiếp xúc.
+Một viên gạch trọng lượng 20 N được kéo với tốc độ không đổi trên một tấm ván, với $\mu_k = 0{,}35$. (a) Nằm trên mặt rộng. (b) Nằm trên mặt hẹp. Lực kế chỉ 7,0 N cả hai lần: lực ma sát không phụ thuộc vào diện tích tiếp xúc.
 :::
 
 Câu trả lời là diện tích bạn nhìn thấy không phải diện tích thực sự tiếp xúc. Vào những năm 1940, [Bowden và Tabor]{.idx} đã chỉ ra rằng một bề mặt trông phẳng thực ra lại nhám ở thang micrômét [@bowden2001]. Hai bề mặt như vậy chỉ chạm nhau ở đỉnh của những chỗ gồ cao nhất, như trên @fig:rough-contact. [Diện tích tiếp xúc thực]{.idx key="diện tích tiếp xúc thực"} chỉ là một phần nhỏ của diện tích nhìn thấy, thường nhỏ hơn nhiều so với 1 phần trăm.
@@ -85,11 +85,11 @@ Khối lượng triệt tiêu. Một điện thoại có khối lượng gấp �
 
 ## Khi nào mô hình sai
 
-Mô hình ma sát khô là một mô tả ban đầu tốt cho kim loại, gỗ, đá, nhựa và giấy ở trạng thái khô. Ngay cả với chúng, các hệ số cũng không phải là hằng số chính xác. Với nhiều vật liệu, $\mu_k$ thay đổi ở chữ số thập phân thứ hai khi tốc độ thay đổi mười lần, và $\mu_s$ tăng chậm theo thời gian hai bề mặt nằm yên tiếp xúc với nhau [@persson2000]. Mô hình hoàn toàn sai trong một số trường hợp quan trọng trong đời sống và trong kỹ thuật.
+Mô hình ma sát khô là một mô tả ban đầu tốt cho kim loại, gỗ, đá, nhựa và giấy ở trạng thái khô. Ngay cả với chúng, các hệ số cũng không phải là hằng số chính xác. Với nhiều vật liệu, $\mu_k$ thay đổi ở chữ số thập phân thứ hai khi tốc độ thay đổi mười lần, và $\mu_s$ tăng chậm theo thời gian hai bề mặt nằm yên tiếp xúc với nhau [@persson2000]. Mô hình hoàn toàn sai trong một số trường hợp quan trọng trong đời sống và trong kĩ thuật.
 
-- *Cao su.* Lốp xe hay đế giày đều mềm. Cao su chảy vào các chỗ gồ ghề của mặt đường, và lực ma sát của nó tăng theo diện tích tiếp xúc, thay đổi theo tốc độ và nhiệt độ. Vì lý do này mà xe đua dùng lốp rộng. Cao su có hệ số ma sát lớn hơn 1 là chuyện bình thường.
+- *Cao su.* Lốp xe hay đế giày đều mềm. Cao su chảy vào các chỗ gồ ghề của mặt đường, và lực ma sát của nó tăng theo diện tích tiếp xúc, thay đổi theo tốc độ và nhiệt độ. Vì lí do này mà xe đua dùng lốp rộng. Cao su có hệ số ma sát lớn hơn 1 là chuyện bình thường.
 - *[Dính và trượt]{.idx key="dính và trượt"}.* Với nhiều cặp bề mặt, lực ma sát trượt ở tốc độ nhỏ lớn hơn ở tốc độ lớn. Khi đó sự trượt không êm: hai bề mặt dính lại, trượt đi, rồi lại dính. Vĩ kéo trên dây đàn violin, cánh cửa kêu cót két và viên phấn rít trên bảng đều hoạt động theo cách này. Cũng hiện tượng dính và trượt ấy, ở quy mô một đứt gãy trong vỏ Trái Đất, gây ra động đất.
-- *[Chất bôi trơn]{.idx key="chất bôi trơn"}.* Một lớp dầu hay nước ngăn cách hai bề mặt. Khi đó lực ma sát phụ thuộc vào tốc độ và độ nhớt của lớp chất lỏng nhiều hơn là vào $F_N$. Nước đá gần điểm nóng chảy trơn vì được phủ một lớp mỏng nước hoặc phân tử lỏng lẻo; các nhà vật lý vẫn đang nghiên cứu lớp này hình thành như thế nào.
+- *[Chất bôi trơn]{.idx key="chất bôi trơn"}.* Một lớp dầu hay nước ngăn cách hai bề mặt. Khi đó lực ma sát phụ thuộc vào tốc độ và độ nhớt của lớp chất lỏng nhiều hơn là vào $F_N$. Nước đá gần điểm nóng chảy trơn vì được phủ một lớp mỏng nước hoặc phân tử lỏng lẻo; các nhà vật lí vẫn đang nghiên cứu lớp này hình thành như thế nào.
 - *Bề mặt sạch trong chân không.* Hai miếng kim loại cùng loại, sạch, đặt trong chân không có thể hàn dính vào nhau ở chỗ chúng chạm nhau, và $\mu$ có thể lớn hơn 1 rất nhiều.
 
 Trong mỗi trường hợp, lực vẫn có phương dọc theo bề mặt và ngược chiều với sự trượt, nhưng các quy tắc đơn giản @eq:static-friction và @eq:kinetic-friction không còn cho đúng độ lớn của nó.

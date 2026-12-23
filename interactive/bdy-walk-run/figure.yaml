@@ -1,0 +1,74 @@
+# B1, chapter 4, fig:bdy-pendulum-walk. The walk as an upside down pendulum of figs/B1/b1-04-pendulum-walk.py and
+# der:bdy-walk-limit: a point mass at the hip on a stiff leg of length L, at the speed v. The hip needs the
+# acceleration v^2/L toward the foot, and gravity gives at most g, so the walk holds while Fr = v^2/(g L) <= 1
+# (eq:bdy-froude, eq:bdy-walk-limit). People change to a run near Fr = 0.5 [kram1997]. The reader sets the speed, the
+# leg length and the gravity. At the start values the arrows v^2/L and g are equal, as in the still picture.
+inputs:
+  - key: v
+    label:
+      en: "Speed of the hip, <var>v</var> (m/s)"
+      vi: "Tốc độ của hông, <var>v</var> (m/s)"
+    min: 0.2
+    max: 3.5
+    step: 0.01
+    start: 2.97
+  - key: L
+    label:
+      en: "Leg length, <var>L</var> (m)"
+      vi: "Chiều dài chân, <var>L</var> (m)"
+    min: 0.5
+    max: 1.1
+    step: 0.01
+    start: 0.9
+  - key: g
+    label:
+      en: "Gravity, <var>g</var> (m/s<sup>2</sup>)"
+      vi: "Gia tốc trọng trường, <var>g</var> (m/s<sup>2</sup>)"
+    min: 0.9
+    max: 10
+    step: 0.01
+    start: 9.81
+readout:
+  - key: ac
+    label: "<var>v</var><sup>2</sup>/<var>L</var>"
+    unit: "m/s<sup>2</sup>"
+    digits: 2
+  - key: fr
+    label: "Fr"
+    unit: ""
+    digits: 2
+  - key: vmax
+    label: "<var>v</var><sub>max</sub>"
+    unit: "m/s"
+    digits: 2
+  - key: vrun
+    label:
+      en: "speed at Fr = 0.5"
+      vi: "tốc độ ở Fr = 0,5"
+    unit: "m/s"
+    digits: 2
+say:
+  walk:
+    en: "Fr is below 0.5: a walk, at {pct} percent of the fastest walk of the model."
+    vi: "Fr nhỏ hơn 0,5: đi bộ, với tốc độ bằng {pct} phần trăm bước đi nhanh nhất của mô hình."
+  fast:
+    en: "Fr is between 0.5 and 1. The model still allows a walk, at {pct} percent of its fastest walk, but people change to a run near Fr = 0.5."
+    vi: "Fr nằm giữa 0,5 và 1. Mô hình vẫn cho phép đi bộ, với tốc độ bằng {pct} phần trăm bước đi nhanh nhất của nó, nhưng người ta chuyển sang chạy gần Fr = 0,5."
+  run:
+    en: "Fr is above 1: gravity cannot give the hip the acceleration v²/L, so the body leaves the ground at the top of the step. It runs."
+    vi: "Fr lớn hơn 1: trọng lực không thể cho hông gia tốc v²/L, nên cơ thể rời mặt đất ở đỉnh của bước. Nó chạy."
+# ex:bdy-walk-speed in sec:bdy-efficiency: the adult, L = 0.90 m, has v_max = 2.97 m/s and 2.10 m/s at Fr = 0.5; the
+# child, L = 0.50 m, 2.21 and 1.57 m/s; the adult on the Moon, g = 1.62 m/s^2, 1.21 and 0.854 m/s. The study of
+# sec:bdy-efficiency: 1.98 m/s with L = 0.89 m on the Earth is Fr = 0.45 [kram1997]. The solution of
+# exr:bdy-kram-gravity: 0.97 m/s at 0.1 of the gravity of the Earth is Fr = 1.08, above v_max = 0.934 m/s.
+checks:
+  - in: {v: 2.97, L: 0.9, g: 9.81}
+    out: {vmax: 2.9713633234594523, vrun: 2.1010711553871753, ac: 9.801, pct: 100, say: fast}
+  - in: {v: 1.4, L: 0.5, g: 9.81}
+    out: {vmax: 2.2147234590350102, vrun: 1.5660459763365826, say: walk}
+  - in: {v: 1.4, L: 0.9, g: 1.62}
+    out: {vmax: 1.2074767078498865, vrun: 0.8538149682454624, say: run}
+  - in: {v: 1.98, L: 0.89, g: 9.81}
+    out: {fr: 0.44902587362127616, say: walk}
+  - in: {v: 0.97, L: 0.89, g: 0.98}
+    out: {fr: 1.0787663379958725, vmax: 0.9339164844888433, say: run}

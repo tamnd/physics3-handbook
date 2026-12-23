@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-01-lab-record.py in Vietnamese.
+'(a)~the readings': '(a)~các số đọc'
+'(b)~the straight line': '(b)~đường thẳng'
+'(c)~the angle': '(c)~góc'
+'$\text{ratio}$': '$\text{tỉ số}$'
+'$0.2$': '$0{,}2$'
+'$0.5$': '$0{,}5$'
+'Three graphs of simulated readings. (a) The illuminance less the background against the distance, both on logarithmic scales, from 0.15 to 2 metres and from 10 to 1000 lux. Ten points with small error bars fall along a straight line from 640 lux at 0.2 metres to 12 lux at 1.5 metres. A solid line through them is the model with the fitted values; a dashed power law lies almost on it. (b) The inverse square root of the illuminance against the distance from 0 to 1.6 metres: ten points on a straight line from the origin to 0.29 at 1.5 metres. (c) The ratio of the reading at an angle to the reading at zero against the angle, from 0 to 90 degrees: six points that follow a dashed cosine curve up to 30 degrees and fall below it after.': 'Ba đồ thị của các số đọc mô phỏng. (a) Độ rọi trừ nền theo khoảng cách, cả hai trên thang logarit, từ 0,15 đến 2 mét và từ 10 đến 1000 lux. Mười điểm với các thanh sai số nhỏ nằm dọc theo một đường thẳng từ 640 lux tại 0,2 mét tới 12 lux tại 1,5 mét. Một đường liền đi qua chúng là mô hình với các giá trị khớp; một luật lũy thừa nét đứt nằm gần như trùng với nó. (b) Nghịch đảo căn bậc hai của độ rọi theo khoảng cách từ 0 đến 1,6 mét: mười điểm trên một đường thẳng từ gốc tới 0,29 tại 1,5 mét. (c) Tỉ số giữa số đọc tại một góc và số đọc tại góc không theo góc, từ 0 đến 90 độ: sáu điểm bám theo một đường cosin nét đứt tới 30 độ và nằm thấp hơn nó sau đó.'

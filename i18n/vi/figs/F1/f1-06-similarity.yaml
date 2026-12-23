@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-06-similarity.py in Vietnamese.
+'geometric': 'hình học'
+'kinematic': 'động học'
+'dynamic': 'động lực học'
+'full size': 'cỡ thật'
+'model': 'mô hình'
+'Three columns of drawings, marked geometric, kinematic and dynamic, each with a long flat body at a small angle in the upper row and a smaller copy of it, marked model, in the lower row. In the first column a double arrow along each body is marked L and L m. In the second column thin lines of flow bend around each body in the same pattern, and arrows ahead of the bodies are marked v and v m. In the third column an arrow from the centre of each body points to the right and up, marked F and F m, at the same angle in the two rows.': 'Ba cột hình vẽ, ghi hình học, động học và động lực học, mỗi cột có một vật dài dẹt nghiêng một góc nhỏ ở hàng trên và một bản sao nhỏ hơn của nó, ghi mô hình, ở hàng dưới. Ở cột thứ nhất, một mũi tên hai đầu dọc mỗi vật được ghi L và L m. Ở cột thứ hai, các đường dòng mảnh uốn quanh mỗi vật theo cùng một kiểu, và các mũi tên phía trước các vật được ghi v và v m. Ở cột thứ ba, một mũi tên từ tâm mỗi vật chỉ sang phải và lên trên, ghi F và F m, với cùng một góc ở hai hàng.'

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/07-collisions/notes.md
-source_hash: "8af323bf"
+source_hash: "25659cad"
 translator: agent:m1ch07
 reviewed_by: ""
 ---
@@ -16,9 +16,9 @@ Cũng trong những năm đó, Wallis, Wren và Huygens gửi các định luậ
 
 Luật thi đấu thể thao quy định hệ số phục hồi của quả bóng. Luật quần vợt quy định độ cao nảy lên của một quả bóng được thả từ \qty{254}{cm} (@ex:tennis-ball-e). Môn golf giới hạn "hiệu ứng giống lò xo" của mặt gậy. Các nhà sản xuất những loại bóng khác, như bóng squash và bóng bàn, cũng kiểm tra độ nảy của bóng theo cách đó.
 
-Các kĩ sư nghiên cứu va chạm ô tô dùng hệ quy chiếu khối tâm. Năng lượng mà một vụ va chạm phải hấp thụ là $\tfrac12 \mu v_\text{rel}^2$, và độ thay đổi vận tốc của mỗi xe, $\Delta v$, là con số dự đoán các chấn thương trong xe đó. Các thử nghiệm đâm vào một rào chắn cứng với một tốc độ cố định đại diện cho va chạm trực diện của hai ô tô giống nhau (@ex:head-on-vs-wall).
+Các kĩ sư nghiên cứu va chạm ô tô dùng hệ quy chiếu khối tâm. Năng lượng mà một vụ va chạm phải hấp thụ là $\tfrac12 \mu v_\text{rel}^2$, và độ biến thiên vận tốc của mỗi xe, $\Delta v$, là con số dự đoán các chấn thương trong xe đó. Các thử nghiệm đâm vào một rào chắn cứng với một tốc độ cố định đại diện cho va chạm trực diện của hai ô tô giống nhau (@ex:head-on-vs-wall).
 
-Con lắc Newton, món đồ chơi để bàn của @fig:newtons-cradle, cho thấy các va chạm đàn hồi của @sec:collisions-in-1d. Kéo một quả cầu ra rồi thả, và một quả cầu rời đi ở đầu kia. Thả hai quả cầu, và hai quả cầu rời đi. Định luật bảo toàn động lượng cũng cho phép một quả cầu rời đi với tốc độ gấp đôi, nhưng khi đó động năng sẽ lớn gấp đôi lúc đầu. Chỉ có câu trả lời với cùng số quả cầu giữ được cả hai đại lượng. Món đồ chơi thật phức tạp hơn. Các quả cầu chạm nhau, nên cú đẩy truyền qua hàng cầu như một sóng. Kết quả gần với kết quả của các va chạm riêng rẽ nhưng không hoàn toàn như vậy. Các quả cầu ở giữa chuyển động một chút, và sau nhiều lần lắc cả hàng cầu cùng lắc theo.
+Con lắc Newton, món đồ chơi để bàn của @fig:newtons-cradle, cho thấy các va chạm đàn hồi của @sec:collisions-in-1d. Kéo một quả cầu ra rồi thả, và một quả cầu rời đi ở đầu kia. Thả hai quả cầu, và hai quả cầu rời đi. Định luật bảo toàn động lượng cũng cho phép một quả cầu rời đi với tốc độ gấp đôi, nhưng khi đó động năng sẽ lớn gấp đôi lúc đầu. Khi một số quả cầu rời đi với cùng một tốc độ còn các quả khác đứng yên, chỉ có cùng số quả cầu mới giữ được cả hai đại lượng. Món đồ chơi thật thì phức tạp hơn. Các quả cầu chạm nhau, nên cú đẩy truyền qua hàng cầu như một sóng. Kết quả gần với kết quả của các va chạm riêng rẽ nhưng không hoàn toàn như vậy. Các quả cầu ở giữa chuyển động một chút, và sau nhiều lần lắc cả hàng cầu cùng lắc theo.
 
 ::: figure fig:newtons-cradle {fig=m1-07-newtons-cradle width=1}
 Con lắc Newton. (a) Một quả cầu lắc vào và một quả cầu lắc ra ở đầu kia. (b) Hai quả cầu vào, hai quả cầu ra. (c) Điều mà động lượng cho phép nhưng năng lượng cấm: một quả cầu ra với tốc độ gấp đôi. Động năng của nó sẽ gấp đôi động năng của hai quả cầu đi vào.
@@ -39,7 +39,7 @@ Góc tán xạ của @sec:collisions-in-2d là công cụ chính của vật lí
 
 ## Thảo luận
 
-- Người ta nói rằng một ô tô nặng "thắng" trong vụ va chạm với một ô tô nhẹ. Chính xác thì nó thắng được gì? Hãy dùng độ thay đổi vận tốc của mỗi xe trong câu trả lời của bạn.
+- Người ta nói rằng một ô tô nặng "thắng" trong vụ va chạm với một ô tô nhẹ. Chính xác thì nó thắng được gì? Hãy dùng độ biến thiên vận tốc của mỗi xe trong câu trả lời của bạn.
 - Ở mỗi lần nảy, một quả bóng giữ lại cùng một phần tốc độ của nó. Việc nó dừng lại sau một khoảng thời gian hữu hạn có đáng ngạc nhiên không? Hãy so sánh với nghịch lí Achilles và con rùa.
 - Vì sao làm vỡ một chiếc cốc thủy tinh trên sàn lát gạch dễ hơn trên sàn gỗ? Sàn thay đổi điều gì: $e$, thời gian tiếp xúc, hay cả hai?
 - Trong @fig:lab-to-cm-frame, cùng một va chạm trông khác nhau trong hai hệ quy chiếu. Hệ quy chiếu nào là hệ quy chiếu thật?

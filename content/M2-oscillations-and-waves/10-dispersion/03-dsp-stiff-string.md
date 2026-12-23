@@ -2,7 +2,7 @@
 title: The stiff string
 ---
 
-The ideal string of Chapter 6 bends with no effort. Only its tension pulls it back to straight, and all its waves move at one speed $v = \sqrt{F_\mathrm{T}/\mu}$. Its modes of Chapter 8 have the frequencies $f_1, 2f_1, 3f_1, \dots$, an exact harmonic series. A real wire of steel also resists bending. This adds a second restoring force, and that force is stronger for short waves than for long waves. So the string becomes dispersive, and its overtones are no longer exact multiples of the fundamental. A [piano tuner]{.idx key="piano!tuning"} hears this effect in every octave.
+Bend a short piece of thin steel wire a little between your fingers, and let go. Nobody pulls at its ends, and still it springs back to straight. The ideal string of Chapter 6 cannot do this. Only its tension makes it straight, and all its waves move at one speed $v = \sqrt{F_\mathrm{T}/\mu}$. Its modes of Chapter 8 have the frequencies $f_1, 2f_1, 3f_1, \dots$, an exact harmonic series. A real steel string also resists bending. This adds a second restoring force, and that force is stronger for short waves than for long waves. So the string becomes dispersive, and its overtones are no longer exact multiples of the fundamental. A [piano tuner]{.idx key="piano!tuning"} hears this effect in every octave.
 
 ## The bending force {#sec:dsp-bending}
 

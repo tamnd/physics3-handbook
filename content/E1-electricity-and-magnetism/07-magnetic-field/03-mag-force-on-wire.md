@@ -2,7 +2,7 @@
 title: The force on a current
 ---
 
-A current in a wire is a flow of charges, so a wire with a current in a magnetic field feels the sum of the forces on its moving charges. This force drives every [electric motor]{.idx} and every loudspeaker. [Ampère]{.idx key="Ampère, André-Marie"} found the forces on currents in the autumn of 1820, within weeks of the news of Oersted's needle. This section finds the force on a short piece of wire, then on a straight wire, a curved wire and a closed loop.
+Lay a finger lightly on the cone of a loudspeaker that plays a low note, and you feel the cone shake. Behind the cone a coil of wire carries the current of the music through a magnetic field, and the field pushes the wire. This force also drives every [electric motor]{.idx}. It is not a new force. A current in a wire is a flow of charges, so the wire feels the sum of the forces on them. [Ampère]{.idx key="Ampère, André-Marie"} found the forces on currents in the autumn of 1820, within weeks of the news of Oersted's needle. This section finds the force on a short piece of wire, then on a straight wire, a curved wire and a closed loop.
 
 ## The force on a piece of wire
 
@@ -48,7 +48,7 @@ The part toward the north is $F_\mathrm{N} = I\ell B_\mathrm{d} = \qty{4.5}{N}$,
 
 ## A wire between the poles of a magnet
 
-The force on a wire gives a simple way to measure a field. Put a magnet on a kitchen scale, and hold a straight wire fixed in the gap between its poles, at a right angle to the field, as in @fig:mag-balance. When a current flows, the field pushes the wire up or down with the force $I\ell B$. By Newton's third law the wire pushes the magnet the other way with the same force, and the reading of the scale changes.
+With a kitchen scale you can measure a magnetic field. Put a magnet on the scale. Hold a straight wire fixed in the gap between its poles, at a right angle to the field, as in @fig:mag-balance. When a current flows, the field pushes the wire up or down with the force $I\ell B$. By Newton's third law the wire pushes the magnet the other way with the same force, and the reading of the scale changes.
 
 ::: figure fig:mag-balance {fig=e1-07-balance width=0.85}
 A magnet stands on a scale, and a wire held by a stand passes through the gap between its poles, at a right angle to the field. (a) The forces: the field pushes the wire up with $I\boldsymbol{\ell}\times\mathbf{B}$, and the wire pushes the magnet down with an equal force. (b) The change of the reading against the current, for $B = \qty{0.20}{T}$ over $\ell = \qty{4.0}{cm}$. It is a straight line through zero.

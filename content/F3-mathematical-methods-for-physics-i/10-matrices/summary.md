@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- The junction rule and the loop rule give linear equations in the currents of a circuit. With one loop current for each loop, the junction rule holds by itself, and each loop gives one equation. This is the loop current method.
+- The junction rule and the loop rule give linear equations in the currents of a circuit. In the loop current method you give each loop one current. The junction rule then holds by itself, and each loop gives one equation.
 - A linear system is $\mathsf{A}\mathbf{x} = \mathbf{b}$, with the matrix $\mathsf{A}$ of the numbers in front of the unknowns. For a circuit, $A_{kk}$ is the sum of the resistances round loop $k$, and $A_{jk}$ is minus the resistance that loops $j$ and $k$ share. The matrix is symmetric.
 - Two loops with \qty{1.0}{kΩ}, \qty{2.0}{kΩ} and \qty{3.0}{kΩ}, a battery of \qty{9.0}{V} and a cell of \qty{1.5}{V} have the loop currents \qty{3.68}{mA} and \qty{1.91}{mA}. Each equation of two unknowns is a line, and the answer is the point where the lines cross.
 - Gaussian elimination adds multiples of a pivot row to the rows below it, until the matrix is triangular. Then back substitution gives the unknowns from the last row up. The ladder of three loops gives the pivots 4, 4 and 5, and the loop currents \qty{2.93}{mA}, \qty{1.35}{mA} and \qty{0.45}{mA}.
@@ -14,6 +14,7 @@ title: Summary
 - A truss gives one balance of forces in $x$ and in $y$ at each joint. The truss of three bars with a load of \qty{10}{kN} has the bar forces \qty{-9.01}{kN}, \qty{-5.59}{kN} and \qty{5.00}{kN}. A determinant of zero means a mechanism that cannot carry a load.
 - The line of least squares solves the normal equations $\mathsf{X}^\mathsf{T}\mathsf{X}\,\mathbf{p} = \mathsf{X}^\mathsf{T}\mathbf{y}$. The carbon dioxide at Mauna Loa from 1990 to 2020 gives a slope of \qty{2.01}{µmol/mol} per year, and the curve in the residuals shows that the rise gets faster.
 - The condition number $\kappa = \sigma_\mathrm{max}/\sigma_\mathrm{min}$ bounds how much a relative error of the data grows in the answer. Two lines that are nearly parallel give $\kappa = 402$, and a change of 1 percent in the data moves the answer by 201 percent. A small residual does not show a good answer. Take the middle of the data as the zero of a fit.
+- In @lab:mtx-network the simulated readings of a multimeter agree with the system of the opening network to 0.6 percent, when the system has the measured resistances and the battery under load. With the marked values, the current in $R_8$, the difference of two loop currents of about \qty{4.6}{mA}, is off by 10 percent.
 
 ## Symbols
 

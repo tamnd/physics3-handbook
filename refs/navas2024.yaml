@@ -9,4 +9,4 @@ year: 2024
 pages: "030001"
 doi: 10.1103/PhysRevD.110.030001
 open: true
-note: The tables of the Particle Data Group, the source of the masses of the muon, the pion and the other particles that Q1 quotes.
+note: The tables of the Particle Data Group, the source of the masses of the muon, the pion and the other particles that Q1 quotes. F1 takes from it the mass of the top quark, 172.57 GeV, and its decay width, 1.42 GeV, which give the life of the top quark, about 5e-25 s.

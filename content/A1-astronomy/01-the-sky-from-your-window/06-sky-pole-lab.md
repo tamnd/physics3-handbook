@@ -2,7 +2,7 @@
 title: "Lab: your latitude from the pole"
 ---
 
-@eq:sky-pole-altitude says that the altitude of the celestial pole is your latitude. In this lab you test it with a phone and a paper tube. Readers in the north measure the altitude of Polaris; readers in the far south find the pole from the Southern Cross. In Vietnam the pole is low, from about $\qty{9}{°}$ at Cà Mau to $\qty{23}{°}$ at Hà Giang, and the south celestial pole is below the horizon, so the method of Crux cannot work there. So Vietnam uses the northern option, with a clear view to the north.
+Can you check the main fact of this chapter yourself? @eq:sky-pole-altitude says that the altitude of the celestial pole is your latitude. In this lab you test it with a phone and a paper tube. In the north you measure the altitude of Polaris; in the far south you find the pole from the Southern Cross. In Vietnam the pole is low, from about $\qty{9}{°}$ at Cà Mau to $\qty{23}{°}$ at Hà Giang. The south celestial pole is below the horizon there, so the method of Crux cannot work. So in Vietnam you use the northern option, with a clear view to the north.
 
 ## Polaris is not at the pole
 
@@ -86,4 +86,4 @@ Go out with another person, to a safe open place such as a yard, a field or a be
 :::
 :::
 
-Your measure is the first step of a long line of measures. The navigators of the past found their latitude in the same way, from Polaris at night or from the noon Sun by day with @eq:sky-meridian-altitude. A sextant does it to a minute of arc, and your phone to a few tenths of a degree.
+Your measure joins a long line of measures. The navigators of the past found their latitude in the same way: from Polaris at night, or by day from the noon Sun with @eq:sky-meridian-altitude. A sextant does it to a minute of arc, and your phone to a few tenths of a degree.

@@ -1,0 +1,12 @@
+# The labels of figs/F1/f1-04-kepler.py in Vietnamese.
+'a (km)': 'a (km)'
+'T (days)': 'T (ngày)'
+'Mercury': 'Sao Thủy'
+'Earth': 'Trái Đất'
+'Jupiter': 'Sao Mộc'
+'Neptune': 'Sao Hải Vương'
+'Io': 'Io'
+'Callisto': 'Callisto'
+'planets, slope 3/2': 'hành tinh, độ dốc 3/2'
+'moons of Jupiter': 'vệ tinh của Sao Mộc'
+'A graph on log axes of the period in days, from 0.01 to 10 to the 5 up, against the size of the orbit in kilometres, from 10 to the 5 to 10 to the 10 across. Eight dots in the accent, from Mercury to Neptune, lie on a straight line in the accent marked planets, slope 3/2. Four black dots, from Io to Callisto, lie on a black line of the same slope at the left, marked moons of Jupiter at its right end. Under the line of the moons, over the same sizes of orbit, a dashed line in the accent continues the planet line, parallel to the line of the moons and below it.': 'Đồ thị trên các trục logarit của chu kì tính bằng ngày, từ 0,01 đến 10 mũ 5 theo chiều dọc, theo kích thước quỹ đạo tính bằng kilômét, từ 10 mũ 5 đến 10 mũ 10 theo chiều ngang. Tám điểm màu nhấn, từ Sao Thủy đến Sao Hải Vương, nằm trên một đường thẳng màu nhấn ghi hành tinh, độ dốc 3/2. Bốn điểm màu đen, từ Io đến Callisto, nằm trên một đường màu đen có cùng độ dốc ở bên trái, ghi vệ tinh của Sao Mộc ở đầu bên phải. Dưới đường của các vệ tinh, trên cùng các kích thước quỹ đạo, một đường nét đứt màu nhấn kéo dài đường của các hành tinh, song song với đường của các vệ tinh và nằm dưới nó.'

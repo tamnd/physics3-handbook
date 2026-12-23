@@ -1,7 +1,7 @@
 ---
 title: Ma trận và hệ phương trình tuyến tính
 source: content/F3-mathematical-methods-for-physics-i/10-matrices/index.md
-source_hash: "85764a39"
+source_hash: "542576ab"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,13 +10,13 @@ reviewed_by: ""
 Một mạng điện gồm tám điện trở và một nguồn \qty{9.0}{V}, với năm mạch vòng. (a) Sơ đồ mạch. Các điện trở tính bằng kΩ, và mỗi mạch vòng có dòng điện vòng của nó, từ $I_1$ tới $I_5$ (mũi tên màu nhấn). (b) Độ lớn của dòng điện trong mỗi điện trở, lấy từ nghiệm của hệ năm phương trình. Dòng điện trong $R_8$ nhỏ hơn \qty{0.2}{mA}.
 :::
 
-Bạn lắp mạng điện của @fig:mtx-opening trên một bảng mạch thử: tám điện trở, một nguồn và nhiều dây nối. Một đồng hồ vạn năng có thể đo từng dòng điện, nhưng trước hết bạn muốn biết nó sẽ chỉ bao nhiêu. Mỗi mạch vòng cho một phương trình, và mỗi phương trình chứa các dòng điện của những mạch vòng kề bên. Làm thế nào để tìm mọi dòng điện cùng một lúc mà không bị rối?
+Bạn lắp mạng điện ở @fig:mtx-opening trên một bảng mạch thử: tám điện trở, một nguồn và nhiều dây nối. Đồng hồ vạn năng đo được từng dòng điện, nhưng trước hết bạn muốn biết nó sẽ chỉ bao nhiêu. Không thể xét riêng từng điện trở, vì dòng điện qua mỗi cái phụ thuộc vào tất cả những cái còn lại. Vậy làm thế nào để tìm mọi dòng điện cùng một lúc mà không bị rối?
 
-Mỗi quy tắc của mạch cho một phương trình tuyến tính: một tổng của các dòng điện chưa biết, mỗi dòng nhân với một điện trở, bằng một hiệu điện thế. Năm mạch vòng cho năm phương trình như vậy với năm ẩn. Một hệ loại này xuất hiện khắp nơi trong vật lí. Các lực trong các thanh của một cây cầu, đường thẳng đi qua một tập điểm dữ liệu và phép đổi trục trong không gian đều cho các hệ phương trình tuyến tính. Chương này viết một hệ như vậy trên một dòng, $\mathsf{A}\mathbf{x} = \mathbf{b}$, và giải nó.
+Mỗi mạch vòng cho một phương trình tuyến tính: lấy các dòng điện chưa biết, nhân mỗi dòng với một điện trở rồi cộng lại, ta được một hiệu điện thế. Năm mạch vòng cho năm phương trình như vậy với năm ẩn. Những hệ như thế có mặt khắp nơi trong vật lí: khi tìm lực trong các thanh của một cây cầu, khi tìm đường thẳng hợp nhất với một loạt điểm đo. Chương này viết một hệ như vậy trên một dòng, $\mathsf{A}\mathbf{x} = \mathbf{b}$, rồi giải nó.
 
-Bảng $\mathsf{A}$ của các số đứng trước các ẩn là một ma trận. Bạn giải hệ bằng phép khử, bằng tay khi có ba ẩn và bằng một chương trình máy tính khi có nhiều ẩn hơn. Một ma trận cũng tác dụng lên các vectơ: nó quay, kéo giãn hay ép dẹt chúng. Định thức của một ma trận cho biết một ánh xạ làm thay đổi diện tích và thể tích bao nhiêu. Nó bằng không khi hệ không có một nghiệm duy nhất. Một phép quay là một ma trận giữ nguyên mọi độ dài. Ở cuối chương bạn thấy vì sao một số hệ rất nhạy: một sai số nhỏ trong dữ liệu cho một sai số lớn trong nghiệm.
+Bảng $\mathsf{A}$ gồm các số đứng trước các ẩn là một ma trận. Bạn giải hệ bằng phép khử, làm tay khi có ba ẩn và nhờ chương trình máy tính khi có nhiều ẩn hơn. Ma trận còn tác dụng lên vectơ: nó quay, kéo giãn hay ép dẹt vectơ. Định thức của ma trận cho biết diện tích và thể tích thay đổi bao nhiêu lần khi đó, và định thức bằng không khi hệ không có nghiệm duy nhất. Phép quay là một ma trận không làm thay đổi độ dài nào. Ở cuối chương bạn thấy vì sao có những hệ rất nhạy: một sai số nhỏ trong dữ liệu trở thành một sai số lớn trong nghiệm.
 
-Toán 3.0 cho các chứng minh. Hệ phương trình tuyến tính và phép khử ở math3:A1, Chương 2, ma trận ở Chương 3, ánh xạ tuyến tính ở Chương 6, định thức ở Chương 7 và bình phương tối thiểu ở Chương 11. Ở đây mỗi hệ đến từ một mạch điện, một kết cấu hay một tập dữ liệu. Trong bài thí nghiệm bạn lắp một mạng điện có ba mạch vòng, đo nó, và so sánh các dòng điện với nghiệm của hệ của nó.
+Toán 3.0 cho các chứng minh. Hệ phương trình tuyến tính và phép khử ở math3:A1, Chương 2, ma trận ở Chương 3, ánh xạ tuyến tính ở Chương 6, định thức ở Chương 7 và bình phương tối thiểu ở Chương 11. Ở đây mỗi hệ đều có một mạch điện, một kết cấu hay một tập dữ liệu đứng sau. Trong bài thực hành bạn lắp mạng điện của phần mở đầu, đo bằng đồng hồ vạn năng, rồi so sánh các dòng điện với nghiệm của hệ phương trình.
 
 ## Mục tiêu
 
@@ -26,13 +26,13 @@ Sau chương này bạn có thể:
 - giải một hệ phương trình tuyến tính bằng phép khử, bằng tay khi có ba ẩn và bằng một chương trình máy tính khi có nhiều ẩn hơn, và kiểm tra nghiệm bằng cách thay nó trở lại;
 - nhân các ma trận, và dùng một ma trận để quay và kéo giãn các vectơ trong mặt phẳng và trong không gian;
 - dùng định thức để biết khi nào một hệ có một nghiệm duy nhất, và đọc nó như sự thay đổi diện tích hay thể tích của một ánh xạ;
-- kiểm tra rằng một phép quay giữ nguyên các độ dài, và tìm ma trận nghịch đảo của nó từ ma trận chuyển vị của nó;
+- kiểm tra rằng một phép quay giữ nguyên các độ dài, và tìm ma trận nghịch đảo bằng cách lấy ma trận chuyển vị;
 - nhận ra khi nào một hệ rất nhạy, và ước lượng một sai số trong dữ liệu làm nghiệm thay đổi bao nhiêu;
-- đo các dòng điện của một mạng điện trở bằng một đồng hồ vạn năng và so sánh chúng với nghiệm của hệ của nó.
+- đo các dòng điện của một mạng điện trở bằng một đồng hồ vạn năng và so sánh chúng với nghiệm của hệ phương trình.
 
 ## Bạn đã sẵn sàng chưa?
 
-Chương này dùng các thành phần của vectơ và tích vô hướng từ Chương 1, định thức Jacobi từ Chương 4, và quy tắc vòng của một mạch điện. E1, Chương 6 cho quy tắc vòng. Hãy thử các câu hỏi. Nếu một câu trả lời sai, hãy đọc phần mà câu hỏi nêu tên.
+Chương này dùng các thành phần của vectơ và tích vô hướng từ Chương 1, định thức Jacobi từ Chương 4, và quy tắc vòng của một mạch điện. Quy tắc vòng có ở E1, Chương 6. Hãy thử các câu hỏi, và nếu trả lời sai câu nào, hãy đọc lại phần ghi ở cuối câu đó.
 
 ::: check chk:mtx-ready
 1. Tìm tích vô hướng của $\mathbf{a} = 2\,\hat{\mathbf{x}} - \hat{\mathbf{y}} + 3\,\hat{\mathbf{z}}$ và $\mathbf{b} = \hat{\mathbf{x}} + 4\,\hat{\mathbf{y}} + \hat{\mathbf{z}}$. (Chương 1, tích vô hướng)
@@ -48,4 +48,4 @@ Chương này dùng các thành phần của vectơ và tích vô hướng từ 
 Hai ánh xạ của mặt phẳng, áp dụng cho một lá cờ theo hai thứ tự. (a) Lá cờ. (b) Trước hết là phép quay một phần tư vòng $\mathsf{R}$, ngược chiều kim đồng hồ quanh gốc tọa độ, rồi đến phép kéo giãn $\mathsf{S}$, làm gấp đôi mỗi $x$. (c) Trước hết là phép kéo giãn $\mathsf{S}$, rồi đến phép quay một phần tư vòng $\mathsf{R}$.
 :::
 
-Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn cho các câu hỏi này về @fig:mtx-predict. Hai hình (b) và (c) có cho thấy cùng một lá cờ không? Nếu không, chúng khác nhau thế nào? Một học sinh nói rằng thứ tự của hai ánh xạ không thể quan trọng, vì tích của hai số không phụ thuộc vào thứ tự của chúng. Học sinh đó có đúng không? @sec:mtx-matrices cho các câu trả lời, và @exr:mtx-order yêu cầu bạn kiểm tra chúng bằng các ma trận.
+Trước khi đọc tiếp, hãy viết ra hai lá cờ (b) và (c) ở @fig:mtx-predict khác nhau thế nào, và vì sao. Một sinh viên nói rằng thứ tự của hai ánh xạ không thể quan trọng, vì tích của hai số không phụ thuộc vào thứ tự. Bạn ấy có đúng không? @sec:mtx-matrices trả lời các câu này, và ở @exr:mtx-order bạn kiểm tra lại bằng ma trận.

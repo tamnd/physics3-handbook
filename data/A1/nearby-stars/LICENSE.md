@@ -1,0 +1,9 @@
+# Licence of the data
+
+The three tables come from VizieR, the library of catalogues of the Strasbourg astronomical Data Center (CDS), through its mirror at the Harvard-Smithsonian Center for Astrophysics. They are catalogue J/A+A/650/A201 (the 10 parsec sample of Reylé et al. 2021), catalogue I/311 (the new reduction of Hipparcos, van Leeuwen 2007) and catalogue I/239 (the Hipparcos catalogue, ESA 1997).
+
+The General Terms and Conditions of the CDS (https://cds.unistra.fr/legals/, last updated 7 January 2026, read on 22 December 2026) say: "The use of the CDS Web Site is free of charge." They say: "All Users must comply with the User licence specific to each Dataset. The Data Sets must be cited in any work or product that uses them by including - if available - the DOI (Digital Object Identifier), as well as the source by mentioning the CDS service that supplied them, for example by one of these citations, and at least: "CDS/SIMBAD", "CDS/VizieR", "CDS/Aladin"." And: "Datasets containing only Public Information are distributed under an Open Licence or ODbL (see: https://www.data.gouv.fr/licences) or CC-BY." The pages of the three catalogues give no licence of their own. The article of Reylé et al., with its tables, is published under the licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0), as its record at Crossref gives. Cite the data as CITATION.md gives.
+
+The positions, parallaxes, magnitudes and spectral types of the stars are measurements, and facts are not under copyright. The first extract keeps the 477 stars, white dwarfs and brown dwarfs of the 562 rows of the table, without the planets, and 12 of its columns. The second extract keeps 38 rows (36 stars, two of them in two groups) of the 117 955 rows of Hipparcos, and 9 columns.
+
+The files `extract/nearby-stars.csv` and `extract/hipparcos-stars.csv` are under the licence of the book (LICENSE). `fetch.py` is under the code licence of this repository (LICENSE-CODE).

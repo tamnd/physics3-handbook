@@ -1,0 +1,10 @@
+key: jcgm2011gum2
+type: standard
+title: "Evaluation of measurement data: Supplement 2 to the Guide to the expression of uncertainty in measurement: Extension to any number of output quantities"
+publisher: Joint Committee for Guides in Metrology
+year: 2011
+number: JCGM 102:2011
+url: https://www.bipm.org/en/committees/jc/jcgm/publications
+accessed: 2026-12-22
+open: true
+note: The second supplement to the GUM, free from the BIPM. It writes the law of propagation with the uncertainty matrix of the inputs, the form that F2 uses for many correlated inputs.

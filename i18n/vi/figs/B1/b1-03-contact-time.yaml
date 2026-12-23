@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-03-contact-time.py in Vietnamese.
+'linear spring': 'lò xo tuyến tính'
+'Hertz': 'Hertz'
+? 'A graph with logarithmic axes: the contact time as a fraction of its value at 1 metre per second, with ticks at 0.4, 0.6, 0.8 and 1, against the speed v in metres per second, with ticks at 1, 3, 10, 30 and 100. A level line at 1 is labelled linear spring. A straight line falls from 1 at 1 metre per second to 0.4 at 100 metres per second and is labelled Hertz. A dot on it marks 0.631 at 10 metres per second.'
+: 'Một đồ thị với các trục logarit: thời gian tiếp xúc tính theo phần của giá trị của nó ở 1 mét trên giây, với các vạch ở 0,4, 0,6, 0,8 và 1, theo tốc độ v tính bằng mét trên giây, với các vạch ở 1, 3, 10, 30 và 100. Một đường nằm ngang ở 1 được ghi là lò xo tuyến tính. Một đường thẳng đi xuống từ 1 ở 1 mét trên giây tới 0,4 ở 100 mét trên giây và được ghi là Hertz. Một chấm trên nó đánh dấu 0,631 ở 10 mét trên giây.'

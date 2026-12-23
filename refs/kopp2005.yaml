@@ -1,0 +1,12 @@
+key: kopp2005
+type: article
+authors: [Greg Kopp, George Lawrence]
+title: "The Total Irradiance Monitor (TIM): Instrument Design"
+journal: Solar Physics
+volume: 230
+number: 1-2
+year: 2005
+pages: 91-109
+doi: 10.1007/s11207-005-7446-4
+open: false
+note: The design of the TIM radiometer of SORCE, with its precision aperture at the front, its black cavities heated by electricity and its shutters. A1 Chapter 7 cites it for the radiometer of fig:str-tim.

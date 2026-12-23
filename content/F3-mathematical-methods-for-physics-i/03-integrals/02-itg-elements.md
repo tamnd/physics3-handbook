@@ -2,7 +2,7 @@
 title: The element of an integral
 ---
 
-A rod of wood is not the same all along its length. The wood near the root of a branch is dense and the wood near the tip is light, and a baseball bat is thick at one end and thin at the other. A mass of this kind is spread along the rod with no gaps, and no one part of it has a mass of its own: a point has no mass. A **continuous distribution** is a quantity, such as a mass or a charge, spread over a line, a surface or a volume and described by its density at each point. Along a line, the density is the mass per unit length,
+Balance a baseball bat on one finger. The point of balance is nearer the thick end than the middle, because each centimetre there holds more mass than a centimetre of the handle. To find that point, or the mass of the bat, you must add up a mass that is spread along the bat with no gaps. A single point of it has no mass, so you add short pieces. A **continuous distribution** is a quantity, such as a mass or a charge, that is spread over a line, a surface or a volume. It is described by its density at each point. Along a line, the density is the mass per unit length,
 $$ \lambda(x) = \frac{\mathrm{d}m}{\mathrm{d}x} , $$
 in kg/m. A short piece of the rod at the position $x$, of the length $\mathrm{d}x$, has the mass
 $$ \mathrm{d}m = \lambda(x)\,\mathrm{d}x . $$ {#eq:itg-mass-element}
@@ -15,15 +15,15 @@ $$ M = \int \mathrm{d}m = \int_0^L \lambda(x)\,\mathrm{d}x . $$ {#eq:itg-mass}
 
 ## The element in words first
 
-Most of the work in an integral of physics is to write it down. The computation comes after, and often it is the easy part. Set up every integral of this kind in five steps, in words before symbols.
+The hard part of an integral in physics is most often to write it down. The computation comes after. Set up every integral of this kind in five steps, in words before symbols.
 
 1. Draw the body, and choose an axis and an origin.
 2. Cut the body into pieces so small that the density is the same all through one piece. Name the position of a piece, $x$, and its size, $\mathrm{d}x$.
 3. Write the quantity of one piece: its mass, its charge, its pull or its share of the total. This is the element of the integral.
 4. Say where the pieces start and where they stop. These are the limits.
-5. Add the pieces with an integral, and check the units and a simple case, as a uniform density.
+5. Add the pieces with an integral. Check the units and a simple case, such as a uniform density.
 
-The element is the part that holds the physics, and @fig:itg-rod a shows it for a rod. The limits say which pieces belong to the body. A mistake in either one gives a wrong number with the right units, so the check in step 5 needs a second test, as a case where you know the answer.
+The element is the part that holds the physics, and @fig:itg-rod a shows it for a rod. The limits say which pieces belong to the body. A mistake in either one can give a wrong number with the right units. That is why step 5 asks for a second check, a case where you know the answer.
 
 ::: example ex:itg-rod (A rod that gets denser)
 A rod of length $L = \qty{2.00}{m}$ has the density $\lambda(x) = 0.50 + 0.75x$, in kg/m with $x$ in metres from the light end. Find its mass and its centre of mass.
@@ -51,7 +51,7 @@ A body in three dimensions can often be cut into slices. A solid cone of uniform
 $$ \mathrm{d}m = \rho\,\pi r^2\,\mathrm{d}x = \rho\,\pi \frac{R^2}{h^2}\,x^2\,\mathrm{d}x . $$
 The discs run from $x = 0$ to $x = h$. Then $M = \rho\pi (R^2/h^2)(h^3/3) = \tfrac13 \rho \pi R^2 h$, the volume of a cone times its density, and $\int x\,\mathrm{d}m = \rho\pi (R^2/h^2)(h^4/4)$. The quotient is
 $$ x_\text{cm} = \frac{\rho\pi R^2 h^2/4}{\rho\pi R^2 h/3} = \frac34 h . $$ {#eq:itg-cone-cm}
-The centre of mass is three quarters of the way from the apex to the base, nearer the base because the wide discs hold most of the mass. It does not depend on $R$: a tall thin cone and a short wide one both have it at $\tfrac34 h$. The element was a disc, not a point, and this made a body in three dimensions into an integral in one. Chapter 4 cuts bodies with less symmetry into small boxes, and the integral then has three variables.
+Both $\int x\,\mathrm{d}m$ in $\mathrm{kg\,m}$ and $M$ in kg carry the density, which cancels, and the quotient is a length. The centre of mass is three quarters of the way from apex to base, because the wide discs near the base hold most of the mass. It does not depend on $R$: a tall thin cone and a short wide one both have it at $\tfrac34 h$. The element was a disc, not a point, and this made a body in three dimensions into an integral in one. Chapter 4 cuts bodies with less symmetry into small boxes, and the integral then has three variables.
 
 ::: figure fig:itg-cone {fig=f3-03-cone width=0.8}
 A solid cone with its apex at the origin, cut into thin discs across its axis. The disc at $x$ has the radius $r = Rx/h$ and the thickness $\mathrm{d}x$. The dot marks the centre of mass, at $\tfrac34 h$ from the apex.
@@ -59,7 +59,7 @@ A solid cone with its apex at the origin, cut into thin discs across its axis. T
 
 ## Charge on a line
 
-Charge spreads over a body in the same way. A charged wire has the charge per unit length $\lambda(x)$, in C/m. The letter $\lambda$ serves for both densities, and its unit tells which one it is. The element is the charge $\mathrm{d}q = \lambda(x)\,\mathrm{d}x$ of a short piece, and the total is $Q = \int \mathrm{d}q$. The field of the wire is a sum of the fields of its elements, each one a point charge, and @sec:itg-improper adds them for a long wire.
+Charge spreads over a body in the same way. A charged wire has the charge per unit length $\lambda(x)$, in C/m. The letter $\lambda$ serves for both densities, and its unit tells which one it is. The element is the charge $\mathrm{d}q = \lambda(x)\,\mathrm{d}x$ of a short piece, and the total is $Q = \int \mathrm{d}q$. With $\lambda$ in C/m and $x$ in metres, $Q$ is in coulombs. The field of the wire is a sum too: each element acts as a point charge, and @sec:itg-improper adds their fields for a long wire.
 
 ::: example ex:itg-rod-charge (A charge that thins out)
 A thin plastic rod lies along the $x$ axis from $a = \qty{0.10}{m}$ to $b = \qty{0.50}{m}$. Its charge density falls as $1/x$: $\lambda(x) = \lambda_0 a/x$, with $\lambda_0 = \qty{2.0}{nC/m}$ at the near end. Find the charge on the rod.
@@ -81,9 +81,9 @@ The charge density $\lambda(x) = \lambda_0 a/x$ of @ex:itg-rod-charge, from $a =
 
 ## Pieces of other shapes
 
-The element does not have to be a short piece of a line. The pieces must only be small enough that the quantity is the same all through one piece, and they must cover the body once. A ball whose density depends on the distance $r$ from the centre cuts into thin shells: the shell between $r$ and $r + \mathrm{d}r$ has the volume $4\pi r^2\,\mathrm{d}r$ and the mass $\mathrm{d}m = 4\pi r^2 \rho(r)\,\mathrm{d}r$. A disc of radius $R$ cuts into thin rings, of area $2\pi r\,\mathrm{d}r$; @sec:itg-gaussian uses these rings. A time can be cut too: the charge that passes a point of a wire in the short time $\mathrm{d}t$ is $\mathrm{d}q = I(t)\,\mathrm{d}t$. In each case the element is a density times the size of a piece: a length, an area, a volume or a time.
+The element does not have to be a short piece of a line. The pieces must only be small enough that the quantity is the same all through one piece, and they must cover the body once. A ball whose density depends on the distance $r$ from the centre cuts into thin shells. The shell between $r$ and $r + \mathrm{d}r$ has the volume $4\pi r^2\,\mathrm{d}r$ and the mass $\mathrm{d}m = 4\pi r^2 \rho(r)\,\mathrm{d}r$. A disc of radius $R$ cuts into thin rings, of area $2\pi r\,\mathrm{d}r$; @sec:itg-gaussian uses these rings. A time can be cut too: the charge that passes a point of a wire in the short time $\mathrm{d}t$ is $\mathrm{d}q = I(t)\,\mathrm{d}t$. In each case the element is a density times the size of a piece: a length, an area, a volume or a time.
 
-The moment of inertia of a body about an axis is the sum of the masses of its pieces times their distances squared from the axis, $I = \int r^2\,\mathrm{d}m$. For a uniform rod of mass $M$ and length $L$ that turns about its middle, the element is $\mathrm{d}m = (M/L)\,\mathrm{d}x$ at the distance $\lvert x \rvert$, and
+A last example tells how hard it is to set a body turning. For the moment of inertia, multiply the mass of each piece by the square of its distance from the axis, and add: $I = \int r^2\,\mathrm{d}m$, in $\mathrm{kg\,m^2}$. For a uniform rod of mass $M$ and length $L$ that turns about its middle, the element is $\mathrm{d}m = (M/L)\,\mathrm{d}x$ at the distance $\lvert x \rvert$, and
 $$ I = \int_{-L/2}^{L/2} x^2 \frac{M}{L}\,\mathrm{d}x = \frac{M}{L}\Bigl[ \frac{x^3}{3} \Bigr]_{-L/2}^{L/2} = \frac{1}{12} ML^2 . $$ {#eq:itg-rod-inertia}
 M1 uses moments of inertia for turning bodies, and Chapter 4 finds the moments of inertia of a disc and of the Earth.
 

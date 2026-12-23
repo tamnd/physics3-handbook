@@ -1,0 +1,4 @@
+# The labels of figs/Q1/q1-03-mean-energy.py in Vietnamese.
+'classical': 'cổ điển'
+'Planck': 'Planck'
+'A plot of the mean energy over k T, from 0 to 1.2, against h nu over k T from 0 to 8. A dashed horizontal line at 1 is labelled classical. A curve labelled Planck starts at 1 at the left and falls: it passes a dot at 0.58 at h nu over k T = 1 and a dot at 0.034 at 5, and is close to 0 at 8.': 'Một đồ thị của năng lượng trung bình chia cho k T, từ 0 đến 1,2, theo h nu chia cho k T từ 0 đến 8. Một đường nét đứt nằm ngang ở 1 có nhãn cổ điển. Một đường cong có nhãn Planck bắt đầu ở 1 bên trái và đi xuống: nó qua một chấm ở 0,58 tại h nu chia cho k T = 1 và một chấm ở 0,034 tại 5, và gần 0 tại 8.'

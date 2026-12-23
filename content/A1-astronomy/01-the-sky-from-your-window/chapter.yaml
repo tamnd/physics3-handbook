@@ -1,5 +1,5 @@
 title: The sky from your window
-budget: 62
+budget: 52
 concepts: [celestial-sphere, zenith, meridian, celestial-pole, celestial-equator, circumpolar-star, altitude-and-azimuth, right-ascension, declination, hour-angle, sidereal-day, solar-day, sidereal-time, equation-of-time, ecliptic, obliquity-of-the-ecliptic, equinox, solstice, precession-of-the-equinoxes]
 figures: [a1-01-opening, a1-01-predict, a1-01-one-night, a1-01-sphere, a1-01-pole-latitude, a1-01-three-latitudes, a1-01-circumpolar, a1-01-star-distances, a1-01-parallel, a1-01-altaz, a1-01-radec, a1-01-hour-angle, a1-01-frames, a1-01-meridian-altitude, a1-01-map-south, a1-01-map-north, a1-01-alt-night, a1-01-sidereal-solar, a1-01-transit-year, a1-01-time-zone, a1-01-eqtime, a1-01-analemma, a1-01-ecliptic, a1-01-orbit-seasons, a1-01-sun-declination, a1-01-beam, a1-01-day-length, a1-01-tropics, a1-01-sun-paths, a1-01-sun-distance, a1-01-hipparchus, a1-01-top, a1-01-pole-path, a1-01-polaris-distance, a1-01-polaris-correction, a1-01-lab-tube, a1-01-low-pole, a1-01-crux, a1-01-trails-fit, a1-01-lab-results, a1-01-mis-brightest, a1-01-mis-overhead, a1-01-exr-pole-cities, a1-01-exr-arcturus, a1-01-exr-rise-azimuth, a1-01-exr-mars-sol, a1-01-exr-noon-shadow, a1-01-exr-thuban, a1-01-exr-lab-hcmc]
 sims: [skychart]

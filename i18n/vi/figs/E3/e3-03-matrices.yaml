@@ -1,0 +1,4 @@
+# The labels of figs/E3/e3-03-matrices.py in Vietnamese.
+'(a)~gap': '(a)~khoảng trống'
+'(b)~thin lens': '(b)~thấu kính mỏng'
+'Two drawings of a ray near the axis. (a) A gap of length d. The ray rises at the angle alpha from the height h1 on the left to the height h2 on the right, and its angle stays the same. (b) A thin lens of focal length f. A ray meets the lens at the height h, rising at the angle alpha1. It leaves at the same height, going down at the angle alpha2. A second ray, parallel to the axis at the same height, leaves towards the focal point F'' on the axis.': 'Hai hình vẽ tia sáng gần trục. (a) Khoảng trống dài d. Tia sáng đi lên dưới góc alpha từ độ cao h1 ở bên trái tới độ cao h2 ở bên phải, và góc của nó không đổi. (b) Thấu kính mỏng có tiêu cự f. Tia sáng gặp thấu kính ở độ cao h, đi lên dưới góc alpha1. Nó đi ra ở cùng độ cao, đi xuống dưới góc alpha2. Tia sáng thứ hai, song song với trục ở cùng độ cao, đi ra hướng tới tiêu điểm F'' trên trục.'

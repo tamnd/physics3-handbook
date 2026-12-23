@@ -1,0 +1,12 @@
+key: birge1932
+type: article
+authors: [Raymond T. Birge]
+title: "The calculation of errors by the method of least squares"
+journal: Physical Review
+volume: 40
+number: 2
+year: 1932
+pages: 207-227
+doi: 10.1103/PhysRev.40.207
+open: false
+note: Birge compares the internal and the external consistency of a set of results and introduces the ratio of the two, now called the Birge ratio. F2 Chapter 8 uses it as the test of consistency and the expansion of the uncertainties.

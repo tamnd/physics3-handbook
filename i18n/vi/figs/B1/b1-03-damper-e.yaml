@@ -1,0 +1,7 @@
+# The labels of figs/B1/b1-03-damper-e.py in Vietnamese.
+'$\text{ping-pong}$': '$\text{bóng bàn}$'
+'$\text{tennis}$': '$\text{quần vợt}$'
+'$\text{squash, }45\ ^\circ\mathrm{C}$': '$\text{bóng quần, }45\ ^\circ\mathrm{C}$'
+'$\text{squash, }23\ ^\circ\mathrm{C}$': '$\text{bóng quần, }23\ ^\circ\mathrm{C}$'
+? 'A graph of e, from 0 to 1, against gamma over omega d, from 0 to 0.8. A curve falls from 1 at 0 to about 0.28 at 0.8. Dots on the curve mark ping-pong near 0.04, tennis near 0.18 and squash at 23 degrees Celsius near 0.68. A grey band runs across from e = 0.50 to 0.55. The piece of the curve inside the band, from about 0.38 to 0.44, is drawn thicker and is labelled squash at 45 degrees Celsius.'
+: 'Một đồ thị của e, từ 0 tới 1, theo gamma chia cho omega d, từ 0 tới 0,8. Một đường cong đi xuống từ 1 ở 0 tới khoảng 0,28 ở 0,8. Các chấm trên đường cong đánh dấu bóng bàn gần 0,04, quần vợt gần 0,18 và bóng quần ở 23 độ C gần 0,68. Một dải xám chạy ngang từ e = 0,50 tới 0,55. Đoạn của đường cong nằm trong dải, từ khoảng 0,38 tới 0,44, được vẽ đậm hơn và được ghi là bóng quần ở 45 độ C.'

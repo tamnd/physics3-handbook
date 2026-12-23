@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-04-tails.py in Vietnamese.
+'$\text{Gaussian}$': '$\text{Gauss}$'
+'$\text{rectangular}$': '$\text{chữ nhật}$'
+'A graph of the probability of a reading beyond k standard deviations, on a logarithmic axis from 10^-7 to 1, against k from 0 to 5. Three curves start at 1 at k = 0. The dashed rectangular curve stays close to the others and drops straight down at k = 1.73. The Gaussian curve bends steeply down to below 10^-6 at k = 5. The curve labelled t with three degrees of freedom falls slowly, to about 0.003 at k = 5.': 'Một đồ thị của xác suất để một số đọc nằm xa hơn k độ lệch chuẩn, trên một trục logarit từ 10^-7 đến 1, theo k từ 0 đến 5. Ba đường cong bắt đầu ở 1 tại k = 0. Đường chữ nhật nét đứt nằm gần hai đường kia và rơi thẳng xuống tại k = 1,73. Đường Gauss cong xuống dốc tới dưới 10^-6 tại k = 5. Đường ghi t với ba bậc tự do giảm chậm, tới khoảng 0,003 tại k = 5.'

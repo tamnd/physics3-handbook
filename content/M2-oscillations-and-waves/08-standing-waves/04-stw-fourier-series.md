@@ -20,7 +20,7 @@ Each term is zero at $x = 0$ and at $x = L$, so the sum fits a string with fixed
 
 ## Orthogonality {#sec:stw-orthogonality}
 
-The coefficients come from one property of the mode shapes. The integral of the product of two different mode shapes over the string is zero.
+The series mixes all the coefficients in one sum, and we want them one at a time. One property of the mode shapes separates them. The integral of the product of two different mode shapes over the string is zero.
 
 ::: derivation der:stw-orthogonality (The mode shapes are orthogonal)
 Take two whole numbers $n \ge 1$ and $n' \ge 1$. The formula $\sin\alpha\,\sin\beta = \tfrac12\left[\cos(\alpha - \beta) - \cos(\alpha + \beta)\right]$ gives
@@ -114,7 +114,7 @@ The program `sims/M2/series` adds up the sine series of the square wave and of t
 
 Square the series and integrate it over the string. By @eq:stw-orthogonality each product of two different modes gives zero, and each square gives $L/2$. So
 $$ \frac{2}{L}\int_0^L y_0(x)^2\,\mathrm{d}x = \sum_{n=1}^{\infty} b_n^2 . $$ {#eq:stw-parseval}
-This is Parseval's identity. The mean square of the shape is shared out among the modes, with no cross terms. For the square wave the left side is $2h^2$, and with @eq:stw-square-coefficients the right side is $(16h^2/\pi^2)(1 + 1/9 + 1/25 + \dots)$. So the identity gives the sum $1 + 1/3^2 + 1/5^2 + \dots = \pi^2/8$ as a free gift. @sec:stw-timbre uses @eq:stw-parseval to share the energy of a string among its modes.
+This is Parseval's identity. The mean square of the shape is shared out among the modes, with no cross terms. For the square wave the left side is $2h^2$, and with @eq:stw-square-coefficients the right side is $(16h^2/\pi^2)(1 + 1/9 + 1/25 + \dots)$. So the identity also gives us the sum $1 + 1/3^2 + 1/5^2 + \dots = \pi^2/8$. @sec:stw-timbre uses @eq:stw-parseval to share the energy of a string among its modes.
 
 ::: check chk:stw-fourier-series
 1. Find the Fourier coefficients of $y_0(x) = \qty{2.0}{mm}\,\sin(3\pi x/L) + \qty{0.5}{mm}\,\sin(7\pi x/L)$ on $[0, L]$ without an integral.

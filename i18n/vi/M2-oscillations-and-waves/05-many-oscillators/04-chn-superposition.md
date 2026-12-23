@@ -1,12 +1,12 @@
 ---
 title: Mọi chuyển động là tổng các mode
 source: content/M2-oscillations-and-waves/05-many-oscillators/04-chn-superposition.md
-source_hash: "a37643cb"
+source_hash: "3d0e6fc4"
 translator: agent:e1ch02
 reviewed_by: ""
 ---
 
-Một chuỗi hiếm khi bắt đầu ở một mode. Kéo một vật lệch sang bên rồi thả ra, và chẳng bao lâu mọi vật đều chuyển động, không có dạng ổn định nào. Chương 4 đã viết mọi chuyển động của hai vật nặng thành tổng của hai mode (@eq:cpl-general). Mục này làm điều tương tự cho $N$ vật nặng. Công cụ là [tính trực giao]{.idx key="tính trực giao!của các mode chuẩn"} của các vectơ sin.
+Một chuỗi hiếm khi bắt đầu đúng ở một mode. Hãy kéo một vật lệch đi rồi thả ra: chẳng bao lâu mọi vật đều chuyển động, không theo dạng ổn định nào. Chương 4 đã viết mọi chuyển động của hai vật nặng thành tổng của hai mode (@eq:cpl-general). Ở đây ta làm điều tương tự cho $N$ vật nặng, và công cụ là [tính trực giao]{.idx key="tính trực giao!của các mode chuẩn"} của các vectơ sin.
 
 ## Các vectơ sin trực giao với nhau
 
@@ -41,7 +41,7 @@ $$ q_n(t) = \frac{2}{N + 1}\sum_{j=1}^{N} u_{nj}\,y_j(t). $$ {#eq:chn-coefficien
 Tại $t = 0$, công thức này cho $q_n(0)$ từ các vị trí ban đầu, và cùng tổng đó của các vận tốc ban đầu cho $\dot q_n(0)$. Đây là @eq:cpl-coefficients của Chương 4 cho $N$ vật nặng.
 
 ::: example ex:chn-middle (Vật giữa bị kéo lệch)
-Một chuỗi năm vật nặng bắt đầu từ trạng thái nghỉ. Vật giữa bị kéo lệch một đoạn $y_0$, và các vật khác ở vị trí không. Tìm biên độ của các mode và phần năng lượng trong mỗi mode.
+Một chuỗi năm vật nặng bắt đầu từ trạng thái nghỉ. Vật giữa bị kéo lệch một đoạn $y_0$, và các vật khác ở vị trí cân bằng. Tìm biên độ của các mode và phần năng lượng trong mỗi mode.
 
 *Ước lượng.* Cách bắt đầu đối xứng qua điểm giữa, nên các mode đổi dấu tại điểm giữa, tức các mode chẵn, sẽ không tham gia. Một vật duy nhất bị kéo lệch tạo một đỉnh nhọn, nên các mode cao sẽ mang nhiều năng lượng.
 
@@ -53,14 +53,14 @@ Kiểm tra tại vật 3: $\frac13(1 \cdot 1 + (-1)(-1) + 1 \cdot 1)\,y_0 = y_0$
 @fig:chn-middle-start vẽ cách bắt đầu này thành tổng của ba mode, cùng các năng lượng. Phần lớn năng lượng của cách bắt đầu này nằm ở mode cao nhất.
 
 ::: figure fig:chn-middle-start {fig=m2-05-middle-start width=1}
-(a) Cách bắt đầu của @ex:chn-middle: vật 3 bị kéo lệch và các vật khác ở vị trí không. (b) Ba mode 1, 3 và 5 với các biên độ $\frac13 y_0$, $-\frac13 y_0$ và $\frac13 y_0$. Cộng các cột của mỗi vật trong (b) để được (a). (c) Phần năng lượng trong mỗi mode. Các mode chẵn không có năng lượng.
+(a) Cách bắt đầu của @ex:chn-middle: vật 3 bị kéo lệch và các vật khác ở vị trí cân bằng. (b) Ba mode 1, 3 và 5 với các biên độ $\frac13 y_0$, $-\frac13 y_0$ và $\frac13 y_0$. Cộng các cột của mỗi vật trong (b) để được (a). (c) Phần năng lượng trong mỗi mode. Các mode chẵn không có năng lượng.
 :::
 
 ## Năng lượng của mỗi mode
 
 Năng lượng của chuỗi là động năng của các vật cộng với thế năng của các lò xo. Thay @eq:chn-superposition vào cả hai. Theo tính trực giao, mọi tích của hai mode khác nhau có tổng bằng không, như trong @der:cpl-mode-energy, và năng lượng là [một tổng theo các mode]{.idx key="năng lượng!của các mode chuẩn"}:
 $$ E = \sum_{n=1}^{N} E_n, \qquad E_n = \frac{N + 1}{4}\,m\left(\dot q_n^2 + \omega_n^2 q_n^2\right). $$ {#eq:chn-mode-energy}
-Mỗi $E_n$ là năng lượng của một dao động tử, nên nó không đổi. Các vật luôn truyền năng lượng cho nhau, nhưng các mode thì không bao giờ. Với @ex:chn-middle, tổng là $\frac{6}{4}\,m\omega_0^2\,\frac19\,(0.268 + 2 + 3.732)\,y_0^2 = \kappa y_0^2$, năng lượng của hai lò xo ở hai bên vật 3, mỗi lò xo giãn một đoạn $y_0$.
+Mỗi $E_n$ là năng lượng của một dao động tử, nên nó không đổi. Các vật không ngừng truyền năng lượng cho nhau, còn các mode thì không bao giờ. Với @ex:chn-middle, tổng là $\frac{6}{4}\,m\omega_0^2\,\frac19\,(0.268 + 2 + 3.732)\,y_0^2 = \kappa y_0^2$, năng lượng của hai lò xo ở hai bên vật 3, mỗi lò xo giãn một đoạn $y_0$.
 
 ## Một cú gảy
 
@@ -73,7 +73,7 @@ Phần năng lượng trong mỗi mode của 20 mode của một chuỗi 20 vậ
 Một cách bắt đầu trơn, không có góc nhọn, đặt phần lớn năng lượng vào các mode thấp. Góc ở vật 5 cần các sóng ngắn, nên các mode cao cũng có một ít năng lượng. @fig:chn-pluck-motion cho thấy chuyển động sau đó. Góc nhọn tách thành hai góc chạy dọc chuỗi và phản xạ ở hai bức tường. Tổng các năng lượng mode bằng năng lượng ban đầu với sai số $2 \times 10^{-15}$. Chương trình cũng cho mỗi vật chuyển động theo từng bước bằng định luật Newton, và hai chuyển động khớp nhau đến $2 \times 10^{-7}$ trong một chu kì của mode 1.
 
 ::: figure fig:chn-pluck-motion {fig=m2-05-pluck-motion width=1 interactive=chn-pluck}
-Chuỗi 20 vật nặng bị gảy tại vật 5, tại sáu thời điểm từ lúc bắt đầu đến nửa chu kì của mode 1, từ chương trình `chain`. Các đường cong được vẽ qua các vật. Góc nhọn ban đầu tách thành hai góc chạy ra xa nhau. Trên trang web, người đọc kéo bất kì vật nào rồi thả ra, và một biểu đồ cột cho thấy năng lượng của các mode.
+Chuỗi 20 vật nặng bị gảy tại vật 5, tại sáu thời điểm từ lúc bắt đầu đến nửa chu kì của mode 1, từ chương trình `chain`. Các đường cong được vẽ qua các vật. Góc nhọn ban đầu tách thành hai góc chạy ra xa nhau. Trên trang web, bạn kéo một vật bất kì rồi thả ra, và một biểu đồ cột cho thấy năng lượng của các mode.
 :::
 
 ::: check chk:chn-three-start

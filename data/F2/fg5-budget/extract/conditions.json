@@ -1,0 +1,27 @@
+{
+  "source": "Rodriguez Pujol 2005, Fisica de la Tierra 17, 147-163, Table 2 'FG5 budget estimate (Niebauer 1995)' (CC BY 4.0)",
+  "original": "Niebauer, Sasagawa, Faller, Hilt and Klopping 1995, Metrologia 32, 159-180, doi:10.1088/0026-1394/32/3/004 (not open access; not compared with the extract)",
+  "instrument": "FG5 absolute gravimeter (Micro-g Solutions, now Micro-g LaCoste): a corner cube falls in a vacuum chamber and an iodine-stabilized He-Ne laser interferometer with a rubidium clock tracks it",
+  "quantity": "the standard uncertainty of each source of instrumental error of one measurement of g",
+  "unit": "microGal; 1 microGal = 1e-8 m/s^2 = 10 nm/s^2",
+  "columns": {
+    "term": "the error source as Table 2 prints it (misspellings kept)",
+    "description": "what the term is, in plain words (written for this extract, not from the table)",
+    "u_uGal": "the standard uncertainty that Table 2 prints, in microGal (decimal comma typed as a point)",
+    "u_nm_s2": "the same uncertainty in nm/s^2",
+    "comment": "the comment that Table 2 prints, empty where it prints none"
+  },
+  "not_in_the_table": "values of the corrections; Type A or Type B; tides, ocean loading, air pressure, polar motion, the vertical gravity gradient and the scatter of the drops",
+  "total_printed_uGal": "1.1",
+  "total_rss_uGal": "1.1045",
+  "total_linear_sum_uGal": "3.4",
+  "from_the_text": {
+    "nominal_accuracy": "the FG5 reaches a nominal accuracy of 1.1 microGal; the A10 field gravimeter 10 microGal",
+    "speed_of_light": "the finite speed of light is corrected by retarded times, about -11 microGal",
+    "verticality": "the telescope and optics resolve 12 microradian of tilt, equivalent to 0.07 microGal",
+    "clock": "the rubidium clock has a stability of the order of 1e-10; a maser and a caesium calibration differ by the equivalent of 0.4 microGal",
+    "air_pressure": "the correction is A (Po - Pn) with the admittance A between -0.30 and -0.42 microGal/hPa, typically -0.30",
+    "ocean_loading": "ocean tide loading models are good to the 2 to 5 microGal level in Spain"
+  },
+  "rows": 15
+}

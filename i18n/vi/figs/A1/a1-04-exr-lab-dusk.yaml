@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-04-exr-lab-dusk.py in Vietnamese.
+'minutes after sunset': 'số phút sau khi Mặt Trời lặn'
+'floor of the phone, 0.5 lx': 'ngưỡng dưới của điện thoại, 0,5 lx'
+'reads 0': 'đọc 0'
+'A graph on a log scale of a simulated record, not a measurement: the illuminance read by a phone, in lux, against the minutes after sunset in Ho Chi Minh City on 8 March 2027, every 4 minutes. The dots fall from 453 lux at sunset through 223, 97, 37, 14 and 5 to 1 lux at 24 minutes, close to a straight line on the log scale. From 28 to 40 minutes the phone reads 0, drawn as open circles on the bottom line, below the floor of the phone at 0.5 lux.': 'Đồ thị theo thang lôga của một bản ghi mô phỏng, không phải số đo: độ rọi mà một điện thoại đọc được, tính bằng lux, theo số phút sau khi Mặt Trời lặn ở Thành phố Hồ Chí Minh ngày 8 tháng 3 năm 2027, cứ 4 phút một lần. Các chấm giảm từ 453 lux lúc Mặt Trời lặn qua 223, 97, 37, 14 và 5 xuống 1 lux ở phút thứ 24, gần một đường thẳng trên thang lôga. Từ phút 28 đến phút 40 điện thoại đọc 0, vẽ bằng các vòng tròn rỗng trên đường dưới cùng, dưới ngưỡng dưới của điện thoại ở 0,5 lux.'

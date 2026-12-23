@@ -67,102 +67,120 @@
 - id: ground-reaction-force
   term:
     en: ground reaction force
-  home: B1/02-running-and-jumping
+    vi: phản lực của mặt đất
+  home: B1/02-running-and-jumping/01-jmp-standing-jump
   prerequisites: [normal-force, impulse]
 - id: flight-time
   term:
     en: flight time
-  home: B1/02-running-and-jumping
+    vi: thời gian bay
+  home: B1/02-running-and-jumping/01-jmp-standing-jump
   prerequisites: [projectile-motion]
 - id: spring-mass-model
   term:
     en: spring-mass model
-  home: B1/02-running-and-jumping
+    vi: mô hình lò xo khối lượng
+  home: B1/02-running-and-jumping/04-jmp-legs-as-springs
   prerequisites: [spring-constant, simple-harmonic-motion]
 - id: leg-stiffness
   term:
     en: leg stiffness
-  home: B1/02-running-and-jumping
+    vi: độ cứng của chân
+  home: B1/02-running-and-jumping/04-jmp-legs-as-springs
   prerequisites: [spring-mass-model]
 - id: contact-time
   term:
     en: contact time
-  home: B1/03-bounces-and-collisions
+    vi: thời gian tiếp xúc
+  home: B1/03-bounces-and-collisions/02-bnc-where-energy-goes
   prerequisites: [coefficient-of-restitution, impulse]
 - id: centre-of-percussion
   term:
     en: centre of percussion
-  home: B1/03-bounces-and-collisions
+    vi: tâm va chạm
+  home: B1/03-bounces-and-collisions/04-bnc-bats-and-rackets
   prerequisites: [moment-of-inertia, impulse]
 - id: sweet-spot
   term:
     en: sweet spot
-  home: B1/03-bounces-and-collisions
+    vi: điểm ngọt
+  home: B1/03-bounces-and-collisions/04-bnc-bats-and-rackets
   prerequisites: [centre-of-percussion]
 - id: food-energy
   term:
     en: food energy
-  home: B1/04-the-body-as-an-engine
+    vi: năng lượng thức ăn
+  home: B1/04-the-body-as-an-engine/01-bdy-food-energy
   prerequisites: [energy]
 - id: basal-metabolic-rate
   term:
     en: basal metabolic rate
-  home: B1/04-the-body-as-an-engine
+    vi: tốc độ chuyển hoá cơ bản
+  home: B1/04-the-body-as-an-engine/02-bdy-metabolic-rate
   prerequisites: [power, food-energy]
 - id: metabolic-equivalent
   term:
     en: metabolic equivalent
-  home: B1/04-the-body-as-an-engine
+    vi: đương lượng chuyển hoá
+  home: B1/04-the-body-as-an-engine/02-bdy-metabolic-rate
   prerequisites: [basal-metabolic-rate]
 - id: muscle-efficiency
   term:
     en: muscle efficiency
-  home: B1/04-the-body-as-an-engine
+    vi: hiệu suất của cơ
+  home: B1/04-the-body-as-an-engine/03-bdy-efficiency
   prerequisites: [work, food-energy]
 - id: evaporative-cooling
   term:
     en: evaporative cooling
-  home: B1/04-the-body-as-an-engine
+    vi: làm mát bằng bay hơi
+  home: B1/04-the-body-as-an-engine/04-bdy-keeping-warm
   prerequisites: [heat]
 - id: countersteering
   term:
     en: countersteering
-  home: B1/05-bicycles-and-balance
+    vi: đánh lái ngược
+  home: B1/05-bicycles-and-balance/02-bik-turning
   prerequisites: [torque, centripetal-force]
 - id: trail
   term:
     en: trail
-  home: B1/05-bicycles-and-balance
+    vi: khoảng vết
+  home: B1/05-bicycles-and-balance/03-bik-steering-geometry
   prerequisites: [torque]
 - id: self-stability
   term:
     en: self-stability
-  home: B1/05-bicycles-and-balance
+    vi: tự ổn định
+  home: B1/05-bicycles-and-balance/04-bik-self-stability
   prerequisites: [trail, gyroscope]
 - id: rolling-resistance
   term:
     en: rolling resistance
-  home: B1/05-bicycles-and-balance
+    vi: lực cản lăn
+  home: B1/05-bicycles-and-balance/05-bik-power-and-braking
   prerequisites: [normal-force, rolling-without-slipping]
 - id: thermal-diffusivity
   term:
     en: thermal diffusivity
-  home: B1/06-cooking
+    vi: hệ số khuếch tán nhiệt
+  home: B1/06-cooking/02-cok-diffusion
   prerequisites: [heat, heat-capacity]
 - id: diffusion-time
   term:
     en: diffusion time
-  home: B1/06-cooking
+    vi: thời gian khuếch tán
+  home: B1/06-cooking/02-cok-diffusion
   prerequisites: [thermal-diffusivity]
 - id: biot-number
   term:
     en: Biot number
-  home: B1/06-cooking
+  home: B1/06-cooking/04-cok-surface
   prerequisites: [thermal-diffusivity, newtons-law-of-cooling]
 - id: dielectric-heating
   term:
     en: dielectric heating
-  home: B1/06-cooking
+  home: B1/06-cooking/05-cok-microwave
   prerequisites: [electric-dipole, electromagnetic-wave]
 - id: saturation-vapour-pressure
   term:

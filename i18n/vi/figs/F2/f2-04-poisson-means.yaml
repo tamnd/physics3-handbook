@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-04-poisson-means.py in Vietnamese.
+'(a)~mean 1': '(a)~trung bình 1'
+'(b)~mean 4': '(b)~trung bình 4'
+'(c)~mean 20': '(c)~trung bình 20'
+'Three bar charts of probability against the count k. (a) Mean 1: bars for k from 0 to 6, the two tallest equal at k = 0 and 1, near 0.37, then falling fast. (b) Mean 4: bars for k from 0 to 12, highest at 3 and 4 near 0.2, with a longer tail on the right. (c) Mean 20: bars for k from 5 to 35 forming a nearly symmetric hump with its top near 0.09 at 19 and 20, and a dashed bell curve that follows the bars closely.': 'Ba biểu đồ cột của xác suất theo số đếm k. (a) Trung bình 1: các cột với k từ 0 đến 6, hai cột cao nhất bằng nhau tại k = 0 và 1, gần 0,37, rồi giảm nhanh. (b) Trung bình 4: các cột với k từ 0 đến 12, cao nhất tại 3 và 4, gần 0,2, với một đuôi dài hơn ở bên phải. (c) Trung bình 20: các cột với k từ 5 đến 35 tạo thành một gò gần đối xứng có đỉnh gần 0,09 tại 19 và 20, và một đường cong hình chuông nét đứt bám sát các cột.'

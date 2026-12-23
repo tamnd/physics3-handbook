@@ -109,7 +109,7 @@ Ngày 7 tháng 11 năm 1940, chuyển động xoắn của cầu Tacoma Narrows,
 ## Thực hành: cộng hưởng của một chiếc li rượu
 
 ::: exercise exr:rsn-glass-data {level=2 kind=data}
-Bộ dữ liệu `rsn-glass-resonance` cũng có tiếng ngân của một chiếc li thứ hai sau một cú gõ, trong `second.csv`. Giống như phần còn lại của bộ dữ liệu, đây là các số đo mô phỏng, không phải một phép đo. Cú gõ cho phổ có đỉnh ở $\qty{1240}{Hz}$. Bảng dưới đây cho biên độ cứ mỗi $\qty{0.1}{s}$.
+Bộ dữ liệu `rsn-glass-resonance` cũng có tiếng ngân của một chiếc li thứ hai sau một cú gõ, trong `second.csv`. Giống như phần còn lại của bộ dữ liệu, đây là các số đọc mô phỏng, không phải một phép đo. Cú gõ cho phổ có đỉnh ở $\qty{1240}{Hz}$. Bảng dưới đây cho biên độ cứ mỗi $\qty{0.1}{s}$.
 
 | $t$ (s) | 0,0 | 0,1 | 0,2 | 0,3 | 0,4 | 0,5 | 0,6 |
 | --- | --- | --- | --- | --- | --- | --- | --- |

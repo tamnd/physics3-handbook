@@ -1,0 +1,7 @@
+# The labels of figs/F2/f2-08-two-results.py in Vietnamese.
+'$\text{phone pendulum}$': '$\text{con lắc điện thoại}$'
+'$\text{classmate (simulated)}$': '$\text{bạn cùng lớp (mô phỏng)}$'
+'$\text{falling ball (simulated)}$': '$\text{viên bi rơi (mô phỏng)}$'
+'(a)~compatible': '(a)~tương thích'
+'(b)~not compatible': '(b)~không tương thích'
+'Two panels, each with an axis of g in m/s^2 and two dots with horizontal error bars, one above the other. (a) The axis runs from 9.775 to 9.845. The phone pendulum at 9.8085, the upper dot, and the classmate''s pendulum, simulated, at 9.8160, the lower dot; the two bars overlap over most of their length. A note reads zeta = 0.34. (b) The axis runs from 9.645 to 9.845. The phone pendulum at 9.8085, the upper dot, and the falling ball, simulated, at 9.6905, the lower dot; the two bars are far apart. A note reads zeta = -3.39.': 'Hai hình, mỗi hình có một trục của g tính bằng m/s^2 và hai chấm với thanh sai số nằm ngang, chấm này trên chấm kia. (a) Trục chạy từ 9,775 đến 9,845. Con lắc điện thoại ở 9,8085, chấm trên, và con lắc của bạn cùng lớp, mô phỏng, ở 9,8160, chấm dưới; hai thanh chồng lên nhau trên gần hết chiều dài. Một ghi chú đọc zeta = 0,34. (b) Trục chạy từ 9,645 đến 9,845. Con lắc điện thoại ở 9,8085, chấm trên, và viên bi rơi, mô phỏng, ở 9,6905, chấm dưới; hai thanh cách xa nhau. Một ghi chú đọc zeta = -3,39.'

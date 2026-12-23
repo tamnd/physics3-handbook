@@ -1,0 +1,13 @@
+key: kagan2004
+type: article
+authors: [David Kagan, David Atkinson]
+title: The Coefficient of Restitution of Baseballs as a Function of Relative Humidity
+journal: The Physics Teacher
+volume: 42
+number: 6
+pages: 330-333
+year: 2004
+doi: 10.1119/1.1790337
+url: https://physics.csuchico.edu/kagan/professional/papers/COR.pdf
+open: true
+note: States the baseball rule that a ball shot at 85 ft/s at a wall of northern white ash must rebound at 54.6 plus or minus 3.2 percent of its speed, so the coefficient of restitution must be 0.546 plus or minus 0.032; the authors fire balls at about 60 mph at an ash plate and find that the coefficient falls from about 0.55 for dry balls to about 0.50 for balls kept at 100 percent humidity. B1 Chapter 3 uses it for the coefficient of restitution of a baseball.

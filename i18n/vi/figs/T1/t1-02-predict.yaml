@@ -1,0 +1,3 @@
+# The labels of figs/T1/t1-02-predict.py in Vietnamese.
+'$p_\mathrm{gauge}\;(\mathrm{kPa})$': '$p_\text{dư}\;(\mathrm{kPa})$'
+'A graph of the gauge pressure of a tyre in kilopascals, from 0 to 300, against the temperature of its air in degrees Celsius, from minus 20 to 40. One point: 220 kilopascals at 30 degrees. Two dashed upright lines mark minus 5 and 0 degrees, where the reader marks the predicted readings.': 'Một đồ thị của áp suất dư của một lốp xe tính bằng kilôpascal, từ 0 đến 300, theo nhiệt độ của không khí trong lốp tính bằng độ Celsius, từ trừ 20 đến 40. Một điểm: 220 kilôpascal ở 30 độ. Hai đường thẳng đứng nét đứt đánh dấu trừ 5 và 0 độ, nơi người đọc ghi các số chỉ dự đoán.'

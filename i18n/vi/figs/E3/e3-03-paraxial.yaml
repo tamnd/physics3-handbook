@@ -1,0 +1,4 @@
+# The labels of figs/E3/e3-03-paraxial.py in Vietnamese.
+'paraxial': 'cận trục'
+'exact': 'chính xác'
+'A graph for a glass surface. It shows the distance at which a ray parallel to the axis crosses the axis, against the height of the ray. The distance goes from 26 to 30 millimetres, and the height from 0 to 6 millimetres. A dashed horizontal line at 29.2 millimetres is the paraxial result. The exact curve starts on it at zero height and falls below it more and more steeply. It is 0.58 millimetres short at 3 millimetres and 1.67 millimetres short at 5 millimetres.': 'Đồ thị cho mặt cầu thủy tinh. Nó cho khoảng cách tại đó tia song song với trục cắt trục, theo độ cao của tia. Khoảng cách đi từ 26 tới 30 milimét, độ cao từ 0 tới 6 milimét. Đường nằm ngang nét đứt ở 29,2 milimét là kết quả cận trục. Đường cong chính xác bắt đầu trên đường đó ở độ cao bằng không và ngày càng dốc xuống dưới nó. Nó ngắn hơn 0,58 milimét ở 3 milimét và 1,67 milimét ở 5 milimét.'

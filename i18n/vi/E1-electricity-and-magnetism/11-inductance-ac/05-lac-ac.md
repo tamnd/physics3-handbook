@@ -1,14 +1,14 @@
 ---
 title: Mạch điện xoay chiều và tổng trở
 source: content/E1-electricity-and-magnetism/11-inductance-ac/05-lac-ac.md
-source_hash: "4b0462c1"
+source_hash: "5614bd1d"
 translator: agent
 reviewed_by: ""
 ---
 
-Ổ cắm trên tường cho một điện áp đổi chiều qua lại năm mươi lần mỗi giây, và một đài phát thanh phát đi một điện áp đổi chiều một triệu lần mỗi giây. Một điện áp có dạng $V(t) = V_0\cos(\omega t)$ là một [điện áp xoay chiều]{.idx}, và một mạch được nó kích thích là một mạch điện xoay chiều. $V_0$ là biên độ, giá trị lớn nhất của điện áp. Trong mục này, ta tìm dòng điện mà một điện áp như thế đẩy qua một điện trở, một cuộn dây và một tụ điện, lần lượt từng phần một rồi mắc nối tiếp. Sau đó ta tìm sự cộng hưởng của mạch RLC nối tiếp, thứ dùng để dò đài.
+Ổ cắm trên tường cho một điện áp đổi chiều qua lại năm mươi lần mỗi giây, và một đài phát thanh phát đi một điện áp đổi chiều một triệu lần mỗi giây. Một điện áp có dạng $V(t) = V_0\cos(\omega t)$ là một [điện áp xoay chiều]{.idx}, và một mạch được nó kích thích là một mạch điện xoay chiều. $V_0$ là biên độ, giá trị lớn nhất của điện áp. Trong mục này, ta tìm dòng điện mà một điện áp như thế đẩy qua một điện trở, một cuộn dây và một tụ điện, lần lượt từng phần một rồi mắc nối tiếp. Sau đó ta tìm hiện tượng cộng hưởng của mạch RLC nối tiếp, nhờ nó mà máy thu thanh dò được đài.
 
-Một mạch có cuộn dây hoặc tụ điện không đi theo nguồn ngay lập tức. Khi bật nguồn, dòng điện có một phần dao động với tần số của nguồn, và một phần là dao động tự do của @sec:lac-lc, tắt dần theo $e^{-\gamma t}$. Sau vài lần $1/\gamma$, chỉ còn lại phần thứ nhất. Đó là [trạng thái ổn định]{.idx sub="của mạch xoay chiều"}, và trong mục này mọi dòng điện đều là dòng điện ở trạng thái ổn định.
+Một mạch có cuộn dây hoặc tụ điện không đáp ứng theo nguồn ngay lập tức. Khi bật nguồn, dòng điện có một phần dao động với tần số của nguồn, và một phần là dao động tự do của @sec:lac-lc, tắt dần theo $e^{-\gamma t}$. Sau vài lần $1/\gamma$, chỉ còn lại phần thứ nhất. Đó là [trạng thái ổn định]{.idx sub="của mạch xoay chiều"}, và trong mục này mọi dòng điện đều là dòng điện ở trạng thái ổn định.
 
 ## Từng phần một
 
@@ -38,7 +38,7 @@ Cảm kháng $X_L = \omega L$ của một cuộn dây $\qty{10}{mH}$ và dung kh
 
 ## Phasor
 
-Một tín hiệu $A\cos(\omega t + \varphi)$ có hai con số, biên độ $A$ và pha $\varphi$, vì mọi tín hiệu trong một mạch đều có chung tần số của nguồn. Một số phức cũng chứa hai con số. Với $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chương 16),
+Trong một mạch nối tiếp, bạn phải cộng ba điện áp đạt cực đại vào những thời điểm khác nhau, và cộng các hàm cosin lệch pha thì rất lâu. Có một cách ngắn hơn. Mọi tín hiệu trong mạch đều có chung tần số của nguồn, nên một tín hiệu $A\cos(\omega t + \varphi)$ chỉ cần hai con số, biên độ $A$ và pha $\varphi$. Một số phức cũng chứa hai con số. Với $e^{i\theta} = \cos\theta + i\sin\theta$ (math3:N1, Chương 16),
 $$ A\cos(\omega t + \varphi) = \mathrm{Re}\left[A e^{i\varphi}\,e^{i\omega t}\right] . $$ {#eq:lac-phasor}
 Số phức $Ae^{i\varphi}$ là **phasor** của tín hiệu. Vẽ nó thành một mũi tên dài $A$ hợp góc $\varphi$, và cho mũi tên quay với tốc độ góc $\omega$: hình chiếu của nó lên trục thực là tín hiệu, @fig:lac-phasors (a). Ta viết phasor của một dòng điện là $\hat{I}$ và của một điện áp là $\hat{V}$.
 
@@ -52,7 +52,7 @@ Hai quy tắc làm cho phasor trở nên hữu ích. Thứ nhất, các tín hi�
 $$ Z_R = R , \qquad Z_L = i\omega L , \qquad Z_C = \frac{1}{i\omega C} = -\frac{i}{\omega C} . $$ {#eq:lac-impedances}
 Độ lớn của $Z$ là tỉ số các biên độ, $V_0/I_0$, và góc của nó là góc mà điện áp sớm pha hơn dòng điện. Thừa số $i$ của cuộn dây nói rằng điện áp của nó sớm hơn một phần tư chu kì. Thừa số $-i$ của tụ điện nói rằng điện áp của nó trễ hơn một phần tư chu kì.
 
-Các [định luật Kirchhoff]{.idx key="quy tắc Kirchhoff!cho phasor"} đúng cho các phasor, vì chúng đúng tại mỗi thời điểm và các phasor cộng với nhau như các tín hiệu. Vậy các quy tắc của Chương 6 cho điện trở cũng đúng cho tổng trở. Các tổng trở mắc nối tiếp thì cộng lại. Với các tổng trở mắc song song, các nghịch đảo cộng lại.
+Các [quy tắc Kirchhoff]{.idx key="quy tắc Kirchhoff!cho phasor"} đúng cho các phasor, vì chúng đúng tại mỗi thời điểm và các phasor cộng với nhau như các tín hiệu. Vậy các quy tắc của Chương 6 cho điện trở cũng đúng cho tổng trở. Các tổng trở mắc nối tiếp thì cộng lại. Với các tổng trở mắc song song, các nghịch đảo cộng lại.
 
 ## Mạch RLC nối tiếp được kích thích
 
@@ -74,7 +74,7 @@ $$ I_0 = \frac{V_0}{\sqrt{R^2 + \left(\omega L - 1/(\omega C)\right)^2}} . $$ {#
 :::
 
 ::: lean der:lac-driven
-Lean kiểm tra phép suy ra này với $R > 0$ và $\omega \ne 0$. Nó giả thiết rằng số phức $\hat{q}$ thoả mãn $(-\omega^2L + i\omega R + 1/C)\hat{q} = V_0$. Từ đó nó chỉ ra rằng $q = \mathrm{Re}[\hat{q}\,e^{i\omega t}]$ là nghiệm của @eq:lac-driven-ode tại mọi thời điểm, rằng $i\omega\hat{q} = V_0/Z$ với $Z$ của @eq:lac-z-series, rằng $|Z| = \sqrt{R^2 + X^2}$, và $|\hat{I}| = |V_0|/\sqrt{R^2 + X^2}$, như trong @eq:lac-i0. Lean không kiểm tra góc $\varphi$. Lean cũng kiểm tra @der:lac-z-minimum với $R > 0$, $L > 0$ và $C > 0$. Tại mọi $\omega$, nó chỉ ra $|Z| \ge R$, với dấu bằng khi và chỉ khi $X = 0$, và $|V_0|/|Z| \le |V_0|/R$. Với $\omega > 0$, nó chỉ ra rằng $X = 0$ khi và chỉ khi $\omega = 1/\sqrt{LC}$.
+Lean kiểm tra phép suy ra này với $R > 0$ và $\omega \ne 0$. Nó giả thiết rằng số phức $\hat{q}$ thỏa mãn $(-\omega^2L + i\omega R + 1/C)\hat{q} = V_0$. Từ đó nó chỉ ra rằng $q = \mathrm{Re}[\hat{q}\,e^{i\omega t}]$ là nghiệm của @eq:lac-driven-ode tại mọi thời điểm, rằng $i\omega\hat{q} = V_0/Z$ với $Z$ của @eq:lac-z-series, rằng $|Z| = \sqrt{R^2 + X^2}$, và $|\hat{I}| = |V_0|/\sqrt{R^2 + X^2}$, như trong @eq:lac-i0. Lean không kiểm tra góc $\varphi$. Lean cũng kiểm tra @der:lac-z-minimum với $R > 0$, $L > 0$ và $C > 0$. Tại mọi $\omega$, nó chỉ ra $|Z| \ge R$, với dấu bằng khi và chỉ khi $X = 0$, và $|V_0|/|Z| \le |V_0|/R$. Với $\omega > 0$, nó chỉ ra rằng $X = 0$ khi và chỉ khi $\omega = 1/\sqrt{LC}$.
 :::
 
 Dòng điện trễ pha so với nguồn một góc $\varphi$. Ở trên tần số mà tại đó $X = 0$, cuộn dây chiếm ưu thế, $\varphi$ dương, và dòng điện trễ pha. Ở dưới tần số đó, tụ điện chiếm ưu thế, $\varphi$ âm, và dòng điện sớm pha. @fig:lac-z-plane biểu diễn $Z$ thành một mũi tên trong mặt phẳng phức. Khi $\omega$ tăng, đầu mũi tên đi lên dọc theo đường $\mathrm{Re}\,Z = R$.
@@ -95,7 +95,7 @@ $$ |Z| = \sqrt{R^2 + X^2} \ge \sqrt{R^2} = R , $$
 với dấu bằng đúng khi $X = 0$. Vậy @eq:lac-i0 cho $I_0 = V_0/|Z| \le V_0/R$, cũng với dấu bằng đúng khi $X = 0$. Nhân $\omega L = 1/(\omega C)$ với $\omega/L$. Khi đó $\omega^2 = 1/(LC)$, và nghiệm dương duy nhất của nó là $\omega_0 = 1/\sqrt{LC}$.
 :::
 
-Đáp ứng lớn của một hệ được kích thích ở chính tần số của nó gọi là cộng hưởng, và trong một mạch điện, đó là **cộng hưởng điện**. Khi cộng hưởng, điện áp của cuộn dây và của tụ điện triệt tiêu nhau, $Z = R$, dòng điện bằng $V_0/R$, và nó cùng pha với nguồn. Khi đó điện áp của tụ điện có biên độ
+Hãy đẩy một em bé ngồi xích đu đúng nhịp của xích đu: những cú đẩy nhẹ dần dần tạo ra dao động lớn. Đáp ứng lớn của một hệ được kích thích ở chính tần số của nó gọi là cộng hưởng, và trong một mạch điện, đó là **cộng hưởng điện**. Khi cộng hưởng, điện áp của cuộn dây và của tụ điện triệt tiêu nhau, $Z = R$, dòng điện bằng $V_0/R$, và nó cùng pha với nguồn. Khi đó điện áp của tụ điện có biên độ
 $$ V_{C} = \frac{I_0}{\omega_0C} = \frac{V_0}{R}\,\omega_0L = QV_0 , $$ {#eq:lac-vc-res}
 với $Q = \omega_0L/R$ từ @eq:lac-q. Một mạch có $Q = 100$ có điện áp trên tụ điện gấp một trăm lần điện áp của nguồn.
 

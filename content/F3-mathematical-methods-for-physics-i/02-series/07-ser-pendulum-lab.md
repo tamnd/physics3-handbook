@@ -11,7 +11,7 @@ The set-up. A thread hangs from a fixed point, held between two coins or in a cl
 ::: lab lab:ser-big-swing (A big swing) {kind=home kit=phone}
 *Goal.* Measure the period of a pendulum at five amplitudes from $10^\circ$ to $80^\circ$, each to about 0.1 percent. Compare the periods with the series @eq:ser-period-series and with the exact period, and find $g$ from the small amplitudes.
 
-*Kit.* A heavy nut or a fishing weight of 20 to \qty{50}{g}. Strong thread or fishing line that does not stretch, about \qty{1}{m}. Two coins and tape, or a clothes peg, to make a fixed pivot. A protractor, a tape measure, and a phone that films in slow motion at 240 frames per second, on a stand or leaned against a book. A phone without slow motion can use the acoustic stopwatch of phyphox [@staacks2018] instead: tap a pencil on the table as the nut passes the lowest point, once to start and once to stop. Your reaction then limits the time to about \qty{0.05}{s}, so time ten periods instead of three.
+*Kit.* A heavy nut or a fishing weight of 20 to \qty{50}{g}. Strong thread or fishing line that does not stretch, about \qty{1}{m}. Two coins and tape, or a clothes peg, to make a fixed pivot. A protractor, a tape measure, and a phone that films in slow motion at 240 frames per second, on a stand or leaned against a book. A phone without slow motion can use the acoustic stopwatch of phyphox [@staacks2018] instead. Tap a pencil on the table as the nut passes the lowest point, once to start and once to stop. Your reaction then limits the time to about \qty{0.05}{s}, so time ten periods instead of three.
 
 *Steps.*
 
@@ -23,7 +23,7 @@ The set-up. A thread hangs from a fixed point, held between two coins or in a cl
 6. In each video, step frame by frame. Note the frame at which the nut passes the lowest point, moving to the right, on the first swing. Then note the same frame three periods later. The time for three periods is the number of frames between them divided by 240.
 7. For each amplitude, compute the mean of the five times, the period $T$ as the mean divided by 3, and the standard uncertainty of $T$ as the standard deviation of the times divided by $3\sqrt{5}$.
 
-Only three periods are timed, because air drag makes the amplitude fall: the period belongs to an amplitude a little below the release angle, and the fall is larger for a long run. Time the passes through the lowest point, not the turning points: the nut moves fastest there, so the frame is sharp.
+Only three periods are timed, because air drag makes the amplitude fall. The period belongs to an amplitude a little below the release angle, and the longer the run, the larger the fall. Time the passes through the lowest point, not the turning points: the nut moves fastest there, so the frame is sharp.
 
 ::: safety
 At $80^\circ$ the nut passes the lowest point at almost \qty{4}{m/s}. Clear the space of the swing, and keep faces, windows, screens and glass out of its plane. Check the knot and the pivot before each large swing. Release the nut, do not throw it, and stand to the side of its path.

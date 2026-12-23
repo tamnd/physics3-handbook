@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/Q1-modern-physics/02-light-and-fast-particles/summary.md
-source_hash: "f6a50963"
+source_hash: "06cb555c"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,6 +11,8 @@ reviewed_by: ""
 - Động lượng và năng lượng ở tốc độ cao. Với hệ số Lorentz $\gamma = 1/\sqrt{1 - v^2/c^2}$, động lượng là $\gamma mv$, năng lượng $E = \gamma mc^2$, năng lượng nghỉ $mc^2$ và động năng $(\gamma - 1)mc^2$, với $m$ như nhau ở mọi tốc độ (@sec:fst-momentum-energy). Chúng tiên đoán thời gian của Bertozzi đến $\qty{0.03e-8}{s}$ ở bốn trong năm lần chạy. Chuỗi Taylor $K = \frac{1}{2}mv^2 + \frac{3}{8}mv^4/c^2 + \cdots$ cho lại Newton ở tốc độ thấp. Cái hộp của Einstein cho thấy năng lượng $E$ có khối lượng $E/c^2$; Mặt Trời mất $\qty{4.26e9}{kg}$ mỗi giây.
 - Hệ thức giữa năng lượng và động lượng. $E^2 = (pc)^2 + (mc^2)^2$ với một vật tự do, một tam giác vuông với hai cạnh $pc$ và $mc^2$, và $v/c = pc/E$ (@sec:fst-energy-momentum). Với $m = 0$, $E = pc$ và $v = c$: một hạt không có khối lượng, như ánh sáng. Khi $E \gg mc^2$, $1 - v/c \approx \frac{1}{2}(mc^2/E)^2$; electron $\qty{15}{MeV}$ chậm hơn ánh sáng 0,054 phần trăm, và năng lượng thêm của nó đi vào $\gamma$, không vào tốc độ.
 - Đơn vị và thang. $\qty{1}{MeV}/c = \qty{5.344e-22}{kg.m/s}$ và $\qty{1}{MeV}/c^2 = \qty{1.783e-30}{kg}$; $m_\mathrm{e}c^2 = \qty{0.511}{MeV}$, $m_\mathrm{p}c^2 = \qty{938.272}{MeV}$, và $\qty{1}{u} = \qty{931.494}{MeV}/c^2$ (@sec:fst-units). Sai số của $\frac{1}{2}mv^2$ khoảng $\frac{3}{2}K/(mc^2)$, bằng 1 phần trăm ở $K = 0{,}0067\,mc^2$: $\qty{3.4}{keV}$ với một electron và $\qty{6.3}{MeV}$ với một proton.
+- Thí nghiệm dữ liệu. Từ một thời gian bay suy ra $\beta = L/(ct)$ và $\gamma - 1$, với $\sigma_\gamma = \gamma^3\beta^2\sigma_t/t$ khi đại lượng này nhỏ (@sec:fst-bertozzi-lab). Một phép khớp có trọng số $\gamma - 1 = sK$ qua gốc toạ độ cho bốn lần chạy có $\beta < 1$, với $\sigma_t = \qty{0.05e-8}{s}$ giả định, cho $m_\mathrm{e}c^2 = 1/s = \qty{0.589(44)}{MeV}$, lớn hơn $\qty{0.511}{MeV}$ 1,8 độ bất định chuẩn, với $\chi^2 = 5{,}7$ cho 3 bậc tự do. Hai lần chạy chậm nhất mang 91 phần trăm trọng số. Một sai số 1 phần trăm của quãng đường, chung cho mọi lần chạy, dịch kết quả nhiều hơn các thời gian. Quy tắc $2K/\beta^2$ của Newton cho mỗi lần chạy một khối lượng khác nhau.
+- Những quan niệm sai. Khối lượng $m$ không tăng theo tốc độ; $\gamma m$ không phải là một khối lượng trong $F = ma$ (@sec:fst-misconceptions). Một lực không đổi cho $p = Ft$ không giới hạn, nhưng $v < c$ ở mọi lúc. Ánh sáng có động lượng $E/c$ mà không có khối lượng. Một vật chuyển động có $E = \gamma mc^2$, không phải $mc^2$. Sai số của $\frac{1}{2}mv^2$ là 1 phần trăm ở $0{,}115c$, vài kilôelectronvôn với một electron. Photon ở mọi năng lượng chuyển động với tốc độ $c$ trong chân không: một photon $\qty{31}{GeV}$ đã đi khoảng 7 tỉ năm đến trong vòng $\qty{0.83}{s}$ so với các photon năng lượng thấp.
 
 ## Kí hiệu
 
@@ -29,3 +31,7 @@ reviewed_by: ""
 | $M$ | khối lượng của cái hộp của Einstein | @sec:fst-momentum-energy |
 | $\Delta x$ | độ dịch của cái hộp của Einstein | @sec:fst-momentum-energy |
 | $\mathrm{u}$ | đơn vị khối lượng nguyên tử | @sec:fst-units |
+| $\sigma_t$ | độ bất định chuẩn của một thời gian bay | @sec:fst-bertozzi-lab |
+| $\sigma_\gamma$ | độ bất định chuẩn của hệ số Lorentz | @sec:fst-bertozzi-lab |
+| $s$ | hệ số góc của phép khớp $\gamma - 1$ theo $K$ | @sec:fst-bertozzi-lab |
+| $\chi^2$ | tổng có trọng số của bình phương các phần dư của một phép khớp | @sec:fst-bertozzi-lab |

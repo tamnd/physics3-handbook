@@ -18,6 +18,12 @@ hyperfine transition frequency of caesium-133: tần số chuyển tiếp siêu 
 voltage across the coil of a Kibble balance: hiệu điện thế giữa hai đầu cuộn dây của cân Kibble
 speed of the coil of a Kibble balance: tốc độ của cuộn dây của cân Kibble
 magnetic flux density: cảm ứng từ
+sampling rate: tần số lấy mẫu
+sampling interval: chu kì lấy mẫu
+amplitude of the acceleration of a swing: biên độ gia tốc của dao động
+angular frequency of a swing: tần số góc của dao động
+RMS noise of an accelerometer: giá trị hiệu dụng của nhiễu cảm biến gia tốc
+half-width of a peak time set by the noise: nửa độ rộng của thời điểm đỉnh do nhiễu
 
 # M1 Mechanics
 
@@ -102,7 +108,7 @@ force of a hinge on a body: lực của bản lề lên một vật
 place of a person along a ladder, as a fraction of its length from the foot: vị trí của người trên thang, tính theo phần chiều dài của thang từ chân thang
 width of the base of a box: chiều rộng của đáy hộp
 number of books at the top of a stack: số cuốn sách ở đỉnh một chồng sách
-angle at the field point in the shell theorem: góc tại điểm xét trường trong định lý vỏ cầu
+angle at the field point in the shell theorem: góc tại điểm xét trường trong định lí vỏ cầu
 torsion constant of a wire: hằng số xoắn của sợi dây
 length of the rod of a torsion balance or of a pendulum: chiều dài của thanh cân xoắn hoặc của con lắc
 semi-major axis of an orbit: bán trục lớn của quỹ đạo
@@ -440,6 +446,34 @@ downward part of the magnetic field of the Earth: phần hướng xuống của 
 dip angle of the magnetic field of the Earth: góc từ khuynh của từ trường Trái Đất
 sensitivity of a Hall sensor: độ nhạy của một cảm biến Hall
 
+# E3 Optics, chapter 1, What light is
+
+'angle of the Sun''s disc': góc nhìn đĩa Mặt Trời
+height of an object: chiều cao của vật
+height of an image: chiều cao của ảnh
+distance of an object from a pinhole: khoảng cách từ vật tới lỗ kim
+distance of a screen from a pinhole: khoảng cách từ màn tới lỗ kim
+width of a hole or a slit: độ rộng của lỗ hoặc khe
+blur of a pinhole image: độ nhòe của ảnh qua lỗ kim
+number of teeth of a wheel: số răng của bánh xe
+rate of a toothed wheel: tốc độ quay của bánh răng
+distance to the far mirror: khoảng cách tới gương ở xa
+angular speed of a turning mirror: tốc độ góc của gương quay
+frequency of light: tần số của ánh sáng
+irradiance: độ rọi năng lượng
+amplitude of the electric field of a light wave: biên độ điện trường của sóng ánh sáng
+refractive index: chiết suất
+speed of light in a material: tốc độ ánh sáng trong một chất
+optical path length: quang lộ
+luminous efficacy: hiệu suất phát sáng
+luminous efficacy of green light of 540 THz: hiệu suất phát sáng của ánh sáng xanh lục 540 THz
+luminous efficiency function: hàm hiệu suất sáng
+luminous flux: quang thông
+background illuminance: độ rọi nền
+luminous intensity: cường độ sáng
+distance of the effective source point behind the glass of a lamp: khoảng cách từ điểm nguồn hiệu dụng tới kính của đèn
+inverse square root of an illuminance: nghịch đảo căn bậc hai của độ rọi
+
 # A1 Astronomy
 
 altitude of a point on the sky: độ cao của một điểm trên bầu trời
@@ -477,6 +511,108 @@ horizontal parallax of the Moon: thị sai chân trời của Mặt Trăng
 horizontal parallax of the Sun: thị sai chân trời của Mặt Trời
 range of the tide from the Moon: biên độ thủy triều do Mặt Trăng
 range of the tide from the Sun: biên độ thủy triều do Mặt Trời
+sidereal period of a planet: chu kì thiên văn của một hành tinh
+synodic period of a planet: chu kì giao hội của một hành tinh
+radius or semi-major axis of an orbit: bán kính hoặc bán trục lớn của một quỹ đạo
+radius of the orbit of the Earth: bán kính quỹ đạo của Trái Đất
+greatest elongation of an inner planet: ly giác cực đại của một hành tinh trong
+angle at the Sun between the Earth and an outer planet: góc tại Mặt Trời giữa Trái Đất và một hành tinh ngoài
+time from opposition to quadrature: thời gian từ xung đối đến vị trí vuông góc
+difference of the ecliptic longitudes of a planet and the Sun: hiệu hoàng kinh của một hành tinh và Mặt Trời
+perihelion distance: khoảng cách cận nhật
+aphelion distance: khoảng cách viễn nhật
+solar parallax: thị sai Mặt Trời
+distance between two observers across the line of sight: khoảng cách giữa hai người quan sát theo phương vuông góc với đường ngắm
+shift of Venus on the face of the Sun: độ dịch của Sao Kim trên đĩa Mặt Trời
+# A1 chapter 4, sections 03 and 04 (part B)
+diameter of the aperture: đường kính của khẩu độ
+magnitude of a star: cấp sao của một ngôi sao
+focal length of the objective: tiêu cự của vật kính
+focal length of the eyepiece: tiêu cự của thị kính
+magnification of a telescope: độ phóng đại của kính thiên văn
+width of a slit: bề rộng của khe
+angle of a star from the axis of the telescope: góc của một ngôi sao so với trục của kính thiên văn
+variable of the Airy pattern, pi D sin(theta)/lambda: biến của ảnh nhiễu xạ Airy, pi D sin(theta)/lambda
+angle in units of lambda/D, D sin(theta)/lambda: góc tính theo đơn vị lambda/D, D sin(theta)/lambda
+Bessel function of order one: hàm Bessel bậc một
+intensity in the image of a star: cường độ trong ảnh của một ngôi sao
+intensity at the centre of the image of a star: cường độ tại tâm ảnh của một ngôi sao
+Rayleigh limit: giới hạn Rayleigh
+width of the image of a star in seeing: bề rộng ảnh của một ngôi sao do độ nhòe khí quyển
+Fried parameter: tham số Fried
+baseline of an interferometer: đường đáy của giao thoa kế
+# A1 chapter 4, lab (part D)
+airmass: khối khí quyển
+angle from the zenith: góc tính từ thiên đỉnh
+dimming by the air per airmass, in magnitudes: độ mờ đi do không khí trên một khối khí quyển, tính bằng cấp sao
+magnitude in the band V above the air: cấp sao trong dải V phía trên không khí
+illuminance: độ rọi
+
+# A1 chapter 4, index and sections 01 and 02 (part A)
+
+flux, the power on a unit area: thông lượng bức xạ, công suất trên một đơn vị diện tích
+luminosity: độ trưng
+distance from a point source: khoảng cách tới một nguồn điểm
+apparent magnitude in the band X: cấp sao biểu kiến trong dải X
+apparent magnitude of the first star in the band X: cấp sao biểu kiến của ngôi sao thứ nhất trong dải X
+apparent magnitude of the second star in the band X: cấp sao biểu kiến của ngôi sao thứ hai trong dải X
+apparent magnitude in the band V: cấp sao biểu kiến trong dải V
+apparent magnitude of the first star in the band V: cấp sao biểu kiến của ngôi sao thứ nhất trong dải V
+apparent magnitude of the second star in the band V: cấp sao biểu kiến của ngôi sao thứ hai trong dải V
+apparent magnitude in the band B: cấp sao biểu kiến trong dải B
+number of stars: số ngôi sao
+half angle of a cone of light: nửa góc ở đỉnh của một nón ánh sáng
+length of a source of light: chiều dài của một nguồn sáng
+# A1 chapter 4, section 05 (part C)
+mass of the air above a unit area: khối lượng không khí phía trên một đơn vị diện tích
+mass attenuation coefficient: hệ số suy giảm khối lượng
+# A1 chapter 5, sections 03 and 04 (part B)
+energy of the level n of hydrogen: năng lượng của mức n của hiđrô
+number of a level of hydrogen: số thứ tự của một mức của hiđrô
+mass fraction of hydrogen: tỉ lệ khối lượng của hiđrô
+mass fraction of helium: tỉ lệ khối lượng của heli
+mass fraction of the elements heavier than helium: tỉ lệ khối lượng của các nguyên tố nặng hơn heli
+# A1 chapter 5, sections 01 and 02 (part A)
+order of a grating spectrum: bậc của phổ cách tử
+number of lit lines of a grating: số vạch được chiếu sáng của cách tử
+resolving power of a grating: năng suất phân giải của cách tử
+difference of phase between the waves from neighbouring lines of a grating: độ lệch pha giữa các sóng từ hai vạch kề nhau của cách tử
+angle of a diffracted beam from the straight beam: góc của một chùm nhiễu xạ so với chùm đi thẳng
+focal length of the camera of a spectrograph: tiêu cự của buồng ảnh của máy chụp phổ
+Planck constant: hằng số Planck
+number hc/(lambda k_B T): số hc/(lambda k_B T)
+'function x^5/(e^x - 1) of the derivation of Wien''s law': hàm x^5/(e^x - 1) trong cách suy ra định luật Wien
+power that each square metre of a black body sends out: công suất mà mỗi mét vuông của vật đen phát ra
+Stefan-Boltzmann constant: hằng số Stefan-Boltzmann
+Wien displacement constant: hằng số dịch chuyển Wien
+spectral radiance, the power per unit area, unit wavelength and unit solid angle: độ chói phổ, công suất trên một đơn vị diện tích, một đơn vị bước sóng và một đơn vị góc khối
+wavelength of the peak of a black-body spectrum: bước sóng tại đỉnh của phổ vật đen
+smallest difference of wavelength that a grating separates: hiệu bước sóng nhỏ nhất mà cách tử tách được
+angle that the Sun spans: góc mà Mặt Trời chắn
+# A1 chapter 5, index and sections 05 and 07 (part C)
+wavelength of a line at rest: bước sóng của một vạch khi đứng yên
+redshift: dịch chuyển đỏ
+period of the light that a star sends out: chu kì của ánh sáng mà một ngôi sao phát ra
+period of a turn or of an orbit: chu kì quay hoặc chu kì của một quỹ đạo
+radius of the Sun: bán kính của Mặt Trời
+# A1 chapter 5, section 06 (part D)
+wavelength for each pixel of a calibration: bước sóng ứng với mỗi điểm ảnh của một phép hiệu chuẩn
+# A1 chapter 6, sections 05 and 07 (part C)
+absolute magnitude in the band X: cấp sao tuyệt đối trong dải X
+absolute magnitude in the band V: cấp sao tuyệt đối trong dải V
+absolute magnitude of the Sun in the band X: cấp sao tuyệt đối của Mặt Trời trong dải X
+absolute magnitude of the Sun in the band V: cấp sao tuyệt đối của Mặt Trời trong dải V
+luminosity in the band X: độ trưng trong dải X
+luminosity in the band V: độ trưng trong dải V
+luminosity of the Sun in the band X: độ trưng của Mặt Trời trong dải X
+luminosity of the Sun in the band V: độ trưng của Mặt Trời trong dải V
+flux in the band X: thông lượng trong dải X
+flux in the band X at 10 parsecs: thông lượng trong dải X ở 10 parsec
+zero point of the band V: điểm không của dải V
+flux in the band V: thông lượng trong dải V
+dimming by dust in the band X, in magnitudes: độ suy giảm do bụi trong dải X, tính bằng cấp sao
+dimming by dust in the band V, in magnitudes: độ suy giảm do bụi trong dải V, tính bằng cấp sao
+standard error of the parallax: sai số chuẩn của thị sai
 
 # B1 Physics of Everyday Things
 
@@ -487,6 +623,21 @@ unit vector along the spin axis: vectơ đơn vị dọc theo trục quay
 unit vector along the velocity: vectơ đơn vị dọc theo vận tốc
 spin parameter: tham số quay
 slope of a dimensionless law: hệ số tỉ lệ không thứ nguyên
+step length of a run: bước chạy
+step frequency of a run: tần số bước chạy
+contact length of a step: độ dài tiếp xúc của một bước
+rest length of the leg: chiều dài nghỉ của chân
+length of the leg: chiều dài của chân
+weight of the runner: trọng lượng của người chạy
+amplitude of the motion on the leg: biên độ của chuyển động trên chân
+leg stiffness of a runner: độ cứng của chân người chạy
+vertical stiffness of a runner: độ cứng thẳng đứng của người chạy
+work of one kilogram of jump muscle: công của một kilôgam cơ nhảy
+fraction of the body mass in the jump muscles: phần khối lượng cơ thể ở các cơ nhảy
+half angle of an arched body: nửa góc của một cơ thể uốn cong
+gap from the top of the arc to the centre of mass: khoảng từ đỉnh cung tới khối tâm
+reading of the phone along y: số đọc của điện thoại theo trục y
+still reading of the phone: số đọc đứng yên của điện thoại
 
 # Q1 Modern Physics
 frequency of light or of a mode: tần số của ánh sáng hoặc của một mode
@@ -538,3 +689,151 @@ position of a line on a photo, in pixels: vị trí của một vạch trên ả
 centre of a calibration, in pixels: tâm của phép hiệu chuẩn, tính bằng điểm ảnh
 coefficient of a calibration: hệ số của phép hiệu chuẩn
 standard deviation of the residuals of a fit: độ lệch chuẩn của các phần dư của phép khớp
+
+# T1 Thermal Physics (the other names of T1 are the names above)
+
+thermodynamic temperature: nhiệt độ nhiệt động lực học
+Celsius temperature: nhiệt độ Celsius
+pressure: áp suất
+heat: nhiệt lượng
+internal energy: nội năng
+thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
+resistance of a sensor: điện trở của một cảm biến
+first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin
+second coefficient of the curve of a platinum sensor: hệ số thứ hai của đường cong của cảm biến platin
+# A1 chapter 6, section 06 (part D)
+pixels from the hill to the tower in the photo from A: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ A
+pixels from the hill to the tower in the photo from B: số điểm ảnh từ ngọn đồi đến tháp trong ảnh chụp từ B
+angular scale of a camera, the angle of one pixel: thang góc của máy ảnh, góc của một điểm ảnh
+pixels spanned by an object of known size: số điểm ảnh mà một vật có kích thước đã biết chiếm
+length of an object of known size: chiều dài của một vật có kích thước đã biết
+distance of an object of known size: khoảng cách đến một vật có kích thước đã biết
+distance of the far hill: khoảng cách đến ngọn đồi xa
+distance without the correction for the hill: khoảng cách chưa hiệu chỉnh cho ngọn đồi
+distance read from a map: khoảng cách đọc trên bản đồ
+width of a photo in pixels: chiều rộng của ảnh tính bằng điểm ảnh
+field of view across the width of a photo: trường nhìn theo chiều rộng của ảnh
+angle of a baseline from square on: góc lệch của đường đáy so với phương vuông góc
+angle of a direction from the axis of a camera: góc của một hướng so với trục của máy ảnh
+# A1 chapter 6, sections 03 and 04 (part B)
+proper motion: chuyển động riêng
+tangential velocity: vận tốc tiếp tuyến
+radial velocity: vận tốc xuyên tâm
+space velocity: vận tốc không gian
+angle between the velocity of a star and the line of sight: góc giữa vận tốc của một ngôi sao và đường ngắm
+uncertainty of a parallax: độ bất định của một thị sai
+true parallax of a star: thị sai thật của một ngôi sao
+mean parallax of a sample of stars: thị sai trung bình của một mẫu sao
+parallax zero point: điểm không của thị sai
+standard deviation of a set of parallaxes: độ lệch chuẩn của một tập thị sai
+magnitude in the band G of Gaia: cấp sao trong dải G của Gaia
+number of stars or of photons: số ngôi sao hoặc số photon
+relative error of a parallax: sai số tương đối của một thị sai
+relative error of one measured parallax: sai số tương đối của một thị sai đo được
+closest distance of a star to the Sun: khoảng cách gần nhất của một ngôi sao đến Mặt Trời
+# A1 chapter 6, sections 01 and 02 and index (part A)
+
+parallax of a star: thị sai của một ngôi sao
+distance to a star: khoảng cách tới một ngôi sao
+baseline of a parallax: đường đáy của thị sai
+constant of aberration: hằng số quang sai
+ecliptic latitude: vĩ độ hoàng đạo
+coefficient of restitution of a bounce: hệ số phục hồi của một lần nảy
+standard uncertainty of the coefficient of restitution: độ bất định chuẩn của hệ số phục hồi
+standard uncertainty of the drop height: độ bất định chuẩn của độ cao thả
+standard uncertainty of the bounce height: độ bất định chuẩn của độ cao nảy
+drop height of a ball: độ cao thả của quả bóng
+bounce height of a ball: độ cao nảy của quả bóng
+terminal speed of a ball: tốc độ giới hạn của quả bóng
+speed of a ball at the end of a bounce: tốc độ của quả bóng ở cuối lần nảy
+squash of a ball: độ nén của quả bóng
+largest squash of a ball: độ nén lớn nhất của quả bóng
+stiffness of the spring of a model ball: độ cứng của lò xo trong mô hình quả bóng
+constant of the damper of a model ball: hằng số của bộ giảm chấn trong mô hình quả bóng
+damping rate of a model ball: tốc độ tắt dần của mô hình quả bóng
+constant of the Hertz law: hằng số của định luật Hertz
+heat made in a ball: nhiệt sinh ra trong quả bóng
+temperature of a ball: nhiệt độ của quả bóng
+specific heat capacity of a ball: nhiệt dung riêng của quả bóng
+rim speed of a spinning ball: tốc độ mép của quả bóng đang quay
+slip speed of the bottom of a ball: tốc độ trượt của đáy quả bóng
+coefficient of friction of a bounce: hệ số ma sát của một lần nảy
+ratio of the moment of inertia of a ball to mR^2: tỉ số giữa mômen quán tính của quả bóng và mR^2
+impulse on a bat: xung lượng lên cây gậy
+friction impulse of the floor: xung lượng ma sát của sàn
+normal impulse of the floor: xung lượng pháp tuyến của sàn
+impulse at the hand: xung lượng tại bàn tay
+length of a bat: chiều dài của cây gậy
+distance of the hit from the hand: khoảng cách từ điểm đánh tới bàn tay
+distance of the centre of mass of a bat from the hand: khoảng cách từ khối tâm của cây gậy tới bàn tay
+distance of the hit from the centre of mass of a bat: khoảng cách từ điểm đánh tới khối tâm của cây gậy
+distance of the centre of percussion from the hand: khoảng cách từ tâm va chạm tới bàn tay
+moment of inertia of a bat about the hand: mômen quán tính của cây gậy quanh bàn tay
+effective mass of a bat at the hit: khối lượng hiệu dụng của cây gậy tại điểm đánh
+mass ratio of two stacked balls: tỉ số khối lượng của hai quả bóng chồng lên nhau
+rise of the top ball of a stack: độ cao nảy lên của quả bóng trên cùng của chồng bóng
+speed of the top ball of a stack: tốc độ của quả bóng trên cùng của chồng bóng
+time between two clicks of a bounce: thời gian giữa hai tiếng cạch của các lần nảy
+coefficient of restitution of the first bounce: hệ số phục hồi của lần nảy đầu tiên
+
+# A1 chapter 7, sections 01 to 03 (part A)
+
+solar constant: hằng số mặt trời
+effective temperature of a star: nhiệt độ hiệu dụng của ngôi sao
+ratio of lead-206 to lead-204: tỉ số chì-206 trên chì-204
+ratio of lead-207 to lead-204: tỉ số chì-207 trên chì-204
+ratio of uranium-238 to lead-204 today: tỉ số urani-238 trên chì-204 ngày nay
+ratio of uranium-238 to uranium-235 today: tỉ số urani-238 trên urani-235 ngày nay
+decay constant of uranium-238: hằng số phóng xạ của urani-238
+decay constant of uranium-235: hằng số phóng xạ của urani-235
+Kelvin-Helmholtz time: thời gian Kelvin-Helmholtz
+
+# A1 chapter 7, sections 04 and 05 (part B)
+
+pressure of a gas in a star: áp suất của khí trong ngôi sao
+mean mass of a particle of a gas: khối lượng trung bình của một hạt khí
+number of steps of a random walk: số bước của bước ngẫu nhiên
+flux of neutrinos, the number through a unit area each second: thông lượng neutrino, số hạt qua một đơn vị diện tích mỗi giây
+energy factor of nutrient i, the food energy of each gram: hệ số năng lượng của chất dinh dưỡng i, năng lượng thực phẩm của mỗi gam
+age of a person: tuổi của một người
+constant for the sex in the formula of the basal rate: hằng số theo giới tính trong công thức của mức chuyển hoá cơ bản
+MET value of an activity: giá trị MET của một hoạt động
+muscle efficiency: hiệu suất của cơ
+Froude number of a walk: số Froude của một bước đi
+temperature, a mean of the skin and the walls: nhiệt độ, trung bình của da và tường
+temperature of the skin: nhiệt độ của da
+temperature of the air: nhiệt độ của không khí
+temperature of the walls: nhiệt độ của tường
+wind chill: chỉ số gió lạnh
+convective heat transfer coefficient: hệ số truyền nhiệt đối lưu
+radiative heat transfer coefficient: hệ số truyền nhiệt bức xạ
+emissivity of the skin: độ phát xạ của da
+latent heat of evaporation of water: nhiệt hoá hơi riêng của nước
+thermal resistance of the clothes: nhiệt trở của quần áo
+air temperature in degrees Celsius, as a pure number: nhiệt độ không khí theo độ C, dưới dạng một số thuần
+wind speed at 10 m in kilometres per hour, as a pure number: tốc độ gió ở độ cao 10 m theo kilômét trên giờ, dưới dạng một số thuần
+pressure of the blood: áp suất của máu
+volume flow rate, the cardiac output: lưu lượng thể tích, cung lượng tim
+respiratory quotient: thương số hô hấp
+energy set free by each litre of oxygen: năng lượng giải phóng bởi mỗi lít oxi
+lean angle of a bicycle: góc nghiêng của xe đạp
+distance of the centre of mass from the contact line: khoảng cách từ khối tâm đến đường tiếp xúc
+time constant of the fall of a still bicycle: hằng số thời gian của sự đổ của xe đạp đứng yên
+lean at the start of a fall: góc nghiêng lúc bắt đầu đổ
+lean at the end of a fall: góc nghiêng lúc kết thúc đổ
+time to fall from one lean to another: thời gian đổ từ một góc nghiêng đến góc nghiêng khác
+steer angle of the front wheel: góc lái của bánh trước
+wheelbase: chiều dài cơ sở
+radius of a turn: bán kính của một khúc cua
+vertical force of the ground on the two wheels: lực thẳng đứng của mặt đất lên hai bánh xe
+friction force of the ground across the wheels: lực ma sát của mặt đất theo phương ngang bánh xe
+smallest radius of a turn at a speed: bán kính nhỏ nhất của khúc cua ở một tốc độ
+head angle of a bicycle: góc cổ lái của xe đạp
+fork offset: độ lệch phuộc
+radius of the front wheel with its tyre: bán kính của bánh trước cùng lốp
+trail of a bicycle: khoảng vết của xe đạp
+normal trail of a bicycle: khoảng vết pháp tuyến của xe đạp
+vertical force of the ground on the front wheel: lực thẳng đứng của mặt đất lên bánh trước
+friction force of the ground on the front wheel: lực ma sát của mặt đất lên bánh trước
+torque about the steering axis: mômen lực quanh trục lái
+coefficient of static friction: hệ số ma sát nghỉ

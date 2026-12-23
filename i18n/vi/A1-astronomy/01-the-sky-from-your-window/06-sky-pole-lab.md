@@ -1,12 +1,12 @@
 ---
 title: "Thí nghiệm: vĩ độ của bạn từ thiên cực"
 source: content/A1-astronomy/01-the-sky-from-your-window/06-sky-pole-lab.md
-source_hash: "ee9a4bed"
+source_hash: "d94881c0"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-@eq:sky-pole-altitude nói rằng độ cao của thiên cực bằng vĩ độ của bạn. Trong thí nghiệm này, bạn kiểm tra điều đó bằng một điện thoại và một ống giấy. Bạn đọc ở bán cầu bắc đo độ cao của Polaris; bạn đọc ở xa về phía nam tìm thiên cực từ chòm Nam Thập Tự. Ở Việt Nam, thiên cực ở thấp, từ khoảng $\qty{9}{°}$ ở Cà Mau đến $\qty{23}{°}$ ở Hà Giang, và thiên cực nam nằm dưới đường chân trời, nên cách tìm thiên cực bằng chòm Nam Thập Tự không dùng được ở đó. Vì vậy ở Việt Nam ta dùng phương án phía bắc, với một tầm nhìn thoáng về phía bắc.
+Bạn có thể tự kiểm tra kết quả chính của chương này không? @eq:sky-pole-altitude nói rằng độ cao của thiên cực bằng vĩ độ của bạn. Trong thí nghiệm này, bạn kiểm tra điều đó bằng một điện thoại và một ống giấy. Ở bán cầu bắc, bạn đo độ cao của Polaris; ở xa về phía nam, bạn tìm thiên cực từ chòm Nam Thập Tự. Ở Việt Nam, thiên cực ở thấp, từ khoảng $\qty{9}{°}$ ở Cà Mau đến $\qty{23}{°}$ ở Hà Giang. Thiên cực nam nằm dưới đường chân trời ở đó, nên cách tìm thiên cực bằng chòm Nam Thập Tự không dùng được. Vì vậy ở Việt Nam bạn dùng phương án phía bắc, với tầm nhìn thoáng về phía bắc.
 
 ## Polaris không nằm đúng ở thiên cực
 
@@ -90,4 +90,4 @@ Hãy ra ngoài cùng một người khác, đến một nơi trống trải và 
 :::
 :::
 
-Phép đo của bạn là bước đầu tiên của một chuỗi dài các phép đo. Các nhà hàng hải ngày xưa tìm vĩ độ của họ theo cùng cách đó, từ Polaris vào ban đêm hoặc từ Mặt Trời lúc giữa trưa vào ban ngày bằng @eq:sky-meridian-altitude. Một kính lục phân làm điều đó chính xác đến một phút góc, và điện thoại của bạn chính xác đến vài phần mười độ.
+Phép đo của bạn nối tiếp một chuỗi dài các phép đo. Các nhà hàng hải ngày xưa tìm vĩ độ theo cùng cách đó: từ Polaris vào ban đêm, hoặc vào ban ngày từ Mặt Trời lúc giữa trưa bằng @eq:sky-meridian-altitude. Một kính lục phân làm điều đó chính xác đến một phút góc, còn điện thoại của bạn chính xác đến vài phần mười độ.

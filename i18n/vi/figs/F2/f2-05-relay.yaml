@@ -1,0 +1,9 @@
+# The labels of figs/F2/f2-05-relay.py in Vietnamese.
+'(a)~the three legs': '(a)~ba chặng'
+'$\text{leg 1}$': '$\text{chặng 1}$'
+'$\text{leg 2}$': '$\text{chặng 2}$'
+'$\text{leg 3}$': '$\text{chặng 3}$'
+'$\text{plain sum}$': '$\text{tổng thông thường}$'
+'$\text{shared}$': '$\text{chung}$'
+'(b)~the uncertainties': '(b)~các độ bất định'
+'Two panels. (a) A time axis from 0 to 40 seconds with three bars end to end, in steps going down, labelled 12.84, 13.07 and 12.91; a bracket below them gives the total, 38.82 seconds. (b) Six horizontal bars on an axis from 0 to 0.16 seconds: leg 1, leg 2 and leg 3 at 0.050 each, u c at 0.0866, the plain sum as a dashed outline at 0.150, and a very short bar for a shared clock error at 0.0019.': 'Hai hình. (a) Một trục thời gian từ 0 đến 40 giây với ba cột nối tiếp nhau, thấp dần theo bậc, ghi 12,84, 13,07 và 12,91; một mũi tên hai đầu bên dưới cho tổng thời gian, 38,82 giây. (b) Sáu cột nằm ngang trên một trục từ 0 đến 0,16 giây: chặng 1, chặng 2 và chặng 3, mỗi chặng 0,050, u c 0,0866, tổng thông thường vẽ bằng một đường viền nét đứt tại 0,150, và một cột rất ngắn cho sai số chung của đồng hồ tại 0,0019.'
