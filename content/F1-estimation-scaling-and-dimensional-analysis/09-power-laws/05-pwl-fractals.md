@@ -33,21 +33,21 @@ The law holds only between two limits. The map has no detail smaller than about 
 The dividers need a line that you can walk along. Box counting works for any set of points. Cover the map with a grid of squares of side $\varepsilon$, and count the number $N$ of squares that the coast touches. For a smooth line, $N$ grows as $1/\varepsilon$ when $\varepsilon$ gets smaller. For an area it grows as $1/\varepsilon^{2}$. For a set of fractal dimension $D_\text{f}$,
 $$ N(\varepsilon) \propto \varepsilon^{-D_\text{f}} . $$ {#eq:pwl-box-count}
 
+In @fig:pwl-box-count the coast touches 134 squares of side 40 km. For sides of 10, 20, 40, 80 and 160 km the counts are 677, 293, 134, 53 and 21. The fit gives $D_\text{f} = 1.25 \pm 0.03$. The two methods agree within their uncertainties. The five counts come from one coast and are not independent, so these uncertainties are only a guide.
+
 ::: figure fig:pwl-box-count {fig=f1-09-box-count width=1 interactive=pwl-box-count}
 Left: the squares of side 40 km that the coast of Great Britain touches. Right: the number of such squares against their side, on log axes, with the fit by least squares. The dot in the accent is the grid on the left.
 :::
-
-In @fig:pwl-box-count the coast touches 134 squares of side 40 km. For sides of 10, 20, 40, 80 and 160 km the counts are 677, 293, 134, 53 and 21. The fit gives $D_\text{f} = 1.25 \pm 0.03$. The two methods agree within their uncertainties. The five counts come from one coast and are not independent, so these uncertainties are only a guide.
 
 ## The Koch curve
 
 A coast is rough at many scales, but its shape repeats only on average. A curve made by a rule can repeat its shape exactly. Start with a segment of length 1. Cut it in three, and put two sides of an equilateral triangle in place of the middle third. Then do the same to each new segment, again and again.
 
+After $k$ steps the curve has $4^{k}$ segments of length $3^{-k}$, as in @fig:pwl-koch. So its length is $(4/3)^{k}$, and it grows without limit.
+
 ::: figure fig:pwl-koch {fig=f1-09-koch width=1 interactive=pwl-koch}
 The first four steps of the Koch curve. At each step each segment is cut in three, and the middle third is replaced by two sides of an equilateral triangle.
 :::
-
-After $k$ steps the curve has $4^{k}$ segments of length $3^{-k}$, as in @fig:pwl-koch. So its length is $(4/3)^{k}$, and it grows without limit.
 
 ::: example ex:pwl-koch (The dimension of the Koch curve)
 Find the fractal dimension of the Koch curve from @eq:pwl-richardson.

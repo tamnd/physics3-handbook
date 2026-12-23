@@ -1,7 +1,7 @@
 ---
 title: Số chiều fractal
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/05-pwl-fractals.md
-source_hash: "69d85b60"
+source_hash: "798fa8a8"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -37,21 +37,21 @@ Luật chỉ đúng giữa hai giới hạn. Bản đồ không có chi tiết n
 Compa cần một đường mà bạn có thể đi dọc theo. Phép đếm ô dùng được cho mọi tập hợp điểm. Phủ bản đồ bằng một lưới các ô vuông cạnh $\varepsilon$, và đếm số $N$ ô vuông mà đường bờ biển chạm vào. Với một đường trơn, $N$ tăng như $1/\varepsilon$ khi $\varepsilon$ nhỏ đi. Với một diện tích, nó tăng như $1/\varepsilon^{2}$. Với một tập hợp có số chiều fractal $D_\text{f}$,
 $$ N(\varepsilon) \propto \varepsilon^{-D_\text{f}} . $$ {#eq:pwl-box-count}
 
+Ở @fig:pwl-box-count, đường bờ biển chạm vào 134 ô vuông cạnh 40 km. Với các cạnh 10, 20, 40, 80 và 160 km, các số đếm là 677, 293, 134, 53 và 21. Phép khớp cho $D_\text{f} = 1.25 \pm 0.03$. Hai phương pháp phù hợp nhau trong phạm vi độ bất định của chúng. Năm số đếm đến từ cùng một đường bờ biển và không độc lập, nên các độ bất định này chỉ để tham khảo.
+
 ::: figure fig:pwl-box-count {fig=f1-09-box-count width=1 interactive=pwl-box-count}
 Trái: các ô vuông cạnh 40 km mà đường bờ biển của đảo Great Britain chạm vào. Phải: số ô vuông như vậy theo cạnh của chúng, trên các trục logarit, cùng với phép khớp bằng bình phương tối thiểu. Chấm màu nhấn là lưới ở hình bên trái.
 :::
-
-Ở @fig:pwl-box-count, đường bờ biển chạm vào 134 ô vuông cạnh 40 km. Với các cạnh 10, 20, 40, 80 và 160 km, các số đếm là 677, 293, 134, 53 và 21. Phép khớp cho $D_\text{f} = 1.25 \pm 0.03$. Hai phương pháp phù hợp nhau trong phạm vi độ bất định của chúng. Năm số đếm đến từ cùng một đường bờ biển và không độc lập, nên các độ bất định này chỉ để tham khảo.
 
 ## Đường cong Koch
 
 Một đường bờ biển gồ ghề ở nhiều thang kích thước, nhưng hình dạng của nó chỉ lặp lại theo trung bình. Một đường cong tạo bởi một quy tắc có thể lặp lại đúng hình dạng của nó. Bắt đầu với một đoạn thẳng có độ dài 1. Chia nó làm ba, và thay phần ba ở giữa bằng hai cạnh của một tam giác đều. Rồi làm như vậy với mỗi đoạn mới, lặp đi lặp lại.
 
+Sau $k$ bước, đường cong có $4^{k}$ đoạn có độ dài $3^{-k}$, như ở @fig:pwl-koch. Vậy độ dài của nó là $(4/3)^{k}$, và nó tăng không giới hạn.
+
 ::: figure fig:pwl-koch {fig=f1-09-koch width=1 interactive=pwl-koch}
 Bốn bước đầu tiên của đường cong Koch. Ở mỗi bước, mỗi đoạn được chia làm ba, và phần ba ở giữa được thay bằng hai cạnh của một tam giác đều.
 :::
-
-Sau $k$ bước, đường cong có $4^{k}$ đoạn có độ dài $3^{-k}$, như ở @fig:pwl-koch. Vậy độ dài của nó là $(4/3)^{k}$, và nó tăng không giới hạn.
 
 ::: example ex:pwl-koch (Số chiều của đường cong Koch)
 Tìm số chiều fractal của đường cong Koch từ @eq:pwl-richardson.

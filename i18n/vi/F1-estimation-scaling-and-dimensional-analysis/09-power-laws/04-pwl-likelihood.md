@@ -12,7 +12,7 @@ Nhiều bộ dữ liệu không phải là một luật $y(x)$ mà là một dan
 
 Lấy các giá trị $x$ từ $x_\text{min}$ trở lên. Giả sử tỉ lệ các giá trị nằm trong một khoảng nhỏ $\mathrm{d}x$ gần $x$ là $p(x) \, \mathrm{d}x$, với mật độ xác suất
 $$ p(x) = \frac{\alpha - 1}{x_\text{min}} \left( \frac{x}{x_\text{min}} \right)^{-\alpha} , \qquad x \geq x_\text{min} , \quad \alpha > 1 . $$ {#eq:pwl-tail}
-Thừa số $(\alpha - 1)/x_\text{min}$ làm cho tổng các tỉ lệ bằng 1. Một danh sách giá trị có mật độ giảm như $x^{-\alpha}$ ở trên một $x_\text{min}$ nào đó có một **đuôi luật lũy thừa**. Tỉ lệ các giá trị từ $x$ trở lên là tích phân của @eq:pwl-tail từ $x$ trở lên:
+Thừa số $(\alpha - 1)/x_\text{min}$ làm cho tổng các tỉ lệ bằng 1. Một danh sách giá trị có mật độ giảm như $x^{-\alpha}$ ở trên một $x_\text{min}$ nào đó có một **đuôi lũy thừa**. Tỉ lệ các giá trị từ $x$ trở lên là tích phân của @eq:pwl-tail từ $x$ trở lên:
 $$ P(X \geq x) = \left( \frac{x}{x_\text{min}} \right)^{-(\alpha - 1)} . $$ {#eq:pwl-ccdf}
 Vậy trên các trục log-log, mật độ giảm với độ dốc $-\alpha$. Tỉ lệ các giá trị từ $x$ trở lên giảm với độ dốc $-(\alpha - 1)$.
 
