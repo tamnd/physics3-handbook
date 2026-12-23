@@ -51,7 +51,7 @@ The glare from a lake is partly polarized, with $\mathbf{E}$ mostly horizontal. 
 :::
 
 ::: exercise exr:pol-rotator {level=1 kind=computation}
-A cell of sugar solution is a rotator, $\mathsf{R}(\alpha)$. It stands between two ideal polarizers. (a) The polarizers are crossed, with axes along $x$ and $y$. Show that the fraction $\sin^2\alpha$ of the light behind the first sheet passes the second. (b) With the cell in place, the second sheet passes 0.050 of the light behind the first. Find the two angles $\alpha$ between $0$ and $90^\circ$ that fit. (c) Suggest a way to tell which of the two is right.
+A cell of sugar solution is a rotator, $\mathsf{R}(\alpha)$. It stands between two ideal polarizers. (a) The polarizers are crossed, with axes along $x$ and $y$. Show that the fraction $\sin^2\alpha$ of the light behind the first sheet passes the second. (b) With the cell in place, the second sheet passes 0.050 of the light behind the first. Find the two angles $\alpha$ between $-90^\circ$ and $90^\circ$ that fit. (c) Suggest a way to tell which of the two is right.
 :::
 
 ::: exercise exr:pol-real-sheet-matrix {level=2 kind=computation}

@@ -48,7 +48,7 @@ At normal incidence on a face of the crystal, the wave vector of each wave stays
 ::: example ex:pol-calcite-split (How thick a crystal?)
 A plate of calcite has its optic axis at $45^\circ$ to the normal of its faces, close to the case of a natural crystal. Yellow light of \qty{589}{nm} falls at normal incidence. Find the walk-off angle, and the thickness that splits the two images by \qty{1.0}{mm}.
 
-*Estimate.* $(n_\mathrm{o}/n_\mathrm{e})^2 \approx 1.25$, so the ray goes about $25\,\%$ further from the axis in the tangent than the wave vector does. That is a few degrees, and the plate must be some millimetres thick.
+*Estimate.* $(n_\mathrm{o}/n_\mathrm{e})^2 \approx 1.25$, so the tangent of the angle between the ray and the axis is about $25\,\%$ larger than for the wave vector. That is a few degrees, and the plate must be some millimetres thick.
 
 *Solution.* @eq:pol-walk-off with $\theta = 45^\circ$ gives $\tan(\theta + \rho) = (1.65834/1.48613)^2 = 1.2452$, so $\theta + \rho = 51.23^\circ$ and $\rho = 6.23^\circ$. The sideways shift is $d\tan\rho = 0.1092\,d$. A shift of \qty{1.0}{mm} needs $d = 1.0/0.1092 = \qty{9.2}{mm}$.
 

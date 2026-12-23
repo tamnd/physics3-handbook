@@ -5072,6 +5072,53 @@ entries:
     vi: trục chậm
     home: E3
     source: university textbooks
+  - en: wave plate
+    vi: bản lệch pha
+    home: E3
+    source: university textbooks
+    note: a birefringent plate that sets a phase difference between two linear states; also called a retarder
+  - en: quarter-wave plate
+    vi: bản một phần tư bước sóng
+    home: E3
+    source: university textbooks
+  - en: half-wave plate
+    vi: bản nửa bước sóng
+    home: E3
+    source: university textbooks
+  - en: phase difference
+    vi: độ lệch pha
+    home: E3
+    source: university textbooks
+  - en: wave vector
+    vi: vectơ sóng
+    home: E3
+    source: university textbooks
+  - en: handedness
+    vi: chiều quay
+    home: E3
+    source: translation of the English term
+    note: of circular or elliptical light, right or left as the receiver sees it
+  - en: partly polarized light
+    vi: ánh sáng phân cực một phần
+    home: E3
+    source: university textbooks
+  - en: wire grid
+    vi: lưới dây
+    home: E3
+    source: translation of the English term
+    note: a polarizer of fine parallel metal wires
+  - en: Stokes parameters
+    vi: tham số Stokes
+    home: E3
+    source: university textbooks
+  - en: rotation matrix
+    vi: ma trận quay
+    home: E3
+    source: university textbooks
+  - en: complex conjugate
+    vi: liên hợp phức
+    home: E3
+    source: university textbooks
   - en: s-polarization
     vi: phân cực s
     home: E3
