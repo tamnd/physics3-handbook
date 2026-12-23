@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/04-instruments/solutions.md
-source_hash: "3b695594"
+source_hash: "80db766e"
 translator: agent
 reviewed_by: ""
 ---
@@ -344,13 +344,13 @@ Công thức thấu kính mỏng viết cho hai điểm cho $1/s'_\mathrm{i} - 1
 :::
 
 ::: answer exr:opi-phone-pixels
-(a) \qty{1.21}{\micro m}. (b) 1,7 điểm ảnh lớn, hoặc khoảng 3,4 điểm ảnh nhỏ. (c) Khi đó điện thoại lấy mẫu ảnh như cảm biến 12 triệu điểm ảnh.
+(a) \qty{1.21}{\micro m}. (b) 1,7 điểm ảnh lớn, hoặc khoảng 3,5 điểm ảnh nhỏ. (c) Khi đó điện thoại lấy mẫu ảnh như cảm biến 12 triệu điểm ảnh.
 :::
 
 ::: solution exr:opi-phone-pixels
 (a) Theo @eq:opi-airy-radius, $r_\mathrm{A} = 1{,}22 \times 0{,}55 \times 1{,}8 = \qty{1.21}{\micro m}$.
 
-(b) Đĩa rộng \qty{2.42}{\micro m}, nên trùm $2{,}42/1{,}41 = 1{,}7$ điểm ảnh lớn hoặc $2{,}42/0{,}70 \approx 3{,}4$ điểm ảnh nhỏ.
+(b) Đĩa rộng \qty{2.42}{\micro m}, nên trùm $2{,}42/1{,}41 = 1{,}7$ điểm ảnh lớn hoặc $2{,}42/0{,}70 \approx 3{,}5$ điểm ảnh nhỏ.
 
 (c) Bốn điểm ảnh xếp thành ô vuông tạo thành một điểm ảnh rộng $2 \times 0{,}70 = \qty{1.40}{\micro m}$, bằng điểm ảnh lớn. Khi đó điện thoại lấy mẫu ảnh như cảm biến 12 triệu điểm ảnh. Nó mất các chi tiết mịn nhất mà điểm ảnh nhỏ có thể ghi lại, tới cỡ đĩa Airy. Dù sao, khi thiếu sáng, nhiễu cũng che mất các chi tiết ấy.
 :::
