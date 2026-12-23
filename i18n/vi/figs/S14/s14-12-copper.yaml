@@ -1,0 +1,7 @@
+# The labels of figs/S14/s14-12-copper.py in Vietnamese.
+'limit of proportionality': 'giới hạn tỉ lệ'
+'elastic limit': 'giới hạn đàn hồi'
+'largest stress': 'ứng suất lớn nhất'
+'break': 'đứt'
+'permanent strain': 'biến dạng tỉ đối còn lại'
+'A sketched graph of stress sigma, upward, against strain epsilon, across, with no numbers. A straight steep line rises from the origin to a dot marked limit of proportionality. The graph then bends, passes a second dot marked elastic limit, and rises more and more slowly over a long stretch to a highest dot marked largest stress. It then falls a little to a last dot marked break. A dashed line from a point on the long rise goes down to the strain axis, parallel to the first straight line; the gap from the origin to its foot is marked permanent strain.': 'Một đồ thị phác họa của ứng suất sigma, theo chiều dọc, theo biến dạng tỉ đối epsilon, theo chiều ngang, không có số. Một đoạn thẳng dốc đi lên từ gốc tọa độ đến một chấm ghi giới hạn tỉ lệ. Sau đó đồ thị uốn cong, qua một chấm thứ hai ghi giới hạn đàn hồi, rồi đi lên ngày càng chậm trên một đoạn dài đến chấm cao nhất ghi ứng suất lớn nhất. Sau đó nó đi xuống một chút đến chấm cuối ghi đứt. Một đường nét đứt từ một điểm trên đoạn đi lên dài đi xuống trục biến dạng tỉ đối, song song với đoạn thẳng đầu tiên; khoảng từ gốc tọa độ đến chân của nó ghi biến dạng tỉ đối còn lại.'

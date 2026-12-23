@@ -86,6 +86,15 @@ entries:
     vi: giới hạn đàn hồi
     home: S14
     source: GDPT 2018
+  - en: limit of proportionality
+    vi: giới hạn tỉ lệ
+    home: S14
+    source: university textbooks
+  - en: Young's modulus
+    vi: suất Young
+    home: S14
+    source: university textbooks
+    note: the stress divided by the strain; suất đàn hồi is also in use
   - en: stress
     vi: ứng suất
     home: S14
