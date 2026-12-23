@@ -75,7 +75,7 @@ phbFigure("frg-cycle", (function () {
     },
     draw: function (v, m, t) {
       var vi = t.lang === "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
-      var s = states(v.tc, v.th), k, dome = [];
+      var s = states(v.tc, v.th), k, dome = [], vap = [];
       for (k = 0; k <= 2; k++) {
         out.push('<line class="grid" x1="' + f(px(k)) + '" y1="' + Y0 + '" x2="' + f(px(k)) + '" y2="' + Y1 + '"/>');
         out.push('<line class="tick" x1="' + f(px(k)) + '" y1="' + Y0 + '" x2="' + f(px(k)) + '" y2="' + (Y0 + 4) + '"/>');
@@ -92,9 +92,10 @@ phbFigure("frg-cycle", (function () {
       out.push(tx("lab", X0 + 6, Y1 - 6, it("T") + " (K)", "start"));
       // the shaded heat q_c under 4 to 1, the saturation dome, and the cycle
       out.push('<polygon class="fill-soft" points="' + pts([[s.s4, 0], [s.s1, 0], [s.s1, s.T1], [s.s4, s.T1]]) + '"/>');
-      for (k = 0; k < TAB.length; k++) dome.push([TAB[k][3], TAB[k][0]]);
-      for (k = TAB.length - 1; k >= 0; k--) dome.push([TAB[k][5], TAB[k][0]]);
+      // the two sides of the dome, left open at the last row (403.15 K): the critical point is not in TAB
+      for (k = 0; k < TAB.length; k++) { dome.push([TAB[k][3], TAB[k][0]]); vap.push([TAB[k][5], TAB[k][0]]); }
       out.push('<polyline class="muted" points="' + pts(dome) + '"/>');
+      out.push('<polyline class="muted" points="' + pts(vap) + '"/>');
       out.push('<polyline class="path" points="' + pts([[s.s4, s.T1], [s.s1, s.T1], [s.s1, s.T2], [s.s3, s.T2]]) + '"/>');
       out.push('<line class="alt" x1="' + f(px(s.s3)) + '" y1="' + f(py(s.T2)) + '" x2="' + f(px(s.s4)) + '" y2="' + f(py(s.T1)) + '"/>');
       out.push(tx("lab", px(s.s1) + 6, py(s.T1) + 14, "1", "start"));
