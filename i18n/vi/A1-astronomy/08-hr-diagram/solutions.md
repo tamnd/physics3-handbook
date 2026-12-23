@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/08-hr-diagram/solutions.md
-source_hash: "deef07c4"
+source_hash: "96621fd8"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -176,7 +176,7 @@ Với $R$ cố định, hai số hạng cuối là hằng số, nên $\log_{10} 
 :::
 
 ::: solution exr:hrd-tilted-orbit
-(a) @ex:hrd-sb-masses đã tìm được $(m_1 + m_2) \sin^3 i = 3{,}50\,M_\odot$, và các khối lượng $2{,}00$ và $1{,}50\,M_\odot$ với $i = \qty{90}{°}$. Với $\sin^3 \qty{60}{°} = 0{,}866^3 = 0{,}650$, tổng là $3{,}50/0{,}650 = 5{,}39\,M_\odot$. Tỉ số $m_1/m_2 = K_2/K_1 = 4/3$ chia nó thành $m_1 = 3{,}08\,M_\odot$ và $m_2 = 2{,}31\,M_\odot$, mỗi khối lượng gấp $1/0{,}650 = 1{,}54$ lần khối lượng ứng với $i = \qty{90}{°}$.
+(a) @ex:hrd-sb-masses đã tìm được $(m_1 + m_2) \sin^3 i = 3{,}50\,M_\odot$, và các khối lượng $2{,}00$ và $1{,}50\,M_\odot$ với $i = \qty{90}{°}$. Với $\sin^3 \qty{60}{°} = 0{,}650$, tổng là $3{,}50/0{,}650 = 5{,}39\,M_\odot$. Tỉ số $m_1/m_2 = K_2/K_1 = 4/3$ chia nó thành $m_1 = 3{,}08\,M_\odot$ và $m_2 = 2{,}31\,M_\odot$, mỗi khối lượng gấp $1/0{,}650 = 1{,}54$ lần khối lượng ứng với $i = \qty{90}{°}$.
 
 (b) Không. Tỉ số $K_2/K_1$ không phụ thuộc vào $i$, vì cả hai tốc độ đều mang cùng thừa số $\sin i$.
 
@@ -197,6 +197,10 @@ Với $R$ cố định, hai số hạng cuối là hằng số, nên $\log_{10} 
 
 ::: answer exr:hrd-eclipse-chance
 (b) 0,17, khoảng 1 trên 6. (c) $4{,}0 \times 10^{-4}$, khoảng 1 trên 2500. (d) Các cặp sao gần nhau che khuất thường hơn rất nhiều.
+:::
+
+::: hint exr:hrd-eclipse-chance
+So sánh khoảng giá trị của $\cos i$ cho che khuất với cả khoảng từ 0 đến 1. Ở câu (c), trước hết hãy đổi $a$ ra bán kính Mặt Trời.
 :::
 
 ::: solution exr:hrd-eclipse-chance
@@ -221,6 +225,10 @@ Với $R$ cố định, hai số hạng cuối là hằng số, nên $\log_{10} 
 
 ::: answer exr:hrd-slopes
 (a) $4{,}17 \pm 0{,}11$ dưới $1{,}5\,M_\odot$ (78 sao), $3{,}99 \pm 0{,}10$ từ 1,5 đến $5\,M_\odot$ (73 sao), $3{,}19 \pm 0{,}10$ trên $5\,M_\odot$ (29 sao). (c) 9,1, so với 14,5.
+:::
+
+::: hint exr:hrd-slopes
+Chọn các sao của mỗi nhóm theo khối lượng, rồi khớp $\log_{10} L$ theo $\log_{10} M$ như trong bài thực hành. Ở câu (c), một ngôi sao có khối lượng gấp đôi thì sáng gấp $2^a$ lần.
 :::
 
 ::: solution exr:hrd-slopes

@@ -1,7 +1,7 @@
 ---
 title: Khối lượng và độ trưng
 source: content/A1-astronomy/08-hr-diagram/05-hrd-mass-luminosity.md
-source_hash: "97326d44"
+source_hash: "50b8b42a"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Hãy tìm độ trưng của một sao dãy chính có $M = 10\,M_\odot$ từ ph
 
 Với $\log_{10} 10 = 1$, $\log_{10}(L/L_\odot) = 0{,}074 + 3{,}86 = 3{,}93$, nên $L = 10^{3{,}93}\,L_\odot = 8600\,L_\odot$. Hai sao trong danh sách có khối lượng gần bằng thế. V578 Monocerotis B có $10{,}3\,M_\odot$ và $\log_{10}(L/L_\odot) = 3{,}89$, còn DW Carinae B có $10{,}6\,M_\odot$ và 3,91 [@torres2010]. Cả hai đều phát ra khoảng $8000\,L_\odot$, gần với phép khớp.
 
-Luật lũy thừa với $a = 3{,}5$ cho $10^{3{,}5} = 3200\,L_\odot$, thấp hơn 2,7 lần. Ở mười lần khối lượng Mặt Trời, thay đổi $a$ một lượng 0,4 làm $L$ thay đổi $10^{0{,}4} = 2{,}5$ lần, nên số mũ phải được biết rõ.
+Luật lũy thừa với $a = 3{,}5$ cho $L = 10^{3{,}5}\,L_\odot = 3200\,L_\odot$, thấp hơn 2,7 lần. Ở mười lần khối lượng Mặt Trời, thay đổi $a$ một lượng 0,4 làm $L$ thay đổi $10^{0{,}4} = 2{,}5$ lần, nên số mũ phải được biết rõ.
 :::
 
 ## Dãy chính là một dãy khối lượng
@@ -57,7 +57,7 @@ Một ngôi sao có một khối lượng nhỏ nhất. Một khối khí nhẹ 
 
 Các sao nặng nhất thì hiếm và khó cân. Figer đã đếm các sao của cụm Arches gần tâm Thiên Hà, một cụm trẻ có nhiều sao nặng [@figer2005]. Từ số lượng các sao nhẹ hơn, ông dự đoán có vài sao trên $130\,M_\odot$, nhưng không tìm thấy sao nào. Ông đặt một giới hạn trên gần $150\,M_\odot$. Sách OpenStax chấp nhận rằng một vài sao có thể đạt tới $250\,M_\odot$ [@fraknoi2022, Section 18.2]. Dù theo cách nào, khối lượng của các sao trải trên một thừa số khoảng 2000.
 
-Độ trưng trải rộng hơn nhiều. Chỉ riêng trong danh sách, từ CM Draconis B đến V3903 Sagittarii A, khối lượng tăng 130 lần. Độ trưng tăng 25 triệu lần, từ $0{,}0049\,L_\odot$ lên $1{,}2 \times 10^5\,L_\odot$. Các sao phổ biến nằm ở đầu nhẹ. Phần lớn các sao trong vòng $\qty{10}{pc}$ quanh Mặt Trời là sao lùn M (@sec:hrd-the-diagram). Theo bảng, chúng có khối lượng nhỏ hơn khoảng một nửa khối lượng Mặt Trời.
+Độ trưng trải rộng hơn nhiều. Trong danh sách, từ CM Draconis B đến V3903 Sagittarii A, khối lượng tăng 130 lần. Độ trưng tăng 25 triệu lần, từ $0{,}0049\,L_\odot$ lên $1{,}2 \times 10^5\,L_\odot$. Các sao phổ biến nằm ở đầu nhẹ. Phần lớn các sao trong vòng $\qty{10}{pc}$ quanh Mặt Trời là sao lùn M (@sec:hrd-the-diagram). Theo bảng, chúng có khối lượng nhỏ hơn khoảng một nửa khối lượng Mặt Trời.
 
 ## Thực hành: hệ số góc từ dữ liệu
 
@@ -71,8 +71,8 @@ $$ a = \frac{\sum_i (x_i - \bar x)(y_i - \bar y)}{\sum_i (x_i - \bar x)^2} , \qq
 (3) Tính độ tản của các điểm quanh đường thẳng, $s = \sqrt{\sum_i (y_i - b - a x_i)^2 / (N - 2)}$. (4) Độ bất định của hệ số góc là $s/\sqrt{\sum_i (x_i - \bar x)^2}$. (5) Vẽ các phần dư $y_i - b - a x_i$ theo $x_i$, và khớp riêng các sao dưới và trên $1{,}5\,M_\odot$.
 
 *Phân tích.* 180 sao cho $a = 3{,}857$, $b = 0{,}074$ và $s = 0{,}161$. Với $\sum_i (x_i - \bar x)^2 = 25{,}99$, độ bất định của hệ số góc là $0{,}161/\sqrt{25{,}99} = 0{,}032$:
-$$ a = 3{,}86 \pm 0{,}03 . $$
-Độ tản $s$ gấp bốn lần sai số trung vị 0,04 của $\log_{10} L$, nên phần lớn nó đến từ những khác biệt thật giữa các sao. Vì vậy độ bất định dùng $s$, không dùng sai số của danh sách. Sai số của khối lượng, khoảng 1 phần trăm, dời $x$ đi 0,004 và dời $y$ dọc theo đường thẳng $3{,}86 \times 0{,}004 = 0{,}017$, nhỏ hơn $s$ rất nhiều.
+$$ a = 3.86 \pm 0.03 . $$
+Độ tản $s$ gấp bốn lần sai số trung vị 0,04 của $\log_{10} L$, nên phần lớn nó đến từ những khác biệt thật giữa các sao. Vì vậy độ bất định dùng $s$, không dùng sai số của danh sách. Sai số của khối lượng, khoảng 1 phần trăm, dời $x$ đi 0,0043 và dời $y$ dọc theo đường thẳng $3{,}86 \times 0{,}0043 = 0{,}017$, nhỏ hơn $s$ rất nhiều.
 
 Các phần dư không phẳng. 78 sao dưới $1{,}5\,M_\odot$ cho $a = 4{,}17 \pm 0{,}11$, còn 102 sao ở trên cho $a = 3{,}65 \pm 0{,}04$. Hai hệ số góc chênh nhau 0,52, hơn bốn lần độ bất định kết hợp 0,12 của chúng, nên đường thẳng thật sự bị uốn cong. Giá trị $3{,}86 \pm 0{,}03$ là lũy thừa đơn tốt nhất trên khoảng 0,2 đến $27\,M_\odot$, và độ bất định là của hệ số góc trung bình này.
 

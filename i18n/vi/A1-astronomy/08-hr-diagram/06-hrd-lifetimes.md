@@ -11,7 +11,7 @@ Một ngôi sao nặng chứa nhiều nhiên liệu hơn một sao nhẹ, nhưng
 ## Thời gian sống theo khối lượng
 
 Chương 7 đã định nghĩa thời gian sống trên dãy chính là khoảng thời gian một ngôi sao đốt hiđrô ở tâm của nó (@sec:str-fusion). Nhiên liệu tăng theo khối lượng $M$ và được tiêu với tốc độ $L$, nên thời gian sống tỉ lệ với $M/L$. Mặt Trời sống khoảng mười tỉ năm (@ex:str-lifetime). Với $L \propto M^a$ từ @eq:hrd-mass-luminosity, thời gian sống tỉ lệ với $M^{1-a}$. Ta lấy $a = 3{,}5$:
-$$ t_\mathrm{MS} \propto \frac{M}{L} \propto M^{-2{,}5} , \qquad t_\mathrm{MS} \approx \qty{1.0e10}{yr} \times \left( \frac{M}{M_\odot} \right)^{-2{,}5} . $$ {#eq:hrd-lifetime}
+$$ t_\mathrm{MS} \propto \frac{M}{L} \propto M^{-2.5} , \qquad t_\mathrm{MS} \approx \qty{1.0e10}{yr} \times \left( \frac{M}{M_\odot} \right)^{-2.5} . $$ {#eq:hrd-lifetime}
 Một ngôi sao nặng gấp đôi Mặt Trời sống lâu bằng $2^{-2{,}5} = 0{,}18$ lần, và một ngôi sao nặng gấp mười lần sống lâu bằng $10^{-2{,}5} = 0{,}003$ lần.
 
 Phép khớp của @lab:hrd-mass-luminosity cho 3,86, không phải 3,5. Quy tắc $t \propto M/L$ giả thiết rằng mọi ngôi sao đều đốt cùng một tỉ lệ hiđrô của nó như Mặt Trời, và điều này chỉ đúng gần đúng. Các mô hình sao theo dõi quá trình đốt một cách chi tiết. Thời gian sống mà chúng tính được giảm theo $M^{-2{,}5}$ từ 1,7 đến $40\,M_\odot$ [@fraknoi2022, Table 22.1], nên @eq:hrd-lifetime dùng giá trị tròn 3,5. @fig:hrd-lifetime so sánh hai cách.
@@ -39,7 +39,7 @@ Cụm sao có hai loại [@fraknoi2022, Table 22.3]. Các cụm sao mở nằm t
 ## Điểm rẽ
 
 Trong một cụm có tuổi $t$, các sao có thời gian sống trên dãy chính ngắn hơn $t$ đã dùng hết hiđrô ở tâm của chúng. Các sao nặng nhất đi trước. Vì vậy dãy chính của một cụm kết thúc ở phía trên, tại khối lượng có thời gian sống bằng tuổi của cụm. **Điểm rẽ khỏi dãy chính** là điểm ở đỉnh dãy chính của một cụm, nơi các sao của nó bắt đầu rời khỏi dãy chính [@fraknoi2022, Section 22.3]. Cụm càng già thì điểm rẽ càng thấp. Giải @eq:hrd-lifetime để tìm khối lượng tại điểm rẽ:
-$$ \frac{M_\mathrm{to}}{M_\odot} = \left( \frac{t}{\qty{1.0e10}{yr}} \right)^{-0{,}4} . $$ {#eq:hrd-turn-off-mass}
+$$ \frac{M_\mathrm{to}}{M_\odot} = \left( \frac{t}{\qty{1.0e10}{yr}} \right)^{-0.4} . $$ {#eq:hrd-turn-off-mass}
 
 @fig:hrd-clusters cho thấy ba cụm sao mở từ Gaia DR3: Tua Rua, Hyades và M67. Các thành viên là của Gaia Collaboration, Babusiaux và cộng sự, và mỗi cấp sao tuyệt đối dùng môđun khoảng cách mà họ tìm được cho cụm [@babusiaux2018; @vallenari2023]. Ba biểu đồ có chung dãy chính ở phần dưới, nhưng phần đỉnh của chúng khác nhau.
 
@@ -55,7 +55,7 @@ Hyades, khoảng 790 triệu năm tuổi [@babusiaux2018], đã mất các sao n
 Trong @fig:hrd-clusters, dãy chính của M67 kết thúc gần $M_G = 3{,}0$, tại $G_\mathrm{BP} - G_\mathrm{RP} = 0{,}7$. Hãy tìm tuổi của cụm.
 
 Các sao ở điểm rẽ có màu gần như của Mặt Trời, nên có hiệu chỉnh nhiệt xạ gần như nhau. Khi đó độ trưng của chúng suy ra từ hiệu $M_G$ với một sao G2 V, $M_G = 4{,}64$ [@pecaut2013]:
-$$ \frac{L}{L_\odot} = 10^{-0{,}4\,(3{,}0 - 4{,}64)} = 10^{0{,}66} = 4{,}5 . $$
+$$ \frac{L}{L_\odot} = 10^{-0.4\,(3.0 - 4.64)} = 10^{0.66} = 4.5 . $$
 Theo @eq:hrd-mass-luminosity với $a = 3{,}5$, khối lượng là $4{,}5^{1/3{,}5}\,M_\odot = 1{,}54\,M_\odot$. Theo @eq:hrd-lifetime, $t_\mathrm{MS} = \qty{1.0e10}{yr} \times 1{,}54/4{,}5 = \qty{3.4e9}{yr}$. Các sao ở điểm rẽ đang kết thúc đời của chúng trên dãy chính lúc này, nên cụm có tuổi khoảng 3,4 tỉ năm.
 
 Babusiaux và cộng sự khớp các mô hình sao với toàn bộ biểu đồ và tìm được 3,5 tỉ năm [@babusiaux2018], gần với giá trị của ta. Điểm rẽ khó đọc chính xác hơn 0,3 cấp sao. Điều đó làm $L$ thay đổi 30 phần trăm và tuổi thay đổi 20 phần trăm.

@@ -73,15 +73,15 @@ The relative orbit of star B around star A in a visual binary seen face on, with
 :::
 
 ::: exercise exr:hrd-tilted-orbit (The tilt of the orbit) {level=2 kind=computation}
-The binary of @ex:hrd-sb-masses shows no eclipses, so we do not know the inclination $i$. (a) With $i = \qty{60}{°}$, find the two masses from @eq:hrd-sb-mass and @eq:hrd-mass-ratio. (b) Does the ratio of the masses depend on $i$? (c) Explain why the velocity curves alone give only lower limits on the masses.
+The binary of @ex:hrd-sb-masses shows no eclipses, so we do not know the inclination $i$. (a) With $i = \qty{60}{°}$, find the two masses from @eq:hrd-sb-mass and @eq:hrd-mass-ratio. (b) Does the ratio of the masses depend on $i$? (c) Explain why, without $i$, the velocity curves give only lower limits on the masses.
 :::
 
 ::: exercise exr:hrd-eclipse-times (Two radii from four contacts) {level=2 kind=data}
-@fig:hrd-exr-eclipse shows the deep dip of an eclipsing binary seen edge on, with the darkening of the limbs neglected. The velocity curves of the pair give a relative speed of $\qty{150}{km/s}$. (a) Read the times of the four contacts. (b) Find the radii of the two stars from @eq:hrd-eclipse-radii. (c) In this dip the small star passes in front of the large one, and the light falls by 0.30 at the bottom. What share of the light of the pair comes from the large star?
+@fig:hrd-exr-eclipse shows the deeper dip of an eclipsing binary seen edge on, with the darkening of the limbs neglected. The velocity curves of the pair give a relative speed of $\qty{150}{km/s}$. (a) Read the times of the four contacts. (b) Find the radii of the two stars from @eq:hrd-eclipse-radii. (c) In this dip the small star passes in front of the large one, and the light falls by 0.30 at the bottom. What share of the light of the pair comes from the large star?
 :::
 
 ::: figure fig:hrd-exr-eclipse {fig=a1-08-exr-eclipse width=0.8}
-The deep dip of an eclipsing binary seen edge on, as a fraction of the light outside the dip, against the time in hours (@exr:hrd-eclipse-times). The grid has lines every half hour and every 0.05 in light.
+The deeper dip of an eclipsing binary seen edge on, as a fraction of the light outside the dip, against the time in hours (@exr:hrd-eclipse-times). The grid has lines every half hour and every 0.05 in light.
 :::
 
 ::: exercise exr:hrd-eclipse-chance (How often a binary eclipses) {level=3 kind=estimation}

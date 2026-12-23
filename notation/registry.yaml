@@ -1862,6 +1862,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the period of a binary'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the pressure of the gas at the radius $r$'
@@ -5184,7 +5187,6 @@ symbols:
   - latex: 't_\mathrm{MS}'
     macro: 't_\mathrm{MS}'
     meaning: 'the main-sequence lifetime of a star'
-    concept: main-sequence-lifetime
     volume: A1
   - latex: 'M_\mathrm{to}'
     macro: 'M_\mathrm{to}'
@@ -5896,10 +5898,18 @@ symbols:
     macro: 'm_1'
     meaning: 'the first of two masses'
     volume: F1
+    local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the mass of the first star of a binary'
   - latex: 'm_2'
     macro: 'm_2'
     meaning: 'the second of two masses'
     volume: F1
+    local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the mass of the second star of a binary'
   - latex: 't_\text{r}'
     macro: 't_\text{r}'
     meaning: 'the reaction time of a driver'

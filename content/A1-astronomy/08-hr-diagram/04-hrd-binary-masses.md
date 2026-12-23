@@ -51,7 +51,7 @@ Most binaries are too far away, or their stars too close together, for a telesco
 ::: derivation der:hrd-sb-mass (Masses from two velocity curves)
 Take circular orbits. Let the plane of the orbit make the inclination $i$ with the plane of the sky, with $i = \qty{90}{°}$ when we see the orbit edge on. Star 1 moves on a circle of radius $a_1$ at the speed $2\pi a_1/P$. Only the part of its velocity along the line of sight shifts its lines. That part swings between $+K_1$ and $-K_1$ about the velocity of the barycentre, with
 $$ K_1 = \frac{2 \pi a_1 \sin i}{P} , \qquad K_2 = \frac{2 \pi a_2 \sin i}{P} . $$
-The half swings $K_1$ and $K_2$ are read from the two curves. Their ratio gives the ratio of the masses by @eq:hrd-orbit-ratio, with $\sin i$ and $P$ cancelling:
+The half swings, or amplitudes, $K_1$ and $K_2$ are read from the two curves. Their ratio gives the ratio of the masses by @eq:hrd-orbit-ratio, with $\sin i$ and $P$ cancelling:
 $$ \frac{m_1}{m_2} = \frac{K_2}{K_1} . $$ {#eq:hrd-mass-ratio}
 Their sum gives $a \sin i = a_1 \sin i + a_2 \sin i = (K_1 + K_2) P/(2\pi)$. Put $a$ into @eq:kepler-third-law, $m_1 + m_2 = 4\pi^2 a^3/(G P^2)$, and multiply both sides by $\sin^3 i$:
 $$ (m_1 + m_2) \sin^3 i = \frac{P\,(K_1 + K_2)^3}{2 \pi G} . $$ {#eq:hrd-sb-mass}
@@ -71,7 +71,7 @@ A spectroscopic binary has the period $P = \qty{5.00}{d}$, and its velocity curv
 In SI units, $P = \qty{4.320e5}{s}$ and $K_1 + K_2 = \qty{1.890e5}{m/s}$. By @eq:hrd-sb-mass with $\sin i = 1$,
 $$ m_1 + m_2 = \frac{\qty{4.320e5}{s} \times (\qty{1.890e5}{m/s})^3}{2\pi \times \const{G}} = \qty{6.955e30}{kg} . $$
 With $M_\odot = \qty{1.989e30}{kg}$ this is $3.50\,M_\odot$. By @eq:hrd-mass-ratio, $m_1/m_2 = 108.0/81.0 = 1.333$, so star 1 takes $108.0/189.0$ of the sum: $m_1 = 2.00\,M_\odot$ and $m_2 = 1.50\,M_\odot$. The distance between the stars is
-$$ a = \frac{(K_1 + K_2) P}{2\pi} = \frac{\qty{1.890e5}{m/s} \times \qty{4.320e5}{s}}{2\pi} = \qty{1.300e10}{m} , $$
+$$ a = \frac{(K_1 + K_2) P}{2\pi} = \frac{\qty{1.890e5}{m/s} \times \qty{4.320e5}{s}}{2\pi} = \qty{1.299e10}{m} , $$
 or $18.7\,R_\odot$, about a fifth of the distance of Mercury from the Sun.
 :::
 
@@ -80,10 +80,10 @@ or $18.7\,R_\odot$, about a fifth of the distance of Mercury from the Sun.
 With the orbit seen nearly edge on, each star passes in front of the other once a period, and the light of the pair dips. An **eclipsing binary** is a binary whose stars pass in front of each other as seen from the Earth. Its light dims at regular times. The graph of the light against the time is its light curve. @fig:hrd-light-curve shows one, with the geometry at each dip.
 
 ::: figure fig:hrd-light-curve {fig=a1-08-light-curve width=1}
-The light of the binary of @ex:hrd-sb-masses and @ex:hrd-eclipse-radii, with its orbit seen edge on and the darkening of the limbs neglected. (a) The light against the time over one period, as a fraction of the light outside the dips. Beside each dip, the two disks as we see them at its middle. In the deep dip the cooler star passes in front of the hotter, and in the shallow one it passes behind. (b) The deep dip on a larger scale of time, with the four contacts 1 to 4 and the disks at each of them.
+The light of the binary of @ex:hrd-sb-masses and @ex:hrd-eclipse-radii, with its orbit seen edge on and the darkening of the limbs neglected. (a) The light against the time over one period, as a fraction of the light outside the dips. Beside each dip, the two disks as we see them at its middle. In the deeper dip the cooler star passes in front of the hotter, and in the shallower one it passes behind. (b) The deeper dip on a larger scale of time, with the four contacts 1 to 4 and the disks at each of them.
 :::
 
-The two dips differ in depth. At the middle of each dip in @fig:hrd-light-curve, the smaller star hides an area of disk equal to its own. In the deep dip that area is taken from the hotter star, and in the shallow one from the cooler star. A square metre of a hotter star sends out more light, by @eq:str-luminosity-radius, so the deeper dip hides the hotter star. The ratio of the depths gives the ratio of the temperatures of the two surfaces.
+The two dips differ in depth. At the middle of each dip in @fig:hrd-light-curve, the smaller star hides an area of disk equal to its own. In the deeper dip that area is taken from the hotter star, and in the shallower one from the cooler star. A square metre of a hotter star sends out more light, by @eq:str-luminosity-radius, so the deeper dip hides the hotter star. The ratio of the depths gives the ratio of the temperatures of the two surfaces.
 
 The times give the sizes. The eclipse begins at the first contact, when the edges of the two disks touch. At the second contact the small disk lies wholly in front of the large one, and at the third it begins to leave. At the fourth contact the eclipse ends. Over the short time of an eclipse the stars move along nearly straight lines, at the speed $v = K_1 + K_2$ of one star relative to the other. From the first to the fourth contact the small star moves across $2(R_\mathrm{L} + R_\mathrm{S})$, and from the second to the third across $2(R_\mathrm{L} - R_\mathrm{S})$. Here $R_\mathrm{L}$ and $R_\mathrm{S}$ are the radii of the larger and the smaller star. Add and subtract the two times:
 $$ R_\mathrm{L} = \frac{v}{4} \left( t_{14} + t_{23} \right) , \qquad R_\mathrm{S} = \frac{v}{4} \left( t_{14} - t_{23} \right) , $$ {#eq:hrd-eclipse-radii}
@@ -105,15 +105,15 @@ A binary that eclipses and shows the lines of both stars gives everything at onc
 
 Torres, Andersen and Giménez gathered the binaries of this kind whose masses and radii are known to 3 percent or better [@torres2010]. They chose detached pairs, whose stars lie far apart compared with their radii and do not pass matter to each other. Each star of such a pair lives as a single star would. The list holds 95 binaries and 190 stars, from $0.21\,M_\odot$ to $27\,M_\odot$, the data set `eclipsing-binaries`. The median error is 1.0 percent in the mass and 1.1 percent in the radius.
 
+@fig:hrd-mass-radius shows the result. Most of the stars lie in a narrow band, and the Sun lies in it. A fit of a straight line through the logarithms gives $R \propto M^{0.67}$ for these stars of the main sequence. Their radii run from $0.24\,R_\odot$ for the lightest star, CM Draconis B, to $8.1\,R_\odot$ for the heaviest, V3903 Sagittarii A. The few stars above the band are much larger than others of the same mass. The two giants of OGLE 051019 have about $3\,M_\odot$ and 20 to $26\,R_\odot$. These stars are leaving the main sequence, and Chapter 9 follows them. The next section turns from the radius to the luminosity of the same stars.
+
 ::: figure fig:hrd-mass-radius {fig=a1-08-mass-radius width=0.8}
 Radius against mass, both on log scales, for the 190 stars of detached eclipsing binaries of Torres and others [@torres2010]. Each star has its error bars, which are smaller than the dots for most stars. Filled dots: stars of the main sequence. Hollow circles: the giants and the stars that are still contracting towards the main sequence. The cross is the Sun.
 :::
-
-@fig:hrd-mass-radius shows the result. Most of the stars lie in a narrow band, and the Sun lies in it. A fit of a straight line through the logarithms gives $R \propto M^{0.67}$ for these stars of the main sequence. Their radii run from $0.24\,R_\odot$ for the lightest star, CM Draconis B, to $8.1\,R_\odot$ for the heaviest, V3903 Sagittarii A. The few stars above the band are much larger than others of the same mass. The two giants of OGLE 051019 have about $3\,M_\odot$ and 20 to $26\,R_\odot$. These stars are leaving the main sequence, and Chapter 9 follows them. The next section turns from the radius to the luminosity of the same stars.
 
 ::: check chk:hrd-binary-masses
 1. Two stars of a binary move on ellipses around their barycentre, one 3 times as large as the other. What is the ratio of their masses? Which star is heavier?
 2. A visual binary has $a = \qty{4}{au}$ and $P = \qty{4}{yr}$. Find the total mass in solar masses.
 3. The velocity curves of a binary have $K_1 = \qty{30}{km/s}$ and $K_2 = \qty{60}{km/s}$. Which star is heavier, and by what factor? Why does the answer not depend on $i$?
-4. In an eclipsing binary, the deep dip occurs when star X is hidden. Which star is hotter?
+4. In an eclipsing binary, the deeper dip occurs when star X is hidden. Which star is hotter?
 :::

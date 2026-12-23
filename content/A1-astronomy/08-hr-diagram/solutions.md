@@ -37,7 +37,7 @@ title: Solutions
 1. The masses are in the inverse ratio of the orbits, by @eq:hrd-orbit-ratio, so the ratio is 3 to 1. The star on the smaller ellipse is 3 times heavier.
 2. $(m_1 + m_2)/M_\odot = 4^3/4^2 = 4$, so $4\,M_\odot$.
 3. Star 1 is heavier, by $K_2/K_1 = 2$. Both speeds we measure are the true speeds times $\sin i$, so the factor cancels in the ratio.
-4. Star X. In the two dips the same area is covered, so the deep dip hides the brighter surface, which belongs to the hotter star.
+4. Star X. In the two dips the same area is covered, so the deeper dip hides the brighter surface, which belongs to the hotter star.
 :::
 
 ::: answer chk:hrd-mass-luminosity
@@ -172,7 +172,7 @@ At a distance of $d$ parsecs, an angle of one arcsecond spans $d$ astronomical u
 :::
 
 ::: solution exr:hrd-tilted-orbit
-(a) @ex:hrd-sb-masses found $(m_1 + m_2) \sin^3 i = 3.50\,M_\odot$, and the masses $2.00$ and $1.50\,M_\odot$ for $i = \qty{90}{°}$. With $\sin^3 \qty{60}{°} = 0.866^3 = 0.650$, the total is $3.50/0.650 = 5.39\,M_\odot$. The ratio $m_1/m_2 = K_2/K_1 = 4/3$ splits it into $m_1 = 3.08\,M_\odot$ and $m_2 = 2.31\,M_\odot$, each $1/0.650 = 1.54$ times the masses for $i = \qty{90}{°}$.
+(a) @ex:hrd-sb-masses found $(m_1 + m_2) \sin^3 i = 3.50\,M_\odot$, and the masses $2.00$ and $1.50\,M_\odot$ for $i = \qty{90}{°}$. With $\sin^3 \qty{60}{°} = 0.650$, the total is $3.50/0.650 = 5.39\,M_\odot$. The ratio $m_1/m_2 = K_2/K_1 = 4/3$ splits it into $m_1 = 3.08\,M_\odot$ and $m_2 = 2.31\,M_\odot$, each $1/0.650 = 1.54$ times the masses for $i = \qty{90}{°}$.
 
 (b) No. The ratio $K_2/K_1$ does not depend on $i$, because both speeds carry the same factor $\sin i$.
 
@@ -193,6 +193,10 @@ At a distance of $d$ parsecs, an angle of one arcsecond spans $d$ astronomical u
 
 ::: answer exr:hrd-eclipse-chance
 (b) 0.17, about 1 in 6. (c) $4.0 \times 10^{-4}$, about 1 in 2500. (d) Close pairs eclipse far more often.
+:::
+
+::: hint exr:hrd-eclipse-chance
+Compare the range of $\cos i$ that gives eclipses with the whole range from 0 to 1. For (c), first write $a$ in solar radii.
 :::
 
 ::: solution exr:hrd-eclipse-chance
@@ -219,6 +223,10 @@ At a distance of $d$ parsecs, an angle of one arcsecond spans $d$ astronomical u
 (a) $4.17 \pm 0.11$ below $1.5\,M_\odot$ (78 stars), $3.99 \pm 0.10$ from 1.5 to $5\,M_\odot$ (73 stars), $3.19 \pm 0.10$ above $5\,M_\odot$ (29 stars). (c) 9.1, against 14.5.
 :::
 
+::: hint exr:hrd-slopes
+Pick the stars of each group by their mass, then fit $\log_{10} L$ against $\log_{10} M$ as in the lab. For (c), a star of twice the mass is $2^a$ times as luminous.
+:::
+
 ::: solution exr:hrd-slopes
 (a) Fit each group as in @lab:hrd-mass-luminosity, with $x = \log_{10}(M/M_\odot)$ and $y = \log_{10}(L/L_\odot)$. The three slopes and their uncertainties are $4.17 \pm 0.11$, $3.99 \pm 0.10$ and $3.19 \pm 0.10$.
 
@@ -236,7 +244,7 @@ At a distance of $d$ parsecs, an angle of one arcsecond spans $d$ astronomical u
 
 (b) $t_\mathrm{MS} = \qty{1.0e10}{yr} \times 6/529 = \qty{1.1e8}{yr}$, or $\qty{1.0e10}{yr} \times 6^{-2.5}$, the same.
 
-(c) The lifetime of the stars of $6\,M_\odot$ equals the age of the Pleiades. So these stars sit at the turn-off of the cluster, at the top of its main sequence, and are just starting to leave it.
+(c) The lifetime of the stars of $6\,M_\odot$ equals the age of the Pleiades. So these stars sit at the turn-off of the cluster, at the top of its main sequence, and are starting to leave it.
 :::
 
 ::: answer exr:hrd-mystery-cluster

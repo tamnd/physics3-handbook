@@ -25,7 +25,7 @@ Find the luminosity of a star of the main sequence with $M = 10\,M_\odot$ from t
 
 With $\log_{10} 10 = 1$, $\log_{10}(L/L_\odot) = 0.074 + 3.86 = 3.93$, so $L = 10^{3.93}\,L_\odot = 8600\,L_\odot$. Two stars of the list have nearly this mass. V578 Monocerotis B has $10.3\,M_\odot$ and $\log_{10}(L/L_\odot) = 3.89$, and DW Carinae B has $10.6\,M_\odot$ and 3.91 [@torres2010]. Both send out about $8000\,L_\odot$, close to the fit.
 
-The power law with $a = 3.5$ gives $10^{3.5} = 3200\,L_\odot$, too low by a factor of 2.7. At ten solar masses a change of 0.4 in $a$ changes $L$ by $10^{0.4} = 2.5$, so the exponent must be known well.
+The power law with $a = 3.5$ gives $L = 10^{3.5}\,L_\odot = 3200\,L_\odot$, too low by a factor of 2.7. At ten solar masses a change of 0.4 in $a$ changes $L$ by $10^{0.4} = 2.5$, so the exponent must be known well.
 :::
 
 ## The main sequence is a sequence of mass
@@ -53,7 +53,7 @@ A star has a smallest mass. A ball of gas lighter than about $1/12$ of the Sun, 
 
 The heaviest stars are rare and hard to weigh. Figer counted the stars of the Arches cluster near the centre of the Galaxy, a young cluster rich in heavy stars [@figer2005]. From the numbers of the lighter stars he expected several stars above $130\,M_\odot$, and he found none. He set an upper limit near $150\,M_\odot$. The OpenStax text allows that a handful of stars may reach $250\,M_\odot$ [@fraknoi2022, Section 18.2]. Either way, the masses of stars span a factor of about 2000.
 
-The luminosities span far more. In the list alone, from CM Draconis B to V3903 Sagittarii A, the mass grows 130 times. The luminosity grows 25 million times, from $0.0049\,L_\odot$ to $1.2 \times 10^5\,L_\odot$. The common stars lie at the light end. Most of the stars within $\qty{10}{pc}$ of the Sun are M dwarfs (@sec:hrd-the-diagram). By the table, these have less than about half the mass of the Sun.
+The luminosities span far more. Within the list, from CM Draconis B to V3903 Sagittarii A, the mass grows 130 times. The luminosity grows 25 million times, from $0.0049\,L_\odot$ to $1.2 \times 10^5\,L_\odot$. The common stars lie at the light end. Most of the stars within $\qty{10}{pc}$ of the Sun are M dwarfs (@sec:hrd-the-diagram). By the table, these have less than about half the mass of the Sun.
 
 ## Lab: the slope from the data
 
@@ -68,7 +68,7 @@ $$ a = \frac{\sum_i (x_i - \bar x)(y_i - \bar y)}{\sum_i (x_i - \bar x)^2} , \qq
 
 *Analysis.* The 180 stars give $a = 3.857$, $b = 0.074$ and $s = 0.161$. With $\sum_i (x_i - \bar x)^2 = 25.99$, the uncertainty of the slope is $0.161/\sqrt{25.99} = 0.032$:
 $$ a = 3.86 \pm 0.03 . $$
-The scatter $s$ is four times the median error 0.04 of $\log_{10} L$, so most of it comes from real differences between the stars. The uncertainty therefore uses $s$, not the errors of the list. The errors in the masses, about 1 percent, move $x$ by 0.004 and $y$ along the line by $3.86 \times 0.004 = 0.017$, far below $s$.
+The scatter $s$ is four times the median error 0.04 of $\log_{10} L$, so most of it comes from real differences between the stars. The uncertainty therefore uses $s$, not the errors of the list. The errors in the masses, about 1 percent, move $x$ by 0.0043 and $y$ along the line by $3.86 \times 0.0043 = 0.017$, far below $s$.
 
 The residuals are not flat. The 78 stars below $1.5\,M_\odot$ give $a = 4.17 \pm 0.11$, and the 102 stars above give $a = 3.65 \pm 0.04$. The two slopes differ by 0.52, more than four times their combined uncertainty of 0.12, so the line truly bends. The value $3.86 \pm 0.03$ is the best single power over the range 0.2 to $27\,M_\odot$, and the uncertainty is that of this mean slope.
 

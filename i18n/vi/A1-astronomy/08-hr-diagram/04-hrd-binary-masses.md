@@ -1,7 +1,7 @@
 ---
 title: Cân các ngôi sao
 source: content/A1-astronomy/08-hr-diagram/04-hrd-binary-masses.md
-source_hash: "2eec62e6"
+source_hash: "f91c4005"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Quỹ đạo tương đối của Sirius B có bán trục lớn $\qty{7.4957}{�
 Ở khoảng cách $1/\varpi$ parsec, một góc $\qty{1}{″}$ trải dài $1/\varpi$ đơn vị thiên văn, theo định nghĩa của parsec. Vậy
 $$ a = \frac{\qty{7.4957}{″}}{\qty{0.3789}{″}} \times \qty{1}{au} = \qty{19.783}{au} . $$
 Theo @eq:hrd-third-law,
-$$ \frac{m_\mathrm{A} + m_\mathrm{B}}{M_\odot} = \frac{19{,}783^3}{50{,}1284^2} = \frac{7742{,}2}{2512{,}9} = 3{,}081 . $$
+$$ \frac{m_\mathrm{A} + m_\mathrm{B}}{M_\odot} = \frac{19.783^3}{50.1284^2} = \frac{7742.2}{2512.9} = 3.081 . $$
 Theo @eq:hrd-orbit-ratio, Sirius B mang phần $a_\mathrm{A}/a = 2{,}4761/7{,}4957 = 0{,}3303$ của tổng khối lượng. Vậy $m_\mathrm{B} = 0{,}3303 \times 3{,}081\,M_\odot = 1{,}018\,M_\odot$ và $m_\mathrm{A} = 2{,}063\,M_\odot$, như Bond và cộng sự tìm được [@bond2017].
 
 Thị sai được biết với sai số 0,37 phần trăm. Khối lượng tỉ lệ với $a^3$, tức với $\varpi^{-3}$, nên sai số của nó lớn gấp 3 lần: 1,1 phần trăm, hay $0{,}034\,M_\odot$ trên tổng. Chu kì hầu như không thêm sai số. Một sao lùn trắng nhỏ bé chứa khối lượng ngang Mặt Trời.
@@ -55,7 +55,7 @@ Phần lớn các sao đôi ở quá xa, hoặc hai sao của chúng quá gần 
 ::: derivation der:hrd-sb-mass (Khối lượng từ hai đường cong vận tốc)
 Xét các quỹ đạo tròn. Cho mặt phẳng quỹ đạo hợp với mặt phẳng bầu trời độ nghiêng $i$, với $i = \qty{90}{°}$ khi ta nhìn quỹ đạo từ cạnh bên. Sao 1 đi trên một đường tròn bán kính $a_1$ với tốc độ $2\pi a_1/P$. Chỉ phần vận tốc của nó dọc theo đường ngắm làm dịch các vạch của nó. Phần ấy dao động giữa $+K_1$ và $-K_1$ quanh vận tốc của khối tâm, với
 $$ K_1 = \frac{2 \pi a_1 \sin i}{P} , \qquad K_2 = \frac{2 \pi a_2 \sin i}{P} . $$
-Các nửa biên độ $K_1$ và $K_2$ được đọc từ hai đường cong. Tỉ số của chúng cho tỉ số khối lượng theo @eq:hrd-orbit-ratio, với $\sin i$ và $P$ triệt tiêu:
+Các biên độ $K_1$ và $K_2$ được đọc từ hai đường cong. Tỉ số của chúng cho tỉ số khối lượng theo @eq:hrd-orbit-ratio, với $\sin i$ và $P$ triệt tiêu:
 $$ \frac{m_1}{m_2} = \frac{K_2}{K_1} . $$ {#eq:hrd-mass-ratio}
 Tổng của chúng cho $a \sin i = a_1 \sin i + a_2 \sin i = (K_1 + K_2) P/(2\pi)$. Thay $a$ vào @eq:kepler-third-law, $m_1 + m_2 = 4\pi^2 a^3/(G P^2)$, rồi nhân cả hai vế với $\sin^3 i$:
 $$ (m_1 + m_2) \sin^3 i = \frac{P\,(K_1 + K_2)^3}{2 \pi G} . $$ {#eq:hrd-sb-mass}
@@ -70,12 +70,12 @@ Một sao đôi quang phổ có quỹ đạo tròn nhìn từ cạnh bên, với
 Các độ dịch chỉ cho tốc độ nhân với $\sin i$, nên @eq:hrd-sb-mass cho khối lượng nhân với $\sin^3 i$. Đó là các cận dưới: một quỹ đạo nhìn ở $i = \qty{30}{°}$ giấu đi bảy phần tám khối lượng. Tỉ số của @eq:hrd-mass-ratio không cần độ nghiêng. Để có chính các khối lượng, ta cần $i$, và một lần che khuất cho ta biết nó.
 
 ::: example ex:hrd-sb-masses (Một cặp sao được cân bằng các vạch của nó)
-Một sao đôi quang phổ có chu kì $P = \qty{5.00}{d}$, và các đường cong vận tốc của nó có nửa biên độ $K_1 = \qty{81.0}{km/s}$ và $K_2 = \qty{108.0}{km/s}$. Quỹ đạo của nó được nhìn từ cạnh bên, $i = \qty{90}{°}$. Hãy tìm khối lượng của hai ngôi sao và khoảng cách giữa chúng.
+Một sao đôi quang phổ có chu kì $P = \qty{5.00}{d}$, và các đường cong vận tốc của nó có biên độ $K_1 = \qty{81.0}{km/s}$ và $K_2 = \qty{108.0}{km/s}$. Quỹ đạo của nó được nhìn từ cạnh bên, $i = \qty{90}{°}$. Hãy tìm khối lượng của hai ngôi sao và khoảng cách giữa chúng.
 
 Trong đơn vị SI, $P = \qty{4.320e5}{s}$ và $K_1 + K_2 = \qty{1.890e5}{m/s}$. Theo @eq:hrd-sb-mass với $\sin i = 1$,
 $$ m_1 + m_2 = \frac{\qty{4.320e5}{s} \times (\qty{1.890e5}{m/s})^3}{2\pi \times \const{G}} = \qty{6.955e30}{kg} . $$
 Với $M_\odot = \qty{1.989e30}{kg}$, giá trị này là $3{,}50\,M_\odot$. Theo @eq:hrd-mass-ratio, $m_1/m_2 = 108{,}0/81{,}0 = 1{,}333$, nên sao 1 chiếm $108{,}0/189{,}0$ của tổng: $m_1 = 2{,}00\,M_\odot$ và $m_2 = 1{,}50\,M_\odot$. Khoảng cách giữa hai ngôi sao là
-$$ a = \frac{(K_1 + K_2) P}{2\pi} = \frac{\qty{1.890e5}{m/s} \times \qty{4.320e5}{s}}{2\pi} = \qty{1.300e10}{m} , $$
+$$ a = \frac{(K_1 + K_2) P}{2\pi} = \frac{\qty{1.890e5}{m/s} \times \qty{4.320e5}{s}}{2\pi} = \qty{1.299e10}{m} , $$
 tức $18{,}7\,R_\odot$, khoảng một phần năm khoảng cách từ Sao Thủy đến Mặt Trời.
 :::
 
@@ -109,11 +109,11 @@ Một sao đôi vừa che khuất vừa cho thấy vạch của cả hai sao cho
 
 Torres, Andersen và Giménez đã tập hợp các sao đôi loại này có khối lượng và bán kính được biết với sai số 3 phần trăm hoặc nhỏ hơn [@torres2010]. Họ chọn các cặp tách rời, có hai sao cách xa nhau so với bán kính của chúng và không trao đổi vật chất. Mỗi sao trong một cặp như thế sống như một sao đơn. Danh sách có 95 sao đôi và 190 ngôi sao, từ $0{,}21\,M_\odot$ đến $27\,M_\odot$, là bộ dữ liệu `eclipsing-binaries`. Sai số trung vị là 1,0 phần trăm cho khối lượng và 1,1 phần trăm cho bán kính.
 
+@fig:hrd-mass-radius cho thấy kết quả. Phần lớn các ngôi sao nằm trong một dải hẹp, và Mặt Trời nằm trong dải ấy. Khớp một đường thẳng qua các lôgarit cho $R \propto M^{0{,}67}$ với các sao dãy chính này. Bán kính của chúng đi từ $0{,}24\,R_\odot$ cho sao nhẹ nhất, CM Draconis B, đến $8{,}1\,R_\odot$ cho sao nặng nhất, V3903 Sagittarii A. Vài sao nằm trên dải lớn hơn nhiều so với các sao khác cùng khối lượng. Hai sao khổng lồ của OGLE 051019 có khoảng $3\,M_\odot$ và 20 đến $26\,R_\odot$. Những sao này đang rời dãy chính, và Chương 9 sẽ theo dõi chúng. Mục sau chuyển từ bán kính sang độ trưng của cùng các ngôi sao ấy.
+
 ::: figure fig:hrd-mass-radius {fig=a1-08-mass-radius width=0.8}
 Bán kính theo khối lượng, cả hai trên thang lôgarit, cho 190 ngôi sao trong các sao đôi che khuất tách rời của Torres và cộng sự [@torres2010]. Mỗi sao có thanh sai số của nó, với phần lớn các sao thì nhỏ hơn chấm. Chấm đặc: các sao thuộc dãy chính. Vòng tròn rỗng: các sao khổng lồ và các sao vẫn đang co lại về phía dãy chính. Dấu chữ thập là Mặt Trời.
 :::
-
-@fig:hrd-mass-radius cho thấy kết quả. Phần lớn các ngôi sao nằm trong một dải hẹp, và Mặt Trời nằm trong dải ấy. Khớp một đường thẳng qua các lôgarit cho $R \propto M^{0{,}67}$ với các sao dãy chính này. Bán kính của chúng đi từ $0{,}24\,R_\odot$ cho sao nhẹ nhất, CM Draconis B, đến $8{,}1\,R_\odot$ cho sao nặng nhất, V3903 Sagittarii A. Vài sao nằm trên dải lớn hơn nhiều so với các sao khác cùng khối lượng. Hai sao khổng lồ của OGLE 051019 có khoảng $3\,M_\odot$ và 20 đến $26\,R_\odot$. Những sao này đang rời dãy chính, và Chương 9 sẽ theo dõi chúng. Mục sau chuyển từ bán kính sang độ trưng của cùng các ngôi sao ấy.
 
 ::: check chk:hrd-binary-masses
 1. Hai sao của một sao đôi đi trên các elip quanh khối tâm của chúng, elip này lớn gấp 3 lần elip kia. Tỉ số khối lượng của chúng là bao nhiêu? Sao nào nặng hơn?

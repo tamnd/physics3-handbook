@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/08-hr-diagram/summary.md
-source_hash: "61b342fa"
+source_hash: "dfceb7c4"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -53,7 +53,7 @@ reviewed_by: ""
 | $a$ | bán trục lớn của quỹ đạo của một sao quanh sao kia | @sec:hrd-binary-masses |
 | $P$ | chu kì của một sao đôi | @sec:hrd-binary-masses |
 | $i$ | độ nghiêng của một quỹ đạo so với mặt phẳng bầu trời | @sec:hrd-binary-masses |
-| $K_1$, $K_2$ | nửa biên độ của hai đường cong vận tốc của một sao đôi | @sec:hrd-binary-masses |
+| $K_1$, $K_2$ | biên độ vận tốc xuyên tâm của hai sao trong một sao đôi | @sec:hrd-binary-masses |
 | $R_\mathrm{L}$, $R_\mathrm{S}$ | bán kính của sao lớn hơn và sao nhỏ hơn trong một sao đôi che khuất | @sec:hrd-binary-masses |
 | $t_{14}$, $t_{23}$ | thời gian từ lần tiếp xúc thứ nhất đến thứ tư và từ lần thứ hai đến thứ ba của một lần che khuất | @sec:hrd-binary-masses |
 | $M$ | khối lượng của một ngôi sao | @sec:hrd-mass-luminosity |

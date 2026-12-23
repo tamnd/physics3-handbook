@@ -49,7 +49,7 @@ title: Summary
 | $a$ | the semi-major axis of the orbit of one star around the other | @sec:hrd-binary-masses |
 | $P$ | the period of a binary | @sec:hrd-binary-masses |
 | $i$ | the inclination of an orbit to the plane of the sky | @sec:hrd-binary-masses |
-| $K_1$, $K_2$ | the half swings of the two velocity curves of a binary | @sec:hrd-binary-masses |
+| $K_1$, $K_2$ | the amplitudes of the radial velocities of the two stars of a binary | @sec:hrd-binary-masses |
 | $R_\mathrm{L}$, $R_\mathrm{S}$ | the radii of the larger and the smaller star of an eclipsing binary | @sec:hrd-binary-masses |
 | $t_{14}$, $t_{23}$ | the times from the first to the fourth and from the second to the third contact of an eclipse | @sec:hrd-binary-masses |
 | $M$ | the mass of a star | @sec:hrd-mass-luminosity |
