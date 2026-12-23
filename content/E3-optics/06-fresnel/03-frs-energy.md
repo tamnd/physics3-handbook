@@ -2,7 +2,7 @@
 title: Reflectance and transmittance
 ---
 
-A sheet of glass passes the field $t = 0.795$ of the incident light at normal incidence, and $t^2$ is only 0.63. Yet a window looks almost clear, and a light meter behind it reads about 92 percent. Where is the rest of the power? A detector and an eye respond to power, not to the field, and this section turns the Fresnel coefficients into fractions of power.
+The first face of a glass sheet passes the field $t = 0.795$ of the incident light at normal incidence, and $t^2$ is only 0.63. Yet a window looks almost clear, and a light meter behind it reads about 92 percent. Where is the rest of the power? A detector and an eye respond to power, not to the field, and this section turns the Fresnel coefficients into fractions of power.
 
 ## Fractions of power
 
@@ -14,7 +14,7 @@ The irradiance of a wave in a material follows from @eq:emw-intensity, $I = E_0B
 $$ I = \tfrac{1}{2}\,n\,\varepsilon_0 c\,E_0^2 . $$ {#eq:frs-irradiance}
 At equal fields, a wave in glass carries 1.5 times the power of a wave in air, because its magnetic field is 1.5 times stronger.
 
-The irradiance is a power for each unit of area across the beam. A slanting beam spreads over a larger patch of the surface (@fig:frs-beam-area). Take a patch of the surface with the area $A$. The incident and the reflected beams that use it have the width $A\cos\theta_1$ across the beam, and the transmitted beam has the width $A\cos\theta_2$.
+The irradiance is a power for each unit of area across the beam. A slanting beam spreads over a larger patch of the surface (@fig:frs-beam-area). Take a patch of the surface with the area $A$. The incident and the reflected beams that use it have the cross-section $A\cos\theta_1$, and the transmitted beam has the cross-section $A\cos\theta_2$.
 
 ::: figure fig:frs-beam-area {fig=e3-06-beam-area width=0.8}
 A beam meets the boundary at $\theta_1$ and lights a patch of the area $A$. The incident and the reflected beams have the cross-section $A\cos\theta_1$, and the transmitted beam has $A\cos\theta_2$. In glass the transmitted beam is wider than the incident beam, because $\theta_2 < \theta_1$.
@@ -57,7 +57,7 @@ $$ P = \frac{R_\mathrm{s} - R_\mathrm{p}}{R_\mathrm{s} + R_\mathrm{p}} = \frac{0
 
 ## Windows by day and by night
 
-A window has two faces, and light bounces between them. A pane is much thicker than the length over which lamplight keeps its phase, so the powers of the bounced beams add, not their fields. Chapter 7 treats thin films, where the fields add. At normal incidence a fraction $(1 - R)^2$ passes both faces at once. A fraction $(1 - R)^2R^2$ passes after one bounce inside, and so on. The sum of this series is
+A window has two faces, and light bounces between them. A pane is much thicker than the length over which lamplight keeps its phase, so the powers of the bounced beams add, not their fields. Chapter 7 treats thin films, where the fields add. At normal incidence a fraction $(1 - R)^2$ passes both faces at once. A fraction $(1 - R)^2R^2$ passes after one round trip inside, with two reflections, and so on. The sum of this series is
 $$ T_\text{sheet} = \frac{(1 - R)^2}{1 - R^2} = \frac{1 - R}{1 + R} , \qquad R_\text{sheet} = \frac{2R}{1 + R} . $$ {#eq:frs-sheet}
 For glass, $T_\text{sheet} = 0.919$ and $R_\text{sheet} = 0.081$. A window passes about 92 percent of the light and reflects about 8 percent, by day and by night.
 

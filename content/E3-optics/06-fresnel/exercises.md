@@ -4,7 +4,7 @@ title: Exercises
 
 ## Fields at a boundary
 
-::: exercise exr:frs-sp-sort {level=1 kind=concept}
+::: exercise exr:frs-sp-sort {level=1 kind=context}
 Say whether each beam is s or p polarized at the surface that it meets. (a) Light from the sky reflects from a still, horizontal lake, and its field $\mathbf{E}$ is horizontal. (b) A laser beam moves in a horizontal plane and meets a vertical window, with $\mathbf{E}$ vertical. (c) The same beam with $\mathbf{E}$ horizontal. (d) A beam meets a window along its normal. What changes in this case?
 :::
 

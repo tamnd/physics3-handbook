@@ -132,11 +132,11 @@ Write $a = n_1\cos\theta_2$ and $b = n_2\cos\theta_1$. Then $r_\mathrm{p} = (a -
 $$ T_\mathrm{p} = \frac{n_2\cos\theta_2}{n_1\cos\theta_1}\cdot\frac{4n_1^2\cos^2\theta_1}{(a + b)^2} = \frac{4(n_1\cos\theta_2)(n_2\cos\theta_1)}{(a + b)^2} = \frac{4ab}{(a + b)^2} . $$
 Then $R_\mathrm{p} + T_\mathrm{p} = \left[(a - b)^2 + 4ab\right]/(a + b)^2 = 1$.
 
-For glass at $60^\circ$, $R_\mathrm{p} = 0.03962^2 = 0.00157$. The factor is $1.5168\cos 34.817^\circ/\cos 60^\circ = 2.4905$, so $T_\mathrm{p} = 2.4905 \times 0.63316^2 = 0.99843$.
+For glass at $60^\circ$, $R_\mathrm{p} = 0.03962^2 = 0.00157$. The factor is $1.5168\cos 34.817^\circ/\cos 60^\circ = 2.49053$, so $T_\mathrm{p} = 2.49053 \times 0.63316^2 = 0.99843$.
 :::
 
 ::: answer exr:frs-t-large
-(a) $t' = 1.20534$. (b) $T' = 0.95784 = T$. (c) $T'_\mathrm{p} = 0.84888$.
+(a) $t' = 1.20534$. (b) $T' = 0.95784 = T$. (c) $T'_\mathrm{p} = 0.8489$.
 :::
 
 ::: solution exr:frs-t-large
@@ -144,7 +144,7 @@ For glass at $60^\circ$, $R_\mathrm{p} = 0.03962^2 = 0.00157$. The factor is $1.
 
 (b) $T' = (1/1.5168) \times 1.20534^2 = 0.95784$. From air into glass, $T = 1.5168 \times 0.79466^2 = 0.95784$. The two agree, as @eq:frs-normal-rt shows.
 
-(c) The factor is $n_2\cos\theta_2/(n_1\cos\theta_1) = \cos 77.156^\circ/(1.5168\cos 40^\circ) = 0.19131$. So $T'_\mathrm{p} = 0.19131 \times 2.10645^2 = 0.84888$. The field in the air is twice the incident field, but the narrow beam close to the surface carries only 85 percent of the power.
+(c) The factor is $n_2\cos\theta_2/(n_1\cos\theta_1) = \cos 77.156^\circ/(1.5168\cos 40^\circ) = 0.19131$. So $T'_\mathrm{p} = 0.19131 \times 2.10645^2 = 0.8489$. The field in the air is twice the incident field, but the narrow beam close to the surface carries only 85 percent of the power.
 :::
 
 ::: answer exr:frs-window

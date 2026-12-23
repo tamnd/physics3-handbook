@@ -596,6 +596,9 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the fraction that a plate between crossed polarizers passes'
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmittance, and its values for s and p light'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -2399,6 +2402,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the temperature of the bath'
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmittance, and its values for s and p light'
   - latex: 'T_\mathrm{a}'
     macro: 'T_\mathrm{a}'
     meaning: the temperature of the air
@@ -2951,6 +2957,10 @@ symbols:
     meaning: the logarithmic decrement
     concept: logarithmic-decrement
     volume: M2
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the trace, the spacing of the crests along the surface'
   - latex: 'x_\mathrm{f}'
     macro: 'x_\mathrm{f}'
     meaning: the half width of the dead zone of dry friction
@@ -4292,6 +4302,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the radius of a drop or a bubble
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the reflectance, and its values for s and p light'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -4620,6 +4633,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the period of a planet about the Sun
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmittance, and its values for s and p light'
   - latex: 'RC'
     macro: 'RC'
     meaning: the time constant of a circuit
@@ -4714,6 +4730,10 @@ symbols:
     macro: 't_\mathrm{p}'
     meaning: the push time of a jump
     volume: B1
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmission coefficients of the field for s and p light'
   - latex: 't_\mathrm{off}'
     macro: 't_\mathrm{off}'
     meaning: the moment of take-off
@@ -4783,6 +4803,10 @@ symbols:
   - latex: 't_\mathrm{s}'
     meaning: 'the counting time with the source'
     volume: F2
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmission coefficients of the field for s and p light'
   - latex: 'N_\mathrm{b}'
     meaning: 'the count of the background'
     volume: F2
@@ -5439,6 +5463,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the series resistance of the model LED
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the reflectance, and its values for s and p light'
   - latex: 'V_\mathrm{b}'
     macro: 'V_\mathrm{b}'
     meaning: the voltage across a lamp
@@ -6671,18 +6698,34 @@ symbols:
     macro: 'n_1'
     meaning: 'the index on the side of the incident ray'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the indices of the first and the second material'
   - latex: 'n_2'
     macro: 'n_2'
     meaning: 'the index on the side of the refracted ray'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the indices of the first and the second material'
   - latex: '\theta_1'
     macro: '\theta_1'
     meaning: 'the angle of the incident ray from the normal'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the angles of incidence and of refraction'
   - latex: '\theta_2'
     macro: '\theta_2'
     meaning: 'the angle of the refracted ray from the normal'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the angles of incidence and of refraction'
   - latex: 'v_1'
     macro: 'v_1'
     meaning: 'the speed of light on the side of the incident ray'
@@ -7391,4 +7434,45 @@ symbols:
   - latex: '\mathsf{W}(\Gamma)'
     macro: '\mathsf{W}(\Gamma)'
     meaning: 'the Jones matrix of a plate with its fast axis along $x$'
+    volume: E3
+  # E3 chapter 6, The Fresnel equations
+  - latex: 'E_\parallel'
+    macro: 'E_\parallel'
+    meaning: 'the part of the electric field along the surface'
+    volume: E3
+  - latex: 'H_\parallel'
+    macro: 'H_\parallel'
+    meaning: 'the part of the magnetic field along the surface'
+    volume: E3
+  - latex: 'E_\mathrm{I}'
+    macro: 'E_\mathrm{I}'
+    meaning: 'the amplitude of the incident field'
+    volume: E3
+  - latex: 'E_\mathrm{R}'
+    macro: 'E_\mathrm{R}'
+    meaning: 'the amplitude of the reflected field'
+    volume: E3
+  - latex: 'E_\mathrm{T}'
+    macro: 'E_\mathrm{T}'
+    meaning: 'the amplitude of the transmitted field'
+    volume: E3
+  - latex: 'r_\mathrm{s}'
+    macro: 'r_\mathrm{s}'
+    meaning: 'the reflection coefficient of the field for s light'
+    volume: E3
+  - latex: 'r_\mathrm{p}'
+    macro: 'r_\mathrm{p}'
+    meaning: 'the reflection coefficient of the field for p light'
+    volume: E3
+  - latex: "r'"
+    macro: "r'"
+    meaning: 'the reflection coefficient for light that goes the other way'
+    volume: E3
+  - latex: "t'"
+    macro: "t'"
+    meaning: 'the transmission coefficient for light that goes the other way'
+    volume: E3
+  - latex: 'R_\mathrm{p}'
+    macro: 'R_\mathrm{p}'
+    meaning: 'the reflectance for p light'
     volume: E3
