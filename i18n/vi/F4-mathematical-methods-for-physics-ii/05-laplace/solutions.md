@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/solutions.md
-source_hash: "22a68960"
+source_hash: "f1222edc"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,15 +47,15 @@ reviewed_by: ""
 :::
 
 ::: answer chk:lpl-circuits
-1. $Z = sL + 1/(sC) = (LC\,s^2 + 1)/(sC)$. Trở kháng bằng không tại $s = \pm i/\sqrt{LC} = \pm\qty{10000}{s^{-1}}\,i$, nơi cuộn cảm và tụ triệt tiêu nhau khi kích thích ổn định.
-2. $\alpha = \qty{5000}{s^{-1}}$ và $\sqrt{\alpha^2 - \omega_0^2} = \qty{3873.0}{s^{-1}}$, nên các cực là \qty{-1127.0}{s^{-1}} và \qty{-8873.0}{s^{-1}}. Mạch tắt dần quá tới hạn, vì \qty{1000}{\Omega} lớn hơn $R_\mathrm{c} = \qty{632}{\Omega}$.
+1. $Z = sL + 1/(sC) = (LC\,s^2 + 1)/(sC)$. Tổng trở bằng không tại $s = \pm i/\sqrt{LC} = \pm\qty{10000}{s^{-1}}\,i$, nơi cuộn cảm và tụ triệt tiêu nhau khi kích thích ổn định.
+2. $\alpha = \qty{5000}{s^{-1}}$ và $\sqrt{\alpha^2 - \omega_0^2} = \qty{3873.0}{s^{-1}}$, nên các cực là \qty{-1127.0}{s^{-1}} và \qty{-8873.0}{s^{-1}}. Mạch tắt dần mạnh, vì \qty{1000}{\Omega} lớn hơn $R_\mathrm{c} = \qty{632}{\Omega}$.
 3. Tích hai nghiệm của $s^2 + 2\alpha s + \omega_0^2$ là $\omega_0^2$. Nghiệm phức là liên hợp của nhau, nên $|p|^2 = p\,\bar{p} = \omega_0^2$.
 :::
 
 ::: answer chk:lpl-rlc-lab
 1. $2L\alpha = 2 \times \qty{0.100}{H} \times \qty{1500}{s^{-1}} = \qty{300}{\Omega}$.
 2. Gần đỉnh, đường cong phẳng và uốn, nên đường thẳng bỏ sót đỉnh, còn parabol có độ uốn đúng. Gần điểm cắt, đường cong dốc và gần như thẳng, nên đường thẳng tìm thời điểm khá chính xác.
-3. Chu kì \qty{0.50}{ms} chứa $0{,}50/0{,}110 = 4{,}5$ mẫu. Mẫu cao nhất có thể cách đỉnh nửa khoảng lấy mẫu, tức \qty{55}{\mu s}. Đó là một phần chín chu kì, nên độ lệch đọc được có thể thấp tới \qty{23}{\%}, và câu trả lời là không.
+3. Chu kì \qty{0.50}{ms} chứa $0{,}50/0{,}110 = 4{,}5$ mẫu. Mẫu cao nhất có thể cách đỉnh nửa khoảng lấy mẫu, tức \qty{55}{\mu s}. Đó là một phần chín chu kì, nên biên độ đọc được có thể thấp hơn thật tới \qty{23}{\%}, và câu trả lời là không.
 :::
 
 ## Bài tập
@@ -339,5 +339,5 @@ $$ V_C = \frac{I}{sC} + \frac{v_0}{s} = \frac{v_0}{s}\Bigl(1 - \frac{1}{LC\,s^2 
 
 (b) Mẫu cao nhất nằm trong khoảng $\Delta/2$ quanh đỉnh. Vậy mẫu ấy đọc thấp nhiều nhất $\tfrac{1}{2}\omega_0^2(\Delta/2)^2 = \omega_0^2\Delta^2/8 = (3162{,}3 \times 110 \times 10^{-6})^2/8 = 0{,}0151$ của $A_1$. Trong bài thực hành, mẫu tại \qty{1.10}{ms} cách đỉnh \qty{52.8}{\mu s}, và công thức cho $1{,}7546 \times 0{,}9861 = \qty{1.7301}{V}$, so với \qty{1.7310}{V} trong mô hình.
 
-(c) $\omega_0^2\Delta^2/8 \le 0{,}001$ cho $\Delta \le \sqrt{0{,}008}/\omega_0 = \qty{28.3}{\mu s}$, nhanh gấp khoảng bốn lần analogRead. Parabol qua ba mẫu, như ở @fig:lpl-exr-sampling, đạt cùng độ chính xác ở tốc độ chậm hơn.
+(c) $\omega_0^2\Delta^2/8 \le 0{,}001$ cho $\Delta \le \sqrt{0{,}008}/\omega_0 = \qty{28.3}{\mu s}$, nhanh gấp khoảng bốn lần analogRead. Parabol qua ba mẫu, như ở @fig:lpl-exr-sampling, chỉ lệch \qty{0.2}{\%} dù lấy mẫu ở tốc độ chậm hơn.
 :::

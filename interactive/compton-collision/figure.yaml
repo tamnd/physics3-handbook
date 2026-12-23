@@ -1,0 +1,72 @@
+# Q1, chapter 5, fig:xry-compton-collision. The reader sets the photon energy E and the scattering angle theta. The
+# model uses thm:xry-compton, lambda' = lambda + lambda_C (1 - cos theta), with lambda = hc/E, and the angle phi of
+# the electron from tan phi = r sin theta / (1 - r cos theta), r = lambda/lambda'. The share is K/E = 1 - r, as in
+# eq:xry-recoil. Checks: ex:xry-shift-90 (17.445 keV, 90 degrees: lambda' = 73.496 pm, phi = 44.04 degrees) and
+# ex:xry-recoil-662 (662 keV, 180 degrees: 72 percent). The constants are the CODATA 2022 values, as in
+# figs/Q1/_q1_05.py.
+inputs:
+  - key: E
+    label:
+      en: "Photon energy, <var>E</var> (keV)"
+      vi: "Năng lượng photon, <var>E</var> (keV)"
+    min: 5
+    max: 700
+    step: 0.1
+    start: 17.4
+  - key: th
+    label:
+      en: "Scattering angle, <var>θ</var> (°)"
+      vi: "Góc tán xạ, <var>θ</var> (°)"
+    min: 1
+    max: 180
+    step: 1
+    start: 60
+readout:
+  - key: lam
+    label: "<var>λ</var>"
+    unit: "pm"
+    digits: 2
+  - key: lam2
+    label: "<var>λ</var>′"
+    unit: "pm"
+    digits: 2
+  - key: phi
+    label:
+      en: "Angle of the electron, <var>φ</var>"
+      vi: "Góc của electron, <var>φ</var>"
+    unit: "°"
+    digits: 1
+  - key: share
+    label:
+      en: "Share of the energy taken by the electron"
+      vi: "Phần năng lượng electron nhận"
+    unit: "%"
+    digits: 1
+say:
+  small:
+    en: "The shift λ′ − λ = {dlam} pm depends on θ only. The electron takes {share} percent of the energy, so p′ is almost as long as p."
+    vi: "Độ dịch λ′ − λ = {dlam} pm chỉ phụ thuộc vào θ. Electron nhận {share} phần trăm năng lượng, nên p′ gần dài bằng p."
+  large:
+    en: "The shift λ′ − λ = {dlam} pm is the same at every energy, but here it is a large part of λ. The electron takes {share} percent of the energy."
+    vi: "Độ dịch λ′ − λ = {dlam} pm như nhau ở mọi năng lượng, nhưng ở đây nó là một phần lớn của λ. Electron nhận {share} phần trăm năng lượng."
+  back:
+    en: "The photon comes straight back. The shift is twice the Compton wavelength, {dlam} pm, and the electron takes the largest share, {share} percent."
+    vi: "Photon bật thẳng trở lại. Độ dịch bằng hai lần bước sóng Compton, {dlam} pm, và electron nhận phần lớn nhất, {share} phần trăm."
+checks:
+  - in: {}
+    out: {lam: 71.25528645586222, lam2: 72.46844157355238, dlam: 1.2131551176901638, phi: 59.16239322661338,
+          share: 1.674046096960513, say: small}
+  - in: {E: 17.445, th: 90}
+    out: {lam: 71.07148090180581, lam2: 73.49779113718613, phi: 44.03849355965103, share: 3.301201570604373,
+          say: small}
+  - in: {E: 662, th: 180}
+    out: {lam: 1.8728730881148075, lam2: 6.725493558875441, dlam: 4.852620470760634, share: 72.15262981490436,
+          say: back}
+  - in: {E: 662, th: 90}
+    out: {lam2: 4.299183323495124, phi: 23.539608480420522, share: 56.43653812389162, say: large}
+  - in: {E: 511, th: 60}
+    out: {lam: 2.4263052530958955, lam2: 3.639460370786054, phi: 40.89336553739903, share: 33.333378965413495,
+          say: large}
+  - in: {E: 5, th: 120}
+    out: {lam: 247.9683968664005, lam2: 251.60786221947097, phi: 29.759012097455585, share: 1.4464831587400306,
+          say: small}

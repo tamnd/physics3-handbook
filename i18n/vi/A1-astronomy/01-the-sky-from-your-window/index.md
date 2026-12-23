@@ -1,7 +1,7 @@
 ---
 title: Bầu trời từ cửa sổ nhà bạn
 source: content/A1-astronomy/01-the-sky-from-your-window/index.md
-source_hash: "3b6d837b"
+source_hash: "ae72939f"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -10,9 +10,9 @@ reviewed_by: ""
 Bầu trời phía bắc Hà Nội trong đêm 1 tháng 1 năm 2027, từ 20:00 đến 23:00, như một máy ảnh đặt trên chân máy ghi lại trong một chồng ảnh. Các vệt sao được tính bằng `skychart`, cho các sao sáng của Bright Star Catalogue. Mỗi ngôi sao vẽ một cung tròn, và mọi đường tròn có chung một tâm, thiên cực bắc, cao $\qty{21}{°}$ trên đường chân trời. Polaris, ở gần tâm, hầu như không di chuyển.
 :::
 
-Hãy đặt một điện thoại lên chân máy, hướng nó về phía bắc trong một đêm quang và để nó chụp một ảnh sau mỗi 30 s trong ba giờ. Chồng các ảnh lên nhau, và các ngôi sao vẽ nên những cung tròn, như trên @fig:sky-opening. Các cung này không ngẫu nhiên. Chúng là những phần của các đường tròn, và mọi đường tròn có cùng một tâm. Một ngôi sao gần tâm vẽ một cung ngắn, và một ngôi sao xa tâm vẽ một cung dài. Trong ba giờ, mỗi cung quay được cùng một góc, khoảng $\qty{45}{°}$, tức một phần tám vòng. Bầu trời quay như một vật rắn duy nhất, quanh một điểm.
+Hãy đặt điện thoại lên chân máy, hướng về phía bắc trong một đêm quang và cho máy chụp 30 s một ảnh, suốt ba giờ. Chồng các ảnh lên nhau, các ngôi sao sẽ vẽ nên những cung tròn, như trên @fig:sky-opening. Nhưng các cung này không hề ngẫu nhiên. Mỗi cung là một phần đường tròn, và mọi đường tròn đều chung một tâm. Sao gần tâm vẽ cung ngắn, sao xa tâm vẽ cung dài. Thế mà trong ba giờ, cung nào cũng quay được cùng một góc, khoảng $\qty{45}{°}$, tức một phần tám vòng. Vậy cả bầu trời quay như một vật rắn, quanh một điểm.
 
-Câu hỏi của chương này là: vì sao các ngôi sao quay quanh một điểm? Câu trả lời ngắn là Trái Đất quay và chúng ta quay cùng với nó. Điểm đó là chỗ trên bầu trời mà trục của Trái Đất chỉ tới. Câu trả lời dài hơn là nội dung của chương. Nó cho bạn một mô hình của bầu trời, một cách gọi tên mọi điểm trên đó, và một chiếc đồng hồ chạy theo các vì sao chứ không theo Mặt Trời. Với chúng, bạn có thể nói một ngôi sao đứng ở đâu vào bất kì lúc nào, từ bất kì nơi nào. Bạn có thể giải thích vì sao Mặt Trời lên cao vào tháng 6 và thấp vào tháng 12, và bạn có thể tìm vĩ độ của mình từ thiên cực bằng một điện thoại.
+Vì sao các ngôi sao quay quanh một điểm? Đó là câu hỏi của chương này. Câu trả lời ngắn là Trái Đất quay và ta quay theo nó, còn điểm kia là chỗ trục Trái Đất gặp bầu trời. Câu trả lời đầy đủ cần cả chương. Chương này cho bạn một mô hình bầu trời, một cách gọi tên mọi điểm trên đó, và một chiếc đồng hồ chạy theo các vì sao chứ không theo Mặt Trời. Có chúng, bạn nói được một ngôi sao đứng ở đâu vào bất kì lúc nào, từ bất kì nơi nào. Bạn giải thích được vì sao Mặt Trời lên cao vào tháng 6 và thấp vào tháng 12. Và bạn tìm được vĩ độ của mình từ thiên cực bằng điện thoại.
 
 ## Mục tiêu
 

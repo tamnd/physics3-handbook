@@ -56,7 +56,7 @@ Biến đổi có đơn vị của $f$ nhân với giây. Xung điện áp có b
 Biến đổi tồn tại khi $\int|f|\,\mathrm{d}t$ hữu hạn, và khi đó $\tilde{f}$ là hàm liên tục, tiến về không khi $|\omega|$ lớn (math3:N8). Phép nghịch đảo trả lại $f$ tại mỗi $t$ mà $f$ liên tục. Tại bước nhảy, như mép của xung chữ nhật, nó cho trung bình của hai giá trị ở hai bên. Chuỗi Fourier của F3, Chương 14 cũng làm như vậy.
 
 Với tín hiệu thực, liên hợp phức của @eq:ftr-transform là biến đổi tại $-\omega$:
-$$ \tilde{f}(-\omega) = \overline{\tilde{f}(\omega)} \quad \text{for a real } f . $$ {#eq:ftr-real}
+$$ \tilde{f}(-\omega) = \overline{\tilde{f}(\omega)} \quad \text{với hàm thực } f . $$ {#eq:ftr-real}
 Vậy $|\tilde{f}|$ là hàm chẵn, và các tần số âm không mang thông tin mới. Dù vậy, ta vẫn cần đến chúng. Hàm cosin thực là tổng của $e^{i\omega_0 t}$ và $e^{-i\omega_0 t}$, nên biến đổi của nó có phần tại $+\omega_0$ và phần tại $-\omega_0$. Bản thân biến đổi chỉ là số thực khi $f$ cũng là hàm chẵn, như xung chữ nhật có tâm tại $t = 0$.
 
 ## Các quy ước

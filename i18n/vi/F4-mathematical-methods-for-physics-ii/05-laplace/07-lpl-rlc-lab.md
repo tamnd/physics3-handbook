@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: đáp ứng bậc thang của mạch RLC"
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/07-lpl-rlc-lab.md
-source_hash: "0501edee"
+source_hash: "ef9d4542"
 translator: agent
 reviewed_by: ""
 ---
@@ -63,7 +63,7 @@ Phương pháp trả lại các cực của mô hình với sai lệch trong \qt
 
 Mạch chia điện áp cũng gây chút mất mát. Điện trở \qty{200}{k\Omega} mắc song song với tụ cộng thêm $1/(2 \times \qty{200}{k\Omega} \times \qty{1.0}{\mu F}) = \qty{2.5}{s^{-1}}$ vào $\alpha$, tức một phần tư phần trăm. Đầu vào làm tròn $v_C$ theo bước \qty{9.8}{mV}, nên đỉnh thứ hai cao \qty{0.22}{V} mang khoảng \qty{2}{\%} sai số làm tròn. Vì thế bài thực hành chỉ dùng hai đỉnh đầu.
 
-Vì sao phải khớp parabol? Gần đỉnh, đường cong phẳng, nên mẫu lệch nửa bước chỉ đọc thấp hơn chút ít. Riêng mẫu cao nhất cho đỉnh đầu thấp hơn \qty{1.3}{\%}. Ở đây đỉnh thứ hai cũng đọc thấp gần như vậy, nên $\Lambda$ đúng tới \qty{0.1}{\%}. Đó là may mắn, vì nó tùy vào chỗ các mẫu rơi xuống. Parabol qua ba mẫu xóa sai số ở từng đỉnh. Gần chỗ cắt, đường cong dốc và gần như thẳng, nên đoạn thẳng nối hai mẫu cho thời điểm khá chính xác.
+Vì sao phải khớp parabol? Gần đỉnh, đường cong phẳng, nên mẫu lệch nửa bước chỉ đọc thấp hơn chút ít. Riêng mẫu cao nhất cho đỉnh đầu thấp hơn \qty{1.3}{\%}. Ở đây đỉnh thứ hai cũng đọc thấp gần như vậy, nên $\Lambda$ đúng tới \qty{0.1}{\%}. Đó là may mắn, vì nó tùy vào chỗ các mẫu rơi xuống. Parabol qua ba mẫu xóa phần lớn sai số ở từng đỉnh, ở đây chỉ còn \qty{0.2}{\%}. Gần chỗ cắt, đường cong dốc và gần như thẳng, nên đoạn thẳng nối hai mẫu cho thời điểm khá chính xác.
 
 Các cực chứa mọi thông tin về đáp ứng bậc thang. Từ $\alpha$ và $\omega_\mathrm{d}$, @ex:lpl-rlc-step dự đoán cả đường cong, đỉnh tại $\pi/\omega_\mathrm{d}$ và giá trị cuối. Đó là công dụng của hàm truyền: hai số trong mặt phẳng $s$ đại diện cho toàn bộ đáp ứng.
 

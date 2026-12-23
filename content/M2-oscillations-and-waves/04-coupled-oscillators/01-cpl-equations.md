@@ -2,7 +2,7 @@
 title: The equations of two coupled oscillators
 ---
 
-Chapter 1 studied one mass on one spring. Its equation $m\ddot x = -kx$ (@eq:oscillator) has one unknown, and its solution is one cosine with the angular frequency $\omega_0 = \sqrt{k/m}$. Now we join two such oscillators with a third spring. The force on each mass then depends on the position of the other mass, and the two equations of motion must be solved together. We say that the two oscillators are **coupled oscillators**.
+Hold the slack string lightly between two fingers while the first bottle swings, and you feel a small tug on each swing. That tug is all that the second bottle gets. To see how it can be enough, we start with a simpler pair. The mass on a spring of Chapter 1 has the equation $m\ddot x = -kx$ (@eq:oscillator), with one unknown. Its solution is one cosine with the angular frequency $\omega_0 = \sqrt{k/m}$. Now we join two such oscillators with a third spring. The force on each mass then depends on the position of the other mass, so we must solve the two equations of motion together. We say that the two oscillators are **coupled oscillators**.
 
 ## Two blocks and three springs
 

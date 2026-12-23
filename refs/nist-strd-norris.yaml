@@ -1,0 +1,10 @@
+key: nist-strd-norris
+type: web
+authors: [National Institute of Standards and Technology]
+title: "Statistical Reference Datasets, Linear Least Squares Regression: Norris"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://www.itl.nist.gov/div898/strd/lls/data/LINKS/DATA/Norris.dat
+accessed: 2026-12-22
+open: true
+note: The 36 pairs of the NIST calibration of ozone monitors by J. Norris, with the certified intercept, slope, their standard deviations, the residual standard deviation, R-squared and the analysis of variance, computed by NIST in 500-digit arithmetic and printed to 15 significant digits. The page carries no date; the year is that of reading. A work of the U.S. government. The data set nist-strd-norris of F2 Chapter 9.

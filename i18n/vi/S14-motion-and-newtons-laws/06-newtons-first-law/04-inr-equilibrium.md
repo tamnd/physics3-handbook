@@ -31,7 +31,7 @@ Một chiếc ô tô chuyển động với vận tốc không đổi cũng ở 
 Trọng lượng của một vật có khối lượng $m$ là $mg$, với $g = \const{g}$. Nó tính bằng niutơn khi khối lượng tính bằng kilôgam, và Chương 9 giải thích quy tắc này.
 
 ::: example ex:inr-car (Lực cản lên một chiếc ô tô chạy với tốc độ không đổi)
-Một chiếc ô tô có khối lượng $m = \qty{1300}{kg}$ chạy với tốc độ không đổi \qty{100}{km/h} trên một con đường thẳng và bằng phẳng. Mặt đường đẩy nó về phía trước với một lực \qty{450}{N}, và lực cản lăn của các lốp xe là \qty{130}{N} (các giá trị bịa ra, gần với các giá trị của một ô tô thật). Hãy tìm lực cản của không khí lên ô tô, và lực đẩy của mặt đường lên nó theo hướng lên.
+Một chiếc ô tô có khối lượng $m = \qty{1300}{kg}$ chạy với tốc độ không đổi \qty{100}{km/h} trên một con đường thẳng và bằng phẳng. Mặt đường đẩy nó về phía trước với một lực \qty{450}{N}, và lực cản lăn của các lốp xe là \qty{130}{N} (các số liệu giả định, gần với các giá trị của một ô tô thật). Hãy tìm lực cản của không khí lên ô tô, và lực đẩy của mặt đường lên nó theo hướng lên.
 
 Hệ quy chiếu: mặt đường. Vận tốc của ô tô không đổi so với mặt đường, nên hợp lực tác dụng lên ô tô bằng không, theo phương dọc mặt đường và theo phương thẳng đứng, @fig:inr-eq-car.
 
@@ -53,7 +53,7 @@ Lực đẩy về phía trước của mặt đường không phải là một "
 Một người nhảy dù rơi nhanh trước khi dù của cô mở. Khi dù mở, cô chậm lại nhanh chóng, và sau vài giây cô rơi với tốc độ không đổi vài mét mỗi giây. Từ đó trở đi vận tốc của cô không đổi, nên cô ở trạng thái cân bằng.
 
 ::: example ex:inr-parachute (Lực kéo của một chiếc dù)
-Một người nhảy dù có khối lượng $m = \qty{75}{kg}$ rơi thẳng xuống với tốc độ không đổi \qty{5.0}{m/s} dưới một chiếc dù đã mở (các giá trị bịa ra). Các dây dù kéo cô lên. Hãy tìm độ lớn của lực kéo này.
+Một người nhảy dù có khối lượng $m = \qty{75}{kg}$ rơi thẳng xuống với tốc độ không đổi \qty{5.0}{m/s} dưới một chiếc dù đã mở (các số liệu giả định). Các dây dù kéo cô lên. Hãy tìm độ lớn của lực kéo này.
 
 Vật: người nhảy dù, không tính chiếc dù. Hai lực tác dụng lên cô, @fig:inr-eq-parachute. Trọng lượng của cô kéo cô xuống, và các dây dù kéo cô lên. Không khí cũng đẩy lên người cô, nhưng ở \qty{5.0}{m/s} lực đẩy này nhỏ, và ví dụ bỏ qua nó.
 

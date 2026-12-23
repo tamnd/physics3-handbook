@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-08-chi-square.py in Vietnamese.
+'$\text{density}$': '$\text{mật độ}$'
+'$\text{area}\ 0.0007$': '$\text{diện tích}\ 0.0007$'
+'(a)~2 degrees of freedom': '(a)~2 bậc tự do'
+'(b)~3 degrees of freedom': '(b)~3 bậc tự do'
+'Two panels of a probability density against chi-square. (a) For 2 degrees of freedom, on an axis from 0 to 8: the curve falls from its highest value at 0. A vertical line at 1.06 is labelled chi-square = 1.06, and the area under the curve to the right of it is shaded and labelled 0.59. (b) For 3 degrees of freedom, on an axis from 0 to 20: the curve rises from 0 to a peak near 1 and falls to almost nothing by 12. A vertical line at 17.05, far to the right, is labelled chi-square = 17.05, and a label area 0.0007 points to the curve beyond it.': 'Hai hình của một mật độ xác suất theo khi bình phương. (a) Với 2 bậc tự do, trên một trục từ 0 đến 8: đường cong giảm từ giá trị cao nhất tại 0. Một đường thẳng đứng ở 1,06 ghi khi bình phương = 1,06, và diện tích dưới đường cong ở bên phải nó được tô màu và ghi 0,59. (b) Với 3 bậc tự do, trên một trục từ 0 đến 20: đường cong tăng từ 0 tới một đỉnh gần 1 rồi giảm gần như về không trước 12. Một đường thẳng đứng ở 17,05, xa về bên phải, ghi khi bình phương = 17,05, và một nhãn diện tích 0,0007 chỉ vào phần đường cong bên phải nó.'

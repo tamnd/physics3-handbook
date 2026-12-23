@@ -31,7 +31,7 @@ Phép chồng chất. Lực $\mathbf{F}_1$ do điện tích dương $q_1$ đẩy
 Để dùng @eq:chg-superposition, hãy theo bốn bước. Vẽ các điện tích và chọn các trục. Vẽ mỗi lực tác dụng lên $q$ thành một mũi tên, với hướng suy ra từ các dấu. Tính độ lớn của mỗi lực bằng @eq:chg-coulomb-magnitude. Rồi cộng các thành phần. Mỗi ví dụ dưới đây đều theo các bước này, với một giản đồ vectơ cho mỗi lực.
 
 ::: example ex:chg-right-angle (Hai lực vuông góc)
-Một điện tích $q_1 = +\qty{2.0}{µC}$ đặt tại gốc toạ độ. Một điện tích $q_2 = \qty{-3.0}{µC}$ đặt tại $x = \qty{0.30}{m}$ trên trục $x$, và $q_3 = +\qty{5.0}{µC}$ đặt tại $y = \qty{0.40}{m}$ trên trục $y$. Tìm lực tác dụng lên $q_1$.
+Một điện tích $q_1 = +\qty{2.0}{µC}$ đặt tại gốc tọa độ. Một điện tích $q_2 = \qty{-3.0}{µC}$ đặt tại $x = \qty{0.30}{m}$ trên trục $x$, và $q_3 = +\qty{5.0}{µC}$ đặt tại $y = \qty{0.40}{m}$ trên trục $y$. Tìm lực tác dụng lên $q_1$.
 
 Điện tích $q_2$ trái dấu, nên nó hút $q_1$ về phía nó, theo hướng $+x$. Điện tích $q_3$ cùng dấu, nên nó đẩy $q_1$ ra xa, theo hướng $-y$, @fig:chg-right-angle. Độ lớn các lực là
 
@@ -101,7 +101,7 @@ Các lực tác dụng lên một đỉnh của hình vuông. Do tính đối x�
 Tính đối xứng giúp bớt công tính toán. Trước khi tính, hãy hỏi phần nào của các lực phải triệt tiêu. Trong @ex:chg-square, cách sắp xếp không thay đổi khi lấy đối xứng qua đường chéo đi qua đỉnh đang xét, nên hợp lực không thể lệch về phía nào của đường chéo đó.
 
 ::: example ex:chg-ring (Một vòng điện tích)
-$N \ge 2$ điện tích bằng nhau $q$ đặt cách đều trên một vòng tròn bán kính $R$ trong mặt phẳng $xy$, tâm tại gốc toạ độ. Một điện tích $Q$ nằm trên trục của vòng ở độ cao $z$. Tìm lực tác dụng lên $Q$.
+$N \ge 2$ điện tích bằng nhau $q$ đặt cách đều trên một vòng tròn bán kính $R$ trong mặt phẳng $xy$, tâm tại gốc tọa độ. Một điện tích $Q$ nằm trên trục của vòng ở độ cao $z$. Tìm lực tác dụng lên $Q$.
 
 Mỗi điện tích trên vòng cách $Q$ một khoảng $\sqrt{R^2 + z^2}$, nên mỗi điện tích đẩy với cùng độ lớn $k qQ/(R^2 + z^2)$, dọc theo đường thẳng từ điện tích đó đến $Q$, @fig:chg-ring. Mỗi lực có một thành phần dọc theo trục và một thành phần nằm ngang, hướng ra xa trục. Khi $N$ chẵn, mỗi điện tích trên vòng có một điện tích đối xứng ở phía bên kia vòng, và các thành phần nằm ngang của chúng triệt tiêu nhau. Khi $N$ lẻ, tổng các thành phần nằm ngang vẫn bằng không, do tính đối xứng khi quay vòng một góc $360^\circ/N$. Thành phần dọc trục của mỗi lực bằng độ lớn của lực nhân với $z / \sqrt{R^2 + z^2}$. Vậy
 

@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-05-wall.py in Vietnamese.
+'$14.5\ {}^\circ\mathrm{C}$': '$14{,}5\ {}^\circ\mathrm{C}$'
+'$17.2\ {}^\circ\mathrm{C}$': '$17{,}2\ {}^\circ\mathrm{C}$'
+'(a)~bare brick': '(a)~gạch trần'
+'(b)~brick and glass wool': '(b)~gạch và bông thủy tinh'
+'Two graphs of the temperature against the position, from a room at 20 degrees to a night at 0 degrees. (a) Through a bare brick wall: the inner face is at 14.5 degrees, and the temperature falls along a straight line to 1.7 degrees at the outer face. (b) Through the same wall with glass wool outside: the inner face is at 19.2 degrees, the brick falls only to 17.2 degrees, and the glass wool takes the fall to 0.3 degrees.': 'Hai đồ thị nhiệt độ theo vị trí, từ căn phòng 20 độ ra trời đêm 0 độ. (a) Qua bức tường gạch trần: mặt trong ở 14,5 độ, và nhiệt độ giảm theo một đường thẳng xuống 1,7 độ ở mặt ngoài. (b) Qua cùng bức tường ấy khi có bông thủy tinh phía ngoài: mặt trong ở 19,2 độ, trong lớp gạch nhiệt độ chỉ giảm xuống 17,2 độ, còn lớp bông thủy tinh đưa nhiệt độ xuống 0,3 độ.'
+'brick': 'gạch'
+'wool': 'bông'

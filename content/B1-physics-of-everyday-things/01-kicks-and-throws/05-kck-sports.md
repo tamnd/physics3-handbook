@@ -12,8 +12,8 @@ We kick the football of @sec:kck-magnus at $\qty{25}{m/s}$ with $C_\mathrm{D} = 
 
 The reason is in @fig:kck-free-kick. With no air the path is a parabola, symmetric about its top. A parabola that rises $\qty{2}{m}$ over the first $\qty{9.15}{m}$ comes down too little by $\qty{25}{m}$, except in a narrow band of angles. The drag slows the ball, by 28 percent over $\qty{25}{m}$ on a level path (@sec:kck-drag), so the second half of the flight takes longer and the ball has more time to fall. The path dips. At $\qty{19}{°}$ the ball with air passes the goal line $\qty{1.6}{m}$ up, and the ball with no air passes $\qty{3.2}{m}$ up, over the bar. The top view of the figure shows the side force at work too: the ball curves $\qty{4.4}{m}$ to the side by the goal line, near the $\qty{4.26}{m}$ of the circle in @ex:kck-curve-radius.
 
-::: figure fig:kck-free-kick {fig=b1-01-free-kick width=1 interactive=kck-free-kick}
-A free kick at $\qty{25}{m/s}$ and $\qty{19}{°}$, computed with drag and spin (solid) and with no air (dashed). (a) The side view, with the wall of $\qty{2.0}{m}$ at $\qty{9.15}{m}$ and the bar of $\qty{2.44}{m}$ at $\qty{25}{m}$. (b) The top view: the sideways shift. In the moving figure, sliders set the speed, the elevation and the spin.
+::: figure fig:kck-free-kick {fig=b1-01-free-kick width=1}
+A free kick at $\qty{25}{m/s}$ and $\qty{19}{°}$, computed with drag and spin (solid) and with no air (dashed). (a) The side view, with the wall of $\qty{2.0}{m}$ at $\qty{9.15}{m}$ and the bar of $\qty{2.44}{m}$ at $\qty{25}{m}$. (b) The top view: the sideways shift.
 :::
 
 ## Topspin in tennis
@@ -83,8 +83,8 @@ The five college shot-putters of Linthorne's study released the shot at 31 to $\
 
 @fig:kck-shot puts the speed and the height of Athlete 1 into the flight distance. The best angle is then $\qty{31.2}{°}$, with $\qty{16.54}{m}$, close to the $\qty{31.3}{°}$ that Linthorne found with this method [@linthorne2001]. Athlete 1 threw at $\qty{34.1}{°}$ [@linthorne2001], where the model gives $\qty{16.46}{m}$, only $\qty{8}{cm}$ less. A throw at the $\qty{41.9}{°}$ of a fixed speed would give $\qty{15.47}{m}$. The best angle for a real thrower comes from the athlete, not from the shot.
 
-::: figure fig:kck-shot {fig=b1-01-shot width=1 interactive=kck-shot-put}
-(a) The release speed against the release angle for Athlete 1 of Linthorne [@linthorne2001], from his model. (b) The flight distance against the angle, for this athlete with his speed and release height (solid), and for a fixed speed of $\qty{13}{m/s}$ from $\qty{2.1}{m}$ (dashed). The dots mark the best angles. In the moving figure, sliders set the release speed, the height and the rate at which the speed falls with the angle.
+::: figure fig:kck-shot {fig=b1-01-shot width=1}
+(a) The release speed against the release angle for Athlete 1 of Linthorne [@linthorne2001], from his model. (b) The flight distance against the angle, for this athlete with his speed and release height (solid), and for a fixed speed of $\qty{13}{m/s}$ from $\qty{2.1}{m}$ (dashed). The dots mark the best angles.
 :::
 
 ::: check chk:kck-sports

@@ -263,7 +263,7 @@ có độ lớn $(\pi/\tau)\,2\lvert\cos(\omega\tau/2)\rvert/\lvert(\pi/\tau)^2 
 
 (c) Tại \qty{880}{Hz}, ba độ dài cho $\omega_0\tau = 0{,}5529$, $1{,}6588$ và $5{,}5292$. Thừa số bằng $0{,}99278$, $0{,}93638$ và $0{,}44326$. Tắt dần làm các số này đổi chưa tới một phần $3000$: tính đủ tích phân $C$ cho $0{,}99278$, $0{,}93639$ và $0{,}44337$.
 
-(d) Thừa số bằng không khi hàm cos bằng không mà mẫu số khác không, lần đầu tại $\omega_0\tau/2 = 3\pi/2$. Tại $\omega_0\tau = \pi$, hàm cos và mẫu số cùng triệt tiêu, và thừa số ở đó bằng $\pi/4$. Vậy cú đẩy đầu tiên không để lại tiếng ngân kéo dài $\tau = 3\pi/\omega_0 = 3/2f_0 = \qty{1.705}{ms}$, một chu kì rưỡi. Cú đẩy như thế làm khối lượng nhanh lên và chậm lại bằng nhau.
+(d) Thừa số bằng không khi hàm cos bằng không mà mẫu số khác không, lần đầu tại $\omega_0\tau/2 = 3\pi/2$. Tại $\omega_0\tau = \pi$, hàm cos và mẫu số cùng triệt tiêu, và thừa số ở đó bằng $\pi/4$. Vậy cú đẩy đầu tiên không để lại tiếng ngân kéo dài $\tau = 3\pi/\omega_0 = 3/2f_0 = \qty{1.705}{ms}$, một chu kì rưỡi. Cú đẩy như thế làm vật nhanh lên rồi chậm lại một lượng bằng nhau.
 :::
 
 ::: answer exr:dlt-swing-kicks

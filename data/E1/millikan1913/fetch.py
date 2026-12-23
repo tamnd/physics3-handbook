@@ -91,7 +91,7 @@ def main():
     os.makedirs(out, exist_ok=True)
     pdf = os.path.join(out, "PhysRev.2.109.pdf")
     if not os.path.exists(pdf):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-handbook-fetch"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req) as r, open(pdf, "wb") as f:
             f.write(r.read())
     if sha256(pdf) != sums()["PhysRev.2.109.pdf"]:

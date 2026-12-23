@@ -33,7 +33,7 @@ Hai lực của @exr:two-forces-angle, nhìn từ trên xuống.
 :::
 
 ::: exercise exr:kibble-power {level=2 kind=estimation}
-Ở chế độ chuyển động của một cân Kibble, cuộn dây chuyển động với tốc độ 2 mm/s. Ở chế độ cân, nó giữ một khối lượng \qty{1}{kg}. (a) Dùng @eq:kibble để tìm tích $UI$. (b) Hiệu điện thế ở chế độ chuyển động vào khoảng 1 V. Ở chế độ cân, cuộn dây phải mang dòng điện bao nhiêu? (c) Để đạt độ chính xác 1 phần $10^8$, cân phải biết tốc độ chính xác đến mức nào?
+Ở chế độ chuyển động của một cân Kibble, cuộn dây chuyển động với tốc độ 2 mm/s. Ở chế độ cân, nó giữ một khối lượng \qty{1}{kg}. (a) Dùng @eq:kibble để tìm tích $UI$. (b) Hiệu điện thế ở chế độ chuyển động vào khoảng 1 V. Ở chế độ cân, cuộn dây phải mang dòng điện bao nhiêu? (c) Để đạt độ chính xác 1 phần trong $10^8$, cân phải biết tốc độ chính xác đến mức nào?
 :::
 
 ## Định luật 2
@@ -61,7 +61,7 @@ Thang máy của @exr:lift-scale-rope.
 ## Định luật 3
 
 ::: exercise exr:book-pairs {level=1 kind=computation}
-Một quyển sách \qty{1.2}{kg} nằm trên bàn, và một bàn tay ấn xuống nó với lực \qty{5.0}{N}. (a) Vẽ giản đồ lực của quyển sách và tìm phản lực pháp tuyến của mặt bàn. (b) Với mỗi lực tác dụng lên quyển sách, hãy nêu cặp lực tương tác của nó: vật tác dụng lực, vật chịu lực, độ lớn và hướng của lực.
+Một quyển sách \qty{1.2}{kg} nằm trên bàn, và một bàn tay ấn xuống nó với lực \qty{5.0}{N}. (a) Vẽ giản đồ lực của quyển sách và tìm phản lực pháp tuyến của mặt bàn. (b) Với mỗi lực tác dụng lên quyển sách, hãy nêu lực cùng cặp tương tác với nó: vật tác dụng lực, vật chịu lực, độ lớn và hướng của lực.
 :::
 
 ## Giản đồ lực và hệ vật

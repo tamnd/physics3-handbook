@@ -46,7 +46,7 @@ reviewed_by: ""
 ::: answer chk:tel-across-spectrum
 1. Từ mực nước biển, một kính thiên văn có thể quan sát cửa sổ quang học, từ khoảng $\qty{300}{nm}$ đến $\qty{1}{\mu m}$, và cửa sổ vô tuyến, từ khoảng $\qty{1}{cm}$ đến $\qty{20}{m}$, cùng với vài dải hẹp của hồng ngoại. Tia gamma, tia X, tử ngoại dưới $\qty{300}{nm}$, phần lớn hồng ngoại và các sóng vô tuyến dài nhất cần một kính thiên văn ở trên không khí.
 2. Theo @eq:tel-air-column, cột không khí tỉ lệ với áp suất, nên phần đó là $\qty{54.0}{kPa}$ chia cho $\const{atm}$, tức 0,533. Gần một nửa không khí, và phần lớn hơi nước của nó, nằm dưới ALMA.
-3. Kính thiên văn, mái vòm của nó và không khí có nhiệt độ khoảng $\qty{300}{K}$, và theo định luật Wien chúng phát sáng mạnh nhất gần $\qty{10}{\mu m}$. Trong hồng ngoại, ánh sáng này lấn át các nguồn mờ, nên kính thiên văn và máy ảnh của nó được làm lạnh. Ánh sáng khả kiến có bước sóng ngắn hơn 20 lần, ở đó một vật ở $\qty{300}{K}$ gần như không phát ra gì.
+3. Kính thiên văn, mái vòm của nó và không khí có nhiệt độ khoảng $\qty{300}{K}$, và theo định luật Wien chúng phát sáng mạnh nhất gần $\qty{10}{\mu m}$. Trong hồng ngoại, ánh sáng này lấn át các nguồn mờ, nên kính thiên văn và máy ảnh của nó được làm lạnh. Ánh sáng nhìn thấy có bước sóng ngắn hơn 20 lần, ở đó một vật ở $\qty{300}{K}$ gần như không phát ra gì.
 :::
 
 ## Bài tập
@@ -174,11 +174,11 @@ Theo hướng đã chọn, chỉ tọa độ $y$ của mỗi điểm là quan tr
 :::
 
 ::: answer exr:tel-balloon
-(a) $\qty{29.3}{kg/m^2}$. (b) 0,355 ở $\qty{30}{keV}$ và 0,637 ở $\qty{100}{keV}$. (c) 0,126. (d) $10^{-159}$, không có phôtôn nào.
+(a) $\qty{29.3}{kg/m^2}$. (b) 0,355 ở $\qty{30}{keV}$ và 0,637 ở $\qty{100}{keV}$. (c) 0,126. (d) $10^{-159}$, không có photon nào.
 :::
 
 ::: solution exr:tel-balloon
-(a) Theo @eq:tel-air-column, $\Sigma = p/g = \qty{287}{Pa}/\const{g} = \qty{29.3}{kg/m^2}$, bằng 0,28 phần trăm cột không khí ở mực nước biển. (b) Ở $\qty{30}{keV}$, $\kappa = \qty{0.03538}{m^2/kg}$ và $\kappa\Sigma = 1{,}035$, nên theo @eq:tel-attenuation phần còn lại là $e^{-1{,}035} = 0{,}355$. Ở $\qty{100}{keV}$, $\kappa\Sigma = 0{,}01541 \times 29{,}27 = 0{,}451$ và $e^{-0{,}451} = 0{,}637$. (c) Cột không khí trên đường xiên lớn gấp đôi, nên phần còn lại là $e^{-2{,}071} = 0{,}355^2 = 0{,}126$. Một nguồn thấp trên bầu trời mất phần lớn phôtôn của nó ngay cả ở độ cao của khí cầu. (d) Ở mực nước biển $\Sigma = \qty{10329}{kg/m^2}$, $\kappa\Sigma = 365{,}4$, và $e^{-365{,}4} = 10^{-158{,}7}$. Không một phôtôn nào tới được.
+(a) Theo @eq:tel-air-column, $\Sigma = p/g = \qty{287}{Pa}/\const{g} = \qty{29.3}{kg/m^2}$, bằng 0,28 phần trăm cột không khí ở mực nước biển. (b) Ở $\qty{30}{keV}$, $\kappa = \qty{0.03538}{m^2/kg}$ và $\kappa\Sigma = 1{,}035$, nên theo @eq:tel-attenuation phần còn lại là $e^{-1{,}035} = 0{,}355$. Ở $\qty{100}{keV}$, $\kappa\Sigma = 0{,}01541 \times 29{,}27 = 0{,}451$ và $e^{-0{,}451} = 0{,}637$. (c) Cột không khí trên đường xiên lớn gấp đôi, nên phần còn lại là $e^{-2{,}071} = 0{,}355^2 = 0{,}126$. Một nguồn thấp trên bầu trời mất phần lớn photon của nó ngay cả ở độ cao của khí cầu. (d) Ở mực nước biển $\Sigma = \qty{10329}{kg/m^2}$, $\kappa\Sigma = 365{,}4$, và $e^{-365{,}4} = 10^{-158{,}7}$. Không một photon nào tới được.
 :::
 
 ::: answer exr:tel-which-band
@@ -186,7 +186,7 @@ Theo hướng đã chọn, chỉ tọa độ $y$ của mỗi điểm là quan tr
 :::
 
 ::: solution exr:tel-which-band
-Tích $hc$ bằng $\qty{1239.8}{eV}$ nhân với $\qty{1}{nm}$. (a) $E = \qty{1239.8}{eV} \times \qty{1e-9}{m}/\qty{0.21106}{m} = \qty{5.87e-6}{eV}$. Bước sóng này nằm trong cửa sổ vô tuyến, và các chảo trên mặt đất như FAST quan sát được nó. (b) $E = \qty{1239.8}{eV}/121{,}567 = \qty{10.20}{eV}$. Ôzôn, ôxi và nitơ chặn mọi ánh sáng dưới $\qty{300}{nm}$, nên vạch này cần một kính thiên văn trong không gian như Hubble, kính xuống tới $\qty{115}{nm}$. (c) $E = \qty{1239.8}{eV}/850000 = \qty{1.46e-3}{eV}$. Bước sóng này nằm trong cửa sổ trong một phần của các sóng milimét, nơi hơi nước hấp thụ nhiều ánh sáng. ALMA quan sát nó từ độ cao $\qty{5000}{m}$ trong một sa mạc khô, và Herschel đã quan sát nó từ không gian. (d) $\lambda = \qty{1.2398}{nm} \times (\qty{1}{keV}/\qty{6.4}{keV}) = \qty{0.194}{nm}$. Theo @fig:tel-xray-depth, một nửa số phôtôn này mất đi ở giữa độ cao $\qty{68}{km}$ và $\qty{74}{km}$, cao hơn mọi khí cầu rất nhiều. Vạch này cần một kính thiên văn trong không gian như Chandra.
+Tích $hc$ bằng $\qty{1239.8}{eV}$ nhân với $\qty{1}{nm}$. (a) $E = \qty{1239.8}{eV} \times \qty{1e-9}{m}/\qty{0.21106}{m} = \qty{5.87e-6}{eV}$. Bước sóng này nằm trong cửa sổ vô tuyến, và các chảo trên mặt đất như FAST quan sát được nó. (b) $E = \qty{1239.8}{eV}/121{,}567 = \qty{10.20}{eV}$. Ôzôn, ôxi và nitơ chặn mọi ánh sáng dưới $\qty{300}{nm}$, nên vạch này cần một kính thiên văn trong không gian như Hubble, kính xuống tới $\qty{115}{nm}$. (c) $E = \qty{1239.8}{eV}/850000 = \qty{1.46e-3}{eV}$. Bước sóng này nằm trong cửa sổ trong một phần của các sóng milimét, nơi hơi nước hấp thụ nhiều ánh sáng. ALMA quan sát nó từ độ cao $\qty{5000}{m}$ trong một sa mạc khô, và Herschel đã quan sát nó từ không gian. (d) $\lambda = \qty{1.2398}{nm} \times (\qty{1}{keV}/\qty{6.4}{keV}) = \qty{0.194}{nm}$. Theo @fig:tel-xray-depth, một nửa số photon này mất đi ở giữa độ cao $\qty{68}{km}$ và $\qty{74}{km}$, cao hơn mọi khí cầu rất nhiều. Vạch này cần một kính thiên văn trong không gian như Chandra.
 :::
 
 ## Thí nghiệm: bầu trời của bạn tối đến mức nào?

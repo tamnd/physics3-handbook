@@ -1,0 +1,65 @@
+# F1, chapter 6, fig:smy-wakes. Sketches of the flow past a long cylinder at four values of Re, as
+# figs/F1/f1-06-wakes.py: the lines close behind it at Re = 1, two eddies stay behind it at Re = 20, a street of
+# vortices at Re = 100 and a wide turbulent wake at Re = 10^4. The reader sets Re as a power of ten. The panel of the
+# regime of that Re has its frame in the accent, and a strip below shows the bounds of the regimes of the text on a
+# log axis of Re, the band of the regime and a ring at the Re. At the start value, Re = 100, the panels are the still
+# picture with the frame on the panel Re = 100.
+inputs:
+  - key: k
+    label:
+      en: "Power of ten, <var>k</var>, in Re = 10<sup><var>k</var></sup>"
+      vi: "Số mũ <var>k</var> trong Re = 10<sup><var>k</var></sup>"
+    min: -1
+    max: 5
+    step: 0.05
+    start: 2
+readout:
+  - key: Re
+    label:
+      en: "Reynolds number, Re"
+      vi: "số Reynolds, Re"
+    unit: ""
+    digits: 1
+say:
+  steady:
+    en: "At Re = {Re} the wake is steady, as below 49 for every long smooth cylinder. At small Re the lines close behind the cylinder; at larger Re two eddies form behind it and stay there."
+    vi: "Tại Re = {Re}, vệt sau hình trụ là dừng, như với mọi hình trụ dài và nhẵn khi Re dưới 49. Khi Re nhỏ, các đường dòng khép lại phía sau hình trụ; khi Re lớn hơn, hai xoáy hình thành phía sau nó và nằm yên ở đó."
+  street:
+    en: "At Re = {Re}, between 49 and about 190, the eddies break away from the two sides in turn and form two rows of vortices that move downstream, a vortex street."
+    vi: "Tại Re = {Re}, giữa 49 và khoảng 190, các xoáy lần lượt tách ra từ hai bên và tạo thành hai hàng xoáy trôi theo dòng chảy, một dãy xoáy."
+  street3d:
+    en: "At Re = {Re}, above about 190, the vortices become three-dimensional, but the shedding in turn goes on."
+    vi: "Tại Re = {Re}, trên khoảng 190, các xoáy trở thành ba chiều, nhưng sự tách xoáy lần lượt vẫn tiếp tục."
+  turbulent:
+    en: "At Re = {Re}, from about 1000 on, the layers that leave the sides of the cylinder become turbulent close to the body, and the wake behind them is turbulent."
+    vi: "Tại Re = {Re}, từ khoảng 1000 trở lên, các lớp rời hai bên hình trụ trở nên rối ngay gần vật, và vệt phía sau chúng là rối."
+checks:
+  # The start value, Re = 100: sec The pattern of the flow, from 49 to about 190 a vortex street (williamson1996);
+  # chk:smy-reynolds 2, a wire of 0.30 mm in a wind of 5.0 m/s, has Re = 99.8 and sheds a street (the solutions)
+  - in: {}
+    out: {Re: 100, say: street}
+  # The panels Re = 1 and Re = 20 of the still: the wake is steady below Re = 49
+  - in: {k: 0}
+    out: {Re: 1, say: steady}
+  - in: {k: 1.3}
+    out: {Re: 19.952623149688797, say: steady}
+  # Each side of the bound 49
+  - in: {k: 1.65}
+    out: {Re: 44.6683592150963, say: steady}
+  - in: {k: 1.7}
+    out: {Re: 50.11872336272722, say: street}
+  # Each side of the bound 190
+  - in: {k: 2.25}
+    out: {Re: 177.82794100389228, say: street}
+  - in: {k: 2.3}
+    out: {Re: 199.52623149688787, say: street3d}
+  # Between about 190 and 10^3, the vortices in three dimensions
+  - in: {k: 2.95}
+    out: {Re: 891.2509381337459, say: street3d}
+  # The turbulent layers from about 10^3, and the ends of the slider
+  - in: {k: 3}
+    out: {Re: 1000, say: turbulent}
+  - in: {k: -1}
+    out: {Re: 0.1, say: steady}
+  - in: {k: 5}
+    out: {Re: 100000, say: turbulent}

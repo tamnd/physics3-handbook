@@ -2,7 +2,7 @@
 title: Gauss's law
 ---
 
-We now compute the flux of the field of a point charge through a closed surface. First the surface is a sphere with the charge at its centre. Then the surface has any shape, the charge sits anywhere inside it or outside it, and there are many charges. At each step the answer stays simple.
+In @fig:gau-predict you counted the lines that leave each curve minus the lines that enter it. We now do the same with the field itself, and compute the flux of a point charge through a closed surface. First the surface is a sphere with the charge at its centre. Then the surface has any shape, the charge sits anywhere inside it or outside it, and there are many charges. At each step the answer stays simple.
 
 ## A charge at the centre of a sphere
 

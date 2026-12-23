@@ -1,12 +1,12 @@
 ---
 title: Lò xo
 source: content/M1-mechanics/04-everyday-forces/04-springs.md
-source_hash: "9e0e371a"
+source_hash: "8972c843"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
-Chương 3 đã dùng lò xo để đo lực mà không cần một định luật nào về lò xo: những lò xo giống nhau giãn như nhau thì cho những lực bằng nhau. Mục này đưa ra định luật đó. Khi độ giãn nhỏ, lực của lò xo tỉ lệ với độ giãn của nó. Định luật này là một mô hình, và giống mô hình ma sát, nó có một vùng mà nó đúng và một giới hạn mà ở đó nó sai.
+Ở Chương 3, bạn đo lực bằng lò xo mà không cần định luật nào về lò xo: những lò xo giống nhau, giãn như nhau, cho những lực bằng nhau. Nhưng chỉ một lò xo và một cây thước đã là một dụng cụ đo tiện hơn nhiều, nếu bạn biết lực của nó tăng thế nào theo độ giãn. Quy luật rất đơn giản: khi độ giãn nhỏ, lực tỉ lệ với độ giãn. Đây là một mô hình, và giống mô hình ma sát, nó đúng trong một vùng và sai khi vượt quá một giới hạn.
 
 ## Định luật Hooke
 
@@ -70,7 +70,7 @@ $$ x_1 = \frac{\qty{19.62}{N}}{\qty{200}{N/m}} = \qty{9.81}{cm}, \qquad x_2 = \f
 
 ## Vật gắn với lò xo
 
-Đặt một khối gỗ khối lượng $m$ trên một mặt bàn nằm ngang không ma sát, và nối nó với tường bằng một lò xo, như trong @fig:mass-on-spring. Kéo khối gỗ ra rồi thả tay. Trọng lượng và phản lực pháp tuyến triệt tiêu nhau, và lực nằm ngang duy nhất là lực lò xo. Với $x$ đo từ vị trí tự nhiên, định luật II Newton cho
+Đặt một khối gỗ khối lượng $m$ trên một mặt bàn nằm ngang không ma sát, và nối nó với tường bằng một lò xo, như trong @fig:mass-on-spring. Kéo khối gỗ ra rồi thả tay. Trọng lượng và phản lực pháp tuyến triệt tiêu nhau, và lực nằm ngang duy nhất là lực lò xo. Với $x$ đo từ vị trí tự nhiên, định luật 2 Newton cho
 $$ m\ddot{x} = -kx. $$ {#eq:oscillator}
 Bạn đã gặp phương trình này ở trường phổ thông, là phương trình của [dao động điều hòa]{.idx} (S17). Nghiệm của nó là một hàm côsin.
 

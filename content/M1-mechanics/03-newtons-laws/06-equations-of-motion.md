@@ -2,7 +2,7 @@
 title: Solving the equation of motion
 ---
 
-A free-body diagram and the second law give the equation of motion @eq:equation-of-motion, $m\ddot{x} = F(t, x, v)$. To predict the motion we must solve it. Three kinds of force give an equation that we can solve by hand: a force that depends only on the time, only on the velocity, or only on the position. For all other forces, a computer takes small steps in time. This section does the three cases by hand, fits a model of a [sprinter]{.idx key="sprinter model"} to a real race, and then makes the first steps of a numerical method.
+When a sprinter leaves the blocks, how hard does the ground push? No scale is under the track, but the times at each \qty{10}{m} are known, and in this section you will find the force from them. A free-body diagram and the second law give the equation of motion @eq:equation-of-motion, $m\ddot{x} = F(t, x, v)$. To predict the motion we must solve it. Three kinds of force give an equation that we can solve by hand: a force that depends only on the time, only on the velocity, or only on the position. For most other forces, a computer takes small steps in time. This section does the three cases by hand, fits a model of a [sprinter]{.idx key="sprinter model"} to a real race, and then makes the first steps of a numerical method.
 
 ## A force that depends on the time
 
@@ -26,7 +26,7 @@ A real kick has a force that first grows and then falls, over about \qty{10}{ms}
 
 ## A force that depends on the velocity
 
-The [drag]{.idx} of air or of water depends on the velocity. When the force is $F(v)$, the second law is $m\,\mathrm{d}v/\mathrm{d}t = F(v)$. Put all the $v$ on one side and $t$ on the other, and integrate both sides. This method is the separation of the variables (math3:N1, Chapter 17).
+Ride a bicycle faster, and the air pushes harder against you. The [drag]{.idx} of air or of water depends on the velocity. When the force is $F(v)$, the second law is $m\,\mathrm{d}v/\mathrm{d}t = F(v)$. Put all the $v$ on one side and $t$ on the other, and integrate both sides. This method is the separation of the variables (math3:N1, Chapter 17).
 
 ::: derivation der:linear-drag-velocity (The velocity under a constant force and a linear drag)
 A body of mass $m$ starts from rest. A constant force $F_0$ pushes it, and a drag $bv$ holds it back. Write $\tau = m/b$, so that the drag is $mv/\tau$. The second law is
@@ -46,7 +46,7 @@ The speed under a constant push $F_0/m$ = \qty{10}{N/kg} and a linear drag, from
 
 ## A force that depends on the position
 
-The force of a spring depends on the position. When the force is $F(x)$, we cannot separate $v$ from $t$, because $x$ is in the way. Multiply both sides of $m\,\mathrm{d}v/\mathrm{d}t = F(x)$ by $v = \mathrm{d}x/\mathrm{d}t$. The left side is the time derivative of $\tfrac{1}{2}mv^2$. Integrate over the time:
+The more you stretch a spring, the harder it pulls back: its force depends on the position. When the force is $F(x)$, we cannot separate $v$ from $t$, because $x$ is in the way. Multiply both sides of $m\,\mathrm{d}v/\mathrm{d}t = F(x)$ by $v = \mathrm{d}x/\mathrm{d}t$. The left side is the time derivative of $\tfrac{1}{2}mv^2$. Integrate over the time:
 $$ \tfrac{1}{2}mv^2 - \tfrac{1}{2}mv_0^2 = \int_{x_0}^{x} F(x')\,\mathrm{d}x'. $$ {#eq:force-of-x}
 This gives the speed at each position, and a second integral gives the time. The left side is the change of the kinetic energy, and the right side is the work of the force. Chapter 6 starts from this equation.
 
@@ -85,7 +85,7 @@ The laser record of the same race gives a top speed of \qty{12.34}{m/s} at \qty{
 The force on the sprinter. (a) The free-body diagram, averaged over one step: the weight $\mathbf{F}_g$, the push $\mathbf{F}_\text{ground}$ of the ground and the drag $\mathbf{F}_D$ of the air. (b) The net horizontal force per kilogram of the model, $(F_0/m)e^{-t/\tau}$. It falls to half its start value after $\tau\ln 2$ = \qty{0.86}{s}.
 :::
 
-How much of the drag term of the model is the air?
+The air does push the runner back, so part of the term $mv/\tau$ is real drag. An estimate shows how small this part is.
 
 ::: estimate est:sprinter-air-drag (The drag of the air on a sprinter)
 The drag of the air is $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chapter 4). Take the density of air $\rho = \qty{1.2}{kg/m^3}$ and, for an upright runner, a drag area $C_\mathrm{D}A$ of about \qty{0.4}{m^2}, a value that we assume. At \qty{12.2}{m/s} the drag is $\tfrac{1}{2} \times \qty{0.4}{m^2} \times \qty{1.2}{kg/m^3} \times (\qty{12.2}{m/s})^2 \approx \qty{36}{N}$. For a runner of \qty{90}{kg} the model term $mv/\tau$ at the same speed is $F_0 = \qty{890}{N}$. The air is about 4 percent of it. Most of the fall of the net force comes from the legs, not from the air.
@@ -93,7 +93,7 @@ The drag of the air is $\tfrac{1}{2}C_\mathrm{D}\rho Av^2$ (Chapter 4). Take the
 
 ## The Euler method
 
-Most forces depend on $t$, $x$ and $v$ together, and then no formula solves the equation. A computer then takes small steps in time. Write $x_n$ and $v_n$ for the position and the velocity at $t_n = n\,\Delta t$, with a step $\Delta t$. Over one short step, take the acceleration and the velocity as constant at their values at the start of the step:
+Many forces depend on $t$, $x$ and $v$ together, and then there is usually no formula that solves the equation. A computer then takes small steps in time. Write $x_n$ and $v_n$ for the position and the velocity at $t_n = n\,\Delta t$, with a step $\Delta t$. Over one short step, take the acceleration and the velocity as constant at their values at the start of the step:
 $$ v_{n+1} = v_n + a_n\,\Delta t, \qquad x_{n+1} = x_n + v_n\,\Delta t, \qquad a_n = \frac{F(t_n, x_n, v_n)}{m}. $$ {#eq:euler}
 This is the [Euler method]{.idx} (math3:N1, Chapter 17). Each step uses only what we know at the start of the step.
 

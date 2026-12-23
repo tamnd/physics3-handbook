@@ -25,12 +25,12 @@ reviewed_by: ""
 ::: answer chk:vec-dot-product
 1. $\mathbf{a} \cdot \mathbf{b} = 2 + 2 - 4 = 0$, nên góc là $90^\circ$. Cả hai vectơ đều có độ dài 3.
 2. Trọng lực hướng xuống, và độ dịch chuyển hướng xuống dọc theo mặt dốc, hợp với phương thẳng đứng góc $70^\circ$. Vậy $W = (\qty{200}{N})(\qty{4.0}{m})\cos 70^\circ = \qty{274}{J}$. Cùng con số đó nhận được từ trọng lượng nhân với độ giảm độ cao, $(\qty{4.0}{m})\sin 20^\circ = \qty{1.37}{m}$.
-3. Độ dài là $\sqrt{6{,}94^2 + 6{,}94^2}\ \mathrm{m/s^2}$, tức là $g$, như phải thế với một điện thoại đứng yên. Số đọc là $(0,\ g\cos\theta,\ g\sin\theta)$ với $\cos\theta = \sin\theta$, nên màn hình hợp với phương thẳng đứng góc $45^\circ$.
+3. Độ dài là $\sqrt{6{,}94^2 + 6{,}94^2}\ \mathrm{m/s^2}$, tức là $g$, đúng như với mọi điện thoại đứng yên. Số đọc là $(0,\ g\cos\theta,\ g\sin\theta)$ với $\cos\theta = \sin\theta$, nên màn hình hợp với phương thẳng đứng góc $45^\circ$.
 :::
 
 ::: answer chk:vec-cross-product
 1. Theo @eq:vec-cross-components, $\mathbf{a} \times \mathbf{b} = (0,\ 0,\ 1 \cdot 1 - 2 \cdot 3) = (0,\ 0,\ -5)$. Nó hướng theo $-z$, nên phép quay ngắn từ $\mathbf{a}$ đến $\mathbf{b}$ là theo chiều kim đồng hồ, khi nhìn từ $+z$. Các góc xác nhận điều đó: $\mathbf{a}$ ở $63{,}4^\circ$ và $\mathbf{b}$ ở $18{,}4^\circ$.
-2. Với $\mathbf{a} = (2,\ 0,\ 0)$ và $\mathbf{b} = (0,\ 3,\ 1)$, $\mathbf{a} \times \mathbf{b} = (0,\ -2,\ 6)$, có độ dài $\sqrt{40} = 6{,}32$. Tam giác là một nửa hình bình hành: diện tích của nó là \qty{3.16}{m^2}.
+2. Với $\mathbf{a} = (2,\ 0,\ 0)$ và $\mathbf{b} = (0,\ 3,\ 1)$, $\mathbf{a} \times \mathbf{b} = (0,\ -2,\ 6)$, có độ dài $\sqrt{40} = 6{,}32$. Tam giác là một nửa hình bình hành, nên có diện tích \qty{3.16}{m^2}.
 3. $\boldsymbol{\tau} = \mathbf{r} \times \mathbf{F} = (0,\ 0 \cdot 0 - 0{,}50 \cdot (-20),\ 0) = (0,\ 10,\ 0)\ \mathrm{N\,m}$. Mômen lực \qty{10}{N m} hướng theo $+y$: nó làm vật quay quanh trục $y$, từ $+z$ về phía $+x$.
 :::
 
@@ -43,23 +43,23 @@ reviewed_by: ""
 ::: answer chk:vec-complex
 1. $(2 - i)(1 + 3i) = 2 + 6i - i - 3i^2 = 5 + 5i$. Với thương, nhân cả tử và mẫu với $1 - 3i$: $(2 - i)(1 - 3i)/10 = (-1 - 7i)/10 = -0{,}1 - 0{,}7i$.
 2. $\lvert -1 - i \rvert = \sqrt{2}$, và điểm này nằm trong góc phần tư thứ ba, ở $225^\circ$. Vậy $-1 - i = \sqrt{2}\,e^{5\pi i/4} = \sqrt{2}\,e^{-3\pi i/4}$.
-3. $e^{2\pi i/3} = -\tfrac12 + i\tfrac{\sqrt{3}}{2}$. Lập phương của nó là $e^{2\pi i} = 1$: ba phép quay $120^\circ$ tạo thành một vòng đầy đủ.
+3. $e^{2\pi i/3} = -\tfrac12 + i\tfrac{\sqrt{3}}{2}$. Lập phương của số này là $e^{2\pi i} = 1$: ba phép quay $120^\circ$ tạo thành một vòng đầy đủ.
 :::
 
 ::: answer chk:vec-oscillations
 1. $2\cos\omega t$ có $\tilde{x} = 2$. Vì $\operatorname{Re}(ie^{i\omega t}) = -\sin\omega t$, nên $-3\sin\omega t$ có $\tilde{x} = 3i$. $\cos(\omega t + \pi/4)$ có $\tilde{x} = e^{i\pi/4}$.
 2. Các biên độ phức là $1$ và $i$, và tổng của chúng là $1 + i = \sqrt{2}\,e^{i\pi/4}$. Vậy $\cos\omega t - \sin\omega t = \sqrt{2}\cos(\omega t + \pi/4)$.
-3. Một đạo hàm theo thời gian nhân biên độ phức với $i\omega$, nên vận tốc có $i\omega\tilde{x} = i(\qty{10}{rad/s})(\qty{2.0}{cm}) = (\qty{0.20}{m/s})\,i$. Tốc độ lớn nhất là độ dài của nó, \qty{0.20}{m/s}, và vận tốc đi trước vị trí một phần tư chu kì.
+3. Lấy đạo hàm theo thời gian là nhân biên độ phức với $i\omega$, nên vận tốc có biên độ phức $i\omega\tilde{x} = i(\qty{10}{rad/s})(\qty{2.0}{cm}) = (\qty{0.20}{m/s})\,i$. Tốc độ lớn nhất là môđun của số này, \qty{0.20}{m/s}, và vận tốc sớm pha hơn vị trí một phần tư chu kì.
 :::
 
 ## Bài tập
 
 ::: answer exr:vec-predict-check
-(b) \qty{60}{N}, \qty{42.4}{N}, \qty{30}{N} và không.
+(b) \qty{60}{N}, \qty{42.4}{N}, \qty{30}{N}, và cuối cùng bằng không.
 :::
 
 ::: solution exr:vec-predict-check
-(a) Đặt lực kéo thứ nhất theo $x$ và lực kéo thứ hai ở góc $\theta$. Tổng là $F(1 + \cos\theta,\ \sin\theta)$, và bình phương độ dài của nó là $F^2(1 + 2\cos\theta + \cos^2\theta + \sin^2\theta) = 2F^2(1 + \cos\theta)$. Với $1 + \cos\theta = 2\cos^2(\theta/2)$, độ dài là $2F\cos(\theta/2)$ với $\theta$ từ $0^\circ$ đến $180^\circ$. (b) Với $F = \qty{30}{N}$: \qty{60}{N} ở $0^\circ$, $60\cos 45^\circ = \qty{42.4}{N}$ ở $90^\circ$, $60\cos 60^\circ = \qty{30}{N}$ ở $120^\circ$ và bằng không ở $180^\circ$. Ở $120^\circ$ tổng có độ lớn bằng mỗi lực kéo, điều mà phần lớn các dự đoán bỏ sót.
+(a) Đặt lực kéo thứ nhất theo $x$ và lực kéo thứ hai ở góc $\theta$. Tổng là $F(1 + \cos\theta,\ \sin\theta)$, và bình phương độ dài là $F^2(1 + 2\cos\theta + \cos^2\theta + \sin^2\theta) = 2F^2(1 + \cos\theta)$. Với $1 + \cos\theta = 2\cos^2(\theta/2)$, độ dài là $2F\cos(\theta/2)$ với $\theta$ từ $0^\circ$ đến $180^\circ$. (b) Với $F = \qty{30}{N}$: \qty{60}{N} ở $0^\circ$, $60\cos 45^\circ = \qty{42.4}{N}$ ở $90^\circ$, $60\cos 60^\circ = \qty{30}{N}$ ở $120^\circ$ và bằng không ở $180^\circ$. Ở $120^\circ$ tổng có độ lớn bằng mỗi lực kéo; phần lớn các dự đoán không thấy trước điều này.
 :::
 
 ::: answer exr:vec-hiker
@@ -83,7 +83,7 @@ Chọn $x$ hướng sang phải và $y$ hướng lên. Sợi cáp ở $30^\circ$
 :::
 
 ::: solution exr:vec-plane-wind
-Gió từ phía tây thổi về phía đông, $\mathbf{u} = (60,\ 0)\ \mathrm{km/h}$, với $x$ hướng về phía đông và $y$ hướng về phía bắc. Máy bay hướng mũi lệch về phía tây so với hướng bắc một góc $\beta$, nên vận tốc của nó so với không khí là $250(-\sin\beta,\ \cos\beta)$. Theo @eq:vec-relative-velocity, thành phần $x$ so với mặt đất là $60 - 250\sin\beta$, và nó phải bằng không: $\sin\beta = 0{,}24$ và $\beta = 13{,}9^\circ$. Tốc độ so với mặt đất là $250\cos\beta = \qty{242.7}{km/h}$, và \qty{500}{km} mất $500/242{,}7 = \qty{2.06}{h}$. Gió làm chuyến bay này lâu thêm khoảng 4 phút.
+Gió từ phía tây thổi về phía đông, $\mathbf{u} = (60,\ 0)\ \mathrm{km/h}$, với $x$ hướng về phía đông và $y$ hướng về phía bắc. Máy bay hướng mũi lệch về phía tây so với hướng bắc một góc $\beta$, nên vận tốc so với không khí là $250(-\sin\beta,\ \cos\beta)$. Theo @eq:vec-relative-velocity, thành phần $x$ so với mặt đất là $60 - 250\sin\beta$, và thành phần này phải bằng không: $\sin\beta = 0{,}24$ và $\beta = 13{,}9^\circ$. Tốc độ so với mặt đất là $250\cos\beta = \qty{242.7}{km/h}$, và \qty{500}{km} mất $500/242{,}7 = \qty{2.06}{h}$. Gió làm chuyến bay này lâu thêm khoảng 4 phút.
 :::
 
 ::: answer exr:vec-slope-push
@@ -103,7 +103,7 @@ Theo @eq:vec-dot-components, $W = \mathbf{F} \cdot \mathbf{d} = 4 \cdot 3 + (-2)
 :::
 
 ::: answer exr:vec-cube-angles
-(a) $54{,}7^\circ$. (b) $70{,}5^\circ$, hay góc bù của nó $109{,}5^\circ$. (c) $35{,}3^\circ$.
+(a) $54{,}7^\circ$. (b) $70{,}5^\circ$, hay góc bù $109{,}5^\circ$. (c) $35{,}3^\circ$.
 :::
 
 ::: solution exr:vec-cube-angles
@@ -139,7 +139,7 @@ Chọn $x$ dọc theo cánh cửa tính từ bản lề và $y$ theo hướng c�
 :::
 
 ::: solution exr:vec-copper-cell
-(a) $\mathbf{e}_2 \times \mathbf{e}_3 = \tfrac{a^2}{4}(0 \cdot 0 - 1 \cdot 1,\ 1 \cdot 1 - 1 \cdot 0,\ 1 \cdot 1 - 0 \cdot 1) = \tfrac{a^2}{4}(-1,\ 1,\ 1)$. Khi đó $\mathbf{e}_1 \cdot (\mathbf{e}_2 \times \mathbf{e}_3) = \tfrac{a^3}{8}(0 + 1 + 1) = a^3/4$. Với $a = \qty{0.3615e-9}{m}$, $V = \qty{1.1810e-29}{m^3}$. Một hình lập phương chứa bốn nguyên tử, một từ tám đỉnh của nó và ba từ sáu mặt của nó, nên một phần tư hình lập phương cho một nguyên tử là khớp. (b) $\rho = m/V = (\qty{1.0552e-25}{kg})/(\qty{1.1810e-29}{m^3}) = \qty{8934}{kg/m^3}$. Khối lượng riêng đo được lớn hơn 0,3 phần trăm. Cạnh mạng được đo ở nhiệt độ phòng bằng tia X, và một tinh thể thật có một số vị trí trống và tạp chất, nên sự phù hợp đến vài phần nghìn là điều ta có thể chờ đợi.
+(a) $\mathbf{e}_2 \times \mathbf{e}_3 = \tfrac{a^2}{4}(0 \cdot 0 - 1 \cdot 1,\ 1 \cdot 1 - 1 \cdot 0,\ 1 \cdot 1 - 0 \cdot 1) = \tfrac{a^2}{4}(-1,\ 1,\ 1)$. Khi đó $\mathbf{e}_1 \cdot (\mathbf{e}_2 \times \mathbf{e}_3) = \tfrac{a^3}{8}(0 + 1 + 1) = a^3/4$. Với $a = \qty{0.3615e-9}{m}$, $V = \qty{1.1810e-29}{m^3}$. Một hình lập phương chứa bốn nguyên tử, một từ tám đỉnh và ba từ sáu mặt, nên mỗi nguyên tử ứng với một phần tư hình lập phương, khớp với kết quả trên. (b) $\rho = m/V = (\qty{1.0552e-25}{kg})/(\qty{1.1810e-29}{m^3}) = \qty{8934}{kg/m^3}$. Khối lượng riêng đo được lớn hơn 0,3 phần trăm. Cạnh mạng được đo ở nhiệt độ phòng bằng tia X, và một tinh thể thật có một số vị trí trống và tạp chất, nên sai khác vài phần nghìn là hợp lí.
 :::
 
 ::: answer exr:vec-complex-sums
@@ -147,11 +147,11 @@ Chọn $x$ dọc theo cánh cửa tính từ bản lề và $y$ theo hướng c�
 :::
 
 ::: solution exr:vec-complex-sums
-(a) $z_1 + z_2 = 4 + 2i$. $z_1 z_2 = 3 - 6i + 4i - 8i^2 = 11 - 2i$. $z_1/z_2 = (3 + 4i)(1 + 2i)/5 = (3 + 6i + 4i - 8)/5 = -1 + 2i$. (b) $\lvert z_1 \rvert = 5$ và $\arg z_1 = \arctan(4/3) = 53{,}1^\circ$. $\lvert z_2 \rvert = \sqrt{5} = 2{,}24$ và $\arg z_2 = \arctan(-2) = -63{,}4^\circ$. $\lvert z_1 z_2 \rvert = \sqrt{121 + 4} = 11{,}18 = 5 \times 2{,}24$, và $\arg(z_1 z_2) = \arctan(-2/11) = -10{,}3^\circ = 53{,}1^\circ - 63{,}4^\circ$. (c) $\lvert 1 + i\sqrt{3} \rvert = 2$ và acgumen là $\arctan\sqrt{3} = 60^\circ$, nên $1 + i\sqrt{3} = 2e^{i\pi/3}$. Theo @eq:vec-product, lũy thừa bậc sáu là $2^6 e^{2\pi i} = 64$. Sáu phép nhân bằng tay cho cùng kết quả, nhưng tốn công hơn.
+(a) $z_1 + z_2 = 4 + 2i$. $z_1 z_2 = 3 - 6i + 4i - 8i^2 = 11 - 2i$. $z_1/z_2 = (3 + 4i)(1 + 2i)/5 = (3 + 6i + 4i - 8)/5 = -1 + 2i$. (b) $\lvert z_1 \rvert = 5$ và $\arg z_1 = \arctan(4/3) = 53{,}1^\circ$. $\lvert z_2 \rvert = \sqrt{5} = 2{,}24$ và $\arg z_2 = \arctan(-2) = -63{,}4^\circ$. $\lvert z_1 z_2 \rvert = \sqrt{121 + 4} = 11{,}18 = 5 \times 2{,}24$, và $\arg(z_1 z_2) = \arctan(-2/11) = -10{,}3^\circ = 53{,}1^\circ - 63{,}4^\circ$. (c) $\lvert 1 + i\sqrt{3} \rvert = 2$ và acgumen là $\arctan\sqrt{3} = 60^\circ$, nên $1 + i\sqrt{3} = 2e^{i\pi/3}$. Theo @eq:vec-product, lũy thừa bậc sáu là $2^6 e^{2\pi i} = 64$. Nhân từng bước cũng ra kết quả đó, nhưng tốn công hơn.
 :::
 
 ::: answer exr:vec-speakers
-\qty{0.346}{Pa}, \qty{0.200}{Pa} và không. Biên độ bằng biên độ của một loa khi $\delta = 120^\circ$.
+\qty{0.346}{Pa}, \qty{0.200}{Pa}, và cuối cùng bằng không. Biên độ bằng biên độ của một loa khi $\delta = 120^\circ$.
 :::
 
 ::: solution exr:vec-speakers
@@ -163,7 +163,7 @@ Các biên độ phức là $p_0$ và $p_0 e^{-i\delta}$, với $p_0 = \qty{0.20
 :::
 
 ::: solution exr:vec-lab-calibrate
-(a) Khi màn hình hướng lên, $a_z$ thật là $+g$; khi màn hình úp xuống, nó là $-g$. Vậy $9{,}93 = s_z g + b_z$ và $-9{,}77 = -s_z g + b_z$, tính bằng mét trên giây bình phương. Một nửa tổng cho $b_z = 0{,}08$, và một nửa hiệu cho $s_z g = 9{,}85$, nên $s_z = 9{,}85/g = 1{,}0041$. (b) Ở P1 và P2, $a_y$ thật bằng không, và cả hai đều đọc $-0{,}05$, nên $b_y = -0{,}05$. Ở P3, $a_y$ thật là $g$, nên $s_y = (9{,}74 + 0{,}05)/g = 0{,}998$. Theo cùng cách, P1 và P3 cho $b_x = 0{,}03$. (c) Số đọc thô của P4 cho $\tan\alpha = 4{,}92/8{,}57$ và $\alpha = 29{,}86^\circ$. Các thành phần đã hiệu chỉnh là $a_y = (4{,}92 + 0{,}05)/0{,}998 = 4{,}98$ và $a_z = (8{,}57 - 0{,}08)/1{,}0041 = 8{,}46$, và chúng cho $\alpha = 30{,}50^\circ$. Phép hiệu chỉnh dời góc đi $0{,}6^\circ$, đến đúng số đọc của thước đo góc. Hai độ lệch đóng góp khoảng $0{,}25^\circ$ mỗi cái, và hai hệ số tỉ lệ đóng góp phần còn lại.
+(a) Khi màn hình hướng lên, $a_z$ thật là $+g$; khi màn hình úp xuống, $a_z$ thật là $-g$. Vậy $9{,}93 = s_z g + b_z$ và $-9{,}77 = -s_z g + b_z$, tính bằng mét trên giây bình phương. Một nửa tổng cho $b_z = 0{,}08$, và một nửa hiệu cho $s_z g = 9{,}85$, nên $s_z = 9{,}85/g = 1{,}0041$. (b) Ở P1 và P2, $a_y$ thật bằng không, và cả hai số đọc đều là $-0{,}05$, nên $b_y = -0{,}05$. Ở P3, $a_y$ thật là $g$, nên $s_y = (9{,}74 + 0{,}05)/g = 0{,}998$. Cũng theo cách đó, P1 và P3 cho $b_x = 0{,}03$. (c) Số đọc thô của P4 cho $\tan\alpha = 4{,}92/8{,}57$ và $\alpha = 29{,}86^\circ$. Các thành phần đã hiệu chỉnh là $a_y = (4{,}92 + 0{,}05)/0{,}998 = 4{,}98$ và $a_z = (8{,}57 - 0{,}08)/1{,}0041 = 8{,}46$, và chúng cho $\alpha = 30{,}50^\circ$. Phép hiệu chỉnh dời góc đi $0{,}6^\circ$, đến đúng số đọc của thước đo góc. Mỗi độ lệch đóng góp khoảng $0{,}25^\circ$, và hai hệ số tỉ lệ đóng góp phần còn lại.
 :::
 
 ::: answer exr:vec-de-moivre
@@ -179,7 +179,7 @@ $\cos 3\theta = 4\cos^3\theta - 3\cos\theta$ và $\sin 3\theta = 3\sin\theta - 4
 :::
 
 ::: solution exr:vec-go-forces
-Gói `examples/F3/holdforce` làm cả ba phần, và các phép kiểm thử của nó kiểm tra các đáp số dưới đây. Hàm `Hold(f, deg)` của nó nhận độ lớn và góc của các lực kéo và trả về độ lớn và góc của lực giữ. Thân hàm là đoạn mã dưới đây; `Star(n)` tạo ra $n$ lực kéo của (b).
+Gói `examples/F3/holdforce` làm cả ba phần, kèm các phép kiểm thử cho các đáp số dưới đây. Hàm `Hold(f, deg)` nhận độ lớn và góc của các lực kéo và trả về độ lớn và góc của lực giữ. Thân hàm là đoạn mã dưới đây; `Star(n)` tạo ra $n$ lực kéo của (b).
 
 ```go file=examples/F3/holdforce/holdforce.go region=hold
 var x, y float64
@@ -195,7 +195,7 @@ if a < 0 {
 return math.Hypot(x, y), a
 ```
 
-(a) `Hold` cho \qty{36.06}{N} ở $226{,}1^\circ$, như trong @ex:vec-third-rope. (b) $N$ mũi tên có độ dài bằng nhau ở các góc cách đều khép lại thành một đa giác $N$ cạnh, nên tổng bằng không, và không cần lực giữ nào. Hàm cho các độ lớn cỡ $10^{-16}$, sai số làm tròn của các số có 16 chữ số. Góc mà nó cho không có ý nghĩa. (c) Tổng các lực kéo là $(-10{,}69,\ -3{,}25)\ \mathrm{N}$, nên lực giữ là $(10{,}69,\ 3{,}25)\ \mathrm{N}$: \qty{11.17}{N} ở $16{,}9^\circ$. Một hình vẽ với tỉ lệ \qty{1}{cm} cho \qty{5}{N} khép bốn mũi tên bằng một mũi tên dài khoảng \qty{2.2}{cm}.
+(a) `Hold` cho \qty{36.06}{N} ở $226{,}1^\circ$, như trong @ex:vec-third-rope. (b) $N$ mũi tên có độ dài bằng nhau ở các góc cách đều khép lại thành một đa giác $N$ cạnh, nên tổng bằng không, và không cần lực giữ nào. Hàm cho các độ lớn cỡ $10^{-16}$, sai số làm tròn của các số có 16 chữ số. Góc mà hàm trả về khi đó không có ý nghĩa. (c) Tổng các lực kéo là $(-10{,}69,\ -3{,}25)\ \mathrm{N}$, nên lực giữ là $(10{,}69,\ 3{,}25)\ \mathrm{N}$: \qty{11.17}{N} ở $16{,}9^\circ$. Một hình vẽ với tỉ lệ \qty{1}{cm} cho \qty{5}{N} khép bốn mũi tên bằng một mũi tên dài khoảng \qty{2.2}{cm}.
 :::
 
 ::: answer exr:vec-three-phase

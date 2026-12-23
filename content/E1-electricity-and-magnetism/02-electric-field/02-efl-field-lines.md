@@ -2,7 +2,7 @@
 title: Field lines
 ---
 
-A field is a vector at every point of space, and no drawing can show all of them. The arrows of @fig:efl-point-field-grid show the field at a few points, but they crowd each other near the charge and get too small to see far from it. Faraday drew the field in a second way, as lines. A map of lines shows the direction of the field everywhere at once, and with one more rule it shows the strength too.
+Look again at the arrows of @fig:efl-point-field-grid. Near the charge they crowd each other, far from it they are too small to see, and between them you have to guess. The field is a vector at every point of space, and no drawing can show all of them. Faraday drew the field in a second way, as lines. A map of lines shows the direction of the field everywhere at once, and with one more rule it shows the strength too.
 
 ## The rules of the lines
 
@@ -30,7 +30,7 @@ The field of one charge points straight away from it or straight toward it, so i
 The field lines of (a) a positive charge and (b) a negative charge. The lines are straight and evenly spread in angle; they leave $+q$ and come in to $-q$.
 :::
 
-Two charges of the same size and opposite sign give the pattern of @fig:efl-lines-dipole. Every line that leaves $+q$ ends on $-q$. The lines that leave $+q$ toward $-q$ are short and close together: the field is strong between the charges, as @ex:efl-midway found. The lines that leave $+q$ on the far side make wide loops, and some of them go outside the picture before they come back to $-q$.
+Two charges of the same size and opposite sign give the pattern of @fig:efl-lines-dipole. Every line that leaves $+q$ ends on $-q$. Those that leave it toward $-q$ are short and close together: the field is strong between the charges, as @ex:efl-midway found. Those that leave on the far side make wide loops, and some of them go outside the picture before they come back to $-q$.
 
 ::: figure fig:efl-lines-dipole {fig=e1-02-lines-dipole width=0.8}
 The field lines of $+q$ and $-q$. All 16 lines that leave $+q$ end on $-q$. Between the charges the lines are dense and the field is strong.

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/M1-mechanics/05-momentum/notes.md
-source_hash: "c5d26773"
+source_hash: "89300812"
 translator: agent:m1ch05
 reviewed_by: ""
 ---
@@ -26,9 +26,9 @@ Các phép thử va chạm dùng định lí xung lượng và động lượng.
 Một ô tô trong phép thử va chạm với một bức tường cứng ở tốc độ $\qty{50}{km/h}$. Đầu xe bị ép khoảng $\qty{0.6}{m}$ và khoang lái giữ nguyên hình dạng. Sự biến dạng kéo dài thời gian dừng và làm giảm lực trung bình.
 :::
 
-Các nhà khoa học thể thao dùng bàn đo lực. Bàn đo lực là một mặt phẳng cứng đặt trên các cảm biến lực, và nó ghi lực thẳng đứng của bàn chân hàng trăm lần mỗi giây. Diện tích dưới đường cong lực trừ đi trọng lượng, từ lúc bắt đầu nhảy đến lúc bàn chân rời bàn đo, là xung lượng tác dụng lên cơ thể. Chia nó cho khối lượng, bạn được tốc độ lúc giậm nhảy. Một vận động viên $\qty{70}{kg}$ nhận xung lượng tổng hợp $\qty{168}{N s}$ rời bàn đo với tốc độ $\qty{2.4}{m/s}$.
+Các nhà khoa học thể thao dùng bàn đo lực. Bàn đo lực là một mặt phẳng cứng đặt trên các cảm biến lực, và nó ghi lực thẳng đứng của bàn chân hàng trăm lần mỗi giây. Diện tích dưới đường cong lực trừ đi trọng lượng, từ lúc bắt đầu nhảy đến lúc bàn chân rời bàn đo, là xung lượng tác dụng lên cơ thể. Chia nó cho khối lượng, bạn được tốc độ lúc rời bàn đo. Một vận động viên $\qty{70}{kg}$ nhận xung lượng $\qty{168}{N s}$ của hợp lực rời bàn đo với tốc độ $\qty{2.4}{m/s}$.
 
-Các kĩ sư đánh giá một động cơ tên lửa bằng xung lượng riêng của nó: xung lượng mà động cơ cho được với mỗi kilôgam nhiên liệu nó đốt. Theo @eq:rocket-motion, đó chính là tốc độ phụt khí $u$, đơn vị $\mathrm{N\,s/kg} = \mathrm{m/s}$. Nhiều sách chia nó cho $g_\mathrm{n}$ và cho nó theo giây. Động cơ F-1 của Saturn V có $\qty{2594.4}{N s/kg}$, tức $\qty{264.6}{s}$, ở mực nước biển [@msfc1969, Table 5-1]. Các động cơ đốt hydro đạt $4$ đến $\qty{4.5}{km/s}$ trong chân không, và động cơ ion của các tàu thăm dò đạt $\qty{30}{km/s}$ với một lực đẩy rất nhỏ.
+Các kĩ sư đánh giá một động cơ tên lửa bằng xung lượng riêng của nó: xung lượng mà động cơ cho được với mỗi kilôgam nhiên liệu nó đốt. Theo @eq:rocket-motion, đó chính là tốc độ phụt khí $u$, đơn vị $\mathrm{N\,s/kg} = \mathrm{m/s}$. Nhiều sách chia nó cho $g_\mathrm{n}$ và cho kết quả theo giây. Các động cơ F-1 của Saturn V có $\qty{2594.4}{N s/kg}$, tức $\qty{264.6}{s}$, ở mực nước biển, là trung bình của năm động cơ [@msfc1969, Table 5-1]. Các động cơ đốt hydro đạt $4$ đến $\qty{4.5}{km/s}$ trong chân không, và động cơ ion của các tàu thăm dò đạt $\qty{30}{km/s}$ với một lực đẩy rất nhỏ.
 
 ## Đi tiếp đến đâu
 

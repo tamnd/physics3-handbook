@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E1-electricity-and-magnetism/04-potential/exercises.md
-source_hash: "7462a288"
+source_hash: "487a1dfc"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,7 +11,7 @@ Lấy $k = \qty{8.99e9}{N m^2/C^2}$ và các hằng số ở cuối sách. Ghi m
 ## Công và thế năng
 
 ::: exercise exr:pot-square {level=1 kind=computation}
-Bốn điện tích, mỗi điện tích $q = \qty{2.0}{nC}$, nằm ở bốn đỉnh của một hình vuông cạnh $a = \qty{10}{cm}$, như @fig:pot-exr-square cho thấy. (a) Tìm điện thế tại tâm $O$ của hình vuông. (b) Bạn phải thực hiện một công bằng bao nhiêu để đưa thật chậm một điện tích $q_0 = \qty{1.0}{nC}$ từ rất xa tới $O$? (c) Trong cùng quá trình đó, lực điện của bốn điện tích sinh công bao nhiêu trên $q_0$?
+Bốn điện tích, mỗi điện tích $q = \qty{2.0}{nC}$, nằm ở bốn đỉnh của một hình vuông cạnh $a = \qty{10}{cm}$, như @fig:pot-exr-square cho thấy. (a) Tìm điện thế tại tâm $O$ của hình vuông. (b) Bạn phải thực hiện một công bằng bao nhiêu để đưa thật chậm một điện tích $q_0 = \qty{1.0}{nC}$ từ rất xa tới $O$? (c) Trong cùng quá trình đó, lực điện của bốn điện tích sinh công bao nhiêu lên $q_0$?
 :::
 
 ::: figure fig:pot-exr-square {fig=e1-04-exr-square width=0.45}
@@ -27,7 +27,7 @@ Thế năng $U(r)$ của một hạt alpha ở gần một hạt nhân vàng, v�
 :::
 
 ::: exercise exr:pot-loop {level=3 kind=derivation}
-Một điện trường trong mặt phẳng có các thành phần $E_x = -E_0 y/a$ và $E_y = E_0 x/a$, với $E_0$ và $a$ là các hằng số. (a) Tìm công mà điện trường này sinh ra trên một điện tích $q$ đi hết một vòng quanh một hình vuông cạnh $L$ có tâm ở gốc toạ độ, theo chiều ngược chiều kim đồng hồ. (b) Điện trường này có thể là điện trường của các điện tích đứng yên không? Dùng @eq:pot-loop. (c) Chương 10 chỉ ra một cách tạo ra điện trường như thế. Ở đó, cái gì thay đổi theo thời gian?
+Một điện trường trong mặt phẳng có các thành phần $E_x = -E_0 y/a$ và $E_y = E_0 x/a$, với $E_0$ và $a$ là các hằng số. (a) Tìm công mà điện trường này sinh ra trên một điện tích $q$ đi hết một vòng quanh một hình vuông cạnh $L$ có tâm ở gốc tọa độ, theo chiều ngược chiều kim đồng hồ. (b) Điện trường này có thể là điện trường của các điện tích đứng yên không? Dùng @eq:pot-loop. (c) Chương 10 chỉ ra một cách tạo ra điện trường như thế. Ở đó, cái gì thay đổi theo thời gian?
 :::
 
 ## Điện thế
@@ -41,11 +41,11 @@ Một ống tia X nha khoa tăng tốc các electron từ trạng thái nghỉ q
 :::
 
 ::: exercise exr:pot-zero-points {level=2 kind=computation}
-Một điện tích $+3q$ đặt ở gốc toạ độ, và một điện tích $-q$ đặt tại $x = \qty{40}{cm}$. (a) Tìm hai điểm trên trục $x$ tại đó $V = 0$. (b) Chứng tỏ rằng mọi điểm của mặt phẳng tại đó $V = 0$ nằm trên một đường tròn, và tìm tâm và bán kính của nó. (c) Tại điểm của câu (a) nằm giữa hai điện tích, điện trường có bằng không không?
+Một điện tích $+3q$ đặt ở gốc tọa độ, và một điện tích $-q$ đặt tại $x = \qty{40}{cm}$. (a) Tìm hai điểm trên trục $x$ tại đó $V = 0$. (b) Chứng tỏ rằng mọi điểm của mặt phẳng tại đó $V = 0$ nằm trên một đường tròn, và tìm tâm và bán kính của nó. (c) Tại điểm của câu (a) nằm giữa hai điện tích, điện trường có bằng không không?
 :::
 
 ::: exercise exr:pot-dipole-field {level=2 kind=derivation}
-Đặt một lưỡng cực $\mathbf{p} = p\,\hat{\mathbf{z}}$ ở gốc toạ độ. Ở xa, điện thế của nó là $V = kpz/r^3$, tức là @eq:pot-dipole với $\cos\theta = z/r$. Dùng @eq:pot-gradient để tìm điện trường (a) trên trục $z$ và (b) trong mặt phẳng $z = 0$. So sánh kết quả với @eq:efl-dipole-axis và @eq:efl-dipole-bisector của Chương 2.
+Đặt một lưỡng cực $\mathbf{p} = p\,\hat{\mathbf{z}}$ ở gốc tọa độ. Ở xa, điện thế của nó là $V = kpz/r^3$, tức là @eq:pot-dipole với $\cos\theta = z/r$. Dùng @eq:pot-gradient để tìm điện trường (a) trên trục $z$ và (b) trong mặt phẳng $z = 0$. So sánh kết quả với @eq:efl-dipole-axis và @eq:efl-dipole-bisector của Chương 2.
 :::
 
 ## Mặt đẳng thế và điện trường
@@ -111,7 +111,7 @@ Một máy phát Van de Graaff có một quả cầu bán kính $R = \qty{0.15}{
 ## Phương trình Laplace và phương pháp hồi phục
 
 ::: exercise exr:pot-laplace-check {level=1 kind=derivation}
-(a) Dùng $\partial(1/r)/\partial x = -x/r^3$ từ @der:pot-point-field để chứng tỏ rằng $\partial^2(1/r)/\partial x^2 = -1/r^3 + 3x^2/r^5$. Cộng ba đạo hàm bậc hai, và chứng tỏ rằng $V = kQ/r$ thoả mãn phương trình Laplace, @eq:pot-laplace, ở mọi chỗ trừ tại $r = 0$. (b) Điện thế $V = x^2 - y^2$, với $x$ và $y$ tính bằng mét và $V$ tính bằng vôn, thoả mãn phương trình Laplace trong mặt phẳng. Kiểm tra @eq:pot-mean-value tại nút $(1; 1)$ với bước $h = 0{,}5$.
+(a) Dùng $\partial(1/r)/\partial x = -x/r^3$ từ @der:pot-point-field để chứng tỏ rằng $\partial^2(1/r)/\partial x^2 = -1/r^3 + 3x^2/r^5$. Cộng ba đạo hàm bậc hai, và chứng tỏ rằng $V = kQ/r$ thỏa mãn phương trình Laplace, @eq:pot-laplace, ở mọi chỗ trừ tại $r = 0$. (b) Điện thế $V = x^2 - y^2$, với $x$ và $y$ tính bằng mét và $V$ tính bằng vôn, thỏa mãn phương trình Laplace trong mặt phẳng. Kiểm tra @eq:pot-mean-value tại nút $(1; 1)$ với bước $h = 0{,}5$.
 :::
 
 ::: exercise exr:pot-poisson-slab {level=2 kind=derivation}
@@ -129,7 +129,7 @@ Tám điện tích dương bằng nhau nằm ở các đỉnh của một hình 
 ## Thí nghiệm và các quan niệm sai
 
 ::: exercise exr:pot-tray-lab {level=2 kind=context}
-Trong thí nghiệm của @sec:pot-tray-lab, pin chỉ \qty{9.00}{V}. Với que đo nhúng trong nước sát các vỏ lon, đồng hồ chỉ $V_+ = \qty{7.86}{V}$ và $V_- = \qty{0.92}{V}$. Trên đường giữa, nó chỉ \qty{4.96}{V} tại $x = \qty{14}{cm}$, \qty{4.39}{V} tại $x = \qty{15}{cm}$ và \qty{3.82}{V} tại $x = \qty{16}{cm}$. (a) Số đọc ở tâm có đúng như tính đối xứng dự đoán không? (b) Tìm điện trường ở tâm từ các số đọc tại $x = 14$ và $\qty{16}{cm}$. (c) Đổi thang hai số đọc như trong @sec:pot-tray-lab, và tìm lại điện trường. So sánh nó với giá trị của mô hình, \qty{0.73}{V/cm}. (d) Mỗi vỏ lon làm mất bao nhiêu vôn?
+Trong thí nghiệm của @sec:pot-tray-lab, pin chỉ \qty{9.00}{V}. Với que đo nhúng trong nước sát các vỏ lon, đồng hồ chỉ $V_+ = \qty{7.86}{V}$ và $V_- = \qty{0.92}{V}$. Trên đường giữa, nó chỉ \qty{4.96}{V} tại $x = \qty{14}{cm}$, \qty{4.39}{V} tại $x = \qty{15}{cm}$ và \qty{3.82}{V} tại $x = \qty{16}{cm}$. (a) Số đọc ở tâm có đúng như tính đối xứng dự đoán không? (b) Tìm điện trường ở tâm từ các số đọc tại $x = 14$ và $\qty{16}{cm}$. (c) Đổi thang hai số đọc như trong @sec:pot-tray-lab, và tìm lại điện trường. So sánh nó với giá trị của mô hình, \qty{0.75}{V/cm}. (d) Mỗi vỏ lon làm mất bao nhiêu vôn?
 :::
 
 ::: exercise exr:pot-mis-zero {level=1 kind=computation}

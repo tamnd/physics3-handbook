@@ -1,0 +1,11 @@
+key: zarr2014
+type: article
+authors: [Robert R. Zarr, N. Alan Heckert, Stefan D. Leigh]
+title: Retrospective Analysis of NIST Standard Reference Material 1450, Fibrous Glass Board, for Thermal Insulation Measurements
+journal: Journal of Research of the National Institute of Standards and Technology
+volume: 119
+year: 2014
+pages: 296-370
+doi: 10.6028/jres.119.012
+open: true
+note: The readings of the thermal conductivity of boards of glass fibre with the guarded hot plate of NIST, over 36 years, in tables with the thickness, the density, the mean temperature and the difference of temperature of each test. T1 Chapter 5 averages the readings near 297 K for boards of 118 to 128 kg/m³. The boards of the 1959 lot, 12.4 to 14.4 mm thick, give 0.0320 W/(m K). The boards of SRM 1450, 24 mm thick, give 0.0323, and those of the 1970 lot, 26 mm thick, give 0.0328. One set of readings used differences from 12.5 to 124 K.

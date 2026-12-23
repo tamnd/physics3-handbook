@@ -2,7 +2,7 @@
 title: The equations in matter
 ---
 
-The equations of @sec:mxw-equations hold everywhere, also inside glass, water and iron. There the charge density $\rho$ and the current density $\mathbf{J}$ must count every charge, also the charges that are bound in the molecules. These bound charges are hard to know one by one. In this section we hide them in two new fields, $\mathbf{D}$ and $\mathbf{H}$, and write the equations with only the free charges and the free currents, which we control and measure.
+A glass of water seems to hold no charge. Yet it is full of electrons and nuclei, and an electric field shifts them a little. The equations of @sec:mxw-equations hold inside the water too, but there $\rho$ and $\mathbf{J}$ must count every one of these charges. Nobody can follow them one by one. In this section we hide the bound charges in two new fields, $\mathbf{D}$ and $\mathbf{H}$, and write the equations with only the free charges and the free currents, which we control and measure.
 
 ## Bound charge and the polarization current
 
@@ -13,7 +13,7 @@ A polarized slab cut into four cells. Each cell has the bound charge $-P$ per ar
 :::
 
 ::: derivation der:mxw-bound-density (The bound charge density and the polarization current)
-While the polarization builds up from zero to $\mathbf{P}$, the bound charge $\mathbf{P}\cdot\mathrm{d}\mathbf{A}$ crosses each small piece $\mathrm{d}\mathbf{A}$ of a surface, as on the face of the slab in Chapter 5. So the bound charge that leaves a closed surface $S$ is $\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A}$. The volume $V$ inside was neutral at the start, so the bound charge left in it is
+How much charge is left in a volume? While the polarization builds up from zero to $\mathbf{P}$, the bound charge $\mathbf{P}\cdot\mathrm{d}\mathbf{A}$ crosses each small piece $\mathrm{d}\mathbf{A}$ of a surface, as on the face of the slab in Chapter 5. So the bound charge that leaves a closed surface $S$ is $\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A}$. The volume $V$ inside was neutral at the start, so the bound charge left in it is
 $$ Q_\mathrm{b} = -\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A} = -\int_V \nabla\cdot\mathbf{P}\,\mathrm{d}V , $$
 by the divergence theorem. This holds for every volume, so the bound charge density is
 $$ \rho_\mathrm{b} = -\nabla\cdot\mathbf{P} . $$ {#eq:mxw-bound-density}
@@ -28,7 +28,7 @@ $\mathbf{J}_\mathrm{p}$ is the **polarization current**. It is a real flow of ch
 A dielectric between the plates of a capacitor that charges. (a) The molecules are dipoles, and each one stretches a little more while the field grows. (b) The bound charge on the faces of the slab grows, and the moving charges inside carry the polarization current $\partial\mathbf{P}/\partial t$ across every plane in the slab.
 :::
 
-Magnetic matter has [bound currents]{.idx key="bound current"} of its own. Chapter 9 describes a magnetized material by its magnetization $\mathbf{M}$, the magnetic moment per volume, and shows that its atomic current loops act on the field as a current with the density $\nabla\times\mathbf{M}$. The [divergence of a curl]{.idx key="divergence!of a curl"} is zero (@eq:mxw-div-curl), so this current moves no charge into or out of any region. @fig:mxw-mag-current shows where this current flows in a rod that is magnetized uniformly: the atomic loops cancel inside, and a current is left on the surface.
+In magnetic matter there are [bound currents]{.idx key="bound current"} as well. Chapter 9 describes a magnetized material by its magnetization $\mathbf{M}$, the magnetic moment per volume, and shows that its atomic current loops act on the field as a current with the density $\nabla\times\mathbf{M}$. The [divergence of a curl]{.idx key="divergence!of a curl"} is zero (@eq:mxw-div-curl), so this current moves no charge into or out of any region. @fig:mxw-mag-current shows where this current flows in a rod that is magnetized uniformly: the atomic loops cancel inside, and a current is left on the surface.
 
 ::: figure fig:mxw-mag-current {fig=e1-12-mag-current width=1}
 The bound current of a magnetized rod. (a) In a cross-section, with $\mathbf{M}$ out of the page, the atomic currents of neighbouring cells run in opposite directions along each inner side and cancel. Round the edge nothing cancels. (b) The rod seen from the side: the bound current goes round its surface, as the current of a solenoid does. Inside a uniform $\mathbf{M}$ the curl is zero.
@@ -36,7 +36,7 @@ The bound current of a magnetized rod. (a) In a cross-section, with $\mathbf{M}$
 
 ## Free charges and the fields D and H
 
-Split each density into a free part and a bound part:
+Now we can sort the charges. Split each density into a free part and a bound part:
 $$ \rho = \rho_\mathrm{f} - \nabla\cdot\mathbf{P} , \qquad \mathbf{J} = \mathbf{J}_\mathrm{f} + \frac{\partial\mathbf{P}}{\partial t} + \nabla\times\mathbf{M} . $$
 Here $\rho_\mathrm{f}$ and $\mathbf{J}_\mathrm{f}$ are the charges and currents that we put in: the charge on the plates, the current in the wires, the ions that drift in salt water.
 
@@ -68,7 +68,7 @@ with $\nabla\cdot\mathbf{B} = 0$ and $\nabla\times\mathbf{E} = -\partial\mathbf{
 | Integral, Gauss | $\oint_S \mathbf{E}\cdot\mathrm{d}\mathbf{A} = Q_\text{enc}/\varepsilon_0$ | $\oint_S \mathbf{D}\cdot\mathrm{d}\mathbf{A} = Q_\text{f,enc}$ |
 | Integral, Ampère-Maxwell | $\oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} + \mu_0\varepsilon_0\,\mathrm{d}\Phi_E/\mathrm{d}t$ | $\oint_C \mathbf{H}\cdot\mathrm{d}\boldsymbol{\ell} = I_\text{f,enc} + \mathrm{d}\Phi_D/\mathrm{d}t$ |
 
-Here $\Phi_D$ is the flux of $\mathbf{D}$ through a surface on $C$. The price of the free form is that we now have four fields and only two of them, $\mathbf{E}$ and $\mathbf{B}$, push on charges. We need the material to tie $\mathbf{D}$ to $\mathbf{E}$ and $\mathbf{H}$ to $\mathbf{B}$. For the simple materials of this volume these ties are
+Here $\Phi_D$ is the flux of $\mathbf{D}$ through a surface on $C$. The free form has a price: we now have four fields, and only two of them, $\mathbf{E}$ and $\mathbf{B}$, push on charges. We need the material to tie $\mathbf{D}$ to $\mathbf{E}$ and $\mathbf{H}$ to $\mathbf{B}$. For the simple materials of this volume these ties are
 $$ \mathbf{D} = \kappa\varepsilon_0\mathbf{E} , \qquad \mathbf{B} = \mu_\mathrm{r}\mu_0\mathbf{H} , \qquad \mathbf{J}_\mathrm{f} = \sigma\mathbf{E} , $$ {#eq:mxw-linear}
 with the dielectric constant $\kappa$ of Chapter 5, the relative permeability $\mu_\mathrm{r}$ of Chapter 9 and the conductivity $\sigma$ of Chapter 6. They are models, not laws: each holds for one material, for fields that are not too strong, and for one range of frequency.
 
@@ -82,7 +82,7 @@ A capacitor with round plates of area $A$ has a slab of paper in its gap, with $
 *The field.* Paper is not magnetic, so $\mu_\mathrm{r} = 1$ and $\mathbf{B} = \mu_0\mathbf{H}$. The right side of @eq:mxw-matter-ampere has the same flux as without the paper, so the field between the plates is @eq:mxw-b-inside again: $B = \mu_0 I r/(2\pi R^2)$. The paper changes the voltage across the capacitor for a given charge, but not the magnetic field for a given current.
 :::
 
-@fig:mxw-d-and-e shows the two fields in a gap that the paper fills only in part. $\mathbf{D}$ has the same size in the air and in the paper, because only the free charge on the plates sets it. $\mathbf{E}$ is smaller in the paper by the factor $\kappa$, because the bound charge on the faces of the slab pulls against the field of the plates.
+@fig:mxw-d-and-e shows the two fields in a gap that the paper fills only in part. $\mathbf{D}$ has the same size in the air and in the paper, because only the free charge on the plates sets it. $\mathbf{E}$ is smaller in the paper by the factor $\kappa$, because the field of the bound charge on the faces of the slab points against the field of the plates.
 
 ::: figure fig:mxw-d-and-e {fig=e1-12-d-and-e width=1}
 A charged capacitor with a slab of paper, $\kappa = 2.69$, in the middle of its gap. (a) The arrows of $\mathbf{D}$ have the same length in the air and in the paper. (b) The arrows of $\varepsilon_0\mathbf{E}$ match them in the air and are $1/\kappa$ as long in the paper, where the bound charge on the faces of the slab weakens the field.
@@ -90,7 +90,7 @@ A charged capacitor with a slab of paper, $\kappa = 2.69$, in the middle of its 
 
 ## A capacitor that leaks
 
-No insulator is perfect. Fill the gap of a capacitor with a material that has both a dielectric constant $\kappa$ and a small conductivity $\sigma$, charge the plates to $\pm Q_0$, and take the wires away. The [charge leaks]{.idx key="capacitor!leakage of"} through the material from one plate to the other, as in @fig:mxw-leaky.
+Charge a capacitor, take the wires away, and come back later: some of the charge is gone, because no insulator is perfect. Fill the gap of a capacitor with a material that has both a dielectric constant $\kappa$ and a small conductivity $\sigma$, charge the plates to $\pm Q_0$, and take the wires away. The [charge leaks]{.idx key="capacitor!leakage of"} through the material from one plate to the other, as in @fig:mxw-leaky.
 
 ::: example ex:mxw-leaky (The leaky capacitor)
 The plates have the area $A$ and the gap $d$, and the edges are far away. How fast does the charge leak, and what magnetic field does the leak make?

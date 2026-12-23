@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/08-lpl-misconceptions.md
-source_hash: "3a6cfd4c"
+source_hash: "a5bcdb81"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Vì sao biến đổi Laplace hay gây nhầm lẫn? Nó giống biến đổi Fourier, và biến giải tích thành đại số trơn tru tới mức dễ quên điều kiện ban đầu và giới hạn. Từ đó nảy ra sáu ý sai phổ biến, và mỗi ý dưới đây đi kèm mục hoặc bài thực hành trả lời nó.
 
 ::: misconception mis:lpl-fourier-renamed (Biến đổi Laplace là biến đổi Fourier đổi tên biến)
-Trọng số $e^{-st}$ có phần thực $\sigma$ làm tín hiệu tắt dần, và tích phân bắt đầu từ $t = 0$ (@sec:lpl-transform). Vì thế $e^{t}$ và hàm bậc thang có biến đổi Laplace nhưng không có biến đổi Fourier. Giá trị $F(i\omega)$ trên trục ảo chỉ là biến đổi Fourier khi tín hiệu bắt đầu từ $0$ và mọi cực nằm bên trái.
+Trọng số $e^{-st}$ có phần thực $\sigma$ làm tín hiệu tắt dần, và tích phân bắt đầu từ $t = 0$ (@sec:lpl-transform). Vì thế tích phân này hội tụ với $e^{t}$ và với hàm bậc thang, còn tích phân Fourier thì không. Giá trị $F(i\omega)$ trên trục ảo chỉ là biến đổi Fourier khi tín hiệu bắt đầu từ $0$ và mọi cực nằm bên trái.
 :::
 
 ::: misconception mis:lpl-starts-ignored (Điều kiện ban đầu không quan trọng)

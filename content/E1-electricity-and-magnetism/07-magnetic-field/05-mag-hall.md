@@ -2,7 +2,7 @@
 title: The Hall effect
 ---
 
-The force on a wire in a field acts on the moving charges inside it (@sec:mag-force-on-wire). They cannot leave the wire, but they can move a little toward one side of it. This small shift makes a voltage across the wire, the [Hall voltage]{.idx}. It tells the sign of the charges that carry the current and how many there are in each cubic metre. It is also how most sensors measure a magnetic field, including the sensor in many phones.
+Open a compass app and turn your phone: the arrow keeps pointing north, but there is no needle in the phone. In many phones the sensor is a thin strip with a current, and it uses the force of @sec:mag-force-on-wire. This force acts on the moving charges inside the strip. They cannot leave it, but they can move a little toward one side. The small shift makes a voltage across the strip, the [Hall voltage]{.idx}. It tells the strength of the field. It also tells the sign of the charges that carry the current and how many there are in each cubic metre.
 
 ## The Hall voltage
 

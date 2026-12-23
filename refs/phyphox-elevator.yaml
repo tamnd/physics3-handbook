@@ -1,0 +1,9 @@
+key: phyphox-elevator
+type: web
+authors: [phyphox team, RWTH Aachen University]
+title: "Experiment: Elevator (the file elevator.phyphox)"
+url: https://github.com/phyphox/phyphox-experiments/blob/master/elevator.phyphox
+year: 2026
+accessed: 2026-12-23
+open: true
+note: The file of the experiment "Elevator" of phyphox, in the public repository of the phyphox experiments. It reads the barometer as means over 1 s and the z component of the linear acceleration (without the pull of the Earth) at 25 Hz, and asks for the phone to lie flat on the floor of the lift. It turns each pressure p in hPa into a height by the international barometric height formula, 44330.77 (1 - (p/1013.25)^0.190295) m, and divides the change of height by the time to get the vertical speed. S14 Chapter 9 uses it in lab:wgt-phone-lift.

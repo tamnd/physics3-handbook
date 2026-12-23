@@ -1,0 +1,90 @@
+# B1, chapter 5, fig:bik-countersteer. A turn to the left at 20 km/h from the model of eq:bik-steer-lean,
+# h phi'' = g phi - (v^2/w) delta, with the rider's rule of figs/B1/_b1_05.py (countersteer()). The reader moves the
+# time after the start, sets the radius of the turn, and chooses how the rider turns the handlebars: with the rule,
+# which first steers to the right (countersteering), or by steering at once to the left by the steady steer w/R and
+# holding it. With the rule the lean goes to the left and the bicycle turns; with the steer to the left at once the
+# lean goes to the right and the bicycle falls. At the start values, 2.5 s, 10 m and the rule, it is frame (d) of
+# the still picture, figs/B1/b1-05-countersteer.py.
+inputs:
+  - key: t
+    label:
+      en: "Time after the start, <var>t</var> (s)"
+      vi: "Thời gian từ lúc bắt đầu, <var>t</var> (s)"
+    min: 0
+    max: 3
+    step: 0.05
+    start: 2.5
+  - key: r
+    label:
+      en: "Radius of the turn, <var>R</var> (m)"
+      vi: "Bán kính vòng rẽ, <var>R</var> (m)"
+    min: 6
+    max: 30
+    step: 1
+    start: 10
+  - key: rule
+    label:
+      en: "First steer to the right (1) or at once to the left (0)"
+      vi: "Lái sang phải trước (1) hay lái ngay sang trái (0)"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: phi
+    label:
+      en: "lean <var>φ</var> (to the left)"
+      vi: "góc nghiêng <var>φ</var> (sang trái)"
+    unit: "°"
+    digits: 1
+  - key: delta
+    label:
+      en: "steer <var>δ</var> (to the left)"
+      vi: "góc lái <var>δ</var> (sang trái)"
+    unit: "°"
+    digits: 1
+  - key: target
+    label:
+      en: "lean of the steady turn"
+      vi: "góc nghiêng của vòng rẽ đều"
+    unit: "°"
+    digits: 1
+  - key: psi
+    label:
+      en: "heading (to the left)"
+      vi: "hướng đi (sang trái)"
+    unit: "°"
+    digits: 0
+say:
+  counter:
+    en: "The rider steers to the right. The contacts run to the right, out from under the centre of mass, and the bicycle starts to lean to the left."
+    vi: "Người lái lái sang phải. Các điểm tiếp xúc chạy sang phải, ra khỏi chỗ dưới khối tâm, và xe bắt đầu nghiêng sang trái."
+  into:
+    en: "The rider now steers to the left, into the turn, and the lean grows toward the {target}° of the steady turn."
+    vi: "Bây giờ người lái lái sang trái, vào vòng rẽ, và góc nghiêng tăng dần tới {target}° của vòng rẽ đều."
+  steady:
+    en: "Nearly the steady turn: the lean is close to the {target}° that tan φ = v²/(gR) gives, and the heading keeps turning to the left."
+    vi: "Gần như vòng rẽ đều: góc nghiêng gần bằng {target}° mà tan φ = v²/(gR) cho, và hướng đi tiếp tục quay sang trái."
+  outward:
+    en: "The rider steered to the left at once. The contacts run to the left, under and past the centre of mass, and the bicycle leans to the right, out of the turn."
+    vi: "Người lái lái ngay sang trái. Các điểm tiếp xúc chạy sang trái, vượt qua chỗ dưới khối tâm, và xe nghiêng sang phải, ra ngoài vòng rẽ."
+  fallen:
+    en: "The lean has reached 30° to the right: the bicycle falls out of the turn. To lean to the left, the contacts must first move to the right."
+    vi: "Góc nghiêng đã tới 30° sang phải: xe đổ ra ngoài vòng rẽ. Muốn nghiêng sang trái, trước hết các điểm tiếp xúc phải chạy sang phải."
+# The still picture asserts that the first steer is 3.9 degrees to the right, that at 0.1 s the steer and the heading
+# are to the right and the lean has started to the left, that at 0.6 s the steer is to the left and the lean more than
+# 5 degrees, and that at 2.5 s the lean is within 0.5 degrees of the 17.5 degrees of ex:bik-lean-20. The steady steer
+# w/R = 5.7 degrees is in the text (sec:bik-turning). The values below are from the same RK4 steps of 1 ms.
+checks:
+  - in: {t: 0, r: 10, rule: 1}
+    out: {phi: 0, delta: -3.8902407905605045, psi: 0, say: counter}
+  - in: {t: 0.1, r: 10, rule: 1}
+    out: {phi: 0.4627949406526553, delta: -2.1251953354032502, psi: -1.6547855938223623, say: counter}
+  - in: {t: 0.6, r: 10, rule: 1}
+    out: {phi: 7.722404776777854, delta: 2.888535049175127, psi: 0.572321879005337, say: into}
+  - in: {t: 2.5, r: 10, rule: 1}
+    out: {phi: 17.220174131217956, delta: 5.512756166544409, psi: 52.51845472956202, target: 17.464605120361416, say: steady}
+  - in: {t: 0.5, r: 10, rule: 0}
+    out: {phi: -24.11774179433327, delta: 5.729577951308233, say: outward}
+  - in: {t: 3, r: 10, rule: 0}
+    out: {say: fallen}

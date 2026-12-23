@@ -5,7 +5,7 @@ title: Misconceptions about statics
 Statics looks simple because nothing moves, and that makes some wrong ideas easy to keep. Studies of students who balance bodies on a pivot found that many predict the balance from the masses on each side, and few use the torque to explain it [@ortiz2005]. Each box names an idea, says why it fails and points to the place where the text settles it.
 
 ::: misconception mis:equilibrium-no-forces (A body at rest has no forces on it)
-"The book on the table does not move, so no force acts on it." A body at rest has a zero net force, not zero forces. The book has its weight and the normal force of the table, equal and opposite. The sign of @ex:sign-cable has three forces on its rod, and none of them is small. Equilibrium also needs a zero net torque, and forces with a zero sum can still turn a body, as the couple of @fig:equilibrium-two-conditions does. See @sec:equilibrium.
+"The book on the table does not move, so no force acts on it." A body at rest has a zero net force, not zero forces. The book has its weight and the normal force of the table, equal and opposite. Four forces act on the rod of @ex:sign-cable, and the rod stays at rest. Equilibrium also needs a zero net torque, and forces with a zero sum can still turn a body, as the couple of @fig:equilibrium-two-conditions does. See @sec:equilibrium.
 :::
 
 ::: misconception mis:cg-inside-body (The centre of gravity is always in the body)

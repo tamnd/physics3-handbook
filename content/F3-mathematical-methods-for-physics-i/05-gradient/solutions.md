@@ -19,7 +19,7 @@ title: Solutions
 :::
 
 ::: answer chk:grd-vector-fields
-1. The arrows are $\hat{\mathbf{y}}$ at $(1, 0)$, $-\hat{\mathbf{x}}$ at $(0, 1)$, $-\hat{\mathbf{y}}$ at $(-1, 0)$ and $\hat{\mathbf{x}}$ at $(0, -1)$. Each arrow is at a right angle to the line from the origin, so the field lines are circles about the origin, run anticlockwise.
+1. The arrows are $\hat{\mathbf{y}}$ at $(1, 0)$, $-\hat{\mathbf{x}}$ at $(0, 1)$, $-\hat{\mathbf{y}}$ at $(-1, 0)$ and $\hat{\mathbf{x}}$ at $(0, -1)$. Each arrow is at a right angle to the line from the origin, so the field lines are circles about the origin, run counterclockwise.
 2. The field falls as $1/r^2$, so at $r = 2R$ it is $g/4 = \qty{2.45}{m/s^2}$.
 3. No. The field lines of $\mathbf{g}$ in a room are straight vertical lines, and the ball follows a parabola. The field gives the acceleration of the ball, not its velocity.
 :::
@@ -63,7 +63,7 @@ title: Solutions
 :::
 
 ::: solution exr:grd-plate
-(a) An isotherm $T = T_1$ is the curve $50x^2 + 100y^2 = 40 - T_1$, an ellipse about the hot point. Its half axis along $x$ is $\sqrt{2}$ times its half axis along $y$. (b) $\partial T/\partial x = -100x$ and $\partial T/\partial y = -200y$, in K/m, so at the point $\nabla T = (\qty{-10}{K/m})\,\hat{\mathbf{x}} - (\qty{20}{K/m})\,\hat{\mathbf{y}}$, with the length $\sqrt{10^2 + 20^2}\ \mathrm{K/m} = \qty{22.4}{K/m}$. The temperature there is \qty{38.5}{°C}. (c) The heat flows along $-\nabla T$, which points along $\hat{\mathbf{x}} + 2\hat{\mathbf{y}}$, at $\arctan 2 = 63.4^\circ$ from the $x$ axis. The line from the hot point runs at $45^\circ$. The heat turns $18.4^\circ$ toward the $y$ axis, along which the temperature falls faster, at a right angle to the ellipse.
+(a) An isotherm $T = T_1$ is the curve $50x^2 + 100y^2 = 40 - T_1$, an ellipse about the hot point. Its half axis along $x$ is $\sqrt{2}$ times its half axis along $y$. (b) $\partial T/\partial x = -100x$ and $\partial T/\partial y = -200y$, in K/m, so at the point $\nabla T = (\qty{-10}{K/m})\,\hat{\mathbf{x}} - (\qty{20}{K/m})\,\hat{\mathbf{y}}$, with the length $\sqrt{10^2 + 20^2}\ \mathrm{K/m} = \qty{22.4}{K/m}$. The temperature there is \qty{38.5}{°C}. (c) The heat flows along $-\nabla T$, which points along $\hat{\mathbf{x}} + 2\hat{\mathbf{y}}$, at $\arctan 2 = 63.4^\circ$ from the $x$ axis. The line from the hot point runs at $45^\circ$. The heat turns $18.4^\circ$ from this line toward the $y$ axis, along which the temperature falls faster. It crosses the ellipse at a right angle.
 :::
 
 ::: answer exr:grd-field-lines
@@ -97,7 +97,7 @@ title: Solutions
 :::
 
 ::: solution exr:grd-window
-(a) In a layer of the thickness $L$ the flux is $q = \lambda\,\Delta T/L$, so each layer has the drop $\Delta T = qL/\lambda$. The drops add to \qty{16}{K}: $q\bigl(2 \times 0.004/1.0 + 0.012/0.025\bigr)\ \mathrm{m^2 K/W} = \qty{16}{K}$, which gives $q = \qty{16}{K}/(\qty{0.488}{m^2\,K/W}) = \qty{32.8}{W/m^2}$. (b) In the glass, $\lvert \nabla T \rvert = q/\lambda = \qty{32.8}{K/m}$, a drop of \qty{0.131}{K} across each pane. In the air, $\lvert \nabla T \rvert = \qty{1311}{K/m}$, a drop of \qty{15.74}{K}. The gradient is large where $\lambda$ is small, and the layer of air does nearly all the work. (c) One pane by itself gives $q = (\qty{1.0}{W/(m K)})(\qty{16}{K})/(\qty{0.004}{m}) = \qty{4000}{W/m^2}$. A real pane loses far less, because thin films of still air cling to both faces and take most of the drop. These films have a resistance near $\qty{0.17}{m^2\,K/W}$ together, which gives a loss near $\qty{16}{K}/(\qty{0.17}{m^2\,K/W}) \approx \qty{90}{W/m^2}$ for one pane. The gap of the double window is a third film between the panes.
+(a) In a layer of the thickness $L$ the flux is $q = \lambda\,\Delta T/L$, so each layer has the drop $\Delta T = qL/\lambda$. The drops add to \qty{16}{K}: $q\bigl(2 \times 0.004/1.0 + 0.012/0.025\bigr)\ \mathrm{m^2 K/W} = \qty{16}{K}$, which gives $q = \qty{16}{K}/(\qty{0.488}{m^2\,K/W}) = \qty{32.8}{W/m^2}$. (b) In the glass, $\lvert \nabla T \rvert = q/\lambda = \qty{32.8}{K/m}$, a drop of \qty{0.131}{K} across each pane. In the air, $\lvert \nabla T \rvert = \qty{1311}{K/m}$, a drop of \qty{15.74}{K}. The gradient is large where $\lambda$ is small, so the layer of air holds back nearly all of the heat. (c) One pane by itself gives $q = (\qty{1.0}{W/(m K)})(\qty{16}{K})/(\qty{0.004}{m}) = \qty{4000}{W/m^2}$. A real pane loses far less, because thin films of still air cling to both faces and take most of the drop. These films have a resistance near $\qty{0.17}{m^2\,K/W}$ together, which gives a loss near $\qty{16}{K}/(\qty{0.17}{m^2\,K/W}) \approx \qty{90}{W/m^2}$ for one pane. The gap of the double window is a third film between the panes.
 :::
 
 ## Directions, forces and real maps
@@ -139,7 +139,7 @@ The gradient points north, with $\lvert \nabla T \rvert = \qty{2.0}{K}/\qty{10}{
 :::
 
 ::: solution exr:grd-weather-map
-(a) $\lvert \nabla p \rvert = \qty{400}{Pa}/\qty{250}{km} = \qty{1.6e-3}{Pa/m}$. (b) By @eq:grd-pressure-force, the push on \qty{1}{m^3} is \qty{1.6e-3}{N}, across the isobars toward the low pressure. Divided by the mass \qty{1.2}{kg} of the cubic metre, this gives $a = \qty{1.33e-3}{m/s^2}$. (c) After \qty{10800}{s}, $v = at = \qty{14.4}{m/s}$. A real wind of \qty{10}{m/s} that runs nearly along the isobars does not grow, so the push of the pressure is balanced. The turn of the Earth gives a sideways force on moving air, and friction with the sea takes away a part of the speed. Together they balance the push.
+(a) $\lvert \nabla p \rvert = \qty{400}{Pa}/\qty{250}{km} = \qty{1.6e-3}{Pa/m}$. (b) By @eq:grd-pressure-force, the push on \qty{1}{m^3} is \qty{1.6e-3}{N}, across the isobars toward the low pressure. Divided by the mass \qty{1.2}{kg} of the cubic metre, this gives $a = \qty{1.33e-3}{m/s^2}$. (c) After \qty{10800}{s}, $v = at = \qty{14.4}{m/s}$. A real wind of \qty{10}{m/s} that runs nearly along the isobars does not grow, so the push of the pressure is balanced. On the turning Earth a sideways force acts on moving air, and friction with the sea acts against its motion. Together they balance the push.
 :::
 
 ::: answer exr:grd-pool
@@ -155,7 +155,7 @@ The gradient points north, with $\lvert \nabla T \rvert = \qty{2.0}{K}/\qty{10}{
 :::
 
 ::: solution exr:grd-hill-grid
-(a) $\partial h/\partial x \approx (141 - 130)/50 = 0.22$ and $\partial h/\partial y \approx (148 - 125)/50 = 0.46$. (b) $\lvert \nabla h \rvert = \sqrt{0.22^2 + 0.46^2} = 0.510$, an angle of $27.0^\circ$. The gradient points $\arctan(0.22/0.46) = 25.6^\circ$ east of north, and the fall line the other way, $25.6^\circ$ west of south. (c) The forward difference is $(141 - 137)/25 = 0.16$ and the backward difference $(137 - 130)/25 = 0.28$. Their mean is $(141 - 130)/50 = 0.22$, the central difference, for any heights. The two differ because the slope along $x$ falls toward the east: the ground bends.
+(a) $\partial h/\partial x \approx (141 - 130)/50 = 0.22$ and $\partial h/\partial y \approx (148 - 125)/50 = 0.46$. (b) $\lvert \nabla h \rvert = \sqrt{0.22^2 + 0.46^2} = 0.510$, an angle of $27.0^\circ$. The gradient points $\arctan(0.22/0.46) = 25.6^\circ$ east of north, and the fall line the other way, $25.6^\circ$ west of south. (c) The forward difference is $(141 - 137)/25 = 0.16$ and the backward difference $(137 - 130)/25 = 0.28$. Their mean is $(141 - 130)/50 = 0.22$, the central difference, for any heights. The two differ because the slope along $x$ gets smaller toward the east: the ground is curved.
 :::
 
 ::: answer exr:grd-saddle

@@ -335,5 +335,5 @@ In (a), $v_C' = I/C$, with the current of @ex:lpl-rlc-current. Differentiate onc
 
 (b) The highest sample lies within $\Delta/2$ of the peak. So it reads low by at most $\tfrac{1}{2}\omega_0^2(\Delta/2)^2 = \omega_0^2\Delta^2/8 = (3162.3 \times 110 \times 10^{-6})^2/8 = 0.0151$ of $A_1$. In the lab the sample at \qty{1.10}{ms} lies \qty{52.8}{\mu s} from the peak, and the formula gives $1.7546 \times 0.9861 = \qty{1.7301}{V}$, against \qty{1.7310}{V} in the model.
 
-(c) $\omega_0^2\Delta^2/8 \le 0.001$ gives $\Delta \le \sqrt{0.008}/\omega_0 = \qty{28.3}{\mu s}$, about four times faster than analogRead. A parabola through three samples, as in @fig:lpl-exr-sampling, reaches the same accuracy at the slower rate.
+(c) $\omega_0^2\Delta^2/8 \le 0.001$ gives $\Delta \le \sqrt{0.008}/\omega_0 = \qty{28.3}{\mu s}$, about four times faster than analogRead. A parabola through three samples, as in @fig:lpl-exr-sampling, comes within \qty{0.2}{\%} at the slower rate.
 :::

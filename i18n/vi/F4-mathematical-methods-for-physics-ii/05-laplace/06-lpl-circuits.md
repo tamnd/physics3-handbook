@@ -1,7 +1,7 @@
 ---
 title: Mạch điện trong mặt phẳng s
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/06-lpl-circuits.md
-source_hash: "499b621e"
+source_hash: "bbb73725"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Dòng của bảng ứng với $\sin\omega_\mathrm{d}t$, cùng độ dịch @eq:
 $$ I(t) = \frac{V_0}{L\,\omega_\mathrm{d}}\,e^{-\alpha t}\sin\omega_\mathrm{d}t , $$
 với $V_0/(L\omega_\mathrm{d}) = 5/(0{,}100 \times 3000) = \qty{16.667}{mA}$. Độ dốc triệt tiêu khi $\tan\omega_\mathrm{d}t = \omega_\mathrm{d}/\alpha = 3$, tại $t = \arctan(3)/\omega_\mathrm{d} = \qty{0.41635}{ms}$. Ở đó $I = 16{,}667 \times e^{-0{,}41635} \times 0{,}94868 = \qty{10.427}{mA}$.
 
-*Kiểm tra.* Đỉnh nằm dưới ước lượng \qty{16}{mA}. Theo quy tắc giá trị đầu @eq:lpl-final-value, $I(0^+) = \lim s\,I(s) = 0$, nên dòng điện bắt đầu từ không, đúng như cuộn cảm đòi hỏi. Khi đó điện trở mang $\qty{200}{\Omega} \times \qty{10.427}{mA} = \qty{2.0854}{V}$, đúng đỉnh ở @fig:lpl-step.
+*Kiểm tra.* Đỉnh nằm dưới ước lượng \qty{16}{mA}. Theo quy tắc giá trị đầu @eq:lpl-final-value, $I(0^+) = \lim s\,I(s) = 0$, nên dòng điện bắt đầu từ không, đúng như cuộn cảm đòi hỏi. Khi đó điện áp trên điện trở là $\qty{200}{\Omega} \times \qty{10.427}{mA} = \qty{2.0854}{V}$, đúng đỉnh ở @fig:lpl-step.
 :::
 
 ## Ba kiểu tắt dần

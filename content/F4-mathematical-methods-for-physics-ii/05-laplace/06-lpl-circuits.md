@@ -34,7 +34,7 @@ The table row for $\sin\omega_\mathrm{d}t$ with the shift @eq:lpl-s-shift gives
 $$ I(t) = \frac{V_0}{L\,\omega_\mathrm{d}}\,e^{-\alpha t}\sin\omega_\mathrm{d}t , $$
 with $V_0/(L\omega_\mathrm{d}) = 5/(0.100 \times 3000) = \qty{16.667}{mA}$. The slope vanishes where $\tan\omega_\mathrm{d}t = \omega_\mathrm{d}/\alpha = 3$, at $t = \arctan(3)/\omega_\mathrm{d} = \qty{0.41635}{ms}$. There $I = 16.667 \times e^{-0.41635} \times 0.94868 = \qty{10.427}{mA}$.
 
-*Check.* The peak lies below the estimate of \qty{16}{mA}. By the initial value rule @eq:lpl-final-value, $I(0^+) = \lim s\,I(s) = 0$, so the current starts at zero, as the coil demands. The resistor then carries $\qty{200}{\Omega} \times \qty{10.427}{mA} = \qty{2.0854}{V}$, the peak of @fig:lpl-step.
+*Check.* The peak lies below the estimate of \qty{16}{mA}. By the initial value rule @eq:lpl-final-value, $I(0^+) = \lim s\,I(s) = 0$, so the current starts at zero, as the coil demands. The voltage on the resistor is then $\qty{200}{\Omega} \times \qty{10.427}{mA} = \qty{2.0854}{V}$, the peak of @fig:lpl-step.
 :::
 
 ## Three kinds of damping

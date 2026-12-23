@@ -5,7 +5,7 @@ title: Misconceptions
 Why does the Laplace transform mislead so often? It looks like the Fourier transform, and it turns calculus into algebra so smoothly that the starts and the limits slip from view. Six common wrong ideas grow from this, and each one below comes with the section or the lab that answers it.
 
 ::: misconception mis:lpl-fourier-renamed (The Laplace transform is the Fourier transform with a new letter)
-The weight $e^{-st}$ has a real part $\sigma$ that makes the signal decay, and the integral starts at $t = 0$ (@sec:lpl-transform). So $e^{t}$ and the step have Laplace transforms but no Fourier transforms. The value $F(i\omega)$ on the imaginary axis is the Fourier transform only for a signal that starts at $0$ with its poles on the left.
+The weight $e^{-st}$ has a real part $\sigma$ that makes the signal decay, and the integral starts at $t = 0$ (@sec:lpl-transform). So the integral converges for $e^{t}$ and for the step, where the Fourier integral does not. The value $F(i\omega)$ on the imaginary axis is the Fourier transform only for a signal that starts at $0$ with its poles on the left.
 :::
 
 ::: misconception mis:lpl-starts-ignored (The starting values do not matter)

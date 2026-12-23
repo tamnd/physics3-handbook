@@ -1,0 +1,67 @@
+# E3, chapter 1, fig:lit-fizeau-curve. Fizeau's toothed wheel, 720 teeth, with the mirror 8633 m away (eq:lit-fizeau).
+# The reader sets the rate f of the wheel in turns per second. The light that comes back is T = 1 - 2|s - round(s)|
+# with s = 2 L N f / c, the model of figs/E3/_e3_01.py. It is dark at f1 = c/(4 N L) = 12.06 turns per second, back
+# at 24.1 and dark again at 36.2. At the start value, f = 12.6, Fizeau's rate, the ring sits on the dot of the still
+# picture, figs/E3/e3-01-fizeau-curve.py, and only 4.5 percent of the light comes back.
+inputs:
+  - key: f
+    label:
+      en: "Rate of the wheel, <var>f</var> (turns per second)"
+      vi: "Tốc độ quay của bánh xe, <var>f</var> (vòng mỗi giây)"
+    min: 0
+    max: 70
+    step: 0.01
+    start: 12.6
+readout:
+  - key: Tp
+    label:
+      en: "light that comes back"
+      vi: "ánh sáng quay về"
+    unit: "%"
+    digits: 1
+  - key: shift
+    label:
+      en: "move of the rim while the light is away"
+      vi: "độ dịch của vành trong lúc ánh sáng đi và về"
+    unit:
+      en: "tooth widths"
+      vi: "bề rộng răng"
+    digits: 2
+  - key: tl
+    label:
+      en: "time to go and come back, 2<var>L</var>/<var>c</var>"
+      vi: "thời gian đi và về, 2<var>L</var>/<var>c</var>"
+    unit: "µs"
+    digits: 1
+  - key: f1
+    label:
+      en: "first dark rate <var>f</var><sub>1</sub>"
+      vi: "tốc độ tối đầu tiên <var>f</var><sub>1</sub>"
+    unit: "1/s"
+    digits: 2
+say:
+  rest:
+    en: "The wheel stands still. The light goes out through a gap and comes back through the same gap, so all of it comes back."
+    vi: "Bánh xe đứng yên. Ánh sáng đi ra qua một khe và quay về qua đúng khe đó, nên toàn bộ ánh sáng quay về."
+  light:
+    en: "While the light is away, the rim moves {shift} tooth widths. A gap is in front of the beam again, so {Tp} % of the light comes back."
+    vi: "Trong lúc ánh sáng đi và về, vành dịch đi {shift} lần bề rộng răng. Lại có một khe trước chùm sáng, nên {Tp} % ánh sáng quay về."
+  dark:
+    en: "While the light is away, the rim moves {shift} tooth widths. A tooth now stands in front of the beam, so only {Tp} % of the light comes back."
+    vi: "Trong lúc ánh sáng đi và về, vành dịch đi {shift} lần bề rộng răng. Lúc này một răng chắn trước chùm sáng, nên chỉ {Tp} % ánh sáng quay về."
+  dim:
+    en: "While the light is away, the rim moves {shift} tooth widths. A tooth covers a part of the beam, and {Tp} % of the light comes back."
+    vi: "Trong lúc ánh sáng đi và về, vành dịch đi {shift} lần bề rộng răng. Một răng che một phần chùm sáng, và {Tp} % ánh sáng quay về."
+# The still picture and the text: dark at f1 = 12.06, light again at 2 f1 = 24.1 and dark at 3 f1 = 36.2 turns per
+# second; Fizeau saw the first darkness at 12.6 (the dot). The light is away for 2L/c = 57.6 microseconds.
+checks:
+  - in: {f: 12.6}
+    out: {T: 0.04497059762590827, Tp: 4.497059762590827, shift: 1.0449705976259083, tl: 57.59317667691293, f1: 12.057755527883959, say: dark}
+  - in: {f: 0}
+    out: {T: 1, shift: 0, say: rest}
+  - in: {f: 6}
+    out: {T: 0.5023949535114722, shift: 0.4976050464885277, say: dim}
+  - in: {f: 24.12}
+    out: {T: 0.9996277131161184, shift: 2.0003722868838816, say: light}
+  - in: {f: 36.17}
+    out: {T: 0.0002709114183252481, shift: 2.9997290885816748, say: dark}

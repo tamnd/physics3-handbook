@@ -20,7 +20,7 @@ title: Solutions
 
 ::: answer chk:efl-lines
 1. No. Lines start on positive charges, or come in from far away, and end on negative charges. A program may draw some lines from a negative charge backward, but the arrows on them still point toward the charge.
-2. The lines leave $A$, so $A$ is positive. The lines end on $B$, so $B$ is negative. The numbers of lines give $|q_A|/|q_B| = 30/10 = 3$, so $q_A/q_B = -3$.
+2. Lines leave $A$, so $A$ is positive. They end on $B$, so $B$ is negative. The numbers of lines give $|q_A|/|q_B| = 30/10 = 3$, so $q_A/q_B = -3$.
 3. At each point the field has one direction. Two lines that cross would give two directions at the crossing point.
 4. Like the map of one charge $+2q$, the net charge: straight lines that go out evenly in all directions.
 :::
@@ -90,7 +90,7 @@ $\qty{5.6e-11}{N/C}$, pointing down.
 The electric force $eE$ must balance the weight $m_e g$, so
 <!-- phb:allow U008 the chain of numbers uses the rounded values of m_e, g and e, with the unit at the end -->
 $$ E = \frac{m_e g}{e} = \frac{9.11 \times 10^{-31} \times 9.81}{1.60 \times 10^{-19}}\ \mathrm{N/C} = \qty{5.6e-11}{N/C} . $$
-The force on the electron must point up. The electron is negative, so the field points down. The fair-weather field is $2 \times 10^{12}$ times larger. In the problems of this chapter, the weight of an electron or a proton is much too small to matter.
+To hold the electron, the force must point up. Its charge is negative, so the field points down. The fair-weather field is $2 \times 10^{12}$ times larger. So in the problems of this chapter, the weight of an electron or a proton is much too small to matter.
 :::
 
 ::: answer exr:efl-read-map

@@ -1,0 +1,7 @@
+title: X-rays and the Compton effect
+budget: 48
+concepts: [x-ray, bremsstrahlung, duane-hunt-law, characteristic-x-ray, bragg-law, moseley-law, atomic-number, compton-effect, compton-wavelength, pair-production, annihilation, positron]
+figures: [q1-05-opening, q1-05-tube, q1-05-bremsstrahlung, q1-05-tube-spectrum, q1-05-duane-hunt, q1-05-levels, q1-05-laue, q1-05-bragg-planes, q1-05-bragg-angle, q1-05-nacl, q1-05-spectrometer, q1-05-bragg-orders, q1-05-moseley-ladder, q1-05-moseley-fit, q1-05-moseley-residuals, q1-05-compton-setup, q1-05-compton-collision, q1-05-momentum-triangle, q1-05-shift-angle, q1-05-recoil, q1-05-compton-fit, q1-05-anderson, q1-05-pair, q1-05-pet, q1-05-cd-setup, q1-05-cd-result]
+sims: []
+data: [nist-xray, duane-hunt1915, moseley1914, compton1923]
+sources: [compton1923, rontgen1896, coolidge1913, duane1915, kramers1923, deslattes2003, friedrich1913, bragg1913, bragg1913a, moseley1913, moseley1914, coster1923, krane2019, eisberg1985, compton1924, woo1926, kramida2026, knoll2000, mohr2025, bohr1924, bothe1925, compton1925, anderson1932, anderson1933, ecma130, ecma267]

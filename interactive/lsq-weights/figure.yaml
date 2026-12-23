@@ -1,0 +1,68 @@
+# F2, chapter 9, fig:lsq-weighted. The weighted fit of the five lengths of the spring (sec:lsq-weighted; the lengths
+# and their uncertainties are simulated, seed 9010 of figs/F2/_f2_09.py), computed from a formula. Points 1, 2, 3 and 5
+# keep u = 1.5 mm; the slider sets u_4 = 1.5 mm x 2^k, from 0.49 mm (k = -1.6) to 20.2 mm (k = 3.75), so that each
+# step of 1 in k doubles u_4 and divides its weight by 4. The weights w_i = 1/u_i^2 (eq:lsq-chi2), the weighted
+# centroid (eq:lsq-centroid-w) and the slope (eq:lsq-b-w) give the solid line; the dashed line is the fit with equal
+# weights, B = 0.487 m/kg, which stays. At k = 0 the two lines are one. As in the still picture the vertical axis is
+# L - L_r in mm, with L_r = 0.250 m + (0.490 m/kg) m (round(SP_A, 2) and round(SP_B_ENDS, 2)), given in a note. The
+# start, k = 2 and u_4 = 6.0 mm, is the still picture figs/F2/f2-09-weighted.py: B = 0.4895 m/kg, point 4 holds 1.5 %
+# of the weight and lies 2.6 mm below the weighted line (d_4 = -2.6 mm).
+inputs:
+  - key: k
+    label:
+      en: "Uncertainty of point 4, <var>u</var><sub>4</sub> = 1.5 mm × 2<sup><var>k</var></sup>: <var>k</var>"
+      vi: "Độ bất định của điểm 4, <var>u</var><sub>4</sub> = 1,5 mm × 2<sup><var>k</var></sup>: <var>k</var>"
+    min: -1.6
+    max: 3.75
+    step: 0.05
+    start: 2
+readout:
+  - key: u4mm
+    label: "<var>u</var><sub>4</sub>"
+    unit: "mm"
+    digits: 1
+  - key: share
+    label:
+      en: "share of the weight of point 4"
+      vi: "phần trọng số của điểm 4"
+    unit: "%"
+    digits: 1
+  - key: B
+    label:
+      en: "weighted slope <var>B</var>"
+      vi: "hệ số góc có trọng số <var>B</var>"
+    unit: "m/kg"
+    digits: 4
+  - key: uB
+    label: "<var>u</var>(<var>B</var>)"
+    unit: "m/kg"
+    digits: 4
+  - key: r4
+    label:
+      en: "residual of point 4"
+      vi: "phần dư của điểm 4"
+    unit: "mm"
+    digits: 1
+say:
+  more:
+    en: "Simulated lengths. Point 4 is read better than the others: it pulls the weighted line towards itself."
+    vi: "Chiều dài mô phỏng. Điểm 4 được đọc tốt hơn các điểm khác: nó kéo đường có trọng số về phía mình."
+  equal:
+    en: "Simulated lengths. All five uncertainties are equal: the weighted line is the line with equal weights."
+    vi: "Chiều dài mô phỏng. Năm độ bất định bằng nhau: đường có trọng số trùng với đường có trọng số đều."
+  less:
+    en: "Simulated lengths. Point 4 is read worse than the others: it still enters the fit, with less say, and the line follows the other four."
+    vi: "Chiều dài mô phỏng. Điểm 4 được đọc kém hơn các điểm khác: nó vẫn có mặt trong phép khớp, với ít tiếng nói hơn, và đường đi theo bốn điểm kia."
+checks:
+  # the start, the still picture: u_4 = 6 mm, B = 0.4895 m/kg, share 1.5 %, the residual of point 4 -2.6 mm
+  # (SP_WFIT.B, SP_WFIT.A, SP_WFIT.uB, SP_W4_SHARE, SP_WFIT.res[3] of figs/F2/_f2_09.py)
+  - in: {}
+    out: {u4mm: 6.0, B: 0.4894782608695652, A: 0.25085217391304343, uB: 0.005043290851090749, share: 1.5384615384615383, r4: -2.643478260869525, Beq: 0.4869999999999992, say: less}
+  # equal uncertainties: the weighted line is the line with equal weights (SP_A, SP_B), each point holds 20 %
+  - in: {k: 0}
+    out: {u4mm: 1.5, B: 0.4869999999999992, A: 0.2511000000000001, uB: 0.004743416490252569, share: 20.0, r4: -1.899999999999985, say: equal}
+  # the two ends of the slider: point 4 rules the fit, or hardly counts
+  - in: {k: -1.6}
+    out: {u4mm: 0.4948154665398353, B: 0.4824987639817214, share: 69.67304549770724, r4: -0.5496291945163989, say: more}
+  - in: {k: 3.75}
+    out: {u4mm: 20.18151396608915, B: 0.4896929156633675, share: 0.13791632139172338, r4: -2.7078746990102376, say: less}

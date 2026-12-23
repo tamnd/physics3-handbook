@@ -2,7 +2,7 @@
 title: Coherence
 ---
 
-Two violins play the same note in a hall, but nobody finds quiet lines between them. Two lamps light a desk, and the desk shows no dark bands. The pattern of @sec:itf-two-sources needs more than two sources: it needs two sources whose phases keep in step. This section shows what happens to the pattern when the phase of one source changes, slowly, steadily or at random. It ends with the usual way to make two sources that keep in step: split one source in two.
+Two violins play the same note in a hall, but nobody finds quiet lines between them. Two lamps light a desk, and the desk shows no dark bands. So two sources are not enough for the pattern of @sec:itf-two-sources: their phases must also keep in step. This section shows what happens to the pattern when the phase of one source changes, slowly, steadily or at random. It ends with the usual way to make two sources that keep in step: split one source in two.
 
 ## A steady pattern {#sec:itf-steady}
 

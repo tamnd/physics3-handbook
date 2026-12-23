@@ -37,7 +37,7 @@ reviewed_by: ""
 4. $v_\mathrm{cm} = \qty{1.0}{m/s}$, nên $v_{1\mathrm{f}} = (2{,}0 - 4{,}0)\,\mathrm{m/s} = -\qty{2.0}{m/s}$ và $v_{2\mathrm{f}} = (2{,}0 - 0)\,\mathrm{m/s} = \qty{2.0}{m/s}$. Quả cầu nhẹ nảy ngược lại.
 :::
 ::: answer chk:collisions-2d
-1. Theo @eq:momentum-2d, với hai khối lượng bằng nhau, $\mathbf{v}_{2\mathrm{f}} = \mathbf{v}_{1\mathrm{i}} - \mathbf{v}_{1\mathrm{f}} = (3{,}0 - 1{,}5\cos 60^\circ,\ -1{,}5\sin 60^\circ) = (2{,}25, -1{,}30)$, tính bằng $\mathrm{m/s}$. Đĩa thứ hai chuyển động với $\qty{2.6}{m/s}$, theo góc $30^\circ$ so với trục $x$ ở phía bên kia.
+1. Theo @eq:momentum-2d, với hai khối lượng bằng nhau, $\mathbf{v}_{2\mathrm{f}} = \mathbf{v}_{1\mathrm{i}} - \mathbf{v}_{1\mathrm{f}} = (3{,}0 - 1{,}5\cos 60^\circ,\ -1{,}5\sin 60^\circ) = (2{,}25, -1{,}30)$, tính bằng $\mathrm{m/s}$. Đĩa thứ hai chuyển động với tốc độ $\qty{2.6}{m/s}$, theo góc $30^\circ$ so với trục $x$ ở phía bên kia.
 2. Có. $1{,}5^2 + (2{,}25^2 + 1{,}30^2) = 2{,}25 + 6{,}75 = 9{,}0 = 3{,}0^2$, và hai đường đi hợp với nhau góc $60^\circ + 30^\circ = 90^\circ$, đúng như @der:equal-masses-right-angle đòi hỏi.
 3. Theo @eq:max-scattering-angle, $\sin\theta_\text{max} = 1/2$, nên $\theta_\text{max} = 30^\circ$.
 4. Theo @eq:hard-disc-angle, $\cos(\theta'/2) = 0{,}80$, nên $\theta'/2 = 36{,}9^\circ$ và $\theta' = 73{,}7^\circ$. Với hai khối lượng bằng nhau, $\theta_1 = \theta'/2 = 36{,}9^\circ$.
@@ -100,7 +100,7 @@ Các bước tương tự với chỉ số 1 và 2 đổi chỗ cho nhau cho $v_
 :::
 
 ::: hint exr:stacked-balls
-(a) Cả hai quả bóng chạm với tốc độ $v = \sqrt{2gh}$. Quả bóng rổ rời sàn với vận tốc $+v$ và gặp quả bóng tennis, lúc này chuyển động với vận tốc $-v$. Trong giới hạn $m \ll M$, quả bóng rổ chính là khối tâm, nên $v_\mathrm{cm} = v$, và @eq:elastic-cm cho quả bóng tennis vận tốc $2v - (-v) = 3v$. Độ cao tăng theo bình phương của tốc độ. (b) Với $q = m/M = 0{,}097$, $v_\mathrm{cm} = (1 - q)\,v/(1 + q)$, và quả bóng tennis rời đi với vận tốc $v(3 - q)/(1 + q) = 2{,}65v$. Nó lên đến $2{,}65^2 h = 7{,}0h$. (c) Không va chạm nào là đàn hồi: một quả bóng rổ trên sàn có $e$ vào khoảng 0,8. Hơn nữa, va chạm thứ nhất chưa kết thúc khi va chạm thứ hai bắt đầu, nên các quả bóng không va chạm lần lượt từng cặp một. Hãy làm thử ở ngoài trời: quả bóng tennis bay cao và nhanh, thường lệch sang một bên.
+(a) Cả hai quả bóng chạm với tốc độ $v = \sqrt{2gh}$. Quả bóng rổ rời sàn với vận tốc $+v$ và gặp quả bóng quần vợt, lúc này chuyển động với vận tốc $-v$. Trong giới hạn $m \ll M$, quả bóng rổ chính là khối tâm, nên $v_\mathrm{cm} = v$, và @eq:elastic-cm cho quả bóng quần vợt vận tốc $2v - (-v) = 3v$. Độ cao tăng theo bình phương của tốc độ. (b) Với $q = m/M = 0{,}097$, $v_\mathrm{cm} = (1 - q)\,v/(1 + q)$, và quả bóng quần vợt rời đi với vận tốc $v(3 - q)/(1 + q) = 2{,}65v$. Nó lên đến $2{,}65^2 h = 7{,}0h$. (c) Không va chạm nào là đàn hồi: một quả bóng rổ trên sàn có $e$ vào khoảng 0,8. Hơn nữa, va chạm thứ nhất chưa kết thúc khi va chạm thứ hai bắt đầu, nên các quả bóng không va chạm lần lượt từng cặp một. Hãy làm thử ở ngoài trời: quả bóng quần vợt bay cao và nhanh, thường lệch sang một bên.
 :::
 
 ::: answer exr:car-crash-calories
@@ -116,7 +116,7 @@ Các bước tương tự với chỉ số 1 và 2 đổi chỗ cho nhau cho $v_
 :::
 
 ::: solution exr:head-on-truck
-(a) Chọn chiều chuyển động của xe tải là chiều dương. $v_\mathrm{f} = (3000 \times 50 - 1000 \times 50)/4000\,\mathrm{km/h} = \qty{25}{km/h}$. (b) Ô tô đi từ $-50$ đến $+\qty{25}{km/h}$, một độ thay đổi \qty{75}{km/h}. Xe tải đi từ 50 xuống \qty{25}{km/h}, một độ thay đổi \qty{25}{km/h}. (c) Hai xe đẩy nhau bằng những lực bằng nhau và ngược chiều trong cùng một khoảng thời gian. Ô tô có khối lượng bằng một phần ba, nên vận tốc của nó thay đổi gấp ba, và hành khách trong ô tô cảm thấy gia tốc gấp ba. (d) $\mu = 3000 \times 1000/4000\,\mathrm{kg} = \qty{750}{kg}$ và $v_\text{rel} = \qty{100}{km/h} = \qty{27.8}{m/s}$, nên $K_\text{rel} = \tfrac12 \times 750 \times 27{,}8^2\,\mathrm{J} = \qty{289}{kJ}$. Toàn bộ năng lượng này biến thành các dạng khác, vì hai xe dính vào nhau.
+(a) Chọn chiều chuyển động của xe tải là chiều dương. $v_\mathrm{f} = (3000 \times 50 - 1000 \times 50)/4000\,\mathrm{km/h} = \qty{25}{km/h}$. (b) Ô tô đi từ $-50$ đến $+\qty{25}{km/h}$, tức biến thiên \qty{75}{km/h}. Xe tải đi từ 50 xuống \qty{25}{km/h}, tức biến thiên \qty{25}{km/h}. (c) Hai xe đẩy nhau bằng những lực bằng nhau và ngược chiều trong cùng một khoảng thời gian. Ô tô có khối lượng bằng một phần ba, nên vận tốc của nó thay đổi gấp ba, và hành khách trong ô tô cảm thấy gia tốc gấp ba. (d) $\mu = 3000 \times 1000/4000\,\mathrm{kg} = \qty{750}{kg}$ và $v_\text{rel} = \qty{100}{km/h} = \qty{27.8}{m/s}$, nên $K_\text{rel} = \tfrac12 \times 750 \times 27{,}8^2\,\mathrm{J} = \qty{289}{kJ}$. Toàn bộ năng lượng này biến thành các dạng khác, vì hai xe dính vào nhau.
 :::
 
 ::: answer exr:e-two-heights
@@ -196,7 +196,7 @@ Các bước tương tự với chỉ số 1 và 2 đổi chỗ cho nhau cho $v_
 :::
 
 ::: hint exr:gravity-assist-head-on
-(a) Trong hệ quy chiếu gắn với hành tinh, tàu đến với $v + U$ và, nếu bị bật thẳng trở lại, rời đi với $v + U$ theo chiều ngược lại. Cộng thêm $U$ để trở về hệ quy chiếu gắn với Mặt Trời. (c) So với Sao Mộc, tàu chuyển động với $u = v + U = \qty{23.06}{km/s}$. Với $r_\mathrm{p} = \qty{71492}{km}$, $\varepsilon = 1{,}300$ và $\delta = 2\arcsin(1/1{,}300) = 100{,}6^\circ$. Quay vận tốc so với Sao Mộc một góc $\delta$, cộng vận tốc của Sao Mộc, và lấy độ lớn, như trong @fig:gravity-assist-frames.
+(a) Trong hệ quy chiếu gắn với hành tinh, tàu đến với tốc độ $v + U$ và, nếu bị bật thẳng trở lại, rời đi với tốc độ $v + U$ theo chiều ngược lại. Cộng thêm $U$ để trở về hệ quy chiếu gắn với Mặt Trời. (c) So với Sao Mộc, tàu chuyển động với $u = v + U = \qty{23.06}{km/s}$. Với $r_\mathrm{p} = \qty{71492}{km}$, $\varepsilon = 1{,}300$ và $\delta = 2\arcsin(1/1{,}300) = 100{,}6^\circ$. Quay vận tốc so với Sao Mộc một góc $\delta$, cộng vận tốc của Sao Mộc, và lấy độ lớn, như trong @fig:gravity-assist-frames.
 :::
 
 ::: answer exr:golf-bounce-prediction

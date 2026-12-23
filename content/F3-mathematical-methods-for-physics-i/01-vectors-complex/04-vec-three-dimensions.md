@@ -2,7 +2,7 @@
 title: Vectors in space
 ---
 
-Space has three directions, so a vector in space has three components. Take three axes at right angles to each other, $x$, $y$ and $z$, in a right-handed set as in @sec:vec-cross-product, with the unit vectors $\hat{\mathbf{x}}$, $\hat{\mathbf{y}}$ and $\hat{\mathbf{z}}$. A vector is then
+Look at one of the wires that hold a tall mast upright. It runs down and out to the side, so a drawing on a sheet of paper cannot show where it goes. You need its steps along three directions: east, north and up. Take three axes at right angles to each other, $x$, $y$ and $z$, in a right-handed set as in @sec:vec-cross-product. With the unit vectors $\hat{\mathbf{x}}$, $\hat{\mathbf{y}}$ and $\hat{\mathbf{z}}$, a vector in space is
 $$ \mathbf{a} = a_x\hat{\mathbf{x}} + a_y\hat{\mathbf{y}} + a_z\hat{\mathbf{z}} , \qquad a = \sqrt{a_x^2 + a_y^2 + a_z^2} . $$ {#eq:vec-space}
 The length comes from Pythagoras' theorem twice: first in the $xy$ plane, $\sqrt{a_x^2 + a_y^2}$, and then with $a_z$ at a right angle to that plane (@fig:vec-axes-3d). The rules of the earlier sections hold in space without change. Vectors add component by component, and @eq:vec-dot-components and @eq:vec-cross-components were written for three components from the start.
 
@@ -16,13 +16,13 @@ In the plane one angle gives a direction. In space it takes two, as the latitude
 $$ \cos\alpha = \frac{a_x}{a} , \qquad \cos\beta = \frac{a_y}{a} , \qquad \cos\gamma = \frac{a_z}{a} , \qquad \cos^2\alpha + \cos^2\beta + \cos^2\gamma = 1 . $$ {#eq:vec-direction-cosines}
 The last equation is @eq:vec-space divided by $a^2$. It shows that the three angles are not free: two of them fix the third, up to its sign. The three direction cosines are the components of the unit vector $\hat{\mathbf{a}} = \mathbf{a}/a$.
 
-For example, a guy wire of a mast pulls with the force $\mathbf{F} = (3,\ 4,\ -12)\ \mathrm{kN}$ on the top of the mast, with $z$ up. The size is $\sqrt{9 + 16 + 144}\ \mathrm{kN} = \qty{13}{kN}$. The direction cosines are $3/13$, $4/13$ and $-12/13$, so the wire makes the angles $76.7^\circ$, $72.1^\circ$ and $157.4^\circ$ with the three axes. The wire pulls down at $157.4^\circ - 90^\circ = 67.4^\circ$ below the horizontal, and the vertical part of its pull, \qty{12}{kN}, presses the mast into the ground.
+For example, one wire of the mast pulls with the force $\mathbf{F} = (3,\ 4,\ -12)\ \mathrm{kN}$ on the top of the mast, with $z$ up. The size is $\sqrt{9 + 16 + 144}\ \mathrm{kN} = \qty{13}{kN}$. The direction cosines are $3/13$, $4/13$ and $-12/13$, so the wire makes the angles $76.7^\circ$, $72.1^\circ$ and $157.4^\circ$ with the three axes. The wire pulls down at $157.4^\circ - 90^\circ = 67.4^\circ$ below the horizontal, and the vertical part of its pull, \qty{12}{kN}, presses the mast into the ground.
 
 ## The triple product
 
 Three vectors $\mathbf{a}$, $\mathbf{b}$ and $\mathbf{c}$ from one point are three edges of a box with sloping sides (@fig:vec-triple-box). The cross product $\mathbf{a} \times \mathbf{b}$ is at a right angle to the base of the box and has the area of the base as its length. Its dot product with $\mathbf{c}$ is that area times the height of $\mathbf{c}$ above the base. So the triple product
 $$ \mathbf{c} \cdot (\mathbf{a} \times \mathbf{b}) = \pm V $$ {#eq:vec-triple}
-is, up to its sign, the volume $V$ of the box. The sign is $+$ when $\mathbf{a}$, $\mathbf{b}$ and $\mathbf{c}$, in this order, make a right-handed set. When the three vectors lie in one plane, the box is flat and the triple product is zero; this is a test for three vectors in one plane. A cyclic change of the order, $\mathbf{a} \to \mathbf{b} \to \mathbf{c} \to \mathbf{a}$, keeps the value, because it describes the same box with another face as the base. The proofs are in math3:A1, Chapter 1.
+is, up to its sign, the volume $V$ of the box. The sign is $+$ when $\mathbf{a}$, $\mathbf{b}$ and $\mathbf{c}$, in this order, make a right-handed set. When the three vectors lie in one plane, the box is flat and the triple product is zero. This is a test for three vectors in one plane. A cyclic change of the order, $\mathbf{a} \to \mathbf{b} \to \mathbf{c} \to \mathbf{a}$, keeps the value, because it describes the same box with another face as the base. The proofs are in math3:A1, Chapter 1.
 
 ::: figure fig:vec-triple-box {fig=f3-01-triple-box width=0.8}
 The box with the edges $\mathbf{a}$, $\mathbf{b}$ and $\mathbf{c}$. The vector $\mathbf{a} \times \mathbf{b}$ stands at a right angle to the base and has the area of the base as its length. The height of the box is the component of $\mathbf{c}$ along $\mathbf{a} \times \mathbf{b}$.
@@ -46,7 +46,7 @@ Its length, $\sqrt{2.4^2 + 1.2^2}\ \mathrm{m^2} = \qty{2.68}{m^2}$, is the area 
 
 ## The rotation of the Earth
 
-A body that turns about an axis has an angular velocity $\boldsymbol{\omega}$. It is a vector along the axis, with the length $\omega$, the angle turned per second, and the direction that the right-hand rule gives: curl the fingers with the turn, and the thumb points along $\boldsymbol{\omega}$. A point of the body at the position $\mathbf{r}$ from a point on the axis moves with the velocity
+A body that turns about an axis has an angular velocity $\boldsymbol{\omega}$, a vector along the axis. Its length $\omega$ is the angle turned per second. The right-hand rule gives its direction: curl the fingers with the turn, and the thumb points along $\boldsymbol{\omega}$. A point of the body at the position $\mathbf{r}$ from a point on the axis moves with the velocity
 $$ \mathbf{v} = \boldsymbol{\omega} \times \mathbf{r} . $$ {#eq:vec-omega-cross-r}
 Check the size. The angle between $\boldsymbol{\omega}$ and $\mathbf{r}$ is $\theta$, so $v = \omega r\sin\theta$, and $r\sin\theta$ is the distance of the point from the axis: the radius of its circle. The direction is at a right angle to the axis and to $\mathbf{r}$, along the circle. Small turns add as vectors, so angular velocities do too, and $\boldsymbol{\omega}$ is a vector quantity in the sense of @sec:vec-adding.
 
@@ -57,7 +57,7 @@ The sidereal day is the time of one turn against the stars. It is about 4 minute
 ::: example ex:vec-earth-speed (The speed of a point on the Earth)
 Find the speed of a point on the ground at the latitude $\lambda$, from @eq:vec-omega-cross-r. Take the Earth as a ball with the radius $R = \qty{6.371e6}{m}$. Then find the speed at $45^\circ$, at the equator, and at your own latitude.
 
-*Vectors.* Put the centre of the Earth at the origin, $z$ along the axis to the North Pole, and the point in the $xz$ plane: $\boldsymbol{\omega} = (0,\ 0,\ \omega)$ and $\mathbf{r} = (R\cos\lambda,\ 0,\ R\sin\lambda)$ (@fig:vec-earth-omega).
+*Vectors.* Put the centre of the Earth at the origin and $z$ along the axis to the North Pole. Choose $x$ so that the point lies in the $xz$ plane: $\boldsymbol{\omega} = (0,\ 0,\ \omega)$ and $\mathbf{r} = (R\cos\lambda,\ 0,\ R\sin\lambda)$ (@fig:vec-earth-omega).
 
 *Cross product.* By @eq:vec-cross-components,
 $$ \mathbf{v} = \boldsymbol{\omega} \times \mathbf{r} = (0 - 0,\ \omega R\cos\lambda - 0,\ 0 - 0) = (0,\ \omega R\cos\lambda,\ 0) . $$

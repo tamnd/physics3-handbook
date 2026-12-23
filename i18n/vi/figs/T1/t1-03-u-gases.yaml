@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-03-u-gases.py in Vietnamese.
+'helium': 'heli'
+'air': 'không khí'
+'A graph of the internal energy of one mole of gas in kilojoules, from 0 to 9, against the kelvin temperature, from 0 to 400. Two straight lines start at the origin. The line for air rises faster than the line for helium. At 300 kelvins dots mark 3.74 kilojoules for helium and 6.24 for air.': 'Một đồ thị của nội năng của một mol khí tính bằng kilôjun, từ 0 đến 9, theo nhiệt độ kelvin, từ 0 đến 400. Hai đường thẳng đi ra từ gốc tọa độ. Đường của không khí dốc hơn đường của heli. Ở 300 kelvin, các chấm đánh dấu 3,74 kilôjun cho heli và 6,24 cho không khí.'

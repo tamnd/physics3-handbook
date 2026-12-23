@@ -1,0 +1,36 @@
+{
+ "source": "NIST/ITL Statistical Reference Datasets, Linear Least Squares Regression, data set Norris",
+ "reference": "J. Norris, NIST, Calibration of Ozone Monitors",
+ "url": "https://www.itl.nist.gov/div898/strd/lls/data/LINKS/DATA/Norris.dat",
+ "read_on": "2026-12-22",
+ "source_sha256_as_read": "5ab6906c68a9c4b2eb1661c0cd7d2a09f5a469a6d4e05b6b691f190f5f7b944f",
+ "model": "y = B0 + B1*x + e",
+ "observations": 36,
+ "difficulty": "lower (NIST)",
+ "certified": {
+  "B0": "-0.262323073774029",
+  "u_B0": "0.232818234301152",
+  "B1": "1.00211681802045",
+  "u_B1": "0.429796848199937E-03",
+  "residual_standard_deviation": "0.884796396144373",
+  "R_squared": "0.999993745883712",
+  "anova": {
+   "regression": {
+    "degrees_of_freedom": 1,
+    "sum_of_squares": "4255954.13232369",
+    "mean_square": "4255954.13232369",
+    "F_statistic": "5436385.54079785"
+   },
+   "residual": {
+    "degrees_of_freedom": 34,
+    "sum_of_squares": "26.6173985294224",
+    "mean_square": "0.782864662630069"
+   }
+  }
+ },
+ "notes": [
+  "Certified values as printed in the file, rounded by NIST to 15 significant digits.",
+  "The standard deviations of B0 and B1 are the usual ones of the unweighted fit, s*sqrt(1/n + xbar^2/Sxx) and s/sqrt(Sxx), with s the residual standard deviation for 34 degrees of freedom.",
+  "The file prints each pair as y then x; norris.csv has the columns x, y in the order of the file."
+ ]
+}

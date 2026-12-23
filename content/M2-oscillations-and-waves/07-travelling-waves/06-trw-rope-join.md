@@ -2,7 +2,7 @@
 title: "Lab: a pulse at a join"
 ---
 
-This lab tests @eq:trw-coefficients on two ropes in a room. You tie a light rope to a heavy rope, pull both with one tension, and send a pulse along one of them. A phone films the pulse at the join in [slow motion]{.idx key="slow-motion video"}. From the video you read the heights of the incident, the reflected and the transmitted pulses, and from them $\mathcal{R}$ and $\mathcal{T}$. A [kitchen scale]{.idx} gives the mass per length of each rope, and so the prediction. @fig:trw-lab-setup shows the set-up. The tables and the graphs of this section show simulated readings, not a measurement.
+Two ropes, a bag of water and a phone are enough to test @eq:trw-coefficients at home. You tie a light rope to a heavy rope, pull both with one tension, and send a pulse along one of them. A phone films the pulse at the join in [slow motion]{.idx key="slow-motion video"}. From the video you read the heights of the incident, the reflected and the transmitted pulses, and from them $\mathcal{R}$ and $\mathcal{T}$. A [kitchen scale]{.idx} gives the mass per length of each rope, and so the prediction. @fig:trw-lab-setup shows the set-up. The tables and the graphs of this section show simulated readings, not a measurement.
 
 ::: figure fig:trw-lab-setup {fig=m2-07-lab-setup width=1}
 (a) The set-up, to scale except for the phone and the broom handle. A light rope runs from a door handle to a join with a heavy rope, which goes over a broom handle on two chair backs to a bag of water. Two strips of tape on the floor mark $M_1$ and $M_2$, and a metre stick stands behind the join. (b) The ropes near the join in three frames of the video of a pulse from the light rope.

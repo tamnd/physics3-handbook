@@ -1,0 +1,52 @@
+# F1, chapter 1, fig:fer-spread-vs-n. The factor of uncertainty of a product of n factors, each uncertain by the
+# factor F: the worst case F^n against the factor for independent errors, F^sqrt(n) (eq:fer-spread-sum with n equal
+# spreads ln F, eq:fer-n-factors), on a log axis, as figs/F1/f1-01-spread-vs-n.py. The reader sets F and n. At the
+# start values, F = 3 and n = 5, the graph is the still picture.
+inputs:
+  - key: F
+    label:
+      en: "Factor of uncertainty of each factor, <var>F</var>"
+      vi: "Hệ số bất định của mỗi thừa số, <var>F</var>"
+    min: 1.5
+    max: 10
+    step: 0.5
+    start: 3
+  - key: n
+    label:
+      en: "Number of factors, <var>n</var>"
+      vi: "Số thừa số, <var>n</var>"
+    min: 1
+    max: 8
+    step: 1
+    start: 5
+readout:
+  - key: worst
+    label:
+      en: "worst case, <var>F</var><sup><var>n</var></sup>"
+      vi: "trường hợp xấu nhất, <var>F</var><sup><var>n</var></sup>"
+    unit: ""
+    digits: 0
+  - key: ind
+    label:
+      en: "independent errors, <var>F</var><sup>√<var>n</var></sup>"
+      vi: "sai số độc lập, <var>F</var><sup>√<var>n</var></sup>"
+    unit: ""
+    digits: 1
+say:
+  one:
+    en: "One factor has nothing to cancel against: both curves give its own factor."
+    vi: "Một thừa số không có gì để bù trừ: cả hai đường đều cho hệ số của chính nó."
+  many:
+    en: "The worst case is {ratio} times the factor for independent errors. The errors partly cancel."
+    vi: "Trường hợp xấu nhất gấp {ratio} lần hệ số khi sai số độc lập. Các sai số bù trừ nhau một phần."
+checks:
+  # The start values, sec Many factors: five factors, each uncertain by a factor of 3, give the worst case
+  # 3^5 = 243 and the factor 3^sqrt(5) = 11.7, about 12
+  - in: {}
+    out: {worst: 243, ind: 11.664753321746522, say: many}
+  # One factor: both are F
+  - in: {n: 1}
+    out: {worst: 3, ind: 3, say: one}
+  # Eight factors of 3: 6561 against 3^sqrt(8), about 22, as the still picture
+  - in: {n: 8}
+    out: {worst: 6561, ind: 22.361590938430393, say: many}

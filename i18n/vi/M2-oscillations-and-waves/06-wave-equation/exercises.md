@@ -7,7 +7,7 @@ reviewed_by: ""
 ---
 
 ::: exercise exr:weq-necklace {level=1 kind=computation}
-Một chuỗi vòng cổ có các hạt khối lượng $m = \qty{1.0}{g}$, xâu cách nhau $a = \qty{2.0}{cm}$ trên một sợi chỉ nhẹ. Nó nằm trên một mặt bàn nhẵn, được kéo căng với lực căng $F_\mathrm{T} = \qty{4.9}{N}$. (a) Tìm $\mu$, và tốc độ truyền sóng $v$ của một sợi dây trơn có cùng $\mu$ và $F_\mathrm{T}$. (b) Tìm độ cứng $\kappa$ của một liên kết và tần số góc cao nhất $2\sqrt{\kappa/m}$ của chuỗi vòng cổ. (c) Tìm tốc độ và tần số của một sóng điều hoà có bước sóng \qty{0.20}{m} trên chuỗi vòng cổ, và so sánh chúng với sợi dây trơn.
+Một chuỗi vòng cổ có các hạt khối lượng $m = \qty{1.0}{g}$, xâu cách nhau $a = \qty{2.0}{cm}$ trên một sợi chỉ nhẹ. Nó nằm trên một mặt bàn nhẵn, được kéo căng với lực căng $F_\mathrm{T} = \qty{4.9}{N}$. (a) Tìm $\mu$, và tốc độ truyền sóng $v$ của một sợi dây trơn có cùng $\mu$ và $F_\mathrm{T}$. (b) Tìm độ cứng $\kappa$ của một liên kết và tần số góc cao nhất $2\sqrt{\kappa/m}$ của chuỗi vòng cổ. (c) Tìm tốc độ và tần số của một sóng điều hòa có bước sóng \qty{0.20}{m} trên chuỗi vòng cổ, và so sánh chúng với sợi dây trơn.
 :::
 
 ::: exercise exr:weq-dimensions {level=1 kind=derivation}
@@ -15,7 +15,7 @@ Giả sử bạn không biết @eq:weq-speed. Bạn chỉ biết rằng tốc đ
 :::
 
 ::: exercise exr:weq-guitar-strings {level=1 kind=context}
-Sáu dây của một cây đàn ghi ta có cùng chiều dài dao động và lực căng gần như bằng nhau. Dây thấp nhất phát âm ở \qty{82.4}{Hz} và dây cao nhất ở \qty{329.6}{Hz}, cao hơn hai quãng tám. Một dây phát âm ở tần số $v/(2L)$, như @ex:weq-guitar nói. (a) $\mu$ của dây thấp phải lớn hơn $\mu$ của dây cao bao nhiêu lần? (b) Nếu cả hai dây đều bằng thép đặc, tỉ số các đường kính của chúng là bao nhiêu? (c) Một bộ dây thông dụng có các đường kính \qty{0.25}{mm} và \qty{1.17}{mm}. Dây thấp là một lõi thép có một sợi dây quấn quanh. Hãy nêu hai lí do vì sao tỉ số các đường kính lớn hơn trong (b).
+Sáu dây của một cây đàn guitar có cùng chiều dài dao động và lực căng gần như bằng nhau. Dây thấp nhất phát âm ở \qty{82.4}{Hz} và dây cao nhất ở \qty{329.6}{Hz}, cao hơn hai quãng tám. Một dây phát âm ở tần số $v/(2L)$, như @ex:weq-guitar nói. (a) $\mu$ của dây thấp phải lớn hơn $\mu$ của dây cao bao nhiêu lần? (b) Nếu cả hai dây đều bằng thép đặc, tỉ số các đường kính của chúng là bao nhiêu? (c) Một bộ dây thông dụng có các đường kính \qty{0.25}{mm} và \qty{1.17}{mm}. Dây thấp là một lõi thép có một sợi dây quấn quanh. Hãy nêu hai lí do vì sao tỉ số các đường kính lớn hơn trong (b).
 :::
 
 ::: exercise exr:weq-rail {level=1 kind=computation}
@@ -23,11 +23,11 @@ Một công nhân dùng búa gõ vào một thanh ray thép dài. Bạn đứng 
 :::
 
 ::: exercise exr:weq-read-wave {level=1 kind=computation}
-@fig:weq-exr-read cho một ảnh chụp tức thời của một sóng điều hoà trên một sợi dây tại $t = 0$, và diễn biến theo thời gian của điểm tại $x = 0$. (a) Hãy đọc biên độ, bước sóng và chu kì, rồi tìm $k$, $\omega$ và tốc độ truyền sóng. (b) Sóng truyền theo chiều nào? Hãy so sánh độ dốc của ảnh chụp tại $x = 0$ với vận tốc của điểm ở đó. (c) Viết $y(x, t)$. (d) Tìm tốc độ lớn nhất của một điểm trên sợi dây.
+@fig:weq-exr-read cho một ảnh chụp tức thời của một sóng điều hòa trên một sợi dây tại $t = 0$, và diễn biến theo thời gian của điểm tại $x = 0$. (a) Hãy đọc biên độ, bước sóng và chu kì, rồi tìm $k$, $\omega$ và tốc độ truyền sóng. (b) Sóng truyền theo chiều nào? Hãy so sánh độ dốc của ảnh chụp tại $x = 0$ với vận tốc của điểm ở đó. (c) Viết $y(x, t)$. (d) Tìm tốc độ lớn nhất của một điểm trên sợi dây.
 :::
 
 ::: figure fig:weq-exr-read {fig=m2-06-exr-read width=1}
-(a) Một ảnh chụp tức thời của một sóng điều hoà trên một sợi dây tại $t = 0$. (b) Diễn biến theo thời gian của điểm tại $x = 0$. Cả hai có một lưới mịn để đọc.
+(a) Một ảnh chụp tức thời của một sóng điều hòa trên một sợi dây tại $t = 0$. (b) Diễn biến theo thời gian của điểm tại $x = 0$. Cả hai có một lưới mịn để đọc.
 :::
 
 ::: exercise exr:weq-which-solve {level=1 kind=derivation}
@@ -47,7 +47,7 @@ Hai xung tam giác trên một sợi dây dài tại $t = 0$, một xung hướn
 :::
 
 ::: exercise exr:weq-sharp {level=2 kind=estimation}
-Một cú gảy mạnh làm tăng lực căng của một dây theo @eq:weq-tension-rise, nên cao độ tăng. (a) Hãy chỉ ra rằng một độ tăng nhỏ $\Delta F_\mathrm{T}$ làm tần số của dây tăng một phần $\Delta f/f = \Delta F_\mathrm{T}/(2F_\mathrm{T})$. (b) Bạn phải kéo điểm giữa của dây thép của @ex:weq-guitar lệch đi bao xa để nốt của nó cao hơn 1 phần trăm? (c) Một dây nylon của đàn ghi ta cổ điển có cùng chiều dài, $d = \qty{0.70}{mm}$, $Y = \qty{4.0}{GPa}$ và $F_\mathrm{T} = \qty{60}{N}$. Với cùng độ kéo lệch, cao độ của nó tăng một phần bao nhiêu? Dây nào giữ cao độ tốt hơn?
+Một cú gảy mạnh làm tăng lực căng của một dây theo @eq:weq-tension-rise, nên cao độ tăng. (a) Hãy chỉ ra rằng một độ tăng nhỏ $\Delta F_\mathrm{T}$ làm tần số của dây tăng một phần $\Delta f/f = \Delta F_\mathrm{T}/(2F_\mathrm{T})$. (b) Bạn phải kéo điểm giữa của dây thép của @ex:weq-guitar lệch đi bao xa để nốt của nó cao hơn 1 phần trăm? (c) Một dây nylon của đàn guitar cổ điển có cùng chiều dài, $d = \qty{0.70}{mm}$, $Y = \qty{4.0}{GPa}$ và $F_\mathrm{T} = \qty{60}{N}$. Với cùng độ kéo lệch, cao độ của nó tăng một phần bao nhiêu? Dây nào giữ cao độ tốt hơn?
 :::
 
 ::: exercise exr:weq-lab-weight {level=2 kind=data}
@@ -65,5 +65,5 @@ Một sợi dây có động năng $\tfrac12\mu\,(\partial y/\partial t)^2$ trê
 :::
 
 ::: exercise exr:weq-spring-mass {level=3 kind=derivation}
-Một lò xo khối lượng $M$, chiều dài $L$ và độ cứng $k_\mathrm{s}$ treo vào một giá cố định tại $x = 0$ và mang một vật khối lượng $m$ tại $x = L$. Gọi $s(x, t)$ là độ dịch chuyển của mỗi vòng khỏi vị trí cân bằng của nó, để trọng lực không còn xuất hiện, như trong Chương 1. (a) Hãy chỉ ra rằng $s = B\sin(kx)\cos(\omega t)$ với $\omega = vk$ là nghiệm của phương trình sóng của lò xo và bằng không tại giá. (b) Tại $x = L$ lò xo kéo vật với lực $-k_\mathrm{s}L\,\partial s/\partial x$ theo trục $x$. Dùng định luật hai Newton cho vật để chỉ ra rằng $\beta = kL$ thoả mãn $\beta\tan\beta = M/m$, với $\omega^2 = \beta^2 k_\mathrm{s}/M$. (c) Với một lò xo nhẹ, $\beta$ nhỏ. Dùng $\tan\beta \approx \beta + \beta^3/3$ để được $\omega^2 \approx k_\mathrm{s}/(m + M/3)$, kết quả của @eq:sho-spring-mass. (d) Với $M = m$, giải $\beta\tan\beta = 1$ bằng cách thử, và tìm khối lượng hiệu dụng của lò xo.
+Một lò xo khối lượng $M$, chiều dài $L$ và độ cứng $k_\mathrm{s}$ treo vào một giá cố định tại $x = 0$ và mang một vật khối lượng $m$ tại $x = L$. Gọi $s(x, t)$ là độ dịch chuyển của mỗi vòng khỏi vị trí cân bằng của nó, để trọng lực không còn xuất hiện, như trong Chương 1. (a) Hãy chỉ ra rằng $s = B\sin(kx)\cos(\omega t)$ với $\omega = vk$ là nghiệm của phương trình sóng của lò xo và bằng không tại giá. (b) Tại $x = L$ lò xo kéo vật với lực $-k_\mathrm{s}L\,\partial s/\partial x$ theo trục $x$. Dùng định luật 2 Newton cho vật để chỉ ra rằng $\beta = kL$ thỏa mãn $\beta\tan\beta = M/m$, với $\omega^2 = \beta^2 k_\mathrm{s}/M$. (c) Với một lò xo nhẹ, $\beta$ nhỏ. Dùng $\tan\beta \approx \beta + \beta^3/3$ để được $\omega^2 \approx k_\mathrm{s}/(m + M/3)$, kết quả của @eq:sho-spring-mass. (d) Với $M = m$, giải $\beta\tan\beta = 1$ bằng cách thử, và tìm khối lượng hiệu dụng của lò xo.
 :::

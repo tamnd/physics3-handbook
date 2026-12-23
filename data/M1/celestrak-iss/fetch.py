@@ -44,7 +44,7 @@ def main():
     assert abs(T / 60 - 92.91) < 0.005 and abs(a / 1e3 - 6795) < 0.5
     if "--offline" in sys.argv:
         return
-    req = urllib.request.Request(URL, headers={"User-Agent": "physics3-handbook data"})
+    req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
     with urllib.request.urlopen(req, timeout=120) as r:
         now = json.loads(r.read().decode())[0]
     print(f"current set {now['EPOCH']}: {now['MEAN_MOTION']} turns a day, e = {now['ECCENTRICITY']}, "

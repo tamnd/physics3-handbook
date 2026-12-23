@@ -95,7 +95,7 @@ $$ h = \frac{1}{2} g T^2 = \frac{1}{2} \times \const{g} \times (\qty{2.00}{s})^2
 Âm thanh cần khoảng $h/c = \qty{0.057}{s}$ để đi lên hết độ sâu này. Thời gian đó nhỏ so với \qty{2.00}{s}, nhưng không bằng không, nên lần rơi ngắn hơn $T$ một chút và giếng nông hơn một chút.
 
 Bây giờ tính cả âm thanh. Gọi $t_f$ là thời gian rơi. Khi đó $h = \frac{1}{2} g t_f^2$, và âm thanh cần $h/c$, nên
-$$ T = t_f + \frac{g t_f^2}{2c} , \quad \text{or} \quad \frac{g}{2c}\, t_f^2 + t_f - T = 0 . $$
+$$ T = t_f + \frac{g t_f^2}{2c} , \quad \text{hay} \quad \frac{g}{2c}\, t_f^2 + t_f - T = 0 . $$
 Đây là một phương trình bậc hai theo $t_f$, như ở @ex:acc-quadratic. Công thức nghiệm cho hai nghiệm, và một nghiệm là âm, một thời điểm trước lúc buông. Hãy loại nghiệm đó. Nghiệm dương là
 $$ t_f = \frac{c}{g} \left( \sqrt{1 + \frac{2gT}{c}} - 1 \right) = \frac{\qty{343}{m/s}}{\const{g}} \left( \sqrt{1 + \frac{2 \times \const{g} \times \qty{2.00}{s}}{\qty{343}{m/s}}} - 1 \right) = \qty{1.946}{s} . $$
 Độ sâu là

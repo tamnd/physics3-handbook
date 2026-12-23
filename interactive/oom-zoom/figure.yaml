@@ -1,0 +1,60 @@
+# F1, chapter 2, fig:oom-opening. The ladder of lengths from the proton to the observable universe on one log axis,
+# as figs/F1/f1-02-opening.py. The reader moves the centre of the window of the axis and sets its span in factors of
+# ten. A narrow window gives each factor of ten more room, and the things outside it leave the axis. At the start
+# values, a window of 42 factors of ten from 10^-15 m to 10^27 m, the graph is the still picture.
+inputs:
+  - key: lc
+    label:
+      en: "Centre of the window, lg(<var>L</var>/m)"
+      vi: "Tâm của cửa sổ, lg(<var>L</var>/m)"
+    min: -15
+    max: 27
+    step: 0.5
+    start: 6
+  - key: w
+    label:
+      en: "Span of the window, in factors of ten"
+      vi: "Bề rộng của cửa sổ, tính bằng số thừa số mười"
+    min: 4
+    max: 42
+    step: 1
+    start: 42
+readout:
+  - key: lo
+    label:
+      en: "left end, lg(<var>L</var>/m)"
+      vi: "đầu trái, lg(<var>L</var>/m)"
+    unit: ""
+    digits: 1
+  - key: hi
+    label:
+      en: "right end, lg(<var>L</var>/m)"
+      vi: "đầu phải, lg(<var>L</var>/m)"
+    unit: ""
+    digits: 1
+  - key: n
+    label:
+      en: "things in the window, of 8"
+      vi: "số vật trong cửa sổ, trên 8"
+    unit: ""
+    digits: 0
+say:
+  all:
+    en: "All eight things fit in the window, from the proton to the observable universe."
+    vi: "Cả tám vật nằm vừa trong cửa sổ, từ proton đến vũ trụ quan sát được."
+  some:
+    en: "{n} of the 8 things are in the window. Each factor of ten has more room, so the things that stay spread out."
+    vi: "{n} trong 8 vật nằm trong cửa sổ. Mỗi thừa số mười có nhiều chỗ hơn, nên các vật còn lại giãn ra."
+  none:
+    en: "No thing of the ladder lies in this window. Move its centre or make it wider."
+    vi: "Không vật nào của thang nằm trong cửa sổ này. Hãy dời tâm hoặc mở rộng cửa sổ."
+checks:
+  # The start values: 42 factors of ten from the proton to the observable universe (index of chapter 2)
+  - in: {}
+    out: {lo: -15, hi: 27, n: 8, say: all}
+  # Four factors of ten about 1 m: only the person
+  - in: {lc: 0, w: 4}
+    out: {lo: -2, hi: 2, n: 1, say: some}
+  # From 10^13 m to 10^17 m: no thing of the ladder, between the Sun and the Milky Way
+  - in: {lc: 15, w: 4}
+    out: {lo: 13, hi: 17, n: 0, say: none}

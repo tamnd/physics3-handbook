@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-04-cooling.py in Vietnamese.
+'corrected': 'đã hiệu chỉnh'
+'block in': 'thả khối vào'
+'drawn back': 'kéo dài ngược lại'
+'A graph of the temperature of the water, from 18 to 38 degrees Celsius, against the time from 0 to 600 seconds. The water stays at 20 degrees until the block goes in at 60 seconds. It then rises fast to a highest reading of 33.2 degrees at about 120 seconds, and after that it falls slowly along a nearly straight line. A dashed line drawn back along this fall meets the moment of mixing at 34.0 degrees, close to the 34.1 degrees that the water would reach with no heat lost.': 'Đồ thị nhiệt độ của nước, từ 18 đến 38 độ Celsius, theo thời gian từ 0 đến 600 giây. Nước giữ ở 20 độ cho đến khi thả khối kim loại vào lúc 60 giây. Sau đó nhiệt độ tăng nhanh tới số đo cao nhất là 33,2 độ vào khoảng 120 giây, rồi giảm chậm theo một đường gần thẳng. Một đường đứt nét kéo dài ngược lại theo đoạn giảm này cắt thời điểm trộn ở 34,0 độ, gần với 34,1 độ mà nước sẽ đạt được nếu không mất nhiệt.'

@@ -2,11 +2,11 @@
 title: The small parameter
 ---
 
-A series is useful when its variable is small. In physics the variable is a quantity with a unit, as a height, a speed or a distance, and a quantity with a unit is not small or large by itself. A height of \qty{400}{km} is large next to a person and small next to the Earth. So the method has three steps. First, write the formula in terms of a ratio of two quantities of the same kind, a pure number. Second, find the ratio that is small in the problem. Third, expand in that ratio with the series of @sec:ser-taylor, and keep the first terms.
+Is a height of \qty{400}{km} large? Next to a person it is, and next to the Earth it is small. No height, speed or distance is small or large by itself, as long as it carries a unit. But a series is useful only when its variable is small. So the method has three steps. First, write the formula in terms of a ratio of two quantities of the same kind, a pure number. Second, find the ratio that is small in the problem. Third, expand in that ratio with the series of @sec:ser-taylor, and keep the first terms.
 
-A **small parameter** is a pure number, made from the quantities of a problem, that is much less than 1 and in which a formula can be expanded. The height of a satellite divided by the radius of the Earth, $h/R$, is one. The speed of a car divided by the speed of light, $v/c$, is another. The amplitude of a pendulum in radians, $\theta_0$, is a third. A small parameter has no unit, so its size does not depend on the units you choose: $h/R = 0.063$ for the International Space Station in metres, in kilometres and in miles.
+A **small parameter** is a pure number, made from the quantities of a problem and much less than 1, in which you can expand a formula. The height of a satellite divided by the radius of the Earth, $h/R$, is one. The speed of a car divided by the speed of light, $v/c$, is another. The amplitude of a pendulum in radians, $\theta_0$, is a third. A small parameter has no unit, so its size does not depend on the units you choose. You find $h/R = 0.063$ for the International Space Station in metres, in kilometres and in miles.
 
-Expand a quantity in the small parameter $\varepsilon$, and the terms come in powers: $Q = Q_0 + Q_1 \varepsilon + Q_2 \varepsilon^2 + \dots$. The **leading order** of the quantity is the first term of this series that is not zero, and the formula that keeps only that term is the formula to leading order. The next term is the first correction. Its size, compared with the leading term, tells you how good the leading order is. Physicists also speak of first order and second order: the terms up to $\varepsilon$ and up to $\varepsilon^2$.
+When you expand a quantity in the small parameter $\varepsilon$, the terms come in powers: $Q = Q_0 + Q_1 \varepsilon + Q_2 \varepsilon^2 + \dots$. The **leading order** of the quantity is the first term of this series that is not zero. The formula that keeps only that term is the formula to leading order. The next term is the first correction. Its size, compared with the leading term, tells you how good the leading order is. Physicists also speak of first order and second order: the terms up to $\varepsilon$ and up to $\varepsilon^2$.
 
 ## Gravity with height
 
@@ -39,10 +39,10 @@ The International Space Station flies at about $h = \qty{400}{km}$ above the gro
 <!-- phb:allow U003 h is a height here, not the step of a finite difference -->
 *Second order.* The term $3(h/R)^2 = 3(0.0628)^2 = 0.0118$ gives $g/g_0 = 0.8862$, 0.1 percent above the exact value. The size of the second-order term, 0.0118, was a good estimate of the error of the first order, 0.0109.
 
-*Check.* The astronauts of the station float because they fall together with the station, not because $g$ is small: at their height $g$ is still 89 percent of its value on the ground.
+*Check.* The astronauts of the station float because they fall together with the station, not because $g$ is small. At their height $g$ is still 89 percent of its value on the ground.
 :::
 
-The example shows the rule that makes the method work. The first term left out is an estimate of the error of the terms you keep. Here the first-order error is about $3(h/R)^2$. For a plane at \qty{10}{km}, $h/R = 0.0016$, and the first-order formula is right to 7 parts in a million. For the Moon, $h/R = 60$, and the series is useless: the small parameter is not small.
+The example shows the rule that makes the method work. The first term left out estimates the error of the terms you keep. Here the first-order error is about $3(h/R)^2$. For a plane at \qty{10}{km}, $h/R = 0.0016$, and the first-order formula is right to 7 parts in a million. For the Moon, $h/R = 60$, and the series is useless: the small parameter is not small.
 
 ## The field of a dipole far away
 
@@ -103,13 +103,13 @@ The most used series of physics is the binomial series cut after its second term
 $$ (1 + x)^n \approx 1 + nx \qquad \text{for } \lvert x \rvert \ll 1 , $$ {#eq:ser-binomial-rule}
 for any power $n$, whole, fractional or negative. Its error is about $\tfrac12 n(n - 1)x^2$. Three uses come up again and again.
 
-A small change of a power. If $y = Cx^n$ and $x$ changes by a small fraction $\delta$, then $y$ changes by the fraction $n\delta$. The period of a pendulum is $T_0 = 2\pi\sqrt{L/g}$, so a string 1 percent longer gives a period 0.5 percent longer, and a $g$ 1 percent larger gives a period 0.5 percent shorter. This is the rule for the error of a power, used in every lab.
+A small change of a power. If $y = Cx^n$ and $x$ changes by a small fraction $\delta$, then $y$ changes by the fraction $n\delta$. The period of a pendulum is $T_0 = 2\pi\sqrt{L/g}$, so a string 1 percent longer gives a period 0.5 percent longer. A value of $g$ that is 1 percent larger gives a period 0.5 percent shorter. This is the rule for the error of a power, used in every lab.
 
 Products and quotients. To first order, $(1 + a)(1 + b) \approx 1 + a + b$ and $(1 + a)/(1 + b) \approx 1 + a - b$, because the product $ab$ is of second order. Small fractional changes add.
 
 Roots and inverses. $\sqrt{1 + x} \approx 1 + x/2$, $1/\sqrt{1 + x} \approx 1 - x/2$ and $1/(1 + x) \approx 1 - x$. With these, $\sqrt{1.02} \approx 1.01$ and $1/0.98 \approx 1.02$ in your head.
 
-The rule works only for a small parameter, a pure number. Before you use it, write the formula as $(1 + x)^n$ with $x$ a ratio. "The height is small" means nothing until you say: small compared with what? The answer is the other quantity of the ratio, as the radius of the Earth for $h$ and the speed of light for $v$.
+The rule works only for a small parameter, a pure number. Before you use it, write the formula as $(1 + x)^n$ with $x$ a ratio. "The height is small" means nothing until you say what it is small compared with. That is the other quantity of the ratio, as the radius of the Earth for $h$ and the speed of light for $v$.
 
 ::: check chk:ser-small-parameter
 1. A pendulum clock is calibrated at the ground and taken up a tower \qty{320}{m} high. To first order in $h/R$, by what fraction does $g$ change, and by how many seconds a day does the clock lose?

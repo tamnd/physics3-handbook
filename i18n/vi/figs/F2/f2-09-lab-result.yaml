@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-09-lab-result.py in Vietnamese.
+'$\text{fit}$': '$\text{kết quả khớp}$'
+'$\text{used to simulate}$': '$\text{giá trị dùng để mô phỏng}$'
+'A plot of c in mm, from 79 to 84, against g in m/s^2, from 9.79 to 9.84. A shaded ellipse, tilted up to the right, surrounds a dot at g = 9.8152 and c = 81.3, joined by a thin line to the label fit above it. A note in the lower right corner reads r = +0.90. A cross labelled used to simulate stands at g = 9.8100 and c = 80.0, just outside the lower right edge of the ellipse.': 'Một đồ thị của c tính bằng mm, từ 79 đến 84, theo g tính bằng m/s^2, từ 9,79 đến 9,84. Một hình elip tô màu, nghiêng lên về bên phải, bao quanh một chấm ở g = 9,8152 và c = 81,3, nối bằng một đường mảnh với nhãn kết quả khớp phía trên nó. Một ghi chú ở góc dưới bên phải đọc r = +0,90. Một dấu chéo ghi giá trị dùng để mô phỏng nằm ở g = 9,8100 và c = 80,0, ngay bên ngoài mép dưới bên phải của hình elip.'

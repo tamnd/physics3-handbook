@@ -2,7 +2,7 @@
 title: Two sources
 ---
 
-Two speakers play the same tone. Walk along a line in front of them, and the sound rises and falls: there are loud places and quiet places. This section finds where they are. Both waves reach each point, and the [principle of superposition]{.idx key="superposition, principle of"} (@sec:weq-linearity) adds them. Their sum depends on how far each wave has travelled. The result is a fixed pattern of loud lines and quiet lines, and a formula for the intensity at each point. The last part shows that the quiet places do not destroy energy.
+Play one steady tone from two speakers, and walk past them along a line. The sound swells, fades almost to nothing and swells again, though nobody touches the volume. This section finds where the loud and the quiet places are. Both waves reach each point, and the [principle of superposition]{.idx key="superposition, principle of"} (@sec:weq-linearity) adds them. Their sum depends on how far each wave has travelled. The result is a fixed pattern of loud lines and quiet lines, and a formula for the intensity at each point. The last part shows that the quiet places do not destroy energy.
 
 ## The path difference {#sec:itf-path-difference}
 
