@@ -31,6 +31,6 @@ The 24 objects are those of Table 1 of E. Hubble, "A relation between distance a
 - `sep`: the distance in the sky between the position of the name and the galaxy, in arcmin (in degrees for the SMC and the LMC).
 - `dm`, `e_dm`: the distance modulus and its uncertainty in magnitudes (DM of table 2, or DMzp of the group).
 - `d_mpc`, `e_d_mpc`: the distance and its uncertainty in Mpc, as above.
-- `methods`: the methods of table 2 that have a value (ceph: Cepheids; trgb: tip of the red giant branch; sbf: surface brightness fluctuations; snIa, snII: supernovae; tf: Tully-Fisher), or "group of N" for a group of N galaxies.
+- `methods`: the methods of table 2 that have a value (ceph: Cepheids; trgb: tip of the red giant branch; sbf: surface brightness fluctuations; snIa, snII: supernovae; tf: Tully-Fisher; fp: fundamental plane; mas: the maser of NGC 4258), or "group of N" for a group of N galaxies ("group" where the table gives N = 0).
 
 In the book: `refs/tully2023.yaml`, `refs/paturel2003.yaml` and `refs/hubble1929.yaml`.

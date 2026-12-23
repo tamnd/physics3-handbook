@@ -117,7 +117,7 @@ def main() -> None:
                 sys.exit(f"{name}: no galaxy or group of Cosmicflows-4 near it")
             r = found[0]
             r["PGC"] = r["1PGC"]
-            meth = f"group of {r['Ngal']}"
+            meth = f"group of {r['Ngal']}" if int(r["Ngal"]) > 0 else "group"
             dm, e = float(r["DMzp"]), float(r["e_DMzp"])
         d = 10 ** (dm / 5 - 5)
         hub.append([name, int(r["PGC"]), f"{float(r['_r']):.2f}", f"{dm:.3f}", f"{e:.3f}", f"{d:.3f}",
