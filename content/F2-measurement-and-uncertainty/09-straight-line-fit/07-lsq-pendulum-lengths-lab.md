@@ -61,14 +61,14 @@ and $u(c) = \qty{1.73}{mm}$, against 1.60 mm without the covariance. The covaria
 *The covariance of g and c.* Both come from the same line, so they are correlated. Their correlation coefficient is $+0.90$: a fit that gives too large a $g$ tends to give too large a $c$ as well. @fig:lsq-lab-result shows the pair as an ellipse.
 
 ::: figure fig:lsq-lab-result {fig=f2-09-lab-result width=0.8}
-The result of the simulated lab in the plane of $g$ (horizontal) and $c$ (vertical). The dot is the fit, $g = 9.8152$ m/s² and $c = 81.3$ mm. The ellipse of one standard uncertainty around it is tilted up to the right, for a correlation of $+0.90$. The values used to simulate the readings, 9.8100 m/s² and 80.0 mm, lie just outside the lower right edge of the ellipse, marked by a cross.
+The result of the simulated lab in the plane of $g$ (horizontal) and $c$ (vertical). The dot is the fit, $g = 9.8152$ m/s² and $c = 81.3$ mm. The ellipse of one standard uncertainty around it is tilted up to the right, for a correlation of $+0.90$. The values used to simulate the readings, 9.8100 m/s² and 80.0 mm, lie slightly outside the lower right edge of the ellipse, marked by a cross.
 :::
 
 *The milestone.* Predict the period at $L = \qty{0.900}{m}$. The line gives $T^2 = A + 0.900\,B = \qty{3.94699}{s^2}$, and @eq:lsq-band gives $u(T^2) = \qty{0.00323}{s^2}$, with the covariance. So $T = \qty{1.98670}{s}$ with $u(T) = u(T^2)/(2T) = \qty{0.00081}{s}$. If you used $g$ and $c$ as independent, you would find 0.00255 s, three times as large. Now set $L = \qty{0.900}{m}$, time 20 periods, and compare with the test of @sec:cmb-two-results.
 
 ## Comparison and limits
 
-The simulated readings return $g$ within 0.28 standard uncertainties of the value used to make them, and $c$ within 0.76. One at a time, both are close. As a pair they lie just outside the ellipse of @fig:lsq-lab-result. With the correlation $+0.90$, a $c$ 0.76 of its $u$ low should come with a $g$ about 0.68 of its $u$ low, not 0.28. With real readings, compare $g$ with your pendulum of Chapter 5 and the falling ball of Chapter 8, by the test of compatibility. Compare $c$ with the balance line of Chapter 5.
+The simulated readings return $g$ within 0.28 standard uncertainties of the value used to make them, and $c$ within 0.76. One at a time, both are close. As a pair they lie slightly outside the ellipse of @fig:lsq-lab-result. With the correlation $+0.90$, a $c$ 0.76 of its $u$ low should come with a $g$ about 0.68 of its $u$ low, not 0.28. With real readings, compare $g$ with your pendulum of Chapter 5 and the falling ball of Chapter 8, by the test of compatibility. Compare $c$ with the balance line of Chapter 5.
 
 The fit rests on a model, and the model has limits:
 

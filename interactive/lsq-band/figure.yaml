@@ -38,10 +38,10 @@ readout:
 say:
   inside:
     en: "Simulated periods. Inside the lengths of the lab the band stays narrow; it is narrowest at the weighted centroid."
-    vi: "Chu kỳ mô phỏng. Trong khoảng các chiều dài của bài thí nghiệm, dải vẫn hẹp; nó hẹp nhất tại trọng tâm có trọng số."
+    vi: "Chu kì mô phỏng. Trong khoảng các chiều dài của bài thực hành, dải vẫn hẹp; nó hẹp nhất tại trọng tâm có trọng số."
   outside:
     en: "Simulated periods. Outside the lengths of the lab the band widens, and leaving out the covariance overstates u(y0) at every x0 except 0."
-    vi: "Chu kỳ mô phỏng. Ngoài khoảng các chiều dài của bài thí nghiệm, dải rộng ra, và bỏ qua hiệp phương sai làm u(y0) lớn quá mức tại mọi x0 khác 0."
+    vi: "Chu kì mô phỏng. Ngoài khoảng các chiều dài của bài thực hành, dải rộng ra, và bỏ qua hiệp phương sai làm u(y0) lớn quá mức tại mọi x0 khác 0."
 checks:
   # the start, the still picture and ex:lsq-predict: P_Y0, P_UY0 and P_UY0_NOCOV of figs/F2/_f2_09.py
   - in: {}

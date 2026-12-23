@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: con lắc ở sáu độ dài"
 source: content/F2-measurement-and-uncertainty/09-straight-line-fit/07-lsq-pendulum-lengths-lab.md
-source_hash: "c972a4a8"
+source_hash: "6c9fdf6b"
 translator: agent
 reviewed_by: ""
 ---
