@@ -6,7 +6,7 @@ Why does a hot spot on a rod fade where it is, instead of moving along? Two fact
 
 ## Conservation in a slab
 
-What does conservation say about a thin slice? Take a tube of cross-section $A$ along $x$, and let $u(x, t)$ be the amount of dye in each cubic metre, its concentration. The flux $J(x, t)$ is the amount that crosses each square metre of a cut at $x$ in each second, counted positive to the right. Look at the thin slab between $x$ and $x + \Delta x$ (@fig:pde-slab). The dye in it is $u\,A\,\Delta x$. It changes only by what enters at the left face and leaves at the right one:
+Conservation is easiest to write for a thin slice. Take a tube of cross-section $A$ along $x$, and let $u(x, t)$ be the amount of dye in each cubic metre, its concentration. The flux $J(x, t)$ is the amount that crosses each square metre of a cut at $x$ in each second, counted positive to the right. Look at the thin slab between $x$ and $x + \Delta x$ (@fig:pde-slab). The dye in it is $u\,A\,\Delta x$. It changes only by what enters at the left face and leaves at the right one:
 $$ \frac{\partial}{\partial t}\bigl(u\,A\,\Delta x\bigr) = A\,J(x, t) - A\,J(x + \Delta x, t) . $$
 Divide by $A\,\Delta x$ and let the slab shrink. The difference of the fluxes becomes a derivative, and
 $$ \frac{\partial u}{\partial t} = -\frac{\partial J}{\partial x} . $$ {#eq:pde-conservation}
@@ -24,7 +24,7 @@ This is Fick's law of 1855 [@fick1855], and $D$ is the diffusivity. Its unit fol
 $$ \frac{\partial u}{\partial t} = D\,\frac{\partial^2 u}{\partial x^2} , $$ {#eq:pde-diffusion}
 the diffusion equation. In space the flux is $\mathbf{J} = -D\,\nabla u$, and $\partial u/\partial t = D\,\nabla^2 u$.
 
-What does the equation say? The rate of change at a point is in proportion to the curvature of the profile there (@fig:pde-curvature). At the top of a bump, $\partial^2 u/\partial x^2 < 0$, so the bump falls. At the bottom of a dip the curvature is positive, so the dip fills. Where the profile is straight, as much flows in as out, and nothing changes. So the equation wears off every bump and fills every dip, and a profile only gets smoother.
+The equation is a rule about shape. The rate of change at a point is in proportion to the curvature of the profile there (@fig:pde-curvature). At the top of a bump, $\partial^2 u/\partial x^2 < 0$, so the bump falls. At the bottom of a dip the curvature is positive, so the dip fills. Where the profile is straight, as much flows in as out, and nothing changes. So the equation wears off every bump and fills every dip, and a profile only gets smoother.
 
 ::: figure fig:pde-curvature {fig=f4-06-curvature width=1}
 The diffusion equation reads the curvature. A profile $u(x)$ with a bump and a dip (accent), and the rate $\partial u/\partial t = D\,\partial^2 u/\partial x^2$ at eleven points (arrows). The bump falls, the dip fills, and the straight part between them stays. The dashed curve is the profile a little later.
@@ -32,7 +32,7 @@ The diffusion equation reads the curvature. A profile $u(x)$ with a bump and a d
 
 ## Heat
 
-Why should heat obey the equation of dye? It obeys the same two facts. The heat in each cubic metre of a solid is $\rho c_p T$, with the density $\rho$, the specific heat $c_p$ and the temperature $T$. Fourier's law [@fourier1822] gives the heat flux as $q = -k\,\partial T/\partial x$, with the thermal conductivity $k$ of T1, Chapter 5. Conservation of energy then gives
+Heat obeys the equation of dye, because it obeys the same two facts. The heat in each cubic metre of a solid is $\rho c_p T$, with the density $\rho$, the specific heat $c_p$ and the temperature $T$. Fourier's law [@fourier1822] gives the heat flux as $q = -k\,\partial T/\partial x$, with the thermal conductivity $k$ of T1, Chapter 5. Conservation of energy then gives
 $$ \frac{\partial T}{\partial t} = \frac{k}{\rho c_p}\,\frac{\partial^2 T}{\partial x^2} , $$ {#eq:pde-heat}
 the heat equation. It is @eq:pde-diffusion with $u = T$ and the thermal diffusivity $D = k/(\rho c_p)$. In this chapter $T$ is a temperature. For copper, $D = \qty{401}{W/(m.K)}/(\qty{8960}{kg/m^3}\times\qty{385}{J/(kg.K)}) = \qty{1.16e-4}{m^2/s}$, and for water at \qty{20}{°C} it is \qty{1.43e-7}{m^2/s}. Heat spreads about 800 times faster in copper than in water, and sugar in water is 275 times slower again (@fig:pde-diffusivities).
 
@@ -66,7 +66,7 @@ So the sugar needs more than a day to reach \qty{1}{cm}.
 
 ## Profiles at four times
 
-What does the law of the width look like on a real rod? @fig:pde-profiles follows a hot spot on a thin copper rod, in which heat flows only along the rod. A short flash of light leaves a bump $\qty{40}{K}$ high and $\sigma_0 = \qty{2.0}{mm}$ wide. The bump stays a Gaussian, with the width of @eq:pde-width, which @exr:pde-gaussian-solves checks. At $\qty{0.05}{s}$, $\qty{0.2}{s}$ and $\qty{0.8}{s}$ its width is $\qty{3.95}{mm}$, $\qty{7.10}{mm}$ and $\qty{13.8}{mm}$. Each time is four times the one before, and each width is at most twice the one before. The ratio nears $2$ as $\sigma_0$ matters less. The area under the bump stays the same, so the height falls as $1/\sigma$, to $\qty{5.81}{K}$ at $\qty{0.8}{s}$.
+The law of the width can be watched on a real rod. @fig:pde-profiles follows a hot spot on a thin copper rod, in which heat flows only along the rod. A short flash of light leaves a bump $\qty{40}{K}$ high and $\sigma_0 = \qty{2.0}{mm}$ wide. The bump stays a Gaussian, with the width of @eq:pde-width, which @exr:pde-gaussian-solves checks. At $\qty{0.05}{s}$, $\qty{0.2}{s}$ and $\qty{0.8}{s}$ its width is $\qty{3.95}{mm}$, $\qty{7.10}{mm}$ and $\qty{13.8}{mm}$. Each time is four times the one before, and each width is at most twice the one before. The ratio nears $2$ as $\sigma_0$ matters less. The area under the bump stays the same, so the height falls as $1/\sigma$, to $\qty{5.81}{K}$ at $\qty{0.8}{s}$.
 
 ::: figure fig:pde-profiles {fig=f4-06-profiles width=1 interactive=pde-spreading}
 A hot spot spreads along a copper rod, with $D = \qty{1.16e-4}{m^2/s}$. (a) The temperature above the rest of the rod at $t = 0$ (dashed), \qty{0.05}{s}, \qty{0.2}{s} (accent) and \qty{0.8}{s}. The peak falls from \qty{40}{K} to \qty{20.3}{K}, \qty{11.3}{K} and \qty{5.81}{K}, and the area stays. (b) The square of the width against the time, the line $\sigma^2 = \sigma_0^2 + 2Dt$, with the four times as dots. In the moving figure, the slider sets the time from \qty{0}{s} to \qty{1}{s}, and the bump widens as $\sqrt{t}$ with the same area.

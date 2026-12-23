@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.27pt" height="139.84pt" viewBox="0 0 369.27 139.84">
 <!-- figure f4-06-pipe from figs/F4/f4-06-pipe.py, function pipe; fig:pde-pipe -->
-<metadata id="m3-figure">{"name": "f4-06-pipe", "source": "figs/F4/f4-06-pipe.py", "function": "pipe", "labels": ["fig:pde-pipe"], "sha256": "d0219d67d64b207ac276f52bdbcc2c5602161ef53cef1f2eee414c615c9e88af", "alt": "(a) A pipe drawn from the side, open at both ends, 0.50 m long. A shaded slice inside it, a little left of the middle, is the pulse of high pressure, with an arrow to the right labelled c. (b) Position along the pipe across, time upwards in milliseconds. The path of the pulse runs as a solid line to the right end, turns and runs back as a dashed line to the left end, turns again and runs as a solid line to its starting place at 2.91 ms."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-pipe", "source": "figs/F4/f4-06-pipe.py", "function": "pipe", "labels": ["fig:pde-pipe"], "sha256": "15d9df00f14de253c7ed3da28517ce0970ff5d912966d864a90e60a873c48d0d", "alt": "(a) A pipe drawn from the side, open at both ends, 0.50 m long. A shaded slice inside it, a little left of the middle, is the pulse of high pressure, with an arrow to the right labelled c. (b) Position along the pipe across, time upwards in milliseconds. The path of the pulse runs as a solid line to the right end, turns and runs back as a dashed line to the left end, turns again and runs as a solid line to its starting place at 2.91 ms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

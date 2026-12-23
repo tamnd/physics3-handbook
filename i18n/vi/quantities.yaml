@@ -911,5 +911,28 @@ thermal diffusivity: hệ số khuếch tán nhiệt
 time constant of an arch of temperature in a slab: hằng số thời gian của nhịp vòm nhiệt độ trong tấm phẳng
 swing of the temperature of a surface: biên độ của nhiệt độ bề mặt
 depth at which a swing of the temperature falls to 1/e: độ sâu mà ở đó biên độ nhiệt độ giảm còn 1/e
+
+# F4 chapter 6, The equations of physics
+
+"concentration, an amount per volume; also the displacement of a string, which enters each wave equation linearly": nồng độ, lượng trên một đơn vị thể tích; cũng là độ dịch chuyển của sợi dây, vào mỗi phương trình sóng một cách tuyến tính
+flux, an amount that crosses a unit of area in a unit of time: thông lượng, lượng đi qua một đơn vị diện tích trong một đơn vị thời gian
+diffusivity: hệ số khuếch tán
+area of the cross section of a tube or a slab: diện tích tiết diện của ống hoặc tấm
+width of a profile, the root of the mean square distance from its centre: bề rộng của phân bố, căn của trung bình bình phương khoảng cách tới tâm
+length over which a profile spreads, or length of a pipe: chiều dài mà phân bố lan ra, hoặc chiều dài của ống
+speed of a wave: tốc độ sóng
+"diameter of a string; also the thermal skin depth of a periodic wave of heat": đường kính của sợi dây; cũng là độ sâu thấm nhiệt của sóng nhiệt tuần hoàn
+pressure of the still air: áp suất của không khí đứng yên
+rate of change of u at the start, the starting velocity of a string in the units of u per second: tốc độ biến thiên của u lúc đầu, vận tốc ban đầu của sợi dây theo đơn vị của u trên giây
+heat released per unit volume and time: nhiệt toả ra trên một đơn vị thể tích và thời gian
+heat transfer coefficient of a face: hệ số truyền nhiệt của một mặt
+heat kernel, the profile of a unit point release: nhân nhiệt, phân bố của một lượng đơn vị thả tại một điểm
+angular frequency of the swing of the surface temperature: tần số góc của dao động nhiệt độ bề mặt
+swing of the surface temperature, half the range from the coldest to the warmest: biên độ nhiệt độ bề mặt, nửa khoảng từ lạnh nhất tới ấm nhất
+ratio of the time step to the time in which heat crosses one grid cell: tỉ số giữa bước thời gian và thời gian nhiệt đi qua một ô lưới
+factor by which one time step multiplies a pattern on a grid: thừa số mà một bước thời gian nhân vào một dạng trên lưới
+temperature of the air beyond a face: nhiệt độ của không khí bên ngoài một mặt
+angle that a heater strip subtends: góc mà dải đốt chắn
+"time in units of the diffusion time, D t/L^2": thời gian theo đơn vị thời gian khuếch tán, D t/L^2
 entropy: entropy
 change of the entropy: độ biến thiên entropy

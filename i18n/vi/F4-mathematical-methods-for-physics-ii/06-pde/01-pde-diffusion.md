@@ -1,7 +1,7 @@
 ---
 title: Khuếch tán và nhiệt
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/01-pde-diffusion.md
-source_hash: "2705ce50"
+source_hash: "2980bd6a"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Vì sao một điểm nóng trên thanh kim loại nhạt dần ngay tại chỗ
 
 ## Bảo toàn trong một lớp mỏng
 
-Định luật bảo toàn nói gì về một lát mỏng? Lấy ống có tiết diện $A$ dọc theo $x$, và gọi $u(x, t)$ là lượng thuốc nhuộm trong mỗi mét khối, tức nồng độ. Thông lượng $J(x, t)$ là lượng đi qua mỗi mét vuông của mặt cắt tại $x$ trong mỗi giây, tính dương khi sang phải. Xét lớp mỏng giữa $x$ và $x + \Delta x$ (@fig:pde-slab). Lượng thuốc nhuộm trong lớp là $u\,A\,\Delta x$. Nó chỉ thay đổi do phần đi vào ở mặt trái và phần đi ra ở mặt phải:
+Định luật bảo toàn dễ viết nhất cho một lát mỏng. Lấy ống có tiết diện $A$ dọc theo $x$, và gọi $u(x, t)$ là lượng thuốc nhuộm trong mỗi mét khối, tức nồng độ. Thông lượng $J(x, t)$ là lượng đi qua mỗi mét vuông của mặt cắt tại $x$ trong mỗi giây, tính dương khi sang phải. Xét lớp mỏng giữa $x$ và $x + \Delta x$ (@fig:pde-slab). Lượng thuốc nhuộm trong lớp là $u\,A\,\Delta x$. Nó chỉ thay đổi do phần đi vào ở mặt trái và phần đi ra ở mặt phải:
 $$ \frac{\partial}{\partial t}\bigl(u\,A\,\Delta x\bigr) = A\,J(x, t) - A\,J(x + \Delta x, t) . $$
 Chia cho $A\,\Delta x$ rồi cho lớp co lại. Hiệu hai thông lượng trở thành đạo hàm, và
 $$ \frac{\partial u}{\partial t} = -\frac{\partial J}{\partial x} . $$ {#eq:pde-conservation}
@@ -28,7 +28,7 @@ $$ J = -D\,\frac{\partial u}{\partial x} . $$ {#eq:pde-fick}
 $$ \frac{\partial u}{\partial t} = D\,\frac{\partial^2 u}{\partial x^2} , $$ {#eq:pde-diffusion}
 đó là phương trình khuếch tán. Trong không gian, thông lượng là $\mathbf{J} = -D\,\nabla u$, và $\partial u/\partial t = D\,\nabla^2 u$.
 
-Phương trình này nói gì? Tốc độ thay đổi tại một điểm tỉ lệ với độ cong của phân bố tại đó (@fig:pde-curvature). Ở đỉnh một chỗ lồi, $\partial^2 u/\partial x^2 < 0$, nên chỗ lồi hạ xuống. Ở đáy một chỗ lõm, độ cong dương, nên chỗ lõm được lấp đầy. Nơi phân bố thẳng, lượng chảy vào bằng lượng chảy ra, và không có gì thay đổi. Vậy phương trình bào mòn mọi chỗ lồi và lấp mọi chỗ lõm, và phân bố chỉ có thể trơn hơn.
+Phương trình này là quy tắc về hình dạng. Tốc độ thay đổi tại một điểm tỉ lệ với độ cong của phân bố tại đó (@fig:pde-curvature). Ở đỉnh một chỗ lồi, $\partial^2 u/\partial x^2 < 0$, nên chỗ lồi hạ xuống. Ở đáy một chỗ lõm, độ cong dương, nên chỗ lõm được lấp đầy. Nơi phân bố thẳng, lượng chảy vào bằng lượng chảy ra, và không có gì thay đổi. Vậy phương trình bào mòn mọi chỗ lồi và lấp mọi chỗ lõm, và phân bố chỉ có thể trơn hơn.
 
 ::: figure fig:pde-curvature {fig=f4-06-curvature width=1}
 Phương trình khuếch tán đọc độ cong. Phân bố $u(x)$ có một chỗ lồi và một chỗ lõm (màu nhấn), cùng tốc độ $\partial u/\partial t = D\,\partial^2 u/\partial x^2$ tại mười một điểm (các mũi tên). Chỗ lồi hạ xuống, chỗ lõm được lấp, còn đoạn thẳng giữa chúng giữ nguyên. Đường nét đứt là phân bố sau đó một chút.
@@ -36,7 +36,7 @@ Phương trình khuếch tán đọc độ cong. Phân bố $u(x)$ có một ch�
 
 ## Nhiệt
 
-Vì sao nhiệt lại tuân theo phương trình của thuốc nhuộm? Vì nó tuân theo đúng hai điều ấy. Nhiệt trong mỗi mét khối chất rắn là $\rho c_p T$, với khối lượng riêng $\rho$, nhiệt dung riêng $c_p$ và nhiệt độ $T$. Định luật Fourier [@fourier1822] cho mật độ dòng nhiệt $q = -k\,\partial T/\partial x$, với độ dẫn nhiệt $k$ ở T1, Chương 5. Định luật bảo toàn năng lượng khi đó cho
+Nhiệt tuân theo phương trình của thuốc nhuộm, vì nó tuân theo đúng hai điều ấy. Nhiệt trong mỗi mét khối chất rắn là $\rho c_p T$, với khối lượng riêng $\rho$, nhiệt dung riêng $c_p$ và nhiệt độ $T$. Định luật Fourier [@fourier1822] cho mật độ dòng nhiệt $q = -k\,\partial T/\partial x$, với độ dẫn nhiệt $k$ ở T1, Chương 5. Định luật bảo toàn năng lượng khi đó cho
 $$ \frac{\partial T}{\partial t} = \frac{k}{\rho c_p}\,\frac{\partial^2 T}{\partial x^2} , $$ {#eq:pde-heat}
 tức phương trình truyền nhiệt. Đó là @eq:pde-diffusion với $u = T$ và hệ số khuếch tán nhiệt $D = k/(\rho c_p)$. Trong chương này $T$ là nhiệt độ. Với đồng, $D = \qty{401}{W/(m.K)}/(\qty{8960}{kg/m^3}\times\qty{385}{J/(kg.K)}) = \qty{1.16e-4}{m^2/s}$, còn với nước ở \qty{20}{°C} là \qty{1.43e-7}{m^2/s}. Nhiệt lan trong đồng nhanh hơn trong nước khoảng 800 lần, và đường trong nước lại chậm hơn 275 lần nữa (@fig:pde-diffusivities).
 
@@ -70,7 +70,7 @@ Vậy đường cần hơn một ngày để lên tới \qty{1}{cm}.
 
 ## Phân bố tại bốn thời điểm
 
-Định luật về độ rộng trông ra sao trên một thanh thật? @fig:pde-profiles theo dõi một điểm nóng trên thanh đồng mảnh, trong đó nhiệt chỉ chảy dọc thanh. Chớp sáng ngắn để lại chỗ lồi cao $\qty{40}{K}$ và rộng $\sigma_0 = \qty{2.0}{mm}$. Chỗ lồi giữ dạng Gauss, với độ rộng theo @eq:pde-width, điều mà @exr:pde-gaussian-solves kiểm tra. Tại $\qty{0.05}{s}$, $\qty{0.2}{s}$ và $\qty{0.8}{s}$, độ rộng là $\qty{3.95}{mm}$, $\qty{7.10}{mm}$ và $\qty{13.8}{mm}$. Mỗi thời điểm gấp bốn lần thời điểm trước, còn mỗi độ rộng nhiều nhất gấp đôi độ rộng trước. Tỉ số tiến tới $2$ khi $\sigma_0$ ít quan trọng dần. Diện tích dưới chỗ lồi giữ nguyên, nên độ cao giảm theo $1/\sigma$, còn $\qty{5.81}{K}$ tại $\qty{0.8}{s}$.
+Có thể theo dõi định luật về độ rộng trên một thanh thật. @fig:pde-profiles theo dõi một điểm nóng trên thanh đồng mảnh, trong đó nhiệt chỉ chảy dọc thanh. Chớp sáng ngắn để lại chỗ lồi cao $\qty{40}{K}$ và rộng $\sigma_0 = \qty{2.0}{mm}$. Chỗ lồi giữ dạng Gauss, với độ rộng theo @eq:pde-width, điều mà @exr:pde-gaussian-solves kiểm tra. Tại $\qty{0.05}{s}$, $\qty{0.2}{s}$ và $\qty{0.8}{s}$, độ rộng là $\qty{3.95}{mm}$, $\qty{7.10}{mm}$ và $\qty{13.8}{mm}$. Mỗi thời điểm gấp bốn lần thời điểm trước, còn mỗi độ rộng nhiều nhất gấp đôi độ rộng trước. Tỉ số tiến tới $2$ khi $\sigma_0$ ít quan trọng dần. Diện tích dưới chỗ lồi giữ nguyên, nên độ cao giảm theo $1/\sigma$, còn $\qty{5.81}{K}$ tại $\qty{0.8}{s}$.
 
 ::: figure fig:pde-profiles {fig=f4-06-profiles width=1 interactive=pde-spreading}
 Điểm nóng lan dọc thanh đồng, với $D = \qty{1.16e-4}{m^2/s}$. (a) Nhiệt độ cao hơn phần còn lại của thanh tại $t = 0$ (nét đứt), \qty{0.05}{s}, \qty{0.2}{s} (màu nhấn) và \qty{0.8}{s}. Đỉnh giảm từ \qty{40}{K} xuống \qty{20.3}{K}, \qty{11.3}{K} và \qty{5.81}{K}, còn diện tích giữ nguyên. (b) Bình phương độ rộng theo thời gian, đường thẳng $\sigma^2 = \sigma_0^2 + 2Dt$, với bốn thời điểm là các chấm. Trong hình động, thanh trượt đặt thời gian từ \qty{0}{s} tới \qty{1}{s}, và chỗ lồi rộng ra theo $\sqrt{t}$ với diện tích không đổi.
