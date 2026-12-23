@@ -1,12 +1,12 @@
 ---
 title: Bên trong Mặt Trời
 source: content/A1-astronomy/07-the-sun-as-a-star/05-str-interior.md
-source_hash: 399e42ac
+source_hash: 19a71047
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Không ánh sáng nào từ tâm Mặt Trời đến được với ta, vậy mà @sec:str-fusion đã dùng nhiệt độ tâm mười lăm triệu kelvin. Con số ấy đến từ trọng lượng của Mặt Trời. Khí ở mỗi độ sâu phải đỡ toàn bộ lượng khí nằm phía trên nó. Chỉ riêng điều kiện này đã cho áp suất và nhiệt độ của lõi, sai lệch không quá vài lần. Sau đó hai sứ giả kiểm chứng kết quả. Sứ giả thứ nhất là ánh sáng, phải đi con đường dài và quanh co mới ra được ngoài. Sứ giả thứ hai là neutrino, thoát ra ngay lập tức.
+Không ánh sáng nào từ tâm Mặt Trời đến được với ta, vậy mà @sec:str-fusion đã dùng nhiệt độ tâm mười lăm triệu kelvin. Con số ấy đến từ trọng lượng của Mặt Trời, vì khí ở mỗi độ sâu phải đỡ toàn bộ lượng khí nằm phía trên nó. Chỉ riêng điều kiện này đã cho áp suất và nhiệt độ của lõi, sai lệch không quá vài lần. Sau đó hai sứ giả kiểm chứng kết quả: ánh sáng, phải đi con đường dài và quanh co mới ra được ngoài, và neutrino, thoát ra ngay lập tức.
 
 ## Khí tự đỡ lấy mình
 
@@ -34,7 +34,7 @@ Mô hình tính kĩ lưỡng cho $\qty{2.31e16}{Pa}$ [@vinyoles2017], lớn hơn
 
 Nhiệt độ suy ra từ định luật chất khí. Lõi là chất khí gồm các hạt nhân trần và electron tự do, nên $P = \rho\, k_\mathrm{B} T / \bar m$, trong đó $\bar m$ là khối lượng trung bình của một hạt. Với hỗn hợp hiđrô và heli của Mặt Trời, tính cả electron, $\bar m$ vào khoảng $0.6\, m_\mathrm{u}$. Thay các ước tính của $P_\mathrm{c}$ và $\rho$ vào:
 $$ T_\mathrm{c} \approx \frac{G M_\odot \bar m}{k_\mathrm{B} R_\odot} = \frac{\const{G} \times \qty{1.988e30}{kg} \times 0.6 \times \const{m_u}}{\const{k_B} \times \qty{6.957e8}{m}} = \qty{1.4e7}{K} . $$
-Mô hình cho $\qty{1.56e7}{K}$ [@vinyoles2017]. Kết quả này gần đúng hơn mức ta có quyền chờ đợi ở một phép ước tính. Cả áp suất lẫn khối lượng riêng trong ước tính đều thấp khoảng 20 lần, nên khi lấy tỉ số, hai sai số triệt tiêu nhau.
+Mô hình cho $\qty{1.56e7}{K}$ [@vinyoles2017], gần đúng hơn mức ta có quyền chờ đợi ở một phép ước tính. Cả áp suất lẫn khối lượng riêng trong ước tính đều thấp khoảng 20 lần, nên khi lấy tỉ số, hai sai số triệt tiêu nhau.
 
 ## Mô hình Mặt Trời
 
@@ -50,7 +50,7 @@ Bên ngoài $0.712\,R_\odot$, khí sôi như nước trong nồi. Những dòng 
 
 ## Ánh sáng đi chậm
 
-Năng lượng sinh ra trong lõi thoát ra dưới dạng ánh sáng, nhưng không theo đường thẳng. Khí bên trong Mặt Trời đặc và bị ion hóa hoàn toàn. Photon chỉ đi được một quãng ngắn là bị electron hay ion tán xạ hoặc hấp thụ, và mỗi lần như thế nó lại lên đường theo một hướng ngẫu nhiên. Đường đi của photon là bước ngẫu nhiên, @fig:str-random-walk.
+Năng lượng sinh ra trong lõi mất bao lâu để thoát ra ngoài? Nó thoát ra dưới dạng ánh sáng, nhưng không theo đường thẳng. Khí bên trong Mặt Trời đặc và bị ion hóa hoàn toàn. Photon chỉ đi được một quãng ngắn là bị electron hay ion tán xạ hoặc hấp thụ. Mỗi lần như thế nó lại lên đường theo hướng ngẫu nhiên, và đường đi của nó là bước ngẫu nhiên, @fig:str-random-walk.
 
 ::: figure fig:str-random-walk {fig=a1-07-random-walk width=0.6 interactive=str-random-walk}
 Bước ngẫu nhiên gồm $N = 400$ bước cùng độ dài $\ell$, mỗi bước theo một hướng ngẫu nhiên. Đường đi kết thúc gần đường tròn nét đứt bán kính $\sqrt{N}\,\ell = 20\,\ell$, ngắn hơn rất nhiều so với 400 bước nối thẳng hàng.
@@ -60,18 +60,18 @@ Sau $N$ bước dài $\ell$ theo các hướng ngẫu nhiên, điểm cuối kh�
 $$ d = \sqrt{N}\,\ell , $$ {#eq:str-random-walk}
 vì các bước triệt tiêu nhau một phần. Muốn thoát ra từ tâm, photon cần $d = R_\odot$, tức $N = (R_\odot/\ell)^2$ bước. Toàn bộ quãng đường nó đi là $N\ell = R_\odot^2/\ell$, và với tốc độ ánh sáng, nó mất thời gian $t = R_\odot^2/(\ell c)$.
 
-Độ dài bước phụ thuộc vào độ sâu, từ dưới một milimét nhiều ở gần tâm đến dài hơn hẳn ở gần mặt ngoài. Thử lấy $\ell = \qty{1}{mm}$. Khi đó $t = (\qty{6.957e8}{m})^2 / (\qty{1e-3}{m} \times \const{c}) = \qty{1.6e12}{s}$, tức 50 000 năm. Cộng cẩn thận qua các lớp của mô hình thì được khoảng 170 000 năm [@mitalas1992]. Năng lượng rời bề mặt hôm nay đã sinh ra từ trước khi có những nông trại đầu tiên trên Trái Đất. Chỉ riêng chặng cuối, từ bề mặt đến chúng ta, mất 8,3 phút.
+Độ dài bước phụ thuộc vào độ sâu, từ dưới một milimét nhiều ở gần tâm đến dài hơn hẳn ở gần mặt ngoài. Với $\ell = \qty{1}{mm}$ làm phép thử, $t = (\qty{6.957e8}{m})^2 / (\qty{1e-3}{m} \times \const{c}) = \qty{1.6e12}{s}$, tức 50 000 năm. Cộng cẩn thận qua các lớp của mô hình thì được khoảng 170 000 năm [@mitalas1992]. Năng lượng rời bề mặt hôm nay đã sinh ra từ trước khi có những nông trại đầu tiên trên Trái Đất. Chỉ riêng chặng cuối, từ bề mặt đến chúng ta, mất 8,3 phút.
 
 ## Neutrino từ lõi
 
-Mỗi hạt nhân heli do nhiệt hạch tạo ra cho hai neutrino, @sec:str-fusion. Neutrino hầu như không tương tác với vật chất. Nó rời Mặt Trời với tốc độ gần bằng tốc độ ánh sáng, khoảng hai giây sau khi sinh ra. Vì thế **neutrino Mặt Trời** cho ta hình ảnh của lõi đúng như lúc này.
+Mỗi hạt nhân heli do nhiệt hạch tạo ra cho hai neutrino, @sec:str-fusion. Neutrino hầu như không tương tác với vật chất, nên nó rời Mặt Trời khoảng hai giây sau khi sinh ra, với tốc độ gần bằng tốc độ ánh sáng. Vì thế **neutrino Mặt Trời** cho ta hình ảnh của lõi đúng như lúc này.
 
 ::: example ex:str-neutrinos (Neutrino xuyên qua móng tay)
 Mỗi giây có bao nhiêu neutrino từ Mặt Trời đi qua móng tay rộng $\qty{1}{cm^2}$? Trung bình mỗi hạt nhân heli để lại trong Mặt Trời $\qty{26.2}{MeV} = \qty{4.20e-12}{J}$ dưới dạng nhiệt và ánh sáng, còn hai neutrino mang đi phần còn lại.
 
 Mỗi giây Mặt Trời tạo ra $\qty{3.828e26}{W} / \qty{4.20e-12}{J} = \qty{9.1e37}{s^-1}$ hạt nhân heli, và số neutrino gấp đôi. Ở khoảng cách $\qty{1}{au}$, chúng trải đều trên mặt cầu, nên số neutrino đi qua mỗi mét vuông trong mỗi giây là
 $$ \Phi = \frac{2 L_\odot}{4\pi d^2 E} = \frac{2 \times \qty{3.828e26}{W}}{4\pi \times (\qty{1.496e11}{m})^2 \times \qty{4.20e-12}{J}} = \qty{6.5e14}{m^-2 s^-1} . $$
-Tức là $\qty{6.5e10}{cm^-2 s^-1}$, khoảng 65 tỉ neutrino đi qua móng tay mỗi giây, cả ngày lẫn đêm. Ban đêm, chúng xuyên qua Trái Đất từ dưới lên.
+Tức là $\qty{6.5e10}{cm^-2 s^-1}$, khoảng 65 tỉ neutrino đi qua móng tay mỗi giây, cả ngày lẫn đêm, và ban đêm chúng xuyên qua Trái Đất từ dưới lên.
 :::
 
 Mô hình cho cùng tổng thông lượng $\qty{6.5e10}{cm^-2 s^-1}$, và còn cho năng lượng của neutrino từ mỗi phản ứng, @fig:str-nu-spectrum. Phần lớn neutrino đến từ bước đầu của chuỗi proton-proton và có năng lượng dưới $\qty{0.42}{MeV}$. Nhánh hiếm qua bo-8 tạo ra chưa tới một phần mười nghìn số neutrino, nhưng chúng đạt tới $\qty{15}{MeV}$ và dễ phát hiện nhất.
@@ -82,9 +82,9 @@ Phổ dự đoán của neutrino Mặt Trời ở Trái Đất, theo từng ph�
 
 ## Những neutrino bị thiếu
 
-Muốn bắt được neutrino, cần bia rất lớn. Vào những năm 1960, Raymond Davis đặt khoảng 600 tấn dung dịch tẩy rửa giàu clo xuống độ sâu 1500 mét trong mỏ vàng Homestake ở Nam Dakota. Thỉnh thoảng một neutrino biến một nguyên tử clo-37 thành agon-37. Cứ khoảng hai tháng, Davis lại gom agon ra và đếm từng nguyên tử trong số ít ỏi nguyên tử ấy. Clo chỉ thấy neutrino có năng lượng trên $\qty{0.814}{MeV}$, chủ yếu là neutrino của bo-8 và berili-7. Trong hơn hai mươi năm kể từ 1970, Homestake chỉ đo được một phần ba tốc độ dự đoán [@cleveland1998].
+Muốn bắt được neutrino, cần bia rất lớn. Vào những năm 1960, Raymond Davis đổ khoảng 600 tấn dung dịch tẩy rửa giàu clo vào một bể. Bể đặt ở độ sâu 1500 mét, trong mỏ vàng Homestake ở Nam Dakota. Thỉnh thoảng một neutrino biến một nguyên tử clo-37 thành agon-37. Cứ khoảng hai tháng, Davis lại gom agon ra và đếm từng nguyên tử trong số ít ỏi nguyên tử ấy. Clo chỉ thấy neutrino có năng lượng trên $\qty{0.814}{MeV}$, chủ yếu là neutrino của bo-8 và berili-7. Trong hơn hai mươi năm kể từ 1970, Homestake chỉ đo được một phần ba tốc độ dự đoán [@cleveland1998].
 
-Suốt ba mươi năm, đó là bài toán neutrino Mặt Trời. Hoặc mô hình Mặt Trời sai, hoặc có chuyện gì đó xảy ra với neutrino trên đường đi. Các máy dò về sau đều xác nhận sự thiếu hụt, @fig:str-nu-experiments. Gali thấy được cả neutrino của bước đầu, và đếm được hơn một nửa số dự đoán một chút [@altmann2005; @abdurashitov2009]. Kamiokande và Super-Kamiokande là những bể nước tinh khiết ở Nhật Bản. Chúng thấy neutrino của bo-8 đến từ hướng Mặt Trời, nhưng chỉ đếm được khoảng một nửa hoặc ít hơn [@fukuda1996; @hosaka2006].
+Suốt ba mươi năm, đó là bài toán neutrino Mặt Trời. Mô hình Mặt Trời sai, hay có chuyện gì đó xảy ra với neutrino trên đường đi? Các máy dò về sau đều xác nhận sự thiếu hụt, @fig:str-nu-experiments. Gali thấy được cả neutrino của bước đầu, và đếm được hơn một nửa số dự đoán một chút [@altmann2005; @abdurashitov2009]. Kamiokande và Super-Kamiokande là những bể nước tinh khiết ở Nhật Bản. Chúng thấy neutrino của bo-8 đến từ hướng Mặt Trời, nhưng chỉ đếm được khoảng một nửa hoặc ít hơn [@fukuda1996; @hosaka2006].
 
 ::: figure fig:str-nu-experiments {fig=a1-07-nu-experiments width=1}
 Số neutrino đo được, tính theo phần của dự đoán từ mô hình B16-GS98 [@vinyoles2017], kèm sai số của từng phép đo. Các dải xám cho biết sai số của dự đoán. Các máy dò neutrino electron thấy từ một phần ba đến hơn một nửa một chút. SNO tìm thấy đủ thông lượng nhờ phản ứng thấy được cả ba loại neutrino.
