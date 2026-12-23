@@ -4,8 +4,9 @@ From the rows of data/T1/nist-webbook-fluids/extract/water-saturation.csv, one e
 646.15 K. (a) The slope dp/dT of eq:phs-clapeyron, L/(T dv) with L = h_v - h_l and dv = 1/rho_v - 1/rho_l, as a line,
 and the slope of the pressures between neighbouring rows, (p2 - p1)/(1 K) at the middle temperature, as dots every
 twenty rows; the scale is one of powers of ten. (b) The slope of the ideal form eq:bol-cc-slope, L M p/(R T^2),
-divided by L/(T dv). Asserted: at 373.15 K the slope of eq:phs-clapeyron is 3619.4 Pa/K and the central difference
-3619 Pa/K, the ideal slope 3561.1 Pa/K, and the ratio 0.9839; the ratio is 0.8976 at 473.15 K and 0.112 at 646.15 K.
+divided by L/(T dv), which is p M dv/(R T), the name of its axis. Asserted: at 373.15 K the slope of
+eq:phs-clapeyron is 3619.4 Pa/K and the central difference 3619 Pa/K, the ideal slope 3561.1 Pa/K, and the ratio
+0.9839; the ratio is 0.8976 at 473.15 K and 0.112 at 646.15 K.
 """
 
 import math
@@ -53,7 +54,7 @@ def slope(a, b):
         f.point(x, math.log10(s), color="series5", r=1.6)
     a.caption = "slope"
     g = ph.Frame(b, (0, 400), (0, 1.1), box=(0, 0, 2.0, 1.6))
-    g.axes(r"\theta", "", r"^\circ\mathrm{C}", "", xticks=[0, 100, 200, 300, 400],
+    g.axes(r"\theta", r"pM\,\Delta v/(RT)", r"^\circ\mathrm{C}", "", xticks=[0, 100, 200, 300, 400],
            yticks=[0, 0.25, 0.5, 0.75, 1.0], grid=True, over=0.12)
     g.curve((XS, [ideal(r) / exact(r) for r in W]), color="series2")
     b.caption = "ideal over true"

@@ -53,3 +53,31 @@ The latent heat of water falls as the temperature rises. (a) For one phase, show
 $$ \frac{\mathrm{d}L}{\mathrm{d}T} = \Delta c_p + \left[\Delta v - T\,\Delta\left(\frac{\partial v}{\partial T}\right)_p\right]\frac{\mathrm{d}p}{\mathrm{d}T} . $$
 (c) For an ideal vapour and a liquid of small volume, show that the bracket is nearly zero, so that $\mathrm{d}L/\mathrm{d}T \approx c_{p,\mathrm{v}} - c_{p,\mathrm{l}}$. (d) At \qty{373.15}{K}, $c_{p,\mathrm{v}} = \qty{2.0800}{kJ/(kg.K)}$ and $c_{p,\mathrm{l}} = \qty{4.2157}{kJ/(kg.K)}$ [@lemmon2026]. Compare (c) with the slope $\lambda = \qty{-2.65}{kJ/(kg.K)}$ of @sec:phs-clapeyron, and say where the difference comes from.
 :::
+
+## Ice under pressure
+
+::: exercise exr:phs-thomson {level=1 kind=computation}
+In 1850 William Thomson squeezed a mixture of ice and water to 16.8 atmospheres, or \qty{1.702}{MPa}. His brother James had predicted the fall of the melting point a year before. (a) Use @eq:phs-melt-slope to predict the fall. (b) Thomson measured \qty{0.232}{°F} [@thomson1850]. Turn it into kelvins and compare it with (a).
+:::
+
+::: exercise exr:phs-glacier {level=2 kind=estimation}
+The middle of an ice sheet is about \qty{3}{km} thick, and the ice has a density of \qty{917}{kg/m^3}. (a) Find the pressure at its bed. (b) Estimate the melting point there with the straight line of @eq:phs-melt-slope. (c) Glaciologists use \qty{0.098}{K/MPa} for ice in water that holds dissolved air [@cuffey2010]. What melting point does that give? (d) The IAPWS line gives \qty{-2.12}{°C} for pure ice at that pressure [@iapws2011]. Why is (b) too warm?
+:::
+
+::: exercise exr:phs-wire {level=1 kind=computation}
+A copper wire \qty{0.8}{mm} thick hangs over a block of ice \qty{6}{cm} wide, with \qty{2.0}{kg} at each end. (a) Find the pressure of the wire on the ice. (b) By how much does it lower the melting point under the wire? (c) The block comes from a freezer at \qty{-18}{°C}. Explain why the wire does not cut it until it has warmed.
+:::
+
+::: exercise exr:phs-ice-curve {level=2 kind=data}
+The IAPWS line of ice Ih gives the melting pressures \qty{60.0}{MPa} at \qty{-5}{°C}, \qty{110.0}{MPa} at \qty{-10}{°C}, \qty{154.0}{MPa} at \qty{-15}{°C} and \qty{193.7}{MPa} at \qty{-20}{°C} [@iapws2011]. (a) Find the slope of the line between each pair of neighbours, starting from the triple point. (b) Compare them with @eq:phs-melt-slope, and give the two reasons why the slope becomes shallower. (c) Why can a skater at \qty{-25}{°C} not melt the ice under the blade at any pressure?
+:::
+
+## Boiling in a syringe
+
+::: exercise exr:phs-syringe-pull {level=2 kind=computation}
+Use the syringe of @lab:phs-syringe-boil, with $V_\mathrm{d} = \qty{31.5}{mL}$ in a room at \qty{100.80}{kPa}. (a) At what reading of the scale does water at \qty{85}{°C} boil, if the syringe holds \qty{20}{mL} of water? The vapour pressure is \qty{57.87}{kPa}. (b) What is then the lowest pressure that the pull can reach at \qty{60}{mL}? The NIST data give \qty{78.4}{°C} for that vapour pressure. (c) How could you make water at \qty{65}{°C} boil with the same syringe?
+:::
+
+::: exercise exr:phs-lab-two {level=2 kind=data}
+Use only the first and the last row of @tbl:phs-lab-boil. (a) Find the latent heat from @eq:bol-cc, with the temperatures of the jar. (b) Do it again with both temperatures lowered by \qty{0.9}{K}. (c) Compare both with the fit of @sec:phs-syringe-lab and with \qty{2297.89}{kJ/kg} from the NIST data. What do the other four rows add?
+:::

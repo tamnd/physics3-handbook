@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/12-phase-equilibria/exercises.md
-source_hash: "c21e88c2"
+source_hash: "dec9032e"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,4 +56,32 @@ Số liệu NIST cho áp suất hơi của cacbon điôxit là \qty{3.4713}{MPa}
 Ẩn nhiệt của nước giảm khi nhiệt độ tăng. (a) Với một pha, chứng tỏ rằng $\mathrm{d}h = c_p\,\mathrm{d}T + [v - T(\partial v/\partial T)_p]\,\mathrm{d}p$, nhờ @eq:mxr-ds-dp. (b) Áp dụng (a) cho hai pha dọc theo đường, và chứng tỏ rằng
 $$ \frac{\mathrm{d}L}{\mathrm{d}T} = \Delta c_p + \left[\Delta v - T\,\Delta\left(\frac{\partial v}{\partial T}\right)_p\right]\frac{\mathrm{d}p}{\mathrm{d}T} . $$
 (c) Với hơi lí tưởng và chất lỏng có thể tích nhỏ, chứng tỏ rằng biểu thức trong ngoặc vuông gần bằng không, nên $\mathrm{d}L/\mathrm{d}T \approx c_{p,\mathrm{v}} - c_{p,\mathrm{l}}$. (d) Ở \qty{373.15}{K}, $c_{p,\mathrm{v}} = \qty{2.0800}{kJ/(kg.K)}$ và $c_{p,\mathrm{l}} = \qty{4.2157}{kJ/(kg.K)}$ [@lemmon2026]. So sánh (c) với độ dốc $\lambda = \qty{-2.65}{kJ/(kg.K)}$ của @sec:phs-clapeyron, và cho biết chênh lệch đến từ đâu.
+:::
+
+## Nước đá dưới áp suất
+
+::: exercise exr:phs-thomson {level=1 kind=computation}
+Năm 1850, William Thomson nén một hỗn hợp nước đá và nước tới 16,8 atmôtphe, tức \qty{1.702}{MPa}. Một năm trước đó, anh trai ông là James đã dự đoán độ giảm của nhiệt độ nóng chảy. (a) Dùng @eq:phs-melt-slope để dự đoán độ giảm ấy. (b) Thomson đo được \qty{0.232}{°F} [@thomson1850]. Đổi nó ra kelvin và so sánh với (a).
+:::
+
+::: exercise exr:phs-glacier {level=2 kind=estimation}
+Phần giữa của một khối băng lục địa dày khoảng \qty{3}{km}, và băng có khối lượng riêng \qty{917}{kg/m^3}. (a) Tìm áp suất ở đáy. (b) Ước lượng nhiệt độ nóng chảy ở đó bằng đường thẳng của @eq:phs-melt-slope. (c) Các nhà băng hà học dùng \qty{0.098}{K/MPa} cho băng trong nước có hoà tan không khí [@cuffey2010]. Giá trị ấy cho nhiệt độ nóng chảy bao nhiêu? (d) Đường IAPWS cho \qty{-2.12}{°C} với nước đá tinh khiết ở áp suất đó [@iapws2011]. Vì sao (b) cho giá trị quá ấm?
+:::
+
+::: exercise exr:phs-wire {level=1 kind=computation}
+Một sợi dây đồng dày \qty{0.8}{mm} vắt qua một khối nước đá rộng \qty{6}{cm}, mỗi đầu treo \qty{2.0}{kg}. (a) Tìm áp suất của dây lên nước đá. (b) Áp suất ấy hạ nhiệt độ nóng chảy dưới dây bao nhiêu? (c) Khối nước đá lấy từ tủ đông ở \qty{-18}{°C}. Giải thích vì sao dây không cắt nó cho tới khi nó ấm lên.
+:::
+
+::: exercise exr:phs-ice-curve {level=2 kind=data}
+Đường IAPWS của nước đá Ih cho áp suất nóng chảy \qty{60.0}{MPa} ở \qty{-5}{°C}, \qty{110.0}{MPa} ở \qty{-10}{°C}, \qty{154.0}{MPa} ở \qty{-15}{°C} và \qty{193.7}{MPa} ở \qty{-20}{°C} [@iapws2011]. (a) Tìm độ dốc của đường giữa từng cặp điểm liền nhau, bắt đầu từ điểm ba. (b) So sánh chúng với @eq:phs-melt-slope, và nêu hai lí do khiến độ dốc thoải dần. (c) Vì sao một người trượt băng ở \qty{-25}{°C} không thể làm tan nước đá dưới lưỡi giày ở bất kì áp suất nào?
+:::
+
+## Sôi trong một xilanh
+
+::: exercise exr:phs-syringe-pull {level=2 kind=computation}
+Dùng xilanh của @lab:phs-syringe-boil, với $V_\mathrm{d} = \qty{31.5}{mL}$, trong một căn phòng ở \qty{100.80}{kPa}. (a) Nếu xilanh chứa \qty{20}{mL} nước, nước ở \qty{85}{°C} sôi tại số đọc nào trên vạch chia? Áp suất hơi bão hoà là \qty{57.87}{kPa}. (b) Khi đó, áp suất thấp nhất mà cú kéo đạt được ở \qty{60}{mL} là bao nhiêu? Số liệu NIST cho \qty{78.4}{°C} ứng với áp suất hơi bão hoà ấy. (c) Làm thế nào để nước ở \qty{65}{°C} sôi được với cùng xilanh này?
+:::
+
+::: exercise exr:phs-lab-two {level=2 kind=data}
+Chỉ dùng hàng đầu và hàng cuối của @tbl:phs-lab-boil. (a) Tìm ẩn nhiệt từ @eq:bol-cc, với nhiệt độ của bình. (b) Làm lại với cả hai nhiệt độ hạ đi \qty{0.9}{K}. (c) So sánh cả hai với phép khớp của @sec:phs-syringe-lab và với \qty{2297.89}{kJ/kg} của số liệu NIST. Bốn hàng còn lại thêm được gì?
 :::
