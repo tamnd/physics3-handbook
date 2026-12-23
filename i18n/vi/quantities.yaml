@@ -733,6 +733,7 @@ compression ratio of an engine: tỉ số nén của động cơ
 cutoff ratio of the Diesel cycle: tỉ số giãn nở sớm của chu trình Diesel
 Carnot efficiency: hiệu suất Carnot
 Curzon-Ahlborn efficiency: hiệu suất Curzon-Ahlborn
+work into a fridge in one cycle: công cấp cho tủ lạnh trong một chu trình
 thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
 resistance of a sensor: điện trở của một cảm biến
 first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin
@@ -905,3 +906,5 @@ thermal diffusivity: hệ số khuếch tán nhiệt
 time constant of an arch of temperature in a slab: hằng số thời gian của nhịp vòm nhiệt độ trong tấm phẳng
 swing of the temperature of a surface: biên độ của nhiệt độ bề mặt
 depth at which a swing of the temperature falls to 1/e: độ sâu mà ở đó biên độ nhiệt độ giảm còn 1/e
+entropy: entropy
+change of the entropy: độ biến thiên entropy

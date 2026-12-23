@@ -2,7 +2,7 @@
 title: The boiling point
 ---
 
-Chapter 6 took the boiling point on Fansipan from a table, $\qty{89.5}{°C}$, and found that an egg there needs 43 percent longer (@ex:cok-fansipan). It did not say why the water boils cooler. The last two sections hold the answer. The air presses less on a mountain, and the vapour of water has a pressure that grows with the temperature. In this section we put the two together.
+Chapter 6 took the boiling point on Fansipan from a table, $\qty{89.5}{°C}$, and found that an egg there needs 43 percent longer (@ex:cok-fansipan). It did not say why the water boils cooler, but the last two sections hold the pieces. The air presses less on a mountain, and the vapour of water has a pressure that grows with the temperature. Put the two side by side, and the boiling point follows.
 
 ## The saturation vapour pressure
 
@@ -42,7 +42,7 @@ For a bubble of radius $\qty{1}{µm}$, the surface adds $\qty{118}{kPa}$, and th
 
 ## The Clausius-Clapeyron equation
 
-The data give $p_\mathrm{s}$ in a table, but a formula shows what sets its shape. Clausius and Clapeyron found how $p_\mathrm{s}$ changes with $T$ from the laws of thermodynamics. Its derivation belongs to T1, and here we state the result. Take the vapour as an ideal gas, with a liquid volume small next to that of the vapour. Then the slope of the curve is
+The data give $p_\mathrm{s}$ in a table, but a table does not say why the curve bends as it does. Clausius and Clapeyron found how $p_\mathrm{s}$ changes with $T$ from the laws of thermodynamics. The derivation belongs to T1, so here we state the result and then test it. Take the vapour as an ideal gas, with a liquid volume small next to that of the vapour. Then the slope of the curve is
 $$ \frac{\mathrm{d}p_\mathrm{s}}{\mathrm{d}T} = \frac{L_\mathrm{v}M\,p_\mathrm{s}}{RT^2} . $$ {#eq:bol-cc-slope}
 If $L_\mathrm{v}$ is also constant between two temperatures $T_1$ and $T_2$, the equation can be integrated:
 $$ \ln\frac{p_2}{p_1} = -\frac{L_\mathrm{v}M}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right) . $$ {#eq:bol-cc}
@@ -59,7 +59,7 @@ The test of the Clausius-Clapeyron equation. The natural logarithm of the satura
 
 ## Boiling on a mountain
 
-Now the question of the chapter has its answer. On Fansipan the air presses with about $\qty{69}{kPa}$ (@ex:bol-fansipan-pressure). Water there boils when $p_\mathrm{s}$ has reached this value, and that happens below $\qty{100}{°C}$.
+Now the question of the chapter can be answered. On Fansipan the air presses with about $\qty{69}{kPa}$ (@ex:bol-fansipan-pressure). Water there boils when $p_\mathrm{s}$ has reached this value, and that happens below $\qty{100}{°C}$.
 
 ::: example ex:bol-fansipan-boiling (The boiling point on Fansipan)
 Find the boiling point of water on the top of Fansipan, where the standard atmosphere gives $p = \qty{68.86}{kPa}$. Use @eq:bol-cc-boiling from the boiling point $\qty{99.97}{°C}$ at $p_1 = \qty{101.325}{kPa}$, with $L_\mathrm{v} = \qty{2256}{kJ/kg}$. Then use the data.

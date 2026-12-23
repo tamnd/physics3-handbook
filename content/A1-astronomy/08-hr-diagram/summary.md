@@ -15,6 +15,7 @@ title: Summary
 - Mass and luminosity. On the main sequence $L/L_\odot = (M/M_\odot)^a$ (@eq:hrd-mass-luminosity). The stars of the list give $a = 3.86$ (@fig:hrd-mass-luminosity), with a slope that falls from about 4.2 for light stars to 3.2 for heavy ones. The main sequence is a sequence of mass, from $0.08\,M_\odot$ to about $150\,M_\odot$ (@fig:hrd-ms-mass).
 - Lifetimes. The fuel goes as $M$ and is spent at the rate $L$, so $t_\mathrm{MS} \propto M^{-2.5}$, about ten billion years for the Sun (@eq:hrd-lifetime, @fig:hrd-lifetime). A star of $2\,M_\odot$ lives 1.8 billion years, and one of $0.5\,M_\odot$ 57 billion years, longer than the age of the Universe (@ex:hrd-lifetimes).
 - Clusters. The stars of a cluster share one age and one distance. Its main sequence ends at the turn-off, where the stars whose lifetime equals the age are leaving it (@eq:hrd-turn-off-mass, @fig:hrd-clusters). The turn-off of M67 gives an age of about 3.4 billion years (@ex:hrd-cluster-age).
+- An HR diagram from Gaia. The absolute magnitude is $M_G = G + 5 \log_{10} \varpi - 10$ for $\varpi$ in mas, with the error $\sigma_{M_G} = 2.17\,\sigma_\varpi/\varpi$ (@eq:hrd-gaia-mg, @eq:hrd-gaia-error, @ex:hrd-gaia-star). The lab takes a random 2.21 percent of the stars within $\qty{100}{pc}$ and keeps those with $\sigma_\varpi/\varpi < 0.1$. That leaves 7765 stars: 6523 on the main sequence, 1218 below the line of the white dwarfs and 24 giants (@fig:hrd-lab-diagram). At the colour of the Sun the main sequence spreads by about 0.47 mag on each side, far more than the errors, and the Hyades make a narrower band (@fig:hrd-lab-hyades). A loose cut lets spoiled faint sources fill the gap above the white dwarfs, and a strict one loses the faint white dwarfs.
 
 | Quantity | Symbol | Formula | Unit |
 | --- | --- | --- | --- |
@@ -30,6 +31,8 @@ title: Summary
 | mass-luminosity relation | $L/L_\odot$ | $(M/M_\odot)^a$ | 1 |
 | main-sequence lifetime | $t_\mathrm{MS}$ | $\qty{1.0e10}{yr} \times (M/M_\odot)^{-2.5}$ | yr |
 | mass at the turn-off | $M_\mathrm{to}/M_\odot$ | $(t/\qty{1.0e10}{yr})^{-0.4}$ | 1 |
+| absolute magnitude from Gaia, $\varpi$ in mas | $M_G$ | $G + 5 \log_{10} \varpi - 10$ | mag |
+| its error from the parallax | $\sigma_{M_G}$ | $(5/\ln 10)\,\sigma_\varpi/\varpi$ | mag |
 
 ## Symbols
 
@@ -56,3 +59,4 @@ title: Summary
 | $a$ | the exponent of the mass-luminosity relation | @sec:hrd-mass-luminosity |
 | $t_\mathrm{MS}$ | the main-sequence lifetime of a star | @sec:hrd-lifetimes |
 | $M_\mathrm{to}$ | the mass of the stars at the turn-off of a cluster | @sec:hrd-lifetimes |
+| $\sigma_{M_G}$ | the error of $M_G$ from the error of the parallax | @sec:hrd-gaia-lab |

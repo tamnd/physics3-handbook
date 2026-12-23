@@ -1,0 +1,7 @@
+# The labels of figs/T1/t1-07-lab-readings.py in Vietnamese.
+'cup': 'cốc'
+'bowl': 'bát'
+'(a)~part 1': '(a)~phần 1'
+'(b)~part 1': '(b)~phần 1'
+'(c)~part 2': '(c)~phần 2'
+'Simulated readings, three graphs against the time in minutes, from 0 to 10. (a) The temperature in degrees Celsius: the cup starts at 80 and cools along a gentle curve to 54.5; the bowl starts at 15 and warms to 16.5. (b) The voltage across the resistor, which falls from 1.21 volts to 0.71 volts. (c) Part 2: the cup and the bowl both start at 21 degrees; the cup falls to 10.5 and the bowl rises to 22.5.': 'Số đọc mô phỏng, ba đồ thị theo thời gian tính bằng phút, từ 0 đến 10. (a) Nhiệt độ tính bằng độ C: cốc bắt đầu ở 80 và nguội dần theo một đường cong thoải xuống 54,5; bát bắt đầu ở 15 và ấm lên tới 16,5. (b) Hiệu điện thế trên điện trở, giảm từ 1,21 vôn xuống 0,71 vôn. (c) Phần 2: cốc và bát đều bắt đầu ở 21 độ; cốc giảm xuống 10,5 còn bát tăng lên 22,5.'

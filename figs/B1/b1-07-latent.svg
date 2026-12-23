@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.38pt" height="164.58pt" viewBox="0 0 295.38 164.58">
 <!-- figure b1-07-latent from figs/B1/b1-07-latent.py, function latent_heat; fig:bol-latent -->
-<metadata id="m3-figure">{"name": "b1-07-latent", "source": "figs/B1/b1-07-latent.py", "function": "latent_heat", "labels": ["fig:bol-latent"], "sha256": "6974ad5385825d214cbc7758fba4ed74b30c5b236c1df376f3cda5af00afa198", "alt": "A graph of the latent heat of vaporisation of water in kilojoules per kilogram, from 2100 to 2550, against the temperature in degrees Celsius, from 0 to 150. A nearly straight line falls from about 2501 at 0 °C to about 2115 at 150 °C, bending down a little at the hot end. A dashed horizontal line marks 2256, and it meets the curve at 100 °C. A shaded band covers the temperatures from 70 °C to 120 °C."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-latent", "source": "figs/B1/b1-07-latent.py", "function": "latent_heat", "labels": ["fig:bol-latent"], "sha256": "f3c732283fdbbd399a07d2dd7d7a610e94076c490b646d757522a4f6ec57199b", "alt": "A graph of the latent heat of vaporisation of water in kilojoules per kilogram, from 2100 to 2550, against the temperature in degrees Celsius, from 0 to 150. A nearly straight line falls from about 2501 at 0 °C to about 2115 at 150 °C, bending down a little at the hot end. A dashed horizontal line marks 2256, and it meets the curve at 100 °C. A shaded band covers the temperatures from 70 °C to 120 °C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,0 +1,13 @@
+# The labels of figs/T1/t1-07-lab-setup.py in Vietnamese.
+'cup': 'cốc'
+'module': 'mô-đun'
+'heat sink': 'tản nhiệt'
+'bowl': 'bát'
+'Arduino': 'Arduino'
+'probe 1': 'đầu dò 1'
+'probe 2': 'đầu dò 2'
+'supply': 'nguồn điện'
+'meter': 'ampe kế'
+'(a)~as an engine': '(a)~làm động cơ'
+'(b)~as a fridge': '(b)~làm tủ lạnh'
+'Two drawings of the same kit in cross-section: a steel cup of water on a thin module, on a heat sink whose fins stand in a bowl of water. (a) Two wires lead from the module to a resistor, and two more from its ends to a small board, the Arduino. A probe hangs in the cup and another in the bowl, and their cables also go to the Arduino. (b) The wires from the module lead through a meter, a circle marked A, to a supply of 5 volts.': 'Hai hình vẽ mặt cắt của cùng một bộ dụng cụ: một cốc thép đựng nước đặt trên một mô-đun mỏng, mô-đun đặt trên khối tản nhiệt có các lá nhúng trong bát nước. (a) Hai dây đi từ mô-đun tới một điện trở, và hai dây nữa đi từ hai đầu điện trở tới một bo mạch nhỏ, Arduino. Một đầu dò thả trong cốc, một đầu dò khác trong bát, dây của chúng cũng nối tới Arduino. (b) Dây từ mô-đun đi qua một đồng hồ đo, hình tròn ghi A, tới nguồn điện 5 vôn.'

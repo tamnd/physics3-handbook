@@ -16,7 +16,7 @@ Năm 1902 và 1903, ở Đại học McGill tại Montreal, Rutherford và Frede
 
 Ở Manchester, năm 1908, Rutherford và Geiger đếm từng hạt alpha một và đo điện tích của chúng [@rutherford1908]. Cùng năm đó, Rutherford nhận giải Nobel hoá học cho công trình về sự phân rã của các nguyên tố. Năm 1909, cùng với Royds, ông chứng tỏ hạt alpha trở thành heli [@rutherford1909]. Năm 1910, Rutherford và Geiger kiểm tra tính ngẫu nhiên của các phân rã, và Harry Bateman đưa ra định luật Poisson trong một ghi chú kèm theo bài báo của họ [@rutherford1910]. Năm 1928, Geiger và Walther Müller chế tạo ống đếm phát ra tiếng lách cách.
 
-Bateman giải xong các chuỗi phân rã năm 1910 [@bateman1910], cũng là năm ông viết ghi chú về định luật Poisson. Năm 1928, Gamow giải thích quy tắc Geiger và Nuttall bằng hiệu ứng xuyên hầm [@gamow1928]. Ronald Gurney và Edward Condon cũng tìm ra cách giải thích ấy cùng lúc. Frederick Reines chia giải Nobel vật lí năm 1995 nhờ việc phát hiện neutrino. Clyde Cowan đã mất từ năm 1974.
+Bateman giải xong các chuỗi phân rã năm 1910 [@bateman1910], cũng là năm ông viết ghi chú về định luật Poisson. Năm 1928, Gamow giải thích quy tắc Geiger và Nuttall bằng hiệu ứng đường hầm [@gamow1928]. Ronald Gurney và Edward Condon cũng tìm ra cách giải thích ấy cùng lúc. Frederick Reines được trao chung giải Nobel vật lí năm 1995 nhờ việc phát hiện neutrino. Clyde Cowan đã mất từ năm 1974.
 
 ## Ứng dụng ngày nay
 
@@ -42,7 +42,7 @@ Krane trình bày định luật phóng xạ, độ phóng xạ và ba loại ph
 - Rutherford khớp một đường thẳng với $\ln I$, và chúng ta cũng vậy. Phép lấy lôgarit làm gì với độ tản mạn của các số đọc?
 - Heli của Royds đến từ bên trong một thành thuỷ tinh. Thí nghiệm đã loại trừ heli lọt vào từ không khí như thế nào?
 - Giá trị $\chi^2$ bằng 12,96 với 10 bậc tự do không chứng minh chắc chắn rằng các phân rã là ngẫu nhiên. Nếu $\chi^2$ bằng 40 thì kết quả ấy có thể cho Rutherford biết điều gì?
-- Radon là khí trơ. Vì sao điều đó khiến radon, chứ không phải radi, là mắt xích nguy hiểm của họ urani?
+- Radon là khí hiếm. Vì sao điều đó khiến radon, chứ không phải radi, là mắt xích nguy hiểm của họ urani?
 - Ellis và Wooster đo nhiệt, không đo electron. Vì sao nhiệt lượng kế là dụng cụ đúng để tìm xem năng lượng của phân rã beta đi đâu?
 
 ## Đi tiếp đến đâu

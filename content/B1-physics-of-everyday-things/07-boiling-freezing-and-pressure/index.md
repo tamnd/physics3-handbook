@@ -6,7 +6,7 @@ title: Boiling, freezing and pressure
 A pot of water boiling on a camping stove on the top of Fansipan, at $\qty{3143}{m}$, with a thermometer in the water. The thermometer reads $\qty{89.5}{°C}$, the boiling point at the pressure of the standard atmosphere there. On the right, a scale of heights marks Hanoi, Đà Lạt, Fansipan and Everest with the boiling point of water at each. The drawing is not to scale.
 :::
 
-Climbers who cook on Fansipan find that their water boils sooner than at home, yet their rice stays hard. A thermometer in the pot shows why: the water boils at about $\qty{90}{°C}$, not $\qty{100}{°C}$ (@fig:bol-opening). A pot that boils is not always at the same temperature. The number on the thermometer depends on the air above the pot.
+Climbers who cook on Fansipan find that their water boils sooner than at home, yet their rice stays hard. A thermometer in the pot shows why: the water boils at about $\qty{90}{°C}$, not $\qty{100}{°C}$ (@fig:bol-opening). A pot that boils is not always at the same temperature, because the number on the thermometer depends on the air above the pot.
 
 So the question of this chapter is: why does water boil at about $\qty{90}{°C}$ on Fansipan? The answer needs three ideas. The air presses on the water with the weight of the air above it, and on a mountain there is less air above. Molecules leave the water at every temperature, and their vapour has a pressure that grows fast with the temperature. Water boils when the pressure of its vapour equals the pressure of the air.
 

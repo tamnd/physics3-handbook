@@ -1,7 +1,7 @@
 ---
 title: Khối lượng và độ trưng
 source: content/A1-astronomy/08-hr-diagram/05-hrd-mass-luminosity.md
-source_hash: "eb4cfb0d"
+source_hash: "1aa4c74f"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Số mũ $a$ là hệ số góc của đường thẳng trên thang lôgarit. N�
 
 Phép khớp của bài thực hành dưới đây cho $a = 3{,}86 \pm 0{,}03$ với 180 sao dãy chính. Nó khớp với giá trị 3,9 của sách OpenStax [@fraknoi2022, Section 18.2]. Đường thẳng đi qua khối lượng Mặt Trời ở $1{,}2\,L_\odot$, gần với chính Mặt Trời. Thêm một phần mười khối lượng Mặt Trời cho thêm khoảng 45 phần trăm ánh sáng, vì $1{,}1^{3{,}86} = 1{,}45$.
 
-Các ngôi sao tản ra quanh đường thẳng theo một thừa số 1,45 về độ trưng, một độ lệch chuẩn. Độ trưng của chúng được đo với sai số khoảng 10 phần trăm, nên độ tản này là thật. Các sao cùng khối lượng khác nhau về tuổi và về thành phần. Một ngôi sao sáng dần lên chậm chạp khi nó đốt hiđrô ở tâm. Một ngôi sao có nhiều nguyên tố nặng hơn trong khí thì mờ hơn ở cùng khối lượng. Hệ thức chỉ đúng cho các sao dãy chính. Các sao trong @fig:hrd-mass-luminosity đang rời dãy chính nằm phía trên đường thẳng, còn Sirius B, với $1{,}018\,M_\odot$ và $0{,}024\,L_\odot$ [@bond2017], nằm thấp hơn rất xa.
+Các ngôi sao tản ra quanh đường thẳng theo một thừa số 1,45 về độ trưng, một độ lệch chuẩn. Độ trưng của chúng được đo với sai số khoảng 10 phần trăm, nên độ tản này là thật. Vì sao hai ngôi sao cùng khối lượng lại sáng khác nhau? Chúng khác nhau về tuổi và về thành phần. Một ngôi sao sáng dần lên chậm chạp khi nó đốt hiđrô ở tâm. Một ngôi sao có nhiều nguyên tố nặng hơn trong khí thì mờ hơn ở cùng khối lượng. Hệ thức chỉ đúng cho các sao dãy chính. Các sao trong @fig:hrd-mass-luminosity đang rời dãy chính nằm phía trên đường thẳng, còn Sirius B, với $1{,}018\,M_\odot$ và $0{,}024\,L_\odot$ [@bond2017], nằm thấp hơn rất xa.
 
 Không một lũy thừa nào khớp với mọi khối lượng. Dưới $1{,}5\,M_\odot$, các sao trong danh sách cho hệ số góc 4,2, và trên $5\,M_\odot$ cho hệ số góc 3,2: đường thẳng bị uốn cong. Số mũ $a$ là một giá trị trung bình trên một khoảng khối lượng, nên một giá trị của $a$ cần đi kèm khoảng mà nó được khớp trên đó.
 
@@ -49,7 +49,7 @@ Luật lũy thừa với $a = 3{,}5$ cho $L = 10^{3{,}5}\,L_\odot = 3200\,L_\odo
 | 4 đến 10 | 20 | B7 đến B1 |
 | 10 đến 27 | 17 | B2 đến O7 |
 
-Khối lượng quyết định vị trí của một ngôi sao trên dãy chính, còn tuổi và thành phần chỉ dời nó đi một chút. Cũng các sao ấy cho độ dốc của dãy chính trên biểu đồ. Bán kính của chúng tăng theo $R \propto M^{0{,}67}$ (@sec:hrd-binary-masses) và độ trưng theo $L \propto M^{3{,}86}$. Theo @eq:str-luminosity-radius, $T_\mathrm{eff}^4 \propto L/R^2 \propto M^{3{,}86 - 1{,}34} = M^{2{,}52}$, nên $T_\mathrm{eff} \propto M^{0{,}63}$. Vậy dọc theo dãy chính, $L \propto T_\mathrm{eff}^{3{,}86/0{,}63} = T_\mathrm{eff}^{6{,}1}$. Dải của biểu đồ HR leo lên khoảng 6 đơn vị $\log_{10} L$ cho mỗi bước 1 đơn vị $\log_{10} T_\mathrm{eff}$. Các đường cùng bán kính chỉ leo 4.
+Khối lượng quyết định vị trí của một ngôi sao trên dãy chính, còn tuổi và thành phần chỉ dời nó đi một chút. Dải dãy chính leo dốc đến đâu trên biểu đồ, so với các đường cùng bán kính? Cũng các sao ấy cho câu trả lời. Bán kính của chúng tăng theo $R \propto M^{0{,}67}$ (@sec:hrd-binary-masses) và độ trưng theo $L \propto M^{3{,}86}$. Theo @eq:str-luminosity-radius, $T_\mathrm{eff}^4 \propto L/R^2 \propto M^{3{,}86 - 1{,}34} = M^{2{,}52}$, nên $T_\mathrm{eff} \propto M^{0{,}63}$. Vậy dọc theo dãy chính, $L \propto T_\mathrm{eff}^{3{,}86/0{,}63} = T_\mathrm{eff}^{6{,}1}$. Dải của biểu đồ HR leo lên khoảng 6 đơn vị $\log_{10} L$ cho mỗi bước 1 đơn vị $\log_{10} T_\mathrm{eff}$. Các đường cùng bán kính chỉ leo 4.
 
 ## Từ 0,08 đến khoảng 150 lần khối lượng Mặt Trời
 

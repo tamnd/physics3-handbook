@@ -1,0 +1,7 @@
+# The labels of figs/F4/f4-06-opening.py in Vietnamese.
+'(a)~after 1 h': '(a)~sau 1 giờ'
+'(b)~after 1 day': '(b)~sau 1 ngày'
+'(c)~after 3 days': '(c)~sau 3 ngày'
+'$t\;(\mathrm{day})$': '$t\;(\mathrm{ngày})$'
+'(d)~the width squared': '(d)~bình phương độ rộng'
+'Three tall glasses drawn side by side, each 70 millimetres wide, with a grey blot of dye at mid height, darkest at its centre. A coloured circle at the width of each blot is 4 millimetres across after 1 hour, 17 after 1 day and 29 after 3 days. Beside them a graph of the width squared in square millimetres against the time in days, from 0 to 3: three dots lie on a straight line that rises from about 1 to about 208.': 'Ba cốc cao vẽ cạnh nhau, mỗi cốc rộng 70 milimét, với một vệt phẩm màu xám ở lưng chừng, đậm nhất ở tâm. Một đường tròn màu ở độ rộng của mỗi vệt có đường kính 4 milimét sau 1 giờ, 17 sau 1 ngày và 29 sau 3 ngày. Bên cạnh là đồ thị bình phương độ rộng theo milimét vuông theo thời gian tính bằng ngày, từ 0 tới 3: ba chấm nằm trên một đường thẳng đi lên từ khoảng 1 tới khoảng 208.'

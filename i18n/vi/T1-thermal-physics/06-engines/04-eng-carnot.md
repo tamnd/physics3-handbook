@@ -49,7 +49,7 @@ với cả hai nhiệt độ tính bằng kelvin. Đó là hiệu suất của c
 
 Với chu trình ở @fig:eng-carnot-pv, $\eta_\mathrm{C} = 1 - 300/500 = 0{,}40$, và quả thật $111/277 = 0{,}40$. Chu trình Stirling lí tưởng có bộ hồi nhiệt hoàn hảo ở @sec:eng-stirling cũng có hiệu suất ấy. Nó cũng chỉ nhận nhiệt ở $T_\mathrm{h}$ và chỉ nhả nhiệt ở $T_\mathrm{c}$, vì bộ hồi nhiệt trao đổi phần còn lại ngay trong động cơ.
 
-Ta đã suy ra @eq:eng-carnot cho khí lí tưởng. Carnot khẳng định nhiều hơn thế. Không động cơ nào, dù loại gì, chạy giữa cùng hai nguồn lại làm tốt hơn, và mọi động cơ chạy ngược được đều làm tốt bằng. Chương 7 suy ra điều này từ định luật II, dưới tên *định lí Carnot*. Ở đây ta dùng nó như một sự thật. Với mọi động cơ nhiệt chạy giữa $T_\mathrm{h}$ và $T_\mathrm{c}$,
+Ta đã suy ra @eq:eng-carnot cho khí lí tưởng. Carnot khẳng định nhiều hơn thế. Không động cơ nào, dù loại gì, chạy giữa cùng hai nguồn lại làm tốt hơn, và mọi động cơ chạy ngược được đều làm tốt bằng. Chương 7 suy ra điều này từ nguyên lí thứ hai, dưới tên *định lí Carnot*. Ở đây ta dùng nó như một sự thật. Với mọi động cơ nhiệt chạy giữa $T_\mathrm{h}$ và $T_\mathrm{c}$,
 $$ \eta \le 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}} . $$ {#eq:eng-limit}
 Đây là câu trả lời cho câu hỏi của chương. Động cơ chỉ biến được hết nhiệt lượng thành công nếu $T_\mathrm{c} = 0$. Mọi nguồn lạnh thật đều ở gần \qty{290}{K}, nên mọi động cơ đều phải nhả đi một phần lớn nhiệt lượng.
 

@@ -1,12 +1,12 @@
 ---
 title: Chuỗi phân rã và cân bằng
 source: content/Q1-modern-physics/07-radioactivity/04-dcy-chains.md
-source_hash: "24699ea9"
+source_hash: "2747a30e"
 translator: agent
 reviewed_by: ""
 ---
 
-Urani 238 có chu kì bán rã 4,463 tỉ năm, còn radi 226 chỉ có chu kì bán rã 1600 năm [@kondev2021]. Vậy mà quặng urani nào cũng vẫn chứa radi, dù Trái Đất già hơn 1600 năm rất nhiều. Radi ngày nay không thể là phần còn sót lại từ khi Trái Đất mới hình thành. Nó phải liên tục được tạo ra, và đúng là như vậy. Radi là một mắt xích ở phần sau của **chuỗi phân rã** của urani, một dãy hạt nhân trong đó mỗi hạt nhân phân rã thành hạt nhân kế tiếp. Mục này giải chuỗi đơn giản nhất, gồm hạt nhân mẹ và hạt nhân con, và tìm hiểu vì sao hạt nhân con thường phân rã đúng nhanh bằng tốc độ nó được tạo ra.
+Urani 238 có chu kì bán rã 4,463 tỉ năm, còn radi 226 chỉ có chu kì bán rã 1600 năm [@kondev2021]. Vậy mà quặng urani nào cũng vẫn chứa radi, dù Trái Đất già hơn 1600 năm rất nhiều. Radi ngày nay không thể là phần còn sót lại từ khi Trái Đất mới hình thành. Nó phải liên tục được tạo ra, và đúng là như vậy. Radi là một mắt xích ở phần sau của **chuỗi phân rã** của urani, một dãy hạt nhân trong đó mỗi hạt nhân phân rã thành hạt nhân kế tiếp. Mục này giải chuỗi đơn giản nhất, gồm hạt nhân mẹ và hạt nhân con, và tìm hiểu vì sao hạt nhân con thường phân rã với tốc độ đúng bằng tốc độ nó được tạo ra.
 
 ## Hạt nhân mẹ và hạt nhân con
 
@@ -36,7 +36,7 @@ Hạt nhân mẹ và hạt nhân con theo @eq:dcy-bateman, với các chu kì b�
 
 ## Cân bằng thế kỉ và cân bằng nhất thời
 
-Nếu hạt nhân mẹ sống lâu hơn hạt nhân con rất nhiều, $\lambda_1 \ll \lambda_2$, thì @eq:dcy-activity-ratio trở thành $A_2/A_1 = 1 - e^{-\lambda_2 t}$. Độ phóng xạ của hạt nhân con tăng theo chu kì bán rã của chính hạt nhân con, và sau vài chu kì bán rã thì bằng độ phóng xạ của hạt nhân mẹ. Khi đó hạt nhân con phân rã đúng nhanh bằng tốc độ nó được tạo ra. Trạng thái này là **cân bằng thế kỉ**, theo từ Latinh chỉ một thời kì dài, @fig:dcy-chain-ratios (a). Cân bằng chỉ giữ được khi hạt nhân con còn ở cùng hạt nhân mẹ. Nếu hạt nhân con là chất khí thoát ra ngoài, hoặc nhà hoá học tách hai chất ra, thì cân bằng bị phá vỡ, và sự tích tụ bắt đầu lại từ không.
+Nếu hạt nhân mẹ sống lâu hơn hạt nhân con rất nhiều, $\lambda_1 \ll \lambda_2$, thì @eq:dcy-activity-ratio trở thành $A_2/A_1 = 1 - e^{-\lambda_2 t}$. Độ phóng xạ của hạt nhân con tăng theo chu kì bán rã của chính hạt nhân con, và sau vài chu kì bán rã thì bằng độ phóng xạ của hạt nhân mẹ. Khi đó hạt nhân con phân rã với tốc độ đúng bằng tốc độ nó được tạo ra. Trạng thái này là **cân bằng thế kỉ**, theo từ Latinh chỉ một thời kì dài, @fig:dcy-chain-ratios (a). Cân bằng chỉ giữ được khi hạt nhân con còn ở cùng hạt nhân mẹ. Nếu hạt nhân con là chất khí thoát ra ngoài, hoặc nhà hoá học tách hai chất ra, thì cân bằng bị phá vỡ, và sự tích tụ bắt đầu lại từ không.
 
 ::: example ex:dcy-radon-growth (Radon tích tụ trong nguồn radi)
 Nguồn radi 226 được hàn kín trong ống thuỷ tinh không có chút radon nào. Sau một chu kì bán rã của radon, $\qty{3.8215}{d}$ [@kondev2021], và sau $\qty{30}{d}$, độ phóng xạ của radon 222 đạt bao nhiêu phần độ phóng xạ của radi?
@@ -52,7 +52,7 @@ Trong quặng urani nằm yên hàng triệu năm, radi 226 ở cân bằng th�
 Tỉ số giữa các số hạt nhân là $N_{\mathrm{Ra}}/N_{\mathrm{U}} = 1600/(4{,}463 \times 10^{9}) = 3{,}585 \times 10^{-7}$. Tỉ số khối lượng còn phải nhân thêm với $226{,}03/238{,}05$, nên bằng $3{,}404 \times 10^{-7}$. Mỗi tấn urani 238 chứa $\qty{0.340}{g}$ radi. Marie và Pierre Curie đã phải xử lí hàng tấn bã quặng để thu được chưa tới một gam radi, và giờ bạn thấy vì sao.
 :::
 
-Nếu hạt nhân mẹ sống lâu hơn hạt nhân con, nhưng không lâu hơn nhiều, thì số hạng hàm mũ trong @eq:dcy-activity-ratio vẫn tắt dần. Khi đó tỉ số ổn định ở $\lambda_2/(\lambda_2 - \lambda_1)$, lớn hơn 1 một chút, và cả hai độ phóng xạ cùng giảm theo chu kì bán rã của hạt nhân mẹ. Trạng thái này là *cân bằng nhất thời*. Chì 212, với $t_{1/2} = \qty{10.627}{h}$, và hạt nhân con của nó là bitmut 212, với $\qty{60.55}{min}$ [@kondev2021], cho thấy trạng thái này trên @fig:dcy-chain-ratios (b). Tỉ số ổn định ở $10{,}627/(10{,}627 - 1{,}0092) = 1{,}105$. Trên đường tới đó, độ phóng xạ của hạt nhân con cắt độ phóng xạ của hạt nhân mẹ đúng vào lúc số hạt nhân con lớn nhất. Thời điểm ấy suy ra từ $\mathrm{d}N_2/\mathrm{d}t = 0$:
+Nếu hạt nhân mẹ chỉ sống lâu gấp chừng mười lần hạt nhân con, chứ không phải hàng nghìn lần, thì số hạng hàm mũ trong @eq:dcy-activity-ratio vẫn tắt dần. Khi đó tỉ số ổn định ở $\lambda_2/(\lambda_2 - \lambda_1)$, lớn hơn 1 một chút, và cả hai độ phóng xạ cùng giảm theo chu kì bán rã của hạt nhân mẹ. Trạng thái này là *cân bằng nhất thời*. Chì 212, với $t_{1/2} = \qty{10.627}{h}$, và hạt nhân con của nó là bitmut 212, với $\qty{60.55}{min}$ [@kondev2021], cho thấy trạng thái này trên @fig:dcy-chain-ratios (b). Tỉ số ổn định ở $10{,}627/(10{,}627 - 1{,}0092) = 1{,}105$. Trên đường tới đó, độ phóng xạ của hạt nhân con cắt độ phóng xạ của hạt nhân mẹ đúng vào lúc số hạt nhân con lớn nhất. Thời điểm ấy suy ra từ $\mathrm{d}N_2/\mathrm{d}t = 0$:
 
 $$
 t_{\max} = \frac{\ln(\lambda_2/\lambda_1)}{\lambda_2 - \lambda_1}.
