@@ -1,7 +1,7 @@
 ---
 title: "Các quan niệm sai"
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/07-ssm-misconceptions.md
-source_hash: "00000000"
+source_hash: "bf3febec"
 translator: agent:f1
 reviewed_by: ""
 ---

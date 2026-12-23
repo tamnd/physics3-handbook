@@ -1,0 +1,11 @@
+# The labels of figs/F1/f1-10-blast-end.py in Vietnamese.
+'$t$ (s)': '$t$ (s)'
+'$R$ (m)': '$R$ (m)'
+'0.0001': '0,0001'
+'0.001': '0,001'
+'0.01': '0,01'
+'0.1': '0,1'
+'strong blast': 'sóng nổ mạnh'
+'speed of sound': 'tốc độ âm thanh'
+'$R_0$': '$R_0$'
+'A graph on log axes of the radius R of the front in metres, from 10 to 2000 up, against the time t in seconds, from 0.0001 to 3 across. A straight line in the accent, marked strong blast, rises from about 15 m at 0.0001 s to about 900 m at 3 s. A hollow dot on it at 0.53 s and 450 m starts a dashed curve, marked speed of sound, that bends up above the line to about 1300 m at 3 s. Dots of Taylor''s table lie on the accent line between 0.0001 s and 0.06 s. A dotted level line near 890 m is marked R0.': 'Đồ thị trên các trục logarit của bán kính R của mặt sóng tính bằng mét, từ 10 đến 2000 theo chiều dọc, theo thời gian t tính bằng giây, từ 0,0001 đến 3 theo chiều ngang. Một đường thẳng màu nhấn, đánh dấu sóng nổ mạnh, đi lên từ khoảng 15 m tại 0,0001 s tới khoảng 900 m tại 3 s. Một chấm rỗng trên nó tại 0,53 s và 450 m là điểm đầu của một đường cong nét đứt, đánh dấu tốc độ âm thanh, uốn lên phía trên đường thẳng tới khoảng 1300 m tại 3 s. Các chấm của bảng của Taylor nằm trên đường màu nhấn, giữa 0,0001 s và 0,06 s. Một đường ngang chấm chấm gần 890 m được đánh dấu R0.'

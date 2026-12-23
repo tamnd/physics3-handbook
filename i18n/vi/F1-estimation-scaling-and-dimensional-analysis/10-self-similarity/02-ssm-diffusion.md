@@ -1,7 +1,7 @@
 ---
 title: Khuếch tán và căn bậc hai của thời gian
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/02-ssm-diffusion.md
-source_hash: "0a19792f"
+source_hash: "7ed18626"
 translator: agent:f1
 reviewed_by: ""
 ---

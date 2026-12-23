@@ -1,7 +1,7 @@
 ---
 title: Chất lỏng dâng lên và giọt chất lỏng loang ra
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/04-ssm-rising-liquids.md
-source_hash: "00000000"
+source_hash: "ec2f0da6"
 translator: agent:f1
 reviewed_by: ""
 ---

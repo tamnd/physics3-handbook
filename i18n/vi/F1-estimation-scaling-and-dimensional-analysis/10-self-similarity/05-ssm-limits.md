@@ -1,7 +1,7 @@
 ---
 title: Nơi tự đồng dạng kết thúc
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/05-ssm-limits.md
-source_hash: "00000000"
+source_hash: "03fef891"
 translator: agent:f1
 reviewed_by: ""
 ---

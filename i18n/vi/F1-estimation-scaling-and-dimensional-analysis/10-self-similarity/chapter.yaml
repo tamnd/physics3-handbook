@@ -1,11 +1,11 @@
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/chapter.yaml
-source_hash: "23bc104f"
+source_hash: "51fed3c6"
 translator: agent:f1
 reviewed_by: ""
 title: Nghiệm tự đồng dạng
 budget: 20
-concepts: [similarity-variable, self-similar-solution, blast-wave]
-figures: [f1-10-opening, f1-10-profiles, f1-10-gauss, f1-10-steak, f1-10-walk, f1-10-spread, f1-10-sedov, f1-10-trinity-fits, f1-10-yields, f1-10-exr-exponent, f1-10-exr-small-blast]
+concepts: [similarity-variable, self-similar-solution, blast-wave, lucas-washburn-law, tanner-law, intermediate-asymptotic, self-similarity-second-kind]
+figures: [f1-10-opening, f1-10-profiles, f1-10-gauss, f1-10-steak, f1-10-walk, f1-10-spread, f1-10-sedov, f1-10-trinity-fits, f1-10-yields, f1-10-exr-exponent, f1-10-exr-small-blast, f1-10-tubes, f1-10-tanner, f1-10-blast-end, f1-10-wick-stop, f1-10-lab-setup, f1-10-lab-data, f1-10-exr-tube, f1-10-exr-drop, f1-10-exr-guderley]
 sims: []
 data: [taylor-trinity]
-sources: [kamm2007, taylor1950a, taylor1950b, selby2021, barenblatt2003]
+sources: [kamm2007, taylor1950a, taylor1950b, selby2021, barenblatt2003, lucas1918, washburn1921, tanner1979, degennes1985, guderley1942]

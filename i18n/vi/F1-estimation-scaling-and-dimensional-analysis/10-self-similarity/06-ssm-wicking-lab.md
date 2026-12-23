@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: nước leo lên một tờ giấy ăn"
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/06-ssm-wicking-lab.md
-source_hash: "00000000"
+source_hash: "9f38628b"
 translator: agent:f1
 reviewed_by: ""
 ---
