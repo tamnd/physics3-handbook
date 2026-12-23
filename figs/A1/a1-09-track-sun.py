@@ -46,8 +46,8 @@ ALT = ("An HR diagram, the luminosity on a log scale from 0.3 to 16 000 times th
        "along the red giant branch to the tip at 2400 suns and 3070 kelvin. Arcturus sits a little to the left of "
        "this climb at about 200 suns. A dashed line drops from the tip to a small clump near 50 to 100 suns, the "
        "burning of helium in the core. The track then climbs again along the asymptotic giant branch to about 5700 "
-       "suns, crosses far to the left at high luminosity to about 120 000 kelvin, and drops to the start of the white dwarf near 47 600 "
-       "kelvin and 1.6 suns.")
+       "suns, crosses far to the left at high luminosity to about 120 000 kelvin, and drops to the start of the white "
+       "dwarf near 47 600 kelvin and 1.6 suns.")
 
 
 def seg(a: float, b: float):

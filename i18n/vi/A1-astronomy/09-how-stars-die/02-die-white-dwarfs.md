@@ -1,7 +1,7 @@
 ---
 title: Sao lùn trắng
 source: content/A1-astronomy/09-how-stars-die/02-die-white-dwarfs.md
-source_hash: e04a8fae
+source_hash: 6a79ed9f
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Tinh vân Chiếc Nhẫn (M57) trong vùng hồng ngoại, do camera NIRCam củ
 
 Gần cuối đời trên nhánh khổng lồ tiệm cận, một ngôi sao như Mặt Trời mất các lớp ngoài trong một luồng gió chậm. Trong Tinh vân Chiếc Nhẫn, khí này vẫn đang bay ra ngoài với tốc độ chỉ khoảng $\qty{19}{km/s}$ [@odell2013a]. Lõi còn lại thì nóng, lúc đầu hơn $\qty{100000}{K}$, và nhỏ. Ánh sáng tử ngoại của nó bứt electron khỏi các nguyên tử trong khí xung quanh. Khi bắt lại electron, các nguyên tử phát ra những vạch sáng của @sec:spc-lines, và lớp vỏ phát sáng. Một lớp vỏ phát sáng như thế là một **tinh vân hành tinh**. William Herschel đặt tên này vào những năm 1780, vì trong kính thiên văn của ông chúng trông như đĩa tròn của các hành tinh [@hoskin2014]. Chúng không liên quan gì đến hành tinh.
 
-Tinh vân hành tinh chỉ tồn tại trong thời gian ngắn. Khí của nó tản ra và loãng dần, còn lõi mờ đi khi nguội. Các ảnh chụp Tinh vân Chiếc Nhẫn cách nhau nhiều năm cho thấy nó đang lớn dần: mỗi năm, mỗi phần của nó ra xa thêm khoảng một phần bốn nghìn khoảng cách từ nó đến ngôi sao [@odell2013b]. Vậy khí đã rời ngôi sao khoảng 4000 năm trước. Vậy ta chỉ thấy mỗi tinh vân trong vài chục nghìn năm, một khoảnh khắc trong đời một ngôi sao. Lõi tồn tại lâu hơn nhiều, và phần còn lại của mục này nói về nó.
+Tinh vân hành tinh chỉ tồn tại trong thời gian ngắn. Khí của nó tản ra và loãng dần, còn lõi mờ đi khi nguội. Các ảnh chụp Tinh vân Chiếc Nhẫn cách nhau nhiều năm cho thấy nó đang lớn dần: mỗi năm, mỗi phần của nó ra xa thêm khoảng một phần bốn nghìn khoảng cách từ nó đến ngôi sao [@odell2013b]. Vậy khí đã rời ngôi sao khoảng 4000 năm trước. Ta chỉ thấy mỗi tinh vân trong vài chục nghìn năm, một khoảnh khắc trong đời một ngôi sao. Lõi tồn tại lâu hơn nhiều, và phần còn lại của mục này nói về nó.
 
 ## Sirius B
 
@@ -42,13 +42,13 @@ Khối lượng riêng của Mặt Trời ở @ex:str-density là $\qty{1410}{kg
 
 Sao lùn trắng không tạo ra năng lượng bằng nhiệt hạch. Ánh sáng của nó là phần nhiệt mà lõi giữ lại từ thời còn là một ngôi sao, và lượng nhiệt này cạn dần. Mặt Trời được giữ vững nhờ áp suất của khí nóng, như @sec:str-interior đã chỉ ra. Nhiệt có giữ được sao lùn trắng không? Dùng quy tắc gần đúng của @ex:str-central-pressure cho áp suất mà sức nặng của ngôi sao đòi hỏi ở tâm, $P \approx G M^2 / R^4$. Với Sirius B,
 $$ P \approx \frac{\const{G} \times (\qty{2.024e30}{kg})^2}{(\qty{5.634e6}{m})^4} = \qty{2.7e23}{Pa} . $$
-Áp suất này gấp mười triệu lần áp suất ở tâm Mặt Trời. Một chất khí có khối lượng riêng như Sirius B ở $\qty{1e7}{K}$, nóng bằng lõi Mặt Trời, chỉ cho khoảng $\qty{2e20}{Pa}$. Như vậy là thiếu một nghìn lần, mà năm nào ngôi sao cũng nguội thêm. Vậy áp suất phải đến từ một thứ không cần nhiệt.
+Áp suất này gấp mười triệu lần áp suất ở tâm Mặt Trời. Một chất khí có khối lượng riêng như Sirius B ở $\qty{1e7}{K}$, nóng bằng lõi Mặt Trời, chỉ cho khoảng $\qty{1.3e20}{Pa}$. Như vậy là thiếu hai nghìn lần, mà năm nào ngôi sao cũng nguội thêm. Vậy áp suất phải đến từ một thứ không cần nhiệt.
 
 Nó đến từ các electron. Vật lí lượng tử cấm hai electron ở cùng một trạng thái. Khi các electron bị ép sát nhau, mỗi electron bị giam trong một vùng nhỏ, cỡ khoảng cách $d$ giữa chúng. Một electron bị giam trong độ dài $d$ phải chuyển động, với động lượng ít nhất khoảng $\hbar / d$, ngay cả ở không độ tuyệt đối. Chương 12 của Q1 trình bày hệ thức bất định này. Trong sao lùn trắng các electron bị nén chặt đến mức chính chuyển động này, chứ không phải nhiệt, quyết định áp suất của chúng. Nó được gọi là *áp suất suy biến*, theo một tên cũ của trạng thái khí như vậy, mà R. H. Fowler là người đầu tiên áp dụng cho sao lùn trắng năm 1926 [@fowler1926].
 
 Ta có thể ước lượng nó. Áp suất là dòng động lượng đi qua mỗi mét vuông trong mỗi giây. Với $n_\mathrm{e}$ electron trong mỗi mét khối, khoảng cách là $d = n_\mathrm{e}^{-1/3}$, nên mỗi electron có động lượng $p \approx \hbar n_\mathrm{e}^{1/3}$ và tốc độ $v = p / m_\mathrm{e}$. Áp suất vào khoảng $n_\mathrm{e}$ nhân $p$ nhân $v$:
 $$ P_\mathrm{deg} \approx \frac{\hbar^2 n_\mathrm{e}^{5/3}}{m_\mathrm{e}} . $$ {#eq:die-degeneracy-pressure}
-Khối lượng nhỏ của electron nằm ở mẫu số, nên chính electron, chứ không phải hạt nhân, tạo ra áp suất này. Trong sao lùn trắng cacbon và ôxi, mỗi hạt nhân mang một electron cho mỗi hai nucleon, nên $n_\mathrm{e} = \rho / (2 m_\mathrm{p})$. Với Sirius B, $n_\mathrm{e} = \qty{8.1e35}{m^{-3}}$ và @eq:die-degeneracy-pressure cho khoảng $\qty{1e23}{Pa}$, cùng cỡ với áp suất mà sức nặng đòi hỏi. Không cần đến nhiệt: các electron chen chúc giữ cho ngôi sao đứng vững.
+Khối lượng nhỏ của electron nằm ở mẫu số, nên chính electron, chứ không phải hạt nhân, tạo ra áp suất này. Trong sao lùn trắng cacbon và ôxi, mỗi hạt nhân mang một electron cho mỗi hai nucleon, nên $n_\mathrm{e} = \rho / (2 m_\mathrm{p})$. Với Sirius B, khối lượng riêng trung bình cho $n_\mathrm{e} = \qty{8.1e35}{m^{-3}}$. Quy tắc tính sức nặng đã lấy $\rho \approx M/R^3$, gấp bốn lần khối lượng riêng trung bình. Theo cùng quy tắc đó $n_\mathrm{e} \approx \qty{3.4e36}{m^{-3}}$, và @eq:die-degeneracy-pressure cho khoảng $\qty{9e22}{Pa}$, cùng cỡ với áp suất mà sức nặng đòi hỏi. Không cần đến nhiệt: các electron chen chúc giữ cho ngôi sao đứng vững.
 
 ## Kích thước của sao lùn trắng
 
@@ -107,9 +107,9 @@ Không còn nhiệt hạch, cũng không còn co lại, sao lùn trắng chỉ c
 Coi sao lùn trắng của mô hình gồm một nửa cacbon và một nửa ôxi theo khối lượng, tất cả ở $\qty{6.4e7}{K}$. Tìm lượng nhiệt dự trữ của nó, và lượng nhiệt ấy kéo dài bao lâu với độ trưng của Sirius B, $0.0245\,L_\odot$.
 
 Hạt nhân cacbon có 12 nucleon và hạt nhân ôxi có 16, nên hạt nhân trung bình có $1 / (0.5/12 + 0.5/16) = 13.7$ nucleon. Số hạt nhân là
-$$ N = \frac{M}{13.7\, m_\mathrm{u}} = \frac{0.54 \times \qty{1.988e30}{kg}}{13.7 \times \qty{1.661e-27}{kg}} = \num{4.7e55} . $$
+$$ N = \frac{M}{13.7\, m_\mathrm{u}} = \frac{0.54 \times \qty{1.988e30}{kg}}{13.7 \times \qty{1.661e-27}{kg}} = 4.7 \times 10^{55} . $$
 Mỗi hạt nhân giữ $\tfrac{3}{2} k_\mathrm{B} T$ nhiệt, nên lượng dự trữ là
-$$ E = \tfrac{3}{2} N k_\mathrm{B} T = 1.5 \times \num{4.7e55} \times \qty{1.381e-23}{J/K} \times \qty{6.4e7}{K} = \qty{6.3e40}{J} . $$
+$$ E = \tfrac{3}{2} N k_\mathrm{B} T = 1.5 \times 4.7 \times 10^{55} \times \qty{1.381e-23}{J/K} \times \qty{6.4e7}{K} = \qty{6.3e40}{J} . $$
 Ở $0.0245 \times \qty{3.828e26}{W} = \qty{9.4e24}{W}$, nó kéo dài $\qty{6.3e40}{J} / \qty{9.4e24}{W} = \qty{6.7e15}{s}$, tức 210 triệu năm.
 :::
 

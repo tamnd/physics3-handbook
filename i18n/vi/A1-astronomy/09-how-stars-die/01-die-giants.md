@@ -1,7 +1,7 @@
 ---
 title: Rời dãy chính
 source: content/A1-astronomy/09-how-stars-die/01-die-giants.md
-source_hash: e1e20f2e
+source_hash: ce6467d7
 translator: agent:m1ch08
 reviewed_by: ""
 ---

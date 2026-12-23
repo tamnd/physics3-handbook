@@ -12,7 +12,7 @@ The Ring Nebula (M57) in the infrared, by the NIRCam camera of the James Webb Sp
 
 Near the end of its life on the asymptotic giant branch, a star like the Sun loses its outer layers in a slow wind. In the Ring Nebula this gas still moves outward at only about $\qty{19}{km/s}$ [@odell2013a]. The core that is left is hot, more than $\qty{100000}{K}$ at first, and small. Its ultraviolet light strips the electrons from the atoms of the gas around it. When the electrons are caught again, the atoms send out the bright lines of @sec:spc-lines, and the shell glows. Such a glowing shell is a **planetary nebula**. William Herschel gave them the name in the 1780s because they looked like the round disks of planets in his telescope [@hoskin2014]. They have nothing to do with planets.
 
-A planetary nebula lasts only a short time. Its gas spreads out and thins, and the core fades as it cools. Images of the Ring taken years apart show it growing: each part moves outward by about one four-thousandth of its distance from the star each year [@odell2013b]. So the gas left the star about 4000 years ago. So we see each nebula for a few tens of thousands of years, a moment in the life of a star. The core lasts far longer, and it is the subject of the rest of this section.
+A planetary nebula lasts only a short time. Its gas spreads out and thins, and the core fades as it cools. Images of the Ring taken years apart show it growing. Each year, each part moves outward by about one four-thousandth of its distance from the star [@odell2013b]. So the gas left the star about 4000 years ago. We see each nebula for only a few tens of thousands of years, a moment in the life of a star. The core lasts far longer, and it is the subject of the rest of this section.
 
 ## Sirius B
 
@@ -38,13 +38,13 @@ The density of the Sun in @ex:str-density was $\qty{1410}{kg/m^3}$, so Sirius B 
 
 A white dwarf makes no energy by fusion. Its light is the heat that the core kept from its life as a star, and it slowly runs out. The Sun is held up by the pressure of a hot gas, as @sec:str-interior showed. Can heat hold up a white dwarf too? Use the rough rule of @ex:str-central-pressure for the pressure that the weight of a star needs at its centre, $P \approx G M^2 / R^4$. For Sirius B,
 $$ P \approx \frac{\const{G} \times (\qty{2.024e30}{kg})^2}{(\qty{5.634e6}{m})^4} = \qty{2.7e23}{Pa} . $$
-That is ten million times the pressure at the centre of the Sun. A gas of the density of Sirius B at $\qty{1e7}{K}$, as hot as the core of the Sun, gives only about $\qty{2e20}{Pa}$. That is a thousand times too little, and the star cools further every year. So the pressure must come from something that does not need heat.
+That is ten million times the pressure at the centre of the Sun. A gas of the density of Sirius B at $\qty{1e7}{K}$, as hot as the core of the Sun, gives only about $\qty{1.3e20}{Pa}$. That is two thousand times too little, and the star cools further every year. So the pressure must come from something that does not need heat.
 
 It comes from the electrons. Quantum physics forbids two electrons to be in the same state. When electrons are squeezed close together, each one is confined to a small space, about the spacing $d$ between them. An electron confined to a length $d$ must move, with a momentum of at least about $\hbar / d$, even at zero temperature. Q1, Chapter 12 gives this uncertainty relation. In a white dwarf the electrons are packed so closely that this motion, not the heat, sets their pressure. It is called *degeneracy pressure*, from an old name for the state of such a gas, which R. H. Fowler first applied to white dwarfs in 1926 [@fowler1926].
 
-We can estimate it. Pressure is the flow of momentum through each square metre each second. With $n_\mathrm{e}$ electrons in each cubic metre, the spacing is $d = n_\mathrm{e}^{-1/3}$, so each electron has a momentum $p \approx \hbar n_\mathrm{e}^{1/3}$ and a speed $v = p / m_\mathrm{e}$. The pressure is about $n_\mathrm{e}$ times $p$ times $v$:
+We can estimate it. Pressure is the flow of momentum through each square metre each second. With $n_\mathrm{e}$ electrons in each cubic metre, the spacing is $d = n_\mathrm{e}^{-1/3}$. So each electron has a momentum $p \approx \hbar n_\mathrm{e}^{1/3}$ and a speed $v = p / m_\mathrm{e}$. The pressure is about $n_\mathrm{e}$ times $p$ times $v$:
 $$ P_\mathrm{deg} \approx \frac{\hbar^2 n_\mathrm{e}^{5/3}}{m_\mathrm{e}} . $$ {#eq:die-degeneracy-pressure}
-The light electron mass in the denominator is why electrons, not nuclei, give this pressure. In a white dwarf of carbon and oxygen each nucleus brings one electron for each two nucleons, so $n_\mathrm{e} = \rho / (2 m_\mathrm{p})$. For Sirius B, $n_\mathrm{e} = \qty{8.1e35}{m^{-3}}$ and @eq:die-degeneracy-pressure gives about $\qty{1e23}{Pa}$, the same size as the pressure that the weight needs. Heat is not needed: the crowded electrons hold up the star.
+The light electron mass in the denominator is why electrons, not nuclei, give this pressure. In a white dwarf of carbon and oxygen each nucleus brings one electron for each two nucleons, so $n_\mathrm{e} = \rho / (2 m_\mathrm{p})$. For Sirius B the mean density gives $n_\mathrm{e} = \qty{8.1e35}{m^{-3}}$. The rule for the weight took $\rho \approx M/R^3$, four times the mean density. By the same rule $n_\mathrm{e} \approx \qty{3.4e36}{m^{-3}}$, and @eq:die-degeneracy-pressure gives about $\qty{9e22}{Pa}$, the same size as the pressure that the weight needs. Heat is not needed: the crowded electrons hold up the star.
 
 ## The size of a white dwarf
 
@@ -65,13 +65,13 @@ $$ R \approx \frac{\qty{2.45e16}{m.kg^{1/3}}}{\qty{1.06e10}{kg^{1/3}}} = \qty{2.
 about $\qty{2300}{km}$, a third of the radius of the Earth.
 :::
 
-Procyon B and 40 Eridani B have masses close to this, and their measured radii are 8600 and 9100 kilometres [@bond2015; @bond2017b], about four times the estimate. For a sum that only keeps the powers, this is close. The estimate gets the size right: a star with the mass of the Sun shrinks to the size of a planet. It also gets the rule right, that more mass means a smaller star. @fig:die-wd-mass-radius tests that rule against the white dwarfs whose masses and radii are both measured.
+Procyon B and 40 Eridani B have masses close to this. Their measured radii are 8600 and 9100 kilometres [@bond2015; @bond2017b], about four times the estimate. For a sum that only keeps the powers, this is close. The estimate gets the size right: a star with the mass of the Sun shrinks to the size of a planet. It also gets the rule right, that more mass means a smaller star. @fig:die-wd-mass-radius tests that rule against the white dwarfs whose masses and radii are both measured.
 
 ::: figure fig:die-wd-mass-radius {fig=a1-09-wd-mass-radius width=1}
 Radius against mass for white dwarfs, with error bars. Sirius B, Procyon B and 40 Eridani B are measured in binaries of visual stars [@bond2017; @bond2015; @bond2017b]; the others eclipse their companions [@parsons2017]. The curve is the full theory of Chandrasekhar for cold carbon and oxygen [@chandrasekhar1935], which uses the exact pressure of the electrons at all speeds. It drops to zero radius at the Chandrasekhar limit, $1.44\,M_\odot$. The dashed curve is @eq:die-wd-radius times 3.8, so that it meets the full curve at 0.6 solar masses, with its power $-1/3$.
 :::
 
-The points follow the curve: the heavier dwarfs are the smaller ones. They sit a little above it, because a real white dwarf is still warm and has a thin outer layer of hydrogen or helium, which the cold theory leaves out.
+The points follow the curve: the heavier dwarfs are the smaller ones. They sit a little above it. A real white dwarf is still warm and has a thin outer layer of hydrogen or helium, which the cold theory leaves out.
 
 ## The Chandrasekhar limit
 
@@ -103,9 +103,9 @@ With no fusion and no shrinking, a white dwarf has only its stored heat. In the 
 Take the white dwarf of the model as half carbon and half oxygen by mass, all at $\qty{6.4e7}{K}$. Find its store of heat, and how long the store would last at the luminosity of Sirius B, $0.0245\,L_\odot$.
 
 A nucleus of carbon has 12 nucleons and one of oxygen 16, so the mean nucleus has $1 / (0.5/12 + 0.5/16) = 13.7$ nucleons. The number of nuclei is
-$$ N = \frac{M}{13.7\, m_\mathrm{u}} = \frac{0.54 \times \qty{1.988e30}{kg}}{13.7 \times \qty{1.661e-27}{kg}} = \num{4.7e55} . $$
+$$ N = \frac{M}{13.7\, m_\mathrm{u}} = \frac{0.54 \times \qty{1.988e30}{kg}}{13.7 \times \qty{1.661e-27}{kg}} = 4.7 \times 10^{55} . $$
 Each nucleus holds $\tfrac{3}{2} k_\mathrm{B} T$ of heat, so the store is
-$$ E = \tfrac{3}{2} N k_\mathrm{B} T = 1.5 \times \num{4.7e55} \times \qty{1.381e-23}{J/K} \times \qty{6.4e7}{K} = \qty{6.3e40}{J} . $$
+$$ E = \tfrac{3}{2} N k_\mathrm{B} T = 1.5 \times 4.7 \times 10^{55} \times \qty{1.381e-23}{J/K} \times \qty{6.4e7}{K} = \qty{6.3e40}{J} . $$
 At $0.0245 \times \qty{3.828e26}{W} = \qty{9.4e24}{W}$ it lasts $\qty{6.3e40}{J} / \qty{9.4e24}{W} = \qty{6.7e15}{s}$, or 210 million years.
 :::
 

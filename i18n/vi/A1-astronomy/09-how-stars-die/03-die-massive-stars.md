@@ -1,7 +1,7 @@
 ---
 title: Sao có khối lượng lớn
 source: content/A1-astronomy/09-how-stars-die/03-die-massive-stars.md
-source_hash: 89c51607
+source_hash: 93a4b254
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -22,12 +22,12 @@ Sao có khối lượng lớn khởi đầu giống Mặt Trời. Nó đốt hi�
 
 | Giai đoạn | Sản phẩm chính | $T_\mathrm{c}$ (K) | $\rho_\mathrm{c}$ (kg/m³) | Thời gian |
 | --- | --- | --- | --- | --- |
-| hiđrô | heli | $\num{3.53e7}$ | $\num{5.81e3}$ | 11,1 triệu năm |
-| heli | cacbon, ôxi | $\num{1.78e8}$ | $\num{1.39e6}$ | 1,97 triệu năm |
-| cacbon | neon, magie | $\num{8.34e8}$ | $\num{2.39e8}$ | 2030 năm |
-| neon | ôxi, magie | $\num{1.63e9}$ | $\num{7.24e9}$ | 0,73 năm |
-| ôxi | silic, lưu huỳnh | $\num{1.94e9}$ | $\num{6.66e9}$ | 2,6 năm |
-| silic | sắt, niken | $\num{3.34e9}$ | $\num{4.26e10}$ | 18 ngày |
+| hiđrô | heli | $3.53 \times 10^{7}$ | $5.81 \times 10^{3}$ | 11,1 triệu năm |
+| heli | cacbon, ôxi | $1.78 \times 10^{8}$ | $1.39 \times 10^{6}$ | 1,97 triệu năm |
+| cacbon | neon, magie | $8.34 \times 10^{8}$ | $2.39 \times 10^{8}$ | 2030 năm |
+| neon | ôxi, magie | $1.63 \times 10^{9}$ | $7.24 \times 10^{9}$ | 0,73 năm |
+| ôxi | silic, lưu huỳnh | $1.94 \times 10^{9}$ | $6.66 \times 10^{9}$ | 2,6 năm |
+| silic | sắt, niken | $3.34 \times 10^{9}$ | $4.26 \times 10^{10}$ | 18 ngày |
 
 : Các giai đoạn cháy của ngôi sao 15 khối lượng Mặt Trời, theo mô hình trong Bảng I của @woosley2002: sản phẩm chính, nhiệt độ và khối lượng riêng ở tâm, và thời gian của giai đoạn. {#tbl:die-stages}
 
@@ -44,12 +44,12 @@ Có ba điều làm mỗi giai đoạn ngắn đi. Thứ nhất là nhiên liệ
 ::: example ex:die-fuel-energy (Năng lượng của hiđrô và của heli)
 Khi hiđrô nhiệt hạch thành heli, 0,7 phần trăm khối lượng biến thành năng lượng (@eq:str-mass-defect). Khi ba hạt nhân heli nhiệt hạch thành một hạt nhân cacbon, khối lượng giảm từ $3 \times \qty{4.0026}{u} = \qty{12.0078}{u}$ xuống $\qty{12.0000}{u}$. Tìm phần khối lượng biến thành năng lượng, và năng lượng từ $\qty{1}{kg}$ mỗi loại nhiên liệu.
 
-Với heli, phần đó là $\qty{0.0078}{u} / \qty{12.0078}{u} = \num{6.5e-4}$. Một kilôgam heli cho $\num{6.5e-4} \times \qty{1}{kg} \times c^2 = \qty{5.8e13}{J}$. Một kilôgam hiđrô cho $0.0071 \times \qty{1}{kg} \times c^2 = \qty{6.4e14}{J}$, gấp mười một lần. Mỗi bước sau, từ cacbon đến silic, cho ít cỡ heli hoặc ít hơn.
+Với heli, phần đó là $\qty{0.0078}{u} / \qty{12.0078}{u} = 6.5 \times 10^{-4}$. Một kilôgam heli cho $6.5 \times 10^{-4} \times \qty{1}{kg} \times c^2 = \qty{5.8e13}{J}$. Một kilôgam hiđrô cho $0.0071 \times \qty{1}{kg} \times c^2 = \qty{6.4e14}{J}$, gấp mười một lần. Mỗi bước sau, từ cacbon đến silic, cho ít cỡ heli hoặc ít hơn.
 :::
 
-Thứ hai là công suất. Ngôi sao sáng dần lên khi già đi: trong mô hình nó có độ trưng $\num{28000}\,L_\odot$ khi đốt hiđrô, $\num{41000}\,L_\odot$ khi đốt heli và khoảng $\num{85000}\,L_\odot$ sau đó [@woosley2002]. Thứ ba, từ lúc cacbon cháy trở đi, là neutrino. Lõi nóng đến mức nó tạo ra các cặp neutrino, chúng rời ngôi sao ngay lập tức và mang năng lượng đi. Sự mất mát này tăng gần theo lũy thừa bậc chín của nhiệt độ, và nó thúc mỗi giai đoạn sau nhanh hơn [@woosley2002].
+Thứ hai là công suất. Ngôi sao sáng dần lên khi già đi: trong mô hình nó có độ trưng $28\,000\,L_\odot$ khi đốt hiđrô, $41\,000\,L_\odot$ khi đốt heli và khoảng $85\,000\,L_\odot$ sau đó [@woosley2002]. Thứ ba, từ lúc cacbon cháy trở đi, là neutrino. Lõi nóng đến mức nó tạo ra các cặp neutrino, chúng rời ngôi sao ngay lập tức và mang năng lượng đi. Sự mất mát này tăng gần theo lũy thừa bậc chín của nhiệt độ, và nó thúc mỗi giai đoạn sau nhanh hơn [@woosley2002].
 
-Mọi việc này xảy ra trong lõi, còn các lớp ngoài hầu như không hay biết. Trong mô hình, độ trưng giữ gần $\num{85000}\,L_\odot$ và bán kính gần $800\,R_\odot$ từ đầu đến cuối giai đoạn cháy cacbon [@woosley2002]. Vì vậy nhìn từ bên ngoài, không ai biết được Betelgeuse còn một trăm nghìn năm hay một tuần. Đợt mờ đi năm 2020 cho ta biết về bụi của nó, chứ không về lõi.
+Mọi việc này xảy ra trong lõi, còn các lớp ngoài hầu như không hay biết. Trong mô hình, độ trưng giữ gần $85\,000\,L_\odot$ và bán kính gần $800\,R_\odot$ từ đầu đến cuối giai đoạn cháy cacbon [@woosley2002]. Vì vậy nhìn từ bên ngoài, không ai biết được Betelgeuse còn một trăm nghìn năm hay một tuần. Đợt mờ đi năm 2020 cho ta biết về bụi của nó, chứ không về lõi.
 
 ## Củ hành
 

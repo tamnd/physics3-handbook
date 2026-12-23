@@ -1,7 +1,7 @@
 ---
 title: Các ngôi sao chết như thế nào
 source: content/A1-astronomy/09-how-stars-die/index.md
-source_hash: 107459cc
+source_hash: cee06735
 translator: agent:m1ch08
 reviewed_by: ""
 ---

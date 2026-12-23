@@ -17,7 +17,7 @@ A star with the mass of the Sun, 25 times as large and 200 times as bright, is a
 ::: lab lab:die-red-giants (Red giants with the eye) {kind=home kit=phone}
 *What you need.* A clear night, your eyes, and a sky map, on paper or in a phone app.
 
-*What to do.* Find the four red giants and red supergiants of the table and compare the colour of each with a white or blue star nearby. Look at both with your eyes, not through a camera, which changes colours.
+*What to do.* Find the four red giants and red supergiants of the table. Compare the colour of each with a white or blue star nearby. Look at both with your eyes, not through a camera, which changes colours.
 
 | Star | Months, in the evening | Constellation | Compare with |
 | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ The track of a star of one solar mass on the HR diagram, in the MIST model [@cho
 
 ## Helium burns
 
-The core of helium keeps shrinking and heating. At the top of the red giant branch it holds 0.47 solar masses, and its centre reaches about $\qty{1e8}{K}$. Then helium fuses. Three nuclei of helium 4 join to make one of carbon 12, through an unstable nucleus of beryllium 8 that breaks apart again in about $\qty{1e-16}{s}$ [@kondev2021], @fig:die-triple-alpha.
+The core of helium keeps shrinking and heating. At the top of the red giant branch it holds 0.47 solar masses, and its centre reaches about $\qty{1e8}{K}$. Then helium fuses. Three nuclei of helium 4 join to make one of carbon 12, @fig:die-triple-alpha. On the way they pass through beryllium 8, an unstable nucleus that breaks apart again in about $\qty{1e-16}{s}$ [@kondev2021].
 
 ::: figure fig:die-triple-alpha {fig=a1-09-triple-alpha width=0.9}
 The triple alpha process. Two nuclei of helium 4 join into beryllium 8, which breaks apart again almost at once. In the hot, dense core a third helium nucleus sometimes strikes it first, and carbon 12 forms. Some carbon takes up a fourth helium nucleus and becomes oxygen 16.
@@ -91,7 +91,7 @@ $$ a = \frac{M_\odot}{M} \times \qty{1}{au} . $$
 At the top of the red giant branch $a = \qty{1}{au} / 0.954 = \qty{1.05}{au}$. The Sun then has $173\,R_\odot$, which is $\qty{0.80}{au}$, since $\qty{1}{au} = 215\,R_\odot$. The Earth stays outside, by a quarter of an astronomical unit. On the asymptotic giant branch $a = \qty{1}{au} / 0.738 = \qty{1.36}{au}$, but the Sun reaches $352\,R_\odot = \qty{1.64}{au}$. By this rule the Earth is swallowed then.
 :::
 
-This rule leaves out the tides. The swollen Sun raises a tide on the side that faces the Earth, and the tide pulls the Earth back and slows it. Schröder and Smith followed both effects in their own model of the Sun and found that the Earth is probably swallowed already near the top of the red giant branch [@schroder2008]. The answer depends on how fast the Sun loses mass, which is not well known, so the fate of the Earth is still open. Venus and Mercury will be swallowed in any case. The next section follows what is left of the Sun.
+This rule leaves out the tides. The swollen Sun raises a tide on the side that faces the Earth, and the tide pulls the Earth back and slows it. Schröder and Smith followed both effects in their own model of the Sun. They found that the Earth is probably swallowed near the top of the red giant branch [@schroder2008]. The answer depends on how fast the Sun loses mass, which is not well known, so the fate of the Earth is still open. Venus and Mercury will be swallowed in any case. The next section follows what is left of the Sun.
 
 ::: check chk:die-giants
 1. Why does the core of a star shrink when its hydrogen runs out, although it no longer makes energy?

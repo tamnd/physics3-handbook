@@ -712,52 +712,52 @@
     en: supernova
   forms:
     en: [supernovae]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/04-die-supernovae
   prerequisites: []
 - id: core-collapse-supernova
   term:
     en: core-collapse supernova
   forms:
     en: [core-collapse supernovae]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/04-die-supernovae
   prerequisites: [supernova]
 - id: type-ia-supernova
   term:
     en: type Ia supernova
   forms:
     en: [type Ia supernovae]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/04-die-supernovae
   prerequisites: [supernova, white-dwarf, chandrasekhar-limit]
 - id: neutron-star
   term:
     en: neutron star
   forms:
     en: [neutron stars]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/05-die-neutron-stars
   prerequisites: [core-collapse-supernova]
 - id: pulsar
   term:
     en: pulsar
   forms:
     en: [pulsars]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/05-die-neutron-stars
   prerequisites: [neutron-star]
 - id: black-hole
   term:
     en: black hole
   forms:
     en: [black holes]
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/06-die-black-holes
   prerequisites: [escape-speed, speed-of-light]
 - id: schwarzschild-radius
   term:
     en: Schwarzschild radius
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/06-die-black-holes
   prerequisites: [black-hole]
 - id: stellar-nucleosynthesis
   term:
     en: stellar nucleosynthesis
-  home: A1/09-how-stars-die
+  home: A1/09-how-stars-die/04-die-supernovae
   prerequisites: [nuclear-fusion, supernova]
 - id: milky-way
   term:

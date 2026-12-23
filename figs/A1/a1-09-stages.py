@@ -24,10 +24,10 @@ NAMES = {"H": "hydrogen", "He": "helium", "C": "carbon", "Ne": "neon", "O": "oxy
 X0, X1 = math.log10(DAY / 4), 7.0       # log10 of the years at the ends of the axis
 W = 6.4
 
-ALT = ("Bars on a log axis of time from a quarter of a day to ten million years, two bars for each of six fuels, for stars of "
-       "15 and 25 solar masses. Hydrogen lasts about 11 and 7 million years, helium 2 and 0.8 million years, carbon "
-       "2000 and 500 years, neon about 0.7 and 0.9 years, oxygen 2.6 and 0.4 years, and silicon 18 days and less "
-       "than one day.")
+ALT = ("Bars on a log axis of time from a quarter of a day to ten million years, two bars for each of six fuels, for "
+       "stars of 15 and 25 solar masses. Hydrogen lasts about 11 and 7 million years, helium 2 and 0.8 million years, "
+       "carbon 2000 and 500 years, neon about 0.7 and 0.9 years, oxygen 2.6 and 0.4 years, and silicon 18 days "
+       "and less than one day.")
 
 
 def x(t: float) -> float:

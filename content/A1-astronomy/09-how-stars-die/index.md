@@ -10,7 +10,7 @@ On 4 July 1054, astronomers of the Song court in China saw a new star near the h
 
 Stars do not live for ever. Chapter 7 showed that the Sun burns its hydrogen for about ten billion years, and Chapter 8 that heavier stars burn theirs far faster. The question of this chapter is: what is left when a star runs out of fuel? The answer depends on the mass of the star. A star like the Sun ends as a hot ball the size of the Earth. A heavier star ends in an explosion, and leaves a ball the size of a city, or something stranger still.
 
-We begin with the Sun. @sec:die-giants follows a star of one solar mass after its core runs out of hydrogen, as it swells into a red giant and burns helium. @sec:die-white-dwarfs looks at what is left, a white dwarf, and asks what holds it up when fusion has stopped; the answer sets a largest mass for such a star. @sec:die-massive-stars follows the stars above that mass, through fuel after fuel to a core of iron. The later sections follow the collapse of that core, the explosion and what it leaves: neutron stars, pulsars and black holes. A lab measures the slowing of the Crab pulsar.
+We begin with the Sun. @sec:die-giants follows a star of one solar mass after its core runs out of hydrogen, as it swells into a red giant and burns helium. @sec:die-white-dwarfs looks at what is left, a white dwarf, and asks what holds it up when fusion has stopped. The answer sets a largest mass for such a star. @sec:die-massive-stars follows the stars above that mass, through fuel after fuel to a core of iron. The later sections follow the collapse of that core, the explosion and what it leaves: neutron stars, pulsars and black holes. A lab measures the slowing of the Crab pulsar.
 
 ## Goals
 
@@ -26,7 +26,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-This chapter uses the luminosity of a star from its radius and temperature, the lifetime of the Sun, the rough pressure at the centre of a star, and the rest energy. It also uses the escape speed of M1 and the HR diagram of Chapter 8. Try the questions. If an answer is wrong, read again the place named after the question.
+This chapter uses the luminosity of a star from its radius and temperature and the lifetime of the Sun. It also uses the rough pressure at the centre of a star and the rest energy. It also uses the escape speed of M1 and the HR diagram of Chapter 8. Try the questions. If an answer is wrong, read again the place named after the question.
 
 ::: check chk:die-ready
 1. A star has twice the radius of the Sun and the same surface temperature. How many times as luminous is it? (@eq:str-luminosity-radius)
@@ -39,7 +39,7 @@ This chapter uses the luminosity of a star from its radius and temperature, the 
 
 ## Predict
 
-Before you read on, make a guess. @fig:die-predict shows three stars on the main sequence, of 1, 15 and 25 solar masses. Each will burn its fuel and die. For each, guess what is left: nothing at all, a ball the size of the Earth, a ball the size of a city, or something that sends out no light. Does a heavier star always leave a heavier remnant? Write down your guesses. The chapter answers them one by one.
+Before you read on, make a guess. @fig:die-predict shows three stars on the main sequence, of 1, 15 and 25 solar masses. Each will burn its fuel and die. For each, guess what is left. Choose from nothing at all, a ball the size of the Earth, a ball the size of a city, or something that sends out no light. Does a heavier star always leave a heavier remnant? Write down your guesses. The chapter answers them one by one.
 
 ::: figure fig:die-predict {fig=a1-09-predict width=0.8}
 Three stars on the main sequence, of 1, 15 and 25 solar masses, drawn with their radii to scale. What will each leave when it dies?
