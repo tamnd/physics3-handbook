@@ -1,4 +1,4 @@
 # The labels of figs/B1/b1-09-harmonics.py in Vietnamese.
 'slope 110 Hz': 'hệ số góc 110 Hz'
 ? 'A graph of the frequency in hertz, from 0 to 900, against the number of the mode, from 0 to 8. Eight dots at the modes 1 to 8 lie on a straight line through the origin, from 110 Hz at mode 1 to 880 Hz at mode 8. The line is labelled with its slope, 110 Hz.'
-: 'Một đồ thị của tần số tính bằng hec, từ 0 tới 900, theo số thứ tự của mode, từ 0 tới 8. Tám chấm ở các mode 1 tới 8 nằm trên một đường thẳng qua gốc, từ 110 Hz ở mode 1 tới 880 Hz ở mode 8. Đường thẳng có nhãn là hệ số góc của nó, 110 Hz.'
+: 'Một đồ thị của tần số tính bằng héc, từ 0 tới 900, theo số thứ tự của mode, từ 0 tới 8. Tám chấm ở các mode 1 tới 8 nằm trên một đường thẳng qua gốc, từ 110 Hz ở mode 1 tới 880 Hz ở mode 8. Đường thẳng có nhãn là hệ số góc của nó, 110 Hz.'
