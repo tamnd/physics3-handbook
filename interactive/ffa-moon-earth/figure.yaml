@@ -1,0 +1,90 @@
+# S14, chapter 4, fig:ffa-moon-earth (sec:ffa-air). The same drop from rest on the Earth (g = 9.81 m/s^2) and on the
+# Moon (g_M = 1.62 m/s^2, the NASA Moon Fact Sheet), side by side on the same scales. The reader sets the height of
+# the drop and the time t since the release. In each panel the graph of the height against the time, with a dot
+# every 0.1 s up to the time t, and beside it the ball at its height above the ground. The start values, 1.13 m and
+# 1.20 s, are the still figs/S14/s14-04-moon-earth.py, after both balls have landed: 0.480 s and 1.18 s.
+inputs:
+  - key: h
+    label:
+      en: "Height of the drop, <var>h</var> (m)"
+      vi: "Độ cao thả rơi, <var>h</var> (m)"
+    min: 0.1
+    max: 3
+    step: 0.01
+    start: 1.13
+  - key: t
+    label:
+      en: "Time since the release, <var>t</var> (s)"
+      vi: "Thời gian từ lúc thả, <var>t</var> (s)"
+    min: 0
+    max: 2
+    step: 0.01
+    start: 1.2
+readout:
+  - key: tE
+    label:
+      en: "Fall time on the Earth"
+      vi: "Thời gian rơi trên Trái Đất"
+    unit: "s"
+    digits: 3
+  - key: tM
+    label:
+      en: "Fall time on the Moon"
+      vi: "Thời gian rơi trên Mặt Trăng"
+    unit: "s"
+    digits: 3
+  - key: ratio
+    label:
+      en: "Ratio of the times"
+      vi: "Tỉ số hai thời gian"
+    unit: ""
+    digits: 2
+  - key: yE
+    label:
+      en: "Height on the Earth at the time <var>t</var>"
+      vi: "Độ cao trên Trái Đất tại thời điểm <var>t</var>"
+    unit: "m"
+    digits: 2
+  - key: yM
+    label:
+      en: "Height on the Moon at the time <var>t</var>"
+      vi: "Độ cao trên Mặt Trăng tại thời điểm <var>t</var>"
+    unit: "m"
+    digits: 2
+say:
+  start:
+    en: "Both balls start from rest at the same height. The acceleration on the Earth is about six times that on the Moon."
+    vi: "Cả hai quả bóng bắt đầu từ trạng thái đứng yên ở cùng một độ cao. Gia tốc trên Trái Đất lớn gấp khoảng sáu lần trên Mặt Trăng."
+  both:
+    en: "Both balls are falling. The ball on the Earth has fallen {fE} m, and the ball on the Moon only {fM} m, about one sixth as far."
+    vi: "Cả hai quả bóng đang rơi. Quả trên Trái Đất đã rơi {fE} m, còn quả trên Mặt Trăng chỉ rơi {fM} m, khoảng một phần sáu."
+  earth:
+    en: "The ball on the Earth landed after {tE} s. The ball on the Moon is still falling, and it lands after {tM} s."
+    vi: "Quả bóng trên Trái Đất đã chạm đất sau {tE} s. Quả trên Mặt Trăng vẫn đang rơi, và nó chạm đất sau {tM} s."
+  landed:
+    en: "Both balls have landed. The fall on the Moon takes {ratio} times as long, the square root of 9.81/1.62, not six times."
+    vi: "Cả hai quả bóng đã chạm đất. Trên Mặt Trăng lần rơi kéo dài gấp {ratio} lần, bằng căn bậc hai của 9,81/1,62, không phải sáu lần."
+# The values, from python3 with the same steps as the model: the fall time sqrt(2 h/g), the height h - (1/2) g t^2
+# until the ball lands and 0 after, and the distance fallen h minus the height. The ratio of the times is
+# sqrt(9.81/1.62) = 2.46 for every height.
+checks:
+  # the start values: the still, 0.480 s on the Earth and 1.18 s on the Moon
+  - in: {}
+    out: {tE: 0.479976214157517, tM: 1.181127312526072, ratio: 2.4608038433722332, yE: 0, yM: 0, say: landed}
+  - in: {t: 0}
+    out: {yE: 1.13, yM: 1.13, say: start}
+  - in: {t: 0.3}
+    out: {yE: 0.68855, yM: 1.0571, fE: 0.44145, fM: 0.0729, say: both}
+  - in: {t: 0.48}
+    out: {yE: 0, yM: 0.943376, say: earth}
+  - in: {t: 0.8}
+    out: {yE: 0, yM: 0.6116, say: earth}
+  # chk:ffa-air, question 3: 2.0 m on the Moon takes 1.57 s
+  - in: {h: 2, t: 1.5}
+    out: {tE: 0.638550856814101, tM: 1.5713484026367723, yE: 0, yM: 0.1775, say: earth}
+  - in: {h: 2, t: 1.6}
+    out: {yE: 0, yM: 0, say: landed}
+  - in: {h: 3, t: 2}
+    out: {tE: 0.7820618870057751, tM: 1.9245008972987525, ratio: 2.4608038433722332, say: landed}
+  - in: {h: 0.1, t: 0.1}
+    out: {tE: 0.14278431229270644, tM: 0.35136418446315326, yE: 0.05095, yM: 0.0919, say: both}
