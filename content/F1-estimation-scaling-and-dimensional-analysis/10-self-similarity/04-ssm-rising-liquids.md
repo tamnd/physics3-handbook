@@ -28,7 +28,7 @@ For 1 cm, $t = h^{2}/\qty{9.0e-3}{m^2/s} = \qty{1.1e-2}{s}$. For 4 cm, $t$ grows
 
 ## Gravity stops the rise
 
-As the column grows, its weight $w h$ per unit area of the tube comes near the pull $\Delta p$. Here $w = \rho g$ is the weight per unit volume of the water. The pressure that drives the flow is then $\Delta p - w h$, and the column stops where the two are equal. That is at the height of Jurin,
+As the column grows, its weight $w h$ per unit area of the tube comes near the pull $\Delta p$. Here $w$ is the weight per unit volume of the water, its density times the acceleration of free fall. The pressure that drives the flow is then $\Delta p - w h$, and the column stops where the two are equal. That is at the height of Jurin,
 $$ h_\text{J} = \frac{2 \gamma_\mathrm{s} \cos\theta}{w r_\text{t}} . $$ {#eq:ssm-jurin}
 With the weight, the problem has a length of its own, $h_\text{J}$, and a time of its own, the time to cover a good part of it. So the rise is self-similar only while $h$ is much smaller than $h_\text{J}$. The time scale is
 $$ \tau_\text{J} = \frac{8 \mu h_\text{J}}{w r_\text{t}^{2}} , $$ {#eq:ssm-tau-jurin}
