@@ -6,7 +6,7 @@ No single method measures every distance. Radar reaches across the Solar System,
 
 ## Why the ladder must reach far
 
-The velocity of a galaxy is its share of the expansion plus its own motion. The own motions are a few hundred kilometres per second, and the fits of @sec:hub-hubble-law give each galaxy a spread of $\qty{300}{km/s}$. At $\qty{10}{Mpc}$ the expansion gives about $\qty{730}{km/s}$, so the own motion can reach 41 percent of it. At $\qty{100}{Mpc}$ it is 4 percent, and at $\qty{300}{Mpc}$ 1.4 percent. A good value of $H_0$ needs distances of hundreds of megaparsecs. Parallaxes fail long before that, and so do Cepheids.
+The velocity of a galaxy is its share of the expansion plus its peculiar velocity. The peculiar velocities are a few hundred kilometres per second, and the fits of @sec:hub-hubble-law give each galaxy a spread of $\qty{300}{km/s}$. At $\qty{10}{Mpc}$ the expansion gives about $\qty{730}{km/s}$, so the peculiar velocity can reach 41 percent of it. At $\qty{100}{Mpc}$ it is 4 percent, and at $\qty{300}{Mpc}$ 1.4 percent. A good value of $H_0$ needs distances of hundreds of megaparsecs. Parallaxes fail long before that, and so do Cepheids.
 
 ## The rungs
 

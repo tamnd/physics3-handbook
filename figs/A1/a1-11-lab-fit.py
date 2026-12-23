@@ -3,7 +3,7 @@ of SDSS against the supernova distance of Cosmicflows-4 (tully2023) for the 11 g
 sdss-galaxies, with the output residuals-lab.csv and fits.csv of the sim hubblefit. (a) The velocities with the
 errors of the distances, and the weighted fit through the origin, v = 69.68 d (error 1.24). (b) The residuals
 v - 69.68 d, with bars of 69.68 times the error of the distance. The band is the spread of 300 km/s that the fit
-allows for the own motions of the galaxies.
+allows for the peculiar velocities of the galaxies.
 
 The program checks the numbers of the text: 11 galaxies from 44.9 to 240.2 Mpc, the weighted slope and its error,
 chi^2 = 6.9 for 10 degrees of freedom, the plain fit 70.21 (error 0.93), the Hubble time 14.0 billion years, the

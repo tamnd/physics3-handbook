@@ -58,7 +58,7 @@ Hubble's distances against those of today, in the data set `cf4-hubble`. (a) The
 
 Two errors made the distances short. In @sec:hub-cepheids, the zero point of the Cepheids was more than a magnitude too faint. And many of the "brightest stars" of Hubble's farther nebulae are knots of glowing gas, which outshine the brightest stars by about 1.8 magnitudes. In 1958 Allan Sandage put the two errors together at about 4.1 magnitudes [@sandage1958, p. 513]. That is a factor of $10^{4.1/5} = 6.6$ in distance, close to the median factor of 7.3.
 
-Panel (b) puts Hubble's own velocities against the modern distances. The fit through the origin gives $\qty{51.1}{km/(s Mpc)} \pm \qty{4.0}{km/(s Mpc)}$, and with the motion of the Sun $K = \qty{53}{km/(s Mpc)} \pm \qty{5}{km/(s Mpc)}$. Hubble's slope was too large by a factor near 8, because his distances were too short by that factor. The points scatter by $\qty{183}{km/s}$ about the line. Within $\qty{18}{Mpc}$ the expansion gives at most about $\qty{1300}{km/s}$, so the own motions of the galaxies are a large part of each velocity. Hubble saw the law in data that barely showed it.
+Panel (b) puts Hubble's own velocities against the modern distances. The fit through the origin gives $\qty{51.1}{km/(s Mpc)} \pm \qty{4.0}{km/(s Mpc)}$, and with the motion of the Sun $K = \qty{53}{km/(s Mpc)} \pm \qty{5}{km/(s Mpc)}$. Hubble's slope was too large by a factor near 8, because his distances were too short by that factor. The points scatter by $\qty{183}{km/s}$ about the line. Within $\qty{18}{Mpc}$ the expansion gives at most about $\qty{1300}{km/s}$, so the peculiar velocities of the galaxies are a large part of each velocity. Hubble saw the law in data that barely showed it.
 
 ## The modern law
 
@@ -69,12 +69,12 @@ The Hubble law today: the velocity $v = c z$ against the distance for 988 galaxi
 :::
 
 ::: law law:hub-hubble-law (The Hubble law) {evidence=lab:hub-sdss lean="none: a measured law"}
-Galaxies beyond the Local Group move away from us with a velocity in proportion to their distance. Each galaxy also has its own motion of a few hundred kilometres per second, so the law holds on average. The constant of proportion is the **Hubble constant** $H_0$.
+Galaxies beyond the Local Group move away from us with a velocity in proportion to their distance. Each galaxy also moves through space with a *peculiar velocity* of its own. That motion is a few hundred kilometres per second, so the law holds on average. The constant of proportion is the **Hubble constant** $H_0$.
 :::
 
 In symbols the **Hubble law** reads
 $$ v = H_0\, d , $$ {#eq:hub-hubble-law}
-where $v$ is the velocity of recession and $d$ the distance. The weighted fit of @fig:hub-modern-law gives $H_0 = \qty{73.39}{km/(s Mpc)} \pm \qty{0.17}{km/(s Mpc)}$. It gives each galaxy an extra spread of $\qty{300}{km/s}$ for its own motion, and the plain fit gives 72.88. The 771 galaxies within $\qty{200}{Mpc}$ give 73.83. The subscript 0 says that this is the value today: Chapter 12 shows that the rate of expansion changes with time.
+where $v$ is the velocity of recession and $d$ the distance. The weighted fit of @fig:hub-modern-law gives $H_0 = \qty{73.39}{km/(s Mpc)} \pm \qty{0.17}{km/(s Mpc)}$. It gives each galaxy an extra spread of $\qty{300}{km/s}$ for its peculiar velocity, and the plain fit gives 72.88. The 771 galaxies within $\qty{200}{Mpc}$ give 73.83. The subscript 0 says that this is the value today: Chapter 12 shows that the rate of expansion changes with time.
 
 The error of 0.17 is tiny, and it is not the real uncertainty. Every distance of Cosmicflows-4 rests on one zero point, from Cepheids and the tip of the red giant branch. That zero point is uncertain by about 4 percent, and it moves every distance, and so $H_0$, together. Cosmicflows-4 itself gives $H_0 = \qty{74.6}{km/(s Mpc)} \pm \qty{0.8}{km/(s Mpc)}$, with a possible systematic error of about 3 [@tully2023]. @sec:hub-distance-ladder follows the zero point down the ladder.
 
@@ -87,7 +87,7 @@ By @eq:hub-hubble-law,
 $$ v = \qty{70}{km/(s Mpc)} \times \qty{100}{Mpc} = \qty{7000}{km/s} . $$
 Then $z = v/c = 7000/299\,792 = 0.0233$, and by @eq:spc-redshift the line appears at
 $$ \lambda = (1 + z)\,\lambda_0 = 1.0233 \times \qty{656.28}{nm} = \qty{671.6}{nm} . $$
-The line moves further into the red. An own motion of $\qty{300}{km/s}$ is 4 percent of $\qty{7000}{km/s}$, so the distance from the velocity is good to about 4 percent.
+The line moves further into the red. A peculiar velocity of $\qty{300}{km/s}$ is 4 percent of $\qty{7000}{km/s}$, so the distance from the velocity is good to about 4 percent.
 :::
 
 ::: example ex:hub-halpha (A distance from H-alpha)
@@ -127,7 +127,7 @@ $$ \vec v_i - \vec v_B = H_0\, (\vec r_i - \vec r_B) . $$
 This is the Hubble law again, with the same $H_0$. Every galaxy sees all others move away, and none of them is the centre. The raisins themselves do not grow; only the dough between them does. In the same way, galaxies and the stars in them are held together by gravity, and do not expand.
 
 ::: simulation sim:hub-hubblefit (Fitting the Hubble law) {sim=hubblefit}
-The program `sims/A1/hubblefit` fits $v = H d$ through the origin, by @eq:hub-slope and by a weighted fit. The weights hold the error of the velocity, a spread of $\qty{300}{km/s}$ for the own motions and the error of the distance. It fits four sets: Hubble's 24 objects, the same with modern distances, 988 supernova galaxies and the 11 galaxies of @sec:hub-sdss-lab. The data sets are `hubble1929`, `cf4-hubble` and `sdss-galaxies`. It repeats Hubble's fit @eq:hub-solar-fit with the motion of the Sun. Its tests check the Hubble time and the slope of points made by hand. Synthetic galaxies made with $H = 70$ give 70 back within the error, and over 300 such sets the errors have the right size. Every slope of this section comes from its output. With `-in` it fits a table of your own.
+The program `sims/A1/hubblefit` fits $v = H d$ through the origin, by @eq:hub-slope and by a weighted fit. The weights hold the error of the velocity, a spread of $\qty{300}{km/s}$ for the peculiar velocities and the error of the distance. It fits four sets: Hubble's 24 objects, the same with modern distances, 988 supernova galaxies and the 11 galaxies of @sec:hub-sdss-lab. The data sets are `hubble1929`, `cf4-hubble` and `sdss-galaxies`. It repeats Hubble's fit @eq:hub-solar-fit with the motion of the Sun. Its tests check the Hubble time and the slope of points made by hand. Synthetic galaxies made with $H = 70$ give 70 back within the error, and over 300 such sets the errors have the right size. Every slope of this section comes from its output. With `-in` it fits a table of your own.
 :::
 
 ::: check chk:hub-hubble-law

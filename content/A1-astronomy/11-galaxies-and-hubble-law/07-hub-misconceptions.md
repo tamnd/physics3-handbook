@@ -5,7 +5,7 @@ title: Misconceptions about galaxies and the Hubble law
 The Hubble law is one short formula, and it invites some wrong pictures. Each box below names one, says why it fails and points to the section that settles it.
 
 ::: misconception mis:hub-flight (The galaxies fly through space away from us)
-"The galaxies rush away through space, like the pieces of a bomb." The galaxies do move through space, but only at a few hundred kilometres per second, @law:hub-hubble-law. The lab allows each one an own motion of $\qty{300}{km/s}$, and the scatter fits that, @sec:hub-sdss-lab. The large velocities of the law grow with the distance and belong to a different thing. The distances between the groups of galaxies grow, while the galaxies themselves stay the same size, @sec:hub-hubble-law. Chapter 12 explains this growth as the expansion of space.
+"The galaxies rush away through space, like the pieces of a bomb." The galaxies do move through space, but only at a few hundred kilometres per second, @law:hub-hubble-law. The lab allows each one a peculiar velocity of $\qty{300}{km/s}$, and the scatter fits that, @sec:hub-sdss-lab. The large velocities of the law grow with the distance and belong to a different thing. The distances between the groups of galaxies grow, while the galaxies themselves stay the same size, @sec:hub-hubble-law. Chapter 12 explains this growth as the expansion of space.
 :::
 
 ::: misconception mis:hub-centre (The Hubble law puts the Milky Way at the centre)

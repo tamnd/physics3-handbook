@@ -10,7 +10,7 @@ The data set `sdss-galaxies` joins two catalogues. From Cosmicflows-4 it takes t
 
 A rule chose the galaxies before any fit. The spectrum must be that of a galaxy that forms stars, so that H-alpha is bright. The error of the distance modulus must be at most 0.15 mag. The rule then cuts the range from 40 to $\qty{260}{Mpc}$ into bins of $\qty{20}{Mpc}$ and keeps in each bin the galaxy with the smallest error. Of 66 candidates, 11 remain, from 44.9 to $\qty{240.2}{Mpc}$. The rule never looks at the velocities, so it cannot pick the galaxies that fit a line well.
 
-Why start at $\qty{40}{Mpc}$? Each galaxy has an own motion of a few hundred kilometres per second on top of the expansion. At $\qty{40}{Mpc}$ the expansion gives about $\qty{2800}{km/s}$, and an own motion of $\qty{300}{km/s}$ is 11 percent of that. At $\qty{240}{Mpc}$ it is 2 percent. Nearer galaxies would add scatter and little else.
+Why start at $\qty{40}{Mpc}$? Each galaxy has a peculiar velocity of a few hundred kilometres per second on top of the expansion. At $\qty{40}{Mpc}$ the expansion gives about $\qty{2800}{km/s}$, and a peculiar velocity of $\qty{300}{km/s}$ is 11 percent of that. At $\qty{240}{Mpc}$ it is 2 percent. Nearer galaxies would add scatter and little else.
 
 The redshifts of SDSS are heliocentric: they are measured from the Sun. The velocities of @fig:hub-modern-law are measured against the cosmic microwave background instead. The two differ by the motion of the Sun, a few hundred kilometres per second, which Hubble fitted in @eq:hub-solar-fit. In this lab that motion is one more part of the scatter.
 
@@ -36,13 +36,13 @@ SDSS gives $z = 0.02203$, or $\qty{6604}{km/s}$, from many lines at once. One pi
 
 ## Weights for the fit
 
-Each point has an error on both axes. The distance modulus has an error of 0.10 to 0.13 mag, so by @eq:hub-error-sum each distance is uncertain by 4.6 to 6.0 percent. The velocity from SDSS is good to a few kilometres per second, but the own motion adds about $\qty{300}{km/s}$. A weighted fit gives the galaxy $i$ the variance
+Each point has an error on both axes. The distance modulus has an error of 0.10 to 0.13 mag, so by @eq:hub-error-sum each distance is uncertain by 4.6 to 6.0 percent. The velocity from SDSS is good to a few kilometres per second, but the peculiar velocity adds about $\qty{300}{km/s}$. A weighted fit gives the galaxy $i$ the variance
 $$ \sigma_i^2 = \sigma_{v,i}^2 + \sigma_\mathrm{p}^2 + H^2 \sigma_{d,i}^2 , $$ {#eq:hub-lab-variance}
-where $\sigma_{v,i}$ is the error of the velocity, $\sigma_\mathrm{p} = \qty{300}{km/s}$ the spread of the own motions and $\sigma_{d,i}$ the error of the distance. The last term carries the error of the distance into velocity along the line. The slope and its error are
+where $\sigma_{v,i}$ is the error of the velocity, $\sigma_\mathrm{p} = \qty{300}{km/s}$ the spread of the peculiar velocities and $\sigma_{d,i}$ the error of the distance. The last term carries the error of the distance into velocity along the line. The slope and its error are
 $$ H = \frac{\sum_i d_i v_i/\sigma_i^2}{\sum_i d_i^2/\sigma_i^2} , \qquad \sigma_H = \frac{1}{\sqrt{\sum_i d_i^2/\sigma_i^2}} . $$ {#eq:hub-weighted-slope}
 Since $\sigma_i$ holds $H$, the fit repeats until $H$ stops changing. With all $\sigma_i$ equal, it becomes the plain fit of @eq:hub-slope.
 
-For NGC 4332, at $\qty{44.9}{Mpc}$, the term $H \sigma_d$ is $\qty{146}{km/s}$, less than the own motion. For the farthest galaxy, at $\qty{240.2}{Mpc}$, it is $\qty{773}{km/s}$. Near galaxies are limited by their own motion, far ones by the error of the distance.
+For NGC 4332, at $\qty{44.9}{Mpc}$, the term $H \sigma_d$ is $\qty{146}{km/s}$, less than the peculiar velocity of $\qty{300}{km/s}$. For the farthest galaxy, at $\qty{240.2}{Mpc}$, it is $\qty{773}{km/s}$. Near galaxies are limited by their peculiar velocities, far ones by the error of the distance.
 
 How do you know whether the errors are right? Add up the squares of the residuals, each over its variance:
 $$ \chi^2 = \sum_i \frac{(v_i - H d_i)^2}{\sigma_i^2} . $$ {#eq:hub-chi2}
@@ -62,12 +62,12 @@ If the errors are right, each term is about 1 on average. With $n$ points and on
 @fig:hub-lab-fit shows the points and the residuals. The rms residual is $\qty{487}{km/s}$, and the residuals run from $\qty{-729}{km/s}$ to $\qty{+1004}{km/s}$. The largest, $\qty{+1004}{km/s}$, belongs to PGC 4401478 at $\qty{225.2}{Mpc}$. Its distance has the largest error of the sample, $\qty{13.5}{Mpc}$, worth $\qty{941}{km/s}$, so it lies about one standard deviation from the line. NGC 4332, at $\qty{44.9}{Mpc}$, moves $\qty{364}{km/s}$ slower than the line. That is the largest residual for its velocity, 12 percent, as the cut at $\qty{40}{Mpc}$ expects.
 
 ::: figure fig:hub-lab-fit {fig=a1-11-lab-fit width=1}
-The Hubble law from the 11 galaxies of the lab, in the data set `sdss-galaxies` [@tully2023; @almeida2023]. (a) The velocity $v = c z$ from the heliocentric redshift of SDSS, against the supernova distance of Cosmicflows-4 with its error. The line is the weighted fit $v = \qty{69.68}{km/(s Mpc)}\, d$. (b) The residuals $v - H d$. Each bar is $H \sigma_d$, the error of the distance carried into velocity. The band marks $\pm\qty{300}{km/s}$, the spread of the own motions. NGC 4332 is the nearest galaxy.
+The Hubble law from the 11 galaxies of the lab, in the data set `sdss-galaxies` [@tully2023; @almeida2023]. (a) The velocity $v = c z$ from the heliocentric redshift of SDSS, against the supernova distance of Cosmicflows-4 with its error. The line is the weighted fit $v = \qty{69.68}{km/(s Mpc)}\, d$. (b) The residuals $v - H d$. Each bar is $H \sigma_d$, the error of the distance carried into velocity. The band marks $\pm\qty{300}{km/s}$, the spread of the peculiar velocities. NGC 4332 is the nearest galaxy.
 :::
 
 *Comparison.* The fit of all 988 supernova galaxies in @sec:hub-hubble-law gives $\qty{73.39}{km/(s Mpc)} \pm \qty{0.17}{km/(s Mpc)}$. The lab is lower by 3.7, three times its own error. Both use the same distances, so the zero point of Cosmicflows-4 cannot cause the gap. Two things differ: the velocities of the lab are measured from the Sun, and those of the 988 against the cosmic background. The lab also has only 11 galaxies, chosen for small errors of the distance and not at random. A gap of three errors seldom arises by chance, and this lab cannot tell which cause is larger.
 
 Cosmicflows-4 itself gives $H_0 = \qty{74.6}{km/(s Mpc)} \pm \qty{0.8}{km/(s Mpc)}$ from its scatter, with a possible systematic error of about 3 [@tully2023]. The lab carries that systematic error too, since its distances rest on the same zero point. A shift of the zero point by 0.1 mag would move the lab's value by nearly 5 percent, by @eq:hub-zero-point. So the lab cannot decide between the 67.4 of Planck and the 73.04 of SH0ES in @sec:hub-distance-ladder.
 
-*What the method cannot do.* The lab measures no distance: every distance comes from Cosmicflows-4 and its zero point, through the rungs of @fig:hub-ladder. Eleven galaxies give an error of 1.8 percent, but the zero point is worth about 4 percent. The velocity $c z$ is the plain velocity only at small $z$. At $z = 0.057$, the largest of the sample, the first correction of @sec:hub-hubble-law is about 4 percent (Chapter 12). The own motions and the motion of the Sun limit each galaxy to a few hundred kilometres per second.
+*What the method cannot do.* The lab measures no distance: every distance comes from Cosmicflows-4 and its zero point, through the rungs of @fig:hub-ladder. Eleven galaxies give an error of 1.8 percent, but the zero point is worth about 4 percent. The velocity $c z$ is the plain velocity only at small $z$. At $z = 0.057$, the largest of the sample, the first correction of @sec:hub-hubble-law is about 4 percent (Chapter 12). The peculiar velocities and the motion of the Sun limit each galaxy to a few hundred kilometres per second.
 :::
