@@ -22,6 +22,18 @@ title: Solutions
 3. Fifteen classes give 15 terms. The total and the mean both come from the table, so $15 - 2 = 13$ degrees of freedom are left.
 :::
 
+::: answer chk:dcy-chains
+1. Equal activities mean $\lambda_1 N_1 = \lambda_2 N_2$. The decay constants differ, so the numbers differ in the inverse ratio: the member with the shorter life is the rarer one.
+2. The radium is made again from its parent thorium-230, whose half-life of $75\,400$ years keeps its activity nearly constant. So the radium activity grows as $1 - e^{-\lambda t}$ with the radium half-life of 1600 years. After a thousand years it is back to $1 - 2^{-1000/1600} = 35$ percent of its old value.
+3. $A$ falls from 232 to 208, by 24, so there are $24/4 = 6$ alpha decays. These lower $Z$ by 12, but $Z$ falls only from 90 to 82, by 8. So there are 4 beta decays.
+:::
+
+::: answer chk:dcy-energy
+1. The parent atom has $Z$ electrons and the daughter atom $Z + 1$. The emitted electron makes up the difference, so the atomic masses on the two sides hold the same number of electrons. Only the small binding energies of the electrons are left out.
+2. On the line, $\log_{10}(t_{1/2}/\mathrm{s}) = -54.459 + 142.005/\sqrt{Q_\alpha/\mathrm{MeV}}$. It gives 9.05 at $\qty{5}{MeV}$ and $-4.25$ at $\qty{8}{MeV}$. The emitter with $\qty{8}{MeV}$ has the shorter half-life, by a factor of about $10^{13}$. The line holds for polonium, so for other elements this is a rough guide.
+3. Two bodies with a total momentum of zero can share a fixed energy in one way only. So each alpha particle gets the same energy. An electron with a spread of energies means that a third body takes the rest in each decay.
+:::
+
 ## Problems
 
 ::: answer exr:dcy-equations
@@ -146,4 +158,53 @@ In the same way the terms with $k = 0$ and $k = 1$ drop out of $\langle k(k - 1)
 
 ::: solution exr:dcy-count-time
 (a) A relative uncertainty of 1 percent needs $1/\sqrt{N} = 0.01$, so $N = 10\,000$ counts. At 5 counts per second this takes $\qty{2000}{s}$, about 33 minutes. (b) Count for a time $T$ with the source and for $T$ without it. The counts are $10T$ and $5T$ for $T$ in seconds, the net count is $5T$, and its variance is $10T + 5T = 15T$. The relative uncertainty is $\sqrt{15T}/(5T) = 0.01$, so $T = 15/(5 \times 0.01)^2 = \qty{6000}{s}$. The background triples the time for each count, and with the two counts the work takes six times as long.
+:::
+
+::: answer exr:dcy-tmax
+$t_{\max} = \ln(\lambda_2/\lambda_1)/(\lambda_2 - \lambda_1)$, and there $\lambda_1 N_1 = \lambda_2 N_2$.
+:::
+
+::: solution exr:dcy-tmax
+The amount of daughter is largest where $\mathrm{d}N_2/\mathrm{d}t = 0$. By @eq:dcy-bateman this needs $-\lambda_1 e^{-\lambda_1 t} + \lambda_2 e^{-\lambda_2 t} = 0$, or $e^{(\lambda_2 - \lambda_1)t} = \lambda_2/\lambda_1$. Taking the logarithm gives @eq:dcy-tmax. At this moment the second equation of @eq:dcy-chain-rates reads $0 = \lambda_1 N_1 - \lambda_2 N_2$. So $A_1 = A_2$, whatever the two decay constants are. In @fig:dcy-chain-ratios (b) and (c) the two curves cross at $t_{\max}$.
+:::
+
+::: answer exr:dcy-actinium-series
+7 alpha decays and 4 beta-minus decays.
+:::
+
+::: solution exr:dcy-actinium-series
+$A$ falls from 235 to 207, by 28, and only alpha decays change $A$. So there are $28/4 = 7$ alpha decays. They lower $Z$ by 14, from 92 to 78. The chain ends at $Z = 82$, so 4 beta-minus decays raise $Z$ by 4.
+:::
+
+::: answer exr:dcy-basement
+$7.15 \times 10^{9}$ atoms, with a mass of $\qty{2.6e-12}{g}$.
+:::
+
+::: solution exr:dcy-basement
+The whole basement has the activity $A = \qty{300}{Bq/m^3} \times \qty{50}{m^3} = \qty{15000}{Bq}$. The decay constant is $\lambda = 0.693147/(3.8215 \times \qty{86400}{s}) = \qty{2.0993e-6}{s^{-1}}$. So $N = A/\lambda = 7.15 \times 10^{9}$ atoms. Their mass is $N \times \qty{222.02}{g/mol}/(\qty{6.02214e23}{mol^{-1}}) = \qty{2.6e-12}{g}$, a few picograms. A sensitive balance could never find this radon, but a counter finds it with ease.
+:::
+
+::: answer exr:dcy-radium-alpha
+$Q_\alpha = \qty{4870.7}{keV}$ and $K_\alpha = \qty{4784.4}{keV}$.
+:::
+
+::: solution exr:dcy-radium-alpha
+By @eq:dcy-q-alpha, $Q_\alpha = 23667.6 - 16372.0 - 2424.9 = \qty{4870.7}{keV}$. The alpha particle takes the share $M_{\mathrm{Rn}}/(M_{\mathrm{Rn}} + M_{\mathrm{He}}) = 222.0176/226.0202$ of it, so $K_\alpha = \qty{4784.4}{keV}$. The radon atom recoils with the remaining $\qty{86.3}{keV}$.
+:::
+
+::: answer exr:dcy-c14-q
+$\qty{156.5}{keV}$.
+:::
+
+::: solution exr:dcy-c14-q
+By @eq:dcy-q-beta, $Q_{\beta^-} = \qty{3019.89}{keV} - \qty{2863.42}{keV} = \qty{156.47}{keV}$. The nitrogen nucleus is heavy and takes almost no energy, so the end point of the electron spectrum equals the Q value, $\qty{156.5}{keV}$.
+:::
+
+::: answer exr:dcy-potassium-branches
+1. $\qty{1310.9}{keV}$ to calcium-40 and $\qty{1504.4}{keV}$ to argon-40. 2. Yes, with at most $\qty{482.4}{keV}$.
+:::
+
+::: solution exr:dcy-potassium-branches
+1. For the beta-minus branch, @eq:dcy-q-beta gives $Q = -33535.5 + 34846.4 = \qty{1310.9}{keV}$. For electron capture the atom of potassium-40 turns into an atom of argon-40, and the electron numbers on both sides agree. So $Q = -33535.5 + 35039.9 = \qty{1504.4}{keV}$.
+2. In positron decay the nucleus loses one charge, so the daughter atom must shed one electron of its $Z$ electrons. That electron and the created positron both come out of the mass difference. The atomic masses must therefore differ by more than $2m_ec^2$, and the largest kinetic energy of the positron is $\qty{1504.4}{keV} - \qty{1022.0}{keV} = \qty{482.4}{keV}$. Potassium-40 can emit positrons, and NUBASE2020 lists this branch together with electron capture in 10.72 percent of its decays [@kondev2021].
 :::

@@ -102,7 +102,7 @@ Rutherford cho một dòng không khí chậm thổi qua thori oxit vào một b
 Rutherford viết rằng dòng điện giảm còn một nửa sau khoảng một phút.
 :::
 
-Nếu @eq:dcy-activity đúng thì $\ln I = \ln I_0 - \lambda t$, một đường thẳng. Phép khớp bình phương tối thiểu $\ln I$ theo $t$ coi mọi số đo có cùng độ bất định tương đối. Phép khớp cho hệ số góc $-\lambda = \qty{-0.01145}{s^{-1}}$ với độ bất định chuẩn $\qty{0.00042}{s^{-1}}$, tính từ độ tản mát của tám điểm quanh đường thẳng, @fig:dcy-thoron-fit. Độ tản mát quanh đường thẳng là 0,14 theo $\ln I$, tức 14 phần trăm theo $I$. Con số này lớn hơn nhiều so với sai số làm tròn trong bảng, nên nó đến từ phép đo. Bộ dữ liệu `rutherford1900-thoron` chứa bảng này.
+Nếu @eq:dcy-activity đúng thì $\ln I = \ln I_0 - \lambda t$, một đường thẳng. Phép khớp bình phương tối thiểu $\ln I$ theo $t$ coi mọi số đo có cùng độ bất định tương đối. Phép khớp cho hệ số góc $-\lambda = \qty{-0.01145}{s^{-1}}$ với độ bất định chuẩn $\qty{0.00042}{s^{-1}}$, tính từ độ tản mạn của tám điểm quanh đường thẳng, @fig:dcy-thoron-fit. Độ tản mạn quanh đường thẳng là 0,14 theo $\ln I$, tức 14 phần trăm theo $I$. Con số này lớn hơn nhiều so với sai số làm tròn trong bảng, nên nó đến từ phép đo. Bộ dữ liệu `rutherford1900-thoron` chứa bảng này.
 
 ::: example ex:dcy-thoron-half (Chu kì bán rã của thoron từ số liệu năm 1900)
 Tìm chu kì bán rã và độ bất định của nó từ $\lambda = \qty{0.011446}{s^{-1}}$ với $u(\lambda) = \qty{0.000422}{s^{-1}}$.
@@ -114,7 +114,7 @@ Theo @eq:dcy-half-life, $t_{1/2} = 0{,}693147/\qty{0.011446}{s^{-1}} = \qty{60.5
 Các số đo thoron năm 1900 của Rutherford [@rutherford1900]. (a) Dòng điện trên trục lôgarit, cùng đường khớp, $t_{1/2} = \qty{60.6}{s}$, và đường ứng với chu kì bán rã ngày nay, $\qty{55.6}{s}$ [@kondev2021]. (b) Phần dư của $\ln I$ so với đường khớp.
 :::
 
-Các điểm nằm sát một đường thẳng trong khi dòng điện thay đổi 55 lần, nên trong giới hạn độ tản mát, sự phân rã đúng là theo hàm mũ. Chu kì bán rã ngày nay của radon 220 là $\qty{55.6(1)}{s}$ [@kondev2021]. Giá trị của Rutherford dài hơn $\qty{5.0}{s}$, bằng 2,2 lần độ bất định chuẩn của nó. Vậy giá trị ấy hơi dài, nhưng không vượt quá nhiều so với mức mà sự ngẫu nhiên cho phép. Cũng có thể có một nguyên nhân nằm ở thiết bị. Khí phóng xạ để lại trên thành buồng một lớp cặn phóng xạ, và lớp cặn này tự nó phân rã trong vài giờ. Dòng điện gần như không đổi của lớp cặn sẽ nâng các số đo cuối lên, ở đó dòng điện của chất khí đã nhỏ. Quả thật phần dư cuối cùng là lớn nhất, và @exr:dcy-thoron-offset kiểm tra ý tưởng này.
+Các điểm nằm sát một đường thẳng trong khi dòng điện thay đổi 55 lần, nên trong giới hạn độ tản mạn, sự phân rã đúng là theo hàm mũ. Chu kì bán rã ngày nay của radon 220 là $\qty{55.6(1)}{s}$ [@kondev2021]. Giá trị của Rutherford dài hơn $\qty{5.0}{s}$, bằng 2,2 lần độ bất định chuẩn của nó. Vậy giá trị ấy hơi dài, nhưng không vượt quá nhiều so với mức mà sự ngẫu nhiên cho phép. Cũng có thể có một nguyên nhân nằm ở thiết bị. Khí phóng xạ để lại trên thành buồng một lớp cặn phóng xạ, và lớp cặn này tự nó phân rã trong vài giờ. Dòng điện gần như không đổi của lớp cặn sẽ nâng các số đo cuối lên, ở đó dòng điện của chất khí đã nhỏ. Quả thật phần dư cuối cùng là lớn nhất, và @exr:dcy-thoron-offset kiểm tra ý tưởng này.
 
 ::: check chk:dcy-decay-law
 1. Một mẫu có chu kì bán rã $\qty{10}{min}$. Sau $\qty{30}{min}$ còn lại bao nhiêu phần của mẫu, và thời gian sống trung bình của nó là bao nhiêu?

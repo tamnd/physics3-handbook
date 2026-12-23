@@ -4747,6 +4747,71 @@
   dim: T
   unit: s
   home: Q1/07-radioactivity
+- symbol: '\lambda_1'
+  name: decay constant of the parent
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: '\lambda_2'
+  name: decay constant of the daughter
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: N_1
+  name: number of nuclei of the parent
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: N_2
+  name: number of nuclei of the daughter
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: A_1
+  name: activity of the parent
+  dim: T^-1
+  unit: Bq
+  home: Q1/07-radioactivity
+- symbol: A_2
+  name: activity of the daughter
+  dim: T^-1
+  unit: Bq
+  home: Q1/07-radioactivity
+- symbol: 't_{\max}'
+  name: time at which the daughter has the most nuclei
+  dim: T
+  unit: s
+  home: Q1/07-radioactivity
+- symbol: 'Q'
+  name: Q value of a decay
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'Q_\alpha'
+  name: Q value of an alpha decay
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'Q_{\beta^-}'
+  name: Q value of a beta-minus decay
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'M'
+  name: mass of a neutral atom
+  dim: M
+  unit: kg
+  home: Q1/07-radioactivity
+- symbol: '\Delta'
+  name: mass excess of an atom
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'K_\alpha'
+  name: kinetic energy of the alpha particle
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
 
 # T1 Thermal Physics
 - symbol: T

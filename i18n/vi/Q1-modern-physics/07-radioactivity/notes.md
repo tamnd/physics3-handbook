@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/07-radioactivity/notes.md
-source_hash: "b2c9ae35"
+source_hash: "31662647"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,8 @@ Năm 1902 và 1903, ở Đại học McGill tại Montreal, Rutherford và Frede
 
 Ở Manchester, năm 1908, Rutherford và Geiger đếm từng hạt alpha một và đo điện tích của chúng [@rutherford1908]. Cùng năm đó, Rutherford nhận giải Nobel hoá học cho công trình về sự phân rã của các nguyên tố. Năm 1909, cùng với Royds, ông chứng tỏ hạt alpha trở thành heli [@rutherford1909]. Năm 1910, Rutherford và Geiger kiểm tra tính ngẫu nhiên của các phân rã, và Harry Bateman đưa ra định luật Poisson trong một ghi chú kèm theo bài báo của họ [@rutherford1910]. Năm 1928, Geiger và Walther Müller chế tạo ống đếm phát ra tiếng lách cách.
 
+Bateman giải xong các chuỗi phân rã năm 1910 [@bateman1910], cũng là năm ông viết ghi chú về định luật Poisson. Năm 1928, Gamow giải thích quy tắc Geiger và Nuttall bằng hiệu ứng đường hầm [@gamow1928]. Ronald Gurney và Edward Condon cũng tìm ra cách giải thích ấy cùng lúc. Frederick Reines được trao chung giải Nobel vật lí năm 1995 nhờ việc phát hiện neutrino. Clyde Cowan đã mất từ năm 1974.
+
 ## Ứng dụng ngày nay
 
 Thiết bị báo khói chứa một nguồn americi 241. Tia alpha của nguồn làm không khí trong một buồng nhỏ dẫn điện, còn khói làm giảm dòng điện. Các nguồn coban 60 chữa khối u bằng tia gamma, và bệnh viện cho bệnh nhân dùng iot 131 để điều trị tuyến giáp. Bác sĩ lập kế hoạch cho từng liều bằng @eq:dcy-decay-law, vì độ phóng xạ giảm dần trong lúc nguồn nằm chờ trong kho.
@@ -23,6 +25,10 @@ Thiết bị báo khói chứa một nguồn americi 241. Tia alpha của nguồ
 Mọi số đếm của máy dò đều mang sai số nêu ở @sec:dcy-poisson. Một lần chụp xạ hình trong y học hạt nhân, một phép kiểm tra radon trong nhà ở và một phép đo nguồn yếu đều báo cáo kết quả dạng $N \pm \sqrt{N}$. Thời gian đếm được suy ra từ độ bất định mà bạn cần, như trong @exr:dcy-count-time.
 
 Chu kì bán rã của các hạt nhân được tập hợp trong bảng đánh giá NUBASE2020 [@kondev2021]. Tệp số liệu của bảng cho chu kì bán rã đo được của hơn 2800 hạt nhân ở trạng thái cơ bản. Các giá trị này trải từ ngắn hơn một micrô giây rất nhiều đến dài hơn tuổi của Vũ trụ rất nhiều.
+
+Bệnh viện dùng cân bằng nhất thời hằng ngày. Một máy chiết chứa molipđen 99, chu kì bán rã khoảng 66 giờ, trên một cột nhỏ. Hạt nhân con là tecnexi 99m, chu kì khoảng 6 giờ, được rửa ra mỗi sáng để chụp xương và tim. Theo @eq:dcy-tmax, lượng tecnexi lại đạt mức lớn nhất sau khoảng 23 giờ.
+
+Ở nhiều nước, radon là nguyên nhân thứ hai gây ung thư phổi, sau thuốc lá [@who2009]. Để đo radon trong nhà, người ta đặt một máy dò nhỏ trong phòng vài ngày hoặc vài tháng. Máy cho biết độ phóng xạ trung bình của radon trong mỗi mét khối không khí.
 
 ## Sách khác
 
@@ -36,7 +42,9 @@ Krane trình bày định luật phóng xạ, độ phóng xạ và ba loại ph
 - Rutherford khớp một đường thẳng với $\ln I$, và chúng ta cũng vậy. Phép lấy lôgarit làm gì với độ tản mạn của các số đọc?
 - Heli của Royds đến từ bên trong một thành thuỷ tinh. Thí nghiệm đã loại trừ heli lọt vào từ không khí như thế nào?
 - Giá trị $\chi^2$ bằng 12,96 với 10 bậc tự do không chứng minh chắc chắn rằng các phân rã là ngẫu nhiên. Nếu $\chi^2$ bằng 40 thì kết quả ấy có thể cho Rutherford biết điều gì?
+- Radon là khí hiếm. Vì sao điều đó khiến radon, chứ không phải radi, là mắt xích nguy hiểm của họ urani?
+- Ellis và Wooster đo nhiệt, không đo electron. Vì sao nhiệt lượng kế là dụng cụ đúng để tìm xem năng lượng của phân rã beta đi đâu?
 
 ## Đi tiếp đến đâu
 
-Phần này của chương đã gọi tên ba loại tia, thiết lập định luật phóng xạ và kiểm tra tính ngẫu nhiên của từng phân rã riêng lẻ. Các mục tiếp theo lần theo các hạt nhân con của một phân rã dọc xuống chuỗi phân rã, và tìm năng lượng của mỗi phân rã từ các khối lượng trong AME2020. Sau đó các mục ấy dùng định luật phóng xạ làm đồng hồ. Chương 8 đặt các electron lên những quỹ đạo quanh hạt nhân. Các tập sau xem phân rã alpha là một hiệu ứng đường hầm, và phân rã beta là một tác dụng của tương tác yếu.
+Chương này đã gọi tên ba loại tia, thiết lập định luật phóng xạ và kiểm tra tính ngẫu nhiên của từng phân rã riêng lẻ. Sau đó chương lần theo các hạt nhân con của một phân rã dọc xuống chuỗi phân rã, và tìm năng lượng của mỗi phân rã từ các khối lượng trong AME2020. Các mục tiếp theo dùng định luật phóng xạ làm đồng hồ. Chương 8 đặt các electron lên những quỹ đạo quanh hạt nhân. Các tập sau xem phân rã alpha là một hiệu ứng đường hầm, và phân rã beta là một tác dụng của tương tác yếu.

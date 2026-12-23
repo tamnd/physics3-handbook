@@ -33,7 +33,8 @@ def rgb1910(c):
            xticklabels=["0", "2", "4", "6", "8", r"\ge 11"], over=(0.2, 0.25))
     for k, t in enumerate(CHI_TERMS):
         bar(c, g, k, 0.6, t, color="series1")
-    c.text(g(0.0, 6.4), rf"$\chi^2 = {CHI2:.2f}$, 10 degrees of freedom", pos="right")
+    c.text(g(0.0, 6.6), rf"$\chi^2 = {CHI2:.2f}$", pos="right")
+    c.text(g(0.0, 5.6), "10 degrees of freedom", pos="right")
     c.text(g(11.7, 8) + (-0.05, 0.1), "(a)", pos="below left")
     h = ph.Frame(c, (0.4, 4.6), (3.5, 4.2), box=(5.6, 0, 8.0, 2.8))
     h.axes("", r"\mathrm{mean\ count}", xticks=[1, 2, 3, 4], yticks=[3.5, 3.6, 3.7, 3.8, 3.9, 4.0, 4.1, 4.2],

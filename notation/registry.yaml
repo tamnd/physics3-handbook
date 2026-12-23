@@ -66,6 +66,9 @@ symbols:
       # F4 chapter 5, The Laplace transform
       - scope: F4/05-laplace
         meaning: 'the quality factor $\omega_0/2\alpha$ of an RLC circuit'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the Q value of a decay'
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -1525,6 +1528,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the molar mass
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the mass of a neutral atom'
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -2503,6 +2509,9 @@ symbols:
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the width of a bin'
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the mass excess, $(M - A\,\mathrm{u})c^2$'
   - latex: 'A'
     meaning: the amplitude
     concept: amplitude
@@ -4932,10 +4941,18 @@ symbols:
     macro: 'A_1'
     meaning: the size of the first peak of the roll rate
     volume: B1
+    local:
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the activity of the parent'
   - latex: 'A_2'
     macro: 'A_2'
     meaning: the size of the second peak of the roll rate
     volume: B1
+    local:
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the activity of the daughter'
   # B1 Physics of Everyday Things, chapter 6
   - latex: 'c_p'
     macro: 'c_p'
@@ -5403,6 +5420,40 @@ symbols:
   - latex: 'E_k'
     macro: 'E_k'
     meaning: 'the expected number of intervals in the class $k$'
+    volume: Q1
+  - latex: '\lambda_1'
+    macro: '\lambda_1'
+    meaning: 'the decay constant of the parent'
+    volume: Q1
+  - latex: '\lambda_2'
+    macro: '\lambda_2'
+    meaning: 'the decay constant of the daughter'
+    volume: Q1
+  - latex: 'N_1'
+    macro: 'N_1'
+    meaning: 'the number of nuclei of the parent'
+    volume: Q1
+  - latex: 'N_2'
+    macro: 'N_2'
+    meaning: 'the number of nuclei of the daughter'
+    volume: Q1
+  - latex: 't_{\max}'
+    macro: 't_{\max}'
+    meaning: 'the time at which the daughter has the most nuclei'
+    volume: Q1
+  - latex: 'Q_\alpha'
+    macro: 'Q_\alpha'
+    meaning: 'the Q value of an alpha decay'
+    concept: q-value
+    volume: Q1
+  - latex: 'Q_{\beta^-}'
+    macro: 'Q_{\beta^-}'
+    meaning: 'the Q value of a beta-minus decay'
+    concept: q-value
+    volume: Q1
+  - latex: 'K_\alpha'
+    macro: 'K_\alpha'
+    meaning: 'the kinetic energy of the alpha particle'
     volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
