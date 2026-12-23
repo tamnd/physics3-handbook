@@ -25,7 +25,7 @@ Mục 1 phân loại các tia thành alpha, beta và gamma theo điện tích v�
 - Khớp số liệu thoron năm 1900 của Rutherford với một hàm mũ, kèm theo độ bất định của chu kì bán rã.
 - Suy ra định luật Poisson cho số đếm trong những khoảng thời gian bằng nhau. Kiểm tra định luật bằng phép kiểm định $\chi^2$ trên các số đếm của Rutherford, Geiger và Bateman.
 - Giải bài toán chuỗi gồm một hạt nhân mẹ và một hạt nhân con, và giải thích cân bằng thế kỉ.
-- Tính năng lượng của phân rã từ các khối lượng, và định tuổi mẫu vật bằng cacbon 14 và bằng phương pháp kali-agon.
+- Tính năng lượng của phân rã từ các khối lượng, và định tuổi mẫu vật bằng cacbon 14 và bằng phương pháp kali-argon.
 
 ## Kiến thức cần có
 

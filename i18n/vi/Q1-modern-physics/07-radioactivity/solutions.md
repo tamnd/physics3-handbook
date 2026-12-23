@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/07-radioactivity/solutions.md
-source_hash: "9f5946df"
+source_hash: "69226ae7"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,6 +24,18 @@ reviewed_by: ""
 1. Độ bất định chuẩn là $\sqrt{400} = 20$, tức 5 phần trăm. Muốn đạt 1 phần trăm thì cần $1/\sqrt{N} = 0{,}01$, nên $N = 10\,000$ số đếm.
 2. Giới hạn này giữ $\mu = np$ cố định trong khi $p \to 0$. Khi đó $1 - p \to 1$, và $np(1 - p) \to np = \mu$.
 3. Mười lăm lớp cho 15 số hạng. Tổng số và giá trị trung bình đều lấy từ bảng, nên còn lại $15 - 2 = 13$ bậc tự do.
+:::
+
+::: answer chk:dcy-chains
+1. Độ phóng xạ bằng nhau nghĩa là $\lambda_1 N_1 = \lambda_2 N_2$. Các hằng số phóng xạ khác nhau, nên các số hạt nhân khác nhau theo tỉ lệ nghịch: thành viên có thời gian sống ngắn hơn là thành viên hiếm hơn.
+2. Radi được tạo lại từ hạt nhân mẹ thori 230, có chu kì bán rã $75\,400$ năm nên độ phóng xạ hầu như không đổi. Vì vậy độ phóng xạ của radi tăng theo $1 - e^{-\lambda t}$ với chu kì bán rã của radi là 1600 năm. Sau một nghìn năm, nó trở lại $1 - 2^{-1000/1600} = 35$ phần trăm giá trị cũ.
+3. $A$ giảm từ 232 xuống 208, tức giảm 24, nên có $24/4 = 6$ phân rã alpha. Các phân rã này làm $Z$ giảm 12, nhưng $Z$ chỉ giảm từ 90 xuống 82, tức giảm 8. Vậy có 4 phân rã beta.
+:::
+
+::: answer chk:dcy-energy
+1. Nguyên tử mẹ có $Z$ electron, còn nguyên tử con có $Z + 1$ electron. Electron phát ra bù vào phần chênh lệch, nên khối lượng nguyên tử ở hai vế ứng với cùng số electron. Chỉ có năng lượng liên kết nhỏ của các electron là bị bỏ qua.
+2. Trên đường thẳng, $\log_{10}(t_{1/2}/\mathrm{s}) = -54{,}459 + 142{,}005/\sqrt{Q_\alpha/\mathrm{MeV}}$. Đường này cho 9,05 ở $\qty{5}{MeV}$ và $-4{,}25$ ở $\qty{8}{MeV}$. Chất phát có $\qty{8}{MeV}$ có chu kì bán rã ngắn hơn, khoảng $10^{13}$ lần. Đường thẳng này lập cho poloni, nên với các nguyên tố khác, kết quả chỉ là ước lượng thô.
+3. Hai vật có tổng động lượng bằng không chỉ chia một năng lượng cố định theo một cách duy nhất. Vì vậy mọi hạt alpha đều nhận cùng một năng lượng. Electron có năng lượng trải rộng nghĩa là ở mỗi phân rã, một vật thứ ba lấy đi phần còn lại.
 :::
 
 ## Bài tập
@@ -150,4 +162,53 @@ Tương tự, các số hạng $k = 0$ và $k = 1$ biến mất khỏi $\langle 
 
 ::: solution exr:dcy-count-time
 (a) Độ bất định tương đối 1 phần trăm cần $1/\sqrt{N} = 0{,}01$, nên $N = 10\,000$ số đếm. Với 5 số đếm mỗi giây, việc này mất $\qty{2000}{s}$, khoảng 33 phút. (b) Đếm trong thời gian $T$ khi có nguồn và trong thời gian $T$ khi không có nguồn. Với $T$ tính bằng giây, các số đếm là $10T$ và $5T$, số đếm thực là $5T$, và phương sai của nó là $10T + 5T = 15T$. Độ bất định tương đối là $\sqrt{15T}/(5T) = 0{,}01$, nên $T = 15/(5 \times 0{,}01)^2 = \qty{6000}{s}$. Phông nền làm thời gian của mỗi lần đếm tăng gấp ba, và vì phải đếm hai lần, toàn bộ công việc kéo dài gấp sáu lần.
+:::
+
+::: answer exr:dcy-tmax
+$t_{\max} = \ln(\lambda_2/\lambda_1)/(\lambda_2 - \lambda_1)$, và tại đó $\lambda_1 N_1 = \lambda_2 N_2$.
+:::
+
+::: solution exr:dcy-tmax
+Lượng hạt nhân con lớn nhất khi $\mathrm{d}N_2/\mathrm{d}t = 0$. Theo @eq:dcy-bateman, điều này đòi hỏi $-\lambda_1 e^{-\lambda_1 t} + \lambda_2 e^{-\lambda_2 t} = 0$, tức $e^{(\lambda_2 - \lambda_1)t} = \lambda_2/\lambda_1$. Lấy lôgarit ta được @eq:dcy-tmax. Tại thời điểm này, phương trình thứ hai của @eq:dcy-chain-rates trở thành $0 = \lambda_1 N_1 - \lambda_2 N_2$. Vậy $A_1 = A_2$, dù hai hằng số phóng xạ là bao nhiêu. Trên @fig:dcy-chain-ratios (b) và (c), hai đường cong cắt nhau tại $t_{\max}$.
+:::
+
+::: answer exr:dcy-actinium-series
+7 phân rã alpha và 4 phân rã beta trừ.
+:::
+
+::: solution exr:dcy-actinium-series
+$A$ giảm từ 235 xuống 207, tức giảm 28, và chỉ phân rã alpha mới làm $A$ thay đổi. Vậy có $28/4 = 7$ phân rã alpha. Các phân rã này làm $Z$ giảm 14, từ 92 xuống 78. Chuỗi kết thúc ở $Z = 82$, nên có 4 phân rã beta trừ làm $Z$ tăng 4.
+:::
+
+::: answer exr:dcy-basement
+$7{,}15 \times 10^{9}$ nguyên tử, với khối lượng $\qty{2.6e-12}{g}$.
+:::
+
+::: solution exr:dcy-basement
+Cả tầng hầm có độ phóng xạ $A = \qty{300}{Bq/m^3} \times \qty{50}{m^3} = \qty{15000}{Bq}$. Hằng số phóng xạ là $\lambda = 0{,}693147/(3{,}8215 \times \qty{86400}{s}) = \qty{2.0993e-6}{s^{-1}}$. Vậy $N = A/\lambda = 7{,}15 \times 10^{9}$ nguyên tử. Khối lượng của chúng là $N \times \qty{222.02}{g/mol}/(\qty{6.02214e23}{mol^{-1}}) = \qty{2.6e-12}{g}$, cỡ vài picogam. Không chiếc cân nhạy nào phát hiện được lượng radon này, nhưng máy đếm thì phát hiện nó dễ dàng.
+:::
+
+::: answer exr:dcy-radium-alpha
+$Q_\alpha = \qty{4870.7}{keV}$ và $K_\alpha = \qty{4784.4}{keV}$.
+:::
+
+::: solution exr:dcy-radium-alpha
+Theo @eq:dcy-q-alpha, $Q_\alpha = 23667{,}6 - 16372{,}0 - 2424{,}9 = \qty{4870.7}{keV}$. Hạt alpha nhận phần $M_{\mathrm{Rn}}/(M_{\mathrm{Rn}} + M_{\mathrm{He}}) = 222{,}0176/226{,}0202$ của năng lượng này, nên $K_\alpha = \qty{4784.4}{keV}$. Nguyên tử radon giật lùi với $\qty{86.3}{keV}$ còn lại.
+:::
+
+::: answer exr:dcy-c14-q
+$\qty{156.5}{keV}$.
+:::
+
+::: solution exr:dcy-c14-q
+Theo @eq:dcy-q-beta, $Q_{\beta^-} = \qty{3019.89}{keV} - \qty{2863.42}{keV} = \qty{156.47}{keV}$. Hạt nhân nitơ nặng nên hầu như không nhận năng lượng, vì vậy điểm cuối của phổ electron bằng năng lượng toả ra Q, $\qty{156.5}{keV}$.
+:::
+
+::: answer exr:dcy-potassium-branches
+1. $\qty{1310.9}{keV}$ khi thành canxi 40 và $\qty{1504.4}{keV}$ khi thành argon 40. 2. Có, với động năng nhiều nhất $\qty{482.4}{keV}$.
+:::
+
+::: solution exr:dcy-potassium-branches
+1. Với nhánh beta trừ, @eq:dcy-q-beta cho $Q = -33535{,}5 + 34846{,}4 = \qty{1310.9}{keV}$. Khi bắt electron, nguyên tử kali 40 biến thành nguyên tử argon 40, và số electron ở hai vế bằng nhau. Vậy $Q = -33535{,}5 + 35039{,}9 = \qty{1504.4}{keV}$.
+2. Trong phân rã pozitron, hạt nhân mất một điện tích, nên nguyên tử con phải bỏ đi một trong $Z$ electron của nó. Cả electron đó và pozitron được tạo ra đều phải trả bằng hiệu khối lượng. Vì vậy các khối lượng nguyên tử phải chênh nhau hơn $2m_ec^2$, và động năng lớn nhất của pozitron là $\qty{1504.4}{keV} - \qty{1022.0}{keV} = \qty{482.4}{keV}$. Kali 40 phát được pozitron, và NUBASE2020 ghi rằng nhánh này cùng với bắt electron chiếm 10,72 phần trăm số phân rã của nó [@kondev2021].
 :::
