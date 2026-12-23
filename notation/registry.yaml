@@ -667,6 +667,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the depth of a bubble under the surface
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the base of a slope, the level distance from its foot to below its top'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -1470,6 +1473,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the rate at which the standard air cools with height
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the length of a slope, along its surface'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1540,6 +1546,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the mass of a neutral atom'
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the total mass of the two bottles of an Atwood machine'
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -3249,6 +3258,9 @@ symbols:
       # S14 chapter 12, Springs, ropes and materials
       - scope: S14/12-springs-and-materials
         meaning: 'the rise of a sloping rope from the lamp to its hook'
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the rise of a slope, the height of its top above its foot'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -5892,6 +5904,9 @@ symbols:
       # F2 chapter 2, Reading an instrument
       - scope: F2/02-reading-an-instrument
         meaning: the constant term of the maximum permissible error of a tape
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the acceleration of an Atwood machine predicted for a light smooth pulley, with no friction'
   - latex: 'l_\mathrm{P}'
     macro: 'l_\mathrm{P}'
     meaning: the Planck length
@@ -6999,3 +7014,36 @@ symbols:
     macro: 'p_2'
     meaning: the pressure of a second point on the saturation curve
     volume: B1
+  # S14 Motion and Newton's Laws, chapter 13
+  - latex: 'm_3'
+    macro: 'm_3'
+    meaning: the third of three masses, the rear cart of a train
+    volume: S14
+  - latex: 'F_{T1}'
+    macro: 'F_{T1}'
+    meaning: the tension in the first of two strings, or at the first end of a string over a pulley with friction
+    volume: S14
+  - latex: 'F_{T2}'
+    macro: 'F_{T2}'
+    meaning: the tension in the second of two strings, or at the second end of a string over a pulley with friction
+    volume: S14
+  - latex: 'F_{g1}'
+    macro: 'F_{g1}'
+    meaning: the weight of the first of two bodies
+    volume: S14
+  - latex: 'F_{g2}'
+    macro: 'F_{g2}'
+    meaning: the weight of the second of two bodies
+    volume: S14
+  - latex: '\Delta m_0'
+    macro: '\Delta m_0'
+    meaning: the extra mass that keeps two bottles over a pulley moving at a steady speed
+    volume: S14
+  - latex: '\Delta a'
+    macro: '\Delta a'
+    meaning: the gap between a predicted and a measured acceleration
+    volume: S14
+  - latex: '\delta a'
+    macro: '\delta a'
+    meaning: the uncertainty of a measured acceleration
+    volume: S14
