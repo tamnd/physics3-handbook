@@ -2,7 +2,7 @@
 title: The Atwood machine
 ---
 
-Drop a ball from a height of one metre, and it hits the floor in less than half a second. That is too fast to time with a pendulum that beats seconds. George Atwood met this problem in 1784. He wrote that over a small height the time of a free fall is too short to observe with care, and that a ball on a slope rolls, which spoils the test [@atwood1784, pages 295 to 297]. His answer was a machine that slows the fall down without changing its kind. This section finds the acceleration of his machine and the tension in its string from the method of @sec:nla-method.
+Drop a ball from a height of one metre, and it hits the floor in less than half a second. That is too fast to time with a pendulum that beats seconds. George Atwood met this problem in 1784. He wrote that over a small height the time of a free fall is too short to observe with care. A ball that rolls down a slope is slower, but its rolling and rubbing spoil the test [@atwood1784, pages 295 to 297]. His answer was a machine that slows the fall down without changing its kind. This section finds the acceleration of his machine and the tension in its string from the method of @sec:nla-method.
 
 ## Two masses over a pulley
 
@@ -12,14 +12,14 @@ An **Atwood machine** is two masses that hang from the two ends of one string ov
 The Atwood machine of @ex:nla-atwood-bottles. (a) Two bottles hang from a light string over a light smooth pulley; the heavier one speeds up downward. (b) The free-body diagram of the lighter bottle, with its axis up. (c) The free-body diagram of the heavier bottle, with its axis down. Compare the pull of the string with the weight in each diagram.
 :::
 
-In the moving version of the figure, you set the two masses: the bottles move, the arrows of the forces change, and the values of $a$ and $F_T$ follow.
+In the moving version of the figure, you set the two masses. The bottles move, the arrows of the forces change, and the values of $a$ and $F_T$ follow.
 
 Follow the method. *The bodies:* the two bottles, because each has its own acceleration. *The diagrams:* each bottle has two forces on it, the pull of the string $F_T$ up and its weight down. *The axes:* the lighter bottle rises, so its axis points up; the heavier bottle falls, so its axis points down. With these axes both bottles have the same positive acceleration $a$.
 
 ## The acceleration and the tension
 
 ::: derivation der:nla-atwood (The acceleration and the tension of an Atwood machine)
-Two bodies of masses $m_1 > 0$ and $m_2 > 0$ hang from the two ends of a light string that does not stretch, and $m_2$ is the heavier one or the two are equal. The string runs over a light smooth pulley, and the air drag is too small to count. Then the tension $F_T$ is the same at both ends, and the two bodies have accelerations of the same size $a$, $m_1$ up and $m_2$ down. Take the axis of $m_1$ up and the axis of $m_2$ down. By @eq:snd-second-law for each body,
+Two bodies of masses $m_1$ and $m_2$ hang from the two ends of a light string that does not stretch. The body $m_2$ is the heavier one, or the two are equal. The string runs over a light smooth pulley, and the air drag is too small to count. Then the tension $F_T$ is the same at both ends. The two bodies have accelerations of the same size $a$, $m_1$ up and $m_2$ down. Take the axis of $m_1$ up and the axis of $m_2$ down. By @eq:snd-second-law for each body,
 $$ F_T - m_1 g = m_1 a , \qquad m_2 g - F_T = m_2 a . $$ {#eq:nla-atwood-pair}
 Add the two equations. The tension drops out, and $m_2 g - m_1 g = (m_1 + m_2)\,a$. Divide by $m_1 + m_2$:
 $$ a = \frac{(m_2 - m_1)\,g}{m_1 + m_2} . $$ {#eq:nla-atwood-a}
@@ -27,7 +27,7 @@ The first equation gives $F_T = m_1 g + m_1 a$. Put in $a$, and write $m_1 g$ ov
 $$ F_T = \frac{m_1 g\,(m_1 + m_2) + m_1 (m_2 - m_1)\,g}{m_1 + m_2} = \frac{2 m_1 m_2\, g}{m_1 + m_2} . $$ {#eq:nla-atwood-t}
 :::
 
-The two results hold only under the conditions of the derivation: a light string that does not stretch, a light smooth pulley, and no air drag. A real pulley has some mass and some friction at its axle, and both make the acceleration smaller. The lab at the end of this chapter measures this gap with two bottles over a broom handle.
+The two results need all the conditions of the derivation: a light string that does not stretch, a light smooth pulley, and no air drag. A real pulley has some mass and some friction at its axle, and both make the acceleration smaller. The lab at the end of this chapter measures this gap with two bottles over a broom handle.
 
 @eq:nla-atwood-a reads like the second law for the whole system. The net pull on the system is the difference of the two weights, $(m_2 - m_1)g$. The mass that this pull must speed up is the whole mass, $m_1 + m_2$, because both bottles move. Atwood used the same two words: the moving force and the mass moved [@atwood1784, pages 303 to 305].
 
@@ -68,7 +68,7 @@ Check: the tension, \qty{5.351}{N}, lies between the weights $m_1 g = \qty{4.905
 
 ## Atwood's own machine
 
-Atwood built his machine to test the laws of motion by experiment, @fig:nla-atwood-1784. Two equal boxes, A and B, hang from a fine silk line over a wheel. The axle of the wheel rests on four friction wheels, so that it turns with almost no friction [@atwood1784, page 299]. With the boxes balanced, he laid a small weight on box A as the moving force. He also measured how hard the wheels are to set turning, and he counted them as an extra mass in the mass moved [@atwood1784, pages 301 and 302].
+Atwood built his machine to test the laws of motion by experiment, @fig:nla-atwood-1784. Two equal boxes, A and B, hang from a fine silk line over a wheel. The axle of the wheel rests on four friction wheels, so that it turns with almost no friction [@atwood1784, page 299]. With the boxes balanced, he laid a small weight on box A as the moving force. He also measured how hard the wheels are to set turning. He counted them as an extra mass in the mass moved [@atwood1784, pages 301 and 302].
 
 ::: figure fig:nla-atwood-1784 {fig=s14-13-atwood-1784 width=0.9}
 Atwood's machine, redrawn as plain lines from the plate at the end of his book [@atwood1784]. Box A falls beside a tall scale, and box B rises. The stage stops box A, and the ring can lift a small rod off it on the way down. A pendulum beside the pillar beats seconds.
@@ -76,7 +76,7 @@ Atwood's machine, redrawn as plain lines from the plate at the end of his book [
 
 In one of his trials, the moving force is one small weight and the mass moved is 64 of these weights, so $a = g/64$. Box A then falls 3 inches in the first second, 12 inches in two seconds and 27 inches in three seconds [@atwood1784, page 318]. The distances grow as the square of the time, as @eq:acc-x says for a fall from rest. Check them with @eq:nla-atwood-a: $a = \const{g}/64 = \qty{0.1533}{m/s^2}$, and in one second box A falls $\frac{1}{2} a t^2 = \qty{0.0766}{m}$, which is 3.02 inches.
 
-He timed each fall by ear. A stage on the scale stops box A at a chosen mark, and he listened for the stroke of the box on the stage and the beat of the pendulum at the same moment [@atwood1784, pages 307 and 308]. He could also take the moving force away partway down. The weight on box A was then a flat rod, and a ring on the scale lifted it off as box A passed. With no net force left, box A moved on at a steady speed, as the first law says. The distance in the next few seconds gave the speed that it had reached [@atwood1784, pages 309 to 311].
+He timed each fall by ear. A stage on the scale stops box A at a chosen mark. He listened for the stroke of the box on the stage and the beat of the pendulum at the same moment [@atwood1784, pages 307 and 308]. He could also take the moving force away partway down. The weight on box A was then a flat rod, and a ring on the scale lifted it off as box A passed. With no net force left, box A moved on at a steady speed, as the first law says. The distance in the next few seconds gave the speed that it had reached [@atwood1784, pages 309 to 311].
 
 ::: check chk:nla-atwood
 1. Why do the two bottles of an Atwood machine have accelerations of the same size?

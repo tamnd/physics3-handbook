@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.14pt" height="155.45pt" viewBox="0 0 321.14 155.45">
 <!-- figure s14-13-ms-lift from figs/S14/s14-13-ms-lift.py, function ms_lift; fig:nla-ms-lift -->
-<metadata id="m3-figure">{"name": "s14-13-ms-lift", "source": "figs/S14/s14-13-ms-lift.py", "function": "ms_lift", "labels": ["fig:nla-ms-lift"], "sha256": "0cb42beec455bda5e13c786dfa62b21386c278d2ecbe32eaa04a8b798352bf9d", "sidecar": "3be3b0d6900bfcb856bbf2f22a9ecb2395a10aebcf9338fe1ed8e53b1f8dd17c", "alt": "Two panels. (a) A person drawn as a tall block, m, on the floor of a lift. From the middle a long arrow points down, m g. From the floor an arrow points up through the block, F N, longer than m g. Beside the block an open arrow points up, a. (b) An axis of the push of the floor from 630 to 655 newtons. A hollow point at 642, marked from the speed, has an error bar from 638 to 646. Below it, a filled point at 643, marked phone, has a short error bar inside the first one."}</metadata>
+<metadata id="m3-figure">{"name": "s14-13-ms-lift", "source": "figs/S14/s14-13-ms-lift.py", "function": "ms_lift", "labels": ["fig:nla-ms-lift"], "sha256": "58d50538bd6b7fb5e109b10fead28c352b19689fd8b72f6af8932ba11e396777", "sidecar": "3be3b0d6900bfcb856bbf2f22a9ecb2395a10aebcf9338fe1ed8e53b1f8dd17c", "alt": "Two panels. (a) A person drawn as a tall block, m, on the floor of a lift. From the middle a long arrow points down, m g. From the floor an arrow points up through the block, F N, longer than m g. Beside the block an open arrow points up, a. (b) An axis of the push of the floor from 630 to 655 newtons. A hollow point at 642, marked from the speed, has an error bar from 638 to 646. Below it, a filled point at 643, marked phone, has a short error bar inside the first one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -158,7 +158,7 @@
 <path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 77.19 -74.98 L 77.19 -50.63 L 74.5 -50.63 L 78.86 -42.18 L 83.25 -50.63 L 80.56 -50.63 L 80.56 -74.98 Z M 77.19 -74.98 " transform="matrix(0.996, 0, 0, -0.996, -10.531, 2.548)"/>
 <path fill="#1f2328" d="M 41.62 67.94 C 41.62 67.06 40.91 66.35 40.03 66.35 C 39.15 66.35 38.44 67.06 38.44 67.94 C 38.44 68.82 39.15 69.53 40.03 69.53 C 40.91 69.53 41.62 68.82 41.62 67.94 Z M 41.62 67.94 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="41.53" y="69.857"/>
+<use xlink:href="#glyph-0-0" x="23.094" y="41.391"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="44.712" y="129.286"/>

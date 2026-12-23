@@ -1,10 +1,10 @@
 ---
-title: Connected bodies
+title: Bodies that move together
 ---
 
 A toy train, a car with a trailer and two bottles on one string have something in common. A link between the bodies makes them move together. This section shows how to treat such bodies with the method of @sec:nla-method, one body at a time or all of them as one.
 
-## Bodies that move together
+## One system or several
 
 Bodies are **connected bodies** when a link makes them move together, with the same size of acceleration. The link can be a string that stays tight, a rigid bar or a push between two faces that stay in contact. The link exerts forces on the bodies, and these forces are often what you want to know.
 
@@ -15,7 +15,7 @@ You can choose the system in two ways, as in @sec:trd-systems. Take all the bodi
 ::: example ex:nla-train (A train of three carts)
 Three carts stand in a row on a smooth level track, @fig:nla-train. From the front, their masses are $m_1 = \qty{1.0}{kg}$, $m_2 = \qty{1.5}{kg}$ and $m_3 = \qty{1.5}{kg}$. Light strings that do not stretch link the carts. A string on the front cart pulls forward with $F = \qty{12}{N}$. Find the acceleration and the pull of each string between the carts.
 
-Inputs: $m_1$, $m_2$, $m_3$ and $F$ as above. The track is smooth and level, the strings are light, and the air drag is too small to count. Call the pull of the string between the front and the middle cart $F_{T1}$, and the pull of the string between the middle and the rear cart $F_{T2}$.
+Inputs: $m_1$, $m_2$, $m_3$ and $F$ as above. The track is smooth and level, the strings are light, and the air drag is too small to count. Call the pull of the string behind the front cart $F_{T1}$, and the pull of the string in front of the rear cart $F_{T2}$.
 
 Estimate: \qty{12}{N} pulls \qty{4}{kg} in all, so the acceleration is about \qty{3}{m/s^2}. Each string pulls less than \qty{12}{N}, because it speeds up only the carts behind it.
 
@@ -30,7 +30,7 @@ $$ F_{T1} = F_{T2} + m_2\, a = \qty{4.5}{N} + \qty{1.5}{kg} \times \qty{3.0}{m/s
 
 Units: $\mathrm{N/kg} = \mathrm{m/s^2}$, and $\mathrm{kg \cdot m/s^2} = \mathrm{N}$.
 
-Check: the front cart has not been used yet, so it gives a free test. Its net force is $F - F_{T1} = \qty{12}{N} - \qty{9.0}{N} = \qty{3.0}{N}$, and $m_1\, a = \qty{1.0}{kg} \times \qty{3.0}{m/s^2} = \qty{3.0}{N}$. The two agree. For a limiting case, make the rear cart very light. Then $F_{T2} = m_3\, a$ goes to zero, as it must for a string that pulls on nothing.
+Check: the front cart has not been used yet, so it gives a free test. Its net force is $F - F_{T1} = \qty{12}{N} - \qty{9.0}{N} = \qty{3.0}{N}$, and $m_1\, a = \qty{1.0}{kg} \times \qty{3.0}{m/s^2} = \qty{3.0}{N}$. The two agree. For a limiting case, let the mass of the rear cart go to zero. Then $F_{T2} = m_3\, a$ goes to zero too, as it must for a string that pulls on nothing.
 :::
 
 ::: figure fig:nla-train {fig=s14-13-train width=1}

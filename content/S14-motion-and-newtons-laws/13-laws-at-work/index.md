@@ -8,7 +8,7 @@ Two bottles of water on one string over two pulleys. The heavier bottle falls an
 
 Tie two bottles of water to the ends of a string, hang the string over a broom handle, and let go. If the bottles have the same mass, nothing happens. Add a little water to one bottle, and it starts to fall, slowly at first and then faster, while the other bottle rises, @fig:nla-opening. The heavier bottle falls with a steady acceleration, but much less than $g$. How fast do two bottles over a pulley accelerate?
 
-You already have all the physics that you need: the second law, free-body diagrams, weight, friction and the tension of a rope. This chapter puts them together into one method for any problem with constant forces, and two tests for each answer. Then you use the method on bodies that move together: a train of carts, two bottles over a pulley, and a block on a table or a slope that a hanging mass pulls. The chapter ends with the milestone problems of the volume and a lab with two bottles of water, a phone and Tracker.
+You already have all the physics that you need: the second law, free-body diagrams, weight, friction and the tension of a rope. This chapter puts them together into one method for any problem with constant forces, and two tests for each answer. Then you use the method on bodies that move together. They include a train of carts, two bottles over a pulley, and a block on a table or a slope with a hanging mass. The chapter ends with the milestone problems of the volume and a lab with two bottles of water, a phone and Tracker.
 
 ::: note {for=teachers}
 Goal: one method for all problems of this chapter, with a check of each answer by limiting cases and by units. Learners bring two wrong ideas. They treat the bodies as one body and forget the tension, or they set the tension equal to the weight of the hanging mass. How to help: give each group a different problem, and ask them to show their free-body diagrams before they write any equation. Ask for a prediction before each demonstration, as in an interactive lecture demonstration [@sokoloff1997]. This is the last chapter on forces, so give the Force Concept Inventory [@hestenes1992] again after it, and compare the scores with the first ones.
@@ -18,7 +18,7 @@ Goal: one method for all problems of this chapter, with a check of each answer b
 
 After this chapter you can:
 
-- use one method for any problem of motion under constant forces: the bodies, a free-body diagram and an axis for each body, the second law for each, the link between them, and a check;
+- use one method for any problem of motion under constant forces, with a diagram, an axis and the second law for each body;
 - test an answer with its units and with limiting cases;
 - find the acceleration of connected bodies and the forces between them, for a train of carts and for two blocks on a string;
 - derive the acceleration and the tension of an Atwood machine;

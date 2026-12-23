@@ -26,7 +26,8 @@ W, H = 0.26, 0.5         # the block of the person
 def ms_lift(a, b):
     a.caption = "on the person"
     ph.ground(a, -0.4, 0.4, 0.0)
-    bx = ph.block(a, (0.0, H / 2), W, H, label="m")
+    bx = ph.block(a, (0.0, H / 2), W, H)
+    a.label((-W / 2, H), "m", pos="above left", gap=2)
     tw = ph.force(a, (-0.05, H / 2), (0.0, -K * LF_M * G), kind="weight")
     a.point((-0.05, H / 2), r=1.6)
     a.label(tuple(tw), "m g", pos="right", gap=3, color="series1")

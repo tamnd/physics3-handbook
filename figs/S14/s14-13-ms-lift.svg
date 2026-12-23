@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="321.14pt" height="155.42pt" viewBox="0 0 321.14 155.42">
 <!-- figure s14-13-ms-lift from figs/S14/s14-13-ms-lift.py, function ms_lift; fig:nla-ms-lift -->
-<metadata id="m3-figure">{"name": "s14-13-ms-lift", "source": "figs/S14/s14-13-ms-lift.py", "function": "ms_lift", "labels": ["fig:nla-ms-lift"], "sha256": "0cb42beec455bda5e13c786dfa62b21386c278d2ecbe32eaa04a8b798352bf9d", "alt": "Two panels. (a) A person drawn as a tall block, m, on the floor of a lift. From the middle a long arrow points down, m g. From the floor an arrow points up through the block, F N, longer than m g. Beside the block an open arrow points up, a. (b) An axis of the push of the floor from 630 to 655 newtons. A hollow point at 642, marked from the speed, has an error bar from 638 to 646. Below it, a filled point at 643, marked phone, has a short error bar inside the first one."}</metadata>
+<metadata id="m3-figure">{"name": "s14-13-ms-lift", "source": "figs/S14/s14-13-ms-lift.py", "function": "ms_lift", "labels": ["fig:nla-ms-lift"], "sha256": "58d50538bd6b7fb5e109b10fead28c352b19689fd8b72f6af8932ba11e396777", "alt": "Two panels. (a) A person drawn as a tall block, m, on the floor of a lift. From the middle a long arrow points down, m g. From the floor an arrow points up through the block, F N, longer than m g. Beside the block an open arrow points up, a. (b) An axis of the push of the floor from 630 to 655 newtons. A hollow point at 642, marked from the speed, has an error bar from 638 to 646. Below it, a filled point at 643, marked phone, has a short error bar inside the first one."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -128,7 +128,7 @@
 <path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 77.19 -74.98 L 77.19 -50.63 L 74.49 -50.63 L 78.86 -42.18 L 83.25 -50.63 L 80.56 -50.63 L 80.56 -74.98 Z M 77.19 -74.98 " transform="matrix(0.996, 0, 0, -0.996, -10.498, 2.554)"/>
 <path fill="#1f2328" d="M 41.64 67.93 C 41.64 67.05 40.93 66.34 40.05 66.34 C 39.18 66.34 38.46 67.05 38.46 67.93 C 38.46 68.81 39.18 69.52 40.05 69.52 C 40.93 69.52 41.64 68.81 41.64 67.93 Z M 41.64 67.93 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="41.553" y="69.849"/>
+<use xlink:href="#glyph-0-0" x="23.12" y="41.388"/>
 </g>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="44.735" y="129.267"/>

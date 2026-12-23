@@ -9,7 +9,7 @@ A bucket on a rope, a train of toy carts and two bottles over a rod look like th
 The method of @sec:snd-method works on one body. In this chapter the bodies come in twos and threes, tied by strings, so the method needs two more steps. One step links the bodies, and the last step checks the answer. @fig:nla-method shows the seven steps as a flow chart, with the bucket of @ex:nla-bucket at each step.
 
 1. *The bodies.* Say which bodies you study. Each body that has its own acceleration gets its own diagram.
-2. *The diagrams.* Draw the free-body diagram of each body, as in @sec:trd-fbd. Name each force by the body that exerts it: the pull of the string, the weight (the pull of the Earth), the push of the table.
+2. *The diagrams.* Draw the free-body diagram of each body, as in @sec:trd-fbd. Name each force by the body that exerts it: the string, the Earth (the weight) or the table.
 3. *The axes.* Give each body an axis along its own motion. Point it the way you expect the body to move.
 4. *The second law.* For each body, add the signed forces along its axis and write $F_\text{net} = ma$ (@eq:snd-second-law). Forces at right angles to the axis balance when the body stays on its surface.
 5. *The link.* Write down what the bodies share. A string that does not stretch and stays tight gives them the same size of acceleration. A light string over a light smooth pulley has the same tension at both ends (@sec:spr-tension).
@@ -51,7 +51,7 @@ The bucket of @ex:nla-bucket. (a) A person pulls down on the rope, and the bucke
 
 A formula can have the right units and still be wrong. You need a second test, and the best one costs no more than a line of arithmetic. A **limiting case** is a value of an input at which you know the answer without the formula. Often it is an input of zero, two inputs that are equal, or one input much larger than another. Put that value into the formula. If the formula does not give the answer that you know, it is wrong.
 
-Three limiting cases come back again and again in this chapter. When a force goes to zero, the body moves as if that force were not there; with only its weight, it falls with $a = g$ down. When two pulls on a body are equal and opposite, its acceleration is zero. When one mass is much larger than the others, the small masses hardly matter, and the large one moves as if it were on its own.
+Three limiting cases come back again and again in this chapter. When a force goes to zero, the body moves as if that force were not there; with only its weight, it falls with $a = g$ down. When two pulls on a body are equal and opposite, its acceleration is zero. When one mass is much larger than the others, the small masses hardly matter. The large one then moves as if it were on its own.
 
 Here is a limiting case at work. A student forgets the weight of the bucket and writes $a = F_T/m$. With no pull, this formula gives $a = 0$, so a bucket that you let go would float in the air. That is wrong, so the formula is wrong. A formula that passes two or three limiting cases and the test of units is often right, but not always. A formula that fails one of them is always wrong.
 
