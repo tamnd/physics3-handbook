@@ -11,7 +11,7 @@ The puzzle is old. Kepler used it in 1610 to argue that the stars do not go on f
 The argument rests on four assumptions. Space goes on without end, and stars fill it evenly on average, as trees fill a forest. The stars have shone forever, and on average they stand still. Now look in any direction. Your line of sight runs on until it meets the surface of a star. In a forest, in the same way, every line of sight ends on a trunk (@fig:bbg-forest). So every point of the sky looks like the surface of a star. The night sky should be as bright as the face of the Sun. This clash between a simple argument and the dark sky is **Olbers's paradox**.
 
 ::: figure fig:bbg-forest {fig=a1-12-forest width=0.8}
-CAPTION.
+A forest seen from above, with trunks placed at random. Every line of sight from the centre ends on a trunk, most within a few metres. The mean distance to the first trunk, about $\qty{3}{m}$ here, is set by how many trunks there are and how thick they are.
 :::
 
 How bright would that be? The Sun covers $\qty{6.8e-5}{sr}$ of the sky, and the whole sky is $4\pi = \qty{12.6}{sr}$. A sky covered with suns would send us about 185 000 times the light of the Sun, from all sides at once. The Earth would heat up until it glowed as hot as the surface of the Sun.
@@ -23,15 +23,15 @@ $$ F_\mathrm{shell} = n \cdot 4\pi r^2 \Delta r \cdot \frac{L}{4\pi r^2} = n L\,
 The radius has dropped out. A far shell holds more stars, as $r^2$, and each of them looks fainter, as $1/r^2$. The two cancel, so every shell gives the same flux.
 
 ::: figure fig:bbg-olbers-shells {fig=a1-12-olbers-shells width=0.8}
-CAPTION.
+Two shells of stars of the same thickness around us. The shell at $2r$ holds 4 times as many stars, each a quarter as bright. So every shell sends us the same light, and with shells without end the sky would have no limit to its light. Not to scale.
 :::
 
 Add up the shells out to the radius $R$, and the flux is $n L R$, which grows without limit as $R$ grows. That cannot be right, because the near stars hide the far ones. A star of radius $R_\star$ blocks the area $\sigma = \pi R_\star^2$ of the line of sight. A line of sight then runs on average a distance
 $$ \lambda = \frac{1}{n \sigma} $$ {#eq:bbg-mean-free-path}
 before it meets a star. This is the mean free path, the same quantity as for a molecule in a gas. Out to a distance $R$ much less than $\lambda$, the stars cover only the fraction $f = R/\lambda$ of the sky. The sum of the shells stops growing once $R$ passes $\lambda$, when the whole sky is covered. @fig:bbg-olbers-sum shows how the flux grows and then levels off.
 
-::: figure fig:bbg-olbers-sum {fig=a1-12-olbers-sum width=0.8}
-CAPTION.
+::: figure fig:bbg-olbers-sum {fig=a1-12-olbers-sum width=0.8 interactive=bbg-olbers}
+(a) The light of the sky as shells of stars are added out to the distance $R$. There is one star like the Sun in each cube $\qty{4000}{ly}$ on a side. In an endless, unchanging universe it grows without limit (dashed). In a universe 13.8 billion years old the sum stops at $\qty{13.8e9}{ly}$ (solid). (b) The fraction of the sky covered by stars against the age $t$, $f = 1 - e^{-t/t_\mathrm{c}}$ with $t_\mathrm{c} = \qty{3.8e24}{yr}$. Today $f = 3.7 \times 10^{-15}$. In the moving version you set the age of the universe of stars. You watch a patch of sky fill with discs and read $f$ and the light of the sky.
 :::
 
 ::: example ex:bbg-covered (The covered sky)

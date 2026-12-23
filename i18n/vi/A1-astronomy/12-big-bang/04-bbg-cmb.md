@@ -1,7 +1,7 @@
 ---
 title: Bức xạ phông vi sóng vũ trụ
 source: content/A1-astronomy/12-big-bang/04-bbg-cmb.md
-source_hash: 00000000
+source_hash: 0e3dbdcf
 translator: agent:m1ch08
 reviewed_by: ""
 ---

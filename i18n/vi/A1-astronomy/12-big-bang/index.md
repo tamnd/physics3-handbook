@@ -1,7 +1,7 @@
 ---
 title: Vụ Nổ Lớn
 source: content/A1-astronomy/12-big-bang/index.md
-source_hash: e993c202
+source_hash: 4643f862
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -44,5 +44,5 @@ Chương này dùng đường cong Planck, định luật Wien và dịch chuy�
 Trước khi đọc tiếp, hãy đoán thử. @fig:bbg-predict cho thấy một khu rừng trải ra không có tận cùng, nhìn từ một khoảng trống. Nhìn về đâu, đường ngắm của bạn cũng dừng trên một thân cây. Giả sử các ngôi sao lấp đầy không gian theo cùng cách ấy, không có tận cùng và từ muôn đời. Bầu trời đêm sẽ trông thế nào: tối, sáng như Mặt Trăng hay sáng như bề mặt Mặt Trời? Hãy ghi lại dự đoán của bạn. @sec:bbg-dark-night đưa ra câu trả lời.
 
 ::: figure fig:bbg-predict {fig=a1-12-predict width=0.8}
-CAPTION.
+Bầu trời đêm sẽ trông thế nào nếu vũ trụ vô tận, không đổi và đầy sao? Hãy đoán trước khi đọc tiếp.
 :::

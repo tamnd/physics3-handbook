@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/12-big-bang/exercises.md
-source_hash: 61887e06
+source_hash: d62cb528
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ Bốn thiên hà A, B, C và D nằm trên một đường thẳng, ngày nay c�
 :::
 
 ::: figure fig:bbg-exr-grid {fig=a1-12-exr-grid width=0.8}
-CAPTION.
+Bốn thiên hà cách nhau $\qty{10}{Mpc}$ ngày nay (trên), và vẫn bốn thiên hà ấy sau khi hệ số tỉ lệ tăng 1 phần trăm (dưới). Độ tăng được vẽ lớn hơn 1 phần trăm.
 :::
 
 ::: exercise exr:bbg-lyman (Một thiên hà từ buổi bình minh) {level=1 kind=computation}
@@ -37,7 +37,7 @@ Vạch Lyman alpha của hiđrô có bước sóng nghỉ $\qty{121.6}{nm}$. Kí
 :::
 
 ::: figure fig:bbg-exr-lyman {fig=a1-12-exr-lyman width=0.8}
-CAPTION.
+Bước sóng khi đứng yên của Lyman alpha ($\qty{121.6}{nm}$) và H alpha ($\qty{656.3}{nm}$), và Lyman alpha quan sát được ở $\qty{1580}{nm}$. Trục bước sóng theo thang logarit, với các vùng tử ngoại, nhìn thấy và hồng ngoại.
 :::
 
 ::: exercise exr:bbg-faster (Nhanh hơn ánh sáng?) {level=2 kind=computation}

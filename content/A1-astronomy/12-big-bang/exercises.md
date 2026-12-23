@@ -25,7 +25,7 @@ Four galaxies A, B, C and D lie on a line, $\qty{10}{Mpc}$ apart today. In the n
 :::
 
 ::: figure fig:bbg-exr-grid {fig=a1-12-exr-grid width=0.8}
-CAPTION.
+Four galaxies $\qty{10}{Mpc}$ apart today (top), and the same four after the scale factor has grown by 1 percent (bottom). The growth is drawn larger than 1 percent.
 :::
 
 ::: exercise exr:bbg-lyman (A galaxy from the dawn) {level=1 kind=computation}
@@ -33,7 +33,7 @@ The Lyman alpha line of hydrogen has the rest wavelength $\qty{121.6}{nm}$. The 
 :::
 
 ::: figure fig:bbg-exr-lyman {fig=a1-12-exr-lyman width=0.8}
-CAPTION.
+The rest wavelengths of Lyman alpha ($\qty{121.6}{nm}$) and H alpha ($\qty{656.3}{nm}$), and Lyman alpha as observed at $\qty{1580}{nm}$. The wavelength axis is logarithmic, with the ultraviolet, visible and infrared bands.
 :::
 
 ::: exercise exr:bbg-faster (Faster than light?) {level=2 kind=computation}

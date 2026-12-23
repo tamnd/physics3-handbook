@@ -40,5 +40,5 @@ This chapter uses the Planck curve, Wien's law and the redshift of Chapter 5, an
 Before you read on, make a guess. @fig:bbg-predict shows a forest of trees that goes on without end, seen from a clearing. Wherever you look, your line of sight ends on a trunk. Suppose the stars filled space in the same way, without end and forever. What would the night sky look like: dark, as bright as the Moon or as bright as the surface of the Sun? Write down your guess. @sec:bbg-dark-night gives the answer.
 
 ::: figure fig:bbg-predict {fig=a1-12-predict width=0.8}
-CAPTION.
+What would the night sky look like if the universe were endless, unchanging and full of stars? Make your guess before you read on.
 :::

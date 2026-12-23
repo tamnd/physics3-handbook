@@ -1,7 +1,7 @@
 ---
 title: Vì sao đêm tối?
 source: content/A1-astronomy/12-big-bang/01-bbg-dark-night.md
-source_hash: 877e7bb2
+source_hash: d01dbf4f
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Câu đố này đã cũ. Năm 1610 Kepler dùng nó để lập luận rằng c
 Lập luận dựa trên bốn giả thiết. Không gian không có tận cùng, và các ngôi sao lấp đầy nó một cách đều đặn tính trung bình, như cây cối lấp đầy một khu rừng. Các ngôi sao đã chiếu sáng từ muôn đời, và tính trung bình chúng đứng yên. Giờ hãy nhìn theo một hướng bất kì. Đường ngắm của bạn đi mãi cho đến khi gặp bề mặt của một ngôi sao. Trong một khu rừng cũng vậy, mọi đường ngắm đều dừng trên một thân cây (@fig:bbg-forest). Vậy mọi điểm trên bầu trời đều trông như bề mặt của một ngôi sao. Bầu trời đêm lẽ ra phải sáng như bề mặt Mặt Trời. Sự xung đột giữa một lập luận đơn giản và bầu trời tối ấy là **nghịch lí Olbers**.
 
 ::: figure fig:bbg-forest {fig=a1-12-forest width=0.8}
-CAPTION.
+Một khu rừng nhìn từ trên xuống, các thân cây đặt ngẫu nhiên. Mọi đường ngắm từ tâm đều kết thúc ở một thân cây, phần lớn trong vòng vài mét. Khoảng cách trung bình tới thân cây đầu tiên, ở đây khoảng $\qty{3}{m}$, do số thân cây và độ dày của chúng quyết định.
 :::
 
 Sáng đến mức nào? Mặt Trời chiếm $\qty{6.8e-5}{sr}$ của bầu trời, còn cả bầu trời là $4\pi = \qty{12.6}{sr}$. Một bầu trời phủ kín mặt trời sẽ gửi đến ta ánh sáng gấp khoảng 185 000 lần ánh sáng Mặt Trời, từ mọi phía cùng lúc. Trái Đất sẽ nóng lên cho đến khi nó rực sáng, nóng như bề mặt Mặt Trời.
@@ -27,15 +27,15 @@ $$ F_\mathrm{shell} = n \cdot 4\pi r^2 \Delta r \cdot \frac{L}{4\pi r^2} = n L\,
 Bán kính đã biến mất. Một lớp vỏ ở xa chứa nhiều sao hơn, theo $r^2$, và mỗi ngôi sao trông mờ hơn, theo $1/r^2$. Hai điều bù trừ nhau, nên lớp vỏ nào cũng cho cùng một thông lượng.
 
 ::: figure fig:bbg-olbers-shells {fig=a1-12-olbers-shells width=0.8}
-CAPTION.
+Hai lớp vỏ sao cùng độ dày bao quanh chúng ta. Lớp vỏ ở $2r$ có số sao gấp 4, mỗi sao chỉ sáng bằng một phần tư. Vậy mọi lớp vỏ gửi tới ta cùng một lượng ánh sáng, và với vô số lớp vỏ thì ánh sáng của bầu trời không có giới hạn. Không theo tỉ lệ.
 :::
 
 Cộng các lớp vỏ đến bán kính $R$, ta được thông lượng $n L R$, tăng không giới hạn khi $R$ tăng. Điều đó không thể đúng, vì các ngôi sao gần che các ngôi sao xa. Một ngôi sao bán kính $R_\star$ chắn diện tích $\sigma = \pi R_\star^2$ của đường ngắm. Khi đó trung bình một đường ngắm đi được một quãng
 $$ \lambda = \frac{1}{n \sigma} $$ {#eq:bbg-mean-free-path}
 trước khi gặp một ngôi sao. Đây là quãng đường tự do trung bình, cùng đại lượng như của một phân tử trong chất khí. Đến khoảng cách $R$ nhỏ hơn nhiều so với $\lambda$, các ngôi sao chỉ phủ phần $f = R/\lambda$ của bầu trời. Tổng của các lớp vỏ ngừng tăng khi $R$ vượt quá $\lambda$, lúc cả bầu trời đã bị phủ kín. @fig:bbg-olbers-sum cho thấy thông lượng tăng rồi chững lại.
 
-::: figure fig:bbg-olbers-sum {fig=a1-12-olbers-sum width=0.8}
-CAPTION.
+::: figure fig:bbg-olbers-sum {fig=a1-12-olbers-sum width=0.8 interactive=bbg-olbers}
+(a) Ánh sáng của bầu trời khi cộng thêm các lớp vỏ sao tới khoảng cách $R$. Có một ngôi sao giống Mặt Trời trong mỗi khối lập phương cạnh $\qty{4000}{ly}$. Trong một vũ trụ vô tận, không đổi, nó tăng không giới hạn (nét đứt). Trong một vũ trụ 13,8 tỉ năm tuổi, tổng dừng ở $\qty{13.8e9}{ly}$ (nét liền). (b) Phần bầu trời bị sao che theo tuổi $t$, $f = 1 - e^{-t/t_\mathrm{c}}$ với $t_\mathrm{c} = \qty{3.8e24}{yr}$. Ngày nay $f = 3.7 \times 10^{-15}$. Trong bản chuyển động, bạn đặt tuổi của vũ trụ đầy sao. Bạn xem một mảnh trời kín dần các đĩa sao và đọc $f$ cùng ánh sáng của bầu trời.
 :::
 
 ::: example ex:bbg-covered (Bầu trời bị phủ kín)
