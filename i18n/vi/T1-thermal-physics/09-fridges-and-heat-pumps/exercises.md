@@ -54,7 +54,7 @@ Một tủ lạnh isobutan lí tưởng cho chất lỏng sôi ở \qty{-10}{°C
 
 : Isobutan bão hoà ở hai nhiệt độ của @exr:frg-cycle-30, theo các bảng NIST [@lemmon2026]. {#tbl:frg-exr-states}
 
-Hơi rời dàn bay hơi ở trạng thái bão hoà, và máy nén giữ nguyên entropy của nó. (a) Tìm tỉ lệ hơi và enthalpy sau máy nén. (b) Tìm $q_\mathrm{c}$, $w$ và $K_\mathrm{fr}$. (c) So $K_\mathrm{fr}$ với giới hạn Carnot của hai nhiệt độ. (d) Tìm lưu lượng isobutan lấy \qty{60}{W} từ khoang tủ.
+Hơi rời dàn bay hơi ở trạng thái bão hoà, và máy nén giữ nguyên entropy của nó. (a) Tìm tỉ lệ hơi và entanpi sau máy nén. (b) Tìm $q_\mathrm{c}$, $w$ và $K_\mathrm{fr}$. (c) So $K_\mathrm{fr}$ với giới hạn Carnot của hai nhiệt độ. (d) Tìm lưu lượng isobutan lấy \qty{60}{W} từ khoang tủ.
 :::
 
 ::: exercise exr:frg-throttle-loss {level=2 kind=computation}

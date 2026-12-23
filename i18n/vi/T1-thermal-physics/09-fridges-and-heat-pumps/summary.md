@@ -24,7 +24,7 @@ reviewed_by: ""
 | $Q_\mathrm{c}$ | nhiệt lượng lấy từ vật lạnh trong một chu trình | @sec:frg-backward |
 | $Q_\mathrm{h}$ | nhiệt lượng trả cho vật nóng trong một chu trình | @sec:frg-backward |
 | $W_\mathrm{in}$ | công vào trong một chu trình | @sec:frg-backward |
-| $h$ | enthalpy riêng | @sec:frg-vapour-compression |
+| $h$ | entanpi riêng | @sec:frg-vapour-compression |
 | $s$ | entropy riêng | @sec:frg-vapour-compression |
 | $x$ | tỉ lệ hơi của hỗn hợp | @sec:frg-vapour-compression |
 | $q$, $w$ | nhiệt lượng và công cho mỗi kilôgam của dòng chảy | @sec:frg-vapour-compression |

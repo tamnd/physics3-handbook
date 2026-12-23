@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-06-lab-dark.py in Vietnamese.
+'reading': 'lần đo'
+'simulated': 'mô phỏng'
+'(a)~the dark valley': '(a)~vùng tối'
+'(b)~the eight readings': '(b)~tám lần đo'
+'Two graphs of simulated readings, not a measurement. (a) R p for glass with n = 1.52 against the angle theta 1, from 40 to 70 degrees, on a scale from 0 to 0.02. The curve falls to zero at 56.7 degrees and rises again; a shaded band from 54 to 59 degrees marks where it stays below 0.0008. (b) Eight dots, the dark angles arctan of x over h, against the number of the reading, from 1 to 8; they lie between 54 and 59 degrees. A line marks their mean, 56.2 degrees, in a shaded band of plus or minus 0.6 degrees, the error of the mean.': 'Hai đồ thị của các số đo mô phỏng, không phải số đo thật. (a) R p của thủy tinh có n = 1,52 theo góc theta 1, từ 40 đến 70 độ, trên thang từ 0 đến 0,02. Đường cong giảm về không tại 56,7 độ rồi tăng lại; một dải tô bóng từ 54 đến 59 độ đánh dấu vùng nó nằm dưới 0,0008. (b) Tám chấm, các góc tối arctan của x chia h, theo số thứ tự lần đo, từ 1 đến 8; chúng nằm giữa 54 và 59 độ. Một đường đánh dấu giá trị trung bình, 56,2 độ, trong một dải tô bóng cộng trừ 0,6 độ, sai số của giá trị trung bình.'

@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-09-sound-speed.py in Vietnamese.
+'humid air': 'không khí ẩm'
+'dry air': 'không khí khô'
+'model': 'mô hình'
+? 'A graph of the speed of sound in metres per second, from 330 to 352, against the temperature in degrees Celsius, from 0 to 30. A straight line rises from 331.45 at 0 °C to about 349 at 30 °C, and filled dots for dry air sit on it. Open circles for humid air lie above the dots, close to them at 0 °C and about 2 m/s higher at 30 °C. The line is labelled model, the dots dry air and the circles humid air.'
+: 'Một đồ thị của tốc độ âm thanh tính bằng mét trên giây, từ 330 tới 352, theo nhiệt độ tính bằng độ C, từ 0 tới 30. Một đường thẳng đi lên từ 331,45 ở 0 °C tới khoảng 349 ở 30 °C, và các chấm đặc của không khí khô nằm trên nó. Các vòng tròn rỗng của không khí ẩm nằm trên các chấm, sát chúng ở 0 °C và cao hơn khoảng 2 m/s ở 30 °C. Đường thẳng có nhãn mô hình, các chấm có nhãn không khí khô và các vòng tròn có nhãn không khí ẩm.'

@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-11-held.py in Vietnamese.
+'(a)~pressure': '(a)~áp suất'
+'(b)~energy': '(b)~năng lượng'
+'fixed temperature': 'nhiệt độ không đổi'
+'fixed entropy': 'entropy không đổi'
+'Two graphs for one mole of nitrogen against the volume in litres, from 10 to 50, through the point A at about 25 litres. (a) The pressure in kilopascals. Two falling curves cross at A, at 100 kilopascals. The curve at a fixed temperature falls gently, from about 250 at 10 litres to 50 at 50 litres. The curve at a fixed entropy falls more steeply, from about 360 to 38. (b) The energy in kilojoules. At a fixed temperature it is a flat line at 6.24. At a fixed entropy it falls from about 9.0 at 10 litres to 4.7 at 50 litres, and a short line at A shows its slope, minus 100 joules per litre.': 'Hai đồ thị cho một mol nitơ theo thể tích tính bằng lít, từ 10 đến 50, qua điểm A ở khoảng 25 lít. (a) Áp suất tính bằng kilôpascal. Hai đường cong đi xuống cắt nhau tại A, ở 100 kilôpascal. Đường ở nhiệt độ không đổi giảm thoải, từ khoảng 250 ở 10 lít xuống 50 ở 50 lít. Đường ở entropy không đổi giảm dốc hơn, từ khoảng 360 xuống 38. (b) Năng lượng tính bằng kilôjun. Ở nhiệt độ không đổi nó là một đường nằm ngang ở 6,24. Ở entropy không đổi nó giảm từ khoảng 9,0 ở 10 lít xuống 4,7 ở 50 lít, và một đoạn thẳng ngắn tại A cho thấy độ dốc, âm 100 jun trên lít.'

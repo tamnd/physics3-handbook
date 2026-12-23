@@ -23,7 +23,7 @@ A tug tows a barge along a straight canal that runs east, @fig:inr-exr-barge. Th
 :::
 
 ::: figure fig:inr-exr-barge {fig=s14-06-exr-barge width=0.9}
-A barge towed along a canal, seen from above, with the pull of the tow rope and the push of the wind on it (made up, @exr:inr-barge).
+A barge towed along a canal, seen from above, with the pull of the rope and the push of the wind (made up, @exr:inr-barge).
 :::
 
 ## Inertia and the first law
@@ -33,7 +33,7 @@ In @fig:inr-galileo-ramps a ball rolls down one ramp and up a second ramp, and i
 :::
 
 ::: exercise exr:inr-tablecloth (The tablecloth trick) {level=2 kind=computation}
-A plate stands on a tablecloth, \qty{30}{cm} from the edge of a table. A waiter pulls the cloth out over that edge with a fast jerk, @fig:inr-exr-tablecloth. While the cloth slides under the plate, for \qty{0.10}{s}, the friction of the cloth speeds the plate up by \qty{3.0}{m/s} in each second toward the edge. After the cloth has gone, the friction of the table slows the plate down by \qty{4.0}{m/s} in each second (made up). (a) Find the speed of the plate when the cloth leaves it, and how far the plate has moved. (b) How far does the plate then slide on the table before it stops? How far does it move in all? (c) Does the plate fall off the table? (d) Why must the pull be fast? (e) Would a cloth of smooth silk or of rough wool work better? Explain with the forces on the plate.
+A plate stands on a tablecloth, \qty{30}{cm} from the edge of a table. A waiter pulls the cloth out over that edge with a fast jerk, @fig:inr-exr-tablecloth. The cloth slides under the plate for \qty{0.10}{s}. In this time its friction speeds the plate up by \qty{3.0}{m/s} in each second toward the edge. After the cloth has gone, the friction of the table slows the plate down by \qty{4.0}{m/s} in each second (made up). (a) Find the speed of the plate when the cloth leaves it, and how far the plate has moved. (b) How far does the plate then slide on the table before it stops? How far does it move in all? (c) Does the plate fall off the table? (d) Why must the pull be fast? (e) Would a cloth of smooth silk or of rough wool work better? Explain with the forces on the plate.
 :::
 
 ::: figure fig:inr-exr-tablecloth {fig=s14-06-exr-tablecloth width=0.9}
@@ -63,7 +63,7 @@ A passenger in a car holds a pen above the floor and lets it go while the car br
 :::
 
 ::: exercise exr:inr-cabin-test (A test in a closed cabin) {level=3 kind=context}
-You are in a closed cabin of a large ship, with no window. (a) Plan a test that tells whether the cabin is an inertial frame. Say what you watch, and what result shows that the cabin is not inertial. (b) The ship sails at a steady velocity on a calm sea. Can a test inside the cabin tell this from a ship at rest? Explain with the rule of @sec:inr-frames. (c) In your test a body on which the net force is zero starts at rest and drifts \qty{1}{cm} in \qty{2.0}{s} (made up). What acceleration of the cabin does this show, if the acceleration is constant? (d) Why is a toy car on the floor a poor body for this test, when the acceleration of the cabin is as small as in (c)? Use the results of @sec:inr-coasting-lab.
+You are in a closed cabin of a large ship, with no window. (a) Plan a test that tells whether the cabin is an inertial frame. Say what you watch, and what result shows that the cabin is not inertial. (b) The ship sails at a steady velocity on a calm sea. Can a test inside the cabin tell this from a ship at rest? Explain with the rule of @sec:inr-frames. (c) In your test a body on which the net force is zero starts at rest and drifts \qty{1}{cm} in \qty{2.0}{s} (made up). What acceleration of the cabin does this show, if the acceleration is constant? (d) The acceleration of the cabin is as small as in (c). Why is a toy car on the floor a poor body for this test? Use the results of @sec:inr-coasting-lab.
 :::
 
 ## Equilibrium
@@ -93,7 +93,7 @@ A crate pulled by two ropes across a level floor, seen from above (made up, @exr
 :::
 
 ::: exercise exr:inr-three-forces (Three forces in equilibrium) {level=2 kind=derivation}
-Three forces act on a body at rest, as on the ring of @fig:inr-ring, and no other forces act on it in the plane of the drawing. (a) Show that any one of the three forces balances the sum of the other two: it has the same size and the opposite direction. (b) Drawn head to tail, the three forces close a triangle. Use this to show that the size of each force is at most the sum of the sizes of the other two. (c) Two spring scales pull the ring with \qty{0.9}{N} to the east and \qty{1.2}{N} to the north. Find the size of the pull of the third scale, and give its direction as a ratio. (d) Can three pulls of \qty{1.0}{N}, \qty{2.0}{N} and \qty{4.0}{N} hold a ring at rest? Explain.
+Three forces act on a body at rest, as on the ring of @fig:inr-ring. No other forces act on it in the plane of the drawing. (a) Show that any one of the three forces balances the sum of the other two: it has the same size and the opposite direction. (b) Drawn head to tail, the three forces close a triangle. Use this to show that the size of each force is at most the sum of the sizes of the other two. (c) Two spring scales pull the ring with \qty{0.9}{N} to the east and \qty{1.2}{N} to the north. Find the size of the pull of the third scale, and give its direction as a ratio. (d) Can three pulls of \qty{1.0}{N}, \qty{2.0}{N} and \qty{4.0}{N} hold a ring at rest? Explain.
 :::
 
 ## The lab and the data
@@ -111,7 +111,7 @@ The velocity of a glider on a level air track against the time, with error bars 
 :::
 
 ::: exercise exr:inr-voyager-drop (Why the drop gets smaller) {level=3 kind=data}
-Four rows of the Voyager 1 data of @fig:inr-voyager-speed give the distance $r$ of the probe from the Sun and its speed $v$ relative to the Sun on the first day of the year [@horizons2026].
+Four rows of the Voyager 1 data of @fig:inr-voyager-speed give the distance $r$ from the Sun and the speed $v$ relative to the Sun. Each row is for the first day of the year [@horizons2026].
 
 | year | 1990 | 1995 | 2020 | 2025 |
 | --- | --- | --- | --- | --- |

@@ -2,7 +2,7 @@
 title: The acceleration of free fall
 ---
 
-Galileo's result says that all bodies in free fall have the same constant acceleration. This section gives its value, puts it into the equations of Chapter 3, and answers the question of the chapter.
+Galileo's result says that all bodies in free fall have the same constant acceleration, but how large is it? This section gives its value, puts it into the equations of Chapter 3, and answers the question of the chapter.
 
 ## The value of g
 
@@ -10,13 +10,13 @@ The size of the acceleration of a body in free fall near the surface of the Eart
 $$ g = \const{g}. $$
 The velocity of a falling body grows downward by about \qty{9.8}{m/s} in each second. The value changes a little from place to place: it is \qty{9.780}{m/s^2} at the equator and \qty{9.832}{m/s^2} at the poles [@moritz2000]. Chapter 9 gives part of the reason. In this book $g = \const{g}$ unless a problem gives another value.
 
-The symbol $g$ stands for a size, so it is always positive. The acceleration itself points down, toward the centre of the Earth. The sign of the acceleration in an equation comes from the axis that you choose, not from $g$.
+The symbol $g$ stands for a size, so it is always positive, while the acceleration itself points down, toward the centre of the Earth. The sign of the acceleration in an equation comes from the axis that you choose, not from $g$.
 
 ## An axis that points up
 
 A free fall goes along a vertical line, so it is a motion on a line, as in Chapters 2 and 3. Call the axis $y$, and let it point up. Then $y$ is the vertical position, $v_y$ is the velocity along the axis, and $a_y$ is the acceleration along the axis. A positive $v_y$ means that the body moves up, and a negative $v_y$ means that it moves down. The acceleration points down, so
 $$ a_y = -g . $$
-This holds while the body moves up, while it moves down, and at the top. It holds for a body dropped from rest and for a body thrown. It needs only two conditions: the air does not matter, and the body stays near the surface of the Earth, so that $g$ is constant.
+This holds on the way up, on the way down and at the top, for a dropped body and for a thrown one. It needs only two conditions: the air does not matter, and the body stays near the surface of the Earth, so that $g$ is constant.
 
 The acceleration is constant, so the four equations of @sec:acc-equations apply. Write $y$ for $x$, $v_y$ for $v$ and $-g$ for $a$. For a body dropped from rest, put the origin at the point where it is let go, and start the clock there. Then $v_0 = 0$, and @eq:acc-v and @eq:acc-x give
 $$ v_y = -g t , $$ {#eq:ffa-drop-v}
@@ -31,7 +31,7 @@ A phone dropped from rest \qty{1.0}{m} above the floor, with the axis $y$ up and
 
 A body dropped from rest falls a height $h$. With the origin at the point of release and the axis $y$ up, it lands at $y = -h$. Put this into @eq:ffa-drop-y: $-h = -\frac{1}{2} g t^2$, so $t^2 = 2h/g$. The time is positive, so take the positive root:
 $$ t = \sqrt{\frac{2h}{g}} . $$ {#eq:ffa-fall-time}
-The fall time grows as the square root of the height. Four times the height gives twice the time, not four times. The equation holds from rest, with no air that matters. It does not hold for a body thrown up or down; @sec:ffa-throw-up treats a throw.
+The fall time grows as the square root of the height, so four times the height gives twice the time, not four times. The equation holds from rest, with no air that matters. It does not hold for a body thrown up or down; @sec:ffa-throw-up treats a throw.
 
 ::: example ex:ffa-phone-time (How long a phone takes to fall 1.0 m)
 A phone slips from a hand and falls $h = \qty{1.0}{m}$ to the floor, as in @fig:ffa-opening. How long does it take? The air does not matter for a phone over this height.
@@ -57,13 +57,13 @@ Check: @eq:ffa-drop-v with the fall time of @ex:ffa-phone-time gives $v_y = -g t
 
 ## A strobe photo of a fall
 
-Galileo took his rule for the fall from the ramp, @sec:ffa-galileo. A strobe light can test it on a real fall. The light flashes at equal times, here every \qty{0.1}{s}, and a camera with an open shutter records the ball once at each flash. @fig:ffa-strobe-ruler shows the places that the equations give for a ball dropped from rest beside a ruler.
+Galileo took his rule for the fall from the ramp, @sec:ffa-galileo, but a strobe light can test it on a real fall. The light flashes at equal times, here every \qty{0.1}{s}, and a camera with an open shutter records the ball once at each flash. @fig:ffa-strobe-ruler shows the places that the equations give for a ball dropped from rest beside a ruler.
 
 ::: figure fig:ffa-strobe-ruler {fig=s14-04-strobe-ruler width=0.9 interactive=ffa-strobe}
 The places of a ball dropped from rest, at flashes \qty{0.1}{s} apart, beside a ruler that reads the distance fallen. Computed with $g = \const{g}$, not a photo. The braces on the right give the gaps between the places; they grow by \qty{9.8}{cm} from each flash to the next.
 :::
 
-The distances fallen from the start are \qty{4.9}{cm}, \qty{19.6}{cm}, \qty{44.1}{cm}, \qty{78.5}{cm} and \qty{122.6}{cm}. They go as 1, 4, 9, 16 and 25, the squares of the times, as @eq:ffa-drop-y says. The gaps between the places are \qty{4.9}{cm}, \qty{14.7}{cm}, \qty{24.5}{cm}, \qty{34.3}{cm} and \qty{44.1}{cm}. They go as the odd numbers 1, 3, 5, 7 and 9, @fig:ffa-odd-gaps, the rule that Galileo stated for a motion from rest with a constant acceleration [@galilei1914, pp. 174-175], and that @fig:acc-galileo-strips explains with areas.
+The distances fallen from the start are \qty{4.9}{cm}, \qty{19.6}{cm}, \qty{44.1}{cm}, \qty{78.5}{cm} and \qty{122.6}{cm}. They go as 1, 4, 9, 16 and 25, the squares of the times, as @eq:ffa-drop-y says. The gaps between the places are \qty{4.9}{cm}, \qty{14.7}{cm}, \qty{24.5}{cm}, \qty{34.3}{cm} and \qty{44.1}{cm}. They go as the odd numbers 1, 3, 5, 7 and 9, @fig:ffa-odd-gaps. Galileo stated this rule for a motion from rest with a constant acceleration [@galilei1914, pp. 174-175], and @fig:acc-galileo-strips explains it with areas.
 
 ::: figure fig:ffa-odd-gaps {fig=s14-04-odd-gaps width=0.9}
 The gaps of @fig:ffa-strobe-ruler. (a) The distance fallen in each interval of \qty{0.1}{s}. (b) Each gap divided by the first gap gives 1, 3, 5, 7 and 9. The dots are Galileo's odd numbers for the distances in equal times of a motion from rest with a constant acceleration [@galilei1914, pp. 174-175].
@@ -80,7 +80,7 @@ With $\Delta t = \qty{1}{s}$, a stone dropped from rest falls \qty{4.9}{m} in th
 The fall time also works the other way: a time gives a height. Drop a stone into a well and time the splash, @fig:ffa-well. The sound of the splash needs time to come up, and the example shows how much this changes the answer.
 
 ::: figure fig:ffa-well {fig=s14-04-well width=0.9}
-A stone dropped into a well, not to scale. The time that you measure, from the release to the sound of the splash, is the time of the fall plus the time of the sound on its way up the depth $h$.
+A stone dropped into a well, not to scale. The time that you measure runs from the release to the sound of the splash. It is the fall time plus the time the sound needs to come up the depth $h$.
 :::
 
 ::: example ex:ffa-well (The depth of a well from the sound of a stone)
@@ -92,7 +92,7 @@ The sound needs about $h/c = \qty{0.057}{s}$ to come up this depth. That is smal
 
 Now include the sound. Let $t_f$ be the time of the fall. Then $h = \frac{1}{2} g t_f^2$, and the sound needs $h/c$, so
 $$ T = t_f + \frac{g t_f^2}{2c} , \quad \text{or} \quad \frac{g}{2c}\, t_f^2 + t_f - T = 0 . $$
-This is a quadratic equation in $t_f$, as in @ex:acc-quadratic. The quadratic formula gives two roots, and one of them is negative, a time before the release. Reject it. The positive root is
+This is a quadratic equation in $t_f$, as in @ex:acc-quadratic. The quadratic formula gives two roots; reject the negative one, which is a time before the release. The positive root is
 $$ t_f = \frac{c}{g} \left( \sqrt{1 + \frac{2gT}{c}} - 1 \right) = \frac{\qty{343}{m/s}}{\const{g}} \left( \sqrt{1 + \frac{2 \times \const{g} \times \qty{2.00}{s}}{\qty{343}{m/s}}} - 1 \right) = \qty{1.946}{s} . $$
 The depth is
 $$ h = \frac{1}{2} g t_f^2 = \frac{1}{2} \times \const{g} \times (\qty{1.946}{s})^2 = \qty{18.6}{m} . $$

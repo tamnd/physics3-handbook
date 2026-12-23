@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-10-exr-s2-speed.py in Vietnamese.
+'$t\;(\mathrm{\mathrm{yr}})$': '$t\;(\text{năm})$'
+'pericentre': 'cận điểm'
+'apocentre': 'viễn điểm'
+'A graph of the speed of S2, in thousands of kilometres per second, against the year, over one orbit from 2010.3 to 2026.3. The speed stays below 1000 for most of the orbit, lowest, about 480, at the two ends, at the apocentre, and rises in a narrow spike to about 7800 at the pericentre in 2018.3, falling back within months.': 'Đồ thị tốc độ của S2, tính bằng nghìn kilômét mỗi giây, theo năm, trong một vòng quỹ đạo từ 2010,3 đến 2026,3. Tốc độ ở dưới 1000 trong phần lớn quỹ đạo, thấp nhất, khoảng 480, ở hai đầu, tại viễn điểm, và vọt lên thành một đỉnh hẹp tới khoảng 7800 ở cận điểm năm 2018,3, rồi giảm lại trong vài tháng.'

@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-10-fuel-cell.py in Vietnamese.
+'electrons': 'electron'
+'hydrogen': 'hiđro'
+'oxygen': 'oxi'
+'water': 'nước'
+'film': 'màng'
+'plate': 'bản'
+'A fuel cell from the side. From the left to the right stand a channel with hydrogen, a plate, a thin film, a second plate and a channel with oxygen. Hydrogen comes in at the lower left and oxygen at the lower right. Electrons go up from the left plate through a wire to a motor and down to the right plate. Protons go through the film from the left to the right. Water leaves at the top of the right channel.': 'Pin nhiên liệu nhìn từ bên cạnh. Từ trái sang phải là một rãnh chứa hiđro, một bản, một màng mỏng, một bản thứ hai và một rãnh chứa oxi. Hiđro vào ở phía dưới bên trái, oxi vào ở phía dưới bên phải. Electron đi lên từ bản trái, theo dây dẫn tới động cơ điện rồi đi xuống bản phải. Proton đi qua màng từ trái sang phải. Nước ra ở phía trên của rãnh bên phải.'

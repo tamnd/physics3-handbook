@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-07-exr-struck.py in Vietnamese.
+'struck': 'gõ'
+'plucked': 'gảy'
+'Bars of the energy of each mode, relative to mode 1, for the modes 1 to 12 of a guitar string, all excited at an eighth of the length. Highlighted bars for a strike rise from 1 at mode 1 to a peak of 6.8 at mode 4, fall to zero at mode 8, and rise again to 6.6 at mode 12. Dots for a pluck fall from 1 at mode 1 to below 0.05 from mode 7 on.': 'Các cột năng lượng của từng mode so với mode 1, cho các mode 1 tới 12 của một dây đàn guitar, kích thích ở một phần tám chiều dài. Các cột tô màu cho cú gõ tăng từ 1 ở mode 1 tới đỉnh 6,8 ở mode 4, giảm về 0 ở mode 8, rồi lại tăng tới 6,6 ở mode 12. Các chấm cho cú gảy giảm từ 1 ở mode 1 xuống dưới 0,05 từ mode 7 trở đi.'

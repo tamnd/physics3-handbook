@@ -1368,55 +1368,60 @@
 - id: boundary-conditions-for-light
   term:
     en: boundary conditions for light
-  home: E3/06-fresnel
+    vi: điều kiện biên của ánh sáng
+  home: E3/06-fresnel/01-frs-boundary
   prerequisites: [plane-wave, refraction]
 - id: s-polarization
   term:
     en: s-polarization
     vi: phân cực s
-  home: E3/06-fresnel
-  prerequisites: [boundary-conditions-for-light]
+  home: E3/06-fresnel/01-frs-boundary
+  prerequisites: [linear-polarization, refraction]
 - id: p-polarization
   term:
     en: p-polarization
     vi: phân cực p
-  home: E3/06-fresnel
-  prerequisites: [boundary-conditions-for-light]
+  home: E3/06-fresnel/01-frs-boundary
+  prerequisites: [linear-polarization, refraction]
 - id: fresnel-equations
   term:
     en: Fresnel equations
     vi: công thức Fresnel
-  home: E3/06-fresnel
-  prerequisites: [s-polarization, p-polarization]
+  home: E3/06-fresnel/02-frs-coefficients
+  prerequisites: [s-polarization, p-polarization, boundary-conditions-for-light]
 - id: reflectance
   term:
     en: reflectance
     vi: độ phản xạ
-  home: E3/06-fresnel
+  home: E3/06-fresnel/03-frs-energy
   prerequisites: [fresnel-equations, irradiance]
 - id: transmittance
   term:
     en: transmittance
     vi: độ truyền qua
-  home: E3/06-fresnel
+  home: E3/06-fresnel/03-frs-energy
   prerequisites: [fresnel-equations, irradiance]
 - id: brewster-angle
   term:
     en: Brewster angle
     vi: góc Brewster
-  home: E3/06-fresnel
+  forms:
+    en: ["Brewster's angle"]
+  home: E3/06-fresnel/04-frs-brewster
   prerequisites: [fresnel-equations]
 - id: evanescent-wave
   term:
     en: evanescent wave
+    vi: sóng phù du
   forms:
     en: [evanescent waves]
-  home: E3/06-fresnel
+  home: E3/06-fresnel/05-frs-tir
   prerequisites: [total-internal-reflection, fresnel-equations]
 - id: frustrated-total-internal-reflection
   term:
     en: frustrated total internal reflection
-  home: E3/06-fresnel
+    vi: phản xạ toàn phần bị cản trở
+  home: E3/06-fresnel/05-frs-tir
   prerequisites: [evanescent-wave]
 - id: two-beam-interference
   term:

@@ -2,7 +2,7 @@
 title: Changing velocity
 ---
 
-Chapter 2 measured how fast the position of an object changes. This section measures, in the same way, how fast its velocity changes, with a sign.
+Chapter 2 measured how fast the position of an object changes. How fast does its velocity change? This section measures it in the same way, with a sign.
 
 ## The rate of change of velocity
 
@@ -16,7 +16,7 @@ The **acceleration** of an object that moves along a line is the rate at which i
 $$ a = \frac{\Delta v}{\Delta t}. $$ {#eq:acc-definition}
 Its unit is the unit of velocity divided by the unit of time, (m/s)/s, which is written m/s² and read "metres per second squared". An acceleration of \qty{2.5}{m/s^2} means that the velocity changes by \qty{2.5}{m/s} in each second.
 
-The velocity of the car in @fig:acc-velocity-steps changes by equal amounts in equal times. Its acceleration is then *constant*, and @eq:acc-definition gives the same value for any interval. If the velocity changes by unequal amounts in equal times, $\Delta v / \Delta t$ is only the average acceleration over the interval, as $\bar v$ was the average velocity in @sec:vel-average. @sec:acc-velocity-graphs finds the acceleration at one instant.
+The velocity of the car in @fig:acc-velocity-steps changes by equal amounts in equal times. Its acceleration is then *constant*, and @eq:acc-definition gives the same value for any interval. If the velocity changes by unequal amounts in equal times, $\Delta v / \Delta t$ is only the average acceleration over the interval, like $\bar v$ in @sec:vel-average. @sec:acc-velocity-graphs finds the acceleration at one instant.
 
 In everyday speech "to accelerate" means "to go faster". In physics an acceleration is any change of velocity. Slowing down is an acceleration too, and so is a change of direction, which Chapter 5 treats for motion in a plane.
 
@@ -46,9 +46,9 @@ Whether an object speeds up or slows down depends on the signs of both $v$ and $
 The four cases of the signs of the velocity $v$ (open arrow) and the acceleration $a$ (thin arrow) of a car on a road, with the axis $x$ to the right. Compare the two arrows in each panel with the words above them.
 :::
 
-The rule is: an object speeds up when $v$ and $a$ have the same sign, and it slows down when they have opposite signs. The rule holds at each instant at which $v$ is not zero. At an instant with $v = 0$, the object is at rest for that instant, and the sign of $a$ tells in which direction it starts to move.
+The rule is: an object speeds up when $v$ and $a$ have the same sign, and it slows down when they have opposite signs. The rule holds at each instant at which $v$ is not zero. At an instant with $v = 0$, the object is at rest for that instant. The sign of $a$ then tells in which direction it starts to move.
 
-So a negative acceleration does not always mean slowing down. This answers the Predict box at the start of the chapter. Car A drives east, in the positive direction, and slows down: its velocity falls toward zero, and its acceleration is negative. Car B drives west: its velocity is negative, and as the car slows down the velocity rises toward zero, so its acceleration is positive. The sign of an acceleration depends on the positive direction that you choose. The words "speeds up" and "slows down" do not.
+Does a negative acceleration always mean slowing down? No, and this answers the Predict box at the start of the chapter. Car A drives east, in the positive direction, and slows down: its velocity falls toward zero, and its acceleration is negative. Car B drives west: its velocity is negative, and as the car slows down the velocity rises toward zero, so its acceleration is positive. The sign of an acceleration depends on the positive direction that you choose, but the words "speeds up" and "slows down" do not.
 
 ::: example ex:acc-cyclist (A cyclist brakes)
 A cyclist rides along a straight road at \qty{8}{m/s} and brakes to rest in \qty{2}{s}, @fig:acc-cyclist. Take the direction of the ride as positive, and suppose that the acceleration is constant. Find the acceleration and the distance that the cyclist covers while braking.

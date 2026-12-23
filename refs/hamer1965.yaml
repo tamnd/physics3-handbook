@@ -1,0 +1,9 @@
+key: hamer1965
+type: report
+authors: [Walter J. Hamer]
+title: "Standard Cells: Their Construction, Maintenance, and Characteristics"
+publisher: "National Bureau of Standards Monograph 84, Washington"
+year: 1965
+url: "https://nvlpubs.nist.gov/nistpubs/Legacy/MONO/nbsmonograph84.pdf"
+open: true
+note: "Cadmium standard cells. T1 Chapter 10 takes from it the formula of the voltage against the temperature between 0 °C and 40 °C, without its small cubic term."

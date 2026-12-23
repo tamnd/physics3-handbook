@@ -23,7 +23,7 @@ title: Solutions
 1. $\sqrt{5^2 + 12^2} = \sqrt{169} = \qty{13}{m/s}$.
 2. $v_y^2 = 10^2 - 6^2 = 64$, so $v_y = \qty{8}{m/s}$ or $v_y = \qty{-8}{m/s}$.
 3. Yes: 4 for 6 is the same ratio as 2 for 3. No: 3 up for 2 across is a steeper direction.
-4. No. The perpendicular parts of a vector lie along the axes $x$ and $y$, and a drawing shows that the two vectors are not at a right angle. Add the parts instead: the sum has $v_x = 3 + 1 = \qty{4}{m/s}$ and $v_y = 2 + 4 = \qty{6}{m/s}$, so its size is $\sqrt{4^2 + 6^2} = \sqrt{52} = \qty{7.21}{m/s}$.
+4. No. The perpendicular parts of a vector lie along the axes $x$ and $y$. A drawing shows that the two vectors are not at a right angle. Add the parts instead: the sum has $v_x = 3 + 1 = \qty{4}{m/s}$ and $v_y = 2 + 4 = \qty{6}{m/s}$, so its size is $\sqrt{4^2 + 6^2} = \sqrt{52} = \qty{7.21}{m/s}$.
 :::
 
 ::: answer chk:tdm-relative
@@ -42,7 +42,7 @@ title: Solutions
 ::: answer chk:tdm-horizontal-launch
 1. The time in the air stays the same, because it depends on $h$ and $g$ only. The range doubles.
 2. The table of \qty{1.80}{m} is four times as high, so its ball lands twice as far out.
-3. @eq:tdm-range needs a horizontal launch, $v_y = 0$ at the start, from the height $h$ above the floor. A ball thrown up at a slant from the ground has $v_y > 0$ at the start and $h = 0$, so the time in the air is not $\sqrt{2h/g}$.
+3. @eq:tdm-range needs a horizontal launch, $v_y = 0$ at the start, from the height $h$ above the floor. A ball thrown up at a slant from the ground has $v_y > 0$ at the start and $h = 0$. So its time in the air is not $\sqrt{2h/g}$.
 :::
 
 ::: answer chk:tdm-table-lab
