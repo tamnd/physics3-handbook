@@ -39,7 +39,7 @@ def panel(c, cb):
     f.curve(lambda t: tf - (tf - T_W) * math.exp(-1.5 * t), color="accent", width=style.CURVE)
     c.segment(f(0, tf), f(5, tf), color="muted", width=style.CTRL, dash="dashed")
     c.label(f(5, tf), f"{tf:.1f}\\,^\\circ\\mathrm{{C}}", pos="above left", size="footnotesize")
-    c.text(f(0.55, 60), "block", pos="right", size="footnotesize")
+    c.text(f(0.8, 78), "block", pos="right", size="footnotesize")
     c.text(f(0.6, T_W), "water", pos="right", size="footnotesize")
 
 

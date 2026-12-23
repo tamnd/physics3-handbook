@@ -1,0 +1,9 @@
+# The labels of figs/T1/t1-06-four-strokes.py in Vietnamese.
+'(a)~intake': '(a)~nạp'
+'(b)~compression': '(b)~nén'
+'(c)~power': '(c)~sinh công'
+'(d)~exhaust': '(d)~xả'
+'inlet': 'nạp'
+'outlet': 'xả'
+'spark': 'tia lửa'
+'Four drawings of one cylinder of a petrol engine, side by side. Each shows the cylinder head with an inlet valve on the left, an outlet valve on the right and a spark plug in the middle, and below them the piston, its rod and the crank. (a) Intake: the piston moves down, the inlet valve is open and the fresh mixture flows in. (b) Compression: the piston moves up with both valves closed. (c) Power: a spark at the plug, the hot gas fills the cylinder and pushes the piston down. (d) Exhaust: the piston moves up and pushes the burnt gas out through the open outlet valve.': 'Bốn hình vẽ cạnh nhau của một xilanh trong động cơ xăng. Mỗi hình có nắp xilanh với van nạp bên trái, van xả bên phải và bugi ở giữa, bên dưới là pit-tông, thanh truyền và tay quay. (a) Nạp: pit-tông đi xuống, van nạp mở và hỗn hợp mới chảy vào. (b) Nén: pit-tông đi lên, cả hai van đóng. (c) Sinh công: tia lửa ở bugi, khí nóng đầy xilanh và đẩy pit-tông đi xuống. (d) Xả: pit-tông đi lên và đẩy khí đã cháy ra qua van xả đang mở.'
