@@ -68,11 +68,15 @@ phbFigure("ssm-wick-front", (function () {
       out.push(poly("path", full, "stroke-width:1.4"));
       out.push(poly("line", law, "stroke-width:1;stroke-dasharray:4 3"));
       out.push(ln("muted", X0, Y(v.hj), X1, Y(v.hj), "stroke-dasharray:1.2 2;stroke-linecap:round"));
-      out.push(tx("lab", X1 - 4, Y(v.hj) - 5, it("h") + sub("J"), "end", "fill:var(--ink-3,#6b6b6b)"));
-      if (tend < TMAX) out.push(tx("lab", X(tend) + 7, YT + 4, en ? "root law" : "định luật căn bậc hai", "start"));
+      out.push(tx("lab", X1 + 3, Y(v.hj) + 3.5, it("h") + sub("J"), "start", "fill:var(--ink-3,#6b6b6b)"));
+      // the name of the root law above the frame, where the dashed line leaves it
+      var name = en ? "root law" : "định luật căn bậc hai", right = X(tend) + 7 + 6.16 * name.length < W - 2;
+      if (tend < TMAX) out.push(tx("lab", X(tend) + (right ? 7 : -7), YT - 4, name, right ? "start" : "end"));
       // the front and the root law at the time of the reader
-      out.push('<circle class="body" cx="' + f(X(60 * v.t)) + '" cy="' + f(Y(Math.min(m.hr, HMAX))) + '" r="3"' +
-        ' style="stroke-width:1"/>');
+      if (m.hr <= HMAX) {
+        out.push('<circle class="body" cx="' + f(X(60 * v.t)) + '" cy="' + f(Y(m.hr)) + '" r="3"' +
+          ' style="stroke-width:1"/>');
+      }
       out.push('<circle class="path" cx="' + f(X(60 * v.t)) + '" cy="' + f(Y(m.h)) + '" r="5"' +
         ' style="stroke-width:1.5"/>');
       return out.join("");

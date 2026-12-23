@@ -46,6 +46,57 @@ phbFigure("ssm-collapse", (function () {
     for (var i = 0; i <= 100; i++) pts.push([XR(i / 20), Y(c(i / 20))]);
     return pts;
   }
+  // does the segment from p to q cross the box b = [x0, y0, x1, y1] (Liang and Barsky)
+  function seg(p, q, b) {
+    var t0 = 0, t1 = 1, dx = q[0] - p[0], dy = q[1] - p[1];
+    var pq = [[-dx, p[0] - b[0]], [dx, b[2] - p[0]], [-dy, p[1] - b[1]], [dy, b[3] - p[1]]];
+    for (var i = 0; i < 4; i++) {
+      var u = pq[i][0], w = pq[i][1];
+      if (u === 0) { if (w < 0) return false; continue; }
+      var r = w / u;
+      if (u < 0) { if (r > t1) return false; if (r > t0) t0 = r; }
+      else { if (r < t0) return false; if (r < t1) t1 = r; }
+    }
+    return true;
+  }
+  // the names of the four grey profiles on the left: the nearest place to the one of the still (above right of the
+  // curve, or below left for 1 h) whose box (0.56 em a character, 0.75 em above the base line and 0.22 em below)
+  // meets no grey curve, no axis, no name before and not the time at the upper right; found once for each language
+  var PLACED = {};
+  function place(en) {
+    var key = en ? "en" : "vi";
+    if (PLACED[key]) return PLACED[key];
+    var curves = TS.map(left), boxes = [[L1 - 60, YT - 6, L1, YT + 7]], res = [];
+    function free(b) {
+      if (b[0] < L0 + 2 || b[2] > L1 || b[1] < YT || b[3] > YB - 2) return false;
+      if (boxes.some(function (c) { return c[2] > b[0] && c[0] < b[2] && c[3] > b[1] && c[1] < b[3]; })) return false;
+      return !curves.some(function (pts) {
+        for (var i = 0; i + 1 < pts.length; i++) if (seg(pts[i], pts[i + 1], b)) return true;
+        return false;
+      });
+    }
+    TS.forEach(function (th, j) {
+      var name = th + (en ? " h" : " giờ"), w = 6.16 * name.length, cand = [];
+      for (var e = 0.3; e <= 3.61; e += 0.05) {
+        [j === 0 ? 0 : 1, j === 0 ? 1 : 0].forEach(function (k, r) {
+          cand.push({ e: e, k: k, d: Math.abs(e - ELAB[j]) + 0.3 * r });
+        });
+      }
+      cand.sort(function (a, b) { return a.d - b.d; });
+      var best = null;
+      for (var i = 0; i < cand.length && !best; i++) {
+        var x = XL(cand[i].e * scale(th)), y = Y(c(cand[i].e));
+        var o = cand[i].k ? { x: x + 4, y: y - 5, anchor: "start" } : { x: x - 4, y: y + 13, anchor: "end" };
+        var x0 = o.anchor === "start" ? o.x : o.x - w, b = [x0, o.y - 8.25, x0 + w, o.y + 2.42];
+        if (free(b)) { best = o; boxes.push(b); }
+      }
+      best = best || { x: XL(ELAB[j] * scale(th)) + 4, y: Y(c(ELAB[j])) - 5, anchor: "start" };
+      best.name = name;
+      res.push(best);
+    });
+    PLACED[key] = res;
+    return res;
+  }
   function frame(out, X0, X1, X, xt, xl, t) {
     xt.forEach(function (x) {
       out.push(ln("grid", X(x), YB, X(x), YT), ln("tick", X(x), YB, X(x), YB + 4));
@@ -73,11 +124,7 @@ phbFigure("ssm-collapse", (function () {
         out.push(poly("muted", left(th), "stroke-width:1;" + DASH[j]));
         out.push(poly("muted", right(), "stroke-width:1;" + DASH[j]));
       });
-      TS.forEach(function (th, j) {
-        var e = ELAB[j], x = XL(e * scale(th)), y = Y(c(e)), name = th + (en ? " h" : " giờ");
-        out.push(j === 0 ? tx("lab", x - 4, y + 13, name, "end", "fill:var(--ink-3,#6b6b6b)") :
-          tx("lab", x + 4, y - 6, name, "start", "fill:var(--ink-3,#6b6b6b)"));
-      });
+      place(en).forEach(function (b) { out.push(tx("lab", b.x, b.y, b.name, b.anchor, "fill:var(--ink-3,#6b6b6b)")); });
       out.push(tx("lab", XR(1.6) + 5, Y(c(1.6)) - 7, en ? "1, 4, 16 and 64 h" : "1, 4, 16 và 64 giờ", "start",
         "fill:var(--ink-3,#6b6b6b)"));
       // the profile of the reader and the ring at the height x

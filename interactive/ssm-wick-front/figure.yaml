@@ -17,7 +17,7 @@ inputs:
       en: "Height of Jurin, <var>h</var><sub>J</sub> (cm)"
       vi: "Độ cao Jurin, <var>h</var><sub>J</sub> (cm)"
     min: 6
-    max: 20
+    max: 15
     step: 0.5
     start: 12
 readout:
