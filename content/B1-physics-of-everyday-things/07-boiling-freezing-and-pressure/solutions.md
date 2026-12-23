@@ -30,6 +30,18 @@ title: Solutions
 3. $\qty{99.97}{°C} - \qty{3.3}{K/km} \times \qty{0.60}{km} = \qty{98.0}{°C}$.
 :::
 
+::: answer chk:bol-pressure-cooker
+1. The weight is $\qty{0.100}{kg} \times \qty{9.81}{m/s^2} = \qty{0.981}{N}$, and the vent has $A = \qty{7.07e-6}{m^2}$. So $mg/A = \qty{139}{kPa}$.
+2. When the weight lifts, steam escapes, and the pressure inside falls below $p_\mathrm{a} + mg/A$. The weight drops back and closes the vent, and the steam builds up again. So the weight lifts and falls over and over.
+3. The egg is slow because heat must creep into it by conduction, and hotter water speeds that only through a logarithm. Beans wait for a chemical change, whose rate grows steeply with the temperature, about four times over $\qty{20.5}{K}$.
+:::
+
+::: answer chk:bol-freezing
+1. Ten atmospheres are $\qty{1.013e6}{Pa}$. The melting point changes by $\qty{-7.41e-8}{K/Pa} \times \qty{1.013e6}{Pa} = \qty{-0.075}{K}$: it falls by $\qty{0.075}{K}$.
+2. $b = 0.10/(0.90 \times \qty{0.05844}{kg/mol}) = \qty{1.9013}{mol/kg}$, so $\Delta T_\mathrm{f} = 2 \times \qty{1.857}{K kg/mol} \times \qty{1.9013}{mol/kg} = \qty{7.06}{K}$. The model gives $\qty{-7.06}{°C}$ and the data $\qty{-6.61}{°C}$, so the model is too cold by $\qty{0.45}{K}$.
+3. At $\qty{-21.2}{°C}$ the brine holds all the salt it can. Any colder, and the brine itself freezes into ice and salt. With no liquid left, no more ice can melt into it, so nothing takes up more heat.
+:::
+
 ## Problems
 
 ::: answer exr:bol-lift
@@ -184,4 +196,142 @@ so $T_\mathrm{b} = \qty{369.74}{K} = \qty{96.59}{°C}$.
 (c) Half of $\qty{1.5}{kW}$ is $\qty{750}{W}$, so $t = \qty{327.7}{kJ}/\qty{0.750}{kW} = \qty{437}{s}$, about $\qty{7.3}{min}$.
 
 (d) The taste comes out of the leaves faster in hotter water. At $\qty{71.8}{°C}$ it comes out slowly, so tea made in the same time is weak.
+:::
+
+::: answer exr:bol-valve
+(a) $\qty{154.56}{kPa}$. (b) $\qty{112.40}{°C}$, $\qty{0.15}{K}$ above the data. (c) $\qty{109.17}{°C}$, $\qty{0.13}{K}$ above the data. (d) See the solution.
+:::
+
+::: solution exr:bol-valve
+(a) $p = \qty{84.56}{kPa} + \qty{70}{kPa} = \qty{154.56}{kPa}$.
+
+(b) As in @ex:bol-fansipan-boiling, $R/(L_\mathrm{v}M) = \qty{2.0458e-4}{K^{-1}}$ and $1/T_1 = 1/\qty{373.12}{K} = \qty{2.68010e-3}{K^{-1}}$. With $\ln(154.56/101.325) = 0.42224$, @eq:bol-cc-boiling gives
+$$ \frac{1}{T_\mathrm{b}} = \qty{2.68010e-3}{K^{-1}} - \qty{2.0458e-4}{K^{-1}} \times 0.42224 = \qty{2.59372e-3}{K^{-1}} , $$
+so $T_\mathrm{b} = \qty{385.55}{K} = \qty{112.40}{°C}$. That is $\qty{0.15}{K}$ above the data.
+
+(c) Inside, $p = \qty{68.86}{kPa} + \qty{70}{kPa} = \qty{138.86}{kPa}$, and $\ln(138.86/101.325) = 0.31513$. Then $1/T_\mathrm{b} = \qty{2.61563e-3}{K^{-1}}$, so $T_\mathrm{b} = \qty{382.32}{K} = \qty{109.17}{°C}$. That is $\qty{0.13}{K}$ above the data.
+
+(d) The valve holds the inside a fixed amount above the outside. Where the air presses less, the inside presses less too, and the water boils cooler. From Đà Lạt to Fansipan the cooker loses $\qty{3.2}{K}$.
+:::
+
+::: answer exr:bol-cooker-egg
+(a) $\qty{798}{s}$, or $\qty{13.3}{min}$. (b) 45 percent shorter than the open pot on Fansipan, and $\qty{3.6}{min}$ shorter than an open pot at $\qty{100}{°C}$.
+:::
+
+::: solution exr:bol-cooker-egg
+(a) By @eq:cok-egg-time,
+$$ t = \qty{398.4}{s} \times \ln\frac{2 \times (114.9 - 4)}{114.9 - 85} = \qty{398.4}{s} \times \ln 7.418 = \qty{398.4}{s} \times 2.004 = \qty{798}{s} , $$
+or $\qty{13.3}{min}$. This is more than $\tau$, so the first term is enough.
+
+(b) In the open pot on Fansipan the egg takes $\qty{24.2}{min}$, so the cooker saves $\qty{10.9}{min}$, or 45 percent. It even beats an open pot at $\qty{100}{°C}$, which takes $\qty{16.9}{min}$, by $\qty{3.6}{min}$.
+:::
+
+::: answer exr:bol-flash
+(a) 0.0470, or 4.7 percent. (b) $\qty{94}{g}$ and $\qty{226}{L}$. (c) 0.0465. (d) See the solution.
+:::
+
+::: solution exr:bol-flash
+(a) Each kilogram of water gives up $482.2 - 374.9 = \qty{107.3}{kJ}$ as it cools to the new boiling point. This boils off $\qty{107.3}{kJ}/(\qty{2283.8}{kJ/kg}) = \qty{0.0470}{kg}$, so the fraction is 0.0470.
+
+(b) The mass is $0.0470 \times \qty{2.0}{kg} = \qty{0.094}{kg}$, or $\qty{94}{g}$. Its volume is $\qty{0.094}{kg}/(\qty{0.416}{kg/m^3}) = \qty{0.226}{m^3}$, or $\qty{226}{L}$.
+
+(c) The water cools by $114.9 - 89.5 = \qty{25.4}{K}$, so $c\,\Delta T/L_\mathrm{v} = \qty{4.184}{kJ/(kg K)} \times \qty{25.4}{K}/(\qty{2283.8}{kJ/kg}) = 0.0465$. The heat capacity of hot water is a little more than $\qty{4184}{J/(kg K)}$, so this estimate falls 1 percent short.
+
+(d) On Fansipan the water falls by $\qty{25.4}{K}$, against $\qty{20.5}{K}$ in Hanoi, because the open boiling point is lower. The latent heat is only 1 percent larger, so more water boils. The steam is also less dense, so it fills a larger volume.
+:::
+
+::: answer exr:bol-rate
+(a) $E = \qty{82.4}{kJ/mol}$. (b) 4.0, against 4.1. (c) 6.0, against 5.8; the cooker saves more on Fansipan.
+:::
+
+::: solution exr:bol-rate
+(a) The rate at $T_2$ divided by the rate at $T_1$ is $\exp[(E/R)(1/T_1 - 1/T_2)]$. Setting this to 2 gives
+$$ \frac{E}{R} = \frac{\ln 2}{1/\qty{373.15}{K} - 1/\qty{383.15}{K}} = \frac{0.6931}{\qty{6.9945e-5}{K^{-1}}} = \qty{9910}{K} , $$
+so $E = \qty{8.314}{J/(mol K)} \times \qty{9910}{K} = \qty{82.4}{kJ/mol}$.
+
+(b) Between $\qty{373.09}{K}$ and $\qty{393.53}{K}$, $1/T_1 - 1/T_2 = \qty{1.3922e-4}{K^{-1}}$. The exponent is $\qty{9910}{K} \times \qty{1.3922e-4}{K^{-1}} = 1.380$, and $e^{1.380} = 3.97$, about 4.0. The rule of doubling gives 4.1. The two agree within 4 percent.
+
+(c) Between $\qty{362.65}{K}$ and $\qty{388.07}{K}$, $1/T_1 - 1/T_2 = \qty{1.8062e-4}{K^{-1}}$. The exponent is 1.790, and $e^{1.790} = 5.99$. The rule of doubling gives $2^{2.54} = 5.8$. The cooker adds more kelvins on Fansipan, and each one counts for a bit more at a lower temperature, so it saves more time there.
+:::
+
+::: answer exr:bol-skater
+(a) $\qty{1.96}{MPa}$. (b) $\qty{-0.15}{K}$. (c) $\qty{-0.44}{K}$. (d) No.
+:::
+
+::: solution exr:bol-skater
+(a) The weight is $\qty{60}{kg} \times \qty{9.81}{m/s^2} = \qty{588.6}{N}$, on $\qty{0.10}{m} \times \qty{0.003}{m} = \qty{3.0e-4}{m^2}$. So $p = \qty{1.96e6}{Pa}$, or $\qty{1.96}{MPa}$.
+
+(b) $\Delta T = \qty{-7.41e-8}{K/Pa} \times \qty{1.96e6}{Pa} = \qty{-0.145}{K}$, about $\qty{-0.15}{K}$.
+
+(c) The area is a third as large, so $p = \qty{5.89}{MPa}$ and $\Delta T = \qty{-0.44}{K}$.
+
+(d) To melt ice at $\qty{-5}{°C}$ the melting point must fall by $\qty{5}{K}$. That needs $\qty{5}{K}/(\qty{7.41e-8}{K/Pa}) = \qty{67}{MPa}$, more than ten times the pressure under the edge. Pressure cannot do it by itself.
+:::
+
+::: answer exr:bol-sea
+(a) $\qty{0.6206}{mol/kg}$. (b) $\qty{-2.30}{°C}$, $\qty{0.23}{K}$ colder than the data. (c) $\qty{100.61}{°C}$.
+:::
+
+::: solution exr:bol-sea
+(a) A kilogram of sea water holds $\qty{0.035}{kg}$ of salt in $\qty{0.965}{kg}$ of water, so $b = 0.035/(0.965 \times \qty{0.05844}{kg/mol}) = \qty{0.6206}{mol/kg}$.
+
+(b) $\Delta T_\mathrm{f} = 2 \times \qty{1.857}{K kg/mol} \times \qty{0.6206}{mol/kg} = \qty{2.30}{K}$, so the model gives $\qty{-2.30}{°C}$. The data give $\qty{-2.07}{°C}$, so the model is $\qty{0.23}{K}$ too cold.
+
+(c) $\Delta T_\mathrm{b} = 2 \times \qty{0.513}{K kg/mol} \times \qty{0.6206}{mol/kg} = \qty{0.64}{K}$, so sea water boils at $\qty{99.97}{°C} + \qty{0.64}{K} = \qty{100.61}{°C}$.
+:::
+
+::: answer exr:bol-freezing-derive
+(a) to (c) See the solution. (d) $x_\mathrm{s} = 0.03143$ and $\Delta T_\mathrm{f} = \qty{3.24}{K}$, nearer the data than $\qty{3.34}{K}$.
+:::
+
+::: hint exr:bol-freezing-derive
+(a) Set the two vapour pressures equal and take the logarithm. (b) Use $\ln(1 - x) \approx -x$ for small $x$, and $T\,T_\mathrm{f} \approx T_\mathrm{f}^2$. (c) Put $x_\mathrm{s} \approx ibM$ into the result of (b); the factor $M$ cancels.
+:::
+
+::: solution exr:bol-freezing-derive
+(a) The balance is $x_\mathrm{w}\,p_\mathrm{s}(T) = p_\mathrm{ice}(T)$, so $x_\mathrm{w} = p_\mathrm{ice}/p_\mathrm{s} = \exp[-(L_\mathrm{f}M/R)(1/T - 1/T_\mathrm{f})]$. Take the logarithm of both sides.
+
+(b) For small $x_\mathrm{s}$, $\ln x_\mathrm{w} = \ln(1 - x_\mathrm{s}) \approx -x_\mathrm{s}$. Near $T_\mathrm{f}$, $1/T - 1/T_\mathrm{f} = (T_\mathrm{f} - T)/(T\,T_\mathrm{f}) \approx \Delta T_\mathrm{f}/T_\mathrm{f}^2$. So $x_\mathrm{s} \approx L_\mathrm{f}M\,\Delta T_\mathrm{f}/(RT_\mathrm{f}^2)$, which gives $\Delta T_\mathrm{f} \approx RT_\mathrm{f}^2 x_\mathrm{s}/(L_\mathrm{f}M)$.
+
+(c) A kilogram of water holds $1/M$ moles of water and $ib$ moles of ions. When the ions are few, $x_\mathrm{s} = ib/(ib + 1/M) \approx ibM$. Then $\Delta T_\mathrm{f} \approx RT_\mathrm{f}^2\,ibM/(L_\mathrm{f}M) = i b\,RT_\mathrm{f}^2/L_\mathrm{f}$, which is @eq:bol-freezing.
+
+(d) A kilogram of brine holds $2 \times 0.050/0.05844 = \qty{1.711}{mol}$ of ions and $0.950/0.018015 = \qty{52.73}{mol}$ of water. So $x_\mathrm{s} = 1.711/54.44 = 0.03143$. Then
+$$ \Delta T_\mathrm{f} = \frac{\qty{8.314}{J/(mol K)} \times (\qty{273.15}{K})^2 \times 0.03143}{\qty{334e3}{J/kg} \times \qty{0.018015}{kg/mol}} = \qty{3.24}{K} . $$
+The short form $ibM = 0.03245$ counts the ions but leaves them out of the total, so it gives $\qty{3.34}{K}$. The form of (b) is nearer the data, $\qty{3.03}{K}$.
+:::
+
+::: answer exr:bol-can-ice
+(a) $\qty{43.9}{kJ}$. (b) $\qty{0.131}{kg}$. (c) See the solution.
+:::
+
+::: solution exr:bol-can-ice
+(a) $Q = \qty{0.35}{kg} \times \qty{4184}{J/(kg K)} \times \qty{30}{K} = \qty{43.9}{kJ}$.
+
+(b) $m = \qty{43.9}{kJ}/(\qty{334}{kJ/kg}) = \qty{0.131}{kg}$.
+
+(c) Plain ice stays at $\qty{0}{°C}$, so the difference of temperature shrinks to nothing as the drink nears $\qty{0}{°C}$. Ice with salt is far colder, so the difference stays large and heat flows out faster. The brine also wets the whole can, while lumps of ice touch it only here and there.
+:::
+
+::: answer exr:bol-lab-i
+(a) $i = 1.67$. (b) $i = 1.81$. (c) See the solution.
+:::
+
+::: solution exr:bol-lab-i
+(a) $K_\mathrm{f}b = \qty{1.857}{K kg/mol} \times \qty{0.9006}{mol/kg} = \qty{1.672}{K}$, so $i = \qty{2.8}{K}/(\qty{1.672}{K}) = 1.67$.
+
+(b) $i = \qty{3.03}{K}/(\qty{1.672}{K}) = 1.81$. The simulated reading is $\qty{0.23}{K}$ off the data, and that moves $i$ by 0.14.
+
+(c) The ions carry opposite charges and pull on each other. Each ion keeps ions of the other sign a little nearer than at random, so they do not move as free particles. A brine of 5 percent is not a weak solution, and @eq:bol-freezing was made for weak ones.
+:::
+
+::: answer exr:bol-lab-pot
+(a) $\qty{1.88}{kPa}$. (b) $\qty{0.52}{K}$. (c) Yes, in a gentle boil.
+:::
+
+::: solution exr:bol-lab-pot
+(a) $\Delta p = \rho g d = \qty{958}{kg/m^3} \times \qty{9.81}{m/s^2} \times \qty{0.20}{m} = \qty{1880}{Pa}$, or $\qty{1.88}{kPa}$.
+
+(b) $\Delta T_\mathrm{b} = \qty{1.88}{kPa}/(\qty{3.62}{kPa/K}) = \qty{0.52}{K}$, twice the value for the depth of $\qty{10}{cm}$ in @sec:bol-boiling-point.
+
+(c) The difference is more than three times the $\qty{0.15}{K}$ that the thermometer resolves. In a rolling boil the water mixes, so the bottom stays near the boiling point of the surface. The probe sees the difference best in a gentle boil, held near the bottom.
 :::

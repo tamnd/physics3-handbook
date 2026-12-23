@@ -890,7 +890,7 @@ symbols:
         meaning: 'the mass of an animal'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
-        meaning: the mass of the air in a column, or of water
+        meaning: the mass of the air in a column, of water, or of the weight on a valve
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -1196,6 +1196,10 @@ symbols:
     meaning: the bound current per length on the surface of a magnetized body
     concept: bound-current
     volume: E1
+    local:
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the boiling-point constant
   - latex: '\mathbf{H}'
     macro: '\mathbf{H}'
     meaning: the magnetic field strength
@@ -1688,6 +1692,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the standard deviation of the residuals'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the slope of a line of $\ln p$ against $1/T$
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1853,7 +1860,7 @@ symbols:
         meaning: 'the parameter of the hyperbola, $2b^2/d$, or the power in the angle law $N \propto 1/\sin^p(\theta/2)$'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
-        meaning: the pressure of the air
+        meaning: the pressure of the air, or of the steam in a cooker
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -2492,7 +2499,7 @@ symbols:
         meaning: the area that the heat crosses
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
-        meaning: the area of the base of a column
+        meaning: the area of the base of a column, or of a vent
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2608,6 +2615,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the energy of an earthquake'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the energy per mole that a chemical change needs
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -3223,6 +3233,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal effusivity
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the amount of dissolved substance per kilogram of water
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -3511,6 +3524,10 @@ symbols:
     macro: 'i'
     meaning: the imaginary unit
     volume: F3
+    local:
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the number of particles from each formula unit
   - latex: 'z'
     macro: 'z'
     meaning: a complex number
@@ -3766,6 +3783,10 @@ symbols:
     macro: '\Delta v'
     meaning: change of velocity, v_\text{final} - v_\text{initial}
     volume: S14
+    local:
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the change in volume per kilogram in a change of phase
   - latex: 't_r'
     macro: 't_r'
     meaning: thinking time of the driver, from seeing a hazard to the start of braking
@@ -3870,6 +3891,10 @@ symbols:
     macro: '\Delta h'
     meaning: the height of a ride, from the fall of the air pressure
     volume: S14
+    local:
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the latent heat of a change of phase, per kilogram
   # S14 Motion and Newton's Laws, chapter 10
   - latex: 'F_f'
     macro: 'F_f'
@@ -4686,6 +4711,9 @@ symbols:
         meaning: the temperature of a fluid away from a surface
       - scope: T1
         meaning: the final temperature of a mixture
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the freezing point of pure water
   - latex: 'C_\mathrm{cal}'
     macro: 'C_\mathrm{cal}'
     meaning: the heat capacity of the vessel
@@ -6539,6 +6567,22 @@ symbols:
   - latex: 'h_\mathrm{l}'
     macro: 'h_\mathrm{l}'
     meaning: the enthalpy per kilogram of the liquid
+    volume: B1
+  - latex: 'p_\mathrm{a}'
+    macro: 'p_\mathrm{a}'
+    meaning: the pressure of the air outside a cooker
+    volume: B1
+  - latex: '\Delta T_\mathrm{f}'
+    macro: '\Delta T_\mathrm{f}'
+    meaning: the fall of the freezing point
+    volume: B1
+  - latex: '\Delta T_\mathrm{b}'
+    macro: '\Delta T_\mathrm{b}'
+    meaning: the rise of the boiling point
+    volume: B1
+  - latex: 'K_\mathrm{f}'
+    macro: 'K_\mathrm{f}'
+    meaning: the freezing-point constant
     volume: B1
   - latex: 'p_1'
     macro: 'p_1'

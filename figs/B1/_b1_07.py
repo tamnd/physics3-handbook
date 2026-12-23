@@ -102,3 +102,41 @@ def cc_pressure(t_c: float, lv: float = LV0, t1: float = TB0, p1: float = P0) ->
 
 # The places of the chapter: height in m.
 PLACES = (("Hanoi", 10.0), ("Đà Lạt", 1500.0), ("Fansipan", 3143.0), ("Everest", 8849.0))
+
+
+# Salt water (Section 5). Bodnar's fit of the freezing point depression theta in K against the salt by mass w in
+# percent, w = 1.78 theta - 0.0442 theta^2 + 0.000557 theta^3, from 0 to the eutectic at theta = 21.2 K (bodnar1993);
+# the ideal model theta = 2 K_f b with K_f = R T_f^2 / L_f (L_f per kilogram) and b the molality of NaCl.
+T_F = 273.15                     # K, the freezing point of pure water
+L_F = 334e3                      # J/kg, the latent heat of melting of ice
+K_F = R * T_F ** 2 / L_F         # K kg/mol, the freezing constant of water
+M_NACL = 0.05844                 # kg/mol
+THETA_E = 21.2                   # K, the depression at the eutectic
+assert round(K_F, 3) == 1.857
+
+
+def bodnar_w(theta: float) -> float:
+    """The salt by mass in percent at which salt water freezes theta K below 0 °C (bodnar1993)."""
+    return 1.78 * theta - 0.0442 * theta ** 2 + 0.000557 * theta ** 3
+
+
+W_E = bodnar_w(THETA_E)          # percent, the salt at the eutectic
+assert round(W_E, 1) == 23.2
+
+
+def bodnar_t(w: float) -> float:
+    """The freezing temperature in °C of salt water with w percent salt by mass, by bisection of bodnar_w."""
+    lo, hi = 0.0, THETA_E
+    for _ in range(60):
+        mid = (lo + hi) / 2
+        if bodnar_w(mid) < w:
+            lo = mid
+        else:
+            hi = mid
+    return -(lo + hi) / 2
+
+
+def ideal_t(w: float) -> float:
+    """The freezing temperature in °C of the ideal model, 2 K_f b, with w percent salt by mass."""
+    b = (w / 100) / ((1 - w / 100) * M_NACL)
+    return -2 * K_F * b
