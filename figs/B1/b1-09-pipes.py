@@ -42,6 +42,7 @@ def pipes(a, b):
         pair(a, y0, lambda s, n=n: abs(math.sin(n * math.pi * s)), "accent")
         a.label((LEN + 0.15, y0), "n = %d" % n, pos="right")
     a.view(-0.2, LEN + 0.9, -0.5, 2 * ROW + 0.5)
+    a.caption = "open at both ends"
     for i, n in enumerate((1, 3, 5)):
         y0 = (2 - i) * ROW
         pipe(b, y0, True)
@@ -49,3 +50,4 @@ def pipes(a, b):
         pair(b, y0, lambda s, n=n: abs(math.cos(n * math.pi * s / 2)), "accent")
         b.label((LEN + 0.15, y0), "n = %d" % n, pos="right")
     b.view(-0.2, LEN + 0.9, -0.5, 2 * ROW + 0.5)
+    b.caption = "closed at the left end"
