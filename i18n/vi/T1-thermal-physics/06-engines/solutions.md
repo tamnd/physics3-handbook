@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/06-engines/solutions.md
-source_hash: "da58637e"
+source_hash: "794d659d"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 ::: answer chk:eng-stirling
 1. $W_\mathrm{out} = nR\,(T_\mathrm{h} - T_\mathrm{c})\ln 2 = 0{,}010 \times 8{,}314 \times 100 \times 0{,}693 = \qty{5.76}{J}$.
 2. $\eta = 1 - 300/400 = 0{,}25$.
-3. Đường đẳng nhiệt nóng nhận $nRT_\mathrm{h}\ln 2 = \qty{23.05}{J}$, và việc làm nóng ở thể tích không đổi cần $\tfrac52 nR \times \qty{100}{K} = \qty{20.8}{J}$. Vậy $\eta = 5{,}76/43{,}8 = 0{,}131$.
+3. Đường đẳng nhiệt nóng nhận $nRT_\mathrm{h}\ln 2 = \qty{23.05}{J}$, và việc làm nóng ở thể tích không đổi cần $\tfrac52 nR \times \qty{100}{K} = \qty{20.8}{J}$. Vậy $\eta = 5{,}76/(23{,}05 + 20{,}8) = 0{,}131$.
 4. Công trong một vòng tỉ lệ với $T_\mathrm{h} - T_\mathrm{c}$. Khi nước nguội đi, mỗi vòng cho ít công hơn, trong khi ma sát vẫn lấy đi gần như cũ.
 :::
 
@@ -90,7 +90,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:eng-watt-duty
-(a) Một pao than toả ra $0{,}4536 \times \qty{30}{MJ} = \qty{13.6}{MJ}$. Với lượng than ấy, máy Newcomen sinh công $105000 \times \qty{1.356}{J} = \qty{0.142}{MJ}$, nên $\eta = 0{,}142/13{,}6 = 0{,}0105$. Máy của Watt sinh $320000 \times \qty{1.356}{J} = \qty{0.434}{MJ}$, nên $\eta = 0{,}032$. (b) $320/105 = 3{,}0$. (c) Với mỗi pao than, nhà máy biến $0{,}34 \times \qty{13.6}{MJ} = \qty{4.63}{MJ}$ thành công, tức $4{,}63 \times 10^6/1{,}356 = 3{,}4$ triệu pao-bộ.
+(a) Một pao than toả ra $0{,}4536 \times \qty{30}{MJ} = \qty{13.61}{MJ}$. Với lượng than ấy, máy Newcomen sinh công $105000 \times \qty{1.356}{J} = \qty{0.1424}{MJ}$, nên $\eta = 0{,}1424/13{,}61 = 0{,}0105$. Máy của Watt sinh $320000 \times \qty{1.356}{J} = \qty{0.434}{MJ}$, nên $\eta = 0{,}032$. (b) $320/105 = 3{,}0$. (c) Với mỗi pao than, nhà máy biến $0{,}34 \times \qty{13.61}{MJ} = \qty{4.63}{MJ}$ thành công, tức $4{,}63 \times 10^6/1{,}356 = 3{,}4$ triệu pao-bộ.
 :::
 
 ::: answer exr:eng-otto-table
@@ -170,7 +170,7 @@ $Q_\mathrm{h} = \gamma C_V (T_3 - T_2)$, $Q_\mathrm{c} = C_V (T_4 - T_1)$, $T_2 
 :::
 
 ::: solution exr:eng-ocean
-(a) $\eta_\mathrm{C} = 1 - 278{,}15/298{,}15 = 0{,}067$, và $\eta_\mathrm{CA} = 1 - \sqrt{278{,}15/298{,}15} = 0{,}034$. (b) Nhiệt lượng vào là $\qty{100}{MW}/0{,}03 = \qty{3.3}{GW}$, và $3{,}33 - 0{,}10 = \qty{3.2}{GW}$ đi vào nước sâu. (c) Nếu nước sâu ấm lên \qty{3}{K}, nó phải chảy với lưu lượng $3{,}2 \times 10^9/(4186 \times 3) = \qty{2.6e5}{kg/s}$, một dòng sông hơn \qty{250}{m^3} mỗi giây bơm lên từ đáy sâu. Máy bơm và đường ống tốn kém hơn số tiền mà nhiệt lượng không mất tiền tiết kiệm được.
+(a) $\eta_\mathrm{C} = 1 - 278{,}15/298{,}15 = 0{,}067$, và $\eta_\mathrm{CA} = 1 - \sqrt{278{,}15/298{,}15} = 0{,}034$. (b) Nhiệt lượng vào là $\qty{100}{MW}/0{,}03 = \qty{3.3}{GW}$, và $3{,}33 - 0{,}10 = \qty{3.2}{GW}$ đi vào nước sâu. (c) Nếu nước sâu ấm lên \qty{3}{K}, nó phải chảy với lưu lượng $3{,}2 \times 10^9/(4186 \times 3) = \qty{2.5e5}{kg/s}$, một dòng sông khoảng \qty{250}{m^3} mỗi giây bơm lên từ đáy sâu. Máy bơm và đường ống tốn kém hơn số tiền mà nhiệt lượng không mất tiền tiết kiệm được.
 :::
 
 ::: answer exr:eng-heat-rates

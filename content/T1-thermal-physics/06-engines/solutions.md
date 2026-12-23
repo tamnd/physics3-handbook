@@ -30,7 +30,7 @@ title: Solutions
 ::: answer chk:eng-stirling
 1. $W_\mathrm{out} = nR\,(T_\mathrm{h} - T_\mathrm{c})\ln 2 = 0.010 \times 8.314 \times 100 \times 0.693 = \qty{5.76}{J}$.
 2. $\eta = 1 - 300/400 = 0.25$.
-3. The hot isotherm takes in $nRT_\mathrm{h}\ln 2 = \qty{23.05}{J}$, and the warming at a fixed volume $\tfrac52 nR \times \qty{100}{K} = \qty{20.8}{J}$. So $\eta = 5.76/43.8 = 0.131$.
+3. The hot isotherm takes in $nRT_\mathrm{h}\ln 2 = \qty{23.05}{J}$, and the warming at a fixed volume $\tfrac52 nR \times \qty{100}{K} = \qty{20.8}{J}$. So $\eta = 5.76/(23.05 + 20.8) = 0.131$.
 4. The work in one turn is in proportion to $T_\mathrm{h} - T_\mathrm{c}$. As the water cools, each turn gives less work, while the friction takes about the same.
 :::
 
@@ -78,7 +78,7 @@ title: Solutions
 :::
 
 ::: solution exr:eng-inventors
-(a) The first engine gives out $1000 + 100 = \qty{1100}{J}$ for \qty{1000}{J} in, so it makes energy, against the first law. (b) The second gives out $400 + 600 = \qty{1000}{J}$, so the first law holds. Its efficiency is $400/1000 = 0.40$, but by @eq:eng-limit no engine between \qty{400}{K} and \qty{300}{K} beats $1 - 300/400 = 0.25$. (c) Only the second law can refuse the second claim. The chapter takes that law as an assumption, and Chapter 7 proves Carnot's theorem from it.
+(a) The first engine gives out $1000 + 100 = \qty{1100}{J}$ for \qty{1000}{J} in, so it makes energy, against the first law. (b) The second gives out $400 + 600 = \qty{1000}{J}$, so the first law holds. Its efficiency is $400/1000 = 0.40$, but by @eq:eng-limit no engine between \qty{400}{K} and \qty{300}{K} beats $1 - 300/400 = 0.25$. (c) Only the second law can refuse the second claim. The chapter takes that law as an assumption, and Chapter 7 derives Carnot's theorem from it.
 :::
 
 ::: answer exr:eng-watt-duty
@@ -86,7 +86,7 @@ title: Solutions
 :::
 
 ::: solution exr:eng-watt-duty
-(a) A pound of coal gives $0.4536 \times \qty{30}{MJ} = \qty{13.6}{MJ}$. Newcomen's engine gives $105000 \times \qty{1.356}{J} = \qty{0.142}{MJ}$ of work for it, so $\eta = 0.142/13.6 = 0.0105$. Watt's gives $320000 \times \qty{1.356}{J} = \qty{0.434}{MJ}$, so $\eta = 0.032$. (b) $320/105 = 3.0$. (c) The station turns $0.34 \times \qty{13.6}{MJ} = \qty{4.63}{MJ}$ of each pound into work, which is $4.63 \times 10^6/1.356 = 3.4$ million foot-pounds.
+(a) A pound of coal gives $0.4536 \times \qty{30}{MJ} = \qty{13.61}{MJ}$. Newcomen's engine gives $105000 \times \qty{1.356}{J} = \qty{0.1424}{MJ}$ of work for it, so $\eta = 0.1424/13.61 = 0.0105$. Watt's gives $320000 \times \qty{1.356}{J} = \qty{0.434}{MJ}$, so $\eta = 0.032$. (b) $320/105 = 3.0$. (c) The station turns $0.34 \times \qty{13.61}{MJ} = \qty{4.63}{MJ}$ of each pound into work, which is $4.63 \times 10^6/1.356 = 3.4$ million foot-pounds.
 :::
 
 ::: answer exr:eng-otto-table
@@ -166,7 +166,7 @@ $Q_\mathrm{h} = \gamma C_V (T_3 - T_2)$, $Q_\mathrm{c} = C_V (T_4 - T_1)$, $T_2 
 :::
 
 ::: solution exr:eng-ocean
-(a) $\eta_\mathrm{C} = 1 - 278.15/298.15 = 0.067$, and $\eta_\mathrm{CA} = 1 - \sqrt{278.15/298.15} = 0.034$. (b) The heat in is $\qty{100}{MW}/0.03 = \qty{3.3}{GW}$, and $3.33 - 0.10 = \qty{3.2}{GW}$ goes to the deep water. (c) If the deep water warms by \qty{3}{K}, it must flow at $3.2 \times 10^9/(4186 \times 3) = \qty{2.6e5}{kg/s}$. That is a river of more than \qty{250}{m^3} each second pumped up from the deep. The pumps and pipes cost more than the free heat saves.
+(a) $\eta_\mathrm{C} = 1 - 278.15/298.15 = 0.067$, and $\eta_\mathrm{CA} = 1 - \sqrt{278.15/298.15} = 0.034$. (b) The heat in is $\qty{100}{MW}/0.03 = \qty{3.3}{GW}$, and $3.33 - 0.10 = \qty{3.2}{GW}$ goes to the deep water. (c) If the deep water warms by \qty{3}{K}, it must flow at $3.2 \times 10^9/(4186 \times 3) = \qty{2.5e5}{kg/s}$. That is a river of about \qty{250}{m^3} each second, pumped up from far below. The pumps and pipes cost more than the free heat saves.
 :::
 
 ::: answer exr:eng-heat-rates
