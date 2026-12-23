@@ -12,7 +12,7 @@ A kitchen drawer holds the same puzzle in a smaller form. A metal spoon and a wo
 
 Chapter 3 defined heat as the energy that crosses a boundary because of a difference of temperature. It did not ask how fast the heat goes, and that is the question of this chapter. Heat has three ways to travel. In conduction it passes from molecule to molecule through a body at rest. In convection a moving fluid carries it. In radiation it crosses even empty space, as light and infrared do. We take the three in turn, and stop after the first to explain the two spoons. Then one equation follows the temperature inside a body as time goes on. It tells how long the warmth of summer takes to reach a cellar. At the end two mugs of hot water cool on a table, one of them under a lid, and their readings let us tell the ways of losing heat apart.
 
-The chapter uses the temperature of Chapter 1 and the heat of Chapter 3. B1, Chapter 6, follows heat into food with the same laws (@sec:cok-heat-flow). Here the examples are walls, windows, clothes and the ground.
+The chapter uses the temperature of Chapter 1 and the heat of Chapter 3. B1 follows heat into food with the same laws (@sec:cok-heat-flow). Here the examples are walls, windows, clothes and the ground.
 
 ## Goals
 

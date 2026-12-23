@@ -75,7 +75,7 @@ For one square metre the resistances are \qty{0.13}{m^2.K/W} inside, $0.30/0.19 
 :::
 
 ::: solution exr:htr-wind-window
-(a) The resistance of the outer layer falls from \qty{0.040}{m^2.K/W} to $1/60 = \qty{0.0167}{m^2.K/W}$. For the single pane the sum falls from \qty{0.1729}{m^2.K/W} to \qty{0.1495}{m^2.K/W}, so the loss grows by the factor $0.1729/0.1495 = 1.16$. For the double pane it falls from \qty{0.3457}{m^2.K/W} to \qty{0.3224}{m^2.K/W}, a factor of 1.07. (b) Brick and wool together make \qty{3.107}{m^2.K/W}, and the sum falls to \qty{3.084}{m^2.K/W}. The loss grows by \qty{0.8}{\%}. The outer layer is a tiny part of the whole. (c) The wind presses cold air in through the gaps round windows and doors, and warm air leaves on the other side of the house. That loss does not go through the walls at all, so strips of foam in the gaps help more than thicker glass.
+(a) The resistance of the outer layer falls from \qty{0.040}{m^2.K/W} to $1/60 = \qty{0.0167}{m^2.K/W}$. For the single pane the sum falls from \qty{0.1729}{m^2.K/W} to \qty{0.1495}{m^2.K/W}, so the loss grows by the factor $0.1729/0.1495 = 1.16$. For the double pane it falls from \qty{0.3457}{m^2.K/W} to \qty{0.3224}{m^2.K/W}, a factor of 1.07. (b) The brick, the wool and the two layers of air make \qty{3.107}{m^2.K/W}, and the sum falls to \qty{3.084}{m^2.K/W}. The loss grows by \qty{0.8}{\%}. The outer layer is a tiny part of the whole. (c) The wind presses cold air in through the gaps round windows and doors, and warm air leaves on the other side of the house. That loss does not go through the walls at all, so strips of foam in the gaps help more than thicker glass.
 :::
 
 ::: answer exr:htr-floors

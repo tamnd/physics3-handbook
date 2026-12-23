@@ -11,10 +11,10 @@ from _t1_05 import b, contact
 from phb.figlib import WIDE, figure
 from phb.figlib import physics as ph
 
-NAMES = [("foam", "polystyrene foam", "above right"), ("cork", "cork", "above right"), ("oak", "oak", "above right"),
+NAMES = [("foam", "polystyrene foam", "above right"), ("cork", "cork", "below left"), ("oak", "oak", "above right"),
          ("brick", "brick", "above right"), ("concrete", "concrete", "above right"),
-         ("steel", "stainless steel", "above right"), ("aluminium", "aluminium", "above"),
-         ("copper", "copper", "below")]
+         ("steel", "stainless steel", "above right"), ("aluminium", "aluminium", "below left"),
+         ("copper", "copper", "above right")]
 BS = b("skin")
 assert round(BS, -1) == 1180 and round(b("copper") / b("steel")) == 5 and contact("skin", 33, "steel", 20) < 22
 ALT = ("A graph of the contact temperature, from 20 to 33 degrees Celsius, against the thermal effusivity on a "

@@ -21,7 +21,7 @@ We find how the two work together by an estimate with the law of conduction. Say
 
 Set the two equal, and $\Delta T$ cancels:
 $$ \delta \approx \sqrt{\frac{k t}{\rho c}} . $$ {#eq:htr-depth}
-So the warmth goes in quickly at first and then ever more slowly: to reach twice as deep it needs four times as long. The heat that one square metre has taken up is
+The quotient $k/(\rho c)$ under the root is the *thermal diffusivity*, which B1 uses to time the cooking of food (@sec:cok-diffusion). The warmth goes in quickly at first and then ever more slowly: to reach twice as deep it needs four times as long. The heat that one square metre has taken up is
 $$ \frac{Q}{A} \approx \rho c\,\delta\,\Delta T = \sqrt{k\rho c}\;\Delta T\,\sqrt{t} . $$ {#eq:htr-uptake}
 All that the material brings to this heat is the product under the root. Write $b = \sqrt{k\rho c}$ for it. The name in books is the *thermal effusivity*. A large $b$ means a body that swallows heat at its surface, and a small $b$ a body that hardly takes any.
 

@@ -40,7 +40,7 @@ By @eq:htr-resistance a surface has the resistance $R = 1/(hA)$. So the values t
 
 ## Wind and clothes
 
-A thin layer of warm air clings to your skin as well. In still air a standing person has $h = \qty{3.4}{W/(m^2.K)}$ by convection, and in a wind of \qty{5}{m/s} about \qty{27}{W/(m^2.K)}, eight times as much [@dedear1997]. That is the reason why a windy day feels so much colder than a calm one. Weather services turn it into a *wind chill* temperature, for which B1, Chapter 4, gives the formula. The wind speeds up the loss, but it cannot cool a dry body below the temperature of the air. A thermometer reads the same in the wind and out of it.
+A thin layer of warm air clings to your skin as well. In still air a standing person has $h = \qty{3.4}{W/(m^2.K)}$ by convection, and in a wind of \qty{5}{m/s} about \qty{27}{W/(m^2.K)}, eight times as much [@dedear1997]. That is the reason why a windy day feels so much colder than a calm one. Weather services turn it into a *wind chill* temperature, for which B1 gives the formula (@sec:bdy-keeping-warm). The wind speeds up the loss, but it cannot cool a dry body below the temperature of the air. A thermometer reads the same in the wind and out of it.
 
 A blanket fights both kinds of loss. Its pockets of still air conduct badly, and its cloth keeps the wind away from the layer at the skin. The blanket gives out no heat of its own. The warmth comes from your body, which turns about \qty{100}{J} of food energy into heat every second. Wrap the same blanket round a block of ice, and it will slow the melting.
 
