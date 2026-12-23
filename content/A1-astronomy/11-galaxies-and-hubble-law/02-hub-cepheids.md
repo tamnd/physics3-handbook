@@ -5,14 +5,14 @@ title: Leavitt's law
 The star Z Lacertae, in the small constellation of the Lizard, never holds still. Gaia measured it 52 times in 992 days, and @fig:hub-light-curve folds those points onto one period of 10.886 days. The star brightens fast and fades slowly, and then the cycle repeats as regularly as a clock. A star with such a steady beat can measure the distance of a galaxy. This section shows how.
 
 ::: figure fig:hub-light-curve {fig=a1-11-light-curve width=0.8}
-The light curve of the Cepheid Z Lacertae from Gaia DR3 [@vallenari2023]: the 52 magnitudes in the band $G$, measured over 992 days and folded with the period of 10.886 days. Phase 0 is the brightest point. Each point is drawn twice, at its phase and one cycle later, so that two cycles show. The points span 0.73 magnitudes, from $G = 7.65$ to 8.38.
+The light curve of the Cepheid Z Lacertae from Gaia DR3 [@vallenari2023]. The 52 magnitudes in the band $G$, measured over 992 days, are folded with the period of 10.886 days. Phase 0 is the brightest point. Each point is drawn twice, at its phase and one cycle later, so that two cycles show. The points span 0.73 magnitudes, from $G = 7.65$ to 8.38.
 :::
 
 ## Stars with a steady beat
 
-A **Cepheid variable** is a giant or supergiant star that swells and shrinks with a fixed period, so that its light rises and falls in a regular cycle. The class takes its name from $\delta$ Cephei, whose changes John Goodricke found in 1784. It goes through one cycle in 5.4 days [@fraknoi2022, Section 19.3]. Most Cepheids have periods between 3 and 50 days, and their light changes by anything from a few percent to a factor of 10 [@fraknoi2022, Section 19.3].
+A **Cepheid variable** is a giant or supergiant star that swells and shrinks with a fixed period. Its light rises and falls in a regular cycle. The class takes its name from $\delta$ Cephei, whose changes John Goodricke found in 1784. It goes through one cycle in 5.4 days [@fraknoi2022, Section 19.3]. Most Cepheids have periods between 3 and 50 days, and their light changes by anything from a few percent to a factor of 10 [@fraknoi2022, Section 19.3].
 
-Z Lac is a typical member of the class. Over its cycle its flux in $G$ changes by a factor of 2, by @eq:tel-flux-ratio with 0.73 magnitudes. The 52 measurements span 91 cycles, so even a small error in the period adds up over the cycles and smears the curve, as @exr:hub-trial-period shows.
+Z Lac is a typical member of the class. Over its cycle its flux in $G$ changes by a factor of 2, by @eq:tel-flux-ratio with 0.73 magnitudes. The 52 measurements span 91 cycles. A small error in the period adds up over the cycles and smears the curve, as @exr:hub-trial-period shows.
 
 ## Leavitt's 25 stars
 
@@ -21,13 +21,13 @@ At Harvard College Observatory, Henrietta Swan Leavitt searched photographs of t
 Her reasoning is short. The stars of one cloud lie at nearly the same distance from us, so their fluxes compare as their luminosities. In her words, "their periods are apparently associated with their actual emission of light" [@leavitt1912, p. 3]. @fig:hub-leavitt plots her table in two ways. Against the period itself, the points bend in a curve. Against the logarithm of the period, they fall close to a straight line.
 
 ::: figure fig:hub-leavitt {fig=a1-11-leavitt width=1}
-Leavitt's 25 Cepheids of the Small Magellanic Cloud, from Table I of Harvard Circular 173 [@leavitt1912], in the data set `leavitt1912`: the photographic magnitude at maximum light (filled dots) and at minimum light (hollow dots), brighter upwards. (a) Against the period $P$, as in her first figure. (b) Against $\log_{10}(P/\qty{1}{d})$, as in her second figure. The lines are the least-squares fits of @lab:hub-leavitt, which are curves in (a).
+Leavitt's 25 Cepheids of the Small Magellanic Cloud, from Table I of Harvard Circular 173 [@leavitt1912], in the data set `leavitt1912`. The dots give the photographic magnitude at maximum light (filled) and at minimum light (hollow), brighter upwards. (a) Against the period $P$, as in her first figure. (b) Against $\log_{10}(P/\qty{1}{d})$, as in her second figure. The lines are the least-squares fits of @lab:hub-leavitt, which are curves in (a).
 :::
 
 Such a link between period and brightness is the **period-luminosity relation**: the longer the period of a Cepheid, the more luminous it is. Leavitt put it in numbers, and so can you, with the lab below.
 
 ::: lab lab:hub-leavitt (Leavitt's law from her own table) {kind=data data=leavitt1912}
-*Goal.* Fit a straight line to Leavitt's magnitudes against the logarithm of the period, and find how much brighter a Cepheid is for each step in period.
+*Goal.* Fit a straight line to Leavitt's magnitudes against the logarithm of the period. Find how much brighter a Cepheid is for each step in period.
 
 *Data.* The data set `leavitt1912` is a transcription of Table I of Harvard Circular 173 [@leavitt1912]. For each of the 25 stars it gives the period in days and the photographic magnitude at maximum and at minimum. The periods run from 1.25 to 127 days, and the change from maximum to minimum from 0.7 to 1.9 magnitudes.
 
@@ -46,7 +46,7 @@ A Cepheid changes its size as well as its light. Its spectral lines shift back a
 
 A ringing star loses energy to friction, so something must push it at each cycle. In a Cepheid the push comes from a layer near the surface where helium is partly ionized [@carroll2007, Chapter 14]. When the star is squeezed, this layer grows more opaque and traps the outflowing heat. The trapped heat raises the pressure and drives the layer out. As it expands it grows clear, lets the heat escape and falls back, and the cycle starts again. The layer works like a valve on a steam engine.
 
-The period follows from the time that sound takes to cross the star. A sound wave moves at a speed set by the pressure and the density of the gas. In a star held up by its own gravity, that crossing time comes out near the time of a free fall, and both depend on the mean density $\bar\rho$ alone [@carroll2007, Chapter 14]:
+The period follows from the time that sound takes to cross the star. A sound wave moves at a speed set by the pressure and the density of the gas. In a star held up by its own gravity, that crossing time comes out near the time of a free fall. Both depend only on the mean density $\bar\rho$ [@carroll2007, Chapter 14]:
 $$ P \sim \frac{1}{\sqrt{G \bar\rho}} , \qquad \bar\rho = \frac{3 M}{4 \pi R^3} . $$ {#eq:hub-pulsation}
 For the Sun, with $\bar\rho = \qty{1410}{kg/m^3}$, the time is $\qty{3260}{s}$, or 54 minutes. Take a star with 5 times the mass of the Sun and 50 times its radius. Its mean density is 25 000 times lower. Its period is 158 times longer, about 6 days, as for real Cepheids.
 
@@ -65,13 +65,13 @@ $$ M_V = m_V - A_V + 5 \log_{10}(\varpi/\qty{1}{mas}) - 10 , $$ {#eq:hub-mv-para
 where $A_V$ is the dimming by dust. Here $A_V = 3.1\,E(B-V)$, from the reddening $E(B-V)$ of each star, the amount by which dust has raised its colour index $B - V$ (@sec:hrd-colour-temperature) [@groenewegen2018].
 
 ::: figure fig:hub-pl-gaia {fig=a1-11-pl-gaia width=0.8}
-Leavitt's law for 230 Cepheids of our Galaxy: the absolute magnitude $M_V$ from @eq:hub-mv-parallax against $\log_{10}(P/\qty{1}{d})$, brighter upwards. The parallaxes are those of Gaia DR3 [@vallenari2023] with the correction that Cruz Reyes and Anderson use [@cruzreyes2023], each at least ten times its error. The magnitudes and reddenings are from Groenewegen [@groenewegen2018], in the data set `cepheids-gaia`. The bars are the errors from the parallax alone. The solid line is the fit @eq:hub-period-luminosity, and the dashed line the law of Cruz Reyes and Anderson [@cruzreyes2023, Table 11]. Z Lac is marked.
+Leavitt's law for 230 Cepheids of our Galaxy: the absolute magnitude $M_V$ from @eq:hub-mv-parallax against $\log_{10}(P/\qty{1}{d})$, brighter upwards. The parallaxes are those of Gaia DR3 [@vallenari2023] with the correction that Cruz Reyes and Anderson use [@cruzreyes2023], each at least ten times its error. The magnitudes and reddenings are from Groenewegen [@groenewegen2018], in the data set `cepheids-gaia`. The bars are the errors from the parallax only. The solid line is the fit @eq:hub-period-luminosity, and the dashed line the law of Cruz Reyes and Anderson [@cruzreyes2023, Table 11]. Z Lac is marked.
 :::
 
 The points fall along a line with a spread of 0.32 magnitudes. A weighted least-squares fit gives a law that is now measured, not assumed.
 
 ::: law law:hub-leavitt (Leavitt's law) {evidence=lab:hub-leavitt lean="none: a measured law"}
-The mean absolute magnitude of a classical Cepheid falls on a straight line against the logarithm of its period, with the longer periods on the brighter side. For the Cepheids of our Galaxy in the band $V$ the fit to @fig:hub-pl-gaia is @eq:hub-period-luminosity.
+The mean absolute magnitude of a classical Cepheid falls on a straight line against the logarithm of its period. The longer periods lie on the brighter side. For the Cepheids of our Galaxy in the band $V$ the fit to @fig:hub-pl-gaia is @eq:hub-period-luminosity.
 :::
 
 The fit, with the period $P$ in days, is
@@ -103,13 +103,13 @@ Here $\log_{10} 31.4 = 1.497$, so @eq:hub-period-luminosity gives
 $$ M_V = -3.96 - 2.42 \times 0.497 = -5.16 . $$
 The distance modulus is $19.4 + 5.16 = 24.56$, so
 $$ d = \qty{10}{pc} \times 10^{24.56/5} = \qty{817000}{pc} = \qty{817}{kpc} . $$
-One star gives a value 4 percent above today's $\qty{783}{kpc} \pm \qty{25}{kpc}$ [@mcconnachie2012]. Hubble found a distance modulus of 22.2 for M31, so $\qty{275}{kpc}$ [@hubble1929m31, p. 123]. Today's distance has the modulus 24.47, larger by 2.27 magnitudes, a factor of 2.85 in distance. Hubble measured M31 against the Small Magellanic Cloud, with a step of 4.65 magnitudes, and took 17.55 for the modulus of the Cloud from Shapley's zero point [@hubble1929m31, p. 123]. Today's modulus of the Cloud, at $\qty{64}{kpc}$, is 19.03 [@mcconnachie2012]. So 1.48 of the 2.27 magnitudes come from the zero point, and the rest from the step.
+One star gives a value 4 percent above today's $\qty{783}{kpc} \pm \qty{25}{kpc}$ [@mcconnachie2012]. Hubble found a distance modulus of 22.2 for M31, so $\qty{275}{kpc}$ [@hubble1929m31, p. 123]. Today's distance has the modulus 24.47, larger by 2.27 magnitudes, a factor of 2.85 in distance. Hubble measured M31 against the Small Magellanic Cloud, with a step of 4.65 magnitudes. For the modulus of the Cloud he took 17.55, from Shapley's zero point [@hubble1929m31, p. 123]. Today's modulus of the Cloud, at $\qty{64}{kpc}$, is 19.03 [@mcconnachie2012]. So 1.48 of the 2.27 magnitudes come from the zero point, and the rest from the step.
 :::
 
 @fig:hub-distances sets the four values side by side.
 
 ::: figure fig:hub-distances {fig=a1-11-andromeda-distance width=0.8}
-Four distances of the Andromeda Galaxy: Öpik in 1922 from its rotation and brightness [@opik1922], Hubble in 1929 from 40 Cepheids with Shapley's zero point [@hubble1929m31, p. 123], this chapter from the Cepheid V1 and @eq:hub-period-luminosity (@ex:hub-andromeda-distance), and today's mean of many methods with its error [@mcconnachie2012].
+Four distances of the Andromeda Galaxy. Öpik in 1922 used its rotation and brightness [@opik1922]. Hubble in 1929 used 40 Cepheids with Shapley's zero point [@hubble1929m31, p. 123]. This chapter uses the Cepheid V1 and @eq:hub-period-luminosity (@ex:hub-andromeda-distance). The last bar is today's mean of many methods, with its error [@mcconnachie2012].
 :::
 
 ::: check chk:hub-cepheids

@@ -2,7 +2,7 @@
 title: Island universes
 ---
 
-On a dark autumn night, far from the lights of a town, a faint oval smudge hangs among the stars of Andromeda. It looks like a small cloud that never moves. It is a galaxy of stars, $\qty{783}{kpc}$ away [@mcconnachie2012]. Its light has travelled 2.55 million years to reach you, so it is one of the farthest things that the eye can see without a telescope. A hundred years ago nobody knew that distance, or even whether the smudge lay inside our Galaxy. This section tells how that question was settled.
+On a dark autumn night, far from the lights of a town, a faint oval smudge hangs among the stars of Andromeda. It looks like a small cloud that never moves. It is a galaxy of stars, $\qty{783}{kpc}$ away [@mcconnachie2012]. Its light has travelled 2.55 million years to reach you. It is one of the farthest things that the eye can see without a telescope. A hundred years ago nobody knew that distance, or even whether the smudge lay inside our Galaxy. This section tells how that question was settled.
 
 ## The spiral nebulae
 
@@ -12,14 +12,14 @@ The clues pointed both ways. The light of a spiral had the colour and the spectr
 
 ## The debate of 1920
 
-In April 1920 the National Academy of Sciences met in Washington, and on the suggestion of George Ellery Hale it heard two talks on "the scale of the universe". Harlow Shapley of Mount Wilson spoke first and Heber Curtis of Lick Observatory second [@trimble1995, pp. 1133, 1136 and 1137]. Each gave a lecture rather than a debate in the modern sense, but the event is remembered as the Great Debate.
+In April 1920 the National Academy of Sciences met in Washington. On the suggestion of George Ellery Hale, it heard two talks on "the scale of the universe". Harlow Shapley of Mount Wilson spoke first and Heber Curtis of Lick Observatory second [@trimble1995, pp. 1133, 1136 and 1137]. Each gave a lecture rather than a debate in the modern sense, but the event is remembered as the Great Debate.
 
 Shapley had measured the distances of the globular clusters. Their centre lay about $\qty{20}{kpc}$ from the Sun, and he made the Galaxy at least three times as wide, $\qty{60}{kpc}$ or more [@trimble1995, p. 1139]. Chapter 10 tells how he did it. A spiral nebula inside such a vast system would be a small cloud. Even if the spirals were galaxies, ours dwarfed them: in his words, if the spirals are islands, the Galaxy is a continent [@trimble1995, p. 1139].
 
 Curtis held to a small Galaxy, about $\qty{10}{kpc}$ across, with the Sun $\qty{3}{kpc}$ from its centre [@trimble1995, p. 1139]. Then the spirals could be galaxies of the same size, far outside it. @fig:hub-debate draws the two pictures to one scale.
 
 ::: figure fig:hub-debate {fig=a1-11-debate width=1}
-The two pictures of the Galaxy at the debate of 1920, edge on and to one scale [@trimble1995, p. 1139]. Left, Shapley: a Galaxy at least $\qty{60}{kpc}$ across, with the Sun $\qty{20}{kpc}$ from the centre of the globular clusters, and the spirals as small clouds near it. Right, Curtis: a Galaxy $\qty{10}{kpc}$ across, with the Sun $\qty{3}{kpc}$ from the centre, and the spirals as other galaxies like it, far away. The spirals on the right are drawn smaller and nearer than to scale. The thickness of the discs and the dots of the clusters are a sketch.
+The two pictures of the Galaxy at the debate of 1920, edge on and to one scale [@trimble1995, p. 1139]. Left, Shapley: a Galaxy at least $\qty{60}{kpc}$ across, with the Sun $\qty{20}{kpc}$ from the centre of the globular clusters. The spirals are small clouds near it. Right, Curtis: a Galaxy $\qty{10}{kpc}$ across, with the Sun $\qty{3}{kpc}$ from the centre, and the spirals as other galaxies like it, far away. The spirals on the right are drawn smaller and nearer than to scale. The thickness of the discs and the dots of the clusters are a sketch.
 :::
 
 The two men disagreed on at least 14 points [@trimble1995, p. 1140]. Each was right on some and wrong on others. Shapley came nearer the truth on the size of the Galaxy, and Curtis on the nature of the spirals [@trimble1995, p. 1133]. Neither had a sure way to measure the distance of a spiral, so the talks could not end the question.
@@ -32,13 +32,13 @@ The argument had a flaw that both men saw. In 1885 a star had flared up in M31 i
 
 A second clue seemed to point the other way. Adriaan van Maanen at Mount Wilson compared photographs of spirals taken years apart. He reported that the knots in their arms turned by measurable amounts in a few decades. Shapley called the result fatal to the idea of other galaxies [@trimble1995, p. 1142]. A motion of $\qty{0.01}{″}$ a year at a distance of $\qty{783}{kpc}$ would be a speed of $\qty{37000}{km/s}$ by @eq:dst-tangential, far faster than any star. Curtis did not trust a motion that small on fuzzy images over 25 years or less [@trimble1995, p. 1142]. He was right again, since the turning was an error of measurement [@trimble1995, p. 1138].
 
-The Estonian astronomer Ernst Öpik took a third road in 1922. He compared the speed of rotation of M31 with its brightness, assumed that its stars resemble those near the Sun, and found a distance of $\qty{450}{kpc}$ [@opik1922]. His method was sound, but few took it as final.
+The Estonian astronomer Ernst Öpik took a third road in 1922. He compared the speed of rotation of M31 with its brightness. With stars like those near the Sun, M31 had to lie at $\qty{450}{kpc}$ [@opik1922]. His method was sound, but few took it as final.
 
 ## Hubble's Cepheids
 
 The answer came from a telescope with a mirror $\qty{2.5}{m}$ wide, the reflector of 100 inches on Mount Wilson [@fraknoi2022, Section 26.1]. On its plates the outer arms of M31 broke up into single stars [@hubble1929m31, p. 105]. In 1923 Edwin Hubble found among them two faint variable stars. They proved to be Cepheids, with periods of 20 and 31 days [@hubble1929m31, p. 105]. @sec:hub-cepheids explains why such a star tells its own luminosity, and so its distance.
 
-The Cepheids put M31 far outside even Shapley's large Galaxy. A newspaper reported the result on 23 November 1924. Henry Norris Russell read Hubble's paper at the meeting of the American Association for the Advancement of Science at the turn of 1924 and 1925 [@trimble1995, p. 1142]. Cecilia Payne-Gaposchkin was in Shapley's office when Hubble's letter came. "Here is the letter that destroyed my universe," Shapley said [@trimble1995, pp. 1142 and 1143]. Curtis wrote in April 1925 that the results "make the theory doubly certain" [@trimble1995, p. 1142].
+The Cepheids put M31 far outside even Shapley's large Galaxy. A newspaper reported the result on 23 November 1924. At the turn of 1924 and 1925, Henry Norris Russell read Hubble's paper to the American Association for the Advancement of Science [@trimble1995, p. 1142]. Cecilia Payne-Gaposchkin was in Shapley's office when Hubble's letter came. "Here is the letter that destroyed my universe," Shapley said [@trimble1995, pp. 1142 and 1143]. Curtis wrote in April 1925 that the results "make the theory doubly certain" [@trimble1995, p. 1142].
 
 By 1929 Hubble had followed M31 on about 350 photographs and found 40 Cepheids [@hubble1929m31, p. 103]. With the zero point of the period-luminosity law that Shapley used, he put M31 at $\qty{275000}{pc}$, or 900 000 light-years [@hubble1929m31, p. 123]. Today the methods agree on $\qty{783}{kpc} \pm \qty{25}{kpc}$ [@mcconnachie2012], almost three times as far. Hubble's distance was too small because the zero point was wrong, as @sec:hub-cepheids shows in @ex:hub-andromeda-distance. The debate was settled all the same: even at $\qty{275}{kpc}$, M31 lies far outside a Galaxy of $\qty{60}{kpc}$.
 

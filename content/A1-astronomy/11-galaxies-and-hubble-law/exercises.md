@@ -15,11 +15,11 @@ Give each answer with the number of significant figures of the data. Take $\qty{
 :::
 
 ::: exercise exr:hub-nebula-size (The size of a spiral) {level=2 kind=computation}
-A spiral nebula spans $\qty{3}{°}$ on a deep photograph. (a) Find its diameter if it lies at $\qty{10}{kpc}$, inside Shapley's Galaxy, at Hubble's $\qty{275}{kpc}$ and at $\qty{783}{kpc}$. (b) Compare each with the two Galaxies of @fig:hub-debate. Which distances make the spiral a galaxy like ours?
+A spiral nebula spans $\qty{3}{°}$ on a photograph of long exposure. (a) Find its diameter if it lies at $\qty{10}{kpc}$, inside Shapley's Galaxy, at Hubble's $\qty{275}{kpc}$ and at $\qty{783}{kpc}$. (b) Compare each with the two Galaxies of @fig:hub-debate. Which distances make the spiral a galaxy like ours?
 :::
 
 ::: exercise exr:hub-novae (Novae at three distances) {level=2 kind=computation}
-The novae of M31 peak near $m = 16.5$ [@hubble1929m31, p. 103]. Find their absolute magnitude at the peak (a) if M31 lay at $\qty{20}{kpc}$, within Shapley's Galaxy, (b) with Hubble's distance modulus of 22.2 and (c) at today's $\qty{783}{kpc}$. (d) By what factor is a nova of (c) more luminous at its peak than one of (a)? Why could the novae not settle the debate?
+The novae of M31 peak near $m = 16.5$ [@hubble1929m31, p. 103]. Find their absolute magnitude at the peak in three cases. (a) M31 lies at $\qty{20}{kpc}$, within Shapley's Galaxy. (b) It has Hubble's distance modulus of 22.2. (c) It lies at today's $\qty{783}{kpc}$. (d) By what factor is a nova of (c) more luminous at its peak than one of (a)? Why could the novae not settle the debate?
 :::
 
 ::: exercise exr:hub-triangulum (Can you see M33?) {level=2 kind=computation}
@@ -33,7 +33,7 @@ The spiral M33, in Triangulum, has $M_V = -18.8$ and lies at $\qty{809}{kpc}$ [@
 :::
 
 ::: figure fig:hub-exr-leavitt {fig=a1-11-exr-leavitt width=0.8}
-Leavitt's 25 Cepheids of the Small Magellanic Cloud at mean light, the mean of the magnitudes at maximum and at minimum [@leavitt1912], against $\log_{10}(P/\qty{1}{d})$, brighter upwards. The grid lines are 0.1 apart in $\log_{10} P$ and 0.2 apart in magnitude. The line is the fit of @lab:hub-leavitt (@exr:hub-leavitt-read).
+Leavitt's 25 Cepheids of the Small Magellanic Cloud at mean light [@leavitt1912], against $\log_{10}(P/\qty{1}{d})$, brighter upwards. Mean light is the mean of the magnitudes at maximum and at minimum. The grid lines are 0.1 apart in $\log_{10} P$ and 0.2 apart in magnitude. The line is the fit of @lab:hub-leavitt (@exr:hub-leavitt-read).
 :::
 
 ::: exercise exr:hub-trial-period (The right period) {level=2 kind=data}
@@ -41,7 +41,7 @@ Leavitt's 25 Cepheids of the Small Magellanic Cloud at mean light, the mean of t
 :::
 
 ::: figure fig:hub-exr-period {fig=a1-11-exr-period width=1}
-The 52 Gaia DR3 magnitudes of Z Lacertae in $G$ [@vallenari2023], brighter upwards, folded with the trial periods (a) 10.80 days, (b) 10.97 days and (c) 10.886 days (@exr:hub-trial-period).
+The 52 Gaia DR3 magnitudes of Z Lacertae in $G$ [@vallenari2023], brighter upwards. They are folded with the trial periods (a) 10.80 days, (b) 10.97 days and (c) 10.886 days (@exr:hub-trial-period).
 :::
 
 ::: exercise exr:hub-far-cepheid (A Cepheid in a far galaxy) {level=2 kind=computation}

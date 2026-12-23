@@ -2,7 +2,7 @@
 title: Summary
 ---
 
-- Island universes. In the debate of April 1920, Shapley argued for a Galaxy at least $\qty{60}{kpc}$ wide with the spirals as small clouds near it, and Curtis for a Galaxy of $\qty{10}{kpc}$ with the spirals as other galaxies (@fig:hub-debate). The novae, the turning that van Maanen claimed and the band free of spirals pointed both ways. Neither man had a sure distance.
+- Island universes. In the debate of April 1920, Shapley argued for a Galaxy at least $\qty{60}{kpc}$ wide, with the spirals as small clouds near it. Curtis argued for a Galaxy of $\qty{10}{kpc}$, with the spirals as other galaxies (@fig:hub-debate). The novae, the turning that van Maanen claimed and the band free of spirals pointed both ways. Neither man had a sure distance.
 - Hubble's Cepheids. In 1923 Hubble found Cepheids in M31 with the reflector of 100 inches. By 1929 he had 40 of them and put M31 at $\qty{275}{kpc}$, far outside even Shapley's Galaxy. Today's distance is $\qty{783}{kpc} \pm \qty{25}{kpc}$, so its light left it 2.55 million years ago (@fig:hub-distances).
 - Andromeda by eye. From Vietnam M31 passes high in the north on autumn evenings, about $\qty{70}{°}$ up at Hanoi. The hop from Mirach through $\mu$ And and $\nu$ And finds it (@fig:hub-finder, @lab:hub-andromeda). At its distance, $\qty{1}{°}$ is $\qty{13.7}{kpc}$.
 - Cepheids. A Cepheid variable swells and shrinks with a fixed period, mostly 3 to 50 days, and its light rises fast and fades slowly (@fig:hub-light-curve). It pulses because of the helium in its outer layers, with a period near $1/\sqrt{G \bar\rho}$ (@eq:hub-pulsation). A large, thin star pulses slowly.

@@ -38,4 +38,4 @@ This chapter uses the magnitude scale, the distance modulus, the parallax and th
 
 ## Predict
 
-Before you read on, write down your answers. What is the farthest object you can see with your eyes alone, and how far away is it? One star pulses in 3 days and another in 30 days, in the same distant cloud of stars. Which one looks brighter? Which kind of galaxy is the most common near us: large spirals like ours, or small faint ones? @sec:hub-nebulae answers the first question, @sec:hub-cepheids the second and @sec:hub-galaxies the third.
+Before you read on, write down your answers. What is the farthest object you can see without a telescope, and how far away is it? One star pulses in 3 days and another in 30 days, in the same distant cloud of stars. Which one looks brighter? Which kind of galaxy is the most common near us: large spirals like ours, or small faint ones? @sec:hub-nebulae answers the first question, @sec:hub-cepheids the second and @sec:hub-galaxies the third.
