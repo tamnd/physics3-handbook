@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-13-lab-track.py in Vietnamese.
+'heaviest pair': 'cặp nặng nhất'
+'lightest pair': 'cặp nhẹ nhất'
+'A graph of the position y of the cap in metres, from 0 to 0.8, against the time t in seconds, from 0 to 2. Two rows of dots start near zero and curve upward, each along a smooth fitted curve that bends more and more steeply. The row marked heaviest pair has 16 dots and reaches about 0.7 m at 0.75 s. The row marked lightest pair has 38 dots and reaches about 0.7 m at 1.85 s. The dots lie on their curves.': 'Đồ thị vị trí y của nắp chai tính bằng mét, từ 0 đến 0,8, theo thời gian t tính bằng giây, từ 0 đến 2. Hai dãy chấm bắt đầu gần không và cong lên, mỗi dãy theo một đường cong khớp trơn ngày càng dốc. Dãy ghi cặp nặng nhất có 16 chấm và đạt khoảng 0,7 m lúc 0,75 s. Dãy ghi cặp nhẹ nhất có 38 chấm và đạt khoảng 0,7 m lúc 1,85 s. Các chấm nằm trên đường cong của chúng.'

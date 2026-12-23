@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-measurement-and-uncertainty/11-monte-carlo/solutions.md
-source_hash: "9840d67d"
+source_hash: "81c128ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,6 +12,7 @@ reviewed_by: ""
 1. Mỗi điện trở có $u = 1/\sqrt{3}\ \Omega = \qty{0.577}{\ohm}$, nên $u(R) = \sqrt{2} \times \qty{0.57735}{\ohm} = \qty{0.816}{\ohm}$.
 2. 95,0 phần trăm.
 3. $120/(1000 \times 0{,}5) = 0{,}24$ trên một đơn vị của biến.
+4. Hiệp phương sai là phương sai của sai số chung, $0{,}5^2/3\ \mathrm{mm^2} = \qty{0.0833}{mm^2}$.
 :::
 
 ::: answer chk:mcp-idea
@@ -23,11 +24,11 @@ reviewed_by: ""
 ::: answer chk:mcp-method
 1. $x = \qty{9.98}{m} + \qty{0.04}{m} \times 0{,}25 = \qty{9.99}{m}$. Với $U_1 = U_2 = 0{,}5$, căn là $\sqrt{-2\ln 0{,}5} = 1{,}1774$, nên $z_1 = \cos\pi \times 1{,}1774 = -1{,}1774$ và $z_2 = \sin\pi \times 1{,}1774 = 0$.
 2. Với một chữ số, $u = 4 \times 10^{-2}$ mm và $\delta = \qty{0.005}{mm}$. Với hai chữ số, $u = 37 \times 10^{-3}$ mm và $\delta = \qty{0.0005}{mm}$.
-3. Ít đầu ra nằm gần một đầu mút, nên chỉ cần thêm hay bớt vài lần thử ở đuôi là đầu mút dịch đi. Với một đầu ra chuẩn, một đầu mút tản cỡ $2{,}67\,u/\sqrt{M}$, so với $u/\sqrt{M}$ của giá trị trung bình.
+3. Ít đầu ra nằm gần một đầu, nên chỉ cần thêm hay bớt vài lần thử ở đuôi là đầu dịch đi. Với một đầu ra chuẩn, một đầu tản cỡ $2{,}67\,u/\sqrt{M}$, so với $u/\sqrt{M}$ của giá trị trung bình.
 :::
 
 ::: answer chk:mcp-coverage
-1. $q = 0{,}95 \times 200\,000 = 190\,000$ và $r = 5000$, nên các đầu mút là $y_{(5000)}$ và $y_{(195\,000)}$.
+1. $q = 0{,}95 \times 200\,000 = 190\,000$ và $r = 5000$, nên các đầu là $y_{(5000)}$ và $y_{(195\,000)}$.
 2. Khoảng ngắn nhất nằm ở nơi các đầu ra dày đặc nhất, và điều đó phụ thuộc vào dạng của phân bố. Giá trị trung bình và độ lệch chuẩn không xác định được dạng đó.
 3. 98 trong $10^5$ tỉ số, khoảng 0,1 phần trăm. 4,9 phần trăm còn lại nằm trên đầu trên.
 :::
@@ -38,6 +39,18 @@ reviewed_by: ""
 3. $v = s/t$ giảm đều khi $t$ tăng, nên một nửa số tốc độ nằm trên $s$ chia cho thời gian trung vị, 0,050 s. Giá trị trung bình bị kéo lên bởi đuôi dài của các thời gian ngắn.
 :::
 
+::: answer chk:mcp-correlated
+1. Với $r = 1$, $x_2 = \mu_2 + u_2 z_1$: mọi cặp nằm trên một đường thẳng đi lên. Với $r = -1$, $x_2 = \mu_2 - u_2 z_1$: mọi cặp nằm trên một đường thẳng đi xuống.
+2. $\rho$ giảm khi một trong hai chiều dài tăng, nên cả hai hệ số độ nhạy đều âm. Một sai số của số không làm cả hai chiều dài quá lớn sẽ hạ $\rho$ qua cả hai, và hai hiệu ứng cộng lại. Số hạng chéo $2 c_D c_H\, u(D, H)$ là dương.
+3. Nó cho khoảng 0,0456 g/cm³, giá trị của luật lan truyền không có hiệp phương sai. Nó bỏ sót số không chung, sai số cộng vào cả hai chiều dài cùng lúc.
+:::
+
+::: answer chk:mcp-validation
+1. Khoảng của luật lan truyền chạy từ 4,804 đến 5,196, nên $d_\mathrm{low} = 0{,}006$ và $d_\mathrm{high} = 0{,}009$. Tới hai chữ số, $u = 0{,}10$ cho $\delta = 0{,}005$, và luật lan truyền không đạt. Tới một chữ số, nó sẽ đạt với $\delta = 0{,}05$.
+2. Hai đầu ra có cùng $u$ có thể có các khoảng khác nhau, vì khoảng phụ thuộc vào dạng phân bố. Các điện trở của @ex:mcp-resistors có $u$ đúng theo luật lan truyền, nhưng khoảng thì không đúng.
+3. Không. Phép kiểm tra chỉ đúng cho các đầu vào nó đã dùng. Với $u(\theta) = 3^\circ$, hàm tang cong nhiều hơn trên độ trải của góc, và luật lan truyền cần một phép kiểm tra mới.
+:::
+
 ## Số ngẫu nhiên và lần thử
 
 ::: answer exr:mcp-predict-check
@@ -45,7 +58,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:mcp-predict-check
-(a) Hai hình chữ nhật bằng nhau cộng lại thành một hình tam giác (@ex:mcp-resistors). Các tổng gần 200 Ω xuất hiện theo nhiều cách, còn các tổng gần 198 Ω hoặc 202 Ω theo ít cách. (b) Độ lệch chuẩn của các đầu ra là độ trải của các chiều cao mà các đầu vào cho phép. Nó không phụ thuộc vào $M$: $10^4$ lần thử cho 6,027 m và $10^6$ lần thử cho 6,028 m. Độ tản của giá trị trung bình từ lượt chạy này sang lượt chạy khác là $u/\sqrt{M}$, và nó giảm mười lần (@mis:mcp-more-trials). (c) Các trường hợp dài hơn khác là tốc độ của viên bi và đầu trên của cường độ tính từ một mức (@mis:mcp-wider). Luật lan truyền giả định một đầu ra chuẩn, nên nó sai theo cả hai chiều.
+(a) Hai hình chữ nhật bằng nhau cộng lại thành một hình tam giác (@ex:mcp-resistors). Các tổng gần 200 Ω xuất hiện theo nhiều cách, còn các tổng gần 198 Ω hoặc 202 Ω theo ít cách. (b) Độ lệch chuẩn của các đầu ra là độ trải của các chiều cao mà các đầu vào cho phép. Nó không phụ thuộc vào $M$: $10^4$ lần thử cho 6,027 m và $10^6$ lần thử cho 6,028 m. Độ tản của giá trị trung bình từ lượt chạy này sang lượt chạy khác là $u/\sqrt{M}$, và nó giảm mười lần (@mis:mcp-more-trials). (c) Các trường hợp ngắn hơn khác là tổng có một hình chữ nhật rộng, $\pm 17{,}0$ so với $\pm 19{,}9$ (@sec:mcp-validation), và đồng xu với số không chung rút từ phân bố chữ nhật. Các trường hợp dài hơn khác là tốc độ của viên bi và đầu trên của cường độ tính từ một mức (@mis:mcp-wider). Luật lan truyền giả định một đầu ra chuẩn, nên nó sai theo cả hai chiều.
 :::
 
 ::: answer exr:mcp-inverse
@@ -69,7 +82,7 @@ reviewed_by: ""
 
 (b) Đầu mút $\eta$ của một khoảng phủ 95 phần trăm là giá trị có $G(\eta) = 0{,}975$, hoặc 0,025. Số đầu ra dưới nó tản cỡ $\sqrt{M \times 0{,}025 \times 0{,}975}$. Một độ dịch $\Delta\eta$ làm số này thay đổi $M g(\eta)\,\Delta\eta$, nên độ dịch ứng với độ tản của số đếm là
 $$ \Delta\eta = \frac{\sqrt{0.025 \times 0.975/M}}{g(\eta)} . $$
-Với một đầu ra chuẩn, đầu mút nằm cách giá trị trung bình $1{,}96\,u$, ở đó $g = 0{,}05844/u$. Vậy $\Delta\eta = 0{,}15612/0{,}05844 \times u/\sqrt{M} = 2{,}67\,u/\sqrt{M}$.
+Với một đầu ra chuẩn, đầu nằm cách giá trị trung bình $1{,}96\,u$, ở đó $g = 0{,}05844/u$. Vậy $\Delta\eta = 0{,}15612/0{,}05844 \times u/\sqrt{M} = 2{,}67\,u/\sqrt{M}$.
 
 (c) $M \ge (2 \times 2{,}67 \times 6{,}03/0{,}05)^2 = 4{,}15 \times 10^5$. Tòa tháp có một đuôi trên dài, nơi $g$ nhỏ hơn so với một đầu ra chuẩn, nên nó cần nhiều lần thử hơn: $5{,}6 \times 10^5$ trong @fig:mcp-settle.
 
@@ -123,7 +136,7 @@ Với một đầu ra chuẩn, đầu mút nằm cách giá trị trung bình $1
 :::
 
 ::: solution exr:mcp-square
-(a) Ước lượng là $0^2 = 0$, và hệ số độ nhạy $2x$ bằng không tại $x = 0$, nên luật lan truyền cho $u(y) = 0$. Đó là trường hợp độ dốc triệt tiêu của @sec:prp-nonlinear.
+(a) Ước lượng là $0^2 = 0$, và hệ số độ nhạy $2x$ bằng không tại $x = 0$, nên luật lan truyền cho $u(y) = 0$. Đó là trường hợp độ dốc triệt tiêu của @sec:prp-nonlinear, và tổn hao của máy đo công suất vi ba trong @sec:mcp-validation.
 
 (b) Mật độ của $Y$ lớn nhất ở 0 và giảm dần từ đó. Vậy 95 phần trăm đầu ra dày đặc nhất bắt đầu từ giá trị nhỏ nhất. Do đó khoảng ngắn nhất bắt đầu ở 0, tại $y_{(r)}$ với $r$ gần 1.
 
@@ -139,7 +152,7 @@ Với một đầu ra chuẩn, đầu mút nằm cách giá trị trung bình $1
 
 (b) $\partial^2 g/\partial T^2 = 24\pi^2 L/T^4 = 6g/T^2 = \qty{59.22}{m/s^4}$, nên độ dịch là $\tfrac{1}{2} \times 59{,}22 \times 0{,}05^2\ \mathrm{m/s^2} = \qty{0.074}{m/s^2}$. Giá trị trung bình mô phỏng nằm trên $g$ một khoảng $9{,}946 - 9{,}870 = \qty{0.076}{m/s^2}$.
 
-(c) Các đầu dưới chênh nhau $8{,}184 - 7{,}929 = \qty{0.255}{m/s^2}$ và các đầu trên chênh nhau $12{,}145 - 11{,}810 = \qty{0.334}{m/s^2}$. Với một chữ số, $u = \qty{1}{m/s^2}$ và $\delta = \qty{0.5}{m/s^2}$, và cả hai hiệu đều nhỏ hơn. Với hai chữ số, $u = \qty{0.99}{m/s^2}$ và $\delta = \qty{0.005}{m/s^2}$, và cả hai hiệu đều lớn hơn nhiều.
+(c) Tính từ các đầu chưa làm tròn, các đầu dưới chênh nhau 0,255 m/s² và các đầu trên chênh nhau 0,334 m/s². Với một chữ số, $u = \qty{1}{m/s^2}$ và $\delta = \qty{0.5}{m/s^2}$, và cả hai hiệu đều nhỏ hơn. Với hai chữ số, $u = \qty{0.99}{m/s^2}$ và $\delta = \qty{0.005}{m/s^2}$, và cả hai hiệu đều lớn hơn nhiều.
 
 (d) Bấm giờ liền 50 chu kì. Sai số do thời gian phản xạ giữ nguyên, nên $u(T)$ giảm xuống 0,001 s, tức 0,1 phần trăm của $T$, và $u(g)$ giảm xuống 0,081 m/s². Khi đó thừa số $1/T^2$ gần với một đường thẳng trên độ trải của $T$. Hai đầu của khoảng mô phỏng nằm trên hai đầu khoảng của luật lan truyền chưa tới 0,0002 m/s², nằm gọn trong $\delta = \qty{0.0005}{m/s^2}$. Với 20 chu kì, chúng vẫn cao hơn khoảng 0,0009 m/s², như thế là quá nhiều.
 :::
@@ -154,4 +167,64 @@ Với một đầu ra chuẩn, đầu mút nằm cách giá trị trung bình $1
 (b) Ở 70 độ mô phỏng nằm trên luật lan truyền 0,6 phần trăm, ở 75 độ 1,2 phần trăm và ở 85 độ 18 phần trăm. Vậy chúng khớp nhau trong phạm vi 1 phần trăm cho đến khoảng 70 độ.
 
 (c) Có. Cả hai cho 0,0350 ở 45 độ, nơi mô hình gần tuyến tính nhất trên độ trải của góc. Ở đó mô phỏng khớp với @eq:prp-best-angle.
+:::
+
+## Tương quan và phép xác nhận
+
+::: answer exr:mcp-correlated-sum
+(a) $x_1 = 1{,}1813$ và $x_2 = 1{,}6106$. (b) 0,632 và 1,897. (c) 1,414 cho cả hai: quá lớn với hiệu và quá nhỏ với tổng.
+:::
+
+::: solution exr:mcp-correlated-sum
+(a) $x_1 = z_1 = 1{,}1813$ và $x_2 = 0{,}8 \times 1{,}1813 + \sqrt{1 - 0{,}64} \times 1{,}1093 = 0{,}9450 + 0{,}6656 = 1{,}6106$.
+
+(b) $u^2(X_1 \mp X_2) = 1 + 1 \mp 2 \times 0{,}8$, nên $u(X_1 - X_2) = \sqrt{0{,}4} = 0{,}632$ và $u(X_1 + X_2) = \sqrt{3{,}6} = 1{,}897$.
+
+(c) Không có tương quan, cả hai đều cho $\sqrt{2} = 1{,}414$. Độ bất định của hiệu sẽ lớn gấp 2,2 lần giá trị đúng, còn độ bất định của tổng nhỏ hơn giá trị đúng 25 phần trăm.
+:::
+
+::: answer exr:mcp-jcgm-wide
+(a) $u(y) = 10{,}149$, từ $-19{,}89$ đến $+19{,}89$. (b) 17,32 và 16,45. (d) $k = 1{,}68$.
+:::
+
+::: solution exr:mcp-jcgm-wide
+(a) $u^2(y) = 1 + 1 + 1 + 100 = 103$, nên $u(y) = 10{,}149$ và $\pm 1{,}96\,u = \pm 19{,}89$.
+
+(b) Một hình chữ nhật độ lệch chuẩn 10 có nửa độ rộng $a = 10\sqrt{3} = 17{,}32$. Phần 95 phần trăm ở giữa của nó là $\pm 0{,}95\,a = \pm 16{,}45$.
+
+(c) Ba đầu vào nhỏ làm mờ các mép sắc của hình chữ nhật rộng. Chúng thêm một ít độ trải, đẩy hai đầu ra xa hơn 16,45, nhưng đầu ra vẫn phẳng ở giữa với hai sườn ngắn, khác xa hình chuông. Vì vậy nửa độ rộng 95 phần trăm của nó, 17,02, nằm hơi cao hơn của hình chữ nhật và thấp hơn nhiều so với 19,89 của luật lan truyền.
+
+(d) $k = 17{,}0165/10{,}149 = 1{,}68$, gần với hệ số 1,65 của một hình chữ nhật thuần túy.
+:::
+
+::: answer exr:mcp-intensity-small
+(a) Từ 0,9097 đến 1,0903, và từ 0,5487 đến 1,4513. (b) 0,0035 và 0,0037; 0,086 và 0,116. (c) Ở 0,2 dB nó đạt tới một chữ số và không đạt tới hai. Ở 1,0 dB nó không đạt ở cả hai.
+:::
+
+::: solution exr:mcp-intensity-small
+(a) $u(Y) = 0{,}2303 \times u(\Delta L)$, tức là 0,04605 và 0,2303. Vậy $1 \pm 1{,}96\,u$ chạy từ 0,9097 đến 1,0903, và từ 0,5487 đến 1,4513.
+
+(b) Ở 0,2 dB, $d_\mathrm{low} = 0{,}9132 - 0{,}9097 = 0{,}0035$ và $d_\mathrm{high} = 1{,}0940 - 1{,}0903 = 0{,}0037$. Ở 1,0 dB, $0{,}6351 - 0{,}5487 = 0{,}086$ và $1{,}5669 - 1{,}4513 = 0{,}116$.
+
+(c) Ở 0,2 dB, $u = 0{,}046$ cho $\delta = 0{,}0005$ và luật lan truyền không đạt tới hai chữ số; $u = 0{,}05$ cho $\delta = 0{,}005$ và nó đạt tới một chữ số. Ở 1,0 dB, $u = 0{,}23$ cho $\delta = 0{,}005$ và $u = 0{,}2$ cho $\delta = 0{,}05$, và $d_\mathrm{high}$ vượt cả hai.
+
+(d) $\ln Y$ có phân bố chuẩn với $\sigma = 0{,}2303 \times u(\Delta L)$, nên các đầu là $e^{\pm 1{,}96\sigma}$: 0,9137 và 1,0945 ở 0,2 dB, 0,6368 và 1,5703 ở 1,0 dB. Các đầu mô phỏng nằm cách chúng không quá 0,0005 và 0,004. Với một đầu ra chuẩn, một đầu tản khoảng $2{,}67\,u/\sqrt{M}$, tức là 0,0004 ở 0,2 dB, nhỏ hơn $\delta/5 = 0{,}001$ cho một chữ số. Phép kiểm tra tới hai chữ số cần $\delta/5 = 0{,}0001$, mà $10^5$ lần thử không đạt được, nhưng $d$ của nó, 0,0035, nằm cao hơn $\delta$ rất nhiều.
+:::
+
+::: answer exr:mcp-lab-own
+Với bảng tổng hợp mô phỏng của @sec:mcp-milestone-lab: $\tilde{y} = \qty{9.8085}{m/s^2}$, $u(\tilde{y}) = \qty{0.0193}{m/s^2}$ và khoảng từ 9,7716 m/s² đến 9,8455 m/s²; luật lan truyền đạt tới một chữ số và không đạt tới hai.
+:::
+
+::: solution exr:mcp-lab-own
+(a) Các số đọc của một thang chia hoặc một thước dây là các hình chữ nhật có nửa độ rộng bằng nửa vạch chia nhỏ nhất. Cấp chính xác của một dụng cụ là một hình chữ nhật có nửa độ rộng bằng dung sai đã nêu của nó, và một phán đoán như điểm cân bằng là một hình chữ nhật trên khoảng mà bạn tin. Giá trị trung bình của $n$ số đọc là một phân bố $t$ với $n - 1$ bậc tự do, có thang $s/\sqrt{n}$. Một sai số mà hai đầu vào cùng chịu được rút một lần cho mỗi lần thử và dùng cho cả hai.
+
+(b) Với bảng tổng hợp mô phỏng, $10^6$ lần thử cho $\tilde{y} = \qty{9.808528}{m/s^2}$ và $u(\tilde{y}) = \qty{0.019332}{m/s^2}$. Khoảng đối xứng chạy từ 9,771571 m/s² đến 9,845477 m/s², và khoảng ngắn nhất khớp với nó tới $10^{-5}$ m/s².
+
+(c) Luật lan truyền cho từ 9,770663 m/s² đến 9,846321 m/s², nên $d_\mathrm{low} = \qty{0.00091}{m/s^2}$ và $d_\mathrm{high} = \qty{0.00084}{m/s^2}$. Nó đạt với $\delta = \qty{0.005}{m/s^2}$ và không đạt với $\delta = \qty{0.0005}{m/s^2}$.
+
+(d) Chạy lại với chỉ phán đoán đó thay đổi, và so sánh bốn kết quả. Trong bảng tổng hợp mô phỏng, một $r_\mathrm{g}^2$ chuẩn thay cho một hình chữ nhật làm các đầu của khoảng dịch đi nhiều nhất 0,00003 m/s², nên phán đoán đó hầu như không quan trọng. Điểm cân bằng cho phần lớn $u(d)$, và một thay đổi nửa độ rộng của nó làm dịch cả $u(\tilde{y})$ lẫn khoảng.
+:::
+
+::: hint exr:mcp-lab-own
+Đặt mỗi đầu vào trong một cột riêng gồm $10^6$ hàng, mỗi hàng một giá trị rút, và mô hình ở cột kế tiếp. Rút cấp chính xác của thước dây một lần cho mỗi hàng và cộng nó vào cả hai chiều dài. Sắp xếp cột $g$, và đọc các hàng $25\,000$ và $975\,000$.
 :::
