@@ -1,7 +1,7 @@
 ---
 title: "Entropy"
 source: content/T1-thermal-physics/08-entropy/index.md
-source_hash: "90bf1ff4"
+source_hash: "95cfab1d"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ Một viên nước đá \qty{25}{g} ở \qty{0}{°C} tan trong \qty{200}{g} nư
 
 Thả một viên nước đá vào cốc nước rồi ngồi nhìn. Viên đá nhỏ dần, nước lạnh đi, và sau mười phút trong cốc chỉ còn nước lạnh. Bạn đã thấy cảnh này hàng trăm lần. Bạn chưa bao giờ thấy đoạn phim ấy chạy ngược: trong cốc nước lạnh, một viên đá lớn dần lên, còn nước quanh nó ấm lên.
 
-Nguyên lí thứ nhất không hề cấm đoạn phim chạy ngược. Khi viên đá đông lại, nó nhả ra đúng nhiệt lượng mà nước nhận vào, không thiếu một jun nào. Chương 7 cho biết điều gì cấm nó. Nhiệt không bao giờ truyền từ vật lạnh sang vật nóng hơn mà không kèm theo thay đổi nào khác. Đó là một lệnh cấm nói bằng lời. Nó không cho biết một quá trình còn cách quá trình thuận nghịch bao xa, hay một động cơ dùng năm nguồn nhiệt thì được làm những gì. Muốn biết thế, ta cần một con số.
+Nguyên lí thứ nhất không hề cấm đoạn phim chạy ngược. Khi viên đá đông lại, nó nhả ra đúng nhiệt lượng mà nước nhận vào, không thiếu một jun nào. @sec:sdl-statements cho biết điều gì cấm nó. Nhiệt không bao giờ truyền từ vật lạnh sang vật nóng hơn mà không kèm theo thay đổi nào khác. Đó là một lệnh cấm nói bằng lời. Nó không cho biết một quá trình còn cách quá trình thuận nghịch bao xa, hay một động cơ dùng năm nguồn nhiệt thì được làm những gì. Muốn biết thế, ta cần một con số.
 
 Con số ấy đến từ một phép chia. Lấy nhiệt lượng mà vật nhận, chia cho nhiệt độ lúc nó nhận. Ở @fig:ent-opening, nước đá nhận \qty{9.28}{kJ} và nước nhả cũng \qty{9.28}{kJ}. Nhưng nước đá nhận khi nó còn lạnh, ở gần \qty{273}{K}, còn nước nhả khi nó ấm hơn. Vì thế nước đá được thêm \qty{33.9}{J/K}, mà nước chỉ mất \qty{32.3}{J/K}. Năng lượng của cả cốc vẫn như cũ. Còn đại lượng mới này thì cả cốc có thêm \qty{1.6}{J/K}. Đoạn phim chạy ngược đòi nó phải bớt đi \qty{1.6}{J/K}.
 

@@ -1,7 +1,7 @@
 ---
 title: Tâm thiên hà
 source: content/A1-astronomy/10-milky-way/06-mwy-centre.md
-source_hash: 7a53aa03
+source_hash: 9359263b
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -64,7 +64,7 @@ Vận tốc xuyên tâm của S2, dương khi ra xa chúng ta [@gillessen2017]. 
 
 Vận tốc xuyên tâm được đo bằng kilômét mỗi giây, còn chuyển động trên bầu trời bằng giây cung mỗi năm. Phép khớp quỹ đạo phải làm cho hai thứ khớp nhau, và điều đó cố định khoảng cách tính bằng kilômét. Thiết bị GRAVITY ở VLT đã cho 8,18 và sau đó $\qty{8.28}{kpc}$ theo cách này [@gravity2019; @gravity2021]. Đây là một khoảng cách tới tâm không dựa vào ngọn nến chuẩn nào.
 
-Ở cận điểm, S2 cho thấy thêm một sự dịch chuyển nữa. Ánh sáng của nó đỏ hơn khoảng $\qty{200}{km/s}$ so với mức mà riêng chuyển động của nó tạo ra [@gravity2018]. Thuyết tương đối rộng dự đoán điều này. Ánh sáng leo ra khỏi lực hút của khối lượng thì mất năng lượng, một sự dịch chuyển $GM/(rc) = \qty{107}{km/s}$ ở $r = \qty{120}{au}$. Và một đồng hồ đang chuyển động thì chạy chậm, thêm vào $v^2/(2c) = \qty{101}{km/s}$. Cộng lại, chúng cho $\qty{200}{km/s}$ đã đo được.
+Ở cận điểm, S2 cho thấy thêm một sự dịch chuyển nữa. Ánh sáng của nó đỏ hơn khoảng $\qty{200}{km/s}$ so với mức mà riêng chuyển động của nó tạo ra [@gravity2018]. Thuyết tương đối rộng dự đoán điều này. Ánh sáng leo ra khỏi lực hút của khối lượng thì mất năng lượng, một sự dịch chuyển $GM/(rc) = \qty{107}{km/s}$ ở $r = \qty{120}{au}$. Và một đồng hồ đang chuyển động thì chạy chậm, thêm vào $v^2/(2c) = \qty{101}{km/s}$ ở $v = \qty{7770}{km/s}$. Cộng lại, chúng cho $\qty{200}{km/s}$ đã đo được.
 
 Thuyết tương đối cũng làm quỹ đạo xoay. Sau mỗi lần đi qua, elip của S2 xoay về phía trước 12 phút cung, như @fig:mwy-precession cho thấy. Nhóm GRAVITY đo được sự xoay này năm 2020, và nó khớp với dự đoán [@gravity2020].
 

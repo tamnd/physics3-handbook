@@ -1,0 +1,79 @@
+# Q1, chapter 4, fig:pho-phototube. The phototube of the still picture with a potassium cathode (work function
+# 2.30 eV): the reader sets the wavelength of the light, its power and the potential V of the anode. Einstein's
+# equation gives the stopping potential V0 = hc/(e lambda) - phi/e; the power changes only the saturation current,
+# never V0. Above hc/phi = 539 nm no electron leaves the cathode at any power. The current follows the retarding
+# function of der:pho-retarding, as in fig:pho-iv-colours.
+inputs:
+  - key: lam
+    label:
+      en: "Wavelength, <var>λ</var> (nm)"
+      vi: "Bước sóng, <var>λ</var> (nm)"
+    min: 250
+    max: 600
+    step: 0.1
+    start: 404.7
+  - key: P
+    label:
+      en: "Power of the light (relative)"
+      vi: "Công suất ánh sáng (tương đối)"
+    min: 0.2
+    max: 2
+    step: 0.05
+    start: 1
+  - key: V
+    label:
+      en: "Anode potential, <var>V</var> (V)"
+      vi: "Điện thế anốt, <var>V</var> (V)"
+    min: -2.5
+    max: 2
+    step: 0.01
+    start: -0.3
+readout:
+  - key: E
+    label:
+      en: "Photon energy, <var>hν</var>"
+      vi: "Năng lượng photon, <var>hν</var>"
+    unit: "eV"
+    digits: 2
+  - key: V0
+    label:
+      en: "Stopping potential, <var>V</var><sub>0</sub>"
+      vi: "Thế hãm, <var>V</var><sub>0</sub>"
+    unit: "V"
+    digits: 2
+  - key: I
+    label:
+      en: "Current, <var>I</var>"
+      vi: "Dòng điện, <var>I</var>"
+    unit: "µA"
+    digits: 3
+say:
+  none:
+    en: "A photon brings only {E} eV, less than the 2.30 eV that an electron needs to leave potassium, so no current flows at any power."
+    vi: "Mỗi photon chỉ mang {E} eV, ít hơn 2,30 eV mà electron cần để rời kali, nên không có dòng điện ở bất kì công suất nào."
+  stopped:
+    en: "The anode is more negative than the stopping potential of {V0} V, so even the fastest electrons turn back and the current is {I} µA."
+    vi: "Anốt âm hơn thế hãm {V0} V, nên cả những electron nhanh nhất cũng quay lại và dòng điện là {I} µA."
+  part:
+    en: "Only the electrons with more kinetic energy than e|V| reach the anode, and the current is {I} µA; it stops at the stopping potential of {V0} V."
+    vi: "Chỉ những electron có động năng lớn hơn e|V| mới tới được anốt, và dòng điện là {I} µA; dòng tắt ở thế hãm {V0} V."
+  all:
+    en: "Every electron that leaves the cathode reaches the anode, so the current is the saturation current, {I} µA."
+    vi: "Mọi electron rời catốt đều tới anốt, nên dòng điện là dòng bão hòa, {I} µA."
+checks:
+  # E = hc/(e lambda) with the exact SI constants, V0 = E - 2.30 and I = 2.0 P r(V/V0) with
+  # r = 1 - x + x ln x, x = -V/V0, computed in Python
+  - in: {}
+    out: {E: 3.063607571860644, V0: 0.7636075718606441, I: 0.4801579205635119, say: part}
+  - in: {V: 0}
+    out: {E: 3.063607571860644, V0: 0.7636075718606441, I: 2.0, say: all}
+  - in: {V: -0.5}
+    out: {E: 3.063607571860644, V0: 0.7636075718606441, I: 0.13589340671965167, say: part}
+  - in: {V: -0.5, P: 0.5}
+    out: {E: 3.063607571860644, V0: 0.7636075718606441, I: 0.06794670335982583, say: part}
+  - in: {V: -0.8}
+    out: {E: 3.063607571860644, V0: 0.7636075718606441, I: 0, say: stopped}
+  - in: {lam: 365, V: -1}
+    out: {E: 3.3968273543342535, V0: 1.0968273543342537, I: 0.008033288433549696, say: part}
+  - in: {lam: 600, V: 1, P: 2}
+    out: {E: 2.0664033072200043, V0: 0, I: 0, say: none}

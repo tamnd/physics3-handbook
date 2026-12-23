@@ -49,7 +49,7 @@ phbFigure("mwy-halo", (function () {
   }
   function mark(s, vi) { return vi ? s.replace(".", ",") : s; }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   function X(r) { return X0 + r / RMAX * (X1 - X0); }
   function Y(v) { return YB - Math.max(0, Math.min(VMAX, v)) / VMAX * (YB - YT); }
 

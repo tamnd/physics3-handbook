@@ -19,6 +19,14 @@ title: Summary
 - The o and e images are linear at right angles to each other. A turning polarizer dims one as it brightens the other.
 - A plate with the optic axis in its faces gives the phase difference $\Gamma = 2\pi\lvert\Delta n\rvert d/\lambda$ between its slow and fast axes. With the fast axis along $x$ its Jones matrix has 1 and $e^{-i\Gamma}$ on the diagonal. Quartz \qty{1.00}{mm} thick gives 14.29 waves at \qty{633}{nm}, and a quarter of a wave needs \qty{17.5}{\micro m}.
 
+- A quarter-wave plate has $\Gamma = 90^\circ$ and a half-wave plate $\Gamma = 180^\circ$. A plate of quartz \qty{17.5}{\micro m} thick is a zero-order quarter-wave plate at \qty{632.8}{nm}.
+- A quarter-wave plate turns linear light at $45^\circ$ to its fast axis into circular light, and circular light back into linear light. Other angles give elliptical light.
+- A half-wave plate with its fast axis at $\theta$ turns linear light at $\alpha$ into linear light at $2\theta - \alpha$, and changes the handedness of circular light.
+- A plate at $\theta$ between crossed polarizers passes $T = \sin^2 2\theta\,\sin^2(\Gamma/2)$. In white light each colour passes its own fraction, so thin crystals and stressed plastic show colours. Parallel polarizers show the complementary colours.
+- Light scattered once at the angle $\gamma$ from the Sun has $P = \sin^2\gamma/(1 + \cos^2\gamma)$, with its field at a right angle to the plane through the Sun, the air and the eye. The real sky is less polarized, because some light is scattered more than once.
+- Bees and desert ants find the Sun from the polarization of the sky. The mantis shrimp sees circular light with a cell that acts as a quarter-wave plate. A crystal of calcite set for equal images finds a hidden Sun.
+- In the lab a phone reads the light of a laptop screen through a turning sheet. The simulated readings fit $E_\mathrm{v} = E_\mathrm{s}\cos^2(\theta - \theta_0) + E_\mathrm{d}$ with $E_\mathrm{s} = \qty{385}{lx}$ and $E_\mathrm{d} = \qty{3.20}{lx}$. With the room light taken off, the extinction ratio is about 670.
+
 ## Symbols
 
 | Symbol | Meaning | Section |
@@ -41,3 +49,10 @@ title: Summary
 | $\rho$ | the walk-off angle | @sec:pol-birefringence |
 | $\Gamma$ | the phase difference of a plate | @sec:pol-birefringence |
 | $\mathsf{W}(\Gamma)$ | the Jones matrix of a plate with its fast axis along $x$ | @sec:pol-birefringence |
+| $T$ | the fraction that a plate between crossed polarizers passes | @sec:pol-wave-plates |
+| $\gamma$ | the scattering angle, from the Sun to the point of the sky | @sec:pol-nature |
+| $E_\mathrm{v}$ | the illuminance that the phone reads | @sec:pol-malus-lab |
+| $E_\mathrm{s}$ | the illuminance that the sheet passes along its axis | @sec:pol-malus-lab |
+| $E_\mathrm{d}$ | the dark level of the fit | @sec:pol-malus-lab |
+| $E_\mathrm{r}$ | the light of the room with the lid closed | @sec:pol-malus-lab |
+| $\theta_0$ | the angle at which the sheet passes most | @sec:pol-malus-lab |

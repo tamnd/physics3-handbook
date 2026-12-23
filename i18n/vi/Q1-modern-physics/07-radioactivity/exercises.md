@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/07-radioactivity/exercises.md
-source_hash: "41cf9006"
+source_hash: "a6fab882"
 translator: agent
 reviewed_by: ""
 ---
@@ -123,4 +123,30 @@ Hạt alpha từ các hạt nhân con của radon để lại liều hấp thụ
 
 ::: exercise exr:dcy-c14-inventory (Toàn bộ cacbon 14 trên Trái Đất) {level=3 kind=estimation}
 Ước lượng khối lượng của toàn bộ cacbon 14 trên Trái Đất từ tốc độ tạo thành ở @sec:dcy-dating.
+:::
+
+## Thí nghiệm và các quan niệm sai
+
+::: exercise exr:dcy-lab-time (Phông chính xác tới một phần trăm) {level=1 kind=computation}
+Phông trong thí nghiệm cho $\qty{0.384}{s^{-1}}$. Phải đếm trong bao lâu để biết tốc độ đếm này chính xác tới 1 phần trăm?
+:::
+
+::: exercise exr:dcy-lab-dead-time (Ống đếm có thời gian chết) {level=2 kind=derivation}
+Sau mỗi xung được đếm, ống chết trong thời gian $\tau_\mathrm{d}$, và các xung đến trong thời gian đó bị mất mà không kéo dài nó thêm. Chứng tỏ rằng tốc độ thật $R$ cho tốc độ đếm được $R_\mathrm{c} = R/(1 + R\tau_\mathrm{d})$. Một ống có $\tau_\mathrm{d} = \qty{0.2}{ms}$ đặt gần một nguồn mạnh đếm được $\qty{500}{s^{-1}}$. Tìm tốc độ thật.
+:::
+
+::: exercise exr:dcy-lab-lite-salt (Muối nhạt) {level=1 kind=computation}
+Một loại "muối nhạt" chứa 66 phần trăm khối lượng là kali clorua. Tìm độ phóng xạ của $\qty{200}{g}$ muối này. Với hiệu suất của bản ghi mẫu, bạn dự đoán tốc độ đếm tăng thêm bao nhiêu khi dùng cùng chiếc đĩa?
+:::
+
+::: exercise exr:dcy-lab-1910-ratio (Tỉ số của năm 1910) {level=2 kind=computation}
+Hàng `sum` của bộ dữ liệu `rutherford1910-counts` cho số khoảng có mỗi số đếm $k$ năm 1910 (@sec:dcy-poisson). Tìm trung bình, phương sai và tỉ số của chúng cho 2608 khoảng, rồi so sánh tỉ số với độ tản mạn $\sqrt{2/(m - 1)}$ của nó.
+:::
+
+::: exercise exr:dcy-old-radon (Một hạt nhân radon đã già) {level=1 kind=computation}
+Chu kì bán rã của radon 222 là $\qty{3.8215}{d}$. Tìm xác suất để một hạt nhân radon phân rã trong một ngày tới. Tìm lại xác suất này cho một hạt nhân đã sống được 10 ngày.
+:::
+
+::: exercise exr:dcy-two-grams (Radi so với urani) {level=1 kind=computation}
+Tìm độ phóng xạ của một gam urani 238, với chu kì bán rã $\qty{4.468e9}{yr}$ và khối lượng mol $\qty{238.051}{g/mol}$. Nó nhỏ hơn độ phóng xạ của một gam radi 226 bao nhiêu lần?
 :::

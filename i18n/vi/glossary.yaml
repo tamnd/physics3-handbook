@@ -108,6 +108,15 @@ entries:
     vi: máy Atwood
     home: S14
     source: university textbooks
+  - en: connected bodies
+    vi: hệ vật liên kết
+    home: S14
+    source: university textbooks
+    note: bodies joined by a string, a bar or a contact that move with the same acceleration
+  - en: limiting case
+    vi: trường hợp giới hạn
+    home: S14
+    source: university textbooks
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên
@@ -5128,6 +5137,40 @@ entries:
     vi: liên hợp phức
     home: E3
     source: university textbooks
+  - en: zero-order plate
+    vi: bản bậc không
+    home: E3
+    source: translation of the English term
+    note: a wave plate whose phase difference is less than one wave
+  - en: multi-order plate
+    vi: bản nhiều bậc
+    home: E3
+    source: translation of the English term
+    note: a wave plate whose phase difference is the design value plus a whole number of waves
+  - en: photoelasticity
+    vi: hiệu ứng quang đàn hồi
+    home: E3
+    source: university textbooks
+    note: the birefringence of a transparent material under stress
+  - en: complementary colour
+    vi: màu bù
+    home: E3
+    source: university textbooks
+  - en: organic light-emitting diode
+    vi: điốt phát quang hữu cơ
+    home: E3
+    source: translation of the English term
+    note: OLED
+  - en: sunstone
+    vi: đá mặt trời
+    home: E3
+    source: translation of the English term
+    note: a crystal that the sagas say showed the Sun to sailors under clouds
+  - en: dark level
+    vi: mức tối
+    home: E3
+    source: translation of the English term
+    note: the reading of a sensor with no signal, from leaks and room light
   - en: s-polarization
     vi: phân cực s
     home: E3
@@ -5549,3 +5592,28 @@ entries:
     home: F4
     source: Vietnamese mathematics textbooks
     note: a problem with an answer, only one, that changes little when the data change little (Hadamard)
+  - en: separation of variables
+    vi: phương pháp tách biến
+    home: F4
+    source: university textbooks
+    note: solving a partial differential equation with a product of functions of one variable each
+  - en: separation constant
+    vi: hằng số tách biến
+    home: F4
+    source: university textbooks
+    note: the constant that both sides of a separated equation must equal
+  - en: sine series
+    vi: chuỗi sin
+    home: F4
+    source: university textbooks
+    note: a Fourier series with only sines, which fits a profile on an interval with zero ends
+  - en: decay rate of a mode
+    vi: tốc độ tắt dần của mode
+    home: F4
+    source: university textbooks
+    note: the rate D (n pi/L)^2 at which mode n of a rod fades
+  - en: steady state plus transient
+    vi: trạng thái dừng cộng phần quá độ
+    home: F4
+    source: university textbooks
+    note: the split of a solution with fixed end values into the steady profile and a rest that dies away; F4 Chapter 6 calls the steady state of a field trạng thái dừng

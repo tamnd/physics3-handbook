@@ -60,7 +60,7 @@ The radial velocity of S2, positive away from us [@gillessen2017]. The dots are 
 
 The radial velocity is measured in kilometres a second, and the motion on the sky in arcseconds a year. The fit of the orbit must make both agree, and that fixes the distance in kilometres. The GRAVITY instrument at the VLT gave $8.18$ and later $\qty{8.28}{kpc}$ in this way [@gravity2019; @gravity2021]. This is a distance to the centre that rests on no standard candle.
 
-At pericentre, S2 shows one more shift. Its light is redder by about $\qty{200}{km/s}$ than its motion would give on its own [@gravity2018]. General relativity predicts this. Light that climbs out of the pull of the mass loses energy, a shift of $GM/(rc) = \qty{107}{km/s}$ at $r = \qty{120}{au}$. And a moving clock runs slow, which adds $v^2/(2c) = \qty{101}{km/s}$. Together they make the $\qty{200}{km/s}$ that was measured.
+At pericentre, S2 shows one more shift. Its light is redder by about $\qty{200}{km/s}$ than its motion would give on its own [@gravity2018]. General relativity predicts this. Light that climbs out of the pull of the mass loses energy, a shift of $GM/(rc) = \qty{107}{km/s}$ at $r = \qty{120}{au}$. And a moving clock runs slow, which adds $v^2/(2c) = \qty{101}{km/s}$ at $v = \qty{7770}{km/s}$. Together they make the $\qty{200}{km/s}$ that was measured.
 
 Relativity also makes the orbit turn. After each pass the ellipse of S2 is turned forward by 12 minutes of arc, as @fig:mwy-precession shows. The GRAVITY group measured this turn in 2020, and it matches the prediction [@gravity2020].
 

@@ -1,0 +1,10 @@
+# The labels of figs/E3/e3-05-exr-oled.py in Vietnamese.
+'polarizer,': 'kính phân cực,'
+'axis along $x$': 'trục dọc theo $x$'
+'quarter-wave plate,': 'bản một phần tư bước sóng,'
+'fast axis at $45^\circ$': 'trục nhanh ở $45^\circ$'
+'organic diodes': 'các điốt hữu cơ'
+'metal electrode': 'điện cực kim loại'
+'room light': 'ánh sáng trong phòng'
+'light of the diodes': 'ánh sáng của các điốt'
+'A side view of the layers of a phone screen, not to scale. From the top: a polarizer with its axis along x, drawn with short horizontal lines; a quarter-wave plate with its fast axis at 45 degrees; a row of organic light-emitting diodes; and a metal electrode, drawn as a heavy line with a hatch below, which reflects like a mirror. Room light comes down from above at a slant, through the layers, and the electrode reflects it back up; the reflected arrow ends between the plate and the polarizer. A dashed arrow goes straight up from the diodes through the layers: the light of the diodes.': 'Hình nhìn từ bên cạnh các lớp của màn hình điện thoại, không theo tỉ lệ. Từ trên xuống: một kính phân cực có trục dọc theo x, vẽ bằng những vạch ngắn nằm ngang; một bản một phần tư bước sóng có trục nhanh ở 45 độ; một hàng điốt phát quang hữu cơ; và một điện cực kim loại, vẽ bằng một đường đậm có gạch chéo bên dưới, phản xạ như một cái gương. Ánh sáng trong phòng đi xiên xuống từ trên, qua các lớp, và điện cực phản xạ nó trở lên; mũi tên phản xạ dừng ở giữa bản và kính phân cực. Một mũi tên nét đứt đi thẳng lên từ các điốt qua các lớp: ánh sáng của các điốt.'

@@ -1,7 +1,7 @@
 ---
 title: Vật chất tối
 source: content/A1-astronomy/10-milky-way/05-mwy-dark-matter.md
-source_hash: 00ae2c88
+source_hash: 9d2b32d5
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -70,7 +70,7 @@ Thiên hà NGC 3198 [@lelli2016]. Các chấm đen là tốc độ đo được.
 
 ## Khối lượng không phát sáng
 
-Khối lượng còn thiếu được gọi là **vật chất tối**: vật chất có lực hút nhưng không phát ra ánh sáng nào mà ta phát hiện được. Fritz Zwicky dùng cái tên này đầu tiên, năm 1933. Các thiên hà của cụm Coma, trong chòm Hậu Phát, chuyển động nhanh tới mức cụm cần ít nhất 400 lần khối lượng ứng với ánh sáng của nó để giữ chúng lại [@zwicky1933]. Các đường cong quay xác lập điều này cho từng thiên hà một. Mỗi thiên hà xoắn ốc nằm trong một quầng tối hình cầu, trải ra xa hơn nhiều so với các ngôi sao của nó.
+Khối lượng còn thiếu được gọi là **vật chất tối**: vật chất có lực hút nhưng không phát ra ánh sáng nào mà ta phát hiện được. Kapteyn đã dùng cái tên này từ năm 1922, cho phần khối lượng mà các phép đếm sao bỏ sót [@kapteyn1922]. Năm 1933, Fritz Zwicky tìm thấy một lượng lớn hơn nhiều. Các thiên hà của cụm Coma, trong chòm Hậu Phát, chuyển động nhanh tới mức cụm cần ít nhất 400 lần khối lượng ứng với ánh sáng của nó để giữ chúng lại [@zwicky1933]. Các đường cong quay xác lập điều này cho từng thiên hà một. Mỗi thiên hà xoắn ốc nằm trong một quầng tối hình cầu, trải ra xa hơn nhiều so với các ngôi sao của nó.
 
 Đường cong phẳng cũng cho khối lượng riêng của quầng ở gần Mặt Trời. Lấy một quầng hình cầu tự nó làm cho đường cong phẳng. Theo @eq:mwy-flat-mass, một lớp vỏ bán kính $r$ và bề dày $\mathrm{d}r$ chứa khối lượng $\mathrm{d}M = (v^2/G)\,\mathrm{d}r$. Thể tích của nó là $4\pi r^2\,\mathrm{d}r$, nên khối lượng riêng là
 $$ \rho(r) = \frac{v^2}{4\pi G r^2} . $$ {#eq:mwy-halo-density}

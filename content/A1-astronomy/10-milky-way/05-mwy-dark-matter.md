@@ -66,7 +66,7 @@ At $\qty{10}{kpc}$ the stars and gas of NGC 3198 give $\qty{94}{km/s}$ of the me
 
 ## Mass that does not shine
 
-The missing mass is called **dark matter**: matter that pulls but sends out no light that we can detect. Fritz Zwicky used the name first, in 1933. The galaxies of the Coma cluster move fast. To hold them, the cluster needs at least 400 times the mass of its light [@zwicky1933]. The rotation curves made the case galaxy by galaxy. Each spiral sits inside a round dark halo that reaches far beyond its stars.
+The missing mass is called **dark matter**: matter that pulls but sends out no light that we can detect. Kapteyn already used the name in 1922, for mass that the star counts miss [@kapteyn1922]. In 1933 Fritz Zwicky found a far larger amount. The galaxies of the Coma cluster move fast. To hold them, the cluster needs at least 400 times the mass of its light [@zwicky1933]. The rotation curves made the case galaxy by galaxy. Each spiral sits inside a round dark halo that reaches far beyond its stars.
 
 The flat curve also gives the density of the halo near the Sun. Take a round halo that makes the curve flat by itself. By @eq:mwy-flat-mass a shell of radius $r$ and thickness $\mathrm{d}r$ holds the mass $\mathrm{d}M = (v^2/G)\,\mathrm{d}r$. Its volume is $4\pi r^2\,\mathrm{d}r$, so the density is
 $$ \rho(r) = \frac{v^2}{4\pi G r^2} . $$ {#eq:mwy-halo-density}

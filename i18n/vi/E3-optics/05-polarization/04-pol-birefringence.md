@@ -1,7 +1,7 @@
 ---
 title: Lưỡng chiết
 source: content/E3-optics/05-polarization/04-pol-birefringence.md
-source_hash: "f6323d7f"
+source_hash: "42f4ddcb"
 translator: agent
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Sóng theo trục chậm ra khỏi bản chậm pha hơn một lượng $\Gamma$
 $$ \mathsf{W}(\Gamma) = \begin{pmatrix} 1 & 0 \\ 0 & e^{-i\Gamma} \end{pmatrix} , $$ {#eq:pol-plate-matrix}
 sai khác một pha chung. Dấu đến từ cách viết sóng $e^{i(\omega t - kz)}$ của sách này: quang lộ dài hơn nghĩa là chậm pha hơn, ứng với thừa số $e^{-i\Gamma}$.
 
-$\Gamma$ lớn cỡ nào? Một bản thạch anh dày \qty{1.00}{mm} có $\lvert\Delta n\rvert d = \qty{9.04}{\micro m}$ ở \qty{633}{nm}, nên $\Gamma = 89{,}76$ rad, tức 14,29 bước sóng. Ở \qty{589}{nm}, cùng bản đó cho 15,44 bước sóng. Chỉ cần màu hay bề dày thay đổi một chút, trạng thái ra khỏi bản đã thay đổi. Để cho độ lệch pha một phần tư bước sóng ở \qty{633}{nm}, một bản thạch anh đơn phải dày chỉ \qty{17.5}{\micro m}. Ở phần sau của chương, các bản mỏng như vậy biến ánh sáng phân cực thẳng thành ánh sáng phân cực tròn. Các lớp nhựa dày bị ứng suất thì cho màu sắc khi đặt giữa hai kính phân cực.
+$\Gamma$ lớn cỡ nào? Một bản thạch anh dày \qty{1.00}{mm} có $\lvert\Delta n\rvert d = \qty{9.04}{\micro m}$ ở \qty{633}{nm}, nên $\Gamma = 89{,}76$ rad, tức 14,29 bước sóng. Ở \qty{589}{nm}, cùng bản đó cho 15,44 bước sóng. Chỉ cần màu hay bề dày thay đổi một chút, trạng thái ra khỏi bản đã thay đổi. Để cho độ lệch pha một phần tư bước sóng ở \qty{633}{nm}, một bản thạch anh đơn phải dày chỉ \qty{17.5}{\micro m}. Ở @sec:pol-wave-plates, các bản mỏng như vậy biến ánh sáng phân cực thẳng thành ánh sáng phân cực tròn. Các lớp nhựa bị ứng suất thì cho màu sắc khi đặt giữa hai kính phân cực.
 
 ::: check chk:pol-birefringence
 1. Với ánh sáng truyền vuông góc với quang trục, hãy dùng @tbl:pol-indices để tìm sóng nhanh hơn trong canxit và trong thạch anh.

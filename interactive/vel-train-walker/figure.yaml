@@ -1,0 +1,91 @@
+# S14, chapter 2, fig:vel-train-walker (sec:vel-relative, ex:vel-train-walker). A train moves along a straight track
+# at v_TG relative to the ground, and a passenger walks along it at v_WT relative to the train. With one positive
+# direction for both frames, the velocity of the walker relative to the ground is v_WG = v_WT + v_TG. The reader sets
+# the two velocities, each with its sign. The arrows on the train show the directions and are not to scale, as in the
+# still figs/S14/s14-02-train-walker.py; the line under the train adds the velocities head to tail, to scale. The start
+# values, 20 m/s and -1.5 m/s, are ex:vel-train-walker: v_WG = 18.5 m/s, 66.6 km/h.
+inputs:
+  - key: vTG
+    label:
+      en: "Train relative to the ground, <var>v</var><sub>TG</sub> (m/s)"
+      vi: "Đoàn tàu so với mặt đất, <var>v</var><sub>TG</sub> (m/s)"
+    min: -25
+    max: 25
+    step: 0.5
+    start: 20
+  - key: vWT
+    label:
+      en: "Walker relative to the train, <var>v</var><sub>WT</sub> (m/s)"
+      vi: "Người đi bộ so với đoàn tàu, <var>v</var><sub>WT</sub> (m/s)"
+    min: -5
+    max: 5
+    step: 0.1
+    start: -1.5
+readout:
+  - key: vWG
+    label:
+      en: "Walker relative to the ground, <var>v</var><sub>WG</sub>"
+      vi: "Người đi bộ so với mặt đất, <var>v</var><sub>WG</sub>"
+    unit: "m/s"
+    digits: 1
+  - key: kmh
+    label:
+      en: "The same in km/h"
+      vi: "Cũng vận tốc đó theo km/h"
+    unit: "km/h"
+    digits: 1
+say:
+  against:
+    en: "The passenger walks against the motion of the train, but the train is faster. So over the ground the walker moves the way the train moves, and slower than it: vWG = {vWG} m/s, which is {kmh} km/h."
+    vi: "Hành khách đi ngược chiều chuyển động của đoàn tàu, nhưng đoàn tàu nhanh hơn. Vì vậy trên mặt đất, người đi bộ đi cùng chiều đoàn tàu và chậm hơn: vWG = {vWG} m/s, tức là {kmh} km/h."
+  with:
+    en: "The passenger walks the way the train moves. The two velocities add up, so over the ground the walker is faster than the train: vWG = {vWG} m/s, which is {kmh} km/h."
+    vi: "Hành khách đi cùng chiều chuyển động của đoàn tàu. Hai vận tốc cộng vào nhau, nên trên mặt đất người đi bộ nhanh hơn đoàn tàu: vWG = {vWG} m/s, tức là {kmh} km/h."
+  nowhere:
+    en: "The passenger walks against the train exactly as fast as the train moves. The two velocities cancel, so vWG = 0. Over the ground the walker stays in one place, like a passenger who walks against a moving walkway at its own speed."
+    vi: "Hành khách đi ngược chiều đoàn tàu với tốc độ đúng bằng tốc độ của đoàn tàu. Hai vận tốc triệt tiêu nhau, nên vWG = 0. Trên mặt đất người đi bộ đứng yên một chỗ. Đó giống như đi ngược chiều băng chuyền đi bộ với đúng tốc độ của băng."
+  outwalk:
+    en: "The passenger walks against the train faster than the train moves. So over the ground the walker moves against the direction of the train: vWG = {vWG} m/s, which is {kmh} km/h."
+    vi: "Hành khách đi ngược chiều đoàn tàu nhanh hơn đoàn tàu chạy. Vì vậy trên mặt đất người đi bộ chuyển động ngược chiều đoàn tàu: vWG = {vWG} m/s, tức là {kmh} km/h."
+  stand:
+    en: "The passenger stands still in the train, so vWT = 0. The walker moves with the train: vWG = vTG = {vWG} m/s, which is {kmh} km/h."
+    vi: "Hành khách đứng yên trong đoàn tàu, nên vWT = 0. Người đi bộ chuyển động cùng đoàn tàu: vWG = vTG = {vWG} m/s, tức là {kmh} km/h."
+  parked:
+    en: "The train is at rest, so the two frames agree. The velocity of the walker relative to the ground is the walking velocity: vWG = vWT = {vWG} m/s."
+    vi: "Đoàn tàu đứng yên, nên hai hệ quy chiếu cho cùng một kết quả. Vận tốc của người đi bộ so với mặt đất là vận tốc đi bộ: vWG = vWT = {vWG} m/s."
+  rest:
+    en: "The train is at rest and the passenger stands still, so all three velocities are zero."
+    vi: "Đoàn tàu đứng yên và hành khách đứng yên, nên cả ba vận tốc đều bằng không."
+# The values, from python3 with the same steps as the model: v_WG = v_WT + v_TG and 3.6 times it in km/h.
+# ex:vel-train-walker: -1.5 + 20 = 18.5 m/s, 66.60000000000001 km/h; toward the front 21.5 m/s (77.4 km/h);
+# chk:vel-relative 1: the bus at 12 m/s, 13 m/s and 11 m/s.
+checks:
+  # the start values, ex:vel-train-walker
+  - in: {}
+    out: {vWG: 18.5, kmh: 66.60000000000001, say: against}
+  # the check of the example: a walker toward the front
+  - in: {vWT: 1.5}
+    out: {vWG: 21.5, kmh: 77.4, say: with}
+  - in: {vWT: 0}
+    out: {vWG: 20, kmh: 72, say: stand}
+  # the bus of chk:vel-relative, question 1
+  - in: {vTG: 12, vWT: 1}
+    out: {vWG: 13, kmh: 46.800000000000004, say: with}
+  - in: {vTG: 12, vWT: -1}
+    out: {vWG: 11, kmh: 39.6, say: against}
+  # the moving walkway: walking against it at its own speed
+  - in: {vTG: 1.5, vWT: -1.5}
+    out: {vWG: 0, kmh: 0, say: nowhere}
+  - in: {vTG: 2, vWT: -5}
+    out: {vWG: -3, kmh: -10.8, say: outwalk}
+  - in: {vTG: 0, vWT: 2}
+    out: {vWG: 2, kmh: 7.2, say: parked}
+  - in: {vTG: 0, vWT: 0}
+    out: {vWG: 0, say: rest}
+  # a train in the negative direction
+  - in: {vTG: -10, vWT: -3}
+    out: {vWG: -13, kmh: -46.800000000000004, say: with}
+  - in: {vTG: -10, vWT: 3}
+    out: {vWG: -7, kmh: -25.2, say: against}
+  - in: {vTG: -1.5, vWT: -1.5}
+    out: {vWG: -3, say: with}

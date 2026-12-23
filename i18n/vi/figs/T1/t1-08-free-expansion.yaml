@@ -1,0 +1,10 @@
+# The labels of figs/T1/t1-08-free-expansion.py in Vietnamese.
+'gas': 'khí'
+'bath': 'bể'
+'made': 'sinh ra'
+'outside': 'ngoài'
+'$+5.76$': '$+5{,}76$'
+'$-5.76$': '$-5{,}76$'
+'(a)~slowly': '(a)~từ từ'
+'(b)~through a valve': '(b)~qua van'
+'Two panels of upright bars, in joules per kelvin, above and below a zero line. (a) The slow expansion: the gas has a bar of plus 5.76 above the line, the bath one of minus 5.76 below it, and the entropy made is 0. (b) The expansion through a valve: the gas has a bar of plus 5.76, outside there is 0, and a strongly coloured bar of 5.76 is the entropy made.': 'Hai hình với các thanh đứng ở trên và dưới một đường số không, tính bằng jun trên kelvin. (a) Giãn từ từ: khí có thanh dương 5,76 ở trên đường, bể nước có thanh âm 5,76 ở dưới, và entropy sinh ra bằng 0. (b) Giãn qua van: khí có thanh dương 5,76, bên ngoài bằng 0, và một thanh đậm màu 5,76 là entropy sinh ra.'
