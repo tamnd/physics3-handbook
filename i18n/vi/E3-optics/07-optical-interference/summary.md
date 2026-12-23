@@ -14,10 +14,10 @@ reviewed_by: ""
 - Hai khe tách một sóng theo bề ngang mặt sóng, tức là chia mặt sóng. Hai khe cách nhau $d$ cho các vân cách nhau $\Delta y = \lambda L/d$ trên màn ở khoảng cách $L$: \qty{5.06}{mm} với ánh sáng đỏ \qty{632.8}{nm}, $d = \qty{0.25}{mm}$ và $L = \qty{2.0}{m}$. Với hai chùm bằng nhau, $I = 4I_1\cos^2(\pi dy/\lambda L)$.
 - Che một khe làm các vân tối sáng hơn và các vân sáng tối hơn, cả hai đều về $I_1$.
 - Trong ánh sáng trắng, vân trung tâm màu trắng, vài vân có màu nằm bên cạnh, rồi các màu trộn lẫn.
-- Gương Lloyd làm khe và ảnh của nó hoạt động như hai khe cách nhau $2h$. Vân ở gương là vân tối, vì sự phản xạ khi tới gần như sát mặt làm trường đổi dấu.
+- Gương Lloyd làm khe và ảnh của khe hoạt động như hai khe cách nhau $2h$. Vân ở gương là vân tối, vì sự phản xạ khi tới gần như sát mặt làm trường đổi dấu.
 - Young biến các độ dày lớp không khí mỏng của Newton thành bước sóng, từ \qty{676}{nm} với đỏ tận cùng tới \qty{424}{nm} với tím tận cùng. Hai đầu tận cùng của ông nằm ở chỗ mắt chỉ còn 1 hoặc 2 phần trăm độ nhạy cực đại.
 - Màng mỏng tách sóng bằng cách chia biên độ. Hai lần phản xạ có hiệu quang lộ $2nd\cos\theta_\mathrm{t}$. Sự phản xạ trên vật liệu có chiết suất lớn hơn làm trường đổi dấu.
-- Màng xà phòng trong không khí, hay dầu trên nước, có một lần phản xạ đổi dấu. Màng sáng ở chỗ $2nd\cos\theta_\mathrm{t} = (m + \tfrac12)\lambda$ và tối ở chỗ $2nd\cos\theta_\mathrm{t} = m\lambda$. Màng mỏng hơn bước sóng rất nhiều có màu đen, vì hai lần phản xạ của nó triệt tiêu nhau.
+- Màng xà phòng trong không khí, hay dầu trên nước, có một lần phản xạ đổi dấu. Màng sáng ở chỗ $2nd\cos\theta_\mathrm{t} = (m + \tfrac12)\lambda$ và tối ở chỗ $2nd\cos\theta_\mathrm{t} = m\lambda$. Màng mỏng hơn bước sóng rất nhiều có màu đen, vì hai lần phản xạ trên màng triệt tiêu nhau.
 - Mỗi độ dày của màng phản xạ một số bước sóng và mất những bước sóng khác, nên màng có màu: màng xà phòng dày \qty{300}{nm} trông màu lục. Trên khoảng \qty{1}{\micro m}, các màu nhạt đi.
 - Nêm không khí có góc $\alpha$ cho các vân thẳng cách nhau $\lambda/(2\alpha)$, với đường tiếp xúc tối.
 - Thấu kính bán kính $R$ đặt trên tấm phẳng tạo khe hở $d = r^2/(2R)$ và cho vân tròn Newton, tối ở $r_m = \sqrt{m\lambda R}$. Chính số đo của Newton cho $\lambda = \qty{572}{nm}$ và $r_{10} = \qty{3.64}{mm}$.

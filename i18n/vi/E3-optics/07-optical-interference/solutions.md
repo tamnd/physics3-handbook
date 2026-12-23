@@ -110,15 +110,15 @@ Mười một vân liên tiếp trải trên mười khoảng vân, nên $\Delta
 :::
 
 ::: solution exr:ifr-cliff
-(a) Mặt biển lặng đóng vai trò gương. Chảo ăng-ten thu sóng phản xạ như thể sóng đến từ ảnh của chảo ở độ sâu $h$ dưới mặt biển. Chảo và ảnh của nó cách nhau $2h$ theo phương thẳng đứng, và nguồn ở xa gửi các tia song song có góc ngẩng $\theta$. Như với hai khe (@eq:itf-far-delta), hiệu đường đi là $2h\sin\theta$.
+(a) Mặt biển lặng đóng vai trò gương. Chảo ăng-ten thu sóng phản xạ như thể sóng đến từ ảnh của chảo ở độ sâu $h$ dưới mặt biển. Chảo và ảnh của chảo cách nhau $2h$ theo phương thẳng đứng, và nguồn ở xa gửi các tia song song có góc ngẩng $\theta$. Như với hai khe (@eq:itf-far-delta), hiệu đường đi là $2h\sin\theta$.
 
 (b) Sự phản xạ thêm nửa vòng, nên $\delta = 2\pi(2h\sin\theta)/\lambda + \pi$. Ở đường chân trời $\delta = \pi$, và hai sóng triệt tiêu nhau: tín hiệu bằng không. Cực đại thứ nhất có $2h\sin\theta = \lambda/2$, nên $\sin\theta = 1{,}50/320 = 0{,}00469$ và $\theta = 0{,}269^\circ$.
 
-(c) Hai cực đại kề nhau có $2h\sin\theta$ chênh nhau $\lambda$. Với góc nhỏ, góc ngẩng thay đổi $\lambda/(2h) = \qty{9.38e-3}{rad} = 0{,}537^\circ$. Vách đá là gương Lloyd cho sóng vô tuyến, với chảo ăng-ten ở vị trí màn, còn nguồn và ảnh của nó ở rất xa.
+(c) Hai cực đại kề nhau có $2h\sin\theta$ chênh nhau $\lambda$. Với góc nhỏ, góc ngẩng thay đổi $\lambda/(2h) = \qty{9.38e-3}{rad} = 0{,}537^\circ$. Vách đá là gương Lloyd cho sóng vô tuyến, với chảo ăng-ten ở vị trí màn, còn nguồn và ảnh của nguồn ở rất xa.
 :::
 
 ::: hint exr:ifr-cliff
-Thay sự phản xạ bằng ảnh của chảo ăng-ten dưới mặt biển. Sau đó coi chảo và ảnh của nó là hai khe cùng nhận một sóng phẳng.
+Thay sự phản xạ bằng ảnh của chảo ăng-ten dưới mặt biển. Sau đó coi chảo và ảnh của chảo là hai khe cùng nhận một sóng phẳng.
 :::
 
 ## Màng mỏng

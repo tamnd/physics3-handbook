@@ -15,7 +15,7 @@ Chùm sáng mang điện trường dao động ngang chùm khoảng $5 \times 10
 Không mắt hay đầu thu nào bám theo được các dao động của trường. Chúng đo độ rọi năng lượng, tức công suất trung bình trên mỗi đơn vị diện tích trong nhiều chu kì. Với sóng trong không khí, @eq:lit-irradiance cho $I = \tfrac12 c\varepsilon_0 E_0^2$. Với biên độ phức $\tilde{E}$, biên độ $E_0$ là môđun $\lvert\tilde{E}\rvert$, nên $I = \tfrac12 c\varepsilon_0\lvert\tilde{E}\rvert^2$.
 
 ::: derivation der:ifr-two-beam (Độ rọi năng lượng của hai chùm sáng)
-Biên độ phức của tổng là $E_1 + E_2e^{i\delta}$, và bình phương môđun của nó là
+Biên độ phức của tổng là $E_1 + E_2e^{i\delta}$, và bình phương môđun của tổng là
 $$ \lvert E_1 + E_2e^{i\delta} \rvert^2 = (E_1 + E_2e^{i\delta})(E_1 + E_2e^{-i\delta}) = E_1^2 + E_2^2 + E_1E_2\,(e^{i\delta} + e^{-i\delta}) = E_1^2 + E_2^2 + 2E_1E_2\cos\delta . $$
 Nhân với $\tfrac12 c\varepsilon_0$. Riêng mỗi chùm cho $I_j = \tfrac12 c\varepsilon_0 E_j^2$, nên $E_1E_2$ trở thành $\sqrt{I_1I_2}$, và
 $$ I = I_1 + I_2 + 2\sqrt{I_1 I_2}\,\cos\delta . $$ {#eq:ifr-two-beam}

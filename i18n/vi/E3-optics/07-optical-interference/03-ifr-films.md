@@ -98,7 +98,7 @@ Newton dùng ánh sáng trắng, nên các vân tròn tối của ông tối nh�
 
 ## Lớp phủ của thấu kính
 
-Mỗi mặt của thấu kính thủy tinh phản xạ khoảng 4 phần trăm ánh sáng, và ống kính camera có nhiều mặt. Chương 6 đã thấy rằng tám mặt không phủ làm mất 29 phần trăm ánh sáng, còn các mặt có phủ mất ít hơn nhiều (@sec:frs-energy). Lớp phủ là lớp mỏng hơn một bước sóng, và nó có tác dụng vì hai lần phản xạ của nó triệt tiêu nhau.
+Mỗi mặt của thấu kính thủy tinh phản xạ khoảng 4 phần trăm ánh sáng, và ống kính camera có nhiều mặt. Chương 6 đã thấy rằng tám mặt không phủ làm mất 29 phần trăm ánh sáng, còn các mặt có phủ mất ít hơn nhiều (@sec:frs-energy). Lớp phủ là lớp mỏng hơn một bước sóng, và nó có tác dụng vì hai lần phản xạ trên lớp triệt tiêu nhau.
 
 Phủ lên thủy tinh một lớp mỏng magie florua, MgF₂, có chiết suất $n_\mathrm{c} = 1{,}3785$ ở \qty{550}{nm} [@dodge1984]. Tia 1 phản xạ trên MgF₂, có chiết suất lớn hơn không khí, và đổi dấu. Tia 2 phản xạ trên thủy tinh, có chiết suất lớn hơn MgF₂, và cũng đổi dấu (@fig:ifr-film-rays (c)). Hai nửa vòng bù trừ nhau, nên độ lệch pha chỉ đến từ đường đi. Hai tia triệt tiêu nhau khi $2n_\mathrm{c}d = \lambda/2$, nên lớp phủ cần độ dày
 $$ d = \frac{\lambda}{4n_\mathrm{c}} , $$ {#eq:ifr-quarter-wave}
