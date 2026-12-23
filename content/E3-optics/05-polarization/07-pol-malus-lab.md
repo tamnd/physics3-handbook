@@ -25,7 +25,7 @@ With $\cos^2 x = \tfrac12(1 + \cos 2x)$, the model becomes $a + b\cos 2\theta + 
 
 1. Show a white window over the whole screen at full brightness. Switch off the automatic brightness and the night light of the laptop. Stand the screen upright.
 2. Find the light sensor of the phone as in @lab:emw-malus-phone, and tape the sheet over it. Tape only the edges of the sheet, so that no tape lies over the sensor.
-3. Stand the card upright on the stack of books, about \qty{5}{cm} in front of the screen, with the protractor away from the screen. Hold the phone with its back flat on the card and its sensor over the centre of the protractor. The long edge of the phone is the pointer.
+3. Stand the card upright on the stack of books, about \qty{5}{cm} in front of the screen, with the protractor toward the screen. Hold the phone with its back flat on the protractor and its sensor over the centre. The long edge of the phone is the pointer.
 4. Make the room dark. In phyphox, start the *Light* measurement, and turn on its remote access so that the laptop shows the readings in a small window at the edge of the screen.
 5. Turn the phone in steps of $15^\circ$ from $0^\circ$ to $180^\circ$, with the sensor kept over the centre. At each angle, wait two seconds and write down the reading.
 6. Close the lid of the laptop, and read the light of the room three times. This is $E_\mathrm{r}$.
