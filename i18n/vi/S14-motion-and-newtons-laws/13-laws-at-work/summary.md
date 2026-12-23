@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S14-motion-and-newtons-laws/13-laws-at-work/summary.md
-source_hash: "00000000"
+source_hash: "55ff8a63"
 translator: agent
 reviewed_by: ""
 ---

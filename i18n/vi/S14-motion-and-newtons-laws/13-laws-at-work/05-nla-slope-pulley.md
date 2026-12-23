@@ -1,7 +1,7 @@
 ---
 title: "Khối vật trên mặt dốc và vật treo"
 source: content/S14-motion-and-newtons-laws/13-laws-at-work/05-nla-slope-pulley.md
-source_hash: "00000000"
+source_hash: "9fe7dff9"
 translator: agent
 reviewed_by: ""
 ---

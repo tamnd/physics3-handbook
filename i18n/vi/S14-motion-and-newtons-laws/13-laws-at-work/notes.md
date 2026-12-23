@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/S14-motion-and-newtons-laws/13-laws-at-work/notes.md
-source_hash: "00000000"
+source_hash: "bd0e126c"
 translator: agent
 reviewed_by: ""
 ---

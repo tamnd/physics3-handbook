@@ -1,7 +1,7 @@
 ---
 title: Vận dụng các định luật Newton
 source: content/S14-motion-and-newtons-laws/13-laws-at-work/index.md
-source_hash: "00000000"
+source_hash: "7fe8f6b0"
 translator: agent
 reviewed_by: ""
 ---

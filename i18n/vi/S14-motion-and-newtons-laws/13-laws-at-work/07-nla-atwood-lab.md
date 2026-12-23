@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hai chai treo qua hai ròng rọc"
 source: content/S14-motion-and-newtons-laws/13-laws-at-work/07-nla-atwood-lab.md
-source_hash: "00000000"
+source_hash: "339a5059"
 translator: agent
 reviewed_by: ""
 ---

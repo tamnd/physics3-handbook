@@ -1,7 +1,7 @@
 ---
 title: Máy Atwood
 source: content/S14-motion-and-newtons-laws/13-laws-at-work/03-nla-atwood.md
-source_hash: "00000000"
+source_hash: "6417d7e5"
 translator: agent
 reviewed_by: ""
 ---

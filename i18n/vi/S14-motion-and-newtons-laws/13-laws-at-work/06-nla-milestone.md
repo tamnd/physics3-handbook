@@ -1,7 +1,7 @@
 ---
 title: "Các bài toán cột mốc"
 source: content/S14-motion-and-newtons-laws/13-laws-at-work/06-nla-milestone.md
-source_hash: "00000000"
+source_hash: "8f5e2524"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ Bài toán 1 của cột mốc, @ex:nla-ms-slope. (a) Các lực tác dụng lê
 
 ## Hai vật treo qua ròng rọc
 
-Bài toán thứ hai là cặp chai nặng nhất trong @lab:nla-atwood-bottles. Dự đoán của nó lấy lực ma sát ở các ròng rọc từ lần đo ma sát của bài thực hành. Ba lần đo của cặp chai này không được dùng trong dự đoán, nên phép thử là công bằng.
+Bài toán thứ hai là cặp chai nặng nhất trong @lab:nla-atwood-bottles. Dự đoán của nó lấy lực ma sát ở các ròng rọc từ lần đo ma sát của bài thực hành. Ba lần chạy của cặp chai này không được dùng trong dự đoán, nên phép thử là công bằng.
 
 ::: example ex:nla-ms-atwood (Cặp chai nặng nhất)
 Hai chai \qty{0.750}{kg} và \qty{1.250}{kg} treo trên sợi dây của @lab:nla-atwood-bottles, vắt qua hai ròng rọc của bài. Lần đo ma sát cho lực ma sát ở các ròng rọc là $\qty{0.196}{N} \pm \qty{0.049}{N}$, bằng trọng lượng của $\qty{20}{g} \pm \qty{5}{g}$ nước. Tìm gia tốc, lực kéo của dây lên mỗi chai, và thời gian để chai nặng rơi \qty{75}{cm} từ trạng thái đứng yên.
@@ -64,7 +64,7 @@ Khi đó $F_{T2} = m_2 (g - a) = \qty{9.32}{N}$ và $F_{T1} = m_1 (g + a) = \qty
 
 Kiểm tra: hai lực kéo chênh nhau $\qty{9.320}{N} - \qty{9.123}{N} = \qty{0.196}{N}$, đúng bằng lực ma sát. Với $F_f = 0$, kết quả là máy Atwood của @eq:nla-atwood-a, $a_0 = \qty{2.4525}{m/s^2}$. Với hai khối lượng bằng nhau, công thức cho $a$ âm, như thể lực ma sát kéo các chai chuyển động. Lực ma sát chỉ có thể giữ chúng lại, nên chúng đứng yên trừ khi $(m_2 - m_1) g > F_f$. Muốn vậy, hai chai phải chênh nhau hơn \qty{20}{g}, như bài thực hành thấy khi không đẩy nhẹ.
 
-*Phép đo.* Ba lần đo của cặp chai này cho $a = \qty{2.360}{m/s^2} \pm \qty{0.020}{m/s^2}$ (số đọc mô phỏng). Dự đoán có ma sát chênh với giá trị đo \qty{0.006}{m/s^2}, nhỏ hơn tổng \qty{0.054}{m/s^2} của hai độ bất định. Dự đoán đạt. Dự đoán không có ma sát, $\qty{2.4525}{m/s^2} \pm \qty{0.0098}{m/s^2}$, lệch \qty{0.0925}{m/s^2}, lớn hơn tổng \qty{0.030}{m/s^2}, nên không đạt. Trong bài thực hành, chai rơi mất khoảng \qty{0.8}{s}, đúng như dự đoán.
+*Phép đo.* Ba lần chạy của cặp chai này cho $a = \qty{2.360}{m/s^2} \pm \qty{0.020}{m/s^2}$ (số đọc mô phỏng). Dự đoán có ma sát chênh với giá trị đo \qty{0.006}{m/s^2}, nhỏ hơn tổng \qty{0.054}{m/s^2} của hai độ bất định. Dự đoán đạt. Dự đoán không có ma sát, $\qty{2.4525}{m/s^2} \pm \qty{0.0098}{m/s^2}$, lệch \qty{0.0925}{m/s^2}, lớn hơn tổng \qty{0.030}{m/s^2}, nên không đạt. Trong bài thực hành, chai rơi mất khoảng \qty{0.8}{s}, đúng như dự đoán.
 :::
 
 ::: figure fig:nla-ms-atwood {fig=s14-13-ms-atwood width=1}

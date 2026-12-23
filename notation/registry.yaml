@@ -6188,6 +6188,9 @@ symbols:
       # A1 chapter 8, sections 04 to 06 (part B)
       - scope: A1/08-hr-diagram
         meaning: 'the mass of the first star of a binary'
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the masses of two connected bodies; in an Atwood machine $m_2$ is the heavier one'
   - latex: 'm_2'
     macro: 'm_2'
     meaning: 'the second of two masses'
@@ -6196,6 +6199,9 @@ symbols:
       # A1 chapter 8, sections 04 to 06 (part B)
       - scope: A1/08-hr-diagram
         meaning: 'the mass of the second star of a binary'
+      # S14 chapter 13, Newton's laws at work
+      - scope: S14/13-laws-at-work
+        meaning: 'the masses of two connected bodies; in an Atwood machine $m_2$ is the heavier one'
   - latex: 't_\text{r}'
     macro: 't_\text{r}'
     meaning: 'the reaction time of a driver'

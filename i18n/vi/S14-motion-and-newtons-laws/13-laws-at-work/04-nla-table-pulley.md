@@ -1,7 +1,7 @@
 ---
 title: "Khối vật trên mặt bàn và vật treo"
 source: content/S14-motion-and-newtons-laws/13-laws-at-work/04-nla-table-pulley.md
-source_hash: "00000000"
+source_hash: "c6a35738"
 translator: agent
 reviewed_by: ""
 ---
