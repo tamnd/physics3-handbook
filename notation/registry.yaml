@@ -1297,6 +1297,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the real part of an eigenvalue, the rate of growth of a swing
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the Stefan-Boltzmann constant
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -1858,6 +1861,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the metabolic rate'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the period of the temperature of a surface
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the power of the eye or of a lens, in dioptres'
@@ -2169,6 +2175,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the temperature of the water around an egg
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the temperature of the walls around a body
   - latex: '\dot m_\mathrm{sw}'
     macro: '\dot m_\mathrm{sw}'
     meaning: the sweat rate, the mass of water that evaporates each second
@@ -2867,6 +2876,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the intercept of a fitted line'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the swing of the temperature of a surface about its mean
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: '$R + r$, the largest impact parameter that hits'
@@ -3082,6 +3094,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the length of the push of the legs'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the depth at which a swing of the temperature has fallen to 1/e
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the distance between two hot spots next to each other
@@ -3280,6 +3295,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the energy of the photon in units of $m_\mathrm{e}c^2$'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the emissivity of a surface
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -5445,6 +5463,9 @@ symbols:
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the diameter of a ball'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the thermal diffusivity
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the diameter of the objective'
@@ -6428,6 +6449,15 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the sum of the squares of the deviations of X from its mean'
+  # T1 Thermal Physics, chapter 5
+  - latex: 'T_\mathrm{m}'
+    macro: 'T_\mathrm{m}'
+    meaning: the mean of two temperatures
+    volume: T1
+  - latex: '\tau_d'
+    macro: '\tau_d'
+    meaning: the time in which an arch of temperature in a slab falls to 1/e
+    volume: T1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 9
   - latex: '\alpha_\text{loc}'
     macro: '\alpha_\text{loc}'

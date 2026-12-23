@@ -1,7 +1,7 @@
 ---
 title: Đối lưu
 source: content/T1-thermal-physics/05-heat-transfer/03-htr-convection.md
-source_hash: "f6517cf0"
+source_hash: "fab44908"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Các khoảng giá trị thường gặp của hệ số truyền nhiệt, trên
 
 Có thể hình dung con số này một cách đơn giản. Ngay tại bề mặt, chất lưu dính vào và không chuyển động, nên nhiệt phải đi qua một lớp mỏng bằng dẫn nhiệt. Một lớp dày $\delta$ cho qua mật độ dòng nhiệt $k(T_\mathrm{s} - T_\mathrm{f})/\delta$. So với @eq:htr-convection, ta có $h = k/\delta$. Trong nhà, không khí cạnh tường có $h$ vào khoảng \qty{2.5}{W/(m^2 K)} do đối lưu. Với $k = \qty{0.026}{W/(m.K)}$ của không khí, điều đó giống như có \qty{10}{mm} không khí đứng yên phủ lên tường. Gió làm lớp này mỏng đi.
 
-Theo @eq:htr-resistance, một bề mặt có nhiệt trở $R = 1/(hA)$. Vậy các giá trị mà người làm nhà cho ta ở @sec:htr-conduction chính là hệ số truyền nhiệt viết dưới dạng khác. Ngoài trời, \qty{0.04}{m^2 K/W} nghĩa là $h = 1/0{,}04 = \qty{25}{W/(m^2 K)}$, một chỗ có gió. Trong nhà, \qty{0.13}{m^2 K/W} nghĩa là \qty{7.7}{W/(m^2 K)}. Trong đó chỉ khoảng \qty{2.5}{W/(m^2 K)} là đối lưu. Phần còn lại là bức xạ giữa tường và căn phòng, hoạt động như thể nó có một hệ số riêng. Mục 4 sẽ tính hệ số ấy.
+Theo @eq:htr-resistance, một bề mặt có nhiệt trở $R = 1/(hA)$. Vậy các giá trị mà người làm nhà cho ta ở @sec:htr-conduction chính là hệ số truyền nhiệt viết dưới dạng khác. Ngoài trời, \qty{0.04}{m^2 K/W} nghĩa là $h = 1/0{,}04 = \qty{25}{W/(m^2 K)}$, một chỗ có gió. Trong nhà, \qty{0.13}{m^2 K/W} nghĩa là \qty{7.7}{W/(m^2 K)}. Trong đó chỉ khoảng \qty{2.5}{W/(m^2 K)} là đối lưu. Phần còn lại là bức xạ giữa tường và căn phòng, hoạt động như thể nó có một hệ số riêng. @sec:htr-radiation sẽ tính hệ số ấy.
 
 ## Gió và quần áo
 
@@ -75,7 +75,7 @@ tức 76 phút. Phần vượt giảm từ \qty{60}{K} xuống \qty{30}{K}, còn
 $$ t = \tau \ln 2 = \qty{4540}{s} \times 0.693 = \qty{3150}{s} , $$
 tức 52 phút.
 
-*Kiểm tra.* Lúc đầu cốc mất $10 \times 0{,}028 \times 60 = \qty{17}{W}$, bằng công suất một bóng đèn nhỏ. Cốc không nắp nguội nhanh hơn thế nhiều. Mặt nước hở còn mất hơi nước, và mỗi gam bay hơi mang theo hơn \qty{2}{kJ}. Bài thực hành của chương này đo phần đó.
+*Kiểm tra.* Lúc đầu cốc mất $10 \times 0{,}028 \times 60 = \qty{17}{W}$, bằng công suất một bóng đèn nhỏ. Cốc không nắp nguội nhanh hơn thế nhiều. Mặt nước hở còn mất hơi nước, và mỗi gam bay hơi mang theo hơn \qty{2}{kJ}. Trong @lab:htr-cup-cooling bạn sẽ đo phần đó.
 :::
 
 ::: check chk:htr-convection
