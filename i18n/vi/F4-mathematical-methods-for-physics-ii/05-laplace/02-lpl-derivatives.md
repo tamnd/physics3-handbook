@@ -30,7 +30,7 @@ $$ \tau\bigl(s\,V - v_0\bigr) + V = \frac{V_0}{s} . $$
 $$ V(s) = \frac{V_0 + \tau s\,v_0}{s\,(1 + \tau s)} = \frac{V_0}{s} - \frac{V_0 - v_0}{s + 1/\tau} . $$ {#eq:lpl-rc}
 Bảng đọc ngược từng phân thức: $1/s$ là hằng số $1$, còn $1/(s + 1/\tau)$ là sự tắt dần $e^{-t/\tau}$. Vậy $v(t) = V_0 - (V_0 - v_0)\,e^{-t/\tau}$.
 
-@fig:lpl-two-ways đặt con đường này cạnh con đường của F3. Ở đó ta giải phương trình không kể điều kiện ban đầu, cộng thêm sự tắt dần tự do với hằng số chưa biết, rồi khớp hằng số với $v_0$. Phép biến đổi đi theo ba cạnh còn lại của hình vuông và không bao giờ gặp hằng số chưa biết.
+@fig:lpl-two-ways đặt con đường này cạnh con đường của F3. Ở đó ta giải phương trình không kể điều kiện ban đầu và cộng thêm sự tắt dần tự do với hằng số chưa biết. Sau đó ta khớp hằng số với $v_0$. Phép biến đổi đi theo ba cạnh còn lại của hình vuông và không bao giờ gặp hằng số chưa biết.
 
 ::: figure fig:lpl-two-ways {fig=f4-05-two-ways width=1}
 Hai cách tìm quá trình nạp tụ. Góc trên bên trái là phương trình $\tau v' + v = \qty{5}{V}$ với $v(0) = \qty{1}{V}$, góc trên bên phải là đáp số. Phép biến đổi đi xuống, giải ra $V$ bằng đại số dọc cạnh dưới, rồi đi lên lại nhờ bảng. Mũi tên nét đứt dọc cạnh trên là con đường của F3: giải theo thời gian, rồi khớp điều kiện ban đầu.

@@ -57,6 +57,6 @@ def damping(a, b):
     f.curve((T * 1e3, VCRIT), color="ink", width=style.VECTOR)
     f.curve((T * 1e3, VRING), color="accent", width=style.CURVE)
     b.label(f(1.2, 6.75), "200\\,\\Omega", pos="right", size="small", color="accent")
-    b.label(f(1.15, 3.3), "R_\\mathrm{c}", pos="right", size="small")
+    b.label(f(1.75, 4.1), "R_\\mathrm{c}", pos="center", size="small", gap=0)
     b.label(f(2.3, 2.6), "1500\\,\\Omega", pos="right", size="small")
     b.caption = "the step"

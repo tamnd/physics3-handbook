@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.08pt" height="133.13pt" viewBox="0 0 302.08 133.13">
 <!-- figure f4-05-lab-setup from figs/F4/f4-05-lab-setup.py, function lab_setup; fig:lpl-lab-setup -->
-<metadata id="m3-figure">{"name": "f4-05-lab-setup", "source": "figs/F4/f4-05-lab-setup.py", "function": "lab_setup", "labels": ["fig:lpl-lab-setup"], "sha256": "3f8818eecc9f6b9ef9e2014ccc388d7190c4b36d72cc54189b344dc50e83ded9", "alt": "A circuit diagram. A terminal marked pin on the left feeds a resistor R and a coil L along the top wire to a junction. From the junction a capacitor C goes down to the bottom wire. Further right, two resistors of 100 kilo-ohm in series go from the top wire down to the bottom wire, and the point between them leads to a terminal marked A0. The bottom wire ends on the left at a terminal marked GND."}</metadata>
+<metadata id="m3-figure">{"name": "f4-05-lab-setup", "source": "figs/F4/f4-05-lab-setup.py", "function": "lab_setup", "labels": ["fig:lpl-lab-setup"], "sha256": "402ba0e13fe0c468db49bc5923f58485c7e95c605e07c38d9499cc34f5cd8fc0", "alt": "A circuit diagram. A terminal marked pin on the left feeds a resistor R and a coil L along the top wire to a junction. From the junction a capacitor C goes down to the bottom wire. Further right, two resistors of 100 kilo-ohm in series go from the top wire down to the bottom wire, and the point between them leads to a terminal marked A0. The bottom wire ends on the left at a terminal marked GND."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -31,9 +31,6 @@
 <g id="glyph-0-8">
 <path d="M 0.77 -1.09 C 0.77 -0.34 0.67 -0.31 0.17 -0.28 C 0.11 -0.22 0.11 -0.03 0.17 0.02 C 0.47 0.02 0.77 0 1.12 0 C 1.44 0 1.73 0.02 1.94 0.02 C 1.98 -0.03 1.98 -0.22 1.94 -0.28 C 1.56 -0.31 1.47 -0.34 1.47 -1.09 L 1.47 -1.86 C 1.64 -1.86 1.77 -1.84 1.86 -1.81 C 1.95 -1.75 2.03 -1.67 2.14 -1.52 L 2.78 -0.66 C 3.05 -0.3 3.16 -0.14 3.16 -0.03 C 3.16 0 3.17 0.02 3.2 0.02 C 3.38 0.02 3.58 0 3.75 0 C 4.03 0 4.3 0.02 4.48 0.02 C 4.53 -0.03 4.53 -0.22 4.48 -0.28 C 4.17 -0.31 3.95 -0.34 3.72 -0.66 L 2.53 -2.12 C 2.5 -2.17 2.47 -2.2 2.47 -2.25 C 2.47 -2.28 2.47 -2.31 2.52 -2.34 L 3.3 -3.16 C 3.56 -3.44 3.88 -3.52 4.23 -3.55 C 4.28 -3.59 4.28 -3.78 4.23 -3.84 C 4.03 -3.83 3.78 -3.83 3.45 -3.83 C 3.12 -3.83 2.78 -3.83 2.58 -3.84 C 2.53 -3.78 2.53 -3.59 2.58 -3.55 C 3.08 -3.52 2.88 -3.2 2.78 -3.09 C 2.58 -2.83 2.31 -2.53 2.08 -2.36 C 1.88 -2.22 1.64 -2.11 1.47 -2.08 L 1.47 -5.19 C 1.47 -5.77 1.5 -6.12 1.5 -6.12 C 1.5 -6.19 1.47 -6.22 1.39 -6.22 C 1.17 -6.12 0.5 -6 0.14 -5.97 C 0.12 -5.91 0.14 -5.77 0.2 -5.7 C 0.22 -5.7 0.25 -5.7 0.28 -5.7 C 0.67 -5.69 0.77 -5.69 0.77 -4.98 Z M 0.77 -1.09 "/>
 </g>
-<g id="glyph-0-9">
-<path d="M 0 0 L 4.45 0 L 4.45 -6.22 L 0 -6.22 Z M 0.72 -0.45 L 2.23 -2.7 L 3.73 -0.45 Z M 0.45 -5.38 L 1.95 -3.11 L 0.45 -0.84 Z M 2.5 -3.11 L 4.02 -5.38 L 4.02 -0.84 Z M 2.23 -3.52 L 0.72 -5.77 L 3.73 -5.77 Z M 2.23 -3.52 "/>
-</g>
 <g id="glyph-1-0">
 <path d="M 3.48 -5.83 C 3.27 -5.83 2.73 -5.75 2.39 -5.75 C 2.06 -5.75 1.72 -5.75 1.31 -5.77 L 1.3 -5.75 L 1.25 -5.56 C 1.25 -5.52 1.27 -5.5 1.3 -5.5 L 1.62 -5.48 C 1.75 -5.48 1.94 -5.42 1.94 -5.2 C 1.94 -5.17 1.94 -5.14 1.94 -5.11 L 1.06 -0.64 C 1.02 -0.39 0.88 -0.28 0.52 -0.27 L 0.3 -0.23 C 0.25 -0.23 0.22 -0.22 0.22 -0.17 L 0.17 0 L 0.2 0.02 C 0.59 0.02 0.94 0 1.28 0 C 1.62 0 1.97 0.02 2.38 0.02 L 2.39 0 L 2.42 -0.17 C 2.44 -0.22 2.41 -0.23 2.38 -0.23 L 2.14 -0.27 C 1.86 -0.28 1.75 -0.34 1.75 -0.53 C 1.75 -0.56 1.75 -0.59 1.75 -0.64 L 2.14 -2.59 C 2.84 -2.59 3 -2.45 3.09 -2.25 L 3.7 -0.7 C 3.86 -0.28 4.16 0.09 4.67 0.09 C 4.8 0.09 4.95 0.08 5.05 0.03 L 5.08 -0.19 C 4.69 -0.19 4.55 -0.48 4.39 -0.88 L 3.67 -2.75 C 4.06 -2.88 4.92 -3.33 5.11 -4.27 C 5.14 -4.38 5.14 -4.5 5.14 -4.61 C 5.14 -4.91 5.06 -5.16 4.88 -5.38 C 4.55 -5.78 4.02 -5.83 3.48 -5.83 Z M 3.42 -5.52 C 3.89 -5.52 4.41 -5.36 4.41 -4.64 C 4.41 -4.53 4.38 -4.41 4.36 -4.25 C 4.14 -3.14 3.45 -2.89 2.62 -2.89 L 2.19 -2.89 L 2.62 -5.11 C 2.67 -5.38 2.83 -5.52 3.42 -5.52 Z M 3.42 -5.52 "/>
 </g>
@@ -48,6 +45,9 @@
 </g>
 <g id="glyph-1-4">
 <path d="M 2.03 0.09 C 2.72 0.09 3.77 -0.61 3.77 -2.7 C 3.77 -3.58 3.55 -4.34 3.16 -4.86 C 2.92 -5.17 2.55 -5.44 2.06 -5.44 C 1.19 -5.44 0.34 -4.38 0.34 -2.62 C 0.34 -1.67 0.64 -0.78 1.12 -0.28 C 1.38 -0.03 1.69 0.09 2.03 0.09 Z M 2.06 -5.12 C 2.22 -5.12 2.36 -5.06 2.47 -4.97 C 2.75 -4.73 2.98 -4.06 2.98 -2.88 C 2.98 -2.05 2.95 -1.48 2.83 -1.03 C 2.64 -0.3 2.2 -0.22 2.05 -0.22 C 1.22 -0.22 1.12 -1.75 1.12 -2.52 C 1.12 -4.72 1.67 -5.12 2.06 -5.12 Z M 2.06 -5.12 "/>
+</g>
+<g id="glyph-1-5">
+<path d="M 4.06 -1.05 C 5.06 -1.38 5.81 -2.28 5.81 -3.36 C 5.81 -4.67 4.91 -5.86 3.12 -5.86 C 1.38 -5.86 0.45 -4.53 0.45 -3.36 C 0.45 -2.22 1.22 -1.38 2.19 -1.05 L 2.22 -0.61 L 1.3 -0.61 C 1.28 -0.61 1.25 -0.61 1.23 -0.61 C 0.81 -0.61 0.66 -0.61 0.61 -1.06 C 0.55 -1.09 0.47 -1.09 0.39 -1.06 C 0.39 -0.69 0.41 -0.34 0.45 0 L 2.34 0 C 2.45 0 2.5 -0.05 2.5 -0.14 L 2.44 -1.28 C 1.61 -1.83 1.27 -2.38 1.27 -3.36 C 1.27 -4.5 1.89 -5.56 3.12 -5.56 C 4.28 -5.56 5 -4.61 5 -3.36 C 5 -2.39 4.64 -1.75 3.83 -1.28 L 3.75 -0.12 C 3.75 -0.05 3.8 0 3.91 0 L 5.75 0 C 5.8 -0.3 5.81 -0.7 5.81 -1.06 C 5.75 -1.09 5.67 -1.09 5.58 -1.06 C 5.55 -0.61 5.38 -0.61 5.03 -0.61 C 5 -0.61 4.95 -0.61 4.91 -0.61 L 4.05 -0.61 Z M 4.06 -1.05 "/>
 </g>
 </g>
 </defs>
@@ -100,21 +100,25 @@
 <use xlink:href="#glyph-1-2" x="145.256" y="69.019"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="187.678" y="48.864"/>
-<use xlink:href="#glyph-1-4" x="191.82" y="48.864"/>
-<use xlink:href="#glyph-1-4" x="195.963" y="48.864"/>
+<use xlink:href="#glyph-1-3" x="185.923" y="48.864"/>
+<use xlink:href="#glyph-1-4" x="190.066" y="48.864"/>
+<use xlink:href="#glyph-1-4" x="194.208" y="48.864"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="201.59" y="48.864"/>
-<use xlink:href="#glyph-0-9" x="206.151" y="48.864"/>
+<use xlink:href="#glyph-0-8" x="199.835" y="48.864"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-3" x="187.678" y="89.559"/>
-<use xlink:href="#glyph-1-4" x="191.82" y="89.559"/>
-<use xlink:href="#glyph-1-4" x="195.963" y="89.559"/>
+<use xlink:href="#glyph-1-5" x="204.396" y="48.864"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-8" x="201.59" y="89.559"/>
-<use xlink:href="#glyph-0-9" x="206.151" y="89.559"/>
+<use xlink:href="#glyph-1-3" x="185.923" y="89.559"/>
+<use xlink:href="#glyph-1-4" x="190.066" y="89.559"/>
+<use xlink:href="#glyph-1-4" x="194.208" y="89.559"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-0-8" x="199.835" y="89.559"/>
+</g>
+<g fill="#1f2328">
+<use xlink:href="#glyph-1-5" x="204.396" y="89.559"/>
 </g>
 </svg>

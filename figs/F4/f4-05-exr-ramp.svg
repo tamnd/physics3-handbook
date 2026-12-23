@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.03pt" height="121.11pt" viewBox="0 0 235.03 121.11">
 <!-- figure f4-05-exr-ramp from figs/F4/f4-05-exr-ramp.py, function exr_ramp; fig:lpl-exr-ramp -->
-<metadata id="m3-figure">{"name": "f4-05-exr-ramp", "source": "figs/F4/f4-05-exr-ramp.py", "function": "exr_ramp", "labels": ["fig:lpl-exr-ramp"], "sha256": "b18a5bfc663f46a35166deef7f1d8cf7b6b6393cd4945df7bfba29e0664e2446", "alt": "A graph of voltage against time from 0 to 6 milliseconds. A straight line rises at 1 volt per millisecond. A coloured curve starts flat at 0 and then runs parallel to the line, 1 volt below it. A short dashed horizontal segment at 4 volts joins the line at 4 milliseconds to the curve near 5 milliseconds, marked tau."}</metadata>
+<metadata id="m3-figure">{"name": "f4-05-exr-ramp", "source": "figs/F4/f4-05-exr-ramp.py", "function": "exr_ramp", "labels": ["fig:lpl-exr-ramp"], "sha256": "8d9dd05a41d2154d23b0fab64f260767c94c30a6d5aee517decd05320cbab826", "alt": "A graph of voltage against time from 0 to 6 milliseconds. A straight line rises at 1 volt per millisecond. A coloured curve starts flat at 0 and then runs parallel to the line, 1 volt below it. A short dashed horizontal segment at 4 volts joins the line at 4 milliseconds to the curve near 5 milliseconds, marked tau."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -123,7 +123,7 @@
 <use xlink:href="#glyph-1-2" x="33.108" y="9.958"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="143.214" y="50.604"/>
+<use xlink:href="#glyph-1-4" x="150.615" y="51.786"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-5" x="74.881" y="72.487"/>

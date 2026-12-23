@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/solutions.md
-source_hash: "87269c69"
+source_hash: "509d0c21"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,24 @@ reviewed_by: ""
 1. Đáp ứng xung là $h = 3e^{-3t}$. Đáp ứng bậc thang có $Y = 3/\bigl(s(s + 3)\bigr) = 1/s - 1/(s + 3)$, nên nó là $1 - e^{-3t}$, với giá trị cuối $H(0) = 1$.
 2. Chỉ hệ đầu tiên. Các cực $-\tfrac{1}{2} \pm \tfrac{\sqrt{3}}{2}i$ của nó nằm bên trái. Hệ thứ hai có các cực tại $\tfrac{1}{2} \pm \tfrac{\sqrt{3}}{2}i$, bên phải. Hệ thứ ba có các cực tại $\pm 2i$ trên trục, và lực kích thích ở $\omega = 2$ làm nó tăng dần.
 3. $Y$ có cực tại $s = 1$, ở nửa mặt phẳng phải, nên $y = e^{t} - 1$ không có giới hạn. Quy tắc sẽ cho $\lim_{s \to 0} sY = -1$, giá trị mà $y$ không bao giờ tiến tới.
+:::
+
+::: answer chk:lpl-shifts
+1. Theo @eq:lpl-t-shift, $e^{-3s}/(s + 2)$. Biến đổi $1/s^2$ thuộc về $t$, nên $e^{-2s}/s^2$ thuộc về $(t - 2)\,\Theta(t - 2)$, tức hàm dốc bắt đầu tại $t = 2$.
+2. Theo @eq:lpl-pulse với $d = 0$, $2(1 - e^{-4s})/s$.
+3. $\mathcal{L}\{\Theta * \Theta\} = (1/s)(1/s) = 1/s^2$, nên $\Theta * \Theta = t\,\Theta(t)$, tức hàm dốc.
+:::
+
+::: answer chk:lpl-circuits
+1. $Z = sL + 1/(sC) = (LC\,s^2 + 1)/(sC)$. Trở kháng bằng không tại $s = \pm i/\sqrt{LC} = \pm\qty{10000}{s^{-1}}\,i$, nơi cuộn cảm và tụ triệt tiêu nhau khi kích thích ổn định.
+2. $\alpha = \qty{5000}{s^{-1}}$ và $\sqrt{\alpha^2 - \omega_0^2} = \qty{3873.0}{s^{-1}}$, nên các cực là \qty{-1127.0}{s^{-1}} và \qty{-8873.0}{s^{-1}}. Mạch tắt dần quá tới hạn, vì \qty{1000}{\Omega} lớn hơn $R_\mathrm{c} = \qty{632}{\Omega}$.
+3. Tích hai nghiệm của $s^2 + 2\alpha s + \omega_0^2$ là $\omega_0^2$. Nghiệm phức là liên hợp của nhau, nên $|p|^2 = p\,\bar{p} = \omega_0^2$.
+:::
+
+::: answer chk:lpl-rlc-lab
+1. $2L\alpha = 2 \times \qty{0.100}{H} \times \qty{1500}{s^{-1}} = \qty{300}{\Omega}$.
+2. Gần đỉnh, đường cong phẳng và uốn, nên đường thẳng bỏ sót đỉnh, còn parabol có độ uốn đúng. Gần điểm cắt, đường cong dốc và gần như thẳng, nên đường thẳng tìm thời điểm khá chính xác.
+3. Chu kì \qty{0.50}{ms} chứa $0{,}50/0{,}110 = 4{,}5$ mẫu. Mẫu cao nhất có thể cách đỉnh nửa khoảng lấy mẫu, tức \qty{55}{\mu s}. Đó là một phần chín chu kì, nên độ lệch đọc được có thể thấp tới \qty{23}{\%}, và câu trả lời là không.
 :::
 
 ## Bài tập
@@ -212,4 +230,114 @@ Nhân với $s$ và dùng bảng: $x = (\cos t - \cos\omega t)/(\omega^2 - 1)$.
 (c) Mỗi hàm cos nằm giữa $-1$ và $1$, nên $|\cos t - \cos\omega t| \le 2$. Với $\omega = 1{,}2$, $\omega^2 - 1 = 0{,}44$, nên $|x| \le 4{,}545$ với mọi thời điểm. Ở $\omega = 1$, đường bao tại $t = 40$ bằng $20$, và $20/4{,}545 = 4{,}4$.
 
 (d) Ở (a), các cực của $X$ là các cặp đơn $\pm i$ và $\pm i\omega$ trên trục ảo. Mỗi cặp cho một hàm cos không tăng cũng không tắt. Tại $\omega = 1$, lực kích thích đặt các cực của nó chồng lên các cực của hệ, và cực kép cho thừa số $t$ của @eq:lpl-times-t. @fig:lpl-exr-resonance cho thấy sự tăng đều và các phách bị chặn.
+:::
+
+::: answer exr:lpl-delay-practice
+(a) $3e^{-2s}/s$. (b) $e^{-s}/s^2$. (c) $e^{-(t - 3)}\,\Theta(t - 3)$. (d) $2(e^{-s} - e^{-4s})/s$.
+:::
+
+::: solution exr:lpl-delay-practice
+(a) Bậc thang $\Theta(t)$ có biến đổi $1/s$, và độ trễ \qty{2}{s} nhân nó với $e^{-2s}$ (@eq:lpl-t-shift). (b) Hàm dốc $t$ có biến đổi $1/s^2$, và $(t - 1)\,\Theta(t - 1)$ là hàm dốc ấy trễ \qty{1}{s}. Lưu ý $t\,\Theta(t - 1)$ thì khác: hàm này nhảy lên $1$ tại $t = 1$. (c) $1/(s + 1)$ thuộc về $e^{-t}$, và thừa số $e^{-3s}$ làm tín hiệu trễ tới khi bắt đầu tại $t = 3$. (d) Theo @eq:lpl-pulse với $V_0 = 2$, $d = 1$ và $T = 3$.
+:::
+
+::: answer exr:lpl-convolution-check
+(a) $e^{-t} - e^{-2t}$. (b) $(1 - e^{-at})/a$, từ $\frac{1}{s(s + a)} = \frac{1}{a}\bigl(\frac{1}{s} - \frac{1}{s + a}\bigr)$.
+:::
+
+::: solution exr:lpl-convolution-check
+(a) Theo thời gian, $\int_0^t e^{-(t - u)}\,e^{-2u}\,\mathrm{d}u = e^{-t}\int_0^t e^{-u}\,\mathrm{d}u = e^{-t}(1 - e^{-t}) = e^{-t} - e^{-2t}$. Trong miền $s$, tích là $1/\bigl((s + 1)(s + 2)\bigr)$. Quy tắc che cho $1$ tại $s = -1$ và $-1$ tại $s = -2$, nên tích bằng $1/(s + 1) - 1/(s + 2)$, tức biến đổi của $e^{-t} - e^{-2t}$.
+
+(b) Theo thời gian, $\int_0^t \Theta(t - u)\,e^{-au}\,\mathrm{d}u = \int_0^t e^{-au}\,\mathrm{d}u = (1 - e^{-at})/a$. Trong miền $s$, $\frac{1}{s}\cdot\frac{1}{s + a} = \frac{1}{a}\bigl(\frac{1}{s} - \frac{1}{s + a}\bigr)$, và biến đổi ngược cho cùng kết quả. Đây là đáp ứng bậc thang của hệ có $h = e^{-at}$: tích phân của $h$ tới thời điểm $t$.
+:::
+
+::: answer exr:lpl-ramp
+(a) $v_C = k\bigl(t - \tau + \tau e^{-t/\tau}\bigr)$. (b) $v_C = \qty{4.0067}{V}$ tại \qty{5}{ms}, so với \qty{5}{V} ở đầu vào. Khoảng cách tiến tới $k\tau = \qty{1}{V}$, tức độ trễ $\tau = \qty{1}{ms}$.
+:::
+
+::: solution exr:lpl-ramp
+(a) Hàm dốc có $X = k/s^2$, nên $V_C = k/\bigl(s^2(1 + \tau s)\bigr)$. Tách thành phân thức,
+$$ \frac{1}{s^2(1 + \tau s)} = \frac{1}{s^2} - \frac{\tau}{s} + \frac{\tau}{s + 1/\tau} , $$
+và quy đồng mẫu số sẽ xác nhận đẳng thức này. Vậy $v_C = k\bigl(t - \tau + \tau e^{-t/\tau}\bigr)$.
+
+(b) Tại \qty{5}{ms}, $v_C = \qty{1}{V/ms} \times (5 - 1 + e^{-5})\,\unit{ms} = \qty{4.0067}{V}$. Khi $e^{-t/\tau}$ đã tắt, $v_C = k(t - \tau)$: đầu ra lặp lại đầu vào sau $\tau$, như @fig:lpl-exr-ramp cho thấy. Gần $s = 0$, $1/(1 + \tau s) \approx e^{-\tau s}$, tức độ trễ $\tau$ tới bậc nhất.
+:::
+
+::: answer exr:lpl-two-pulses
+(a) $V_C = V_0\bigl(e^{-sd_1} - e^{-s(d_1 + T)} + e^{-sd_2} - e^{-s(d_2 + T)}\bigr)/\bigl(s(1 + \tau s)\bigr)$, với $d_1 = \qty{1}{ms}$, $d_2 = \qty{3}{ms}$ và $T = \qty{1}{ms}$. (b) \qty{3.5883}{V}, cao hơn đỉnh \qty{3.1606}{V} của xung đơn là \qty{0.4277}{V}.
+:::
+
+::: solution exr:lpl-two-pulses
+(a) Đầu vào là tổng hai xung dạng @eq:lpl-pulse, nên biến đổi là tổng hai số hạng như thế. Mỗi số hạng được nhân với $H = 1/(1 + \tau s)$.
+
+(b) Mạch tuyến tính, nên $v_C$ là tổng hai bản sao của @eq:lpl-rc-pulse. Tại $t = \qty{4}{ms}$, xung thứ nhất đã tắt dần \qty{2}{ms} kể từ đỉnh, nên còn lại $3{,}1606\,e^{-2} = \qty{0.4277}{V}$. Xung thứ hai kết thúc đúng lúc ấy và cho đỉnh riêng, \qty{3.1606}{V}. Tổng là \qty{3.5883}{V}. Chuỗi xung như thế leo dần qua từng đỉnh tới một dạng ổn định, như @fig:lpl-exr-two-pulses cho thấy.
+:::
+
+::: answer exr:lpl-rl-divider
+(a) $H_R = 1/(1 + sL/R)$, với cực tại $-R/L = \qty{-10000}{s^{-1}}$. (b) $v_R = 2{,}0\bigl(1 - e^{-t/\tau}\bigr)$ vôn, với $\tau = L/R = \qty{0.1}{ms}$. (c) $H_L = sL/(R + sL)$. Hàm này có không điểm tại $s = 0$, nên $H_L(0) = 0$ và điện áp trên cuộn cảm dừng ở không.
+:::
+
+::: solution exr:lpl-rl-divider
+(a) Các tổng trở $R$ và $sL$ mắc nối tiếp, và điện trở nhận phần $R/(R + sL) = 1/(1 + sL/R)$. Cực nằm tại $s = -R/L = -100/0{,}010 = \qty{-10000}{s^{-1}}$, ứng với hằng số thời gian $L/R = \qty{0.1}{ms}$.
+
+(b) $V_R = 2/\bigl(s(1 + s L/R)\bigr) = 2/s - 2/(s + R/L)$, nên $v_R = 2(1 - e^{-Rt/L})$ vôn.
+
+(c) Cuộn cảm nhận phần $sL/(R + sL)$. Với dòng không đổi, cuộn cảm chỉ là sợi dây, không có điện áp. Đáp ứng bậc thang trên cuộn cảm là $2e^{-Rt/L}$ vôn, bắt đầu ở trọn \qty{2.0}{V} và dừng ở không.
+:::
+
+::: answer exr:lpl-charged-start
+(a) $V_C = v_0(s + 2\alpha)/(s^2 + 2\alpha s + \omega_0^2)$. (b) $v_C = v_0\,e^{-\alpha t}\bigl(\cos\omega_\mathrm{d}t + \tfrac{1}{3}\sin\omega_\mathrm{d}t\bigr)$. (c) Bằng không tại \qty{0.63085}{ms}; thấp nhất $-5e^{-\pi/3} = \qty{-1.7546}{V}$ tại \qty{1.0472}{ms}. (d) $V_C = v_0/s - v_0 H_C/s$.
+:::
+
+::: solution exr:lpl-charged-start
+(a) Vòng mạch gồm $R$, $sL$, $1/(sC)$ và nguồn $v_0/s$. Gọi $I$ là dòng chạy về phía bản lúc đầu tích điện dương. Tổng điện áp quanh vòng cho $(R + sL)I + I/(sC) + v_0/s = 0$. Vậy $I = -v_0 C/(LC\,s^2 + RC\,s + 1)$, và
+$$ V_C = \frac{I}{sC} + \frac{v_0}{s} = \frac{v_0}{s}\Bigl(1 - \frac{1}{LC\,s^2 + RC\,s + 1}\Bigr) = \frac{v_0\,(s + 2\alpha)}{s^2 + 2\alpha s + \omega_0^2} . $$
+Đây là @eq:lpl-free với $v'(0) = 0$.
+
+(b) Viết $s + 2\alpha = (s + \alpha) + \alpha$ trên mẫu $(s + \alpha)^2 + \omega_\mathrm{d}^2$. Các hàng tắt dần của bảng cho $v_C = v_0\,e^{-\alpha t}\bigl(\cos\omega_\mathrm{d}t + (\alpha/\omega_\mathrm{d})\sin\omega_\mathrm{d}t\bigr)$, với $\alpha/\omega_\mathrm{d} = 1/3$.
+
+(c) $v_C = 0$ khi $\tan\omega_\mathrm{d}t = -3$, lần đầu tại $\omega_\mathrm{d}t = \pi - \arctan 3 = 1{,}8925$, nên $t = \qty{0.63085}{ms}$. Độ dốc là $-v_0(\omega_0^2/\omega_\mathrm{d})\,e^{-\alpha t}\sin\omega_\mathrm{d}t$, triệt tiêu lần tiếp theo tại $t = \pi/\omega_\mathrm{d} = \qty{1.0472}{ms}$. Ở đó $v_C = -5\,e^{-\pi/3} = \qty{-1.7546}{V}$, và điện tích trên hai bản đã đổi dấu.
+
+(d) Từ (a), $V_C = v_0/s - v_0 H_C(s)/s$. Số hạng thứ hai là đáp ứng bậc thang của @ex:lpl-rlc-step với $V_0 = v_0$. Vậy dao động tự do bằng \qty{5}{V} trừ bậc thang ấy, và điểm thấp nhất đối xứng với đỉnh \qty{6.7546}{V} qua mức \qty{5}{V}.
+:::
+
+::: hint exr:lpl-overshoot-design
+Ở (a), độ dốc của đáp ứng bậc thang là đáp ứng xung, triệt tiêu lần đầu tại $t = \pi/\omega_\mathrm{d}$. Ở (b), chia $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \alpha^2}$ cho $\alpha$. Ở (c), giải $Q$ trước, rồi dùng $R = \sqrt{L/C}/Q$.
+:::
+
+::: answer exr:lpl-overshoot-design
+(a) Đỉnh tại $t = \pi/\omega_\mathrm{d}$ là $V_0(1 + e^{-\pi\alpha/\omega_\mathrm{d}})$. (b) $e^{-\pi/\sqrt{4Q^2 - 1}}$. (c) $Q = 0{,}84580$, nên $R = \qty{373.88}{\Omega}$, với đỉnh tại \qty{1.2317}{ms}.
+:::
+
+::: solution exr:lpl-overshoot-design
+(a) Theo @ex:lpl-rlc-step, $v_C = V_0\bigl[1 - e^{-\alpha t}(\cos\omega_\mathrm{d}t + (\alpha/\omega_\mathrm{d})\sin\omega_\mathrm{d}t)\bigr]$. Độ dốc là $V_0(\omega_0^2/\omega_\mathrm{d})\,e^{-\alpha t}\sin\omega_\mathrm{d}t$, triệt tiêu lần đầu sau lúc bắt đầu tại $t = \pi/\omega_\mathrm{d}$. Ở đó cos bằng $-1$ và sin bằng $0$, nên $v_C = V_0(1 + e^{-\pi\alpha/\omega_\mathrm{d}})$.
+
+(b) $\omega_\mathrm{d}/\alpha = \sqrt{\omega_0^2/\alpha^2 - 1} = \sqrt{4Q^2 - 1}$, nên tỉ lệ là $e^{-\pi/\sqrt{4Q^2 - 1}}$. Ở \qty{200}{\Omega}, $Q = 1{,}5811$ và $\sqrt{4Q^2 - 1} = 3$, cho $e^{-\pi/3} = 0{,}351$, như trong @ex:lpl-rlc-step.
+
+(c) Đặt tỉ lệ bằng $0{,}1$: $\sqrt{4Q^2 - 1} = \pi/\ln 10 = 1{,}3644$, nên $4Q^2 = 2{,}8615$ và $Q = 0{,}84580$. Vì $Q = \omega_0 L/R = \sqrt{L/C}/R$, ta có $R = \qty{316.23}{\Omega}/0{,}84580 = \qty{373.88}{\Omega}$. Khi đó $\alpha = R/2L = \qty{1869.4}{s^{-1}}$ và $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \alpha^2} = \qty{2550.6}{s^{-1}}$. Đỉnh đến tại $\pi/\omega_\mathrm{d} = \qty{1.2317}{ms}$. @fig:lpl-exr-overshoot cho thấy độ vượt giảm nhanh gần \qty{374}{\Omega} và mất hẳn tại $R_\mathrm{c}$.
+:::
+
+::: answer exr:lpl-lab-poles
+(a) $\alpha = \qty{1000.1}{s^{-1}}$, $\omega_\mathrm{d} = \qty{3000.4}{s^{-1}}$, các cực $(-1000{,}1 \pm 3000{,}4i)\,\unit{s^{-1}}$ và $Q = 1{,}581$. (b) $R = \qty{245.3}{\Omega}$ và $C = \qty{0.972}{\mu F}$.
+:::
+
+::: solution exr:lpl-lab-poles
+(a) Theo @eq:lpl-decrement, $\alpha = \Lambda/T_\mathrm{d} = 2{,}0943/\qty{2.0941}{ms} = \qty{1000.1}{s^{-1}}$, và $\omega_\mathrm{d} = 2\pi/T_\mathrm{d} = \qty{3000.4}{s^{-1}}$. Khi đó $\omega_0 = \sqrt{\alpha^2 + \omega_\mathrm{d}^2} = \qty{3162.7}{s^{-1}}$ và $Q = \omega_0/2\alpha = 1{,}581$.
+
+(b) Lúc này $\alpha = 2{,}6/\qty{2.12}{ms} = \qty{1226.4}{s^{-1}}$ và $\omega_\mathrm{d} = 2\pi/\qty{2.12}{ms} = \qty{2963.8}{s^{-1}}$. Điện trở tổng là $2L\alpha = \qty{245.3}{\Omega}$. Ngoài ra $\omega_0 = \sqrt{\alpha^2 + \omega_\mathrm{d}^2} = \qty{3207.5}{s^{-1}}$, nên $C = 1/(L\omega_0^2) = \qty{0.972}{\mu F}$. Tụ ấy thấp hơn giá trị ghi \qty{2.8}{\%}, nằm trong dung sai thông thường. Phần \qty{45}{\Omega} dư ra có thể đến từ lõi hoặc dây quấn của cuộn cảm.
+:::
+
+::: hint exr:lpl-lab-sampling
+Ở (a), $v_C' = I/C$, với dòng của @ex:lpl-rlc-current. Lấy đạo hàm thêm lần nữa rồi đặt $t = \pi/\omega_\mathrm{d}$. Ở (b), đặt $|t - t_\mathrm{p}| = \Delta/2$.
+:::
+
+::: answer exr:lpl-lab-sampling
+(a) $v_C''(t_\mathrm{p}) = -\omega_0^2 A_1$. (b) Tới $\omega_0^2\Delta^2/8 = 0{,}0151$, tức \qty{1.5}{\%} của $A_1$. (c) $\Delta \le \sqrt{0{,}008}/\omega_0 = \qty{28.3}{\mu s}$, khoảng \qty{35}{kHz}.
+:::
+
+::: solution exr:lpl-lab-sampling
+(a) Theo @ex:lpl-rlc-current, $v_C' = I/C = V_0(\omega_0^2/\omega_\mathrm{d})\,e^{-\alpha t}\sin\omega_\mathrm{d}t$. Đạo hàm tiếp theo là $V_0(\omega_0^2/\omega_\mathrm{d})\,e^{-\alpha t}(\omega_\mathrm{d}\cos\omega_\mathrm{d}t - \alpha\sin\omega_\mathrm{d}t)$. Tại $t_\mathrm{p}$, cos bằng $-1$ và sin bằng $0$, nên $v_C'' = -\omega_0^2 V_0 e^{-\pi\alpha/\omega_\mathrm{d}} = -\omega_0^2 A_1$. Độ dốc tại đó bằng không, nên chuỗi Taylor cho độ vượt $A_1\bigl[1 - \tfrac{1}{2}\omega_0^2(t - t_\mathrm{p})^2\bigr]$.
+
+(b) Mẫu cao nhất nằm trong khoảng $\Delta/2$ quanh đỉnh. Vậy mẫu ấy đọc thấp nhiều nhất $\tfrac{1}{2}\omega_0^2(\Delta/2)^2 = \omega_0^2\Delta^2/8 = (3162{,}3 \times 110 \times 10^{-6})^2/8 = 0{,}0151$ của $A_1$. Trong bài thực hành, mẫu tại \qty{1.10}{ms} cách đỉnh \qty{52.8}{\mu s}, và công thức cho $1{,}7546 \times 0{,}9861 = \qty{1.7301}{V}$, so với \qty{1.7310}{V} trong mô hình.
+
+(c) $\omega_0^2\Delta^2/8 \le 0{,}001$ cho $\Delta \le \sqrt{0{,}008}/\omega_0 = \qty{28.3}{\mu s}$, nhanh gấp khoảng bốn lần analogRead. Parabol qua ba mẫu, như ở @fig:lpl-exr-sampling, đạt cùng độ chính xác ở tốc độ chậm hơn.
 :::

@@ -51,7 +51,7 @@ title: Solutions
 ::: answer chk:lpl-rlc-lab
 1. $2L\alpha = 2 \times \qty{0.100}{H} \times \qty{1500}{s^{-1}} = \qty{300}{\Omega}$.
 2. Near a peak the curve is flat and bent, so a straight line misses the top, while a parabola has the right bend. Near a crossing the curve is steep and nearly straight, so a line finds the time well.
-3. The period of \qty{0.50}{ms} holds $0.50/0.110 = 4.5$ samples. The highest could miss a peak by a quarter of a period of the ring and read up to about \qty{24}{\%} low, so no.
+3. The period of \qty{0.50}{ms} holds $0.50/0.110 = 4.5$ samples. The highest sample can sit half a sample interval, \qty{55}{\mu s}, from a peak. That is a ninth of the period, so the swing can read up to \qty{23}{\%} low, and the answer is no.
 :::
 
 ## Exercises

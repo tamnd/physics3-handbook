@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="355.67pt" height="126.3pt" viewBox="0 0 355.67 126.3">
 <!-- figure f4-05-delay from figs/F4/f4-05-delay.py, function delay; fig:lpl-delay -->
-<metadata id="m3-figure">{"name": "f4-05-delay", "source": "figs/F4/f4-05-delay.py", "function": "delay", "labels": ["fig:lpl-delay"], "sha256": "3d167eec710f61c3321ecda16e53f617472aed255a981b6def4598ea86751f82", "alt": "(a) A graph of two humps against time. A solid hump rises from 0, peaks at 1 when t is 1 and decays. A coloured copy of it is shifted right by d equals 2 and peaks when t is 3. (b) A coloured square pulse of height 1 from t equals 1 to 3, drawn with a solid step up at 1 and a dashed step down to minus 1 at 3."}</metadata>
+<metadata id="m3-figure">{"name": "f4-05-delay", "source": "figs/F4/f4-05-delay.py", "function": "delay", "labels": ["fig:lpl-delay"], "sha256": "fa00640d480009feb30eab8742496e45f0661173afeec054e612c1dd1b5ef70d", "alt": "(a) A graph of two humps against time. A solid hump rises from 0, peaks at 1 when t is 1 and decays. A coloured copy of it is shifted right by d equals 2 and peaks when t is 3. (b) A coloured square pulse of height 1 runs from t equals 1 to 3. A solid step rises to 1 at t equals 1, and a dashed step falls to minus 1 at t equals 3."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

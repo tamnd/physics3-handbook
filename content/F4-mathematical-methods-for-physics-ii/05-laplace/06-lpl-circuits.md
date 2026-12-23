@@ -6,7 +6,7 @@ Why write a differential equation for every circuit? @sec:lpl-derivatives did so
 
 ## Impedance
 
-Transform the law of each part at rest, and write $V$ and $I$ for the transforms of its voltage and its current. A resistor has $V = R\,I$. In a coil the voltage is $L$ times the rate of change of the current, so $V = sL\,I$ by @eq:lpl-derivative. In a capacitor the current is $C$ times the rate of change of the voltage, so $I = sC\,V$. In each case $V = Z(s)\,I$, with the **impedance**
+Transform the law of each part at rest, and write $V$ and $I$ for the transforms of its voltage and its current. A resistor has $V = R\,I$. In a coil the voltage is $L$ times the rate of change of the current, so $V = sL\,I$ by @eq:lpl-derivative. In a capacitor the current is $C$ times the rate of change of the voltage, so $I = sC\,V$. In each case $V = Z(s)\,I$, with the impedance
 $$ Z_R = R , \qquad Z_L = sL , \qquad Z_C = \frac{1}{sC} . $$ {#eq:lpl-impedance}
 Impedances add in series, and they combine as $1/Z = 1/Z_1 + 1/Z_2$ in parallel, as resistances do. On the axis $s = i\omega$ they are the complex impedances $i\omega L$ and $1/(i\omega C)$ of a steady drive in E1.
 
@@ -43,16 +43,16 @@ What happens to the ring as $R$ grows? The poles @eq:lpl-rlc-poles answer. Their
 $$ R_\mathrm{c} = 2\sqrt{\frac{L}{C}} $$ {#eq:lpl-critical}
 makes $\alpha = \omega_0$ and splits the behaviour in three.
 
-- For $R < R_\mathrm{c}$ the poles are a complex pair $-\alpha \pm i\omega_\mathrm{d}$, with $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \alpha^2}$. Their distance from $0$ is $\sqrt{\alpha^2 + \omega_\mathrm{d}^2} = \omega_0$, so they lie on the circle of the radius $\omega_0$. The step overshoots and rings, as in @ex:lpl-rlc-step. The circuit is **underdamped**.
-- At $R = R_\mathrm{c}$ the poles meet at $-\omega_0$ as a double pole. The step is $V_0\bigl[1 - (1 + \omega_0 t)\,e^{-\omega_0 t}\bigr]$, which rises to $V_0$ without passing it. The circuit is **critically damped**.
-- For $R > R_\mathrm{c}$ the poles are real and their product stays $\omega_0^2$. One moves towards $0$ and the other towards $-\infty$. The slow pole near $0$ makes the step creep up. The circuit is **overdamped**.
+- For $R < R_\mathrm{c}$ the poles are a complex pair $-\alpha \pm i\omega_\mathrm{d}$, with $\omega_\mathrm{d} = \sqrt{\omega_0^2 - \alpha^2}$. Their distance from $0$ is $\sqrt{\alpha^2 + \omega_\mathrm{d}^2} = \omega_0$, so they lie on the circle of the radius $\omega_0$. The step overshoots and rings, as in @ex:lpl-rlc-step. The circuit is underdamped.
+- At $R = R_\mathrm{c}$ the poles meet at $-\omega_0$ as a double pole. The step is $V_0\bigl[1 - (1 + \omega_0 t)\,e^{-\omega_0 t}\bigr]$, which rises to $V_0$ without passing it. The circuit is critically damped.
+- For $R > R_\mathrm{c}$ the poles are real and their product stays $\omega_0^2$. One moves towards $0$ and the other towards $-\infty$. The slow pole near $0$ makes the step creep up. The circuit is overdamped.
 
 For the circuit of the opening, $R_\mathrm{c} = 2\sqrt{0.100/(1.0 \times 10^{-6})} = \qty{632.46}{\Omega}$ and $\omega_0 = \qty{3162.3}{s^{-1}}$. At $R = 0$ the poles sit at $\pm i\omega_0$ on the axis, and the loop rings for ever. @fig:lpl-damping follows the poles as $R$ grows to \qty{1500}{\Omega}, where they reach \qty{-699}{s^{-1}} and \qty{-14301}{s^{-1}}. This path of the poles is the **root locus**. The steps at \qty{200}{\Omega}, \qty{632}{\Omega} and \qty{2000}{\Omega} in @exr:lpl-critical show the three kinds side by side.
 
 E1 measures the damping by the quality factor $Q = \omega_0/2\alpha$. The circuit of the opening has $Q = 1.58$, and the critical circuit has $Q = \tfrac{1}{2}$. A high $Q$ puts the poles close to the imaginary axis, where they ring for many periods.
 
 ::: figure fig:lpl-damping {fig=f4-05-damping width=1 interactive=damping}
-The poles of the circuit of the opening as $R$ changes, with $L = \qty{100}{mH}$ and $C = \qty{1.0}{\mu F}$. (a) The $s$ plane in units of \qty{1000}{s^{-1}}. As $R$ grows from $0$, the poles move from $\pm i\omega_0$ along the circle of the radius $\omega_0 = \qty{3162.3}{s^{-1}}$ (dashed). They meet at $-\omega_0$ (dot) when $R = R_\mathrm{c} = \qty{632.46}{\Omega}$, and then split along the real axis (solid). The crosses mark $R = \qty{200}{\Omega}$. (b) The step of \qty{5.0}{V} at \qty{200}{\Omega} (accent), at $R_\mathrm{c}$ (solid) and at \qty{1500}{\Omega} (dotted), with the level of \qty{5}{V} (dashed). In the moving figure, the slider sets $R$: the poles move round the circle, meet on the real axis at $R = R_\mathrm{c}$, and the step response follows.
+The poles of the circuit of the opening as $R$ changes, with $L = \qty{100}{mH}$ and $C = \qty{1.0}{\mu F}$. (a) The $s$ plane in units of \qty{1000}{s^{-1}}. As $R$ grows from $0$, the poles move from $\pm i\omega_0$ along the circle of the radius $\omega_0 = \qty{3162.3}{s^{-1}}$ (dashed). They meet at $-\omega_0$ (dot) when $R = R_\mathrm{c} = \qty{632.46}{\Omega}$, and then split along the real axis (solid). The crosses mark $R = \qty{200}{\Omega}$. (b) The step of \qty{5.0}{V} at \qty{200}{\Omega} (accent), at $R_\mathrm{c}$ (solid) and at \qty{1500}{\Omega} (dotted), with the level of \qty{5}{V} (dashed). In the moving figure, the slider sets $R$, and the poles move round the circle and meet on the real axis at $R_\mathrm{c}$.
 :::
 
 ::: check chk:lpl-circuits

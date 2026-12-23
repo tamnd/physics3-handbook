@@ -4841,3 +4841,13 @@ entries:
     home: F4
     source: university textbooks
     note: the answer of a linear system at rest to an input that switches on at t = 0 and stays on
+  - en: critical resistance
+    vi: điện trở tới hạn
+    home: F4
+    source: university textbooks
+    note: the resistance 2 sqrt(L/C) at which the two poles of a series RLC circuit meet on the real axis
+  - en: root locus
+    vi: quỹ đạo nghiệm số
+    home: F4
+    source: control engineering textbooks
+    note: the path of the poles in the s plane as one parameter of the system changes

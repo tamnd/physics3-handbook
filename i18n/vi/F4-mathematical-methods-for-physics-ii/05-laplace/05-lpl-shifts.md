@@ -1,7 +1,7 @@
 ---
 title: Độ trễ và xung
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/05-lpl-shifts.md
-source_hash: "cad60466"
+source_hash: "cc178f1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ $$ v_C = V_0\bigl(1 - e^{-(t - d)/\tau}\bigr)\Theta(t - d) - V_0\bigl(1 - e^{-(t
 @fig:lpl-pulse vẽ hai đáp ứng bậc thang đã dịch và hiệu của chúng. Hai đường ấy dùng được cho mọi xung. Xung dài hơn nhiều so với $\tau$ để tụ nạp đầy tới \qty{5}{V} rồi mới phóng. Xung ngắn hơn nhiều so với $\tau$ tác động như cú hích, và đáp ứng bằng $V_0 T$ nhân đáp ứng xung trễ.
 
 ::: figure fig:lpl-pulse {fig=f4-05-pulse width=1 interactive=pulse}
-Xung \qty{5.0}{V} từ \qty{1}{ms} tới \qty{2}{ms} đặt vào mạch RC của @ex:lpl-rc-pulse, với $\tau = \qty{1.0}{ms}$. (a) Xung đầu vào. (b) Đáp ứng bậc thang bật tại $d$ (nét đứt, trên), cùng đáp ứng ấy đổi dấu bật tại $d + T$ (nét đứt, dưới), và tổng $v_C$ (màu nhấn). Tổng đạt đỉnh \qty{3.16}{V} khi xung kết thúc và giảm còn \qty{1.16}{V} sau một mili giây. Trong hình động, thanh trượt đặt độ trễ $d$ và độ dài $T$ của xung, và đáp ứng là hiệu hai bậc thang đã dịch.
+Xung \qty{5.0}{V} từ \qty{1}{ms} tới \qty{2}{ms} đặt vào mạch RC của @ex:lpl-rc-pulse, với $\tau = \qty{1.0}{ms}$. (a) Xung đầu vào. (b) Đáp ứng bậc thang bật tại $d$ (nét đứt, trên) và đáp ứng ấy đổi dấu, bật tại $d + T$ (nét đứt, dưới). Tổng $v_C$ (màu nhấn) đạt đỉnh \qty{3.16}{V} khi xung kết thúc và giảm còn \qty{1.16}{V} sau một mili giây. Trong hình động, thanh trượt đặt độ trễ $d$ và độ dài $T$, và đáp ứng là hiệu hai bậc thang đã dịch.
 :::
 
 ::: check chk:lpl-shifts

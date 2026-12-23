@@ -11,7 +11,7 @@ from phb.figlib import physics as ph
 W, H = 1.7, 1.4
 
 ALT = ("(a) A circuit diagram: a source x of t, a resistor R, a coil L and a capacitor C in one loop. (b) The same "
-       "loop with the labels X of s, R, s L and 1 over s C, and the capacitor voltage V C of s marked beside the "
+       "loop carries the labels X of s, R, s L and 1 over s C. The capacitor voltage V C of s is marked beside the "
        "capacitor. (c) Two terminals joined by a capacitor marked 1 over s C in series with a source marked v 0 "
        "over s.")
 
@@ -32,16 +32,16 @@ def impedance(a, b, c):
     a.caption = "in time"
 
     b.view(-0.75, 2.35, -0.5, 1.85)
-    loop(b, "X(s)", "R", "sL", "\\tfrac{1}{sC}")
+    loop(b, "X(s)", "R", "sL", "1/(sC)")
     b.label((W / 2, 0.22), "V_C(s)", pos="above", size="small")
     b.label((W / 2 - 0.3, 0.12), "+", pos="center", size="footnotesize", gap=0)
     b.label((W / 2 + 0.3, 0.12), "-", pos="center", size="footnotesize", gap=0)
     b.caption = "in $s$"
 
-    c.view(-0.9, 0.9, -0.5, 1.85)
+    c.view(-0.55, 1.35, -0.5, 1.85)
     c.point((0, H), hollow=True, r=1.8)
     c.point((0, 0), hollow=True, r=1.8)
-    ph.capacitor(c, (0, H), (0, 0.75), label="\\tfrac{1}{sC}")
-    ph.battery(c, (0, 0.05), (0, 0.65), label="\\tfrac{v_0}{s}", side=-1)
+    ph.capacitor(c, (0, H), (0, 0.75), label="1/(sC)")
+    ph.battery(c, (0, 0.05), (0, 0.65), label="v_0/s", side=-1)
     ph.wire(c, [(0, 0.65), (0, 0.75)])
     c.caption = "a charged $C$"

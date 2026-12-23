@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/summary.md
-source_hash: "7efa2ab9"
+source_hash: "faf30068"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,6 +19,13 @@ reviewed_by: ""
 - Hệ đứng yên có $Y(s) = H(s)\,X(s)$. Hàm truyền $H$ là biến đổi của đáp ứng xung, và không phụ thuộc vào đầu vào. Tích chập theo thời gian là phép nhân theo $s$.
 - Các cực của đáp ứng là nghiệm của mẫu số của $H$. Hệ ổn định khi và chỉ khi mọi cực nằm ở nửa mặt phẳng trái. Cây gậy dựng thăng bằng trên một đầu, $\theta'' = 4\theta$, có cực tại $+2$, và góc nghiêng tăng từ \qty{1}{mrad} lên \qty{100}{mrad} trong \qty{2.6491}{s}.
 - Đáp ứng bậc thang là $H(s)/s$. Khi mọi cực của $sY$ nằm bên trái, giá trị cuối là $\lim_{s \to 0} sY = H(0)$, và giá trị lúc đầu là $\lim_{s \to \infty} sY$. Trong mạch ở phần mở đầu, tụ điện kết thúc ở \qty{5}{V}, còn điện trở đạt đỉnh \qty{2.0854}{V} tại \qty{0.416}{ms} rồi về không.
+- Độ trễ $d$ nhân biến đổi với $e^{-sd}$ và giữ nguyên các cực. Xung chữ nhật là hiệu hai bậc thang đã dịch, $V_0\bigl(e^{-sd} - e^{-s(d + T)}\bigr)/s$.
+- Tích chập $h * x$ là tổng các cú hích trễ, và có biến đổi là tích $HX$. Nhờ vậy, đầu vào hình dạng nào cũng gặp cùng một $H$.
+- Xung \qty{5.0}{V} dài \qty{1.0}{ms} đặt vào mạch RC với $\tau = \qty{1.0}{ms}$ là hiệu hai đường nạp đã dịch. Điện áp đạt đỉnh $5(1 - e^{-1}) = \qty{3.1606}{V}$ khi xung kết thúc, và giảm còn \qty{1.1627}{V} sau một mili giây.
+- Theo $s$, điện trở, cuộn cảm và tụ điện có tổng trở $R$, $sL$ và $1/(sC)$. Điều kiện ban đầu là một nguồn, chẳng hạn $v_0/s$. Khi đó mạch chia cho $H_C = 1/(LC\,s^2 + RC\,s + 1)$ mà không cần phương trình vi phân.
+- Các cực $-\alpha \pm \sqrt{\alpha^2 - \omega_0^2}$ có tích bằng $\omega_0^2$. Dưới $R_\mathrm{c} = 2\sqrt{L/C} = \qty{632.46}{\Omega}$, chúng nằm trên đường tròn bán kính $\omega_0$ và đáp ứng bậc thang dao động. Tại $R_\mathrm{c}$ chúng gặp nhau ở $-\omega_0$, còn trên đó chúng tách ra dọc trục thực và đáp ứng bò lên từ từ.
+- Sau bậc thang \qty{5.0}{V}, dòng điện trong mạch ở phần mở đầu là $16{,}667\,e^{-\alpha t}\sin\omega_\mathrm{d}t$ miliampe, với đỉnh \qty{10.427}{mA} tại \qty{0.41635}{ms}.
+- Từ dao động ta đọc lại được các cực: $\omega_\mathrm{d} = 2\pi/T_\mathrm{d}$ và $\alpha = \Lambda/T_\mathrm{d}$. Các mẫu của mô hình sau mỗi \qty{110}{\mu s} cho $T_\mathrm{d} = \qty{2.0941}{ms}$ và $\Lambda = 2{,}0943$. Vậy $\alpha = \qty{1000.1}{s^{-1}}$, $\omega_\mathrm{d} = \qty{3000.4}{s^{-1}}$ và tổng điện trở là \qty{200.0}{\Omega}.
 
 ## Kí hiệu
 
@@ -42,3 +49,11 @@ reviewed_by: ""
 | $h(t)$ | đáp ứng xung | @sec:lpl-transfer |
 | $X(s)$ | biến đổi của đầu vào $x(t)$ | @sec:lpl-transfer |
 | $Y(s)$ | biến đổi của đầu ra $y(t)$ | @sec:lpl-transfer |
+| $d$ | độ trễ của tín hiệu hay của xung | @sec:lpl-shifts |
+| $T$ | độ dài của xung | @sec:lpl-shifts |
+| $Z(s)$ | tổng trở | @sec:lpl-circuits |
+| $I(s)$ | biến đổi của dòng điện | @sec:lpl-circuits |
+| $R_\mathrm{c}$ | điện trở tới hạn $2\sqrt{L/C}$ | @sec:lpl-circuits |
+| $Q$ | hệ số phẩm chất $\omega_0/2\alpha$ của mạch RLC | @sec:lpl-circuits |
+| $T_\mathrm{d}$ | chu kì của dao động tắt dần | @sec:lpl-rlc-lab |
+| $\Lambda$ | giảm lượng lôga | @sec:lpl-rlc-lab |

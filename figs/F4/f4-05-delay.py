@@ -22,7 +22,8 @@ assert PULSE[np.searchsorted(T, 2)] == 1 and PULSE[-1] == 0
 
 ALT = ("(a) A graph of two humps against time. A solid hump rises from 0, peaks at 1 when t is 1 and decays. A "
        "coloured copy of it is shifted right by d equals 2 and peaks when t is 3. (b) A coloured square pulse of "
-       "height 1 from t equals 1 to 3, drawn with a solid step up at 1 and a dashed step down to minus 1 at 3.")
+       "height 1 runs from t equals 1 to 3. A solid step rises to 1 at t equals 1, and a dashed step falls to "
+       "minus 1 at t equals 3.")
 
 
 @figure("f4-05-delay", size=(FULL, 1.8), panels=2, share=False, alt=ALT)

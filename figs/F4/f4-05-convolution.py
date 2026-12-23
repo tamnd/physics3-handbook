@@ -1,7 +1,7 @@
 """F4, Chapter 5, fig:lpl-convolution. The response of an RC circuit to a pulse as a sum of delayed kicks.
 
 tau = 1.0 ms. (a) A pulse of 5.0 V from 1 to 2 ms (ink), cut into five slices of 0.2 ms. (b) Each slice is a kick
-of 5 V x 0.2 ms = 1 V ms at its centre u_k = 1.1, 1.3, ..., 1.9 ms, answered by (1 V ms / tau) e^(-(t - u_k)/tau),
+of 5 V x 0.2 ms = 1 V ms at its centre u_k = 1.1, 1.3, 1.5, 1.7 and 1.9 ms, answered by (1 V ms / tau) e^(-(t - u_k)/tau),
 which starts at 1 V (thin). Their sum (dashed) follows the exact response of eq:lpl-rc-pulse (accent), whose peak is
 5(1 - 1/e) = 3.1606 V at 2 ms; at 3 ms the sum is within 0.6 % of the exact 1.1627 V (asserted).
 """
@@ -51,5 +51,5 @@ def convolution(a, b):
     g.curve((T, SUM), color="ink", width=style.VECTOR, dash="dashed")
     g.curve((T, EXACT), color="accent", width=style.CURVE)
     b.text(g(2.15, 3.3), "sum of kicks", size="small", pos="right")
-    b.text(g(1.0, 1.05), "one kick", size="small", pos="left")
+    b.text(g(1.05, 1.5), "one kick", size="small", pos="left")
     b.caption = "the answers and their sum"

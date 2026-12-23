@@ -2,7 +2,7 @@
 title: "Lab: the step of an RLC circuit"
 ---
 
-The opening asked what a capacitor does when a switch closes on a loop with a coil. @ex:lpl-rlc-step gave the answer from two poles at $-\alpha \pm i\omega_\mathrm{d}$: a ring that overshoots and fades. Can the poles be read back from a real ring? Two numbers suffice. The period gives $\omega_\mathrm{d} = 2\pi/T_\mathrm{d}$, and the fall from one peak to the next gives $\alpha$. The overshoot $v_C - V_0$ shrinks by the factor $e^{-\alpha T_\mathrm{d}}$ in each period, so the **logarithmic decrement** is
+The opening asked what a capacitor does when a switch closes on a loop with a coil. @ex:lpl-rlc-step gave the answer from two poles at $-\alpha \pm i\omega_\mathrm{d}$: a ring that overshoots and fades. Can the poles be read back from a real ring? Two numbers suffice. The period gives $\omega_\mathrm{d} = 2\pi/T_\mathrm{d}$, and the fall from one peak to the next gives $\alpha$. The overshoot $v_C - V_0$ shrinks by the factor $e^{-\alpha T_\mathrm{d}}$ in each period, so the logarithmic decrement is
 $$ \Lambda = \ln\frac{A_1}{A_2} = \alpha\,T_\mathrm{d} , $$ {#eq:lpl-decrement}
 where $A_1$ and $A_2$ are the heights of two peaks one period apart.
 
@@ -48,7 +48,7 @@ The circuit of the lab. A digital pin of the board switches from \qty{0}{V} to \
 :::
 
 ::: figure fig:lpl-lab-ring {fig=f4-05-lab-ring width=1}
-The ring of the lab, from the model with the stated values, not from a measurement. (a) The capacitor voltage (line) and its values every \qty{110}{\mu s} (dots), with the level of \qty{5}{V} (dashed). (b) The heights of the extremes above or below \qty{5}{V} on a logarithmic scale, against time. They fall on a straight line of the slope $-\alpha$, by the factor $e^{-\pi/3} = 0.351$ in each half period.
+The ring of the lab, from the model with the stated values, not from a measurement. (a) The capacitor voltage (line) and its values every \qty{110}{\mu s} (dots), with the level of \qty{5}{V} (dashed). (b) The heights of the extremes above or below \qty{5}{V} on a logarithmic scale, against time. They follow $\qty{5}{V}\,e^{-\alpha t}$, a straight line on this scale, and shrink by the factor $e^{-\pi/3} = 0.351$ in each half period.
 :::
 
 These two numbers give $\alpha = 2.0943/\qty{2.0941}{ms} = \qty{1000.1}{s^{-1}}$ and $\omega_\mathrm{d} = 2\pi/T_\mathrm{d} = \qty{3000.4}{s^{-1}}$. The poles are $(-1000.1 \pm 3000.4i)\,\unit{s^{-1}}$. Then $\omega_0 = \qty{3162.7}{s^{-1}}$, against $1/\sqrt{LC} = \qty{3162.3}{s^{-1}}$, and the total resistance is $2L\alpha = \qty{200.0}{\Omega}$.

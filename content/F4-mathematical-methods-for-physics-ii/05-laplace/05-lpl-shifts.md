@@ -51,7 +51,7 @@ The voltage rises while the pulse lasts and falls after it, so it peaks when the
 @fig:lpl-pulse draws the two shifted step responses and their difference. The same two lines serve any pulse. A pulse much longer than $\tau$ lets the capacitor fill to \qty{5}{V} before it empties. A pulse much shorter than $\tau$ acts as a kick, and the response is $V_0 T$ times the delayed impulse response.
 
 ::: figure fig:lpl-pulse {fig=f4-05-pulse width=1 interactive=pulse}
-A pulse of \qty{5.0}{V} from \qty{1}{ms} to \qty{2}{ms} on the RC circuit of @ex:lpl-rc-pulse, with $\tau = \qty{1.0}{ms}$. (a) The input pulse. (b) The step response switched on at $d$ (dashed, above), the negative step response switched on at $d + T$ (dashed, below) and their sum $v_C$ (accent). It peaks at \qty{3.16}{V} when the pulse ends and falls to \qty{1.16}{V} a millisecond later. In the moving figure, the sliders set the delay $d$ and the length $T$ of the pulse, and the response is the difference of the two shifted steps.
+A pulse of \qty{5.0}{V} from \qty{1}{ms} to \qty{2}{ms} on the RC circuit of @ex:lpl-rc-pulse, with $\tau = \qty{1.0}{ms}$. (a) The input pulse. (b) The step response switched on at $d$ (dashed, above), the negative step response switched on at $d + T$ (dashed, below) and their sum $v_C$ (accent). It peaks at \qty{3.16}{V} when the pulse ends and falls to \qty{1.16}{V} a millisecond later. In the moving figure, the sliders set the delay $d$ and the length $T$, and the response is the difference of two shifted steps.
 :::
 
 ::: check chk:lpl-shifts

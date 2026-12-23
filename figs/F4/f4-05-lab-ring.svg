@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="369.99pt" height="140.02pt" viewBox="0 0 369.99 140.02">
 <!-- figure f4-05-lab-ring from figs/F4/f4-05-lab-ring.py, function lab_ring; fig:lpl-lab-ring -->
-<metadata id="m3-figure">{"name": "f4-05-lab-ring", "source": "figs/F4/f4-05-lab-ring.py", "function": "lab_ring", "labels": ["fig:lpl-lab-ring"], "sha256": "11ba3b967fed43d6ca7251887f9c5ad079998574e18b4db0448d5fb3fc8b2046", "alt": "(a) A graph of the capacitor voltage against time from 0 to 6 milliseconds: a curve that rises past a dashed level of 5 volts to about 6.75 volts and rings down towards 5, with a coloured dot on it every 0.11 milliseconds. (b) A graph of the heights of the swings above or below 5 volts against time, on a logarithmic scale from 0.01 to 3 volts. Five dots, at about 1.75, 0.62, 0.22, 0.076 and 0.027 volts, fall on a straight falling line."}</metadata>
+<metadata id="m3-figure">{"name": "f4-05-lab-ring", "source": "figs/F4/f4-05-lab-ring.py", "function": "lab_ring", "labels": ["fig:lpl-lab-ring"], "sha256": "c1d8ede8686106373888447cae085613ddc27f3d52acd993578f114beebbaea7", "alt": "(a) A graph of the capacitor voltage against time from 0 to 6 milliseconds: a curve that rises past a dashed level of 5 volts to about 6.75 volts and rings down towards 5, with a coloured dot on it every 0.11 milliseconds. (b) A graph of the heights of the swings above or below 5 volts against time, on a logarithmic scale from 0.01 to 3 volts. Five dots, at about 1.75, 0.62, 0.22, 0.076 and 0.027 volts, fall on a straight falling line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -344,20 +344,20 @@
 <use xlink:href="#glyph-1-2" x="269.67" y="16.156"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-5" x="285.038" y="58.452"/>
+<use xlink:href="#glyph-1-5" x="295.763" y="54.229"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="290.662" y="58.452"/>
+<use xlink:href="#glyph-2-2" x="301.387" y="54.229"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="297.952" y="58.452"/>
+<use xlink:href="#glyph-1-6" x="308.677" y="54.229"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="301.344" y="55.112"/>
-<use xlink:href="#glyph-3-2" x="305.191" y="55.112"/>
+<use xlink:href="#glyph-3-1" x="312.069" y="50.89"/>
+<use xlink:href="#glyph-3-2" x="315.916" y="50.89"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-3" x="308.527" y="55.112"/>
+<use xlink:href="#glyph-3-3" x="319.252" y="50.89"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-3" x="240.562" y="131.653"/>

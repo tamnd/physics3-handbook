@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="235.03pt" height="121.15pt" viewBox="0 0 235.03 121.15">
 <!-- figure f4-05-exr-two-pulses from figs/F4/f4-05-exr-two-pulses.py, function exr_two_pulses; fig:lpl-exr-two-pulses -->
-<metadata id="m3-figure">{"name": "f4-05-exr-two-pulses", "source": "figs/F4/f4-05-exr-two-pulses.py", "function": "exr_two_pulses", "labels": ["fig:lpl-exr-two-pulses"], "sha256": "962a7a80e27c9cee070fddf83d426cc8eb16c52a577a51eb397e4c79d1129c85", "alt": "A graph of voltage against time from 0 to 7 milliseconds. The input is two square pulses of 5 volts, from 1 to 2 and from 3 to 4 milliseconds. A coloured curve rises during each pulse and decays after it. Its first peak, 3.16 volts, is marked by a dashed level, and its second peak, 3.59 volts, stands above that level."}</metadata>
+<metadata id="m3-figure">{"name": "f4-05-exr-two-pulses", "source": "figs/F4/f4-05-exr-two-pulses.py", "function": "exr_two_pulses", "labels": ["fig:lpl-exr-two-pulses"], "sha256": "aa202d53cfa0cd4a2e5a3834f984c3ed9731b0e8c8537ebd1622a21ea6aa9b8c", "alt": "A graph of voltage against time from 0 to 7 milliseconds. The input is two square pulses of 5 volts, from 1 to 2 and from 3 to 4 milliseconds. A coloured curve rises during each pulse and decays after it. Its first peak, 3.16 volts, is marked by a dashed level, and its second peak, 3.59 volts, stands above that level."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -158,12 +158,12 @@
 <use xlink:href="#glyph-2-2" x="134.942" y="58.896"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="143.269" y="58.25"/>
-<use xlink:href="#glyph-1-5" x="147.409" y="58.25"/>
-<use xlink:href="#glyph-1-8" x="149.368" y="58.25"/>
-<use xlink:href="#glyph-1-9" x="153.508" y="58.25"/>
+<use xlink:href="#glyph-1-4" x="158.526" y="72.632"/>
+<use xlink:href="#glyph-1-5" x="162.666" y="72.632"/>
+<use xlink:href="#glyph-1-8" x="164.625" y="72.632"/>
+<use xlink:href="#glyph-1-9" x="168.765" y="72.632"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-2" x="159.132" y="58.25"/>
+<use xlink:href="#glyph-2-2" x="174.39" y="72.632"/>
 </g>
 </svg>

@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: đáp ứng bậc thang của mạch RLC"
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/07-lpl-rlc-lab.md
-source_hash: "8deb76c4"
+source_hash: "0501edee"
 translator: agent
 reviewed_by: ""
 ---
 
-Phần mở đầu đã hỏi tụ điện làm gì khi khóa đóng vào vòng mạch có cuộn cảm. @ex:lpl-rlc-step trả lời bằng hai cực tại $-\alpha \pm i\omega_\mathrm{d}$: dao động vượt quá rồi tắt dần. Liệu có đọc ngược được các cực từ dao động thật không? Chỉ cần hai số. Chu kì cho $\omega_\mathrm{d} = 2\pi/T_\mathrm{d}$, còn mức hạ từ đỉnh này sang đỉnh sau cho $\alpha$. Độ vượt $v_C - V_0$ co lại theo hệ số $e^{-\alpha T_\mathrm{d}}$ sau mỗi chu kì, nên **giảm lượng lôga** là
+Phần mở đầu đã hỏi tụ điện làm gì khi khóa đóng vào vòng mạch có cuộn cảm. @ex:lpl-rlc-step trả lời bằng hai cực tại $-\alpha \pm i\omega_\mathrm{d}$: dao động vượt quá rồi tắt dần. Liệu có đọc ngược được các cực từ dao động thật không? Chỉ cần hai số. Chu kì cho $\omega_\mathrm{d} = 2\pi/T_\mathrm{d}$, còn mức hạ từ đỉnh này sang đỉnh sau cho $\alpha$. Độ vượt $v_C - V_0$ co lại theo hệ số $e^{-\alpha T_\mathrm{d}}$ sau mỗi chu kì, nên giảm lượng lôga là
 $$ \Lambda = \ln\frac{A_1}{A_2} = \alpha\,T_\mathrm{d} , $$ {#eq:lpl-decrement}
 trong đó $A_1$ và $A_2$ là chiều cao hai đỉnh cách nhau một chu kì.
 
@@ -52,7 +52,7 @@ Mạch của bài thực hành. Chân số của bo mạch chuyển từ \qty{0}
 :::
 
 ::: figure fig:lpl-lab-ring {fig=f4-05-lab-ring width=1}
-Dao động trong bài thực hành, lấy từ mô hình với các giá trị đã nêu, không phải từ phép đo. (a) Điện áp trên tụ (đường liền) và giá trị sau mỗi \qty{110}{\mu s} (chấm), với mức \qty{5}{V} (nét đứt). (b) Chiều cao các cực trị trên hoặc dưới \qty{5}{V} theo thời gian, trên thang lôga. Chúng nằm trên đường thẳng độ dốc $-\alpha$, giảm theo hệ số $e^{-\pi/3} = 0{,}351$ sau mỗi nửa chu kì.
+Dao động trong bài thực hành, lấy từ mô hình với các giá trị đã nêu, không phải từ phép đo. (a) Điện áp trên tụ (đường liền) và giá trị sau mỗi \qty{110}{\mu s} (chấm), với mức \qty{5}{V} (nét đứt). (b) Chiều cao các cực trị trên hoặc dưới \qty{5}{V} theo thời gian, trên thang lôga. Chúng bám theo $\qty{5}{V}\,e^{-\alpha t}$, đường thẳng trên thang này, và giảm theo hệ số $e^{-\pi/3} = 0{,}351$ sau mỗi nửa chu kì.
 :::
 
 Hai số này cho $\alpha = 2{,}0943/\qty{2.0941}{ms} = \qty{1000.1}{s^{-1}}$ và $\omega_\mathrm{d} = 2\pi/T_\mathrm{d} = \qty{3000.4}{s^{-1}}$. Các cực là $(-1000{,}1 \pm 3000{,}4i)\,\unit{s^{-1}}$. Khi đó $\omega_0 = \qty{3162.7}{s^{-1}}$, so với $1/\sqrt{LC} = \qty{3162.3}{s^{-1}}$, và điện trở tổng là $2L\alpha = \qty{200.0}{\Omega}$.

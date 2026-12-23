@@ -40,4 +40,4 @@ def exr_two_pulses(c):
     f.point(2, P1, r=1.8)
     f.point(4, P2, r=1.8)
     c.label(f(4, P2), "3.59\\,\\mathrm{V}", pos="right", size="small", gap=4)
-    c.label(f(2, P1), "3.16\\,\\mathrm{V}", pos="above left", size="small", gap=3)
+    c.label(f(6.2, P1), "3.16\\,\\mathrm{V}", pos="below", size="small", gap=3)
