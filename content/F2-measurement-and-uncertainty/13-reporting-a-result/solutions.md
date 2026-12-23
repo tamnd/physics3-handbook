@@ -35,14 +35,32 @@ title: Solutions
 3. No. Bars that overlap have $\Delta < u_1 + u_2$, and $u_1 + u_2 \le \sqrt{2}\sqrt{u_1^2 + u_2^2}$. So $\lvert \zeta \rvert < 1.41$.
 :::
 
+::: answer chk:rpt-notebook
+1. The ten readings, so nobody can recompute the mean or its scatter, and whether a reading was left out and why. The conditions, such as the place of the phone, are lost too.
+2. A struck entry stays readable. A reader sees what was changed and why, and can judge whether the change was fair. An erased entry leaves no trace.
+3. The version of the spreadsheet that gave each value, the data file that it read, and a word on each change. Then the two versions can be compared line by line.
+:::
+
+::: answer chk:rpt-gravity
+1. By $9.832185 - 9.780325 = \qty{0.051860}{m/s^2}$, about 5 parts in 1000. The equator lies farther from the centre of the Earth, and the spin pulls outward most there.
+2. By $\qty{3.086e-6}{s^{-2}} \times \qty{120}{m} = \qty{3.70e-4}{m/s^2}$. The gradient hardly depends on the latitude.
+3. It must find the disturbance of its place. Its $u_\mathrm{c}$ is below $u_\mathrm{d}$, so the model, not the measurement, would set the size of the test.
+:::
+
+::: answer chk:rpt-milestone
+1. One error of the class enters $\ell$, $d$ and $H$ alike. As three rows it would count as three independent errors, and the covariance would be lost. As one row, with the sum of its weighted sensitivity coefficients, it is exact, and the rows stay independent, as @eq:rpt-welch needs.
+2. The Monte Carlo test validates $\pm 2u_\mathrm{c}$ to two digits and fails $\pm 1.969\,u_\mathrm{c}$, with $d$ of 0.00086 and 0.00093 m/s² against $\delta = \qty{0.0005}{m/s^2}$. The trials are 4 percent wider than $u_\mathrm{c}$.
+3. No. It shows only that the gap is small next to the uncertainty. A budget twice too large would also pass, and the band $g \pm U$ meets the curve of $\gamma_0$ from 30.4° to the pole.
+:::
+
 ## Coverage and degrees of freedom
 
 ::: answer exr:rpt-predict-check
-(a) No: only for an output close to normal with many effective degrees of freedom. (b) Two significant digits at most. (c) No: bars of $\pm u$ miss each other from $\zeta = 1.41$ on, and the test allows 2.
+(a) No: only for an output close to normal with many effective degrees of freedom. (b) Two significant digits at most. (c) No: bars of $\pm u$ miss each other from $\zeta = 1.41$ on, and the test allows 2. (d) No: agreement shows only that the gap is small next to the uncertainty.
 :::
 
 ::: solution exr:rpt-predict-check
-(a) No. The rule needs an output close to normal and a well known $u_\mathrm{c}$ (@sec:rpt-expanded). A $t$ with four degrees of freedom gives only 88.4 percent for $\pm 2u$, and a rectangle holds all of its spread within $\pm 2u$. (b) At most two significant digits, since a standard uncertainty is itself uncertain by about $1/\sqrt{2\nu}$ (@sec:rpt-rounding). (c) Not necessarily. Bars of $\pm u$ stop touching at $\zeta = 1.41$, but the test of @eq:cmb-compatible allows $\lvert \zeta \rvert$ up to 2 (@sec:rpt-plots).
+(a) No. The rule needs an output close to normal and a well known $u_\mathrm{c}$ (@sec:rpt-expanded). A $t$ with four degrees of freedom gives only 88.4 percent for $\pm 2u$, and a rectangle holds all of its spread within $\pm 2u$. (b) At most two significant digits, since a standard uncertainty is itself uncertain by about $1/\sqrt{2\nu}$ (@sec:rpt-rounding). (c) Not necessarily. Bars of $\pm u$ stop touching at $\zeta = 1.41$, but the test of @eq:cmb-compatible allows $\lvert \zeta \rvert$ up to 2 (@sec:rpt-plots). (d) No. The band $g \pm U$ of the milestone meets the curve of $\gamma_0$ at every latitude from 30.4° to the pole, and a budget twice too large would also pass (@sec:rpt-milestone-lab).
 :::
 
 ::: answer exr:rpt-rectangular
@@ -113,4 +131,42 @@ title: Solutions
 
 ::: solution exr:rpt-overlap
 (a) Bars of $\pm ku$ around two values a distance $\Delta$ apart overlap when $\lvert \Delta \rvert < 2ku$. With $\zeta = \Delta/(\sqrt{2}\,u)$ this reads $\lvert \zeta \rvert < 2k/\sqrt{2} = k\sqrt{2}$. (b) Bars of $\pm u$ overlap when $\lvert \Delta \rvert < u_1 + u_2$. Since $(u_1 + u_2)^2 \le 2(u_1^2 + u_2^2)$, this gives $\lvert \Delta \rvert < \sqrt{2}\sqrt{u_1^2 + u_2^2}$, so $\lvert \zeta \rvert < \sqrt{2}$. (c) A looser guide. By @eq:cmb-u-difference, $u^2(d) = u_1^2 + u_2^2 - 2u(x_1, x_2)$, which is smaller than for independent results. So $\zeta$ is larger than the bars suggest, and bars that overlap can hide a difference that fails the test.
+:::
+
+## The notebook, gravity and the milestone
+
+::: answer exr:rpt-normal-data
+(a) 0.032128 m/s², or $3.283 \times 10^{-3}$. (b) It falls by 3.29 ms, from 2.00842 s to 2.00514 s. (c) About 0.53°.
+:::
+
+::: solution exr:rpt-normal-data
+(a) The table gives 9.786978 m/s² at Hanoi and 9.819106 m/s² at Oslo. The difference is 0.032128 m/s², and $0.032128/9.786978 = 3.283 \times 10^{-3}$. (b) $T = 2\pi\sqrt{L/g}$ gives 2.008425 s at Hanoi and 2.005136 s at Oslo, so the period falls by 3.29 ms. As a check, $\Delta T/T = -\tfrac{1}{2}\,\Delta g/g = -1.64 \times 10^{-3}$. (c) $0.00048/0.00091 = 0.53$°. A latitude read from a map to 0.01° is fifty times better than that.
+:::
+
+::: answer exr:rpt-free-air
+(a) $g(h) = g\,(1 - 2h/R + 3h^2/R^2)$. (b) $\qty{3.078e-3}{m/s^2}$ and $\qty{7.25e-7}{m/s^2}$. (c) $\qty{0.002555}{m/s^2}$ less.
+:::
+
+::: solution exr:rpt-free-air
+(a) $g(h) = GM/R^2 \times (1 + h/R)^{-2}$, and $(1 + x)^{-2} = 1 - 2x + 3x^2 - \dots$ for small $x$. So $g(h) = g\,(1 - 2h/R + 3h^2/R^2)$. (b) The first term takes off $2gh/R = 2 \times 9.806198 \times 1000/6\,371\,000 = \qty{3.078e-3}{m/s^2}$ at 1 km, a gradient of $\qty{3.078e-6}{s^{-2}}$. The ellipsoid gives $\qty{3.086e-6}{s^{-2}}$, 0.2 percent more, from its shape and its spin. The second term adds $3gh^2/R^2 = \qty{7.25e-7}{m/s^2}$, against $\qty{7.2e-7}{m/s^2}$ with $a$ in place of $R$. (c) The free-air term at 25.2° takes off $\qty{0.002556}{m/s^2}$ for 828 m, and the term in $h^2$ gives back $\qty{4.9e-7}{m/s^2}$. So the gravimeter reads 0.002555 m/s² less at the top. The mass of the tower itself is left out.
+:::
+
+::: answer exr:rpt-improve
+(a) $u_\mathrm{c} = \qty{0.012395}{m/s^2}$, $u_\mathrm{r} = 1.26 \times 10^{-3}$, $\nu_\mathrm{eff} = 142.9$, $U = \qty{0.025}{m/s^2}$. (b) $u_\mathrm{c} = \qty{0.011601}{m/s^2}$, $u_\mathrm{r} = 1.18 \times 10^{-3}$, $\nu_\mathrm{eff} = 109.7$. (c) No. The height $H$ comes next.
+:::
+
+::: solution exr:rpt-improve
+(a) Replace the row of $d$ in the sum of the squares: $u_\mathrm{c}^2 = 0.014313^2 - 0.007840^2 + 0.003201^2$, so $u_\mathrm{c} = \qty{0.012395}{m/s^2}$ with all digits kept. Then $u_\mathrm{r} = 0.012395/9.822150 = 1.26 \times 10^{-3}$. The sum $\sum u_i^4/\nu_i$ is unchanged, since $d$ has $\nu = \infty$, so @eq:rpt-welch gives $\nu_\mathrm{eff} = 142.9$. It falls because the rows of finite $\nu$ now make a larger share. $U = 2u_\mathrm{c} = \qty{0.025}{m/s^2}$. (b) The row of the class falls from 0.005041 to 0.002520 m/s². Then $u_\mathrm{c} = \qty{0.011601}{m/s^2}$, $u_\mathrm{r} = 1.18 \times 10^{-3}$ and $\nu_\mathrm{eff} = 109.7$. (c) The aim needs $u_\mathrm{c} \le \qty{0.0098}{m/s^2}$, so it is still missed. The largest row is now $H$, 0.005707 m/s², most of it from the ball read to $\pm 2$ mm. After it come the three means of the drops, which more drops would shrink.
+:::
+
+::: answer exr:rpt-mc-spread
+(a) $\operatorname{Var}(sT) = s^2 \nu/(\nu - 2)$. (b) 0.014908 m/s². (c) It matches the trials to $10^{-6}$ m/s². The formula judges how well $u_\mathrm{c}$ is known, while JCGM 101 widens each Type A input.
+:::
+
+::: solution exr:rpt-mc-spread
+(a) $T = Z/\sqrt{W/\nu}$, where $Z$ is a standard normal variable and $W$ an independent chi-squared variable with $\nu$ degrees of freedom. Then $E(T^2) = \nu\,E(Z^2)\,E(1/W) = \nu/(\nu - 2)$, since $E(1/W) = 1/(\nu - 2)$ for $\nu > 2$. The mean of $T$ is zero, so $\operatorname{Var}(sT) = s^2 \nu/(\nu - 2)$. (b) In the trials only the Type A inputs are scaled $t$ variables: the scatter of $T_0$ with $\nu = 4$ and the three means of the drops with $\nu = 9$. The judgements of $r_\mathrm{g}^2$ and $C_\mathrm{b}$ are rectangles, as in @sec:mcp-milestone-lab, although @tbl:rpt-final gives them $\nu = 8$. The row of $T_0$ adds $0.000946^2 \times (2 - 1) = 8.95 \times 10^{-7}$ m²/s⁴. The drops add $0.007595^2 \times (9/7 - 1) = 1.648 \times 10^{-5}$ m²/s⁴. With $u_\mathrm{c}^2 = 2.0486 \times 10^{-4}$ m²/s⁴, the variance is $2.2224 \times 10^{-4}$ m²/s⁴, and its root is 0.014908 m/s². (c) The trials give 0.014908 m/s² too, and the shape stays close to normal. The two methods answer different questions. Welch and Satterthwaite keep $u_\mathrm{c}$ and ask how well it is known, which gives $\nu_\mathrm{eff} = 254$ and $t_{95} = 1.969$. JCGM 101 puts the doubt about each $s$ into the spread of its input, which makes the output wider.
+:::
+
+::: hint exr:rpt-mc-spread
+For (a), use the ratio $Z/\sqrt{W/\nu}$ and the mean of $1/W$. For (b), check which inputs the trials draw from $t$ distributions and which from rectangles.
 :::

@@ -25,5 +25,5 @@ The notebook is the record that lets someone else check a result, or you a year 
 :::
 
 ::: misconception mis:rpt-agreement (Agreement with a reference value shows that the budget is right)
-Agreement shows only that the gap is small next to the uncertainty. The milestone agrees with normal gravity at 49.21° with $\zeta = 0.85$ (@sec:rpt-milestone-lab). Yet its band $g \pm U$ meets the curve of $\gamma_0$ at every latitude from 30.4° to the pole. A budget twice too large would also pass, and so would one that misses an effect smaller than $U$. A failed comparison is more telling: a reader in Hanoi with the same value would get $\zeta = 2.46$ and know that something is missing.
+Agreement shows only that the gap is small next to the uncertainty. This answers the fourth question of the Predict. The milestone agrees with normal gravity at 49.21° with $\zeta = 0.85$ (@sec:rpt-milestone-lab). Yet its band $g \pm U$ meets the curve of $\gamma_0$ at every latitude from 30.4° to the pole. A budget twice too large would also pass, and so would one that misses an effect smaller than $U$. A failed comparison is more telling: a reader in Hanoi with the same value would get $\zeta = 2.46$ and know that something is missing.
 :::
