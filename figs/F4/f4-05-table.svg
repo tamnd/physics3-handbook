@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.46pt" height="186.92pt" viewBox="0 0 347.46 186.92">
-<!-- figure f4-05-table from figs/F4/f4-05-table.py, function table; no label -->
-<metadata id="m3-figure">{"name": "f4-05-table", "source": "figs/F4/f4-05-table.py", "function": "table", "labels": [], "sha256": "25cc82d1a90f14b37c00145d09ef3084ab817d0c4043fe8b7f1cc147e5577a93", "alt": "Four panels, each with two small graphs side by side, a function of time on the left and its transform, a function of s, on the right. (a) A flat line at 1, and a curve 1 over s that falls steeply from the top. (b) A curve that decays from 1, and a curve that falls from 1 slowly. (c) A sine wave, and a curve that falls from 1 like a bell. (d) A rising straight line, and a curve 1 over s squared that falls more steeply than in (a)."}</metadata>
+<!-- figure f4-05-table from figs/F4/f4-05-table.py, function table; fig:lpl-table -->
+<metadata id="m3-figure">{"name": "f4-05-table", "source": "figs/F4/f4-05-table.py", "function": "table", "labels": ["fig:lpl-table"], "sha256": "25cc82d1a90f14b37c00145d09ef3084ab817d0c4043fe8b7f1cc147e5577a93", "alt": "Four panels, each with two small graphs side by side, a function of time on the left and its transform, a function of s, on the right. (a) A flat line at 1, and a curve 1 over s that falls steeply from the top. (b) A curve that decays from 1, and a curve that falls from 1 slowly. (c) A sine wave, and a curve that falls from 1 like a bell. (d) A rising straight line, and a curve 1 over s squared that falls more steeply than in (a)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

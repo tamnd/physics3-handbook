@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.91pt" height="100.87pt" viewBox="0 0 257.91 100.87">
-<!-- figure f4-05-block from figs/F4/f4-05-block.py, function block; no label -->
-<metadata id="m3-figure">{"name": "f4-05-block", "source": "figs/F4/f4-05-block.py", "function": "block", "labels": [], "sha256": "b380ba596167013927142bc991ecc03d1b5832559a0cc45d6997da8d52f29fc6", "alt": "A diagram of two rows. In the top row an arrow labelled x of t enters a box labelled h of t, and an arrow leaves it labelled y equals h convolved with x. In the bottom row an arrow labelled X of s enters a box labelled H of s, and an arrow leaves it labelled Y equals H times X. Arrows between the rows are marked transform."}</metadata>
+<!-- figure f4-05-block from figs/F4/f4-05-block.py, function block; fig:lpl-block -->
+<metadata id="m3-figure">{"name": "f4-05-block", "source": "figs/F4/f4-05-block.py", "function": "block", "labels": ["fig:lpl-block"], "sha256": "b380ba596167013927142bc991ecc03d1b5832559a0cc45d6997da8d52f29fc6", "alt": "A diagram of two rows. In the top row an arrow labelled x of t enters a box labelled h of t, and an arrow leaves it labelled y equals h convolved with x. In the bottom row an arrow labelled X of s enters a box labelled H of s, and an arrow leaves it labelled Y equals H times X. Arrows between the rows are marked transform."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

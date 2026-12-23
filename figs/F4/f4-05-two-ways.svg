@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="289.94pt" height="133.27pt" viewBox="0 0 289.94 133.27">
-<!-- figure f4-05-two-ways from figs/F4/f4-05-two-ways.py, function two_ways; no label -->
-<metadata id="m3-figure">{"name": "f4-05-two-ways", "source": "figs/F4/f4-05-two-ways.py", "function": "two_ways", "labels": [], "sha256": "145c808bbb5628ca85e13d488a3a63c2ccb64209f59d95b493b17cfa9240cc9b", "alt": "A diagram of four boxes in a square. Top left, the equation of the charging capacitor with its start of 1 volt; top right, the answer, 5 minus 4 times a decaying exponential. Bottom left, the same equation after the transform, with the start inside it; bottom right, V solved as two simple fractions. Arrows run down from the equation to its transform, across the bottom by algebra, and up from the fractions to the answer by the table. A dashed arrow across the top marks the longer way of solving in time and fitting the start."}</metadata>
+<!-- figure f4-05-two-ways from figs/F4/f4-05-two-ways.py, function two_ways; fig:lpl-two-ways -->
+<metadata id="m3-figure">{"name": "f4-05-two-ways", "source": "figs/F4/f4-05-two-ways.py", "function": "two_ways", "labels": ["fig:lpl-two-ways"], "sha256": "145c808bbb5628ca85e13d488a3a63c2ccb64209f59d95b493b17cfa9240cc9b", "alt": "A diagram of four boxes in a square. Top left, the equation of the charging capacitor with its start of 1 volt; top right, the answer, 5 minus 4 times a decaying exponential. Bottom left, the same equation after the transform, with the start inside it; bottom right, V solved as two simple fractions. Arrows run down from the equation to its transform, across the bottom by algebra, and up from the fractions to the answer by the table. A dashed arrow across the top marks the longer way of solving in time and fitting the start."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

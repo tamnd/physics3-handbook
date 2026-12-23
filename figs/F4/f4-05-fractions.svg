@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.48pt" height="128.31pt" viewBox="0 0 254.48 128.31">
-<!-- figure f4-05-fractions from figs/F4/f4-05-fractions.py, function fractions; no label -->
-<metadata id="m3-figure">{"name": "f4-05-fractions", "source": "figs/F4/f4-05-fractions.py", "function": "fractions", "labels": [], "sha256": "a9a2c393ae0daf2300b4bcafc76ead4aa1149da5bd8e5feae45e40b484dd1ead", "alt": "A graph against time from 0 to 6 milliseconds, with the voltage from minus 5 to 7. A dashed level at 5 volts. A solid curve that starts at minus 5 and rings up towards 0 with shrinking swings. A coloured curve, the sum of the two, starts at 0, overshoots to about 6.75 and settles at 5."}</metadata>
+<!-- figure f4-05-fractions from figs/F4/f4-05-fractions.py, function fractions; fig:lpl-fractions -->
+<metadata id="m3-figure">{"name": "f4-05-fractions", "source": "figs/F4/f4-05-fractions.py", "function": "fractions", "labels": ["fig:lpl-fractions"], "sha256": "a9a2c393ae0daf2300b4bcafc76ead4aa1149da5bd8e5feae45e40b484dd1ead", "alt": "A graph against time from 0 to 6 milliseconds, with the voltage from minus 5 to 7. A dashed level at 5 volts. A solid curve that starts at minus 5 and rings up towards 0 with shrinking swings. A coloured curve, the sum of the two, starts at 0, overshoots to about 6.75 and settles at 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.82pt" height="121.97pt" viewBox="0 0 244.82 121.97">
-<!-- figure f4-05-repeated from figs/F4/f4-05-repeated.py, function repeated; no label -->
-<metadata id="m3-figure">{"name": "f4-05-repeated", "source": "figs/F4/f4-05-repeated.py", "function": "repeated", "labels": [], "sha256": "6d4fcde45f6d1e5e0f7ef03226e635ad99baf147b40a1ad442c472e0facd533e", "alt": "A graph against time from 0 to 8 of three curves that all die away. A solid one starts at 1 and falls at once. A dashed one starts at 0, rises to a peak of about 0.37 at time 1 and falls. A dotted one starts flat at 0, rises to a lower and later peak of about 0.27 at time 2, and falls more slowly."}</metadata>
+<!-- figure f4-05-repeated from figs/F4/f4-05-repeated.py, function repeated; fig:lpl-repeated -->
+<metadata id="m3-figure">{"name": "f4-05-repeated", "source": "figs/F4/f4-05-repeated.py", "function": "repeated", "labels": ["fig:lpl-repeated"], "sha256": "6d4fcde45f6d1e5e0f7ef03226e635ad99baf147b40a1ad442c472e0facd533e", "alt": "A graph against time from 0 to 8 of three curves that all die away. A solid one starts at 1 and falls at once. A dashed one starts at 0, rises to a peak of about 0.37 at time 1 and falls. A dotted one starts flat at 0, rises to a lower and later peak of about 0.27 at time 2, and falls more slowly."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

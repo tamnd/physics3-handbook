@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.21pt" height="113.91pt" viewBox="0 0 250.21 113.91">
-<!-- figure f4-05-exr-rl from figs/F4/f4-05-exr-rl.py, function exr_rl; no label -->
-<metadata id="m3-figure">{"name": "f4-05-exr-rl", "source": "figs/F4/f4-05-exr-rl.py", "function": "exr_rl", "labels": [], "sha256": "5f22a8840324861df92aadbb9ffaabacd1f72da311a3c709abd34949d473bd21", "alt": "A graph of the current in milliamperes against time from 0 to 12 milliseconds. A coloured curve rises from 0, steeply at first, and bends over towards a dashed level at 100, passing a dot at 90 near 4.6 milliseconds."}</metadata>
+<!-- figure f4-05-exr-rl from figs/F4/f4-05-exr-rl.py, function exr_rl; fig:lpl-exr-rl -->
+<metadata id="m3-figure">{"name": "f4-05-exr-rl", "source": "figs/F4/f4-05-exr-rl.py", "function": "exr_rl", "labels": ["fig:lpl-exr-rl"], "sha256": "5f22a8840324861df92aadbb9ffaabacd1f72da311a3c709abd34949d473bd21", "alt": "A graph of the current in milliamperes against time from 0 to 12 milliseconds. A coloured curve rises from 0, steeply at first, and bends over towards a dashed level at 100, passing a dot at 90 near 4.6 milliseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

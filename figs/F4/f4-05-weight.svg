@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="363.51pt" height="133.53pt" viewBox="0 0 363.51 133.53">
-<!-- figure f4-05-weight from figs/F4/f4-05-weight.py, function weight; no label -->
-<metadata id="m3-figure">{"name": "f4-05-weight", "source": "figs/F4/f4-05-weight.py", "function": "weight", "labels": [], "sha256": "20684342671bd3b697de990c26c2c40cc21245127004c7f06257887f2d3edd88", "alt": "(a) Three curves against time from 0 to 14: a dashed sine wave between minus 1 and 1, a dotted curve that falls from 1 towards 0, and a coloured product of the two, a sine whose swings shrink, with the area under it shaded; the first hump is much larger than the later dips. (b) A coloured curve that falls from 1 at s equals 0 towards 0 at s equals 4, with a dot at s equals 0.5 and height 0.8."}</metadata>
+<!-- figure f4-05-weight from figs/F4/f4-05-weight.py, function weight; fig:lpl-weight -->
+<metadata id="m3-figure">{"name": "f4-05-weight", "source": "figs/F4/f4-05-weight.py", "function": "weight", "labels": ["fig:lpl-weight"], "sha256": "20684342671bd3b697de990c26c2c40cc21245127004c7f06257887f2d3edd88", "alt": "(a) Three curves against time from 0 to 14: a dashed sine wave between minus 1 and 1, a dotted curve that falls from 1 towards 0, and a coloured product of the two, a sine whose swings shrink, with the area under it shaded; the first hump is much larger than the later dips. (b) A coloured curve that falls from 1 at s equals 0 towards 0 at s equals 4, with a dot at s equals 0.5 and height 0.8."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

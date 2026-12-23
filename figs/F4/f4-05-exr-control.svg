@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.51pt" height="132.64pt" viewBox="0 0 351.51 132.64">
-<!-- figure f4-05-exr-control from figs/F4/f4-05-exr-control.py, function exr_control; no label -->
-<metadata id="m3-figure">{"name": "f4-05-exr-control", "source": "figs/F4/f4-05-exr-control.py", "function": "exr_control", "labels": [], "sha256": "90283338bb84ec132ebe5586cfa4883a2ca420f8402caafbb153a72824839243", "alt": "(a) A plane with the axes Re s and Im s: two dark crosses on the real axis at minus 2 and plus 2, and two coloured crosses at minus 2 plus and minus 2i. (b) A graph of the tilt in milliradians against time from 0 to 4 seconds. A coloured curve starts at 1, falls to 0 within about a second with a small dip below zero, and stays there. A dashed curve starts at 1 and climbs off the top of the graph before 1 second."}</metadata>
+<!-- figure f4-05-exr-control from figs/F4/f4-05-exr-control.py, function exr_control; fig:lpl-exr-control -->
+<metadata id="m3-figure">{"name": "f4-05-exr-control", "source": "figs/F4/f4-05-exr-control.py", "function": "exr_control", "labels": ["fig:lpl-exr-control"], "sha256": "90283338bb84ec132ebe5586cfa4883a2ca420f8402caafbb153a72824839243", "alt": "(a) A plane with the axes Re s and Im s: two dark crosses on the real axis at minus 2 and plus 2, and two coloured crosses at minus 2 plus and minus 2i. (b) A graph of the tilt in milliradians against time from 0 to 4 seconds. A coloured curve starts at 1, falls to 0 within about a second with a small dip below zero, and stays there. A dashed curve starts at 1 and climbs off the top of the graph before 1 second."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

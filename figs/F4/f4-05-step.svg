@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="358.85pt" height="125.58pt" viewBox="0 0 358.85 125.58">
-<!-- figure f4-05-step from figs/F4/f4-05-step.py, function step; no label -->
-<metadata id="m3-figure">{"name": "f4-05-step", "source": "figs/F4/f4-05-step.py", "function": "step", "labels": [], "sha256": "8b32ed211ff59d464615b36ee6ea42f08910e7de03cd76bc9cdb6a9e1288720d", "alt": "Two graphs against time from 0 to 6 milliseconds. (a) The capacitor voltage rises, overshoots to about 6.75 volts and settles on a dashed level at 5 volts. (b) The resistor voltage jumps up from 0 to a peak dot near 2.1 volts at 0.4 milliseconds, swings below zero and dies away to 0."}</metadata>
+<!-- figure f4-05-step from figs/F4/f4-05-step.py, function step; fig:lpl-step -->
+<metadata id="m3-figure">{"name": "f4-05-step", "source": "figs/F4/f4-05-step.py", "function": "step", "labels": ["fig:lpl-step"], "sha256": "8b32ed211ff59d464615b36ee6ea42f08910e7de03cd76bc9cdb6a9e1288720d", "alt": "Two graphs against time from 0 to 6 milliseconds. (a) The capacitor voltage rises, overshoots to about 6.75 volts and settles on a dashed level at 5 volts. (b) The resistor voltage jumps up from 0 to a peak dot near 2.1 volts at 0.4 milliseconds, swings below zero and dies away to 0."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

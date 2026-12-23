@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.9pt" height="139.54pt" viewBox="0 0 377.9 139.54">
-<!-- figure f4-05-modes from figs/F4/f4-05-modes.py, function modes; no label -->
-<metadata id="m3-figure">{"name": "f4-05-modes", "source": "figs/F4/f4-05-modes.py", "function": "modes", "labels": [], "sha256": "b8d755fe41b9b63406ee58ced12d6884235f8432c22a639acf8e5a05db6ca778", "alt": "(a) A plane with the axes Re s and Im s, the real axis stretched, and numbered crosses: 1 on the real axis left of 0, 2 at 0, 3 on the real axis a little right of 0, and the pairs 4, 5 and 6 high above and below the axis, 4 to the left of the vertical axis, 5 on it and 6 to the right. (b) Six small graphs of the modes. 1 decays; 2 stays flat; 3 grows; 4 oscillates and decays; 5 oscillates with a constant size; 6 oscillates and grows."}</metadata>
+<!-- figure f4-05-modes from figs/F4/f4-05-modes.py, function modes; fig:lpl-modes -->
+<metadata id="m3-figure">{"name": "f4-05-modes", "source": "figs/F4/f4-05-modes.py", "function": "modes", "labels": ["fig:lpl-modes"], "sha256": "b8d755fe41b9b63406ee58ced12d6884235f8432c22a639acf8e5a05db6ca778", "alt": "(a) A plane with the axes Re s and Im s, the real axis stretched, and numbered crosses: 1 on the real axis left of 0, 2 at 0, 3 on the real axis a little right of 0, and the pairs 4, 5 and 6 high above and below the axis, 4 to the left of the vertical axis, 5 on it and 6 to the right. (b) Six small graphs of the modes. 1 decays; 2 stays flat; 3 grows; 4 oscillates and decays; 5 oscillates with a constant size; 6 oscillates and grows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

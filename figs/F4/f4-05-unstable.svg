@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.18pt" height="114.53pt" viewBox="0 0 374.18 114.53">
-<!-- figure f4-05-unstable from figs/F4/f4-05-unstable.py, function unstable; no label -->
-<metadata id="m3-figure">{"name": "f4-05-unstable", "source": "figs/F4/f4-05-unstable.py", "function": "unstable", "labels": [], "sha256": "941435aa52733f49f26b62c628b0acf38798ff2e7f6b437f75ad7fa57815b6f8", "alt": "(a) A sketch of a thin stick standing on a pivot with a ball on top, tilted a little from the vertical by the angle theta. (b) A plane with the axes Re s and Im s, two crosses on the real axis at minus 2 and plus 2, the left half shaded. (c) A graph of the tilt in milliradians against time from 0 to about 2.6 seconds: a coloured curve that stays near 1 for a second and then shoots up to a dot at 100."}</metadata>
+<!-- figure f4-05-unstable from figs/F4/f4-05-unstable.py, function unstable; fig:lpl-unstable -->
+<metadata id="m3-figure">{"name": "f4-05-unstable", "source": "figs/F4/f4-05-unstable.py", "function": "unstable", "labels": ["fig:lpl-unstable"], "sha256": "941435aa52733f49f26b62c628b0acf38798ff2e7f6b437f75ad7fa57815b6f8", "alt": "(a) A sketch of a thin stick standing on a pivot with a ball on top, tilted a little from the vertical by the angle theta. (b) A plane with the axes Re s and Im s, two crosses on the real axis at minus 2 and plus 2, the left half shaded. (c) A graph of the tilt in milliradians against time from 0 to about 2.6 seconds: a coloured curve that stays near 1 for a second and then shoots up to a dot at 100."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

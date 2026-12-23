@@ -4902,3 +4902,74 @@
   dim: M L^-1 T^-2
   unit: J/m^3
   home: B1/04-the-body-as-an-engine
+# F4 chapter 5, The Laplace transform
+- symbol: s
+  name: complex rate, the variable of the Laplace transform
+  dim: T^-1
+  unit: 1/s
+  home: F4/05-laplace
+- symbol: '\sigma'
+  name: real part of a complex rate or of a pole
+  dim: T^-1
+  unit: 1/s
+  home: F4/05-laplace
+- symbol: '\omega'
+  name: angular frequency
+  dim: T^-1
+  unit: rad/s
+  home: F4/05-laplace
+- symbol: a
+  name: decay rate of an exponential
+  dim: T^-1
+  unit: 1/s
+  home: F4/05-laplace
+- symbol: '\alpha'
+  name: decay rate of an RLC circuit
+  dim: T^-1
+  unit: 1/s
+  home: F4/05-laplace
+- symbol: 'p_k'
+  name: pole of a transform
+  dim: T^-1
+  unit: 1/s
+  home: F4/05-laplace
+- symbol: '\tau'
+  name: time constant
+  dim: T
+  unit: s
+  home: F4/05-laplace
+- symbol: R
+  name: resistance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: F4/05-laplace
+- symbol: L
+  name: self-inductance
+  dim: M L^2 T^-2 I^-2
+  unit: H
+  home: F4/05-laplace
+- symbol: C
+  name: capacitance
+  dim: M^-1 L^-2 T^4 I^2
+  unit: F
+  home: F4/05-laplace
+- symbol: v
+  name: voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F4/05-laplace
+- symbol: 'v_C'
+  name: voltage across a capacitor
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F4/05-laplace
+- symbol: 'V_0'
+  name: voltage of a step
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F4/05-laplace
+- symbol: 'v_0'
+  name: initial voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F4/05-laplace

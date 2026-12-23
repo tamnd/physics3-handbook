@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="254.48pt" height="128.31pt" viewBox="0 0 254.48 128.31">
-<!-- figure f4-05-initial from figs/F4/f4-05-initial.py, function initial; no label -->
-<metadata id="m3-figure">{"name": "f4-05-initial", "source": "figs/F4/f4-05-initial.py", "function": "initial", "labels": [], "sha256": "78ee026fd5913b9d119d30a1d7eeda54d3765c79052a0caa5c51828c6fd38353", "alt": "A graph of the capacitor voltage against time from 0 to 6 milliseconds. A solid curve starts at 5 volts with a flat start and swings down below zero, ringing and shrinking. A dashed curve starts at 0 with a steep rise to about 2 volts and rings the same way. A coloured curve, their sum, starts at 5 volts with the steep slope of the dashed one. All three ring at the same rate and fade out together."}</metadata>
+<!-- figure f4-05-initial from figs/F4/f4-05-initial.py, function initial; fig:lpl-initial -->
+<metadata id="m3-figure">{"name": "f4-05-initial", "source": "figs/F4/f4-05-initial.py", "function": "initial", "labels": ["fig:lpl-initial"], "sha256": "78ee026fd5913b9d119d30a1d7eeda54d3765c79052a0caa5c51828c6fd38353", "alt": "A graph of the capacitor voltage against time from 0 to 6 milliseconds. A solid curve starts at 5 volts with a flat start and swings down below zero, ringing and shrinking. A dashed curve starts at 0 with a steep rise to about 2 volts and rings the same way. A coloured curve, their sum, starts at 5 volts with the steep slope of the dashed one. All three ring at the same rate and fade out together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

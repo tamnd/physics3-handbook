@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="344.01pt" height="125.28pt" viewBox="0 0 344.01 125.28">
-<!-- figure f4-05-converge from figs/F4/f4-05-converge.py, function converge; no label -->
-<metadata id="m3-figure">{"name": "f4-05-converge", "source": "figs/F4/f4-05-converge.py", "function": "converge", "labels": [], "sha256": "30c9b2dd2008b7768988d7bff302c4e78e98a3a57ee701d669a7d4b3ca8d96e3", "alt": "(a) Three curves against time from 0 to 4, all starting at 1: a dashed one that grows past the top of the graph, a dotted flat line at 1, and a coloured one that decays towards 0 with the area under it shaded. (b) A plane with the axes Re s and Im s, a cross on the real axis at 1, and the half plane to the right of the vertical line through the cross shaded."}</metadata>
+<!-- figure f4-05-converge from figs/F4/f4-05-converge.py, function converge; fig:lpl-converge -->
+<metadata id="m3-figure">{"name": "f4-05-converge", "source": "figs/F4/f4-05-converge.py", "function": "converge", "labels": ["fig:lpl-converge"], "sha256": "30c9b2dd2008b7768988d7bff302c4e78e98a3a57ee701d669a7d4b3ca8d96e3", "alt": "(a) Three curves against time from 0 to 4, all starting at 1: a dashed one that grows past the top of the graph, a dotted flat line at 1, and a coloured one that decays towards 0 with the area under it shaded. (b) A plane with the axes Re s and Im s, a cross on the real axis at 1, and the half plane to the right of the vertical line through the cross shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

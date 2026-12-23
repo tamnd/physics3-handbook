@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="381.42pt" height="160.13pt" viewBox="0 0 381.42 160.13">
-<!-- figure f4-05-opening from figs/F4/f4-05-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "f4-05-opening", "source": "figs/F4/f4-05-opening.py", "function": "opening", "labels": [], "sha256": "041015c7d829c5ba596ad0b02e108725aca222113c730e53201afa849dcfe37e", "alt": "(a) A circuit diagram: a source, a switch marked t equals 0, a resistor R, a coil L and a capacitor C in one loop. (b) A graph of the capacitor voltage against time from 0 to 6 milliseconds. It rises from 0, passes the dashed level of 5 volts, peaks at a dot near 6.75 volts at about 1 millisecond, dips below 5 and rings with shrinking swings round 5 volts. (c) A plane with the axes Re s and Im s and two crosses, at minus 1 plus and minus 3 on the scale of thousands per second, left of the vertical axis."}</metadata>
+<!-- figure f4-05-opening from figs/F4/f4-05-opening.py, function opening; fig:lpl-opening -->
+<metadata id="m3-figure">{"name": "f4-05-opening", "source": "figs/F4/f4-05-opening.py", "function": "opening", "labels": ["fig:lpl-opening"], "sha256": "041015c7d829c5ba596ad0b02e108725aca222113c730e53201afa849dcfe37e", "alt": "(a) A circuit diagram: a source, a switch marked t equals 0, a resistor R, a coil L and a capacitor C in one loop. (b) A graph of the capacitor voltage against time from 0 to 6 milliseconds. It rises from 0, passes the dashed level of 5 volts, peaks at a dot near 6.75 volts at about 1 millisecond, dips below 5 and rings with shrinking swings round 5 volts. (c) A plane with the axes Re s and Im s and two crosses, at minus 1 plus and minus 3 on the scale of thousands per second, left of the vertical axis."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

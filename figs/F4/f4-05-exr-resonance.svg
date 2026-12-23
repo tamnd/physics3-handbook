@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250.62pt" height="126.2pt" viewBox="0 0 250.62 126.2">
-<!-- figure f4-05-exr-resonance from figs/F4/f4-05-exr-resonance.py, function exr_resonance; no label -->
-<metadata id="m3-figure">{"name": "f4-05-exr-resonance", "source": "figs/F4/f4-05-exr-resonance.py", "function": "exr_resonance", "labels": [], "sha256": "c782f83f70969f7b2d15a4dcbeb06a4e06b829ce0e4b787f46145c54b37ef345", "alt": "A graph of the displacement against time from 0 to 40. A coloured oscillation grows steadily inside two dashed straight lines that open from 0 to plus and minus 20. A dark oscillation swells to about 4.5 and shrinks again, in beats, and never grows past that."}</metadata>
+<!-- figure f4-05-exr-resonance from figs/F4/f4-05-exr-resonance.py, function exr_resonance; fig:lpl-exr-resonance -->
+<metadata id="m3-figure">{"name": "f4-05-exr-resonance", "source": "figs/F4/f4-05-exr-resonance.py", "function": "exr_resonance", "labels": ["fig:lpl-exr-resonance"], "sha256": "c782f83f70969f7b2d15a4dcbeb06a4e06b829ce0e4b787f46145c54b37ef345", "alt": "A graph of the displacement against time from 0 to 40. A coloured oscillation grows steadily inside two dashed straight lines that open from 0 to plus and minus 20. A dark oscillation swells to about 4.5 and shrinks again, in beats, and never grows past that."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

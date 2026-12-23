@@ -36,7 +36,7 @@ ALT = ("(a) A plane with the axes Re s and Im s and three pairs of crosses, mirr
 @figure("f4-05-predict", size=(FULL, 2.0), panels=2, ratios=(0.8, 1.4), share=False, alt=ALT)
 def predict(a, b):
     a.view(-4.0, 2.3, -4.4, 4.6)
-    splane(a, -3.8, 0.8, -3.6, 3.6, xticks=[-3, -2, -1], yticks=[-3, -1, 1, 3], xticklabels=["", "-2", ""], zero="",
+    splane(a, -3.8, 0.8, -3.6, 3.6, xticks=[-3, -2, -1], yticks=[-2, 2], xticklabels=["", "-2", ""], zero="",
            yside="right")
     for name, (s, w) in PAIRS.items():
         for y in (w, -w):
