@@ -244,13 +244,13 @@ def _line(x, y):
 
 
 MT_A, MT_B, MT_UB, MT_S = _line(MI_TF, MI_V)
-_td, _vd = MI_TF.copy(), MI_V.copy()
+MT_TD, MT_VD = MI_TF.copy(), MI_V.copy()
 for _e in MI_DAYS:
     _ix = np.array([d == _e for d in MI_DATE])
-    _td[_ix] -= MI_TF[_ix].mean()
-    _vd[_ix] -= MI_V[_ix].mean()
-MT_BW = float((_td * _vd).sum() / (_td ** 2).sum())
-MT_UBW = float(math.sqrt(((_vd - MT_BW * _td) ** 2).sum() / (MI_N - len(MI_DAYS) - 1)) / math.sqrt((_td ** 2).sum()))
+    MT_TD[_ix] -= MI_TF[_ix].mean()
+    MT_VD[_ix] -= MI_V[_ix].mean()
+MT_BW = float((MT_TD * MT_VD).sum() / (MT_TD ** 2).sum())
+MT_UBW = float(math.sqrt(((MT_VD - MT_BW * MT_TD) ** 2).sum() / (MI_N - len(MI_DAYS) - 1)) / math.sqrt((MT_TD ** 2).sum()))
 
 # the Rydberg constant from 1998 to 2022 (exr:sys-rydberg), in 1e-6 /m from the value of 2022
 RY_YEARS = (1998, 2002, 2006, 2010, 2014, 2018, 2022)
