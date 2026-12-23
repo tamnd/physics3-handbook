@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/05-heat-transfer/exercises.md
-source_hash: "5bcb00bb"
+source_hash: "931f6b4b"
 translator: agent
 reviewed_by: ""
 ---
@@ -76,4 +76,56 @@ Nhiệt độ của hai lon nước giống nhau theo thời gian, một lon tro
 
 ::: exercise exr:htr-can {level=2 kind=data}
 Hai lon giống nhau, mỗi lon có \qty{0.33}{kg} nước và bề mặt \qty{0.030}{m^2}, nguội đi từ \qty{60}{°C} (@fig:htr-exr-can). (a) Đọc trên hình xem mỗi lon mất bao lâu để phần vượt so với phòng giảm còn một nửa. (b) Tìm hai hằng số thời gian. (c) Tìm $h$ trong không khí lặng và khi có quạt. (d) Mỗi lon mất bao lâu để nguội từ \qty{60}{°C} xuống \qty{25}{°C}?
+:::
+
+## Bức xạ
+
+::: figure fig:htr-exr-frost {fig=t1-05-exr-frost width=0.8}
+Hai chiếc xe trong một đêm quang mây và lặng gió, một chiếc ngoài trời và một chiếc dưới mái che. Không khí ở \qty{3}{°C}. Các mũi tên là bức xạ rời nóc mỗi xe và bức xạ chiếu xuống nóc xe. Dùng cho @exr:htr-frost.
+:::
+
+::: exercise exr:htr-frost {level=2 kind=computation}
+Buổi sáng, chiếc xe ngoài trời có sương muối trên nóc, còn chiếc kia thì không (@fig:htr-exr-frost). Vậy mà không khí chưa lúc nào xuống dưới \qty{3}{°C}. Bầu trời quang gửi xuống lượng bức xạ bằng của một vật đen ở \qty{-18}{°C}, đây là giá trị mô hình. Nóc xe có $\varepsilon = 0{,}90$ và được cách nhiệt ở phía dưới. (a) Tìm mật độ dòng nhiệt tổng cộng mà nóc xe bức xạ khi nó ở \qty{3}{°C}. (b) Không khí sưởi ấm nóc xe với $h = \qty{5}{W/(m^2 K)}$. Chứng tỏ rằng hai dòng nhiệt cân bằng ở gần \qty{-6}{°C}. (c) Vì sao dưới mái che không có sương muối? (d) Vì sao đêm có gió thì không có?
+:::
+
+::: exercise exr:htr-ir-pan {level=2 kind=data}
+Trong căn bếp ở \qty{21}{°C}, một người nấu ăn đo bốn thứ bằng nhiệt kế hồng ngoại đặt ở 0,95. Nước trong nồi thép cho \qty{88}{°C}, mặt ngoài sáng bóng của nồi \qty{33}{°C}, chiếc thìa gỗ trong nước \qty{84}{°C}, và một viên đá \qty{-3}{°C}. (a) Số đọc nào sai, và vì sao? (b) Giả sử thép nóng bằng nước. Tìm hệ số phát xạ của nó, bằng phép cân bằng của @lab:htr-cup-cooling. (c) Người nấu ăn chỉnh máy về hệ số phát xạ này rồi đo lại cái nồi. Bây giờ máy chỉ bao nhiêu? (d) Vì sao đo một mẩu băng giấy thì tốt hơn chỉnh máy?
+:::
+
+::: exercise exr:htr-shield {level=3 kind=derivation}
+Hai vách lớn song song đối diện nhau trong chân không. Chúng ở $T_1$ và $T_2$, và cùng có hệ số phát xạ $\varepsilon$, nên mỗi vách phản xạ phần $1 - \varepsilon$ của bức xạ chiếu vào nó. (a) Gọi $J_1$ và $J_2$ là toàn bộ bức xạ rời khỏi mỗi mét vuông của vách thứ nhất và vách thứ hai, gồm cả phần phát ra và phần phản xạ. Viết một phương trình cho mỗi đại lượng. (b) Chứng tỏ rằng mật độ dòng nhiệt tổng cộng là
+$$ q = \frac{\sigma\,(T_1^4 - T_2^4)}{2/\varepsilon - 1} . $$
+(c) Treo một tấm mỏng cùng kim loại vào giữa hai vách, không chạm vách nào. Dòng nhiệt giảm mấy lần? (d) Tàu vũ trụ được bọc trong hai mươi tấm như thế. Chúng được lợi gì?
+:::
+
+## Phương trình truyền nhiệt
+
+::: figure fig:htr-exr-rod {fig=t1-05-exr-rod width=0.8}
+Nhiệt độ dọc theo một thanh nhôm ở một thời điểm, ít lâu sau khi phần giữa của nó bị làm nóng. Đường đứt nét tiếp xúc với đường cong tại B. Dùng cho @exr:htr-rod.
+:::
+
+::: exercise exr:htr-rod {level=1 kind=data}
+@fig:htr-exr-rod cho nhiệt độ dọc theo một thanh nhôm bọc cách nhiệt, với $k = \qty{237}{W/(m.K)}$. (a) Với mỗi chỗ A, B và C, hãy cho biết ở thời điểm này nó đang ấm lên, nguội đi hay không đổi. (b) Trong ba chỗ, mật độ dòng nhiệt lớn nhất ở đâu? Đọc độ dốc của đường đứt nét rồi tính mật độ đó. (c) Phác đường cong ở thời điểm muộn hơn một chút, và sau một thời gian dài.
+:::
+
+::: exercise exr:htr-pipe {level=1 kind=context}
+Ở một xứ lạnh, nhiệt độ mặt đất trong năm có trung bình \qty{5}{°C} và dao động với biên độ \qty{15}{K}. Lấy đất khô với $\ell = \qty{1.9}{m}$ cho chu kì một năm. (a) Nhiệt độ thấp nhất ở mặt đất là bao nhiêu? (b) Ống nước phải nằm sâu bao nhiêu để không bao giờ đóng băng? (c) Bao lâu sau ngày lạnh nhất ở mặt đất thì ống nước gặp nguy hiểm nhất?
+:::
+
+::: exercise exr:htr-well {level=2 kind=estimation}
+(a) Từ @eq:htr-ground, chứng tỏ rằng ở độ sâu $\pi\ell$, đất ấm nhất khi mặt đất lạnh nhất. (b) Ước lượng độ sâu này trong đất khô cho chu kì một năm và một ngày. (c) Ở đó còn lại bao nhiêu phần biên độ của mặt đất? (d) Đất ẩm, và $D$ của nó lớn gấp đôi. Giếng phải sâu bao nhiêu để nước ấm nhất vào giữa mùa đông?
+:::
+
+## Bài thực hành
+
+::: exercise exr:htr-lab-scale {level=2 kind=data}
+Trong lần chạy của @lab:htr-cup-cooling, sau \qty{90}{min} cốc để hở nhẹ đi \qty{8}{g}, trên chiếc cân chỉ hiện số gam nguyên. Ở các nhiệt độ này, muốn làm bay hơi \qty{1}{kg} nước thì cần \qty{2.36}{MJ}. (a) Hơi nước mang đi bao nhiêu nhiệt? (b) Dùng bảng để tìm toàn bộ nhiệt mà cốc để hở đã mất, với $C = \qty{1270}{J/K}$. (c) Bao nhiêu phần của nó là do bay hơi? Cho biết độ bất định do bước của cân. (d) Kết quả này có khớp với các phần trên @fig:htr-lab-share không?
+:::
+
+::: figure fig:htr-exr-oil {fig=t1-05-exr-oil width=0.85}
+Ba cốc nước giống nhau nguội đi từ \qty{70}{°C} trong căn phòng ở \qty{21}{°C}: một cốc để hở, một cốc có nắp, và một cốc có màng dầu ăn mỏng trên mặt nước. Số đọc mô phỏng, dùng cho @exr:htr-oil.
+:::
+
+::: exercise exr:htr-oil {level=2 kind=context}
+Hai người bạn tranh cãi về chiếc nắp của @lab:htr-cup-cooling. Một người nói nó như tấm chăn, giữ không khí ấm lại bên trong. Người kia nói nó chặn hơi nước. Họ nhỏ vài giọt dầu ăn lên cốc thứ ba (@fig:htr-exr-oil). (a) Mỗi cốc mất bao lâu để nguội từ \qty{70}{°C} xuống \qty{50}{°C}? (b) Ai đúng? (c) Dùng các khoảng thời gian ấy để ước lượng phần bay hơi trong nhiệt mất đi của cốc để hở trên khoảng nhiệt độ này. (d) Bát canh nóng có váng mỡ vẫn làm bỏng lưỡi rất lâu sau khi bát canh trong đã nguội. Vì sao?
 :::

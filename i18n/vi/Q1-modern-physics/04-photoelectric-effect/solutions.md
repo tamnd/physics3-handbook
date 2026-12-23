@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/04-photoelectric-effect/solutions.md
-source_hash: "114ca3e6"
+source_hash: "2af32ea9"
 translator: agent
 reviewed_by: ""
 ---
@@ -11,13 +11,13 @@ reviewed_by: ""
 ::: answer chk:pho-observations
 1. $K_\mathrm{max} = eV_0 = \qty{1.5}{eV}$, tức là $1{,}5 \times \const{e} \times \qty{1}{V} = \qty{2.40e-19}{J}$.
 2. Dòng bão hoà giảm còn một phần ba, vì số electron rời đi mỗi giây chỉ còn một phần ba. Hiệu điện thế hãm giữ nguyên.
-3. Gần $-V_0$ dòng điện giảm về không một cách trơn, với hệ số góc cũng bằng không tại $-V_0$ (@eq:pho-retarding), nên một nhiễu nhỏ che mất chỗ nó kết thúc. Dòng bão hoà là một giá trị lớn và bằng phẳng, dễ đọc.
+3. Gần $-V_0$ dòng điện giảm về không một cách trơn, với hệ số góc cũng bằng không tại $-V_0$ (@eq:pho-retarding). Vì vậy một nhiễu nhỏ che mất chỗ nó kết thúc. Dòng bão hoà là một giá trị lớn và bằng phẳng, dễ đọc.
 :::
 
 ::: answer chk:pho-waves-fail
 1. Cường độ tăng gấp đôi làm độ trễ giảm một nửa. Công thoát tăng gấp đôi làm độ trễ tăng gấp đôi.
 2. $\bar{K}$ tăng như $1/\omega^2$, tức là như $\lambda^2$. Bước sóng giảm một nửa cho một phần tư năng lượng trung bình.
-3. Sự kích hoạt giải thích kết quả 2: nếu năng lượng đến từ nguyên tử, nó không phụ thuộc vào cường độ. Nó cũng cho phép kết quả 5, vì ánh sáng không cần cung cấp năng lượng. Kết quả 1 suy ra từ mọi lí thuyết trong đó nhiều ánh sáng hơn giải phóng nhiều electron hơn. Nó không giải thích các kết quả 3 và 4: vì sao năng lượng tăng theo một đường thẳng với tần số, với cùng một hệ số góc cho mọi kim loại, và vì sao mỗi kim loại có một ngưỡng tại đó đường thẳng đó bằng không.
+3. Sự kích hoạt giải thích kết quả 2: nếu năng lượng đến từ nguyên tử, nó không phụ thuộc vào cường độ. Nó cũng cho phép kết quả 5, vì ánh sáng không cần cung cấp năng lượng. Kết quả 1 suy ra từ mọi lí thuyết trong đó nhiều ánh sáng hơn giải phóng nhiều electron hơn. Nó không giải thích các kết quả 3 và 4. Nó không cho biết vì sao năng lượng tăng theo một đường thẳng với tần số, với cùng một hệ số góc cho mọi kim loại. Nó cũng không cho biết vì sao mỗi kim loại có một ngưỡng tại đó đường thẳng đó bằng không.
 :::
 
 ::: answer chk:pho-einstein-equation
@@ -28,8 +28,8 @@ reviewed_by: ""
 
 ::: answer chk:pho-millikan
 1. Photon có $hc/\lambda = \qty{1239.84}{eV.nm}/\qty{365.0}{nm} = \qty{3.397}{eV}$. Theo @eq:pho-millikan-line, $P_\mathrm{s} = (h\nu - \phi_\mathrm{C})/e = \qty{3.397}{V} - \qty{4.65}{V} = \qty{-1.253}{V}$. Cực phát phải âm hơn $\qty{1.253}{V}$ thì mới có dòng điện, mặc dù $h\nu - \phi_\mathrm{E} = \qty{1.10}{eV}$.
-2. Có. Hệ số góc theo $\mathrm{mV/Hz}$ bằng hệ số góc theo $\mathrm{V}/(10^{14}\ \mathrm{Hz})$ nhân với $10^{3}/10^{14}$, và cùng một hệ số góc vật lí cho cùng một giá trị $h$ khi các đơn vị được viết đầy đủ.
-3. Ở đây $\partial\nu_0/\partial a = -1/b$ và $\partial\nu_0/\partial b = (a + V_\mathrm{c})/b^2$ đều âm, nên tích của chúng dương, và hiệp phương sai âm: số hạng cuối cùng âm. Một đường thẳng dốc hơn gặp trục $P$ thấp hơn, và hai thay đổi này dịch điểm cắt theo hai hướng ngược nhau, nên chúng triệt tiêu nhau một phần.
+2. Có. Hệ số góc theo $\mathrm{mV/Hz}$ bằng hệ số góc theo $\mathrm{V}/(10^{14}\ \mathrm{Hz})$ nhân với $10^{3}/10^{14}$. Cùng một hệ số góc vật lí cho cùng một giá trị $h$ khi các đơn vị được viết đầy đủ.
+3. Ở đây $\partial\nu_0/\partial a = -1/b$ và $\partial\nu_0/\partial b = (a + V_\mathrm{c})/b^2$ đều âm, nên tích của chúng dương, và hiệp phương sai âm: số hạng cuối cùng âm. Một đường thẳng dốc hơn gặp trục $P$ thấp hơn. Hai thay đổi này dịch điểm cắt theo hai hướng ngược nhau, nên chúng triệt tiêu nhau một phần.
 :::
 
 ::: answer chk:pho-photons
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:pho-applications
 1. $\lambda_\mathrm{g} = \qty{1239.84}{eV.nm}/\qty{0.67}{eV} = \qty{1851}{nm}$. Có: một photon $\qty{630}{nm}$ có $\qty{1.97}{eV}$, lớn hơn vùng cấm.
-2. Có ít photon hơn ở trên một vùng cấm lớn hơn. Các photon nằm giữa vùng cấm cũ và vùng cấm mới đi xuyên qua, và sự mất mát này lớn hơn phần được thêm với mỗi photon khi vùng cấm ở trên giá trị tốt nhất.
+2. Có ít photon hơn ở trên một vùng cấm lớn hơn. Các photon nằm giữa vùng cấm cũ và vùng cấm mới đi xuyên qua. Sự mất mát này lớn hơn phần được thêm với mỗi photon khi vùng cấm ở trên giá trị tốt nhất.
 3. $\sqrt{400} = 20$, tức là 5 phần trăm.
 :::
 
@@ -91,7 +91,7 @@ Hệ số góc là $\qty{4.197e-15}{V.s}$, $h = \qty{6.724e-34}{J.s}$ và $\phi 
 :::
 
 ::: solution exr:pho-two-points
-Các tần số là $\nu = c/\lambda$: $\qty{8.2135e14}{Hz}$ và $\qty{6.8791e14}{Hz}$, với hiệu $\qty{1.3344e14}{Hz}$. Hệ số góc là $(\qty{1.10}{V} - \qty{0.54}{V})/\qty{1.3344e14}{Hz} = \qty{4.197e-15}{V.s}$, và $h = e \times \text{hệ số góc} = \qty{6.724e-34}{J.s}$, lớn hơn $\const{h}$ 1,5 phần trăm. Theo @eq:pho-line, $\phi = h\nu - eV_0$, bằng $\qty{3.447}{eV} - \qty{1.10}{eV} = \qty{2.35}{eV}$ tại điểm thứ nhất. Mỗi $V_0$ được làm tròn tới $\qty{0.01}{V}$, nên mỗi giá trị có thể sai tới $\qty{0.005}{V}$, và hiệu $\qty{0.56}{V}$ có thể sai tới $\qty{0.01}{V}$, tức là 1,8 phần trăm. Hai điểm gần nhau cho một hệ số góc kém; Mục 4 dùng nhiều điểm trên một khoảng tần số rộng.
+Các tần số là $\nu = c/\lambda$: $\qty{8.2135e14}{Hz}$ và $\qty{6.8791e14}{Hz}$, với hiệu $\qty{1.3344e14}{Hz}$. Hệ số góc là $(\qty{1.10}{V} - \qty{0.54}{V})/\qty{1.3344e14}{Hz} = \qty{4.197e-15}{V.s}$, và $h = e \times \text{hệ số góc} = \qty{6.724e-34}{J.s}$, lớn hơn $\const{h}$ 1,5 phần trăm. Theo @eq:pho-line, $\phi = h\nu - eV_0$, bằng $\qty{3.447}{eV} - \qty{1.10}{eV} = \qty{2.35}{eV}$ tại điểm thứ nhất. Mỗi $V_0$ được làm tròn tới $\qty{0.01}{V}$, nên mỗi giá trị có thể sai tới $\qty{0.005}{V}$. Hiệu $\qty{0.56}{V}$ có thể sai tới $\qty{0.01}{V}$, tức là 1,8 phần trăm. Hai điểm gần nhau cho hệ số góc kém, nên Mục 4 dùng nhiều điểm trên một khoảng tần số rộng.
 :::
 
 ::: answer exr:pho-entropy-count
@@ -99,7 +99,7 @@ Khoảng 2520 lượng tử; entropy thay đổi một lượng $\qty{-2.41e-20}
 :::
 
 ::: solution exr:pho-entropy-count
-Một photon $\qty{500}{nm}$ có $h\nu = \qty{2.480}{eV} = \qty{3.973e-19}{J}$, nên $E/(h\nu) = \qty{1e-15}{J}/\qty{3.973e-19}{J} = 2517$, khoảng 2520. Với một nửa thể tích, @eq:pho-entropy cho $S - S_0 = 2517\,k_\mathrm{B}\ln\frac{1}{2} = \qty{-2.41e-20}{J/K}$. Với khí, mỗi phân tử ở trong phần $\mathcal{V}$ với xác suất $\mathcal{V}/\mathcal{V}_0$, và các phân tử chuyển động độc lập, nên xác suất để cả $n$ phân tử ở đó là tích của $n$ thừa số như vậy, $(\mathcal{V}/\mathcal{V}_0)^n$.
+Một photon $\qty{500}{nm}$ có $h\nu = \qty{2.480}{eV} = \qty{3.973e-19}{J}$, nên $E/(h\nu) = \qty{1e-15}{J}/\qty{3.973e-19}{J} = 2517$, khoảng 2520. Với một nửa thể tích, @eq:pho-entropy cho $S - S_0 = 2517\,k_\mathrm{B}\ln\frac{1}{2} = \qty{-2.41e-20}{J/K}$. Với khí, mỗi phân tử ở trong phần $\mathcal{V}$ với xác suất $\mathcal{V}/\mathcal{V}_0$. Các phân tử chuyển động độc lập, nên xác suất để cả $n$ phân tử ở đó là tích của $n$ thừa số như vậy, $(\mathcal{V}/\mathcal{V}_0)^n$.
 :::
 
 ::: answer exr:pho-two-photon
@@ -111,7 +111,7 @@ Tính năng lượng của hai photon $\qty{800}{nm}$. Sau đó hỏi khả năn
 :::
 
 ::: solution exr:pho-two-photon
-Một photon $\qty{800}{nm}$ có $h\nu = \qty{1239.84}{eV.nm}/\qty{800}{nm} = \qty{1.55}{eV}$, nhỏ hơn $\phi$. Trong một xung mạnh, các photon dày đặc tới mức một electron có thể nhận hai photon, trong thời gian ngắn mà nó còn giữ năng lượng của photon thứ nhất. Hai photon cho $2h\nu = \qty{3.10}{eV}$, và electron có thể rời đi với năng lượng tới $2h\nu - \phi = \qty{0.80}{eV}$. Điều kiện của @law:pho-einstein rằng mỗi electron nhận một photon không còn đúng. Khả năng nhận photon thứ nhất tỉ lệ với cường độ, và khả năng nhận photon thứ hai trong thời gian ngắn sau đó lại tỉ lệ với cường độ, nên dòng điện tăng như $I^2$: cường độ gấp đôi, dòng điện gấp bốn.
+Một photon $\qty{800}{nm}$ có $h\nu = \qty{1239.84}{eV.nm}/\qty{800}{nm} = \qty{1.55}{eV}$, nhỏ hơn $\phi$. Trong một xung mạnh, các photon dày đặc tới mức một electron có thể nhận hai photon. Nó nhận chúng trong thời gian ngắn mà nó còn giữ năng lượng của photon thứ nhất. Hai photon cho $2h\nu = \qty{3.10}{eV}$, và electron có thể rời đi với năng lượng tới $2h\nu - \phi = \qty{0.80}{eV}$. Điều kiện của @law:pho-einstein rằng mỗi electron nhận một photon không còn đúng. Khả năng nhận photon thứ nhất tỉ lệ với cường độ. Khả năng nhận photon thứ hai trong thời gian ngắn sau đó lại tỉ lệ với cường độ. Vậy dòng điện tăng như $I^2$: cường độ gấp đôi, dòng điện gấp bốn.
 :::
 
 ::: answer exr:pho-table-two
@@ -139,7 +139,7 @@ Với $\ln(1 - \varepsilon) = -\varepsilon - \varepsilon^2/2 - \varepsilon^3/3 -
 $$
 x\ln x = (1 - \varepsilon)\left(-\varepsilon - \frac{\varepsilon^2}{2} - \frac{\varepsilon^3}{3} - \frac{\varepsilon^4}{4}\right) = -\varepsilon + \frac{\varepsilon^2}{2} + \frac{\varepsilon^3}{6} + \frac{\varepsilon^4}{12} + \dots,
 $$
-và $1 - x = \varepsilon$, nên $I/I_\mathrm{s} = \varepsilon^2/2 + \varepsilon^3/6 + \varepsilon^4/12 + \dots$. Tại $\varepsilon = 0{,}1$ ba số hạng cho $0{,}005175$, và giá trị chính xác là $0{,}0051755$. Tại $\varepsilon = 0{,}3$ chúng cho $0{,}050175$ so với $0{,}050328$; riêng số hạng đầu, $0{,}045$, thấp 11 phần trăm. Gần điểm dòng điện ngừng, $\sqrt{I/I_\mathrm{s}} = (\varepsilon/\sqrt{2})(1 + \varepsilon/6 + \dots)$, đây là một đường thẳng theo $\varepsilon$ và do đó theo điện thế, với một độ cong nhỏ tăng theo $\varepsilon$.
+và $1 - x = \varepsilon$, nên $I/I_\mathrm{s} = \varepsilon^2/2 + \varepsilon^3/6 + \varepsilon^4/12 + \dots$. Tại $\varepsilon = 0{,}1$ ba số hạng cho $0{,}005175$, và giá trị chính xác là $0{,}0051755$. Tại $\varepsilon = 0{,}3$ chúng cho $0{,}050175$ so với $0{,}050328$; riêng số hạng đầu, $0{,}045$, thấp 11 phần trăm. Gần điểm dòng điện ngừng, $\sqrt{I/I_\mathrm{s}} = (\varepsilon/\sqrt{2})(1 + \varepsilon/6 + \dots)$. Đây là một đường thẳng theo $\varepsilon$ và do đó theo điện thế, với một độ cong nhỏ tăng theo $\varepsilon$.
 :::
 
 ::: answer exr:pho-drop-line
@@ -147,7 +147,7 @@ $b = (4{,}152 \pm 0{,}029) \times 10^{-15}\ \mathrm{V/Hz}$ và $h = \qty{6.653e-
 :::
 
 ::: solution exr:pho-drop-line
-@eq:pho-lsq với năm điểm 5461, 4339, 3650, 3126 và 2535 cho $b = 4{,}152 \times 10^{-15}\ \mathrm{V/Hz}$, $a = \qty{-4.314}{V}$, $s = \qty{0.014}{V}$ và $\sigma_b = 0{,}029 \times 10^{-15}\ \mathrm{V/Hz}$. Khi đó $h = eb = \qty{6.653e-34}{J.s}$, cao hơn giá trị chính xác 0,40 phần trăm. Hệ số góc dịch từ 4,171 tới 4,152, một lượng $0{,}019 \times 10^{-15}$, bằng một phần ba sai số chuẩn của phép khớp với sáu vạch. Sai số chuẩn nhỏ hơn vì điểm bị bỏ đi có phần dư lớn nhất, nên $s$ giảm từ 0,028 xuống $\qty{0.014}{V}$. Bỏ đi một điểm vì phần dư của nó lớn làm cho độ bất định trông nhỏ hơn thực tế; chỉ có thể bỏ một điểm vì một lí do tìm thấy trong chính phép đo.
+@eq:pho-lsq với năm điểm 5461, 4339, 3650, 3126 và 2535 cho $b = 4{,}152 \times 10^{-15}\ \mathrm{V/Hz}$, $a = \qty{-4.314}{V}$, $s = \qty{0.014}{V}$ và $\sigma_b = 0{,}029 \times 10^{-15}\ \mathrm{V/Hz}$. Khi đó $h = eb = \qty{6.653e-34}{J.s}$, cao hơn giá trị chính xác 0,40 phần trăm. Hệ số góc dịch từ 4,171 tới 4,152, một lượng $0{,}019 \times 10^{-15}$, bằng một phần ba sai số chuẩn của phép khớp với sáu vạch. Sai số chuẩn nhỏ hơn vì điểm bị bỏ đi có phần dư lớn nhất, nên $s$ giảm từ 0,028 xuống $\qty{0.014}{V}$. Bỏ đi một điểm vì phần dư của nó lớn làm cho độ bất định trông nhỏ hơn thực tế. Chỉ có thể bỏ một điểm vì một lí do tìm thấy trong chính phép đo.
 :::
 
 ::: answer exr:pho-radio
@@ -155,7 +155,7 @@ $\qty{6.63e-26}{J}$, tức là $\qty{4.14e-7}{eV}$, và $1{,}51 \times 10^{30}$ 
 :::
 
 ::: solution exr:pho-radio
-$h\nu = \const{h} \times \qty{1e8}{Hz} = \qty{6.63e-26}{J}$, tức là $\qty{4.14e-7}{eV}$. Theo @eq:pho-flux, $\dot{N} = \qty{1e5}{W}/\qty{6.63e-26}{J} = 1{,}51 \times 10^{30}$ mỗi giây. Các photon nhiều tới mức tín hiệu là một sóng trơn, và mỗi photon nhỏ hơn rất nhiều so với năng lượng của nhiễu nhiệt của máy thu, $k_\mathrm{B}T = \qty{0.026}{eV}$ ở nhiệt độ phòng.
+$h\nu = \const{h} \times \qty{1e8}{Hz} = \qty{6.63e-26}{J}$, tức là $\qty{4.14e-7}{eV}$. Theo @eq:pho-flux, $\dot{N} = \qty{1e5}{W}/\qty{6.63e-26}{J} = 1{,}51 \times 10^{30}$ mỗi giây. Các photon nhiều tới mức tín hiệu là một sóng trơn. Mỗi photon nhỏ hơn rất nhiều so với năng lượng của nhiễu nhiệt của máy thu, $k_\mathrm{B}T = \qty{0.026}{eV}$ ở nhiệt độ phòng.
 :::
 
 ::: answer exr:pho-sail
@@ -183,7 +183,7 @@ Trong thời gian $t$ ống đếm trung bình $(s + b)t$ số đếm, với đ�
 :::
 
 ::: solution exr:pho-faint-star
-Một photon $\qty{500}{nm}$ có $\qty{3.973e-19}{J}$, nên $\qty{1e-16}{W}$ mang tới 251,7 photon mỗi giây, và ống đếm được $s = 0{,}25 \times 251{,}7 = 62{,}9$ photon trong số đó. Với tốc độ đếm tối $b = 100$ mỗi giây, tổng số đếm trong thời gian $t$ có độ phân tán $\sqrt{(s + b)t}$, và tốc độ đếm của ngôi sao có sai số tương đối $\sqrt{(s + b)t}/(st)$. Với 1 phần trăm, $t = (s + b)/(10^{-4}s^2) = 162{,}9/(10^{-4} \times 62{,}9^2) = \qty{411}{s}$. Với $b = 0$, $t = 1/(10^{-4}s) = \qty{159}{s}$. Các số đếm tối làm phép đo dài gấp 2,6 lần, mặc dù tốc độ đếm tối đã biết.
+Một photon $\qty{500}{nm}$ có $\qty{3.973e-19}{J}$, nên $\qty{1e-16}{W}$ mang tới 251,7 photon mỗi giây, và ống đếm được $s = 0{,}25 \times 251{,}7 = 62{,}9$ photon trong số đó. Với tốc độ đếm tối $b = 100$ mỗi giây, tổng số đếm trong thời gian $t$ có độ phân tán $\sqrt{(s + b)t}$. Tốc độ đếm của ngôi sao có sai số tương đối $\sqrt{(s + b)t}/(st)$. Với 1 phần trăm, $t = (s + b)/(10^{-4}s^2) = 162{,}9/(10^{-4} \times 62{,}9^2) = \qty{411}{s}$. Với $b = 0$, $t = 1/(10^{-4}s) = \qty{159}{s}$. Các số đếm tối làm phép đo dài gấp 2,6 lần, mặc dù tốc độ đếm tối đã biết.
 :::
 
 ::: answer exr:pho-other-gaps
@@ -211,7 +211,7 @@ Với $n = 1$, giải $1 - e^{-a} = P_1$ để tìm $a$. Với $n = 6$, tính @e
 :::
 
 ::: solution exr:pho-seeing-width
-Với $n = 1$, $P_1 = 1 - e^{-a}$, nên $a = -\ln(1 - P_1)$: $a = 0{,}223$, $0{,}916$ và $1{,}609$. Tỉ số của các giá trị tại 0,8 và 0,2 là $1{,}609/0{,}223 = 7{,}21$. Với $n = 6$, thử các giá trị cho $a = 3{,}90$, $6{,}29$ và $7{,}91$, và tỉ số $7{,}91/3{,}90 = 2{,}03$. Mắt hấp thụ tỉ lệ $f$ của $N$ photon tại giác mạc, nên $a = fN$ và $\log a = \log f + \log N$. Trên một trục lôgarit của $N$, một thay đổi của $f$ dịch đường cong mà không thay đổi hình dạng của nó, và tỉ số của hai giá trị của $N$ tại hai mức của $P$ giống như với $a$. Tỉ số đo được cho $n$ mà không cần biết $f$.
+Với $n = 1$, $P_1 = 1 - e^{-a}$, nên $a = -\ln(1 - P_1)$: $a = 0{,}223$, $0{,}916$ và $1{,}609$. Tỉ số của các giá trị tại 0,8 và 0,2 là $1{,}609/0{,}223 = 7{,}21$. Với $n = 6$, thử các giá trị cho $a = 3{,}90$, $6{,}29$ và $7{,}91$, và tỉ số $7{,}91/3{,}90 = 2{,}03$. Mắt hấp thụ tỉ lệ $f$ của $N$ photon tại giác mạc, nên $a = fN$ và $\log a = \log f + \log N$. Trên một trục lôgarit của $N$, một thay đổi của $f$ dịch đường cong mà không thay đổi hình dạng của nó. Vì vậy tỉ số của hai giá trị của $N$ tại hai mức của $P$ giống như với $a$. Tỉ số đo được cho $n$ mà không cần biết $f$.
 :::
 
 ::: answer exr:pho-led-two

@@ -35,7 +35,7 @@ Muốn thành lỗ đen, Mặt Trời phải co lại thành một quả cầu r
 $R_\mathrm{S}$ tăng tỉ lệ với khối lượng. @fig:die-rs-mass vẽ nó cho Trái Đất, Mặt Trời và lỗ đen ở tâm thiên hà của chúng ta, cạnh kích thước thật của từng vật.
 
 ::: figure fig:die-rs-mass {fig=a1-09-rs-mass width=0.8 interactive=die-schwarzschild}
-Bán kính Schwarzschild theo khối lượng, trên thang logarit: một đường thẳng, $R_\mathrm{S} = 2GM/c^2$. Các chấm đặc trên đường đánh dấu Trái Đất, Mặt Trời, Sgr A* [@gravity2022] và M87* [@eht2019]. Các chấm rỗng là bán kính thật. Trái Đất và Mặt Trời lớn hơn nhiều so với bán kính Schwarzschild của chúng; một sao neutron $1.4\,M_\odot$ bán kính $\qty{12}{km}$ chỉ lớn hơn chừng ba lần [@riley2019; @miller2019]. Trong bản chuyển động, một thanh trượt đặt khối lượng, và chân trời co lại cho tới khi nằm gọn trong vật.
+Bán kính Schwarzschild theo khối lượng, trên thang logarit: một đường thẳng, $R_\mathrm{S} = 2GM/c^2$. Các chấm đặc trên đường đánh dấu Trái Đất, Mặt Trời, Sgr A* [@gravity2022] và M87* [@eht2019]. Các chấm rỗng là bán kính thật. Trái Đất và Mặt Trời lớn hơn nhiều so với bán kính Schwarzschild của chúng; một sao neutron $1.4\,M_\odot$ bán kính $\qty{12}{km}$ chỉ lớn hơn chừng ba lần [@riley2019; @miller2019]. Trong bản động, một thanh trượt đặt khối lượng, và chân trời co lại cho tới khi nằm gọn trong vật.
 :::
 
 Một sao neutron $1.4\,M_\odot$ có $R_\mathrm{S} = \qty{4.1}{km}$, nên bán kính chừng 10 km của nó không cao hơn bao nhiêu. Các neutron đỡ nó, nhưng chỉ tới một giới hạn. Sao neutron nặng nhất có khối lượng đo được chính xác nặng khoảng $2.1\,M_\odot$ [@fonseca2021]. Khi lõi đang sụp của một ngôi sao nặng nặng hơn chừng hai đến ba khối lượng Mặt Trời, không thứ gì ta biết có thể chặn nó lại, và nó thành một lỗ đen.

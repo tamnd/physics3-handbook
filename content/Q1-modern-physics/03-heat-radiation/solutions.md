@@ -6,7 +6,7 @@ title: Solutions
 
 ::: answer chk:bbr-black-body
 1. The absorptance is $1 - 0.30 = 0.70$, because no light goes through. By Kirchhoff's law the emissivity at that frequency is also 0.70.
-2. Light that goes into the hole meets the grey paint many times before it can find the hole again, and each time the paint absorbs a part of it. Little of it comes out, so the absorptance of the hole is near 1 (@eq:bbr-hole).
+2. Light that goes into the hole meets the grey paint many times before it can find the hole again. Each time, the paint absorbs a part of it. Little of it comes out, so the absorptance of the hole is near 1 (@eq:bbr-hole).
 3. $B_\nu = \lambda^2B_\lambda/c$ with $\lambda = \qty{1}{\micro m}$, which is $B_\lambda$ times $\qty{3.34e-21}{m s}$.
 :::
 
@@ -25,7 +25,7 @@ title: Solutions
 ::: answer chk:bbr-planck
 1. $1/(e - 1) = 0.582$.
 2. For small $x = hc/(\lambda k_\mathrm{B}T)$, $e^{x} - 1 \approx x$, so $B_\lambda \approx (2hc^2/\lambda^5)(\lambda k_\mathrm{B}T/(hc)) = 2ck_\mathrm{B}T/\lambda^4$.
-3. The constant of Wien's displacement law of Lummer and Pringsheim, $\lambda_\mathrm{max}T = \qty{0.294}{cm K}$, and the constant $a$ of the energy density of the cavity from the measurements of Kurlbaum.
+3. The first is the constant of Wien's displacement law of Lummer and Pringsheim, $\lambda_\mathrm{max}T = \qty{0.294}{cm K}$. The second is the constant $a$ of the energy density of the cavity, from the measurements of Kurlbaum.
 :::
 
 ::: answer chk:bbr-integrals
@@ -36,14 +36,14 @@ title: Solutions
 
 ::: answer chk:bbr-cmb
 1. The difference of two spectra that are nearly equal is almost free of the calibration of the detector. A measurement of only the sky would need the absolute response of the detector at each frequency, which is hard to know well.
-2. The $\qty{7.6}{\micro K}$ is the statistical uncertainty of the fit on the scale of the file. The $\qty{0.57}{mK}$ includes the systematic error of the calibration of the thermometers, which is common to all the points and does not show in their scatter.
+2. The $\qty{7.6}{\micro K}$ is the statistical uncertainty of the fit on the scale of the file. The $\qty{0.57}{mK}$ includes the systematic error of the calibration of the thermometers. This error is common to all the points, so it does not show in their scatter.
 3. Stretching the wavelengths and growing the volume turn a Planck spectrum at $T$ into a Planck spectrum at $T/s$ (@ex:bbr-redshift-shape). A lamp sends out its emissivity times the Planck spectrum, and the emissivity is a property of the material at each wavelength. The stretched spectrum carries the emissivity to other wavelengths, so it is not the spectrum of the same lamp at any temperature.
 :::
 
 ::: answer chk:bbr-solids
-1. When $k_\mathrm{B}T$ is large against the step $h\nu_\mathrm{E}$, many levels of each oscillator are filled, and its mean energy goes to $k_\mathrm{B}T$, as equipartition says. Then $U \to 3RT$ and $C_V \to 3R$. The value of $\Theta_\mathrm{E}$ only sets the temperature at which this happens.
+1. When $k_\mathrm{B}T$ is large against the step $h\nu_\mathrm{E}$, many levels of each oscillator are filled. So the mean energy of each oscillator goes to $k_\mathrm{B}T$, as equipartition says. Then $U \to 3RT$ and $C_V \to 3R$. The value of $\Theta_\mathrm{E}$ only sets the temperature at which this happens.
 2. Diamond. Its $\Theta_\mathrm{E} = \qty{1296}{K}$ puts room temperature at $T/\Theta_\mathrm{E} = 0.23$, where $C_V = 0.25 \times 3R$. Lead, with $\Theta_\mathrm{E} = \qty{50}{K}$, is at $T/\Theta_\mathrm{E} = 6$ and near $3R$. Stiff bonds and light atoms give diamond a large step $h\nu_\mathrm{E}$.
-3. The formal uncertainty assumes that the residuals are random scatter about a correct curve. A pattern shows that the curve has the wrong shape, so the residuals are not independent, and the value of $\Theta_\mathrm{E}$ depends on which points you use: $\qty{1296}{K}$ from all twelve, $\qty{1302}{K}$ without one, and $\qty{1317}{K}$ from one.
+3. The formal uncertainty assumes that the residuals are random scatter about a correct curve. A pattern shows that the curve has the wrong shape, so the residuals are not independent. Then the value of $\Theta_\mathrm{E}$ depends on which points you use: $\qty{1296}{K}$ from all twelve, $\qty{1302}{K}$ without one, and $\qty{1317}{K}$ from one.
 :::
 
 ## Problems
@@ -61,7 +61,7 @@ $M_\nu = \pi B_\nu$.
 :::
 
 ::: solution exr:bbr-exitance
-From @eq:bbr-radiance the power per unit area and per unit frequency is $\int B_\nu\cos\theta\,\mathrm{d}\Omega = B_\nu\int_0^{2\pi}\mathrm{d}\phi\int_0^{\pi/2}\cos\theta\sin\theta\,\mathrm{d}\theta = B_\nu \times 2\pi \times \tfrac{1}{2} = \pi B_\nu$. The solid angle of the half space is $2\pi$, but the factor $\cos\theta$ makes the surface look smaller at a slant, and its mean over the half space is $\tfrac{1}{2}$.
+From @eq:bbr-radiance the power per unit area and per unit frequency is $\int B_\nu\cos\theta\,\mathrm{d}\Omega = B_\nu\int_0^{2\pi}\mathrm{d}\phi\int_0^{\pi/2}\cos\theta\sin\theta\,\mathrm{d}\theta = B_\nu \times 2\pi \times \tfrac{1}{2} = \pi B_\nu$. The solid angle of the half space is $2\pi$, but the factor $\cos\theta$ makes the surface look smaller at a slant. The mean of this factor over the half space is $\tfrac{1}{2}$.
 :::
 
 ::: answer exr:bbr-firas-per-length
@@ -77,7 +77,7 @@ Clear glass absorbs little visible light, so its emissivity in the visible is sm
 :::
 
 ::: solution exr:bbr-hot-glass
-By Kirchhoff's law (@law:bbr-kirchhoff) a body at a temperature $T$ sends out, at each frequency, its absorptance times the radiance of a black body. Light of the visible band goes through clear glass with little loss, so the absorptance and the emissivity of the glass are small there, and the glass glows faintly. The iron absorbs most of the visible light that falls on it, and so it glows bright. In the infrared, beyond about $\qty{5}{\micro m}$, a few millimetres of glass absorb almost all the light, so its emissivity there is near 1, and the glass sends out as much as the iron or more. At $\qty{1300}{K}$ the peak of $B_\lambda$ is at $\qty{2.23}{\micro m}$, so a large part of the power is in this band.
+By Kirchhoff's law (@law:bbr-kirchhoff) a body at a temperature $T$ sends out, at each frequency, its absorptance times the radiance of a black body. Light of the visible band goes through clear glass with little loss. So the absorptance and the emissivity of the glass are small there, and the glass glows faintly. The iron absorbs most of the visible light that falls on it, and so it glows bright. In the infrared, beyond about $\qty{5}{\micro m}$, a few millimetres of glass absorb almost all the light. So the emissivity of the glass there is near 1, and it sends out as much as the iron or more. At $\qty{1300}{K}$ the peak of $B_\lambda$ is at $\qty{2.23}{\micro m}$, so a large part of the power is in this band.
 :::
 
 ::: answer exr:bbr-tyndall
@@ -101,7 +101,7 @@ $P = \varepsilon\sigma AT^4 = 0.33 \times \const{sigma} \times \qty{5.0e-5}{m^2}
 :::
 
 ::: solution exr:bbr-earth
-(a) The Earth absorbs $(1 - 0.30)S\pi R^2$ and sends out $\sigma T^4 \times 4\pi R^2$. These are equal when $T = ((1 - 0.30)S/(4\sigma))^{1/4} = \qty{254.6}{K}$. The radius drops out. The model takes one temperature for the whole surface, and the emissivity 1 in the infrared. (b) The air absorbs much of the infrared from the ground, mostly in water vapour and carbon dioxide, and sends a part of it back down. The ground is then warmer, by about $\qty{33}{K}$, than the temperature at which the Earth sends its heat out to space.
+(a) The Earth absorbs $(1 - 0.30)S\pi R^2$ and sends out $\sigma T^4 \times 4\pi R^2$. These are equal when $T = ((1 - 0.30)S/(4\sigma))^{1/4} = \qty{254.6}{K}$. The radius drops out. The model takes one temperature for the whole surface, and the emissivity 1 in the infrared. (b) The air absorbs much of the infrared from the ground, mostly in water vapour and carbon dioxide. It sends part of this radiation back down. The ground is then warmer, by about $\qty{33}{K}$, than the temperature at which the Earth sends its heat out to space.
 :::
 
 ::: answer exr:bbr-stars
@@ -129,7 +129,7 @@ $\lambda_\mathrm{max} = b/T = \qty{9.439}{\micro m}$. $\nu_\mathrm{max} = \qty{5
 :::
 
 ::: solution exr:bbr-solar-fractions
-(a) The trapezoid rule over all rows, from $\qty{0.1195}{\micro m}$ to $\qty{1000}{\micro m}$, gives $\qty{1366.1}{W/m^2}$. (b) The band edges $\qty{0.4}{\micro m}$ and $\qty{0.7}{\micro m}$ fall between rows of the file, so take the irradiance at each edge by linear interpolation between the two rows next to it. The three parts are $\qty{106.6}{W/m^2}$, $\qty{530.1}{W/m^2}$ and $\qty{729.4}{W/m^2}$, or 7.8, 38.8 and 53.4 percent of the total. (c) The black body at $\qty{5772}{K}$ has 12.2 percent below $\qty{0.4}{\micro m}$, more than the Sun. In the ultraviolet many lines of the metals in the outer layers of the Sun absorb the light (@sec:bbr-stefan-wien). The same total power then shows up in the two other bands.
+(a) The trapezoid rule over all rows, from $\qty{0.1195}{\micro m}$ to $\qty{1000}{\micro m}$, gives $\qty{1366.1}{W/m^2}$. (b) The band edges $\qty{0.4}{\micro m}$ and $\qty{0.7}{\micro m}$ fall between rows of the file. So take the irradiance at each edge by linear interpolation between the two rows next to it. The three parts are $\qty{106.6}{W/m^2}$, $\qty{530.1}{W/m^2}$ and $\qty{729.4}{W/m^2}$, or 7.8, 38.8 and 53.4 percent of the total. (c) The black body at $\qty{5772}{K}$ has 12.2 percent below $\qty{0.4}{\micro m}$, more than the Sun. In the ultraviolet many lines of the metals in the outer layers of the Sun absorb the light (@sec:bbr-stefan-wien). The same total power then shows up in the two other bands.
 :::
 
 ::: answer exr:bbr-rj-divergence
@@ -165,7 +165,7 @@ $\lambda_\mathrm{max} = b/T = \qty{9.439}{\micro m}$. $\nu_\mathrm{max} = \qty{5
 :::
 
 ::: solution exr:bbr-rubens-line
-(a) For the six points from $\qty{523}{K}$ to $\qty{1773}{K}$, least squares gives the slope $\qty{0.13290}{K^-1}$ and the value $-38.09$ at $T = 0$, so the line gives 0 at $38.09/\qty{0.13290}{K^-1} = \qty{286.6}{K}$. The residuals, reading minus line, are $-0.42$, $-0.14$, $0.23$, $0.90$, $0.18$ and $-0.75$. (b) The Rayleigh-Jeans law has the slope $132/(\qty{980}{K}) = \qty{0.13469}{K^-1}$. The slope of the readings is 1.3 percent less. The line through the readings is straight within less than 1 unit, as the Rayleigh-Jeans law predicts, but it is a little less steep. (c) A shift of the zero by $\qty{6.4}{K}$ at the same slope changes each value of the line by $0.13290 \times 6.4 = 0.85$. This is about the size of the largest residual, so these six readings cannot tell a zero at $\qty{286.6}{K}$ from a zero at $\qty{293}{K}$.
+(a) For the six points from $\qty{523}{K}$ to $\qty{1773}{K}$, least squares gives the slope $\qty{0.13290}{K^-1}$ and the value $-38.09$ at $T = 0$. So the line gives 0 at $38.09/\qty{0.13290}{K^-1} = \qty{286.6}{K}$. The residuals, reading minus line, are $-0.42$, $-0.14$, $0.23$, $0.90$, $0.18$ and $-0.75$. (b) The Rayleigh-Jeans law has the slope $132/(\qty{980}{K}) = \qty{0.13469}{K^-1}$. The slope of the readings is 1.3 percent less. The line through the readings is straight within less than 1 unit, as the Rayleigh-Jeans law predicts, but it is a little less steep. (c) A shift of the zero by $\qty{6.4}{K}$ at the same slope changes each value of the line by $0.13290 \times 6.4 = 0.85$. This is about the size of the largest residual, so these six readings cannot tell a zero at $\qty{286.6}{K}$ from a zero at $\qty{293}{K}$.
 :::
 
 ::: answer exr:bbr-mean-energy-values
@@ -189,7 +189,7 @@ $h/k_\mathrm{B} = \qty{4.79924e-11}{s K}$, $k_\mathrm{B} = \qty{1.38065e-23}{J/K
 :::
 
 ::: solution exr:bbr-planck-constants
-From $\lambda_\mathrm{max}T = hc/(4.9651142\,k_\mathrm{B})$, $h/k_\mathrm{B} = 4.9651142\,b/c = \qty{4.79924e-11}{s K}$. @eq:bbr-sigma is $\sigma = 2\pi^5k_\mathrm{B}/(15c^2(h/k_\mathrm{B})^3)$, so $k_\mathrm{B} = 15\sigma c^2(h/k_\mathrm{B})^3/(2\pi^5) = \qty{1.38065e-23}{J/K}$, and $h = k_\mathrm{B} \times (h/k_\mathrm{B}) = \qty{6.62607e-34}{J s}$. Since 2019 the SI fixes $h$, $k_\mathrm{B}$ and $c$, and the values of $b$ and $\sigma$ are computed from them by @eq:bbr-sigma and @eq:bbr-root-five. The calculation runs the same relations backward, so it gives back the exact values. In 1901 the direction was the other way: $b$ and $a$ were measured, and $h$ and $k_\mathrm{B}$ came out with the errors of the measurements.
+From $\lambda_\mathrm{max}T = hc/(4.9651142\,k_\mathrm{B})$, $h/k_\mathrm{B} = 4.9651142\,b/c = \qty{4.79924e-11}{s K}$. @eq:bbr-sigma is $\sigma = 2\pi^5k_\mathrm{B}/(15c^2(h/k_\mathrm{B})^3)$, so $k_\mathrm{B} = 15\sigma c^2(h/k_\mathrm{B})^3/(2\pi^5) = \qty{1.38065e-23}{J/K}$, and $h = k_\mathrm{B} \times (h/k_\mathrm{B}) = \qty{6.62607e-34}{J s}$. Since 2019 the SI fixes $h$, $k_\mathrm{B}$ and $c$. The values of $b$ and $\sigma$ are computed from them by @eq:bbr-sigma and @eq:bbr-root-five. The calculation runs the same relations backward, so it gives back the exact values. In 1901 the direction was the other way: $b$ and $a$ were measured, and $h$ and $k_\mathrm{B}$ came out with the errors of the measurements.
 :::
 
 ::: answer exr:bbr-rk-planck
@@ -197,7 +197,7 @@ From $\lambda_\mathrm{max}T = hc/(4.9651142\,k_\mathrm{B})$, $h/k_\mathrm{B} = 4
 :::
 
 ::: hint exr:bbr-rk-planck
-(a) At a fixed wavelength, $B_\lambda(T)$ is a constant times $1/(e^{\theta/T} - 1)$, and the constant cancels in @eq:bbr-isochromat. The Rayleigh-Jeans line is $132(T - \qty{293}{K})/(\qty{980}{K})$ (@exr:bbr-fluorspar). (b) Both laws give 0 at $\qty{293}{K}$ and 132 at $\qty{1273}{K}$ by the choice of the scale, so two of the nine residuals are 0 for both.
+(a) At a fixed wavelength, $B_\lambda(T)$ is a constant times $1/(e^{\theta/T} - 1)$, and the constant cancels in @eq:bbr-isochromat. The Rayleigh-Jeans line is $132(T - \qty{293}{K})/(\qty{980}{K})$ (@exr:bbr-fluorspar). (b) Both laws give 0 at $\qty{293}{K}$ and 132 at $\qty{1273}{K}$ by the choice of the scale. So two of the nine residuals are 0 for both.
 :::
 
 ::: solution exr:bbr-rk-planck
@@ -245,7 +245,7 @@ With $g(x) = 5(1 - e^{-x})$, the steps are 4.966310, 4.965156, 4.965116, 4.96511
 :::
 
 ::: solution exr:bbr-firas-chi2
-(a) With the linear model, $\chi^2(\Delta) = \sum r_i^2/\sigma_i^2 - 2\Delta\sum J_ir_i/\sigma_i^2 + \Delta^2\sum J_i^2/\sigma_i^2$. Its minimum is at $\Delta^* = \sum J_ir_i/\sigma_i^2 / \sum J_i^2/\sigma_i^2$, which is @eq:bbr-fit-t, and completing the square gives $\chi^2 = \chi^2_\mathrm{min} + (\Delta - \Delta^*)^2\sum J_i^2/\sigma_i^2$. The last sum is $1/\sigma_T^2$. At $\qty{2.725}{K}$, $(15.33/7.578)^2 = 4.09$, the same as $49.19 - 45.10$. This is the rule of @fig:bbr-firas-fit: $\chi^2$ grows by 1 at one $\sigma_T$ from the minimum. (b) Doubling every $\sigma_i$ multiplies every weight by $1/4$. The best $T$ is a ratio of two weighted sums and stays the same. $\sigma_T$ doubles to $\qty{15.16}{\micro K}$, and $\chi^2_\mathrm{min}$ becomes $45.10/4 = 11.3$. For 42 degrees of freedom, a $\chi^2$ near 11 says that the points scatter much less than their uncertainties, which are then too large. (c) The fit gives $T = \qty{2.7250003}{K}$ and $\chi^2 = 45.02$. The change of $c_2$ changes every model value as a change of $T$ by $\qty{15}{\micro K}$ does, so the fit takes the change into $T$, and the residuals stay almost the same. An error that acts as a shift of the parameter of the fit does not show in $\chi^2$. Only a comparison with an independent scale, here today's constants, finds it.
+(a) With the linear model, $\chi^2(\Delta) = \sum r_i^2/\sigma_i^2 - 2\Delta\sum J_ir_i/\sigma_i^2 + \Delta^2\sum J_i^2/\sigma_i^2$. Its minimum is at $\Delta^* = \sum J_ir_i/\sigma_i^2 / \sum J_i^2/\sigma_i^2$, which is @eq:bbr-fit-t, and completing the square gives $\chi^2 = \chi^2_\mathrm{min} + (\Delta - \Delta^*)^2\sum J_i^2/\sigma_i^2$. The last sum is $1/\sigma_T^2$. At $\qty{2.725}{K}$, $(15.33/7.578)^2 = 4.09$, the same as $49.19 - 45.10$. This is the rule of @fig:bbr-firas-fit: $\chi^2$ grows by 1 at one $\sigma_T$ from the minimum. (b) Doubling every $\sigma_i$ multiplies every weight by $1/4$. The best $T$ is a ratio of two weighted sums and stays the same. $\sigma_T$ doubles to $\qty{15.16}{\micro K}$, and $\chi^2_\mathrm{min}$ becomes $45.10/4 = 11.3$. For 42 degrees of freedom, a $\chi^2$ near 11 says that the points scatter much less than their uncertainties, which are then too large. (c) The fit gives $T = \qty{2.7250003}{K}$ and $\chi^2 = 45.02$. The change of $c_2$ changes every model value as a change of $T$ by $\qty{15}{\micro K}$ does. So the fit takes the change into $T$, and the residuals stay almost the same. An error that acts as a shift of the parameter of the fit does not show in $\chi^2$. Only a comparison with an independent scale, here today's constants, finds it.
 :::
 
 ::: answer exr:bbr-einstein-limits
@@ -261,7 +261,7 @@ With $g(x) = 5(1 - e^{-x})$, the steps are 4.966310, 4.965156, 4.965116, 4.96511
 :::
 
 ::: solution exr:bbr-copper-theta
-(a) $C/3R = 16.010/24.943 = 0.6419$. With $g(y) = y^2e^{y}/(e^{y} - 1)^2$, $g(2.3) = 0.6552$ and $g(2.4) = 0.6320$. A straight line between them gives $y = 2.3574$, and Newton's method keeps it to four digits. So $\Theta_\mathrm{E} = 2.3574 \times \qty{100}{K} = \qty{235.7}{K}$. (b) At $\qty{200}{K}$, $y = 1.1787$ and $C_V = \qty{22.25}{J/(mol.K)}$; at $\qty{300}{K}$, $y = 0.7858$ and $C_V = \qty{23.70}{J/(mol.K)}$. JANAF gives $C_p$, which is larger than $C_V$ by a few percent for a metal near room temperature, and the one frequency of the model is not exact (@sec:bbr-solids).
+(a) $C/3R = 16.010/24.943 = 0.6419$. With $g(y) = y^2e^{y}/(e^{y} - 1)^2$, $g(2.3) = 0.6552$ and $g(2.4) = 0.6320$. A straight line between them gives $y = 2.3574$, and Newton's method keeps it to four digits. So $\Theta_\mathrm{E} = 2.3574 \times \qty{100}{K} = \qty{235.7}{K}$. (b) At $\qty{200}{K}$, $y = 1.1787$ and $C_V = \qty{22.25}{J/(mol.K)}$; at $\qty{300}{K}$, $y = 0.7858$ and $C_V = \qty{23.70}{J/(mol.K)}$. JANAF gives $C_p$, which is larger than $C_V$ by a few percent for a metal near room temperature. Also, the one frequency of the model is not exact (@sec:bbr-solids).
 :::
 
 ::: answer exr:bbr-einstein-weber
@@ -281,7 +281,7 @@ With $g(x) = 5(1 - e^{-x})$, the steps are 4.966310, 4.965156, 4.965116, 4.96511
 :::
 
 ::: solution exr:bbr-filament-slope
-(a) With $x = \ln(T/\mathrm{K})$ and $y = \ln(P/\mathrm{W})$, the least-squares line has the slope $4.784$, and the residuals give the standard error 0.019. (b) The fit of $\ln W'$ gives the slope 4.987. The radiation goes as $\varepsilon(T)T^4$, and the emissivity of tungsten grows almost in proportion to $T$, from 0.195 at $\qty{1500}{K}$ to 0.286 at $\qty{2200}{K}$, so the power goes almost as $T^5$. The slope of the lamp is smaller because the leads take a larger part of the power at low temperature. (c) With $R_{295}$ 1 percent larger, every ratio $R_\mathrm{f}/R_{295}$ is 1 percent smaller, and the six temperatures become 1483.2, 1647.6, 1746.6, 1955.8, 2128.5 and $\qty{2213.0}{K}$, each about 0.8 percent lower. A change of all $T$ by nearly the same factor adds nearly the same constant to every $\ln T$. It moves the line but does not change its slope: the fit gives 4.7837 in place of 4.7838.
+(a) With $x = \ln(T/\mathrm{K})$ and $y = \ln(P/\mathrm{W})$, the least-squares line has the slope $4.784$, and the residuals give the standard error 0.019. (b) The fit of $\ln W'$ gives the slope 4.987. The radiation goes as $\varepsilon(T)T^4$. The emissivity of tungsten grows almost in proportion to $T$, from 0.195 at $\qty{1500}{K}$ to 0.286 at $\qty{2200}{K}$. So the power goes almost as $T^5$. The slope of the lamp is smaller because the leads take a larger part of the power at low temperature. (c) With $R_{295}$ 1 percent larger, every ratio $R_\mathrm{f}/R_{295}$ is 1 percent smaller. The six temperatures become 1483.2, 1647.6, 1746.6, 1955.8, 2128.5 and $\qty{2213.0}{K}$, each about 0.8 percent lower. A change of all $T$ by nearly the same factor adds nearly the same constant to every $\ln T$. It moves the line but does not change its slope: the fit gives 4.7837 in place of 4.7838.
 :::
 
 ::: answer exr:bbr-filament-size
@@ -297,5 +297,5 @@ With $g(x) = 5(1 - e^{-x})$, the steps are 4.966310, 4.965156, 4.965116, 4.96511
 :::
 
 ::: solution exr:bbr-spectrum-ratio
-(a) $\ln(118/65) = 0.5963$ and $\ln(970/983) = -0.0133$. With $1/\lambda = 2.2222$ and $\qty{1.5385}{\micro m^-1}$, the slope is $(0.5963 + 0.0133)/(2.2222 - 1.5385) = \qty{0.8916}{\micro m}$. Then $1/T_4 = 1/2231.5 + 0.8916/14388$, and $T_4 = \qty{1960}{K}$, near the $\qty{1963}{K}$ of the fit to five wavelengths. (b) Wien's law must hold, $c_2/(\lambda T)$ large, which is true here to 1 part in $10^4$. The emissivity at each wavelength must change between the two temperatures by the same factor, or its change must be known. The phone must not move between the photos, so that each wavelength falls on the same pixels. The response of the camera at each wavelength cancels in the ratio of two readings at the same wavelength, and so does the exposure in the term that does not depend on $\lambda$.
+(a) $\ln(118/65) = 0.5963$ and $\ln(970/983) = -0.0133$. With $1/\lambda = 2.2222$ and $\qty{1.5385}{\micro m^-1}$, the slope is $(0.5963 + 0.0133)/(2.2222 - 1.5385) = \qty{0.8916}{\micro m}$. Then $1/T_4 = 1/2231.5 + 0.8916/14388$, and $T_4 = \qty{1960}{K}$, near the $\qty{1963}{K}$ of the fit to five wavelengths. (b) Wien's law must hold, $c_2/(\lambda T)$ large, which is true here to 1 part in $10^4$. The emissivity at each wavelength must change between the two temperatures by the same factor, or its change must be known. The phone must not move between the photos, so that each wavelength falls on the same pixels. The response of the camera at each wavelength cancels in the ratio of two readings at the same wavelength. The exposure also drops out of the slope, because it enters only the term that does not depend on $\lambda$.
 :::

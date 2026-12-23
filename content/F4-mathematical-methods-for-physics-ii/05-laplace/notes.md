@@ -18,11 +18,11 @@ Thomas Bromwich showed in 1916 that Heaviside's rules follow from an integral al
 
 ## Where it goes
 
-The second half of this chapter shifts signals in time and writes circuits in the $s$ plane with the impedances $R$, $sL$ and $1/(sC)$. It ends by measuring the step of an RLC circuit. In E1, the step responses of RC, LR and RLC circuits are the transients of this chapter. Engineers design feedback, as in @exr:lpl-inverted-control, by moving the poles of a transfer function to the left half plane.
+The delays of @sec:lpl-shifts return in control, where a dead time $e^{-sd}$ in a loop limits how fast feedback can act. The impedances of @sec:lpl-circuits extend to any network of parts, and the poles of the network follow from its divider. In E1, the step responses of RC, LR and RLC circuits are the transients of this chapter. Engineers design feedback, as in @exr:lpl-inverted-control, by moving the poles of a transfer function to the left half plane.
 
 ## Data
 
-This half of the chapter uses no data set. The circuit of the opening, with \qty{200}{\Omega}, \qty{100}{mH} and \qty{1.0}{\mu F}, is a model with the stated values. Its peak current of \qty{10.4}{mA} suits the output of a microcontroller. So does the charging current of @ex:lpl-rc-charge, at most \qty{0.4}{mA}. The stick of @ex:lpl-unstable is an ideal point mass on a light rod.
+This chapter uses no data set. The circuit of the opening, with \qty{200}{\Omega}, \qty{100}{mH} and \qty{1.0}{\mu F}, is a model with the stated values. Its peak current of \qty{10.4}{mA} suits the output of a microcontroller. So does the charging current of @ex:lpl-rc-charge, at most \qty{0.4}{mA}. The stick of @ex:lpl-unstable is an ideal point mass on a light rod. The readings of @sec:lpl-rlc-lab are values of the model of @ex:lpl-rlc-step at the stated values, every \qty{110}{\mu s}, with no noise and no rounding. They are not a measurement. Their rate is that of analogRead on an Arduino Uno at its usual settings, near \qty{9}{kHz}. The pulse of @ex:lpl-rc-pulse and the circuits of the exercises are models too.
 
 ## Other books
 

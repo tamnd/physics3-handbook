@@ -75,7 +75,7 @@ Với hệ số góc của đường khớp toàn bộ, tuổi đặc trưng cho
 $$
 \tau_\mathrm{c} = \frac{P}{2 \dot P} = \frac{\qty{0.033860}{s}}{2 \times 4.2045 \times 10^{-13}} = \qty{4.027e10}{s} = \qty{1276}{yr}.
 $$
-Giá trị $\dot P$ tại chỗ của dòng cuối cho $\qty{1279}{yr}$. Sao xung đã 972 tuổi, nên tuổi đặc trưng lớn quá chừng 300 năm, tức 31 phần trăm.
+Giá trị $\dot P$ tại chỗ của dòng cuối cho $\qty{1279}{yr}$. Sao xung đã 972 tuổi, nên tuổi đặc trưng lớn hơn tuổi thật chừng 300 năm, tức 31 phần trăm.
 
 Công suất hãm quay cho dòng cuối là
 $$
@@ -89,7 +89,7 @@ n = 2 - \frac{\qty{0.0335}{s} \times (\qty{-1.34e-24}{s^{-1}})}{(4.20 \times 10^
 $$
 Chỉ số nhỏ hơn 3, nên sao Con Cua không bị hãm như một nam châm quay trong chân không.
 
-*Những gì phương pháp không làm được.* Tuổi đặc trưng giả thiết $n = 3$ và chu kì lúc sinh ngắn hơn hiện nay rất nhiều, nhưng sao Con Cua không thỏa điều nào. Với $n$ không đổi, tuổi thật là $t = \tau_\mathrm{c} \cdot \frac{2}{n-1}\left[1 - (P_0/P)^{n-1}\right]$, trong đó $P_0$ là chu kì lúc sinh [@lorimer2004]. Thay $t = \qty{972}{yr}$ rồi giải ra $P_0$: với $n = 3$ sao xung sinh ra với $P_0 = \qty{16.5}{ms}$, còn với $n = 2.25$ là $\qty{20.2}{ms}$. Dù thế nào, lúc sinh nó cũng chỉ quay nhanh gấp 1,7 đến 2 lần hiện nay, nên tuổi tính từ $P/(2\dot P)$ bị lớn quá.
+*Những gì phương pháp không làm được.* Tuổi đặc trưng giả thiết $n = 3$ và chu kì lúc sinh ngắn hơn hiện nay rất nhiều, nhưng sao Con Cua không thỏa điều nào. Với $n$ không đổi, tuổi thật là $t = \tau_\mathrm{c} \cdot \frac{2}{n-1}\left[1 - (P_0/P)^{n-1}\right]$, trong đó $P_0$ là chu kì lúc sinh [@lorimer2004]. Thay $t = \qty{972}{yr}$ rồi giải ra $P_0$: với $n = 3$ sao xung sinh ra với $P_0 = \qty{16.5}{ms}$, còn với $n = 2.25$ là $\qty{20.2}{ms}$. Dù thế nào, lúc sinh nó cũng chỉ quay nhanh gấp 1,7 đến 2 lần hiện nay, nên tuổi tính từ $P/(2\dot P)$ lớn hơn tuổi thật.
 
 Bản thân chỉ số hãm cũng không chắc chắn, vì các đường khớp cho những đoạn giữa các lần glitch lớn năm 1989, 2004 và 2017 cho $n$ từ 2,28 đến 2,55. Sau mỗi lần glitch, $\dot f$ mất nhiều năm mới ổn định, và một đường khớp vắt qua các lần glitch sẽ trộn chúng vào. Công suất dựa vào $I = \qty{1e38}{kg.m^2}$, chỉ biết đến cỡ hệ số 2, nên $\dot E$ cũng bất định theo cùng hệ số ấy. Tuổi không cần $I$, vì $P$ và $\dot P$ đều đến từ việc đo thời gian các xung.
 :::

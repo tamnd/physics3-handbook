@@ -1,7 +1,7 @@
 ---
 title: Siêu tân tinh
 source: content/A1-astronomy/09-how-stars-die/04-die-supernovae.md
-source_hash: a70bcc12
+source_hash: a78ad24b
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -80,7 +80,7 @@ Nhìn từ bên cạnh, bể nước có diện tích khoảng $\qty{16}{m} \tim
 
 ## Sao khách năm 1054
 
-Các nhà thiên văn phân loại siêu tân tinh theo quang phổ. Những siêu tân tinh có vạch hiđrô là loại II, những siêu tân tinh không có là loại I [@carroll2007]. SN 1987A có hiđrô. Siêu tân tinh loại II là một **siêu tân tinh sụp đổ lõi**, sự sụp đổ của một sao có khối lượng lớn còn giữ lớp bao hiđrô. Sao khách năm 1054, ngôi sao mới mở đầu chương này, cũng là một siêu tân tinh như vậy, và Tinh vân Con Cua là tàn dư của nó [@hester2008]. @fig:die-crab-1054 cho thấy vị trí của nó giữa các sao của chòm Kim Ngưu.
+Các nhà thiên văn phân loại siêu tân tinh theo quang phổ. Những siêu tân tinh có vạch hiđrô là loại II, những siêu tân tinh không có là loại I [@carroll2007]. SN 1987A có hiđrô. Siêu tân tinh loại II là một **siêu tân tinh sụp đổ lõi**, vụ nổ của một sao có khối lượng lớn khi lõi của nó sụp đổ. Các vạch hiđrô đến từ lớp bao mà ngôi sao còn giữ. Một ngôi sao đã mất lớp bao từ trước vẫn có thể nổ theo cách này mà không có các vạch ấy. Sao khách năm 1054, ngôi sao mới mở đầu chương này, cũng là một siêu tân tinh như vậy, và Tinh vân Con Cua là tàn dư của nó [@hester2008]. @fig:die-crab-1054 cho thấy vị trí của nó giữa các sao của chòm Kim Ngưu.
 
 ::: figure fig:die-crab-1054 {fig=a1-09-crab-1054 width=0.8}
 Vị trí của sao khách năm 1054 trên bầu trời, ở đầu một chiếc sừng của chòm Kim Ngưu, nơi Tinh vân Con Cua nằm ngày nay. Ghi chép Trung Hoa đặt sao khách gần zeta Tauri [@stephenson2002]. Vị trí các sao lấy từ Danh mục Sao Sáng [@hoffleit1991].

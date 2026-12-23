@@ -1,20 +1,20 @@
 ---
 title: Nhiệt hạch trong lõi
 source: content/A1-astronomy/07-the-sun-as-a-star/04-str-fusion.md
-source_hash: 94adc826
+source_hash: da39484c
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Ý tưởng của Eddington đòi hỏi hai proton phải chạm vào nhau, mà proton lại đẩy nhau. Vậy nhiệt hạch xảy ra bằng cách nào, và vì sao nó diễn ra chậm đến mức kéo dài được hàng tỉ năm? Mục này đi theo các phản ứng trong lõi Mặt Trời. Sau đó ta đem cân phần đi vào với phần đi ra, và tìm xem nhiên liệu dùng được bao lâu.
+Ý tưởng của Eddington đòi hỏi hai proton phải chạm vào nhau, mà proton lại đẩy nhau. Vậy nhiệt hạch xảy ra bằng cách nào, và vì sao nó diễn ra chậm đến mức kéo dài được hàng tỉ năm? Mục này đi theo các phản ứng trong lõi, cân phần đi vào với phần đi ra, và tìm xem nhiên liệu dùng được bao lâu.
 
 ## Bức tường điện tích
 
 Hai proton đẩy nhau bằng lực Coulomb. Muốn kết hợp, chúng phải đến gần nhau trong khoảng $\qty{2}{fm}$, nơi lực hạt nhân mạnh chiếm ưu thế. Ở khoảng cách ấy, thế năng đẩy giữa chúng là
 $$ U = \frac{\alpha \hbar c}{r} , $$ {#eq:str-coulomb-barrier}
-vì $e^2/(4\pi\varepsilon_0) = \alpha \hbar c$. Với $r = \qty{2e-15}{m}$, ta được $U = \qty{1.15e-13}{J}$, tức $\qty{0.72}{MeV}$. Proton trong lõi có năng lượng nhỏ hơn thế rất nhiều. Ở nhiệt độ tâm $\qty{1.56e7}{K}$, mà @sec:str-interior sẽ tìm ra, năng lượng điển hình là $k_\mathrm{B} T = \const{k_B} \times \qty{1.56e7}{K} = \qty{2.15e-16}{J}$, tức $\qty{1.34}{keV}$. Bức tường cao gấp khoảng 530 lần.
+vì $e^2/(4\pi\varepsilon_0) = \alpha \hbar c$. Với $r = \qty{2e-15}{m}$, ta được $U = \qty{1.15e-13}{J}$, tức $\qty{0.72}{MeV}$. Proton trong lõi có năng lượng nhỏ hơn thế rất nhiều. Ở nhiệt độ tâm $\qty{1.56e7}{K}$, mà @sec:str-interior sẽ tìm ra, năng lượng điển hình là $k_\mathrm{B} T = \const{k_B} \times \qty{1.56e7}{K} = \qty{2.15e-16}{J}$, tức $\qty{1.34}{keV}$, nên bức tường cao gấp khoảng 530 lần.
 
-Có một số ít proton nhanh hơn proton điển hình nhiều, nhưng vẫn còn xa mới đủ. Trong chất khí, tỉ lệ hạt có năng lượng lớn hơn $U$ giảm gần đúng theo $e^{-U/k_\mathrm{B}T}$. Với $U/k_\mathrm{B}T = 530$, tỉ lệ này vào khoảng $10^{-230}$. Mặt Trời chứa khoảng $10^{57}$ proton, nên theo cách tính này, không có lấy một proton nào leo qua được bức tường.
+Có một số ít proton nhanh hơn proton điển hình nhiều, nhưng vẫn còn xa mới đủ. Trong chất khí, tỉ lệ hạt có năng lượng lớn hơn $U$ giảm gần đúng theo $e^{-U/k_\mathrm{B}T}$, và với $U/k_\mathrm{B}T = 530$, tỉ lệ này vào khoảng $10^{-230}$. Mặt Trời chứa khoảng $10^{57}$ proton, nên theo cách tính này, không có lấy một proton nào leo qua được bức tường.
 
 Vật lí lượng tử mở ra lối đi xuyên qua bức tường. Năm 1928, George Gamow chỉ ra rằng hạt có thể đi xuyên qua rào thế ngay cả khi nó không đủ năng lượng để leo lên đỉnh [@gamow1928]. Hiện tượng xuyên hầm này giải thích sự phân rã alpha của các hạt nhân nặng. Xác suất xuyên hầm giảm rất nhanh khi rào cao hơn và rộng hơn, nhưng không bằng không. Năm 1929, Robert Atkinson và Fritz Houtermans áp dụng ý tưởng này cho proton trong các ngôi sao [@atkinson1929]. Phần lớn phản ứng nhiệt hạch đến từ những proton có năng lượng gần $\qty{6}{keV}$. Chúng nằm giữa đám đông proton chậm, ít khi xuyên hầm được, và nhóm nhỏ proton nhanh [@carroll2007]. Dù vậy, mỗi lần nhiệt hạch vẫn là chuyện hiếm, và Mặt Trời cháy chậm.
 
@@ -42,7 +42,7 @@ Như vậy 0,7 phần trăm khối lượng các proton biến thành năng lư�
 Khối lượng của bốn proton so với khối lượng của một hạt nhân heli-4, tính bằng đơn vị khối lượng nguyên tử [@mohr2025]. Hạt nhân heli nhẹ hơn $\qty{0.0276}{u}$, tức 0,7 phần trăm khối lượng. Trên những thanh dài cỡ này, phần chênh lệch nhỏ đến mức không thấy được. Bên phải chỉ vẽ phần đầu của hai thanh, từ $\qty{3.98}{u}$ đến $\qty{4.04}{u}$, phóng to khoảng chín mươi lần.
 :::
 
-Hai positron góp thêm chút ít. Mỗi positron sớm gặp một electron trong chất khí, và cặp hạt này biến thành tia gamma. Nếu tính cả hai electron ấy vào cùng các proton, thì toàn bộ năng lượng bằng khối lượng bốn nguyên tử hiđrô trừ đi khối lượng một nguyên tử heli. Đó là $\qty{26.73}{MeV}$ cho mỗi hạt nhân heli, tức 0,71 phần trăm khối lượng, đúng con số ở @sec:str-energy-source. Neutrino rời Mặt Trời ngay lập tức và mang theo khoảng 2 phần trăm năng lượng ấy. Phần còn lại làm nóng lõi.
+Hai positron góp thêm chút ít. Mỗi positron sớm gặp một electron trong chất khí, và cặp hạt này biến thành tia gamma. Nếu tính cả hai electron ấy vào cùng các proton, thì toàn bộ năng lượng bằng khối lượng bốn nguyên tử hiđrô trừ đi khối lượng một nguyên tử heli. Đó là $\qty{26.73}{MeV}$ cho mỗi hạt nhân heli, tức 0,71 phần trăm khối lượng, đúng con số ở @sec:str-energy-source. Neutrino rời Mặt Trời ngay lập tức và mang theo khoảng 2 phần trăm năng lượng ấy, trong khi phần còn lại làm nóng lõi.
 
 ::: example ex:str-mass-loss (Khối lượng Mặt Trời mất đi)
 Mặt Trời phát ra $L_\odot = \qty{3.828e26}{W}$. Mỗi giây nó biến bao nhiêu khối lượng thành năng lượng, và đốt bao nhiêu hiđrô? Lấy năng lượng bằng 0,71 phần trăm khối lượng hiđrô.
@@ -56,7 +56,7 @@ Với tốc độ này, trong suốt đời mình Mặt Trời đã đốt $\qty
 
 ## Mặt Trời còn sáng được bao lâu
 
-Mặt Trời không thể đốt hết hiđrô. Nhiệt hạch cần nhiệt độ và khối lượng riêng cao của lõi, mà khí ở các lớp ngoài không bao giờ xuống tới đó. Theo các mô hình, giai đoạn hiện nay của Mặt Trời kết thúc khi khoảng một phần mười khối lượng đã biến thành heli [@carroll2007]. Khoảng thời gian ngôi sao đốt hiđrô trong lõi gọi là **thời gian sống trên dãy chính**. Chương 8 cho biết cái tên ấy từ đâu mà có.
+Mặt Trời không thể đốt hết hiđrô. Nhiệt hạch cần nhiệt độ và khối lượng riêng cao của lõi, mà khí ở các lớp ngoài không bao giờ xuống tới đó. Theo các mô hình, giai đoạn hiện nay của Mặt Trời kết thúc khi khoảng một phần mười khối lượng đã biến thành heli [@carroll2007]. Khoảng thời gian ngôi sao đốt hiđrô trong lõi gọi là **thời gian sống trên dãy chính**, và Chương 8 cho biết cái tên ấy từ đâu mà có.
 
 ::: example ex:str-lifetime (Thời gian sống của Mặt Trời)
 Giả sử Mặt Trời biến một phần mười khối lượng thành heli, và 0,71 phần trăm khối lượng ấy chuyển thành năng lượng. Với công suất hiện nay, Mặt Trời sáng được bao lâu?
@@ -66,7 +66,7 @@ $$ t = \frac{E}{L_\odot} = \frac{\qty{1.27e44}{J}}{\qty{3.828e26}{W}} = \qty{3.3
 tức $\qty{1.05e10}{yr}$. Mặt Trời đã $\qty{4.57e9}{yr}$ tuổi, nên nó chưa đi hết nửa chặng đường, chỉ còn thiếu một chút.
 :::
 
-Mười tỉ năm dài hơn rất nhiều so với những gì than hay hấp dẫn có thể cho, và khớp với tuổi của đá. Các ngôi sao khác cũng theo cùng quy luật: thời gian sống tỉ lệ với nhiên liệu chia cho công suất, tức $M/L$. Ngôi sao nặng gấp 10 lần Mặt Trời và sáng gấp 5000 lần chỉ sống được $10/5000$ của mười tỉ năm, khoảng 20 triệu năm. Ngôi sao nhỏ nặng 0,2 lần Mặt Trời có độ trưng chỉ bằng 0,005 lần độ trưng Mặt Trời. Nó sống được hàng trăm tỉ năm, lâu hơn tuổi vũ trụ rất nhiều.
+Mười tỉ năm dài hơn rất nhiều so với những gì than hay hấp dẫn có thể cho, và khớp với tuổi của đá. Các ngôi sao khác cũng theo cùng quy luật: thời gian sống tỉ lệ với nhiên liệu chia cho công suất, tức $M/L$. Ngôi sao nặng gấp 10 lần Mặt Trời và sáng gấp 5000 lần chỉ sống được $10/5000$ của mười tỉ năm, khoảng 20 triệu năm. Ngôi sao nhỏ nặng 0,2 lần Mặt Trời có độ trưng chỉ bằng 0,005 lần độ trưng Mặt Trời, nên sống được hàng trăm tỉ năm. Thời gian ấy dài hơn tuổi vũ trụ rất nhiều.
 
 ## Chu trình CNO
 

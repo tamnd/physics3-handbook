@@ -73,3 +73,65 @@ An oscillator without friction, $x'' + x = \cos\omega t$, starts at rest. (a) Fi
 ::: figure fig:lpl-exr-resonance {fig=f4-05-exr-resonance width=1}
 An oscillator without friction, driven from rest. At $\omega = 1$ (accent) the response $\tfrac{1}{2}t\sin t$ grows inside the envelope $\pm t/2$ (dashed). At $\omega = 1.2$ (solid) it beats and never passes $2/0.44 = 4.55$.
 :::
+
+## Delays and convolution
+
+::: exercise exr:lpl-delay-practice {level=1 kind=computation}
+With $t$ in seconds, find the transforms of (a) $3\,\Theta(t - 2)$ and (b) $(t - 1)\,\Theta(t - 1)$. (c) Find the signal whose transform is $e^{-3s}/(s + 1)$. (d) Write the transform of a pulse of \qty{2}{V} from $t = \qty{1}{s}$ to $t = \qty{4}{s}$.
+:::
+
+::: exercise exr:lpl-convolution-check {level=2 kind=derivation}
+(a) Compute $e^{-t} * e^{-2t}$ from the integral of @sec:lpl-shifts, and check the result with @eq:lpl-convolution. (b) In the same two ways, show that $\Theta * e^{-at} = (1 - e^{-at})/a$ for $t > 0$.
+:::
+
+::: exercise exr:lpl-ramp {level=2 kind=computation}
+The RC circuit of @ex:lpl-rc-pulse, with $\tau = \qty{1.0}{ms}$ and empty at the start, is driven by the ramp $x = kt$ with $k = \qty{1}{V/ms}$. (a) Find $v_C(t)$. (b) Find $v_C$ at \qty{5}{ms}, and how far it lags behind the input. @fig:lpl-exr-ramp draws the two.
+:::
+
+::: figure fig:lpl-exr-ramp {fig=f4-05-exr-ramp width=1}
+A ramp of \qty{1}{V/ms} (ink) on the RC circuit with $\tau = \qty{1.0}{ms}$. The capacitor (accent) starts flat and then follows the ramp, \qty{1}{V} below it, which is the delay $\tau$ in time (dashed).
+:::
+
+::: exercise exr:lpl-two-pulses {level=2 kind=computation}
+The RC circuit of @ex:lpl-rc-pulse receives two pulses of \qty{5.0}{V}, each \qty{1.0}{ms} long. They start at \qty{1.0}{ms} and \qty{3.0}{ms}. (a) Write $V_C(s)$. (b) Find $v_C$ at the end of the second pulse, and compare it with the peak of a single pulse. @fig:lpl-exr-two-pulses draws the response.
+:::
+
+::: figure fig:lpl-exr-two-pulses {fig=f4-05-exr-two-pulses width=1}
+Two pulses of \qty{5.0}{V} on the RC circuit with $\tau = \qty{1.0}{ms}$. The input (ink) and the capacitor (accent). The second peak, \qty{3.59}{V}, stands above the first, \qty{3.16}{V} (dashed), since the capacitor still holds \qty{0.43}{V} from the first pulse.
+:::
+
+## Circuits in the s plane
+
+::: exercise exr:lpl-rl-divider {level=1 kind=computation}
+A resistor of \qty{100}{\Omega} and a coil of \qty{10}{mH} in series are driven by the voltage $x$. (a) Find the transfer function to the voltage on the resistor, and its pole. (b) Find that voltage after a step of \qty{2.0}{V}. (c) Find the transfer function to the voltage on the coil. Where does that voltage end, and why?
+:::
+
+::: exercise exr:lpl-charged-start {level=2 kind=computation}
+The circuit of the opening has no source: a wire takes its place. The capacitor starts at $v_0 = \qty{5.0}{V}$ with no current, and the switch closes at $t = 0$. (a) Use the source $v_0/s$ of @sec:lpl-circuits to find $V_C(s)$. (b) Find $v_C(t)$. (c) When does $v_C$ first reach zero, and what is its lowest value? (d) Show that $v_C$ is \qty{5}{V} minus the step response of @ex:lpl-rlc-step. @fig:lpl-exr-charged draws $v_C$.
+:::
+
+::: figure fig:lpl-exr-charged {fig=f4-05-exr-charged width=1}
+A charged capacitor rings down through the circuit of the opening. Its voltage (accent) starts at \qty{5.0}{V}, crosses zero at \qty{0.631}{ms} and reaches \qty{-1.75}{V} at \qty{1.047}{ms}. The charge on the plates has reversed. The envelope $\pm 5\sqrt{10/9}\,e^{-\alpha t}$ (dashed) bounds the ring.
+:::
+
+::: exercise exr:lpl-overshoot-design {level=3 kind=derivation}
+A designer wants the step of the series RLC circuit to overshoot by only \qty{10}{\%}. (a) Show that the first peak overshoots by the fraction $e^{-\pi\alpha/\omega_\mathrm{d}}$ of the step. (b) Write this fraction in terms of $Q = \omega_0/2\alpha$. (c) With $L = \qty{100}{mH}$ and $C = \qty{1.0}{\mu F}$, find the $R$ that gives \qty{10}{\%}, and the time of the peak. @fig:lpl-exr-overshoot draws the overshoot against $R$.
+:::
+
+::: figure fig:lpl-exr-overshoot {fig=f4-05-exr-overshoot width=1}
+The overshoot of the step against $R$, for $L = \qty{100}{mH}$ and $C = \qty{1.0}{\mu F}$. It falls from \qty{100}{\%} at $R = 0$ to zero at $R_\mathrm{c} = \qty{632}{\Omega}$. The dots mark \qty{35.1}{\%} at \qty{200}{\Omega} and \qty{10}{\%} at \qty{374}{\Omega}.
+:::
+
+## The lab
+
+::: exercise exr:lpl-lab-poles {level=2 kind=computation}
+Use the result of @sec:lpl-rlc-lab. (a) From $T_\mathrm{d} = \qty{2.0941}{ms}$ and $\Lambda = 2.0943$, find $\alpha$, $\omega_\mathrm{d}$, the poles and $Q$. (b) Another reader with the same \qty{100}{mH} coil finds $T_\mathrm{d} = \qty{2.12}{ms}$ and $\Lambda = 2.6$. Find the total resistance and the capacitance of that circuit.
+:::
+
+::: exercise exr:lpl-lab-sampling {level=3 kind=computation}
+The lab samples every $\Delta = \qty{110}{\mu s}$, so the highest sample can miss the first peak by up to $\Delta/2$. (a) Show that near the peak at $t_\mathrm{p} = \pi/\omega_\mathrm{d}$, the overshoot is $A_1\bigl[1 - \tfrac{1}{2}\omega_0^2(t - t_\mathrm{p})^2\bigr]$ to second order. (b) How low can the highest sample read, as a fraction of $A_1$? (c) What interval $\Delta$ keeps this error below \qty{0.1}{\%} with no parabola? @fig:lpl-exr-sampling shows the samples near the peak.
+:::
+
+::: figure fig:lpl-exr-sampling {fig=f4-05-exr-sampling width=1}
+The first peak of the lab ring, from the model, with the samples every \qty{110}{\mu s} (dots). The highest sample, at \qty{1.10}{ms}, reads \qty{6.731}{V}. The parabola through it and its two neighbours (dashed) has its top at \qty{6.7515}{V}, close to the true peak of \qty{6.7546}{V} at \qty{1.047}{ms}.
+:::

@@ -2,17 +2,17 @@
 title: "Lab: a CD as a crystal"
 ---
 
-In Section 2 a crystal of known spacing measured the wavelength of X-rays (@sec:xry-bragg). Here the roles swap, one size up: a red laser of known wavelength measures the spacing of the tracks on a CD. The disc is a grating, and its tracks play the part of the planes. With tracks $\qty{1.6}{\micro m}$ apart and light of $\lambda = \qty{0.65}{\micro m}$, the ratio $\lambda/d$ is of the same size as for the X-rays and crystals of Section 2. With a ruler and a card you measure the track pitch of a CD and a DVD, and compare it with the standard.
+In Section 2 a crystal of known spacing measured the wavelength of X-rays (@sec:xry-bragg). Here the roles swap, one size up: a red laser of known wavelength measures the spacing of the tracks on a CD. The disc is a grating, and its tracks play the part of the planes. The tracks are $\qty{1.6}{\micro m}$ apart, and the light has $\lambda = \qty{0.65}{\micro m}$. So the ratio $\lambda/d$ is of the same size as for the X-rays and crystals of Section 2. With a ruler and a card you measure the track pitch of a CD and a DVD, and compare it with the standard.
 
 ## The tracks as a grating
 
-Why does a CD shine in colours? Its data side carries one spiral track of pits, from the inside out. Its turns are $\qty{1.6}{\micro m}$ apart, and the standard of the disc allows $\pm\qty{0.1}{\micro m}$ [@ecma130]. A DVD packs its turns closer, $(0.74 \pm 0.03)\ \mathrm{\mu m}$ apart [@ecma267]. Over the width of a laser beam, about a millimetre, the turns are straight and parallel. So a small patch of the disc is a reflection grating with the line spacing $d$.
+Tilt a CD under a lamp, and it shines in colours. The reason is on its data side, which carries one spiral track of pits, from the inside out. Its turns are $\qty{1.6}{\micro m}$ apart, and the standard of the disc allows $\pm\qty{0.1}{\micro m}$ [@ecma130]. A DVD packs its turns closer, $(0.74 \pm 0.03)\ \mathrm{\mu m}$ apart [@ecma267]. Over the width of a laser beam, about a millimetre, the turns are straight and parallel. So a small patch of the disc is a reflection grating with the line spacing $d$.
 
 When the beam falls at right angles on such a grating, each line sends back a wavelet. In the direction $\theta$ from the normal, the wavelets of two neighbouring lines differ in path by $d\sin\theta$. They add where this difference is a whole number of wavelengths. This is the grating condition of the phone spectrometer, @eq:cri-grating: $d\sin\theta_n = n\lambda$. The spots of the orders $n = \pm 1, \pm 2, \ldots$ lie along the radius of the disc, at right angles to the tracks. The order $n = 0$ goes straight back along the beam.
 
 The tracks lie inside the plastic, about $\qty{1.2}{mm}$ under the face of a CD and $\qty{0.6}{mm}$ under that of a DVD. The light bends as it leaves the plastic, but this does not change the angles of the orders. Inside the plastic of index $n_\mathrm{p}$ the wavelength is $\lambda/n_\mathrm{p}$, so the order leaves the tracks at $\sin\theta_\mathrm{in} = n\lambda/(n_\mathrm{p}d)$. At the flat face Snell's law gives $\sin\theta_n = n_\mathrm{p}\sin\theta_\mathrm{in} = n\lambda/d$, and $n_\mathrm{p}$ drops out.
 
-We do not measure the angle with a protractor. A card with a small hole stands parallel to the disc, at the distance $L$, and the beam passes through the hole (@fig:xry-cd-setup). The two spots of order $n$ fall on the card at the distance $D_n$ apart, so $\tan\theta_n = D_n/(2L)$. With $\sin\theta_n = D_n/\sqrt{D_n^2 + 4L^2}$ the grating condition gives the spacing:
+A protractor reads these angles to a degree at best, so we measure two lengths instead. A card with a small hole stands parallel to the disc, at the distance $L$, and the beam passes through the hole (@fig:xry-cd-setup). The two spots of order $n$ fall on the card at the distance $D_n$ apart, so $\tan\theta_n = D_n/(2L)$. With $\sin\theta_n = D_n/\sqrt{D_n^2 + 4L^2}$ the grating condition gives the spacing:
 
 $$ d = n\lambda\,\frac{\sqrt{D_n^2 + 4L^2}}{D_n} . $$ {#eq:xry-cd-spacing}
 
@@ -32,7 +32,7 @@ The uncertainty of $d$ comes from the three readings $D_n$, $L$ and $\lambda$. A
 
 $$ \left(\frac{u_d}{d}\right)^2 = \cos^4\theta_n\left[\left(\frac{u_D}{D_n}\right)^2 + \left(\frac{u_L}{L}\right)^2\right] + \left(\frac{u_\lambda}{\lambda}\right)^2 . $$ {#eq:xry-cd-uncertainty}
 
-The factor $\cos^4\theta_n$ makes the large angles forgiving: at $\theta = \qty{55}{°}$ an error of 1 percent in $D_n$ or $L$ gives only 0.33 percent in $d$. But the wavelength enters in full, and no choice of angle reduces its share.
+The factor $\cos^4\theta_n$ makes the large angles forgiving. At $\theta = \qty{55}{°}$ an error of 1 percent in $D_n$ or $L$ gives only 0.33 percent in $d$. But the wavelength enters in full, and no choice of angle reduces its share.
 
 ## The lab
 
@@ -64,11 +64,11 @@ The factor $\cos^4\theta_n$ makes the large angles forgiving: at $\theta = \qty{
 | CD | 2 | 80.0 | 228.5 | $\qty{55.00}{°}$ | 1.587 | 0.025 |
 | DVD | 1 | 60.0 | 229.0 | $\qty{62.34}{°}$ | 0.734 | 0.012 |
 
-*Results.* For the second order of the CD, @eq:xry-cd-uncertainty has the three parts $\qty{0.002}{\micro m}$ from $D_2$, $\qty{0.007}{\micro m}$ from $L$ and $\qty{0.024}{\micro m}$ from $\lambda$, so $d = (1.587 \pm 0.025)\ \mathrm{\mu m}$. This lies $\qty{0.013}{\micro m}$ below the $\qty{1.6}{\micro m}$ of the standard, inside its tolerance of $\pm\qty{0.1}{\micro m}$ [@ecma130]. The DVD gives $d = (0.734 \pm 0.012)\ \mathrm{\mu m}$, against $(0.74 \pm 0.03)\ \mathrm{\mu m}$ [@ecma267]. @fig:xry-cd-result shows the three readings with the lines of the two standards.
+*Results.* For the second order of the CD, @eq:xry-cd-uncertainty has three parts. They are $\qty{0.002}{\micro m}$ from $D_2$, $\qty{0.007}{\micro m}$ from $L$ and $\qty{0.024}{\micro m}$ from $\lambda$, so $d = (1.587 \pm 0.025)\ \mathrm{\mu m}$. This lies $\qty{0.013}{\micro m}$ below the $\qty{1.6}{\micro m}$ of the standard, inside its tolerance of $\pm\qty{0.1}{\micro m}$ [@ecma130]. The DVD gives $d = (0.734 \pm 0.012)\ \mathrm{\mu m}$, against $(0.74 \pm 0.03)\ \mathrm{\mu m}$ [@ecma267]. @fig:xry-cd-result shows the three readings with the lines of the two standards.
 
 *Doubts.* The first and the second order of the CD share $L$ and $\lambda$, so their errors are correlated, with a coefficient of 0.80. Their mean has $u_d = \qty{0.029}{\micro m}$, more than the second order by itself, because the share of $\lambda$ does not average down. Their difference is almost free of $\lambda$: $(0.016 \pm 0.022)\ \mathrm{\mu m}$, so the two orders agree. The wavelength is the largest error, and the record shows it. In the model the laser has $\qty{655}{nm}$, so every $d$ above is 0.8 percent low. This is less than its uncertainty, and nothing in the readings reveals it. The depth of the tracks under the plastic moves each spot outwards by less than $\qty{1}{mm}$, which is inside $u_D$.
 
-*Your record.* Make the same table with your readings. If you built the phone spectrometer of @lab:cri-phone-spectrometer, measure the wavelength of your laser with it to about $\qty{1}{nm}$, and see how $u_d$ falls. A green pointer at $\qty{532}{nm}$ has a third order on the CD, but it leaves at $\qty{85.95}{°}$, almost along the disc, and misses the card.
+*Your record.* Make the same table with your readings. If you built the phone spectrometer of @lab:cri-phone-spectrometer, measure the wavelength of your laser with it to about $\qty{1}{nm}$, and see how $u_d$ falls. A green pointer at $\qty{532}{nm}$ has a third order on the CD. But it leaves at $\qty{85.95}{°}$, almost along the disc, and misses the card.
 
 ::: safety
 Use only a laser pointer of class 2, below $\qty{1}{mW}$, with a label. Never point it at an eye, at a person or at an animal. Never look along the beam or at its reflection from the disc. Keep the beam a few centimetres above the table, and keep your eyes above the level of the beam and its orders. Switch the laser off before you move the disc or the card, and before you bend down to the table.

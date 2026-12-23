@@ -2,17 +2,17 @@
 title: Fusion in the core
 ---
 
-Eddington's idea needs two protons to touch, and protons push each other away. So how does fusion happen at all, and why is it slow enough to last for billions of years? This section follows the reactions in the core of the Sun. Then it weighs what goes in against what comes out, and finds how long the fuel lasts.
+Eddington's idea needs two protons to touch, and protons push each other away. So how does fusion happen at all, and why is it slow enough to last for billions of years? This section follows the reactions in the core, weighs what goes in against what comes out, and finds how long the fuel lasts.
 
 ## A wall of charge
 
 Two protons repel each other by the Coulomb force. To fuse, they must come within about $\qty{2}{fm}$ of each other, where the strong nuclear force takes over. At that distance the energy of the repulsion is
 $$ U = \frac{\alpha \hbar c}{r} , $$ {#eq:str-coulomb-barrier}
-since $e^2/(4\pi\varepsilon_0) = \alpha \hbar c$. With $r = \qty{2e-15}{m}$ this is $U = \qty{1.15e-13}{J}$, or $\qty{0.72}{MeV}$. The protons of the core have far less. At the central temperature of $\qty{1.56e7}{K}$, which @sec:str-interior finds, a typical energy is $k_\mathrm{B} T = \const{k_B} \times \qty{1.56e7}{K} = \qty{2.15e-16}{J}$, or $\qty{1.34}{keV}$. The wall is about 530 times higher.
+since $e^2/(4\pi\varepsilon_0) = \alpha \hbar c$. With $r = \qty{2e-15}{m}$ this is $U = \qty{1.15e-13}{J}$, or $\qty{0.72}{MeV}$. The protons of the core have far less. At the central temperature of $\qty{1.56e7}{K}$, which @sec:str-interior finds, a typical energy is $k_\mathrm{B} T = \const{k_B} \times \qty{1.56e7}{K} = \qty{2.15e-16}{J}$, or $\qty{1.34}{keV}$, so the wall is about 530 times higher.
 
-A few protons are much faster than the typical one, but not nearly enough. In a gas the share of particles with an energy above $U$ falls roughly as $e^{-U/k_\mathrm{B}T}$. For $U/k_\mathrm{B}T = 530$ this is about $10^{-230}$. The Sun holds about $10^{57}$ protons, so by this count not one of them would ever climb the wall.
+A few protons are much faster than the typical one, but not nearly enough. In a gas the share of particles with an energy above $U$ falls roughly as $e^{-U/k_\mathrm{B}T}$, and for $U/k_\mathrm{B}T = 530$ this is about $10^{-230}$. The Sun holds about $10^{57}$ protons, so by this count not one of them would ever climb the wall.
 
-Quantum physics opens a way through. In 1928 George Gamow showed that a particle can pass through a barrier that it has too little energy to climb [@gamow1928]. This tunnelling explained the alpha decay of heavy nuclei. The chance falls steeply as the barrier gets higher and wider, but it is not zero. In 1929 Robert Atkinson and Fritz Houtermans applied it to protons in the stars [@atkinson1929]. Most fusions come from protons with an energy near $\qty{6}{keV}$, between the many slow ones that seldom tunnel and the few fast ones [@carroll2007]. Even so, a fusion is rare, and the Sun burns slowly.
+Quantum physics opens a way through. In 1928 George Gamow showed that a particle can pass through a barrier that it has too little energy to climb [@gamow1928]. This tunnelling explained the alpha decay of heavy nuclei. Its chance falls steeply as the barrier gets higher and wider, but it is not zero. In 1929 Robert Atkinson and Fritz Houtermans applied it to protons in the stars [@atkinson1929]. Most fusions come from protons with an energy near $\qty{6}{keV}$, between the many slow ones that seldom tunnel and the few fast ones [@carroll2007]. Even so, a fusion is rare, and the Sun burns slowly.
 
 ## The proton-proton chain
 
@@ -24,7 +24,7 @@ The first two steps happen twice for each third step. In all, four protons becom
 The proton-proton chain. Red circles are protons and grey circles are neutrons. Two protons join into a deuteron, and one of them turns into a neutron, giving out a positron and a neutrino. A third proton makes helium-3. Two nuclei of helium-3 make one of helium-4 and give back two protons. The first two steps happen twice for each helium nucleus.
 :::
 
-The first step is the bottleneck. While the two protons touch, one of them must turn into a neutron, and only the weak force can do that. It almost never happens in the short time of a touch. On average a proton in the core of the Sun waits billions of years for it [@carroll2007]. The deuteron that it makes captures a proton within seconds, and the rest of the chain follows. This slow first step is why the Sun shines steadily for billions of years and does not explode.
+The first step is the bottleneck. While the two protons touch, one of them must turn into a neutron, and only the weak force can do that. So it almost never happens in the short time of a touch. On average a proton in the core of the Sun waits billions of years for it [@carroll2007]. The deuteron that it makes captures a proton within seconds, and the rest of the chain follows. This slow first step is why the Sun shines steadily for billions of years and does not explode.
 
 The chain has two side branches. Helium-3 can also join a helium-4 nucleus and make beryllium-7. Beryllium-7 then captures an electron or, rarely, a proton, and both ways end in two nuclei of helium-4. These branches make few nuclei in the Sun, but their neutrinos have more energy. @sec:str-interior uses them to look into the core.
 
@@ -38,7 +38,7 @@ So 0.7 percent of the mass of the protons turns into energy, @fig:str-mass-bar. 
 The mass of four protons against the mass of one helium-4 nucleus, in atomic mass units [@mohr2025]. The helium nucleus is lighter by $\qty{0.0276}{u}$, 0.7 percent of the mass. On bars of this length the difference is too small to see. The right side shows only the ends of the bars, from $\qty{3.98}{u}$ to $\qty{4.04}{u}$, drawn about ninety times larger.
 :::
 
-The two positrons add a little more. Each one soon meets an electron of the gas, and the pair turns into gamma rays. Count the two electrons with the protons, and the whole energy is the mass of four hydrogen atoms minus that of one helium atom. That is $\qty{26.73}{MeV}$ for each helium nucleus, 0.71 percent of the mass, the number of @sec:str-energy-source. The neutrinos leave the Sun at once and carry about 2 percent of it with them. The rest heats the core.
+The two positrons add a little more. Each one soon meets an electron of the gas, and the pair turns into gamma rays. Count the two electrons with the protons, and the whole energy is the mass of four hydrogen atoms minus that of one helium atom. That is $\qty{26.73}{MeV}$ for each helium nucleus, 0.71 percent of the mass, the number of @sec:str-energy-source. The neutrinos leave the Sun at once and carry about 2 percent of it with them, while the rest heats the core.
 
 ::: example ex:str-mass-loss (The mass that the Sun loses)
 The Sun sends out $L_\odot = \qty{3.828e26}{W}$. How much mass does it turn into energy each second, and how much hydrogen does it burn? Take 0.71 percent of the mass of hydrogen as the energy.
@@ -52,7 +52,7 @@ At this rate the Sun has burned $\qty{6.0e11}{kg/s} \times \qty{1.44e17}{s} = \q
 
 ## How long the Sun will last
 
-The Sun cannot burn all its hydrogen. Fusion needs the heat and the density of the core, and the gas of the outer layers never comes down to it. Models of the Sun say that its present stage ends when about a tenth of its mass has turned into helium [@carroll2007]. The time that a star spends burning hydrogen in its core is its **main-sequence lifetime**. Chapter 8 shows where the name comes from.
+The Sun cannot burn all its hydrogen. Fusion needs the heat and the density of the core, and the gas of the outer layers never comes down to it. Models of the Sun say that its present stage ends when about a tenth of its mass has turned into helium [@carroll2007]. The time that a star spends burning hydrogen in its core is its **main-sequence lifetime**, and Chapter 8 shows where the name comes from.
 
 ::: example ex:str-lifetime (The lifetime of the Sun)
 Suppose that the Sun turns a tenth of its mass into helium, with 0.71 percent of that mass going into energy. How long does it last at today's power?
@@ -62,7 +62,7 @@ $$ t = \frac{E}{L_\odot} = \frac{\qty{1.27e44}{J}}{\qty{3.828e26}{W}} = \qty{3.3
 or $\qty{1.05e10}{yr}$. The Sun is $\qty{4.57e9}{yr}$ old, so it is a little less than halfway through.
 :::
 
-Ten billion years is far longer than coal or gravity can give, and this time fits the age of the rocks. Other stars follow the same rule: the lifetime goes as the fuel over the power, $M/L$. A star of 10 solar masses that is 5000 times as luminous as the Sun lasts $10/5000$ of ten billion years, about 20 million years. A small star of 0.2 solar masses shines with 0.005 times the luminosity of the Sun. It lasts hundreds of billions of years, far longer than the age of the Universe.
+Ten billion years is far longer than coal or gravity can give, and this time fits the age of the rocks. Other stars follow the same rule: the lifetime goes as the fuel over the power, $M/L$. A star of 10 solar masses that is 5000 times as luminous as the Sun lasts $10/5000$ of ten billion years, about 20 million years. A small star of 0.2 solar masses shines with 0.005 times the luminosity of the Sun, so it lasts hundreds of billions of years. That is far longer than the age of the Universe.
 
 ## The CNO cycle
 

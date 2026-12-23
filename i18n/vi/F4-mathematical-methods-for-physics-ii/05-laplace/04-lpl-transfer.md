@@ -1,7 +1,7 @@
 ---
 title: Hàm truyền
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/04-lpl-transfer.md
-source_hash: "597a4cd5"
+source_hash: "77a965c1"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,12 +43,12 @@ Khi nào bật một hệ lên là an toàn? Gọi hệ là ổn định nếu �
 
 Cực trên trục ảo là trường hợp ranh giới. Cặp cực tại $\pm i\omega_0$ ngân mãi sau cú hích, như dao động tử không ma sát. Hệ đó cũng không ổn định. Lực kích thích ở $\omega_0$ đặt thêm một cặp nữa lên đúng những điểm ấy, và cực kép cho đáp ứng tăng theo $t\sin\omega_0 t$ (@exr:lpl-resonance). Cực ở nửa mặt phẳng phải làm mọi nhiễu nhỏ lớn dần.
 
-::: example ex:lpl-unstable (Cây gậy dựng đứng trên đầu)
+::: example ex:lpl-unstable (Cây gậy dựng thăng bằng trên một đầu)
 Một quả cầu nhỏ và nặng nằm trên đỉnh cây gậy nhẹ dài $l = \qty{2.4525}{m}$, đứng trên một trục quay. Với góc nghiêng nhỏ $\theta$, ta có $\theta'' = (g/l)\,\theta + u$, trong đó $u$ là gia tốc góc do cú đẩy. Tìm hàm truyền và các cực của nó. Gậy bắt đầu đứng yên ở $\theta_0 = \qty{1}{mrad}$, không bị đẩy. Khi nào góc nghiêng đạt \qty{100}{mrad}?
 
 *Ước lượng.* Với $g = \qty{9.81}{m/s^2}$, ta có $g/l = \qty{4.00}{s^{-2}}$. Trọng lực kéo quả cầu xa phương thẳng đứng hơn, nên góc nghiêng sẽ tăng như $e^{2t}$, với $t$ tính bằng giây. Nếu $\theta \approx \tfrac{1}{2}\theta_0 e^{2t}$, hệ số $100$ đòi hỏi $e^{2t} \approx 200$, nên $t \approx \ln(200)/2 \approx \qty{2.6}{s}$.
 
-*Lời giải.* Khi đứng yên, $s^2\,\Theta = 4\,\Theta + U$, nên $H(s) = 1/(s^2 - 4)$, với các cực tại $s = \pm\qty{2}{s^{-1}}$. Cực tại $+2$ nằm ở nửa mặt phẳng phải, nên gậy không ổn định. Khi gậy đổ tự do từ $\theta_0$, các giá trị ban đầu đi vào qua @eq:lpl-second:
+*Lời giải.* Ở đây $\Theta(s)$ là biến đổi của góc nghiêng, không phải hàm bậc thang $\Theta(t)$ ở Chương 4. Khi đứng yên, $s^2\,\Theta = 4\,\Theta + U$, nên $H(s) = 1/(s^2 - 4)$, với các cực tại $s = \pm\qty{2}{s^{-1}}$. Cực tại $+2$ nằm ở nửa mặt phẳng phải, nên gậy không ổn định. Khi gậy đổ tự do từ $\theta_0$, các giá trị ban đầu đi vào qua @eq:lpl-second:
 $$ s^2\Theta - s\,\theta_0 - 4\,\Theta = 0 , \qquad \Theta = \frac{s\,\theta_0}{s^2 - 4} = \frac{\theta_0}{2}\Bigl(\frac{1}{s - 2} + \frac{1}{s + 2}\Bigr) . $$
 Vậy $\theta(t) = \theta_0\cosh 2t$. Góc nghiêng đạt $100\,\theta_0$ tại $t = \operatorname{arccosh}(100)/2 = \qty{2.6491}{s}$ (@fig:lpl-unstable).
 
@@ -56,7 +56,7 @@ Vậy $\theta(t) = \theta_0\cosh 2t$. Góc nghiêng đạt $100\,\theta_0$ tại
 :::
 
 ::: figure fig:lpl-unstable {fig=f4-05-unstable width=1}
-Cây gậy dựng đứng trên đầu. (a) Gậy nghiêng với quả cầu trên đỉnh. (b) Các cực của $H = 1/(s^2 - 4)$ tại $\pm 2$, một cực ở nửa mặt phẳng trái ổn định (tô màu) và một cực ở nửa phải. (c) Góc nghiêng $\theta_0\cosh 2t$ từ $\theta_0 = \qty{1}{mrad}$, đạt \qty{100}{mrad} tại \qty{2.65}{s} (chấm).
+Cây gậy dựng thăng bằng trên một đầu. (a) Gậy nghiêng với quả cầu trên đỉnh. (b) Các cực của $H = 1/(s^2 - 4)$ tại $\pm 2$, một cực ở nửa mặt phẳng trái ổn định (tô màu) và một cực ở nửa phải. (c) Góc nghiêng $\theta_0\cosh 2t$ từ $\theta_0 = \qty{1}{mrad}$, đạt \qty{100}{mrad} tại \qty{2.65}{s} (chấm).
 :::
 
 ## Đáp ứng bậc thang

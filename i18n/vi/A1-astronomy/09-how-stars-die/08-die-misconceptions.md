@@ -9,11 +9,11 @@ reviewed_by: ""
 Siêu tân tinh, sao xung và lỗ đen nằm xa ngoài đời sống hằng ngày, và phim ảnh lẫn tin tức thường nói sai về chúng. Mỗi khung dưới đây nêu một ý tưởng sai, nói vì sao nó sai và chỉ đến mục giải quyết nó.
 
 ::: misconception mis:die-sun-supernova (Mặt Trời sẽ nổ thành siêu tân tinh)
-"Một ngày nào đó Mặt Trời sẽ nổ tung." Một ngôi sao nổ khi lõi của nó vượt quá giới hạn mà các electron đỡ được, $1.44\,M_\odot$. Chỉ những sao sinh ra với hơn chừng $8\,M_\odot$ mới tới được mức đó [@woosley2002]. Mặt Trời phồng lên thành sao khổng lồ đỏ, bỏ lại các lớp ngoài và kết thúc thành một sao lùn trắng $0.54\,M_\odot$ theo mô hình MIST [@choi2016], thấp hơn nhiều so với giới hạn, @sec:die-giants và @sec:die-white-dwarfs. Một sao lùn trắng vẫn có thể nổ, nhưng chỉ khi có một sao bạn rót thêm khối lượng cho nó, @sec:die-supernovae, mà Mặt Trời thì không có sao bạn.
+"Một ngày nào đó Mặt Trời sẽ nổ tung." Một ngôi sao nổ khi lõi của nó vượt quá giới hạn mà các electron đỡ được, $1.44\,M_\odot$. Chỉ những sao sinh ra với hơn chừng $8\,M_\odot$ mới tới được mức đó [@woosley2002]. Mặt Trời phồng lên thành sao khổng lồ đỏ, bỏ lại các lớp ngoài và kết thúc thành một sao lùn trắng $0.54\,M_\odot$ theo mô hình MIST [@choi2016], thấp hơn nhiều so với giới hạn, @sec:die-giants và @sec:die-white-dwarfs. Một sao lùn trắng vẫn có thể nổ, nhưng chỉ khi có một sao đồng hành rót thêm khối lượng cho nó, @sec:die-supernovae, mà Mặt Trời thì không có sao đồng hành.
 :::
 
 ::: misconception mis:die-all-black-holes (Mọi ngôi sao đều kết thúc thành lỗ đen)
-"Khi một ngôi sao chết, nó sụp thành lỗ đen." Phần lớn các ngôi sao kết thúc êm hơn thế. Người ta cho rằng hơn 97 phần trăm số sao trong thiên hà của chúng ta sẽ kết thúc thành sao lùn trắng [@fontaine2001]. Sirius A, ngôi sao sáng nhất trên bầu trời đêm, có $2.06\,M_\odot$ [@bond2017], thấp hơn nhiều so với $8\,M_\odot$, nên nó cũng sẽ thành sao lùn trắng, như sao bạn Sirius B. Trong số các sao nặng hơn, nhiều sao để lại một sao neutron. Chỉ một lõi còn nặng hơn chừng hai đến ba khối lượng Mặt Trời mới thành lỗ đen, @sec:die-black-holes.
+"Khi một ngôi sao chết, nó sụp thành lỗ đen." Phần lớn các ngôi sao kết thúc êm hơn thế. Người ta cho rằng hơn 97 phần trăm số sao trong thiên hà của chúng ta sẽ kết thúc thành sao lùn trắng [@fontaine2001]. Sirius A, ngôi sao sáng nhất trên bầu trời đêm, có $2.06\,M_\odot$ [@bond2017], thấp hơn nhiều so với $8\,M_\odot$, nên nó cũng sẽ thành sao lùn trắng, như sao đồng hành Sirius B. Trong số các sao nặng hơn, nhiều sao để lại một sao neutron. Chỉ một lõi còn nặng hơn chừng hai đến ba khối lượng Mặt Trời mới thành lỗ đen, @sec:die-black-holes.
 :::
 
 ::: misconception mis:die-black-hole-suck (Lỗ đen hút mọi thứ quanh nó)

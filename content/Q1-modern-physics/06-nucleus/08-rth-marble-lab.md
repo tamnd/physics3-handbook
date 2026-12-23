@@ -14,7 +14,7 @@ $$ {#eq:rth-marble-hits}
 
 This holds when the shape lies well inside the board and each marble hits at most once. The hit share tells the width of the shape across the lines, not its form. A disc of diameter $\qty{10}{cm}$ and a square of side $\qty{10}{cm}$ that faces the marbles give the same share.
 
-The form shows in the angles. A hard marble that hits a fixed wall leaves it as light leaves a mirror. For a disc, a marble with the impact parameter $b$ meets the edge where the normal makes the angle $\alpha$ with its line, with $b = a\sin\alpha$. It turns by $\theta = 180° - 2\alpha$, so
+The form shows in the angles. A hard marble that hits a fixed wall leaves it as light leaves a mirror. For a disc, a marble with the impact parameter $b$ meets the edge where the normal makes the angle $\alpha$ with its line. Then $b = a\sin\alpha$. It turns by $\theta = 180° - 2\alpha$, so
 
 $$
 b = a\cos\frac{\theta}{2}.

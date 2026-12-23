@@ -26,10 +26,10 @@ The Earth goes round the Sun at the distance $a = \qty{1.496e8}{km}$ in $T = 365
 *Meaning.* The exponent is 3/2 within 0.3 %, as Kepler's third law and Chapter 4 give. Two points of a power law far apart fix the exponent well. Two points close together, or with scatter, fix it poorly.
 :::
 
-@fig:pwl-planets draws the example. The two sides of the triangle are the run and the rise in powers of ten, and the other six planets lie on the same line.
+@fig:pwl-planets draws the example. The flat side of the triangle is the run and the upright side is the rise, both in powers of ten. The third side joins the Earth and Neptune, and its slope is the exponent. The other six planets lie on this line too.
 
 ::: figure fig:pwl-planets {fig=f1-09-planets width=0.8}
-The period of the eight planets against the size of their orbit, on log-log axes. The triangle in the accent joins the Earth and Neptune. Its sides are the changes in the logarithms, and their ratio is the exponent.
+The period of the eight planets against the size of their orbit, on log-log axes. The triangle in the accent joins the Earth and Neptune. Its flat and upright sides are the changes in the logarithms, and their ratio is the slope of the third side.
 :::
 
 To read a slope from a printed log-log plot, do not count millimetres on the page. Read the values of two points far apart on the line, and use @eq:pwl-two-points. The two axes of a log-log plot often have decades of different lengths, so a slope of 1 is not always a line at 45 degrees.
@@ -42,10 +42,10 @@ Is every straight line on a log-log plot a power law? @fig:pwl-three-laws answer
 Three made-up laws: a power law, a log-normal curve and a power law with an exponential cut-off. Left: over one decade, all three look like straight lines. Right: over four decades, they part.
 :::
 
-Over the decade from 1 to 10, the three curves differ by less than 12 % at every point. On log axes 12 % is 0.05 in $\log_{10} y$, a small fraction of the decade. So all three look straight, with nearly the same slope. Over four decades the difference is large. At $x = 10^{4}$ the log-normal curve lies 44 times below the power law, and the cut-off curve has dropped off the graph.
+Over the decade from 1 to 10, the three curves differ by at most about 12 % at every point. On log axes 12 % is 0.05 in $\log_{10} y$, a small fraction of the decade. So all three look straight, with nearly the same slope. Over four decades the difference is large. At $x = 10^{4}$ the log-normal curve lies 44 times below the power law, and the cut-off curve has dropped off the graph.
 
 The *local slope* of a curve on a log-log plot is the slope of its tangent,
-$$ \alpha_\text{loc} = \frac{d \ln y}{d \ln x} . $$ {#eq:pwl-local-slope}
+$$ \alpha_\text{loc} = \frac{\mathrm{d} \ln y}{\mathrm{d} \ln x} . $$ {#eq:pwl-local-slope}
 It is the same at every $x$ only for a power law. For the log-normal curve of the figure it is $-1 - (\ln x)/9$. It changes from $-1$ at $x = 1$ to $-1.26$ at $x = 10$, and the eye does not see the bend. Clauset, Shalizi and Newman found that a log-normal can look like a power law over several decades, and that the two are hard to tell apart in data [@clauset2009].
 
 So a straight line on a log-log plot is evidence of a power law, but weak evidence. It is stronger when the line holds over many decades and when a model predicts the exponent. A line over one decade shows only that the local slope changes little over that decade.

@@ -24,7 +24,7 @@ reviewed_by: ""
 - Sao xung. Bell tìm ra sao xung đầu tiên năm 1967, với chu kì 1,337 s (@fig:die-first-pulsar). Một sao lùn trắng sẽ văng tung ra ở chu kì của sao xung Con Cua, 33 ms; sao neutron thì không (@ex:die-breakup). Sao xung là một sao neutron đang quay, có các chùm tia quét qua Trái Đất (@fig:die-lighthouse, @fig:die-ppdot).
 - Quay chậm dần. Sao xung chu kì $P$ trữ $E_\mathrm{rot} = 2\pi^2 I/P^2$ (@eq:die-rotational-energy) và mất năng lượng đó với tốc độ $\dot E = 4\pi^2 I \dot P/P^3$ (@eq:die-spin-down-power). Sao xung Con Cua mất $\qty{4.3e31}{W}$ (@ex:die-crab-power), đủ để thắp sáng tinh vân của nó. Tuổi tính từ $\tau_\mathrm{c} = P/(2\dot P)$ (@eq:die-characteristic-age) ra khoảng 1280 năm, so với 972 năm kể từ 1054 (@sec:die-crab-lab). Sao xung kép cho thấy quỹ đạo co lại đúng như thuyết tương đối rộng dự đoán.
 - Lỗ đen. Ánh sáng không thể thoát ra từ bên trong bán kính Schwarzschild $R_\mathrm{S} = 2GM/c^2$ (@eq:die-schwarzschild-radius): 2,95 km với Mặt Trời (@ex:die-schwarzschild-sun, @fig:die-rs-mass). Lõi sụp đổ nặng hơn hai hay ba lần Mặt Trời sẽ thành lỗ đen.
-- Bằng chứng. Cygnus X-1 chứa một lỗ đen $21\,M_\odot$ (@fig:die-cygx1). LIGO bắt được sóng của hai lỗ đen sáp nhập năm 2015 (@fig:die-gw150914). Kính thiên văn Chân trời Sự kiện đã thấy các vòng sáng quanh M87* và Sgr A* (@fig:die-eht), đúng cỡ mà $R_\mathrm{S}$ dự đoán.
+- Bằng chứng. Cygnus X-1 chứa một lỗ đen $21\,M_\odot$ (@fig:die-cygx1). LIGO bắt được sóng của hai lỗ đen hợp nhất năm 2015 (@fig:die-gw150914). Kính thiên văn Chân trời Sự kiện đã thấy các vòng sáng quanh M87* và Sgr A* (@fig:die-eht), đúng cỡ mà $R_\mathrm{S}$ dự đoán.
 
 | Đại lượng | Kí hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |

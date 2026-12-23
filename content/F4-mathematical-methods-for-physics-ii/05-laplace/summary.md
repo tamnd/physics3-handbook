@@ -15,6 +15,13 @@ title: Summary
 - A system at rest has $Y(s) = H(s)\,X(s)$. The transfer function $H$ is the transform of the impulse response, and it does not depend on the input. Convolution in time is a product in $s$.
 - The poles of a response are the roots of the denominator of $H$. A system is stable if and only if they all lie in the left half plane. A stick balanced on its end, $\theta'' = 4\theta$, has a pole at $+2$, and its tilt grows from \qty{1}{mrad} to \qty{100}{mrad} in \qty{2.6491}{s}.
 - The step response is $H(s)/s$. When all the poles of $sY$ lie on the left, the final value is $\lim_{s \to 0} sY = H(0)$, and the value at the start is $\lim_{s \to \infty} sY$. On the circuit of the opening the capacitor ends at \qty{5}{V}, and the resistor peaks at \qty{2.0854}{V} at \qty{0.416}{ms} and ends at zero.
+- A delay by $d$ multiplies the transform by $e^{-sd}$, and keeps the poles. A square pulse is the difference of two shifted steps, $V_0\bigl(e^{-sd} - e^{-s(d + T)}\bigr)/s$.
+- The convolution $h * x$ is a sum of delayed kicks, and its transform is the product $HX$. An input of any shape thus meets the same $H$.
+- A pulse of \qty{5.0}{V} for \qty{1.0}{ms} on an RC circuit with $\tau = \qty{1.0}{ms}$ is the difference of two shifted charging curves. It peaks at $5(1 - e^{-1}) = \qty{3.1606}{V}$ as the pulse ends, and falls to \qty{1.1627}{V} a millisecond later.
+- In $s$, a resistor, a coil and a capacitor have the impedances $R$, $sL$ and $1/(sC)$. A start is a source, such as $v_0/s$. A divider then gives $H_C = 1/(LC\,s^2 + RC\,s + 1)$ with no differential equation.
+- The poles $-\alpha \pm \sqrt{\alpha^2 - \omega_0^2}$ have the product $\omega_0^2$. Below $R_\mathrm{c} = 2\sqrt{L/C} = \qty{632.46}{\Omega}$ they lie on the circle of the radius $\omega_0$ and the step rings. At $R_\mathrm{c}$ they meet at $-\omega_0$, and above it they split along the real axis and the step creeps.
+- After the step of \qty{5.0}{V}, the current in the circuit of the opening is $16.667\,e^{-\alpha t}\sin\omega_\mathrm{d}t$ milliamperes, with its peak \qty{10.427}{mA} at \qty{0.41635}{ms}.
+- A ring gives its poles back: $\omega_\mathrm{d} = 2\pi/T_\mathrm{d}$ and $\alpha = \Lambda/T_\mathrm{d}$. Model samples every \qty{110}{\mu s} give $T_\mathrm{d} = \qty{2.0941}{ms}$ and $\Lambda = 2.0943$, so $\alpha = \qty{1000.1}{s^{-1}}$, $\omega_\mathrm{d} = \qty{3000.4}{s^{-1}}$ and a total resistance of \qty{200.0}{\Omega}.
 
 ## Symbols
 
@@ -38,3 +45,11 @@ title: Summary
 | $h(t)$ | the impulse response | @sec:lpl-transfer |
 | $X(s)$ | the transform of the input $x(t)$ | @sec:lpl-transfer |
 | $Y(s)$ | the transform of the output $y(t)$ | @sec:lpl-transfer |
+| $d$ | the delay of a signal or a pulse | @sec:lpl-shifts |
+| $T$ | the length of a pulse | @sec:lpl-shifts |
+| $Z(s)$ | the impedance | @sec:lpl-circuits |
+| $I(s)$ | the transform of a current | @sec:lpl-circuits |
+| $R_\mathrm{c}$ | the critical resistance $2\sqrt{L/C}$ | @sec:lpl-circuits |
+| $Q$ | the quality factor $\omega_0/2\alpha$ of an RLC circuit | @sec:lpl-circuits |
+| $T_\mathrm{d}$ | the period of a damped ring | @sec:lpl-rlc-lab |
+| $\Lambda$ | the logarithmic decrement | @sec:lpl-rlc-lab |

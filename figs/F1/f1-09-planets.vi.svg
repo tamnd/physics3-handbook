@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.94pt" height="203.04pt" viewBox="0 0 257.94 203.04">
 <!-- figure f1-09-planets from figs/F1/f1-09-planets.py, function planets; fig:pwl-planets -->
-<metadata id="m3-figure">{"name": "f1-09-planets", "source": "figs/F1/f1-09-planets.py", "function": "planets", "labels": ["fig:pwl-planets"], "sha256": "40280f2883b5807685243d3439ce0a14097f2b12c3b6b7c02222d1953f431a12", "sidecar": "17126c5a41d580e64505f52a6a50d43e7183539e73a3491e4b155434f5b7e5dc", "alt": "A graph on log axes of the period T in days, from 10 to 100 000 up, against the size a of the orbit in kilometres, from 10 million to 10 billion across. Eight dots lie on a straight line from Mercury at the lower left to Neptune at the upper right. The dots of the Earth and of Neptune are in the accent and are marked. A right triangle in the accent joins them: its flat side, from the Earth to below Neptune, is marked 1.480, and its upright side, up to Neptune, is marked 2.214."}</metadata>
+<metadata id="m3-figure">{"name": "f1-09-planets", "source": "figs/F1/f1-09-planets.py", "function": "planets", "labels": ["fig:pwl-planets"], "sha256": "bfbc50ac79e41fa24fa9763dbed580a2f4e52717810b5b31cb86c873da2db3d9", "sidecar": "cd32ed878a531ec740286d936e91c7f30c24949d306b431eeebe4849bad06dd4", "alt": "A graph on log axes of the period T in days, from 10 to 100 000 up, against the size a of the orbit in kilometres, from 10 million to 10 billion across. Eight dots lie on a straight line from Mercury at the lower left to Neptune at the upper right. The dots of the Earth and of Neptune are in the accent and are marked. A right triangle in the accent joins them: its flat side, from the Earth to below Neptune, is marked 1.480, its upright side, up to Neptune, is marked 2.214, and its third side is a thin line from the Earth to Neptune through the dots between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -161,6 +161,7 @@
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 42.24 -56.38 L 45.21 -56.38 " transform="matrix(0.995, 0, 0, -0.995, -23.642, 1.511)"/>
 <path fill="none" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 42.24 -15.9 L 45.21 -15.9 " transform="matrix(0.995, 0, 0, -0.995, -23.642, 1.511)"/>
 <path fill="none" stroke-width="0.797" stroke="#a1381b" stroke-miterlimit="10" d="M 132.46 -114.55 L 244.24 -114.55 L 244.24 -24.95 " transform="matrix(0.995, 0, 0, -0.995, -23.642, 1.511)"/>
+<path fill="none" stroke-width="0.498" stroke="#a1381b" stroke-miterlimit="10" d="M 132.46 -114.55 L 244.24 -24.95 " transform="matrix(0.995, 0, 0, -0.995, -23.642, 1.511)"/>
 <path fill="#1f2328" d="M 79.3 140.41 C 79.3 139.25 78.37 138.32 77.22 138.32 C 76.07 138.32 75.14 139.25 75.14 140.41 C 75.14 141.55 76.07 142.49 77.22 142.49 C 78.37 142.49 79.3 141.55 79.3 140.41 Z M 79.3 140.41 "/>
 <path fill="#1f2328" d="M 99.7 124.01 C 99.7 122.86 98.77 121.93 97.62 121.93 C 96.47 121.93 95.54 122.86 95.54 124.01 C 95.54 125.16 96.47 126.1 97.62 126.1 C 98.77 126.1 99.7 125.16 99.7 124.01 Z M 99.7 124.01 "/>
 <path fill="#a1381b" d="M 110.28 115.52 C 110.28 114.37 109.35 113.44 108.2 113.44 C 107.05 113.44 106.12 114.37 106.12 115.52 C 106.12 116.67 107.05 117.6 108.2 117.6 C 109.35 117.6 110.28 116.67 110.28 115.52 Z M 110.28 115.52 "/>
@@ -268,21 +269,21 @@
 <use xlink:href="#glyph-2-14" x="100.194" y="110.219"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-15" x="157.1" y="28.213"/>
-<use xlink:href="#glyph-2-16" x="161.428" y="28.213"/>
-<use xlink:href="#glyph-2-17" x="165.506" y="28.213"/>
+<use xlink:href="#glyph-2-15" x="159.555" y="19.031"/>
+<use xlink:href="#glyph-2-16" x="163.883" y="19.031"/>
+<use xlink:href="#glyph-2-17" x="167.961" y="19.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-18" x="172.235" y="28.213"/>
-<use xlink:href="#glyph-2-19" x="178.75" y="28.213"/>
-<use xlink:href="#glyph-2-11" x="182.828" y="28.213"/>
+<use xlink:href="#glyph-2-18" x="174.69" y="19.031"/>
+<use xlink:href="#glyph-2-19" x="181.205" y="19.031"/>
+<use xlink:href="#glyph-2-11" x="185.283" y="19.031"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-20" x="187.478" y="28.213"/>
-<use xlink:href="#glyph-2-21" x="193.296" y="28.213"/>
-<use xlink:href="#glyph-2-22" x="198.035" y="28.213"/>
-<use xlink:href="#glyph-2-4" x="202.506" y="28.213"/>
-<use xlink:href="#glyph-2-5" x="207.343" y="28.213"/>
+<use xlink:href="#glyph-2-20" x="189.932" y="19.031"/>
+<use xlink:href="#glyph-2-21" x="195.751" y="19.031"/>
+<use xlink:href="#glyph-2-22" x="200.49" y="19.031"/>
+<use xlink:href="#glyph-2-4" x="204.961" y="19.031"/>
+<use xlink:href="#glyph-2-5" x="209.798" y="19.031"/>
 </g>
 <g fill="#a1381b">
 <use xlink:href="#glyph-2-23" x="154.555" y="126.6"/>

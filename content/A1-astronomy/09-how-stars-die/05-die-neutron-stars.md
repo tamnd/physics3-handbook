@@ -29,7 +29,7 @@ A teaspoon holds $\qty{6.6e17}{kg/m^3} \times \qty{5e-6}{m^3} = \qty{3.3e12}{kg}
 @fig:die-density-ladder puts these densities on one scale. Each step up from water to the Sun, to a white dwarf and to a neutron star is a squeeze. The last step makes the whole star a single giant nucleus.
 
 ::: figure fig:die-density-ladder {fig=a1-09-density-ladder width=0.5}
-The mean density of matter, from water to a neutron star, on a log scale in kilograms per cubic metre. The marks are water, the Sun as a whole [@prsa2016], the centre of the Sun [@vinyoles2017], Sirius B [@bond2017], an atomic nucleus [@krane1988] and a neutron star of $1.4\,M_\odot$ and $\qty{12}{km}$. A gap of 140 million times lies between the white dwarf and the nucleus.
+The mean density of matter, from water to a neutron star, on a log scale in kilograms per cubic metre. The marks are water, the Sun as a whole [@prsa2016], the centre of the Sun [@vinyoles2017], Sirius B [@bond2017], an atomic nucleus [@krane1988] and a neutron star of $1.4\,M_\odot$ and $\qty{12}{km}$. The neutron star is 140 million times denser than the white dwarf.
 :::
 
 ## The first pulsar

@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-05-slice.py in Vietnamese.
+'(a)~the curve bends upward': '(a)~đường cong cong lên'
+'(b)~the curve bends downward': '(b)~đường cong cong xuống'
+'Two graphs of the temperature against the position in a wall, each falling to the right, with a thin slice marked in the middle. (a) The curve is steep on the left and flattens out. The arrow of heat into the left face of the slice is longer than the arrow out of the right face, and the slice is labelled warms. (b) The curve is flat on the left and gets steeper. The arrow into the slice is shorter than the arrow out of it, and the slice is labelled cools.': 'Hai đồ thị nhiệt độ theo vị trí trong tường, đều đi xuống về bên phải, với một lát mỏng được đánh dấu ở giữa. (a) Đường cong dốc ở bên trái rồi thoải dần. Mũi tên nhiệt đi vào mặt trái của lát dài hơn mũi tên đi ra khỏi mặt phải, và lát được ghi là ấm lên. (b) Đường cong thoải ở bên trái rồi dốc dần. Mũi tên đi vào lát ngắn hơn mũi tên đi ra, và lát được ghi là nguội đi.'
+'cools': 'nguội đi'
+'warms': 'ấm lên'

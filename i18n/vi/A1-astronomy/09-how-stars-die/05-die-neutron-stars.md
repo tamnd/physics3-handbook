@@ -1,7 +1,7 @@
 ---
 title: Sao neutron và sao xung
 source: content/A1-astronomy/09-how-stars-die/05-die-neutron-stars.md
-source_hash: 22ba285a
+source_hash: ee0fa2d3
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ Một thìa cà phê chứa $\qty{6.6e17}{kg/m^3} \times \qty{5e-6}{m^3} = \qty{
 @fig:die-density-ladder đặt các khối lượng riêng này trên cùng một thang. Mỗi bậc đi lên từ nước tới Mặt Trời, tới sao lùn trắng rồi sao neutron là một lần ép. Bậc cuối cùng biến cả ngôi sao thành một hạt nhân khổng lồ.
 
 ::: figure fig:die-density-ladder {fig=a1-09-density-ladder width=0.5}
-Khối lượng riêng trung bình của vật chất, từ nước tới sao neutron, trên thang logarit tính bằng kilôgam trên mét khối. Các mốc là nước, Mặt Trời nói chung [@prsa2016], tâm Mặt Trời [@vinyoles2017], Sirius B [@bond2017], hạt nhân nguyên tử [@krane1988] và sao neutron $1.4\,M_\odot$ bán kính $\qty{12}{km}$. Giữa sao lùn trắng và hạt nhân là một quãng trống 140 triệu lần.
+Khối lượng riêng trung bình của vật chất, từ nước tới sao neutron, trên thang logarit tính bằng kilôgam trên mét khối. Các mốc là nước, Mặt Trời nói chung [@prsa2016], tâm Mặt Trời [@vinyoles2017], Sirius B [@bond2017], hạt nhân nguyên tử [@krane1988] và sao neutron $1.4\,M_\odot$ bán kính $\qty{12}{km}$. Sao neutron đặc hơn sao lùn trắng 140 triệu lần.
 :::
 
 ## Sao xung đầu tiên
@@ -67,7 +67,7 @@ Năm 1968, Thomas Gold lập luận rằng sao xung là những sao neutron đan
 Sao neutron có từ trường mạnh, bị ép lại cùng ngôi sao trong cú sụp đổ. Từ $P$ và $\dot P$, từ trường của sao xung Con Cua tính ra cỡ $\qty{4e8}{T}$ [@lorimer2004]. Từ trường ở bề mặt Trái Đất khoảng $\qty{5e-5}{T}$, yếu hơn gần $10^{13}$ lần. Các hạt nhanh tuôn ra dọc theo hai cực từ và phát ra hai chùm sóng vô tuyến hẹp. Trục từ nghiêng so với trục quay. Vì thế các chùm tia quét quanh bầu trời, như chùm sáng của ngọn hải đăng (@fig:die-lighthouse). Mỗi lần một chùm quét qua Trái Đất, ta thấy một xung. Ánh sáng không bật tắt; ta chỉ thấy nó khi nó chĩa vào ta.
 
 ::: figure fig:die-lighthouse {fig=a1-09-lighthouse width=1 interactive=die-lighthouse}
-Mô hình ngọn hải đăng của sao xung. (a) Sao neutron quay quanh trục của nó, và hai chùm tia đi ra dọc theo trục từ, trục này nghiêng. (b) Mỗi lần một chùm quét qua Trái Đất, một xung tới nơi. Nếu các chùm tia không quét qua Trái Đất, ta không thấy xung nào. Trong bản hình động, bạn đặt chu kì, độ nghiêng và hướng của Trái Đất, rồi xem dãy xung thay đổi; độ rộng của các chùm tia lấy theo @rankin1993.
+Mô hình ngọn hải đăng của sao xung. (a) Sao neutron quay quanh trục của nó, và hai chùm tia đi ra dọc theo trục từ, trục này nghiêng. (b) Mỗi lần một chùm quét qua Trái Đất, một xung tới nơi. Nếu các chùm tia không quét qua Trái Đất, ta không thấy xung nào. Trong bản động, bạn đặt chu kì, độ nghiêng và hướng của Trái Đất, rồi xem dãy xung thay đổi; độ rộng của các chùm tia lấy theo @rankin1993.
 :::
 
 Vậy ta chỉ thấy những sao xung có chùm tia quét qua Trái Đất. Hiện đã biết hơn ba nghìn sao xung [@manchester2005]. @fig:die-ppdot xếp chúng theo chu kì và theo tốc độ chu kì dài ra.

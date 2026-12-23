@@ -76,7 +76,7 @@ A neutron star should be left at the centre, but for decades none was seen. In 2
 
 ## The guest star of 1054
 
-Astronomers sort supernovae by their spectra. Those with lines of hydrogen are type II, and those without are type I [@carroll2007]. SN 1987A showed hydrogen. A type II supernova is a **core-collapse supernova**, the collapse of a massive star that still has its envelope of hydrogen. The guest star of 1054, which opened this chapter, was one too, and the Crab Nebula is its remnant [@hester2008]. @fig:die-crab-1054 shows where it stood among the stars of the Bull.
+Astronomers sort supernovae by their spectra. Those with lines of hydrogen are type II, and those without are type I [@carroll2007]. SN 1987A showed hydrogen. A type II supernova is a **core-collapse supernova**, the explosion of a massive star whose core collapses. Its lines of hydrogen come from the envelope that the star still has. A star that has already lost its envelope can explode in the same way without them. The guest star of 1054, which opened this chapter, was one too, and the Crab Nebula is its remnant [@hester2008]. @fig:die-crab-1054 shows where it stood among the stars of the Bull.
 
 ::: figure fig:die-crab-1054 {fig=a1-09-crab-1054 width=0.8}
 The place of the guest star of 1054 in the sky, at the tip of a horn of the Bull, where the Crab Nebula is today. The Chinese record put the guest star near zeta Tauri [@stephenson2002]. The stars are placed from the Bright Star Catalogue [@hoffleit1991].

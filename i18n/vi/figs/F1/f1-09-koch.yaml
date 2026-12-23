@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-09-koch.py in Vietnamese.
+'$k = 0$, length $1$': '$k = 0$, độ dài $1$'
+'$k = 1$, length $4/3$': '$k = 1$, độ dài $4/3$'
+'$k = 2$, length $16/9$': '$k = 2$, độ dài $16/9$'
+'$k = 3$, length $64/27$': '$k = 3$, độ dài $64/27$'
+'Four curves in two rows, each 2.3 inches wide. Top left, k = 0: a straight segment, marked length 1. Top right, k = 1: the middle third of the segment is replaced by a pointed bump of two equal sides; length 4/3. Bottom left, k = 2: each of the four segments has its own smaller bump; length 16/9. Bottom right, k = 3: each of the 16 segments has a still smaller bump, and the curve looks rough; length 64/27.': 'Bốn đường cong trên hai hàng, mỗi đường rộng 2,3 inch. Trên bên trái, k = 0: một đoạn thẳng, đánh dấu độ dài 1. Trên bên phải, k = 1: phần ba ở giữa của đoạn được thay bằng một chỗ nhô nhọn có hai cạnh bằng nhau; độ dài 4/3. Dưới bên trái, k = 2: mỗi đoạn trong bốn đoạn có chỗ nhô nhỏ hơn của riêng nó; độ dài 16/9. Dưới bên phải, k = 3: mỗi đoạn trong 16 đoạn có một chỗ nhô còn nhỏ hơn, và đường cong trông gồ ghề; độ dài 64/27.'

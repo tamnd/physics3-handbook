@@ -1,0 +1,12 @@
+# The labels of figs/T1/t1-06-stations.py in Vietnamese.
+'(a)~the United States': '(a)~Hoa Kì'
+'(b)~three stations': '(b)~ba nhà máy'
+'combined cycle': 'chu trình hỗn hợp'
+'coal': 'than'
+'nuclear': 'hạt nhân'
+'gas turbine': 'tuabin khí'
+'West Thurrock': 'West Thurrock'
+'CANDU': 'CANDU'
+'Larderello': 'Larderello'
+'observed': 'quan sát'
+'Two graphs. (a) The efficiency of four kinds of power station in the United States, from 0.28 to 0.46, against the year from 2015 to 2025. The gas stations of the combined cycle lie highest, rising slowly from 0.446 to 0.453. The coal stations stay at 0.34 and the nuclear stations at 0.33. The gas turbines rise from 0.30 to 0.31. (b) Bars for three stations of the 1970s. West Thurrock, a coal station: Carnot limit 0.64, efficiency at the largest power 0.40, observed 0.36. CANDU, a nuclear station: 0.48, 0.28 and 0.30. Larderello, a geothermal station: 0.33, 0.18 and 0.16. In each the observed bar is close to the middle one and far below the Carnot limit.': 'Hai đồ thị. (a) Hiệu suất của bốn loại nhà máy điện ở Hoa Kì, từ 0,28 đến 0,46, theo năm từ 2015 đến 2025. Các nhà máy khí chu trình hỗn hợp nằm cao nhất, tăng chậm từ 0,446 lên 0,453. Các nhà máy than giữ ở 0,34 và các nhà máy hạt nhân ở 0,33. Các tuabin khí tăng từ 0,30 lên 0,31. (b) Các cột cho ba nhà máy của thập niên 1970. West Thurrock, nhà máy than: giới hạn Carnot 0,64, hiệu suất ở công suất lớn nhất 0,40, quan sát 0,36. CANDU, nhà máy hạt nhân: 0,48, 0,28 và 0,30. Larderello, nhà máy địa nhiệt: 0,33, 0,18 và 0,16. Ở mỗi nhà máy, cột quan sát gần cột giữa và thấp hơn nhiều so với giới hạn Carnot.'

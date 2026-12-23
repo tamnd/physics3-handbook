@@ -1,0 +1,12 @@
+key: mandelbrot1967
+type: article
+authors: [Benoit Mandelbrot]
+title: "How Long Is the Coast of Britain? Statistical Self-Similarity and Fractional Dimension"
+journal: Science
+volume: 156
+number: 3775
+year: 1967
+pages: "636-638"
+doi: 10.1126/science.156.3775.636
+open: false
+note: Takes Richardson's measurements of coasts and frontiers with dividers of side G, which give a length L(G) proportional to G^(1-D), and reads D as a dimension. The west coast of Britain gives D = 1.25, the land frontier between Spain and Portugal 1.14, the coast of Australia 1.13 and the coast of South Africa 1.02. Fig. 2 builds variants of the von Koch curve from N pieces of 1/4, with D = log N/log 4.

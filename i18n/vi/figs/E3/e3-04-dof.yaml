@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-04-dof.py in Vietnamese.
+'farther point': 'điểm xa hơn'
+'nearer point': 'điểm gần hơn'
+'lens': 'ống kính'
+'sensor': 'cảm biến'
+"A lens and a sensor, not to scale, with three points on the axis in front of the lens. The lens is focused on the middle point, at the distance s o, and its cone of light meets in a point on the sensor. The cone from a nearer point would meet behind the sensor, and the cone from a farther point meets in front of the sensor and spreads again. Both cones cut the sensor in a blur disc of diameter b.": "Một ống kính và một cảm biến ảnh, không theo tỉ lệ, với ba điểm trên trục trước ống kính. Ống kính lấy nét vào điểm ở giữa, ở khoảng cách s o, và nón ánh sáng của nó hội tụ tại một điểm trên cảm biến. Nón từ điểm gần hơn sẽ hội tụ sau cảm biến, còn nón từ điểm xa hơn hội tụ trước cảm biến rồi lại loe ra. Cả hai nón cắt cảm biến theo một đĩa nhòe đường kính b."
