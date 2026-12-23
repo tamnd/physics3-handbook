@@ -6,7 +6,7 @@ How large an object looks depends on the size of its image on the retina, not on
 
 ## The angle at the eye
 
-An object of height $h$ at the distance $s$ covers the angle $\theta = h/s$ at the eye, for small angles. By @eq:opi-retina its image on the retina is \qty{16.7}{mm} $\times\,\theta$ tall. To see more detail, you bring the object closer, but the eye cannot focus closer than its near point. So the largest angle that the eye can give a small object without help is
+An object of height $h$ at the distance $s$ covers the angle $\theta = h/s$ at the eye, for small angles. By @eq:opi-retina its image on the retina is \qty{16.7}{mm} $\times\,\theta$ tall. To see more detail, you bring the object closer, but how close can it come? The eye cannot focus closer than its near point, so the largest angle that the eye can give a small object without help is
 $$ \theta_0 = \frac{h}{d_\mathrm{np}} . $$
 An ant \qty{2.0}{mm} long at \qty{25}{cm} covers \qty{8.0}{mrad}.
 

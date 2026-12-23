@@ -52,7 +52,7 @@ Binoculars marked $7 \times 50$ magnify 7 times and have objectives \qty{50}{mm}
 
 ## The field of view
 
-The **field of view** is the angle of the scene that you see through an instrument. In a telescope a ring in the focal plane of the eyepiece, the field stop, cuts off the edge of the image. The eyepiece shows this ring at a fixed angle, the apparent field, often about $50^\circ$. The angles in the sky are $|M_\mathrm{A}|$ times smaller, so the true field is about the apparent field divided by $|M_\mathrm{A}|$. With $M_\mathrm{A} = -90$ it is about $0.56^\circ$, a little more than the full Moon. Binoculars that magnify 7 times show about $7^\circ$. To find an object, you start with a weak eyepiece and a wide field.
+The **field of view** is the angle of the scene that you see through an instrument. How wide is it in a telescope? A ring in the focal plane of the eyepiece, the field stop, cuts off the edge of the image. The eyepiece shows this ring at a fixed angle, the apparent field, often about $50^\circ$. The angles in the sky are $|M_\mathrm{A}|$ times smaller, so the true field is about the apparent field divided by $|M_\mathrm{A}|$. With $M_\mathrm{A} = -90$ it is about $0.56^\circ$, a little more than the full Moon. Binoculars that magnify 7 times show about $7^\circ$. To find an object, you start with a weak eyepiece and a wide field.
 
 ## Galileo's telescope and the reflector
 
