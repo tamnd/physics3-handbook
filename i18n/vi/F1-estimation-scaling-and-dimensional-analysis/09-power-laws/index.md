@@ -1,7 +1,7 @@
 ---
 title: Luật lũy thừa trong dữ liệu
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/index.md
-source_hash: "f316d69d"
+source_hash: "a366007a"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Trong năm năm từ 2019 đến 2023, thế giới có khoảng 8800 trận đ�
 
 @fig:pwl-opening đếm số trận động đất trong mỗi khoảng một phần mười độ lớn. Trục số đếm là trục logarit, và trên độ lớn 4,4 các chấm nằm dọc theo một đường gần thẳng. Mỗi bước một đơn vị độ lớn chia số đếm cho khoảng mười. Bản thân độ lớn là một logarit, nên đường thẳng này là một luật lũy thừa. Dưới 4,4 số đếm lại nhỏ đi, vì danh mục bỏ sót nhiều trận động đất nhỏ.
 
-Chương 8 đã khớp các luật lũy thừa cho các loài thú, và thấy rằng số mũ phụ thuộc vào khoảng của dữ liệu. Chương này coi việc khớp một luật lũy thừa với dữ liệu là một phương pháp riêng. Bạn đọc số mũ trên đồ thị log-log, và học khi nào một đường thẳng trên đó là bằng chứng của một luật lũy thừa. Bạn khớp một đường thẳng bằng bình phương tối thiểu kèm độ bất định của độ dốc, và kiểm tra các điều kiện của phép khớp. Sau đó bạn tìm giá trị $b$ của động đất trên toàn thế giới từ năm năm của danh mục.
+Chương 8 đã khớp các luật lũy thừa cho các loài thú, và thấy rằng số mũ phụ thuộc vào khoảng của dữ liệu. Chương này coi việc khớp một luật lũy thừa với dữ liệu là một phương pháp riêng. Bạn đọc số mũ trên đồ thị log-log, và học khi nào một đường thẳng trên đó là bằng chứng của một luật lũy thừa. Bạn khớp một đường thẳng bằng bình phương tối thiểu, tìm độ bất định của độ dốc, và kiểm tra các điều kiện của nó. Sau đó bạn tìm giá trị $b$ của động đất trên toàn thế giới từ năm năm của danh mục. Bạn khớp đuôi của một danh sách kích thước bằng hợp lí cực đại. Bạn cũng tìm số chiều fractal của một bờ biển và của những quả bóng giấy do chính bạn vo tròn.
 
 Chương này dùng logarit và các số mũ tỉ lệ của Chương 2 và Chương 7, và phép khớp đường thẳng bằng bình phương tối thiểu của Chương 4 và Chương 8. Math 3.0 trình bày bình phương tối thiểu ở math3:A1 và logarit của một lũy thừa ở math3:N1.
 
@@ -24,7 +24,9 @@ Sau chương này bạn có thể:
 
 - đọc số mũ của một luật lũy thừa trên đồ thị log-log, và nói khi nào một đường thẳng trên đó là bằng chứng của một luật lũy thừa và khi nào không;
 - khớp một luật lũy thừa bằng bình phương tối thiểu trên các thang logarit, cho độ bất định của số mũ, và nói khi nào phép khớp có giá trị;
-- dùng định luật Gutenberg-Richter, tìm giá trị $b$ của nó từ một danh mục, và tìm số trận động đất lớn mỗi năm.
+- dùng định luật Gutenberg-Richter, tìm giá trị $b$ của nó từ một danh mục, và tìm số trận động đất lớn mỗi năm;
+- tìm số mũ của một đuôi bằng hợp lí cực đại, và nói vì sao biểu đồ tần số cho số mũ chệch;
+- tìm một số chiều fractal bằng compa hoặc bằng phép đếm ô, và từ những quả bóng giấy bạn tự vo tròn.
 
 ## Bạn đã sẵn sàng chưa?
 

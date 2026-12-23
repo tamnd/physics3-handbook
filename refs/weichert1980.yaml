@@ -9,4 +9,4 @@ year: 1980
 pages: "1337-1346"
 doi: 10.1785/BSSA0700041337
 open: false
-note: Restates the maximum-likelihood estimate of Aki (1965), 1/beta = mean magnitude - m_0 with beta = b ln 10, and its standard deviation beta/sqrt(N), and Utsu's correction for magnitudes grouped in classes of half width delta. It says why least squares on cumulative counts breaks its own assumptions: the cumulative counts are not independent, and the counts follow Poisson and not Gaussian errors.
+note: "Restates the maximum-likelihood estimate of Aki (1965), 1/beta = mean magnitude - m_0 with beta = b ln 10, and its standard deviation beta/sqrt(N), and Utsu's correction for magnitudes grouped in classes of half width delta. It says why least squares on cumulative counts breaks its own assumptions: the cumulative counts are not independent, and the counts follow Poisson and not Gaussian errors."

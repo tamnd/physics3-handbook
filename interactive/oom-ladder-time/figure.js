@@ -49,17 +49,25 @@ phbFigure("oom-ladder-time", (function () {
         if (k % 5 === 0 && k < HI) out.push(tx("num", X(k), AY + 17, k === 0 ? "1" : "10" + sup(t.num(k, 0))));
       }
       out.push(tx("lab", X1, AY + 17, "s", "end"));
-      // the rungs with their stems and names
+      // the rungs with their stems and names; the marker of the reader breaks where it meets a name
+      var cx = X(v.lt), gaps = [];
       RUNGS.forEach(function (r) {
         var x = X(lg(r[1])), y = AY - ROWS[r[2]], on = r[0] === m.say;
         out.push(ln("soft", x, AY, x, y));
         out.push('<circle class="' + (on ? "dot-a" : "dot") + '" cx="' + f(x) + '" cy="' + AY + '" r="2.6"/>');
         var dx = r[3] === "start" ? -3 : r[3] === "end" ? 3 : 0;
         out.push(tx(on ? "lab a" : "lab", x + dx, y - 3, names[r[0]], r[3]));
+        var w = 6.2 * names[r[0]].length, a = r[3] === "start" ? x + dx : r[3] === "end" ? x + dx - w : x - w / 2;
+        if (cx > a - 3 && cx < a + w + 3) gaps.push([y - 15, y + 1]);
       });
       // the time of the reader
-      var cx = X(v.lt);
-      out.push(ln("path", cx, AY + 2, cx, 24, ' style="stroke-width:1.5"'));
+      gaps.sort(function (p, q) { return q[0] - p[0]; });
+      var y0 = AY + 2;
+      gaps.forEach(function (g) {
+        if (g[1] < y0) out.push(ln("path", cx, y0, cx, g[1], ' style="stroke-width:1.5"'));
+        y0 = Math.min(y0, g[0]);
+      });
+      if (y0 > 24) out.push(ln("path", cx, y0, cx, 24, ' style="stroke-width:1.5"'));
       var s = "<tspan class=\"it\">t</tspan> = 10" + sup(t.num(v.lt, 1)) + " s";
       var anchor = cx < 50 ? "start" : cx > W - 50 ? "end" : "middle";
       out.push(tx("lab a", cx + (anchor === "start" ? -3 : anchor === "end" ? 3 : 0), 16, s, anchor));

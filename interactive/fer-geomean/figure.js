@@ -54,6 +54,12 @@ phbFigure("fer-geomean", (function () {
         [[m.gm, 24, (en ? "geometric mean " : "trung bình nhân ") + word(m.gm, t), "lab a", "dot-a"],
           [m.am, 42, (en ? "arithmetic mean " : "trung bình cộng ") + word(m.am, t), "lab", "body"]].forEach(function (q) {
           var px = x(q[0]), lx = Math.min(Math.max(px, X0 + 52), X1 - 40);
+          // the stem of the arithmetic mean is longer: keep the name of the geometric mean off it
+          var pa = x(m.am), hw = 3.1 * q[2].length + 4;
+          if (q[1] === 24 && Math.abs(pa - lx) < hw) {
+            lx = pa > px ? pa - hw : pa + hw;
+            if (lx - hw < 0 || lx + hw > W) lx = pa > px ? pa + hw : pa - hw;
+          }
           out.push(ln("muted", px, y - 3, px, y - q[1] + 3));
           out.push(tx(q[3], lx, y - q[1], q[2]));
           out.push('<circle class="' + q[4] + '" cx="' + f(px) + '" cy="' + f(y) + '" r="' + (q[4] === "body" ? 2.6 : 3) + '"/>');
