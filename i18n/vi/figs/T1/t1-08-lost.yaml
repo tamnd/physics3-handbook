@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-08-lost.py in Vietnamese.
+'$S_\mathrm{made} = 0.833\,\mathrm{J/K}$': '$S_\mathrm{made} = 0{,}833\,\mathrm{J/K}$'
+'(a)~a bar': '(a)~một thanh nối'
+'(b)~a Carnot engine': '(b)~động cơ Carnot'
+'Two drawings. In each a hot body at 400 kelvins stands above a room at 300 kelvins. (a) A bar joins them, and 1000 joules flow down through it. Beside it stands the entropy made, 0.833 joules per kelvin. (b) A Carnot engine, a circle C, stands between them. It takes 1000 joules from the hot body, gives 750 joules to the room and does 250 joules of work, an arrow to the right. The entropy made is 0.': 'Hai hình vẽ. Ở mỗi hình, một vật nóng ở 400 kelvin nằm phía trên căn phòng ở 300 kelvin. (a) Một thanh nối hai bên, và 1000 jun truyền xuống qua nó. Bên cạnh ghi entropy sinh ra, 0,833 jun trên kelvin. (b) Giữa hai bên là một động cơ Carnot, vòng tròn C. Nó nhận 1000 jun từ vật nóng, nhả 750 jun cho căn phòng và sinh công 250 jun, vẽ bằng một mũi tên sang phải. Entropy sinh ra bằng 0.'

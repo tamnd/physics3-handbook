@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-08-lab-curves.py in Vietnamese.
+'(a)~one run': '(a)~một lần đo'
+'(b)~five runs': '(b)~năm lần đo'
+'Simulated readings in two graphs. (a) The temperature in the flask against the time, from 0 to 7 minutes. It starts at 36.8 degrees Celsius, falls to 17 degrees in the first minute, and flattens to 8.8 degrees after six minutes. (b) The heat that melted the ice, from 0 to 40 kilojoules, against the mass of the ice, from 0 to 140 grams. The five points lie on a straight line through zero.': 'Hai đồ thị số đo mô phỏng. (a) Nhiệt độ trong bình theo thời gian, từ 0 đến 7 phút. Nó bắt đầu ở 36,8 độ C, giảm xuống 17 độ trong phút đầu, rồi chậm dần và đứng ở 8,8 độ sau sáu phút. (b) Nhiệt lượng làm tan nước đá, từ 0 đến 40 kilôjun, theo khối lượng nước đá, từ 0 đến 140 gam. Năm điểm nằm trên một đường thẳng đi qua gốc toạ độ.'
