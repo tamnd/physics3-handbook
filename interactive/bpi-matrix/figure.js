@@ -23,8 +23,8 @@ phbFigure("bpi-matrix", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s, after) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "") + "</tspan>"; }
-  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4"></tspan>'; }
+  function sub(s, after) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "\u200b") + "</tspan>"; }
+  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">\u200b</tspan>'; }
   function name(s) { return s === "θ0" ? it("θ") + sub("0") : it(s); }
   function int(x) { return x < 0 ? "−" + -x : String(x); }
 

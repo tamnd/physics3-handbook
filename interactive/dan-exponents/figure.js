@@ -21,7 +21,7 @@ phbFigure("dan-exponents", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4"></tspan>'; }
+  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">\u200b</tspan>'; }
   // a multiple of 1/2 as the text writes it: 0, 1, -1/2, 3/2, with the true minus sign
   function q(x) {
     var n = Math.round(2 * x), s = n < 0 ? "−" : "";

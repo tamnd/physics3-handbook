@@ -28,7 +28,7 @@ phbFigure("tel-lamp", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s, after) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "") + "</tspan>"; }
+  function sub(s, after) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "\u200b") + "</tspan>"; }
   // the arc of the sphere of radius r (units) about S, from the angle a0 to a1 (degrees)
   function arc(c, r, a0, a1, extra) {
     var p = [], n = 32;

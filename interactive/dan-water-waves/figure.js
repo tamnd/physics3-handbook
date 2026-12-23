@@ -7,7 +7,7 @@
    lg(lambda/1 m). A ring on the curve and two small dots on the dashed lines mark it, on a dotted vertical line, and
    the bar over the graph splits v^2 into its two terms. At the start value, 1 m, the graph is the still picture with the ring at 1 m. */
 phbFigure("dan-water-waves", (function () {
-  var W = 340, H = 252, PX0 = 46, PX1 = 330, PYT = 44, PYB = 214;
+  var W = 340, H = 264, PX0 = 46, PX1 = 330, PYT = 56, PYB = 226;
   var XA = -3, XB = 2, YA = -1, YB = Math.log(30) / Math.LN10;
   var G = 9.80665, GAM = 0.0728, RHO = 998;
   var LAMX = 2 * Math.PI * Math.sqrt(GAM / (RHO * G));
@@ -25,8 +25,8 @@ phbFigure("dan-water-waves", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s, after) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "") + "</tspan>"; }
-  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4"></tspan>'; }
+  function sub(s, after) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "\u200b") + "</tspan>"; }
+  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">\u200b</tspan>'; }
   function grav(lam) { return Math.sqrt(G * lam / (2 * Math.PI)); }
   function rip(lam) { return Math.sqrt(2 * Math.PI * GAM / (RHO * lam)); }
   function speed(lam) { return Math.sqrt(G * lam / (2 * Math.PI) + 2 * Math.PI * GAM / (RHO * lam)); }
@@ -53,7 +53,7 @@ phbFigure("dan-water-waves", (function () {
       var en = t.lang !== "vi", out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       // the axes, as the still
       var xt = [[-3, "1 mm"], [-2, "1 cm"], [-1, "10 cm"], [0, "1 m"], [1, "10 m"], [2, "100 m"]];
-      xt.forEach(function (p) { out.push(ln("grid", X(p[0]), PYT, X(p[0]), PYB), tx("num", X(p[0]), PYB + 13, p[1])); });
+      xt.forEach(function (p) { out.push(ln("grid", X(p[0]), PYT, X(p[0]), PYB), tx("num", p[0] === 2 ? PX1 + 6 : X(p[0]), PYB + 13, p[1], p[0] === 2 ? "end" : "middle")); });
       [0.1, 0.3, 1, 3, 10, 30].forEach(function (y) {
         out.push(ln("grid", PX0, Y(lg(y)), PX1, Y(lg(y))),
           tx("num", PX0 - 4, Y(lg(y)) + 3.5, t.num(y, y < 1 ? 1 : 0), "end"));
@@ -66,10 +66,10 @@ phbFigure("dan-water-waves", (function () {
       out.push(curve("alt", grav, lg(2 * Math.PI * 0.01 / G), XB, 2));
       out.push(curve("path", speed, XA, XB, 200));
       out.push(circle("dot-a", X(lg(LAMX)), Y(lg(speed(LAMX))), 2.8));
-      out.push(tx("lab", X(lg(2.2e-3)) + 8, Y(lg(rip(2.2e-3))) + 4,
+      out.push(tx("lab", PX0 + 6, Y(lg(1.1)) + 4,
         (en ? "ripples, slope " : "gợn sóng, độ dốc ") + "−1/2", "start"));
-      out.push(tx("lab", X(lg(3)) + 6, Y(lg(grav(3))) + 14,
-        (en ? "gravity waves, slope " : "sóng trọng lực, độ dốc ") + "1/2", "start"));
+      out.push(tx("lab", X(1) - 10, Y(lg(grav(10))) + 2,
+        (en ? "gravity waves, slope " : "sóng trọng lực, độ dốc ") + "1/2", "end"));
       // the wavelength of the reader: the dotted line, the dots on the two terms and the ring on the curve
       var x = v.e, yv = lg(m.v);
       out.push(ln("muted", X(x), PYB, X(x), Y(Math.max(yv, lg(m.vg), lg(m.vr), YA))

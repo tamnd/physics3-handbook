@@ -28,7 +28,7 @@ phbFigure("smy-model-ship", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s, after) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "") + "</tspan>"; }
+  function sub(s, after) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (after || "\u200b") + "</tspan>"; }
   function circle(c, x, y, r) { return '<circle class="' + c + '" cx="' + f(x) + '" cy="' + f(y) + '" r="' + r + '"/>'; }
   function arrow(c, x1, y1, x2, y2) {
     var n = Math.abs(x2 - x1), u = x2 > x1 ? 1 : -1, h = Math.min(5, n), w = 2.6, bx = x2 - u * h;

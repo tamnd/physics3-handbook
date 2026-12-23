@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-09-density-ladder.py in Vietnamese.
+'water': 'nước'
+'the Sun on average': 'Mặt Trời, trung bình'
+'centre of the Sun': 'tâm Mặt Trời'
+'white dwarf (Sirius B)': 'sao lùn trắng (Sirius B)'
+'atomic nucleus': 'hạt nhân nguyên tử'
+'neutron star': 'sao neutron'
+'A vertical scale of density in kilograms per cubic metre, in steps of a factor of a hundred from 100 at the bottom to 10 to the power 18 at the top. Dots on the scale, from the bottom: water at 1000, the Sun on average just above it at 1410, the centre of the Sun at 150 000, and a white dwarf, Sirius B, at 2.7 billion. Then comes a long empty stretch, marked as a factor of 1.4 times 10 to the 8, up to an atomic nucleus at 2.3 times 10 to the 17 and a neutron star, highlighted, at 3.9 times 10 to the 17.': 'Một thang dọc của khối lượng riêng tính bằng kilôgam trên mét khối, mỗi nấc gấp một trăm lần, từ 100 ở dưới cùng đến 10 mũ 18 ở trên cùng. Các chấm trên thang, từ dưới lên: nước ở 1000, Mặt Trời trung bình ngay trên đó ở 1410, tâm Mặt Trời ở 150 000, sao lùn trắng Sirius B ở 2,7 tỉ. Tiếp theo là một quãng trống dài, ghi là gấp 1,4 nhân 10 mũ 8 lần, lên tới hạt nhân nguyên tử ở 2,3 nhân 10 mũ 17 và sao neutron, được tô nổi, ở 3,9 nhân 10 mũ 17.'

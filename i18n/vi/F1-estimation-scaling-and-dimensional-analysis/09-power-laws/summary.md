@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F1-estimation-scaling-and-dimensional-analysis/09-power-laws/summary.md
-source_hash: "38dbefee"
+source_hash: "b93acdd8"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 - Một danh sách kích thước có đuôi luật lũy thừa khi mật độ của nó giảm theo $x^{-\alpha}$ ở trên $x_\text{min}$. Khi đó tỉ lệ các giá trị bằng $x$ trở lên giảm theo $x^{-(\alpha - 1)}$. Với $\alpha \leq 2$, đuôi không có trung bình. Bình phương tối thiểu trên biểu đồ tần số cho một số mũ bị chệch: 1,66 và 2,38 với một mẫu rút ra với 2,5. Hợp lí cực đại cho $\hat{\alpha} = 1 + n/\sum \ln(x_i/x_\text{min})$ với $u = (\hat{\alpha} - 1)/\sqrt{n}$, và nó cần khoảng 50 giá trị trở lên. Với độ lớn, nó cho công thức của Aki $b = \log_{10} e/(\bar{M} - M_\text{c})$, với $M_\text{c}$ ở mép dưới của khoảng một phần mười thấp nhất. ComCat cho $b = 1.06 \pm 0.02$ từ 5,5, và độ bất định này khớp với độ tản mát giữa các năm.
 - Độ dài của một bờ biển đo bằng compa có độ mở $G$ tăng theo $G^{1 - D_\text{f}}$ khi $G$ nhỏ đi. Số ô cạnh $\varepsilon$ mà một tập hợp chạm tới tăng theo $\varepsilon^{-D_\text{f}}$. Số chiều fractal $D_\text{f}$ của bờ biển đảo Great Britain là $1.27 \pm 0.01$ theo compa và $1.25 \pm 0.03$ theo phép đếm ô, từ 10 đến 160 km. Đường Koch có $\ln 4/\ln 3 = 1.26$ ở mọi thang. Khối lượng của những quả bóng giấy vo tròn tăng theo $d^{D_\text{f}}$, với $D_\text{f}$ giữa 2 và 3.
 - Bài thực hành vo tròn ba quả bóng cho mỗi cỡ trong năm cỡ, từ 1/16 tờ giấy đến cả tờ, và đo đường kính của chúng. Hãy khớp $\log_{10} d$ theo $\log_{10} m$, vì độ tản mát nằm ở đường kính, rồi lấy $D_\text{f} = 1/s$ từ độ dốc $s$. Các số đọc mô phỏng của mục này cho $D_\text{f} = 2.43 \pm 0.09$, cách giá trị 2,5 dùng để tạo ra chúng không quá một độ bất định. Bóng thật có thể cho giá trị khác, vì tay ép mảnh nhỏ và mảnh lớn theo những cách khác nhau, và một quả bóng nở ra chậm sau khi được vo tròn.
-- Sáu ý sau là sai. Một đường thẳng trên trục log-log qua một bậc mười không cho thấy một luật lũy thừa. Bình phương tối thiểu trên biểu đồ tần số không cho số mũ của một đuôi, và thêm dữ liệu làm độ bất định của nó nhỏ đi nhưng không làm giảm độ chệch. Một đuôi có số mũ bằng 2 hoặc nhỏ hơn không có trung bình, nên nó không có kích thước điển hình. Số chiều fractal không nhất thiết là một số nguyên. Định luật Gutenberg-Richter cho số trận động đất trung bình trong một năm, không cho thời điểm của trận tiếp theo.
+- Chương này sửa lại sáu ý nghĩ thường gặp. Một đường thẳng trên trục log-log qua một bậc mười không cho thấy một luật lũy thừa. Bình phương tối thiểu trên biểu đồ tần số không cho số mũ của một đuôi, và thêm dữ liệu làm độ bất định của nó nhỏ đi nhưng không làm giảm độ chệch. Một đuôi có số mũ bằng 2 hoặc nhỏ hơn không có trung bình, nên nó không có kích thước điển hình. Số chiều fractal không nhất thiết là một số nguyên. Định luật Gutenberg-Richter cho số trận động đất trung bình trong một năm, không cho thời điểm của trận tiếp theo.
 
 ## Kí hiệu
 

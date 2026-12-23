@@ -39,11 +39,11 @@ readout:
     digits: 3
 say:
   drawn:
-    en: "One more level doubles the capillaries and multiplies the volume of blood by {vr}. So here the capillaries grow as the volume of blood to the power {ex}. With many levels this power tends to 3/4."
-    vi: "Thêm một cấp thì số mao mạch tăng gấp đôi và thể tích máu nhân với {vr}. Vì vậy ở đây số mao mạch tăng theo thể tích máu mũ {ex}. Với nhiều cấp, số mũ này tiến tới 3/4."
+    en: "The last level added doubles the capillaries and multiplies the volume of blood by {vr}. So here the capillaries grow as the volume of blood to the power {ex}. With many levels this power tends to 3/4."
+    vi: "Cấp cuối cùng được thêm làm số mao mạch tăng gấp đôi và nhân thể tích máu với {vr}. Vì vậy ở đây số mao mạch tăng theo thể tích máu mũ {ex}. Với nhiều cấp, số mũ này tiến tới 3/4."
   hidden:
-    en: "Only the levels 0 to 4 are drawn. One more level doubles the capillaries and multiplies the volume of blood by {vr}, so the capillaries grow as the volume of blood to the power {ex}."
-    vi: "Chỉ các cấp 0 đến 4 được vẽ. Thêm một cấp thì số mao mạch tăng gấp đôi và thể tích máu nhân với {vr}, nên số mao mạch tăng theo thể tích máu mũ {ex}."
+    en: "Only the levels 0 to 4 are drawn. The last level added doubles the capillaries and multiplies the volume of blood by {vr}, so the capillaries grow as the volume of blood to the power {ex}."
+    vi: "Chỉ các cấp 0 đến 4 được vẽ. Cấp cuối cùng được thêm làm số mao mạch tăng gấp đôi và nhân thể tích máu với {vr}, nên số mao mạch tăng theo thể tích máu mũ {ex}."
 checks:
   # The start value, the still: 8 capillaries, V_b = 46.8 volumes of one capillary, exponent 0.62 from 2 to 3 levels
   - in: {}

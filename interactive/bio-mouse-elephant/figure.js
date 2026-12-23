@@ -104,7 +104,7 @@ phbFigure("bio-mouse-elephant", (function () {
       (style ? ' style="' + style + '"' : "") + ">" + s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4"></tspan>'; }
+  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">\u200b</tspan>'; }
   function dec(k) { return k === 0 ? "1" : k === 1 ? "10" : "10" + sup(k < 0 ? "−" + -k : String(k)); }
   // does the segment from p to q cross the box b = [x0, y0, x1, y1] (Liang and Barsky)
   function seg(p, q, b) {
@@ -183,7 +183,7 @@ phbFigure("bio-mouse-elephant", (function () {
         out.push(tx("lab", x0 + best[0], y0 + best[1], name, "start"));
       });
       var q = P(2e3, kleiber(2e3));
-      out.push(tx("lab a", q[0] + 5, q[1] + 15, en ? "slope 3/4" : "độ dốc 3/4", "start"));
+      out.push(tx("lab a", q[0] + (en ? 5 : -5), q[1] + 15, en ? "slope 3/4" : "độ dốc 3/4", "start"));
       q = P(0.03, slope1(0.03));
       out.push(tx("lab", q[0] + 4, q[1] + 14, en ? "slope 1" : "độ dốc 1", "start", "fill:var(--ink-3,#6b6b6b)"));
       // the mass of the reader: a ring on the line, a smaller ring on the nearest named mammal, and the words at the

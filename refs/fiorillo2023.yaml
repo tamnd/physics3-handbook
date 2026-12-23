@@ -1,0 +1,12 @@
+key: fiorillo2023
+type: article
+authors: [D. F. G. Fiorillo, M. Heinlein, H.-T. Janka, G. Raffelt, E. Vitagliano, R. Bollig]
+title: "Supernova simulations confront SN 1987A neutrinos"
+journal: Physical Review D
+volume: 108
+number: 8
+year: 2023
+pages: "083040"
+doi: 10.1103/PhysRevD.108.083040
+open: false
+note: Lists the times and energies of the 11 Kamiokande II and 8 IMB events of SN 1987A, used in data/A1/sn1987a-neutrinos and fig:die-sn1987a.

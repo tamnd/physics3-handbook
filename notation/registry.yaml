@@ -135,7 +135,7 @@ symbols:
         meaning: the number of turns of the tube
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
-        meaning: 'the centre of curvature of the reduced eye'
+        meaning: 'the centre of curvature of the reduced eye; the f-number of a lens'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the yearly number of earthquakes of magnitude M or more'
@@ -660,6 +660,9 @@ symbols:
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the brightness of the disk at a point'
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'the moment of inertia of a pulsar'
       - scope: E1/13-em-waves
         meaning: the intensity of a wave, the mean power per area
       - scope: M2/07-travelling-waves
@@ -767,6 +770,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'Student''s factor for a band of 95 %'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the exposure time'
   - latex: 'v_\mathrm{d}'
     macro: 'v_\mathrm{d}'
     meaning: the drift speed of the charge carriers
@@ -808,6 +814,9 @@ symbols:
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the first principal plane'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the exposure, the energy that the sensor receives on each unit of area'
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the scale height
@@ -1437,6 +1446,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the mass of a star'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the mass of a star or a ball of gas'
@@ -1694,6 +1706,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the standard deviation of the residuals'
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the distance of a point that is not in focus'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -1865,6 +1880,12 @@ symbols:
     concept: power
     volume: E1
     local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the period of a binary'
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'the period of a pulsar, or a pressure'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the pressure of the gas at the radius $r$'
@@ -2593,6 +2614,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the electric field of the waves
+      # A1 chapter 9, How stars die
+      - scope: A1/09-how-stars-die
+        meaning: 'an energy, as that set free by a collapse or stored in the nuclei'
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the elongation of the Moon from the Sun
@@ -2701,6 +2725,10 @@ symbols:
     macro: 'b_\mathrm{c}'
     meaning: the drag constant of critical damping
     volume: M2
+    local:
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the circle of confusion, the largest blur disc that looks like a point'
   - latex: '\Lambda'
     macro: '\Lambda'
     meaning: the logarithmic decrement
@@ -2853,6 +2881,9 @@ symbols:
       # A1 chapter 9, How stars die
       - scope: A1/09-how-stars-die
         meaning: 'the radius of the orbit of a planet'
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the semi-major axis of a relative orbit; the exponent of the mass-luminosity relation'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the weight of the first of two results'
@@ -3229,6 +3260,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal effusivity
+      # E3 chapter 4, Optical instruments
+      - scope: E3/04-instruments
+        meaning: 'the diameter of a blur disc'
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -3520,6 +3554,10 @@ symbols:
     macro: 'i'
     meaning: the imaginary unit
     volume: F3
+    local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the inclination of the orbit of a binary'
   - latex: 'z'
     macro: 'z'
     meaning: a complex number
@@ -5153,6 +5191,35 @@ symbols:
     macro: 'T_\odot'
     meaning: 'the effective temperature of the Sun'
     volume: A1
+  # A1 chapter 8, sections 04 to 06 (part B)
+  - latex: 'K_1'
+    macro: 'K_1'
+    meaning: 'the amplitude of the radial velocity of the first star of a binary'
+    volume: A1
+  - latex: 'K_2'
+    macro: 'K_2'
+    meaning: 'the amplitude of the radial velocity of the second star of a binary'
+    volume: A1
+  - latex: 'a_1'
+    macro: 'a_1'
+    meaning: 'the semi-major axis of the orbit of the first star of a binary around the centre of mass'
+    volume: A1
+  - latex: 'a_2'
+    macro: 'a_2'
+    meaning: 'the semi-major axis of the orbit of the second star of a binary around the centre of mass'
+    volume: A1
+  - latex: 't_{14}'
+    macro: 't_{14}'
+    meaning: 'the time from the first to the fourth contact of an eclipse'
+    volume: A1
+  - latex: 't_{23}'
+    macro: 't_{23}'
+    meaning: 'the time from the second to the third contact of an eclipse'
+    volume: A1
+  - latex: 'R_\mathrm{L}'
+    macro: 'R_\mathrm{L}'
+    meaning: 'the radius of the larger star of an eclipsing binary'
+    volume: A1
   - latex: '\lambda_8'
     macro: '\lambda_8'
     meaning: 'the decay constant of uranium-238'
@@ -5316,6 +5383,38 @@ symbols:
     macro: 'M_\mathrm{Ch}'
     meaning: 'the Chandrasekhar limit'
     concept: chandrasekhar-limit
+    volume: A1
+  - latex: '\dot P'
+    macro: '\dot P'
+    meaning: 'the rate at which the period of a pulsar grows'
+    volume: A1
+  - latex: '\dot E'
+    macro: '\dot E'
+    meaning: 'the power a pulsar loses as it slows'
+    volume: A1
+  - latex: 'E_\mathrm{rot}'
+    macro: 'E_\mathrm{rot}'
+    meaning: 'the kinetic energy of the spin of a pulsar'
+    volume: A1
+  - latex: '\tau_\mathrm{c}'
+    macro: '\tau_\mathrm{c}'
+    meaning: 'the characteristic age of a pulsar'
+    volume: A1
+  - latex: 'R_\mathrm{S}'
+    macro: 'R_\mathrm{S}'
+    meaning: 'the Schwarzschild radius'
+    volume: A1
+    local:
+      - scope: A1/08-hr-diagram
+        meaning: 'the radius of the smaller star of an eclipsing binary'
+  - latex: 't_\mathrm{MS}'
+    macro: 't_\mathrm{MS}'
+    meaning: 'the main-sequence lifetime of a star'
+    volume: A1
+  - latex: 'M_\mathrm{to}'
+    macro: 'M_\mathrm{to}'
+    meaning: 'the mass of the stars at the main-sequence turn-off of a cluster'
+    concept: main-sequence-turn-off
     volume: A1
   - latex: '\rho_\mathrm{c}'
     macro: '\rho_\mathrm{c}'
@@ -5858,10 +5957,18 @@ symbols:
     macro: 'm_1'
     meaning: 'the first of two masses'
     volume: F1
+    local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the mass of the first star of a binary'
   - latex: 'm_2'
     macro: 'm_2'
     meaning: 'the second of two masses'
     volume: F1
+    local:
+      # A1 chapter 8, sections 04 to 06 (part B)
+      - scope: A1/08-hr-diagram
+        meaning: 'the mass of the second star of a binary'
   - latex: 't_\text{r}'
     macro: 't_\text{r}'
     meaning: 'the reaction time of a driver'
@@ -6285,6 +6392,22 @@ symbols:
   - latex: 'D_\mathrm{ep}'
     macro: 'D_\mathrm{ep}'
     meaning: 'the diameter of the exit pupil'
+    volume: E3
+  - latex: 's''_\mathrm{i}'
+    macro: 's''_\mathrm{i}'
+    meaning: 'the image distance of a point that is not in focus'
+    volume: E3
+  - latex: 's_\mathrm{H}'
+    macro: 's_\mathrm{H}'
+    meaning: 'the hyperfocal distance'
+    volume: E3
+  - latex: 'r_\mathrm{A}'
+    macro: 'r_\mathrm{A}'
+    meaning: 'the radius of the Airy disc on a sensor'
+    volume: E3
+  - latex: 'd_\mathrm{min}'
+    macro: 'd_\mathrm{min}'
+    meaning: 'the smallest distance between two points that a microscope shows apart'
     volume: E3
   # F4 Mathematical Methods for Physics II, chapter 2
   - latex: '\oint'
