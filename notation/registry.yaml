@@ -77,6 +77,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the eccentricity of the hyperbola'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the thickness of a wide puddle
   - latex: 'N'
     meaning: a whole number of elementary charges
     volume: E1
@@ -334,6 +337,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the width of the board'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the work that makes new surface
   - latex: 'V'
     meaning: the electric potential
     concept: electric-potential
@@ -367,6 +373,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the voltage of an X-ray tube
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the volume of a drop
   - latex: '\Delta V'
     macro: '\Delta V'
     meaning: the potential difference, or voltage, between two points
@@ -516,6 +525,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the radius of a bubble
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the inner radius of a tube
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -661,6 +673,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the depth of a bubble under the surface
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the gap between two plates
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -1458,6 +1473,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the rate at which the standard air cools with height
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the length of a needle
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1650,6 +1668,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the surface tension
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the surface tension of a liquid
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -2329,6 +2350,10 @@ symbols:
     macro: '\Delta p'
     meaning: the pressure difference across a pump
     volume: B1
+    local:
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the pressure step across a curved surface
   - latex: 'f_\mathrm{H}'
     macro: 'f_\mathrm{H}'
     meaning: the heart rate
@@ -2578,6 +2603,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the area of the base of a column, or of a vent
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the area of a surface
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2658,6 +2686,9 @@ symbols:
       # A1 chapter 5, section 06 (part D)
       - scope: A1/05-spectra
         meaning: the pixel of the axis of a camera, along a row of the photo
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the distance of the coin from the touching edge
   - latex: 'v_0'
     macro: 'v_0'
     meaning: the velocity at t = 0
@@ -3036,6 +3067,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the size of an orbit, or the intercept of a fitted line'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the side of the cube that one molecule takes up
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -3222,6 +3256,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat transfer coefficient
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the height of capillary rise
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -3254,6 +3291,9 @@ symbols:
       # F2 chapter 9, Fitting a straight line
       - scope: F2/09-straight-line-fit
         meaning: 'the length of a simple pendulum, pivot to centre of mass'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the length of a wire
   - latex: '\tilde{y}'
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
@@ -3737,6 +3777,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the distance of the point of annihilation from the middle of the line'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the distance a wire moves
   - latex: '\mathrm{d}x'
     macro: '\mathrm{d}x'
     meaning: the width of a strip in the limit
@@ -4083,6 +4126,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal resistance
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the radius of a drop or a bubble
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -4132,6 +4178,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the thickness of an absorber'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the distance from the touching edge of two plates
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -5080,6 +5129,9 @@ symbols:
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the flux
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the force of a film on a wire
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -6195,6 +6247,10 @@ symbols:
     macro: 'd_0'
     meaning: the distance of a tower from its shift against a hill, without the correction for the hill
     volume: A1
+    local:
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the thickness of a coin between two plates
   - latex: 'd_\mathrm{map}'
     macro: 'd_\mathrm{map}'
     meaning: a distance read from a map
@@ -6364,6 +6420,9 @@ symbols:
     local:
       - scope: B1
         meaning: the part of the step still to come at the centre
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the contact angle
   - latex: 'T_2'
     macro: 'T_2'
     meaning: the temperature of the upper face of a wall
@@ -6899,4 +6958,41 @@ symbols:
   - latex: 'p_2'
     macro: 'p_2'
     meaning: the pressure of a second point on the saturation curve
+    volume: B1
+  # B1 chapter 8, Water at small scales
+  - latex: '\ell_\mathrm{c}'
+    macro: '\ell_\mathrm{c}'
+    meaning: the capillary length
+    volume: B1
+  - latex: '\gamma_\mathrm{sg}'
+    macro: '\gamma_\mathrm{sg}'
+    meaning: the tension of the face between a solid and a gas
+    volume: B1
+  - latex: '\gamma_\mathrm{sl}'
+    macro: '\gamma_\mathrm{sl}'
+    meaning: the tension of the face between a solid and a liquid
+    volume: B1
+  - latex: 'p_\mathrm{in}'
+    macro: 'p_\mathrm{in}'
+    meaning: the pressure inside a drop
+    volume: B1
+  - latex: 'p_\mathrm{out}'
+    macro: 'p_\mathrm{out}'
+    meaning: the pressure outside a drop
+    volume: B1
+  - latex: '\Delta A'
+    macro: '\Delta A'
+    meaning: the new surface
+    volume: B1
+  - latex: '\rho_\mathrm{s}'
+    macro: '\rho_\mathrm{s}'
+    meaning: the density of steel
+    volume: B1
+  - latex: 'h_{20}'
+    macro: 'h_{20}'
+    meaning: the height of capillary rise at 20 degrees Celsius
+    volume: B1
+  - latex: 'h_{60}'
+    macro: 'h_{60}'
+    meaning: the height of capillary rise at 60 degrees Celsius
     volume: B1
