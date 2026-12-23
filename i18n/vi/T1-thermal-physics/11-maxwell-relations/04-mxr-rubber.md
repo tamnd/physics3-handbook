@@ -81,7 +81,7 @@ Mỗi mét khối cao su có nhiệt dung $\rho c = 920 \times 1880 = \qty{1.73e
 $$ \Delta T = \frac{0.40 \times 10^6}{1.73 \times 10^6} = \qty{0.23}{K} . $$
 Với $\lambda = 4$, biểu thức trong ngoặc là $8 + 0{,}25 - 1{,}5 = 6{,}75$, nên $W/V_0 = \qty{2.70e6}{J/m^3}$ và $\Delta T = \qty{1.56}{K}$.
 
-*Kiểm tra.* Môi cảm nhận được thay đổi cỡ một kelvin, nên dây kéo gấp đôi chỉ hơi âm âm, còn dây kéo gấp bốn thì thấy rõ là ấm. Điều đó khớp với thí nghiệm mở đầu của @fig:mxr-opening.
+*Kiểm tra.* Môi cảm nhận được thay đổi cỡ một kelvin, nên dây kéo gấp đôi chỉ hơi âm ấm, còn dây kéo gấp bốn thì thấy rõ là ấm. Điều đó khớp với thí nghiệm mở đầu của @fig:mxr-opening.
 :::
 
 @fig:mxr-band-warming vẽ độ tăng nhiệt độ theo độ giãn. Lúc đầu nó tăng chậm, rồi tăng vọt, theo bình phương của $\lambda$. Quá khoảng bốn lần chiều dài, cao su tự nhiên bắt đầu kết tinh, và nhiệt tỏa ra khi kết tinh làm dây ấm hơn cả mô hình. Khi thả ra, dây làm điều ngược lại: entropy giữ nguyên, lực căng sinh công lên tay, và dây lạnh đi đúng chừng ấy.

@@ -5,7 +5,8 @@
 # the deep dip, the two velocity curves over two periods, the light on the same time axis, and the two dips close up.
 # The swings follow the mass ratio and sin i; the dips follow i alone: eclipses need a cos i < 3.2 R_sun, i above
 # 80.15 degrees, and flat bottoms need a cos i < 0.4 R_sun, i above 88.77 degrees. At the start, the ratio 0.75 and
-# i = 90 degrees, the velocity curves are the top of the still.
+# i = 90 degrees, the velocity curves are the top of the still, and the dips of the light fall at the times of
+# fig:hrd-light-curve (a): the shallow one at 0 d (0 h), star 1 in front, and the deep one at 2.5 d (60 h).
 inputs:
   - key: q
     label:

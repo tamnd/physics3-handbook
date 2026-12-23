@@ -80,7 +80,7 @@ $$ \left(\frac{\partial U}{\partial V}\right)_T = T\left(\frac{\partial p}{\part
 
 The right side needs only the equation of state. For an ideal gas, $T(\partial p/\partial T)_V = TnR/V = p$, so the right side is zero. The energy of an ideal gas cannot depend on its volume, and nobody has to measure it. For water at \qty{25}{°C} and \qty{1}{bar}, with $(\partial p/\partial T)_V = \qty{5.69e5}{Pa/K}$ from @ex:mxr-vessel,
 $$ \left(\frac{\partial U}{\partial V}\right)_T = 298.15 \times 5.69 \times 10^5 - 1.0 \times 10^5 = \qty{1.70e8}{Pa} . $$
-The energy of water rises by \qty{170}{J} for each cubic centimetre that it grows at a fixed temperature. The molecules attract each other, and pulling them apart costs energy. This internal pressure of about \qty{1700}{bar} dwarfs the air outside, and chapter 13 finds it in the van der Waals gas.
+The energy of water rises by \qty{170}{J} for each cubic centimetre that it grows at a fixed temperature. The molecules attract each other, and pulling them apart costs energy. This internal pressure of about \qty{1700}{bar} dwarfs the air outside, and Chapter 13 finds it in the van der Waals gas.
 
 ::: check chk:mxr-uses
 1. A metal block has $\alpha_V = \qty{3.6e-5}{K^{-1}}$ and a volume of \qty{1.0e-4}{m^3}. Find $(\partial S/\partial p)_T$.

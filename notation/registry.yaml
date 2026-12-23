@@ -948,6 +948,9 @@ symbols:
     meaning: 'the magnetic moment of a loop, $IA$'
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the whole number of the lower level of a line'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the mass inside the radius $r$'
@@ -1028,6 +1031,12 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the class of an elliptical galaxy, ten times its ellipticity'
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the whole number of a level, the principal quantum number'
       # F2 chapter 10, Goodness of fit
       - scope: F2/10-goodness-of-fit
         meaning: 'the number of points of a fit'
@@ -1497,6 +1506,9 @@ symbols:
     concept: self-inductance
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the angular momentum of the electron'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the luminosity of a star'
@@ -2115,6 +2127,9 @@ symbols:
     concept: power
     volume: E1
     local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the period of a Cepheid'
       # A1 chapter 8, sections 04 to 06 (part B)
       - scope: A1/08-hr-diagram
         meaning: 'the period of a binary'
@@ -3223,6 +3238,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the long axis of the image of an elliptical galaxy'
       # A1 chapter 9, How stars die
       - scope: A1/09-how-stars-die
         meaning: 'the radius of the orbit of a planet'
@@ -3594,6 +3612,9 @@ symbols:
     meaning: the constant of a dashpot at the end of a string
     volume: M2
     local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the short axis of the image of an elliptical galaxy'
       # F2 chapter 3, Repeated measurements
       - scope: F2/03-repeated-measurements
         meaning: a shared error of every timing
@@ -3863,6 +3884,9 @@ symbols:
     meaning: the energy of mode n
     volume: M2
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the energy of the level $n$'
       # A1 chapter 5, sections 03 and 04 (part B)
       - scope: A1/05-spectra
         meaning: the energy of the level n of hydrogen
@@ -4440,6 +4464,9 @@ symbols:
     meaning: the first Cartesian coordinate
     volume: F3
     local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the logarithm of the period of a Cepheid in days'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the ratio of lead-206 to lead-204 in a body'
@@ -4501,6 +4528,9 @@ symbols:
     meaning: the angle of a slope
     volume: F3
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the fine-structure constant'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the fine-structure constant'
@@ -5797,11 +5827,20 @@ symbols:
     macro: 'u_L'
     meaning: 'the standard uncertainty of the distance $L$'
     volume: Q1
+  # A1 chapter 11, sections 01 to 03 (part A)
+  - latex: '\bar\rho'
+    macro: '\bar\rho'
+    meaning: 'the mean density of a star'
+    volume: A1
   # Q1 Modern Physics, chapter 6
   - latex: 'E(r)'
     macro: 'E(r)'
     meaning: 'the field of a uniform ball of charge at the distance $r$'
     volume: Q1
+    local:
+      # A1 chapter 11, sections 01 to 03 (part A)
+      - scope: A1/11-galaxies-and-hubble-law
+        meaning: 'the reddening $E(B-V)$ of a star by dust, the rise of its colour index $B - V$'
   - latex: 'F_\perp'
     macro: 'F_\perp'
     meaning: 'the force across the line of the particle'
@@ -5912,6 +5951,71 @@ symbols:
   - latex: '\tau_\mathrm{d}'
     macro: '\tau_\mathrm{d}'
     meaning: 'the dead time of a counter'
+    volume: Q1
+  # Q1 Modern Physics, chapter 8
+  - latex: 'n_\mathrm{air}'
+    macro: 'n_\mathrm{air}'
+    meaning: 'the refractive index of air'
+    volume: Q1
+  - latex: '\lambda_\mathrm{vac}'
+    macro: '\lambda_\mathrm{vac}'
+    meaning: 'the wavelength in vacuum'
+    volume: Q1
+  - latex: '\tilde{\nu}'
+    macro: '\tilde{\nu}'
+    meaning: 'the wave number, $1/\lambda_\mathrm{vac}$'
+    volume: Q1
+  - latex: 'R_\mathrm{H}'
+    macro: 'R_\mathrm{H}'
+    meaning: 'the Rydberg constant of hydrogen, from the lines'
+    volume: Q1
+  - latex: 'T_n'
+    macro: 'T_n'
+    meaning: 'the term of the level $n$, a wave number'
+    volume: Q1
+  - latex: 'r_n'
+    macro: 'r_n'
+    meaning: 'the radius of the orbit $n$'
+    volume: Q1
+  - latex: 'v_n'
+    macro: 'v_n'
+    meaning: 'the speed on the orbit $n$'
+    volume: Q1
+  - latex: 'E_i'
+    macro: 'E_i'
+    meaning: 'the energy of the first state of a jump'
+    volume: Q1
+  - latex: 'E_f'
+    macro: 'E_f'
+    meaning: 'the energy of the last state of a jump'
+    volume: Q1
+  - latex: 'n_i'
+    macro: 'n_i'
+    meaning: 'the whole number of the first level of a jump'
+    volume: Q1
+  - latex: 'n_f'
+    macro: 'n_f'
+    meaning: 'the whole number of the last level of a jump'
+    volume: Q1
+  - latex: 'f_n'
+    macro: 'f_n'
+    meaning: 'the orbit frequency of the orbit $n$'
+    volume: Q1
+  - latex: 'R_\infty'
+    macro: 'R_\infty'
+    meaning: 'the Rydberg constant'
+    concept: rydberg-constant
+    volume: Q1
+  - latex: 'r_\mathrm{p}'
+    macro: 'r_\mathrm{p}'
+    meaning: 'the radius of the charge of the proton'
+    volume: Q1
+    local:
+      - scope: E3
+        meaning: the reflection coefficient of the field for p light
+  - latex: '\nu_\mathrm{1S\text{-}2S}'
+    macro: '\nu_\mathrm{1S\text{-}2S}'
+    meaning: 'the frequency of the 1S-2S line'
     volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'
@@ -7754,10 +7858,6 @@ symbols:
   - latex: 'r_\mathrm{s}'
     macro: 'r_\mathrm{s}'
     meaning: 'the reflection coefficient of the field for s light'
-    volume: E3
-  - latex: 'r_\mathrm{p}'
-    macro: 'r_\mathrm{p}'
-    meaning: 'the reflection coefficient of the field for p light'
     volume: E3
   - latex: "r'"
     macro: "r'"

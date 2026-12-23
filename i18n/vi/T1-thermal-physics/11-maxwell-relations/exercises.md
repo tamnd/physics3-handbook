@@ -63,7 +63,7 @@ Một dây cao su tự nhiên có $L_0 = \qty{9.0}{cm}$ và $A_0 = \qty{7.0}{mm^
 :::
 
 ::: exercise exr:mxr-steel-wire {level=3 kind=computation}
-Một dây thép ở \qty{298}{K} có $\alpha_L = \qty{12e-6}{K^{-1}}$, $\rho = \qty{7850}{kg/m^3}$ và $c = \qty{450}{J/(kg.K)}$. Ở chiều dài không đổi, lực căng của nó giảm khi ấm lên, theo $(\partial f/\partial T)_L = -EA\alpha_L$, trong đó $E$ là môđun Young và $A$ là tiết diện của dây. (a) Chứng tỏ rằng kéo nhanh làm nhiệt độ của dây thay đổi $\mathrm{d}T = -T\alpha_L\,\mathrm{d}\sigma/(\rho c)$, với $\sigma = f/A$ là ứng suất. (b) Tìm độ thay đổi ấy khi ứng suất tăng nhanh từ không lên \qty{200}{MPa}. (c) So sánh dấu và độ lớn của nó với dây cao su của @ex:mxr-band-twice.
+Một dây thép ở \qty{298}{K} có $\alpha_L = \qty{12e-6}{K^{-1}}$, $\rho = \qty{7850}{kg/m^3}$ và $c = \qty{450}{J/(kg.K)}$. Ở chiều dài không đổi, lực căng của nó giảm khi ấm lên, theo $(\partial f/\partial T)_L = -EA\alpha_L$, trong đó $E$ là suất Young và $A$ là tiết diện của dây. (a) Chứng tỏ rằng kéo nhanh làm nhiệt độ của dây thay đổi $\mathrm{d}T = -T\alpha_L\,\mathrm{d}\sigma/(\rho c)$, với $\sigma = f/A$ là ứng suất. (b) Tìm độ thay đổi ấy khi ứng suất tăng nhanh từ không lên \qty{200}{MPa}. (c) So sánh dấu và độ lớn của nó với dây cao su của @ex:mxr-band-twice.
 :::
 
 ::: exercise exr:mxr-chain-four {level=1 kind=computation}

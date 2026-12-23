@@ -13,7 +13,9 @@
    star 2 is in front. Contacts 1 and 4 come at the separation R1 + R2, 2 and 3 at R1 - R2: t14 = 2 sqrt((R1 + R2)^2
    - b^2)/v and t23 = 2 sqrt((R1 - R2)^2 - b^2)/v. The readout (m1 + m2) sin^3 i is what eq:hrd-sb-mass gives from the
    two swings alone. At the start, q = 0.75 and i = 90 degrees, the top panel is the top of the still, with the axis
-   of v stretched to 170 km/s on both sides. */
+   of v stretched to 170 km/s on both sides. The light below has its dips where the curves cross 0: the shallow one
+   at 0, 5 and 10 d, star 1 in front, and the deep one at 2.5 and 7.5 d, star 2 in front. The still fig:hrd-light-curve
+   has the same times on its axis from -30 to 90 h, with the shallow dip at 0 h and the deep one at 60 h. */
 phbFigure("hrd-binary", (function () {
   var W = 640, H = 430;
   var P = 5.00, V = 189.0, G = 6.67430e-11, M_SUN = 1.989e30, R_SUN = 6.957e8;

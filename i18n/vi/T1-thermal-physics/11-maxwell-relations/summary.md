@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-thermal-physics/11-maxwell-relations/summary.md
-source_hash: "4532edc7"
+source_hash: "7b44f461"
 translator: agent
 reviewed_by: ""
 ---

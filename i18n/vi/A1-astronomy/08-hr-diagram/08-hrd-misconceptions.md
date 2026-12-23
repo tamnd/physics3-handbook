@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về biểu đồ HR
 source: content/A1-astronomy/08-hr-diagram/08-hrd-misconceptions.md
-source_hash: "da605cf9"
+source_hash: "c1d880c0"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Biểu đồ HR gói hàng nghìn ngôi sao vào một hình, và một cái nh�
 :::
 
 ::: misconception mis:hrd-hotter-brighter (Một ngôi sao nóng hơn luôn có độ trưng lớn hơn)
-"Sao lam luôn có độ trưng lớn hơn sao đỏ." Dọc theo dãy chính điều này đúng, nhưng giữa các nhóm thì không. Các sao khổng lồ gần $G_\mathrm{BP} - G_\mathrm{RP} = 1{,}2$ nguội hơn Mặt Trời. Thế nhưng ở $M_G \approx 0{,}5$ chúng phát ra nhiều ánh sáng hơn khoảng 45 lần trong dải $G$, @sec:hrd-the-diagram. Các sao lùn trắng của cụm Hyades nóng hơn Mặt Trời, với màu từ $-0{,}39$ đến $-0{,}09$. Thế nhưng ở $M_G$ từ 10,4 đến 12,1 chúng mờ hơn 200 đến 900 lần. Bán kính quyết định phần còn lại, @eq:hrd-radius.
+"Sao lam luôn có độ trưng lớn hơn sao đỏ." Dọc theo dãy chính điều này đúng, nhưng giữa các nhóm thì không. Các sao khổng lồ gần $G_\mathrm{BP} - G_\mathrm{RP} = 1{,}2$ nguội hơn Mặt Trời. Thế nhưng ở $M_G \approx 0{,}5$ chúng phát ra nhiều ánh sáng hơn khoảng 45 lần trong dải $G$, @sec:hrd-the-diagram. Cả 9 sao lùn trắng của cụm Hyades trong @fig:hrd-lab-hyades đều nóng hơn Mặt Trời, với màu từ $-0{,}39$ đến $-0{,}09$ [@babusiaux2018, Table A1a; @vallenari2023]. Thế nhưng ở $M_G$ từ 10,4 đến 12,1 chúng mờ hơn 200 đến 900 lần. Bán kính quyết định phần còn lại, @eq:hrd-radius.
 :::
 
 ::: misconception mis:hrd-dwarf (Sao lùn trắng là một ngôi sao nhỏ của dãy chính)

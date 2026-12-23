@@ -1,7 +1,7 @@
 ---
 title: "Dùng các hệ thức"
 source: content/T1-thermal-physics/11-maxwell-relations/03-mxr-uses.md
-source_hash: "0e4c7436"
+source_hash: "b00c9364"
 translator: agent
 reviewed_by: ""
 ---

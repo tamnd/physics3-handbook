@@ -7,7 +7,7 @@
    the hand holds the ball at rest, so the graph goes on at 0. At the start values, 12 m/s and t = 0, the ball
    leaves the hand as in the still figs/S14/s14-04-throw.py. */
 phbFigure("ffa-throw", (function () {
-  var W = 600, H = 330, G = 9.81, TOL = 1e-9, Y0 = 262, KY = 232 / 12, BX = 140, U = 3.5, LA = 34;
+  var W = 600, H = 330, G = 9.81, TOL = 1e-9, Y0 = 262, KY = 232 / 12, BX = 150, U = 3.5, LA = 34;
   var GX = 320, GW = 250, TM = 3.2, GT = 30, GB = 290, VM = 16;
   var OPEN = ' style="fill:var(--paper, #fff);stroke:var(--accent, #a1381b);stroke-width:1.4;stroke-linejoin:round"';
   function f(x) { return Number(x).toFixed(2); }
@@ -64,17 +64,17 @@ phbFigure("ffa-throw", (function () {
       var v0 = v.v0, T = v.t, k, q;
       function Yh(y) { return Y0 - y * KY; }
       // the axis y, from the hand up
-      out.push(ln("axis", 50, Y0, 50, Yh(12.4)));
+      out.push(ln("axis", 32, Y0, 32, Yh(12.4)));
       for (k = 0; k <= 12; k += 2) {
-        out.push(ln("tick", 46, Yh(k), 54, Yh(k)));
-        out.push(tx("num", 42, Yh(k) + 3.5, t.num(k, 0), "end"));
+        out.push(ln("tick", 28, Yh(k), 36, Yh(k)));
+        out.push(tx("num", 24, Yh(k) + 3.5, t.num(k, 0), "end"));
       }
-      out.push(tx("lab", 50, Yh(12.4) - 8, it("y") + " (m)", "middle"));
+      out.push(tx("lab", 32, Yh(12.4) - 8, it("y") + " (m)", "middle"));
       // the hand, the path and the top
       out.push(rect("ground", BX - 16, Y0 + 7, 32, 6));
       out.push(tx("lab", BX, Y0 + 26, vi ? "tay" : "hand", "middle"));
       var yt = Yh(m.h);
-      out.push(ln("ref", BX, Y0, BX, yt), ln("ref", 50, yt, 64, yt), ln("ref", BX + 42, yt, BX + 70, yt));
+      out.push(ln("ref", BX, Y0, BX, yt), ln("ref", 32, yt, 46, yt), ln("ref", BX + 42, yt, BX + 70, yt));
       out.push(tx("lab", BX + 74, yt + 4, it("h") + " = " + t.num(m.h, 2) + " m"));
       // the ball, its velocity and its acceleration
       var yb = Yh(m.y);
@@ -82,8 +82,8 @@ phbFigure("ffa-throw", (function () {
       if (!(m.say === "caught")) {
         if (Math.abs(m.vy) * U >= 0.5) {
           out.push(openArrow(BX - 24, yb, yb - m.vy * U));
-          out.push(tx("lab a", BX - 34, yb - m.vy * U / 2 + 4, vy() + " = " + t.num(m.vy, 1), "end"));
-        } else out.push(tx("lab a", BX - 14, yb + 4, vy() + " = 0", "end"));
+          out.push(tx("lab a", BX - 34, yb - m.vy * U / 2 + 4, vy() + " = " + t.num(m.vy, 1) + " m/s", "end"));
+        } else out.push(tx("lab a", BX - 14, yb + 4, vy() + " = 0 m/s", "end"));
         out.push(arrow("vel", BX + 20, yb - LA / 2, yb + LA / 2, 7));
         out.push(tx("lab", BX + 27, yb + 4, it("g")));
       }

@@ -10,7 +10,7 @@ title: Summary
 - The energy equation $(\partial U/\partial V)_T = T(\partial p/\partial T)_V - p$ is zero for an ideal gas, and \qty{1.7e8}{Pa} for water at \qty{25}{°C}.
 - A rubber band obeys $\mathrm{d}U = T\,\mathrm{d}S + f\,\mathrm{d}L$ and $(\partial S/\partial L)_T = -(\partial f/\partial T)_L$. Its tension at a fixed length grows in proportion to $T$, so its energy does not depend on its length. Its pull comes from the entropy of its chains.
 - A band stretched fast to twice its length warms by \qty{0.23}{K}, and to four times by \qty{1.56}{K}. A band under a weight shortens when heated, and a steel wire, stretched fast, cools.
-- In the lab simulated readings, a probe rose by \qty{0.50}{K} on a stretch to three times and fell by \qty{0.56}{K} on the release. A band under a bottle of \qty{1.00}{kg} shortened by \qty{1.3}{cm} as the air warmed by \qty{40}{K}, and its stiffness grew as $T$.
+- In the simulated readings of the lab, a probe rose by \qty{0.50}{K} on a stretch to three times and fell by \qty{0.56}{K} on the release. A band under a bottle of \qty{1.00}{kg} shortened by \qty{1.3}{cm} as the air warmed by \qty{40}{K}, and its stiffness grew as $T$.
 
 ## Symbols
 
