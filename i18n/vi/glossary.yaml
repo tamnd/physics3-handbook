@@ -5377,6 +5377,26 @@ entries:
     home: F4
     source: university textbooks
     note: the constant D of the diffusion equation, in m^2/s, for a solute or for heat
+  - en: heat kernel
+    vi: nhân nhiệt
+    home: F4
+    source: university textbooks
+    note: the spreading Gaussian of a unit point release, from which a sum gives every other start
+  - en: thermal skin depth
+    vi: độ sâu thấm nhiệt
+    home: F4
+    source: university textbooks
+    note: the depth sqrt(2D/omega) over which a periodic swing of temperature falls by the factor e
+  - en: explicit method
+    vi: phương pháp hiện
+    home: F4
+    source: university textbooks
+    note: a step in time that computes each new grid value from old values only, with no equation to solve
+  - en: absorbance
+    vi: độ hấp thụ
+    home: F4
+    source: university textbooks
+    note: minus the logarithm of the fraction of light that passes, in proportion to the dye on the line of sight
   - en: boundary condition
     vi: điều kiện biên
     home: F4

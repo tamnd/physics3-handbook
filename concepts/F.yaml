@@ -1082,6 +1082,7 @@
 - id: thermal-skin-depth
   term:
     en: thermal skin depth
+    vi: độ sâu thấm nhiệt
   home: F4/06-pde/05-pde-spreading
   prerequisites: [square-root-spreading]
 - id: boundary-condition-kinds
