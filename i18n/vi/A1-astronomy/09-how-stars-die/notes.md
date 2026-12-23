@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/09-how-stars-die/notes.md
-source_hash: 6fe71494
+source_hash: c48c199e
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -16,6 +16,12 @@ Năm 1915, Adams tìm thấy phổ trắng của sao đồng hành của Sirius 
 
 Chandrasekhar thêm giới hạn tốc độ của electron và tìm ra khối lượng lớn nhất vào năm 1931 [@chandrasekhar1931]. Lí thuyết đầy đủ năm 1935 của ông cho đường cong ở @fig:die-wd-mass-radius [@chandrasekhar1935]. Eddington, nhà thiên văn hàng đầu về cấu trúc sao thời đó, đã công khai bác bỏ kết quả này. Phải nhiều năm sau giới hạn mới được chấp nhận. Năm 1983 Chandrasekhar nhận chung giải Nobel Vật lí cho công trình về cấu trúc của các ngôi sao.
 
+Ý tưởng rằng các ngôi sao tạo ra các nguyên tố được trình bày đầy đủ năm 1957 bởi Margaret Burbidge, Geoffrey Burbidge, William Fowler và Fred Hoyle. Bài báo dài hơn một trăm trang của họ đến nay vẫn được gọi theo chữ cái đầu tên, B²FH [@burbidge1957].
+
+Mười năm sau sao xung đầu tiên, Bell kể lại việc tìm ra nó trong một bài nói sau bữa tối [@bell1977]. Bà kể về cái tên đùa LGM, viết tắt của "little green men", những người xanh bé nhỏ, và về đêm bà tìm ra nguồn thứ hai. Giải Nobel năm 1974 trao cho Hewish và Ryle. Cũng trong bài nói ấy, Bell viết rằng giải thưởng như thế chỉ nên trao cho nghiên cứu sinh trong những trường hợp hiếm hoi.
+
+Bài báo năm 1784 của Michell nêu lập luận về tốc độ thoát ở @sec:die-black-holes, với ánh sáng của ngôi sao bị lực hấp dẫn làm chậm lại [@michell1784]. Schwarzschild gửi lời giải của mình cho Einstein từ mặt trận Nga, nơi ông phục vụ trong quân đội Đức. Lời giải được công bố năm 1916, và vài tháng sau ông qua đời [@schwarzschild1916].
+
 ## Ứng dụng ngày nay
 
 Các đường tiến hóa ở @fig:die-track-sun và @fig:die-tracks-massive lấy từ MIST, thư viện công khai gồm mô hình của các ngôi sao với nhiều khối lượng và thành phần khác nhau [@choi2016; @dotter2016]. Các nhà thiên văn khớp những đường tiến hóa này với các cụm sao để tìm tuổi của cụm, và với từng ngôi sao như Arcturus [@ramirez2011].
@@ -26,10 +32,14 @@ Betelgeuse được theo dõi kĩ vì là một trong những sao siêu khổng 
 
 Năng lượng liên kết ở @fig:die-binding lấy từ Bảng Đánh giá Khối lượng Nguyên tử. Bảng khối lượng của mọi hạt nhân đã đo này được cập nhật vài năm một lần [@wang2021].
 
+Danh mục Sao xung ATNF, nguồn của @fig:die-ppdot, được cung cấp miễn phí trên mạng và lớn dần khi có thêm sao xung mới [@manchester2005]. Những sao xung quay hàng trăm vòng mỗi giây giữ nhịp đủ chính xác để các nhà thiên văn đo thời gian của nhiều sao cùng lúc, nhằm tìm những sóng hấp dẫn chậm làm giãn khoảng không giữa Trái Đất và các sao xung.
+
+Số liệu độ biến dạng của LIGO và Virgo được công bố tại Trung tâm Khoa học Mở về Sóng hấp dẫn, trong đó có số liệu của @fig:die-gw150914 [@abbott2016]. Ai cũng có thể tải số liệu của một sự kiện về và tự tìm tiếng "chíp" trong đó.
+
 ## Sách khác
 
-- Giáo trình miễn phí của OpenStax theo một ngôi sao từ dãy chính tới sao khổng lồ đỏ ở Chương 22. Chương 23 bàn về cái chết của các ngôi sao, với sao lùn trắng ở Mục 23.1 và sao khối lượng lớn ở Mục 23.2 [@fraknoi2022, Chương 22 và 23].
-- Carroll và Ostlie bàn về các giai đoạn cuối của sao ở Chương 13, còn sao lùn trắng, electron suy biến và giới hạn Chandrasekhar ở Chương 16, ở mức một khóa học thứ hai [@carroll2007, Chương 13 và 16].
+- Giáo trình miễn phí của OpenStax theo một ngôi sao từ dãy chính tới sao khổng lồ đỏ ở Chương 22. Chương 23 bàn về cái chết của các ngôi sao, từ sao lùn trắng ở Mục 23.1 tới sao xung ở Mục 23.4. Chương 24 bàn về lỗ đen [@fraknoi2022, Chương 22 đến 24].
+- Carroll và Ostlie bàn về các giai đoạn cuối của sao ở Chương 13 và siêu tân tinh ở Chương 15. Chương 16 nói về sao lùn trắng, sao neutron và sao xung, còn Chương 17 về lỗ đen, ở mức một khóa học thứ hai [@carroll2007, Chương 13 và 15 đến 17].
 - Woosley, Heger và Weaver tổng quan đời sống và vụ nổ của sao khối lượng lớn cho giới nghiên cứu. Bảng I của bài cho các giai đoạn ở @tbl:die-stages [@woosley2002].
 
 ## Thảo luận
@@ -41,7 +51,9 @@ Năng lượng liên kết ở @fig:die-binding lấy từ Bảng Đánh giá Kh
 - Nếu Mặt Trời nuốt Trái Đất thì việc đó xảy ra sau hàng tỉ năm nữa. Ta có nên bận tâm về một số phận xa đến thế?
 - Tinh vân hành tinh tồn tại vài chục nghìn năm, còn ngôi sao thì hàng tỉ năm. Làm sao các nhà thiên văn biết câu chuyện của một ngôi sao từ những ảnh chụp nhanh nhiều ngôi sao ở các giai đoạn khác nhau?
 - Eddington bác bỏ giới hạn của Chandrasekhar. Khi nào nhà khoa học nên tin một kết quả lạ từ phép tính?
+- Bell tìm ra sao xung, còn giải thưởng lại trao cho người hướng dẫn bà. Công lao của một khám phá do cả nhóm làm nên thuộc về ai?
+- Không tín hiệu nào thoát ra được từ bên trong lỗ đen. Một lí thuyết về những gì xảy ra trong đó có còn kiểm chứng được không?
 
 ## Đi tiếp đến đâu
 
-@sec:die-massive-stars kết thúc với một lõi sắt sụp đổ. Các mục sau theo sự sụp đổ đó tới siêu tân tinh, tới sao neutron hay lỗ đen mà nó để lại, và tới sao xung trong Tinh vân Con Cua. Giới hạn Chandrasekhar trở lại ở đó, với những sao lùn trắng nhận thêm khối lượng từ sao đồng hành rồi nổ. Q1, Chương 12 cho hệ thức bất định đứng sau áp suất suy biến.
+Chương 10 cân lỗ đen ở tâm Ngân Hà, từ quỹ đạo của một ngôi sao quanh nó. Siêu tân tinh loại Ia trở lại ở Chương 11 như bậc cuối của thang khoảng cách, và ở Chương 12 như bằng chứng rằng vũ trụ giãn nở ngày càng nhanh. Những nguyên tố ở @fig:die-abundances có trước mọi ngôi sao được tạo ra trong mấy phút đầu tiên, cũng ở Chương 12. Q1, Chương 12 cho hệ thức bất định đứng sau áp suất suy biến.
