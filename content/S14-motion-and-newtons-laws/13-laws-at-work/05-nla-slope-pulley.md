@@ -57,7 +57,7 @@ Check: on the block, $F_T - F_\parallel - \mu_k F_\perp = \qty{1.446}{N}$, and $
 The free-body diagrams of @ex:nla-slope with friction, to one scale. (a) The block on the slope. (b) The forces on the block along the slope, on one line and to a larger scale. (c) The hanging mass. Compare the pull of the string with the two forces that hold the block back.
 :::
 
-@fig:nla-slope-band shows all three cases on one graph, for the block of @ex:nla-slope with $\mu_s = 0.30$ and $\mu_k = 0.20$. Below \qty{0.72}{kg} the block slides down, and $a$ is negative. With no hanging mass at all it slides down alone with $a = \qty{-4.316}{m/s^2}$, as @sec:frc-on-a-slope finds for a parcel on a chute. From \qty{0.72}{kg} to \qty{1.68}{kg} nothing moves. Above \qty{1.68}{kg} the block goes up the slope. With no friction, the band of rest shrinks to one point, $m_2 = m_1 h / L = \qty{1.2}{kg}$.
+@fig:nla-slope-band shows all three cases on one graph, for the block of @ex:nla-slope with $\mu_s = 0.30$ and $\mu_k = 0.20$. Below \qty{0.72}{kg} the block slides down, and $a$ is negative. With no hanging mass at all it slides down by itself with $a = \qty{-4.316}{m/s^2}$, as @sec:frc-on-a-slope finds for a parcel on a chute. From \qty{0.72}{kg} to \qty{1.68}{kg} nothing moves. Above \qty{1.68}{kg} the block goes up the slope. With no friction, the band of rest shrinks to one point, $m_2 = m_1 h / L = \qty{1.2}{kg}$.
 
 ::: figure fig:nla-slope-band {fig=s14-13-slope-band width=1}
 The acceleration of the block of @ex:nla-slope up the slope, against the hanging mass, with $\mu_s = 0.30$ and $\mu_k = 0.20$. The dashed curve is for a slope with no friction. Look at the band of masses where both bodies stay at rest.

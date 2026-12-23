@@ -40,4 +40,4 @@ def slope_band(c):
     c.text(f(0.3, -0.85), "slides down", pos="center")
     c.text(f(1.2, 1.6), "at rest", pos="center")
     c.text(f(2.5, 0.9), "pulled up", pos="center")
-    c.text(f(1.95, 2.6), "no friction", pos="center", color="muted")
+    c.text(f(1.6, 2.6), "no friction", pos="center", color="muted")

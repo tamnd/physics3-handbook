@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.79pt" height="164.65pt" viewBox="0 0 342.79 164.65">
 <!-- figure s14-13-slope-band from figs/S14/s14-13-slope-band.py, function slope_band; fig:nla-slope-band -->
-<metadata id="m3-figure">{"name": "s14-13-slope-band", "source": "figs/S14/s14-13-slope-band.py", "function": "slope_band", "labels": ["fig:nla-slope-band"], "sha256": "13b39c68deecf2518866cb77d4a74d6d1b5f1b6d519e0c65b5795b8eef41b91e", "alt": "A graph of the acceleration a up the slope, in metres per second squared from minus 5 to 4, against the hanging mass m 2 in kilograms from 0 to 3. A solid curve starts near minus 4.3 at zero mass and rises to a dot just below zero at 0.72 kilograms, marked slides down. A shaded band from 0.72 to 1.68 kilograms has the solid line on zero, marked at rest. At 1.68 kilograms the curve jumps to a dot just above zero, and rises to near 2.9 at 3 kilograms, marked pulled up. A dashed curve, marked no friction, starts below the solid curve on the left, rises through zero at 1.2 kilograms, and lies above the solid curve on the right."}</metadata>
+<metadata id="m3-figure">{"name": "s14-13-slope-band", "source": "figs/S14/s14-13-slope-band.py", "function": "slope_band", "labels": ["fig:nla-slope-band"], "sha256": "726b1ab6ffcfb73057c84d1af3bca79394605ea13cc06085f246526c61a9f4b6", "alt": "A graph of the acceleration a up the slope, in metres per second squared from minus 5 to 4, against the hanging mass m 2 in kilograms from 0 to 3. A solid curve starts near minus 4.3 at zero mass and rises to a dot just below zero at 0.72 kilograms, marked slides down. A shaded band from 0.72 to 1.68 kilograms has the solid line on zero, marked at rest. At 1.68 kilograms the curve jumps to a dot just above zero, and rises to near 2.9 at 3 kilograms, marked pulled up. A dashed curve, marked no friction, starts below the solid curve on the left, rises through zero at 1.2 kilograms, and lies above the solid curve on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -276,17 +276,17 @@
 <use xlink:href="#glyph-3-14" x="267.95" y="63.284"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-10" x="183.671" y="38.234"/>
-<use xlink:href="#glyph-3-8" x="188.52" y="38.234"/>
+<use xlink:href="#glyph-3-10" x="150.264" y="38.234"/>
+<use xlink:href="#glyph-3-8" x="155.114" y="38.234"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-16" x="195.267" y="38.234"/>
-<use xlink:href="#glyph-3-13" x="198.04" y="38.234"/>
-<use xlink:href="#glyph-3-5" x="201.369" y="38.234"/>
-<use xlink:href="#glyph-3-17" x="203.793" y="38.234"/>
-<use xlink:href="#glyph-3-12" x="207.623" y="38.234"/>
-<use xlink:href="#glyph-3-5" x="210.45" y="38.234"/>
-<use xlink:href="#glyph-3-8" x="212.875" y="38.234"/>
-<use xlink:href="#glyph-3-10" x="217.384" y="38.234"/>
+<use xlink:href="#glyph-3-16" x="161.86" y="38.234"/>
+<use xlink:href="#glyph-3-13" x="164.634" y="38.234"/>
+<use xlink:href="#glyph-3-5" x="167.962" y="38.234"/>
+<use xlink:href="#glyph-3-17" x="170.387" y="38.234"/>
+<use xlink:href="#glyph-3-12" x="174.216" y="38.234"/>
+<use xlink:href="#glyph-3-5" x="177.044" y="38.234"/>
+<use xlink:href="#glyph-3-8" x="179.468" y="38.234"/>
+<use xlink:href="#glyph-3-10" x="183.978" y="38.234"/>
 </g>
 </svg>

@@ -38,20 +38,23 @@ def box(c, x, y, w=0.24, h=0.3):
 @figure("s14-13-atwood-1784", size=(3.6, 3.5), alt=ALT)
 def atwood_1784(c):
     # the cross foot and the pillar
-    c.path([(-0.9, 0.0), (0.9, 0.0)], color="ink", width=style.VECTOR)
-    c.path([(-0.5, 0.12), (0.5, 0.12)], color="ink", width=style.VECTOR)
-    for x in (-0.8, 0.8):
-        c.path([(x, 0.0), (x, -0.06)], color="ink", width=style.VECTOR)
-    c.path([(0.0, 0.12), (0.1, 0.12), (0.1, TOP - 0.45), (-0.1, TOP - 0.45), (-0.1, 0.12)], color="ink",
+    c.path([(-0.95, 0.0), (0.95, 0.0), (0.95, 0.1), (-0.95, 0.1)], color="ink", width=style.VECTOR, closed=True,
+           fill="muted!15")
+    for x in (-0.85, 0.85):
+        c.path([(x - 0.05, 0.0), (x - 0.05, -0.07), (x + 0.05, -0.07), (x + 0.05, 0.0)], color="ink",
+               width=style.VECTOR)
+    plat = TOP - W - 0.12
+    c.path([(-0.1, 0.1), (0.1, 0.1), (0.1, plat), (-0.1, plat)], color="ink", width=style.VECTOR, closed=True,
+           fill="muted!15")
+    # the platform, the friction wheels on their posts and the big wheel
+    c.path([(-0.75, plat), (1.1, plat), (1.1, plat + 0.07), (-0.75, plat + 0.07)], color="ink",
            width=style.VECTOR, closed=True, fill="muted!15")
-    # the platform, the friction wheels and the big wheel
-    c.path([(-0.75, TOP - 0.45), (1.1, TOP - 0.45), (1.1, TOP - 0.38), (-0.75, TOP - 0.38)], color="ink",
-           width=style.VECTOR, closed=True, fill="muted!15")
-    for dx in (-0.12, 0.12):
-        c.circle((dx, TOP - 0.17), 0.1, color="ink", width=style.VECTOR)
-        c.path([(dx, TOP - 0.27), (dx, TOP - 0.38)], color="ink", width=style.CONSTR)
+    for dx in (-0.11, 0.11):
+        c.path([(dx, TOP - 0.13), (dx, plat + 0.07)], color="ink", width=style.VECTOR)
+    for dx in (-0.11, 0.11):
+        c.circle((dx, TOP - 0.13), 0.09, color="ink", width=style.VECTOR, fill="white")
     wheel(c, (0.0, TOP), W, 12)
-    c.label((0.0, TOP + W), "wheel", pos="above", gap=3)
+    c.text((0.0, TOP + W), "wheel", pos="above", gap=3)
     # the line and the two boxes
     ya, yb = 2.1, 1.05
     c.path([(X_A, TOP), (X_A, ya)], color="ink", width=style.CONSTR)
@@ -62,22 +65,22 @@ def atwood_1784(c):
     box(c, X_B, yb)
     c.label((X_B + 0.12, yb - 0.15), "B", pos="right", gap=3)
     # the scale with its marks, the ring and the stage
-    c.path([(SCALE, 0.12), (SCALE, TOP - 0.45)], color="ink", width=style.VECTOR)
-    for k in range(17):
+    c.path([(SCALE, 0.1), (SCALE, TOP - W - 0.12)], color="ink", width=style.VECTOR)
+    for k in range(16):
         y = 0.3 + 0.15 * k
         c.path([(SCALE, y), (SCALE + (0.07 if k % 4 == 0 else 0.04), y)], color="ink", width=style.CONSTR)
-    c.label((SCALE, 2.6), "scale", pos="left", gap=3)
+    c.text((SCALE, 2.4), "scale", pos="left", gap=3)
     yr, ys = 1.35, 0.75
     c.path([(SCALE, yr), (X_A - 0.13, yr)], color="ink", width=style.CONSTR)
     c.circle((X_A, yr), 0.11, color="ink", width=style.VECTOR)
-    c.label((SCALE, yr), "ring", pos="left", gap=3)
+    c.text((SCALE, yr), "ring", pos="left", gap=3)
     c.path([(SCALE, ys), (X_A, ys)], color="ink", width=style.CONSTR)
     c.path([(X_A - 0.16, ys), (X_A + 0.16, ys)], color="ink", width=2 * style.VECTOR)
-    c.label((SCALE, ys), "stage", pos="left", gap=3)
+    c.text((SCALE, ys), "stage", pos="left", gap=3)
     # the seconds pendulum by the pillar
-    pv = (1.0, TOP - 0.45)
+    pv = (1.0, plat)
     bob = (1.0, 1.5)
     c.path([pv, bob], color="ink", width=style.CONSTR)
     c.circle(bob, 0.09, color="ink", width=style.VECTOR, fill="muted!40")
-    c.label((1.0, 1.41), "pendulum", pos="below", gap=3)
-    c.view(-1.6, 1.6, -0.15, TOP + W + 0.3)
+    c.text((1.0, 1.41), "pendulum", pos="below", gap=3)
+    c.view(-1.55, 1.55, -0.12, TOP + W + 0.3)

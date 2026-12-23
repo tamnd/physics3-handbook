@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.79pt" height="165.62pt" viewBox="0 0 342.79 165.62">
 <!-- figure s14-13-slope-band from figs/S14/s14-13-slope-band.py, function slope_band; fig:nla-slope-band -->
-<metadata id="m3-figure">{"name": "s14-13-slope-band", "source": "figs/S14/s14-13-slope-band.py", "function": "slope_band", "labels": ["fig:nla-slope-band"], "sha256": "13b39c68deecf2518866cb77d4a74d6d1b5f1b6d519e0c65b5795b8eef41b91e", "sidecar": "f079e19e33c3d74bf7d5b79ed07ebd19dc74d38b0eb1b38479f03a7597d3f79a", "alt": "A graph of the acceleration a up the slope, in metres per second squared from minus 5 to 4, against the hanging mass m 2 in kilograms from 0 to 3. A solid curve starts near minus 4.3 at zero mass and rises to a dot just below zero at 0.72 kilograms, marked slides down. A shaded band from 0.72 to 1.68 kilograms has the solid line on zero, marked at rest. At 1.68 kilograms the curve jumps to a dot just above zero, and rises to near 2.9 at 3 kilograms, marked pulled up. A dashed curve, marked no friction, starts below the solid curve on the left, rises through zero at 1.2 kilograms, and lies above the solid curve on the right."}</metadata>
+<metadata id="m3-figure">{"name": "s14-13-slope-band", "source": "figs/S14/s14-13-slope-band.py", "function": "slope_band", "labels": ["fig:nla-slope-band"], "sha256": "726b1ab6ffcfb73057c84d1af3bca79394605ea13cc06085f246526c61a9f4b6", "sidecar": "f079e19e33c3d74bf7d5b79ed07ebd19dc74d38b0eb1b38479f03a7597d3f79a", "alt": "A graph of the acceleration a up the slope, in metres per second squared from minus 5 to 4, against the hanging mass m 2 in kilograms from 0 to 3. A solid curve starts near minus 4.3 at zero mass and rises to a dot just below zero at 0.72 kilograms, marked slides down. A shaded band from 0.72 to 1.68 kilograms has the solid line on zero, marked at rest. At 1.68 kilograms the curve jumps to a dot just above zero, and rises to near 2.9 at 3 kilograms, marked pulled up. A dashed curve, marked no friction, starts below the solid curve on the left, rises through zero at 1.2 kilograms, and lies above the solid curve on the right."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -296,19 +296,19 @@
 <use xlink:href="#glyph-3-11" x="268.395" y="63.387"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-0" x="178.319" y="37.205"/>
-<use xlink:href="#glyph-3-21" x="182.899" y="37.205"/>
-<use xlink:href="#glyph-3-22" x="187.712" y="37.205"/>
-<use xlink:href="#glyph-3-11" x="192.221" y="37.205"/>
-<use xlink:href="#glyph-3-1" x="197.07" y="37.205"/>
+<use xlink:href="#glyph-3-0" x="144.918" y="37.205"/>
+<use xlink:href="#glyph-3-21" x="149.498" y="37.205"/>
+<use xlink:href="#glyph-3-22" x="154.311" y="37.205"/>
+<use xlink:href="#glyph-3-11" x="158.82" y="37.205"/>
+<use xlink:href="#glyph-3-1" x="163.669" y="37.205"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-2" x="203.779" y="37.205"/>
-<use xlink:href="#glyph-3-23" x="210.846" y="37.205"/>
+<use xlink:href="#glyph-3-2" x="170.378" y="37.205"/>
+<use xlink:href="#glyph-3-23" x="177.445" y="37.205"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-3-3" x="217.171" y="37.205"/>
-<use xlink:href="#glyph-3-24" x="220.66" y="37.205"/>
-<use xlink:href="#glyph-3-4" x="224.748" y="37.205"/>
+<use xlink:href="#glyph-3-3" x="183.77" y="37.205"/>
+<use xlink:href="#glyph-3-24" x="187.259" y="37.205"/>
+<use xlink:href="#glyph-3-4" x="191.347" y="37.205"/>
 </g>
 </svg>

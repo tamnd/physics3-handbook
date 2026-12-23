@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.5pt" height="179.33pt" viewBox="0 0 374.5 179.33">
 <!-- figure s14-13-atwood from figs/S14/s14-13-atwood.py, function atwood_fig; fig:nla-atwood -->
-<metadata id="m3-figure">{"name": "s14-13-atwood", "source": "figs/S14/s14-13-atwood.py", "function": "atwood_fig", "labels": ["fig:nla-atwood"], "sha256": "64b6cbc8d2d8f63cec7a9fc20b7c263dbed776b65a6e7189fceb7e23aa745bf5", "alt": "Three panels. (a) A pulley hangs from a beam, with a string over it. A bottle of water hangs from each end: on the left the bottle marked m 1 equals 0.50 kg, higher up, with a thin arrow beside it pointing up, marked a; on the right the bottle marked m 2 equals 0.60 kg, lower down, with a thin arrow beside it pointing down, marked a. (b) Under the words on bottle 1, a dot with an arrow up, marked F T equals 5.4 N, and a slightly shorter arrow down, marked F g equals 4.9 N. Beside it an axis arrow up marked plus. (c) Under the words on bottle 2, a dot with an arrow up, marked F T equals 5.4 N, and a slightly longer arrow down, marked F g equals 5.9 N. Beside it an axis arrow down marked plus."}</metadata>
+<metadata id="m3-figure">{"name": "s14-13-atwood", "source": "figs/S14/s14-13-atwood.py", "function": "atwood_fig", "labels": ["fig:nla-atwood"], "sha256": "8253a7aec915c13d9c81952a301452424cc7470b24b7bca706d71e34287253f6", "alt": "Three panels. (a) A pulley hangs from a beam, with a string over it. A bottle of water hangs from each end: on the left the bottle marked m 1 equals 0.50 kg, higher up, with a thin arrow beside it pointing up, marked a; on the right the bottle marked m 2 equals 0.60 kg, lower down, with a thin arrow beside it pointing down, marked a. (b) Under the words on bottle 1, a dot with an arrow up, marked F T equals 5.4 N, and a slightly shorter arrow down, marked F g equals 4.9 N. Beside it an axis arrow up marked plus. (c) Under the words on bottle 2, a dot with an arrow up, marked F T equals 5.4 N, and a slightly longer arrow down, marked F g equals 5.9 N. Beside it an axis arrow down marked plus."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -161,10 +161,10 @@
 <path fill="#1f2328" stroke-width="0.921" stroke="#1f2328" stroke-miterlimit="10" d="M 4.1 0 L 1.53 0.94 L 2.39 0 L 1.53 -0.94 Z M 4.1 0 " transform="matrix(0, 0.996, 0.996, 0, 97.211, 115.643)"/>
 <path fill="#1f2328" d="M 61.58 28.08 C 61.58 27.21 60.87 26.5 59.99 26.5 C 59.11 26.5 58.4 27.21 58.4 28.08 C 58.4 28.96 59.11 29.67 59.99 29.67 C 60.87 29.67 61.58 28.96 61.58 28.08 Z M 61.58 28.08 "/>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="20.767" y="63.331"/>
+<use xlink:href="#glyph-0-0" x="14.087" y="82.189"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="95.183" y="128.668"/>
+<use xlink:href="#glyph-0-0" x="101.864" y="109.781"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="20.64" y="106.581"/>
