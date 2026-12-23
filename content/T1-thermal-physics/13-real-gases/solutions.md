@@ -63,7 +63,7 @@ For (b), subtract the two equations. The constant $b$ drops out, and what is lef
 
 (b) The two equations are $-35.7 = b - (a/R)/200$ and $9.1 = b - (a/R)/400$, in \unit{cm^3/mol} and kelvins. The difference is $44.8 = (a/R)(1/200 - 1/400)$, so $a/R = \qty{17900}{K.cm^3/mol}$. This gives $a = 0.0179 \times 8.314 = \qty{0.149}{Pa.m^6/mol^2}$ and $b = 9.1 + 44.8 = \qty{53.9}{cm^3/mol}$.
 
-(c) $53.9 - 17920/300 = \qty{-5.8}{cm^3/mol}$ and $53.9 - 17920/600 = \qty{24.0}{cm^3/mol}$. The measured values are $-4.6$ and \qty{21.1}{cm^3/mol}. Two constants that fit the cold gas come close in the hot gas too. But they are not the constants of @tbl:rgs-ab, which fit the critical point. No single pair fits everything.
+(c) $53.9 - 17920/300 = \qty{-5.8}{cm^3/mol}$ and $53.9 - 17920/600 = \qty{24.0}{cm^3/mol}$. The measured values are $-4.6$ and \qty{21.1}{cm^3/mol}. Two constants that fit the cold gas come close in the hot gas too. But they are not the constants in the table of @sec:rgs-van-der-waals, which fit the critical point. No single pair fits everything.
 :::
 
 ::: answer exr:rgs-argon-size

@@ -19,7 +19,7 @@ Argon has $b = \qty{32.2}{cm^3/mol}$. (a) Find the radius of an argon atom from 
 ## The van der Waals equation
 
 ::: exercise exr:rgs-methane-bottle {level=1 kind=computation}
-A bottle holds 10 moles of methane for every litre at \qty{300}{K}. (a) Find the ideal pressure. (b) Find the two terms of the van der Waals equation with @tbl:rgs-ab, and the pressure. (c) The measured pressure is \qty{208}{bar}. How large is the error of each law?
+A bottle holds 10 moles of methane for every litre at \qty{300}{K}. (a) Find the ideal pressure. (b) Find the two terms of the van der Waals equation with the constants in the table of @sec:rgs-van-der-waals, and the pressure. (c) The measured pressure is \qty{208}{bar}. How large is the error of each law?
 :::
 
 ::: exercise exr:rgs-size-or-pull {level=1 kind=context}

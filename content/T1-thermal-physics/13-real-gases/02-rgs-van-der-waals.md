@@ -28,7 +28,7 @@ The constant $a$ measures the attraction of the molecules, and $b$ measures thei
 
 : The van der Waals constants of some gases, worked out from the measured critical point [@lemmon2026] with @eq:rgs-ab-critical of the next section. Tables in other books differ a little, because they start from other measurements. The value 0.364 for carbon dioxide in @exr:mxr-vdw-energy is one of these. {#tbl:rgs-ab}
 
-Look down the two columns of @tbl:rgs-ab. The sizes are all alike, within a factor of two. The attractions differ by a factor of 160, from helium, the last gas that anyone made liquid, to water. The table says in two columns why helium is a gas nearly everywhere and water is not.
+Look down the two columns of numbers. The sizes are all alike, within a factor of two. The attractions differ by a factor of 160, from helium, the last gas that anyone made liquid, to water. The table says in two columns why helium is a gas nearly everywhere and water is not.
 
 When the gas is thin, both corrections go into the second virial coefficient. For $V_\mathrm{m}$ much larger than $b$, the first term is $RT/V_\mathrm{m} \cdot (1 + b/V_\mathrm{m})$, so
 $$ B = b - \frac{a}{RT} . $$ {#eq:rgs-b-vdw}

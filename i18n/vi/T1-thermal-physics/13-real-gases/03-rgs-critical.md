@@ -1,7 +1,7 @@
 ---
 title: Điểm tới hạn
 source: content/T1-thermal-physics/13-real-gases/03-rgs-critical.md
-source_hash: "a6c70ec4"
+source_hash: "ba5d3ef0"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ $T_\mathrm{c}$ tăng theo lực hút và giảm theo kích thước. Điều nà
 
 Đảo ngược @eq:rgs-critical, ta tìm được hai hằng số từ một điểm tới hạn đo được:
 $$ a = \frac{27R^2T_\mathrm{c}^2}{64p_\mathrm{c}} , \qquad b = \frac{RT_\mathrm{c}}{8p_\mathrm{c}} . $$ {#eq:rgs-ab-critical}
-@tbl:rgs-ab được lập như thế. Phương trình chỉ có hai hằng số, nên nó không thể khớp cả ba đại lượng $T_\mathrm{c}$, $p_\mathrm{c}$ và $V_\mathrm{c}$. Thể tích là phép thử còn lại.
+Bảng hằng số ở @sec:rgs-van-der-waals được lập như thế. Phương trình chỉ có hai hằng số, nên nó không thể khớp cả ba đại lượng $T_\mathrm{c}$, $p_\mathrm{c}$ và $V_\mathrm{c}$. Thể tích là phép thử còn lại.
 
 ::: example ex:rgs-1873 (Van der Waals đã có thể dự đoán được gì)
 Van der Waals lấy các hằng số của mình từ những phép đo của Regnault với cacbon điôxit ở thể khí, dưới áp suất không quá \qty{27}{atm}. Lấy thể tích ở \qty{0}{°C} và \qty{1}{atm} làm đơn vị thể tích, và atmôtphe làm đơn vị áp suất, ông có $a = 0{,}00874$ và $b = 0{,}0023$ [@vanderwaals1890]. Tìm điểm tới hạn.
