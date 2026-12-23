@@ -1,0 +1,55 @@
+# T1, chapter 10, fig:fre-legendre. One mole of nitrogen at a fixed volume, C_V = 5/2 R. The slope T picks the point of the
+# curve U(S) at S = C_V ln(T/300 K), U = C_V T. Its tangent meets the axis S = 0 at F = U - T S. The curves are those of
+# the still picture, figs/T1/t1-10-legendre.py, at 200, 300 and 400 K its three tangents.
+inputs:
+  - key: T
+    label:
+      en: "Slope of the tangent, the temperature, in K"
+      vi: "Độ dốc của tiếp tuyến, tức nhiệt độ, theo K"
+    min: 190
+    max: 450
+    step: 5
+    start: 400
+readout:
+  - key: S
+    label:
+      en: "Entropy S"
+      vi: "Entropy S"
+    unit: "J/K"
+    digits: 2
+  - key: U
+    label:
+      en: "Energy U"
+      vi: "Năng lượng U"
+    unit: "kJ"
+    digits: 2
+  - key: ts
+    label:
+      en: "Product TS"
+      vi: "Tích TS"
+    unit: "kJ"
+    digits: 2
+  - key: F
+    label:
+      en: "Height on the axis, F = U − TS"
+      vi: "Độ cao trên trục, F = U − TS"
+    unit: "kJ"
+    digits: 2
+say:
+  cold:
+    en: "The point lies to the left of the axis. The tangent climbs on its way to the axis, so F is larger than U."
+    vi: "Điểm nằm bên trái trục. Tiếp tuyến đi lên trên đường tới trục, nên F lớn hơn U."
+  same:
+    en: "The point lies on the axis itself, where the entropy is zero, so F and U are the same."
+    vi: "Điểm nằm ngay trên trục, nơi entropy bằng không, nên F và U bằng nhau."
+  warm:
+    en: "The point lies to the right of the axis. On the way back to the axis the tangent falls by TS, and what is left is F."
+    vi: "Điểm nằm bên phải trục. Trên đường lùi về trục, tiếp tuyến xuống một đoạn TS, và phần còn lại là F."
+checks:
+  # the text: at 400 K the tangent touches at 8.31 kJ and meets the axis at 5.92 kJ
+  - in: {T: 400}
+    out: {S: 5.979804593172749, U: 8.314462618, ts: 2.3919218372690993, F: 5.922540780730901, say: warm}
+  - in: {T: 300}
+    out: {S: 0, U: 6.2358469635, ts: 0, F: 6.2358469635, say: same}
+  - in: {T: 200}
+    out: {S: -8.428061210671656, U: 4.157231309, ts: -1.6856122421343311, F: 5.842843551134331, say: cold}
