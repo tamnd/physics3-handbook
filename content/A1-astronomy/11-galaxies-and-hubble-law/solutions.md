@@ -88,15 +88,15 @@ Light covers one light-year in one year. (a) $783\,000 \times 3.2616 = 2\,554\,0
 :::
 
 ::: solution exr:hub-trial-period
-(a) Only the period of 10.886 days folds all the points onto one smooth curve. (b) $992/10.80 = 91.84$, $992/10.97 = 90.42$ and $992/10.886 = 91.12$ cycles. (c) Against the right period, the first wrong period counts $0.7$ cycles too many, and the second $0.7$ too few. So the points of the last months land about 0.7 of a cycle away from those of the first months. Points from different parts of the curve then fall on top of each other, and the folded curve smears out into a band.
+(a) Only the period of 10.886 days folds all the points onto one smooth curve. (b) The span is 991.9 days, so $991.9/10.80 = 91.84$, $991.9/10.97 = 90.42$ and $991.9/10.886 = 91.12$ cycles. (c) Against the right period, the first wrong period counts $0.7$ cycles too many, and the second $0.7$ too few. So the points of the last months land about 0.7 of a cycle away from those of the first months. Points from different parts of the curve then fall on top of each other, and the folded curve smears out into a band.
 :::
 
 ::: answer exr:hub-far-cepheid
-(a) $M_V = -5.12$ and $d = \qty{1.05}{Mpc}$. (b) Between about $\qty{0.91}{Mpc}$ and $\qty{1.22}{Mpc}$.
+(a) $M_V = -5.11$ and $d = \qty{1.05}{Mpc}$. (b) Between about $\qty{0.91}{Mpc}$ and $\qty{1.22}{Mpc}$.
 :::
 
 ::: solution exr:hub-far-cepheid
-(a) $\log_{10} 30 = 1.477$, so $M_V = -3.96 - 2.42 \times 0.477 = -5.12$. The distance modulus is $20.0 + 5.115 = 25.115$, and by @eq:hub-cepheid-distance $d = \qty{10}{pc} \times 10^{25.115/5} = \qty{1.05e6}{pc}$, or $\qty{1.05}{Mpc}$. (b) The modulus may be 0.32 larger or smaller, from 24.80 to 25.44. These give distances from $\qty{0.91}{Mpc}$ to $\qty{1.22}{Mpc}$.
+(a) $\log_{10} 30 = 1.477$, so $M_V = -3.96 - 2.42 \times 0.477 = -5.11$. The distance modulus is $20.0 + 5.11 = 25.11$, and by @eq:hub-cepheid-distance $d = \qty{10}{pc} \times 10^{25.11/5} = \qty{1.05e6}{pc}$, or $\qty{1.05}{Mpc}$. (b) The modulus may be 0.32 larger or smaller, from 24.79 to 25.43. These give distances from $\qty{0.91}{Mpc}$ to $\qty{1.22}{Mpc}$.
 :::
 
 ::: answer exr:hub-many-cepheids

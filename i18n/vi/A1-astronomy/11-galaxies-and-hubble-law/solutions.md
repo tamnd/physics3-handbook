@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/11-galaxies-and-hubble-law/solutions.md
-source_hash: "d4a7cf52"
+source_hash: "35667398"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -92,15 +92,15 @@ reviewed_by: ""
 :::
 
 ::: solution exr:hub-trial-period
-(a) Chỉ chu kì 10,886 ngày gấp mọi điểm lên một đường cong trơn. (b) $992/10{,}80 = 91{,}84$, $992/10{,}97 = 90{,}42$ và $992/10{,}886 = 91{,}12$ chu trình. (c) So với chu kì đúng, chu kì sai thứ nhất đếm thừa $0{,}7$ chu trình, và chu kì thứ hai đếm thiếu $0{,}7$. Vì thế các điểm của những tháng cuối rơi cách các điểm của những tháng đầu chừng 0,7 chu trình. Khi đó các điểm từ những phần khác nhau của đường cong rơi chồng lên nhau, và đường cong đã gấp nhòe thành một dải.
+(a) Chỉ chu kì 10,886 ngày gấp mọi điểm lên một đường cong trơn. (b) Khoảng thời gian là 991,9 ngày, nên $991{,}9/10{,}80 = 91{,}84$, $991{,}9/10{,}97 = 90{,}42$ và $991{,}9/10{,}886 = 91{,}12$ chu trình. (c) So với chu kì đúng, chu kì sai thứ nhất đếm thừa $0{,}7$ chu trình, và chu kì thứ hai đếm thiếu $0{,}7$. Vì thế các điểm của những tháng cuối rơi cách các điểm của những tháng đầu chừng 0,7 chu trình. Khi đó các điểm từ những phần khác nhau của đường cong rơi chồng lên nhau, và đường cong đã gấp nhòe thành một dải.
 :::
 
 ::: answer exr:hub-far-cepheid
-(a) $M_V = -5{,}12$ và $d = \qty{1.05}{Mpc}$. (b) Trong khoảng từ chừng $\qty{0.91}{Mpc}$ đến $\qty{1.22}{Mpc}$.
+(a) $M_V = -5{,}11$ và $d = \qty{1.05}{Mpc}$. (b) Trong khoảng từ chừng $\qty{0.91}{Mpc}$ đến $\qty{1.22}{Mpc}$.
 :::
 
 ::: solution exr:hub-far-cepheid
-(a) $\log_{10} 30 = 1{,}477$, nên $M_V = -3{,}96 - 2{,}42 \times 0{,}477 = -5{,}12$. Môđun khoảng cách là $20{,}0 + 5{,}115 = 25{,}115$, và theo @eq:hub-cepheid-distance, $d = \qty{10}{pc} \times 10^{25{,}115/5} = \qty{1.05e6}{pc}$, tức $\qty{1.05}{Mpc}$. (b) Môđun có thể lớn hơn hoặc nhỏ hơn 0,32, từ 24,80 đến 25,44. Các giá trị này cho khoảng cách từ $\qty{0.91}{Mpc}$ đến $\qty{1.22}{Mpc}$.
+(a) $\log_{10} 30 = 1{,}477$, nên $M_V = -3{,}96 - 2{,}42 \times 0{,}477 = -5{,}11$. Môđun khoảng cách là $20{,}0 + 5{,}11 = 25{,}11$, và theo @eq:hub-cepheid-distance, $d = \qty{10}{pc} \times 10^{25{,}11/5} = \qty{1.05e6}{pc}$, tức $\qty{1.05}{Mpc}$. (b) Môđun có thể lớn hơn hoặc nhỏ hơn 0,32, từ 24,79 đến 25,43. Các giá trị này cho khoảng cách từ $\qty{0.91}{Mpc}$ đến $\qty{1.22}{Mpc}$.
 :::
 
 ::: answer exr:hub-many-cepheids
