@@ -64,7 +64,7 @@ phbFigure("fer-geomean", (function () {
           out.push(tx(q[3], lx, y - q[1], q[2]));
           out.push('<circle class="' + q[4] + '" cx="' + f(px) + '" cy="' + f(y) + '" r="' + (q[4] === "body" ? 2.6 : 3) + '"/>');
         });
-        out.push(tx("lab", 4, y - 52, name, "start"));
+        out.push(tx("lab", 4, y - 56, name, "start"));
       }
       var e = m.end;
       var lin = [];
