@@ -38,7 +38,7 @@ This chapter uses Snell's law and the critical angle of Chapter 2, the irradianc
 ## Predict
 
 ::: figure fig:frs-predict {fig=e3-06-predict width=0.75}
-A lamp and a sheet of clear glass. (a) The eye looks at the sheet along its normal and sees a faint image of the lamp. (b) The eye looks at the sheet near grazing, at $85^\circ$ from the normal, and the lamp is moved so that its light reflects into the eye.
+A lamp and a sheet of clear glass. (a) The eye looks at the sheet along its normal and sees a faint image of the lamp. (b) The eye looks at the sheet near grazing, at $85^\circ$ from the normal, and the lamp is moved to reflect into the eye.
 :::
 
 Before you read on, write down your answer to this question about @fig:frs-predict. In each case, what fraction of the light of the lamp does the sheet reflect into the eye? Make a guess for each, and say which image is brighter and by how much. @sec:frs-energy gives the answer.
