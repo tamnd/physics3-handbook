@@ -1,7 +1,7 @@
 title: Galaxies and the Hubble law
 budget: 54
-concepts: [cepheid-variable, period-luminosity-relation, standard-candle, spiral-galaxy, elliptical-galaxy, local-group, galaxy-cluster, hubble-law, hubble-constant, hubble-time]
-figures: [a1-11-opening, a1-11-debate, a1-11-andromeda-finder, a1-11-light-curve, a1-11-leavitt, a1-11-pl-gaia, a1-11-andromeda-distance, a1-11-tuning-fork, a1-11-local-group, a1-11-cosmic-web, a1-11-exr-leavitt, a1-11-exr-period, a1-11-exr-local, a1-11-slipher, a1-11-hubble1929, a1-11-hubble-vs-modern, a1-11-modern-law, a1-11-raisin]
+concepts: [cepheid-variable, period-luminosity-relation, standard-candle, spiral-galaxy, elliptical-galaxy, local-group, galaxy-cluster, hubble-law, hubble-constant, hubble-time, distance-ladder]
+figures: [a1-11-opening, a1-11-debate, a1-11-andromeda-finder, a1-11-light-curve, a1-11-leavitt, a1-11-pl-gaia, a1-11-andromeda-distance, a1-11-tuning-fork, a1-11-local-group, a1-11-cosmic-web, a1-11-exr-leavitt, a1-11-exr-period, a1-11-exr-local, a1-11-slipher, a1-11-hubble1929, a1-11-hubble-vs-modern, a1-11-modern-law, a1-11-raisin, a1-11-ladder, a1-11-snia-curves, a1-11-h0-history]
 sims: [hubblefit]
-data: [leavitt1912, cepheids-gaia, andromeda-field, local-group, sdss-slice, jwst-smacs0723, hubble1929, cf4-hubble]
-sources: [trimble1995, fraknoi2022, mcconnachie2012, hubble1929m31, hubble1926, leavitt1912, leavitt1908, vallenari2023, cruzreyes2023, groenewegen2018, carnall2023, esawebb2022smacs, york2000, almeida2023, opik1922, hertzsprung1913, baade1934, carroll2007, templeton2011, hoffleit1991, slipher1913, slipher1917, hubble1929, lemaitre1927, lemaitre2013, luminet2013, sandage1958, tully2023, dalrymple2001]
+data: [leavitt1912, cepheids-gaia, andromeda-field, local-group, sdss-slice, jwst-smacs0723, hubble1929, cf4-hubble, csp-snia, h0-2022]
+sources: [trimble1995, fraknoi2022, mcconnachie2012, hubble1929m31, hubble1926, leavitt1912, leavitt1908, vallenari2023, cruzreyes2023, groenewegen2018, carnall2023, esawebb2022smacs, york2000, almeida2023, opik1922, hertzsprung1913, baade1934, carroll2007, templeton2011, hoffleit1991, slipher1913, slipher1917, hubble1929, lemaitre1927, lemaitre2013, luminet2013, sandage1958, tully2023, dalrymple2001, pietrzynski2019, riess2022, krisciunas2017, phillips1993, sandage1976, devaucouleurs1979, freedman2001, planck2020, freedman2019]
