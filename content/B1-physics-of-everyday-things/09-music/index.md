@@ -29,11 +29,11 @@ After this chapter you can:
 This chapter uses the period of a motion that repeats, speed as distance over time, and the tension of a cord. It also uses the sine function and the logarithm. Try the questions. If an answer is wrong, read again the place named after the question.
 
 ::: check chk:mus-ready
-1. A swing goes to and fro 25 times in a minute. What are its period and its frequency?
-2. Sound covers $\qty{1.0}{km}$ in $\qty{2.9}{s}$. What is its speed?
-3. A mass of $\qty{7.0}{kg}$ hangs from a cord. What is the tension in the cord?
-4. For which values of $x$ between 0 and $2\pi$ is $\sin x = 0$?
-5. What is $\log_{10} 1000$? By how much does $\log_{10} x$ grow when $x$ is multiplied by 10?
+1. A swing goes to and fro 25 times in a minute. What are its period and its frequency? (M2, @sec:sho-solution)
+2. Sound covers $\qty{1.0}{km}$ in $\qty{2.9}{s}$. What is its speed? (M1, @eq:average-velocity)
+3. A mass of $\qty{7.0}{kg}$ hangs from a cord. What is the tension in the cord? (M1, @sec:tension)
+4. For which values of $x$ between 0 and $2\pi$ is $\sin x = 0$? (Math 3.0, S19 Trigonometry)
+5. What is $\log_{10} 1000$? By how much does $\log_{10} x$ grow when $x$ is multiplied by 10? (Math 3.0, S18 Exponentials and Logarithms)
 :::
 
 ## Predict

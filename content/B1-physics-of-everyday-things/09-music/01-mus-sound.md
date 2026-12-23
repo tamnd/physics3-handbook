@@ -47,7 +47,7 @@ The source sets the frequency, and the air sets the speed. That is why a hot roo
 
 A sound that repeats has a period $T_\mathrm{p}$, the time of one cycle. Its frequency $f = 1/T_\mathrm{p}$ is the number of cycles in each second, in hertz. Along the air, one cycle takes up the wavelength $\lambda$, and
 $$ v = f\lambda . $$ {#eq:mus-wave-speed}
-The ear hears the frequency as the **pitch** of the sound. A higher frequency is a higher note. The pitch is how we sense a frequency, so it does not change when the sound gets louder or crosses a warmer room.
+The ear hears the frequency as the [pitch]{.idx} of the sound. A higher frequency is a higher note. The pitch is how we sense a frequency, so it does not change when the sound gets louder or crosses a warmer room.
 
 A young ear hears from about $\qty{20}{Hz}$ to about $\qty{20}{kHz}$. The top of the range falls with age, and many adults hear little above $\qty{15}{kHz}$. At $\qty{20}{°C}$ the lowest sound we hear has a wavelength of $\qty{17}{m}$, longer than a bus. The highest one has $\qty{1.7}{cm}$, the width of a fingertip. @fig:mus-ranges puts the notes of some instruments on this range.
 
