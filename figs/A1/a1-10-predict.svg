@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.76pt" height="54.52pt" viewBox="0 0 301.76 54.52">
 <!-- figure a1-10-predict from figs/A1/a1-10-predict.py, function predict; fig:mwy-predict -->
-<metadata id="m3-figure">{"name": "a1-10-predict", "source": "figs/A1/a1-10-predict.py", "function": "predict", "labels": ["fig:mwy-predict"], "sha256": "b5a97dcfdf38e2509cf3ee8247ba150f9b3c84edefcb9d38878892d618e9e6e0", "alt": "A diagram not to scale: a thin flat disk of stars seen from the side, crowded and bulging at the middle and thinning toward both ends. Three small circles on the mid-plane of the disk are marked A at the centre, B halfway from the centre to the right-hand edge, and C near that edge."}</metadata>
+<metadata id="m3-figure">{"name": "a1-10-predict", "source": "figs/A1/a1-10-predict.py", "function": "predict", "labels": ["fig:mwy-predict"], "sha256": "1fa67d92edca4d4fe52da7d3ab72244140c76b268f8021bb01e6725c35983a22", "alt": "A diagram not to scale: a thin flat disk of stars seen from the side, crowded and bulging at the middle and thinning toward both ends. Three small circles on the mid-plane of the disk are marked A at the centre, B halfway from the centre to the right-hand edge, and C near that edge."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

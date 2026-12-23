@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.17pt" height="124.47pt" viewBox="0 0 377.17 124.47">
 <!-- figure a1-10-kapteyn from figs/A1/a1-10-kapteyn.py, function kapteyn; fig:mwy-kapteyn -->
-<metadata id="m3-figure">{"name": "a1-10-kapteyn", "source": "figs/A1/a1-10-kapteyn.py", "function": "kapteyn", "labels": ["fig:mwy-kapteyn"], "sha256": "a79acff8c8606027c8b33e999a5fe73f8c4d12e80ebab164298609a6e5f19465", "alt": "Two edge-on pictures of the galaxy on one scale, one above the other, with the Sun on one vertical line through both. Top, Kapteyn's universe of 1922: three nested flat ellipses, the largest about 17 kiloparsecs long and 3.3 thick, with their centre only 0.65 kiloparsecs from the Sun. Bottom, the galaxy today: a thin disk 30 kiloparsecs across with a bulge at its centre, 8.2 kiloparsecs from the Sun. Kapteyn's whole system would fit inside the part of the disk around the Sun."}</metadata>
+<metadata id="m3-figure">{"name": "a1-10-kapteyn", "source": "figs/A1/a1-10-kapteyn.py", "function": "kapteyn", "labels": ["fig:mwy-kapteyn"], "sha256": "7a2671cbab078cad73318a17d69a815e6964f70a2a6f8ad1d776e745ae6ed27a", "alt": "Two edge-on pictures of the galaxy on one scale, one above the other, with the Sun on one vertical line through both. Top, Kapteyn's universe of 1922: three nested flat ellipses, the largest about 17 kiloparsecs long and 3.3 thick, with their centre only 0.65 kiloparsecs from the Sun. Bottom, the galaxy today: a thin disk 30 kiloparsecs across with a bulge at its centre, 8.2 kiloparsecs from the Sun. Kapteyn's whole system would fit inside the part of the disk around the Sun."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

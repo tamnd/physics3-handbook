@@ -3,14 +3,14 @@ title: The Milky Way
 ---
 
 ::: figure fig:mwy-opening {fig=a1-10-opening width=0.8}
-OPENING-CAPTION
+The Milky Way over the stairs of the Very Large Telescope at Paranal, in Chile, with a person on the platform at the top. The thin dark line at the upper right is the laser beam of a telescope. The picture is shown as a negative, with the sky light and the stars dark. Photograph: F. Millour/ESO [@eso2025stairs].
 :::
 
 Go out on a clear night in early August, far from the lights of a town, and give your eyes twenty minutes to adapt. Around nine in the evening the teapot of Sagittarius stands low in the south. A pale band of light rises from it, climbs past Aquila and crosses the sky to Cygnus in the north-east. This is the Milky Way. Through binoculars the band breaks up into stars, more than you can count, with dark lanes between them. Most people today never see it. The light of towns hides it from more than a third of humanity [@falchi2016].
 
-That band is our galaxy, a disk of stars, gas and dust, seen from inside. The question of this chapter is: where is the Sun in the galaxy? It took 150 years to answer. Astronomers counted stars in every direction, and twice they put the Sun near the centre of the disk. They were wrong both times, and the reason was the dust, which hides most of the disk from our eyes.
+That band is our **galaxy**, the **Milky Way**, a disk of stars, gas and dust, seen from inside. The question of this chapter is: where is the Sun in the galaxy? It took nearly 150 years to answer, from the star counts of 1785 to the dust of 1930. Astronomers counted stars in every direction, and twice they put the Sun near the centre of the disk. They were wrong both times, and the reason was the dust, which hides most of the disk from our eyes.
 
-@sec:mwy-band-of-light follows those star counts, from Galileo to Kapteyn. @sec:mwy-dust shows how dust dims and reddens starlight, and how Trumpler found it in 1930. @sec:mwy-globular-clusters follows Shapley's globular clusters to a centre far away in Sagittarius, and gives the size and shape of the galaxy today. @sec:mwy-rotation measures how fast the Sun goes around that centre, and how fast the gas goes at other radii. The later sections weigh the galaxy from its rotation, find more mass than light, and weigh the black hole at its centre from the orbit of one star.
+@sec:mwy-band-of-light follows those star counts, from Galileo to Kapteyn. @sec:mwy-dust shows how dust dims and reddens starlight, and how Trumpler found it in 1930. @sec:mwy-globular-clusters follows Shapley's globular clusters to a centre far away in Sagittarius, and gives the size and shape of the galaxy today. @sec:mwy-rotation measures how fast the Sun goes around that centre, and how fast the gas goes at other radii. The later sections weigh the galaxy from its rotation and find more mass than light. Then they weigh the black hole at its centre from the orbit of one star.
 
 ## Goals
 
@@ -38,8 +38,8 @@ This chapter uses the magnitudes of Chapter 4, the distance modulus of Chapter 6
 
 ## Predict
 
-Before you read on, make a guess. @fig:mwy-predict shows a disk of stars from the side, with three places for the Sun: at the centre, halfway out and near the edge. Which do you choose? And how much of the disk do you think we can see with our eyes from the Earth: all of it, half, or a small part? Write down your guesses. @sec:mwy-globular-clusters gives the answer to the first, and @sec:mwy-dust to the second.
+Before you read on, make a guess. @fig:mwy-predict shows a disk of stars from the side, with three places for the Sun: at the centre, halfway out and near the edge. Choose one and write it down, with a second guess. What share of the disk can our eyes see from the Earth: all of it, half or a small part? @sec:mwy-globular-clusters gives the answer to the first guess, and @sec:mwy-dust to the second.
 
 ::: figure fig:mwy-predict {fig=a1-10-predict width=0.8}
-A disk of stars seen from the side, thin and flat, with three possible places for the Sun: (a) at the centre, (b) halfway from the centre to the edge, (c) near the edge. Where is the Sun?
+A disk of stars seen from the side, thin and flat, with three possible places for the Sun: A at the centre, B halfway from the centre to the edge, C near the edge.
 :::

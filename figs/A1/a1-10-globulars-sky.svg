@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="372.23pt" height="182.85pt" viewBox="0 0 372.23 182.85">
 <!-- figure a1-10-globulars-sky from figs/A1/a1-10-globulars-sky.py, function globulars_sky; fig:mwy-globulars-sky -->
-<metadata id="m3-figure">{"name": "a1-10-globulars-sky", "source": "figs/A1/a1-10-globulars-sky.py", "function": "globulars_sky", "labels": ["fig:mwy-globulars-sky"], "sha256": "24e4ba24d034cfb12270dfe0c8273353c19531206671f59d4542fd162e6a7f3b", "alt": "A map of the whole sky in galactic coordinates, an oval with the plane of the Milky Way along its middle and the centre of the Galaxy at its centre. The 157 globular clusters are dots. A circle of radius 30 degrees around the centre of the Galaxy holds 86 of them, drawn in colour; it covers 7 percent of the sky. The other 71 dots are spread thinly over the rest of the sky. The clusters M3, near the north galactic pole, and M13 are named."}</metadata>
+<metadata id="m3-figure">{"name": "a1-10-globulars-sky", "source": "figs/A1/a1-10-globulars-sky.py", "function": "globulars_sky", "labels": ["fig:mwy-globulars-sky"], "sha256": "516e0fa067902639cc573a175ff7b319ef30fc3c887417f9dfba5aa8a7bf8f3c", "alt": "A map of the whole sky in galactic coordinates, an oval with the plane of the Milky Way along its middle and the centre of the Galaxy at its centre. The 157 globular clusters are dots. A circle of radius 30 degrees around the centre of the Galaxy holds 86 of them, drawn in colour; it covers 7 percent of the sky. The other 71 dots are spread thinly over the rest of the sky. The clusters M3, near the north galactic pole, and M13 are named."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
