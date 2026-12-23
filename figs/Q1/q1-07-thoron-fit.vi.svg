@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.06pt" height="143.02pt" viewBox="0 0 370.06 143.02">
 <!-- figure q1-07-thoron-fit from figs/Q1/q1-07-thoron-fit.py, function thoron_fit; fig:dcy-thoron-fit -->
-<metadata id="m3-figure">{"name": "q1-07-thoron-fit", "source": "figs/Q1/q1-07-thoron-fit.py", "function": "thoron_fit", "labels": ["fig:dcy-thoron-fit"], "sha256": "a224d1d1590b3ab0b2c59b43f926378dbe7ef0eba773a8fcfe73ccb0ae676cb4", "sidecar": "fcfb07e7f1dff44d7f4ce912df4a135044e93e85b5075bf2ac14e4ee5f032056", "alt": "Two panels. Panel (a): the relative current I on a logarithmic axis from 0.01 to 1 against the time from 0 to 400 s. Eight dots fall from 1 at time 0 to 0.018 at 360 s. A straight solid line labelled fit, half-life 60.6 s, passes among them. A dashed line labelled 55.6 s, NUBASE2020, starts at 1 and falls more steeply. Panel (b): the residual, the log of the reading minus the log of the fit, from minus 0.3 to 0.3, against the same time axis, with a horizontal line at zero. The eight residuals lie between about minus 0.22 and plus 0.18; the last one is the highest."}</metadata>
+<metadata id="m3-figure">{"name": "q1-07-thoron-fit", "source": "figs/Q1/q1-07-thoron-fit.py", "function": "thoron_fit", "labels": ["fig:dcy-thoron-fit"], "sha256": "019532dba50fdf4545bb034cbca86c9c234982a26dae809857346c3404d1e342", "sidecar": "fcfb07e7f1dff44d7f4ce912df4a135044e93e85b5075bf2ac14e4ee5f032056", "alt": "Two panels. Panel (a): the relative current I on a logarithmic axis from 0.01 to 1 against the time from 0 to 400 s. Eight dots fall from 1 at time 0 to 0.018 at 360 s. A straight solid line labelled fit, half-life 60.6 s, passes among them. A dashed line labelled 55.6 s, NUBASE2020, starts at 1 and falls more steeply. Panel (b): the residual, the log of the reading minus the log of the fit, from minus 0.3 to 0.3, against the same time axis, with a horizontal line at zero. The eight residuals lie between about minus 0.22 and plus 0.18; the last one is the highest."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -319,28 +319,28 @@
 <use xlink:href="#glyph-2-0" x="159.069" y="50.297"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-11" x="15.111" y="110.627"/>
-<use xlink:href="#glyph-2-11" x="19.252" y="110.627"/>
-<use xlink:href="#glyph-2-10" x="23.393" y="110.627"/>
-<use xlink:href="#glyph-2-12" x="25.352" y="110.627"/>
+<use xlink:href="#glyph-2-11" x="37.86" y="117.863"/>
+<use xlink:href="#glyph-2-11" x="42.001" y="117.863"/>
+<use xlink:href="#glyph-2-10" x="46.142" y="117.863"/>
+<use xlink:href="#glyph-2-12" x="48.101" y="117.863"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-0" x="31.72" y="110.627"/>
-<use xlink:href="#glyph-2-10" x="35.193" y="110.627"/>
+<use xlink:href="#glyph-2-0" x="54.468" y="117.863"/>
+<use xlink:href="#glyph-2-10" x="57.941" y="117.863"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-13" x="39.378" y="110.627"/>
+<use xlink:href="#glyph-2-13" x="62.127" y="117.863"/>
 </g>
 <g fill="#b45309">
-<use xlink:href="#glyph-2-14" x="45.817" y="110.627"/>
-<use xlink:href="#glyph-2-15" x="51.703" y="110.627"/>
-<use xlink:href="#glyph-2-16" x="56.939" y="110.627"/>
-<use xlink:href="#glyph-2-17" x="63.129" y="110.627"/>
-<use xlink:href="#glyph-2-18" x="67.448" y="110.627"/>
-<use xlink:href="#glyph-2-19" x="72.408" y="110.627"/>
-<use xlink:href="#glyph-2-20" x="76.549" y="110.627"/>
-<use xlink:href="#glyph-2-19" x="80.69" y="110.627"/>
-<use xlink:href="#glyph-2-20" x="84.831" y="110.627"/>
+<use xlink:href="#glyph-2-14" x="68.565" y="117.863"/>
+<use xlink:href="#glyph-2-15" x="74.452" y="117.863"/>
+<use xlink:href="#glyph-2-16" x="79.688" y="117.863"/>
+<use xlink:href="#glyph-2-17" x="85.877" y="117.863"/>
+<use xlink:href="#glyph-2-18" x="90.196" y="117.863"/>
+<use xlink:href="#glyph-2-19" x="95.157" y="117.863"/>
+<use xlink:href="#glyph-2-20" x="99.298" y="117.863"/>
+<use xlink:href="#glyph-2-19" x="103.439" y="117.863"/>
+<use xlink:href="#glyph-2-20" x="107.58" y="117.863"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-21" x="134.011" y="23.679"/>

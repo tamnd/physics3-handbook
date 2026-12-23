@@ -448,6 +448,7 @@
 - id: principle-of-entropy-increase
   term:
     en: principle of entropy increase
+    vi: nguyên lí tăng entropy
   home: T1/08-entropy/04-ent-increase
   prerequisites: [entropy, irreversible-process]
 - id: ts-diagram
@@ -462,13 +463,20 @@
 - id: caratheodory-principle
   term:
     en: "Carathéodory's principle"
+    vi: nguyên lí Carathéodory
   home: T1/08-entropy/05-ent-caratheodory
   prerequisites: [adiabatic-process, entropy]
 - id: arrow-of-time
   term:
     en: arrow of time
+    vi: mũi tên thời gian
   home: T1/08-entropy/04-ent-increase
   prerequisites: [principle-of-entropy-increase]
+- id: integrating-factor
+  term:
+    en: integrating factor
+    vi: thừa số tích phân
+  home: T1/08-entropy/05-ent-caratheodory
 # Chapter 9, 09-fridges-and-heat-pumps
 - id: refrigerator
   term:

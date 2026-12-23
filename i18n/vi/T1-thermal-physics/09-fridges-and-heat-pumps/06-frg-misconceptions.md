@@ -17,7 +17,7 @@ Bơm nhiệt có $K_\mathrm{hp} = 3{,}9$ cho \qty{3.9}{J} nhiệt với mỗi ju
 :::
 
 ::: misconception mis:frg-cold-air (Không khí lạnh không còn nhiệt để bơm)
-Không khí ở \qty{-5}{°C} vẫn ở \qty{268}{K}, cao hơn độ không tuyệt đối nhiều, và các phân tử của nó vẫn mang năng lượng. Bơm nhiệt lấy được nhiệt từ nó, miễn là dàn lạnh còn lạnh hơn nữa. Giới hạn của @eq:frg-hp-limit giảm khi không khí lạnh đi, nhưng không bao giờ giảm tới 1 (@sec:frg-carnot-limits). Vào ngày lạnh nhất, trung bình \qty{-1.8}{°C}, hệ thống 372 vẫn cho 2,59 jun nhiệt với mỗi jun (@sec:frg-real).
+Không khí ở \qty{-5}{°C} vẫn ở \qty{268}{K}, cao hơn nhiều so với độ không tuyệt đối, và các phân tử của nó vẫn mang năng lượng. Bơm nhiệt lấy được nhiệt từ nó, miễn là dàn lạnh còn lạnh hơn nữa. Giới hạn của @eq:frg-hp-limit giảm khi không khí lạnh đi, nhưng không bao giờ giảm tới 1 (@sec:frg-carnot-limits). Vào ngày lạnh nhất, trung bình \qty{-1.8}{°C}, hệ thống 372 vẫn cho 2,59 jun nhiệt với mỗi jun (@sec:frg-real).
 :::
 
 ::: misconception mis:frg-makes-cold (Tủ lạnh tạo ra cái lạnh và bơm nó vào khoang tủ)

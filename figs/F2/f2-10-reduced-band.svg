@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.26pt" height="164.74pt" viewBox="0 0 297.26 164.74">
 <!-- figure f2-10-reduced-band from figs/F2/f2-10-reduced-band.py, function reduced_band; fig:gof-reduced-band -->
-<metadata id="m3-figure">{"name": "f2-10-reduced-band", "source": "figs/F2/f2-10-reduced-band.py", "function": "reduced_band", "labels": ["fig:gof-reduced-band"], "sha256": "7cb788133c4a03752273dbbb4720c1caa0f61b337c8c6913986eee71b0260fce", "alt": "A plot of the reduced chi-square, from 0 to 5.2, against nu, from 0 to 50. A shaded band starts wide at nu = 1, from nearly 0 to 5.02, and narrows as nu grows, to 0.65 to 1.43 at nu = 50; at nu = 4 it runs from 0.12 to 2.79, at nu = 10 from 0.32 to 2.05 and at nu = 30 from 0.56 to 1.57. A solid line inside the band, the median, rises from 0.45 at nu = 1 towards 1. A dashed line runs across at 1. A cross at nu = 4 and 0.40, labelled pendulum, lies inside the band."}</metadata>
+<metadata id="m3-figure">{"name": "f2-10-reduced-band", "source": "figs/F2/f2-10-reduced-band.py", "function": "reduced_band", "labels": ["fig:gof-reduced-band"], "sha256": "5c0ca9fc5294d4b11e3cd4b65ebdda3f40c8b2d5abf7cdd24edb763c118d7698", "alt": "A plot of the reduced chi-square, from 0 to 5.2, against nu, from 0 to 50. A shaded band starts wide at nu = 1, from nearly 0 to 5.02, and narrows as nu grows, to 0.65 to 1.43 at nu = 50; at nu = 4 it runs from 0.12 to 2.79, at nu = 10 from 0.32 to 2.05 and at nu = 30 from 0.56 to 1.57. A solid line inside the band, the median, rises from 0.45 at nu = 1 towards 1. A dashed line runs across at 1. A cross at nu = 4 and 0.40, labelled pendulum, lies inside the band."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -148,16 +148,16 @@
 <use xlink:href="#glyph-1-0" x="30.679" y="10.54"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-0" x="39.594" y="143.533"/>
+<use xlink:href="#glyph-3-0" x="40.527" y="137.17"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="44.299" y="143.533"/>
-<use xlink:href="#glyph-3-2" x="48.297" y="143.533"/>
-<use xlink:href="#glyph-3-3" x="53.144" y="143.533"/>
-<use xlink:href="#glyph-3-4" x="57.67" y="143.533"/>
-<use xlink:href="#glyph-3-5" x="62.419" y="143.533"/>
-<use xlink:href="#glyph-3-4" x="64.781" y="143.533"/>
-<use xlink:href="#glyph-3-6" x="69.53" y="143.533"/>
+<use xlink:href="#glyph-3-1" x="45.232" y="137.17"/>
+<use xlink:href="#glyph-3-2" x="49.23" y="137.17"/>
+<use xlink:href="#glyph-3-3" x="54.078" y="137.17"/>
+<use xlink:href="#glyph-3-4" x="58.603" y="137.17"/>
+<use xlink:href="#glyph-3-5" x="63.353" y="137.17"/>
+<use xlink:href="#glyph-3-4" x="65.714" y="137.17"/>
+<use xlink:href="#glyph-3-6" x="70.463" y="137.17"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-3" x="153.786" y="106.238"/>

@@ -1,0 +1,83 @@
+# S14, chapter 12, fig:spr-series-parallel (sec:spr-two-springs). Two equal light springs of 200 N/m (TW_K of
+# figs/S14/_s14_12a.py) carry a load F below their limits of proportionality. In series each spring carries the whole
+# load and the extensions add, so 1/k = 1/k1 + 1/k2 (eq:spr-series); in parallel, joined by a light bar with the load
+# at its middle, each spring carries half the load and both have the same extension, so k = k1 + k2
+# (eq:spr-parallel). The reader chooses series or parallel and sets the load; the drawing shows one spring and both
+# pairs to one scale under that load. The start values, a load of 10 N, are the still
+# figs/S14/s14-12-series-parallel.py and ex:spr-two: 0.050 m for one spring, 0.100 m and k = 100 N/m in series,
+# 0.025 m and k = 400 N/m in parallel.
+inputs:
+  - key: arr
+    label:
+      en: "The two springs, 0 in series, 1 in parallel"
+      vi: "Hai lò xo, 0 mắc nối tiếp, 1 mắc song song"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+  - key: F
+    label:
+      en: "Load, <var>F</var> (N)"
+      vi: "Lực kéo của vật treo, <var>F</var> (N)"
+    min: 0
+    max: 20
+    step: 1
+    start: 10
+readout:
+  - key: F1
+    label:
+      en: "Force on each spring"
+      vi: "Lực tác dụng lên mỗi lò xo"
+    unit: "N"
+    digits: 1
+  - key: x1
+    label:
+      en: "Extension of each spring"
+      vi: "Độ giãn của mỗi lò xo"
+    unit: "m"
+    digits: 4
+  - key: x
+    label:
+      en: "Extension of the pair, <var>x</var>"
+      vi: "Độ giãn của cả hệ, <var>x</var>"
+    unit: "m"
+    digits: 4
+  - key: kp
+    label:
+      en: "Spring constant of the pair, <var>k</var>"
+      vi: "Độ cứng của cả hệ, <var>k</var>"
+    unit: "N/m"
+    digits: 0
+say:
+  none:
+    en: "There is no load, so each spring keeps its natural length."
+    vi: "Không có vật treo, nên mỗi lò xo giữ nguyên chiều dài tự nhiên."
+  series:
+    en: "In series each spring carries the whole load, {F1} N, and the extensions add to {x} m. The pair has half the spring constant of one spring, {kp} N/m. This holds for light springs below their limits of proportionality."
+    vi: "Khi mắc nối tiếp, mỗi lò xo chịu cả lực {F1} N, và hai độ giãn cộng lại thành {x} m. Cả hệ có độ cứng bằng một nửa độ cứng của một lò xo, {kp} N/m. Điều này đúng với lò xo nhẹ, dưới giới hạn tỉ lệ."
+  parallel:
+    en: "In parallel the two springs share the load, {F1} N each, and both stretch by {x} m. The pair has twice the spring constant of one spring, {kp} N/m. This holds for light springs below their limits of proportionality, with the load at the middle of the bar."
+    vi: "Khi mắc song song, hai lò xo chia nhau lực, mỗi lò xo {F1} N, và cả hai cùng giãn {x} m. Cả hệ có độ cứng gấp đôi độ cứng của một lò xo, {kp} N/m. Điều này đúng với lò xo nhẹ, dưới giới hạn tỉ lệ, khi vật treo ở giữa thanh nối."
+# The values, from python3 with k1 = k2 = 200 N/m: in series F1 = F, x1 = F/200, x = 2 F/200 and
+# k = 1/(1/200 + 1/200) = 100.0 N/m; in parallel F1 = F/2, x1 = x = F/400 and k = 400 N/m; one spring F/200. Under
+# 10 N: 0.05, 0.1, 100.0 in series, 5.0, 0.025, 400 in parallel, 0.05 for one spring.
+checks:
+  # the start values: ex:spr-two (a), and the other panels of the still
+  - in: {}
+    out: {F1: 10, x1: 0.05, x: 0.1, kp: 100, xone: 0.05, xser: 0.1, xpar: 0.025, say: series}
+  # ex:spr-two (b): in parallel under 10 N
+  - in: {arr: 1}
+    out: {F1: 5, x1: 0.025, x: 0.025, kp: 400, say: parallel}
+  # twice the load: twice each extension, the same spring constants
+  - in: {F: 20}
+    out: {F1: 20, x1: 0.1, x: 0.2, kp: 100, say: series}
+  - in: {arr: 1, F: 20}
+    out: {F1: 10, x1: 0.05, x: 0.05, kp: 400, say: parallel}
+  # a load of 7 N: x = F/k of the pair in each case (7/100 and 7/400 m)
+  - in: {F: 7}
+    out: {x: 0.07, kp: 100}
+  - in: {arr: 1, F: 7}
+    out: {x: 0.0175, kp: 400}
+  # no load: no extension
+  - in: {F: 0}
+    out: {F1: 0, x: 0, say: none}

@@ -17,7 +17,7 @@ Năm 1852, William Thomson nhận ra rằng lập luận của Carnot đi đư�
 :::
 
 ::: note {for=history}
-Chất lỏng thay đổi nhiều hơn chu trình. Những cỗ máy đầu tiên dùng ete, amoniac, lưu huỳnh đioxit và metyl clorua, những chất độc hoặc cháy được. Từ những năm 1930, các chlorofluorocarbon, hay CFC, thay thế chúng, vì chúng an toàn trong bếp. Năm mươi năm sau, người ta thấy chúng phá huỷ tầng ôzôn trên cao. Nghị định thư Montreal năm 1987 loại bỏ dần chúng [@montreal1987], và Bản sửa đổi Kigali năm 2016 thêm các hydrofluorocarbon, chất làm khí hậu ấm lên. Vì thế tủ lạnh và nhiều bơm nhiệt nay chứa isobutan và propan, những chất cháy được nhưng không gây hai tác hại kia.
+Chất lỏng thay đổi nhiều hơn chu trình. Những cỗ máy đầu tiên dùng ete, amoniac, lưu huỳnh điôxit và metyl clorua, những chất độc hoặc cháy được. Từ những năm 1930, các chlorofluorocarbon, hay CFC, thay thế chúng, vì chúng an toàn trong bếp. Năm mươi năm sau, người ta thấy chúng phá huỷ tầng ôzôn trên cao. Nghị định thư Montreal năm 1987 loại bỏ dần chúng [@montreal1987], và Bản sửa đổi Kigali năm 2016 thêm các hydrofluorocarbon, chất làm khí hậu ấm lên. Vì thế tủ lạnh và nhiều bơm nhiệt nay chứa isobutan và propan, những chất cháy được nhưng không gây hai tác hại kia.
 :::
 
 ## Đi tiếp về đâu

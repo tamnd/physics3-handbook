@@ -1,0 +1,84 @@
+# T1, chapter 8, fig:ent-lab-count. Ice at 0 °C melts in the flask of lab:ent-ice-fusion: 0.300 kg of water and a flask of
+# 30 J/K, 1285.8 J/K together, c = 4186 J/(kg K), L = 326 kJ/kg as the run with 99 g gave it, with no heat from the room.
+# When the mass M has melted, all the water is at T with 1285.8 (T_1 - T) = M (L + c T). The ice and its water gain
+# M L/273.15 + M c ln(T/273.15), the warm water and the flask lose 1285.8 ln(T_1/T). If the water reaches 0 °C first, no
+# more ice melts. The start is the end of the still picture, figs/T1/t1-08-lab-count.py: 8.8 °C, +131.3, -121.5, +9.8.
+inputs:
+  - key: m
+    label:
+      en: "Mass of the ice (g)"
+      vi: "Khối lượng nước đá (g)"
+    min: 20
+    max: 200
+    step: 1
+    start: 99
+  - key: t1
+    label:
+      en: "Temperature of the water at the start (°C)"
+      vi: "Nhiệt độ của nước lúc đầu (°C)"
+    min: 5
+    max: 45
+    step: 0.25
+    start: 36.75
+  - key: x
+    label:
+      en: "Share of the ice that you let melt (%)"
+      vi: "Phần nước đá bạn để cho tan (%)"
+    min: 0
+    max: 100
+    step: 1
+    start: 100
+readout:
+  - key: t
+    label:
+      en: "Temperature in the flask"
+      vi: "Nhiệt độ trong bình"
+    unit: "°C"
+    digits: 1
+  - key: left
+    label:
+      en: "Ice that is left"
+      vi: "Nước đá còn lại"
+    unit: "g"
+    digits: 0
+  - key: up
+    label:
+      en: "Gained by the ice and its water"
+      vi: "Nước đá và nước từ nó được thêm"
+    unit: "J/K"
+    digits: 1
+  - key: down
+    label:
+      en: "Change of the warm water and the flask"
+      vi: "Độ biến thiên của nước ấm và bình"
+    unit: "J/K"
+    digits: 1
+  - key: sum
+    label:
+      en: "Sum, the entropy made"
+      vi: "Tổng, tức entropy sinh ra"
+    unit: "J/K"
+    digits: 1
+say:
+  start:
+    en: "No ice has melted yet. Let some of it melt."
+    vi: "Chưa có nước đá nào tan. Hãy để một ít tan đi."
+  melting:
+    en: "The ice gains more than the warm water loses. Each gram that melts now adds less to the sum than the first ones did, because the water has cooled."
+    vi: "Nước đá được thêm nhiều hơn phần nước ấm mất. Mỗi gam tan lúc này thêm vào tổng ít hơn những gam đầu, vì nước đã nguội đi."
+  done:
+    en: "All the ice has melted, and {sum} J/K was made. Start with warmer or colder water, and look for a sum below zero."
+    vi: "Nước đá đã tan hết, và {sum} J/K sinh ra. Hãy thử nước lúc đầu ấm hơn hay lạnh hơn, và tìm xem có lúc nào tổng nhỏ hơn không."
+  stuck:
+    en: "The water has reached 0 °C with {left} g of ice left. No heat flows any more, and the sum stays where it is."
+    vi: "Nước đã xuống tới 0 °C mà còn {left} g nước đá. Không còn nhiệt truyền đi, và tổng đứng yên ở đó."
+checks:
+  # the table and the count of sec:ent-ice-lab: 8.8 °C, +131.3 (118.1 and 13.2), -121.5, sum +9.8 J/K
+  - in: {}
+    out: {t: 8.810155662757747, left: 0, up: 131.31029735515148, down: -121.4873932379973, sum: 9.82290411715418, say: done}
+  - in: {x: 50}
+    out: {t: 20.84126196327278, left: 49.5, sum: 6.5519730489069445, say: melting}
+  - in: {m: 150, t1: 20}
+    out: {t: 0, left: 71.11656441717791, sum: 3.2871657125677984, say: stuck}
+  - in: {x: 0}
+    out: {t: 36.75, up: 0, down: 0, sum: 0, say: start}

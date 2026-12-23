@@ -1,7 +1,7 @@
 ---
 title: Các phương trình của vật lí
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/index.md
-source_hash: "ef40f367"
+source_hash: "07cbac2d"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Vì sao phải quan tâm đến một giọt màu? Cùng quy tắc ấy làm nhi
 
 Sợi dây, cột không khí và mặt trống tuân theo quy tắc thứ hai. Phương trình của chúng có đạo hàm bậc hai theo thời gian, vì định luật Newton cho gia tốc. Các nghiệm chạy với tốc độ cố định và giữ nguyên dạng. Khi không còn gì thay đổi theo thời gian, cả hai quy tắc để lại phương trình thứ ba, phương trình Laplace. Nó đúng cho nhiệt độ dừng của bức tường, thế của các điện tích và dòng nước thấm qua cát. Như vậy ba phương trình bao quát phần lớn vật lí cổ điển. Mỗi phương trình cần dữ kiện bổ sung riêng, ở điểm khởi đầu và trên biên, để chọn ra một đáp số.
 
-Chương này trước hết rút ra phương trình khuếch tán từ định luật bảo toàn và định luật thông lượng. Từ đó ta tìm ra căn bậc hai ở phần mở đầu (@sec:pde-diffusion). Định luật Newton áp cho một đoạn dây cho phương trình sóng, mà nghiệm là hai dạng chạy xa nhau (@sec:pde-wave). Trạng thái dừng của cả hai là nghiệm của phương trình Laplace và phương trình Poisson (@sec:pde-laplace). Mỗi phương trình cần giá trị ban đầu, giá trị trên biên hoặc cả hai. Một lập luận năng lượng cho biết khi nào chúng cho đúng một đáp số (@sec:pde-conditions). Nửa sau của chương theo dõi hàm Gauss lan rộng, và sóng nhiệt hằng năm đi vào lòng đất, đo ở năm độ sâu. Nó đặt các phương trình lên lưới, và tìm bước thời gian ổn định lớn nhất. Chương kết thúc với giọt màu ở phần mở đầu, mà bạn chụp ảnh trong ba ngày.
+Chương này trước hết rút ra phương trình khuếch tán từ định luật bảo toàn và định luật thông lượng. Từ đó ta tìm ra căn bậc hai ở phần mở đầu (@sec:pde-diffusion). Định luật Newton áp cho một đoạn dây cho phương trình sóng, mà nghiệm là hai dạng chạy xa nhau (@sec:pde-wave). Trạng thái dừng của cả hai là nghiệm của phương trình Laplace và phương trình Poisson (@sec:pde-laplace). Mỗi phương trình cần giá trị ban đầu, giá trị trên biên hoặc cả hai. Một lập luận năng lượng cho biết khi nào chúng cho đúng một đáp số (@sec:pde-conditions). Sau đó mọi phân bố đầu lan ra như một tổng các hàm Gauss, và sóng nhiệt theo năm đi xuống lòng đất ở Nebraska (@sec:pde-spreading). Trên lưới, mỗi đạo hàm thành một hiệu, và phương trình nhiệt có một bước thời gian ổn định lớn nhất (@sec:pde-grids). Trong bài thực hành, bạn chụp giọt màu ở phần mở đầu trong ba ngày, rồi khớp ra hệ số khuếch tán (@sec:pde-dye-lab). Chương kết thúc với những lỗi hay gặp (@sec:pde-misconceptions).
 
 Math 3.0 cho các chứng minh. Phương trình truyền nhiệt, phương trình sóng, phương trình Laplace, các bài toán có đúng một đáp số và sai phân hữu hạn có trong math3:N9. Ở đây mỗi phương trình xuất phát từ một định luật vật lí, còn mỗi nghiệm kết thúc bằng con số bạn có thể kiểm tra.
 

@@ -1,7 +1,7 @@
 ---
 title: Máy thật
 source: content/T1-thermal-physics/09-fridges-and-heat-pumps/04-frg-real.md
-source_hash: "dedc982a"
+source_hash: "9bfa1804"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Những chủ nhà này đã chọn đo và chia sẻ, và nhiều người đã
 
 ## Một năm của một bơm nhiệt
 
-Một bơm nhiệt chịu đựng ra sao khi thời tiết đổi thay? Hệ thống 372 trên trang này sưởi một ngôi nhà ở Northumberland, miền bắc nước Anh, qua sàn có ống nước bên trong. Số đọc hằng ngày của nó, trên @fig:frg-daily, cho thấy cả hai mặt của sự đánh đổi [@heatpumpmonitor2026]. Vào ngày lạnh nhất, 5 tháng Một 2026, nhiệt độ ngoài trời trung bình là \qty{-1.8}{°C}. Bơm nhiệt cấp \qty{142}{kW.h} nhiệt với \qty{54.8}{kW.h}, hệ số 2,59. Vào những ngày dịu quanh \qty{10}{°C}, ngôi nhà cần chưa tới một nửa lượng nhiệt ấy, và hệ số tăng lên khoảng 4,6.
+Một bơm nhiệt hoạt động ra sao khi thời tiết đổi thay? Hệ thống 372 trên trang này sưởi một ngôi nhà ở Northumberland, miền bắc nước Anh, qua sàn có ống nước bên trong. Số đọc hằng ngày của nó, trên @fig:frg-daily, cho thấy cả hai mặt của sự đánh đổi [@heatpumpmonitor2026]. Vào ngày lạnh nhất, 5 tháng Một 2026, nhiệt độ ngoài trời trung bình là \qty{-1.8}{°C}. Bơm nhiệt cấp \qty{142}{kW.h} nhiệt với \qty{54.8}{kW.h}, hệ số 2,59. Vào những ngày dịu quanh \qty{10}{°C}, ngôi nhà cần chưa tới một nửa lượng nhiệt ấy, và hệ số tăng lên khoảng 4,6.
 
 ::: figure fig:frg-daily {fig=t1-09-daily width=1}
 Số đọc hằng ngày của hệ thống 372 trên heatpumpmonitor.org, từ 1 tháng Mười hai 2025 đến 30 tháng Mười một 2026 [@heatpumpmonitor2026]. Đó là một bơm nhiệt nguồn không khí sưởi dưới sàn ở Northumberland. (a) Hệ số của mỗi ngày có ít nhất \qty{3}{kW.h} nhiệt, theo nhiệt độ ngoài trời trung bình. (b) Nhiệt của mỗi ngày. Về mùa hè, bơm nhiệt đun nước cho vòi, ở nhiệt độ cao hơn, và hệ số của nó lại giảm.

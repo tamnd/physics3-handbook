@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: hệ số hiệu năng của tủ lạnh gia đình"
 source: content/T1-thermal-physics/09-fridges-and-heat-pumps/05-frg-fridge-lab.md
-source_hash: "28510864"
+source_hash: "e59a5329"
 translator: agent
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ Bộ dụng cụ của @lab:frg-fridge-cop, không theo tỉ lệ. Công tơ đi
 
 *Các bước.*
 
-1. Cắm tủ lạnh vào công tơ, và công tơ vào ổ trên tường. Để tủ lạnh với đồ bên trong như thường lệ trong trọn một ngày, cửa đóng, rồi đọc công tơ. Đó là mức dùng nền của tủ lạnh trong một ngày.
+1. Chuyển sữa, thịt và cá sang tủ lạnh khác hoặc thùng giữ lạnh, vì các chai ấm sẽ làm ấm thức ăn bên cạnh. Cắm tủ lạnh vào công tơ, và công tơ vào ổ trên tường. Để tủ lạnh với những đồ còn lại trong trọn một ngày, cửa đóng, rồi đọc công tơ. Đó là mức dùng nền của tủ lạnh trong một ngày.
 2. Đổ đầy sáu chai bằng nước từ ấm và vòi nước lạnh, sao cho nước ở khoảng \qty{40}{°C}. Cân cả sáu chai cùng nhau, rồi trừ đi khối lượng sáu chai rỗng.
 3. Đẩy đầu dò vào chai ở giữa qua một lỗ trên nắp, và đọc nhiệt độ nước.
 4. Đặt công tơ về không. Cho các chai vào tủ lạnh ngay, và luồn dây dưới gioăng cửa.

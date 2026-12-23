@@ -1,0 +1,12 @@
+key: jones1941
+type: article
+authors: [R. Clark Jones]
+title: 'A New Calculus for the Treatment of Optical Systems. I. Description and Discussion of the Calculus'
+journal: Journal of the Optical Society of America
+volume: 31
+number: 7
+year: 1941
+pages: 488-493
+doi: 10.1364/JOSA.31.000488
+open: false
+note: The first paper of the Jones calculus. Each state of fully polarized light is a pair of complex numbers, and each optical element is a two by two matrix. E3 Chapter 5 uses it for the Jones vector and the Jones matrix.

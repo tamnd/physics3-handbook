@@ -17,7 +17,7 @@ Một ngôi nhà được giữ ở \qty{21}{°C} trong khi không khí ngoài t
 $$ K_\mathrm{hp} \le \frac{294.15}{26} = 11.3 . $$
 Trong mỗi \qty{11.3}{J} tới ngôi nhà, \qty{1}{J} là công và \qty{10.3}{J} đến từ không khí.
 
-*Kiểm tra.* Lò sưởi điện cho \qty{1}{J} với mỗi jun. Giới hạn này tốt hơn mười một lần, dù không khí đang dưới điểm đóng băng.
+*Kiểm tra.* Lò sưởi điện cho \qty{1}{J} với mỗi jun. Giới hạn này gấp mười một lần con số ấy, dù không khí đang dưới điểm đóng băng.
 :::
 
 @fig:frg-carnot-cop vẽ cả hai giới hạn theo độ nâng, với phía ấm giữ ở \qty{21}{°C}. Độ nâng nhỏ làm các giới hạn rất lớn, còn độ nâng lớn kéo chúng xuống nhanh. Ở độ nâng \qty{10}{K}, một bơm nhiệt thuận nghịch sẽ cho \qty{29}{J} với mỗi jun, còn ở \qty{60}{K} chỉ còn \qty{4.9}{J}. Dù không khí lạnh đến đâu, giới hạn của bơm nhiệt không bao giờ xuống tới 1, vì $T_\mathrm{h}$ luôn lớn hơn $T_\mathrm{h} - T_\mathrm{c}$ khi $T_\mathrm{c} > 0$.

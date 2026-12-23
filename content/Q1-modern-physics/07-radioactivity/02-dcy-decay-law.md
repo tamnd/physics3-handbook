@@ -38,7 +38,7 @@ $$ {#eq:dcy-decay-law}
 This is the only solution of @eq:dcy-rate with $N(0) = N_0$.
 :::
 
-This is the **decay law**. It holds for the expected number of nuclei. The real number scatters about it, by about $\sqrt{N}$ as Section 3 shows. So for a sample of $10^{20}$ nuclei the law is exact to about one part in $10^{10}$. For a sample of ten it is only a guide.
+This is the **decay law**. It holds for the expected number of nuclei. The real number scatters about it, by about $\sqrt{N}$ as @sec:dcy-poisson shows. So for a sample of $10^{20}$ nuclei the law is exact to about one part in $10^{10}$. For a sample of ten it is only a guide.
 
 ## Half-life and mean life
 

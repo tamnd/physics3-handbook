@@ -1,0 +1,11 @@
+source: content/E3-optics/05-polarization/chapter.yaml
+source_hash: "5be612b3"
+translator: agent
+reviewed_by: ""
+title: Phân cực ánh sáng
+budget: 38  # the draft build of the whole chapter counts 38 pages
+concepts: [linear-polarization, circular-polarization, elliptical-polarization, unpolarized-light, polarizer, malus-law, jones-vector, jones-matrix, birefringence, optic-axis, wave-plate]
+figures: [e3-05-opening, e3-05-predict, e3-05-states, e3-05-handedness, e3-05-exr-ellipse, e3-05-real-malus, e3-05-three-polarizers, e3-05-lcd, e3-05-exr-stack, e3-05-jones-polarizer, e3-05-wavelets, e3-05-calcite, e3-05-exr-two-crystals, e3-05-quarter-wave, e3-05-plate-states, e3-05-colours, e3-05-exr-oled, e3-05-exr-tape, e3-05-sky, e3-05-exr-sunstone, e3-05-lab-setup, e3-05-lab-fit]
+sims: []
+data: []
+sources: [hecht2017, pedrotti2017, huygens1690, land1951, jones1941, ghosh1999, schadt1971, pust2008, cronin2011, chiou2008, ropars2012]

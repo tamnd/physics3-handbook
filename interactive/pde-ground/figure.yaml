@@ -1,0 +1,48 @@
+# F4, chapter 6, fig:pde-ground-wave. The yearly wave of temperature in the ground, the round model of Lincoln 11 SW,
+# Nebraska, fitted to a year of soil data: T = 12.9 C + 11.3 K exp(-z/d) cos(w (t - 207 d) - z/d), with d = 4.2 m
+# and w = 2 pi/365.25 per day. Computed from the formula, not simulated. The reader sets the depth. The swing falls
+# by e over each 4.2 m, and the peak comes 58.13 days later for each 4.2 m. At the start, z = 3.0 m, the figure is
+# the still picture figs/F4/f4-06-ground-wave.py.
+inputs:
+  - key: z
+    label:
+      en: "Depth, <var>z</var> (m)"
+      vi: "Độ sâu, <var>z</var> (m)"
+    min: 0
+    max: 15
+    step: 0.1
+    start: 3.0
+readout:
+  - key: swing
+    label:
+      en: "swing, <var>A</var><sub>0</sub> e<sup>−<var>z</var>/<var>d</var></sup>"
+      vi: "biên độ, <var>A</var><sub>0</sub> e<sup>−<var>z</var>/<var>d</var></sup>"
+    unit: "K"
+    digits: 2
+  - key: lag
+    label:
+      en: "lag of the peak behind the surface, <var>z</var>/(<var>dω</var>)"
+      vi: "độ trễ của đỉnh so với mặt đất, <var>z</var>/(<var>dω</var>)"
+    unit: "d"
+    digits: 1
+say:
+  surface:
+    en: "Computed from a formula. At the surface the temperature swings 11.3 K either side of 12.9 °C and peaks on day 207, late July. Move the slider to go down."
+    vi: "Tính từ công thức. Ở mặt đất nhiệt độ dao động 11,3 K quanh 12,9 °C và đạt đỉnh vào ngày 207, cuối tháng Bảy. Kéo thanh trượt để đi xuống."
+  below:
+    en: "Computed from a formula. At this depth the swing is {swing} K, and the peak comes {lag} days after the peak at the surface. Each 4.2 m down divides the swing by e and adds 58.1 days of lag."
+    vi: "Tính từ công thức. Ở độ sâu này biên độ là {swing} K, và đỉnh đến sau đỉnh ở mặt đất {lag} ngày. Cứ xuống thêm 4,2 m thì biên độ chia cho e và độ trễ tăng thêm 58,1 ngày."
+# z = 3.0: exp(-3/4.2) = 0.48954, swing 5.5318 K, lag 3/(4.2 * 0.017202) = 41.522 d. z = 4.2: 4.1571 K, 58.131 d.
+# z = 10: 1.0448 K, 138.41 d. z = 15: 0.31771 K, 207.61 d (more than half a year: the ground there is warmest in
+# late winter, though by only a third of a kelvin).
+checks:
+  - in: {z: 3.0}
+    out: {swing: 5.53182075299357, lag: 41.52238783165341, say: below}
+  - in: {z: 0}
+    out: {swing: 11.3, lag: 0, say: surface}
+  - in: {z: 4.2}
+    out: {swing: 4.157037685237299, lag: 58.131342964314776, say: below}
+  - in: {z: 10}
+    out: {swing: 1.044825979510996, lag: 138.4079594388447, say: below}
+  - in: {z: 15}
+    out: {swing: 0.31770695516338415, lag: 207.61193915826703, say: below}

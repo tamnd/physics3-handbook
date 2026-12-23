@@ -77,3 +77,41 @@ An ideal Otto cycle takes \qty{0.040}{mol} of air with $\gamma = 1.40$ and a com
 ::: figure fig:ent-exr-otto {fig=t1-08-exr-otto width=0.7}
 The Otto cycle of @exr:ent-otto-ts on the $T$-$S$ diagram. The two adiabats are upright. The heating and the cooling at a fixed volume are curves, and the dashed rectangle is the Carnot cycle between the same two extreme temperatures.
 :::
+
+## The growth of entropy
+
+::: exercise exr:ent-who-gains {level=1 kind=context}
+In each case the entropy of the first body falls. Name a body that gains at least as much, and say how the entropy gets there. (a) Milk that cools in a fridge. (b) Water vapour that turns into frost on a window. (c) A runner who sweats on a cool day. (d) Air that is squeezed slowly in a cylinder that stands in a lake.
+:::
+
+::: exercise exr:ent-house {level=1 kind=computation}
+On a winter day a house at \qty{20}{°C} loses \qty{2.0}{kW} of heat to the air at \qty{-5}{°C}. (a) How much entropy do the walls make in one second? (b) How much work is lost in one second, with the outdoor air as the surroundings? (c) A Carnot heat pump could bring \qty{2.0}{kW} from outdoors into the house. What power would it need? Compare with (b).
+:::
+
+::: exercise exr:ent-kettle {level=2 kind=context}
+An electric kettle heats \qty{1.0}{kg} of water from \qty{20}{°C} to \qty{100}{°C} in a kitchen at \qty{20}{°C}. (a) Find the electric energy that it needs, with no loss to the air. (b) Find the entropy made. The electric current brings none with it. (c) Find the work lost. (d) What is the least work that could have heated this water? Which machine would do it?
+:::
+
+::: exercise exr:ent-three-bodies {level=3 kind=computation}
+Three equal blocks have the heat capacity $C$ each, and their temperatures are \qty{300}{K}, \qty{300}{K} and \qty{100}{K}. You may put engines and fridges between them, but no heat and no work comes from outside, and none goes out. (a) Show that the sum of the three temperatures stays the same, and that their product stays the same as long as no entropy is made. (b) At the end two of the blocks are at $T$ and one is at $T'$. No entropy has been made. Find the highest $T'$ that you can reach. (c) Why can no other process do better?
+:::
+
+## Carathéodory's form
+
+::: exercise exr:ent-squeeze-reach {level=2 kind=computation}
+The air of @fig:ent-reach is again in state A, at \qty{300}{K} in \qty{2.5}{L}, and no heat goes through the walls. You want to bring it to \qty{1.25}{L}. (a) What is the lowest temperature that it can have there? (b) Can it be there at \qty{400}{K}? At \qty{390}{K}? Use the entropy. (c) Describe a process that ends at \qty{400}{K}, and find the work that you put in by stirring.
+:::
+
+::: exercise exr:ent-factor {level=2 kind=derivation}
+Take the expression $2y\,\mathrm{d}x + x\,\mathrm{d}y$, for $x > 0$ and $y > 0$. (a) Show that it is not the change of a function. (b) Show that $x$ is an integrating factor, and find the function $f(x, y)$. (c) You may only move so that $2y\,\mathrm{d}x + x\,\mathrm{d}y = 0$. From the point $(1, 1)$, can you reach $(2, \tfrac14)$? Can you reach $(2, 1)$? (d) What in this game plays the part of the adiabat, and what plays the part of the entropy?
+:::
+
+## The lab
+
+::: exercise exr:ent-cold-ice {level=2 kind=estimation}
+In @lab:ent-ice-fusion somebody takes the cubes straight from the freezer, at \qty{-18}{°C}, and treats them as ice at \qty{0}{°C}. Ice has $c_\mathrm{i} \approx \qty{2100}{J/(kg.K)}$. (a) How much heat does each kilogram of this ice take before it melts? (b) By how many per cent does the latent heat come out too large? (c) Which of the two sources of error in the lab works in the other direction? Could the two ever cancel by accident, and would the result then be good?
+:::
+
+::: exercise exr:ent-lab-run {level=2 kind=data source=feistel2006}
+Use the first run of the table of @lab:ent-ice-fusion, with \qty{41}{g} of ice. The flask has \qty{30}{J/K} and holds \qty{0.300}{kg} of water. (a) Check the heat $Q_\mathrm{melt}$ of the table. (b) Find the entropy gained by the ice as it melts, by its water as it warms, and by the warm water and the flask. (c) Find the entropy made for each gram of ice, and do the same for the \qty{9.8}{J/K} of the run with \qty{99}{g}. (d) Find the latent heat and the entropy of fusion from this run by itself. How far is each from the reference values of @sec:ent-ice-lab [@feistel2006]?
+:::

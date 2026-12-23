@@ -62,7 +62,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:frg-claims
-(a) 4,0, 10 và 4,5. (b) Tuyên bố (c). (c) Tuyên bố (b). (d) Tuyên bố (a).
+(a) 4,0; 10 và 4,5. (b) Tuyên bố (c). (c) Tuyên bố (b). (d) Tuyên bố (a).
 :::
 
 ::: solution exr:frg-claims
@@ -78,7 +78,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:frg-limits-table
-(a) 29,3, 14,7, 9,77 và 7,33. (b) 28,3, 13,7, 8,77 và 6,33. (c) Cả hai đều giảm, và giới hạn của bơm nhiệt luôn trên 1.
+(a) 29,3; 14,7; 9,77 và 7,33. (b) 28,3; 13,7; 8,77 và 6,33. (c) Cả hai đều giảm, và giới hạn của bơm nhiệt luôn trên 1.
 :::
 
 ::: solution exr:frg-limits-table
@@ -142,7 +142,7 @@ Mỗi giây chất lỏng nhận thêm $0{,}30 \times 10^{-3} \times (640 - 520{
 :::
 
 ::: answer exr:frg-cycle-program
-(a) Từ \qty{-30}{°C} tới \qty{0}{°C}, các hệ số là 2,43, 2,75, 3,13, 3,57, 4,11, 4,78 và 5,61. Các giới hạn tương ứng là 3,47, 3,82, 4,22, 4,69, 5,26, 5,96 và 6,83. (b) Tỉ lệ tăng từ \qty{70}{\%} lên \qty{82}{\%}. (c) Độ nâng nhỏ hơn nghĩa là độ sụt qua van tiết lưu nhỏ hơn.
+(a) Từ \qty{-30}{°C} tới \qty{0}{°C}, các hệ số là 2,43; 2,75; 3,13; 3,57; 4,11; 4,78 và 5,61. Các giới hạn tương ứng là 3,47; 3,82; 4,22; 4,69; 5,26; 5,96 và 6,83. (b) Tỉ lệ tăng từ \qty{70}{\%} lên \qty{82}{\%}. (c) Độ nâng nhỏ hơn nghĩa là độ sụt qua van tiết lưu nhỏ hơn.
 :::
 
 ::: solution exr:frg-cycle-program
@@ -172,7 +172,7 @@ func Throttle(c, h Sat) (ds, lost float64) {
 }
 ```
 
-Với mỗi nhiệt độ của dàn bay hơi, nó lấy $s_1 = s_\mathrm{v}$ và $h_1 = h_\mathrm{v}$ ở đó. Nó tìm $x_2$ và $h_2$ ở \qty{40}{°C} bằng @eq:frg-mix, và $h_4 = h_\mathrm{l}$ ở \qty{40}{°C}. Chương trình cho các hệ số của đáp số, cùng các giới hạn Carnot $T_\mathrm{c}/(313{,}15 - T_\mathrm{c})$. (b) Các tỉ lệ là 0,70, 0,72, 0,74, 0,76, 0,78, 0,80 và 0,82. (c) Van tiết lưu cho chất lỏng sụt qua toàn bộ độ nâng, và một phần của nó sôi để làm lạnh phần còn lại. Phần làm lạnh bị mất ấy tăng nhanh hơn độ nâng, nên độ nâng nhỏ phí ít giới hạn hơn.
+Với mỗi nhiệt độ của dàn bay hơi, nó lấy $s_1 = s_\mathrm{v}$ và $h_1 = h_\mathrm{v}$ ở đó. Nó tìm $x_2$ và $h_2$ ở \qty{40}{°C} bằng @eq:frg-mix, và $h_4 = h_\mathrm{l}$ ở \qty{40}{°C}. Chương trình cho các hệ số của đáp số, cùng các giới hạn Carnot $T_\mathrm{c}/(313{,}15 - T_\mathrm{c})$. (b) Các tỉ lệ là 0,70; 0,72; 0,74; 0,76; 0,78; 0,80 và 0,82. (c) Van tiết lưu cho chất lỏng sụt qua toàn bộ độ nâng, và một phần của nó sôi để làm lạnh phần còn lại. Phần làm lạnh bị mất ấy tăng nhanh hơn độ nâng, nên độ nâng nhỏ phí ít giới hạn hơn.
 :::
 
 ::: answer exr:frg-coldest-day

@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-06-relax.py in Vietnamese.
+'(a)~after 100 sweeps': '(a)~sau 100 lượt quét'
+'(b)~the centre': '(b)~nhiệt độ tâm'
+'8 intervals': '8 khoảng'
+'16 intervals': '16 khoảng'
+'(a) A square grid of 7 by 7 numbers, the temperatures inside a plate whose top edge is at 60 degrees and whose other three edges are at 20. The numbers fall from about 50 near the middle of the top edge to about 21 near the bottom corners; the centre, highlighted, reads 30. (b) The centre temperature against the number of sweeps from 0 to 400. A highlighted curve for 8 intervals rises from 20 to 30 degrees within about 60 sweeps; a dashed curve for 16 intervals rises more slowly and reaches 30 after about 250.': '(a) Một lưới ô vuông 7 nhân 7 con số, là nhiệt độ bên trong một tấm có cạnh trên ở 60 độ và ba cạnh còn lại ở 20 độ. Các con số giảm từ khoảng 50 gần giữa cạnh trên xuống khoảng 21 gần hai góc dưới; ô chính giữa, tô màu, ghi 30. (b) Nhiệt độ tâm theo số lượt quét từ 0 tới 400. Một đường tô màu cho 8 khoảng tăng từ 20 lên 30 độ trong khoảng 60 lượt; một đường nét đứt cho 16 khoảng tăng chậm hơn và đạt 30 sau khoảng 250 lượt.'

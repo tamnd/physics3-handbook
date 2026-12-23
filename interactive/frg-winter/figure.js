@@ -76,7 +76,7 @@ phbFigure("frg-winter", (function () {
       out.push(tx("lab", X0 + 30, Y0 + 49, vi ? "nhiệt cần " + t.num(m.heat, 0) + " kW.h" :
         "heat needed " + t.num(m.heat, 0) + " kW.h", "start"));
       out.push('<line class="line" x1="' + (X0 + 175) + '" y1="' + (Y0 + 45) + '" x2="' + (X0 + 199) + '" y2="' + (Y0 + 45) + '"/>');
-      out.push(tx("lab", X0 + 205, Y0 + 49, (vi ? "điện " : "electrical ") + t.num(m.elec, 1), "start"));
+      out.push(tx("lab", X0 + 205, Y0 + 49, (vi ? "điện " : "electrical ") + t.num(m.elec, 1) + " kW.h", "start"));
       return out.join("");
     },
   };

@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/summary.md
-source_hash: "1a3c7f9c"
+source_hash: "06345ebf"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,3 +24,10 @@ reviewed_by: ""
 - Ba loại điều kiện biên cho giá trị, thông lượng, hoặc dạng hỗn hợp $-k\,\partial T/\partial n = h(T - T_\mathrm{a})$. Trong dạng hỗn hợp, tiếp tuyến chạm nhiệt độ không khí ở khoảng cách $k/h$ ngoài mặt, \qty{9.0}{cm} với gạch trong không khí lặng.
 - Năng lượng $\tfrac{1}{2}\int w^2\,\mathrm{d}x$ của hiệu hai nghiệm không bao giờ tăng, nên dữ kiện xác định duy nhất một đáp số. Hiệu bắt đầu dưới dạng khối vuông giữ lại \qty{9.7}{\%} năng lượng tại $Dt/L^2 = 0{,}1$. Khi chỉ có dữ kiện thông lượng, đáp số chỉ được xác định sai khác một hằng số, và các thông lượng phải cân bằng.
 - Bài toán là đặt chỉnh khi đáp số tồn tại, duy nhất và phụ thuộc liên tục vào dữ kiện. Phương trình truyền nhiệt chạy ngược thời gian thì không: gợn sóng $10^{-4}$ ở $n = 10$ tăng $19334$ lần trong $Dt/L^2 = 0{,}01$.
+- Lượng thả tại một điểm lan ra theo nhân nhiệt $G(x, t) = e^{-x^2/(4Dt)}/\sqrt{4\pi Dt}$, có diện tích $1$ và độ rộng $\sqrt{2Dt}$. Mọi phân bố đầu là tổng các nhân, nên mỗi điểm của phân bố về sau là một trung bình Gauss của phân bố đầu. Dải thuốc nhuộm rộng \qty{4}{mm} giữ \qty{76.141}{\%} ở tâm sau một giờ và \qty{11.046}{\%} sau ba ngày.
+- Nhân dương ở mọi nơi ngay lập tức, nhưng đuôi của nó mỏng: ngoài $3\sigma$ chỉ có \qty{0.13499}{\%} diện tích. Khuếch tán với tới vài lần $\sqrt{2Dt}$, không có mặt sóng và không có tốc độ.
+- Bề mặt dao động theo $A_0\cos\omega t$ dẫn sóng $T = \bar{T} + A_0\,e^{-z/d}\cos(\omega t - z/d)$ vào lòng đất, với độ sâu thấm nhiệt $d = \sqrt{2D/\omega}$. Cứ mỗi $d$, biên độ giảm $e$ lần và đỉnh đến muộn thêm một radian, \qty{58.131}{d} với sóng theo năm.
+- Ở Lincoln 11 SW năm 2024, biên độ theo năm giảm từ \qty{11.594}{K} ở \qty{5}{cm} xuống \qty{8.963}{K} ở \qty{1}{m}. Đỉnh dời từ ngày 205,63 tới ngày 220,31. Biên độ cho $d = \qty{4.1778}{m}$ và độ trễ cho \qty{4.2653}{m}, khớp nhau tới \qty{2}{\%}. Ở \qty{3}{m} biên độ bằng nửa biên độ bề mặt và đến muộn sáu tuần, còn ở \qty{9.6709}{m} nó chỉ bằng một phần mười.
+- Sai phân bậc hai $(u_{i+1} - 2u_i + u_{i-1})/h^2$ bằng $u''$ với sai số $h^2u''''/12$. Trên lưới vuông, phương trình Laplace làm mỗi giá trị bằng trung bình của bốn điểm lân cận, và các lượt quét Jacobi tìm ra nó. Với $n$ khoảng, sai số giảm $\cos(\pi/n)$ lần ở mỗi lượt. Một tấm có một cạnh ở \qty{60}{°C} và ba cạnh ở \qty{20}{°C} có tâm ở \qty{30}{°C}.
+- Phương pháp hiện cho phương trình nhiệt chỉ ổn định khi $r = D\,\Delta t/h^2 \le 1/2$, do hình răng cưa với thừa số $1 - 4r$ quyết định. Một gai chạy 50 bước với $r = 0{,}45$ cho đỉnh \qty{2.3677}{K}, so với \qty{2.3788}{K} của hàm Gauss thật; với $r = 0{,}55$ nó đạt \qty{21351}{K}. Nước trên lưới \qty{1}{mm} cho phép \qty{3.4965}{s}. Phương trình sóng đòi hỏi $c\,\Delta t \le h$.
+- Bài thực hành mô phỏng với màu thực phẩm trong gelatin cho $2D = \qty{2.860}{mm^2/h}$ từ bảy độ rộng. Vậy $D = \qty{3.972e-10}{m^2/s}$ với độ bất định \qty{0.063e-10}{m^2/s}, và $\chi^2 = 8{,}76$ cho 5 bậc tự do. Mép đọc bằng mắt không theo định luật căn bậc hai: nó lớn nhanh, rồi ngừng và co lại sau khoảng năm ngày.

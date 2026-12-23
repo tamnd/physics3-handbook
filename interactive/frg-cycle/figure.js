@@ -102,8 +102,8 @@ phbFigure("frg-cycle", (function () {
       out.push(tx("lab", px(s.s3) - 6, py(s.T2) - 4, "3", "end"));
       out.push(tx("lab", px(s.s4) - 6, py(s.T1) + 14, "4", "end"));
       out.push(tx("lab a", (px(s.s1) + px(s.s4)) / 2, py(s.T1 / 2) + 4, it("q") + '<tspan class="sub" dy="2">c</tspan>'));
-      out.push(tx("lab", X1 + 8, 40, it("K") + '<tspan class="sub" dy="2">fr</tspan><tspan dy="-2"> = ' + t.num(m.k, 2) + "</tspan>", "end"));
-      out.push(tx("lab", X1 + 8, 58, "Carnot " + t.num(m.carnot, 2), "end"));
+      out.push(tx("lab", X0 + 10, 40, it("K") + '<tspan class="sub" dy="2">fr</tspan><tspan dy="-2"> = ' + t.num(m.k, 2) + "</tspan>", "start"));
+      out.push(tx("lab", X0 + 10, 58, "Carnot " + t.num(m.carnot, 2), "start"));
       return out.join("");
     },
   };

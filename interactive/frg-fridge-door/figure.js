@@ -53,9 +53,9 @@ phbFigure("frg-fridge-door", (function () {
       out.push(tx("lab", XB + S * m.qh / 2 + 8, 60, t.num(m.qh, 0) + " W", "start"));
       out.push(hband("fill-ink", 348, 229, 140, S * v.p));
       out.push(tx("lab", 300, 140 + S * v.p / 2 + 14, t.num(v.p, 0) + " W"));
-      out.push(tx("lab", 28, 26, vi ? "nhà bếp" : "kitchen", "start"));
+      out.push(tx("lab", 28, 26, vi ? "căn bếp" : "kitchen", "start"));
       out.push(tx("lab", XB, 139, vi ? "tủ lạnh" : "fridge"));
-      out.push(tx("lab a", 28, 206, vi ? "nhà bếp nhận thêm" : "the kitchen gains", "start"));
+      out.push(tx("lab a", 28, 206, vi ? "căn bếp nhận thêm" : "the kitchen gains", "start"));
       out.push(tx("lab a", 28, 222, t.num(m.gain, 0) + " W", "start"));
       return out.join("");
     },

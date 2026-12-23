@@ -15,7 +15,7 @@ The kit of @lab:frg-fridge-cop, not to scale. An energy meter sits between the w
 
 *Steps.*
 
-1. Plug the fridge into the meter, and the meter into the wall. Leave the fridge with its usual contents for a full day, with the door shut, and read the meter. This is the base use of the fridge for a day.
+1. Move milk, meat and fish to another fridge or a cool box, since the warm bottles will warm the food beside them. Plug the fridge into the meter, and the meter into the wall. Leave the fridge with the rest of its contents for a full day, with the door shut, and read the meter. This is the base use of the fridge for a day.
 2. Fill the six bottles from the kettle and the cold tap, so that the water is at about \qty{40}{°C}. Weigh them together, then take off the mass of six empty bottles.
 3. Push the probe into the middle bottle through a hole in its cap, and read the water temperature.
 4. Set the meter to zero. Put the bottles in the fridge at once, and run the cable under the seal of the door.

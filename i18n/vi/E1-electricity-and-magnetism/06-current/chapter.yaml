@@ -1,11 +1,11 @@
 title: Dòng điện và điện trở
-budget: 32
+budget: 58
 concepts: [electric-current, ampere, charge-carrier, current-density, continuity-equation, drift-velocity, steady-current, resistance, ohms-law, conductivity, resistivity, superconductivity, electromotive-force, internal-resistance, terminal-voltage, joule-heating, junction-rule, loop-rule, equivalent-resistance, voltage-divider, ammeter, voltmeter, time-constant, low-pass-filter]
 figures: [e1-06-opening, e1-06-cross-section, e1-06-current-scale, e1-06-drift-volume, e1-06-speeds, e1-06-continuity, e1-06-iv-curves, e1-06-wire-resistance, e1-06-drude, e1-06-drude-velocity, e1-06-resistivity-copper, e1-06-onnes, e1-06-battery-model, e1-06-terminal-voltage, e1-06-power-transfer, e1-06-cell-lab, e1-06-exr-tapered, e1-06-kirchhoff, e1-06-series-parallel, e1-06-divider, e1-06-meters, e1-06-two-loop, e1-06-rc-circuit, e1-06-rc-charge, e1-06-rc-energy, e1-06-rc-steps, e1-06-rc-square, e1-06-rc-lab, e1-06-rc-lab-fit]
 sims: [rc]
 data: [resistivity-nist, onnes1911]
 sources: [purcell2013, griffiths2017, feynman1964, ashcroft1976, ohm1826, ohm1827, drude1900, tolman1916, joule1841, matula1979, desai1984a, desai1984b, kamerlinghonnes1911, kamerlinghonnes1912, rakov2003, kirchhoff1845, kirchhoff1847]
 source: content/E1-electricity-and-magnetism/06-current/chapter.yaml
-source_hash: "81662df0"
+source_hash: "76bed001"
 translator: agent
 reviewed_by: ""

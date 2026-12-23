@@ -527,7 +527,7 @@
   term:
     en: absorbed dose
     vi: liều hấp thụ
-  home: Q1/07-radioactivity/07-dcy-geiger-lab
+  home: Q1/07-radioactivity/06-dcy-dating
   prerequisites: [energy]
 - id: line-spectrum-of-hydrogen
   term:
