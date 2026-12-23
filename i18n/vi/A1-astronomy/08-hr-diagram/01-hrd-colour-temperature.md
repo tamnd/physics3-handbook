@@ -82,7 +82,7 @@ Betelgeuse phát ra công suất khoảng một trăm nghìn lần Mặt Trời.
 
 Đáp số chỉ tốt bằng khoảng cách. Mô hình cho $\qty{168}{pc}$ với khoảng từ 153 đến $\qty{195}{pc}$ [@joyce2020], và $L$ tăng theo $d^2$. Vậy độ trưng nằm trong khoảng $0{,}87 \times 10^5$ đến $1{,}42 \times 10^5 L_\odot$. Betelgeuse còn thay đổi độ sáng, nên $m_V = 0{,}50$ chỉ là một thời điểm của một ngôi sao biến đổi. @sec:hrd-the-diagram dùng độ trưng này và nhiệt độ của sao để tìm kích thước của nó.
 
-## Những màu em nhìn thấy
+## Những màu bạn nhìn thấy
 
 Bài thực hành dưới đây thực hiện phép đo đầu tiên của mục này, bằng mắt và bằng điện thoại, trên bốn ngôi sao sáng của chòm Lạp Hộ và chòm Kim Ngưu.
 
@@ -91,12 +91,12 @@ Bài thực hành dưới đây thực hiện phép đo đầu tiên của mục
 
 *Dụng cụ.* Một điện thoại có ứng dụng máy ảnh với chế độ chỉnh tay, cho phép lấy nét và chỉnh thời gian phơi sáng. Một chân máy, hoặc một bức tường để tựa điện thoại, và một chương trình cho biết các giá trị đỏ, lục và lam của một điểm ảnh. Một đèn pin đỏ, một cuốn sổ và một người đi cùng.
 
-*Chuẩn bị.* Chọn một buổi tối trời quang từ tháng 1 đến tháng 3, khi chòm Lạp Hộ lên cao ở phía nam. Betelgeuse và Rigel nằm ở hai góc đối nhau của chòm Lạp Hộ, và Bellatrix ở góc trên còn lại. Aldebaran, trong chòm Kim Ngưu, nằm ở phía trên bên phải chòm Lạp Hộ. Chỉ số màu của chúng là $-0{,}22$ với Bellatrix, $-0{,}03$ với Rigel, 1,54 với Aldebaran và 1,85 với Betelgeuse [@hoffleit1991]. Đừng tra lại các số này cho đến khi em làm xong.
+*Chuẩn bị.* Chọn một buổi tối trời quang từ tháng 1 đến tháng 3, khi chòm Lạp Hộ lên cao ở phía nam. Betelgeuse và Rigel nằm ở hai góc đối nhau của chòm Lạp Hộ, và Bellatrix ở góc trên còn lại. Aldebaran, trong chòm Kim Ngưu, nằm ở phía trên bên phải chòm Lạp Hộ. Chỉ số màu của chúng là $-0{,}22$ với Bellatrix, $-0{,}03$ với Rigel, 1,54 với Aldebaran và 1,85 với Betelgeuse [@hoffleit1991]. Đừng tra lại các số này cho đến khi bạn làm xong.
 
 *Bằng mắt.*
 
 1. Ở trong bóng tối mười phút để mắt quen dần.
-2. Nhìn mỗi ngôi sao trong nửa phút, và ghi lại màu của nó bằng lời của em.
+2. Nhìn mỗi ngôi sao trong nửa phút, và ghi lại màu của nó bằng lời của bạn.
 3. Xếp bốn ngôi sao từ xanh nhất đến đỏ nhất.
 
 *Bằng điện thoại.*
@@ -114,7 +114,7 @@ Bài thực hành dưới đây thực hiện phép đo đầu tiên của mục
 Các giá trị trong một bức ảnh không tỉ lệ với ánh sáng, vì điện thoại uốn chúng cho đẹp trên màn hình. Vậy $B/R$ cho thứ tự của các màu, chứ không cho $B - V$ của chúng, và tỉ số lớn hơn phải ứng với $B - V$ nhỏ hơn.
 
 ::: safety
-Đi cùng một người khác, đến một nơi trống trải an toàn như sân nhà, cánh đồng hay bãi biển mà em đã biết lúc ban ngày. Đừng trèo lên mái nhà, tường hay bồn nước để nhìn rõ hơn. Tránh xa đường đi và mép nước trong bóng tối. Báo cho ai đó biết em ở đâu, và chỉ quan sát ở nơi em được phép. Dùng đèn pin đỏ và nhìn kĩ chỗ bước. Không bao giờ hướng máy ảnh của điện thoại vào Mặt Trời hay gần Mặt Trời. Đừng để chân máy ở chỗ người khác có thể vấp phải.
+Đi cùng một người khác, đến một nơi trống trải an toàn như sân nhà, cánh đồng hay bãi biển mà bạn đã biết lúc ban ngày. Đừng trèo lên mái nhà, tường hay bồn nước để nhìn rõ hơn. Tránh xa đường đi và mép nước trong bóng tối. Báo cho ai đó biết bạn ở đâu, và chỉ quan sát ở nơi bạn được phép. Dùng đèn pin đỏ và nhìn kĩ chỗ bước. Không bao giờ hướng máy ảnh của điện thoại vào Mặt Trời hay gần Mặt Trời. Đừng để chân máy ở chỗ người khác có thể vấp phải.
 :::
 :::
 

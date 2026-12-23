@@ -1,0 +1,74 @@
+# F2, chapter 9, fig:lsq-residuals. A trial line through the five lengths of a spring (sec:lsq-least-squares; the
+# lengths are simulated, seed 9010 of figs/F2/_f2_09.py), computed from a formula. As in the still pictures the vertical
+# axis is L - L_r in mm, with L_r = 0.250 m + (0.490 m/kg) m (round(SP_A, 2) and round(SP_B_ENDS, 2)), given in a note.
+# The line L = A + B m turns about the mass of the centroid, 0.300 kg: the reader sets its height L there (in m) and
+# its slope B, and A = height - 0.300 B. The residuals d_i = L_i - A - B m_i (eq:lsq-residual) and S = sum d_i^2
+# (eq:lsq-sum) follow. The switch puts the least-squares line (eq:lsq-ab) in place of the sliders. The start is the
+# least-squares line, the still picture figs/F2/f2-09-residuals.py: A = 0.2511 m, B = 0.487 m/kg, the residuals +0.2,
+# +0.5, -0.2, -1.9 and +1.4 mm, and S = 5.9e-6 m^2. The sliders move in steps of 0.1 mm and 0.0001 m/kg, and the
+# least-squares values (0.3972 m, the mean length, and 0.4870 m/kg) lie on the steps.
+inputs:
+  - key: yc
+    label:
+      en: "Height <var>L</var> of the trial line at <var>m</var> = 0.300 kg, in m"
+      vi: "Độ cao <var>L</var> của đường thử tại <var>m</var> = 0,300 kg, theo m"
+    min: 0.38
+    max: 0.415
+    step: 0.0001
+    start: 0.3972
+  - key: b
+    label:
+      en: "Slope of the trial line, <var>B</var> in m/kg"
+      vi: "Hệ số góc của đường thử, <var>B</var> theo m/kg"
+    min: 0.4
+    max: 0.58
+    step: 0.0001
+    start: 0.487
+  - key: ls
+    label:
+      en: "Least-squares line: 1 on (it replaces the sliders), 0 off"
+      vi: "Đường bình phương tối thiểu: 1 bật (thay cho các thanh trượt), 0 tắt"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: A
+    label:
+      en: "intercept <var>A</var>"
+      vi: "tung độ gốc <var>A</var>"
+    unit: "m"
+    digits: 4
+  - key: B
+    label:
+      en: "slope <var>B</var>"
+      vi: "hệ số góc <var>B</var>"
+    unit: "m/kg"
+    digits: 4
+  - key: S6
+    label: "<var>S</var>"
+    unit: "× 10<sup>−6</sup> m²"
+    digits: 1
+  - key: ratio
+    label: "<var>S</var>/<var>S</var><sub>min</sub>"
+    digits: 2
+say:
+  least:
+    en: "Simulated lengths. This is the least-squares line: it passes through the centroid, its residuals add to zero, and no other line has a smaller S."
+    vi: "Chiều dài mô phỏng. Đây là đường bình phương tối thiểu: nó đi qua trọng tâm, tổng các phần dư bằng không, và không đường nào khác có S nhỏ hơn."
+  other:
+    en: "Simulated lengths. Any change of the height at the centroid or of the slope makes S larger than at the least-squares line."
+    vi: "Chiều dài mô phỏng. Mọi thay đổi của độ cao tại trọng tâm hay của hệ số góc đều làm S lớn hơn so với đường bình phương tối thiểu."
+checks:
+  # the start, the still picture: A = 0.2511, B = 0.487, residuals +0.2, +0.5, -0.2, -1.9, +1.4 mm, S = 5.9e-6 m^2
+  - in: {}
+    out: {A: 0.2511000000000002, B: 0.487, S6: 5.899999999999967, ratio: 1.0, d1: 0.2, d2: 0.5, d3: -0.2, d4: -1.9, d5: 1.4, say: least}
+  # the switch on: the least-squares line of figs/F2/_f2_09.py (SP_A, SP_B, SP_SUMSQ), whatever the sliders say
+  - in: {yc: 0.38, b: 0.4, ls: 1}
+    out: {A: 0.2511000000000001, B: 0.4869999999999992, S6: 5.8999999999999435, Smin6: 5.8999999999999435, say: least}
+  # the line by eye through the first and the last point (SP_A_ENDS, SP_B_ENDS, SP_SUMSQ_ENDS): S = 10.0e-6 m^2
+  - in: {yc: 0.398, b: 0.49}
+    out: {A: 0.251, B: 0.49, S6: 9.999999999999963, ratio: 1.6949152542372978, say: other}
+  # a line 2.8 mm too high at the centroid and too steep: S = 62e-6 m^2
+  - in: {yc: 0.4, b: 0.5}
+    out: {A: 0.25, B: 0.5, S6: 62.0, ratio: 10.508474576271288, say: other}

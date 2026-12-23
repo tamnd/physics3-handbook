@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-05-pole-response.py in Vietnamese.
+'stable': 'ổn định'
+'(a)~the poles $\sigma \pm i\omega$': '(a)~các cực $\sigma \pm i\omega$'
+'(b)~the impulse response': '(b)~đáp ứng xung'
+'(a) A plane with the axes Re s and Im s; the half to the left of the vertical axis is shaded and marked stable. Two crosses sit in it a little left of the axis, at heights 2 and minus 2. (b) A graph of the response against time from 0 to 20 seconds: an oscillation that starts at 0, peaks near 0.4 and shrinks inside two dashed curves that close in towards 0.': '(a) Mặt phẳng với các trục Re s và Im s; nửa bên trái trục đứng được tô và ghi ổn định. Hai dấu chéo nằm trong đó, hơi bên trái trục, ở độ cao 2 và âm 2. (b) Đồ thị đáp ứng theo thời gian từ 0 tới 20 giây: một dao động bắt đầu ở 0, đạt đỉnh gần 0,4 và nhỏ dần giữa hai đường nét đứt khép dần về 0.'

@@ -1,0 +1,9 @@
+# The labels of figs/T1/t1-05-window.py in Vietnamese.
+'$12.5\ {}^\circ\mathrm{C}$': '$12{,}5\ {}^\circ\mathrm{C}$'
+'$5.0\ {}^\circ\mathrm{C}$': '$5{,}0\ {}^\circ\mathrm{C}$'
+'(a)~a single pane': '(a)~một lớp kính'
+'(b)~a double pane': '(b)~hai lớp kính'
+'Two graphs of the temperature against the position, from a room at 20 degrees to a night at 0 degrees. (a) Through a single pane: the temperature falls steeply from 20 to 5.0 degrees in a thin layer of air in front of the glass, stays nearly level in the glass, and falls steeply to 0 in a thin layer behind it. (b) Through a double pane: it falls to 12.5 degrees in front of the first pane, slopes down across the air gap to 2.5 degrees, and falls to 0 behind the second pane.': 'Hai đồ thị nhiệt độ theo vị trí, từ căn phòng 20 độ ra trời đêm 0 độ. (a) Qua một lớp kính: nhiệt độ giảm dốc từ 20 xuống 5,0 độ trong lớp không khí mỏng trước kính, gần như nằm ngang trong kính, rồi giảm dốc xuống 0 trong lớp mỏng phía sau. (b) Qua hai lớp kính: nhiệt độ giảm xuống 12,5 độ trước tấm kính thứ nhất, dốc xuống 2,5 độ qua khe không khí, rồi giảm xuống 0 phía sau tấm kính thứ hai.'
+'air': 'khí'
+'glass': 'kính'
+'night': 'trời đêm'

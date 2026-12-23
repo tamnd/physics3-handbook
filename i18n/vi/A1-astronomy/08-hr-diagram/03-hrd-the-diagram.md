@@ -79,7 +79,7 @@ Ba ngôi sao theo đúng tỉ lệ, mỗi ô có thước tỉ lệ riêng. (a) 
 :::
 
 ::: check chk:hrd-the-diagram
-1. Trên biểu đồ HR, em tìm một ngôi sao lạnh và có độ trưng lớn ở đâu? Một ngôi sao nóng và mờ ở đâu?
+1. Trên biểu đồ HR, bạn tìm một ngôi sao lạnh và có độ trưng lớn ở đâu? Một ngôi sao nóng và mờ ở đâu?
 2. Vì sao phần lớn các sao sáng nhất trên bầu trời đêm là sao có độ trưng lớn, dù những sao như vậy hiếm?
 3. Hai ngôi sao có cùng nhiệt độ, và một sao có độ trưng lớn hơn 400 lần. Bán kính của nó lớn hơn bao nhiêu lần?
 4. Một ngôi sao có $T_\mathrm{eff} = \qty{11544}{K}$ và $L = 4 \times 10^{-4}\,L_\odot$. Tìm bán kính của nó. Nó nằm trong nhóm nào của biểu đồ?

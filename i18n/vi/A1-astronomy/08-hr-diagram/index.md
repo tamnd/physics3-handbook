@@ -18,7 +18,7 @@ Ta bắt đầu với nhiệt độ. @sec:hrd-colour-temperature đo nhiệt đ�
 
 ## Mục tiêu
 
-Sau chương này, em có thể:
+Sau chương này, bạn có thể:
 
 - tìm nhiệt độ của một ngôi sao từ chỉ số màu, và độ trưng của nó từ cấp sao tuyệt đối và hiệu chỉnh toàn phần;
 - xếp các sao vào các loại quang phổ O, B, A, F, G, K và M, và giải thích vì sao các vạch đổi từ loại này sang loại khác;
@@ -29,7 +29,7 @@ Sau chương này, em có thể:
 - tìm hệ thức khối lượng - độ trưng từ các hệ đôi che khuất, và từ đó tính thời gian sống của một ngôi sao có khối lượng bất kì;
 - đọc tuổi của một cụm sao từ điểm rẽ khỏi dãy chính của nó.
 
-## Em đã sẵn sàng chưa?
+## Bạn đã sẵn sàng chưa?
 
 Chương này dùng cấp sao và cấp sao tuyệt đối, môđun khoảng cách, và các định luật của Wien và của Stefan và Boltzmann. Nó cũng dùng các mức năng lượng của nguyên tử hiđrô và độ trưng của một quả cầu. Hãy thử các câu hỏi. Nếu trả lời sai, hãy đọc lại chỗ được ghi sau câu hỏi.
 
@@ -43,4 +43,4 @@ Chương này dùng cấp sao và cấp sao tuyệt đối, môđun khoảng cá
 
 ## Dự đoán
 
-Trước khi đọc tiếp, hãy ghi lại câu trả lời của em. Chọn ngẫu nhiên một ngôi sao trong vòng $\qty{100}{pc}$ quanh Mặt Trời. Nhiều khả năng nó nóng hơn hay lạnh hơn Mặt Trời, sáng hơn hay mờ hơn? Sirius (sao Thiên Lang) là ngôi sao sáng nhất trên bầu trời đêm: những sao như nó có phổ biến không? Một ngôi sao có nhiệt độ của Mặt Trời và phát ra công suất gấp 100 lần. Nó lớn hơn Mặt Trời bao nhiêu lần? @sec:hrd-the-diagram trả lời cả ba câu.
+Trước khi đọc tiếp, hãy ghi lại câu trả lời của bạn. Chọn ngẫu nhiên một ngôi sao trong vòng $\qty{100}{pc}$ quanh Mặt Trời. Nhiều khả năng nó nóng hơn hay lạnh hơn Mặt Trời, sáng hơn hay mờ hơn? Sirius (sao Thiên Lang) là ngôi sao sáng nhất trên bầu trời đêm: những sao như nó có phổ biến không? Một ngôi sao có nhiệt độ của Mặt Trời và phát ra công suất gấp 100 lần. Nó lớn hơn Mặt Trời bao nhiêu lần? @sec:hrd-the-diagram trả lời cả ba câu.

@@ -1,0 +1,13 @@
+key: bond2017b
+type: article
+authors: [Howard E. Bond, P. Bergeron, A. Bédard]
+title: "Astrophysical Implications of a New Dynamical Mass for the Nearby White Dwarf 40 Eridani B"
+journal: The Astrophysical Journal
+volume: 848
+number: 1
+year: 2017
+pages: "16"
+doi: 10.3847/1538-4357/aa8a63
+url: https://arxiv.org/abs/1709.00478
+open: true
+note: Takes the dynamical mass of 40 Eridani B, 0.573 +/- 0.018 solar masses, from the new orbit of the US Naval Observatory (Mason et al. 2017), and finds an effective temperature of 17,200 +/- 110 K and a radius of 0.01308 +/- 0.00020 solar radii. The star then fits the cooling tracks and the mass-radius relation for a carbon-oxygen core, but only with a thin outer hydrogen layer. Its Table 1 gives the same data for Sirius B, Procyon B and Stein 2051 B. A1 Chapter 9 uses it through data/A1/white-dwarf-masses.

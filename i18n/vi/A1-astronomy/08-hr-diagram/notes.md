@@ -31,7 +31,7 @@ Bond và các đồng nghiệp đo quỹ đạo của Sirius A và B bằng Kín
 
 ## Thảo luận
 
-- Thứ tự O B A F G K M của Cannon trông ngẫu nhiên với một người mới đọc. Ngày nay em có đặt lại tên các loại không? Điều gì sẽ mất đi?
+- Thứ tự O B A F G K M của Cannon trông ngẫu nhiên với một người mới đọc. Ngày nay bạn có đặt lại tên các loại không? Điều gì sẽ mất đi?
 - Các phụ nữ ở Harvard phân loại hàng trăm nghìn phổ bằng mắt. Bao nhiêu phần khoa học của một danh mục nằm trong công việc phân loại?
 - Payne nghi ngờ chính kết quả của mình rằng các sao phần lớn là hiđrô. Khi nào một nhà khoa học nên tin một kết quả trái với điều mọi người đều tin?
 - Các sao sáng nhất trên bầu trời là những loại sao hiếm. Hãy nêu một lĩnh vực khác mà các ví dụ dễ thấy nhất cho một bức tranh sai về toàn thể.

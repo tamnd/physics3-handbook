@@ -23,13 +23,13 @@ Chỉ số màu $B - V$ của một vật đen qua các dải của @fig:tel-pas
 :::
 
 ::: exercise exr:hrd-bolometric (Toàn bộ ánh sáng của hai ngôi sao) {level=2 kind=computation}
-Sao P là một sao nóng với $M_V = -2{,}0$ và $BC_V = -2{,}5$. Sao Q là một sao lùn lạnh với $M_V = 9{,}0$ và $BC_V = -1{,}2$. (a) Tìm $M_\mathrm{bol}$ và $L/L_\odot$ của mỗi sao từ @eq:hrd-bc và @eq:hrd-bol-luminosity. (b) Nếu dùng $M_V$ thay cho $M_\mathrm{bol}$, em sẽ tính sai $L$ của mỗi sao bao nhiêu lần?
+Sao P là một sao nóng với $M_V = -2{,}0$ và $BC_V = -2{,}5$. Sao Q là một sao lùn lạnh với $M_V = 9{,}0$ và $BC_V = -1{,}2$. (a) Tìm $M_\mathrm{bol}$ và $L/L_\odot$ của mỗi sao từ @eq:hrd-bc và @eq:hrd-bol-luminosity. (b) Nếu dùng $M_V$ thay cho $M_\mathrm{bol}$, bạn sẽ tính sai $L$ của mỗi sao bao nhiêu lần?
 :::
 
 ## Các loại quang phổ
 
 ::: exercise exr:hrd-four-spectra (Xếp bốn phổ) {level=1 kind=data}
-@fig:hrd-exr-spectra cho phổ của bốn sao dãy chính, vẽ theo cùng cách với @fig:hrd-class-spectra. (a) Xếp bốn ngôi sao theo thứ tự từ nóng nhất đến lạnh nhất. (b) Cho mỗi sao một loại quang phổ, và nói em đã dùng những vạch nào.
+@fig:hrd-exr-spectra cho phổ của bốn sao dãy chính, vẽ theo cùng cách với @fig:hrd-class-spectra. (a) Xếp bốn ngôi sao theo thứ tự từ nóng nhất đến lạnh nhất. (b) Cho mỗi sao một loại quang phổ, và nói bạn đã dùng những vạch nào.
 :::
 
 ::: figure fig:hrd-exr-spectra {fig=a1-08-exr-spectra width=1}
@@ -37,7 +37,7 @@ Phổ nhìn thấy của bốn sao dãy chính, đánh số từ 1 đến 4, v�
 :::
 
 ::: exercise exr:hrd-hot-hydrogen (Hiđrô trong một sao B) {level=2 kind=computation}
-(a) Tìm thừa số $e^{-\Delta E / k_\mathrm{B} T}$ cho mức $n = 2$ của hiđrô, với $\Delta E = \qty{10.2}{eV}$, ở $\qty{20000}{K}$ và ở $\qty{9700}{K}$. (b) Theo đáp số của em, một sao B ở $\qty{20000}{K}$ phải có vạch Balmer mạnh hơn nhiều so với một sao A0. Vậy mà vạch của nó lại yếu hơn. Hãy giải thích vì sao.
+(a) Tìm thừa số $e^{-\Delta E / k_\mathrm{B} T}$ cho mức $n = 2$ của hiđrô, với $\Delta E = \qty{10.2}{eV}$, ở $\qty{20000}{K}$ và ở $\qty{9700}{K}$. (b) Theo đáp số của bạn, một sao B ở $\qty{20000}{K}$ phải có vạch Balmer mạnh hơn nhiều so với một sao A0. Vậy mà vạch của nó lại yếu hơn. Hãy giải thích vì sao.
 :::
 
 ::: exercise exr:hrd-two-k0 (Một sao khổng lồ và một sao lùn loại K0) {level=2 kind=computation}
