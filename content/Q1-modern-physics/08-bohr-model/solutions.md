@@ -22,6 +22,24 @@ title: Solutions
 3. The measured frequency holds more than $R_\infty$. It also holds the shifts from quantum electrodynamics and from the size of the proton, and the last one depends on $r_\mathrm{p}$. One line gives one equation, and it cannot fix two unknowns. A second line with a different share of the two is needed.
 :::
 
+::: answer chk:bhr-reduced-mass
+1. The electron moves on a circle of radius $r_\mathrm{e} = Mr/(m_\mathrm{e} + M)$ about the centre of mass, and the nucleus on one of radius $r_M = m_\mathrm{e}r/(m_\mathrm{e} + M)$. Both turn with the same angular speed $\omega$. So $L = (m_\mathrm{e}r_\mathrm{e}^2 + Mr_M^2)\,\omega = \mu r^2\omega$. The relative speed is $v = \omega r$, and $L = \mu rv$.
+2. The heavier nucleus brings $R_M$ closer to $R_\infty$, so T-alpha is shorter than D-alpha. By @eq:bhr-rm the two constants differ by $9.05 \times 10^{-5}$, so T-alpha lies $\qty{0.059}{nm}$ below D-alpha.
+3. The constant of He⁺ is $R_\mathrm{He}$, not $R_\mathrm{H}$, and $4R_\mathrm{He}$ is 4.00163 times $R_\mathrm{H}$. So the lines with even $n_i$ have wave numbers larger by 4 parts in $10^4$. They lie about $\qty{0.27}{nm}$ to the short side of the Balmer lines.
+:::
+
+::: answer chk:bhr-milestone
+1. With $n = 4$, @eq:bhr-balmer-vac gives $\lambda_\mathrm{vac} = 16/(3R_\mathrm{H}) = \qty{486.2738}{nm}$.
+2. In air the wavelength is $\qty{486.2738}{nm}/1.000279 = \qty{486.1381}{nm}$. Edlén's formula gives $\qty{486.1380}{nm}$, because the index is $1.0002793$ to more figures.
+3. The model leaves out the fine structure. It moves the centre of each line to the short side by 10 to 13 parts in a million. So each of Bohr's lines comes out too long by about that much.
+:::
+
+::: answer chk:bhr-limits
+1. By @eq:bhr-ions with $Z = 3$ and the mass $12786\,m_\mathrm{e}$, the photon has $9 \times \frac{3}{4} \times \qty{13.6057}{eV} \times \mu/m_\mathrm{e} = \qty{91.83}{eV}$. Its wavelength is $hc/E = \qty{13.50}{nm}$, in the far ultraviolet.
+2. The first orbit moves at $v_1 = Z\alpha c$, so $v_1 = 0.1c$ needs $Z = 0.1/\alpha = 13.7$. No ion has this charge. The nearest is Si¹³⁺, with $Z = 14$ and $v_1 = 0.102c$.
+3. The other electron sits at the distance $2r$ on the far side of the nucleus. It pushes outward with a quarter of the pull of a charge $e$ at the distance $r$. So the net pull is that of $(2 - \frac{1}{4})e$. The charge $2e$ ignores this push, and $e$ would need the other electron between the nucleus and this one.
+:::
+
 ## Problems
 
 ::: answer exr:bhr-hgamma
@@ -146,4 +164,84 @@ $$
 \Delta E = \frac{2}{5} \cdot \frac{e^2}{4\pi\varepsilon_0} \cdot \frac{R^2}{a_0^3} = \frac{2}{3} \cdot \frac{e^2}{4\pi\varepsilon_0a_0}\left(\frac{r_\mathrm{p}}{a_0}\right)^2.
 $$
 The first factor is $\qty{27.211}{eV}$, and $r_\mathrm{p}/a_0 = 1.590 \times 10^{-5}$. So $\Delta E = \qty{4.586e-9}{eV}$, and $\Delta E/h = \qty{1.109}{MHz}$. This is 3.4 parts in $10^{10}$ of the energy of the ground state. (b) With $r_\mathrm{p} = \qty{0.8768}{fm}$ the shift is $\qty{1.204}{MHz}$, so the new radius lowers it by $\qty{95}{kHz}$. Write the 1S-2S frequency as $\frac{3}{4}R_\infty c$ minus $\frac{7}{8}$ of the 1S shift, because the 2S level rises by one eighth as much. A smaller shift raises the computed frequency by $\frac{7}{8} \times \qty{95}{kHz} = \qty{83}{kHz}$. To keep the measured frequency, $\frac{3}{4}R_\infty c$ must fall by the same amount. That is a relative change of $\qty{83}{kHz}/\qty{2.467e15}{Hz} = 3.4 \times 10^{-11}$. CODATA moved $R_\infty$ by $3.2 \times 10^{-11}$, @ex:bhr-rinf-shift. The estimate leaves out the other lines of the adjustment, but it shows where most of the shift came from.
+:::
+
+::: answer exr:bhr-muonium
+(a) $\mu = 0.995187\,m_\mathrm{e}$, and the ionization energy is $\qty{13.5402}{eV}$. (b) $\qty{122.0899}{nm}$, longer than the line of hydrogen at $\qty{121.5684}{nm}$ by $\qty{0.5215}{nm}$.
+:::
+
+::: solution exr:bhr-muonium
+(a) By @eq:bhr-reduced-mass, $\mu = m_\mathrm{e}/(1 + m_\mathrm{e}/m_\mu) = m_\mathrm{e}/(1 + 1/206.7683) = 0.995187\,m_\mathrm{e}$. The ionization energy is $hcR_\infty\,\mu/m_\mathrm{e} = \qty{13.605693}{eV} \times 0.995187 = \qty{13.5402}{eV}$. (b) The constant is $R_\mathrm{Mu} = 0.995187\,R_\infty$, so the line has $\lambda = 4/(3R_\mathrm{Mu}) = \qty{122.0899}{nm}$. Hydrogen gives $4/(3R_\mathrm{H}) = \qty{121.5684}{nm}$. The muon is nearly nine times lighter than the proton, so its share $m_\mathrm{e}/m_\mu$ is nearly nine times larger. The line lies 0.48 percent above the line for a nucleus at rest, and the line of hydrogen only 0.05 percent.
+:::
+
+::: answer exr:bhr-positronium-size
+(a) $2a_0 = \qty{0.10584}{nm}$. (b) $\alpha c/2 = \qty{1.0938e6}{m/s}$ for each particle.
+:::
+
+::: solution exr:bhr-positronium-size
+(a) With $\mu = m_\mathrm{e}/2$, @eq:bhr-ions gives $r_1 = (m_\mathrm{e}/\mu)a_0 = 2a_0 = \qty{0.10584}{nm}$. This is the distance of the two particles, twice the radius of the ground state of hydrogen. (b) The relative speed is $\alpha c = \qty{2.1877e6}{m/s}$. The centre of mass lies halfway between the two equal masses. So each particle moves on a circle of radius $a_0$ with half the relative speed, $\qty{1.0938e6}{m/s}$.
+:::
+
+::: answer exr:bhr-shift-first-order
+(b) The exact share is $2.72099 \times 10^{-4}$ and the approximation gives $2.72173 \times 10^{-4}$. The error is $7.41 \times 10^{-8}$, a share of $2.72 \times 10^{-4}$ of the result, equal to $m_\mathrm{e}/m_\mathrm{d}$.
+:::
+
+::: solution exr:bhr-shift-first-order
+(a) Write $a = m_\mathrm{e}/m_\mathrm{p}$ and $b = m_\mathrm{e}/m_\mathrm{d}$. By @eq:bhr-rm, $R_\mathrm{D}/R_\mathrm{H} = (1 + a)/(1 + b)$, so $R_\mathrm{D}/R_\mathrm{H} - 1 = (a - b)/(1 + b)$. For small $b$ the factor $1/(1 + b)$ is close to 1, and the share is close to $a - b$. (b) With $a = 1/1836.153$ and $b = 1/3670.483$, the exact share is $2.72099 \times 10^{-4}$ and $a - b = 2.72173 \times 10^{-4}$. The difference is exactly $(a - b)\,b/(1 + b) = 7.41 \times 10^{-8}$. Relative to the share it is $b/(1 + b) = 2.72 \times 10^{-4}$, the size of $m_\mathrm{e}/m_\mathrm{d}$. The approximation is good to four figures.
+:::
+
+::: answer exr:bhr-dd-1s2s
+(a) Higher by $\qty{671.013}{GHz}$. (b) By $\qty{335.507}{GHz}$.
+:::
+
+::: solution exr:bhr-dd-1s2s
+(a) By @exr:bhr-shift-first-order the frequencies differ by the share $R_\mathrm{D}/R_\mathrm{H} - 1 = 2.72099 \times 10^{-4}$. Times $\qty{2466061.413}{GHz}$ from @eq:bhr-1s2s, this is $\qty{671.013}{GHz}$. (b) Each of the two photons carries half of the frequency of the line. So the laser must move by half the shift, $\qty{335.507}{GHz}$. The measured shift also holds effects that the model leaves out. Among them are the fine structure of Section 5 and the sizes of the two nuclei.
+:::
+
+::: answer exr:bhr-hepsilon
+(a) $\qty{397.1236}{nm}$ in vacuum and $\qty{397.0113}{nm}$ in air. (b) The residual is $\qty{0.0038}{nm}$, or 9.5 parts in a million, 6.3 standard uncertainties. It has the sign and the size of the others.
+:::
+
+::: solution exr:bhr-hepsilon
+(a) With $n_i = 7$, $1/\lambda_\mathrm{vac} = R_\mathrm{H}(1/4 - 1/49)$, so $\lambda_\mathrm{vac} = 196/(45R_\mathrm{H}) = \qty{397.1236}{nm}$. Then $\sigma = 2.51811\,\mathrm{\mu m^{-1}}$, and @eq:bhr-edlen gives $n_\mathrm{air} = 1.00028290$. The wavelength in air is $\qty{397.0113}{nm}$. (b) The model is longer than NIST by $\qty{0.0038}{nm}$, which is 9.5 parts in a million. The uncertainty of $\qty{0.0006}{nm}$ is 1.5 parts in a million, so the residual is 6.3 standard uncertainties. Like the four lines of @tbl:bhr-milestone, the model is too long by about 10 parts in a million. As for those lines, the fine structure of Section 5 is the likely cause.
+:::
+
+::: answer exr:bhr-air-dispersion
+(a) $2.7624 \times 10^{-4}$ and $2.8222 \times 10^{-4}$. (b) $\qty{0.0025}{nm}$ too long, 6.0 parts in a million, 4.1 NIST uncertainties.
+:::
+
+::: solution exr:bhr-air-dispersion
+(a) H-alpha is at $\qty{656.4696}{nm}$ in vacuum, so $\sigma^2 = 2.32044\,\mathrm{\mu m^{-2}}$ and $n_\mathrm{air} - 1 = 2.7624 \times 10^{-4}$. H-delta is at $\qty{410.2935}{nm}$, so $\sigma^2 = 5.94033\,\mathrm{\mu m^{-2}}$ and $n_\mathrm{air} - 1 = 2.8222 \times 10^{-4}$. (b) With its own index H-delta is at $\qty{410.17775}{nm}$ in air. With the index of H-alpha it would be at $\qty{410.18020}{nm}$. The error is $\qty{0.00245}{nm}$, or 6.0 parts in a million. That is 4.1 times the NIST uncertainty, and nearly as large as the whole residual of the line. A milestone at this level needs the index at each wavelength.
+:::
+
+::: answer exr:bhr-chi-square
+(a) $\chi^2 = 102.4$ for Bohr's lines and 2.33 for the centres of the fine structure. (b) The first has a chance of $3 \times 10^{-21}$, and the second of 0.68.
+:::
+
+::: solution exr:bhr-chi-square
+(a) For Bohr's lines the four terms are $(14.19/4.57)^2 = 9.64$, $(6.14/10.29)^2 = 0.36$, $(8.74/1.38)^2 = 39.98$ and $(10.59/1.46)^2 = 52.43$. Their sum is 102.4. For the centres of the fine structure the residuals are 0.80, $-5.15$, $-1.97$ and 0.15 parts in a million. The terms are 0.03, 0.25, 2.03 and 0.01, and the sum is 2.33. (b) With $x = 102.4$ the chance is $e^{-51.2} \times 52.2 = 3 \times 10^{-21}$. So the residuals of Bohr's lines are not chance: something is missing from the model. With $x = 2.33$ the chance is 0.68, an ordinary value. Once the fine structure is in, the four lines agree with the data within their uncertainties.
+:::
+
+::: answer exr:bhr-moseley-iron
+(a) $\qty{6377.67}{eV}$ and $\qty{0.19440}{nm}$. (b) Low by 0.41 percent against K-alpha 1 and by 0.21 percent against K-alpha 2.
+:::
+
+::: solution exr:bhr-moseley-iron
+(a) The law gives $\frac{3}{4}hcR_\infty(Z - 1)^2 = \qty{10.20427}{eV} \times 25^2 = \qty{6377.67}{eV}$. The wavelength is $hc/E = \qty{0.19440}{nm}$. (b) Against $\qty{6404.006}{eV}$ the law is low by $\qty{26.34}{eV}$, or 0.41 percent. Against $\qty{6391.026}{eV}$ it is low by $\qty{13.36}{eV}$, or 0.21 percent. The two lines differ because the level $n = 2$ splits, an effect of the fine structure that grows with $Z$. The screening by exactly one charge $e$ is a rough guess, and it is good to a few tenths of a percent.
+:::
+
+::: answer exr:bhr-muonic-lead
+(a) $\qty{3.121}{fm}$ and $\qty{-18.92}{MeV}$. (b) The nucleus has the radius $\qty{7.26}{fm}$, so the orbit lies inside it. (c) $0.598c$. The point nucleus and the slow orbit both fail, and the true energy is smaller in size.
+:::
+
+::: solution exr:bhr-muonic-lead
+(a) With $\mu = m_\mu$, @eq:bhr-ions gives $r_1 = a_0/(206.7683 \times 82) = \qty{3.121}{fm}$. The energy is $-82^2 \times 206.7683 \times \qty{13.6057}{eV} = \qty{-18.92}{MeV}$. (b) @eq:rth-radius-law gives $R = \qty{1.2248}{fm} \times 208^{1/3} = \qty{7.26}{fm}$. The orbit is less than half as large as the nucleus. (c) The speed is $Z\alpha c = 0.598c$, so the Lorentz factor is 1.25. The model treats the nucleus as a point and the muon as slow, and neither holds. Inside the nucleus the muon feels only the charge within its radius, so the force is weaker than the Coulomb force of a point. The true binding is therefore smaller in size than $\qty{18.92}{MeV}$. Relativity by itself would make it a little larger, but the size of the nucleus matters far more.
+:::
+
+::: answer exr:bhr-lithium-ring
+(a) $2.75e$ and $\qty{-205.79}{eV}$. (b) $\qty{83.33}{eV}$. (c) The measured total is $\qty{-198.09}{eV}$, so the ring is bound 3.9 percent too strongly. Its ionization energy is 10.2 percent too high. Both errors are smaller than for helium.
+:::
+
+::: solution exr:bhr-lithium-ring
+(a) As for helium, the other electron cancels a quarter of a charge $e$. Each electron feels $(3 - \frac{1}{4})e = 2.75e$. The ring has the energy $-2 \times 2.75^2 \times \qty{13.6057}{eV} = \qty{-205.79}{eV}$. (b) When one electron leaves, Li²⁺ remains in its ground state at $-9 \times \qty{13.6057}{eV} = \qty{-122.45}{eV}$. So the ring needs $\qty{83.33}{eV}$. (c) The two NIST energies add to $\qty{198.09}{eV}$, and the ring is bound 3.9 percent too strongly, against 5.5 percent for helium. The ionization energy of $\qty{83.33}{eV}$ is 10.2 percent above $\qty{75.64}{eV}$, against 18 percent for helium. The repulsion of the two electrons is a smaller part of the pull of a larger nucleus. So the error of the guess about it matters less.
 :::

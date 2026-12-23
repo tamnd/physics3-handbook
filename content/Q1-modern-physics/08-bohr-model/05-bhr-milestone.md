@@ -14,7 +14,7 @@ For $n = 3$, 4, 5 and 6 this gives $\qty{656.4696}{nm}$, $\qty{486.2738}{nm}$, $
 
 ## From vacuum to air
 
-The measured lines are given in air, so the computed ones must be brought into air first. The **air wavelength** of a line is its wavelength in standard dry air, $\lambda_\mathrm{air} = \lambda_\mathrm{vac}/n_\mathrm{air}$. Standard air has the temperature $\qty{15}{°C}$, the pressure $\qty{101325}{Pa}$ and 0.03 percent of carbon dioxide. Its index changes with the wavelength, @fig:bhr-air-index. Bengt Edlén fitted it in 1966 [@edlen1966]:
+The measured lines are given in air, so the computed ones must be brought into air first. The **air wavelength** of a line is its wavelength in standard dry air, $\lambda_\mathrm{air} = \lambda_\mathrm{vac}/n_\mathrm{air}$. Standard air has the temperature $\qty{15}{°C}$, the pressure $\const{atm}$ and 0.03 percent of carbon dioxide. Its index changes with the wavelength, @fig:bhr-air-index. Bengt Edlén fitted it in 1966 [@edlen1966]:
 $$
 (n_\mathrm{air} - 1) \times 10^8 = 8342.13 + \frac{2406030}{130 - \sigma^2} + \frac{15997}{38.9 - \sigma^2},
 $$ {#eq:bhr-edlen}
@@ -27,7 +27,7 @@ The refractive index of standard air by @eq:bhr-edlen. (a) $n_\mathrm{air} - 1$ 
 ::: example ex:bhr-halpha-air (H-alpha in air from its vacuum value)
 Convert the computed H-alpha, $\lambda_\mathrm{vac} = \qty{656.4696}{nm}$, to air.
 
-The wave number is $\sigma = 1/(\qty{0.6564696}{\micro m}) = \qty{1.523299}{\micro m^{-1}}$, so $\sigma^2 = 2.32044$. Then @eq:bhr-edlen gives $(n_\mathrm{air} - 1) \times 10^8 = 8342.13 + 18844.15 + 437.31 = 27623.6$. So $n_\mathrm{air} = 1.000276236$, and $\lambda_\mathrm{air} = \qty{656.4696}{nm}/n_\mathrm{air} = \qty{656.2883}{nm}$. The air shortens the line by $\qty{0.1813}{nm}$, in the fourth figure. At $\qty{20}{°C}$ the index is lower, and the line would be longer by about $\qty{0.003}{nm}$. Tables use standard air for this reason.
+The wave number is $\sigma = 1/(\qty{0.6564696}{\micro m}) = \qty{1.523299}{\micro m^{-1}}$, so $\sigma^2 = \qty{2.32044}{\micro m^{-2}}$. Then @eq:bhr-edlen gives $(n_\mathrm{air} - 1) \times 10^8 = 8342.13 + 18844.15 + 437.31 = 27623.6$. So $n_\mathrm{air} = 1.000276236$, and $\lambda_\mathrm{air} = \qty{656.4696}{nm}/n_\mathrm{air} = \qty{656.2883}{nm}$. The air shortens the line by $\qty{0.1813}{nm}$, in the fourth figure. At $\qty{20}{°C}$ the index is lower, and the line would be longer by about $\qty{0.003}{nm}$. Tables use standard air for this reason.
 :::
 
 ## The comparison

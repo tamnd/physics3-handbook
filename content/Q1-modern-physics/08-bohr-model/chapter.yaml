@@ -3,5 +3,5 @@ budget: 54
 concepts: [line-spectrum-of-hydrogen, rydberg-formula, ritz-combination-principle, stationary-state, bohr-model, bohr-radius, energy-level, ground-state, excited-state, ionization-energy, rydberg-constant, deuterium, air-wavelength, fine-structure-constant, correspondence-principle]
 figures: [q1-08-opening, q1-08-series, q1-08-ritz, q1-08-orbits, q1-08-levels, q1-08-correspondence, q1-08-rydberg-history, q1-08-two-body, q1-08-rydberg-mass, q1-08-urey, q1-08-pickering, q1-08-air-index, q1-08-fine-structure, q1-08-milestone, q1-08-ions, q1-08-muonic, q1-08-helium]
 sims: []
-data: [nist-h-lines, codata-rydberg, urey1932, nist-levels, ame2020]
-sources: [kramida2026, balmer1885, rydberg1890, ritz1908, paschen1908, bohr1913, hoglund1965, mohr2025, tiesinga2021, parthey2011, pohl2010, krane2019, eisberg1985, urey1932, kragh2011, fowler1913, bohr1913b, deutsch1951, edlen1966, peck1972, sommerfeld1916, lamb1947, wang2021, bohr1920]
+data: [nist-h-lines, codata-rydberg, urey1932, nist-levels, ame2020, nist-xray]
+sources: [kramida2026, balmer1885, rydberg1890, ritz1908, paschen1908, bohr1913, hoglund1965, mohr2025, tiesinga2021, parthey2011, pohl2010, krane2019, eisberg1985, urey1932, kragh2011, fowler1913, bohr1913b, deutsch1951, edlen1966, peck1972, sommerfeld1916, lamb1947, wang2021, bohr1920, deslattes2003]

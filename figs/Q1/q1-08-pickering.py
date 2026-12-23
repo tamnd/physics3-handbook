@@ -37,7 +37,7 @@ assert all(0 < H[ni // 2] - HE[ni] < 0.3 for ni in (6, 8, 10, 12))
 
 @figure("q1-08-pickering", size=(FULL, 1.9), alt=ALT)
 def pickering(c):
-    g = ph.Frame(c, (400, 700), (0, 3), box=(0, 0, 10.0, 3.0))
+    g = ph.Frame(c, (390, 700), (0, 3), box=(0, 0, 10.0, 3.0))
     g.axes("", "", xticks=[400, 450, 500, 550, 600, 650, 700], yticks=[], grid=False, over=(0.3, 0))
     c.label(g(700, 0) + (0.3, 0), r"\lambda_\mathrm{air}\ (\mathrm{nm})", pos="right", gap=3)
     for ni, lam in H.items():
@@ -45,5 +45,5 @@ def pickering(c):
     for ni, lam in HE.items():
         c.segment(g(lam, 0.75), g(lam, 1.65), color="accent", width=style.CURVE)
         c.label(g(lam, 0.75), str(ni), pos={12: "below left"}.get(ni, "below"), size="footnotesize", gap=2)
-    c.text(g(400, 2.4) + (-0.15, 0), "hydrogen", pos="left", size="footnotesize")
-    c.text(g(400, 1.2) + (-0.15, 0), "ionized helium", pos="left", size="footnotesize", color="accent")
+    c.text(g(390, 2.4) + (-0.15, 0), "hydrogen", pos="left", size="footnotesize")
+    c.text(g(390, 1.2) + (-0.15, 0), "ionized helium", pos="left", size="footnotesize", color="accent")

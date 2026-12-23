@@ -4998,6 +4998,11 @@
   dim: L^-1
   unit: 1/m
   home: Q1/08-bohr-model
+- symbol: 'm_\alpha'
+  name: mass of the nucleus of helium
+  dim: M
+  unit: kg
+  home: Q1/08-bohr-model
 - symbol: '\lambda_\mathrm{air}'
   name: wavelength in air
   dim: L
