@@ -1,0 +1,13 @@
+key: czarnecki2018
+type: article
+authors: [Andrzej Czarnecki, William J. Marciano, Alberto Sirlin]
+title: Neutron Lifetime and Axial Coupling Connection
+journal: Physical Review Letters
+volume: 120
+year: 2018
+pages: "202002"
+doi: 10.1103/PhysRevLett.120.202002
+open: true
+url: https://arxiv.org/abs/1802.01804
+accessed: 2026-12-23
+note: The paper that PDG cites for the disagreement of beam and bottle. It averages the trap values to 879.4(6) s and the beam values to 888.0(2.0) s, a difference of about 4 standard deviations, and favours the trap value from the axial coupling. F2 uses it in Chapter 12.

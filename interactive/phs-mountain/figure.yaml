@@ -1,0 +1,54 @@
+# T1, chapter 12, fig:phs-height. The boiling point of water at the height z, at the pressure of the standard
+# atmosphere [@ussa1976] (sec:phs-clapeyron): from the vapour-pressure equation of Wagner and Pruss [@wagner2002], and
+# from the two integrated forms, eq:bol-cc-boiling with L0 = 2256.4 kJ/kg and eq:phs-cc-linear with
+# lam = -2.65 kJ/(kg K). At the start value, the top of Everest, the boiling point is 70.22 °C, as in ex:phs-everest
+# and the still picture figs/T1/t1-12-height.py.
+inputs:
+  - key: z
+    label:
+      en: "Height above the sea, <var>z</var> (m)"
+      vi: "Độ cao so với mặt biển, <var>z</var> (m)"
+    min: 0
+    max: 9000
+    step: 1
+    start: 8849
+readout:
+  - key: p
+    label:
+      en: "Pressure of the air"
+      vi: "Áp suất không khí"
+    unit: "kPa"
+    digits: 2
+  - key: tb
+    label:
+      en: "Boiling point from the data"
+      vi: "Nhiệt độ sôi theo số liệu"
+    unit: "°C"
+    digits: 2
+  - key: tconst
+    label:
+      en: "Boiling point with a fixed latent heat"
+      vi: "Nhiệt độ sôi với ẩn nhiệt không đổi"
+    unit: "°C"
+    digits: 2
+  - key: tlin
+    label:
+      en: "Boiling point with a latent heat that falls"
+      vi: "Nhiệt độ sôi với ẩn nhiệt giảm dần"
+    unit: "°C"
+    digits: 2
+say:
+  boil:
+    en: "At {z} m the air presses with {p} kPa, and water boils at {tb} °C."
+    vi: "Ở độ cao {z} m, không khí ép với áp suất {p} kPa, và nước sôi ở {tb} °C."
+checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
+  # ex:phs-everest and the standard atmosphere on the top of Everest, 31.50 kPa
+  - in: {}
+    out: {p: 31.49728661179571, tb: 70.21781188167097, tconst: 69.42572879597236, tlin: 69.92613560777681, say: boil}
+  # at the sea all three start at the normal boiling point
+  - in: {z: 0}
+    out: {p: 101.325, tb: 99.97429580541166, tconst: 99.97429580541166, tlin: 99.97429580541166}
+  # Fansipan, as in fig:phs-opening
+  - in: {z: 3143}
+    out: {p: 68.85708195255206, tb: 89.49870539425126, tconst: 89.28890245941813, tlin: 89.35385946222266}

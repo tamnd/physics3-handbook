@@ -51,9 +51,9 @@ def held(a, b):
            over=0.12)
     g.curve(lambda v: UA / 1e3, 10, 50, color="series1")
     g.curve(lambda v: gas_U(0, v) / 1e3, 10, 50, color="series5")
-    b.text(g(40, UA / 1e3), "fixed temperature", pos="above", gap=3, color="series1")
+    b.text(g(50, UA / 1e3), "fixed temperature", pos="above left", gap=3, color="series1")
     b.text(g(12, gas_U(0, 12) / 1e3), "fixed entropy", pos="above right", gap=2, color="series5")
     g.curve(lambda v: (UA + SLOPE * (v - VA)) / 1e3, VA - 8, VA + 8, color="ink", width=style.VECTOR, dash="dashed")
-    g.point(VA, UA / 1e3, "A", pos="above right", r=1.7)
+    g.point(VA, UA / 1e3, "A", pos="below left", r=1.7)
     b.label(g(VA + 8, (UA + 8 * SLOPE) / 1e3), r"-p = -100\,\mathrm{J/L}", pos="below", gap=3)
     b.caption = "energy"

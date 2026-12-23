@@ -1,0 +1,80 @@
+# E3, chapter 7, fig:ifr-two-beams. Two waves of the same frequency add (eq:ifr-two-beam): computed, not
+# simulated. The reader sets the irradiances I_1 and I_2 of the two waves and their phase difference delta; the
+# picture shows the phasors tip to tail with their sum, and I against delta with a dot at the reader's delta.
+# At the start values, I_1 = 1, I_2 = 0.25 and delta = 60 degrees, I = 1.75, I_max = 2.25, I_min = 0.25 and
+# V = 0.8, the case of the still picture figs/E3/e3-07-two-beam.py (b).
+inputs:
+  - key: I1
+    label:
+      en: "Irradiance of wave 1, <var>I</var><sub>1</sub>"
+      vi: "Độ rọi năng lượng của sóng 1, <var>I</var><sub>1</sub>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 1
+  - key: I2
+    label:
+      en: "Irradiance of wave 2, <var>I</var><sub>2</sub>"
+      vi: "Độ rọi năng lượng của sóng 2, <var>I</var><sub>2</sub>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.25
+  - key: delta
+    label:
+      en: "Phase difference, <var>δ</var> (degrees)"
+      vi: "Độ lệch pha, <var>δ</var> (độ)"
+    min: 0
+    max: 720
+    step: 1
+    start: 60
+readout:
+  - key: I
+    label:
+      en: "irradiance <var>I</var>"
+      vi: "độ rọi năng lượng <var>I</var>"
+    unit: ""
+    digits: 3
+  - key: Imax
+    label:
+      en: "<var>I</var><sub>max</sub>"
+      vi: "<var>I</var><sub>max</sub>"
+    unit: ""
+    digits: 3
+  - key: Imin
+    label:
+      en: "<var>I</var><sub>min</sub>"
+      vi: "<var>I</var><sub>min</sub>"
+    unit: ""
+    digits: 3
+  - key: V
+    label:
+      en: "visibility <var>V</var>"
+      vi: "độ rõ của vân <var>V</var>"
+    unit: ""
+    digits: 3
+say:
+  bright:
+    en: "The two waves are in step, δ close to a whole number of turns: the phasors line up, and I = {I} is near its largest value, {Imax}."
+    vi: "Hai sóng cùng nhịp, δ gần một số nguyên vòng: các phasor xếp thẳng hàng, và I = {I} gần giá trị lớn nhất {Imax}."
+  dark:
+    en: "The two waves are out of step by about half a turn: the phasors point against each other, and I = {I} is near its smallest value, {Imin}. This value is zero only when the two irradiances are equal."
+    vi: "Hai sóng lệch nhau khoảng nửa vòng: các phasor ngược chiều nhau, và I = {I} gần giá trị nhỏ nhất {Imin}. Giá trị này chỉ bằng không khi hai độ rọi năng lượng bằng nhau."
+  between:
+    en: "I = I₁ + I₂ + 2√(I₁I₂) cos δ = {I}, between the smallest value {Imin} and the largest value {Imax}. The fringes have the visibility {V}."
+    vi: "I = I₁ + I₂ + 2√(I₁I₂) cos δ = {I}, nằm giữa giá trị nhỏ nhất {Imin} và giá trị lớn nhất {Imax}. Độ rõ của vân là {V}."
+# The values come from the formulas of figure.js and match the text: at the start values I = 1.75, I_max = 2.25,
+# I_min = 0.25 and V = 0.8; two equal waves give V = 1 and I from 0 to 4 I_1; with one wave alone V = 0.
+checks:
+  - in: {I1: 1, I2: 0.25, delta: 60}
+    out: {I: 1.75, Imax: 2.25, Imin: 0.25, V: 0.8, say: "between"}
+  - in: {I1: 1, I2: 1, delta: 180}
+    out: {I: 0.0, Imax: 4.0, Imin: 0.0, V: 1.0, say: "dark"}
+  - in: {I1: 0.5, I2: 0.5, delta: 0}
+    out: {I: 2.0, Imax: 2.0000000000000004, Imin: 0.0, V: 1.0, say: "bright"}
+  - in: {I1: 1, I2: 0, delta: 90}
+    out: {I: 1.0, Imax: 1.0, Imin: 1.0, V: 0.0, say: "between"}
+  - in: {I1: 0.3, I2: 0.7, delta: 400}
+    out: {I: 1.702091329258602, Imax: 1.9165151389911679, Imin: 0.08348486100883203, V: 0.916515138991168, say: "between"}
+  - in: {I1: 0.64, I2: 0.36, delta: 540}
+    out: {I: 0.040000000000000036, Imax: 1.9599999999999997, Imin: 0.04000000000000003, V: 0.96, say: "dark"}

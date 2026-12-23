@@ -1,0 +1,12 @@
+key: span1996
+type: article
+authors: [Roland Span, Wolfgang Wagner]
+title: "A New Equation of State for Carbon Dioxide Covering the Fluid Region from the Triple-Point Temperature to 1100 K at Pressures up to 800 MPa"
+journal: Journal of Physical and Chemical Reference Data
+volume: 25
+number: 6
+year: 1996
+pages: 1509-1596
+doi: 10.1063/1.555991
+open: false
+note: "The reference equation of state of carbon dioxide, which the NIST WebBook uses, with the triple point at 216.592 K and 0.51795 MPa, the critical point at 304.1282 K and 7.3773 MPa, and equations for the pressure of the solid in balance with its vapour and with its liquid. T1 Chapter 12 draws the phase diagram of carbon dioxide from these equations and from the WebBook, and finds that dry ice sublimes at 194.69 K under 101.325 kPa."

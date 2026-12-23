@@ -1,0 +1,25 @@
+code: S15
+title: Energy, Momentum and Rotation
+description: >-
+  Some problems are hard with forces and easy with a rule of bookkeeping. This volume gives you the three rules of mechanics that keep the books: energy, momentum and angular momentum. In the first part you split a force into components with sine and cosine, find the work of a force, and follow kinetic, potential and thermal energy through a fall, a slide and a roller coaster. You also measure your own power on the stairs. In the second part you meet momentum and impulse, see why a crumple zone saves lives, and solve collisions and explosions in one and two dimensions. You also follow the centre of mass of a diver. In the third part you balance beams and ladders with torque, describe a spinning wheel, race cans down a board, spin on a chair with two bottles, and follow water through a pipe and out of a bottle. Each chapter has a lab that you can do at home with a phone and household things.
+slug: energy-momentum-and-rotation
+level: high
+budget: 336
+prerequisites: [S14]
+math3: [S19]
+units: SI
+status: draft
+chapters:
+  - 01-forces-at-an-angle
+  - 02-work-done-by-a-force
+  - 03-kinetic-and-potential-energy
+  - 04-energy-is-conserved
+  - 05-power-and-efficiency
+  - 06-impulse-and-crashes
+  - 07-momentum-is-conserved
+  - 08-centre-of-mass-motion
+  - 09-torque-and-balance
+  - 10-turning-motion
+  - 11-rolling-and-inertia
+  - 12-spin-and-angular-momentum
+  - 13-fluids-in-motion

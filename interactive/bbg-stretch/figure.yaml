@@ -1,0 +1,72 @@
+# A1, chapter 12, fig:bbg-stretch, moving. A photon from the surface of last scattering (z = 1100, a = 1/1101) is
+# stretched as the scale factor a grows to 1: lambda = lambda_em (a / a_em), 1 + z = 1 / a, and the radiation cools
+# as T = T0 / a, T0 = 2.7255 K (fixsen2009), 3000.8 K at last scattering. Photon 0 is green light of 500 nm, which
+# ends at 550.5 um in the far infrared; photon 1 is the peak of the blackbody, b / T with Wien's b = 2.897771955e-3
+# m K (CODATA 2018): 0.966 um at last scattering, 1.063 mm today, a microwave. The still figure is
+# figs/A1/a1-12-stretch.py (a = 1/2 to 1).
+inputs:
+  - key: la
+    label:
+      en: "Scale factor: log<sub>10</sub> <var>a</var>"
+      vi: "Hệ số tỉ lệ: log<sub>10</sub> <var>a</var>"
+    min: -3.042
+    max: 0
+    step: 0.001
+    start: -3.042
+  - key: photon
+    label:
+      en: "Photon: 0 green light of 500 nm, 1 the peak of the glow of the hot gas"
+      vi: "Photon: 0 ánh sáng lục 500 nm, 1 đỉnh bức xạ của khí nóng"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: z
+    label:
+      en: "Redshift, <var>z</var>"
+      vi: "Dịch chuyển đỏ, <var>z</var>"
+    unit: ""
+    digits: 1
+  - key: lam
+    label:
+      en: "Wavelength, <var>λ</var>"
+      vi: "Bước sóng, <var>λ</var>"
+    unit: "µm"
+    digits: 2
+  - key: T
+    label:
+      en: "Temperature of the radiation, <var>T</var>"
+      vi: "Nhiệt độ của bức xạ, <var>T</var>"
+    unit: "K"
+    digits: 1
+say:
+  uv:
+    en: "The photon is in the ultraviolet, at {lam_en}."
+    vi: "Photon ở vùng tử ngoại, bước sóng {lam_vi}."
+  vis:
+    en: "At z = {z_en} the photon is visible light of {lam_en}; the radiation around it is at {T_en}."
+    vi: "Ở z = {z_vi} photon là ánh sáng nhìn thấy, bước sóng {lam_vi}; bức xạ quanh nó ở {T_vi}."
+  ir:
+    en: "At z = {z_en} the photon has been stretched into the infrared, {lam_en}; the radiation is at {T_en}."
+    vi: "Ở z = {z_vi} photon đã bị giãn sang vùng hồng ngoại, {lam_vi}; bức xạ ở {T_vi}."
+  mw:
+    en: "At z = {z_en} the photon is a microwave of {lam_en}; the radiation is at {T_en}."
+    vi: "Ở z = {z_vi} photon là vi sóng, bước sóng {lam_vi}; bức xạ ở {T_vi}."
+checks:
+  # the start: green light of 500 nm at last scattering, z = 1100, T = 3000.8 K
+  - in: {}
+    out: {a: 0.0009082652134423251, z: 1100, lam: 0.5, T: 3000.7754999999997, say: vis}
+  # the still figure: from a = 1/2 to 1 the wavelength doubles (here at a = 1/2)
+  - in: {la: -0.30103}
+    out: {z: 1.0000000199681045, lam: 275.2499972518896, T: 5.451000054423069, say: ir}
+  # the peak of the glow: 0.966 um at last scattering, 1.063 mm today
+  - in: {la: -3.042, photon: 1}
+    out: {lam: 0.9656743581784111, say: ir}
+  - in: {la: 0, photon: 1}
+    out: {z: 0, lam: 1063.2074683544306, T: 2.7255, lam_em: 0.9656743581784111, say: mw}
+  - in: {la: -2, photon: 1}
+    out: {z: 99, lam: 10.632074683544307, T: 272.54999999999995, say: ir}
+  # green light reddened to 693 nm, still visible
+  - in: {la: -2.9}
+    out: {z: 793.3282347242813, lam: 0.6930384391926893, say: vis}

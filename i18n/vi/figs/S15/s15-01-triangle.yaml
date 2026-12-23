@@ -1,0 +1,7 @@
+# The labels of figs/S15/s15-01-triangle.py in Vietnamese.
+'(a)~the angle at the lower left': '(a)~góc ở đỉnh dưới bên trái'
+'(b)~the angle at the top': '(b)~góc ở đỉnh trên'
+'hypotenuse': 'cạnh huyền'
+'opposite': 'cạnh đối'
+'adjacent': 'cạnh kề'
+'Two panels, each with the same right triangle: a long side along the bottom, a short upright side on the right, and a slanted side from the lower left corner to the top. A small square marks the right angle at the lower right. (a) The angle theta is marked at the lower left corner. The slanted side is named hypotenuse, the upright side opposite, and the bottom side adjacent. (b) The angle theta is marked at the top corner. The slanted side is again named hypotenuse, the bottom side is now opposite, and the upright side is now adjacent.': 'Hai hình, mỗi hình có cùng một tam giác vuông: một cạnh dài nằm dọc phía dưới, một cạnh ngắn thẳng đứng ở bên phải, và một cạnh xiên từ đỉnh dưới bên trái lên đỉnh trên. Một hình vuông nhỏ đánh dấu góc vuông ở đỉnh dưới bên phải. (a) Góc theta được đánh dấu ở đỉnh dưới bên trái. Cạnh xiên được gọi là cạnh huyền, cạnh thẳng đứng là cạnh đối, và cạnh dưới là cạnh kề. (b) Góc theta được đánh dấu ở đỉnh trên. Cạnh xiên vẫn được gọi là cạnh huyền, cạnh dưới bây giờ là cạnh đối, và cạnh thẳng đứng bây giờ là cạnh kề.'

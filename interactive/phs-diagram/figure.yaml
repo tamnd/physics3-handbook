@@ -1,0 +1,62 @@
+# T1, chapter 12, fig:phs-water-diagram. The phase diagram of water, with the pressure on a scale of powers of ten, as in
+# the still picture figs/T1/t1-12-water-diagram.py (sec:phs-phases). The point (T, 10^n Pa) is moved over the map, and
+# the text names the phase that is stable there: the curve of the vapour from the equation of Wagner and Pruss
+# [@wagner2002], the curves of ice from IAPWS R14-08 [@iapws2011]. All the solid phases are called ice. The start is
+# room temperature and the pressure of the air, where water is liquid.
+inputs:
+  - key: T
+    label:
+      en: "Temperature, <var>T</var> (K)"
+      vi: "Nhiệt độ, <var>T</var> (K)"
+    min: 180
+    max: 700
+    step: 1
+    start: 300
+  - key: n
+    label:
+      en: "Power of ten of the pressure in pascals, <var>n</var>"
+      vi: "Số mũ của áp suất tính bằng pascal, <var>n</var>"
+    min: 0
+    max: 10
+    step: 0.05
+    start: 5
+readout:
+  - key: theta
+    label:
+      en: "Temperature"
+      vi: "Nhiệt độ"
+    unit: "°C"
+    digits: 2
+say:
+  ice:
+    en: "At {pen} water is a solid, ice."
+    vi: "Ở {pvi}, nước là chất rắn, tức nước đá."
+  liquid:
+    en: "At {pen} water is a liquid."
+    vi: "Ở {pvi}, nước là chất lỏng."
+  vapour:
+    en: "At {pen} water is a vapour."
+    vi: "Ở {pvi}, nước là hơi."
+  fluid:
+    en: "At {pen} water is above its critical point, a supercritical fluid."
+    vi: "Ở {pvi}, nước ở trên điểm tới hạn, là chất lưu siêu tới hạn."
+checks:
+  # the values of the model in full (phb compares them to 1e-9)
+  # room temperature and the pressure of the air: liquid
+  - in: {}
+    out: {theta: 26.850000000000023, pen: "100 kPa", say: liquid}
+  # ice below the triple point, and its vapour at 316 Pa (chk:phs-phases)
+  - in: {T: 250, n: 2}
+    out: {theta: -23.149999999999977, say: ice}
+  - in: {T: 270, n: 2.5}
+    out: {pvi: "316 Pa", say: vapour}
+  # above the line of the vapour at 400 K, and above the critical point
+  - in: {T: 400}
+    out: {theta: 126.85000000000002, say: vapour}
+  - in: {T: 700, n: 8}
+    out: {pen: "100 MPa", say: fluid}
+  # the higher ices, and the liquid between ice Ih and ice V at 265 K
+  - in: {T: 300, n: 9.5}
+    out: {pvi: "3,16 GPa", say: ice}
+  - in: {T: 265, n: 8.2}
+    out: {pen: "158 MPa", say: liquid}

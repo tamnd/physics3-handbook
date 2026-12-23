@@ -1164,12 +1164,14 @@
 - id: weighted-orthogonality
   term:
     en: weighted orthogonality
-  home: F4/08-sturm-liouville
+    vi: tính trực giao có trọng số
+  home: F4/08-sturm-liouville/02-stl-eigen
   prerequisites: [mode-shape]
 - id: rayleigh-quotient-estimate
   term:
     en: Rayleigh quotient estimate
-  home: F4/08-sturm-liouville
+    vi: ước lượng bằng thương Rayleigh
+  home: F4/08-sturm-liouville/04-stl-rayleigh
   prerequisites: [weighted-orthogonality]
 - id: multipole-expansion-method
   term:

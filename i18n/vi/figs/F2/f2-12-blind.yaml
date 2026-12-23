@@ -1,0 +1,10 @@
+# The labels of figs/F2/f2-12-blind.py in Vietnamese.
+'$\text{plan the analysis}$': '$\text{lập kế hoạch}$'
+'$\text{add a secret offset}$': '$\text{cộng độ lệch bí mật}$'
+'$\text{corrections and checks}$': '$\text{hiệu chính và kiểm tra}$'
+'$\text{freeze}$': '$\text{đóng băng}$'
+'$\text{remove the offset}$': '$\text{gỡ độ lệch}$'
+'$\text{publish}$': '$\text{công bố}$'
+'$\text{result hidden}$': '$\text{kết quả bị giấu}$'
+'$\text{time}$': '$\text{thời gian}$'
+'A horizontal arrow pointing right, labelled time, with six marks. From left to right they are labelled plan the analysis, add a secret offset, corrections and checks, freeze, remove the offset, and publish, the labels alternately below and above the arrow. A shaded band along the arrow runs from the mark add a secret offset to the mark remove the offset and is labelled result hidden.': 'Một mũi tên nằm ngang chỉ sang phải, có nhãn thời gian, với sáu vạch. Từ trái sang phải chúng có nhãn lập kế hoạch, cộng độ lệch bí mật, hiệu chính và kiểm tra, đóng băng, gỡ độ lệch, và công bố, các nhãn lần lượt nằm dưới và trên mũi tên. Một dải tô bóng dọc theo mũi tên chạy từ vạch cộng độ lệch bí mật tới vạch gỡ độ lệch và có nhãn kết quả bị giấu.'

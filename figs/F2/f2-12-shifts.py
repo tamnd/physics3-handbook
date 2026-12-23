@@ -47,6 +47,6 @@ def shifts(c):
     zs = np.linspace(-7, 5, 241)
     c.curve([f(float(z), CD_NZ * math.exp(-z * z / 2) / math.sqrt(2 * math.pi)) for z in zs], color="ink",
             width=style.VECTOR)
-    for x, y, text in ((-6.5, 4.0, r"\alpha^{-1}\ 2006 \to 2010"), (-5.5, 8.0, r"R_\infty\ 2014 \to 2018")):
+    for x, y, text in ((-6.5, 12.0, r"\alpha^{-1}\ 2006 \to 2010"), (-5.5, 6.0, r"R_\infty\ 2014 \to 2018")):
         c.segment(f(x, 1.3), f(x, y), color="muted", width=style.CTRL)
         c.label(f(x, y), text, pos="right", gap=2)
