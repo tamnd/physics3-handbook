@@ -12,6 +12,15 @@ title: Summary
 - Massive stars. A heavier core shrinks and heats until carbon, neon, oxygen and silicon burn in turn (@tbl:die-stages). In a star of $15\,M_\odot$ hydrogen lasts 11 million years and silicon 18 days (@fig:die-stages). The later stages are short because the later fuels give about ten times less energy for each kilogram than hydrogen, or less still (@ex:die-fuel-energy), the star grows brighter, and neutrinos carry energy away.
 - Iron. The binding energy per nucleon peaks near iron and nickel (@fig:die-binding), so a core of iron cannot gain energy by fusion. The star is built in layers around it (@fig:die-onion). When the iron core reaches about the Chandrasekhar limit, it collapses.
 - Supergiants. Massive stars swell into red supergiants such as Betelgeuse (@fig:die-tracks-massive), up to some $1400\,R_\odot$ (@ex:die-supergiant). Their winds carry away much of their mass, so the mass at the end decides what is left.
+- The collapse. Electrons pushed into protons and iron broken apart take away the pressure of the core, and it falls in, in less than a second (@fig:die-collapse). At the density of a nucleus it stiffens and springs back, and neutrinos from the new neutron star drive a shock through the star. The fall gives up about $G M^2/R$ (@eq:die-collapse-energy), a few times $\qty{1e46}{J}$ for a core of $1.4\,M_\odot$ (@ex:die-collapse-energy), nearly all of it as neutrinos.
+- SN 1987A. In the Large Magellanic Cloud, 50 kpc away, a supergiant exploded in 1987. Detectors in Japan and the United States caught 19 neutrinos hours before the light (@fig:die-sn1987a), out of about $2 \times 10^{16}$ that passed through Kamiokande (@ex:die-sn1987a-neutrinos). Its light then faded with the decay of cobalt 56.
+- Two kinds of supernova. Type II, with hydrogen, is the collapse of a massive star; the guest star of 1054 left the Crab Nebula (@fig:die-crab-1054, @ex:die-crab-age). Type Ia is a white dwarf that grows to the limit and blows apart (@fig:die-type-ia); each one makes about $0.6\,M_\odot$ of nickel 56 and reaches nearly the same peak.
+- The elements. Apart from hydrogen and helium, the atoms of your body were made in stars and thrown out by winds and explosions (@fig:die-abundances).
+- Neutron stars. A core of $1.4\,M_\odot$ in a radius of 10 km has a mean density of $\qty{6.6e17}{kg/m^3}$ (@eq:die-sphere-density, @ex:die-ns-density), above that of a nucleus (@fig:die-density-ladder).
+- Pulsars. Bell found the first in 1967, with a period of 1.337 s (@fig:die-first-pulsar). A white dwarf would fly apart at the period of the Crab, 33 ms; a neutron star would not (@ex:die-breakup). A pulsar is a turning neutron star whose beams sweep past the Earth (@fig:die-lighthouse, @fig:die-ppdot).
+- Spin-down. A pulsar of period $P$ stores $E_\mathrm{rot} = 2\pi^2 I/P^2$ (@eq:die-rotational-energy) and loses it at $\dot E = 4\pi^2 I \dot P/P^3$ (@eq:die-spin-down-power). The Crab loses $\qty{4.3e31}{W}$ (@ex:die-crab-power), enough to light its nebula. Its age from $\tau_\mathrm{c} = P/(2\dot P)$ (@eq:die-characteristic-age) is close to the 970 years since 1054 (@sec:die-crab-lab). The double pulsar shows the orbit shrinking as general relativity predicts.
+- Black holes. Light cannot escape from inside the Schwarzschild radius $R_\mathrm{S} = 2GM/c^2$ (@eq:die-schwarzschild-radius): 2.95 km for the Sun (@ex:die-schwarzschild-sun, @fig:die-rs-mass). A collapsing core above two or three solar masses becomes one.
+- Evidence. Cygnus X-1 holds a black hole of $21\,M_\odot$ (@fig:die-cygx1). LIGO caught the waves of two black holes merging in 2015 (@fig:die-gw150914). The Event Horizon Telescope saw the rings around M87* and Sgr A* (@fig:die-eht), at the size that $R_\mathrm{S}$ predicts.
 
 | Quantity | Symbol | Formula | Unit |
 | --- | --- | --- | --- |
@@ -24,6 +33,12 @@ title: Summary
 | radius of a white dwarf | $R$ | $\hbar^2 M^{-1/3} / (G m_\mathrm{e} (2 m_\mathrm{p})^{5/3})$ | m |
 | estimate of the Chandrasekhar limit | $M_\mathrm{Ch}$ | $(\hbar c / G)^{3/2} / (2 m_\mathrm{p})^2$ | kg |
 | heat stored in the nuclei | $E$ | $\tfrac{3}{2} N k_\mathrm{B} T$ | J |
+| energy given up by a collapse | $E$ | $G M^2 / R$ | J |
+| rotational energy of a pulsar | $E_\mathrm{rot}$ | $2\pi^2 I / P^2$ | J |
+| spin-down power | $\dot E$ | $4\pi^2 I \dot P / P^3$ | W |
+| characteristic age | $\tau_\mathrm{c}$ | $P / (2 \dot P)$ | s |
+| shortest period before break-up | $P$ | $2\pi \sqrt{R^3 / (GM)}$ | s |
+| Schwarzschild radius | $R_\mathrm{S}$ | $2 G M / c^2$ | m |
 
 ## Symbols
 
@@ -44,3 +59,11 @@ title: Summary
 | $\rho_\mathrm{c}$ | the density at the centre of a star | @sec:die-massive-stars |
 | $B/A$ | the binding energy of a nucleus for each nucleon | @sec:die-massive-stars |
 | $A$ | the mass number, the number of nucleons | @sec:die-massive-stars |
+| $E$ | the energy given up by a collapse | @sec:die-supernovae |
+| $P$ | the period of a pulsar | @sec:die-neutron-stars |
+| $\dot P$ | the rate at which the period of a pulsar grows | @sec:die-neutron-stars |
+| $I$ | the moment of inertia of a pulsar | @sec:die-neutron-stars |
+| $E_\mathrm{rot}$ | the energy of rotation of a pulsar | @sec:die-neutron-stars |
+| $\dot E$ | the power lost as a pulsar slows | @sec:die-neutron-stars |
+| $\tau_\mathrm{c}$ | the characteristic age of a pulsar | @sec:die-neutron-stars |
+| $R_\mathrm{S}$ | the Schwarzschild radius | @sec:die-black-holes |
