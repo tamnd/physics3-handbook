@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/09-music/solutions.md
-source_hash: "72fa8295"
+source_hash: "c1910c4a"
 translator: agent
 reviewed_by: ""
 ---
@@ -260,13 +260,13 @@ Sáo có ít hoạ âm mạnh nhất, nên nó nghe trong nhất trong bốn nh�
 :::
 
 ::: answer exr:mus-decay-data
-(a) $\qty{13.9}{dB/s}$. (b) $\qty{4.3}{s}$. (c) Ở $\qty{1.175}{s}$ và $\qty{1.275}{s}$; tần số cơ bản kéo dài lâu nhất, tới $\qty{3.075}{s}$.
+(a) 13,9 dB mỗi giây. (b) $\qty{4.3}{s}$. (c) Ở $\qty{1.175}{s}$ và $\qty{1.275}{s}$; tần số cơ bản kéo dài lâu nhất, tới $\qty{3.075}{s}$.
 :::
 
 ::: solution exr:mus-decay-data
-(a) Bảng cho $-13{,}9$ dB ở $\qty{0.525}{s}$ và $-41{,}7$ dB ở $\qty{2.525}{s}$. Mức giảm là $\qty{27.8}{dB}$ trong $\qty{2.000}{s}$, tức $\qty{13.9}{dB/s}$.
+(a) Bảng cho $-13{,}9$ dB ở $\qty{0.525}{s}$ và $-41{,}7$ dB ở $\qty{2.525}{s}$. Mức giảm là 27,8 dB trong $\qty{2.000}{s}$, tức 13,9 dB mỗi giây.
 
-(b) Với tốc độ này, giảm 60 dB mất $\qty{60}{dB}/(\qty{13.9}{dB/s}) = \qty{4.3}{s}$. Bản thu chạm tới mức nhiễu của nó sớm hơn, vì ở $\qty{0.525}{s}$ nốt chỉ cao hơn mức nhiễu khoảng 46 dB.
+(b) Với tốc độ này, giảm 60 dB mất $\qty{1}{s} \times 60/13{,}9 = \qty{4.3}{s}$. Bản thu chạm tới mức nhiễu của nó sớm hơn, vì ở $\qty{0.525}{s}$ nốt chỉ cao hơn mức nhiễu khoảng 46 dB.
 
 (c) Cột `h2_dB` lần đầu đọc $-60$ ở $\qty{1.175}{s}$, và `h3_dB` lần đầu đọc $-60$ ở $\qty{1.275}{s}$. Tần số cơ bản lần đầu đọc $-60$ ở $\qty{3.075}{s}$, nên nó kéo dài lâu nhất. Các hoạ âm cao tắt trước, như @sec:mus-timbre nói.
 :::

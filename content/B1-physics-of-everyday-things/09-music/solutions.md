@@ -256,13 +256,13 @@ The flute has the fewest strong harmonics, so it sounds the purest of the four.
 :::
 
 ::: answer exr:mus-decay-data
-(a) $\qty{13.9}{dB/s}$. (b) $\qty{4.3}{s}$. (c) At $\qty{1.175}{s}$ and $\qty{1.275}{s}$; the fundamental lasts longest, until $\qty{3.075}{s}$.
+(a) 13.9 dB each second. (b) $\qty{4.3}{s}$. (c) At $\qty{1.175}{s}$ and $\qty{1.275}{s}$; the fundamental lasts longest, until $\qty{3.075}{s}$.
 :::
 
 ::: solution exr:mus-decay-data
-(a) The table gives $-13.9$ dB at $\qty{0.525}{s}$ and $-41.7$ dB at $\qty{2.525}{s}$. The fall is $\qty{27.8}{dB}$ in $\qty{2.000}{s}$, or $\qty{13.9}{dB/s}$.
+(a) The table gives $-13.9$ dB at $\qty{0.525}{s}$ and $-41.7$ dB at $\qty{2.525}{s}$. The fall is 27.8 dB in $\qty{2.000}{s}$, or 13.9 dB each second.
 
-(b) At this rate a fall of 60 dB takes $\qty{60}{dB}/(\qty{13.9}{dB/s}) = \qty{4.3}{s}$. The recording reaches its noise sooner, since the note starts only some 46 dB above it at $\qty{0.525}{s}$.
+(b) At this rate a fall of 60 dB takes $\qty{1}{s} \times 60/13.9 = \qty{4.3}{s}$. The recording reaches its noise sooner, since the note starts only some 46 dB above it at $\qty{0.525}{s}$.
 
 (c) The column `h2_dB` first reads $-60$ at $\qty{1.175}{s}$, and `h3_dB` first reads $-60$ at $\qty{1.275}{s}$. The fundamental first reads $-60$ at $\qty{3.075}{s}$, so it lasts longest. The high harmonics fade first, as @sec:mus-timbre says.
 :::
