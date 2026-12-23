@@ -39,5 +39,6 @@ The 24 objects are those of Table 1 of E. Hubble, "A relation between distance a
 - `dm`, `e_dm`: the distance modulus and its uncertainty in magnitudes (DM of table 2, or DMzp of the group).
 - `d_mpc`, `e_d_mpc`: the distance and its uncertainty in Mpc, as above.
 - `methods`: the methods of table 2 that have a value (ceph: Cepheids; trgb: tip of the red giant branch; sbf: surface brightness fluctuations; snIa, snII: supernovae; tf: Tully-Fisher; fp: fundamental plane; mas: the maser of NGC 4258), or "group of N" for a group of N galaxies ("group" where the table gives N = 0).
+- `ra_deg`, `dec_deg`: the J2000 position of the object in degrees, as the name resolver Sesame of the CDS (<https://cds.unistra.fr/cgi-bin/Sesame>) gives it for the name, through VizieR, which writes it in the header of its answer. Sesame looks the name up in SIMBAD, NED and VizieR. For the Magellanic Clouds it is the centre of the cloud.
 
 In the book: `refs/tully2023.yaml`, `refs/paturel2003.yaml` and `refs/hubble1929.yaml`.
