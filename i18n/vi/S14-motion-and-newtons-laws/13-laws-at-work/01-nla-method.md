@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Cái xô treo trên dây, đoàn xe đẩy đồ chơi và hai chai vắt qua thanh tròn trông như ba bài toán mới. Thật ra chúng là một bài toán: vài vật, các lực tác dụng lên mỗi vật, và định luật 2 Newton cho mỗi vật. Mục này biến năm bước của @sec:snd-method thành một phương pháp cho bao nhiêu vật cũng được. Mục cũng cho hai cách thử câu trả lời trước khi bạn tin nó.
+Cái xô treo trên dây, đoàn xe đẩy đồ chơi và hai chai vắt qua ròng rọc trông như ba bài toán mới. Thật ra chúng là một bài toán: vài vật, các lực tác dụng lên mỗi vật, và định luật 2 Newton cho mỗi vật. Mục này biến năm bước của @sec:snd-method thành một phương pháp cho bao nhiêu vật cũng được. Mục cũng cho hai cách thử câu trả lời trước khi bạn tin nó.
 
 ## Bảy bước
 
@@ -15,12 +15,12 @@ Phương pháp của @sec:snd-method dùng cho một vật. Trong chương này 
 1. *Các vật.* Hãy nói rõ bạn xét những vật nào. Mỗi vật có gia tốc riêng thì có giản đồ lực riêng.
 2. *Các giản đồ lực.* Vẽ giản đồ lực của mỗi vật, như ở @sec:trd-fbd. Gọi tên mỗi lực bằng vật tác dụng lực đó: sợi dây, Trái Đất (trọng lượng) hay mặt bàn.
 3. *Các trục.* Cho mỗi vật một trục dọc theo chuyển động của chính nó. Hướng trục theo chiều mà bạn đoán vật sẽ chuyển động.
-4. *Định luật 2 Newton.* Với mỗi vật, cộng các lực có dấu dọc theo trục của nó và viết $F_\text{net} = ma$ (@eq:snd-second-law). Các lực vuông góc với trục cân bằng nhau khi vật vẫn nằm trên bề mặt của nó.
+4. *Định luật 2 Newton.* Với mỗi vật, cộng các lực có dấu dọc theo trục của nó và viết $F_\text{net} = ma$ (@eq:snd-second-law). Các lực vuông góc với trục cân bằng nhau, vì vật không nhanh dần theo phương đó.
 5. *Mối liên hệ.* Viết ra những gì các vật có chung. Sợi dây không giãn và luôn căng cho các vật gia tốc cùng độ lớn. Dây nhẹ vắt qua ròng rọc nhẹ và trơn có lực căng như nhau ở hai đầu (@sec:spr-tension).
 6. *Giải.* Lúc này số phương trình bằng số ẩn. Giải chúng để tìm gia tốc trước, rồi tới các lực.
 7. *Kiểm tra.* Thử câu trả lời bằng đơn vị và bằng các trường hợp giới hạn ở dưới.
 
-Bước 3 giúp bạn đỡ công về sau: hai chai vắt qua ròng rọc chuyển động ngược chiều nhau, một chai lên và một chai xuống. Cho chai đi lên trục hướng lên, và chai đi xuống trục hướng xuống. Khi đó cả hai có cùng gia tốc dương $a$, và bước 5 chỉ là một dòng ngắn. Nếu $a$ ra số âm, các vật chuyển động theo chiều ngược lại.
+Bước 3 giúp bạn đỡ công về sau: hai chai vắt qua ròng rọc chuyển động ngược chiều, một chai lên, một chai xuống. Cho chai đi lên trục hướng lên, và chai đi xuống trục hướng xuống. Khi đó cả hai có cùng gia tốc dương $a$, và bước 5 chỉ là một dòng ngắn. Nếu $a$ ra số âm, các vật chuyển động theo chiều ngược lại.
 
 ::: figure fig:nla-method {fig=s14-13-method width=1 interactive=nla-method}
 Bảy bước của phương pháp dưới dạng sơ đồ khối, cho cái xô của @ex:nla-bucket. Dưới mỗi bước là kết quả của bước đó cho cái xô. Hãy đi theo các mũi tên: bước kiểm tra đến sau câu trả lời, không phải trước nó.
@@ -48,7 +48,7 @@ Kiểm tra: thay hai trường hợp giới hạn vào công thức của $a$. L
 :::
 
 ::: figure fig:nla-bucket {fig=s14-13-bucket width=1}
-Cái xô của @ex:nla-bucket. (a) Một người kéo dây xuống, và xô đi lên nhanh dần. (b) Giản đồ lực của xô, các lực vẽ theo cùng một tỉ lệ. (c) Ba lực kéo khác nhau lên dây, mỗi lực kèm giản đồ của nó: hãy so sánh lực kéo của dây với trọng lượng trong mỗi giản đồ.
+Cái xô của @ex:nla-bucket. (a) Một người kéo dây xuống, và xô đi lên nhanh dần. (b) Giản đồ lực của xô, các lực vẽ theo cùng một tỉ lệ. (c) Ba lực kéo lên dây, mỗi lực kèm giản đồ: hãy so sánh lực kéo của dây với trọng lượng ở mỗi giản đồ.
 :::
 
 ## Các trường hợp giới hạn
@@ -65,7 +65,7 @@ Mỗi số hạng của một tổng phải có cùng đơn vị, và hai vế c
 
 ## Danh sách kiểm tra
 
-Phần lớn câu trả lời sai trong chương này đến từ vài lỗi, nên hãy đối chiếu giản đồ và phương trình với danh sách này trước khi giải.
+Phần lớn đáp án sai trong chương này đến từ vài lỗi. Hãy đối chiếu giản đồ và phương trình với danh sách này trước khi giải.
 
 - Mỗi mũi tên trên giản đồ đều có một vật tác dụng lực đó. Không có "lực của chuyển động" và không có lực $ma$: $ma$ là kết quả của các lực, không phải một trong số chúng (@sec:snd-law).
 - Sợi dây kéo dọc theo chính nó, ra xa vật. Dây không bao giờ đẩy.

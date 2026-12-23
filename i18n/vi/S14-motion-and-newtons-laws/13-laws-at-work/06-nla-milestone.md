@@ -34,7 +34,7 @@ Với $\mu_s = 0{,}33$ và 0,37, đầu được nâng có độ cao từ \qty{0
 
 Kiểm tra: $\mu_s F_N = 0{,}35 \times \qty{18.52}{N} = \qty{6.48}{N}$, đúng bằng lực ma sát lúc bắt đầu trượt. Trên tấm ván nhẵn, $\mu_s \to 0$, kết quả cho $h \to 0$: sách trượt ở độ nghiêng nhỏ nhất, như trên mặt băng. Với bìa sách bám rất chặt, $\mu_s$ lớn, $d \to 0$ và $h \to L$: tấm ván phải dựng gần thẳng đứng. Chồng mười quyển sách bắt đầu trượt ở cùng độ nghiêng với một quyển.
 
-*Phép đo.* Bài thực hành cũng cho hai quyển sách trượt trên gỗ năm lần (số đọc mô phỏng). Trung bình của chúng là $h/d = 0{,}350$, và kết quả là $0{,}35 \pm 0{,}02$. Dự đoán từ một quyển sách có trung bình 0,345 và cùng độ bất định. Hai trung bình chênh nhau 0,005, nhỏ hơn nhiều so với tổng 0,04 của hai độ bất định. Dự đoán đạt: độ nghiêng lúc bắt đầu trượt không phụ thuộc vào khối lượng.
+*Phép đo.* Bài thực hành cũng cho hai quyển sách trượt trên gỗ năm lần (số đọc mô phỏng). Trung bình của chúng là $h/d = 0{,}350$, và kết quả là $0{,}35 \pm 0{,}02$. Dự đoán từ một quyển sách có trung bình chưa làm tròn 0,345 của @lab:frc-tilt-board và cùng độ bất định. Hai trung bình chênh nhau 0,005, nhỏ hơn nhiều so với tổng 0,04 của hai độ bất định. Dự đoán đạt: độ nghiêng lúc bắt đầu trượt không phụ thuộc vào khối lượng.
 :::
 
 ::: figure fig:nla-ms-slope {fig=s14-13-ms-slope width=1}
@@ -48,7 +48,7 @@ Bài toán thứ hai là cặp chai nặng nhất trong @lab:nla-atwood-bottles.
 ::: example ex:nla-ms-atwood (Cặp chai nặng nhất)
 Hai chai \qty{0.750}{kg} và \qty{1.250}{kg} treo trên sợi dây của @lab:nla-atwood-bottles, vắt qua hai ròng rọc của bài. Lần đo ma sát cho lực ma sát ở các ròng rọc là $\qty{0.196}{N} \pm \qty{0.049}{N}$, bằng trọng lượng của $\qty{20}{g} \pm \qty{5}{g}$ nước. Tìm gia tốc, lực kéo của dây lên mỗi chai, và thời gian để chai nặng rơi \qty{75}{cm} từ trạng thái đứng yên.
 
-Dữ kiện: $m_1 = \qty{0.750}{kg}$, $m_2 = \qty{1.250}{kg}$, $F_f = \qty{0.196}{N}$, $g = \const{g}$. Mỗi khối lượng chắc chắn tới \qty{1}{g}.
+Dữ kiện: $m_1 = \qty{0.750}{kg}$, $m_2 = \qty{1.250}{kg}$, $F_f = \qty{0.196}{N}$, $g = \const{g}$. Mỗi khối lượng chắc chắn tới \qty{1}{g}, nên hiệu của chúng chắc chắn tới \qty{2}{g}.
 
 Ước lượng: không có ma sát, @eq:nla-atwood-a cho $a = 0{,}5\,g / 2$, khoảng \qty{2.5}{m/s^2}. Lực ma sát khoảng \qty{0.2}{N} trên \qty{2}{kg} lấy đi khoảng \qty{0.1}{m/s^2}.
 
@@ -58,7 +58,7 @@ Dữ kiện: $m_1 = \qty{0.750}{kg}$, $m_2 = \qty{1.250}{kg}$, $F_f = \qty{0.196
 $$ a = \frac{(m_2 - m_1)\,g - F_f}{m_1 + m_2} = \frac{\qty{0.500}{kg} \times \const{g} - \qty{0.196}{N}}{\qty{2.000}{kg}} = \qty{2.354}{m/s^2} \approx \qty{2.35}{m/s^2} . $$
 Khi đó $F_{T2} = m_2 (g - a) = \qty{9.32}{N}$ và $F_{T1} = m_1 (g + a) = \qty{9.12}{N}$. Từ trạng thái đứng yên, @eq:acc-x cho $t = \sqrt{2 \Delta x / a} = \qty{0.798}{s} \approx \qty{0.80}{s}$ với quãng rơi \qty{0.75}{m}.
 
-*Độ bất định.* Ta tính như ở @sec:nla-atwood-lab. Độ bất định \qty{2}{g} của các khối lượng góp thêm \qty{0.0098}{m/s^2}, còn \qty{5}{g} của lần đo ma sát góp thêm \qty{0.0245}{m/s^2}. Vậy dự đoán là $a = \qty{2.354}{m/s^2} \pm \qty{0.034}{m/s^2}$.
+*Độ bất định.* Ta tính như ở @sec:nla-atwood-lab. Độ bất định \qty{2}{g} của hiệu hai khối lượng góp thêm \qty{0.0098}{m/s^2}, còn \qty{5}{g} của lần đo ma sát góp thêm \qty{0.0245}{m/s^2}. Vậy dự đoán là $a = \qty{2.354}{m/s^2} \pm \qty{0.034}{m/s^2}$.
 
 Đơn vị: lực chia cho khối lượng cho $\mathrm{N/kg} = \mathrm{m/s^2}$, và khối lượng nhân gia tốc cho niutơn.
 
@@ -92,7 +92,7 @@ $$ F_N = m (g + a) = \qty{60}{kg} \times (\const{g} + \qty{1.5}{m/s^2}) = \qty{6
 
 Kiểm tra: với $a = 0$, khi thang máy đứng yên hay chuyển động với tốc độ đều, $F_N = mg = \qty{588.6}{N}$, bằng trọng lượng. Nếu thang máy rơi tự do, $a$ sẽ bằng $-g$ và cân chỉ số không. Số chỉ phụ thuộc vào sự thay đổi tốc độ, không phụ thuộc vào tốc độ.
 
-*Phép đo.* Chuyến đi ở @lab:wgt-phone-lift cũng chở người \qty{60}{kg} (số đọc mô phỏng). Hãy dùng phương pháp của bài toán này cho chuyến đi đó. Lấy một tốc độ và một khoảng thời gian không dựa vào độ lớn các số đọc của gia tốc kế. Áp suất cho tốc độ đều, $(\qty{13.3}{m} - \qty{3.7}{m}) / \qty{6.0}{s} = \qty{1.6}{m/s}$. Bướu của bản ghi rộng khoảng \qty{1.8}{s} ở nửa chiều cao (@ex:wgt-lab-trace). Thang máy có cùng độ thay đổi tốc độ, với bướu đỉnh phẳng, sẽ cần đúng khoảng thời gian này. Vậy $a = \qty{1.6}{m/s} / \qty{1.8}{s} = \qty{0.889}{m/s^2}$, và $F_N = m (g + a) = \qty{641.9}{N}$.
+*Phép đo.* Chuyến đi ở @lab:wgt-phone-lift cũng chở người \qty{60}{kg} (số đọc mô phỏng). Hãy dùng phương pháp của bài toán này cho chuyến đi đó. Tìm $a$ từ một tốc độ và một khoảng thời gian, không dùng độ lớn các số đọc của gia tốc kế. Áp suất cho tốc độ đều, $(\qty{13.3}{m} - \qty{3.7}{m}) / \qty{6.0}{s} = \qty{1.6}{m/s}$. Bướu của bản ghi rộng khoảng \qty{1.8}{s} ở nửa chiều cao (@ex:wgt-lab-trace). Một bản ghi có đỉnh phẳng và cùng độ thay đổi tốc độ sẽ kéo dài đúng khoảng thời gian này. Vậy $a = \qty{1.6}{m/s} / \qty{1.8}{s} = \qty{0.889}{m/s^2}$, và $F_N = m (g + a) = \qty{641.9}{N}$.
 
 Các độ cao chắc chắn tới khoảng \qty{0.1}{m}, nên quãng đi lên \qty{9.6}{m} chắc chắn tới \qty{0.2}{m}. Coi bề rộng của bướu chắc chắn tới \qty{0.1}{s}. Tốc độ nhỏ nhất với thời gian dài nhất, $\qty{9.4}{m}$ trong \qty{6.0}{s} và \qty{1.9}{s}, cho $F_N = \qty{638.1}{N}$. Tốc độ lớn nhất với thời gian ngắn nhất cho \qty{646.2}{N}. Vậy dự đoán vào khoảng $\qty{642}{N} \pm \qty{4}{N}$.
 

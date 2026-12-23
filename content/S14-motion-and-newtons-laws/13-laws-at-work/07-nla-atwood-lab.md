@@ -1,5 +1,5 @@
 ---
-title: "Lab: two bottles over a rod"
+title: "Lab: two bottles over two pulleys"
 ---
 
 The Atwood machine of @sec:nla-atwood predicts the acceleration of two hanging bodies from their two masses and $g$. In this lab you test that prediction with two bottles of water, a string and a broom handle. The prediction of @der:nla-atwood holds for a light string over a light pulley that turns without friction. A real pulley has some friction, and the friction makes the bottles speed up more slowly than the prediction says.
@@ -12,7 +12,7 @@ With $F_f = 0$ this is the prediction $a_0$ of @sec:nla-atwood. Now give five pa
 
 ## The lab
 
-::: lab lab:nla-atwood-bottles (Two bottles over a rod) {kind=home kit=phone}
+::: lab lab:nla-atwood-bottles (Two bottles over two pulleys) {kind=home kit=phone}
 *Goal.* Measure the acceleration of two bottles of water joined by a string over a broom handle, for five pairs of masses. Compare each result with the prediction of @sec:nla-atwood, and find the friction at the pulleys from the gaps.
 
 *Kit.* Two plastic bottles of \qty{1.5}{L} with caps that close tight, and water. About \qty{3}{m} of strong light string, such as a braided fishing line rated for \qty{10}{kg} or more. Two small clothesline pulleys with hooks, and a broom handle. Two steady supports of the same height, such as two tall bookcases or two stepladders. A kitchen scale that reads to \qty{1}{g}, a metre stick, tape and a thick cushion. A phone that films at 60 frames per second, a stack of books to hold it, and a computer with Tracker (@sec:vel-tracker-lab).
@@ -97,17 +97,17 @@ Check: the result agrees with the friction run, $\qty{0.20}{N} \pm \qty{0.05}{N}
 
 Now test the prediction on one pair, \qty{0.800}{kg} and \qty{1.200}{kg}. Two values agree when they differ by less than the sum of their uncertainties. The measured acceleration is $a = \qty{1.85}{m/s^2} \pm \qty{0.02}{m/s^2}$. A light smooth pulley predicts $a_0 = \qty{1.9620}{m/s^2} \pm \qty{0.0098}{m/s^2}$. The two differ by \qty{0.112}{m/s^2}, far more than the sum \qty{0.030}{m/s^2} of their uncertainties. So the prediction without friction fails.
 
-The prediction with friction takes $F_f$ from the friction run, not from the gaps. This keeps the test fair, because the five runs of the pair do not enter it. With $F_f = \qty{0.196}{N}$, the weight of \qty{20}{g}, @eq:nla-lab-friction predicts \qty{1.864}{m/s^2}. The \qty{5}{g} of $\Delta m_0$ adds $\qty{5}{g} \times \const{g} / \qty{2.000}{kg} = \qty{0.0245}{m/s^2}$ to the \qty{0.0098}{m/s^2} of $a_0$. So the prediction is $\qty{1.864}{m/s^2} \pm \qty{0.034}{m/s^2}$, or $\qty{1.86}{m/s^2} \pm \qty{0.03}{m/s^2}$. It differs from the measured \qty{1.850}{m/s^2} by \qty{0.014}{m/s^2}, less than the sum \qty{0.054}{m/s^2} of the uncertainties. So the prediction with friction passes. The other four pairs pass the same test, and all five fail it without friction.
+The prediction with friction takes $F_f$ from the friction run, not from the gaps. This keeps the test fair, because the runs of this pair do not enter it. With $F_f = \qty{0.196}{N}$, the weight of \qty{20}{g}, @eq:nla-lab-friction predicts \qty{1.864}{m/s^2}. The \qty{5}{g} of $\Delta m_0$ adds $\qty{5}{g} \times \const{g} / \qty{2.000}{kg} = \qty{0.0245}{m/s^2}$ to the \qty{0.0098}{m/s^2} of $a_0$. So the prediction is $\qty{1.864}{m/s^2} \pm \qty{0.034}{m/s^2}$, or $\qty{1.86}{m/s^2} \pm \qty{0.03}{m/s^2}$. It differs from the measured \qty{1.850}{m/s^2} by \qty{0.014}{m/s^2}, less than the sum \qty{0.054}{m/s^2} of the uncertainties. So the prediction with friction passes. The other four pairs pass the same test, and all five fail it without friction.
 
 ## What the lab shows
 
-The two bottles move as the second law predicts, once the model includes the friction at the pulleys. A light smooth pulley predicts too much: by 4 percent for the heaviest pair, and by 25 percent for the lightest. The gap has the same size for all five pairs, as @eq:nla-lab-friction says for one total mass. The friction from the gaps, $\qty{0.21}{N} \pm \qty{0.02}{N}$, agrees with the friction run and with the \qty{0.20}{N} of the simulation.
+The two bottles move as the second law predicts, once the model includes the friction at the pulleys. A light smooth pulley predicts too much for every pair. Measured against the result, the gap is 4 percent for the heaviest pair and 25 percent for the lightest. The gap has the same size for all five pairs, as @eq:nla-lab-friction says for one total mass. The friction from the gaps, $\qty{0.21}{N} \pm \qty{0.02}{N}$, agrees with the friction run and with the \qty{0.20}{N} of the simulation.
 
 The same total mass helps in a second way. The tensions in all five pairs lie between \qty{9.1}{N} and \qty{9.9}{N}, so the pulleys carry nearly the same load. A friction at an axle grows with the load on it, so the friction stays nearly the same from pair to pair.
 
 Four effects shift the results in one direction: they are systematic errors, and more runs do not remove them.
 
-- A wheel needs a force to start turning, as a body needs a force to start moving. Two small plastic wheels act as about \qty{15}{g} of extra mass, and they lower every $a$ by less than 1 percent. This gap grows with $a$, so it shows as a slope in @fig:nla-lab-gap, not as a shift.
+- A wheel needs a force to turn faster, as a body needs a force to speed up. Two small plastic wheels act as about \qty{15}{g} of extra mass, and they lower every $a$ by less than 1 percent. This gap grows with $a$, so it shows as a slope in @fig:nla-lab-gap, not as a shift.
 - The air drags on the falling bottle. At \qty{1.9}{m/s}, the fastest speed of the lab, the drag on a \qty{1.5}{L} bottle is about \qty{0.014}{N}. This is less than a tenth of the friction.
 - A metre stick nearer to the phone than the bottles looks longer in the picture. Tracker then gives every distance too small, and every $a$ too small. Keep the stick in the plane of the bottles.
 - A string that stretches makes the bottles bounce at the start. The early points then lie off the curve. A braided line stretches less than a nylon line of one strand.

@@ -31,7 +31,7 @@ Phương trình thứ nhất cho $F_T = m_1 g + m_1 a$. Thay $a$ vào, và viế
 $$ F_T = \frac{m_1 g\,(m_1 + m_2) + m_1 (m_2 - m_1)\,g}{m_1 + m_2} = \frac{2 m_1 m_2\, g}{m_1 + m_2} . $$ {#eq:nla-atwood-t}
 :::
 
-Hai kết quả cần mọi điều kiện của phép suy ra: dây nhẹ không giãn, ròng rọc nhẹ và trơn, và không có lực cản của không khí. Ròng rọc thật có khối lượng và có ma sát ở trục, và cả hai làm gia tốc nhỏ đi. Bài thực hành cuối chương đo khoảng chênh này với hai chai vắt qua cán chổi.
+Hai kết quả cần mọi điều kiện của phép suy ra ở trên. Đó là dây nhẹ không giãn, ròng rọc nhẹ và trơn, không có lực cản không khí. Ròng rọc thật có khối lượng và có ma sát ở trục, và cả hai làm gia tốc nhỏ đi. Bài thực hành cuối chương đo khoảng chênh này với hai chai vắt qua cán chổi.
 
 @eq:nla-atwood-a đọc giống định luật 2 Newton cho cả hệ. Hợp lực kéo hệ là hiệu của hai trọng lượng, $(m_2 - m_1)g$. Khối lượng mà lực này phải làm nhanh dần là toàn bộ khối lượng, $m_1 + m_2$, vì cả hai chai đều chuyển động. Atwood dùng chính hai cụm từ ấy: lực gây chuyển động và khối lượng được chuyển động [@atwood1784, pages 303 to 305].
 
@@ -78,7 +78,7 @@ Atwood chế tạo chiếc máy để kiểm tra các định luật chuyển đ
 Chiếc máy của Atwood, vẽ lại bằng nét đơn giản theo bản khắc ở cuối sách của ông [@atwood1784]. Hộp A rơi xuống cạnh một thước cao, và hộp B đi lên. Bệ chặn hộp A lại, và vòng có thể nhấc một thanh nhỏ khỏi hộp A trên đường rơi. Con lắc treo ở trên đỉnh đếm từng giây.
 :::
 
-Trong một lần thử của ông, lực gây chuyển động là một quả cân nhỏ, và khối lượng được chuyển động bằng 64 quả cân như thế, nên $a = g/64$. Khi đó hộp A rơi 3 inch trong giây đầu tiên, 12 inch trong hai giây và 27 inch trong ba giây [@atwood1784, page 318]. Quãng đường tăng theo bình phương thời gian, như @eq:acc-x cho biết với vật rơi từ trạng thái đứng yên. Hãy kiểm tra bằng @eq:nla-atwood-a: $a = \const{g}/64 = \qty{0.1533}{m/s^2}$, và trong một giây hộp A rơi $\frac{1}{2} a t^2 = \qty{0.0766}{m}$, tức là 3,02 inch.
+Trong một lần thử, lực gây chuyển động là một quả cân nhỏ. Khối lượng được chuyển động bằng 64 quả cân như thế, nên $a = g/64$. Khi đó hộp A rơi 3 inch trong giây đầu tiên, 12 inch trong hai giây và 27 inch trong ba giây [@atwood1784, page 318]. Quãng đường tăng theo bình phương thời gian, như @eq:acc-x cho biết với vật rơi từ trạng thái đứng yên. Hãy kiểm tra bằng @eq:nla-atwood-a: $a = \const{g}/64 = \qty{0.1533}{m/s^2}$, và trong một giây hộp A rơi $\frac{1}{2} a t^2 = \qty{0.0766}{m}$, tức là 3,02 inch.
 
 Làm sao đo thời gian rơi vài giây khi không có đồng hồ bấm giây? Atwood đo thời gian mỗi lần rơi bằng tai. Cái bệ trên thước chặn hộp A ở một vạch đã chọn. Ông lắng nghe để tiếng hộp chạm bệ và tiếng nhịp con lắc vang lên cùng lúc [@atwood1784, pages 307 and 308]. Ông cũng có thể bỏ lực gây chuyển động ra giữa đường rơi. Khi đó quả cân trên hộp A là một thanh dẹt, và cái vòng trên thước nhấc nó ra khi hộp A đi qua. Không còn hợp lực, hộp A tiếp tục chuyển động với tốc độ đều, như định luật 1 Newton nói. Quãng đường trong vài giây tiếp theo cho biết tốc độ mà hộp đã đạt được [@atwood1784, pages 309 to 311].
 

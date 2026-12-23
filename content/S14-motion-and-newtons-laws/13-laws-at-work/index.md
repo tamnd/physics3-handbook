@@ -6,7 +6,7 @@ title: Newton's laws at work
 Two bottles of water on one string over two pulleys. The heavier bottle falls and the lighter one rises. The pale images show the heavier bottle at equal intervals of time after the start, as a strobe photograph would. Look at the gaps between the images: they grow, so the bottle speeds up.
 :::
 
-Tie two bottles of water to the ends of a string, hang the string over a broom handle, and let go. If the bottles have the same mass, nothing happens. Add a little water to one bottle, and it starts to fall, slowly at first and then faster, while the other bottle rises, @fig:nla-opening. The heavier bottle falls with a steady acceleration, but much less than $g$. How fast do two bottles over a pulley accelerate?
+Tie two bottles of water to the ends of a string, hang the string over two pulleys on a broom handle, and let go. If the bottles have the same mass, nothing happens. Add a little water to one bottle, and it starts to fall, slowly at first and then faster, while the other bottle rises, @fig:nla-opening. The heavier bottle falls with a steady acceleration, but much less than $g$. How fast do two bottles over a pulley accelerate?
 
 You already have all the physics that you need: the second law, free-body diagrams, weight, friction and the tension of a rope. This chapter puts them together into one method for any problem with constant forces, and two tests for each answer. Then you use the method on bodies that move together. They include a train of carts, two bottles over a pulley, and a block on a table or a slope with a hanging mass. The chapter ends with the milestone problems of the volume and a lab with two bottles of water, a phone and Tracker.
 
@@ -24,7 +24,7 @@ After this chapter you can:
 - derive the acceleration and the tension of an Atwood machine;
 - solve the problem of a block on a table or on a slope that a hanging mass pulls, with and without friction;
 - compare a prediction with a measurement and its uncertainty, and say whether the prediction passes;
-- measure the acceleration of two bottles over a rod with a phone and Tracker.
+- measure the acceleration of two bottles over two pulleys with a phone and Tracker.
 
 ## Are you ready?
 

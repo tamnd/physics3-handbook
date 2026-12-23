@@ -53,7 +53,7 @@ $$ m_2 > \mu_s m_1 . $$ {#eq:nla-table-start}
 
 Hai vế đều là khối lượng, và $g$ đã bị triệt tiêu, nên quy tắc này cũng đúng trên Mặt Trăng. Lấy khối của @ex:nla-table với $\mu_s = 0{,}30$. Khối bắt đầu trượt khi vật treo vượt quá $\mu_s m_1 = 0{,}30 \times \qty{2.0}{kg} = \qty{0.60}{kg}$.
 
-@fig:nla-table-start theo dõi hệ khi vật treo nặng dần từ không. Tới \qty{0.60}{kg}, không vật nào chuyển động, và lực căng bằng trọng lượng của vật treo. Quá tải này, lực ma sát giảm từ $\mu_s F_N$ xuống $\mu_k F_N$. Vì vậy, theo @eq:nla-table, gia tốc nhảy ngay từ không lên \qty{0.7546}{m/s^2}. Cùng lúc đó, lực căng tụt xuống dưới trọng lượng của vật treo, từ \qty{5.886}{N} còn \qty{5.433}{N}. Vật treo từ \qty{0.40}{kg} đến \qty{0.60}{kg} không làm khối bắt đầu trượt được. Nhưng sau khi đẩy nhẹ, khối cứ trượt tiếp và nhanh dần, vì $m_2 > \mu_k m_1$.
+@fig:nla-table-start theo dõi hệ khi vật treo nặng dần từ không. Tới \qty{0.60}{kg}, không vật nào chuyển động, và lực căng bằng trọng lượng của vật treo. Quá tải này, lực ma sát giảm từ $\mu_s F_N$ xuống $\mu_k F_N$. Vì vậy, theo @eq:nla-table, gia tốc nhảy ngay từ không lên \qty{0.7546}{m/s^2}. Cùng lúc đó, lực căng tụt xuống dưới trọng lượng của vật treo, từ \qty{5.886}{N} còn \qty{5.433}{N}. Vật treo trên \qty{0.40}{kg} nhưng không quá \qty{0.60}{kg} không làm khối bắt đầu trượt được. Nhưng sau khi đẩy nhẹ, khối cứ trượt tiếp và nhanh dần, vì $m_2 > \mu_k m_1$.
 
 ::: figure fig:nla-table-start {fig=s14-13-table-start width=1}
 Khối của @ex:nla-table, với $\mu_s = 0{,}30$ và $\mu_k = 0{,}20$, theo khối lượng vật treo. (a) Gia tốc, đường cong nét đứt ứng với mặt bàn không ma sát. (b) Lực căng, đường nét đứt ứng với trọng lượng của vật treo. Hãy nhìn bước nhảy tại chỗ khối bắt đầu trượt.

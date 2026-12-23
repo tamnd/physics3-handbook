@@ -57,7 +57,7 @@ Hai khối nối bằng sợi dây trên mặt bàn nhẵn, được kéo với 
 
 Sợi dây kéo dọc theo chính nó, về phía giữa dây, và nó không thể đẩy. Đẩy toa sau của đoàn về phía trước, và các dây bị chùng. Khi đó toa sau tự nhanh dần một mình, cho tới khi nó đâm vào toa giữa. Mối liên hệ ở bước 5 chỉ đúng khi mỗi sợi dây còn căng. Thanh cứng hay lực đẩy giữa hai mặt thì có thể đẩy, nên thanh cứng cũng làm rơ moóc chậm lại được.
 
-Phương pháp của mục này dùng thêm ba điều kiện. Các dây nhẹ, nên lực kéo như nhau ở hai đầu mỗi dây. Sợi xích nặng cần hợp lực để làm nhanh dần chính khối lượng của nó, nên lực kéo của xích giảm dần dọc theo chiều dài. Đường ray nhẵn, nên các lực duy nhất dọc theo nó là lực kéo của các dây. Nếu có ma sát, mỗi toa có thêm một lực trên giản đồ (@sec:frc-friction). Đường ray nằm ngang, nên trọng lượng không có thành phần dọc theo nó. Trên mặt dốc, một phần trọng lượng của mỗi toa hướng dọc theo đường ray (@sec:frc-slope-parts).
+Phương pháp của mục này dùng thêm ba điều kiện. Các dây nhẹ, nên lực kéo như nhau ở hai đầu mỗi dây. Sợi xích nặng cần hợp lực để làm nhanh dần chính khối lượng của nó, nên lực kéo giảm dần dọc theo xích. Đường ray nhẵn, nên các lực duy nhất dọc theo nó là lực kéo của các dây. Nếu có ma sát, mỗi toa có thêm một lực trên giản đồ (@sec:frc-friction). Đường ray nằm ngang, nên trọng lượng không có thành phần dọc theo nó. Trên mặt dốc, một phần trọng lượng của mỗi toa hướng dọc theo đường ray (@sec:frc-slope-parts).
 
 ::: check chk:nla-connected
 1. Điều gì làm hai vật thành hệ vật liên kết? Nêu hai loại liên kết.

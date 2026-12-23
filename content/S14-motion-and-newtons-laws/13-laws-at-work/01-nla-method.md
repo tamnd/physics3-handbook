@@ -2,7 +2,7 @@
 title: A method for any problem
 ---
 
-A bucket on a rope, a train of toy carts and two bottles over a rod look like three new problems. Under the surface they are one problem: some bodies, the forces on each, and the second law for each body. This section turns the five steps of @sec:snd-method into one method for any number of bodies. It also gives two ways to test an answer before you trust it.
+A bucket on a rope, a train of toy carts and two bottles over a pulley look like three new problems. Under the surface they are one problem: some bodies, the forces on each, and the second law for each body. This section turns the five steps of @sec:snd-method into one method for any number of bodies. It also gives two ways to test an answer before you trust it.
 
 ## Seven steps
 
@@ -11,7 +11,7 @@ The method of @sec:snd-method works on one body. In this chapter the bodies come
 1. *The bodies.* Say which bodies you study. Each body that has its own acceleration gets its own diagram.
 2. *The diagrams.* Draw the free-body diagram of each body, as in @sec:trd-fbd. Name each force by the body that exerts it: the string, the Earth (the weight) or the table.
 3. *The axes.* Give each body an axis along its own motion. Point it the way you expect the body to move.
-4. *The second law.* For each body, add the signed forces along its axis and write $F_\text{net} = ma$ (@eq:snd-second-law). Forces at right angles to the axis balance when the body stays on its surface.
+4. *The second law.* For each body, add the signed forces along its axis and write $F_\text{net} = ma$ (@eq:snd-second-law). Forces at right angles to the axis balance, because the body does not speed up that way.
 5. *The link.* Write down what the bodies share. A string that does not stretch and stays tight gives them the same size of acceleration. A light string over a light smooth pulley has the same tension at both ends (@sec:spr-tension).
 6. *Solve.* You now have as many equations as unknowns. Solve them for the acceleration first, then for the forces.
 7. *Check.* Test the answer with its units and with the limiting cases below.

@@ -1,5 +1,5 @@
 ---
-title: "Thực hành: hai chai treo qua một thanh"
+title: "Thực hành: hai chai treo qua hai ròng rọc"
 source: content/S14-motion-and-newtons-laws/13-laws-at-work/07-nla-atwood-lab.md
 source_hash: "00000000"
 translator: agent
@@ -16,7 +16,7 @@ Với $F_f = 0$, đây là dự đoán $a_0$ ở @sec:nla-atwood. Bây giờ cho
 
 ## Bài thực hành
 
-::: lab lab:nla-atwood-bottles (Hai chai treo qua một thanh) {kind=home kit=phone}
+::: lab lab:nla-atwood-bottles (Hai chai treo qua hai ròng rọc) {kind=home kit=phone}
 *Mục tiêu.* Đo gia tốc của hai chai nước nối với nhau bằng một sợi dây vắt qua cán chổi, với năm cặp khối lượng. So sánh mỗi kết quả với dự đoán ở @sec:nla-atwood, và tìm lực ma sát ở các ròng rọc từ các độ chênh.
 
 *Dụng cụ.* Hai chai nhựa \qty{1.5}{L} có nắp vặn kín, và nước. Khoảng \qty{3}{m} dây nhẹ và bền, chẳng hạn dây câu cá bện chịu tải từ \qty{10}{kg} trở lên. Hai ròng rọc phơi quần áo nhỏ có móc, và một cán chổi. Hai giá đỡ chắc chắn cao bằng nhau, chẳng hạn hai tủ sách cao hoặc hai thang gấp. Cân nhà bếp đọc tới \qty{1}{g}, thước mét, băng dính và một tấm đệm dày. Điện thoại quay được 60 khung hình mỗi giây, một chồng sách để đặt điện thoại, và máy tính có Tracker (@sec:vel-tracker-lab).
@@ -101,17 +101,17 @@ Kiểm tra: kết quả phù hợp với lần đo ma sát, $\qty{0.20}{N} \pm \
 
 Bây giờ hãy kiểm tra dự đoán với một cặp, \qty{0.800}{kg} và \qty{1.200}{kg}. Hai giá trị phù hợp với nhau khi hiệu của chúng nhỏ hơn tổng hai độ bất định. Gia tốc đo được là $a = \qty{1.85}{m/s^2} \pm \qty{0.02}{m/s^2}$. Ròng rọc nhẹ và trơn dự đoán $a_0 = \qty{1.9620}{m/s^2} \pm \qty{0.0098}{m/s^2}$. Hai giá trị chênh nhau \qty{0.112}{m/s^2}, lớn hơn nhiều so với tổng hai độ bất định, \qty{0.030}{m/s^2}. Vậy dự đoán không có ma sát không đạt.
 
-Dự đoán có ma sát lấy $F_f$ từ lần đo ma sát, không lấy từ các độ chênh. Nhờ vậy phép kiểm tra công bằng, vì năm lần chạy của cặp này không tham gia vào nó. Với $F_f = \qty{0.196}{N}$, bằng trọng lượng của \qty{20}{g}, @eq:nla-lab-friction dự đoán \qty{1.864}{m/s^2}. Độ bất định \qty{5}{g} của $\Delta m_0$ cộng thêm $\qty{5}{g} \times \const{g} / \qty{2.000}{kg} = \qty{0.0245}{m/s^2}$ vào \qty{0.0098}{m/s^2} của $a_0$. Vậy dự đoán là $\qty{1.864}{m/s^2} \pm \qty{0.034}{m/s^2}$, tức $\qty{1.86}{m/s^2} \pm \qty{0.03}{m/s^2}$. Nó chênh với giá trị đo được \qty{1.850}{m/s^2} một lượng \qty{0.014}{m/s^2}, nhỏ hơn tổng hai độ bất định, \qty{0.054}{m/s^2}. Vậy dự đoán có ma sát đạt. Bốn cặp còn lại cũng đạt phép kiểm tra này, còn khi không tính ma sát thì cả năm cặp đều không đạt.
+Dự đoán có ma sát lấy $F_f$ từ lần đo ma sát, không lấy từ các độ chênh. Nhờ vậy phép kiểm tra công bằng, vì các lần chạy của chính cặp này không tham gia vào nó. Với $F_f = \qty{0.196}{N}$, bằng trọng lượng của \qty{20}{g}, @eq:nla-lab-friction dự đoán \qty{1.864}{m/s^2}. Độ bất định \qty{5}{g} của $\Delta m_0$ cộng thêm $\qty{5}{g} \times \const{g} / \qty{2.000}{kg} = \qty{0.0245}{m/s^2}$ vào \qty{0.0098}{m/s^2} của $a_0$. Vậy dự đoán là $\qty{1.864}{m/s^2} \pm \qty{0.034}{m/s^2}$, tức $\qty{1.86}{m/s^2} \pm \qty{0.03}{m/s^2}$. Nó chênh với giá trị đo được \qty{1.850}{m/s^2} một lượng \qty{0.014}{m/s^2}, nhỏ hơn tổng hai độ bất định, \qty{0.054}{m/s^2}. Vậy dự đoán có ma sát đạt. Bốn cặp còn lại cũng đạt phép kiểm tra này, còn khi không tính ma sát thì cả năm cặp đều không đạt.
 
 ## Bài thực hành cho thấy điều gì
 
-Hai chai chuyển động đúng như định luật 2 dự đoán, khi mô hình tính đến lực ma sát ở các ròng rọc. Ròng rọc nhẹ và trơn dự đoán quá lớn: 4 phần trăm với cặp nặng nhất, và 25 phần trăm với cặp nhẹ nhất. Độ chênh như nhau ở cả năm cặp, đúng như @eq:nla-lab-friction nói với cùng một tổng khối lượng. Lực ma sát tìm từ các độ chênh, $\qty{0.21}{N} \pm \qty{0.02}{N}$, phù hợp với lần đo ma sát và với \qty{0.20}{N} của mô phỏng.
+Hai chai chuyển động đúng như định luật 2 dự đoán, khi mô hình tính đến lực ma sát ở các ròng rọc. Ròng rọc nhẹ và trơn dự đoán quá lớn ở mọi cặp. So với kết quả đo, độ chênh là 4 phần trăm ở cặp nặng nhất và 25 phần trăm ở cặp nhẹ nhất. Độ chênh như nhau ở cả năm cặp, đúng như @eq:nla-lab-friction nói với cùng một tổng khối lượng. Lực ma sát tìm từ các độ chênh, $\qty{0.21}{N} \pm \qty{0.02}{N}$, phù hợp với lần đo ma sát và với \qty{0.20}{N} của mô phỏng.
 
 Tổng khối lượng như nhau còn giúp theo một cách thứ hai. Lực căng ở cả năm cặp nằm giữa \qty{9.1}{N} và \qty{9.9}{N}, nên các ròng rọc chịu tải gần như nhau. Lực ma sát ở trục quay tăng theo tải trên trục, nên lực ma sát gần như không đổi từ cặp này sang cặp khác.
 
 Có bốn hiệu ứng làm kết quả lệch theo cùng một chiều. Chúng là sai số hệ thống, và chạy thêm nhiều lần cũng không loại bỏ được.
 
-- Bánh xe cần một lực để bắt đầu quay, cũng như vật cần một lực để bắt đầu chuyển động. Hai bánh xe nhựa nhỏ có tác dụng như khoảng \qty{15}{g} khối lượng thêm, và chúng làm mọi $a$ giảm chưa tới 1 phần trăm. Độ chênh này tăng theo $a$, nên nó hiện ra thành độ dốc ở @fig:nla-lab-gap, không phải thành một độ dịch.
+- Bánh xe cần một lực để quay nhanh hơn, cũng như vật cần một lực để nhanh dần. Hai bánh xe nhựa nhỏ có tác dụng như khoảng \qty{15}{g} khối lượng thêm, và chúng làm mọi $a$ giảm chưa tới 1 phần trăm. Độ chênh này tăng theo $a$, nên nó hiện ra thành độ dốc ở @fig:nla-lab-gap, không phải thành một độ dịch.
 - Không khí cản chai đang rơi. Ở \qty{1.9}{m/s}, tốc độ lớn nhất trong bài thực hành, lực cản lên chai \qty{1.5}{L} vào khoảng \qty{0.014}{N}. Lực này nhỏ hơn một phần mười lực ma sát.
 - Thước mét đặt gần điện thoại hơn hai chai trông dài hơn trong hình. Khi đó Tracker cho mọi khoảng cách quá nhỏ, và mọi $a$ quá nhỏ. Hãy giữ thước trong mặt phẳng của hai chai.
 - Dây bị giãn làm hai chai nảy lên nảy xuống lúc bắt đầu. Khi đó các điểm đầu tiên lệch khỏi đường cong. Dây bện giãn ít hơn dây ni lông một sợi.

@@ -30,7 +30,7 @@ Units: $h/d$ is metres over metres and has no unit, as a coefficient must. In @e
 
 Check: $\mu_s F_N = 0.35 \times \qty{18.52}{N} = \qty{6.48}{N}$, the friction at the slip. On a smooth board, $\mu_s \to 0$, the result gives $h \to 0$: the books slide at the smallest tilt, as on ice. For a cover that grips hard, $\mu_s$ is large, $d \to 0$ and $h \to L$: the board must stand almost upright. A stack of ten books slips at the same tilt as one.
 
-*The measurement.* The lab also slid two books on the wood five times (simulated readings). Their mean is $h/d = 0.350$, and the result is $0.35 \pm 0.02$. The prediction from one book has the mean 0.345 and the same uncertainty. The two means differ by 0.005, much less than the sum 0.04 of the uncertainties. The prediction passes: the tilt at the slip does not depend on the mass.
+*The measurement.* The lab also slid two books on the wood five times (simulated readings). Their mean is $h/d = 0.350$, and the result is $0.35 \pm 0.02$. The prediction from one book has the unrounded mean 0.345 of @lab:frc-tilt-board and the same uncertainty. The two means differ by 0.005, much less than the sum 0.04 of the uncertainties. The prediction passes: the tilt at the slip does not depend on the mass.
 :::
 
 ::: figure fig:nla-ms-slope {fig=s14-13-ms-slope width=1}
@@ -44,7 +44,7 @@ The second problem is the heaviest pair of bottles in @lab:nla-atwood-bottles. I
 ::: example ex:nla-ms-atwood (The heaviest pair of bottles)
 Two bottles of \qty{0.750}{kg} and \qty{1.250}{kg} hang from the string of @lab:nla-atwood-bottles, over its two pulleys. The friction run gave a friction of $\qty{0.196}{N} \pm \qty{0.049}{N}$ at the pulleys, the weight of $\qty{20}{g} \pm \qty{5}{g}$ of water. Find the acceleration, the pull of the string on each bottle, and the time for the heavy bottle to fall \qty{75}{cm} from rest.
 
-Inputs: $m_1 = \qty{0.750}{kg}$, $m_2 = \qty{1.250}{kg}$, $F_f = \qty{0.196}{N}$, $g = \const{g}$. Each mass is sure to \qty{1}{g}.
+Inputs: $m_1 = \qty{0.750}{kg}$, $m_2 = \qty{1.250}{kg}$, $F_f = \qty{0.196}{N}$, $g = \const{g}$. Each mass is sure to \qty{1}{g}, so their difference is sure to \qty{2}{g}.
 
 Estimate: without friction, @eq:nla-atwood-a gives $a = 0.5\,g / 2$, about \qty{2.5}{m/s^2}. A friction of about \qty{0.2}{N} on \qty{2}{kg} takes away about \qty{0.1}{m/s^2}.
 
@@ -54,7 +54,7 @@ Estimate: without friction, @eq:nla-atwood-a gives $a = 0.5\,g / 2$, about \qty{
 $$ a = \frac{(m_2 - m_1)\,g - F_f}{m_1 + m_2} = \frac{\qty{0.500}{kg} \times \const{g} - \qty{0.196}{N}}{\qty{2.000}{kg}} = \qty{2.354}{m/s^2} \approx \qty{2.35}{m/s^2} . $$
 Then $F_{T2} = m_2 (g - a) = \qty{9.32}{N}$ and $F_{T1} = m_1 (g + a) = \qty{9.12}{N}$. From rest, @eq:acc-x gives $t = \sqrt{2 \Delta x / a} = \qty{0.798}{s} \approx \qty{0.80}{s}$ for the fall of \qty{0.75}{m}.
 
-*The uncertainty.* As in @sec:nla-atwood-lab, the \qty{2}{g} of the masses adds \qty{0.0098}{m/s^2}, and the \qty{5}{g} of the friction run adds \qty{0.0245}{m/s^2}. So the prediction is $a = \qty{2.354}{m/s^2} \pm \qty{0.034}{m/s^2}$.
+*The uncertainty.* As in @sec:nla-atwood-lab, the \qty{2}{g} of the difference of the masses adds \qty{0.0098}{m/s^2}, and the \qty{5}{g} of the friction run adds \qty{0.0245}{m/s^2}. So the prediction is $a = \qty{2.354}{m/s^2} \pm \qty{0.034}{m/s^2}$.
 
 Units: a force over a mass gives $\mathrm{N/kg} = \mathrm{m/s^2}$, and a mass times an acceleration gives newtons.
 
@@ -88,7 +88,7 @@ Units: $\mathrm{kg} \times \mathrm{m/s^2}$ is the newton.
 
 Check: with $a = 0$, in a lift at rest or at a steady speed, $F_N = mg = \qty{588.6}{N}$, the weight. If the lift fell freely, $a$ would be $-g$ and the scale would read zero. The reading depends on the change of speed, not on the speed.
 
-*The measurement.* The ride of @lab:wgt-phone-lift carries a rider of \qty{60}{kg} too (simulated readings). Use the method of this problem on that ride. Take a speed and a time that do not use the size of the readings of the accelerometer. The pressure gives the steady speed, $(\qty{13.3}{m} - \qty{3.7}{m}) / \qty{6.0}{s} = \qty{1.6}{m/s}$. The hump of the record is about \qty{1.8}{s} wide at half its height (@ex:wgt-lab-trace). A lift with the same change of speed and a flat top would take this time. So $a = \qty{1.6}{m/s} / \qty{1.8}{s} = \qty{0.889}{m/s^2}$, and $F_N = m (g + a) = \qty{641.9}{N}$.
+*The measurement.* The ride of @lab:wgt-phone-lift carries a rider of \qty{60}{kg} too (simulated readings). Use the method of this problem on that ride. Find $a$ from a speed and a time, without the size of the accelerometer readings. The pressure gives the steady speed, $(\qty{13.3}{m} - \qty{3.7}{m}) / \qty{6.0}{s} = \qty{1.6}{m/s}$. The hump of the record is about \qty{1.8}{s} wide at half its height (@ex:wgt-lab-trace). A record with a flat top and the same change of speed would last this long. So $a = \qty{1.6}{m/s} / \qty{1.8}{s} = \qty{0.889}{m/s^2}$, and $F_N = m (g + a) = \qty{641.9}{N}$.
 
 The heights are sure to about \qty{0.1}{m}, so the climb of \qty{9.6}{m} is sure to \qty{0.2}{m}. Take the width as sure to \qty{0.1}{s}. The smallest speed with the longest time, $\qty{9.4}{m}$ in \qty{6.0}{s} and \qty{1.9}{s}, gives $F_N = \qty{638.1}{N}$. The largest speed with the shortest time gives \qty{646.2}{N}. So the prediction is about $\qty{642}{N} \pm \qty{4}{N}$.
 

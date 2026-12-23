@@ -13,7 +13,7 @@ The forces on the two bottles of the five pairs of the lab, against the differen
 :::
 
 ::: misconception mis:nla-falls-g (The heavier side falls with g)
-"The heavy bottle is heavier, so it falls as a dropped body does, with $g$." In the lab the heavy bottle speeds up at \qty{0.393}{m/s^2} to \qty{2.360}{m/s^2}, from a twenty-fifth to a quarter of $g$. In the lightest pair it takes \qty{2.0}{s} to fall the \qty{80}{cm}, but a dropped bottle falls this far in \qty{0.40}{s}. The string pulls the heavy bottle up with a force close to its weight, @mis:nla-tension-weight. The net force on the two bottles together is $(m_2 - m_1)\,g$, and it must speed up the whole mass $m_1 + m_2$, @sec:nla-atwood. So $a$ is a small part of $g$ when the two masses are close. The heavy bottle falls with $g$ only in a limiting case, @sec:nla-method. With $m_1 = 0$ the string pulls on nothing, and the formula gives $a = g$.
+"The heavy bottle is heavier, so it falls as a dropped body does, with $g$." In the lab the heavy bottle speeds up at \qty{0.393}{m/s^2} to \qty{2.360}{m/s^2}, from a twenty-fifth to a quarter of $g$. In the lightest pair it takes \qty{2.0}{s} to fall the \qty{80}{cm}, but a dropped bottle falls this far in \qty{0.40}{s}. The string pulls the heavy bottle up with most of its weight, @mis:nla-tension-weight. The net force on the two bottles together is $(m_2 - m_1)\,g$, and it must speed up the whole mass $m_1 + m_2$, @sec:nla-atwood. So $a$ is a small part of $g$ when the two masses are close. The heavy bottle falls with $g$ only in a limiting case, @sec:nla-method. With $m_1 = 0$ the string pulls on nothing, and the formula gives $a = g$.
 :::
 
 ::: misconception mis:nla-string-different (A string pulls each body with a different force)

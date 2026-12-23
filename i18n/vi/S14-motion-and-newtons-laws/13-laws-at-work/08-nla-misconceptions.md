@@ -17,7 +17,7 @@ Các lực lên hai chai của năm cặp trong bài thực hành, theo hiệu h
 :::
 
 ::: misconception mis:nla-falls-g (Bên nặng hơn rơi với gia tốc g)
-"Chai nặng hơn, nên nó rơi như vật được thả rơi, với gia tốc $g$." Trong bài thực hành, chai nặng nhanh dần với gia tốc từ \qty{0.393}{m/s^2} tới \qty{2.360}{m/s^2}. Đó là từ một phần hai mươi lăm tới một phần tư của $g$. Ở cặp nhẹ nhất, chai nặng mất \qty{2.0}{s} để rơi \qty{80}{cm}, còn chai được thả rơi đi hết quãng này trong \qty{0.40}{s}. Dây kéo chai nặng lên bằng một lực gần với trọng lượng của nó, @mis:nla-tension-weight. Hợp lực lên cả hai chai là $(m_2 - m_1)\,g$, và nó phải làm nhanh dần cả khối lượng $m_1 + m_2$, @sec:nla-atwood. Vậy $a$ chỉ là một phần nhỏ của $g$ khi hai khối lượng gần nhau. Chai nặng chỉ rơi với gia tốc $g$ trong một trường hợp giới hạn, @sec:nla-method. Khi $m_1 = 0$, dây không kéo vật nào, và công thức cho $a = g$.
+"Chai nặng hơn, nên nó rơi như vật được thả rơi, với gia tốc $g$." Trong bài thực hành, chai nặng nhanh dần với gia tốc từ \qty{0.393}{m/s^2} tới \qty{2.360}{m/s^2}. Đó là từ một phần hai mươi lăm tới một phần tư của $g$. Ở cặp nhẹ nhất, chai nặng mất \qty{2.0}{s} để rơi \qty{80}{cm}, còn chai được thả rơi đi hết quãng này trong \qty{0.40}{s}. Dây kéo chai nặng lên với lực bằng phần lớn trọng lượng của chai, @mis:nla-tension-weight. Hợp lực lên cả hai chai là $(m_2 - m_1)\,g$, và nó phải làm nhanh dần cả khối lượng $m_1 + m_2$, @sec:nla-atwood. Vậy $a$ chỉ là một phần nhỏ của $g$ khi hai khối lượng gần nhau. Chai nặng chỉ rơi với gia tốc $g$ trong một trường hợp giới hạn, @sec:nla-method. Khi $m_1 = 0$, dây không kéo vật nào, và công thức cho $a = g$.
 :::
 
 ::: misconception mis:nla-string-different (Dây kéo mỗi vật bằng một lực khác nhau)

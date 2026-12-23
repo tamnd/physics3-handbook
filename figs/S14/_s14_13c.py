@@ -67,6 +67,10 @@ m/s^2. The computer took a friction of 0.20 N, so a = 0.6848 m/s^2, and a scatte
 
 LAB PLAN (exr:nla-lab-plan): M = 1.000 kg with the same friction 0.20 N: gap 0.196 m/s^2. Friction from one pair:
 M (da0 + da): 2.000 kg x (0.0098 + 0.020) = 0.060 N, 1.000 kg x (0.0196 + 0.020) = 0.040 N.
+
+CLAIMS (exr:nla-claims): (a) a hoist speeds a bag of 40 kg up at 0.50 m/s^2: F_T = 412.4 N, not the weight 392.4 N.
+(b) Buckets of 10 kg and 9.0 kg over a pulley: a = 0.5163 m/s^2, F_T = 92.94 N. (c) One tension at both ends. (d) A
+toy truck of 0.80 kg on a table held by a cup of coins of 0.15 kg, all at rest: static friction 1.4715 N.
 """
 
 import math
@@ -293,6 +297,18 @@ LP_DF1 = LR_M * (LR_DA0 + LR_DA)
 LP_DF2 = LP_M * (LP_DA0 + LR_DA)
 assert near(LP_GAP, 0.196) and near(LP_DA0, 0.0196) and round(LP_DF1, 3) == 0.060 and round(LP_DF2, 3) == 0.040
 
+# ---------------------------------------------------------------- claims
+CL_M, CL_A = 40.0, 0.50
+CL_T = CL_M * (G + CL_A)
+CL_W = CL_M * G
+CL_M1, CL_M2 = 9.0, 10.0
+CL_AA = (CL_M2 - CL_M1) * G / (CL_M1 + CL_M2)
+CL_TA = 2 * CL_M1 * CL_M2 * G / (CL_M1 + CL_M2)
+CL_CUP = 0.15
+CL_FS = CL_CUP * G
+assert near(CL_T, 412.4) and near(CL_W, 392.4) and round(CL_AA, 4) == 0.5163 and round(CL_TA, 2) == 92.94
+assert near(CL_FS, 1.4715)
+
 
 if __name__ == "__main__":
     print(f"MISTAKE   Ff={MK_FF:.3f} wrong a={MK_AW:.3f} a={MK_A:.3f} t(5 m)={MK_T:.3f} no pull wrong={MK_A0W:.3f}")
@@ -318,3 +334,4 @@ if __name__ == "__main__":
     print(f"          t2={np.round(LR_T2, 2).tolist()} slope={LR_SLOPE:.4f} icpt={LR_ICPT * 1000:.2f} mm a={LR_A:.4f}"
           f" Ff={LR_FFM:.4f} dFf={LR_DFF:.4f}")
     print(f"LAB PLAN  gap={LP_GAP:.3f} da0={LP_DA0:.4f} dF(2 kg)={LP_DF1:.4f} dF(1 kg)={LP_DF2:.4f}")
+    print(f"CLAIMS    FT={CL_T:.1f} W={CL_W:.1f} a={CL_AA:.4f} FT={CL_TA:.3f} fs={CL_FS:.4f}")

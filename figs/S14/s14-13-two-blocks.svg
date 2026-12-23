@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="262.28pt" height="158.28pt" viewBox="0 0 262.28 158.28">
-<!-- figure s14-13-two-blocks from figs/S14/s14-13-two-blocks.py, function two_blocks; no label -->
-<metadata id="m3-figure">{"name": "s14-13-two-blocks", "source": "figs/S14/s14-13-two-blocks.py", "function": "two_blocks", "labels": [], "sha256": "51bad88d4138f7cecc6ee2779d17788787ad5b06fa4ebcd0eeb483d3f745a133", "alt": "Two rows, each with a small block marked 1.0 kg on the left and a large block marked 3.0 kg on the right, on a level table, linked by a string. (a) An arrow pulls the large block to the right, marked 6.0 N. On the string a short arrow pulls each block toward the other, marked 1.5 N. A thin arrow above points to the right, marked a. (b) An arrow pulls the small block to the left, marked 6.0 N. On the string a longer arrow pulls each block toward the other, marked 4.5 N. A thin arrow above points to the left, marked a."}</metadata>
+<!-- figure s14-13-two-blocks from figs/S14/s14-13-two-blocks.py, function two_blocks; fig:nla-two-blocks -->
+<metadata id="m3-figure">{"name": "s14-13-two-blocks", "source": "figs/S14/s14-13-two-blocks.py", "function": "two_blocks", "labels": ["fig:nla-two-blocks"], "sha256": "51bad88d4138f7cecc6ee2779d17788787ad5b06fa4ebcd0eeb483d3f745a133", "alt": "Two rows, each with a small block marked 1.0 kg on the left and a large block marked 3.0 kg on the right, on a level table, linked by a string. (a) An arrow pulls the large block to the right, marked 6.0 N. On the string a short arrow pulls each block toward the other, marked 1.5 N. A thin arrow above points to the right, marked a. (b) An arrow pulls the small block to the left, marked 6.0 N. On the string a longer arrow pulls each block toward the other, marked 4.5 N. A thin arrow above points to the left, marked a."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
