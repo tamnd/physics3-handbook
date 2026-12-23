@@ -10,7 +10,8 @@ from phb.figlib import figure
 ALT = ("A circle with twelve dots around it, labelled A at the top and then, going round clockwise, A sharp, B, C, C "
        "sharp, D, D sharp, E, F, F sharp, G and G sharp. Thin straight lines join the dots in the order of the "
        "fifths, A, E, B, F sharp and so on, and form a star. A thirteenth dot, in the accent colour, sits a little "
-       "clockwise of A and is labelled after 12 fifths. A short accent arc between A and this dot is labelled 7.0°.")
+       "clockwise of A. A short accent arc outside the circle runs from A to this dot and is labelled 7.0° after 12 "
+       "fifths.")
 
 NAMES = ["A", "E", "B", r"F\sharp", r"C\sharp", r"G\sharp", r"D\sharp", r"A\sharp", "F", "C", "G", "D"]
 LOG = math.log2(1.5)
@@ -32,12 +33,11 @@ def fifths(c):
     for k in range(12):
         c.segment(at(FRAC[k]), at(FRAC[k + 1]), color="light", width=0.6)
     c.curve([at(GAP / 360 * j / 30, 1.12) for j in range(31)], color="accent", width=1.4)
-    c.label(at(GAP / 720, 1.16), r"7.0°", pos="above right", color="accent")
+    c.text(at(GAP / 720, 1.16), "7.0° after 12 fifths", pos="above", color="accent")
     for k in range(12):
         name = NAMES[k]
         c.point(at(FRAC[k]), color="ink", r=2.0)
         lab = r"\mathrm{%s}" % name.replace(r"\sharp", r"}\sharp\mathrm{") if "sharp" in name else r"\mathrm{%s}" % name
         c.label(at(FRAC[k], 1.13 if k else 1.0), lab, pos=90 - 360 * FRAC[k] if k else "above left")
     c.point(at(FRAC[12]), color="accent", r=2.2)
-    c.text(at(FRAC[12], 0.9), "after 12 fifths", pos="below right", color="accent")
-    c.view(-1.35, 1.35, -1.3, 1.35)
+    c.view(-1.35, 1.35, -1.3, 1.42)

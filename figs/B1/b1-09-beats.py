@@ -45,4 +45,4 @@ def beats(c):
     band(c, YS["sum"], env)
     c.text((1.0, YS["a"] + A), "440 Hz", pos="above left")
     c.text((1.0, YS["b"] + A), "443 Hz", pos="above left")
-    c.text((0.5, YS["sum"] + 0.12), "sum", pos="above")
+    c.text((1.0, YS["sum"] + 2 * A), "sum", pos="above left")

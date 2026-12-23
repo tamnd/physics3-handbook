@@ -45,7 +45,7 @@ say:
 # with a fork of 440 Hz. ex:mus-seven-frets: 0.37 Hz is once in 2.7 s.
 checks:
   - in: {f2: 443}
-    out: {fb: 3, top: 2, low: 0, say: beat}
+    out: {fb: 3, tb: 0.3333333333333333, top: 2, low: 0, say: beat}
   - in: {f2: 436}
     out: {fb: 4, tb: 0.25, say: beat}
   - in: {f2: 444, a: 0.5}

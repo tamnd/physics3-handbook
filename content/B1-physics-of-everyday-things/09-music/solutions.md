@@ -342,5 +342,5 @@ The bucket and its load must have the mass $m = F_\mathrm{T}/g = \qty{27.7}{N}/\
 
 (c) By @eq:mus-fundamental, $f_1 = \sqrt{F_\mathrm{T}}/(2L\sqrt{\mu})$. The slope is
 $$ s = \frac{1}{2L\sqrt{\mu}} = \frac{1}{2 \times \qty{0.600}{m} \times \sqrt{\qty{3.98e-4}{kg/m}}} = \qty{41.8}{Hz/N^{1/2}} . $$
-The thin string has 0.34 times the mass per length of the G string, so its slope is $1/\sqrt{0.34} = 1.70$ times as steep.
+The thin string has 0.346 times the mass per length of the G string from the lab, so its slope is $1/\sqrt{0.346} = 1.70$ times as steep.
 :::

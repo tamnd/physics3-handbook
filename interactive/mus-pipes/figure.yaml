@@ -7,7 +7,7 @@ inputs:
   - key: closed
     label:
       en: "Pipe: open at both ends (0) or closed at the left end (1)"
-      vi: "Ống: hở cả hai đầu (0) hay đóng ở đầu trái (1)"
+      vi: "Ống: hở cả hai đầu (0) hay kín ở đầu bên trái (1)"
     min: 0
     max: 1
     step: 1
@@ -53,15 +53,15 @@ say:
     vi: "Ống dài bằng {n} lần nửa bước sóng. Ống hở có đủ mọi hoạ âm, nên mode {j} là hoạ âm bậc {n}."
   closed:
     en: "The pipe is {n} times a quarter wavelength long. A closed pipe has only the odd harmonics, so mode {j} is harmonic {n}."
-    vi: "Ống dài bằng {n} lần một phần tư bước sóng. Ống đóng chỉ có các hoạ âm bậc lẻ, nên mode {j} là hoạ âm bậc {n}."
+    vi: "Ống dài bằng {n} lần một phần tư bước sóng. Ống kín chỉ có các hoạ âm bậc lẻ, nên mode {j} là hoạ âm bậc {n}."
 # chk:mus-pipes 1: an open pipe and a closed pipe both sound 220 Hz, with L = 343/440 m = 0.780 m and half of that,
 # 0.390 m, to the nearest 5 mm. The still picture: open n = 1, 2, 3 and closed n = 1, 3, 5.
 checks:
   - in: {closed: 0, j: 1, L: 0.78}
-    out: {n: 1, lam: 1.56, say: open}
+    out: {n: 1, f: 219.87179487179486, lam: 1.56, say: open}
   - in: {closed: 1, j: 1, L: 0.39}
-    out: {n: 1, lam: 1.56, say: closed}
+    out: {n: 1, f: 219.87179487179486, lam: 1.56, say: closed}
   - in: {closed: 0, j: 3, L: 0.78}
-    out: {n: 3, say: open}
+    out: {n: 3, f: 659.6153846153846, say: open}
   - in: {closed: 1, j: 3, L: 0.6}
-    out: {n: 5, say: closed}
+    out: {n: 5, f: 714.5833333333334, lam: 0.48, say: closed}

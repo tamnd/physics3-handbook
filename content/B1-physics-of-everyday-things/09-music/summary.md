@@ -31,7 +31,7 @@ title: Summary
 - A note that repeats is a sum of harmonics at $f_1$, $2f_1$, $3f_1$ and on. Their strengths, the spectrum, give the note its timbre.
 - On the same A4, the recorded flute has three strong harmonics, while the violin has seven within 15 dB of its fundamental (@fig:mus-spectra).
 - A string plucked at the fraction $\beta$ of its length has the amplitudes $b_n \propto \sin(n\pi\beta)/n^2$ (@eq:mus-pluck). A pluck at the middle has no even harmonics; a pluck near the bridge sounds brighter.
-- A note also has an attack and a decay. The recorded guitar note falls by about 15 dB each second, and its high harmonics die first.
+- A note also has an attack and a decay. The recorded guitar note falls by about 14 dB each second, and its high harmonics die first.
 
 *Scales.*
 

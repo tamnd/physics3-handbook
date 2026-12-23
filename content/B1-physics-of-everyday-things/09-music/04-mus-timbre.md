@@ -43,7 +43,7 @@ The guitar of @fig:mus-spectra plays A4 at the fifth fret, so its string swings 
 
 A spectrum describes the steady part of a note, but a note also starts and stops. Tap the record button on a phone and pluck a guitar string. The sound jumps up within a few thousandths of a second and then dies away. A flute or a violin starts more slowly. The breath or the bow needs some hundredths of a second to build up the swing, and then it holds the note for as long as the player goes on. The start of a note is its [attack]{.idx}, and the ear uses it, along with the spectrum, to tell instruments apart.
 
-@fig:mus-decay follows the first three harmonics of the guitar note after the pluck. In the first 0.3 s the fundamental falls by 13 dB. Then it falls steadily, by about 15 dB each second from 0.5 s to 2.5 s, and is 60 dB down after 3.1 s. The second and the third harmonics die faster and reach the noise of the recording, at $-60$ dB, within 1.3 s. So the note grows darker as it fades.
+@fig:mus-decay follows the first three harmonics of the guitar note after the pluck. In the first 0.3 s the fundamental falls by 13 dB. Then it falls steadily, by about 14 dB each second from 0.5 s to 2.5 s, and is 60 dB down after 3.1 s. The second and the third harmonics die faster and reach the noise of the recording, at $-60$ dB, within 1.3 s. So the note grows darker as it fades.
 
 ::: figure fig:mus-decay {fig=b1-09-decay width=0.85}
 The levels of the first three harmonics of the guitar note A4 against the time after the pluck, from the data set `instrument-notes` [@fritts2026]. Each level is measured over a window of 0.05 s and is given in decibels against the largest level of the fundamental. The levels at $-60$ dB are at the noise of the recording.

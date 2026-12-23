@@ -40,10 +40,10 @@ say:
 # missing. exr:mus-pluck-fifth: beta = 0.2 gives 5 and 10 missing, b_2/b_1 = 0.405 and b_3/b_1 = 0.180.
 checks:
   - in: {beta: 0.5}
-    out: {r2: 0, say: some, miss: "2, 4, 6, 8, 10, 12"}
+    out: {r2: 0, r3: 0.1111111111111111, say: some, miss: "2, 4, 6, 8, 10, 12"}
   - in: {beta: 0.9}
-    out: {say: some, miss: "10"}
+    out: {r2: 0.4755282581475769, r3: 0.2908926654166549, say: some, miss: "10"}
   - in: {beta: 0.2}
-    out: {say: some, miss: "5, 10"}
+    out: {r2: 0.40450849718747367, r3: 0.17978155430554388, say: some, miss: "5, 10"}
   - in: {beta: 0.37}
-    out: {say: none, miss: ""}
+    out: {r2: 0.19857394531739028, r3: 0.041010467984153, say: none, miss: ""}

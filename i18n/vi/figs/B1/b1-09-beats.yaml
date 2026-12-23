@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-09-beats.py in Vietnamese.
+'440 Hz': '440 Hz'
+'443 Hz': '443 Hz'
+'sum': 'tổng'
+? 'Three horizontal bands over a time axis from 0 to 1 second. The top band, labelled 440 Hz, and the middle band, labelled 443 Hz, have the same constant height. The bottom band, labelled sum, is twice as tall at 0, at one third, at two thirds and at 1 second, and pinches to nothing at one sixth, one half and five sixths of a second.'
+: 'Ba dải nằm ngang trên một trục thời gian từ 0 tới 1 giây. Dải trên cùng, có nhãn 440 Hz, và dải giữa, có nhãn 443 Hz, có cùng một độ cao không đổi. Dải dưới cùng, có nhãn tổng, cao gấp đôi ở 0, ở một phần ba, ở hai phần ba và ở 1 giây, và thắt lại thành không ở một phần sáu, một nửa và năm phần sáu giây.'

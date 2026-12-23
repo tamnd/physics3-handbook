@@ -38,7 +38,7 @@ assert [round(TENTH[k], 1) for k in (1, 2)] == [-6.5, -10.7] and TENTH[9] is Non
 assert all(v is not None for k, v in enumerate(TENTH) if k != 9)
 assert all(v >= FLOOR for v in MID + TENTH if v is not None)
 
-HS, Y0 = 16.0, 40.0           # the shift drawn at the pluck point, and the height of the string, in units of the plot
+HS, Y0 = 16.0, 28.0           # the shift drawn at the pluck point, and the height of the string, in units of the plot
 
 
 def panel(c, beta, lv, cap):
@@ -59,7 +59,7 @@ def panel(c, beta, lv, cap):
     c.caption = cap
 
 
-@figure("b1-09-pluck", size=(5.3, 3.1), panels=2, share=False, aspect="auto", alt=ALT)
+@figure("b1-09-pluck", size=(5.3, 2.85), panels=2, share=False, aspect="auto", alt=ALT)
 def pluck_fig(a, b):
     panel(a, 0.5, MID, "a pluck at the middle")
     panel(b, 0.9, TENTH, "a pluck near the bridge")

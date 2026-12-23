@@ -33,6 +33,7 @@ phbFigure("mus-pipes", (function () {
       var closed = v.closed >= 0.5, n = closed ? 2 * v.j - 1 : v.j;
       return {
         n: n,
+        j: v.j,
         f: closed ? n * V / (4 * v.L) : n * V / (2 * v.L),
         lam: closed ? 4 * v.L / n : 2 * v.L / n,
         say: closed ? "closed" : "open",
@@ -42,7 +43,7 @@ phbFigure("mus-pipes", (function () {
       var vi = t.lang === "vi", closed = v.closed >= 0.5, n = m.n, x1 = X0 + PXM * v.L, yd = YP + HW + 26;
       var out = ['<rect class="bg" x="0" y="0" width="' + W + '" height="' + H + '"/>'];
       out.push(ln("line", 24, 22, 50, 22), tx("lab", 56, 26, vi ? "chuyển động của không khí" : "motion of the air", "start"));
-      out.push(ln("path", 250, 22, 276, 22), tx("lab", 282, 26, vi ? "độ biến thiên áp suất" : "change of pressure", "start"));
+      out.push(ln("path", 250, 22, 276, 22), tx("lab", 282, 26, vi ? "thay đổi của áp suất" : "change of pressure", "start"));
       if (closed) {
         out.push(pair("line", x1, function (s) { return Math.abs(Math.sin(n * Math.PI * s / 2)); }));
         out.push(pair("path", x1, function (s) { return Math.abs(Math.cos(n * Math.PI * s / 2)); }));
@@ -56,7 +57,7 @@ phbFigure("mus-pipes", (function () {
       out.push(tx("lab", x1 + 8, YP + 4, it("n") + " = " + n, "start"));
       out.push(ln("ref", X0, yd, x1, yd), ln("ref", X0, yd - 5, X0, yd + 5), ln("ref", x1, yd - 5, x1, yd + 5));
       out.push(tx("num", (X0 + x1) / 2, yd + 16, it("L") + " = " + t.num(v.L, 3) + " m"));
-      out.push(tx("num", X0, H - 14, (closed ? (vi ? "đóng ở đầu trái" : "closed at the left end") :
+      out.push(tx("num", X0, H - 14, (closed ? (vi ? "kín ở đầu bên trái" : "closed at the left end") :
         (vi ? "hở cả hai đầu" : "open at both ends")), "start"));
       return out.join("");
     },

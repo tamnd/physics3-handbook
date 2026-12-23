@@ -31,4 +31,4 @@ def lab_fit(c):
     c.segment((0.0, 0.0), (8.2, 8.2 * S), color="accent", width=1.0)
     for x, (_, f) in zip(X, ROWS):
         c.point((x, f), color="ink", r=2.0)
-    c.label((2.0, 2.0 * S), r"\text{slope }24.66\,\mathrm{Hz/N^{1/2}}", pos="above left", halo=True)
+    c.label((5.2, 5.2 * S - 8), r"\text{slope }24.66\,\mathrm{Hz/N^{1/2}}", pos="below right", halo=True)
