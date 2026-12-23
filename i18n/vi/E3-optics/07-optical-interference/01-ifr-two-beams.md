@@ -1,7 +1,7 @@
 ---
 title: Hai chùm sáng
 source: content/E3-optics/07-optical-interference/01-ifr-two-beams.md
-source_hash: "29e875dd"
+source_hash: "80d8f95c"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Hai mặt của cửa sổ cho các chùm sáng bằng nhau như vậy, thế nh
 Câu trả lời nằm ở nguồn sáng. Ngọn đèn phát ánh sáng từ rất nhiều nguyên tử. Mỗi nguyên tử phát một đợt sóng ngắn với pha riêng, như M2 đã mô tả với âm thanh (@sec:itf-random-phases). Vì vậy pha của ánh sáng đèn nhảy ngẫu nhiên, hàng triệu lần trong một mili giây. Hai ngọn đèn nhảy pha độc lập, nên độ lệch pha $\delta$ của chúng lang thang qua mọi giá trị. Khi đó trung bình của $\cos\delta$ bằng không, và các độ rọi năng lượng cộng lại (@eq:itf-incoherent). @fig:ifr-phase-jumps cho thấy mô hình mô phỏng của hai nguồn như vậy.
 
 ::: figure fig:ifr-phase-jumps {fig=e3-07-phase-jumps width=1}
-Mô hình mô phỏng của hai ngọn đèn, không phải số liệu đo. Pha của mỗi nguồn nhảy tới giá trị ngẫu nhiên mới vào những thời điểm ngẫu nhiên, trung bình mỗi đơn vị thời gian một lần. (a) Pha $\phi_1$ và $\phi_2$ của hai nguồn. (b) Giá trị $\cos\delta$ của hiệu hai pha, và trung bình chạy. Trung bình này tiến về không, nên số hạng giao thoa mất đi trong một phép đo.
+Mô hình mô phỏng của hai ngọn đèn, không phải số liệu đo. Pha của mỗi nguồn nhảy tới giá trị ngẫu nhiên mới vào những thời điểm ngẫu nhiên, trung bình mỗi khoảng thời gian $\tau$ một lần. (a) Pha $\phi_1$ và $\phi_2$ của hai nguồn. (b) Giá trị $\cos\delta$ của hiệu hai pha, và trung bình chạy. Trung bình này tiến về không, nên số hạng giao thoa mất đi trong một phép đo.
 :::
 
 Một nguồn được tách thành hai chùm thì hành xử khác. Mỗi lần pha của nguồn nhảy, cả hai chùm đều nhận được bước nhảy đó, nên $\delta$ giữ nguyên, nhưng chỉ khi hai chùm tới cùng lúc. Nếu một đường dài hơn, hai phần ánh sáng gặp nhau tại điểm đó đã rời nguồn vào những thời điểm khác nhau. Khi đó chúng đến từ những đợt sóng khác nhau, và pha của chúng không liên quan với nhau. Khoảng thời gian mà nguồn giữ được pha là thời gian kết hợp $\tau_\mathrm{c}$ của nguồn. Trong thời gian này, ánh sáng đi được độ dài kết hợp $\ell_\mathrm{c} = c\tau_\mathrm{c}$.
