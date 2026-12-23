@@ -1,9 +1,9 @@
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/chapter.yaml
-source_hash: "243fdc6e"
+source_hash: "d7f824ae"
 translator: agent
 reviewed_by: ""
 title: Sai số hệ thống và lịch sử của các hằng số
-budget: 20  # the plan; the draft build sets it
+budget: 24
 concepts: [systematic-error, unknown-systematic-effect, blind-analysis]
 figures: [f2-12-opening, f2-12-dots, f2-12-offset, f2-12-correction, f2-12-amplitude, f2-12-coin, f2-12-michelson-setup, f2-12-michelson-hist, f2-12-michelson-days, f2-12-shifts, f2-12-light, f2-12-exr-drift, f2-12-exr-temp, f2-12-exr-rydberg, f2-12-exr-tails]
 sims: []
