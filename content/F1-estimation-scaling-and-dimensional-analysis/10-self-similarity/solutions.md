@@ -160,7 +160,7 @@ The time for half of the step at the middle is $(L/2)^{2}/(D\eta^{2})$ with $\et
 
 (b) The mean of $\log_{10} R - \frac{2}{5}\log_{10} t$, with $t$ in seconds, is $A = 1.3233$. Then $E = 1.2 \times 10^{5A}/1.175\ \unit{J} = \qty{4.2e6}{J}$, about 1.0 kg of TNT.
 
-(c) $U = \frac{2}{5} R/t$ is 2120, 1400, 800 and 532 m/s. Then $p_2 = \rho_0 U^{2}$ for $\gamma = 1.4$, which is 45, 20, 6.4 and 2.8 times $p_0$. Only the first two points have a strong shock. The made-up readings follow the law at all four points, because they were made from it. A real front would leave the law at the last two points.
+(c) $U = \frac{2}{5} R/t$ is 2120, 1400, 800 and 532 m/s. Then $p_2 = 2\rho_0 U^{2}/2.4$ for $\gamma = 1.4$, which is 45, 20, 6.4 and 2.8 times $p_0$. Only the first two points have a strong shock. The made-up readings follow the law at all four points, because they were made from it. A real front would leave the law at the last two points.
 :::
 
 ::: answer exr:ssm-energy-shell

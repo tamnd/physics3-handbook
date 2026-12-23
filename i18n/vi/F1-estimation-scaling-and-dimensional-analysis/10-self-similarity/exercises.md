@@ -49,7 +49,7 @@ Mặt sóng của vụ nổ Trinity ở 59,0 m sau 3,26 ms. Lấy $\gamma = 1.4$
 :::
 
 ::: exercise exr:ssm-gamma-energy {level=2 kind=computation}
-Với $\xi_0 = 1$, phép khớp của @ex:ssm-trinity-energy cho 19,5 kt, và năng lượng tỉ lệ với $\xi_0^{-5}$. (a) Hãy dùng bảng của @sec:ssm-blast để tìm năng lượng với $\gamma = 1.2$, 1,3, 1,4 và $5/3$. (b) Giá trị $\gamma$ nào cho đương lượng nổ 24,8 kt của Selby và các cộng sự? Hãy nội suy trong bảng. (c) Giả sử khối lượng riêng của không khí tại nơi thử thấp hơn $\qty{1.2}{kg/m^3}$ 10 %. Năng lượng thay đổi thế nào?
+Với $\xi_0 = 1$, phép khớp của @ex:ssm-trinity-energy cho 19,5 kt, và năng lượng tỉ lệ với $\xi_0^{-5}$. (a) Hãy dùng bảng của @sec:ssm-blast để tìm năng lượng với $\gamma = 1.2$, 1,3, 1,4 và $5/3$. (b) Giá trị $\gamma$ nào cho đương lượng nổ 24,8 kt của Selby và các cộng sự? Hãy nội suy trong bảng. (c) Giả sử khối lượng riêng của không khí tại nơi thử chỉ bằng 90 % của $\qty{1.2}{kg/m^3}$. Năng lượng thay đổi thế nào?
 :::
 
 ::: exercise exr:ssm-small-blast {level=2 kind=data}

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/solutions.md
-source_hash: "bd6f4abe"
+source_hash: "3c6458ce"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -164,11 +164,11 @@ Thời gian để điểm giữa nhận một nửa bước nhảy là $(L/2)^{2
 
 (b) Trung bình của $\log_{10} R - \frac{2}{5}\log_{10} t$, với $t$ tính bằng giây, là $A = 1.3233$. Khi đó $E = 1.2 \times 10^{5A}/1.175\ \unit{J} = \qty{4.2e6}{J}$, vào khoảng 1,0 kg TNT.
 
-(c) $U = \frac{2}{5} R/t$ bằng 2120, 1400, 800 và 532 m/s. Khi đó $p_2 = \rho_0 U^{2}$ với $\gamma = 1.4$, tức là 45, 20, 6,4 và 2,8 lần $p_0$. Chỉ hai điểm đầu tiên có sóng xung kích mạnh. Các số đọc giả định tuân theo định luật tại cả bốn điểm, vì chúng được tạo ra từ định luật. Một mặt sóng thật sẽ rời khỏi định luật tại hai điểm cuối.
+(c) $U = \frac{2}{5} R/t$ bằng 2120, 1400, 800 và 532 m/s. Khi đó $p_2 = 2\rho_0 U^{2}/2.4$ với $\gamma = 1.4$, tức là 45, 20, 6,4 và 2,8 lần $p_0$. Chỉ hai điểm đầu tiên có sóng xung kích mạnh. Các số đọc giả định tuân theo định luật tại cả bốn điểm, vì chúng được tạo ra từ định luật. Một mặt sóng thật sẽ rời khỏi định luật tại hai điểm cuối.
 :::
 
 ::: answer exr:ssm-energy-shell
-(a) $E = \frac{2}{3}\pi \rho_0 R^{3} U^{2}$. (b) $\beta = 2/5$ và $K = 1.244\,(E/\rho_0)^{1/5}$. (c) Con số 1,244 lớn hơn 1,033 20 %.
+(a) $E = \frac{2}{3}\pi \rho_0 R^{3} U^{2}$. (b) $\beta = 2/5$ và $K = 1.244\,(E/\rho_0)^{1/5}$. (c) Con số 1,244 lớn hơn 1,033 khoảng 20 %.
 :::
 
 ::: hint exr:ssm-energy-shell
@@ -180,5 +180,5 @@ Thời gian để điểm giữa nhận một nửa bước nhảy là $(L/2)^{2
 
 (b) Với $R = K t^{\beta}$ và $U = \beta K t^{\beta - 1}$, $E = \frac{2}{3}\pi\rho_0 \beta^{2} K^{5} t^{5\beta - 2}$. $E$ không thay đổi theo thời gian, nên $\beta = 2/5$. Khi đó $E = \frac{8\pi}{75}\rho_0 K^{5}$, và $K = (75/(8\pi))^{1/5} (E/\rho_0)^{1/5} = 1.244\,(E/\rho_0)^{1/5}$.
 
-(c) Con số của mô hình, 1,244, lớn hơn $\xi_0 = 1.033$ 20 %. Mô hình có $\alpha = 8\pi/75 = 0.335$ thay cho 0,851. Trong dòng chảy thật, phần lớn năng lượng là nội năng của không khí nóng. Không khí trong lớp vỏ cũng chuyển động với tốc độ $0.83\,U$, không phải $U$. Vậy vụ nổ thật cần nhiều năng lượng hơn cho cùng một bán kính, và mặt sóng của nó chạy ra chậm hơn.
+(c) Con số của mô hình, 1,244, lớn hơn $\xi_0 = 1.033$ khoảng 20 %. Mô hình có $\alpha = 8\pi/75 = 0.335$ thay cho 0,851. Trong dòng chảy thật, phần lớn năng lượng là nội năng của không khí nóng. Không khí trong lớp vỏ cũng chuyển động với tốc độ $0.83\,U$, không phải $U$. Vậy vụ nổ thật cần nhiều năng lượng hơn cho cùng một bán kính, và mặt sóng của nó chạy ra chậm hơn.
 :::
