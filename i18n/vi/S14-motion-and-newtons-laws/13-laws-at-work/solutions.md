@@ -246,11 +246,11 @@ Mặt bàn nhẵn, và phản lực pháp tuyến cân bằng với trọng lư�
 :::
 
 ::: answer exr:nla-lab-readings
-(a) 0,04, 0,16, 0,36, 0,64, 1,00, 1,44 và \qty{1.96}{s^2}. (b) \qty{0.341}{m/s^2} và \qty{0.682}{m/s^2}. (c) \qty{0.785}{m/s^2}. (d) $\qty{0.205}{N} \pm \qty{0.060}{N}$. (e) Có. Độ bất định của $a$ lớn nhất.
+(a) 0,04; 0,16; 0,36; 0,64; 1,00; 1,44 và \qty{1.96}{s^2}. (b) \qty{0.341}{m/s^2} và \qty{0.682}{m/s^2}. (c) \qty{0.785}{m/s^2}. (d) $\qty{0.205}{N} \pm \qty{0.060}{N}$. (e) Có. Độ bất định của $a$ lớn nhất.
 :::
 
 ::: solution exr:nla-lab-readings
-(a) Bình phương các thời gian là 0,04, 0,16, 0,36, 0,64, 1,00, 1,44 và \qty{1.96}{s^2}. Chai bắt đầu từ trạng thái đứng yên với gia tốc không đổi. Vậy $y = \tfrac{1}{2} a t^2$, và $y$ tỉ lệ với $t^2$. Các điểm nằm gần một đường thẳng qua gốc tọa độ, có độ dốc $a/2$.
+(a) Bình phương các thời gian là 0,04; 0,16; 0,36; 0,64; 1,00; 1,44 và \qty{1.96}{s^2}. Chai bắt đầu từ trạng thái đứng yên với gia tốc không đổi. Vậy $y = \tfrac{1}{2} a t^2$, và $y$ tỉ lệ với $t^2$. Các điểm nằm gần một đường thẳng qua gốc tọa độ, có độ dốc $a/2$.
 
 (b) Đường thẳng khớp nhất với bảy điểm có độ dốc \qty{0.341}{m/s^2}. Tung độ gốc của nó nhỏ hơn \qty{1}{mm}, gần bằng không. Vậy $a = 2 \times \qty{0.341}{m/s^2} = \qty{0.682}{m/s^2}$.
 

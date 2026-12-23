@@ -1,7 +1,7 @@
 ---
 title: Trạng thái dừng và thế
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/03-pde-laplace.md
-source_hash: "a7588032"
+source_hash: "a31d2171"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ Dòng nhiệt và sóng còn lại gì khi không còn gì thay đổi? Bức t�
 
 ## Khi không còn gì thay đổi
 
-Khi phân bố thôi thay đổi, phương trình còn lại gì? Trong không gian, phương trình khuếch tán có dạng $\partial u/\partial t = D\,\nabla^2 u$, như ở @sec:pde-diffusion. Ở trạng thái dừng $\partial u/\partial t = 0$, mà $D$ khác không, nên
+Cho phân bố thôi thay đổi. Trong không gian, phương trình khuếch tán có dạng $\partial u/\partial t = D\,\nabla^2 u$, như ở @sec:pde-diffusion. Ở trạng thái dừng $\partial u/\partial t = 0$, mà $D$ khác không, nên
 $$ \nabla^2 u = \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2} = 0 , $$ {#eq:pde-laplace}
 đó là phương trình Laplace. Phương trình sóng $\partial^2 u/\partial t^2 = c^2\,\nabla^2 u$ ở @sec:pde-wave cho cùng phương trình ấy với màng đứng yên. E1, Chương 4 đã gặp nó cho thế điện trong vùng không có điện tích. Hàm tuân theo nó là hàm điều hòa, như ở Chương 1.
 
-@eq:pde-laplace nói gì? Tốc độ thay đổi của $u$ theo tổng ba độ cong, nên ở trạng thái dừng chúng triệt tiêu nhau. Nơi phân bố cong xuống theo $x$ thì nó cong lên theo $y$ hoặc $z$. Trong một chiều chỉ còn một độ cong, nên $\mathrm{d}^2 u/\mathrm{d}x^2 = 0$ và phân bố là đường thẳng. Khi đó mật độ dòng nhiệt $q = -k\,\mathrm{d}T/\mathrm{d}x$ như nhau ở mọi độ sâu, và nhiệt đi vào ở mặt này ra ở mặt kia.
+@eq:pde-laplace là một phát biểu về độ cong. Tốc độ thay đổi của $u$ theo tổng ba độ cong, nên ở trạng thái dừng chúng triệt tiêu nhau. Nơi phân bố cong xuống theo $x$ thì nó cong lên theo $y$ hoặc $z$. Trong một chiều chỉ còn một độ cong, nên $\mathrm{d}^2 u/\mathrm{d}x^2 = 0$ và phân bố là đường thẳng. Khi đó mật độ dòng nhiệt $q = -k\,\mathrm{d}T/\mathrm{d}x$ như nhau ở mọi độ sâu, và nhiệt đi vào ở mặt này ra ở mặt kia.
 
 ::: example ex:pde-wall (Nhiệt qua tường gạch)
 Bức tường gạch dày \qty{0.20}{m}, với $k = \qty{0.72}{W/(m.K)}$. Sau một ngày thời tiết ổn định, mặt trong ở \qty{20}{°C} và mặt ngoài ở \qty{5}{°C}. Tìm nhiệt độ ở giữa tường, và nhiệt mất qua \qty{10}{m^2} tường.
@@ -36,7 +36,7 @@ Nhiệt độ dừng trong bức tường gạch của @ex:pde-wall (màu nhấn
 
 ## Nguồn: phương trình Poisson
 
-Điều gì thay đổi khi nhiệt được sinh ra bên trong vật? Dây dẫn có dòng điện, bê tông đang đông kết và đá chứa nguyên tử phóng xạ đều tỏa nhiệt. Gọi $p$ là nhiệt tỏa ra trong mỗi mét khối trong mỗi giây, tính bằng \unit{W/m^3}. Phép đếm năng lượng ở @sec:pde-diffusion có thêm $p$ ở vế phải, $\rho c_p\,\partial T/\partial t = k\,\nabla^2 T + p$. Ở trạng thái dừng $k\,\nabla^2 T = -p$. Thế điện ở E1, Chương 4 tuân theo $\nabla^2 V = -\rho/\varepsilon_0$ trong vùng có mật độ điện tích $\rho$. Cả hai có dạng
+Nhiệt sinh ra bên trong vật thêm vào một số hạng. Dây dẫn có dòng điện, bê tông đang đông kết và đá chứa nguyên tử phóng xạ đều tỏa nhiệt. Gọi $p$ là nhiệt tỏa ra trong mỗi mét khối trong mỗi giây, tính bằng \unit{W/m^3}. Phép đếm năng lượng ở @sec:pde-diffusion có thêm $p$ ở vế phải, $\rho c_p\,\partial T/\partial t = k\,\nabla^2 T + p$. Ở trạng thái dừng $k\,\nabla^2 T = -p$. Thế điện ở E1, Chương 4 tuân theo $\nabla^2 V = -\rho/\varepsilon_0$ trong vùng có mật độ điện tích $\rho$. Cả hai có dạng
 $$ \nabla^2 u = -f , $$ {#eq:pde-poisson}
 đó là phương trình Poisson, với nguồn $f = p/k$ hoặc $f = \rho/\varepsilon_0$. Nơi $f = 0$, ta lại có phương trình Laplace.
 
@@ -44,7 +44,7 @@ Nguồn làm phân bố cong đi. Trong một chiều $u'' = -f$, nên nguồn d
 
 ## Nhiệt trong một tấm
 
-Có thể tìm trạng thái dừng trong hai chiều mà không cần phương pháp của các chương sau không? Phần lớn thì không, nhưng có một trạng thái viết ra được ngay. Một tấm mỏng rộng chiếm nửa mặt phẳng $y \ge 0$, hai mặt của tấm được cách nhiệt, nên nhiệt chỉ chảy trong mặt phẳng. Biên $y = 0$ được giữ ở \qty{20}{°C}, trừ dải đốt nóng $|x| < a$ ở \qty{60}{°C}, với $a = \qty{1}{cm}$. Nhìn từ điểm $(x, y)$ của tấm, dải đốt chiếm góc $\varphi$ giữa hai đường nối tới hai đầu dải. Nhiệt độ dừng là
+Phần lớn trạng thái dừng trong hai chiều cần phương pháp của các chương sau, nhưng có một trạng thái viết ra được ngay. Một tấm mỏng rộng chiếm nửa mặt phẳng $y \ge 0$, hai mặt của tấm được cách nhiệt, nên nhiệt chỉ chảy trong mặt phẳng. Biên $y = 0$ được giữ ở \qty{20}{°C}, trừ dải đốt $|x| < a$ ở \qty{60}{°C}, với $a = \qty{1}{cm}$. Nhìn từ điểm $(x, y)$ của tấm, dải đốt chiếm góc $\varphi$ giữa hai đường nối tới hai đầu dải. Nhiệt độ dừng là
 $$ T = \qty{20}{°C} + \qty{40}{K}\,\frac{\varphi}{\pi} . $$ {#eq:pde-plate}
 
 Trước hết kiểm tra biên. Điểm nằm trên dải đốt nhìn thấy hai đầu dải theo hai hướng ngược nhau, nên $\varphi = \pi$ và $T = \qty{60}{°C}$. Điểm trên biên nằm ngoài dải đốt nhìn thấy cả hai đầu theo cùng một hướng, nên $\varphi = 0$ và $T = \qty{20}{°C}$. Giờ kiểm tra phương trình. Với $z = x + iy$, góc là $\varphi = \arg(z - a) - \arg(z + a)$, phần ảo của $\ln\bigl((z - a)/(z + a)\bigr)$. Hàm này giải tích trong tấm, và Chương 1 đã chỉ ra rằng phần ảo của nó điều hòa. Vậy @eq:pde-plate tuân theo @eq:pde-laplace và khớp với biên, và @sec:pde-conditions chứng tỏ không có nhiệt độ nào khác làm được vậy.
@@ -57,7 +57,7 @@ Nhiệt độ dừng của tấm có dải đốt nửa rộng $a = \qty{1}{cm}$
 
 ## Quy tắc giá trị trung bình
 
-Hàm điều hòa xử sự thế nào khi lấy trung bình? Chọn một điểm của tấm và vẽ đường tròn bán kính $r$ quanh nó. Nếu $u$ điều hòa trên cả hình tròn, trung bình của $u$ trên đường tròn bằng giá trị tại tâm:
+Hàm điều hòa tuân theo một quy tắc trung bình. Chọn một điểm của tấm và vẽ đường tròn bán kính $r$ quanh nó. Nếu $u$ điều hòa trên cả hình tròn, trung bình của $u$ trên đường tròn bằng giá trị tại tâm:
 $$ u(x_0, y_0) = \frac{1}{2\pi}\int_0^{2\pi} u(x_0 + r\cos\theta,\ y_0 + r\sin\theta)\,\mathrm{d}\theta . $$ {#eq:pde-mean-value}
 Trong @fig:pde-mean-value, tâm ở $(\qty{1.5}{cm}, \qty{1.5}{cm})$, nơi $T = \qty{29.02}{°C}$. Trên đường tròn bán kính \qty{1}{cm} quanh tâm, $T$ chạy từ \qty{24.31}{°C} tới \qty{38.00}{°C}, và trung bình là \qty{29.02}{°C}.
 
@@ -65,7 +65,7 @@ Trong @fig:pde-mean-value, tâm ở $(\qty{1.5}{cm}, \qty{1.5}{cm})$, nơi $T = 
 Quy tắc giá trị trung bình trong tấm của @fig:pde-plate. (a) Đường tròn bán kính $r = \qty{1}{cm}$ (màu nhấn) quanh điểm $(\qty{1.5}{cm}, \qty{1.5}{cm})$, nơi $T = \qty{29.02}{°C}$. (b) Nhiệt độ trên đường tròn theo góc $\theta$ tính từ hướng $x$ (màu nhấn). Nó đạt đỉnh \qty{38.00}{°C} ở phía hướng về dải đốt và giảm xuống \qty{24.31}{°C}, còn trung bình (nét đứt) là \qty{29.02}{°C}, đúng giá trị tại tâm.
 :::
 
-Vì sao quy tắc đúng? Gọi $M(r)$ là trung bình trên đường tròn bán kính $r$. Lấy đạo hàm dưới dấu tích phân:
+Quy tắc suy ra từ một phép tính ngắn. Gọi $M(r)$ là trung bình trên đường tròn bán kính $r$. Lấy đạo hàm dưới dấu tích phân:
 $$ M'(r) = \frac{1}{2\pi}\int_0^{2\pi} \frac{\partial u}{\partial r}\,\mathrm{d}\theta = \frac{1}{2\pi r}\oint \nabla u \cdot \mathbf{n}\,\mathrm{d}s = \frac{1}{2\pi r}\iint \nabla^2 u\,\mathrm{d}A = 0 . $$
 Bước ở giữa viết $\mathrm{d}s = r\,\mathrm{d}\theta$, còn bước kế tiếp là định lí divergence ở F3, Chương 8. Vậy $M$ không phụ thuộc $r$. Khi $r \to 0$, đường tròn co về tâm, và $M$ tiến tới $u(x_0, y_0)$. Trong không gian, các bước tương tự cho trung bình trên mặt cầu.
 

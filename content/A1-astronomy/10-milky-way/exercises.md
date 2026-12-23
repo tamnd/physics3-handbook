@@ -1,0 +1,65 @@
+---
+title: Problems
+---
+
+Give each answer with the number of significant figures of the data. Take $R_0 = \qty{8.2}{kpc}$ and $v_0 = \qty{230}{km/s}$ for the Sun, $R_V = 3.1$, $M_V = +0.6$ for the RR Lyrae stars, $\qty{1}{pc} = \qty{3.086e16}{m} = \qty{206265}{au}$, $\qty{1}{au} = \const{au}$, $M_\odot = \qty{1.988e30}{kg}$ and $\qty{1}{yr} = \qty{3.156e7}{s}$, unless the problem gives other values. At a distance of $d$ parsecs, an angle of 1 arcsecond spans $d$ astronomical units.
+
+## The band of light
+
+::: exercise exr:mwy-gauge-depth (How far Herschel looked) {level=1 kind=computation}
+The field of Herschel's reflector was a circle 15 arcminutes across. Take a model in which the stars that he could see fill space evenly, at $n = 0.1$ stars in each cubic parsec. (a) Find the solid angle of the field in steradians. (b) By @eq:mwy-star-count, how far does the layer reach in a field of 1 star, of 8 stars and of 588 stars? (c) Through the dust of the plane, we see about $\qty{1}{kpc}$ in visible light. Compare this with your answer for the richest field.
+:::
+
+::: exercise exr:mwy-kapteyn-scale (The scales of Kapteyn's disk) {level=2 kind=computation}
+In the model of Kapteyn, the density of stars falls to a hundredth of the density near the Sun at $\qty{8.5}{kpc}$ along the plane and at $\qty{1.7}{kpc}$ toward the poles [@kapteyn1922]. (a) Suppose that the density falls as $e^{-r/h}$ in each direction. Find the length $h$ along the plane and toward the poles. (b) Compare them with the disk of today, whose stars thin out by a factor of $e$ every $\qty{2.6}{kpc}$ along the plane and mostly lie within $\qty{300}{pc}$ of it. (c) Toward the poles the dust takes little light. Which of Kapteyn's two lengths do you expect to be closer to the truth, and why?
+:::
+
+## Dust
+
+::: exercise exr:mwy-b68 (A cloud that hides the stars) {level=2 kind=estimation}
+The dark cloud Barnard 68 has a radius of about $\qty{12500}{au}$. It lies $\qty{125}{pc}$ away and holds about 2 solar masses [@eso2001b68]. (a) How large does it look on the sky, in arcseconds and arcminutes? Compare this with @fig:mwy-barnard68. (b) Treat it as a uniform sphere. Find its mean density in $\mathrm{kg/m^3}$. (c) Most of the mass is molecular hydrogen, with $\qty{3.35e-27}{kg}$ per molecule. How many molecules does each cubic metre hold? Compare this with the air at the ground, about $\qty{2.5e25}{m^{-3}}$. (d) Air far denser than this lets starlight through. What in the cloud hides the stars, and why does its size matter?
+:::
+
+::: exercise exr:mwy-extinction-inverse (Taking the dust away) {level=2 kind=computation}
+A star in the plane of the galaxy seems to lie at $d' = \qty{4.0}{kpc}$, when its distance is found from @eq:mwy-modulus-extinction with the dust term left out. The dust takes $1.0\ \mathrm{mag/kpc}$ along this line of sight. (a) Show that the true distance $d$ in kiloparsecs obeys $d \times 10^{d/5} = 4.0$. (b) Find $d$ by trying values. (c) How many magnitudes does the dust take?
+:::
+
+::: exercise exr:mwy-reddening (A reddened B star) {level=2 kind=computation}
+The spectrum of a star in the plane shows a type with $M_V = -4.0$ and $(B-V)_0 = -0.30$. We see $V = 12.0$ and $B - V = +0.70$. (a) Find $E(B-V)$ and $A_V$ by @eq:mwy-colour-excess and @eq:mwy-rv. (b) Find the distance with the dust, and the distance that you would find without it. (c) In the $K$ band the dust takes about a ninth of $A_V$. By what factor would the $K$ band distance be wrong if you left out the dust there?
+:::
+
+::: exercise exr:mwy-trumpler-sizes (Trumpler's test) {level=2 kind=data}
+@fig:mwy-exr-trumpler shows 40 model clusters, all about $\qty{4}{pc}$ across. For each, the distance $d'$ comes from the distance modulus with the dust left out, and the diameter $D' = \theta d'$ from that distance and the angle $\theta$. (a) Read $D'$ near $d' = \qty{4}{kpc}$. (b) The angle does not change with the dust. Show that $d'/d = D'/D$, and find the true distance $d$ of a cluster with $d' = \qty{4}{kpc}$. (c) Find $A_V$ for that cluster, and the extinction in magnitudes per kiloparsec. (d) Trumpler saw the same rise in his clusters. Why can it not be a true property of the clusters?
+:::
+
+::: figure fig:mwy-exr-trumpler {fig=a1-10-exr-trumpler width=0.8}
+Trumpler's test with 40 model clusters, each about $\qty{4}{pc}$ across, behind a uniform layer of dust. The diameter $D'$ comes from the angle and the distance $d'$ found with the dust left out (@exr:mwy-trumpler-sizes).
+:::
+
+## Where is the centre?
+
+::: exercise exr:mwy-rr-lyrae (A cluster behind the dust) {level=2 kind=computation}
+A globular cluster lies in the direction of the centre of the galaxy, $5°$ from the plane. Its RR Lyrae stars have a mean magnitude $V = 17.1$, and its colour excess is $E(B-V) = 0.50$. (a) Find $A_V$ and the distance of the cluster. (b) Find the distance that Shapley would have found without a dust term. (c) Is the cluster nearer to the Sun or to the centre?
+:::
+
+## The galaxy turns
+
+::: exercise exr:mwy-hi-edges (Three points of the rotation curve) {level=2 kind=data}
+@fig:mwy-exr-hi shows model spectra of the 21 cm line toward three galactic longitudes in the first quadrant. (a) Read the highest velocity $v_\mathrm{t}$ of each spectrum, where the line drops to half of its last peak. (b) Find the radius of each tangent point. (c) Find $v_\mathrm{c}$ at each radius by @eq:mwy-tangent. Does the curve rise, fall or stay flat between them?
+:::
+
+::: figure fig:mwy-exr-hi {fig=a1-10-exr-hi width=0.8}
+Model spectra of the 21 cm line toward $l = \qty{20}{°}$, $\qty{45}{°}$ and $\qty{60}{°}$, from gas that fills the disk evenly and turns on a model rotation curve. The intensity is in arbitrary units (@exr:mwy-hi-edges).
+:::
+
+::: exercise exr:mwy-sgr-motion (The drift of Sgr A*) {level=2 kind=data}
+@fig:mwy-exr-sgr-motion shows simulated positions of Sgr A* against far quasars over 18 years, along the plane of the galaxy ($\Delta l$) and across it ($\Delta b$). (a) Find the slope of each set of points in milliarcseconds a year. (b) At $\qty{8.15}{kpc}$, turn each slope into a speed by @eq:dst-tangential. (c) The Sun moves out of the plane at about $\qty{7.3}{km/s}$ [@schoenrich2010]. What does your answer to (b) say about the motion of Sgr A* itself across the plane?
+:::
+
+::: figure fig:mwy-exr-sgr-motion {fig=a1-10-exr-sgr-motion width=0.8}
+Simulated positions of Sgr A* against far quasars, made with the drift that Reid and Brunthaler measured [@reid2020], with errors of the size of real measures. Top: along the plane. Bottom: across it, on a scale 20 times finer (@exr:mwy-sgr-motion).
+:::
+
+::: exercise exr:mwy-solid-wheel (A galaxy that turns like a wheel) {level=3 kind=derivation}
+Suppose that the disk turned like a solid wheel, with $v_\mathrm{c}(R) = \Omega R$ for one angular speed $\Omega$. (a) Show from @eq:mwy-radial-velocity that the gas has $v_\mathrm{r} = 0$ along every line of sight. (b) Explain this without the formula: how do the distances between the clouds change in a wheel? (c) What would the 21 cm spectrum look like toward any longitude? What would @eq:mwy-tangent give, and what could the line no longer tell us?
+:::

@@ -1,0 +1,12 @@
+key: cantatgaudin2020
+type: article
+authors: [T. Cantat-Gaudin, F. Anders, A. Castro-Ginard, C. Jordi, M. Romero-Gómez, C. Soubiran, others]
+title: "Painting a portrait of the Galactic disc with its stellar clusters"
+journal: Astronomy and Astrophysics
+volume: 640
+year: 2020
+pages: "A1"
+doi: 10.1051/0004-6361/202038192
+url: https://arxiv.org/abs/2004.07274
+open: true
+note: "The ages, extinctions and distance moduli of 1867 of 2017 open clusters with Gaia DR2 members, from a neural network, with their places, sizes and mean parallaxes (VizieR J/A+A/640/A1). A1 Chapter 10 takes from it the data set open-clusters: for the 990 clusters nearer than 3 kpc with |b| < 5 deg the median extinction is 0.68 mag of A_V per kpc."

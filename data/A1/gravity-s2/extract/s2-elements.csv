@@ -1,0 +1,40 @@
+fit,quantity,value,error,unit
+gillessen2017,a,0.1255,0.0009,arcsec
+gillessen2017,e,0.8839,0.0019,
+gillessen2017,i,134.18,0.40,deg
+gillessen2017,Omega,226.94,0.60,deg
+gillessen2017,omega,65.51,0.57,deg
+gillessen2017,tperi,2002.33,0.01,yr
+gillessen2017,P,16.00,0.02,yr
+gillessen2017,M,4.28,0.10,1e6 Msun
+gillessen2017,R0,8320,70,pc
+gravity2018-kepler,f,0.901,0.090,
+gravity2018-precession,f,0.945,0.090,
+gravity2018-kepler,M,4.106,0.034,1e6 Msun
+gravity2018-precession,M,4.100,0.034,1e6 Msun
+gravity2018-kepler,R0,8127,31,pc
+gravity2018-precession,R0,8122,31,pc
+gravity2018-kepler,a,125.38,0.18,mas
+gravity2018-precession,a,125.40,0.18,mas
+gravity2018-kepler,e,0.88473,0.00018,
+gravity2018-precession,e,0.88466,0.00018,
+gravity2018-kepler,i,133.817,0.093,deg
+gravity2018-precession,i,133.818,0.093,deg
+gravity2018-kepler,omega,66.12,0.12,deg
+gravity2018-precession,omega,66.13,0.12,deg
+gravity2018-kepler,Omega,227.82,0.19,deg
+gravity2018-precession,Omega,227.85,0.19,deg
+gravity2018-kepler,P,16.0526,,yr
+gravity2018-precession,P,16.0518,,yr
+gravity2018-kepler,tperi,2018.37965,0.00015,yr
+gravity2018-precession,tperi,2018.37974,0.00015,yr
+gravity2020,f_SP,1.10,0.21,
+gravity2020,M,4.261,0.012,1e6 Msun
+gravity2020,R0,8246.7,9.3,pc
+gravity2020,a,125.058,0.044,mas
+gravity2020,e,0.884649,0.000079,
+gravity2020,i,134.567,0.033,deg
+gravity2020,omega,66.263,0.030,deg
+gravity2020,Omega,228.171,0.031,deg
+gravity2020,P,16.0455,0.0013,yr
+gravity2020,tperi,2018.37900,0.00017,yr

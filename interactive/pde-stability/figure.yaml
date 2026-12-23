@@ -1,0 +1,52 @@
+# F4, chapter 6, fig:pde-stability. The explicit method for the diffusion equation, run live on a spike 40 K high at
+# the middle of 41 grid points, with the ends at 0, for 50 steps. The reader sets r = D dt/h^2. The zigzag mode of the
+# grid is multiplied by g = 1 - 4r at each step: for r <= 1/2 the run stays smooth and follows the Gaussian of the
+# true equation; above 1/2 the zigzag grows as |g|^50 and swamps the answer. At the start, r = 0.45, the figure is
+# panels (a) and (c) of the still picture figs/F4/f4-06-stability.py.
+inputs:
+  - key: r
+    label:
+      en: "Step ratio, <var>r</var> = <var>D</var>Δ<var>t</var>/<var>h</var><sup>2</sup>"
+      vi: "Tỉ số bước, <var>r</var> = <var>D</var>Δ<var>t</var>/<var>h</var><sup>2</sup>"
+    min: 0.05
+    max: 0.6
+    step: 0.01
+    start: 0.45
+readout:
+  - key: g
+    label:
+      en: "zigzag factor, <var>g</var> = 1 − 4<var>r</var>"
+      vi: "hệ số răng cưa, <var>g</var> = 1 − 4<var>r</var>"
+    unit: ""
+    digits: 2
+  - key: umax
+    label:
+      en: "largest |<var>u</var>| after 50 steps"
+      vi: "|<var>u</var>| lớn nhất sau 50 bước"
+    unit: "K"
+    digits: 2
+say:
+  stable:
+    en: "Simulated, 50 steps. The zigzag shrinks by |g| at each step, so the grid values stay smooth and the largest is {umax} K, close to the Gaussian of the true equation."
+    vi: "Mô phỏng, 50 bước. Sau mỗi bước răng cưa co lại theo |g|, nên các giá trị trên lưới vẫn trơn và giá trị lớn nhất là {umax} K, gần đường Gauss của phương trình thật."
+  edge:
+    en: "Simulated, 50 steps. At r = 1/2 the factor is g = −1: the zigzag neither grows nor shrinks, and the values alternate along the grid. This is the edge of stability."
+    vi: "Mô phỏng, 50 bước. Tại r = 1/2 hệ số là g = −1: răng cưa không lớn lên cũng không co lại, và các giá trị xen kẽ dọc theo lưới. Đây là ngưỡng ổn định."
+  unstable:
+    en: "Simulated, 50 steps. Now |g| is above 1, so the zigzag grows at each step, and after 50 steps the largest value is {umax} K. The spike started at only 40 K: the run has blown up."
+    vi: "Mô phỏng, 50 bước. Giờ |g| lớn hơn 1, nên răng cưa lớn lên sau mỗi bước, và sau 50 bước giá trị lớn nhất là {umax} K. Đỉnh nhọn ban đầu chỉ cao 40 K: lần chạy đã bùng nổ."
+# r = 0.45: the grid peak 2.36765 K (the Gaussian 2.3788 K). r = 0.05: 7.2792 K. r = 0.5: 4.4910 K, every second point
+# 0. r = 0.51: |g|^50 = 1.04^50 = 7.1067, 18.338 K. r = 0.55: 21350.7 K. r = 0.6: 4.9132e7 K.
+checks:
+  - in: {r: 0.45}
+    out: {g: -0.8, umax: 2.367650312192, say: stable}
+  - in: {r: 0.05}
+    out: {g: 0.8, umax: 7.279246870281986, say: stable}
+  - in: {r: 0.5}
+    out: {g: -1, umax: 4.491006755821729, say: edge}
+  - in: {r: 0.51}
+    out: {g: -1.04, umax: 18.3378277422405, say: unstable}
+  - in: {r: 0.55}
+    out: {g: -1.2000000000000002, umax: 21350.676623022096, say: unstable}
+  - in: {r: 0.6}
+    out: {g: -1.4, umax: 49132441.403296515, say: unstable}

@@ -1,0 +1,73 @@
+# Chapter 11, fig:mcp-tower-angles. Simulated heights of a tower, not measured ones (sec:mcp-nonlinear):
+# h = d tan(theta) with d normal about 10.00 m with u = 0.02 m and theta normal about the angle of the slider, from 30
+# to 85 degrees, with u = 1.0 degree. The 10^5 trials come from the generator of Python seeded with 1101, the same for
+# every angle. The check values come from tower(theta, 10^5) and tower_law(theta) of figs/F2/_f2_11.py; the still
+# picture figs/F2/f2-11-tower-angles.py shows 30, 60 and 80 degrees with 10^6 trials.
+inputs:
+  - key: th
+    label:
+      en: "Angle of sight, <var>θ</var>, in degrees"
+      vi: "Góc ngắm, <var>θ</var>, tính bằng độ"
+    min: 30
+    max: 85
+    step: 1
+    start: 60
+readout:
+  - key: h
+    label:
+      en: "law, the height at the estimates"
+      vi: "luật, chiều cao tại các ước lượng"
+    unit: "m"
+    digits: 2
+  - key: u
+    label:
+      en: "law, standard uncertainty"
+      vi: "luật, độ bất định chuẩn"
+    unit: "m"
+    digits: 2
+  - key: mean
+    label:
+      en: "simulation, the mean of the trials"
+      vi: "mô phỏng, trung bình của các lần thử"
+    unit: "m"
+    digits: 2
+  - key: sd
+    label:
+      en: "simulation, the standard deviation of the trials"
+      vi: "mô phỏng, độ lệch chuẩn của các lần thử"
+    unit: "m"
+    digits: 2
+  - key: lo
+    label:
+      en: "simulation, lower end of the 95 % interval"
+      vi: "mô phỏng, đầu dưới của khoảng 95 %"
+    unit: "m"
+    digits: 2
+  - key: hi
+    label:
+      en: "simulation, upper end of the 95 % interval"
+      vi: "mô phỏng, đầu trên của khoảng 95 %"
+    unit: "m"
+    digits: 2
+say:
+  agree:
+    en: "Simulated heights. The histogram and the bell of the law nearly coincide, and so do the two intervals."
+    vi: "Các chiều cao mô phỏng. Biểu đồ tần suất và hình chuông của luật gần như trùng nhau, hai khoảng cũng vậy."
+  lean:
+    en: "Simulated heights. The histogram leans to the right of the bell, and the simulated interval sits a little higher."
+    vi: "Các chiều cao mô phỏng. Biểu đồ tần suất lệch về bên phải hình chuông, và khoảng mô phỏng nằm cao hơn một chút."
+  apart:
+    en: "Simulated heights. The histogram peaks left of the bell and has a long right tail; the simulated interval is longer and higher."
+    vi: "Các chiều cao mô phỏng. Biểu đồ tần suất có đỉnh bên trái hình chuông và một đuôi dài bên phải; khoảng mô phỏng dài hơn và cao hơn."
+checks:
+  # the start
+  - in: {}
+    out: {h: 17.320508075688767, u: 0.6989906091348677, llo: 15.950511645446356, lhi: 18.69050450593118, mean: 17.343335670277373, sd: 0.701191212275896, lo: 16.03040876817018, hi: 18.77589328748691, say: lean}
+  - in: {th: 30}
+    out: {h: 5.773502691896257, u: 0.23299686971162262, mean: 5.776408870659105, sd: 0.23293671875055522, lo: 5.327028744677925, hi: 6.239082141755929, say: agree}
+  - in: {th: 70}
+    out: {h: 27.474774194546217, u: 1.4930293052000867, mean: 27.550421328258263, sd: 1.5063660641837464, lo: 24.80845740591429, hi: 30.69754677861114, say: lean}
+  - in: {th: 80}
+    out: {h: 56.71281819617707, u: 5.789223007953864, llo: 45.36614951261578, lhi: 68.05948687973836, mean: 57.317767508189434, sd: 6.032539456693114, lo: 47.244427624861, hi: 70.75853972845337, say: apart}
+  - in: {th: 85}
+    out: {h: 114.30052302761348, u: 22.97771534673976, mean: 119.65242707049534, sd: 28.317350030962064, lo: 82.01447825909504, hi: 188.09284039931813, say: apart}

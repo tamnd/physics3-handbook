@@ -1,0 +1,61 @@
+# T1, chapter 9, fig:frg-winter-day. A model of a winter day for a heat pump (sec:frg-real): the heat that the house
+# needs and the electrical power through the day. The sliders set the mean outside temperature and the temperature
+# of the water that flows to the floors or radiators. At the start values, -2 °C and 35 °C, the day needs 138 kW.h
+# of heat for 47.3 kW.h, a coefficient of 2.9, as in the text and the still picture figs/T1/t1-09-winter-day.py.
+inputs:
+  - key: mean
+    label:
+      en: "Mean outside temperature (°C)"
+      vi: "Nhiệt độ ngoài trời trung bình (°C)"
+    min: -15
+    max: 10
+    step: 1
+    start: -2
+  - key: flow
+    label:
+      en: "Water to the house (°C)"
+      vi: "Nước cấp vào nhà (°C)"
+    min: 30
+    max: 60
+    step: 5
+    start: 35
+readout:
+  - key: heat
+    label:
+      en: "Heat of the day"
+      vi: "Nhiệt trong ngày"
+    unit: "kW.h"
+    digits: 0
+  - key: elec
+    label:
+      en: "Electrical energy of the day"
+      vi: "Điện năng trong ngày"
+    unit: "kW.h"
+    digits: 1
+  - key: k
+    label:
+      en: "Mean coefficient of performance"
+      vi: "Hệ số hiệu năng trung bình"
+    unit: ""
+    digits: 1
+  - key: saved
+    label:
+      en: "Saved against an electric heater"
+      vi: "Tiết kiệm so với lò sưởi điện"
+    unit: "kW.h"
+    digits: 0
+say:
+  day:
+    en: "The heat pump takes {elec} kW.h from the mains to give the house {heat} kW.h. An electric heater would take all {heat} kW.h."
+    vi: "Bơm nhiệt lấy {elec} kW.h từ lưới điện để cấp cho ngôi nhà {heat} kW.h. Lò sưởi điện sẽ lấy đủ {heat} kW.h."
+checks:
+  # the values of the model in full, which the text rounds (phb compares them to 1e-9)
+  # the text of sec:frg-real and fig:frg-winter-day
+  - in: {}
+    out: {heat: 138, elec: 47.34685188141992, k: 2.9146605215827344, saved: 90.65314811857994, say: day}
+  # radiators that need water at 55 °C
+  - in: {flow: 55}
+    out: {heat: 138, elec: 62.91460303166743, k: 2.193449427480913}
+  # a day at a mean of -10 °C with the floor heating
+  - in: {mean: -10}
+    out: {heat: 186, elec: 74.25621374208315, k: 2.504840883027521}

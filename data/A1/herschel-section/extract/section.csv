@@ -1,0 +1,25 @@
+quantity,value,unit
+grid_w,672,cells
+grid_h,192,cells
+block,10,scan pixels a cell
+crop_x0,2460,scan pixel
+crop_y0,1300,scan pixel
+ppi,600,scan pixels an inch (archive.org metadata)
+sirius_inch,0.0125,"inch of the plate for the distance of Sirius (Herschel, p. 254)"
+smooth_cells,7,the side of the square mean for the outline
+inside_level,28,smoothed ink at or above which a cell is inside
+sun_x_scan,6383,scan pixel
+sun_y_scan,2231,scan pixel
+sun_x_grid,392.30,grid units from the left edge
+sun_y_grid,93.10,grid units from the top edge
+left_col,4,first column of the outline
+right_col,667,last column
+sun_col_top,18,first row of the outline on the column of the Sun
+sun_col_bottom,167,last row of the outline on the column of the Sun
+sun_from_left,0.585,fraction of the length
+length_px,6640,scan pixels
+thickness_sun_px,1500,scan pixels
+length_inch,11.07,inch at 600 ppi
+thickness_sun_inch,2.50,inch at 600 ppi
+length_sirius,885,distances of Sirius at 600 ppi
+thickness_sun_sirius,200,distances of Sirius at 600 ppi

@@ -1,7 +1,7 @@
 ---
 title: "Bất đẳng thức Clausius"
 source: content/T1-thermal-physics/08-entropy/01-ent-clausius.md
-source_hash: "5c1516c5"
+source_hash: "db367a96"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Bây giờ hãy gắn dấu cho mỗi nhiệt lượng. Nhiệt lượng $Q_i$ m
 
 ## Chứng minh với nhiều nguồn nhiệt
 
-Năm 1854, Rudolf Clausius chứng minh quy tắc ấy cho mọi chu trình, với số nguồn nhiệt tuỳ ý [@clausius1854]. Phép chứng minh ngắn dưới đây theo Fermi [@fermi1937]. Ý chính là cho toàn bộ nhiệt lượng đến từ một chỗ duy nhất. Phát biểu Kelvin nói rằng không chu trình nào lấy nhiệt từ một nguồn duy nhất rồi biến hết thành công. Vậy ta cần biến một chu trình có nhiều nguồn thành một chu trình chỉ có một nguồn. @fig:ent-reservoirs vẽ cỗ máy làm việc đó.
+Năm 1854, Rudolf Clausius chứng minh quy tắc ấy cho mọi chu trình, với số nguồn nhiệt tuỳ ý [@clausius1854]. Phép chứng minh ngắn dưới đây theo Fermi [@fermi1937]. Ý chính là cho toàn bộ nhiệt lượng đến từ một chỗ duy nhất. Phát biểu Kelvin (@sec:sdl-statements) nói rằng không chu trình nào lấy nhiệt từ một nguồn duy nhất rồi biến hết thành công. Vậy ta cần biến một chu trình có nhiều nguồn thành một chu trình chỉ có một nguồn. @fig:ent-reservoirs vẽ cỗ máy làm việc đó.
 
 ::: figure fig:ent-reservoirs {fig=t1-08-reservoirs width=0.85}
 Cỗ máy của phép chứng minh. Hệ S đi hết một chu trình và nhận các nhiệt lượng $Q_1$, $Q_2$ và $Q_3$ từ những vật ở ba nhiệt độ. Mỗi vật được một động cơ Carnot nhỏ C cấp nhiệt từ một nguồn lớn ở $T_0$, bù lại đúng phần vật đã cho S. Sau một chu trình, chỉ có nguồn lớn và các công là thay đổi.

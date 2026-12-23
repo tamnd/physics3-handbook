@@ -90,3 +90,59 @@ Potassium-40 decays in two ways: by beta-minus decay to calcium-40 and by electr
 1. Find the Q value of each branch from the atomic masses.
 2. A positron decay creates a positron and leaves the daughter atom with one electron too many. Show that it can happen only if the difference of the atomic masses exceeds $2m_ec^2 = \qty{1022.0}{keV}$. Can potassium-40 emit positrons, and with what largest kinetic energy?
 :::
+
+## Dating and doses
+
+::: exercise exr:dcy-charcoal (Charcoal from a hearth) {level=1 kind=computation}
+The charcoal of an old hearth gives $\qty{0.085}{Bq}$ per gram of carbon, and living carbon gives $\qty{0.226}{Bq}$ per gram. Find its age with the half-life of 5700 years. Then find its conventional radiocarbon age, which uses the Libby half-life of 5568 years.
+:::
+
+::: exercise exr:dcy-young-lava (A young lava) {level=1 kind=computation}
+A lava holds $1.0 \times 10^{-5}$ atoms of argon-40 made by decay for each atom of potassium-40. Find its age with the decay constants of @sec:dcy-dating.
+:::
+
+::: exercise exr:dcy-kar-short (Short times on the potassium clock) {level=2 kind=derivation}
+Show that @eq:dcy-kar-age becomes $t \approx N_{\mathrm{Ar}}/(\lambda_{\mathrm{e}} N_{\mathrm{K}})$ when $\lambda t \ll 1$, and explain this short form in words. How large is its error for the basalt of @ex:dcy-imnaha?
+:::
+
+::: exercise exr:dcy-patterson-slope (Patterson's own line) {level=2 kind=computation}
+Patterson's own fit gave the slope 0.5927. Find the age that @eq:dcy-isochron gives for it with his decay constants. A table of trial values or a short program helps.
+:::
+
+::: exercise exr:dcy-background-energy (The energy of the background) {level=1 kind=computation}
+A person of $\qty{70}{kg}$ gets $\qty{2.4}{mSv}$ in a year. Suppose that all of it came from gamma rays spread evenly through the body. How much energy does the body absorb in the year?
+:::
+
+::: exercise exr:dcy-alpha-weight (An alpha dose) {level=1 kind=computation}
+The alpha particles of radon daughters leave an absorbed dose of $\qty{1}{mGy}$ in the tissue of the airways. Find the equivalent dose. What absorbed dose of gamma rays gives the same equivalent dose?
+:::
+
+::: exercise exr:dcy-c14-inventory (All the carbon-14 on Earth) {level=3 kind=estimation}
+Estimate the mass of all the carbon-14 on Earth from the production rate of @sec:dcy-dating.
+:::
+
+## The lab and the misconceptions
+
+::: exercise exr:dcy-lab-time (A one percent background) {level=1 kind=computation}
+The background of the lab gives $\qty{0.384}{s^{-1}}$. How long must you count to know this rate to 1 percent?
+:::
+
+::: exercise exr:dcy-lab-dead-time (A dead counter) {level=2 kind=derivation}
+After each counted pulse a tube is dead for the time $\tau_\mathrm{d}$, and pulses in that time are lost without making it longer. Show that a true rate $R$ gives the counted rate $R_\mathrm{c} = R/(1 + R\tau_\mathrm{d})$. A tube with $\tau_\mathrm{d} = \qty{0.2}{ms}$ near a strong source counts $\qty{500}{s^{-1}}$. Find the true rate.
+:::
+
+::: exercise exr:dcy-lab-lite-salt (A lite salt) {level=1 kind=computation}
+A "lite salt" holds 66 percent potassium chloride by mass. Find the activity of $\qty{200}{g}$ of it. With the efficiency of the sample record, what extra rate do you expect in the same dish?
+:::
+
+::: exercise exr:dcy-lab-1910-ratio (The ratio of 1910) {level=2 kind=computation}
+The row `sum` of the data set `rutherford1910-counts` gives the number of intervals with each count $k$ in 1910 (@sec:dcy-poisson). Find the mean, the variance and their ratio for the 2608 intervals, and compare the ratio with its spread $\sqrt{2/(m - 1)}$.
+:::
+
+::: exercise exr:dcy-old-radon (An old radon nucleus) {level=1 kind=computation}
+The half-life of radon-222 is $\qty{3.8215}{d}$. Find the probability that a radon nucleus decays within the next day. Find it again for a nucleus that has already lived 10 days.
+:::
+
+::: exercise exr:dcy-two-grams (Radium against uranium) {level=1 kind=computation}
+Find the activity of one gram of uranium-238, with the half-life $\qty{4.468e9}{yr}$ and the molar mass $\qty{238.051}{g/mol}$. How many times smaller is it than that of one gram of radium-226?
+:::

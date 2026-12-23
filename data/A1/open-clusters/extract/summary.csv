@@ -1,0 +1,6 @@
+quantity,value,meaning
+rows_table1,2017,rows of J/A+A/640/A1/table1
+rows_complete,1867,"rows with l, b, r50, plx, AgeNN, AVNN, DMNN and DistPc"
+n_near_plane,990,complete rows with dist_pc < 3000 and |b| < 5 deg
+median_av_per_kpc,0.679,"median of av_mag / (dist_pc / 1000) of those, mag per kpc"
+median_dnoext_over_dist,1.755,median of d_noext_pc / dist_pc of those

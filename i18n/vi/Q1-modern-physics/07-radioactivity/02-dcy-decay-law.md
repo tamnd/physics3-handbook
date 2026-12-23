@@ -1,7 +1,7 @@
 ---
 title: Định luật phóng xạ
 source: content/Q1-modern-physics/07-radioactivity/02-dcy-decay-law.md
-source_hash: "f241451e"
+source_hash: "7aec75c8"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ $$ {#eq:dcy-decay-law}
 Đây là nghiệm duy nhất của @eq:dcy-rate thoả mãn $N(0) = N_0$.
 :::
 
-Đó là **định luật phóng xạ**. Định luật này áp dụng cho số hạt nhân kì vọng. Số hạt nhân thực tế dao động quanh giá trị ấy, cỡ $\sqrt{N}$, như Mục 3 sẽ chỉ ra. Vì vậy với mẫu gồm $10^{20}$ hạt nhân, định luật chính xác tới cỡ một phần $10^{10}$. Với mẫu chỉ gồm mười hạt nhân, nó chỉ cho một hình dung gần đúng.
+Đó là **định luật phóng xạ**. Định luật này áp dụng cho số hạt nhân kì vọng. Số hạt nhân thực tế dao động quanh giá trị ấy, cỡ $\sqrt{N}$, như @sec:dcy-poisson sẽ chỉ ra. Vì vậy với mẫu gồm $10^{20}$ hạt nhân, định luật chính xác tới cỡ một phần $10^{10}$. Với mẫu chỉ gồm mười hạt nhân, nó chỉ cho một hình dung gần đúng.
 
 ## Chu kì bán rã và thời gian sống trung bình
 
