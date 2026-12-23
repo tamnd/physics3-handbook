@@ -1,0 +1,114 @@
+# S14, chapter 3, fig:acc-stopping-bars (sec:acc-stopping). A car stops: for the thinking time t_r it keeps its speed
+# v, and then it brakes at a constant deceleration a to rest. The thinking distance is v t_r, the braking distance is
+# v^2/(2a), and the stopping distance is d = v t_r + v^2/(2a). The reader sets the speed in mph, t_r, a and the time
+# since the driver sees the danger. The car moves on the road to scale, with a dot every half second; the bar under it
+# grows with the distance. The six bars below it are the Highway Code, Rule 126, as in the still
+# figs/S14/s14-03-stopping-bars.py, on the same scale. One mph is 0.44704 m/s exactly. The start values, 30 mph,
+# 0.67 s (the thinking column of the table) and 6.5 m/s^2 (close to the fit, 6.52 m/s^2), give 9.0 m + 13.8 m = 22.8 m,
+# against 9 m + 14 m = 23 m in the table.
+inputs:
+  - key: mph
+    label:
+      en: "Speed of the car (mph)"
+      vi: "Tốc độ của ô tô (mph)"
+    min: 10
+    max: 70
+    step: 1
+    start: 30
+  - key: tr
+    label:
+      en: "Thinking time, <var>t</var><sub>r</sub> (s)"
+      vi: "Thời gian phản xạ, <var>t</var><sub>r</sub> (s)"
+    min: 0.5
+    max: 1.5
+    step: 0.01
+    start: 0.67
+  - key: a
+    label:
+      en: "Deceleration of the brakes, <var>a</var> (m/s²)"
+      vi: "Gia tốc hãm, <var>a</var> (m/s²)"
+    min: 4
+    max: 8
+    step: 0.1
+    start: 6.5
+  - key: t
+    label:
+      en: "Time since the driver sees the danger (s)"
+      vi: "Thời gian từ lúc người lái thấy mối nguy (s)"
+    min: 0
+    max: 10
+    step: 0.1
+    start: 10
+readout:
+  - key: v
+    label:
+      en: "Speed, <var>v</var>"
+      vi: "Tốc độ, <var>v</var>"
+    unit: "m/s"
+    digits: 2
+  - key: think
+    label:
+      en: "Thinking distance, <var>v t</var><sub>r</sub>"
+      vi: "Quãng đường phản xạ, <var>v t</var><sub>r</sub>"
+    unit: "m"
+    digits: 1
+  - key: brake
+    label:
+      en: "Braking distance, <var>v</var>²/(2<var>a</var>)"
+      vi: "Quãng đường phanh, <var>v</var>²/(2<var>a</var>)"
+    unit: "m"
+    digits: 1
+  - key: d
+    label:
+      en: "Stopping distance, <var>d</var>"
+      vi: "Quãng đường dừng xe, <var>d</var>"
+    unit: "m"
+    digits: 1
+  - key: s
+    label:
+      en: "Distance so far"
+      vi: "Quãng đường đã đi"
+    unit: "m"
+    digits: 1
+  - key: ts
+    label:
+      en: "The car stops at"
+      vi: "Ô tô dừng lại lúc"
+    unit: "s"
+    digits: 2
+say:
+  think:
+    en: "The driver has not reacted yet, so the car keeps its speed of {v} m/s. Its dots are evenly spaced."
+    vi: "Người lái chưa phản ứng, nên ô tô giữ nguyên tốc độ {v} m/s. Các chấm của nó cách đều nhau."
+  brake:
+    en: "The brakes work now, so the car slows down and its dots crowd together. It will stop {d} m from where the driver saw the danger."
+    vi: "Lúc này phanh có tác dụng, nên ô tô chậm lại và các chấm của nó dồn lại gần nhau. Nó sẽ dừng cách chỗ người lái thấy mối nguy {d} m."
+  stop:
+    en: "The car has stopped after {d} m: {think} m while the driver reacts and {brake} m while the car brakes."
+    vi: "Ô tô đã dừng sau {d} m: {think} m trong khi người lái phản ứng và {brake} m trong khi ô tô phanh."
+# The values, from python3 with the same steps as the model: v = 0.44704 mph, think = v t_r, brake = v^2/(2a),
+# d = think + brake, ts = t_r + v/a. While the car brakes, s = think + v u - (1/2) a u^2 with u = t - t_r.
+checks:
+  # the start values: 30 mph, against 9 m + 14 m = 23 m in the table
+  - in: {}
+    out: {v: 13.4112, think: 8.985504, brake: 13.835406572307692, d: 22.820910572307692, ts: 2.733261538461538, s: 22.820910572307692, say: stop}
+  - in: {t: 0.5}
+    out: {s: 6.7056, say: think}
+  - in: {t: 2}
+    out: {s: 21.073475000000002, say: brake}
+  # 60 mph: twice the speed, four times the braking distance (table: 18 m + 55 m = 73 m)
+  - in: {mph: 60}
+    out: {v: 26.8224, think: 17.971008, brake: 55.34162628923077, d: 73.31263428923077, say: stop}
+  # 70 mph with the fitted thinking time (table: 96 m)
+  - in: {mph: 70, tr: 0.66}
+    out: {d: 95.97935044923078, ts: 5.474276923076923, say: stop}
+  # a slow driver on a wet road: the longest stop
+  - in: {mph: 70, tr: 1.5, a: 4}
+    out: {think: 46.9392, brake: 122.40491648, d: 169.34411648, ts: 9.3232, say: stop}
+  - in: {mph: 20, a: 6.7}
+    out: {think: 5.990336, brake: 5.96551527164179, d: 11.95585127164179, say: stop}
+  - in: {mph: 10, tr: 0.5, a: 8, t: 0}
+    out: {v: 4.4704, d: 3.48422976, s: 0, say: think}
+  # the brakes start to work at t = t_r
+  - in: {mph: 40, tr: 1, a: 5, t: 1}
+    out: {think: 17.8816, brake: 31.975161855999993, s: 17.8816, ts: 4.57632, say: brake}
