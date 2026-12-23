@@ -1,0 +1,7 @@
+# The labels of figs/A1/a1-12-stretch.py in Vietnamese.
+'$\lambda_\mathrm{em}$': '$\lambda_\mathrm{em}$'
+'$\lambda_\mathrm{obs}$': '$\lambda_\mathrm{obs}$'
+'emitted, $a = 1/2$': 'phát ra, $a = 1/2$'
+'received, $a = 1$': 'thu được, $a = 1$'
+'$1 + z = \lambda_\mathrm{obs}/\lambda_\mathrm{em} = 1/a = 2$': '$1 + z = \lambda_\mathrm{obs}/\lambda_\mathrm{em} = 1/a = 2$'
+'Two rows. Top, emitted when the scale factor was one half: a wave with 4 crests along a ruler with marks 0 to 4 one unit apart. Bottom, received today, when the scale factor is 1: the same ruler stretched to twice its length, its marks two units apart, and the same 4 crests along it, so the wavelength is twice as long. Dashed lines join each mark of the top ruler to the same mark of the bottom one. The text reads: 1 plus z equals the observed over the emitted wavelength, equals 1 over a, equals 2.': 'Hai hàng. Trên, phát ra khi hệ số tỉ lệ bằng một nửa: một sóng có 4 đỉnh dọc theo một cái thước có vạch từ 0 đến 4, cách nhau một đơn vị. Dưới, thu được hôm nay, khi hệ số tỉ lệ bằng 1: cùng cái thước đó đã giãn dài gấp đôi, các vạch cách nhau hai đơn vị, và cùng 4 đỉnh sóng dọc theo nó, nên bước sóng dài gấp đôi. Các đường nét đứt nối mỗi vạch của thước trên với cùng vạch đó của thước dưới. Chữ ghi: 1 cộng z bằng bước sóng quan sát chia bước sóng phát ra, bằng 1 chia a, bằng 2.'

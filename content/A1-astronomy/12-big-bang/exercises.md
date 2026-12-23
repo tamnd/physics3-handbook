@@ -57,7 +57,7 @@ Penzias and Wilson measured at $\lambda = \qty{7.35}{cm}$, far from the peak (@f
 :::
 
 ::: figure fig:bbg-exr-penzias {fig=a1-12-exr-penzias width=0.8}
-CAPTION.
+The spectrum of a black body at $\qty{2.725}{K}$, per unit wavelength and relative to its peak at $\qty{1.063}{mm}$. The second dot marks $\qty{7.35}{cm}$, the wavelength of Penzias and Wilson.
 :::
 
 ::: exercise exr:bbg-cmb-energy (How much does the background weigh?) {level=2 kind=computation}

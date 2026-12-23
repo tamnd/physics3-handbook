@@ -1,13 +1,13 @@
 ---
 title: Vụ Nổ Lớn
 source: content/A1-astronomy/12-big-bang/index.md
-source_hash: 4643f862
+source_hash: d52b7779
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
 ::: figure fig:bbg-opening {fig=a1-12-opening width=1}
-CAPTION.
+Bức xạ phông vi sóng vũ trụ trên toàn bầu trời, như vệ tinh Planck đã thấy. Màu cho biết nhiệt độ trừ đi giá trị trung bình $\qty{2.7}{K}$, theo các bậc $\qty{25}{\micro K}$. Nguồn: ESA và Nhóm Hợp tác Planck, CC BY-SA 3.0 IGO [@planck2014], sách vẽ lại theo các ô $\qty{2}{\degree}$.
 :::
 
 Hãy nhìn lên bầu trời vào một đêm quang, xa ánh đèn thành phố. Giữa các ngôi sao bầu trời tối đen, và bầu trời đen ấy là một trong những manh mối cổ nhất về lịch sử của vũ trụ. Vào những năm 1820, Wilhelm Olbers hỏi vì sao trời lại tối, nếu các ngôi sao trải ra không có tận cùng. Người ta mất hơn một thế kỉ để tìm ra câu trả lời: vũ trụ chưa sáng mãi mãi.

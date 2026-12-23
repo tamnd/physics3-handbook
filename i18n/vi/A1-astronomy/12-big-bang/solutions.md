@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/12-big-bang/solutions.md
-source_hash: 3a1b3bdb
+source_hash: 4ee4c580
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -19,7 +19,7 @@ reviewed_by: ""
 ::: answer chk:bbg-dark-night
 1. Không gian không có tận cùng, các ngôi sao rải đều trong đó, các ngôi sao đã chiếu sáng từ muôn đời, và các ngôi sao tính trung bình đứng yên. Câu trả lời hiện đại bỏ giả thiết thứ ba: vũ trụ có tuổi hữu hạn, nên ánh sáng chỉ đến với ta từ một khoảng cách hữu hạn.
 2. B chứa $(1000/100)^2 = 100$ lần nhiều sao hơn. Mỗi ngôi sao trông mờ hơn 100 lần, nên B cho cùng thông lượng như A.
-3. $n$ tăng 8 lần, nên $\lambda$ giảm 8 lần và $f = 8 \times 2.7 \times 10^{-15} = 2.1 \times 10^{-14}$.
+3. $n$ tăng 8 lần, nên $\lambda$ giảm 8 lần và $f = 8 \times 2.6 \times 10^{-15} = 2.1 \times 10^{-14}$.
 4. Bụi hấp thụ ánh sáng sao sẽ nóng lên cho đến khi nó phát ra bằng lượng nó nhận vào. Qua thời gian vô tận nó sẽ sáng như các ngôi sao.
 :::
 

@@ -9,7 +9,7 @@ A hot past is a bold claim, and a claim about the past needs a witness from the 
 In 1964 Arno Penzias and Robert Wilson were radio astronomers at Bell Laboratories. They had the use of a large horn antenna at Holmdel, New Jersey, built to receive signals bounced off satellites (@fig:bbg-horn). They planned to study the faint radio glow of the Milky Way. First they measured the noise of the whole system at $\qty{4080}{MHz}$, a wavelength of $\qty{7.35}{cm}$, where that glow should be tiny. Radio astronomers give the power that an antenna receives as a temperature, the temperature of a black body that would send the same power.
 
 ::: figure fig:bbg-horn {fig=a1-12-horn width=0.8}
-CAPTION.
+The horn antenna of Bell Labs at Holmdel, New Jersey, with which Penzias and Wilson found the background in 1964 and 1965. It is drawn to scale from its published size [@crawford1961].
 :::
 
 They found about $\qty{3.5}{K}$ more than they could explain. They checked the receiver and the antenna, and they removed a pair of pigeons and the mess the birds had left inside the horn. The extra noise stayed. It was the same in every direction, by day and by night, and from July 1964 to April 1965 [@penzias1965].
@@ -27,7 +27,7 @@ Was the glow a black body, as a hot past demands? One point at one wavelength co
 Nine minutes of data were enough. In January 1990 John Mather showed the first spectrum to a meeting of astronomers [@mather1990]. The points lay on a Planck curve, and the room stood to applaud. @fig:bbg-firas shows the final result from the whole mission: 43 points from $\qty{68}{GHz}$ to $\qty{640}{GHz}$ [@fixsen1996]. Their error bars are so small that they had to be drawn 100 times larger to be seen. On average the points stray from the Planck curve by less than one part in 10 000 of its peak. No other spectrum in nature is so close to a black body.
 
 ::: figure fig:bbg-firas {fig=a1-12-firas width=1}
-CAPTION.
+The spectrum measured by FIRAS on COBE [@fixsen1996] and the spectrum of a black body at $\qty{2.725}{K}$. Apart from the last point, the points stray from the curve by less than one part in 10 000 of the peak on average. Data: NASA LAMBDA.
 :::
 
 The best value of the temperature today, from FIRAS and other measurements, is $T_\mathrm{CMB} = \qty{2.72548}{K}$, with an uncertainty of $\qty{0.00057}{K}$ [@fixsen2009]. Only a hot past explains a black body that fills the whole sky. Light from stars or from warm dust mixes many temperatures, and its spectrum does not look like this. The lab of this chapter fits the 43 points and finds the temperature for itself.
@@ -58,7 +58,7 @@ The CMB is not exactly the same in every direction. One half of the sky is warme
 $$ T(\theta) = T_0 \left( 1 + \frac{v}{c} \cos\theta \right) . $$ {#eq:bbg-dipole}
 
 ::: figure fig:bbg-dipole {fig=a1-12-dipole width=0.8}
-CAPTION.
+The dipole of the background. The sky is $\qty{3.36}{mK}$ hotter in the direction the Sun moves, at $\qty{370}{km/s}$ toward Leo and Crater, and as much cooler behind [@planck2020i].
 :::
 
 ::: example ex:bbg-dipole (Our speed through the background)
@@ -76,7 +76,7 @@ The dipole is a small correction, and it tells us about our own motion. Once it 
 One part in 100 000 is small, but it is not zero. In 1992 a second instrument on COBE found ripples in the temperature of that size, a few tens of microkelvins [@smoot1992]. The satellite WMAP mapped them more sharply from 2001 to 2010 [@bennett2013], and Planck more sharply still from 2009 to 2013 [@planck2020i]. @fig:bbg-maps shows the three maps side by side, each with finer detail than the one before.
 
 ::: figure fig:bbg-maps {fig=a1-12-maps width=1}
-CAPTION.
+The whole sky and a patch $\qty{20}{\degree}$ across, as COBE, WMAP and Planck saw them. Their resolutions are $\qty{10}{\degree}$, $\qty{1}{\degree}$ and 5 minutes of arc. All share one colour scale, in microkelvins, and the blank band hides the Milky Way in the COBE sky. COBE and WMAP: NASA LAMBDA [@smoot1992; @bennett2013]. Planck maps: ESA and the Planck Collaboration, CC BY-SA 3.0 IGO [@planck2014], and the whole figure is under that licence.
 :::
 
 The ripples are not noise. They show where the gas was a little denser and where a little thinner, 370 000 years after the start. The denser places later pulled in more matter by their gravity, and grew into the galaxies and clusters of galaxies of today. Mather and George Smoot, who led the two instruments of COBE, shared the Nobel Prize in Physics in 2006.
@@ -84,7 +84,7 @@ The ripples are not noise. They show where the gas was a little denser and where
 The ripples have a favourite size. @fig:bbg-power splits the map into patterns of different angular size, and plots how strong each one is. The strongest patterns are about $\qty{1}{°}$ across, twice the size of the full Moon. They are sound waves in the hot gas, frozen at the moment it turned clear. The height and place of each peak depend on how much ordinary matter, dark matter and dark energy the universe holds. From this curve the Planck team found the age of the universe, 13.8 billion years, and its make-up [@planck2020]. The later sections of this chapter use those numbers.
 
 ::: figure fig:bbg-power {fig=a1-12-power width=1}
-CAPTION.
+The power spectrum of the temperature of the background, measured by Planck in 83 bins, and the model that fits it best [@planck2020v]. The first peak, at $\ell \approx 220$, comes from spots about $\qty{1}{\degree}$ across. Credit: ESA and the Planck Collaboration, CC BY-NC 3.0 IGO.
 :::
 
 ::: check chk:bbg-cmb

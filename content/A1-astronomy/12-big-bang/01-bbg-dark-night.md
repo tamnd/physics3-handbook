@@ -40,7 +40,7 @@ Spread the stars of all the galaxies evenly through space. As a rough mean, take
 The density is $n = 1/(\qty{4000}{ly})^3 = \qty{1.6e-11}{ly^{-3}}$. The Sun has the radius $\qty{6.96e8}{m} = \qty{7.35e-8}{ly}$, so $\sigma = \pi R_\star^2 = \qty{1.70e-14}{ly^2}$. By @eq:bbg-mean-free-path,
 $$ \lambda = \frac{1}{n \sigma} = \frac{1}{\qty{1.6e-11}{ly^{-3}} \times \qty{1.70e-14}{ly^2}} = \qty{3.8e24}{ly} . $$
 In 10 billion years, light can reach us from at most $\qty{1.0e10}{ly}$ away. So the stars cover the fraction
-$$ f = \frac{R}{\lambda} = \frac{\qty{1.0e10}{ly}}{\qty{3.8e24}{ly}} = 2.7 \times 10^{-15} $$
+$$ f = \frac{R}{\lambda} = \frac{\qty{1.0e10}{ly}}{\qty{3.8e24}{ly}} = 2.6 \times 10^{-15} $$
 of the sky. To cover it, light would need to come from 400 million million times farther than it has had time to travel.
 :::
 
@@ -48,7 +48,7 @@ of the sky. To cover it, light would need to come from 400 million million times
 
 Olbers thought that thin gas between the stars soaks up the far light. That cannot work, because gas that absorbs starlight warms up until it gives off as much as it takes in. Over endless time the gas would glow as bright as the stars [@harrison1987].
 
-The way out was first seen by a poet, Edgar Allan Poe, in 1848. The dark gaps, he wrote, come from a background so distant "that no ray from it has yet been able to reach us" [@poe1848]. Poe did not believe it himself, but he had found the key. Light moves at a finite speed, and the stars have not shone forever.
+The way out was first seen by a poet, Edgar Allan Poe, in 1848. The dark gaps, he wrote, come from a background so distant "that no ray from it has yet been able to reach us" [@poe1848]. Poe did not believe it himself, but he had found the answer. Light moves at a finite speed, and the stars have not shone forever.
 
 In 1901 Lord Kelvin did the sum with real numbers [@kelvin1901b]. He took a finite number of stars, each of which shines for a finite time. He found that they cover only a tiny part of the sky, as in @ex:bbg-covered. The stars that would fill the gaps are so far away that their light has not reached us yet. Seen this way, the dark sky says that the universe has a finite age. Even long-lived stars could not fill the gaps. A star like the Sun shines for about 10 billion years, while light would need $\qty{3.8e24}{yr}$ to cross the distance $\lambda$.
 

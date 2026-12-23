@@ -15,7 +15,7 @@ title: Solutions
 ::: answer chk:bbg-dark-night
 1. Space without end, stars spread evenly through it, stars that have shone forever, and stars that stand still on average. The modern answer drops the third: the universe has a finite age, so light reaches us only from a finite distance.
 2. B holds $(1000/100)^2 = 100$ times more stars. Each looks 100 times fainter, so B gives the same flux as A.
-3. $n$ grows 8 times, so $\lambda$ falls 8 times and $f = 8 \times 2.7 \times 10^{-15} = 2.1 \times 10^{-14}$.
+3. $n$ grows 8 times, so $\lambda$ falls 8 times and $f = 8 \times 2.6 \times 10^{-15} = 2.1 \times 10^{-14}$.
 4. Dust that absorbs starlight warms up until it gives off as much as it takes in. Over endless time it would glow as brightly as the stars.
 :::
 

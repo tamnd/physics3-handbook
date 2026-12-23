@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/12-big-bang/exercises.md
-source_hash: d62cb528
+source_hash: cdbd75bc
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Penzias và Wilson đo ở $\lambda = \qty{7.35}{cm}$, xa đỉnh phổ (@fig:bb
 :::
 
 ::: figure fig:bbg-exr-penzias {fig=a1-12-exr-penzias width=0.8}
-CAPTION.
+Phổ vật đen ở $\qty{2.725}{K}$ theo bước sóng, so với đỉnh của nó ở $\qty{1.063}{mm}$. Chấm thứ hai đánh dấu $\qty{7.35}{cm}$, bước sóng của Penzias và Wilson.
 :::
 
 ::: exercise exr:bbg-cmb-energy (Bức xạ phông nặng bao nhiêu?) {level=2 kind=computation}

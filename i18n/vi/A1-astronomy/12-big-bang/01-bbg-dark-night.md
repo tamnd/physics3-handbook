@@ -1,7 +1,7 @@
 ---
 title: Vì sao đêm tối?
 source: content/A1-astronomy/12-big-bang/01-bbg-dark-night.md
-source_hash: d01dbf4f
+source_hash: 3f062b4f
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Hãy rải các ngôi sao của mọi thiên hà đều khắp không gian. Lấ
 Mật độ là $n = 1/(\qty{4000}{ly})^3 = \qty{1.6e-11}{ly^{-3}}$. Mặt Trời có bán kính $\qty{6.96e8}{m} = \qty{7.35e-8}{ly}$, nên $\sigma = \pi R_\star^2 = \qty{1.70e-14}{ly^2}$. Theo @eq:bbg-mean-free-path,
 $$ \lambda = \frac{1}{n \sigma} = \frac{1}{\qty{1.6e-11}{ly^{-3}} \times \qty{1.70e-14}{ly^2}} = \qty{3.8e24}{ly} . $$
 Trong 10 tỉ năm, ánh sáng chỉ có thể đến với ta từ xa nhất $\qty{1.0e10}{ly}$. Vậy các ngôi sao phủ phần
-$$ f = \frac{R}{\lambda} = \frac{\qty{1.0e10}{ly}}{\qty{3.8e24}{ly}} = 2.7 \times 10^{-15} $$
+$$ f = \frac{R}{\lambda} = \frac{\qty{1.0e10}{ly}}{\qty{3.8e24}{ly}} = 2.6 \times 10^{-15} $$
 của bầu trời. Để phủ kín nó, ánh sáng phải đến từ xa gấp 400 triệu triệu lần quãng đường mà nó đã có thời gian đi.
 :::
 
@@ -52,7 +52,7 @@ của bầu trời. Để phủ kín nó, ánh sáng phải đến từ xa gấp
 
 Olbers nghĩ rằng khí loãng giữa các ngôi sao hấp thụ ánh sáng ở xa. Điều đó không thể được, vì khí hấp thụ ánh sáng sao sẽ nóng lên cho đến khi nó phát ra bằng lượng nó nhận vào. Qua thời gian vô tận, khí sẽ sáng như các ngôi sao [@harrison1987].
 
-Lối thoát được một nhà thơ nhìn ra trước tiên, Edgar Allan Poe, năm 1848. Ông viết rằng những khoảng tối trên trời đến từ một nền ở xa đến mức "chưa có tia sáng nào từ nó kịp đến với chúng ta" [@poe1848]. Chính Poe không tin điều đó, nhưng ông đã tìm ra chìa khóa. Ánh sáng đi với tốc độ hữu hạn, và các ngôi sao chưa chiếu sáng từ muôn đời.
+Lối thoát được một nhà thơ nhìn ra trước tiên, Edgar Allan Poe, năm 1848. Ông viết rằng những khoảng tối trên trời đến từ một nền ở xa đến mức "chưa có tia sáng nào từ nó kịp đến với chúng ta" [@poe1848]. Chính Poe không tin điều đó, nhưng ông đã tìm ra lời giải. Ánh sáng đi với tốc độ hữu hạn, và các ngôi sao chưa chiếu sáng từ muôn đời.
 
 Năm 1901 Lord Kelvin làm phép tính với những con số thật [@kelvin1901b]. Ông lấy một số hữu hạn ngôi sao, mỗi ngôi sao chiếu sáng trong một thời gian hữu hạn. Ông thấy rằng chúng chỉ phủ một phần rất nhỏ của bầu trời, như ở @ex:bbg-covered. Những ngôi sao có thể lấp các khoảng trống ở xa đến mức ánh sáng của chúng chưa đến được với ta. Nhìn theo cách này, bầu trời tối nói rằng vũ trụ có tuổi hữu hạn. Ngay cả những ngôi sao sống lâu cũng không lấp được các khoảng trống. Một ngôi sao như Mặt Trời chiếu sáng khoảng 10 tỉ năm, trong khi ánh sáng cần $\qty{3.8e24}{yr}$ để đi hết quãng $\lambda$.
 

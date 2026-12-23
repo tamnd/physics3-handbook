@@ -3,7 +3,7 @@ title: The Big Bang
 ---
 
 ::: figure fig:bbg-opening {fig=a1-12-opening width=1}
-CAPTION.
+The microwave background over the whole sky, as the Planck satellite saw it. The colours give the temperature less its mean of $\qty{2.7}{K}$, in steps of $\qty{25}{\micro K}$. Credit: ESA and the Planck Collaboration, CC BY-SA 3.0 IGO [@planck2014], redrawn by the book in cells of $\qty{2}{\degree}$.
 :::
 
 Look up on a clear night, far from the lights of a town. Between the stars the sky is black, and that black sky is one of the oldest clues to the history of the universe. In the 1820s Wilhelm Olbers asked why it is dark at all, if the stars go on without end. The answer took more than a century to find: the universe has not been shining forever.

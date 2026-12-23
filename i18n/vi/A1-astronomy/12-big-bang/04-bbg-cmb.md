@@ -1,7 +1,7 @@
 ---
 title: Bức xạ phông vi sóng vũ trụ
 source: content/A1-astronomy/12-big-bang/04-bbg-cmb.md
-source_hash: 0e3dbdcf
+source_hash: 74f2aaa0
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Một quá khứ nóng là một khẳng định táo bạo, và một khẳng �
 Năm 1964 Arno Penzias và Robert Wilson là các nhà thiên văn vô tuyến ở Phòng thí nghiệm Bell. Họ được dùng một ăng-ten loa lớn ở Holmdel, New Jersey, được xây để thu các tín hiệu phản xạ từ vệ tinh (@fig:bbg-horn). Họ định nghiên cứu ánh sáng vô tuyến mờ của Ngân Hà. Trước hết họ đo nhiễu của cả hệ thống ở $\qty{4080}{MHz}$, bước sóng $\qty{7.35}{cm}$, nơi ánh sáng ấy phải rất yếu. Các nhà thiên văn vô tuyến ghi công suất mà ăng-ten thu được dưới dạng một nhiệt độ, nhiệt độ của một vật đen phát ra cùng công suất đó.
 
 ::: figure fig:bbg-horn {fig=a1-12-horn width=0.8}
-CAPTION.
+Ăng-ten loa của Bell Labs ở Holmdel, New Jersey, mà Penzias và Wilson đã dùng để phát hiện bức xạ phông vào các năm 1964 và 1965. Hình được vẽ theo tỉ lệ từ các kích thước đã công bố [@crawford1961].
 :::
 
 Họ thấy thừa khoảng $\qty{3.5}{K}$ so với mức họ giải thích được. Họ kiểm tra máy thu và ăng-ten, và họ đuổi một đôi chim bồ câu cùng đống chất bẩn mà chúng để lại trong loa. Nhiễu thừa vẫn còn. Nó như nhau theo mọi hướng, ngày cũng như đêm, và từ tháng 7 năm 1964 đến tháng 4 năm 1965 [@penzias1965].
@@ -31,7 +31,7 @@ Cách đó năm mươi kilômét, ở Princeton, Robert Dicke và nhóm của ô
 Chín phút dữ liệu là đủ. Tháng 1 năm 1990 John Mather trình bày phổ đầu tiên trước một hội nghị các nhà thiên văn [@mather1990]. Các điểm nằm trên một đường cong Planck, và cả phòng đứng dậy vỗ tay. @fig:bbg-firas cho thấy kết quả cuối cùng của cả sứ mệnh: 43 điểm từ $\qty{68}{GHz}$ đến $\qty{640}{GHz}$ [@fixsen1996]. Các thanh sai số nhỏ đến mức phải vẽ to gấp 100 lần mới thấy được. Tính trung bình, các điểm lệch khỏi đường cong Planck chưa đến một phần 10 000 giá trị đỉnh của nó. Không có phổ nào khác trong tự nhiên gần với vật đen đến thế.
 
 ::: figure fig:bbg-firas {fig=a1-12-firas width=1}
-CAPTION.
+Phổ do FIRAS trên COBE đo được [@fixsen1996] và phổ của vật đen ở $\qty{2.725}{K}$. Trừ điểm cuối, các điểm lệch khỏi đường cong trung bình chưa tới một phần 10 000 của đỉnh. Dữ liệu: NASA LAMBDA.
 :::
 
 Giá trị tốt nhất của nhiệt độ ngày nay, từ FIRAS và các phép đo khác, là $T_\mathrm{CMB} = \qty{2.72548}{K}$, với độ bất định $\qty{0.00057}{K}$ [@fixsen2009]. Chỉ một quá khứ nóng mới giải thích được một vật đen lấp đầy cả bầu trời. Ánh sáng từ các ngôi sao hay từ bụi ấm trộn lẫn nhiều nhiệt độ, và phổ của nó không trông như thế này. Bài thực hành của chương này khớp 43 điểm và tự tìm ra nhiệt độ.
@@ -62,7 +62,7 @@ CMB không hoàn toàn như nhau theo mọi hướng. Một nửa bầu trời �
 $$ T(\theta) = T_0 \left( 1 + \frac{v}{c} \cos\theta \right) . $$ {#eq:bbg-dipole}
 
 ::: figure fig:bbg-dipole {fig=a1-12-dipole width=0.8}
-CAPTION.
+Lưỡng cực của bức xạ phông. Bầu trời nóng hơn $\qty{3.36}{mK}$ theo hướng Mặt Trời chuyển động, với $\qty{370}{km/s}$ về phía Sư Tử và Cái Chén, và lạnh hơn bấy nhiêu ở phía sau [@planck2020i].
 :::
 
 ::: example ex:bbg-dipole (Tốc độ của ta qua bức xạ phông)
@@ -80,7 +80,7 @@ Lưỡng cực là một hiệu chỉnh nhỏ, và nó cho ta biết về chuy�
 Một phần 100 000 là nhỏ, nhưng không phải bằng không. Năm 1992 một thiết bị thứ hai trên COBE tìm thấy những gợn sóng nhiệt độ cỡ đó, vài chục micrôkelvin [@smoot1992]. Vệ tinh WMAP lập bản đồ chúng rõ nét hơn từ 2001 đến 2010 [@bennett2013], và Planck còn rõ nét hơn nữa từ 2009 đến 2013 [@planck2020i]. @fig:bbg-maps đặt ba bản đồ cạnh nhau, mỗi bản đồ có chi tiết mịn hơn bản trước.
 
 ::: figure fig:bbg-maps {fig=a1-12-maps width=1}
-CAPTION.
+Toàn bầu trời và một mảng rộng $\qty{20}{\degree}$, như COBE, WMAP và Planck đã thấy. Độ phân giải của chúng là $\qty{10}{\degree}$, $\qty{1}{\degree}$ và 5 phút cung. Cả ba dùng chung một thang màu, tính bằng micrôkelvin, và dải trống che Ngân Hà trên bầu trời của COBE. COBE và WMAP: NASA LAMBDA [@smoot1992; @bennett2013]. Bản đồ Planck: ESA và Nhóm Hợp tác Planck, CC BY-SA 3.0 IGO [@planck2014], và cả hình theo giấy phép đó.
 :::
 
 Những gợn sóng không phải là nhiễu. Chúng cho thấy chỗ nào chất khí đặc hơn một chút và chỗ nào loãng hơn một chút, 370 000 năm sau lúc khởi đầu. Những chỗ đặc hơn về sau kéo thêm vật chất bằng lực hấp dẫn của chúng, và lớn lên thành các thiên hà và các đám thiên hà ngày nay. Mather và George Smoot, những người phụ trách hai thiết bị của COBE, cùng nhận giải Nobel Vật lí năm 2006.
@@ -88,7 +88,7 @@ Những gợn sóng không phải là nhiễu. Chúng cho thấy chỗ nào ch�
 Những gợn sóng có một kích thước ưa thích. @fig:bbg-power tách bản đồ thành những kiểu mẫu có kích thước góc khác nhau, và vẽ độ mạnh của mỗi kiểu mẫu. Những kiểu mẫu mạnh nhất rộng khoảng $\qty{1}{°}$, gấp đôi kích thước Mặt Trăng tròn. Chúng là những sóng âm trong chất khí nóng, đóng băng lại ở lúc chất khí trở nên trong suốt. Độ cao và vị trí của mỗi đỉnh phụ thuộc vào lượng vật chất thường, vật chất tối và năng lượng tối mà vũ trụ chứa. Từ đường cong này nhóm Planck tìm ra tuổi của vũ trụ, 13,8 tỉ năm, và thành phần của nó [@planck2020]. Các mục sau của chương này dùng những con số ấy.
 
 ::: figure fig:bbg-power {fig=a1-12-power width=1}
-CAPTION.
+Phổ công suất của nhiệt độ bức xạ phông do Planck đo theo 83 khoảng, và mô hình khớp nhất [@planck2020v]. Đỉnh thứ nhất, ở $\ell \approx 220$, ứng với các đốm rộng khoảng $\qty{1}{\degree}$. Nguồn: ESA và Nhóm Hợp tác Planck, CC BY-NC 3.0 IGO.
 :::
 
 ::: check chk:bbg-cmb
