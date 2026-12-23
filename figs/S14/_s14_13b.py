@@ -23,11 +23,18 @@ down, above 1.68 kg it is pulled up (fig:nla-slope-band). At m2 = 0, a = -4.316 
 cases of fig:nla-slope-pulley use m2 = 1.8 kg (pulled up), 0.4 kg (slides down, a = -1.962 m/s^2) and 1.0 kg (at rest;
 static friction F_par - m2 g = 1.962 N up the slope).
 
-MILESTONE (06). Problem 1 (fig:nla-ms-slope): two books of 1.0 kg each on the wooden board of the tilt lab
-(lab:frc-tilt-board), L = 1.000 m. One book gave mu_s = 0.35 +- 0.02; so the pair is predicted to slip at h/d = 0.35
-+- 0.02, at h = 0.330 m (d = 0.944 m), between 0.313 m and 0.347 m. At the slip F_par = 6.481 N and F_perp = 18.519
-N. The two books gave 0.350 +- 0.02 (simulated): the prediction passes. After the slip, with mu_k = 0.25 (made up),
-a = g (h - mu_k d) / L = 0.926 m/s^2.
+MILESTONE (06). Problem 1 (ex:nla-ms-slope, fig:nla-ms-slope): two books of 1.0 kg each on the wooden board of the
+tilt lab (lab:frc-tilt-board), L = 1.000 m. One book gave the mean 0.345 and mu_s = 0.35 +- 0.02; so the pair is
+predicted to slip at h/d = 0.35 +- 0.02, at h = 0.330 m (d = 0.944 m), between 0.313 m and 0.347 m. At the slip
+F_par = 6.481 N, F_perp = 18.519 N and the static friction is 6.481 N up the slope. The two books gave the mean 0.350
+and 0.35 +- 0.02 (simulated): the means differ by 0.005, less than 0.04, and the prediction passes.
+
+Problem 2 (ex:nla-ms-atwood, fig:nla-ms-atwood): the heaviest pair of lab:nla-atwood-bottles, m1 = 0.750 kg and
+m2 = 1.250 kg, with the friction F_f = 0.196 N +- 0.049 N (20 g +- 5 g) of the friction run. Without friction a0 =
+2.4525 m/s^2 +- 0.0098 m/s^2. With friction a = ((m2 - m1) g - F_f) / (m1 + m2) = 2.3544 m/s^2 +- 0.0343 m/s^2,
+F_T2 = m2 (g - a) = 9.320 N, F_T1 = m1 (g + a) = 9.123 N, and the fall of 0.75 m takes 0.798 s. The lab measured
+2.360 m/s^2 +- 0.020 m/s^2 (simulated): with friction the gap is 0.0056, less than 0.054 (passes); without friction it
+is 0.0925, more than 0.030 (fails). The bottles start only if (m2 - m1) g > F_f, more than 20 g.
 
 Problem 3 (fig:nla-ms-lift): a person of 60 kg in a lift that speeds up from rest to 3.0 m/s in 2.0 s: a = 1.5 m/s^2,
 F_N = m (g + a) = 678.6 N, a scale in kilograms 69.17 kg. Check against lab:wgt-phone-lift (simulated): the speed from
@@ -127,6 +134,7 @@ MS_M = 2 * MS_BOOK
 MS_BOARD = 1.000         # m
 MS_MUS = 0.35            # one book on wood, lab:frc-tilt-board
 MS_DMU = 0.02
+MS_ONE = 0.3452          # the mean of one book on wood, lab:frc-tilt-board (simulated)
 MS_PAIR = 0.350          # the mean of the two books, lab:frc-tilt-board (simulated)
 
 
@@ -142,13 +150,29 @@ MS_H_HI, _ = slip_hd(MS_MUS + MS_DMU)
 MS_FG = MS_M * G
 MS_PAR = MS_FG * MS_H / MS_BOARD
 MS_PERP = MS_FG * MS_D / MS_BOARD
-MS_MUK = 0.25            # made up
-MS_A = G * (MS_H - MS_MUK * MS_D) / MS_BOARD
 assert round(MS_H, 3) == 0.330 and round(MS_D, 3) == 0.944
 assert round(MS_H_LO, 3) == 0.313 and round(MS_H_HI, 3) == 0.347
 assert abs(MS_PAR - MS_MUS * MS_PERP) < 1e-12
-assert round(MS_PAR, 3) == 6.481 and round(MS_PERP, 3) == 18.519 and round(MS_A, 3) == 0.926
-assert abs(MS_PAIR - MS_MUS) <= MS_DMU
+assert round(MS_PAR, 3) == 6.481 and round(MS_PERP, 3) == 18.519
+assert abs(MS_PAIR - MS_ONE) < 2 * MS_DMU
+
+# ------------------------------------------------------------------------------------------------ 06: problem 2
+AT_M1, AT_M2 = 0.750, 1.250          # kg, the heaviest pair of lab:nla-atwood-bottles
+AT_M = AT_M1 + AT_M2
+AT_DM0, AT_DDM = 0.020, 0.005        # kg, the extra water of the friction run, and its step
+AT_FF = AT_DM0 * G                   # N, the friction at the pulleys
+AT_DFF = AT_DDM * G
+AT_A0 = (AT_M2 - AT_M1) * G / AT_M
+AT_DA0 = 0.002 * G / AT_M            # the difference of the masses is sure to 2 g
+AT_A = ((AT_M2 - AT_M1) * G - AT_FF) / AT_M
+AT_DA = AT_DA0 + AT_DFF / AT_M
+AT_T2 = AT_M2 * (G - AT_A)
+AT_T1 = AT_M1 * (G + AT_A)
+AT_FALL = math.sqrt(2 * 0.75 / AT_A)
+AT_MEAS, AT_DMEAS = 2.360, 0.020     # m/s^2, the mean of the three runs and the uncertainty of every mean (simulated)
+assert round(AT_A0, 4) == 2.4525 and round(AT_A, 4) == 2.3544 and round(AT_DA, 4) == 0.0343
+assert abs(AT_T2 - AT_T1 - AT_FF) < 1e-12 and round(AT_T2, 3) == 9.320 and round(AT_T1, 3) == 9.123
+assert abs(AT_MEAS - AT_A) < AT_DA + AT_DMEAS and abs(AT_MEAS - AT_A0) > AT_DA0 + AT_DMEAS
 
 # ------------------------------------------------------------------------------------------------ 06: problem 3
 LF_M = 60.0              # kg
@@ -214,6 +238,14 @@ def slope_pulley(c, s, y_rope, r=0.07, over=0.06):
     return ph.pulley(c, tuple(o), r=r)
 
 
+def check_rows(c, f, rows, gap=3):
+    """The check of a milestone problem in the Frame f: one row for each (y, value, uncertainty, text, measured),
+    a point with a level error bar, hollow for a prediction and filled for a measurement, with its text above."""
+    for y, v, u, text, measured in rows:
+        f.errorbars([v], [y], xerr=[u], color="ink" if measured else "muted", hollow=not measured)
+        c.text(f(v, y), text, pos="above", gap=gap + 4)
+
+
 if __name__ == "__main__":
     print(f"04 table: F_N {TP_FN:.4f} N, F_f {TP_FK:.4f} N, m2 g {TP_W2:.4f} N, a {TP_A:.4f} m/s^2, "
           f"F_T {TP_T:.4f} N, no friction a {TP_A0:.4f} m/s^2, fall 0.50 m in {TP_TFALL:.4f} s")
@@ -226,6 +258,9 @@ if __name__ == "__main__":
           + ", ".join(f"{m} kg: {slope_a(SP_M1, m, SP_MUS, SP_MUK):.4f}" for m in SP_CASES)
           + f"; static friction in (c) {SP_STATIC:.4f} N")
     print(f"06 p1: h {MS_H:.4f} m, d {MS_D:.4f} m, h from {MS_H_LO:.4f} to {MS_H_HI:.4f} m, F_par {MS_PAR:.4f} N, "
-          f"F_perp {MS_PERP:.4f} N, a after slip {MS_A:.4f} m/s^2")
+          f"F_perp {MS_PERP:.4f} N, means differ by {MS_PAIR - MS_ONE:.4f}")
+    print(f"06 p2: a0 {AT_A0:.4f} +- {AT_DA0:.4f}, a {AT_A:.4f} +- {AT_DA:.4f} m/s^2, F_f {AT_FF:.4f} N, "
+          f"F_T2 {AT_T2:.4f} N, F_T1 {AT_T1:.4f} N, fall 0.75 m in {AT_FALL:.4f} s; gaps {AT_MEAS - AT_A:.4f}, "
+          f"{AT_A0 - AT_MEAS:.4f}")
     print(f"06 p3: a {LF_A} m/s^2, F_N {LF_FN:.2f} N, scale {LF_KG:.3f} kg; lab: v {LAB_V:.3f} m/s, a {LAB_APRED:.4f}"
           f" m/s^2, F_N {LAB_FPRED:.2f} +- {LAB_DF:.2f} N ({LAB_REL:.4f}), phone {LAB_FMEAS:.2f} N")

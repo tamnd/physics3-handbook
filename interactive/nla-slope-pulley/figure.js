@@ -15,12 +15,12 @@
    ex:nla-slope with friction and fig:nla-slope-pulley (a): a = 0.7228 m/s^2, F_T = 16.357 N. */
 phbFigure("nla-slope-pulley", (function () {
   var G = 9.81, D = 0.40, TOL = 1e-9;
-  var W = 600, H = 340;
-  var X0 = 30, YB = 224, FY = 306, S = 280, XB = X0 + S * D;   // (a): the foot of the slope, the floor, px for each m
+  var W = 600, H = 350;
+  var X0 = 30, YB = 248, FY = 316, S = 320, XB = X0 + S * D;   // (a): the foot of the slope, the floor, px for each m
   var BW = 36, BH = 21, SB = 0.48;                            // the block, its middle at 0.48 of the slope
   var PR = 9, OVER = 22;                                      // the pulley and its bar along the slope
   var A0 = 12, KA = 6, KF = 5;                                // open arrows: 12 px and 6 px for each m/s^2; friction
-  var X1 = 455, Y1 = 142, Y2 = 174, K = 3.2;                  // (b): the start, the two rows, px for each newton
+  var X1 = 445, Y1 = 160, Y2 = 192, K = 3.6;                  // (b): the start, the two rows, px for each newton
   var NAMES = {
     cap: [["(a) the set-up", "(b) along the slope"], ["(a) bố trí thí nghiệm", "(b) dọc theo mặt dốc"]],
     up: ["the block goes up the slope", "khối đi lên dốc"],
@@ -84,14 +84,15 @@ phbFigure("nla-slope-pulley", (function () {
         FT = m2 * (G - a);
         Ff = mk * FN;
         fs = -Ff;
-        say = capped ? "capped-up" : "up";
+        say = mk <= TOL ? "up-smooth" : capped ? "capped-up" : "up";
       } else if (m2 < lo - TOL) {        // slides down the slope: kinetic friction up the slope
         dir = -1;
         a = (m2 - m1 * (h - mk * D) / L) * G / (m1 + m2);
         FT = m2 * (G - a);
         Ff = mk * FN;
         fs = Ff;
-        say = capped ? "capped-down" : m2 <= TOL ? "alone" : "down";
+        say = mk <= TOL ? (m2 <= TOL ? "by-itself-smooth" : "down-smooth") : capped ? "capped-down" :
+          m2 <= TOL ? "by-itself" : "down";
       } else {                           // static friction holds both at rest
         dir = 0;
         a = 0;
@@ -114,7 +115,8 @@ phbFigure("nla-slope-pulley", (function () {
       out.push(ln("line", 4, FY, 250, FY));
       for (k = 0; k < 20; k++) out.push(ln("tick", 10 + 12 * k, FY, 4 + 12 * k, FY + 6));
       out.push(poly("ground", [[X0, FY], [X0, YB], [XB, yt], [XB, FY]], EDGE));
-      var o = P(Lp + OVER, BH / 2 - PR), HX = o[0] + PR, side = 12 + 8 * m.m2, HT = o[1] + 28;
+      out.push(tx("num", (X0 + XB) / 2, FY - 12, '<tspan class="it">d</tspan> = ' + t.num(D, 2) + " m"));
+      var o = P(Lp + OVER, BH / 2 - PR), HX = o[0] + PR, side = 12 + 8 * m.m2, HT = o[1] + 22;
       out.push(ln("line", XB, yt, o[0], o[1], ' style="stroke-width:1.2"'));
       var s0 = SB * Lp - BW / 2, r0 = P(s0 + BW, BH / 2), r1 = P(Lp + OVER, BH / 2);
       out.push('<path class="line" d="M ' + f(r0[0]) + " " + f(r0[1]) + " L " + f(r1[0]) + " " + f(r1[1]) + " A " +
@@ -128,7 +130,7 @@ phbFigure("nla-slope-pulley", (function () {
       if (m.m2 > TOL) {
         out.push(rect("ground", HX - side / 2, HT, side, side, EDGE));
         if (side >= 22) out.push(tx("lab", HX, HT + side / 2 + 4, sym("m", "2")));
-        else out.push(tx("lab", HX + side / 2 + 4, HT + side / 2 + 4, sym("m", "2"), "start"));
+        else out.push(tx("lab", HX, HT + side + 12, sym("m", "2")));
       } else {
         out.push('<circle class="dot" cx="' + f(HX) + '" cy="' + f(HT) + '" r="2"/>');
       }
@@ -137,7 +139,7 @@ phbFigure("nla-slope-pulley", (function () {
         var fa = m.fs > 0 ? P(s0 + BW, 2.5) : P(s0, 2.5), fl = (m.fs > 0 ? 1 : -1) * KF * m.Ff;
         var fb = [fa[0] + fl * ux, fa[1] + fl * uy];
         out.push(arrow("vel", fa[0], fa[1], fb[0], fb[1], GREY));
-        out.push(tx("lab", fb[0] - 10 * nx, fb[1] - 10 * ny + 4, sym("F", "f")));
+        out.push(tx("lab", fb[0] - 13 * nx, fb[1] - 13 * ny + 4, sym("F", "f")));
       }
       // the motion: open arrows beside the block and the hanging mass
       if (m.dir !== 0) {
@@ -174,7 +176,7 @@ phbFigure("nla-slope-pulley", (function () {
         }
       }
       // the names of the panels
-      [125, X1].forEach(function (x, i) { out.push(tx("lab", x, H - 12, NAMES.cap[vi][i])); });
+      [130, X1].forEach(function (x, i) { out.push(tx("lab", x, H - 12, NAMES.cap[vi][i])); });
       return out.join("");
     }
   };
