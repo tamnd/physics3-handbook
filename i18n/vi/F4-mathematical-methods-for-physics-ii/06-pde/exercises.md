@@ -81,7 +81,7 @@ Lấy đường tròn bán kính $r$ quanh điểm $(1, 2)$. (a) Với $u = x^2 
 ## Điều kiện
 
 ::: exercise exr:pde-count-conditions {level=1 kind=computation}
-Với mỗi bài toán, hãy gọi tên phương trình, cho biết nó cần bao nhiêu điều kiện ban đầu, và gọi tên loại điều kiện biên ở mỗi biên. (a) Dây đàn guitar giữ chặt hai đầu, được gảy rồi thả ra từ trạng thái đứng yên. (b) Thanh đồng ở nhiệt độ phòng, một đầu nhúng vào nước sôi, đầu kia quấn xốp. (c) Nhiệt độ dừng trong bức tường giữa không khí trong phòng và không khí ngoài trời. (d) Thế điện trong hộp kim loại kín có các vách được giữ ở những điện áp cho trước.
+Với mỗi bài toán, hãy gọi tên phương trình và cho biết nó cần bao nhiêu điều kiện ban đầu. Sau đó gọi tên loại điều kiện biên ở mỗi biên. (a) Dây đàn guitar giữ chặt hai đầu, được gảy rồi thả ra từ trạng thái đứng yên. (b) Thanh đồng ở nhiệt độ phòng, một đầu nhúng vào nước sôi, đầu kia quấn xốp. (c) Nhiệt độ dừng trong bức tường giữa không khí trong phòng và không khí ngoài trời. (d) Thế điện trong hộp kim loại kín có các vách được giữ ở những điện áp cho trước.
 :::
 
 ::: exercise exr:pde-wall-air {level=2 kind=computation}

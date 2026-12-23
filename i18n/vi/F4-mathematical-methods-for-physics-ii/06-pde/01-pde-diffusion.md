@@ -22,9 +22,9 @@ Bảo toàn trong một lớp mỏng. (a) Lớp mỏng của ống giữa $x$ v�
 
 ## Định luật thông lượng
 
-Riêng định luật bảo toàn chưa xác định được $u$, vì có hai ẩn là $u$ và $J$. Điều thứ hai khép bài toán lại. Các phân tử thuốc nhuộm va chạm hỗn loạn, và số phân tử đi qua mặt cắt từ phía đông về phía thưa nhiều hơn chiều ngược lại. Với độ dốc nhỏ, thông lượng tỉ lệ với độ dốc:
+Riêng định luật bảo toàn chưa xác định được $u$, vì có hai ẩn là $u$ và $J$. Điều thứ hai khép bài toán lại. Các phân tử thuốc nhuộm va chạm hỗn loạn. Số phân tử đi qua mặt cắt từ phía đông đúc sang phía thưa nhiều hơn chiều ngược lại. Với độ dốc nhỏ, thông lượng tỉ lệ với độ dốc:
 $$ J = -D\,\frac{\partial u}{\partial x} . $$ {#eq:pde-fick}
-Đây là định luật Fick năm 1855 [@fick1855], và $D$ là hệ số khuếch tán. Đơn vị của $D$ suy ra từ @eq:pde-fick: một lượng trên mỗi mét vuông mỗi giây bằng $D$ nhân một lượng trên $\unit{m^4}$, nên $D$ có đơn vị \unit{m^2/s}. Thay @eq:pde-fick vào @eq:pde-conservation. Với $D$ không đổi,
+Đây là định luật Fick năm 1855 [@fick1855], và $D$ là hệ số khuếch tán. Đơn vị của $D$ suy ra từ @eq:pde-fick. Một lượng trên mỗi mét vuông mỗi giây bằng $D$ nhân một lượng trên $\unit{m^4}$, nên $D$ có đơn vị \unit{m^2/s}. Thay @eq:pde-fick vào @eq:pde-conservation. Với $D$ không đổi,
 $$ \frac{\partial u}{\partial t} = D\,\frac{\partial^2 u}{\partial x^2} , $$ {#eq:pde-diffusion}
 đó là phương trình khuếch tán. Trong không gian, thông lượng là $\mathbf{J} = -D\,\nabla u$, và $\partial u/\partial t = D\,\nabla^2 u$.
 
@@ -48,7 +48,7 @@ Hệ số khuếch tán gần nhiệt độ phòng trên thang logarit, từ thu
 
 Lan qua một quãng cho trước thì mất bao lâu? Phương trình không chứa tốc độ nào. Nó nối tốc độ thay đổi theo thời gian với độ cong theo không gian, nên nối thời gian với bình phương độ dài. Cho phân bố có độ rộng $L$ và độ cao $u$. Khi đó $\partial u/\partial t$ cỡ $u/t$, còn $D\,\partial^2 u/\partial x^2$ cỡ $Du/L^2$. Hai vế khớp nhau khi
 $$ L^2 \sim D\,t . $$ {#eq:pde-scaling}
-Muốn độ rộng gấp đôi thì phải chờ lâu gấp bốn. **Sự lan theo căn bậc hai** này là dấu hiệu của khuếch tán: không có mặt sóng nào chạy với một tốc độ, và sự lan chậm dần khi vết rộng ra.
+Muốn độ rộng gấp đôi thì phải chờ lâu gấp bốn. **Sự lan theo căn bậc hai** này là dấu hiệu của khuếch tán. Không có mặt sóng nào chạy với một tốc độ, và sự lan chậm dần khi vết rộng ra.
 
 Độ rộng tuân theo một định luật chính xác, với mọi dạng ban đầu. Gọi $N = \int u\,\mathrm{d}x$ là toàn bộ lượng chất, và đo độ rộng bằng bình phương khoảng cách trung bình tới tâm, $\sigma^2 = \int x^2 u\,\mathrm{d}x / N$, với tâm tại $x = 0$. Lấy đạo hàm dưới dấu tích phân và dùng @eq:pde-diffusion. Hai lần tích phân từng phần, với $u$ và độ dốc bằng không ở xa, cho
 $$ \frac{\mathrm{d}}{\mathrm{d}t}\int x^2 u\,\mathrm{d}x = D\int x^2\,\frac{\partial^2 u}{\partial x^2}\,\mathrm{d}x = 2D\int u\,\mathrm{d}x = 2DN . $$

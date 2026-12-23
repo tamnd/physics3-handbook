@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Jean le Rond d'Alembert viết phương trình của dây rung dưới dạng phương trình đạo hàm riêng năm 1747. Ông giải nó thành tổng của hai hình dạng chuyển động ngược chiều nhau [@dalembert1747]. Đó là @eq:pde-dalembert-general. Ông đòi hình dạng ban đầu phải cho bởi một công thức duy nhất. Năm 1748 Euler đáp rằng mọi hình dạng bàn tay tạo ra được đều chấp nhận được, kể cả hình có góc nhọn, như cú gảy ở @exr:pde-pluck. Sau đó Daniel Bernoulli khẳng định rằng mọi chuyển động của dây là tổng của các hàm sin. Cuộc tranh cãi của ba người về việc nghiệm được phép chứa những hàm nào kéo dài hàng chục năm, và nó trở lại khi Fourier dùng chuỗi của mình.
+Jean le Rond d'Alembert viết phương trình của dây rung dưới dạng phương trình đạo hàm riêng năm 1747. Ông giải nó thành tổng của hai hình dạng chuyển động ngược chiều nhau [@dalembert1747]. Đó là @eq:pde-dalembert-general. Ông đòi hình dạng ban đầu phải cho bởi một công thức duy nhất. Năm 1748 Euler đáp rằng mọi hình dạng bàn tay tạo ra được đều chấp nhận được, kể cả hình có góc nhọn, như cú gảy ở @exr:pde-pluck. Sau đó Daniel Bernoulli khẳng định rằng mọi chuyển động của dây là tổng của các hàm sin. Cuộc tranh cãi của ba người về việc nghiệm được phép chứa những hàm nào kéo dài hàng chục năm. Nó trở lại khi Fourier dùng chuỗi của mình.
 :::
 
 ::: note {for=history}
@@ -29,12 +29,12 @@ Năm 1813 Siméon Denis Poisson chứng tỏ rằng bên trong vật chất, th�
 :::
 
 ::: note {for=history}
-Năm 1902 Jacques Hadamard đặt câu hỏi bài toán nào của phương trình đạo hàm riêng có ý nghĩa vật lí [@hadamard1902]. Dữ kiện đo được không bao giờ chính xác, nên bài toán có đáp số nhảy vọt khi dữ kiện thay đổi một chút thì không thể mô tả một hệ vật lí. Ông đòi dữ kiện phải xác định duy nhất một đáp số. Ông chỉ ra bài toán Cauchy, với giá trị và độ dốc cho trên một đường. Bài toán này hợp với phương trình sóng nhưng không hợp với phương trình Laplace. Trong các bài giảng ở Yale năm 1923, ông nhấn mạnh yêu cầu thứ ba của @sec:pde-conditions, rằng đáp số thay đổi ít khi dữ kiện thay đổi ít.
+Năm 1902 Jacques Hadamard đặt câu hỏi bài toán nào của phương trình đạo hàm riêng có ý nghĩa vật lí [@hadamard1902]. Dữ kiện đo được không bao giờ chính xác. Vì vậy bài toán có đáp số nhảy vọt khi dữ kiện thay đổi một chút thì không thể mô tả một hệ vật lí. Ông đòi dữ kiện phải xác định duy nhất một đáp số. Ông chỉ ra bài toán Cauchy, với giá trị và độ dốc cho trên một đường. Bài toán này hợp với phương trình sóng nhưng không hợp với phương trình Laplace. Trong các bài giảng ở Yale năm 1923, ông nhấn mạnh yêu cầu thứ ba của @sec:pde-conditions, rằng đáp số thay đổi ít khi dữ kiện thay đổi ít.
 :::
 
 ## Đi tiếp đến đâu
 
-Nửa sau của chương này theo dõi một trạng thái ban đầu hình Gauss và sóng nhiệt hằng năm đi vào lòng đất. Sau đó nó đặt các phương trình lên lưới. Chương 7 giải phương trình truyền nhiệt và phương trình sóng trong hộp bằng phép tách biến. Chương 11 dựng nghiệm của chúng từ hàm Green, và hàm Gauss lan rộng là hàm Green đầu tiên. Ở T1, cùng phương trình ấy mô tả nhiệt trong tường và trong lòng Trái Đất. Bước ngẫu nhiên gồm những bước nhỏ cho $\sigma^2 = 2Dt$, định luật của chuyển động Brown mà Einstein tìm ra năm 1905. Phương trình sóng trở lại ở M2 cho dây, không khí và nước, và ở E1 các phương trình Maxwell cho ra nó đối với ánh sáng, với tốc độ $1/\sqrt{\mu_0\varepsilon_0}$. Phương trình Schrödinger của Q1 trông giống phương trình khuếch tán với hệ số khuếch tán ảo, và các bó sóng của nó cũng lan rộng.
+Nửa sau của chương này theo dõi một trạng thái ban đầu hình Gauss và sóng nhiệt hằng năm đi vào lòng đất. Sau đó nó đặt các phương trình lên lưới. Chương 7 giải phương trình truyền nhiệt và phương trình sóng trong hộp bằng phép tách biến. Chương 11 dựng nghiệm của chúng từ hàm Green, và hàm Gauss lan rộng là hàm Green đầu tiên. Ở T1, cùng phương trình ấy mô tả nhiệt trong tường và trong lòng Trái Đất. Bước ngẫu nhiên gồm những bước nhỏ cho $\sigma^2 = 2Dt$, định luật của chuyển động Brown mà Einstein tìm ra năm 1905. Phương trình sóng trở lại ở M2 cho dây, không khí và nước. Ở E1 các phương trình Maxwell cho ra nó đối với ánh sáng, với tốc độ $1/\sqrt{\mu_0\varepsilon_0}$. Phương trình Schrödinger của Q1 trông giống phương trình khuếch tán với hệ số khuếch tán ảo, và các bó sóng của nó cũng lan rộng.
 
 ## Dữ liệu
 

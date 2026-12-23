@@ -109,7 +109,7 @@ $D$ nhân với biểu thức cuối bằng biểu thức đầu, nên @eq:pde-d
 
 (b) Phương trình tuyến tính với hệ số hằng. Thử $f = e^{rs}$: $Dr^2 + vr = 0$, nên $r = 0$ hoặc $r = -v/D$. Nghiệm tổng quát là $f = A + B\,e^{-vs/D}$.
 
-(c) Khi $s \to +\infty$, $f \to A$, nên chỗ nhô cần $A = 0$. Khi $s \to -\infty$, $e^{-vs/D}$ tăng không giới hạn, nên cũng cần $B = 0$. Chỉ còn lại $u = 0$. Khuếch tán không thể mang một chỗ nhô đi với tốc độ không đổi, và hình dạng duy nhất đi tới được là một bức tường hàm mũ, được cấp từ phía sau.
+(c) Khi $s \to +\infty$, $f \to A$, nên chỗ nhô cần $A = 0$. Khi $s \to -\infty$, $e^{-vs/D}$ tăng không giới hạn, nên cũng cần $B = 0$. Chỉ còn lại $u = 0$. Khuếch tán không thể mang một chỗ nhô đi với tốc độ không đổi. Hình dạng duy nhất đi tới được là một bức tường hàm mũ, được cấp từ phía sau.
 
 (d) Trên độ dài $D/v$, hàm mũ thay đổi theo thừa số $e$. Với nhiệt trong đồng ở \qty{1}{cm/s}, $D/v = \qty{1.16e-4}{m^2/s}/\qty{0.01}{m/s} = \qty{1.16}{cm}$. Mặt đầu chậm hơn có chân dài hơn, vì khuếch tán có nhiều thời gian hơn để chạy trước nó.
 :::
@@ -235,7 +235,7 @@ $$ p = \frac{4k \times \qty{3}{K}}{r^2} = \frac{4 \times \qty{50}{W/(m.K)} \time
 
 (b) Tấm có khối lượng $\rho V = \qty{2700}{kg/m^3} \times \qty{2e-5}{m^3} = \qty{0.054}{kg}$, và nhiệt dung của nó là $C = \qty{0.054}{kg} \times \qty{900}{J/(kg.K)} = \qty{48.6}{J/K}$. Phần \qty{1}{W} dư làm nhiệt độ trung bình tăng với tốc độ $\qty{1}{W}/\qty{48.6}{J/K} = \qty{0.020576}{K/s}$, tức \qty{1.2346}{K/min}.
 
-(c) Các trạng thái dừng sai khác nhau một hằng số, nên một con số là đủ để chọn: nhiệt độ tại một điểm, hoặc nhiệt độ trung bình. Khi các thông lượng cân bằng, nhiệt trong tấm không đổi, nên nhiệt độ trung bình lúc đầu cố định nhiệt độ trung bình ở mọi thời điểm về sau.
+(c) Các trạng thái dừng sai khác nhau một hằng số, nên một con số là đủ để chọn: nhiệt độ tại một điểm, hoặc nhiệt độ trung bình. Khi các thông lượng cân bằng, nhiệt trong tấm không đổi. Vì thế nhiệt độ trung bình lúc đầu cố định nhiệt độ trung bình ở mọi thời điểm về sau.
 :::
 
 ::: hint exr:pde-backward-ripple
