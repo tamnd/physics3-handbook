@@ -36,6 +36,24 @@ title: Solutions
 3. $(1 - u)^2$, with $RL = 1.667$ against $1.875$. It is steepest at the lower end and flattens toward the hook, as the first mode does.
 :::
 
+::: answer chk:stl-polynomials
+1. $\lambda = 3 \times 4 = 12$, and three zeros, at $0$ and $\pm 0.7746$.
+2. $H_1 H_3 = 16x^4 - 24x^2$, and $16 \times 3\sqrt{\pi}/4 - 24 \times \sqrt{\pi}/2 = 12\sqrt{\pi} - 12\sqrt{\pi} = 0$.
+3. There $p = 1 - x^2 = 0$, so the bracket of @eq:stl-green vanishes for any two finite solutions. Finiteness is the whole condition.
+:::
+
+::: answer chk:stl-shooting
+1. Two zeros put it above $\lambda_2 L = 7.6178$ and below $\lambda_3 L = 18.7218$.
+2. Twenty, since $2^{-20} = 9.5 \times 10^{-7}$.
+3. $Z = pX'$ is the sideways pull on the end. A free end has nothing to pull on it sideways, so $Z = 0$.
+:::
+
+::: answer chk:stl-chain-lab
+1. $T = 708/600 = \qty{1.1800}{s}$, so $C = 1.1800/\sqrt{0.50} = \qty{1.6688}{s/m^{1/2}}$ and $g = 4\pi^2/(1.4458\,C^2) = \qty{9.805}{m/s^2}$.
+2. The tension and the inertia both grow with the mass per metre, so it cancels from @eq:stl-chain.
+3. At $0.1898 \times \qty{1.2}{m} = \qty{22.8}{cm}$ above the lower end.
+:::
+
 ## Exercises
 
 ::: answer exr:stl-predict-check
@@ -210,4 +228,100 @@ For (a), the bead has the weight $Mg$ and is pulled sideways by the tension at t
 (c) For $m = 0.5$, $1.2$ against $1.18083$, \qty{1.62}{\%} high. For $m = 1$, $1.125$ against $1.11603$, \qty{0.80}{\%} high; on a chain \qty{80}{cm} long that is \qty{0.5911}{Hz} against \qty{0.5888}{Hz}. For $m = 2$, $1.07143$ against $1.06807$, \qty{0.31}{\%}. For $m = 10$, $1.01613$ against $1.01593$, \qty{0.02}{\%}.
 
 (d) Both tend to $\lambda_1 L = 1$, or $\omega^2 = g/L$, the simple pendulum. A heavy bead carries nearly all of the mass, and its weight keeps the tension nearly the same along the chain. The chain then hangs straight as it swings, so the straight trial becomes the true shape.
+:::
+
+::: answer exr:stl-legendre-p3
+(a) $\lambda = 12 = 3 \times 4$. (b) $0$ and $\pm\sqrt{3/5} = \pm 0.7746$; in order, $-0.8611 < -0.7746 < -0.3400 < 0 < 0.3400 < 0.7746 < 0.8611$. (c) $\tfrac{1}{2}\bigl(5 \times \tfrac{2}{5} - 3 \times \tfrac{2}{3}\bigr) = 0$.
+:::
+
+::: solution exr:stl-legendre-p3
+(a) $P_3' = \tfrac{1}{2}(15x^2 - 3)$, so $(1 - x^2)P_3' = \tfrac{1}{2}(-15x^4 + 18x^2 - 3)$, and its slope is $-30x^3 + 18x$. Then $\lambda P_3 = \tfrac{\lambda}{2}(5x^3 - 3x)$ cancels it when $5\lambda/2 = 30$, so $\lambda = 12$. The $x$ terms agree too: $-3\lambda/2 = -18$. This is $n(n + 1)$ with $n = 3$.
+
+(b) $P_3 = \tfrac{1}{2}x(5x^2 - 3)$ is zero at $x = 0$ and at $x^2 = 3/5$. Each zero of $P_3$ lies between two zeros of $P_4$, as the count of zeros of @sec:stl-eigen says for neighbouring modes.
+
+(c) $\int_{-1}^{1} x\,P_3\,\mathrm{d}x = \tfrac{1}{2}\int_{-1}^{1} (5x^4 - 3x^2)\,\mathrm{d}x = \tfrac{1}{2}(2 - 2) = 0$.
+:::
+
+::: answer exr:stl-laguerre
+(a) The terms add to zero. (b) $\tfrac{1}{2}(-3! + 5 \times 2! - 6 \times 1! + 2) = 0$. (c) $x = 2 \pm \sqrt{2}$, that is $0.5858$ and $3.4142$.
+:::
+
+::: solution exr:stl-laguerre
+(a) $L_2' = x - 2$ and $L_2'' = 1$. Then $x \times 1 + (1 - x)(x - 2) + (x^2 - 4x + 2) = x + (3x - x^2 - 2) + x^2 - 4x + 2 = 0$.
+
+(b) $(1 - x)(x^2 - 4x + 2) = -x^3 + 5x^2 - 6x + 2$. With the weight, each $x^n$ gives $n!$, so the overlap is $\tfrac{1}{2}(-6 + 10 - 6 + 2) = 0$.
+
+(c) $x^2 - 4x + 2 = 0$ gives $x = 2 \pm \sqrt{2}$. Mode 3 of the list has two zeros, both inside $0 < x < \infty$.
+:::
+
+::: answer exr:stl-gram-legendre
+(a) $x^3 - \tfrac{3}{5}x$; the overlaps with $1$ and $x^2$ are zero by symmetry. (b) $\tfrac{5}{2}\bigl(x^3 - \tfrac{3}{5}x\bigr) = P_3$. (c) $x^3 - \tfrac{3}{2}x = H_3/8$. (d) Only the overlap with $x$ survives, and it depends on the weight.
+:::
+
+::: solution exr:stl-gram-legendre
+(a) The overlaps of $x^3$ with $1$ and with $x^2$ have odd integrands, so they vanish on a symmetric interval with an even weight. The part along $x$ is $x\int x^4\,\mathrm{d}x/\int x^2\,\mathrm{d}x = x \times (2/5)/(2/3) = \tfrac{3}{5}x$. So the new polynomial is $x^3 - \tfrac{3}{5}x$.
+
+(b) At $x = 1$ it is $2/5$. Times $5/2$ it becomes $\tfrac{1}{2}(5x^3 - 3x) = P_3$.
+
+(c) With the weight $e^{-x^2}$ the part along $x$ is $x \times (3\sqrt{\pi}/4)/(\sqrt{\pi}/2) = \tfrac{3}{2}x$. So the answer is $x^3 - \tfrac{3}{2}x$, and $H_3 = 8x^3 - 12x$ is $8$ times it.
+
+(d) Both weights are even, so in both cases only the overlap with $x$ is left. Its size is the ratio of $\int x^4 w$ to $\int x^2 w$. The wider weight $e^{-x^2}$ counts large $x$ more, and the ratio grows from $3/5$ to $3/2$.
+:::
+
+::: answer exr:stl-secant
+(a) $\Lambda = 1.4674$. (b) The errors are $2.2 \times 10^{-2}$, $2.0 \times 10^{-3}$, $1.5 \times 10^{-5}$ and $1.1 \times 10^{-8}$; the factor grows from $11$ to $130$ to $1400$. (c) Five secant steps against $26$ halvings. (d) When the miss bends strongly or a step jumps out of the bracket.
+:::
+
+::: solution exr:stl-secant
+(a) The line through $(1.2, 0.11543)$ and $(1.7, -0.10041)$ crosses zero at $1.7 - (-0.10041) \times 0.5/(-0.21584) = 1.7 - 0.23260 = 1.4674$.
+
+(b) Against $\lambda_1 L = 1.44580$, the errors of the three new shots are $+0.0216$, $-0.0020$ and $+1.5 \times 10^{-5}$, and the fourth shot is off by $1.1 \times 10^{-8}$. The factor between steps grows each time. Near the root the error of a step is about a constant times the product of the two errors before it. So the number of correct digits grows by a factor of about $1.6$ per step, while bisection adds one binary digit per shot.
+
+(c) Five secant steps bring the error below $10^{-8}$. Bisection from the bracket of width $0.5$ needs $0.5/2^k < 10^{-8}$, so $k = 26$ halvings.
+
+(d) The secant line can cross zero outside the bracket when the miss is far from straight, as it is near a turn of the curve. The next shot may then land near another eigenvalue, or far off. Bisection never leaves the bracket. A safe program keeps the bracket and takes the secant step only when it falls inside.
+:::
+
+::: hint exr:stl-shoot-bead
+For (a), use the rule of @sec:stl-shooting: a shot with $k$ zeros lies between $\lambda_k$ and $\lambda_{k + 1}$. For (c), compare the inertia $M\omega^2$ of the bead with the sideways pull of the chain on it. For (d), think of the chain above the bead as a string held at both ends.
+:::
+
+::: answer exr:stl-shoot-bead
+(a) $10 < \lambda_2 L < 20$. (b) $f_2 = \qty{2.275}{Hz}$ and $f_2/f_1 = 3.864$. (c) At $f_2$ the bead needs a large force to move, and the chain can give only a small sideways pull. (d) Mode 1 falls toward the pendulum, while mode 2 is close to that of a string held at both ends, with $\lambda_2 L \approx 1.5\pi^2 = 14.8$.
+:::
+
+::: solution exr:stl-shoot-bead
+(a) One zero at $\Lambda = 10$ puts $10$ between $\lambda_1 L$ and $\lambda_2 L$. Two zeros at $\Lambda = 20$ put $20$ between $\lambda_2 L$ and $\lambda_3 L$. So $\lambda_2 L$ lies in $[10, 20]$, a bracket for bisection.
+
+(b) $f_2 = \sqrt{\qty{9.81}{m/s^2} \times 16.660/\qty{0.80}{m}}/(2\pi) = \qty{2.275}{Hz}$. With $f_1 = \qty{0.5888}{Hz}$ from @ex:stl-shoot-bead, $f_2/f_1 = \sqrt{16.660/1.11603} = 3.864$.
+
+(c) The condition at the bead is $X'(0) = -\lambda X(0)$. In mode 2, $\lambda_2 L = 16.660$, so the chain leaves the bead with a slope $16.66$ times the swing of the bead per length $L$. A small swing of the bead needs a steep chain above it. Put the other way, the bead has the inertia $M\omega^2$, which at $\omega_2$ is $16.7$ times its weight per unit swing over $L$, and the tension can push it only a little. So the bead stays close to the axis, like a held end, and the node sits only \qty{4.85}{cm} above it.
+
+(d) In mode 1 the heavy bead swings like a bob, and $\lambda_1 L$ falls from $1.4458$ toward $1$. In mode 2 the bead nearly stands still, so the chain swings between two nearly fixed points. Its tension runs from $\mu g L$ at the bead to $2\mu g L$ at the hook, about $1.5\,\mu g L$ on average. A string with that tension held at both ends has $\omega^2 = \pi^2 \times 1.5\,gL/L^2$, or $\lambda L = 1.5\pi^2 = 14.8$, near the true $16.660$. The bead pulls the two modes apart, so the ratio grows from $2.2954$ to $3.864$.
+:::
+
+::: answer exr:stl-lab-g
+(a) $s = \qty{2.7820}{s^2/m}$, $b = \qty{0.0013}{s^2}$, $g = \qty{9.815}{m/s^2}$. (b) $4\pi^2/s = \qty{14.19}{m/s^2}$. (c) $b$ changes, by $s \times \qty{5}{mm} = \qty{0.0139}{s^2}$; the $g$ from the slope is safe.
+:::
+
+::: solution exr:stl-lab-g
+(a) The five points $(L, T^2)$ of the table give the slope $s = \qty{2.7820}{s^2/m}$ and the intercept $b = \qty{0.0013}{s^2}$, near zero as @eq:stl-lab-period says. Since $T^2 = 4\pi^2 L/(g\,\lambda_1 L)$, the slope gives $g = 4\pi^2/(1.4458 \times \qty{2.7820}{s^2/m}) = \qty{9.815}{m/s^2}$. The fit through the origin of @sec:stl-chain-lab gave \qty{9.808}{m/s^2}; the free intercept costs some precision.
+
+(b) The pendulum law gives $g = 4\pi^2/s = \qty{14.19}{m/s^2}$, wrong by the factor $1.4458$. That law puts all of the mass at the lower end, where $\lambda_1 L = 1$. The chain carries its mass all along, so it swings faster, and its slope $s$ is smaller by $1.4458$.
+
+(c) A length too short by \qty{5}{mm} shifts every point to the left by the same amount. The slope stays the same, and the intercept grows by $s \times \qty{0.005}{m} = \qty{0.0139}{s^2}$, to \qty{0.0152}{s^2}. So the $g$ from the slope of the free fit is safe. A fit through the origin would now give \qty{9.742}{m/s^2}, too low by \qty{0.7}{\%}.
+:::
+
+::: answer exr:stl-lab-node
+(a) $S(\lambda_n x) = 0$ where $\lambda_n x$ is a zero $\lambda_k L$ of $S$, with $k < n$. (b) \qty{6.18}{cm} and \qty{32.55}{cm} above the lower end. (c) $f_3 = \qty{2.4115}{Hz}$, a metronome at $145$ beats per minute. (d) It dies out sooner, its lower node lies near the end, and the hand must move faster and with a smaller push.
+:::
+
+::: solution exr:stl-lab-node
+(a) Mode $n$ is $S(\lambda_n x)$, and the hook puts a zero of $S$ at $\lambda_n L = z_n$. The same function $S$ is zero at all of $z_1 < z_2 < \dots$, so $S(\lambda_n x) = 0$ wherever $\lambda_n x = z_k$. Inside the chain $x < L$, so $z_k < z_n$ and $k = 1, \dots, n - 1$. The nodes sit at $x/L = z_k/z_n$.
+
+(b) Mode 3 has $x/L = 1.4458/18.7218 = 0.0772$ and $7.6178/18.7218 = 0.4069$. On the chain of \qty{80}{cm} these are \qty{6.18}{cm} and \qty{32.55}{cm}.
+
+(c) $f_3 = \sqrt{\qty{9.81}{m/s^2} \times 18.7218/\qty{0.80}{m}}/(2\pi) = \qty{2.4115}{Hz}$, or $144.7$ swings per minute. One push per beat needs a metronome at about $145$ beats per minute.
+
+(d) Mode 3 swings faster, so each push must be quicker and smaller to keep the shape clean, and the swing dies out sooner when the hand stops. Its lower node lies only \qty{6}{cm} above the end, where the chain moves least. At 30 frames per second, a swing of mode 3 spans only $12$ frames, against $20$ for mode 2.
 :::
