@@ -811,6 +811,9 @@ symbols:
     meaning: the linear charge density
     volume: E1
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the wavelength
       - scope: E1/13-em-waves
         meaning: the wavelength
       - scope: M2/06-wave-equation
@@ -850,9 +853,6 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: an eigenvalue, the rate of a motion
-      # B1 chapter 6, Cooking
-      - scope: B1/06-cooking
-        meaning: the wavelength
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1169,7 +1169,7 @@ symbols:
         meaning: the torque about the steering axis
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
-        meaning: the time constant, of a sphere R^2/(pi^2 D) or of a body that warms as a whole mc/(hA)
+        meaning: the time constant of a sphere, R^2/(pi^2 D)
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1376,6 +1376,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the power per unit volume
       - scope: E1/13-em-waves
         meaning: the momentum that a wave carries
       - scope: F3/05-gradient
@@ -1404,9 +1407,6 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the heat made by each kilogram of a body, as a power'
-      # B1 chapter 6, Cooking
-      - scope: B1/06-cooking
-        meaning: the power per unit volume
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1697,7 +1697,7 @@ symbols:
     local:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
-        meaning: the temperature of the surface, held fixed in the models of diffusion
+        meaning: the temperature at which the faces of the food are held
   - latex: 'T_\mathrm{a}'
     macro: 'T_\mathrm{a}'
     meaning: the temperature of the air
@@ -1913,6 +1913,9 @@ symbols:
     concept: amplitude
     volume: M2
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the area of the surface of a body
       - scope: E1
         meaning: an area
       # F3 chapter 4, Multiple integrals
@@ -1944,9 +1947,6 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the area of the surface of a body, or a cross-section'
-      # B1 chapter 6, Cooking
-      - scope: B1/06-cooking
-        meaning: the area of the surface of a body
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2011,6 +2011,9 @@ symbols:
     meaning: the energy of the oscillator
     volume: M2
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the electric field of the waves
       # A1 chapter 2, Earth, Moon and Sun
       - scope: A1/02-earth-moon-and-sun
         meaning: the elongation of the Moon from the Sun
@@ -2023,9 +2026,6 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the modulus of Young'
-      # B1 chapter 6, Cooking
-      - scope: B1/06-cooking
-        meaning: the electric field of the waves
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -2238,6 +2238,9 @@ symbols:
     meaning: the spacing of the beads of a chain
     volume: M2
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the radius of the runny core of an egg
       # A1 chapter 6, section 06 (part D)
       - scope: A1/06-distances-to-the-stars
         meaning: the angle of a direction from the axis of a camera
@@ -2293,9 +2296,6 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the deceleration
-      # B1 chapter 6, Cooking
-      - scope: B1/06-cooking
-        meaning: the radius of the runny core of an egg
   - latex: 'y'
     meaning: the displacement of a string at a place and a time
     volume: M2
@@ -2392,6 +2392,9 @@ symbols:
     meaning: the height of a plucked string
     volume: M2
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the heat transfer coefficient
       - scope: E1/07-magnetic-field
         meaning: the thickness of a strip
       - scope: F3/02-series
@@ -2433,13 +2436,13 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the distance of the centre of mass from the contact line
-      # B1 chapter 6, Cooking
-      - scope: B1/06-cooking
-        meaning: the heat transfer coefficient
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the distance between two hot spots next to each other
       # F2 chapter 5, The uncertainty budget
       - scope: F2/05-uncertainty-budget
         meaning: 'the length of the thread, from the pivot to the top of the bag'
@@ -2456,9 +2459,6 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the length of the push of the legs'
-      # B1 chapter 6, Cooking
-      - scope: B1/06-cooking
-        meaning: the distance between two hot spots next to each other
   - latex: '\tilde{y}'
     macro: '\tilde{y}'
     meaning: the complex amplitude of a wave
@@ -3259,6 +3259,9 @@ symbols:
     meaning: a function
     volume: F3
     local:
+      # B1 chapter 6, Cooking
+      - scope: B1/06-cooking
+        meaning: the frequency of the waves
       - scope: F3/06-divergence-curl
         meaning: twice the vertical component of the turning of the Earth, $2\Omega\sin\varphi$
       # F3 chapter 14, Fourier series
@@ -3282,9 +3285,6 @@ symbols:
       # E3 chapter 1, What light is
       - scope: E3/01-what-light-is
         meaning: 'the rate of the wheel'
-      # B1 chapter 6, Cooking
-      - scope: B1/06-cooking
-        meaning: the frequency of the waves
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -3819,6 +3819,20 @@ symbols:
     macro: 'c_{p,\mathrm{w}}'
     meaning: the specific heat capacity of water
     volume: B1
+  - latex: '\mathrm{Bi}'
+    macro: '\mathrm{Bi}'
+    meaning: the Biot number, hR/k
+    concept: biot-number
+    volume: B1
+  - latex: '\varepsilon'''
+    macro: '\varepsilon'''
+    meaning: the real part of the relative permittivity
+    volume: B1
+  - latex: '\varepsilon'''''
+    macro: '\varepsilon'''''
+    meaning: the loss part of the relative permittivity
+    concept: dielectric-heating
+    volume: B1
   - latex: 'c_{p,\mathrm{d}}'
     macro: 'c_{p,\mathrm{d}}'
     meaning: the specific heat capacity of the dry part of a food
@@ -3834,20 +3848,6 @@ symbols:
   - latex: 'T_2'
     macro: 'T_2'
     meaning: the temperature of the upper face of a wall
-    volume: B1
-  - latex: '\mathrm{Bi}'
-    macro: '\mathrm{Bi}'
-    meaning: the Biot number, hR/k
-    concept: biot-number
-    volume: B1
-  - latex: '\varepsilon'''
-    macro: '\varepsilon'''
-    meaning: the real part of the relative permittivity
-    volume: B1
-  - latex: '\varepsilon'''''
-    macro: '\varepsilon'''''
-    meaning: the loss part of the relative permittivity
-    concept: dielectric-heating
     volume: B1
   # Q1 Modern Physics, chapter 1
   - latex: 'v_\mathrm{rms}'
