@@ -2717,6 +2717,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the mass excess, $(M - A\,\mathrm{u})c^2$'
+      # E3 chapter 6, The Fresnel equations, part 2
+      - scope: E3/06-fresnel
+        meaning: 'the difference of the phase shifts of total internal reflection'
   - latex: 'A'
     meaning: the amplitude
     concept: amplitude
@@ -2963,6 +2966,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the temperature of the steak at the start'
+      # E3 chapter 6, The Fresnel equations, part 2
+      - scope: E3/06-fresnel
+        meaning: 'the factor in front of the transmittance of a wide gap'
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -3083,6 +3089,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the thermal diffusivity'
+      # E3 chapter 6, The Fresnel equations, part 2
+      - scope: E3/06-fresnel
+        meaning: 'the decay constant of the evanescent wave'
   # A1 chapter 4, section 05 (part C)
   - latex: '\Sigma'
     macro: '\Sigma'
@@ -5631,6 +5640,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the wavelength set by the crystal
+      # E3 chapter 6, The Fresnel equations, part 2
+      - scope: E3/06-fresnel
+        meaning: 'the wavelength in vacuum'
   # A1 chapter 5, index and sections 05 and 07 (part C)
   - latex: 'v_\mathrm{E}'
     macro: 'v_\mathrm{E}'
@@ -6200,6 +6212,10 @@ symbols:
     macro: '\theta_\mathrm{B}'
     meaning: 'the glancing angle of the unshifted peak'
     volume: Q1
+    local:
+      # E3 chapter 6, The Fresnel equations, part 2
+      - scope: E3/06-fresnel
+        meaning: 'Brewster''s angle'
   - latex: '\theta_\mathrm{B}'''
     macro: '\theta_\mathrm{B}'''
     meaning: 'the glancing angle of the shifted peak'
@@ -7719,4 +7735,25 @@ symbols:
   - latex: 'R_\mathrm{p}'
     macro: 'R_\mathrm{p}'
     meaning: 'the reflectance for p light'
+    volume: E3
+  # E3 chapter 6, The Fresnel equations, part 2
+  - latex: '\theta''_\mathrm{B}'
+    macro: '\theta''_\mathrm{B}'
+    meaning: 'Brewster''s angle for light from the second material'
+    volume: E3
+  - latex: 'T_{\mathrm{s},N}'
+    macro: 'T_{\mathrm{s},N}'
+    meaning: 'the fraction of the s light that a pile of N plates passes'
+    volume: E3
+  - latex: '\delta_\mathrm{s}'
+    macro: '\delta_\mathrm{s}'
+    meaning: 'the phase shift of total internal reflection for s light'
+    volume: E3
+  - latex: '\delta_\mathrm{p}'
+    macro: '\delta_\mathrm{p}'
+    meaning: 'the phase shift of total internal reflection for p light'
+    volume: E3
+  - latex: 'k_0'
+    macro: 'k_0'
+    meaning: 'the wavenumber in vacuum, 2 pi over the wavelength'
     volume: E3
