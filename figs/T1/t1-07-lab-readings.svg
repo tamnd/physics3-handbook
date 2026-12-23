@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.32pt" height="98.94pt" viewBox="0 0 370.32 98.94">
-<!-- figure t1-07-lab-readings from figs/T1/t1-07-lab-readings.py, function lab_readings; no label -->
-<metadata id="m3-figure">{"name": "t1-07-lab-readings", "source": "figs/T1/t1-07-lab-readings.py", "function": "lab_readings", "labels": [], "sha256": "d566583aaa43c517e46c2f99c20076babc97ff110ecb7a98a279ce1fba7737ae", "alt": "Simulated readings, three graphs against the time in minutes, from 0 to 10. (a) The temperature in degrees Celsius: the cup starts at 80 and cools along a gentle curve to 54.5; the bowl starts at 15 and warms to 16.5. (b) The voltage across the resistor, which falls from 1.21 volts to 0.71 volts. (c) Part 2: the cup and the bowl both start at 21 degrees; the cup falls to 10.5 and the bowl rises to 22.5."}</metadata>
+<!-- figure t1-07-lab-readings from figs/T1/t1-07-lab-readings.py, function lab_readings; fig:sdl-lab-readings -->
+<metadata id="m3-figure">{"name": "t1-07-lab-readings", "source": "figs/T1/t1-07-lab-readings.py", "function": "lab_readings", "labels": ["fig:sdl-lab-readings"], "sha256": "d566583aaa43c517e46c2f99c20076babc97ff110ecb7a98a279ce1fba7737ae", "alt": "Simulated readings, three graphs against the time in minutes, from 0 to 10. (a) The temperature in degrees Celsius: the cup starts at 80 and cools along a gentle curve to 54.5; the bowl starts at 15 and warms to 16.5. (b) The voltage across the resistor, which falls from 1.21 volts to 0.71 volts. (c) Part 2: the cup and the bowl both start at 21 degrees; the cup falls to 10.5 and the bowl rises to 22.5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

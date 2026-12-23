@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.98pt" height="162.46pt" viewBox="0 0 296.98 162.46">
-<!-- figure t1-07-max-work from figs/T1/t1-07-max-work.py, function max_work; no label -->
-<metadata id="m3-figure">{"name": "t1-07-max-work", "source": "figs/T1/t1-07-max-work.py", "function": "max_work", "labels": [], "sha256": "0decd62fc26b16b38116b4aca4e40a6174313ca70d451e8c427e0af8197b633b", "alt": "A graph of the efficiency of a reversible engine, from 0 to 0.2, against the heat given out by the water, from 0 to 80 kilojoules. The curve starts at 0.193 when the water is at 90 degrees Celsius and falls, bending a little, to 0 at 73.3 kilojoules, when the water has reached the 20 degrees of the room. The area under the curve is shaded: it is the most work, 7.56 kilojoules."}</metadata>
+<!-- figure t1-07-max-work from figs/T1/t1-07-max-work.py, function max_work; fig:sdl-max-work -->
+<metadata id="m3-figure">{"name": "t1-07-max-work", "source": "figs/T1/t1-07-max-work.py", "function": "max_work", "labels": ["fig:sdl-max-work"], "sha256": "0decd62fc26b16b38116b4aca4e40a6174313ca70d451e8c427e0af8197b633b", "alt": "A graph of the efficiency of a reversible engine, from 0 to 0.2, against the heat given out by the water, from 0 to 80 kilojoules. The curve starts at 0.193 when the water is at 90 degrees Celsius and falls, bending a little, to 0 at 73.3 kilojoules, when the water has reached the 20 degrees of the room. The area under the curve is shaded: it is the most work, 7.56 kilojoules."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

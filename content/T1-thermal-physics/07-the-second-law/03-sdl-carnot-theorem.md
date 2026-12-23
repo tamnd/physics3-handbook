@@ -6,9 +6,9 @@ Chapter 6 found the efficiency $1 - T_\mathrm{c}/T_\mathrm{h}$ for a Carnot cycl
 
 ## Engines that can run backward
 
-The proof needs one property of a reversible engine. Every step of its cycle is reversible, so the whole cycle can be run backward. Run backward, the engine takes in the work $W_\mathrm{out}$ and the heat $Q_\mathrm{c}$ from the cold reservoir, and gives $Q_\mathrm{h}$ to the hot one. It is then a fridge, with the same three energies as the engine and all three arrows turned round. The Carnot cycle of @sec:eng-carnot is such an engine. Its isotherms take in heat across a difference that tends to zero, and its adiabats have no heat at all.
+The proof needs one property of a reversible engine: every step of its cycle is reversible, so the whole cycle can be run backward. Run backward, the engine takes in the work $W_\mathrm{out}$ and the heat $Q_\mathrm{c}$ from the cold reservoir, and gives $Q_\mathrm{h}$ to the hot one. It is then a fridge, with the same three energies as the engine and all three arrows turned round. The Carnot cycle of @sec:eng-carnot is such an engine. Its isotherms take in heat across a difference that tends to zero, and its adiabats have no heat at all.
 
-An irreversible engine cannot do this. Run a petrol engine backward and it does not suck burnt gas in through its exhaust and give fuel back.
+Can an irreversible engine do the same? Run a petrol engine backward, and it does not suck burnt gas in through its exhaust and give fuel back.
 
 ## The theorem and its proof
 
@@ -26,7 +26,7 @@ No work goes in or out, so by the first law the cold reservoir loses the same he
 *Part (b).* Let R and R' both be reversible. Part (a) with X = R' gives $\eta_\mathrm{R'} \le \eta_\mathrm{R}$. Since R' can also run backward, part (a) with the roles swapped gives $\eta_\mathrm{R} \le \eta_\mathrm{R'}$. So $\eta_\mathrm{R} = \eta_\mathrm{R'}$.
 :::
 
-@fig:sdl-theorem shows the proof with numbers. In the moving figure you choose the efficiency of X. Above the Carnot efficiency the pair pumps heat from cold to hot by itself. Below it, heat flows from hot to cold, which the second law allows.
+@fig:sdl-theorem shows the proof with numbers, and in the moving figure you choose the efficiency of X. Above the Carnot efficiency the pair pumps heat from cold to hot by itself. Below it, heat flows from hot to cold, which the second law allows.
 
 ::: figure fig:sdl-theorem {fig=t1-07-theorem width=1 interactive=sdl-carnot-theorem}
 Carnot's theorem between \qty{400}{K} and \qty{300}{K}, where a reversible engine has $\eta_\mathrm{R} = 0.25$. (a) An engine X claims $\eta_\mathrm{X} = 0.30$: it takes \qty{100}{J}, gives out \qty{30}{J} of work and \qty{70}{J} of heat. Its work runs R backward, which takes \qty{90}{J} from the cold reservoir and gives \qty{120}{J} to the hot one. (b) The pair moves \qty{20}{J} from cold to hot with no work, against Clausius.
@@ -34,7 +34,7 @@ Carnot's theorem between \qty{400}{K} and \qty{300}{K}, where a reversible engin
 
 ## The efficiency of every reversible engine
 
-Part (b) says something strong. The efficiency of a reversible engine cannot depend on its gas, its size or the shape of its cycle. It can depend only on the two reservoirs, and so only on their temperatures. Chapter 6 computed it for one reversible engine, the Carnot cycle of an ideal gas, and found $1 - T_\mathrm{c}/T_\mathrm{h}$. So every reversible engine between $T_\mathrm{h}$ and $T_\mathrm{c}$ has this efficiency, and part (a) turns @eq:eng-limit into a theorem:
+Part (b) says something strong: the efficiency of a reversible engine cannot depend on its gas, its size or the shape of its cycle. It can depend only on the two reservoirs, and so only on their temperatures. Chapter 6 computed it for one reversible engine, the Carnot cycle of an ideal gas, and found $1 - T_\mathrm{c}/T_\mathrm{h}$. So every reversible engine between $T_\mathrm{h}$ and $T_\mathrm{c}$ has this efficiency, and part (a) turns @eq:eng-limit into a theorem:
 $$ \eta \le \eta_\mathrm{C} = 1 - \frac{T_\mathrm{c}}{T_\mathrm{h}} , $$ {#eq:sdl-limit}
 with the equal sign for a reversible engine only. Here $T$ is still the temperature of the ideal-gas thermometer. @sec:sdl-thermodynamic-temperature frees it from the gas.
 

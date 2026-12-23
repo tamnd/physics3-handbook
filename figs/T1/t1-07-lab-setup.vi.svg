@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="370.17pt" height="133.31pt" viewBox="0 0 370.17 133.31">
-<!-- figure t1-07-lab-setup from figs/T1/t1-07-lab-setup.py, function lab_setup; no label -->
-<metadata id="m3-figure">{"name": "t1-07-lab-setup", "source": "figs/T1/t1-07-lab-setup.py", "function": "lab_setup", "labels": [], "sha256": "01272dd87247b6ea0fac4c5260c3d9c26405521277177449fa5a5bb8312debc7", "sidecar": "36f37aa544698d6a34355e05418c2c494bb327526eaacb59653e5b5493e4131c", "alt": "Two drawings of the same kit in cross-section: a steel cup of water on a thin module, on a heat sink whose fins stand in a bowl of water. (a) Two wires lead from the module to a resistor, and two more from its ends to a small board, the Arduino. A probe hangs in the cup and another in the bowl, and their cables also go to the Arduino. (b) The wires from the module lead through a meter, a circle marked A, to a supply of 5 volts."}</metadata>
+<!-- figure t1-07-lab-setup from figs/T1/t1-07-lab-setup.py, function lab_setup; fig:sdl-lab-setup -->
+<metadata id="m3-figure">{"name": "t1-07-lab-setup", "source": "figs/T1/t1-07-lab-setup.py", "function": "lab_setup", "labels": ["fig:sdl-lab-setup"], "sha256": "01272dd87247b6ea0fac4c5260c3d9c26405521277177449fa5a5bb8312debc7", "sidecar": "36f37aa544698d6a34355e05418c2c494bb327526eaacb59653e5b5493e4131c", "alt": "Two drawings of the same kit in cross-section: a steel cup of water on a thin module, on a heat sink whose fins stand in a bowl of water. (a) Two wires lead from the module to a resistor, and two more from its ends to a small board, the Arduino. A probe hangs in the cup and another in the bowl, and their cables also go to the Arduino. (b) The wires from the module lead through a meter, a circle marked A, to a supply of 5 volts."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

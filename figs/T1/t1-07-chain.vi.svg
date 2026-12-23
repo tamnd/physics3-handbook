@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="146.47pt" height="243.83pt" viewBox="0 0 146.47 243.83">
-<!-- figure t1-07-chain from figs/T1/t1-07-chain.py, function chain; no label -->
-<metadata id="m3-figure">{"name": "t1-07-chain", "source": "figs/T1/t1-07-chain.py", "function": "chain", "labels": [], "sha256": "e68289c4c8e57331a1176027c72d3c160c85e22f88d2fff4c41310b57b461310", "sidecar": "cef1ce425af336da00a39b86c80e3c7d819ecd19614363037050723f275ba809", "alt": "A column of six reservoirs, one above the other, at 400, 320, 240, 160, 80 and 0 kelvins, with an engine between each two. The first engine takes 100 joules from the reservoir at 400 kelvins and gives 80 joules to the one at 320. The next ones give 60, 40 and 20 joules to the reservoirs below. Each engine sends 20 joules of work to the right. The arrows of heat get narrower down the column. The fifth engine, and the reservoir at 0 kelvins below it, are dashed."}</metadata>
+<!-- figure t1-07-chain from figs/T1/t1-07-chain.py, function chain; fig:sdl-chain -->
+<metadata id="m3-figure">{"name": "t1-07-chain", "source": "figs/T1/t1-07-chain.py", "function": "chain", "labels": ["fig:sdl-chain"], "sha256": "e68289c4c8e57331a1176027c72d3c160c85e22f88d2fff4c41310b57b461310", "sidecar": "cef1ce425af336da00a39b86c80e3c7d819ecd19614363037050723f275ba809", "alt": "A column of six reservoirs, one above the other, at 400, 320, 240, 160, 80 and 0 kelvins, with an engine between each two. The first engine takes 100 joules from the reservoir at 400 kelvins and gives 80 joules to the one at 320. The next ones give 60, 40 and 20 joules to the reservoirs below. Each engine sends 20 joules of work to the right. The arrows of heat get narrower down the column. The fifth engine, and the reservoir at 0 kelvins below it, are dashed."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.09pt" height="155.28pt" viewBox="0 0 347.09 155.28">
-<!-- figure t1-07-violators from figs/T1/t1-07-violators.py, function violators; no label -->
-<metadata id="m3-figure">{"name": "t1-07-violators", "source": "figs/T1/t1-07-violators.py", "function": "violators", "labels": [], "sha256": "b6058e7f43c04275d286deb9f43e5b9b5bd3255978c9a941c467149dde0c8265", "alt": "Two energy diagrams. (a) A long box at the top is a single reservoir. A circle K below it takes a broad arrow Q from the reservoir and sends an arrow of the same width to the right, the work W out equal to Q. There is no second reservoir. (b) A hot reservoir at the top and a cold one at the bottom, with a circle C between them. An arrow Q goes up from the cold reservoir into C, and an arrow Q of the same width goes up from C into the hot reservoir. No work goes in or out."}</metadata>
+<!-- figure t1-07-violators from figs/T1/t1-07-violators.py, function violators; fig:sdl-violators -->
+<metadata id="m3-figure">{"name": "t1-07-violators", "source": "figs/T1/t1-07-violators.py", "function": "violators", "labels": ["fig:sdl-violators"], "sha256": "b6058e7f43c04275d286deb9f43e5b9b5bd3255978c9a941c467149dde0c8265", "alt": "Two energy diagrams. (a) A long box at the top is a single reservoir. A circle K below it takes a broad arrow Q from the reservoir and sends an arrow of the same width to the right, the work W out equal to Q. There is no second reservoir. (b) A hot reservoir at the top and a cold one at the bottom, with a circle C between them. An arrow Q goes up from the cold reservoir into C, and an arrow Q of the same width goes up from C into the hot reservoir. No work goes in or out."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

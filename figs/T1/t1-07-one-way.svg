@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.67pt" height="78.17pt" viewBox="0 0 371.67 78.17">
-<!-- figure t1-07-one-way from figs/T1/t1-07-one-way.py, function one_way; no label -->
-<metadata id="m3-figure">{"name": "t1-07-one-way", "source": "figs/T1/t1-07-one-way.py", "function": "one_way", "labels": [], "sha256": "e914b56ebabc98d4393757b487b2da9a5d176d06e29a7463526aa7fca7afe371", "alt": "Three small drawings. (a) A block on a floor, drawn dashed at the left with an arrow v, and solid further right where it has stopped. The floor under it is marked warm. (b) Two bricks side by side, one hot and one cold, with an arrow Q from the hot one to the cold one. (c) Two glasses of water, at 80 and at 20 degrees Celsius, and an arrow to one larger glass at 50 degrees."}</metadata>
+<!-- figure t1-07-one-way from figs/T1/t1-07-one-way.py, function one_way; fig:sdl-one-way -->
+<metadata id="m3-figure">{"name": "t1-07-one-way", "source": "figs/T1/t1-07-one-way.py", "function": "one_way", "labels": ["fig:sdl-one-way"], "sha256": "e914b56ebabc98d4393757b487b2da9a5d176d06e29a7463526aa7fca7afe371", "alt": "Three small drawings. (a) A block on a floor, drawn dashed at the left with an arrow v, and solid further right where it has stopped. The floor under it is marked warm. (b) Two bricks side by side, one hot and one cold, with an arrow Q from the hot one to the cold one. (c) Two glasses of water, at 80 and at 20 degrees Celsius, and an arrow to one larger glass at 50 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

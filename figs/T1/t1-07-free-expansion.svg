@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.56pt" height="91.68pt" viewBox="0 0 302.56 91.68">
-<!-- figure t1-07-free-expansion from figs/T1/t1-07-free-expansion.py, function free_expansion; no label -->
-<metadata id="m3-figure">{"name": "t1-07-free-expansion", "source": "figs/T1/t1-07-free-expansion.py", "function": "free_expansion", "labels": [], "sha256": "b1d6c0f3c9948ab6c3438f30d14345ac8439994bfcdaa3b4adcad8812be42e5c", "alt": "Two drawings of a box, each twice as wide as it is high. (a) A wall in the middle; 40 dots, the molecules, fill the left half, and the right half is empty. (b) The wall is gone, drawn as a dashed line, and the 40 dots are spread over the whole box."}</metadata>
+<!-- figure t1-07-free-expansion from figs/T1/t1-07-free-expansion.py, function free_expansion; fig:sdl-free-expansion -->
+<metadata id="m3-figure">{"name": "t1-07-free-expansion", "source": "figs/T1/t1-07-free-expansion.py", "function": "free_expansion", "labels": ["fig:sdl-free-expansion"], "sha256": "b1d6c0f3c9948ab6c3438f30d14345ac8439994bfcdaa3b4adcad8812be42e5c", "alt": "Two drawings of a box, each twice as wide as it is high. (a) A wall in the middle; 40 dots, the molecules, fill the left half, and the right half is empty. (b) The wall is gone, drawn as a dashed line, and the 40 dots are spread over the whole box."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -8,7 +8,7 @@ Chapter 1 built its scale of temperature on a gas. A gas thermometer fails below
 
 Take two reservoirs and any reversible engine between them. By part (b) of @thm:sdl-carnot, the efficiency is the same for every such engine, so the ratio $Q_\mathrm{c}/Q_\mathrm{h}$ is too. It depends on the two reservoirs and on nothing else. Label each reservoir by the reading $\theta$ of any thermometer, even a poor one of mercury. Then the ratio is some function of the two readings, $Q_\mathrm{c}/Q_\mathrm{h} = F(\theta_\mathrm{h}, \theta_\mathrm{c})$.
 
-That function cannot be just any function. Three reservoirs and two engines show why.
+Can that function be any function at all? Three reservoirs and two engines show that it cannot.
 
 ::: derivation der:sdl-ratio (The ratio of the heats splits into two)
 Take three reservoirs with the readings $\theta_1 > \theta_2 > \theta_3$. A reversible engine A works between the first two. It takes $Q_1$ at $\theta_1$ and gives $Q_2$ at $\theta_2$, so $Q_2/Q_1 = F(\theta_1, \theta_2)$. A second reversible engine B takes the same heat $Q_2$ at $\theta_2$ and gives $Q_3$ at $\theta_3$, so $Q_3/Q_2 = F(\theta_2, \theta_3)$.
@@ -22,7 +22,7 @@ The ratio of the heats is a ratio of one function at the two temperatures.
 
 ## The scale from the engine
 
-The function $\phi$ grows with the temperature, since a reversible engine gives out less heat than it takes in. So $\phi$ can itself serve as a temperature. It is the one that Thomson chose.
+The function $\phi$ grows with the temperature, since a reversible engine gives out less heat than it takes in. So $\phi$ can itself serve as a temperature, and it is the one that Thomson chose.
 
 ::: definition def:sdl-thermodynamic-temperature (The thermodynamic temperature)
 The **thermodynamic temperature** $T$ is the temperature for which every reversible engine between two reservoirs has
@@ -30,9 +30,9 @@ $$ \frac{Q_\mathrm{c}}{Q_\mathrm{h}} = \frac{T_\mathrm{c}}{T_\mathrm{h}} , $$ {#
 where $Q_\mathrm{h}$ is the heat taken in at $T_\mathrm{h}$ and $Q_\mathrm{c}$ the heat given out at $T_\mathrm{c}$. The unit is fixed by one choice: the kelvin of @sec:tem-absolute-zero.
 :::
 
-The definition fixes only ratios of temperatures. One number sets the size of the step. Until 2019 that number was $T = \qty{273.16}{K}$ at the triple point of water, and since then it is the value of the Boltzmann constant. In principle you could measure the temperature of any body with a reversible engine between it and a cell at the triple point. Measure the two heats, $Q$ and $Q_\mathrm{tp}$, and
+The definition fixes only ratios of temperatures, so one number must set the size of the step. Until 2019 that number was $T = \qty{273.16}{K}$ at the triple point of water, and since then it is the value of the Boltzmann constant. In principle you could measure the temperature of any body with a reversible engine between it and a cell at the triple point. Measure the two heats, $Q$ and $Q_\mathrm{tp}$, and
 $$ T = \qty{273.16}{K} \times \frac{Q}{Q_\mathrm{tp}} . $$
-No gas and no mercury appear, and no property of any substance. That is why the scale is called absolute.
+No gas and no mercury appear, and no property of any substance, which is why the scale is called absolute.
 
 ::: example ex:sdl-boiling (The boiling point from a reversible engine)
 A reversible engine works between water that boils at one standard atmosphere and a cell at the triple point of water. In each cycle it takes \qty{1000.0}{J} from the boiling water and gives \qty{732.1}{J} to the cell. Find the temperature of the boiling water, in kelvins and in degrees Celsius.
@@ -58,7 +58,7 @@ Line up reversible engines in a chain. The first takes $Q_\mathrm{h}$ from a hot
 A chain of reversible engines. The first takes \qty{100}{J} at \qty{400}{K}, and each gives out \qty{20}{J} of work. The reservoirs below are at 320, 240, 160 and \qty{80}{K}, in equal steps, and the heats are 80, 60, 40 and \qty{20}{J}. A fifth engine would need a cold reservoir at \qty{0}{K}.
 :::
 
-The chain cannot go on for ever. A fifth engine in @fig:sdl-chain would take \qty{20}{J} at \qty{80}{K} and give out \qty{20}{J} of work. Its cold reservoir would be at $T = 0$ and receive nothing. That engine would turn all its heat into work, which the Kelvin statement forbids. So no reversible engine can have a cold reservoir at $T = 0$, and no temperature on the scale is negative. The scale has a natural bottom, the absolute zero that @sec:tem-absolute-zero found at the end of a line of gas readings. Here it appears with no gas at all.
+How far down can the chain go? A fifth engine in @fig:sdl-chain would take \qty{20}{J} at \qty{80}{K} and give out \qty{20}{J} of work. Its cold reservoir would be at $T = 0$ and receive nothing. That engine would turn all its heat into work, which the Kelvin statement forbids. So no reversible engine can have a cold reservoir at $T = 0$, and no temperature on the scale is negative. The scale has a natural bottom, the absolute zero that @sec:tem-absolute-zero found at the end of a line of gas readings. Here it appears with no gas at all.
 
 ## Thomson's two scales
 

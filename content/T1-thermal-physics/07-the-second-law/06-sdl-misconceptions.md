@@ -5,7 +5,7 @@ title: Misconceptions
 The second law is quoted more often than any other law of physics, and it is often quoted wrong. Words like "lost", "disorder" and "never" stretch it further than it goes. Here are six common slips, each with the evidence against it.
 
 ::: misconception mis:sdl-energy-lost (The second law says that energy is lost)
-The first law still holds in every process, and no energy is lost. What the second law limits is the share that can become work. A cup of \qty{0.25}{kg} of water at \qty{90}{°C} in a room at \qty{20}{°C} gives the room \qty{73.3}{kJ} as it cools. Run through reversible engines, at most \qty{7.56}{kJ} of it could become work (@ex:sdl-max-work). Once the cup has cooled, the energy is all still there, in the air of the room, but no engine can get any work from it.
+The first law still holds in every process, and no energy is lost. What the second law limits is the share that can become work. A cup of \qty{0.25}{kg} of water at \qty{90}{°C} in a room at \qty{20}{°C} gives the room \qty{73.3}{kJ} as it cools. Run through reversible engines, at most \qty{7.56}{kJ} of it could become work (@ex:sdl-max-work in @sec:sdl-carnot-theorem). Once the cup has cooled, the energy is all still there, in the air of the room, but no engine can get any work from it.
 :::
 
 ::: misconception mis:sdl-fridge (A fridge breaks the second law)
@@ -17,7 +17,7 @@ A reversible process must be slow, but slow is not enough. Squeeze a gas slowly 
 :::
 
 ::: misconception mis:sdl-engines-only (The second law holds only for engines)
-The statements of Kelvin and Clausius speak of engines and fridges, but the law reaches every process. Free expansion has no engine in it. Yet suppose that the gas could gather itself back into half of its box. Let it then expand against a piston at \qty{300}{K}, as in @ex:sdl-undo run backward. It takes \qty{173}{J} of heat from the room and gives out \qty{173}{J} of work. The cycle would turn heat into work with no other result, against Kelvin. The same holds for friction, for the mixing of hot and cold water and for the tea that cools (@sec:sdl-irreversible). The law says why each of them goes one way.
+The statements of Kelvin and Clausius speak of engines and fridges, but the law reaches every process. Free expansion has no engine in it, yet suppose that the gas could gather itself back into half of its box. Let it then expand against a piston at \qty{300}{K}, as in @ex:sdl-undo run backward. It takes \qty{173}{J} of heat from the room and gives out \qty{173}{J} of work. The cycle would turn heat into work with no other result, against Kelvin. The same holds for friction, for the mixing of hot and cold water and for the tea that cools (@sec:sdl-irreversible). The law says why each of them goes one way.
 :::
 
 ::: misconception mis:sdl-disorder (Disorder always increases everywhere)
@@ -25,5 +25,5 @@ Order can grow in one place, as long as the surroundings pay for it. In part 2 o
 :::
 
 ::: misconception mis:sdl-cold-to-hot (Heat cannot flow from cold to hot)
-Heat can flow from a cold body to a hot one. It cannot do so as the only result. The Clausius statement has that condition in it (@sec:sdl-statements), and the condition does all the work. A fridge, a heat pump and the module of @lab:sdl-peltier all move heat up a difference of temperature, each with work from outside. Without the work, heat flows from hot to cold. Switch off the supply in the lab, and the bowl warms the cup again.
+Heat can flow from a cold body to a hot one, but not as the only result. The Clausius statement has that condition in it (@sec:sdl-statements), and the condition does all the work. A fridge, a heat pump and the module of @lab:sdl-peltier all move heat up a difference of temperature, each with work from outside. Without the work, heat flows from hot to cold. Switch off the supply in the lab, and the bowl warms the cup again.
 :::

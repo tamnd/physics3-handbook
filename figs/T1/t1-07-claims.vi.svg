@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="362.59pt" height="147.78pt" viewBox="0 0 362.59 147.78">
-<!-- figure t1-07-claims from figs/T1/t1-07-claims.py, function claims; no label -->
-<metadata id="m3-figure">{"name": "t1-07-claims", "source": "figs/T1/t1-07-claims.py", "function": "claims", "labels": [], "sha256": "3b2a9bc6b7ccf4a8b40e8bec792f7ac5138b5236803a2ca85f099c29ed9a26cc", "sidecar": "9f5a27f3662692b82575d9e6db38433cd35c19e7b4943f86c9fe8218f0b3a52e", "alt": "Three energy diagrams side by side, each between a hot reservoir at 500 kelvins and a cold one at 300 kelvins. In each an arrow of 1000 joules comes down from the hot reservoir into the engine. (a) 300 joules of work go out to the right and 700 joules down to the cold reservoir. (b) 450 joules of work and 550 joules down. (c) 400 joules of work and 700 joules down."}</metadata>
+<!-- figure t1-07-claims from figs/T1/t1-07-claims.py, function claims; fig:sdl-claims -->
+<metadata id="m3-figure">{"name": "t1-07-claims", "source": "figs/T1/t1-07-claims.py", "function": "claims", "labels": ["fig:sdl-claims"], "sha256": "3b2a9bc6b7ccf4a8b40e8bec792f7ac5138b5236803a2ca85f099c29ed9a26cc", "sidecar": "9f5a27f3662692b82575d9e6db38433cd35c19e7b4943f86c9fe8218f0b3a52e", "alt": "Three energy diagrams side by side, each between a hot reservoir at 500 kelvins and a cold one at 300 kelvins. In each an arrow of 1000 joules comes down from the hot reservoir into the engine. (a) 300 joules of work go out to the right and 700 joules down to the cold reservoir. (b) 450 joules of work and 550 joules down. (c) 400 joules of work and 700 joules down."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

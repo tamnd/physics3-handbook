@@ -20,7 +20,7 @@ reviewed_by: ""
 1. $W_\mathrm{out} = 2{,}0 - 1{,}5 = \qty{0.5}{kJ}$, và $\eta = 0{,}5/2{,}0 = 0{,}25$.
 2. Nhà máy lấy $\qty{600}{MW}/0{,}40 = \qty{1500}{MW}$ từ nhiên liệu và nhả $1500 - 600 = \qty{900}{MW}$ vào nước làm mát.
 3. Khí chỉ nở ra thì chẳng mấy chốc pit-tông chạm cuối xilanh. Muốn chạy tiếp, khí phải trở về trạng thái ban đầu, và khi đó cả đường đi là một chu trình.
-4. Định luật I vẫn đúng, vì \qty{1000}{J} vào cho \qty{1000}{J} ra. Nó vi phạm định luật II theo cách phát biểu của Kelvin: nó biến toàn bộ nhiệt lượng lấy từ một nguồn thành công.
+4. Nguyên lí thứ nhất vẫn đúng, vì \qty{1000}{J} vào cho \qty{1000}{J} ra. Nó vi phạm nguyên lí thứ hai theo cách phát biểu của Kelvin: nó biến toàn bộ nhiệt lượng lấy từ một nguồn thành công.
 :::
 
 ::: answer chk:eng-otto-diesel
@@ -28,7 +28,7 @@ reviewed_by: ""
 2. $\eta = 1 - 8^{-2/3} = 1 - 0{,}25 = 0{,}75$.
 3. $T = 290 \times 20^{0{,}40} = \qty{961}{K}$.
 4. Khi không có nhiên liệu bên trong, không gì có thể bốc cháy trước cuối kì nén, nên động cơ không thể bị kích nổ. Nhiên liệu được phun vào khi không khí đã đủ nóng để đốt cháy nó.
-5. Ở thể tích không đổi khí không sinh công, nên theo định luật I nhiệt lượng đi hết vào nội năng, $Q = \Delta U = C_V\,\Delta T$.
+5. Ở thể tích không đổi khí không sinh công, nên theo nguyên lí thứ nhất nhiệt lượng đi hết vào nội năng, $Q = \Delta U = C_V\,\Delta T$.
 :::
 
 ::: answer chk:eng-stirling
@@ -78,11 +78,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:eng-inventors
-(a) Định luật I. (b) Có, nhưng hiệu suất 0,40 của nó vượt giới hạn 0,25. (c) Lời khẳng định thứ hai.
+(a) Nguyên lí thứ nhất. (b) Có, nhưng hiệu suất 0,40 của nó vượt giới hạn 0,25. (c) Lời khẳng định thứ hai.
 :::
 
 ::: solution exr:eng-inventors
-(a) Động cơ thứ nhất cho ra $1000 + 100 = \qty{1100}{J}$ khi chỉ nhận vào \qty{1000}{J}, tức là nó tạo ra năng lượng, trái với định luật I. (b) Động cơ thứ hai cho ra $400 + 600 = \qty{1000}{J}$, nên định luật I được thoả mãn. Hiệu suất của nó là $400/1000 = 0{,}40$, nhưng theo @eq:eng-limit, không động cơ nào chạy giữa \qty{400}{K} và \qty{300}{K} vượt được $1 - 300/400 = 0{,}25$. (c) Lời khẳng định thứ hai chỉ bác bỏ được bằng định luật II. Chương này coi định luật ấy là giả thiết, và Chương 7 dùng nó để chứng minh định lí Carnot.
+(a) Động cơ thứ nhất cho ra $1000 + 100 = \qty{1100}{J}$ khi chỉ nhận vào \qty{1000}{J}, tức là nó tạo ra năng lượng, trái với nguyên lí thứ nhất. (b) Động cơ thứ hai cho ra $400 + 600 = \qty{1000}{J}$, nên nguyên lí thứ nhất được thoả mãn. Hiệu suất của nó là $400/1000 = 0{,}40$, nhưng theo @eq:eng-limit, không động cơ nào chạy giữa \qty{400}{K} và \qty{300}{K} vượt được $1 - 300/400 = 0{,}25$. (c) Lời khẳng định thứ hai chỉ bác bỏ được bằng nguyên lí thứ hai. Chương này coi nguyên lí ấy là giả thiết, và Chương 7 dùng nó để chứng minh định lí Carnot.
 :::
 
 ::: answer exr:eng-watt-duty

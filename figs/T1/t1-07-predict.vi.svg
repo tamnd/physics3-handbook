@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="258.45pt" height="139.74pt" viewBox="0 0 258.45 139.74">
-<!-- figure t1-07-predict from figs/T1/t1-07-predict.py, function predict; no label -->
-<metadata id="m3-figure">{"name": "t1-07-predict", "source": "figs/T1/t1-07-predict.py", "function": "predict", "labels": [], "sha256": "398fe431a3cb62f766158afa149a64d6d54f16e4d21b805a3854c90b8244227a", "sidecar": "98663a21e1851099fec9d694a385f4e2248ebe61248d4740f415cff334297fc2", "alt": "A drawing in cross-section. A steel cup of water sits on a thin square module. The module sits on the flat top of a metal heat sink whose fins stand in a bowl of water. Two wires lead from the module to a box on the right, a supply of 5 volts. The water in the cup and in the bowl is at 21 degrees Celsius."}</metadata>
+<!-- figure t1-07-predict from figs/T1/t1-07-predict.py, function predict; fig:sdl-predict -->
+<metadata id="m3-figure">{"name": "t1-07-predict", "source": "figs/T1/t1-07-predict.py", "function": "predict", "labels": ["fig:sdl-predict"], "sha256": "398fe431a3cb62f766158afa149a64d6d54f16e4d21b805a3854c90b8244227a", "sidecar": "98663a21e1851099fec9d694a385f4e2248ebe61248d4740f415cff334297fc2", "alt": "A drawing in cross-section. A steel cup of water sits on a thin square module. The module sits on the flat top of a metal heat sink whose fins stand in a bowl of water. Two wires lead from the module to a box on the right, a supply of 5 volts. The water in the cup and in the bowl is at 21 degrees Celsius."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

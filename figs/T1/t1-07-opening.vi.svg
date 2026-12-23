@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.99pt" height="89.01pt" viewBox="0 0 378.99 89.01">
-<!-- figure t1-07-opening from figs/T1/t1-07-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "t1-07-opening", "source": "figs/T1/t1-07-opening.py", "function": "opening", "labels": [], "sha256": "dc9713a67b353b60ac8f0f867337b074b652ee175031a76fc98c9d592caa81f2", "sidecar": "1572367db9195f81f68460a4e3da7ba0d7f4e7e42d93d48aa19845bcc8b2762f", "alt": "Two rows of three mugs of tea. (a) The film forward. At 0 minutes the tea is at 80 degrees Celsius and a lot of steam rises from it; at 15 minutes it is at 53 degrees with less steam; at 30 minutes at 38 degrees with a faint wisp. Arrows on the steam point up. (b) The film backward. The mugs come in the other order, from 38 to 53 to 80 degrees, and arrows on the steam point down into the mug. The room is at 20 degrees."}</metadata>
+<!-- figure t1-07-opening from figs/T1/t1-07-opening.py, function opening; fig:sdl-opening -->
+<metadata id="m3-figure">{"name": "t1-07-opening", "source": "figs/T1/t1-07-opening.py", "function": "opening", "labels": ["fig:sdl-opening"], "sha256": "dc9713a67b353b60ac8f0f867337b074b652ee175031a76fc98c9d592caa81f2", "sidecar": "1572367db9195f81f68460a4e3da7ba0d7f4e7e42d93d48aa19845bcc8b2762f", "alt": "Two rows of three mugs of tea. (a) The film forward. At 0 minutes the tea is at 80 degrees Celsius and a lot of steam rises from it; at 15 minutes it is at 53 degrees with less steam; at 30 minutes at 38 degrees with a faint wisp. Arrows on the steam point up. (b) The film backward. The mugs come in the other order, from 38 to 53 to 80 degrees, and arrows on the steam point down into the mug. The room is at 20 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

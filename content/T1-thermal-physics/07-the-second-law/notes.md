@@ -5,11 +5,11 @@ title: Notes
 ## History
 
 ::: note {for=history}
-Carnot's book of 1824 rested on the caloric, a fluid of heat that falls from a hot body to a cold one and is never used up [@carnot1824]. The work came from the fall, as the work of a mill wheel comes from falling water. Clapeyron gave the argument equations and a $p$-$V$ diagram in 1834. For twenty years almost nobody else read it. In 1848 the young William Thomson built a scale of temperature on it [@thomson1848]. A unit of heat falling through one degree was to give the same work at every height. On that scale, as @exr:sdl-thomson-1848 shows, \qty{-273}{°C} lies infinitely far down [@chang2004].
+Carnot's book of 1824 rested on the caloric, a fluid of heat that falls from a hot body to a cold one and is never used up [@carnot1824]. The work came from the fall, as the work of a mill wheel comes from falling water. Clapeyron gave the argument equations and a $p$-$V$ diagram in 1834, but for twenty years almost nobody else read it. In 1848 the young William Thomson built a scale of temperature on it [@thomson1848]. A unit of heat falling through one degree was to give the same work at every height. On that scale, as @exr:sdl-thomson-1848 shows, \qty{-273}{°C} lies infinitely far down [@chang2004].
 :::
 
 ::: note {for=history}
-Joule's experiments of the 1840s showed that work makes heat at a fixed rate, and so heat cannot be a fluid that is never used up. Thomson saw the clash and could not resolve it. Rudolf Clausius did so in 1850 [@clausius1850]. Part of the heat that enters an engine becomes work, and the rest falls to the cold body. Carnot's principle, that the best engine depends only on the two temperatures, could be kept if heat never passes by itself from a colder body to a hotter one. In 1854 Clausius put this as a principle of its own [@clausius1854].
+Joule's experiments of the 1840s showed that work makes heat at a fixed rate, and so heat cannot be a fluid that is never used up. Thomson saw the clash and could not resolve it, and Rudolf Clausius did so in 1850 [@clausius1850]. Part of the heat that enters an engine becomes work, and the rest falls to the cold body. Carnot's principle, that the best engine depends only on the two temperatures, could be kept if heat never passes by itself from a colder body to a hotter one. In 1854 Clausius put this as a principle of its own [@clausius1854].
 :::
 
 ::: note {for=history}

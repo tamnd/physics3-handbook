@@ -16,7 +16,7 @@ The kit of @lab:sdl-peltier, not to scale. A heat sink stands in a bowl of water
 *Steps, part 1.*
 
 1. Put both probes in one glass of water at room temperature, and log them for a minute. Write down the difference between their readings, so that you can take it off later.
-2. Stand the heat sink in the bowl, fins down. Pour in \qty{2.0}{kg} of water at about \qty{15}{°C}, up to just below its top face. Spread thermal paste on both faces of the module, and press it onto the heat sink.
+2. Stand the heat sink in the bowl, fins down. Pour in \qty{2.0}{kg} of water at about \qty{15}{°C}, up to a little below its top face. Spread thermal paste on both faces of the module, and press it onto the heat sink.
 3. Join the resistor across the two leads of the module, and join the ends of the resistor to the pins A0 and GND of the Arduino.
 4. Weigh \qty{150}{g} of water at about \qty{80}{°C} into the cup. Put probe 1 in the cup and probe 2 in the bowl, and set the cup on the module.
 5. Log the two temperatures and the voltage across the resistor every \qty{10}{s} for \qty{10}{min}. If the voltage reads zero, swap the two wires at the Arduino.
@@ -58,7 +58,7 @@ Never drive the module without the heat sink in water. Its hot face passes \qty{
 *The work out.* At minute 3 the voltage is \qty{1.027}{V}, so the resistor takes the power $P = V^2/R = 1.027^2/3.3 = \qty{0.320}{W}$. That power is the work of the engine each second. The efficiency is
 $$ \eta = \frac{P}{\Phi_\mathrm{h}} = \frac{0.320}{23.4} = 0.0137 . $$
 
-*Against Carnot.* The cup is at \qty{343.96}{K} and the bowl at \qty{288.65}{K}. By @eq:sdl-limit, no engine between them can beat $1 - 288.65/343.96 = 0.161$. The module reaches $0.0137/0.161 = 0.085$ of the limit, less than a tenth. Most of the heat crosses the module by plain conduction, from the hot face to the cold one. That is heat across a finite difference, the irreversible process of @sec:sdl-irreversible, and it gives no work. The current also heats the resistance of the module, which wastes more.
+*Against Carnot.* The cup is at \qty{343.96}{K} and the bowl at \qty{288.65}{K}. By @eq:sdl-limit, no engine between them can beat $1 - 288.65/343.96 = 0.161$. The module reaches $0.0137/0.161 = 0.085$ of the limit, less than a tenth. Where does the rest of the heat go? Most of it crosses the module by plain conduction, from the hot face to the cold one. That is heat across a finite difference, the irreversible process of @sec:sdl-irreversible, and it gives no work. The current also heats the resistance of the module, which wastes more.
 
 ::: figure fig:sdl-lab-readings {fig=t1-07-lab-readings width=1}
 Simulated readings of @lab:sdl-peltier. (a) Part 1: the temperatures of the cup and the bowl against the time. (b) Part 1: the voltage across the resistor. (c) Part 2: the module driven as a fridge. The cup falls below the bowl after a few seconds and ends at \qty{10.5}{°C}, while the bowl warms to \qty{22.5}{°C}.
@@ -85,7 +85,7 @@ Simulated readings of @lab:sdl-peltier. (a) Part 1: the temperatures of the cup 
 $$ \frac{Q_\mathrm{c}}{W_\mathrm{in}} = \frac{6972}{6000} = 1.16 $$
 joules of heat for each joule of work.
 
-*Against the limit.* At the end the cup is at \qty{283.65}{K} and the bowl at \qty{295.65}{K}. By @eq:sdl-fridge-limit, a reversible fridge between them could move $283.65/12.0 = 23.6$ joules for each joule. Earlier in the run the difference was smaller and the limit larger. So the module did at most $1.16/23.6 = 0.049$ of the best, about \qty{5}{\%}. The bowl checks the first law. Its water and heat sink take \qty{8572}{J/K}, and they warmed by \qty{1.5}{K}, which is \qty{12.9}{kJ}. The first law asks for $Q_\mathrm{c} + W_\mathrm{in} = \qty{13.0}{kJ}$.
+*Against the limit.* At the end the cup is at \qty{283.65}{K} and the bowl at \qty{295.65}{K}. By @eq:sdl-fridge-limit, a reversible fridge between them could move $283.65/12.0 = 23.6$ joules for each joule. Earlier in the run the difference was smaller and the limit larger. So the module did at most $1.16/23.6 = 0.049$ of the best, about \qty{5}{\%}. Does the first law hold as well? The bowl checks it: its water and heat sink take \qty{8572}{J/K}, and they warmed by \qty{1.5}{K}, which is \qty{12.9}{kJ}. The first law asks for $Q_\mathrm{c} + W_\mathrm{in} = \qty{13.0}{kJ}$.
 
 *The answer to the Predict.* The cup grows colder than the bowl, and it goes on cooling while the bowl warms. Heat flows from the colder body to the warmer one. That does not break the Clausius statement, since it is not the only result. The supply does \qty{6.0}{kJ} of work, and all of it ends as heat in the bowl. Switch the supply off, and heat flows back from the bowl to the cup by itself.
 
