@@ -24,7 +24,7 @@ title: Summary
 - The acceleration. In 1998 far type Ia supernovae turned out fainter than any slowing expansion allows (@fig:bbg-sn-hubble). The expansion slowed for 7.7 billion years and has sped up since (@fig:bbg-speed).
 - Dark energy. An energy whose density stays the same as space grows drives the acceleration. Today it makes up 68.5 percent of the universe, dark matter 26.5 percent and ordinary matter 4.9 percent (@fig:bbg-makeup).
 - The fate. If dark energy stays the same, the expansion goes on forever and $a$ doubles about every 12 billion years (@fig:bbg-fate). The Hubble tension (@fig:bbg-tension) and the nature of dark energy and dark matter are open questions.
-- The lab. A fit of the Planck curve to the 43 FIRAS points gives $T = \qty{2.725015}{K}$ with a scatter of $\qty{7}{\micro K}$, and $\chi^2 = 45.1$ for 42 degrees of freedom (@fig:bbg-lab-fit, @fig:bbg-lab-chi2). The thermometer of FIRAS limits the true uncertainty to about 1 millikelvin.
+- The lab. A fit of the Planck curve to the 43 FIRAS points gives $T = \qty{2.725015}{K}$ with a scatter of $\qty{8}{\micro K}$, and $\chi^2 = 45.1$ for 42 degrees of freedom (@fig:bbg-lab-fit, @fig:bbg-lab-chi2). The thermometer of FIRAS limits the true uncertainty to about 1 millikelvin.
 
 | Quantity | Symbol | Formula | Unit |
 | --- | --- | --- | --- |

@@ -123,5 +123,5 @@ Write a short program that integrates the growth of the scale factor back from t
 :::
 
 ::: exercise exr:bbg-chi2-errors (If the errors were wrong) {level=2 kind=data}
-The lab finds $\chi^2 = 45.1$ for 42 degrees of freedom, with $T$ uncertain by $\qty{7}{\micro K}$. (a) Find $\chi^2$ for each degree of freedom. (b) Suppose every uncertainty in the table were doubled. What would the lowest $\chi^2$ be, and the uncertainty of $T$? (c) Suppose instead every uncertainty were halved. Find the lowest $\chi^2$ for each degree of freedom, and say what it would tell you about the fit. (d) Why can no fit of these points find the error of the thermometer?
+The lab finds $\chi^2 = 45.1$ for 42 degrees of freedom, with $T$ uncertain by $\qty{8}{\micro K}$. (a) Find $\chi^2$ for each degree of freedom. (b) Suppose every uncertainty in the table were doubled. What would the lowest $\chi^2$ be, and the uncertainty of $T$? (c) Suppose instead every uncertainty were halved. Find the lowest $\chi^2$ for each degree of freedom, and say what it would tell you about the fit. (d) Why can no fit of these points find the error of the thermometer?
 :::

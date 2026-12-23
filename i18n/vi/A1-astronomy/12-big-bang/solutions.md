@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/12-big-bang/solutions.md
-source_hash: a2bfb7cc
+source_hash: 4abdd4b3
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -213,9 +213,9 @@ reviewed_by: ""
 :::
 
 ::: answer exr:bbg-chi2-errors
-(a) 1,07. (b) 11,3, và $\qty{14}{\micro K}$. (c) 4,3 cho mỗi bậc tự do: đường cong sẽ không khớp. (d) Một sai số của nhiệt kế dịch mọi điểm cùng nhau.
+(a) 1,07. (b) 11,3, và $\qty{16}{\micro K}$. (c) 4,3 cho mỗi bậc tự do: đường cong sẽ không khớp. (d) Một sai số của nhiệt kế dịch mọi điểm cùng nhau.
 :::
 
 ::: solution exr:bbg-chi2-errors
-(a) $45.1/42 = 1.07$. (b) Mỗi số hạng của @eq:bbg-chi2 giảm 4 lần, nên $\chi^2$ thấp nhất là $45.1/4 = 11.3$. Parabol trở nên phẳng hơn 4 lần, và nó tăng thêm 1 trên một khoảng $T$ gấp đôi, nên độ bất định tăng gấp đôi thành $\qty{14}{\micro K}$. (c) $\chi^2 = 4 \times 45.1 = 180$, tức $180/42 = 4.3$ cho mỗi bậc tự do. Hoặc các sai số quá nhỏ, hoặc phổ không phải là phổ vật đen. (d) Phép khớp chỉ thấy độ phân tán của các điểm quanh đường cong. Một sai số của thang nhiệt độ dịch mọi điểm theo cùng một thừa số, và đường cong dịch theo chúng.
+(a) $45.1/42 = 1.07$. (b) Mỗi số hạng của @eq:bbg-chi2 giảm 4 lần, nên $\chi^2$ thấp nhất là $45.1/4 = 11.3$. Parabol trở nên phẳng hơn 4 lần, và nó tăng thêm 1 trên một khoảng $T$ gấp đôi, nên độ bất định tăng gấp đôi thành $\qty{16}{\micro K}$. (c) $\chi^2 = 4 \times 45.1 = 180$, tức $180/42 = 4.3$ cho mỗi bậc tự do. Hoặc các sai số quá nhỏ, hoặc phổ không phải là phổ vật đen. (d) Phép khớp chỉ thấy độ phân tán của các điểm quanh đường cong. Một sai số của thang nhiệt độ dịch mọi điểm theo cùng một thừa số, và đường cong dịch theo chúng.
 :::

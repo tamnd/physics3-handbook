@@ -209,9 +209,9 @@ title: Solutions
 :::
 
 ::: answer exr:bbg-chi2-errors
-(a) 1.07. (b) 11.3, and $\qty{14}{\micro K}$. (c) 4.3 for each degree of freedom: the curve would not fit. (d) An error of the thermometer moves all the points together.
+(a) 1.07. (b) 11.3, and $\qty{16}{\micro K}$. (c) 4.3 for each degree of freedom: the curve would not fit. (d) An error of the thermometer moves all the points together.
 :::
 
 ::: solution exr:bbg-chi2-errors
-(a) $45.1/42 = 1.07$. (b) Each term of @eq:bbg-chi2 falls by 4, so the lowest $\chi^2$ is $45.1/4 = 11.3$. The parabola becomes 4 times flatter, and it rises by 1 over twice the step in $T$, so the uncertainty doubles to $\qty{14}{\micro K}$. (c) $\chi^2 = 4 \times 45.1 = 180$, or $180/42 = 4.3$ for each degree of freedom. Either the errors would be too small, or the spectrum would not be a black body. (d) The fit sees only the scatter of the points about the curve. An error of the scale of temperature moves every point by the same factor, and the curve moves with them.
+(a) $45.1/42 = 1.07$. (b) Each term of @eq:bbg-chi2 falls by 4, so the lowest $\chi^2$ is $45.1/4 = 11.3$. The parabola becomes 4 times flatter, and it rises by 1 over twice the step in $T$, so the uncertainty doubles to $\qty{16}{\micro K}$. (c) $\chi^2 = 4 \times 45.1 = 180$, or $180/42 = 4.3$ for each degree of freedom. Either the errors would be too small, or the spectrum would not be a black body. (d) The fit sees only the scatter of the points about the curve. An error of the scale of temperature moves every point by the same factor, and the curve moves with them.
 :::

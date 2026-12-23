@@ -1,7 +1,7 @@
 ---
 title: Ba phút đầu tiên
 source: content/A1-astronomy/12-big-bang/05-bbg-light-elements.md
-source_hash: f3725420
+source_hash: 448d203d
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các ngôi sao biến hiđrô thành heli, nên ta có thể chờ đợi heli h
 
 ## Heli ở khắp nơi
 
-Mỗi thế hệ sao thêm heli và các nguyên tố nặng hơn vào khí quanh nó, nên cả hai cùng tăng theo thời gian. Các nhà thiên văn đo chúng trong những đám khí của các thiên hà nhỏ, từ các vạch trong phổ của chúng (@sec:spc-lines). Họ vẽ phần heli theo phần ôxi, rồi lần theo xu hướng ấy ngược về một chất khí hoàn toàn không có ôxi. Chất khí ấy, chưa ngôi sao nào chạm tới, vẫn có tỉ lệ khối lượng heli $Y_\mathrm{p} = 0.245$, với độ bất định 0,003 [@aver2021]. Các ngôi sao trong suốt lịch sử của thiên hà còn kém xa mới tạo ra được ngần ấy, như @exr:bbg-helium-energy cho thấy. Heli phải có trước các ngôi sao.
+Bao nhiêu phần khí của vũ trụ là heli, và nó đã có ở đó từ bao giờ? Mỗi thế hệ sao thêm heli và các nguyên tố nặng hơn vào khí quanh nó, nên cả hai cùng tăng theo thời gian. Các nhà thiên văn đo chúng trong những đám khí của các thiên hà nhỏ, từ các vạch trong phổ của chúng (@sec:spc-lines). Họ vẽ phần heli theo phần ôxi, rồi lần theo xu hướng ấy ngược về một chất khí hoàn toàn không có ôxi. Chất khí ấy, chưa ngôi sao nào chạm tới, vẫn có tỉ lệ khối lượng heli $Y_\mathrm{p} = 0.245$, với độ bất định 0,003 [@aver2021]. Các ngôi sao trong suốt lịch sử của thiên hà còn kém xa mới tạo ra được ngần ấy, như @exr:bbg-helium-energy cho thấy. Heli phải có trước các ngôi sao.
 
 Ý tưởng rằng các nguyên tố được nấu trong một vũ trụ sơ khai nóng bắt nguồn từ Gamow và học trò của ông là Ralph Alpher trong những năm 1940 [@alpher1948b]. Họ hi vọng tạo ra mọi nguyên tố theo cách đó. Phần ấy thất bại, nhưng các nguyên tố nhẹ thì ra đúng. Sự tạo thành các hạt nhân nhẹ trong những phút đầu tiên được gọi là **tổng hợp hạt nhân Vụ Nổ Lớn**.
 
@@ -66,7 +66,7 @@ Kết quả gần với giá trị đo được $Y_\mathrm{p} = 0.245$ [@aver202
 
 ## Đơteri và liti
 
-Không phải mọi hạt nhân đơteri đều bị đốt. Một chút còn sót lại, và phần của nó cho biết vật chất thường đậm đặc tới đâu. Trong một chất khí đặc hơn các hạt nhân gặp nhau thường xuyên hơn, nên nhiều đơteri đi tiếp tới heli hơn, và phần còn lại ít hơn. @fig:bbg-abundances cho thấy phần heli 4, đơteri và liti 7 theo mật độ của vật chất thường, tính bằng tỉ số giữa số nuclôn và số photon. Phần heli hầu như không đổi, trong khi phần đơteri giảm rất nhanh khi mật độ tăng. Điều đó làm đơteri thành chiếc cân tốt nhất để cân vật chất thường.
+Vũ trụ chứa bao nhiêu vật chất thường? Không phải mọi hạt nhân đơteri đều bị đốt, và phần nhỏ còn sót lại cho biết vật chất thường đậm đặc tới đâu. Trong một chất khí đặc hơn các hạt nhân gặp nhau thường xuyên hơn, nên nhiều đơteri đi tiếp tới heli hơn, và phần còn lại ít hơn. @fig:bbg-abundances cho thấy phần heli 4, đơteri và liti 7 theo mật độ của vật chất thường, tính bằng tỉ số giữa số nuclôn và số photon. Phần heli hầu như không đổi, trong khi phần đơteri giảm rất nhanh khi mật độ tăng. Điều đó làm đơteri thành chiếc cân tốt nhất để cân vật chất thường.
 
 ::: figure fig:bbg-abundances {fig=a1-12-abundances width=1 interactive=bbg-abundances}
 Phần heli 4 (theo khối lượng), đơteri và liti 7 (theo số hạt, so với hiđrô) do những phút đầu tiên để lại, theo số nuclôn ứng với mỗi $10^{10}$ photon [@steigman2007]. Các dải cho các giá trị đo được [@aver2021; @cooke2018; @sbordone2010], và dải đứng cho mật độ tìm được từ CMB [@planck2020]. Trong bản động bạn đặt mật độ và đọc ba phần ấy so với các dải của chúng.

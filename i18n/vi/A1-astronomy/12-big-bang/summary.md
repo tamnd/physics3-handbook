@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/A1-astronomy/12-big-bang/summary.md
-source_hash: 08fb78e3
+source_hash: 18d3b47c
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -28,7 +28,7 @@ reviewed_by: ""
 - Sự tăng tốc. Năm 1998 các siêu tân tinh loại Ia ở xa hóa ra mờ hơn mức mọi sự giãn nở chậm dần cho phép (@fig:bbg-sn-hubble). Sự giãn nở chậm lại trong 7,7 tỉ năm và từ đó nhanh dần lên (@fig:bbg-speed).
 - Năng lượng tối. Một năng lượng có khối lượng riêng giữ nguyên khi không gian lớn lên gây ra sự tăng tốc. Ngày nay nó chiếm 68,5 phần trăm của vũ trụ, vật chất tối 26,5 phần trăm và vật chất thường 4,9 phần trăm (@fig:bbg-makeup).
 - Số phận. Nếu năng lượng tối giữ nguyên, sự giãn nở tiếp diễn mãi mãi và $a$ tăng gấp đôi sau khoảng mỗi 12 tỉ năm (@fig:bbg-fate). Căng thẳng Hubble (@fig:bbg-tension) và bản chất của năng lượng tối và vật chất tối là những câu hỏi mở.
-- Bài thực hành. Khớp đường cong Planck với 43 điểm FIRAS cho $T = \qty{2.725015}{K}$ với độ phân tán $\qty{7}{\micro K}$, và $\chi^2 = 45.1$ với 42 bậc tự do (@fig:bbg-lab-fit, @fig:bbg-lab-chi2). Nhiệt kế của FIRAS giới hạn độ bất định thật ở khoảng 1 milikelvin.
+- Bài thực hành. Khớp đường cong Planck với 43 điểm FIRAS cho $T = \qty{2.725015}{K}$ với độ phân tán $\qty{8}{\micro K}$, và $\chi^2 = 45.1$ với 42 bậc tự do (@fig:bbg-lab-fit, @fig:bbg-lab-chi2). Nhiệt kế của FIRAS giới hạn độ bất định thật ở khoảng 1 milikelvin.
 
 | Đại lượng | Ký hiệu | Công thức | Đơn vị |
 | --- | --- | --- | --- |

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/12-big-bang/exercises.md
-source_hash: dceaa023
+source_hash: b35f35a9
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -127,5 +127,5 @@ Viết một chương trình ngắn lấy tích phân sự tăng trưởng của
 :::
 
 ::: exercise exr:bbg-chi2-errors (Nếu các sai số sai) {level=2 kind=data}
-Bài thực hành tìm được $\chi^2 = 45.1$ với 42 bậc tự do, và $T$ có độ bất định $\qty{7}{\micro K}$. (a) Tìm $\chi^2$ cho mỗi bậc tự do. (b) Giả sử mọi độ bất định trong bảng đều được nhân đôi. Khi đó $\chi^2$ thấp nhất là bao nhiêu, và độ bất định của $T$ là bao nhiêu? (c) Giả sử thay vào đó mọi độ bất định đều giảm một nửa. Tìm $\chi^2$ thấp nhất cho mỗi bậc tự do, và nói nó cho biết gì về phép khớp. (d) Vì sao không phép khớp nào với các điểm này tìm được sai số của nhiệt kế?
+Bài thực hành tìm được $\chi^2 = 45.1$ với 42 bậc tự do, và $T$ có độ bất định $\qty{8}{\micro K}$. (a) Tìm $\chi^2$ cho mỗi bậc tự do. (b) Giả sử mọi độ bất định trong bảng đều được nhân đôi. Khi đó $\chi^2$ thấp nhất là bao nhiêu, và độ bất định của $T$ là bao nhiêu? (c) Giả sử thay vào đó mọi độ bất định đều giảm một nửa. Tìm $\chi^2$ thấp nhất cho mỗi bậc tự do, và nói nó cho biết gì về phép khớp. (d) Vì sao không phép khớp nào với các điểm này tìm được sai số của nhiệt kế?
 :::

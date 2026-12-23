@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: nhiệt độ của vũ trụ"
 source: content/A1-astronomy/12-big-bang/07-bbg-firas-lab.md
-source_hash: fd8aae2f
+source_hash: 5f78f8c3
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -52,8 +52,8 @@ Nhiệt độ tốt nhất là nhiệt độ làm $\chi^2$ nhỏ nhất. Nếu c
 4. Lặp lại gần bước đó với bước $\qty{1e-6}{K}$. Tìm nhiệt độ tốt nhất, $\chi^2$ thấp nhất, và hai nhiệt độ ở đó $\chi^2$ lớn hơn 1.
 5. Với mỗi điểm, tính phần dư $(I_i - I_\nu)/\sigma_i$ ở nhiệt độ tốt nhất, rồi vẽ nó theo tần số. Đếm các điểm vượt quá 1 và vượt quá 2.
 
-*Kết quả.* @fig:bbg-lab-fit cho thấy các điểm và đường cong ở nhiệt độ tốt nhất, $T = \qty{2.725015}{K}$. Ở thang của hình, đường cong đi qua giữa mọi chấm. @fig:bbg-lab-chi2 cho thấy parabol của $\chi^2$, với giá trị thấp nhất 45,1. Nó tăng thêm 1 ở $\qty{2.725008}{K}$ và ở $\qty{2.725022}{K}$, nên phép khớp cho
-$$ T = \qty{2.725015}{K} \pm \qty{0.000007}{K} . $$
+*Kết quả.* @fig:bbg-lab-fit cho thấy các điểm và đường cong ở nhiệt độ tốt nhất, $T = \qty{2.725015}{K}$. Ở thang của hình, đường cong đi qua giữa mọi chấm. @fig:bbg-lab-chi2 cho thấy parabol của $\chi^2$, với giá trị thấp nhất 45,1. Nó tăng thêm 1 ở $\qty{2.725008}{K}$ và ở $\qty{2.725023}{K}$, nên phép khớp cho
+$$ T = \qty{2.725015}{K} \pm \qty{0.000008}{K} . $$
 Với 43 điểm và một giá trị được khớp, có 42 bậc tự do, và 45,1 gần với 42. Đường cong khớp tốt tới mức các sai số cho phép.
 
 @fig:bbg-lab-residuals cho thấy các phần dư theo đơn vị sai số. Chúng phân tán quanh số không mà không có xu hướng nào. Mười hai trong 43 điểm nằm ngoài một sigma, trong khi dự kiến khoảng 14, và ba điểm nằm ngoài hai sigma, trong khi dự kiến khoảng 2. Phổ của vũ trụ là phổ vật đen trong phạm vi sai số của nó.
@@ -67,10 +67,10 @@ Các phần dư của phép khớp, dữ liệu trừ đường cong, theo đơn
 :::
 
 ::: figure fig:bbg-lab-chi2 {fig=a1-12-lab-chi2 width=0.8}
-$\chi^2$ theo nhiệt độ gần giá trị thấp nhất 45,1, với 42 bậc tự do. Nơi nó đã tăng thêm 1, ở $\qty{2.725008}{K}$ và $\qty{2.725022}{K}$, đánh dấu độ bất định 1 sigma $\qty{0.000007}{K}$.
+$\chi^2$ theo nhiệt độ gần giá trị thấp nhất 45,1, với 42 bậc tự do. Nơi nó đã tăng thêm 1, ở $\qty{2.725008}{K}$ và $\qty{2.725023}{K}$, đánh dấu độ bất định 1 sigma $\qty{0.000008}{K}$.
 :::
 
-*Điều phương pháp không làm được.* Độ bất định 7 micrôkelvin chỉ là độ phân tán của các điểm. FIRAS so sánh bầu trời với một vật đen bên trong thiết bị, nên mọi điểm phụ thuộc vào nhiệt kế của vật đó. Nhiệt kế được hiệu chuẩn chính xác tới khoảng 1 milikelvin, và sai số ấy dịch mọi điểm cùng nhau, nên không phép khớp nào giảm được nó. Dữ liệu cũng được công bố dưới dạng một đường cong ở $\qty{2.725}{K}$ cộng một phần dư, nên phép khớp tìm lại giá trị đó trong phạm vi độ phân tán của nó. Giá trị tốt nhất ngày nay, $\qty{2.72548}{K} \pm \qty{0.00057}{K}$, kết hợp FIRAS với các thiết bị khác [@fixsen2009].
+*Điều phương pháp không làm được.* Độ bất định 8 micrôkelvin chỉ là độ phân tán của các điểm. FIRAS so sánh bầu trời với một vật đen bên trong thiết bị, nên mọi điểm phụ thuộc vào nhiệt kế của vật đó. Nhiệt kế được hiệu chuẩn chính xác tới khoảng 1 milikelvin, và sai số ấy dịch mọi điểm cùng nhau, nên không phép khớp nào giảm được nó. Dữ liệu cũng được công bố dưới dạng một đường cong ở $\qty{2.725}{K}$ cộng một phần dư, nên phép khớp tìm lại giá trị đó trong phạm vi độ phân tán của nó. Giá trị tốt nhất ngày nay, $\qty{2.72548}{K} \pm \qty{0.00057}{K}$, kết hợp FIRAS với các thiết bị khác [@fixsen2009].
 :::
 
 Phép khớp cũng kiểm tra quá khứ nóng. Một vũ trụ được nung nóng theo từng bước, hoặc có bụi ấm lẫn vào ánh sáng, sẽ uốn các phần dư thành một làn sóng trải qua các tần số. Fixsen và các đồng nghiệp không thấy làn sóng nào như thế. Mọi năng lượng được thêm vào sau vài tháng đầu đều nhỏ hơn khoảng một phần 10 000 năng lượng của bức xạ phông [@fixsen1996].

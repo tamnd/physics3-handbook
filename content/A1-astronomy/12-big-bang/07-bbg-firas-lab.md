@@ -48,8 +48,8 @@ The best temperature is the one that makes $\chi^2$ smallest. If the errors are 
 4. Repeat near that step with a step of $\qty{1e-6}{K}$. Find the best temperature, the lowest $\chi^2$, and the two temperatures where $\chi^2$ is larger by 1.
 5. For each point, compute the residual $(I_i - I_\nu)/\sigma_i$ at the best temperature, and plot it against the frequency. Count the points beyond 1 and beyond 2.
 
-*Results.* @fig:bbg-lab-fit shows the points and the curve at the best temperature, $T = \qty{2.725015}{K}$. On the scale of the figure the curve passes through the middle of every dot. @fig:bbg-lab-chi2 shows the parabola of $\chi^2$, with its lowest value of 45.1. It rises by 1 at $\qty{2.725008}{K}$ and at $\qty{2.725022}{K}$, so the fit gives
-$$ T = \qty{2.725015}{K} \pm \qty{0.000007}{K} . $$
+*Results.* @fig:bbg-lab-fit shows the points and the curve at the best temperature, $T = \qty{2.725015}{K}$. On the scale of the figure the curve passes through the middle of every dot. @fig:bbg-lab-chi2 shows the parabola of $\chi^2$, with its lowest value of 45.1. It rises by 1 at $\qty{2.725008}{K}$ and at $\qty{2.725023}{K}$, so the fit gives
+$$ T = \qty{2.725015}{K} \pm \qty{0.000008}{K} . $$
 With 43 points and one fitted value there are 42 degrees of freedom, and 45.1 is close to 42. The curve fits as well as the errors allow.
 
 @fig:bbg-lab-residuals shows the residuals in units of the error. They scatter around zero with no trend. Twelve of the 43 lie beyond one sigma, where about 14 are expected, and three lie beyond two sigma, where about 2 are expected. The spectrum of the universe is a black body to within its errors.
@@ -63,10 +63,10 @@ The residuals of the fit, data less curve, in units of each point's uncertainty,
 :::
 
 ::: figure fig:bbg-lab-chi2 {fig=a1-12-lab-chi2 width=0.8}
-$\chi^2$ against the temperature near its lowest value of 45.1, for 42 degrees of freedom. Where it has risen by 1, at $\qty{2.725008}{K}$ and $\qty{2.725022}{K}$, it marks the 1-sigma uncertainty of $\qty{0.000007}{K}$.
+$\chi^2$ against the temperature near its lowest value of 45.1, for 42 degrees of freedom. Where it has risen by 1, at $\qty{2.725008}{K}$ and $\qty{2.725023}{K}$, it marks the 1-sigma uncertainty of $\qty{0.000008}{K}$.
 :::
 
-*What the method cannot do.* The uncertainty of 7 microkelvins is the scatter of the points only. FIRAS compared the sky with a black body inside the instrument, so every point depends on the thermometer of that body. Its calibration is good to about 1 millikelvin, and that error moves all the points together, so no fit can reduce it. The data were also published as a curve at $\qty{2.725}{K}$ plus a residual, so the fit finds that value again to within its scatter. The best value today, $\qty{2.72548}{K} \pm \qty{0.00057}{K}$, combines FIRAS with other instruments [@fixsen2009].
+*What the method cannot do.* The uncertainty of 8 microkelvins is the scatter of the points only. FIRAS compared the sky with a black body inside the instrument, so every point depends on the thermometer of that body. Its calibration is good to about 1 millikelvin, and that error moves all the points together, so no fit can reduce it. The data were also published as a curve at $\qty{2.725}{K}$ plus a residual, so the fit finds that value again to within its scatter. The best value today, $\qty{2.72548}{K} \pm \qty{0.00057}{K}$, combines FIRAS with other instruments [@fixsen2009].
 :::
 
 The fit also tests the hot past. A universe heated in steps, or with warm dust mixed into its light, would bend the residuals into a wave across the frequencies. Fixsen and his colleagues found no such wave. Any energy added after the first few months is less than about one part in 10 000 of the energy of the background [@fixsen1996].
