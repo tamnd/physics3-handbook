@@ -1,7 +1,7 @@
 ---
 title: Khối lượng và độ trưng
 source: content/A1-astronomy/08-hr-diagram/05-hrd-mass-luminosity.md
-source_hash: "50b8b42a"
+source_hash: "eb4cfb0d"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Một ngôi sao có một khối lượng nhỏ nhất. Một khối khí nhẹ 
 
 Các sao nặng nhất thì hiếm và khó cân. Figer đã đếm các sao của cụm Arches gần tâm Thiên Hà, một cụm trẻ có nhiều sao nặng [@figer2005]. Từ số lượng các sao nhẹ hơn, ông dự đoán có vài sao trên $130\,M_\odot$, nhưng không tìm thấy sao nào. Ông đặt một giới hạn trên gần $150\,M_\odot$. Sách OpenStax chấp nhận rằng một vài sao có thể đạt tới $250\,M_\odot$ [@fraknoi2022, Section 18.2]. Dù theo cách nào, khối lượng của các sao trải trên một thừa số khoảng 2000.
 
-Độ trưng trải rộng hơn nhiều. Trong danh sách, từ CM Draconis B đến V3903 Sagittarii A, khối lượng tăng 130 lần. Độ trưng tăng 25 triệu lần, từ $0{,}0049\,L_\odot$ lên $1{,}2 \times 10^5\,L_\odot$. Các sao phổ biến nằm ở đầu nhẹ. Phần lớn các sao trong vòng $\qty{10}{pc}$ quanh Mặt Trời là sao lùn M (@sec:hrd-the-diagram). Theo bảng, chúng có khối lượng nhỏ hơn khoảng một nửa khối lượng Mặt Trời.
+Độ trưng trải rộng hơn nhiều. Trong danh sách, từ CM Draconis B đến V3903 Sagittarii A, khối lượng tăng 130 lần. Độ trưng tăng 25 triệu lần, từ $0{,}0049\,L_\odot$ lên $1{,}2 \times 10^5\,L_\odot$. Các sao phổ biến nằm ở đầu nhẹ. Phần lớn các sao trong vòng $\qty{10}{pc}$ quanh Mặt Trời là sao lùn M (@sec:hrd-the-diagram). Một sao lùn M có khối lượng nhỏ hơn khoảng một nửa khối lượng Mặt Trời [@fraknoi2022, Table 22.1].
 
 ## Thực hành: hệ số góc từ dữ liệu
 

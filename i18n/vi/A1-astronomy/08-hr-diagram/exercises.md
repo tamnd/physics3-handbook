@@ -77,7 +77,7 @@ Quỹ đạo tương đối của sao B quanh sao A trong một sao đôi thị 
 :::
 
 ::: exercise exr:hrd-tilted-orbit (Độ nghiêng của quỹ đạo) {level=2 kind=computation}
-Sao đôi của @ex:hrd-sb-masses không có che khuất, nên ta không biết độ nghiêng $i$. (a) Với $i = \qty{60}{°}$, hãy tìm hai khối lượng từ @eq:hrd-sb-mass và @eq:hrd-mass-ratio. (b) Tỉ số khối lượng có phụ thuộc vào $i$ không? (c) Giải thích vì sao, khi không biết $i$, các đường cong vận tốc chỉ cho các giới hạn dưới của khối lượng.
+Sao đôi của @ex:hrd-sb-masses không có che khuất, nên ta không biết độ nghiêng $i$. (a) Với $i = \qty{60}{°}$, hãy tìm hai khối lượng từ @eq:hrd-sb-mass và @eq:hrd-mass-ratio. (b) Tỉ số khối lượng có phụ thuộc vào $i$ không? (c) Giải thích vì sao, khi không biết $i$, các đường cong vận tốc chỉ cho các cận dưới của khối lượng.
 :::
 
 ::: exercise exr:hrd-eclipse-times (Hai bán kính từ bốn lần tiếp xúc) {level=2 kind=data}

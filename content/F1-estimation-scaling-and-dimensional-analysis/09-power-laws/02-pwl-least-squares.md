@@ -21,7 +21,7 @@ as small as it can be. The slope $b$ of the best line is the exponent $\alpha$ o
 $$ b = \frac{S_{XY}}{S_{XX}} , \qquad a = \bar{Y} - b \bar{X} . $$ {#eq:pwl-lsq}
 :::
 
-The scatter of the points about the line gives the uncertainty. The residual of a point is $r_i = Y_i - a - b X_i$. Two numbers of the data fix the line, so the residuals have $n - 2$ degrees of freedom, and their standard deviation is $s = \sqrt{\sum r_i^{2} / (n - 2)}$. The standard uncertainties of the slope and of the intercept are
+The scatter of the points about the line gives the uncertainty. The residual of a point is $r_i = Y_i - a - b X_i$. The line has two numbers found from the data, so the residuals have $n - 2$ degrees of freedom, and their standard deviation is $s = \sqrt{\sum r_i^{2} / (n - 2)}$. The standard uncertainties of the slope and of the intercept are
 $$ u(b) = \frac{s}{\sqrt{S_{XX}}} , \qquad u(a) = s \sqrt{\frac{1}{n} + \frac{\bar{X}^{2}}{S_{XX}}} . $$ {#eq:pwl-lsq-u}
 The slope is better fixed when the points scatter less and when they spread over more decades of $x$. Math 3.0 derives these uncertainties in math3:P2.
 
@@ -59,7 +59,7 @@ The numbers of @eq:pwl-lsq-u are true only under conditions on the data. Least s
 
 1. The values of $x$ are known well, and all the scatter is in $y$.
 2. The scatter of one point does not depend on the scatter of the others.
-3. The scatter of $\log y$ has one size at all $x$. So $y$ scatters by the same factor at all sizes, as it does for a log-normal spread of one width.
+3. The scatter of $\log y$ has one size at all $x$. So $y$ scatters by the same factor at all sizes, for example by 20 % for a mouse and by 20 % for a cow.
 4. The law is a straight line on log axes over the whole range of the data.
 
 The plot of the residuals against $X$ tests the last two conditions. Under them, the residuals scatter about zero with no pattern, as in the lower panel of @fig:pwl-lsq. A curve in the residuals breaks condition 4, and a spread that grows with $X$ breaks condition 3. The plot cannot test condition 2, because it depends on how the data were made. @exr:pwl-residual-patterns shows three plots that fail.

@@ -1,0 +1,12 @@
+key: gravity2022
+type: article
+authors: [GRAVITY Collaboration, R. Abuter, others]
+title: Mass distribution in the Galactic Center based on interferometric astrometry of multiple stellar orbits
+journal: Astronomy & Astrophysics
+volume: 657
+year: 2022
+pages: L12
+doi: 10.1051/0004-6361/202142465
+url: https://arxiv.org/abs/2112.07478
+open: true
+note: Fits the orbits of the stars S2, S29, S38 and S55 around Sgr A* and finds its mass, 4.297 million solar masses, at a distance of 8277 pc. The mass of Sgr A* in the Schwarzschild radius figure of Chapter 9 comes from here.

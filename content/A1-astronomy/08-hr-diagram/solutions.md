@@ -252,7 +252,7 @@ Pick the stars of each group by their mass, then fit $\log_{10} L$ against $\log
 :::
 
 ::: solution exr:hrd-mystery-cluster
-(a) The main sequence ends at the top near $M_G = 2.0$, at a colour of 0.2. Above it, the stars lead to the right, away from the main sequence.
+(a) The main sequence ends at the top near $M_G = 2.0$, at a colour of 0.3. Above it, the stars lead to the right, away from the main sequence.
 
 (b) $L/L_\odot = 10^{-0.4\,(2.0 - 4.64)} = 10^{1.056} = 11.4$. The mass is $11.4^{1/3.5}\,M_\odot = 2.0\,M_\odot$, and $t_\mathrm{MS} = \qty{1.0e10}{yr} \times 2.0/11.4 = \qty{1.8e9}{yr}$. The cluster is about 1.8 billion years old.
 

@@ -5208,6 +5208,53 @@ entries:
     vi: tần số plasma
     home: E3
     source: university textbooks
+  # E3, chapter 4
+  - en: f-number
+    vi: số f
+    home: E3
+    source: university textbooks
+  - en: exposure
+    vi: độ phơi sáng
+    home: E3
+    source: university textbooks
+    note: the energy that a sensor or a film receives on each unit of area
+  - en: entrance pupil
+    vi: đồng tử vào
+    home: E3
+    source: university textbooks
+  - en: circle of confusion
+    vi: vòng tròn nhòe
+    home: E3
+    source: university textbooks
+    note: the largest blur disc that still looks like a point
+  - en: hyperfocal distance
+    vi: khoảng cách siêu tiêu
+    home: E3
+    source: university textbooks
+  - en: cone cell
+    vi: tế bào nón
+    home: E3
+    source: university textbooks
+  - en: visual acuity
+    vi: thị lực
+    home: E3
+    source: university textbooks
+  - en: image sensor
+    vi: cảm biến ảnh
+    home: E3
+    source: university textbooks
+  - en: pixel
+    vi: điểm ảnh
+    home: E3
+    source: university textbooks
+  - en: Snellen chart
+    vi: bảng Snellen
+    home: E3
+    source: university textbooks
+  - en: shutter
+    vi: màn trập
+    home: E3
+    source: university textbooks
   # F4, chapter 1
   - en: analytic function
     vi: hàm giải tích

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/08-hr-diagram/solutions.md
-source_hash: "96621fd8"
+source_hash: "02211afa"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -256,7 +256,7 @@ Chọn các sao của mỗi nhóm theo khối lượng, rồi khớp $\log_{10} 
 :::
 
 ::: solution exr:hrd-mystery-cluster
-(a) Dãy chính kết thúc ở phía trên gần $M_G = 2{,}0$, tại màu 0,2. Phía trên đó, các sao dẫn sang phải, rời xa dãy chính.
+(a) Dãy chính kết thúc ở phía trên gần $M_G = 2{,}0$, tại màu 0,3. Phía trên đó, các sao dẫn sang phải, rời xa dãy chính.
 
 (b) $L/L_\odot = 10^{-0{,}4\,(2{,}0 - 4{,}64)} = 10^{1{,}056} = 11{,}4$. Khối lượng là $11{,}4^{1/3{,}5}\,M_\odot = 2{,}0\,M_\odot$, và $t_\mathrm{MS} = \qty{1.0e10}{yr} \times 2{,}0/11{,}4 = \qty{1.8e9}{yr}$. Cụm có tuổi khoảng 1,8 tỉ năm.
 

@@ -49,3 +49,51 @@ The binding energy per nucleon is 7.07 MeV for helium 4 and 7.68 MeV for carbon 
 ::: exercise exr:die-chandrasekhar-iron (The limit for a core of iron) {level=3 kind=derivation}
 @eq:die-chandrasekhar assumes two nucleons for each electron. Write $\mu_\mathrm{e}$ for the number of nucleons for each electron, so that $n_\mathrm{e} = \rho/(\mu_\mathrm{e} m_\mathrm{p})$. (a) Repeat the estimate and show that the largest mass goes as $\mu_\mathrm{e}^{-2}$. (b) Find $\mu_\mathrm{e}$ for iron 56, with 26 protons. Find its limit from the estimate, and by scaling the full value of $1.44\,M_\odot$ for carbon and oxygen. (c) @sec:die-massive-stars gives an iron core of about $1.4\,M_\odot$ before the collapse, above the value of (b). Name one thing the cold theory leaves out that lets the core carry more.
 :::
+
+## Supernovae
+
+::: exercise exr:die-cobalt-decay (The fading of SN 1987A) {level=1 kind=computation}
+After its peak, the light of SN 1987A came from the decay of cobalt 56 into iron 56, with a half-life of 77 days [@arnett1989]. The explosion made $0.07\,M_\odot$ of nickel 56, which became the same number of cobalt nuclei. Each decay of cobalt releases $\qty{4.566}{MeV}$ [@wang2021]. (a) If all the energy of the decays becomes light, by how many magnitudes does the supernova fade in 100 days? (b) How many cobalt nuclei were there, and what power did their decays give at the start? Compare it with $L_\odot$. (c) What would the power be one year and two years later? (d) After a few years the light fell below the power of (c). Suggest a reason.
+:::
+
+::: exercise exr:die-ia-distance (How far we can see a type Ia) {level=2 kind=computation}
+Take a type Ia supernova at its peak to shine with $4 \times 10^9$ times the luminosity of the Sun in the band $V$, with $M_{V,\odot} = 4.81$. (a) Find its absolute magnitude, by @eq:dst-absolute-luminosity. (b) Out to what distance could the eye see it, down to $m_V = 6$? (c) Out to what distance could a large telescope detect it, down to $m_V = 24$? (d) Why is the answer to (c) only a rough guide? Chapter 11 returns to it.
+:::
+
+::: exercise exr:die-wd-program (A white dwarf on a computer) {level=3 kind=computation}
+@sec:die-white-dwarfs used $v = p/m_\mathrm{e}$ for slow electrons and $v = c$ for fast ones. Special relativity gives one rule for all speeds, $v = pc/\sqrt{p^2 + m_\mathrm{e}^2 c^2}$, which we use as given. Write a short program that takes a mass $M$ and finds the radius $R$ at which the pressure $n_\mathrm{e} p v$ equals $G M^2/R^4$, with $n_\mathrm{e} = M/(2 m_\mathrm{p} R^3)$ and $p = \hbar n_\mathrm{e}^{1/3}$. Halve an interval of $R$ until the two sides agree to one part in a million. (a) Run it for $M$ from 0.1 to 0.99 times the estimate of @eq:die-chandrasekhar, and plot $R$ against $M$. (b) Compare each radius with @eq:die-wd-radius. Above what mass do they differ by more than 10 percent? (c) Print $v/c$ for each mass, and show that it equals $(M/M_\mathrm{Ch})^{2/3}$, where $M_\mathrm{Ch}$ is the estimate. (d) Use (c) to show that $R$ is the radius of @eq:die-wd-radius times $\sqrt{1 - (M/M_\mathrm{Ch})^{4/3}}$. What happens as $M$ nears $M_\mathrm{Ch}$? Compare the shape with the full curve of @fig:die-wd-mass-radius.
+:::
+
+::: exercise exr:die-neutrino-mass (Weighing the neutrino with SN 1987A) {level=3 kind=derivation}
+A particle with a rest energy $mc^2$ far below its energy $E$ moves a little slower than light. Over a travel time $t$ it falls behind light by
+$$ \Delta t = \frac{t}{2} \left( \frac{mc^2}{E} \right)^2 , $$
+a result of special relativity that we use as given. (a) How long did the neutrinos of SN 1987A travel, from $\qty{50}{kpc}$? (b) Two neutrinos leave together, one with 10 MeV and one with 30 MeV. Find the gap between their arrivals if $mc^2 = \qty{10}{eV}$. (c) The 11 events at Kamiokande II had energies from 7.5 to 36 MeV, and all came within 13 s [@hirata1987]. Suppose all the neutrinos left the star at the same moment. What is the largest $mc^2$ that fits? (d) Why is the limit of (c) only rough?
+:::
+
+## Neutron stars and pulsars
+
+::: exercise exr:die-ns-surface (On a neutron star) {level=1 kind=computation}
+Take a neutron star of $1.4\,M_\odot$ and radius $\qty{10}{km}$. (a) Find the acceleration of gravity at its surface, and compare it with $\qty{9.81}{m/s^2}$ and with Sirius B (@exr:die-sirius-b-gravity). (b) Find the escape speed as a fraction of $c$. (c) How fast would a pebble hit the surface after a fall of one metre, if $g$ stays the same over that metre?
+:::
+
+::: exercise exr:die-fastest-pulsar (The fastest pulsar) {level=2 kind=derivation}
+The fastest pulsar known turns 716 times a second [@hessels2006]. (a) Find the speed of its equator for a radius of $\qty{10}{km}$, as a fraction of $c$. (b) From @ex:die-breakup, a star does not fly apart if $P \geq 2\pi\sqrt{R^3/GM}$. Show that this needs a mean density $\rho \geq 3\pi/(G P^2)$, and evaluate it for this pulsar. Compare it with @ex:die-ns-density. (c) For $1.4\,M_\odot$, what is the largest radius the pulsar can have?
+:::
+
+::: exercise exr:die-double-pulsar (The orbit of the double pulsar) {level=2 kind=computation}
+The two neutron stars of PSR J0737-3039 have masses of $1.338\,M_\odot$ and $1.249\,M_\odot$, and orbit each other every $\qty{8835}{s}$ [@kramer2021]. (a) Find the semi-major axis of the orbit with @eq:kepler-third-law, in metres and in solar radii. (b) Find the speed of the orbit, $2\pi a/P$, as a fraction of $c$. (c) The orbit shrinks by about 7 mm each day (@sec:die-neutron-stars). At that rate, how long would it take to shrink to nothing? (d) General relativity says the shrinking goes as $a^{-3}$, so the time left is a quarter of the answer of (c). Compare it with the 85 million years of @sec:die-neutron-stars.
+:::
+
+## Black holes
+
+::: exercise exr:die-tidal (Falling into a black hole) {level=2 kind=derivation}
+A person of height $h$ falls feet first towards a mass $M$. (a) Show that the pull on the feet, at a distance $r$, exceeds the pull on the head by about $2GMh/r^3$ for each kilogram, when $h \ll r$. (b) Evaluate it for $h = \qty{2}{m}$ at the horizon of a black hole of $10\,M_\odot$, and compare it with $\qty{9.81}{m/s^2}$. (c) Do the same at the horizons of Sgr A*, of $4 \times 10^6\,M_\odot$, and of M87*, of $6.5 \times 10^9\,M_\odot$. (d) At which horizon would the person notice nothing?
+:::
+
+::: exercise exr:die-gw-power (The power of GW150914) {level=1 kind=computation}
+GW150914 sent out three solar masses as waves [@abbott2016], most of it in about $\qty{0.2}{s}$. (a) Find the energy and the mean power, and compare the power with $L_\odot$. (b) The Sun shines for about ten billion years. How many lifetimes of the light of the Sun equal the energy of (a)? (c) The strain falls as $1/d$. What strain, and what change in the length of a 4 km arm, would the same merger give at $\qty{8.2}{kpc}$, the distance of the centre of the Milky Way, instead of 410 Mpc?
+:::
+
+::: exercise exr:die-eht-resolution (A telescope the size of the Earth) {level=1 kind=computation}
+The Event Horizon Telescope joins radio dishes across the Earth, so its longest baseline is about the diameter of the Earth, $\qty{12742}{km}$. It observes at $\qty{1.3}{mm}$. (a) Find its resolution $\lambda/B$ from @eq:tel-interferometer, in millionths of an arcsecond. (b) The ring of M87* is $42 \pm 3$ millionths of an arcsecond across [@eht2019]. How many times the resolution is that? (c) What does this say about the sharpness of the images in @fig:die-eht? (d) Why can the telescope not get sharper by a longer baseline on the ground?
+:::

@@ -49,7 +49,7 @@ All this happens in the core, and the outer layers hardly notice. In the model t
 
 ## The onion
 
-As each fuel runs out in the core, it keeps burning in a shell around it. After silicon burning the star is built in layers, like an onion, @fig:die-onion. An iron core of about $1.4\,M_\odot$, a few thousand kilometres across, sits at the centre. Around it are shells of silicon, oxygen, neon, carbon, helium and hydrogen, each burning at its inner edge.
+As each fuel runs out in the core, it keeps burning in a shell around it. After silicon burning the star is built in layers, like an onion, @fig:die-onion. An iron core of about $1.5\,M_\odot$, about as large as the Earth, sits at the centre [@woosley2005]. Around it are shells of silicon, oxygen, neon, carbon, helium and hydrogen, each burning at its inner edge.
 
 ::: figure fig:die-onion {fig=a1-09-onion width=0.8}
 The layers of a massive star at the end of silicon burning, not to scale. The iron core at the centre, a few thousand kilometres across, is wrapped in shells of lighter elements; each shell burns at its inner edge. The whole star is hundreds of times larger than the Sun, and the onion fills only its centre.

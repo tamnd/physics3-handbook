@@ -53,7 +53,7 @@ A star has a smallest mass. A ball of gas lighter than about $1/12$ of the Sun, 
 
 The heaviest stars are rare and hard to weigh. Figer counted the stars of the Arches cluster near the centre of the Galaxy, a young cluster rich in heavy stars [@figer2005]. From the numbers of the lighter stars he expected several stars above $130\,M_\odot$, and he found none. He set an upper limit near $150\,M_\odot$. The OpenStax text allows that a handful of stars may reach $250\,M_\odot$ [@fraknoi2022, Section 18.2]. Either way, the masses of stars span a factor of about 2000.
 
-The luminosities span far more. Within the list, from CM Draconis B to V3903 Sagittarii A, the mass grows 130 times. The luminosity grows 25 million times, from $0.0049\,L_\odot$ to $1.2 \times 10^5\,L_\odot$. The common stars lie at the light end. Most of the stars within $\qty{10}{pc}$ of the Sun are M dwarfs (@sec:hrd-the-diagram). By the table, these have less than about half the mass of the Sun.
+The luminosities span far more. Within the list, from CM Draconis B to V3903 Sagittarii A, the mass grows 130 times. The luminosity grows 25 million times, from $0.0049\,L_\odot$ to $1.2 \times 10^5\,L_\odot$. The common stars lie at the light end. Most of the stars within $\qty{10}{pc}$ of the Sun are M dwarfs (@sec:hrd-the-diagram). An M dwarf has less than about half the mass of the Sun [@fraknoi2022, Table 22.1].
 
 ## Lab: the slope from the data
 

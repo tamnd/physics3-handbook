@@ -1,7 +1,7 @@
 ---
 title: Cân các ngôi sao
 source: content/A1-astronomy/08-hr-diagram/04-hrd-binary-masses.md
-source_hash: "f91c4005"
+source_hash: "8a4e43eb"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Nếu ta nhìn quỹ đạo gần như từ cạnh bên, mỗi sao đi qua phía
 
 Hai lần giảm sáng có độ sâu khác nhau. Ở giữa mỗi lần giảm sáng trong @fig:hrd-light-curve, sao nhỏ hơn che một diện tích đĩa bằng diện tích của chính nó. Trong lần giảm sâu, diện tích ấy bị lấy từ sao nóng hơn, còn trong lần giảm nông thì từ sao lạnh hơn. Mỗi mét vuông của một sao nóng hơn phát ra nhiều ánh sáng hơn, theo @eq:str-luminosity-radius, nên lần giảm sâu hơn che sao nóng hơn. Tỉ số độ sâu cho tỉ số nhiệt độ của hai bề mặt.
 
-Thời gian cho kích thước. Lần che khuất bắt đầu ở lần tiếp xúc thứ nhất, khi mép hai đĩa chạm nhau. Ở lần tiếp xúc thứ hai, đĩa nhỏ nằm trọn phía trước đĩa lớn, và ở lần thứ ba nó bắt đầu rời đi. Ở lần tiếp xúc thứ tư, lần che khuất kết thúc. Trong khoảng thời gian ngắn của một lần che khuất, hai sao đi gần như theo đường thẳng, với tốc độ $v = K_1 + K_2$ của sao này so với sao kia. Từ lần tiếp xúc thứ nhất đến thứ tư, sao nhỏ đi qua một quãng $2(R_\mathrm{L} + R_\mathrm{S})$, và từ lần thứ hai đến thứ ba một quãng $2(R_\mathrm{L} - R_\mathrm{S})$. Ở đây $R_\mathrm{L}$ và $R_\mathrm{S}$ là bán kính của sao lớn hơn và sao nhỏ hơn. Cộng và trừ hai khoảng thời gian:
+Thời gian cho kích thước. Lần che khuất bắt đầu ở lần tiếp xúc thứ nhất, khi mép hai đĩa chạm nhau. Ở lần tiếp xúc thứ hai, đĩa nhỏ nằm trọn phía trước đĩa lớn, và ở lần thứ ba nó bắt đầu rời đi. Ở lần tiếp xúc thứ tư, lần che khuất kết thúc. Xét một quỹ đạo được nhìn đúng từ cạnh bên, để đĩa nhỏ đi qua chính giữa đĩa lớn. Trong khoảng thời gian ngắn của một lần che khuất, hai sao đi gần như theo đường thẳng, với tốc độ $v = K_1 + K_2$ của sao này so với sao kia. Từ lần tiếp xúc thứ nhất đến thứ tư, sao nhỏ đi qua một quãng $2(R_\mathrm{L} + R_\mathrm{S})$, và từ lần thứ hai đến thứ ba một quãng $2(R_\mathrm{L} - R_\mathrm{S})$. Ở đây $R_\mathrm{L}$ và $R_\mathrm{S}$ là bán kính của sao lớn hơn và sao nhỏ hơn. Cộng và trừ hai khoảng thời gian:
 $$ R_\mathrm{L} = \frac{v}{4} \left( t_{14} + t_{23} \right) , \qquad R_\mathrm{S} = \frac{v}{4} \left( t_{14} - t_{23} \right) , $$ {#eq:hrd-eclipse-radii}
 với $t_{14}$ là thời gian từ lần tiếp xúc thứ nhất đến thứ tư và $t_{23}$ từ lần thứ hai đến thứ ba.
 
