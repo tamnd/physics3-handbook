@@ -42,8 +42,8 @@ readout:
     digits: 2
   - key: H
     label:
-      en: "<var>H</var> = <var>v</var>/<var>d</var>, the same for every raisin"
-      vi: "<var>H</var> = <var>v</var>/<var>d</var>, như nhau với mọi hạt"
+      en: "<var>H</var> = <var>v</var>/<var>d</var> at the time <var>t</var>, the same for every raisin"
+      vi: "<var>H</var> = <var>v</var>/<var>d</var> tại thời điểm <var>t</var>, như nhau với mọi hạt"
     unit: "h<sup>−1</sup>"
     digits: 3
 say:

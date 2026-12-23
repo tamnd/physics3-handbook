@@ -48,8 +48,8 @@ say:
     en: "Gaia parallaxes put 230 Cepheids of the Galaxy at 0.71 to 8.8 kpc, the middle 90 percent at 0.97 to 5.0 kpc. Their base line comes from radar. With the masers they anchor the Cepheids and the tip of the red giant branch."
     vi: "Thị sai Gaia đặt 230 sao Cepheid của Ngân Hà ở 0,71 đến 8,8 kpc, 90 phần trăm ở giữa ở 0,97 đến 5,0 kpc. Đường đáy của chúng đến từ radar. Cùng với maser, chúng neo sao Cepheid và đỉnh nhánh sao khổng lồ đỏ."
   cepheids:
-    en: "Cosmicflows-4 has Cepheids in 69 galaxies, from 0.05 to 80 Mpc, the middle 90 percent at 0.71 to 43 Mpc. Their zero point comes from the parallaxes and the masers. They calibrate the type Ia supernovae and, through the zero point of Cosmicflows-4, three more rungs."
-    vi: "Cosmicflows-4 có sao Cepheid trong 69 thiên hà, từ 0,05 đến 80 Mpc, 90 phần trăm ở giữa ở 0,71 đến 43 Mpc. Điểm không của chúng đến từ thị sai và maser. Chúng hiệu chuẩn siêu tân tinh loại Ia và, qua điểm không của Cosmicflows-4, ba bậc nữa."
+    en: "Cosmicflows-4 has Cepheids in 69 galaxies, from 0.05 to 80 Mpc, the middle 90 percent at 0.71 to 43 Mpc. Their zero point comes from the anchors: the parallaxes, the masers and the eclipsing binaries of the Large Magellanic Cloud. They calibrate the type Ia supernovae and, through the zero point of Cosmicflows-4, three more rungs."
+    vi: "Cosmicflows-4 có sao Cepheid trong 69 thiên hà, từ 0,05 đến 80 Mpc, 90 phần trăm ở giữa ở 0,71 đến 43 Mpc. Điểm không của chúng đến từ các mốc neo: thị sai, maser và các sao đôi che khuất của Đám Mây Magellan Lớn. Chúng hiệu chuẩn siêu tân tinh loại Ia và, qua điểm không của Cosmicflows-4, ba bậc nữa."
   snia:
     en: "Type Ia supernovae give 1004 galaxies from 4.2 to 488 Mpc, the middle 90 percent at 29 to 330 Mpc. Their zero point comes from the Cepheids and the tip of the red giant branch. They reach far enough for H0."
     vi: "Siêu tân tinh loại Ia cho 1004 thiên hà từ 4,2 đến 488 Mpc, 90 phần trăm ở giữa ở 29 đến 330 Mpc. Điểm không của chúng đến từ sao Cepheid và đỉnh nhánh sao khổng lồ đỏ. Chúng đủ xa để đo H0."
@@ -57,8 +57,8 @@ say:
     en: "The tip of the red giant branch gives 446 galaxies from 0.24 to 21.6 Mpc, the middle 90 percent at 0.81 to 10.9 Mpc. It can replace the Cepheids: it takes its zero point from the anchors and calibrates the same rungs."
     vi: "Đỉnh nhánh sao khổng lồ đỏ cho 446 thiên hà từ 0,24 đến 21,6 Mpc, 90 phần trăm ở giữa ở 0,81 đến 10,9 Mpc. Nó có thể thay sao Cepheid: nó lấy điểm không từ các mốc neo và hiệu chuẩn cùng các bậc đó."
   masers:
-    en: "Water masers give the distances of 6 galaxies by geometry, from 7.6 to 132 Mpc. The nearest, NGC 4258, is an anchor of the Cepheids and the tip of the red giant branch."
-    vi: "Maser hơi nước cho khoảng cách của 6 thiên hà bằng hình học, từ 7,6 đến 132 Mpc. Thiên hà gần nhất, NGC 4258, là mốc neo của sao Cepheid và đỉnh nhánh sao khổng lồ đỏ."
+    en: "Water masers give the distances of 6 galaxies by geometry, from 7.6 to 132 Mpc. One of them, NGC 4258, is an anchor of the Cepheids and the tip of the red giant branch."
+    vi: "Maser hơi nước cho khoảng cách của 6 thiên hà bằng hình học, từ 7,6 đến 132 Mpc. Trong số đó, NGC 4258 là mốc neo của sao Cepheid và đỉnh nhánh sao khổng lồ đỏ."
   sbf:
     en: "Surface brightness fluctuations give 469 galaxies from 0.58 to 97 Mpc, the middle 90 percent at 10.7 to 67.5 Mpc. Cosmicflows-4 puts them on the zero point of the Cepheids and the tip of the red giant branch."
     vi: "Thăng giáng độ sáng bề mặt cho 469 thiên hà từ 0,58 đến 97 Mpc, 90 phần trăm ở giữa ở 10,7 đến 67,5 Mpc. Cosmicflows-4 đặt chúng lên điểm không của sao Cepheid và đỉnh nhánh sao khổng lồ đỏ."

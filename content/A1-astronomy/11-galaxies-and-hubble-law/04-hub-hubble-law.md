@@ -116,7 +116,7 @@ about 14.0 billion years, three times the age of the Earth. For 500, the time is
 
 ## Every galaxy sees the same law
 
-If every galaxy moves away from us, are we at the centre? Think of a loaf of raisin bread rising in the oven, @fig:hub-raisin. In one hour every length in the dough grows by half. Seen from raisin A, a raisin 1 cm away moves away at $\qty{0.5}{cm/h}$, and one 4 cm away at $\qty{2}{cm/h}$. The speed is in proportion to the distance, with $H = \qty{0.5}{h^-1}$. Seen from raisin C, in the middle, the raisins move away by the same law.
+If every galaxy moves away from us, are we at the centre? Think of a loaf of raisin bread rising in the oven, @fig:hub-raisin. In one hour every length in the dough grows by half. At the start, seen from raisin A, a raisin 1 cm away moves away at $\qty{0.5}{cm/h}$, and one 4 cm away at $\qty{2}{cm/h}$. The speed is in proportion to the distance, with $H = \qty{0.5}{h^-1}$. Seen from raisin C, in the middle, the raisins move away by the same law.
 
 ::: figure fig:hub-raisin {fig=a1-11-raisin width=0.8 interactive=hub-raisin}
 Raisin bread as a model of the Hubble law. (a) Five raisins, 1 cm apart. (b) One hour later every length has grown by half. Seen from A, the arrows show the speeds of the others in cm per hour: they grow in step with the distance. (c) The same loaf seen from C: the same law holds. No raisin is at the centre of the expansion.
