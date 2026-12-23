@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="327.22pt" height="78.88pt" viewBox="0 0 327.22 78.88">
 <!-- figure s15-02-angle from figs/S15/s15-02-angle.py, function angle; fig:wrk-angle -->
-<metadata id="m3-figure">{"name": "s15-02-angle", "source": "figs/S15/s15-02-angle.py", "function": "angle", "labels": ["fig:wrk-angle"], "sha256": "6323395f3f6637163b2f6c1c0a0d46479dce71029fd5b00db9d9f0fec18a3d15", "alt": "A box sits on level snow. A solid arrow from the middle of the box points up and to the right, marked F. A dotted line runs to the right from the same point, and a small arc between it and the arrow is marked theta. Two dashed arrows start at the middle of the box: one along the snow to the right, marked F cos theta, and one straight up, marked F sin theta. Thin dotted lines join the tip of the solid arrow to their tips. Under the snow an open arrow points to the right, marked d equals 50 m."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-angle", "source": "figs/S15/s15-02-angle.py", "function": "angle", "labels": ["fig:wrk-angle"], "sha256": "09ae11fd3ec4725a069d7dbffb238806d508e5a0a1e333c147e717f80648f958", "alt": "A box sits on level snow. A solid arrow from the middle of the box points up and to the right, marked F. A dotted line runs to the right from the same point, and a small arc between it and the arrow is marked theta. Two dashed arrows start at the middle of the box: one along the snow to the right, marked F cos theta, and one straight up, marked F sin theta. Thin dotted lines join the tip of the solid arrow to their tips. Under the snow an open arrow points to the right, marked d equals 50 m."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

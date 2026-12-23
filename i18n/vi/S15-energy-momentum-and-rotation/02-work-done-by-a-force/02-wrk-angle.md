@@ -1,7 +1,7 @@
 ---
 title: Công khi lực xiên góc
 source: content/S15-energy-momentum-and-rotation/02-work-done-by-a-force/02-wrk-angle.md
-source_hash: "4ccc0730"
+source_hash: "87319839"
 translator: agent
 reviewed_by: ""
 ---

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="313.83pt" height="157.11pt" viewBox="0 0 313.83 157.11">
 <!-- figure s15-02-ex-spring from figs/S15/s15-02-ex-spring.py, function ex_spring; fig:wrk-ex-spring -->
-<metadata id="m3-figure">{"name": "s15-02-ex-spring", "source": "figs/S15/s15-02-ex-spring.py", "function": "ex_spring", "labels": ["fig:wrk-ex-spring"], "sha256": "b0b09b7f479ce3cb796622b1d4e57e95297c05511e6ee0c9afc408348d229b00", "alt": "A graph of the pull F in newtons, from 0 to 40, against the extension x in metres, from 0 to 0.20. A straight line rises from the origin to 40 newtons at 0.20 metres, marked F = k x. Dashed lines mark 20 newtons at 0.10 metres, and 0.20 metres. The triangle under the line from 0 to 0.10 metres is shaded and marked 1.0 J. The trapezoid from 0.10 to 0.20 metres is shaded in a second colour and marked 3.0 J."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-ex-spring", "source": "figs/S15/s15-02-ex-spring.py", "function": "ex_spring", "labels": ["fig:wrk-ex-spring"], "sha256": "574e566c81f17fc2f0b47288262efd5d0f171ed2baae9d20af0da397da81d304", "alt": "A graph of the pull F in newtons, from 0 to 40, against the extension x in metres, from 0 to 0.20. A straight line rises from the origin to 40 newtons at 0.20 metres, marked F = k x. Dashed lines mark 20 newtons at 0.10 metres, and 0.20 metres. The triangle under the line from 0 to 0.10 metres is shaded and marked 1.0 J. The trapezoid from 0.10 to 0.20 metres is shaded in a second colour and marked 3.0 J."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

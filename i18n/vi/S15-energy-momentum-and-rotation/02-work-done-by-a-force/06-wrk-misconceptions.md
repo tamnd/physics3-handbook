@@ -17,7 +17,7 @@ Nghĩa hằng ngày của chữ "công" mâu thuẫn với nghĩa trong vật l�
 :::
 
 ::: misconception mis:wrk-vector (Công là vectơ)
-"Công có hướng, đó là hướng của lực." Công là số có dấu, và công không có hướng (@sec:wrk-angle). Dấu chỉ cho biết lực giúp chuyển động hay chống lại chuyển động. Ở @ex:wrk-net-sledge, sợi dây thực hiện $+\qty{5196.15}{J}$ và lực ma sát thực hiện $-\qty{926.25}{J}$. Hai công cộng với nhau như hai số thông thường, được \qty{4269.90}{J}, không cần mũi tên hay thành phần nào. Ba con dốc và đường nâng thẳng ở @ex:wrk-ramps hướng theo các phương khác nhau, và lực đẩy thực hiện \qty{94.18}{J} trên mỗi đường.
+"Công có hướng, đó là hướng của lực." Công là số có dấu, và công không có hướng (@sec:wrk-angle). Dấu chỉ cho biết lực giúp chuyển động hay chống lại chuyển động. Ở @ex:wrk-net-sledge, sợi dây thực hiện $+\qty{5196.15}{J}$ và lực ma sát thực hiện $-\qty{926.25}{J}$. Hai công cộng với nhau như hai số thông thường, được \qty{4269.90}{J}, không cần mũi tên hay thành phần nào. Ba mặt phẳng nghiêng và đường nâng thẳng ở @ex:wrk-ramps hướng theo các phương khác nhau, và lực đẩy thực hiện \qty{94.18}{J} trên mỗi đường.
 :::
 
 ::: misconception mis:wrk-normal (Phản lực pháp tuyến luôn thực hiện công)

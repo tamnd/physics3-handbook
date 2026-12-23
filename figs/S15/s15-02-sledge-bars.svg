@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="257.73pt" height="192.2pt" viewBox="0 0 257.73 192.2">
 <!-- figure s15-02-sledge-bars from figs/S15/s15-02-sledge-bars.py, function sledge_bars; fig:wrk-sledge-bars -->
-<metadata id="m3-figure">{"name": "s15-02-sledge-bars", "source": "figs/S15/s15-02-sledge-bars.py", "function": "sledge_bars", "labels": ["fig:wrk-sledge-bars"], "sha256": "4dc9080e5dd4828ac25ad313b3f3097bbfc1df1c2865d5d45104b15761c63710", "alt": "A bar chart of five works in joules along a level base line. The bar of the tension rises to +5196 J. The bar of friction hangs below the line to -926 J. The weight and the normal force have no bar, and each is marked 0. The last bar, the net work, rises to +4270 J, in a second colour."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-sledge-bars", "source": "figs/S15/s15-02-sledge-bars.py", "function": "sledge_bars", "labels": ["fig:wrk-sledge-bars"], "sha256": "036cc626033e620d186d53786819ca0536967809f02a880cf6bc161a08b10fe4", "alt": "A bar chart of five works in joules along a level base line. The bar of the tension rises to +5196 J. The bar of friction hangs below the line to -926 J. The weight and the normal force have no bar, and each is marked 0. The last bar, the net work, rises to +4270 J, in a second colour."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

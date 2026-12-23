@@ -31,7 +31,7 @@ A gym machine that counts kilojoules uses the same rule. It multiplies the force
 ## Talk about it
 
 - A student holds a heavy box still and says that she works hard. A physicist says she does no work on the box. Who is right, and how can both be right?
-- Two removal workers carry the same sofa up a flight of stairs, one fast and one slowly. Who does more work on the sofa, and who gets more tired?
+- Two removal workers each carry the same sofa alone up the same stairs, one fast and one slowly. Who does more work on the sofa, and who gets more tired?
 - A ramp does not save work. Why are ramps still so common?
 - Why do the works of the rope and of friction on a sledge add as plain numbers, while their forces must add as arrows?
 - A satellite moves in a circle around the Earth. Does the pull of the Earth do work on it?
@@ -39,6 +39,6 @@ A gym machine that counts kilojoules uses the same rule. It multiplies the force
 
 ## Where it goes
 
-Chapter 3 of this volume shows that the net work on a body changes its speed. The net work equals the change of its kinetic energy. Students often quote this rule without being able to use it [@lawson1987], so Chapter 3 checks it with numbers like those of @sec:wrk-net-work. The work of gravity, $-m g h$, becomes the change of potential energy. The work to stretch a spring, $\tfrac12 k x^2$, becomes the energy stored in it. Chapter 5 divides the work by the time it takes, to give the power.
+Chapter 3 of this volume shows that the net work on a body changes its speed. The net work equals the change of its kinetic energy. Students often quote this rule without being able to use it [@lawson1987], so Chapter 3 checks it with numbers like those of @sec:wrk-net-work. The work done against gravity, $m g h$, becomes the gain of potential energy. The work to stretch a spring, $\tfrac12 k x^2$, becomes the energy stored in it. Chapter 5 divides the work by the time it takes, to give the power.
 
 M1 Mechanics, Chapter 6, gives the calculus form of work. There the area under the force against distance graph becomes an integral, and $F d\cos\theta$ becomes a dot product of two vectors. The cosine of an angle beyond \qty{90}{°}, which @sec:wrk-angle needs for negative work, comes from math3:S19, Chapter 5. The areas of triangles, rectangles and trapezoids in @sec:wrk-graphs come from math3:S7, Chapter 7.
