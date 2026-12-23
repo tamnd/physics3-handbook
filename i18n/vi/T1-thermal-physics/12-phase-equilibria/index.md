@@ -24,8 +24,8 @@ Sau chương này bạn có thể:
 
 - đọc một giản đồ pha, tìm điểm ba và điểm tới hạn của nó, và cho biết pha nào bền ở một trạng thái cho trước;
 - giải thích vì sao một bình cacbon điôxit lỏng giữ nguyên áp suất cho tới khi gần cạn;
-- định nghĩa thế hoá học của một chất tinh khiết và dùng nó để biết chất đi theo chiều nào giữa hai pha;
-- suy ra phương trình Clausius-Clapeyron từ đẳng thức của các thế hoá học, và thử nó trên số liệu của nước;
+- định nghĩa thế hóa học của một chất tinh khiết và dùng nó để biết chất đi theo chiều nào giữa hai pha;
+- suy ra phương trình Clausius-Clapeyron từ đẳng thức của các thế hóa học, và thử nó trên số liệu của nước;
 - lấy tích phân phương trình ấy với một ẩn nhiệt thay đổi theo nhiệt độ, và tìm nhiệt độ sôi ở áp suất bất kì.
 
 ## Bạn đã sẵn sàng chưa?

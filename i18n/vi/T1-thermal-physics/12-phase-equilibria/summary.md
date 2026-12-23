@@ -10,7 +10,7 @@ reviewed_by: ""
 - Ba đường của nước gặp nhau tại điểm ba, \qty{273.16}{K} và \qty{611.657}{Pa}. Đường giữa lỏng và hơi kết thúc ở điểm tới hạn, \qty{647.096}{K} và \qty{22.064}{MPa}, nơi cả hai pha có \qty{322}{kg/m^3}. Nước đá Ih tan ở nhiệt độ thấp hơn khi bị nén: ở \qty{-1}{°C} dưới \qty{13.2}{MPa}.
 - Cacbon điôxit có điểm ba ở \qty{216.59}{K} và \qty{0.51795}{MPa}, cao hơn áp suất không khí. Vì thế đá khô thăng hoa ở \qty{-78.46}{°C} và không bao giờ tan chảy ngoài trời. Điểm tới hạn của nó là \qty{304.13}{K} và \qty{7.3773}{MPa}.
 - Một bình chứa lỏng và hơi nằm trên đường bão hoà, nên áp suất của nó do nhiệt độ quyết định: \qty{5.709}{MPa} ở \qty{293}{K} với cacbon điôxit. Một bình \qty{0.60}{L} chứa \qty{0.425}{kg} giữ áp suất này cho tới khi dùng hết 73 % lượng đã nạp.
-- Thế hoá học $\mu = G/n$ là năng lượng Gibbs của một mol, với $\mathrm{d}\mu = -S_\mathrm{m}\,\mathrm{d}T + V_\mathrm{m}\,\mathrm{d}p$. Với khí lí tưởng, $\mu$ tăng thêm $RT\ln(p/p_0)$.
+- Thế hóa học $\mu = G/n$ là năng lượng Gibbs của một mol, với $\mathrm{d}\mu = -S_\mathrm{m}\,\mathrm{d}T + V_\mathrm{m}\,\mathrm{d}p$. Với khí lí tưởng, $\mu$ tăng thêm $RT\ln(p/p_0)$.
 - Chất đi từ pha có $\mu$ cao hơn sang pha có $\mu$ thấp hơn. Hai pha cân bằng ở nơi $\mu_1(T, p) = \mu_2(T, p)$, tức trên một đường; ba pha gặp nhau tại một điểm, còn bốn pha thì không bao giờ. Quy tắc của Gibbs cho $F = C - P + 2$ biến tự do.
 - Ở \qty{100}{°C}, bảng hơi nước cho cùng giá trị $h - Ts$ với lỏng và hơi, \qty{-68.6}{kJ/kg}. Không khí có độ ẩm 50 % chứa hơi có $\mu$ thấp hơn của nước lỏng ở \qty{25}{°C} một lượng \qty{1718}{J/mol}, nên vũng nước khô đi.
 - Dọc theo mọi đường, $\mathrm{d}p/\mathrm{d}T = L/(T\,\Delta v)$, phương trình Clausius-Clapeyron. Ở \qty{100}{°C}, nó cho \qty{3619.4}{Pa/K}, còn số liệu cho \qty{3619}{Pa/K}. Dạng lí tưởng thấp hơn 1,6 % ở đó và thấp hơn 34 % ở \qty{300}{°C}.
@@ -22,7 +22,7 @@ reviewed_by: ""
 | Kí hiệu | Ý nghĩa | Mục |
 | --- | --- | --- |
 | $T_\mathrm{c}$, $p_\mathrm{c}$ | nhiệt độ và áp suất của điểm tới hạn | @sec:phs-phases |
-| $\mu$ | thế hoá học, năng lượng Gibbs của một mol | @sec:phs-equilibrium |
+| $\mu$ | thế hóa học, năng lượng Gibbs của một mol | @sec:phs-equilibrium |
 | $S_\mathrm{m}$, $V_\mathrm{m}$ | entropy và thể tích của một mol | @sec:phs-equilibrium |
 | $F$ | số biến tự do trong quy tắc pha | @sec:phs-equilibrium |
 | $C$, $P$ | số chất và số pha trong quy tắc pha | @sec:phs-equilibrium |

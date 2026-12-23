@@ -33,7 +33,7 @@ Phương trình cũng suy ra được từ một hệ thức Maxwell. Giữ mộ
 Ở \qty{373.15}{K}, số liệu NIST cho $h_\mathrm{v} - h_\mathrm{l} = 2675{,}6 - 419{,}17 = \qty{2256.43}{kJ/kg}$, hơi có \qty{0.59817}{kg/m^3} và chất lỏng có \qty{958.35}{kg/m^3} [@lemmon2026]. Tìm độ dốc của đường áp suất hơi từ @eq:phs-clapeyron, và so sánh với độ dốc của số liệu và với @eq:bol-cc-slope.
 
 *Giải.* Một kilôgam hơi chiếm $1/0{,}59817 = \qty{1.67177}{m^3}$, còn một kilôgam chất lỏng chiếm $1/958{,}35 = \qty{0.00104}{m^3}$. Vậy $\Delta v = \qty{1.67072}{m^3/kg}$, và
-$$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{2256430}{373{,}15 \times 1{,}67072} = \qty{3619.4}{Pa/K} . $$
+$$ \frac{\mathrm{d}p}{\mathrm{d}T} = \frac{2256430}{373.15 \times 1.67072} = \qty{3619.4}{Pa/K} . $$
 
 *Kiểm tra.* Số liệu cho \qty{0.097852}{MPa} ở \qty{372.15}{K} và \qty{0.10509}{MPa} ở \qty{374.15}{K}. Độ dốc giữa chúng là $(105090 - 97852)/2 = \qty{3619}{Pa/K}$, trùng tới bốn chữ số. Với hơi lí tưởng và bỏ qua thể tích chất lỏng, B1 tìm được \qty{3.56}{kPa/K}, thấp hơn 1,6 %. Hơi nước ở \qty{100}{°C} chiếm ít chỗ hơn khí lí tưởng 1,55 %, và chất lỏng lấy đi thêm 0,06 % của $\Delta v$.
 :::
@@ -70,9 +70,9 @@ Xuất phát từ nhiệt độ sôi thường, $T_0 = \qty{373.124}{K}$ và $p_
 Số liệu NIST cho áp suất hơi của nước là \qty{47.414}{kPa} ở \qty{353.15}{K} và \qty{70.182}{kPa} ở \qty{363.15}{K} [@lemmon2026]. Tìm ẩn nhiệt giữa hai điểm ấy, trước hết bằng dạng lí tưởng, sau đó bằng @eq:phs-clapeyron với thể tích $\Delta v = \qty{2.82478}{m^3/kg}$ ở \qty{358.15}{K}.
 
 *Giải.* Với ẩn nhiệt không đổi, @eq:bol-cc cho $L = (R/M)\ln(p_2/p_1)/(1/T_1 - 1/T_2)$. Ở đây $\ln(70{,}182/47{,}414) = 0{,}39217$ và $1/353{,}15 - 1/363{,}15 = \qty{7.7975e-5}{K^{-1}}$, nên
-$$ L = \frac{461{,}52 \times 0{,}39217}{7{,}7975 \times 10^{-5}} = \qty{2.3212e6}{J/kg} . $$
+$$ L = \frac{461.52 \times 0.39217}{7.7975 \times 10^{-5}} = \qty{2.3212e6}{J/kg} . $$
 Với @eq:phs-clapeyron, độ dốc giữa hai điểm là $(70182 - 47414)/10 = \qty{2276.8}{Pa/K}$. Ở nhiệt độ giữa,
-$$ L = T\,\Delta v\,\frac{\mathrm{d}p}{\mathrm{d}T} = 358{,}15 \times 2{,}82478 \times 2276{,}8 = \qty{2.3034e6}{J/kg} . $$
+$$ L = T\,\Delta v\,\frac{\mathrm{d}p}{\mathrm{d}T} = 358.15 \times 2.82478 \times 2276.8 = \qty{2.3034e6}{J/kg} . $$
 
 *Kiểm tra.* Số liệu cho \qty{2295.29}{kJ/kg} ở \qty{358.15}{K}. Dạng lí tưởng cao hơn 1,1 %, vì hơi nước ở \qty{85}{°C} đặc hơn khí lí tưởng. Dạng chính xác cao hơn 0,35 %. Đường cong lên phía trên, nên dây cung của nó trên khoảng \qty{10}{K} dốc hơn độ dốc tại điểm giữa.
 :::
@@ -95,7 +95,7 @@ Tìm nhiệt độ sôi của nước ở \qty{33.7}{kPa} từ @eq:phs-cc-linear
 Nhiệt độ sôi của nước theo độ cao, ở áp suất của khí quyển chuẩn [@ussa1976]. (a) Nhiệt độ sôi theo số liệu NIST [@lemmon2026], cùng năm địa điểm của @fig:phs-opening. Vòng tròn rỗng đánh dấu áp suất đo được trên Everest năm 1981 [@west1983]. (b) Sai số của @eq:bol-cc-boiling, nét đứt, và của @eq:phs-cc-linear, nét liền, so với số liệu.
 :::
 
-Vậy lời đáp cho câu hỏi có hai phần. Nhiệt độ sôi giảm vì áp suất thấp hơn làm giảm thế hoá học của hơi, theo @eq:phs-mu-gas, trong khi thế của chất lỏng hầu như không đổi. Nó giảm $T\,\Delta v/L$ cho mỗi pascal, khoảng \qty{0.28}{K} cho mỗi kilôpascal gần mực nước biển. Trên núi nó giảm nhanh hơn, vì hơi loãng hơn và $\Delta v$ lớn hơn.
+Vậy lời đáp cho câu hỏi có hai phần. Nhiệt độ sôi giảm vì áp suất thấp hơn làm giảm thế hóa học của hơi, theo @eq:phs-mu-gas, trong khi thế của chất lỏng hầu như không đổi. Nó giảm $T\,\Delta v/L$ cho mỗi pascal, khoảng \qty{0.28}{K} cho mỗi kilôpascal gần mực nước biển. Trên núi nó giảm nhanh hơn, vì hơi loãng hơn và $\Delta v$ lớn hơn.
 
 ::: check chk:phs-clapeyron
 1. Dùng @eq:phs-clapeyron giải thích vì sao đường giữa nước đá và nước nghiêng sang trái trên @fig:phs-water-diagram.

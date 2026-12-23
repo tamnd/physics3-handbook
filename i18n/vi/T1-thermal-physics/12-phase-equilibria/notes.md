@@ -17,7 +17,7 @@ Năm 1850, Rudolf Clausius đặt lập luận ấy trên sự tương đương 
 :::
 
 ::: note {for=history}
-Josiah Willard Gibbs đưa ra thế hoá học, điều kiện các thế bằng nhau và quy tắc pha [@gibbs1878]. Chúng lấp đầy bản chuyên luận của ông về các chất không đồng nhất, in từ 1875 tới 1878. Lúc đầu, bản chuyên luận gần như không có hình vẽ và có ít người đọc. Nó được biết đến ở châu Âu sau khi Wilhelm Ostwald dịch nó sang tiếng Đức năm 1892.
+Josiah Willard Gibbs đưa ra thế hóa học, điều kiện các thế bằng nhau và quy tắc pha [@gibbs1878]. Chúng lấp đầy bản chuyên luận của ông về các chất không đồng nhất, in từ 1875 tới 1878. Lúc đầu, bản chuyên luận gần như không có hình vẽ và có ít người đọc. Nó được biết đến ở châu Âu sau khi Wilhelm Ostwald dịch nó sang tiếng Đức năm 1892.
 :::
 
 ::: note {for=history}
@@ -26,8 +26,8 @@ Vào thập niên 1860, Thomas Andrews tìm ra điểm tới hạn của cacbon 
 
 ## Đi tiếp về đâu
 
-Các mục sau của chương này chuyển sang đường giữa nước đá và nước. Tiếp theo là một bài thực hành, trong đó nước sôi ở nhiệt độ phòng trong một ống tiêm. Chương 13 dựng một mô hình khí thực, khí van der Waals. Các đường đẳng nhiệt của nó có một điểm tới hạn, và điều kiện các thế hoá học bằng nhau cắt vòng của chúng. Chương 14 bắt đầu việc đếm trạng thái, và cuốn T2, Cơ học thống kê, dùng cách đếm ấy để tìm thế hoá học của khí lí tưởng.
+Các mục sau của chương này chuyển sang đường giữa nước đá và nước. Tiếp theo là một bài thực hành, trong đó nước sôi ở nhiệt độ phòng trong một ống tiêm. Chương 13 dựng một mô hình khí thực, khí van der Waals. Các đường đẳng nhiệt của nó có một điểm tới hạn, và điều kiện các thế hóa học bằng nhau cắt vòng của chúng. Chương 14 bắt đầu việc đếm trạng thái, và cuốn T2, Cơ học thống kê, dùng cách đếm ấy để tìm thế hóa học của khí lí tưởng.
 
 ## Các sách khác
 
-Schroeder [@schroeder2000] suy ra phương trình Clausius-Clapeyron từ năng lượng Gibbs và trình bày giản đồ pha của nước, cacbon điôxit và heli. Blundell và Blundell [@blundell2010] đưa ra cùng phương trình từ thế hoá học và từ đó tìm ẩn nhiệt của nước. Cả hai sách đều đi tiếp tới khí van der Waals.
+Schroeder [@schroeder2000] suy ra phương trình Clausius-Clapeyron từ năng lượng Gibbs và trình bày giản đồ pha của nước, cacbon điôxit và heli. Blundell và Blundell [@blundell2010] đưa ra cùng phương trình từ thế hóa học và từ đó tìm ẩn nhiệt của nước. Cả hai sách đều đi tiếp tới khí van der Waals.

@@ -76,7 +76,7 @@ Bình trong @fig:phs-predict chứa cacbon điôxit ở \qty{20}{°C}, dưới n
 Một bình \qty{0.60}{L} chứa \qty{0.425}{kg} cacbon điôxit ở \qty{293}{K}. Ở đó số liệu NIST cho áp suất trên đường là \qty{5.709}{MPa}, chất lỏng có \qty{774.98}{kg/m^3} và hơi có \qty{193.03}{kg/m^3} [@lemmon2026]. Bao nhiêu là chất lỏng? Có thể lấy ra bao nhiêu khí trước khi kim đồng hồ dịch chuyển?
 
 *Giải.* Gọi $V$ là thể tích chất lỏng. Khối lượng của hai pha cộng lại bằng lượng đã nạp:
-$$ 774{,}98\,V + 193{,}03\,(\qty{6.0e-4}{m^3} - V) = \qty{0.425}{kg} . $$
+$$ 774.98\,V + 193.03\,(\qty{6.0e-4}{m^3} - V) = \qty{0.425}{kg} . $$
 Do đó $V = (0{,}425 - 0{,}1158)/581{,}95 = \qty{5.313e-4}{m^3}$, tức \qty{0.531}{L} chất lỏng. Lượng lỏng ấy nặng $774{,}98 \times 5{,}313 \times 10^{-4} = \qty{0.412}{kg}$, còn hơi phía trên nặng \qty{0.013}{kg}. Khi khí đi ra, chất lỏng sôi để bù vào, và áp suất giữ ở \qty{5.709}{MPa}. Giọt lỏng cuối cùng biến mất khi cả bình chứa hơi \qty{193.03}{kg/m^3}, tức $193{,}03 \times 6{,}0 \times 10^{-4} = \qty{0.116}{kg}$. Lượng ấy là 27 % lượng đã nạp, nên 73 % được dùng ở áp suất không đổi.
 
 *Kiểm tra.* Lời đáp cho phần dự đoán là một đường nằm ngang ở khoảng \qty{5.7}{MPa} cho gần ba phần tư số chai. Sau đó kim đồng hồ tụt xuống theo lượng hơi còn lại, đại để như với một chất khí, và vài chai cuối có ga yếu. Khi còn chất lỏng, đồng hồ là một nhiệt kế, và chỉ khối lượng của bình cho biết bình còn đầy tới đâu.
