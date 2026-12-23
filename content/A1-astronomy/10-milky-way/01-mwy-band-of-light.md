@@ -25,9 +25,9 @@ The distance to the edge grows only as the cube root of the count. A field with 
 ::: example ex:mwy-gauge (From counts to depths)
 In Gaia, a cell in the plane of the Milky Way holds about 400 times as many stars as a cell near the pole of the galaxy (@fig:dst-opening). If Herschel's two assumptions held, how many times farther would the layer reach in the plane?
 
-By @eq:mwy-star-count, with the same $n$ and $\Omega$ for both cells, $r$ goes as $N^{1/3}$:
-$$ \frac{r_\mathrm{plane}}{r_\mathrm{pole}} = 400^{1/3} = 7.4 . $$
-The layer would be about 7 times longer than it is thick. Herschel's own gauges gave a ratio of more than 3, as the next paragraph shows.
+By @eq:mwy-star-count, with the same $n$ and $\Omega$ for both cells, $r$ goes as $N^{1/3}$. So the depth in the plane is
+$$ 400^{1/3} = 7.4 $$
+times the depth toward the pole. The layer would be about 7 times longer than it is thick. Herschel's own gauges gave a ratio of more than 3, as the next paragraph shows.
 :::
 
 @fig:mwy-herschel shows the cross-section that Herschel drew from his gauges. The layer is long and ragged. Along the plane his deepest gauge reached 497 times the distance of Sirius. Toward the poles the layer ends before 160 times that distance [@herschel1785]. The Sun sits near the middle. The split on one side is the dark rift that runs through the band from Cygnus to Sagittarius.

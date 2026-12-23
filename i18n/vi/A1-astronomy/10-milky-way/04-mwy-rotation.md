@@ -1,7 +1,7 @@
 ---
 title: Thiên hà quay
 source: content/A1-astronomy/10-milky-way/04-mwy-rotation.md
-source_hash: 867d046c
+source_hash: 0e9899e8
 translator: agent:m1ch08
 reviewed_by: ""
 ---

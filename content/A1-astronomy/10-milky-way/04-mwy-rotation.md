@@ -59,7 +59,7 @@ Let the line of sight at longitude $l$ meet the circle of radius $R$ at the poin
 $$ v_\mathrm{r} = v_\mathrm{c}(R)\,\frac{R_0 \sin l}{R} - v_0 \sin l = R_0 \sin l \left( \frac{v_\mathrm{c}(R)}{R} - \frac{v_0}{R_0} \right) . $$ {#eq:mwy-radial-velocity}
 :::
 
-For $l$ between $0°$ and $90°$, the line of sight passes inside the orbit of the Sun. The inner gas goes around in less time, so $v_\mathrm{c}/R$ grows inward and $v_\mathrm{r}$ is largest where $R$ is smallest. That is the tangent point, where the line of sight just touches a circle, at $R = R_0 \sin l$. There the gas moves straight along the line of sight, and @eq:mwy-radial-velocity gives
+For $l$ between $0°$ and $90°$, the line of sight passes inside the orbit of the Sun. The inner gas goes around in less time, so $v_\mathrm{c}/R$ grows inward and $v_\mathrm{r}$ is largest where $R$ is smallest. That is the tangent point, where the line of sight touches a circle, at $R = R_0 \sin l$. There the gas moves straight along the line of sight, and @eq:mwy-radial-velocity gives
 $$ v_\mathrm{c}(R_0 \sin l) = v_\mathrm{t} + v_0 \sin l , $$ {#eq:mwy-tangent}
 where $v_\mathrm{t}$ is the largest radial velocity in the spectrum, at the high edge of the line. Each longitude gives one point of the curve. The same holds between $270°$ and $360°$, with the signs turned over.
 

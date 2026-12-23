@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/10-milky-way/solutions.md
-source_hash: bfb26890
+source_hash: 255cc7dd
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -62,11 +62,11 @@ reviewed_by: ""
 :::
 
 ::: answer exr:mwy-b68
-(a) Rộng 200 giây cung, tức 3,3 phút cung. (b) Khoảng $\qty{1.5e-16}{kg/m^3}$. (c) Khoảng $\qty{4.3e10}{m^{-3}}$, ít hơn trong không khí $6 \times 10^{14}$ lần. (d) Các hạt bụi che các ngôi sao, và ánh sáng phải đi qua một quãng đường $\qty{3.7e15}{m}$ đầy bụi.
+(a) Rộng 200 giây cung, tức 3,3 phút cung. (b) Khoảng $\qty{1.5e-16}{kg/m^3}$. (c) Khoảng $\qty{4.5e10}{m^{-3}}$, ít hơn trong không khí $6 \times 10^{14}$ lần. (d) Các hạt bụi che các ngôi sao, và ánh sáng phải đi qua một quãng đường $\qty{3.7e15}{m}$ đầy bụi.
 :::
 
 ::: solution exr:mwy-b68
-(a) Ở 125 pc, 1 giây cung trải ra 125 au, nên bán kính là $12500/125 = 100$ giây cung. Đám mây rộng 200 giây cung, tức 3,3 phút cung, cỡ mảng trống ở @fig:mwy-barnard68(a). (b) Bán kính là $\qty{12500}{au} = \qty{1.87e15}{m}$. Thể tích là $\frac{4}{3}\pi (\qty{1.87e15}{m})^3 = \qty{2.7e46}{m^3}$, và khối lượng là $2 \times \qty{1.988e30}{kg} = \qty{4.0e30}{kg}$. Vậy $\rho = \qty{1.5e-16}{kg/m^3}$. (c) $n = \qty{1.5e-16}{kg/m^3} / \qty{3.35e-27}{kg} = \qty{4.3e10}{m^{-3}}$. Không khí chứa nhiều hơn $\qty{2.5e25}{m^{-3}}/\qty{4.3e10}{m^{-3}} = 6 \times 10^{14}$ lần. (d) Các phân tử hầu như không làm mờ ánh sáng nhìn thấy, nhưng các hạt bụi cỡ bước sóng của nó thì có. Một quãng đường $\qty{25000}{au} = \qty{3.7e15}{m}$ qua giữa đám mây chứa đủ hạt bụi để che các ngôi sao, dù đám mây loãng hơn không khí rất nhiều.
+(a) Ở 125 pc, 1 giây cung trải ra 125 au, nên bán kính là $12500/125 = 100$ giây cung. Đám mây rộng 200 giây cung, tức 3,3 phút cung, cỡ mảng trống ở @fig:mwy-barnard68(a). (b) Bán kính là $\qty{12500}{au} = \qty{1.87e15}{m}$. Thể tích là $\frac{4}{3}\pi (\qty{1.87e15}{m})^3 = \qty{2.7e46}{m^3}$, và khối lượng là $2 \times \qty{1.988e30}{kg} = \qty{4.0e30}{kg}$. Vậy $\rho = \qty{1.5e-16}{kg/m^3}$. (c) $n = \qty{1.5e-16}{kg/m^3} / \qty{3.35e-27}{kg} = \qty{4.5e10}{m^{-3}}$. Không khí chứa nhiều hơn $\qty{2.5e25}{m^{-3}}/\qty{4.5e10}{m^{-3}} = 6 \times 10^{14}$ lần. (d) Các phân tử hầu như không làm mờ ánh sáng nhìn thấy, nhưng các hạt bụi cỡ bước sóng của nó thì có. Một quãng đường $\qty{25000}{au} = \qty{3.7e15}{m}$ qua giữa đám mây chứa đủ hạt bụi để che các ngôi sao, dù đám mây loãng hơn không khí rất nhiều.
 :::
 
 ::: answer exr:mwy-extinction-inverse
@@ -114,7 +114,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:mwy-sgr-motion
-(a) Dọc theo mặt phẳng, các điểm giảm khoảng $115\ \mathrm{mas}$ trong 18 năm, tức $-6.4\ \mathrm{mas/yr}$. Cắt ngang mặt phẳng, chúng giảm khoảng $4\ \mathrm{mas}$, tức $-0.22\ \mathrm{mas/yr}$. (b) $v = 4.74 \times 0.0064 \times 8150 = \qty{248}{km/s}$, và $4.74 \times 0.00022 \times 8150 = \qty{8.5}{km/s}$. (c) Sự trôi là chuyển động của Mặt Trời, nhìn theo chiều ngược lại. Trừ đi $\qty{7.3}{km/s}$ của Mặt Trời thì còn lại khoảng $\qty{1}{km/s}$, gần bằng sai số của độ dốc. Vậy theo hướng cắt ngang mặt phẳng, chính Sgr A* gần như đứng yên. Một lỗ đen hàng triệu khối lượng Mặt Trời, bị các ngôi sao quanh nó kéo về mọi phía, hẳn là hầu như không chuyển động.
+(a) Dọc theo mặt phẳng, các điểm giảm khoảng $115\ \mathrm{mas}$ trong 18 năm, tức $-6.4\ \mathrm{mas/yr}$. Cắt ngang mặt phẳng, chúng giảm khoảng $4\ \mathrm{mas}$, tức $-0.22\ \mathrm{mas/yr}$. (b) $v = 4.74 \times 0.00641 \times 8150 = \qty{248}{km/s}$, và $4.74 \times 0.00022 \times 8150 = \qty{8.5}{km/s}$. (c) Sự trôi là chuyển động của Mặt Trời, nhìn theo chiều ngược lại. Trừ đi $\qty{7.3}{km/s}$ của Mặt Trời thì còn lại khoảng $\qty{1}{km/s}$, gần bằng sai số của độ dốc. Vậy theo hướng cắt ngang mặt phẳng, chính Sgr A* gần như đứng yên. Một lỗ đen hàng triệu khối lượng Mặt Trời, bị các ngôi sao quanh nó kéo về mọi phía, hẳn là hầu như không chuyển động.
 :::
 
 ::: answer exr:mwy-solid-wheel

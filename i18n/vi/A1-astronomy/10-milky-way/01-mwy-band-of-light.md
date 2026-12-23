@@ -1,7 +1,7 @@
 ---
 title: Dải sáng
 source: content/A1-astronomy/10-milky-way/01-mwy-band-of-light.md
-source_hash: 74c7f734
+source_hash: f03bb5fe
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -29,9 +29,9 @@ Khoảng cách tới mép chỉ tăng theo căn bậc ba của số đếm. Mộ
 ::: example ex:mwy-gauge (Từ số đếm đến độ sâu)
 Trong Gaia, một ô trong mặt phẳng Ngân Hà chứa số sao gấp khoảng 400 lần một ô gần cực thiên hà (@fig:dst-opening). Nếu hai giả thiết của Herschel đúng, lớp sao sẽ vươn xa hơn bao nhiêu lần trong mặt phẳng?
 
-Theo @eq:mwy-star-count, với cùng $n$ và $\Omega$ cho cả hai ô, $r$ tỉ lệ với $N^{1/3}$:
-$$ \frac{r_\text{mặt phẳng}}{r_\text{cực}} = 400^{1/3} = 7.4 . $$
-Lớp sao sẽ dài hơn bề dày của nó khoảng 7 lần. Các phép dò của chính Herschel cho tỉ số hơn 3, như đoạn sau cho thấy.
+Theo @eq:mwy-star-count, với cùng $n$ và $\Omega$ cho cả hai ô, $r$ tỉ lệ với $N^{1/3}$. Vậy độ sâu trong mặt phẳng bằng
+$$ 400^{1/3} = 7.4 $$
+lần độ sâu về phía cực. Lớp sao sẽ dài hơn bề dày của nó khoảng 7 lần. Các phép dò của chính Herschel cho tỉ số hơn 3, như đoạn sau cho thấy.
 :::
 
 @fig:mwy-herschel cho thấy mặt cắt mà Herschel vẽ từ các phép dò của ông. Lớp sao dài và lởm chởm. Dọc theo mặt phẳng, phép dò sâu nhất của ông với tới 497 lần khoảng cách đến Sirius. Về phía các cực, lớp sao kết thúc trước 160 lần khoảng cách đó [@herschel1785]. Mặt Trời nằm gần giữa. Chỗ tách đôi ở một bên là khe tối chạy dọc dải sáng từ Thiên Nga đến Nhân Mã.

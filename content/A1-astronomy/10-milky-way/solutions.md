@@ -58,11 +58,11 @@ title: Solutions
 :::
 
 ::: answer exr:mwy-b68
-(a) 200 arcseconds across, or 3.3 arcminutes. (b) About $\qty{1.5e-16}{kg/m^3}$. (c) About $\qty{4.3e10}{m^{-3}}$, $6 \times 10^{14}$ times fewer than in the air. (d) The grains of dust hide the stars, and the light has to cross a path of $\qty{3.7e15}{m}$ of them.
+(a) 200 arcseconds across, or 3.3 arcminutes. (b) About $\qty{1.5e-16}{kg/m^3}$. (c) About $\qty{4.5e10}{m^{-3}}$, $6 \times 10^{14}$ times fewer than in the air. (d) The grains of dust hide the stars, and the light has to cross a path of $\qty{3.7e15}{m}$ of them.
 :::
 
 ::: solution exr:mwy-b68
-(a) At 125 pc, 1 arcsecond spans 125 au, so the radius is $12500/125 = 100$ arcseconds. The cloud is 200 arcseconds, or 3.3 arcminutes, across, about the size of the empty patch in @fig:mwy-barnard68(a). (b) The radius is $\qty{12500}{au} = \qty{1.87e15}{m}$. The volume is $\frac{4}{3}\pi (\qty{1.87e15}{m})^3 = \qty{2.7e46}{m^3}$, and the mass is $2 \times \qty{1.988e30}{kg} = \qty{4.0e30}{kg}$. So $\rho = \qty{1.5e-16}{kg/m^3}$. (c) $n = \qty{1.5e-16}{kg/m^3} / \qty{3.35e-27}{kg} = \qty{4.3e10}{m^{-3}}$. The air holds $\qty{2.5e25}{m^{-3}}/\qty{4.3e10}{m^{-3}} = 6 \times 10^{14}$ times more. (d) Molecules hardly dim visible light, but grains of dust about the size of its wavelength do. A path of $\qty{25000}{au} = \qty{3.7e15}{m}$ through the middle holds enough of them to hide the stars, although the cloud is far thinner than the air.
+(a) At 125 pc, 1 arcsecond spans 125 au, so the radius is $12500/125 = 100$ arcseconds. The cloud is 200 arcseconds, or 3.3 arcminutes, across, about the size of the empty patch in @fig:mwy-barnard68(a). (b) The radius is $\qty{12500}{au} = \qty{1.87e15}{m}$. The volume is $\frac{4}{3}\pi (\qty{1.87e15}{m})^3 = \qty{2.7e46}{m^3}$, and the mass is $2 \times \qty{1.988e30}{kg} = \qty{4.0e30}{kg}$. So $\rho = \qty{1.5e-16}{kg/m^3}$. (c) $n = \qty{1.5e-16}{kg/m^3} / \qty{3.35e-27}{kg} = \qty{4.5e10}{m^{-3}}$. The air holds $\qty{2.5e25}{m^{-3}}/\qty{4.5e10}{m^{-3}} = 6 \times 10^{14}$ times more. (d) Molecules hardly dim visible light, but grains of dust about the size of its wavelength do. A path of $\qty{25000}{au} = \qty{3.7e15}{m}$ through the middle holds enough of them to hide the stars, although the cloud is far thinner than the air.
 :::
 
 ::: answer exr:mwy-extinction-inverse
@@ -110,7 +110,7 @@ title: Solutions
 :::
 
 ::: solution exr:mwy-sgr-motion
-(a) Along the plane the points fall by about $115\ \mathrm{mas}$ in 18 years, or $-6.4\ \mathrm{mas/yr}$. Across it they fall by about $4\ \mathrm{mas}$, or $-0.22\ \mathrm{mas/yr}$. (b) $v = 4.74 \times 0.0064 \times 8150 = \qty{248}{km/s}$, and $4.74 \times 0.00022 \times 8150 = \qty{8.5}{km/s}$. (c) The drift is the motion of the Sun seen in reverse. Take away the $\qty{7.3}{km/s}$ of the Sun, and about $\qty{1}{km/s}$ is left, close to the error of the slope. So Sgr A* itself sits nearly still across the plane. A black hole of millions of solar masses, pulled by the stars around it from all sides, should hardly move.
+(a) Along the plane the points fall by about $115\ \mathrm{mas}$ in 18 years, or $-6.4\ \mathrm{mas/yr}$. Across it they fall by about $4\ \mathrm{mas}$, or $-0.22\ \mathrm{mas/yr}$. (b) $v = 4.74 \times 0.00641 \times 8150 = \qty{248}{km/s}$, and $4.74 \times 0.00022 \times 8150 = \qty{8.5}{km/s}$. (c) The drift is the motion of the Sun seen in reverse. Take away the $\qty{7.3}{km/s}$ of the Sun, and about $\qty{1}{km/s}$ is left, close to the error of the slope. So Sgr A* itself sits nearly still across the plane. A black hole of millions of solar masses, pulled by the stars around it from all sides, should hardly move.
 :::
 
 ::: answer exr:mwy-solid-wheel
