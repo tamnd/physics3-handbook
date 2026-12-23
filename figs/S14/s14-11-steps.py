@@ -2,7 +2,7 @@
 of the shuttlecock (step_rows of _s14_11a.py: m = 5.0 g, b = 1.0e-3 kg/m, steps of 0.1 s; the six rows of the text
 and fourteen more, to 2.0 s) as bars. Each bar
 stands over its step, has the height of the weight (49.05 mN), and is split into the net force (grey, below) and the
-drag of the air at the start of the step (red tint, on top). A dashed line marks the weight. A key above
+drag of the air at the start of the step (red tint, on top). A dashed line marks the weight. A legend above
 the bars names the two parts.
 """
 
@@ -17,7 +17,7 @@ ROWS = step_rows(n=20)   # the first two seconds
 ALT = ("A bar chart of force in millinewtons, from 0 to 50, against time in seconds, from 0 to 2. Twenty bars stand "
        "side by side, one over each step of 0.1 seconds, and all reach a dashed line marked weight. Each bar is grey "
        "below, for the net force, and red above, for the drag of the air. From the first bar to the last the red part "
-       "grows from nothing to nearly the full height and the grey part shrinks to a sliver. A key above the bars names the two parts.")
+       "grows from nothing to nearly the full height and the grey part shrinks to a sliver. A legend above the bars names the two parts.")
 
 
 @figure("s14-11-steps", size=(5.1, 2.5), aspect="auto", alt=ALT)

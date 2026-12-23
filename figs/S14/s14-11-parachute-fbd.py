@@ -43,7 +43,8 @@ def parachute_fbd(a, b, c):
             p.text((0.0, -KW), "weight", pos="below", gap=3, color=ph.FORCES["weight"])
         else:
             p.text((-0.12, -0.15), "weight", pos="left", gap=3, color=ph.FORCES["weight"])
-        p.text((top[0], top[1] + KW * k), "drag of the air", pos="above", gap=3, color=ph.FORCES["drag"])
-        open_arrow(p, (0.75, 0.3), (0.75, 0.3 - vlen), color="ink", w=0.03, head=0.12)
-        p.text((0.75, 0.3 - vlen), "velocity", pos="below", gap=3)
-        p.view(-1.1, 1.2, -0.75, 3.6)
+        p.text((top[0], top[1] + KW * k), "drag of the air", pos="above", gap=8 if p is a else 3,
+               color=ph.FORCES["drag"])
+        open_arrow(p, (0.95, 0.3), (0.95, 0.3 - vlen), color="ink", w=0.03, head=0.12)
+        p.text((0.95, 0.3 - vlen), "velocity", pos="below", gap=3)
+        p.view(-1.1, 1.35, -0.75, 3.6)
