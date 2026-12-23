@@ -34,11 +34,12 @@ def profiles(c):
     g = Frame(c, (0, 5), (0, 1.0), (2.95, 0, 5.15, 1.9))
     g.axes(xlabel=r"$\eta$", ylabel=r"$c/c_\mathrm{s}$", xticks=[0, 1, 2, 3, 4, 5], yticks=[0, 0.5, 1.0],
            xticklabels=["0", "1", "2", "3", "4", "5"], yticklabels=["0", "0.5", "1"])
-    for t, col, dash, e_lab in zip(SUGAR_T, COLS, DASH, (0.6, 0.9, 1.2, 1.5)):
+    for t, col, dash, e_lab, pos in zip(SUGAR_T, COLS, DASH, (1.2, 0.9, 1.2, 1.5),
+                                        ("below left", "above right", "above right", "above right")):
         s = scale(t)
         xs = [30 * i / 300 for i in range(301)]
         c.path(f.pts(xs, [step_profile(x / s) for x in xs]), color=col, width=1.0, dash=dash)
         es = [5 * i / 200 for i in range(201)]
         c.path(g.pts(es, [step_profile(e) for e in es]), color=col, width=1.0, dash=dash)
-        c.text(f(e_lab * s, step_profile(e_lab)), f"{t} h", pos="above right", gap=2, color=col)
+        c.text(f(e_lab * s, step_profile(e_lab)), f"{t} h", pos=pos, gap=2, color=col)
     c.text(g(1.6, step_profile(1.6)), "1, 4, 16 and 64 h", pos="above right", gap=4)
