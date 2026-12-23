@@ -63,7 +63,7 @@ Light from a helium-neon laser, $\lambda_0 = \qty{632.8}{nm}$, meets the surface
 
 *Estimate.* The light needs room to turn around, and the only length in the problem is the wavelength. Expect a decay length of some fraction of $\lambda_0$, a few hundred nanometres.
 
-*Solution.* $n_1\sin\theta_1 = 1.51509 \times 0.76604 = 1.16063$, so the square root of @eq:frs-evanescent is $\sqrt{1.16063^2 - 1} = 0.58911$. Then $\kappa = (2\pi/\qty{632.8}{nm}) \times 0.58911 = \qty{5.849e-3}{nm^{-1}}$. The field falls by $e$ in $1/\kappa = \qty{171.0}{nm}$, and the irradiance in \qty{85.5}{nm}. At \qty{1000}{nm} the irradiance has fallen by $e^{-2\kappa z} = e^{-11.70} = \num{8.3e-6}$.
+*Solution.* $n_1\sin\theta_1 = 1.51509 \times 0.76604 = 1.16063$, so the square root of @eq:frs-evanescent is $\sqrt{1.16063^2 - 1} = 0.58911$. Then $\kappa = (2\pi/\qty{632.8}{nm}) \times 0.58911 = \qty{5.849e-3}{nm^{-1}}$. The field falls by $e$ in $1/\kappa = \qty{171.0}{nm}$, and the irradiance in \qty{85.5}{nm}. At \qty{1000}{nm} the irradiance has fallen by $e^{-2\kappa z} = e^{-11.70} = 8.3 \times 10^{-6}$.
 
 *Check.* The units: a number over a length gives $\kappa$ in inverse nanometres. The decay length is $0.27\lambda_0$, a fraction of the wavelength as expected. At grazing incidence it shrinks to \qty{88.5}{nm}, and near the critical angle it grows without limit.
 :::
