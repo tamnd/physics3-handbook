@@ -75,3 +75,49 @@ A plate of quartz has its optic axis in its faces. Use @tbl:pol-indices. (a) Fin
 ::: exercise exr:pol-split-angle {level=1 kind=computation}
 A plate of quartz \qty{10}{mm} thick has its optic axis at $45^\circ$ to the normal of its faces. Yellow light falls at normal incidence. (a) Find the walk-off angle $\rho$ and the split of the two images. (b) Explain why the e ray moves toward the optic axis in quartz and away from it in calcite. (c) Explain why a crystal of quartz does not show two images to the eye.
 :::
+
+## Wave plates
+
+::: exercise exr:pol-qwp-states {level=1 kind=computation}
+A quarter-wave plate has its fast axis along $x$. Find the state behind it, with its handedness where it has one, for each light in front of it. (a) Linear light at $30^\circ$. (b) Right circular light. (c) Linear light along $y$. (d) Left circular light.
+:::
+
+::: exercise exr:pol-half-wave-turn {level=2 kind=derivation}
+(a) Derive @eq:pol-half-wave from @eq:pol-qwp-hwp and the rotation matrices. (b) Show that a half-wave plate with its fast axis at $\theta$ sends linear light at $\alpha$ to linear light at $2\theta - \alpha$. (c) The plate turns at a steady rate in front of a fixed linear beam. At what rate does the direction of the light behind it turn, and in which sense? (d) Show that the plate sends right circular light to left circular light at every $\theta$.
+:::
+
+::: exercise exr:pol-oled {level=2 kind=context}
+The screen of a phone with light-emitting diodes of organic material has metal electrodes that reflect like a mirror. To hide their reflection, the screen carries a polarizer along $x$ with a quarter-wave plate under it, its fast axis at $45^\circ$ (@fig:pol-exr-oled). (a) Room light passes the polarizer and then the plate. Find its state. (b) On the way back, the light crosses the same plate again, so the two passes act as one half-wave plate with its fast axis at $45^\circ$. Find the state that meets the polarizer, and the fraction of the room light that leaves the screen. (c) The diodes give unpolarized light. What fraction of it leaves the screen? (d) Explain why such a screen can look dark through polarizing sunglasses.
+
+::: figure fig:pol-exr-oled {fig=e3-05-exr-oled width=0.9}
+The layers of a phone screen with organic light-emitting diodes, seen from the side and not to scale. From the top: a polarizer with its axis along $x$, a quarter-wave plate with its fast axis at $45^\circ$, the diodes, and a metal electrode that reflects like a mirror. Room light comes in from above and is reflected by the electrode. The diodes send their own light up.
+:::
+:::
+
+::: exercise exr:pol-tape-stair {level=2 kind=computation}
+A stair of 1, 2, 3 and 4 layers of clear tape, all along the same direction, lies at $45^\circ$ between crossed polarizers in white light (@fig:pol-exr-tape). Take $\lvert\Delta n\rvert d = \qty{140}{nm}$ for one layer, an assumed value. (a) Find the fraction that each step passes at \qty{450}{nm}, \qty{550}{nm} and \qty{650}{nm}. (b) Which step stops the green almost completely, and what colour does it show? (c) Which step looks brightest, and why? (d) Find the fractions of the step of two layers between parallel polarizers.
+
+::: figure fig:pol-exr-tape {fig=e3-05-exr-tape width=0.9}
+A glass slide with a stair of clear tape between crossed polarizers, seen from the side and not to scale. The steps have 1, 2, 3 and 4 layers, all with the tape along the same direction, at $45^\circ$ to the axes of the polarizers. White light comes from below.
+:::
+:::
+
+## Polarization in nature
+
+::: exercise exr:pol-sky-sheet {level=1 kind=computation}
+(a) Use @eq:pol-sky to find $P$ for light scattered once at $30^\circ$, $60^\circ$ and $90^\circ$ from the Sun. (b) At $90^\circ$ from the Sun the real sky has $P = 0.66$. Find $I_\mathrm{max}/I_\mathrm{min}$ behind a polarizer that turns in front of that part of the sky. (c) Explain why the sky close to the Sun shows hardly any polarization.
+:::
+
+::: exercise exr:pol-sunstone {level=3 kind=context}
+A patch of sky gives partly polarized light with the irradiance $I$ and the degree of polarization $P$. You look at it through a crystal of calcite, which makes an o image and an e image (@fig:pol-exr-sunstone). The field of the polarized part makes the angle $\alpha$ with the direction of the field of the o image. (a) Find the irradiance of each image. (b) Show that the two images have the same brightness at $\alpha = 45^\circ$. (c) The eye notices a difference of \qty{5}{\%} between two patches side by side, $(I_\mathrm{o} - I_\mathrm{e})/(I_\mathrm{o} + I_\mathrm{e}) = 0.05$. How far from $45^\circ$ can the setting be for $P = 0.3$ and for $P = 0.6$? (d) Why is it better to set the two images equal than to look for the angle at which one image is darkest?
+
+::: figure fig:pol-exr-sunstone {fig=e3-05-exr-sunstone width=0.7}
+A crystal of calcite held against a patch of sky shows two images of a round hole, an o image and an e image. The double arrow on each image shows the direction of its field. The dashed double arrow shows the field of the polarized part of the sky, at the angle $\alpha$ to the field of the o image.
+:::
+:::
+
+## The lab
+
+::: exercise exr:pol-lab-fit {level=2 kind=computation}
+Use the simulated readings of @tbl:pol-lab-readings and the fit $E_\mathrm{s} = \qty{385}{lx}$, $\theta_0 = 4.0^\circ$ and $E_\mathrm{d} = \qty{3.20}{lx}$. (a) Show that @eq:pol-lab-model predicts \qty{5.1}{lx} at $90^\circ$, and explain why the reading there lies above $E_\mathrm{d}$. (b) Find the extinction ratio that you would get from the smallest reading in place of $E_\mathrm{d}$, with the room light \qty{2.63}{lx} taken off. (c) In another run the room is not dark, and \qty{3.0}{lx} of room light adds to every reading. The sheet passes \qty{900}{lx} along its axis and has $T_1/T_2 = 760$. What ratio of the largest to the smallest reading would you find if you forgot the room light?
+:::
