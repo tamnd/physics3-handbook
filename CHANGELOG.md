@@ -19,6 +19,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 - E3 chapter 4, "Optical instruments", part 1 (en, vi): the opening with Galileo and the moons of Jupiter on 7 January 1610 and the Predict box of the reversed telescope, the eye (the cornea and the lens, the reduced eye of $+60\ \mathrm{D}$ and the size of the image on the retina, accommodation, the near point and presbyopia, myopia, hyperopia and astigmatism with glasses and contact lenses), the magnifier (the angle at the eye, the angular magnification $d_\mathrm{np}/f$ and $1 + d_\mathrm{np}/f$), the microscope (objective, eyepiece and the tube length, $M_\mathrm{A} = -(L/f_\mathrm{o})(d_\mathrm{np}/f_\mathrm{e})$, the numerical aperture and oil immersion) and the telescope (the refractor and its ray matrix, the aperture stop and the exit pupil with binoculars $7 \times 50$, the field of view, Galileo's telescope and Newton's reflector), 15 exercises with their solutions, the answers to the checks, the summary and its symbols, and notes; 13 figures with Vietnamese labels, the homes of six concepts at their sections and the Vietnamese term of the aperture stop, 24 glossary terms, the symbols of the chapter in the registry and the reference atchison2000. Part of #89.
 - A1 chapter 7, "The Sun as a star", is read again for its prose by docs/writing.md, section 1.1 (en, vi): each section opens with a reason or with something the reader can see, and only sections 4 and 7 open with a question. The sentences are joined, repeats are cut, and the Vietnamese is written from the meaning of each paragraph. The chapter keeps 12 questions, at 16.2 words a sentence. No number, equation, label or source changed.
 
+### Fixed
+
+- B1 chapter 6 (en, vi) (#790): the text of section 4 now names fig:cok-tea before the figure, and the Vietnamese labels of fig:cok-biot now list the label "Newton" of the dotted curve, which stays the same in Vietnamese. Part of #191.
+
 ## [0.1.17] - 2026-12-23
 
 ### Added
