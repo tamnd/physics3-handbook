@@ -21,7 +21,7 @@ readout:
   - key: peak
     label:
       en: "peak temperature above the rod"
-      vi: "nhiệt độ đỉnh trên mức của thanh"
+      vi: "nhiệt độ đỉnh so với phần còn lại của thanh"
     unit: "K"
     digits: 3
   - key: area
@@ -36,7 +36,7 @@ say:
     vi: "Tính từ công thức. Tại t = 0 chỗ lồi cao 40 K và rộng 2,0 mm. Kéo thanh trượt để nhiệt lan ra."
   spread:
     en: "Computed from a formula. The bump is now {sigma} mm wide and {peak} K high. Its area stays {area} K mm, because no heat leaves the rod; four times the time gives twice the spread."
-    vi: "Tính từ công thức. Chỗ lồi giờ rộng {sigma} mm và cao {peak} K. Diện tích của nó vẫn là {area} K mm, vì nhiệt không rời khỏi thanh; thời gian gấp bốn thì độ lan rộng gấp đôi."
+    vi: "Tính từ công thức. Chỗ lồi giờ rộng {sigma} mm và cao {peak} K. Diện tích vẫn là {area} K mm, vì nhiệt không rời khỏi thanh; thời gian gấp bốn thì độ lan gấp đôi."
 # t = 0.2: sigma^2 = 50.4 mm^2, sigma = 7.0993 mm, peak 11.269 K. t = 0.05: 3.9497 mm, 20.255 K. t = 0.8: 13.770 mm,
 # 5.8099 K. t = 1: 15.362 mm, 5.2076 K. The area 40 * 2 * sqrt(2 pi) = 200.53 K mm at every t.
 checks:

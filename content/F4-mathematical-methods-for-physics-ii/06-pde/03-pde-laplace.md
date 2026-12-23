@@ -6,7 +6,7 @@ What is left of heat flow and waves once nothing changes any more? A wall betwee
 
 ## When nothing changes
 
-In space the diffusion equation reads $\partial u/\partial t = D\,\nabla^2 u$, as in @sec:pde-diffusion. In a steady state $\partial u/\partial t = 0$, and $D$ is not zero, so
+What is left of the equation once the profile stops changing? In space the diffusion equation reads $\partial u/\partial t = D\,\nabla^2 u$, as in @sec:pde-diffusion. In a steady state $\partial u/\partial t = 0$, and $D$ is not zero, so
 $$ \nabla^2 u = \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2} = 0 , $$ {#eq:pde-laplace}
 Laplace's equation. The wave equation $\partial^2 u/\partial t^2 = c^2\,\nabla^2 u$ of @sec:pde-wave gives the same equation for a membrane at rest. E1, Chapter 4 met it for the electric potential in a region with no charge. A function that obeys it is harmonic, as in Chapter 1.
 
@@ -21,7 +21,7 @@ A brick wall is \qty{0.20}{m} thick, with $k = \qty{0.72}{W/(m.K)}$. After a day
 $$ T(x) = \qty{20}{°C} - \qty{75}{K/m}\,x , \qquad 0 \le x \le \qty{0.20}{m} . $$
 At $x = \qty{0.10}{m}$ it gives \qty{12.5}{°C}. The flux is $q = -k\,\mathrm{d}T/\mathrm{d}x = \qty{0.72}{W/(m.K)} \times \qty{75}{K/m} = \qty{54}{W/m^2}$ at every depth, and \qty{10}{m^2} loses \qty{540}{W}.
 
-*Check.* The unit of $\unit{W/(m.K)} \times \unit{K/m}$ is \unit{W/m^2}. The middle value is the mean of the two faces, as a straight line requires. Brick has $\rho = \qty{1920}{kg/m^3}$ and $c_p = \qty{835}{J/(kg.K)}$, so $D = \qty{4.49e-7}{m^2/s}$. The settling time $L^2/D = \qty{8.9e4}{s}$ is about a day, which is why the problem asks for a day of steady weather.
+*Check.* The unit of $\unit{W/(m.K)} \times \unit{K/m}$ is \unit{W/m^2}. The middle value is the mean of the two faces, as a straight line requires. Brick has $\rho = \qty{1920}{kg/m^3}$ and $c_p = \qty{835}{J/(kg.K)}$, so $D = \qty{4.49e-7}{m^2/s}$. The settling time $L^2/D = (\qty{0.20}{m})^2/\qty{4.49e-7}{m^2/s} = \qty{8.9e4}{s}$ is about a day, which is why the problem asks for a day of steady weather.
 :::
 
 @fig:pde-wall draws the line and the flux. A thicker wall or a lower $k$ makes the line less steep and the loss smaller.
@@ -40,7 +40,7 @@ A source bends the profile. In one dimension $u'' = -f$, so a positive source ma
 
 ## Heat in a plate
 
-Most steady states in two dimensions need the methods of later chapters, but one can be written down at once. A large thin plate fills the half plane $y \ge 0$, and its faces are insulated, so heat flows only in the plane. Its edge $y = 0$ is held at \qty{20}{°C}, except a heater strip $|x| < a$ at \qty{60}{°C}, with $a = \qty{1}{cm}$. Seen from a point $(x, y)$ of the plate, the heater fills the angle $\varphi$ between the lines to its two ends. The steady temperature is
+Can a steady state in two dimensions be found without the methods of later chapters? Most cannot, but one can be written down at once. A large thin plate fills the half plane $y \ge 0$, and its faces are insulated, so heat flows only in the plane. Its edge $y = 0$ is held at \qty{20}{°C}, except a heater strip $|x| < a$ at \qty{60}{°C}, with $a = \qty{1}{cm}$. Seen from a point $(x, y)$ of the plate, the heater fills the angle $\varphi$ between the lines to its two ends. The steady temperature is
 $$ T = \qty{20}{°C} + \qty{40}{K}\,\frac{\varphi}{\pi} . $$ {#eq:pde-plate}
 
 Test the edge first. A point on the heater sees its two ends in opposite directions, so $\varphi = \pi$ and $T = \qty{60}{°C}$. A point on the edge outside the heater sees both ends in the same direction, so $\varphi = 0$ and $T = \qty{20}{°C}$. Now test the equation. With $z = x + iy$, the angle is $\varphi = \arg(z - a) - \arg(z + a)$, the imaginary part of $\ln\bigl((z - a)/(z + a)\bigr)$. That function is analytic in the plate, and Chapter 1 showed that its imaginary part is harmonic. So @eq:pde-plate obeys @eq:pde-laplace and meets the edge, and @sec:pde-conditions shows that no other temperature does.
@@ -53,7 +53,7 @@ The steady temperature of a plate with a heater strip of half-width $a = \qty{1}
 
 ## The mean-value rule
 
-Pick a point of the plate and draw a circle of radius $r$ round it. If $u$ is harmonic on the whole disc, its mean on the circle equals its value at the centre:
+What does a harmonic function do on average? Pick a point of the plate and draw a circle of radius $r$ round it. If $u$ is harmonic on the whole disc, its mean on the circle equals its value at the centre:
 $$ u(x_0, y_0) = \frac{1}{2\pi}\int_0^{2\pi} u(x_0 + r\cos\theta,\ y_0 + r\sin\theta)\,\mathrm{d}\theta . $$ {#eq:pde-mean-value}
 In @fig:pde-mean-value the centre is at $(\qty{1.5}{cm}, \qty{1.5}{cm})$, where $T = \qty{29.02}{°C}$. On the circle of radius \qty{1}{cm} round it, $T$ runs from \qty{24.31}{°C} to \qty{38.00}{°C}, and its mean is \qty{29.02}{°C}.
 

@@ -6,27 +6,27 @@ How much must we know to predict a temperature? The diffusion equation has endle
 
 ## What happened first
 
-The diffusion equation has one derivative in time, so it needs one initial condition, the profile $u(x, 0)$ at the start. From it the equation gives the rate $\partial u/\partial t$ at every point, and so the next profile, and the one after. The wave equation has two derivatives in time. Like a mass on a spring, which needs a position and a velocity, a string needs its shape $u(x, 0)$ and its velocity $\partial u/\partial t(x, 0)$. The solution of d'Alembert (@eq:pde-dalembert) uses both. Laplace's equation has no time in it and needs no initial condition at all. Its only data are on the edge.
+How much must we know at the start? The diffusion equation has one derivative in time, so it needs one initial condition, the profile $u(x, 0)$ at the start. From it the equation gives the rate $\partial u/\partial t$ at every point, and so the next profile, and the one after. The wave equation has two derivatives in time. Like a mass on a spring, which needs a position and a velocity, a string needs its shape $u(x, 0)$ and its velocity $\partial u/\partial t(x, 0)$. The solution of d'Alembert (@eq:pde-dalembert) uses both. Laplace's equation has no time in it and needs no initial condition at all. Its only data are on the edge.
 
 ## What happens at the edge
 
-There are three **kinds of boundary condition**, and @fig:pde-boundary-kinds draws one of each.
+What can be fixed at the edge? There are three **kinds of boundary condition**, and @fig:pde-boundary-kinds draws one of each.
 
 1. A value: $u$ is given on the edge, a Dirichlet condition. A face pressed against a large bath of ice water has $T = \qty{0}{°C}$, and a string tied at its ends has $u = 0$ there.
 2. A flux: the slope $\partial u/\partial n$ along the outward normal is given, a Neumann condition. A heater film that delivers \qty{200}{W/m^2} into a face gives $-k\,\partial T/\partial n = \qty{-200}{W/m^2}$. An insulated face gives $\partial T/\partial n = 0$, and so does the free end of a string, held by a ring that slides on a smooth rod.
 3. A mix of the two, a Robin condition. Newton's law of cooling (F3, Chapter 12) says that a face loses heat to the air in proportion to its excess temperature:
 $$ -k\,\frac{\partial T}{\partial n} = h\,\bigl(T - T_\mathrm{a}\bigr) , $$ {#eq:pde-robin}
-with the air at $T_\mathrm{a}$ and the heat transfer coefficient $h$ of T1, Chapter 5, in \unit{W/(m^2.K)}.
+with the air at $T_\mathrm{a}$ and the heat transfer coefficient $h$ of T1, Chapter 5, in \unit{W/(m^2 K)}.
 
 ::: figure fig:pde-boundary-kinds {fig=f4-06-boundary-kinds width=1}
 The three kinds of boundary condition at a face $x = 0$ (the vertical axis), with the body at $x > 0$. (a) A value: $u$ at the face is given (dot). (b) A flux: the slope at the face is given, here zero, as at an insulated face (dashed). (c) A mix: the tangent at the face (dashed) reaches the air level $u_\mathrm{a}$ at the distance $k/h$ outside the face.
 :::
 
-The mixed condition has a picture. Continue the tangent of the profile out of the face. By @eq:pde-robin its slope is $h/k$ times the excess $T - T_\mathrm{a}$, so the tangent reaches $T_\mathrm{a}$ at the distance $k/h$ beyond the face. Two limits recover the other kinds. As $h \to \infty$ the distance shrinks to zero, and the face takes the air temperature, a value condition. As $h \to 0$ the distance grows without end, and the tangent turns flat, an insulated face. Copper in still air has $k/h \approx \qty{401}{W/(m.K)}/\qty{10}{W/(m^2.K)} = \qty{40}{m}$. That is far more than the size of any copper part. So its faces act as if insulated, and the part stays nearly uniform as it cools.
+The mixed condition has a picture. Continue the tangent of the profile out of the face. By @eq:pde-robin its slope is $h/k$ times the excess $T - T_\mathrm{a}$, so the tangent reaches $T_\mathrm{a}$ at the distance $k/h$ beyond the face. Two limits recover the other kinds. As $h \to \infty$ the distance shrinks to zero, and the face takes the air temperature, a value condition. As $h \to 0$ the distance grows without end, and the tangent turns flat, an insulated face. Copper in still air has $k/h \approx \qty{401}{W/(m.K)}/\qty{10}{W/(m^2 K)} = \qty{40}{m}$. That is far more than the size of any copper part. So its faces act as if insulated, and the part stays nearly uniform as it cools.
 
 ## Only one answer
 
-Suppose $u_1$ and $u_2$ both obey the diffusion equation on $0 \le x \le L$, with the same initial profile and the same values at both ends. Their difference $w = u_1 - u_2$ obeys the same equation, because it is linear. It starts at zero and is zero at both ends. Measure its size by the energy $E(t) = \tfrac{1}{2}\int_0^L w^2\,\mathrm{d}x$. Differentiate, use the equation and integrate by parts:
+Can two different profiles obey the same equation and the same conditions? Suppose $u_1$ and $u_2$ both obey the diffusion equation on $0 \le x \le L$, with the same initial profile and the same values at both ends. Their difference $w = u_1 - u_2$ obeys the same equation, because it is linear. It starts at zero and is zero at both ends. Measure its size by the energy $E(t) = \tfrac{1}{2}\int_0^L w^2\,\mathrm{d}x$. Differentiate, use the equation and integrate by parts:
 $$ \frac{\mathrm{d}E}{\mathrm{d}t} = \int_0^L w\,\frac{\partial w}{\partial t}\,\mathrm{d}x = D\Bigl[w\,\frac{\partial w}{\partial x}\Bigr]_0^L - D\int_0^L \Bigl(\frac{\partial w}{\partial x}\Bigr)^2\,\mathrm{d}x . $$ {#eq:pde-energy}
 The end term is zero, since $w = 0$ at both ends, and the last term cannot be positive. So $E$ never grows. It starts at zero and cannot be negative, so it stays zero, and $w = 0$ everywhere: $u_1 = u_2$. The end term also vanishes for two flux conditions, where $\partial w/\partial x = 0$. A mixed condition makes it $-(Dh/k)\,w^2$ at each end, which only helps.
 
@@ -44,7 +44,7 @@ So $\nabla w = 0$, and $w$ is a constant, zero on the edge, so zero everywhere. 
 
 ## Too few conditions, or too many
 
-Give the flux on the whole edge and nothing else, a pure Neumann problem. Then the argument above ends with $\nabla w = 0$, so $w$ is a constant, which need not be zero. The answer is fixed only up to a constant: $T$ and $T + \qty{5}{K}$ have the same fluxes. A steady state also needs the fluxes to balance. Integrate @eq:pde-laplace over the region, and the divergence theorem gives $\oint \partial u/\partial n\,\mathrm{d}s = 0$. If a plate takes in \qty{3}{W} and loses \qty{2}{W}, it warms without end and never reaches a steady state, as @exr:pde-neumann computes.
+What goes wrong when a condition is missing, or one too many is given? Give the flux on the whole edge and nothing else, a pure Neumann problem. Then the argument above ends with $\nabla w = 0$, so $w$ is a constant, which need not be zero. The answer is fixed only up to a constant: $T$ and $T + \qty{5}{K}$ have the same fluxes. A steady state also needs the fluxes to balance. Integrate @eq:pde-laplace over the region, and the divergence theorem gives $\oint \partial u/\partial n\,\mathrm{d}s = 0$. If a plate takes in \qty{3}{W} and loses \qty{2}{W}, it warms without end and never reaches a steady state, as @exr:pde-neumann computes.
 
 Too many conditions harm too. Give Laplace's equation in $x > 0$ both the value and the slope on the line $x = 0$, as for a wave. Take $u(0, y) = 0$ and $\partial u/\partial x(0, y) = \sin(ny)/n$. The solution is $u = \sin(ny)\sinh(nx)/n^2$. As $n$ grows the data shrink, but the answer at $x = 1$ swells. For $n = 20$ the slope on the line is at most $0.05$, while $u$ at $x = 1$ reaches $\sinh 20/400 = 6.0646 \times 10^5$.
 
@@ -62,5 +62,5 @@ The heat equation run backwards. (a) The data now, $\sin(\pi x/L) + 10^{-4}\sin(
 1. How many initial conditions do a cooling rod, a plucked string and a steady plate need?
 2. One end of a hot rod is wrapped in thick foam. Which kind of boundary condition holds there, and what is its value?
 3. A plate takes in \qty{2}{W} on one edge and loses \qty{2}{W} on another. Its edges have no other conditions. How many steady states does it have?
-4. A brick face with $k = \qty{0.72}{W/(m.K)}$ meets still air with $h = \qty{8}{W/(m^2.K)}$. How far beyond the face does the tangent of the profile reach the air temperature?
+4. A brick face with $k = \qty{0.72}{W/(m.K)}$ meets still air with $h = \qty{8}{W/(m^2 K)}$. How far beyond the face does the tangent of the profile reach the air temperature?
 :::

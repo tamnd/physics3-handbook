@@ -24,9 +24,9 @@ ALT = ("A graph of temperature in degrees Celsius against the depth in a wall in
 
 @figure("f4-06-wall", size=(WIDE, 1.75), alt=ALT)
 def wall(c):
-    f = ph.Frame(c, (-6, 26), (0, 25), box=(0, 0, 3.4, 1.5))
+    f = ph.Frame(c, (-10, 30), (0, 25), box=(0, 0, 3.4, 1.5))
     c.region([f(0, 0), f(20, 0), f(20, 25), f(0, 25)], color="muted", k=0.85)
-    f.axes("x", "T", "cm", "°C", xticks=[0, 10, 20], yticks=[0, 5, 10, 15, 20], grid=False, yat=-6)
+    f.axes("x", "T", "cm", "°C", xticks=[0, 10, 20], yticks=[0, 5, 10, 15, 20], grid=False, yat=-10)
     for x in (0, 20):
         c.path([f(x, 0), f(x, 25)], color="ink", width=style.AXIS)
     x = np.linspace(0, 20, 201)
@@ -35,5 +35,5 @@ def wall(c):
     c.label(f(10, 12.5), "12.5\\,\\mathrm{°C}", pos="above right", size="small", gap=3)
     c.arrow(f(4, 3.0), f(16, 3.0), color="accent", width=style.VECTOR)
     c.label(f(10, 3.0), "q = 54\\,\\mathrm{W/m^2}", pos="above", size="small", gap=2)
-    c.text(f(-3, 22.5), "inside", pos="center", size="small")
-    c.text(f(23, 22.5), "outside", pos="center", size="small")
+    c.text(f(-5, 22.5), "inside", pos="center", size="small")
+    c.text(f(25, 22.5), "outside", pos="center", size="small")

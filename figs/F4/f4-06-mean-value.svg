@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="351.75pt" height="133.84pt" viewBox="0 0 351.75 133.84">
 <!-- figure f4-06-mean-value from figs/F4/f4-06-mean-value.py, function mean_value; fig:pde-mean-value -->
-<metadata id="m3-figure">{"name": "f4-06-mean-value", "source": "figs/F4/f4-06-mean-value.py", "function": "mean_value", "labels": ["fig:pde-mean-value"], "sha256": "619b447e0c53ef915e889dff74b114450bc7a8482e5257172f0a989edecbe4c2", "alt": "(a) Part of the shaded plate near the right end of the heater, with grey arcs of equal temperature. A coloured circle of radius 1 centimetre is drawn round a point inside, marked with a dot. (b) A graph of the temperature on that circle against the angle round it, from 0 to 360 degrees. It rises from about 25 degrees to a peak of 38 near 220 degrees, on the side towards the heater, and falls to a low of 24 near 320 degrees. A dashed level line at 29.02 degrees, the mean, equals the temperature at the centre."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-mean-value", "source": "figs/F4/f4-06-mean-value.py", "function": "mean_value", "labels": ["fig:pde-mean-value"], "sha256": "c09e79a466bb2382936bfb27fedb4dfee5da775305c83009bb39d8454a89015e", "alt": "(a) Part of the shaded plate near the right end of the heater, with grey arcs of equal temperature. A coloured circle of radius 1 centimetre is drawn round a point inside, marked with a dot. (b) A graph of the temperature on that circle against the angle round it, from 0 to 360 degrees. It rises from about 25 degrees to a peak of 38 near 220 degrees, on the side towards the heater, and falls to a low of 24 near 320 degrees. A dashed level line at 29.02 degrees, the mean, equals the temperature at the centre."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,20 +181,20 @@
 <use xlink:href="#glyph-1-0" x="132.839" y="107.533"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-4" x="108.388" y="44.854"/>
+<use xlink:href="#glyph-0-4" x="108.388" y="55.259"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-3" x="79.661" y="58.693"/>
-<use xlink:href="#glyph-0-5" x="83.825" y="58.693"/>
-<use xlink:href="#glyph-0-6" x="87.99" y="58.693"/>
-<use xlink:href="#glyph-0-1" x="89.96" y="58.693"/>
-<use xlink:href="#glyph-0-3" x="94.124" y="58.693"/>
+<use xlink:href="#glyph-0-3" x="89.429" y="43.335"/>
+<use xlink:href="#glyph-0-5" x="93.593" y="43.335"/>
+<use xlink:href="#glyph-0-6" x="97.758" y="43.335"/>
+<use xlink:href="#glyph-0-1" x="99.728" y="43.335"/>
+<use xlink:href="#glyph-0-3" x="103.892" y="43.335"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-2" x="99.776" y="58.693"/>
+<use xlink:href="#glyph-0-2" x="109.544" y="43.335"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-0" x="102.173" y="58.693"/>
+<use xlink:href="#glyph-1-0" x="111.941" y="43.335"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-1" x="36.929" y="126.279"/>

@@ -53,7 +53,8 @@ def energy(a, b):
     for k in range(4):
         f.curve((X, W[k]), color="ink", width=style.CURVE if k == 0 else style.VECTOR, dash=style.SERIES_DASH[k])
     for k in range(4):
-        a.label(f(*AT[k]), NAMES[k], pos="above", size="small", gap=1.5)
+        a.label(f(*AT[k]), NAMES[k], pos="above" if k == 0 else "below", size="small",
+                gap=1.5 if k == 0 else 4)
     a.caption = "the difference at four times"
 
     g = ph.Frame(b, (0, 0.1), (0, 1.1), box=(0, 0, 2.2, 1.5))

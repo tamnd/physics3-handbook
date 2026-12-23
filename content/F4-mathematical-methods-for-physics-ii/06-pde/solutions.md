@@ -15,7 +15,7 @@ title: Solutions
 ::: answer chk:pde-diffusion
 1. $J = -D\,\partial u/\partial x = -\qty{5e-10}{m^2/s}\times\qty{2}{mol/m^4} = \qty{-1.0e-9}{mol/(s.m^2)}$, towards $-x$, down the slope. The profile is straight, so as much flows in as out, and the concentration does not change.
 2. Nine times as long, since the time goes as the square of the width.
-3. $D = \qty{16}{W/(m.K)}/(\qty{8000}{kg/m^3}\times\qty{500}{J/(kg.K)}) = \qty{4.0e-6}{m^2/s}$. Copper spreads heat $1.16\times10^{-4}/4.0\times10^{-6} = 29$ times faster.
+3. $D = \qty{16}{W/(m.K)}/(\qty{8000}{kg/m^3}\times\qty{500}{J/(kg.K)}) = \qty{4.0e-6}{m^2/s}$. Copper spreads heat $1.16\times10^{-4}/(4.0\times10^{-6}) = 29$ times faster.
 :::
 
 ::: answer chk:pde-wave
@@ -35,7 +35,7 @@ title: Solutions
 1. One for the rod, two for the string (the shape and the velocity), and none for the steady plate.
 2. A flux condition: no heat crosses the foam, so $\partial T/\partial x = 0$ there.
 3. Infinitely many. The fluxes balance, so a steady state exists, but any constant can be added to it.
-4. $k/h = \qty{0.72}{W/(m.K)}/\qty{8}{W/(m^2.K)} = \qty{0.090}{m} = \qty{9.0}{cm}$.
+4. $k/h = \qty{0.72}{W/(m.K)}/\qty{8}{W/(m^2 K)} = \qty{0.090}{m} = \qty{9.0}{cm}$.
 :::
 
 ## Exercises
@@ -61,7 +61,7 @@ title: Solutions
 ::: solution exr:pde-scales
 (a) For \qty{10}{\mu m}, $t = (\qty{1e-5}{m})^2/(2\times\qty{2.1e-9}{m^2/s}) = \qty{0.0238}{s}$. For \qty{1}{cm}, the distance is $1000$ times larger, so the time is $10^6$ times longer, \qty{2.38e4}{s} or \qty{6.6}{h}. For \qty{1}{m}, it is \qty{2.38e8}{s}, about 7.5 years.
 
-(b) On the solid line of @fig:pde-exr-scales, \qty{10}{\mu m} reads a little above $10^{-2}$ s. The line gives between an hour and a day for \qty{1}{cm}, and more than a year for \qty{1}{m}.
+(b) On the solid line of @fig:pde-exr-scales, \qty{10}{\mu m} reads a little above \qty{1e-2}{s}. The line gives between an hour and a day for \qty{1}{cm}, and more than a year for \qty{1}{m}.
 
 (c) Within a cell, oxygen arrives in a fraction of a second. Across a few millimetres it needs hours, far longer than a working cell can wait. A larger animal brings the oxygen close to each cell by a flow of blood, and diffusion covers only the last few micrometres.
 
@@ -211,13 +211,13 @@ $$ p = \frac{4k \times \qty{3}{K}}{r^2} = \frac{4 \times \qty{50}{W/(m.K)} \time
 :::
 
 ::: answer exr:pde-wall-air
-(b) $R = \qty{0.44278}{m^2.K/W}$ and $q = \qty{33.877}{W/m^2}$. The faces are at \qty{15.765}{°C} and \qty{6.3551}{°C}. (c) It is $0.63$ of \qty{54}{W/m^2}, because the two layers of air add their resistance.
+(b) $R = \qty{0.44278}{m^2 K/W}$ and $q = \qty{33.877}{W/m^2}$. The faces are at \qty{15.765}{°C} and \qty{6.3551}{°C}. (c) It is $0.63$ of \qty{54}{W/m^2}, because the two layers of air add their resistance.
 :::
 
 ::: solution exr:pde-wall-air
 (a) In the steady state the same flux $q$ crosses the inner air layer, the wall and the outer air layer. By @eq:pde-robin the room air sits $q/h_\mathrm{in}$ above the inner face. By @ex:pde-wall the inner face sits $qL/k$ above the outer face. The outer face sits $q/h_\mathrm{out}$ above the outside air. Adding the three drops gives $\qty{15}{K} = q\,(1/h_\mathrm{in} + L/k + 1/h_\mathrm{out}) = qR$.
 
-(b) $R = 0.125 + 0.27778 + 0.04 = \qty{0.44278}{m^2.K/W}$, so $q = \qty{15}{K}/R = \qty{33.877}{W/m^2}$. The inner face is at $\qty{20}{°C} - q/h_\mathrm{in} = \qty{20}{°C} - \qty{4.2346}{K} = \qty{15.765}{°C}$. The outer face is at $\qty{5}{°C} + q/h_\mathrm{out} = \qty{5}{°C} + \qty{1.3551}{K} = \qty{6.3551}{°C}$. The drop across the wall is \qty{9.4103}{K}, and $qL/k$ gives the same.
+(b) $R = 0.125 + 0.27778 + 0.04 = \qty{0.44278}{m^2 K/W}$, so $q = \qty{15}{K}/R = \qty{33.877}{W/m^2}$. The inner face is at $\qty{20}{°C} - q/h_\mathrm{in} = \qty{20}{°C} - \qty{4.2346}{K} = \qty{15.765}{°C}$. The outer face is at $\qty{5}{°C} + q/h_\mathrm{out} = \qty{5}{°C} + \qty{1.3551}{K} = \qty{6.3551}{°C}$. The drop across the wall is \qty{9.4103}{K}, and $qL/k$ gives the same.
 
 (c) The ratio is $33.877/54 = 0.62735$. @ex:pde-wall fixed the faces at the air temperatures, as if $h$ were infinite. Real air takes part of the drop, so less is left across the brick. The tangents in @fig:pde-exr-wall-air reach the air at $k/h = \qty{9.0}{cm}$ and \qty{2.88}{cm} beyond the faces, as @sec:pde-conditions says.
 :::
@@ -239,7 +239,7 @@ Backwards in time the mode $\sin(n\pi x/L)$ grows by $e^{n^2\pi^2 s}$. Set $0.00
 :::
 
 ::: answer exr:pde-backward-ripple
-(a) $s = \ln 1000/(99\pi^2) = 0.0070697$. (b) \qty{5655.8}{s}, which is \qty{1.5710}{h}. (c) The ripple in the data, too small to measure, decides the answer of an hour ago, so the answer cannot be trusted.
+(a) $s = \ln 1000/(99\pi^2) = 0.0070697$. (b) \qty{5655.8}{s}, which is \qty{1.5710}{h}. (c) The ripple in the data is too small to measure, yet an hour back it is \qty{8.1}{\%} of the answer. Before two hours it outgrows the hump, so the answer cannot be trusted.
 :::
 
 ::: solution exr:pde-backward-ripple
@@ -247,5 +247,5 @@ Backwards in time the mode $\sin(n\pi x/L)$ grows by $e^{n^2\pi^2 s}$. Set $0.00
 
 (b) $t = sL^2/D = 0.0070697 \times (\qty{0.02}{m})^2/(\qty{5e-10}{m^2/s}) = \qty{5655.8}{s} = \qty{1.5710}{h}$.
 
-(c) An hour back the ripple is already near the size of the hump, and any noise of \qty{0.1}{\%} at $n = 10$ would do the same. Finer ripples grow faster still. The data of now cannot fix the profile of an hour ago, which is what an ill-posed problem means.
+(c) An hour back, at $s = 0.0045$, the ripple is already \qty{8.1}{\%} of the hump, 81 times its share now. Any noise of \qty{0.1}{\%} at $n = 10$ would do the same, and finer ripples grow faster still. The data of now cannot fix the profile of two hours ago, which is what an ill-posed problem means.
 :::

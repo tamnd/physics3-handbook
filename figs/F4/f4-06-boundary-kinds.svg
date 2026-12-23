@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="367.03pt" height="105.08pt" viewBox="0 0 367.03 105.08">
 <!-- figure f4-06-boundary-kinds from figs/F4/f4-06-boundary-kinds.py, function kinds; fig:pde-boundary-kinds -->
-<metadata id="m3-figure">{"name": "f4-06-boundary-kinds", "source": "figs/F4/f4-06-boundary-kinds.py", "function": "kinds", "labels": ["fig:pde-boundary-kinds"], "sha256": "f49ed0fe4978b1084d8c8d198a6c0b62379e95961af641ac584c0484c681960d", "alt": "Three small graphs of a profile u against the depth x into a body, with the face of the body at the vertical axis. (a) The curve starts from a dot on the face at a given height and rises: the value at the face is given. (b) The curve leaves the face flat, along a dashed level line, and rises: the slope at the face is given, here zero. (c) The curve leaves the face with some slope; a dashed line continues that slope out of the body and meets the axis, the level of the air, a short distance outside, marked k over h by a brace."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-boundary-kinds", "source": "figs/F4/f4-06-boundary-kinds.py", "function": "kinds", "labels": ["fig:pde-boundary-kinds"], "sha256": "7a3a2728f7bbbcf7d63598521f0717536dd59558f40ce88138a0d268ad60df9f", "alt": "Three small graphs of a profile u against the depth x into a body, with the face of the body at the vertical axis. (a) The curve starts from a dot on the face at a given height and rises: the value at the face is given. (b) The curve leaves the face flat, along a dashed level line, and rises: the slope at the face is given, here zero. (c) The curve leaves the face with some slope; a dashed line continues that slope out of the body and meets the axis, the level of the air, a short distance outside, marked k over h by a brace."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -185,9 +185,9 @@
 <use xlink:href="#glyph-0-1" x="311.537" y="7.359"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-1" x="285.72" y="30.061"/>
-<use xlink:href="#glyph-2-10" x="289.782" y="30.061"/>
-<use xlink:href="#glyph-2-11" x="292.191" y="30.061"/>
+<use xlink:href="#glyph-2-1" x="289.353" y="30.061"/>
+<use xlink:href="#glyph-2-10" x="293.415" y="30.061"/>
+<use xlink:href="#glyph-2-11" x="295.823" y="30.061"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-1" x="269.479" y="64.553"/>

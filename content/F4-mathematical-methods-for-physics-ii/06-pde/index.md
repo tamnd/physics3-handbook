@@ -45,4 +45,4 @@ This chapter builds on five earlier tools. Partial derivatives come from F3, Cha
 (a) A smooth bump at rest at the start. (b) Four shapes a little later, drawn in a shuffled order as 1 to 4. In 1 the bump has moved to the right. In 2 it has split into two halves that move apart. In 3 it is wider and lower in the same place, and in 4 it is narrower and taller.
 :::
 
-Before you read on, write down your answer to this question about @fig:pde-predict. The bump is first a hot spot on a long copper rod, and then a bump held still on a long string and released. Which later shape belongs to the rod, and which to the string? Which of the two keeps the area under the bump? @exr:pde-predict-check answers both questions.
+Before you read on, write down your answer to this question about @fig:pde-predict. The bump is first a hot spot on a long copper rod, and then a bump held still on a long string and released. Which later shape belongs to the rod, and which to the string? Does each of them keep the area under the bump? @exr:pde-predict-check answers both questions.

@@ -41,5 +41,5 @@ def kinds(a, b, c):
         else:
             p.path([f(-KH, 0.0), f(0.25, 0.3 + 0.6 * 0.25)], color="ink", width=style.CTRL, dash="dashed")
             p.brace(f(0.0, 0.0), f(-KH, 0.0), "k/h", size="small")
-            p.text(f(-0.42, 0.75), "air", pos="center", size="small")
+            p.text(f(-0.08, 0.75), "air", pos="left", size="small")
             p.label(f(-0.7, 0.0), "u_\\mathrm{a}", pos="left", size="small", gap=2)

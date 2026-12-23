@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-06-predict.py in Vietnamese.
+'(a)~the start': '(a)~lúc đầu'
+'(b)~four later shapes': '(b)~bốn dạng về sau'
+'(a) A smooth bell-shaped bump of height 1 on a flat line. (b) Four small graphs side by side, numbered 1 to 4, each with the starting bump dashed. In 1 the bump has the same shape but sits to the right. In 2 there are two bumps of half the height, one to the left and one to the right. In 3 there is one wider, lower bump in the middle. In 4 there is one narrower, taller bump in the middle.': '(a) Một gờ trơn hình chuông cao 1 trên một đường phẳng. (b) Bốn đồ thị nhỏ cạnh nhau, đánh số 1 tới 4, mỗi đồ thị có gờ ban đầu vẽ nét đứt. Ở 1 gờ giữ nguyên dạng nhưng nằm lệch sang phải. Ở 2 có hai gờ cao bằng nửa, một bên trái và một bên phải. Ở 3 có một gờ rộng hơn, thấp hơn ở giữa. Ở 4 có một gờ hẹp hơn, cao hơn ở giữa.'

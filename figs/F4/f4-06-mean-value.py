@@ -43,9 +43,9 @@ def mean_value(a, b):
     a.label((2.6, 0.0), "20\\,\\mathrm{°C}", pos="below", size="small", gap=3)
     a.circle((X0, Y0), R, color="accent", width=style.CURVE)
     a.path([(X0, Y0), (X0 + R, Y0)], color="ink", width=style.CTRL)
-    a.label((X0 + R / 2, Y0), "r", pos="above", size="small", gap=1.5)
+    a.label((X0 + R / 2, Y0), "r", pos="below", size="small", gap=1.5)
     a.point((X0, Y0), r=1.8)
-    a.label((X0, Y0), "29.02\\,\\mathrm{°C}", pos="below", size="small", gap=3)
+    a.label((X0 + 0.3 * R, Y0), "29.02\\,\\mathrm{°C}", pos="above", size="small", gap=3)
     a.caption = "a circle in the plate"
 
     f = ph.Frame(b, (0, 360), (20, 40), box=(0, 0, 2.3, 1.55))

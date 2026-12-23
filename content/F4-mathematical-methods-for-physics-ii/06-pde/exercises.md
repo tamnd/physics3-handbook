@@ -5,7 +5,7 @@ title: Exercises
 ## The opening
 
 ::: exercise exr:pde-predict-check {level=1 kind=computation}
-Go back to @fig:pde-predict and to your prediction. (a) A hot spot on a copper rod, with $D = \qty{1.16e-4}{m^2/s}$, starts as a Gaussian of the width $\sigma_0 = \qty{1.0}{cm}$. Use @eq:pde-width to find its width after \qty{1.0}{s}, and the ratio of its new peak to the old one. (b) A Gaussian bump on a long string with $c = \qty{100}{m/s}$ is held still and let go. Where are the two halves after \qty{1.0}{ms}, and how high are they? (c) Which later shape in @fig:pde-predict belongs to the rod, and which to the string? Which of the two keeps the area under the bump? Was your prediction right? (d) What would it take to get shape 1, and why can shape 4 never come from the rod?
+Go back to @fig:pde-predict and to your prediction. (a) A hot spot on a copper rod, with $D = \qty{1.16e-4}{m^2/s}$, starts as a Gaussian of the width $\sigma_0 = \qty{1.0}{cm}$. Use @eq:pde-width to find its width after \qty{1.0}{s}, and the ratio of its new peak to the old one. (b) A Gaussian bump on a long string with $c = \qty{100}{m/s}$ is held still and let go. Where are the two halves after \qty{1.0}{ms}, and how high are they? (c) Which later shape in @fig:pde-predict belongs to the rod, and which to the string? Does each of them keep the area under the bump? Was your prediction right? (d) What would it take to get shape 1, and why can shape 4 never come from the rod?
 :::
 
 ## Diffusion
@@ -81,11 +81,11 @@ For each problem, name the equation, say how many initial conditions it needs, a
 :::
 
 ::: exercise exr:pde-wall-air {level=2 kind=computation}
-The brick wall of @ex:pde-wall, \qty{0.20}{m} thick with $k = \qty{0.72}{W/(m.K)}$, now has air on both sides. The room air is at \qty{20}{°C} and the outside air at \qty{5}{°C}. Each face obeys @eq:pde-robin, with $h = \qty{8}{W/(m^2.K)}$ inside and $h = \qty{25}{W/(m^2.K)}$ outside. (a) Show that the steady flux is $q = (\qty{15}{K})/R$, with $R = 1/h_\mathrm{in} + L/k + 1/h_\mathrm{out}$. (b) Find $q$ and the temperatures of the two faces. (c) Compare $q$ with the \qty{54}{W/m^2} of @ex:pde-wall, and say why it is smaller. @fig:pde-exr-wall-air draws the profile.
+The brick wall of @ex:pde-wall, \qty{0.20}{m} thick with $k = \qty{0.72}{W/(m.K)}$, now has air on both sides. The room air is at \qty{20}{°C} and the outside air at \qty{5}{°C}. Each face obeys @eq:pde-robin, with $h = \qty{8}{W/(m^2 K)}$ inside and $h = \qty{25}{W/(m^2 K)}$ outside. (a) Show that the steady flux is $q = (\qty{15}{K})/R$, with $R = 1/h_\mathrm{in} + L/k + 1/h_\mathrm{out}$. (b) Find $q$ and the temperatures of the two faces. (c) Compare $q$ with the \qty{54}{W/m^2} of @ex:pde-wall, and say why it is smaller. @fig:pde-exr-wall-air draws the profile.
 :::
 
 ::: figure fig:pde-exr-wall-air {fig=f4-06-exr-wall-air width=0.8}
-The wall of @ex:pde-wall between room air at \qty{20}{°C} and outside air at \qty{5}{°C}, with $h = \qty{8}{W/(m^2.K)}$ inside and \qty{25}{W/(m^2.K)} outside. The profile in the wall (accent) runs from \qty{15.8}{°C} to \qty{6.36}{°C} (dots). Its tangent, continued (dashed), reaches the air temperatures (dotted) at $k/h = \qty{9.0}{cm}$ inside and \qty{2.88}{cm} outside.
+The wall of @ex:pde-wall between room air at \qty{20}{°C} and outside air at \qty{5}{°C}, with $h = \qty{8}{W/(m^2 K)}$ inside and \qty{25}{W/(m^2 K)} outside. The profile in the wall (accent) runs from \qty{15.8}{°C} to \qty{6.36}{°C} (dots). Its tangent, continued (dashed), reaches the air temperatures (dotted) at $k/h = \qty{9.0}{cm}$ inside and \qty{2.88}{cm} outside.
 :::
 
 ::: exercise exr:pde-neumann {level=2 kind=computation}

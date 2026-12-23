@@ -20,7 +20,7 @@ Conservation in a slab. (a) A slab of a tube between $x$ and $x + \Delta x$, wit
 
 Conservation does not fix $u$ by itself, because it has two unknowns, $u$ and $J$. The second fact closes it. The molecules of dye jostle at random, and more of them cross a cut from the crowded side than from the sparse one. For small slopes the flux is in proportion to the slope:
 $$ J = -D\,\frac{\partial u}{\partial x} . $$ {#eq:pde-fick}
-This is Fick's law of 1855 [@fick1855], and $D$ is the diffusivity. Its unit follows from @eq:pde-fick: an amount per $\unit{s.m^2}$ equals $D$ times an amount per $\unit{m^4}$, so $D$ is in \unit{m^2/s}. Put @eq:pde-fick into @eq:pde-conservation. For a constant $D$,
+This is Fick's law of 1855 [@fick1855], and $D$ is the diffusivity. Its unit follows from @eq:pde-fick: an amount per square metre per second equals $D$ times an amount per $\unit{m^4}$, so $D$ is in \unit{m^2/s}. Put @eq:pde-fick into @eq:pde-conservation. For a constant $D$,
 $$ \frac{\partial u}{\partial t} = D\,\frac{\partial^2 u}{\partial x^2} , $$ {#eq:pde-diffusion}
 the diffusion equation. In space the flux is $\mathbf{J} = -D\,\nabla u$, and $\partial u/\partial t = D\,\nabla^2 u$.
 

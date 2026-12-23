@@ -1079,12 +1079,12 @@
 - id: thermal-skin-depth
   term:
     en: thermal skin depth
-  home: F4/06-pde
+  home: F4/06-pde/05-pde-spreading
   prerequisites: [square-root-spreading]
 - id: boundary-condition-kinds
   term:
     en: kinds of boundary condition
-    vi: các loại điều kiện biên
+    vi: loại điều kiện biên
   home: F4/06-pde/04-pde-conditions
   prerequisites: []
 - id: mode-decay-rate

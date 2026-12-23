@@ -5276,7 +5276,7 @@ entries:
     source: university textbooks
     note: the growth of the width of a diffusing cloud as the square root of the time, sqrt(2Dt) along one axis
   - en: kinds of boundary condition
-    vi: các loại điều kiện biên
+    vi: loại điều kiện biên
     home: F4
     source: university textbooks
     note: a set value on the edge (Dirichlet), a set flux (Neumann), or a mix of the two (Robin)

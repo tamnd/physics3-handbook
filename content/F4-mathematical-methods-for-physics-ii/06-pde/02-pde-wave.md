@@ -57,10 +57,10 @@ Does the air in a pipe obey the same equation as a string? It does, for small ch
 $$ \frac{\partial^2 p}{\partial t^2} = c^2\,\frac{\partial^2 p}{\partial x^2} , \qquad c = \sqrt{\frac{\gamma p_0}{\rho_0}} . $$ {#eq:pde-sound}
 Dry air at \qty{20}{°C} has $\gamma = 1.400$, $p_0 = \qty{101325}{Pa}$ and $\rho_0 = \qty{1.204}{kg/m^3}$, so $c = \qty{343.25}{m/s}$.
 
-Send a short pulse of sound along a pipe \qty{0.50}{m} long and open at both ends. The pulse of pressure runs along it by @eq:pde-dalembert-general, and at the open far end it meets the still air of the room. There it is sent back with its sign reversed, a pulse of low pressure (@fig:pde-pipe). After two trips it is upright again. So the pipe repeats itself every $2L/c = \qty{2.9134}{ms}$, and it sounds the note $c/2L = \qty{343.25}{Hz}$, near the F above middle C.
+Send a short pulse of sound along a pipe \qty{0.50}{m} long and open at both ends. The pulse of pressure runs along it by @eq:pde-dalembert-general, and at the open far end it meets the still air of the room. There it is sent back with its sign reversed, a pulse of low pressure (@fig:pde-pipe). After two trips it has its first sign again. So the pipe repeats itself every $2L/c = \qty{2.9134}{ms}$, and it sounds the note $c/2L = \qty{343.25}{Hz}$, near the F above middle C.
 
 ::: figure fig:pde-pipe {fig=f4-06-pipe width=1}
-A pulse of sound in a pipe \qty{0.50}{m} long, open at both ends. (a) The pipe with the pulse of high pressure (accent) moving to the right. (b) The path of the pulse in the plane of $x$ and $t$. It turns at each end, and changes sign there (solid for high pressure, dashed for low). It is upright again after $2L/c = \qty{2.91}{ms}$.
+A pulse of sound in a pipe \qty{0.50}{m} long, open at both ends. (a) The pipe with the pulse of high pressure (accent) moving to the right. (b) The path of the pulse in the plane of $x$ and $t$. It turns at each end, and changes sign there (solid for high pressure, dashed for low). It has its first sign again after $2L/c = \qty{2.91}{ms}$.
 :::
 
 ::: check chk:pde-wave

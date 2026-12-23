@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="252.91pt" height="166.07pt" viewBox="0 0 252.91 166.07">
 <!-- figure f4-06-exr-scales from figs/F4/f4-06-exr-scales.py, function scales; fig:pde-exr-scales -->
-<metadata id="m3-figure">{"name": "f4-06-exr-scales", "source": "figs/F4/f4-06-exr-scales.py", "function": "scales", "labels": ["fig:pde-exr-scales"], "sha256": "7ecee4f7c856179856ad0b50d96b0724e5002fd8ef9203eb182357577b9b8d00", "alt": "Time against distance on logarithmic scales, from one micrometre to one metre across and from ten to the minus 4 to ten to the 9 seconds upwards. Three parallel straight lines rise with slope 2: oxygen in water highest, heat in water in the middle and water vapour in air lowest. Dotted levels mark one second, one hour, one day and one year."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-exr-scales", "source": "figs/F4/f4-06-exr-scales.py", "function": "scales", "labels": ["fig:pde-exr-scales"], "sha256": "7a1c975cd66700e670bc938d55834546a74d0df60c0c16d3aeac0f73f400a799", "alt": "Time against distance on logarithmic scales, from one micrometre to one metre across and from ten to the minus 4 to ten to the 9 seconds upwards. Three parallel straight lines rise with slope 2: oxygen in water highest, heat in water in the middle and water vapour in air lowest. Dotted levels mark one second, one hour, one day and one year."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="347.93pt" height="125.61pt" viewBox="0 0 347.93 125.61">
 <!-- figure f4-06-energy from figs/F4/f4-06-energy.py, function energy; fig:pde-energy -->
-<metadata id="m3-figure">{"name": "f4-06-energy", "source": "figs/F4/f4-06-energy.py", "function": "energy", "labels": ["fig:pde-energy"], "sha256": "7e333d3ae9bb1dc6e771abb7d20123c852afe7c0c0f3995cca165dfabff7de28", "alt": "(a) Four profiles of a difference w across a bar from end to end. The first is a flat-topped block of height 1 in the middle, solid. Later ones, dashed, dotted and dash-dotted, are rounded humps that sink and spread, to a low hump of height about 0.28, always zero at the two ends. (b) A coloured curve of the energy of the difference, as a share of its start, against the time: it drops steeply at first, then more slowly, to about 0.1 at the end, and never rises."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-energy", "source": "figs/F4/f4-06-energy.py", "function": "energy", "labels": ["fig:pde-energy"], "sha256": "fe117dda482c88fb9b92b0d453647d713ba35d0a6c6ac95f90283902dd71d79b", "alt": "(a) Four profiles of a difference w across a bar from end to end. The first is a flat-topped block of height 1 in the middle, solid. Later ones, dashed, dotted and dash-dotted, are rounded humps that sink and spread, to a low hump of height about 0.28, always zero at the two ends. (b) A coloured curve of the energy of the difference, as a share of its start, against the time: it drops steeply at first, then more slowly, to about 0.1 at the end, and never rises."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -181,21 +181,21 @@
 <use xlink:href="#glyph-1-6" x="74.637" y="22.822"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="62.523" y="33.024"/>
-<use xlink:href="#glyph-1-7" x="66.68" y="33.024"/>
-<use xlink:href="#glyph-1-6" x="68.646" y="33.024"/>
-<use xlink:href="#glyph-1-8" x="72.803" y="33.024"/>
+<use xlink:href="#glyph-1-6" x="62.523" y="47.397"/>
+<use xlink:href="#glyph-1-7" x="66.68" y="47.397"/>
+<use xlink:href="#glyph-1-6" x="68.646" y="47.397"/>
+<use xlink:href="#glyph-1-8" x="72.803" y="47.397"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="62.523" y="49.753"/>
-<use xlink:href="#glyph-1-7" x="66.68" y="49.753"/>
-<use xlink:href="#glyph-1-6" x="68.646" y="49.753"/>
-<use xlink:href="#glyph-1-9" x="72.803" y="49.753"/>
+<use xlink:href="#glyph-1-6" x="62.523" y="64.126"/>
+<use xlink:href="#glyph-1-7" x="66.68" y="64.126"/>
+<use xlink:href="#glyph-1-6" x="68.646" y="64.126"/>
+<use xlink:href="#glyph-1-9" x="72.803" y="64.126"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-6" x="64.602" y="69.62"/>
-<use xlink:href="#glyph-1-7" x="68.758" y="69.62"/>
-<use xlink:href="#glyph-1-8" x="70.725" y="69.62"/>
+<use xlink:href="#glyph-1-6" x="64.602" y="83.992"/>
+<use xlink:href="#glyph-1-7" x="68.758" y="83.992"/>
+<use xlink:href="#glyph-1-8" x="70.725" y="83.992"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-0" x="21.529" y="117.799"/>
