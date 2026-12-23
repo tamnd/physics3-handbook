@@ -11,7 +11,7 @@ YG, YT = 0.8, 2.6                                  # the ground and the top of t
 ALT = ("A tall rectangle of rock in light brown stands on a wide band of ground, also light brown. A double arrow at "
        "the left of the rectangle, from the ground to its top, is marked h. An arrow at the right points down, marked "
        "g. Three short black arrows point down onto the base of the column, marked rho g h. Under the base two "
-       "curved arrows in the accent point out to the left and to the right, with the words flows out if, and rho g h "
+       "curved black arrows point out to the left and to the right, with the words flows out if, and rho g h "
        "greater than sigma_y.")
 
 
@@ -30,7 +30,7 @@ def column(c):
     ym = YG - 0.25
     for s in (-1, 1):
         xa = (X0 + X1) / 2 + s * 0.2
-        c.path([(xa, YG - 0.08), (xa + s * 0.25, ym), (xa + s * 0.75, ym - 0.05)], color="accent", width=1.2,
+        c.path([(xa, YG - 0.08), (xa + s * 0.25, ym), (xa + s * 0.75, ym - 0.05)], color="ink", width=1.2,
                arrow="->", smooth=True)
     c.text((2.1, ym - 0.17), "flows out if", pos="below")
     c.label((2.1, ym - 0.4), r"\rho g h > \sigma_\mathrm{y}", pos="below", gap=2)

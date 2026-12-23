@@ -56,7 +56,7 @@ $$ R_\mathrm{round} = \sqrt{\frac{3\sigma_\mathrm{y}}{4\pi G\rho^{2}}} . $$ {#eq
 With $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ and $\rho = \qty{2700}{kg/m^3}$, @eq:phe-round gives $R_\mathrm{round} = \qty{380}{km}$. A body of rock much smaller than this can hold any shape, and a body much larger must be nearly round. The asteroid Vesta, with a mean radius of 261 km, is below the limit. By `planet-peaks` its three axes are 569 km, 554 km and 452 km, and the central peak of its largest crater rises 20 to 22 km. Ceres, with 470 km, is above the limit and round. @fig:phe-round shows @eq:phe-h-over-r with the tallest peaks of `planet-peaks` as parts of the radius of their bodies.
 
 ::: figure fig:phe-round {fig=f1-11-round width=0.8}
-The height of a mountain as a part of the radius of its body, against the radius, on log axes. The line is the bound of @eq:phe-h-over-r for strong rock. It crosses 1 at 380 km. The dots are the tallest peaks of `planet-peaks`, with bars for the ranges of the heights.
+The height of a mountain as a part of the radius of its body, against the radius, on log axes. The line is the bound of @eq:phe-h-over-r for strong rock. It crosses 1 at 380 km. The dots are the tallest peaks of `planet-peaks`, full for rock and open for ice, with bars for the ranges of the heights.
 :::
 
 ::: check chk:phe-mountains

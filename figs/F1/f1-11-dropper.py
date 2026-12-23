@@ -37,7 +37,7 @@ def outline():
 
 ALT = ("A glass tube held upright, with liquid in it, ends at a tip. A drop of light blue liquid hangs from the tip: "
        "a narrow neck at the tip and a round ball under it. A double arrow across the tip from its middle to its outer "
-       "edge is marked r. Two arrows in the accent point up from the two outer edges of the tip, each marked gamma. A "
+       "edge is marked r. Two amber arrows point up from the two outer edges of the tip, each marked gamma. A "
        "black arrow points down from the middle of the ball, marked mg.")
 
 
@@ -52,8 +52,8 @@ def dropper(c):
     for s in (-1, 1):
         p = (X0 + s * (R_OUT + 0.05), TIP - 0.04)
         q = (p[0], TIP + 0.42)
-        c.arrow(p, q, color="accent", width=1.2)
-        c.label(q, r"\gamma", pos="left" if s < 0 else "right", color="accent")
+        c.arrow(p, q, color="series2", width=1.2)
+        c.label(q, r"\gamma", pos="left" if s < 0 else "right", color="series2")
     c.arrow((X0, TIP - 0.1), (X0 + R_OUT, TIP - 0.1), both=True, width=style.CTRL)
     c.label((X0 + R_OUT / 2, TIP - 0.1), "r", pos="below", gap=2)
     c.point((X0, YC), r=1.6)

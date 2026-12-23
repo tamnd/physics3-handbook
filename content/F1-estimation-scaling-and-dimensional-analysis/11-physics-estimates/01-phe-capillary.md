@@ -25,7 +25,7 @@ Drops of water on wax, with the contact angle 105°, from the equation of Young 
 @fig:phe-drops shows the change of shape. Each drop is scaled to one width, so only its shape changes. At $\mathrm{Bo} = 0.03$ the surface holds the drop into a part of a sphere. At $\mathrm{Bo} = 54$ the top is flat, and only the edge, about $\ell_\mathrm{c}$ wide, is curved. @fig:phe-height gives the height against the half width. A small drop grows in height with its width, but a wide puddle stops at a thickness of about $2\ell_\mathrm{c}\sin(\theta/2)$, which is 4.3 mm on wax [@degennes2004].
 
 ::: figure fig:phe-height {fig=f1-11-height width=0.8}
-The height of a drop of water on wax against its half width, on log axes, from the same solutions. The dashed line is a part of a sphere, and the dotted line is the thickness of a wide puddle, 4.3 mm. The curve turns from one to the other near the capillary length, 2.7 mm.
+The height of a drop of water on wax against its half width, on log axes, from the same solutions. The dashed line is a part of a sphere, and the dotted line is the thickness of a wide puddle, 4.3 mm. The curve turns from one to the other near the capillary length, 2.7 mm. A wide drop is a little higher than the puddle, and comes down to it slowly. The four dots are the drops of @fig:phe-drops.
 :::
 
 ## Insects on water

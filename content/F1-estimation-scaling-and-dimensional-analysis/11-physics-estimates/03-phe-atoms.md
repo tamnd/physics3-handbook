@@ -41,7 +41,7 @@ Estimate the density, the bulk modulus and the speed of sound of iron, and compa
 :::
 
 ::: figure fig:phe-iron {fig=f1-11-iron width=0.8}
-The Weisskopf estimates of the density, the bulk modulus and the speed of sound of iron, as parts of the measured values of Kittel, on a log axis. A bar at 1 would be exact. The shaded band runs from a third to three times the measured value.
+The Weisskopf estimates of the density, the bulk modulus and the speed of sound of iron, as parts of the measured values of Kittel, on a log axis. A dot at 1 would be exact. The shaded band runs from a third to three times the measured value.
 :::
 
 @fig:phe-iron puts the three ratios on one log axis. The stiffness is the worst, because @eq:phe-bulk uses the depth of the energy of the bond and not its curvature. The bond is stiffer than its depth says, by a factor of a few, for most solids. The estimates have no free number in them, and they are all near the measured values.

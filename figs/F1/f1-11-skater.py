@@ -30,7 +30,7 @@ def side(sign: float):
 
 ALT = ("A cut across a leg of a pond skater, drawn as a small dark disc, that lies in a dent in the surface of light "
        "blue water, marked water, with air above, marked air, and the disc marked leg. On each side of the leg the "
-       "surface rises from the leg to the flat level. Two arrows in the accent, marked gamma, point from the edges of "
+       "surface rises from the leg to the flat level. Two amber arrows, marked gamma, point from the edges of "
        "the leg up and out along the surface. Dashed arrows show their upward parts. A black arrow from the leg "
        "points down, marked weight on the leg.")
 
@@ -52,8 +52,8 @@ def skater(c):
     n = 0.62
     for p, sign in ((pl, -1), (pr, 1)):
         q = (p[0] + sign * n * math.cos(PHI), p[1] + n * math.sin(PHI))
-        c.arrow(p, q, color="accent", width=1.2)
-        c.label(q, r"\gamma", pos="above left" if sign < 0 else "above right", color="accent")
-        c.arrow(p, (p[0], q[1]), color="accent", width=style.CTRL, dash="dashed")
+        c.arrow(p, q, color="series2", width=1.2)
+        c.label(q, r"\gamma", pos="above left" if sign < 0 else "above right", color="series2")
+        c.arrow(p, (p[0], q[1]), color="series2", width=style.CTRL, dash="dashed")
     c.arrow((X0, YC), (X0, YC - 0.55), color="ink", width=1.2)
     c.text((X0 + 0.06, YC - 0.5), "weight on the leg", pos="right")
