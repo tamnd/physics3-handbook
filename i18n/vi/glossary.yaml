@@ -3906,6 +3906,31 @@ entries:
     vi: cầu nhiệt
     home: T1
     source: university textbooks
+  - en: thermal radiation
+    vi: bức xạ nhiệt
+    home: T1
+    source: GDPT 2018
+  - en: heat equation
+    vi: phương trình truyền nhiệt
+    home: T1
+    source: university textbooks
+  - en: emissivity
+    vi: hệ số phát xạ
+    home: T1
+    source: university textbooks
+  - en: thermal diffusivity
+    vi: hệ số khuếch tán nhiệt
+    home: T1
+    source: university textbooks
+    note: the same words as in B1 Chapter 6
+  - en: infrared thermometer
+    vi: nhiệt kế hồng ngoại
+    home: T1
+    source: common use
+  - en: thermos flask
+    vi: phích nước
+    home: T1
+    source: common use
   # F3, chapter 5
   - en: scalar field
     vi: trường vô hướng
@@ -5181,6 +5206,53 @@ entries:
     source: university textbooks
   - en: plasma frequency
     vi: tần số plasma
+    home: E3
+    source: university textbooks
+  # E3, chapter 4
+  - en: f-number
+    vi: số f
+    home: E3
+    source: university textbooks
+  - en: exposure
+    vi: độ phơi sáng
+    home: E3
+    source: university textbooks
+    note: the energy that a sensor or a film receives on each unit of area
+  - en: entrance pupil
+    vi: đồng tử vào
+    home: E3
+    source: university textbooks
+  - en: circle of confusion
+    vi: vòng tròn nhòe
+    home: E3
+    source: university textbooks
+    note: the largest blur disc that still looks like a point
+  - en: hyperfocal distance
+    vi: khoảng cách siêu tiêu
+    home: E3
+    source: university textbooks
+  - en: cone cell
+    vi: tế bào nón
+    home: E3
+    source: university textbooks
+  - en: visual acuity
+    vi: thị lực
+    home: E3
+    source: university textbooks
+  - en: image sensor
+    vi: cảm biến ảnh
+    home: E3
+    source: university textbooks
+  - en: pixel
+    vi: điểm ảnh
+    home: E3
+    source: university textbooks
+  - en: Snellen chart
+    vi: bảng Snellen
+    home: E3
+    source: university textbooks
+  - en: shutter
+    vi: màn trập
     home: E3
     source: university textbooks
   # F4, chapter 1

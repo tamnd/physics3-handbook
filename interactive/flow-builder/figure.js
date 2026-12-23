@@ -17,7 +17,7 @@ phbFigure("flow-builder", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sb(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
+  function sb(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   function X(x) { return X0 + (x + B) * SC; }
   function Y(y) { return Y0 + (B - y) * SC; }
   function psi(p, x, y) { return p.U * y + (p.mm * Math.atan2(y, x) - p.gg * Math.log(Math.hypot(x, y))); }

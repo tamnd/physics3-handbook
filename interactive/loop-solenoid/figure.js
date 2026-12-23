@@ -29,7 +29,7 @@ phbFigure("loop-solenoid", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   function curve(L) {
     var c = [], k;
     for (k = 0; k <= 200; k++) { var u = -1 + k / 100; c.push([GX(u), GY(axis(u * L, L))]); }

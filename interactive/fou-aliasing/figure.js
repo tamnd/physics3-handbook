@@ -19,7 +19,7 @@ phbFigure("fou-aliasing", (function () {
   }
   function IT(s) { return '<tspan class="it">' + s + "</tspan>"; }
   function sub(s, rest) {
-    return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (rest || "") + "</tspan>";
+    return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">' + (rest || "\u200b") + "</tspan>";
   }
   function TX(ms) { return X0 + XT * ms; }
   function TY(x) { return YA - AMP * x; }

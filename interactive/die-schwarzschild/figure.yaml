@@ -1,0 +1,60 @@
+# A1, chapter 9, fig:die-rs-mass. The Schwarzschild radius R_S = 2GM/c^2 of a mass from that of the Earth to that
+# of M87*, as the still program figs/A1/a1-09-rs-mass.py, with GM_sun = 1.3271244e20 m^3/s^2 (prsa2016). The reader
+# moves the mass on a log scale, M = 10^m M_sun; the figure names the object nearest in mass: the Earth, Jupiter, the
+# Sun (prsa2016), a neutron star of 1.4 M_sun and 12 km (riley2019, miller2019), Cygnus X-1 (21.2 M_sun,
+# millerjones2021), Sgr A* (4.30e6 M_sun, gravity2022) and M87* (6.5e9 M_sun, eht2019). For the black holes R_S is
+# set against the radius of the Earth, the orbit of Mercury and the orbit of Neptune (standish1992). The readout is
+# log10 of R_S in metres, since R_S runs from 8.9 mm to 1.9e13 m; R_S in words is in the text and in the figure.
+inputs:
+  - key: lgM
+    label:
+      en: "Mass: <var>M</var> = 10<sup><var>m</var></sup> <var>M</var><sub>⊙</sub>, from the Earth (−5.52) to M87* (9.81)"
+      vi: "Khối lượng: <var>M</var> = 10<sup><var>m</var></sup> <var>M</var><sub>⊙</sub>, từ Trái Đất (−5,52) đến M87* (9,81)"
+    min: -5.52
+    max: 9.81
+    step: 0.01
+    start: 0
+readout:
+  - key: lgRS
+    label:
+      en: "Schwarzschild radius, log<sub>10</sub> of <var>R</var><sub>S</sub> in metres"
+      vi: "Bán kính Schwarzschild, log<sub>10</sub> của <var>R</var><sub>S</sub> theo mét"
+    unit: ""
+    digits: 2
+say:
+  far:
+    en: "A mass of {M_en} has R_S = {RS_en}. The nearest named mass is {name_en}, of {Mo_en}: its radius, {R_en}, is {q_en} times its R_S of {RSo_en}. Gravity would have to crush it that much to make a black hole."
+    vi: "Khối lượng {M_vi} có R_S = {RS_vi}. Vật có tên gần nhất về khối lượng là {name_vi}, {Mo_vi}: bán kính {R_vi} gấp {q_vi} lần R_S của nó, {RSo_vi}. Hấp dẫn phải ép nó nhỏ lại chừng ấy lần thì mới thành lỗ đen."
+  ns:
+    en: "A mass of {M_en} has R_S = {RS_en}. A neutron star of {Mo_en} has a radius of about {R_en}, only {q_en} times its R_S of {RSo_en}: it is nearly a black hole."
+    vi: "Khối lượng {M_vi} có R_S = {RS_vi}. Sao neutron {Mo_vi} có bán kính chừng {R_vi}, chỉ gấp {q_vi} lần R_S của nó, {RSo_vi}: nó gần thành lỗ đen."
+  bh:
+    en: "A mass of {M_en} has R_S = {RS_en}. The nearest named mass is the black hole {name_en}, of {Mo_en}, with R_S = {RSo_en}: {q_en} times the radius of {ref_en}."
+    vi: "Khối lượng {M_vi} có R_S = {RS_vi}. Vật có tên gần nhất về khối lượng là lỗ đen {name_vi}, {Mo_vi}, với R_S = {RSo_vi}: gấp {q_vi} lần bán kính {ref_vi}."
+checks:
+  # The start value, 1 M_sun: R_S = 2 x 1.3271244e20 / 299792458^2 = 2953 m, against the radius of the Sun,
+  # 6.957e8 m, 2.36e5 times larger.
+  - in: {}
+    out: {M: 1, RS: 2953.2500761002498, lgRS: 3.470300223826559, k: 2, RSo: 2953.2500761002498, Ro: 695700000, q: 235570.9750522272, name_en: "the Sun", M_en: "1 M☉", M_vi: "1 M☉", RS_en: "2.95 km", RS_vi: "2,95 km", R_en: "696 000 km", q_en: "2.36 × 10⁵", q_vi: "2,36 × 10⁵", say: far}
+  # The left end, 10^-5.52 M_sun, near the Earth (3.0035e-6 M_sun): the Earth has R_S = 8.87 mm, 7.18e8 times less
+  # than its radius of 6371 km.
+  - in: {lgM: -5.52}
+    out: {M: 0.0000030199517204020193, RS: 0.008918672648096343, lgRS: -2.0496997761734406, k: 0, RSo: 0.008870056078235341, q: 718259269.5927445, name_en: "the Earth", M_en: "3.02 × 10⁻⁶ M☉", RS_en: "8.92 mm", RSo_en: "8.87 mm", R_en: "6370 km", q_en: "7.18 × 10⁸", say: far}
+  # Jupiter, 1.2668653e17 / 1.3271244e20 = 9.55e-4 M_sun: R_S = 2.82 m against 71 492 km.
+  - in: {lgM: -3.02}
+    out: {k: 1, Mo: 0.0009545942339693249, RSo: 2.8191554941147685, q: 25359367.42377132, name_en: "Jupiter", Mo_en: "9.55 × 10⁻⁴ M☉", RSo_en: "2.82 m", R_en: "71 500 km", q_en: "2.54 × 10⁷", say: far}
+  # A neutron star of 1.4 M_sun: R_S = 4.13 km, and its radius of 12 km is only 2.9 times larger.
+  - in: {lgM: 0.15}
+    out: {k: 3, Mo: 1.4, RSo: 4134.55010654035, q: 2.902371404573735, name_en: "neutron star", RS_en: "4.17 km", RSo_en: "4.13 km", RSo_vi: "4,13 km", R_en: "12 km", q_en: "2.9", q_vi: "2,9", say: ns}
+  # Cygnus X-1, 21.2 M_sun: R_S = 62.6 km, 0.00983 of the radius of the Earth.
+  - in: {lgM: 1.33}
+    out: {k: 4, RSo: 62608.901613325295, ref: 6371000, q: 0.009827170242242238, name_en: "Cygnus X-1", RSo_en: "62.6 km", q_en: "0.00983", ref_en: "the Earth", say: bh}
+  # Sgr A*, 4.30e6 M_sun: R_S = 1.27e10 m = 0.0849 au, 0.219 of the radius of the orbit of Mercury (0.387 au).
+  - in: {lgM: 6.63}
+    out: {k: 5, RSo: 12698975327.231073, ref: 57894375960.9, q: 0.2193473047504226, name_en: "Sgr A*", Mo_en: "4.30 × 10⁶ M☉", Mo_vi: "4,30 × 10⁶ M☉", RSo_en: "0.0849 au", RSo_vi: "0,0849 au", q_en: "0.219", ref_vi: "quỹ đạo Sao Thủy", say: bh}
+  # The right end, near M87* (6.5e9 M_sun): R_S = 1.92e13 m = 128 au, 4.27 times the orbit of Neptune (30.07 au).
+  - in: {lgM: 9.81}
+    out: {M: 6456542290.346562, RS: 19067784010310.465, lgRS: 13.28030022382656, k: 6, RSo: 19196125494651.625, ref: 4498407971949, q: 4.267315373428575, name_en: "M87*", RS_en: "127 au", RSo_en: "128 au", q_en: "4.27", q_vi: "4,27", say: bh}
+  # 3160 M_sun lies nearer to Cygnus X-1 than to Sgr A* on the log scale (the midpoint is 10^3.98 M_sun).
+  - in: {lgM: 3.5}
+    out: {k: 4, M_en: "3160 M☉", RS_en: "9340 km", say: bh}

@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/03-heat-radiation/exercises.md
-source_hash: "90435f17"
+source_hash: "1e5eebfc"
 translator: agent
 reviewed_by: ""
 ---
 
-Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu. Lấy $\sigma = \const{sigma}$, $b = \const{b}$ và $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. Số liệu của Rubens và Kurlbaum nằm trong `data/Q1/rubens-kurlbaum1901/`, phổ của Mặt Trời nằm trong `data/Q1/solar-am0/`, phổ của FIRAS nằm trong `data/Q1/cobe-firas/`, kim cương của Weber nằm trong `data/Q1/weber1875-diamond/`, và bảng vonfram của Forsythe và Worthing nằm trong `data/Q1/forsythe-worthing1925/`.
+Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu. Lấy $\sigma = \const{sigma}$, $b = \const{b}$ và $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. Số liệu của Rubens và Kurlbaum nằm trong `data/Q1/rubens-kurlbaum1901/`, và phổ của Mặt Trời nằm trong `data/Q1/solar-am0/`. Phổ của FIRAS nằm trong `data/Q1/cobe-firas/`, và kim cương của Weber nằm trong `data/Q1/weber1875-diamond/`. Bảng vonfram của Forsythe và Worthing nằm trong `data/Q1/forsythe-worthing1925/`.
 
 ## Vật đen và hốc
 
@@ -45,7 +45,7 @@ Coi hai ngôi sao là các vật đen ở $\qty{10000}{K}$ và $\qty{3500}{K}$. 
 :::
 
 ::: exercise exr:bbr-skin-peaks (Hai đỉnh của da) {level=2 kind=computation}
-Với da ở $\qty{307}{K}$, coi như một vật đen, tìm $\lambda_\mathrm{max}$ của $B_\lambda$, tần số $\nu_\mathrm{max} = \qty{5.879e10}{Hz/K} \times T$ của đỉnh của $B_\nu$, và bước sóng của ánh sáng có tần số $\nu_\mathrm{max}$. Một camera nhiệt làm việc từ $\qty{8}{\micro m}$ đến $\qty{14}{\micro m}$. Cả hai đỉnh có nằm trong dải của nó không?
+Với da ở $\qty{307}{K}$, coi như một vật đen, tìm $\lambda_\mathrm{max}$ của $B_\lambda$ và tần số $\nu_\mathrm{max} = \qty{5.879e10}{Hz/K} \times T$ của đỉnh của $B_\nu$. Tìm cả bước sóng của ánh sáng có tần số $\nu_\mathrm{max}$. Một camera nhiệt làm việc từ $\qty{8}{\micro m}$ đến $\qty{14}{\micro m}$. Cả hai đỉnh có nằm trong dải của nó không?
 :::
 
 ::: exercise exr:bbr-solar-fractions (Công suất của Mặt Trời nằm ở đâu) {level=3 kind=data}
@@ -129,7 +129,7 @@ Dùng mười hai điểm của `weber1875-diamond/extract/diamond.csv`, $T$ và
 ## Thực hành: nhiệt độ của dây tóc một bóng đèn pin
 
 ::: exercise exr:bbr-filament-slope (Hệ số góc của công suất) {level=2 kind=data}
-(a) Làm khớp một đường thẳng với $\ln P$ theo $\ln T$ cho sáu mức của bản ghi mẫu của @lab:bbr-filament, và cho hệ số góc cùng sai số chuẩn của nó. (b) Làm khớp $\ln W'$ theo $\ln T$ cho tám hàng của bảng Forsythe và Worthing từ $\qty{1500}{K}$ đến $\qty{2200}{K}$ (`forsythe-worthing1925/extract/tungsten.csv`). Vì sao hệ số góc này gần 5? (c) Làm $R_{295}$ lớn hơn 1 phần trăm, tìm lại sáu nhiệt độ, và làm khớp lại. Giải thích vì sao hệ số góc không thay đổi.
+(a) Với sáu mức của bản ghi mẫu của @lab:bbr-filament, làm khớp một đường thẳng với $\ln P$ theo $\ln T$. Cho hệ số góc cùng sai số chuẩn của nó. (b) Làm khớp $\ln W'$ theo $\ln T$ cho tám hàng của bảng Forsythe và Worthing từ $\qty{1500}{K}$ đến $\qty{2200}{K}$ (`forsythe-worthing1925/extract/tungsten.csv`). Vì sao hệ số góc này gần 5? (c) Làm $R_{295}$ lớn hơn 1 phần trăm, tìm lại sáu nhiệt độ, và làm khớp lại. Giải thích vì sao hệ số góc không thay đổi.
 :::
 
 ::: exercise exr:bbr-filament-size (Kích thước của một dây tóc từ hai số đọc) {level=2 kind=computation}

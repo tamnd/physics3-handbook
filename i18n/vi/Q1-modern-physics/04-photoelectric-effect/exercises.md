@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/04-photoelectric-effect/exercises.md
-source_hash: "5f59b8f3"
+source_hash: "cdfecee2"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài tập mức 1 dùng một ý của một mục, bài tập mức 2 kết hợp hai hoặc ba ý, và bài tập mức 3 cần một kế hoạch của riêng bạn. Lời giải ở cuối chương.
+Bài tập mức 1 dùng một ý của một mục, và bài tập mức 2 kết hợp hai hoặc ba ý. Bài tập mức 3 cần một kế hoạch của riêng bạn. Lời giải ở cuối chương.
 
 ## Các thí nghiệm cho thấy gì
 
@@ -15,7 +15,7 @@ Dòng điện của một tế bào quang điện ngừng tại $V = \qty{-2.1}{
 :::
 
 ::: exercise exr:pho-half-current (Nơi dòng điện bằng một nửa) {level=2 kind=derivation}
-Trong mô hình của @der:pho-retarding, tìm giá trị của $x$ tại đó dòng điện bằng một nửa dòng bão hoà, với ba chữ số, bằng phương pháp chia đôi hoặc bằng cách thử các giá trị. Điều này xảy ra tại hiệu điện thế nào với kali trong ánh sáng $\qty{404.7}{nm}$, khi $V_0 = \qty{0.76}{V}$? Chứng tỏ thêm rằng hệ số góc $\mathrm{d}(I/I_\mathrm{s})/\mathrm{d}x$ bằng không tại $x = 1$.
+Trong mô hình của @der:pho-retarding, tìm giá trị của $x$ tại đó dòng điện bằng một nửa dòng bão hoà, với ba chữ số. Hãy dùng phương pháp chia đôi hoặc thử các giá trị. Điều này xảy ra tại hiệu điện thế nào với kali trong ánh sáng $\qty{404.7}{nm}$, khi $V_0 = \qty{0.76}{V}$? Chứng tỏ thêm rằng hệ số góc $\mathrm{d}(I/I_\mathrm{s})/\mathrm{d}x$ bằng không tại $x = 1$.
 :::
 
 ::: exercise exr:pho-efficiency (Số electron trên một photon) {level=2 kind=computation}
@@ -39,7 +39,7 @@ Một catốt cho $V_0 = \qty{1.10}{V}$ trong ánh sáng $\qty{365.0}{nm}$ và $
 :::
 
 ::: exercise exr:pho-entropy-count (Một khí photon) {level=2 kind=derivation}
-Ánh sáng $\qty{500}{nm}$ có năng lượng toàn phần $\qty{1e-15}{J}$ chiếm đầy một hộp. Theo @eq:pho-entropy, nó xử sự như bao nhiêu lượng tử độc lập, và entropy của nó thay đổi bao nhiêu khi nó được đặt vào một nửa thể tích? Chỉ ra xác suất $(\mathcal{V}/\mathcal{V}_0)^n$ đến từ đâu với $n$ phân tử độc lập.
+Ánh sáng $\qty{500}{nm}$ có năng lượng toàn phần $\qty{1e-15}{J}$ chiếm đầy một hộp. Theo @eq:pho-entropy, nó xử sự như bao nhiêu lượng tử độc lập? Tìm thêm độ thay đổi entropy của nó khi nó được đặt vào một nửa thể tích. Chỉ ra xác suất $(\mathcal{V}/\mathcal{V}_0)^n$ đến từ đâu với $n$ phân tử độc lập.
 :::
 
 ::: exercise exr:pho-two-photon (Hai photon cho một electron) {level=3 kind=context}
@@ -49,7 +49,7 @@ Một laser xung $\qty{800}{nm}$ chiếu vào kali, $\phi = \qty{2.30}{eV}$. The
 ## Phép đo $h/e$ của Millikan
 
 ::: exercise exr:pho-table-two (Các cặp vạch của Millikan) {level=2 kind=data}
-Bảng II của Millikan cho chín hệ số góc, mỗi hệ số góc từ hai vạch đo trong cùng một ngày, theo đơn vị $10^{-15}\ \mathrm{V/Hz}$: 4,11; 4,14; 4,10; 4,12; 4,24; 3,98; 4,04; 4,24 và 4,21 (tệp `table2.csv` của bộ số liệu `millikan1916`). Tìm giá trị trung bình, độ lệch chuẩn của chúng và sai số chuẩn của giá trị trung bình. Giá trị trung bình có phù hợp với hệ số góc $(4{,}171 \pm 0{,}057) \times 10^{-15}\ \mathrm{V/Hz}$ của @xp:pho-millikan không?
+Bảng II của Millikan cho chín hệ số góc theo đơn vị $10^{-15}\ \mathrm{V/Hz}$, mỗi hệ số góc từ hai vạch đo trong cùng một ngày. Chúng là 4,11; 4,14; 4,10; 4,12; 4,24; 3,98; 4,04; 4,24 và 4,21 (tệp `table2.csv` của bộ số liệu `millikan1916`). Tìm giá trị trung bình, độ lệch chuẩn của chúng và sai số chuẩn của giá trị trung bình. Giá trị trung bình có phù hợp với hệ số góc $(4{,}171 \pm 0{,}057) \times 10^{-15}\ \mathrm{V/Hz}$ của @xp:pho-millikan không?
 :::
 
 ::: exercise exr:pho-collector (Công thoát nào?) {level=2 kind=computation}
@@ -71,7 +71,7 @@ Một đài phát thanh phát ra $\qty{100}{kW}$ tại $\qty{100}{MHz}$. Tìm n�
 :::
 
 ::: exercise exr:pho-sail (Một cánh buồm ánh sáng Mặt Trời) {level=2 kind=computation}
-Một cánh buồm hình vuông $\qty{100}{m}$ nhân $\qty{100}{m}$ có khối lượng $\qty{100}{kg}$ hướng về phía Mặt Trời ở khoảng cách của Trái Đất và phản xạ toàn bộ ánh sáng thẳng trở lại. Với $\qty{1366}{W/m^2}$, tìm lực tác dụng lên cánh buồm và gia tốc của nó. Chứng tỏ rằng cùng lực đó suy ra được từ thông lượng photon của @ex:pho-sun-photons và động lượng của mỗi photon.
+Một cánh buồm hình vuông $\qty{100}{m}$ nhân $\qty{100}{m}$ có khối lượng $\qty{100}{kg}$ hướng về phía Mặt Trời ở khoảng cách của Trái Đất. Nó phản xạ toàn bộ ánh sáng thẳng trở lại. Với $\qty{1366}{W/m^2}$, tìm lực tác dụng lên cánh buồm và gia tốc của nó. Chứng tỏ rằng cùng lực đó suy ra được từ thông lượng photon của @ex:pho-sun-photons và động lượng của mỗi photon.
 :::
 
 ::: exercise exr:pho-pmt-pulse (Xung của một ống nhân quang điện) {level=1 kind=computation}
@@ -79,7 +79,7 @@ Một ống nhân quang điện có 8 đinốt với $\delta = 5$. Tìm hệ s�
 :::
 
 ::: exercise exr:pho-faint-star (Đếm một ngôi sao mờ) {level=3 kind=estimation}
-Một kính thiên văn đưa $\qty{1e-16}{W}$ ánh sáng $\qty{500}{nm}$ từ một ngôi sao tới một ống nhân quang điện có hiệu suất lượng tử 0,25 và 100 số đếm tối mỗi giây. Các số đếm tuân theo phân bố Poisson, và tốc độ đếm tối được biết chính xác. Bạn phải đếm trong bao lâu để đo tốc độ đếm của ngôi sao tới 1 phần trăm? Việc đó sẽ mất bao lâu nếu không có số đếm tối?
+Một kính thiên văn đưa $\qty{1e-16}{W}$ ánh sáng $\qty{500}{nm}$ từ một ngôi sao tới một ống nhân quang điện. Ống này có hiệu suất lượng tử 0,25 và 100 số đếm tối mỗi giây. Các số đếm tuân theo phân bố Poisson, và tốc độ đếm tối được biết chính xác. Bạn phải đếm trong bao lâu để đo tốc độ đếm của ngôi sao tới 1 phần trăm? Việc đó sẽ mất bao lâu nếu không có số đếm tối?
 :::
 
 ## Tế bào quang điện, pin mặt trời và mắt
@@ -93,7 +93,7 @@ Một điểm ảnh có hiệu suất lượng tử 0,6 nhận trung bình 250 p
 :::
 
 ::: exercise exr:pho-seeing-width (Độ rộng của đường cong xác suất thấy) {level=3 kind=computation}
-Với @eq:pho-seeing với $n = 1$ và $n = 6$, tìm các số trung bình $a$ tại đó $P_n = 0{,}2$, $0{,}6$ và $0{,}8$, bằng cách thử các giá trị. Tìm tỉ số của $a$ tại 0,8 và $a$ tại 0,2 với mỗi $n$. Giải thích vì sao tỉ số này, độ rộng của đường cong trên một trục lôgarit, không phụ thuộc vào tỉ lệ các photon mà mắt hấp thụ, và vì sao Hecht, Shlaer và Pirenne có thể tìm $n$ mà không biết tỉ lệ đó.
+Với @eq:pho-seeing với $n = 1$ và $n = 6$, tìm các số trung bình $a$ tại đó $P_n = 0{,}2$, $0{,}6$ và $0{,}8$, bằng cách thử các giá trị. Tìm tỉ số của $a$ tại 0,8 và $a$ tại 0,2 với mỗi $n$. Tỉ số này là độ rộng của đường cong trên một trục lôgarit. Giải thích vì sao nó không phụ thuộc vào tỉ lệ các photon mà mắt hấp thụ. Giải thích thêm vì sao Hecht, Shlaer và Pirenne có thể tìm $n$ mà không biết tỉ lệ đó.
 :::
 
 ## Thí nghiệm: Hằng số Planck từ các đèn LED
@@ -103,5 +103,5 @@ Từ bản ghi mẫu của @lab:pho-led-planck, tìm $h$ chỉ từ các đèn L
 :::
 
 ::: exercise exr:pho-led-three-ma (Điện áp mở tại ba miliampe) {level=2 kind=data}
-Tìm điện áp mở của đèn LED tím của bản ghi mẫu tại $\qty{3}{mA}$ từ hai số đọc ở hai bên, như với đèn LED đỏ trong @lab:pho-led-planck. Nó sai khác giá trị tại $\qty{1}{mA}$ bao nhiêu? So sánh với sự thay đổi mà @eq:pho-led-model cho, với $n = 3$, $R_\mathrm{s} = \qty{12}{\ohm}$ và $k_\mathrm{B}T/e = \qty{25.69}{mV}$.
+Tìm điện áp mở của đèn LED tím của bản ghi mẫu tại $\qty{3}{mA}$. Dùng hai số đọc ở hai bên, như với đèn LED đỏ trong @lab:pho-led-planck. Nó sai khác giá trị tại $\qty{1}{mA}$ bao nhiêu? So sánh với sự thay đổi mà @eq:pho-led-model cho, với $n = 3$, $R_\mathrm{s} = \qty{12}{\ohm}$ và $k_\mathrm{B}T/e = \qty{25.69}{mV}$.
 :::

@@ -40,13 +40,13 @@ Why is this a power law? With @eq:pwl-energy, $M = (\log_{10} E)/1.5 + \text{con
 
 ## The b-value of five years
 
-@fig:pwl-gr-cumulative plots the yearly number of earthquakes of magnitude $M$ or more, from the counts of `usgs-comcat`. On a log axis the dots lie on a straight line over most of the range. Below magnitude 4.5 they bend down, because the catalogue misses many small earthquakes, as in @fig:pwl-opening.
+@fig:pwl-gr-cumulative plots the yearly number of earthquakes of magnitude $M$ or more, from the counts of `usgs-comcat`. On a log axis the dots lie on a straight line from 5.5 up. Below 5.3 they lie above the dashed part of the line, by up to a factor of 1.6. Below 4.5 they also flatten, because the catalogue misses many small earthquakes, as in @fig:pwl-opening.
 
 ::: figure fig:pwl-gr-cumulative {fig=f1-09-gr-cumulative width=0.8}
 The number of earthquakes of magnitude $M$ or more in one year, the mean of 2019 to 2023 from `usgs-comcat`. The line in the accent is the fit of @eq:pwl-gr to the black dots, from 5.5 to 7.5. It is dashed outside that range.
 :::
 
-Where should the fit start? Not at 4.5, where the counts still bend. There is a second reason to start higher. From magnitude 5.0 to 5.4 only 52 % of the earthquakes have a moment magnitude, and most of the others have a magnitude of the type mb, from the body waves. From 5.5 up, 94 % have a moment magnitude. Two types of magnitude in one fit give a slope that belongs to neither. So the fit starts at 5.5, where nearly all magnitudes are of one type, and it ends at 7.5, where only 21 earthquakes of magnitude 7.5 or more remain.
+Where should the fit start? Not at 4.5, where the counts still bend. The dots above the dashed line give a second reason to start higher. From 4.4 to 5.2, each tenth of magnitude in @fig:pwl-opening holds 1.2 to 2 times more earthquakes than the law fitted from 5.5 up. The data set gives the type of each magnitude only from 5.0 up. From magnitude 5.0 to 5.4 only 52 % of the earthquakes have a moment magnitude. Most of the others have a magnitude of the type mb, from the body waves. From 5.5 up, 94 % have a moment magnitude. Two types of magnitude in one fit give a slope that belongs to neither. The data do not show that the mb magnitudes cause the excess. They show only that the counts below 5.3 do not follow the law of the range from 5.5 up. So the fit starts at 5.5, where nearly all magnitudes are of one type. It ends at 7.5, where only 21 earthquakes of magnitude 7.5 or more remain.
 
 ::: example ex:pwl-b-value (The b-value of the world and the earthquakes of magnitude 8)
 Fit @eq:pwl-gr to the yearly numbers of earthquakes of magnitude $M$ or more of `usgs-comcat`, at the 21 magnitudes 5.5, 5.6, and so on to 7.5. Then predict the yearly number of earthquakes of magnitude 8 or more.

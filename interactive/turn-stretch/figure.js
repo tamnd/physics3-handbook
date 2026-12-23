@@ -17,7 +17,7 @@ phbFigure("turn-stretch", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sb(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
+  function sb(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   function pts(P, zs) { return zs.map(function (z) { return f(P.X(z[0])) + "," + f(P.Y(z[1])); }).join(" "); }
   function mul(a, b) { return [a[0] * b[0] - a[1] * b[1], a[0] * b[1] + a[1] * b[0]]; }
   // a panel of side px at (x0, y0) on the page, showing the square of half-width h round the point c

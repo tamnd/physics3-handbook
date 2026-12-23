@@ -2,17 +2,17 @@
 title: What the experiments show
 ---
 
-Chapter 1 gave the facts that Lenard knew in 1902: light takes electrons out of a metal, the number of electrons grows with the power of the light, and their largest energy does not (@sec:cri-light-electrons). This section describes the measurement with a modern phototube, and collects the five results that any theory of the effect must explain. The results are given for potassium in the light of a mercury lamp, a metal and a source that the experiments of 1900 to 1916 used often.
+Light takes electrons out of a metal, and Chapter 1 left an odd fact about them (@sec:cri-light-electrons). In 1902 Lenard found that light of more power frees more electrons, but their largest energy stays the same. Why does the power of the light not change the energy of each electron? Before we look for an answer, we need the facts in exact form. So this section describes the measurement with a modern phototube and collects the five results that any theory of the effect must explain. We give them for potassium in the light of a mercury lamp. The experiments of 1900 to 1916 used this metal and this source often.
 
 ## The phototube
 
-Light that falls on a metal can free electrons from its surface. This is the **photoelectric effect**, and the electrons that leave are photoelectrons. A phototube measures it, @fig:pho-phototube. A glass bulb holds a vacuum, so that the electrons do not hit molecules of air and the surface of the metal stays clean. The cathode is a large plate of the metal, or a thin layer of it on the inside of the bulb. The anode is a small wire or ring that collects the electrons. A source of variable voltage sets the potential $V$ of the anode with respect to the cathode, and a sensitive meter reads the current $I$ in the circuit, which is of the order of nanoamperes to microamperes.
+Light that falls on a metal can free electrons from its surface. This is the **photoelectric effect**, and the electrons that leave are photoelectrons. To measure it, we use a phototube, @fig:pho-phototube. Its glass bulb holds a vacuum, so the electrons do not hit molecules of air and the surface of the metal stays clean. The cathode is a large plate of the metal, or a thin layer of it on the inside of the bulb. The anode is a small wire or ring that collects the electrons. A source of variable voltage sets the potential $V$ of the anode with respect to the cathode. A sensitive meter reads the current $I$ in the circuit. This current is small, of the order of nanoamperes to microamperes.
 
 ::: figure fig:pho-phototube {fig=q1-04-phototube width=1 interactive=phototube alt="A scheme of a glass vacuum tube with a metal plate on the left, the cathode, and a metal plate on the right, the anode. Wavy lines of light come down from the upper left through the glass and fall on the cathode. Three electrons leave the cathode and fly to the anode. Below the tube a wire joins the cathode through a current meter, labelled I, and a source of variable voltage, labelled V, to the anode."}
 A phototube in its circuit, a scheme not to scale. Light falls on the cathode and frees electrons, which fly to the anode. A source of variable voltage sets the potential $V$ of the anode with respect to the cathode, and a meter reads the current $I$.
 :::
 
-When $V$ is positive, the anode attracts the electrons, and all the electrons that leave the cathode reach it. When $V$ is negative, the anode pushes the electrons back. An electron that leaves the cathode with the kinetic energy $K$ reaches the anode only if $K$ is more than $e|V|$, the work that the field does against it, where $e$ is the elementary charge. As $V$ becomes more negative, fewer electrons arrive, and at one voltage the current stops.
+When $V$ is positive, the anode attracts the electrons, and all the electrons that leave the cathode reach it. When $V$ is negative, the anode pushes the electrons back. An electron that leaves the cathode with the kinetic energy $K$ loses energy to the field on its way. It reaches the anode only if $K$ is more than $e|V|$, where $e$ is the elementary charge. As $V$ becomes more negative, fewer electrons arrive, and at one voltage the current stops.
 
 The voltage at which the current stops, taken as a positive number $V_0$, is the **stopping potential**. At $V = -V_0$ even the fastest electrons turn back, so the largest kinetic energy of the electrons is
 
@@ -20,7 +20,7 @@ $$
 K_\mathrm{max} = eV_0.
 $$ {#eq:pho-kmax}
 
-The stopping potential is a measure of an energy: an electron with the energy $K_\mathrm{max} = \qty{1}{eV}$ stops at $V_0 = \qty{1}{V}$. In this section $V$ is the voltage that the source applies. Two different metals in contact also have a small voltage between them, the contact potential, which adds to $V$. Section 4 shows how Millikan measured it and took it into account.
+So the stopping potential is a measure of an energy. An electron with the energy $K_\mathrm{max} = \qty{1}{eV}$ stops at $V_0 = \qty{1}{V}$. In this section $V$ is the voltage that the source applies. But two different metals in contact also have a small voltage between them, the contact potential, and it adds to $V$. Section 4 shows how Millikan measured it and took it into account.
 
 ::: example ex:pho-reading (What a reading says)
 In a phototube the current stops at $V = \qty{-0.76}{V}$, and with $V = \qty{+5}{V}$ the meter reads $\qty{2.0}{\micro A}$. Find the largest speed of the electrons and the number of electrons that leave the cathode each second.
@@ -38,10 +38,10 @@ The current of a phototube with a potassium cathode in violet light of $\qty{404
 
 Two facts show in the plot. First, at large positive $V$ the current no longer grows: every electron that leaves the cathode reaches the anode. This largest current is the saturation current $I_\mathrm{s}$. It is proportional to the power of the light, panel (b): twice the power frees twice as many electrons each second. Second, the two curves reach zero at the same voltage. The stopping potential, and so the largest energy of the electrons, does not depend on the power of the light. Lenard saw both facts in 1902 over a wide range of the power of his arc lamp [@lenard1902].
 
-The current does not drop to zero at a sharp step. The electrons leave the metal with a range of energies and in a range of directions, and only the part of the energy that points from the cathode to the anode helps an electron against the field. A model shows the shape.
+Look at the curves near the stopping potential: the current does not drop to zero at a sharp step. This is because the electrons leave the metal with a range of energies and in a range of directions. Only the motion from the cathode towards the anode works against the field. So only the part of the energy in this motion counts. A model shows the shape.
 
 ::: derivation der:pho-retarding (The shape of the current near the stopping potential)
-Take a flat cathode and a flat anode, parallel and close. Let the electrons leave the cathode with kinetic energies spread evenly from 0 to $K_\mathrm{max}$, and with the directions of Lambert's law, in which the number of electrons per unit solid angle is proportional to $\cos\theta$, where $\theta$ is the angle from the normal. An electron with the energy $K$ at the angle $\theta$ has the energy $K\cos^2\theta$ in its motion along the normal, and only this part works against the field. With $u = \cos^2\theta$, Lambert's law makes $u$ evenly spread from 0 to 1. So an electron with the energy $K$ reaches the anode against the voltage $-|V|$ with the probability $1 - E/K$, where $E = e|V|$, if $K > E$. The mean of this probability over $K$ from $E$ to $K_\mathrm{max}$, with the weight $1/K_\mathrm{max}$, is
+Take a flat cathode and a flat anode, parallel and close. Let the electrons leave the cathode with kinetic energies spread evenly from 0 to $K_\mathrm{max}$. Let their directions follow Lambert's law. In it, the number of electrons per unit solid angle is proportional to $\cos\theta$, where $\theta$ is the angle from the normal. Only the motion along the normal works against the field. An electron with the energy $K$ at the angle $\theta$ has the energy $K\cos^2\theta$ in this motion. With $u = \cos^2\theta$, Lambert's law makes $u$ evenly spread from 0 to 1. Let $E = e|V|$. Then an electron with the energy $K$ reaches the anode against the voltage $-|V|$ with the probability $1 - E/K$, if $K > E$. The mean of this probability over $K$ from $E$ to $K_\mathrm{max}$, with the weight $1/K_\mathrm{max}$, is
 
 $$
 \frac{I}{I_\mathrm{s}} = 1 - x + x\ln x, \qquad x = \frac{e|V|}{K_\mathrm{max}},
@@ -50,7 +50,7 @@ $$ {#eq:pho-retarding}
 for $-V_0 \le V \le 0$. For $V \ge 0$, $I = I_\mathrm{s}$.
 :::
 
-At $x = 1$, @eq:pho-retarding gives $I = 0$, and its slope $\ln x$ is also zero there: the curve meets the axis without a corner. Near $-V_0$ the current is small for a range of voltages, and a meter with some noise reads it as zero a little before $-V_0$. This makes the stopping potential the hardest number of the experiment to read well. The model holds only for its assumptions. In a real tube the anode is smaller than the cathode, the field is not uniform, and the energies are not spread evenly, so the shape changes, but the curve still meets the axis smoothly.
+At $x = 1$, @eq:pho-retarding gives $I = 0$, and its slope $\ln x$ is also zero there: the curve meets the axis without a corner. So near $-V_0$ the current stays small over a range of voltages. A meter with some noise reads it as zero a little before $-V_0$. This makes the stopping potential the hardest number of the experiment to read well. The model holds only for its assumptions. In a real tube the anode is smaller than the cathode, and the field is not uniform. The energies are not spread evenly either. So the shape changes, but the curve still meets the axis smoothly.
 
 ## The colour of the light
 
@@ -76,7 +76,7 @@ The measurements of 1900 to 1916 give five results for a clean metal in a vacuum
 4. Below a threshold frequency $\nu_0$, which depends on the metal, no electrons leave, at any power.
 5. The electrons leave as soon as the light arrives. No delay has been measured, also in dim light, where the current is small.
 
-The first result is what a wave predicts. The other four are not, as the next section shows (@sec:pho-waves-fail).
+A wave theory of light predicts the first result. It does not predict the other four, as the next section shows (@sec:pho-waves-fail).
 
 ::: check chk:pho-observations
 1. The current of a phototube stops at $V = \qty{-1.5}{V}$. What is the largest kinetic energy of the electrons, in eV and in J?

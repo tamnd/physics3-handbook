@@ -1,0 +1,65 @@
+# F1, chapter 9, fig:pwl-hist-bins. A simulated sample from eq:pwl-tail with x_min = 1, as
+# figs/F1/f1-09-hist-bins.py: the histograms with bins of width 1 and with bins that grow by the factor sqrt(2), the fit
+# by least squares to the logarithms of each, and the dashed density of the samples. The reader sets the exponent of
+# the samples and the size of the sample, the first n values of the sample of the still. The readouts give the exponent
+# from each histogram and the maximum-likelihood exponent of eq:pwl-mle with its standard uncertainty. At the start
+# values, alpha = 2.5 and n = 1000, the picture is the still picture.
+inputs:
+  - key: a
+    label:
+      en: "Exponent of the samples, <var>α</var>"
+      vi: "Số mũ của các mẫu, <var>α</var>"
+    min: 1.5
+    max: 3.5
+    step: 0.1
+    start: 2.5
+  - key: n
+    label:
+      en: "Size of the sample, <var>n</var>"
+      vi: "Cỡ mẫu, <var>n</var>"
+    min: 50
+    max: 1000
+    step: 50
+    start: 1000
+readout:
+  - key: lin
+    label:
+      en: "exponent from the linear bins"
+      vi: "số mũ từ các khoảng đều"
+    unit: ""
+    digits: 2
+  - key: logb
+    label:
+      en: "exponent from the log bins"
+      vi: "số mũ từ các khoảng logarit"
+    unit: ""
+    digits: 2
+  - key: mle
+    label:
+      en: "maximum-likelihood exponent, <var>α̂</var>"
+      vi: "số mũ hợp lí cực đại, <var>α̂</var>"
+    unit: ""
+    digits: 2
+  - key: u
+    label:
+      en: "standard uncertainty of <var>α̂</var>"
+      vi: "độ bất định chuẩn của <var>α̂</var>"
+    unit: ""
+    digits: 2
+say:
+  mle-near:
+    en: "The samples have the exponent {a}. Linear bins give {lin} and log bins {logb}. The maximum likelihood gives {mle} ± {u}, within two uncertainties of {a}."
+    vi: "Các mẫu có số mũ {a}. Các khoảng đều cho {lin} và các khoảng logarit cho {logb}. Hợp lí cực đại cho {mle} ± {u}, cách {a} không quá hai độ bất định."
+checks:
+  # The start values: sec:pwl-likelihood, linear bins give 1.66, log bins 2.38 and the maximum likelihood 2.47 +- 0.05
+  - in: {}
+    out: {lin: 1.6604030890813553, logb: 2.3819379915578605, mle: 2.473304373014897, u: 0.0465899750541339, say: mle-near}
+  # The first 50 values: the linear bins give less than 1, the maximum likelihood 2.27 +- 0.18
+  - in: {n: 50}
+    out: {lin: 0.9141211941379975, logb: 1.8622779626209864, mle: 2.272057476645025, u: 0.1798960935589491, say: mle-near}
+  # The exponent 2 with the same random numbers: (mle - 1)/(alpha - 1) is the same for every alpha, 0.982
+  - in: {a: 2}
+    out: {lin: 0.9151087052204652, logb: 1.9158937114501382, mle: 1.9822029153432628, u: 0.031059983369422537, say: mle-near}
+  # The exponent 3.5: the tail is short, and the linear bins come closer, 3.21
+  - in: {a: 3.5}
+    out: {lin: 3.2083112490919348, logb: 3.435079911052122, mle: 3.4555072883581555, u: 0.0776499584235563, say: mle-near}

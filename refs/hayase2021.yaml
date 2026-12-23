@@ -1,0 +1,10 @@
+key: hayase2021
+type: report
+authors: [Yumino Hayase, Hitoshi Aonuma, Satoshi Takahara, Takahiro Sakaue, Shun'ichi Kaneko, Hiizu Nakanishi]
+title: "Fold analysis of crumpled sheet using micro computed tomography"
+publisher: arXiv
+number: "2107.13836"
+year: 2021
+url: https://arxiv.org/abs/2107.13836
+open: true
+note: A preprint, not yet refereed in the form read here. Square sheets of tracing paper of side 50, 100, 200 and 300 mm, crumpled by hand, left 7 days to settle and scanned by X-ray micro-CT. The mass against the radius of gyration of the balls gives the mass fractal dimension D_M = 2.7 +- 0.1, and box counting inside each ball gives 2.5 to 2.8. Earlier work found the radius of a ball growing as L^alpha with alpha between 0.80 and 0.95 for paper and aluminium foil.

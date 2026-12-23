@@ -50,7 +50,7 @@ phbFigure("frc-push-box", (function () {
       f(bx - uy * w) + "," + f(by + ux * w) + " " + f(bx + uy * w) + "," + f(by - ux * w) + '"' + (extra || "") + "/>";
   }
   function sym(s, i) {   // an italic symbol with an italic subscript
-    return '<tspan class="it">' + s + '</tspan><tspan class="sub it" dy="3">' + i + '</tspan><tspan dy="-3"></tspan>';
+    return '<tspan class="it">' + s + '</tspan><tspan class="sub it" dy="3">' + i + '</tspan><tspan dy="-3">\u200b</tspan>';
   }
   var WIDE = ' style="stroke-width:1.8"';
   var GREY = ' style="stroke-width:1.3;stroke:var(--ink-3, #6b6b6b);fill:var(--ink-3, #6b6b6b)"';

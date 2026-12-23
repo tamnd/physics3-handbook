@@ -117,7 +117,7 @@ phbFigure("biotsavart", (function () {
       });
       out.push(ln("axis", GX0, GY0, GX1 + 12, GY0), ln("axis", GX0, GY0, GX0, GY(1.1) - 8));
       out.push(tx("lab", GX1 + 14, GY0 - 4, it("θ"), "start"));
-      out.push(tx("lab", GX0, GY(1.1) - 13, "d" + it("B") + "/d" + it("B") + '<tspan class="sub" dy="3">max</tspan><tspan dy="-3"></tspan>'));
+      out.push(tx("lab", GX0, GY(1.1) - 13, "d" + it("B") + "/d" + it("B") + '<tspan class="sub" dy="3">max</tspan><tspan dy="-3">\u200b</tspan>'));
       var c = [];
       for (k = 0; k <= 180; k += 2) c.push([GX(k), GY(Math.sin(k * Math.PI / 180))]);
       out.push(pl("path", c));
