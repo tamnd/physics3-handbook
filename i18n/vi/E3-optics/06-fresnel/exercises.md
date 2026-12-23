@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/E3-optics/06-fresnel/exercises.md
-source_hash: "2a035853"
+source_hash: "e2f5e70c"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Dùng @eq:frs-p và @eq:frs-rt để chứng tỏ rằng $R_\mathrm{p} + T_\math
 Kính hai lớp gồm hai tấm thủy tinh có $n = 1{,}5168$, giữa hai tấm là không khí (@fig:frs-exr-window). Ánh sáng chiếu tới dọc theo pháp tuyến. (a) Bỏ qua các lần nảy giữa các bề mặt, tìm tỉ lệ đi qua cả bốn bề mặt. (b) Tính cả mọi lần nảy, $N$ tấm cho qua $T_N = (1 - R)/(1 + (2N - 1)R)$, với $R$ là độ phản xạ của một bề mặt. Tìm $T_2$ và tỉ lệ mà cửa sổ phản xạ. (c) Căn phòng được chiếu sáng ở \qty{300}{lx}, còn đường phố ban đêm ở \qty{2}{lx}. So sánh ánh sáng của ảnh căn phòng trên cửa sổ với ánh sáng từ đường phố.
 
 ::: figure fig:frs-exr-window {fig=e3-06-exr-window width=0.8}
-Kính hai lớp nhìn từ bên cạnh: hai tấm thủy tinh với khe không khí ở giữa. Chùm sáng gặp tấm thứ nhất dọc theo pháp tuyến. Ở mỗi bề mặt trong bốn bề mặt, một phần ánh sáng phản xạ, và một phần của ánh sáng đó lại nảy ngược lại. Các chùm được vẽ tách nhau cho dễ nhìn.
+Kính hai lớp nhìn từ bên cạnh: hai tấm thủy tinh với khe không khí ở giữa. Chùm sáng gặp tấm thứ nhất dọc theo pháp tuyến, nhưng hình vẽ chùm nghiêng đi để các chùm tách nhau. Ở mỗi bề mặt trong bốn bề mặt, một phần ánh sáng phản xạ, và một phần ánh sáng đó lại nảy ngược lại.
 :::
 :::
 
@@ -64,6 +64,6 @@ Kính hai lớp nhìn từ bên cạnh: hai tấm thủy tinh với khe không k
 Chồng $N$ tấm thủy tinh, $n = 1{,}5168$, đặt trong chùm sáng tới vuông góc, giữa các tấm là không khí (@fig:frs-exr-plates). (a) Lấy tổng chuỗi các lần nảy bên trong một tấm, và chứng tỏ rằng tấm cho qua $(1 - R)/(1 + R)$. (b) Tính cả mọi lần nảy, chồng tấm cho qua $T_N = (1 - R)/(1 + (2N - 1)R)$. Tìm $T_N$ với $N = 1$, 2, 4 và 8, và so sánh với $(1 - R)^{2N}$. (c) Cần bao nhiêu tấm để ánh sáng giảm một nửa, khi tính và khi không tính các lần nảy?
 
 ::: figure fig:frs-exr-plates {fig=e3-06-exr-plates width=0.8}
-Chồng bốn tấm thủy tinh trong chùm sáng. Mỗi bề mặt trong tám bề mặt phản xạ một phần ánh sáng. Một phần ánh sáng phản xạ nảy ngược về phía cảm biến và cộng vào ánh sáng đi qua.
+Chồng bốn tấm thủy tinh trong chùm sáng. Mỗi bề mặt trong tám bề mặt phản xạ một phần ánh sáng. Một phần ánh sáng phản xạ nảy ngược về phía cảm biến và cộng vào ánh sáng đi qua. Hình vẽ chùm sáng nghiêng đi để các chùm tách nhau.
 :::
 :::

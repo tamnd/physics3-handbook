@@ -48,7 +48,7 @@ Light in glass, $n = 1.5168$, meets the surface to air along the normal. (a) Fin
 Double glazing has two sheets of glass with $n = 1.5168$, with air between them (@fig:frs-exr-window). Light meets it along the normal. (a) Leave out the bounces between surfaces, and find the fraction that passes all four surfaces. (b) With all the bounces, $N$ sheets pass $T_N = (1 - R)/(1 + (2N - 1)R)$, where $R$ is the reflectance of one surface. Find $T_2$ and the fraction that the window reflects. (c) A room is lit at \qty{300}{lx}, and the street at night at \qty{2}{lx}. Compare the light of the image of the room on the window with the light that comes from the street.
 
 ::: figure fig:frs-exr-window {fig=e3-06-exr-window width=0.8}
-Double glazing seen from the side: two sheets of glass with an air gap between them. A beam meets the first sheet along the normal. At each of the four surfaces part of the light reflects, and part of the reflected light bounces back again. The beams are drawn apart for clarity.
+Double glazing seen from the side: two sheets of glass with an air gap between them. A beam meets the first sheet along the normal, but the figure tilts it so that the beams stand apart. At each of the four surfaces part of the light reflects, and part of the reflected light bounces back again.
 :::
 :::
 
@@ -60,6 +60,6 @@ Sunlight falls on a calm lake, $n = 1.3334$. (a) With the Sun high, the light me
 A stack of $N$ plates of glass, $n = 1.5168$, stands in a beam at normal incidence, with air between the plates (@fig:frs-exr-plates). (a) Sum the series of bounces inside one plate, and show that it passes $(1 - R)/(1 + R)$. (b) With all the bounces, the stack passes $T_N = (1 - R)/(1 + (2N - 1)R)$. Find $T_N$ for $N = 1$, 2, 4 and 8, and compare with $(1 - R)^{2N}$. (c) How many plates halve the light, with and without the bounces?
 
 ::: figure fig:frs-exr-plates {fig=e3-06-exr-plates width=0.8}
-A stack of four glass plates in a beam. Each of the eight surfaces reflects part of the light. Some of the reflected light bounces back toward the sensor and adds to the light that passes.
+A stack of four glass plates in a beam. Each of the eight surfaces reflects part of the light. Some of the reflected light bounces back toward the sensor and adds to the light that passes. The figure tilts the beam so that the beams stand apart.
 :::
 :::
