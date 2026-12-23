@@ -7172,6 +7172,22 @@ symbols:
     macro: '\delta Q_\mathrm{rev}'
     meaning: a small heat on a reversible path
     volume: T1
+  - latex: 'S_\mathrm{made}'
+    macro: 'S_\mathrm{made}'
+    meaning: the entropy made, the sum over all bodies that take part
+    volume: T1
+  - latex: 'W_\mathrm{lost}'
+    macro: 'W_\mathrm{lost}'
+    meaning: the work lost, the temperature of the surroundings times the entropy made
+    volume: T1
+  - latex: 'Q_\mathrm{melt}'
+    macro: 'Q_\mathrm{melt}'
+    meaning: the heat that melted the ice in the lab
+    volume: T1
+  - latex: 'C_\mathrm{fl}'
+    macro: 'C_\mathrm{fl}'
+    meaning: the heat capacity of the flask in the lab
+    volume: T1
   - latex: 'Q_i'
     macro: 'Q_i'
     meaning: 'the heat that a system takes from the body number $i$'
