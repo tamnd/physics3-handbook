@@ -916,6 +916,9 @@ symbols:
     meaning: the turns on each metre of a solenoid
     volume: E1
     local:
+      # F2 chapter 10, Goodness of fit
+      - scope: F2/10-goodness-of-fit
+        meaning: 'the number of points of a fit'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the number of results'
@@ -1227,6 +1230,9 @@ symbols:
     meaning: the capacitance
     volume: E1
     local:
+      # F2 chapter 10, Goodness of fit
+      - scope: F2/10-goodness-of-fit
+        meaning: 'the coefficient of the quadratic term'
       - scope: E1/09-magnetism-in-matter
         meaning: the Curie constant
       - scope: M2/01-harmonic-oscillator
@@ -1522,6 +1528,9 @@ symbols:
     concept: lr-circuit
     volume: E1
     local:
+      # F2 chapter 10, Goodness of fit
+      - scope: F2/10-goodness-of-fit
+        meaning: 'the decay time of the amplitude of the sound'
       - scope: E1/10-faraday-law
         meaning: a time constant
       - scope: M2
@@ -3955,6 +3964,9 @@ symbols:
     meaning: the radius of a body
     volume: F3
     local:
+      # F2 chapter 10, Goodness of fit
+      - scope: F2/10-goodness-of-fit
+        meaning: 'the number of runs of one sign among the residuals'
       # F2 chapter 6, Propagation of uncertainty
       - scope: F2/06-propagation
         meaning: 'the mean radius of the Earth'
@@ -5247,6 +5259,10 @@ symbols:
     macro: 'n_\mathrm{p}'
     meaning: 'the refractive index of the plastic of a disc'
     volume: Q1
+    local:
+      # F2 chapter 10, Goodness of fit
+      - scope: F2/10-goodness-of-fit
+        meaning: 'the number of free parameters of a fit'
   - latex: 'u_d'
     macro: 'u_d'
     meaning: 'the standard uncertainty of the spacing $d$'
@@ -6609,6 +6625,34 @@ symbols:
     volume: F2
   - latex: 'u_\mathrm{eff}'
     meaning: 'the effective standard uncertainty of a point with errors in $x$ and $y$'
+    volume: F2
+  # F2 Measurement and Uncertainty, chapter 10
+  - latex: 'z_i'
+    meaning: 'the normalized residual of the $i$th point, $d_i/u(y_i)$'
+    volume: F2
+  - latex: '\chi^2/\nu'
+    meaning: 'the reduced chi-square'
+    volume: F2
+  - latex: '\varphi_\nu'
+    meaning: 'the chi-square density with $\nu$ degrees of freedom'
+    volume: F2
+  - latex: '\chi^2_\mathrm{obs}'
+    meaning: 'the chi-square found by a fit'
+    volume: F2
+  - latex: 'n_+'
+    meaning: 'the number of positive residuals'
+    volume: F2
+  - latex: 'n_-'
+    meaning: 'the number of negative residuals'
+    volume: F2
+  - latex: '\Delta\chi^2'
+    meaning: 'the drop of $\chi^2$ when a parameter is added'
+    volume: F2
+  - latex: 's_\mathrm{pe}'
+    meaning: 'the pure-error standard deviation from repeated readings'
+    volume: F2
+  - latex: 'L_p'
+    meaning: 'the sound pressure level of the glass, in decibels'
     volume: F2
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 8
   - latex: 'c_0'
