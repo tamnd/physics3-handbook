@@ -6,7 +6,7 @@ The chapter opening asked how fast a raindrop falls. With no air, a drop from a 
 
 ## Four cases against one
 
-Go back to the Predict of the chapter opening. A stack of four nested cases has the same size and shape as one case, because the cases fit inside each other. The air meets the same outline, so the stack has the same drag factor $b$. But it has four times the mass, and so four times the weight.
+Go back to the Predict of the chapter opening. A stack of four nested cases has the same size and shape as one case, because the cases fit inside each other. The air meets the same outline, so the stack has the same drag factor $b$, but four times the mass and four times the weight.
 
 So how fast does the stack fall? At its terminal speed each body falls with the drag equal to its weight. The stack needs four times the drag, and by @eq:drg-quadratic twice the speed gives four times the drag. So the stack falls at twice the speed of one case, not four times as fast and not at the same speed. @fig:drg-stacked shows the forces at the terminal speed.
 
@@ -34,13 +34,13 @@ Check: the results lie close to the estimate. The simulated readings of the lab 
 
 ## Raindrops
 
-A falling raindrop is not shaped like a teardrop. A small drop is a round ball of water, and a large drop is flattened at its base, as @fig:drg-drop-shapes shows. Take a small drop as a ball. A drop twice as wide has eight times the volume, and so eight times the mass. Its cross-section, the circle that faces the air, has only four times the area.
+A falling raindrop is not shaped like a teardrop. A small drop is a round ball of water, and a large drop is flattened at its base, as @fig:drg-drop-shapes shows. Take a small drop as a ball: a drop twice as wide has eight times the volume, and so eight times the mass. Its cross-section, the circle that faces the air, has only four times the area.
 
 ::: figure fig:drg-drop-shapes {fig=s14-11-drop-shapes width=0.9}
 The shapes of falling raindrops of three sizes, drawn to one scale. Look at how the base of the drop flattens as the drop gets larger.
 :::
 
-The drag factor of a small ball grows with its cross-section. For a ball in air, $b$ is about \qty{0.30}{kg/m^3} times the area of the cross-section. Volume M1 explains this value in its Chapter 4. So the drop twice as wide has four times the drag factor and eight times the weight. Its terminal speed is $\sqrt{8/4} = \sqrt{2}$ times larger. In this model, larger drops fall faster.
+The drag factor of a small ball grows with its cross-section. For a ball in air, $b$ is about \qty{0.30}{kg/m^3} times the area of the cross-section. Volume M1 explains this value in its Chapter 4. So the drop twice as wide has four times the drag factor and eight times the weight. Its terminal speed is $\sqrt{8/4} = \sqrt{2}$ times larger, so in this model larger drops fall faster.
 
 ::: example ex:drg-raindrop (The terminal speed of a raindrop)
 A raindrop is a ball of water of radius $r = \qty{1.0}{mm}$. Water has a mass of \qty{1000}{kg} for each cubic metre. Find the terminal speed of the drop in the model of a ball.
@@ -58,7 +58,7 @@ $$ v_t = \sqrt{\frac{m g}{b}} = \qty{6.60}{m/s} . $$
 
 Units: $\mathrm{kg/m^3} \times \mathrm{m^2} = \mathrm{kg/m}$, the unit of $b$; and $\sqrt{\mathrm{N}/(\mathrm{kg/m})} = \mathrm{m/s}$.
 
-Check: Gunn and Kinzer measured \qty{6.49}{m/s} for drops \qty{2.0}{mm} across [@gunn1949]. The model is 1.7 percent too high.
+Check: Gunn and Kinzer measured \qty{6.49}{m/s} for drops \qty{2.0}{mm} across [@gunn1949], so the model is 1.7 percent too high.
 :::
 
 In 1949 Ross Gunn and Gilbert Kinzer let single drops of water fall through still air and timed them [@gunn1949]. They measured drops from \qty{0.1}{mm} to \qty{5.8}{mm} across, with an uncertainty below 0.7 percent. @fig:drg-raindrops plots their terminal speeds with the model of a ball.

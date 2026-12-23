@@ -8,7 +8,7 @@ If you have held your hand out of the window of a moving car, you felt the air p
 
 Air is made of molecules that fill the space around a body. A moving body must push the air in front of it out of its way, and the air pushes back on the body (@sec:ffa-air). This force of the air on a body that moves through it is the **drag force**, $F_D$, or the drag for short. It points against the velocity of the body relative to the air.
 
-The words "relative to the air" matter. On a still day, the drag on a car points backward along the road. A cyclist who rides into a head wind feels more drag than on a still day at the same speed. A feather in a gust can even feel a drag that pushes it forward. In this chapter the air is still, so the drag points against the velocity of the body.
+The words "relative to the air" matter: on a still day, the drag on a car points backward along the road. A cyclist who rides into a head wind feels more drag than on a still day at the same speed. A feather in a gust can even feel a drag that pushes it forward. In this chapter the air is still, so the drag points against the velocity of the body.
 
 The drag depends on the shape of the body and on the way it faces the air. @fig:drg-hand-window shows the hand in the window at one speed. Held flat, it slices through the air, and the drag is small. With the palm forward, it must push a large area of air aside, and the drag is much larger.
 
