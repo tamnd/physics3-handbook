@@ -1,15 +1,15 @@
 ---
 title: Những sai lầm thường gặp về ánh sáng và kính thiên văn
 source: content/A1-astronomy/04-light-and-telescopes/07-tel-misconceptions.md
-source_hash: "368f12d9"
+source_hash: "dea6699e"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Ánh sáng từ bầu trời và các kính thiên văn thu nó đi kèm nhiều ý nghĩ sai. Mỗi khung dưới đây nêu một ý nghĩ thường gặp, nói vì sao nó sai và chỉ ra mục giải quyết nó.
+Nhiều ý nghĩ sai về ánh sáng và kính thiên văn nghe có vẻ đúng, vì chúng đến từ đời thường. Mỗi khung dưới đây nêu một ý nghĩ thường gặp, nói vì sao nó sai và chỉ ra mục giải quyết nó.
 
 ::: misconception mis:tel-magnify (Kính thiên văn dùng để phóng đại)
-"Kính thiên văn tốt nhất là kính phóng đại nhiều nhất." Độ phóng đại của một kính thiên văn do thị kính quyết định, và một thị kính mới có thể nâng nó lên bao nhiêu tùy ý. Vì vậy nó nói rất ít về kính thiên văn, và một độ phóng đại lớn cũng phóng to vết nhòe của không khí [@fraknoi2022, Section 6.1]. Các ngôi sao vẫn là những điểm sáng ở mọi độ phóng đại. Hai việc chính của một kính thiên văn là gom ánh sáng và phân giải các chi tiết nhỏ. Một gương rộng $\qty{8.4}{m}$ gom ánh sáng nhiều gấp 1,44 triệu lần một con mắt có đồng tử rộng $\qty{7}{mm}$. Theo @eq:tel-gain, nó cho thấy những ngôi sao mờ hơn 15,4 cấp sao, @sec:tel-light-gathering.
+"Kính thiên văn tốt nhất là kính phóng đại nhiều nhất." Thị kính quyết định độ phóng đại, và một thị kính mới có thể nâng nó lên bao nhiêu tùy ý. Vì vậy độ phóng đại nói rất ít về kính thiên văn, và một độ phóng đại lớn cũng phóng to vết nhòe của không khí [@fraknoi2022, Section 6.1]. Các ngôi sao vẫn là những điểm sáng ở mọi độ phóng đại. Hai việc chính của một kính thiên văn là gom ánh sáng và phân giải các chi tiết nhỏ. Một gương rộng $\qty{8.4}{m}$ gom ánh sáng nhiều gấp 1,44 triệu lần một con mắt có đồng tử rộng $\qty{7}{mm}$. Theo @eq:tel-gain, nó cho thấy những ngôi sao mờ hơn 15,4 cấp sao, @sec:tel-light-gathering.
 :::
 
 ::: misconception mis:tel-magnitude-bigger (Cấp sao lớn hơn nghĩa là sao sáng hơn)
@@ -17,7 +17,7 @@ reviewed_by: ""
 :::
 
 ::: misconception mis:tel-twinkle (Các ngôi sao nhấp nháy vì ánh sáng của chúng đập theo nhịp)
-"Một ngôi sao nhấp nháy vì nó chập chờn như một ngọn lửa." Ánh sáng của một ngôi sao đều đặn, và sự nhấp nháy đến từ không khí. Những ô không khí rộng từ vài xentimét đến một hai mét, ấm hơn hoặc lạnh hơn không khí xung quanh, trôi theo gió và làm ánh sáng lệch đi một chút. Một ngôi sao ở xa đến mức ánh sáng của nó tới mắt thành một chùm tia mảnh, và các ô chuyển động làm nó lệch vào mắt rồi lệch ra khỏi mắt. Một hành tinh có một đĩa nhỏ, và nhiều chùm tia từ nó tới mắt. Khi một chùm trượt đi, các chùm khác vẫn tới, nên một hành tinh sáng đều hơn, @fig:tel-mis-twinkle. Ở trên không khí, các ngôi sao không nhấp nháy [@fraknoi2022, Sections 6.2 and 6.5]. Chính các ô đó làm nhòe ảnh của các kính thiên văn lớn trên mặt đất, @sec:tel-resolution.
+"Một ngôi sao nhấp nháy vì nó chập chờn như một ngọn lửa." Ánh sáng của một ngôi sao đều đặn, và sự nhấp nháy đến từ không khí. Những ô không khí rộng từ vài xentimét đến một hai mét trôi theo gió. Chúng ấm hơn hoặc lạnh hơn không khí xung quanh, nên làm ánh sáng lệch đi một chút. Một ngôi sao ở xa đến mức ánh sáng của nó tới mắt thành một chùm tia mảnh. Các ô chuyển động làm chùm tia này lệch vào mắt rồi lệch ra khỏi mắt. Một hành tinh có một đĩa nhỏ, và nhiều chùm tia từ nó tới mắt. Khi một chùm trượt đi, các chùm khác vẫn tới, nên một hành tinh sáng đều hơn, @fig:tel-mis-twinkle. Ở trên không khí, các ngôi sao không nhấp nháy [@fraknoi2022, Sections 6.2 and 6.5]. Chính các ô đó làm nhòe ảnh của các kính thiên văn lớn trên mặt đất, @sec:tel-resolution.
 :::
 
 ::: figure fig:tel-mis-twinkle {fig=a1-04-mis-twinkle width=0.9}
@@ -29,11 +29,11 @@ reviewed_by: ""
 :::
 
 ::: figure fig:tel-mis-closer {fig=a1-04-mis-closer width=0.9}
-Các khoảng cách tính từ mặt đất trên một thang lôgarit: Hubble ở $\qty{483}{km}$, Mặt Trăng ở $\qty{384400}{km}$, điểm L2, nơi JWST quay quanh, ở $\qty{1.5e6}{km}$, Mặt Trời ở $\qty{1}{au}$ và Alpha Centauri ở 4,4 năm ánh sáng.
+Các khoảng cách tính từ mặt đất trên một thang lôgarit. Hubble ở $\qty{483}{km}$, Mặt Trăng ở $\qty{384400}{km}$, và điểm L2, nơi JWST quay quanh, ở $\qty{1.5e6}{km}$. Mặt Trời ở $\qty{1}{au}$ và Alpha Centauri ở 4,4 năm ánh sáng.
 :::
 
 ::: misconception mis:tel-inverse-distance (Ánh sáng sao giảm theo khoảng cách)
-"Một ngôi sao xa gấp đôi trông sáng bằng một nửa." Ánh sáng của một ngôi sao trải ra trên một mặt cầu, và diện tích của mặt cầu tăng theo bình phương bán kính của nó. Vì vậy theo @eq:tel-inverse-square, thông lượng giảm theo $1/r^2$. Một ngôi sao xa gấp đôi gửi tới một phần tư thông lượng, không phải một nửa. Tính theo cấp sao, nó mờ hơn $2{,}5\log_{10} 4 = 1{,}505$, gấp đôi con số $0{,}753$ mà một sự giảm theo $1/r$ sẽ cho. Xa gấp mười lần nghĩa là một phần trăm thông lượng, mờ hơn 5 cấp sao, @sec:tel-flux-and-luminosity.
+"Một ngôi sao xa gấp đôi trông sáng bằng một nửa." Ánh sáng của một ngôi sao trải ra trên một mặt cầu, có diện tích tăng theo bình phương bán kính. Vì vậy theo @eq:tel-inverse-square, thông lượng giảm theo $1/r^2$. Một ngôi sao xa gấp đôi gửi tới một phần tư thông lượng, không phải một nửa. Tính theo cấp sao, nó mờ hơn $2{,}5\log_{10} 4 = 1{,}505$, gấp đôi con số $0{,}753$ mà một sự giảm theo $1/r$ sẽ cho. Xa gấp mười lần nghĩa là một phần trăm thông lượng, mờ hơn 5 cấp sao, @sec:tel-flux-and-luminosity.
 :::
 
 ::: misconception mis:tel-radio-sound (Kính thiên văn vô tuyến nghe âm thanh)

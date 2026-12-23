@@ -12,6 +12,15 @@ title: Summary
 - An opening of width $a$ spreads light by the angle $\lambda/a$. The rays are enough when $a^2 \gg \lambda L$: a door, a pupil and a wide slit in everyday light, but not a hair or a slit of \qty{0.05}{mm}.
 - The visible band reaches from about \qty{380}{nm} to about \qty{750}{nm}, or from about \qty{790}{THz} to about \qty{400}{THz}, with $c = \lambda\nu$. Red light of \qty{650}{nm} has the frequency \qty{461}{THz} and the period \qty{2.17}{fs}.
 
+- Light is an electromagnetic wave of the fields $\mathbf{E}$ and $\mathbf{B}$, with $B_0 = E_0/c$. Its irradiance, the mean power on each square metre, is $I = \tfrac{1}{2}c\varepsilon_0E_0^2$. Sunlight above the air, \qty{1361}{W/m^2}, has $E_0 = \qty{1.01}{kV/m}$, and a pointer of \qty{1}{mW} in a beam of \qty{1}{mm} has \qty{979}{V/m}.
+- A detector of light is a square-law detector: it follows the mean of $E^2$ over many periods, so it measures the irradiance and loses the phase. The eye focuses a parallel beam to a spot of some tens of micrometres, which is why a pointer is more dangerous than its irradiance suggests.
+- Light gives its energy in photons of $h\nu$, \qty{1.91}{eV} for \qty{650}{nm}. A pointer of \qty{1}{mW} sends $3.3 \times 10^{15}$ photons each second. In weak light the photons arrive one by one, and their dots build up the fringes of the wave.
+- In matter light moves at $v = c/n$, with the refractive index $n$: 1.0003 for air, 1.333 for water and 1.52 for glass. The frequency stays the same at a boundary, and the wavelength falls to $\lambda/n$.
+- The optical path $L_\mathrm{opt} = \sum n_i d_i$ gives the time $L_\mathrm{opt}/c$ and the number of waves $L_\mathrm{opt}/\lambda$ on a path. A fibre delays a signal by \qty{4.9}{\micro s} for each kilometre.
+- For non-polar materials $n \approx \sqrt{\kappa}$. Polar liquids such as water break the rule, because their molecules follow a slow field but not the field of light.
+- Photometry weights the power by $V(\lambda)$, with $K_\mathrm{cd} = \qty{683}{lm/W}$ at \qty{540}{THz}. The lumen measures the luminous flux, the lux the illuminance and the candela the luminous intensity. A watt of red light of \qty{650}{nm} gives \qty{73}{lm}, and a watt of green light of \qty{532}{nm} gives \qty{604}{lm}.
+- A small source gives $E_\mathrm{v} = I_\mathrm{v}\cos\theta/r^2$. The simulated torch lab finds $I_\mathrm{v} = \qty{27.8}{cd} \pm \qty{0.4}{cd}$ and an effective source point of $\qty{8}{mm} \pm \qty{3}{mm}$ inside the torch, and a sensor that falls below the cosine law at large angles.
+
 ## Symbols
 
 | Symbol | Meaning | Section |
@@ -30,3 +39,19 @@ title: Summary
 | $\omega$ | the angular speed of the turning mirror | @sec:lit-speed |
 | $\theta$ | the angle by which the mirror turns; an angle of spread | @sec:lit-speed |
 | $\nu$ | the frequency of light | @sec:lit-waves |
+| $\mathbf{E}$, $\mathbf{B}$, $E_0$, $B_0$ | the fields of the wave and their amplitudes | @sec:lit-em-wave |
+| $I$ | the irradiance | @sec:lit-em-wave |
+| $P$, $A$ | the power of a beam and the area that it falls on | @sec:lit-em-wave |
+| $h$ | the Planck constant | @sec:lit-em-wave |
+| $n$ | the refractive index | @sec:lit-matter |
+| $v$ | the speed of light in a material | @sec:lit-matter |
+| $\lambda_n$ | the wavelength in a material | @sec:lit-matter |
+| $L_\mathrm{opt}$ | the optical path length | @sec:lit-matter |
+| $\kappa$ | the dielectric constant | @sec:lit-matter |
+| $V(\lambda)$ | the luminous efficiency function of the eye | @sec:lit-measuring |
+| $K$, $K_\mathrm{cd}$ | the luminous efficacy, and its fixed value at \qty{540}{THz} | @sec:lit-measuring |
+| $\Phi_\mathrm{v}$ | the luminous flux | @sec:lit-measuring |
+| $E_\mathrm{v}$ | the illuminance | @sec:lit-measuring |
+| $I_\mathrm{v}$ | the luminous intensity | @sec:lit-measuring |
+| $r$, $r_0$ | the distance from a lamp, and the distance of its effective source point | @sec:lit-torch-lab |
+| $E_\mathrm{b}$ | the background illuminance | @sec:lit-torch-lab |

@@ -34,7 +34,7 @@ BOOK = {"404.6565", "435.8335", "546.0750", "576.9610", "579.0670"}
 def fetch() -> list[dict]:
     path = os.path.join(RAW, "hg-i-380-700.csv")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as f:
             f.write(r.read())
     with open(path, newline="", encoding="utf-8") as f:

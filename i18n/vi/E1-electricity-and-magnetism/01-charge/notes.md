@@ -18,7 +18,7 @@ Từ lần sửa đổi SI năm 2019, điện tích nguyên tố là chính xác
 
 ## Đi tiếp về đâu
 
-Chương 2 thay lực giữa hai điện tích bằng điện trường, do một điện tích tạo ra tại mọi điểm của không gian. Chương 3 suy ra kết quả mà phép thử của Cavendish dựa vào: bên trong một vỏ dẫn điện kín không có điện trường, một hệ quả của định luật Gauss và luật bình phương nghịch đảo. Chương 2 giải thích sự đánh thủng không khí mà @sec:chg-balloon-lab dùng đến. Sự nhiễm điện do tiếp xúc, tức là vật lí của dãy ma sát điện, là một lĩnh vực nghiên cứu riêng [@lacks2019].
+Chương 2 thay lực giữa hai điện tích bằng điện trường, do một điện tích tạo ra tại mọi điểm của không gian. Chương 3 suy ra kết quả mà phép thử của Cavendish dựa vào: bên trong một vỏ dẫn điện kín không có điện trường, một hệ quả của định luật Gauss và định luật tỉ lệ nghịch với bình phương khoảng cách. Chương 2 giải thích sự đánh thủng không khí mà @sec:chg-balloon-lab dùng đến. Sự nhiễm điện do tiếp xúc, tức là vật lí của dãy ma sát điện, là một lĩnh vực nghiên cứu riêng [@lacks2019].
 
 ## Các sách khác
 

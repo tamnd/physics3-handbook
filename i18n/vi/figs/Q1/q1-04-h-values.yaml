@@ -1,0 +1,7 @@
+# The labels of figs/Q1/q1-04-h-values.py in Vietnamese.
+'exact': 'chính xác'
+'Planck 1901': 'Planck 1901'
+'Millikan 1916': 'Millikan 1916'
+'fit, exact $e$': 'khớp, $e$ chính xác'
+'fit, Millikan''s $e$': 'khớp, $e$ của Millikan'
+'A horizontal axis of h from 6.5 to 6.8 times 10 to the minus 34 joule seconds, with four rows of dots. From top to bottom: Planck 1901 at 6.55; Millikan 1916 with his e at 6.569; this fit of his data with the exact e at 6.683 with an error bar from 6.592 to 6.774; and the fit with Millikan''s e at 6.642 with an error bar of the same length. A vertical dashed line at 6.626 is labelled exact.': 'Một trục nằm ngang của h từ 6,5 đến 6,8 nhân 10 mũ âm 34 jun giây, với bốn hàng chấm. Từ trên xuống dưới: Planck 1901 tại 6,55; Millikan 1916 với e của ông tại 6,569; phép khớp này cho số liệu của ông với e chính xác tại 6,683, với một thanh sai số từ 6,592 đến 6,774; và phép khớp với e của Millikan tại 6,642, với một thanh sai số cùng độ dài. Một đường nét đứt thẳng đứng tại 6,626 có nhãn chính xác.'

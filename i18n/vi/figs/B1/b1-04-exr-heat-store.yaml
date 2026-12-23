@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-04-exr-heat-store.py in Vietnamese.
+'no evaporation': 'không bay hơi'
+'half evaporated': 'bay hơi một nửa'
+? 'A graph of the rise of the temperature of the body in kelvins, from 0 to 5, against the time in minutes, from 0 to 30. Two straight lines start at the origin. The steeper one, labelled no evaporation, reaches 4.65 kelvins at 30 minutes. The other, labelled half evaporated, reaches 2.3 kelvins at 30 minutes. A dashed horizontal line at 2 kelvins crosses the steeper line near 13 minutes and the other near 26 minutes.'
+: 'Một đồ thị của độ tăng nhiệt độ của cơ thể tính bằng kelvin, từ 0 tới 5, theo thời gian tính bằng phút, từ 0 tới 30. Hai đường thẳng bắt đầu ở gốc toạ độ. Đường dốc hơn, được ghi không bay hơi, đạt 4,65 kelvin ở 30 phút. Đường kia, được ghi bay hơi một nửa, đạt 2,3 kelvin ở 30 phút. Một đường nằm ngang nét đứt ở 2 kelvin cắt đường dốc hơn gần 13 phút và đường kia gần 26 phút.'

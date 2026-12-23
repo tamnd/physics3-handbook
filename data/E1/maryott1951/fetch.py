@@ -57,7 +57,7 @@ def fetch():
     os.makedirs(RAW, exist_ok=True)
     path = os.path.join(RAW, "nbscircular514.pdf")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-data-fetch"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=120) as r, open(path, "wb") as f:
             f.write(r.read())
     digest = hashlib.sha256(open(path, "rb").read()).hexdigest()

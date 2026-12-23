@@ -1,0 +1,2 @@
+file,source,time_tai,x_c_4096,y_c_4096,r_4096,rsun_obs_arcsec,arcsec_per_px,box_x_4096,box_y_4096,box_top,box_left,box_w,box_h,m_cdelt_arcsec,m_first_row,m_left,m_w,m_h
+ic-disk.csv ic-profile.csv ic-spot.csv m-spot.csv,hmi.Ic_2024.05.08_00-00-00_TAI_4096x4096.gif hmi.M_720s.20240508_000000_TAI.fits,2024-05-08T00:00:00,2057.10,2053.54,1874.20,950.89,0.5074,2345.5,2581.5,2390,2026,640,384,2.0162,331,504,160,96

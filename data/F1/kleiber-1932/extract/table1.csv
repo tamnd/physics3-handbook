@@ -1,0 +1,14 @@
+group,animal,class,mass_kg,cal_per_day,cal_per_kg075_printed
+1,steer,mammal,679,8274,62.2
+2,steer,mammal,342,6255,79.2
+3,cow,mammal,388,6421,73.6
+4,man,mammal,64.1,1632,72.0
+5,woman,mammal,56.5,1349,65.5
+6,sheep,mammal,45.6,1219.9,69.4
+7,male dog,mammal,15.5,525,67.2
+8,female dog,mammal,11.6,443,70.5
+9,hen,bird,1.96,106,63.8
+10,pigeon,bird,0.3,30.8,75.9
+11,male rat,mammal,0.226,25.5,77.7
+12,female rat,mammal,0.173,20.2,75.3
+13,ring dove,bird,0.15,19.5,80.9

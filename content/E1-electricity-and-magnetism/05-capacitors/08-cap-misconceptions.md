@@ -2,7 +2,7 @@
 title: Misconceptions
 ---
 
-Five wrong ideas about conductors and capacitors are common. Each one below comes with the evidence against it.
+Five wrong ideas about conductors and capacitors are common. For each one, first ask yourself what is wrong with it, and then read the evidence.
 
 ::: misconception mis:cap-stores-charge (A capacitor stores charge)
 A charged capacitor has $+Q$ on one plate and $-Q$ on the other, so its net charge is zero, the same as before it was charged. The battery only moved charge from one plate to the other. @fig:cap-mis-net-zero shows this with signs: the battery moves three electrons from the top plate to the bottom plate, and the net charge stays zero. What the capacitor stores is energy, $Q^2/(2C)$ (@eq:cap-energy), and the energy is in the field between the plates (@sec:cap-energy). "The charge of a capacitor" is a short name for $Q$, the charge on one plate.
@@ -21,7 +21,7 @@ A metal is full of charges: each atom has its nucleus and its electrons, and som
 :::
 
 ::: misconception mis:cap-larger-voltage (A larger capacitor can take a larger voltage)
-The capacitance says how much charge a capacitor takes for each volt, not how many volts it can take. The largest voltage depends on the field at which its insulator breaks down and on the thickness of the insulator (@sec:cap-dielectrics). A thinner film gives a larger capacitance and a lower rating. In a shop, a capacitor of \qty{1000}{µF} rated \qty{16}{V} sits next to one of \qty{1}{µF} rated \qty{50}{V}.
+Its capacitance says how much charge a capacitor takes for each volt, not how many volts it can take. How many it can take depends on the field at which its insulator breaks down and on the thickness of the insulator (@sec:cap-dielectrics). A thinner film gives a larger capacitance and a lower rating. In a shop, a capacitor of \qty{1000}{µF} rated \qty{16}{V} sits next to one of \qty{1}{µF} rated \qty{50}{V}.
 :::
 
 ::: misconception mis:cap-series-add (Capacitors in series add, like resistors in series)

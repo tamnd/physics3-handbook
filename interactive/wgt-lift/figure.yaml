@@ -1,0 +1,102 @@
+# S14, chapter 9, fig:wgt-lift-stages. The person of ex:wgt-lift-60, 60 kg, on a level bathroom scale in a lift that
+# rides up and down, the ride of fig:wgt-lift-ride (each stage of speeding up or slowing lasts 1.5 s; 27 s in all), with
+# g = 9.81 m/s^2. The reader sets the time and the size A of the acceleration. The person moves with the lift, so the
+# scale reads F_N = m (g + a), with a positive up (eq:wgt-lift), and a scale in kilograms shows F_N / g. The start
+# values, t = 1.8 s and A = 1.2 m/s^2, are panel (a) of the still figs/S14/s14-09-lift-stages.py and the first stage
+# of ex:wgt-lift-60; t = 5 s and t = 11 s give panels (b) and (c). A = 9.81 m/s^2 gives the zero reading of ex:wgt-zero.
+inputs:
+  - key: t
+    label:
+      en: "Time from the start of the ride, <var>t</var> (s)"
+      vi: "Thời gian kể từ đầu chuyến đi, <var>t</var> (s)"
+    min: 0
+    max: 27
+    step: 0.1
+    start: 1.8
+  - key: A
+    label:
+      en: "Size of the acceleration while the lift speeds up or slows, <var>A</var> (m/s²)"
+      vi: "Độ lớn của gia tốc khi thang máy nhanh dần hoặc chậm dần, <var>A</var> (m/s²)"
+    min: 0.2
+    max: 9.81
+    step: 0.01
+    start: 1.2
+readout:
+  - key: a
+    label:
+      en: "Acceleration, up positive, <var>a</var>"
+      vi: "Gia tốc, chiều dương hướng lên, <var>a</var>"
+    unit: "m/s²"
+    digits: 2
+  - key: v
+    label:
+      en: "Velocity, <var>v</var>"
+      vi: "Vận tốc, <var>v</var>"
+    unit: "m/s"
+    digits: 2
+  - key: Fg
+    label:
+      en: "Weight, <var>F</var><sub>g</sub> = <var>m</var><var>g</var>"
+      vi: "Trọng lượng, <var>F</var><sub>g</sub> = <var>m</var><var>g</var>"
+    unit: "N"
+    digits: 1
+  - key: FN
+    label:
+      en: "Reading of the scale (apparent weight), <var>F</var><sub>N</sub> = <var>m</var>(<var>g</var> + <var>a</var>)"
+      vi: "Số chỉ của cân (trọng lượng biểu kiến), <var>F</var><sub>N</sub> = <var>m</var>(<var>g</var> + <var>a</var>)"
+    unit: "N"
+    digits: 1
+  - key: kg
+    label:
+      en: "A scale in kilograms shows <var>F</var><sub>N</sub>/<var>g</var>"
+      vi: "Cân chia độ theo kilôgam hiện <var>F</var><sub>N</sub>/<var>g</var>"
+    unit: "kg"
+    digits: 1
+say:
+  rest:
+    en: "The lift is at rest, so a = 0. The person stands still on a level scale, which reads the weight, {FN} N, or {kg} kg."
+    vi: "Thang máy đứng yên, nên a = 0. Người đứng yên trên cân nằm ngang, và cân chỉ trọng lượng, {FN} N, tức {kg} kg."
+  upfast:
+    en: "The lift goes up and speeds up, so a = {a} m/s², up. The person moves with it on a level scale, which reads m(g + a) = {FN} N, more than the weight. A scale in kilograms shows {kg} kg."
+    vi: "Thang máy đi lên và nhanh dần, nên a = {a} m/s², hướng lên. Người chuyển động cùng thang máy trên cân nằm ngang, và cân chỉ m(g + a) = {FN} N, lớn hơn trọng lượng. Cân chia độ theo kilôgam hiện {kg} kg."
+  upsteady:
+    en: "The lift goes up at a steady speed, so a = 0. The person moves with it on a level scale, which reads the weight, {FN} N, as at home. A scale in kilograms shows {kg} kg."
+    vi: "Thang máy đi lên với tốc độ đều, nên a = 0. Người chuyển động cùng thang máy trên cân nằm ngang, và cân chỉ trọng lượng, {FN} N, như ở nhà. Cân chia độ theo kilôgam hiện {kg} kg."
+  upslow:
+    en: "The lift goes up and slows, so a = {a} m/s², down. The person moves with it on a level scale, which reads m(g + a) = {FN} N, less than the weight. A scale in kilograms shows {kg} kg."
+    vi: "Thang máy đi lên và chậm dần, nên a = {a} m/s², hướng xuống. Người chuyển động cùng thang máy trên cân nằm ngang, và cân chỉ m(g + a) = {FN} N, nhỏ hơn trọng lượng. Cân chia độ theo kilôgam hiện {kg} kg."
+  downfast:
+    en: "The lift goes down and speeds up, so a = {a} m/s², down. The person moves with it on a level scale, which reads m(g + a) = {FN} N, less than the weight. A scale in kilograms shows {kg} kg."
+    vi: "Thang máy đi xuống và nhanh dần, nên a = {a} m/s², hướng xuống. Người chuyển động cùng thang máy trên cân nằm ngang, và cân chỉ m(g + a) = {FN} N, nhỏ hơn trọng lượng. Cân chia độ theo kilôgam hiện {kg} kg."
+  downsteady:
+    en: "The lift goes down at a steady speed, so a = 0. The person moves with it on a level scale, which reads the weight, {FN} N, as at home. A scale in kilograms shows {kg} kg."
+    vi: "Thang máy đi xuống với tốc độ đều, nên a = 0. Người chuyển động cùng thang máy trên cân nằm ngang, và cân chỉ trọng lượng, {FN} N, như ở nhà. Cân chia độ theo kilôgam hiện {kg} kg."
+  downslow:
+    en: "The lift goes down and slows, so a = {a} m/s², up. The person moves with it on a level scale, which reads m(g + a) = {FN} N, more than the weight. A scale in kilograms shows {kg} kg."
+    vi: "Thang máy đi xuống và chậm dần, nên a = {a} m/s², hướng lên. Người chuyển động cùng thang máy trên cân nằm ngang, và cân chỉ m(g + a) = {FN} N, lớn hơn trọng lượng. Cân chia độ theo kilôgam hiện {kg} kg."
+  free:
+    en: "The acceleration is {a} m/s², the acceleration of free fall. The scale falls as fast as the person, so it reads m(g + a) = 0: the person is weightless. The weight, {Fg} N, still acts."
+    vi: "Gia tốc là {a} m/s², gia tốc rơi tự do. Cân rơi nhanh như người, nên cân chỉ m(g + a) = 0: người ở trạng thái không trọng lượng. Trọng lượng {Fg} N vẫn tác dụng."
+checks:
+  # ex:wgt-lift-60, speeding up upward at 1.2 m/s^2: F_N = 60 (9.81 + 1.2) = 660.6 N, 67.3 kg (panel (a))
+  - in: {}
+    out: {a: 1.2, Fg: 588.6, FN: 660.6, kg: 67.33944954128441, say: upfast}
+  # steady speed: F_N = m g = 588.6 N, 60.0 kg (panel (b))
+  - in: {t: 5}
+    out: {a: 0, v: 1.7999999999999998, FN: 588.6, kg: 60, say: upsteady}
+  # slowing at 1.2 m/s^2: F_N = 60 (9.81 - 1.2) = 516.6 N, 52.7 kg (panel (c))
+  - in: {t: 11}
+    out: {a: -1.2, FN: 516.6, kg: 52.6605504587156, say: upslow}
+  # at rest at the top
+  - in: {t: 13}
+    out: {a: 0, v: 0, FN: 588.6, say: rest}
+  # the way down: speeding up downward, steady, slowing
+  - in: {t: 15.8}
+    out: {a: -1.2, FN: 516.6, say: downfast}
+  - in: {t: 20}
+    out: {a: 0, FN: 588.6, say: downsteady}
+  - in: {t: 25}
+    out: {a: 1.2, FN: 660.6, say: downslow}
+  # ex:wgt-zero: a = -g, the reading is zero
+  - in: {t: 11, A: 9.81}
+    out: {a: -9.81, FN: 0, kg: 0, say: free}

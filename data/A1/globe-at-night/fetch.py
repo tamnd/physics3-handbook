@@ -33,7 +33,7 @@ CLOUDS = {"clear", "1/4 of sky", "1/2 of sky", "over 1/2 of sky"}
 def fetch() -> list[dict]:
     path = os.path.join(RAW, "GaN2025.csv")
     if not os.path.exists(path):
-        req = urllib.request.Request(URL, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(URL, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as f:
             f.write(r.read())
     text = open(path, encoding="utf-8", errors="replace").read()

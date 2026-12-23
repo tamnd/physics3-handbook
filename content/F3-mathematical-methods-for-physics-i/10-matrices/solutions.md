@@ -111,7 +111,7 @@ Subtract $1/2$ of the row 1 from the row 2, and $3/2$ of it from the row 3. The 
 
 (b) Subtract $10000$ times the row 1 from the row 2: $-9999\,y = -9998$, which rounds to $-1.00 \times 10^4\,y = -1.00 \times 10^4$. So $y = 1.00$, and $x = (1 - 1.00)/0.0001 = 0$. The value of $x$ is wrong.
 
-(c) After the swap, subtract $0.0001$ times the new row 1 from the new row 2: $0.9999\,y = 0.9998$, which rounds to $1.00\,y = 1.00$. So $y = 1.00$ and $x = 2 - 1.00 = 1.00$, correct to three digits. The small pivot gives a large multiplier. In (b) the rounding then removes the first row from the new row 2, and $x$ comes from the difference of two nearly equal numbers, divided by a small pivot.
+(c) After the swap, subtract $0.0001$ times the new row 1 from the new row 2: $0.9999\,y = 0.9998$, which rounds to $1.00\,y = 1.00$. So $y = 1.00$ and $x = 2 - 1.00 = 1.00$, correct to three digits. The small pivot of (b) gives a large multiplier, and the rounding then wipes out what the second equation said. The new row 2 holds only the first equation, and $x$ comes from the difference of two nearly equal numbers, divided by a small pivot.
 :::
 
 ::: answer exr:mtx-planes

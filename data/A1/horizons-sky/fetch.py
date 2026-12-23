@@ -65,7 +65,7 @@ def fetch(name: str, code: str) -> str:
                  "TIME_TYPE": "'UT'", "QUANTITIES": "'1,2'", "ANG_FORMAT": "'DEG'", "EXTRA_PREC": "'YES'",
                  "CSV_FORMAT": "'YES'"}
         url = API + "?" + urllib.parse.urlencode(query, quote_via=urllib.parse.quote)
-        req = urllib.request.Request(url, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "w", encoding="utf-8") as f:
             f.write(r.read().decode())
     return open(path, encoding="utf-8").read()
@@ -111,7 +111,7 @@ def query(name: str, params: dict) -> str:
         q = {"format": "text", "OBJ_DATA": "'NO'", "MAKE_EPHEM": "'YES'", "CSV_FORMAT": "'YES'"}
         q.update(params)
         url = API + "?" + urllib.parse.urlencode(q, quote_via=urllib.parse.quote)
-        req = urllib.request.Request(url, headers={"User-Agent": "physics3-handbook data"})
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=600) as r, open(path, "w", encoding="utf-8") as f:
             f.write(r.read().decode())
     text = open(path, encoding="utf-8").read()

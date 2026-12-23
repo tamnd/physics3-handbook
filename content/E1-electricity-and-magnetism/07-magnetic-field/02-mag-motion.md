@@ -2,7 +2,7 @@
 title: Charges in a magnetic field
 ---
 
-A magnetic field never changes the speed of a charge (@der:mag-no-work). It only turns the velocity. In a uniform field this turning is the same at each point of the path, and the path is a circle or a spiral. This section finds the size of the circle and the time to go round it. Then it uses them in four machines: the velocity selector, the mass spectrometer, the cyclotron, and the trap of the Earth that makes the aurora.
+Swing a stone on a string in a level circle. The string pulls at a right angle to the motion, so it turns the velocity and does not change the speed. A magnetic field does the same to a moving charge, with no string (@der:mag-no-work). In a uniform field this turning is the same at each point of the path, and the path is a circle or a spiral. This section finds the size of the circle and the time to go round it. Then it uses them in three machines: the velocity selector, the mass spectrometer and the cyclotron. The field of the Earth is a trap of the same kind, and it makes the aurora.
 
 ## Circles
 
@@ -18,7 +18,7 @@ A positive charge in a uniform field into the page moves on a circle of radius $
 
 The time for one turn is the length of the circle over the speed, $T = 2\pi r/v$. With @eq:mag-radius the speed cancels:
 $$ T = \frac{2\pi m}{|q|B} . $$ {#eq:mag-period}
-This is the result that makes the cyclotron work. A fast charge moves on a larger circle, and its path is longer in the same proportion. So all charges with the same $q/m$ take the same time to go round, at every speed small compared with the speed of light (@fig:mag-radius-speed).
+You may expect a fast charge to come round sooner. But it moves on a larger circle, and its path is longer in the same proportion. So all charges with the same $q/m$ take the same time to go round, at every speed small compared with the speed of light (@fig:mag-radius-speed). This is the result that makes the cyclotron work.
 
 ::: definition def:mag-cyclotron-frequency (Cyclotron frequency)
 The **cyclotron frequency** of a charge $q$ of mass $m$ in a uniform field $B$ is the number of turns per second, $f_\mathrm{c} = 1/T$. In angular form,

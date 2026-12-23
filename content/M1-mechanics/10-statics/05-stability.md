@@ -26,7 +26,7 @@ $$ \tan\phi_\text{tip} = \frac{b}{h} . $$ {#eq:tipping-angle}
 :::
 
 ::: figure fig:stability-energy {fig=m1-10-stability-energy width=1 interactive=stability-energy}
-A box of width $b = \qty{0.40}{m}$ and height $h = \qty{0.80}{m}$ tilted about its lower right edge. (a) The box at the tilts $0^\circ$, $15^\circ$ and $26.6^\circ$, with its centre of gravity and the vertical through it. (b) The height of the centre of gravity against the tilt. It rises from $\qty{0.40}{m}$ to a maximum of $\qty{0.447}{m}$ at the tipping angle $\phi_\text{tip} = 26.6^\circ$, and then falls. Left of the maximum the box falls back; right of it the box falls over. In the moving version the reader tilts the box.
+A box of width $b = \qty{0.40}{m}$ and height $h = \qty{0.80}{m}$ tilted about its lower right edge. (a) The box at the tilts $0^\circ$, $15^\circ$ and $26.6^\circ$, with its centre of gravity and the vertical through it. (b) The height of the centre of gravity against the tilt. It rises from $\qty{0.40}{m}$ to a maximum of $\qty{0.447}{m}$ at the tipping angle $\phi_\text{tip} = 26.6^\circ$, and then falls. Left of the maximum the box falls back; right of it the box falls over. On the site you tilt the box.
 :::
 
 The rise of the centre of gravity is the energy barrier that a push must give: $Mg\,(\tfrac12\sqrt{b^2 + h^2} - \tfrac12 h)$. A wide, low box has a large tipping angle and a high barrier. A tall, narrow box has a small tipping angle, and a small push tips it. The tipping angle depends on the shape only, not on the mass. The barrier grows with the mass, so a heavy box needs a larger push to tip, but it tips at the same angle.

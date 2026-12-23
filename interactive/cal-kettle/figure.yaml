@@ -32,28 +32,28 @@ readout:
   - key: slope
     label:
       en: "Slope, the <var>c</var> that the fit finds"
-      vi: "Độ dốc, giá trị <var>c</var> mà phép khớp tìm được"
+      vi: "Hệ số góc, giá trị <var>c</var> mà phép khớp tìm được"
     unit: "kJ/(kg K)"
     digits: 3
   - key: err
     label:
       en: "Error of the slope"
-      vi: "Sai lệch của độ dốc"
+      vi: "Sai lệch của hệ số góc"
     unit: "%"
     digits: 1
   - key: ckfit
     label:
       en: "Intercept over 45 K, the <var>C</var><sub>k</sub> that the fit finds"
-      vi: "Hệ số chặn chia cho 45 K, giá trị <var>C</var><sub>k</sub> mà phép khớp tìm được"
+      vi: "Tung độ gốc chia cho 45 K, giá trị <var>C</var><sub>k</sub> mà phép khớp tìm được"
     unit: "kJ/K"
     digits: 3
 say:
   no-loss:
     en: "With no loss the slope is the true c of water, and the intercept over 45 K gives the heat capacity of the kettle exactly."
-    vi: "Khi không có hao hụt, độ dốc đúng bằng c của nước, và hệ số chặn chia cho 45 K cho đúng nhiệt dung của ấm."
+    vi: "Khi không có hao hụt, hệ số góc đúng bằng c của nước, và tung độ gốc chia cho 45 K cho đúng nhiệt dung của ấm."
   loss:
     en: "The heat lost to the room grows with the time of each heating, so the heavy fills lose most. The slope comes out {err} % too large."
-    vi: "Nhiệt lượng thất thoát ra phòng tăng theo thời gian mỗi lần đun, nên lần đun nhiều nước mất nhiều nhất. Độ dốc lớn hơn thực tế {err} %."
+    vi: "Nhiệt lượng thất thoát ra phòng tăng theo thời gian mỗi lần đun, nên lần đun nhiều nước mất nhiều nhất. Hệ số góc lớn hơn thực tế {err} %."
 checks:
   # the start values: the slope 4.272 kJ/(kg K), 2.1 % too large, and the intercept 28.5 kJ
   - in: {}

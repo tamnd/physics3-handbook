@@ -1,12 +1,12 @@
 ---
 title: "Thí nghiệm: vẽ bản đồ các đường đẳng thế"
 source: content/E1-electricity-and-magnetism/04-potential/07-pot-tray-lab.md
-source_hash: "9ad08771"
+source_hash: "1e09e50d"
 translator: agent
 reviewed_by: ""
 ---
 
-Bản đồ trong @fig:pot-opening là bản đồ tính được. Trong thí nghiệm này, bạn đo một bản đồ giống như vậy, với một hộp nhựa đựng nước muối, hai vỏ lon, một pin 9 V và một đồng hồ vạn năng. Một dòng điện chạy qua nước, nên các điện tích không đứng yên. Nhưng trong một lớp nước muối mỏng, mật độ dòng điện tỉ lệ với điện trường, và không có điện tích nào dồn lại bên trong nước. Vậy, nếu lớp nước có độ sâu như nhau ở mọi chỗ, điện thế trong nước tuân theo phương trình Laplace, @eq:pot-laplace, như trong khoảng không. Thành hộp không có dòng điện chạy qua, nên các đường sức điện chạy dọc theo thành, và các đường đẳng thế gặp thành theo góc vuông. @fig:pot-tray-setup cho thấy cách bố trí và điện thế mà mô hình cho.
+Bản đồ trong @fig:pot-opening là do ta tính ra. Trong thí nghiệm này, bạn đo một bản đồ giống như vậy, với một hộp nhựa đựng nước muối, hai vỏ lon, một pin 9 V và một đồng hồ vạn năng. Một dòng điện chạy qua nước, nên các điện tích không đứng yên. Nhưng trong một lớp nước muối mỏng, mật độ dòng điện tỉ lệ với điện trường, và không có điện tích nào dồn lại bên trong nước. Vậy, nếu lớp nước có độ sâu như nhau ở mọi chỗ, điện thế trong nước tuân theo phương trình Laplace, @eq:pot-laplace, như trong khoảng không. Thành hộp không có dòng điện chạy qua, nên các đường sức điện chạy dọc theo thành, và các đường đẳng thế gặp thành theo góc vuông. @fig:pot-tray-setup cho thấy cách bố trí và điện thế mà mô hình cho.
 
 ::: figure fig:pot-tray-setup {fig=e1-04-lab-tray width=1}
 (a) Cách bố trí nhìn từ trên xuống. Hai vỏ lon đứng trong một lớp nước muối trong một hộp trong suốt đặt trên giấy kẻ ô. Chúng được nối với hai cực của một pin 9 V. Dây COM của đồng hồ vạn năng nối với vỏ lon $-$, và que đo chạm vào nước. (b) Mô hình: điện thế của @fig:pot-opening dọc theo đường giữa $y = \qty{10}{cm}$ (màu) và dọc theo đường $y = \qty{17.5}{cm}$, cách thành \qty{2.5}{cm} (nét đứt). Các dải xám là các vỏ lon. Cả hai đường đi qua \qty{4.5}{V} ở chính giữa, $x = \qty{15}{cm}$. Mô hình giả thiết rằng các vỏ lon giữ đủ \qty{9}{V} và \qty{0}{V}.
@@ -20,8 +20,8 @@ Bản đồ trong @fig:pot-opening là bản đồ tính được. Trong thí ng
 1. Vẽ các trục trên giấy kẻ ô, gốc ở một góc của hộp, trục $x$ dọc theo cạnh dài. Đặt tờ giấy dưới hộp. Đặt hai vỏ lon có tâm tại $(7{,}5; 10)$ và $(22{,}5; 10)$, tính bằng xentimét, như trong @fig:pot-tray-setup.
 2. Đổ nước tới độ sâu khoảng \qty{1}{cm}, cho muối vào và khuấy. Độ sâu phải như nhau ở mọi chỗ, nên hộp phải đặt nằm ngang.
 3. Kẹp các dây của pin vào hai vỏ lon, cực $+$ vào vỏ lon bên trái. Kẹp dây COM của đồng hồ vào vỏ lon $-$. Đọc đồng hồ với que đo nhúng trong nước ngay sát mỗi vỏ lon. Gọi các số đọc này là $V_+$ và $V_-$.
-4. Nhúng đầu que đo vào nước tại các điểm của đường giữa $y = \qty{10}{cm}$, từ $x = \qty{11}{cm}$ tới $\qty{19}{cm}$, mỗi bước \qty{1}{cm}. Giữ que đo thẳng đứng và đọc đồng hồ tại mỗi điểm.
-5. Làm như vậy trên đường $y = \qty{17.5}{cm}$, từ $x = \qty{1}{cm}$ tới $\qty{29}{cm}$, mỗi bước \qty{2}{cm}.
+4. Nhúng đầu que đo vào nước tại các điểm của đường giữa $y = \qty{10}{cm}$, từ $x = \qty{11}{cm}$ tới $\qty{19}{cm}$, cách nhau \qty{1}{cm}. Giữ que đo thẳng đứng và đọc đồng hồ tại mỗi điểm.
+5. Làm như vậy trên đường $y = \qty{17.5}{cm}$, từ $x = \qty{1}{cm}$ tới $\qty{29}{cm}$, cách nhau \qty{2}{cm}.
 6. Tìm các điểm mà đồng hồ chỉ \qty{2}{V}, \qty{3}{V}, và cứ thế tới \qty{7}{V}: di chuyển que đo cho tới khi số đọc đúng. Đọc vị trí của nó trên giấy kẻ ô qua đáy hộp, và ghi lại. Tìm ít nhất sáu điểm cho mỗi giá trị, từ thành bên này tới thành bên kia. Vẽ chúng lên một tờ giấy kẻ ô thứ hai và nối mỗi tập điểm thành một đường cong trơn.
 7. Cuối cùng, đọc đồng hồ một lần nữa tại tâm $(15; 10)$ và sát mỗi vỏ lon. Nếu các số đọc đã trôi, ghi lại trôi bao nhiêu.
 
@@ -32,7 +32,7 @@ Chỉ dùng pin 9 V, không bao giờ dùng bộ đổi nguồn cắm điện l�
 
 ## Phân tích
 
-Các số đọc $V_+$ và $V_-$ sát các vỏ lon không phải là \qty{9}{V} và \qty{0}{V}. Một vỏ lon và nước muối gặp nhau tại một lớp mỏng, nơi diễn ra các phản ứng hoá học, và dòng điện mất một số vôn trong lớp đó. Độ lớn của mỗi độ sụt áp phụ thuộc vào kim loại, lượng muối và dòng điện, nên bài thực hành đo nó: các số đọc sát các vỏ lon cho biết nó. Nước bên ngoài các lớp này vẫn tuân theo phương trình Laplace, với $V_+$ và $V_-$ thay cho \qty{9}{V} và \qty{0}{V}.
+Các số đọc $V_+$ và $V_-$ của bạn sát các vỏ lon không phải là \qty{9}{V} và \qty{0}{V}. Một vỏ lon và nước muối gặp nhau tại một lớp mỏng, nơi diễn ra các phản ứng hóa học, và dòng điện mất một số vôn trong lớp đó. Độ lớn của mỗi độ sụt áp phụ thuộc vào kim loại, lượng muối và dòng điện, nên bài thực hành đo nó: các số đọc sát các vỏ lon cho biết nó. Nước bên ngoài các lớp này vẫn tuân theo phương trình Laplace, với $V_+$ và $V_-$ thay cho \qty{9}{V} và \qty{0}{V}.
 
 Bắt đầu với đường $x = \qty{15}{cm}$. Lấy đối xứng cách bố trí qua đường này. Hai vỏ lon đổi chỗ cho nhau, nên điện thế tại mỗi điểm trở thành $V_+ + V_- - V$. Một điểm trên đường thì đứng yên tại chỗ, nên ở đó $V = V_+ + V_- - V$, và $V = (V_+ + V_-)/2$ tại mọi điểm của đường. Các số đọc của bạn ở đó kiểm tra cách bố trí. Phép kiểm tra này cũng cho biết hộp có đặt thăng bằng hay không. Ở chỗ nước sâu hơn, dòng điện chạy dễ hơn, nên số đọc ở tâm lệch khỏi $(V_+ + V_-)/2$ (@fig:pot-tray-tilt).
 
@@ -50,9 +50,9 @@ So sánh các đường cong của bạn với @fig:pot-opening, sau khi đã đ
 
 ## Độ bất định
 
-Đầu que đo rộng khoảng \qty{1}{mm}, và bạn đặt nó trong phạm vi khoảng \qty{2}{mm} quanh điểm bạn định đo. Gần tâm, điện trường là \qty{0.75}{V/cm}, nên một sai số \qty{2}{mm} về vị trí cho khoảng \qty{0.15}{V}. Gần một vỏ lon, nơi điện trường lớn hơn, nó cho nhiều hơn. Bản thân đồng hồ đọc tới \qty{0.01}{V}, nên vị trí của que đo quyết định sai số, không phải đồng hồ.
+Đầu que đo rộng khoảng \qty{1}{mm}, và bạn đặt nó trong phạm vi khoảng \qty{2}{mm} quanh điểm bạn định đo. Gần tâm, điện trường là \qty{0.75}{V/cm}, nên một sai số \qty{2}{mm} về vị trí cho khoảng \qty{0.15}{V}. Gần một vỏ lon, nơi điện trường lớn hơn, nó cho nhiều hơn. Bản thân đồng hồ chỉ tới \qty{0.01}{V}, nên vị trí của que đo quyết định sai số, không phải đồng hồ.
 
-Các số đọc cũng trôi. Các lớp tại vỏ lon thay đổi khi dòng điện chạy, và pin yếu dần. Số đọc thứ hai ở tâm trong bước 7 cho thấy độ lớn của sự trôi. Nếu các giá trị đã đổi thang khớp với mô hình trong khoảng \qty{0.2}{V}, mô hình một lớp đồng đều tuân theo phương trình Laplace đúng với khay của bạn. @exr:pot-tray-lab xử lí một bộ số đọc.
+Các số đọc cũng trôi. Các lớp tại vỏ lon thay đổi khi dòng điện chạy, và pin yếu dần. Số đọc thứ hai của bạn ở tâm trong bước 7 cho thấy chúng đã trôi bao nhiêu. Nếu các giá trị đã đổi thang khớp với mô hình trong khoảng \qty{0.2}{V}, mô hình một lớp đồng đều tuân theo phương trình Laplace đúng với khay của bạn. @exr:pot-tray-lab xử lí một bộ số đọc.
 
 ::: check chk:pot-tray-map
 1. Vì sao đường $x = \qty{15}{cm}$ chỉ một nửa điện áp giữa hai vỏ lon, tại mọi $y$?

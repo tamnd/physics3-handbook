@@ -1,7 +1,7 @@
 ---
 title: Nhiệt dung
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/01-cal-heat-capacity.md
-source_hash: "8e94fef4"
+source_hash: "c36b8c63"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Một bồn tắm chứa \qty{150}{L} nước \qty{15}{°C} lấy thẳng từ v
 $$ Q = m c \,\Delta T = \qty{150}{kg} \times \qty{4186}{J/(kg.K)} \times \qty{25}{K} = \qty{15.7}{MJ} . $$
 Một kilôoát giờ bằng \qty{3.6}{MJ}, nên nhiệt lượng này là \qty{4.36}{kW.h}. Mỗi giây bình đun cho \qty{10}{kJ}, nên nó cần $\qty{15.7}{MJ}/\qty{10}{kW} = \qty{1570}{s}$, tức \qty{26}{min}.
 
-*Kiểm tra.* Làm tròn $c$ thành \qty{4}{kJ/(kg.K)}. Khi đó $150 \times 25 \times 4$ kilôjun là \qty{15}{MJ}, gần với đáp số. Bình nóng lạnh trong nhà có công suất cỡ này, và quả thật phải mất gần một giờ mới có một bồn nước nóng.
+*Kiểm tra.* Làm tròn $c$ thành \qty{4}{kJ/(kg.K)}. Khi đó $150 \times 25 \times 4$ kilôjun là \qty{15}{MJ}, gần với đáp số. Bình nóng lạnh trong nhà có công suất cỡ này, và quả thật phải mất khoảng nửa giờ mới có một bồn nước nóng.
 :::
 
 ::: check chk:cal-heat-capacity

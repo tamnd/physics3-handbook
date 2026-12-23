@@ -6,11 +6,11 @@ title: Light and telescopes
 A model of the main mirror of the Extremely Large Telescope (ELT), with the sizes that ESO gives [@eso2026m1]. (a) The whole mirror, 39 m across and made of 798 hexagonal segments, beside a person 1.75 m tall at the same scale. (b) Seven segments near the rim, each 1.45 m from corner to corner, and the same person at four times the scale of (a). The layout of the segments is a model, not the drawing of ESO.
 :::
 
-The European Southern Observatory (ESO) is building the Extremely Large Telescope, the ELT. Its main mirror is 39 m across. It is not one piece of glass but 798 hexagonal segments, each 1.45 m from corner to corner and about 5 cm thick, with gaps of 4 mm between them [@eso2026m1]. @fig:tel-opening draws the mirror beside a person 1.75 m tall. One segment is nearly as wide as the person is tall.
+The European Southern Observatory (ESO) is building the Extremely Large Telescope, the ELT. Its main mirror is 39 m across, but it is not one piece of glass. It is made of 798 hexagonal segments, each 1.45 m from corner to corner. Each is about 5 cm thick, with gaps of 4 mm between them [@eso2026m1]. @fig:tel-opening draws the mirror beside a person 1.75 m tall, and one segment is nearly as wide as the person is tall.
 
-Each segment covers $\qty{1.37}{m^2}$, so the 798 segments together cover about $\qty{1090}{m^2}$. The pupil of your eye at night is about 7 mm across, an area of $\qty{3.85e-5}{m^2}$. The mirror of the ELT is about 28 million times as large, and ESO says that it gathers tens of millions of times as much light as the eye. So the question of this chapter is: why build a bigger mirror? A bigger mirror gathers more light, so it sees fainter things. It also makes sharper images, so it sees finer detail. To say how much fainter and how much finer, we first need a measure of light.
+Each segment covers $\qty{1.37}{m^2}$, so the 798 segments together cover about $\qty{1090}{m^2}$. The pupil of your eye at night is about 7 mm across, an area of $\qty{3.85e-5}{m^2}$. The mirror of the ELT is about 28 million times as large. ESO says that it gathers tens of millions of times as much light as the eye. So the question of this chapter is: why build a bigger mirror? A bigger mirror gathers more light, so it sees fainter things. It also makes sharper images, so it sees finer detail. But to say how much fainter and how much finer, we first need a measure of light.
 
-@sec:tel-flux-and-luminosity measures light by its power on each square metre, the flux, and links the flux to the power of the source by the inverse square. @sec:tel-magnitudes turns the flux into the magnitudes of the astronomers, a scale that began with the naked eye. @sec:tel-light-gathering and @sec:tel-resolution answer the question for the telescope, and @sec:tel-across-spectrum goes beyond visible light. In the lab of @sec:tel-dark-sky-lab you measure how dark your own sky is.
+@sec:tel-flux-and-luminosity measures light by its power on each square metre, the flux. Then it links the flux to the power of the source by the inverse square. @sec:tel-magnitudes turns the flux into the magnitudes of the astronomers, a scale that began with the naked eye. @sec:tel-light-gathering and @sec:tel-resolution answer the question for the telescope, and @sec:tel-across-spectrum goes beyond visible light. In the lab of @sec:tel-dark-sky-lab you measure how dark your own sky is.
 
 ## Goals
 
@@ -25,7 +25,7 @@ After this chapter you can:
 
 ## Are you ready?
 
-This chapter uses the area of a sphere, the logarithm and its rules, the speed, the frequency and the wavelength of a wave, and the inverse square of M2. Try the questions. If an answer is wrong, read again the place named after the question.
+This chapter uses the area of a sphere and the logarithm with its rules. It also uses the speed, the frequency and the wavelength of a wave, and the inverse square of M2. Try the questions. If an answer is wrong, read again the place named after the question.
 
 ::: check chk:tel-ready
 1. A sphere has the radius $\qty{2.0}{m}$. Find its area. By what factor does the area grow when the radius doubles? (math3:S16)

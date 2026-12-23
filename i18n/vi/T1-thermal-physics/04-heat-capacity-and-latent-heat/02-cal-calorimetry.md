@@ -1,7 +1,7 @@
 ---
 title: Phép đo nhiệt lượng
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/02-cal-calorimetry.md
-source_hash: "fb460dd1"
+source_hash: "3de04c1e"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Không có dụng cụ nào đọc thẳng ra nhiệt lượng, vậy làm sao �
 $$ \sum_i C_i \,(T_\mathrm{f} - T_i) = 0 . $$
 Giải ra $T_\mathrm{f}$:
 $$ T_\mathrm{f} = \frac{\sum_i C_i T_i}{\sum_i C_i} . $$ {#eq:cal-mixture}
-Nhiệt độ cuối là trung bình của các nhiệt độ ban đầu, mỗi nhiệt độ có trọng số là nhiệt dung của vật tương ứng. Vì thế nó nằm giữa nhiệt độ thấp nhất và cao nhất, và vật có $C$ lớn nhất kéo nó về phía mình mạnh nhất. Với hai vật, quy tắc trở thành: nhiệt lượng vật nóng tỏa ra bằng nhiệt lượng vật lạnh thu vào.
+Nhiệt độ cuối là trung bình của các nhiệt độ ban đầu, mỗi nhiệt độ có trọng số là nhiệt dung của vật tương ứng. Vì thế nó nằm giữa nhiệt độ thấp nhất và cao nhất, và vật có $C$ lớn nhất kéo nó về phía mình mạnh nhất. Với hai vật, quy tắc trở thành: nhiệt lượng vật nóng toả ra bằng nhiệt lượng vật lạnh thu vào.
 
 Quy tắc này đúng khi có đủ bốn điều kiện. Không có nhiệt lượng đi ra hay đi vào bình. Không có công được thực hiện, nên que khuấy phải quay chậm. Mỗi $C_i$ không đổi trong khoảng nhiệt độ của nó. Không vật nào nóng chảy hay sôi, vì @sec:cal-latent-heat sẽ cho thấy những quá trình đó cần nhiệt lượng mà nhiệt độ không đổi.
 
@@ -28,13 +28,13 @@ Với nhôm, thay 385 bằng 897, ta được $T_\mathrm{f} = \qty{34.1}{°C}$. 
 Một khối kim loại \qty{1}{kg} ở \qty{100}{°C} thả vào \qty{1}{kg} nước ở \qty{20}{°C}, không mất nhiệt. Khối kim loại (màu đậm) nguội đi và nước (có màu) nóng lên cho đến khi cả hai đạt $T_\mathrm{f}$. (a) Với đồng, nhiệt độ cuối là \qty{26.7}{°C}. (b) Với nhôm, nhiệt độ cuối là \qty{34.1}{°C}. Thang thời gian chỉ là phác họa.
 :::
 
-Dùng quy tắc theo chiều ngược lại thì đo được $c$. Thả một khối kim loại có khối lượng $m$ ở nhiệt độ $T_\mathrm{b}$ vào nước có nhiệt dung $C_\mathrm{w}$ ở nhiệt độ $T_\mathrm{w}$, rồi đọc $T_\mathrm{f}$. Nhiệt lượng nước thu vào bằng nhiệt lượng khối kim loại tỏa ra, nên
+Dùng quy tắc theo chiều ngược lại thì đo được $c$. Thả một khối kim loại có khối lượng $m$ ở nhiệt độ $T_\mathrm{b}$ vào nước có nhiệt dung $C_\mathrm{w}$ ở nhiệt độ $T_\mathrm{w}$, rồi đọc $T_\mathrm{f}$. Nhiệt lượng nước thu vào bằng nhiệt lượng khối kim loại toả ra, nên
 $$ c = \frac{C_\mathrm{w}\,(T_\mathrm{f} - T_\mathrm{w})}{m\,(T_\mathrm{b} - T_\mathrm{f})} . $$
 Bài thực hành ở @sec:cal-kettle-lab đo $c$ của các đồng xu theo cách này.
 
 ## Bình chứa cũng nhận nhiệt
 
-Nước nằm trong một cái cốc, có nhiệt kế và que khuấy nhúng trong đó. Tất cả đều nóng lên cùng với nước, nên nhiệt dung của chúng cộng thêm vào tổng trong @eq:cal-mixture. Người ta hay biểu diễn nhiệt dung $C_\mathrm{v}$ của bình chứa bằng một *đương lượng nước*. Đó là khối lượng nước $C_\mathrm{v}/c$ có cùng nhiệt dung với bình. Một cốc nhôm \qty{0.20}{kg} có $C_\mathrm{v} = \qty{179}{J/K}$, bằng nhiệt dung của \qty{43}{g} nước. So với \qty{200}{g} nước, chiếc cốc như vậy không hề nhỏ. Muốn đo $C_\mathrm{v}$, hãy rót một lượng nước nóng đã biết khối lượng vào một lượng nước lạnh đã biết khối lượng trong cốc. Sau đó dùng @eq:cal-mixture với ẩn số là $C_\mathrm{v}$.
+Nước nằm trong một cái cốc, có nhiệt kế và que khuấy nhúng trong đó. Tất cả đều nóng lên cùng với nước, nên nhiệt dung của chúng cộng thêm vào tổng trong @eq:cal-mixture. Người ta hay biểu diễn nhiệt dung $C_\mathrm{cal}$ của bình chứa bằng một *đương lượng nước*. Đó là khối lượng nước $C_\mathrm{cal}/c$ có cùng nhiệt dung với bình. Một cốc nhôm \qty{0.20}{kg} có $C_\mathrm{cal} = \qty{179}{J/K}$, bằng nhiệt dung của \qty{43}{g} nước. So với \qty{200}{g} nước, chiếc cốc như vậy không hề nhỏ. Muốn đo $C_\mathrm{cal}$, hãy rót một lượng nước nóng đã biết khối lượng vào một lượng nước lạnh đã biết khối lượng trong cốc. Sau đó dùng @eq:cal-mixture với ẩn số là $C_\mathrm{cal}$.
 
 ::: example ex:cal-tea (Sữa trong trà)
 Một chiếc cốc đựng \qty{0.25}{kg} trà ở \qty{85}{°C}. Bạn thêm \qty{0.030}{kg} sữa ở \qty{5}{°C} lấy từ tủ lạnh. Lấy $c = \qty{4186}{J/(kg.K)}$ cho trà và \qty{3930}{J/(kg.K)} cho sữa. (a) Tìm nhiệt độ cuối nếu cốc không nhận nhiệt. (b) Trà được rót vào một cốc sứ \qty{0.30}{kg} ở \qty{20}{°C}, với $c = \qty{850}{J/(kg.K)}$. Tìm nhiệt độ cuối trong trường hợp này.
@@ -57,7 +57,7 @@ Bình giữ nhiệt làm nhiệt mất đi chậm hơn, nhưng không chặn đ�
 
 Trong lúc trộn, nhiệt thoát ra ngoài ngay khi khối kim loại và nước còn đang cân bằng nhiệt độ với nhau. Vì thế số đo cao nhất thấp hơn $T_\mathrm{f}$ của @eq:cal-mixture. Một phép hiệu chỉnh lấy lại được phần lớn lượng mất này. Hãy đọc nhiệt độ mỗi \qty{10}{s} trong vài phút sau khi trộn. Sau đoạn tăng nhanh, nước nguội chậm theo một đường gần thẳng. Kéo dài đường này ngược về thời điểm trộn và đọc nhiệt độ ở đó. Đó là nhiệt độ mà nước sẽ đạt nếu toàn bộ nhiệt lượng truyền ngay một lúc, trước khi kịp thoát ra chút nào.
 
-@fig:cal-cooling cho thấy cái lợi của phép hiệu chỉnh. Dùng số đo cao nhất, \qty{33.2}{°C}, để tìm $c$ của nhôm theo công thức ở trên. Kết quả là \qty{827}{J/(kg.K)}, thấp hơn \qty{8}{\%}. Giá trị đã hiệu chỉnh \qty{34.0}{°C} cho \qty{890}{J/(kg.K)}, lệch không tới \qty{1}{\%} so với bảng số. Phép hiệu chỉnh cho kết quả tốt khi trộn nhanh còn nguội chậm, như ở đây.
+@fig:cal-cooling cho thấy cái lợi của phép hiệu chỉnh. Dùng số đo cao nhất, \qty{33.2}{°C}, để tìm $c$ của nhôm theo công thức ở trên. Kết quả là \qty{827}{J/(kg.K)}, thấp hơn \qty{8}{\%}. Giá trị đã hiệu chỉnh \qty{34.0}{°C} cho khoảng \qty{890}{J/(kg.K)}, lệch không tới \qty{1}{\%} so với bảng số. Phép hiệu chỉnh cho kết quả tốt khi trộn nhanh còn nguội chậm, như ở đây.
 
 ::: figure fig:cal-cooling {fig=t1-04-cooling width=1}
 Hiệu chỉnh do nguội, trên một mô hình hỗn hợp trong chiếc cốc bị mất nhiệt. Một khối nhôm \qty{1}{kg} ở \qty{100}{°C} được thả vào \qty{1}{kg} nước ở \qty{20}{°C} lúc $t = \qty{60}{s}$. Số đo cao nhất là \qty{33.2}{°C}. Đường kéo dài ngược từ đoạn nguội chậm cho \qty{34.0}{°C} ở thời điểm trộn. Nếu không mất nhiệt, nước sẽ đạt \qty{34.1}{°C}.

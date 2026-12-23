@@ -319,7 +319,7 @@ symbols:
     concept: calorimetry
     volume: T1/04-heat-capacity-and-latent-heat
     local: true
-  - latex: 'C_\mathrm{v}'
+  - latex: 'C_\mathrm{cal}'
     macro: ""
     meaning: heat capacity of the vessel
     concept: calorimetry

@@ -2,7 +2,7 @@
 title: Vectors for motion
 ---
 
-In Chapter 1 a body moved on a line, and one number $x$ gave its place. A drone over a field, a ball in flight or a car on a mountain road needs more. To say where a body is in space, we fix a point $O$, the origin, and three axes through it at right angles to each other. Then three numbers give the place of the body, and one arrow from $O$ to the body holds all three.
+Say only how far away a drone is, and nobody can find it in the sky. It may be east or north, low over the grass or high above the trees. On the line of Chapter 1 one number $x$ was enough. A drone over a field, a ball in flight or a car on a mountain road needs more. We fix a point $O$, the origin, and three axes through it at right angles to each other. Three numbers then give the place of the body, and one arrow from $O$ to the body holds all three.
 
 ## The position vector
 
@@ -24,11 +24,11 @@ The vector $\mathbf{r}$ and the list of numbers $(x, y, z)$ are two views of one
 
 ## Displacement
 
-When a body moves from the point with position $\mathbf{r}_1$ to the point with position $\mathbf{r}_2$, its displacement is
+A change of place is an arrow too: it starts where the body was and ends where the body is now. When a body moves from the point with position $\mathbf{r}_1$ to the point with position $\mathbf{r}_2$, its displacement is
 
 $$ \Delta\mathbf{r} = \mathbf{r}_2 - \mathbf{r}_1 = \Delta x\,\hat{\mathbf{x}} + \Delta y\,\hat{\mathbf{y}} + \Delta z\,\hat{\mathbf{z}}. $$ {#eq:displacement-vector}
 
-As in Chapter 1, $\Delta$ always means the final value minus the initial value. The displacement is the arrow from the start to the end. It does not depend on the origin: move $O$, and $\mathbf{r}_1$ and $\mathbf{r}_2$ both change by the same arrow, which cancels in the difference. A trip in several legs has a displacement that is the sum of the displacements of the legs. Draw the legs head to tail, and the sum goes from the tail of the first to the head of the last. The distance travelled $s$ is the length of the path. It is never less than $\lvert\Delta\mathbf{r}\rvert$, and it is equal only for a straight path that does not turn back.
+As in Chapter 1, $\Delta$ always means the final value minus the initial value. The displacement does not depend on where we put the origin. Move $O$, and $\mathbf{r}_1$ and $\mathbf{r}_2$ both change by the same arrow, which cancels in the difference. A trip in several legs has a displacement that is the sum of the displacements of the legs. Draw the legs head to tail, and the sum goes from the tail of the first to the head of the last. The distance travelled $s$ is the length of the path. It is never less than $\lvert\Delta\mathbf{r}\rvert$, because a straight line is the shortest way between two points. It is equal only for a straight path that does not turn back.
 
 ::: example ex:drone-displacement (The displacement of a drone)
 A drone takes off from a point in a field. It flies $\qty{30}{m}$ east, then $\qty{40}{m}$ north, then climbs $\qty{12}{m}$. Find its displacement, its size and the distance travelled.
@@ -48,7 +48,7 @@ The axes are our choice; the motion is not. Turn the axes, and the arrow $\Delta
 
 $$ x' = x\cos\varphi + y\sin\varphi, \qquad y' = -x\sin\varphi + y\cos\varphi. $$ {#eq:rotate-components}
 
-A short computation gives $x'^2 + y'^2 = x^2 + y^2$, because $\cos^2\varphi + \sin^2\varphi = 1$. The length of the arrow does not change, and neither does the angle between two arrows. These are properties of the arrow itself.
+Square the two components and add them. The products $xy$ cancel, and since $\cos^2\varphi + \sin^2\varphi = 1$, what remains is $x'^2 + y'^2 = x^2 + y^2$. The length of the arrow does not change, and neither does the angle between two arrows. These are properties of the arrow itself.
 
 ::: figure fig:components-two-axes {fig=m1-02-components-two-axes width=0.65}
 One displacement $\Delta\mathbf{r}$ on two sets of axes. On the axes $x$, $y$ its components are $(4, 3)\ \mathrm{m}$. On the axes $x'$, $y'$, turned by $\varphi = 30^\circ$, they are $(4.96, 0.60)\ \mathrm{m}$. The length is $\qty{5.00}{m}$ in both.

@@ -60,9 +60,9 @@ phbFigure("cal-kettle", (function () {
         x = MS[k] * DT;
         out.push('<circle class="dot" cx="' + f(X(x)) + '" cy="' + f(Y(energy(v, MS[k]))) + '" r="3"/>');
       }
-      out.push(tx("lab a", X(4), Y(m.icpt) - 7, (vi ? "hệ số chặn " : "intercept ") + t.num(m.icpt, 1) + " kJ", "start"));
+      out.push(tx("lab a", X(15), Y(12), (vi ? "tung độ gốc " : "intercept ") + t.num(m.icpt, 1) + " kJ", "start"));
       out.push(tx("lab", X(42), Y(C / 1000 * 42) + 16, (vi ? "chỉ riêng nước" : "the water by itself"), "start"));
-      out.push(tx("lab a", X(6), YT, (vi ? "độ dốc " : "slope ") + t.num(m.slope, 3) + " kJ/(kg K)", "start"));
+      out.push(tx("lab a", X(6), YT, (vi ? "hệ số góc " : "slope ") + t.num(m.slope, 3) + " kJ/(kg K)", "start"));
       return out.join("");
     },
   };

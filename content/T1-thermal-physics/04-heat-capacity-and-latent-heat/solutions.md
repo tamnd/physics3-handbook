@@ -22,7 +22,7 @@ title: Solutions
 ::: answer chk:cal-calorimetry
 1. The two bodies are both water, so $c$ cancels in @eq:cal-mixture: $T_\mathrm{f} = (0.50 \times 80 + 0.30 \times 20)/0.80 = \qty{57.5}{°C}$.
 2. $c = 0.40 \times 4186 \times 3.6/(0.20 \times 76.4) = \qty{394}{J/(kg.K)}$. That is close to copper, \qty{385}{J/(kg.K)}, or to brass.
-3. $C_\mathrm{v} = 0.15 \times 449 = \qty{67.4}{J/K}$, and $67.4/4186 = \qty{0.016}{kg}$, so the cup counts as \qty{16}{g} of water.
+3. $C_\mathrm{cal} = 0.15 \times 449 = \qty{67.4}{J/K}$, and $67.4/4186 = \qty{0.016}{kg}$, so the cup counts as \qty{16}{g} of water.
 4. It raises it. The corrected $T_\mathrm{f}$ is higher, so the water gained more heat and the block fell through fewer kelvins. In @fig:cal-cooling the value goes from \qty{827}{J/(kg.K)} to \qty{890}{J/(kg.K)}.
 :::
 
@@ -32,6 +32,7 @@ title: Solutions
 3. $37.524 - 29.018 = \qty{8.506}{J/(mol.K)}$, which is \qty{2.3}{\%} above $R$. Carbon dioxide at \qty{1}{atm} is a little away from an ideal gas.
 4. By @eq:cal-adiabat-temp with $\gamma = 5/3$, $T_2 = 300 \times 3^{2/3} = \qty{624}{K}$.
 :::
+
 ::: answer chk:cal-latent-heat
 1. $Q = mL_\mathrm{f} = 0.50 \times \qty{334}{kJ/kg} = \qty{167}{kJ}$.
 2. In \qty{180}{s} the kettle gives $2000 \times 180 = \qty{360}{kJ}$. That boils away $360/2256 = \qty{0.160}{kg}$, or \qty{160}{g} of water.
@@ -55,6 +56,7 @@ title: Solutions
 4. $c_\mathrm{x} = 627.9 \times 4.58/(0.100 \times 75.42) = \qty{381}{J/(kg.K)}$, \qty{4.5}{\%} too low.
 5. Too high. The gram of water gives $0.001 \times 4186 \times 75.4 = \qty{316}{J}$ as it cools to $\theta_\mathrm{f}$, which the analysis puts down to the coins. The coins give about \qty{3010}{J}, so $c_\mathrm{x}$ comes out about \qty{10}{\%} too high, near \qty{440}{J/(kg.K)}.
 :::
+
 ## Exercises
 
 ::: answer exr:cal-pan-and-water

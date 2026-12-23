@@ -11,7 +11,7 @@ Chuyển động xảy ra trên nhiều thang thời gian. Màn trập của m�
 ## Kí hiệu khoa học
 
 Một số viết bằng **kí hiệu khoa học** là một số từ 1 đến 10 nhân với một lũy thừa của 10:
-$$ a \times 10^{n}, \quad \text{with } 1 \le a < 10 \text{ and } n \text{ a whole number}. $$
+$$ a \times 10^{n}, \quad \text{với } 1 \le a < 10 \text{ và } n \text{ là số nguyên}. $$
 Số mũ $n$ cho biết dấu phẩy thập phân dời đi bao nhiêu chỗ. Một $n$ dương dời nó sang phải, và một $n$ âm dời nó sang trái. Vì vậy
 $$ 86\,400 = 8.64 \times 10^{4}, \qquad 0.001 = 1 \times 10^{-3}, \qquad 0.146 = 1.46 \times 10^{-1}. $$
 Một lũy thừa có số mũ âm nghĩa là một chia cho lũy thừa đó: $10^{-3} = 1/10^{3} = 1/1000$. Trên máy tính bỏ túi, phím EE hoặc EXP nhập lũy thừa của 10. Để nhập $8{,}64 \times 10^{4}$, hãy bấm 8,64, EE, 4.

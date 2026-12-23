@@ -2,7 +2,7 @@
 title: Time and frequency
 ---
 
-@sec:fou-transform found the same pattern three times. A rectangular pulse of width $t_w$ has its first zeros at $\pm 1/t_w$. A Gaussian with $t_0$ in time has $1/t_0$ in frequency. A note that dies away in the time $\tau$ has a line of width $1/(2\pi\tau)$. A signal that is short in time is wide in frequency. This section turns the pattern into a rule and a theorem.
+Let a steady note sound for a shorter and shorter time. In the end you hear a click, with no note in it. @sec:fou-transform found this pattern three times. A rectangular pulse of width $t_w$ has its first zeros at $\pm 1/t_w$. A Gaussian with $t_0$ in time has $1/t_0$ in frequency. A note that dies away in the time $\tau$ has a line of width $1/(2\pi\tau)$. A signal that is short in time is wide in frequency. This section turns the pattern into a rule and a theorem.
 
 ## Tone bursts {#sec:fou-bursts}
 
@@ -52,7 +52,7 @@ The bound gives a floor for any shape. A click with $\sigma_t = \qty{0.3}{ms}$ h
 
 ## A short note has no sharp pitch {#sec:fou-short-note}
 
-Now the questions of @fig:fou-predict. The burst of four cycles of $\qty{440}{Hz}$ lasts $4/\qty{440}{Hz} = \qty{9.1}{ms}$. By @eq:fou-rough-rule its peak is about $1/\qty{9.1}{ms} = \qty{110}{Hz}$ wide. The next note up, $\mathrm{A}\sharp$, is at $\qty{466}{Hz}$, only $\qty{26}{Hz}$ away, so the peak covers several notes, and the burst sounds like a click with a vague pitch. The burst of forty cycles lasts $\qty{91}{ms}$, and its peak is about $\qty{11}{Hz}$ wide, less than half a semitone. Its pitch is clear. The longer burst has a peak ten times narrower. No instrument can play a note that is both short and sharp in pitch; a fast passage of music trades one for the other.
+Now you can answer the two questions of @fig:fou-predict. The burst of four cycles of $\qty{440}{Hz}$ lasts $4/\qty{440}{Hz} = \qty{9.1}{ms}$. By @eq:fou-rough-rule its peak is about $1/\qty{9.1}{ms} = \qty{110}{Hz}$ wide. The next note up, $\mathrm{A}\sharp$, is at $\qty{466}{Hz}$, only $\qty{26}{Hz}$ away, so the peak covers several notes, and the burst sounds like a click with a vague pitch. The burst of forty cycles lasts $\qty{91}{ms}$, and its peak is about $\qty{11}{Hz}$ wide, less than half a semitone. Its pitch is clear. The longer burst has a peak ten times narrower. No instrument can play a note that is both short and sharp in pitch; a fast passage of music trades one for the other.
 
 ## Radar and the width of a pulse {#sec:fou-radar}
 
@@ -62,7 +62,7 @@ A [radar]{.idx key="radar!range resolution"} sends a short pulse of radio waves 
 
 In quantum physics a particle is a wave, and the frequency of the wave is its energy divided by the [Planck constant]{.idx}, $E = hf$. A state that lasts for a time with the width $\sigma_t$ then has an energy with the width $\sigma_E = h\sigma_f$, and @eq:fou-uncertainty gives
 $$ \sigma_E\,\sigma_t \ge \frac{h}{4\pi} = \frac{\hbar}{2} . $$
-An excited atom that lives for a short time emits a line of light with a width in energy, for the same reason that a note that dies away has a width in frequency (@eq:fou-note-width). The same theorem in space, with the wavenumber in place of the frequency, is the [Heisenberg relation]{.idx key="Heisenberg uncertainty relation"} for position and momentum. Volume Q1 takes it up. The physics of quantum mechanics is new; the mathematics is the mathematics of this section.
+An excited atom that lives for a short time emits a line of light with a width in energy, for the same reason that a note that dies away has a width in frequency (@eq:fou-note-width). The same theorem in space, with the wavenumber in place of the frequency, is the [Heisenberg relation]{.idx key="Heisenberg uncertainty relation"} for position and momentum. Volume Q1 takes it up. The physics of quantum mechanics is new, but the mathematics is what you have used in this section.
 
 ::: check chk:fou-uncertainty
 1. A tone burst lasts $\qty{20}{ms}$. About how wide is its peak in a spectrum?

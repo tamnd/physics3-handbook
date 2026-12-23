@@ -1,23 +1,23 @@
 ---
 title: Các phương trình trong môi trường vật chất
 source: content/E1-electricity-and-magnetism/12-maxwell-equations/04-mxw-matter.md
-source_hash: "ab957f82"
+source_hash: "39bb3dfd"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Các phương trình của @sec:mxw-equations đúng ở mọi nơi, cả bên trong thuỷ tinh, nước và sắt. Ở đó mật độ điện tích $\rho$ và mật độ dòng điện $\mathbf{J}$ phải tính mọi điện tích, cả những điện tích bị liên kết trong các phân tử. Khó biết từng [điện tích liên kết]{.idx} một. Trong mục này, chúng ta giấu chúng vào hai trường mới, $\mathbf{D}$ và $\mathbf{H}$. Rồi ta viết các phương trình chỉ với các điện tích tự do và các dòng điện tự do, những thứ mà ta điều khiển và đo được.
+Một cốc nước dường như không mang điện. Thế nhưng nó chứa đầy electron và hạt nhân, và điện trường làm chúng dịch đi một chút. Các phương trình của @sec:mxw-equations cũng đúng bên trong nước, nhưng ở đó $\rho$ và $\mathbf{J}$ phải tính đến mọi điện tích này. Không ai theo dõi được từng điện tích một. Trong mục này, chúng ta giấu các [điện tích liên kết]{.idx} vào hai trường mới, $\mathbf{D}$ và $\mathbf{H}$. Khi đó các phương trình chỉ còn điện tích tự do và dòng điện tự do, là những thứ ta điều khiển và đo được.
 
 ## Điện tích liên kết và dòng điện phân cực
 
-Chương 5 mô tả một điện môi bằng vectơ phân cực $\mathbf{P}$ của nó, tức mômen lưỡng cực trên một đơn vị thể tích (@def:cap-polarization). Khi một điện trường làm phân cực một tấm điện môi, các điện tích trong mỗi phân tử dịch đi một chút, và điện tích liên kết $\sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}}$ xuất hiện trên mỗi mặt (@eq:cap-bound). Cách đếm này cũng dùng được cho mọi mặt kín trong chất. Ở nơi $\mathbf{P}$ như nhau khắp nơi, các điện tích liên kết của các phân tử cạnh nhau triệt tiêu nhau ở bên trong, và điện tích chỉ còn lại trên các mặt. Ở nơi $\mathbf{P}$ thay đổi từ chỗ này sang chỗ khác, chúng không triệt tiêu nhau, như @fig:mxw-bound-density cho thấy.
+Chương 5 mô tả một điện môi bằng vectơ phân cực $\mathbf{P}$ của nó, tức mômen lưỡng cực trên một đơn vị thể tích (@def:cap-polarization). Khi một điện trường làm phân cực một tấm điện môi, các điện tích trong mỗi phân tử dịch đi một chút, và điện tích liên kết $\sigma_\mathrm{b} = \mathbf{P}\cdot\hat{\mathbf{n}}$ xuất hiện trên mỗi mặt (@eq:cap-bound). Cách đếm này cũng dùng được cho mọi mặt kín trong chất. Nếu $\mathbf{P}$ như nhau ở mọi nơi, các điện tích liên kết của các phân tử cạnh nhau triệt tiêu nhau ở bên trong, và điện tích chỉ còn lại trên các mặt. Ở nơi $\mathbf{P}$ thay đổi từ chỗ này sang chỗ khác, chúng không triệt tiêu nhau, như @fig:mxw-bound-density cho thấy.
 
 ::: figure fig:mxw-bound-density {fig=e1-12-bound-density width=1}
 Một tấm bị phân cực được chia thành bốn ô. Mỗi ô có điện tích liên kết $-P$ trên một đơn vị diện tích ở mặt trái và $+P$ ở mặt phải, và mỗi dấu ứng với một đơn vị. (a) Với $\mathbf{P}$ đều, các điện tích trên các mặt bên trong triệt tiêu nhau. (b) Với $\mathbf{P}$ tăng dần sang phải, mỗi mặt bên trong giữ một điện tích âm: $\rho_\mathrm{b} = -\nabla\cdot\mathbf{P}$ âm ở nơi $\mathbf{P}$ tăng. Tổng vẫn bằng không.
 :::
 
 ::: derivation der:mxw-bound-density (Mật độ điện tích liên kết và dòng điện phân cực)
-Trong lúc vectơ phân cực tăng từ không đến $\mathbf{P}$, điện tích liên kết $\mathbf{P}\cdot\mathrm{d}\mathbf{A}$ đi qua mỗi mảnh nhỏ $\mathrm{d}\mathbf{A}$ của một mặt, như trên mặt của tấm điện môi ở Chương 5. Vậy điện tích liên kết đi ra khỏi một mặt kín $S$ là $\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A}$. Lúc đầu thể tích $V$ bên trong trung hoà, nên điện tích liên kết còn lại trong nó là
+Trong một thể tích còn lại bao nhiêu điện tích? Trong lúc vectơ phân cực tăng từ không đến $\mathbf{P}$, điện tích liên kết $\mathbf{P}\cdot\mathrm{d}\mathbf{A}$ đi qua mỗi mảnh nhỏ $\mathrm{d}\mathbf{A}$ của một mặt, như trên mặt của tấm điện môi ở Chương 5. Vậy điện tích liên kết đi ra khỏi một mặt kín $S$ là $\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A}$. Lúc đầu thể tích $V$ bên trong trung hòa, nên điện tích liên kết còn lại trong nó là
 $$ Q_\mathrm{b} = -\oint_S \mathbf{P}\cdot\mathrm{d}\mathbf{A} = -\int_V \nabla\cdot\mathbf{P}\,\mathrm{d}V , $$
 theo định lí divergence. Điều này đúng với mọi thể tích, nên mật độ điện tích liên kết là
 $$ \rho_\mathrm{b} = -\nabla\cdot\mathbf{P} . $$ {#eq:mxw-bound-density}
@@ -26,21 +26,21 @@ $$ \mathbf{J}_\mathrm{p} = \frac{\partial\mathbf{P}}{\partial t} . $$ {#eq:mxw-p
 Kiểm tra lại bằng @eq:mxw-continuity: $\partial\rho_\mathrm{b}/\partial t = -\nabla\cdot(\partial\mathbf{P}/\partial t) = -\nabla\cdot\mathbf{J}_\mathrm{p}$. Điện tích liên kết được bảo toàn.
 :::
 
-$\mathbf{J}_\mathrm{p}$ là **dòng điện phân cực**. Nó là một dòng điện tích thật: mỗi điện tích trong mỗi phân tử dời đi một đoạn ngắn, và nhiều phân tử cùng nhau mang một dòng điện, như @fig:mxw-polarization-current cho thấy. Nó không thể chạy lâu theo một chiều, vì các điện tích vẫn ở trong phân tử của chúng. Trong một điện trường xoay chiều, nó chạy tới chạy lui, và điện môi của một tụ điện trong mạch điện xoay chiều mang nó suốt thời gian.
+$\mathbf{J}_\mathrm{p}$ là **dòng điện phân cực**. Nó là một dòng điện tích thật: mỗi điện tích trong mỗi phân tử dời đi một đoạn ngắn, và nhiều phân tử cùng nhau mang một dòng điện, như @fig:mxw-polarization-current cho thấy. Nó không thể chạy lâu theo một chiều, vì các điện tích vẫn ở trong phân tử của chúng. Trong điện trường xoay chiều, nó chạy qua chạy lại, và trong điện môi của một tụ điện ở mạch xoay chiều lúc nào cũng có nó.
 
 ::: figure fig:mxw-polarization-current {fig=e1-12-pol-current width=1}
 Một điện môi giữa hai bản của một tụ điện đang tích điện. (a) Các phân tử là các lưỡng cực, và mỗi phân tử giãn thêm một chút trong lúc điện trường tăng. (b) Điện tích liên kết trên các mặt của tấm điện môi tăng lên, và các điện tích chuyển động bên trong mang dòng điện phân cực $\partial\mathbf{P}/\partial t$ qua mọi mặt phẳng trong tấm.
 :::
 
-Chất từ có các [dòng điện liên kết]{.idx} của riêng nó. Chương 9 mô tả một chất bị từ hoá bằng vectơ từ hoá $\mathbf{M}$ của nó, tức mômen từ trên một đơn vị thể tích. Chương đó cũng chỉ ra rằng các vòng dòng điện nguyên tử của nó tác dụng lên từ trường như một dòng điện với mật độ $\nabla\times\mathbf{M}$. [Divergence của một rôta]{.idx key="divergence!của một rôta"} bằng không (@eq:mxw-div-curl), nên dòng điện này không đưa điện tích vào hay ra khỏi vùng nào. @fig:mxw-mag-current cho thấy dòng điện này chạy ở đâu trong một thanh bị từ hoá đều: các vòng nguyên tử triệt tiêu nhau ở bên trong, và một dòng điện còn lại trên bề mặt.
+Trong vật liệu từ cũng có các [dòng điện liên kết]{.idx}. Chương 9 mô tả một chất bị từ hóa bằng vectơ từ hóa $\mathbf{M}$ của nó, tức mômen từ trên một đơn vị thể tích. Chương đó cũng chỉ ra rằng các vòng dòng điện nguyên tử của nó tác dụng lên từ trường như một dòng điện với mật độ $\nabla\times\mathbf{M}$. [Divergence của một rôta]{.idx key="divergence!của một rôta"} bằng không (@eq:mxw-div-curl), nên dòng điện này không đưa điện tích vào hay ra khỏi vùng nào. @fig:mxw-mag-current cho thấy dòng điện này chạy ở đâu trong một thanh bị từ hóa đều: các vòng nguyên tử triệt tiêu nhau ở bên trong, và một dòng điện còn lại trên bề mặt.
 
 ::: figure fig:mxw-mag-current {fig=e1-12-mag-current width=1}
-Dòng điện liên kết của một thanh bị từ hoá. (a) Trong một mặt cắt ngang, với $\mathbf{M}$ hướng ra khỏi trang, các dòng điện nguyên tử của những ô cạnh nhau chạy ngược chiều nhau dọc theo mỗi cạnh bên trong và triệt tiêu nhau. Quanh mép thì không có gì triệt tiêu. (b) Thanh nhìn từ bên cạnh: dòng điện liên kết chạy quanh bề mặt của nó, như dòng điện của một ống dây. Bên trong một $\mathbf{M}$ đều, rôta bằng không.
+Dòng điện liên kết của một thanh bị từ hóa. (a) Trong một mặt cắt ngang, với $\mathbf{M}$ hướng ra khỏi trang, các dòng điện nguyên tử của những ô cạnh nhau chạy ngược chiều nhau dọc theo mỗi cạnh bên trong và triệt tiêu nhau. Quanh mép thì không có gì triệt tiêu. (b) Thanh nhìn từ bên cạnh: dòng điện liên kết chạy quanh bề mặt của nó, như dòng điện của một ống dây. Bên trong một $\mathbf{M}$ đều, rôta bằng không.
 :::
 
 ## Điện tích tự do và các trường D và H
 
-Tách mỗi mật độ thành một phần tự do và một phần liên kết:
+Bây giờ ta có thể phân loại các điện tích. Tách mỗi mật độ thành một phần tự do và một phần liên kết:
 $$ \rho = \rho_\mathrm{f} - \nabla\cdot\mathbf{P} , \qquad \mathbf{J} = \mathbf{J}_\mathrm{f} + \frac{\partial\mathbf{P}}{\partial t} + \nabla\times\mathbf{M} . $$
 Ở đây $\rho_\mathrm{f}$ và $\mathbf{J}_\mathrm{f}$ là các điện tích và dòng điện mà ta đưa vào: điện tích trên các bản, dòng điện trong dây dẫn, các ion trôi trong nước muối.
 
@@ -72,12 +72,12 @@ cùng với $\nabla\cdot\mathbf{B} = 0$ và $\nabla\times\mathbf{E} = -\partial\
 | Gauss, dạng tích phân | $\oint_S \mathbf{E}\cdot\mathrm{d}\mathbf{A} = Q_\text{enc}/\varepsilon_0$ | $\oint_S \mathbf{D}\cdot\mathrm{d}\mathbf{A} = Q_\text{f,enc}$ |
 | Ampère-Maxwell, dạng tích phân | $\oint_C \mathbf{B}\cdot\mathrm{d}\boldsymbol{\ell} = \mu_0 I_\text{enc} + \mu_0\varepsilon_0\,\mathrm{d}\Phi_E/\mathrm{d}t$ | $\oint_C \mathbf{H}\cdot\mathrm{d}\boldsymbol{\ell} = I_\text{f,enc} + \mathrm{d}\Phi_D/\mathrm{d}t$ |
 
-Ở đây $\Phi_D$ là thông lượng của $\mathbf{D}$ qua một mặt có bờ là $C$. Cái giá của dạng tự do là giờ ta có bốn trường, mà chỉ hai trong số đó, $\mathbf{E}$ và $\mathbf{B}$, tác dụng lực lên điện tích. Ta cần chất để nối $\mathbf{D}$ với $\mathbf{E}$ và $\mathbf{H}$ với $\mathbf{B}$. Với các chất đơn giản của tập này, các mối nối đó là
+Ở đây $\Phi_D$ là thông lượng của $\mathbf{D}$ qua một mặt có bờ là $C$. Dạng này có cái giá của nó: giờ ta có bốn trường, mà chỉ hai trong số đó, $\mathbf{E}$ và $\mathbf{B}$, tác dụng lực lên điện tích. Muốn biết $\mathbf{D}$ liên hệ với $\mathbf{E}$ và $\mathbf{H}$ liên hệ với $\mathbf{B}$ ra sao, ta phải biết đó là chất gì. Với các chất đơn giản của tập này, các mối liên hệ đó là
 $$ \mathbf{D} = \kappa\varepsilon_0\mathbf{E} , \qquad \mathbf{B} = \mu_\mathrm{r}\mu_0\mathbf{H} , \qquad \mathbf{J}_\mathrm{f} = \sigma\mathbf{E} , $$ {#eq:mxw-linear}
-với hằng số điện môi $\kappa$ của Chương 5, độ từ thẩm tương đối $\mu_\mathrm{r}$ của Chương 9 và độ dẫn điện $\sigma$ của Chương 6. Chúng là các mô hình, không phải định luật: mỗi mối nối đúng cho một chất, với các trường không quá mạnh, và trong một khoảng tần số.
+với hằng số điện môi $\kappa$ của Chương 5, độ từ thẩm tương đối $\mu_\mathrm{r}$ của Chương 9 và độ dẫn điện $\sigma$ của Chương 6. Chúng là các mô hình, không phải định luật: mỗi mối liên hệ chỉ đúng cho một chất, với các trường không quá mạnh, và trong một khoảng tần số.
 
 ::: example ex:mxw-dielectric-gap (Dòng điện dịch trong một điện môi)
-Một tụ điện có hai bản tròn diện tích $A$ và một tấm giấy trong khe, với $\kappa = 2{,}69$ lấy từ bài thí nghiệm của Chương 5 (@lab:cap-epsilon0). Một dòng điện không đổi $I = \qty{1.0}{mA}$ tích điện cho nó. Phần nào của dòng điện dịch trong giấy là dòng điện tích, và từ trường giữa hai bản là bao nhiêu?
+Một tụ điện có hai bản tròn diện tích $A$ và một tấm giấy trong khe, với $\kappa = 2{,}69$ lấy từ bài thí nghiệm của Chương 5 (@lab:cap-epsilon0). Một dòng điện không đổi $I = \qty{1.0}{mA}$ tích điện cho nó. Bao nhiêu phần của dòng điện dịch trong giấy là dòng điện tích, và từ trường giữa hai bản bằng bao nhiêu?
 
 *Điện tích tự do.* Hai bản mang $\pm Q$, và định luật Gauss cho $\mathbf{D}$ (@eq:cap-gauss-d) cho $D = Q/A$ trong khe. Vậy $\partial D/\partial t = I/A$, và thông lượng của $\partial\mathbf{D}/\partial t$ qua khe là $I$, dù có giấy hay không.
 
@@ -86,7 +86,7 @@ Một tụ điện có hai bản tròn diện tích $A$ và một tấm giấy t
 *Từ trường.* Giấy không có từ tính, nên $\mu_\mathrm{r} = 1$ và $\mathbf{B} = \mu_0\mathbf{H}$. Vế phải của @eq:mxw-matter-ampere có cùng thông lượng như khi không có giấy, nên từ trường giữa hai bản lại là @eq:mxw-b-inside: $B = \mu_0 I r/(2\pi R^2)$. Giấy làm thay đổi hiệu điện thế giữa hai bản ứng với một điện tích cho trước, nhưng không làm thay đổi từ trường ứng với một dòng điện cho trước.
 :::
 
-@fig:mxw-d-and-e cho thấy hai trường trong một khe mà tờ giấy chỉ lấp một phần. $\mathbf{D}$ có cùng độ lớn trong không khí và trong giấy, vì chỉ điện tích tự do trên các bản quyết định nó. $\mathbf{E}$ trong giấy nhỏ hơn $\kappa$ lần, vì điện tích liên kết trên các mặt của tấm kéo ngược lại trường của các bản.
+@fig:mxw-d-and-e cho thấy hai trường trong một khe mà tờ giấy chỉ lấp một phần. $\mathbf{D}$ có cùng độ lớn trong không khí và trong giấy, vì chỉ điện tích tự do trên các bản quyết định nó. $\mathbf{E}$ trong giấy nhỏ hơn $\kappa$ lần, vì điện trường của điện tích liên kết trên các mặt của tấm ngược chiều với điện trường của hai bản.
 
 ::: figure fig:mxw-d-and-e {fig=e1-12-d-and-e width=1}
 Một tụ điện đã tích điện với một tấm giấy, $\kappa = 2{,}69$, ở giữa khe. (a) Các mũi tên của $\mathbf{D}$ dài như nhau trong không khí và trong giấy. (b) Các mũi tên của $\varepsilon_0\mathbf{E}$ bằng chúng trong không khí và chỉ dài bằng $1/\kappa$ trong giấy, nơi điện tích liên kết trên các mặt của tấm làm yếu trường.
@@ -94,7 +94,7 @@ Một tụ điện đã tích điện với một tấm giấy, $\kappa = 2{,}69
 
 ## Một tụ điện bị rò
 
-Không có chất cách điện nào hoàn hảo. Lấp khe của một tụ điện bằng một chất vừa có hằng số điện môi $\kappa$ vừa có độ dẫn điện nhỏ $\sigma$, tích điện cho hai bản đến $\pm Q_0$, rồi bỏ dây nối đi. [Điện tích rò]{.idx key="tụ điện!dòng điện rò của"} qua chất từ bản này sang bản kia, như trong @fig:mxw-leaky.
+Hãy tích điện cho một tụ điện, bỏ dây nối đi, rồi một lúc sau quay lại: một phần điện tích đã mất, vì không có chất cách điện nào hoàn hảo. Lấp khe của một tụ điện bằng một chất vừa có hằng số điện môi $\kappa$ vừa có độ dẫn điện nhỏ $\sigma$, tích điện cho hai bản đến $\pm Q_0$, rồi bỏ dây nối đi. [Điện tích rò]{.idx key="tụ điện!dòng điện rò của"} qua chất từ bản này sang bản kia, như trong @fig:mxw-leaky.
 
 ::: example ex:mxw-leaky (Tụ điện bị rò)
 Hai bản có diện tích $A$ và khe $d$, và các mép ở rất xa. Điện tích rò nhanh đến mức nào, và sự rò tạo ra từ trường gì?
@@ -105,7 +105,7 @@ Thời gian $\tau$ chỉ phụ thuộc vào chất. Diện tích và khe triệt
 
 *Từ trường.* Tại mỗi điểm trong khe, $\partial D/\partial t = (\mathrm{d}Q/\mathrm{d}t)/A = -J_\mathrm{f}$. Dòng điện tự do chạy từ bản dương sang bản âm, và dòng điện dịch chạy ngược lại. Tổng của chúng bằng không, nên vế phải của @eq:mxw-matter-ampere bằng không và sự rò không tạo ra từ trường, như với quả cầu trong @ex:mxw-leaking-sphere.
 
-*Số liệu.* Với thuỷ tinh cửa sổ, $\kappa = 7$ và $\sigma = \qty{1e-12}{S/m}$ như trong @fig:mxw-ratio, ta có $\tau = \qty{62}{s}$. Với nước biển, $\kappa = 80$ và $\sigma = \qty{5}{S/m}$, ta có $\tau = \qty{1.4e-10}{s}$. Một điện tích đặt vào nước biển lan ra bề mặt của nó trong một phần nhỏ của một nanô giây.
+*Số liệu.* Với thủy tinh cửa sổ, $\kappa = 7$ và $\sigma = \qty{1e-12}{S/m}$ như trong @fig:mxw-ratio, ta có $\tau = \qty{62}{s}$. Với nước biển, $\kappa = 80$ và $\sigma = \qty{5}{S/m}$, ta có $\tau = \qty{1.4e-10}{s}$. Một điện tích đặt vào nước biển lan ra bề mặt của nó trong một phần nhỏ của một nanô giây.
 :::
 
 ::: figure fig:mxw-leaky {fig=e1-12-leaky width=0.8}
@@ -118,6 +118,6 @@ Xét một chất đồng nhất không có điện tích tự do và dòng đi�
 
 ::: check chk:mxw-matter
 1. Trong một điện môi, vectơ phân cực là $\mathbf{P} = (\qty{2.0e-6}{C/m^3})\,x\,\hat{\mathbf{x}}$. Mật độ điện tích liên kết là bao nhiêu?
-2. Một tụ điện lấp đầy thuỷ tinh, $\kappa = 7$, được tích điện bởi một dòng điện $I$. Dòng điện phân cực chiếm bao nhiêu phần của dòng điện dịch trong thuỷ tinh?
+2. Một tụ điện lấp đầy thủy tinh, $\kappa = 7$, được tích điện bởi một dòng điện $I$. Dòng điện phân cực chiếm bao nhiêu phần của dòng điện dịch trong thủy tinh?
 3. Các phương trình trong môi trường vật chất chỉ dùng điện tích tự do. Vậy các điện tích liên kết có bị bỏ ra khỏi vật lí không?
 :::

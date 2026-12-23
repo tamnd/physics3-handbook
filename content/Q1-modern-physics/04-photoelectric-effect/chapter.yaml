@@ -1,7 +1,7 @@
 title: The photoelectric effect
 budget: 52
-concepts: [photoelectric-effect, stopping-potential, threshold-frequency, work-function, photon, einstein-photoelectric-equation]
-figures: [q1-04-opening, q1-04-phototube, q1-04-iv-intensity, q1-04-iv-colours, q1-04-v0-nu, q1-04-wave-energy, q1-04-kerr-shutter, q1-04-wave-vs-data, q1-04-one-photon, q1-04-fermi-sea, q1-04-work-functions, q1-04-lines]
+concepts: [photoelectric-effect, stopping-potential, threshold-frequency, work-function, photon, einstein-photoelectric-equation, contact-potential, photon-flux, photomultiplier, quantum-efficiency, turn-on-voltage]
+figures: [q1-04-opening, q1-04-phototube, q1-04-iv-intensity, q1-04-iv-colours, q1-04-v0-nu, q1-04-wave-energy, q1-04-kerr-shutter, q1-04-wave-vs-data, q1-04-one-photon, q1-04-fermi-sea, q1-04-work-functions, q1-04-lines, q1-04-contact, q1-04-millikan-curves, q1-04-millikan-fit, q1-04-h-values, q1-04-photon-counts, q1-04-pmt, q1-04-photon-buildup, q1-04-band-gap, q1-04-solar, q1-04-vision, q1-04-led-circuit, q1-04-led-iv, q1-04-led-fit]
 sims: []
-data: []
-sources: [millikan1916, hertz1887, hallwachs1888, lenard1902, lawrence1928, michaelson1977, einstein1905a, fowler1931]
+data: [millikan1916, solar-am0]
+sources: [millikan1916, hertz1887, hallwachs1888, lenard1902, lawrence1928, michaelson1977, einstein1905a, fowler1931, millikan1913, planck1901, astm2000, taylor1909, lewis1926, shockley1961, hecht1942, krane2019, eisberg1985]

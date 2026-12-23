@@ -1,12 +1,12 @@
 ---
 title: Những quan niệm sai về các lực trong đời sống
 source: content/M1-mechanics/04-everyday-forces/09-everyday-forces-misconceptions.md
-source_hash: "f4ca5874"
+source_hash: "097f7c70"
 translator: agent:m1ch04
 reviewed_by: ""
 ---
 
-Các lực của chương này là các lực của đời sống hằng ngày, và đời sống hằng ngày gán cho mỗi lực một hình ảnh thường là sai. Các nghiên cứu về sinh viên trong những khoá cơ học đầu tiên đã gặp những quan niệm như dưới đây, và thấy rằng nhiều quan niệm vẫn còn sau khoá học [@clement1982; @halloun1985]. Mỗi khung nêu tên một quan niệm, nói vì sao nó sai, và chỉ ra chỗ trong bài giải quyết nó.
+Bạn đã cảm nhận mọi lực của chương này từ rất lâu trước khi đọc về chúng, và từ đó bạn có sẵn một hình dung về từng lực. Những hình dung ấy có ích, nhưng một số thì sai. Các nghiên cứu về sinh viên trong những khóa cơ học đầu tiên đã gặp những quan niệm như dưới đây, và thấy rằng nhiều quan niệm vẫn còn sau khóa học [@clement1982; @halloun1985]. Mỗi khung nêu tên một quan niệm, nói vì sao nó sai, và chỉ ra chỗ trong bài giải quyết nó.
 
 ::: misconception mis:normal-equals-weight (Phản lực pháp tuyến luôn bằng trọng lượng)
 "Mặt bàn đẩy lên với lực $mg$, vì quyển sách nặng $mg$." Điều này chỉ đúng với một vật đứng yên hoặc chuyển động với vận tốc không đổi trên một mặt nằm ngang, khi không có lực thẳng đứng nào khác. Phản lực pháp tuyến không có công thức riêng. Nó nhận giá trị giữ cho vật không đi vào trong bề mặt, và bạn tìm nó từ định luật 2 Newton. @fig:misconception-normal-equals-weight vẽ ba vật 1,0 kg có cùng trọng lượng và ba phản lực pháp tuyến khác nhau. Một bàn tay ấn xuống làm $F_N$ lớn hơn trọng lượng. Trên mặt nghiêng, $F_N = mg\cos\theta$ nhỏ hơn. Trong thang máy tăng tốc khi đi lên, $F_N = m(g + a_y)$ lớn hơn, theo @eq:apparent-weight. Xem @sec:weight-and-normal-force và @fig:normal-adjusts.
@@ -25,7 +25,7 @@ Ba vật 1,0 kg, mỗi vật có trọng lượng $F_g = \qty{9.81}{N}$, vẽ th
 :::
 
 ::: misconception mis:friction-area (Lực ma sát tăng theo diện tích tiếp xúc)
-"Một lốp xe rộng hay một viên gạch đặt trên mặt lớn bám tốt hơn, vì có nhiều bề mặt chạm nhau hơn." Lực ma sát khô, $F_{f,k} = \mu_k F_N$ hoặc tối đa $\mu_s F_N$, không phụ thuộc vào diện tích biểu kiến. Sự tiếp xúc thật xảy ra ở đỉnh của những chỗ gồ ghề nhỏ, và diện tích tiếp xúc thật tăng theo tải, chứ không theo diện tích biểu kiến. Một mặt lớn hơn chia cùng một tải cho nhiều chỗ gồ ghề hơn, và mỗi chỗ bị ép ít hơn. @fig:friction-area vẽ viên gạch trên hai mặt với cùng một lực ma sát. Lốp xe là một trường hợp khác: cao su không tuân theo mô hình ma sát khô, như @sec:friction giải thích.
+"Một lốp xe rộng hay một viên gạch đặt trên mặt lớn bám tốt hơn, vì có nhiều bề mặt chạm nhau hơn." Lực ma sát khô, $F_{f,k} = \mu_k F_N$ hoặc tối đa $\mu_s F_N$, không phụ thuộc vào diện tích biểu kiến. Sự tiếp xúc thực xảy ra ở đỉnh của những chỗ gồ ghề nhỏ, và diện tích tiếp xúc thực tăng theo tải, chứ không theo diện tích biểu kiến. Một mặt lớn hơn chia cùng một tải cho nhiều chỗ gồ ghề hơn, và mỗi chỗ bị ép ít hơn. @fig:friction-area vẽ viên gạch trên hai mặt với cùng một lực ma sát. Lốp xe là một trường hợp khác: cao su không tuân theo mô hình ma sát khô, như @sec:friction giải thích.
 :::
 
 ::: misconception mis:heavy-slides-faster (Vật nặng hơn trượt xuống dốc nhanh hơn)
@@ -33,7 +33,7 @@ Ba vật 1,0 kg, mỗi vật có trọng lượng $F_g = \qty{9.81}{N}$, vẽ th
 :::
 
 ::: misconception mis:centrifugal-force (Vật chuyển động tròn chịu một lực hướng ra ngoài)
-"Ở một khúc cua gắt, có một lực ném bạn ra ngoài vào cửa xe." Nhìn từ mặt đường, một hệ quy chiếu quán tính, không có lực nào đẩy bạn ra ngoài. Cơ thể bạn có xu hướng tiếp tục đi thẳng, theo định luật 1, trong khi chiếc xe rẽ bên dưới bạn. Khi đó cửa xe đẩy bạn vào trong, về phía tâm khúc cua, và lực đẩy vào trong này là hợp lực làm bạn đi theo khúc cua. Trên giản đồ lực của một vật chuyển động tròn, hợp lực hướng vào tâm và có độ lớn $mv^2/r$. Không có lực hướng ra ngoài nào để thêm vào. Một "lực li tâm" hướng ra ngoài chỉ xuất hiện trong hệ quy chiếu quay cùng chiếc xe, dưới dạng một lực quán tính, và Chương 13 xét nó ở đó. Xem @sec:forces-in-circles.
+"Ở một khúc cua gắt, có một lực hất bạn ra ngoài, vào cửa xe." Nhìn từ mặt đường, một hệ quy chiếu quán tính, không có lực nào đẩy bạn ra ngoài. Cơ thể bạn có xu hướng tiếp tục đi thẳng, theo định luật 1, trong khi chiếc xe rẽ bên dưới bạn. Khi đó cửa xe đẩy bạn vào trong, về phía tâm khúc cua, và lực đẩy vào trong này là hợp lực làm bạn đi theo khúc cua. Trên giản đồ lực của một vật chuyển động tròn, hợp lực hướng vào tâm và có độ lớn $mv^2/r$. Không có lực hướng ra ngoài nào để thêm vào. Một "lực li tâm" hướng ra ngoài chỉ xuất hiện trong hệ quy chiếu quay cùng chiếc xe, dưới dạng một lực quán tính, và Chương 13 xét nó ở đó. Xem @sec:forces-in-circles.
 :::
 
 ::: misconception mis:pulley-same-tension (Lực căng ở hai bên ròng rọc nào cũng như nhau)

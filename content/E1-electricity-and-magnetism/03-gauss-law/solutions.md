@@ -19,10 +19,10 @@ title: Solutions
 :::
 
 ::: answer chk:gau-law
-1. The enclosed charge is \qty{-2.0}{nC}, so the flux is $q_\text{enc}/\varepsilon_0 = \qty{-226}{N m^2/C}$. The charge outside adds nothing.
+1. The enclosed charge is \qty{-2.0}{nC}, so the flux is $q_\text{enc}/\varepsilon_0 = \qty{-226}{N m^2/C}$. A charge outside adds nothing.
 2. Not always. A closed surface in a uniform field has zero flux, and the field on it is not zero. A sphere round a dipole is another example.
 3. No. Both surfaces enclose the same charge, so both have the flux $q/\varepsilon_0$.
-4. The flux of a point charge through a sphere would be $E \times 4\pi r^2 \propto 1/r$, so it would depend on the size of the sphere. The flux of a charge outside a surface would not cancel either.
+4. The flux of a point charge through a sphere would be $E \times 4\pi r^2 \propto 1/r$, so it would depend on the size of the sphere. For a charge outside a surface, the flux would not cancel either.
 :::
 
 ::: answer chk:gau-symmetry
@@ -79,7 +79,7 @@ The net number of lines that go out is $30 - 6 = 24$. At 12 lines for each nanoc
 :::
 
 ::: answer exr:gau-off-centre
-The flux does not change. The field on the sphere changes. No, Gauss's law by itself does not give it.
+The flux does not change, but the field on the sphere does. No, Gauss's law by itself does not give that field.
 :::
 
 ::: solution exr:gau-off-centre
@@ -115,7 +115,7 @@ The total flux is $q/(4\varepsilon_0)$. The two faces that contain the edge have
 :::
 
 ::: solution exr:gau-edge-charge
-Four equal cubes share the edge, @fig:gau-exr-edge-charge. Together they make a box that encloses the charge, so the flux out of the box is $q/\varepsilon_0$. The four cubes are placed in the same way round the charge, so each one has a quarter of the flux, $q/(4\varepsilon_0)$. The two faces that contain the edge also contain the charge. The field of the charge points along each line from the charge, so on these faces it lies in the face, and $\mathbf{E}\cdot\hat{\mathbf{n}} = 0$.
+Four equal cubes share the edge, @fig:gau-exr-edge-charge. Together they make a box that encloses the charge, so the flux out of the box is $q/\varepsilon_0$. They are placed in the same way round the charge, so each one has a quarter of the flux, $q/(4\varepsilon_0)$. The two faces that contain the edge also contain the charge. Its field points along each line from the charge, so on these faces it lies in the face, and $\mathbf{E}\cdot\hat{\mathbf{n}} = 0$.
 :::
 
 ::: answer exr:gau-rho-r

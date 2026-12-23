@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ## Xe buýt nhìn từ mặt đường và từ một chỗ ngồi
 
-Một chiếc xe buýt chạy dọc một con đường thẳng, bằng phẳng với \qty{12}{m/s}. Một chiếc xe đẩy đồ chơi đứng trên sàn xe, có thể lăn tự do dọc theo xe buýt. Các bánh của nó nhẹ và quay tự do, nên sàn xe hầu như không đẩy hay kéo chiếc xe đẩy dọc theo con đường. Sau đó người lái xe phanh, và xe buýt chậm đi \qty{3.0}{m/s} trong mỗi giây (bịa ra).
+Một chiếc xe buýt chạy dọc một con đường thẳng, bằng phẳng với \qty{12}{m/s}. Một chiếc xe đẩy đồ chơi đứng trên sàn xe, có thể lăn tự do dọc theo xe buýt. Các bánh của nó nhẹ và quay tự do, nên sàn xe hầu như không đẩy hay kéo chiếc xe đẩy dọc theo con đường. Sau đó người lái xe phanh, và xe buýt chậm đi \qty{3.0}{m/s} trong mỗi giây (số liệu giả định).
 
 Trước hết hãy quan sát từ mặt đường, @fig:inr-bus-frames (a). Trước khi phanh có tác dụng, xe buýt và xe đẩy đều chuyển động với \qty{12}{m/s}. Khi xe buýt phanh, hợp lực tác dụng lên xe đẩy dọc theo con đường vẫn bằng không. Vì vậy xe đẩy giữ nguyên vận tốc \qty{12}{m/s} của nó, như định luật 1 Newton nói. Xe buýt chậm lại còn \qty{10.5}{m/s} sau \qty{0.5}{s} và còn \qty{9.0}{m/s} sau \qty{1.0}{s}. Xe buýt tụt lại phía sau xe đẩy, và xe đẩy chuyển động về phía đầu xe buýt.
 

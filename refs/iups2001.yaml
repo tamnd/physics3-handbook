@@ -1,0 +1,12 @@
+key: iups2001
+type: article
+authors: [IUPS Thermal Commission]
+title: Glossary of terms for thermal physiology, third edition
+journal: Japanese Journal of Physiology
+volume: 51
+number: 2
+year: 2001
+pages: 245-280
+url: https://heathealth.info/assets/Glossary-of-terms-for-thermal-phys.pdf
+open: true
+note: The glossary of the Commission for Thermal Physiology of the International Union of Physiological Sciences. It gives 1 clo = 0.18 °C m² h/kcal = 0.155 °C m²/W and 1 met = 58.15 W/m² = 50 kcal/(h m²). It gives the Du Bois surface area as 0.202 W^0.425 H^0.725 m², with W in kg and H in m, and the latent heat of vaporization of water as 2490.9 - 2.34 T J/g, which is 2411.3 J/g at 34 °C. Crossref has no record of this edition. Volume B1 Chapter 4 uses it for the met and the clo in SI units and the latent heat of sweat.

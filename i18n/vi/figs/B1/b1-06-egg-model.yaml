@@ -1,0 +1,10 @@
+# The labels of figs/B1/b1-06-egg-model.py in Vietnamese.
+'yolk': 'lòng đỏ'
+'white': 'lòng trắng'
+'shell': 'vỏ'
+'air cell': 'túi khí'
+'(a)~an egg': '(a)~một quả trứng'
+'(b)~the model': '(b)~mô hình'
+'$\text{one } D,\ \rho = 1000\ \mathrm{kg/m^3}$': '$\text{một } D,\ \rho = 1000\ \mathrm{kg/m^3}$'
+? 'Two drawings side by side. (a) An egg cut along its length, the blunt end on the right: a thin shell, a white inside it, a round yolk near the middle and a small air cell at the blunt end, each named. (b) A circle of radius R with a dashed circle inside it of radius 0.70 R, the edge of the yolk; the words one D, rho = 1000 kg/m^3 are written under it.'
+: 'Hai hình vẽ đặt cạnh nhau. (a) Một quả trứng bổ dọc, đầu tù ở bên phải: một lớp vỏ mỏng, lòng trắng bên trong, một lòng đỏ tròn gần giữa và một túi khí nhỏ ở đầu tù, mỗi phần có ghi tên. (b) Một đường tròn bán kính R với một đường tròn nét đứt bên trong bán kính 0,70 R, mép của lòng đỏ; bên dưới ghi một D, rho = 1000 kg/m^3.'

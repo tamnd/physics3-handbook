@@ -1,14 +1,14 @@
 ---
 title: Phương trình sóng
 source: content/E1-electricity-and-magnetism/13-em-waves/01-emw-wave-equation.md
-source_hash: "b15f11dc"
+source_hash: "6941126c"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
 
-Chương 12 kết thúc với bốn [phương trình Maxwell]{.idx key="các phương trình Maxwell!trong chân không"} (@sec:mxw-equations). Trong một miền chân không, không có điện tích và không có dòng điện, chúng là (@eq:mxw-vacuum)
+Vào một đêm quang, hãy nhìn một ngôi sao. Ánh sáng của nó đã lên đường từ nhiều năm trước, và suốt thời gian ấy ánh sáng đi qua chân không, không có điện tích nào ở gần để tạo ra trường. Phải có điều gì đó duy trì nó. Bốn [phương trình Maxwell]{.idx key="các phương trình Maxwell!trong chân không"} của @sec:mxw-equations cho ta biết đó là gì. Trong một miền không có điện tích và không có dòng điện, chúng là (@eq:mxw-vacuum)
 $$ \nabla\cdot\mathbf{E} = 0 , \qquad \nabla\cdot\mathbf{B} = 0 , \qquad \nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t} , \qquad \nabla\times\mathbf{B} = \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t} . $$ {#eq:emw-vacuum}
-Hai phương trình cuối buộc hai trường với nhau. Một từ trường biến đổi theo thời gian tạo ra một điện trường bao quanh nó (định luật Faraday, Chương 10). Một điện trường biến đổi theo thời gian tạo ra một từ trường bao quanh nó (dòng điện dịch của @sec:mxw-displacement). Vậy một $\mathbf{E}$ biến đổi tạo ra một $\mathbf{B}$ biến đổi, $\mathbf{B}$ này lại tạo ra một $\mathbf{E}$ biến đổi, và cứ thế. Liệu hai trường có thể duy trì lẫn nhau, ở xa mọi điện tích? Mục này chỉ ra rằng có. Khi đó khuôn mẫu của các trường chuyển động trong không gian, với một tốc độ do các phương trình quyết định.
+Hai phương trình cuối gắn hai trường với nhau. Một từ trường biến đổi theo thời gian tạo ra một điện trường bao quanh nó (định luật Faraday, Chương 10). Một điện trường biến đổi theo thời gian tạo ra một từ trường bao quanh nó (dòng điện dịch của @sec:mxw-displacement). Vậy một $\mathbf{E}$ biến đổi tạo ra một $\mathbf{B}$ biến đổi, $\mathbf{B}$ này lại tạo ra một $\mathbf{E}$ biến đổi, và cứ thế. Mục này chỉ ra rằng bằng cách đó hai trường có thể duy trì lẫn nhau, dù ở xa mọi điện tích. Khi đó khuôn mẫu của chúng chuyển động trong không gian, với một tốc độ do các phương trình quyết định.
 
 ## Một bậc chuyển động
 
@@ -31,15 +31,15 @@ $$ B = \mu_0\varepsilon_0\,vE . $$ {#eq:emw-step-ampere}
 $$ v = \frac{1}{\sqrt{\mu_0\varepsilon_0}} , \qquad E = vB . $$ {#eq:emw-step-speed}
 :::
 
-Mặt đầu sóng không thể chuyển động với một tốc độ tùy ý. Định luật Faraday cần một $\mathbf{B}$ chuyển động để tạo ra $\mathbf{E}$, và định luật Ampère-Maxwell cần một $\mathbf{E}$ chuyển động để tạo ra $\mathbf{B}$. Hai định luật chỉ khớp nhau ở một tốc độ duy nhất. Và mặt đầu sóng không thể đứng yên: với $v = 0$ cả hai định luật đều cho trường bằng không. Bậc này là sóng điện từ đầu tiên của chương.
+Vậy ta không thể tùy ý chọn tốc độ của mặt đầu sóng. Định luật Faraday cần một $\mathbf{B}$ chuyển động để tạo ra $\mathbf{E}$, và định luật Ampère-Maxwell cần một $\mathbf{E}$ chuyển động để tạo ra $\mathbf{B}$. Hai định luật chỉ khớp nhau ở một tốc độ duy nhất. Mặt đầu sóng cũng không thể đứng yên, vì với $v = 0$ cả hai định luật đều cho trường bằng không. Bậc này là sóng điện từ đầu tiên của chương.
 
 ## Phương trình sóng một chiều
 
-Bậc là một khuôn mẫu đặc biệt. Bây giờ hãy lấy một khuôn mẫu bất kì cùng loại: $\mathbf{E}$ theo $x$ và $\mathbf{B}$ theo $y$, với độ lớn phụ thuộc vào $z$ và $t$ nhưng không phụ thuộc vào $x$ hay $y$,
+Bậc là một khuôn mẫu đặc biệt, còn một tín hiệu vô tuyến hay một chớp sáng có hình dạng khác. Tốc độ có phụ thuộc vào hình dạng không? Để biết điều đó, hãy lấy một khuôn mẫu bất kì cùng loại: $\mathbf{E}$ theo $x$ và $\mathbf{B}$ theo $y$, với độ lớn phụ thuộc vào $z$ và $t$ nhưng không phụ thuộc vào $x$ hay $y$,
 $$ \mathbf{E} = E_x(z, t)\,\hat{\mathbf{x}} , \qquad \mathbf{B} = B_y(z, t)\,\hat{\mathbf{y}} . $$
-Các dive bằng không, vì $E_x$ không đổi theo $x$ và $B_y$ không đổi theo $y$. Trong rôta của $\mathbf{E}$, viết theo các thành phần như ở @eq:mxw-curl-cartesian, số hạng duy nhất khác không là $\partial E_x/\partial z$, trong thành phần $y$. Trong rôta của $\mathbf{B}$, số hạng duy nhất là $-\partial B_y/\partial z$, trong thành phần $x$. Vậy hai phương trình rôta của @eq:emw-vacuum trở thành
+Các divergence bằng không, vì $E_x$ không đổi theo $x$ và $B_y$ không đổi theo $y$. Trong rôta của $\mathbf{E}$, viết theo các thành phần như ở @eq:mxw-curl-cartesian, số hạng duy nhất khác không là $\partial E_x/\partial z$, trong thành phần $y$. Trong rôta của $\mathbf{B}$, số hạng duy nhất là $-\partial B_y/\partial z$, trong thành phần $x$. Vậy hai phương trình rôta của @eq:emw-vacuum trở thành
 $$ \frac{\partial E_x}{\partial z} = -\frac{\partial B_y}{\partial t} , \qquad \frac{\partial B_y}{\partial z} = -\mu_0\varepsilon_0\,\frac{\partial E_x}{\partial t} . $$ {#eq:emw-curl-1d}
-Mỗi phương trình nói một biến đổi theo không gian của một trường đi cùng một biến đổi theo thời gian của trường kia như thế nào. Ta có thể khử $B_y$ khỏi cặp phương trình.
+Mỗi phương trình cho biết sự biến đổi theo không gian của một trường đi cùng sự biến đổi theo thời gian của trường kia ra sao. Nhưng phương trình nào cũng chứa cả hai trường. Để có một phương trình chỉ cho $E_x$, ta khử $B_y$ khỏi cặp phương trình.
 
 ::: derivation der:emw-wave-1d (Phương trình sóng một chiều)
 Lấy đạo hàm theo $z$ của phương trình thứ nhất của @eq:emw-curl-1d:
@@ -49,7 +49,7 @@ $$ \frac{\partial^2 E_x}{\partial z^2} = \mu_0\varepsilon_0\,\frac{\partial^2 E_
 Lấy đạo hàm theo $z$ của phương trình thứ hai và dùng phương trình thứ nhất, bạn được cùng phương trình đó cho $B_y$.
 :::
 
-Một phương trình có dạng $\partial^2 f/\partial z^2 = (1/v^2)\,\partial^2 f/\partial t^2$ là **phương trình sóng** một chiều. Sóng trên một sợi dây căng và sóng âm trong một ống cũng tuân theo nó, mỗi loại với tốc độ $v$ riêng. Với các trường, $1/v^2 = \mu_0\varepsilon_0$, cùng tốc độ như với bậc. Ta viết tốc độ này là $c$:
+Một phương trình có dạng $\partial^2 f/\partial z^2 = (1/v^2)\,\partial^2 f/\partial t^2$ là **phương trình sóng** một chiều. Sóng trên một sợi dây căng và sóng âm trong một ống cũng tuân theo nó, mỗi loại với tốc độ $v$ riêng. Với các trường, $1/v^2 = \mu_0\varepsilon_0$, cùng tốc độ như với bậc, vậy hình dạng không ảnh hưởng gì. Ta kí hiệu tốc độ này là $c$:
 $$ c = \frac{1}{\sqrt{\mu_0\varepsilon_0}} . $$ {#eq:emw-c}
 
 ## Những khuôn mẫu giữ nguyên hình dạng
@@ -74,17 +74,17 @@ tại mọi điểm và mọi thời điểm. Hai trường có cùng hình dạ
 
 ## Tốc độ này là tốc độ ánh sáng
 
-Với giá trị của hai hằng số, $\mu_0 = \const[4]{mu_0}$ và $\varepsilon_0 = \const[4]{epsilon_0}$,
+Bây giờ hãy thay số vào công thức của $c$. Với giá trị của hai hằng số, $\mu_0 = \const[4]{mu_0}$ và $\varepsilon_0 = \const[4]{epsilon_0}$,
 $$ c = \frac{1}{\sqrt{\mu_0\varepsilon_0}} = \const[4]{c} . $$
 Hãy kiểm tra đơn vị. Niutơn là kg m/s$^2$, tesla là N/(A m) (Chương 7), và $\mu_0$ có đơn vị $\mathrm{N/A^2}$. Đơn vị của $\varepsilon_0$ là F/m, tức là $\mathrm{C^2/(N\,m^2)}$ theo định luật Coulomb, và một culông là A s. Vậy $\mu_0\varepsilon_0$ có đơn vị $\mathrm{C^2/(A^2\,m^2)} = \mathrm{s^2/m^2}$, và $1/\sqrt{\mu_0\varepsilon_0}$ có đơn vị m/s, một tốc độ.
 
-Đây là tốc độ đo được của ánh sáng. [Fizeau]{.idx key="Fizeau, Hippolyte"} đã đo nó năm 1849 bằng một [bánh răng]{.idx key="tốc độ ánh sáng!bánh răng"} quay, và tìm được một giá trị gần \qty{3.15e8}{m/s}. Hai hằng số đến từ các thí nghiệm với điện tích và dòng điện: $\varepsilon_0$ từ lực giữa các điện tích đứng yên, và $\mu_0$ từ lực giữa các dòng điện. Không thí nghiệm nào dùng ánh sáng. Vậy sự trùng khớp nói rằng ánh sáng là một sóng của $\mathbf{E}$ và $\mathbf{B}$. Maxwell rút ra kết luận này vào những năm 1860, và mục về phổ, ở phần sau của chương, chỉ ra rằng ánh sáng là một phần của một họ rộng hơn nhiều.
+Đây là tốc độ đo được của ánh sáng. [Fizeau]{.idx key="Fizeau, Hippolyte"} đã đo nó năm 1849 bằng một [bánh răng]{.idx key="tốc độ ánh sáng!bánh răng"} quay, và tìm được một giá trị gần \qty{3.15e8}{m/s}. Bây giờ hãy xem hai hằng số được tìm ra từ đâu: $\varepsilon_0$ từ lực giữa các điện tích đứng yên, và $\mu_0$ từ lực giữa các dòng điện. Không thí nghiệm nào dùng ánh sáng, vậy mà gộp lại chúng cho tốc độ của ánh sáng. Vậy ánh sáng hẳn phải là một sóng của $\mathbf{E}$ và $\mathbf{B}$. Maxwell rút ra kết luận này vào những năm 1860, và @sec:emw-spectrum chỉ ra rằng ánh sáng là một phần của một họ rộng hơn nhiều.
 
 Một **sóng điện từ** là một khuôn mẫu của điện trường và từ trường tuân theo các phương trình Maxwell khi không có điện tích ở gần, và chuyển động trong không gian với tốc độ $c$. **Tốc độ ánh sáng** trong chân không là tốc độ $c$ này. Nó như nhau cho sóng vô tuyến, ánh sáng và tia X. Từ năm 2019, SI cố định chính xác giá trị của $c$, và vì vậy $\mu_0$ và $\varepsilon_0$ là đại lượng đo được; tích của chúng luôn bằng $1/c^2$.
 
 ## Phương trình sóng ba chiều
 
-Một sóng trong không gian không nhất thiết có các trường theo $x$ và $y$, và chúng có thể phụ thuộc vào cả ba tọa độ. Các bước tương tự áp dụng được cho mọi trường, với một đồng nhất thức cho rôta của rôta. Với mọi trường vectơ trơn,
+Một ngọn đèn phát ánh sáng ra mọi hướng. Các trường của một sóng như vậy không thể đều nằm theo $x$ và $y$, và chúng phụ thuộc vào cả ba tọa độ. Các bước trên vẫn dùng được, với một đồng nhất thức cho rôta của rôta. Với mọi trường vectơ trơn,
 $$ \nabla\times(\nabla\times\mathbf{E}) = \nabla(\nabla\cdot\mathbf{E}) - \nabla^2\mathbf{E} , $$ {#eq:emw-curl-curl}
 trong đó $\nabla^2\mathbf{E}$ là [toán tử Laplace]{.idx} của từng thành phần, $\partial^2 E_x/\partial x^2 + \partial^2 E_x/\partial y^2 + \partial^2 E_x/\partial z^2$ cho thành phần $x$, và tương tự. Math 3.0 suy ra đồng nhất thức này bằng cách viết ra các thành phần (math3:N2, Chương 15).
 
@@ -95,10 +95,10 @@ $$ \nabla\times(\nabla\times\mathbf{E}) = -\nabla^2\mathbf{E} . $$
 $$ \nabla\times\left(-\frac{\partial\mathbf{B}}{\partial t}\right) = -\frac{\partial}{\partial t}(\nabla\times\mathbf{B}) = -\mu_0\varepsilon_0\frac{\partial^2\mathbf{E}}{\partial t^2} , $$
 theo định luật Ampère-Maxwell. Cho hai vế bằng nhau:
 $$ \nabla^2\mathbf{E} = \mu_0\varepsilon_0\frac{\partial^2\mathbf{E}}{\partial t^2} , \qquad \nabla^2\mathbf{B} = \mu_0\varepsilon_0\frac{\partial^2\mathbf{B}}{\partial t^2} . $$ {#eq:emw-wave-3d}
-Phương trình cho $\mathbf{B}$ có được theo cách tương tự từ rôta của định luật Ampère-Maxwell, với $\nabla\cdot\mathbf{B} = 0$ và định luật Faraday.
+Phương trình cho $\mathbf{B}$ được suy ra tương tự từ rôta của định luật Ampère-Maxwell, với $\nabla\cdot\mathbf{B} = 0$ và định luật Faraday.
 :::
 
-@fig:emw-chain cho các bước dưới dạng một chuỗi. Mỗi thành phần Descartes của mỗi trường tuân theo cùng một phương trình sóng, với cùng tốc độ $c$. Nhưng sáu thành phần không tự do. Hai phương trình dive và hai phương trình rôta vẫn đúng, và @sec:emw-plane-waves chỉ ra chúng đòi hỏi gì ở một sóng.
+@fig:emw-chain cho các bước dưới dạng một chuỗi. Mỗi thành phần Descartes của mỗi trường tuân theo cùng một phương trình sóng, với cùng tốc độ $c$. Nhưng ta không thể chọn tùy ý cả sáu thành phần. Hai phương trình divergence và hai phương trình rôta vẫn đúng, và @sec:emw-plane-waves chỉ ra chúng đòi hỏi gì ở một sóng.
 
 ::: figure fig:emw-chain {fig=e1-13-chain width=1}
 Từ các phương trình Maxwell đến phương trình sóng cho $\mathbf{E}$. Hãy đi theo các mũi tên: mỗi mũi tên ghi tên định luật hoặc đồng nhất thức dùng ở bước đó.
@@ -106,7 +106,7 @@ Từ các phương trình Maxwell đến phương trình sóng cho $\mathbf{E}$.
 
 ## Máy tính đẩy các trường tiến lên từng bước
 
-Hai phương trình rôta @eq:emw-curl-1d nói mỗi trường biến đổi theo thời gian thế nào từ việc trường kia biến đổi theo không gian thế nào. Một máy tính có thể dùng chúng nguyên như vậy. Nó cắt trục $z$ thành những ô ngắn dài $\Delta z$ và cắt thời gian thành những bước $\Delta t$. Nó giữ $E_x$ ở hai đầu các ô và $B_y$ ở giữa các ô. Trong mỗi bước, nó thay đổi mỗi $B_y$ theo hiệu của hai $E_x$ bên cạnh, rồi thay đổi mỗi $E_x$ theo hiệu của hai $B_y$ bên cạnh. Đây là [phương pháp Yee]{.idx} [@yee1966], ngày nay được dùng để thiết kế ăng ten, điện thoại và lò vi sóng. Nó cần $c\,\Delta t \leq \Delta z$: trong một bước, sóng không được đi qua quá một ô, nếu không các con số sẽ tăng không giới hạn.
+Hai phương trình rôta @eq:emw-curl-1d cho biết mỗi trường biến đổi theo thời gian ra sao khi trường kia biến đổi theo không gian. Một máy tính có thể dùng chúng nguyên như vậy. Nó cắt trục $z$ thành những ô ngắn dài $\Delta z$ và cắt thời gian thành những bước $\Delta t$. Nó giữ $E_x$ ở hai đầu các ô và $B_y$ ở giữa các ô. Trong mỗi bước, nó thay đổi mỗi $B_y$ theo hiệu của hai $E_x$ bên cạnh, rồi thay đổi mỗi $E_x$ theo hiệu của hai $B_y$ bên cạnh. Đây là [phương pháp Yee]{.idx} [@yee1966], ngày nay được dùng để thiết kế ăng ten, điện thoại và lò vi sóng. Nó cần $c\,\Delta t \leq \Delta z$: trong một bước, sóng không được đi qua quá một ô, nếu không các con số sẽ tăng không giới hạn.
 
 @fig:emw-fdtd cho một xung được tính theo cách này. Trong tấm bên phải, $\varepsilon_0$ được thay bằng $4\varepsilon_0$, như trong một vật liệu mà các điện tích của nó đáp ứng với trường (Chương 9 bàn về những vật liệu như vậy). Một phần của xung đi ngược lại, lộn ngược. Phần đi vào chuyển động với nửa tốc độ, vì $1/\sqrt{\mu_0 \cdot 4\varepsilon_0} = c/2$, và nó dài bằng một nửa. Tập E3, Quang học, gọi thừa số 2 là chiết suất của tấm.
 

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="217.04pt" height="49.49pt" viewBox="0 0 217.04 49.49">
 <!-- figure m1-13-flattening-models from figs/M1/m1-13-flattening-models.py, function flattening; fig:flattening-models -->
-<metadata id="m3-figure">{"name": "m1-13-flattening-models", "source": "figs/M1/m1-13-flattening-models.py", "function": "flattening", "labels": ["fig:flattening-models"], "sha256": "a48b4927ba9c2dcbc9fb111d8babdb4bd4a12a659b004d9496505cc73fab3e10", "alt": "A bar chart of the difference between the equatorial and the polar radius of the Earth, in kilometres. Huygens's model, with all the mass at the centre: 11.0. The measured value: 21.4. Newton's model, a liquid of one density: 27.6. The measured bar lies between the two models."}</metadata>
+<metadata id="m3-figure">{"name": "m1-13-flattening-models", "source": "figs/M1/m1-13-flattening-models.py", "function": "flattening", "labels": ["fig:flattening-models"], "sha256": "1cfe55813751ce7926f52d3d3df4686e7fdf65c212123312d6fdf3262658e52f", "alt": "A bar chart of the difference between the equatorial and the polar radius of the Earth, in kilometres. Huygens's model, with all the mass at the centre: 11.0. The measured value: 21.4. Newton's model, a liquid of one density: 27.6. The measured bar lies between the two models."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

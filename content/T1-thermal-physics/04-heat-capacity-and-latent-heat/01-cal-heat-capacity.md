@@ -53,7 +53,7 @@ A bath holds \qty{150}{L} of water at \qty{15}{°C}, straight from the tap. Find
 $$ Q = m c \,\Delta T = \qty{150}{kg} \times \qty{4186}{J/(kg.K)} \times \qty{25}{K} = \qty{15.7}{MJ} . $$
 One kilowatt hour is \qty{3.6}{MJ}, so this is \qty{4.36}{kW.h}. The heater gives \qty{10}{kJ} each second, so it needs $\qty{15.7}{MJ}/\qty{10}{kW} = \qty{1570}{s}$, or \qty{26}{min}.
 
-*Check.* Round $c$ to \qty{4}{kJ/(kg.K)}. Then $150 \times 25 \times 4$ kilojoules make \qty{15}{MJ}, close to the answer. A water heater in a home has about this power, and it does take a good part of an hour to fill a hot bath.
+*Check.* Round $c$ to \qty{4}{kJ/(kg.K)}. Then $150 \times 25 \times 4$ kilojoules make \qty{15}{MJ}, close to the answer. A water heater in a home has about this power, and it does take about half an hour to fill a hot bath.
 :::
 
 ::: check chk:cal-heat-capacity

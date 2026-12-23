@@ -1,7 +1,7 @@
 ---
 title: Tích phân chu tuyến
 source: content/F4-mathematical-methods-for-physics-ii/02-contour/index.md
-source_hash: "a7efa044"
+source_hash: "5d806ad8"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Ánh sáng trắng đi qua một lăng kính thủy tinh rời khỏi nó thành một chùm màu xòe ra, với màu lam bị lệch nhiều hơn màu đỏ (@fig:ctr-opening). Chiết suất của thủy tinh với ánh sáng lam lớn hơn một chút so với ánh sáng đỏ, và nó tăng nhanh hơn khi màu tiến dần về phía tử ngoại. Trong vùng tử ngoại thủy tinh thôi trong suốt và hấp thụ ánh sáng. Hai sự kiện này gắn với nhau. Một vật liệu có chiết suất thay đổi theo tần số phải hấp thụ ở một tần số nào đó, và sự hấp thụ quyết định chiết suất thay đổi ra sao. Mối liên hệ đến từ tính nhân quả: các điện tích của một vật liệu không thể đáp lại một sóng ánh sáng trước khi sóng tới. Một sự đáp lại không bao giờ đến trước nguyên nhân của nó là một **đáp ứng nhân quả**.
 
 ::: figure fig:ctr-opening {fig=f4-02-opening width=1}
-(a) Một lăng kính thủy tinh biến một tia ánh sáng trắng thành một chùm màu xòe ra; tia lam (màu nhấn) bị lệch nhiều hơn tia đỏ. (b) Một môi trường mẫu có một vạch hấp thụ tại tần số góc $\omega_0$: chiết suất $n$ (màu mực) và hệ số tắt $\kappa$ (màu nhấn) theo $\omega/\omega_0$, tính từ đáp ứng @eq:ctr-opening-response với $\omega_\mathrm{p} = 0{,}6\,\omega_0$ và $\gamma = 0{,}05\,\omega_0$. Dưới vạch, $n$ tăng theo tần số, và $\kappa$ chỉ lớn ở gần vạch. (c) Hai cực điểm của đáp ứng trong mặt phẳng của một tần số phức, tại $\omega = \pm\omega_\mathrm{d} + i\gamma$ (chấm), cả hai ở nửa mặt phẳng trên.
+(a) Một lăng kính thủy tinh biến một tia ánh sáng trắng thành một chùm màu xòe ra; tia đỏ (màu nhấn) bị lệch ít hơn tia lam (màu mực). (b) Một môi trường mẫu có một vạch hấp thụ tại tần số góc $\omega_0$: chiết suất $n$ (màu mực) và hệ số tắt $\kappa$ (màu nhấn) theo $\omega/\omega_0$, tính từ đáp ứng @eq:ctr-opening-response với $\omega_\mathrm{p} = 0{,}6\,\omega_0$ và $\gamma = 0{,}05\,\omega_0$. Dưới vạch, $n$ tăng theo tần số, và $\kappa$ chỉ lớn ở gần vạch. (c) Hai cực điểm của đáp ứng trong mặt phẳng của một tần số phức, tại $\omega = \pm\omega_\mathrm{d} + i\gamma$ (chấm), cả hai ở nửa mặt phẳng trên.
 :::
 
 Một mô hình làm cho mối liên hệ này cụ thể. Mỗi điện tích của môi trường là một dao động tử tắt dần của F3, Chương 13, với tần số riêng $\omega_0$ và tốc độ tắt dần $\gamma$. Khi bị điện trường của một sóng ánh sáng dạng $e^{i\omega t}$ kích thích, nó đáp lại với thừa số
@@ -18,7 +18,7 @@ trong đó hằng số $\omega_\mathrm{p}$ đo số điện tích nhiều hay í
 
 Công cụ là tích phân của một hàm giải tích dọc theo một đường đi trong mặt phẳng phức. Quanh một đường đi kín tích phân bằng không, trừ khi đường đi bao quanh một điểm mà hàm tiến ra vô cùng. Khi đó tích phân bằng $2\pi i$ nhân với một số thuộc về điểm đó, thặng dư của nó. Hai sự kiện này tính được các tích phân thực mà các phương pháp của F3 khó giải, và chúng biến câu trả lời của một hệ trước một cú đẩy thành một mệnh đề về chỗ các cực điểm của đáp ứng nằm.
 
-Chương này trước hết lấy tích phân dọc theo các đường đi và tìm khi nào tích phân không phụ thuộc vào đường đi (@sec:ctr-paths). Sau đó công thức Cauchy cho giá trị của một hàm giải tích bên trong một đường đi kín từ các giá trị của nó trên đường đi, và giá trị trung bình của một thế trên một đường tròn (@sec:ctr-cauchy-formula). Tiếp theo là các cực điểm và thặng dư của chúng (@sec:ctr-laurent), rồi định lí thặng dư, công cụ tính các tích phân thực bằng cách khép đường đi ở vô cùng (@sec:ctr-residues). Nửa sau của chương, trong phần tiếp theo, tìm các cực điểm của đáp ứng của một dao động tử, biến tính nhân quả thành các **hệ thức Kramers-Kronig**, hai tích phân cho chiết suất từ sự hấp thụ và sự hấp thụ từ chiết suất, và tính chiết suất của nước trong vùng khả kiến từ sự hấp thụ đo được của nó.
+Chương này trước hết lấy tích phân dọc theo các đường đi và tìm khi nào tích phân không phụ thuộc vào đường đi (@sec:ctr-paths). Sau đó công thức Cauchy cho giá trị của một hàm giải tích bên trong một đường đi kín từ các giá trị của nó trên đường đi, và giá trị trung bình của một thế trên một đường tròn (@sec:ctr-cauchy-formula). Tiếp theo là các cực điểm và thặng dư của chúng (@sec:ctr-laurent), rồi định lí thặng dư, công cụ tính các tích phân thực bằng cách khép đường đi ở vô cùng (@sec:ctr-residues). Nửa sau của chương tìm các cực điểm của đáp ứng của một dao động tử (@sec:ctr-response), biến tính nhân quả thành các hệ thức Kramers-Kronig, hai tích phân cho chiết suất từ sự hấp thụ và sự hấp thụ từ chiết suất (@sec:ctr-kramers-kronig), và tính chiết suất của nước trong vùng khả kiến từ sự hấp thụ đo được của nó (@sec:ctr-water-lab).
 
 Math 3.0 cho các chứng minh. Tích phân chu tuyến, định lí và công thức Cauchy, chuỗi Laurent và thặng dư có trong math3:N5, và phép biến đổi Hilbert, mà các hệ thức Kramers-Kronig dùng đến, có trong math3:N8. Ở đây mỗi kết quả đi kèm một hình hoặc một lập luận ngắn, và mỗi phương pháp kết thúc bằng một con số mà bạn có thể kiểm tra.
 

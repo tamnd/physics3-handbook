@@ -9,7 +9,7 @@ The speed of a pulse is $\sqrt{F_\mathrm{T}/\mu}$, and neither the height nor th
 :::
 
 ::: misconception mis:weq-rope-moves-along (A wave carries the rope along with it)
-Each piece of a string moves at right angles to the string and comes back to its place when the wave has passed (@sec:weq-harmonic, @fig:weq-piece-motion). The marked coil of @fig:weq-opening rises and falls at the same place along the spring. What moves along the string is the shape, and with it the energy (Chapter 7). A longitudinal wave moves the coils along the spring, but back and forth about their places, and not along with the wave (@fig:weq-two-kinds).
+Each piece of a string moves at right angles to the string and comes back to its place when the wave has passed (@sec:weq-harmonic, @fig:weq-piece-motion). The marked coil of @fig:weq-opening moves to the side and back at the same place along the spring. What moves along the string is the shape, and with it the energy (Chapter 7). A longitudinal wave moves the coils along the spring, but back and forth about their places, and not along with the wave (@fig:weq-two-kinds).
 :::
 
 ::: misconception mis:weq-high-frequency-faster (A wave of a higher frequency moves faster, because $v = f\lambda$)

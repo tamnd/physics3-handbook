@@ -1,18 +1,18 @@
 ---
 title: Biên độ phức
 source: content/M2-oscillations-and-waves/01-harmonic-oscillator/04-sho-complex.md
-source_hash: "9d52534c"
+source_hash: "724f07df"
 translator: agent:m1ch10
 reviewed_by: ""
 ---
 
-Đường tròn tham chiếu biến một dao động thành một điểm chạy quanh một đường tròn. Số phức biến cùng hình ảnh đó thành đại số. Trong tập sách này, mỗi dao động, và sau này mỗi sóng, được viết là phần thực của một số phức quay. Lí do mang tính thực hành: đạo hàm của một số như vậy là một phép nhân, nên một phương trình vi phân trở thành một phương trình đại số. Chương 3 cho thấy cách này tiết kiệm bao nhiêu công sức. Mục này xây dựng phương pháp trên dao động tử đơn giản, nơi bạn có thể kiểm tra từng bước với các kết quả của @sec:sho-solution.
+Tính toán với hàm côsin khá bất tiện. Lấy đạo hàm thì côsin thành sin, còn cộng hai hàm côsin lệch pha thì phải biến đổi lượng giác mất nhiều dòng. Đường tròn tham chiếu chỉ ra một cách dễ hơn, vì nó biến một dao động thành một điểm chạy trên đường tròn. Số phức biến hình ảnh này thành đại số. Vì vậy trong tập sách này, ta viết mỗi dao động, và sau này mỗi sóng, là phần thực của một số phức quay. Lấy đạo hàm của một số như vậy là làm một phép nhân, nên phương trình vi phân trở thành phương trình đại số. Chương 3 cho thấy cách này đỡ tốn công đến mức nào. Mục này xây dựng phương pháp trên dao động tử đơn giản, nơi bạn có thể kiểm tra từng bước với các kết quả của @sec:sho-solution.
 
 ## Những mũi tên quay
 
-Một [số phức]{.idx} $z = a + ib$, với $i^2 = -1$, là một điểm của mặt phẳng, hay một mũi tên từ gốc toạ độ đến điểm đó (math3:S23). Độ lớn của nó là $|z| = \sqrt{a^2 + b^2}$. [Công thức Euler]{.idx key="công thức Euler"}
+Một [số phức]{.idx} $z = a + ib$, với $i^2 = -1$, là một điểm của mặt phẳng, hay một mũi tên từ gốc tọa độ đến điểm đó (math3:S23). Độ lớn của nó là $|z| = \sqrt{a^2 + b^2}$. [Công thức Euler]{.idx key="công thức Euler"}
 $$ e^{i\theta} = \cos\theta + i\sin\theta $$
-cho mũi tên có độ lớn 1 hợp với trục thực một góc $\theta$. Mỗi số phức có thể được viết là $z = |z|e^{i\theta}$. Ở dạng này các phép nhân rất dễ: nhân với $e^{i\alpha}$ là quay mũi tên một góc $\alpha$. Đặc biệt, $i = e^{i\pi/2}$, nên nhân với $i$ là quay một phần tư vòng, ngược chiều kim đồng hồ.
+cho mũi tên có độ lớn 1 hợp với trục thực một góc $\theta$. Mỗi số phức có thể được viết là $z = |z|e^{i\theta}$. Ở dạng này phép nhân rất dễ: nhân với $e^{i\alpha}$ là quay mũi tên một góc $\alpha$. Đặc biệt, $i = e^{i\pi/2}$, nên nhân với $i$ là quay một phần tư vòng, ngược chiều kim đồng hồ.
 
 Bây giờ hãy cho góc tăng theo thời gian: $e^{i\omega_0 t}$ là một mũi tên có độ lớn 1 quay ngược chiều kim đồng hồ với tốc độ góc $\omega_0$. Phần thực của nó là $\cos\omega_0 t$. Đây lại là đường tròn tham chiếu, với trục thực là trục $x$.
 
@@ -22,7 +22,7 @@ Với chuyển động $x = A\cos(\omega_0 t - \varphi)$ của @eq:sho-solution,
 $$ \tilde{x} = A e^{-i\varphi} . $$
 Khi đó $\tilde{x}e^{i\omega_0 t} = Ae^{i(\omega_0 t - \varphi)}$, có phần thực là $A\cos(\omega_0 t - \varphi)$. Vậy
 $$ x(t) = \operatorname{Re}\left(\tilde{x}\,e^{i\omega_0 t}\right) . $$ {#eq:sho-complex}
-Một số phức chứa hai số thực: độ lớn của nó là biên độ, $|\tilde{x}| = A$, và góc của nó là trừ pha ban đầu. Phần thực và phần ảo của $\tilde{x}$ là các số $C$ và $S$ của @eq:sho-cs: $\tilde{x} = A\cos\varphi - iA\sin\varphi = C - iS$. @fig:sho-complex-arrow cho thấy mũi tên $\tilde{x}e^{i\omega_0 t}$ tại một thời điểm, và bóng của nó trên trục thực. Tập sách này dùng cùng quy ước với các mạch điện của Chương 11 của E1: đại lượng vật lí là phần thực, và thời gian đi vào dưới dạng $e^{i\omega t}$.
+Một số phức chứa hai số thực: độ lớn của nó là biên độ, $|\tilde{x}| = A$, và góc của nó là số đối của pha ban đầu. Phần thực và phần ảo của $\tilde{x}$ là các số $C$ và $S$ của @eq:sho-cs: $\tilde{x} = A\cos\varphi - iA\sin\varphi = C - iS$. @fig:sho-complex-arrow cho thấy mũi tên $\tilde{x}e^{i\omega_0 t}$ tại một thời điểm, và bóng của nó trên trục thực. Tập sách này dùng cùng quy ước với các mạch điện của Chương 11 của E1: đại lượng vật lí là phần thực, và thời gian đi vào dưới dạng $e^{i\omega t}$.
 
 ::: figure fig:sho-complex-arrow {fig=m2-01-complex-arrow width=0.75}
 Mũi tên $\tilde{x}e^{i\omega_0 t}$ trong mặt phẳng phức. Tại $t = 0$ nó là $\tilde{x}$, nằm dưới trục thực một góc $-\varphi$ (nét đứt). Theo thời gian nó quay ngược chiều kim đồng hồ với $\omega_0$. Phần thực của nó, bóng trên trục thực, là vị trí $x(t)$.
@@ -30,7 +30,7 @@ Mũi tên $\tilde{x}e^{i\omega_0 t}$ trong mặt phẳng phức. Tại $t = 0$ n
 
 ## Đạo hàm trở thành phép nhân
 
-Đạo hàm của một hàm phức theo thời gian thực được tìm theo từng phần: nếu $z(t) = a(t) + ib(t)$ thì $\dot{z} = \dot{a} + i\dot{b}$. Vậy [phần thực]{.idx key="số phức!phần thực"} của đạo hàm là đạo hàm của phần thực.
+Muốn lấy đạo hàm của một hàm phức theo thời gian, ta lấy đạo hàm từng phần: nếu $z(t) = a(t) + ib(t)$ thì $\dot{z} = \dot{a} + i\dot{b}$. Vậy [phần thực]{.idx key="số phức!phần thực"} của đạo hàm là đạo hàm của phần thực.
 
 ::: derivation der:sho-complex-derivative (Đạo hàm của một mũi tên quay)
 Cho $z(t) = \tilde{x}e^{i\omega_0 t}$, với $\tilde{x} = Ae^{-i\varphi}$, sao cho $z = A\cos(\omega_0 t - \varphi) + iA\sin(\omega_0 t - \varphi)$. Lấy đạo hàm từng phần:
@@ -45,9 +45,9 @@ Mỗi lần lấy đạo hàm theo thời gian là nhân biên độ phức vớ
 Biên độ phức của vị trí, vận tốc và gia tốc, vẽ với $\omega_0 = 1{,}5$ trên một đơn vị thời gian. Mỗi đạo hàm kéo dài mũi tên $\omega_0$ lần và quay nó một phần tư vòng ngược chiều kim đồng hồ. Cả ba mũi tên cùng quay với $\omega_0$, và các bóng trên trục thực là $x$, $\dot{x}$ và $\ddot{x}$.
 :::
 
-Bây giờ hãy thay nghiệm thử $x = \operatorname{Re}(\tilde{x}e^{i\omega t})$ với $\omega$ chưa biết vào $\ddot{x} = -\omega_0^2 x$. Hai vế là phần thực của $-\omega^2\tilde{x}e^{i\omega t}$ và của $-\omega_0^2\tilde{x}e^{i\omega t}$. Chúng bằng nhau tại mọi thời điểm khi $\omega^2 = \omega_0^2$, với mọi $\tilde{x}$. Phương trình vi phân đã trở thành một dòng đại số. Khi có sự tắt dần (Chương 2) và một lực cưỡng bức (Chương 3), cùng bước này cho kết quả trong vài dòng, trong khi dạng thực cần một trang.
+Bây giờ hãy thay nghiệm thử $x = \operatorname{Re}(\tilde{x}e^{i\omega t})$ với $\omega$ chưa biết vào $\ddot{x} = -\omega_0^2 x$. Hai vế là phần thực của $-\omega^2\tilde{x}e^{i\omega t}$ và của $-\omega_0^2\tilde{x}e^{i\omega t}$. Chúng bằng nhau tại mọi thời điểm khi $\omega^2 = \omega_0^2$, với mọi $\tilde{x}$. Phương trình vi phân đã trở thành một dòng đại số. Khi có sự tắt dần (Chương 2) và lực cưỡng bức (Chương 3), bước này vẫn cho kết quả trong vài dòng, còn với dạng thực ta phải viết cả một trang.
 
-Có một quy tắc cần cẩn thận. Phần thực của một tổng là tổng các phần thực, và phần thực của tích với một số thực là tích đó. Nhưng phần thực của tích hai số phức không phải là tích các phần thực. Năng lượng chứa $x^2$, và $x^2$ không phải là $\operatorname{Re}\left((\tilde{x}e^{i\omega_0 t})^2\right)$. Với các tích, hãy lấy phần thực trước, rồi mới nhân. Với giá trị trung bình của một bình phương, @der:sho-means cho một quy tắc ngắn: $\langle x^2 \rangle = \tfrac12 A^2 = \tfrac12|\tilde{x}|^2$.
+Có một chỗ cần cẩn thận. Phần thực của một tổng là tổng các phần thực, và phần thực của tích với một số thực là tích đó. Nhưng phần thực của tích hai số phức không phải là tích các phần thực. Năng lượng chứa $x^2$, và $x^2$ không phải là $\operatorname{Re}\left((\tilde{x}e^{i\omega_0 t})^2\right)$. Với các tích, hãy lấy phần thực trước, rồi mới nhân. Với giá trị trung bình của một bình phương, @der:sho-means cho một quy tắc ngắn: $\langle x^2 \rangle = \tfrac12 A^2 = \tfrac12|\tilde{x}|^2$.
 
 ## Cộng các dao động cùng tần số
 
@@ -64,10 +64,10 @@ Viết $x(t) = 3\cos\omega t + 4\sin\omega t$, tính bằng xentimét, dưới d
 :::
 
 ::: figure fig:sho-complex-sum {fig=m2-01-complex-sum width=1 interactive=sho-complex-sum}
-(a) Các biên độ phức $\tilde{x}_1 = 3$ và $\tilde{x}_2 = -4i$, và tổng của chúng, vẽ nối đuôi nhau. (b) Hai dao động và tổng của chúng theo pha $\omega t$. Tổng đi qua không ở những chỗ mà không thành phần nào đi qua không. Trên trang web, người đọc đặt độ dài và góc của mỗi mũi tên và pha $\omega t$ bằng các thanh trượt; các mũi tên quay cùng nhau, và mũi tên tổng cùng bóng của nó đi theo.
+(a) Các biên độ phức $\tilde{x}_1 = 3$ và $\tilde{x}_2 = -4i$, và tổng của chúng, vẽ nối đuôi nhau. (b) Hai dao động và tổng của chúng theo pha $\omega t$. Tổng đi qua không ở những chỗ mà không thành phần nào đi qua không. Trên trang web, bạn đặt độ dài và góc của mỗi mũi tên và pha $\omega t$ bằng các thanh trượt; các mũi tên quay cùng nhau, và mũi tên tổng cùng bóng của nó đi theo.
 :::
 
-Các dao động có tần số khác nhau không cộng lại thành một dao động. Các mũi tên của chúng quay với tốc độ khác nhau, nên mũi tên tổng thay đổi độ lớn khi góc giữa chúng thay đổi. Chương 4 nghe điều này dưới dạng phách.
+Các dao động có tần số khác nhau không cộng lại thành một dao động. Các mũi tên của chúng quay với tốc độ khác nhau, nên mũi tên tổng thay đổi độ lớn khi góc giữa chúng thay đổi. Trong Chương 4, ta nghe thấy điều này: đó là phách.
 
 ::: check chk:sho-complex
 1. Tìm biên độ phức của $x = 2\cos(\omega t + \pi/4)$. Pha ban đầu của nó là bao nhiêu?

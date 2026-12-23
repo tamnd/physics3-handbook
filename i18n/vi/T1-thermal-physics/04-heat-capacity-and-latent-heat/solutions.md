@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/04-heat-capacity-and-latent-heat/solutions.md
-source_hash: "6044b29e"
+source_hash: "3f08c0c3"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,22 +20,23 @@ reviewed_by: ""
 1. Theo @eq:cal-specific, $Q = 2{,}0 \times 4186 \times 50 = \qty{419}{kJ}$.
 2. $\Delta T = Q/(mc) = 23000/(1{,}2 \times 385) = \qty{49.8}{K}$, khoảng \qty{50}{K}.
 3. Theo @eq:cal-molar, $C_\mathrm{m} = 0{,}02698 \times 897 = \qty{24.2}{J/(mol.K)}$. Giá trị này thấp hơn $3R = \qty{24.9}{J/(mol.K)}$ khoảng \qty{3}{\%}.
-4. Cốc trà nóng hơn. Thế nhưng khi nguội về nhiệt độ phòng, nó chỉ tỏa ra $0{,}25 \times 4186 \times 60 = \qty{63}{kJ}$, còn bồn tắm tỏa ra $150 \times 4186 \times 20 = \qty{12.6}{MJ}$, gấp hai trăm lần.
+4. Cốc trà nóng hơn. Thế nhưng khi nguội về nhiệt độ phòng, nó chỉ toả ra $0{,}25 \times 4186 \times 60 = \qty{63}{kJ}$, còn bồn tắm toả ra $150 \times 4186 \times 20 = \qty{12.6}{MJ}$, gấp hai trăm lần.
 :::
 
 ::: answer chk:cal-calorimetry
 1. Cả hai vật đều là nước, nên $c$ bị giản ước trong @eq:cal-mixture: $T_\mathrm{f} = (0{,}50 \times 80 + 0{,}30 \times 20)/0{,}80 = \qty{57.5}{°C}$.
 2. $c = 0{,}40 \times 4186 \times 3{,}6/(0{,}20 \times 76{,}4) = \qty{394}{J/(kg.K)}$. Giá trị này gần với đồng, \qty{385}{J/(kg.K)}, hoặc đồng thau.
-3. $C_\mathrm{v} = 0{,}15 \times 449 = \qty{67.4}{J/K}$, và $67{,}4/4186 = \qty{0.016}{kg}$, nên chiếc cốc tương đương \qty{16}{g} nước.
+3. $C_\mathrm{cal} = 0{,}15 \times 449 = \qty{67.4}{J/K}$, và $67{,}4/4186 = \qty{0.016}{kg}$, nên chiếc cốc tương đương \qty{16}{g} nước.
 4. Làm tăng. $T_\mathrm{f}$ đã hiệu chỉnh cao hơn, nên nước thu nhiều nhiệt hơn và khối kim loại giảm ít kelvin hơn. Trong @fig:cal-cooling, giá trị tăng từ \qty{827}{J/(kg.K)} lên \qty{890}{J/(kg.K)}.
 :::
 
 ::: answer chk:cal-cp-cv
 1. $C_V = \tfrac32 \times 2{,}0 \times 8{,}314 = \qty{24.9}{J/K}$ và $C_p = \tfrac52 \times 2{,}0 \times 8{,}314 = \qty{41.6}{J/K}$.
 2. Ở thể tích không đổi, $Q = \tfrac52 \times 8{,}314 \times 20 = \qty{416}{J}$. Ở áp suất không đổi, $Q = \tfrac72 \times 8{,}314 \times 20 = \qty{582}{J}$. Phần chênh \qty{166}{J} bằng $nR\,\Delta T$, là công nâng pit-tông.
-3. $37{,}524 - 29{,}018 = \qty{8.506}{J/(mol.K)}$, cao hơn $R$ khoảng \qty{2.3}{\%}. Cacbon đioxit ở \qty{1}{atm} hơi lệch khỏi khí lí tưởng.
+3. $37{,}524 - 29{,}018 = \qty{8.506}{J/(mol.K)}$, cao hơn $R$ khoảng \qty{2.3}{\%}. Cacbon điôxit ở \qty{1}{atm} hơi lệch khỏi khí lí tưởng.
 4. Theo @eq:cal-adiabat-temp với $\gamma = 5/3$, $T_2 = 300 \times 3^{2/3} = \qty{624}{K}$.
 :::
+
 ::: answer chk:cal-latent-heat
 1. $Q = mL_\mathrm{f} = 0{,}50 \times \qty{334}{kJ/kg} = \qty{167}{kJ}$.
 2. Trong \qty{180}{s}, ấm cấp $2000 \times 180 = \qty{360}{kJ}$. Nhiệt lượng ấy làm sôi cạn $360/2256 = \qty{0.160}{kg}$, tức \qty{160}{g} nước.
@@ -59,6 +60,7 @@ reviewed_by: ""
 4. $c_\mathrm{x} = 627{,}9 \times 4{,}58/(0{,}100 \times 75{,}42) = \qty{381}{J/(kg.K)}$, thấp hơn \qty{4.5}{\%}.
 5. Cao hơn. Một gam nước toả $0{,}001 \times 4186 \times 75{,}4 = \qty{316}{J}$ khi nguội xuống $\theta_\mathrm{f}$, và phép tính gán phần này cho đồng xu. Đồng xu toả khoảng \qty{3010}{J}, nên $c_\mathrm{x}$ cao hơn khoảng \qty{10}{\%}, gần \qty{440}{J/(kg.K)}.
 :::
+
 ## Bài tập
 
 ::: answer exr:cal-pan-and-water
@@ -66,7 +68,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:cal-pan-and-water
-(a) Theo @eq:cal-specific, chảo cần $2{,}0 \times 897 \times 80 = \qty{144}{kJ}$ và nước cần $2{,}0 \times 4186 \times 80 = \qty{670}{kJ}$. (b) Tỉ số là $4186/897 = 4{,}67$, đúng bằng tỉ số hai nhiệt dung riêng, vì khối lượng và mức nóng lên như nhau. (c) Cùng một bếp cho mỗi thứ cùng công suất, nên thời gian tỉ lệ với nhiệt lượng. Chảo không nóng xong nhanh hơn khoảng 4,7 lần.
+(a) Theo @eq:cal-specific, chảo cần $2{,}0 \times 897 \times 80 = \qty{144}{kJ}$ và nước cần $2{,}0 \times 4186 \times 80 = \qty{670}{kJ}$. (b) Tỉ số là $4186/897 = 4{,}67$, đúng bằng tỉ số hai nhiệt dung riêng, vì khối lượng và mức nóng lên như nhau. (c) Cùng một bếp cho mỗi thứ cùng công suất, nên thời gian tỉ lệ với nhiệt lượng. Chảo rỗng nóng xong nhanh hơn khoảng 4,7 lần.
 :::
 
 ::: answer exr:cal-shower
@@ -190,7 +192,7 @@ Khối lượng cột khí là $\qty{101325}{Pa}/\qty{9.81}{m/s^2}$, khoảng m�
 :::
 
 ::: solution exr:cal-clay-pot
-(a) Một lít nước có khối lượng \qty{1.0}{kg}, và cần \qty{2.42}{MJ} để bay hơi. Một ngày có \qty{86400}{s}, nên công suất trung bình là $2{,}42 \times 10^6/86400 = \qty{28.0}{W}$. (b) Rau quả phải tỏa ra $Q = 5{,}0 \times 3900 \times 10 = \qty{195}{kJ}$. Với \qty{28.0}{W}, việc này mất $195\,000/28{,}0 = \qty{6960}{s}$, khoảng \qty{1.9}{h}. Nồi thật nguội chậm hơn, vì không khí ấm lọt nhiệt vào qua thành nồi.
+(a) Một lít nước có khối lượng \qty{1.0}{kg}, và cần \qty{2.42}{MJ} để bay hơi. Một ngày có \qty{86400}{s}, nên công suất trung bình là $2{,}42 \times 10^6/86400 = \qty{28.0}{W}$. (b) Rau quả phải toả ra $Q = 5{,}0 \times 3900 \times 10 = \qty{195}{kJ}$. Với \qty{28.0}{W}, việc này mất $195\,000/28{,}0 = \qty{6960}{s}$, khoảng \qty{1.9}{h}. Nồi thật nguội chậm hơn, vì không khí ấm lọt nhiệt vào qua thành nồi.
 :::
 
 ::: answer exr:cal-runner

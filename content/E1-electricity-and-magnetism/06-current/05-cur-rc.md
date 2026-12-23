@@ -2,11 +2,11 @@
 title: Charging and discharging a capacitor
 ---
 
-So far each current was steady. Now put a capacitor in the circuit. A steady current cannot flow through a capacitor, because its insulator lets no charge through. But while the capacitor charges, a current flows in the wires: charge goes onto one plate and leaves the other. This current starts large and dies away. How fast? And where does the energy go? Chapter 5 said that the battery gives twice the energy that the capacitor stores (@sec:cap-energy). This section shows where the other half goes.
+Pull the plug of a laptop charger, and its small light often glows on for some seconds and then fades. No source feeds it now. A capacitor inside still holds charge, and gives it up through the rest of the circuit. So far each current was steady, but this one dies away. A steady current cannot flow through a capacitor, because its insulator lets no charge through. But while the capacitor charges, a current flows in the wires: charge goes onto one plate and leaves the other. This current too starts large and dies away. How fast does it fall, and where does the energy go? Chapter 5 said that the battery gives twice the energy that the capacitor stores (@sec:cap-energy). This section shows where the other half goes.
 
 ## Charging
 
-In @fig:cur-rc-circuit the switch joins a capacitor $C$ and a resistor $R$ in series to a source of emf $\mathcal{E}$. The resistor can be a resistor, the internal resistance of the source, the wires, or all three together. At $t = 0$ the capacitor has no charge and the switch closes.
+In @fig:cur-rc-circuit the switch joins a capacitor $C$ and a resistor $R$ in series to a source of emf $\mathcal{E}$. This $R$ can be a separate part, the internal resistance of the source, the wires, or all three together. At $t = 0$ the capacitor has no charge and the switch closes.
 
 ::: figure fig:cur-rc-circuit {fig=e1-06-rc-circuit width=1 interactive=rc}
 A source $\mathcal{E}$, a resistor $R$ and a capacitor $C$. With the switch at $a$, the source charges the capacitor through $R$. With the switch at $b$, the source is out of the circuit and the capacitor discharges through $R$. The current $I$ is positive in the direction of the arrow, and $Q$ is the charge on the upper plate.
@@ -38,7 +38,7 @@ $$ Q = Q_0\,e^{-t/RC} , \qquad V_C = V_0\,e^{-t/RC} , \qquad I = -\frac{V_0}{R}\
 The current is negative: it flows round the loop against the arrow of @fig:cur-rc-circuit, out of the positive plate and through $R$ to the negative plate.
 :::
 
-In each time constant the voltage falls by the factor $e$, to 36.8 % of its value at the start of that time constant. The logarithm of the voltage falls on a straight line, $\ln V_C = \ln V_0 - t/RC$. So a plot of $\ln V_C$ against $t$ gives the time constant from its slope $-1/RC$. The lab of the next section uses this. The discharge of a capacitor is the same law as the decay of a radioactive sample, and the time constant takes the place of the mean life.
+In each time constant the voltage falls by the factor $e$, to 36.8 % of its value at the start of that time constant. The logarithm of the voltage falls on a straight line, $\ln V_C = \ln V_0 - t/RC$. So a plot of $\ln V_C$ against $t$ gives the time constant from its slope $-1/RC$. The lab of the next section uses this. A capacitor discharges by the same law as a radioactive sample decays, and the time constant takes the place of the mean life.
 
 ::: estimate est:cur-flash (The flash of a camera)
 A flash for a camera charges a capacitor of about $\qty{120}{\mu F}$ to about $\qty{330}{V}$, and discharges it through a tube of xenon gas. The light lasts about $\qty{1}{ms}$. Estimate the energy, the resistance of the tube and the largest power.
@@ -57,7 +57,7 @@ The capacitor stores $\frac12 C\mathcal{E}^2$ (@eq:cap-energy). So the source gi
 $$ C\mathcal{E}^2 = \frac12 C\mathcal{E}^2 + \frac12 C\mathcal{E}^2 . $$
 :::
 
-The resistance $R$ cancels. A small $R$ gives a large current for a short time, and a large $R$ a small current for a long time, and the heat is the same. Even with $R$ close to zero, half the work of the source is lost. With no resistor at all, the internal resistance of the source and the resistance of the wires take the heat, and with superconducting wires the current oscillates and the circuit loses the energy as electromagnetic waves. To store more than half, charge the capacitor slowly, in many small steps of voltage.
+You may expect a small resistor to waste less, but $R$ cancels. A small $R$ gives a large current for a short time, and a large $R$ a small current for a long time. The heat is the same. Even with $R$ close to zero, half the work of the source is lost. With no resistor at all, the internal resistance of the source and the resistance of the wires take the heat, and with superconducting wires the current oscillates and the circuit loses the energy as electromagnetic waves. To store more than half, charge the capacitor slowly, in many small steps of voltage.
 
 In the discharge the capacitor gives all its energy $\frac12 CV_0^2$ to the resistor, as heat. @fig:cur-rc-energy shows the energies at each time for the circuit of @fig:cur-rc-charge.
 

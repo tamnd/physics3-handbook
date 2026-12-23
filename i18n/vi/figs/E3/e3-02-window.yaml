@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-02-window.py in Vietnamese.
+'eye': 'mắt'
+'air': 'không khí'
+'water': 'nước'
+'A diver''s eye under water at the depth h, below a flat surface. Rays from the sky come down through the air, bend at the surface towards the normal, and reach the eye. The steeper the ray in the air, the further out it meets the surface; the rays that arrive almost along the surface meet it at the edge of a circle of radius h tan theta c above the eye. In the water these edge rays make the angle theta c with the vertical through the eye. Further out, a ray from the water below is reflected by the surface to the eye.': 'Mắt thợ lặn ở độ sâu h dưới mặt nước phẳng. Các tia từ bầu trời đi xuống qua không khí, bị bẻ lại gần pháp tuyến ở mặt nước, rồi tới mắt. Tia trong không khí càng xiên thì gặp mặt nước càng xa; các tia tới gần như sát mặt nước gặp nó ở mép một hình tròn bán kính h tan theta c phía trên mắt. Trong nước, các tia ở mép này hợp với đường thẳng đứng qua mắt góc theta c. Xa hơn nữa, một tia từ phần nước bên dưới phản xạ ở mặt nước rồi tới mắt.'

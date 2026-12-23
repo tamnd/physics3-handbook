@@ -12,9 +12,9 @@ Hai hiệu ứng của cùng một sự thật: trên nước sâu, sóng dài c
 
 Hãy quan sát một con vịt trên mặt ao lặng. Phía sau nó, mặt nước tạo thành một hình chữ V gồm các đỉnh sóng cong, như ở @fig:dsp-opening (a). Đo góc của chữ V, bạn được khoảng $39^\circ$. Một chiếc xuồng cho cùng góc đó, một con tàu lớn ngoài biển khơi cũng vậy. Một con tàu nhanh hơn làm các đỉnh sóng cách xa nhau hơn, nhưng góc thì không đổi. Bây giờ hãy ra bãi biển vào một ngày lặng gió. Một cơn bão cách $\qty{3000}{km}$ đã tạo ra sóng của nhiều chu kì. Sóng có chu kì dài nhất, từ $\qty{20}{s}$ trở lên, đến trước, hơn hai ngày sau cơn bão. Sóng có chu kì ngắn hơn đến muộn hơn, như ở @fig:dsp-opening (b). Người lướt sóng đọc bản dự báo sóng lừng theo quy luật này.
 
-Cả hai quan sát đều đến từ một sự thật. Trên nước sâu, tốc độ của một sóng phụ thuộc vào bước sóng của nó. Một môi trường có tính chất này thì có tán sắc. Một sợi dây căng, mà Chương 6 và Chương 7 đã nghiên cứu, không có tán sắc: sóng của mọi bước sóng đều chạy cùng một tốc độ $v$, nên một xung giữ nguyên hình dạng. Trên mặt nước, trên chuỗi hạt của Chương 5 và trên một dây đàn piano cứng, tốc độ phụ thuộc vào bước sóng. Khi đó một xung không giữ được hình dạng. Nó loe rộng ra, và các sóng dài và sóng ngắn trong nó tách khỏi nhau.
+Hai điều quan sát được này có chung một nguyên nhân. Trên nước sâu, tốc độ của một sóng phụ thuộc vào bước sóng của nó. Một môi trường có tính chất này thì có tán sắc. Một sợi dây căng, mà Chương 6 và Chương 7 đã nghiên cứu, không có tán sắc: sóng của mọi bước sóng đều chạy cùng một tốc độ $v$, nên một xung giữ nguyên hình dạng. Trên mặt nước, trên chuỗi hạt của Chương 5 và trên một dây đàn piano cứng, tốc độ phụ thuộc vào bước sóng. Khi đó một xung không giữ được hình dạng. Nó loe rộng ra, và các sóng dài và sóng ngắn trong nó tách khỏi nhau.
 
-Tán sắc còn cho một sóng hai tốc độ. Một là tốc độ của từng đỉnh sóng. Hai là tốc độ của một nhóm đỉnh sóng, và đó là tốc độ truyền năng lượng và tín hiệu. @sec:dsp-phase-group tìm cả hai tốc độ từ hệ thức tán sắc $\omega(k)$. @sec:dsp-packets cộng nhiều sóng thành một bó sóng và tìm xem nó loe rộng nhanh đến đâu. @sec:dsp-stiff-string áp dụng các ý tưởng đó cho một dây cứng và cho âm thanh của đàn piano. @sec:dsp-water phát biểu hệ thức tán sắc của sóng nước. @sec:dsp-swell-wake dùng nó cho sóng lừng từ một cơn bão xa và cho vệt sóng sau một con vịt. Trong bài thực hành của @sec:dsp-ripple-lab, bạn đo tốc độ của các gợn sóng trong một khay thuỷ tinh theo bước sóng của chúng.
+Tán sắc còn cho một sóng hai tốc độ. Một là tốc độ của từng đỉnh sóng. Hai là tốc độ của một nhóm đỉnh sóng, và đó là tốc độ truyền năng lượng và tín hiệu. @sec:dsp-phase-group tìm cả hai tốc độ từ hệ thức tán sắc $\omega(k)$. @sec:dsp-packets cộng nhiều sóng thành một bó sóng và tìm xem nó loe rộng nhanh đến đâu. @sec:dsp-stiff-string áp dụng các ý tưởng đó cho một dây cứng và cho âm thanh của đàn piano. @sec:dsp-water phát biểu hệ thức tán sắc của sóng nước. @sec:dsp-swell-wake dùng nó cho sóng lừng từ một cơn bão xa và cho vệt sóng sau một con vịt. Trong bài thực hành của @sec:dsp-ripple-lab, bạn đo tốc độ của các gợn sóng trong một khay thủy tinh theo bước sóng của chúng.
 
 ## Mục tiêu
 
@@ -28,7 +28,7 @@ Sau chương này, bạn có thể:
 
 ## Bạn đã sẵn sàng chưa?
 
-1. Viết $\cos(11x) + \cos(9x)$ thành tích của hai cosin. Chương 4 đã dùng đẳng thức này cho hiện tượng phách.
+1. Viết $\cos(11x) + \cos(9x)$ thành tích của hai côsin. Chương 4 đã dùng đẳng thức này cho hiện tượng phách.
 2. Một sóng trên dây là $y = A\cos(\omega t - kx)$ với $k = \qty{2.0}{rad/m}$ và $\omega = \qty{6.0}{rad/s}$. Tìm bước sóng, chu kì và tốc độ của các đỉnh sóng. Sóng chạy ở Chương 7.
 3. Tìm đạo hàm của $f(k) = \sqrt{k}$ tại $k = 4$, và ba số hạng đầu của chuỗi Taylor của $f$ quanh $k = 4$. Đọc math3:N1 về chuỗi Taylor.
 4. Một đoạn âm ngắn kéo dài $\qty{0.010}{s}$. Dải tần số trong phổ của nó rộng khoảng bao nhiêu? Quy tắc về độ rộng của phổ ở Chương 9.

@@ -2,11 +2,11 @@
 title: Real collisions
 ---
 
-The laws of the earlier sections hold for every collision, but real collisions show them in different ways. This section takes four examples. A ball on a floor shows how large the force of a collision is and why other forces can be neglected during it. A bullet in a block shows how one experiment can use momentum for one stage and energy for the next. A space probe that passes a planet shows a collision without contact. And a spacecraft that hit an asteroid in 2022 shows a collision in which the debris pushes more than the impactor.
+A ball hits the floor, a bullet stops in a block of wood, a probe swings past Jupiter, a spacecraft strikes an asteroid. All four are collisions, and each one shows you something that the carts on a track do not. The ball shows how large the force of a collision is, and why we may neglect other forces during it. The bullet needs momentum for one stage of the motion and energy for the next. The probe collides with a planet without touching it. And when a spacecraft hit an asteroid in 2022, the debris pushed the asteroid more than the spacecraft itself did.
 
 ## The force of contact
 
-A collision is short. A tennis ball stays on a hard floor for about \qty{5}{ms}, and a small steel ball on a steel block for some tens of microseconds [@cross1999]. During this time the force between the bodies rises from zero to a peak and falls back to zero, as @fig:contact-force-time shows. The impulse of the force is the area under the curve, and by Chapter 5 it equals the change of the momentum of each body. The mean force of the contact is the impulse divided by the contact time:
+A bounce is over before you can see how the ball touches the floor. A tennis ball stays on a hard floor for about \qty{5}{ms}, and a small steel ball on a steel block for some tens of microseconds [@cross1999]. During this time the force between the bodies rises from zero to a peak and falls back to zero, as @fig:contact-force-time shows. The impulse of the force is the area under the curve, and by Chapter 5 it equals the change of the momentum of each body. The mean force of the contact is the impulse divided by the contact time:
 $$ \bar{F} = \frac{J}{\Delta t} = \frac{\Delta p}{\Delta t} . $$ {#eq:mean-contact-force}
 The peak force is larger than the mean. If the force rises and falls like half a sine wave, the area under it is $2F_\text{max}\Delta t/\pi$, so $F_\text{max} = \pi\bar{F}/2$.
 

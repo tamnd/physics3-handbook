@@ -2,7 +2,7 @@
 title: Plane waves and polarization
 ---
 
-@sec:emw-wave-equation showed that any shape can move at the speed $c$. The most useful shape is the sine. A radio station sends a sine wave of one frequency, a laser sends light of almost one frequency, and every other wave is a sum of sine waves (Fourier's theorem). This section looks at a sine wave in space, at the directions of its fields, and at the direction of $\mathbf{E}$, which is called the polarization.
+Look at the screen of a phone through polarized sunglasses, and turn the glasses slowly. With many screens the picture goes dark at one angle and comes back as you turn further. So light has more than a colour and a brightness: it has a direction across its path. This is the direction of $\mathbf{E}$, called the polarization. This section finds the directions of the two fields in a wave, and it uses the simplest shape of @sec:emw-wave-equation, the sine. A radio station sends a sine wave of one frequency, a laser sends light of almost one frequency, and every other wave is a sum of sine waves (Fourier's theorem).
 
 ## A sine wave
 
@@ -70,7 +70,7 @@ By @eq:emw-b0, $B = E/c = (\qty{30}{V/m})/\const{c} = \qty{1.0e-7}{T}$, or \qty{
 
 ## Polarization
 
-The direction of $\mathbf{E}_0$ in @eq:emw-plane-wave is fixed. Such a wave is *[linearly polarized]{.idx key="polarization!linear"}*, and the direction of $\mathbf{E}$ is its direction of polarization. The tip of $\mathbf{E}$, seen at one point, goes back and forth along a line. For a wave along $z$, the field can be in any direction in the plane of $x$ and $y$.
+Shake the end of a rope up and down, and a wave that swings up and down runs along it. Shake it from side to side, and the wave swings from side to side. The field $\mathbf{E}$ has the same freedom, because it only has to be at a right angle to the path. In @eq:emw-plane-wave the direction of $\mathbf{E}_0$ is fixed. Such a wave is *[linearly polarized]{.idx key="polarization!linear"}*, and the direction of $\mathbf{E}$ is its direction of polarization. The tip of $\mathbf{E}$, seen at one point, goes back and forth along a line. For a wave along $z$, the field can be in any direction in the plane of $x$ and $y$.
 
 Add two linearly polarized waves along $z$ with the same frequency, one polarized along $x$ and one along $y$. The sum is again a solution, because the equations are linear:
 $$ E_x = E_{0x}\cos(kz - \omega t) , \qquad E_y = E_{0y}\cos(kz - \omega t + \delta) . $$ {#eq:emw-two-components}
@@ -86,7 +86,7 @@ The **polarization of a wave** of one frequency is the path that the tip of $\ma
 
 ## Polarizers
 
-A *[polarizer]{.idx}* passes the part of $\mathbf{E}$ along one direction, its axis, and stops the part at a right angle to it. The simplest one is a grid of parallel metal wires, spaced closer than the wavelength (@fig:emw-wire-grid). The part of $\mathbf{E}$ along the wires drives currents in them. The currents make their own wave, which cancels the incident wave behind the grid, and they lose energy as heat. The part of $\mathbf{E}$ across the wires cannot drive a current far, so it passes. The axis of a [wire grid]{.idx key="polarizer!wire grid"} is at a right angle to the wires. A grid of wires a few centimetres apart is a polarizer for microwaves; [Hertz]{.idx key="Hertz, Heinrich"} used one in 1888.
+To find the direction of $\mathbf{E}$ we need something that treats two directions differently. A *[polarizer]{.idx}* passes the part of $\mathbf{E}$ along one direction, its axis, and stops the part at a right angle to it. The simplest one is a grid of parallel metal wires, spaced closer than the wavelength (@fig:emw-wire-grid). The part of $\mathbf{E}$ along the wires drives currents in them. The currents make their own wave, which cancels the incident wave behind the grid, and they lose energy as heat. The part of $\mathbf{E}$ across the wires cannot drive a current far, so it passes. The axis of a [wire grid]{.idx key="polarizer!wire grid"} is at a right angle to the wires. A grid of wires a few centimetres apart is a polarizer for microwaves; [Hertz]{.idx key="Hertz, Heinrich"} used one in 1888.
 
 ::: figure fig:emw-wire-grid {fig=e1-13-wire-grid width=1}
 A grid of vertical wires as a polarizer. (a) A wave with $\mathbf{E}$ along the wires drives currents $I$ in them and does not pass. (b) A wave with $\mathbf{E}$ across the wires passes. Note that the axis of the polarizer is at a right angle to the wires.

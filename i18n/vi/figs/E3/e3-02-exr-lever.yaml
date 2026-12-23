@@ -1,0 +1,6 @@
+# The labels of figs/E3/e3-02-exr-lever.py in Vietnamese.
+'scale': 'thước'
+'lamp': 'đèn'
+'mirror': 'gương'
+'$1.00\ \mathrm{m}$': '$1{,}00\ \mathrm{m}$'
+'An optical lever seen from above. A lamp at the lower left sends a beam to a small mirror on a wire at the right. The beam reflects back to a scale on the left, 1.00 metre from the mirror. The mirror is drawn in its first position, dashed, and turned by the angle alpha. The reflected beam turns by two alpha, and its spot moves up the scale.': 'Đòn bẩy quang học nhìn từ trên xuống. Đèn ở phía dưới bên trái chiếu chùm sáng tới một gương nhỏ gắn trên sợi dây ở bên phải. Chùm sáng phản xạ trở lại một thước chia độ ở bên trái, cách gương 1,00 mét. Gương được vẽ ở vị trí đầu, bằng nét đứt, và khi đã quay một góc alpha. Chùm phản xạ quay một góc hai alpha, và vệt sáng của nó dịch lên trên thước.'

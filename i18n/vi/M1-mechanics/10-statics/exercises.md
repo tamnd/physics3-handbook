@@ -53,7 +53,7 @@ Một thanh chống đồng chất dài $\qty{1.25}{m}$, nặng $\qty{4.0}{kg}$,
 :::
 
 ::: exercise exr:tower-crane {level=2 kind=context}
-Một cần trục tháp có một đối trọng $\qty{15}{t}$ đặt cách tháp $\qty{10}{m}$ ở một bên, và một cánh tay cần $\qty{5.0}{t}$ có trọng tâm cách tháp $\qty{18}{m}$ ở bên kia, như @fig:exr-tower-crane cho thấy. (a) Tìm mômen lực của hai trọng lượng này đối với trục của tháp khi không có tải. Mômen lực đó có xu hướng làm tháp quay theo chiều nào? (b) Nhà thiết kế không cho phép mômen lực khi có tải lớn hơn mômen lực khi không có tải, theo chiều ngược lại. Tải lớn nhất ở cách tháp $\qty{40}{m}$ là bao nhiêu? Ở $\qty{20}{m}$ thì sao? (c) Vì sao một cần trục mang theo một bảng tải trọng, chứ không phải một tải lớn nhất duy nhất?
+Một cần trục tháp có một đối trọng $\qty{15}{t}$ đặt cách tháp $\qty{10}{m}$ ở một bên, và một cánh tay cần $\qty{5.0}{t}$ có trọng tâm cách tháp $\qty{18}{m}$ ở bên kia, như @fig:exr-tower-crane cho thấy. (a) Tìm mômen lực của hai trọng lượng này đối với trục của tháp khi không có tải. Mômen lực đó có xu hướng làm tháp quay theo chiều nào? (b) Nhà thiết kế không cho phép mômen lực khi có tải lớn hơn mômen lực khi không có tải, theo chiều ngược lại. Tải lớn nhất ở cách tháp $\qty{40}{m}$ là bao nhiêu? Ở $\qty{20}{m}$ thì sao? (c) Vì sao trong cabin cần trục có cả một bảng tải trọng, chứ không phải một giá trị tải lớn nhất duy nhất?
 :::
 
 ::: figure fig:exr-tower-crane {fig=m1-10-exr-tower-crane width=1}
@@ -93,11 +93,11 @@ Một cái thùng rộng $\qty{0.60}{m}$ và cao $\qty{1.20}{m}$ trên một m�
 ::: exercise exr:slip-formula {level=2 kind=derivation}
 Một cái thang nhôm có chân nặng, nên trọng tâm của nó nằm ở phần $c$ của chiều dài tính từ chân thang, chứ không ở điểm giữa. (a) Làm lại @der:ladder-slip và chứng tỏ rằng thang trượt khi góc nhỏ hơn góc có
 $$ \tan\theta_\text{min} = \frac{c\,(1 + \mu_w\mu_f)}{\mu_f} - \mu_w . $$
-Kiểm tra rằng công thức này cho @eq:ladder-slip khi $c = \tfrac12$. (b) Với $c = 0{,}45$, $\mu_f = 0{,}40$ và một bức tường nhẵn, tìm góc trượt và so sánh với cái thang đồng chất của @ex:ladder-slip.
+Kiểm tra rằng công thức này cho @eq:ladder-slip khi $c = \tfrac12$. (b) Với $c = 0{,}45$, $\mu_f = 0{,}40$ và một bức tường nhẵn, tìm góc trượt và so sánh với thang đồng chất của @ex:ladder-slip.
 :::
 
 ::: exercise exr:climber-safe-angle {level=2 kind=computation}
-Lấy cái thang và người thợ sơn của @ex:ladder-climber: $m = \qty{12}{kg}$, $M = \qty{80}{kg}$, $\mu_f = 0{,}30$ và một bức tường nhẵn. (a) Dùng @eq:ladder-climber để tìm vị trí cao nhất $s_\text{max}$ mà người thợ sơn có thể lên tới, theo $\theta$. (b) Lập bảng giá trị $s_\text{max}$ cho $\theta = 60^\circ$, $65^\circ$, $70^\circ$, $75^\circ$ và $80^\circ$. (c) Góc nhỏ nhất để người thợ sơn có thể lên tới đỉnh thang là bao nhiêu? Quy tắc bốn trên một có an toàn trên sàn này không?
+Lấy thang và người thợ sơn của @ex:ladder-climber: $m = \qty{12}{kg}$, $M = \qty{80}{kg}$, $\mu_f = 0{,}30$ và một bức tường nhẵn. (a) Dùng @eq:ladder-climber để tìm vị trí cao nhất $s_\text{max}$ mà người thợ sơn có thể lên tới, theo $\theta$. (b) Lập bảng giá trị $s_\text{max}$ cho $\theta = 60^\circ$, $65^\circ$, $70^\circ$, $75^\circ$ và $80^\circ$. (c) Góc nhỏ nhất để người thợ sơn có thể lên tới đỉnh thang là bao nhiêu? Quy tắc bốn trên một có an toàn trên sàn này không?
 :::
 
 ::: exercise exr:lab-ladder {level=2 kind=data}
@@ -105,7 +105,7 @@ Trong bản ghi mô phỏng của @lab:ladder-slip, thanh gỗ có chân đặt 
 :::
 
 ::: exercise exr:pisa-lead {level=2 kind=data}
-Dùng các giá trị của bộ dữ liệu `pisa-tower` trong @lab:leaning-tower. (a) Năm 1993 các kỹ sư đặt $\qty{600}{t}$ chì lên phía bắc của móng, và bài báo nói rằng việc này làm giảm mômen lật khoảng 10 phần trăm. Khối chì nằm cách tâm của đáy bao xa về phía bắc? (b) Đến năm 2008 độ nghiêng đã giảm $1948$ giây cung. Trọng tâm đã dịch về phía bắc bao xa, và mômen của trọng lượng đối với tâm của đáy đã giảm bao nhiêu phần? (c) Trước khi có các công trình, độ nghiêng tăng khoảng $6$ giây cung mỗi năm. Các công trình đã xóa đi bao nhiêu năm tăng nghiêng như vậy?
+Dùng các giá trị của bộ dữ liệu `pisa-tower` trong @lab:leaning-tower. (a) Năm 1993 các kĩ sư đặt $\qty{600}{t}$ chì lên phía bắc của móng, và bài báo nói rằng việc này làm giảm mômen lật khoảng 10 phần trăm. Khối chì nằm cách tâm của đáy bao xa về phía bắc? (b) Đến năm 2008 độ nghiêng đã giảm $1948$ giây cung. Trọng tâm đã dịch về phía bắc bao xa, và mômen của trọng lượng đối với tâm của đáy đã giảm bao nhiêu phần? (c) Trước khi có các công trình, độ nghiêng tăng khoảng $6$ giây cung mỗi năm. Các công trình đã xóa đi bao nhiêu năm tăng nghiêng như vậy?
 :::
 
 ::: exercise exr:ladder-both-ends {level=3 kind=derivation}

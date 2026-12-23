@@ -1,0 +1,9 @@
+# The labels of figs/A1/a1-07-tsi.py in Vietnamese.
+'$\text{year}$': '$\text{năm}$'
+'cycle 21': 'chu kì 21'
+'cycle 22': 'chu kì 22'
+'cycle 23': 'chu kì 23'
+'cycle 24': 'chu kì 24'
+'cycle 25': 'chu kì 25'
+'29 October 2003': '29 tháng 10 năm 2003'
+'A plot of the total solar irradiance, from 1358 to 1364 watts per square metre, against the year, from 1978 to 2026. A thin grey line, the mean of each 27 days, wiggles around a thick smooth line, the yearly mean. The smooth line rises and falls with the sunspot cycles 21 to 25, near 1362 watts per square metre at each maximum and near 1361.3 at each minimum, in 1986, 1996, 2008 and 2019. Near the maxima the grey line dips by up to a watt per square metre. An open circle far below, at 1358.3 on 29 October 2003, marks the lowest single day. Twelve points on the grey line, one every four years, carry short error bars, a few tenths of a watt per square metre early on and less than a tenth after 2003.': 'Đồ thị tổng độ rọi Mặt Trời, từ 1358 đến 1364 oát trên mét vuông, theo năm, từ 1978 đến 2026. Một đường mảnh màu xám, giá trị trung bình của mỗi 27 ngày, dao động quanh một đường trơn đậm, giá trị trung bình năm. Đường trơn lên xuống theo các chu kì vết đen từ 21 đến 25, gần 1362 oát trên mét vuông ở mỗi cực đại và gần 1361,3 ở mỗi cực tiểu, vào các năm 1986, 1996, 2008 và 2019. Gần các cực đại, đường xám tụt xuống tới một oát trên mét vuông. Một vòng tròn rỗng ở xa phía dưới, tại 1358,3 ngày 29 tháng 10 năm 2003, đánh dấu ngày thấp nhất. Mười hai điểm trên đường xám, cứ bốn năm một điểm, có các thanh sai số ngắn, vài phần mười oát trên mét vuông lúc đầu và dưới một phần mười sau năm 2003.'

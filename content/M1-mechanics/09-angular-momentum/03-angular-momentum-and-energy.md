@@ -2,7 +2,7 @@
 title: Angular momentum and energy
 ---
 
-The skater of Section 9.2 turns faster when she pulls her arms in, and her angular momentum stays the same. Her kinetic energy does not. It grows by the same factor as her angular velocity. Where does the energy come from? And when a bullet hits a door and stays in it, which quantities can we use to find how fast the door swings? This section puts the angular momentum next to the energy of Chapter 6 and the momentum of Chapter 5, and shows which of the three each problem keeps.
+The skater of Section 9.2 turns faster when she pulls her arms in, and her angular momentum stays the same. Her kinetic energy does not. It grows by the same factor as her angular velocity. Where does the energy come from? A bullet that hits a door and stays in it gives the opposite case. The angular momentum about the hinge stays the same, but nearly all the kinetic energy is lost. This section puts the angular momentum next to energy and momentum, from Chapters 6 and 5, and shows which of the three each problem keeps.
 
 ## Kinetic energy of turning
 
@@ -54,7 +54,7 @@ The hit is a perfectly inelastic collision of the kind of Chapter 7, with the hi
 
 ## Two bodies that push on each other
 
-A heavy [turntable]{.idx} can turn on a vertical axis with little friction. A person stands on its edge, and at first both are at rest. The person starts to walk along the edge. The turntable turns the other way, as @fig:turntable-walker shows. The person and the table push on each other through the friction of the shoes, and these forces are internal. The axle gives no torque about the axis. So the total $L_z$ stays at zero: the angular momentum of the walker in one sense is equal and opposite to that of the table.
+A heavy [turntable]{.idx} can turn on a vertical axis with little friction. A person stands on its edge, and at first both are at rest. The person starts to walk along the edge. As @fig:turntable-walker shows, the turntable turns the other way. Person and table push on each other through the friction of the shoes, and these forces are internal. The axle gives no torque about the axis. So the total $L_z$ stays at zero: the angular momentum of the walker in one sense is equal and opposite to that of the table.
 
 ::: figure fig:turntable-walker {fig=m1-09-turntable-walker width=1}
 A person walks counterclockwise along the edge of a turntable that is at first at rest. (a) The turntable turns clockwise, so the total angular momentum stays zero. (b) The angle turned by the walker and by the table against time, relative to the ground: their angular momenta are equal and opposite at every instant. After one lap relative to the table, the walker has gone only two thirds of a lap relative to the ground.
@@ -86,7 +86,7 @@ The three conservation laws of this volume have three conditions. The momentum i
 | Walker on a turntable | not conserved: the axle pushes | conserved about the axis | grows: the walker does work |
 | Comet on its orbit | not conserved: the Sun pulls | conserved about the Sun | conserved |
 
-The momentum and the angular momentum are vectors, and each can be conserved in one direction and not in another. The energy is a single number. Internal forces cancel in pairs in the momentum and the angular momentum, but they can still do work and change the energy. When you set up a problem, ask the three questions in turn.
+The momentum and the angular momentum are vectors, and each can be conserved in one direction and not in another. Energy is a single number. Internal forces cancel in pairs in the momentum and the angular momentum, but they can still do work and change the energy. When you set up a problem, ask the three questions in turn.
 
 ::: check chk:l-and-energy
 1. A wheel with $I = \qty{0.50}{kg m^2}$ turns at $\qty{10}{rad/s}$. Find $L$ and $K$.

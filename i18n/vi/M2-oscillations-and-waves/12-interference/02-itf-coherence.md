@@ -1,12 +1,12 @@
 ---
 title: Tính kết hợp
 source: content/M2-oscillations-and-waves/12-interference/02-itf-coherence.md
-source_hash: "fc3439e0"
+source_hash: "ccb4114b"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Hai cây vĩ cầm chơi cùng một nốt trong một hội trường, nhưng không ai tìm thấy các đường âm nhỏ giữa chúng. Hai ngọn đèn chiếu sáng một cái bàn, và mặt bàn không có dải tối nào. Hình ảnh giao thoa của @sec:itf-two-sources cần nhiều hơn hai nguồn: nó cần hai nguồn có pha luôn giữ nhịp với nhau. Mục này cho thấy điều gì xảy ra với hình ảnh giao thoa khi pha của một nguồn thay đổi, chậm, đều hay ngẫu nhiên. Cuối mục là cách thường dùng để tạo hai nguồn giữ nhịp với nhau: tách một nguồn làm hai.
+Hai cây vĩ cầm chơi cùng một nốt trong một hội trường, nhưng không ai tìm thấy các đường âm nhỏ giữa chúng. Hai ngọn đèn chiếu sáng một cái bàn, và mặt bàn không có dải tối nào. Vậy có hai nguồn thôi chưa đủ để tạo ra hình ảnh giao thoa của @sec:itf-two-sources: pha của chúng còn phải luôn giữ nhịp với nhau. Mục này cho thấy điều gì xảy ra với hình ảnh giao thoa khi pha của một nguồn thay đổi, chậm, đều hay ngẫu nhiên. Cuối mục là cách thường dùng để tạo hai nguồn giữ nhịp với nhau: tách một nguồn làm hai.
 
 ## Một hình ảnh giao thoa ổn định {#sec:itf-steady}
 
@@ -18,7 +18,7 @@ Các bước của @der:itf-phasor-two vẫn đúng với $\alpha = -kr_1 + \var
 
 $$ \phi = k\Delta + \varphi_1 - \varphi_2, $$ {#eq:itf-phase-sources}
 
-và @eq:itf-two-intensity cho cường độ với $\phi$ này. Hình ảnh giao thoa đứng yên một chỗ khi $\phi$ tại mỗi điểm không đổi. Điều này cần hai điều kiện. Hai nguồn có cùng tần số, và hiệu $\varphi_1 - \varphi_2$ không đổi. Hai nguồn thoả mãn các điều kiện này là hai nguồn kết hợp. **Tính kết hợp** là tính chất này: một quan hệ cố định giữa pha của hai sóng, trong suốt thời gian đo. Chỉ các nguồn kết hợp mới cho một hình ảnh ổn định của các chỗ âm to và âm nhỏ.
+và @eq:itf-two-intensity cho cường độ với $\phi$ này. Hình ảnh giao thoa đứng yên một chỗ khi $\phi$ tại mỗi điểm không đổi. Điều này cần hai điều kiện. Hai nguồn có cùng tần số, và hiệu $\varphi_1 - \varphi_2$ không đổi. Hai nguồn thỏa mãn các điều kiện này là hai nguồn kết hợp. **Tính kết hợp** là tính chất này: một quan hệ cố định giữa pha của hai sóng, trong suốt thời gian đo. Chỉ các nguồn kết hợp mới cho một hình ảnh ổn định của các chỗ âm to và âm nhỏ.
 
 ## Độ lệch pha của các nguồn {#sec:itf-source-phase}
 
@@ -31,7 +31,7 @@ Mỗi đường dịch tới một giá trị $\Delta$ mới, cùng một phần
 Một ví dụ là hai loa được một bộ khuếch đại điều khiển, với hai dây của một loa bị đấu ngược. Màng của loa đó đi ra trong khi màng loa kia đi vào, nên $\varphi_1 - \varphi_2 = \pi$. Bây giờ các đường âm to có $\Delta = (n + \frac{1}{2})\lambda$, và các đường âm nhỏ có $\Delta = n\lambda$. Đường trung trực, $\Delta = 0$, trở thành một đường âm nhỏ, như @fig:itf-opposite cho thấy. Điều này quan trọng nhất với các nốt trầm. Khi $\lambda$ dài hơn $d$ nhiều, mọi điểm có $|\Delta| \le d \ll \lambda/2$, nên ngoài trời hai sóng gần như triệt tiêu nhau theo mọi hướng, và âm trầm yếu đi ở khắp nơi.
 
 ::: figure fig:itf-opposite {fig=m2-12-opposite width=1}
-Hai loa ngược pha. (a) Hãy so sánh bản đồ với @fig:itf-two-sources: mỗi đường âm to đã trở thành một đường âm nhỏ, và đường ở giữa bây giờ có âm nhỏ. (b) Ở xa, mỗi đỉnh của đường cong này nằm tại một điểm không của đường cong kia.
+Hai loa ngược pha. (a) Hãy so sánh bản đồ với @fig:itf-two-sources: mỗi đường âm to đã trở thành một đường âm nhỏ, và đường ở giữa bây giờ có âm nhỏ. (b) Ở xa, mỗi đỉnh của đường cong này nằm tại một cực tiểu của đường cong kia.
 :::
 
 ## Hai âm khác nhau {#sec:itf-two-tones}
@@ -56,7 +56,7 @@ Cường độ trung bình của hai cây vĩ cầm tại ba thời điểm. Hã
 
 ## Pha ngẫu nhiên {#sec:itf-random-phases}
 
-Pha của một nguồn thật luôn trôi. Nếu độ lệch pha của hai nguồn nhảy một cách ngẫu nhiên nhiều lần trong khi đo, hình ảnh giao thoa dịch tới một chỗ mới sau mỗi lần nhảy. Micrô hay tai lấy trung bình trên tất cả các hình ảnh này.
+Pha của một nguồn thật luôn trôi. Nếu độ lệch pha của hai nguồn nhảy một cách ngẫu nhiên nhiều lần trong khi đo, hình ảnh giao thoa dịch tới một chỗ mới sau mỗi lần nhảy. Micro hay tai lấy trung bình trên tất cả các hình ảnh này.
 
 ::: derivation der:itf-incoherent (Cường độ của các nguồn không kết hợp cộng với nhau)
 Cho độ lệch pha của hai sóng tại $P$ là $\phi = \phi_P + \chi$, trong đó $\phi_P$ không đổi và $\chi$ thay đổi ngẫu nhiên. Cho mọi giá trị của $\chi$ trong một vòng trọn vẹn có cùng khả năng xảy ra. Giá trị trung bình của côsin theo $\chi$ là
@@ -68,7 +68,7 @@ $$ \langle I\rangle = I_1 + I_2. $$ {#eq:itf-incoherent}
 Hai nguồn có độ lệch pha thay đổi ngẫu nhiên theo cách này là hai nguồn [không kết hợp]{.idx key="nguồn!không kết hợp"}. Với các nguồn không kết hợp, các cường độ cộng với nhau, tại mọi điểm. @fig:itf-incoherent cho thấy bốn hình ảnh giao thoa của hai loa trong @ex:itf-two-speakers, mỗi hình ứng với một [độ lệch pha ngẫu nhiên]{.idx key="độ lệch pha!ngẫu nhiên"} của các nguồn, và giá trị trung bình của nhiều hình như vậy. Mỗi hình có các góc âm to và âm nhỏ riêng, nhưng giá trị trung bình thì phẳng.
 
 ::: figure fig:itf-incoherent {fig=m2-12-incoherent width=1}
-Các nguồn không kết hợp. (a) Bốn hình ảnh giao thoa, mỗi hình ứng với một độ lệch pha ngẫu nhiên của các nguồn: các điểm không dịch chuyển. (b) Giá trị trung bình của chúng trên nhiều pha: hãy so sánh mức của nó với đường $I/I_1 = 2$.
+Các nguồn không kết hợp. (a) Bốn hình ảnh giao thoa, mỗi hình ứng với một độ lệch pha ngẫu nhiên của các nguồn: các cực tiểu dịch chuyển. (b) Giá trị trung bình của chúng trên nhiều pha: hãy so sánh mức của nó với đường $I/I_1 = 2$.
 :::
 
 Đó là lí do các nguồn trong đời sống hằng ngày không cho đường âm nhỏ nào. Hai cây vĩ cầm không bao giờ được lên dây đúng cùng một tần số, và pha của mỗi cây thay đổi khi người chơi kéo vĩ. Hai người nói chuyện dùng các tần số khác nhau, và các tần số này thay đổi từ âm này sang âm khác. Một ngọn đèn phát ánh sáng từ một số rất lớn nguyên tử. Mỗi nguyên tử phát một chuỗi sóng ngắn với pha riêng của nó. Vì vậy pha của ánh sáng từ một ngọn đèn thay đổi ngẫu nhiên, nhanh hơn nhiều so với khả năng theo dõi của mắt hay máy ảnh. Hai ngọn đèn luôn là hai nguồn không kết hợp. Cường độ của chúng cộng với nhau, và mặt bàn sáng đều.
@@ -77,7 +77,7 @@ Các nguồn không kết hợp. (a) Bốn hình ảnh giao thoa, mỗi hình �
 
 Cách tạo hai nguồn kết hợp là lấy một nguồn và tách nó ra. Một điện thoại điều khiển hai loa qua một dây chia. Mỗi thay đổi về pha hay tần số của điện thoại tới cả hai loa cùng một lúc, nên $\varphi_1 - \varphi_2$ không đổi. Khi đó các đường âm nhỏ của @ex:itf-two-speakers đứng yên một chỗ. Hai điện thoại phát cùng một tệp âm thanh thì gần như kết hợp, nhưng không hoàn toàn. Mỗi điện thoại có đồng hồ riêng, và hai đồng hồ không bao giờ khớp nhau hoàn toàn. Hai tần số khác nhau một chút, và hình ảnh giao thoa trôi chậm qua căn phòng, như trong @sec:itf-two-tones. Một bài tập ở cuối chương đo sự trôi này.
 
-[Thomas Young]{.idx key="Young, Thomas"} đã dùng cùng ý tưởng đó cho ánh sáng [@young1804]. Ông cho một chùm ánh sáng mặt trời hẹp đi vào một căn phòng tối và đặt một tấm bìa mỏng vào chùm sáng. Ánh sáng đi qua hai bên tấm bìa đến từ cùng một nguồn, nên hai phần đó kết hợp. Trong bóng của tấm bìa, Young thấy các dải sáng và tối. Khi ông chặn ánh sáng ở một bên tấm bìa, các dải biến mất. Các dạng sau này của thí nghiệm chiếu sáng hai khe hẹp, hay hai lỗ nhỏ gần nhau, từ cùng một nguồn. Với ánh sáng đỏ có $\lambda = \qty{633}{nm}$, hai khe cách nhau $\qty{0.50}{mm}$ và một màn ở xa $\qty{2.0}{m}$, @eq:itf-far-angles cho các dải cách nhau $\lambda L/d = \qty{2.5}{mm}$, trong đó $L$ là khoảng cách tới màn và các góc nhỏ. Ánh sáng của hai ngọn đèn riêng rẽ không cho dải nào, vì lí do của @sec:itf-random-phases. Tập E3 Quang học trình bày thí nghiệm của Young và tính kết hợp của ánh sáng.
+[Thomas Young]{.idx key="Young, Thomas"} đã dùng cùng ý tưởng đó cho ánh sáng [@young1804]. Ông cho một chùm ánh sáng mặt trời hẹp đi vào một căn phòng tối và đặt một tấm bìa mỏng vào chùm sáng. Ánh sáng đi qua hai bên tấm bìa có cùng một nguồn, nên hai phần đó kết hợp. Trong bóng của tấm bìa, Young thấy các dải sáng và tối. Khi ông chặn ánh sáng ở một bên tấm bìa, các dải biến mất. Các dạng sau này của thí nghiệm chiếu sáng hai khe hẹp, hay hai lỗ nhỏ gần nhau, từ cùng một nguồn. Với ánh sáng đỏ có $\lambda = \qty{633}{nm}$, hai khe cách nhau $\qty{0.50}{mm}$ và một màn ở xa $\qty{2.0}{m}$, @eq:itf-far-angles cho các dải cách nhau $\lambda L/d = \qty{2.5}{mm}$, trong đó $L$ là khoảng cách tới màn và các góc nhỏ. Ánh sáng của hai ngọn đèn riêng rẽ không cho dải nào, vì lí do đã nêu ở @sec:itf-random-phases. Tập E3 Quang học trình bày thí nghiệm của Young và tính kết hợp của ánh sáng.
 
 ::: check chk:itf-coherence
 1. Một bộ khuếch đại điều khiển hai loa, và hai dây của một loa bị đấu ngược. Ở xa trên đường trung trực, âm to hay nhỏ?

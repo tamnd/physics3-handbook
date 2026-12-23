@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-06-pan.py in Vietnamese.
+'hob': 'bếp'
+'food': 'thức ăn'
+? 'On the left, the bottom of a pan in section: a shaded horizontal layer of thickness d, with the word hob below it and the word food above it. The lower face is labelled T_1 and the upper face T_2, and an arrow q points up through the layer. On the right, a graph of the height z against the temperature T: a straight line falls from T_1 at the lower face, z = 0, to T_2 at the upper face, z = d.'
+: 'Bên trái, đáy một cái chảo nhìn theo mặt cắt: một lớp nằm ngang tô đậm dày d, có chữ bếp ở dưới và chữ thức ăn ở trên. Mặt dưới ghi T_1 và mặt trên ghi T_2, và một mũi tên q chỉ lên xuyên qua lớp. Bên phải, một đồ thị của độ cao z theo nhiệt độ T: một đường thẳng giảm từ T_1 ở mặt dưới, z = 0, tới T_2 ở mặt trên, z = d.'

@@ -1,7 +1,7 @@
 ---
 title: Hiện tượng quang điện
 source: content/Q1-modern-physics/04-photoelectric-effect/index.md
-source_hash: "957ddb69"
+source_hash: "f1a71f54"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Câu hỏi của chương này: một ánh sáng tím yếu giải phóng electr
 
 Câu trả lời là ánh sáng trao năng lượng cho vật chất theo từng lượng tử có độ lớn $h\nu$, một lượng tử cho một electron. Một ánh sáng yếu có ít lượng tử, nhưng mỗi lượng tử đủ lớn để giải phóng một electron. Một ánh sáng đỏ mạnh có nhiều lượng tử, nhưng không lượng tử nào đủ lớn. Hằng số $h$ là hằng số Planck của Chương 3, và hiện tượng quang điện đo nó theo một cách mới.
 
-Mục đầu tiên thu thập các sự kiện. Một tế bào quang điện cho một dòng điện tăng theo công suất của ánh sáng, và một hiệu điện thế hãm không tăng theo công suất; hiệu điện thế hãm tăng theo tần số; dưới một tần số ngưỡng thì hoàn toàn không có dòng điện; và dòng điện bắt đầu không có độ trễ (@sec:pho-observations). Các phép ước lượng cho thấy một sóng cổ điển không thể cho các kết quả này: nó cần nhiều giây hoặc nhiều ngày để giải phóng một electron trong ánh sáng yếu, và năng lượng mà nó trao sẽ tăng theo cường độ và giảm theo tần số (@sec:pho-waves-fail). Các lượng tử ánh sáng của Einstein năm 1905 cho tất cả các kết quả đó bằng một phương trình, $K_\mathrm{max} = h\nu - \phi$, và tiên đoán một đường thẳng của hiệu điện thế hãm theo tần số, với hệ số góc $h/e$ (@sec:pho-einstein-equation). Phần còn lại của chương đo đường thẳng đó. Mục 4 làm khớp số liệu của Millikan cho natri và tìm $h$ cùng độ bất định của nó. Mục 5 đếm các photon trong một chùm sáng. Mục 6 áp dụng hiện tượng này cho pin mặt trời, máy ảnh và mắt. Trong thí nghiệm ở nhà của Mục 7, bạn đo $h$ bằng các đèn LED, một bảng mạch nhỏ và máy quang phổ của Chương 1.
+Mục đầu tiên thu thập các sự kiện. Một tế bào quang điện cho một dòng điện tăng theo công suất của ánh sáng, và một hiệu điện thế hãm không tăng theo công suất; hiệu điện thế hãm tăng theo tần số; dưới một tần số ngưỡng thì hoàn toàn không có dòng điện; và dòng điện bắt đầu không có độ trễ (@sec:pho-observations). Các phép ước lượng cho thấy một sóng cổ điển không thể cho các kết quả này: nó cần nhiều giây hoặc nhiều ngày để giải phóng một electron trong ánh sáng yếu, và năng lượng mà nó trao sẽ tăng theo cường độ và giảm theo tần số (@sec:pho-waves-fail). Các lượng tử ánh sáng của Einstein năm 1905 cho tất cả các kết quả đó bằng một phương trình, $K_\mathrm{max} = h\nu - \phi$, và tiên đoán một đường thẳng của hiệu điện thế hãm theo tần số, với hệ số góc $h/e$ (@sec:pho-einstein-equation). Phần còn lại của chương đo đường thẳng đó. Mục 4 làm khớp số liệu của Millikan cho natri và tìm $h$ cùng độ bất định của nó. Mục 5 đếm các photon trong một chùm sáng. Mục 6 áp dụng hiện tượng này cho pin mặt trời, máy ảnh và mắt. Trong thí nghiệm ở nhà của Mục 7, bạn đo $h$ bằng các đèn LED, một bảng mạch nhỏ và máy quang phổ của Chương 1. Mục 8 thu thập sáu quan niệm sai phổ biến cùng các bằng chứng chống lại chúng.
 
 ## Mục tiêu
 

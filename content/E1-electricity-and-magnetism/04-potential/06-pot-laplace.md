@@ -2,7 +2,7 @@
 title: Poisson's and Laplace's equations
 ---
 
-So far we started from the charges and added up their potentials. In a real device we often know something else. The terminals of a battery hold two electrodes at \qty{9}{V} and \qty{0}{V}, as in @fig:pot-opening, but nobody tells us where the charges on the electrodes sit. In this section we turn Gauss's law into an equation for $V$ itself. Then we solve it on a grid by a simple rule that a computer repeats many times.
+Look again at the tray of @fig:pot-opening. The battery holds its two electrodes at \qty{9}{V} and \qty{0}{V}, but nobody tells us where the charges on the electrodes sit. So we cannot add up the potentials of the charges, as we did until now. In this section we turn Gauss's law into an equation for $V$ itself. Then we solve it on a grid by a simple rule that a computer repeats many times.
 
 ## The equations
 
@@ -52,7 +52,7 @@ In the first sweep, each node of the top row has the neighbour \qty{100}{V} abov
 
 The values keep growing, more and more slowly. After 13 sweeps every node is within \qty{0.5}{V} of its final value, and after 19 sweeps within \qty{0.05}{V}. The final values are $300/7 = 42.86$, $1475/28 = 52.68$ and $42.86$ in the top row, $18.75$, $25$ and $18.75$ in the middle row, and $7.14$, $9.82$ and $7.14$ in the bottom row. Check the centre: $(52.68 + 18.75 + 18.75 + 9.82)/4 = 25.00$.
 
-The centre value has a reason. Put each of the four sides in turn at \qty{100}{V}, with the others at \qty{0}{V}. The four grids add up to the grid with all four sides at \qty{100}{V}, which has \qty{100}{V} at every node. By symmetry the four problems give the centre the same value, so each gives it \qty{25}{V}. @fig:pot-four-sides shows the four grids and their sum.
+There is a reason for the value at the centre. Put each of the four sides in turn at \qty{100}{V}, with the others at \qty{0}{V}. The four grids add up to the grid with all four sides at \qty{100}{V}, which has \qty{100}{V} at every node. By symmetry the four problems give the centre the same value, so each gives it \qty{25}{V}. @fig:pot-four-sides shows the four grids and their sum.
 :::
 
 ::: figure fig:pot-relax-steps {fig=e1-04-relax-steps width=1 interactive=relaxation}
@@ -85,7 +85,7 @@ The field lines start at equal steps of the flux, so where they crowd, the field
 
 The flux of $\mathbf{E}$ through that equipotential is $3.91\,\varepsilon_0V$ for each unit of length of the conductor. By Gauss's law it equals $Q/\varepsilon_0$, and the charge that the grid finds on the conductor is $3.92\,\varepsilon_0V$. This is a check of the whole computation.
 
-The tip value needs care. At a true point, with no radius at all, the field has no upper bound. On the grid the tip is as sharp as the step, so the tip value grows as the step shrinks: it is $1.14\,V/R$ with the step $0.05R$ and $1.74\,V/R$ with the step $0.025R$. The number shows the trend, not a limit. A real tip has a radius of curvature, and that radius sets the field.
+Take care with the value at the tip. At a true point, with no radius at all, the field has no upper bound. On the grid the tip is as sharp as the step, so the tip value grows as the step shrinks: it is $1.14\,V/R$ with the step $0.05R$ and $1.74\,V/R$ with the step $0.025R$. The number shows the trend, not a limit. A real tip has a radius of curvature, and that radius sets the field.
 
 ::: figure fig:pot-sharp-point {fig=e1-04-sharp-point width=1}
 A conductor with a sharp point at the potential $V$, computed by `sims/E1/laplace` on a grid with the step $0.025R$. It is a circle of radius $R$ with two flanks that meet at a $45^\circ$ tip, $2.6R$ from the centre, in a grounded box of side $12R$. (a) The field lines start at equal steps of the flux: 14 of the 26 lines leave the flanks and the tip, and they crowd at the tip. The dashed equipotentials, $0.3V$ to $0.9V$, follow the shape of the conductor near it and become round further out. (b) The size of the field along the equipotential $0.95V$, against the arc length $s$ from the tip. It is $1.74\,V/R$ at the tip and $0.49\,V/R$ at the round back, 3.6 times less, and weaker on the flanks than on the back. The dashed line is the mean, $0.43\,V/R$.
@@ -99,7 +99,7 @@ Near a sharp point the field reaches the breakdown field of air at a low voltage
 Peek's law for a sphere in air. (a) The surface field $E_\mathrm{c}$ at which a corona appears, solid over the measured radii from \qty{1.5}{mm} to \qty{12}{mm} and dashed outside them. It is \qty{6.7e6}{V/m} at \qty{1.5}{mm} and \qty{1.7e7}{V/m} at \qty{0.1}{mm}, far above $E_\mathrm{b}$ (dashed). (b) The voltage $E_\mathrm{c}r$ of a lone sphere at the start of a corona, against $E_\mathrm{b}r$ of @eq:pot-sphere-limit: \qty{1.7}{kV} against \qty{300}{V} at \qty{0.1}{mm}.
 :::
 
-In the strong field near the tip, a free electron gains enough energy between collisions to knock electrons out of molecules of the air. The air near the tip glows faintly and conducts, and the charge leaks off into the air as a steady stream of ions. This glow is a **corona discharge**. The field falls fast away from the tip, so the glow stays in a thin layer round it and does not grow into a spark across the gap. Sailors saw it on the masts of ships in storms and called it [St Elmo's fire]{.idx}.
+In the strong field near the tip, a free electron gains enough energy between collisions to knock electrons out of molecules of the air. Air near the tip glows faintly and conducts, and the charge leaks off into it as a steady stream of ions. This glow is a **corona discharge**. Away from the tip the field falls fast. So the glow stays in a thin layer round it and does not grow into a spark across the gap. Sailors saw it on the masts of ships in storms and called it [St Elmo's fire]{.idx}.
 
 The dome of a high-voltage machine is a large smooth ball for this reason (@sec:cap-conductors). A bump or a speck of dust on the dome raises the field near it above $E_\mathrm{b}$, and the dome leaks its charge there by corona. A Van de Graaff generator also uses corona on purpose: combs of sharp points spray charge onto its belt and take it off again.
 

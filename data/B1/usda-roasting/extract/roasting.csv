@@ -1,0 +1,14 @@
+# Roasting times of a turkey at 325 F (163 C), typed from USDA FSIS, Let's Talk Turkey (UT Extension W 849, 2019), by data/B1/usda-roasting/fetch.py; mass in lb and kg, time in h
+kind,stuffed,m_from_lb,m_to_lb,t_from_h,t_to_h,m_mid_kg,t_mid_h
+breast,0,4,8,1.5,3.25,2.722,2.375
+whole,0,8,12,2.75,3.0,4.536,2.875
+whole,0,12,14,3.0,3.75,5.897,3.375
+whole,0,14,18,4.0,4.25,7.257,4.125
+whole,0,18,20,4.25,4.5,8.618,4.375
+whole,0,20,24,4.75,5.0,9.979,4.875
+breast,1,6,8,2.5,3.5,3.175,3.000
+whole,1,8,12,3.0,3.5,4.536,3.250
+whole,1,12,14,3.5,4.0,5.897,3.750
+whole,1,14,18,4.0,4.25,7.257,4.125
+whole,1,18,20,4.25,4.75,8.618,4.500
+whole,1,20,24,4.75,5.25,9.979,5.000

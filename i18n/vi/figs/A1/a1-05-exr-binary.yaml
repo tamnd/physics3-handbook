@@ -1,0 +1,5 @@
+# The labels of figs/A1/a1-05-exr-binary.py in Vietnamese.
+'star A': 'sao A'
+'star B': 'sao B'
+? 'A graph of radial velocity in km/s, from -120 to +140, against the time in days from 0 to 8. Two sets of points with error bars follow two smooth waves of period 4 days around a dashed line at +12 km/s. The waves are opposite: when one is up, the other is down. Star A swings between about -43 and +67 km/s; star B swings twice as far, between about -98 and +122 km/s.'
+: 'Đồ thị vận tốc xuyên tâm tính bằng km/s, từ -120 đến +140, theo thời gian tính bằng ngày từ 0 đến 8. Hai tập điểm có thanh sai số đi theo hai sóng trơn chu kì 4 ngày quanh một đường nét đứt tại +12 km/s. Hai sóng ngược nhau: khi sóng này lên thì sóng kia xuống. Sao A dao động giữa khoảng -43 và +67 km/s; sao B dao động xa gấp đôi, giữa khoảng -98 và +122 km/s.'

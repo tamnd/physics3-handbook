@@ -1,16 +1,16 @@
 ---
 title: Phép khử
 source: content/F3-mathematical-methods-for-physics-i/10-matrices/02-mtx-elimination.md
-source_hash: "cd6c923d"
+source_hash: "576e72ce"
 translator: agent
 reviewed_by: ""
 ---
 
-Bạn đã giải hai phương trình của @eq:mtx-two-loop bằng cách cộng một bội của phương trình này vào phương trình kia. Bước đó khử đi một ẩn. Phép khử Gauss lặp lại bước đó theo một thứ tự cố định, cho tới khi mỗi phương trình có ít hơn một ẩn so với phương trình ở trên nó. Sau đó bạn tìm các ẩn từ dưới lên. Trong mục này chúng ta giải ba mạch vòng của @eq:mtx-three-loop bằng tay, và năm mạch vòng của phần mở đầu bằng một chương trình.
+Với hai ẩn, bạn rút một ẩn từ phương trình này thế vào phương trình kia là xong. Hãy thử làm như vậy với năm mạch vòng của phần mở đầu, theo thứ tự nào cũng được, và chẳng mấy chốc bạn sẽ viết lại một dòng đã có. Cái bạn cần là một thứ tự cố định cho các bước. Còn bản thân mỗi bước thì bạn đã biết: ở @eq:mtx-two-loop bạn cộng một bội của phương trình này vào phương trình kia, và một ẩn biến mất. Phép khử Gauss lặp lại bước đó cho tới khi mỗi phương trình có ít hơn phương trình ngay trên một ẩn. Sau đó bạn tìm các ẩn từ dưới lên. Trong mục này chúng ta giải ba mạch vòng của @eq:mtx-three-loop bằng tay, và năm mạch vòng bằng một chương trình.
 
 ## Biến đổi các hàng
 
-Ba phép biến đổi làm thay đổi các phương trình của một hệ nhưng không làm thay đổi nghiệm của nó. Bạn có thể cộng một bội của một phương trình vào một phương trình khác. Bạn có thể đổi chỗ hai phương trình. Bạn có thể nhân một phương trình với một số khác không. Mỗi phép biến đổi tác dụng lên một hàng của ma trận $\mathsf{A}$ và lên cùng hàng đó của $\mathbf{b}$. Vì vậy chúng ta viết $\mathbf{b}$ như một cột thêm của $\mathsf{A}$, sau một vạch đứng, và làm việc trên các hàng của ma trận mở rộng này.
+Có ba phép biến đổi làm thay đổi các phương trình của một hệ mà không làm thay đổi nghiệm. Bạn có thể cộng một bội của một phương trình vào một phương trình khác, đổi chỗ hai phương trình, hoặc nhân một phương trình với một số khác không. Mỗi phép biến đổi tác dụng lên một hàng của ma trận $\mathsf{A}$ và lên cùng hàng đó của $\mathbf{b}$. Vì vậy chúng ta viết $\mathbf{b}$ như một cột thêm của $\mathsf{A}$, sau một vạch đứng, và làm việc trên các hàng của ma trận mở rộng này.
 
 Phép khử đưa các phần tử dưới đường chéo về không, mỗi lần một cột. Trong cột $k$, phần tử đường chéo là phần tử trụ. Để đưa phần tử $A_{ik}$ bên dưới nó về không, hãy trừ $A_{ik}/A_{kk}$ lần hàng $k$ khỏi hàng $i$. @fig:mtx-elimination cho thấy hai bước cho ba mạch vòng.
 
@@ -33,25 +33,25 @@ $$ 4\,I_1 - 2\,I_2 = 9 , \qquad 4\,I_2 - 2\,I_3 = 4.5 , \qquad 5\,I_3 = 2.25 . $
 *Kiểm tra.* Thay các dòng điện trở lại vào hàng thứ hai của @eq:mtx-three-loop: $-2 \times 2{,}925 + 5 \times 1{,}35 - 2 \times 0{,}45 = -5{,}85 + 6{,}75 - 0{,}90 = 0$, như phải thế.
 :::
 
-Phép kiểm tra bằng cách thay nghiệm trở lại tốn ít công, và nó phát hiện phần lớn các lỗi tính toán. Với một nghiệm $\mathbf{x}$, phần dư là
+Phép kiểm tra này tốn ít công mà phát hiện được phần lớn các lỗi tính toán. Phần còn lại khi bạn thay nghiệm $\mathbf{x}$ vào gọi là phần dư:
 $$ \mathbf{r} = \mathbf{b} - \mathsf{A}\mathbf{x} . $$ {#eq:mtx-residual}
-Nó bằng không với nghiệm đúng. Hãy tính nó với ma trận $\mathsf{A}$ ban đầu chứ không phải với ma trận tam giác, vì một lỗi trong phép khử cũng làm thay đổi ma trận tam giác.
+Với nghiệm đúng, phần dư bằng không. Hãy tính phần dư với ma trận $\mathsf{A}$ ban đầu. Một lỗi trong phép khử cũng làm sai ma trận tam giác, nên kiểm tra bằng ma trận đó sẽ không thấy lỗi.
 
 ## Phần tử trụ bằng không
 
-Nếu một phần tử trụ bằng không, bước khử phải chia cho không. Hãy đổi chỗ hàng của phần tử trụ với một hàng bên dưới có phần tử khác không trong cột đó, rồi làm tiếp. Một máy tính cũng đổi chỗ khi phần tử trụ nhỏ, vì phép chia cho một phần tử trụ nhỏ làm các sai số làm tròn lớn lên. Nó chọn phần tử lớn nhất của cột, trên đường chéo hoặc bên dưới nó, làm phần tử trụ. Cách làm này là chọn trụ một phần.
+Nếu một phần tử trụ bằng không, bước tiếp theo sẽ phải chia cho không. Hãy đổi chỗ hàng của phần tử trụ với một hàng bên dưới có phần tử khác không trong cột đó, rồi làm tiếp. Máy tính cũng đổi chỗ khi phần tử trụ nhỏ, vì chia cho một số nhỏ làm các sai số làm tròn lớn lên. Nó chọn làm phần tử trụ phần tử có độ lớn lớn nhất của cột, trên đường chéo hoặc bên dưới. Cách làm này là chọn trụ một phần.
 
-Nếu mọi phần tử của cột, trên đường chéo và bên dưới nó, đều bằng không, thì không phép đổi chỗ nào giúp được. Khi đó hệ không có một nghiệm duy nhất. @fig:mtx-lines cho thấy ba trường hợp với hai ẩn. Hai đường thẳng cắt nhau tại một điểm, hoặc song song và không bao giờ gặp nhau, hoặc là cùng một đường thẳng. Phép khử cho bạn biết bạn gặp trường hợp nào. Trong trường hợp cuối, hàng cuối trở thành $0 = 0$, và trong trường hợp song song, nó trở thành $0 = c$ với $c$ khác không.
+Nếu mọi phần tử của cột, trên đường chéo và bên dưới nó, đều bằng không, thì không phép đổi chỗ nào giúp được. Khi đó hệ không có một nghiệm duy nhất. @fig:mtx-lines cho thấy ba trường hợp với hai ẩn. Hai đường thẳng cắt nhau tại một điểm, hoặc song song và không bao giờ gặp nhau, hoặc là cùng một đường thẳng. Phép khử cho biết bạn đang gặp trường hợp nào. Với hai đường thẳng song song, hàng cuối trở thành $0 = c$ với $c$ khác không, và không giá trị nào của các ẩn thỏa mãn được. Với hai đường thẳng trùng nhau, hàng cuối trở thành $0 = 0$, không nói thêm điều gì mới.
 
 ::: figure fig:mtx-lines {fig=f3-10-lines width=1}
 Ba trường hợp của hai phương trình với hai ẩn. (a) Hai đường thẳng cắt nhau, và hệ có một nghiệm. (b) Hai đường thẳng song song: phép khử cho $0 = 1$, và hệ vô nghiệm. (c) Hai phương trình cho cùng một đường thẳng: phép khử cho $0 = 0$, và mỗi điểm của đường thẳng là một nghiệm.
 :::
 
-Với ba ẩn, mỗi phương trình là một mặt phẳng trong không gian. Ba mặt phẳng có thể gặp nhau tại một điểm, dọc theo một đường thẳng, hoặc không gặp nhau ở đâu cả. Một mạch gồm các điện trở với một nguồn luôn có một bộ dòng điện duy nhất. Vì vậy ma trận của nó không bao giờ có một cột mà mọi phần tử có thể làm trụ đều bằng không. @exr:mtx-planes cho thấy các trường hợp khác.
+Với ba ẩn, mỗi phương trình là một mặt phẳng trong không gian. Ba mặt phẳng có thể gặp nhau tại một điểm, dọc theo một đường thẳng, hoặc không gặp nhau ở đâu cả. Một mạch gồm các điện trở với một nguồn luôn có một bộ dòng điện duy nhất, nên ở đó nếu phải đổi chỗ thì bao giờ cũng đổi được. @exr:mtx-planes cho thấy các trường hợp khác.
 
 ## Giải bằng máy tính
 
-Một chương trình làm cùng các bước đó với số ẩn bất kì. Hàm `Solve` của ví dụ `loopcurrents` nhận ma trận dưới dạng một danh sách các hàng và dữ liệu dưới dạng một cột. Nó chép chúng vào một ma trận mở rộng `m`, rồi khử với chọn trụ một phần và thực hiện phép thế ngược:
+Một chương trình làm đúng các bước đó, với bao nhiêu ẩn cũng được và không biết mệt. Hàm `Solve` của ví dụ `loopcurrents` nhận ma trận dưới dạng một danh sách các hàng và dữ liệu dưới dạng một cột. Nó chép chúng vào một ma trận mở rộng `m`, rồi khử với chọn trụ một phần và thực hiện phép thế ngược:
 
 ```go file=examples/F3/loopcurrents/loopcurrents.go region=solve
 for k := 0; k < n; k++ {
@@ -82,9 +82,9 @@ for i := n - 1; i >= 0; i-- { // back substitution, from the last row up
 }
 ```
 
-Với năm mạch vòng của @eq:mtx-opening-system, `Solve` cho các dòng điện vòng \qty{3.589}{mA}, \qty{2.459}{mA}, \qty{4.406}{mA}, \qty{4.593}{mA} và \qty{6.409}{mA}. Phần dư của @eq:mtx-residual nhỏ hơn $10^{-14}$ ở mỗi hàng, cỡ của các sai số làm tròn. Khi đó dòng điện trong mỗi điện trở là một dòng điện vòng hoặc hiệu của hai dòng điện vòng. Nguồn mang dòng $I_5 = \qty{6.41}{mA}$, và $R_8$ mang dòng $I_3 - I_4 = \qty{-0.19}{mA}$. Dấu trừ cho biết dòng điện này chạy từ mạch vòng 4 sang mạch vòng 3, ngược chiều mũi tên của mạch vòng 3. Đó là các giá trị trong @fig:mtx-opening b. Một thư viện như Gonum cho Go làm cùng công việc đó trong một lần gọi, và xử lí các hệ lớn cẩn thận hơn.
+Với năm mạch vòng của @eq:mtx-opening-system, `Solve` cho các dòng điện vòng \qty{3.589}{mA}, \qty{2.459}{mA}, \qty{4.406}{mA}, \qty{4.593}{mA} và \qty{6.409}{mA}. Phần dư của @eq:mtx-residual nhỏ hơn $10^{-14}$ ở mỗi hàng, cỡ của các sai số làm tròn. Vậy là bạn đã biết đồng hồ vạn năng phải chỉ bao nhiêu. Dòng điện trong mỗi điện trở là một dòng điện vòng hoặc hiệu của hai dòng điện vòng. Nguồn mang dòng $I_5 = \qty{6.41}{mA}$, và $R_8$ mang dòng $I_3 - I_4 = \qty{-0.19}{mA}$. Dấu trừ cho biết dòng điện này chạy từ mạch vòng 4 sang mạch vòng 3, ngược chiều mũi tên của mạch vòng 3. Đó là các giá trị trong @fig:mtx-opening b. Một thư viện như Gonum cho Go làm cùng công việc đó trong một lần gọi, và xử lí các hệ lớn cẩn thận hơn.
 
-Phép khử mất bao lâu? Để khử một cột của một ma trận cỡ $n$ × $n$, bạn thay đổi khoảng $n^2$ phần tử. Với cả $n$ cột, đó là khoảng $n^3/3$ phép nhân. Một hệ 1000 ẩn cần khoảng $3 \times 10^8$ phép nhân, chưa tới một giây trên một máy tính xách tay. Một ma trận có nhiều số không cần ít hơn nhiều. Trong mạch hình thang của @fig:mtx-three-loop, mỗi hàng có nhiều nhất ba phần tử khác không, và phép khử cần khoảng $3n$ bước.
+Phép khử mất bao lâu? Để khử cột thứ nhất của một ma trận cỡ $n$ × $n$, bạn thay đổi khoảng $n^2$ phần tử. Tới mỗi cột sau, khối còn lại nhỏ hơn, và cộng qua mọi cột ta được khoảng $n^3/3$ phép nhân. Một hệ 1000 ẩn cần khoảng $3 \times 10^8$ phép nhân, chưa tới một giây trên một máy tính xách tay. Một ma trận có nhiều số không cần ít hơn nhiều. Trong một mạch hình thang dài kiểu @fig:mtx-three-loop, mỗi hàng có nhiều nhất ba phần tử khác không, và phép khử cần khoảng $3n$ bước.
 
 ::: check chk:mtx-elimination
 1. Giải hệ $x + 2y = 5$, $3x + 4y = 6$ bằng phép khử, và kiểm tra bằng cách thay nghiệm trở lại.

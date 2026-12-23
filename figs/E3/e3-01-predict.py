@@ -30,7 +30,7 @@ def predict(c):
     c.segment((-0.34, 0.0), (0.34, 0.0), color="accent", width=2.0)
     c.text((0.0, 0.0), "?", pos="above")
     ph.dimension(c, (-1.2, 0.0), (-1.2, 2.4), r"2.0\ \mathrm{m}", offset=0.0)
-    c.text((0.06, 2.4), "card", pos="above right")
+    c.text((2.0, 2.4), "card", pos="right")
     sq = [(2.2, 1.0), (2.8, 1.0), (2.8, 1.6), (2.2, 1.6)]
     c.polygon(sq, fill="white", color="ink", width=style.VECTOR)
     c.text((2.5, 1.0), "hole, 2 mm square", pos="below")

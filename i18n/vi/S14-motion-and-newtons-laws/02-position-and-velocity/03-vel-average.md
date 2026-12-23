@@ -15,14 +15,14 @@ $$ \bar v = \frac{\Delta x}{\Delta t}. $$
 Dấu gạch trên chữ $v$ có nghĩa là "giá trị trung bình". Đơn vị là mét trên giây, m/s. Khoảng thời gian luôn dương, nên vận tốc trung bình có dấu của độ dịch chuyển. Nó dương nếu vật dừng ở phía dương so với điểm xuất phát, và âm nếu vật dừng ở phía âm.
 
 **Tốc độ trung bình** trong cùng khoảng thời gian là quãng đường đi được chia cho thời gian:
-$$ \text{average speed} = \frac{s}{\Delta t}. $$
+$$ \text{tốc độ trung bình} = \frac{s}{\Delta t}. $$
 Nó không bao giờ âm, và nó không có chiều. Tốc độ trung bình và độ lớn của vận tốc trung bình chỉ bằng nhau nếu vật chuyển động theo một chiều và không quay lại trong khoảng thời gian đó. Nếu vật quay lại, tốc độ trung bình lớn hơn.
 
 ::: example ex:vel-dog-average (Lại con chó)
 Con chó ở @fig:vel-there-and-back chạy \qty{30}{m} ra tới quả bóng trong \qty{6.0}{s} và \qty{20}{m} quay về trong \qty{6.5}{s}. Tìm vận tốc trung bình và tốc độ trung bình của nó cho cả chuyến đi.
 
 Cả chuyến đi mất $\Delta t = \qty{6.0}{s} + \qty{6.5}{s} = \qty{12.5}{s}$. Từ @ex:vel-dog-trip, $\Delta x = +\qty{10}{m}$ và $s = \qty{50}{m}$. Vậy
-$$ \bar v = \frac{+\qty{10}{m}}{\qty{12.5}{s}} = +\qty{0.80}{m/s}, \qquad \text{average speed} = \frac{\qty{50}{m}}{\qty{12.5}{s}} = \qty{4.0}{m/s}. $$
+$$ \bar v = \frac{+\qty{10}{m}}{\qty{12.5}{s}} = +\qty{0.80}{m/s}, \qquad \text{tốc độ trung bình} = \frac{\qty{50}{m}}{\qty{12.5}{s}} = \qty{4.0}{m/s}. $$
 Tốc độ trung bình gấp năm lần độ lớn của vận tốc trung bình. Con chó chạy nhanh, nhưng nó dừng lại chỉ cách chỗ xuất phát \qty{10}{m}.
 
 Kiểm tra: trên đường đi ra con chó không quay lại, nên trong phần đó vận tốc trung bình và tốc độ trung bình của nó bằng nhau: $\qty{30}{m} / \qty{6.0}{s} = \qty{5.0}{m/s}$ cho cả hai.
@@ -32,10 +32,10 @@ Kiểm tra: trên đường đi ra con chó không quay lại, nên trong phần
 
 Trên một đồ thị vị trí - thời gian, hãy lấy hai điểm ở đầu và ở cuối một khoảng thời gian. Đường thẳng qua chúng là một *dây cung* của đồ thị. Khoảng ngang của nó là $\Delta t$ và độ tăng của nó là $\Delta x$, nên độ dốc của dây cung là vận tốc trung bình trong khoảng thời gian đó. Điều này đúng cho mọi đồ thị vị trí - thời gian, thẳng hay cong.
 
-@fig:vel-chord cho thấy đồ thị của một chiếc xe đẩy lăn xuống một dốc từ trạng thái đứng yên (một chuyển động bịa ra). Đồ thị cong lên trên, vì xe đẩy đi ngày càng nhanh. Lúc \qty{2.0}{s} xe đẩy ở \qty{2.0}{m}, và lúc \qty{5.0}{s} nó ở \qty{12.5}{m}.
+@fig:vel-chord cho thấy đồ thị của một chiếc xe đẩy lăn xuống một dốc từ trạng thái đứng yên (một chuyển động giả định). Đồ thị cong lên trên, vì xe đẩy đi ngày càng nhanh. Lúc \qty{2.0}{s} xe đẩy ở \qty{2.0}{m}, và lúc \qty{5.0}{s} nó ở \qty{12.5}{m}.
 
 ::: figure fig:vel-chord {fig=s14-02-chord width=0.9}
-Đồ thị vị trí - thời gian của một chiếc xe đẩy lăn xuống một dốc từ trạng thái đứng yên (một chuyển động bịa ra). Dây cung nối các điểm của đồ thị lúc \qty{2.0}{s} và \qty{5.0}{s}. Tam giác tô màu cho thấy khoảng ngang $\Delta t$ và độ tăng $\Delta x$ của nó.
+Đồ thị vị trí - thời gian của một chiếc xe đẩy lăn xuống một dốc từ trạng thái đứng yên (một chuyển động giả định). Dây cung nối các điểm của đồ thị lúc \qty{2.0}{s} và \qty{5.0}{s}. Tam giác tô màu cho thấy khoảng ngang $\Delta t$ và độ tăng $\Delta x$ của nó.
 :::
 
 Độ dốc của dây cung là

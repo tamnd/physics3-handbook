@@ -2,7 +2,7 @@
 title: Directional derivatives
 ---
 
-A path up a hill seldom goes the steepest way. A road, a trail or a ski run crosses the slope at an angle, and the slope that you feel on it is less than the steepest slope. The gradient gives the slope in every direction, with one dot product.
+Watch a cyclist on a steep street who swings from one side of the road to the other. The way is longer, but each metre of it is less steep. A road, a trail or a ski run uses the same trick: it crosses the slope at an angle. The gradient gives the slope in every direction, with one dot product.
 
 ## The slope in a direction
 
@@ -10,7 +10,7 @@ Pick a direction on the map, with a unit vector $\hat{\mathbf{u}}$, and walk alo
 $$ D_{\hat{\mathbf{u}}} f = \frac{\mathrm{d}f}{\mathrm{d}s} = \hat{\mathbf{u}} \cdot \nabla f = \lvert \nabla f \rvert \cos\theta . $$ {#eq:grd-directional}
 This is the chain rule (@eq:ser-chain) for a function of two variables, each of which depends on $s$. Math 3.0 gives its proof in math3:N2, Chapter 5. The partial derivatives are two cases of @eq:grd-directional: $\partial f/\partial x$ is the directional derivative along $\hat{\mathbf{x}}$, and $\partial f/\partial y$ is the one along $\hat{\mathbf{y}}$.
 
-The directional derivative is the projection of the gradient on the direction (@eq:vec-projection). Cut the surface of the field with a vertical plane through P along $\hat{\mathbf{u}}$, and the cut is a curve. The directional derivative is the slope of that curve at P, as in @fig:grd-cut. As the plane turns about P, the slope of the cut goes from $+\lvert \nabla f \rvert$ along the gradient, through zero along the contour line, to $-\lvert \nabla f \rvert$ against the gradient.
+The directional derivative is the projection of the gradient on the direction (@eq:vec-projection). Cut the surface of the field with a vertical plane through P along $\hat{\mathbf{u}}$, and the cut is a curve. The directional derivative is the slope of that curve at P, as in @fig:grd-cut. Now turn the plane about P. The slope of the cut is $+\lvert \nabla f \rvert$ along the gradient, zero along the contour line, and $-\lvert \nabla f \rvert$ against the gradient.
 
 ::: figure fig:grd-cut {fig=f3-05-cut width=1 interactive=directional-slope}
 The directional derivative as the slope of a cut. (a) The map of the round hill, with the gradient at P and a direction $\hat{\mathbf{u}}$ at the angle $\theta$ to it. (b) The height along the line through P in the direction $\hat{\mathbf{u}}$, with the tangent at P. Its slope is $\hat{\mathbf{u}} \cdot \nabla h = \lvert \nabla h \rvert \cos\theta$.
@@ -32,7 +32,7 @@ The path falls by about \qty{24}{cm} for each metre.
 
 ## Switchbacks
 
-A trail for walkers seldom climbs at more than a slope of about 0.10, and many hillsides are steeper than that. So the trail crosses the slope at an angle, and turns back at the end of each leg: a switchback. If the steepest slope is $\lvert \nabla h \rvert$ and the trail has the slope $G$, @eq:grd-directional gives the angle $\theta$ between the trail and the gradient:
+A trail for walkers seldom climbs at more than a slope of about 0.10, and many hillsides are steeper than that. So the trail crosses the slope at an angle and turns back at the end of each leg. Such a turn is a switchback. Let the steepest slope be $\lvert \nabla h \rvert$, and give the trail the slope $G$. Then @eq:grd-directional gives the angle $\theta$ between the trail and the gradient:
 $$ \cos\theta = \frac{G}{\lvert \nabla h \rvert} . $$ {#eq:grd-switchback}
 On a slope of 0.40 (an angle of $21.8^\circ$) a trail with $G = 0.10$ runs at $\theta = 75.5^\circ$ to the gradient, $14.5^\circ$ off the contour line. Each metre of height then needs \qty{10}{m} of trail in place of \qty{2.5}{m} straight up. @fig:grd-hiker shows the trail on a map. A road for cars has a smaller $G$ and longer legs.
 
@@ -40,11 +40,11 @@ On a slope of 0.40 (an angle of $21.8^\circ$) a trail with $G = 0.10$ runs at $\
 A trail with switchbacks. (a) The map of a hillside, with the gradient and a trail (accent) that crosses the contour lines at the angle $\theta$ to the gradient, with $\cos\theta = G/\lvert \nabla h \rvert$. (b) The height along the trail and along the fall line: the trail climbs the same height over a longer distance.
 :::
 
-The rule works in both ways. If a trail on a map crosses the contour lines at the angle $\theta$ to the fall line, its slope is $\lvert \nabla h \rvert \cos\theta$. A trail that runs along a contour line is level, however steep the hillside is.
+The rule works both ways. Read the angle $\theta$ between a trail and the fall line from a map, and the slope of the trail is $\lvert \nabla h \rvert \cos\theta$. A trail that runs along a contour line is level, however steep the hillside is.
 
 ## The rate along a path
 
-Now let a probe move through a field, with the velocity $\mathbf{v}$. In the time $\mathrm{d}t$ it moves by $\mathrm{d}\mathbf{r} = \mathbf{v}\,\mathrm{d}t$, and by @eq:grd-df the field that it reads changes by $\nabla f \cdot \mathbf{v}\,\mathrm{d}t$. So the rate of change of its reading is
+Walk from the window toward the heater with a thermometer in your hand. Its reading rises, and it rises faster if you walk faster. Let a probe move through a field with the velocity $\mathbf{v}$. In the time $\mathrm{d}t$ it moves by $\mathrm{d}\mathbf{r} = \mathbf{v}\,\mathrm{d}t$, and by @eq:grd-df its reading changes by $\nabla f \cdot \mathbf{v}\,\mathrm{d}t$. So the rate of change of its reading is
 $$ \frac{\mathrm{d}f}{\mathrm{d}t} = \nabla f \cdot \mathbf{v} = \lvert \mathbf{v} \rvert \, D_{\hat{\mathbf{v}}} f , $$ {#eq:grd-rate-path}
 for a field that does not change in time. The rate is the speed times the directional derivative along the motion. A probe that moves along a level surface reads a constant value, however fast it moves.
 
@@ -59,10 +59,10 @@ On a calm morning a drone carries a thermometer over flat ground near a town. Th
 $$ \frac{\mathrm{d}T}{\mathrm{d}t} = (\qty{0.0020}{K/m})(\qty{4.330}{m/s}) + (\qty{-0.0065}{K/m})(\qty{2.5}{m/s}) = \qty{-0.00759}{K/s} . $$
 In one minute the reading falls by \qty{0.455}{K}.
 
-*Check.* The units: K/m times m/s gives K/s. The motion east by itself gives $+\qty{0.0087}{K/s}$ and the climb by itself $-\qty{0.0163}{K/s}$; the two parts add, as the dot product says.
+*Check.* The units: K/m times m/s gives K/s. The motion east by itself gives $+\qty{0.0087}{K/s}$ and the climb by itself $-\qty{0.0163}{K/s}$; the dot product adds the two parts.
 :::
 
-A thermometer that is slow to respond lags behind the rate of @eq:grd-rate-path. A pilot of a drone survey flies slowly through the places where the gradient is large, for this reason.
+A slow thermometer lags behind the rate of @eq:grd-rate-path. For this reason, the pilot of a drone survey flies slowly where the gradient is large.
 
 ::: check chk:grd-directional
 1. At a point where $\nabla f = 3\,\hat{\mathbf{x}} - 4\,\hat{\mathbf{y}}$, find the directional derivative along $\hat{\mathbf{u}} = (3\,\hat{\mathbf{x}} + 4\,\hat{\mathbf{y}})/5$.

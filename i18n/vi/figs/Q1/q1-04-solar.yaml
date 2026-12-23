@@ -1,0 +1,6 @@
+# The labels of figs/Q1/q1-04-solar.py in Vietnamese.
+'silicon gap': 'vùng cấm của silic'
+'delivered': 'được cung cấp'
+'heat': 'nhiệt'
+'passes through': 'đi xuyên qua'
+'A plot of the spectral irradiance of sunlight above the air, in watts per square metre per micrometre, from 0 to 2200, against wavelength from 0.2 to 2.5 micrometres. The curve rises steeply to a peak near 0.45 micrometres and falls slowly to the right. A vertical dashed line at 1.107 micrometres is labelled silicon gap. Left of the line, the area under the curve is split by a second curve, lower than the first, into a lower part labelled delivered and an upper part labelled heat. Right of the line, the area under the curve is labelled passes through.': 'Một đồ thị của độ rọi phổ của ánh sáng Mặt Trời phía trên khí quyển, tính bằng oát trên mét vuông trên micrômét, từ 0 đến 2200, theo bước sóng từ 0,2 đến 2,5 micrômét. Đường cong tăng dốc tới một đỉnh gần 0,45 micrômét và giảm chậm về bên phải. Một đường nét đứt thẳng đứng tại 1,107 micrômét có nhãn vùng cấm của silic. Bên trái đường này, diện tích dưới đường cong được một đường cong thứ hai, thấp hơn đường thứ nhất, chia thành một phần dưới có nhãn được cung cấp và một phần trên có nhãn nhiệt. Bên phải đường này, diện tích dưới đường cong có nhãn đi xuyên qua.'

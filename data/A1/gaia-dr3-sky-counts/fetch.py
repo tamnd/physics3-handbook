@@ -45,7 +45,7 @@ NPIX5 = 12288
 TOTAL = 1811709771          # the number of sources in gaiadr3.gaia_source (Gaia Collaboration, Vallenari et al. 2023)
 STARS = (("Proxima Centauri", 5853498713190525696), ("61 Cygni A", 1872046609345556480),
          ("61 Cygni B", 1872046574983497216))
-UA = {"User-Agent": "physics3-handbook data"}
+UA = {"User-Agent": "Mozilla/5.0 (data check)"}
 
 
 def run(query: str, path: str) -> str:

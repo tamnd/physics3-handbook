@@ -10,13 +10,13 @@ Hãy làm nóng một lượng khí trong một hộp thép kín, rồi làm nó
 
 ## Làm nóng ở thể tích không đổi
 
-Dùng chốt khóa pit-tông lại để thể tích không thể thay đổi (@fig:cal-two-heatings a). Khí không thực hiện công, và cũng không có công nào thực hiện lên khí, nên $W = 0$. Khi đó nguyên lí thứ nhất cho $Q = \Delta U$: toàn bộ nhiệt lượng đi vào nội năng. Nhiệt dung đo theo cách này là *nhiệt dung đẳng tích* $C_V$, tức nhiệt dung khi thể tích không đổi. Với một lần làm nóng nhỏ,
+Dùng chốt khoá pit-tông lại để thể tích không thể thay đổi (@fig:cal-two-heatings a). Khí không thực hiện công, và cũng không có công nào thực hiện lên khí, nên $W = 0$. Khi đó nguyên lí thứ nhất cho $Q = \Delta U$: toàn bộ nhiệt lượng đi vào nội năng. Nhiệt dung đo theo cách này là *nhiệt dung đẳng tích* $C_V$, tức nhiệt dung khi thể tích không đổi. Với một lần làm nóng nhỏ,
 $$ \delta Q = \mathrm{d}U = C_V \,\mathrm{d}T . $$
 
 Với khí lí tưởng, điều này xác định được $C_V$. Chương 3 đã tìm ra $U = \tfrac32 nRT$ cho khí đơn nguyên tử, nên $C_V = \tfrac32 nR$. Khí lưỡng nguyên tử như nitơ, hay không khí ở gần nhiệt độ phòng, có $U = \tfrac52 nRT$, nên $C_V = \tfrac52 nR$. Nội năng của khí lí tưởng chỉ phụ thuộc vào nhiệt độ. Vì vậy $\mathrm{d}U = C_V\,\mathrm{d}T$ đúng trong mọi quá trình, kể cả khi thể tích thay đổi.
 
 ::: figure fig:cal-two-heatings {fig=t1-04-two-heatings width=0.9}
-Cùng một lượng khí được làm nóng theo hai cách. (a) Chốt khóa pit-tông, nên thể tích không đổi và không có công. Nhiệt lượng $Q = C_V\,\Delta T$ đi hết vào nội năng. (b) Pit-tông tự do dưới một quả nặng, nên áp suất không đổi. Khí nâng pit-tông lên và thực hiện công $W' = p\,\Delta V$, nên cần nhiệt lượng lớn hơn, $Q = C_p\,\Delta T$.
+Cùng một lượng khí được làm nóng theo hai cách. (a) Chốt khoá pit-tông, nên thể tích không đổi và không có công. Nhiệt lượng $Q = C_V\,\Delta T$ đi hết vào nội năng. (b) Pit-tông tự do dưới một quả nặng, nên áp suất không đổi. Khí nâng pit-tông lên và thực hiện công $W' = p\,\Delta V$, nên cần nhiệt lượng lớn hơn, $Q = C_p\,\Delta T$.
 :::
 
 ## Làm nóng ở áp suất không đổi
@@ -44,7 +44,7 @@ $$ H = U + pV . $$ {#eq:cal-enthalpy}
 Nó là một hàm trạng thái, đo bằng jun. Trong một quá trình ở áp suất không đổi, khi không có công nào khác ngoài $p\,\mathrm{d}V$, nhiệt lượng bằng độ biến thiên entanpi, $Q = \Delta H$.
 :::
 
-Vậy $C_p$ là độ tăng entanpi cho mỗi kelvin ở áp suất không đổi. Cũng như thế, $C_V$ là độ tăng nội năng cho mỗi kelvin ở thể tích không đổi. Phần lớn các quá trình trong bếp hay trong phòng thí nghiệm diễn ra ngoài không khí, ở áp suất không đổi. Vì thế các nhà hóa học lập bảng entanpi chứ không lập bảng nội năng. Nhiệt nóng chảy và nhiệt hóa hơi ở @sec:cal-latent-heat cũng là những độ biến thiên entanpi.
+Vậy $C_p$ là độ tăng entanpi cho mỗi kelvin ở áp suất không đổi. Cũng như thế, $C_V$ là độ tăng nội năng cho mỗi kelvin ở thể tích không đổi. Phần lớn các quá trình trong bếp hay trong phòng thí nghiệm diễn ra ngoài không khí, ở áp suất không đổi. Vì thế các nhà hoá học lập bảng entanpi chứ không lập bảng nội năng. Nhiệt nóng chảy và nhiệt hoá hơi ở @sec:cal-latent-heat cũng là những độ biến thiên entanpi.
 
 ## Tỉ số nhiệt dung
 
@@ -54,13 +54,13 @@ $$ \gamma = \frac{C_p}{C_V} . $$ {#eq:cal-gamma}
 
 Với khí lí tưởng đơn nguyên tử, $C_V = \tfrac32 nR$ và $C_p = \tfrac52 nR$, nên $\gamma = 5/3$. Với khí lưỡng nguyên tử, $C_V = \tfrac52 nR$ và $C_p = \tfrac72 nR$, nên $\gamma = 7/5 = 1{,}40$. Đó là những giá trị mà Chương 3 đã dùng trong @eq:hwk-adiabat. Không khí chủ yếu gồm nitơ và oxi, nên ở gần nhiệt độ phòng nó có $\gamma = 1{,}40$.
 
-@fig:cal-gas-heat-capacities kiểm tra các giá trị này bằng bảng số của NIST [@lemmon2026]. Tính cho một mol, heli có $C_V = \qty{12.473}{J/(mol.K)}$ và $C_p = \qty{20.786}{J/(mol.K)}$, tức $1{,}500R$ và $2{,}500R$, ở mọi nhiệt độ trong hình. Nitơ ở \qty{300}{K} có \qty{20.819}{J/(mol.K)} và \qty{29.172}{J/(mol.K)}, nên $\gamma = 1{,}401$. Cacbon đioxit ở \qty{300}{K} có \qty{29.018}{J/(mol.K)} và \qty{37.524}{J/(mol.K)}, và $\gamma = 1{,}293$. Với mọi chất khí, hiệu $C_p - C_V$ luôn gần bằng $R$, lệch không quá \qty{4}{\%} ngay cả với cacbon đioxit ở \qty{250}{K}.
+@fig:cal-gas-heat-capacities kiểm tra các giá trị này bằng bảng số của NIST [@lemmon2026]. Tính cho một mol, heli có $C_V = \qty{12.473}{J/(mol.K)}$ và $C_p = \qty{20.786}{J/(mol.K)}$, tức $1{,}500R$ và $2{,}500R$, ở mọi nhiệt độ trong hình. Nitơ ở \qty{300}{K} có \qty{20.819}{J/(mol.K)} và \qty{29.172}{J/(mol.K)}, nên $\gamma = 1{,}401$. Cacbon điôxit ở \qty{300}{K} có \qty{29.018}{J/(mol.K)} và \qty{37.524}{J/(mol.K)}, và $\gamma = 1{,}293$. Với mọi chất khí, hiệu $C_p - C_V$ luôn gần bằng $R$, lệch không quá \qty{4}{\%} ngay cả với cacbon điôxit ở \qty{250}{K}.
 
 ::: figure fig:cal-gas-heat-capacities {fig=t1-04-gas-heat-capacities width=1}
-Heli, nitơ và cacbon đioxit ở \qty{1}{atm}, từ \qty{250}{K} đến \qty{1000}{K} [@lemmon2026]. (a) Các nhiệt dung mol tính theo đơn vị $R$: $C_p$ là đường liền, $C_V$ là đường đứt nét. Hai đường của mỗi chất khí luôn cách nhau khoảng $R$. (b) Tỉ số $\gamma$ của chúng.
+Heli, nitơ và cacbon điôxit ở \qty{1}{atm}, từ \qty{250}{K} đến \qty{1000}{K} [@lemmon2026]. (a) Các nhiệt dung mol tính theo đơn vị $R$: $C_p$ là đường liền, $C_V$ là đường đứt nét. Hai đường của mỗi chất khí luôn cách nhau khoảng $R$. (b) Tỉ số $\gamma$ của chúng.
 :::
 
-Nhiệt dung của nitơ và cacbon đioxit tăng theo nhiệt độ. Ở \qty{1000}{K}, một mol nitơ có $C_V = \qty{24.386}{J/(mol.K)}$, tức $2{,}93R$, còn cacbon đioxit có \qty{46.000}{J/(mol.K)}. Các nguyên tử trong những phân tử này có thể dao động qua lại với nhau. Ở nhiệt độ phòng, phần lớn phân tử không đủ năng lượng để bắt đầu dao động, còn ở nhiệt độ cao hơn thì ngày càng nhiều phân tử đủ. Vật lí cổ điển không giải thích được sự thức dậy này. Q1 cho thấy nó bắt nguồn từ các quy tắc lượng tử về năng lượng của dao động. Khi $C_V$ tăng, $\gamma$ giảm, còn 1,34 với nitơ và 1,18 với cacbon đioxit ở \qty{1000}{K}.
+Nhiệt dung của nitơ và cacbon điôxit tăng theo nhiệt độ. Ở \qty{1000}{K}, một mol nitơ có $C_V = \qty{24.386}{J/(mol.K)}$, tức $2{,}93R$, còn cacbon điôxit có \qty{46.000}{J/(mol.K)}. Các nguyên tử trong những phân tử này có thể dao động qua lại với nhau. Ở nhiệt độ phòng, phần lớn phân tử không đủ năng lượng để bắt đầu dao động, còn ở nhiệt độ cao hơn thì ngày càng nhiều phân tử đủ. Vật lí cổ điển không giải thích được sự thức dậy này. Q1 cho thấy nó bắt nguồn từ các quy tắc lượng tử về năng lượng của dao động. Khi $C_V$ tăng, $\gamma$ giảm, còn 1,34 với nitơ và 1,18 với cacbon điôxit ở \qty{1000}{K}.
 
 ## Đường đoạn nhiệt
 
@@ -97,6 +97,6 @@ tức \qty{113.7}{°C}.
 ::: check chk:cal-cp-cv
 1. Tìm $C_V$ và $C_p$ của \qty{2.0}{mol} agon, một khí đơn nguyên tử.
 2. Bạn làm nóng \qty{1.0}{mol} không khí thêm \qty{20}{K}, một lần ở thể tích không đổi và một lần ở áp suất không đổi. Tìm nhiệt lượng trong mỗi trường hợp, với $C_V = \tfrac52 nR$.
-3. Dùng các giá trị NIST của cacbon đioxit ở \qty{300}{K} để tìm $C_p - C_V$. So sánh với $R$.
+3. Dùng các giá trị NIST của cacbon điôxit ở \qty{300}{K} để tìm $C_p - C_V$. So sánh với $R$.
 4. Heli bị nén nhanh từ \qty{300}{K} xuống còn một phần ba thể tích. Tìm nhiệt độ cuối của nó.
 :::
