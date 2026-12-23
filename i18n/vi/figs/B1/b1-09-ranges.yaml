@@ -1,0 +1,9 @@
+# The labels of figs/B1/b1-09-ranges.py in Vietnamese.
+'hearing': 'tai nghe'
+'piano': 'piano'
+'guitar': 'guitar'
+'violin': 'violin'
+'flute': 'sáo'
+'voice': 'giọng hát'
+? 'A horizontal log axis of frequency from 10 Hz to 20 kHz, with six bars above it. From the top: hearing, from 20 Hz to 20 kHz; piano, from 27.5 Hz to 4186 Hz; guitar, from 82.4 Hz to 1175 Hz; violin, from 196 Hz to 2637 Hz; flute, from 262 Hz to 2093 Hz; and voice, from 82 Hz to 1047 Hz. Each bar has its name above its left end.'
+: 'Một trục lôgarit nằm ngang của tần số từ 10 Hz tới 20 kHz, với sáu thanh phía trên. Từ trên xuống: tai nghe, từ 20 Hz tới 20 kHz; piano, từ 27,5 Hz tới 4186 Hz; guitar, từ 82,4 Hz tới 1175 Hz; violin, từ 196 Hz tới 2637 Hz; sáo, từ 262 Hz tới 2093 Hz; và giọng hát, từ 82 Hz tới 1047 Hz. Mỗi thanh có tên của nó phía trên đầu bên trái.'

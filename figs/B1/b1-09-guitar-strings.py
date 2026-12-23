@@ -29,7 +29,7 @@ YT = [0.2, 0.5, 1, 2, 5, 10]
 def guitar_strings(c):
     ph.plot_frame(c, 0, 6.8, math.log10(0.2), 1.0, x="", y=r"\mu", yunit="g/m", xticks=range(1, 7),
                   xticklabels=[r"\mathrm{%s}" % n for n in ORDER], yticks=[math.log10(y) for y in YT],
-                  yticklabels=["%g" % y for y in YT], grid=True)
+                  yticklabels=["%g" % y for y in YT], grid=False)
     c.segment((3.5, math.log10(0.2)), (3.5, 1.0), color="muted", width=0.7, dash="dashed")
     c.text((2.0, 0.85), "plain", pos="center", halo=True)
     c.text((5.0, 0.85), "wound", pos="center", halo=True)
@@ -37,7 +37,10 @@ def guitar_strings(c):
     c.polyline(pts, color="accent", width=0.9)
     for (x, y), g in zip(pts, G):
         c.point((x, y), color="ink", r=2.0)
-        c.text((x - 0.06, y + 0.02), "%.3f" % g, pos="above left")
+        if x == 4:      # D3: centred above, clear of the dashed line at 3.5 and of the rising line
+            c.text((3.9, y + 0.06), "%.3f" % g, pos="above")
+        else:
+            c.text((x - 0.06, y + 0.02), "%.3f" % g, pos="above left")
     for i, f in enumerate(FAC):
         (xa, ya), (xb, yb) = pts[i], pts[i + 1]
         c.text(((xa + xb) / 2 + 0.04, (ya + yb) / 2 - 0.03), r"$\times$%.2f" % f, pos="below right")

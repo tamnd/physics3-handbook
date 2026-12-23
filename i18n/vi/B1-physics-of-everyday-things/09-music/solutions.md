@@ -1,0 +1,215 @@
+---
+title: Lời giải
+source: content/B1-physics-of-everyday-things/09-music/solutions.md
+source_hash: "e008e9a5"
+translator: agent
+reviewed_by: ""
+---
+
+## Tự kiểm tra
+
+::: answer chk:mus-ready
+1. Chu kì là $T_\mathrm{p} = \qty{60}{s}/25 = \qty{2.4}{s}$, và tần số là $f = 1/T_\mathrm{p} = \qty{0.42}{Hz}$.
+2. $v = \qty{1000}{m}/\qty{2.9}{s} = \qty{340}{m/s}$, với hai chữ số có nghĩa.
+3. Sợi dây giữ trọng lượng, nên $F_\mathrm{T} = mg = \qty{7.0}{kg} \times \qty{9.81}{m/s^2} = \qty{68.7}{N}$.
+4. Tại $x = 0$, $\pi$ và $2\pi$.
+5. $\log_{10} 1000 = 3$. Mỗi thừa số 10 ở $x$ thêm 1 vào $\log_{10} x$.
+:::
+
+::: answer chk:mus-sound
+1. Dữ liệu cho $v = \qty{343.36}{m/s}$ ở $\qty{20}{°C}$, nên khoảng cách là $\qty{343.36}{m/s} \times \qty{6.0}{s} = \qty{2.1e3}{m}$, tức $\qty{2.1}{km}$. Quy tắc ba giây cho mỗi kilômét cho $\qty{2}{km}$.
+2. Ở $\qty{0}{°C}$, $v = \qty{331.45}{m/s}$, và theo @eq:mus-wave-speed $\lambda = v/f = \qty{331.45}{m/s}/\qty{82.4}{Hz} = \qty{4.02}{m}$.
+3. Hai mức chênh nhau 40 dB. Theo @eq:mus-decibel, điều đó là $20\log_{10}(p_1/p_2) = 40$, nên $p_1/p_2 = 10^2 = 100$. Đường phố có biên độ áp suất gấp 100 lần.
+:::
+
+::: answer chk:mus-strings
+1. Sóng đi một vòng khứ hồi $2L$ trong mỗi chu kì, nên $v = 2Lf_1 = 2 \times \qty{0.650}{m} \times \qty{110}{Hz} = \qty{143}{m/s}$.
+2. Theo @eq:mus-fundamental, thừa số là $\sqrt{70/60} = 1{,}080$, tăng 8,0 phần trăm.
+3. Ở giữa dây, cách lược đàn $\qty{325}{mm}$, tại phím thứ mười hai. Ở đó chiều dài dao động bằng một nửa, nên tần số gấp đôi. Lực căng và mật độ khối lượng dài như nhau với cả hai chiều dài, nên chúng triệt tiêu trong tỉ số. Chỗ đó như nhau ở mọi lực căng.
+:::
+
+::: answer chk:mus-pipes
+1. Theo @eq:mus-closed-pipe, ống kín có $L = v/(4f_1) = \qty{343}{m/s}/(4 \times \qty{220}{Hz}) = \qty{0.390}{m}$. Theo @eq:mus-open-pipe, ống hở có $L = v/(2f_1) = \qty{0.780}{m}$. Ống hở dài hơn, gấp 2 lần.
+2. Một ống nghiệm kín ở đáy, nên nó là một ống kín có một đầu hở. Theo @eq:mus-end-correction, $L_\mathrm{eff} = \qty{0.15}{m} + 0{,}6 \times \qty{0.0080}{m} = \qty{0.1548}{m}$, và $f_1 = \qty{343}{m/s}/(4 \times \qty{0.1548}{m}) = \qty{554}{Hz}$.
+3. Tần số tỉ lệ với $1/\sqrt{V}$. Nửa tần số cần thể tích gấp bốn lần.
+:::
+
+## Bài tập
+
+::: answer exr:mus-thunder
+(a) $\qty{337}{m/s}$. (b) $\qty{1.5}{km}$. (c) Quy tắc cho một khoảng cách ngắn hơn 1,2 phần trăm, khoảng $\qty{19}{m}$.
+:::
+
+::: solution exr:mus-thunder
+(a) Ở $\qty{10}{°C}$ nhiệt độ tuyệt đối là $\qty{283.15}{K}$, nên @eq:mus-sound-speed cho
+$$ v = \qty{331.45}{m/s} \times \sqrt{\frac{\qty{283.15}{K}}{\qty{273.15}{K}}} = \qty{337.46}{m/s} . $$
+Dữ liệu cũng có $\qty{337.46}{m/s}$ ở $\qty{10}{°C}$.
+
+(b) Ánh sáng tới ngay lập tức, nên âm thanh mất trọn $\qty{4.5}{s}$. Khoảng cách là $\qty{337.46}{m/s} \times \qty{4.5}{s} = \qty{1519}{m}$, tức $\qty{1.5}{km}$ với hai chữ số của thời gian.
+
+(c) Quy tắc dùng ba giây cho mỗi kilômét, một tốc độ $\qty{333}{m/s}$. Tốc độ đó chậm 1,2 phần trăm, nên quy tắc cho $\qty{1.50}{km}$, ngắn khoảng $\qty{19}{m}$. Việc bạn đếm giây kém chắc chắn hơn thế nhiều, nên quy tắc là đủ tốt.
+:::
+
+::: answer exr:mus-sound-data
+(a) $\qty{331.45}{m/s}$ và $\qty{349.15}{m/s}$, với tỉ số 1,0534. (b) Mô hình cho 1,0535. (c) 0,66 phần trăm. (d) $\qty{432.4}{Hz}$.
+:::
+
+::: solution exr:mus-sound-data
+(a) Các hàng ở $\qty{0}{°C}$ và $\qty{30}{°C}$ cho $\qty{331.45}{m/s}$ và $\qty{349.15}{m/s}$ ở cột `c_dry`. Tỉ số của chúng là $349{,}15/331{,}45 = 1{,}0534$.
+
+(b) Các nhiệt độ tuyệt đối là $\qty{273.15}{K}$ và $\qty{303.15}{K}$, và $\sqrt{303{,}15/273{,}15} = 1{,}0535$. Hai tỉ số khác nhau một phần mười nghìn, nên tốc độ trong không khí khô tỉ lệ với $\sqrt{T}$ tới độ chính xác đó, như @eq:mus-sound-speed cho biết.
+
+(c) Cột `c_rh100` cho $\qty{351.47}{m/s}$ ở $\qty{30}{°C}$. Đó là nhiều hơn không khí khô $\qty{2.32}{m/s}$, tức $2{,}32/349{,}15 = 0{,}66$ phần trăm. Phân tử nước nhẹ hơn phân tử trung bình của không khí, nên không khí ẩm truyền âm nhanh hơn một chút.
+
+(d) Cao độ của một cây sáo tỉ lệ với tốc độ âm thanh trong nó. Dữ liệu cho $\qty{343.36}{m/s}$ ở $\qty{20}{°C}$ và $\qty{337.46}{m/s}$ ở $\qty{10}{°C}$, nên nốt hạ xuống
+$$ f = \qty{440}{Hz} \times \frac{337.46}{343.36} = \qty{432.4}{Hz} , $$
+lệch thấp 1,7 phần trăm, gần một phần ba phím đàn. Khi chơi, hơi thở của người chơi làm ấm không khí trong cây sáo và bù một phần điều này.
+:::
+
+::: answer exr:mus-hearing
+(a) $\qty{17}{m}$, $\qty{0.34}{m}$ và $\qty{1.7}{cm}$. (b) Hai sóng đầu dài hơn một cái đầu; sóng thứ ba ngắn hơn.
+:::
+
+::: solution exr:mus-hearing
+(a) Theo @eq:mus-wave-speed, $\lambda = v/f$:
+$$ \frac{\qty{343.36}{m/s}}{\qty{20}{Hz}} = \qty{17}{m} , \qquad \frac{\qty{343.36}{m/s}}{\qty{1.0e3}{Hz}} = \qty{0.34}{m} , \qquad \frac{\qty{343.36}{m/s}}{\qty{2.0e4}{Hz}} = \qty{0.017}{m} . $$
+
+(b) Các sóng $\qty{20}{Hz}$ và $\qty{1.0}{kHz}$ dài hơn một cái đầu $\qty{0.18}{m}$, sóng thứ nhất dài hơn khoảng một trăm lần. Sóng $\qty{20}{kHz}$, ở $\qty{1.7}{cm}$, ngắn hơn mười lần. Một sóng dài uốn quanh cái đầu, còn một sóng ngắn bị nó chặn lại. Vì vậy một âm cao nghe nhỏ hơn ở tai quay đi khỏi nguồn.
+:::
+
+::: answer exr:mus-decibel
+(a) $\qty{1.0}{Pa}$. (b) 316. (c) $1{,}97 \times 10^{-4}$.
+:::
+
+::: solution exr:mus-decibel
+(a) Giải @eq:mus-decibel để tìm $p$: $p = p_0 \times 10^{L_p/20} = \qty{20}{µPa} \times 10^{94/20} = \qty{1.0}{Pa}$. Máy đo âm được kiểm tra bằng một nguồn có mức này.
+
+(b) Hai mức chênh nhau 50 dB, nên $p_1/p_2 = 10^{50/20} = 316$.
+
+(c) Ở 120 dB, $p = \qty{20}{µPa} \times 10^{6} = \qty{20}{Pa}$, và $\qty{20}{Pa}/\qty{101325}{Pa} = 1{,}97 \times 10^{-4}$. Ngay cả một âm làm đau tai cũng chỉ thay đổi áp suất của không khí hai phần mười nghìn.
+:::
+
+::: answer exr:mus-bass
+(a) $\qty{71.2}{m/s}$. (b) $\qty{1.0e2}{N}$. (c) Một vật $\qty{10}{kg}$; khoảng 1,4 lần lực căng của một dây guitar.
+:::
+
+::: solution exr:mus-bass
+(a) Sóng đi một vòng khứ hồi $2L$ trong mỗi chu kì, nên $v = 2Lf_1 = 2 \times \qty{0.864}{m} \times \qty{41.20}{Hz} = \qty{71.2}{m/s}$.
+
+(b) Theo @eq:mus-string-speed, $F_\mathrm{T} = \mu v^2 = \qty{0.020}{kg/m} \times (\qty{71.2}{m/s})^2 = \qty{101}{N}$, tức $\qty{1.0e2}{N}$ với hai chữ số của khối lượng.
+
+(c) $m = F_\mathrm{T}/g = \qty{101}{N}/\qty{9.81}{m/s^2} = \qty{10}{kg}$. Đó là $101/70 = 1{,}4$ lần lực căng của một dây guitar. Dây bass kêu thấp hơn dây E trầm của guitar một quãng tám. Nó đạt tới đó nhờ thêm chiều dài và thêm khối lượng, không phải nhờ một dây chùng.
+:::
+
+::: answer exr:mus-frets
+(a) $0{,}94387^{12} = 0{,}5000$. (b) $\qty{36.5}{mm}$ và $\qty{325.0}{mm}$. (c) $\qty{34.4}{mm}$ và $\qty{19.3}{mm}$.
+:::
+
+::: solution exr:mus-frets
+(a) Sau $j$ phím, chiều dài là $L_j = L \times (2^{-1/12})^j = L \times 2^{-j/12}$. Với $j = 12$, điều này là $L \times 2^{-1} = L/2$. Với thừa số đã làm tròn, $0{,}94387^{12} = 0{,}5000$.
+
+(b) Phím $j$ cách lược đàn $L - L_j = L(1 - 2^{-j/12})$. Với $j = 1$, khoảng đó là $\qty{650}{mm} \times 0{,}05613 = \qty{36.5}{mm}$, và với $j = 12$ nó là $\qty{650}{mm} \times 0{,}5 = \qty{325.0}{mm}$.
+
+(c) Phím thứ hai nằm ở $\qty{650}{mm} \times (1 - 2^{-2/12}) = \qty{70.9}{mm}$, nên khoảng cách thứ nhất là $\qty{34.4}{mm}$. Phím thứ mười một nằm ở $\qty{305.7}{mm}$, nên khoảng cách từ nó tới phím thứ mười hai là $\qty{19.3}{mm}$. Mỗi phím lấy đi cùng một tỉ lệ, 5,6 phần trăm, của chiều dài còn lại. Chiều dài còn lại ngắn dần khi bạn đi lên cần đàn. Vì vậy các khoảng cách co lại theo cùng thừa số $0{,}94387$ từ phím này tới phím kế tiếp.
+:::
+
+::: answer exr:mus-violin
+(a) $\qty{0.600}{g/m}$. (b) $\qty{0.82}{mm}$. (c) Cách lược đàn $\qty{109}{mm}$.
+:::
+
+::: solution exr:mus-violin
+(a) Theo @eq:mus-fundamental, $\mu = F_\mathrm{T}/(2Lf_1)^2 = \qty{50}{N}/(2 \times \qty{0.328}{m} \times \qty{440}{Hz})^2 = \qty{50}{N}/(\qty{288.6}{m/s})^2 = \qty{6.00e-4}{kg/m}$, tức $\qty{0.600}{g/m}$.
+
+(b) Một dây tròn có độ rộng $d$ có $\mu = \rho\pi d^2/4$, nên
+$$ d = \sqrt{\frac{4\mu}{\pi\rho}} = \sqrt{\frac{4 \times \qty{6.00e-4}{kg/m}}{\pi \times \qty{1140}{kg/m^3}}} = \qty{8.2e-4}{m} = \qty{0.82}{mm} . $$
+
+(c) Tần số tỉ lệ với $1/L$, nên chiều dài dao động phải là $\qty{328}{mm} \times 440/659{,}3 = \qty{218.9}{mm}$. Ngón tay đặt cách lược đàn $\qty{328}{mm} - \qty{218.9}{mm} = \qty{109}{mm}$. Violin không có phím đàn, nên người chơi phải tìm chỗ này bằng tai.
+:::
+
+::: answer exr:mus-piano
+(a) $\qty{6.17e-3}{kg/m}$ và $\qty{649}{N}$. (b) $3{,}9 \times 10^{-4}$. (c) 1,2 phần trăm, khoảng một phần năm phím đàn.
+:::
+
+::: solution exr:mus-piano
+(a) $\mu = \rho\pi d^2/4 = \qty{7850}{kg/m^3} \times \pi \times (\qty{1.0e-3}{m})^2/4 = \qty{6.17e-3}{kg/m}$. Theo @eq:mus-fundamental,
+$$ F_\mathrm{T} = \mu\,(2Lf_1)^2 = \qty{6.17e-3}{kg/m} \times (2 \times \qty{0.62}{m} \times \qty{261.6}{Hz})^2 = \qty{649}{N} , $$
+gấp chín lần lực căng của một dây guitar.
+
+(b) Theo @eq:mus-stiff,
+$$ B = \frac{\pi^3 E d^4}{64\,F_\mathrm{T} L^2} = \frac{\pi^3 \times \qty{2.0e11}{Pa} \times (\qty{1.0e-3}{m})^4}{64 \times \qty{649}{N} \times (\qty{0.62}{m})^2} = 3.9 \times 10^{-4} . $$
+
+(c) Với $n = 8$, $\sqrt{1 + Bn^2} = \sqrt{1 + 3{,}9 \times 10^{-4} \times 64} = 1{,}012$. Mode thứ tám lệch cao hơn $8f_1$ 1,2 phần trăm, một phần năm bước của một phím đàn. Một tai được luyện nghe ra điều đó, và vì vậy thợ lên dây kéo giãn các quãng tám của một cây piano.
+:::
+
+::: hint exr:mus-pulse-speed
+Với người chạy, đoạn dây ở đỉnh chuyển động trên một đường tròn với tốc độ $v$, như một chiếc xe ở khúc cua. Khối lượng của nó là $\mu\,\Delta s$. Cung quay một góc $\Delta s/R$. Vậy dây ở mỗi đầu của đoạn nghiêng một nửa góc đó, và với một góc nhỏ $\sin x \approx x$.
+:::
+
+::: answer exr:mus-pulse-speed
+(a) $\mu\,\Delta s\,v^2/R$. (b) $F_\mathrm{T}\,\Delta s/R$, hướng về tâm. (c) $v = \sqrt{F_\mathrm{T}/\mu}$.
+:::
+
+::: solution exr:mus-pulse-speed
+(a) Đoạn dây có khối lượng $\mu\,\Delta s$ và chuyển động trên một đường tròn bán kính $R$ với tốc độ $v$. Một vật trên đường tròn cần một lực hướng về tâm bằng khối lượng của nó nhân $v^2/R$, nên đoạn dây cần
+$$ F_\mathrm{c} = \frac{\mu\,\Delta s\,v^2}{R} . $$
+
+(b) Cung quay một góc $\Delta s/R$. Ở mỗi đầu, lực căng kéo dọc theo dây, và dây nghiêng $\Delta s/(2R)$ dưới đường nằm ngang qua đỉnh. Các phần của hai lực kéo dọc theo đường đó triệt tiêu nhau. Các phần hướng về tâm cộng lại thành
+$$ 2F_\mathrm{T}\sin\frac{\Delta s}{2R} \approx \frac{F_\mathrm{T}\,\Delta s}{R} . $$
+
+(c) Lực kéo của lực căng là lực duy nhất theo phương ngang dây, nên nó phải cung cấp lực của (a):
+$$ \frac{\mu\,\Delta s\,v^2}{R} = \frac{F_\mathrm{T}\,\Delta s}{R} , \qquad v = \sqrt{\frac{F_\mathrm{T}}{\mu}} . $$
+Cả $\Delta s$ và $R$ đều triệt tiêu. Một chỗ uốn gắt và một chỗ uốn nhẹ chuyển động với cùng tốc độ. Vậy mọi phần của cái bướu chuyển động cùng nhau, và cái bướu giữ nguyên hình dạng. Đây là @eq:mus-string-speed. Lập luận cần một độ dốc nhỏ. Khi đó lực căng như nhau ở mọi chỗ, và đoạn dây chỉ chuyển động theo phương ngang đường của dây.
+:::
+
+::: answer exr:mus-two-pipes
+(a) $\qty{429}{Hz}$, $\qty{858}{Hz}$ và $\qty{1.29}{kHz}$. (b) $\qty{214}{Hz}$, $\qty{643}{Hz}$ và $\qty{1.07}{kHz}$. (c) Không có tần số nào.
+:::
+
+::: solution exr:mus-two-pipes
+(a) Theo @eq:mus-open-pipe, $f_n = nv/(2L) = n \times \qty{343}{m/s}/\qty{0.80}{m} = n \times \qty{428.75}{Hz}$. Vậy ba tần số đầu tiên là $\qty{429}{Hz}$, $\qty{858}{Hz}$ và $\qty{1.29}{kHz}$.
+
+(b) Theo @eq:mus-closed-pipe, $f_n = nv/(4L) = n \times \qty{214.4}{Hz}$ với $n = 1, 3, 5$. Vậy chúng là $\qty{214}{Hz}$, $\qty{643}{Hz}$ và $\qty{1.07}{kHz}$.
+
+(c) Không có tần số nào. Ống kín có các bội lẻ của $\qty{214.4}{Hz}$. Ống hở có các bội của $\qty{428.75}{Hz}$, tức các bội chẵn của $\qty{214.4}{Hz}$. Bịt một đầu hạ nốt xuống một quãng tám và cho một bộ tần số mới.
+:::
+
+::: answer exr:mus-resonance-tube
+(a) $\lambda = \qty{0.670}{m}$ và $v = \qty{343}{m/s}$. (b) $\qty{8.5}{mm}$, so với $0{,}6r = \qty{9.0}{mm}$. (c) Hiệu chỉnh như nhau với cả hai chiều dài và triệt tiêu.
+:::
+
+::: solution exr:mus-resonance-tube
+(a) Cột không khí là một ống bị nước đóng kín và hở ở miệng. Hai mode đầu tiên của nó chứa một phần tư và ba phần tư bước sóng giữa mặt nước và nút áp suất phía trên miệng ống. Nút đó nằm cao hơn miệng ống cùng một khoảng $e$ với cả hai mode, nên hai chiều dài là $\lambda/4 - e$ và $3\lambda/4 - e$. Chúng khác nhau $\lambda/2$, nên
+$$ \lambda = 2 \times (\qty{0.494}{m} - \qty{0.159}{m}) = \qty{0.670}{m} , \qquad v = f\lambda = \qty{512}{Hz} \times \qty{0.670}{m} = \qty{343}{m/s} . $$
+Đó là tốc độ âm thanh trong không khí ở $\qty{20}{°C}$.
+
+(b) Một phần tư bước sóng là $\qty{0.1675}{m}$, nên $e = \qty{0.1675}{m} - \qty{0.159}{m} = \qty{0.0085}{m}$, tức $\qty{8.5}{mm}$. @eq:mus-end-correction cho $0{,}6 \times \qty{15}{mm} = \qty{9.0}{mm}$. Hai giá trị khác nhau nửa milimét, nhỏ hơn sai số khi đọc mỗi chiều dài.
+
+(c) Cả hai chiều dài mang cùng $e$, nên hiệu $\ell_2 - \ell_1$ không chứa nó. Cách làm này không cần bán kính của ống cũng không cần quy tắc của @eq:mus-end-correction.
+:::
+
+::: answer exr:mus-organ
+(a) $\qty{10.5}{m}$. (b) $\qty{5.25}{m}$. (c) Không, nó nằm dưới $\qty{20}{Hz}$. Người nghe cảm thấy nó như một nhịp rung và nghe các hoạ âm của nó.
+:::
+
+::: solution exr:mus-organ
+(a) Theo @eq:mus-open-pipe với $n = 1$, $L = v/(2f_1) = \qty{343.36}{m/s}/(2 \times \qty{16.35}{Hz}) = \qty{10.5}{m}$, cao bằng một ngôi nhà ba tầng.
+
+(b) Theo @eq:mus-closed-pipe với $n = 1$, $L = v/(4f_1) = \qty{5.25}{m}$, dài bằng một nửa.
+
+(c) Tai trẻ nghe được từ khoảng $\qty{20}{Hz}$, nên tần số cơ bản nằm dưới vùng nghe được. Người nghe cảm thấy nó như một nhịp rung chậm ở sàn nhà và ghế ngồi. Tai nghe các hoạ âm của ống hở, ở $\qty{32.7}{Hz}$, $\qty{49.1}{Hz}$ và cao hơn, và nhận cao độ của chúng là nốt C trầm.
+:::
+
+::: answer exr:mus-bottle-organ
+(a) $\qty{136}{Hz}$. (b) $\qty{0.19}{L}$. (c) Khoảng $\qty{0.31}{L}$ nước. Quá nhiều nước làm nốt cao hơn A3.
+:::
+
+::: solution exr:mus-bottle-organ
+(a) Cổ chai có $A = \pi r^2 = \pi \times (\qty{0.0090}{m})^2 = \qty{2.545e-4}{m^2}$ và $L_\mathrm{eff} = \qty{0.070}{m} + 1{,}4 \times \qty{0.0090}{m} = \qty{0.0826}{m}$. Với $V = \qty{5.0e-4}{m^3}$, @eq:mus-helmholtz cho
+$$ f = \frac{\qty{343}{m/s}}{2\pi}\sqrt{\frac{\qty{2.545e-4}{m^2}}{\qty{5.0e-4}{m^3} \times \qty{0.0826}{m}}} = \qty{136}{Hz} . $$
+
+(b) Giải @eq:mus-helmholtz để tìm thể tích:
+$$ V = \frac{A}{L_\mathrm{eff}}\left(\frac{v}{2\pi f}\right)^2 = \frac{\qty{2.545e-4}{m^2}}{\qty{0.0826}{m}} \times \left(\frac{\qty{343}{m/s}}{2\pi \times \qty{220}{Hz}}\right)^2 = \qty{1.9e-4}{m^3} , $$
+tức $\qty{0.19}{L}$.
+
+(c) Nước phải chiếm $\qty{0.50}{L} - \qty{0.19}{L} = \qty{0.31}{L}$. Quá nhiều nước để lại ít không khí hơn, nên nốt vượt lên trên A3, và bạn đổ bớt ra một chút. Khi thân chai gần đầy, không khí không còn hoạt động như một lò xo dưới một cái nút, và mô hình không còn đúng.
+:::

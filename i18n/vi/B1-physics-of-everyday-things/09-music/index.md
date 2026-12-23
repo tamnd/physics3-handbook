@@ -1,7 +1,7 @@
 ---
 title: Âm nhạc
 source: content/B1-physics-of-everyday-things/09-music/index.md
-source_hash: "00000000"
+source_hash: "2ea8b13a"
 translator: agent
 reviewed_by: ""
 ---
@@ -25,7 +25,7 @@ Sau chương này bạn có thể:
 - dự đoán cao độ của một dây từ lực căng, chiều dài và khối lượng của nó, với tốc độ sóng $v = \sqrt{F_\mathrm{T}/\mu}$ và các mode của hai đầu cố định;
 - giải thích cách lên dây guitar bằng khóa, chơi bằng phím, và vì sao các dây có khối lượng khác nhau;
 - tìm các mode của ống hở và ống kín với hiệu chỉnh đầu ống, và nốt nhạc của một cái chai;
-- giải thích âm sắc là hỗn hợp các họa âm, và đọc nó từ phổ trên điện thoại;
+- giải thích âm sắc là hỗn hợp các hoạ âm, và đọc nó từ phổ trên điện thoại;
 - dựng thang âm nhạc từ quãng tám và quãng năm, và giải thích luật bình quân.
 
 ## Bạn đã sẵn sàng chưa?

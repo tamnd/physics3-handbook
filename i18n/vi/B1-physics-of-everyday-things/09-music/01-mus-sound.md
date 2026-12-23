@@ -1,7 +1,7 @@
 ---
 title: Âm thanh
 source: content/B1-physics-of-everyday-things/09-music/01-mus-sound.md
-source_hash: "00000000"
+source_hash: "dcc2cedc"
 translator: agent
 reviewed_by: ""
 ---
