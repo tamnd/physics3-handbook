@@ -4,6 +4,10 @@ title: Young's slits
 
 Cut two slits close together in a piece of foil and shine a laser pointer through them. A row of red bars crosses a far wall, bright and dark in turn. In 1804 Young split one beam of sunlight with a thin card, and later forms of his experiment use two slits (@sec:itf-split). How far apart are the bars, and what does their spacing tell us about the light? This section finds the spacing and looks at the fringes in white light and with a mirror. Then it follows Young as he turns old measurements into wavelengths.
 
+::: safety
+Use a laser pointer of class 2 or lower, with a power of less than \qty{1}{mW}. Never look into the beam, and never point it at a person, an animal or a vehicle. Watch the spot on the wall, not the pointer, and keep mirrors and glass out of the beam.
+:::
+
 ## Two slits
 
 The two slits of @fig:ifr-young are lit by one wave that comes from a single narrow slit S. Each of them lets through a part of the same wavefront. The two parts come from one source, so their phases jump together, and their phase difference stays fixed. Splitting one wave across its front in this way is **wavefront division**. Each slit then sends light to all parts of the screen, where the two beams overlap.
