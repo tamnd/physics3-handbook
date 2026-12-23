@@ -1,7 +1,7 @@
 ---
 title: Cái lạnh từ một chiếc van
 source: content/T1-thermal-physics/13-real-gases/05-rgs-joule-thomson.md
-source_hash: "5deee843"
+source_hash: "f5877866"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Vậy lực hút làm lạnh khí hai lần, còn kích thước làm nóng khí
 ## Lạnh đi bao nhiêu
 
 ::: definition def:rgs-joule-thomson (Hiệu ứng Joule-Thomson)
-Sự thay đổi nhiệt độ của một chất khí trong van tiết lưu là **hiệu ứng Joule-Thomson**. **Hệ số Joule-Thomson** là độ dốc của nhiệt độ theo áp suất khi entanpi không đổi:
+Sự thay đổi nhiệt độ của một chất khí trong van tiết lưu là **hiệu ứng Joule-Thomson**. *Hệ số Joule-Thomson* là độ dốc của nhiệt độ theo áp suất khi entanpi không đổi:
 $$ \mu_\mathrm{JT} = \left(\frac{\partial T}{\partial p}\right)_H . $$ {#eq:rgs-jt}
 Trong van tiết lưu áp suất giảm, nên khí có $\mu_\mathrm{JT}$ dương thì lạnh đi, còn khí có $\mu_\mathrm{JT}$ âm thì nóng lên.
 :::

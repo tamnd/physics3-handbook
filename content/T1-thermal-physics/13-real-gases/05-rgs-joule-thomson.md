@@ -26,7 +26,7 @@ So attraction cools the gas twice, and size warms it once. Which one wins depend
 ## How much it cools
 
 ::: definition def:rgs-joule-thomson (Joule-Thomson effect)
-The change of the temperature of a gas in a throttle is the **Joule-Thomson effect**. The **Joule-Thomson coefficient** is the slope of the temperature against the pressure at fixed enthalpy:
+The change of the temperature of a gas in a throttle is the **Joule-Thomson effect**. The *Joule-Thomson coefficient* is the slope of the temperature against the pressure at fixed enthalpy:
 $$ \mu_\mathrm{JT} = \left(\frac{\partial T}{\partial p}\right)_H . $$ {#eq:rgs-jt}
 The pressure falls in a throttle, so a gas with a positive $\mu_\mathrm{JT}$ cools and one with a negative $\mu_\mathrm{JT}$ warms.
 :::

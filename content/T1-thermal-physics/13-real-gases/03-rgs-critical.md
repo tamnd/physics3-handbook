@@ -6,7 +6,7 @@ A ship carries liquid methane at \qty{-162}{°C}, and a lorry carries liquid pro
 
 ## Where the loop ends
 
-Raise the temperature of an isotherm with a loop. The maximum and the minimum come closer together, the level line between them gets shorter, and the liquid and the gas become more alike. At one temperature the maximum and the minimum meet. There the isotherm is level at a single point, and it no longer bends to either side. This is the **critical point** of the van der Waals gas. Its values are $T_\mathrm{c}$, $p_\mathrm{c}$ and $V_\mathrm{c}$.
+Raise the temperature of an isotherm with a loop. The maximum and the minimum come closer together, the level line between them gets shorter, and the liquid and the gas become more alike. At one temperature the maximum and the minimum meet. There the isotherm is level at a single point, and it no longer bends to either side. This is the *critical point* of the van der Waals gas. Its values are $T_\mathrm{c}$, $p_\mathrm{c}$ and $V_\mathrm{c}$.
 
 ::: derivation der:rgs-critical (The critical point from the two constants)
 At the critical point both the slope and the bend of the isotherm are zero:
@@ -37,7 +37,7 @@ The constants have dropped out, so this should hold for every gas. The measured 
 
 ## One law for all gases
 
-Measure the pressure, the temperature and the volume of a gas in units of its own critical point. The new quantities have no units, and they are called **reduced**:
+Measure the pressure, the temperature and the volume of a gas in units of its own critical point. The new quantities have no units, and they are called *reduced*:
 $$ p_\mathrm{r} = \frac{p}{p_\mathrm{c}} , \qquad T_\mathrm{r} = \frac{T}{T_\mathrm{c}} , \qquad V_\mathrm{r} = \frac{V_\mathrm{m}}{V_\mathrm{c}} . $$
 Put $p = p_\mathrm{r}\,a/(27b^2)$ and the other two into @eq:rgs-vdw. The constants cancel, and what stays is
 $$ p_\mathrm{r} = \frac{8T_\mathrm{r}}{3V_\mathrm{r} - 1} - \frac{3}{V_\mathrm{r}^2} . $$ {#eq:rgs-reduced}
@@ -79,9 +79,9 @@ You can watch the end of the line in a thick glass tube. The tube is filled with
 A sealed tube of carbon dioxide at its critical density. The grey tone stands for the density, and the two numbers for each tube give it in \unit{kg/m^3} [@lemmon2026]. As the tube warms, the liquid and the vapour come closer together. At \qty{31}{°C} there is one fluid.
 :::
 
-Close to that moment the tube turns milky. The isotherm is almost level there, so a tiny change of the pressure makes a large change of the density. Heat motion by itself makes patches that are thinner and denser. They grow to the size of a wave of light and scatter it. This glow is called **critical opalescence**, and the statistical physics volume returns to it.
+Close to that moment the tube turns milky. The isotherm is almost level there, so a tiny change of the pressure makes a large change of the density. Heat motion by itself makes patches that are thinner and denser. They grow to the size of a wave of light and scatter it. This glow is called *critical opalescence*, and the statistical physics volume returns to it.
 
-Above the critical point the fluid is dense as a liquid and fills its vessel as a gas. Such a **supercritical** fluid is useful. Carbon dioxide at \qty{45}{°C} and \qty{200}{bar} has a density of about \qty{810}{kg/m^3} and dissolves caffeine out of coffee beans. Let the pressure go, and it leaves as a gas, with nothing left in the coffee.
+Above the critical point the fluid is dense as a liquid and fills its vessel as a gas. Such a *supercritical* fluid is useful. Carbon dioxide at \qty{45}{°C} and \qty{200}{bar} has a density of about \qty{810}{kg/m^3} and dissolves caffeine out of coffee beans. Let the pressure go, and it leaves as a gas, with nothing left in the coffee.
 
 ::: check chk:rgs-critical
 1. Gas A has twice the $a$ and twice the $b$ of gas B. Compare their critical temperatures and critical pressures.

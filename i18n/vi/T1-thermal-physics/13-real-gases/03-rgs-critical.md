@@ -1,7 +1,7 @@
 ---
 title: Điểm tới hạn
 source: content/T1-thermal-physics/13-real-gases/03-rgs-critical.md
-source_hash: "8c7e756e"
+source_hash: "a6c70ec4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Một con tàu chở metan lỏng ở \qty{-162}{°C}, còn một chiếc xe t�
 
 ## Nơi chỗ uốn chấm dứt
 
-Hãy nâng nhiệt độ của một đường đẳng nhiệt có chỗ uốn. Cực đại và cực tiểu lại gần nhau, đoạn nằm ngang giữa chúng ngắn dần, và chất lỏng với chất khí ngày càng giống nhau. Ở một nhiệt độ nào đó, cực đại và cực tiểu gặp nhau. Tại đây đường đẳng nhiệt nằm ngang ở đúng một điểm, và nó thôi không cong về phía nào nữa. Đó là **điểm tới hạn** của khí van der Waals. Các giá trị ở đó là $T_\mathrm{c}$, $p_\mathrm{c}$ và $V_\mathrm{c}$.
+Hãy nâng nhiệt độ của một đường đẳng nhiệt có chỗ uốn. Cực đại và cực tiểu lại gần nhau, đoạn nằm ngang giữa chúng ngắn dần, và chất lỏng với chất khí ngày càng giống nhau. Ở một nhiệt độ nào đó, cực đại và cực tiểu gặp nhau. Tại đây đường đẳng nhiệt nằm ngang ở đúng một điểm, và nó thôi không cong về phía nào nữa. Đó là *điểm tới hạn* của khí van der Waals. Các giá trị ở đó là $T_\mathrm{c}$, $p_\mathrm{c}$ và $V_\mathrm{c}$.
 
 ::: derivation der:rgs-critical (Điểm tới hạn từ hai hằng số)
 Tại điểm tới hạn, cả độ dốc lẫn độ cong của đường đẳng nhiệt đều bằng không:
@@ -41,7 +41,7 @@ Các hằng số đã triệt tiêu, nên giá trị này phải đúng cho mọ
 
 ## Một định luật cho mọi chất khí
 
-Hãy đo áp suất, nhiệt độ và thể tích của một chất khí bằng đơn vị là điểm tới hạn của chính nó. Các đại lượng mới không có đơn vị, và được gọi là các đại lượng **rút gọn**:
+Hãy đo áp suất, nhiệt độ và thể tích của một chất khí bằng đơn vị là điểm tới hạn của chính nó. Các đại lượng mới không có đơn vị, và được gọi là các đại lượng *rút gọn*:
 $$ p_\mathrm{r} = \frac{p}{p_\mathrm{c}} , \qquad T_\mathrm{r} = \frac{T}{T_\mathrm{c}} , \qquad V_\mathrm{r} = \frac{V_\mathrm{m}}{V_\mathrm{c}} . $$
 Đặt $p = p_\mathrm{r}\,a/(27b^2)$ và hai đại lượng kia vào @eq:rgs-vdw. Các hằng số triệt tiêu, và phần còn lại là
 $$ p_\mathrm{r} = \frac{8T_\mathrm{r}}{3V_\mathrm{r} - 1} - \frac{3}{V_\mathrm{r}^2} . $$ {#eq:rgs-reduced}
@@ -83,9 +83,9 @@ Bạn có thể xem đầu mút của đường ranh giới trong một ống th
 Một ống hàn kín chứa cacbon điôxit ở khối lượng riêng tới hạn. Độ xám biểu thị khối lượng riêng, và hai con số ở mỗi ống cho giá trị của nó theo \unit{kg/m^3} [@lemmon2026]. Khi ống ấm lên, chất lỏng và hơi tiến lại gần nhau. Ở \qty{31}{°C} chỉ còn một chất lưu.
 :::
 
-Gần thời điểm ấy, ống trở nên đục như sữa. Ở đó đường đẳng nhiệt gần như nằm ngang, nên một thay đổi rất nhỏ của áp suất gây ra một thay đổi lớn của khối lượng riêng. Chỉ riêng chuyển động nhiệt đã tạo ra những mảng loãng hơn và đặc hơn. Chúng lớn dần tới cỡ bước sóng ánh sáng và làm ánh sáng tán xạ. Hiện tượng này gọi là **sự trắng đục tới hạn**, và tập về vật lí thống kê sẽ trở lại với nó.
+Gần thời điểm ấy, ống trở nên đục như sữa. Ở đó đường đẳng nhiệt gần như nằm ngang, nên một thay đổi rất nhỏ của áp suất gây ra một thay đổi lớn của khối lượng riêng. Chỉ riêng chuyển động nhiệt đã tạo ra những mảng loãng hơn và đặc hơn. Chúng lớn dần tới cỡ bước sóng ánh sáng và làm ánh sáng tán xạ. Hiện tượng này gọi là *sự trắng đục tới hạn*, và tập về vật lí thống kê sẽ trở lại với nó.
 
-Trên điểm tới hạn, chất lưu đặc như chất lỏng mà vẫn choán đầy bình như chất khí. Một chất lưu **siêu tới hạn** như thế rất hữu ích. Cacbon điôxit ở \qty{45}{°C} và \qty{200}{bar} có khối lượng riêng khoảng \qty{810}{kg/m^3} và hoà tan được caffein trong hạt cà phê. Xả áp suất đi, nó bay ra thành khí, không để lại gì trong cà phê.
+Trên điểm tới hạn, chất lưu đặc như chất lỏng mà vẫn choán đầy bình như chất khí. Một chất lưu *siêu tới hạn* như thế rất hữu ích. Cacbon điôxit ở \qty{45}{°C} và \qty{200}{bar} có khối lượng riêng khoảng \qty{810}{kg/m^3} và hoà tan được caffein trong hạt cà phê. Xả áp suất đi, nó bay ra thành khí, không để lại gì trong cà phê.
 
 ::: check chk:rgs-critical
 1. Khí A có $a$ gấp đôi và $b$ gấp đôi khí B. So sánh nhiệt độ tới hạn và áp suất tới hạn của chúng.

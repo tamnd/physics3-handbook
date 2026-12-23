@@ -104,7 +104,7 @@ so 0.706 of the moles are liquid. The liquid of one mole takes $0.706 \times 60.
 
 ## On the loop for a while
 
-The parts of the loop between the level line and the maximum, or the minimum, are not nonsense. There the pressure falls when the volume grows, so small disturbances die away. Only the split into two phases would lower $F$ further, and it needs a start: a first droplet, or a first bubble. If the substance is clean and quiet, it can wait there for a long time. Such a state is called **metastable**.
+The parts of the loop between the level line and the maximum, or the minimum, are not nonsense. There the pressure falls when the volume grows, so small disturbances die away. Only the split into two phases would lower $F$ further, and it needs a start: a first droplet, or a first bubble. If the substance is clean and quiet, it can wait there for a long time. Such a state is called *metastable*.
 
 You have seen both kinds. Clean water in a smooth cup in a microwave oven can pass \qty{100}{°C} without boiling, and then boil over when a spoon touches it. Damp air without dust can be cooled far below the point where dew should form. The path of a fast particle shows up in it as a line of droplets. The minimum of the loop can even lie below zero. A liquid can be stretched, like a rope, and trees do it with the water in their trunks every sunny day.
 
