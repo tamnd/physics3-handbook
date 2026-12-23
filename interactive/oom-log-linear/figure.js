@@ -31,7 +31,7 @@ phbFigure("oom-log-linear", (function () {
     return '<text class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" text-anchor="' + (anchor || "middle") + '">' +
       s + "</text>";
   }
-  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4"></tspan>'; }
+  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">\u200b</tspan>'; }
   function lg(x) { return Math.log(x) / Math.LN10; }
   function mass(rho, r) { return 4 / 3 * Math.PI * rho * r * r * r; }
   // the position of a value along an axis, from 0 to 1

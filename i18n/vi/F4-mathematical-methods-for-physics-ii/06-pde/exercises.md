@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Hình mở đầu
 
 ::: exercise exr:pde-predict-check {level=1 kind=computation}
-Hãy quay lại @fig:pde-predict và dự đoán của bạn. (a) Một điểm nóng trên thanh đồng, với $D = \qty{1.16e-4}{m^2/s}$, ban đầu là một hàm Gauss có độ rộng $\sigma_0 = \qty{1.0}{cm}$. Dùng @eq:pde-width để tìm độ rộng sau \qty{1.0}{s}, và tỉ số giữa đỉnh mới và đỉnh cũ. (b) Một chỗ nhô hình Gauss trên sợi dây dài với $c = \qty{100}{m/s}$ được giữ yên rồi thả ra. Sau \qty{1.0}{ms}, hai nửa ở đâu và cao bao nhiêu? (c) Hình dạng nào về sau trong @fig:pde-predict thuộc về thanh, hình nào thuộc về sợi dây? Cả hai trường hợp có giữ nguyên diện tích dưới chỗ nhô không? Dự đoán của bạn có đúng không? (d) Cần điều gì để có hình 1, và vì sao hình 4 không bao giờ có thể đến từ thanh?
+Hãy quay lại @fig:pde-predict và dự đoán của bạn. (a) Một điểm nóng trên thanh đồng, với $D = \qty{1.16e-4}{m^2/s}$, ban đầu là một hàm Gauss có độ rộng $\sigma_0 = \qty{1.0}{cm}$. Dùng @eq:pde-width để tìm độ rộng sau \qty{1.0}{s}, và tỉ số giữa đỉnh mới và đỉnh cũ. (b) Một chỗ lồi hình Gauss trên sợi dây dài với $c = \qty{100}{m/s}$ được giữ yên rồi thả ra. Sau \qty{1.0}{ms}, hai nửa ở đâu và cao bao nhiêu? (c) Hình dạng nào về sau trong @fig:pde-predict thuộc về thanh, hình nào thuộc về sợi dây? Cả hai trường hợp có giữ nguyên diện tích dưới chỗ lồi không? Dự đoán của bạn có đúng không? (d) Cần điều gì để có hình 1, và vì sao hình 4 không bao giờ có thể đến từ thanh?
 :::
 
 ## Khuếch tán
@@ -31,7 +31,7 @@ Cho $u(x, t) = \dfrac{N}{\sqrt{4\pi Dt}}\,\exp\!\left(-\dfrac{x^2}{4Dt}\right)$ 
 :::
 
 ::: exercise exr:pde-travelling-diffusion {level=2 kind=derivation}
-Dưới tác dụng của khuếch tán, một hình dạng có thể đi tới như trên sợi dây không? (a) Thay $u = f(x - vt)$ vào @eq:pde-diffusion, với $v > 0$, và chứng tỏ rằng $Df'' + vf' = 0$. (b) Giải phương trình đó: $f(s) = A + B\,e^{-vs/D}$. (c) Chứng tỏ rằng không chỗ nhô nào, tức hình dạng bằng không ở xa về cả hai phía, có dạng này. (d) Độ dài $D/v$ có ý nghĩa gì? Tính nó cho nhiệt trong đồng với $v = \qty{1}{cm/s}$.
+Dưới tác dụng của khuếch tán, một hình dạng có thể đi tới như trên sợi dây không? (a) Thay $u = f(x - vt)$ vào @eq:pde-diffusion, với $v > 0$, và chứng tỏ rằng $Df'' + vf' = 0$. (b) Giải phương trình đó: $f(s) = A + B\,e^{-vs/D}$. (c) Chứng tỏ rằng không chỗ lồi nào, tức hình dạng bằng không ở xa về cả hai phía, có dạng này. (d) Độ dài $D/v$ có ý nghĩa gì? Tính nó cho nhiệt trong đồng với $v = \qty{1}{cm/s}$.
 :::
 
 ## Sóng
@@ -75,7 +75,7 @@ Lấy đường tròn bán kính $r$ quanh điểm $(1, 2)$. (a) Với $u = x^2 
 :::
 
 ::: exercise exr:pde-hot-spot {level=3 kind=derivation}
-(a) Cho $\nabla^2 u = -f$ với $f$ không đổi trên đĩa bán kính $R$ quanh $(x_0, y_0)$. Chứng tỏ rằng trung bình của $u$ trên đường tròn bán kính $r \le R$ là $M(r) = u(x_0, y_0) - fr^2/4$. (b) Tấm mỏng với $k = \qty{50}{W/(m.K)}$ có một vùng được nung, tỏa ra $p$ trên mỗi mét khối với tốc độ đều. Tâm vùng nung cao hơn \qty{3}{K} so với trung bình trên đường tròn bán kính \qty{2}{cm} quanh nó. Đường tròn đó nằm trong vùng nung. Tìm $p$.
+(a) Cho $\nabla^2 u = -f$ với $f$ không đổi trên đĩa bán kính $R$ quanh $(x_0, y_0)$. Chứng tỏ rằng trung bình của $u$ trên đường tròn bán kính $r \le R$ là $M(r) = u(x_0, y_0) - fr^2/4$. (b) Tấm mỏng với $k = \qty{50}{W/(m.K)}$ có một vùng được đốt nóng, tỏa ra $p$ trên mỗi mét khối với tốc độ đều. Tâm vùng đốt nóng cao hơn \qty{3}{K} so với trung bình trên đường tròn bán kính \qty{2}{cm} quanh nó. Đường tròn đó nằm trong vùng đốt nóng. Tìm $p$.
 :::
 
 ## Điều kiện
@@ -93,9 +93,9 @@ Bức tường của @ex:pde-wall giữa không khí trong phòng ở \qty{20}{�
 :::
 
 ::: exercise exr:pde-neumann {level=2 kind=computation}
-Tấm nhôm \qty{10}{cm} nhân \qty{10}{cm}, dày \qty{2}{mm}, có hai mặt cách nhiệt. Một bộ nung đưa \qty{3}{W} vào một cạnh, và \qty{2}{W} thoát ra ở cạnh đối diện. Nhôm có $\rho = \qty{2700}{kg/m^3}$ và $c_p = \qty{900}{J/(kg.K)}$. (a) Chứng tỏ rằng tấm không có trạng thái dừng. (b) Nhiệt độ trung bình của tấm tăng với tốc độ bao nhiêu, theo \unit{K/min}? (c) Bây giờ cho \qty{3}{W} thoát ra ở cạnh đối diện. Trạng thái dừng tồn tại, nhưng các thông lượng không xác định được nó. Cần thêm dữ kiện nào?
+Tấm nhôm \qty{10}{cm} nhân \qty{10}{cm}, dày \qty{2}{mm}, có hai mặt cách nhiệt. Một bộ đốt nóng đưa \qty{3}{W} vào một cạnh, và \qty{2}{W} thoát ra ở cạnh đối diện. Nhôm có $\rho = \qty{2700}{kg/m^3}$ và $c_p = \qty{900}{J/(kg.K)}$. (a) Chứng tỏ rằng tấm không có trạng thái dừng. (b) Nhiệt độ trung bình của tấm tăng với tốc độ bao nhiêu, theo \unit{K/min}? (c) Bây giờ cho \qty{3}{W} thoát ra ở cạnh đối diện. Trạng thái dừng tồn tại, nhưng các thông lượng không xác định được nó. Cần thêm dữ kiện nào?
 :::
 
 ::: exercise exr:pde-backward-ripple {level=3 kind=computation}
-Phân bố chất màu trong gel, trên $0 \le x \le L$ với hai đầu giữ ở không, đo được là $\sin(\pi x/L) + 0{,}001\sin(10\pi x/L)$. Đó là một chỗ nhô trơn với gợn sóng \qty{0.1}{\%}. (a) Cho phương trình khuếch tán chạy ngược thời gian. Tại $s = Dt/L^2$ nào thì gợn sóng lớn bằng mode chính? (b) Với $L = \qty{2}{cm}$ và $D = \qty{5e-10}{m^2/s}$, thời điểm đó cách đây bao nhiêu giờ? (c) Điều này nói gì về việc tìm phân bố của một giờ trước từ phép đo phân bố hiện nay?
+Phân bố chất màu trong gel, trên $0 \le x \le L$ với hai đầu giữ ở không, đo được là $\sin(\pi x/L) + 0{,}001\sin(10\pi x/L)$. Đó là một chỗ lồi trơn với gợn sóng \qty{0.1}{\%}. (a) Cho phương trình khuếch tán chạy ngược thời gian. Tại $s = Dt/L^2$ nào thì gợn sóng lớn bằng mode chính? (b) Với $L = \qty{2}{cm}$ và $D = \qty{5e-10}{m^2/s}$, thời điểm đó cách đây bao nhiêu giờ? (c) Điều này nói gì về việc tìm phân bố của một giờ trước từ phép đo phân bố hiện nay?
 :::

@@ -1,7 +1,7 @@
 ---
 title: Sóng
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/02-pde-wave.md
-source_hash: "2201575d"
+source_hash: "92caacc8"
 translator: agent
 reviewed_by: ""
 ---
@@ -61,7 +61,7 @@ Không khí trong ống có tuân theo cùng phương trình với sợi dây kh
 $$ \frac{\partial^2 p}{\partial t^2} = c^2\,\frac{\partial^2 p}{\partial x^2} , \qquad c = \sqrt{\frac{\gamma p_0}{\rho_0}} . $$ {#eq:pde-sound}
 Không khí khô ở \qty{20}{°C} có $\gamma = 1{,}400$, $p_0 = \qty{101325}{Pa}$ và $\rho_0 = \qty{1.204}{kg/m^3}$, nên $c = \qty{343.25}{m/s}$.
 
-Gửi một xung âm ngắn dọc ống dài \qty{0.50}{m}, hở cả hai đầu. Xung áp suất chạy dọc ống theo @eq:pde-dalembert-general, và ở đầu hở phía xa nó gặp không khí đứng yên của căn phòng. Tại đó xung bị gửi trở lại với dấu đảo ngược, thành xung áp suất thấp (@fig:pde-pipe). Sau hai lượt đi, xung trở lại dấu ban đầu. Vậy ống lặp lại sau mỗi $2L/c = \qty{2.9134}{ms}$, và phát ra nốt $c/2L = \qty{343.25}{Hz}$, gần nốt Fa (F) phía trên nốt Đô giữa.
+Gửi một xung âm ngắn dọc ống dài \qty{0.50}{m}, hở cả hai đầu. Xung áp suất chạy dọc ống theo @eq:pde-dalembert-general, và ở đầu hở phía xa nó gặp không khí đứng yên của căn phòng. Tại đó xung bị gửi trở lại với dấu đảo ngược, thành xung áp suất thấp (@fig:pde-pipe). Sau hai lượt đi, xung trở lại dấu ban đầu. Vậy ống lặp lại sau mỗi $2L/c = \qty{2.9133}{ms}$, và phát ra nốt $c/2L = \qty{343.25}{Hz}$, gần nốt Fa (F) phía trên nốt Đô giữa.
 
 ::: figure fig:pde-pipe {fig=f4-06-pipe width=1}
 Xung âm trong ống dài \qty{0.50}{m}, hở cả hai đầu. (a) Ống với xung áp suất cao (màu nhấn) chạy sang phải. (b) Đường đi của xung trong mặt phẳng $x$, $t$. Xung quay lại ở mỗi đầu, và đổi dấu tại đó (nét liền cho áp suất cao, nét đứt cho áp suất thấp). Xung trở lại dấu ban đầu sau $2L/c = \qty{2.91}{ms}$.

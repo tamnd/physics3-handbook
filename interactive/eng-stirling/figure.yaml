@@ -1,0 +1,78 @@
+# T1, chapter 6, fig:eng-stirling (b). The ideal Stirling cycle of the toy engine of ex:eng-toy: air between 80 and
+# 82 cm^3, 3.13e-3 mol, the hot plate at th and the cold plate at tc. The work of a turn is n R (T_h - T_c) ln(82/80)
+# (eq:eng-stirling-work). The heat in is n R T_h ln(82/80) on the hot isotherm, plus the share 1 - e of the heat
+# C_V (T_h - T_c) of the step at a fixed volume that the regenerator does not give back. At the start values (70 °C,
+# 20 °C, a perfect regenerator) the work is 32.2 mJ and the efficiency 0.146 = 1 - 293/343, as in ex:eng-toy; with
+# no regenerator it is 0.0093. With the bottom plate colder the loop runs the other way, as on ice in lab:eng-stirling.
+inputs:
+  - key: th
+    label:
+      en: "Temperature of the bottom plate (°C)"
+      vi: "Nhiệt độ của tấm dưới (°C)"
+    min: 0
+    max: 95
+    step: 1
+    start: 70
+  - key: tc
+    label:
+      en: "Temperature of the top plate (°C)"
+      vi: "Nhiệt độ của tấm trên (°C)"
+    min: 0
+    max: 40
+    step: 1
+    start: 20
+  - key: e
+    label:
+      en: "Share of the heat that the regenerator gives back"
+      vi: "Phần nhiệt mà bộ hồi nhiệt trả lại"
+    min: 0
+    max: 1
+    step: 0.05
+    start: 1
+readout:
+  - key: w
+    label:
+      en: "Work in one turn, <var>W</var><sub>out</sub>"
+      vi: "Công trong một vòng, <var>W</var><sub>out</sub>"
+    unit: "mJ"
+    digits: 1
+  - key: eta
+    label:
+      en: "Efficiency, <var>η</var>"
+      vi: "Hiệu suất, <var>η</var>"
+    digits: 4
+  - key: etac
+    label:
+      en: "Carnot efficiency, <var>η</var><sub>C</sub>"
+      vi: "Hiệu suất Carnot, <var>η</var><sub>C</sub>"
+    digits: 3
+say:
+  perfect:
+    en: "With a perfect regenerator the heat of the two steps at a fixed volume goes round inside the engine, and the efficiency is the Carnot value {etac}."
+    vi: "Với bộ hồi nhiệt hoàn hảo, nhiệt của hai bước ở thể tích không đổi chỉ luân chuyển bên trong động cơ, và hiệu suất bằng giá trị Carnot {etac}."
+  part:
+    en: "The regenerator gives back only part of the heat of the step at a fixed volume, so the hot plate must supply the rest, and the efficiency falls to {eta}."
+    vi: "Bộ hồi nhiệt chỉ trả lại một phần nhiệt của bước ở thể tích không đổi, nên tấm nóng phải cấp phần còn lại, và hiệu suất tụt xuống {eta}."
+  none:
+    en: "With no regenerator the hot plate must warm the air at a fixed volume in every turn. That heat is many times the heat of the isotherm, and the efficiency is only {eta}."
+    vi: "Không có bộ hồi nhiệt, tấm nóng phải làm nóng không khí ở thể tích không đổi trong mỗi vòng. Nhiệt lượng ấy lớn gấp nhiều lần nhiệt lượng trên đường đẳng nhiệt, và hiệu suất chỉ còn {eta}."
+  same:
+    en: "With the two plates at one temperature the two isotherms meet, the loop closes to a line and the engine does no work."
+    vi: "Khi hai tấm cùng nhiệt độ, hai đường đẳng nhiệt trùng nhau, vòng khép lại thành một đoạn thẳng và động cơ không sinh công."
+  backward:
+    en: "Now the bottom plate is the colder one. The loop runs the other way round, and the engine turns backward, as it does on ice."
+    vi: "Giờ tấm dưới là tấm lạnh hơn. Vòng đi theo chiều ngược lại, và động cơ quay ngược, như khi đặt trên nước đá."
+checks:
+  # ex:eng-toy with a perfect regenerator: 32.2 mJ and 0.146
+  - in: {}
+    out: {w: 32.15475117507171, eta: 0.14570887367040655, etac: 0.14570887367040652, say: perfect}
+  # ex:eng-toy with no regenerator: 0.0093
+  - in: {e: 0}
+    out: {w: 32.15475117507171, eta: 0.009250021591757666, say: none}
+  - in: {e: 0.5}
+    out: {eta: 0.017395712911887812, say: part}
+  - in: {th: 20}
+    out: {w: 0, say: same}
+  # on ice: the bottom plate at 0 °C, the top plate in the room at 21 °C
+  - in: {th: 0, tc: 21}
+    out: {w: 13.504995493530117, say: backward}

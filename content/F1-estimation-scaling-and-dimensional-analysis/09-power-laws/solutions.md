@@ -28,6 +28,24 @@ title: Solutions
 3. Below some magnitude the catalogue misses earthquakes, so the counts there are too small and they would bend the line. Near the smallest magnitudes the catalogue also mixes types of magnitude.
 :::
 
+::: answer chk:pwl-likelihood
+1. $\hat{\alpha} = 1 + 5/3.0 = 2.67$ and $u(\hat{\alpha}) = 1.67/\sqrt{5} = 0.75$. Five values are far fewer than about 50, so the exponent is poorly known, and even its uncertainty is only a rough guide.
+2. In the tail most bins hold no value or one value. The empty bins are left out, and a bin with one value gives a density far above the true one. So the right end of the line is lifted, and its slope is too flat.
+3. $M_\text{c} = 3.95$, so $b = 0.4343/(4.40 - 3.95) = 0.97$ and $u(b) = 0.97/\sqrt{400} = 0.05$.
+:::
+
+::: answer chk:pwl-fractals
+1. $L = 4608 \times (5/20)^{1 - 1.27} = 4608 \times 4^{0.27} = 6700$ km.
+2. A circle is smooth: a short arc of it is nearly straight, so the steps follow it more and more closely. A coast has smaller bays inside its bays, so a shorter opening always finds more length.
+3. $d = 60 \times (1/4)^{1/2.5} = 60 \times 0.574 = 34$ mm.
+:::
+
+::: answer chk:pwl-crumpled-lab
+1. $D_\text{f} = 1/0.38 = 2.63$ and $u(D_\text{f}) = 0.02/0.38^{2} = 0.14$.
+2. The masses come from the fractions of a sheet and are known to about 1 %. The diameters scatter by several percent. Least squares asks for the scatter in the quantity on the vertical axis.
+3. $D_\text{f} = \ln 16/\ln(70/22) = 2.773/1.157 = 2.40$.
+:::
+
 ## Exercises
 
 ::: answer exr:pwl-exponents
@@ -140,4 +158,112 @@ title: Solutions
 (b) $120 \times 0.113 = 14$.
 
 (c) The law is fitted from 5.5 to 7.5. Above 8.5 the counts fall faster than the law, so the law predicts too many of the largest earthquakes, and 14 is too large.
+:::
+
+::: answer exr:pwl-mle-ten
+(a) $2.51 \pm 0.48$. (b) $2.67 \pm 0.68$. (c) They agree, but both rest on fewer than 50 values.
+:::
+
+::: solution exr:pwl-mle-ten
+(a) The logarithms of the ten values add up to 6.617. So $\hat{\alpha} = 1 + 10/6.617 = 2.51$, and $u(\hat{\alpha}) = 1.51/\sqrt{10} = 0.48$.
+
+(b) Six values are 1.5 or more: 1.5, 3.4, 1.8, 2.6, 7.9 and 2.2. The sum of $\ln(x_i/1.5)$ is 3.595. So $\hat{\alpha} = 1 + 6/3.595 = 2.67$, and $u(\hat{\alpha}) = 1.67/\sqrt{6} = 0.68$.
+
+(c) The difference, 0.16, is much smaller than either uncertainty. But ten values, or six, are far fewer than about 50. The exponent is poorly known, and the formula of $u(\hat{\alpha})$ holds only for large $n$. A larger $x_\text{min}$ leaves fewer values, so its result is less certain.
+:::
+
+::: answer exr:pwl-tail-moments
+(c) The mean is 3 and the median 1.59.
+:::
+
+::: solution exr:pwl-tail-moments
+(a) $\int_x^\infty \frac{\alpha - 1}{x_\text{min}} (x'/x_\text{min})^{-\alpha} \, \mathrm{d}x' = \left[ -(x'/x_\text{min})^{-(\alpha - 1)} \right]_x^\infty = (x/x_\text{min})^{-(\alpha - 1)}$, because the power goes to 0 at infinity for $\alpha > 1$.
+
+(b) The mean is $\int_{x_\text{min}}^\infty x \, p(x) \, \mathrm{d}x = (\alpha - 1) x_\text{min}^{\alpha - 1} \int_{x_\text{min}}^\infty x^{1 - \alpha} \, \mathrm{d}x$. For $\alpha > 2$ the integral is $x_\text{min}^{2 - \alpha}/(\alpha - 2)$, so the mean is $x_\text{min} (\alpha - 1)/(\alpha - 2)$. For $\alpha \leq 2$ the integral does not converge.
+
+(c) The mean is $1.5/0.5 = 3$. The median has $P(X \geq x) = 1/2$, so $x^{-1.5} = 1/2$ and $x = 2^{2/3} = 1.59$. The rare large values pull the mean up, but they do not move the median.
+:::
+
+::: answer exr:pwl-b-six
+(a) $1.054 \pm 0.040$. (b) They agree. (c) 1.20, too large by about 0.15.
+:::
+
+::: solution exr:pwl-b-six
+(a) $M_\text{c} = 5.95$, so $b = 0.4343/(6.362 - 5.95) = 0.4343/0.412 = 1.054$ and $u(b) = 1.054/\sqrt{697} = 0.040$.
+
+(b) @ex:pwl-b-mle gave $1.06 \pm 0.02$ from magnitude 5.5. The difference is less than 0.01, far inside the uncertainties.
+
+(c) $b = 0.4343/(6.362 - 6.0) = 1.20$. That is too large by 0.15, nearly four uncertainties. For magnitudes in tenths, the lower edge of the lowest tenth matters.
+:::
+
+::: answer exr:pwl-ruler
+(a) 1.27. (b) About 10 000 km. (c) The map has no detail below about 1 km.
+:::
+
+::: solution exr:pwl-ruler
+(a) The slope is $\log_{10}(2564/5410)/\log_{10}(160/10) = -0.324/1.204 = -0.269$, so $D_\text{f} = 1.27$.
+
+(b) $L(1) = 5410 \times (1/10)^{-0.269} = 5410 \times 1.86 = 10\,000$ km.
+
+(c) The line of `coastline-gb` has no detail smaller than about 1 km, and its whole length is only 7320 km. A walk along it with $G = 1$ km cannot give more than that. On a real coast a shorter opening finds more bays and rocks. So the length of a coast has a meaning only with the opening that measured it.
+:::
+
+::: answer exr:pwl-cantor
+(a) $2^{k}$ pieces of length $3^{-k}$. (b) $\ln 2/\ln 3 = 0.63$. (c) $(2/3)^{k}$, which goes to 0.
+:::
+
+::: solution exr:pwl-cantor
+(a) Each step doubles the number of pieces and divides their length by 3.
+
+(b) Boxes of side $\varepsilon = 3^{-k}$ cover the $2^{k}$ pieces, so $N = 2^{k} = \varepsilon^{-\ln 2/\ln 3}$. So $D_\text{f} = \ln 2/\ln 3 = 0.63$, between a set of points and a line.
+
+(c) The total length is $2^{k} \times 3^{-k} = (2/3)^{k}$, and it goes to 0. The set has no length, but it has infinitely many points.
+:::
+
+::: answer exr:pwl-sierpinski
+(a) $3^{k}$ triangles of side $2^{-k}$. (b) $\ln 3/\ln 2 = 1.58$. (c) It goes to 0 as $(3/4)^{k}$.
+:::
+
+::: solution exr:pwl-sierpinski
+(a) Each step makes three triangles of each one, with half the side.
+
+(b) $N = 3^{k}$ at the size $\varepsilon = 2^{-k}$, so $N = \varepsilon^{-\ln 3/\ln 2}$ and $D_\text{f} = 1.58$, between a line and an area.
+
+(c) Each step keeps 3 of 4 equal triangles, so the area falls by the factor 3/4. After $k$ steps it is $(3/4)^{k}$ of the first, and it goes to 0.
+:::
+
+::: answer exr:pwl-boxes
+(a) 23 and 46. (b) 1.00. (c) Yes: the line is smooth.
+:::
+
+::: solution exr:pwl-boxes
+(a) The line touches 23 boxes of the grid of 8 by 8 and 46 boxes of the grid of 16 by 16.
+
+(b) Halving $\varepsilon$ doubles $N$, so $D = \log_{10}(46/23)/\log_{10} 2 = 1.00$.
+
+(c) A smooth line has the dimension 1. With large boxes, for example 2 by 2, the line touches nearly every box. The count then shows the size of the square, not the shape of the line. Box counting needs boxes much smaller than the set.
+:::
+
+::: answer exr:pwl-big-ball
+(a) 104 mm. (b) $\qty{0.044}{g/cm^3}$, about 5.5 % paper. (c) It falls by the factor 0.76.
+:::
+
+::: solution exr:pwl-big-ball
+(a) $d = 60 \times 4^{1/2.5} = 60 \times 1.74 = 104$ mm.
+
+(b) The volume is $\pi \times (\qty{6.0}{cm})^{3}/6 = \qty{113}{cm^3}$, so the mean density is $4.99/113 = \qty{0.044}{g/cm^3}$. That is $0.044/0.8 = 0.055$ of the density of paper.
+
+(c) The density is $m/d^{3}$, and $d \propto m^{1/2.5}$. So it grows as $m^{1 - 3/2.5} = m^{-0.2}$. Four sheets give $4^{-0.2} = 0.76$ of the density of one.
+:::
+
+::: answer exr:pwl-outlier
+(a) The lowest ball of half a sheet. (b) $2.43 \pm 0.09$. (c) About 10 mm.
+:::
+
+::: solution exr:pwl-outlier
+(a) One ball of half a sheet lies at about 35 mm, near the balls of a quarter sheet. The other two lie near 45 mm. A slip of 1 cm on the scale of the caliper gives such a point.
+
+(b) Report $2.43 \pm 0.09$, from the ball measured again. The first fit is nearer to 2.5 only by chance. Its larger uncertainty comes from the wrong point. In a real lab you do not know the true value, so you cannot pick the result that agrees with it.
+
+(c) A residual of $-0.10$ in $\log_{10} d$ is a factor of $10^{-0.10} = 0.79$. The line gives about 45 mm at that mass, so the ball is off by about $0.21 \times 45 = 9$ mm, about 1 cm.
 :::

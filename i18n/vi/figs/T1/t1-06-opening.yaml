@@ -1,0 +1,9 @@
+# The labels of figs/T1/t1-06-opening.py in Vietnamese.
+'Newcomen engine, 1767': 'máy Newcomen, 1767'
+'Watt engine': 'máy Watt'
+'coal station, 2025': 'nhà máy điện than, 2025'
+'gas station, 2025': 'nhà máy điện khí, 2025'
+'share of the energy of the fuel': 'phần năng lượng của nhiên liệu'
+'work': 'công'
+'heat': 'nhiệt'
+'Four horizontal bars, each the whole energy of the fuel of an engine. A coloured part at the left of each bar is the work, and the grey rest is the heat given to the surroundings. The Newcomen engine of 1767 turns 0.0066 of the energy into work, a sliver too thin to see. The Watt engine turns 0.036. A coal power station of 2025 turns 0.340, and a gas station of the combined cycle 0.453, nearly half.': 'Bốn thanh nằm ngang, mỗi thanh là toàn bộ năng lượng nhiên liệu của một động cơ. Phần tô màu ở bên trái mỗi thanh là công, phần xám còn lại là nhiệt toả ra môi trường xung quanh. Máy Newcomen năm 1767 biến 0,0066 năng lượng thành công, một vệt mảnh đến mức khó thấy. Máy Watt biến được 0,036. Một nhà máy điện than năm 2025 biến được 0,340, và một nhà máy điện khí chu trình hỗn hợp được 0,453, gần một nửa.'

@@ -1,0 +1,10 @@
+# The labels of figs/T1/t1-05-ground.py in Vietnamese.
+'(a)~against the depth': '(a)~theo độ sâu'
+'(b)~over the year': '(b)~trong năm'
+'April': 'tháng 4'
+'January': 'tháng 1'
+'July': 'tháng 7'
+'October': 'tháng 10'
+'Two graphs. (a) The depth, from 0 at the top to 8 metres at the bottom, against the temperature from 0 to 20 degrees Celsius. The July curve starts at 20 degrees at the surface and the January curve at 0 degrees, the October and April curves at 10 degrees. All swing within a dashed envelope that closes on 10 degrees, and below 6 metres they are almost one line. (b) The temperature over the year. The surface goes from 0 degrees in January to 20 in July. At 1 metre the swing is smaller and later, and at 3 metres it goes only from 8 degrees in April to 12 in October.': 'Hai đồ thị. (a) Độ sâu, từ 0 ở trên cùng đến 8 mét ở dưới cùng, theo nhiệt độ từ 0 đến 20 độ Celsius. Đường tháng bảy bắt đầu ở 20 độ trên mặt đất, đường tháng một ở 0 độ, còn đường tháng mười và tháng tư ở 10 độ. Tất cả dao động trong một đường bao đứt nét khép lại về 10 độ, và dưới 6 mét chúng gần như là một đường. (b) Nhiệt độ trong năm. Mặt đất đi từ 0 độ vào tháng một đến 20 độ vào tháng bảy. Ở 1 mét, dao động nhỏ hơn và trễ hơn, còn ở 3 mét nó chỉ đi từ 8 độ vào tháng tư đến 12 độ vào tháng mười.'
+'month': 'tháng'
+'surface': 'mặt đất'

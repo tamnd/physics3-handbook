@@ -1,0 +1,79 @@
+# F2, chapter 10, fig:gof-histograms. Simulated line fits (sec:gof-chi-square), not measured ones: n points at
+# x = k/(n - 1) with y = 2 + 3x plus a normal scatter of standard deviation r, each fitted with the stated u = 1, and
+# the chi-square of each fit kept (eq:gof-chi2), 4000 fits for each setting. The generator is that of Python,
+# random.Random(10002), started again for each setting, as _cs_run of figs/F2/_f2_10.py. The start, n = 5 and r = 1,
+# is panel (a) of the still picture figs/F2/f2-10-histograms.py, the values CS_VALS[3]: mean 2.964 and standard
+# deviation 2.384, against nu = 3 and sqrt(2 nu) = 2.45. With r above 1 the values move to about r^2 nu; with r below 1
+# they crowd near 0. The check values come from _cs_run with a fresh random.Random(10002).
+inputs:
+  - key: n
+    label:
+      en: "Number of points, <var>n</var>"
+      vi: "Số điểm, <var>n</var>"
+    min: 3
+    max: 32
+    step: 1
+    start: 5
+  - key: r
+    label:
+      en: "Ratio of the true scatter to the stated <var>u</var>"
+      vi: "Tỉ số của độ tản thật với <var>u</var> đã nêu"
+    min: 0.5
+    max: 2
+    step: 0.1
+    start: 1
+readout:
+  - key: nu
+    label:
+      en: "degrees of freedom, <var>ν</var>"
+      vi: "số bậc tự do, <var>ν</var>"
+    digits: 0
+  - key: mean
+    label:
+      en: "mean of <var>χ</var>²"
+      vi: "trung bình của <var>χ</var>²"
+    digits: 2
+  - key: sd
+    label:
+      en: "standard deviation of <var>χ</var>²"
+      vi: "độ lệch chuẩn của <var>χ</var>²"
+    digits: 2
+  - key: p95
+    label:
+      en: "95th percentile of the chi-square distribution"
+      vi: "phân vị thứ 95 của phân bố khi bình phương"
+    digits: 2
+  - key: above
+    label:
+      en: "fits above it"
+      vi: "số phép khớp vượt trên nó"
+    unit: "%"
+    digits: 1
+say:
+  right:
+    en: "Simulated fits. With the stated u equal to the true scatter, chi-square scatters about nu, with a spread of about the square root of 2 nu."
+    vi: "Các phép khớp mô phỏng. Khi u đã nêu bằng độ tản thật, khi bình phương tản quanh ν, với độ tản khoảng căn bậc hai của 2ν."
+  high:
+    en: "Simulated fits. The true scatter is larger than the stated u, so chi-square runs high, near the square of the ratio times nu."
+    vi: "Các phép khớp mô phỏng. Độ tản thật lớn hơn u đã nêu, nên khi bình phương lớn, gần bình phương của tỉ số nhân với ν."
+  low:
+    en: "Simulated fits. The true scatter is smaller than the stated u, so chi-square runs low and few fits pass the 95th percentile."
+    vi: "Các phép khớp mô phỏng. Độ tản thật nhỏ hơn u đã nêu, nên khi bình phương nhỏ, và rất ít phép khớp vượt phân vị thứ 95."
+checks:
+  # the start, panel (a) of the still picture: CS_VALS[3], CS_MEAN[3] and CS_SD[3] of figs/F2/_f2_10.py
+  - in: {}
+    out: {nu: 3, first: 2.873953307842563, last: 2.0083107322886242, mean: 2.9642907903928117, sd: 2.38445913361267, p95: 7.8147279032511765, above: 4.7, say: right}
+  # twelve and thirty-two points, the stream started again
+  - in: {n: 12}
+    out: {nu: 10, first: 13.645546399524925, last: 7.371320128210286, mean: 9.917551652478789, sd: 4.373503383249702, p95: 18.307038053275143, above: 4.325}
+  - in: {n: 32}
+    out: {nu: 30, first: 32.55407345354841, last: 31.68663618639991, mean: 29.963533388714335, sd: 7.782927140675147, p95: 43.77297182574216, above: 4.95}
+  # the true scatter 1.5 times the stated u, and half of it
+  - in: {n: 32, r: 1.5}
+    out: {nu: 30, first: 73.24666527048393, last: 71.2949314193998, mean: 67.41795012460726, sd: 17.511586066519083, above: 92.575, say: high}
+  - in: {n: 3, r: 0.5}
+    out: {nu: 1, first: 0.066715440985558, last: 0.20932754539987503, mean: 0.24100374729881874, sd: 0.33898262737566953, p95: 3.8414588206941245, above: 0, say: low}
+  - in: {n: 8, r: 2}
+    out: {nu: 6, first: 44.08799462018769, last: 14.781680840143034, mean: 23.918911195059064, sd: 13.57755912862938, p95: 12.591587243743977, above: 79.5, say: high}
+  - in: {n: 4}
+    out: {nu: 2, first: 2.6738398271779023, last: 7.38508749284241, mean: 2.00482661572833, sd: 2.0023802492846388, p95: 5.991464547107977, above: 4.825}

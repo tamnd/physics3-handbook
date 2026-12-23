@@ -30,7 +30,7 @@ phbFigure("hall-effect", (function () {
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
   function bold(s) { return '<tspan class="it" font-weight="700">' + s + "</tspan>"; }
-  function bsub(s, i) { return bold(s) + '<tspan class="sub" dy="3">' + i + '</tspan><tspan dy="-3"></tspan>'; }
+  function bsub(s, i) { return bold(s) + '<tspan class="sub" dy="3">' + i + '</tspan><tspan dy="-3">\u200b</tspan>'; }
 
   function strip(k, sign, v) {
     var out = [], x, y, IB = v.I * v.B, on = Math.abs(IB) > 1e-12, down = v.B > 0, p = [1.5, 0.6];

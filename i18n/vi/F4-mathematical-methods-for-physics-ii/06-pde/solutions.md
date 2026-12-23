@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/solutions.md
-source_hash: "2e6bc003"
+source_hash: "b079e155"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ reviewed_by: ""
 1. Phân bố là đường thẳng từ \qty{30}{°C} tới \qty{70}{°C}, tăng \qty{100}{K/m}. Tại \qty{0.10}{m} nhiệt độ là \qty{40}{°C}.
 2. $x^2 - y^2$ và $xy$. Với $x^2 + y^2$, $\nabla^2 u = 4$.
 3. Không. Theo quy tắc giá trị trung bình, điểm nóng nhất của tấm ở trạng thái dừng nằm trên biên, nên không điểm nào bên trong vượt quá \qty{40}{°C}.
-4. Điểm $(a, a)$ nhìn bộ nung dưới góc $\varphi = \arctan 2 = 1{,}10715$, nên $T = \qty{20}{°C} + \qty{40}{K} \times 1{,}10715/\pi = \qty{34.097}{°C}$.
+4. Điểm $(a, a)$ nhìn dải đốt dưới góc $\varphi = \arctan 2 = 1{,}10715$, nên $T = \qty{20}{°C} + \qty{40}{K} \times 1{,}10715/\pi = \qty{34.097}{°C}$.
 :::
 
 ::: answer chk:pde-conditions
@@ -53,7 +53,7 @@ reviewed_by: ""
 
 (b) Với $u_1 = 0$, @eq:pde-dalembert cho hai bản sao của hình ban đầu, mỗi bản cao bằng nửa, có tâm tại $x = \pm ct = \pm\qty{100}{m/s}\times\qty{1.0e-3}{s} = \pm\qty{10}{cm}$.
 
-(c) Thanh giữ chỗ nhô tại chỗ, rộng hơn và thấp hơn: hình 3. Sợi dây tách nó làm đôi: hình 2. Cả hai giữ nguyên diện tích. Trên thanh, diện tích đếm lượng nhiệt, mà nhiệt được bảo toàn. Trên sợi dây, theo @eq:pde-dalembert, mỗi nửa mang một nửa diện tích.
+(c) Thanh giữ chỗ lồi tại chỗ, rộng hơn và thấp hơn: hình 3. Sợi dây tách nó làm đôi: hình 2. Cả hai giữ nguyên diện tích. Trên thanh, diện tích đếm lượng nhiệt, mà nhiệt được bảo toàn. Trên sợi dây, theo @eq:pde-dalembert, mỗi nửa mang một nửa diện tích.
 
 (d) Hình 1 giữ nguyên dạng và di chuyển, điều mà phương trình khuếch tán không làm được (@exr:pde-travelling-diffusion). Nó cần một dòng chảy, chẳng hạn dòng nước mang chất màu đi. Hình 4 hẹp hơn, nhưng theo @eq:pde-width độ rộng chỉ tăng. Nó sẽ đòi nhiệt chảy từ lạnh sang nóng, trái với @eq:pde-fick.
 :::
@@ -67,7 +67,7 @@ reviewed_by: ""
 
 (b) Trên đường liền của @fig:pde-exr-scales, \qty{10}{\mu m} ứng với một giá trị hơi trên \qty{1e-2}{s}. Đường này cho từ một giờ tới một ngày với \qty{1}{cm}, và hơn một năm với \qty{1}{m}.
 
-(c) Trong một tế bào, oxy tới nơi trong chưa đầy một giây. Qua vài milimét nó cần hàng giờ, lâu hơn nhiều so với khả năng chờ của một tế bào đang hoạt động. Con vật lớn hơn đưa oxy tới gần từng tế bào bằng dòng máu, và khuếch tán chỉ đảm nhận vài micrômét cuối cùng.
+(c) Trong một tế bào, oxy tới nơi trong chưa đầy một giây. Qua vài milimét nó cần khoảng một giờ, lâu hơn nhiều so với khả năng chờ của một tế bào đang hoạt động. Con vật lớn hơn đưa oxy tới gần từng tế bào bằng dòng máu, và khuếch tán chỉ đảm nhận vài micrômét cuối cùng.
 
 (d) $L = \sqrt{2Dt} = \sqrt{2\times\qty{1.43e-7}{m^2/s}\times\qty{60}{s}} = \qty{4.1}{mm}$.
 :::
@@ -81,7 +81,7 @@ reviewed_by: ""
 
 (b) $D = \qty{429}{W/(m.K)}/(\qty{10490}{kg/m^3}\times\qty{235}{J/(kg.K)}) = \qty{1.740e-4}{m^2/s}$, và $t = (\qty{0.10}{m})^2/(2\times\qty{1.740e-4}{m^2/s}) = \qty{28.7}{s}$.
 
-(c) Tỉ số các thời gian bằng tỉ số các hệ số khuếch tán, $\qty{1.740e-4}{m^2/s}/\qty{4.0e-6}{m^2/s} = 43{,}5$. Thìa bạc làm bỏng ngón tay sau nửa phút. Cán bằng thép vẫn mát suốt thời gian nấu.
+(c) Tỉ số các thời gian bằng tỉ số các hệ số khuếch tán, $\qty{1.740e-4}{m^2/s}/\qty{4.0e-6}{m^2/s} = 43{,}5$. Đầu trên của thìa bạc nóng lên sau nửa phút. Cán bằng thép vẫn mát suốt thời gian nấu.
 :::
 
 ::: answer exr:pde-gaussian-solves
@@ -101,7 +101,7 @@ $D$ nhân với biểu thức cuối bằng biểu thức đầu, nên @eq:pde-d
 :::
 
 ::: answer exr:pde-travelling-diffusion
-(a) $-vf' = Df''$. (b) $f = A + B\,e^{-vs/D}$. (c) Chỗ nhô cần $f \to 0$ ở cả hai phía, điều này buộc $A = B = 0$. (d) Phân bố thay đổi theo thừa số $e$ trên độ dài $D/v$, bằng \qty{1.16}{cm} với đồng.
+(a) $-vf' = Df''$. (b) $f = A + B\,e^{-vs/D}$. (c) Chỗ lồi cần $f \to 0$ ở cả hai phía, điều này buộc $A = B = 0$. (d) Phân bố thay đổi theo thừa số $e$ trên độ dài $D/v$, bằng \qty{1.16}{cm} với đồng.
 :::
 
 ::: solution exr:pde-travelling-diffusion
@@ -109,7 +109,7 @@ $D$ nhân với biểu thức cuối bằng biểu thức đầu, nên @eq:pde-d
 
 (b) Phương trình tuyến tính với hệ số hằng. Thử $f = e^{rs}$: $Dr^2 + vr = 0$, nên $r = 0$ hoặc $r = -v/D$. Nghiệm tổng quát là $f = A + B\,e^{-vs/D}$.
 
-(c) Khi $s \to +\infty$, $f \to A$, nên chỗ nhô cần $A = 0$. Khi $s \to -\infty$, $e^{-vs/D}$ tăng không giới hạn, nên cũng cần $B = 0$. Chỉ còn lại $u = 0$. Khuếch tán không thể mang một chỗ nhô đi với tốc độ không đổi. Hình dạng duy nhất đi tới được là một bức tường hàm mũ, được cấp từ phía sau.
+(c) Khi $s \to +\infty$, $f \to A$, nên chỗ lồi cần $A = 0$. Khi $s \to -\infty$, $e^{-vs/D}$ tăng không giới hạn, nên cũng cần $B = 0$. Chỉ còn lại $u = 0$. Khuếch tán không thể mang một chỗ lồi đi với tốc độ không đổi. Hình dạng duy nhất đi tới được là một bức tường hàm mũ, được cấp từ phía sau.
 
 (d) Trên độ dài $D/v$, hàm mũ thay đổi theo thừa số $e$. Với nhiệt trong đồng ở \qty{1}{cm/s}, $D/v = \qty{1.16e-4}{m^2/s}/\qty{0.01}{m/s} = \qty{1.16}{cm}$. Mặt đầu chậm hơn có chân dài hơn, vì khuếch tán có nhiều thời gian hơn để chạy trước nó.
 :::
@@ -243,7 +243,7 @@ Ngược thời gian, mode $\sin(n\pi x/L)$ tăng theo $e^{n^2\pi^2 s}$. Đặt 
 :::
 
 ::: answer exr:pde-backward-ripple
-(a) $s = \ln 1000/(99\pi^2) = 0{,}0070697$. (b) \qty{5655.8}{s}, tức \qty{1.5710}{h}. (c) Gợn sóng trong dữ liệu quá nhỏ để đo được, nhưng lùi một giờ nó đã bằng \qty{8.1}{\%} đáp số. Trước hai giờ nó lớn hơn chỗ nhô, nên đáp số ấy không thể tin được.
+(a) $s = \ln 1000/(99\pi^2) = 0{,}0070697$. (b) \qty{5655.8}{s}, tức \qty{1.5710}{h}. (c) Gợn sóng trong dữ liệu quá nhỏ để đo được, nhưng lùi một giờ nó đã bằng \qty{8.1}{\%} đáp số. Trước hai giờ nó lớn hơn chỗ lồi, nên đáp số ấy không thể tin được.
 :::
 
 ::: solution exr:pde-backward-ripple
@@ -251,5 +251,5 @@ Ngược thời gian, mode $\sin(n\pi x/L)$ tăng theo $e^{n^2\pi^2 s}$. Đặt 
 
 (b) $t = sL^2/D = 0{,}0070697 \times (\qty{0.02}{m})^2/(\qty{5e-10}{m^2/s}) = \qty{5655.8}{s} = \qty{1.5710}{h}$.
 
-(c) Lùi một giờ, tại $s = 0{,}0045$, gợn sóng đã bằng \qty{8.1}{\%} chỗ nhô, gấp 81 lần tỉ lệ hiện nay. Mọi nhiễu \qty{0.1}{\%} ở $n = 10$ cũng sẽ như vậy, và các gợn mịn hơn còn tăng nhanh hơn nữa. Dữ liệu hiện nay không thể xác định phân bố của hai giờ trước, và đó chính là ý nghĩa của bài toán không đặt chỉnh.
+(c) Lùi một giờ, tại $s = 0{,}0045$, gợn sóng đã bằng \qty{8.1}{\%} chỗ lồi, gấp 81 lần tỉ lệ hiện nay. Mọi nhiễu \qty{0.1}{\%} ở $n = 10$ cũng sẽ như vậy, và các gợn mịn hơn còn tăng nhanh hơn nữa. Dữ liệu hiện nay không thể xác định phân bố của hai giờ trước, và đó chính là ý nghĩa của bài toán không đặt chỉnh.
 :::

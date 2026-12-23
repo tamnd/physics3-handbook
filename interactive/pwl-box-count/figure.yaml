@@ -1,0 +1,54 @@
+# F1, chapter 9, fig:pwl-box-count. The coast of Great Britain (data/F1/coastline-gb) with the boxes of side eps that it
+# touches, and the number N of boxes against eps on log axes with the fit by least squares for the five sizes 10 to
+# 160 km, as figs/F1/f1-09-box-count.py. The reader sets eps; the boxes are counted as boxes() of figs/F1/_f1_09.py
+# does, on the coast rounded to 0.05 km. The readout D is the slope between eps and 2 eps. At the start value, 40 km,
+# the picture is the still picture.
+inputs:
+  - key: eps
+    label:
+      en: "Side of the boxes, <var>ε</var> (km)"
+      vi: "Cạnh của các ô, <var>ε</var> (km)"
+    min: 10
+    max: 160
+    step: 1
+    start: 40
+readout:
+  - key: n
+    label:
+      en: "boxes that the coast touches, <var>N</var>"
+      vi: "số ô mà bờ biển chạm vào, <var>N</var>"
+    unit: ""
+    digits: 0
+  - key: n2
+    label:
+      en: "boxes of side 2<var>ε</var>"
+      vi: "số ô cạnh 2<var>ε</var>"
+    unit: ""
+    digits: 0
+  - key: D
+    label:
+      en: "dimension from <var>ε</var> and 2<var>ε</var>, lg(<var>N</var>/<var>N</var><sub>2</sub>)/lg 2"
+      vi: "số chiều từ <var>ε</var> và 2<var>ε</var>, lg(<var>N</var>/<var>N</var><sub>2</sub>)/lg 2"
+    unit: ""
+    digits: 2
+say:
+  pair:
+    en: "The coast touches {n} boxes of side {eps} km and {n2} boxes of twice that side. This pair gives the dimension {D}, and the fit of the five sizes gives {slope}. One pair on its own can be off, because the count depends on where the lines of the grid fall."
+    vi: "Bờ biển chạm vào {n} ô cạnh {eps} km và {n2} ô có cạnh gấp đôi. Cặp này cho số chiều {D}, còn đường khớp của năm kích thước cho {slope}. Chỉ một cặp có thể lệch, vì số ô phụ thuộc vào chỗ các đường lưới nằm."
+  coarse:
+    en: "The coast touches {n} boxes of side {eps} km but only {n2} boxes of twice that side. With so few boxes, one box more or less changes the dimension {D} by much."
+    vi: "Bờ biển chạm vào {n} ô cạnh {eps} km nhưng chỉ {n2} ô có cạnh gấp đôi. Với ít ô như vậy, thêm hay bớt một ô làm số chiều {D} thay đổi nhiều."
+checks:
+  # The start value: sec:pwl-fractals, 134 boxes of side 40 km and 53 of side 80 km
+  - in: {}
+    out: {n: 134, n2: 53, D: 1.338168735894573, say: pair}
+  # The other four counts of the text: 677, 293, 53 and 21 boxes of side 10, 20, 80 and 160 km
+  - in: {eps: 10}
+    out: {n: 677, n2: 293, D: 1.2082551691527488, say: pair}
+  - in: {eps: 20}
+    out: {n: 293, n2: 134, D: 1.1286676639644755, say: pair}
+  - in: {eps: 80}
+    out: {n: 53, n2: 21, D: 1.3356030317844387, say: pair}
+  # At 160 km only 6 boxes of side 320 km remain
+  - in: {eps: 160}
+    out: {n: 21, n2: 6, D: 1.8073549220576042, say: coarse}

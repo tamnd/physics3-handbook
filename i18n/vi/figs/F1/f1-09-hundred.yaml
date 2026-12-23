@@ -1,0 +1,6 @@
+# The labels of figs/F1/f1-09-hundred.py in Vietnamese.
+'fitted exponent': 'số mũ đã khớp'
+'linear bins': 'khoảng đều'
+'log bins': 'khoảng logarit'
+'likelihood': 'hợp lí cực đại'
+'Three rows of 100 small dots each against the fitted exponent from 0.5 to 3.0 across, with a dashed vertical line at 2.5. The top row, marked linear bins, spreads from about 0.8 to 2.1, all to the left of the line. The middle row, marked log bins, spreads from about 1.9 to 2.7, mostly to the left of the line. The bottom row in the accent, marked likelihood, is narrow, from about 2.4 to 2.6, and lies on the line.': 'Ba hàng, mỗi hàng 100 chấm nhỏ, theo số mũ đã khớp từ 0,5 đến 3,0 theo chiều ngang, với một đường thẳng đứng nét đứt tại 2,5. Hàng trên, đánh dấu khoảng đều, trải từ khoảng 0,8 đến 2,1, tất cả ở bên trái đường đó. Hàng giữa, đánh dấu khoảng logarit, trải từ khoảng 1,9 đến 2,7, phần lớn ở bên trái đường đó. Hàng dưới màu nhấn, đánh dấu hợp lí cực đại, hẹp, từ khoảng 2,4 đến 2,6, và nằm trên đường đó.'

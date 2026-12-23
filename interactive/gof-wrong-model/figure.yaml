@@ -1,0 +1,70 @@
+# F2, chapter 10, fig:gof-line-quad. The simulated rubber cord of sec:gof-model-choice, not a measured one: ten
+# lengths L = 200 mm + (400 mm/kg) m + k q(m) + e_i at m = 0.05 to 0.50 kg, each rounded to 0.1 mm, with u = 1.0 mm.
+# The scatter e_i is OP_E of figs/F2/_f2_10.py (random.Random(10001)); q(m) is the bend OP_Q, 3.0 mm deep at the middle,
+# with no part along 1 and m. Computed from a formula. The slider sets k from 0 (a straight law, the spring of the
+# opening, OP_Y1) to 2 (twice the bend of the cord). The line and the quadratic are fitted with the weights 1/u^2;
+# the figure draws the normalized residuals of the line, the true bend k q(m) and the quadratic minus the line. The
+# start, k = 1, is the cord, OP_Y2, and the still picture figs/F2/f2-10-line-quad.py: the line leaves chi^2 = 50.2 for
+# nu = 8 (P = 3.8e-8) with 3 runs where 5.2 are expected, the quadratic 11.3 for nu = 7, and Delta chi^2 = 38.8. The
+# line fails the test (P below 0.05) from k = 0.3 on. All 21 settings give the same lengths as Python, checked.
+inputs:
+  - key: k
+    label:
+      en: "Bend of the true law, in units of the bend of the cord (3.0 mm at the middle)"
+      vi: "Độ cong của định luật thật, theo đơn vị độ cong của dây cao su (3,0 mm ở giữa)"
+    min: 0
+    max: 2
+    step: 0.1
+    start: 1
+readout:
+  - key: bend
+    label:
+      en: "true bend at the middle"
+      vi: "độ cong thật ở giữa"
+    unit: "mm"
+    digits: 1
+  - key: chi
+    label:
+      en: "<var>χ</var>² of the line, <var>ν</var> = 8"
+      vi: "<var>χ</var>² của đường thẳng, <var>ν</var> = 8"
+    digits: 1
+  - key: runs
+    label:
+      en: "runs of the line"
+      vi: "số loạt của đường thẳng"
+    digits: 0
+  - key: chiq
+    label:
+      en: "<var>χ</var>² of the quadratic, <var>ν</var> = 7"
+      vi: "<var>χ</var>² của hàm bậc hai, <var>ν</var> = 7"
+    digits: 1
+  - key: dchi
+    label: "Δ<var>χ</var>²"
+    digits: 1
+say:
+  straight:
+    en: "Simulated lengths. The true law is straight: the residuals of the line scatter about zero, and the quadratic lowers the chi-square by only {dchi}."
+    vi: "Chiều dài mô phỏng. Định luật thật là thẳng: các phần dư của đường thẳng tản quanh không, và hàm bậc hai chỉ làm khi bình phương giảm {dchi}."
+  hidden:
+    en: "Simulated lengths. The bend is real, but it hides in the scatter: the line still passes the chi-square test."
+    vi: "Chiều dài mô phỏng. Độ cong là có thật, nhưng nó lẫn trong độ tản: đường thẳng vẫn qua được phép kiểm tra khi bình phương."
+  fails:
+    en: "Simulated lengths. The line fails: its residuals follow the bend, and the quadratic takes {dchi} off the chi-square."
+    vi: "Chiều dài mô phỏng. Đường thẳng không đạt: các phần dư của nó đi theo độ cong, và hàm bậc hai làm khi bình phương giảm {dchi}."
+checks:
+  # the start, k = 1: the cord, OP_Y2 of figs/F2/_f2_10.py; OP_F2.chi2, OP_P2, OP_RUNS2, OP_RUNS2_MEAN, OP_Q2.chi2,
+  # OP_DCHI_2
+  - in: {}
+    out: {chi: 50.18606060606001, P: 3.7637069916143795e-8, runs: 3, rmean: 5.2, chiq: 11.348484848484961, dchi: 38.83757575757505, y1: 215.8, y2: 240.5, y3: 261.5, y4: 282.4, y5: 301.2, y6: 321, y7: 343.2, y8: 362.5, y9: 379.8, y10: 397.1, say: fails}
+  # k = 0: the straight law, the spring of the opening, OP_Y1; OP_F1.chi2, OP_P1, OP_Q1.chi2, OP_DCHI_1
+  - in: {k: 0}
+    out: {chi: 11.58606060606053, P: 0.17065022276440736, runs: 5, rmean: 5.8, chiq: 11.348484848484894, dchi: 0.23757575757563565, y1: 218.8, y2: 241.5, y3: 261, y4: 280.9, y5: 299.2, y6: 319, y7: 341.7, y8: 362, y9: 380.8, y10: 400.1, say: straight}
+  # k = 0.3: the smallest bend at which the line fails, P = 0.041
+  - in: {k: 0.3}
+    out: {chi: 16.069333333333322, P: 0.041398421620673455, runs: 5, rmean: 6, chiq: 11.220166666666618, dchi: 4.849166666666704, say: fails}
+  # k = 0.2: the bend is there, and the line passes, P = 0.081
+  - in: {k: 0.2}
+    out: {say: hidden}
+  # k = 2: twice the bend of the cord
+  - in: {k: 2}
+    out: {chi: 154.7860606060595, P: 1.9657526346224523e-29, runs: 3, rmean: 5.8, chiq: 11.34848484848485, dchi: 143.43757575757465, y1: 212.8, y2: 239.5, y3: 262, y4: 283.9, y5: 303.2, y6: 323, y7: 344.7, y8: 363, y9: 378.8, y10: 394.1, say: fails}

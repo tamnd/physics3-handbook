@@ -664,6 +664,12 @@ speed in units of the speed of light: tốc độ tính theo đơn vị tốc đ
 length of a flight path or of a box: chiều dài của đường bay hoặc của hộp
 mass of a box: khối lượng của hộp
 power of a beam of light: công suất của một chùm sáng
+decay constant: hằng số phóng xạ
+activity of a sample: độ phóng xạ của một mẫu
+number of nuclei or of counts: số hạt nhân hoặc số đếm
+current or intensity relative to its first value: dòng điện hoặc cường độ so với giá trị ban đầu
+half-life: chu kì bán rã
+mean life: thời gian sống trung bình
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng
@@ -704,6 +710,16 @@ heat capacity at constant volume: nhiệt dung đẳng tích
 heat capacity at constant pressure: nhiệt dung đẳng áp
 enthalpy: entanpi
 latent heat: ẩn nhiệt
+temperature of the hot reservoir: nhiệt độ của nguồn nóng
+temperature of the cold reservoir: nhiệt độ của nguồn lạnh
+heat from the hot reservoir in one cycle: nhiệt lượng lấy từ nguồn nóng trong một chu trình
+heat to the cold reservoir in one cycle: nhiệt lượng nhả cho nguồn lạnh trong một chu trình
+work out of an engine in one cycle: công động cơ sinh ra trong một chu trình
+thermal efficiency of an engine: hiệu suất nhiệt của động cơ
+compression ratio of an engine: tỉ số nén của động cơ
+cutoff ratio of the Diesel cycle: tỉ số giãn nở sớm của chu trình Diesel
+Carnot efficiency: hiệu suất Carnot
+Curzon-Ahlborn efficiency: hiệu suất Curzon-Ahlborn
 thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
 resistance of a sensor: điện trở của một cảm biến
 first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin
@@ -814,7 +830,7 @@ temperature of the walls: nhiệt độ của tường
 wind chill: chỉ số gió lạnh
 convective heat transfer coefficient: hệ số truyền nhiệt đối lưu
 radiative heat transfer coefficient: hệ số truyền nhiệt bức xạ
-emissivity of the skin: độ phát xạ của da
+emissivity of the skin: hệ số phát xạ của da
 latent heat of evaporation of water: nhiệt hoá hơi riêng của nước
 thermal resistance of the clothes: nhiệt trở của quần áo
 air temperature in degrees Celsius, as a pure number: nhiệt độ không khí theo độ C, dưới dạng một số thuần
@@ -870,3 +886,9 @@ temperature of a surface: nhiệt độ của bề mặt
 temperature of a fluid away from a surface: nhiệt độ của chất lưu ở xa bề mặt
 temperature of the air around a body: nhiệt độ của không khí quanh vật
 heat capacity of a body: nhiệt dung của vật
+emissivity of a surface: hệ số phát xạ của một bề mặt
+power that a surface radiates per unit area: công suất bức xạ trên một đơn vị diện tích bề mặt
+thermal diffusivity: hệ số khuếch tán nhiệt
+time constant of an arch of temperature in a slab: hằng số thời gian của nhịp vòm nhiệt độ trong tấm phẳng
+swing of the temperature of a surface: biên độ của nhiệt độ bề mặt
+depth at which a swing of the temperature falls to 1/e: độ sâu mà ở đó biên độ nhiệt độ giảm còn 1/e

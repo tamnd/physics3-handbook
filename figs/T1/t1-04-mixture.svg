@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.1pt" height="159.77pt" viewBox="0 0 374.1 159.77">
 <!-- figure t1-04-mixture from figs/T1/t1-04-mixture.py, function mixture; fig:cal-mixture -->
-<metadata id="m3-figure">{"name": "t1-04-mixture", "source": "figs/T1/t1-04-mixture.py", "function": "mixture", "labels": ["fig:cal-mixture"], "sha256": "61a7366abd0b529970828dbd33684fda2013664a78d9e91e3fa9b791fca41029", "alt": "Two graphs of the temperature, from 0 to 100 degrees Celsius, against the time. In each a block starts at 100 degrees and its water at 20 degrees, and the two curves meet at a final temperature, marked by a dashed line. (a) With copper the final temperature is 26.7 degrees. (b) With aluminium it is 34.1 degrees, higher, because aluminium has more than twice the specific heat capacity of copper."}</metadata>
+<metadata id="m3-figure">{"name": "t1-04-mixture", "source": "figs/T1/t1-04-mixture.py", "function": "mixture", "labels": ["fig:cal-mixture"], "sha256": "f7f4e9aaad3608fb23b8e09cb81ded761f581786cd67413f3c285ff242ae525f", "alt": "Two graphs of the temperature, from 0 to 100 degrees Celsius, against the time. In each a block starts at 100 degrees and its water at 20 degrees, and the two curves meet at a final temperature, marked by a dashed line. (a) With copper the final temperature is 26.7 degrees. (b) With aluminium it is 34.1 degrees, higher, because aluminium has more than twice the specific heat capacity of copper."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -190,13 +190,13 @@
 <use xlink:href="#glyph-3-0" x="147.528" y="98.318"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="37.886" y="65.808"/>
-<use xlink:href="#glyph-3-2" x="42.296" y="65.808"/>
-<use xlink:href="#glyph-3-3" x="44.657" y="65.808"/>
+<use xlink:href="#glyph-3-1" x="44.758" y="44.74"/>
+<use xlink:href="#glyph-3-2" x="49.168" y="44.74"/>
+<use xlink:href="#glyph-3-3" x="51.529" y="44.74"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="49.228" y="65.808"/>
-<use xlink:href="#glyph-3-5" x="53.057" y="65.808"/>
+<use xlink:href="#glyph-3-4" x="56.1" y="44.74"/>
+<use xlink:href="#glyph-3-5" x="59.928" y="44.74"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-6" x="39.244" y="112.09"/>
@@ -292,13 +292,13 @@
 <use xlink:href="#glyph-3-0" x="345.055" y="89.691"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-1" x="235.413" y="65.808"/>
-<use xlink:href="#glyph-3-2" x="239.823" y="65.808"/>
-<use xlink:href="#glyph-3-3" x="242.185" y="65.808"/>
+<use xlink:href="#glyph-3-1" x="242.285" y="44.74"/>
+<use xlink:href="#glyph-3-2" x="246.695" y="44.74"/>
+<use xlink:href="#glyph-3-3" x="249.056" y="44.74"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="246.756" y="65.808"/>
-<use xlink:href="#glyph-3-5" x="250.584" y="65.808"/>
+<use xlink:href="#glyph-3-4" x="253.627" y="44.74"/>
+<use xlink:href="#glyph-3-5" x="257.456" y="44.74"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-6" x="236.771" y="112.09"/>

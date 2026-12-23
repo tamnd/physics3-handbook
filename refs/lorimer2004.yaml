@@ -1,0 +1,9 @@
+key: lorimer2004
+type: book
+authors: [D. R. Lorimer, M. Kramer]
+title: Handbook of Pulsar Astronomy
+publisher: Cambridge University Press
+year: 2004
+isbn: 978-0-521-82823-9
+open: false
+note: The standard handbook of pulsar observation. Chapter 3 derives the spin-down power, the characteristic age P/(2 Pdot) for magnetic braking and the field at the surface, about 3.2e15 T times the square root of P Pdot. A1 Chapter 9 uses all three.

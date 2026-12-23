@@ -30,7 +30,7 @@ def adiabat(c):
     f.point(V0, P0, color="ink", r=1.9)
     f.point(0.5, ISO(0.5), color="muted", r=1.6)
     f.point(0.5, ADI(0.5), color="accent", r=1.6)
-    c.text(f(2.2, ISO(2.2)), "isotherm", pos="above left", size="footnotesize", gap=4)
+    c.text(f(1.45, ISO(1.45)), "isotherm", pos="above right", size="footnotesize", gap=4)
     c.text(f(2.2, ADI(2.2)), "adiabat", pos="below left", size="footnotesize", gap=4)
     c.label(f(V0, P0), "(1.0,\\ 100)", pos="above right", size="footnotesize")
     c.label(f(0.5, ADI(0.5)), "264", pos="right", size="footnotesize")

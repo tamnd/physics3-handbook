@@ -1,0 +1,4 @@
+# The labels of figs/S14/s14-11-mis-speeds.py in Vietnamese.
+'one case': 'một cốc'
+'four cases': 'bốn cốc'
+'A graph of the speed v in metres per second, from 0 to 2.2, against the time t in seconds, from 0 to 1.0. Two curves start together at zero and rise along the same steep start. The curve marked one case bends early and levels off near 1 m/s. The curve marked four cases keeps rising for longer and levels off near 2 m/s. A dashed level line at the top of each curve is marked v t.': 'Đồ thị tốc độ v tính bằng mét trên giây, từ 0 đến 2,2, theo thời gian t tính bằng giây, từ 0 đến 1,0. Hai đường cong cùng bắt đầu ở không và đi lên theo cùng một đoạn đầu dốc. Đường cong ghi một cốc uốn cong sớm và chững lại gần 1 m/s. Đường cong ghi bốn cốc tiếp tục đi lên lâu hơn và chững lại gần 2 m/s. Một đường nằm ngang nét đứt ở đỉnh mỗi đường cong ghi v t.'

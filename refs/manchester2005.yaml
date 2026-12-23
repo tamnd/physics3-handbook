@@ -1,0 +1,13 @@
+key: manchester2005
+type: article
+authors: [R. N. Manchester, G. B. Hobbs, A. Teoh, M. Hobbs]
+title: The Australia Telescope National Facility Pulsar Catalogue
+journal: The Astronomical Journal
+volume: 129
+number: 4
+year: 2005
+pages: 1993-2006
+doi: 10.1086/428488
+url: https://arxiv.org/abs/astro-ph/0412641
+open: true
+note: Describes the ATNF pulsar catalogue psrcat. Version 2.9.0 of the catalogue gives the periods and period derivatives of the 2898 pulsars of the P-Pdot diagram, fetched by data/A1/atnf-pulsars/fetch.py.

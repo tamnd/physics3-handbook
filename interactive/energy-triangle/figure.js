@@ -15,7 +15,7 @@ phbFigure("energy-triangle", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  var MCC = it("mc") + '<tspan class="sup" dy="-4">2</tspan><tspan dy="4"></tspan>';
+  var MCC = it("mc") + '<tspan class="sup" dy="-4">2</tspan><tspan dy="4">\u200b</tspan>';
 
   return {
     view: "0 0 " + W + " " + H,

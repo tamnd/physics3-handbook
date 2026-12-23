@@ -18,21 +18,21 @@ Lúc đầu cần biết bao nhiêu? Phương trình khuếch tán có một đ�
 
 1. Giá trị: $u$ cho trước trên biên, gọi là điều kiện Dirichlet. Mặt áp vào bể nước đá lớn có $T = \qty{0}{°C}$, còn sợi dây buộc chặt hai đầu có $u = 0$ tại đó.
 2. Thông lượng: độ dốc $\partial u/\partial n$ theo pháp tuyến hướng ra ngoài cho trước, gọi là điều kiện Neumann. Màng đốt nóng đưa \qty{200}{W/m^2} vào một mặt cho $-k\,\partial T/\partial n = \qty{-200}{W/m^2}$. Mặt cách nhiệt cho $\partial T/\partial n = 0$, và đầu tự do của sợi dây cũng vậy, khi đầu ấy gắn với vòng trượt trên thanh trơn.
-3. Pha trộn của hai loại trên, gọi là điều kiện Robin. Định luật làm nguội Newton (F3, Chương 12) nói rằng một mặt mất nhiệt vào không khí tỉ lệ với độ chênh nhiệt độ của nó:
+3. Hỗn hợp của hai loại trên, gọi là điều kiện Robin. Định luật làm nguội Newton (F3, Chương 12) nói rằng một mặt mất nhiệt vào không khí tỉ lệ với độ chênh nhiệt độ của nó:
 $$ -k\,\frac{\partial T}{\partial n} = h\,\bigl(T - T_\mathrm{a}\bigr) , $$ {#eq:pde-robin}
 với không khí ở $T_\mathrm{a}$ và hệ số truyền nhiệt $h$ ở T1, Chương 5, tính bằng \unit{W/(m^2 K)}.
 
 ::: figure fig:pde-boundary-kinds {fig=f4-06-boundary-kinds width=1}
-Ba loại điều kiện biên tại mặt $x = 0$ (trục đứng), với vật ở $x > 0$. (a) Giá trị: $u$ tại mặt cho trước (chấm). (b) Thông lượng: độ dốc tại mặt cho trước, ở đây bằng không, như ở mặt cách nhiệt (nét đứt). (c) Pha trộn: tiếp tuyến tại mặt (nét đứt) chạm mức không khí $u_\mathrm{a}$ ở khoảng cách $k/h$ bên ngoài mặt.
+Ba loại điều kiện biên tại mặt $x = 0$ (trục đứng), với vật ở $x > 0$. (a) Giá trị: $u$ tại mặt cho trước (chấm). (b) Thông lượng: độ dốc tại mặt cho trước, ở đây bằng không, như ở mặt cách nhiệt (nét đứt). (c) Hỗn hợp: tiếp tuyến tại mặt (nét đứt) chạm mức không khí $u_\mathrm{a}$ ở khoảng cách $k/h$ bên ngoài mặt.
 :::
 
-Điều kiện pha trộn có một hình ảnh. Kéo dài tiếp tuyến của phân bố ra khỏi mặt. Theo @eq:pde-robin, độ dốc của tiếp tuyến bằng $h/k$ nhân độ chênh $T - T_\mathrm{a}$, nên tiếp tuyến chạm $T_\mathrm{a}$ ở khoảng cách $k/h$ bên ngoài mặt. Hai giới hạn cho lại các loại kia. Khi $h \to \infty$, khoảng cách co về không, và mặt lấy nhiệt độ không khí, đó là điều kiện giá trị. Khi $h \to 0$, khoảng cách tăng mãi, và tiếp tuyến nằm ngang, đó là mặt cách nhiệt. Đồng trong không khí lặng có $k/h \approx \qty{401}{W/(m.K)}/\qty{10}{W/(m^2 K)} = \qty{40}{m}$. Con số này lớn hơn nhiều so với kích thước của bất kì chi tiết đồng nào. Vì thế các mặt của chi tiết hoạt động như thể được cách nhiệt, và chi tiết giữ nhiệt độ gần đều trong khi nguội.
+Điều kiện hỗn hợp có một hình ảnh. Kéo dài tiếp tuyến của phân bố ra khỏi mặt. Theo @eq:pde-robin, độ dốc của tiếp tuyến bằng $h/k$ nhân độ chênh $T - T_\mathrm{a}$, nên tiếp tuyến chạm $T_\mathrm{a}$ ở khoảng cách $k/h$ bên ngoài mặt. Hai giới hạn cho lại các loại kia. Khi $h \to \infty$, khoảng cách co về không, và mặt lấy nhiệt độ không khí, đó là điều kiện giá trị. Khi $h \to 0$, khoảng cách tăng mãi, và tiếp tuyến nằm ngang, đó là mặt cách nhiệt. Đồng trong không khí lặng có $k/h \approx \qty{401}{W/(m.K)}/\qty{10}{W/(m^2 K)} = \qty{40}{m}$. Con số này lớn hơn nhiều so với kích thước của bất kì chi tiết đồng nào. Vì thế các mặt của chi tiết hoạt động như thể được cách nhiệt, và chi tiết giữ nhiệt độ gần đều trong khi nguội.
 
 ## Chỉ một đáp số
 
 Hai phân bố khác nhau có thể cùng tuân theo một phương trình với cùng các điều kiện không? Giả sử $u_1$ và $u_2$ cùng tuân theo phương trình khuếch tán trên $0 \le x \le L$, với cùng phân bố ban đầu và cùng giá trị ở hai đầu. Hiệu $w = u_1 - u_2$ tuân theo cùng phương trình, vì phương trình tuyến tính. Hiệu bắt đầu bằng không và bằng không ở hai đầu. Đo độ lớn của hiệu bằng năng lượng $E(t) = \tfrac{1}{2}\int_0^L w^2\,\mathrm{d}x$. Lấy đạo hàm, dùng phương trình rồi tích phân từng phần:
 $$ \frac{\mathrm{d}E}{\mathrm{d}t} = \int_0^L w\,\frac{\partial w}{\partial t}\,\mathrm{d}x = D\Bigl[w\,\frac{\partial w}{\partial x}\Bigr]_0^L - D\int_0^L \Bigl(\frac{\partial w}{\partial x}\Bigr)^2\,\mathrm{d}x . $$ {#eq:pde-energy}
-Số hạng ở hai đầu bằng không, vì $w = 0$ ở hai đầu, còn số hạng cuối không thể dương. Vậy $E$ không bao giờ tăng. Nó bắt đầu bằng không và không thể âm, nên giữ nguyên bằng không, và $w = 0$ ở mọi nơi: $u_1 = u_2$. Số hạng ở hai đầu cũng triệt tiêu với hai điều kiện thông lượng, khi $\partial w/\partial x = 0$. Điều kiện pha trộn làm nó bằng $-(Dh/k)\,w^2$ ở mỗi đầu, điều này chỉ giúp thêm.
+Số hạng ở hai đầu bằng không, vì $w = 0$ ở hai đầu, còn số hạng cuối không thể dương. Vậy $E$ không bao giờ tăng. Nó bắt đầu bằng không và không thể âm, nên giữ nguyên bằng không, và $w = 0$ ở mọi nơi: $u_1 = u_2$. Số hạng ở hai đầu cũng triệt tiêu với hai điều kiện thông lượng, khi $\partial w/\partial x = 0$. Điều kiện hỗn hợp làm nó bằng $-(Dh/k)\,w^2$ ở mỗi đầu, điều này chỉ giúp thêm.
 
 @fig:pde-energy theo dõi một hiệu không bắt đầu bằng không, như khi hai phân bố ban đầu khác nhau chút ít. Năng lượng của hiệu giảm ở mọi thời điểm. Vậy sai số nhỏ trong dữ kiện vẫn nhỏ, và cùng lập luận cho đúng một đáp số cũng cho một đáp số ổn định.
 

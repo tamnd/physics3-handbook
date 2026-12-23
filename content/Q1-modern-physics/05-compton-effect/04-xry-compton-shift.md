@@ -2,7 +2,7 @@
 title: "The Compton shift"
 ---
 
-Why should a wave change its wavelength when an electron scatters it? In the classical picture it cannot. The electric field of the X-ray shakes the electron at the frequency of the wave, so the electron radiates at that same frequency. This picture gives a scattered ray with the wavelength of the primary ray, at every angle. Compton's spectra of 1923 had a second peak at a longer wavelength, @fig:xry-opening. This section shows that one collision of a photon with an electron explains that peak, and the peak that does not move too.
+Compton's spectra of 1923 had a second peak at a longer wavelength, @fig:xry-opening. In the classical picture that peak cannot exist. The electric field of the X-ray shakes the electron at the frequency of the wave, so the electron radiates at that same frequency. The scattered ray then keeps the wavelength of the primary ray, at every angle. We show that one collision of a photon with an electron explains the second peak, and the peak that does not move too.
 
 ## Two peaks where one was expected
 
@@ -12,7 +12,7 @@ To look for a change of wavelength, Compton needed the spectrum of the rays scat
 The plan of Compton's experiment, not to scale [@compton1923]. The rays scattered by the graphite through the angle $\theta$ pass two slits and are reflected by the calcite crystal of a Bragg spectrometer. The crystal and the chamber turn to measure the scattered rays at each wavelength.
 :::
 
-At each scattering angle the spectrometer found two peaks. One stayed at the wavelength of the primary line, and Compton called it the unmodified ray. The other, the modified ray, had a longer wavelength. The difference grew with the angle, from less than a picometre at $45°$ to about $\qty{4}{pm}$ at $135°$. The next section reads the numbers from his figure. This lengthening of the wavelength in scattering is the **Compton effect**. The shift is small, about 3 percent of the wavelength at $90°$, but Compton could place a peak to about $\qty{0.1}{pm}$ [@compton1923].
+At each scattering angle the spectrometer found two peaks. One stayed at the wavelength of the primary line, and Compton called it the unmodified ray. The other, the modified ray, had a longer wavelength. The difference grew with the angle, from less than a picometre at $45°$ to about $\qty{4}{pm}$ at $135°$. This lengthening of the wavelength in scattering is the **Compton effect**. The shift is small, about 3 percent of the wavelength at $90°$, but Compton could place a peak to about $\qty{0.1}{pm}$ [@compton1923]. The next section reads the numbers from his figure.
 
 ## A collision of a photon and an electron
 
@@ -124,7 +124,7 @@ No angle gives the electron more. In a detector of gamma rays the recoil electro
 
 ## The unshifted line
 
-What about the peak that does not move? @eq:xry-compton assumes a free electron. An electron that the atom holds firmly cannot leave with a small recoil. Then the photon scatters from the whole atom, and the mass $m_\mathrm{e}$ in the formula becomes the mass $M$ of the atom. For carbon, $M = \qty{12.000}{u}$, and $h/(Mc) = \qty{1.1e-4}{pm}$. No spectrometer of 1923 could see that shift, so the ray seems unmodified.
+The formula of @eq:xry-compton assumes a free electron, so it cannot explain the peak that does not move. An electron that the atom holds firmly cannot leave with a small recoil. Then the photon scatters from the whole atom, and the mass $m_\mathrm{e}$ in the formula becomes the mass $M$ of the atom. For carbon, $M = \qty{12.000}{u}$, and $h/(Mc) = \qty{1.1e-4}{pm}$. No spectrometer of 1923 could see that shift, so the ray seems unmodified.
 
 Compton gave a rough rule for the electrons that count as firmly held. The unmodified ray appears when the energy given to the electron cannot free it from the atom [@woo1926]. The four outer electrons of carbon are bound by tens of electronvolts at most. The two inner ones are bound by some hundreds: the ion $\mathrm{C}^{4+}$, which has only these two, needs $\qty{392}{eV}$ to lose one [@kramida2026]. A free electron would take $\qty{173}{eV}$ at $45°$, $\qty{576}{eV}$ at $90°$ and $\qty{961}{eV}$ at $135°$. So at small angles the inner electrons scatter with the whole atom, and the unmodified peak is strong.
 

@@ -63,7 +63,7 @@ title: Solutions
 
 (b) On the solid line of @fig:pde-exr-scales, \qty{10}{\mu m} reads a little above \qty{1e-2}{s}. The line gives between an hour and a day for \qty{1}{cm}, and more than a year for \qty{1}{m}.
 
-(c) Within a cell, oxygen arrives in a fraction of a second. Across a few millimetres it needs hours, far longer than a working cell can wait. A larger animal brings the oxygen close to each cell by a flow of blood, and diffusion covers only the last few micrometres.
+(c) Within a cell, oxygen arrives in a fraction of a second. Across a few millimetres it needs about an hour, far longer than a working cell can wait. A larger animal brings the oxygen close to each cell by a flow of blood, and diffusion covers only the last few micrometres.
 
 (d) $L = \sqrt{2Dt} = \sqrt{2\times\qty{1.43e-7}{m^2/s}\times\qty{60}{s}} = \qty{4.1}{mm}$.
 :::
@@ -77,7 +77,7 @@ title: Solutions
 
 (b) $D = \qty{429}{W/(m.K)}/(\qty{10490}{kg/m^3}\times\qty{235}{J/(kg.K)}) = \qty{1.740e-4}{m^2/s}$, and $t = (\qty{0.10}{m})^2/(2\times\qty{1.740e-4}{m^2/s}) = \qty{28.7}{s}$.
 
-(c) The ratio of the times is the ratio of the diffusivities, $\qty{1.740e-4}{m^2/s}/\qty{4.0e-6}{m^2/s} = 43.5$. A silver spoon burns the fingers in half a minute. A handle of steel stays cool for the time of the cooking.
+(c) The ratio of the times is the ratio of the diffusivities, $\qty{1.740e-4}{m^2/s}/\qty{4.0e-6}{m^2/s} = 43.5$. A silver spoon is hot at the top in half a minute. A handle of steel stays cool for the time of the cooking.
 :::
 
 ::: answer exr:pde-gaussian-solves

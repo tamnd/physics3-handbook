@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.67pt" height="172.72pt" viewBox="0 0 272.67 172.72">
 <!-- figure t1-04-adiabat from figs/T1/t1-04-adiabat.py, function adiabat; fig:cal-adiabat -->
-<metadata id="m3-figure">{"name": "t1-04-adiabat", "source": "figs/T1/t1-04-adiabat.py", "function": "adiabat", "labels": ["fig:cal-adiabat"], "sha256": "3eb4f88b42b4adb97cb3ec692b1bbf220347bbab745dd1ac7a539795a23c0cbf", "sidecar": "6dc185e07545564db07fdc0df42b04f76d594422bc384daa7ab52436bdc59798", "alt": "A graph of the pressure, from 0 to 300 kilopascals, against the volume, from 0 to 2.2 litres. Two curves pass through the marked state at 1.0 litre and 100 kilopascals. The isotherm falls gently, to 200 kilopascals at 0.5 litre and 50 at 2.0 litres. The adiabat, for air with gamma equal to 1.40, is steeper: it reaches 264 kilopascals at 0.5 litre and 38 at 2.0 litres."}</metadata>
+<metadata id="m3-figure">{"name": "t1-04-adiabat", "source": "figs/T1/t1-04-adiabat.py", "function": "adiabat", "labels": ["fig:cal-adiabat"], "sha256": "4f3291c3888da672b75f96fe086df1e187d7a337510222d8c6d63d018160ca4f", "sidecar": "6dc185e07545564db07fdc0df42b04f76d594422bc384daa7ab52436bdc59798", "alt": "A graph of the pressure, from 0 to 300 kilopascals, against the volume, from 0 to 2.2 litres. Two curves pass through the marked state at 1.0 litre and 100 kilopascals. The isotherm falls gently, to 200 kilopascals at 0.5 litre and 50 at 2.0 litres. The adiabat, for air with gamma equal to 1.40, is steeper: it reaches 264 kilopascals at 0.5 litre and 38 at 2.0 litres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -193,24 +193,24 @@
 <use xlink:href="#glyph-1-2" x="48.861" y="10.02"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="167.572" y="130.501"/>
-<use xlink:href="#glyph-2-5" x="172.102" y="130.501"/>
-<use xlink:href="#glyph-2-6" x="176.855" y="130.501"/>
-<use xlink:href="#glyph-2-7" x="181.34" y="130.501"/>
-<use xlink:href="#glyph-2-8" x="186.192" y="130.501"/>
+<use xlink:href="#glyph-2-4" x="166.826" y="119.322"/>
+<use xlink:href="#glyph-2-5" x="171.356" y="119.322"/>
+<use xlink:href="#glyph-2-6" x="176.109" y="119.322"/>
+<use xlink:href="#glyph-2-7" x="180.594" y="119.322"/>
+<use xlink:href="#glyph-2-8" x="185.446" y="119.322"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="192.906" y="130.501"/>
-<use xlink:href="#glyph-2-9" x="197.435" y="130.501"/>
-<use xlink:href="#glyph-2-7" x="201.527" y="130.501"/>
-<use xlink:href="#glyph-2-8" x="206.378" y="130.501"/>
+<use xlink:href="#glyph-2-4" x="192.16" y="119.322"/>
+<use xlink:href="#glyph-2-9" x="196.689" y="119.322"/>
+<use xlink:href="#glyph-2-7" x="200.78" y="119.322"/>
+<use xlink:href="#glyph-2-8" x="205.632" y="119.322"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-7" x="213.092" y="130.501"/>
-<use xlink:href="#glyph-2-10" x="217.944" y="130.501"/>
-<use xlink:href="#glyph-2-11" x="222.76" y="130.501"/>
-<use xlink:href="#glyph-2-12" x="225.186" y="130.501"/>
-<use xlink:href="#glyph-2-13" x="229.188" y="130.501"/>
+<use xlink:href="#glyph-2-7" x="212.346" y="119.322"/>
+<use xlink:href="#glyph-2-10" x="217.198" y="119.322"/>
+<use xlink:href="#glyph-2-11" x="222.014" y="119.322"/>
+<use xlink:href="#glyph-2-12" x="224.44" y="119.322"/>
+<use xlink:href="#glyph-2-13" x="228.442" y="119.322"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="167.536" y="153.752"/>

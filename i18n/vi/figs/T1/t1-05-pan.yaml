@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-05-pan.py in Vietnamese.
+'A graph of the net radiated power in kilowatts per square metre, from 0 to 4, against the temperature of the pan from 0 to 250 degrees Celsius. All lines start at zero at 20 degrees. The curve of the black pan bends upward and passes 2.3 at 200 degrees. The dashed straight line for the same pan touches it at 20 degrees and reaches only 1.0 at 200 degrees. The curve of the polished steel pan stays low, at 0.24 at 200 degrees.': 'Đồ thị công suất bức xạ tổng cộng tính bằng kilôoát trên mét vuông, từ 0 đến 4, theo nhiệt độ của chảo từ 0 đến 250 độ Celsius. Mọi đường bắt đầu từ không ở 20 độ. Đường của chảo đen cong lên và đi qua 2,3 ở 200 độ. Đường thẳng đứt nét cho cùng chiếc chảo tiếp xúc với nó ở 20 độ và chỉ đạt 1,0 ở 200 độ. Đường của chảo thép đánh bóng nằm thấp, ở 0,24 tại 200 độ.'
+'black iron': 'sắt đen'
+'linear form': 'dạng tuyến tính'
+'polished steel': 'thép đánh bóng'
