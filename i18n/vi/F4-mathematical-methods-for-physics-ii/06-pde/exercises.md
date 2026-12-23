@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/exercises.md
-source_hash: "1a489398"
+source_hash: "fd70bb69"
 translator: agent
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Phân bố chất màu trong gel, trên $0 \le x \le L$ với hai đầu giữ �
 ## Sự lan rộng và sóng nhiệt
 
 ::: exercise exr:pde-daily-wave {level=2 kind=data}
-Cũng trạm ấy còn ghi được sóng theo ngày. @fig:pde-exr-daily cho thấy mùa hè năm 2024 ở Lincoln, từ 1 tháng 6 tới 31 tháng 8, đã trừ đi trung bình của từng ngày. Khớp một hàm cosin theo ngày cho các biên độ \qty{2.62}{K}, \qty{1.045}{K} và \qty{0.69}{K} ở \qty{5}{cm}, \qty{10}{cm} và \qty{20}{cm}, với đỉnh lúc 16,0, 19,0 và 20,6 giờ theo giờ địa phương. (a) Giữa \qty{10}{cm} và \qty{20}{cm}, tìm độ sâu thấm nhiệt của sóng theo ngày từ sự giảm biên độ, rồi từ độ trễ. Tìm $D$ từ mỗi giá trị. (b) Làm lại như vậy giữa \qty{5}{cm} và \qty{10}{cm}. (c) Phép khớp theo năm cho $d = \qty{4.2}{m}$. Nó dự đoán độ sâu thấm nhiệt theo ngày là bao nhiêu? Lớp đất nào phù hợp với nó, và vì sao lớp trên cùng có thể không phù hợp?
+Cũng trạm ấy còn ghi được sóng theo ngày. @fig:pde-exr-daily cho thấy mùa hè năm 2024 ở Lincoln, từ 1 tháng 6 tới 31 tháng 8, đã trừ đi trung bình của từng ngày. Khớp một hàm cosin theo ngày cho các biên độ \qty{2.62}{K}, \qty{1.045}{K} và \qty{0.69}{K} ở \qty{5}{cm}, \qty{10}{cm} và \qty{20}{cm}. Các đỉnh đến lúc 16,0, 19,0 và 20,6 giờ theo giờ địa phương. (a) Giữa \qty{10}{cm} và \qty{20}{cm}, tìm độ sâu thấm nhiệt của sóng theo ngày từ sự giảm biên độ, rồi từ độ trễ. Tìm $D$ từ mỗi giá trị. (b) Làm lại như vậy giữa \qty{5}{cm} và \qty{10}{cm}. (c) Phép khớp theo năm cho $d = \qty{4.2}{m}$. Nó dự đoán độ sâu thấm nhiệt theo ngày là bao nhiêu? Lớp đất nào phù hợp với nó, và vì sao lớp trên cùng có thể không phù hợp?
 :::
 
 ::: figure fig:pde-exr-daily {fig=f4-06-exr-daily width=1}

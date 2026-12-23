@@ -39,7 +39,7 @@ def stencil(a, b):
         f.point(x, float(u(x)), r=2.0)
         a.path([f(x, 0), f(x, float(u(x)))], color="muted", width=style.CONSTR, dash="dotted")
         a.label(f(x, 0), n, pos="below", size="small", gap=3)
-        a.label(f(x, float(u(x))), w, pos="left" if x < 0 else ("below" if x == 0 else "right"),
+        a.label(f(x, float(u(x))), w, pos="left" if x < 0 else ("below right" if x == 0 else "right"),
                 size="small", gap=4)
     a.caption = "the second difference"
 

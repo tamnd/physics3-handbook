@@ -99,7 +99,7 @@ A profile of dye in a gel, on $0 \le x \le L$ with the ends held at zero, is mea
 ## Spreading and thermal waves
 
 ::: exercise exr:pde-daily-wave {level=2 kind=data}
-The same station also records a daily wave. @fig:pde-exr-daily shows the summer of 2024 at Lincoln, from 1 June to 31 August, with the mean of each day taken away. A fit of a daily cosine gives the swings \qty{2.62}{K}, \qty{1.045}{K} and \qty{0.69}{K} at \qty{5}{cm}, \qty{10}{cm} and \qty{20}{cm}, with the peaks at 16.0, 19.0 and 20.6 hours local time. (a) Between \qty{10}{cm} and \qty{20}{cm}, find the skin depth of the daily wave from the fall of the swing and again from the lag. Find $D$ from each. (b) Do the same between \qty{5}{cm} and \qty{10}{cm}. (c) The yearly fit gave $d = \qty{4.2}{m}$. What daily skin depth does it predict? Which layer of soil agrees with it, and why might the top layer not?
+The same station also records a daily wave. @fig:pde-exr-daily shows the summer of 2024 at Lincoln, from 1 June to 31 August, with the mean of each day taken away. A fit of a daily cosine gives the swings \qty{2.62}{K}, \qty{1.045}{K} and \qty{0.69}{K} at \qty{5}{cm}, \qty{10}{cm} and \qty{20}{cm}. The peaks come at 16.0, 19.0 and 20.6 hours local time. (a) Between \qty{10}{cm} and \qty{20}{cm}, find the skin depth of the daily wave from the fall of the swing and again from the lag. Find $D$ from each. (b) Do the same between \qty{5}{cm} and \qty{10}{cm}. (c) The yearly fit gave $d = \qty{4.2}{m}$. What daily skin depth does it predict? Which layer of soil agrees with it, and why might the top layer not?
 :::
 
 ::: figure fig:pde-exr-daily {fig=f4-06-exr-daily width=1}

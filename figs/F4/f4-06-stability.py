@@ -43,13 +43,13 @@ def stability(a, b, c):
     a.label(f(-20, 3.4), "r = 0.45", pos="below right", size="small", gap=6, color="accent")
     a.caption = "stable"
 
-    g = ph.Frame(b, (-20, 20), (-2.5, 3.3), box=(0, 0, 1.4, 1.3))
+    g = ph.Frame(b, (-20, 20), (-2.5, 3.9), box=(0, 0, 1.4, 1.3))
     g.axes("i", "u", "", "10^4\\,K", xticks=[-20, 0, 20], yticks=[-2, 0, 2], grid=False, yat=-20, xat=-2.5)
     b.path([g(-20, 0), g(20, 0)], color="light", width=style.GRID)
     g.curve((I.astype(float), U55 / 1e4), color="ink", width=style.CTRL)
     for i, v in zip(I, U55):
         g.point(float(i), float(v) / 1e4, r=1.4)
-    b.label(g(20, 3.3), "r = 0.55", pos="below left", size="small", gap=6)
+    b.label(g(20, 3.9), "r = 0.55", pos="below left", size="small", gap=6)
     b.caption = "unstable"
 
     h = ph.Frame(c, (0, 0.7), (0, 2), box=(0, 0, 1.4, 1.3))

@@ -180,7 +180,7 @@ Với $u_0 = 0$, chỉ còn lại tích phân trong @eq:pde-dalembert. Dùng @fi
 :::
 
 ::: solution exr:pde-laplace-test
-(a) Mọi đạo hàm cấp hai của hàm tuyến tính đều bằng không. (b) $u_{xx} = 6x$ và $u_{yy} = -6x$, triệt tiêu nhau. Đó là phần thực của $z^3$. (c) $u_{xx} = 6x - 6y$ và $u_{yy} = 0$, nên $\nabla^2 u = 6x - 6y$, khác không ở ngoài đường thẳng $y = x$. (d) $u_{xx} = e^x\cos y$ và $u_{yy} = -e^x\cos y$, triệt tiêu nhau. Đó là phần thực của $e^z$. (e) $u_{xx} + u_{yy} + u_{zz} = 2 + 2 - 4 = 0$.
+(a) Mọi đạo hàm bậc hai của hàm tuyến tính đều bằng không. (b) $u_{xx} = 6x$ và $u_{yy} = -6x$, triệt tiêu nhau. Đó là phần thực của $z^3$. (c) $u_{xx} = 6x - 6y$ và $u_{yy} = 0$, nên $\nabla^2 u = 6x - 6y$, khác không ở ngoài đường thẳng $y = x$. (d) $u_{xx} = e^x\cos y$ và $u_{yy} = -e^x\cos y$, triệt tiêu nhau. Đó là phần thực của $e^z$. (e) $u_{xx} + u_{yy} + u_{zz} = 2 + 2 - 4 = 0$.
 :::
 
 ::: answer exr:pde-heated-slab
@@ -229,7 +229,7 @@ $$ p = \frac{4k \times \qty{3}{K}}{r^2} = \frac{4 \times \qty{50}{W/(m.K)} \time
 :::
 
 ::: solution exr:pde-count-conditions
-(a) Sợi dây tuân theo phương trình sóng, cấp hai theo thời gian, nên cần hình dạng và vận tốc lúc đầu. Vận tốc bằng không, vì dây được thả ra từ trạng thái đứng yên. Hai đầu cố định là điều kiện giá trị. (b) Phương trình truyền nhiệt cần một phân bố lúc đầu, nhiệt độ phòng ở mọi nơi. Nước sôi giữ đầu của nó ở \qty{100}{°C}, điều kiện giá trị, và lớp xốp chặn thông lượng, điều kiện thông lượng. (c) Bức tường ở trạng thái dừng tuân theo phương trình Laplace và không cần điều kiện ban đầu. Mỗi mặt trao đổi nhiệt với không khí theo @eq:pde-robin, điều kiện hỗn hợp. (d) Thế điện trong vùng không có điện tích tuân theo phương trình Laplace. Các vách cố định giá trị của nó, và @sec:pde-conditions chứng tỏ rằng chúng xác định thế ở bên trong.
+(a) Sợi dây tuân theo phương trình sóng, bậc hai theo thời gian, nên cần hình dạng và vận tốc lúc đầu. Vận tốc bằng không, vì dây được thả ra từ trạng thái đứng yên. Hai đầu cố định là điều kiện giá trị. (b) Phương trình truyền nhiệt cần một phân bố lúc đầu, nhiệt độ phòng ở mọi nơi. Nước sôi giữ đầu của nó ở \qty{100}{°C}, điều kiện giá trị, và lớp xốp chặn thông lượng, điều kiện thông lượng. (c) Bức tường ở trạng thái dừng tuân theo phương trình Laplace và không cần điều kiện ban đầu. Mỗi mặt trao đổi nhiệt với không khí theo @eq:pde-robin, điều kiện hỗn hợp. (d) Thế điện trong vùng không có điện tích tuân theo phương trình Laplace. Các vách cố định giá trị của nó, và @sec:pde-conditions chứng tỏ rằng chúng xác định thế ở bên trong.
 :::
 
 ::: answer exr:pde-wall-air
