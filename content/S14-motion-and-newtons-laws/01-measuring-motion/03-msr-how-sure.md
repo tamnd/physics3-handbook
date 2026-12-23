@@ -21,7 +21,7 @@ The end at zero needs a reading too. If the other end of the pencil is not exact
 When you time a runner by hand, you press the button a little after the start and a little after the finish. The delay is your reaction time, and it changes from one try to the next. So twenty people who time the same run get twenty different times. @fig:msr-dot-plot shows twenty such times of one run of \qty{100}{m}, as dots on a time axis.
 
 ::: figure fig:msr-dot-plot {fig=s14-01-dot-plot width=0.9 interactive=msr-spread}
-A dot plot of 20 hand times of the same 100 m run, from 20 phone stopwatches (simulated readings). Each dot is one time; dots with the same value stack. The line marks the mean, \qty{14.375}{s}, and the bracket marks the range, from \qty{14.27}{s} to \qty{14.52}{s}. On the site each click adds one more simulated time.
+A dot plot of 20 hand times of the same 100 m run, from 20 phone stopwatches (simulated readings). Each dot is one time; dots with the same value stack. The line marks the mean, \qty{14.375}{s}, and the bracket marks the range, from \qty{14.27}{s} to \qty{14.52}{s}. On the site a slider sets how many simulated times are shown, from 1 to 40.
 :::
 
 From a set of repeated readings you get two numbers:

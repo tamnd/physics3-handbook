@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/06-fresnel/solutions.md
-source_hash: "2b6759d6"
+source_hash: "a899e761"
 translator: agent
 reviewed_by: ""
 ---
@@ -322,7 +322,7 @@ là công thức cho $m + 1$ bề mặt.
 
 (b) $n_1\sin\theta_1 = 1{,}52 \times 0{,}70711 = 1{,}07480$, nên $\kappa = (2\pi/\qty{550}{nm}) \times \sqrt{1{,}07480^2 - 1} = (2\pi/\qty{550}{nm}) \times 0{,}39396$. Khi đó $1/\kappa = \qty{222}{nm}$.
 
-(c) $2\kappa d = 2 \times \qty{50000}{nm}/\qty{222}{nm} = 450$, nên $T \approx e^{-450}$. Ngay cả khe \qty{0.5}{\micro m} cũng cho qua chưa tới 1 phần trăm. Các rãnh phản xạ toàn phần và trông sáng. Các đường vân đưa ánh sáng vào da, nơi ánh sáng bị tán xạ và hấp thụ, nên chúng trông tối.
+(c) $2\kappa d = 2 \times \qty{50000}{nm}/\qty{222}{nm} = 450$, nên $T \approx e^{-450}$. Ngay cả khe \qty{0.5}{\micro m} cũng chỉ cho qua vài phần trăm, vì $e^{-4{,}5} = 0{,}011$ và $T_0$ nằm giữa 1 và 4. Các rãnh phản xạ toàn phần và trông sáng. Các đường vân đưa ánh sáng vào da, nơi ánh sáng bị tán xạ và hấp thụ, nên chúng trông tối.
 :::
 
 ## Thực hành: góc Brewster từ màn hình

@@ -318,7 +318,7 @@ In (b), treat the first $m$ surfaces as one layer and the new surface as the sec
 
 (b) $n_1\sin\theta_1 = 1.52 \times 0.70711 = 1.07480$, so $\kappa = (2\pi/\qty{550}{nm}) \times \sqrt{1.07480^2 - 1} = (2\pi/\qty{550}{nm}) \times 0.39396$. Then $1/\kappa = \qty{222}{nm}$.
 
-(c) $2\kappa d = 2 \times \qty{50000}{nm}/\qty{222}{nm} = 450$, so $T \approx e^{-450}$. Even a gap of \qty{0.5}{\micro m} passes less than 1 percent. The valleys reflect totally and look bright. The ridges take the light into the skin, where it scatters and is absorbed, so they look dark.
+(c) $2\kappa d = 2 \times \qty{50000}{nm}/\qty{222}{nm} = 450$, so $T \approx e^{-450}$. Even a gap of \qty{0.5}{\micro m} passes only a few percent, since $e^{-4.5} = 0.011$ and $T_0$ is between 1 and 4. The valleys reflect totally and look bright. The ridges take the light into the skin, where it scatters and is absorbed, so they look dark.
 :::
 
 ## Lab: Brewster's angle from a screen

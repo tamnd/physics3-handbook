@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/notes.md
-source_hash: "71fcb781"
+source_hash: "e40d9b04"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,13 +24,17 @@ Năm 1848 Henry Wilbraham tính các tổng riêng phần của chuỗi của m�
 Hermann von Helmholtz giải thích âm sắc của một nốt nhạc bằng độ mạnh của các hoạ âm [@helmholtz1885]. Ông tính năng lượng trong từng mode của dây được gảy hay gõ tại một điểm cho trước. Ông chỉ ra vì sao mode có nút tại điểm ấy thì vắng mặt. Ông cũng bàn về chỗ búa đàn piano gõ vào dây, trong khoảng một phần bảy tới một phần chín chiều dài dây. Chỗ ấy làm yếu các hoạ âm thứ bảy và thứ chín vốn nghe chói tai. @exr:sep-struck đi theo lập luận của ông với các con số của một dây guitar.
 :::
 
+::: note {for=history}
+Tấm ở @sec:sep-plate là bài toán đầu tiên mà Fourier giải bằng chuỗi trong cuốn sách của ông [@fourier1822]. Ông xét một tấm kéo dài vô tận, với đáy giữ nóng và hai cạnh dài giữ lạnh, tức dải dài của chương này. Ông tìm ra chuỗi của @eq:sep-plate và lấy tổng của nó thành hàm arctan của @exr:sep-strip-closed. Cái vành, quả cầu và khối lập phương đến sau. Tấm ở trạng thái dừng không cần đến thời gian, và chuỗi của nó có một dạng đóng để đối chiếu.
+:::
+
 ## Đi tiếp đến đâu
 
-Chương này tách phương trình truyền nhiệt và phương trình sóng trên một đoạn thành các mode, rồi khớp trạng thái lúc đầu bằng chuỗi sin hay chuỗi cosin. Các bước ấy dùng được cho tấm phẳng và mặt trống, nơi các mode là tích các hàm sin theo hai hướng. Chương 8 cho thấy vì sao các mode luôn trực giao: chúng là nghiệm của một bài toán Sturm-Liouville. Trên mặt cầu, cùng phép tách ấy cho các đa thức Legendre và các hàm điều hoà cầu của Chương 9. Trên đĩa tròn, nó cho các hàm Bessel của Chương 10. Ở Q1, các mode của hạt trong hộp chính là các hàm sin của chương này. Các mức năng lượng ở đó tăng theo $n^2$, như các tốc độ trên thanh. Ở T1, mode chậm nhất quyết định thời gian một vật cần để đạt tới nhiệt độ của môi trường xung quanh.
+Chương này tách phương trình truyền nhiệt và phương trình sóng trên một đoạn thành các mode, rồi khớp trạng thái lúc đầu bằng chuỗi sin hay chuỗi cosin. Các bước ấy dùng được cho mặt trống, nơi các mode là tích các hàm sin theo hai hướng, như trên tấm phẳng. Chương 8 cho thấy vì sao các mode luôn trực giao: chúng là nghiệm của một bài toán Sturm-Liouville. Trên mặt cầu, cùng phép tách ấy cho các đa thức Legendre và các hàm điều hoà cầu của Chương 9. Trên đĩa tròn, nó cho các hàm Bessel của Chương 10. Ở Q1, các mode của hạt trong hộp chính là các hàm sin của chương này. Các mức năng lượng ở đó tăng theo $n^2$, như các tốc độ trên thanh. Ở T1, mode chậm nhất quyết định thời gian một vật cần để đạt tới nhiệt độ của môi trường xung quanh.
 
 ## Dữ liệu
 
-Thanh nhôm có $k = \qty{237}{W/(m.K)}$, $\rho = \qty{2700}{kg/m^3}$ và $c_p = \qty{897}{J/(kg.K)}$, gần nhiệt độ phòng, lấy từ sổ tay CRC [@haynes2016]. Từ đó $D = \qty{9.79e-5}{m^2/s}$. Đồng có $D = \qty{1.16e-4}{m^2/s}$, như ở Chương 6, còn thép có $D = \qty{4.0e-6}{m^2/s}$, một giá trị tròn cho thép không gỉ. Hệ số khuếch tán thật của một hợp kim có thể khác \qty{10}{\%} hoặc hơn. Các số đọc của @fig:sep-opening và của các bài tập tính từ chuỗi trong bài, với lớp xốp hoàn hảo và tiếp xúc hoàn hảo với nước. Dây guitar là dây E bằng thép trơn của Chương 6.
+Thanh nhôm có $k = \qty{237}{W/(m.K)}$, $\rho = \qty{2700}{kg/m^3}$ và $c_p = \qty{897}{J/(kg.K)}$, gần nhiệt độ phòng, lấy từ sổ tay CRC [@haynes2016]. Từ đó $D = \qty{9.79e-5}{m^2/s}$. Đồng có $D = \qty{1.16e-4}{m^2/s}$, như ở Chương 6, còn thép có $D = \qty{4.0e-6}{m^2/s}$, một giá trị tròn cho thép không gỉ. Hệ số khuếch tán thật của một hợp kim có thể khác \qty{10}{\%} hoặc hơn. Các số đọc của @fig:sep-opening và của các bài tập tính từ chuỗi trong bài, với lớp xốp hoàn hảo và tiếp xúc hoàn hảo với nước. Dây guitar là dây E bằng thép trơn của Chương 6. Các số đọc của bài thực hành lấy từ mô hình có mất nhiệt, có thêm độ lệch, độ trễ, nhiễu và các bước \qty{0.0625}{°C} của DS18B20, theo tài liệu kĩ thuật của nó [@maxim2019ds18b20]. Độ mất nhiệt $\beta = \qty{9.0e-4}{s^{-1}}$ gần với độ mất nhiệt của một ống xốp dày \qty{2}{cm} quanh một thanh \qty{10}{mm}.
 
 ## Các sách khác
 

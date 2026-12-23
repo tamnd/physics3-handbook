@@ -43,7 +43,8 @@ def quarter_fig(a, b):
     f.curve(([0, 30], [20, 20]), color="ink", width=style.VECTOR, dash="dashed")
     for m in MINS:
         f.curve((XC, PROF[m]), color="accent" if m == 6 else "ink", width=style.CURVE if m == 6 else style.VECTOR)
-    for m in (1, 6, 24):
+    a.label(f(25.5, float(PROF[1][1020])), "1\\,\\mathrm{min}", pos="above", size="small", gap=3)
+    for m in (6, 24):
         a.label(f(30, float(PROF[m][-1])), f"{m}\\,\\mathrm{{min}}", pos="right", size="small",
                 color="accent" if m == 6 else "ink", gap=2)
     a.caption = "the profiles"

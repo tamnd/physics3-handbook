@@ -1,0 +1,7 @@
+title: The hydrogen spectrum and the Bohr model
+budget: 54
+concepts: [line-spectrum-of-hydrogen, rydberg-formula, ritz-combination-principle, stationary-state, bohr-model, bohr-radius, energy-level, ground-state, excited-state, ionization-energy, rydberg-constant]
+figures: [q1-08-opening, q1-08-series, q1-08-ritz, q1-08-orbits, q1-08-levels, q1-08-correspondence, q1-08-rydberg-history]
+sims: []
+data: [nist-h-lines, codata-rydberg]
+sources: [kramida2026, balmer1885, rydberg1890, ritz1908, paschen1908, bohr1913, hoglund1965, mohr2025, tiesinga2021, parthey2011, pohl2010, krane2019, eisberg1985]

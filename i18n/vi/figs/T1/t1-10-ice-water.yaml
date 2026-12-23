@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-10-ice-water.py in Vietnamese.
+'ice': 'nước đá'
+'water': 'nước'
+'melting point': 'điểm nóng chảy'
+'A graph of the Gibbs energy of one kilogram, from minus 80 to 80 kilojoules, against the temperature from minus 20 to 20 degrees Celsius. Two straight lines fall from left to right and cross at 0 degrees. The line of water falls faster than the line of ice. To the left of the crossing the line of ice is lower, to the right the line of water is lower, and the lower line is drawn strong on each side.': 'Đồ thị năng lượng Gibbs của một kilôgam, từ âm 80 tới 80 kilôjun, theo nhiệt độ từ âm 20 tới 20 độ C. Hai đường thẳng đi xuống từ trái sang phải và cắt nhau tại 0 độ. Đường của nước xuống nhanh hơn đường của nước đá. Bên trái giao điểm, đường của nước đá thấp hơn, bên phải thì đường của nước thấp hơn, và ở mỗi phía đường thấp hơn được vẽ đậm.'

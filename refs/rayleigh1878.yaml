@@ -1,0 +1,9 @@
+key: rayleigh1878
+type: book
+authors: ["John William Strutt, Lord Rayleigh"]
+title: The Theory of Sound, Volume 2
+publisher: Macmillan
+address: London
+year: 1878
+open: true
+note: The second volume of the treatise, now in the public domain. It treats sound in air, pipes and resonators. Chapter XVI, on the theory of resonators, takes the air in the neck as a mass and the air in the body as a spring, and puts the correction for an open end set in a wide wall between pi/4 and 0.82 of the radius. B1 Chapter 9 uses it for the note of a bottle and the inner end correction of its neck.
