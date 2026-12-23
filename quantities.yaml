@@ -315,6 +315,119 @@
   unit: 1
   home: F1/01-fermi-problems
 
+# F1 chapter 11, Estimation with physics
+
+- symbol: F
+  name: force of a surface on an edge
+  dim: M L T^-2
+  unit: N
+  home: F1/11-physics-estimates
+- symbol: \gamma
+  name: surface tension of a liquid
+  dim: M T^-2
+  unit: N/m
+  home: F1/11-physics-estimates
+- symbol: L
+  name: length of an edge or size of a drop
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: \mathrm{Bo}
+  name: Bond number
+  dim: 1
+  unit: 1
+  home: F1/11-physics-estimates
+- symbol: \rho
+  name: density of a liquid, of rock or of a solid
+  dim: M L^-3
+  unit: kg/m^3
+  home: F1/11-physics-estimates
+- symbol: g
+  name: gravity at the surface of a body
+  dim: L T^-2
+  unit: m/s^2
+  home: F1/11-physics-estimates
+- symbol: m
+  name: mass of an insect or of a drop
+  dim: M
+  unit: kg
+  home: F1/11-physics-estimates
+- symbol: r
+  name: radius of a tip or of a region
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: V
+  name: volume of a drop
+  dim: L^3
+  unit: m^3
+  home: F1/11-physics-estimates
+- symbol: p
+  name: pressure at the base of a column
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F1/11-physics-estimates
+- symbol: h
+  name: height of a column or a mountain
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: \sigma_\mathrm{y}
+  name: yield stress of rock
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F1/11-physics-estimates
+- symbol: h_\mathrm{max}
+  name: highest column that does not crush its base
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: G
+  name: constant of gravitation
+  dim: L^3 M^-1 T^-2
+  unit: m^3/(kg s^2)
+  home: F1/11-physics-estimates
+- symbol: M
+  name: mass of a body of the solar system
+  dim: M
+  unit: kg
+  home: F1/11-physics-estimates
+- symbol: R
+  name: radius of a body of the solar system
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: R_\mathrm{round}
+  name: radius at which a body becomes round
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: d
+  name: distance between atoms in a solid
+  dim: L
+  unit: m
+  home: F1/11-physics-estimates
+- symbol: A
+  name: mass number
+  dim: 1
+  unit: 1
+  home: F1/11-physics-estimates
+- symbol: E_\mathrm{b}
+  name: energy of the bonds of one atom
+  dim: M L^2 T^-2
+  unit: J
+  home: F1/11-physics-estimates
+- symbol: B
+  name: bulk modulus
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F1/11-physics-estimates
+- symbol: c
+  name: speed of sound in a solid
+  dim: L T^-1
+  unit: m/s
+  home: F1/11-physics-estimates
+
 # F3 Mathematical Methods for Physics I
 
 - symbol: r
@@ -4867,6 +4980,97 @@
   dim: M^-1 T^-1
   unit: Bq/kg
   home: Q1/07-radioactivity
+# Q1 Modern Physics, chapter 8
+- symbol: '\tilde{\nu}'
+  name: wave number of a line in vacuum
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: '\lambda_\mathrm{vac}'
+  name: wavelength in vacuum
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: 'n_\mathrm{air}'
+  name: refractive index of air
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: 'R_\mathrm{H}'
+  name: Rydberg constant of hydrogen
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: B
+  name: Balmer constant
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: m
+  name: whole number of the lower level of a line
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: n
+  name: principal quantum number
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: k
+  name: whole number of a third level
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: T_n
+  name: term of the level n
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: T_m
+  name: term of the level m
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: T_k
+  name: term of the level k
+  dim: L^-1
+  unit: 1/m
+  home: Q1/08-bohr-model
+- symbol: n_i
+  name: principal quantum number of the first level of a jump
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: n_f
+  name: principal quantum number of the last level of a jump
+  dim: 1
+  unit: 1
+  home: Q1/08-bohr-model
+- symbol: E_n
+  name: energy of the level n
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/08-bohr-model
+- symbol: r_n
+  name: radius of the orbit n
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
+- symbol: v_n
+  name: speed of the electron on the orbit n
+  dim: L T^-1
+  unit: m/s
+  home: Q1/08-bohr-model
+- symbol: f_n
+  name: orbit frequency of the orbit n
+  dim: T^-1
+  unit: Hz
+  home: Q1/08-bohr-model
+- symbol: 'r_\mathrm{p}'
+  name: charge radius of the proton
+  dim: L
+  unit: m
+  home: Q1/08-bohr-model
 
 # T1 Thermal Physics
 - symbol: T

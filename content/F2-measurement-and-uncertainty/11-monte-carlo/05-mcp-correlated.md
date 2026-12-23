@@ -28,10 +28,14 @@ The coin of @ex:cov-coin has $D = \qty{21.21}{mm}$, $H = \qty{1.95}{mm}$ and $m 
 
 @tbl:mcp-coin gives $10^6$ trials for each way of drawing. The normal pairs with $r = 0.941$ reproduce the law with the covariance, 0.05254 g/cm³, and the independent pairs the law without it. The shared zero gives the same $u$ as the correlated pairs, 0.05251 g/cm³, so the two ways agree on the standard uncertainty. Do they also agree on the interval? They do not. With the zero drawn as a rectangle, the 95 percent interval is $\pm 0.090$ g/cm³ about the mean. That is 12 percent shorter than the $\pm 0.103$ g/cm³ of the normal pairs.
 
-The reason is the shape. The zero dominates the budget, and its rectangle passes through to $\rho$, whose 95 percent interval is then about $\pm 1.72\,u$ rather than $\pm 1.96\,u$. The normal pairs keep only $r$ and so lose the shape (@fig:mcp-coin). Both give the right $u$, but only the model of the shared zero gives the right interval.
+The reason is the shape. The zero dominates the budget, and its rectangle passes through to $\rho$, whose 95 percent interval is then about $\pm 1.72\,u$ rather than $\pm 1.96\,u$. The normal pairs keep only $r$ and so lose the shape (@fig:mcp-coin-rho). Both give the right $u$, but only the model of the shared zero gives the right interval.
 
 ::: figure fig:mcp-coin {fig=f2-11-coin width=1}
-The coin of Chapter 7 by simulation. (a) 2000 simulated normal pairs of $D - \qty{21.21}{mm}$ and $H - \qty{1.95}{mm}$ with $r = 0.941$, from $-0.045$ mm to $+0.045$ mm on both axes. They form an ellipse of points along the rising diagonal. (b) 2000 simulated pairs from the shared zero and the two readings as rectangles. They form a narrow band along the same diagonal, with straight edges ending at $\pm 0.025$ mm. (c) The histograms of $\rho$ from $10^6$ simulated trials of each way, drawn as densities from 7.0 g/cm³ to 7.5 g/cm³. The normal pairs give a bell, the shared zero a flatter shape with steeper sides, and the independent pairs a narrower bell. Bars under the histograms mark the three 95 percent intervals of @tbl:mcp-coin.
+The coin of Chapter 7 by simulation. (a) 2000 simulated normal pairs of $D - \qty{21.21}{mm}$ and $H - \qty{1.95}{mm}$ with $r = 0.941$, from $-0.045$ mm to $+0.045$ mm on both axes. They form an ellipse of points along the rising diagonal. (b) 2000 simulated pairs from the shared zero and the two readings as rectangles. They form a narrow band along the same diagonal, with straight edges ending at $\pm 0.025$ mm.
+:::
+
+::: figure fig:mcp-coin-rho {fig=f2-11-coin-rho width=1}
+The density of the coin from the trials of @fig:mcp-coin. The histograms of $\rho$ from $10^6$ simulated trials of each way, drawn as densities from 7.0 g/cm³ to 7.5 g/cm³. The normal pairs give a bell, the shared zero a flatter shape with steeper sides, and the independent pairs a narrower bell. Bars under the histograms mark the three 95 percent intervals of @tbl:mcp-coin.
 :::
 
 ::: check chk:mcp-correlated

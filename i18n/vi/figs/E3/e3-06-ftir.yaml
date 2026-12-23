@@ -1,0 +1,8 @@
+# The labels of figs/E3/e3-06-ftir.py in Vietnamese.
+'incident': 'ánh sáng tới'
+'reflected': 'phản xạ'
+'transmitted': 'truyền qua'
+'evanescent wave': 'sóng phù du'
+'(a)~the two prisms': '(a)~hai lăng kính'
+'(b)~the transmittance': '(b)~độ truyền qua'
+'Two panels. (a) Two right-angled glass prisms seen from the side, their long faces parallel with a narrow gap of width d between them. Light of 632.8 nanometres enters the first prism from the left and meets the long face at 45 degrees. Most of it reflects down and leaves through the bottom. A shaded profile in the gap shows the evanescent field dying away from the first face; it still reaches the second prism, and a thinner beam goes on to the right through it. (b) A graph of the transmittance, from 0 to 1, against the width d of the gap, from 0 to 1000 nanometres. T p and T s both fall from 1, T p above T s. Dots on T s mark 73 percent at 100 nanometres and 8 percent at 400 nanometres.': 'Hai hình. (a) Hai lăng kính thủy tinh vuông góc nhìn từ bên cạnh, các mặt dài song song với nhau, giữa chúng là một khe hẹp có bề rộng d. Ánh sáng bước sóng 632,8 nanômét đi vào lăng kính thứ nhất từ bên trái và gặp mặt dài dưới góc 45 độ. Phần lớn ánh sáng phản xạ xuống dưới và ra qua mặt đáy. Một đường bao tô bóng trong khe cho thấy trường phù du tắt dần từ mặt thứ nhất; nó vẫn chạm tới lăng kính thứ hai, và một chùm mảnh hơn đi tiếp sang phải qua lăng kính này. (b) Đồ thị độ truyền qua, từ 0 đến 1, theo bề rộng d của khe, từ 0 đến 1000 nanômét. T p và T s đều giảm từ 1, T p nằm trên T s. Các chấm trên T s đánh dấu 73 phần trăm tại 100 nanômét và 8 phần trăm tại 400 nanômét.'

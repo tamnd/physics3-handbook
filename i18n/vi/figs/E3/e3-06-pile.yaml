@@ -1,0 +1,9 @@
+# The labels of figs/E3/e3-06-pile.py in Vietnamese.
+'unpolarized': 'không phân cực'
+'mostly p': 'chủ yếu là p'
+'s only': 'chỉ có s'
+'with bounces': 'có phản xạ qua lại'
+'without bounces': 'không phản xạ qua lại'
+'(a)~four plates': '(a)~bốn tấm'
+'(b)~degree of polarization': '(b)~độ phân cực'
+'Two panels. (a) Four thin glass plates seen from the side, tilted so that a horizontal beam meets each at 56.6 degrees from its normal. Unpolarized light comes in from the left, marked by double arrows for p light and dots for s light. The light that passes on the right carries all of the p light and fewer dots. At each of the eight surfaces a thin beam of s light, marked by dots only, reflects up and to the right. (b) A graph of the degree of polarization P of the light that passes, from 0 to 1, against the number of plates N, from 0 to 20. With the bounces between the plates, the dots rise slowly, through 0.65 at ten plates, which is marked. Without the bounces, a dashed curve rises much faster toward 1.': 'Hai hình. (a) Bốn tấm thủy tinh mỏng nhìn từ bên cạnh, đặt nghiêng để một chùm sáng nằm ngang gặp mỗi tấm dưới góc 56,6 độ so với pháp tuyến. Ánh sáng không phân cực đi vào từ bên trái, được đánh dấu bằng các mũi tên hai đầu cho ánh sáng p và các chấm cho ánh sáng s. Ánh sáng đi qua ở bên phải mang toàn bộ ánh sáng p và ít chấm hơn. Tại mỗi mặt trong tám mặt, một chùm mảnh ánh sáng s, chỉ được đánh dấu bằng các chấm, phản xạ lên trên và sang phải. (b) Đồ thị độ phân cực P của ánh sáng đi qua, từ 0 đến 1, theo số tấm N, từ 0 đến 20. Khi có phản xạ qua lại giữa các tấm, các chấm tăng chậm, qua 0,65 tại mười tấm, điểm này được đánh dấu. Khi không có phản xạ qua lại, một đường nét đứt tăng nhanh hơn nhiều về phía 1.'

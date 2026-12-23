@@ -5494,6 +5494,33 @@ entries:
     home: E3
     source: university textbooks
     note: the older name of Brewster angle
+  - en: Fresnel rhomb
+    vi: khối thoi Fresnel
+    home: E3
+    source: university textbooks
+    note: a glass block that makes circular light by two total internal reflections
+  - en: frustrated total internal reflection
+    vi: phản xạ toàn phần bị cản trở
+    home: E3
+    source: translation of the English term
+  - en: decay length
+    vi: độ dài suy giảm
+    home: E3
+    source: translation of the English term
+    note: the distance in which the evanescent field falls by the factor e
+  - en: pile of plates
+    vi: chồng bản kính
+    home: E3
+    source: translation of the English term
+  - en: Brewster window
+    vi: cửa sổ Brewster
+    home: E3
+    source: university textbooks
+  - en: phase shift
+    vi: độ dịch pha
+    home: E3
+    source: university textbooks
+    note: the phase that reflection adds to a wave; not độ lệch pha, the phase difference of two waves
   # F4, chapter 1
   - en: analytic function
     vi: hàm giải tích
@@ -5656,6 +5683,30 @@ entries:
     home: F4
     source: Vietnamese mathematics textbooks
     note: a problem with an answer, only one, that changes little when the data change little (Hadamard)
+  # A1 chapter 11, sections 01 to 03 and index (part A)
+  - en: Cepheid variable
+    vi: sao biến quang Cepheid
+    home: A1
+    source: university textbooks
+    note: a giant or supergiant star that swells and shrinks with a fixed period; short form "sao Cepheid"
+  - en: standard candle
+    vi: ngọn nến chuẩn
+    home: A1
+    source: university textbooks
+    note: an object of known luminosity, whose flux gives its distance
+  - en: spiral galaxy
+    vi: thiên hà xoắn ốc
+    home: A1
+    source: university textbooks
+  - en: elliptical galaxy
+    vi: thiên hà elip
+    home: A1
+    source: university textbooks
+  - en: Local Group
+    vi: Nhóm Địa phương
+    home: A1
+    source: university textbooks
+    note: the group of galaxies to which our Galaxy and Andromeda belong
   - en: separation of variables
     vi: phương pháp tách biến
     home: F4

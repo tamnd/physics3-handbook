@@ -1,0 +1,7 @@
+# Licence of the data
+
+NIST serves the CODATA recommended values on its Reference on Constants, Units, and Uncertainty (https://physics.nist.gov/cuu/). They are Standard Reference Data, and NIST asks users to cite them. Under the Standard Reference Data Act (15 U.S.C. 290e) NIST can keep a copyright on its databases. NIST also serves the reports of the adjustments of 1969 to 2014 as PDFs. The journals that printed these reports and the older reviews keep their copyright on the text. The papers of Millikan of 1913 and 1917 are in the public domain in the United States. The older reviews and the paper of Bearden were read in scans at the Internet Archive. The SI Brochure is published by the BIPM, and the extract takes from it only two defined numbers.
+
+The extract keeps only values of physical constants, their uncertainties, their units and where they are printed. These are facts, and facts are not under copyright. The findings of Henrion and Fischhoff and of Bailey are short summaries in plain words, with page numbers. No text, table layout or figure of any source is copied.
+
+The files of `extract/` are under the licence of the book (LICENSE). `fetch.py` and `SHA256SUMS` are under the code licence of this repository (LICENSE-CODE). The source files are not in the repository. `fetch.py` keeps the SHA-256 sum of each file as it was read. `python fetch.py --compare` downloads the files again, checks their sums and compares the NIST lists with the table.

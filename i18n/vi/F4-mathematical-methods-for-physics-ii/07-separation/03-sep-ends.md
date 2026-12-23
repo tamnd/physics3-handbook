@@ -1,7 +1,7 @@
 ---
 title: Đầu nóng và đầu cách nhiệt
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/03-sep-ends.md
-source_hash: "c9c0fc8c"
+source_hash: "d45d99af"
 translator: agent
 reviewed_by: ""
 ---
@@ -62,7 +62,7 @@ Mode thứ hai nhanh gấp chín lần, với \qty{41.4}{s}, và sau ba phút n�
 
 Đỉnh thanh cách nước chưa tới \qty{1}{K} khi $(\qty{200}{K}/\pi)\,e^{-t/\tau_1} = \qty{1}{K}$, tức là
 $$ t = \tau_1 \ln 63.662 = \qty{1547.5}{s} = \qty{25.8}{min} . $$
-Đó là câu trả lời cho câu hỏi ở đầu chương. Thanh quên lúc đầu của nó vì mọi mode trừ mode đầu đều mất sau vài phút, và mode đầu quyết định thời gian. Một thanh thật cũng mất một ít nhiệt qua lớp xốp, nên đỉnh của nó dừng lại thấp hơn \qty{70}{°C} một chút. Bài thực hành cũng khớp cả phần mất mát này.
+Đó là câu trả lời cho câu hỏi ở đầu chương. Thanh quên lúc đầu của nó vì mọi mode trừ mode đầu đều mất sau vài phút, và mode đầu quyết định thời gian. Một thanh thật cũng mất nhiệt qua lớp xốp, nên đỉnh của nó dừng lại dưới \qty{70}{°C}, thấp hơn chừng \qty{15}{K} trong bài thực hành ở @sec:sep-rod-lab. Bài thực hành cũng khớp cả phần mất mát này.
 
 ::: figure fig:sep-quarter {fig=f4-07-quarter width=1}
 Thanh của @fig:sep-opening, với đầu dưới ở \qty{70}{°C} và đỉnh cách nhiệt. (a) Nhiệt độ dọc thanh tại $t = 0$ (nét đứt), \qty{1}{min}, \qty{3}{min}, \qty{6}{min} (màu nhấn), \qty{12}{min} và \qty{24}{min}. Phân bố nào cũng nằm ngang ở đỉnh. (b) Khoảng cách $\qty{70}{°C} - T$ ở bốn cảm biến trên thang logarit. Sau vài phút bốn đường song song, với độ dốc $-1/\tau_1$ và $\tau_1 = \qty{372.58}{s}$.

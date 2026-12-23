@@ -7,4 +7,4 @@ edition: 2
 year: 1985
 isbn: 978-0-471-86256-7
 open: false
-note: "Builds thermodynamics on the postulate of an entropy S(U, V, N). Further reading for T1 Chapter 8."
+note: "Builds thermodynamics on the postulate of an entropy S(U, V, N). Further reading for T1 Chapter 8. Further reading for T1 Chapter 11, on Maxwell relations and the reduction of derivatives."

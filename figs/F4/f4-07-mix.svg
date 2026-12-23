@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="349.65pt" height="132.82pt" viewBox="0 0 349.65 132.82">
 <!-- figure f4-07-mix from figs/F4/f4-07-mix.py, function mix; fig:sep-mix -->
-<metadata id="m3-figure">{"name": "f4-07-mix", "source": "figs/F4/f4-07-mix.py", "function": "mix", "labels": ["fig:sep-mix"], "sha256": "bd7241a99b80d0f81a459054cc30ff7b3ae5d3ab29efe90a45bf5656bf91c4fd", "alt": "(a) Temperature along a rod 30 centimetres long, zero at both ends. The start (dashed) is a bumpy arch with a highest point near 21 degrees. After 5 seconds (highlighted) the bumps are smaller, after 20 seconds the profile is a smooth arch with a slight flat top, and after 60 seconds it is a lower smooth arch. (b) Bars for the modes 1 to 5 after 5 seconds: 18.95, 0, 4.93, 0 and 1.31 kelvin, each inside a dashed outline of the start weight, 20, 8 and 5 kelvin."}</metadata>
+<metadata id="m3-figure">{"name": "f4-07-mix", "source": "figs/F4/f4-07-mix.py", "function": "mix", "labels": ["fig:sep-mix"], "sha256": "9ea1085147406fcfeace78068584e51f6de96cf6a7d31ec94d2daf961cb52113", "alt": "(a) Temperature along a rod 30 centimetres long, zero at both ends. The start (dashed) is a bumpy arch with a highest point near 21 degrees. After 5 seconds (highlighted) the bumps are smaller, after 20 seconds the profile is a smooth arch with a slight flat top, and after 60 seconds it is a lower smooth arch. (b) Bars for the modes 1 to 5 after 5 seconds: 18.95, 0, 4.93, 0 and 1.31 kelvin, each inside a dashed outline of the start weight, 20, 8 and 5 kelvin."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -219,11 +219,11 @@
 <use xlink:href="#glyph-1-2" x="40.181" y="10.161"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-1-4" x="32.026" y="74.751"/>
-<use xlink:href="#glyph-1-5" x="36.189" y="74.751"/>
+<use xlink:href="#glyph-1-4" x="51.558" y="66.032"/>
+<use xlink:href="#glyph-1-5" x="55.722" y="66.032"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-3" x="41.846" y="74.751"/>
+<use xlink:href="#glyph-2-3" x="61.378" y="66.032"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-6" x="67.185" y="75.1"/>

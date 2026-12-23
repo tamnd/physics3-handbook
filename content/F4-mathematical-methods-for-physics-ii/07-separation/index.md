@@ -12,7 +12,7 @@ The answer is a new way to solve the heat equation of Chapter 6. Guess that the 
 
 The same steps solve a plucked string, where the modes ring instead of fading, and a steady plate with a hot edge. In each case the work splits into two easy parts. An equation in one variable gives the modes, and an integral gives the weight of each mode in the start.
 
-The chapter first finds the modes of a rod with both ends in ice water and the rate of each (@sec:sep-modes). The sine series fits any start, because the modes are orthogonal (@sec:sep-series). Ends held at other temperatures add a steady line to the modes, and insulated ends turn the sines into cosines (@sec:sep-ends). The rod of the opening has one end of each kind, and its slowest mode answers the question above. On a string the modes become notes, and the place of the pluck sets the share of energy in each (@sec:sep-string).
+The chapter first finds the modes of a rod with both ends in ice water and the rate of each (@sec:sep-modes). The sine series fits any start, because the modes are orthogonal (@sec:sep-series). Ends held at other temperatures add a steady line to the modes, and insulated ends turn the sines into cosines (@sec:sep-ends). The rod of the opening has one end of each kind, and its slowest mode answers the question above. On a string the modes become notes, and the place of the pluck sets the share of energy in each (@sec:sep-string). A plate with one hot edge has sines along the edge and sinh into the plate, and its warmth reaches half a width in (@sec:sep-plate). The lab measures a rod with four sensors and separates its diffusivity from the loss through the foam (@sec:sep-rod-lab).
 
 Math 3.0 gives the proofs. Separation of variables and the series solutions of the heat and wave equations are in math3:N9, and the convergence of Fourier series is in math3:N8. Here each series is summed for a real rod or string, and each answer ends with a time or a temperature that you can check.
 
@@ -23,7 +23,9 @@ After this chapter you can:
 - separate the heat equation on a rod into modes, and find the decay rate of each mode;
 - fit a starting profile with a Fourier sine series, using the orthogonality of the modes;
 - handle ends at fixed temperatures with a steady line plus a transient, and insulated ends with cosine modes;
-- solve the plucked string by separation, and share its energy among the modes.
+- solve the plucked string by separation, and share its energy among the modes;
+- solve the Laplace equation in a rectangle with one hot edge;
+- measure the diffusivity and the loss of a rod with four sensors and two fits.
 
 ## Are you ready?
 

@@ -39,7 +39,7 @@ def mix(a, b):
     f.curve((xc, PROF[5]), color="accent", width=style.CURVE)
     f.curve((xc, PROF[20]), color="ink", width=style.VECTOR)
     f.curve((xc, PROF[60]), color="ink", width=style.VECTOR)
-    a.label(f(6, float(PROF[20][240])), "20\\,\\mathrm{s}", pos="below", size="small", gap=2)
+    a.label(f(11, float(PROF[20][440])), "20\\,\\mathrm{s}", pos="below", size="small", gap=5)
     a.label(f(15, float(PROF[60][600])), "60\\,\\mathrm{s}", pos="below", size="small", gap=2)
     a.caption = "the profile"
 

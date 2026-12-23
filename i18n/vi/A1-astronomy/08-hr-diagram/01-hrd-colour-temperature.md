@@ -1,7 +1,7 @@
 ---
 title: Màu và nhiệt độ
 source: content/A1-astronomy/08-hr-diagram/01-hrd-colour-temperature.md
-source_hash: "5a339f4e"
+source_hash: "e16916e0"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Màu của một ngôi sao là tỉ số giữa thông lượng của nó trong 
 $$ B - V = m_B - m_V = -2.5 \log_{10} \frac{F_B}{F_V} + 2.5 \log_{10} \frac{F_{B,0}}{F_{V,0}} , $$ {#eq:hrd-colour-index}
 trong đó $F_B$ và $F_V$ là thông lượng của sao trong hai dải, còn $F_{B,0}$ và $F_{V,0}$ là các điểm không. Các điểm không được chọn sao cho Vega, một sao trắng, có $B - V$ gần bằng 0 [@hoffleit1991]. $B - V$ lớn hơn nghĩa là ít ánh sáng trong $B$ hơn cho mỗi đơn vị ánh sáng trong $V$, tức là sao đỏ hơn.
 
-Khoảng cách bị triệt tiêu khỏi @eq:hrd-colour-index: theo @eq:tel-inverse-square, cả hai thông lượng đều giảm theo $1/d^2$, nên tỉ số của chúng như nhau ở mọi khoảng cách. Vì vậy chỉ số màu thuộc về ngôi sao, giống như nhiệt độ của nó, và không cần thị sai. Nó đi kèm một điều kiện: bụi giữa các sao làm mờ ánh sáng lam mạnh hơn ánh sáng đỏ, nên nó làm một ngôi sao trông đỏ hơn thực tế. Chương 10 sẽ trở lại hiện tượng đỏ hoá này, còn mục này xét các sao đủ gần để bỏ qua nó, trừ một ngoại lệ.
+Sao ở xa có trông đỏ hơn sao ở gần không? Khoảng cách bị triệt tiêu khỏi @eq:hrd-colour-index: theo @eq:tel-inverse-square, cả hai thông lượng đều giảm theo $1/d^2$, nên tỉ số của chúng như nhau ở mọi khoảng cách. Vì vậy chỉ số màu thuộc về ngôi sao, giống như nhiệt độ của nó, và không cần thị sai. Nó đi kèm một điều kiện: bụi giữa các sao làm mờ ánh sáng lam mạnh hơn ánh sáng đỏ, nên nó làm một ngôi sao trông đỏ hơn thực tế. Chương 10 sẽ trở lại hiện tượng đỏ hoá này, còn mục này xét các sao đủ gần để bỏ qua nó, trừ một ngoại lệ.
 
 @fig:hrd-planck-bands cho thấy vì sao tỉ số đi theo nhiệt độ, với ba vật đen ở nhiệt độ của Betelgeuse, Mặt Trời và Rigel. Mỗi đường được chuẩn về cùng một độ cao ở $\qty{550}{nm}$, giữa dải $V$. Trên dải $B$, ba đường tách ra: đường của Rigel cao gấp 1,7 lần độ cao của nó ở $\qty{550}{nm}$, đường của Mặt Trời gần 1 và đường của Betelgeuse gần 0,5. Vậy tỉ số $F_B/F_V$ giảm khi nhiệt độ giảm, và $B - V$ tăng.
 
@@ -50,7 +50,7 @@ Bảng cho $\qty{9700}{K}$ với sao thứ nhất, nên công thức khớp nón
 
 Công thức khớp và bảng lệch nhau vài phần trăm, và đó gần như là mức tốt nhất mà một chỉ số màu đạt được. Hai giới hạn nữa hiện ra ở hai đầu của @fig:hrd-colour-temperature. Ở đầu nóng, các chấm nằm ngang dần: từ $\qty{26000}{K}$ đến $\qty{44900}{K}$, $B - V$ chỉ đổi 0,05. Khi đó cả hai dải nằm xa về phía bước sóng dài của đỉnh đường cong Planck, nơi hình dạng của đường cong không còn đổi theo nhiệt độ. Vậy $B - V$ không phân biệt được một sao nóng với một sao nóng hơn, và các loại quang phổ của @sec:hrd-spectral-classes thay thế nó. Ở đầu lạnh, $B - V$ dừng lại gần 1,5: từ loại M0 đến M3 nó chỉ tăng 0,11. Trên cùng khoảng ấy $G_\mathrm{BP} - G_\mathrm{RP}$ tăng 0,66, vì dải đỏ của nó vươn tới hồng ngoại. Các sao lùn M là những sao phổ biến nhất gần Mặt Trời (@sec:dst-luminosity), và đây là một lí do Gaia dùng chỉ số màu riêng.
 
-Công thức khớp dành cho các sao lùn chưa bị bụi làm đỏ. Rigel có $B - V = -0{,}03$, cho $\qty{10500}{K}$ theo @eq:hrd-ballesteros, trong khi một mô hình phổ của nó cho $\qty{12000}{K}$ [@przybilla2006]. Betelgeuse có $B - V = 1{,}85$ [@hoffleit1991], cho $\qty{3330}{K}$, so với $\qty{3650}{K}$ từ phổ của nó [@levesque2005]. Cả hai đều là sao siêu khổng lồ, lớn hơn nhiều so với các sao lùn của công thức khớp, với khí quyển loãng hơn. Bụi còn làm Betelgeuse mờ đi $A_V = 0{,}62$ cấp [@levesque2005], và làm nó đỏ hơn.
+Công thức khớp có dùng được cho Rigel và Betelgeuse không? Không tốt lắm, vì nó dành cho các sao lùn chưa bị bụi làm đỏ. Rigel có $B - V = -0{,}03$, cho $\qty{10500}{K}$ theo @eq:hrd-ballesteros, trong khi một mô hình phổ của nó cho $\qty{12000}{K}$ [@przybilla2006]. Betelgeuse có $B - V = 1{,}85$ [@hoffleit1991], cho $\qty{3330}{K}$, so với $\qty{3650}{K}$ từ phổ của nó [@levesque2005]. Cả hai đều là sao siêu khổng lồ, lớn hơn nhiều so với các sao lùn của công thức khớp, với khí quyển loãng hơn. Bụi còn làm Betelgeuse mờ đi $A_V = 0{,}62$ cấp [@levesque2005], và làm nó đỏ hơn.
 
 ## Ánh sáng ngoài dải
 

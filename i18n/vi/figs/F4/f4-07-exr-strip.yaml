@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-07-exr-strip.py in Vietnamese.
+'first mode': 'mode đầu'
+'exact': 'chính xác'
+'The excess temperature on the centre line of a long strip in kelvin, on a logarithmic scale from 1 to 100, against the depth from 0 to 20 centimetres. The exact curve (highlighted) starts at 50 at the hot end and bends into a straight falling line. The dashed first mode is a straight line from 64 at the end; it lies well above the exact curve for the first few centimetres and on it beyond about 11.': 'Phần vượt trên đường giữa của một dải dài, tính bằng kelvin trên thang logarit từ 1 tới 100, theo độ sâu từ 0 tới 20 xentimét. Đường chính xác (tô màu) bắt đầu ở 50 tại đầu nóng rồi uốn thành một đường thẳng đi xuống. Mode đầu nét đứt là một đường thẳng từ 64 ở đầu; nó nằm cao hơn hẳn đường chính xác trong vài xentimét đầu và trùng với nó từ khoảng 11 trở đi.'

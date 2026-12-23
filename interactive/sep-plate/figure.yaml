@@ -1,0 +1,52 @@
+# F4, chapter 7, fig:sep-plate. A plate 20 cm wide with one edge at 70 C and the other three at 20 C, from the series
+# of eq:sep-plate with 199 odd modes. The reader sets the length b of the plate, from the hot edge to the far one.
+# Computed from the formula, not simulated. At the start, b = 20 cm, the figure is the still picture
+# figs/F4/f4-07-plate.py.
+inputs:
+  - key: b
+    label:
+      en: "Length of the plate, <var>b</var> (cm)"
+      vi: "Chiều dài tấm, <var>b</var> (cm)"
+    min: 5
+    max: 40
+    step: 1
+    start: 20
+readout:
+  - key: tc
+    label:
+      en: "temperature at the centre"
+      vi: "nhiệt độ ở tâm"
+    unit: "°C"
+    digits: 3
+  - key: d30
+    label:
+      en: "depth of the 30 °C point on the centre line"
+      vi: "độ sâu của điểm 30 °C trên đường giữa"
+    unit: "cm"
+    digits: 2
+  - key: t1
+    label:
+      en: "centre from the first mode only"
+      vi: "tâm theo riêng mode đầu"
+    unit: "°C"
+    digits: 3
+say:
+  short:
+    en: "Computed from the formula. The cold far edge is close, so the centre is at {tc} °C and the first mode by itself gives {t1} °C: a short plate needs the higher modes."
+    vi: "Tính từ công thức. Cạnh lạnh phía xa ở gần, nên tâm ở {tc} °C, còn riêng mode đầu cho {t1} °C: tấm ngắn cần thêm các mode cao."
+  long:
+    en: "Computed from the formula. The 30 °C point of the centre line is {d30} cm from the hot edge, near the 11.73 cm of a long strip, and the centre is at {tc} °C."
+    vi: "Tính từ công thức. Điểm 30 °C trên đường giữa cách cạnh nóng {d30} cm, gần với 11,73 cm của dải dài, và tâm ở {tc} °C."
+# b = 20: 32.5 C at the centre (a quarter of 50 K above 20 C), the first mode 32.686 C, the 30 C point at 11.303 cm.
+# b = 5: 44.881 C, the first mode 49.525 C. b = 40: 22.744 C, the 30 C point at 11.730 cm, the long strip 11.73 cm.
+checks:
+  - in: {b: 20}
+    out: {tc: 32.5, t1: 32.68582083304123, d30: 11.303143990311126, say: long}
+  - in: {b: 5}
+    out: {tc: 44.88111545611204, t1: 49.52501720455105, d30: 3.992980355077749, say: short}
+  - in: {b: 10}
+    out: {tc: 42.25575501464482, t1: 44.03047727564192, d30: 7.64078518248738, say: short}
+  - in: {b: 15}
+    out: {tc: 37.31674490554123, t1: 37.90243255221263, d30: 10.162142173853855, say: long}
+  - in: {b: 40}
+    out: {tc: 22.744244985355177, t1: 22.745955566055972, d30: 11.730299480624694, say: long}
