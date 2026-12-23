@@ -58,5 +58,5 @@ def clusters(c):
             if XR[0] <= x <= XR[1] and YR[1] <= y <= YR[0]:
                 c.point(f(x, y), color="series1", r=0.55)
         c.path([f(XR[0], TO[n]), f(XR[1], TO[n])], color="ink", width=style.CTRL, dash="dashed")
-        c.text(f(1.5, YR[1]) + (0, 0.62), n, pos="above", gap=1, size="footnotesize")
+        c.text(f(1.5, YR[1]) + (0, 0.62), r"\strut " + n, pos="above", gap=1, size="footnotesize")
         c.text(f(1.5, YR[1]) + (0, 0.36), AGES[n], pos="above", gap=1, size="footnotesize")

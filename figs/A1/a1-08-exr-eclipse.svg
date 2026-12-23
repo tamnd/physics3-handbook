@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="296.25pt" height="193.2pt" viewBox="0 0 296.25 193.2">
-<!-- figure a1-08-exr-eclipse from figs/A1/a1-08-exr-eclipse.py, function exr_eclipse; no label -->
-<metadata id="m3-figure">{"name": "a1-08-exr-eclipse", "source": "figs/A1/a1-08-exr-eclipse.py", "function": "exr_eclipse", "labels": [], "sha256": "653a68f2b46c5bc713fc47c2fcf69a5d471f7193ebade40b244b22b369f1fef6", "alt": "A graph of the light of a binary star, as a fraction of its light outside the eclipse, from 0.6 to 1.05, against time in hours from 0 to 6, on a fine grid with lines every 0.5 hours and every 0.05 in light. The light stays at 1 until 1.0 hour, falls along a curve to 0.70 at 2.5 hours, stays flat at 0.70 until 3.5 hours, and rises back to 1 at 5.0 hours."}</metadata>
+<!-- figure a1-08-exr-eclipse from figs/A1/a1-08-exr-eclipse.py, function exr_eclipse; fig:hrd-exr-eclipse -->
+<metadata id="m3-figure">{"name": "a1-08-exr-eclipse", "source": "figs/A1/a1-08-exr-eclipse.py", "function": "exr_eclipse", "labels": ["fig:hrd-exr-eclipse"], "sha256": "653a68f2b46c5bc713fc47c2fcf69a5d471f7193ebade40b244b22b369f1fef6", "alt": "A graph of the light of a binary star, as a fraction of its light outside the eclipse, from 0.6 to 1.05, against time in hours from 0 to 6, on a fine grid with lines every 0.5 hours and every 0.05 in light. The light stays at 1 until 1.0 hour, falls along a curve to 0.70 at 2.5 hours, stays flat at 0.70 until 3.5 hours, and rises back to 1 at 5.0 hours."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

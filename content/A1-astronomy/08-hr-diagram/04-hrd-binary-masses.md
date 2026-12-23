@@ -2,7 +2,7 @@
 title: Weighing stars
 ---
 
-The mass of a star sets how much light it gives and how long it lives, yet its light does not show the mass. The colour gives the temperature, and the parallax and the magnitude give the luminosity. Mass shows only through gravity, when one body pulls another around an orbit. So we weigh stars in pairs. This section weighs three kinds of pair: those we see as two points, those we split only with a spectrograph, and those that hide each other.
+The mass of a star sets how much light it gives and how long it lives, yet its light does not show the mass. The colour gives the temperature, and the parallax and the magnitude give the luminosity. Mass shows only through gravity, when one body pulls another around an orbit. So we weigh stars in pairs. We weigh three kinds of pair: those we see as two points, those we split only with a spectrograph, and those that hide each other.
 
 ## Two stars and their centre of mass
 
@@ -46,10 +46,10 @@ The rough numbers of @ex:binary-masses, $\qty{20}{au}$ and 50 years, describe th
 
 ## Spectroscopic binaries
 
-Most binaries are too far away, or their stars too close together, for a telescope to split them. Their spectra split them. In 1889 Edward Pickering found that the lines of Mizar A, in the handle of the Big Dipper, doubled and merged again with a steady period [@fraknoi2022, Section 18.2]. A **spectroscopic binary** is a binary seen as one point of light, whose spectral lines shift back and forth with the period of the orbit. Each shift is the Doppler effect of @eq:spc-radial-velocity.
+Most binaries are too far away, or their stars too close together, for a telescope to split them. Their spectra split them. In 1889 Edward Pickering studied the spectrum of Mizar A, in the handle of the Big Dipper. He found that its lines doubled and merged again with a steady period [@fraknoi2022, Section 18.2]. A **spectroscopic binary** is a binary seen as one point of light, whose spectral lines shift back and forth with the period of the orbit. Each shift is the Doppler effect of @eq:spc-radial-velocity.
 
 ::: derivation der:hrd-sb-mass (Masses from two velocity curves)
-Take circular orbits, and let the plane of the orbit make the inclination $i$ with the plane of the sky: $i = \qty{90}{°}$ when we see the orbit edge on. Star 1 moves on a circle of radius $a_1$ at the speed $2\pi a_1/P$. Only the part of its velocity along the line of sight shifts its lines. That part swings between $+K_1$ and $-K_1$ about the velocity of the barycentre, with
+Take circular orbits. Let the plane of the orbit make the inclination $i$ with the plane of the sky, with $i = \qty{90}{°}$ when we see the orbit edge on. Star 1 moves on a circle of radius $a_1$ at the speed $2\pi a_1/P$. Only the part of its velocity along the line of sight shifts its lines. That part swings between $+K_1$ and $-K_1$ about the velocity of the barycentre, with
 $$ K_1 = \frac{2 \pi a_1 \sin i}{P} , \qquad K_2 = \frac{2 \pi a_2 \sin i}{P} . $$
 The half swings $K_1$ and $K_2$ are read from the two curves. Their ratio gives the ratio of the masses by @eq:hrd-orbit-ratio, with $\sin i$ and $P$ cancelling:
 $$ \frac{m_1}{m_2} = \frac{K_2}{K_1} . $$ {#eq:hrd-mass-ratio}
@@ -60,7 +60,7 @@ $$ (m_1 + m_2) \sin^3 i = \frac{P\,(K_1 + K_2)^3}{2 \pi G} . $$ {#eq:hrd-sb-mass
 @fig:hrd-velocity-curves shows the velocity curves of a binary with circular orbits and the spectrum at four moments. When one star comes towards us, the other moves away, so the curves swing in opposite senses. Each line splits in two at the largest speeds, and the two halves merge when both stars cross the line of sight. The star with the smaller swing is the heavier one, as @eq:hrd-mass-ratio says. Chapter 5 weighed such a pair in @exr:spc-binary.
 
 ::: figure fig:hrd-velocity-curves {fig=a1-08-velocity-curves width=1}
-A spectroscopic binary with circular orbits seen edge on, with the numbers of @ex:hrd-sb-masses. Top: the radial velocities of star 1 (solid) and star 2 (dashed) against the time, over two periods; the velocity of the barycentre is taken as 0. Bottom: the line H$\alpha$ in the light of the pair at the four moments a, b, c and d. At a and c the line splits in two; at b and d the stars move across the line of sight and the two lines merge.
+A spectroscopic binary with circular orbits seen edge on, with the numbers of @ex:hrd-sb-masses. Top: the radial velocities of star 1 (solid) and star 2 (dashed) against the time, over two periods. The velocity of the barycentre is taken as 0. Bottom: the line H$\alpha$ in the light of the pair at the four moments a, b, c and d. At a and c the line splits in two. At b and d the stars move across the line of sight, and the two lines merge.
 :::
 
 The shifts give only $\sin i$ times the speeds, so @eq:hrd-sb-mass gives the masses times $\sin^3 i$. These are lower limits: an orbit seen at $i = \qty{30}{°}$ hides seven eighths of the mass. The ratio of @eq:hrd-mass-ratio needs no inclination. To get the masses themselves, we need $i$, and an eclipse gives it.
@@ -77,13 +77,13 @@ or $18.7\,R_\odot$, about a fifth of the distance of Mercury from the Sun.
 
 ## Eclipsing binaries
 
-If we see the orbit nearly edge on, each star passes in front of the other once in each period, and the light of the pair dips. An **eclipsing binary** is a binary whose stars pass in front of each other as seen from the Earth, so that its light dims at regular times. The graph of the light against the time is its light curve. @fig:hrd-light-curve shows one, with the geometry at each dip.
+With the orbit seen nearly edge on, each star passes in front of the other once a period, and the light of the pair dips. An **eclipsing binary** is a binary whose stars pass in front of each other as seen from the Earth. Its light dims at regular times. The graph of the light against the time is its light curve. @fig:hrd-light-curve shows one, with the geometry at each dip.
 
 ::: figure fig:hrd-light-curve {fig=a1-08-light-curve width=1}
-The light of the binary of @ex:hrd-sb-masses and @ex:hrd-eclipse-radii, with its orbit seen edge on and the darkening of the limbs neglected. (a) The light against the time over one period, as a fraction of the light outside the dips. Beside each dip, the two disks as we see them at its middle: the deep dip when the cooler star passes in front of the hotter, the shallow one when it passes behind. (b) The deep dip on a larger scale of time, with the four contacts 1 to 4 and the disks at each of them.
+The light of the binary of @ex:hrd-sb-masses and @ex:hrd-eclipse-radii, with its orbit seen edge on and the darkening of the limbs neglected. (a) The light against the time over one period, as a fraction of the light outside the dips. Beside each dip, the two disks as we see them at its middle. In the deep dip the cooler star passes in front of the hotter, and in the shallow one it passes behind. (b) The deep dip on a larger scale of time, with the four contacts 1 to 4 and the disks at each of them.
 :::
 
-The two dips differ in depth. At the middle of each dip in @fig:hrd-light-curve, the smaller star hides an area of disk equal to its own. In the deep dip that area is taken from the hotter star, and in the shallow one from the cooler star. A square metre of a hotter star sends out more light, by @eq:str-luminosity-radius, so the deeper dip is the one where the hotter star is hidden. The ratio of the depths gives the ratio of the temperatures of the two surfaces.
+The two dips differ in depth. At the middle of each dip in @fig:hrd-light-curve, the smaller star hides an area of disk equal to its own. In the deep dip that area is taken from the hotter star, and in the shallow one from the cooler star. A square metre of a hotter star sends out more light, by @eq:str-luminosity-radius, so the deeper dip hides the hotter star. The ratio of the depths gives the ratio of the temperatures of the two surfaces.
 
 The times give the sizes. The eclipse begins at the first contact, when the edges of the two disks touch. At the second contact the small disk lies wholly in front of the large one, and at the third it begins to leave. At the fourth contact the eclipse ends. Over the short time of an eclipse the stars move along nearly straight lines, at the speed $v = K_1 + K_2$ of one star relative to the other. From the first to the fourth contact the small star moves across $2(R_\mathrm{L} + R_\mathrm{S})$, and from the second to the third across $2(R_\mathrm{L} - R_\mathrm{S})$. Here $R_\mathrm{L}$ and $R_\mathrm{S}$ are the radii of the larger and the smaller star. Add and subtract the two times:
 $$ R_\mathrm{L} = \frac{v}{4} \left( t_{14} + t_{23} \right) , \qquad R_\mathrm{S} = \frac{v}{4} \left( t_{14} - t_{23} \right) , $$ {#eq:hrd-eclipse-radii}
@@ -103,7 +103,7 @@ An eclipse also fixes the inclination. The stars of @ex:hrd-eclipse-radii are $1
 
 A binary that eclipses and shows the lines of both stars gives everything at once. The velocity curves give $K_1$, $K_2$ and $P$, and the light curve gives $i$ and the durations of the dips. Out come the two masses and the two radii in kilograms and metres. With the temperatures from the spectra, $L = 4\pi R^2 \sigma T_\mathrm{eff}^4$ then gives the luminosities, with no need for the distance.
 
-Torres, Andersen and Giménez gathered the binaries of this kind whose masses and radii are known to 3 percent or better [@torres2010]. They chose detached pairs, whose stars lie far apart compared with their radii and do not pass matter to each other, so each star lives as a single star would. The list holds 95 binaries and 190 stars, from $0.21\,M_\odot$ to $27\,M_\odot$, the data set `eclipsing-binaries`. The median error is 1.0 percent in the mass and 1.1 percent in the radius.
+Torres, Andersen and Giménez gathered the binaries of this kind whose masses and radii are known to 3 percent or better [@torres2010]. They chose detached pairs, whose stars lie far apart compared with their radii and do not pass matter to each other. Each star of such a pair lives as a single star would. The list holds 95 binaries and 190 stars, from $0.21\,M_\odot$ to $27\,M_\odot$, the data set `eclipsing-binaries`. The median error is 1.0 percent in the mass and 1.1 percent in the radius.
 
 ::: figure fig:hrd-mass-radius {fig=a1-08-mass-radius width=0.8}
 Radius against mass, both on log scales, for the 190 stars of detached eclipsing binaries of Torres and others [@torres2010]. Each star has its error bars, which are smaller than the dots for most stars. Filled dots: stars of the main sequence. Hollow circles: the giants and the stars that are still contracting towards the main sequence. The cross is the Sun.

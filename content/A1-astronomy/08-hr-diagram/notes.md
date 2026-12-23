@@ -22,9 +22,9 @@ Pecaut and Mamajek list the colours, temperatures and bolometric corrections of 
 
 Bond and his colleagues measured the orbit of Sirius A and B with the Hubble Space Telescope and from the ground. With the spectrum of the white dwarf, they give its radius with an internal error of 0.6 percent [@bond2017, Section 8].
 
-Torres, Andersen and Giménez checked every binary of their list by the same rules, and kept only the stars whose masses and radii were known to 3 percent [@torres2010]. Their table is the test of the models of stellar structure. A model of a star must give the radius and the temperature of each star at its measured mass.
+Torres, Andersen and Giménez checked every binary of their list by the same rules. They kept only the stars whose masses and radii were known to 3 percent [@torres2010]. Their table is the test of the models of stellar structure. A model of a star must give the radius and the temperature of each star at its measured mass.
 
-The same paper of Babusiaux and others plots the HR diagrams of dozens of open clusters from Gaia DR2, with their members, distances and ages [@babusiaux2018]. @fig:hrd-clusters takes three of them.
+Babusiaux and others also plot the HR diagrams of dozens of open clusters from Gaia DR2, with their members, distances and ages [@babusiaux2018]. @fig:hrd-clusters takes three of them.
 
 ## Other books
 
@@ -43,4 +43,4 @@ The same paper of Babusiaux and others plots the HR diagrams of dozens of open c
 
 ## Where it goes
 
-The mass of a star sets its place on the main sequence, its luminosity and its lifetime, and the turn-off of a cluster gives its age. Chapter 9 follows the stars that leave the main sequence, and explains the giants and the white dwarfs that this chapter only places.
+The mass of a star sets its place on the main sequence, its luminosity and its lifetime. The turn-off of a cluster gives its age. Chapter 9 follows the stars that leave the main sequence, and explains the giants and the white dwarfs that this chapter only places.

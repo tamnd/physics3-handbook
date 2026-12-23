@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.87pt" height="228.86pt" viewBox="0 0 301.87 228.86">
-<!-- figure a1-08-exr-cluster from figs/A1/a1-08-exr-cluster.py, function exr_cluster; no label -->
-<metadata id="m3-figure">{"name": "a1-08-exr-cluster", "source": "figs/A1/a1-08-exr-cluster.py", "function": "exr_cluster", "labels": [], "sha256": "969e0e714f72841e28220c341e68629ceb315743b7acb81f0c142e6be47d2d98", "alt": "An HR diagram of a cluster, absolute magnitude in the Gaia G band from 11 at the bottom to minus 1.5 at the top, against the colour BP minus RP from minus 0.2 to 3, with a grid. About 80 dots form a main sequence from magnitude 11 at colour 2.5 up to magnitude 2 at colour 0.2, where it stops. From its top a dozen dots lead to the right at magnitude 2 and then up, to a few giants near colour 1.1 to 1.5 and magnitude 1 to minus 1."}</metadata>
+<!-- figure a1-08-exr-cluster from figs/A1/a1-08-exr-cluster.py, function exr_cluster; fig:hrd-exr-cluster -->
+<metadata id="m3-figure">{"name": "a1-08-exr-cluster", "source": "figs/A1/a1-08-exr-cluster.py", "function": "exr_cluster", "labels": ["fig:hrd-exr-cluster"], "sha256": "345d65a982eb18cac7bfea74b387c0ff04ee56071f68ef8ef974752c7dafb1fb", "alt": "An HR diagram of a cluster, absolute magnitude in the Gaia G band from 11 at the bottom to minus 1.5 at the top, against the colour BP minus RP from minus 0.2 to 3, with a grid. About 80 dots form a main sequence from magnitude 11 at colour 2.8 up to magnitude 2 at colour 0.3, where it stops. From its top a dozen dots lead to the right at magnitude 2 and then up, to a few giants near colour 1.1 to 1.5 and magnitude 1 to minus 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

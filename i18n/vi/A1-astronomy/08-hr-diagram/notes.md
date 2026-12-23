@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/08-hr-diagram/notes.md
-source_hash: "53b31d18"
+source_hash: "34c50784"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -26,9 +26,9 @@ Pecaut và Mamajek liệt kê chỉ số màu, nhiệt độ và hiệu chỉnh 
 
 Bond và các đồng nghiệp đo quỹ đạo của Sirius A và B bằng Kính thiên văn Không gian Hubble và từ mặt đất. Cùng với phổ của sao lùn trắng, họ cho bán kính của nó với sai số nội tại 0,6 phần trăm [@bond2017, Section 8].
 
-Torres, Andersen và Giménez kiểm tra mọi sao đôi trong danh sách của họ theo cùng các quy tắc, và chỉ giữ lại các sao có khối lượng và bán kính được biết tới 3 phần trăm [@torres2010]. Bảng của họ là phép thử cho các mô hình cấu trúc sao. Một mô hình sao phải cho đúng bán kính và nhiệt độ của mỗi ngôi sao tại khối lượng đo được của nó.
+Torres, Andersen và Giménez kiểm tra mọi sao đôi trong danh sách của họ theo cùng các quy tắc. Họ chỉ giữ lại các sao có khối lượng và bán kính được biết tới 3 phần trăm [@torres2010]. Bảng của họ là phép thử cho các mô hình cấu trúc sao. Một mô hình sao phải cho đúng bán kính và nhiệt độ của mỗi ngôi sao tại khối lượng đo được của nó.
 
-Cũng bài báo ấy của Babusiaux và cộng sự vẽ biểu đồ HR của hàng chục cụm sao mở từ Gaia DR2, cùng các thành viên, khoảng cách và tuổi của chúng [@babusiaux2018]. @fig:hrd-clusters lấy ba cụm trong số đó.
+Babusiaux và cộng sự cũng vẽ biểu đồ HR của hàng chục cụm sao mở từ Gaia DR2, cùng các thành viên, khoảng cách và tuổi của chúng [@babusiaux2018]. @fig:hrd-clusters lấy ba cụm trong số đó.
 
 ## Sách khác
 
@@ -47,4 +47,4 @@ Cũng bài báo ấy của Babusiaux và cộng sự vẽ biểu đồ HR của 
 
 ## Đi tiếp đến đâu
 
-Khối lượng của một ngôi sao quyết định vị trí của nó trên dãy chính, độ trưng và thời gian sống của nó, và điểm rẽ của một cụm cho biết tuổi của cụm. Chương 9 theo dõi các sao rời khỏi dãy chính, và giải thích các sao khổng lồ và sao lùn trắng mà chương này chỉ đặt vào chỗ.
+Khối lượng của một ngôi sao quyết định vị trí của nó trên dãy chính, độ trưng và thời gian sống của nó. Điểm rẽ của một cụm cho biết tuổi của cụm. Chương 9 theo dõi các sao rời khỏi dãy chính, và giải thích các sao khổng lồ và sao lùn trắng mà chương này chỉ đặt vào chỗ.

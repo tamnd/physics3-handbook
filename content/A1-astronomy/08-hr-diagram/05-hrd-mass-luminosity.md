@@ -11,12 +11,12 @@ $$ \frac{L}{L_\odot} = \left( \frac{M}{M_\odot} \right)^a . $$ {#eq:hrd-mass-lum
 The exponent $a$ is the slope of the line on the log scales. It has nothing to do with the size $a$ of an orbit in @sec:hrd-binary-masses.
 
 ::: figure fig:hrd-mass-luminosity {fig=a1-08-mass-luminosity width=0.8}
-Luminosity against mass, both on log scales, for the stars of detached eclipsing binaries of Torres and others [@torres2010], with their error bars. Filled dots: the 180 stars of the main sequence. Hollow circles, left out of the fit: 4 stars of low surface gravity that are leaving the main sequence, and 6 stars still contracting towards it. The line is the fit of @lab:hrd-mass-luminosity, with the slope $a = 3.86$. The cross is the Sun.
+Luminosity against mass, both on log scales, for the stars of detached eclipsing binaries of Torres and others [@torres2010], with their error bars. Filled dots: the 180 stars of the main sequence. Hollow circles, left out of the fit: 4 stars of low surface gravity leaving the main sequence, and 6 stars still contracting towards it. The line is the fit of @lab:hrd-mass-luminosity, with the slope $a = 3.86$. The cross is the Sun.
 :::
 
 The fit of the lab below gives $a = 3.86 \pm 0.03$ for the 180 stars of the main sequence. It agrees with the value 3.9 of the OpenStax text [@fraknoi2022, Section 18.2]. The line passes the mass of the Sun at $1.2\,L_\odot$, close to the Sun itself. A tenth of the Sun's mass more gives about 45 percent more light, since $1.1^{3.86} = 1.45$.
 
-The stars scatter about the line by a factor of 1.45 in luminosity, one standard deviation. Their luminosities are measured to about 10 percent, so the scatter is real. Stars of the same mass differ in age and in make-up. A star grows slowly brighter as it burns the hydrogen at its centre, and a star with more heavy elements in its gas is fainter at the same mass. The relation holds for the stars of the main sequence only. The stars of @fig:hrd-mass-luminosity that are leaving the main sequence lie above it, and Sirius B, at $1.018\,M_\odot$ and $0.024\,L_\odot$ [@bond2017], lies far below.
+The stars scatter about the line by a factor of 1.45 in luminosity, one standard deviation. Their luminosities are measured to about 10 percent, so the scatter is real. Stars of the same mass differ in age and in make-up. A star grows slowly brighter as it burns the hydrogen at its centre. A star with more heavy elements in its gas is fainter at the same mass. The relation holds for the stars of the main sequence only. The stars of @fig:hrd-mass-luminosity that are leaving the main sequence lie above it, and Sirius B, at $1.018\,M_\odot$ and $0.024\,L_\odot$ [@bond2017], lies far below.
 
 No single power fits all masses. Below $1.5\,M_\odot$ the stars of the list give a slope of 4.2, and above $5\,M_\odot$ a slope of 3.2: the line bends. The exponent $a$ is a mean over a range of masses, so a value of $a$ should come with the range it was fitted on.
 
@@ -33,7 +33,7 @@ The power law with $a = 3.5$ gives $10^{3.5} = 3200\,L_\odot$, too low by a fact
 @fig:hrd-ms-mass puts the stars of the list on the HR diagram, with the mass of some of them written beside them. They lie along the main sequence of the mean dwarfs of @fig:hrd-radius-lines, in the order of their masses. The light stars lie at the lower right, and the heavy ones at the upper left. The table gives the spectral types of the stars of the list in each range of mass.
 
 ::: figure fig:hrd-ms-mass {fig=a1-08-ms-mass width=0.8}
-The 180 stars of the main sequence of @fig:hrd-mass-luminosity on the HR diagram, luminosity against effective temperature, both on log scales, with the temperature growing to the left [@torres2010]. The numbers give the masses of some stars in solar masses. The line is the main sequence of the mean dwarfs [@pecaut2013].
+The 180 stars of the main sequence of @fig:hrd-mass-luminosity on the HR diagram [@torres2010]. Luminosity against effective temperature, both on log scales, with the temperature growing to the left. The numbers give the masses of some stars in solar masses. The line is the main sequence of the mean dwarfs [@pecaut2013].
 :::
 
 | Mass ($M_\odot$) | Stars in the list | Spectral types |
@@ -45,22 +45,22 @@ The 180 stars of the main sequence of @fig:hrd-mass-luminosity on the HR diagram
 | 4 to 10 | 20 | B7 to B1 |
 | 10 to 27 | 17 | B2 to O7 |
 
-The mass sets the place of a star on the main sequence, and the age and the make-up shift it only a little. The same stars give the slope of the main sequence on the diagram. Their radii grow as $R \propto M^{0.67}$ (@sec:hrd-binary-masses) and their luminosities as $L \propto M^{3.86}$. By @eq:str-luminosity-radius, $T_\mathrm{eff}^4 \propto L/R^2 \propto M^{3.86 - 1.34} = M^{2.52}$, so $T_\mathrm{eff} \propto M^{0.63}$. Along the main sequence, then, $L \propto T_\mathrm{eff}^{3.86/0.63} = T_\mathrm{eff}^{6.1}$. The band of the HR diagram climbs about 6 in $\log_{10} L$ for each step of 1 in $\log_{10} T_\mathrm{eff}$, steeper than the lines of equal radius, which climb 4.
+The mass sets the place of a star on the main sequence, and the age and the make-up shift it only a little. The same stars give the slope of the main sequence on the diagram. Their radii grow as $R \propto M^{0.67}$ (@sec:hrd-binary-masses) and their luminosities as $L \propto M^{3.86}$. By @eq:str-luminosity-radius, $T_\mathrm{eff}^4 \propto L/R^2 \propto M^{3.86 - 1.34} = M^{2.52}$, so $T_\mathrm{eff} \propto M^{0.63}$. Along the main sequence, then, $L \propto T_\mathrm{eff}^{3.86/0.63} = T_\mathrm{eff}^{6.1}$. The band of the HR diagram climbs about 6 in $\log_{10} L$ for each step of 1 in $\log_{10} T_\mathrm{eff}$. The lines of equal radius climb only 4.
 
 ## From 0.08 to about 150 solar masses
 
-A star has a smallest mass. A ball of gas lighter than about $1/12$ of the Sun, $0.08\,M_\odot$, contracts and warms, but its centre never gets hot enough to fuse protons [@fraknoi2022, Section 18.2]. Such a ball is not a star. The lightest stars of the list, CM Draconis A and B, have 0.23 and $0.21\,M_\odot$ and shine with only $0.005\,L_\odot$.
+A star has a smallest mass. A ball of gas lighter than about $1/12$ of the Sun, $0.08\,M_\odot$, contracts and warms. Its centre never gets hot enough to fuse protons [@fraknoi2022, Section 18.2]. Such a ball is not a star. The lightest stars of the list, CM Draconis A and B, have 0.23 and $0.21\,M_\odot$ and shine with only $0.005\,L_\odot$.
 
 The heaviest stars are rare and hard to weigh. Figer counted the stars of the Arches cluster near the centre of the Galaxy, a young cluster rich in heavy stars [@figer2005]. From the numbers of the lighter stars he expected several stars above $130\,M_\odot$, and he found none. He set an upper limit near $150\,M_\odot$. The OpenStax text allows that a handful of stars may reach $250\,M_\odot$ [@fraknoi2022, Section 18.2]. Either way, the masses of stars span a factor of about 2000.
 
-The luminosities span far more. In the list alone, from CM Draconis B to V3903 Sagittarii A, the mass grows 130 times, and the luminosity grows from $0.0049\,L_\odot$ to $1.2 \times 10^5\,L_\odot$, 25 million times. The common stars lie at the light end. Most of the stars within $\qty{10}{pc}$ of the Sun are M dwarfs (@sec:hrd-the-diagram), and by the table these have less than about half the mass of the Sun.
+The luminosities span far more. In the list alone, from CM Draconis B to V3903 Sagittarii A, the mass grows 130 times. The luminosity grows 25 million times, from $0.0049\,L_\odot$ to $1.2 \times 10^5\,L_\odot$. The common stars lie at the light end. Most of the stars within $\qty{10}{pc}$ of the Sun are M dwarfs (@sec:hrd-the-diagram). By the table, these have less than about half the mass of the Sun.
 
 ## Lab: the slope from the data
 
 ::: lab lab:hrd-mass-luminosity (The slope of the mass-luminosity relation) {kind=data data=eclipsing-binaries}
 *Goal.* Find the exponent $a$ of @eq:hrd-mass-luminosity, with its uncertainty, from the stars of the main sequence in detached eclipsing binaries.
 
-*Data.* The file `stars.csv` of the data set `eclipsing-binaries` holds the 190 stars of Torres, Andersen and Giménez [@torres2010]. For each star it gives the mass, the radius, the effective temperature, the surface gravity $\log_{10} g$ and $\log_{10}(L/L_\odot)$, each with its error, and a flag `pms` for the stars still contracting towards the main sequence. Keep the 180 stars with $\log_{10} g \geq 3.5$ (in cm/s², the unit of the list) and `pms` equal to 0. This removes the giants, whose surface gravity is low, and the contracting stars. The script `fetch.py` downloads the table again from VizieR and checks it against the stored file.
+*Data.* The file `stars.csv` of the data set `eclipsing-binaries` holds the 190 stars of Torres, Andersen and Giménez [@torres2010]. For each star it gives the mass, the radius, the effective temperature, the surface gravity $\log_{10} g$ and $\log_{10}(L/L_\odot)$, each with its error. A flag `pms` marks the stars still contracting towards the main sequence. Keep the 180 stars with $\log_{10} g \geq 3.5$ (in cm/s², the unit of the list) and `pms` equal to 0. This removes the giants, whose surface gravity is low, and the contracting stars. The script `fetch.py` downloads the table again from VizieR and checks it against the stored file.
 
 *Method.* (1) For each star compute $x_i = \log_{10}(M_i/M_\odot)$ and take $y_i = \log_{10}(L_i/L_\odot)$. (2) Fit the straight line $y = b + a x$ by least squares, the straight-line fit of Math 3.0 (math3:P2, Chapter 10):
 $$ a = \frac{\sum_i (x_i - \bar x)(y_i - \bar y)}{\sum_i (x_i - \bar x)^2} , \qquad b = \bar y - a \bar x . $$

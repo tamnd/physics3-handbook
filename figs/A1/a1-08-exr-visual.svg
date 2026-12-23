@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.21pt" height="222.11pt" viewBox="0 0 297.21 222.11">
-<!-- figure a1-08-exr-visual from figs/A1/a1-08-exr-visual.py, function exr_visual; no label -->
-<metadata id="m3-figure">{"name": "a1-08-exr-visual", "source": "figs/A1/a1-08-exr-visual.py", "function": "exr_visual", "labels": [], "sha256": "f28aa2fdd19690503be3d61c4fd43aa6cec2e2144ff6052688a2ae335b9daa21", "alt": "A square grid with lines every half arcsecond, from minus 3.5 to 1.5 arcseconds across and minus 2 to 2 arcseconds up. An ellipse, longer across than up, runs from 1 arcsecond right of star A to 3 arcseconds left of it; star A, a large dot, sits at a focus, at the origin. Eight small dots on the ellipse mark star B at 0, 5, 10, 15, 20, 25, 30 and 35 years. The dots near star A, at 0, 5 and 35 years, are far apart, and the dots on the far side, at 15, 20 and 25 years, are close together."}</metadata>
+<!-- figure a1-08-exr-visual from figs/A1/a1-08-exr-visual.py, function exr_visual; fig:hrd-exr-visual -->
+<metadata id="m3-figure">{"name": "a1-08-exr-visual", "source": "figs/A1/a1-08-exr-visual.py", "function": "exr_visual", "labels": ["fig:hrd-exr-visual"], "sha256": "f28aa2fdd19690503be3d61c4fd43aa6cec2e2144ff6052688a2ae335b9daa21", "alt": "A square grid with lines every half arcsecond, from minus 3.5 to 1.5 arcseconds across and minus 2 to 2 arcseconds up. An ellipse, longer across than up, runs from 1 arcsecond right of star A to 3 arcseconds left of it; star A, a large dot, sits at a focus, at the origin. Eight small dots on the ellipse mark star B at 0, 5, 10, 15, 20, 25, 30 and 35 years. The dots near star A, at 0, 5 and 35 years, are far apart, and the dots on the far side, at 15, 20 and 25 years, are close together."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

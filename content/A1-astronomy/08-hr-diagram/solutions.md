@@ -176,7 +176,7 @@ At a distance of $d$ parsecs, an angle of one arcsecond spans $d$ astronomical u
 
 (b) No. The ratio $K_2/K_1$ does not depend on $i$, because both speeds carry the same factor $\sin i$.
 
-(c) The curves give $(m_1 + m_2) \sin^3 i$. Since $\sin^3 i$ is at most 1, the true masses are at least the values found with $i = \qty{90}{°}$, and they grow as the orbit turns towards face on.
+(c) The curves give $(m_1 + m_2) \sin^3 i$. Since $\sin^3 i$ is at most 1, the true masses are at least the values found with $i = \qty{90}{°}$. They grow as the orbit turns towards face on.
 :::
 
 ::: answer exr:hrd-eclipse-times

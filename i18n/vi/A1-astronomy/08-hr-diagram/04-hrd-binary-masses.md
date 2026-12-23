@@ -1,12 +1,12 @@
 ---
 title: Cân các ngôi sao
 source: content/A1-astronomy/08-hr-diagram/04-hrd-binary-masses.md
-source_hash: "92a5087e"
+source_hash: "2eec62e6"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Khối lượng của một ngôi sao quyết định nó phát ra bao nhiêu ánh sáng và sống bao lâu, vậy mà ánh sáng của nó không cho thấy khối lượng. Màu cho nhiệt độ, còn thị sai và cấp sao cho độ trưng. Khối lượng chỉ lộ ra qua lực hấp dẫn, khi một vật kéo một vật khác đi quanh một quỹ đạo. Vì thế ta cân các ngôi sao theo từng cặp. Mục này cân ba loại cặp sao: những cặp ta thấy thành hai điểm, những cặp ta chỉ tách được bằng máy chụp phổ, và những cặp che khuất lẫn nhau.
+Khối lượng của một ngôi sao quyết định nó phát ra bao nhiêu ánh sáng và sống bao lâu, vậy mà ánh sáng của nó không cho thấy khối lượng. Màu cho nhiệt độ, còn thị sai và cấp sao cho độ trưng. Khối lượng chỉ lộ ra qua lực hấp dẫn, khi một vật kéo một vật khác đi quanh một quỹ đạo. Vì thế ta cân các ngôi sao theo từng cặp. Ta cân ba loại cặp sao: những cặp ta thấy thành hai điểm, những cặp ta chỉ tách được bằng máy chụp phổ, và những cặp che khuất lẫn nhau.
 
 ## Hai ngôi sao và khối tâm của chúng
 
@@ -50,10 +50,10 @@ Các con số phỏng chừng của @ex:binary-masses, $\qty{20}{au}$ và 50 nă
 
 ## Sao đôi quang phổ
 
-Phần lớn các sao đôi ở quá xa, hoặc hai sao của chúng quá gần nhau, để kính thiên văn tách được. Quang phổ của chúng tách chúng ra. Năm 1889 Edward Pickering nhận thấy các vạch của Mizar A, ở cán chòm Bắc Đẩu, tách đôi rồi nhập lại với một chu kì đều đặn [@fraknoi2022, Section 18.2]. Một **sao đôi quang phổ** là một sao đôi trông như một điểm sáng, có các vạch phổ dịch qua dịch lại theo chu kì của quỹ đạo. Mỗi độ dịch là hiệu ứng Doppler của @eq:spc-radial-velocity.
+Phần lớn các sao đôi ở quá xa, hoặc hai sao của chúng quá gần nhau, để kính thiên văn tách được. Quang phổ của chúng tách chúng ra. Năm 1889 Edward Pickering nghiên cứu quang phổ của Mizar A, ở cán chòm Bắc Đẩu. Ông nhận thấy các vạch của nó tách đôi rồi nhập lại với một chu kì đều đặn [@fraknoi2022, Section 18.2]. Một **sao đôi quang phổ** là một sao đôi trông như một điểm sáng, có các vạch phổ dịch qua dịch lại theo chu kì của quỹ đạo. Mỗi độ dịch là hiệu ứng Doppler của @eq:spc-radial-velocity.
 
 ::: derivation der:hrd-sb-mass (Khối lượng từ hai đường cong vận tốc)
-Xét các quỹ đạo tròn, và cho mặt phẳng quỹ đạo hợp với mặt phẳng bầu trời độ nghiêng $i$: $i = \qty{90}{°}$ khi ta nhìn quỹ đạo từ cạnh bên. Sao 1 đi trên một đường tròn bán kính $a_1$ với tốc độ $2\pi a_1/P$. Chỉ phần vận tốc của nó dọc theo đường ngắm làm dịch các vạch của nó. Phần ấy dao động giữa $+K_1$ và $-K_1$ quanh vận tốc của khối tâm, với
+Xét các quỹ đạo tròn. Cho mặt phẳng quỹ đạo hợp với mặt phẳng bầu trời độ nghiêng $i$, với $i = \qty{90}{°}$ khi ta nhìn quỹ đạo từ cạnh bên. Sao 1 đi trên một đường tròn bán kính $a_1$ với tốc độ $2\pi a_1/P$. Chỉ phần vận tốc của nó dọc theo đường ngắm làm dịch các vạch của nó. Phần ấy dao động giữa $+K_1$ và $-K_1$ quanh vận tốc của khối tâm, với
 $$ K_1 = \frac{2 \pi a_1 \sin i}{P} , \qquad K_2 = \frac{2 \pi a_2 \sin i}{P} . $$
 Các nửa biên độ $K_1$ và $K_2$ được đọc từ hai đường cong. Tỉ số của chúng cho tỉ số khối lượng theo @eq:hrd-orbit-ratio, với $\sin i$ và $P$ triệt tiêu:
 $$ \frac{m_1}{m_2} = \frac{K_2}{K_1} . $$ {#eq:hrd-mass-ratio}
@@ -64,7 +64,7 @@ $$ (m_1 + m_2) \sin^3 i = \frac{P\,(K_1 + K_2)^3}{2 \pi G} . $$ {#eq:hrd-sb-mass
 @fig:hrd-velocity-curves cho thấy các đường cong vận tốc của một sao đôi có quỹ đạo tròn và quang phổ ở bốn thời điểm. Khi một sao tiến về phía ta, sao kia lùi ra xa, nên hai đường cong dao động ngược chiều nhau. Mỗi vạch tách làm hai ở các tốc độ lớn nhất, và hai nửa nhập lại khi cả hai sao cắt ngang đường ngắm. Sao có biên độ nhỏ hơn là sao nặng hơn, như @eq:hrd-mass-ratio cho biết. Chương 5 đã cân một cặp như thế trong @exr:spc-binary.
 
 ::: figure fig:hrd-velocity-curves {fig=a1-08-velocity-curves width=1}
-Một sao đôi quang phổ có quỹ đạo tròn nhìn từ cạnh bên, với các số của @ex:hrd-sb-masses. Trên: vận tốc xuyên tâm của sao 1 (nét liền) và sao 2 (nét đứt) theo thời gian, trong hai chu kì; vận tốc của khối tâm được lấy bằng 0. Dưới: vạch H$\alpha$ trong ánh sáng của cặp sao ở bốn thời điểm a, b, c và d. Ở a và c vạch tách làm hai; ở b và d hai sao chuyển động ngang qua đường ngắm và hai vạch nhập lại.
+Một sao đôi quang phổ có quỹ đạo tròn nhìn từ cạnh bên, với các số của @ex:hrd-sb-masses. Trên: vận tốc xuyên tâm của sao 1 (nét liền) và sao 2 (nét đứt) theo thời gian, trong hai chu kì. Vận tốc của khối tâm được lấy bằng 0. Dưới: vạch H$\alpha$ trong ánh sáng của cặp sao ở bốn thời điểm a, b, c và d. Ở a và c vạch tách làm hai. Ở b và d hai sao chuyển động ngang qua đường ngắm, và hai vạch nhập lại.
 :::
 
 Các độ dịch chỉ cho tốc độ nhân với $\sin i$, nên @eq:hrd-sb-mass cho khối lượng nhân với $\sin^3 i$. Đó là các cận dưới: một quỹ đạo nhìn ở $i = \qty{30}{°}$ giấu đi bảy phần tám khối lượng. Tỉ số của @eq:hrd-mass-ratio không cần độ nghiêng. Để có chính các khối lượng, ta cần $i$, và một lần che khuất cho ta biết nó.
@@ -81,13 +81,13 @@ tức $18{,}7\,R_\odot$, khoảng một phần năm khoảng cách từ Sao Th�
 
 ## Sao đôi che khuất
 
-Nếu ta nhìn quỹ đạo gần như từ cạnh bên, mỗi sao đi qua phía trước sao kia một lần trong mỗi chu kì, và ánh sáng của cặp sao giảm xuống. Một **sao đôi che khuất** là một sao đôi có hai sao đi qua phía trước nhau khi nhìn từ Trái Đất, nên ánh sáng của nó mờ đi vào những thời điểm đều đặn. Đồ thị của ánh sáng theo thời gian là đường cong ánh sáng của nó. @fig:hrd-light-curve cho thấy một đường cong như vậy, cùng hình học ở mỗi lần giảm sáng.
+Nếu ta nhìn quỹ đạo gần như từ cạnh bên, mỗi sao đi qua phía trước sao kia một lần trong mỗi chu kì, và ánh sáng của cặp sao giảm xuống. Một **sao đôi che khuất** là một sao đôi có hai sao đi qua phía trước nhau khi nhìn từ Trái Đất. Ánh sáng của nó mờ đi vào những thời điểm đều đặn. Đồ thị của ánh sáng theo thời gian là đường cong ánh sáng của nó. @fig:hrd-light-curve cho thấy một đường cong như vậy, cùng hình học ở mỗi lần giảm sáng.
 
 ::: figure fig:hrd-light-curve {fig=a1-08-light-curve width=1}
-Ánh sáng của sao đôi trong @ex:hrd-sb-masses và @ex:hrd-eclipse-radii, với quỹ đạo nhìn từ cạnh bên và bỏ qua sự tối ở rìa đĩa. (a) Ánh sáng theo thời gian trong một chu kì, tính theo phần của ánh sáng bên ngoài các lần giảm sáng. Bên cạnh mỗi lần giảm sáng là hai đĩa sao như ta thấy ở giữa lần ấy: lần giảm sâu khi sao lạnh hơn đi qua phía trước sao nóng hơn, lần giảm nông khi nó đi ra phía sau. (b) Lần giảm sâu trên một thang thời gian lớn hơn, với bốn lần tiếp xúc từ 1 đến 4 và hai đĩa sao ở mỗi lần.
+Ánh sáng của sao đôi trong @ex:hrd-sb-masses và @ex:hrd-eclipse-radii, với quỹ đạo nhìn từ cạnh bên và bỏ qua sự tối ở rìa đĩa. (a) Ánh sáng theo thời gian trong một chu kì, tính theo phần của ánh sáng bên ngoài các lần giảm sáng. Bên cạnh mỗi lần giảm sáng là hai đĩa sao như ta thấy ở giữa lần ấy. Trong lần giảm sâu, sao lạnh hơn đi qua phía trước sao nóng hơn, còn trong lần giảm nông nó đi ra phía sau. (b) Lần giảm sâu trên một thang thời gian lớn hơn, với bốn lần tiếp xúc từ 1 đến 4 và hai đĩa sao ở mỗi lần.
 :::
 
-Hai lần giảm sáng có độ sâu khác nhau. Ở giữa mỗi lần giảm sáng trong @fig:hrd-light-curve, sao nhỏ hơn che một diện tích đĩa bằng diện tích của chính nó. Trong lần giảm sâu, diện tích ấy bị lấy từ sao nóng hơn, còn trong lần giảm nông thì từ sao lạnh hơn. Mỗi mét vuông của một sao nóng hơn phát ra nhiều ánh sáng hơn, theo @eq:str-luminosity-radius, nên lần giảm sâu hơn là lần mà sao nóng hơn bị che. Tỉ số độ sâu cho tỉ số nhiệt độ của hai bề mặt.
+Hai lần giảm sáng có độ sâu khác nhau. Ở giữa mỗi lần giảm sáng trong @fig:hrd-light-curve, sao nhỏ hơn che một diện tích đĩa bằng diện tích của chính nó. Trong lần giảm sâu, diện tích ấy bị lấy từ sao nóng hơn, còn trong lần giảm nông thì từ sao lạnh hơn. Mỗi mét vuông của một sao nóng hơn phát ra nhiều ánh sáng hơn, theo @eq:str-luminosity-radius, nên lần giảm sâu hơn che sao nóng hơn. Tỉ số độ sâu cho tỉ số nhiệt độ của hai bề mặt.
 
 Thời gian cho kích thước. Lần che khuất bắt đầu ở lần tiếp xúc thứ nhất, khi mép hai đĩa chạm nhau. Ở lần tiếp xúc thứ hai, đĩa nhỏ nằm trọn phía trước đĩa lớn, và ở lần thứ ba nó bắt đầu rời đi. Ở lần tiếp xúc thứ tư, lần che khuất kết thúc. Trong khoảng thời gian ngắn của một lần che khuất, hai sao đi gần như theo đường thẳng, với tốc độ $v = K_1 + K_2$ của sao này so với sao kia. Từ lần tiếp xúc thứ nhất đến thứ tư, sao nhỏ đi qua một quãng $2(R_\mathrm{L} + R_\mathrm{S})$, và từ lần thứ hai đến thứ ba một quãng $2(R_\mathrm{L} - R_\mathrm{S})$. Ở đây $R_\mathrm{L}$ và $R_\mathrm{S}$ là bán kính của sao lớn hơn và sao nhỏ hơn. Cộng và trừ hai khoảng thời gian:
 $$ R_\mathrm{L} = \frac{v}{4} \left( t_{14} + t_{23} \right) , \qquad R_\mathrm{S} = \frac{v}{4} \left( t_{14} - t_{23} \right) , $$ {#eq:hrd-eclipse-radii}
@@ -107,7 +107,7 @@ Một lần che khuất cũng xác định độ nghiêng. Hai sao của @ex:hrd
 
 Một sao đôi vừa che khuất vừa cho thấy vạch của cả hai sao cho ta mọi thứ cùng lúc. Các đường cong vận tốc cho $K_1$, $K_2$ và $P$, còn đường cong ánh sáng cho $i$ và độ dài của các lần giảm sáng. Từ đó ra hai khối lượng và hai bán kính, tính bằng kilôgam và mét. Với nhiệt độ lấy từ quang phổ, $L = 4\pi R^2 \sigma T_\mathrm{eff}^4$ khi đó cho độ trưng, mà không cần đến khoảng cách.
 
-Torres, Andersen và Giménez đã tập hợp các sao đôi loại này có khối lượng và bán kính được biết với sai số 3 phần trăm hoặc nhỏ hơn [@torres2010]. Họ chọn các cặp tách rời, có hai sao cách xa nhau so với bán kính của chúng và không trao đổi vật chất, nên mỗi sao sống như một sao đơn. Danh sách có 95 sao đôi và 190 ngôi sao, từ $0{,}21\,M_\odot$ đến $27\,M_\odot$, là bộ dữ liệu `eclipsing-binaries`. Sai số trung vị là 1,0 phần trăm cho khối lượng và 1,1 phần trăm cho bán kính.
+Torres, Andersen và Giménez đã tập hợp các sao đôi loại này có khối lượng và bán kính được biết với sai số 3 phần trăm hoặc nhỏ hơn [@torres2010]. Họ chọn các cặp tách rời, có hai sao cách xa nhau so với bán kính của chúng và không trao đổi vật chất. Mỗi sao trong một cặp như thế sống như một sao đơn. Danh sách có 95 sao đôi và 190 ngôi sao, từ $0{,}21\,M_\odot$ đến $27\,M_\odot$, là bộ dữ liệu `eclipsing-binaries`. Sai số trung vị là 1,0 phần trăm cho khối lượng và 1,1 phần trăm cho bán kính.
 
 ::: figure fig:hrd-mass-radius {fig=a1-08-mass-radius width=0.8}
 Bán kính theo khối lượng, cả hai trên thang lôgarit, cho 190 ngôi sao trong các sao đôi che khuất tách rời của Torres và cộng sự [@torres2010]. Mỗi sao có thanh sai số của nó, với phần lớn các sao thì nhỏ hơn chấm. Chấm đặc: các sao thuộc dãy chính. Vòng tròn rỗng: các sao khổng lồ và các sao vẫn đang co lại về phía dãy chính. Dấu chữ thập là Mặt Trời.

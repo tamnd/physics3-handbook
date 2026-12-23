@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/08-hr-diagram/exercises.md
-source_hash: "75c9b836"
+source_hash: "0acfd270"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -109,7 +109,7 @@ Một sao B trên dãy chính có khối lượng $6\,M_\odot$. (a) Nhiên liệ
 :::
 
 ::: exercise exr:hrd-mystery-cluster (Tuổi của một cụm sao) {level=2 kind=data}
-@fig:hrd-exr-cluster cho biểu đồ HR của một cụm sao mở giả định, không có bụi phía trước. (a) Đọc cấp sao tuyệt đối $M_G$ tại điểm rẽ. (b) Làm theo các bước của @ex:hrd-cluster-age để tìm độ trưng, khối lượng và thời gian sống trên dãy chính của các sao tại điểm rẽ, và từ đó tìm tuổi của cụm. (c) Giả sử bạn đọc điểm rẽ mờ hơn thực tế 0,3 cấp sao. Tuổi thay đổi thế nào?
+@fig:hrd-exr-cluster cho biểu đồ HR của một cụm sao mở giả định, không có bụi phía trước. (a) Đọc cấp sao tuyệt đối $M_G$ tại điểm rẽ. (b) Làm theo các bước của @ex:hrd-cluster-age để tìm độ trưng, khối lượng và thời gian sống trên dãy chính của các sao tại điểm rẽ. Từ đó tìm tuổi của cụm. (c) Giả sử bạn đọc điểm rẽ mờ hơn thực tế 0,3 cấp sao. Tuổi thay đổi thế nào?
 :::
 
 ::: figure fig:hrd-exr-cluster {fig=a1-08-exr-cluster width=0.8}

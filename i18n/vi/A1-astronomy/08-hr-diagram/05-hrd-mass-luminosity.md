@@ -1,7 +1,7 @@
 ---
 title: Khối lượng và độ trưng
 source: content/A1-astronomy/08-hr-diagram/05-hrd-mass-luminosity.md
-source_hash: "1c313705"
+source_hash: "97326d44"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Số mũ $a$ là hệ số góc của đường thẳng trên thang lôgarit. N�
 
 Phép khớp của bài thực hành dưới đây cho $a = 3{,}86 \pm 0{,}03$ với 180 sao dãy chính. Nó khớp với giá trị 3,9 của sách OpenStax [@fraknoi2022, Section 18.2]. Đường thẳng đi qua khối lượng Mặt Trời ở $1{,}2\,L_\odot$, gần với chính Mặt Trời. Thêm một phần mười khối lượng Mặt Trời cho thêm khoảng 45 phần trăm ánh sáng, vì $1{,}1^{3{,}86} = 1{,}45$.
 
-Các ngôi sao tản ra quanh đường thẳng theo một thừa số 1,45 về độ trưng, một độ lệch chuẩn. Độ trưng của chúng được đo với sai số khoảng 10 phần trăm, nên độ tản này là thật. Các sao cùng khối lượng khác nhau về tuổi và về thành phần. Một ngôi sao sáng dần lên chậm chạp khi nó đốt hiđrô ở tâm, và một ngôi sao có nhiều nguyên tố nặng hơn trong khí thì mờ hơn ở cùng khối lượng. Hệ thức chỉ đúng cho các sao dãy chính. Các sao trong @fig:hrd-mass-luminosity đang rời dãy chính nằm phía trên đường thẳng, còn Sirius B, với $1{,}018\,M_\odot$ và $0{,}024\,L_\odot$ [@bond2017], nằm thấp hơn rất xa.
+Các ngôi sao tản ra quanh đường thẳng theo một thừa số 1,45 về độ trưng, một độ lệch chuẩn. Độ trưng của chúng được đo với sai số khoảng 10 phần trăm, nên độ tản này là thật. Các sao cùng khối lượng khác nhau về tuổi và về thành phần. Một ngôi sao sáng dần lên chậm chạp khi nó đốt hiđrô ở tâm. Một ngôi sao có nhiều nguyên tố nặng hơn trong khí thì mờ hơn ở cùng khối lượng. Hệ thức chỉ đúng cho các sao dãy chính. Các sao trong @fig:hrd-mass-luminosity đang rời dãy chính nằm phía trên đường thẳng, còn Sirius B, với $1{,}018\,M_\odot$ và $0{,}024\,L_\odot$ [@bond2017], nằm thấp hơn rất xa.
 
 Không một lũy thừa nào khớp với mọi khối lượng. Dưới $1{,}5\,M_\odot$, các sao trong danh sách cho hệ số góc 4,2, và trên $5\,M_\odot$ cho hệ số góc 3,2: đường thẳng bị uốn cong. Số mũ $a$ là một giá trị trung bình trên một khoảng khối lượng, nên một giá trị của $a$ cần đi kèm khoảng mà nó được khớp trên đó.
 
@@ -37,7 +37,7 @@ Luật lũy thừa với $a = 3{,}5$ cho $10^{3{,}5} = 3200\,L_\odot$, thấp h�
 @fig:hrd-ms-mass đặt các sao của danh sách lên biểu đồ HR, với khối lượng của một số sao ghi bên cạnh. Chúng nằm dọc theo dãy chính của các sao lùn trung bình trong @fig:hrd-radius-lines, theo thứ tự khối lượng. Các sao nhẹ nằm ở dưới bên phải, còn các sao nặng ở trên bên trái. Bảng cho các loại quang phổ của các sao trong danh sách ở mỗi khoảng khối lượng.
 
 ::: figure fig:hrd-ms-mass {fig=a1-08-ms-mass width=0.8}
-180 sao dãy chính của @fig:hrd-mass-luminosity trên biểu đồ HR, độ trưng theo nhiệt độ hiệu dụng, cả hai trên thang lôgarit, với nhiệt độ tăng về bên trái [@torres2010]. Các con số cho khối lượng của một số sao, tính bằng khối lượng Mặt Trời. Đường liền là dãy chính của các sao lùn trung bình [@pecaut2013].
+180 sao dãy chính của @fig:hrd-mass-luminosity trên biểu đồ HR [@torres2010]. Độ trưng theo nhiệt độ hiệu dụng, cả hai trên thang lôgarit, với nhiệt độ tăng về bên trái. Các con số cho khối lượng của một số sao, tính bằng khối lượng Mặt Trời. Đường liền là dãy chính của các sao lùn trung bình [@pecaut2013].
 :::
 
 | Khối lượng ($M_\odot$) | Số sao trong danh sách | Loại quang phổ |
@@ -49,22 +49,22 @@ Luật lũy thừa với $a = 3{,}5$ cho $10^{3{,}5} = 3200\,L_\odot$, thấp h�
 | 4 đến 10 | 20 | B7 đến B1 |
 | 10 đến 27 | 17 | B2 đến O7 |
 
-Khối lượng quyết định vị trí của một ngôi sao trên dãy chính, còn tuổi và thành phần chỉ dời nó đi một chút. Cũng các sao ấy cho độ dốc của dãy chính trên biểu đồ. Bán kính của chúng tăng theo $R \propto M^{0{,}67}$ (@sec:hrd-binary-masses) và độ trưng theo $L \propto M^{3{,}86}$. Theo @eq:str-luminosity-radius, $T_\mathrm{eff}^4 \propto L/R^2 \propto M^{3{,}86 - 1{,}34} = M^{2{,}52}$, nên $T_\mathrm{eff} \propto M^{0{,}63}$. Vậy dọc theo dãy chính, $L \propto T_\mathrm{eff}^{3{,}86/0{,}63} = T_\mathrm{eff}^{6{,}1}$. Dải của biểu đồ HR leo lên khoảng 6 đơn vị $\log_{10} L$ cho mỗi bước 1 đơn vị $\log_{10} T_\mathrm{eff}$, dốc hơn các đường cùng bán kính, vốn leo 4.
+Khối lượng quyết định vị trí của một ngôi sao trên dãy chính, còn tuổi và thành phần chỉ dời nó đi một chút. Cũng các sao ấy cho độ dốc của dãy chính trên biểu đồ. Bán kính của chúng tăng theo $R \propto M^{0{,}67}$ (@sec:hrd-binary-masses) và độ trưng theo $L \propto M^{3{,}86}$. Theo @eq:str-luminosity-radius, $T_\mathrm{eff}^4 \propto L/R^2 \propto M^{3{,}86 - 1{,}34} = M^{2{,}52}$, nên $T_\mathrm{eff} \propto M^{0{,}63}$. Vậy dọc theo dãy chính, $L \propto T_\mathrm{eff}^{3{,}86/0{,}63} = T_\mathrm{eff}^{6{,}1}$. Dải của biểu đồ HR leo lên khoảng 6 đơn vị $\log_{10} L$ cho mỗi bước 1 đơn vị $\log_{10} T_\mathrm{eff}$. Các đường cùng bán kính chỉ leo 4.
 
 ## Từ 0,08 đến khoảng 150 lần khối lượng Mặt Trời
 
-Một ngôi sao có một khối lượng nhỏ nhất. Một khối khí nhẹ hơn khoảng $1/12$ Mặt Trời, $0{,}08\,M_\odot$, co lại và nóng lên, nhưng tâm của nó không bao giờ đủ nóng để tổng hợp các proton [@fraknoi2022, Section 18.2]. Một khối khí như thế không phải là một ngôi sao. Các sao nhẹ nhất trong danh sách, CM Draconis A và B, có 0,23 và $0{,}21\,M_\odot$ và chỉ sáng $0{,}005\,L_\odot$.
+Một ngôi sao có một khối lượng nhỏ nhất. Một khối khí nhẹ hơn khoảng $1/12$ Mặt Trời, $0{,}08\,M_\odot$, co lại và nóng lên. Nhưng tâm của nó không bao giờ đủ nóng để tổng hợp các proton [@fraknoi2022, Section 18.2]. Một khối khí như thế không phải là một ngôi sao. Các sao nhẹ nhất trong danh sách, CM Draconis A và B, có 0,23 và $0{,}21\,M_\odot$ và chỉ sáng $0{,}005\,L_\odot$.
 
 Các sao nặng nhất thì hiếm và khó cân. Figer đã đếm các sao của cụm Arches gần tâm Thiên Hà, một cụm trẻ có nhiều sao nặng [@figer2005]. Từ số lượng các sao nhẹ hơn, ông dự đoán có vài sao trên $130\,M_\odot$, nhưng không tìm thấy sao nào. Ông đặt một giới hạn trên gần $150\,M_\odot$. Sách OpenStax chấp nhận rằng một vài sao có thể đạt tới $250\,M_\odot$ [@fraknoi2022, Section 18.2]. Dù theo cách nào, khối lượng của các sao trải trên một thừa số khoảng 2000.
 
-Độ trưng trải rộng hơn nhiều. Chỉ riêng trong danh sách, từ CM Draconis B đến V3903 Sagittarii A, khối lượng tăng 130 lần, còn độ trưng tăng từ $0{,}0049\,L_\odot$ lên $1{,}2 \times 10^5\,L_\odot$, gấp 25 triệu lần. Các sao phổ biến nằm ở đầu nhẹ. Phần lớn các sao trong vòng $\qty{10}{pc}$ quanh Mặt Trời là sao lùn M (@sec:hrd-the-diagram), và theo bảng, chúng có khối lượng nhỏ hơn khoảng một nửa khối lượng Mặt Trời.
+Độ trưng trải rộng hơn nhiều. Chỉ riêng trong danh sách, từ CM Draconis B đến V3903 Sagittarii A, khối lượng tăng 130 lần. Độ trưng tăng 25 triệu lần, từ $0{,}0049\,L_\odot$ lên $1{,}2 \times 10^5\,L_\odot$. Các sao phổ biến nằm ở đầu nhẹ. Phần lớn các sao trong vòng $\qty{10}{pc}$ quanh Mặt Trời là sao lùn M (@sec:hrd-the-diagram). Theo bảng, chúng có khối lượng nhỏ hơn khoảng một nửa khối lượng Mặt Trời.
 
 ## Thực hành: hệ số góc từ dữ liệu
 
 ::: lab lab:hrd-mass-luminosity (Hệ số góc của hệ thức khối lượng - độ trưng) {kind=data data=eclipsing-binaries}
 *Mục tiêu.* Tìm số mũ $a$ của @eq:hrd-mass-luminosity, cùng độ bất định của nó, từ các sao dãy chính trong các sao đôi che khuất tách rời.
 
-*Dữ liệu.* Tệp `stars.csv` của bộ dữ liệu `eclipsing-binaries` chứa 190 ngôi sao của Torres, Andersen và Giménez [@torres2010]. Với mỗi sao, nó cho khối lượng, bán kính, nhiệt độ hiệu dụng, hấp dẫn bề mặt $\log_{10} g$ và $\log_{10}(L/L_\odot)$, mỗi đại lượng kèm sai số, và một cờ `pms` cho các sao vẫn đang co lại về phía dãy chính. Giữ lại 180 sao có $\log_{10} g \geq 3{,}5$ (theo cm/s², đơn vị của danh sách) và `pms` bằng 0. Việc này loại bỏ các sao khổng lồ, vốn có hấp dẫn bề mặt thấp, và các sao đang co lại. Script `fetch.py` tải lại bảng từ VizieR và đối chiếu nó với tệp đã lưu.
+*Dữ liệu.* Tệp `stars.csv` của bộ dữ liệu `eclipsing-binaries` chứa 190 ngôi sao của Torres, Andersen và Giménez [@torres2010]. Với mỗi sao, nó cho khối lượng, bán kính, nhiệt độ hiệu dụng, hấp dẫn bề mặt $\log_{10} g$ và $\log_{10}(L/L_\odot)$, mỗi đại lượng kèm sai số. Một cờ `pms` đánh dấu các sao vẫn đang co lại về phía dãy chính. Giữ lại 180 sao có $\log_{10} g \geq 3{,}5$ (theo cm/s², đơn vị của danh sách) và `pms` bằng 0. Việc này loại bỏ các sao khổng lồ, vốn có hấp dẫn bề mặt thấp, và các sao đang co lại. Script `fetch.py` tải lại bảng từ VizieR và đối chiếu nó với tệp đã lưu.
 
 *Phương pháp.* (1) Với mỗi sao, tính $x_i = \log_{10}(M_i/M_\odot)$ và lấy $y_i = \log_{10}(L_i/L_\odot)$. (2) Khớp đường thẳng $y = b + a x$ bằng bình phương tối thiểu, phép khớp đường thẳng của Math 3.0 (math3:P2, Chương 10):
 $$ a = \frac{\sum_i (x_i - \bar x)(y_i - \bar y)}{\sum_i (x_i - \bar x)^2} , \qquad b = \bar y - a \bar x . $$

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/08-hr-diagram/solutions.md
-source_hash: "9a5a543c"
+source_hash: "deef07c4"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -180,7 +180,7 @@ Với $R$ cố định, hai số hạng cuối là hằng số, nên $\log_{10} 
 
 (b) Không. Tỉ số $K_2/K_1$ không phụ thuộc vào $i$, vì cả hai tốc độ đều mang cùng thừa số $\sin i$.
 
-(c) Các đường cong cho $(m_1 + m_2) \sin^3 i$. Vì $\sin^3 i$ không lớn hơn 1, các khối lượng thật ít nhất bằng các giá trị tìm được với $i = \qty{90}{°}$, và chúng tăng lên khi quỹ đạo quay dần về phía nhìn chính diện.
+(c) Các đường cong cho $(m_1 + m_2) \sin^3 i$. Vì $\sin^3 i$ không lớn hơn 1, các khối lượng thật ít nhất bằng các giá trị tìm được với $i = \qty{90}{°}$. Chúng tăng lên khi quỹ đạo quay dần về phía nhìn chính diện.
 :::
 
 ::: answer exr:hrd-eclipse-times

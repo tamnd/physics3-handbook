@@ -105,7 +105,7 @@ A B star of the main sequence has a mass of $6\,M_\odot$. (a) By what factors do
 :::
 
 ::: exercise exr:hrd-mystery-cluster (The age of a cluster) {level=2 kind=data}
-@fig:hrd-exr-cluster shows the HR diagram of a made-up open cluster, with no dust in front of it. (a) Read the absolute magnitude $M_G$ at the turn-off. (b) Follow the steps of @ex:hrd-cluster-age to find the luminosity, the mass and the main-sequence lifetime of the stars at the turn-off, and so the age of the cluster. (c) Suppose you read the turn-off 0.3 magnitudes too faint. How does the age change?
+@fig:hrd-exr-cluster shows the HR diagram of a made-up open cluster, with no dust in front of it. (a) Read the absolute magnitude $M_G$ at the turn-off. (b) Follow the steps of @ex:hrd-cluster-age to find the luminosity, the mass and the main-sequence lifetime of the stars at the turn-off. Then find the age of the cluster. (c) Suppose you read the turn-off 0.3 magnitudes too faint. How does the age change?
 :::
 
 ::: figure fig:hrd-exr-cluster {fig=a1-08-exr-cluster width=0.8}
