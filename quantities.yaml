@@ -5808,3 +5808,13 @@
   dim: L
   unit: m
   home: T1/05-heat-transfer
+- symbol: S
+  name: entropy
+  dim: M L^2 T^-2 Θ^-1
+  unit: J/K
+  home: T1/08-entropy
+- symbol: \Delta S
+  name: change of the entropy
+  dim: M L^2 T^-2 Θ^-1
+  unit: J/K
+  home: T1/08-entropy

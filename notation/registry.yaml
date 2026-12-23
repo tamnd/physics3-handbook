@@ -2633,6 +2633,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the entropy of radiation
+      # T1 chapter 8, Entropy
+      - scope: T1/08-entropy
+        meaning: the entropy of a system
       # F2 chapter 9, Fitting a straight line
       - scope: F2/09-straight-line-fit
         meaning: 'the sum of the squared residuals'
@@ -2722,6 +2725,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the temperature of a body at the start of its cooling
+      # T1 chapter 8, Entropy
+      - scope: T1/08-entropy
+        meaning: the temperature of the surroundings, or of one large reservoir
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the temperature of the standard atmosphere at sea level
@@ -6798,6 +6804,19 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the sum of the squares of the deviations of X from its mean'
+  # T1 Thermal Physics, chapter 8
+  - latex: '\delta Q_\mathrm{rev}'
+    macro: '\delta Q_\mathrm{rev}'
+    meaning: a small heat on a reversible path
+    volume: T1
+  - latex: 'Q_i'
+    macro: 'Q_i'
+    meaning: 'the heat that a system takes from the body number $i$'
+    volume: T1
+  - latex: 'T_i'
+    macro: 'T_i'
+    meaning: 'the temperature of the body number $i$'
+    volume: T1
   # T1 Thermal Physics, chapter 5
   - latex: 'T_\mathrm{m}'
     macro: 'T_\mathrm{m}'

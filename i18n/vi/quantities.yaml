@@ -892,3 +892,5 @@ thermal diffusivity: hệ số khuếch tán nhiệt
 time constant of an arch of temperature in a slab: hằng số thời gian của nhịp vòm nhiệt độ trong tấm phẳng
 swing of the temperature of a surface: biên độ của nhiệt độ bề mặt
 depth at which a swing of the temperature falls to 1/e: độ sâu mà ở đó biên độ nhiệt độ giảm còn 1/e
+entropy: entropy
+change of the entropy: độ biến thiên entropy
