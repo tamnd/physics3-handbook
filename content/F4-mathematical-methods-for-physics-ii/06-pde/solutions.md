@@ -28,7 +28,7 @@ title: Solutions
 1. The profile is a straight line from \qty{30}{°C} to \qty{70}{°C}, rising \qty{100}{K/m}. At \qty{0.10}{m} it is \qty{40}{°C}.
 2. $x^2 - y^2$ and $xy$. For $x^2 + y^2$, $\nabla^2 u = 4$.
 3. No. By the mean-value rule the hottest point of a steady plate lies on its edge, so no point inside passes \qty{40}{°C}.
-4. The point $(a, a)$ sees the heater under the angle $\varphi = \arctan 2 = 1.1071$, so $T = \qty{20}{°C} + \qty{40}{K} \times 1.1071/\pi = \qty{34.097}{°C}$.
+4. The point $(a, a)$ sees the heater under the angle $\varphi = \arctan 2 = 1.10715$, so $T = \qty{20}{°C} + \qty{40}{K} \times 1.10715/\pi = \qty{34.097}{°C}$.
 :::
 
 ::: answer chk:pde-conditions
@@ -243,7 +243,7 @@ Backwards in time the mode $\sin(n\pi x/L)$ grows by $e^{n^2\pi^2 s}$. Set $0.00
 :::
 
 ::: solution exr:pde-backward-ripple
-(a) Forward in time the mode $n$ decays as $e^{-n^2\pi^2 s}$, so backward it grows as $e^{n^2\pi^2 s}$. The main mode is $e^{\pi^2 s}$ and the ripple is $0.001\,e^{100\pi^2 s}$. They are equal when $e^{99\pi^2 s} = 1000$, that is at $s = \ln 1000/(99\pi^2) = 6.9078/977.08 = 0.0070697$.
+(a) Forward in time the mode $n$ decays as $e^{-n^2\pi^2 s}$, so backward it grows as $e^{n^2\pi^2 s}$. The main mode is $e^{\pi^2 s}$ and the ripple is $0.001\,e^{100\pi^2 s}$. They are equal when $e^{99\pi^2 s} = 1000$, that is at $s = \ln 1000/(99\pi^2) = 6.9078/977.09 = 0.0070697$.
 
 (b) $t = sL^2/D = 0.0070697 \times (\qty{0.02}{m})^2/(\qty{5e-10}{m^2/s}) = \qty{5655.8}{s} = \qty{1.5710}{h}$.
 

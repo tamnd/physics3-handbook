@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/solutions.md
-source_hash: "7c1243a4"
+source_hash: "2e6bc003"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,7 +32,7 @@ reviewed_by: ""
 1. Phân bố là đường thẳng từ \qty{30}{°C} tới \qty{70}{°C}, tăng \qty{100}{K/m}. Tại \qty{0.10}{m} nhiệt độ là \qty{40}{°C}.
 2. $x^2 - y^2$ và $xy$. Với $x^2 + y^2$, $\nabla^2 u = 4$.
 3. Không. Theo quy tắc giá trị trung bình, điểm nóng nhất của tấm ở trạng thái dừng nằm trên biên, nên không điểm nào bên trong vượt quá \qty{40}{°C}.
-4. Điểm $(a, a)$ nhìn bộ nung dưới góc $\varphi = \arctan 2 = 1{,}1071$, nên $T = \qty{20}{°C} + \qty{40}{K} \times 1{,}1071/\pi = \qty{34.097}{°C}$.
+4. Điểm $(a, a)$ nhìn bộ nung dưới góc $\varphi = \arctan 2 = 1{,}10715$, nên $T = \qty{20}{°C} + \qty{40}{K} \times 1{,}10715/\pi = \qty{34.097}{°C}$.
 :::
 
 ::: answer chk:pde-conditions
@@ -247,7 +247,7 @@ Ngược thời gian, mode $\sin(n\pi x/L)$ tăng theo $e^{n^2\pi^2 s}$. Đặt 
 :::
 
 ::: solution exr:pde-backward-ripple
-(a) Xuôi thời gian, mode $n$ tắt dần theo $e^{-n^2\pi^2 s}$, nên ngược thời gian nó tăng theo $e^{n^2\pi^2 s}$. Mode chính là $e^{\pi^2 s}$ và gợn sóng là $0{,}001\,e^{100\pi^2 s}$. Chúng bằng nhau khi $e^{99\pi^2 s} = 1000$, tức tại $s = \ln 1000/(99\pi^2) = 6{,}9078/977{,}08 = 0{,}0070697$.
+(a) Xuôi thời gian, mode $n$ tắt dần theo $e^{-n^2\pi^2 s}$, nên ngược thời gian nó tăng theo $e^{n^2\pi^2 s}$. Mode chính là $e^{\pi^2 s}$ và gợn sóng là $0{,}001\,e^{100\pi^2 s}$. Chúng bằng nhau khi $e^{99\pi^2 s} = 1000$, tức tại $s = \ln 1000/(99\pi^2) = 6{,}9078/977{,}09 = 0{,}0070697$.
 
 (b) $t = sL^2/D = 0{,}0070697 \times (\qty{0.02}{m})^2/(\qty{5e-10}{m^2/s}) = \qty{5655.8}{s} = \qty{1.5710}{h}$.
 
