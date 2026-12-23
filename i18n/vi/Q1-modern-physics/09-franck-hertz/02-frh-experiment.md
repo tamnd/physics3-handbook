@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm Franck-Hertz
 source: content/Q1-modern-physics/09-franck-hertz/02-frh-experiment.md
-source_hash: "87fd722d"
+source_hash: "402e7895"
 translator: agent
 reviewed_by: ""
 ---
@@ -69,7 +69,7 @@ Sai số đọc $\qty{0.03}{V}$ trên mỗi đỉnh chỉ gây ra $\qty{0.02}{V}
 Một ống hiện đại cho thấy nhiều đỉnh hơn hẳn. Rapior, Sengstock và Baev dùng một ống thuỷ ngân thương mại với $L = \qty{7}{mm}$, nung tới $\qty{170}{°C}$, và quét $V_\mathrm{a}$ tới $\qty{60}{V}$ [@rapior2006].
 
 ::: experiment xp:frh-2006 (Một đường cong dòng điện hiện đại của thuỷ ngân)
-Bộ dữ liệu `rapior2006` chứa đường cong ở Hình 3 của họ, đọc từ ảnh với độ chính xác cỡ $\qty{0.1}{V}$ và $\qty{0.15}{nA}$, @fig:frh-modern-curve. Dưới khoảng $\qty{16}{V}$, dòng điện ở quanh $\qty{1}{nA}$. Trên mức đó, dòng điện dao động, với các đáy sâu dần khi điện áp tăng. Ta xác định các đáy từ thứ 4 đến thứ 12 bằng một parabol qua năm số đọc quanh mỗi đáy. Chúng nằm tại 19,41; 24,12; 28,94; 33,75; 38,60; 43,54; 48,49; 53,44 và $\qty{58.60}{V}$.
+Bộ dữ liệu `rapior2006` chứa đường cong ở Hình 3 của họ [@rapior2006], đọc từ ảnh với độ chính xác cỡ $\qty{0.1}{V}$ và $\qty{0.15}{nA}$, @fig:frh-modern-curve. Dưới khoảng $\qty{16}{V}$, dòng điện ở quanh $\qty{1}{nA}$. Trên mức đó, dòng điện dao động, với các đáy sâu dần khi điện áp tăng. Ta xác định các đáy từ thứ 4 đến thứ 12 bằng một parabol qua năm số đọc quanh mỗi đáy. Chúng nằm tại 19,41; 24,12; 28,94; 33,75; 38,60; 43,54; 48,49; 53,44 và $\qty{58.60}{V}$.
 :::
 
 ::: figure fig:frh-modern-curve {fig=q1-09-modern-curve width=1}
