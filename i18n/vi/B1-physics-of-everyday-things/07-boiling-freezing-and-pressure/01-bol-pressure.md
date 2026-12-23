@@ -10,7 +10,7 @@ Một gói bim bim kín mua ở Hà Nội phồng lên trên chuyến xe lên Đ
 
 ## Trọng lượng của không khí
 
-Áp suất là lực tác dụng lên một bề mặt chia cho diện tích của nó (T1, @eq:gas-pressure). Ở mực nước biển, không khí ép lên mỗi mét vuông với lực khoảng $\qty{101}{kN}$. Giá trị chuẩn, một átmốtphe, là $\const{atm}$. Lực lớn như vậy từ đâu ra? Hãy nghĩ tới một cột không khí có đáy một mét vuông, từ mặt đất lên tới đỉnh của khí quyển (@fig:bol-column). Không khí trong cột đứng yên, nên mặt đất phải đỡ toàn bộ trọng lượng của nó. Lực ép của không khí lên mặt đất là trọng lượng ấy chia cho diện tích đáy.
+Áp suất là lực tác dụng lên một bề mặt chia cho diện tích của nó (T1, @eq:gas-pressure). Ở mực nước biển, không khí ép lên mỗi mét vuông với lực khoảng $\qty{101}{kN}$. Giá trị chuẩn, một atmôtphe, là $\const{atm}$. Lực lớn như vậy từ đâu ra? Hãy nghĩ tới một cột không khí có đáy một mét vuông, từ mặt đất lên tới đỉnh của khí quyển (@fig:bol-column). Không khí trong cột đứng yên, nên mặt đất phải đỡ toàn bộ trọng lượng của nó. Lực ép của không khí lên mặt đất là trọng lượng ấy chia cho diện tích đáy.
 
 ::: figure fig:bol-column {fig=b1-07-column width=0.7}
 Một cột không khí trên một mét vuông mặt đất. Mặt đất đỡ trọng lượng $mg$ của toàn bộ không khí trong cột bằng lực $p_0 A$. Một lớp mỏng dày $\mathrm{d}z$ ở độ cao $z$ có áp suất $p$ ở dưới và $p + \mathrm{d}p$ ở trên. Hình vẽ không theo tỉ lệ: phần lớn không khí nằm dưới $\qty{10}{km}$.
@@ -25,7 +25,7 @@ Hãy tìm khối lượng không khí phía trên một mét vuông mặt đất
 $$ m = \frac{p_0 A}{g} = \frac{\qty{101325}{Pa} \times \qty{1}{m^2}}{\qty{9.80665}{m/s^2}} = \qty{10332}{kg} . $$
 Nước có khối lượng riêng $\qty{1000}{kg/m^3}$, nên khối lượng nước này trên một mét vuông cao $\qty{10.33}{m}$.
 
-*Kiểm tra.* Thợ lặn thấy áp suất tăng khoảng một átmốtphe sau mỗi $\qty{10}{m}$ độ sâu. Đó chính là cột nước ấy, nhìn từ phía dưới.
+*Kiểm tra.* Thợ lặn thấy áp suất tăng khoảng một atmôtphe sau mỗi $\qty{10}{m}$ độ sâu. Đó chính là cột nước ấy, nhìn từ phía dưới.
 :::
 
 Trọng lượng của mười tấn không khí ép lên mỗi mét vuông da của bạn, vậy mà bạn không cảm thấy. Không khí trong cơ thể và nước trong đó đẩy ra với cùng áp suất. Bạn chỉ cảm thấy sự thay đổi, như ở tai khi thang máy đi lên nhanh.

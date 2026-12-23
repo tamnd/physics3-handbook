@@ -1,12 +1,12 @@
 ---
 title: Tiết diện tán xạ
 source: content/Q1-modern-physics/06-nucleus/04-rth-cross-section.md
-source_hash: "f9b17655"
+source_hash: "7bb0b1ce"
 translator: agent
 reviewed_by: ""
 ---
 
-Mục 3 liên hệ góc lệch với tham số va chạm, nhưng không ai có thể nhắm hạt alpha vào đúng một hạt nhân. Tham số va chạm $\qty{15}{fm}$ nhỏ hơn kích thước nguyên tử mười nghìn lần. Chùm tia rơi lên lá kim loại một cách ngẫu nhiên, với đủ mọi tham số va chạm. Thứ mà máy đếm đo được là tỉ lệ hạt tới một góc cho trước. Mục này chuyển quỹ đạo thành tỉ lệ ấy. Công cụ để làm việc đó là tiết diện tán xạ, tức diện tích mà mỗi hạt nhân bày ra trước chùm tia.
+Mục 3 liên hệ góc lệch với tham số va chạm, nhưng không ai có thể nhắm hạt alpha vào đúng một hạt nhân. Tham số va chạm $\qty{15}{fm}$ nhỏ hơn kích thước nguyên tử mười nghìn lần. Chùm tia rơi lên lá kim loại một cách ngẫu nhiên, với đủ mọi tham số va chạm. Thứ mà máy đếm đo được là tỉ lệ hạt tới một góc cho trước. Ở đây ta chuyển quỹ đạo thành tỉ lệ ấy. Công cụ để làm việc đó là tiết diện tán xạ, tức diện tích mà mỗi hạt nhân bày ra trước chùm tia.
 
 ## Chùm tia, bia và số đếm
 

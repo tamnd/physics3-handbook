@@ -1,12 +1,12 @@
 ---
 title: Góc lệch lớn của Geiger và Marsden
 source: content/Q1-modern-physics/06-nucleus/02-rth-large-angles.md
-source_hash: "bf21cc78"
+source_hash: "5c24512c"
 translator: agent
 reviewed_by: ""
 ---
 
-Năm 1909, theo lời Rutherford kể lại sau này, Geiger nhờ ông giao một đề tài nghiên cứu nhỏ cho Ernest Marsden, khi ấy là sinh viên hai mươi tuổi. Rutherford đề nghị Marsden tìm những hạt alpha bị lệch một góc lớn [@rutherford1938]. Theo Mục 1, lẽ ra không có hạt nào như thế. Vậy mà Marsden và Geiger thấy một số hạt alpha bật ngược trở lại từ tấm kim loại, với bạch kim thì cỡ một hạt trong tám nghìn. Mục này kể họ đã đếm như thế nào, họ tìm thấy gì, và Rutherford giải thích kết quả ấy ra sao vào năm 1911.
+Năm 1909, theo lời Rutherford kể lại sau này, Geiger nhờ ông giao một đề tài nghiên cứu nhỏ cho Ernest Marsden, khi ấy là sinh viên hai mươi tuổi. Rutherford đề nghị Marsden tìm những hạt alpha bị lệch một góc lớn [@rutherford1938]. Theo Mục 1, lẽ ra không có hạt nào như thế. Vậy mà Marsden và Geiger thấy một số hạt alpha bật ngược trở lại từ tấm kim loại, với bạch kim thì cỡ một hạt trong tám nghìn. Ta sẽ xem họ đã đếm như thế nào, họ tìm thấy gì, và năm 1911 Rutherford giải thích kết quả ấy ra sao.
 
 ## Đếm các chớp sáng
 
@@ -35,7 +35,7 @@ Thiết bị của Geiger và Marsden (1909), sơ đồ vẽ theo mô tả của
 
 Kim loại càng nặng thì hắt lại càng nhiều. Vàng hắt lại số hạt alpha gấp 20 lần nhôm. Trong lần thử thứ hai, họ chồng các lá vàng lên nhau, và số đếm tăng theo số lá. Vậy hạt alpha bật ra từ bên trong kim loại, chứ không phải từ bề mặt. Khoảng một nửa số hạt đến từ một lớp vàng có khả năng hãm bằng $\qty{2}{mm}$ không khí, tức dày cỡ nửa micrômét. Geiger và Marsden nhận xét rằng muốn làm hạt alpha quay ngược trong một lớp mỏng như thế, cần một nam châm cỡ $10^9$ gauss, tức $\qty{1e5}{T}$.
 
-Trong lần thử thứ ba, họ đặt một nguồn radi C, một sản phẩm của khí phóng xạ ấy, trước một tấm bạch kim. Họ đếm số hạt bật ngược lại và so với toàn bộ số hạt rơi lên tấm. Cứ khoảng 8000 hạt alpha thì có một hạt bật lại [@geiger1909]. Với một bức tranh nguyên tử trong đó mọi hạt alpha đều đi thẳng qua, đây là một tỉ lệ lớn.
+Trong lần thử thứ ba, họ đặt một nguồn radi C, một sản phẩm của khí phóng xạ ấy, trước một tấm bạch kim. Họ đếm số hạt bật ngược lại và so với toàn bộ số hạt rơi lên tấm. Cứ khoảng 8000 hạt alpha thì có một hạt bật lại [@geiger1909]. Nếu nguyên tử để mọi hạt alpha đi thẳng qua thì đây là một tỉ lệ lớn.
 
 ## Một cú đẩy, không phải nhiều cú
 
@@ -51,7 +51,7 @@ Cùng một chùm hạt alpha chiếu vào nguyên tử Thomson (trái) và nguy
 
 Mẫu của Rutherford cho nhiều hơn một bức tranh. Nó cho công thức tính tỉ lệ hạt alpha bị lệch theo từng góc, @eq:rth-rutherford ở Mục 4. Với công thức này, ông đọc lại các số liệu cũ. Tỉ lệ ấy phụ thuộc vào bình phương điện tích hạt nhân. Từ con số một hạt trong 8000 bật lại từ bạch kim, ông tìm được điện tích ở tâm cỡ $100e$. Từ các số đếm của Geiger ở góc nhỏ, ông tìm được 97 và 114 đơn vị cho vàng. Vậy điện tích hạt nhân, tính theo đơn vị $e$, cỡ một nửa khối lượng nguyên tử. Về sau, các vạch tia X của Moseley (@sec:xry-moseley) cho thấy nó bằng số hiệu nguyên tử $Z$, với vàng là 79.
 
-Ông cũng đọc lại bảng của @xp:rth-gm1909. Trong tấm dày, hạt alpha chỉ gặp các hạt nhân nằm tới độ sâu mà từ đó nó vẫn còn quay ra được. Bragg đã thấy mỗi nguyên tử làm chậm hạt alpha tỉ lệ với $\sqrt{A}$, nên số nguyên tử trong độ sâu này giảm theo $1/\sqrt{A}$. Xác suất để một nguyên tử làm hạt lệch góc lớn tăng theo bình phương điện tích của nguyên tử ấy. Nếu điện tích tỉ lệ với $A$, xác suất này tăng theo $A^2$. Khi đó số đếm phải tăng theo $A^2/\sqrt{A} = A^{3/2}$. Chia các số đếm trong bảng cho $A^{3/2}$, ta được các giá trị từ 208 đến 283, theo đơn vị $10^{-4}$ số đếm mỗi phút. Trung bình của chúng là 244, với độ lệch chuẩn 22, @fig:rth-gm1909-counts. Xét đến độ khó của các thí nghiệm, Rutherford gọi sự phù hợp này là "khá tốt".
+Ông cũng đọc lại bảng của @xp:rth-gm1909. Trong tấm dày, hạt alpha chỉ gặp các hạt nhân nằm tới độ sâu mà từ đó nó vẫn còn quay ra được. Bragg đã thấy mỗi nguyên tử làm chậm hạt alpha tỉ lệ với $\sqrt{A}$. Vì thế số nguyên tử trong độ sâu này giảm theo $1/\sqrt{A}$. Xác suất để một nguyên tử làm hạt lệch góc lớn tăng theo bình phương điện tích của nguyên tử ấy. Nếu điện tích tỉ lệ với $A$, xác suất này tăng theo $A^2$. Khi đó số đếm phải tăng theo $A^2/\sqrt{A} = A^{3/2}$. Chia các số đếm trong bảng cho $A^{3/2}$, ta được các giá trị từ 208 đến 283, theo đơn vị $10^{-4}$ số đếm mỗi phút. Trung bình của chúng là 244, với độ lệch chuẩn 22, @fig:rth-gm1909-counts. Xét đến độ khó của các thí nghiệm, Rutherford gọi sự phù hợp này là "khá tốt".
 
 ::: figure fig:rth-gm1909-counts {fig=q1-06-gm1909-counts width=1}
 Số đếm hạt alpha bị các tấm dày của tám kim loại phản xạ, lấy từ bảng của Geiger và Marsden (1909) [@geiger1909]. Đường cong là $0{,}0244\,A^{3/2}$ số đếm mỗi phút, với hệ số là trung bình của tám thương số; đó là quy luật mà Rutherford suy ra năm 1911 [@rutherford1911].

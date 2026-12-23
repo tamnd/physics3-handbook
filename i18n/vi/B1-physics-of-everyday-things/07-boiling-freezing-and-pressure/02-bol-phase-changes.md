@@ -30,12 +30,12 @@ Nhiệt độ của $\qty{1.00}{kg}$ nước, bắt đầu từ $\qty{20}{°C}$,
 
 ## Nhiệt ẩn từ dữ liệu
 
-Con số $\qty{2256}{kJ/kg}$ từ đâu ra, và nó có như nhau ở mọi nhiệt độ không? Nhiệt nhận vào ở áp suất cố định là độ biến thiên của entanpi (T1, @eq:cal-enthalpy). Vậy nhiệt ẩn là entanpi của một kilôgam hơi trừ entanpi của một kilôgam chất lỏng, $L_\mathrm{v} = h_\mathrm{v} - h_\mathrm{l}$. Tập dữ liệu `water-properties` cho cả hai dọc theo đường cong bão hòa, từ $\qty{0.01}{°C}$ tới $\qty{150}{°C}$ [@lemmon2026]. Ở $\qty{99.726}{°C}$, hơi có $h_\mathrm{v} = \qty{2675.1}{kJ/kg}$ và chất lỏng có $h_\mathrm{l} = \qty{418.01}{kJ/kg}$. Hiệu của chúng là $\qty{2257.1}{kJ/kg}$, và ở $\qty{100}{°C}$ đường cong đi qua $\qty{2256}{kJ/kg}$.
+Con số $\qty{2256}{kJ/kg}$ từ đâu ra, và nó có như nhau ở mọi nhiệt độ không? Nhiệt nhận vào ở áp suất cố định là độ biến thiên của entanpi (T1, @eq:cal-enthalpy). Vậy nhiệt ẩn là entanpi của một kilôgam hơi trừ entanpi của một kilôgam chất lỏng, $L_\mathrm{v} = h_\mathrm{v} - h_\mathrm{l}$. Bộ dữ liệu `water-properties` cho cả hai dọc theo đường cong bão hòa, từ $\qty{0.01}{°C}$ tới $\qty{150}{°C}$ [@lemmon2026]. Ở $\qty{99.726}{°C}$, hơi có $h_\mathrm{v} = \qty{2675.1}{kJ/kg}$ và chất lỏng có $h_\mathrm{l} = \qty{418.01}{kJ/kg}$. Hiệu của chúng là $\qty{2257.1}{kJ/kg}$, và ở $\qty{100}{°C}$ đường cong đi qua $\qty{2256}{kJ/kg}$.
 
 @fig:bol-latent vẽ $L_\mathrm{v}$ theo nhiệt độ. Nó giảm theo một đường gần thẳng, từ $\qty{2501}{kJ/kg}$ ở $\qty{0.01}{°C}$ xuống $\qty{2115}{kJ/kg}$ ở $\qty{149.6}{°C}$. Trong khoảng nhiệt độ của nhà bếp, từ $\qty{70}{°C}$ tới $\qty{120}{°C}$, nó chỉ lệch không quá 4 phần trăm so với giá trị ở $\qty{100}{°C}$. Trong nước nóng, các phân tử đã chuyển động nhanh hơn, nên mỗi phân tử cần ít năng lượng thêm hơn để thoát ra. @sec:bol-boiling-point coi $L_\mathrm{v}$ là hằng số, và đồ thị này cho thấy cái giá của bước đó.
 
 ::: figure fig:bol-latent {fig=b1-07-latent width=0.8}
-Nhiệt hóa hơi riêng của nước, $L_\mathrm{v} = h_\mathrm{v} - h_\mathrm{l}$, theo nhiệt độ dọc theo đường cong bão hòa, từ tập dữ liệu `water-properties` [@lemmon2026]. Đường nét đứt là giá trị không đổi $\qty{2256}{kJ/kg}$ ở $\qty{100}{°C}$. Dải tô màu, từ $\qty{70}{°C}$ tới $\qty{120}{°C}$, là khoảng các nhiệt độ sôi trong chương này.
+Nhiệt hóa hơi riêng của nước, $L_\mathrm{v} = h_\mathrm{v} - h_\mathrm{l}$, theo nhiệt độ dọc theo đường cong bão hòa, từ bộ dữ liệu `water-properties` [@lemmon2026]. Đường nét đứt là giá trị không đổi $\qty{2256}{kJ/kg}$ ở $\qty{100}{°C}$. Dải tô màu, từ $\qty{70}{°C}$ tới $\qty{120}{°C}$, là khoảng các nhiệt độ sôi trong chương này.
 :::
 
 ## Bay hơi dưới nhiệt độ sôi

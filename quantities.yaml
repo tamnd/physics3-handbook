@@ -4799,6 +4799,56 @@
   unit: 1
   home: T1
 
+- symbol: 'T_\mathrm{h}'
+  name: temperature of the hot reservoir
+  dim: Θ
+  unit: K
+  home: T1
+- symbol: 'T_\mathrm{c}'
+  name: temperature of the cold reservoir
+  dim: Θ
+  unit: K
+  home: T1
+- symbol: 'Q_\mathrm{h}'
+  name: heat from the hot reservoir in one cycle
+  dim: M L^2 T^-2
+  unit: J
+  home: T1
+- symbol: 'Q_\mathrm{c}'
+  name: heat to the cold reservoir in one cycle
+  dim: M L^2 T^-2
+  unit: J
+  home: T1
+- symbol: 'W_\mathrm{out}'
+  name: work out of an engine in one cycle
+  dim: M L^2 T^-2
+  unit: J
+  home: T1
+- symbol: '\eta'
+  name: thermal efficiency of an engine
+  dim: 1
+  unit: 1
+  home: T1
+- symbol: r
+  name: compression ratio of an engine
+  dim: 1
+  unit: 1
+  home: T1/06-engines
+- symbol: '\rho'
+  name: cutoff ratio of the Diesel cycle
+  dim: 1
+  unit: 1
+  home: T1/06-engines
+- symbol: '\eta_\mathrm{C}'
+  name: Carnot efficiency
+  dim: 1
+  unit: 1
+  home: T1
+- symbol: '\eta_\mathrm{CA}'
+  name: Curzon-Ahlborn efficiency
+  dim: 1
+  unit: 1
+  home: T1
 # T1 chapter 1, Temperature
 - symbol: X
   name: thermometric property, as a number in its own unit
@@ -5580,4 +5630,39 @@
   name: heat capacity of a body
   dim: M L^2 T^-2 Θ^-1
   unit: J/K
+  home: T1/05-heat-transfer
+- symbol: \varepsilon
+  name: emissivity of a surface
+  dim: 1
+  unit: 1
+  home: T1/05-heat-transfer
+- symbol: M
+  name: power that a surface radiates per unit area
+  dim: M T^-3
+  unit: W/m^2
+  home: T1/05-heat-transfer
+- symbol: h_\mathrm{r}
+  name: radiative heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: T1/05-heat-transfer
+- symbol: D
+  name: thermal diffusivity
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: T1/05-heat-transfer
+- symbol: \tau_d
+  name: time constant of an arch of temperature in a slab
+  dim: T
+  unit: s
+  home: T1/05-heat-transfer
+- symbol: a
+  name: swing of the temperature of a surface
+  dim: Θ
+  unit: K
+  home: T1/05-heat-transfer
+- symbol: \ell
+  name: depth at which a swing of the temperature falls to 1/e
+  dim: L
+  unit: m
   home: T1/05-heat-transfer

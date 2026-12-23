@@ -161,7 +161,7 @@ nên $T_\mathrm{b} = \qty{369.74}{K} = \qty{96.59}{°C}$.
 
 (b) $\dfrac{RT_1^2}{L_\mathrm{v}Mp_1} = \dfrac{\qty{8.314}{J/(mol K)} \times (\qty{373.12}{K})^2}{\qty{2.256e6}{J/kg} \times \qty{0.018015}{kg/mol} \times \qty{1.01325e5}{Pa}} = \qty{2.81e-4}{K/Pa} = \qty{0.281}{K/kPa}$.
 
-(c) $1/(\qty{3.62}{kPa/K}) = \qty{0.276}{K/kPa}$. Phương trình cho độ dốc của đường cong nhỏ hơn khoảng 2 phần trăm. Nguyên nhân chính là hơi thật đặc hơn khí lí tưởng 1,6 phần trăm. Vì thế nó cho độ thay đổi của nhiệt độ sôi hơi lớn quá.
+(c) $1/(\qty{3.62}{kPa/K}) = \qty{0.276}{K/kPa}$. Phương trình cho độ dốc của đường cong nhỏ hơn khoảng 2 phần trăm. Nguyên nhân chính là hơi thật đặc hơn khí lí tưởng 1,6 phần trăm. Vì thế nó cho độ thay đổi của nhiệt độ sôi lớn hơn một chút.
 :::
 
 ::: answer exr:bol-tiny-bubble

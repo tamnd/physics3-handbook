@@ -1,0 +1,11 @@
+# The labels of figs/T1/t1-05-times.py in Vietnamese.
+'1 day': '1 ngày'
+'1 hour': '1 giờ'
+'1 minute': '1 phút'
+'1 second': '1 giây'
+'1 year': '1 năm'
+'A graph of the time against the thickness, both axes logarithmic. The thickness goes from 1 millimetre to 1 metre and the time from a hundredth of a second to three years. Four parallel straight lines rise to the right: copper is the lowest, then stainless steel, brick and oak. At 10 centimetres, marked by a dashed line, they pass one and a half minutes, 42 minutes, 6 hours and 21 hours.': 'Đồ thị thời gian theo bề dày, cả hai trục đều lôgarit. Bề dày đi từ 1 milimét đến 1 mét và thời gian từ một phần trăm giây đến ba năm. Bốn đường thẳng song song đi lên về bên phải: đồng thấp nhất, rồi đến thép không gỉ, gạch và gỗ sồi. Ở 10 xentimét, được đánh dấu bằng một đường đứt nét, chúng đi qua một phút rưỡi, 42 phút, 6 giờ và 21 giờ.'
+'brick': 'gạch'
+'copper': 'đồng'
+'oak': 'gỗ sồi'
+'steel': 'thép'

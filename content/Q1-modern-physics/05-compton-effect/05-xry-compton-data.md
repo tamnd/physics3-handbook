@@ -2,7 +2,7 @@
 title: "Compton's data and single events"
 ---
 
-A formula with no free constant is easy to test and easy to break. @eq:xry-compton fixes the slope of the shift against $1 - \cos\theta$ at $h/(m_\mathrm{e}c)$, with nothing to adjust. This section reads the shifts from Compton's own figure and fits that slope. Then it turns to the experiments of 1925, which showed that each single collision conserves energy and momentum, not only the average of many.
+A formula with no free constant is easy to test and easy to break. The shift of @eq:xry-compton has its slope against $1 - \cos\theta$ fixed at $h/(m_\mathrm{e}c)$, with nothing to adjust. We read the shifts from Compton's own figure and fit that slope. Then we turn to the experiments of 1925. They showed that each single collision conserves energy and momentum, not only the average of many.
 
 ## Compton's spectra
 

@@ -6,7 +6,7 @@ Shine ultraviolet light on a clean zinc plate that carries a negative charge, an
 
 ## Hertz, Hallwachs and Lenard
 
-In 1887 Heinrich Hertz, in the experiments that showed electromagnetic waves, saw that a spark jumped a gap more easily when ultraviolet light from another spark fell on the gap [@hertz1887]. A year later Wilhelm Hallwachs showed that ultraviolet light discharges a zinc plate with a negative charge but not one with a positive charge [@hallwachs1888]. Light takes negative charge out of the metal. By 1900 Thomson and Philipp Lenard had measured the ratio of charge to mass of the carriers in electric and magnetic fields and found the ratio of the electron (@sec:cri-new-rays).
+In 1887 Heinrich Hertz was doing the experiments that showed electromagnetic waves. He saw that a spark jumped a gap more easily when ultraviolet light from another spark fell on the gap [@hertz1887]. A year later Wilhelm Hallwachs showed that ultraviolet light discharges a zinc plate with a negative charge but not one with a positive charge [@hallwachs1888]. So light takes negative charge out of the metal. By 1900 Thomson and Philipp Lenard had measured the ratio of charge to mass of these carriers in electric and magnetic fields. It was the ratio of the electron (@sec:cri-new-rays).
 
 In 1902 Lenard measured the energy of these electrons [@lenard1902]. @fig:cri-lenard shows the idea of his apparatus. Light from a carbon arc passes through a quartz window, which lets ultraviolet light through, and falls on a metal plate in a vacuum. The electrons that leave the plate fly to a collector. A voltage $V$ between the plate and the collector slows them down. When $V$ is large enough, even the fastest electrons turn back, and the current stops. That voltage gives the largest kinetic energy of the electrons, $K_\mathrm{max} = eV$.
 
@@ -48,7 +48,7 @@ $$
 In light a thousand times dimmer it is $\qty{3.2e4}{s}$, about 9 hours.
 :::
 
-In 1928 Ernest Lawrence and Jesse Beams switched the light on and off in a few nanoseconds and found that the electrons leave less than $\qty{3e-9}{s}$ after the light reaches the metal [@lawrence1928]. With dim light the current is small, but it starts at once. The energy of the light does not arrive spread over the wave front; an electron takes a whole portion at once. Chapter 4 shows that the portion has the energy $h\nu$ and names the effect the photoelectric effect.
+In 1928 Ernest Lawrence and Jesse Beams switched the light on and off in a few nanoseconds [@lawrence1928]. They found that the electrons leave less than $\qty{3e-9}{s}$ after the light reaches the metal. With dim light the current is small, but it starts at once. The energy of the light does not arrive spread over the wave front; an electron takes a whole portion at once. Chapter 4 shows that the portion has the energy $h\nu$ and names the effect the photoelectric effect.
 
 ::: check chk:cri-light-electrons
 1. What does the voltage at which the current stops measure?

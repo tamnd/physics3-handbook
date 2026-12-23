@@ -143,6 +143,9 @@ symbols:
     meaning: the viscosity of a fluid
     volume: E1
     local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the thermal efficiency of an engine
       - scope: M2/06-wave-equation
         meaning: the variable x + vt
       # F3 chapter 4, Multiple integrals
@@ -448,6 +451,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # T1 chapter 6, Engines
+      - scope: T1/06-engines
+        meaning: the compression ratio
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the centre of a rectangular distribution, the reading'
@@ -466,6 +472,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the ratio of the water of a city to the water of its homes
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the radius of a raindrop
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the size of the region of an electron; the distance to the Sun
@@ -1303,6 +1312,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the real part of an eigenvalue, the rate of growth of a swing
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the Stefan-Boltzmann constant
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -1876,6 +1888,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the metabolic rate'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the period of the temperature of a surface
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the power of the eye or of a lens, in dioptres'
@@ -2198,6 +2213,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the temperature of the water around an egg
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the temperature of the walls around a body
   - latex: '\dot m_\mathrm{sw}'
     macro: '\dot m_\mathrm{sw}'
     meaning: the sweat rate, the mass of water that evaporates each second
@@ -2424,6 +2442,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: an area
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the area of the cross-section of a body, the circle that faces the air
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the factor of a power law
@@ -2899,6 +2920,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the intercept of a fitted line'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the swing of the temperature of a surface about its mean
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: '$R + r$, the largest impact parameter that hits'
@@ -2952,6 +2976,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2/01-why-measure
         meaning: the speed of the coil of a Kibble balance
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the speed of a body relative to the air
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the space velocity of a star relative to the Sun
@@ -3111,6 +3138,9 @@ symbols:
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the length of the push of the legs'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the depth at which a swing of the temperature has fallen to 1/e
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the distance between two hot spots next to each other
@@ -3157,6 +3187,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the upper bound of a guess
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the drag factor of a body in F_D = b v^2, in kg/m
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the Wien displacement constant
@@ -3312,6 +3345,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the energy of a molecule
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the emissivity of a surface
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -3628,6 +3664,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # T1 chapter 6, Engines
+      - scope: T1/06-engines
+        meaning: the cutoff ratio of the Diesel cycle
       # F2 chapter 7, Correlation
       - scope: F2/07-correlation
         meaning: 'the density of the metal of a coin'
@@ -4520,6 +4559,9 @@ symbols:
     macro: 'v_t'
     meaning: the terminal speed of the ball
     volume: B1
+    local:
+      - scope: S14
+        meaning: the terminal speed, at which the drag balances the weight
   - latex: "v'"
     macro: "v'"
     meaning: the speed of the ball at the end of the bounce
@@ -5147,6 +5189,12 @@ symbols:
     local:
       - scope: S14
         meaning: the part of the weight across the slope, into it
+  # S14 Motion and Newton's Laws, chapter 11
+  - latex: 'F_D'
+    macro: 'F_D'
+    meaning: the drag force of the air on a body, against its velocity relative to the air
+    concept: drag-force-s14
+    volume: S14
   - latex: '\theta_\mathrm{max}'
     macro: '\theta_\mathrm{max}'
     meaning: 'the largest angle of turn by one Thomson atom'
@@ -5229,6 +5277,9 @@ symbols:
     meaning: 'the temperature at the centre'
     volume: A1
     local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the temperature of the cold reservoir
       - scope: B1
         meaning: the temperature at the centre of a piece of food
       # T1 chapter 5, Heat transfer
@@ -5465,6 +5516,9 @@ symbols:
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the diameter of a ball'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the thermal diffusivity
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the diameter of the objective'
@@ -6244,6 +6298,36 @@ symbols:
     meaning: the molar heat capacity
     concept: molar-heat-capacity
     volume: T1
+  # T1 Thermal Physics, chapter 6
+  - latex: 'T_\mathrm{h}'
+    macro: 'T_\mathrm{h}'
+    meaning: the temperature of the hot reservoir
+    concept: heat-reservoir
+    volume: T1
+  - latex: 'Q_\mathrm{h}'
+    macro: 'Q_\mathrm{h}'
+    meaning: the heat from the hot reservoir in one cycle
+    concept: heat-engine
+    volume: T1
+  - latex: 'Q_\mathrm{c}'
+    macro: 'Q_\mathrm{c}'
+    meaning: the heat to the cold reservoir in one cycle
+    concept: heat-engine
+    volume: T1
+  - latex: 'W_\mathrm{out}'
+    macro: 'W_\mathrm{out}'
+    meaning: the work out in one cycle
+    concept: heat-engine
+    volume: T1
+  - latex: '\eta_\mathrm{C}'
+    macro: '\eta_\mathrm{C}'
+    meaning: the Carnot efficiency
+    concept: carnot-efficiency
+    volume: T1
+  - latex: '\eta_\mathrm{CA}'
+    macro: '\eta_\mathrm{CA}'
+    meaning: the Curzon-Ahlborn efficiency
+    volume: T1
   # A1 Astronomy, chapter 7
   - latex: 'F_\oplus'
     macro: 'F_\oplus'
@@ -6421,6 +6505,15 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the sum of the squares of the deviations of X from its mean'
+  # T1 Thermal Physics, chapter 5
+  - latex: 'T_\mathrm{m}'
+    macro: 'T_\mathrm{m}'
+    meaning: the mean of two temperatures
+    volume: T1
+  - latex: '\tau_d'
+    macro: '\tau_d'
+    meaning: the time in which an arch of temperature in a slab falls to 1/e
+    volume: T1
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 9
   - latex: '\alpha_\text{loc}'
     macro: '\alpha_\text{loc}'

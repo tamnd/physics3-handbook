@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/01-problems-of-1900/exercises.md
-source_hash: "9fa0c8e5"
+source_hash: "dc91b8a9"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Một hộp $\qty{1}{cm^3}$ có bao nhiêu mode với bước sóng giữa $\qty
 :::
 
 ::: exercise exr:cri-membrane (Các mode của một cái trống) {level=2 kind=derivation}
-Một cái trống hình vuông cạnh $L$ có các sóng với tốc độ $v$ bằng không ở các mép, với $k_x = n_x\pi/L$ và $k_y = n_y\pi/L$. Làm theo @der:cri-mode-count trong hai chiều: chứng tỏ rằng số mode có tần số dưới $\nu$ là $N(\nu) = \pi A\nu^2/v^2$ với một cái trống lớn có diện tích $A$ và một phương dao động, và tìm số mode trên một đơn vị diện tích và một đơn vị tần số.
+Một cái trống hình vuông cạnh $L$ có các sóng với tốc độ $v$ bằng không ở các mép, với $k_x = n_x\pi/L$ và $k_y = n_y\pi/L$. Làm theo @der:cri-mode-count trong hai chiều. Chứng tỏ rằng số mode có tần số dưới $\nu$ là $N(\nu) = \pi A\nu^2/v^2$ với một cái trống lớn có diện tích $A$ và một phương dao động. Rồi tìm số mode trên một đơn vị diện tích và một đơn vị tần số.
 :::
 
 ::: exercise exr:cri-rj-wavelength (Định luật tính trên một đơn vị bước sóng) {level=2 kind=derivation}
@@ -45,7 +45,7 @@ Năng lượng giữa $\lambda$ và $\lambda + \mathrm{d}\lambda$ bằng năng l
 :::
 
 ::: exercise exr:cri-firas-ratio (Định luật sai đến mức nào?) {level=2 kind=data}
-Dùng tệp `cobe-firas/extract/firas-monopole.csv` và $T = \qty{2.725}{K}$. (a) Với ba hàng đầu tiên và với hàng ở $\qty{5.45}{cm^{-1}}$, tìm tần số theo gigahéc và tỉ số giữa độ chói theo Rayleigh-Jeans, @eq:cri-rj-radiance, và độ chói đo được. (b) Vẽ đồ thị tỉ số theo tần số cho mười hàng đầu tiên. Xu hướng đó có phù hợp với nhận định rằng định luật đúng trong giới hạn tần số thấp không?
+Dùng tệp `cobe-firas/extract/firas-monopole.csv` và $T = \qty{2.725}{K}$. (a) Với ba hàng đầu tiên và với hàng ở $\qty{5.45}{cm^{-1}}$, tìm tần số theo gigahéc. Tìm cả tỉ số giữa độ chói theo Rayleigh-Jeans, @eq:cri-rj-radiance, và độ chói đo được. (b) Vẽ đồ thị tỉ số theo tần số cho mười hàng đầu tiên. Xu hướng đó có phù hợp với nhận định rằng định luật đúng trong giới hạn tần số thấp không?
 :::
 
 ::: exercise exr:cri-cutoff (Một tần số cắt cứu được năng lượng) {level=3 kind=derivation}
@@ -91,7 +91,7 @@ Xét ánh sáng tới vuông góc với cách tử, để @eq:cri-grating đúng
 :::
 
 ::: exercise exr:cri-lab-phosphor (Một đỉnh của bột huỳnh quang) {level=2 kind=data}
-Trong ảnh mô phỏng của đèn huỳnh quang, @fig:cri-lab-lamp, một đỉnh của bột huỳnh quang nằm ở $X = 1549\ \mathrm{px}$, và bạn có thể đọc đỉnh của nó đến $3\ \mathrm{px}$. Hãy dùng phép hiệu chuẩn của bản ghi mẫu: các hệ số và độ lệch chuẩn của chúng trong @sec:cri-spectrometer-lab, và các hệ số tương quan $r_{01} = 0{,}02$, $r_{02} = -0{,}93$ và $r_{12} = -0{,}10$ của $b_0$, $b_1$ và $b_2$, sao cho $C_{ij} = r_{ij}\sigma_i\sigma_j$. (a) Hãy tìm bước sóng của đỉnh. (b) Hãy tìm độ bất định của nó từ phép khớp, với cả sáu số hạng của $\mathbf{J}\mathbf{C}\mathbf{J}^\mathsf{T}$ và rồi không có các số hạng ngoài đường chéo, và cộng thêm sai số đọc. (c) Với đỉnh lam của đèn LED, các số hạng ngoài đường chéo làm $\sigma_\mathrm{fit}$ nhỏ đi 40 phần trăm. Vì sao ở đây chúng làm nó thay đổi rất ít? (d) Bạn có dùng đỉnh này làm một vạch của phép hiệu chuẩn không?
+Trong ảnh mô phỏng của đèn huỳnh quang, @fig:cri-lab-lamp, một đỉnh của bột huỳnh quang nằm ở $X = 1549\ \mathrm{px}$. Bạn có thể đọc đỉnh của nó đến $3\ \mathrm{px}$. Hãy dùng phép hiệu chuẩn của bản ghi mẫu trong @sec:cri-spectrometer-lab, với các hệ số và độ lệch chuẩn của chúng. Các hệ số tương quan của $b_0$, $b_1$ và $b_2$ là $r_{01} = 0{,}02$, $r_{02} = -0{,}93$ và $r_{12} = -0{,}10$, sao cho $C_{ij} = r_{ij}\sigma_i\sigma_j$. (a) Hãy tìm bước sóng của đỉnh. (b) Hãy tìm độ bất định của nó từ phép khớp, trước hết với cả sáu số hạng của $\mathbf{J}\mathbf{C}\mathbf{J}^\mathsf{T}$ rồi không có các số hạng ngoài đường chéo. Cộng thêm sai số đọc. (c) Với đỉnh lam của đèn LED, các số hạng ngoài đường chéo làm $\sigma_\mathrm{fit}$ nhỏ đi 40 phần trăm. Vì sao ở đây chúng làm nó thay đổi rất ít? (d) Bạn có dùng đỉnh này làm một vạch của phép hiệu chuẩn không?
 :::
 
 ::: exercise exr:cri-lab-extrapolate (Xa hơn vạch cuối cùng) {level=3 kind=computation}

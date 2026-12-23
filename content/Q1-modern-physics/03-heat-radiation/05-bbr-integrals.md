@@ -40,7 +40,7 @@ If the radiance of a black body is @eq:bbr-planck-nu at every frequency, then it
 
 ## The peaks
 
-The peak of $B_\lambda$ is where $\mathrm{d}B_\lambda/\mathrm{d}\lambda = 0$. With $x = hc/(\lambda k_\mathrm{B}T)$, @eq:bbr-planck-lambda is a constant times $x^5/(e^{x} - 1)$ at a fixed $T$. Its derivative with respect to $x$ is 0 when $5(e^{x} - 1) = x\,e^{x}$, or
+Wien's constant comes from the place of the peak, where the slope of the curve is zero. So the peak of $B_\lambda$ is where $\mathrm{d}B_\lambda/\mathrm{d}\lambda = 0$. With $x = hc/(\lambda k_\mathrm{B}T)$, @eq:bbr-planck-lambda is a constant times $x^5/(e^{x} - 1)$ at a fixed $T$. Its derivative with respect to $x$ is 0 when $5(e^{x} - 1) = x\,e^{x}$, or
 $$
 x = 5(1 - e^{-x}).
 $$ {#eq:bbr-root-five}
@@ -56,7 +56,7 @@ Solve $f(x) = x - 5(1 - e^{-x}) = 0$ by Newton's method from $x_0 = 5$, and find
 With $f'(x) = 1 - 5e^{-x}$, each step is $x_{k+1} = x_k - f(x_k)/f'(x_k)$. The steps give 4.965136, 4.9651142 and 4.965114232. The number of correct digits about doubles at each step (math3:N1). Then $\lambda_\mathrm{max}T = hc/(4.965114\,k_\mathrm{B}) = \qty{2.897772e-3}{m K}$, which is $\const{b}$. For $x = 3(1 - e^{-x})$ the root is 2.821439, so $\nu_\mathrm{max} = 2.821439\,k_\mathrm{B}T/h = \qty{5.879e10}{Hz/K} \times T$.
 :::
 
-The two peaks are at different values of $x$, 4.965 and 2.821, and this is why the peaks of $B_\lambda$ and $B_\nu$ fall at different wavelengths (@sec:bbr-stefan-wien). The ratio $4.965/2.821 = 1.760$ is the ratio 1.76 of @ex:bbr-cmb-peaks.
+The two peaks are at different values of $x$, 4.965 and 2.821. This is why the peaks of $B_\lambda$ and $B_\nu$ fall at different wavelengths (@sec:bbr-stefan-wien). The ratio $4.965/2.821 = 1.760$ is the ratio 1.76 of @ex:bbr-cmb-peaks.
 
 ## Photons in a cavity
 

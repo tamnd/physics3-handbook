@@ -1,22 +1,22 @@
 ---
 title: Các thí nghiệm cho thấy gì
 source: content/Q1-modern-physics/04-photoelectric-effect/01-pho-observations.md
-source_hash: "3a1735bf"
+source_hash: "94c11d12"
 translator: agent
 reviewed_by: ""
 ---
 
-Chương 1 đã đưa ra các sự kiện mà Lenard biết vào năm 1902: ánh sáng lấy electron ra khỏi một kim loại, số electron tăng theo công suất của ánh sáng, còn năng lượng lớn nhất của chúng thì không (@sec:cri-light-electrons). Mục này mô tả phép đo bằng một tế bào quang điện hiện đại, và thu thập năm kết quả mà mọi lí thuyết về hiện tượng này phải giải thích. Các kết quả được cho với kali trong ánh sáng của một đèn thuỷ ngân, một kim loại và một nguồn sáng mà các thí nghiệm từ năm 1900 đến năm 1916 thường dùng.
+Ánh sáng lấy electron ra khỏi kim loại, và Chương 1 đã để lại một sự kiện lạ về các electron đó (@sec:cri-light-electrons). Năm 1902 Lenard thấy rằng ánh sáng có công suất lớn hơn giải phóng nhiều electron hơn, nhưng năng lượng lớn nhất của chúng vẫn như cũ. Vì sao công suất của ánh sáng không làm thay đổi năng lượng của từng electron? Trước khi tìm câu trả lời, ta cần các sự kiện ở dạng chính xác. Vì vậy mục này mô tả phép đo bằng tế bào quang điện hiện đại và thu thập năm kết quả mà mọi lí thuyết về hiện tượng này phải giải thích. Ta cho các kết quả với kali trong ánh sáng của đèn thuỷ ngân. Các thí nghiệm từ năm 1900 đến năm 1916 thường dùng kim loại và nguồn sáng này.
 
 ## Tế bào quang điện
 
-Ánh sáng chiếu vào một kim loại có thể giải phóng electron khỏi bề mặt của nó. Đây là **hiện tượng quang điện**, và các electron rời đi là các quang electron. Một tế bào quang điện đo hiện tượng này, @fig:pho-phototube. Một bóng thuỷ tinh chứa chân không, để các electron không va vào phân tử không khí và bề mặt kim loại giữ được sạch. Catốt là một tấm lớn của kim loại, hoặc một lớp mỏng của nó ở mặt trong của bóng. Anốt là một dây hoặc một vòng nhỏ thu các electron. Một nguồn có hiệu điện thế thay đổi được đặt điện thế $V$ của anốt so với catốt, và một đồng hồ nhạy đọc dòng điện $I$ trong mạch, có bậc từ nanôampe đến micrôampe.
+Ánh sáng chiếu vào kim loại có thể giải phóng electron khỏi bề mặt kim loại. Đây là **hiện tượng quang điện**, và các electron rời đi là các quang electron. Để đo hiện tượng này, ta dùng tế bào quang điện, @fig:pho-phototube. Bóng thuỷ tinh của nó chứa chân không, nên các electron không va vào phân tử không khí và bề mặt kim loại giữ được sạch. Catốt là một tấm kim loại lớn, hoặc một lớp kim loại mỏng ở mặt trong của bóng. Anốt là một dây hoặc một vòng nhỏ thu các electron. Một nguồn có hiệu điện thế thay đổi được đặt điện thế $V$ của anốt so với catốt. Một đồng hồ nhạy đọc dòng điện $I$ trong mạch. Dòng điện này nhỏ, cỡ từ nanôampe đến micrôampe.
 
 ::: figure fig:pho-phototube {fig=q1-04-phototube width=1 interactive=phototube}
 Một tế bào quang điện trong mạch của nó, một hình phác không theo tỉ lệ. Ánh sáng chiếu vào catốt và giải phóng electron, các electron này bay tới anốt. Một nguồn có hiệu điện thế thay đổi được đặt điện thế $V$ của anốt so với catốt, và một đồng hồ đọc dòng điện $I$.
 :::
 
-Khi $V$ dương, anốt hút các electron, và mọi electron rời catốt đều tới được anốt. Khi $V$ âm, anốt đẩy các electron trở lại. Một electron rời catốt với động năng $K$ chỉ tới được anốt nếu $K$ lớn hơn $e|V|$, công mà điện trường thực hiện chống lại nó, trong đó $e$ là điện tích nguyên tố. Khi $V$ càng âm, càng ít electron tới anốt, và tại một hiệu điện thế thì dòng điện ngừng.
+Khi $V$ dương, anốt hút các electron, và mọi electron rời catốt đều tới được anốt. Khi $V$ âm, anốt đẩy các electron trở lại. Electron rời catốt với động năng $K$ mất dần năng lượng cho điện trường trên đường đi. Nó chỉ tới được anốt nếu $K$ lớn hơn $e|V|$, trong đó $e$ là điện tích nguyên tố. Khi $V$ càng âm, càng ít electron tới anốt, và tại một hiệu điện thế nào đó thì dòng điện ngừng.
 
 Hiệu điện thế tại đó dòng điện ngừng, lấy là một số dương $V_0$, là **hiệu điện thế hãm**. Tại $V = -V_0$ ngay cả các electron nhanh nhất cũng quay lại, nên động năng lớn nhất của các electron là
 
@@ -24,7 +24,7 @@ $$
 K_\mathrm{max} = eV_0.
 $$ {#eq:pho-kmax}
 
-Hiệu điện thế hãm là một số đo của một năng lượng: một electron có năng lượng $K_\mathrm{max} = \qty{1}{eV}$ dừng lại tại $V_0 = \qty{1}{V}$. Trong mục này $V$ là hiệu điện thế mà nguồn đặt vào. Hai kim loại khác nhau tiếp xúc nhau cũng có một hiệu điện thế nhỏ giữa chúng, hiệu điện thế tiếp xúc, cộng thêm vào $V$. Mục 4 cho thấy Millikan đo nó và tính đến nó như thế nào.
+Như vậy hiệu điện thế hãm là số đo của một năng lượng. Electron có năng lượng $K_\mathrm{max} = \qty{1}{eV}$ dừng lại tại $V_0 = \qty{1}{V}$. Trong mục này $V$ là hiệu điện thế mà nguồn đặt vào. Nhưng hai kim loại khác nhau tiếp xúc nhau cũng có một hiệu điện thế nhỏ giữa chúng, gọi là hiệu điện thế tiếp xúc, và nó cộng thêm vào $V$. Mục 4 cho thấy Millikan đã đo nó và tính đến nó như thế nào.
 
 ::: example ex:pho-reading (Một số đọc cho biết gì)
 Trong một tế bào quang điện, dòng điện ngừng tại $V = \qty{-0.76}{V}$, và với $V = \qty{+5}{V}$ đồng hồ đọc $\qty{2.0}{\micro A}$. Tìm tốc độ lớn nhất của các electron và số electron rời catốt mỗi giây.
@@ -42,10 +42,10 @@ Dòng điện của một tế bào quang điện có catốt kali trong ánh s�
 
 Đồ thị cho thấy hai sự kiện. Thứ nhất, tại $V$ dương lớn, dòng điện không tăng nữa: mọi electron rời catốt đều tới anốt. Dòng điện lớn nhất này là dòng quang điện bão hoà $I_\mathrm{s}$. Nó tỉ lệ với công suất của ánh sáng, hình (b): công suất gấp đôi giải phóng số electron gấp đôi mỗi giây. Thứ hai, hai đường cong về không tại cùng một hiệu điện thế. Hiệu điện thế hãm, và do đó năng lượng lớn nhất của các electron, không phụ thuộc vào công suất của ánh sáng. Lenard thấy cả hai sự kiện vào năm 1902 trong một khoảng rộng của công suất đèn hồ quang của ông [@lenard1902].
 
-Dòng điện không giảm về không theo một bậc thang sắc nét. Các electron rời kim loại với nhiều năng lượng khác nhau và theo nhiều hướng khác nhau, và chỉ phần năng lượng ứng với chuyển động từ catốt hướng tới anốt giúp electron chống lại điện trường. Một mô hình cho thấy hình dạng đó.
+Hãy nhìn các đường cong gần hiệu điện thế hãm: dòng điện không giảm về không theo một bậc thang sắc nét. Đó là vì các electron rời kim loại với nhiều năng lượng khác nhau và theo nhiều hướng khác nhau. Chỉ chuyển động từ catốt hướng tới anốt mới chống lại điện trường. Vì vậy chỉ phần năng lượng trong chuyển động này là có tác dụng. Một mô hình cho thấy hình dạng đó.
 
 ::: derivation der:pho-retarding (Hình dạng của dòng điện gần hiệu điện thế hãm)
-Lấy một catốt phẳng và một anốt phẳng, song song và gần nhau. Cho các electron rời catốt với động năng phân bố đều từ 0 đến $K_\mathrm{max}$, và theo các hướng của định luật Lambert, trong đó số electron trên một đơn vị góc khối tỉ lệ với $\cos\theta$, với $\theta$ là góc so với pháp tuyến. Một electron có năng lượng $K$ tại góc $\theta$ có năng lượng $K\cos^2\theta$ trong chuyển động dọc theo pháp tuyến, và chỉ phần này chống lại điện trường. Với $u = \cos^2\theta$, định luật Lambert làm cho $u$ phân bố đều từ 0 đến 1. Vậy một electron có năng lượng $K$ tới được anốt khi có hiệu điện thế $-|V|$ với xác suất $1 - E/K$, trong đó $E = e|V|$, nếu $K > E$. Giá trị trung bình của xác suất này theo $K$ từ $E$ đến $K_\mathrm{max}$, với trọng số $1/K_\mathrm{max}$, là
+Lấy một catốt phẳng và một anốt phẳng, song song và gần nhau. Cho các electron rời catốt với động năng phân bố đều từ 0 đến $K_\mathrm{max}$. Cho hướng của chúng theo định luật Lambert. Theo định luật này, số electron trên một đơn vị góc khối tỉ lệ với $\cos\theta$, với $\theta$ là góc so với pháp tuyến. Chỉ chuyển động dọc theo pháp tuyến mới chống lại điện trường. Electron có năng lượng $K$ tại góc $\theta$ có năng lượng $K\cos^2\theta$ trong chuyển động này. Với $u = \cos^2\theta$, định luật Lambert làm cho $u$ phân bố đều từ 0 đến 1. Đặt $E = e|V|$. Khi đó electron có năng lượng $K$ tới được anốt khi có hiệu điện thế $-|V|$ với xác suất $1 - E/K$, nếu $K > E$. Giá trị trung bình của xác suất này theo $K$ từ $E$ đến $K_\mathrm{max}$, với trọng số $1/K_\mathrm{max}$, là
 
 $$
 \frac{I}{I_\mathrm{s}} = 1 - x + x\ln x, \qquad x = \frac{e|V|}{K_\mathrm{max}},
@@ -54,7 +54,7 @@ $$ {#eq:pho-retarding}
 với $-V_0 \le V \le 0$. Với $V \ge 0$, $I = I_\mathrm{s}$.
 :::
 
-Tại $x = 1$, @eq:pho-retarding cho $I = 0$, và hệ số góc $\ln x$ của nó cũng bằng không tại đó: đường cong gặp trục mà không có góc gãy. Gần $-V_0$ dòng điện nhỏ trong một khoảng hiệu điện thế, và một đồng hồ có nhiễu đọc nó là không hơi sớm trước $-V_0$. Điều này làm hiệu điện thế hãm thành con số khó đọc chính xác nhất của thí nghiệm. Mô hình chỉ đúng với các giả thiết của nó. Trong một tế bào thật, anốt nhỏ hơn catốt, điện trường không đều, và các năng lượng không phân bố đều, nên hình dạng thay đổi, nhưng đường cong vẫn gặp trục một cách trơn.
+Tại $x = 1$, @eq:pho-retarding cho $I = 0$, và hệ số góc $\ln x$ của nó cũng bằng không tại đó: đường cong gặp trục mà không có góc gãy. Vì vậy gần $-V_0$ dòng điện vẫn nhỏ trong cả một khoảng hiệu điện thế. Đồng hồ có nhiễu đọc nó là không hơi sớm trước $-V_0$. Điều này làm hiệu điện thế hãm thành con số khó đọc chính xác nhất của thí nghiệm. Mô hình chỉ đúng với các giả thiết của nó. Trong tế bào thật, anốt nhỏ hơn catốt, và điện trường không đều. Các năng lượng cũng không phân bố đều. Vì vậy hình dạng thay đổi, nhưng đường cong vẫn gặp trục một cách trơn.
 
 ## Màu của ánh sáng
 
@@ -80,7 +80,7 @@ Các phép đo từ năm 1900 đến năm 1916 cho năm kết quả với một 
 4. Dưới một tần số ngưỡng $\nu_0$, phụ thuộc vào kim loại, không có electron nào rời đi, ở mọi công suất.
 5. Các electron rời đi ngay khi ánh sáng tới. Chưa đo được độ trễ nào, kể cả trong ánh sáng yếu, khi dòng điện nhỏ.
 
-Kết quả thứ nhất là điều mà một sóng tiên đoán. Bốn kết quả kia thì không, như mục sau cho thấy (@sec:pho-waves-fail).
+Lí thuyết sóng của ánh sáng tiên đoán được kết quả thứ nhất. Nó không tiên đoán được bốn kết quả kia, như mục sau cho thấy (@sec:pho-waves-fail).
 
 ::: check chk:pho-observations
 1. Dòng điện của một tế bào quang điện ngừng tại $V = \qty{-1.5}{V}$. Động năng lớn nhất của các electron là bao nhiêu, tính bằng eV và bằng J?

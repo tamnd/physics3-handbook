@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-06-lab-setup.py in Vietnamese.
+'probe 1': 'đầu dò 1'
+'probe 2': 'đầu dò 2'
+'Arduino': 'Arduino'
+'tape': 'băng dính'
+'phone': 'điện thoại'
+'hot water': 'nước nóng'
+'A drawing of the kit. In the middle a toy Stirling engine stands on a mug of hot water. A thin probe, probe 1, goes past the rim of the mug into the water. A second probe, probe 2, is taped to the top plate of the engine. The cables of both probes lead to a small board, the Arduino, on the right. A strip of tape on the rim of the flywheel marks each turn. On the left a phone on a stand faces the flywheel.': 'Hình vẽ bộ dụng cụ. Ở giữa, một động cơ Stirling đồ chơi đặt trên cốc nước nóng. Một đầu dò mảnh, đầu dò 1, luồn qua miệng cốc vào nước. Đầu dò thứ hai, đầu dò 2, được dán lên tấm trên của động cơ. Dây của cả hai đầu dò nối tới một bo mạch nhỏ, Arduino, ở bên phải. Một mẩu băng dính trên vành bánh đà đánh dấu từng vòng quay. Bên trái, một điện thoại trên giá hướng về phía bánh đà.'

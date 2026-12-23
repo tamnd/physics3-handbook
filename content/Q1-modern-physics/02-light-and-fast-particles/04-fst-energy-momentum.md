@@ -2,7 +2,7 @@
 title: The energy-momentum relation
 ---
 
-The energy and the momentum of the last section both contain $\gamma$. Remove $\gamma$, and one relation is left between $E$, $p$ and $m$ that holds at every speed. This section derives it, draws it as a triangle, finds the speed from $E$ and $p$, and lets the mass go to zero. With zero mass it gives back the momentum of light of @sec:fst-momentum-of-light.
+A detector often measures the momentum of a particle, from the bend of its track in a magnet, and not its speed. So we want a relation between energy and momentum with no speed in it. The energy and the momentum of the last section both contain $\gamma$. Remove $\gamma$, and one relation is left between $E$, $p$ and $m$. It holds at every speed. We derive it, draw it as a triangle, and find the speed from $E$ and $p$. Then we let the mass go to zero. With zero mass the relation gives back the momentum of light of @sec:fst-momentum-of-light.
 
 ## The relation
 
@@ -30,7 +30,7 @@ The energy-momentum relation as a right triangle, for an electron at three momen
 
 ## The speed from energy and momentum
 
-Divide $p = \gamma mv$ by $E = \gamma mc^2$:
+Often we know the energy and the momentum and want the speed. Divide $p = \gamma mv$ by $E = \gamma mc^2$:
 
 ::: derivation der:fst-velocity (The speed from the energy and the momentum)
 $$
@@ -73,7 +73,7 @@ This is the momentum of light of @eq:fst-light-momentum, which E1 found from Max
 ::: example ex:fst-photon-momentum (A photon with the momentum of the electron)
 Find the energy of a photon that has the momentum of the electron of @ex:fst-five-mev.
 
-For the photon $E = pc = \qty{5.487}{MeV}$. The electron with the same momentum has the energy $\qty{5.511}{MeV}$, more than the photon by $\qty{0.024}{MeV}$, and the kinetic energy $\qty{5.00}{MeV}$, less than the photon. At this momentum the rest energy of the electron makes only a small difference to its energy.
+For the photon $E = pc = \qty{5.487}{MeV}$. The electron with the same momentum has the energy $\qty{5.511}{MeV}$, more than the photon by $\qty{0.024}{MeV}$. Its kinetic energy, $\qty{5.00}{MeV}$, is less than the energy of the photon. At this momentum the rest energy of the electron makes only a small difference to its energy.
 :::
 
 ## Bodies near the speed of light

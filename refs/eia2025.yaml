@@ -1,0 +1,9 @@
+key: eia2025
+type: report
+authors: [U.S. Energy Information Administration]
+title: "Electric Power Annual 2025"
+publisher: U.S. Energy Information Administration, Washington, DC
+year: 2026
+url: https://www.eia.gov/electricity/annual/
+open: true
+note: "The yearly report on the electric power of the United States, with the data for 2025, released on 21 October 2026. T1 Chapter 6 uses Table 8.1, the mean operating heat rates by fuel, and Table 8.2, the mean heat rates tested at full load by kind of plant, in the data set eia-heat-rates. Public domain."

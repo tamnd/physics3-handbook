@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/06-nucleus/exercises.md
-source_hash: "ec85af46"
+source_hash: "68333939"
 translator: agent
 reviewed_by: ""
 ---
