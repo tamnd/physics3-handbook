@@ -1,18 +1,18 @@
 ---
 title: Tốc độ giới hạn
 source: content/S14-motion-and-newtons-laws/11-drag-and-terminal-speed/02-drg-terminal.md
-source_hash: "5ebf76a3"
+source_hash: "edfc1c0f"
 translator: agent
 reviewed_by: ""
 ---
 
-Thả quả cầu lông từ trên đầu xuống. Nó quay cho đầu bần đi trước và nhanh dần trong một thoáng. Rồi nó rơi với tốc độ không đổi khoảng \qty{7}{m/s}, chậm hơn nhiều so với hòn đá. Lực cản ở @sec:drg-air-pushes giải thích điều này, và mục này theo dõi chuyển động rơi từ lúc thả tới khi tốc độ không đổi. Mục này dùng một vật xuyên suốt: quả cầu lông khối lượng $m = \qty{5.0}{g}$ với thừa số cản $b = \qty{1.0e-3}{kg/m}$. Các giá trị này gần với quả cầu lông thật.
+Thả quả cầu lông từ trên đầu xuống. Nó quay cho đầu bần đi trước và nhanh dần trong một thoáng. Rồi nó rơi với tốc độ không đổi khoảng \qty{7}{m/s}, chậm hơn nhiều so với hòn đá. Lực cản ở @sec:drg-air-pushes giải thích điều này, và mục này theo dõi chuyển động rơi từ lúc thả tới khi tốc độ không đổi. Mục này dùng xuyên suốt một quả cầu lông có khối lượng $m = \qty{5.0}{g}$ và thừa số cản $b = \qty{1.0e-3}{kg/m}$, gần với các giá trị của quả cầu lông thật.
 
 ## Ba thời điểm của chuyển động rơi
 
-Chọn chiều dương hướng xuống. Hai lực tác dụng lên quả cầu lông đang rơi: trọng lượng $F_g = mg$ (@eq:wgt-weight), hướng xuống, và lực cản của không khí $F_D = b v^2$, hướng lên, ngược chiều vận tốc. Trọng lượng giữ nguyên trong khi rơi, nhưng lực cản tăng theo tốc độ. Vì vậy hợp lực hướng xuống, $F_\text{net} = mg - b v^2$, giảm dần khi quả cầu lông nhanh dần. @fig:drg-fall-fbd cho thấy giản đồ lực ở ba thời điểm.
+Các lực tác dụng lên quả cầu lông thay đổi ra sao khi nó rơi? Chọn chiều dương hướng xuống. Hai lực tác dụng lên quả cầu lông đang rơi: trọng lượng $F_g = mg$ (@eq:wgt-weight), hướng xuống, và lực cản của không khí $F_D = b v^2$, hướng lên, ngược chiều vận tốc. Trọng lượng giữ nguyên trong khi rơi, nhưng lực cản tăng theo tốc độ. Vì vậy hợp lực hướng xuống, $F_\text{net} = mg - b v^2$, giảm dần khi quả cầu lông nhanh dần. @fig:drg-fall-fbd cho thấy giản đồ lực ở ba thời điểm.
 
-Hai lực này thay đổi ra sao trong khi rơi? Lúc thả, tốc độ bằng không, nên không có lực cản. Hợp lực là trọng lượng, và gia tốc bằng $g$, như khi rơi tự do. Giữa chừng, ở khoảng \qty{5}{m/s}, lực cản đã tăng tới nửa trọng lượng. Hợp lực bằng nửa trọng lượng, và gia tốc bằng $g/2$: quả cầu lông vẫn nhanh dần, nhưng chậm hơn. Sau đó lực cản bằng trọng lượng, nên hợp lực bằng không, gia tốc bằng không, và tốc độ thôi tăng.
+Lúc thả, tốc độ bằng không, nên không có lực cản. Hợp lực là trọng lượng, và gia tốc bằng $g$, như khi rơi tự do. Giữa chừng, ở khoảng \qty{5}{m/s}, lực cản đã tăng tới nửa trọng lượng. Hợp lực bằng nửa trọng lượng, và gia tốc bằng $g/2$: quả cầu lông vẫn nhanh dần, nhưng chậm hơn. Sau đó lực cản bằng trọng lượng, nên hợp lực bằng không, gia tốc bằng không, và tốc độ thôi tăng.
 
 ::: figure fig:drg-fall-fbd {fig=s14-11-fall-fbd width=1 interactive=drg-fall}
 Giản đồ lực của quả cầu lông đang rơi ở ba thời điểm, các lực vẽ theo cùng một tỉ lệ. (a) Lúc thả: chỉ có trọng lượng. (b) Giữa chừng: lực cản của không khí bằng nửa trọng lượng. (c) Ở tốc độ giới hạn: lực cản bằng trọng lượng. Hãy nhìn mũi tên lực cản dài ra trong khi mũi tên trọng lượng giữ nguyên.
@@ -46,12 +46,12 @@ tức là khoảng \qty{202}{km/h}.
 
 Đơn vị: $\mathrm{kg} \times \mathrm{m/s^2} / (\mathrm{kg/m}) = \mathrm{m^2/s^2}$, và căn bậc hai của nó là $\mathrm{m/s}$.
 
-Kiểm tra: kết quả gần với ước lượng. Người nhảy dù ở tư thế này rơi với khoảng \qty{200}{km/h} [@ling2016, Section 6.4].
+Kiểm tra: kết quả gần với ước lượng, và người nhảy dù ở tư thế này thực tế rơi với khoảng \qty{200}{km/h} [@ling2016, Section 6.4].
 :::
 
 ## Chuyển động rơi từng bước
 
-Tốc độ giới hạn là nơi chuyển động rơi kết thúc. Trên đường tới đó, tốc độ tăng ra sao? Các phương trình chuyển động của Chương 3 chỉ đúng khi gia tốc không đổi, còn ở đây gia tốc giảm khi tốc độ tăng. @sec:snd-changing-force đã gặp vấn đề này. Trong một bước thời gian ngắn $\Delta t$, gia tốc gần như không đổi, nên vận tốc thay đổi một lượng $a\,\Delta t$. Làm như vậy lặp đi lặp lại, và bạn theo dõi được cả chuyển động rơi.
+Chuyển động rơi rốt cuộc đạt tới tốc độ giới hạn, nhưng trên đường tới đó, tốc độ tăng ra sao? Các phương trình chuyển động của Chương 3 chỉ đúng khi gia tốc không đổi, còn ở đây gia tốc giảm khi tốc độ tăng. @sec:snd-changing-force đã gặp vấn đề này. Trong một bước thời gian ngắn $\Delta t$, gia tốc gần như không đổi, nên vận tốc thay đổi một lượng $a\,\Delta t$. Làm như vậy lặp đi lặp lại, và bạn theo dõi được cả chuyển động rơi.
 
 Mỗi bước có bốn phần, và bắt đầu với tốc độ $v$ ở đầu bước. Tìm lực cản $b v^2$, rồi hợp lực $mg - b v^2$, rồi gia tốc $a = F_\text{net}/m$ (@law:snd-second-law). Cuối cùng, coi gia tốc này không đổi trong suốt bước: tốc độ ở cuối bước là $v + a\,\Delta t$, và nó mở đầu bước tiếp theo. Bảng cho sáu bước đầu của quả cầu lông, có trọng lượng $mg = \qty{49.05}{mN}$, với $\Delta t = \qty{0.1}{s}$.
 
@@ -64,7 +64,7 @@ Mỗi bước có bốn phần, và bắt đầu với tốc độ $v$ ở đầ
 | 0,4 | 3,67 | 13,45 | 35,60 | 7,12 | 4,38 |
 | 0,5 | 4,38 | 19,18 | 29,87 | 5,97 | 4,98 |
 
-Bảng giữ mọi chữ số khi tính, và chỉ làm tròn số được in ra. Vì vậy một bước tính tay từ các giá trị in ra có thể khác ở chữ số cuối. Hãy đọc dọc theo các cột: lực cản tăng ngày càng nhanh, hợp lực giảm, và tốc độ tăng ít hơn sau mỗi bước. @fig:drg-steps vẽ mỗi bước thành một cột, chia thành lực cản và hợp lực. Trong hình động, một thanh trượt thêm từng bước một.
+Bảng giữ mọi chữ số khi tính và chỉ làm tròn số được in ra, nên một bước tính tay có thể khác ở chữ số cuối. Hãy đọc dọc theo các cột: lực cản tăng ngày càng nhanh, hợp lực giảm, và tốc độ tăng ít hơn sau mỗi bước. @fig:drg-steps vẽ mỗi bước thành một cột, chia thành lực cản và hợp lực. Trong hình động, một thanh trượt thêm từng bước một.
 
 ::: figure fig:drg-steps {fig=s14-11-steps width=1 interactive=drg-steps}
 Phép tính từng bước cho chuyển động rơi của quả cầu lông, với các bước \qty{0.1}{s}, trong hai giây đầu. Mỗi cột cao bằng trọng lượng. Lực cản của không khí ở đầu bước nằm ở trên, và hợp lực nằm ở dưới. Hãy nhìn hợp lực co lại từ bước này sang bước khác khi lực cản tăng.

@@ -1,20 +1,20 @@
 ---
 title: Ghi chú
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/notes.md
-source_hash: "1b16415e"
+source_hash: "df8d1297"
 translator: agent
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Newton phát biểu định luật 2 năm 1687, như định luật chuyển động thứ hai trong cuốn *Principia* của ông [@newton1999]. Bằng lời, nó nói rằng sự thay đổi của chuyển động tỉ lệ với lực tác dụng vào, và xảy ra dọc theo đường thẳng của lực đó. Với Newton, "chuyển động" của một vật là lượng chuyển động của nó, tức là khối lượng nhân với vận tốc. Vì vậy với một vật có khối lượng không đổi, định luật của ông nói điều mà @sec:snd-law nói: sự thay đổi vận tốc đi theo hợp lực, cả về độ lớn và về hướng. Dạng ngắn gọn $F_\text{net} = m a$ có về sau, khi các định luật được viết bằng đại số.
+Newton phát biểu định luật 2 năm 1687, như định luật chuyển động thứ hai trong cuốn *Principia* của ông [@newton1999]. Bằng lời, sự thay đổi của chuyển động tỉ lệ với lực tác dụng vào, và xảy ra dọc theo đường thẳng của lực đó. Với Newton, "chuyển động" của một vật là lượng chuyển động của nó, tức là khối lượng nhân với vận tốc. Vì vậy với một vật có khối lượng không đổi, định luật của ông khớp với @sec:snd-law: sự thay đổi vận tốc đi theo hợp lực, cả về độ lớn và hướng. Dạng ngắn gọn $F_\text{net} = m a$ có về sau, khi các định luật được viết bằng đại số.
 
-Newton cũng dùng ý khối lượng là quán tính mà @sec:snd-mass mô tả. Từ năm 1799 tới năm 2019, đơn vị của khối lượng là một mẩu kim loại. Năm 1889, một khối trụ bằng platin và iriđi ở gần Paris trở thành kilôgam, và mọi cái cân trên thế giới đều được chỉnh, qua một chuỗi các bản sao, theo khối trụ đó. Từ ngày 20 tháng 5 năm 2019, một giá trị cố định của hằng số Planck định nghĩa kilôgam, và một phòng thí nghiệm có thể tìm ra nó bằng một cân Kibble [@bipm2019].
+Newton cũng dùng ý khối lượng là quán tính mà @sec:snd-mass mô tả. Từ năm 1799 tới năm 2019, đơn vị của khối lượng là một mẩu kim loại. Năm 1889, một khối trụ bằng platin và iriđi ở gần Paris trở thành kilôgam. Mọi cái cân trên thế giới đều được chỉnh theo khối trụ đó, qua một chuỗi các bản sao. Từ ngày 20 tháng 5 năm 2019, một giá trị cố định của hằng số Planck định nghĩa kilôgam, và một phòng thí nghiệm có thể tìm ra nó bằng một cân Kibble [@bipm2019].
 
-Newton cũng đã kiểm tra sự bằng nhau của khối lượng từ một cái cân và khối lượng từ một lực đẩy, bằng các con lắc làm từ những vật liệu khác nhau. Vệ tinh MICROSCOPE đã kiểm tra nó trên quỹ đạo từ năm 2016 tới năm 2018, với các vật bằng titan và bằng platin, và không tìm thấy sự khác biệt nào, tới vài phần $10^{15}$ [@touboul2022].
+Newton cũng đã kiểm tra sự bằng nhau của khối lượng từ một cái cân và khối lượng từ một lực đẩy, bằng các con lắc làm từ những vật liệu khác nhau. Từ năm 2016 tới năm 2018, vệ tinh MICROSCOPE đã kiểm tra nó trên quỹ đạo với các vật bằng titan và bằng platin. Nó không tìm thấy sự khác biệt nào, tới vài phần $10^{15}$ [@touboul2022].
 
-Ý cho rằng một lực không đổi cho một vận tốc không đổi đã có từ lâu, và nó gần với vật lí của Aristotle. Halloun và Hestenes đã tìm thấy nó ở nhiều học sinh trước và sau một khóa học đầu tiên [@halloun1985], và Clement đã tìm thấy ý liên quan rằng chuyển động cần một lực theo hướng của nó [@clement1982]. Thornton và Sokoloff cho thấy các thí nghiệm biểu diễn có kèm dự đoán viết ra, như trong thí nghiệm trên lớp và bài thực hành của chương này, làm thay đổi những ý này nhiều hơn các bài giảng [@sokoloff1997].
+Ý cho rằng một lực không đổi cho một vận tốc không đổi đã có từ lâu, và nó gần với vật lí của Aristotle. Halloun và Hestenes đã tìm thấy nó ở nhiều học sinh trước và sau một khóa học đầu tiên [@halloun1985]. Clement đã tìm thấy ý liên quan rằng chuyển động cần một lực theo hướng của nó [@clement1982]. Sokoloff và Thornton cho thấy các thí nghiệm biểu diễn có kèm dự đoán viết ra, như thí nghiệm trên lớp và bài thực hành ở đây, làm thay đổi những ý này nhiều hơn các bài giảng [@sokoloff1997].
 
 ## Ứng dụng ngày nay
 
@@ -39,4 +39,4 @@ Trên trạm vũ trụ, SLAMMD đo khối lượng của phi hành đoàn bằng
 
 ## Tiếp theo
 
-Chương 8 cho thấy các lực luôn đi thành cặp, và nó biến các lực của bước 2 của phương pháp thành một giản đồ lực đầy đủ. Chương 9 dùng định luật 2 Newton cho một vật rơi: lực kéo của Trái Đất cho mọi khối lượng gia tốc $g$, nên trọng lượng là $m g$. Chương 10 bàn về lực ma sát của các ví dụ, và Chương 11 bàn về lực cản của không khí tăng theo tốc độ. Chương 13 dùng phương pháp này cho hai vật nối với nhau bằng một sợi dây. Tập M1 phát biểu các định luật chuyển động trong Chương 3 của nó, với định luật 2 Newton cho các vectơ và với động lượng.
+Chương 8 cho thấy các lực luôn đi thành cặp, và nó biến các lực của bước 2 của phương pháp thành một giản đồ lực đầy đủ. Chương 9 dùng định luật 2 Newton cho một vật rơi. Lực kéo của Trái Đất cho mọi khối lượng gia tốc $g$, nên trọng lượng là $m g$. Chương 10 bàn về lực ma sát của các ví dụ, và Chương 11 bàn về lực cản của không khí tăng theo tốc độ. Chương 13 dùng phương pháp này cho hai vật nối với nhau bằng một sợi dây. Tập M1 phát biểu các định luật chuyển động trong Chương 3 của nó, với định luật 2 Newton cho các vectơ và với động lượng.

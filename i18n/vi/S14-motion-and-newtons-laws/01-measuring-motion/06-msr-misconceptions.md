@@ -1,7 +1,7 @@
 ---
 title: Các quan niệm sai về phép đo
 source: content/S14-motion-and-newtons-laws/01-measuring-motion/06-msr-misconceptions.md
-source_hash: "e7e697d2"
+source_hash: "884857c5"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 Ai cũng đã đo một độ dài hoặc một thời gian trước chương này, và ai cũng mang theo những ý nghĩ về việc đó. Mỗi ô dưới đây nêu một ý nghĩ phổ biến, nói vì sao nó sai và chỉ tới mục giải quyết nó.
 
 ::: misconception mis:msr-more-digits (Nhiều chữ số hơn làm kết quả chính xác hơn)
-"Máy tính của tôi cho 1,633986928 m/s, nên kết quả của tôi chính xác tới chữ số cuối cùng." Các chữ số của một kết quả không thể tốt hơn các phép đo tạo ra nó. Ở @ex:msr-speed-figures, thời gian có độ bất định khoảng 5 phần trăm, nên chữ số thứ ba của tốc độ đã không chắc chắn, và bảy chữ số sau nó chỉ đến từ phép chia. Các chữ số thừa làm một kết quả trông có vẻ chụm mà không làm nó chụm thật, và người đọc tin chúng sẽ bị đánh lừa. @sec:msr-how-sure cho các quy tắc về những chữ số cần giữ.
+"Máy tính của tôi cho 1,633986928 m/s, nên kết quả của tôi chính xác tới chữ số cuối cùng." Các chữ số của một kết quả không thể tốt hơn các phép đo tạo ra nó. Ở @ex:msr-speed-figures, thời gian có độ bất định khoảng 5 phần trăm, nên chữ số thứ ba của tốc độ đã không chắc chắn. Bảy chữ số sau nó chỉ đến từ phép chia. Các chữ số thừa làm một kết quả trông có vẻ chụm mà không làm nó chụm thật, và người đọc tin chúng sẽ bị đánh lừa. @sec:msr-how-sure cho các quy tắc về những chữ số cần giữ.
 :::
 
 ::: misconception mis:msr-one-reading (Một phép đo cẩn thận không cần lặp lại)

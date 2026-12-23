@@ -2,7 +2,7 @@
 title: Raindrops and parachutes
 ---
 
-The chapter opening asked how fast a raindrop falls. With no air, a drop from a cloud \qty{1}{km} up would land at about \qty{140}{m/s}. Real drops land at less than \qty{10}{m/s}, at their terminal speeds. This section uses the model of @sec:drg-terminal on three falls: a stack of paper cases, real raindrops, and a skydiver whose parachute opens.
+The chapter opening asked how fast a raindrop falls. Without air, a drop from \qty{1}{km} up would land at about \qty{140}{m/s}, but real drops land at less than \qty{10}{m/s}, at their terminal speeds. This section uses the model of @sec:drg-terminal on three falls: a stack of paper cases, real raindrops, and a skydiver whose parachute opens.
 
 ## Four cases against one
 
@@ -17,7 +17,7 @@ One paper case and a stack of four at their terminal speeds, with the forces to 
 ::: example ex:drg-stacked (Four cases against one)
 One paper case has the mass $m = \qty{0.50}{g}$ and the drag factor $b = \qty{0.0050}{kg/m}$. A stack of four nested cases has the same drag factor. Find the terminal speeds of one case and of the stack.
 
-Inputs: $m = \qty{0.50}{g}$, $b = \qty{0.0050}{kg/m}$, $g = \const{g}$. The stack has the mass $4m$. The air is still.
+Inputs: $m = \qty{0.50}{g}$, $b = \qty{0.0050}{kg/m}$, $g = \const{g}$. The stack has the mass $4m$, and the air is still.
 
 Estimate: the weight of one case is about \qty{0.005}{N}, and 0.005 divided by 0.005 is 1. So one case falls at about \qty{1}{m/s}, and the stack at about \qty{2}{m/s}.
 
@@ -40,7 +40,7 @@ A falling raindrop is not shaped like a teardrop. A small drop is a round ball o
 The shapes of falling raindrops of three sizes, drawn to one scale. Look at how the base of the drop flattens as the drop gets larger.
 :::
 
-The drag factor of a small ball grows with its cross-section. For a ball in air, $b$ is about \qty{0.30}{kg/m^3} times the area of the cross-section. Volume M1 explains this value in its Chapter 4. So the drop twice as wide has four times the drag factor and eight times the weight. Its terminal speed is $\sqrt{8/4} = \sqrt{2}$ times larger, so in this model larger drops fall faster.
+The drag factor of a small ball grows with its cross-section. For a ball in air, $b$ is about \qty{0.30}{kg/m^3} times the area of the cross-section, a value that Volume M1 explains in its Chapter 4. So the drop twice as wide has four times the drag factor and eight times the weight. Its terminal speed is $\sqrt{8/4} = \sqrt{2}$ times larger, so in this model larger drops fall faster.
 
 ::: example ex:drg-raindrop (The terminal speed of a raindrop)
 A raindrop is a ball of water of radius $r = \qty{1.0}{mm}$. Water has a mass of \qty{1000}{kg} for each cubic metre. Find the terminal speed of the drop in the model of a ball.
@@ -69,11 +69,11 @@ The terminal speed of raindrops against their diameter: the measurements of Gunn
 
 Where does the model of a ball work, and where does it fail? It fits the drops from about \qty{2}{mm} to \qty{3}{mm} across within a few percent. Large drops fall more slowly than the model says. A large drop flattens into the shape of a bun, which has a larger cross-section than a ball of the same water. So the drag factor grows faster than the model says, and the terminal speed levels off near \qty{9}{m/s}. Drops of more than about \qty{6}{mm} break up in their fall.
 
-Small drops also fall more slowly than the model. A drizzle drop \qty{0.5}{mm} across falls at \qty{2.06}{m/s}, while the model gives \qty{3.30}{m/s}. The model $F_D = b v^2$ fails here, as @sec:drg-air-pushes warned: it holds only for bodies that move fast enough.
+Small drops also fall more slowly than the model says: a drizzle drop \qty{0.5}{mm} across falls at \qty{2.06}{m/s}, while the model gives \qty{3.30}{m/s}. The model $F_D = b v^2$ fails here, as @sec:drg-air-pushes warned: it holds only for bodies that move fast enough.
 
 ## Slow and small bodies
 
-For a slow, small body, such as a drop of fog, a grain of dust or a grain of pollen, the drag follows another rule. It grows in proportion to the speed: twice the speed gives twice the drag, not four times. This drag also points against the velocity and grows with the speed. Does such a body also reach a terminal speed? It does, but a tiny one. A drop of fog falls so slowly that the air holds it up for a long time, and a light breeze carries it along. Volume M1 treats this linear drag in its Chapter 4 and shows where each of the two rules holds.
+For a slow, small body, such as a drop of fog, a grain of dust or a grain of pollen, the drag follows another rule. It points against the velocity, but it grows in proportion to the speed: twice the speed gives twice the drag, not four times. Does such a body also reach a terminal speed? It does, but a tiny one. A drop of fog falls so slowly that the air holds it up for a long time, and a light breeze carries it along. Volume M1 treats this linear drag in its Chapter 4 and shows where each of the two rules holds.
 
 ## A skydiver and a parachute
 

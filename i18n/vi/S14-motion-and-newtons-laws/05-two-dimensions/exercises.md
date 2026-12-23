@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/exercises.md
-source_hash: "584c6c71"
+source_hash: "0ab87dd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -101,7 +101,7 @@ Trong một thành phố có các con phố tạo thành lưới ô vuông, mộ
 :::
 
 ::: exercise exr:tdm-plan-target (Viên bi rơi vào cốc) {level=3 kind=context}
-Bạn muốn viên bi của @lab:tdm-table-launch chạm sàn trong một cái cốc đặt trên sàn, cách điểm nằm dưới mép bàn \qty{0.50}{m}, với cái bàn cao \qty{0.762}{m}. (a) Nó cần tốc độ ném bao nhiêu? (b) Từ các kết quả của bài thực hành, hãy chọn một độ cao xuất phát trên máng. Bạn có thể chắc chắn về nó đến mức nào? (c) Bạn sẽ kiểm tra lựa chọn của mình như thế nào?
+Bạn muốn viên bi của @lab:tdm-table-launch chạm sàn trong một cái cốc đặt trên sàn, cách điểm nằm dưới mép bàn \qty{0.50}{m}. Cái bàn cao \qty{0.762}{m}. (a) Nó cần tốc độ ném bao nhiêu? (b) Từ các kết quả của bài thực hành, hãy chọn một độ cao xuất phát trên máng. Bạn có thể chắc chắn về nó đến mức nào? (c) Bạn sẽ kiểm tra lựa chọn của mình như thế nào?
 :::
 
 ::: exercise exr:tdm-lab-second (Lần làm thứ hai của bài thực hành) {level=3 kind=data}
@@ -109,5 +109,5 @@ Một học sinh làm bài thực hành trên một bàn thí nghiệm cao \qty{
 :::
 
 ::: figure fig:tdm-exr-lab-second {fig=s14-05-exr-lab-second width=0.9}
-Đồ thị của một học sinh cho lần làm thứ hai của bài ném ngang từ mặt bàn, từ một bàn thí nghiệm cao \qty{0.905}{m} (số đọc mô phỏng): tầm xa theo tốc độ ném, với đường dự đoán (@exr:tdm-lab-second).
+Đồ thị của một học sinh cho lần làm thứ hai của bài ném ngang từ mặt bàn, từ một bàn thí nghiệm cao \qty{0.905}{m} (số đọc mô phỏng). Đồ thị cho tầm xa theo tốc độ ném, với đường dự đoán (@exr:tdm-lab-second).
 :::

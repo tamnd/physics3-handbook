@@ -68,7 +68,7 @@ Kiểm tra: với các thành phần chưa làm tròn, $\sqrt{F_\parallel^2 + F_
 Thành phần vuông góc với mặt dốc là lực ép của quyển sách vào tấm ván. Ở @sec:frc-on-a-slope, nó quyết định phản lực pháp tuyến, và do đó quyết định giới hạn của lực ma sát.
 
 ::: check chk:frc-slope-parts
-1. Tấm ván dốc dài \qty{5.0}{m} và cao \qty{3.0}{m}. Tìm cạnh đáy của nó.
+1. Tấm ván dốc dài \qty{5.0}{m} và cao \qty{3.0}{m}. Tìm cạnh đáy.
 2. Cạnh nào của tam giác mặt dốc ứng với thành phần của trọng lượng dọc theo mặt dốc? Cạnh nào ứng với trọng lượng?
 3. Cái hộp trọng lượng \qty{50}{N} nằm trên tấm ván dốc ở câu 1. Tìm hai thành phần của trọng lượng hộp.
 4. Tìm hai thành phần của trọng lượng cái hộp trên sàn nằm ngang.
