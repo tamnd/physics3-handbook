@@ -1,7 +1,7 @@
 ---
 title: Các đa cực
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/03-lgd-multipoles.md
-source_hash: "5e49aa40"
+source_hash: "ebfae953"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,7 +37,7 @@ Các điện tích $q$, $-2q$ và $q$ nằm trên trục $z$ tại $z = d$, $0$ 
 
 *Lời giải.* Các mômen là $Q_0 = 0$, $Q_1 = qd - qd = 0$, và với $\ell \ge 2$ chẵn, $Q_\ell = q\,d^\ell + q\,(-d)^\ell = 2q\,d^\ell$. Các mômen lẻ bằng không. Số hạng tứ cực là
 $$ V_2 = \frac{2k\,q\,d^2}{r^3}\,P_2(\cos\theta) , $$
-bằng \qty{14.380}{V} trên trục, còn trên xích đạo bằng một nửa giá trị đó và trái dấu. Tổng chính xác của ba thế điểm là \qty{14.979}{V} trên trục và \qty{-6.981}{V} trên xích đạo. Tứ cực thấp hơn \qty{4.0}{\%} trên trục và lớn hơn \qty{3.0}{\%} về độ lớn trên xích đạo. Thêm số hạng $\ell = 4$ đưa cả hai vào trong \qty{0.2}{\%}: \qty{14.955}{V} và \qty{-6.974}{V}.
+bằng \qty{14.380}{V} trên trục, còn trên xích đạo bằng một nửa giá trị đó và trái dấu. Tổng chính xác của ba thế điểm là \qty{14.979}{V} trên trục và \qty{-6.981}{V} trên xích đạo. Tứ cực thấp hơn \qty{4.0}{\%} trên trục và lớn hơn \qty{3.0}{\%} về độ lớn trên xích đạo. Thêm số hạng $\ell = 4$ đưa cả hai vào trong \qty{0.2}{\%}: \qty{14.955}{V} và \qty{-6.974}{V}. @fig:lgd-three-charges cho thấy điện thế trên cả đường tròn.
 
 *Kiểm tra.* Mỗi bước tăng $\ell$ thêm thừa số $(d/r)^2 = 0{,}04$ nhân với tỉ số của các $P_\ell$. Trên trục, tỉ số các $P_\ell$ bằng $1$, và hai sai số \qty{4.0}{\%} và \qty{0.16}{\%} chênh nhau đúng thừa số ấy.
 :::

@@ -29,7 +29,7 @@ $$ E_r = -\frac{\partial V}{\partial r}\bigg|_{r=a} = 3E_0\cos\theta , \qquad \s
 Where the field meets the ball head on, at P, it is three times $E_0$. At Q, on the side, it is zero. The charge $\sigma \propto \cos\theta$ is the charge on the shell of @ex:lgd-cos-sphere, and again it makes a uniform field inside, here $-E_0$, which cancels the field that was there (@fig:lgd-sphere-field).
 
 ::: figure fig:lgd-sphere-field {fig=f4-09-sphere-field width=1}
-A metal ball in a uniform field $E_0$ along $z$. (a) The field lines bend to meet the surface at right angles, crowded where the field meets the ball head on and missing at the sides; the equipotentials are thin. (b) The field strength along the axis (accent), from $3E_0$ at the surface down toward $E_0$, and along the equator (dashed), from $0$ at the surface up toward $E_0$, against the distance $r$ from the centre.
+A metal ball in a uniform field $E_0$ along $z$. (a) The field lines bend to meet the surface at right angles, crowded where the field meets the ball head on and missing at the sides; the equipotentials are thin. (b) The field strength against the distance $r$ from the centre. Along the axis (accent) it falls from $3E_0$ at the surface toward $E_0$; along the equator (dashed) it rises from $0$ toward $E_0$.
 :::
 
 ::: example ex:lgd-ball (A ball in the field of fair weather)
@@ -62,7 +62,7 @@ A grounded metal ball of radius $a = \qty{5}{cm}$ has a charge $q = \qty{1}{nC}$
 
 *Solution.* The image is $-qa/d = \qty{-0.5}{nC}$ at $a^2/d = \qty{2.5}{cm}$ from the centre. Outside the ball the potential is that of $q$ and its image, so by Gauss the ball holds the charge of the image, \qty{-0.5}{nC}. With @eq:lgd-image-sigma, the near side, $\theta = 0$, has
 $$ \sigma(0) = -\frac{q\,(d + a)}{4\pi a\,(d - a)^2} = \qty{-9.55e-8}{C/m^2} , $$
-and the far side, $\theta = \pi$, has $\sigma(\pi) = -q(d - a)/\bigl(4\pi a(d + a)^2\bigr) = \qty{-3.54e-9}{C/m^2}$.
+and the far side, $\theta = \pi$, has $\sigma(\pi) = -q(d - a)/\bigl(4\pi a(d + a)^2\bigr) = \qty{-3.54e-9}{C/m^2}$. @fig:lgd-image draws the equipotentials and the charge at every angle.
 
 *Check.* The ratio of the two is $\bigl((d + a)/(d - a)\bigr)^3 = 3^3 = 27$. Half of the field lines from $q$ end on the ball, and the rest go to infinity.
 :::

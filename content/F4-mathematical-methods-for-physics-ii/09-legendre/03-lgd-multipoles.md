@@ -33,7 +33,7 @@ Charges $q$, $-2q$ and $q$ sit on the $z$ axis at $z = d$, $0$ and $-d$, with $q
 
 *Solution.* The moments are $Q_0 = 0$, $Q_1 = qd - qd = 0$, and for even $\ell \ge 2$, $Q_\ell = q\,d^\ell + q\,(-d)^\ell = 2q\,d^\ell$. The odd moments vanish. The quadrupole term is
 $$ V_2 = \frac{2k\,q\,d^2}{r^3}\,P_2(\cos\theta) , $$
-which is $\qty{14.380}{V}$ on the axis and half of that, with the opposite sign, on the equator. The exact sums of the three point potentials are $\qty{14.979}{V}$ on the axis and $\qty{-6.981}{V}$ on the equator. The quadrupole is \qty{4.0}{\%} low on the axis and \qty{3.0}{\%} high in size on the equator. Adding the term $\ell = 4$ brings both within \qty{0.2}{\%}: $\qty{14.955}{V}$ and $\qty{-6.974}{V}$.
+which is $\qty{14.380}{V}$ on the axis and half of that, with the opposite sign, on the equator. The exact sums of the three point potentials are $\qty{14.979}{V}$ on the axis and $\qty{-6.981}{V}$ on the equator. The quadrupole is \qty{4.0}{\%} low on the axis and \qty{3.0}{\%} high in size on the equator. Adding the term $\ell = 4$ brings both within \qty{0.2}{\%}: $\qty{14.955}{V}$ and $\qty{-6.974}{V}$. @fig:lgd-three-charges follows the potential round the whole circle.
 
 *Check.* Each step in $\ell$ brings a factor $(d/r)^2 = 0.04$ times a ratio of the $P_\ell$. On the axis the ratio of the $P_\ell$ is $1$, and the errors \qty{4.0}{\%} and \qty{0.16}{\%} differ by that factor.
 :::

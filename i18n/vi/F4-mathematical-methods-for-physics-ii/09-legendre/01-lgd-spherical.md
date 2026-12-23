@@ -21,7 +21,7 @@ Bắt đầu với các bài toán có trục đối xứng, để $V$ không ph
 $$ \frac{1}{R}\frac{\mathrm{d}}{\mathrm{d}r}\left(r^2\frac{\mathrm{d}R}{\mathrm{d}r}\right) = -\frac{1}{\Theta\sin\theta}\frac{\mathrm{d}}{\mathrm{d}\theta}\left(\sin\theta\,\frac{\mathrm{d}\Theta}{\mathrm{d}\theta}\right) . $$
 Vế trái chỉ phụ thuộc vào $r$, vế phải chỉ phụ thuộc vào $\theta$. Cả hai phải bằng cùng một hằng số, ta gọi là $\lambda$. Phần góc gọn hơn khi dùng biến $x = \cos\theta$. Khi đó $\mathrm{d}/\mathrm{d}\theta = -\sin\theta\,\mathrm{d}/\mathrm{d}x$ và $\sin^2\theta = 1 - x^2$, nên
 $$ \frac{\mathrm{d}}{\mathrm{d}x}\left((1 - x^2)\frac{\mathrm{d}\Theta}{\mathrm{d}x}\right) + \lambda\,\Theta = 0 , \qquad \frac{\mathrm{d}}{\mathrm{d}r}\left(r^2\frac{\mathrm{d}R}{\mathrm{d}r}\right) = \lambda R . $$ {#eq:lgd-separated}
-Phương trình góc chính là @eq:stl-legendre, bài toán Legendre của Chương 8. Khoảng $-1 < x < 1$ của nó chạy từ cực nam tới cực bắc của mọi mặt cầu quanh tâm.
+Phương trình góc chính là @eq:stl-legendre, bài toán Legendre của Chương 8. Khoảng $-1 < x < 1$ chạy từ cực nam tới cực bắc của mọi mặt cầu quanh tâm.
 
 ## Hai cực quyết định giá trị riêng
 

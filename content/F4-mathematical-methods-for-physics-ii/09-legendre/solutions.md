@@ -8,7 +8,7 @@ title: Solutions
 1. For $r\cos\theta$ the radial part is $(1/r^2)(r^2\cos\theta)' = 2\cos\theta/r$, and the angle part is $(1/(r^2\sin\theta))(-r\sin^2\theta)' = -2\cos\theta/r$. For $\cos\theta/r^2$ the parts are $2\cos\theta/r^4$ and $-2\cos\theta/r^4$. Both sums are zero.
 2. $(1 - x^2)X' = \tfrac{1}{2}(-15x^4 + 18x^2 - 3)$, whose derivative is $-30x^3 + 18x$. Adding $12P_3 = 30x^3 - 18x$ gives zero.
 3. $1 - \tfrac{1}{2}u + \tfrac{3}{8}u^2$.
-4. Exactly, $\qty{8.988e9}{N.m^2/C^2}\times\qty{1.0e-9}{C}\times(1/\qty{0.195}{m} - 1/\qty{0.205}{m}) = \qty{2.2483}{V}$. The dipole formula gives $kp/r^2 = \qty{2.2469}{V}$, \qty{0.06}{\%} low.
+4. Exactly, $\qty{8.9876e9}{N.m^2/C^2}\times\qty{1.0e-9}{C}\times(1/\qty{0.195}{m} - 1/\qty{0.205}{m}) = \qty{2.2483}{V}$. The dipole formula gives $kp/r^2 = \qty{2.2469}{V}$, \qty{0.06}{\%} low.
 5. $c_n = \int_{-1}^{1} f X_n\,\mathrm{d}x \big/ \int_{-1}^{1} X_n^2\,\mathrm{d}x$.
 :::
 
@@ -114,7 +114,7 @@ $$ \frac{a_{k+1}}{a_k} = \frac{k(k + 1) - \nu(\nu + 1)}{(k + 1)^2} = \frac{(k - 
 
 (c) The series stops only if a factor $k - \nu$ is zero for some $k = 0, 1, 2, \dots$, which needs a whole number $\nu$. For $\nu = 2$: $a_1 = -6$, $a_2 = -6\times(2 - 6)/4 = 6$ and $a_3 = 0$. With $u = (1 - x)/2$, $1 - 6u + 6u^2 = 1 - 3(1 - x) + \tfrac{3}{2}(1 - x)^2 = \tfrac{3}{2}x^2 - \tfrac{1}{2} = P_2$.
 
-(d) With $\nu(\nu + 1) = 7.04$: $a_1 = -7.04$, $a_2 = -7.04\times(-5.04)/4 = 8.8704$, $a_3 = 8.8704\times(-1.04)/9 = -1.0250$ and $a_4 = -1.0250\times4.96/16 = -0.31776$. From then on the signs stay the same. For large $k$ the ratio is $1 - (k + 1 + 7.04)/(k + 1)^2 \approx 1 - 1/k \approx k/(k + 1)$, so $k\,a_k$ tends to a constant. Its products are $10\,a_{10} = -0.38$, $100\,a_{100} = -0.201$ and $1000\,a_{1000} = -0.188$, on the way to $-\sin(\nu\pi)/\pi = -0.187$. The tail is then $-0.187\sum u^k/k = 0.187\ln(1 - u)$, which runs to $-\infty$ at the south pole, as the dashed curve for $\nu = 2.2$ in @fig:lgd-ends does. Only a series that stops avoids it.
+(d) With $\nu(\nu + 1) = 7.04$: $a_1 = -7.04$, $a_2 = -7.04\times(-5.04)/4 = 8.8704$, $a_3 = 8.8704\times(-1.04)/9 = -1.02502$ and $a_4 = -1.02502\times4.96/16 = -0.31776$. From then on the signs stay the same. For large $k$ the ratio is $1 - (k + 1 + 7.04)/(k + 1)^2 \approx 1 - 1/k \approx k/(k + 1)$, so $k\,a_k$ tends to a constant. Its products are $10\,a_{10} = -0.38$, $100\,a_{100} = -0.201$ and $1000\,a_{1000} = -0.188$, on the way to $-\sin(\nu\pi)/\pi = -0.187$. The tail is then $-0.187\sum u^k/k = 0.187\ln(1 - u)$, which runs to $-\infty$ at the south pole, as the dashed curve for $\nu = 2.2$ in @fig:lgd-ends does. Only a series that stops avoids it.
 :::
 
 ## The Legendre polynomials

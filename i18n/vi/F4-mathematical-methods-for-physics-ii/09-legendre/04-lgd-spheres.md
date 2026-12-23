@@ -1,7 +1,7 @@
 ---
 title: Quả cầu trong điện trường
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/04-lgd-spheres.md
-source_hash: "c84274d6"
+source_hash: "fa712715"
 translator: agent
 reviewed_by: ""
 ---
@@ -33,7 +33,7 @@ $$ E_r = -\frac{\partial V}{\partial r}\bigg|_{r=a} = 3E_0\cos\theta , \qquad \s
 Tại P, nơi điện trường đâm thẳng vào quả cầu, nó lớn gấp ba $E_0$. Tại Q, ở mặt bên, nó bằng không. Điện tích $\sigma \propto \cos\theta$ chính là điện tích trên vỏ cầu của @ex:lgd-cos-sphere, và nó lại tạo ra điện trường đều bên trong, ở đây là $-E_0$, triệt tiêu điện trường vốn có (@fig:lgd-sphere-field).
 
 ::: figure fig:lgd-sphere-field {fig=f4-09-sphere-field width=1}
-Quả cầu kim loại trong điện trường đều $E_0$ dọc theo $z$. (a) Các đường sức uốn cong để gặp mặt cầu theo góc vuông, dày đặc nơi điện trường đâm thẳng vào quả cầu và vắng ở hai bên; các đường đẳng thế vẽ nét mảnh. (b) Độ lớn điện trường dọc trục (màu nhấn), từ $3E_0$ tại mặt cầu giảm dần về $E_0$, và dọc xích đạo (nét đứt), từ $0$ tại mặt cầu tăng dần về $E_0$, theo khoảng cách $r$ tới tâm.
+Quả cầu kim loại trong điện trường đều $E_0$ dọc theo $z$. (a) Các đường sức uốn cong để gặp mặt cầu theo góc vuông, dày đặc nơi điện trường đâm thẳng vào quả cầu và vắng ở hai bên; các đường đẳng thế vẽ nét mảnh. (b) Độ lớn điện trường theo khoảng cách $r$ tới tâm. Dọc trục (màu nhấn), nó giảm từ $3E_0$ tại mặt cầu về $E_0$; dọc xích đạo (nét đứt), nó tăng từ $0$ về $E_0$.
 :::
 
 ::: example ex:lgd-ball (Quả cầu trong điện trường lúc trời quang)
@@ -66,7 +66,7 @@ Một quả cầu kim loại nối đất bán kính $a = \qty{5}{cm}$ có đi�
 
 *Lời giải.* Điện tích ảnh là $-qa/d = \qty{-0.5}{nC}$, cách tâm $a^2/d = \qty{2.5}{cm}$. Bên ngoài quả cầu, thế là thế của $q$ và điện tích ảnh, nên theo định luật Gauss quả cầu mang điện tích bằng điện tích ảnh, \qty{-0.5}{nC}. Với @eq:lgd-image-sigma, phía gần, $\theta = 0$, có
 $$ \sigma(0) = -\frac{q\,(d + a)}{4\pi a\,(d - a)^2} = \qty{-9.55e-8}{C/m^2} , $$
-và phía xa, $\theta = \pi$, có $\sigma(\pi) = -q(d - a)/\bigl(4\pi a(d + a)^2\bigr) = \qty{-3.54e-9}{C/m^2}$.
+và phía xa, $\theta = \pi$, có $\sigma(\pi) = -q(d - a)/\bigl(4\pi a(d + a)^2\bigr) = \qty{-3.54e-9}{C/m^2}$. @fig:lgd-image vẽ các đường đẳng thế và điện tích ở mọi góc.
 
 *Kiểm tra.* Tỉ số hai giá trị là $\bigl((d + a)/(d - a)\bigr)^3 = 3^3 = 27$. Một nửa số đường sức từ $q$ kết thúc trên quả cầu, số còn lại đi ra vô cùng.
 :::

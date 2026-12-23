@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/09-legendre/solutions.md
-source_hash: "81919ee5"
+source_hash: "27ec5e8f"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 1. Với $r\cos\theta$, phần bán kính là $(1/r^2)(r^2\cos\theta)' = 2\cos\theta/r$, còn phần góc là $(1/(r^2\sin\theta))(-r\sin^2\theta)' = -2\cos\theta/r$. Với $\cos\theta/r^2$, hai phần là $2\cos\theta/r^4$ và $-2\cos\theta/r^4$. Cả hai tổng đều bằng không.
 2. $(1 - x^2)X' = \tfrac{1}{2}(-15x^4 + 18x^2 - 3)$, có đạo hàm là $-30x^3 + 18x$. Cộng thêm $12P_3 = 30x^3 - 18x$ thì được không.
 3. $1 - \tfrac{1}{2}u + \tfrac{3}{8}u^2$.
-4. Giá trị chính xác là $\qty{8.988e9}{N.m^2/C^2}\times\qty{1.0e-9}{C}\times(1/\qty{0.195}{m} - 1/\qty{0.205}{m}) = \qty{2.2483}{V}$. Công thức lưỡng cực cho $kp/r^2 = \qty{2.2469}{V}$, thấp hơn \qty{0.06}{\%}.
+4. Giá trị chính xác là $\qty{8.9876e9}{N.m^2/C^2}\times\qty{1.0e-9}{C}\times(1/\qty{0.195}{m} - 1/\qty{0.205}{m}) = \qty{2.2483}{V}$. Công thức lưỡng cực cho $kp/r^2 = \qty{2.2469}{V}$, thấp hơn \qty{0.06}{\%}.
 5. $c_n = \int_{-1}^{1} f X_n\,\mathrm{d}x \big/ \int_{-1}^{1} X_n^2\,\mathrm{d}x$.
 :::
 
@@ -57,7 +57,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:lgd-earth-ratio
-(a) $2B_0$ so với $B_0$. (b) \qty{29.733}{\mu T} trên xích đạo của lưỡng cực và \qty{59.466}{\mu T} tại hai cực của nó. (c) $3{,}02$; từ trường yếu nhất thấp hơn của lưỡng cực \qty{25.7}{\%}, từ trường mạnh nhất cao hơn \qty{12.1}{\%}. (d) Đầu yếu.
+(a) $2B_0$ so với $B_0$. (b) \qty{29.733}{\mu T} trên xích đạo của lưỡng cực và \qty{59.466}{\mu T} tại hai cực. (c) $3{,}02$; từ trường yếu nhất thấp hơn của lưỡng cực \qty{25.7}{\%}, từ trường mạnh nhất cao hơn \qty{12.1}{\%}. (d) Đầu yếu.
 :::
 
 ::: solution exr:lgd-earth-ratio
@@ -118,7 +118,7 @@ $$ \frac{a_{k+1}}{a_k} = \frac{k(k + 1) - \nu(\nu + 1)}{(k + 1)^2} = \frac{(k - 
 
 (c) Chuỗi chỉ dừng nếu thừa số $k - \nu$ bằng không tại một $k = 0, 1, 2, \dots$ nào đó, nghĩa là $\nu$ phải nguyên. Với $\nu = 2$: $a_1 = -6$, $a_2 = -6\times(2 - 6)/4 = 6$ và $a_3 = 0$. Với $u = (1 - x)/2$, ta có $1 - 6u + 6u^2 = 1 - 3(1 - x) + \tfrac{3}{2}(1 - x)^2 = \tfrac{3}{2}x^2 - \tfrac{1}{2} = P_2$.
 
-(d) Với $\nu(\nu + 1) = 7{,}04$: $a_1 = -7{,}04$, $a_2 = -7{,}04\times(-5{,}04)/4 = 8{,}8704$, $a_3 = 8{,}8704\times(-1{,}04)/9 = -1{,}0250$ và $a_4 = -1{,}0250\times4{,}96/16 = -0{,}31776$. Từ đó trở đi các dấu không đổi. Khi $k$ lớn, tỉ số bằng $1 - (k + 1 + 7{,}04)/(k + 1)^2 \approx 1 - 1/k \approx k/(k + 1)$, nên $k\,a_k$ tiến tới một hằng số. Các tích là $10\,a_{10} = -0{,}38$, $100\,a_{100} = -0{,}201$ và $1000\,a_{1000} = -0{,}188$, trên đường tới $-\sin(\nu\pi)/\pi = -0{,}187$. Khi đó phần đuôi là $-0{,}187\sum u^k/k = 0{,}187\ln(1 - u)$, chạy tới $-\infty$ tại cực nam, đúng như đường nét đứt ứng với $\nu = 2{,}2$ trong @fig:lgd-ends. Chỉ chuỗi dừng lại mới tránh được điều đó.
+(d) Với $\nu(\nu + 1) = 7{,}04$: $a_1 = -7{,}04$, $a_2 = -7{,}04\times(-5{,}04)/4 = 8{,}8704$, $a_3 = 8{,}8704\times(-1{,}04)/9 = -1{,}02502$ và $a_4 = -1{,}02502\times4{,}96/16 = -0{,}31776$. Từ đó trở đi các dấu không đổi. Khi $k$ lớn, tỉ số bằng $1 - (k + 1 + 7{,}04)/(k + 1)^2 \approx 1 - 1/k \approx k/(k + 1)$, nên $k\,a_k$ tiến tới một hằng số. Các tích là $10\,a_{10} = -0{,}38$, $100\,a_{100} = -0{,}201$ và $1000\,a_{1000} = -0{,}188$, trên đường tới $-\sin(\nu\pi)/\pi = -0{,}187$. Khi đó phần đuôi là $-0{,}187\sum u^k/k = 0{,}187\ln(1 - u)$, chạy tới $-\infty$ tại cực nam, đúng như đường nét đứt ứng với $\nu = 2{,}2$ trong @fig:lgd-ends. Chỉ chuỗi dừng lại mới tránh được điều đó.
 :::
 
 ## Các đa thức Legendre

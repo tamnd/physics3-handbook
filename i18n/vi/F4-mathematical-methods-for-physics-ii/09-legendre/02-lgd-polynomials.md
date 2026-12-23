@@ -68,7 +68,7 @@ Một hình bằng $+1$ trên nửa bắc của mặt cầu và $-1$ trên nửa
 
 *Lời giải.* Với $\ell$ lẻ, @eq:lgd-coefficients cho $c_\ell = (2\ell + 1)\int_0^1 P_\ell\,\mathrm{d}x$. Với $\int_0^1 x\,\mathrm{d}x = \tfrac{1}{2}$ và $\int_0^1 \tfrac{1}{2}(5x^3 - 3x)\,\mathrm{d}x = -\tfrac{1}{8}$,
 $$ c_1 = \frac{3}{2} , \quad c_3 = -\frac{7}{8} , \quad c_5 = \frac{11}{16} , \quad c_7 = -\frac{75}{128} , \quad c_9 = \frac{133}{256} . $$ {#eq:lgd-step}
-Bình phương trung bình của $f$ bằng $1$. Theo @eq:lgd-parseval, số hạng $\ell = 1$ mang $(3/2)^2/3 = 0{,}75$ của nó, nên phần bỏ sót là $0{,}25$. Sau $\ell = 3$, $5$ và $7$, các phần bỏ sót là $0{,}141$, $0{,}098$ và $0{,}075$.
+Bình phương trung bình của $f$ bằng $1$. Theo @eq:lgd-parseval, số hạng $\ell = 1$ mang $(3/2)^2/3 = 0{,}75$ trong số đó, nên phần bỏ sót là $0{,}25$. Sau $\ell = 3$, $5$ và $7$, các phần bỏ sót là $0{,}141$, $0{,}098$ và $0{,}075$.
 
 *Kiểm tra.* Tại $x = 0$ mọi $P_\ell$ lẻ đều bằng không, nên mọi tổng riêng cho $0$, điểm giữa của bước nhảy. Chuỗi mode luôn làm như vậy tại một bước nhảy.
 :::
@@ -76,7 +76,7 @@ Bình phương trung bình của $f$ bằng $1$. Theo @eq:lgd-parseval, số h�
 Các trọng số của @eq:lgd-step giảm chậm, cỡ $1/\sqrt{\ell}$, và phần bỏ sót giảm cỡ $1/\ell$. Ngay cạnh xích đạo các tổng vọt lố, như tổng của chuỗi sin tại một bước nhảy (@fig:lgd-step). Với nhiều số hạng, độ vọt lố vẫn ở gần \qty{18}{\%} độ cao, tức \qty{9}{\%} bước nhảy. @sec:lgd-spheres đặt hình này lên một quả cầu ghép từ hai nửa kim loại.
 
 ::: figure fig:lgd-step {fig=f4-09-step width=1}
-Hai nửa của @ex:lgd-step. (a) Hình ban đầu (nét đứt) và các tổng của nó tới $\ell = 1$, $3$ và $9$ theo $x = \cos\theta$, tổng cuối vẽ bằng màu nhấn. Tất cả đều qua $0$ tại xích đạo. Chúng vọt lố ngay cạnh đó, rồi dao động chậm dần về $\pm 1$ tại hai cực. (b) Phần bình phương trung bình mà tổng còn bỏ sót sau mỗi $\ell$ lẻ, bắt đầu từ $0{,}25$ sau $\ell = 1$.
+Hai nửa của @ex:lgd-step. (a) Hình ban đầu (nét đứt) và các tổng tới $\ell = 1$, $3$ và $9$ theo $x = \cos\theta$, tổng cuối vẽ bằng màu nhấn. Tất cả đều qua $0$ tại xích đạo. Chúng vọt lố ngay cạnh đó, rồi dao động chậm dần về $\pm 1$ tại hai cực. (b) Phần bình phương trung bình mà tổng còn bỏ sót sau mỗi $\ell$ lẻ, bắt đầu từ $0{,}25$ sau $\ell = 1$.
 :::
 
 ::: check chk:lgd-polynomials
