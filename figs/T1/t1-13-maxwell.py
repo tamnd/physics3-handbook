@@ -51,7 +51,7 @@ def maxwell(a, b):
         xs = [x0 + (x1 - x0) * k / 60 for k in range(61)]
         a.polygon([f(x, 10 * p(x)) for x in xs] + [f(x1, 10 * PS), f(x0, 10 * PS)], fill=tint(col, 0.7), color=None)
     x0 = next(50 + 0.1 * k for k in range(400) if 10 * p(50 + 0.1 * k) < 75)
-    f.curve(lambda v: 10 * p(v), x0, 350)
+    f.curve(lambda v: 10 * p(v), x0, 350, color="series5")
     a.path([f(VL, 10 * PS), f(VG, 10 * PS)], color="ink", width=style.VECTOR)
     f.point(VL, 10 * PS, color="ink", r=1.9)
     f.point(VG, 10 * PS, color="ink", r=1.9)
@@ -64,7 +64,7 @@ def maxwell(a, b):
     g.axes(r"V_\mathrm{m}", "F", r"\mathrm{cm^3/mol}", r"\mathrm{J/mol}", xticks=[100, 200, 300],
            yticks=[0, 50, 100, 150], over=0.12)
     x0 = next(50 + 0.1 * k for k in range(400) if fr(50 + 0.1 * k) < 180)
-    g.curve(fr, x0, 350)
+    g.curve(fr, x0, 350, color="series5")
     s = P1 - PS
     b.path([g(VL - 20, fr(VL) - 20 * s), g(VG + 45, 45 * s)], color="ink", width=style.VECTOR, dash="dashed")
     g.point(VL, fr(VL), color="ink", r=1.9)
