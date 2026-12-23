@@ -98,6 +98,18 @@ CN_CYL_RHO, CN_CYL_U = _c7.LAB_RHO, _c7.LAB_U_RHO
 CN_ALLOY = _c7.RHO_ALLOY
 
 
+# ---- a scale that warms up (exr:sys-drift, simulated): 40 readings of a 200 g mass, one a minute ----
+EXD_SEED, EXD_N, EXD_RATE, EXD_SIGMA = 1210, 40, 0.0015, 0.008   # g per minute, g
+EXD_T = np.arange(float(EXD_N))
+EXD_X = np.round(200.00 + EXD_RATE * EXD_T + EXD_SIGMA * normals(EXD_SEED, EXD_N), 2)
+EXD_MEAN, EXD_S = float(EXD_X.mean()), float(EXD_X.std(ddof=1))
+EXD_UM = EXD_S / math.sqrt(EXD_N)
+_A = np.vstack([np.ones(EXD_N), EXD_T]).T
+(EXD_A, EXD_B), *_ = np.linalg.lstsq(_A, EXD_X, rcond=None)
+EXD_SR = float(math.sqrt(((EXD_X - EXD_A - EXD_B * EXD_T) ** 2).sum() / (EXD_N - 2)))
+EXD_UB = EXD_SR / math.sqrt(((EXD_T - EXD_T.mean()) ** 2).sum())
+
+
 # ---- drawing ----
 def numline(c, f, ticks, name, y=0.0, fmt=None):
     """A horizontal number line of the frame f at the data height y, with ticks, their numbers and the name of the
@@ -136,6 +148,9 @@ assert abs(g_err(10, True)) < 0.001
 _is(CN_RHO, "8.9125", 4); _is(100 * CN_UR, "0.519", 3); _is(CN_U, "0.046", 3)
 _is(CN_VCYL, "6.891", 3); _is(CN_V, "5.610", 3); _is(CN_AIR, "1.281", 3); _is(100 * CN_AIR / CN_VCYL, "18.6", 1)
 _is(CN_VCYL / CN_V, "1.23", 2); _is(CN_CYL_RHO, "7.2555", 4); _is(CN_CYL_U, "0.025", 3)
+_is(EXD_MEAN, "200.0302", 4); _is(EXD_S, "0.0187", 4); _is(EXD_UM, "0.0030", 4)
+_is(EXD_A, "200.0020", 4); _is(EXD_B * 1e3, "1.45", 2); _is(EXD_UB * 1e3, "0.11", 2); _is(EXD_SR, "0.0081", 4)
+assert EXD_X.min() == 199.99 and EXD_X.max() == 200.07
 
 if __name__ == "__main__":
     print("dots a", DOTS_A_MEAN, DOTS_A_S, "b", DOTS_B_MEAN, DOTS_B_S)
