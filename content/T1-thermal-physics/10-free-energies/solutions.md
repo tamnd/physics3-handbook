@@ -36,6 +36,21 @@ title: Solutions
 5. The steam. Above \qty{100}{°C} water boils away by itself, and what happens by itself lowers $G$.
 :::
 
+::: answer chk:fre-cells
+1. The charge is $2.0 \times 3600 = \qty{7200}{C}$, so the work is $7200 \times 1.2 = \qty{8.6}{kJ}$.
+2. In a row it passes both cells, so two reactions push it, one after the other. Side by side it passes only one of the cells. The voltage counts the reactions on the way of one electron.
+3. Everything that is counted doubles: $\Delta G = \qty{-474.2}{kJ}$ and $z = 4$. The voltage stays at \qty{1.23}{V}.
+4. The slope of $\mathcal{E}$ is negative, so $\Delta S < 0$, and $T\,\Delta S$ is negative too. The cell gives heat to the room.
+5. Zero. The reaction has come to rest, $G$ is at its lowest, and the voltage is zero.
+:::
+
+::: answer chk:fre-cell-lab
+1. In a wire with a current a part of the voltage is lost. The two extra wires carry almost no current, so they hand over the voltage of the resistor itself. Along the leads of the holder you would measure the loss in them too.
+2. The program takes each voltage as $5.00/4.75 = 1.053$ times the true one. The work goes with the square, so it comes out \qty{11}{\%} too large.
+3. $1.426^2/10.1 \times 3600 = \qty{725}{J}$, or about \qty{0.72}{kJ}.
+4. One cell gives \qty{11.2}{kJ}, that is \qty{0.0031}{kW.h}. So it takes about 320 cells, and they cost about 160 euros. That is about five hundred times the price from the wall.
+:::
+
 ## Exercises
 
 ::: answer exr:fre-bath
@@ -198,4 +213,124 @@ about fifteen thousand times the pressure of the air. Diamond packs the atoms cl
 (d) The weight pulls with the force $m$ and hangs lower by $x$, so its energy is $-mx$. Together with the spring this is $f - mx = g$. The enthalpy has the same form: there the load presses, so the sign of its energy is plus.
 
 (e) $x' = -m/k$, and $g - mx' = -m^2/(2k) + m^2/k = m^2/(2k)$. With $m = kx$ this is $\tfrac12 kx^2$, the energy that we started from.
+:::
+
+::: answer exr:fre-cup
+(a) About 8. (b) About 5. (c) About \qty{0.5}{MJ/kg}, a sixtieth of the value of butter.
+:::
+
+::: solution exr:fre-cup
+(a) The water takes in $0.25 \times 4186 \times 80 = \qty{84}{kJ}$. That is $84/11 = 7.6$, so 8 cells, if no heat gets lost. In practice you need more, because the cup and the air get warm too.
+
+(b) $15 \times 3600 = \qty{54}{kJ}$, or $54/11 = 4.9$, so about 5 cells.
+
+(c) $11/0.023 = \qty{480}{kJ/kg}$, or about \qty{0.5}{MJ/kg}. Butter has sixty times as much. One reason is that butter takes its oxygen from the air, while the cell has to carry it along in the black powder.
+:::
+
+::: answer exr:fre-daniell
+(a) \qty{-212.2}{kJ/mol}, \qty{1.10}{V}. (b) \qty{6.1}{kJ}. (c) It rises by \qty{1.1}{mV}.
+:::
+
+::: solution exr:fre-daniell
+(a) $T\,\Delta S = 298.15 \times (-20.3) = \qty{-6.1}{kJ/mol}$, so $\Delta G = -218.3 + 6.1 = \qty{-212.2}{kJ/mol}$. The voltage is $212\,200/(2 \times 96\,485) = \qty{1.10}{V}$.
+
+(b) The heat $-T\,\Delta S = \qty{6.1}{kJ}$ goes to the room for each mole of zinc. The other \qty{212.2}{kJ} go through the wire.
+
+(c) The slope is $\Delta S/(zF_\mathrm{c}) = -20.3/192\,970 = \qty{-1.05e-4}{V/K}$. For a change of \qty{-10}{K} the voltage rises by \qty{1.1}{mV}, a thousandth of its value.
+:::
+
+::: answer exr:fre-recharge
+(a) \qty{11.2}{kJ} in, \qty{8.3}{kJ} out. (b) \qty{2.9}{kJ} became heat.
+:::
+
+::: solution exr:fre-recharge
+(a) In: $2.2 \times 3600 \times 1.42 = \qty{11.2}{kJ}$. Out: $1.9 \times 3600 \times 1.22 = \qty{8.3}{kJ}$. About three quarters come back.
+
+(b) The missing \qty{2.9}{kJ} warmed the cell, most of it while it was charged. Some of the charge did not turn the reaction round but split water, which later formed again and gave off its heat.
+
+(c) At the voltage at rest nothing moves in either direction. To push a current backwards, the charger must also pay for the work lost inside the cell.
+
+(d) As many electrons leave the cell at one end as enter it at the other. The charger does work on them, and this work turns the substances back into what they were.
+:::
+
+::: answer exr:fre-button
+(a) \qty{-320.4}{kJ/mol}, \qty{1.66}{V}. (b) \qty{0.79}{g}. (c) \qty{0.19}{g}; heavier. (d) About \qty{75}{\%}.
+:::
+
+::: solution exr:fre-button
+(a) Oxygen is an element, so its enthalpy counts as zero, and $\Delta H = \qty{-350.5}{kJ/mol}$. The entropy changes by $43.2 - 41.63 - 205.15/2 = \qty{-101.0}{J/(mol.K)}$. So $\Delta G = -350.5 + 298.15 \times 0.1010 = \qty{-320.4}{kJ/mol}$, and $\mathcal{E} = 320\,400/(2 \times 96\,485) = \qty{1.66}{V}$.
+
+(b) The charge is $0.650 \times 3600 = \qty{2340}{C}$. This belongs to $2340/(2 \times 96\,485) = \qty{0.01213}{mol}$ of zinc, or $0.01213 \times 65.38 = \qty{0.79}{g}$.
+
+(c) Each mole of zinc needs half a mole of oxygen, \qty{16.0}{g}. So the cell breathes in $0.01213 \times 16.0 = \qty{0.19}{g}$ and gets heavier by as much. This is one battery that you can check for charge with a good scale.
+
+(d) $1.25/1.66 = 0.75$.
+
+(e) An alkaline cell is filled for the most part with black powder, which only carries the oxygen. The button cell gets its oxygen from outside and has nearly all of its room for zinc.
+:::
+
+::: answer exr:fre-weston
+(a) \qty{1.01807}{V}, \qty{-50.1}{\micro V/K}. (b) \qty{-196.5}{kJ/mol}, \qty{-9.67}{J/(mol.K)}, \qty{-199.3}{kJ/mol}. (c) Five parts in ten million.
+:::
+
+::: solution exr:fre-weston
+(a) At \qty{25}{°C} the step is \qty{5}{K}. The second term is $40.6 \times 5 = \qty{203}{\micro V}$ and the third is $0.95 \times 25 = \qty{24}{\micro V}$, so $\mathcal{E} = 1.01830 - 0.00023 = \qty{1.01807}{V}$. The slope is $-40.6 - 2 \times 0.95 \times 5 = \qty{-50.1}{\micro V/K}$.
+
+(b) $\Delta G = -2 \times 96\,485 \times 1.01807 = \qty{-196.46}{kJ/mol}$. By @eq:fre-cell-slope $\Delta S = 2 \times 96\,485 \times (-50.1 \times 10^{-6}) = \qty{-9.67}{J/(mol.K)}$. Then $T\,\Delta S = \qty{-2.88}{kJ/mol}$, and $\Delta H = \Delta G + T\,\Delta S = -196.46 - 2.88 = \qty{-199.3}{kJ/mol}$.
+
+(c) The voltage changes by $50.1 \times 0.01 = \qty{0.50}{\micro V}$ out of about \qty{1}{V}, which is five parts in ten million. This is why the baths were kept so steady.
+
+(d) The voltage gives $\Delta G$, and its slope gives $\Delta S$. Together they give $\Delta H$. A voltmeter and a thermometer did the work of a calorimeter.
+:::
+
+::: answer exr:fre-inner
+(b) 0.97 and \qty{0.21}{W}; 0.77 and \qty{1.3}{W}; 0.50 and \qty{1.9}{W}.
+:::
+
+::: solution exr:fre-inner
+(a) The current is $I = \mathcal{E}/(R + r)$. For a charge $q$ the reaction gives $q\mathcal{E}$, and the load gets $qIR = q\mathcal{E}\,R/(R + r)$. The share is $R/(R + r)$.
+
+(b) For \qty{10}{Ω} the share is $10/10.3 = 0.97$, the current is \qty{0.146}{A}, and the power is $0.146^2 \times 10 = \qty{0.21}{W}$. For \qty{1.0}{Ω} they are 0.77, \qty{1.15}{A} and \qty{1.3}{W}. For \qty{0.30}{Ω} they are 0.50, \qty{2.5}{A} and \qty{1.9}{W}.
+
+(c) Half of the work would heat the cell itself. The torch would be bright for less than an hour, and too hot to hold. Good use of a cell needs a load with a much larger resistance than the cell.
+
+(d) $R$ goes to zero, and so does the share. All of $-\Delta G$ becomes heat inside the cell, as in the closed pot.
+:::
+
+::: hint exr:fre-engine-limit
+(b) Compare $T_0/T_\mathrm{h}$ with $T_0\,\Delta S/\Delta H$. (d) Ask at which temperatures the burnt gas gives off its heat while it cools, and when the steam turns into water.
+:::
+
+::: answer exr:fre-engine-limit
+(b) From $T_\mathrm{h} = \Delta H/\Delta S$ on, \qty{1750}{K} for hydrogen. (c) Zero.
+:::
+
+::: solution exr:fre-engine-limit
+(a) Divide $\Delta G = \Delta H - T_0\,\Delta S$ by $\Delta H$.
+
+(b) The engine has the limit $1 - T_0/T_\mathrm{h}$. It is higher if $T_0/T_\mathrm{h} < T_0\,\Delta S/\Delta H$, that is, if $T_\mathrm{h} > \Delta H/\Delta S$. For hydrogen this is $285\,800/163.3 = \qty{1750}{K}$.
+
+(c) At $T_\mathrm{h} = \Delta H/\Delta S$ the Gibbs energy $\Delta H - T_\mathrm{h}\,\Delta S$ is zero. With fixed $\Delta H$ and $\Delta S$ the reaction would have no drive left there, and above it water would fall apart. So no flame of this reaction could keep a body hotter than that.
+
+(d) The flame is hotter than \qty{1750}{K}, since real water in a flame is steam, and for steam $\Delta S$ is much smaller. But then the heat does not all come out at \qty{2400}{K}. The burnt gas cools on its way through the engine, and most of its heat comes at lower temperatures. The last \qty{15}{\%} comes only when the steam turns into water, below \qty{100}{°C}. Count every part at its own temperature, and the sum stays below $-\Delta G$. No road from the same start to the same end can give more.
+:::
+
+::: hint exr:fre-pressure
+(b) A mole of hydrogen at $p$ has $RT\ln(p/\qty{1}{bar})$ more Gibbs energy than at \qty{1}{bar}. So the reaction has more to give. (d) One mole of water takes half a mole of oxygen. (e) What is the reaction now, and how does the energy of an ideal gas change with the pressure?
+:::
+
+::: answer exr:fre-pressure
+(a) It hardly changes. (c) \qty{59}{mV}. (d) \qty{10}{mV}. (e) Yes, \qty{59}{mV}; from the heat of the room.
+:::
+
+::: solution exr:fre-pressure
+(a) It grows by \qty{5}{\%}. The logarithm turns a factor of a hundred into a small step.
+
+(b) The start of the reaction has $RT\ln(p/\qty{1}{bar})$ more Gibbs energy for each mole, so $-\Delta G$ is larger by this amount. Divide by $zF_\mathrm{c} = 2F_\mathrm{c}$.
+
+(c) $RT/(2F_\mathrm{c}) = 8.314 \times 298.15/192\,970 = \qty{12.85}{mV}$, and $\ln 100 = 4.605$. The product is \qty{59}{mV}, on top of \qty{1.23}{V}.
+
+(d) The Gibbs energy of half a mole of oxygen at \qty{0.21}{bar} differs by $\tfrac12RT\ln 0.21$. This is negative, so the voltage falls by $\tfrac12 \times 12.85 \times 1.561 = \qty{10}{mV}$.
+
+(e) Hydrogen goes from \qty{100}{bar} to \qty{1}{bar}, and $\Delta G = -RT\ln 100$. It leaves its electrons on one side and picks them up on the other, so the voltage is \qty{59}{mV}. The energy of an ideal gas does not depend on its pressure. All the work therefore comes from the room as heat, as in @ex:fre-gas-work. The cell is a cylinder with a piston, made of a film and two plates.
 :::

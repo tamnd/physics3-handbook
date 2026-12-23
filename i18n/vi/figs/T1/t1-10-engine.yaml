@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-10-engine.py in Vietnamese.
+'share of work': 'phần thành công'
+'fuel cell': 'pin nhiên liệu'
+'engine': 'động cơ'
+'$0.64$': '$0{,}64$'
+'A graph of the largest share of work, from 0 to 1, against the temperature of the hot body, from 300 to 2000 kelvins. The curve of the engine starts at 0, rises fast to 0.64 at 820 kelvins and then ever more slowly to 0.85 at 2000. A level line at 0.83 belongs to the fuel cell. The curve crosses it at 1750 kelvins.': 'Đồ thị phần lớn nhất thành công, từ 0 tới 1, theo nhiệt độ của vật nóng, từ 300 tới 2000 kelvin. Đường cong của động cơ bắt đầu ở 0, đi lên nhanh tới 0,64 tại 820 kelvin rồi mỗi lúc một chậm hơn tới 0,85 tại 2000. Đường nằm ngang ở 0,83 là của pin nhiên liệu. Đường cong cắt nó tại 1750 kelvin.'

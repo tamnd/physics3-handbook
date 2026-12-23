@@ -1,0 +1,80 @@
+# T1, chapter 10, fig:fre-lab-curves. An alkaline AA cell runs down to 0.80 V through a load R. The model of the cell is that
+# of the still picture, figs/T1/_t1_10_cell.py: with s = q/2.65 Ah, E = 1.52 - 0.36 s + 0.08 exp(-s/0.04) + 0.047 ln(1 - s)
+# and r = 0.24 + 2.2 s^2. The load gets the area under V = E R/(R + r), the strip between V and E heats the cell.
+inputs:
+  - key: R
+    label:
+      en: "Resistance of the load (Ω)"
+      vi: "Điện trở của tải (Ω)"
+    min: 1
+    max: 60
+    step: 1
+    start: 10
+  - key: q
+    label:
+      en: "Charge that you let go round (Ah)"
+      vi: "Điện tích bạn cho đi hết vòng (Ah)"
+    min: 0
+    max: 2.65
+    step: 0.05
+    start: 2.65
+readout:
+  - key: V
+    label:
+      en: "Voltage under load"
+      vi: "Điện áp có tải"
+    unit: "V"
+    digits: 2
+  - key: t
+    label:
+      en: "Time"
+      vi: "Thời gian"
+    unit: "h"
+    digits: 1
+  - key: work
+    label:
+      en: "Work in the load"
+      vi: "Công ở tải"
+    unit: "kJ"
+    digits: 1
+  - key: lost
+    label:
+      en: "Work lost in the cell"
+      vi: "Công bị mất trong pin"
+    unit: "kJ"
+    digits: 1
+  - key: share
+    label:
+      en: "Share that reaches the load"
+      vi: "Phần tới được tải"
+    unit: "%"
+    digits: 0
+say:
+  start:
+    en: "The cell is new. Let some charge go round, and watch the two areas grow."
+    vi: "Viên pin còn mới. Hãy cho một ít điện tích đi vòng, và nhìn hai diện tích lớn dần."
+  run:
+    en: "The pale area is the work in the load. The strip above it is the work that heats the cell, and it gets wider as the cell runs down."
+    vi: "Diện tích nhạt là công ở tải. Dải nằm trên nó là công làm nóng viên pin, và dải này rộng ra khi pin cạn dần."
+  flat:
+    en: "The voltage has come down to 0.80 V after {t} hours. With a larger resistance you wait longer, and the strip gets thinner."
+    vi: "Sau {t} giờ, điện áp đã xuống tới 0,80 V. Với điện trở lớn hơn, bạn chờ lâu hơn và dải trên mỏng đi."
+  fast:
+    en: "Here the current is large. The voltage is down to 0.80 V after {t} hours, and a wide strip of work has only heated the cell."
+    vi: "Ở đây dòng điện lớn. Mới {t} giờ, điện áp đã xuống tới 0,80 V, và cả một dải công rộng chỉ làm nóng viên pin."
+checks:
+  # the lab: 22.4 h, 11.24 kJ in the load and 0.94 kJ in the cell for 10.1 ohms; here 10 ohms
+  - in: {}
+    out: {V: 0.8, t: 22.167988301713404, work: 11.226649261079984, lost: 0.9455968963720434, share: 92.2315332425878, say: flat}
+  # a tenth of the resistance: a fast run
+  - in: {R: 1}
+    out: {V: 0.8, t: 1.1315559337461103, work: 4.418726482214078, lost: 1.6183044051309503, share: 73.19370340603558, say: fast}
+  # a slow run
+  - in: {R: 60}
+    out: {V: 0.8, t: 126.45669256675872, work: 12.177673961677382, lost: 0.1808610439722944, share: 98.53654948673434, say: flat}
+  # half a run
+  - in: {q: 1.2}
+    out: {V: 1.242752033670923, t: 8.725236159906075, work: 5.961416516178722, lost: 0.2282894200240353, share: 96.31178892217154, say: run}
+  # a new cell
+  - in: {q: 0}
+    out: {V: 1.5625, t: 0, work: 0, lost: 0, share: 97.65625, say: start}

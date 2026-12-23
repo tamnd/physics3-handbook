@@ -22,7 +22,7 @@ Chất lỏng thay đổi nhiều hơn chu trình. Những cỗ máy đầu tiê
 
 ## Đi tiếp về đâu
 
-Chương 12 giải thích vì sao chất lỏng sôi ở một nhiệt độ ứng với mỗi áp suất, bằng phương trình Clausius và Clapeyron. Van tiết lưu của @sec:frg-vapour-compression giữ nguyên enthalpy, và khí thực nguội đi khi đi qua nó. Chương 13 theo dõi sự nguội ấy, hiệu ứng Joule và Thomson, và dùng nó để hoá lỏng không khí. B2 Vật lí năng lượng và môi trường đưa bơm nhiệt vào các ngôi nhà, với sự mất nhiệt và hoá đơn của chúng.
+Chương 12 giải thích vì sao chất lỏng sôi ở một nhiệt độ ứng với mỗi áp suất, bằng phương trình Clausius và Clapeyron. Van tiết lưu của @sec:frg-vapour-compression giữ nguyên entanpi, và khí thực nguội đi khi đi qua nó. Chương 13 theo dõi sự nguội ấy, hiệu ứng Joule và Thomson, và dùng nó để hoá lỏng không khí. B2 Vật lí năng lượng và môi trường đưa bơm nhiệt vào các ngôi nhà, với sự mất nhiệt và hoá đơn của chúng.
 
 ## Các sách khác
 
