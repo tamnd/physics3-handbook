@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-mathematical-methods-for-physics-ii/05-laplace/notes.md
-source_hash: "dc33a768"
+source_hash: "508fe124"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,11 +22,11 @@ Năm 1916, Thomas Bromwich chứng tỏ rằng các quy tắc của Heaviside su
 
 ## Đi tiếp đến đâu
 
-Nửa sau của chương này dịch tín hiệu theo thời gian và viết mạch điện trong mặt phẳng $s$ với các trở kháng $R$, $sL$ và $1/(sC)$. Chương kết thúc bằng phép đo đáp ứng bậc thang của mạch RLC. Ở E1, đáp ứng bậc thang của các mạch RC, LR và RLC chính là các quá trình chuyển tiếp của chương này. Các kĩ sư thiết kế hồi tiếp, như ở @exr:lpl-inverted-control, bằng cách dời các cực của hàm truyền sang nửa mặt phẳng trái.
+Các độ trễ ở @sec:lpl-shifts trở lại trong điều khiển. Ở đó thời gian chết $e^{-sd}$ trong vòng hồi tiếp giới hạn tốc độ tác động của hồi tiếp. Tổng trở ở @sec:lpl-circuits mở rộng cho mọi mạng phần tử, và các cực của mạng suy ra từ mạch chia. Ở E1, đáp ứng bậc thang của các mạch RC, LR và RLC chính là các quá trình chuyển tiếp của chương này. Các kĩ sư thiết kế hồi tiếp, như ở @exr:lpl-inverted-control, bằng cách dời các cực của hàm truyền sang nửa mặt phẳng trái.
 
 ## Dữ liệu
 
-Nửa này của chương không dùng tập dữ liệu nào. Mạch ở phần mở đầu, với \qty{200}{\Omega}, \qty{100}{mH} và \qty{1.0}{\mu F}, là mô hình với các giá trị đã nêu. Dòng điện cực đại \qty{10.4}{mA} của mạch vừa với đầu ra của vi điều khiển. Dòng nạp ở @ex:lpl-rc-charge, nhiều nhất \qty{0.4}{mA}, cũng vậy. Cây gậy ở @ex:lpl-unstable là chất điểm lí tưởng trên thanh nhẹ.
+Chương này không dùng tập dữ liệu nào. Mạch ở phần mở đầu, với \qty{200}{\Omega}, \qty{100}{mH} và \qty{1.0}{\mu F}, là mô hình với các giá trị đã nêu. Dòng điện cực đại \qty{10.4}{mA} của mạch vừa với đầu ra của vi điều khiển. Dòng nạp ở @ex:lpl-rc-charge, nhiều nhất \qty{0.4}{mA}, cũng vậy. Cây gậy ở @ex:lpl-unstable là chất điểm lí tưởng trên thanh nhẹ. Các số đọc ở @sec:lpl-rlc-lab là giá trị của mô hình ở @ex:lpl-rlc-step với các giá trị đã nêu, lấy sau mỗi \qty{110}{\mu s}. Chúng không có nhiễu, không làm tròn, và không phải phép đo. Tốc độ lấy mẫu ấy là của analogRead trên Arduino Uno với cài đặt thông thường, gần \qty{9}{kHz}. Xung ở @ex:lpl-rc-pulse và các mạch trong bài tập cũng là mô hình.
 
 ## Các sách khác
 

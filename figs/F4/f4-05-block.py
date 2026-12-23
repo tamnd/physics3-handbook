@@ -26,6 +26,6 @@ def block(c):
     c.view(-0.2, 6.4, -0.55, 1.95)
     row(c, 1.5, "x(t)", "h(t)", "y(t) = (h * x)(t)")
     row(c, 0.0, "X(s)", "H(s)", "Y(s) = H(s)\\,X(s)")
-    for x in (0.65, 4.6):
-        c.arrow((x, 1.2), (x, 0.3), color="accent", both=True)
-    c.text((0.75, 0.75), "transform", pos="right", size="small", color="accent")
+    for x in (1.0, 4.6):
+        c.arrow((x, 1.2), (x, 0.4), color="accent", both=True)
+    c.text((1.1, 0.8), "transform", pos="right", size="small", color="accent")

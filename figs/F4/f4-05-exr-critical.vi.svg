@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="246.26pt" height="121.25pt" viewBox="0 0 246.26 121.25">
 <!-- figure f4-05-exr-critical from figs/F4/f4-05-exr-critical.py, function exr_critical; fig:lpl-exr-critical -->
-<metadata id="m3-figure">{"name": "f4-05-exr-critical", "source": "figs/F4/f4-05-exr-critical.py", "function": "exr_critical", "labels": ["fig:lpl-exr-critical"], "sha256": "f29b1d5bfbdf82b6813ebd8cee544d5dcad22059bc24776b7ce42bdd9bc02e91", "sidecar": "2a13d2951802d6a507855bf28304c1da439781056ed8cd6085f273ff3765ef4b", "alt": "A graph of the capacitor voltage against time from 0 to 8 milliseconds, with three curves that all end near 5 volts. A solid one overshoots to about 6.75 and rings. A coloured one rises fastest to 5 without passing it. A dashed one creeps up slowly and is still below 5 at 8 milliseconds."}</metadata>
+<metadata id="m3-figure">{"name": "f4-05-exr-critical", "source": "figs/F4/f4-05-exr-critical.py", "function": "exr_critical", "labels": ["fig:lpl-exr-critical"], "sha256": "4f0010582759b8914d62b3de102898772548b1faee010d0c435e3b9986fef32d", "sidecar": "2a13d2951802d6a507855bf28304c1da439781056ed8cd6085f273ff3765ef4b", "alt": "A graph of the capacitor voltage against time from 0 to 8 milliseconds, with three curves that all end near 5 volts. A solid one overshoots to about 6.75 and rings. A coloured one rises fastest to 5 without passing it. A dashed one creeps up slowly and is still below 5 at 8 milliseconds."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -151,12 +151,12 @@
 <use xlink:href="#glyph-1-6" x="60.341" y="33.11"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-7" x="65.335" y="62.434"/>
-<use xlink:href="#glyph-1-8" x="69.478" y="62.434"/>
-<use xlink:href="#glyph-1-4" x="73.622" y="62.434"/>
+<use xlink:href="#glyph-1-7" x="40.515" y="67.026"/>
+<use xlink:href="#glyph-1-8" x="44.658" y="67.026"/>
+<use xlink:href="#glyph-1-4" x="48.802" y="67.026"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-6" x="79.245" y="62.434"/>
+<use xlink:href="#glyph-1-6" x="54.425" y="67.026"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-4" x="100.832" y="77.398"/>

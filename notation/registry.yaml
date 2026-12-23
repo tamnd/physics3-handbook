@@ -63,6 +63,9 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the quality factor of an oscillator'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the quality factor $\omega_0/2\alpha$ of an RLC circuit'
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -524,6 +527,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the period of a train of pulses'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the length of a pulse'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the period of an orbit, or the return time of earthquakes'
@@ -598,6 +604,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the width of a slit or a hair'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the delay of a signal or a pulse'
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the true depth'
@@ -6273,6 +6282,14 @@ symbols:
   - latex: 'Y(s)'
     macro: 'Y(s)'
     meaning: 'the transform of the output $y(t)$'
+    volume: F4
+  - latex: 'Z(s)'
+    macro: 'Z(s)'
+    meaning: 'the impedance'
+    volume: F4
+  - latex: 'I(s)'
+    macro: 'I(s)'
+    meaning: 'the transform of a current'
     volume: F4
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
   - latex: '\sigma_\text{max}'

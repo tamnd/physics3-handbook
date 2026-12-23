@@ -5365,6 +5365,46 @@
   dim: M L^2 T^-3 I^-1
   unit: V
   home: F4/05-laplace
+- symbol: d
+  name: delay of a signal
+  dim: T
+  unit: s
+  home: F4/05-laplace
+- symbol: T
+  name: length of a pulse
+  dim: T
+  unit: s
+  home: F4/05-laplace
+- symbol: Z
+  name: impedance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: F4/05-laplace
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: F4/05-laplace
+- symbol: 'R_\mathrm{c}'
+  name: critical resistance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: F4/05-laplace
+- symbol: Q
+  name: quality factor of a resonant circuit
+  dim: 1
+  unit: 1
+  home: F4/05-laplace
+- symbol: '\Lambda'
+  name: logarithmic decrement
+  dim: 1
+  unit: 1
+  home: F4/05-laplace
+- symbol: 'T_\mathrm{d}'
+  name: period of a damped oscillator
+  dim: T
+  unit: s
+  home: F4/05-laplace
 - symbol: \phi
   name: lean angle of a bicycle
   dim: 1

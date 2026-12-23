@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Vì sao cần phép biến đổi mới, khi Chương 3 đã biến tín hiệu thành phổ? Tích phân Fourier chạy trên toàn bộ thời gian, cả quá khứ lẫn tương lai, và nó thất bại với tín hiệu lớn dần hay không bao giờ tắt. Thế nhưng mạch điện được bật tại một thời điểm và được quan sát từ đó trở đi. Điện áp có thể lớn dần, và lúc khởi đầu quan trọng ngang với quy luật chuyển động. Biến đổi Laplace chỉ nhìn về phía trước từ $t = 0$, và nó chế ngự sự lớn dần bằng trọng số tắt dần.
+Vì sao cần phép biến đổi mới, khi Chương 3 đã biến tín hiệu thành phổ? Tích phân Fourier chạy trên toàn bộ thời gian, cả quá khứ lẫn tương lai. Vì thế nó thất bại với tín hiệu lớn dần hay không bao giờ tắt. Thế nhưng mạch điện được bật tại một thời điểm và được quan sát từ đó trở đi. Điện áp có thể lớn dần, và điều kiện ban đầu quan trọng ngang với quy luật chuyển động. Biến đổi Laplace chỉ nhìn về phía trước từ $t = 0$, và nó chế ngự sự lớn dần bằng trọng số tắt dần.
 
 ## Định nghĩa
 

@@ -47,7 +47,7 @@ def pair(c, k):
     Fs = F(S)
     keep = Fs <= 2.2
     q.curve((S[keep], Fs[keep]), color="accent", width=style.CURVE)
-    c.label(q(2, 2.2), Ft, pos="above", size="small", color="accent")
+    c.label(q(2.6, 2.2), Ft, pos="above", size="small", color="accent")
 
 
 @figure("f4-05-table", size=(FULL, 3.0), panels=4, cols=2, share=False, alt=ALT)

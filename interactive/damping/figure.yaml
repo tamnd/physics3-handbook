@@ -1,0 +1,73 @@
+# F4, chapter 5, fig:lpl-damping. The step response of a series RLC circuit (L = 100 mH, C = 1.0 uF, a step of 5 V)
+# and its two poles in the s plane, computed from a formula, not simulated. The reader sets R. Below the critical
+# resistance Rc = 2 sqrt(L/C) = 632.46 ohm the poles sit on the circle of radius omega0 = 3162.28/s and the step
+# rings; at Rc they meet on the real axis; above it they split along the axis and the step creeps up. At the start,
+# R = 200 ohm, the figure is the still picture figs/F4/f4-05-damping.py.
+inputs:
+  - key: R
+    label:
+      en: "Resistance, <var>R</var> (Ω)"
+      vi: "Điện trở, <var>R</var> (Ω)"
+    min: 0
+    max: 1500
+    step: 10
+    start: 200
+readout:
+  - key: alpha
+    label:
+      en: "decay rate, <var>α</var> = <var>R</var>/2<var>L</var>"
+      vi: "tốc độ tắt, <var>α</var> = <var>R</var>/2<var>L</var>"
+    unit: "1/s"
+    digits: 4
+  - key: wd
+    label:
+      en: "ring frequency, <var>ω</var><sub>d</sub>"
+      vi: "tần số góc dao động, <var>ω</var><sub>d</sub>"
+    unit: "rad/s"
+    digits: 4
+  - key: peak
+    label:
+      en: "peak of <var>v</var><sub>C</sub>"
+      vi: "đỉnh của <var>v</var><sub>C</sub>"
+    unit: "V"
+    digits: 4
+  - key: tpeak
+    label:
+      en: "time of the peak"
+      vi: "thời điểm đạt đỉnh"
+    unit: "ms"
+    digits: 4
+  - key: slow
+    label:
+      en: "time constant of the slower pole"
+      vi: "hằng số thời gian của cực chậm hơn"
+    unit: "ms"
+    digits: 3
+say:
+  under:
+    en: "Computed from a formula. R is below the critical 632 Ω, so the poles are a complex pair on the circle of radius ω₀: the capacitor overshoots to {peak} V at {tpeak} ms and rings at ωd = {wd} rad/s while it settles at 5 V."
+    vi: "Tính từ công thức. R nhỏ hơn giá trị tới hạn 632 Ω, nên các cực là cặp phức trên đường tròn bán kính ω₀: tụ vượt lên {peak} V tại {tpeak} ms và dao động với ωd = {wd} rad/s trong khi ổn định dần ở 5 V."
+  critical:
+    en: "Computed from a formula. At the critical resistance the two poles meet on the real axis at −α: the capacitor reaches 5 V as fast as it can without overshoot."
+    vi: "Tính từ công thức. Tại điện trở tới hạn, hai cực trùng nhau trên trục thực tại −α: tụ đạt 5 V nhanh nhất có thể mà không vượt quá."
+  over:
+    en: "Computed from a formula. R is above the critical 632 Ω, so the two poles lie apart on the real axis: the capacitor creeps up to 5 V without ringing, slowed by the pole nearer 0, with the time constant {slow} ms."
+    vi: "Tính từ công thức. R lớn hơn giá trị tới hạn 632 Ω, nên hai cực nằm tách nhau trên trục thực: tụ tăng chậm lên 5 V mà không dao động, bị cực gần 0 hơn kìm lại, với hằng số thời gian {slow} ms."
+  none:
+    en: "Computed from a formula. With no resistance the poles sit on the imaginary axis at ±iω₀: the capacitor swings between 0 and {peak} V for ever, with the first peak at {tpeak} ms."
+    vi: "Tính từ công thức. Khi không có điện trở, các cực nằm trên trục ảo tại ±iω₀: tụ dao động mãi giữa 0 và {peak} V, đỉnh đầu tiên tại {tpeak} ms."
+# R = 200: alpha = 1000/s, wd = 3000 rad/s, peak 5 (1 + e^(-pi/3)) = 6.7546 V at pi/3000 s = 1.0472 ms.
+# R = 630: alpha = 3150/s, wd = 278.39 rad/s, still under. R = 640: poles -2710.1 and -3689.9 per s, slow 0.36899 ms.
+# R = 1500: poles -699.26 and -14300.7 per s, slow 1.4301 ms. R = 0: wd = omega0 = 3162.28 rad/s, peak 10 V.
+checks:
+  - in: {R: 200}
+    out: {alpha: 1000, wd: 2999.9999999999995, peak: 6.7545990358920545, tpeak: 1.0471975511965979, slow: null,
+          say: under}
+  - in: {R: 630}
+    out: {alpha: 3150, wd: 278.38821814149776, slow: null, say: under}
+  - in: {R: 640}
+    out: {alpha: 3200, wd: null, peak: null, tpeak: null, slow: 0.3689897948556638, say: over}
+  - in: {R: 1500}
+    out: {alpha: 7500, wd: null, slow: 1.430073525436772, say: over}
+  - in: {R: 0}
+    out: {alpha: 0, wd: 3162.277660168379, peak: 10, tpeak: 0.9934588265796102, say: none}
