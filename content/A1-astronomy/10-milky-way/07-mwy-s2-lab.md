@@ -71,6 +71,4 @@ Kepler's third law on log scales for three masses: the four large moons of Jupit
 *What the method cannot do.* The positions by themselves cannot tell which side of the orbit is near us. The two tilts, toward us and away, give the same ellipse on the sky, and the radial velocities of @fig:mwy-s2-rv decide between them. The method also needs the distance. The mass grows as the cube of the distance, so the $\qty{0.1}{kpc}$ between 8.2 and $\qty{8.3}{kpc}$ changes it by 4 percent. The full fits use the radial velocities to find the distance too [@gravity2019]. Finally, Kepler's ellipse is the orbit of Newton's gravity. The turn of 12 minutes of arc in each orbit (@fig:mwy-precession) is too small to show in one and a half orbits.
 :::
 
-::: simulation sim:mwy-orbit (An orbit like that of S2) {sim=orbit}
 The program `sims/M1/orbit` of M1 integrates two bodies under Newton's gravity, in units where $G = 1$. Run it with the eccentricity $e = 0.88$ of S2 and a small second mass, and plot one orbit from the file `track.csv`. The star covers most of its ellipse slowly and whips around the focus near pericentre. Its tests check that the period agrees with the third law to one part in a million.
-:::

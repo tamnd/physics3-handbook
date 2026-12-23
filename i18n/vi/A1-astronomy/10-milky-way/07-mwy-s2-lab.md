@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: cân lỗ đen"
 source: content/A1-astronomy/10-milky-way/07-mwy-s2-lab.md
-source_hash: 3fd5033f
+source_hash: fae2f260
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -75,6 +75,4 @@ Bài thực hành với các vị trí của S2 [@gillessen2017]. Bên trái: el
 *Điều phương pháp không làm được.* Riêng các vị trí không cho biết phía nào của quỹ đạo ở gần ta. Hai cách nghiêng, về phía ta và ra xa ta, cho cùng một elip trên bầu trời, và các vận tốc xuyên tâm ở @fig:mwy-s2-rv quyết định giữa hai cách. Phương pháp cũng cần khoảng cách. Khối lượng tăng theo lập phương của khoảng cách, nên $\qty{0.1}{kpc}$ giữa 8,2 và $\qty{8.3}{kpc}$ làm nó đổi 4 phần trăm. Các phép khớp đầy đủ dùng cả vận tốc xuyên tâm để tìm khoảng cách [@gravity2019]. Cuối cùng, elip Kepler là quỹ đạo theo hấp dẫn Newton. Sự xoay 12 phút cung sau mỗi vòng (@fig:mwy-precession) quá nhỏ để thấy được trong một vòng rưỡi.
 :::
 
-::: simulation sim:mwy-orbit (Một quỹ đạo giống quỹ đạo của S2) {sim=orbit}
 Chương trình `sims/M1/orbit` của M1 tích phân chuyển động của hai vật theo hấp dẫn Newton, trong hệ đơn vị có $G = 1$. Chạy nó với tâm sai $e = 0.88$ của S2 và một khối lượng thứ hai nhỏ, rồi vẽ một quỹ đạo từ tệp `track.csv`. Ngôi sao đi phần lớn elip một cách chậm rãi và vụt quanh tiêu điểm gần cận điểm. Các phép kiểm tra của nó xác nhận chu kì khớp với định luật thứ ba tới một phần triệu.
-:::
