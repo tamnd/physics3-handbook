@@ -593,6 +593,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the absolute temperature
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the fraction that a plate between crossed polarizers passes'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -1739,6 +1742,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the surface tension
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the scattering angle, from the Sun to the point of the sky'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the surface tension of a liquid
@@ -2885,6 +2891,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the largest angle that an object covers at the eye without help'
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the angle at which the sheet passes most'
   - latex: 'r_\mathrm{g}'
     macro: 'r_\mathrm{g}'
     meaning: the radius of gyration
@@ -6624,6 +6633,18 @@ symbols:
     macro: 'E_\mathrm{v}'
     meaning: 'the illuminance'
     concept: illuminance
+    volume: E3
+  - latex: 'E_\mathrm{s}'
+    macro: 'E_\mathrm{s}'
+    meaning: 'the illuminance that a polarizer sheet passes along its axis'
+    volume: E3
+  - latex: 'E_\mathrm{d}'
+    macro: 'E_\mathrm{d}'
+    meaning: 'the dark level of a fit to the readings of a light sensor'
+    volume: E3
+  - latex: 'E_\mathrm{r}'
+    macro: 'E_\mathrm{r}'
+    meaning: 'the illuminance of the room light'
     volume: E3
   - latex: 'I_\mathrm{v}'
     macro: 'I_\mathrm{v}'

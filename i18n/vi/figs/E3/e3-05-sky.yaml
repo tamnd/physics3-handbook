@@ -1,0 +1,10 @@
+# The labels of figs/E3/e3-05-sky.py in Vietnamese.
+'plane of scattering': 'mặt phẳng tán xạ'
+'Sun': 'Mặt Trời'
+'air': 'không khí'
+'eye': 'mắt'
+'scattered once': 'tán xạ một lần'
+'Pust and Shaw': 'Pust và Shaw'
+'(a)~the geometry': '(a)~cách bố trí'
+'(b)~$P$ against $\gamma$': '(b)~$P$ theo $\gamma$'
+'Two panels. (a) A tinted sheet seen at a slant is the plane of scattering. On it, sunlight goes from the Sun on the left to a patch of air, and a scattered ray goes from the air toward an eye in front, at the angle gamma to the direction of the sunlight. On the sunray, double arrows show the swing of the field both across the sheet and in it. On the scattered ray, double arrows stand at a right angle to the sheet: the scattered light swings only across the plane through the Sun, the air and the eye. (b) A graph of the degree of polarization P against gamma from 0 to 180 degrees. The curve for light scattered once is 0 at 0 and 180 degrees and rises to 1 at 90 degrees. A point at 90 degrees and P = 0.66 marks the largest value that Pust and Shaw measured.': 'Hai hình. (a) Một tấm tô màu nhạt nhìn xiên là mặt phẳng tán xạ. Trên đó, ánh sáng Mặt Trời đi từ Mặt Trời ở bên trái tới một vùng không khí, và một tia tán xạ đi từ vùng không khí tới một con mắt ở phía trước, hợp với hướng của ánh sáng Mặt Trời một góc gamma. Trên tia Mặt Trời, các mũi tên hai đầu cho thấy điện trường dao động cả vuông góc với tấm lẫn trong tấm. Trên tia tán xạ, các mũi tên hai đầu vuông góc với tấm: ánh sáng tán xạ chỉ dao động vuông góc với mặt phẳng đi qua Mặt Trời, vùng không khí và mắt. (b) Đồ thị độ phân cực P theo gamma từ 0 đến 180 độ. Đường cho ánh sáng tán xạ một lần bằng 0 tại 0 và 180 độ và tăng đến 1 tại 90 độ. Một điểm tại 90 độ và P = 0,66 đánh dấu giá trị lớn nhất mà Pust và Shaw đo được.'

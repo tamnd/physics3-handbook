@@ -71,7 +71,7 @@ The wave along the slow axis comes out behind by $\Gamma$. With the fast axis al
 $$ \mathsf{W}(\Gamma) = \begin{pmatrix} 1 & 0 \\ 0 & e^{-i\Gamma} \end{pmatrix} , $$ {#eq:pol-plate-matrix}
 up to a common phase. The sign comes from the waves $e^{i(\omega t - kz)}$ of this book: a longer optical path means a phase behind, which is a factor $e^{-i\Gamma}$.
 
-How large is $\Gamma$? A plate of quartz \qty{1.00}{mm} thick has $\lvert\Delta n\rvert d = \qty{9.04}{\micro m}$ at \qty{633}{nm}, so $\Gamma = 89.76$ rad, or 14.29 waves. At \qty{589}{nm} the same plate gives 15.44 waves. A small change in the colour or in the thickness changes the state that leaves the plate. To give a phase of a quarter of a wave at \qty{633}{nm}, a single plate of quartz must be only \qty{17.5}{\micro m} thick. Later in this chapter such thin plates turn linear light into circular light, and thick layers of stressed plastic show colours between polarizers.
+How large is $\Gamma$? A plate of quartz \qty{1.00}{mm} thick has $\lvert\Delta n\rvert d = \qty{9.04}{\micro m}$ at \qty{633}{nm}, so $\Gamma = 89.76$ rad, or 14.29 waves. At \qty{589}{nm} the same plate gives 15.44 waves. A small change in the colour or in the thickness changes the state that leaves the plate. To give a phase of a quarter of a wave at \qty{633}{nm}, a single plate of quartz must be only \qty{17.5}{\micro m} thick. In @sec:pol-wave-plates such thin plates turn linear light into circular light, and layers of stressed plastic show colours between polarizers.
 
 ::: check chk:pol-birefringence
 1. Use @tbl:pol-indices to find which of the two waves is faster in calcite, and which in quartz, for light at a right angle to the optic axis.
