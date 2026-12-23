@@ -1,0 +1,7 @@
+title: Phase equilibria
+budget: 24
+concepts: [phase, phase-diagram, triple-point, critical-point, chemical-potential, phase-equilibrium, clausius-clapeyron-equation]
+figures: [t1-12-opening, t1-12-predict, t1-12-water-diagram, t1-12-densities, t1-12-co2-diagram, t1-12-gibbs, t1-12-slope, t1-12-curve, t1-12-height]
+sims: []
+data: [nist-webbook-fluids]
+sources: [lemmon2026, ussa1976, west1983, wagner2002, iapws2011, span1996, feistel2006, gibbs1878, clapeyron1834, clausius1850, schroeder2000, blundell2010]
