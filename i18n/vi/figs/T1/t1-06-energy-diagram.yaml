@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-06-energy-diagram.py in Vietnamese.
+'hot reservoir': 'nguồn nóng'
+'cold reservoir': 'nguồn lạnh'
+'engine': 'động cơ'
+'An energy diagram. A long box at the top is the hot reservoir at the temperature T h, and a long box at the bottom is the cold reservoir at T c. A circle between them is the engine. A broad arrow Q h comes down from the hot reservoir into the engine. A narrower arrow W out leaves the engine to the right: its width is 0.34 of the first. An arrow Q c goes down from the engine into the cold reservoir, 0.66 as wide as the first.': 'Sơ đồ năng lượng. Một hộp dài ở trên là nguồn nóng ở nhiệt độ T h, một hộp dài ở dưới là nguồn lạnh ở T c. Hình tròn giữa hai hộp là động cơ. Một mũi tên rộng Q h đi xuống từ nguồn nóng vào động cơ. Một mũi tên hẹp hơn W out đi ra khỏi động cơ sang phải, rộng bằng 0,34 mũi tên thứ nhất. Mũi tên Q c đi xuống từ động cơ vào nguồn lạnh, rộng bằng 0,66 mũi tên thứ nhất.'

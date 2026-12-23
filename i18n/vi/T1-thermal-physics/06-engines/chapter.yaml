@@ -1,0 +1,11 @@
+source: content/T1-thermal-physics/06-engines/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
+title: Động cơ nhiệt
+budget: 26
+concepts: [heat-reservoir, thermodynamic-cycle, heat-engine, thermal-efficiency, otto-cycle, stirling-cycle, carnot-cycle, carnot-efficiency]
+figures: [t1-06-opening, t1-06-predict, t1-06-energy-diagram, t1-06-four-strokes, t1-06-otto-pv, t1-06-diesel, t1-06-stirling, t1-06-carnot-pv, t1-06-stations, t1-06-lab-setup, t1-06-lab-readings]
+sims: []
+data: [eia-heat-rates]
+sources: [thurston1878, eia2025, heywood1988, walker1980, carnot1824, curzon1975, schroeder2000, blundell2010, feynman1963, maxim2019ds18b20]

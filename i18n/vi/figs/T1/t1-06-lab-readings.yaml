@@ -1,0 +1,7 @@
+# The labels of figs/T1/t1-06-lab-readings.py in Vietnamese.
+'(a)~the temperatures': '(a)~nhiệt độ'
+'(b)~the speed': '(b)~tốc độ quay'
+'stops': 'dừng'
+'water': 'nước'
+'top plate': 'tấm trên'
+'Simulated readings, two graphs. (a) The temperature in degrees Celsius against the time in minutes, from 0 to 90. The water starts at 80 degrees and cools along a curve to 31 degrees at 80 minutes. The top plate starts at 30 degrees and falls to 23. A dashed line at 80 minutes marks where the engine stops. (b) The speed of the engine in turns a second, from 0 to 2.5, against the difference of temperature from 0 to 55 kelvins. Nine points with small error bars lie on a straight line, from 0.05 turns a second at 8.5 kelvins to 2.30 at 50. The fitted line crosses zero at 7.8 kelvins.': 'Số đọc mô phỏng, hai đồ thị. (a) Nhiệt độ tính bằng độ C theo thời gian tính bằng phút, từ 0 đến 90. Nước bắt đầu ở 80 độ và nguội dần theo một đường cong, còn 31 độ ở phút thứ 80. Tấm trên bắt đầu ở 30 độ và giảm xuống 23 độ. Một đường nét đứt ở phút thứ 80 đánh dấu lúc động cơ dừng. (b) Tốc độ quay của động cơ tính bằng vòng mỗi giây, từ 0 đến 2,5, theo độ chênh nhiệt độ từ 0 đến 55 kelvin. Chín điểm có thanh sai số nhỏ nằm trên một đường thẳng, từ 0,05 vòng mỗi giây ở 8,5 kelvin đến 2,30 ở 50 kelvin. Đường khớp cắt trục hoành ở 7,8 kelvin.'

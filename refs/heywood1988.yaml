@@ -1,0 +1,9 @@
+key: heywood1988
+type: book
+authors: [John B. Heywood]
+title: Internal Combustion Engine Fundamentals
+publisher: McGraw-Hill, New York
+year: 1988
+isbn: 978-0-07-028637-5
+open: false
+note: "The standard text on engines with spark and with compression ignition. T1 Chapter 6 takes from it the usual compression ratios: 8 to 12 for engines with a spark, 12 to 24 for diesel engines; and the heating values of petrol and of light diesel fuel, both close to 43 MJ/kg."
