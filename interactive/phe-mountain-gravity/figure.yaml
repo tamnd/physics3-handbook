@@ -32,8 +32,8 @@ say:
     en: "With this gravity, near that of Mars and Mercury, rock stands at most {hmax} km high. Olympus Mons, 21.9 km, reaches about three quarters of the bound."
     vi: "Với gia tốc trọng trường này, gần với của Sao Hỏa và Sao Thủy, đá đứng cao tối đa {hmax} km. Olympus Mons, 21,9 km, đạt khoảng ba phần tư giới hạn."
   small:
-    en: "With this gravity rock could stand {hmax} km high. A body of rock with this gravity is smaller than R_round, so it need not be round."
-    vi: "Với gia tốc trọng trường này, đá có thể đứng cao {hmax} km. Một thiên thể bằng đá có gia tốc trọng trường này nhỏ hơn R_round, nên nó không cần tròn."
+    en: "With this gravity rock could stand {hmax} km high. A body of rock with this gravity is smaller than the size at which gravity makes it round, so it need not be round."
+    vi: "Với gia tốc trọng trường này, đá có thể đứng cao {hmax} km. Một thiên thể bằng đá có gia tốc trọng trường này nhỏ hơn kích thước mà ở đó lực hấp dẫn làm nó tròn, nên nó không cần tròn."
   strong:
     en: "With this gravity rock stands at most {hmax} km high. A large rocky planet has low mountains."
     vi: "Với gia tốc trọng trường này, đá đứng cao tối đa {hmax} km. Một hành tinh đá lớn có các ngọn núi thấp."

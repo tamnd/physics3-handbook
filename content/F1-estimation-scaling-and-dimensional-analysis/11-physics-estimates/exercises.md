@@ -99,7 +99,7 @@ A car of 1500 kg at 100 km/h stops with its brakes. Each of its four wheels has 
 :::
 
 ::: exercise exr:phe-sun-mass {level=2 kind=computation}
-The Sun gives the power $L_\odot = \qty{3.83e26}{W}$. (a) By $E = mc^{2}$, find the mass that it loses each second as light. (b) Find the mass that it loses in 10 billion years, as a part of its mass. (c) Is this the same as the mass of the hydrogen that it burns? Use 0.71 % from @sec:phe-energy.
+The Sun gives the power $L_\odot = \qty{3.83e26}{W}$. (a) By $E = mc^{2}$, find the mass that it loses each second as light. (b) Find the mass that it loses in 10 billion years, as a part of its mass. (c) Compare this with the mass that the reactions lose when a tenth of the Sun burns. Use 0.71 % from @sec:phe-energy.
 :::
 
 ::: exercise exr:phe-kelvin {level=3 kind=derivation}
@@ -113,7 +113,7 @@ Use your mass of one drop of water from @lab:phe-drop-mass, or the 37.6 mg of th
 :::
 
 ::: exercise exr:phe-alcohol {level=2 kind=data}
-A student uses the tip of the simulated readings of @lab:phe-drop-mass, which give 37.6 mg for one drop of water. She then lets three runs of 100 drops of rubbing alcohol fall. @fig:phe-exr-liquids shows the mass of one drop of the three liquids. (a) Find the mass of one drop of the alcohol and its standard error. (b) Find the surface tension of the alcohol by the drop weight method. (c) Tables give $\qty{0.023}{N/m}$. Does your value agree? (d) The alcohol has a density of $\qty{786}{kg/m^3}$. Why does Tate's law not need it?
+A student uses the tip of the simulated readings of @lab:phe-drop-mass, which give 37.6 mg for one drop of water. The student then lets three runs of 100 drops of rubbing alcohol fall. @fig:phe-exr-liquids shows the mass of one drop of the three liquids. (a) Find the mass of one drop of the alcohol and its standard error. (b) Find the surface tension of the alcohol by the drop weight method. (c) Tables give $\qty{0.023}{N/m}$. Does your value agree? (d) The alcohol has a density of $\qty{786}{kg/m^3}$. Why does Tate's law not need it?
 :::
 
 ::: figure fig:phe-exr-liquids {fig=f1-11-exr-liquids width=0.8}

@@ -1,7 +1,7 @@
 ---
 title: "Thí nghiệm: cân các giọt"
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/05-phe-drops-lab.md
-source_hash: "6b37bd10"
+source_hash: "8e7c6c24"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Cách bố trí của @lab:phe-drop-mass. Một ống nhỏ giọt được gi�
 | nước | 3,71 | 3,82 | 3,75 | $37.6 \pm 0.3$ |
 | nước xà phòng | 1,58 | 1,63 | 1,60 | $16.0 \pm 0.15$ |
 
-Giá trị sau mỗi dấu $\pm$ là sai số chuẩn của giá trị trung bình của ba lần đo, chia cho 100. Độ phân tán của các lần đo, khoảng 0,05 g, gấp năm lần bước của cân. Vậy việc đếm giọt và tốc độ bóp ống quan trọng hơn cái cân.
+Giá trị sau mỗi dấu $\pm$ là sai số chuẩn của giá trị trung bình của ba lần đo, chia cho 100. Độ phân tán của các lần đo, lên tới khoảng 0,05 g, lên tới năm lần bước của cân. Vậy việc đếm giọt và tốc độ bóp ống quan trọng hơn cái cân.
 
 Định luật Tate với $r = \qty{1.3}{mm}$ cho $2\pi r\gamma/g = \qty{60.6}{mg}$ với nước và 25,0 mg với nước xà phòng có $\gamma = \qty{0.030}{N/m}$. @fig:phe-lab-data so sánh chúng với các số đọc. Cả hai giọt thật đều nhẹ hơn, theo các hệ số 0,62 và 0,64. Đây là phần của giọt còn lại trên đầu ống khi cổ giọt đứt, như @sec:phe-capillary đã nói. Hệ số này gần như giống nhau với hai chất lỏng, nên nó triệt tiêu trong tỉ số của chúng.
 

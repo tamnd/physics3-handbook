@@ -78,7 +78,7 @@ phbFigure("phe-mountain-gravity", (function () {
       });
       var xg = X(v.g), yg = Y(m.hmax);
       out.push(ln("muted", xg, YB, xg, yg, "stroke-dasharray:1.2 2;stroke-linecap:round"));
-      out.push('<circle class="soft" cx="' + f(xg) + '" cy="' + f(yg) + '" r="5" style="stroke-width:1.5"/>');
+      out.push('<circle class="soft" cx="' + f(xg) + '" cy="' + f(yg) + '" r="5" style="fill:none;stroke-width:1.5"/>');  // no fill: the dot under it stays seen
       return out.join("");
     },
   };

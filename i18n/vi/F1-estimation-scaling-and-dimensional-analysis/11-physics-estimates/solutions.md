@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/solutions.md
-source_hash: "8c859790"
+source_hash: "73c2182d"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -253,7 +253,7 @@ Với $g = GM/R^{2}$, đó là $\rho g h R/(R + h)$.
 :::
 
 ::: answer exr:phe-sun-mass
-(a) $\qty{4.26e9}{kg}$ mỗi giây. (b) $\qty{1.3e27}{kg}$, hay $6.8 \times 10^{-4}$ khối lượng của nó. (c) Có, trong phạm vi các giá trị làm tròn: 0,71 % của một phần mười khối lượng là $\qty{1.4e27}{kg}$.
+(a) $\qty{4.26e9}{kg}$ mỗi giây. (b) $\qty{1.3e27}{kg}$, hay $6.8 \times 10^{-4}$ khối lượng của nó. (c) Hai giá trị khớp nhau trong phạm vi các giá trị làm tròn: 0,71 % của một phần mười khối lượng là $\qty{1.4e27}{kg}$.
 :::
 
 ::: solution exr:phe-sun-mass

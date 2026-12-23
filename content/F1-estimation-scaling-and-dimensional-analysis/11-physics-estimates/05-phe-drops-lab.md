@@ -37,7 +37,7 @@ The set-up of @lab:phe-drop-mass. A dropper is held upright over a cup on a kitc
 | water | 3.71 | 3.82 | 3.75 | $37.6 \pm 0.3$ |
 | soapy water | 1.58 | 1.63 | 1.60 | $16.0 \pm 0.15$ |
 
-The value after each $\pm$ is the standard error of the mean of the three runs, divided by 100. The spread of the runs, about 0.05 g, is five times the step of the scale. So the count of the drops and the speed of the dropper matter more than the scale.
+The value after each $\pm$ is the standard error of the mean of the three runs, divided by 100. The spread of the runs, up to about 0.05 g, is up to five times the step of the scale. So the count of the drops and the speed of the dropper matter more than the scale.
 
 Tate's law with $r = \qty{1.3}{mm}$ gives $2\pi r\gamma/g = \qty{60.6}{mg}$ for water and 25.0 mg for soapy water with $\gamma = \qty{0.030}{N/m}$. @fig:phe-lab-data compares them with the readings. Both real drops are lighter, by the factors 0.62 and 0.64. This is the part of the drop that stays on the tip when the neck breaks, as @sec:phe-capillary said. The factor is nearly the same for the two liquids, so it drops out of their ratio.
 

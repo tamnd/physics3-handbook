@@ -31,4 +31,4 @@ def exr_liquids(c):
             f.mark(x + 0.18, r / LAB_N * 1e3, hollow=True, r=1.4)
         c.text(f(x, 0), words, pos="below", gap=4)
         c.text(f(x, y), f"{y:.1f} mg", pos="above", gap=8)
-    c.text(f(0.4, 45), "simulated", pos="below right", gap=6, color="mutedtext")
+    c.text(f(3.6, 45), "simulated", pos="below left", gap=6, color="mutedtext")   # top right, clear of the labels

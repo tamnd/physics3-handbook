@@ -3,11 +3,36 @@ scale; drops fall into the cup one at a time. The inset shows the tip of the dro
 scale.
 """
 
+import math
+
 from phb.figlib import figure, style, tint
 
 XD, TIP = 1.2, 1.25                                # the axis of the dropper and the level of its tip
 R_OUT, R_IN = 0.07, 0.045                          # the outer and the inner radius of the tube as drawn
 IX, IY, IR = 2.75, 1.55, 0.55                      # the centre and the radius of the inset
+
+RB, BETA = 0.22, math.radians(40)                 # the ball of the drop in the inset, and where its neck joins it
+
+
+def hanging_drop(x0, tip, w):
+    """A smooth drop that hangs from the outer edges of a tip of half width w: a short neck that bends in from the edge
+    and joins a round ball, as in fig:phe-dropper."""
+    yc = tip - 0.24
+    j = (RB * math.cos(BETA), yc + RB * math.sin(BETA))
+    d = (math.sin(BETA), -math.cos(BETA))
+    p0, p1, p2, p3 = (w, tip), (w, tip - 0.04), (j[0] - 0.05 * d[0], j[1] - 0.05 * d[1]), j
+    neck = []
+    for i in range(13):
+        t = i / 12
+        k = ((1 - t) ** 3, 3 * t * (1 - t) ** 2, 3 * t * t * (1 - t), t**3)
+        ctl = (p0, p1, p2, p3)
+        neck.append((sum(kk * q[0] for kk, q in zip(k, ctl)), sum(kk * q[1] for kk, q in zip(k, ctl))))
+    turns = [BETA - (BETA + math.pi / 2) * i / 40 for i in range(1, 41)]
+    ball = [(RB * math.cos(t), yc + RB * math.sin(t)) for t in turns]
+    right = neck + ball
+    left = [(-x, y) for x, y in reversed(right[:-1])]
+    return [(x0 + x, y) for x, y in right + left]
+
 
 ALT = ("A kitchen scale seen from the side, with a small cup on it, marked scale and cup. A dropper of glass stands "
        "upright above the cup, with a rubber bulb at its top, marked dropper. Two drops of light blue water fall "
@@ -40,8 +65,7 @@ def lab_setup(c):
     w_in, w_out, tip = 0.1, 0.2, IY + 0.05
     c.polygon([(IX - w_in, tip), (IX + w_in, tip), (IX + w_in, IY + IR * 0.8), (IX - w_in, IY + IR * 0.8)], fill=water,
               color=None)
-    drop = [(IX + w_out, tip), (IX + 0.24, tip - 0.12), (IX + 0.2, tip - 0.3), (IX, tip - 0.38), (IX - 0.2, tip - 0.3),
-            (IX - 0.24, tip - 0.12), (IX - w_out, tip)]
+    drop = hanging_drop(IX, tip, w_out)
     c.polygon(drop, fill=water, color="series1", width=0.8)
     for s in (-1, 1):
         c.polygon([(IX + s * w_in, tip), (IX + s * w_out, tip), (IX + s * w_out, IY + IR * 0.8),

@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/exercises.md
-source_hash: "1f631be6"
+source_hash: "8d3aa7c8"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -103,7 +103,7 @@ Một ô tô 1500 kg ở 100 km/h dừng lại bằng phanh. Mỗi bánh trong b
 :::
 
 ::: exercise exr:phe-sun-mass {level=2 kind=computation}
-Mặt Trời cho ra công suất $L_\odot = \qty{3.83e26}{W}$. (a) Theo $E = mc^{2}$, hãy tìm khối lượng mà nó mất mỗi giây dưới dạng ánh sáng. (b) Hãy tìm khối lượng mà nó mất trong 10 tỉ năm, theo phần của khối lượng của nó. (c) Con số này có bằng khối lượng hydro mà nó đốt không? Hãy dùng 0,71 % từ @sec:phe-energy.
+Mặt Trời cho ra công suất $L_\odot = \qty{3.83e26}{W}$. (a) Theo $E = mc^{2}$, hãy tìm khối lượng mà nó mất mỗi giây dưới dạng ánh sáng. (b) Hãy tìm khối lượng mà nó mất trong 10 tỉ năm, theo phần của khối lượng của nó. (c) Hãy so sánh con số này với khối lượng mà các phản ứng mất khi một phần mười Mặt Trời cháy. Hãy dùng 0,71 % từ @sec:phe-energy.
 :::
 
 ::: exercise exr:phe-kelvin {level=3 kind=derivation}
@@ -117,7 +117,7 @@ Hãy dùng khối lượng của một giọt nước của bạn từ @lab:phe-
 :::
 
 ::: exercise exr:phe-alcohol {level=2 kind=data}
-Một học sinh dùng đầu ống của các số đọc mô phỏng ở @lab:phe-drop-mass, cho 37,6 mg với một giọt nước. Sau đó cô cho ba lần 100 giọt cồn sát trùng rơi xuống. @fig:phe-exr-liquids cho thấy khối lượng của một giọt của ba chất lỏng. (a) Hãy tìm khối lượng của một giọt cồn và sai số chuẩn của nó. (b) Hãy tìm sức căng mặt ngoài của cồn bằng phương pháp trọng lượng giọt. (c) Các bảng cho $\qty{0.023}{N/m}$. Giá trị của bạn có khớp không? (d) Cồn có khối lượng riêng $\qty{786}{kg/m^3}$. Vì sao định luật Tate không cần đến nó?
+Một học sinh dùng đầu ống của các số đọc mô phỏng ở @lab:phe-drop-mass, cho 37,6 mg với một giọt nước. Sau đó học sinh này cho ba lần 100 giọt cồn sát trùng rơi xuống. @fig:phe-exr-liquids cho thấy khối lượng của một giọt của ba chất lỏng. (a) Hãy tìm khối lượng của một giọt cồn và sai số chuẩn của nó. (b) Hãy tìm sức căng mặt ngoài của cồn bằng phương pháp trọng lượng giọt. (c) Các bảng cho $\qty{0.023}{N/m}$. Giá trị của bạn có khớp không? (d) Cồn có khối lượng riêng $\qty{786}{kg/m^3}$. Vì sao định luật Tate không cần đến nó?
 :::
 
 ::: figure fig:phe-exr-liquids {fig=f1-11-exr-liquids width=0.8}

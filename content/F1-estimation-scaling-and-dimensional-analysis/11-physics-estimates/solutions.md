@@ -249,7 +249,7 @@ With $g = GM/R^{2}$, this is $\rho g h R/(R + h)$.
 :::
 
 ::: answer exr:phe-sun-mass
-(a) $\qty{4.26e9}{kg}$ each second. (b) $\qty{1.3e27}{kg}$, or $6.8 \times 10^{-4}$ of its mass. (c) Yes, within the round values: 0.71 % of a tenth of the mass is $\qty{1.4e27}{kg}$.
+(a) $\qty{4.26e9}{kg}$ each second. (b) $\qty{1.3e27}{kg}$, or $6.8 \times 10^{-4}$ of its mass. (c) They agree within the round values: 0.71 % of a tenth of the mass is $\qty{1.4e27}{kg}$.
 :::
 
 ::: solution exr:phe-sun-mass
