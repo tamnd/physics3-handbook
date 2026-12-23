@@ -85,3 +85,45 @@ A hammer \qty{1.0}{cm} wide strikes the guitar string of @ex:sep-fifth at $d = L
 ::: figure fig:sep-exr-struck {fig=f4-07-exr-struck width=0.8}
 The energy of each mode relative to the first, for the guitar string excited at $L/8$. The struck string (accent bars) peaks at mode 4 and rises again after mode 8; the plucked string (dots) falls off fast. Mode 8, with a node at $L/8$, gets nothing in either.
 :::
+
+## The plate
+
+::: exercise exr:sep-plate-centre {level=1 kind=computation}
+Take the square plate of @ex:sep-square-plate, \qty{20}{cm} on a side, with the hot edge at \qty{70}{°C} and the other three at \qty{20}{°C}. (a) Use the first mode of @eq:sep-plate to find the temperature on the centre line \qty{15}{cm} from the hot edge. The full series gives \qty{24.771}{°C} there; how large is the error? (b) The full series puts the \qty{50}{°C} point of the centre line \qty{4.25}{cm} from the hot edge. Where does the first mode put it? (c) Why is the first mode good at the first point and poor at the second?
+:::
+
+::: exercise exr:sep-plate-opposite {level=2 kind=computation}
+The square plate of @ex:sep-square-plate now has two opposite edges at \qty{70}{°C} and the other two at \qty{20}{°C}. (a) Find the temperature at the centre without any series. (b) The plate of one hot edge has $u = \qty{27.026}{K}$ on the centre line \qty{5}{cm} from the hot edge and $u = \qty{4.771}{K}$ at \qty{15}{cm}. Find the temperature of the new plate at the point \qty{5}{cm} from one hot edge. (c) Where on the centre line is the new plate coolest, and why?
+:::
+
+::: exercise exr:sep-plate-sine {level=2 kind=computation}
+A plate of width $a = \qty{20}{cm}$ has its edge $y = 0$ held at $u = u_0\sin(\pi x/a)$ with $u_0 = \qty{50}{K}$, warmest in the middle, and the other three edges at $u = 0$. (a) Show that a single term of @eq:sep-plate solves the problem. (b) Find $u$ at the centre of the square plate. (c) For a long strip of the same width, find how far in the centre line comes within \qty{1}{K} of the cold edges.
+:::
+
+::: exercise exr:sep-strip-closed {level=3 kind=derivation}
+On the long strip of width $a$, with its end at $u_0$ and its sides at zero, @eq:sep-plate becomes $u = \sum_{n\ \mathrm{odd}} (4u_0/(n\pi))\sin(n\theta)\,e^{-n\eta}$, with $\theta = \pi x/a$ and $\eta = \pi y/a$. (a) Show that the series sums to
+$$ u = \frac{2u_0}{\pi}\arctan\frac{\sin\theta}{\sinh\eta} . $$
+(b) Take $a = \qty{20}{cm}$ and $u_0 = \qty{50}{K}$. Find $u$ on the centre line one width in, and compare it with the first mode. (c) Find the depth of the \qty{30}{°C} point of the centre line, with the edges at \qty{20}{°C}. (d) Use @fig:sep-exr-strip to say from what depth the first mode by itself will do.
+:::
+
+::: figure fig:sep-exr-strip {fig=f4-07-exr-strip width=0.8}
+The centre line of the long strip of @exr:sep-strip-closed, \qty{20}{cm} wide, on a log scale: the closed form (accent) and the first mode (dashed). At the end the closed form starts at \qty{50}{K}, and the first mode above it.
+:::
+
+## The lab
+
+::: exercise exr:sep-lab-predict {level=2 kind=computation}
+Use the results of @lab:sep-heated-rod, $D = \qty{9.799e-5}{m^2/s}$, $m = \qty{3.0303}{m^{-1}}$, $T_\mathrm{a} = \qty{19.936}{°C}$ and $U = \qty{49.984}{K}$, for a rod of the same stock and foam, now \qty{45}{cm} long above the water. (a) Predict the steady temperature of its top with @eq:sep-lab-steady. (b) Predict the time in which its gaps fall by $e$, with @eq:sep-lab-rate. (c) What would that time be with perfect foam? (d) At what length does the loss halve the steady excess at the top?
+:::
+
+::: exercise exr:sep-lab-noloss {level=2 kind=computation}
+A student ignores the loss of @lab:sep-heated-rod. She takes the rate $\lambda = \qty{3.5864e-3}{s^{-1}}$ of the fit and the rod of perfect foam of @sec:sep-ends, with $\kappa_1 = \qty{5.2360}{m^{-1}}$. (a) What diffusivity does she find? (b) Her model runs from \qty{19.936}{°C} to \qty{69.92}{°C}. With its first mode, find what it predicts for the top at \qty{10}{min} and at \qty{20}{min}. The corrected readings are \qty{49.00}{°C} and \qty{53.94}{°C}. (c) Repeat (b) with the handbook value $D = \qty{9.79e-5}{m^2/s}$, from \qty{20}{°C} to \qty{70}{°C}. (d) What in the readings shows the loss before any fit?
+:::
+
+::: figure fig:sep-exr-noloss {fig=f4-07-exr-noloss width=0.8}
+The top sensor of @lab:sep-heated-rod every minute (dots) against three models. The model with the loss is in accent. Without the loss, the diffusivity from the rate gives the dashed curve, and the handbook value the dotted one. The thin line marks the water at \qty{70}{°C}.
+:::
+
+::: exercise exr:sep-sensor-lag {level=3 kind=derivation}
+A DS18B20 taped to the rod follows it with a lag: its reading $s$ obeys $\tau_\mathrm{s}\,\mathrm{d}s/\mathrm{d}t = T - s$, with $\tau_\mathrm{s} = \qty{3}{s}$. (a) The rod follows $T = S - A\,e^{-\lambda t}$. Show that, once the start has faded, the reading is $s = S - A\,e^{-\lambda t}/(1 - \lambda\tau_\mathrm{s})$. (b) With $\lambda = \qty{3.5864e-3}{s^{-1}}$, by what factor does the fit overstate $A$? Does it change $\lambda$ or $S$? (c) How long does the start take to fade? (d) For what lag would the error in $A$ reach \qty{10}{\%}?
+:::

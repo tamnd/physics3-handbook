@@ -58,7 +58,7 @@ The second mode is nine times faster, with \qty{41.4}{s}, and after three minute
 
 The top comes within \qty{1}{K} of the water when $(\qty{200}{K}/\pi)\,e^{-t/\tau_1} = \qty{1}{K}$, which gives
 $$ t = \tau_1 \ln 63.662 = \qty{1547.5}{s} = \qty{25.8}{min} . $$
-That answers the question of the opening. The rod forgets its start because every mode but the first is gone within minutes, and the first one sets the time. A real rod also loses a little heat through the foam, so its top settles a little below \qty{70}{°C}. The lab fits this loss too.
+That answers the question of the opening. The rod forgets its start because every mode but the first is gone within minutes, and the first one sets the time. A real rod also loses heat through the foam, so its top settles below \qty{70}{°C}, about \qty{15}{K} below in the lab of @sec:sep-rod-lab. The lab fits this loss too.
 
 ::: figure fig:sep-quarter {fig=f4-07-quarter width=1}
 The rod of @fig:sep-opening, with the lower end at \qty{70}{°C} and the top insulated. (a) The temperature along the rod at $t = 0$ (dashed), \qty{1}{min}, \qty{3}{min}, \qty{6}{min} (accent), \qty{12}{min} and \qty{24}{min}. Each profile is flat at the top. (b) The gap $\qty{70}{°C} - T$ at the four sensors on a log scale. After a few minutes the four lines are parallel, with the slope $-1/\tau_1$ and $\tau_1 = \qty{372.58}{s}$.

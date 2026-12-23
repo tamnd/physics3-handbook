@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/summary.md
-source_hash: "92d06fe4"
+source_hash: "db81c9a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,3 +21,7 @@ reviewed_by: ""
 - Trên dây, cùng các hình dạng ấy ngân lên thay vì nhạt dần, với các tần số $f_n = nc/(2L)$, tăng theo $n$. Dây trên cùng của đàn guitar ngân ở \qty{329.63}{Hz}, \qty{659.26}{Hz} và \qty{988.89}{Hz}.
 - Cú gảy tại $d$ với độ cao $h$ có các trọng số $A_n = 2hL^2\sin(n\pi d/L)/(n^2\pi^2 d(L - d))$. Các mode có nút tại chỗ gảy thì vắng mặt. Tại $d = L/5$ trên dây guitar, $A_1 = \qty{1.4889}{mm}$ và $A_3/A_1 = 0{,}17978$.
 - Năng lượng của mode $n$ là $E_n = \tfrac{1}{4}\mu L\,\omega_n^2 A_n^2$, và các mode chia nhau công của cú gảy, không có số hạng chéo. Gảy tại $L/5$ cho mode đầu \qty{43.76}{\%} và mode thứ năm không gì. Gảy ở giữa cho mode đầu $8/\pi^2 = \qty{81.06}{\%}$ và các mode chẵn không gì.
+- Một tấm ở trạng thái dừng tuân theo phương trình Laplace, và phép tách biến cho các hàm sin dọc theo các cạnh giữ ở không, còn hàm sinh đi vào trong tấm. Một tấm vuông cạnh \qty{20}{cm}, có một cạnh ở \qty{70}{°C} và ba cạnh ở \qty{20}{°C}, có tâm ở \qty{32.500}{°C}.
+- Mode $n$ của tấm tắt dần qua độ sâu $a/(n\pi)$, độ sâu này chỉ co lại theo $1/n$. Một cạnh nóng rộng \qty{20}{cm} sưởi ấm một dải sâu chừng nửa bề rộng: điểm \qty{30}{°C} của một dải dài nằm sâu \qty{11.73}{cm}.
+- Độ mất nhiệt qua lớp xốp cộng tốc độ $\beta$ vào mọi mode và uốn đường dừng thành $U\cosh\bigl(m(L - x)\bigr)/\cosh mL$, với $m^2 = \beta/D$. Tốc độ chung cho $\lambda = D(\kappa_1^2 + m^2)$, còn các giá trị dừng cho $m$.
+- Lần đo của bài thực hành cho $\lambda = \qty{3.5864e-3}{s^{-1}}$ và $m = \qty{3.0303}{m^{-1}}$, nên $D = \qty{9.799e-5}{m^2/s}$ và $\beta = \qty{9.00e-4}{s^{-1}}$. Bỏ qua độ mất nhiệt thì hệ số khuếch tán lớn quá \qty{34}{\%}.

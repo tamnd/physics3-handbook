@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/exercises.md
-source_hash: "0b3605f1"
+source_hash: "2dc51751"
 translator: agent
 reviewed_by: ""
 ---
@@ -88,4 +88,46 @@ Một búa rộng \qty{1.0}{cm} gõ vào dây đàn guitar của @ex:sep-fifth t
 
 ::: figure fig:sep-exr-struck {fig=f4-07-exr-struck width=0.8}
 Năng lượng của mỗi mode so với mode đầu, cho dây đàn guitar được kích thích tại $L/8$. Dây bị gõ (cột màu nhấn) đạt đỉnh ở mode 4 và tăng lại sau mode 8; dây được gảy (chấm) giảm nhanh. Mode 8, có nút tại $L/8$, không nhận gì trong cả hai trường hợp.
+:::
+
+## Tấm phẳng
+
+::: exercise exr:sep-plate-centre {level=1 kind=computation}
+Xét tấm vuông của @ex:sep-square-plate, cạnh \qty{20}{cm}, với cạnh nóng ở \qty{70}{°C} và ba cạnh kia ở \qty{20}{°C}. (a) Dùng mode đầu của @eq:sep-plate để tìm nhiệt độ trên đường giữa, cách cạnh nóng \qty{15}{cm}. Cả chuỗi cho \qty{24.771}{°C} ở đó; sai số lớn đến đâu? (b) Cả chuỗi đặt điểm \qty{50}{°C} của đường giữa cách cạnh nóng \qty{4.25}{cm}. Mode đầu đặt nó ở đâu? (c) Vì sao mode đầu tốt ở điểm thứ nhất mà kém ở điểm thứ hai?
+:::
+
+::: exercise exr:sep-plate-opposite {level=2 kind=computation}
+Tấm vuông của @ex:sep-square-plate giờ có hai cạnh đối nhau ở \qty{70}{°C} và hai cạnh kia ở \qty{20}{°C}. (a) Tìm nhiệt độ ở tâm mà không cần chuỗi nào. (b) Tấm có một cạnh nóng có $u = \qty{27.026}{K}$ trên đường giữa cách cạnh nóng \qty{5}{cm}, và $u = \qty{4.771}{K}$ ở \qty{15}{cm}. Tìm nhiệt độ của tấm mới tại điểm cách một cạnh nóng \qty{5}{cm}. (c) Trên đường giữa, tấm mới nguội nhất ở đâu, và vì sao?
+:::
+
+::: exercise exr:sep-plate-sine {level=2 kind=computation}
+Một tấm rộng $a = \qty{20}{cm}$ có cạnh $y = 0$ được giữ ở $u = u_0\sin(\pi x/a)$ với $u_0 = \qty{50}{K}$, ấm nhất ở giữa, và ba cạnh kia ở $u = 0$. (a) Chứng tỏ rằng một số hạng duy nhất của @eq:sep-plate giải được bài toán. (b) Tìm $u$ ở tâm tấm vuông. (c) Với một dải dài cùng bề rộng, tìm độ sâu mà ở đó đường giữa còn cách các cạnh lạnh không tới \qty{1}{K}.
+:::
+
+::: exercise exr:sep-strip-closed {level=3 kind=derivation}
+Trên dải dài rộng $a$, với đầu ở $u_0$ và hai cạnh bằng không, @eq:sep-plate thành $u = \sum_{n\ \text{lẻ}} (4u_0/(n\pi))\sin(n\theta)\,e^{-n\eta}$, với $\theta = \pi x/a$ và $\eta = \pi y/a$. (a) Chứng tỏ rằng chuỗi có tổng
+$$ u = \frac{2u_0}{\pi}\arctan\frac{\sin\theta}{\sinh\eta} . $$
+(b) Lấy $a = \qty{20}{cm}$ và $u_0 = \qty{50}{K}$. Tìm $u$ trên đường giữa ở độ sâu một bề rộng, và so với mode đầu. (c) Tìm độ sâu của điểm \qty{30}{°C} trên đường giữa, với các cạnh ở \qty{20}{°C}. (d) Dùng @fig:sep-exr-strip để cho biết từ độ sâu nào riêng mode đầu là đủ.
+:::
+
+::: figure fig:sep-exr-strip {fig=f4-07-exr-strip width=0.8}
+Đường giữa của dải dài trong @exr:sep-strip-closed, rộng \qty{20}{cm}, trên thang logarit: dạng đóng (màu nhấn) và mode đầu (nét đứt). Ở đầu dải, dạng đóng bắt đầu từ \qty{50}{K}, còn mode đầu nằm cao hơn.
+:::
+
+## Bài thực hành
+
+::: exercise exr:sep-lab-predict {level=2 kind=computation}
+Dùng kết quả của @lab:sep-heated-rod, $D = \qty{9.799e-5}{m^2/s}$, $m = \qty{3.0303}{m^{-1}}$, $T_\mathrm{a} = \qty{19.936}{°C}$ và $U = \qty{49.984}{K}$, cho một thanh cùng loại trong cùng lớp xốp, nay dài \qty{45}{cm} trên mặt nước. (a) Dự đoán nhiệt độ dừng ở đỉnh thanh bằng @eq:sep-lab-steady. (b) Dự đoán thời gian để các khoảng cách giảm đi $e$ lần, bằng @eq:sep-lab-rate. (c) Với lớp xốp lí tưởng thì thời gian ấy là bao nhiêu? (d) Ở chiều dài nào thì độ mất nhiệt làm phần vượt dừng ở đỉnh còn một nửa?
+:::
+
+::: exercise exr:sep-lab-noloss {level=2 kind=computation}
+Một sinh viên bỏ qua độ mất nhiệt trong @lab:sep-heated-rod. Cô lấy tốc độ $\lambda = \qty{3.5864e-3}{s^{-1}}$ của phép khớp và thanh có lớp xốp lí tưởng của @sec:sep-ends, với $\kappa_1 = \qty{5.2360}{m^{-1}}$. (a) Cô tìm được hệ số khuếch tán nào? (b) Mô hình của cô chạy từ \qty{19.936}{°C} tới \qty{69.92}{°C}. Dùng mode đầu của nó, tìm nhiệt độ nó dự đoán cho đỉnh lúc \qty{10}{min} và lúc \qty{20}{min}. Các số đọc đã hiệu chỉnh là \qty{49.00}{°C} và \qty{53.94}{°C}. (c) Làm lại (b) với giá trị sổ tay $D = \qty{9.79e-5}{m^2/s}$, từ \qty{20}{°C} tới \qty{70}{°C}. (d) Điều gì trong các số đọc cho thấy độ mất nhiệt trước mọi phép khớp?
+:::
+
+::: figure fig:sep-exr-noloss {fig=f4-07-exr-noloss width=0.8}
+Cảm biến ở đỉnh trong @lab:sep-heated-rod, mỗi phút một lần (chấm), so với ba mô hình: mô hình có mất nhiệt (màu nhấn), mô hình không mất nhiệt với hệ số khuếch tán lấy từ tốc độ (nét đứt), và mô hình không mất nhiệt với giá trị sổ tay (nét chấm). Đường mảnh đánh dấu nước ở \qty{70}{°C}.
+:::
+
+::: exercise exr:sep-sensor-lag {level=3 kind=derivation}
+Một DS18B20 dán trên thanh theo kịp thanh với một độ trễ: số đọc $s$ của nó thoả $\tau_\mathrm{s}\,\mathrm{d}s/\mathrm{d}t = T - s$, với $\tau_\mathrm{s} = \qty{3}{s}$. (a) Thanh theo $T = S - A\,e^{-\lambda t}$. Chứng tỏ rằng, khi phần ban đầu đã tắt, số đọc là $s = S - A\,e^{-\lambda t}/(1 - \lambda\tau_\mathrm{s})$. (b) Với $\lambda = \qty{3.5864e-3}{s^{-1}}$, phép khớp phóng đại $A$ theo thừa số nào? Nó có làm đổi $\lambda$ hay $S$ không? (c) Phần ban đầu tắt trong bao lâu? (d) Với độ trễ nào thì sai số của $A$ đạt \qty{10}{\%}?
 :::
