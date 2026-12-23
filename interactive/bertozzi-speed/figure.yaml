@@ -1,0 +1,70 @@
+# Q1, chapter 2, fig:fst-bertozzi-beta. Two electrons of the kinetic energy K race over Bertozzi's flight path of
+# 8.4 m: one at Newton's speed sqrt(2K/(m c^2)) c, one at the speed of relativity, eq:fst-speed-from-k. The reader
+# sets K and the time; the clock line marks the two times of flight and, at the energies of the five runs of
+# data/Q1/bertozzi1964, the measured time. Above K = m c^2/2 = 0.26 MeV Newton's electron moves faster than light,
+# and at 15 MeV it arrives 7.7 times too early (fig:fst-bertozzi-beta).
+inputs:
+  - key: K
+    label:
+      en: "Kinetic energy, <var>K</var> (MeV)"
+      vi: "Động năng, <var>K</var> (MeV)"
+    min: 0.1
+    max: 15
+    step: 0.1
+    start: 1
+  - key: t
+    label:
+      en: "Time after the start, <var>t</var> (ns)"
+      vi: "Thời gian từ lúc xuất phát, <var>t</var> (ns)"
+    min: 0
+    max: 60
+    step: 0.1
+    start: 20
+readout:
+  - key: br
+    label:
+      en: "<var>v</var>/<var>c</var> by relativity"
+      vi: "<var>v</var>/<var>c</var> theo thuyết tương đối"
+    unit: ""
+    digits: 4
+  - key: bn
+    label:
+      en: "<var>v</var>/<var>c</var> by Newton"
+      vi: "<var>v</var>/<var>c</var> theo Newton"
+    unit: ""
+    digits: 3
+  - key: trel
+    label:
+      en: "Time of flight by relativity"
+      vi: "Thời gian bay theo thuyết tương đối"
+    unit: "ns"
+    digits: 2
+  - key: tnew
+    label:
+      en: "Time of flight by Newton"
+      vi: "Thời gian bay theo Newton"
+    unit: "ns"
+    digits: 2
+say:
+  run:
+    en: "Bertozzi made a run at this energy. The black dot on the clock line is his measured time. It lies near the time of relativity and far from Newton's."
+    vi: "Bertozzi đã đo ở năng lượng này. Chấm đen trên trục thời gian là thời gian ông đo được. Nó nằm gần thời gian của thuyết tương đối và xa thời gian của Newton."
+  fast:
+    en: "Newton's rule gives v = {bn}c, faster than light, and its electron arrives at {tnew} ns. The electron of relativity stays below c and arrives at {trel} ns."
+    vi: "Quy tắc của Newton cho v = {bn}c, nhanh hơn ánh sáng, và electron của nó tới đích lúc {tnew} ns. Electron của thuyết tương đối vẫn chậm hơn c và tới đích lúc {trel} ns."
+  slow:
+    en: "Below K = 0.26 MeV both rules give speeds below c. Newton's electron still arrives first, at {tnew} ns against {trel} ns."
+    vi: "Dưới K = 0,26 MeV cả hai quy tắc đều cho tốc độ nhỏ hơn c. Electron của Newton vẫn tới trước, lúc {tnew} ns so với {trel} ns."
+checks:
+  # beta and the time of flight 8.4 m/(beta c) by both rules, computed in Python with beta_newton(), beta_rel(), C
+  # and MEC2 of figs/Q1/_q1_02.py; 1.0 MeV gives the 1.98, the 0.941 and the 2.98e-8 s of ex:fst-one-mev
+  - in: {}
+    out: {br: 0.941079227918735, bn: 1.9783585018477918, trel: 29.773671722211606, tnew: 14.162945679700922, say: run}
+  - in: {K: 0.5}
+    out: {br: 0.8628619619060717, bn: 1.3989107122746325, trel: 32.47261466335779, tnew: 20.02942986338648, say: run}
+  - in: {K: 0.2}
+    out: {br: 0.6953144709805746, bn: 0.8847488187992611, trel: 40.29742679902827, tnew: 31.669309301448227, say: slow}
+  - in: {K: 15}
+    out: {br: 0.9994571893375793, bn: 7.662149530484352, trel: 28.03460147724334, tnew: 3.6568568500481313, say: run}
+  - in: {K: 3, t: 40}
+    out: {br: 0.9893520261291742, bn: 3.426617440786222, trel: 28.320944675547103, tnew: 8.176980500693375, say: fast}
