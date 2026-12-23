@@ -511,6 +511,7 @@
 - id: limit-of-proportionality
   term:
     en: limit of proportionality
+    vi: giới hạn tỉ lệ
   home: S14/12-springs-and-materials
   prerequisites: [hookes-law-s14]
 - id: elastic-limit
@@ -540,6 +541,7 @@
 - id: youngs-modulus
   term:
     en: "Young's modulus"
+    vi: suất Young
   home: S14/12-springs-and-materials
   prerequisites: [stress, strain]
 - id: limiting-case
