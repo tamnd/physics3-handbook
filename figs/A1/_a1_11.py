@@ -269,3 +269,29 @@ def csp() -> list[dict]:
 def csp_nights() -> list[dict]:
     """The B and V magnitudes of the 11 SNe Ia night by night: sn, t_days (from B maximum), b, v."""
     return rows(os.path.join(DATA, "csp-snia", "extract", "snia-bv.csv"))
+
+
+# The spectra of lab:hub-sdss. SDSS gives wavelengths in vacuum, so the lines at rest are the values in air of
+# sec:spc-lines times 1.000277, the factor of that section: H-alpha 656.28 nm and H-beta 486.13 nm in air.
+VAC = 1.000277
+HA_VAC = H_ALPHA * VAC       # nm, 656.46
+HB_VAC = 486.13 * VAC        # nm, 486.26
+
+
+def lab_spectrum(g: dict):
+    """The SDSS spectrum of the lab galaxy g (a row of lab_galaxies()): wavelength in nm (vacuum) and flux density in
+    1e-17 erg/s/cm^2/Angstrom, as two arrays."""
+    name = f"spec-{int(g['plate']):04d}-{int(g['mjd'])}-{int(g['fiber']):04d}.csv"
+    s = rows(os.path.join(DATA, "sdss-galaxies", "extract", "spectra", name))
+    return np.array([r["wave_a"] / 10 for r in s]), np.array([r["flux"] for r in s])
+
+
+def line_centre(w, f, guess: float, half: float = 0.6) -> float:
+    """The centre of an emission line near `guess` (nm): the brightest pixel within 2.5 nm, then the mean wavelength
+    weighted by the flux above the continuum within `half` nm of it. The continuum is the median from 12 to 6 nm
+    to the blue of the guess."""
+    near = (w > guess - 2.5) & (w < guess + 2.5)
+    k = int(np.argmax(np.where(near, f, -np.inf)))
+    cont = float(np.median(f[(w > guess - 12) & (w < guess - 6)]))
+    win = (w > w[k] - half) & (w < w[k] + half)
+    return float(np.sum((f[win] - cont) * w[win]) / np.sum(f[win] - cont))

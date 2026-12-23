@@ -71,7 +71,7 @@ How large a shift $\delta$ of the zero point of the Cepheids brings the SH0ES va
 
 By @eq:hub-zero-point,
 $$ \delta = 5 \log_{10} \frac{67.4}{73.04} = -0.175 . $$
-The Cepheids would have to be 0.175 magnitudes brighter than SH0ES takes them, and every distance 8.4 percent larger. That is 17 times the error of 0.01 in the zero point of @eq:hub-period-luminosity, and nearly 6 times the whole error of SH0ES. Our own fit of @sec:hub-cepheids moved by twice this much with a change of dust law. SH0ES checks such choices in many ways and still finds a gap of 5 standard deviations [@riess2022].
+The Cepheids would have to be 0.175 magnitudes brighter than SH0ES takes them, and every distance 8.4 percent larger. That is 17 times the error of 0.01 in the zero point of @eq:hub-period-luminosity, and nearly 6 times the whole error of SH0ES. Our own fit of @sec:hub-cepheids moved by twice this much with a change of dust law. SH0ES checks such choices in many ways and still finds a gap of about 5 standard deviations [@riess2022].
 :::
 
 ::: check chk:hub-distance-ladder
