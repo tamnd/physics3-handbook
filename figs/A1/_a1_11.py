@@ -171,3 +171,101 @@ def gnomonic(ra: float, dec: float, ra0: float, dec0: float):
 # The SDSS slice (data/A1/sdss-slice): galaxies of the SDSS DR18 within 1.25 degrees of the equator (almeida2023).
 def sdss() -> list[dict]:
     return rows(os.path.join(DATA, "sdss-slice", "extract", "sdss-slice.csv"))
+
+
+# A1 chapter 11, sections 04 to 07 (part B) -----------------------------------------------------------------------
+# Slipher's and Hubble's tables (data/A1/hubble1929), the same 24 objects in Cosmicflows-4 and the galaxies of CF4
+# with a SN Ia distance (data/A1/cf4-hubble, tully2023), the values of H0 since 1927 (data/A1/h0-2022), the SDSS
+# galaxies of lab:hub-sdss (data/A1/sdss-galaxies) and the light curves of the Carnegie Supernova Project
+# (data/A1/csp-snia, krisciunas2017).
+#
+# The fits of the Hubble law are those of the sim hubblefit (sims/A1/hubblefit), read from its output files
+# sims/A1/hubblefit/out/fits.csv, summary.json and residuals-<set>.csv. fit_origin() repeats its plain fit, a straight
+# line through the origin, so that the figures can check the output against the data.
+
+MPC_KM = 3.0857e19           # km in a megaparsec
+YR_S = 3.15576e7             # s in a (Julian) year
+C_KMS = 299792.458           # km/s, the speed of light
+H_ALPHA = 656.28             # nm, H-alpha in air (sec:spc-doppler); the vacuum value is 656.46
+SIM = os.path.join(ROOT, "sims", "A1", "hubblefit", "out")
+
+
+def hubble_time(h0: float) -> float:
+    """The Hubble time 1/H0 in billions of years, for H0 in km/s/Mpc."""
+    return MPC_KM / h0 / YR_S / 1e9
+
+
+def fit_origin(d, v):
+    """The plain fit of hubblefit, v = H d through the origin: H = sum(d v) / sum(d^2), with the error
+    s / sqrt(sum(d^2)), s^2 = sum(res^2) / (n - 1): (H, error, s)."""
+    d, v = np.asarray(d, float), np.asarray(v, float)
+    h = float((d * v).sum() / (d * d).sum())
+    s = math.sqrt(float(((v - h * d) ** 2).sum()) / (len(d) - 1))
+    return h, s / math.sqrt(float((d * d).sum())), s
+
+
+def sim_fit(name: str, method: str, corrected: bool = False) -> dict:
+    """The row of hubblefit's fits.csv for the set `name` and the method (plain or weighted): n, h, sigma_h, chi2,
+    dof, rms_kms, pec_kms, hubble_time_gyr."""
+    for r in rows(os.path.join(SIM, "fits.csv")):
+        if r["set"] == name and r["method"] == method and r["corrected"] == str(corrected).lower():
+            return r
+    raise KeyError((name, method, corrected))
+
+
+def sim_solar(name: str = "solar_hubble1929") -> dict:
+    """Hubble's fit with the motion of the Sun, v = K d + X cos a cos d + Y sin a cos d + Z sin d, from hubblefit's
+    summary.json: k, x, y, z, sigma (of the four), speed_kms, rms_kms."""
+    import json
+    with open(os.path.join(SIM, "summary.json"), encoding="utf-8") as fh:
+        return json.load(fh)[name]
+
+
+def sim_residuals(name: str) -> list[dict]:
+    """hubblefit's residuals-<name>.csv: name, d_mpc, e_d_mpc, v_kms, e_v_kms, v_fit_kms, residual_kms, pull."""
+    return rows(os.path.join(SIM, f"residuals-{name}.csv"))
+
+
+def slipher() -> list[dict]:
+    """Slipher's 25 spiral nebulae (Table I of slipher1917): ngc and v_kms."""
+    return rows(os.path.join(DATA, "hubble1929", "extract", "slipher1917.csv"))
+
+
+def hubble() -> list[dict]:
+    """Hubble's 24 objects (Table 1 of hubble1929): object, r_mpc, v_kms and the magnitudes."""
+    return rows(os.path.join(DATA, "hubble1929", "extract", "hubble1929.csv"))
+
+
+def hubble_cf4() -> list[dict]:
+    """The same 24 objects in Cosmicflows-4: object, pgc, d_mpc, e_d_mpc, methods, ra_deg, dec_deg."""
+    return rows(os.path.join(DATA, "cf4-hubble", "extract", "hubble1929-cf4.csv"))
+
+
+def cf4_snia() -> list[dict]:
+    """The 988 galaxies of CF4 with a SN Ia distance below 400 Mpc: vcmb, d_mpc, e_d_mpc."""
+    return rows(os.path.join(DATA, "cf4-hubble", "extract", "cf4-snia.csv"))
+
+
+def cf4_methods() -> list[dict]:
+    """The range of distance of each method of CF4: method, n, d_min, d_p05, d_med, d_p95, d_max (Mpc)."""
+    return rows(os.path.join(DATA, "cf4-hubble", "extract", "cf4-methods.csv"))
+
+
+def h0_values() -> list[dict]:
+    """The values of H0 since 1927 (data/A1/h0-2022): year, h0, err, kind (ladder or cmb), ref."""
+    return rows(os.path.join(DATA, "h0-2022", "extract", "h0.csv"))
+
+
+def lab_galaxies() -> list[dict]:
+    """The 11 SDSS galaxies of lab:hub-sdss: name, z_sdss, d_mpc, e_d_mpc, plate, mjd, fiber, ..."""
+    return rows(os.path.join(DATA, "sdss-galaxies", "extract", "galaxies.csv"))
+
+
+def csp() -> list[dict]:
+    """The 11 normal SNe Ia of data/A1/csp-snia: sn, z, dm15_b, s_bv, bmax, bv_max."""
+    return rows(os.path.join(DATA, "csp-snia", "extract", "snia.csv"))
+
+
+def csp_nights() -> list[dict]:
+    """The B and V magnitudes of the 11 SNe Ia night by night: sn, t_days (from B maximum), b, v."""
+    return rows(os.path.join(DATA, "csp-snia", "extract", "snia-bv.csv"))

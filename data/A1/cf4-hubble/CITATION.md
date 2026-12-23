@@ -2,7 +2,7 @@
 
 ## The distances
 
-R. B. Tully, C. Kourkchi, H. M. Courtois et al., "Cosmicflows-4", The Astrophysical Journal 944, 94 (2023), doi:10.3847/1538-4357/ac94d8. The tables are in VizieR as J/ApJ/944/94 (doi:10.26093/cds/vizier.19440094), read from the mirror at <https://vizier.cfa.harvard.edu/>. Table 2 gives the distance modulus of each galaxy from all its methods (DM) and from each method on its own; table "groups" gives the distance modulus of each group of galaxies (DMzp). The supernova scale of Cosmicflows-4 is tied to its own zero point, from Cepheids and the tip of the red giant branch, so the Hubble constant that these distances give depends on that zero point.
+R. B. Tully, E. Kourkchi, H. M. Courtois et al., "Cosmicflows-4", The Astrophysical Journal 944, 94 (2023), doi:10.3847/1538-4357/ac94d8. The tables are in VizieR as J/ApJ/944/94 (doi:10.26093/cds/vizier.19440094), read from the mirror at <https://vizier.cfa.harvard.edu/>. Table 2 gives the distance modulus of each galaxy from all its methods (DM) and from each method on its own; table "groups" gives the distance modulus of each group of galaxies (DMzp). The supernova scale of Cosmicflows-4 is tied to its own zero point, from Cepheids and the tip of the red giant branch, so the Hubble constant that these distances give depends on that zero point.
 
 The PGC numbers of the galaxies that are not in table 2 come from HyperLEDA, VizieR catalogue VII/237 (G. Paturel et al., "HYPERLEDA. I. Identification and designation of galaxies", Astronomy and Astrophysics 412, 45-55 (2003)).
 

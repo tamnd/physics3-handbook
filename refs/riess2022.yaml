@@ -1,0 +1,13 @@
+key: riess2022
+type: article
+authors: [Adam G. Riess, Wenlong Yuan, Lucas M. Macri et al.]
+title: "A comprehensive measurement of the local value of the Hubble constant with 1 km/s/Mpc uncertainty from the Hubble Space Telescope and the SH0ES team"
+journal: The Astrophysical Journal Letters
+volume: 934
+number: 1
+year: 2022
+pages: L7
+doi: 10.3847/2041-8213/ac5c5b
+url: https://arxiv.org/abs/2112.04510
+open: true
+note: The ladder of parallaxes, Cepheids and 42 type Ia supernovae gives 73.04 ± 1.04 km/s/Mpc (abstract), 5 standard deviations from the value of Planck.
