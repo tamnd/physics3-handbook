@@ -175,3 +175,17 @@ def bead_lam(m):
 
 
 assert [round(bead_lam(m), 5) for m in (0.5, 1.0, 2.0, 10.0)] == [1.18083, 1.11603, 1.06807, 1.01593]
+
+
+def up_axis(c, f, xat, ticks, name="x", unit="cm", over=0.2):
+    """A vertical axis alone, at x = xat of the frame f, with its ticks, their numbers and its name: for a chain
+    drawn with the height up the page."""
+    from phb.figlib import style
+
+    y0, y1 = f.yr
+    top = f(xat, y1) + (0, over)
+    c.path([f(xat, y0), top], color="ink", width=style.AXIS, arrow="->")
+    for t in ticks:
+        c.tick(f(xat, t), (1, 0))
+        c.label(f(xat, t), f"{t:g}", pos="left", size="footnotesize", gap=2.6, tick=True)
+    c.label(top, f"{name}\\;(\\mathrm{{{unit}}})" if unit else name, pos="right", gap=4)
