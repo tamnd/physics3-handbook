@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/summary.md
-source_hash: "4638aff9"
+source_hash: "1880b80a"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ reviewed_by: ""
 - Năng lượng của các mode cộng được với nhau, vì các số hạng chéo của động năng là tích phân chồng có trọng số.
 - Mode ứng với giá trị riêng thứ $n$ có $n - 1$ không điểm bên trong. Trên sợi xích, các không điểm dồn về phía đầu dưới, nơi sóng chạy chậm.
 - Mọi dạng đều là tổng các mode, với $c_n = \int w f X_n\,\mathrm{d}x/N_n$ và chuẩn $N_n = \int w X_n^2\,\mathrm{d}x$. Với mỗi số mode, các hệ số này cho sai số bình phương trung bình nhỏ nhất.
-- Sợi xích buông ra từ dạng nghiêng thẳng giữ \qty{95.68}{\percent} năng lượng trong mode 1. Một mode để lại \qty{0.73}{\percent} bình phương trung bình, nhưng trong năng lượng các mode cao có trọng số lớn hơn.
+- Sợi xích buông ra từ dạng nghiêng thẳng giữ \qty{95.68}{\%} năng lượng trong mode 1. Một mode để lại \qty{0.73}{\%} bình phương trung bình, nhưng trong năng lượng các mode cao có trọng số lớn hơn.
 - Các mode là đầy đủ: sai số bình phương trung bình của các tổng riêng tiến tới không với mọi dạng có $\int w f^2\,\mathrm{d}x$ hữu hạn.
 - Thương Rayleigh $R[Y] = \int(pY'^2 + qY^2)\,\mathrm{d}x/\int wY^2\,\mathrm{d}x$ của mọi dạng thử triệt tiêu ở các đầu bị giữ thì không nhỏ hơn $\lambda_1$. Sai số của nó là vô cùng bé bậc hai theo sai số của dạng.
-- Dạng thử thẳng cho sợi xích, tức thanh cứng, cho $\lambda_1 L \le 1{,}5$, và \qty{0.6826}{Hz} so với \qty{0.6701}{Hz}. Dạng thử $(1 - u)(1 - 0{,}39u)$ cho $1{,}44603$, chỉ cao hơn \qty{0.016}{\percent}.
+- Dạng thử thẳng cho sợi xích, tức thanh cứng, cho $\lambda_1 L \le 1{,}5$, và \qty{0.6826}{Hz} so với \qty{0.6701}{Hz}. Dạng thử $(1 - u)(1 - 0{,}39u)$ cho $1{,}44603$, chỉ cao hơn \qty{0.016}{\%}.

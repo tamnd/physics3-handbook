@@ -34,12 +34,12 @@ Stop the sum after $N$ terms. How good is the sum, and could other numbers in pl
 $$ E_N = \int_a^b w\,\Bigl(f - \sum_{n=1}^{N} b_n X_n\Bigr)^2\,\mathrm{d}x = \int_a^b w\,f^2\,\mathrm{d}x - \sum_{n=1}^{N} c_n^2 N_n + \sum_{n=1}^{N} \bigl(b_n - c_n\bigr)^2 N_n . $$ {#eq:stl-error}
 The last sum is never negative, and it is zero only when every $b_n = c_n$. So the coefficients of @eq:stl-coefficients give the least mean-square error that $N$ modes can give. Adding a mode never spoils the earlier coefficients, and it can only lower the error. Since $E_N \ge 0$, the squares $c_n^2 N_n$ add up to at most $\int w f^2\,\mathrm{d}x$, which is Bessel's inequality.
 
-For the tilt, $\int f^2\,\mathrm{d}u = 1/3$. The first mode carries $c_1^2 N_1 = 0.33088$ of it, so one mode leaves an error of \qty{0.7342}{\percent} of the mean square. Two modes leave \qty{0.0556}{\percent} and three leave \qty{0.0098}{\percent}.
+For the tilt, $\int f^2\,\mathrm{d}u = 1/3$. The first mode carries $c_1^2 N_1 = 0.33088$ of it, so one mode leaves an error of \qty{0.7342}{\%} of the mean square. Two modes leave \qty{0.0556}{\%} and three leave \qty{0.0098}{\%}.
 
-The energy tells the same story with more weight on the high modes. A mode holds the energy $\tfrac{1}{2}\omega_n^2 c_n^2 N_n$ times the mass per length, and by @sec:stl-eigen the energies of the modes add. With $\omega_n^2 \propto z_n$, the first mode holds \qty{95.68}{\percent} of the energy of the tilt, the second \qty{3.45}{\percent} and the third \qty{0.57}{\percent} (@fig:stl-energy). A kink or a sharp corner in $f$ puts more energy into the high modes, because the factor $\omega_n^2$ grows faster than the coefficients fall.
+The energy tells the same story with more weight on the high modes. A mode holds the energy $\tfrac{1}{2}\omega_n^2 c_n^2 N_n$ times the mass per length, and by @sec:stl-eigen the energies of the modes add. With $\omega_n^2 \propto z_n$, the first mode holds \qty{95.68}{\%} of the energy of the tilt, the second \qty{3.45}{\%} and the third \qty{0.57}{\%} (@fig:stl-energy). A kink or a sharp corner in $f$ puts more energy into the high modes, because the factor $\omega_n^2$ grows faster than the coefficients fall.
 
 ::: figure fig:stl-energy {fig=f4-08-energy width=1}
-How the tilt of @fig:stl-expansion shares out among the modes of the chain. (a) The share of the energy in modes 1 to 5, \qty{95.68}{\percent}, \qty{3.45}{\percent}, \qty{0.57}{\percent}, \qty{0.17}{\percent} and \qty{0.06}{\percent}, on a log scale. (b) The mean-square error left after $N$ modes, as a share of the mean square of $f$ (accent), from \qty{0.73}{\percent} at $N = 1$ down to \qty{0.001}{\percent} at $N = 5$.
+How the tilt of @fig:stl-expansion shares out among the modes of the chain. (a) The share of the energy in modes 1 to 5, \qty{95.68}{\%}, \qty{3.45}{\%}, \qty{0.57}{\%}, \qty{0.17}{\%} and \qty{0.06}{\%}, on a log scale. (b) The mean-square error left after $N$ modes, as a share of the mean square of $f$ (accent), from \qty{0.73}{\%} at $N = 1$ down to \qty{0.001}{\%} at $N = 5$.
 :::
 
 ## Completeness
@@ -49,5 +49,5 @@ Does the error go to zero as $N$ grows? For every Sturm-Liouville problem on a f
 ::: check chk:stl-expansion
 1. Why can you find $c_3$ of the tilt without finding $c_1$ and $c_2$ first?
 2. A shape is made of mode 2 and nothing else, $f = X_2$. What are its coefficients $c_n$, and what is $E_1$?
-3. After one mode the mean-square error of the tilt is \qty{0.73}{\percent}, but the energy left out is \qty{4.3}{\percent}. Why are the two different?
+3. After one mode the mean-square error of the tilt is \qty{0.73}{\%}, but the energy left out is \qty{4.3}{\%}. Why are the two different?
 :::

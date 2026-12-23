@@ -1,7 +1,7 @@
 ---
 title: Khai triển theo các mode
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/03-stl-expansion.md
-source_hash: "77788aba"
+source_hash: "0aaecd88"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,12 +38,12 @@ Dừng tổng sau $N$ số hạng. Tổng ấy tốt tới đâu, và liệu nh�
 $$ E_N = \int_a^b w\,\Bigl(f - \sum_{n=1}^{N} b_n X_n\Bigr)^2\,\mathrm{d}x = \int_a^b w\,f^2\,\mathrm{d}x - \sum_{n=1}^{N} c_n^2 N_n + \sum_{n=1}^{N} \bigl(b_n - c_n\bigr)^2 N_n . $$ {#eq:stl-error}
 Tổng cuối không bao giờ âm, và nó chỉ bằng không khi mọi $b_n = c_n$. Vậy các hệ số của @eq:stl-coefficients cho sai số bình phương trung bình nhỏ nhất mà $N$ mode có thể cho. Thêm một mode không bao giờ làm hỏng các hệ số trước, và chỉ có thể làm sai số giảm. Vì $E_N \ge 0$, tổng các bình phương $c_n^2 N_n$ không vượt quá $\int w f^2\,\mathrm{d}x$, đó là bất đẳng thức Bessel.
 
-Với sợi xích nghiêng, $\int f^2\,\mathrm{d}u = 1/3$. Mode thứ nhất mang $c_1^2 N_1 = 0{,}33088$ trong số đó, nên một mode để lại sai số \qty{0.7342}{\percent} của bình phương trung bình. Hai mode để lại \qty{0.0556}{\percent}, còn ba mode để lại \qty{0.0098}{\percent}.
+Với sợi xích nghiêng, $\int f^2\,\mathrm{d}u = 1/3$. Mode thứ nhất mang $c_1^2 N_1 = 0{,}33088$ trong số đó, nên một mode để lại sai số \qty{0.7342}{\%} của bình phương trung bình. Hai mode để lại \qty{0.0556}{\%}, còn ba mode để lại \qty{0.0098}{\%}.
 
-Năng lượng cho cùng kết luận, nhưng đặt trọng số lớn hơn lên các mode cao. Một mode giữ năng lượng $\tfrac{1}{2}\omega_n^2 c_n^2 N_n$ nhân với khối lượng trên đơn vị chiều dài, và theo @sec:stl-eigen năng lượng của các mode cộng được với nhau. Vì $\omega_n^2 \propto z_n$, mode thứ nhất giữ \qty{95.68}{\percent} năng lượng của sợi xích nghiêng, mode thứ hai \qty{3.45}{\percent} và mode thứ ba \qty{0.57}{\percent} (@fig:stl-energy). Một chỗ gãy khúc hay một góc nhọn trong $f$ đẩy thêm năng lượng vào các mode cao, vì thừa số $\omega_n^2$ tăng nhanh hơn tốc độ giảm của các hệ số.
+Năng lượng cho cùng kết luận, nhưng đặt trọng số lớn hơn lên các mode cao. Một mode giữ năng lượng $\tfrac{1}{2}\omega_n^2 c_n^2 N_n$ nhân với khối lượng trên đơn vị chiều dài, và theo @sec:stl-eigen năng lượng của các mode cộng được với nhau. Vì $\omega_n^2 \propto z_n$, mode thứ nhất giữ \qty{95.68}{\%} năng lượng của sợi xích nghiêng, mode thứ hai \qty{3.45}{\%} và mode thứ ba \qty{0.57}{\%} (@fig:stl-energy). Một chỗ gãy khúc hay một góc nhọn trong $f$ đẩy thêm năng lượng vào các mode cao, vì thừa số $\omega_n^2$ tăng nhanh hơn tốc độ giảm của các hệ số.
 
 ::: figure fig:stl-energy {fig=f4-08-energy width=1}
-Cách sợi xích nghiêng của @fig:stl-expansion chia cho các mode của sợi xích. (a) Phần năng lượng trong các mode 1 tới 5, \qty{95.68}{\percent}, \qty{3.45}{\percent}, \qty{0.57}{\percent}, \qty{0.17}{\percent} và \qty{0.06}{\percent}, theo thang logarit. (b) Sai số bình phương trung bình còn lại sau $N$ mode, tính theo phần của bình phương trung bình của $f$ (màu nhấn), từ \qty{0.73}{\percent} khi $N = 1$ xuống \qty{0.001}{\percent} khi $N = 5$.
+Cách sợi xích nghiêng của @fig:stl-expansion chia cho các mode của sợi xích. (a) Phần năng lượng trong các mode 1 tới 5, \qty{95.68}{\%}, \qty{3.45}{\%}, \qty{0.57}{\%}, \qty{0.17}{\%} và \qty{0.06}{\%}, theo thang logarit. (b) Sai số bình phương trung bình còn lại sau $N$ mode, tính theo phần của bình phương trung bình của $f$ (màu nhấn), từ \qty{0.73}{\%} khi $N = 1$ xuống \qty{0.001}{\%} khi $N = 5$.
 :::
 
 ## Tính đầy đủ
@@ -53,5 +53,5 @@ Sai số có tiến tới không khi $N$ tăng không? Với mọi bài toán St
 ::: check chk:stl-expansion
 1. Vì sao có thể tìm $c_3$ của sợi xích nghiêng mà không phải tìm $c_1$ và $c_2$ trước?
 2. Một dạng chỉ gồm mode 2, $f = X_2$. Các hệ số $c_n$ của nó là gì, và $E_1$ bằng bao nhiêu?
-3. Sau một mode, sai số bình phương trung bình của sợi xích nghiêng là \qty{0.73}{\percent}, nhưng phần năng lượng bị bỏ sót là \qty{4.3}{\percent}. Vì sao hai con số khác nhau?
+3. Sau một mode, sai số bình phương trung bình của sợi xích nghiêng là \qty{0.73}{\%}, nhưng phần năng lượng bị bỏ sót là \qty{4.3}{\%}. Vì sao hai con số khác nhau?
 :::

@@ -11,7 +11,7 @@ title: Summary
 - The energies of the modes add, because the cross terms of the kinetic energy are weighted overlaps.
 - The mode with the $n$th eigenvalue has $n - 1$ zeros inside. On the chain they crowd toward the lower end, where the waves are slow.
 - Any shape is a sum of modes, with $c_n = \int w f X_n\,\mathrm{d}x/N_n$ and the norm $N_n = \int w X_n^2\,\mathrm{d}x$. These coefficients give the least mean-square error for each number of modes.
-- A chain let go from a straight tilt holds \qty{95.68}{\percent} of its energy in mode 1. One mode leaves \qty{0.73}{\percent} of the mean square, but the energy counts the high modes more.
+- A chain let go from a straight tilt holds \qty{95.68}{\%} of its energy in mode 1. One mode leaves \qty{0.73}{\%} of the mean square, but the energy counts the high modes more.
 - The modes are complete: the mean-square error of the partial sums goes to zero for every shape with a finite $\int w f^2\,\mathrm{d}x$.
 - The Rayleigh quotient $R[Y] = \int(pY'^2 + qY^2)\,\mathrm{d}x/\int wY^2\,\mathrm{d}x$ of any trial that vanishes at the held ends is at least $\lambda_1$. Its error is of the second order in the error of the shape.
-- The straight trial for the chain gives $\lambda_1 L \le 1.5$, the stiff rod, and \qty{0.6826}{Hz} against \qty{0.6701}{Hz}. The trial $(1 - u)(1 - 0.39u)$ gives $1.44603$, only \qty{0.016}{\percent} high.
+- The straight trial for the chain gives $\lambda_1 L \le 1.5$, the stiff rod, and \qty{0.6826}{Hz} against \qty{0.6701}{Hz}. The trial $(1 - u)(1 - 0.39u)$ gives $1.44603$, only \qty{0.016}{\%} high.

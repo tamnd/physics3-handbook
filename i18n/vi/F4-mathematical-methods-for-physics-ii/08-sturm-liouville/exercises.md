@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/exercises.md
-source_hash: "80a9b077"
+source_hash: "dead5396"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,7 +55,7 @@ Sợi dây của @ex:stl-two-densities được kéo lệch \qty{5}{mm} tại ch
 :::
 
 ::: figure fig:stl-exr-knot-pluck {fig=f4-08-exr-knot-pluck width=0.8}
-Sợi dây có hai mật độ bị kéo lệch tại chỗ nối, như trong @exr:stl-knot-pluck. (a) Dạng lúc đầu (màu nhấn) và tổng hai mode đầu (nét đứt). (b) Phần năng lượng trong các mode 1 tới 5: \qty{73.0}{\percent}, \qty{13.9}{\percent}, $0$, \qty{4.0}{\percent} và \qty{2.3}{\percent}.
+Sợi dây có hai mật độ bị kéo lệch tại chỗ nối, như trong @exr:stl-knot-pluck. (a) Dạng lúc đầu (màu nhấn) và tổng hai mode đầu (nét đứt). (b) Phần năng lượng trong các mode 1 tới 5: \qty{73.0}{\%}, \qty{13.9}{\%}, $0$, \qty{4.0}{\%} và \qty{2.3}{\%}.
 :::
 
 ## Thương Rayleigh

@@ -51,7 +51,7 @@ The string of @ex:stl-two-densities is pulled aside \qty{5}{mm} at the knot and 
 :::
 
 ::: figure fig:stl-exr-knot-pluck {fig=f4-08-exr-knot-pluck width=0.8}
-The string of two densities pulled aside at the knot, as in @exr:stl-knot-pluck. (a) The start (accent) and the sum of the first two modes (dashed). (b) The share of the energy in modes 1 to 5, \qty{73.0}{\percent}, \qty{13.9}{\percent}, $0$, \qty{4.0}{\percent} and \qty{2.3}{\percent}.
+The string of two densities pulled aside at the knot, as in @exr:stl-knot-pluck. (a) The start (accent) and the sum of the first two modes (dashed). (b) The share of the energy in modes 1 to 5, \qty{73.0}{\%}, \qty{13.9}{\%}, $0$, \qty{4.0}{\%} and \qty{2.3}{\%}.
 :::
 
 ## The Rayleigh quotient

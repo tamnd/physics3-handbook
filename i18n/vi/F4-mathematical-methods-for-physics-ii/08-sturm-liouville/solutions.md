@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/solutions.md
-source_hash: "bd7f3a4c"
+source_hash: "1e934db8"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ reviewed_by: ""
 ::: answer chk:stl-expansion
 1. Mỗi hệ số là tích phân chồng của hình dạng với mode tương ứng, chia cho chuẩn của mode đó. Các mode khác bị loại theo @eq:stl-orthogonality.
 2. $c_2 = 1$ và mọi $c_n$ khác bằng $0$. Khi đó $E_1 = \int w f^2\,\mathrm{d}x - c_1^2 N_1 = N_2$, vì mode 1 không nắm được phần nào.
-3. Năng lượng của mode $n$ mang thừa số $\omega_n^2$, tăng theo $z_n$. Mode 2 giữ \qty{0.68}{\percent} trung bình bình phương, và trong năng lượng nó có trọng số lớn gấp $z_2/z_1 = 5{,}27$ lần, nên nó giữ \qty{3.45}{\percent} năng lượng.
+3. Năng lượng của mode $n$ mang thừa số $\omega_n^2$, tăng theo $z_n$. Mode 2 giữ \qty{0.68}{\%} trung bình bình phương, và trong năng lượng nó có trọng số lớn gấp $z_2/z_1 = 5{,}27$ lần, nên nó giữ \qty{3.45}{\%} năng lượng.
 :::
 
 ::: answer chk:stl-rayleigh
@@ -57,15 +57,15 @@ reviewed_by: ""
 :::
 
 ::: answer exr:stl-chain-series
-(a) $0{,}02045$ và $-0{,}02246$. (b) $1{,}4477$, cao hơn \qty{0.13}{\percent}. (c) $1{,}4467$, cao hơn \qty{0.06}{\percent}. (d) \qty{0.5472}{Hz}.
+(a) $0{,}02045$ và $-0{,}02246$. (b) $1{,}4477$, cao hơn \qty{0.13}{\%}. (c) $1{,}4467$, cao hơn \qty{0.06}{\%}. (d) \qty{0.5472}{Hz}.
 :::
 
 ::: solution exr:stl-chain-series
 (a) Tại $z = 1{,}4$ các số hạng là $1$, $-1{,}4$, $0{,}49$, $-0{,}07622$ và $0{,}00667$, có tổng $0{,}02045$. Tại $z = 1{,}5$ chúng là $1$, $-1{,}5$, $0{,}5625$, $-0{,}09375$ và $0{,}00879$, có tổng $-0{,}02246$.
 
-(b) Đường thẳng cắt không tại $z = 1{,}4 + 0{,}1\times0{,}02045/(0{,}02045 + 0{,}02246) = 1{,}4477$, cao hơn $1{,}4458$ \qty{0.13}{\percent}.
+(b) Đường thẳng cắt không tại $z = 1{,}4 + 0{,}1\times0{,}02045/(0{,}02045 + 0{,}02246) = 1{,}4477$, cao hơn $1{,}4458$ \qty{0.13}{\%}.
 
-(c) Với các tổng đầy đủ, $z = 1{,}4 + 0{,}1\times0{,}02009/0{,}04306 = 1{,}4467$, cao hơn \qty{0.06}{\percent}. Phần sai lệch còn lại đến từ độ cong của $S$ giữa hai điểm, thứ mà đường thẳng bỏ qua.
+(c) Với các tổng đầy đủ, $z = 1{,}4 + 0{,}1\times0{,}02009/0{,}04306 = 1{,}4467$, cao hơn \qty{0.06}{\%}. Phần sai lệch còn lại đến từ độ cong của $S$ giữa hai điểm, thứ mà đường thẳng bỏ qua.
 
 (d) $f_1 = \sqrt{g z_1/L}/(2\pi) = \sqrt{\qty{9.81}{m/s^2}\times1{,}4458/\qty{1.20}{m}}/(2\pi) = \qty{0.5472}{Hz}$.
 :::
@@ -145,7 +145,7 @@ Hai phần triệt tiêu nhau.
 :::
 
 ::: answer exr:stl-tilt-energy
-(a) $\int_0^1 (1 - u)\,u^k\,\mathrm{d}u = 1/\bigl((k + 1)(k + 2)\bigr)$. (b) $0{,}29863$, nên $c_1 = 1{,}1080$. (c) \qty{99.27}{\percent} trung bình bình phương và \qty{95.68}{\percent} năng lượng.
+(a) $\int_0^1 (1 - u)\,u^k\,\mathrm{d}u = 1/\bigl((k + 1)(k + 2)\bigr)$. (b) $0{,}29863$, nên $c_1 = 1{,}1080$. (c) \qty{99.27}{\%} trung bình bình phương và \qty{95.68}{\%} năng lượng.
 :::
 
 ::: solution exr:stl-tilt-energy
@@ -153,11 +153,11 @@ Hai phần triệt tiêu nhau.
 
 (b) Tại $z = 1{,}4458$ các số hạng là $0{,}5$, $-0{,}24097$, $0{,}04355$, $-0{,}00420$, $0{,}00025$ và $-0{,}00001$, có tổng $0{,}29863$. Khi đó $c_1 = 0{,}29863/0{,}26951 = 1{,}1080$.
 
-(c) $c_1^2 N_1/L = 1{,}10802^2\times0{,}26951 = 0{,}33088$, và $\int_0^1 f^2\,\mathrm{d}u = 1/3$, nên phần chiếm là \qty{99.27}{\percent}. Phần năng lượng là $1{,}4458\times0{,}33088/0{,}5 = 0{,}9568$, tức \qty{95.68}{\percent}. Năng lượng của độ nghiêng, $\int_0^1 u\,f'^2\,\mathrm{d}u = 1/2$, là tử số của thương ở @sec:stl-rayleigh.
+(c) $c_1^2 N_1/L = 1{,}10802^2\times0{,}26951 = 0{,}33088$, và $\int_0^1 f^2\,\mathrm{d}u = 1/3$, nên phần chiếm là \qty{99.27}{\%}. Phần năng lượng là $1{,}4458\times0{,}33088/0{,}5 = 0{,}9568$, tức \qty{95.68}{\%}. Năng lượng của độ nghiêng, $\int_0^1 u\,f'^2\,\mathrm{d}u = 1/2$, là tử số của thương ở @sec:stl-rayleigh.
 :::
 
 ::: answer exr:stl-knot-pluck
-(a) Hai lần tích phân từng phần chỉ để lại bước nhảy của $f'$ tại chỗ nối. (b) $c_1 = \qty{4.473}{mm}$. (c) Chỗ nối là nút của mode 3. (d) \qty{73.0}{\percent}.
+(a) Hai lần tích phân từng phần chỉ để lại bước nhảy của $f'$ tại chỗ nối. (b) $c_1 = \qty{4.473}{mm}$. (c) Chỗ nối là nút của mode 3. (d) \qty{73.0}{\%}.
 :::
 
 ::: solution exr:stl-knot-pluck
@@ -167,11 +167,11 @@ Hai phần triệt tiêu nhau.
 
 (c) $X_3(a) = \sin\pi = 0$. Kéo tại một nút thì mode đó không nhận được gì, giống dây đàn ghi ta ở Chương 7.
 
-(d) Độ dốc của $f$ là $\pm 0{,}01$ trên cả hai nửa, nên công là $\tfrac{1}{2}\times\qty{4.0}{N}\times10^{-4}\times\qty{1.0}{m} = \qty{2.0e-4}{J}$. Mode 1 giữ $\tfrac{1}{2}\omega_1^2c_1^2N_1 = \tfrac{1}{2}\times\qty{14602}{s^{-2}}\times(\qty{4.4733e-3}{m})^2\times\qty{1.0e-3}{kg} = \qty{1.461e-4}{J}$, tức \qty{73.0}{\percent}.
+(d) Độ dốc của $f$ là $\pm 0{,}01$ trên cả hai nửa, nên công là $\tfrac{1}{2}\times\qty{4.0}{N}\times10^{-4}\times\qty{1.0}{m} = \qty{2.0e-4}{J}$. Mode 1 giữ $\tfrac{1}{2}\omega_1^2c_1^2N_1 = \tfrac{1}{2}\times\qty{14602}{s^{-2}}\times(\qty{4.4733e-3}{m})^2\times\qty{1.0e-3}{kg} = \qty{1.461e-4}{J}$, tức \qty{73.0}{\%}.
 :::
 
 ::: answer exr:stl-rayleigh-knot
-(a) $R = \qty{15791}{s^{-2}}$, nên $f = \qty{20.00}{Hz}$. (b) Mật độ trung bình là \qty{2.5}{g/m}, và $f_1 = \sqrt{F_\mathrm{T}/\bar\mu}/(2L) = \qty{20.00}{Hz}$. (c) \qty{3.99}{\percent}.
+(a) $R = \qty{15791}{s^{-2}}$, nên $f = \qty{20.00}{Hz}$. (b) Mật độ trung bình là \qty{2.5}{g/m}, và $f_1 = \sqrt{F_\mathrm{T}/\bar\mu}/(2L) = \qty{20.00}{Hz}$. (c) \qty{3.99}{\%}.
 :::
 
 ::: solution exr:stl-rayleigh-knot
@@ -179,7 +179,7 @@ Hai phần triệt tiêu nhau.
 
 (b) Mẫu số bằng $\bar\mu L/2$ với $\bar\mu = \qty{2.5}{g/m}$, nên thương chính là thương của dây đồng chất có mật độ trung bình, với $f_1$ đúng bằng $\sqrt{\qty{4.0}{N}/\qty{2.5e-3}{kg/m}}/(2\times\qty{1.0}{m}) = \qty{20.00}{Hz}$.
 
-(c) $\qty{20.00}{Hz}/\qty{19.232}{Hz} = 1{,}0399$, nên cao hơn \qty{3.99}{\percent}. Hàm sin giữ bướu ở giữa, trong khi mode thật nghiêng về nửa nặng.
+(c) $\qty{20.00}{Hz}/\qty{19.232}{Hz} = 1{,}0399$, nên cao hơn \qty{3.99}{\%}. Hàm sin giữ bướu ở giữa, trong khi mode thật nghiêng về nửa nặng.
 :::
 
 ::: answer exr:stl-trials
@@ -203,7 +203,7 @@ Hai phần triệt tiêu nhau.
 :::
 
 ::: answer exr:stl-bead
-(a) $F_\mathrm{T} = \mu g x + Mg$, và $-M\omega^2X(0) = MgX'(0)$. (b) $RL = (1/2 + m)/(1/3 + m)$. (c) $1{,}2$, $1{,}125$, $1{,}07143$ và $1{,}01613$, cao hơn trong $\lambda$ lần lượt \qty{1.62}{\percent}, \qty{0.80}{\percent}, \qty{0.31}{\percent} và \qty{0.02}{\percent}. (d) Cả hai tiến về $1$, con lắc đơn.
+(a) $F_\mathrm{T} = \mu g x + Mg$, và $-M\omega^2X(0) = MgX'(0)$. (b) $RL = (1/2 + m)/(1/3 + m)$. (c) $1{,}2$, $1{,}125$, $1{,}07143$ và $1{,}01613$, cao hơn trong $\lambda$ lần lượt \qty{1.62}{\%}, \qty{0.80}{\%}, \qty{0.31}{\%} và \qty{0.02}{\%}. (d) Cả hai tiến về $1$, con lắc đơn.
 :::
 
 ::: solution exr:stl-bead
@@ -211,7 +211,7 @@ Hai phần triệt tiêu nhau.
 
 (b) Với $Y = 1 - x/L$, tử số là $\int_0^L (x + mL)/L^2\,\mathrm{d}x = 1/2 + m$, và mẫu số là $L/3 + mL$. Vậy $RL = (1/2 + m)/(1/3 + m)$, bằng $1{,}5$ khi $m = 0$, như trong @ex:stl-rayleigh-chain.
 
-(c) Với $m = 0{,}5$, $1{,}2$ so với $1{,}18083$, cao hơn \qty{1.62}{\percent}. Với $m = 1$, $1{,}125$ so với $1{,}11603$, cao hơn \qty{0.80}{\percent}; trên sợi xích dài \qty{80}{cm} đó là \qty{0.5911}{Hz} so với \qty{0.5888}{Hz}. Với $m = 2$, $1{,}07143$ so với $1{,}06807$, \qty{0.31}{\percent}. Với $m = 10$, $1{,}01613$ so với $1{,}01593$, \qty{0.02}{\percent}.
+(c) Với $m = 0{,}5$, $1{,}2$ so với $1{,}18083$, cao hơn \qty{1.62}{\%}. Với $m = 1$, $1{,}125$ so với $1{,}11603$, cao hơn \qty{0.80}{\%}; trên sợi xích dài \qty{80}{cm} đó là \qty{0.5911}{Hz} so với \qty{0.5888}{Hz}. Với $m = 2$, $1{,}07143$ so với $1{,}06807$, \qty{0.31}{\%}. Với $m = 10$, $1{,}01613$ so với $1{,}01593$, \qty{0.02}{\%}.
 
 (d) Cả hai tiến về $\lambda_1 L = 1$, tức $\omega^2 = g/L$, con lắc đơn. Hạt nặng mang gần hết khối lượng, và trọng lượng của nó giữ lực căng gần như không đổi dọc sợi xích. Khi đó sợi xích treo thẳng trong lúc đung đưa, nên hàm thử thẳng trở thành hình dạng thật.
 :::

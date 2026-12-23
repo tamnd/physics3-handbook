@@ -27,7 +27,7 @@ title: Solutions
 ::: answer chk:stl-expansion
 1. Each coefficient is the overlap of the shape with its own mode, divided by the norm of that mode. The other modes drop out by @eq:stl-orthogonality.
 2. $c_2 = 1$ and every other $c_n = 0$. Then $E_1 = \int w f^2\,\mathrm{d}x - c_1^2 N_1 = N_2$, since mode 1 misses all of it.
-3. The energy of mode $n$ carries the factor $\omega_n^2$, which grows as $z_n$. Mode 2 holds \qty{0.68}{\percent} of the mean square, and $z_2/z_1 = 5.27$ times as much weight in the energy, so it holds \qty{3.45}{\percent} of the energy.
+3. The energy of mode $n$ carries the factor $\omega_n^2$, which grows as $z_n$. Mode 2 holds \qty{0.68}{\%} of the mean square, and $z_2/z_1 = 5.27$ times as much weight in the energy, so it holds \qty{3.45}{\%} of the energy.
 :::
 
 ::: answer chk:stl-rayleigh
@@ -53,15 +53,15 @@ title: Solutions
 :::
 
 ::: answer exr:stl-chain-series
-(a) $0.02045$ and $-0.02246$. (b) $1.4477$, \qty{0.13}{\percent} high. (c) $1.4467$, \qty{0.06}{\percent} high. (d) \qty{0.5472}{Hz}.
+(a) $0.02045$ and $-0.02246$. (b) $1.4477$, \qty{0.13}{\%} high. (c) $1.4467$, \qty{0.06}{\%} high. (d) \qty{0.5472}{Hz}.
 :::
 
 ::: solution exr:stl-chain-series
 (a) At $z = 1.4$ the terms are $1$, $-1.4$, $0.49$, $-0.07622$ and $0.00667$, with the sum $0.02045$. At $z = 1.5$ they are $1$, $-1.5$, $0.5625$, $-0.09375$ and $0.00879$, with the sum $-0.02246$.
 
-(b) The line crosses zero at $z = 1.4 + 0.1\times0.02045/(0.02045 + 0.02246) = 1.4477$, which is \qty{0.13}{\percent} above $1.4458$.
+(b) The line crosses zero at $z = 1.4 + 0.1\times0.02045/(0.02045 + 0.02246) = 1.4477$, which is \qty{0.13}{\%} above $1.4458$.
 
-(c) With the full sums, $z = 1.4 + 0.1\times0.02009/0.04306 = 1.4467$, which is \qty{0.06}{\percent} high. The rest of the miss comes from the curve of $S$ between the two points, which the line ignores.
+(c) With the full sums, $z = 1.4 + 0.1\times0.02009/0.04306 = 1.4467$, which is \qty{0.06}{\%} high. The rest of the miss comes from the curve of $S$ between the two points, which the line ignores.
 
 (d) $f_1 = \sqrt{g z_1/L}/(2\pi) = \sqrt{\qty{9.81}{m/s^2}\times1.4458/\qty{1.20}{m}}/(2\pi) = \qty{0.5472}{Hz}$.
 :::
@@ -141,7 +141,7 @@ They cancel.
 :::
 
 ::: answer exr:stl-tilt-energy
-(a) $\int_0^1 (1 - u)\,u^k\,\mathrm{d}u = 1/\bigl((k + 1)(k + 2)\bigr)$. (b) $0.29863$, so $c_1 = 1.1080$. (c) \qty{99.27}{\percent} of the mean square and \qty{95.68}{\percent} of the energy.
+(a) $\int_0^1 (1 - u)\,u^k\,\mathrm{d}u = 1/\bigl((k + 1)(k + 2)\bigr)$. (b) $0.29863$, so $c_1 = 1.1080$. (c) \qty{99.27}{\%} of the mean square and \qty{95.68}{\%} of the energy.
 :::
 
 ::: solution exr:stl-tilt-energy
@@ -149,11 +149,11 @@ They cancel.
 
 (b) At $z = 1.4458$ the terms are $0.5$, $-0.24097$, $0.04355$, $-0.00420$, $0.00025$ and $-0.00001$, with the sum $0.29863$. Then $c_1 = 0.29863/0.26951 = 1.1080$.
 
-(c) $c_1^2 N_1/L = 1.10802^2\times0.26951 = 0.33088$, and $\int_0^1 f^2\,\mathrm{d}u = 1/3$, so the share is \qty{99.27}{\percent}. The energy share is $1.4458\times0.33088/0.5 = 0.9568$, or \qty{95.68}{\percent}. The energy of the tilt, $\int_0^1 u\,f'^2\,\mathrm{d}u = 1/2$, is the top of the quotient of @sec:stl-rayleigh.
+(c) $c_1^2 N_1/L = 1.10802^2\times0.26951 = 0.33088$, and $\int_0^1 f^2\,\mathrm{d}u = 1/3$, so the share is \qty{99.27}{\%}. The energy share is $1.4458\times0.33088/0.5 = 0.9568$, or \qty{95.68}{\%}. The energy of the tilt, $\int_0^1 u\,f'^2\,\mathrm{d}u = 1/2$, is the top of the quotient of @sec:stl-rayleigh.
 :::
 
 ::: answer exr:stl-knot-pluck
-(a) Two integrations by parts leave only the jump of $f'$ at the knot. (b) $c_1 = \qty{4.473}{mm}$. (c) The knot is a node of mode 3. (d) \qty{73.0}{\percent}.
+(a) Two integrations by parts leave only the jump of $f'$ at the knot. (b) $c_1 = \qty{4.473}{mm}$. (c) The knot is a node of mode 3. (d) \qty{73.0}{\%}.
 :::
 
 ::: solution exr:stl-knot-pluck
@@ -163,11 +163,11 @@ They cancel.
 
 (c) $X_3(a) = \sin\pi = 0$. A pull at a node gives that mode nothing, as on the guitar string of Chapter 7.
 
-(d) The slope of $f$ is $\pm 0.01$ on both halves, so the work is $\tfrac{1}{2}\times\qty{4.0}{N}\times10^{-4}\times\qty{1.0}{m} = \qty{2.0e-4}{J}$. Mode 1 holds $\tfrac{1}{2}\omega_1^2c_1^2N_1 = \tfrac{1}{2}\times\qty{14602}{s^{-2}}\times(\qty{4.4733e-3}{m})^2\times\qty{1.0e-3}{kg} = \qty{1.461e-4}{J}$, which is \qty{73.0}{\percent}.
+(d) The slope of $f$ is $\pm 0.01$ on both halves, so the work is $\tfrac{1}{2}\times\qty{4.0}{N}\times10^{-4}\times\qty{1.0}{m} = \qty{2.0e-4}{J}$. Mode 1 holds $\tfrac{1}{2}\omega_1^2c_1^2N_1 = \tfrac{1}{2}\times\qty{14602}{s^{-2}}\times(\qty{4.4733e-3}{m})^2\times\qty{1.0e-3}{kg} = \qty{1.461e-4}{J}$, which is \qty{73.0}{\%}.
 :::
 
 ::: answer exr:stl-rayleigh-knot
-(a) $R = \qty{15791}{s^{-2}}$, so $f = \qty{20.00}{Hz}$. (b) The mean density is \qty{2.5}{g/m}, and $f_1 = \sqrt{F_\mathrm{T}/\bar\mu}/(2L) = \qty{20.00}{Hz}$. (c) \qty{3.99}{\percent}.
+(a) $R = \qty{15791}{s^{-2}}$, so $f = \qty{20.00}{Hz}$. (b) The mean density is \qty{2.5}{g/m}, and $f_1 = \sqrt{F_\mathrm{T}/\bar\mu}/(2L) = \qty{20.00}{Hz}$. (c) \qty{3.99}{\%}.
 :::
 
 ::: solution exr:stl-rayleigh-knot
@@ -175,7 +175,7 @@ They cancel.
 
 (b) The bottom equals $\bar\mu L/2$ with $\bar\mu = \qty{2.5}{g/m}$, so the quotient is that of a uniform string of the mean density, whose exact $f_1 = \sqrt{\qty{4.0}{N}/\qty{2.5e-3}{kg/m}}/(2\times\qty{1.0}{m}) = \qty{20.00}{Hz}$.
 
-(c) $\qty{20.00}{Hz}/\qty{19.232}{Hz} = 1.0399$, so \qty{3.99}{\percent} high. The sine keeps its hump in the middle, while the true mode leans into the heavy half.
+(c) $\qty{20.00}{Hz}/\qty{19.232}{Hz} = 1.0399$, so \qty{3.99}{\%} high. The sine keeps its hump in the middle, while the true mode leans into the heavy half.
 :::
 
 ::: answer exr:stl-trials
@@ -199,7 +199,7 @@ For (a), the bead has the weight $Mg$ and is pulled sideways by the tension at t
 :::
 
 ::: answer exr:stl-bead
-(a) $F_\mathrm{T} = \mu g x + Mg$, and $-M\omega^2X(0) = MgX'(0)$. (b) $RL = (1/2 + m)/(1/3 + m)$. (c) $1.2$, $1.125$, $1.07143$ and $1.01613$, high in $\lambda$ by \qty{1.62}{\percent}, \qty{0.80}{\percent}, \qty{0.31}{\percent} and \qty{0.02}{\percent}. (d) Both tend to $1$, the simple pendulum.
+(a) $F_\mathrm{T} = \mu g x + Mg$, and $-M\omega^2X(0) = MgX'(0)$. (b) $RL = (1/2 + m)/(1/3 + m)$. (c) $1.2$, $1.125$, $1.07143$ and $1.01613$, high in $\lambda$ by \qty{1.62}{\%}, \qty{0.80}{\%}, \qty{0.31}{\%} and \qty{0.02}{\%}. (d) Both tend to $1$, the simple pendulum.
 :::
 
 ::: solution exr:stl-bead
@@ -207,7 +207,7 @@ For (a), the bead has the weight $Mg$ and is pulled sideways by the tension at t
 
 (b) With $Y = 1 - x/L$, the top is $\int_0^L (x + mL)/L^2\,\mathrm{d}x = 1/2 + m$, and the bottom is $L/3 + mL$. So $RL = (1/2 + m)/(1/3 + m)$, which is $1.5$ for $m = 0$, as in @ex:stl-rayleigh-chain.
 
-(c) For $m = 0.5$, $1.2$ against $1.18083$, \qty{1.62}{\percent} high. For $m = 1$, $1.125$ against $1.11603$, \qty{0.80}{\percent} high; on a chain \qty{80}{cm} long that is \qty{0.5911}{Hz} against \qty{0.5888}{Hz}. For $m = 2$, $1.07143$ against $1.06807$, \qty{0.31}{\percent}. For $m = 10$, $1.01613$ against $1.01593$, \qty{0.02}{\percent}.
+(c) For $m = 0.5$, $1.2$ against $1.18083$, \qty{1.62}{\%} high. For $m = 1$, $1.125$ against $1.11603$, \qty{0.80}{\%} high; on a chain \qty{80}{cm} long that is \qty{0.5911}{Hz} against \qty{0.5888}{Hz}. For $m = 2$, $1.07143$ against $1.06807$, \qty{0.31}{\%}. For $m = 10$, $1.01613$ against $1.01593$, \qty{0.02}{\%}.
 
 (d) Both tend to $\lambda_1 L = 1$, or $\omega^2 = g/L$, the simple pendulum. A heavy bead carries nearly all of the mass, and its weight keeps the tension nearly the same along the chain. The chain then hangs straight as it swings, so the straight trial becomes the true shape.
 :::
