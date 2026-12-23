@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: lực căng và cao độ"
 source: content/B1-physics-of-everyday-things/09-music/06-mus-string-lab.md
-source_hash: "a2a38929"
+source_hash: "4643738a"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một dây guitar dự phòng, một tấm ván và một xô nước có thể 
 @fig:mus-lab-setup cho thấy cách bố trí.
 
 ::: figure fig:mus-lab-setup {fig=b1-09-lab-setup width=1}
-Một tấm ván kẹp vào một cái bàn, nhìn từ bên cạnh. Một dây guitar chạy từ một con vít ở đầu xa, qua hai cây bút chì cách nhau $\qty{600}{mm}$, và qua một con vít thứ hai ở mép bàn, xuống một xô nước. Phần dây giữa hai cây bút chì dao động. Chiếc điện thoại nằm trên tấm ván gần dây. Hình vẽ đúng tỉ lệ, trừ độ rộng của dây.
+Một tấm ván kẹp vào một cái bàn, nhìn từ bên cạnh. Một dây guitar chạy từ một con vít ở đầu xa, qua hai cây bút chì cách nhau $\qty{600}{mm}$. Sau đó nó đi qua một con vít thứ hai ở mép bàn, xuống một xô nước. Phần dây giữa hai cây bút chì dao động. Chiếc điện thoại nằm trên tấm ván gần dây. Hình vẽ đúng tỉ lệ, trừ độ rộng của dây.
 :::
 
 *Cách làm.*
@@ -54,7 +54,7 @@ tức $\qty{1.142(4)}{g/m}$, với độ bất định lấy từ phép khớp. 
 Cao độ của một dây thép dài $\qty{600}{mm}$ theo căn bậc hai của lực căng của nó. Các chấm là năm số đọc mô phỏng, với một tới năm lít nước trong xô. Đường thẳng là đường tốt nhất qua gốc, với hệ số góc $\qty{24.66}{Hz/N^{1/2}}$. Các số đọc là mô phỏng, không phải đo được.
 :::
 
-*Mô hình và giới hạn.* Các số đọc mô phỏng không thể kiểm tra định luật, vì chúng được tạo ra từ nó. Chúng cho thấy phương pháp tìm được $\mu$ tới khoảng 0,3 phần trăm từ các cao độ đọc tới khoảng $\qty{0.6}{Hz}$. Một dây thật thêm các sai số của riêng nó. Dây cọ vào con vít ở chỗ nó gập xuống cái xô, nên lực căng ở phần dao động có thể khác $mg$ một chút; gõ nhẹ tấm ván giúp nó nằm yên. Các cây bút chì tròn làm $L$ bất định khoảng $\qty{1}{mm}$, điều này làm $\mu$ dời 0,3 phần trăm. Độ cứng của sợi dây mảnh này nâng tần số cơ bản của nó lên chưa tới 0,1 phần trăm (@eq:mus-stiff).
+*Mô hình và giới hạn.* Các số đọc mô phỏng không thể kiểm tra định luật, vì chúng được tạo ra từ nó. Chúng cho thấy phương pháp tìm được $\mu$ tới khoảng 0,3 phần trăm từ các cao độ đọc tới khoảng $\qty{0.6}{Hz}$. Một dây thật thêm các sai số của riêng nó. Dây cọ vào con vít ở chỗ nó gập xuống cái xô. Vì vậy lực căng ở phần dao động có thể khác $mg$ một chút; gõ nhẹ tấm ván giúp nó nằm yên. Các cây bút chì tròn làm $L$ bất định khoảng $\qty{1}{mm}$, điều này làm $\mu$ dời 0,3 phần trăm. Độ cứng của sợi dây mảnh này nâng tần số cơ bản của nó lên chưa tới 0,1 phần trăm (@eq:mus-stiff).
 
 *Câu hỏi.* Cái xô phải nặng bao nhiêu để dây kêu nốt A2, ở $\qty{110}{Hz}$? Một cú gảy mạnh có cho cùng cao độ với một cú gảy nhẹ không?
 :::

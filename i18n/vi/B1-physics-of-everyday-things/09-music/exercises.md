@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/09-music/exercises.md
-source_hash: "aca5c7d9"
+source_hash: "5294ccfb"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Hãy dùng bản trích `harmonics.csv` của bộ dữ liệu `instrument-notes
 :::
 
 ::: exercise exr:mus-decay-data (Một nốt guitar tắt nhanh tới đâu) {level=2 kind=data}
-Hãy dùng bản trích `guitar-envelope.csv` của bộ dữ liệu `instrument-notes` [@fritts2026], cũng được vẽ ở @fig:mus-decay. (a) Hãy đọc mức `h1_dB` của tần số cơ bản ở 0,525 s và ở 2,525 s, và tìm tốc độ giảm của nó tính bằng đêxiben mỗi giây. (b) Với tốc độ này, tần số cơ bản cần bao lâu để giảm 60 dB? (c) Hoạ âm thứ hai và thứ ba chạm tới mức nhiễu, ở $-60$ dB, lần đầu vào những lúc nào? Hoạ âm nào kéo dài lâu nhất?
+Hãy dùng bản trích `guitar-envelope.csv` của bộ dữ liệu `instrument-notes` [@fritts2026], cũng được vẽ ở @fig:mus-decay. (a) Hãy đọc mức `h1_dB` của tần số cơ bản ở 0,525 s và ở 2,525 s. Hãy tìm tốc độ giảm của nó tính bằng đêxiben mỗi giây. (b) Với tốc độ này, tần số cơ bản cần bao lâu để giảm 60 dB? (c) Hoạ âm thứ hai và thứ ba chạm tới mức nhiễu, ở $-60$ dB, lần đầu vào những lúc nào? Hoạ âm nào kéo dài lâu nhất?
 :::
 
 ::: exercise exr:mus-phone (Một phổ trên điện thoại) {level=1 kind=data}
@@ -111,7 +111,7 @@ Lấy A3 ở $\qty{220}{Hz}$. (a) Hãy tìm nốt C thăng 4 cách nó một qu�
 :::
 
 ::: exercise exr:mus-comma (Vì sao các quãng năm không bao giờ khép kín) {level=3 kind=derivation}
-(a) Hãy chứng tỏ rằng không chồng nào gồm $p \ge 1$ quãng năm thuần có thể bằng một số nguyên $q$ quãng tám. (b) Mười hai quãng năm thuần vượt bảy quãng tám theo hệ số $(3/2)^{12}/2^7$. Hãy tìm hệ số này, và biểu diễn nó như một phần của một bước của luật bình quân, $2^{1/12}$. (c) Luật bình quân khép kín vòng tròn: mười hai quãng năm của nó, mỗi quãng $2^{7/12}$, tạo thành đúng bảy quãng tám. Hãy chứng tỏ rằng mỗi quãng năm của nó hẹp hơn $3/2$ theo căn bậc mười hai của hệ số ở (b), và so sánh với 0,11 phần trăm của @sec:mus-scales.
+(a) Hãy chứng tỏ rằng không chồng nào gồm $p \ge 1$ quãng năm thuần có thể bằng một số nguyên $q$ quãng tám. (b) Mười hai quãng năm thuần vượt bảy quãng tám theo hệ số $(3/2)^{12}/2^7$. Hãy tìm hệ số này, và biểu diễn nó như một phần của một bước của luật bình quân, $2^{1/12}$. (c) Luật bình quân khép kín vòng tròn: mười hai quãng năm của nó, mỗi quãng $2^{7/12}$, tạo thành đúng bảy quãng tám. Hãy chứng tỏ rằng mỗi quãng năm của nó hẹp hơn $3/2$ theo căn bậc mười hai của hệ số ở (b). Hãy so sánh nó với 0,11 phần trăm của @sec:mus-scales.
 :::
 
 ## Bài thực hành

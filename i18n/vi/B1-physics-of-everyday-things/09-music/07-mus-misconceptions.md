@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về âm thanh và âm nhạc
 source: content/B1-physics-of-everyday-things/09-music/07-mus-misconceptions.md
-source_hash: "7caa91d4"
+source_hash: "d53804d5"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Ai cũng nghe nhạc, và nhiều người chơi nhạc, nên các ý nghĩ về
 :::
 
 ::: misconception mis:mus-air-travels (Âm thanh mang không khí đi theo)
-"Âm thanh của một tiếng hét là không khí bị đẩy từ miệng bạn tới tai tôi." Dãy áp suất truyền đi, còn không khí ở nguyên chỗ (@sec:mus-sound). Trong một cuộc nói chuyện bình thường, mỗi lớp không khí dịch chuyển chưa tới một phần trăm nghìn milimét ở $\qty{1}{kHz}$, và dãy áp suất băng qua một căn phòng với $\qty{343}{m/s}$. Nếu chính không khí đi quãng đường đó, mỗi lời nói sẽ tới nơi như một cơn gió bão.
+"Âm thanh của một tiếng hét là không khí bị đẩy từ miệng bạn tới tai tôi." Dãy áp suất truyền đi, còn không khí ở nguyên chỗ (@sec:mus-sound). Trong một cuộc nói chuyện bình thường, mỗi lớp không khí dịch chuyển chưa tới một phần trăm nghìn milimét ở $\qty{1}{kHz}$. Dãy áp suất băng qua một căn phòng với $\qty{343}{m/s}$. Nếu chính không khí đi quãng đường đó, mỗi lời nói sẽ tới nơi như một cơn gió bão.
 :::
 
 ::: misconception mis:mus-thick-high (Một dây dày hơn kêu cao hơn)

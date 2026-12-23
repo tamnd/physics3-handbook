@@ -11,7 +11,7 @@ Each note of a string or a pipe is a set of harmonics, at whole multiples of its
 Now take E3 at $\qty{165}{Hz}$, in the ratio $3/2$ to A2. Its harmonics are 165, 330, 495, 660 Hz. Every second one lands on every third harmonic of A2, at 330, 660 and 990 Hz. Musicians call this pair a [fifth]{.idx}. D3 at $\qty{146.7}{Hz}$, in the ratio $4/3$, is a [fourth]{.idx}. Its harmonics meet those of A2 at every fourth harmonic of A2, at 440 and 880 Hz. @fig:mus-intervals lines up the four notes. The simpler the ratio, the more of the harmonics coincide, and the smoother the pair sounds.
 
 ::: figure fig:mus-intervals {fig=b1-09-intervals width=1}
-The harmonics of four notes up to $\qty{1000}{Hz}$, each as a row of ticks: A2 at $\qty{110}{Hz}$, and the notes in the ratios $4/3$, $3/2$ and $2$ above it, D3, E3 and A3. A dot marks each harmonic that coincides with a harmonic of A2. The octave shares all its harmonics with A2, the fifth every second one and the fourth every third one.
+The harmonics of four notes up to $\qty{1000}{Hz}$, each as a row of ticks. The notes are A2 at $\qty{110}{Hz}$ and the notes in the ratios $4/3$, $3/2$ and $2$ above it, D3, E3 and A3. A dot marks each harmonic that coincides with a harmonic of A2. The octave shares all its harmonics with A2, the fifth every second one and the fourth every third one.
 :::
 
 ## Beats
@@ -32,7 +32,7 @@ Guitarists tune by beats. Press the low E string at the fifth fret, which should
 
 An old way to build a scale uses fifths only. Start at A and go up a fifth, a factor $3/2$, to E. Go up another fifth to B, and so on. Whenever a note leaves the octave above the start, halve its frequency to bring it back. After twelve fifths you have passed every note of the twelve on a piano, and you are back near A, seven octaves up.
 
-Near, but not on it. Twelve fifths give the factor $(3/2)^{12} = 129.75$, and seven octaves give $2^7 = 128$. The last note comes out 1.36 percent sharp of the A it should match, about a quarter of the step from one fret to the next. @fig:mus-fifths shows the circle of fifths that fails to close. No number of fifths can ever close it. A stack of $p$ fifths equal to $q$ octaves would need $3^p = 2^{p+q}$, an odd number equal to an even one.
+Near, but not on it. Twelve fifths give the factor $(3/2)^{12} = 129.75$, and seven octaves give $2^7 = 128$. The last note comes out 1.36 percent sharp of the A it should match. That is about a quarter of the step from one fret to the next. @fig:mus-fifths shows the circle of fifths that fails to close. No number of fifths can ever close it. A stack of $p$ fifths equal to $q$ octaves would need $3^p = 2^{p+q}$, an odd number equal to an even one.
 
 ::: figure fig:mus-fifths {fig=b1-09-fifths width=0.7}
 The circle of fifths built from the ratio $3/2$. Each step goes up a fifth, and the angle around the circle shows where the note falls within its octave. After twelve steps the circle misses its start, A, by 1.36 percent of the frequency, here drawn to scale as a gap of $\qty{7.0}{°}$.
@@ -60,7 +60,7 @@ $$ f = \qty{110}{Hz} \times 2^{7/12} = \qty{164.81}{Hz} , $$
 the note E3. It is $\qty{0.19}{Hz}$ below the pure fifth. The third harmonic of A2 is at $\qty{330.00}{Hz}$, and the second harmonic of E3 is at $\qty{329.63}{Hz}$. By @eq:mus-beats they beat at $\qty{0.37}{Hz}$, once in 2.7 s. The frequency goes as one over the swinging length, so the length from the fret to the bridge is $\qty{650}{mm} \times 2^{-7/12} = \qty{433.8}{mm}$. The distance from the nut to the fret is then
 $$ \qty{650}{mm} \times (1 - 2^{-7/12}) = \qty{216.2}{mm} $$
 
-*Check.* The fret lies a third of the way along, and $\qty{433.8}{mm}/\qty{650}{mm} = 0.667$ is two thirds, the length that a pure fifth would need, to 0.11 percent. A beat once in about three seconds is a slow waver that few listeners notice, so a fifth on a guitar sounds pure.
+*Check.* The fret lies a third of the way along, and $\qty{433.8}{mm}/\qty{650}{mm} = 0.667$ is two thirds. That is the length that a pure fifth would need, to 0.11 percent. A beat once in about three seconds is a slow waver that few listeners notice, so a fifth on a guitar sounds pure.
 :::
 
 @exr:mus-frets places the first twelve frets in the same way. The twelfth fret halves the length, as a fret for the octave must.

@@ -49,6 +49,6 @@ say:
 # mu = 0.398 g/m needs 27.7 N for A3 at 220 Hz, with the slope 41.8 Hz/N^(1/2).
 checks:
   - in: {F: 19.9}
-    out: {note: A2, k: -24, fn: 110, say: note}
+    out: {f: 109.62165941345893, s: 24.573659359149524, note: A2, k: -24, fn: 110, say: note}
   - in: {F: 27.7, mu: 0.398}
-    out: {note: A3, k: -12, fn: 220}
+    out: {f: 219.84525800003806, s: 41.771225593090456, note: A3, k: -12, fn: 220}

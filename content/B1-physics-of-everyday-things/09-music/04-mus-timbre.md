@@ -13,7 +13,7 @@ A list of the strengths, one for each harmonic, is the [spectrum]{.idx} of the n
 The data set `instrument-notes` holds four real notes, recorded at the University of Iowa [@fritts2026]. A flute, a clarinet, a violin and a guitar each play A4, loud. The program `fetch.py` of the data set takes half a second of each recording. It finds the fundamental and then measures the first twelve harmonics. @fig:mus-spectra shows the four spectra.
 
 ::: figure fig:mus-spectra {fig=b1-09-spectra width=1}
-The spectra of the note A4 on four instruments, from the data set `instrument-notes` [@fritts2026]: (a) a flute, (b) a clarinet, (c) a violin and (d) a guitar. Each bar is the level of one harmonic, in decibels against the strongest harmonic of that note. The measured fundamentals are 444.75, 440.50, 442.50 and $\qty{434.50}{Hz}$.
+The spectra of the note A4 on four instruments, from the data set `instrument-notes` [@fritts2026]. The panels show (a) a flute, (b) a clarinet, (c) a violin and (d) a guitar. Each bar is the level of one harmonic, in decibels against the strongest harmonic of that note. The measured fundamentals are 444.75, 440.50, 442.50 and $\qty{434.50}{Hz}$.
 :::
 
 The four notes share their frequencies, at whole multiples of about $\qty{440}{Hz}$. They differ in the heights of the bars.
@@ -34,14 +34,14 @@ The law holds for a thin, flexible string pulled into a sharp corner, with a sma
 @fig:mus-pluck compares two plucks. At the middle, $\beta = 1/2$, every even mode has a node at the pluck point and is missing. The odd ones fall fast: the third is at $1/9$ of the fundamental, or $-19.1$ dB. Near the bridge, at $\beta = 1/10$, the second harmonic is at $-6.5$ dB and the third at $-10.7$ dB. More of the sound is in the high harmonics, and the note sounds brighter. In the moving version of the figure you can pluck the string at any point and watch the spectrum change.
 
 ::: figure fig:mus-pluck {fig=b1-09-pluck width=1 interactive=mus-string-modes}
-A string plucked (a) at the middle and (b) a tenth of the way from the bridge, drawn at the moment of release, with the levels of its first twelve harmonics against the fundamental, from @eq:mus-pluck. A pluck at the middle has no even harmonics. A pluck near the end has strong high ones, and only its tenth harmonic is missing.
+A string plucked (a) at the middle and (b) a tenth of the way from the bridge, drawn at the moment of release. Each panel also gives the levels of its first twelve harmonics against the fundamental, from @eq:mus-pluck. A pluck at the middle has no even harmonics. A pluck near the end has strong high ones, and only its tenth harmonic is missing.
 :::
 
 The guitar of @fig:mus-spectra plays A4 at the fifth fret, so its string swings over $\qty{487}{mm}$. Its seventh harmonic is weak. A pluck a seventh of the way along, about $\qty{7}{cm}$ from the bridge, would give exactly such a gap. Its other levels do not follow @eq:mus-pluck, though. A finger makes a rounded corner, not a sharp one, and the body of the guitar passes some frequencies better than others. The opening figure of the chapter, @fig:mus-opening, uses a pluck at a fifth, which has no fifth harmonic.
 
 ## The start and the end of a note
 
-A spectrum describes the steady part of a note, but a note also starts and stops. Tap the record button on a phone and pluck a guitar string. The sound jumps up within a few thousandths of a second and then dies away. A flute or a violin starts more slowly. The breath or the bow needs some hundredths of a second to build up the swing, and then it holds the note for as long as the player goes on. The start of a note is its [attack]{.idx}, and the ear uses it, along with the spectrum, to tell instruments apart.
+A spectrum describes the steady part of a note, but a note also starts and stops. Tap the record button on a phone and pluck a guitar string. The sound jumps up within a few thousandths of a second and then dies away. A flute or a violin starts more slowly. The breath or the bow needs some hundredths of a second to build up the swing. Then it holds the note for as long as the player goes on. The start of a note is its [attack]{.idx}, and the ear uses it, along with the spectrum, to tell instruments apart.
 
 @fig:mus-decay follows the first three harmonics of the guitar note after the pluck. In the first 0.3 s the fundamental falls by 13 dB. Then it falls steadily, by about 14 dB each second from 0.5 s to 2.5 s, and is 60 dB down after 3.1 s. The second and the third harmonics die faster and reach the noise of the recording, at $-60$ dB, within 1.3 s. So the note grows darker as it fades.
 

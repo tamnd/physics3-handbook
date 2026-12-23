@@ -85,7 +85,7 @@ Use the extract `harmonics.csv` of the data set `instrument-notes` [@fritts2026]
 :::
 
 ::: exercise exr:mus-decay-data (How fast a guitar note dies) {level=2 kind=data}
-Use the extract `guitar-envelope.csv` of the data set `instrument-notes` [@fritts2026], also drawn in @fig:mus-decay. (a) Read the level `h1_dB` of the fundamental at 0.525 s and at 2.525 s, and find the rate of its fall in decibels each second. (b) At this rate, how long does the fundamental take to fall by 60 dB? (c) At what times do the second and the third harmonics first reach the noise, at $-60$ dB? Which harmonic lasts longest?
+Use the extract `guitar-envelope.csv` of the data set `instrument-notes` [@fritts2026], also drawn in @fig:mus-decay. (a) Read the level `h1_dB` of the fundamental at 0.525 s and at 2.525 s. Find the rate of its fall in decibels each second. (b) At this rate, how long does the fundamental take to fall by 60 dB? (c) At what times do the second and the third harmonics first reach the noise, at $-60$ dB? Which harmonic lasts longest?
 :::
 
 ::: exercise exr:mus-phone (A spectrum on a phone) {level=1 kind=data}
@@ -107,7 +107,7 @@ Take A3 at $\qty{220}{Hz}$. (a) Find C-sharp 4 a pure major third above it, in t
 :::
 
 ::: exercise exr:mus-comma (Why fifths never close) {level=3 kind=derivation}
-(a) Show that no stack of $p \ge 1$ pure fifths can equal a whole number $q$ of octaves. (b) Twelve pure fifths overshoot seven octaves by the factor $(3/2)^{12}/2^7$. Find this factor, and express it as a fraction of one step of equal temperament, $2^{1/12}$. (c) Equal temperament closes the circle: twelve of its fifths, $2^{7/12}$ each, make exactly seven octaves. Show that each of its fifths is narrower than $3/2$ by the twelfth root of the factor of (b), and compare with the 0.11 percent of @sec:mus-scales.
+(a) Show that no stack of $p \ge 1$ pure fifths can equal a whole number $q$ of octaves. (b) Twelve pure fifths overshoot seven octaves by the factor $(3/2)^{12}/2^7$. Find this factor, and express it as a fraction of one step of equal temperament, $2^{1/12}$. (c) Equal temperament closes the circle: twelve of its fifths, $2^{7/12}$ each, make exactly seven octaves. Show that each of its fifths is narrower than $3/2$ by the twelfth root of the factor of (b). Compare it with the 0.11 percent of @sec:mus-scales.
 :::
 
 ## The lab

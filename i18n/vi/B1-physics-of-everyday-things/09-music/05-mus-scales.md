@@ -1,7 +1,7 @@
 ---
 title: Thang âm
 source: content/B1-physics-of-everyday-things/09-music/05-mus-scales.md
-source_hash: "53320f77"
+source_hash: "ee68dfe6"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Mỗi nốt của một dây hay một ống là một tập các hoạ âm, ở
 Giờ lấy E3 ở $\qty{165}{Hz}$, theo tỉ số $3/2$ với A2. Các hoạ âm của nó là 165, 330, 495, 660 Hz. Cứ hoạ âm thứ hai của nó lại trùng với một hoạ âm thứ ba của A2, ở 330, 660 và 990 Hz. Các nhạc sĩ gọi cặp này là một [quãng năm]{.idx}. D3 ở $\qty{146.7}{Hz}$, theo tỉ số $4/3$, là một [quãng bốn]{.idx}. Các hoạ âm của nó gặp các hoạ âm của A2 ở mỗi hoạ âm thứ tư của A2, ở 440 và 880 Hz. @fig:mus-intervals xếp bốn nốt thẳng hàng. Tỉ số càng đơn giản, càng nhiều hoạ âm trùng nhau, và cặp nốt nghe càng êm.
 
 ::: figure fig:mus-intervals {fig=b1-09-intervals width=1}
-Các hoạ âm của bốn nốt tới $\qty{1000}{Hz}$, mỗi nốt là một hàng vạch: A2 ở $\qty{110}{Hz}$, và các nốt theo tỉ số $4/3$, $3/2$ và $2$ phía trên nó, D3, E3 và A3. Một chấm đánh dấu mỗi hoạ âm trùng với một hoạ âm của A2. Quãng tám có chung mọi hoạ âm với A2, quãng năm cứ một trong hai hoạ âm và quãng bốn cứ một trong ba hoạ âm.
+Các hoạ âm của bốn nốt tới $\qty{1000}{Hz}$, mỗi nốt là một hàng vạch. Các nốt là A2 ở $\qty{110}{Hz}$ và các nốt theo tỉ số $4/3$, $3/2$ và $2$ phía trên nó, D3, E3 và A3. Một chấm đánh dấu mỗi hoạ âm trùng với một hoạ âm của A2. Quãng tám có chung mọi hoạ âm với A2, quãng năm cứ một trong hai hoạ âm và quãng bốn cứ một trong ba hoạ âm.
 :::
 
 ## Phách
@@ -36,7 +36,7 @@ Người chơi guitar lên dây bằng phách. Bấm dây E trầm ở phím đ�
 
 Một cách cũ để dựng một thang âm chỉ dùng các quãng năm. Bắt đầu ở A và đi lên một quãng năm, một thừa số $3/2$, tới E. Đi lên một quãng năm nữa tới B, và cứ thế. Mỗi khi một nốt ra khỏi quãng tám phía trên nốt xuất phát, hãy chia đôi tần số của nó để đưa nó về. Sau mười hai quãng năm, bạn đã đi qua mọi nốt trong mười hai nốt trên một cây piano, và bạn trở lại gần A, cao hơn bảy quãng tám.
 
-Gần, nhưng không trúng. Mười hai quãng năm cho thừa số $(3/2)^{12} = 129{,}75$, còn bảy quãng tám cho $2^7 = 128$. Nốt cuối cùng ra cao hơn nốt A mà nó phải khớp 1,36 phần trăm, khoảng một phần tư bước từ một phím đàn tới phím kế tiếp. @fig:mus-fifths cho thấy vòng quãng năm không khép lại được. Không số quãng năm nào có thể khép nó. Một chồng $p$ quãng năm bằng $q$ quãng tám sẽ cần $3^p = 2^{p+q}$, một số lẻ bằng một số chẵn.
+Gần, nhưng không trúng. Mười hai quãng năm cho thừa số $(3/2)^{12} = 129{,}75$, còn bảy quãng tám cho $2^7 = 128$. Nốt cuối cùng ra cao hơn nốt A mà nó phải khớp 1,36 phần trăm. Đó là khoảng một phần tư bước từ một phím đàn tới phím kế tiếp. @fig:mus-fifths cho thấy vòng quãng năm không khép lại được. Không số quãng năm nào có thể khép nó. Một chồng $p$ quãng năm bằng $q$ quãng tám sẽ cần $3^p = 2^{p+q}$, một số lẻ bằng một số chẵn.
 
 ::: figure fig:mus-fifths {fig=b1-09-fifths width=0.7}
 Vòng quãng năm dựng từ tỉ số $3/2$. Mỗi bước đi lên một quãng năm, và góc quanh vòng tròn cho thấy nốt rơi vào đâu trong quãng tám của nó. Sau mười hai bước, vòng tròn lỡ điểm xuất phát, A, 1,36 phần trăm về tần số, ở đây vẽ đúng tỉ lệ thành một khe $\qty{7.0}{°}$.
@@ -64,7 +64,7 @@ $$ f = \qty{110}{Hz} \times 2^{7/12} = \qty{164.81}{Hz} , $$
 là nốt E3. Nó thấp hơn quãng năm thuần $\qty{0.19}{Hz}$. Hoạ âm thứ ba của A2 ở $\qty{330.00}{Hz}$, và hoạ âm thứ hai của E3 ở $\qty{329.63}{Hz}$. Theo @eq:mus-beats, chúng tạo phách với tần số $\qty{0.37}{Hz}$, một lần trong 2,7 s. Tần số tỉ lệ nghịch với chiều dài dao động, nên chiều dài từ phím đàn tới ngựa đàn là $\qty{650}{mm} \times 2^{-7/12} = \qty{433.8}{mm}$. Khi đó khoảng cách từ lược đàn tới phím đàn là
 $$ \qty{650}{mm} \times (1 - 2^{-7/12}) = \qty{216.2}{mm} $$
 
-*Kiểm tra.* Phím đàn nằm ở một phần ba chiều dài, và $\qty{433.8}{mm}/\qty{650}{mm} = 0{,}667$ là hai phần ba, chiều dài mà một quãng năm thuần cần, sai khác 0,11 phần trăm. Một phách khoảng ba giây một lần là một sự chập chờn chậm mà ít người nghe nhận ra, nên một quãng năm trên guitar nghe thuần.
+*Kiểm tra.* Phím đàn nằm ở một phần ba chiều dài, và $\qty{433.8}{mm}/\qty{650}{mm} = 0{,}667$ là hai phần ba. Đó là chiều dài mà một quãng năm thuần cần, sai khác 0,11 phần trăm. Một phách khoảng ba giây một lần là một sự chập chờn chậm mà ít người nghe nhận ra, nên một quãng năm trên guitar nghe thuần.
 :::
 
 @exr:mus-frets đặt mười hai phím đàn đầu tiên theo cùng cách. Phím đàn thứ mười hai chia đôi chiều dài, như một phím cho quãng tám phải làm.

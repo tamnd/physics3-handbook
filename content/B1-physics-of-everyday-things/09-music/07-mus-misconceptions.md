@@ -9,7 +9,7 @@ Everyone listens to music, and many people play it, so ideas about sound are eve
 :::
 
 ::: misconception mis:mus-air-travels (Sound carries the air along)
-"The sound of a shout is air pushed from your mouth to my ear." The pattern of pressure travels, and the air stays where it is (@sec:mus-sound). In a normal talk each layer of air moves by less than a hundred-thousandth of a millimetre at $\qty{1}{kHz}$, and the pattern crosses a room at $\qty{343}{m/s}$. If the air itself made that trip, every word would arrive as a gale.
+"The sound of a shout is air pushed from your mouth to my ear." The pattern of pressure travels, and the air stays where it is (@sec:mus-sound). In a normal talk each layer of air moves by less than a hundred-thousandth of a millimetre at $\qty{1}{kHz}$. The pattern crosses a room at $\qty{343}{m/s}$. If the air itself made that trip, every word would arrive as a gale.
 :::
 
 ::: misconception mis:mus-thick-high (A thicker string sounds higher)

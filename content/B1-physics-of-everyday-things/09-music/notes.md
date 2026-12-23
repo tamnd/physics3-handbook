@@ -22,7 +22,7 @@ title: Notes
 - **The speed of sound.** Cramer gives the speed of sound in real air as a formula [@cramer1993]. It takes in the temperature, the pressure, the humidity and the carbon dioxide. The data set `speed-of-sound-air` of M2 is computed from it.
 - **Instruments.** Fletcher and Rossing is the standard book on the physics of musical instruments [@fletcher1998]. It treats the stiff string, the guitar, pipes with their end corrections, the flute and the clarinet.
 - **Helmholtz.** *On the Sensations of Tone* is long but still readable, and free [@helmholtz1885]. Its first part describes the resonators and how Helmholtz used them. Its later parts treat beats and the building of scales.
-- **Recorded notes.** The University of Iowa Musical Instrument Samples are free recordings of single notes on many instruments, made in a room without echoes [@fritts2026]. The data set `instrument-notes` measures four of them. Download others and compare their spectra.
+- **Recorded notes.** The University of Iowa Musical Instrument Samples are free recordings of single notes on many instruments [@fritts2026]. They were made in a room without echoes. The data set `instrument-notes` measures four of them. Download others and compare their spectra.
 
 ## Model limits
 

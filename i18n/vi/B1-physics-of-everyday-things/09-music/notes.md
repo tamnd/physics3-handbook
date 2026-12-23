@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/B1-physics-of-everyday-things/09-music/notes.md
-source_hash: "740c6437"
+source_hash: "a532f818"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ reviewed_by: ""
 - **Tốc độ âm thanh.** Cramer cho tốc độ âm thanh trong không khí thật dưới dạng một công thức [@cramer1993]. Nó tính tới nhiệt độ, áp suất, độ ẩm và khí cacbon điôxit. Bộ dữ liệu `speed-of-sound-air` của M2 được tính từ công thức đó.
 - **Nhạc cụ.** Fletcher và Rossing là cuốn sách chuẩn về vật lí của nhạc cụ [@fletcher1998]. Nó bàn về dây cứng, guitar, ống với hiệu chỉnh đầu ống, sáo và clarinet.
 - **Helmholtz.** *On the Sensations of Tone* dài nhưng vẫn dễ đọc, và miễn phí [@helmholtz1885]. Phần đầu của nó mô tả các bình cộng hưởng và cách Helmholtz dùng chúng. Các phần sau của nó bàn về phách và cách dựng các thang âm.
-- **Các nốt được thu âm.** Bộ mẫu nhạc cụ của Đại học Iowa (University of Iowa Musical Instrument Samples) là các bản thu miễn phí của từng nốt đơn trên nhiều nhạc cụ, được thu trong một phòng không có tiếng vọng [@fritts2026]. Bộ dữ liệu `instrument-notes` đo bốn bản thu trong đó. Hãy tải các bản khác về và so sánh phổ của chúng.
+- **Các nốt được thu âm.** Bộ mẫu nhạc cụ của Đại học Iowa (University of Iowa Musical Instrument Samples) là các bản thu miễn phí của từng nốt đơn trên nhiều nhạc cụ [@fritts2026]. Chúng được thu trong một phòng không có tiếng vọng. Bộ dữ liệu `instrument-notes` đo bốn bản thu trong đó. Hãy tải các bản khác về và so sánh phổ của chúng.
 
 ## Giới hạn của mô hình
 

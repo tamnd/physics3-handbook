@@ -1,7 +1,7 @@
 ---
 title: Âm sắc
 source: content/B1-physics-of-everyday-things/09-music/04-mus-timbre.md
-source_hash: "9833a7f6"
+source_hash: "9b6b135b"
 translator: agent
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ Một danh sách các độ mạnh, mỗi độ mạnh cho một hoạ âm, là 
 Bộ dữ liệu `instrument-notes` chứa bốn nốt thật, thu âm ở Đại học Iowa [@fritts2026]. Một cây sáo, một cây clarinet, một cây violin và một cây guitar, mỗi cây chơi nốt A4, to. Chương trình `fetch.py` của bộ dữ liệu lấy nửa giây của mỗi bản thu. Nó tìm tần số cơ bản rồi đo mười hai hoạ âm đầu tiên. @fig:mus-spectra cho thấy bốn phổ.
 
 ::: figure fig:mus-spectra {fig=b1-09-spectra width=1}
-Phổ của nốt A4 trên bốn nhạc cụ, từ bộ dữ liệu `instrument-notes` [@fritts2026]: (a) sáo, (b) clarinet, (c) violin và (d) guitar. Mỗi cột là mức của một hoạ âm, tính bằng đêxiben so với hoạ âm mạnh nhất của nốt đó. Các tần số cơ bản đo được là 444,75; 440,50; 442,50 và $\qty{434.50}{Hz}$.
+Phổ của nốt A4 trên bốn nhạc cụ, từ bộ dữ liệu `instrument-notes` [@fritts2026]. Các ô cho thấy (a) sáo, (b) clarinet, (c) violin và (d) guitar. Mỗi cột là mức của một hoạ âm, tính bằng đêxiben so với hoạ âm mạnh nhất của nốt đó. Các tần số cơ bản đo được là 444,75; 440,50; 442,50 và $\qty{434.50}{Hz}$.
 :::
 
 Bốn nốt có chung các tần số, ở các bội nguyên của khoảng $\qty{440}{Hz}$. Chúng khác nhau ở độ cao của các cột.
@@ -38,14 +38,14 @@ $$ b_n = \frac{2h}{n^2\pi^2\beta(1 - \beta)}\,\sin(n\pi\beta) . $$ {#eq:mus-pluc
 @fig:mus-pluck so sánh hai cú gảy. Ở giữa dây, $\beta = 1/2$, mọi mode chẵn có một nút ở điểm gảy và vắng mặt. Các mode lẻ giảm nhanh: mode thứ ba có biên độ bằng $1/9$ biên độ của tần số cơ bản, tức $-19{,}1$ dB. Gần ngựa đàn, ở $\beta = 1/10$, hoạ âm thứ hai ở $-6{,}5$ dB và hoạ âm thứ ba ở $-10{,}7$ dB. Phần lớn hơn của âm nằm ở các hoạ âm cao, và nốt nghe sáng hơn. Trong bản động của hình, bạn có thể gảy dây ở bất kì điểm nào và xem phổ thay đổi.
 
 ::: figure fig:mus-pluck {fig=b1-09-pluck width=1 interactive=mus-string-modes}
-Một dây được gảy (a) ở giữa và (b) ở một phần mười chiều dài tính từ ngựa đàn, vẽ ở lúc thả ra, với mức của mười hai hoạ âm đầu tiên so với tần số cơ bản, từ @eq:mus-pluck. Một cú gảy ở giữa không có hoạ âm chẵn. Một cú gảy gần đầu dây có các hoạ âm cao mạnh, và chỉ hoạ âm thứ mười của nó vắng mặt.
+Một dây được gảy (a) ở giữa và (b) ở một phần mười chiều dài tính từ ngựa đàn, vẽ ở lúc thả ra. Mỗi ô cũng cho mức của mười hai hoạ âm đầu tiên so với tần số cơ bản, từ @eq:mus-pluck. Một cú gảy ở giữa không có hoạ âm chẵn. Một cú gảy gần đầu dây có các hoạ âm cao mạnh, và chỉ hoạ âm thứ mười của nó vắng mặt.
 :::
 
 Cây guitar của @fig:mus-spectra chơi A4 ở phím đàn thứ năm, nên dây của nó dao động trên $\qty{487}{mm}$. Hoạ âm thứ bảy của nó yếu. Một cú gảy ở một phần bảy chiều dài, cách ngựa đàn khoảng $\qty{7}{cm}$, sẽ cho đúng một chỗ hụt như thế. Tuy vậy, các mức khác của nó không theo @eq:mus-pluck. Một ngón tay tạo một góc tròn chứ không nhọn, và thân đàn truyền một số tần số tốt hơn các tần số khác. Hình mở đầu chương, @fig:mus-opening, dùng một cú gảy ở một phần năm, không có hoạ âm thứ năm.
 
 ## Lúc bắt đầu và lúc kết thúc của một nốt
 
-Một phổ mô tả phần ổn định của một nốt, nhưng một nốt còn bắt đầu và dừng lại. Bấm nút ghi âm trên điện thoại và gảy một dây guitar. Âm vọt lên trong vài phần nghìn giây rồi tắt dần. Sáo hay violin bắt đầu chậm hơn. Hơi thổi hay cây vĩ cần vài phần trăm giây để dựng nên dao động, rồi nó giữ nốt chừng nào người chơi còn tiếp tục. Lúc bắt đầu của một nốt là [phần khởi âm]{.idx} của nó, và tai dùng nó, cùng với phổ, để phân biệt các nhạc cụ.
+Một phổ mô tả phần ổn định của một nốt, nhưng một nốt còn bắt đầu và dừng lại. Bấm nút ghi âm trên điện thoại và gảy một dây guitar. Âm vọt lên trong vài phần nghìn giây rồi tắt dần. Sáo hay violin bắt đầu chậm hơn. Hơi thổi hay cây vĩ cần vài phần trăm giây để dựng nên dao động. Sau đó nó giữ nốt chừng nào người chơi còn tiếp tục. Lúc bắt đầu của một nốt là [phần khởi âm]{.idx} của nó, và tai dùng nó, cùng với phổ, để phân biệt các nhạc cụ.
 
 @fig:mus-decay theo dõi ba hoạ âm đầu tiên của nốt guitar sau cú gảy. Trong 0,3 s đầu tiên, tần số cơ bản giảm 13 dB. Rồi nó giảm đều, khoảng 14 dB mỗi giây từ 0,5 s tới 2,5 s, và thấp hơn 60 dB sau 3,1 s. Hoạ âm thứ hai và thứ ba tắt nhanh hơn và chạm tới nhiễu của bản thu, ở $-60$ dB, trong vòng 1,3 s. Vậy nốt tối dần khi nó tắt.
 

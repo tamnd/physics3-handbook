@@ -16,7 +16,7 @@ Wear safety glasses, and keep your face out of the line of the string. A string 
 @fig:mus-lab-setup shows the setup.
 
 ::: figure fig:mus-lab-setup {fig=b1-09-lab-setup width=1}
-A plank clamped to a table, seen from the side. A guitar string runs from a screw at the far end, over two pencils $\qty{600}{mm}$ apart, and over a second screw at the edge of the table, down to a bucket of water. The part between the pencils swings. The phone lies on the plank near the string. The drawing is to scale, except for the width of the string.
+A plank clamped to a table, seen from the side. A guitar string runs from a screw at the far end, over two pencils $\qty{600}{mm}$ apart. It then passes over a second screw at the edge of the table, down to a bucket of water. The part between the pencils swings. The phone lies on the plank near the string. The drawing is to scale, except for the width of the string.
 :::
 
 *Method.*
@@ -50,7 +50,7 @@ or $\qty{1.142(4)}{g/m}$, with the uncertainty from the fit. The width of the wi
 The pitch of a steel string $\qty{600}{mm}$ long against the square root of its tension. The dots are five simulated readings, for one to five litres of water in the bucket. The line is the best line through zero, with the slope $\qty{24.66}{Hz/N^{1/2}}$. The readings are simulated, not measured.
 :::
 
-*Model and limits.* The simulated readings cannot test the law, because they were made from it. They show that the method finds $\mu$ to about 0.3 percent from pitches read to about $\qty{0.6}{Hz}$. A real string adds errors of its own. The string rubs on the screw where it bends down to the bucket, so the tension in the swinging part can differ a little from $mg$; tapping the plank lets it settle. The round pencils make $L$ uncertain by about $\qty{1}{mm}$, which moves $\mu$ by 0.3 percent. The stiffness of this thin wire raises its fundamental by less than 0.1 percent (@eq:mus-stiff).
+*Model and limits.* The simulated readings cannot test the law, because they were made from it. They show that the method finds $\mu$ to about 0.3 percent from pitches read to about $\qty{0.6}{Hz}$. A real string adds errors of its own. The string rubs on the screw where it bends down to the bucket. So the tension in the swinging part can differ a little from $mg$; tapping the plank lets it settle. The round pencils make $L$ uncertain by about $\qty{1}{mm}$, which moves $\mu$ by 0.3 percent. The stiffness of this thin wire raises its fundamental by less than 0.1 percent (@eq:mus-stiff).
 
 *Questions.* How much must the bucket weigh for the string to sound A2, at $\qty{110}{Hz}$? Does a hard pluck give the same pitch as a gentle one?
 :::
