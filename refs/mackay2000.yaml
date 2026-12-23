@@ -1,0 +1,13 @@
+key: mackay2000
+type: article
+authors: [R. J. MacKay, R. W. Oldford]
+title: "Scientific Method, Statistical Method and the Speed of Light"
+journal: Statistical Science
+volume: 15
+number: 3
+year: 2000
+doi: 10.1214/ss/1009212817
+url: https://sas.uwaterloo.ca/~rwoldfor/papers/sci-method/paperrev.pdf
+accessed: 2026-12-23
+open: true
+note: Reads Michelson's study of 1879 as a model statistical investigation. The open file is the Waterloo working paper 2000-02; the page numbers cited are those of the working paper. The volume, issue and DOI are from the Project Euclid address; the published version was not read. It gives a 95 percent interval of 299852.3 ± 15.7 km/s in air and finds no reason in the paper for the large error.

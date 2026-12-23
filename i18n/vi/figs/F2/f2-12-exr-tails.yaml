@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-12-exr-tails.py in Vietnamese.
+'$\text{constants}$': '$\text{hằng số}$'
+'$\text{normal}$': '$\text{luật chuẩn}$'
+'A plot of the chance of a disagreement larger than z against z from 0 to 10, on a scale of powers of ten from 10 to the minus 24 up to 1. Five dots, labelled constants, lie at 0.42, 0.22, 0.14, 0.078 and 0.029 for z equal to 1, 2, 3, 5 and 10; they fall slowly. A curve labelled normal starts at 1 and falls to 10 to the minus 23 at z equal to 10.': 'Một đồ thị xác suất của một chênh lệch lớn hơn z theo z từ 0 đến 10, trên thang lũy thừa của mười từ 10 mũ trừ 24 đến 1. Năm chấm, có nhãn hằng số, nằm ở 0,42, 0,22, 0,14, 0,078 và 0,029 khi z bằng 1, 2, 3, 5 và 10; chúng giảm chậm. Một đường cong có nhãn luật chuẩn bắt đầu ở 1 và giảm đến 10 mũ trừ 23 khi z bằng 10.'
