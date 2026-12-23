@@ -94,7 +94,7 @@ By @eq:bhr-rm, $R_\mathrm{He} = R_\infty/(1 + m_\mathrm{e}/m_\alpha) = \qty{1.09
 
 ## Positronium
 
-The lightest possible nucleus is a positron, the antiparticle of the electron (@sec:xry-pair-production). An electron and a positron can bind to an atom, positronium, with $M = m_\mathrm{e}$ and $\mu = m_\mathrm{e}/2$. Its constant is $R_\infty/2$, so its ground state lies at $\qty{-6.803}{eV}$ and its line from $n = 2$ to 1 at $\qty{243.005}{nm}$. Martin Deutsch found positronium in 1951 by stopping positrons in a gas [@deutsch1951]. It lives less than a microsecond before the two particles annihilate into gamma rays.
+The lightest possible nucleus is a positron, the antiparticle of the electron (@sec:xry-pair-production). An electron and a positron can bind into an atom, positronium, with $M = m_\mathrm{e}$ and $\mu = m_\mathrm{e}/2$. Its constant is $R_\infty/2$, so its ground state lies at $\qty{-6.803}{eV}$ and its line from $n = 2$ to 1 at $\qty{243.005}{nm}$. Martin Deutsch found positronium in 1951 by stopping positrons in a gas [@deutsch1951]. It lives less than a microsecond before the two particles annihilate into gamma rays.
 
 ::: check chk:bhr-reduced-mass
 1. Show that the angular momentum of the electron and the proton about their centre of mass is $\mu rv$.

@@ -74,6 +74,6 @@ The model left two clues for its successor. The condition $L = n\hbar$ is a stan
 
 ::: check chk:bhr-limits
 1. Find the wavelength of the Lyman-alpha line of Li²⁺, from $n = 2$ to $n = 1$.
-2. In which ion with one electron does the first orbit move at a tenth of the speed of light?
+2. In which ion with one electron does the electron of the first orbit move at a tenth of the speed of light?
 3. Why does the ring of @ex:bhr-helium-ring use the charge $1.75e$, and not $2e$ or $e$?
 :::

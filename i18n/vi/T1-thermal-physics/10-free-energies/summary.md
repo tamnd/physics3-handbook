@@ -1,7 +1,7 @@
 ---
 title: "Tóm tắt"
 source: content/T1-thermal-physics/10-free-energies/summary.md
-source_hash: "323b2311"
+source_hash: "baadc9f2"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,6 +15,10 @@ reviewed_by: ""
 - Một quá trình ở nhiệt độ và áp suất không đổi chỉ tự chạy nếu $\Delta G = \Delta H - T\,\Delta S \le 0$. Nước đá nhận năng lượng khi tan, thế mà trên \qty{0}{°C} thì $G$ của nó vẫn giảm. Ở điểm nóng chảy, nước đá và nước có cùng năng lượng Gibbs.
 - $U$, $H$, $F$ và $G$ là bốn thế nhiệt động. Mỗi thế chứa mọi điều có thể biết về một chất khí, nếu được viết theo hai biến của riêng nó: $S$ và $V$; $S$ và $p$; $T$ và $V$; hoặc $T$ và $p$.
 - Phép biến đổi Legendre đổi một biến lấy độ dốc đi với nó. $F$ ở nhiệt độ $T$ là độ cao mà tiếp tuyến có độ dốc $T$ của đường cong $U(S)$ cắt trục. Không có thông tin nào mất đi, và biến đổi thêm lần nữa thì $U$ trở lại.
+- Viên pin giữ hai nửa của phản ứng cách xa nhau, nên electron phải đi qua dây dẫn. Điện áp lúc nghỉ của nó là suất điện động $\mathcal{E}$, và $\Delta G = -zF_\mathrm{c}\mathcal{E}$. Các chất định ra điện áp, còn kích cỡ định ra viên pin dùng được bao lâu. Với kẽm và mangan đioxit, các bảng số cho \qty{1.41}{V}.
+- Viên pin làm việc chậm cho công $-\Delta G$ và nhận nhiệt lượng $T\,\Delta S$ của căn phòng. Nếu entropy của phản ứng giảm thì nhiệt lượng này đi ra. Độ dốc của điện áp theo nhiệt độ là $\Delta S/(zF_\mathrm{c})$.
+- Trong căn phòng \qty{25}{°C}, pin nhiên liệu hiđro có thể biến 0,83 nhiệt của phản ứng thành công. Muốn được như thế, động cơ cần một vật nóng ở \qty{1750}{K}. Mỗi bên có giới hạn riêng, và cả hai giới hạn đều đến từ nguyên lí thứ hai.
+- Trong thí nghiệm mô phỏng, viên pin AA cho điện trở \qty{10}{Ω} một công \qty{11.2}{kJ}, bằng \qty{85}{\%} của $-\Delta G$ tính theo bảng số. Một phần của số còn lại bị dòng điện làm mất ngay trong pin. Phóng chậm hơn thì mất ít hơn.
 
 ## Kí hiệu
 
@@ -27,3 +31,8 @@ reviewed_by: ""
 | $F$ | năng lượng Helmholtz, $U - TS$ | @sec:fre-helmholtz |
 | $G$ | năng lượng Gibbs, $H - TS$ | @sec:fre-gibbs |
 | $g(m)$ | biến đổi Legendre của hàm $f(x)$, với độ dốc $m$ | @sec:fre-gibbs |
+| $F_\mathrm{c}$ | hằng số Faraday, điện tích của một mol electron | @sec:fre-cells |
+| $z$ | số mol electron đi hết vòng cho một mol phản ứng | @sec:fre-cells |
+| $\mathcal{E}$ | suất điện động, tức điện áp lúc nghỉ của pin | @sec:fre-cells |
+| $T_\mathrm{h}$ | nhiệt độ vật nóng của động cơ | @sec:fre-cells |
+| $R$, $r$ | điện trở của tải và điện trở trong của pin | @sec:fre-cell-lab |

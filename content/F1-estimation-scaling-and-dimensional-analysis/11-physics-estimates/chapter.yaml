@@ -1,0 +1,7 @@
+title: Estimation with physics
+budget: 20
+concepts: [bond-number, tates-law, yield-stress, weisskopf-estimate]
+figures: [f1-11-opening, f1-11-drops, f1-11-height, f1-11-skater, f1-11-dropper, f1-11-column, f1-11-peaks, f1-11-round, f1-11-atom, f1-11-iron, f1-11-exr-puddle, f1-11-exr-tate, f1-11-exr-cone, f1-11-exr-pair]
+sims: []
+data: [planet-peaks, nasa-planets]
+sources: [weisskopf1975, tate1864, degennes2004, kittel2005, wikipeaks2026]

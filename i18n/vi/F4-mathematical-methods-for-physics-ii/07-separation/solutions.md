@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/solutions.md
-source_hash: "4043c7b3"
+source_hash: "9d13f2b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -38,6 +38,18 @@ reviewed_by: ""
 1. $f_1 = \qty{420}{m/s}/(2\times\qty{0.65}{m}) = \qty{323.08}{Hz}$, và $f_4 = 4f_1 = \qty{1292.3}{Hz}$.
 2. Tại một nút của mode thứ ba: $L/3$ hoặc $2L/3$.
 3. $E_n$ tỉ lệ với $\omega_n^2 A_n^2$, nên tỉ số là $(1/2)^2\times 2^2 = 1$. Hai năng lượng bằng nhau.
+:::
+
+::: answer chk:sep-plate
+1. Dọc cạnh nóng, hai đầu cạnh, tức hai góc, đều bằng không, và chỉ hàm sin mới trở về không hai lần. Vào trong tấm, giá trị bắt đầu từ $u_0$ và giảm về không một lần, việc mà một hàm $\sinh$ làm được.
+2. \qty{45}{°C}. Mỗi cạnh nóng góp cho tâm \qty{12.5}{K} theo các phép xoay của @ex:sep-square-plate, và hai phần cộng lại.
+3. $(4u_0/\pi)\,e^{-\pi y/a} = \qty{1}{K}$ cho $y = (a/\pi)\ln(200/\pi) = (\qty{0.10}{m}/\pi)\times4{,}1536 = \qty{13.2}{cm}$.
+:::
+
+::: answer chk:sep-rod-lab
+1. $\kappa_1^2 = \qty{27.416}{m^{-2}}$, nên $D = \qty{3.0e-3}{s^{-1}}/(\qty{27.416}{m^{-2}} + \qty{4.0}{m^{-2}}) = \qty{9.549e-5}{m^2/s}$ và $\beta = m^2 D = \qty{3.82e-4}{s^{-1}}$.
+2. Tốc độ đến từ cách các khoảng cách $S_i - T_i$ co lại, còn $m$ đến từ tỉ số giữa các phần vượt dừng. Một độ lệch chung dời $T_\mathrm{a}$, các $S_i$ và các $T_i$ cùng nhau, nên không làm đổi đại lượng nào trong hai.
+3. $m = 0$: không mất nhiệt thì đường dừng nằm ngang, và $\cosh 0 = 1$.
 :::
 
 ## Bài tập
@@ -240,4 +252,106 @@ Vì lúc đầu dây thẳng, các trọng số $A_n$ suy ra từ $u(x, 0) = 0$.
 (c) $E_n = \tfrac{1}{4}\mu L(\omega_n B_n)^2$, cùng dạng với @eq:sep-mode-energy. Chia cho năng lượng cú gõ, bốn mode đầu nhận \qty{0.4519}{\%}, \qty{1.5420}{\%}, \qty{2.6298}{\%} và \qty{3.0768}{\%}. Các phần chỉ cộng lại bằng $1$ khi lấy tổng qua hàng nghìn mode.
 
 (d) Với cú gõ, $E_n$ tỉ lệ với $\sin^2(n\pi d/L)\sin^2(n\pi w/(2L))/n^2$. Khi $nw \ll L$, hàm sin thứ hai gần bằng $n\pi w/(2L)$, và nó khử thừa số $1/n^2$. Vì thế năng lượng không giảm cho tới khi $n$ gần $L/w = 65$, và $E_4/E_1 = 6{,}81$. Với cú gảy, $E_n$ tỉ lệ với $\sin^2(n\pi d/L)/n^2$, giảm nhanh, với $E_2/E_1 = 0{,}854$ và mode đầu chiếm \qty{27.1}{\%} tổng năng lượng. Cú gảy đặt một hình dạng, mà góc nhọn của nó chỉ cần ít mode. Cú gõ đặt một vận tốc trên một dải hẹp, và dải hẹp cần nhiều mode. Mode 8 có nút tại $L/8$ nên không nhận gì trong cả hai trường hợp. Búa đàn piano mềm và rộng chính vì lẽ này: nó giữ năng lượng khỏi các mode cao nhất.
+:::
+
+::: answer exr:sep-plate-centre
+(a) \qty{24.789}{°C}, ấm quá \qty{0.018}{K}. (b) \qty{4.75}{cm}, sâu quá \qty{5}{mm}. (c) Mode thứ ba bằng \qty{0.4}{\%} mode đầu ở \qty{15}{cm} và \qty{9}{\%} ở \qty{4.25}{cm}.
+:::
+
+::: solution exr:sep-plate-centre
+(a) Mode đầu trên đường giữa là $(4u_0/\pi)\sinh\bigl(\pi(b - y)/a\bigr)/\sinh\pi$. Ở $y = \qty{15}{cm}$, giá trị ấy là $\qty{63.662}{K}\times\sinh(\pi/4)/\sinh\pi = \qty{4.789}{K}$, nên điểm ấy ở \qty{24.789}{°C}. Như vậy cao hơn cả chuỗi \qty{0.018}{K}.
+
+(b) Cho mode đầu bằng \qty{30}{K}: $\sinh\bigl(\pi(b - y)/a\bigr) = (30\pi/200)\sinh\pi = 5{,}4422$, nên $\pi(b - y)/a = 2{,}3957$ và $y = \qty{20}{cm} - \qty{15.25}{cm} = \qty{4.75}{cm}$. Cả chuỗi đặt điểm ấy gần cạnh nóng hơn \qty{5}{mm}.
+
+(c) Mode $n$ giảm vào trong tấm gần như theo $e^{-n\pi y/a}$, nên các mode cao tắt nhanh. Theo các thừa số sinh của @eq:sep-plate, mode thứ ba bằng $-0{,}0037$ lần mode đầu ở \qty{15}{cm}, và $-0{,}088$ lần ở \qty{4.25}{cm}. Gần cạnh nóng, các mode cao vẫn còn mang các góc của bậc.
+:::
+
+::: answer exr:sep-plate-opposite
+(a) \qty{45}{°C}. (b) \qty{51.797}{°C}. (c) Ở tâm, \qty{45}{°C}.
+:::
+
+::: solution exr:sep-plate-opposite
+(a) Tấm mới là tổng của hai tấm, mỗi tấm có một cạnh nóng, vì phương trình Laplace tuyến tính và các giá trị trên cạnh cộng được. Theo @ex:sep-square-plate, mỗi tấm góp cho tâm \qty{12.5}{K}, nên tâm cao hơn \qty{20}{°C} là \qty{25}{K}, tức ở \qty{45}{°C}.
+
+(b) Điểm ấy cách một cạnh nóng \qty{5}{cm} và cạnh kia \qty{15}{cm}. Hai tấm cho $\qty{27.026}{K} + \qty{4.771}{K} = \qty{31.797}{K}$, nên điểm ấy ở \qty{51.797}{°C}.
+
+(c) Trên đường giữa nối hai cạnh nóng, $u(y) = f(y) + f(a - y)$, với $f$ là đường giữa của một cạnh nóng. Tổng này đối xứng qua $y = a/2$, còn $f$ giảm ngày càng chậm, nên tổng nhỏ nhất ở giữa. Tấm nguội nhất ở tâm, \qty{45}{°C}, và ấm dần về phía hai cạnh nóng.
+:::
+
+::: answer exr:sep-plate-sine
+(a) $u = u_0\sin(\pi x/a)\sinh\bigl(\pi(b - y)/a\bigr)/\sinh(\pi b/a)$. (b) \qty{9.963}{K}. (c) \qty{24.90}{cm}.
+:::
+
+::: solution exr:sep-plate-sine
+(a) Giá trị trên cạnh đã là mode đầu, nên $c_1 = u_0$ và mọi trọng số khác bằng không. Số hạng $n = 1$ của @eq:sep-plate thoả phương trình Laplace, bằng không trên ba cạnh lạnh, và bằng $u_0\sin(\pi x/a)$ trên cạnh nóng.
+
+(b) Ở tâm, $\sin(\pi/2) = 1$ và $\sinh(\pi/2)/\sinh\pi = 1/\bigl(2\cosh(\pi/2)\bigr)$, nên $u = \qty{50}{K}/(2\times2{,}5092) = \qty{9.963}{K}$. Cạnh dạng bậc của @ex:sep-square-plate cho \qty{12.5}{K}, vì nó ấm tới tận các góc.
+
+(c) Trên dải dài, $u = u_0\,e^{-\pi y/a}$ trên đường giữa, không có mode nào khác. Nó bằng \qty{1}{K} ở $y = (a/\pi)\ln 50 = \qty{6.3662}{cm}\times3{,}9120 = \qty{24.90}{cm}$.
+:::
+
+::: hint exr:sep-strip-closed
+Với $|z| < 1$, tổng các luỹ thừa lẻ là $\sum_{n\ \text{lẻ}} z^n/n = \operatorname{artanh} z = \tfrac{1}{2}\ln\bigl((1 + z)/(1 - z)\bigr)$. Đặt $z = e^{-\eta + \mathrm{i}\theta}$ rồi lấy phần ảo.
+:::
+
+::: answer exr:sep-strip-closed
+(b) \qty{2.7494}{K}, so với \qty{2.7511}{K} của mode đầu. (c) $\eta = 1{,}8427$, nên $y = \qty{11.73}{cm}$. (d) Từ khoảng \qty{11}{cm}, nơi hai đường chênh nhau dưới \qty{1}{\%}.
+:::
+
+::: solution exr:sep-strip-closed
+(a) Với $z = e^{-\eta + \mathrm{i}\theta}$, phần ảo của $z^n$ là $e^{-n\eta}\sin n\theta$, nên chuỗi bằng $(4u_0/\pi)\operatorname{Im}\operatorname{artanh} z$. Phần ảo của $\tfrac{1}{2}\ln w$ bằng nửa góc của $w = (1 + z)/(1 - z)$. Nhân cả tử và mẫu với $1 - \bar z$:
+$$ w = \frac{1 - |z|^2 + z - \bar z}{|1 - z|^2} = \frac{1 - e^{-2\eta} + 2\mathrm{i}\,e^{-\eta}\sin\theta}{|1 - z|^2} . $$
+Phần thực dương khi $\eta > 0$, nên góc bằng $\arctan\bigl(2e^{-\eta}\sin\theta/(1 - e^{-2\eta})\bigr) = \arctan(\sin\theta/\sinh\eta)$. Nửa góc ấy nhân với $4u_0/\pi$ cho dạng đóng. Nó bằng không trên hai cạnh, nơi $\sin\theta = 0$, và tiến tới $(2u_0/\pi)(\pi/2) = u_0$ ở đầu dải, nơi $\sinh\eta \to 0$.
+
+(b) Ở độ sâu một bề rộng, $\eta = \pi$ và $\theta = \pi/2$, nên $u = (\qty{100}{K}/\pi)\arctan(1/\sinh\pi) = \qty{31.831}{K}\times0{,}086374 = \qty{2.7494}{K}$. Mode đầu cho $(\qty{200}{K}/\pi)\,e^{-\pi} = \qty{2.7511}{K}$, cao hơn \qty{0.06}{\%}.
+
+(c) Điểm \qty{30}{°C} có $u = \qty{10}{K}$, nên $\arctan(1/\sinh\eta) = \pi/10$ và $\sinh\eta = \cot(\pi/10) = 3{,}0777$. Khi đó $\eta = 1{,}8427$ và $y = a\eta/\pi = \qty{11.73}{cm}$, đúng độ sâu mà cả chuỗi đã cho ở @sec:sep-plate.
+
+(d) Trong @fig:sep-exr-strip, đường nét đứt nhập vào đường cong gần \qty{11}{cm}; mode đầu chênh dưới \qty{1}{\%} kể từ \qty{11.14}{cm}. Gần đầu dải nó sai nặng: ở \qty{1}{cm} nó cho \qty{54.41}{K}, cao hơn cả giá trị ở đầu dải, trong khi dạng đóng cho \qty{45.02}{K}.
+:::
+
+::: answer exr:sep-lab-predict
+(a) \qty{43.93}{°C}. (b) $\lambda = \qty{2.094e-3}{s^{-1}}$, nên \qty{477.6}{s}. (c) \qty{837.5}{s}. (d) \qty{43.5}{cm}.
+:::
+
+::: solution exr:sep-lab-predict
+(a) Ở đỉnh $x = L$, nên @eq:sep-lab-steady cho $u = U/\cosh mL$. Với $mL = \qty{3.0303}{m^{-1}}\times\qty{0.45}{m} = 1{,}3636$ và $\cosh 1{,}3636 = 2{,}0831$, phần vượt là $\qty{49.984}{K}/2{,}0831 = \qty{23.995}{K}$, và đỉnh dừng ở \qty{43.93}{°C}.
+
+(b) Giờ $\kappa_1 = \pi/(\qty{0.90}{m}) = \qty{3.4907}{m^{-1}}$ và $\kappa_1^2 = \qty{12.185}{m^{-2}}$. Khi đó $\lambda = \qty{9.799e-5}{m^2/s}\times(\qty{12.185}{m^{-2}} + \qty{9.183}{m^{-2}}) = \qty{2.094e-3}{s^{-1}}$, và các khoảng cách giảm đi $e$ lần trong $1/\lambda = \qty{477.6}{s}$.
+
+(c) Không mất nhiệt thì $\lambda = D\kappa_1^2$, nên $1/\lambda = 1/(\qty{9.799e-5}{m^2/s}\times\qty{12.185}{m^{-2}}) = \qty{837.5}{s}$. Trong thanh dài hơn, độ mất nhiệt chiếm phần lớn hơn của tốc độ, $9{,}183/21{,}368 = \qty{43}{\%}$, so với \qty{25}{\%} ở thanh của bài thực hành.
+
+(d) Phần vượt ở đỉnh bằng nửa $U$ khi $\cosh mL = 2$, nên $mL = 1{,}3170$ và $L = 1{,}3170/\qty{3.0303}{m^{-1}} = \qty{43.5}{cm}$. Thanh ở (a) dài hơn một chút, và đỉnh của nó thấp hơn nửa một chút.
+:::
+
+::: answer exr:sep-lab-noloss
+(a) \qty{1.308e-4}{m^2/s}. (b) \qty{62.52}{°C} và \qty{69.06}{°C}. (c) \qty{57.28}{°C} và \qty{67.46}{°C}. (d) Bốn giá trị dừng giảm theo độ cao và nằm thấp hơn hẳn nhiệt độ nước.
+:::
+
+::: solution exr:sep-lab-noloss
+(a) Không mất nhiệt thì $\lambda = D\kappa_1^2$, nên $D = \qty{3.5864e-3}{s^{-1}}/\qty{27.416}{m^{-2}} = \qty{1.308e-4}{m^2/s}$, cao hơn giá trị sổ tay \qty{34}{\%}.
+
+(b) Mode đầu của @eq:sep-quarter ở đỉnh là $T = \qty{69.92}{°C} - (4/\pi)\times\qty{49.984}{K}\times e^{-\lambda t}$, với hệ số đứng trước \qty{63.642}{K}. Lúc \qty{600}{s}, $e^{-2{,}1518} = 0{,}11627$ và $T = \qty{62.52}{°C}$. Lúc \qty{1200}{s}, $e^{-4{,}3037} = 0{,}013518$ và $T = \qty{69.06}{°C}$. Như vậy cao hơn các số đọc \qty{13.5}{K} và \qty{15.1}{K} (@fig:sep-exr-noloss, nét đứt).
+
+(c) Giờ tốc độ là $\qty{9.79e-5}{m^2/s}\times\qty{27.416}{m^{-2}} = \qty{2.684e-3}{s^{-1}}$ và hệ số đứng trước là \qty{63.662}{K}. Lúc \qty{600}{s}, $e^{-1{,}6104} = 0{,}19981$ và $T = \qty{57.28}{°C}$. Lúc \qty{1200}{s}, $e^{-3{,}2208} = 0{,}039925$ và $T = \qty{67.46}{°C}$. Nó lên chậm hơn mô hình ở (b), nhưng cuối cùng cũng nằm cao hơn các số đọc chừng ấy (nét chấm).
+
+(d) Với lớp xốp lí tưởng, cả bốn cảm biến sẽ dừng ở nhiệt độ nước. Trong lần đo, chúng chững lại ở \qty{62.96}{°C}, \qty{58.23}{°C}, \qty{55.49}{°C} và \qty{54.59}{°C}, càng cao càng thấp. Không mô hình không mất nhiệt nào có đường dừng đi xuống, dù hệ số khuếch tán bằng bao nhiêu. Chỉ hàm cosh của @eq:sep-lab-steady khớp được chúng (màu nhấn).
+:::
+
+::: hint exr:sep-sensor-lag
+Thử $s = S - B\,e^{-\lambda t}$ và tìm $B$. Nghiệm tổng quát cộng thêm $C\,e^{-t/\tau_\mathrm{s}}$.
+:::
+
+::: answer exr:sep-sensor-lag
+(b) Theo thừa số $1{,}0109$, chừng \qty{1.1}{\%}; $\lambda$ và $S$ không đổi. (c) Nó giảm đi $e$ lần sau mỗi \qty{3}{s}, xuống dưới \qty{0.1}{\%} sau \qty{21}{s}. (d) $\tau_\mathrm{s} = \qty{25.3}{s}$.
+:::
+
+::: solution exr:sep-sensor-lag
+(a) Thay $s = S - B\,e^{-\lambda t}$ vào $\tau_\mathrm{s}\,\mathrm{d}s/\mathrm{d}t = T - s$. Vế trái là $\tau_\mathrm{s}\lambda B\,e^{-\lambda t}$ và vế phải là $(B - A)\,e^{-\lambda t}$. Hai vế bằng nhau khi $B(1 - \lambda\tau_\mathrm{s}) = A$, nên $B = A/(1 - \lambda\tau_\mathrm{s})$. Mọi nghiệm khác chỉ khác nghiệm này một số hạng $C\,e^{-t/\tau_\mathrm{s}}$, tức phần ban đầu tắt dần.
+
+(b) $\lambda\tau_\mathrm{s} = \qty{3.5864e-3}{s^{-1}}\times\qty{3}{s} = 0{,}010759$, nên $B/A = 1/0{,}98924 = 1{,}0109$. Phép khớp thấy biên độ lớn quá \qty{1.1}{\%}. Tốc độ trong số mũ và mức $S$ là của thanh, nên độ trễ để nguyên $D$ và $m$.
+
+(c) Số hạng $C\,e^{-t/\tau_\mathrm{s}}$ giảm đi $e$ lần sau mỗi \qty{3}{s}, và xuống dưới \qty{0.1}{\%} giá trị ban đầu sau $\qty{3}{s}\times\ln 1000 = \qty{21}{s}$. Phép khớp của bài thực hành bắt đầu ở \qty{300}{s}, lâu sau đó.
+
+(d) $1/(1 - \lambda\tau_\mathrm{s}) = 1{,}1$ cho $\lambda\tau_\mathrm{s} = 1/11 = 0{,}0909$ và $\tau_\mathrm{s} = 0{,}0909/\qty{3.5864e-3}{s^{-1}} = \qty{25.3}{s}$. Đó là một cảm biến treo trong không khí, không phải một cảm biến dán keo vào kim loại.
 :::

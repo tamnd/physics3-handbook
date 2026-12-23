@@ -1,0 +1,11 @@
+title: Thiên hà và định luật Hubble
+budget: 54
+concepts: [cepheid-variable, period-luminosity-relation, standard-candle, spiral-galaxy, elliptical-galaxy, local-group, galaxy-cluster]
+figures: [a1-11-opening, a1-11-debate, a1-11-andromeda-finder, a1-11-light-curve, a1-11-leavitt, a1-11-pl-gaia, a1-11-andromeda-distance, a1-11-tuning-fork, a1-11-local-group, a1-11-cosmic-web, a1-11-exr-leavitt, a1-11-exr-period, a1-11-exr-local]
+sims: []
+data: [leavitt1912, cepheids-gaia, andromeda-field, local-group, sdss-slice, jwst-smacs0723]
+sources: [trimble1995, fraknoi2022, mcconnachie2012, hubble1929m31, hubble1926, leavitt1912, leavitt1908, vallenari2023, cruzreyes2023, groenewegen2018, carnall2023, esawebb2022smacs, york2000, almeida2023, opik1922, hertzsprung1913, baade1934, carroll2007, templeton2011, hoffleit1991]
+source: content/A1-astronomy/11-galaxies-and-hubble-law/chapter.yaml
+source_hash: "e1e80b55"
+translator: agent:m1ch12
+reviewed_by: ""

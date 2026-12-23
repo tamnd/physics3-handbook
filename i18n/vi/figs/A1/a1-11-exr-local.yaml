@@ -1,0 +1,10 @@
+# The labels of figs/A1/a1-11-exr-local.py in Vietnamese.
+'kpc': 'kpc'
+'LMC, 51': 'LMC: 51'
+'SMC, 64': 'SMC: 64'
+'NGC 6822, 459': 'NGC 6822: 459'
+'Andromeda, 783': 'Andromeda: 783'
+'Triangulum, 809': 'Tam Giác: 809'
+'NGC 3109, 1300': 'NGC 3109: 1300'
+'NGC 300, 2080': 'NGC 300: 2080'
+'A horizontal line with a logarithmic scale of distance from 10 to 3000 kiloparsecs, with ticks at 10, 100 and 1000. Seven dots sit on it, each with its name and its distance in kiloparsecs: the Large Magellanic Cloud at 51 and the Small at 64 close together on the left; NGC 6822 at 459; Andromeda at 783 and Triangulum at 809 nearly on top of each other; NGC 3109 at 1300 and NGC 300 at 2080 on the right. Thin lines lead from the crowded dots up to their names.': 'Một đường nằm ngang với thang lôgarit của khoảng cách từ 10 đến 3000 kiloparsec, có vạch ở 10, 100 và 1000. Bảy chấm nằm trên đó, mỗi chấm có tên và khoảng cách tính bằng kiloparsec: Đám Mây Magellan Lớn ở 51 và Đám Mây Magellan Nhỏ ở 64 sát nhau bên trái; NGC 6822 ở 459; Andromeda ở 783 và Tam Giác ở 809 gần như chồng lên nhau; NGC 3109 ở 1300 và NGC 300 ở 2080 bên phải. Các đường mảnh dẫn từ các chấm dày lên đến tên của chúng.'

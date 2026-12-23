@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/08-bohr-model/solutions.md
-source_hash: "be020701"
+source_hash: "633840ee"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ reviewed_by: ""
 
 ::: answer chk:bhr-limits
 1. Theo @eq:bhr-ions với $Z = 3$ và khối lượng $12786\,m_\mathrm{e}$, photon có $9 \times \frac{3}{4} \times \qty{13.6057}{eV} \times \mu/m_\mathrm{e} = \qty{91.83}{eV}$. Bước sóng của nó là $hc/E = \qty{13.50}{nm}$, trong vùng tử ngoại xa.
-2. Quỹ đạo thứ nhất chuyển động với $v_1 = Z\alpha c$, nên $v_1 = 0{,}1c$ đòi hỏi $Z = 0{,}1/\alpha = 13{,}7$. Không ion nào có điện tích này. Gần nhất là Si¹³⁺, với $Z = 14$ và $v_1 = 0{,}102c$.
+2. Electron trên quỹ đạo thứ nhất chuyển động với $v_1 = Z\alpha c$, nên $v_1 = 0{,}1c$ đòi hỏi $Z = 0{,}1/\alpha = 13{,}7$. Không ion nào có điện tích này. Gần nhất là Si¹³⁺, với $Z = 14$ và $v_1 = 0{,}102c$.
 3. Electron kia nằm ở khoảng cách $2r$, phía bên kia hạt nhân. Nó đẩy ra ngoài với một phần tư lực hút của một điện tích $e$ ở khoảng cách $r$. Vậy lực hút tổng hợp là lực hút của $(2 - \frac{1}{4})e$. Điện tích $2e$ bỏ qua lực đẩy này, còn $e$ đòi hỏi electron kia nằm giữa hạt nhân và electron này.
 :::
 
@@ -191,7 +191,7 @@ Thừa số đầu bằng $\qty{27.211}{eV}$, và $r_\mathrm{p}/a_0 = 1{,}590 \t
 :::
 
 ::: solution exr:bhr-shift-first-order
-(a) Đặt $a = m_\mathrm{e}/m_\mathrm{p}$ và $b = m_\mathrm{e}/m_\mathrm{d}$. Theo @eq:bhr-rm, $R_\mathrm{D}/R_\mathrm{H} = (1 + a)/(1 + b)$, nên $R_\mathrm{D}/R_\mathrm{H} - 1 = (a - b)/(1 + b)$. Khi $b$ nhỏ, thừa số $1/(1 + b)$ gần bằng 1, và tỉ lệ gần bằng $a - b$. (b) Với $a = 1/1836{,}153$ và $b = 1/3670{,}483$, tỉ lệ đúng là $2{,}72099 \times 10^{-4}$ và $a - b = 2{,}72173 \times 10^{-4}$. Hiệu của chúng đúng bằng $(a - b)\,b/(1 + b) = 7{,}41 \times 10^{-8}$. So với tỉ lệ, nó bằng $b/(1 + b) = 2{,}72 \times 10^{-4}$, cỡ $m_\mathrm{e}/m_\mathrm{d}$. Phép gần đúng đúng tới bốn chữ số.
+(a) Đặt $a = m_\mathrm{e}/m_\mathrm{p}$ và $b = m_\mathrm{e}/m_\mathrm{d}$. Theo @eq:bhr-rm, $R_\mathrm{D}/R_\mathrm{H} = (1 + a)/(1 + b)$, nên $R_\mathrm{D}/R_\mathrm{H} - 1 = (a - b)/(1 + b)$. Khi $b$ nhỏ, thừa số $1/(1 + b)$ gần bằng 1, và tỉ lệ gần bằng $a - b$. (b) Với $a = 1/1836{,}153$ và $b = 1/3670{,}483$, tỉ lệ đúng là $2{,}72099 \times 10^{-4}$ và $a - b = 2{,}72173 \times 10^{-4}$. Hiệu của chúng đúng bằng $(a - b)\,b/(1 + b) = 7{,}41 \times 10^{-8}$. So với tỉ lệ đúng, nó bằng $b = 2{,}72 \times 10^{-4}$, tức là $m_\mathrm{e}/m_\mathrm{d}$. Phép gần đúng đúng tới bốn chữ số.
 :::
 
 ::: answer exr:bhr-dd-1s2s
@@ -243,9 +243,9 @@ Thừa số đầu bằng $\qty{27.211}{eV}$, và $r_\mathrm{p}/a_0 = 1{,}590 \t
 :::
 
 ::: answer exr:bhr-lithium-ring
-(a) $2{,}75e$ và $\qty{-205.79}{eV}$. (b) $\qty{83.33}{eV}$. (c) Năng lượng toàn phần đo được là $\qty{-198.09}{eV}$, nên vòng bị liên kết quá mạnh 3,9 phần trăm. Năng lượng ion hoá của nó cao quá 10,2 phần trăm. Cả hai sai số đều nhỏ hơn so với heli.
+(a) $2{,}75e$ và $\qty{-205.79}{eV}$. (b) $\qty{83.33}{eV}$. (c) Năng lượng toàn phần đo được là $\qty{-198.09}{eV}$, nên vòng liên kết mạnh hơn thực tế 3,9 phần trăm. Năng lượng ion hoá của nó cao hơn thực tế 10,2 phần trăm. Cả hai sai số đều nhỏ hơn so với heli.
 :::
 
 ::: solution exr:bhr-lithium-ring
-(a) Như với heli, electron kia triệt tiêu một phần tư điện tích $e$. Mỗi electron cảm nhận $(3 - \frac{1}{4})e = 2{,}75e$. Vòng có năng lượng $-2 \times 2{,}75^2 \times \qty{13.6057}{eV} = \qty{-205.79}{eV}$. (b) Khi một electron rời đi, Li²⁺ còn lại ở trạng thái cơ bản tại $-9 \times \qty{13.6057}{eV} = \qty{-122.45}{eV}$. Vậy vòng cần $\qty{83.33}{eV}$. (c) Hai năng lượng NIST cộng lại được $\qty{198.09}{eV}$, và vòng bị liên kết quá mạnh 3,9 phần trăm, so với 5,5 phần trăm ở heli. Năng lượng ion hoá $\qty{83.33}{eV}$ cao hơn 10,2 phần trăm so với $\qty{75.64}{eV}$, so với 18 phần trăm ở heli. Lực đẩy giữa hai electron chiếm phần nhỏ hơn trong lực hút của một hạt nhân lớn hơn. Vì thế sai số của phỏng đoán về nó ít quan trọng hơn.
+(a) Như với heli, electron kia triệt tiêu một phần tư điện tích $e$. Mỗi electron cảm nhận $(3 - \frac{1}{4})e = 2{,}75e$. Vòng có năng lượng $-2 \times 2{,}75^2 \times \qty{13.6057}{eV} = \qty{-205.79}{eV}$. (b) Khi một electron rời đi, Li²⁺ còn lại ở trạng thái cơ bản tại $-9 \times \qty{13.6057}{eV} = \qty{-122.45}{eV}$. Vậy vòng cần $\qty{83.33}{eV}$. (c) Hai năng lượng NIST cộng lại được $\qty{198.09}{eV}$, và vòng liên kết mạnh hơn thực tế 3,9 phần trăm, so với 5,5 phần trăm ở heli. Năng lượng ion hoá $\qty{83.33}{eV}$ cao hơn 10,2 phần trăm so với $\qty{75.64}{eV}$, so với 18 phần trăm ở heli. Lực đẩy giữa hai electron chiếm phần nhỏ hơn trong lực hút của một hạt nhân lớn hơn. Vì thế sai số của phỏng đoán về nó ít quan trọng hơn.
 :::

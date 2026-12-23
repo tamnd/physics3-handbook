@@ -63,3 +63,61 @@ A stack of $N$ plates of glass, $n = 1.5168$, stands in a beam at normal inciden
 A stack of four glass plates in a beam. Each of the eight surfaces reflects part of the light. Some of the reflected light bounces back toward the sensor and adds to the light that passes. The figure tilts the beam so that the beams stand apart.
 :::
 :::
+
+## Brewster's angle
+
+::: exercise exr:frs-brewster-pairs {level=1 kind=computation}
+(a) Find Brewster's angle for light from water, $n = 1.333$, into glass, $n = 1.517$, and for light from the glass into the water. Show that the two angles add to $90^\circ$. (b) Find Brewster's angle for light from air on diamond, $n = 2.417$. (c) Explain why no angle exists at which a surface reflects no s light.
+:::
+
+::: exercise exr:frs-brewster-proof {level=2 kind=derivation}
+(a) Use Snell's law to show that $\sin\theta_2 = \cos\theta_1$ when $\tan\theta_1 = n_2/n_1$. Then show from @eq:frs-p, without the tangent law, that $r_\mathrm{p} = 0$ at this angle. (b) Show that $t_\mathrm{p} = n_1/n_2$ at Brewster's angle. (c) Use @eq:frs-rt to show that $T_\mathrm{p} = 1$, as it must be.
+:::
+
+::: exercise exr:frs-sunglasses {level=2 kind=context}
+The Sun stands $20^\circ$ above the horizon over a calm lake, $n = 1.3334$, so its light meets the water at $70^\circ$ from the normal, and $\theta_2 = 44.808^\circ$. (a) Find $R_\mathrm{s}$, $R_\mathrm{p}$ and the degree of polarization of the glare. (b) Ideal polarized sunglasses pass the vertical field. What fraction of the glare do they remove? (c) Compare with the glare at Brewster's angle, and say at what height of the Sun the glasses work best.
+:::
+
+::: exercise exr:frs-brewster-window {level=2 kind=computation}
+The window of a helium-neon laser is a plate of N-BK7, \qty{3.0}{mm} thick, with $n = 1.51509$ at \qty{632.8}{nm} (@fig:frs-exr-brewster-window). (a) Find Brewster's angle and the angle of the beam inside the plate. (b) Find $R_\mathrm{s}$ at each surface. The tube has two windows, and the light passes each window twice in a round trip. What fraction of the s light survives one round trip? (c) Use @eq:rfr-plate to find how far the plate shifts the beam sideways.
+
+::: figure fig:frs-exr-brewster-window {fig=e3-06-exr-brewster-window width=0.8}
+A plate of thickness $t$ in a laser beam at Brewster's angle. The beam refracts at $\theta_2$ inside, leaves parallel to its first direction, and is shifted sideways by $s$. The p light passes both surfaces in full, and part of the s light reflects at each.
+:::
+:::
+
+::: exercise exr:frs-pile-derive {level=3 kind=derivation}
+(a) Two layers that absorb nothing pass $T_1$ and $T_2$ and reflect $R_1 = 1 - T_1$ and $R_2 = 1 - T_2$. Add the powers of all the bounces between them, and show that together they pass $T_1T_2/(1 - R_1R_2)$. (b) Show that $m$ surfaces, each with the reflectance $R$, pass $(1 - R)/(1 + (m - 1)R)$. Use induction on $m$. With $m = 2N$ this is @eq:frs-pile. (c) How many plates at Brewster's angle for glass, with $R_\mathrm{s} = 0.1553$, give the transmitted light the degree of polarization 0.9?
+:::
+
+## Inside total reflection
+
+::: exercise exr:frs-tir-water {level=1 kind=computation}
+Light in water, $n = 1.3334$, meets the surface to air at $60^\circ$. (a) Check that the light reflects totally. (b) Find $\delta_\mathrm{s}$, $\delta_\mathrm{p}$ and their difference $\Delta$ from @eq:frs-tir-phase. (c) Check $\Delta$ with @eq:frs-tir-delta.
+:::
+
+::: exercise exr:frs-rhomb-silica {level=2 kind=computation}
+A rhomb of fused silica, $n = 1.4570$, is meant to turn linear light into circular light. (a) Find the largest difference $\Delta$ that one total reflection can give, and the angle at which it occurs. (b) Explain why two reflections cannot give $90^\circ$. (c) Find the angles at which three reflections, each with $\Delta = 30^\circ$, give $90^\circ$. Which of the two would you choose for a short prism?
+:::
+
+::: exercise exr:frs-tirf {level=2 kind=context}
+A microscope for total internal reflection fluorescence lights a cell from below through the cover glass, $n = 1.518$ (@fig:frs-exr-tirf). The cell lies in water, $n = 1.333$, and the light has \qty{488}{nm}. (a) Find the critical angle from the glass into the water. (b) At $65^\circ$, find the length in which the irradiance in the water falls by $e$. (c) What fraction of the irradiance at the glass is left \qty{100}{nm} and \qty{1}{\micro m} into the water? Explain why the microscope sees the base of the cell and not its inside.
+
+::: figure fig:frs-exr-tirf {fig=e3-06-exr-tirf width=0.8}
+A cell on a cover glass, seen from the side and not to scale. Light meets the surface from the glass to the water beyond the critical angle and reflects totally. The evanescent field lights only a thin layer of the water, in which the base of the cell lies.
+:::
+:::
+
+::: exercise exr:frs-fingerprint {level=2 kind=context}
+A fingerprint reader shines light through a glass prism, $n = 1.52$, at the face where the finger rests, at $45^\circ$ from the normal (@fig:frs-exr-fingerprint). A camera sees the reflected light. (a) Find the critical angle of the glass against air, and against skin with $n = 1.40$. Which parts of the face reflect totally? (b) Find the decay length of the field in the air for light of \qty{550}{nm}. (c) The valleys between the ridges are about \qty{50}{\micro m} deep. Use @eq:frs-ftir to show that no light crosses them. Explain why the ridges show dark in the picture.
+
+::: figure fig:frs-exr-fingerprint {fig=e3-06-exr-fingerprint width=0.8}
+A finger on the face of a prism, seen from the side and not to scale. Light meets the face at $45^\circ$. Under a valley of the skin it reflects totally toward the camera. Under a ridge the skin touches the glass, and the light enters the skin.
+:::
+:::
+
+## Lab: Brewster's angle from a screen
+
+::: exercise exr:frs-lab-height {level=2 kind=computation}
+In the lab of @sec:frs-brewster-lab a reader stands at $x = \qty{50.0}{cm}$ and finds the reflection darkest at $h = \qty{33.0}{cm}$. (a) Find $n$ and $\theta_\mathrm{B}$. (b) Her heights scatter by \qty{2.0}{cm} from one reading to the next. How many readings does she need for an error of 0.02 in $n$? (c) Why should the readings come from above and from below in turn?
+:::

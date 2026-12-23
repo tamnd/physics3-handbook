@@ -38,7 +38,7 @@ phbFigure("reduced-mass", (function () {
       var M = m.M, re = D * M / (1 + M), rn = D / (1 + M), ux = Math.cos(0.6), uy = -Math.sin(0.6);
       out.push(circ("muted", CX, CY, re, ' fill="none"'));
       if (rn > 0.6) out.push(circ("muted", CX, CY, rn, ' fill="none"'));
-      out.push(ln("axis", CX - 4, CY - 4, CX + 4, CY + 4), ln("axis", CX - 4, CY + 4, CX + 4, CY - 4));
+      out.push(ln("axis", CX - 8, CY - 8, CX + 8, CY + 8), ln("axis", CX - 8, CY + 8, CX + 8, CY - 8));
       var ex = CX + re * ux, ey = CY + re * uy, nx = CX - rn * ux, ny = CY - rn * uy;
       out.push('<line class="ref" stroke-dasharray="4 3" x1="' + f(nx) + '" y1="' + f(ny) + '" x2="' + f(ex) +
         '" y2="' + f(ey) + '"/>');
@@ -58,8 +58,8 @@ phbFigure("reduced-mass", (function () {
       out.push('<line class="path" x1="' + f(px(0)) + '" y1="' + f(py(0)) + '" x2="' + f(px(6)) + '" y2="' +
         f(py(-6)) + '"/>');
       out.push(circ("dot-a", px(v.lgM), py(-v.lgM), 3.4));
-      out.push(tx("lab", P.x1, P.y1 + 26, it("M") + "/" + it("m") + sub("e"), "end"));
-      out.push(tx("lab", P.x0 + 6, P.y0 - 8, it("m") + sub("e", "/") + it("M"), "start"));
+      out.push(tx("num", P.x1, P.y1 + 26, it("M") + "/" + it("m") + sub("e"), "end"));
+      out.push(tx("num", P.x0 + 6, P.y0 - 8, it("m") + sub("e", "/") + it("M"), "start"));
       out.push(ln("axis", S.x0, S.y, S.x1, S.y));
       for (k = 656; k <= 660; k++) {
         out.push(ln("tick", sx(k), S.y, sx(k), S.y + 3), tx("num", sx(k), S.y + 13, String(k)));

@@ -36,7 +36,7 @@ title: Solutions
 
 ::: answer chk:bhr-limits
 1. By @eq:bhr-ions with $Z = 3$ and the mass $12786\,m_\mathrm{e}$, the photon has $9 \times \frac{3}{4} \times \qty{13.6057}{eV} \times \mu/m_\mathrm{e} = \qty{91.83}{eV}$. Its wavelength is $hc/E = \qty{13.50}{nm}$, in the far ultraviolet.
-2. The first orbit moves at $v_1 = Z\alpha c$, so $v_1 = 0.1c$ needs $Z = 0.1/\alpha = 13.7$. No ion has this charge. The nearest is Si¹³⁺, with $Z = 14$ and $v_1 = 0.102c$.
+2. The electron of the first orbit moves at $v_1 = Z\alpha c$, so $v_1 = 0.1c$ needs $Z = 0.1/\alpha = 13.7$. No ion has this charge. The nearest is Si¹³⁺, with $Z = 14$ and $v_1 = 0.102c$.
 3. The other electron sits at the distance $2r$ on the far side of the nucleus. It pushes outward with a quarter of the pull of a charge $e$ at the distance $r$. So the net pull is that of $(2 - \frac{1}{4})e$. The charge $2e$ ignores this push, and $e$ would need the other electron between the nucleus and this one.
 :::
 
@@ -187,7 +187,7 @@ The first factor is $\qty{27.211}{eV}$, and $r_\mathrm{p}/a_0 = 1.590 \times 10^
 :::
 
 ::: solution exr:bhr-shift-first-order
-(a) Write $a = m_\mathrm{e}/m_\mathrm{p}$ and $b = m_\mathrm{e}/m_\mathrm{d}$. By @eq:bhr-rm, $R_\mathrm{D}/R_\mathrm{H} = (1 + a)/(1 + b)$, so $R_\mathrm{D}/R_\mathrm{H} - 1 = (a - b)/(1 + b)$. For small $b$ the factor $1/(1 + b)$ is close to 1, and the share is close to $a - b$. (b) With $a = 1/1836.153$ and $b = 1/3670.483$, the exact share is $2.72099 \times 10^{-4}$ and $a - b = 2.72173 \times 10^{-4}$. The difference is exactly $(a - b)\,b/(1 + b) = 7.41 \times 10^{-8}$. Relative to the share it is $b/(1 + b) = 2.72 \times 10^{-4}$, the size of $m_\mathrm{e}/m_\mathrm{d}$. The approximation is good to four figures.
+(a) Write $a = m_\mathrm{e}/m_\mathrm{p}$ and $b = m_\mathrm{e}/m_\mathrm{d}$. By @eq:bhr-rm, $R_\mathrm{D}/R_\mathrm{H} = (1 + a)/(1 + b)$, so $R_\mathrm{D}/R_\mathrm{H} - 1 = (a - b)/(1 + b)$. For small $b$ the factor $1/(1 + b)$ is close to 1, and the share is close to $a - b$. (b) With $a = 1/1836.153$ and $b = 1/3670.483$, the exact share is $2.72099 \times 10^{-4}$ and $a - b = 2.72173 \times 10^{-4}$. The difference is exactly $(a - b)\,b/(1 + b) = 7.41 \times 10^{-8}$. Relative to the exact share it is $b = 2.72 \times 10^{-4}$, which is $m_\mathrm{e}/m_\mathrm{d}$. The approximation is good to four figures.
 :::
 
 ::: answer exr:bhr-dd-1s2s

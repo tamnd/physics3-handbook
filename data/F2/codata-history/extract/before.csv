@@ -1,0 +1,26 @@
+source,values_as_of,symbol,quantity_printed,value_printed,uncertainty_printed,power_of_ten,unit_printed,uncertainty_kind,value,u_stated,u_standard,u_standard_rule,value_si,u_standard_si,unit_si,location,note
+birge1929,1929-01-01,c,c,2.99796,0.00004,10,cm sec^-1,probable error,2.99796e+10,4e+5,5.930e+5,probable error / 0.6745,2.99796e+8,5.930e+3,m s^-1,"Table a, p. 59",
+birge1929,1929-01-01,e,e,4.770,0.005,-10,abs-es-units,probable error,4.770e-10,5e-13,7.413e-13,probable error / 0.6745,1.591100734e-19,2.473e-22,C,"Table a, p. 59",
+birge1929,1929-01-01,h,h,6.547,0.008,-27,erg sec,probable error,6.547e-27,8e-30,1.186e-29,probable error / 0.6745,6.547e-34,1.186e-36,J s,"Table a, p. 59",
+birge1941,1941-08,c,c,2.99776,0.00004,10,cm sec^-1,probable error,2.99776e+10,4e+5,5.930e+5,probable error / 0.6745,2.99776e+8,5.930e+3,m s^-1,"Table a, p. 126",
+birge1941,1941-08,e,e = F/N_0,1.60203_3,0.00034,-20,abs-e.m.u.,probable error,1.602033e-20,3.4e-24,5.041e-24,probable error / 0.6745,1.6020330e-19,5.041e-23,C,"Table a, p. 127",e in electromagnetic units
+birge1941,1941-08,e,e' = ec,4.8025_1,0.0010,-10,abs-e.s.u.,probable error,4.80251e-10,1.0e-13,1.483e-13,probable error / 0.6745,1.601944903e-19,4.945e-23,C,"Table a, p. 127",e in electrostatic units
+birge1941,1941-08,h,h,6.624_2,0.002_4,-27,erg sec,probable error,6.6242e-27,2.4e-30,3.558e-30,probable error / 0.6745,6.6242e-34,3.558e-37,J s,"Table c, p. 129",
+dumond1953,1952,c,c,299792.9,0.8,0,km sec^-1,standard error by external consistency,2.997929e+5,8e-1,8e-1,as stated,2.997929000e+8,8.000e+2,m s^-1,"Sec. II, adjusted output values, p. 706",
+dumond1953,1952,e,e,4.80288,0.00021,-10,esu,standard error by external consistency,4.80288e-10,2.1e-14,2.1e-14,as stated,1.602068322e-19,7.005e-24,C,"Sec. II, adjusted output values, p. 706",
+dumond1953,1952,e,e' = e/c,1.60207,0.00007,-20,emu,standard error by external consistency,1.60207e-20,7e-25,7e-25,as stated,1.602070e-19,7.0e-24,C,"Sec. II, adjusted output values, p. 706",
+dumond1953,1952,h,h,6.6252,0.0005,-27,erg sec,standard error by external consistency,6.6252e-27,5e-31,5e-31,as stated,6.6252e-34,5e-38,J s,"Sec. II, adjusted output values, p. 706",
+cohen1955,1955,c,c,299793.0,0.3,0,km sec^-1,standard error,2.997930e+5,3e-1,3e-1,as stated,2.997930000e+8,3.000e+2,m s^-1,"Table XII, auxiliary constants, p. 377","an input constant of the adjustment, not an output"
+cohen1955,1955,e,e,4.80286,0.00009,-10,esu,standard error,4.80286e-10,9e-15,9e-15,as stated,1.602061650e-19,3.002e-24,C,"Table XIII, p. 378",
+cohen1955,1955,e,e' = e/c,1.60206,0.00003,-20,emu,standard error,1.60206e-20,3e-25,3e-25,as stated,1.602060e-19,3.0e-24,C,"Table XIII, p. 378",
+cohen1955,1955,h,h,6.62517,0.00023,-27,erg sec,standard error,6.62517e-27,2.3e-31,2.3e-31,as stated,6.62517e-34,2.3e-38,J s,"Table XIII, p. 378",
+taylor1969,1963,e,e,1.60210(2),,-19,C,error in ppm (12 ppm); kind not stated in the table,1.60210e-19,2e-24,2e-24,as stated,1.60210e-19,2e-24,C,"Table XXXVI, p. 480","the 1963 adjustment of Cohen and DuMond (1965) as Taylor et al. print it; Cohen and Taylor (1973), Table 34.2, p. 724, print the same"
+taylor1969,1963,h,h,6.62559(16),,-34,J sec,error in ppm (24 ppm); kind not stated in the table,6.62559e-34,1.6e-38,1.6e-38,as stated,6.62559e-34,1.6e-38,J s,"Table XXXVI, p. 480","the 1963 adjustment of Cohen and DuMond (1965) as Taylor et al. print it; Cohen and Taylor (1973), Table 34.2, p. 724, print the same"
+nbs1969,1963,c,c,2.997925,3,8,m s^-1,"estimated error limit, 3 standard deviations",2.997925e+8,3e+2,1e+2,error limit / 3,2.997925e+8,1e+2,m s^-1,card 2 (PDF page 2),the error limit applies to the last digits
+nbs1969,1963,e,e,1.60210,7,-19,C,"estimated error limit, 3 standard deviations",1.60210e-19,7e-24,2.333e-24,error limit / 3,1.60210e-19,2.333e-24,C,card 2 (PDF page 2),the error limit applies to the last digits
+nbs1969,1963,e,e,4.80298,20,-10,esu,"estimated error limit, 3 standard deviations",4.80298e-10,2.0e-14,6.667e-15,error limit / 3,1.602101678e-19,2.224e-24,C,card 2 (PDF page 2),the error limit applies to the last digits
+nbs1969,1963,h,h,6.6256,5,-34,J s,"estimated error limit, 3 standard deviations",6.6256e-34,5e-38,1.667e-38,error limit / 3,6.6256e-34,1.667e-38,J s,card 2 (PDF page 2),the error limit applies to the last digits
+taylor1969,1969,c,c,2.9979250(10),,8,m sec^-1,"one standard deviation, internal consistency",2.9979250e+8,1.0e+2,1.0e+2,as stated,2.9979250e+8,1.0e+2,m s^-1,"Table XXXII, p. 477",
+taylor1969,1969,e,e,1.6021917(70),,-19,C,"one standard deviation, internal consistency",1.6021917e-19,7.0e-25,7.0e-25,as stated,1.6021917e-19,7.0e-25,C,"Table XXXII, p. 477",
+taylor1969,1969,e,e,4.803250(21),,-10,esu,"one standard deviation, internal consistency",4.803250e-10,2.1e-15,2.1e-15,as stated,1.602191740e-19,7.005e-25,C,"Table XXXII, p. 477",
+taylor1969,1969,h,h,6.626196(50),,-34,J sec,"one standard deviation, internal consistency",6.626196e-34,5.0e-39,5.0e-39,as stated,6.626196e-34,5.0e-39,J s,"Table XXXII, p. 477",

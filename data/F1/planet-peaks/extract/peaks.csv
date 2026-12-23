@@ -1,0 +1,12 @@
+body,peak,height_km,low_km,high_km,kind,origin
+Mercury,Caloris Montes,3,,,upper,impact
+Venus,Maxwell Montes,6.4,,,value,tectonic
+Earth,Mauna Kea and Mauna Loa,10.2,,,value,volcanic
+Moon,Southern Farside Mountain,7,,,value,impact
+Mars,Olympus Mons,21.9,21.9,26,range,volcanic
+Vesta,Rheasilvia central peak,20,20,22,range,impact
+Ceres,Ahuna Mons,4,,,value,cryovolcanic
+Io,Boosaule Montes South,17.5,17.5,18.2,range,tectonic
+Titan,Mithrim Montes,3.3,,,upper,tectonic
+Iapetus,equatorial ridge,20,,,approx,uncertain
+Pluto,Tenzing Montes T2,6.2,,,approx,tectonic

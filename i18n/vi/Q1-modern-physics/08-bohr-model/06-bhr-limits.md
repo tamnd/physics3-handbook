@@ -1,7 +1,7 @@
 ---
 title: Các ion giống hiđrô và giới hạn của mẫu
 source: content/Q1-modern-physics/08-bohr-model/06-bhr-limits.md
-source_hash: "79ad9e48"
+source_hash: "b8ae7dc9"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,14 +52,14 @@ Mẫu Bohr cho các trạng thái $n = 2$ cùng một năng lượng, bất kể
 
 ## Heli: hai electron
 
-Heli có hai electron, và tự các quy tắc của Bohr không xác định được quỹ đạo của chúng. Phỏng đoán đơn giản nhất theo tinh thần của Bohr đặt hai electron trên cùng một vòng tròn, ở hai phía đối diện của hạt nhân. Khi đó mỗi electron có $L = \hbar$.
+Heli có hai electron, và bản thân các quy tắc của Bohr không xác định được quỹ đạo của chúng. Phỏng đoán đơn giản nhất theo tinh thần của Bohr đặt hai electron trên cùng một vòng tròn, ở hai phía đối diện của hạt nhân. Khi đó mỗi electron có $L = \hbar$.
 
 ::: example ex:bhr-helium-ring (Heli như một vòng hai electron)
 Tìm năng lượng của vòng, và năng lượng cần để vòng mất một electron. So sánh với dữ liệu NIST.
 
 Electron kia ở khoảng cách $2r$. Vì thế nó đẩy ra ngoài với một phần tư lực của một điện tích $e$ ở khoảng cách $r$. Mỗi electron cảm nhận điện tích $(2 - \frac{1}{4})e = 1{,}75e$. Khi đó mỗi electron chuyển động trên quỹ đạo $n = 1$ của @eq:bhr-ions với $Z = 1{,}75$ và hạt nhân đứng yên. Hai electron cùng có năng lượng $-2 \times 1{,}75^2 \times \qty{13.6057}{eV} = \qty{-83.33}{eV}$. Khi một electron rời đi, He⁺ còn lại ở trạng thái cơ bản tại $\qty{-54.42}{eV}$ [@kramida2026]. Vậy vòng cần $\qty{28.92}{eV}$ để mất electron thứ nhất.
 
-NIST cho $\qty{24.587}{eV}$ với electron thứ nhất và $\qty{54.418}{eV}$ với electron thứ hai [@kramida2026]. Năng lượng toàn phần là $\qty{-79.01}{eV}$, và vòng bị liên kết quá mạnh 5,5 phần trăm. Năng lượng ion hoá thứ nhất của nó cao quá 18 phần trăm.
+NIST cho $\qty{24.587}{eV}$ với electron thứ nhất và $\qty{54.418}{eV}$ với electron thứ hai [@kramida2026]. Năng lượng toàn phần là $\qty{-79.01}{eV}$, và vòng liên kết mạnh hơn thực tế 5,5 phần trăm. Năng lượng ion hoá thứ nhất của nó cao hơn thực tế 18 phần trăm.
 :::
 
 Sai số lớn hơn nhiều so với ở hiđrô, @fig:bhr-helium. Hai electron đẩy nhau, và mẫu không có quy tắc cho những quỹ đạo như vậy. Các tiên đề của mẫu cũng cho tần số của mỗi vạch, nhưng không cho cường độ ánh sáng của nó.
@@ -78,6 +78,6 @@ Mẫu để lại hai manh mối cho lí thuyết kế tiếp. Điều kiện $L
 
 ::: check chk:bhr-limits
 1. Tìm bước sóng của vạch Lyman-alpha của Li²⁺, từ $n = 2$ xuống $n = 1$.
-2. Ở ion có một electron nào thì quỹ đạo thứ nhất chuyển động với một phần mười tốc độ ánh sáng?
+2. Ở ion một electron nào thì electron trên quỹ đạo thứ nhất chuyển động với một phần mười tốc độ ánh sáng?
 3. Vì sao vòng ở @ex:bhr-helium-ring dùng điện tích $1{,}75e$, mà không phải $2e$ hay $e$?
 :::

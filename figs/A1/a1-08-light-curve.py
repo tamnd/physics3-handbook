@@ -8,8 +8,10 @@ depth 0.484. The shallow dip: the small star passes behind the large one and is 
 are at d = R1 + R2 (1 and 4) and d = R1 - R2 (2 and 3), d = v |t - t_mid|: t14 = 2 (R1 + R2)/v = 6.54 h and
 t23 = 2 (R1 - R2)/v = 0.82 h, as in ex:hrd-eclipse-radii.
 
-(a) The light over one period, the deep dip at 30 h and the shallow one at 90 h, with the disks at mid-eclipse
-beside each dip. (b) The deep dip from -5 h to 5 h, with dashed lines at the four contacts and the disks at each.
+(a) The light over one period, from -30 h to 90 h, with the disks at mid-eclipse beside each dip. The time axis is
+that of fig:hrd-velocity-curves and of the moving figure hrd-binary: the stars cross the line of sight at t = 0,
+star 1 in front, so the shallow dip comes at 0 h, and at t = P/2, star 2 in front, so the deep dip comes at 60 h.
+(b) The deep dip from -5 h to 5 h, with dashed lines at the four contacts and the disks at each.
 The drawing has one scale in both directions (aspect "equal"), so that the disks come out round.
 """
 
@@ -29,7 +31,8 @@ assert abs(T14 - 6.54) < 0.01 and abs(T23 - 0.82) < 0.01
 assert abs(1 - t.eclipse_light(0, R1, R2, S1) - 0.484) < 0.001
 assert abs(1 - t.eclipse_light(0, R2, R1, S2) - 0.200) < 0.001
 PERIOD = t.EX_P * 24
-MID1, MID2 = 30.0, 90.0
+MID1, MID2 = PERIOD / 2, 0.0          # the deep and the shallow dip (h)
+T0 = -PERIOD / 4
 HOT, COOL = tint("series1", 0.55), tint("series2", 0.55)
 
 
@@ -53,22 +56,23 @@ def disks(c, centre, scale: float, dx: float, cool_front: bool):
         c.circle(cool["c"], cool["r"], color="muted", width=style.CTRL, dash="dashed")
 
 
-ALT = ("Two panels. (a) The light of the pair against time in hours over one period of 120 hours. The light stays at "
-       "1 except for two narrow dips: a deep one at 30 hours down to about 0.52, and a shallow one at 90 hours down to "
-       "0.80; both have flat bottoms. Beside the deep dip, a small orange-tinted disk sits in front of the middle of a "
-       "large blue-tinted disk; beside the shallow dip, the small disk is hidden behind the large one, drawn dashed. "
-       "(b) The deep dip from minus 5 to plus 5 hours. The light falls from 1 at contact 1, at minus 3.27 hours, to "
-       "0.52 at contact 2, stays flat until contact 3, and rises again to 1 at contact 4, at plus 3.27 hours. Above "
-       "it, four sketches of the two disks show the small disk touching the large one from outside at 1, from inside "
-       "at 2 and 3, and from outside at 4. Braces mark t 1 4 between contacts 1 and 4 and t 2 3 between 2 and 3.")
+ALT = ("Two panels. (a) The light of the pair against time in hours over one period of 120 hours, from minus 30 "
+       "to 90 hours. The light stays at 1 except for two narrow dips: a shallow one at 0 hours down to 0.80, and "
+       "a deep one at 60 hours down to about 0.52; both have flat bottoms. Beside the deep dip, a small "
+       "orange-tinted disk sits in front of the middle of a large blue-tinted disk; beside the shallow dip, the "
+       "small disk is hidden behind the large one, drawn dashed. (b) The deep dip from minus 5 to plus 5 hours. "
+       "The light falls from 1 at contact 1, at minus 3.27 hours, to 0.52 at contact 2, stays flat until contact "
+       "3, and rises again to 1 at contact 4, at plus 3.27 hours. Above it, four sketches of the two disks show "
+       "the small disk touching the large one from outside at 1, from inside at 2 and 3, and from outside at 4. "
+       "Braces mark t 1 4 between contacts 1 and 4 and t 2 3 between 2 and 3.")
 
 
 @figure("a1-08-light-curve", size=(5.3, 3.4), aspect="equal", alt=ALT)
 def light_curve(c):
-    fa = ph.Frame(c, (0.0, PERIOD), (0.3, 1.1), box=(0.0, 0.0, 2.3, 1.7))
-    fa.axes("t", r"\mathrm{light}", "h", "", xticks=[0, 30, 60, 90, 120], yticks=[0.5, 0.75, 1.0],
+    fa = ph.Frame(c, (T0, T0 + PERIOD), (0.3, 1.1), box=(0.0, 0.0, 2.3, 1.7))
+    fa.axes("t", r"\mathrm{light}", "h", "", xticks=[-30, 0, 30, 60, 90], yticks=[0.5, 0.75, 1.0],
             yticklabels=["0.5", "0.75", "1"], grid=False, over=(0.15, 0.12))
-    hs = np.linspace(0, PERIOD, 4801)
+    hs = np.linspace(T0, T0 + PERIOD, 4801)
     c.path(fa.pts(hs, [light(h) for h in hs]), color="ink", width=style.CURVE)
     disks(c, fa(MID1 + 16, 0.7), 0.1, 0.0, True)
     disks(c, fa(MID2 + 16, 0.7), 0.1, 0.0, False)

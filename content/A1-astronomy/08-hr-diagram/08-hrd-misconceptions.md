@@ -13,7 +13,7 @@ The HR diagram packs thousands of stars into one picture, and a quick look at it
 :::
 
 ::: misconception mis:hrd-hotter-brighter (A hotter star is always more luminous)
-"Blue stars are always more luminous than red ones." Along the main sequence this holds, but not across the groups. The giants near $G_\mathrm{BP} - G_\mathrm{RP} = 1.2$ are cooler than the Sun. Yet at $M_G \approx 0.5$ they send out about 45 times more light in the band $G$, @sec:hrd-the-diagram. The white dwarfs of the Hyades are hotter than the Sun, with colours from $-0.39$ to $-0.09$. Yet at $M_G$ from 10.4 to 12.1 they are 200 to 900 times fainter. The radius decides the rest, @eq:hrd-radius.
+"Blue stars are always more luminous than red ones." Along the main sequence this holds, but not across the groups. The giants near $G_\mathrm{BP} - G_\mathrm{RP} = 1.2$ are cooler than the Sun. Yet at $M_G \approx 0.5$ they send out about 45 times more light in the band $G$, @sec:hrd-the-diagram. The 9 white dwarfs of the Hyades in @fig:hrd-lab-hyades are hotter than the Sun, with colours from $-0.39$ to $-0.09$ [@babusiaux2018, Table A1a; @vallenari2023]. Yet at $M_G$ from 10.4 to 12.1 they are 200 to 900 times fainter. The radius decides the rest, @eq:hrd-radius.
 :::
 
 ::: misconception mis:hrd-dwarf (A white dwarf is a small star of the main sequence)

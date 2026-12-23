@@ -1,7 +1,7 @@
 ---
 title: Các hệ số
 source: content/E3-optics/06-fresnel/02-frs-coefficients.md
-source_hash: "d1318631"
+source_hash: "8e225761"
 translator: agent
 reviewed_by: ""
 ---
@@ -44,7 +44,7 @@ Góc $\theta_2$ tìm từ định luật Snell.
 
 Fresnel viết ra các kết quả này năm 1823, trước khi có các phương trình Maxwell, và ở dạng gọn hơn [@fresnel1832]. Để tìm dạng đó, thay $n_2 = n_1\sin\theta_1/\sin\theta_2$ vào @eq:frs-s rồi khai triển. Tử số trở thành $\sin\theta_2\cos\theta_1 - \sin\theta_1\cos\theta_2$, tức sin của một hiệu. Với ánh sáng p, bước tương tự cho $\sin 2\theta_2 - \sin 2\theta_1$ chia cho $\sin 2\theta_2 + \sin 2\theta_1$, và tổng, hiệu của hai sin biến thành tích. Kết quả là
 $$ r_\mathrm{s} = -\frac{\sin(\theta_1 - \theta_2)}{\sin(\theta_1 + \theta_2)} , \qquad r_\mathrm{p} = -\frac{\tan(\theta_1 - \theta_2)}{\tan(\theta_1 + \theta_2)} , $$ {#eq:frs-sine-forms}
-tức là định luật sin và định luật tang của Fresnel. Định luật tang chứa điều bất ngờ. Khi $\theta_1 + \theta_2 = 90^\circ$, tang ở mẫu số tăng vô hạn, và $r_\mathrm{p} = 0$. Ở góc này, bề mặt hoàn toàn không phản xạ ánh sáng p, và nửa sau của chương sẽ xét góc đó.
+tức là định luật sin và định luật tang của Fresnel. Định luật tang chứa điều bất ngờ. Khi $\theta_1 + \theta_2 = 90^\circ$, tang ở mẫu số tăng vô hạn, và $r_\mathrm{p} = 0$. Ở góc này, bề mặt hoàn toàn không phản xạ ánh sáng p, như @sec:frs-brewster cho thấy.
 
 ## Tới vuông góc
 
@@ -66,7 +66,7 @@ Với ánh sáng đi từ không khí vào thủy tinh, $n_1 < n_2$ và $r$ âm.
 
 @fig:frs-coefficients vẽ bốn hệ số theo $\theta_1$. Từ không khí vào thủy tinh, $r_\mathrm{s}$ bắt đầu ở $-0{,}205$ và giảm tới $-1$ khi tới sát mặt. Hệ số $r_\mathrm{p}$ bắt đầu ở cùng giá trị, tăng qua không ở $56{,}6^\circ$ và đạt $+1$ khi tới sát mặt. Cả hai hệ số truyền qua đều giảm về không khi tới sát mặt. Khi đó gần như toàn bộ ánh sáng quay trở lại, như ở mặt hồ sáng chói lúc hoàng hôn.
 
-Từ thủy tinh ra không khí, ánh sáng gặp góc giới hạn phản xạ toàn phần, bằng $41{,}2^\circ$ với loại thủy tinh này. Khi $\theta_1$ tiến gần góc đó, $\cos\theta_2$ tiến tới không, và @eq:frs-s cho $r_\mathrm{s} = 1$. Trong cùng giới hạn này $r_\mathrm{p} = -1$, vì mũi tên quy chiếu của sóng p phản xạ và sóng p tới chỉ khác hướng nhau. Dù theo cách nào, toàn bộ trường đều quay trở lại, như trong phản xạ toàn phần. Trường truyền qua tại góc giới hạn khá lớn, với $t_\mathrm{s} = 2$ và $t_\mathrm{p} = 2n_1/n_2 = 3{,}03$. Trường này chạy dọc theo bề mặt và không mang công suất qua bề mặt, như nửa sau của chương sẽ chỉ ra.
+Từ thủy tinh ra không khí, ánh sáng gặp góc giới hạn phản xạ toàn phần, bằng $41{,}2^\circ$ với loại thủy tinh này. Khi $\theta_1$ tiến gần góc đó, $\cos\theta_2$ tiến tới không, và @eq:frs-s cho $r_\mathrm{s} = 1$. Trong cùng giới hạn này $r_\mathrm{p} = -1$, vì mũi tên quy chiếu của sóng p phản xạ và sóng p tới chỉ khác hướng nhau. Dù theo cách nào, toàn bộ trường đều quay trở lại, như trong phản xạ toàn phần. Trường truyền qua tại góc giới hạn khá lớn, với $t_\mathrm{s} = 2$ và $t_\mathrm{p} = 2n_1/n_2 = 3{,}03$. Trường này chạy dọc theo bề mặt và không mang công suất qua bề mặt, như @sec:frs-tir chỉ ra.
 
 ::: figure fig:frs-coefficients {fig=e3-06-coefficients width=1 interactive=frs-fresnel}
 Các hệ số Fresnel theo góc tới $\theta_1$, với thủy tinh có $n = 1{,}5168$. (a) Từ không khí vào thủy tinh: $r_\mathrm{s}$ giảm từ $-0{,}205$ tới $-1$, còn $r_\mathrm{p}$ tăng qua không ở $56{,}6^\circ$ tới $+1$. Cả $t_\mathrm{s}$ và $t_\mathrm{p}$ đều giảm về không. (b) Từ thủy tinh ra không khí, tới góc giới hạn $41{,}2^\circ$: $r_\mathrm{s}$ tăng tới 1, $r_\mathrm{p}$ qua không ở $33{,}4^\circ$ rồi giảm về $-1$. Các hệ số $t_\mathrm{s}$ và $t_\mathrm{p}$ tăng tới 2 và 3,03. Trong hình động, hãy kéo góc tới và hai chiết suất. Bốn hệ số và các độ phản xạ $R_\mathrm{s}$, $R_\mathrm{p}$ sẽ thay đổi theo.

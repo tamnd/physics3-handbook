@@ -1,0 +1,13 @@
+key: almeida2023
+type: article
+authors: [Andrés Almeida, Scott F. Anderson, Maria Argudo-Fernández et al.]
+title: "The Eighteenth Data Release of the Sloan Digital Sky Surveys: Targeting and First Spectra from SDSS-V"
+journal: The Astrophysical Journal Supplement Series
+volume: 267
+number: 2
+year: 2023
+pages: 44
+doi: 10.3847/1538-4365/acda98
+url: https://arxiv.org/abs/2301.07688
+open: true
+note: Data Release 18 of the SDSS. The data set data/A1/sdss-slice of A1 Chapter 11 takes the redshifts of its galaxies from the SkyServer of DR18.

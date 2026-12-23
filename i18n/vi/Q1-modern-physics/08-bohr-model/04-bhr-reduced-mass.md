@@ -1,7 +1,7 @@
 ---
 title: Khối lượng rút gọn và hiđrô nặng
 source: content/Q1-modern-physics/08-bohr-model/04-bhr-reduced-mass.md
-source_hash: "07b76dec"
+source_hash: "fd3bb2b5"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,7 +40,7 @@ Mỗi vạch của một nguyên tử có một electron dài hơn bao nhiêu so
 
 ## Hiđrô nặng
 
-Vì $R_M$ phụ thuộc khối lượng hạt nhân, hai đồng vị của cùng một nguyên tố có các vạch hơi khác nhau. Hạt nhân gồm một proton và một nơtron (Chương 6) có khối lượng $m_\mathrm{d} = 3670{,}48\,m_\mathrm{e}$ [@mohr2025]. Nguyên tử có hạt nhân này là **đơteri**, hiđrô có số khối 2, kí hiệu D. Theo @eq:bhr-rm, hằng số của nó là $R_\mathrm{D} = \qty{1.0970743e7}{m^{-1}}$. Một vạch của đơteri có bước sóng $\lambda_\mathrm{D} = \lambda_\mathrm{H}R_\mathrm{H}/R_\mathrm{D}$, nên mỗi vạch ngắn hơn vạch tương ứng của hiđrô theo cùng một tỉ lệ:
+Vì $R_M$ phụ thuộc khối lượng hạt nhân, hai đồng vị của cùng một nguyên tố có các vạch hơi khác nhau. Hạt nhân gồm một proton và một neutron (Chương 6) có khối lượng $m_\mathrm{d} = 3670{,}48\,m_\mathrm{e}$ [@mohr2025]. Nguyên tử có hạt nhân này là **đơteri**, hiđrô có số khối 2, kí hiệu D. Theo @eq:bhr-rm, hằng số của nó là $R_\mathrm{D} = \qty{1.0970743e7}{m^{-1}}$. Một vạch của đơteri có bước sóng $\lambda_\mathrm{D} = \lambda_\mathrm{H}R_\mathrm{H}/R_\mathrm{D}$, nên mỗi vạch ngắn hơn vạch tương ứng của hiđrô theo cùng một tỉ lệ:
 $$
 \frac{\lambda_\mathrm{H} - \lambda_\mathrm{D}}{\lambda_\mathrm{H}} = 1 - \frac{R_\mathrm{H}}{R_\mathrm{D}} = 2.720 \times 10^{-4}.
 $$ {#eq:bhr-isotope-shift}

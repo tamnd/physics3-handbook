@@ -30,7 +30,7 @@ Các vạch vô tuyến giữa những quỹ đạo lớn, như vạch mà Högl
 
 Phép đo vạch 1S-2S dùng một lược tần số, tức một laser nối một tần số quang học với một đồng hồ xêsi. Ngày nay cùng phương pháp ấy vận hành các đồng hồ quang học của nhiều phòng thí nghiệm. Mỗi phép đo mới một vạch của hiđrô là một phép thử điện động lực học lượng tử, vì hằng số Rydberg lấy từ các vạch khác phải khớp với nó.
 
-Nước nặng, trong đó đơteri thay cho hiđrô, làm chậm nơtron trong một số lò phản ứng hạt nhân mà không hấp thụ nhiều nơtron. Các nhà hoá học dùng đơteri làm dấu đánh dấu, vì phân tử chứa nó hoạt động gần như phân tử thường nhưng vẫn phân biệt được.
+Nước nặng, trong đó đơteri thay cho hiđrô, làm chậm neutron trong một số lò phản ứng hạt nhân mà không hấp thụ nhiều neutron. Các nhà hoá học dùng đơteri làm nguyên tử đánh dấu, vì phân tử chứa nó hoạt động gần như phân tử thường nhưng vẫn phân biệt được.
 
 Tia X của các nguyên tử muon đo bán kính điện tích của hạt nhân, như ở @sec:rth-size. Quỹ đạo của muon nằm sát hạt nhân. Vì thế kích thước hạt nhân làm dịch các mức nhiều hơn hẳn so với ở nguyên tử thường.
 
