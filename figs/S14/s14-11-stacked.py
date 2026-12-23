@@ -32,6 +32,6 @@ def stacked(a, b):
         p.text((0.0, mid[1] - KF * n), "weight", pos="below", gap=3, color=ph.FORCES["weight"])
         p.text((0.0, top[1] + KF * n), "drag of the air", pos="above", gap=3, color=ph.FORCES["drag"])
         v = CASE_VT[n - 1]
-        open_arrow(p, (-0.55, 0.15), (-0.55, 0.15 - KV * v), color="ink", w=0.03, head=0.12)
-        p.text((-0.55, 0.15 - KV * v), "velocity", pos="below", gap=3)
+        open_arrow(p, (-0.7, 0.45), (-0.7, 0.45 - KV * v), color="ink", w=0.03, head=0.12)
+        p.text((-0.7, 0.45 - KV * v), "velocity", pos="below", gap=3)
         p.view(-1.1, 1.1, -1.3, 1.5)

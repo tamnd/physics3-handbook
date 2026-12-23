@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.26pt" height="184.25pt" viewBox="0 0 308.26 184.25">
 <!-- figure s14-11-stacked from figs/S14/s14-11-stacked.py, function stacked; fig:drg-stacked -->
-<metadata id="m3-figure">{"name": "s14-11-stacked", "source": "figs/S14/s14-11-stacked.py", "function": "stacked", "labels": ["fig:drg-stacked"], "sha256": "ab9d0d61226c128d3bddc323013e32b382ce5ab43dad3d1eee988c008e5d5160", "sidecar": "6c0a921f8338c89fb6a7622ab14fda3ec639c9506bcb378392edf4489f273d20", "alt": "Two panels. (a) One paper case falls bottom first. A blue arrow marked weight points down from its middle, and a red arrow of the same length, marked drag of the air, points up from its rim. An open arrow on the left, marked velocity, points down. (b) A stack of four nested cases with the same outline. Its two arrows are also equal, and each is four times as long as in (a). Its open arrow is twice as long as in (a)."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-stacked", "source": "figs/S14/s14-11-stacked.py", "function": "stacked", "labels": ["fig:drg-stacked"], "sha256": "de73b21702ade3b18fdfc33f6d6837c5d2c89d63a81c0b0accaba9cd32ac151d", "sidecar": "6c0a921f8338c89fb6a7622ab14fda3ec639c9506bcb378392edf4489f273d20", "alt": "Two panels. (a) One paper case falls bottom first. A blue arrow marked weight points down from its middle, and a red arrow of the same length, marked drag of the air, points up from its rim. An open arrow on the left, marked velocity, points down. (b) A stack of four nested cases with the same outline. Its two arrows are also equal, and each is four times as long as in (a). Its open arrow is twice as long as in (a)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,7 +102,7 @@
 <path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, 0.996, 0.996, 0, 65.904, 92.553)"/>
 <path fill="none" stroke-width="1.096" stroke="#be123c" stroke-miterlimit="10" d="M 80.99 -77.19 L 80.99 -66.56 " transform="matrix(0.996, 0, 0, -0.996, -14.755, 2.547)"/>
 <path fill="#be123c" stroke-width="0.889" stroke="#be123c" stroke-miterlimit="10" d="M 3.96 0 L 1.48 0.91 L 2.31 0 L 1.48 -0.91 Z M 3.96 0 " transform="matrix(0, -0.996, -0.996, 0, 65.904, 70.923)"/>
-<path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 51.05 -77.78 L 51.05 -87.99 L 53.8 -87.99 L 49.32 -94.88 L 44.82 -87.99 L 47.6 -87.99 L 47.6 -77.78 Z M 51.05 -77.78 " transform="matrix(0.996, 0, 0, -0.996, -14.755, 2.547)"/>
+<path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 42.41 -60.49 L 42.41 -70.7 L 45.18 -70.7 L 40.68 -77.62 L 36.2 -70.7 L 38.95 -70.7 L 38.95 -60.49 Z M 42.41 -60.49 " transform="matrix(0.996, 0, 0, -0.996, -14.755, 2.547)"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="44.373" y="108.686"/>
 <use xlink:href="#glyph-0-1" x="47.195" y="108.686"/>
@@ -145,14 +145,14 @@
 <use xlink:href="#glyph-0-16" x="103.592" y="58.869"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="21" y="108.104"/>
-<use xlink:href="#glyph-0-18" x="25.439" y="108.104"/>
-<use xlink:href="#glyph-0-3" x="29.52" y="108.104"/>
+<use xlink:href="#glyph-0-17" x="12.39" y="90.882"/>
+<use xlink:href="#glyph-0-18" x="16.828" y="90.882"/>
+<use xlink:href="#glyph-0-3" x="20.909" y="90.882"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="36.592" y="108.104"/>
-<use xlink:href="#glyph-0-19" x="39.414" y="108.104"/>
-<use xlink:href="#glyph-0-9" x="43.915" y="108.104"/>
+<use xlink:href="#glyph-0-0" x="27.981" y="90.882"/>
+<use xlink:href="#glyph-0-19" x="30.803" y="90.882"/>
+<use xlink:href="#glyph-0-9" x="35.304" y="90.882"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="36.863" y="176.088"/>
@@ -198,7 +198,7 @@
 <path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, 0.996, 0.996, 0, 241.591, 130.835)"/>
 <path fill="none" stroke-width="1.096" stroke="#be123c" stroke-miterlimit="10" d="M 257.39 -71.15 L 257.39 -19.03 " transform="matrix(0.996, 0, 0, -0.996, -14.755, 2.547)"/>
 <path fill="#be123c" stroke-width="0.889" stroke="#be123c" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.996, -0.996, 0, 241.591, 23.578)"/>
-<path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 227.45 -77.78 L 227.45 -105.08 L 230.2 -105.08 L 225.72 -112 L 221.22 -105.08 L 223.99 -105.08 L 223.99 -77.78 Z M 227.45 -77.78 " transform="matrix(0.996, 0, 0, -0.996, -14.755, 2.547)"/>
+<path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.81 -60.49 L 218.81 -87.82 L 221.59 -87.82 L 217.08 -94.74 L 212.6 -87.82 L 215.35 -87.82 L 215.35 -60.49 Z M 218.81 -60.49 " transform="matrix(0.996, 0, 0, -0.996, -14.755, 2.547)"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="220.06" y="146.968"/>
 <use xlink:href="#glyph-0-1" x="222.882" y="146.968"/>
@@ -241,14 +241,14 @@
 <use xlink:href="#glyph-0-16" x="279.279" y="11.552"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-17" x="196.688" y="125.156"/>
-<use xlink:href="#glyph-0-18" x="201.126" y="125.156"/>
-<use xlink:href="#glyph-0-3" x="205.207" y="125.156"/>
+<use xlink:href="#glyph-0-17" x="188.077" y="107.934"/>
+<use xlink:href="#glyph-0-18" x="192.515" y="107.934"/>
+<use xlink:href="#glyph-0-3" x="196.596" y="107.934"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-0" x="212.28" y="125.156"/>
-<use xlink:href="#glyph-0-19" x="215.101" y="125.156"/>
-<use xlink:href="#glyph-0-9" x="219.602" y="125.156"/>
+<use xlink:href="#glyph-0-0" x="203.669" y="107.934"/>
+<use xlink:href="#glyph-0-19" x="206.49" y="107.934"/>
+<use xlink:href="#glyph-0-9" x="210.991" y="107.934"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-20" x="212.627" y="176.088"/>

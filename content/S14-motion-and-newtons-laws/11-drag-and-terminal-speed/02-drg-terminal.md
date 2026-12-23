@@ -49,7 +49,7 @@ Check: the result lies close to the estimate. Skydivers in this position fall at
 
 The terminal speed is where the fall ends up. How does the speed grow on the way? The equations of motion of Chapter 3 hold only for a constant acceleration, and here the acceleration shrinks as the speed grows. @sec:snd-changing-force met this problem: over a short time step $\Delta t$ the acceleration is nearly constant, so the velocity changes by $a\,\Delta t$. Do this again and again, and you follow the whole fall.
 
-Each step has four parts. Start with the speed $v$ at the start of the step. Find the drag $b v^2$, then the net force $mg - b v^2$, then the acceleration $a = F_\text{net}/m$ (@law:snd-second-law). Last, take this acceleration as constant over the step: the speed at the end is $v + a\,\Delta t$, and it starts the next step. The table gives the first six steps for the shuttlecock, whose weight is $mg = \qty{49.05}{mN}$, with $\Delta t = \qty{0.1}{s}$.
+Each step has four parts, and it begins with the speed $v$ at the start of the step. Find the drag $b v^2$, then the net force $mg - b v^2$, then the acceleration $a = F_\text{net}/m$ (@law:snd-second-law). Last, take this acceleration as constant over the step: the speed at the end is $v + a\,\Delta t$, and it starts the next step. The table gives the first six steps for the shuttlecock, whose weight is $mg = \qty{49.05}{mN}$, with $\Delta t = \qty{0.1}{s}$.
 
 | $t$ (s) | $v$ at the start (m/s) | $F_D$ (mN) | $F_\text{net}$ (mN) | $a$ (m/s²) | $v$ at the end (m/s) |
 | --- | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ Each step has four parts. Start with the speed $v$ at the start of the step. Fin
 | 0.4 | 3.67 | 13.45 | 35.60 | 7.12 | 4.38 |
 | 0.5 | 4.38 | 19.18 | 29.87 | 5.97 | 4.98 |
 
-The table carries all the digits and rounds only what it prints. So a step done by hand from the printed values can differ in the last digit. Read down the columns: the drag grows faster and faster, the net force shrinks, and the speed grows by less in each step. @fig:drg-steps draws each step as a bar, split into the drag and the net force. The moving version of the figure takes one step for each click.
+The table carries all the digits and rounds only what it prints. So a step done by hand from the printed values can differ in the last digit. Read down the columns: the drag grows faster and faster, the net force shrinks, and the speed grows by less in each step. @fig:drg-steps draws each step as a bar, split into the drag and the net force. In the moving version of the figure, a slider adds the steps one at a time.
 
 ::: figure fig:drg-steps {fig=s14-11-steps width=1 interactive=drg-steps}
 The step-by-step computation of the fall of the shuttlecock, with steps of \qty{0.1}{s}, for the first two seconds. Each bar has the height of the weight. The drag of the air at the start of the step is on top, and the net force is below it. Look at how the net force shrinks from step to step as the drag grows.

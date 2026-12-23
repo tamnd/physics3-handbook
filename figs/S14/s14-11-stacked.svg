@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.26pt" height="183.95pt" viewBox="0 0 308.26 183.95">
 <!-- figure s14-11-stacked from figs/S14/s14-11-stacked.py, function stacked; fig:drg-stacked -->
-<metadata id="m3-figure">{"name": "s14-11-stacked", "source": "figs/S14/s14-11-stacked.py", "function": "stacked", "labels": ["fig:drg-stacked"], "sha256": "ab9d0d61226c128d3bddc323013e32b382ce5ab43dad3d1eee988c008e5d5160", "alt": "Two panels. (a) One paper case falls bottom first. A blue arrow marked weight points down from its middle, and a red arrow of the same length, marked drag of the air, points up from its rim. An open arrow on the left, marked velocity, points down. (b) A stack of four nested cases with the same outline. Its two arrows are also equal, and each is four times as long as in (a). Its open arrow is twice as long as in (a)."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-stacked", "source": "figs/S14/s14-11-stacked.py", "function": "stacked", "labels": ["fig:drg-stacked"], "sha256": "de73b21702ade3b18fdfc33f6d6837c5d2c89d63a81c0b0accaba9cd32ac151d", "alt": "Two panels. (a) One paper case falls bottom first. A blue arrow marked weight points down from its middle, and a red arrow of the same length, marked drag of the air, points up from its rim. An open arrow on the left, marked velocity, points down. (b) A stack of four nested cases with the same outline. Its two arrows are also equal, and each is four times as long as in (a). Its open arrow is twice as long as in (a)."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -81,7 +81,7 @@
 <path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.48 0.91 L 2.31 0 L 1.48 -0.91 Z M 3.96 0 " transform="matrix(0, 0.998, 0.998, 0, 65.757, 92.907)"/>
 <path fill="none" stroke-width="1.096" stroke="#be123c" stroke-miterlimit="10" d="M 80.99 -77.19 L 80.99 -66.56 " transform="matrix(0.998, 0, 0, -0.998, -15.036, 2.751)"/>
 <path fill="#be123c" stroke-width="0.889" stroke="#be123c" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.998, -0.998, 0, 65.757, 71.241)"/>
-<path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 51.05 -77.78 L 51.05 -87.99 L 53.8 -87.99 L 49.32 -94.88 L 44.82 -87.99 L 47.6 -87.99 L 47.6 -77.78 Z M 51.05 -77.78 " transform="matrix(0.998, 0, 0, -0.998, -15.036, 2.751)"/>
+<path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 42.41 -60.49 L 42.41 -70.7 L 45.18 -70.7 L 40.68 -77.61 L 36.2 -70.7 L 38.95 -70.7 L 38.95 -60.49 Z M 42.41 -60.49 " transform="matrix(0.998, 0, 0, -0.998, -15.036, 2.751)"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="53.184" y="109.067"/>
 </g>
@@ -115,20 +115,20 @@
 <use xlink:href="#glyph-0-7" x="88.369" y="59.167"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="19.674" y="108.332"/>
+<use xlink:href="#glyph-0-11" x="11.049" y="91.082"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="24.057" y="108.332"/>
+<use xlink:href="#glyph-0-1" x="15.432" y="91.082"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="28.046" y="108.332"/>
-<use xlink:href="#glyph-0-9" x="30.408" y="108.332"/>
+<use xlink:href="#glyph-0-12" x="19.421" y="91.082"/>
+<use xlink:href="#glyph-0-9" x="21.783" y="91.082"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="34.979" y="108.332"/>
-<use xlink:href="#glyph-0-2" x="38.807" y="108.332"/>
-<use xlink:href="#glyph-0-5" x="41.231" y="108.332"/>
-<use xlink:href="#glyph-0-14" x="44.058" y="108.332"/>
+<use xlink:href="#glyph-0-13" x="26.353" y="91.082"/>
+<use xlink:href="#glyph-0-2" x="30.182" y="91.082"/>
+<use xlink:href="#glyph-0-5" x="32.606" y="91.082"/>
+<use xlink:href="#glyph-0-14" x="35.432" y="91.082"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-15" x="44.485" y="176.582"/>
@@ -169,7 +169,7 @@
 <path fill="#1d4ed8" stroke-width="0.889" stroke="#1d4ed8" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, 0.998, 0.998, 0, 241.737, 131.253)"/>
 <path fill="none" stroke-width="1.096" stroke="#be123c" stroke-miterlimit="10" d="M 257.39 -71.15 L 257.39 -19.03 " transform="matrix(0.998, 0, 0, -0.998, -15.036, 2.751)"/>
 <path fill="#be123c" stroke-width="0.889" stroke="#be123c" stroke-miterlimit="10" d="M 3.96 0 L 1.47 0.91 L 2.31 0 L 1.47 -0.91 Z M 3.96 0 " transform="matrix(0, -0.998, -0.998, 0, 241.737, 23.817)"/>
-<path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 227.46 -77.78 L 227.46 -105.08 L 230.2 -105.08 L 225.73 -112 L 221.22 -105.08 L 224 -105.08 L 224 -77.78 Z M 227.46 -77.78 " transform="matrix(0.998, 0, 0, -0.998, -15.036, 2.751)"/>
+<path fill="#ffffff" stroke-width="0.498" stroke="#1f2328" stroke-miterlimit="10" d="M 218.81 -60.49 L 218.81 -87.82 L 221.59 -87.82 L 217.08 -94.73 L 212.6 -87.82 L 215.35 -87.82 L 215.35 -60.49 Z M 218.81 -60.49 " transform="matrix(0.998, 0, 0, -0.998, -15.036, 2.751)"/>
 <g fill="#1d4ed8">
 <use xlink:href="#glyph-0-0" x="229.164" y="147.413"/>
 </g>
@@ -203,20 +203,20 @@
 <use xlink:href="#glyph-0-7" x="264.349" y="11.772"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-11" x="195.654" y="125.412"/>
+<use xlink:href="#glyph-0-11" x="187.029" y="108.162"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-1" x="200.037" y="125.412"/>
+<use xlink:href="#glyph-0-1" x="191.412" y="108.162"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-12" x="204.026" y="125.412"/>
-<use xlink:href="#glyph-0-9" x="206.388" y="125.412"/>
+<use xlink:href="#glyph-0-12" x="195.401" y="108.162"/>
+<use xlink:href="#glyph-0-9" x="197.762" y="108.162"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-13" x="210.959" y="125.412"/>
-<use xlink:href="#glyph-0-2" x="214.787" y="125.412"/>
-<use xlink:href="#glyph-0-5" x="217.211" y="125.412"/>
-<use xlink:href="#glyph-0-14" x="220.038" y="125.412"/>
+<use xlink:href="#glyph-0-13" x="202.333" y="108.162"/>
+<use xlink:href="#glyph-0-2" x="206.162" y="108.162"/>
+<use xlink:href="#glyph-0-5" x="208.586" y="108.162"/>
+<use xlink:href="#glyph-0-14" x="211.412" y="108.162"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-15" x="217.479" y="176.582"/>

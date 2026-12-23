@@ -232,22 +232,23 @@ def case(c, p, w=0.5, h=0.16, n=1, fill="muted!30"):
     return (x, y + h + 0.035 * (n - 1))
 
 
-def skydiver(c, p, s=1.0, arms="out"):
+def skydiver(c, p, s=1.0, arms="out", color="ink"):
     """A skydiver seen from the side, lying flat on the belly with arms and legs spread, the middle of the body at p
-    and length about 1.2 s. arms="up" draws the arms raised to the lines of a parachute (upright body)."""
+    and length about 1.2 s. arms="up" draws the arms raised to the lines of a parachute (upright body). color is
+    the colour of the lines: a light grey lets force arrows drawn over the body show."""
     x, y = p
     w = style.CURVE
     if arms == "out":
-        c.circle((x - 0.5 * s, y), 0.09 * s, color="ink", width=style.VECTOR, fill="white")
-        c.path([(x - 0.41 * s, y), (x + 0.2 * s, y)], color="ink", width=1.6 * w)
-        c.path([(x - 0.3 * s, y), (x - 0.48 * s, y + 0.22 * s), (x - 0.62 * s, y + 0.3 * s)], color="ink", width=w)
-        c.path([(x + 0.2 * s, y), (x + 0.45 * s, y + 0.12 * s), (x + 0.65 * s, y + 0.28 * s)], color="ink", width=w)
+        c.circle((x - 0.5 * s, y), 0.09 * s, color=color, width=style.VECTOR, fill="white")
+        c.path([(x - 0.41 * s, y), (x + 0.2 * s, y)], color=color, width=1.6 * w)
+        c.path([(x - 0.3 * s, y), (x - 0.48 * s, y + 0.22 * s), (x - 0.62 * s, y + 0.3 * s)], color=color, width=w)
+        c.path([(x + 0.2 * s, y), (x + 0.45 * s, y + 0.12 * s), (x + 0.65 * s, y + 0.28 * s)], color=color, width=w)
     else:
-        c.circle((x, y + 0.42 * s), 0.09 * s, color="ink", width=style.VECTOR, fill="white")
-        c.path([(x, y + 0.33 * s), (x, y - 0.12 * s)], color="ink", width=1.6 * w)
+        c.circle((x, y + 0.42 * s), 0.09 * s, color=color, width=style.VECTOR, fill="white")
+        c.path([(x, y + 0.33 * s), (x, y - 0.12 * s)], color=color, width=1.6 * w)
         for k in (-1, 1):
-            c.path([(x, y - 0.12 * s), (x + 0.1 * k * s, y - 0.55 * s)], color="ink", width=w)
-            c.path([(x, y + 0.25 * s), (x + 0.16 * k * s, y + 0.5 * s)], color="ink", width=w)
+            c.path([(x, y - 0.12 * s), (x + 0.1 * k * s, y - 0.55 * s)], color=color, width=w)
+            c.path([(x, y + 0.25 * s), (x + 0.16 * k * s, y + 0.5 * s)], color=color, width=w)
 
 
 def canopy(c, p, half=0.6, h=0.3, hands=None):
