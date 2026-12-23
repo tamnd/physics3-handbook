@@ -2,7 +2,7 @@
 title: A method for any problem
 ---
 
-A bucket on a rope, a train of toy carts and two bottles over a rod look like three new problems. Under the surface they are one problem: some bodies, the forces on each, and the second law for each body. This section turns the five steps of @sec:snd-method into one method for any number of bodies. It also gives two ways to test an answer before you trust it.
+A bucket on a rope, a train of toy carts and two bottles over a rod look like three new problems. Under the surface they are one problem: some bodies, the forces on each, and the second law for each body. This section turns the five steps of @sec:snd-method into one method for any number of bodies, and it gives two ways to test an answer before you trust it.
 
 ## Seven steps
 
@@ -16,7 +16,7 @@ The method of @sec:snd-method works on one body. In this chapter the bodies come
 6. *Solve.* You now have as many equations as unknowns. Solve them for the acceleration first, then for the forces.
 7. *Check.* Test the answer with its units and with the limiting cases below.
 
-Step 3 saves work later. Two bottles over a pulley move in opposite directions, one up and one down. Give the rising bottle an axis up and the falling bottle an axis down. Then both have the same positive $a$, and step 5 is one short line. If $a$ comes out negative, the bodies move the other way.
+Step 3 saves work later: two bottles over a pulley move in opposite directions, one up and one down. Give the rising bottle an axis up and the falling bottle an axis down. Then both have the same positive $a$, and step 5 is one short line. If $a$ comes out negative, the bodies move the other way.
 
 ::: figure fig:nla-method {fig=s14-13-method width=1 interactive=nla-method}
 The seven steps of the method as a flow chart, for the bucket of @ex:nla-bucket. Under each step is what that step gives for the bucket. Follow the arrows: the check comes after the answer, not before it.
@@ -31,7 +31,7 @@ The bucket of @fig:spr-pulley has a mass $m = \qty{5.0}{kg}$. It hangs from a li
 
 Inputs: $m = \qty{5.0}{kg}$, the pull of the hand $F = \qty{60}{N}$, the rise $\Delta x = \qty{2.0}{m}$, $g = \const{g}$. The rope and the pulley are light, the pulley is smooth, and the air drag is too small to count.
 
-Estimate: the weight is about \qty{50}{N}, so the net force is about \qty{10}{N} up. On a mass of \qty{5}{kg} this gives about \qty{2}{m/s^2}.
+Estimate: the weight is about \qty{50}{N}, so the net force is about \qty{10}{N} up, and on a mass of \qty{5}{kg} this gives about \qty{2}{m/s^2}.
 
 *The bodies:* the bucket. *The diagrams:* two forces act on it, the pull of the rope $F_T$ up and the weight $mg = \qty{49.05}{N}$ down. *The axes:* up is positive, the way the bucket will move. *The second law:* $F_T - mg = ma$. *The link:* the rope passes on the pull of the hand, so $F_T = F = \qty{60}{N}$. *Solve:*
 $$ a = \frac{F_T - mg}{m} = \frac{\qty{60}{N} - \qty{49.05}{N}}{\qty{5.0}{kg}} = \qty{2.19}{m/s^2} \approx \qty{2.2}{m/s^2} , $$
@@ -49,11 +49,11 @@ The bucket of @ex:nla-bucket. (a) A person pulls down on the rope, and the bucke
 
 ## Limiting cases
 
-A formula can have the right units and still be wrong. You need a second test, and the best one costs no more than a line of arithmetic. A **limiting case** is a value of an input at which you know the answer without the formula. Often it is an input of zero, two inputs that are equal, or one input much larger than another. Put that value into the formula. If the formula does not give the answer that you know, it is wrong.
+A formula can have the right units and still be wrong, so you need a second test. How can you test a formula without a lab? The best test costs no more than a line of arithmetic. A **limiting case** is a value of an input at which you know the answer without the formula. Often it is an input of zero, two inputs that are equal, or one input much larger than another. Put that value into the formula, and if it does not give the answer that you know, the formula is wrong.
 
 Three limiting cases come back again and again in this chapter. When a force goes to zero, the body moves as if that force were not there; with only its weight, it falls with $a = g$ down. When two pulls on a body are equal and opposite, its acceleration is zero. When one mass is much larger than the others, the small masses hardly matter. The large one then moves as if it were on its own.
 
-Here is a limiting case at work. A student forgets the weight of the bucket and writes $a = F_T/m$. With no pull, this formula gives $a = 0$, so a bucket that you let go would float in the air. That is wrong, so the formula is wrong. A formula that passes two or three limiting cases and the test of units is often right, but not always. A formula that fails one of them is always wrong.
+Here is a limiting case at work: a student forgets the weight of the bucket and writes $a = F_T/m$. With no pull, this formula gives $a = 0$, so a bucket that you let go would float in the air. That is wrong, so the formula is wrong. A formula that passes two or three limiting cases and the test of units is often right, but not always. A formula that fails one of them is always wrong.
 
 ## The units as a check
 
@@ -61,7 +61,7 @@ Each term of a sum must have the same unit, and both sides of an equation too. I
 
 ## A checklist
 
-Most wrong answers in this chapter come from a few mistakes. Read your diagrams and equations against this list before you solve them.
+Most wrong answers in this chapter come from a few mistakes, so read your diagrams and equations against this list before you solve them.
 
 - Every arrow on a diagram has a body that exerts it. There is no "force of the motion" and no force $ma$: $ma$ is what the forces cause, not one of them (@sec:snd-law).
 - A string pulls along its own line, away from the body. It never pushes.

@@ -2,7 +2,7 @@
 title: Bodies that move together
 ---
 
-A toy train, a car with a trailer and two bottles on one string have something in common. A link between the bodies makes them move together. This section shows how to treat such bodies with the method of @sec:nla-method, one body at a time or all of them as one.
+A toy train, a car with a trailer and two bottles on one string have one thing in common: a link between the bodies makes them move together. This section shows how to treat such bodies with the method of @sec:nla-method, one body at a time or all of them as one.
 
 ## One system or several
 
@@ -13,7 +13,7 @@ You can choose the system in two ways, as in @sec:trd-systems. Take all the bodi
 ## A train of three carts
 
 ::: example ex:nla-train (A train of three carts)
-Three carts stand in a row on a smooth level track, @fig:nla-train. From the front, their masses are $m_1 = \qty{1.0}{kg}$, $m_2 = \qty{1.5}{kg}$ and $m_3 = \qty{1.5}{kg}$. Light strings that do not stretch link the carts. A string on the front cart pulls forward with $F = \qty{12}{N}$. Find the acceleration and the pull of each string between the carts.
+Three carts stand in a row on a smooth level track, @fig:nla-train. From the front, their masses are $m_1 = \qty{1.0}{kg}$, $m_2 = \qty{1.5}{kg}$ and $m_3 = \qty{1.5}{kg}$. Light strings that do not stretch link the carts, and a string on the front cart pulls forward with $F = \qty{12}{N}$. Find the acceleration and the pull of each string between the carts.
 
 Inputs: $m_1$, $m_2$, $m_3$ and $F$ as above. The track is smooth and level, the strings are light, and the air drag is too small to count. Call the pull of the string behind the front cart $F_{T1}$, and the pull of the string in front of the rear cart $F_{T2}$.
 
@@ -30,7 +30,7 @@ $$ F_{T1} = F_{T2} + m_2\, a = \qty{4.5}{N} + \qty{1.5}{kg} \times \qty{3.0}{m/s
 
 Units: $\mathrm{N/kg} = \mathrm{m/s^2}$, and $\mathrm{kg \cdot m/s^2} = \mathrm{N}$.
 
-Check: the front cart has not been used yet, so it gives a free test. Its net force is $F - F_{T1} = \qty{12}{N} - \qty{9.0}{N} = \qty{3.0}{N}$, and $m_1\, a = \qty{1.0}{kg} \times \qty{3.0}{m/s^2} = \qty{3.0}{N}$. The two agree. For a limiting case, let the mass of the rear cart go to zero. Then $F_{T2} = m_3\, a$ goes to zero too, as it must for a string that pulls on nothing.
+Check: the front cart has not been used yet, so it gives a free test. Its net force is $F - F_{T1} = \qty{12}{N} - \qty{9.0}{N} = \qty{3.0}{N}$, and $m_1\, a = \qty{1.0}{kg} \times \qty{3.0}{m/s^2} = \qty{3.0}{N}$, so the two agree. For a limiting case, let the mass of the rear cart go to zero. Then $F_{T2} = m_3\, a$ goes to zero too, as it must for a string that pulls on nothing.
 :::
 
 ::: figure fig:nla-train {fig=s14-13-train width=1}
@@ -43,7 +43,7 @@ The pulls fall from \qty{12}{N} at the front to \qty{9.0}{N} and then \qty{4.5}{
 
 Does it matter at which end you pull a pair of connected bodies? @ex:trd-blocks answered this for two blocks that push on each other. @fig:nla-two-blocks gives the same test for a string. Blocks of \qty{3.0}{kg} and \qty{1.0}{kg} stand on a smooth table, linked by a light string, and a hand pulls with \qty{6.0}{N}.
 
-The acceleration does not change: $a = \qty{6.0}{N} / \qty{4.0}{kg} = \qty{1.5}{m/s^2}$ either way. The pull of the string changes. Pull the large block, and the string speeds up the small block only, so it pulls with $\qty{1.0}{kg} \times \qty{1.5}{m/s^2} = \qty{1.5}{N}$. Pull the small block, and the string speeds up the large block, so it pulls with $\qty{3.0}{kg} \times \qty{1.5}{m/s^2} = \qty{4.5}{N}$. A weak string can hold in the first case and break in the second.
+The acceleration is $a = \qty{6.0}{N} / \qty{4.0}{kg} = \qty{1.5}{m/s^2}$ either way, but the pull of the string changes. Pull the large block, and the string speeds up the small block only, so it pulls with $\qty{1.0}{kg} \times \qty{1.5}{m/s^2} = \qty{1.5}{N}$. Pull the small block, and the string speeds up the large block, so it pulls with $\qty{3.0}{kg} \times \qty{1.5}{m/s^2} = \qty{4.5}{N}$. A weak string can hold in the first case and break in the second.
 
 ::: figure fig:nla-two-blocks {fig=s14-13-two-blocks width=0.9}
 Two blocks linked by a string on a smooth table, pulled with \qty{6.0}{N} at one end. (a) Pulled at the large block, the string pulls each block with \qty{1.5}{N}. (b) Pulled at the small block, it pulls with \qty{4.5}{N}. The acceleration is \qty{1.5}{m/s^2} in both cases.
@@ -51,7 +51,7 @@ Two blocks linked by a string on a smooth table, pulled with \qty{6.0}{N} at one
 
 ## A string can only pull
 
-A string pulls along its own line, toward its middle. It cannot push. Push the rear cart of the train forward, and the strings go slack. The rear cart then speeds up on its own, until it runs into the middle cart. The link of step 5 holds only while each string stays tight. A bar or a push between two faces can push, so a bar can also slow a trailer down.
+A string pulls along its own line, toward its middle, and it cannot push. Push the rear cart of the train forward, and the strings go slack. The rear cart then speeds up on its own, until it runs into the middle cart. The link of step 5 holds only while each string stays tight. A bar or a push between two faces can push, so a bar can also slow a trailer down.
 
 The method of this section uses three more conditions. The strings are light, so the pull is the same at both ends of each string. A heavy chain needs a net force to speed up its own mass, so its pull falls along its length. The track is smooth, so the only forces along it are the pulls of the strings. With friction, each cart has one more force on its diagram (@sec:frc-friction). The track is level, so the weights have no part along it. On a slope, part of each weight acts along the track (@sec:frc-slope-parts).
 
