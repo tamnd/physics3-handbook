@@ -486,6 +486,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the distance from the centre of the egg
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the radius of a bubble
   - latex: 'T'
     meaning: a period
     volume: E1
@@ -521,6 +524,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the period of an orbit, or the return time of earthquakes'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the absolute temperature
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -616,6 +622,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thickness of a slab
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the depth of a bubble under the surface
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -772,6 +781,9 @@ symbols:
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the first principal plane'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the scale height
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -852,6 +864,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the mass of an animal'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the mass of the air in a column, or of water
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -1364,6 +1379,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the thickness of a slab
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the rate at which the standard air cools with height
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -1425,6 +1443,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the magnitude of an earthquake'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the molar mass
   - latex: 'M_{21}'
     macro: 'M_{21}'
     meaning: the mutual inductance of two coils
@@ -1538,6 +1559,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the factor of the length of a tube from one level to the next'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the surface tension
   - latex: '\omega_\mathrm{d}'
     macro: '\omega_\mathrm{d}'
     meaning: the angular frequency of a damped swing
@@ -1794,6 +1818,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the parameter of the hyperbola, $2b^2/d$, or the power in the angle law $N \propto 1/\sin^p(\theta/2)$'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the pressure of the air
   - latex: 'P'
     meaning: the mean power
     concept: power
@@ -1986,6 +2013,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the temperature of the warm side of a layer, or of the first body
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the temperature of a first point on the saturation curve
   - latex: 'L_1'
     macro: 'L_1'
     meaning: 'the length 1 m'
@@ -2011,10 +2041,18 @@ symbols:
     macro: '\rho_0'
     meaning: 'the density of the air ahead of the shock'
     volume: F1
+    local:
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the density of the air at the ground
   - latex: 'p_0'
     macro: 'p_0'
     meaning: 'the pressure of the air ahead of the shock'
     volume: F1
+    local:
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the pressure at sea level
   - latex: 't_\text{d}'
     macro: 't_\text{d}'
     meaning: 'the drain time of a bottle'
@@ -2407,6 +2445,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the area that the heat crosses
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the area of the base of a column
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2542,6 +2583,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the temperature of a body at the start of its cooling
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the temperature of the standard atmosphere at sea level
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -3198,6 +3242,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the boiling point of water
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the boiling point
   - latex: 'f_\mathrm{b}'
     macro: 'f_\mathrm{b}'
     meaning: the beat frequency
@@ -3229,6 +3276,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: 'the energy of the photon in units of $m_\mathrm{e}c^2$'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the energy of a molecule
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -3424,6 +3474,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the charge number of the particle, 2 for an alpha particle'
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the height above sea level
   - latex: '\bar{z}'
     macro: '\bar{z}'
     meaning: the conjugate of a complex number
@@ -5964,6 +6017,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the temperature of the cold side of a layer, or of the second body
+      # B1 chapter 7, Boiling, freezing and pressure
+      - scope: B1/07-boiling-freezing-and-pressure
+        meaning: the temperature of a second point on the saturation curve
   - latex: '\theta'''
     macro: '\theta'''
     meaning: 'the angle of the ray in the core, from the axis'
@@ -6279,3 +6335,24 @@ symbols:
     macro: 'r_i'
     meaning: 'the residual of a point'
     volume: F1
+  # B1 chapter 7, Boiling, freezing and pressure
+  - latex: 'p_\mathrm{s}'
+    macro: 'p_\mathrm{s}'
+    meaning: the saturation vapour pressure
+    volume: B1
+  - latex: 'h_\mathrm{v}'
+    macro: 'h_\mathrm{v}'
+    meaning: the enthalpy per kilogram of the vapour
+    volume: B1
+  - latex: 'h_\mathrm{l}'
+    macro: 'h_\mathrm{l}'
+    meaning: the enthalpy per kilogram of the liquid
+    volume: B1
+  - latex: 'p_1'
+    macro: 'p_1'
+    meaning: the pressure of a first point on the saturation curve
+    volume: B1
+  - latex: 'p_2'
+    macro: 'p_2'
+    meaning: the pressure of a second point on the saturation curve
+    volume: B1
