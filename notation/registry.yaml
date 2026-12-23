@@ -523,6 +523,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'a correlation coefficient'
       # F2 chapter 12, Systematic errors and the history of constants
       - scope: F2/12-systematic-errors
         meaning: 'the radius from the mirror to the slit'
@@ -2172,6 +2175,9 @@ symbols:
     meaning: the power at each moment
     volume: E1
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the coverage probability of an interval'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the pressure at the base of a column'
@@ -2855,6 +2861,9 @@ symbols:
     meaning: the stretch of a hanging spring at rest
     volume: M2
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the gap between two results'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the width of a bin'
@@ -3496,6 +3505,9 @@ symbols:
     meaning: the displacement of a string at a place and a time
     volume: M2
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the estimate'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the ratio of lead-207 to lead-204 in a body'
@@ -3572,6 +3584,9 @@ symbols:
     meaning: Young's modulus
     volume: M2
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the measurand'
       # A1 chapter 7, The Sun as a star
       - scope: A1/07-the-sun-as-a-star
         meaning: 'the distance of a spot north of the centre of the disk, in radii of the disk'
@@ -4866,6 +4881,9 @@ symbols:
     meaning: the relative vorticity, the vertical curl of a current
     volume: F3
     local:
+      # F2 chapter 13, Reporting a result
+      - scope: F2/13-reporting-a-result
+        meaning: 'the gap between two results in units of its standard uncertainty'
       # F2 chapter 8, Combining measurements
       - scope: F2/08-combining-measurements
         meaning: 'the normalized difference, $d/u(d)$'
@@ -8063,6 +8081,15 @@ symbols:
   - latex: 'h_\mathrm{p}'
     macro: 'h_\mathrm{p}'
     meaning: 'the height of the phone above the floor'
+    volume: F2
+  - latex: 't_p(\nu)'
+    meaning: 'the factor of the $t$ distribution for the probability $p$'
+    volume: F2
+  - latex: '\nu_\mathrm{eff}'
+    meaning: 'the effective degrees of freedom of a budget'
+    volume: F2
+  - latex: 'u_\mathrm{r}'
+    meaning: 'a relative standard uncertainty, $u/\lvert y \rvert$'
     volume: F2
   # B1 chapter 8, Water at small scales
   - latex: '\ell_\mathrm{c}'
