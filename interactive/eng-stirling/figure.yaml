@@ -3,7 +3,9 @@
 # (eq:eng-stirling-work). The heat in is n R T_h ln(82/80) on the hot isotherm, plus the share 1 - e of the heat
 # C_V (T_h - T_c) of the step at a fixed volume that the regenerator does not give back. At the start values (70 °C,
 # 20 °C, a perfect regenerator) the work is 32.2 mJ and the efficiency 0.146 = 1 - 293/343, as in ex:eng-toy; with
-# no regenerator it is 0.0093. With the bottom plate colder the loop runs the other way, as on ice in lab:eng-stirling.
+# no regenerator it is 0.0093. With the bottom plate colder,
+# an engine turned the old way would run its loop anticlockwise and take work, so it turns backward and the loop runs
+# clockwise again, as on ice in lab:eng-stirling.
 inputs:
   - key: th
     label:
@@ -60,8 +62,8 @@ say:
     en: "With the two plates at one temperature the two isotherms meet, the loop closes to a line and the engine does no work."
     vi: "Khi hai tấm cùng nhiệt độ, hai đường đẳng nhiệt trùng nhau, vòng khép lại thành một đoạn thẳng và động cơ không sinh công."
   backward:
-    en: "Now the bottom plate is the colder one. The loop runs the other way round, and the engine turns backward, as it does on ice."
-    vi: "Giờ tấm dưới là tấm lạnh hơn. Vòng đi theo chiều ngược lại, và động cơ quay ngược, như khi đặt trên nước đá."
+    en: "Now the bottom plate is the colder one. Turned the old way, the loop would run anticlockwise and take work. So the engine turns backward, the loop runs clockwise again and the engine gives work, as it does on ice."
+    vi: "Giờ tấm dưới là tấm lạnh hơn. Nếu quay theo chiều cũ, vòng sẽ đi ngược chiều kim đồng hồ và nhận công. Vì thế động cơ quay ngược, vòng lại đi theo chiều kim đồng hồ và động cơ sinh công, như khi đặt trên nước đá."
 checks:
   # ex:eng-toy with a perfect regenerator: 32.2 mJ and 0.146
   - in: {}
