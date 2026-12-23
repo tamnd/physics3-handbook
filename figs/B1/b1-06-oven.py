@@ -46,7 +46,7 @@ def oven(c):
     wavy(c, (2.75, 1.9), (2.6, 0.7), n=4)
     c.text((-0.12, 2.0), "door with grid", pos="above")
     c.text((1.2, 1.5), "metal box", pos="center")
-    c.text((0.6, 0.22), "turntable", pos="above", size="footnotesize")
+    c.text((0.62, 0.32), "turntable", pos="above", size="footnotesize")
     c.text((1.6, 0.62), "food", pos="above")
     c.text((3.2, 2.35), "waveguide", pos="above")
     c.text((3.9, 1.2), "magnetron", pos="below")

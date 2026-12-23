@@ -2,7 +2,7 @@
 title: The surface and the inside
 ---
 
-You can hold your hand in an oven at $\qty{180}{°C}$ for a moment, but not in a pot of water at $\qty{100}{°C}$. The air is hotter, yet the water burns first. So the temperature of the oven or the pot does not settle how fast food warms. Heat must first cross the surface, from the air, the water or the oil into the food. In this section we describe that step with one coefficient. Then we compare it with the conduction inside and find which of the two sets the pace.
+You can hold your hand in an oven at $\qty{180}{°C}$ for a moment, but not in a pot of water at $\qty{100}{°C}$. The air is hotter, yet it is the water that burns you. So the temperature of the oven or the pot does not settle how fast food warms. Heat must first cross the surface, from the air, the water or the oil into the food. In this section we describe that step with one coefficient. Then we compare it with the conduction inside and find which of the two sets the pace.
 
 ## The heat transfer coefficient
 
@@ -43,7 +43,7 @@ $$ \tau = \frac{mc}{hA} , $$ {#eq:cok-lumped-tau}
 and for a sphere, with $m/A = \rho R/3$, $\tau = \rho c R/(3h)$. @fig:cok-biot shows the temperature at the centre and at the surface for a small and a large Biot number.
 
 ::: figure fig:cok-biot {fig=b1-06-biot width=1}
-The temperature at the centre (solid) and at the surface (dashed) of a sphere put into a fluid, against $Dt/R^2$. The curves come from the series for a sphere with the flux of @eq:cok-surface-flux at its surface. The quantity $\theta = (T - T_\mathrm{f})/(T_0 - T_\mathrm{f})$ is the part of the step still to come. (a) $\mathrm{Bi} = 0.1$: the centre and the surface fall together, close to Newton's law (dotted). (b) $\mathrm{Bi} = 10$: the surface reaches the fluid at once, and the centre lags. Mind the different time axes.
+The temperature at the centre (solid) and at the surface (dashed) of a sphere put into a fluid, against $Dt/R^2$. The curves come from the series for a sphere with the flux of @eq:cok-surface-flux at its surface. The quantity $\theta = (T - T_\mathrm{f})/(T_0 - T_\mathrm{f})$ is the part of the step still to come. (a) $\mathrm{Bi} = 0.1$: the centre and the surface fall together, close to Newton's law (dotted). (b) $\mathrm{Bi} = 10$: the surface soon gets near the temperature of the fluid, while the centre lags. Mind the different time axes.
 :::
 
 ::: example ex:cok-pea (A pea in the pot and on the plate)
@@ -51,29 +51,29 @@ A pea has a radius of $\qty{4}{mm}$ and is 79 percent water, so by @eq:cok-mix i
 
 *Estimate.* In the water $\mathrm{Bi}$ is large, and the time is a few times $R^2/(\pi^2 D)$, some tens of seconds. In the air it is small, and the time is set by $h$.
 
-*Solution.* In boiling water, $\mathrm{Bi} = \qty{1500}{W/(m^2 K)} \times \qty{0.004}{m}/\qty{0.6}{W/(m K)} = 10$. The surface is held near $\qty{100}{°C}$, and the time constant of @sec:cok-egg is $\tau = (\qty{0.004}{m})^2/(\pi^2 \times \qty{1.5e-7}{m^2/s}) = \qty{10.8}{s}$. By @eq:cok-egg-time a pea from the fridge has its centre at $\qty{85}{°C}$ after $\qty{10.8}{s} \times 2.549 = \qty{27.5}{s}$. On a plate in still air at $\qty{20}{°C}$, $\mathrm{Bi} = \qty{8}{W/(m^2 K)} \times \qty{0.004}{m}/\qty{0.6}{W/(m K)} = 0.053$. The pea cools as a whole, with
+*Solution.* In boiling water, $\mathrm{Bi} = \qty{1500}{W/(m^2 K)} \times \qty{0.004}{m}/\qty{0.6}{W/(m K)} = 10$. Take the surface as held at $\qty{100}{°C}$. Then the time constant of @sec:cok-egg is $\tau = (\qty{0.004}{m})^2/(\pi^2 \times \qty{1.5e-7}{m^2/s}) = \qty{10.8}{s}$. By @eq:cok-egg-time a pea from the fridge has its centre at $\qty{85}{°C}$ after $\qty{10.8}{s} \times 2.549 = \qty{27.5}{s}$. On a plate in still air at $\qty{20}{°C}$, $\mathrm{Bi} = \qty{8}{W/(m^2 K)} \times \qty{0.004}{m}/\qty{0.6}{W/(m K)} = 0.053$. The pea cools as a whole, with
 $$ \tau = \frac{\rho c_p R}{3h} = \frac{\qty{1000}{kg/m^3} \times \qty{3660}{J/(kg K)} \times \qty{0.004}{m}}{3 \times \qty{8}{W/(m^2 K)}} = \qty{610}{s} . $$
 From $\qty{100}{°C}$ to $\qty{60}{°C}$ the step to the air falls from $\qty{80}{K}$ to $\qty{40}{K}$, which takes $\tau\ln 2 = \qty{423}{s}$, or 7 minutes.
 
-*Check.* The same pea heats in half a minute and cools in ten. In the water the inside sets the time, and in the air the surface does.
+*Check.* The same pea heats in half a minute and needs 7 minutes to cool to $\qty{60}{°C}$. In the water the inside sets the time, and in the air the surface does. The short calculation in the water is too short by about a fifth. At $\mathrm{Bi} = 10$ the surface is not held at $\qty{100}{°C}$ but stays a little below it, and the full series for a sphere gives about $\qty{33}{s}$. A wet hot pea also cools by evaporation, which the model leaves out, so a real pea cools faster.
 :::
 
 ## A cup of tea
 
-A cup of tea is a liquid, and currents in it mix it as it cools. Its temperature is nearly the same everywhere, although conduction would give a Biot number near 1. So the tea follows Newton's law of cooling, @eq:fod-cooling-solution. The simulated readings of the lab of F3 give a mug of hot water a time constant of 23 to 30 minutes (@lab:fod-cooling-mug). We take $\tau = \qty{25}{min}$ as a model value.
+A cup of tea is a liquid, and currents in it mix it as it cools. Its temperature is nearly the same everywhere, although conduction would give a Biot number near 1. So the tea follows Newton's law of cooling, @eq:fod-cooling-solution. The simulated readings of the lab of F3 give a mug of hot water a time constant of 23 to 30 minutes (@lab:fod-cooling-mug). We take $\tau = \qty{25}{min}$ as a model value. A time constant found for an open mug already holds the heat lost by evaporation.
 
 ::: example ex:cok-tea (Milk first or milk last?)
 A cup holds $\qty{0.25}{kg}$ of tea at $\qty{90}{°C}$ in a room at $\qty{20}{°C}$. You will add $\qty{0.025}{kg}$ of milk from the fridge at $\qty{5}{°C}$ and drink the tea after 10 minutes. Is the tea cooler if the milk goes in at the start or at the end?
 
 *Estimate.* A hotter cup loses heat faster. The tea without milk stays hotter, so it loses more in the ten minutes. Milk last should give the cooler tea.
 
-*Solution.* Take the milk with the heat capacity of the tea, so a mixture has the temperature $(m_1 T_1 + m_2 T_2)/(m_1 + m_2)$. In 10 minutes the step to the room falls by $e^{-10/25} = 0.6703$. With the milk first, the tea starts at $(0.25 \times 90 + 0.025 \times 5)/0.275 = \qty{82.27}{°C}$. It ends at $\qty{20}{°C} + \qty{62.27}{K} \times 0.6703 = \qty{61.74}{°C}$. With the milk last, the tea reaches $\qty{20}{°C} + \qty{70}{K} \times 0.6703 = \qty{66.92}{°C}$, and the milk brings it to $(0.25 \times 66.92 + 0.025 \times 5)/0.275 = \qty{61.29}{°C}$.
+*Solution.* Take the milk with the heat capacity of the tea, so a mixture has the temperature $(m_1 T_1 + m_2 T_2)/(m_1 + m_2)$. The time constant grows with the mass at the same surface, if we leave out the heat capacity of the cup. So the mixture has $\tau = \qty{25}{min} \times 0.275/0.25 = \qty{27.5}{min}$. With the milk first, the tea starts at $(0.25 \times 90 + 0.025 \times 5)/0.275 = \qty{82.27}{°C}$. In 10 minutes the step to the room falls by $e^{-10/27.5} = 0.6951$, so the tea ends at $\qty{20}{°C} + \qty{62.27}{K} \times 0.6951 = \qty{63.29}{°C}$. With the milk last, the step falls by $e^{-10/25} = 0.6703$. The tea reaches $\qty{20}{°C} + \qty{70}{K} \times 0.6703 = \qty{66.92}{°C}$, and the milk brings it to $(0.25 \times 66.92 + 0.025 \times 5)/0.275 = \qty{61.29}{°C}$.
 
-*Check.* Milk last gives tea cooler by $\qty{0.45}{K}$, which you will not taste. The milk also adds mass, which lengthens $\tau$ a little; that is left out.
+*Check.* Milk last gives tea cooler by $\qty{2.0}{K}$. Two causes have the same sign: the hotter tea loses heat faster, and the smaller mass cools faster. The second is the larger. With $\tau = \qty{25}{min}$ for both, the milk first would end at $\qty{61.74}{°C}$, so only $\qty{0.45}{K}$ of the $\qty{2.0}{K}$ comes from the first.
 :::
 
 ::: figure fig:cok-tea {fig=b1-06-tea width=0.8}
-The tea of @ex:cok-tea against the time, by Newton's law of cooling with $\tau = \qty{25}{min}$ in a room at $\qty{20}{°C}$. With the milk first (solid) the tea drops to $\qty{82.3}{°C}$ at once and then cools. With the milk last (dashed) it cools from $\qty{90}{°C}$ and drops at 10 minutes. The two end $\qty{0.45}{K}$ apart.
+The tea of @ex:cok-tea against the time, by Newton's law of cooling in a room at $\qty{20}{°C}$. With the milk first (solid) the tea drops to $\qty{82.3}{°C}$ at once and then cools with $\tau = \qty{27.5}{min}$. With the milk last (dashed) it cools from $\qty{90}{°C}$ with $\tau = \qty{25}{min}$ and drops at 10 minutes. The two end $\qty{2.0}{K}$ apart.
 :::
 
 ## Frying, boiling and the crust

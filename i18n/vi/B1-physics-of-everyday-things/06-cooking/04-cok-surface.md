@@ -1,7 +1,7 @@
 ---
 title: Bề mặt và bên trong
 source: content/B1-physics-of-everyday-things/06-cooking/04-cok-surface.md
-source_hash: "d358e019"
+source_hash: "7be72dab"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,9 +36,9 @@ Nước cho thông lượng gấp 34 lần không khí trong lò.
 
 Nhiệt từ bên ngoài tới thức ăn đi qua hai bước nối tiếp nhau. Nó đi từ chất lưu tới bề mặt, rồi dẫn từ bề mặt vào tâm. Mỗi bước cần một hiệu nhiệt độ để cho thông lượng $q$ đi qua. Ở bề mặt, hiệu ấy là $q/h$, theo @eq:cok-surface-flux. Qua một lớp dày $R$, nó vào khoảng $qR/k$, theo @eq:cok-flux. Tỉ số của hiệu thứ hai với hiệu thứ nhất là **số Biot**,
 $$ \mathrm{Bi} = \frac{hR}{k} , $$ {#eq:cok-biot}
-với $R$ là bán kính của hình cầu hay nửa bề dày của tấm, và $k$ là hệ số dẫn nhiệt của thức ăn. Nó là một số thuần túy.
+với $R$ là bán kính của hình cầu hay nửa bề dày của tấm, và $k$ là độ dẫn nhiệt của thức ăn. Nó là một số thuần túy.
 
-Khi $\mathrm{Bi}$ lớn, bên trong cản dòng nhiệt nhiều hơn bề mặt. Ngay sau lúc đầu, bề mặt đã gần bằng nhiệt độ của chất lưu, còn bên trong chậm lại phía sau. Các mô hình của @sec:cok-diffusion và @sec:cok-egg giữ bề mặt ở nhiệt độ của chất lưu, nên chúng cần $\mathrm{Bi}$ lớn. Với quả trứng $\qty{60}{g}$ trong nước sôi, với $k = \qty{0.6}{W/(m K)}$,
+Khi $\mathrm{Bi}$ lớn, bên trong cản dòng nhiệt nhiều hơn bề mặt. Ngay sau lúc đầu, bề mặt đã gần bằng nhiệt độ của chất lưu, còn nhiệt độ bên trong thay đổi chậm hơn. Các mô hình của @sec:cok-diffusion và @sec:cok-egg giữ bề mặt ở nhiệt độ của chất lưu, nên chúng cần $\mathrm{Bi}$ lớn. Với quả trứng $\qty{60}{g}$ trong nước sôi, với $k = \qty{0.6}{W/(m K)}$,
 $$ \mathrm{Bi} = \frac{\qty{1500}{W/(m^2 K)} \times \qty{0.0243}{m}}{\qty{0.6}{W/(m K)}} = 61 , $$
 và mô hình của @sec:cok-egg là một mô hình tốt.
 
@@ -47,7 +47,7 @@ $$ \tau = \frac{mc}{hA} , $$ {#eq:cok-lumped-tau}
 và với hình cầu, vì $m/A = \rho R/3$, ta có $\tau = \rho c R/(3h)$. @fig:cok-biot cho nhiệt độ ở tâm và ở bề mặt khi số Biot nhỏ và khi số Biot lớn.
 
 ::: figure fig:cok-biot {fig=b1-06-biot width=1}
-Nhiệt độ ở tâm (nét liền) và ở bề mặt (nét đứt) của một hình cầu được thả vào chất lưu, theo $Dt/R^2$. Các đường cong tính từ chuỗi cho hình cầu với thông lượng của @eq:cok-surface-flux ở bề mặt. Đại lượng $\theta = (T - T_\mathrm{f})/(T_0 - T_\mathrm{f})$ là phần của bước nhảy còn chưa tới. (a) $\mathrm{Bi} = 0{,}1$: tâm và bề mặt cùng giảm, gần với định luật Newton (nét chấm). (b) $\mathrm{Bi} = 10$: bề mặt đạt ngay nhiệt độ của chất lưu, còn tâm chậm lại phía sau. Chú ý rằng hai trục thời gian khác nhau.
+Nhiệt độ ở tâm (nét liền) và ở bề mặt (nét đứt) của một hình cầu được thả vào chất lưu, theo $Dt/R^2$. Các đường cong tính từ chuỗi cho hình cầu với thông lượng của @eq:cok-surface-flux ở bề mặt. Đại lượng $\theta = (T - T_\mathrm{f})/(T_0 - T_\mathrm{f})$ là phần của bước nhảy còn chưa tới. (a) $\mathrm{Bi} = 0{,}1$: tâm và bề mặt cùng giảm, gần với định luật Newton (nét chấm). (b) $\mathrm{Bi} = 10$: bề mặt sớm gần tới nhiệt độ của chất lưu, còn tâm thay đổi chậm hơn. Chú ý rằng hai trục thời gian khác nhau.
 :::
 
 ::: example ex:cok-pea (Hạt đậu trong nồi và trên đĩa)
@@ -55,29 +55,29 @@ Một hạt đậu Hà Lan có bán kính $\qty{4}{mm}$ và chứa 79 phần tr�
 
 *Ước lượng.* Trong nước, $\mathrm{Bi}$ lớn, và thời gian bằng vài lần $R^2/(\pi^2 D)$, cỡ vài chục giây. Trong không khí, $\mathrm{Bi}$ nhỏ, và thời gian do $h$ quyết định.
 
-*Lời giải.* Trong nước sôi, $\mathrm{Bi} = \qty{1500}{W/(m^2 K)} \times \qty{0.004}{m}/\qty{0.6}{W/(m K)} = 10$. Bề mặt được giữ gần $\qty{100}{°C}$, và hằng số thời gian của @sec:cok-egg là $\tau = (\qty{0.004}{m})^2/(\pi^2 \times \qty{1.5e-7}{m^2/s}) = \qty{10.8}{s}$. Theo @eq:cok-egg-time, hạt đậu lấy từ tủ lạnh có tâm đạt $\qty{85}{°C}$ sau $\qty{10.8}{s} \times 2{,}549 = \qty{27.5}{s}$. Trên đĩa trong không khí lặng ở $\qty{20}{°C}$, $\mathrm{Bi} = \qty{8}{W/(m^2 K)} \times \qty{0.004}{m}/\qty{0.6}{W/(m K)} = 0{,}053$. Hạt đậu nguội đi như một khối, với
+*Lời giải.* Trong nước sôi, $\mathrm{Bi} = \qty{1500}{W/(m^2 K)} \times \qty{0.004}{m}/\qty{0.6}{W/(m K)} = 10$. Coi bề mặt được giữ ở $\qty{100}{°C}$. Khi đó hằng số thời gian của @sec:cok-egg là $\tau = (\qty{0.004}{m})^2/(\pi^2 \times \qty{1.5e-7}{m^2/s}) = \qty{10.8}{s}$. Theo @eq:cok-egg-time, hạt đậu lấy từ tủ lạnh có tâm đạt $\qty{85}{°C}$ sau $\qty{10.8}{s} \times 2{,}549 = \qty{27.5}{s}$. Trên đĩa trong không khí lặng ở $\qty{20}{°C}$, $\mathrm{Bi} = \qty{8}{W/(m^2 K)} \times \qty{0.004}{m}/\qty{0.6}{W/(m K)} = 0{,}053$. Hạt đậu nguội đi như một khối, với
 $$ \tau = \frac{\rho c_p R}{3h} = \frac{\qty{1000}{kg/m^3} \times \qty{3660}{J/(kg K)} \times \qty{0.004}{m}}{3 \times \qty{8}{W/(m^2 K)}} = \qty{610}{s} . $$
 Từ $\qty{100}{°C}$ xuống $\qty{60}{°C}$, hiệu nhiệt độ với không khí giảm từ $\qty{80}{K}$ xuống $\qty{40}{K}$, mất $\tau\ln 2 = \qty{423}{s}$, tức 7 phút.
 
-*Kiểm tra.* Cùng một hạt đậu nóng lên trong nửa phút và nguội đi trong mười phút. Trong nước, bên trong quyết định thời gian, còn trong không khí thì bề mặt quyết định.
+*Kiểm tra.* Cùng một hạt đậu nóng lên trong nửa phút và cần 7 phút để nguội xuống $\qty{60}{°C}$. Trong nước, bên trong quyết định thời gian, còn trong không khí thì bề mặt quyết định. Phép tính ngắn trong nước cho thời gian ngắn hơn thực tế khoảng một phần năm. Với $\mathrm{Bi} = 10$, bề mặt không được giữ ở $\qty{100}{°C}$ mà thấp hơn một chút, và chuỗi đầy đủ cho hình cầu cho khoảng $\qty{33}{s}$. Hạt đậu ướt và nóng còn nguội đi do bay hơi, điều mà mô hình bỏ qua, nên hạt đậu thật nguội nhanh hơn.
 :::
 
 ## Một tách trà
 
-Trà trong tách là chất lỏng, và các dòng chảy trong đó trộn đều nó khi nó nguội. Nhiệt độ của nó gần như như nhau ở mọi chỗ, dù sự dẫn nhiệt sẽ cho số Biot gần bằng 1. Vì thế trà tuân theo định luật làm nguội Newton, @eq:fod-cooling-solution. Các số đo mô phỏng trong bài thực hành của F3 cho cốc nước nóng hằng số thời gian từ 23 đến 30 phút (@lab:fod-cooling-mug). Ta lấy $\tau = \qty{25}{min}$ làm giá trị mô hình.
+Trà trong tách là chất lỏng, và các dòng chảy trong đó trộn đều nó khi nó nguội. Nhiệt độ của nó gần như như nhau ở mọi chỗ, dù sự dẫn nhiệt sẽ cho số Biot gần bằng 1. Vì thế trà tuân theo định luật làm nguội Newton, @eq:fod-cooling-solution. Các số đo mô phỏng trong bài thực hành của F3 cho cốc nước nóng hằng số thời gian từ 23 đến 30 phút (@lab:fod-cooling-mug). Ta lấy $\tau = \qty{25}{min}$ làm giá trị mô hình. Hằng số thời gian đo với một cốc để hở đã bao gồm phần nhiệt mất do bay hơi.
 
 ::: example ex:cok-tea (Cho sữa trước hay cho sữa sau?)
 Một tách chứa $\qty{0.25}{kg}$ trà ở $\qty{90}{°C}$ trong căn phòng ở $\qty{20}{°C}$. Bạn sẽ thêm $\qty{0.025}{kg}$ sữa lấy từ tủ lạnh ở $\qty{5}{°C}$ và uống trà sau 10 phút. Trà nguội hơn nếu cho sữa vào lúc đầu hay lúc cuối?
 
 *Ước lượng.* Tách nóng hơn thì mất nhiệt nhanh hơn. Trà chưa có sữa giữ nóng hơn, nên nó mất nhiều nhiệt hơn trong mười phút. Cho sữa sau sẽ cho trà nguội hơn.
 
-*Lời giải.* Coi sữa có nhiệt dung như trà, nên hỗn hợp có nhiệt độ $(m_1 T_1 + m_2 T_2)/(m_1 + m_2)$. Trong 10 phút, hiệu nhiệt độ với căn phòng giảm theo hệ số $e^{-10/25} = 0{,}6703$. Khi cho sữa trước, trà bắt đầu ở $(0{,}25 \times 90 + 0{,}025 \times 5)/0{,}275 = \qty{82.27}{°C}$. Nó kết thúc ở $\qty{20}{°C} + \qty{62.27}{K} \times 0{,}6703 = \qty{61.74}{°C}$. Khi cho sữa sau, trà đạt $\qty{20}{°C} + \qty{70}{K} \times 0{,}6703 = \qty{66.92}{°C}$, và sữa đưa nó về $(0{,}25 \times 66{,}92 + 0{,}025 \times 5)/0{,}275 = \qty{61.29}{°C}$.
+*Lời giải.* Coi sữa có nhiệt dung như trà, nên hỗn hợp có nhiệt độ $(m_1 T_1 + m_2 T_2)/(m_1 + m_2)$. Với cùng một bề mặt, hằng số thời gian tăng theo khối lượng, nếu bỏ qua nhiệt dung của chính cái tách. Vì vậy hỗn hợp có $\tau = \qty{25}{min} \times 0{,}275/0{,}25 = \qty{27.5}{min}$. Khi cho sữa trước, trà bắt đầu ở $(0{,}25 \times 90 + 0{,}025 \times 5)/0{,}275 = \qty{82.27}{°C}$. Trong 10 phút, hiệu nhiệt độ với căn phòng giảm theo hệ số $e^{-10/27{,}5} = 0{,}6951$, nên trà kết thúc ở $\qty{20}{°C} + \qty{62.27}{K} \times 0{,}6951 = \qty{63.29}{°C}$. Khi cho sữa sau, hiệu nhiệt độ giảm theo hệ số $e^{-10/25} = 0{,}6703$. Trà đạt $\qty{20}{°C} + \qty{70}{K} \times 0{,}6703 = \qty{66.92}{°C}$, và sữa đưa nó về $(0{,}25 \times 66{,}92 + 0{,}025 \times 5)/0{,}275 = \qty{61.29}{°C}$.
 
-*Kiểm tra.* Cho sữa sau làm trà nguội hơn $\qty{0.45}{K}$, mức mà bạn sẽ không nếm ra. Sữa cũng thêm khối lượng, làm $\tau$ dài thêm một chút; điều này được bỏ qua.
+*Kiểm tra.* Cho sữa sau làm trà nguội hơn $\qty{2.0}{K}$. Hai nguyên nhân cùng chiều: trà nóng hơn thì mất nhiệt nhanh hơn, và khối lượng nhỏ hơn thì nguội nhanh hơn. Nguyên nhân thứ hai lớn hơn. Nếu cả hai cùng có $\tau = \qty{25}{min}$, cho sữa trước sẽ kết thúc ở $\qty{61.74}{°C}$, nên chỉ $\qty{0.45}{K}$ trong $\qty{2.0}{K}$ đến từ nguyên nhân thứ nhất.
 :::
 
 ::: figure fig:cok-tea {fig=b1-06-tea width=0.8}
-Trà của @ex:cok-tea theo thời gian, theo định luật làm nguội Newton với $\tau = \qty{25}{min}$ trong căn phòng ở $\qty{20}{°C}$. Khi cho sữa trước (nét liền), trà tụt ngay xuống $\qty{82.3}{°C}$ rồi nguội dần. Khi cho sữa sau (nét đứt), trà nguội từ $\qty{90}{°C}$ và tụt xuống ở phút thứ 10. Hai đường kết thúc cách nhau $\qty{0.45}{K}$.
+Trà của @ex:cok-tea theo thời gian, theo định luật làm nguội Newton trong căn phòng ở $\qty{20}{°C}$. Khi cho sữa trước (nét liền), trà tụt ngay xuống $\qty{82.3}{°C}$ rồi nguội dần với $\tau = \qty{27.5}{min}$. Khi cho sữa sau (nét đứt), trà nguội từ $\qty{90}{°C}$ với $\tau = \qty{25}{min}$ và tụt xuống ở phút thứ 10. Hai đường kết thúc cách nhau $\qty{2.0}{K}$.
 :::
 
 ## Chiên, luộc và lớp vỏ giòn

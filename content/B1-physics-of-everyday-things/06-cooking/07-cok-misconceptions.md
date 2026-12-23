@@ -21,7 +21,7 @@ Cooks learn their times from recipes and from habit, and some ideas about heat c
 :::
 
 ::: misconception mis:cok-radiation (Microwaves make food radioactive)
-"Food from a microwave oven is radioactive, or its molecules are broken." The waves carry their energy in photons of $\const{h} \times \qty{2.45e9}{Hz} = \qty{1.62e-24}{J}$, about $\qty{1e-5}{eV}$. A chemical bond needs about $\qty{1}{eV}$ to break [@vollmer2004]. So the waves cannot break bonds, and still less change a nucleus. They warm the water in the food, as a hob does (@sec:cok-microwave). When the oven stops, no waves are left in the food.
+"Food from a microwave oven is radioactive, or its molecules are broken." The waves carry their energy in photons of $\const{h} \times \qty{2.45e9}{Hz} = \qty{1.62e-24}{J}$, about $\qty{1e-5}{eV}$. A chemical bond needs $\qty{1}{eV}$ or more to break [@vollmer2004]. So the waves cannot break bonds, and still less change a nucleus. They warm the water in the food, as a hob does (@sec:cok-microwave). When the oven stops, no waves are left in the food.
 :::
 
 ::: misconception mis:cok-cold-metal (A metal spoon is colder than a wooden one)

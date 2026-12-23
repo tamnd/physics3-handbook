@@ -203,7 +203,7 @@ title: Solutions
 :::
 
 ::: answer exr:cok-grape
-(a) $\mathrm{Bi} = 0.13$, $\tau = \qty{1542}{s}$, and $t = \qty{1931}{s}$, about 32 minutes. (b) $\mathrm{Bi} = 8.3$, and $t = \qty{102}{s}$. (c) About 19 times faster.
+(a) $\mathrm{Bi} = 0.13$, $\tau = \qty{1542}{s}$, and $t = \qty{1931}{s}$, about 32 minutes. (b) $\mathrm{Bi} = 8.3$, and $t = \qty{102}{s}$; the full series gives about $\qty{125}{s}$. (c) About 19 times faster, or about 15 with the time of the series.
 :::
 
 ::: solution exr:cok-grape
@@ -211,13 +211,13 @@ title: Solutions
 $$ \tau = \frac{\rho c_p R}{3h} = \frac{\qty{1000}{kg/m^3} \times \qty{3700}{J/(kg K)} \times \qty{0.010}{m}}{3 \times \qty{8}{W/(m^2 K)}} = \qty{1542}{s} . $$
 The step to the air must fall from $\qty{21}{K}$ to $\qty{6}{K}$, so $t = \tau\ln(21/6) = \qty{1542}{s} \times 1.253 = \qty{1931}{s}$, about 32 minutes.
 
-(b) $\mathrm{Bi} = \qty{500}{W/(m^2 K)} \times \qty{0.010}{m}/\qty{0.6}{W/(m K)} = 8.3$, so the surface is soon near $\qty{0}{°C}$. The time constant is $\tau = (\qty{0.010}{m})^2/(\pi^2 \times \qty{1.6e-7}{m^2/s}) = \qty{63.3}{s}$. By @eq:cok-egg-time, $t = \qty{63.3}{s} \times \ln\bigl(2 \times 25/10\bigr) = \qty{63.3}{s} \times 1.609 = \qty{102}{s}$. With $\mathrm{Bi} = 8.3$ the surface lags a little, so the real time is a little longer.
+(b) $\mathrm{Bi} = \qty{500}{W/(m^2 K)} \times \qty{0.010}{m}/\qty{0.6}{W/(m K)} = 8.3$, so the surface is soon near $\qty{0}{°C}$. The time constant is $\tau = (\qty{0.010}{m})^2/(\pi^2 \times \qty{1.6e-7}{m^2/s}) = \qty{63.3}{s}$. By @eq:cok-egg-time, $t = \qty{63.3}{s} \times \ln\bigl(2 \times 25/10\bigr) = \qty{63.3}{s} \times 1.609 = \qty{102}{s}$. With $\mathrm{Bi} = 8.3$ the surface is not held at $\qty{0}{°C}$ but stays a little above it. The full series for a sphere gives about $\qty{125}{s}$, about a quarter longer.
 
-(c) $\qty{1931}{s}/\qty{102}{s} = 19$.
+(c) $\qty{1931}{s}/\qty{102}{s} = 19$. With the time of the series, $\qty{1931}{s}/\qty{125}{s} = 15$.
 :::
 
 ::: answer exr:cok-tea-60
-(a) $\qty{14.0}{min}$. (b) $\qty{11.07}{min}$. (c) At $\qty{65.5}{°C}$, after $\qty{10.77}{min}$.
+(a) $\qty{14.0}{min}$. (b) $\qty{12.17}{min}$. (c) At $\qty{65.5}{°C}$, after $\qty{10.77}{min}$.
 :::
 
 ::: solution exr:cok-tea-60
@@ -225,9 +225,9 @@ By Newton's law of cooling, the step to the room falls from $\Delta T_0$ to $\De
 
 (a) The step falls from $\qty{70}{K}$ to $\qty{40}{K}$, so $t = \qty{25}{min} \times \ln(70/40) = \qty{25}{min} \times 0.5596 = \qty{14.0}{min}$.
 
-(b) $t = \qty{25}{min} \times \ln(62.27/40) = \qty{25}{min} \times 0.4426 = \qty{11.07}{min}$.
+(b) The mixture has $\tau = \qty{27.5}{min}$, so $t = \qty{27.5}{min} \times \ln(62.27/40) = \qty{27.5}{min} \times 0.4426 = \qty{12.17}{min}$.
 
-(c) The mixture is at $\qty{60}{°C}$ when $(0.25\,T + 0.025 \times 5)/0.275 = 60$, which gives $T = \qty{65.5}{°C}$. The tea reaches it after $\qty{25}{min} \times \ln(70/45.5) = \qty{25}{min} \times 0.4308 = \qty{10.77}{min}$. Milk last again wins, by 18 seconds.
+(c) The mixture is at $\qty{60}{°C}$ when $(0.25\,T + 0.025 \times 5)/0.275 = 60$, which gives $T = \qty{65.5}{°C}$. The tea reaches it after $\qty{25}{min} \times \ln(70/45.5) = \qty{25}{min} \times 0.4308 = \qty{10.77}{min}$. Milk last again wins, by $\qty{1.40}{min}$, about 84 seconds.
 :::
 
 ::: answer exr:cok-two-times

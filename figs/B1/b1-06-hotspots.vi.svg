@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="353.47pt" height="184.18pt" viewBox="0 0 353.47 184.18">
 <!-- figure b1-06-hotspots from figs/B1/b1-06-hotspots.py, function hotspots; fig:cok-hotspots -->
-<metadata id="m3-figure">{"name": "b1-06-hotspots", "source": "figs/B1/b1-06-hotspots.py", "function": "hotspots", "labels": ["fig:cok-hotspots"], "sha256": "ef6809c8b1ae14898375bd65dca9b5cb26fc716ed1e307a5b79b94759f504c17", "sidecar": "54460c658c65118907174801b0d5af78ee360fa6cce61bd28de585bb01c61b1b", "alt": "Two squares, the plate of a model oven 29 centimetres wide, seen from above; darker is hotter. (a) Without the turntable: sixteen dark spots in a regular pattern, with pale gaps between them and a pale cross through the middle; a short line joins the two closest spots and is marked 5.7 cm. (b) With the turntable: concentric rings about the centre, pale at the centre, darker in two bands further out, inside a dashed circle for the edge of the turntable."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-hotspots", "source": "figs/B1/b1-06-hotspots.py", "function": "hotspots", "labels": ["fig:cok-hotspots"], "sha256": "1c4fab034560c7074fdd57d635801ee3eefa467d132a4fd968f977ad8a33a4a5", "sidecar": "54460c658c65118907174801b0d5af78ee360fa6cce61bd28de585bb01c61b1b", "alt": "Two squares, the plate of a model oven 29 centimetres wide, seen from above; darker is hotter. (a) Without the turntable: sixteen dark spots in a regular pattern, with pale gaps between them and a pale cross through the middle; a short line joins the two closest spots and is marked 5.7 cm. (b) With the turntable: concentric rings about the centre, pale at the centre, darker in two bands further out, inside a dashed circle for the edge of the turntable."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -102,6 +102,7 @@
 <path fill="none" stroke-width="0.797" stroke="#1f2328" stroke-miterlimit="10" d="M 30.22 -56.18 L 30.22 -24.49 " transform="matrix(0.996, 0, 0, -0.996, -2.73, 2.476)"/>
 <path fill="#1f2328" d="M 28.54 58.41 C 28.54 57.75 28.01 57.22 27.36 57.22 C 26.7 57.22 26.16 57.75 26.16 58.41 C 26.16 59.07 26.7 59.6 27.36 59.6 C 28.01 59.6 28.54 59.07 28.54 58.41 Z M 28.54 58.41 "/>
 <path fill="#1f2328" d="M 28.54 26.86 C 28.54 26.2 28.01 25.67 27.36 25.67 C 26.7 25.67 26.16 26.2 26.16 26.86 C 26.16 27.52 26.7 28.05 27.36 28.05 C 28.01 28.05 28.54 27.52 28.54 26.86 Z M 28.54 26.86 "/>
+<path fill="#ffffff" fill-opacity="0.85" d="M 54.46 15.46 L 30.1 15.46 C 29.55 15.46 29.11 15.91 29.11 16.46 L 29.11 24.12 C 29.11 24.66 29.55 25.11 30.1 25.11 L 54.46 25.11 C 55.01 25.11 55.45 24.66 55.45 24.12 L 55.45 16.46 C 55.45 15.91 55.01 15.46 54.46 15.46 Z M 54.46 15.46 "/>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-0" x="30.592" y="22.434"/>
 <use xlink:href="#glyph-0-1" x="34.743" y="22.434"/>

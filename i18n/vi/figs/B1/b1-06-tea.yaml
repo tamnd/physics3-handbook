@@ -1,5 +1,5 @@
 # The labels of figs/B1/b1-06-tea.py in Vietnamese.
 'milk first': 'sữa trước'
 'milk last': 'sữa sau'
-? 'A graph of the temperature of the tea in degrees Celsius, from 55 to 95, against the time in minutes, from 0 to 12. A solid curve, milk first, starts at 82.3 and falls gently to 61.7 at 10 minutes. A dashed curve, milk last, starts at 90, falls to 66.9 at 10 minutes and then drops straight down to 61.3. The two end points are marked with dots and are close together.'
-: 'Một đồ thị của nhiệt độ của trà tính bằng độ C, từ 55 tới 95, theo thời gian tính bằng phút, từ 0 tới 12. Một đường liền, cho sữa trước, bắt đầu ở 82,3 và giảm chậm tới 61,7 ở phút thứ 10. Một đường nét đứt, cho sữa sau, bắt đầu ở 90, giảm tới 66,9 ở phút thứ 10 rồi rơi thẳng xuống 61,3. Hai điểm cuối được đánh dấu bằng chấm và nằm gần nhau.'
+? 'A graph of the temperature of the tea in degrees Celsius, from 55 to 95, against the time in minutes, from 0 to 12. A solid curve, milk first, starts at 82.3 and falls gently to 63.3 at 10 minutes. A dashed curve, milk last, starts at 90, falls to 66.9 at 10 minutes and then drops straight down to 61.3. The two end points are marked with dots, 2 degrees apart.'
+: 'Một đồ thị của nhiệt độ của trà tính bằng độ C, từ 55 tới 95, theo thời gian tính bằng phút, từ 0 tới 12. Một đường liền, cho sữa trước, bắt đầu ở 82,3 và giảm chậm tới 63,3 ở phút thứ 10. Một đường nét đứt, cho sữa sau, bắt đầu ở 90, giảm tới 66,9 ở phút thứ 10 rồi rơi thẳng xuống 61,3. Hai điểm cuối được đánh dấu bằng chấm, cách nhau 2 độ.'

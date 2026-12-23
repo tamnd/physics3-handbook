@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="308.9pt" height="162.35pt" viewBox="0 0 308.9 162.35">
 <!-- figure b1-06-oven from figs/B1/b1-06-oven.py, function oven; fig:cok-oven -->
-<metadata id="m3-figure">{"name": "b1-06-oven", "source": "figs/B1/b1-06-oven.py", "function": "oven", "labels": ["fig:cok-oven"], "sha256": "ae2a113cabfeefb3cea23f3403e934396be6ea589cbb77e419dd697bc9325209", "alt": "A microwave oven in section, seen from the side. On the left a door drawn as a dashed metal grid. In the middle a rectangular metal box with a flat glass turntable near the floor and a bowl of food on it. Above the box on the right a waveguide runs from a magnetron, drawn as a block with fins on the right, to an opening in the top of the box. Two wavy lines go from the opening down toward the food. Each part is named."}</metadata>
+<metadata id="m3-figure">{"name": "b1-06-oven", "source": "figs/B1/b1-06-oven.py", "function": "oven", "labels": ["fig:cok-oven"], "sha256": "81daaf643a33f6392b6077bc5f4bf6dd3ca33a9bd4d3dbd3408195fff93ffee6", "alt": "A microwave oven in section, seen from the side. On the left a door drawn as a dashed metal grid. In the middle a rectangular metal box with a flat glass turntable near the floor and a bowl of food on it. Above the box on the right a waveguide runs from a magnetron, drawn as a block with fins on the right, to an opening in the top of the box. Two wavy lines go from the opening down toward the food. Each part is named."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -124,15 +124,15 @@
 <use xlink:href="#glyph-0-13" x="124.47" y="70.568"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-0-5" x="57.631" y="141.538"/>
-<use xlink:href="#glyph-0-14" x="60.453" y="141.538"/>
-<use xlink:href="#glyph-0-2" x="65.195" y="141.538"/>
-<use xlink:href="#glyph-0-15" x="68.518" y="141.538"/>
-<use xlink:href="#glyph-0-5" x="73.358" y="141.538"/>
-<use xlink:href="#glyph-0-10" x="76.18" y="141.538"/>
-<use xlink:href="#glyph-0-12" x="80.261" y="141.538"/>
-<use xlink:href="#glyph-0-11" x="84.664" y="141.538"/>
-<use xlink:href="#glyph-0-9" x="87.022" y="141.538"/>
+<use xlink:href="#glyph-0-5" x="58.873" y="135.44"/>
+<use xlink:href="#glyph-0-14" x="61.695" y="135.44"/>
+<use xlink:href="#glyph-0-2" x="66.437" y="135.44"/>
+<use xlink:href="#glyph-0-15" x="69.76" y="135.44"/>
+<use xlink:href="#glyph-0-5" x="74.6" y="135.44"/>
+<use xlink:href="#glyph-0-10" x="77.422" y="135.44"/>
+<use xlink:href="#glyph-0-12" x="81.503" y="135.44"/>
+<use xlink:href="#glyph-0-11" x="85.906" y="135.44"/>
+<use xlink:href="#glyph-0-9" x="88.264" y="135.44"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-0-16" x="127.072" y="117.144"/>

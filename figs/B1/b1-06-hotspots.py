@@ -74,7 +74,7 @@ def hotspots(a, b):
     a.point(tuple(p), r=1.2)
     a.point(tuple(q), r=1.2)
     a.label((float(max(p[0], q[0])), float(max(p[1], q[1]))), r"5.7\ \mathrm{cm}", pos="above right",
-            size="footnotesize")
+            size="footnotesize", halo=True)
     a.caption = "without the turntable"
     rs = np.linspace(A / 2, 0, 59)
     for r in rs:

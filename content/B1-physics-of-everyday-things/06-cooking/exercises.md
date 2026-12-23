@@ -75,7 +75,7 @@ A grape has a radius of $\qty{1.0}{cm}$, $\rho = \qty{1000}{kg/m^3}$, $c_p = \qt
 :::
 
 ::: exercise exr:cok-tea-60 (Waiting for the tea) {level=1 kind=computation}
-Take the tea of @ex:cok-tea, with $\tau = \qty{25}{min}$ in a room at $\qty{20}{°C}$. You like to drink it at $\qty{60}{°C}$. (a) How long does the tea without milk take to cool from $\qty{90}{°C}$ to $\qty{60}{°C}$? (b) How long does it take with the milk first, from $\qty{82.27}{°C}$? (c) With the milk last, at what temperature must you add the milk, so that the mixture is at $\qty{60}{°C}$? When is that?
+Take the tea of @ex:cok-tea, with $\tau = \qty{25}{min}$ in a room at $\qty{20}{°C}$. You like to drink it at $\qty{60}{°C}$. (a) How long does the tea without milk take to cool from $\qty{90}{°C}$ to $\qty{60}{°C}$? (b) How long does it take with the milk first, from $\qty{82.27}{°C}$, with the $\tau = \qty{27.5}{min}$ of the mixture? (c) With the milk last, at what temperature must you add the milk, so that the mixture is at $\qty{60}{°C}$? When is that?
 :::
 
 ::: exercise exr:cok-two-times (The lumped time and the diffusion time) {level=3 kind=derivation}

@@ -46,7 +46,7 @@ assert (round(theta(Z10, 0, 0.1), 3), round(theta(Z10, 1, 0.1), 3)) == (0.796, 0
 ALT = ("Two graphs of theta, from 0 to 1, the part of the step still to come. (a) Biot number 0.1, against D t over R "
        "squared from 0 to 10: a solid curve for the centre, a dashed curve for the surface and a dotted curve for "
        "Newton's law all fall together from 1 to about 0.05; the surface starts a little lower. (b) Biot number 10, "
-       "against D t over R squared from 0 to 0.5: the dashed surface curve drops at once to near 0.1 and on to 0, "
+       "against D t over R squared from 0 to 0.5: the dashed surface curve drops steeply to 0.1 at 0.1 and on to 0, "
        "while the solid centre curve stays at 1 until about 0.03 and then falls in an S shape, to about 0.03 at 0.5.")
 
 

@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/B1-physics-of-everyday-things/06-cooking/solutions.md
-source_hash: "8410dcf6"
+source_hash: "5080ca91"
 translator: agent
 reviewed_by: ""
 ---
@@ -207,7 +207,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:cok-grape
-(a) $\mathrm{Bi} = 0{,}13$, $\tau = \qty{1542}{s}$, và $t = \qty{1931}{s}$, khoảng 32 phút. (b) $\mathrm{Bi} = 8{,}3$, và $t = \qty{102}{s}$. (c) Nhanh hơn khoảng 19 lần.
+(a) $\mathrm{Bi} = 0{,}13$, $\tau = \qty{1542}{s}$, và $t = \qty{1931}{s}$, khoảng 32 phút. (b) $\mathrm{Bi} = 8{,}3$, và $t = \qty{102}{s}$; chuỗi đầy đủ cho khoảng $\qty{125}{s}$. (c) Nhanh hơn khoảng 19 lần, hay khoảng 15 lần với thời gian của chuỗi.
 :::
 
 ::: solution exr:cok-grape
@@ -215,13 +215,13 @@ reviewed_by: ""
 $$ \tau = \frac{\rho c_p R}{3h} = \frac{\qty{1000}{kg/m^3} \times \qty{3700}{J/(kg K)} \times \qty{0.010}{m}}{3 \times \qty{8}{W/(m^2 K)}} = \qty{1542}{s} . $$
 Hiệu nhiệt độ với không khí phải giảm từ $\qty{21}{K}$ xuống $\qty{6}{K}$, nên $t = \tau\ln(21/6) = \qty{1542}{s} \times 1{,}253 = \qty{1931}{s}$, khoảng 32 phút.
 
-(b) $\mathrm{Bi} = \qty{500}{W/(m^2 K)} \times \qty{0.010}{m}/\qty{0.6}{W/(m K)} = 8{,}3$, nên bề mặt sớm gần tới $\qty{0}{°C}$. Hằng số thời gian là $\tau = (\qty{0.010}{m})^2/(\pi^2 \times \qty{1.6e-7}{m^2/s}) = \qty{63.3}{s}$. Theo @eq:cok-egg-time, $t = \qty{63.3}{s} \times \ln\bigl(2 \times 25/10\bigr) = \qty{63.3}{s} \times 1{,}609 = \qty{102}{s}$. Với $\mathrm{Bi} = 8{,}3$, bề mặt chậm hơn một chút, nên thời gian thật dài hơn một chút.
+(b) $\mathrm{Bi} = \qty{500}{W/(m^2 K)} \times \qty{0.010}{m}/\qty{0.6}{W/(m K)} = 8{,}3$, nên bề mặt sớm gần tới $\qty{0}{°C}$. Hằng số thời gian là $\tau = (\qty{0.010}{m})^2/(\pi^2 \times \qty{1.6e-7}{m^2/s}) = \qty{63.3}{s}$. Theo @eq:cok-egg-time, $t = \qty{63.3}{s} \times \ln\bigl(2 \times 25/10\bigr) = \qty{63.3}{s} \times 1{,}609 = \qty{102}{s}$. Với $\mathrm{Bi} = 8{,}3$, bề mặt không được giữ ở $\qty{0}{°C}$ mà cao hơn một chút. Chuỗi đầy đủ cho hình cầu cho khoảng $\qty{125}{s}$, dài hơn khoảng một phần tư.
 
-(c) $\qty{1931}{s}/\qty{102}{s} = 19$.
+(c) $\qty{1931}{s}/\qty{102}{s} = 19$. Với thời gian của chuỗi, $\qty{1931}{s}/\qty{125}{s} = 15$.
 :::
 
 ::: answer exr:cok-tea-60
-(a) $\qty{14.0}{min}$. (b) $\qty{11.07}{min}$. (c) Ở $\qty{65.5}{°C}$, sau $\qty{10.77}{min}$.
+(a) $\qty{14.0}{min}$. (b) $\qty{12.17}{min}$. (c) Ở $\qty{65.5}{°C}$, sau $\qty{10.77}{min}$.
 :::
 
 ::: solution exr:cok-tea-60
@@ -229,9 +229,9 @@ Theo định luật làm nguội Newton, hiệu nhiệt độ với căn phòng 
 
 (a) Hiệu nhiệt độ giảm từ $\qty{70}{K}$ xuống $\qty{40}{K}$, nên $t = \qty{25}{min} \times \ln(70/40) = \qty{25}{min} \times 0{,}5596 = \qty{14.0}{min}$.
 
-(b) $t = \qty{25}{min} \times \ln(62{,}27/40) = \qty{25}{min} \times 0{,}4426 = \qty{11.07}{min}$.
+(b) Hỗn hợp có $\tau = \qty{27.5}{min}$, nên $t = \qty{27.5}{min} \times \ln(62{,}27/40) = \qty{27.5}{min} \times 0{,}4426 = \qty{12.17}{min}$.
 
-(c) Hỗn hợp ở $\qty{60}{°C}$ khi $(0{,}25\,T + 0{,}025 \times 5)/0{,}275 = 60$, cho $T = \qty{65.5}{°C}$. Trà đạt nhiệt độ này sau $\qty{25}{min} \times \ln(70/45{,}5) = \qty{25}{min} \times 0{,}4308 = \qty{10.77}{min}$. Cho sữa sau lại thắng, sớm hơn 18 giây.
+(c) Hỗn hợp ở $\qty{60}{°C}$ khi $(0{,}25\,T + 0{,}025 \times 5)/0{,}275 = 60$, cho $T = \qty{65.5}{°C}$. Trà đạt nhiệt độ này sau $\qty{25}{min} \times \ln(70/45{,}5) = \qty{25}{min} \times 0{,}4308 = \qty{10.77}{min}$. Cho sữa sau vẫn nhanh hơn, sớm hơn $\qty{1.40}{min}$, khoảng 84 giây.
 :::
 
 ::: answer exr:cok-two-times
@@ -260,7 +260,7 @@ $$ \frac{\tau_\mathrm{l}}{\tau_\mathrm{d}} = \frac{kR}{3hD} \times \frac{\pi^2 D
 
 (b) Thức ăn hấp thụ $0{,}70 \times \qty{800}{W} = \qty{560}{W}$, nên $t = \qty{1.025e5}{J}/\qty{560}{W} = \qty{183}{s}$.
 
-(c) Sự đốt nóng không đều trên đĩa, với các chỗ nóng và phần giữa nguội, nên đảo thức ăn để trộn phần nóng với phần nguội. Sóng chỉ làm nóng một lớp sâu vài xentimét, và trong một phút để yên, sự dẫn nhiệt mang nhiệt từ lớp ấy vào tâm.
+(c) Sự làm nóng không đều trên đĩa, với các chỗ nóng và phần giữa nguội, nên đảo thức ăn để trộn phần nóng với phần nguội. Sóng chỉ làm nóng một lớp sâu vài xentimét, và trong một phút để yên, sự dẫn nhiệt mang nhiệt từ lớp ấy vào tâm.
 :::
 
 ::: answer exr:cok-defrost
@@ -298,7 +298,7 @@ Phần được hấp thụ giữa bề mặt và độ sâu $z$ là $1 - e^{-z/
 
 (b) Độ bất định của $D$ là $0{,}05/1{,}53 = 3{,}3$ phần trăm, và thời gian có cùng tỉ lệ ấy: $0{,}033 \times \qty{996}{s} = \qty{33}{s}$, khoảng $\qty{0.5}{min}$.
 
-(c) Quả trứng to sau $\qty{4}{min}$ đọc được $\qty{37}{mm}$, so với $\qty{39.0}{mm}$ của mô hình, lệch $\qty{2.0}{mm}$. Đó là gấp đôi sai số đọc. Trong chín số đọc, thỉnh thoảng có một số đọc lệch xa như vậy là điều có thể chờ đợi.
+(c) Quả trứng to sau $\qty{4}{min}$ đọc được $\qty{37}{mm}$, so với $\qty{39.0}{mm}$ của mô hình, lệch $\qty{2.0}{mm}$. Đó là gấp đôi sai số đọc. Trong chín số đọc, có một số đọc lệch xa như vậy là chuyện bình thường.
 :::
 
 ::: answer exr:cok-other-chocolate

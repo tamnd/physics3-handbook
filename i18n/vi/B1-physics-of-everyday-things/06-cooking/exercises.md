@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/06-cooking/exercises.md
-source_hash: "6f429d9c"
+source_hash: "19f22bee"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Một quả nho có bán kính $\qty{1.0}{cm}$, $\rho = \qty{1000}{kg/m^3}$, $c_
 :::
 
 ::: exercise exr:cok-tea-60 (Chờ trà nguội) {level=1 kind=computation}
-Lấy tách trà của @ex:cok-tea, với $\tau = \qty{25}{min}$ trong căn phòng ở $\qty{20}{°C}$. Bạn thích uống trà ở $\qty{60}{°C}$. (a) Trà chưa có sữa cần bao lâu để nguội từ $\qty{90}{°C}$ xuống $\qty{60}{°C}$? (b) Nếu cho sữa trước, bắt đầu từ $\qty{82.27}{°C}$, thì cần bao lâu? (c) Nếu cho sữa sau, bạn phải thêm sữa khi trà ở nhiệt độ nào để hỗn hợp ở $\qty{60}{°C}$? Đó là lúc nào?
+Lấy tách trà của @ex:cok-tea, với $\tau = \qty{25}{min}$ trong căn phòng ở $\qty{20}{°C}$. Bạn thích uống trà ở $\qty{60}{°C}$. (a) Trà chưa có sữa cần bao lâu để nguội từ $\qty{90}{°C}$ xuống $\qty{60}{°C}$? (b) Nếu cho sữa trước, bắt đầu từ $\qty{82.27}{°C}$ với $\tau = \qty{27.5}{min}$ của hỗn hợp, thì cần bao lâu? (c) Nếu cho sữa sau, bạn phải thêm sữa khi trà ở nhiệt độ nào để hỗn hợp ở $\qty{60}{°C}$? Đó là lúc nào?
 :::
 
 ::: exercise exr:cok-two-times (Thời gian khối và thời gian khuếch tán) {level=3 kind=derivation}

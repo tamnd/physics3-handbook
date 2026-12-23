@@ -55,7 +55,7 @@ so $E = \qty{1490}{V/m}$.
 
 The waves lose power as they go into water. In water at $\qty{23}{°C}$ the power falls to $1/e$ of its value at the surface within $\qty{19}{mm}$, and at $\qty{120}{°C}$ within $\qty{118}{mm}$ [@gezahegn2021]. Near $\qty{20}{GHz}$, where $\varepsilon''$ of water is largest, the waves would heat only a thin skin of the food [@vollmer2004]. At $\qty{2.45}{GHz}$ they heat a layer a few centimetres thick.
 
-Food thicker than this layer warms at its centre by conduction. By @eq:cok-diffusion-time a layer of $\qty{2}{cm}$ of food takes $(\qty{0.02}{m})^2/(\qty{1.4e-7}{m^2/s}) = \qty{2860}{s}$, about 48 minutes, to even out. This is why recipes for the microwave oven ask for a few minutes of standing time. The surface does not brown either. It stays wet and near $\qty{100}{°C}$, and only a grill can dry it into a crust (@sec:cok-surface).
+Food thicker than this layer warms at its centre by conduction. By @eq:cok-diffusion-time a layer of $\qty{2}{cm}$ of food has the diffusion time $(\qty{0.02}{m})^2/(\qty{1.4e-7}{m^2/s}) = \qty{2860}{s}$. The slowest unevenness across it dies away with the time constant $L^2/(\pi^2 D) = \qty{290}{s}$, about 5 minutes. This is why recipes for the microwave oven ask for a few minutes of standing time. The surface does not brown either. It stays wet and near $\qty{100}{°C}$, and only a grill can dry it into a crust (@sec:cok-surface).
 
 ## The speed of light from a bar of chocolate
 
