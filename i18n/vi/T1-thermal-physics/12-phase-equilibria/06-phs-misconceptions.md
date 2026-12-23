@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/T1-thermal-physics/12-phase-equilibria/06-phs-misconceptions.md
-source_hash: "dc66de6f"
+source_hash: "75aee04d"
 translator: agent
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Nước trong @lab:phs-syringe-boil sôi ở \qty{78}{°C}, và ở nhiệt đ�
 :::
 
 ::: misconception mis:phs-air-volume (Nước quyết định chỗ bọt bắt đầu)
-Trong @tbl:phs-lab-boil, những bọt đầu tiên xuất hiện ở bất kì đâu từ \qty{25}{mL} tới \qty{54}{mL} trên vạch chia. Nhiệt độ của nước quyết định áp suất mà nó sôi. Không khí bị nhốt cùng nước quyết định pit-tông phải đi bao xa để đạt áp suất đó, theo @eq:phs-lab-pull. Với ít không khí ẩn hơn, cùng lượng nước ấy sẽ sôi sớm hơn.
+Trong @tbl:phs-lab-boil của @lab:phs-syringe-boil, những bọt đầu tiên xuất hiện ở bất kì đâu từ \qty{25}{mL} tới \qty{54}{mL} trên vạch chia. Nhiệt độ của nước quyết định áp suất mà nó sôi. Không khí bị nhốt cùng nước quyết định pit-tông phải đi bao xa để đạt áp suất đó, theo @eq:phs-lab-pull. Với ít không khí ẩn hơn, cùng lượng nước ấy sẽ sôi sớm hơn.
 :::
 
 ::: misconception mis:phs-bubbles-air (Bọt trong nước sôi là không khí)
@@ -29,5 +29,5 @@ Một nồi nước đã sôi vài phút mất gần hết không khí hoà tan,
 :::
 
 ::: misconception mis:phs-ice-zero (Nước đá luôn tan ở 0 °C)
-Nhiệt độ nóng chảy của nước đá giảm khoảng \qty{0.074}{K} cho mỗi megapascal (@eq:phs-melt-slope). Nó là \qty{-0.88}{°C} ở đáy một sông băng dày \qty{1}{km}, và \qty{-22}{°C} dưới \qty{209}{MPa} (@fig:phs-melting). Muối cũng hạ nó xuống, vì thế người ta rắc muối lên đường. Ở áp suất không khí, độ thay đổi nhỏ hơn \qty{0.01}{K}.
+Nhiệt độ nóng chảy của nước đá giảm khoảng \qty{0.074}{K} cho mỗi megapascal (@eq:phs-melt-slope trong @sec:phs-ice). Nó là \qty{-0.88}{°C} ở đáy một sông băng dày \qty{1}{km}, và \qty{-22}{°C} dưới \qty{209}{MPa} (@fig:phs-melting). Muối cũng hạ nó xuống, vì thế người ta rắc muối lên đường. Ở áp suất không khí, độ thay đổi nhỏ hơn \qty{0.01}{K}.
 :::

@@ -17,7 +17,7 @@ The water of @lab:phs-syringe-boil boils at \qty{78}{°C}, and at room temperatu
 :::
 
 ::: misconception mis:phs-air-volume (The water decides where the bubbles start)
-In @tbl:phs-lab-boil the first bubbles came anywhere from \qty{25}{mL} to \qty{54}{mL} on the scale. The temperature of the water sets the pressure at which it boils. The air trapped with it sets how far the plunger must go to reach that pressure, by @eq:phs-lab-pull. With less hidden air the same water would boil sooner.
+In @tbl:phs-lab-boil of @lab:phs-syringe-boil the first bubbles came anywhere from \qty{25}{mL} to \qty{54}{mL} on the scale. The temperature of the water sets the pressure at which it boils. The air trapped with it sets how far the plunger must go to reach that pressure, by @eq:phs-lab-pull. With less hidden air the same water would boil sooner.
 :::
 
 ::: misconception mis:phs-bubbles-air (The bubbles in boiling water are air)
@@ -25,5 +25,5 @@ A pot of water that has boiled for some minutes has lost most of its dissolved a
 :::
 
 ::: misconception mis:phs-ice-zero (Ice always melts at 0 °C)
-The melting point of ice falls by about \qty{0.074}{K} for each megapascal (@eq:phs-melt-slope). It is \qty{-0.88}{°C} at the bed of a glacier \qty{1}{km} thick, and \qty{-22}{°C} under \qty{209}{MPa} (@fig:phs-melting). Salt lowers it as well, which is why roads are salted. At the pressure of the air the change is less than \qty{0.01}{K}.
+The melting point of ice falls by about \qty{0.074}{K} for each megapascal (@eq:phs-melt-slope in @sec:phs-ice). It is \qty{-0.88}{°C} at the bed of a glacier \qty{1}{km} thick, and \qty{-22}{°C} under \qty{209}{MPa} (@fig:phs-melting). Salt lowers it as well, which is why roads are salted. At the pressure of the air the change is less than \qty{0.01}{K}.
 :::
