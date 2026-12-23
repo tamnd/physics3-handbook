@@ -10,7 +10,7 @@ string 16.357 N up. (a) and (c) are drawn to one scale, K units for each newton.
 
 import numpy as np
 
-from _s14_10a import ramp
+from _s14_10a import slope
 from _s14_13b import SP_FG, SP_FK, SP_M2, SP_PAR, SP_PERP, SP_T, SP_W2, weight_block
 
 from phb.figlib import figure
@@ -31,21 +31,22 @@ K = 0.045                # (a) and (c): units of the drawing for each newton
 K2 = 0.06                # (b)
 
 
-@figure("s14-13-slope-example", size=(5.25, 2.6), panels=3, ratios=(1.25, 1.15, 0.6), alt=ALT)
+@figure("s14-13-slope-example", size=(5.1, 2.6), panels=3, ratios=(1.2, 1.0, 0.55), alt=ALT)
 def slope_example(a, b, c):
     a.caption = "on the block"
-    s = ramp(a, -1.3, 2.2, 1.32, ground=(0.05, 0.05))
+    s = slope((-1.0, 0.0), 2.0, 1.2)
+    ph.surface(a, tuple(s.at(0.45)), tuple(s.at(1.6)))
     bx = ph.block_on(a, s, 1.05, w=0.4, h=0.24)
     tw = ph.force(a, bx.center, (0.0, -K * SP_FG), kind="weight")
     a.point(tuple(bx.center), r=1.6)
     a.label(tuple(tw), "m_1 g", pos="right", gap=3, color="series1")
-    tn = ph.force(a, bx.side("bottom") - 0.06 * s.u, K * SP_PERP * s.n, kind="normal")
+    tn = ph.force(a, bx.side("bottom") + 0.08 * s.u, K * SP_PERP * s.n, kind="normal")
     a.label(tuple(tn), "F_N", pos="left", gap=3, color="series3")
     tt = ph.force(a, bx.side("right"), K * SP_T * s.u, kind="tension")
     a.label(tuple(tt), "F_T", pos="right", gap=3, color="series4")
     tf = ph.force(a, bx.corner("bottom left") + 0.025 * s.n, -K * SP_FK * s.u, kind="friction")
     a.label(tuple(tf), "F_f", pos="above left", gap=2, color="series2")
-    a.view(-1.45, 1.3, -0.15, 2.4)
+    a.view(-1.2, 1.0, -0.3, 2.25)
 
     b.caption = "along the slope"
     y0, y1 = 1.55, 1.25
@@ -60,13 +61,13 @@ def slope_example(a, b, c):
     b.label(tuple(p2), "F_f", pos="left", gap=3, color="series2")
     b.helper((0.0, y1 - 0.1), (0.0, y0 + 0.1))
     b.text((0.0, y0 + 0.32), "up the slope", pos="right", color="muted")
-    b.view(-1.25, 1.25, -0.15, 2.4)
+    b.view(-1.05, 1.25, -0.3, 2.25)
 
     c.caption = "on the hanging mass"
-    hb = weight_block(c, (0.0, 1.75), 0.22, 0.22)
+    hb = weight_block(c, (0.0, 1.6), 0.22, 0.22)
     tw = ph.force(c, hb.center, (0.0, -K * SP_W2), kind="weight")
     c.point(tuple(hb.center), r=1.6)
     c.label(tuple(tw), "m_2 g", pos="right", gap=3, color="series1")
     tt = ph.force(c, hb.side("top"), (0.0, K * SP_T), kind="tension")
     c.label(tuple(tt), "F_T", pos="right", gap=3, color="series4")
-    c.view(-0.45, 0.45, -0.15, 2.4)
+    c.view(-0.4, 0.45, -0.3, 2.25)

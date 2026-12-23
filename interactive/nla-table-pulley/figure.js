@@ -20,7 +20,7 @@ phbFigure("nla-table-pulley", (function () {
   var CB = 352, CY = 140, CC = 520, K = 3.5;                      // (b) and (c): middles; px for each newton
   var NAMES = {
     cap: [["(a) the set-up", "(b) on the block", "(c) on the hanging mass"],
-          ["(a) bố trí", "(b) lực lên khối", "(c) lực lên vật treo"]],
+          ["(a) bố trí thí nghiệm", "(b) lên khối", "(c) lên vật treo"]],
     moves: ["the block slides", "khối trượt"],
     stays: ["the block stays at rest", "khối đứng yên"],
     edge: ["on the point of moving", "khối sắp trượt"]

@@ -1,0 +1,112 @@
+# S14, chapter 13, fig:nla-method (sec:nla-method). The seven steps of the method (the bodies, the diagrams, the axes,
+# the second law, the link, solve, check) for the bucket of ex:nla-bucket: 5.0 kg on a light rope over a light smooth
+# pulley, no air drag, g = 9.81 m/s^2, the free end pulled down with F. The rope passes on the pull, F_T = F, and with
+# the axis up F_T - m g = m a, so a = (F_T - m g) / m; from rest it rises 2.0 m in sqrt(2 x 2.0 m / a). The reader
+# goes through the steps one at a time and sets the pull. The start values, step 7 and 60 N, are the still
+# figs/S14/s14-13-method.py and ex:nla-bucket (BUCKET_* of figs/S14/_s14_13a.py): a = 2.19 m/s^2 up, t = 1.351 s.
+inputs:
+  - key: step
+    label:
+      en: "Step of the method, 1 to 7"
+      vi: "Bước của phương pháp, 1 đến 7"
+    min: 1
+    max: 7
+    step: 1
+    start: 7
+  - key: F
+    label:
+      en: "Pull of the hand on the rope, <var>F</var> (N)"
+      vi: "Lực kéo của tay lên dây, <var>F</var> (N)"
+    min: 0
+    max: 100
+    step: 0.05
+    start: 60
+readout:
+  - key: step
+    label:
+      en: "Step"
+      vi: "Bước"
+    digits: 0
+  - key: FT
+    label:
+      en: "Pull of the rope, <var>F</var><sub>T</sub>"
+      vi: "Lực căng của dây, <var>F</var><sub>T</sub>"
+    unit: "N"
+    digits: 2
+  - key: W
+    label:
+      en: "Weight, <var>mg</var>"
+      vi: "Trọng lượng, <var>mg</var>"
+    unit: "N"
+    digits: 2
+  - key: net
+    label:
+      en: "Net force up, <var>F</var><sub>T</sub> − <var>mg</var>"
+      vi: "Hợp lực hướng lên, <var>F</var><sub>T</sub> − <var>mg</var>"
+    unit: "N"
+    digits: 2
+  - key: a
+    label:
+      en: "Acceleration up, <var>a</var>"
+      vi: "Gia tốc hướng lên, <var>a</var>"
+    unit: "m/s<sup>2</sup>"
+    digits: 2
+say:
+  s1:
+    en: "Step 1, the bodies: the bucket is the only body here, so it gets one diagram. The rope and the pulley are light, and the pulley is smooth."
+    vi: "Bước 1, các vật: cái xô là vật duy nhất cần xét, nên nó có một giản đồ lực. Dây và ròng rọc đều nhẹ, và ròng rọc trơn."
+  s2:
+    en: "Step 2, the diagrams: two forces act on the bucket, the pull of the rope, {FT} N up, and its weight, {W} N down. Each force has a body that exerts it."
+    vi: "Bước 2, các giản đồ lực: hai lực tác dụng lên xô, lực căng của dây {FT} N hướng lên và trọng lượng {W} N hướng xuống. Mỗi lực đều do một vật gây ra."
+  s3:
+    en: "Step 3, the axes: the axis points up, the way the bucket is expected to move. A force along the axis counts as positive, a force against it as negative."
+    vi: "Bước 3, các trục: trục hướng lên, theo chiều mà ta đoán xô sẽ chuyển động. Lực cùng chiều trục mang dấu dương, lực ngược chiều trục mang dấu âm."
+  s4:
+    en: "Step 4, the second law: along the axis, FT − mg = ma for the bucket. The weight has a minus sign, since it points down."
+    vi: "Bước 4, định luật II: dọc theo trục, FT − mg = ma đối với xô. Trọng lượng mang dấu trừ, vì nó hướng xuống."
+  s5:
+    en: "Step 5, the link: a light rope over a light smooth pulley passes on the pull of the hand, so FT = F = {FT} N."
+    vi: "Bước 5, mối liên hệ: dây nhẹ vắt qua ròng rọc nhẹ và trơn truyền nguyên lực kéo của tay, nên FT = F = {FT} N."
+  s6-up:
+    en: "Step 6, solve: a = (FT − mg)/m = {a} m/s², up. From rest the bucket rises 2.0 m in {t} s."
+    vi: "Bước 6, giải: a = (FT − mg)/m = {a} m/s², hướng lên. Từ lúc đứng yên, xô lên cao 2,0 m sau {t} s."
+  s6-down:
+    en: "Step 6, solve: a = (FT − mg)/m = {a} m/s². The sign is negative, so the bucket speeds up downward, against the axis."
+    vi: "Bước 6, giải: a = (FT − mg)/m = {a} m/s². Dấu âm cho biết xô tăng tốc theo chiều đi xuống, ngược chiều trục."
+  s6-rest:
+    en: "Step 6, solve: the pull of the rope equals the weight, so a = 0. A bucket at rest stays at rest."
+    vi: "Bước 6, giải: lực căng của dây bằng trọng lượng, nên a = 0. Xô đang đứng yên thì vẫn đứng yên."
+  s7:
+    en: "Step 7, check: the unit is N/kg = m/s², the unit of an acceleration. A pull equal to the weight gives a = 0, and no pull gives a = −g, a free fall."
+    vi: "Bước 7, kiểm tra: đơn vị là N/kg = m/s², đúng là đơn vị của gia tốc. Lực kéo bằng trọng lượng cho a = 0, còn không kéo thì a = −g, xô rơi tự do."
+# The values, from python3 with m g = 5.0 x 9.81 = 49.050000000000004 N: at 60 N the net force is 10.949999999999996 N,
+# a = 2.189999999999999 m/s^2 and t = 1.3514747567989722 s; at 40 N, a = -1.810000000000001 m/s^2; with no pull,
+# a = -9.81 m/s^2; at 49.05 N the net force is taken as zero; at 100 N, a = 10.19 m/s^2 and t = 0.6265314896766385 s.
+checks:
+  # the start values: the still and ex:nla-bucket, step 7
+  - in: {}
+    out: {step: 7, FT: 60, W: 49.050000000000004, net: 10.949999999999996, a: 2.189999999999999, t: 1.3514747567989722, say: s7}
+  # the steps one at a time, at 60 N
+  - in: {step: 1}
+    out: {say: s1}
+  - in: {step: 2}
+    out: {FT: 60, W: 49.050000000000004, say: s2}
+  - in: {step: 3}
+    out: {say: s3}
+  - in: {step: 4}
+    out: {say: s4}
+  - in: {step: 5}
+    out: {FT: 60, say: s5}
+  - in: {step: 6}
+    out: {a: 2.189999999999999, t: 1.3514747567989722, say: s6-up}
+  # chk:nla-method 5: a pull of 40 N, the bucket speeds up downward at 1.81 m/s^2
+  - in: {step: 6, F: 40}
+    out: {net: -9.050000000000004, a: -1.810000000000001, t: null, say: s6-down}
+  # the limiting cases of step 7: a pull equal to the weight gives a = 0, no pull gives a = -g
+  - in: {step: 6, F: 49.05}
+    out: {net: 0, a: 0, t: null, say: s6-rest}
+  - in: {F: 0}
+    out: {a: -9.81, say: s7}
+  # the end of the slider
+  - in: {step: 6, F: 100}
+    out: {a: 10.19, t: 0.6265314896766385, say: s6-up}

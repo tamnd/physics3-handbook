@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.1pt" height="215.92pt" viewBox="0 0 342.1 215.92">
 <!-- figure s14-13-table-start from figs/S14/s14-13-table-start.py, function table_start; fig:nla-table-start -->
-<metadata id="m3-figure">{"name": "s14-13-table-start", "source": "figs/S14/s14-13-table-start.py", "function": "table_start", "labels": ["fig:nla-table-start"], "sha256": "4b1237d558fca9a71eee77c3efb054707028ffac9a3e50d94b3e167c6e4b3bb6", "sidecar": "4fb988a6687242ec44b4511094a4780e4a6f14da77db5e659a038085e404da78", "alt": "Two graphs, one above the other, against the hanging mass m 2 in kilograms, from 0 to 1.5. (a) The acceleration a in metres per second squared. A solid line lies on zero up to 0.6 kilograms, marked at rest. There it jumps up to a dot near 0.75, and from the dot a curve rises to the right, marked slides. A dashed curve above it starts at zero and rises faster, marked no friction. (b) The tension F T in newtons. A solid line rises from zero along a dashed straight line, the weight m 2 g, up to 0.6 kilograms. There it drops a little to a dot below the dashed line, and from the dot it rises to the right, below the dashed line. A dotted vertical line at 0.6 kilograms crosses both graphs."}</metadata>
+<metadata id="m3-figure">{"name": "s14-13-table-start", "source": "figs/S14/s14-13-table-start.py", "function": "table_start", "labels": ["fig:nla-table-start"], "sha256": "7ec03f21ab8a5c6f7545c47a67070e46fdde90e44b96cda38489dcc738c3ac0a", "sidecar": "4fb988a6687242ec44b4511094a4780e4a6f14da77db5e659a038085e404da78", "alt": "Two graphs, one above the other, against the hanging mass m 2 in kilograms, from 0 to 1.5. (a) The acceleration a in metres per second squared. A solid line lies on zero up to 0.6 kilograms, marked at rest. There it jumps up to a dot near 0.75, and from the dot a curve rises to the right, marked slides. A dashed curve above it starts at zero and rises faster, marked no friction. (b) The tension F T in newtons. A solid line rises from zero along a dashed straight line, the weight m 2 g, up to 0.6 kilograms. There it drops a little to a dot below the dashed line, and from the dot it rises to the right, below the dashed line. A dotted vertical line at 0.6 kilograms crosses both graphs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -273,15 +273,15 @@
 <use xlink:href="#glyph-1-2" x="66.414" y="14.437"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="67.291" y="66.774"/>
-<use xlink:href="#glyph-3-5" x="71.816" y="66.774"/>
-<use xlink:href="#glyph-3-6" x="76.564" y="66.774"/>
-<use xlink:href="#glyph-3-1" x="81.411" y="66.774"/>
+<use xlink:href="#glyph-3-4" x="84.593" y="65.135"/>
+<use xlink:href="#glyph-3-5" x="89.118" y="65.135"/>
+<use xlink:href="#glyph-3-6" x="93.867" y="65.135"/>
+<use xlink:href="#glyph-3-1" x="98.714" y="65.135"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="88.118" y="66.774"/>
-<use xlink:href="#glyph-3-8" x="92.724" y="66.774"/>
-<use xlink:href="#glyph-3-6" x="96.721" y="66.774"/>
+<use xlink:href="#glyph-3-7" x="105.421" y="65.135"/>
+<use xlink:href="#glyph-3-8" x="110.027" y="65.135"/>
+<use xlink:href="#glyph-3-6" x="114.024" y="65.135"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-9" x="234.499" y="56.466"/>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="342.1pt" height="215.61pt" viewBox="0 0 342.1 215.61">
 <!-- figure s14-13-table-start from figs/S14/s14-13-table-start.py, function table_start; fig:nla-table-start -->
-<metadata id="m3-figure">{"name": "s14-13-table-start", "source": "figs/S14/s14-13-table-start.py", "function": "table_start", "labels": ["fig:nla-table-start"], "sha256": "4b1237d558fca9a71eee77c3efb054707028ffac9a3e50d94b3e167c6e4b3bb6", "alt": "Two graphs, one above the other, against the hanging mass m 2 in kilograms, from 0 to 1.5. (a) The acceleration a in metres per second squared. A solid line lies on zero up to 0.6 kilograms, marked at rest. There it jumps up to a dot near 0.75, and from the dot a curve rises to the right, marked slides. A dashed curve above it starts at zero and rises faster, marked no friction. (b) The tension F T in newtons. A solid line rises from zero along a dashed straight line, the weight m 2 g, up to 0.6 kilograms. There it drops a little to a dot below the dashed line, and from the dot it rises to the right, below the dashed line. A dotted vertical line at 0.6 kilograms crosses both graphs."}</metadata>
+<metadata id="m3-figure">{"name": "s14-13-table-start", "source": "figs/S14/s14-13-table-start.py", "function": "table_start", "labels": ["fig:nla-table-start"], "sha256": "7ec03f21ab8a5c6f7545c47a67070e46fdde90e44b96cda38489dcc738c3ac0a", "alt": "Two graphs, one above the other, against the hanging mass m 2 in kilograms, from 0 to 1.5. (a) The acceleration a in metres per second squared. A solid line lies on zero up to 0.6 kilograms, marked at rest. There it jumps up to a dot near 0.75, and from the dot a curve rises to the right, marked slides. A dashed curve above it starts at zero and rises faster, marked no friction. (b) The tension F T in newtons. A solid line rises from zero along a dashed straight line, the weight m 2 g, up to 0.6 kilograms. There it drops a little to a dot below the dashed line, and from the dot it rises to the right, below the dashed line. A dotted vertical line at 0.6 kilograms crosses both graphs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -252,16 +252,16 @@
 <use xlink:href="#glyph-1-2" x="66.414" y="14.277"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-4" x="73.072" y="67.115"/>
-<use xlink:href="#glyph-3-5" x="77.159" y="67.115"/>
+<use xlink:href="#glyph-3-4" x="90.375" y="65.475"/>
+<use xlink:href="#glyph-3-5" x="94.462" y="65.475"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-6" x="82.221" y="67.115"/>
+<use xlink:href="#glyph-3-6" x="99.523" y="65.475"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="85.485" y="67.115"/>
-<use xlink:href="#glyph-3-3" x="89.482" y="67.115"/>
-<use xlink:href="#glyph-3-5" x="92.97" y="67.115"/>
+<use xlink:href="#glyph-3-7" x="102.788" y="65.475"/>
+<use xlink:href="#glyph-3-3" x="106.785" y="65.475"/>
+<use xlink:href="#glyph-3-5" x="110.273" y="65.475"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-3-3" x="233.462" y="57.697"/>

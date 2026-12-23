@@ -53,7 +53,7 @@ The friction run comes first. With \qty{15}{g} of extra water, bottle 2 slows al
 In the five pairs, bottle 2 falls the \qty{75}{cm} in \qty{0.8}{s} to \qty{2.0}{s}. One point in each \qty{0.05}{s} then gives 16 to 40 points for each fit. @fig:nla-lab-track shows the first run of the lightest and of the heaviest pair. The fit of the heaviest pair gives $A = \qty{1.168}{m/s^2}$, so $a = 2A = \qty{2.34}{m/s^2}$. The points lie on the fitted curve within a few millimetres. $B$ and $C$ give the speed and the position at the first frame. They depend on the moment of release, but $a$ does not.
 
 ::: figure fig:nla-lab-track {fig=s14-13-lab-track width=0.9}
-The position $y$ of the cap of bottle 2 against the time $t$, in the first runs of the lightest and the heaviest pair (simulated readings). Each curve is the fit $y = A t^2 + B t + C$ to its points. Look how much sooner the heavy pair covers the \qty{75}{cm}.
+The position $y$ of the cap of bottle 2 against the time $t$, in the first runs of the lightest and heaviest pairs (simulated readings). Each curve is the fit $y = A t^2 + B t + C$ to its points. Look how much sooner the heavy pair covers the \qty{75}{cm}.
 :::
 
 The table gives the prediction $a_0$ for a light smooth pulley, the three runs of each pair, their mean and half their range. The last row is the gap $a_0 - a$ between the prediction and the mean.

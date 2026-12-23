@@ -42,9 +42,9 @@ def scene(c, m2, friction, up, moves):
     ph.rope_over(c, pul, tuple(b.side("right")), top)
     hb = weight_block(c, top, side, side)
     if up:
-        ph.force(c, b.corner("bottom right") + 0.02 * s.n, K * friction * s.u, kind="friction")
+        ph.force(c, b.corner("bottom right") + 0.03 * s.n, K * friction * s.u, kind="friction")
     else:
-        ph.force(c, b.corner("bottom left") + 0.02 * s.n, -K * friction * s.u, kind="friction")
+        ph.force(c, b.corner("bottom left") + 0.03 * s.n, -K * friction * s.u, kind="friction")
     if moves:
         p = b.center + 0.24 * s.n - moves * 0.17 * s.u
         open_arrow(c, tuple(p), tuple(p + moves * 0.34 * s.u), color="ink", w=0.025, head=0.08)
