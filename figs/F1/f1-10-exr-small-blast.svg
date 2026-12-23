@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="255.45pt" height="174.09pt" viewBox="0 0 255.45 174.09">
 <!-- figure f1-10-exr-small-blast from figs/F1/f1-10-exr-small-blast.py, function exr_small_blast; fig:ssm-exr-small-blast -->
-<metadata id="m3-figure">{"name": "f1-10-exr-small-blast", "source": "figs/F1/f1-10-exr-small-blast.py", "function": "exr_small_blast", "labels": ["fig:ssm-exr-small-blast"], "sha256": "dc18d57a5f8376e5bdc8b7357f1fba5cf158764ba54ed1b47578020b19ce5c72", "alt": "A graph on log axes of the radius R in metres, from 0.3 to 2 up, against the time t in milliseconds, from 0.05 to 2 across, marked made-up readings. Four dots rise from the lower left to the upper right: 0.53 m at 0.1 ms, 0.70 m at 0.2 ms, 1.00 m at 0.5 ms and 1.33 m at 1.0 ms."}</metadata>
+<metadata id="m3-figure">{"name": "f1-10-exr-small-blast", "source": "figs/F1/f1-10-exr-small-blast.py", "function": "exr_small_blast", "labels": ["fig:ssm-exr-small-blast"], "sha256": "eca84d3bf38a07a4280d03bed5c046c9d646d1df6d520dcb3a49e029486d0436", "alt": "A graph on log axes of the radius R in metres, from 0.3 to 2 up, against the time t in milliseconds, from 0.05 to 2 across, marked made-up readings. Four dots rise from the lower left to the upper right: 0.53 m at 0.1 ms, 0.70 m at 0.2 ms, 1.00 m at 0.5 ms and 1.33 m at 1.0 ms."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

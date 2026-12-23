@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.03pt" height="180.09pt" viewBox="0 0 283.03 180.09">
 <!-- figure f1-10-exr-exponent from figs/F1/f1-10-exr-exponent.py, function exr_exponent; fig:ssm-exr-exponent -->
-<metadata id="m3-figure">{"name": "f1-10-exr-exponent", "source": "figs/F1/f1-10-exr-exponent.py", "function": "exr_exponent", "labels": ["fig:ssm-exr-exponent"], "sha256": "a702a09aea84cbd51f967c820ed2fbb287da845b747532664468af511cf8a423", "alt": "A graph of a quantity, from 0 to 1 up, against x, from minus 6 to 6 across, marked made-up profiles, with grid lines at each whole number of x and at each quarter of the height. Three bell curves are centred on x = 0, marked 1 s, 8 s and 64 s. The curve of 1 s has its peak at 1, the curve of 8 s at 0.5 and the curve of 64 s at 0.25, and each is wider than the one before. A dotted line across each curve at half its peak joins its two sides."}</metadata>
+<metadata id="m3-figure">{"name": "f1-10-exr-exponent", "source": "figs/F1/f1-10-exr-exponent.py", "function": "exr_exponent", "labels": ["fig:ssm-exr-exponent"], "sha256": "9fb67d32a8fb66bb57629e06f385c6145f889f4e6f87fd39dd81e425c17aaad7", "alt": "A graph of a quantity, from 0 to 1 up, against x, from minus 6 to 6 across, marked made-up profiles, with grid lines at each whole number of x and at each quarter of the height. Three bell curves are centred on x = 0, marked 1 s, 8 s and 64 s. The curve of 1 s has its peak at 1, the curve of 8 s at 0.5 and the curve of 64 s at 0.25, and each is wider than the one before. A dotted line across each curve at half its peak joins its two sides."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
