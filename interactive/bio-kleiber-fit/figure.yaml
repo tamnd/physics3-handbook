@@ -1,0 +1,71 @@
+# F1, chapter 8, fig:bio-lab-ssr. Kleiber's 13 groups of 1932 (data/F1/kleiber-1932) on log-log axes, as
+# figs/F1/_f1_08.py. The reader sets the slope alpha of a line through the mean point of the logarithms, the best line
+# of that slope. On the left the residuals of the 13 groups against the mass; on the right the sum S of their squares
+# against alpha, as figs/F1/f1-08-lab-ssr.py, with a ring at the alpha of the reader. The readouts give S, the power
+# of the line at 1 kg and the distance of alpha from the slope of the fit, 0.738 +- 0.007, in standard uncertainties.
+# At the start value, 3/4, the right panel is the still picture with the ring on the dot of 3/4.
+inputs:
+  - key: al
+    label:
+      en: "Slope of the line, <var>α</var>"
+      vi: "Độ dốc của đường thẳng, <var>α</var>"
+    min: 0.62
+    max: 0.86
+    step: 0.001
+    start: 0.75
+readout:
+  - key: al
+    label:
+      en: "slope of the line, <var>α</var>"
+      vi: "độ dốc của đường thẳng, <var>α</var>"
+    unit: ""
+    digits: 3
+  - key: b
+    label:
+      en: "slope of the fit by least squares"
+      vi: "độ dốc của đường khớp bằng bình phương tối thiểu"
+    unit: ""
+    digits: 3
+  - key: z
+    label:
+      en: "<var>α</var> minus the slope of the fit, in standard uncertainties"
+      vi: "<var>α</var> trừ độ dốc của đường khớp, tính bằng độ bất định chuẩn"
+    unit: ""
+    digits: 1
+  - key: S
+    label:
+      en: "sum of the squared residuals, <var>S</var>"
+      vi: "tổng bình phương các phần dư, <var>S</var>"
+    unit: ""
+    digits: 4
+  - key: C
+    label:
+      en: "power of the line at 1 kg"
+      vi: "công suất của đường thẳng tại 1 kg"
+    unit: "W"
+    digits: 2
+say:
+  flat:
+    en: "The slope {al} is {za} standard uncertainties below the slope of the fit, {b}. The line is too high for the small animals and too low for the large ones, so the residuals rise with the mass."
+    vi: "Độ dốc {al} thấp hơn độ dốc của đường khớp, {b}, {za} độ bất định chuẩn. Đường thẳng quá cao với các con vật nhỏ và quá thấp với các con vật lớn, nên các phần dư tăng theo khối lượng."
+  near:
+    en: "The slope {al} is {za} standard uncertainties from the slope of the fit, {b}, inside its 95 % interval. The residuals show no trend with the mass, and S is close to its least value."
+    vi: "Độ dốc {al} cách độ dốc của đường khớp, {b}, {za} độ bất định chuẩn, nằm trong khoảng 95 % của nó. Các phần dư không có xu hướng theo khối lượng, và S gần giá trị nhỏ nhất của nó."
+  steep:
+    en: "The slope {al} is {za} standard uncertainties above the slope of the fit, {b}. The line is too low for the small animals and too high for the large ones, so the residuals fall with the mass."
+    vi: "Độ dốc {al} cao hơn độ dốc của đường khớp, {b}, {za} độ bất định chuẩn. Đường thẳng quá thấp với các con vật nhỏ và quá cao với các con vật lớn, nên các phần dư giảm theo khối lượng."
+checks:
+  # The start value 3/4: S = 0.0156, 1.7 standard uncertainties from the fit (sec:bio-kleiber-lab)
+  - in: {}
+    out: {al: 0.75, b: 0.7375500053420183, z: 1.7447704484571585, S: 0.01564943759516415, C: 3.4644230402410447, say: near}
+  # Near 2/3: S = 0.121, ten standard uncertainties below the fit
+  - in: {al: 0.667}
+    out: {S: 0.12118371909796652, C: 4.1918673551411745, z: -9.887037532207525, say: flat}
+  # At the slope of the fit to three digits, S is close to its least value 0.0123
+  - in: {al: 0.738}
+    out: {S: 0.012261699328758894, z: 0.06306327052973208, say: near}
+  # Outside the 95 % interval, 0.722 to 0.753, on each side
+  - in: {al: 0.72}
+    out: {z: -2.4594974963614074, say: flat}
+  - in: {al: 0.76}
+    out: {z: 3.1461930967300136, say: steep}

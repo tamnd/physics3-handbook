@@ -664,6 +664,12 @@ speed in units of the speed of light: tốc độ tính theo đơn vị tốc đ
 length of a flight path or of a box: chiều dài của đường bay hoặc của hộp
 mass of a box: khối lượng của hộp
 power of a beam of light: công suất của một chùm sáng
+decay constant: hằng số phóng xạ
+activity of a sample: độ phóng xạ của một mẫu
+number of nuclei or of counts: số hạt nhân hoặc số đếm
+current or intensity relative to its first value: dòng điện hoặc cường độ so với giá trị ban đầu
+half-life: chu kì bán rã
+mean life: thời gian sống trung bình
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng
@@ -886,3 +892,5 @@ thermal diffusivity: hệ số khuếch tán nhiệt
 time constant of an arch of temperature in a slab: hằng số thời gian của nhịp vòm nhiệt độ trong tấm phẳng
 swing of the temperature of a surface: biên độ của nhiệt độ bề mặt
 depth at which a swing of the temperature falls to 1/e: độ sâu mà ở đó biên độ nhiệt độ giảm còn 1/e
+entropy: entropy
+change of the entropy: độ biến thiên entropy

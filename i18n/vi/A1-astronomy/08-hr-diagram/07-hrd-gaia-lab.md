@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: biểu đồ HR từ Gaia"
 source: content/A1-astronomy/08-hr-diagram/07-hrd-gaia-lab.md
-source_hash: "3f378edd"
+source_hash: "44a2bee3"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -17,7 +17,7 @@ SELECT source_id, parallax, parallax_error, phot_g_mean_mag, bp_rp, ruwe
 FROM gaiadr3.gaia_source WHERE parallax > 10 AND random_index < 40000000
 ```
 
-Truy vấn này chính xác, nên lần nào nó cũng trả về cùng các hàng. Một mẫu ngẫu nhiên giữ được hình dạng của biểu đồ. Mỗi loại sao xuất hiện trong mẫu với cùng tỉ lệ như trong toàn bộ, trong phạm vi thăng giáng của phép đếm. Trong 12 665 nguồn, 1654 nguồn không có màu và 27 nguồn không có $G$. Còn lại 11 011 sao có cả hai. @fig:hrd-lab-flow cho thấy các bước từ danh mục đến biểu đồ.
+Truy vấn này chính xác, nên lần nào nó cũng trả về cùng các hàng. Một mẫu ngẫu nhiên giữ được hình dạng của biểu đồ. Mỗi loại sao xuất hiện trong mẫu với cùng tỉ lệ như trong toàn bộ, trong phạm vi thăng giáng của phép đếm. Trong 12 665 nguồn, 1654 nguồn không có màu, và 27 nguồn trong số đó cũng không có $G$. Còn lại 11 011 sao có cả hai. @fig:hrd-lab-flow cho thấy các bước từ danh mục đến biểu đồ.
 
 ::: figure fig:hrd-lab-flow {fig=a1-08-lab-flow width=0.8}
 Các bước của bài thực hành, từ danh mục Gaia DR3 [@vallenari2023] đến biểu đồ. Kho dữ liệu thực hiện ba phép cắt đầu, và chương trình của người đọc làm phần còn lại. Các số đếm là của bộ dữ liệu `gaia-dr3-100pc` và của mô phỏng `hrdiagram`.
@@ -31,7 +31,7 @@ Ta không trừ bụi, thứ chỉ làm một ngôi sao trong vòng $\qty{100}{p
 
 Với phần lớn các sao này, sai số của $G$ chỉ vài phần nghìn cấp sao, nên sai số của $M_G$ đến từ thị sai. Một thay đổi nhỏ $\delta\varpi$ làm $\log_{10} \varpi$ dịch đi $\delta\varpi/(\varpi \ln 10)$. Do đó sai số của cấp sao tuyệt đối là
 $$ \sigma_{M_G} = \frac{5}{\ln 10}\,\frac{\sigma_\varpi}{\varpi} \approx 2.17\,\frac{\sigma_\varpi}{\varpi} . $$ {#eq:hrd-gaia-error}
-Nó chỉ phụ thuộc vào sai số tương đối của thị sai. Một thị sai biết đến 10 phần trăm cho $\sigma_{M_G} = 0{,}22$ mag, và một thị sai biết đến 1 phần trăm cho 0,022 mag. Công thức này là gần đúng bậc nhất: khi sai số tương đối lớn, khoảng thật của $M_G$ bị lệch, dài hơn về phía sáng. Ở 10 phần trăm, gần đúng bậc nhất sai chưa đến 0,3 phần trăm.
+Nó chỉ phụ thuộc vào sai số tương đối của thị sai. Một thị sai biết đến 10 phần trăm cho $\sigma_{M_G} = 0{,}22$ mag, và một thị sai biết đến 1 phần trăm cho 0,022 mag. Công thức này là gần đúng bậc nhất: khi sai số tương đối lớn, khoảng thật của $M_G$ bị lệch, dài hơn về phía sáng. Ở 10 phần trăm, hai phía là 0,23 và 0,21 mag, gần với 0,22 mag của gần đúng bậc nhất.
 
 ::: example ex:hrd-gaia-star (Một ngôi sao giống Mặt Trời)
 Ngôi sao Gaia DR3 4333742711723764224 của mẫu có $G = 7{,}7858$, $\varpi = 23{,}4505$ mas và $\sigma_\varpi = 0{,}0237$ mas. Tìm cấp sao tuyệt đối của nó và sai số.
@@ -75,7 +75,7 @@ Phép cắt làm biểu đồ thay đổi, nhiều nhất là bên dưới dãy 
 | 0,1 | 7765 | 6523 | 1218 | 24 | 0,0084 |
 | 0,2 | 10479 | 7246 | 3209 | 24 | 0,0196 |
 
-Từ phép cắt 5 phần trăm đến phép cắt 10 phần trăm, có thêm 1250 sao. Trong số đó, 826 sao rơi xuống dưới đường của các sao lùn trắng. Chúng không nhập vào dải mảnh của các sao lùn trắng. Chúng lấp một mảng giữa dải đó và dãy chính, gần $M_G = 15$ và màu từ 1 đến 3: các chấm đậm có thanh sai số trong @fig:hrd-lab-diagram. Trung vị $G$ của chúng là 19,7, gần giới hạn mờ của Gaia, và 952 sao trong số đó có `ruwe` lớn hơn 1,4, tức khớp kém. Nhiều nguồn trong số đó hoàn toàn không phải sao gần, mà là những nguồn mờ ở xa có thị sai và màu bị lẫn ánh sáng của một nguồn bên cạnh [@babusiaux2018].
+Từ phép cắt 5 phần trăm đến phép cắt 10 phần trăm, có thêm 1250 sao. Trong số đó, 826 sao rơi xuống dưới đường của các sao lùn trắng. Chúng không nhập vào dải mảnh của các sao lùn trắng. Chúng lấp một mảng giữa dải đó và dãy chính, gần $M_G = 15$ và màu từ 1 đến 3: các chấm đậm có thanh sai số trong @fig:hrd-lab-diagram. Trung vị $G$ của 1250 sao thêm vào là 19,7, gần giới hạn mờ của Gaia, và 952 sao trong số đó có `ruwe` lớn hơn 1,4, tức khớp kém. Nhiều nguồn trong số đó hoàn toàn không phải sao gần, mà là những nguồn mờ ở xa có thị sai và màu bị lẫn ánh sáng của một nguồn bên cạnh [@babusiaux2018].
 
 Ở 5 phần trăm, các sao lùn trắng chiếm 6,0 phần trăm số sao được giữ, gần với 5 đến 6 phần trăm của @fig:hrd-gaia-100pc. Biểu đồ đó loại vệt nhoè bằng các phép cắt theo trắc quang, không phải bằng một phép cắt chặt hơn theo thị sai. Một phép cắt chặt hơn cũng có cái giá của nó: ở 1 phần trăm, các sao lùn trắng mờ thật bị loại trước tiên, và tỉ lệ của chúng giảm xuống 3,1 phần trăm. Mỗi phép cắt đánh đổi những sao sạch mà nó giữ lấy những sao thật mà nó mất.
 

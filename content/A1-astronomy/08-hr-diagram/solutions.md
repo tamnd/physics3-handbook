@@ -284,11 +284,11 @@ Pick the stars of each group by their mass, then fit $\log_{10} L$ against $\log
 :::
 
 ::: solution exr:hrd-cut-shares
-(a) The shares are $169/5381 = 3.1$ percent, $265/6019 = 4.4$ percent, $392/6515 = 6.0$ percent, $1218/7765 = 15.7$ percent and $3209/10479 = 30.6$ percent. (b) $7765 - 6515 = 1250$ stars join, and $1218 - 392 = 826$ of them are white dwarfs by the border, $826/1250 = 66$ percent. (c) The program keeps 6896 stars with 610 white dwarfs at 7.5 percent, and 7063 with 731 at 8 percent. The shares are $610/6896 = 8.8$ percent and $731/7063 = 10.3$ percent. The share stays near the 5 to 6 percent of the filtered diagram up to a cut of about 6 percent, then climbs fast. Most stars that a looser cut adds are spoiled faint sources, not white dwarfs.
+(a) The shares are $169/5381 = 3.1$ percent, $265/6019 = 4.4$ percent, $392/6515 = 6.0$ percent, $1218/7765 = 15.7$ percent and $3209/10479 = 30.6$ percent. (b) $7765 - 6515 = 1250$ stars join, and $1218 - 392 = 826$ of them are white dwarfs by the border, $826/1250 = 66$ percent. (c) The program keeps 6896 stars with 610 white dwarfs at 7.5 percent, and 7063 with 731 at 8 percent. The shares are $610/6896 = 8.8$ percent and $731/7063 = 10.3$ percent. The share stays near the 5 to 6 percent of the filtered diagram up to a cut of about 5 percent, then climbs fast. Most stars that a looser cut adds are spoiled faint sources, not white dwarfs.
 :::
 
 ::: answer exr:hrd-hyades-depth
-(a) About 0.25 mag on each side. (b) It is larger than the whole spread of 0.16 mag, so the own parallaxes remove it. (c) Above the band, on the bright side.
+(a) About 0.25 mag on each side. (b) It is larger than the whole spread of 0.16 mag, so each star needs its own parallax. (c) Above the band, on the bright side.
 :::
 
 ::: solution exr:hrd-hyades-depth

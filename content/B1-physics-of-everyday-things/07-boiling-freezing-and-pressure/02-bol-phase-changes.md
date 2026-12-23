@@ -2,11 +2,11 @@
 title: Melting, boiling, evaporation
 ---
 
-A kettle brings a litre of water to the boil in under three minutes. Left on, it would need almost twenty minutes more to boil the water away. A puddle on the street dries in an afternoon at $\qty{30}{°C}$, with no boiling at all. All three take energy, and the amounts are large. In this section we follow that energy, with the latent heat of T1 and the data of water.
+A kettle brings a litre of water to the boil in under three minutes. Left on, it would need almost twenty minutes more to boil the water away. A puddle on the street dries in an afternoon at $\qty{30}{°C}$, with no boiling at all. Warming, boiling away and drying all take energy, and the amounts are large. The latent heat of T1 and the data of water show where that energy goes.
 
 ## The heating curve of a kettle
 
-Put a pan of water on a stove with a thermometer in it. The reading climbs for a few minutes and then stops at the boiling point. The flame still burns, but the temperature no longer rises. T1 follows the heat that goes into the water in this flat part (@sec:cal-latent-heat). It changes the water into steam without warming it. To boil away the mass $m$ takes the heat $Q = mL_\mathrm{v}$ (@eq:cal-latent), with the latent heat of vaporisation $L_\mathrm{v} = \qty{2256}{kJ/kg}$ at $\qty{100}{°C}$. To melt ice takes $L_\mathrm{f} = \qty{334}{kJ/kg}$ at $\qty{0}{°C}$.
+Put a pan of water on a stove with a thermometer in it. The reading climbs for a few minutes and then stops at the boiling point, although the flame still burns. The heat that goes in during this flat part is not lost. As T1 found, it changes the water into steam without warming it (@sec:cal-latent-heat). To boil away the mass $m$ takes the heat $Q = mL_\mathrm{v}$ (@eq:cal-latent), with the latent heat of vaporisation $L_\mathrm{v} = \qty{2256}{kJ/kg}$ at $\qty{100}{°C}$. To melt ice takes $L_\mathrm{f} = \qty{334}{kJ/kg}$ at $\qty{0}{°C}$.
 
 ::: example ex:bol-boil-away (Boiling a litre away)
 A kettle of $\qty{2.0}{kW}$ holds $\qty{1.00}{kg}$ of water at $\qty{20}{°C}$. How much energy brings the water to the boil, and how much boils it all away? How long does each part take, if all the power goes into the water?
@@ -36,7 +36,7 @@ The latent heat of vaporisation of water, $L_\mathrm{v} = h_\mathrm{v} - h_\math
 
 ## Evaporation below the boiling point
 
-A puddle dries without boiling, and wet clothes dry on a line in the shade. So water turns into vapour well below $\qty{100}{°C}$. To see how, look at the molecules near the surface (@fig:bol-evaporation a). They move in all directions, with a wide spread of energies. A molecule in the liquid is held by its neighbours. To leave, it needs the energy $L_\mathrm{v}M/N_\mathrm{A}$, with $M = \qty{0.018015}{kg/mol}$ for water. At $\qty{25}{°C}$, where $L_\mathrm{v} = \qty{2442}{kJ/kg}$, this is $\qty{7.30e-20}{J}$, or $\qty{0.456}{eV}$. The thermal energy $k_\mathrm{B}T$ is only $\qty{0.0257}{eV}$, about one eighteenth of it.
+A puddle dries without boiling, and wet clothes dry on a line in the shade. So water turns into vapour well below $\qty{100}{°C}$. To see how, look at the molecules near the surface (@fig:bol-evaporation a). They move in all directions with a wide spread of energies, and each is held by its neighbours. To leave, a molecule needs the energy $L_\mathrm{v}M/N_\mathrm{A}$, with $M = \qty{0.018015}{kg/mol}$ for water. At $\qty{25}{°C}$, where $L_\mathrm{v} = \qty{2442}{kJ/kg}$, this is $\qty{7.30e-20}{J}$, or $\qty{0.456}{eV}$. The thermal energy $k_\mathrm{B}T$ is only $\qty{0.0257}{eV}$, about one eighteenth of it.
 
 So only the few fastest molecules at the surface can break free, and they carry off more than their share of energy. That is *evaporation*: the escape of molecules from the surface of a liquid at any temperature. The molecules left behind are slower on average, so the liquid cools. Sweat cools the skin in this way (T1, @sec:cal-latent-heat). In a wind the escaped molecules are carried away, and new ones leave all the time. The puddle shrinks until it is gone.
 

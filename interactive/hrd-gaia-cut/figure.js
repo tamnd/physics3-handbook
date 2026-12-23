@@ -251,7 +251,7 @@ phbFigure("hrd-gaia-cut", (function () {
       "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   // a whole number with a space between the groups of three digits from 10 000 up, as the text
   function grp(n) { return n >= 1e4 ? String(n).replace(/\B(?=(\d{3})+(?!\d))/g, " ") : String(n); }
   function dec(s, vi) { return vi ? s.replace(".", ",") : s; }

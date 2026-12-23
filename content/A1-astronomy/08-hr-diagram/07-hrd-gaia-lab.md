@@ -13,7 +13,7 @@ SELECT source_id, parallax, parallax_error, phot_g_mean_mag, bp_rp, ruwe
 FROM gaiadr3.gaia_source WHERE parallax > 10 AND random_index < 40000000
 ```
 
-The query is exact, so it returns the same rows each time. A random sample keeps the shape of the diagram. Each kind of star appears in it with the same share as in the whole, within the scatter of counting. Of the 12 665 sources, 1654 have no colour and 27 have no $G$. That leaves 11 011 stars with both. @fig:hrd-lab-flow shows the steps from the catalogue to the diagram.
+The query is exact, so it returns the same rows each time. A random sample keeps the shape of the diagram. Each kind of star appears in it with the same share as in the whole, within the scatter of counting. Of the 12 665 sources, 1654 have no colour, and 27 of these have no $G$ either. That leaves 11 011 stars with both. @fig:hrd-lab-flow shows the steps from the catalogue to the diagram.
 
 ::: figure fig:hrd-lab-flow {fig=a1-08-lab-flow width=0.8}
 The steps of the lab, from the catalogue of Gaia DR3 [@vallenari2023] to the diagram. The archive makes the first three cuts, and the program of the reader makes the rest. The counts are those of the data set `gaia-dr3-100pc` and of the simulation `hrdiagram`.
@@ -27,7 +27,7 @@ We take off no dust, which dims a star within $\qty{100}{pc}$ by a few hundredth
 
 For most of these stars the error of $G$ is a few thousandths of a magnitude, so the error of $M_G$ comes from the parallax. A small change $\delta\varpi$ moves $\log_{10} \varpi$ by $\delta\varpi/(\varpi \ln 10)$. The error of the absolute magnitude is therefore
 $$ \sigma_{M_G} = \frac{5}{\ln 10}\,\frac{\sigma_\varpi}{\varpi} \approx 2.17\,\frac{\sigma_\varpi}{\varpi} . $$ {#eq:hrd-gaia-error}
-It depends only on the relative error of the parallax. A parallax known to 10 percent gives $\sigma_{M_G} = 0.22$ mag, and one known to 1 percent gives 0.022 mag. The formula is the first order: for a large relative error the true range of $M_G$ is lopsided, longer on the bright side. At 10 percent the first order is off by less than 0.3 percent.
+It depends only on the relative error of the parallax. A parallax known to 10 percent gives $\sigma_{M_G} = 0.22$ mag, and one known to 1 percent gives 0.022 mag. The formula is the first order: for a large relative error the true range of $M_G$ is lopsided, longer on the bright side. At 10 percent the two sides are 0.23 and 0.21 mag, close to the 0.22 mag of the first order.
 
 ::: example ex:hrd-gaia-star (A star like the Sun)
 The star Gaia DR3 4333742711723764224 of the sample has $G = 7.7858$, $\varpi = 23.4505$ mas and $\sigma_\varpi = 0.0237$ mas. Find its absolute magnitude and the error.
@@ -71,7 +71,7 @@ The cut changes the diagram, most of all below the main sequence. The table give
 | 0.1 | 7765 | 6523 | 1218 | 24 | 0.0084 |
 | 0.2 | 10479 | 7246 | 3209 | 24 | 0.0196 |
 
-From the cut of 5 percent to that of 10 percent, 1250 stars join. Of these, 826 fall below the line of the white dwarfs. They do not join the thin band of the white dwarfs. They fill a patch between it and the main sequence, near $M_G = 15$ and colours 1 to 3: the dark dots with bars in @fig:hrd-lab-diagram. Their median $G$ is 19.7, near the faint limit of Gaia, and 952 of them have `ruwe` above 1.4, a poor fit. Many of them are not near stars at all, but faint distant sources whose parallax and colour take in the light of a neighbour [@babusiaux2018].
+From the cut of 5 percent to that of 10 percent, 1250 stars join. Of these, 826 fall below the line of the white dwarfs. They do not join the thin band of the white dwarfs. They fill a patch between it and the main sequence, near $M_G = 15$ and colours 1 to 3: the dark dots with bars in @fig:hrd-lab-diagram. The 1250 stars that join have a median $G$ of 19.7, near the faint limit of Gaia, and 952 of them have `ruwe` above 1.4, a poor fit. Many of them are not near stars at all, but faint distant sources whose parallax and colour take in the light of a neighbour [@babusiaux2018].
 
 At 5 percent the white dwarfs make 6.0 percent of the stars kept, close to the 5 to 6 percent of @fig:hrd-gaia-100pc. That diagram removes the smear with cuts on the photometry, not with a tighter cut on the parallax. A tighter cut has its own price: at 1 percent the faint true white dwarfs go first, and their share falls to 3.1 percent. Every cut trades the clean stars it keeps against the true stars it loses.
 

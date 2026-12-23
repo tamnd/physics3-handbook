@@ -301,7 +301,7 @@ phbFigure("hrd-cluster-age", (function () {
       (extra || "") + ">" + s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   // three significant figures, with the decimal mark of the language
   function sig(x, vi) {
     var s = x.toPrecision(3);

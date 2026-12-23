@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/08-hr-diagram/solutions.md
-source_hash: "b0a30036"
+source_hash: "2785f703"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -288,11 +288,11 @@ Chọn các sao của mỗi nhóm theo khối lượng, rồi khớp $\log_{10} 
 :::
 
 ::: solution exr:hrd-cut-shares
-(a) Các tỉ lệ là $169/5381 = 3{,}1$ phần trăm, $265/6019 = 4{,}4$ phần trăm, $392/6515 = 6{,}0$ phần trăm, $1218/7765 = 15{,}7$ phần trăm và $3209/10479 = 30{,}6$ phần trăm. (b) Có thêm $7765 - 6515 = 1250$ sao, và $1218 - 392 = 826$ sao trong số đó là sao lùn trắng theo ranh giới, bằng $826/1250 = 66$ phần trăm. (c) Chương trình giữ 6896 sao với 610 sao lùn trắng ở 7,5 phần trăm, và 7063 sao với 731 sao lùn trắng ở 8 phần trăm. Các tỉ lệ là $610/6896 = 8{,}8$ phần trăm và $731/7063 = 10{,}3$ phần trăm. Tỉ lệ ở gần 5 đến 6 phần trăm của biểu đồ đã lọc cho đến phép cắt khoảng 6 phần trăm, rồi tăng nhanh. Phần lớn các sao mà một phép cắt lỏng hơn thêm vào là những nguồn mờ bị hỏng, không phải sao lùn trắng.
+(a) Các tỉ lệ là $169/5381 = 3{,}1$ phần trăm, $265/6019 = 4{,}4$ phần trăm, $392/6515 = 6{,}0$ phần trăm, $1218/7765 = 15{,}7$ phần trăm và $3209/10479 = 30{,}6$ phần trăm. (b) Có thêm $7765 - 6515 = 1250$ sao, và $1218 - 392 = 826$ sao trong số đó là sao lùn trắng theo ranh giới, bằng $826/1250 = 66$ phần trăm. (c) Chương trình giữ 6896 sao với 610 sao lùn trắng ở 7,5 phần trăm, và 7063 sao với 731 sao lùn trắng ở 8 phần trăm. Các tỉ lệ là $610/6896 = 8{,}8$ phần trăm và $731/7063 = 10{,}3$ phần trăm. Tỉ lệ ở gần 5 đến 6 phần trăm của biểu đồ đã lọc cho đến phép cắt khoảng 5 phần trăm, rồi tăng nhanh. Phần lớn các sao mà một phép cắt lỏng hơn thêm vào là những nguồn mờ bị hỏng, không phải sao lùn trắng.
 :::
 
 ::: answer exr:hrd-hyades-depth
-(a) Khoảng 0,25 mag về mỗi phía. (b) Nó lớn hơn toàn bộ độ trải 0,16 mag, nên thị sai riêng của từng sao loại bỏ nó. (c) Phía trên dải, về phía sáng.
+(a) Khoảng 0,25 mag về mỗi phía. (b) Nó lớn hơn toàn bộ độ trải 0,16 mag, nên mỗi ngôi sao cần thị sai riêng của nó. (c) Phía trên dải, về phía sáng.
 :::
 
 ::: solution exr:hrd-hyades-depth

@@ -91,7 +91,7 @@ phb build M1               # the PDF and the EPUB of one volume
 phb build --all --draft    # a draft of every volume
 ```
 
-The PDF needs Tectonic and the web pages need pandoc. `scripts/ci.sh` runs the same steps that the CI runs, with the checks of the roadmap.
+The PDF needs Tectonic and the web pages need pandoc. `scripts/ci.sh` runs all the checks, with those of the roadmap.
 
 ## Repository layout
 

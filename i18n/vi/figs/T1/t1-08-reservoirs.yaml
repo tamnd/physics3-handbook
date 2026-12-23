@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-08-reservoirs.py in Vietnamese.
+'large reservoir': 'nguồn nhiệt lớn'
+'system S': 'hệ S'
+'work': 'công'
+'A long box at the top is a large reservoir at the temperature T zero. Below it stand three small circles C, each a Carnot engine, and under each circle a small box, a body at the temperature T one, T two or T three. Arrows of heat run down from the reservoir into each engine, from each engine into its body, and from each body into one long box at the bottom, the system S. The heat into a body and the heat out of it have the same name, Q one, Q two or Q three. A short arrow to the right of each engine and of the system is its work.': 'Một hộp dài ở trên cùng là nguồn nhiệt lớn ở nhiệt độ T không. Bên dưới là ba vòng tròn nhỏ C, mỗi vòng là một động cơ Carnot, và dưới mỗi vòng có một hộp nhỏ, là vật ở nhiệt độ T một, T hai hoặc T ba. Các mũi tên nhiệt đi từ nguồn xuống từng động cơ, từ từng động cơ vào vật của nó, rồi từ từng vật vào một hộp dài ở dưới cùng, là hệ S. Nhiệt lượng vào một vật và nhiệt lượng ra khỏi nó mang cùng một tên, Q một, Q hai hoặc Q ba. Mũi tên ngắn sang phải ở mỗi động cơ và ở hệ là công của nó.'

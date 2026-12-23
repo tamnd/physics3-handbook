@@ -46,8 +46,8 @@ phbFigure("hrd-binary", (function () {
       (extra || "") + ">" + s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3"></tspan>'; }
-  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4"></tspan>'; }
+  function sub(s) { return '<tspan class="sub" dy="3">' + s + '</tspan><tspan dy="-3">\u200b</tspan>'; }
+  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">\u200b</tspan>'; }
   function poly(pts, style) { return '<polyline class="line" style="' + style + '" points="' + pts.join(" ") + '"/>'; }
   // three significant figures, with the decimal mark of the language
   function sig(x, vi) { var s = x.toPrecision(3); return vi ? s.replace(".", ",") : s; }
