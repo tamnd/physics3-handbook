@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/solutions.md
-source_hash: "a735c17d"
+source_hash: "21b56c98"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -183,13 +183,13 @@ Với $g = GM/R^{2}$, đó là $\rho g h R/(R + h)$.
 :::
 
 ::: answer exr:phe-pair-curve
-(a) $E_\mathrm{b} = \qty{2}{eV}$, $d = \qty{0.25}{nm}$. (b) $\qty{2.1e10}{Pa}$. (c) $k \approx \qty{260}{eV/nm^2}$, $B \approx \qty{1.6e11}{Pa}$. (d) (c) lớn gấp khoảng 8 lần (b); độ cong cho độ cứng.
+(a) $E_\mathrm{b} = \qty{2}{eV}$, $d = \qty{0.25}{nm}$. (b) $\qty{2.0e10}{Pa}$. (c) $k \approx \qty{260}{eV/nm^2}$, $B \approx \qty{1.6e11}{Pa}$. (d) (c) lớn gấp khoảng 8 lần (b); độ cong cho độ cứng.
 :::
 
 ::: solution exr:phe-pair-curve
 (a) Đáy của đường cong ở $-2$ eV và 0,25 nm.
 
-(b) $B \approx E_\mathrm{b}/d^{3} = 2 \times \qty{1.6e-19}{J}/(\qty{2.5e-10}{m})^{3} = \qty{2.1e10}{Pa}$.
+(b) $B \approx E_\mathrm{b}/d^{3} = 2 \times \qty{1.6e-19}{J}/(\qty{2.5e-10}{m})^{3} = \qty{2.0e10}{Pa}$.
 
 (c) Parabol ở $-1.68$ eV tại $r = \qty{0.3}{nm}$, nên $\frac{1}{2}k\,(\qty{0.05}{nm})^{2} = \qty{0.32}{eV}$ và $k = \qty{256}{eV/nm^2}$. Khi đó $k/d = \qty{1020}{eV/nm^3}$, tức là $\qty{1.6e11}{Pa}$.
 
