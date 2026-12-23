@@ -1,5 +1,5 @@
 title: Fridges and heat pumps
-budget: 22
+budget: 26
 concepts: [refrigerator, heat-pump, coefficient-of-performance, vapour-compression-cycle]
 figures: [t1-09-opening, t1-09-predict, t1-09-energy-diagrams, t1-09-fridge-door, t1-09-carnot-cop, t1-09-lifts, t1-09-cycle, t1-09-ph, t1-09-annual, t1-09-daily, t1-09-winter-day, t1-09-lab-setup, t1-09-lab-readings, t1-09-exr-claims]
 sims: []
