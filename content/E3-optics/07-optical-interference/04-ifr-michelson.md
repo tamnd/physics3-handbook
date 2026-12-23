@@ -35,12 +35,12 @@ For $d = \qty{0.10}{mm}$ and red light of \qty{632.8}{nm}, the first ring lies a
 
 ## The count of fringes
 
-Now move M2 away from BS by the small distance $x$. The film between M1 and M2′ grows thicker by $x$, and the path of that beam grows by $2x$, once out and once back. At the centre of the rings, each step of one wavelength in the path brings the next order to the middle. So the centre goes from bright to dark and back to bright once for each move of $\lambda/2$. A ring grows out of the centre each time the film grows thicker, and a ring sinks into the centre each time it grows thinner. If $N$ fringes pass the centre, the mirror has moved
+Let M2′ lie behind M1, as seen from the screen in @fig:ifr-michelson (b). Now move M2 away from BS by the small distance $x$. The film between M1 and M2′ grows thicker by $x$, and the path of that beam grows by $2x$, once out and once back. At the centre of the rings, each step of one wavelength in the path brings the next order to the middle. So the centre goes from bright to dark and back to bright once for each move of $\lambda/2$. A ring grows out of the centre each time the film grows thicker, and a ring sinks into the centre each time it grows thinner. If $N$ fringes pass the centre, the mirror has moved
 $$ x = N\,\frac{\lambda}{2} . $$ {#eq:ifr-count}
 A count of fringes thus measures a length in half wavelengths (@fig:ifr-count). It also works the other way: a known move of the mirror and a count give the wavelength.
 
 ::: figure fig:ifr-count {fig=e3-07-count width=1 interactive=ifr-michelson}
-The count of fringes, for light of \qty{632.8}{nm}. (a) The rings when M2 has moved by 0, $\lambda/8$, $\lambda/4$ and $3\lambda/8$: the centre goes from bright to dark as a ring sinks into it. (b) The irradiance at the centre against the move $x$ of M2 from 0 to \qty{2}{\micro m}. Each peak is \qty{316.4}{nm} from the next. In the moving figure, drag the mirror and watch the rings run. The counter gives the move in half wavelengths.
+The count of fringes, for light of \qty{632.8}{nm}. (a) The rings when M2 has moved by 0, $\lambda/8$, $\lambda/4$ and $3\lambda/8$: the bright centre opens out into a new ring, and the centre turns dark. (b) The irradiance at the centre against the move $x$ of M2 from 0 to \qty{2}{\micro m}. Each peak is \qty{316.4}{nm} from the next. In the moving figure, drag the mirror and watch the rings run. The counter gives the move in half wavelengths.
 :::
 
 ::: example ex:ifr-michelson-count (A move of 10 µm)
