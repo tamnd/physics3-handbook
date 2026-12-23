@@ -26,7 +26,7 @@ and at the lowest $G$ nothing more happens. The first term is the heat that the 
 
 ## Ice or water
 
-Melting takes in heat, so $\Delta H$ is positive and speaks against it. It also gives the molecules more freedom, so $\Delta S$ is positive and speaks for it. The temperature decides how much this counts.
+Melting takes in heat, so $\Delta H$ is positive and speaks against it. It also gives the molecules more freedom, so $\Delta S$ is positive and speaks for it. The temperature decides how much this counts (@fig:fre-ice-water).
 
 ::: example ex:fre-ice (Three temperatures)
 A kilogram of ice takes in \qty{333.4}{kJ} as it melts, and its entropy grows by \qty{1.2207}{kJ/K} [@feistel2006]. Take both as fixed near \qty{0}{°C}. Find $\Delta G$ of melting at \qty{-10}{°C}, \qty{0}{°C} and \qty{10}{°C}.
@@ -40,7 +40,7 @@ A kilogram of ice takes in \qty{333.4}{kJ} as it melts, and its entropy grows by
 The Gibbs energy of a kilogram of ice and of a kilogram of water at the pressure of the air, against the temperature. Both are counted from their common value at \qty{0}{°C}. The slope of each line is minus the entropy, so the line of the water falls faster. The lower line wins, and it is drawn strong.
 :::
 
-@fig:fre-ice-water shows the same as two lines. Each falls as the temperature rises, and the line of the water falls faster, since water has more entropy. The lines cross once. To the left of the crossing the ice is lower, and to the right the water is. So the ice cube does go downhill in the kitchen. The hill is that of $G$, and warming the room tilts it.
+The figure shows the same as two lines. Each falls as the temperature rises, and the line of the water falls faster, since water has more entropy. The lines cross once. To the left of the crossing the ice is lower, and to the right the water is. So the ice cube does go downhill in the kitchen. The hill is that of $G$, and warming the room tilts it.
 
 ## Four energies, one family
 

@@ -1,7 +1,7 @@
 ---
 title: "Công lấy được"
 source: content/T1-thermal-physics/10-free-energies/01-fre-available-work.md
-source_hash: "5a81fb59"
+source_hash: "c1db04e2"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,7 +36,7 @@ Ai trả cho công, trong căn phòng có nhiệt độ không đổi. (a) Một
 
 ## Phần của không khí
 
-Chiếc khoan không nhận được hết công. Khi pit-tông đi ra, nó đẩy không khí của căn phòng ra chỗ khác, ở áp suất $p_0$. Nếu thể tích của hệ tăng thêm $\Delta V$, việc ấy tốn công $p_0\,\Delta V$. Công này nâng khí quyển lên một chút, chứ không quay mũi khoan nào. Phần còn lại để dùng là
+Chiếc khoan không nhận được hết công. Khi pit-tông đi ra, nó đẩy không khí của căn phòng ra chỗ khác, ở áp suất $p_0$. Nếu thể tích của hệ tăng thêm $\Delta V$, việc ấy tốn công $p_0\,\Delta V$. Công này nâng khí quyển lên một chút, chứ không quay mũi khoan nào. Nó là dải phía dưới ở @fig:fre-push. Phần còn lại để dùng là
 $$ W_\mathrm{use} \le T_0\,\Delta S - \Delta U - p_0\,\Delta V . $$ {#eq:fre-useful-work}
 
 ::: figure fig:fre-push {fig=t1-10-push width=0.85}

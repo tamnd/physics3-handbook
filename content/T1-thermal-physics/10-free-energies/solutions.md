@@ -43,7 +43,7 @@ title: Solutions
 :::
 
 ::: solution exr:fre-bath
-(a) $150 \times 4186 \times 20 = \qty{12.6}{MJ}$, which is \qty{3.5}{kWh} on the meter.
+(a) $150 \times 4186 \times 20 = \qty{12.6}{MJ}$, which is \qty{3.5}{kW.h} on the meter.
 
 (b) One kilogram has \qty{2.73}{kJ}, so the bath has $150 \times 2.73 = \qty{410}{kJ}$.
 

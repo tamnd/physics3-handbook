@@ -1,7 +1,7 @@
 ---
 title: "Năng lượng Helmholtz"
 source: content/T1-thermal-physics/10-free-energies/02-fre-helmholtz.md
-source_hash: "0c82e7be"
+source_hash: "38c36b94"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,16 +66,16 @@ Khi nó đã xuống tới giá trị thấp nhất mà thành bình cho phép, 
 
 Với hệ không trao đổi nhiệt, quy tắc là entropy tăng. Quy tắc mới chính là nguyên lí ấy, viết cho một hệ nằm trong căn phòng. Nếu $F$ giảm mà không có công ra, entropy của hệ và căn phòng cộng lại tăng thêm $-\Delta F/T$.
 
-Một khối nặng nằm trên một lớp đệm khí cho thấy quy tắc này hoạt động ra sao. Một xilanh có tiết diện \qty{10}{cm^2} chứa \qty{0.010}{mol} khí, trong căn phòng ở \qty{298.15}{K}. Một pit-tông mang khối nặng, cả thảy \qty{2.3}{kg}, đậy kín khí. Cùng với không khí phía trên, tải này ép lên khí với áp suất $p_1 = \qty{123.9}{kPa}$. Hãy coi khí, khối nặng và không khí phía trên là một hệ, với pit-tông ở độ cao $h$.
+Một khối nặng nằm trên một lớp đệm khí cho thấy quy tắc này hoạt động ra sao (@fig:fre-minimum). Một xilanh có tiết diện \qty{10}{cm^2} chứa \qty{0.010}{mol} khí, trong căn phòng ở \qty{298.15}{K}. Một pit-tông mang khối nặng, cả thảy \qty{2.3}{kg}, đậy kín khí. Cùng với không khí phía trên, tải này ép lên khí với áp suất $p_1 = \qty{123.9}{kPa}$. Hãy coi khí, khối nặng và không khí phía trên là một hệ, với pit-tông ở độ cao $h$.
 
 - *Năng lượng* muốn khối nặng nằm dưới đáy. Tải càng xuống thấp thì năng lượng của nó càng ít: cứ mỗi \qty{10}{cm} bớt \qty{12.4}{J}.
 - *Entropy* muốn khối nặng ở trên cao. Khí càng có nhiều chỗ thì entropy của nó càng lớn.
 
 ::: figure fig:fre-minimum {fig=t1-10-minimum width=1 interactive=fre-minimum}
-Khối nặng nằm trên một lớp đệm khí. (a) Xi-lanh. (b) Năng lượng $U$ của tải, số hạng $-TS$ của khí, tính từ giá trị ở \qty{20}{cm}, và tổng $F$ của chúng, theo độ cao của pit-tông. Năng lượng kéo về bên trái, entropy kéo về bên phải. Tổng có điểm thấp nhất ở \qty{20}{cm}, và khối nặng nằm yên ở đó.
+Khối nặng nằm trên một lớp đệm khí. (a) Xilanh. (b) Năng lượng $U$ của tải, số hạng $-TS$ của khí, tính từ giá trị ở \qty{20}{cm}, và tổng $F$ của chúng, theo độ cao của pit-tông. Năng lượng kéo về bên trái, entropy kéo về bên phải. Tổng có điểm thấp nhất ở \qty{20}{cm}, và khối nặng nằm yên ở đó.
 :::
 
-Không bên nào được toàn ý. Ở @fig:fre-minimum, tổng $F$ đi xuống từ cả hai phía và gặp nhau ở một điểm thấp nhất.
+Không bên nào được toàn ý. Tổng $F$ đi xuống từ cả hai phía và gặp nhau ở một điểm thấp nhất.
 
 ::: example ex:fre-piston (Khối nặng nằm yên ở đâu)
 Tìm độ cao mà năng lượng Helmholtz ở @fig:fre-minimum thấp nhất. Sau đó tìm độ cao ấy khi căn phòng ở \qty{373.15}{K}.
