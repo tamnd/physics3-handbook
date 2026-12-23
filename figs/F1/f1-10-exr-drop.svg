@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="175.83pt" height="166.89pt" viewBox="0 0 175.83 166.89">
 <!-- figure f1-10-exr-drop from figs/F1/f1-10-exr-drop.py, function exr_drop; fig:ssm-exr-drop -->
-<metadata id="m3-figure">{"name": "f1-10-exr-drop", "source": "figs/F1/f1-10-exr-drop.py", "function": "exr_drop", "labels": ["fig:ssm-exr-drop"], "sha256": "a520067599c0546ee3b051c51e51faf07eeccb0b5c9c0596828393952dd173b8", "alt": "A graph on log axes of the radius R of a drop in millimetres, from 2 to 5 up, against the time t in seconds, from 5 to 5000 across, marked made-up readings. Six dots at 10, 30, 100, 300, 1000 and 3000 s rise slowly along a straight line from 2.27 mm to 4.01 mm."}</metadata>
+<metadata id="m3-figure">{"name": "f1-10-exr-drop", "source": "figs/F1/f1-10-exr-drop.py", "function": "exr_drop", "labels": ["fig:ssm-exr-drop"], "sha256": "d5431b4772ef9c32d623497f9fe8cca1c99b390e23db587f5beed458fec637bc", "alt": "A graph on log axes of the radius R of a drop in millimetres, from 2 to 5 up, against the time t in seconds, from 5 to 5000 across, marked made-up readings. Six dots at 10, 30, 100, 300, 1000 and 3000 s rise slowly along a straight line from 2.27 mm to 4.01 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

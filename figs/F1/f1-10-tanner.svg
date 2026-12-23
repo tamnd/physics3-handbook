@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="264.22pt" height="188.49pt" viewBox="0 0 264.22 188.49">
 <!-- figure f1-10-tanner from figs/F1/f1-10-tanner.py, function tanner; fig:ssm-tanner -->
-<metadata id="m3-figure">{"name": "f1-10-tanner", "source": "figs/F1/f1-10-tanner.py", "function": "tanner", "labels": ["fig:ssm-tanner"], "sha256": "e206a3c1ba1484407b9767a6374140c439d9d17ef153ea64b9a6496ad31743a2", "alt": "A graph on log axes of the radius R of a drop in millimetres, from 1 to 5 up, against the time t in seconds, from 0.3 to 30000 across. A straight line in the accent rises slowly from about 1.5 mm at 1 s to about 3.7 mm at 10000 s, and is marked slope 1/10. Four dots on the line at 1, 10, 100 and 1000 s are marked with the angle at the edge: 23, 12, 5.8 and 2.9 degrees."}</metadata>
+<metadata id="m3-figure">{"name": "f1-10-tanner", "source": "figs/F1/f1-10-tanner.py", "function": "tanner", "labels": ["fig:ssm-tanner"], "sha256": "832cd782189f6be94044ca2855699d4a3a3c5e7ca5d620dbc4eb2002f4b97d60", "alt": "A graph on log axes of the radius R of a drop in millimetres, from 1 to 5 up, against the time t in seconds, from 0.3 to 30000 across. A straight line in the accent rises slowly from about 1.5 mm at 1 s to about 3.7 mm at 10000 s, and is marked slope 1/10. Four dots on the line at 1, 10, 100 and 1000 s are marked with the angle at the edge: 23, 12, 5.8 and 2.9 degrees."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -201,18 +201,18 @@
 <use xlink:href="#glyph-1-6" x="184.489" y="59.481"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-1" x="209.279" y="68.414"/>
-<use xlink:href="#glyph-1-12" x="212.766" y="68.414"/>
-<use xlink:href="#glyph-1-13" x="215.126" y="68.414"/>
-<use xlink:href="#glyph-1-14" x="219.632" y="68.414"/>
+<use xlink:href="#glyph-1-1" x="161.429" y="89.329"/>
+<use xlink:href="#glyph-1-12" x="164.915" y="89.329"/>
+<use xlink:href="#glyph-1-13" x="167.276" y="89.329"/>
+<use xlink:href="#glyph-1-14" x="171.781" y="89.329"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-15" x="224.334" y="68.414"/>
+<use xlink:href="#glyph-1-15" x="176.484" y="89.329"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-1-7" x="230.565" y="68.414"/>
-<use xlink:href="#glyph-1-16" x="234.722" y="68.414"/>
-<use xlink:href="#glyph-1-7" x="237.61" y="68.414"/>
-<use xlink:href="#glyph-1-17" x="241.767" y="68.414"/>
+<use xlink:href="#glyph-1-7" x="182.715" y="89.329"/>
+<use xlink:href="#glyph-1-16" x="186.872" y="89.329"/>
+<use xlink:href="#glyph-1-7" x="189.76" y="89.329"/>
+<use xlink:href="#glyph-1-17" x="193.917" y="89.329"/>
 </g>
 </svg>

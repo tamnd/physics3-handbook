@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="268.38pt" height="187.44pt" viewBox="0 0 268.38 187.44">
 <!-- figure f1-10-spread from figs/F1/f1-10-spread.py, function spread; fig:ssm-spread -->
-<metadata id="m3-figure">{"name": "f1-10-spread", "source": "figs/F1/f1-10-spread.py", "function": "spread", "labels": ["fig:ssm-spread"], "sha256": "3f1614852f27d000162aef8f7d9ca2cadfb3762e028924856df7b5ba89c64e1a", "alt": "A graph on log axes of the root mean square distance, from 2 to 60 up, against the number of steps N, from 5 to 2000 across, marked simulated, 2000 walkers. Seven dots at 10, 20, 50, 100, 200, 500 and 1000 steps rise from about 3 to about 31. A straight line in the accent, marked slope 1/2, runs through them."}</metadata>
+<metadata id="m3-figure">{"name": "f1-10-spread", "source": "figs/F1/f1-10-spread.py", "function": "spread", "labels": ["fig:ssm-spread"], "sha256": "de627ff396dd2969c193f6e8b7e24e4c9f83c004fd01542985784bf01d285ccc", "alt": "A graph on log axes of the root mean square distance, from 2 to 60 up, against the number of steps N, from 5 to 2000 across, marked simulated, 2000 walkers. Seven dots at 10, 20, 50, 100, 200, 500 and 1000 steps rise from about 3 to about 31. A straight line in the accent, marked slope 1/2, runs through them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
