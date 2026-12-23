@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/06-engines/solutions.md
-source_hash: "cbd17620"
+source_hash: "62a770a3"
 translator: agent
 reviewed_by: ""
 ---

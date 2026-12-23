@@ -1,7 +1,7 @@
 ---
 title: Chu trình Carnot
 source: content/T1-thermal-physics/06-engines/04-eng-carnot.md
-source_hash: "6ff4bcc3"
+source_hash: "962fabb7"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,6 +13,8 @@ Cho động cơ một nguồn nóng ở $T_\mathrm{h}$ và một nguồn lạnh 
 Carnot thấy động cơ bỏ phí cơ hội ở đâu. Mỗi khi nhiệt chảy từ vật nóng sang vật nguội hơn mà không có động cơ nào ở giữa, dòng nhiệt ấy lẽ ra đã sinh được công mà lại không. Vậy động cơ tốt nhất không bao giờ để nhiệt đi qua một độ chênh nhiệt độ. Nó chỉ nhận nhiệt khi khí của nó ở $T_\mathrm{h}$, nhiệt độ của nguồn nóng. Nó chỉ nhả nhiệt khi khí ở $T_\mathrm{c}$. Ở giữa hai lúc ấy, khí phải đổi nhiệt độ mà không trao đổi chút nhiệt nào, nên nó phải đi theo đường đoạn nhiệt.
 
 ## Chu trình
+
+Quy tắc của Carnot chỉ để lại một hình dạng cho chu trình tốt nhất. Nó gồm các đường đẳng nhiệt ở chỗ có nhiệt truyền qua và các đường đoạn nhiệt ở chỗ không có.
 
 ::: definition def:eng-carnot-cycle (Chu trình Carnot)
 **Chu trình Carnot** gồm hai đường đẳng nhiệt và hai đường đoạn nhiệt, tất cả đều chuẩn tĩnh. Từ A sang B, khí nở ra ở $T_\mathrm{h}$ và lấy nhiệt lượng $Q_\mathrm{h}$ từ nguồn nóng. Từ B sang C, khí giãn đoạn nhiệt và nguội xuống $T_\mathrm{c}$. Từ C sang D, khí bị nén ở $T_\mathrm{c}$ và nhả nhiệt lượng $Q_\mathrm{c}$ cho nguồn lạnh. Từ D sang A, khí bị nén đoạn nhiệt và nóng lên trở lại $T_\mathrm{h}$.

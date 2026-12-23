@@ -1,7 +1,7 @@
 ---
 title: Động cơ nhiệt
 source: content/T1-thermal-physics/06-engines/index.md
-source_hash: "c11aec0b"
+source_hash: "46e6e446"
 translator: agent
 reviewed_by: ""
 ---

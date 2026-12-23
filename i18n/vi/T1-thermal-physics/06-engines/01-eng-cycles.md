@@ -1,7 +1,7 @@
 ---
 title: Động cơ và chu trình
 source: content/T1-thermal-physics/06-engines/01-eng-cycles.md
-source_hash: "1949af87"
+source_hash: "f58d24ed"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,6 +29,8 @@ Khí nở ra trong xilanh chỉ sinh công cho tới khi pit-tông chạm cuối
 Trên giản đồ $p$-$V$, chu trình là một đường kín. @sec:hwk-pv-work đã chỉ ra rằng công thực do khí sinh ra trong một vòng, tức tích phân vòng $\oint p\,\mathrm{d}V$ (math3:N2), bằng diện tích bên trong đường ấy. Trên đường đi theo chiều kim đồng hồ, công khí sinh ra khi nở lớn hơn công mà khí nhận khi bị nén. Vậy đường theo chiều kim đồng hồ cho ra công, và đó là đường đi của động cơ.
 
 ## Động cơ nhiệt
+
+Giờ ta ghép nguồn nhiệt với chu trình. Động cơ đặt giữa một nguồn nóng và một nguồn lạnh, và chạy chu trình của nó hết vòng này tới vòng khác.
 
 ::: definition def:eng-heat-engine (Động cơ nhiệt)
 **Động cơ nhiệt** là thiết bị làm việc theo chu trình. Mỗi vòng, nó lấy nhiệt lượng $Q_\mathrm{h}$ từ nguồn nóng ở $T_\mathrm{h}$, sinh công $W_\mathrm{out}$, và nhả nhiệt lượng $Q_\mathrm{c}$ cho nguồn lạnh ở $T_\mathrm{c}$.

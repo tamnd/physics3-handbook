@@ -78,7 +78,7 @@ title: Solutions
 :::
 
 ::: solution exr:eng-inventors
-(a) The first engine gives out $1000 + 100 = \qty{1100}{J}$ for \qty{1000}{J} in, so it makes energy, against the first law. (b) The second gives out $400 + 600 = \qty{1000}{J}$, so the first law holds. Its efficiency is $400/1000 = 0.40$, but by @eq:eng-limit no engine between \qty{400}{K} and \qty{300}{K} beats $1 - 300/400 = 0.25$. (c) The second claim can only be refused with the second law, which the chapter takes as an assumption and Chapter 7 proves Carnot's theorem from.
+(a) The first engine gives out $1000 + 100 = \qty{1100}{J}$ for \qty{1000}{J} in, so it makes energy, against the first law. (b) The second gives out $400 + 600 = \qty{1000}{J}$, so the first law holds. Its efficiency is $400/1000 = 0.40$, but by @eq:eng-limit no engine between \qty{400}{K} and \qty{300}{K} beats $1 - 300/400 = 0.25$. (c) Only the second law can refuse the second claim. The chapter takes that law as an assumption, and Chapter 7 proves Carnot's theorem from it.
 :::
 
 ::: answer exr:eng-watt-duty
@@ -142,7 +142,7 @@ $Q_\mathrm{h} = \gamma C_V (T_3 - T_2)$, $Q_\mathrm{c} = C_V (T_4 - T_1)$, $T_2 
 :::
 
 ::: solution exr:eng-regenerator
-(a) At a fixed volume the gas does no work, so its heat is $C_V$ times its change of temperature. Both steps run between $T_\mathrm{c}$ and $T_\mathrm{h}$, and for an ideal gas $C_V$ depends on nothing but the temperature. So the heat given out at $V_\mathrm{max}$ equals the heat taken in at $V_\mathrm{min}$. (b) If $C_V$ were larger at one volume, the two heats would differ, and the regenerator would have heat left over or missing at the end of each turn. (c) Hot gas that met a mesh at one middle temperature would give up heat across a large difference, and it could never warm the cold gas back to $T_\mathrm{h}$. With a mesh hot at one end and cold at the other, each layer meets the gas at nearly its own temperature, so the heat goes back the way it came.
+(a) At a fixed volume the gas does no work, so its heat is $C_V$ times its change of temperature. Both steps run between $T_\mathrm{c}$ and $T_\mathrm{h}$, and for an ideal gas $C_V$ depends on nothing but the temperature. So the heat given out at $V_\mathrm{max}$ equals the heat taken in at $V_\mathrm{min}$. (b) If $C_V$ were larger at one volume, the two heats would differ. The regenerator would then have heat left over or missing at the end of each turn. (c) Hot gas that met a mesh at one middle temperature would give up heat across a large difference. It could never warm the cold gas back to $T_\mathrm{h}$. With a mesh hot at one end and cold at the other, each layer meets the gas at nearly its own temperature. So the heat goes back the way it came.
 :::
 
 ::: answer exr:eng-carnot-steps
@@ -150,7 +150,7 @@ $Q_\mathrm{h} = \gamma C_V (T_3 - T_2)$, $Q_\mathrm{c} = C_V (T_4 - T_1)$, $T_2 
 :::
 
 ::: solution exr:eng-carnot-steps
-(a) On an adiabat $TV^{\gamma - 1}$ stays fixed, so each adiabat multiplies the volume by $(500/300)^{2.5} = 3.586$. Then $V_\mathrm{C} = 5.0 \times 3.586 = \qty{17.9}{L}$ and $V_\mathrm{D} = 2.0 \times 3.586 = \qty{7.17}{L}$. (b) $Q_\mathrm{h} = nRT_\mathrm{h}\ln(5.0/2.0) = 0.200 \times 8.314 \times 500 \times 0.916 = \qty{762}{J}$ and $Q_\mathrm{c} = nRT_\mathrm{c}\ln(V_\mathrm{C}/V_\mathrm{D}) = \qty{457}{J}$, so $W_\mathrm{out} = \qty{305}{J}$ and $\eta = 0.40 = 1 - 300/500$. (c) On an adiabat $Q = 0$, so the work of the gas is the fall of $U$, $C_V\,(T_\mathrm{h} - T_\mathrm{c}) = 2.5 \times 0.200 \times 8.314 \times 200 = \qty{831}{J}$ from B to C. From D to A the gas warms by the same \qty{200}{K}, so it does \qty{-831}{J}. The two cancel, and the net work comes from the isotherms alone.
+(a) On an adiabat $TV^{\gamma - 1}$ stays fixed, so each adiabat multiplies the volume by $(500/300)^{2.5} = 3.586$. Then $V_\mathrm{C} = 5.0 \times 3.586 = \qty{17.9}{L}$ and $V_\mathrm{D} = 2.0 \times 3.586 = \qty{7.17}{L}$. (b) $Q_\mathrm{h} = nRT_\mathrm{h}\ln(5.0/2.0) = 0.200 \times 8.314 \times 500 \times 0.916 = \qty{762}{J}$ and $Q_\mathrm{c} = nRT_\mathrm{c}\ln(V_\mathrm{C}/V_\mathrm{D}) = \qty{457}{J}$, so $W_\mathrm{out} = \qty{305}{J}$ and $\eta = 0.40 = 1 - 300/500$. (c) On an adiabat $Q = 0$, so the work of the gas is the fall of $U$, $C_V\,(T_\mathrm{h} - T_\mathrm{c}) = 2.5 \times 0.200 \times 8.314 \times 200 = \qty{831}{J}$ from B to C. From D to A the gas warms by the same \qty{200}{K}, so it does \qty{-831}{J}. The two cancel, and the net work comes only from the isotherms.
 :::
 
 ::: answer exr:eng-carnot-hotter
@@ -166,7 +166,7 @@ $Q_\mathrm{h} = \gamma C_V (T_3 - T_2)$, $Q_\mathrm{c} = C_V (T_4 - T_1)$, $T_2 
 :::
 
 ::: solution exr:eng-ocean
-(a) $\eta_\mathrm{C} = 1 - 278.15/298.15 = 0.067$, and $\eta_\mathrm{CA} = 1 - \sqrt{278.15/298.15} = 0.034$. (b) The heat in is $\qty{100}{MW}/0.03 = \qty{3.3}{GW}$, and $3.33 - 0.10 = \qty{3.2}{GW}$ goes to the deep water. (c) If the deep water warms by \qty{3}{K}, it must flow at $3.2 \times 10^9/(4186 \times 3) = \qty{2.6e5}{kg/s}$, a river of more than \qty{250}{m^3} each second pumped up from the deep. The pumps and pipes cost more than the free heat saves.
+(a) $\eta_\mathrm{C} = 1 - 278.15/298.15 = 0.067$, and $\eta_\mathrm{CA} = 1 - \sqrt{278.15/298.15} = 0.034$. (b) The heat in is $\qty{100}{MW}/0.03 = \qty{3.3}{GW}$, and $3.33 - 0.10 = \qty{3.2}{GW}$ goes to the deep water. (c) If the deep water warms by \qty{3}{K}, it must flow at $3.2 \times 10^9/(4186 \times 3) = \qty{2.6e5}{kg/s}$. That is a river of more than \qty{250}{m^3} each second pumped up from the deep. The pumps and pipes cost more than the free heat saves.
 :::
 
 ::: answer exr:eng-heat-rates
@@ -174,7 +174,7 @@ $Q_\mathrm{h} = \gamma C_V (T_3 - T_2)$, $Q_\mathrm{c} = C_V (T_4 - T_1)$, $T_2 
 :::
 
 ::: solution exr:eng-heat-rates
-(a) The efficiency is 3412.14 divided by the heat rate. This gives $3412.14/10040 = 0.340$ for coal, $0.453$ for the combined cycle, $0.327$ for nuclear and $0.311$ for the gas turbine. (b) The combined cycle is best, then coal, nuclear and the gas turbine alone. (c) A gas turbine alone gives its exhaust to the air at several hundred degrees, so its $T_\mathrm{c}$ is high. A combined cycle uses that exhaust to raise steam, by @eq:eng-combined, and gives its heat to the air or a river near the temperature of the room.
+(a) The efficiency is 3412.14 divided by the heat rate. This gives $3412.14/10040 = 0.340$ for coal, $0.453$ for the combined cycle, $0.327$ for nuclear and $0.311$ for the gas turbine. (b) The combined cycle is best, then coal, nuclear and the gas turbine on its own. (c) A gas turbine on its own gives its exhaust to the air at several hundred degrees, so its $T_\mathrm{c}$ is high. A combined cycle uses that exhaust to raise steam, by @eq:eng-combined. It gives its heat to the air or a river near the temperature of the room.
 :::
 
 ::: answer exr:eng-combined-three
@@ -182,7 +182,7 @@ $Q_\mathrm{h} = \gamma C_V (T_3 - T_2)$, $Q_\mathrm{c} = C_V (T_4 - T_1)$, $T_2 
 :::
 
 ::: solution exr:eng-combined-three
-(a) $0.38 + 0.33 \times 0.62 = 0.585$. (b) $0.60 = 0.40 + 0.60\,\eta_2$ gives $\eta_2 = 0.20/0.60 = 0.333$. (c) $(1 - \eta_1)(1 - \eta_2) = 1 - \eta_1 - \eta_2 + \eta_1\eta_2 = 1 - \eta$. The gas turbine lets through the share $1 - \eta_1$ of the heat, and the steam cycle lets through $1 - \eta_2$ of that, so the share that becomes no work at all is the product.
+(a) $0.38 + 0.33 \times 0.62 = 0.585$. (b) $0.60 = 0.40 + 0.60\,\eta_2$ gives $\eta_2 = 0.20/0.60 = 0.333$. (c) $(1 - \eta_1)(1 - \eta_2) = 1 - \eta_1 - \eta_2 + \eta_1\eta_2 = 1 - \eta$. The gas turbine lets through the share $1 - \eta_1$ of the heat, and the steam cycle lets through $1 - \eta_2$ of that. So the share that becomes no work at all is the product.
 :::
 
 ::: hint exr:eng-ca-derive
@@ -206,7 +206,7 @@ $P$ is largest at $u = \sqrt{T_\mathrm{c}/T_\mathrm{h}}$, so $\eta = 1 - \sqrt{T
 :::
 
 ::: solution exr:eng-lab-power
-(a) At $t = 0$, $\Delta T = \qty{50.25}{K}$, so the work of a turn is $32.2 \times 50.25/50 = \qty{32.4}{mJ}$, and with 2.30 turns a second the power is \qty{74}{mW}. At \qty{20}{min}, $\Delta T = \qty{32.06}{K}$ gives \qty{20.6}{mJ} and, at 1.30 turns a second, \qty{27}{mW}. At \qty{50}{min}, \qty{16.44}{K} gives \qty{10.6}{mJ} and \qty{5.3}{mW}. (b) The work of a turn falls with $\Delta T$, and so does the speed, by @eq:eng-lab-line. The power is their product and falls roughly as $\Delta T\,(\Delta T - \Delta T_0)$. (c) At the stall the work of a turn just pays for the dry friction, so that friction takes $32.2 \times 7.8/50 = \qty{5.0}{mJ}$ in each turn.
+(a) At $t = 0$, $\Delta T = \qty{50.25}{K}$, so the work of a turn is $32.2 \times 50.25/50 = \qty{32.4}{mJ}$, and with 2.30 turns a second the power is \qty{74}{mW}. At \qty{20}{min}, $\Delta T = \qty{32.06}{K}$ gives \qty{20.6}{mJ} and, at 1.30 turns a second, \qty{27}{mW}. At \qty{50}{min}, \qty{16.44}{K} gives \qty{10.6}{mJ} and \qty{5.3}{mW}. (b) The work of a turn falls with $\Delta T$, and so does the speed, by @eq:eng-lab-line. The power is their product and falls roughly as $\Delta T\,(\Delta T - \Delta T_0)$. (c) At the stall the work of a turn exactly pays for the dry friction, so that friction takes $32.2 \times 7.8/50 = \qty{5.0}{mJ}$ in each turn.
 :::
 
 ::: solution exr:eng-cycle-program

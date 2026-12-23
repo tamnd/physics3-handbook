@@ -3,14 +3,14 @@ title: Engines
 ---
 
 ::: figure fig:eng-opening {fig=t1-06-opening width=1}
-Where the energy of the fuel goes in four engines. The coloured part of each bar is the work that the engine gives out, and the grey part is the heat that it gives to the air or to a river. Smeaton measured fifteen engines of the type of Newcomen in 1767, and the engines of Watt did about five times better [@thurston1878]. The two power stations are the mean of the coal stations and of the gas stations of the combined cycle in the United States in 2025 [@eia2025].
+Where the energy of the fuel goes in four engines. The coloured part of each bar is the work that the engine gives out. The grey part is the heat that it gives to the air or to a river. Smeaton measured fifteen engines of the type of Newcomen in 1767, and the engines of Watt did about five times better [@thurston1878]. The two power stations are the means for coal and for the combined cycle of gas in the United States in 2025 [@eia2025].
 :::
 
 In 1767 the engineer John Smeaton went round fifteen steam engines that pumped water out of the coal mines near Newcastle. For each bushel of coal that they burned, they lifted on average 5.6 million pounds of water by one foot [@thurston1878]. That is less than one per cent of the energy of the coal. The engines of James Watt, a generation later, did about five times better. A gas power station of today turns nearly half the energy of its fuel into electric energy (@fig:eng-opening).
 
 A car does worse than such a station. It burns petrol, and less than a third of the energy of the fuel moves the car. The rest leaves as heat, through the radiator and the exhaust pipe. Two hundred and fifty years of engineering have raised the share from one per cent to about one half, and no further. Why can no engine use all the energy of its fuel?
 
-This chapter answers with the physics of the engine itself. An engine takes heat from a hot body, turns part of it into work and gives the rest to a cold body. It does this again and again, in a cycle. The first section sets up this picture and defines the efficiency. Then we follow a gas round the cycles of three real engines: the petrol engine, the diesel engine and the Stirling engine, which can run on a cup of hot water. The cycle of Carnot sets the limit for every engine between two temperatures. Real power stations come next, measured against that limit. A lab with a toy Stirling engine ends the chapter.
+This chapter answers with the physics of the engine itself. An engine takes heat from a hot body, turns part of it into work and gives the rest to a cold body. It does this again and again, in a cycle. The first section sets up this picture and defines the efficiency. Then we follow a gas round the cycles of three real engines: the petrol engine, the diesel engine and the Stirling engine. The last can run on a cup of hot water. The cycle of Carnot sets the limit for every engine between two temperatures. Real power stations come next, measured against that limit. A lab with a toy Stirling engine ends the chapter.
 
 The chapter uses the first law, the work $W = -\int p\,\mathrm{d}V$ and the isotherm of Chapter 3. It also uses the heat capacity $C_V$, the ratio $\gamma$ and the adiabat of Chapter 4.
 

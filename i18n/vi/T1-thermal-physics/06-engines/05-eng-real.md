@@ -1,7 +1,7 @@
 ---
 title: Động cơ thật và nhà máy điện
 source: content/T1-thermal-physics/06-engines/05-eng-real.md
-source_hash: "e8e57371"
+source_hash: "faff0f28"
 translator: agent
 reviewed_by: ""
 ---

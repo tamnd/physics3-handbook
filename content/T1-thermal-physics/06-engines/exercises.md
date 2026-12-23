@@ -35,7 +35,7 @@ The mixture of fuel and air enters a petrol engine at \qty{320}{K}. (a) Find its
 :::
 
 ::: exercise exr:eng-diesel-derive {level=3 kind=derivation}
-Derive @eq:eng-diesel. The ideal Diesel cycle has an adiabat from $V_1$ to $V_2 = V_1/r$, heat in at a fixed pressure from $V_2$ to $V_3 = \rho V_2$, an adiabat from $V_3$ back to $V_1$, and heat out at the fixed volume $V_1$. (a) Write $Q_\mathrm{h}$ and $Q_\mathrm{c}$ with the heat capacities of @sec:cal-cp-cv. (b) Write $T_2$, $T_3$ and $T_4$ in terms of $T_1$, $r$, $\rho$ and $\gamma$. (c) Find $\eta$, and show that it becomes @eq:eng-otto when $\rho \to 1$.
+Derive @eq:eng-diesel. The ideal Diesel cycle has an adiabat from $V_1$ to $V_2 = V_1/r$ and heat in at a fixed pressure from $V_2$ to $V_3 = \rho V_2$. Then come an adiabat from $V_3$ back to $V_1$ and heat out at the fixed volume $V_1$. (a) Write $Q_\mathrm{h}$ and $Q_\mathrm{c}$ with the heat capacities of @sec:cal-cp-cv. (b) Write $T_2$, $T_3$ and $T_4$ in terms of $T_1$, $r$, $\rho$ and $\gamma$. (c) Find $\eta$, and show that it becomes @eq:eng-otto when $\rho \to 1$.
 :::
 
 ::: exercise exr:eng-diesel-numbers {level=2 kind=computation}
@@ -49,7 +49,7 @@ An ideal Stirling cycle takes \qty{0.050}{mol} of air between \qty{600}{K} and \
 :::
 
 ::: exercise exr:eng-regenerator {level=2 kind=derivation}
-(a) Show that, for an ideal gas, the heat that leaves the gas as it cools at the fixed volume $V_\mathrm{max}$ equals the heat that it needs to warm at the fixed volume $V_\mathrm{min}$. (b) Why would this fail if $C_V$ depended on the volume? (c) A regenerator is a mesh that is hot at one end and cold at the other. Why must it not have one temperature all through?
+(a) Take an ideal gas. Show that the heat it gives out as it cools at the fixed volume $V_\mathrm{max}$ equals the heat it needs to warm at $V_\mathrm{min}$. (b) Why would this fail if $C_V$ depended on the volume? (c) A regenerator is a mesh that is hot at one end and cold at the other. Why must it not have one temperature all through?
 :::
 
 ::: exercise exr:eng-carnot-steps {level=2 kind=computation}
@@ -67,7 +67,7 @@ A plant for the thermal energy of the ocean runs an engine between surface water
 ## Real engines and power stations
 
 ::: exercise exr:eng-heat-rates {level=1 kind=data source=eia2025}
-The tested heat rates of 2025 are 10040 Btu for each kilowatt hour for coal stations, 7535 for combined cycles, 10443 for nuclear stations and 10975 for gas turbines alone [@eia2025]. One kilowatt hour is 3412.14 Btu. (a) Find the efficiency of each. (b) Rank them. (c) Why is a gas turbine alone worse than a combined cycle that contains one?
+The tested heat rates of 2025 are 10040 Btu for each kilowatt hour for coal stations and 7535 for combined cycles. They are 10443 for nuclear stations and 10975 for gas turbines on their own [@eia2025]. One kilowatt hour is 3412.14 Btu. (a) Find the efficiency of each. (b) Rank them. (c) Why is a gas turbine on its own worse than a combined cycle that contains one?
 :::
 
 ::: exercise exr:eng-combined-three {level=2 kind=computation}
@@ -75,7 +75,7 @@ The tested heat rates of 2025 are 10040 Btu for each kilowatt hour for coal stat
 :::
 
 ::: exercise exr:eng-ca-derive {level=3 kind=derivation}
-Derive @eq:eng-ca for an engine that is ideal inside. Heat flows from the hot reservoir to the gas at $T_1$ at the rate $K(T_\mathrm{h} - T_1)$, and from the gas at $T_2$ to the cold reservoir at the rate $K(T_2 - T_\mathrm{c})$. Inside, the engine is a Carnot engine between $T_1$ and $T_2$, so $T_2 = (1 - \eta)T_1$. (a) Use the two rates and @eq:eng-carnot-ratio to find $T_1$ in terms of $\eta$. (b) Show that the power is $P = \tfrac12 K\,(T_\mathrm{h} + T_\mathrm{c} - uT_\mathrm{h} - T_\mathrm{c}/u)$ with $u = 1 - \eta$. (c) Find the $u$ that gives the most power, and hence $\eta_\mathrm{CA}$.
+Derive @eq:eng-ca for an engine that is ideal inside. Heat flows from the hot reservoir to the gas at $T_1$ at the rate $K(T_\mathrm{h} - T_1)$. It flows from the gas at $T_2$ to the cold reservoir at the rate $K(T_2 - T_\mathrm{c})$. Inside, the engine is a Carnot engine between $T_1$ and $T_2$, so $T_2 = (1 - \eta)T_1$. (a) Use the two rates and @eq:eng-carnot-ratio to find $T_1$ in terms of $\eta$. (b) Show that the power is $P = \tfrac12 K\,(T_\mathrm{h} + T_\mathrm{c} - uT_\mathrm{h} - T_\mathrm{c}/u)$ with $u = 1 - \eta$. (c) Find the $u$ that gives the most power, and hence $\eta_\mathrm{CA}$.
 :::
 
 ::: exercise exr:eng-ca-stations {level=2 kind=data source=curzon1975}

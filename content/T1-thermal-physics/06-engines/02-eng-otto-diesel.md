@@ -19,7 +19,7 @@ The four strokes of a petrol engine: intake, compression, power and exhaust. The
 
 ## The Otto cycle
 
-The real engine takes in new gas in each cycle and burns it, so its gas does not go round a cycle. To find what limits its efficiency, we replace it by an ideal model. A fixed amount of air, an ideal gas with a fixed $\gamma$, stays in the cylinder. The burning becomes heat from a hot reservoir, taken in so fast that the piston has no time to move. The exhaust and the intake become a loss of heat to the air outside, at a fixed volume, which brings the gas back to its first state.
+The real engine takes in new gas in each cycle and burns it, so its gas does not go round a cycle. To find what limits its efficiency, we replace it by an ideal model. A fixed amount of air, an ideal gas with a fixed $\gamma$, stays in the cylinder. The burning becomes heat from a hot reservoir, taken in so fast that the piston has no time to move. The exhaust and the intake become a loss of heat to the air outside at a fixed volume. This brings the gas back to its first state.
 
 The ideal cycle that results is the **Otto cycle**. It has four steps between the largest volume $V_1$ and the smallest $V_2$ (@fig:eng-otto-pv).
 
@@ -59,7 +59,7 @@ Why not raise the compression ratio further? At $r = 10$ the adiabat heats the m
 
 ## The Diesel cycle
 
-In 1892 Rudolf Diesel found a way round the knock. His engine squeezes air alone, with no fuel in it, so nothing can explode early. Squeezed to an eighteenth of its volume, air at \qty{300}{K} reaches \qty{953}{K}, by @eq:cal-adiabat-temp. That is hot enough to light the fuel as soon as it is sprayed in at the top of the stroke. The spray goes on while the piston starts to move out, so the fuel burns at a nearly fixed pressure. Diesel engines run with $r$ from about 12 to 24 [@heywood1988].
+In 1892 Rudolf Diesel found a way round the knock. His engine squeezes only air, with no fuel in it, so nothing can explode early. Squeezed to an eighteenth of its volume, air at \qty{300}{K} reaches \qty{953}{K}, by @eq:cal-adiabat-temp. That is hot enough to light the fuel as soon as it is sprayed in at the top of the stroke. The spray goes on while the piston starts to move out, so the fuel burns at a nearly fixed pressure. Diesel engines run with $r$ from about 12 to 24 [@heywood1988].
 
 The ideal *Diesel cycle* differs from the Otto cycle in one step. The heat goes in at a fixed pressure, while the volume grows from $V_2$ to $V_3$ (@fig:eng-diesel a). The ratio $\rho = V_3/V_2$ is the *cutoff ratio*. The same steps as in @der:eng-otto, done in @exr:eng-diesel-derive, give
 $$ \eta = 1 - \frac{1}{r^{\gamma - 1}}\,\frac{\rho^\gamma - 1}{\gamma\,(\rho - 1)} . $$ {#eq:eng-diesel}

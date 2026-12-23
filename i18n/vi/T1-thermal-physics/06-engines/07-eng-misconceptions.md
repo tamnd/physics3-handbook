@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai
 source: content/T1-thermal-physics/06-engines/07-eng-misconceptions.md
-source_hash: "22f4e784"
+source_hash: "8c600d62"
 translator: agent
 reviewed_by: ""
 ---

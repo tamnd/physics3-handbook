@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/T1-thermal-physics/06-engines/exercises.md
-source_hash: "87c11a51"
+source_hash: "6e7acb78"
 translator: agent
 reviewed_by: ""
 ---

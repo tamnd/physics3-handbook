@@ -5,11 +5,11 @@ title: Misconceptions
 Engines are everywhere, and so are the stories about them. Words like "waste heat" and "lost energy" make it sound as if better engineering could get rid of the cold side. Here are six common slips, each with the evidence against it.
 
 ::: misconception mis:eng-hundred (An engine with no friction would turn all its heat into work)
-Take away every loss of friction and every leak, and the cycle still has to give heat to a cold reservoir. Between steam at \qty{820}{K} and a river at \qty{290}{K}, no engine can do better than $\eta = 0.646$ (@ex:eng-steam-limit). An ideal Otto cycle with $r = 10$ reaches $0.602$, and a perfect Stirling engine on a cup of hot water reaches $0.146$. The limit $1 - T_\mathrm{c}/T_\mathrm{h}$ comes from the temperatures alone (@sec:eng-carnot). Friction only takes a real engine further below it.
+Take away every loss of friction and every leak, and the cycle still has to give heat to a cold reservoir. Between steam at \qty{820}{K} and a river at \qty{290}{K}, no engine can do better than $\eta = 0.646$ (@ex:eng-steam-limit). An ideal Otto cycle with $r = 10$ reaches $0.602$, and a perfect Stirling engine on a cup of hot water reaches $0.146$. The limit $1 - T_\mathrm{c}/T_\mathrm{h}$ comes only from the temperatures (@sec:eng-carnot). Friction only takes a real engine further below it.
 :::
 
 ::: misconception mis:eng-energy-lost (An engine uses up energy)
-An engine moves energy, and it destroys none. In each cycle the heat $Q_\mathrm{h}$ that comes in leaves again, as the work $W_\mathrm{out}$ and the heat $Q_\mathrm{c}$ (@sec:eng-cycles). The work does not stay either. A car at a steady speed on a flat road pushes the air aside and flexes its tyres, and all of its work ends as heat in the air and the road. What an engine does is take energy from a hot place and pass part of it on as work on the way to a cold place.
+An engine moves energy, and it destroys none. In each cycle the heat $Q_\mathrm{h}$ that comes in leaves again, as the work $W_\mathrm{out}$ and the heat $Q_\mathrm{c}$ (@sec:eng-cycles). The work does not stay either. A car at a steady speed on a flat road pushes the air aside and flexes its tyres. All of its work ends as heat in the air and the road. An engine takes energy from a hot place and passes part of it on as work on the way to a cold place.
 :::
 
 ::: misconception mis:eng-waste-heat-fault (The heat given to the cold side is a fault of design)
@@ -21,7 +21,7 @@ A Carnot engine takes in heat across a difference of temperature that tends to z
 :::
 
 ::: misconception mis:eng-fuel (A diesel engine is more efficient because diesel fuel holds more energy)
-A kilogram of diesel fuel and a kilogram of petrol hold the same energy to within a few per cent [@heywood1988]. The fuel does not appear in @eq:eng-otto or @eq:eng-diesel at all. A diesel engine does better because it compresses its air more, by a ratio of 12 to 24 against 8 to 12 for a petrol engine (@sec:eng-otto-diesel). The petrol engine cannot follow, because its mixture of fuel and air would knock. At the same compression ratio, the Otto cycle is in fact the more efficient of the two.
+A kilogram of diesel fuel and a kilogram of petrol hold the same energy to within a few per cent [@heywood1988]. The fuel does not appear in @eq:eng-otto or @eq:eng-diesel at all. A diesel engine does better because it compresses its air more. Its ratio is 12 to 24, against 8 to 12 for a petrol engine (@sec:eng-otto-diesel). The petrol engine cannot follow, because its mixture of fuel and air would knock. At the same compression ratio, the Otto cycle is in fact the more efficient of the two.
 :::
 
 ::: misconception mis:eng-stirling-flame (A Stirling engine needs something hot to run)

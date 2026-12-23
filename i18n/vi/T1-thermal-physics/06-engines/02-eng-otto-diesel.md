@@ -1,7 +1,7 @@
 ---
 title: Chu trình Otto và chu trình Diesel
 source: content/T1-thermal-physics/06-engines/02-eng-otto-diesel.md
-source_hash: "776fc0b3"
+source_hash: "0c649538"
 translator: agent
 reviewed_by: ""
 ---

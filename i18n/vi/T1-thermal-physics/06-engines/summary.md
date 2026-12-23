@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/T1-thermal-physics/06-engines/summary.md
-source_hash: "a24e39f4"
+source_hash: "9aa6b655"
 translator: agent
 reviewed_by: ""
 ---

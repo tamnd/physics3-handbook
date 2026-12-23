@@ -2,14 +2,14 @@
 title: Engines and cycles
 ---
 
-Why does a steam engine need cold water as well as a fire? The engines that Smeaton measured filled a cylinder with steam and then sprayed cold water into it. The steam condensed, and the air outside pushed the piston down. Without the cold spray the engine stopped. This section shows that every engine needs a cold body as well as a hot one, and it sets up the picture that the rest of the chapter uses.
+Why does a steam engine need cold water as well as a fire? The engines that Smeaton measured filled a cylinder with steam and then sprayed cold water into it. The steam condensed, and the air outside pushed the piston down. Without the cold spray the engine stopped. This section shows that every engine needs a cold body as well as a hot one. It also sets up the picture that the rest of the chapter uses.
 
 ## Hot and cold reservoirs
 
 An engine takes heat from something hot, such as a flame, the hot gas of a furnace or the water of a reactor. It must also give heat to something cold, such as the air, a river or the sea. We describe both by an ideal body whose temperature stays fixed.
 
 ::: definition def:eng-reservoir (Heat reservoir)
-A **heat reservoir** is a body whose temperature stays fixed while it gives out or takes in heat. It must be large, or kept at its temperature by a fuel or a flow, so that each joule changes its temperature by a negligible amount.
+A **heat reservoir** is a body whose temperature stays fixed while it gives out or takes in heat. It must be large, or kept at its temperature by a fuel or a flow, so that each joule barely changes its temperature.
 :::
 
 A furnace kept hot by its fuel acts as a reservoir at a high temperature $T_\mathrm{h}$. A river acts as one at a low temperature $T_\mathrm{c}$. The river does warm a little, as @ex:eng-river shows, but the engine sees nearly the same $T_\mathrm{c}$ all the time.
@@ -26,8 +26,10 @@ On the $p$-$V$ diagram a cycle is a closed path. @sec:hwk-pv-work showed that th
 
 ## The heat engine
 
+Now we can put the reservoirs and the cycle together. An engine sits between a hot and a cold reservoir and runs its cycle again and again.
+
 ::: definition def:eng-heat-engine (Heat engine)
-A **heat engine** is a device that works in a cycle. In each turn it takes the heat $Q_\mathrm{h}$ from a hot reservoir at $T_\mathrm{h}$, gives out the work $W_\mathrm{out}$, and gives the heat $Q_\mathrm{c}$ to a cold reservoir at $T_\mathrm{c}$.
+A **heat engine** is a device that works in a cycle. In each turn it takes the heat $Q_\mathrm{h}$ from a hot reservoir at $T_\mathrm{h}$ and gives out the work $W_\mathrm{out}$. It gives the heat $Q_\mathrm{c}$ to a cold reservoir at $T_\mathrm{c}$.
 :::
 
 In this chapter $Q_\mathrm{h}$, $Q_\mathrm{c}$ and $W_\mathrm{out}$ are positive numbers, and the arrows of a diagram show which way each one goes (@fig:eng-energy-diagram). Over one turn $\Delta U = 0$. The heat into the engine is $Q_\mathrm{h} - Q_\mathrm{c}$, and the work done on it is $-W_\mathrm{out}$, so the first law $\Delta U = Q + W$ gives
@@ -43,7 +45,7 @@ The energy diagram of a heat engine. In each turn the engine, the circle, takes 
 The fuel pays for $Q_\mathrm{h}$, and the work is what we want from it. Their ratio tells us how good an engine is.
 
 ::: definition def:eng-efficiency (Thermal efficiency)
-The **thermal efficiency** $\eta$ of a heat engine is the work that it gives out for each joule of heat that it takes from the hot reservoir,
+The **thermal efficiency** $\eta$ of a heat engine is the work that it gives out for each joule of heat from the hot reservoir,
 $$ \eta = \frac{W_\mathrm{out}}{Q_\mathrm{h}} = 1 - \frac{Q_\mathrm{c}}{Q_\mathrm{h}} . $$ {#eq:eng-efficiency}
 :::
 
@@ -55,7 +57,7 @@ Could an engine have $Q_\mathrm{c} = 0$ and $\eta = 1$? The first law allows it.
 
 From 1712 the engines of Thomas Newcomen pumped water out of English mines [@thurston1878]. Steam at about the pressure of the air filled a large cylinder under a piston. A jet of cold water into the cylinder condensed the steam. The air above then pushed the piston down and worked the pump through a beam. Each jet cooled the whole cylinder, and the next charge of steam had to warm it again. Most of the heat of the fire went into this warming and cooling, and none of it did work.
 
-James Watt saw the waste. In his patent of 1769 he condensed the steam in a separate vessel, kept cold, while the cylinder stayed hot [@thurston1878]. The hot and the cold parts of the engine were now apart, as in @fig:eng-energy-diagram. The engineers of the time measured an engine by its *duty*: the weight of water in pounds that it raised by one foot for each bushel of coal, which was \qty{84}{lb}.
+James Watt saw the waste. In his patent of 1769 he condensed the steam in a separate vessel, kept cold, while the cylinder stayed hot [@thurston1878]. The hot and the cold parts of the engine were now apart, as in @fig:eng-energy-diagram. The engineers of the time measured an engine by its *duty*. It is the weight of water in pounds that the engine raised by one foot for each bushel of coal, and a bushel was \qty{84}{lb}.
 
 ::: example ex:eng-duty (The duty of the engines of Newcomen)
 Smeaton's fifteen engines had a mean duty of 5.59 million pounds raised one foot [@thurston1878]. Find their efficiency. Take one foot-pound as \qty{1.356}{J}, one pound as \qty{0.4536}{kg} and \qty{30}{MJ/kg} as the heat that coal gives when it burns.

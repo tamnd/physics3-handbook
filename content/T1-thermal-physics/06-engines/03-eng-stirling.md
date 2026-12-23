@@ -2,7 +2,7 @@
 title: The Stirling engine
 ---
 
-Can an engine run with its fire outside the cylinder? In 1816 Robert Stirling, a Scottish minister, patented an engine in which the same air stays shut inside and is heated and cooled through the walls [@walker1980]. The steam engines of his time could burst their boilers, and his engine needed none. Today a toy version runs on a cup of hot water, and it is the engine of the lab of this chapter.
+Can an engine run with its fire outside the cylinder? In 1816 Robert Stirling, a Scottish minister, patented a new kind of engine. The same air stays shut inside it and is heated and cooled through the walls [@walker1980]. The steam engines of his time could burst their boilers, and his engine needed none. Today a toy version runs on a cup of hot water, and it is the engine of the lab of this chapter.
 
 ## The Stirling cycle
 
@@ -27,7 +27,7 @@ The ratio of the volumes cancels, and so do $n$ and the kind of gas. Only the tw
 
 ## The toy engine on a cup
 
-A toy Stirling engine is a short, wide can, closed by a metal plate at the bottom and one at the top (@fig:eng-stirling a). Set on a cup of hot water, the bottom plate is the hot side, and the top plate, in the air of the room, is the cold side. Inside, a light disc of foam, the *displacer*, nearly fills the can. When it rises, it pushes the air down to the hot plate, and when it falls, it pushes the air up to the cold plate. A small *power piston* in a tube on the top is pushed out by the air when the air is hot and drawn in when it is cool. A crank turns the flywheel, and it moves the displacer a quarter of a turn ahead of the power piston.
+A toy Stirling engine is a short, wide can, closed by a metal plate at the bottom and one at the top (@fig:eng-stirling a). On a cup of hot water the bottom plate is the hot side. The top plate, in the air of the room, is the cold side. Inside, a light disc of foam, the *displacer*, nearly fills the can. When it rises, it pushes the air down to the hot plate, and when it falls, it pushes the air up to the cold plate. A small *power piston* sits in a tube on the top. Hot air pushes it out, and cool air draws it in. A crank turns the flywheel, and it moves the displacer a quarter of a turn ahead of the power piston.
 
 ::: figure fig:eng-stirling {fig=t1-06-stirling width=1 interactive=eng-stirling}
 (a) A toy Stirling engine on a cup of hot water, in cross-section and not to scale. The foam displacer moves the air between the hot plate below and the cold plate above. The power piston at the top turns the flywheel. (b) The ideal Stirling cycle of the toy of @ex:eng-toy on the $p$-$V$ diagram. The shaded area is the work in one turn, about \qty{32}{mJ}.
