@@ -4,6 +4,8 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+## [0.1.17] - 2026-12-23
+
 ### Added
 
 - S14 chapter 9, "Weight and apparent weight" (en, vi): six sections on weight as the pull of the Earth and the gravitational field strength (a student on the Earth, the Moon and Mars, the value of $g$ from Hanoi to the North Pole with the new data set `data/S14/normal-gravity` from the WGS 84 formula), the normal force as the push of a surface that bends a little (a spring, a board and a table, atoms as springs, a book pushed down and pulled up), what a scale reads (a bathroom scale, a kitchen scale, apparent weight, a scale on a slope), a lift in three stages, free fall and astronauts in orbit ($g$ at the height of the space station), the home lab `lab:wgt-phone-lift` (the phyphox "Elevator" experiment with the acceleration and the air pressure of a ride, the height from the pressure and the apparent weight from the acceleration, simulated readings, marked in the text and the captions, with its safety box; new reference `phyphox-elevator`), and four misconceptions (new references `minstrell1982`, `clement1993` and `clement1984`); 30 figures with 3 moving figures planned (`wgt-lift`, `wgt-bridge`, `wgt-push-pull`), 8 worked examples, 13 problems with solutions, the summary with its symbols table, the notes, the notation entries $F_g$, $F_N$, $g_\text{ISS}$ and $\Delta h$, and the counted budget of 38 pages, so the volume budget is 428 (#390) (#744).
