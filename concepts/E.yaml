@@ -1427,37 +1427,37 @@
   term:
     en: two-beam interference
     vi: giao thoa hai chùm
-  home: E3/07-interference/01-ifr-two-beams
+  home: E3/07-optical-interference/01-ifr-two-beams
   prerequisites: [interference, irradiance]
 - id: fringe-visibility
   term:
     en: fringe visibility
     vi: độ rõ của vân
-  home: E3/07-interference/01-ifr-two-beams
+  home: E3/07-optical-interference/01-ifr-two-beams
   prerequisites: [two-beam-interference]
 - id: wavefront-division
   term:
     en: wavefront division
     vi: chia mặt sóng
-  home: E3/07-interference/02-ifr-young
+  home: E3/07-optical-interference/02-ifr-young
   prerequisites: [two-beam-interference]
 - id: amplitude-division
   term:
     en: amplitude division
     vi: chia biên độ
-  home: E3/07-interference/03-ifr-films
+  home: E3/07-optical-interference/03-ifr-films
   prerequisites: [two-beam-interference]
 - id: thin-film-interference
   term:
     en: thin-film interference
     vi: giao thoa trên bản mỏng
-  home: E3/07-interference/03-ifr-films
+  home: E3/07-optical-interference/03-ifr-films
   prerequisites: [amplitude-division, optical-path-length]
 - id: newtons-rings
   term:
     en: "Newton's rings"
     vi: vân tròn Newton
-  home: E3/07-interference/03-ifr-films
+  home: E3/07-optical-interference/03-ifr-films
   prerequisites: [thin-film-interference]
 - id: anti-reflection-coating
   term:
@@ -1465,7 +1465,7 @@
     vi: lớp chống phản xạ
   forms:
     en: [anti-reflection coatings]
-  home: E3/07-interference/03-ifr-films
+  home: E3/07-optical-interference/03-ifr-films
   prerequisites: [thin-film-interference, reflectance]
 - id: michelson-interferometer
   term:
@@ -1473,7 +1473,7 @@
     vi: giao thoa kế Michelson
   forms:
     en: [Michelson interferometers]
-  home: E3/07-interference
+  home: E3/07-optical-interference/04-ifr-michelson
   prerequisites: [amplitude-division]
 - id: wave-train
   term:

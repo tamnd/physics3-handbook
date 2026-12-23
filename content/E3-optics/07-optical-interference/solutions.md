@@ -92,13 +92,13 @@ Eleven fringes in a row span ten spacings, so $\Delta y = \qty{2.70}{mm}$. @eq:i
 :::
 
 ::: answer exr:ifr-young-shift
-(a) $\Delta y = \qty{3.80}{mm}$. (b) 8.2 fringes, or \qty{41.6}{mm}, towards the covered slit.
+(a) $\Delta y = \qty{3.80}{mm}$. (b) 8.22 fringes, or \qty{41.6}{mm}, towards the covered slit.
 :::
 
 ::: solution exr:ifr-young-shift
 (a) In water the wavelength is $\lambda/n$ (@eq:lit-lambda-n), so the spacing falls to $\qty{5.06}{mm}/1.333 = \qty{3.80}{mm}$. The paths are the same, but each holds 1.333 times as many waves.
 
-(b) The sheet adds the optical path $(n - 1)t = 0.52 \times \qty{10}{\micro m} = \qty{5.2}{\micro m}$ to one beam. This is $5.2/0.6328 = 8.2$ wavelengths, so the pattern moves by 8.2 fringes, $8.2 \times \qty{5.06}{mm} = \qty{41.6}{mm}$. The point of equal optical paths moves to the side of the covered slit, whose geometric path must be shorter. The extra \qty{5.2}{\micro m} is far less than the coherence length of a laser, so the fringes stay sharp. In white light they would vanish from the middle of the screen.
+(b) The sheet adds the optical path $(n - 1)t = 0.52 \times \qty{10}{\micro m} = \qty{5.2}{\micro m}$ to one beam. This is $5.2/0.6328 = 8.22$ wavelengths, so the pattern moves by 8.22 fringes, $8.22 \times \qty{5.06}{mm} = \qty{41.6}{mm}$. The point of equal optical paths moves to the side of the covered slit, whose geometric path must be shorter. The extra \qty{5.2}{\micro m} is far less than the coherence length of a laser, so the fringes stay sharp. In white light they would vanish from the middle of the screen.
 :::
 
 ::: answer exr:ifr-cliff
@@ -124,7 +124,7 @@ Replace the reflection by an image of the dish below the sea. Then treat the dis
 :::
 
 ::: solution exr:ifr-soap-400
-(a) $2nd = 2 \times 1.333 \times \qty{400}{nm} = \qty{1066.4}{nm}$. Bright wavelengths are $2nd/(m + \tfrac12)$: 2132.8, 710.9, 426.6 and \qty{304.7}{nm}. In the visible range they are \qty{711}{nm}, deep red, and \qty{427}{nm}, violet.
+(a) $2nd = 2 \times 1.333 \times \qty{400}{nm} = \qty{1066.4}{nm}$. Bright wavelengths are $2nd/(m + \tfrac12)$: 2132.8, 710.9, 426.6 and \qty{304.7}{nm}. In the visible range they are \qty{711}{nm}, dark red, and \qty{427}{nm}, violet.
 
 (b) Dark wavelengths are $2nd/m$: 1066.4, 533.2 and \qty{355.5}{nm}. Green light of \qty{533}{nm} is not reflected.
 
@@ -138,7 +138,7 @@ Replace the reflection by an image of the dish below the sea. Then treat the dis
 ::: solution exr:ifr-oil
 (a) Oil on water has one reflection turned over, so bright wavelengths satisfy $2nd = (m + \tfrac12)\lambda$. Neighbouring orders give $(m + \tfrac12) \times 630 = (m + \tfrac32) \times 450$, so $180m = 360$ and $m = 2$. Then $2nd = 2.5 \times \qty{630}{nm} = \qty{1575}{nm}$, and $d = 1575/(2 \times 1.47)\ \mathrm{nm} = \qty{536}{nm}$.
 
-(b) Snell's law gives $\sin\theta_\mathrm{t} = 0.5/1.47 = 0.340$, so $\cos\theta_\mathrm{t} = 0.940$. By @eq:ifr-film-rule each bright wavelength shrinks by this factor, to $630 \times 0.940 = \qty{592}{nm}$ and $450 \times 0.940 = \qty{423}{nm}$. The colours shift towards the blue as you look more steeply at a slant.
+(b) Snell's law gives $\sin\theta_\mathrm{t} = 0.5/1.47 = 0.340$, so $\cos\theta_\mathrm{t} = 0.940$. By @eq:ifr-film-rule each bright wavelength shrinks by this factor, to $630 \times 0.940 = \qty{592}{nm}$ and $450 \times 0.940 = \qty{423}{nm}$. The colours shift towards the blue as you look at a greater slant.
 :::
 
 ::: answer exr:ifr-hair
@@ -146,7 +146,7 @@ Replace the reflection by an image of the dish below the sea. Then treat the dis
 :::
 
 ::: solution exr:ifr-hair
-(a) The spacing is $\qty{10.0}{mm}/40 = \qty{0.250}{mm}$. @eq:ifr-wedge gives $\alpha = \lambda/(2\Delta x) = \qty{589e-9}{m}/\qty{0.500e-3}{m} = \qty{1.18e-3}{rad}$.
+(a) The 41 fringes span 40 spacings, so the spacing is $\qty{10.0}{mm}/40 = \qty{0.250}{mm}$. @eq:ifr-wedge gives $\alpha = \lambda/(2\Delta x) = \qty{589e-9}{m}/\qty{0.500e-3}{m} = \qty{1.18e-3}{rad}$.
 
 (b) The hair is at \qty{75.0}{mm} from the line of contact, so its thickness is $\alpha \times \qty{75.0}{mm} = \qty{0.088}{mm}$, or \qty{88}{\micro m}. This is a typical thickness for a human hair.
 

@@ -754,6 +754,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the width of a wire
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the distance between two slits; the thickness of a film'
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -1640,6 +1643,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the length of a band, stretched and unstretched'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the distance from the slits to the screen'
   - latex: '\Phi_B'
     macro: '\Phi_B'
     meaning: the magnetic flux through all the turns of a coil
@@ -3224,6 +3230,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the thickness of the slow layer at the bottom of a cup
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the phase difference of two beams'
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -3593,6 +3602,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the profile of the pressure, or the height of a column of liquid'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the height of the slit above the mirror of Lloyd'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -4516,6 +4528,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the resistance of the load'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the reflectance; in the rings of Newton, the radius of the curved face of a lens'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -4634,6 +4649,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the number in the energy of the blast'
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the angle of a wedge'
   - latex: '\mathrm{d}V'
     macro: '\mathrm{d}V'
     meaning: a volume element, the volume of a small piece of a body
@@ -4686,6 +4704,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the drop of the centre of mass in the contact
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the spacing of the fringes on the screen'
   # F3 chapter 6, Divergence and curl: new symbols
   - latex: '\nabla \cdot \mathbf{v}'
     macro: '\nabla \cdot \mathbf{v}'
@@ -6286,6 +6307,10 @@ symbols:
     macro: '\mathcal{V}'
     meaning: the volume that radiation fills
     volume: Q1
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the fringe visibility'
   - latex: 'P_\mathrm{s}'
     macro: 'P_\mathrm{s}'
     meaning: the potential of the emitter at which the current stops
@@ -6916,6 +6941,10 @@ symbols:
     macro: 'n_\mathrm{c}'
     meaning: the pixels that an object of known size spans in a photo
     volume: A1
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the index of a coating'
   - latex: 'd_\mathrm{c}'
     macro: 'd_\mathrm{c}'
     meaning: the distance of an object of known size, for the scale of a camera
@@ -7297,6 +7326,10 @@ symbols:
     macro: 'I_1'
     meaning: 'the image made by the first lens'
     volume: E3
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the irradiance of the first beam by itself'
   - latex: 'm_\mathrm{o}'
     macro: 'm_\mathrm{o}'
     meaning: 'the lateral magnification of the objective'
@@ -7857,6 +7890,10 @@ symbols:
     macro: '\ell_\mathrm{c}'
     meaning: the capillary length
     volume: B1
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the coherence length'
   - latex: '\gamma_\mathrm{sg}'
     macro: '\gamma_\mathrm{sg}'
     meaning: the tension of the face between a solid and a gas
@@ -7910,10 +7947,18 @@ symbols:
     macro: 'I_\mathrm{max}'
     meaning: 'the largest irradiance behind a turning polarizer'
     volume: E3
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the largest irradiance of the fringes'
   - latex: 'I_\mathrm{min}'
     macro: 'I_\mathrm{min}'
     meaning: 'the smallest irradiance behind a turning polarizer'
     volume: E3
+    local:
+      # E3 chapter 7, Interference
+      - scope: E3/07-optical-interference
+        meaning: 'the smallest irradiance of the fringes'
   - latex: 'I_\mathrm{u}'
     macro: 'I_\mathrm{u}'
     meaning: 'the irradiance of unpolarized light'
@@ -8011,3 +8056,24 @@ symbols:
     macro: 'C_L'
     meaning: 'the heat capacity of a band at a fixed length'
     volume: T1
+  # E3 chapter 7, Interference
+  - latex: 'I_2'
+    macro: 'I_2'
+    meaning: 'the irradiance of the second beam by itself'
+    volume: E3
+  - latex: '\Delta L_\mathrm{opt}'
+    macro: '\Delta L_\mathrm{opt}'
+    meaning: 'the difference of two optical path lengths'
+    volume: E3
+  - latex: '\theta_\mathrm{t}'
+    macro: '\theta_\mathrm{t}'
+    meaning: 'the angle of the light inside a film'
+    volume: E3
+  - latex: 'r_m'
+    macro: 'r_m'
+    meaning: 'the radius of the dark ring of Newton of order m'
+    volume: E3
+  - latex: 'n_\mathrm{g}'
+    macro: 'n_\mathrm{g}'
+    meaning: 'the index of the glass under a coating'
+    volume: E3

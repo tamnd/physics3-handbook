@@ -11,7 +11,7 @@ title: Summary
 - Covering one slit makes the dark fringes brighter and the bright fringes darker, both to $I_1$.
 - In white light the central fringe is white, a few coloured fringes lie beside it, and then the colours mix.
 - Lloyd's mirror makes a slit and its image act as two slits $2h$ apart. The fringe at the mirror is dark, because the reflection near grazing incidence turns the field over.
-- Young turned Newton's thicknesses of thin films of air into wavelengths, from \qty{676}{nm} for the extreme red to \qty{424}{nm} for the extreme violet. His extremes lie where the eye has about 1 percent of its peak sensitivity.
+- Young turned Newton's thicknesses of thin films of air into wavelengths, from \qty{676}{nm} for the extreme red to \qty{424}{nm} for the extreme violet. His extremes lie where the eye has only 1 or 2 percent of its peak sensitivity.
 - A thin film splits a wave by amplitude division. The two reflections have the optical path difference $2nd\cos\theta_\mathrm{t}$. A reflection from a material of higher index turns the field over.
 - A soap film in air, or oil on water, has one reflection turned over. It is bright where $2nd\cos\theta_\mathrm{t} = (m + \tfrac12)\lambda$ and dark where $2nd\cos\theta_\mathrm{t} = m\lambda$. A film much thinner than a wavelength is black, because its two reflections cancel.
 - Each thickness of a film reflects some wavelengths and loses others, so it shows a colour: a soap film \qty{300}{nm} thick looks green. Above about \qty{1}{\micro m} the colours fade.

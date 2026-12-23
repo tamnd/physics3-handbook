@@ -8,7 +8,7 @@ A soap film turns black a moment before it bursts. Yet each face of the film ref
 
 Light that meets a film splits at its front face. Part of it reflects, and part goes on to the back face, where part reflects again. Each face takes a part of the amplitude of the same wave, so the two reflected beams come from one source. Splitting a wave in this way is **amplitude division**. The two beams leave the film side by side and meet in the eye, and their interference is called **thin-film interference**.
 
-Two things set the phase difference of the two beams. One is the extra path of the second beam, which crosses the film twice, and the other is the sign of each reflection. At normal incidence the reflection coefficient is $r = (n_1 - n_2)/(n_1 + n_2)$ (@eq:frs-normal). Light that reflects from a material of higher index has $r < 0$, so its field is turned over, which is a half turn of phase. Light that reflects from a material of lower index keeps its sign.
+Two things set the phase difference of the two beams (@fig:ifr-film-rays). One is the extra path of the second beam, which crosses the film twice, and the other is the sign of each reflection. At normal incidence the reflection coefficient is $r = (n_1 - n_2)/(n_1 + n_2)$ (@eq:frs-normal). Light that reflects from a material of higher index has $r < 0$, so its field is turned over, which is a half turn of phase. Light that reflects from a material of lower index keeps its sign.
 
 ::: figure fig:ifr-film-rays {fig=e3-07-film-rays width=1}
 The two reflected rays of a thin film, drawn at a slant to keep them apart. (a) A soap film with $n = 1.333$ in air, of thickness $d$. Ray 1 turns over at the front face, and ray 2 keeps its sign at the back face. (b) Oil with $n = 1.47$ on water with $n = 1.333$ gives the same pattern. (c) A layer of MgF₂ with $n = 1.38$ on glass with $n = 1.52$: both rays turn over.
@@ -23,8 +23,8 @@ $$ \Delta L_\mathrm{opt} = \frac{2nd}{\cos\theta_\mathrm{t}} - \frac{2nd\sin^2\t
 
 With @eq:ifr-phase and the half turn of ray 1, the two beams of a soap film have the phase difference
 $$ \delta = \frac{4\pi n d\cos\theta_\mathrm{t}}{\lambda} + \pi . $$ {#eq:ifr-film-phase}
-The film is bright in reflection where $\delta$ is a whole number of turns, and dark where it is an odd number of half turns:
-$$ 2nd\cos\theta_\mathrm{t} = \left(m + \tfrac12\right)\lambda \quad \text{(bright)} , \qquad 2nd\cos\theta_\mathrm{t} = m\lambda \quad \text{(dark)} , $$ {#eq:ifr-film-rule}
+The film is bright in reflection where $\delta$ is a whole number of turns, and dark where it is an odd number of half turns. The first rule gives the bright reflections and the second the dark ones:
+$$ 2nd\cos\theta_\mathrm{t} = \left(m + \tfrac12\right)\lambda , \qquad 2nd\cos\theta_\mathrm{t} = m\lambda , $$ {#eq:ifr-film-rule}
 with $m = 0, 1, 2, \ldots$ These rules hold for any film with one reflection turned over and one not.
 
 Now we can explain the black film: as $d$ goes to zero, $\delta$ goes to $\pi$, and the two reflected fields point against each other. Ray 2 loses a little at each pass through the front face, so the reflected irradiances are in the ratio $(1 - 0.0204)^2 = 0.960$. By @eq:ifr-visibility their fringes have $\mathcal{V} = 0.9998$, so the two fields cancel almost wholly. A film \qty{10}{nm} thick reflects 0.2 percent of green light, a tenth of what one face reflects. The film does not run out of material to reflect, because its two reflections cancel.
@@ -116,11 +116,11 @@ Here $n_\mathrm{c}^2 = 1.90029$, so @eq:ifr-coating-r gives $R = (-0.38177/3.418
 *Check.* The best index would be $\sqrt{1.51852} = 1.2323$. MgF₂ has a higher index, so the two fields are not equal, and some light still reflects. A durable solid with an index as low as 1.23 is hard to find, while MgF₂ is hard and stable.
 :::
 
-::: figure fig:ifr-coating {fig=e3-07-coating width=1}
-An anti-reflection coating. (a) A layer of MgF₂ \qty{99.7}{nm} thick on glass, from which the two reflected waves leave half a wave out of step. (b) The reflectance against the wavelength for bare N-BK7 and for the same glass with the layer, computed from the indices of N-BK7 and MgF₂. The layer reflects 1.25 percent at \qty{550}{nm}, 2.26 percent at \qty{400}{nm} and 1.58 percent at \qty{700}{nm}.
-:::
+The layer is a quarter wave thick for only one wavelength (@fig:ifr-coating). At \qty{400}{nm} the coated face reflects 2.26 percent, and at \qty{700}{nm} it reflects 1.58 percent. Red and violet light reflect more than green, so the reflections in a coated lens look purple. Better lenses use several layers, which can keep the reflection below 0.5 percent across the visible range.
 
-The layer is a quarter wave thick for only one wavelength. At \qty{400}{nm} the coated face reflects 2.26 percent, and at \qty{700}{nm} it reflects 1.58 percent. Red and violet light reflect more than green, so the reflections in a coated lens look purple. Better lenses use several layers, which can keep the reflection below 0.5 percent across the visible range.
+::: figure fig:ifr-coating {fig=e3-07-coating width=1}
+An anti-reflection coating. (a) A layer of MgF₂ \qty{99.75}{nm} thick on glass, from which the two reflected waves leave half a wave out of step. (b) The reflectance against the wavelength for bare N-BK7 and for the same glass with the layer, computed from the indices of N-BK7 and MgF₂. The layer reflects 1.25 percent at \qty{550}{nm}, 2.26 percent at \qty{400}{nm} and 1.58 percent at \qty{700}{nm}.
+:::
 
 ::: check chk:ifr-films
 1. A soap film with $n = 1.333$ looks dark in reflected light of \qty{600}{nm}, at normal incidence. Find the two smallest thicknesses that it can have, other than zero.

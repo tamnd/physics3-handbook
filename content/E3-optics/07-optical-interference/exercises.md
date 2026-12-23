@@ -49,7 +49,7 @@ A layer of oil with $n = 1.47$ lies on water. Seen along the normal, a spot of t
 :::
 
 ::: exercise exr:ifr-hair {level=2 kind=computation}
-Two microscope slides \qty{75.0}{mm} long touch at one end, and a hair lies between them at the other end (@fig:ifr-exr-hair). In the yellow light of a sodium lamp, \qty{589}{nm}, you count 40 dark fringes in \qty{10.0}{mm} along the slides. (a) Find the angle of the wedge. (b) Find the thickness of the hair. (c) How does the pattern change if water fills the wedge?
+Two microscope slides \qty{75.0}{mm} long touch at one end, and a hair lies between them at the other end (@fig:ifr-exr-hair). In the yellow light of a sodium lamp, \qty{589}{nm}, you count 41 dark fringes along the slides. The first and the last are \qty{10.0}{mm} apart. (a) Find the angle of the wedge. (b) Find the thickness of the hair. (c) How does the pattern change if water fills the wedge?
 
 ::: figure fig:ifr-exr-hair {fig=e3-07-exr-hair width=0.75}
 A wedge of air between two microscope slides, held apart by a hair at one end. Seen from above in sodium light, the wedge shows straight dark fringes.

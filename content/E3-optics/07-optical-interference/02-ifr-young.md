@@ -66,11 +66,11 @@ How could anyone measure a length of half a micrometre in 1801? Young did not us
 
 @sec:ifr-films finds that the first bright ring of a colour lies where the air is a quarter of its wavelength thick. Newton gave $1/178000$ inch for the thickness of the air at the brightest part of the first ring [@newton1704]. Four times this is $1/44500$ inch, or \qty{571}{nm}. Young's table gives 0.0000227 inch for yellow, which is \qty{577}{nm}. His red is \qty{650}{nm}, his green \qty{536}{nm} and his violet \qty{442}{nm}. The two ends of his table, which he called the extreme red and the extreme violet, are at 676 and \qty{424}{nm}.
 
+@fig:ifr-young-table puts Young's numbers on the modern curve of the sensitivity of the eye. At \qty{424.2}{nm} the eye has 0.7 percent of its peak sensitivity, and at \qty{675.6}{nm} it has 2.2 percent. So Young's extremes lie where the eye can barely see the colour. With two glasses and a ruler, Newton and Young had found the lengths of light waves, close to the values of today.
+
 ::: figure fig:ifr-young-table {fig=e3-07-young-table width=1}
 Young's wavelengths of 1802 against the sensitivity of the eye. The curve is the luminous efficiency $V(\lambda)$ of the CIE standard observer, from the data set `cie-vlambda`. The dots are the 15 lengths of Young's table, converted from inches to nanometres, with his named colours. The dotted lines mark his two extremes, 424.2 and \qty{675.6}{nm}.
 :::
-
-@fig:ifr-young-table puts Young's numbers on the modern curve of the sensitivity of the eye. At \qty{424.2}{nm} the eye has 0.7 percent of its peak sensitivity, and at \qty{675.6}{nm} it has 2.2 percent. So Young's extremes lie where the eye can barely see the colour. With two glasses and a ruler, Newton and Young had found the lengths of light waves, close to the values of today.
 
 ::: check chk:ifr-young
 1. Two slits $\qty{0.50}{mm}$ apart are lit by green light of \qty{532}{nm}. Find the spacing of the fringes on a screen \qty{1.5}{m} away.
