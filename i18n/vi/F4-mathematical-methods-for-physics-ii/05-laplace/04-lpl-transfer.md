@@ -27,7 +27,7 @@ Hệ như một chiếc hộp. Theo thời gian (trên), đầu vào $x(t)$ đi 
 
 ## Cực và không điểm
 
-Tại nơi mẫu số $Q$ của $H = P/Q$ bằng không, $H$ trở nên vô hạn. Mỗi nghiệm của $Q$ là một **cực của đáp ứng**. Tại điểm $p$ như vậy, hệ có thể đáp lại bằng $e^{pt}$, ngay cả sau khi đầu vào đã dừng. Phương trình $Q(s) = 0$ là phương trình đặc trưng ở F3, Chương 13, và các nghiệm của nó là các mode ở @sec:lpl-partial-fractions. Các nghiệm của $P$ là các không điểm của $H$. Tại đó, đầu vào $e^{zt}$ bị chặn lại và không cho đầu ra dạng ấy.
+Tại nơi mẫu số $Q$ của $H = P/Q$ bằng không, $H$ trở nên vô hạn. Mỗi nghiệm của $Q$ là một **cực của đáp ứng**. Tại điểm $p$ như vậy, hệ có thể đáp lại bằng $e^{pt}$, ngay cả sau khi đầu vào đã dừng. Phương trình $Q(s) = 0$ là phương trình đặc trưng ở F3, Chương 13, với các nghiệm là các mode ở @sec:lpl-partial-fractions. Các nghiệm của $P$ là các không điểm của $H$. Tại đó, đầu vào $e^{zt}$ bị chặn lại và không cho đầu ra dạng ấy.
 
 Đầu ra $Y = HX$ có hai loại cực. Cực của $H$ thuộc về hệ, còn cực của $X$ đến từ đầu vào. Trong @ex:lpl-rlc-step, cặp $-1000 \pm 3000i$ đến từ $H_C$, còn cực tại $s = 0$ đến từ bậc thang $V_0/s$. Cực của hệ quyết định hệ ngân thế nào. Cực của đầu vào quyết định hệ dừng lại ở đâu.
 
@@ -72,7 +72,7 @@ Với hàm bậc thang, $sY = H$, nên giá trị cuối là $H(0)$, tức đáp
 @fig:lpl-step áp dụng quy tắc này cho hai đầu ra của mạch ở phần mở đầu. Tụ điện có $H_C(0) = 1$, nên kết thúc ở \qty{5}{V}. Điện áp trên điện trở bằng $R$ nhân dòng điện, tức $RC\,v_C'$, nên hàm truyền của nó là $H_R = RC\,s\,H_C$. Hàm này có không điểm tại $s = 0$, nên $H_R(0) = 0$. Điện áp trên điện trở về không, đúng như dòng điện phải về không khi tụ đã nạp đầy. Lúc đầu, $s\,Y = H_R$ tiến về $0$ khi $s$ lớn, và $v_R(0^+)$ cũng vậy.
 
 ::: figure fig:lpl-step {fig=f4-05-step width=1}
-Hai đáp ứng bậc thang của mạch ở phần mở đầu với \qty{5.0}{V}. (a) Tụ điện, với $H_C(0) = 1$, kết thúc ở \qty{5}{V} (nét đứt). (b) Điện trở, với $H_R(0) = 0$, bắt đầu và kết thúc ở không. Đỉnh của nó là \qty{2.09}{V} tại \qty{0.416}{ms} (chấm), khi dòng điện bằng \qty{10.4}{mA}.
+Hai đáp ứng bậc thang của mạch ở phần mở đầu với \qty{5.0}{V}. (a) Tụ điện, với $H_C(0) = 1$, kết thúc ở \qty{5}{V} (nét đứt). (b) Điện trở, với $H_R(0) = 0$, bắt đầu và kết thúc ở không. Đỉnh là \qty{2.09}{V} tại \qty{0.416}{ms} (chấm), khi dòng điện bằng \qty{10.4}{mA}.
 :::
 
 ::: check chk:lpl-transfer
