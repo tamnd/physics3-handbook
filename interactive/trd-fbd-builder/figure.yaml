@@ -1,0 +1,77 @@
+# S14, chapter 8, fig:trd-fbd-steps (sec:trd-fbd). The free-body diagram of a book that a hand pushes along a table,
+# built step by step. The reader sets the step, 1 to 5, as in the list of the section, and the push P of the hand.
+# The book has the mass 0.80 kg and slides to the right. The friction of the table is 3.0 N (made-up value), and
+# the push of the table equals the weight, 7.8 N. The start shows the whole diagram, as in the still, with the push
+# 5.0 N; move the step back to 1 to build it again.
+inputs:
+  - key: s
+    label:
+      en: "Step"
+      vi: "Bước"
+    min: 1
+    max: 5
+    step: 1
+    start: 5
+  - key: P
+    label:
+      en: "Push of the hand, <var>P</var> (N)"
+      vi: "Lực đẩy của tay, <var>P</var> (N)"
+    min: 1
+    max: 8
+    step: 0.5
+    start: 5
+readout:
+  - key: Fnet
+    label:
+      en: "Net force, to the right"
+      vi: "Hợp lực, hướng sang phải"
+    unit: "N"
+    digits: 1
+  - key: a
+    label:
+      en: "Acceleration, <var>a</var>"
+      vi: "Gia tốc, <var>a</var>"
+    unit: "m/s²"
+    digits: 2
+say:
+  choose:
+    en: "Step 1: choose the body. The dashed line goes around the book, and it cuts the hand and the table."
+    vi: "Bước 1: chọn vật. Đường nét đứt bao quanh quyển sách, và nó cắt qua bàn tay và mặt bàn."
+  find:
+    en: "Step 2: find the forces. The Earth pulls the book down. The table and the hand touch the book, so each of them can push on it."
+    vi: "Bước 2: tìm các lực. Trái Đất kéo quyển sách xuống. Mặt bàn và bàn tay chạm vào quyển sách, nên mỗi vật đều có thể đẩy nó."
+  dot:
+    en: "Step 3: draw the book as a dot, and each force as an arrow from the dot. The lengths are in proportion to the forces."
+    vi: "Bước 3: vẽ quyển sách thành một chấm, và mỗi lực thành một mũi tên xuất phát từ chấm. Độ dài tỉ lệ với độ lớn của lực."
+  name:
+    en: "Step 4: name each arrow by the body that exerts it. The push of the table and the weight have the same length, because the book does not move up or down."
+    vi: "Bước 4: ghi tên mỗi mũi tên theo vật tác dụng lực đó. Lực đẩy của mặt bàn và trọng lượng dài bằng nhau, vì quyển sách không chuyển động lên hay xuống."
+  speeds-up:
+    en: "Step 5: the acceleration goes beside the diagram, not from the dot. The push of the hand is larger than the friction, so the book speeds up."
+    vi: "Bước 5: gia tốc được vẽ bên cạnh sơ đồ, không xuất phát từ chấm. Lực đẩy của tay lớn hơn lực ma sát, nên quyển sách tăng tốc."
+  steady:
+    en: "Step 5: the push of the hand and the friction have the same size, so the net force is zero. The book slides on at a steady speed."
+    vi: "Bước 5: lực đẩy của tay và lực ma sát có cùng độ lớn, nên hợp lực bằng không. Quyển sách tiếp tục trượt với tốc độ không đổi."
+  slows:
+    en: "Step 5: the friction is larger than the push of the hand, so the book slows down. Its acceleration points to the left, while it still moves to the right."
+    vi: "Bước 5: lực ma sát lớn hơn lực đẩy của tay, nên quyển sách chậm dần. Gia tốc của nó hướng sang trái, trong khi nó vẫn chuyển động sang phải."
+# The values, from python3: Fnet = P - 3.0 and a = Fnet / 0.80. The say is the step for steps 1 to 4; at step 5 it is
+# speeds-up, steady or slows, by the sign of Fnet.
+checks:
+  # the start values: the whole diagram
+  - in: {}
+    out: {Fnet: 2, a: 2.5, say: speeds-up}
+  - in: {s: 1}
+    out: {Fnet: 2, say: choose}
+  - in: {s: 2}
+    out: {say: find}
+  - in: {s: 3}
+    out: {say: dot}
+  - in: {s: 4}
+    out: {say: name}
+  - in: {P: 3}
+    out: {Fnet: 0, a: 0, say: steady}
+  - in: {P: 1}
+    out: {Fnet: -2, a: -2.5, say: slows}
+  - in: {P: 8}
+    out: {Fnet: 5, a: 6.25, say: speeds-up}
