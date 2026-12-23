@@ -73,3 +73,49 @@ The lowest note of a large church organ is C0, at $\qty{16.35}{Hz}$. (a) How lon
 ::: exercise exr:mus-bottle-organ (A bottle tuned to A3) {level=2 kind=computation}
 A bottle has a body of $\qty{0.50}{L}$ and a straight neck $\qty{7.0}{cm}$ long with an inner radius of $\qty{9.0}{mm}$. (a) Use @eq:mus-helmholtz with the plug length $L_\mathrm{n} + 1.4r$ to find its note when it is empty. (b) What volume of air in the body gives A3, at $\qty{220}{Hz}$? (c) How much water must you pour in? What happens to the note if you pour in too much?
 :::
+
+## Timbre
+
+::: exercise exr:mus-pluck-fifth (A pluck at a fifth) {level=1 kind=computation}
+A guitar string of $\qty{650}{mm}$ is plucked $\qty{130}{mm}$ from the bridge. (a) Which of its first twelve harmonics are missing? (b) Use @eq:mus-pluck to find the levels of the second and the third harmonics, in decibels against the fundamental. (c) Where must the string be plucked so that the third harmonic is missing?
+:::
+
+::: exercise exr:mus-spectra-data (Four spectra from the data) {level=2 kind=data}
+Use the extract `harmonics.csv` of the data set `instrument-notes` [@fritts2026]. (a) For each instrument, count the harmonics among the first twelve that lie within 20 dB of the strongest one. (b) For the violin, divide each value of `f_Hz` by `n`. How far do the results stray from the measured fundamental? (c) The first harmonic of the flute is at $-5.0$ dB. What fraction of the amplitude of the strongest harmonic does it have?
+:::
+
+::: exercise exr:mus-decay-data (How fast a guitar note dies) {level=2 kind=data}
+Use the extract `guitar-envelope.csv` of the data set `instrument-notes` [@fritts2026], also drawn in @fig:mus-decay. (a) Read the level `h1_dB` of the fundamental at 0.525 s and at 2.525 s, and find the rate of its fall in decibels each second. (b) At this rate, how long does the fundamental take to fall by 60 dB? (c) At what times do the second and the third harmonics first reach the noise, at $-60$ dB? Which harmonic lasts longest?
+:::
+
+::: exercise exr:mus-phone (A spectrum on a phone) {level=1 kind=data}
+@fig:mus-exr-phone shows the spectrum of a held note on a phone. (a) Read the frequencies of the peaks and find the fundamental. (b) Use @eq:mus-equal to name the note. (c) The even harmonics are far weaker than the odd ones. Which instrument of @sec:mus-pipes could have played it, and why?
+:::
+
+::: figure fig:mus-exr-phone {fig=b1-09-exr-phone width=0.85}
+The spectrum of a held note as a phone app shows it, with the level in decibels against the strongest peak. The peaks stand at 147, 294, 441, 588, 735, 882, 1029 and $\qty{1176}{Hz}$. The spectrum is simulated, not measured.
+:::
+
+## Scales
+
+::: exercise exr:mus-fork-tuning (Tuning with a fork) {level=1 kind=computation}
+A guitarist sounds a tuning fork of $\qty{440}{Hz}$ together with the open A string, which should be at $\qty{110}{Hz}$. She hears two beats each second between the fork and the fourth harmonic of the string. (a) What can the fundamental of the string be? (b) She tightens the string a little, and the beats get faster. Which of the answers to (a) was right? (c) By what percent must she change the tension to reach $\qty{110.00}{Hz}$?
+:::
+
+::: exercise exr:mus-thirds (Rough thirds and smooth fifths) {level=2 kind=computation}
+Take A3 at $\qty{220}{Hz}$. (a) Find C-sharp 4 a pure major third above it, in the ratio $5/4$, and four steps above it in equal temperament. (b) The fifth harmonic of A3 and the fourth harmonic of C-sharp 4 nearly coincide. Find how fast they beat in each tuning. (c) Do the same for the fifth from A3 to E4, seven steps up, with the third harmonic of A3 and the second of E4. Why does a piano sound rougher on a major third than on a fifth?
+:::
+
+::: exercise exr:mus-comma (Why fifths never close) {level=3 kind=derivation}
+(a) Show that no stack of $p \ge 1$ pure fifths can equal a whole number $q$ of octaves. (b) Twelve pure fifths overshoot seven octaves by the factor $(3/2)^{12}/2^7$. Find this factor, and express it as a fraction of one step of equal temperament, $2^{1/12}$. (c) Equal temperament closes the circle: twelve of its fifths, $2^{7/12}$ each, make exactly seven octaves. Show that each of its fifths is narrower than $3/2$ by the twelfth root of the factor of (b), and compare with the 0.11 percent of @sec:mus-scales.
+:::
+
+::: hint
+For (a), write the stack as $(3/2)^p = 2^q$ and clear the fractions. Then ask whether each side is odd or even.
+:::
+
+## The lab
+
+::: exercise exr:mus-lab-high-e (The lab with a thinner string) {level=2 kind=computation}
+A friend repeats @lab:mus-tension-pitch with a plain high E string, $\qty{0.254}{mm}$ across, and the same $L = \qty{600}{mm}$. (a) Find its mass per length. (b) What mass must hang from it for the note A3, at $\qty{220}{Hz}$? Is this inside the safe load of the lab? (c) Find the slope of $f_1$ against $\sqrt{F_\mathrm{T}}$ that the friend should get.
+:::

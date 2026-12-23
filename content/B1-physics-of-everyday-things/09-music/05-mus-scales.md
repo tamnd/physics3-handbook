@@ -42,13 +42,13 @@ A scale tuned by pure fifths sounds fine for songs that start on some notes and 
 
 ## Equal temperament
 
-Modern instruments split the octave into twelve equal steps. Each step, from one fret to the next or from one note of a piano to the next, multiplies the frequency by the same factor $r$. Twelve steps must make an octave, so $r^{12} = 2$ and
-$$ r = 2^{1/12} = 1.059463 . $$
+Modern instruments split the octave into twelve equal steps. Each step, from one fret to the next or from one note of a piano to the next, multiplies the frequency by the same factor. Twelve steps must make an octave, so the factor is the twelfth root of 2,
+$$ 2^{1/12} = 1.059463 . $$
 The international standard ISO 16 fixes A4 at $\qty{440}{Hz}$ [@iso1975]. The note $k$ steps above A4, or below it for a negative $k$, then has the frequency
 $$ f = \qty{440}{Hz} \times 2^{k/12} . $$ {#eq:mus-equal}
 This is [equal temperament]{.idx}. Middle C lies nine steps below A4, at $\qty{261.63}{Hz}$.
 
-The price is that no interval except the octave is pure. A fifth is seven steps, $r^7 = 1.49831$, which is 0.11 percent below $3/2$. A fourth is five steps, $r^5 = 1.33484$, and 0.11 percent above $4/3$. A major third is four steps, $r^4 = 1.25992$, and 0.79 percent above the ratio $5/4$. The gain is that a scale sounds the same whatever note it starts on, so a song can be moved up or down without retuning.
+The price is that no interval except the octave is pure. A fifth is seven steps, $2^{7/12} = 1.49831$, which is 0.11 percent below $3/2$. A fourth is five steps, $2^{5/12} = 1.33484$, and 0.11 percent above $4/3$. A major third is four steps, $2^{4/12} = 1.25992$, and 0.79 percent above the ratio $5/4$. The gain is that a scale sounds the same whatever note it starts on, so a song can be moved up or down without retuning.
 
 ::: example ex:mus-seven-frets (Seven frets up)
 Press the A string of a guitar, tuned to $\qty{110}{Hz}$, at the seventh fret. Find the note, and compare it with the pure fifth $3/2 \times \qty{110}{Hz} = \qty{165}{Hz}$. How fast do the third harmonic of A2 and the second harmonic of the new note beat? How far from the nut is the seventh fret on a guitar of $\qty{650}{mm}$?
