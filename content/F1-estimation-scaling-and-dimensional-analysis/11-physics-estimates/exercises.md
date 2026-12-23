@@ -43,7 +43,7 @@ A planet has twice the radius of the Earth and the same mean density. (a) By wha
 :::
 
 ::: exercise exr:phe-peaks-fit {level=2 kind=data}
-Use the heights in `planet-peaks` and the gravities of @fig:phe-peaks. (a) Find the exponent $n$ in $h \propto g^{-n}$ from the Earth and Mars alone. (b) Find it from the Earth and the Moon alone. (c) Which value agrees with @eq:phe-hmax, and why does the other pair not test the bound?
+Use the heights in `planet-peaks` and the gravities of @fig:phe-peaks. (a) Find the exponent $n$ in $h \propto g^{-n}$ from the Earth and Mars only. (b) Find it from the Earth and the Moon only. (c) Which value agrees with @eq:phe-hmax, and why does the other pair not test the bound?
 :::
 
 ::: exercise exr:phe-cone {level=2 kind=estimation}

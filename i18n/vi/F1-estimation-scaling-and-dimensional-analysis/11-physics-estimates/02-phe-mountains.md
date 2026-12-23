@@ -1,7 +1,7 @@
 ---
 title: Một ngọn núi có thể cao đến đâu?
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/02-phe-mountains.md
-source_hash: "515bd28c"
+source_hash: "e18c2e82"
 translator: agent:f1
 reviewed_by: ""
 ---

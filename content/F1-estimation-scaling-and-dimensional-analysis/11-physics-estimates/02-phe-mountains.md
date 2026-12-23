@@ -16,7 +16,7 @@ At a fixed rock, $h_\mathrm{max}$ goes as $1/g$. A planet with half of our gravi
 A column of rock of height $h$ on the ground of a body with the gravity $g$. The weight of the column, $\rho g h$ for each area of its base, presses on the rock under it. Where this pressure is larger than the yield stress $\sigma_\mathrm{y}$, the rock at the base flows to the sides.
 :::
 
-Granite has the density $\qty{2700}{kg/m^3}$. Under a press in a laboratory it breaks at 1 to $\qty{3e8}{Pa}$. Rock deep in a mountain is held in from the sides, and this makes it stronger. Take $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ as the round value for strong rock.
+Granite has the density $\qty{2700}{kg/m^3}$. Under a press in a laboratory it breaks at 1 to $\qty{3e8}{Pa}$. Rock far down in a mountain is held in from the sides, and this makes it stronger. Take $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ as the round value for strong rock.
 
 ::: example ex:phe-earth-peak (The highest mountain on the Earth and on Mars)
 Find $h_\mathrm{max}$ on the Earth and on Mars for rock with $\sigma_\mathrm{y} = \qty{3e8}{Pa}$ and $\rho = \qty{2700}{kg/m^3}$.

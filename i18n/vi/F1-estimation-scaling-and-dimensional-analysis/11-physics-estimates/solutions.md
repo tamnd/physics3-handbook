@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/solutions.md
-source_hash: "0bcd06e1"
+source_hash: "d264baa2"
 translator: agent:f1
 reviewed_by: ""
 ---

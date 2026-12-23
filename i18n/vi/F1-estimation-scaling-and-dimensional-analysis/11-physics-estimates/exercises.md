@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-estimation-scaling-and-dimensional-analysis/11-physics-estimates/exercises.md
-source_hash: "fb068df6"
+source_hash: "37f08c20"
 translator: agent:f1
 reviewed_by: ""
 ---

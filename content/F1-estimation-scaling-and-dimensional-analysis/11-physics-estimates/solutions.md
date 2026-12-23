@@ -49,7 +49,7 @@ title: Solutions
 ::: solution exr:phe-moon-drops
 (a) On the Moon, $\ell_\mathrm{c} = \sqrt{0.0728/(998 \times 1.62)}\ \unit{m} = \qty{6.7}{mm}$. The puddle is $2\ell_\mathrm{c}\sin(\theta/2) = 2 \times 6.7 \times \sin 52.5^{\circ}\ \unit{mm} = \qty{10.6}{mm}$ thick. This is $\sqrt{9.81/1.62} = 2.46$ times the thickness on the Earth.
 
-(b) With $g = 0$, @eq:phe-capillary-length gives an infinite length. Each blob has a Bond number of 0, however large it is, so the surface alone sets its shape. The smallest surface around a given volume is a sphere, so the blob is a ball. It wobbles if you push it.
+(b) With $g = 0$, @eq:phe-capillary-length gives an infinite length. Each blob has a Bond number of 0, however large it is, so only the surface sets its shape. The smallest surface around a given volume is a sphere, so the blob is a ball. It wobbles if you push it.
 :::
 
 ::: answer exr:phe-puddle
@@ -145,7 +145,7 @@ title: Solutions
 ::: solution exr:phe-ice-round
 (a) $R_\mathrm{round} = \sqrt{3\sigma_\mathrm{y}/(4\pi G\rho^{2})} = \sqrt{3 \times 10^{7}/(4\pi \times 6.67 \times 10^{-11} \times 10^{6})}\ \unit{m} = \qty{189}{km}$.
 
-(b) Mimas, at about 200 km, lies just above the limit, and Hyperion, at about 135 km, lies below it. This agrees with (a). The limit is not sharp, since the yield stress of ice depends on its temperature, and a warm body becomes round at a smaller radius.
+(b) Mimas, at about 200 km, lies a little above the limit, and Hyperion, at about 135 km, lies below it. This agrees with (a). The limit is not sharp, since the yield stress of ice depends on its temperature, and a warm body becomes round at a smaller radius.
 :::
 
 ::: answer exr:phe-round-program
