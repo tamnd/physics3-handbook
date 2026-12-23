@@ -1495,6 +1495,9 @@ symbols:
     concept: conductivity
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the wave number of a line, in inverse micrometres in the formula of Edlén'
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the standard deviation of a distribution'
@@ -1686,6 +1689,9 @@ symbols:
     concept: mutual-inductance
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the mass of the nucleus'
       # F1 chapter 11, Estimation with physics
       - scope: F1/11-physics-estimates
         meaning: 'the mass of a body'
@@ -1913,6 +1919,9 @@ symbols:
     meaning: a rate of the solution e^{st} of a circuit
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the shift of a line of deuterium over the wavelength of hydrogen'
       - scope: B1/02-running-and-jumping
         meaning: the shortening of the leg
       # S14 Motion and Newton's Laws
@@ -2053,6 +2062,9 @@ symbols:
     concept: impedance
     volume: E1
     local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the charge number of the nucleus'
       - scope: E1/07-magnetic-field
         meaning: the downward part of the field of the Earth
       - scope: M2/03-resonance
@@ -3310,6 +3322,10 @@ symbols:
     meaning: the mass of a tuned mass damper
     concept: tuned-mass-damper
     volume: M2
+    local:
+      # Q1 chapter 8, The hydrogen spectrum and the Bohr model
+      - scope: Q1/08-bohr-model
+        meaning: 'the mass of the deuteron'
   - latex: 'k_\mathrm{d}'
     macro: 'k_\mathrm{d}'
     meaning: the spring constant of a tuned mass damper
@@ -6165,6 +6181,34 @@ symbols:
   - latex: '\nu_\mathrm{1S\text{-}2S}'
     macro: '\nu_\mathrm{1S\text{-}2S}'
     meaning: 'the frequency of the 1S-2S line'
+    volume: Q1
+  - latex: 'R_M'
+    macro: 'R_M'
+    meaning: 'the Rydberg constant for a nucleus of mass $M$'
+    volume: Q1
+  - latex: 'R_\mathrm{D}'
+    macro: 'R_\mathrm{D}'
+    meaning: 'the Rydberg constant of deuterium'
+    volume: Q1
+  - latex: 'R_\mathrm{He}'
+    macro: 'R_\mathrm{He}'
+    meaning: 'the Rydberg constant of ionized helium'
+    volume: Q1
+  - latex: '\lambda_\mathrm{air}'
+    macro: '\lambda_\mathrm{air}'
+    meaning: 'the wavelength in air'
+    volume: Q1
+  - latex: '\lambda_\mathrm{H}'
+    macro: '\lambda_\mathrm{H}'
+    meaning: 'the wavelength of a line of hydrogen'
+    volume: Q1
+  - latex: '\lambda_\mathrm{D}'
+    macro: '\lambda_\mathrm{D}'
+    meaning: 'the wavelength of the same line of deuterium'
+    volume: Q1
+  - latex: '\lambda_M'
+    macro: '\lambda_M'
+    meaning: 'the wavelength of a line for a nucleus of mass $M$'
     volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'

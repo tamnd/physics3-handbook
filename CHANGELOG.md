@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- Q1 chapter 8, "The hydrogen spectrum and the Bohr model", part 2 (en, vi) (Part of #112): sections 4 to 6. The reduced mass and heavy hydrogen: the electron and the nucleus about their centre of mass, the reduced mass and the constant $R_M$ of each atom, $R_\mathrm{H}$ against H-alpha, the isotope shift of deuterium, Urey's plates of 1932 with the mass of the deuteron from nine shifts in a lab on `data/Q1/urey1932`, the Pickering lines of He⁺ and positronium. The milestone: the four visible Balmer lines from CODATA 2022, brought into standard air with Edlén's formula, against the observed NIST lines (within one unit of the fifth figure, residuals of 6 to 14 parts in a million), and the fine structure of H-alpha from the NIST levels of hydrogen, whose centres meet the measured lines within 1.5 uncertainties. Hydrogen-like ions and the limits of the model: He⁺ and Li²⁺ against the NIST ionization energies, the fine-structure constant and Sommerfeld, Moseley's law derived, muonic hydrogen, helium as a ring of two electrons, the ground state and the correspondence principle. Ten exercises with solutions, three checks, the summary, notes and symbols of the three sections and 10 figures, one of them with the moving figure `interactive/reduced-mass`. New data sets `data/Q1/urey1932` and `data/Q1/nist-levels`, new references bohr1913b, bohr1920, deutsch1951, edlen1966, fowler1913, kragh2011, lamb1947, peck1972, sommerfeld1916 and urey1932, the symbols of the three sections in notation/registry.yaml and their quantities in quantities.yaml. The figures q1-06-marble-angles and q1-06-marble-board are drawn again in en and vi, with no change but their source hash. The chapter measures 43.0 of its 54 pages with sections 1 to 6, so the budget stays at 54 until part 3.
+
 ## [0.1.21] - 2026-12-23
 
 ### Added
