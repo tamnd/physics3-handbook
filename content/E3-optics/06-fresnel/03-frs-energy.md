@@ -14,7 +14,7 @@ The irradiance of a wave in a material follows from @eq:emw-intensity, $I = E_0B
 $$ I = \tfrac{1}{2}\,n\,\varepsilon_0 c\,E_0^2 . $$ {#eq:frs-irradiance}
 At equal fields, a wave in glass carries 1.5 times the power of a wave in air, because its magnetic field is 1.5 times stronger.
 
-The irradiance is a power for each unit of area across the beam, and a slanting beam spreads over a larger patch of the surface (@fig:frs-beam-area). Take a patch of the surface with the area $A$. The incident and the reflected beams that use it have the width $A\cos\theta_1$ across the beam, and the transmitted beam has the width $A\cos\theta_2$.
+The irradiance is a power for each unit of area across the beam. A slanting beam spreads over a larger patch of the surface (@fig:frs-beam-area). Take a patch of the surface with the area $A$. The incident and the reflected beams that use it have the width $A\cos\theta_1$ across the beam, and the transmitted beam has the width $A\cos\theta_2$.
 
 ::: figure fig:frs-beam-area {fig=e3-06-beam-area width=0.8}
 A beam meets the boundary at $\theta_1$ and lights a patch of the area $A$. The incident and the reflected beams have the cross-section $A\cos\theta_1$, and the transmitted beam has $A\cos\theta_2$. In glass the transmitted beam is wider than the incident beam, because $\theta_2 < \theta_1$.
