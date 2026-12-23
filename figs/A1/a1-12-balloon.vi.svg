@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="301.57pt" height="203.3pt" viewBox="0 0 301.57 203.3">
 <!-- figure a1-12-balloon from figs/A1/a1-12-balloon.py, function balloon_fig; fig:bbg-balloon -->
-<metadata id="m3-figure">{"name": "a1-12-balloon", "source": "figs/A1/a1-12-balloon.py", "function": "balloon_fig", "labels": ["fig:bbg-balloon"], "sha256": "410543deb9f22be004b58bbdf4fa0cafc0ce35a08d4a2b2c52939d117be8cec4", "sidecar": "eaf0339fcc19ef77b518481ad2524a7dd17c54636ec1a80d32cd9505e30fb1be", "alt": "Two balloons with dots on them. Left, before: a small balloon with 14 dots, two of them joined by a short line marked d. Right, after: the balloon blown up to twice the size, with the same 14 dots in the same pattern, each dot as small as before, and the same two dots now 2d apart. Notes under the small balloon: what the picture gets wrong: the surface is the whole of space; there is no inside or outside."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-balloon", "source": "figs/A1/a1-12-balloon.py", "function": "balloon_fig", "labels": ["fig:bbg-balloon"], "sha256": "08f0c55e9b72f9b1a8259be1e2638e430180ad9a66f92173fad9ab7fd5e061af", "sidecar": "eaf0339fcc19ef77b518481ad2524a7dd17c54636ec1a80d32cd9505e30fb1be", "alt": "Two balloons with dots on them. Left, before: a small balloon with 14 dots, two of them joined by a short line marked d. Right, after: the balloon blown up to twice the size, with the same 14 dots in the same pattern, each dot as small as before, and the same two dots now 2d apart. Notes under the small balloon: what the picture gets wrong: the surface is the whole of space; there is no inside or outside."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -147,11 +147,11 @@
 <path fill="#1f2328" d="M 159.42 55.08 C 159.42 54.21 158.71 53.5 157.83 53.5 C 156.95 53.5 156.24 54.21 156.24 55.08 C 156.24 55.96 156.95 56.67 157.83 56.67 C 158.71 56.67 159.42 55.96 159.42 55.08 Z M 159.42 55.08 "/>
 <path fill="#1f2328" d="M 269.62 140.23 C 269.62 139.35 268.91 138.64 268.03 138.64 C 267.15 138.64 266.44 139.35 266.44 140.23 C 266.44 141.11 267.15 141.82 268.03 141.82 C 268.91 141.82 269.62 141.11 269.62 140.23 Z M 269.62 140.23 "/>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-0" x="59.289" y="49.126"/>
+<use xlink:href="#glyph-0-0" x="60.842" y="55.361"/>
 </g>
 <g fill="#a1381b">
-<use xlink:href="#glyph-0-1" x="233.08" y="51.753"/>
-<use xlink:href="#glyph-0-0" x="237.235" y="51.753"/>
+<use xlink:href="#glyph-0-1" x="233.786" y="51.046"/>
+<use xlink:href="#glyph-0-0" x="237.941" y="51.046"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-1-0" x="41.563" y="25.058"/>

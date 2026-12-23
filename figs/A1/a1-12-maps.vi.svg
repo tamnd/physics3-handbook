@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.97pt" height="240.94pt" viewBox="0 0 376.97 240.94">
 <!-- figure a1-12-maps from figs/A1/a1-12-maps.py, function maps; fig:bbg-maps -->
-<metadata id="m3-figure">{"name": "a1-12-maps", "source": "figs/A1/a1-12-maps.py", "function": "maps", "labels": ["fig:bbg-maps"], "sha256": "be1bc5ecc0526628aae115c2a373d642aace24eb052be9485147bf3ffde108cc", "sidecar": "7b2ca3952ccf635758b7268b4acd9ed5757b89d5618fb41a67dafcf3ac5ca78a", "alt": "Three columns, one for each satellite that mapped the cosmic microwave background: COBE, announced in 1992; WMAP, 2001 to 2010; and Planck, 2009 to 2013. At the top of each column is an oval map of the whole sky in blue, cream and red blotches, the cold and warm spots, with a small square marked on it; below it, that square is drawn large, 20 degrees across. The COBE maps show only large, pale blobs, and a band across the middle of its sky is left blank where the Milky Way is in the way. The WMAP maps show many sharper spots a degree or so across, and the Planck maps show the same spots with still finer detail. The resolution under the columns goes from 10 degrees to 1 degree to 5 arcminutes. A key at the bottom runs from minus 150 to plus 150 microkelvin. A note credits the Planck maps to ESA and the Planck Collaboration."}</metadata>
+<metadata id="m3-figure">{"name": "a1-12-maps", "source": "figs/A1/a1-12-maps.py", "function": "maps", "labels": ["fig:bbg-maps"], "sha256": "be1bc5ecc0526628aae115c2a373d642aace24eb052be9485147bf3ffde108cc", "sidecar": "b91ca34d221a63dd590593d466c01c975fd96d69a02bf62561afc48e37b838c4", "alt": "Three columns, one for each satellite that mapped the cosmic microwave background: COBE, announced in 1992; WMAP, 2001 to 2010; and Planck, 2009 to 2013. At the top of each column is an oval map of the whole sky in blue, cream and red blotches, the cold and warm spots, with a small square marked on it; below it, that square is drawn large, 20 degrees across. The COBE maps show only large, pale blobs, and a band across the middle of its sky is left blank where the Milky Way is in the way. The WMAP maps show many sharper spots a degree or so across, and the Planck maps show the same spots with still finer detail. The resolution under the columns goes from 10 degrees to 1 degree to 5 arcminutes. A key at the bottom runs from minus 150 to plus 150 microkelvin. A note credits the Planck maps to ESA and the Planck Collaboration."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -134,9 +134,12 @@
 <path d="M 2.44 -2 C 2.55 -2 2.67 -2.25 2.67 -2.36 C 2.67 -2.45 2.64 -2.53 2.55 -2.53 L 0.58 -2.53 C 0.47 -2.53 0.36 -2.33 0.36 -2.17 C 0.36 -2.08 0.41 -2 0.5 -2 Z M 2.44 -2 "/>
 </g>
 <g id="glyph-0-43">
-<path d="M 1.72 -1.09 L 1.72 -4.69 C 1.72 -5.44 1.86 -5.48 2.5 -5.5 C 2.55 -5.56 2.55 -5.75 2.5 -5.8 C 2.09 -5.8 1.67 -5.78 1.33 -5.78 C 1.03 -5.78 0.59 -5.8 0.17 -5.8 C 0.11 -5.75 0.11 -5.56 0.17 -5.5 C 0.8 -5.48 0.95 -5.44 0.95 -4.69 L 0.95 -1.09 C 0.95 -0.34 0.8 -0.31 0.17 -0.28 C 0.11 -0.22 0.11 -0.03 0.17 0.02 C 0.58 0.02 1.02 0 1.34 0 C 1.66 0 2.09 0.02 2.5 0.02 C 2.55 -0.03 2.55 -0.22 2.5 -0.28 C 1.86 -0.31 1.72 -0.34 1.72 -1.09 Z M 1.72 -1.09 "/>
+<path d="M 0.52 -0.39 C 0.52 -0.12 0.72 0.09 0.98 0.09 C 1.25 0.09 1.47 -0.12 1.47 -0.39 C 1.47 -0.64 1.25 -0.86 0.98 -0.86 C 0.72 -0.86 0.52 -0.64 0.52 -0.39 Z M 0.52 -0.39 "/>
 </g>
 <g id="glyph-0-44">
+<path d="M 1.72 -1.09 L 1.72 -4.69 C 1.72 -5.44 1.86 -5.48 2.5 -5.5 C 2.55 -5.56 2.55 -5.75 2.5 -5.8 C 2.09 -5.8 1.67 -5.78 1.33 -5.78 C 1.03 -5.78 0.59 -5.8 0.17 -5.8 C 0.11 -5.75 0.11 -5.56 0.17 -5.5 C 0.8 -5.48 0.95 -5.44 0.95 -4.69 L 0.95 -1.09 C 0.95 -0.34 0.8 -0.31 0.17 -0.28 C 0.11 -0.22 0.11 -0.03 0.17 0.02 C 0.58 0.02 1.02 0 1.34 0 C 1.66 0 2.09 0.02 2.5 0.02 C 2.55 -0.03 2.55 -0.22 2.5 -0.28 C 1.86 -0.31 1.72 -0.34 1.72 -1.09 Z M 1.72 -1.09 "/>
+</g>
+<g id="glyph-0-45">
 <path d="M 3.38 -5.91 C 1.89 -5.91 0.33 -4.73 0.33 -2.75 C 0.33 -1.14 1.44 0.09 3.16 0.09 C 4.22 0.09 5.05 -0.14 5.66 -0.66 C 5.56 -0.73 5.52 -0.81 5.52 -0.91 L 5.52 -1.95 C 5.52 -2.27 5.67 -2.34 5.92 -2.38 C 5.98 -2.44 5.98 -2.64 5.92 -2.7 C 5.72 -2.69 5.48 -2.69 5.12 -2.69 C 4.83 -2.69 4.41 -2.69 4.02 -2.7 C 3.97 -2.64 3.97 -2.44 4.02 -2.38 C 4.52 -2.34 4.75 -2.31 4.75 -1.95 L 4.75 -0.58 C 4.45 -0.28 3.84 -0.23 3.36 -0.23 C 1.95 -0.23 1.19 -1.75 1.19 -2.94 C 1.19 -4.5 2.22 -5.58 3.25 -5.58 C 4.56 -5.58 4.92 -4.83 5.16 -4.06 C 5.25 -4.05 5.36 -4.08 5.45 -4.11 C 5.44 -4.5 5.39 -4.86 5.25 -5.5 C 4.7 -5.59 4.38 -5.91 3.38 -5.91 Z M 3.38 -5.91 "/>
 </g>
 <g id="glyph-1-0">
@@ -7620,12 +7623,12 @@
 </g>
 <g fill="#4b5563">
 <use xlink:href="#glyph-0-27" x="279.952" y="235.299"/>
-<use xlink:href="#glyph-0-4" x="284.12" y="235.299"/>
+<use xlink:href="#glyph-0-43" x="284.12" y="235.299"/>
 <use xlink:href="#glyph-0-21" x="286.092" y="235.299"/>
 </g>
 <g fill="#4b5563">
-<use xlink:href="#glyph-0-43" x="292.502" y="235.299"/>
-<use xlink:href="#glyph-0-44" x="295.164" y="235.299"/>
+<use xlink:href="#glyph-0-44" x="292.502" y="235.299"/>
+<use xlink:href="#glyph-0-45" x="295.164" y="235.299"/>
 <use xlink:href="#glyph-0-1" x="301.305" y="235.299"/>
 </g>
 </svg>
