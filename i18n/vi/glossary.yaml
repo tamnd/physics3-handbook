@@ -67,6 +67,21 @@ entries:
     home: S14
     source: GDPT 2018
     note: the weight split into a part along a slope and a part across it; S14 calls the weight trọng lượng
+  - en: drag factor
+    vi: thừa số cản
+    home: S14
+    source: translation of the English term
+    note: the factor b in F_D = b v^2, in kg/m; not hệ số cản, which is the drag coefficient C_D of M1
+  - en: quadratic drag
+    vi: lực cản bậc hai
+    home: S14
+    source: translation of the English term
+    note: drag that grows as the square of the speed
+  - en: linear drag
+    vi: lực cản tuyến tính
+    home: S14
+    source: translation of the English term
+    note: drag that grows in proportion to the speed
   - en: elastic limit
     vi: giới hạn đàn hồi
     home: S14
@@ -5260,3 +5275,13 @@ entries:
     home: F4
     source: university textbooks
     note: the answer of a linear system at rest to an input that switches on at t = 0 and stays on
+  - en: critical resistance
+    vi: điện trở tới hạn
+    home: F4
+    source: university textbooks
+    note: the resistance 2 sqrt(L/C) at which the two poles of a series RLC circuit meet on the real axis
+  - en: root locus
+    vi: quỹ đạo nghiệm số
+    home: F4
+    source: control engineering textbooks
+    note: the path of the poles in the s plane as one parameter of the system changes

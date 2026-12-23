@@ -1,0 +1,115 @@
+# S14, chapter 11, fig:drg-parachute (sec:drg-raindrops). The skydiver of ex:drg-skydiver, m = 80 kg with her gear,
+# falls from rest, down positive, with the weight m g down and the drag of the air F_D = b v^2 (eq:drg-quadratic, a
+# body of everyday size in air) up. Before the parachute opens b = 0.25 kg/m, so v_t = 56.0 m/s; when it opens at
+# the time t_0 that the reader sets, b grows evenly to 30 kg/m in 3.0 s while the canopy fills, and the new terminal
+# speed is 5.11 m/s (SKY_*, PARA_* and para_b of figs/S14/_s14_11a.py). The model steps forward with steps of
+# 0.001 s, the acceleration (m g - b v^2) / m taken as constant within each step, as steps() of the helper does. The
+# start values, t_0 = 30 s and t = 30.3 s, give the graph of the still figs/S14/s14-11-parachute.py and the moment of
+# the largest drag, panel (b) of figs/S14/s14-11-parachute-fbd.py: about 7.6 times the weight, with the net force up.
+inputs:
+  - key: t0
+    label:
+      en: "The parachute opens at <var>t</var><sub>0</sub> (s)"
+      vi: "Dù mở lúc <var>t</var><sub>0</sub> (s)"
+    min: 2
+    max: 40
+    step: 0.5
+    start: 30
+  - key: t
+    label:
+      en: "Time since the jump, <var>t</var> (s)"
+      vi: "Thời gian từ lúc nhảy, <var>t</var> (s)"
+    min: 0
+    max: 45
+    step: 0.1
+    start: 30.3
+readout:
+  - key: b
+    label: "<var>b</var>"
+    unit: "kg/m"
+    digits: 2
+  - key: v
+    label: "<var>v</var>"
+    unit: "m/s"
+    digits: 2
+  - key: FD
+    label: "<var>F</var><sub>D</sub> = <var>b</var><var>v</var><sup>2</sup>"
+    unit: "N"
+    digits: 0
+  - key: Fg
+    label: "<var>F</var><sub>g</sub>"
+    unit: "N"
+    digits: 0
+  - key: Fnet
+    label:
+      en: "<var>F</var><sub>net</sub>, down positive"
+      vi: "<var>F</var><sub>net</sub>, chiều dương hướng xuống"
+    unit: "N"
+    digits: 0
+  - key: vt1
+    label:
+      en: "<var>v</var><sub><var>t</var></sub>, parachute closed"
+      vi: "<var>v</var><sub><var>t</var></sub>, dù chưa mở"
+    unit: "m/s"
+    digits: 2
+  - key: vt2
+    label:
+      en: "<var>v</var><sub><var>t</var></sub>, parachute open"
+      vi: "<var>v</var><sub><var>t</var></sub>, dù đã mở"
+    unit: "m/s"
+    digits: 2
+say:
+  falls:
+    en: "The parachute is closed. The drag b v², {FD} N, is less than her weight, {Fg} N, so the net force points down and she speeds up."
+    vi: "Dù chưa mở. Lực cản b v², {FD} N, nhỏ hơn trọng lượng của cô, {Fg} N, nên hợp lực hướng xuống và cô rơi nhanh dần."
+  steady-closed:
+    en: "The parachute is closed, and she falls within one percent of her terminal speed, {vt1} m/s. The drag b v² nearly equals her weight."
+    vi: "Dù chưa mở, và cô rơi với tốc độ kém tốc độ giới hạn {vt1} m/s chưa tới một phần trăm. Lực cản b v² gần bằng trọng lượng của cô."
+  fills:
+    en: "The canopy fills, but the drag b v², {FD} N, is still less than her weight. The net force points down, and she still speeds up."
+    vi: "Dù đang căng ra, nhưng lực cản b v², {FD} N, vẫn nhỏ hơn trọng lượng của cô. Hợp lực hướng xuống, và cô vẫn rơi nhanh dần."
+  slows:
+    en: "The drag b v², {FD} N, is now larger than her weight, so the net force points up. She still falls down, only more slowly."
+    vi: "Lực cản b v², {FD} N, giờ lớn hơn trọng lượng của cô, nên hợp lực hướng lên. Cô vẫn rơi xuống, chỉ chậm dần."
+  steady-open:
+    en: "The parachute is open, and she falls within one percent of her new terminal speed, {vt2} m/s. The drag b v² again nearly equals her weight."
+    vi: "Dù đã mở, và cô rơi với tốc độ kém tốc độ giới hạn mới {vt2} m/s chưa tới một phần trăm. Lực cản b v² lại gần bằng trọng lượng của cô."
+# The values, from python3 with g = 9.81 m/s^2, m = 80 kg, the b of para_b with the opening at t_0, and the same steps
+# of 0.001 s (v += (m g - b (v v)) / m * 0.001, n = round(t / 0.001)): v_t = sqrt(m g / b) = 56.02856414365801 m/s
+# before and 5.114684741017769 m/s after; she is within one percent of 56.0 m/s after 15.115 s; with t_0 = 30 s the
+# largest drag is 7.629580210284731 weights, 0.304 s after the opening starts; the least speed after the opening is
+# the new terminal speed, so the speed never goes negative.
+checks:
+  # the start values: 0.3 s after the opening starts, the drag is 7.6 times the weight, the net force points up, and
+  # she still moves down; the two terminal speeds of the text, 56.0 m/s and 5.11 m/s
+  - in: {}
+    out: {vt1: 56.02856414365801, vt2: 5.114684741017769, v: 43.08641312754593, b: 3.225000000000007,
+      FD: 5987.015762737152, Fg: 784.8000000000001, Fnet: -5202.215762737152, peak: 7.629580210284731,
+      tpeak: 0.30400000000000205, vmin: 5.114684741017884, down: true, say: slows}
+  # the jump: no drag, the net force is the weight
+  - in: {t: 0}
+    out: {v: 0, FD: 0, Fnet: 784.8000000000001, say: falls}
+  # 15.0 s: not yet within one percent of 56.0 m/s; 15.2 s: within it (after about 15 s, as the text says)
+  - in: {t: 15}
+    out: {v: 55.44556193761087, say: falls}
+  - in: {t: 15.2}
+    out: {v: 55.48481111444009, say: steady-closed}
+  # just before the opening, at her terminal speed
+  - in: {t: 29.9}
+    out: {v: 56.02539073287394, b: 0.25, FD: 784.7111016927992, say: steady-closed}
+  # the canopy has filled; she slows toward 5.11 m/s
+  - in: {t: 33}
+    out: {v: 5.386257563818798, b: 30, FD: 870.3531163138565, Fnet: -85.55311631385644, say: slows}
+  # the end of the still, 45 s: the new terminal speed
+  - in: {t: 45}
+    out: {v: 5.114684741017884, b: 30, FD: 784.8000000000354, say: steady-open}
+  # an early opening, at 2 s and about 20 m/s: for a moment the drag stays below the weight, then passes it; the speed
+  # never goes negative
+  - in: {t0: 2, t: 2.1}
+    out: {v: 19.492671955307518, b: 1.2416666666666676, FD: 471.7889561135637, Fnet: 313.01104388643637, say: fills}
+  - in: {t0: 2, t: 2.5}
+    out: {v: 17.671333515830245, Fnet: -841.6376470192985, peak: 2.181227075583089, vmin: 5.114684741017884,
+      down: true, say: slows}
+  # the latest opening, at 40 s: the drag reaches 7.6 times the weight, and she is near 5.11 m/s by 45 s
+  - in: {t0: 40, t: 45}
+    out: {v: 5.114806119661306, peak: 7.6301300887005015, vmin: 5.114806587069982, down: true, say: steady-open}

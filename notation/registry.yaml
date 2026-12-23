@@ -63,6 +63,9 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the quality factor of an oscillator'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the quality factor $\omega_0/2\alpha$ of an RLC circuit'
   - latex: 'e'
     meaning: the elementary charge
     concept: elementary-charge
@@ -140,6 +143,9 @@ symbols:
     meaning: the viscosity of a fluid
     volume: E1
     local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the thermal efficiency of an engine
       - scope: M2/06-wave-equation
         meaning: the variable x + vt
       # F3 chapter 4, Multiple integrals
@@ -445,6 +451,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # T1 chapter 6, Engines
+      - scope: T1/06-engines
+        meaning: the compression ratio
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the centre of a rectangular distribution, the reading'
@@ -463,6 +472,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the ratio of the water of a city to the water of its homes
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the radius of a raindrop
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the size of the region of an electron; the distance to the Sun
@@ -524,6 +536,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the period of a train of pulses'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the length of a pulse'
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the period of an orbit, or the return time of earthquakes'
@@ -598,6 +613,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the width of a slit or a hair'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the delay of a signal or a pulse'
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the true depth'
@@ -2377,6 +2395,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: an area
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the area of the cross-section of a body, the circle that faces the air
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the factor of a power law
@@ -2899,6 +2920,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2/01-why-measure
         meaning: the speed of the coil of a Kibble balance
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the speed of a body relative to the air
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the space velocity of a star relative to the Sun
@@ -3104,6 +3128,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the upper bound of a guess
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the drag factor of a body in F_D = b v^2, in kg/m
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the Wien displacement constant
@@ -3566,6 +3593,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # T1 chapter 6, Engines
+      - scope: T1/06-engines
+        meaning: the cutoff ratio of the Diesel cycle
       # F2 chapter 7, Correlation
       - scope: F2/07-correlation
         meaning: 'the density of the metal of a coin'
@@ -4458,6 +4488,9 @@ symbols:
     macro: 'v_t'
     meaning: the terminal speed of the ball
     volume: B1
+    local:
+      - scope: S14
+        meaning: the terminal speed, at which the drag balances the weight
   - latex: "v'"
     macro: "v'"
     meaning: the speed of the ball at the end of the bounce
@@ -5085,6 +5118,12 @@ symbols:
     local:
       - scope: S14
         meaning: the part of the weight across the slope, into it
+  # S14 Motion and Newton's Laws, chapter 11
+  - latex: 'F_D'
+    macro: 'F_D'
+    meaning: the drag force of the air on a body, against its velocity relative to the air
+    concept: drag-force-s14
+    volume: S14
   - latex: '\theta_\mathrm{max}'
     macro: '\theta_\mathrm{max}'
     meaning: 'the largest angle of turn by one Thomson atom'
@@ -5167,6 +5206,9 @@ symbols:
     meaning: 'the temperature at the centre'
     volume: A1
     local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the temperature of the cold reservoir
       - scope: B1
         meaning: the temperature at the centre of a piece of food
       # T1 chapter 5, Heat transfer
@@ -6179,6 +6221,36 @@ symbols:
     meaning: the molar heat capacity
     concept: molar-heat-capacity
     volume: T1
+  # T1 Thermal Physics, chapter 6
+  - latex: 'T_\mathrm{h}'
+    macro: 'T_\mathrm{h}'
+    meaning: the temperature of the hot reservoir
+    concept: heat-reservoir
+    volume: T1
+  - latex: 'Q_\mathrm{h}'
+    macro: 'Q_\mathrm{h}'
+    meaning: the heat from the hot reservoir in one cycle
+    concept: heat-engine
+    volume: T1
+  - latex: 'Q_\mathrm{c}'
+    macro: 'Q_\mathrm{c}'
+    meaning: the heat to the cold reservoir in one cycle
+    concept: heat-engine
+    volume: T1
+  - latex: 'W_\mathrm{out}'
+    macro: 'W_\mathrm{out}'
+    meaning: the work out in one cycle
+    concept: heat-engine
+    volume: T1
+  - latex: '\eta_\mathrm{C}'
+    macro: '\eta_\mathrm{C}'
+    meaning: the Carnot efficiency
+    concept: carnot-efficiency
+    volume: T1
+  - latex: '\eta_\mathrm{CA}'
+    macro: '\eta_\mathrm{CA}'
+    meaning: the Curzon-Ahlborn efficiency
+    volume: T1
   # A1 Astronomy, chapter 7
   - latex: 'F_\oplus'
     macro: 'F_\oplus'
@@ -6273,6 +6345,14 @@ symbols:
   - latex: 'Y(s)'
     macro: 'Y(s)'
     meaning: 'the transform of the output $y(t)$'
+    volume: F4
+  - latex: 'Z(s)'
+    macro: 'Z(s)'
+    meaning: 'the impedance'
+    volume: F4
+  - latex: 'I(s)'
+    macro: 'I(s)'
+    meaning: 'the transform of a current'
     volume: F4
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
   - latex: '\sigma_\text{max}'

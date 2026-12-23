@@ -1,7 +1,7 @@
 ---
 title: Bề mặt và bên trong
 source: content/B1-physics-of-everyday-things/06-cooking/04-cok-surface.md
-source_hash: "7be72dab"
+source_hash: "11e033b0"
 translator: agent
 reviewed_by: ""
 ---
@@ -73,7 +73,7 @@ Một tách chứa $\qty{0.25}{kg}$ trà ở $\qty{90}{°C}$ trong căn phòng �
 
 *Lời giải.* Coi sữa có nhiệt dung như trà, nên hỗn hợp có nhiệt độ $(m_1 T_1 + m_2 T_2)/(m_1 + m_2)$. Với cùng một bề mặt, hằng số thời gian tăng theo khối lượng, nếu bỏ qua nhiệt dung của chính cái tách. Vì vậy hỗn hợp có $\tau = \qty{25}{min} \times 0{,}275/0{,}25 = \qty{27.5}{min}$. Khi cho sữa trước, trà bắt đầu ở $(0{,}25 \times 90 + 0{,}025 \times 5)/0{,}275 = \qty{82.27}{°C}$. Trong 10 phút, hiệu nhiệt độ với căn phòng giảm theo hệ số $e^{-10/27{,}5} = 0{,}6951$, nên trà kết thúc ở $\qty{20}{°C} + \qty{62.27}{K} \times 0{,}6951 = \qty{63.29}{°C}$. Khi cho sữa sau, hiệu nhiệt độ giảm theo hệ số $e^{-10/25} = 0{,}6703$. Trà đạt $\qty{20}{°C} + \qty{70}{K} \times 0{,}6703 = \qty{66.92}{°C}$, và sữa đưa nó về $(0{,}25 \times 66{,}92 + 0{,}025 \times 5)/0{,}275 = \qty{61.29}{°C}$.
 
-*Kiểm tra.* Cho sữa sau làm trà nguội hơn $\qty{2.0}{K}$. Hai nguyên nhân cùng chiều: trà nóng hơn thì mất nhiệt nhanh hơn, và khối lượng nhỏ hơn thì nguội nhanh hơn. Nguyên nhân thứ hai lớn hơn. Nếu cả hai cùng có $\tau = \qty{25}{min}$, cho sữa trước sẽ kết thúc ở $\qty{61.74}{°C}$, nên chỉ $\qty{0.45}{K}$ trong $\qty{2.0}{K}$ đến từ nguyên nhân thứ nhất.
+*Kiểm tra.* Cho sữa sau làm trà nguội hơn $\qty{2.0}{K}$. Hai nguyên nhân cùng chiều: trà nóng hơn thì mất nhiệt nhanh hơn, và khối lượng nhỏ hơn thì nguội nhanh hơn. Nguyên nhân thứ hai lớn hơn. Nếu cả hai cùng có $\tau = \qty{25}{min}$, cho sữa trước sẽ kết thúc ở $\qty{61.74}{°C}$, nên chỉ $\qty{0.45}{K}$ trong $\qty{2.0}{K}$ đến từ nguyên nhân thứ nhất. @fig:cok-tea vẽ hai cách này.
 :::
 
 ::: figure fig:cok-tea {fig=b1-06-tea width=0.8}

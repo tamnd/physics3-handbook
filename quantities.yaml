@@ -4799,6 +4799,56 @@
   unit: 1
   home: T1
 
+- symbol: 'T_\mathrm{h}'
+  name: temperature of the hot reservoir
+  dim: Θ
+  unit: K
+  home: T1
+- symbol: 'T_\mathrm{c}'
+  name: temperature of the cold reservoir
+  dim: Θ
+  unit: K
+  home: T1
+- symbol: 'Q_\mathrm{h}'
+  name: heat from the hot reservoir in one cycle
+  dim: M L^2 T^-2
+  unit: J
+  home: T1
+- symbol: 'Q_\mathrm{c}'
+  name: heat to the cold reservoir in one cycle
+  dim: M L^2 T^-2
+  unit: J
+  home: T1
+- symbol: 'W_\mathrm{out}'
+  name: work out of an engine in one cycle
+  dim: M L^2 T^-2
+  unit: J
+  home: T1
+- symbol: '\eta'
+  name: thermal efficiency of an engine
+  dim: 1
+  unit: 1
+  home: T1
+- symbol: r
+  name: compression ratio of an engine
+  dim: 1
+  unit: 1
+  home: T1/06-engines
+- symbol: '\rho'
+  name: cutoff ratio of the Diesel cycle
+  dim: 1
+  unit: 1
+  home: T1/06-engines
+- symbol: '\eta_\mathrm{C}'
+  name: Carnot efficiency
+  dim: 1
+  unit: 1
+  home: T1
+- symbol: '\eta_\mathrm{CA}'
+  name: Curzon-Ahlborn efficiency
+  dim: 1
+  unit: 1
+  home: T1
 # T1 chapter 1, Temperature
 - symbol: X
   name: thermometric property, as a number in its own unit
@@ -5364,6 +5414,46 @@
   name: initial voltage
   dim: M L^2 T^-3 I^-1
   unit: V
+  home: F4/05-laplace
+- symbol: d
+  name: delay of a signal
+  dim: T
+  unit: s
+  home: F4/05-laplace
+- symbol: T
+  name: length of a pulse
+  dim: T
+  unit: s
+  home: F4/05-laplace
+- symbol: Z
+  name: impedance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: F4/05-laplace
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: F4/05-laplace
+- symbol: 'R_\mathrm{c}'
+  name: critical resistance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: F4/05-laplace
+- symbol: Q
+  name: quality factor of a resonant circuit
+  dim: 1
+  unit: 1
+  home: F4/05-laplace
+- symbol: '\Lambda'
+  name: logarithmic decrement
+  dim: 1
+  unit: 1
+  home: F4/05-laplace
+- symbol: 'T_\mathrm{d}'
+  name: period of a damped oscillator
+  dim: T
+  unit: s
   home: F4/05-laplace
 - symbol: \phi
   name: lean angle of a bicycle
