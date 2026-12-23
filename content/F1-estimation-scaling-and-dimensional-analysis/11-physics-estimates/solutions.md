@@ -231,11 +231,11 @@ With $g = GM/R^{2}$, this is $\rho g h R/(R + h)$.
 :::
 
 ::: solution exr:phe-stairs
-(a) The height is $20 \times \qty{0.17}{m} = \qty{3.4}{m}$. The work is $60 \times 9.81 \times 3.4\ \unit{J} = \qty{2000}{J}$, and the power is $\qty{2000}{J}/\qty{6}{s} = \qty{334}{W}$.
+(a) The height is $20 \times \qty{0.17}{m} = \qty{3.4}{m}$. The work is $60 \times 9.81 \times 3.4\ \unit{J} = \qty{2000}{J}$, and the power is $\qty{2000}{J}/\qty{6}{s} = \qty{333}{W}$.
 
 (b) @fig:phe-power gives $250 + 20000/(6 + 15)\ \unit{W} = \qty{1200}{W}$ at 6 s. The person may not run at full effort. The legs also lift and swing in each step, and the body moves forward, so the muscles do more work than $mgh$. The model is also for a bicycle, not for a stair.
 
-(c) With a quarter of the energy of food as work, the food gives $\qty{334}{W}/0.25 = \qty{1.3}{kW}$.
+(c) With a quarter of the energy of food as work, the food gives $\qty{333}{W}/0.25 = \qty{1.3}{kW}$.
 :::
 
 ::: answer exr:phe-brakes

@@ -332,7 +332,7 @@ M_H1, M_HE4, U_MEV = 1.00782503, 4.00260325, 931.49410
 Q_FUSION = (4 * M_H1 - M_HE4) * U_MEV              # MeV
 E_FUSION = Q_FUSION * MEV / (4 * M_H1 * M_U)
 E_MC2 = C_LIGHT**2
-assert round(E_FISSION / 1e13, 1) == 8.2 and round(Q_FUSION, 1) == 26.7 and round(E_FUSION / 1e14, 2) == 6.39
+assert round(E_FISSION / 1e13, 1) == 8.2 and round(Q_FUSION, 1) == 26.7 and round(E_FUSION / 1e14, 2) == 6.40
 assert round(100 * E_FUSION / E_MC2, 2) == 0.71 and round(E_FISSION / E_PETROL / 1e6, 1) == 1.9
 
 # the rungs of the ladder of energy per kilogram, J/kg: (key, name)
@@ -412,7 +412,7 @@ assert round(GAMMA_ALC, 4) == 0.0233 and round(GAMMA_ALC_SE, 4) == 0.0003
 # exr:phe-stairs, exr:phe-chocolate, exr:phe-brakes, exr:phe-sun-mass, exr:phe-kelvin
 STAIR_M, STAIR_N, STAIR_H, STAIR_T = 60.0, 20, 0.17, 6.0
 P_STAIRS = STAIR_M * G_N * STAIR_N * STAIR_H / STAIR_T
-assert round(P_STAIRS) == 334 and round(power_model(STAIR_T)) == 1202
+assert round(P_STAIRS) == 333 and round(power_model(STAIR_T)) == 1202
 H_CHOC = 0.25 * 2200e3 / (70 * G_N)
 assert round(H_CHOC) == 801
 DT_BRAKES = E_CAR / (4 * 6 * 450)
