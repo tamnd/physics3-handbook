@@ -1,0 +1,11 @@
+# The labels of figs/F2/f2-11-validation.py in Vietnamese.
+'$\text{law}$': '$\text{luật}$'
+'$\text{simulation}$': '$\text{mô phỏng}$'
+'$\text{two resistors}$': '$\text{hai điện trở}$'
+'$\text{four equal rectangles}$': '$\text{bốn phân bố chữ nhật bằng nhau}$'
+'$\text{one wide rectangle}$': '$\text{một phân bố chữ nhật rộng}$'
+'$\text{tower, } 30^\circ$': '$\text{tháp, } 30^\circ$'
+'$\text{tower, } 60^\circ$': '$\text{tháp, } 60^\circ$'
+'$\text{tower, } 80^\circ$': '$\text{tháp, } 80^\circ$'
+'$\text{pendulum}$': '$\text{con lắc}$'
+'Two panels. (a) A histogram of y from -30 to 30, drawn as a density from 0 to 0.045: flat at about 0.029 from about -12 to 12, with sloping flanks down to zero near -22 and 22. A bell curve over it peaks higher, at 0.039, and reaches out further. Under the plot, two horizontal bars: law, from -19.89 to 19.89, and simulation, from -17.00 to 17.03. (b) Seven rows of dots on a logarithmic scale from 0.1 to 100, with a dashed vertical line at 1, each dot with its value: two resistors 9.7; four equal rectangles 0.93, the only dot left of the line; one wide rectangle 5.8; tower, 30 degrees 1.9; tower, 60 degrees 16; tower, 80 degrees 54; pendulum 1.8.': 'Hai hình. (a) Một biểu đồ tần suất của y từ -30 đến 30, vẽ dưới dạng mật độ từ 0 đến 0,045: phẳng ở khoảng 0,029 từ khoảng -12 đến 12, với hai sườn dốc xuống không gần -22 và 22. Một đường cong hình chuông phủ lên có đỉnh cao hơn, 0,039, và vươn ra xa hơn. Bên dưới đồ thị có hai thanh nằm ngang: luật, từ -19,89 đến 19,89, và mô phỏng, từ -17,00 đến 17,03. (b) Bảy hàng chấm trên thang logarit từ 0,1 đến 100, với một đường thẳng đứng nét đứt tại 1, mỗi chấm ghi giá trị của nó: hai điện trở 9,7; bốn phân bố chữ nhật bằng nhau 0,93, chấm duy nhất bên trái đường; một phân bố chữ nhật rộng 5,8; tháp, 30 độ 1,9; tháp, 60 độ 16; tháp, 80 độ 54; con lắc 1,8.'

@@ -339,13 +339,6 @@
     vi: hiệu ứng nhà kính
   home: B2/03-the-greenhouse-effect
   prerequisites: [albedo, temperature]
-- id: coefficient-of-performance
-  term:
-    en: coefficient of performance
-  forms:
-    en: [coefficients of performance]
-  home: B2/05-heat-pumps-and-buildings
-  prerequisites: [heat, work]
 - id: betz-limit
   term:
     en: Betz limit

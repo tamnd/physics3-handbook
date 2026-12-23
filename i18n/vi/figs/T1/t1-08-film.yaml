@@ -1,0 +1,10 @@
+# The labels of figs/T1/t1-08-film.py in Vietnamese.
+'time': 'thời gian'
+'$20.0\,^\circ\mathrm{C}$': '$20{,}0\,^\circ\mathrm{C}$'
+'$16.0\,^\circ\mathrm{C}$': '$16{,}0\,^\circ\mathrm{C}$'
+'$12.3\,^\circ\mathrm{C}$': '$12{,}3\,^\circ\mathrm{C}$'
+'$8.9\,^\circ\mathrm{C}$': '$8{,}9\,^\circ\mathrm{C}$'
+'$+0.70\,\mathrm{J/K}$': '$+0{,}70\,\mathrm{J/K}$'
+'$+1.24\,\mathrm{J/K}$': '$+1{,}24\,\mathrm{J/K}$'
+'$+1.65\,\mathrm{J/K}$': '$+1{,}65\,\mathrm{J/K}$'
+'Four frames of a film, side by side, each with a glass of water. In the first a whole ice cube floats in water at 20.0 degrees Celsius. In the second the cube is smaller and the water is at 16.0 degrees, in the third smaller still at 12.3 degrees, and in the last it has gone and the water is at 8.9 degrees. Under the frames stands the entropy gained: 0, 0.70, 1.24 and 1.65 joules per kelvin. An arrow below runs from left to right.': 'Bốn khung hình của một đoạn phim đặt cạnh nhau, khung nào cũng có một cốc nước. Ở khung đầu, một viên nước đá còn nguyên nổi trong nước ở 20,0 độ C. Ở khung thứ hai, viên đá nhỏ hơn và nước ở 16,0 độ; ở khung thứ ba, viên đá nhỏ hơn nữa và nước ở 12,3 độ; ở khung cuối, đá đã tan hết và nước ở 8,9 độ. Dưới mỗi khung là entropy được thêm: 0; 0,70; 1,24 và 1,65 jun trên kelvin. Bên dưới có một mũi tên chạy từ trái sang phải.'
