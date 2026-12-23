@@ -10,7 +10,7 @@ In the Central Cemetery of Vienna stands a gravestone with an equation on it. Be
 
 On the left stands the entropy. You know it from Chapter 8 as a sum of heats, each divided by its temperature. You have measured it with ice, a scale and a thermometer. On the right stands a letter from the German word *Wahrscheinlichkeit*, which means probability. It is a plain number, the result of counting. What is there to count in a cup of water? And how can the answer have anything to do with heat?
 
-Boltzmann's reply was that heat hides something. When you know the pressure, the volume and the temperature of a gas, you know very little about its molecules. They could be in this place or in that one, fast or slow, in more ways than anyone could write down. The entropy tells how many ways there are. In 1877 he worked this out for a gas [@boltzmann1877], at a time when many good physicists doubted that molecules exist at all.
+Boltzmann's reply was that heat hides something. When you know the pressure, the volume and the temperature of a gas, you know almost nothing about its molecules. They could be in this place or in that one, fast or slow, in more ways than anyone could write down. The entropy tells how many ways there are. In 1877 he worked this out for a gas [@boltzmann1877], at a time when many good physicists doubted that molecules exist at all.
 
 This chapter takes the count seriously. It begins with coins, because coins can be counted by hand. Then it counts the ways to share energy in a solid, and temperature comes out of the count. The third section turns to the gas in your room and asks how many of its molecules are fast. That question has an exact answer, and in 1955 two physicists in New York checked it with a spinning drum and a beam of atoms.
 

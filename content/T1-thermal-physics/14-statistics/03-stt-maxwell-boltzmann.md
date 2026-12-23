@@ -51,9 +51,9 @@ $$ f(v) = 4\pi \left(\frac{m}{2\pi k_\mathrm{B}T}\right)^{3/2} v^2\,e^{-mv^2/(2k
 This is the **Maxwell-Boltzmann distribution** of the speeds. The unit of $f$ is \unit{s/m}.
 :::
 
-Maxwell found it in 1860, long before anyone could test it [@maxwell1860]. Volume F3 reaches the same formula from three normal distributions, one for each direction. The two factors of $v$ pull against each other. There are few ways to be slow, because a small shell has little room. There are few ways to be very fast, because speed is expensive. In between is the peak.
+Maxwell found it in 1860, long before anyone could test it [@maxwell1860]. Volume F3 reaches the same formula from three normal distributions, one for each direction. The two factors of $v$ pull against each other. There are few ways to be slow, because a small shell has little room. There are few ways to be fast, because speed is expensive. In between is the peak.
 
-The curve holds for any gas that obeys classical mechanics, thin or dense, and even for a liquid. The forces between the molecules change where they are, but not how fast they are. It fails for very light particles in the cold, where quantum physics takes over.
+The curve holds for any gas that obeys classical mechanics, thin or dense, and even for a liquid. The forces between the molecules change where they are, but not how fast they are. It fails for light particles in deep cold, where quantum physics takes over.
 
 Heat the gas, and the curve gets lower and wider (@fig:stt-temperatures). The area below it stays 1, because every molecule must have some speed.
 
@@ -71,7 +71,7 @@ The curve leans to one side, so there is more than one typical speed.
 *Mean.* The mean is $\int_0^\infty v f(v)\,\mathrm{d}v = 4\pi(a/\pi)^{3/2}\int_0^\infty v^3e^{-av^2}\,\mathrm{d}v$. The last integral is $1/(2a^2)$, by parts after putting $w = v^2$. The mean is then $2/\sqrt{\pi a}$.
 
 *Root-mean-square.* From @eq:gas-mean-energy we already have $\overline{v^2} = 3k_\mathrm{B}T/m$. Together,
-$$ v_\mathrm{p} = \sqrt{\frac{2k_\mathrm{B}T}{m}} , \qquad \bar v = \sqrt{\frac{8k_\mathrm{B}T}{\pi m}} , \qquad v_\mathrm{rms} = \sqrt{\frac{3k_\mathrm{B}T}{m}} . $$ {#eq:stt-three-speeds}
+$$ v_\mathrm{p} = \sqrt{\frac{2k_\mathrm{B}T}{m}} , \qquad \bar{v} = \sqrt{\frac{8k_\mathrm{B}T}{\pi m}} , \qquad v_\mathrm{rms} = \sqrt{\frac{3k_\mathrm{B}T}{m}} . $$ {#eq:stt-three-speeds}
 :::
 
 They stand in the fixed ratio $1 : 1.128 : 1.225$, whatever the gas and the temperature. The few fast molecules pull the mean above the peak, and squaring counts them even more. The mean speed lies 8 % below $v_\mathrm{rms}$, as Chapter 2 promised.
@@ -81,7 +81,7 @@ Find the three speeds for nitrogen, $M = \qty{28.01}{g/mol}$, at \qty{300}{K}.
 
 *Solve.* With $k_\mathrm{B}/m = R/M$,
 $$ v_\mathrm{p} = \sqrt{\frac{2 \times 8.314 \times 300}{0.02801}} = \qty{422}{m/s} . $$
-Then $\bar v = 1.128 \times 422 = \qty{476}{m/s}$ and $v_\mathrm{rms} = 1.225 \times 422 = \qty{517}{m/s}$.
+Then $\bar{v} = 1.128 \times 422 = \qty{476}{m/s}$ and $v_\mathrm{rms} = 1.225 \times 422 = \qty{517}{m/s}$.
 
 *Check.* The last one is the result of @ex:gas-rms-nitrogen. In @fig:stt-temperatures the peak of the middle curve lies at \qty{422}{m/s}.
 :::
@@ -90,7 +90,7 @@ Then $\bar v = 1.128 \times 422 = \qty{476}{m/s}$ and $v_\mathrm{rms} = 1.225 \t
 
 The fraction of the molecules that are faster than a speed $v$ is the area under the curve to the right of $v$. It depends only on the ratio $u = v/v_\mathrm{p}$:
 $$ F(u) = \operatorname{erfc}(u) + \frac{2u}{\sqrt\pi}\,e^{-u^2} . $$ {#eq:stt-tail}
-Here $\operatorname{erfc}$ is one minus the error function, which any program for calculations has. An exercise derives the formula. The table gives what we need.
+Here $\operatorname{erfc}$ is one minus the error function, which any program for calculations has. @exr:stt-tail-derive derives the formula. The table gives what we need.
 
 | $v/v_\mathrm{p}$ | 0.5 | 1 | 1.5 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -110,7 +110,7 @@ The equator of the Moon reaches about \qty{390}{K} near noon [@williams2017moon]
 *Check.* Both agree with the table: 1.33 lies between 1 and 1.5, and 4.95 just below 5.
 :::
 
-One hydrogen molecule in three is on its way out. The Moon could not keep hydrogen for a day. For nitrogen the fraction is tiny, but it is not zero, and each hit on the hot ground gives a molecule a new speed and a new chance. Heat is also not the only thief. Sunlight breaks molecules apart, and the wind of particles from the Sun carries them off.
+One hydrogen molecule in three is fast enough to leave, and the next bounce off the hot ground makes a new third. The Moon cannot keep hydrogen. For nitrogen the fraction is tiny, but it is not zero, and each bounce gives a molecule a new speed and a new chance. Heat is also not the only thief. Sunlight breaks molecules apart, and the wind of particles from the Sun carries them off.
 
 Now the promise of Chapter 2. High above the Earth the gas is at about \qty{1000}{K}, and one must have \qty{11.2}{km/s} to leave. An atom of hydrogen has $v_\mathrm{p} = \qty{4.06}{km/s}$ there, so $u = 2.76$. That is a fraction of 0.0016, one atom in 600, and the hydrogen drains away. A molecule of nitrogen has $u = 14.5$ and a fraction near $10^{-91}$. There are not enough molecules on Earth to have a single one of that speed. The two gases differ in their typical speeds by a factor of 5. In the tail of the curve that small factor decides between leaving and staying for good.
 

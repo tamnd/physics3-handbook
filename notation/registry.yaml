@@ -34,6 +34,9 @@ symbols:
       # T1 chapter 9, Fridges and heat pumps
       - scope: T1/09-fridges-and-heat-pumps
         meaning: the heat for each kilogram of a steady flow
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the number of quanta in a solid'
   - latex: 'Q'
     meaning: electric charge
     concept: electric-charge
@@ -157,6 +160,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the number of steps'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the number of coins, of molecules or of oscillators'
   - latex: '\eta'
     meaning: the viscosity of a fluid
     volume: E1
@@ -312,6 +318,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the number of shapes of a chain'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the multiplicity, the number of microstates of a macrostate'
   - latex: 'q_\text{enc}'
     macro: 'q_\text{enc}'
     meaning: the charge enclosed by a closed surface
@@ -1068,6 +1077,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the mass of the bucket and its water in the lab
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the mass of a molecule'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -1172,6 +1184,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the slope of the line on log scales'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the number of coins that show heads'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -1397,6 +1412,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the amount per unit length, or the speed of the air'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'a speed in units of the most likely speed'
   - latex: '\mathbf{S}'
     macro: '\mathbf{S}'
     meaning: the Poynting vector
@@ -1570,6 +1588,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the standard deviation of the cloud'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the standard deviation of the number of heads'
   - latex: 'N_\text{p}'
     macro: 'N_\text{p}'
     meaning: the number of turns of the primary coil of a transformer
@@ -2042,6 +2063,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the slope of the pitch against the square root of the tension
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the surplus of heads over one half'
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -2297,6 +2321,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the number of phases in the phase rule'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the chance of a macrostate or of a microstate'
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -3030,6 +3057,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the sum of the squares of the residuals'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the entropy, $k_\mathrm{B}\ln\Omega$'
   - latex: 'x_0'
     macro: 'x_0'
     meaning: the position at t = 0
@@ -3102,6 +3132,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: the Young modulus of a wire
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the energy of one molecule'
   - latex: '\langle g \rangle'
     macro: '\langle g \rangle'
     meaning: the mean of g over one period
@@ -3987,6 +4020,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the efficiency of a counter'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'one quantum of energy'
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -4734,6 +4770,9 @@ symbols:
       # B1 chapter 9, Music
       - scope: B1/09-music
         meaning: how far the plug is pushed in
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'a quantum of energy in units of $k_\mathrm{B}T$'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -4939,6 +4978,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the tension of a rubber band'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the distribution of the speeds'
   # E1 Electricity and Magnetism, chapter 6
   - latex: '\mathbf{v}_\mathrm{d}'
     macro: '\mathbf{v}_\mathrm{d}'
@@ -5760,6 +5802,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the number of free variables in the phase rule'
+      # T1 chapter 14, A first look at statistics
+      - scope: T1/14-statistics
+        meaning: 'the fraction of the molecules that are faster than a speed'
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -7851,6 +7896,22 @@ symbols:
   - latex: 'W_\mathrm{av}'
     macro: 'W_\mathrm{av}'
     meaning: 'the available work'
+    volume: T1
+  - latex: 'v_\mathrm{p}'
+    macro: 'v_\mathrm{p}'
+    meaning: 'the most likely speed of a molecule'
+    volume: T1
+  - latex: 'q_\mathrm{A}'
+    macro: 'q_\mathrm{A}'
+    meaning: 'the number of quanta in solid A'
+    volume: T1
+  - latex: '\Omega_\mathrm{A}'
+    macro: '\Omega_\mathrm{A}'
+    meaning: 'the multiplicity of solid A'
+    volume: T1
+  - latex: '\Omega_\mathrm{B}'
+    macro: '\Omega_\mathrm{B}'
+    meaning: 'the multiplicity of solid B'
     volume: T1
   - latex: 'T_\mathrm{B}'
     macro: 'T_\mathrm{B}'

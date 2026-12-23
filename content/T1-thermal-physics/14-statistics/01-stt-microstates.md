@@ -6,7 +6,7 @@ Shake four coins in a cup and tip them out on the table. Do it a few dozen times
 
 ## Four coins
 
-Each coin can land in two ways, so four coins can land in $2 \times 2 \times 2 \times 2 = 16$ ways. @fig:stt-four-coins shows them all, sorted by the number of heads. One of them has four heads. Six of them have two. Nothing prefers two heads. There are simply more ways to get there.
+Each coin can land in two ways, so four coins can land in $2 \times 2 \times 2 \times 2 = 16$ ways. @fig:stt-four-coins shows them all, sorted by the number of heads. One of them has four heads. Six of them have two. Nothing prefers two heads. There are more ways to get there, and that is all.
 
 ::: figure fig:stt-four-coins {fig=t1-14-four-coins width=0.85}
 The 16 ways in which four coins can land, one row of four circles for each way. A filled circle is a head. The columns are sorted by the number of heads $n$, and the number below each column counts its rows.
@@ -60,8 +60,8 @@ so $P = 1.009 \times 10^{29}/(1.268 \times 10^{30}) = 0.0796$. About one throw i
 The chance of each share of heads for (a) 4, (b) 20 and (c) 100 coins. Each graph is scaled to its own highest bar. With more coins the likely shares crowd around one half.
 :::
 
-How fast does the peak get narrow? @der:mxr-chain has done the work already. Its links point right or left, as our coins show heads or tails. Write $n = N/2 + m$, so that $m$ is the surplus of heads over one half. Then for a large $N$
-$$ \Omega \approx \Omega_\mathrm{max}\, e^{-2m^2/N} . $$ {#eq:stt-bell}
+How fast does the peak get narrow? @der:mxr-chain has done the work already. Its links point right or left, as our coins show heads or tails. Write $n = N/2 + s$, so that $s$ is the surplus of heads over one half. Then for a large $N$
+$$ \Omega \approx \Omega_\mathrm{max}\, e^{-2s^2/N} . $$ {#eq:stt-bell}
 This is a bell curve, the *normal distribution* of statistics. Its standard deviation is
 $$ \sigma = \tfrac12\sqrt{N} , \qquad \frac{\sigma}{N} = \frac{1}{2\sqrt{N}} . $$ {#eq:stt-width}
 The width grows with $N$, but only as its square root. So as a share of all the coins it shrinks. For 100 coins it is 5 %, for ten thousand coins it is 0.5 %, and for a million coins 0.05 %.
@@ -71,9 +71,9 @@ A gas has far more parts than that. Take the air of one breath, about $10^{22}$ 
 ::: example ex:stt-one-percent (A surplus of one per cent)
 How likely is it that the left half of a bottle with $N = 10^{22}$ molecules holds 1 % more of them than it should?
 
-*Solve.* It should hold $N/2$, so the surplus is $m = 0.01 \times N/2 = 0.005N$. By @eq:stt-bell the chance is smaller than that of the even split by the factor
-$$ e^{-2m^2/N} = e^{-5 \times 10^{-5} N} = e^{-5 \times 10^{17}} = 10^{-2.2 \times 10^{17}} . $$
-*Check.* Compare it with 100 coins and the same 1 %. That is $m = 0.5$, less than one coin, and the factor is $e^{-0.005}$. A small number of molecules crowds together all the time. A large number never does. The physics of one molecule is the same in both.
+*Solve.* It should hold $N/2$, so the surplus is $s = 0.01 \times N/2 = 0.005N$. By @eq:stt-bell the chance is smaller than that of the even split by the factor
+$$ e^{-2s^2/N} = e^{-5 \times 10^{-5} N} = e^{-5 \times 10^{17}} = 10^{-2.2 \times 10^{17}} . $$
+*Check.* Compare it with 100 coins and the same 1 %. That is $s = 0.5$, less than one coin, and the factor is $e^{-0.005}$. A small number of molecules crowds together all the time. A large number never does. The physics of one molecule is the same in both.
 :::
 
 ## The way forward

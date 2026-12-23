@@ -16,7 +16,7 @@ where $k_\mathrm{B} = \qty{1.381e-23}{J/K}$ is the Boltzmann constant.
 
 Is this the same entropy that Clausius found from heat? Try it on a case where you know the answer. Let a gas of $N$ molecules double its volume at a fixed temperature. Each molecule now has twice as many places to be. For one molecule the ways double, for two molecules they grow four times, and for all $N$ they grow by the factor $2^N$. So
 $$ \Delta S = k_\mathrm{B} \ln 2^N = N k_\mathrm{B} \ln 2 = nR \ln 2 , $$ {#eq:stt-doubling}
-since $Nk_\mathrm{B} = nR$. For one mole that is \qty{5.76}{J/K}, the very number that @ex:ent-doubling found from a heat and a temperature. No heat was in this count, and no temperature either. This agreement also fixes the constant. With any other number in front of the logarithm, the two entropies would not match.
+since $Nk_\mathrm{B} = nR$. For one mole that is \qty{5.76}{J/K}, the same number that @ex:ent-doubling found from a heat and a temperature. No heat was in this count, and no temperature either. This agreement also fixes the constant. With any other number in front of the logarithm, the two entropies would not match.
 
 The new definition does one thing that the old one could not. Clausius could only find changes of the entropy. Boltzmann's formula has a zero: when a system has a single microstate, $\Omega = 1$ and $S = 0$. This gives absolute zero its meaning. As a body gets colder, it has less energy to share out, and so fewer ways to share it. At absolute zero it is in its state of lowest energy, and if there is only one such state, nothing is left to count. That is the *third law of thermodynamics*.
 
@@ -90,7 +90,7 @@ The second form is the first one solved for $q/N$, the mean number of quanta in 
 
 In a warm solid there are many quanta for each oscillator. Then $N/q$ is small, $\ln(1 + N/q) \approx N/q$, and $U = q\varepsilon = Nk_\mathrm{B}T$. The step $\varepsilon$ has dropped out. An atom can swing along three directions, so it counts as three oscillators, and one mole has $U = 3RT$. Its heat capacity is $3R = \qty{24.9}{J/(mol.K)}$. This is the law of Dulong and Petit (@law:cal-dulong-petit), which Chapter 4 could only read off from thirteen elements. We have got it by counting.
 
-In the cold, $k_\mathrm{B}T$ is smaller than one step, and most oscillators have no quantum at all. The solid can then hardly take in heat, and its heat capacity falls toward zero. @fig:cal-cold-solids showed this fall without a reason. Now you have the reason: energy comes in steps, and in the cold the first step is too high.
+In the cold, $k_\mathrm{B}T$ is smaller than one step, and most oscillators have no quantum at all. The solid can then hardly take in heat, and its heat capacity falls toward zero. This is the fall of copper in @fig:cal-cold-solids, and Chapter 4 could only say that classical physics has no reason for it. Here is the reason: energy comes in steps, and in the cold the first step is too high. Einstein found it in 1907 [@einstein1907].
 
 ::: check chk:stt-boltzmann-entropy
 1. System 1 has 5 microstates and system 2 has 8. How many have the two together? Show that their entropies add.
