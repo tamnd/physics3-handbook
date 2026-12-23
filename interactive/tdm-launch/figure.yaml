@@ -1,0 +1,71 @@
+# S14, chapter 5, fig:tdm-parabola (sec:tdm-horizontal-launch). The path of a ball launched horizontally from the edge
+# of a table, drawn to scale with a dot every 0.05 s. The reader sets the launch speed v and the height h of the
+# table. The time in the air t = sqrt(2h/g) depends only on the height, and the range is R = v t. The grey dashed
+# curve is the path of ex:tdm-table-ball, 1.5 m/s from 0.80 m, which are the start values.
+inputs:
+  - key: v
+    label:
+      en: "Launch speed, <var>v</var> (m/s)"
+      vi: "Tốc độ ném, <var>v</var> (m/s)"
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 1.5
+  - key: h
+    label:
+      en: "Height of the table, <var>h</var> (m)"
+      vi: "Chiều cao của bàn, <var>h</var> (m)"
+    min: 0.2
+    max: 1.6
+    step: 0.05
+    start: 0.8
+readout:
+  - key: t
+    label:
+      en: "Time in the air, <var>t</var>"
+      vi: "Thời gian bay, <var>t</var>"
+    unit: "s"
+    digits: 3
+  - key: R
+    label:
+      en: "Range, <var>R</var>"
+      vi: "Tầm xa, <var>R</var>"
+    unit: "m"
+    digits: 2
+  - key: vl
+    label:
+      en: "Speed at landing"
+      vi: "Tốc độ khi chạm sàn"
+    unit: "m/s"
+    digits: 2
+say:
+  example:
+    en: "This is the ball of the example. It falls 0.80 m in {t} s and lands {R} m across, at the speed {vl} m/s."
+    vi: "Đây là quả bóng của ví dụ. Nó rơi 0,80 m trong {t} s và chạm sàn cách {R} m theo chiều ngang, với tốc độ {vl} m/s."
+  same-height:
+    en: "The table has the same height, so the time in the air is still {t} s. The range is proportional to the launch speed: {vv} m/s gives {R} m."
+    vi: "Bàn vẫn cao như cũ, nên thời gian bay vẫn là {t} s. Tầm xa tỉ lệ với tốc độ ném: {vv} m/s cho {R} m."
+  same-speed:
+    en: "A higher table gives a longer time in the air, {t} s, and so a longer range, {R} m. Four times the height gives twice the range."
+    vi: "Bàn cao hơn cho thời gian bay dài hơn, {t} s, nên tầm xa lớn hơn, {R} m. Chiều cao gấp bốn lần cho tầm xa gấp đôi."
+  other:
+    en: "The height sets the time in the air, {t} s. In this time the ball moves across at {vv} m/s, so it lands {R} m from the table."
+    vi: "Chiều cao quyết định thời gian bay, {t} s. Trong thời gian đó quả bóng đi theo chiều ngang với {vv} m/s, nên nó chạm sàn cách bàn {R} m."
+# The values, from python3: t = sqrt(2 h / 9.81), R = v t and the speed at landing sqrt(v^2 + 2 g h). The say is
+# example at 1.5 m/s and 0.80 m; else same-height at 0.80 m; else same-speed at 1.5 m/s; else other.
+checks:
+  # the start values: ex:tdm-table-ball, 0.404 s and 0.61 m; ex:tdm-landing-velocity, 4.24 m/s
+  - in: {}
+    out: {t: 0.4038550218769218, R: 0.6057825328153827, vl: 4.236271945944925, say: example}
+  # twice the speed, twice the range, the same time
+  - in: {v: 3}
+    out: {t: 0.4038550218769218, R: 1.2115650656307655, vl: 4.969507017803678, say: same-height}
+  # four times the height (0.20 m to 0.80 m) gives twice the range
+  - in: {h: 0.2}
+    out: {t: 0.2019275109384609, R: 0.3028912664076914, say: same-speed}
+  - in: {h: 1.6}
+    out: {t: 0.5711372491708258, R: 0.8567058737562386, say: same-speed}
+  - in: {v: 0.5, h: 1.2}
+    out: {t: 0.4946193668294979, R: 0.24730968341474896, say: other}
+  - in: {v: 2.5, h: 0.45}
+    out: {t: 0.3028912664076913, R: 0.7572281660192283, say: other}
