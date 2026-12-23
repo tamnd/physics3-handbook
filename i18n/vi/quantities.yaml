@@ -688,6 +688,12 @@ equivalent dose: liều tương đương
 radiation weighting factor: trọng số bức xạ
 ratio of lead-206 to lead-204 at the start: tỉ số chì 206 trên chì 204 lúc ban đầu
 ratio of lead-207 to lead-204 at the start: tỉ số chì 207 trên chì 204 lúc ban đầu
+mean number of counts in an interval of a record: số đếm trung bình trong một khoảng của bản ghi
+efficiency of a counter: hiệu suất của máy đếm
+count rate of the background: tốc độ đếm của phông
+count rate of the salt with the background: tốc độ đếm của muối cùng phông
+counted rate of a counter with a dead time: tốc độ đếm được của máy đếm có thời gian chết
+activity per gram of potassium chloride: độ phóng xạ trên mỗi gam kali clorua
 # F1 chapter 1, Fermi problems
 number that an estimate counts: số mà một ước lượng đếm
 number of people of a city or an area: số người của một thành phố hay một vùng

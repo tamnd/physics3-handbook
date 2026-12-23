@@ -4837,6 +4837,36 @@
   dim: 1
   unit: 1
   home: Q1/07-radioactivity
+- symbol: '\bar{n}'
+  name: mean number of counts in an interval of a record
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: '\varepsilon'
+  name: efficiency of a counter
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: 'R_\mathrm{b}'
+  name: count rate of the background
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: 'R_\mathrm{s}'
+  name: count rate of the salt with the background
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: 'R_\mathrm{c}'
+  name: counted rate of a counter with a dead time
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: 'A_\mathrm{KCl}'
+  name: activity per gram of potassium chloride
+  dim: M^-1 T^-1
+  unit: Bq/kg
+  home: Q1/07-radioactivity
 
 # T1 Thermal Physics
 - symbol: T
