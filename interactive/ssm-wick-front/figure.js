@@ -6,7 +6,7 @@
    at the time of the reader, and a smaller ring the root law at that time. At the start values, 4 minutes and
    12 cm, the graph is the still picture with the rings near 6 cm. */
 phbFigure("ssm-wick-front", (function () {
-  var W = 400, H = 232, X0 = 46, X1 = 384, YT = 20, YB = 188, TMAX = 3600, HMAX = 16;
+  var W = 400, H = 232, X0 = 46, X1 = 380, YT = 20, YB = 188, TMAX = 3600, HMAX = 16;
   function tau(hj) { return 1150 * Math.pow(hj / 12, 3); }
   function riseTime(x) { return -x - Math.log1p(-x); }
   function height(ts, hj) {                                   // the height in cm at the time ts, by bisection
@@ -68,7 +68,7 @@ phbFigure("ssm-wick-front", (function () {
       out.push(poly("path", full, "stroke-width:1.4"));
       out.push(poly("line", law, "stroke-width:1;stroke-dasharray:4 3"));
       out.push(ln("muted", X0, Y(v.hj), X1, Y(v.hj), "stroke-dasharray:1.2 2;stroke-linecap:round"));
-      out.push(tx("lab", X1 + 3, Y(v.hj) + 3.5, it("h") + sub("J"), "start", "fill:var(--ink-3,#6b6b6b)"));
+      out.push(tx("lab", X1 + 6, Y(v.hj) + 3.5, it("h") + sub("J"), "start", "fill:var(--ink-3,#6b6b6b)"));
       // the name of the root law above the frame, where the dashed line leaves it
       var name = en ? "root law" : "định luật căn bậc hai", right = X(tend) + 7 + 6.16 * name.length < W - 2;
       if (tend < TMAX) out.push(tx("lab", X(tend) + (right ? 7 : -7), YT - 4, name, right ? "start" : "end"));

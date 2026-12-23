@@ -230,6 +230,32 @@
     en: [blast waves]
   home: F1/10-self-similarity/03-ssm-blast
   prerequisites: [self-similar-solution, buckingham-pi-theorem]
+- id: lucas-washburn-law
+  term:
+    en: law of Lucas and Washburn
+    vi: định luật Lucas và Washburn
+  home: F1/10-self-similarity/04-ssm-rising-liquids
+  prerequisites: [self-similar-solution, laplace-pressure, contact-angle]
+- id: tanner-law
+  term:
+    en: law of Tanner
+    vi: định luật Tanner
+  home: F1/10-self-similarity/04-ssm-rising-liquids
+  prerequisites: [self-similar-solution, contact-angle]
+- id: intermediate-asymptotic
+  term:
+    en: intermediate asymptotic
+    vi: tiệm cận trung gian
+  forms:
+    en: [intermediate asymptotics]
+  home: F1/10-self-similarity/05-ssm-limits
+  prerequisites: [self-similar-solution]
+- id: self-similarity-second-kind
+  term:
+    en: self-similarity of the second kind
+    vi: tự đồng dạng loại hai
+  home: F1/10-self-similarity/05-ssm-limits
+  prerequisites: [self-similar-solution, dimensionless-group]
 - id: bond-number
   term:
     en: Bond number

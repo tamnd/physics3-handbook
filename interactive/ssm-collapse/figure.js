@@ -59,40 +59,40 @@ phbFigure("ssm-collapse", (function () {
     }
     return true;
   }
-  // the names of the four grey profiles on the left: the nearest place to the one of the still (above right of the
-  // curve, or below left for 1 h) whose box (0.56 em a character, 0.75 em above the base line and 0.22 em below)
-  // meets no grey curve, no axis, no name before and not the time at the upper right; found once for each language
+  // the names of the four grey profiles on the left: of the boxes on a grid of 2 px (0.56 em a character, 0.75 em
+  // above the base line and 0.22 em below) that meet no grey curve, no axis, no name before and not the time at the
+  // upper right, and that lie within 6 px of the own curve, the one nearest to the place of the name in the still;
+  // found once for each language
   var PLACED = {};
   function place(en) {
     var key = en ? "en" : "vi";
     if (PLACED[key]) return PLACED[key];
     var curves = TS.map(left), boxes = [[L1 - 60, YT - 6, L1, YT + 7]], res = [];
     function free(b) {
-      if (b[0] < L0 + 2 || b[2] > L1 || b[1] < YT || b[3] > YB - 2) return false;
-      if (boxes.some(function (c) { return c[2] > b[0] && c[0] < b[2] && c[3] > b[1] && c[1] < b[3]; })) return false;
+      if (boxes.some(function (q) { return q[2] > b[0] && q[0] < b[2] && q[3] > b[1] && q[1] < b[3]; })) return false;
       return !curves.some(function (pts) {
         for (var i = 0; i + 1 < pts.length; i++) if (seg(pts[i], pts[i + 1], b)) return true;
         return false;
       });
     }
+    function gap(pts, b) {
+      return pts.reduce(function (d, p) {
+        var dx = Math.max(b[0] - p[0], 0, p[0] - b[2]), dy = Math.max(b[1] - p[1], 0, p[1] - b[3]);
+        return Math.min(d, Math.sqrt(dx * dx + dy * dy));
+      }, 1e9);
+    }
     TS.forEach(function (th, j) {
-      var name = th + (en ? " h" : " giờ"), w = 6.16 * name.length, cand = [];
-      for (var e = 0.3; e <= 3.61; e += 0.05) {
-        [j === 0 ? 0 : 1, j === 0 ? 1 : 0].forEach(function (k, r) {
-          cand.push({ e: e, k: k, d: Math.abs(e - ELAB[j]) + 0.3 * r });
-        });
+      var name = th + (en ? " h" : " giờ"), w = 6.16 * name.length, best = null, score = 1e9;
+      var sx = XL(ELAB[j] * scale(th)), sy = Y(c(ELAB[j]));
+      for (var x0 = L0 + 2; x0 + w <= L1; x0 += 2) {
+        for (var y = YT + 9; y + 2.42 <= YB - 2; y += 2) {
+          var b = [x0, y - 8.25, x0 + w, y + 2.42], cx = x0 + w / 2 - sx, cy = y - 3 - sy, d = cx * cx + cy * cy;
+          if (d < score && free(b) && gap(curves[j], b) <= 6) { best = { x: x0, y: y, b: b }; score = d; }
+        }
       }
-      cand.sort(function (a, b) { return a.d - b.d; });
-      var best = null;
-      for (var i = 0; i < cand.length && !best; i++) {
-        var x = XL(cand[i].e * scale(th)), y = Y(c(cand[i].e));
-        var o = cand[i].k ? { x: x + 4, y: y - 5, anchor: "start" } : { x: x - 4, y: y + 13, anchor: "end" };
-        var x0 = o.anchor === "start" ? o.x : o.x - w, b = [x0, o.y - 8.25, x0 + w, o.y + 2.42];
-        if (free(b)) { best = o; boxes.push(b); }
-      }
-      best = best || { x: XL(ELAB[j] * scale(th)) + 4, y: Y(c(ELAB[j])) - 5, anchor: "start" };
-      best.name = name;
-      res.push(best);
+      best = best || { x: sx + 4, y: sy - 5, b: [sx + 4, sy - 13.25, sx + 4 + w, sy - 2.58] };
+      boxes.push(best.b);
+      res.push({ x: best.x, y: best.y, anchor: "start", name: name });
     });
     PLACED[key] = res;
     return res;

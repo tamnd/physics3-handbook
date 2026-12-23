@@ -14,7 +14,7 @@ Take first a column that is still short, so that its weight is small next to the
 $$ h\, \frac{\mathrm{d}h}{\mathrm{d}t} = \frac{\gamma_\mathrm{s} r_\text{t} \cos\theta}{4 \mu} . $$
 The right side is a constant, so $h^{2}$ grows in proportion to the time. With $h = 0$ at $t = 0$,
 $$ h = \sqrt{\frac{\gamma_\mathrm{s} r_\text{t} \cos\theta}{2 \mu}\, t} . $$ {#eq:ssm-washburn}
-This is the law of Lucas and Washburn. Lucas found it in 1918 [@lucas1918], and Washburn found it again in 1921 [@washburn1921].
+This is the **law of Lucas and Washburn**. Lucas found it in 1918 [@lucas1918], and Washburn found it again in 1921 [@washburn1921].
 
 The group under the root has the unit of $D$, square metres per second. So the front of the column moves as the front of the ink in @eq:ssm-sigma, with the coefficient $\gamma_\mathrm{s} r_\text{t} \cos\theta/(2\mu)$ in place of $2D$. The reason is the same as for diffusion. The push is fixed, and the resistance grows in proportion to the distance already covered. Each new millimetre takes longer than the one before.
 
@@ -54,7 +54,7 @@ The wet front in a strip of paper towel is 1 cm above the water after 4 s. Find 
 
 Put a small drop of silicone oil on a clean glass plate. The oil wets the glass completely, and the drop spreads into a thin round cap. Its radius $R$ grows for hours, and each hour adds less than the one before. Tanner measured this spreading in 1979 [@tanner1979]. He found that $R$ grows as the tenth root of the time:
 $$ R \propto t^{1/10} . $$ {#eq:ssm-tanner}
-This is the law of Tanner.
+This is the **law of Tanner**.
 
 Try to find the exponent from the dimensions. The radius depends on the volume $V$ of the drop, on $\gamma_\mathrm{s}/\mu$, which is a speed, and on $t$. The pi theorem gives two groups, $R/V^{1/3}$ and $\gamma_\mathrm{s} t/(\mu V^{1/3})$. Their relation can be any function, so the dimensions alone do not give the exponent 1/10. They need one more fact about the physics.
 
