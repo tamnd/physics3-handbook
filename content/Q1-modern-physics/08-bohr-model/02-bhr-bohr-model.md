@@ -20,7 +20,7 @@ h\nu = E_i - E_f.
 $$ {#eq:bhr-frequency}
 :::
 
-The first postulate keeps classical mechanics and drops classical radiation. The second picks the orbits. The third joins the atom to Einstein's photon of Chapter 4 (@eq:pho-photon-energy). The frequency of the light is not the frequency of the orbit, as it would be for an antenna. Bohr had no deeper reason for these rules in 1913. He judged them by what they predict. We take the nucleus to be at rest here; Section 4 lets it move.
+The first postulate keeps classical mechanics and drops classical radiation. The second picks the orbits, @fig:bhr-orbits. The third joins the atom to Einstein's photon of Chapter 4 (@eq:pho-photon-energy). The frequency of the light is not the frequency of the orbit, as it would be for an antenna. Bohr had no deeper reason for these rules in 1913. He judged them by what they predict. We take the nucleus to be at rest here; Section 4 lets it move.
 
 ::: figure fig:bhr-orbits {fig=q1-08-orbits width=1 alt="Two panels. Panel (a): a dot labelled proton at the centre of a circle of radius r. A smaller dot on the circle, labelled electron, has an arrow along the circle labelled v and an arrow towards the proton labelled F. Panel (b): four circles around the same centre, labelled n equals 1, 2, 3 and 4, with radii in the ratio 1 to 4 to 9 to 16. A scale bar is labelled 0.5 nm."}
 Bohr's orbits of hydrogen. (a) On a circle of radius $r$ the Coulomb force $F$ gives the electron its centripetal acceleration, and the velocity $v$ is along the circle. (b) The orbits with $n = 1$ to 4, drawn to scale. Their radii are $n^2a_0$, so the orbit $n = 4$ is 16 times as wide as the orbit $n = 1$.

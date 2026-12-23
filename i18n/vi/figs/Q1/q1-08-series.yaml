@@ -1,3 +1,8 @@
 # The labels of figs/Q1/q1-08-series.py in Vietnamese.
+'Lyman': 'Lyman'
+'Balmer': 'Balmer'
+'Paschen': 'Paschen'
+'Brackett': 'Brackett'
+'Pfund': 'Pfund'
 'visible': 'vùng nhìn thấy'
 'Five horizontal rows of short vertical ticks above a logarithmic wavelength axis from 80 nm to 10000 nm. The rows are labelled Lyman, Balmer, Paschen, Brackett and Pfund from top to bottom. In each row the ticks start at a long-wave first line and crowd to the left towards a dashed mark, the limit of the series. The Lyman row lies between 91 and 122 nm, the Balmer row between 365 and 656 nm, the Paschen row between 821 and 1876 nm, the Brackett row between 1459 and 4052 nm and the Pfund row between 2279 and 7460 nm. A shaded band from 380 to 750 nm is labelled visible.': 'Năm hàng vạch ngắn thẳng đứng phía trên một trục bước sóng lôgarit từ 80 nm đến 10000 nm. Từ trên xuống, các hàng có nhãn Lyman, Balmer, Paschen, Brackett và Pfund. Trong mỗi hàng, các vạch bắt đầu từ vạch đầu tiên ở phía sóng dài và dồn sang trái về một vạch nét đứt, giới hạn của dãy. Hàng Lyman nằm giữa 91 và 122 nm, hàng Balmer giữa 365 và 656 nm, hàng Paschen giữa 821 và 1876 nm, hàng Brackett giữa 1459 và 4052 nm và hàng Pfund giữa 2279 và 7460 nm. Một dải tô bóng từ 380 đến 750 nm có nhãn vùng nhìn thấy.'

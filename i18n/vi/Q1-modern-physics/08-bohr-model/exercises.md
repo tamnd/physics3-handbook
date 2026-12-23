@@ -44,7 +44,7 @@ Tìm bán kính, tốc độ, năng lượng và chu kì của electron trên qu
 (a) Chứng tỏ rằng trên mọi quỹ đạo của mẫu Bohr, động năng là $K_n = -E_n$ và thế năng là $U_n = 2E_n$. (b) Một nguyên tử rơi từ $n = 2$ xuống $n = 1$. Electron chạy nhanh lên hay chậm đi? Động năng của nó thay đổi bao nhiêu, và năng lượng của phôtôn lấy từ đâu? (c) Chứng tỏ rằng cùng tỉ số $U = -2K$ đúng cho mọi quỹ đạo tròn trong một lực giảm theo $1/r^2$.
 :::
 
-::: exercise exr:bhr-big-atom (Nguyên tử rộng một micromét) {level=2 kind=computation}
+::: exercise exr:bhr-big-atom (Nguyên tử rộng một micrômét) {level=2 kind=computation}
 (a) Tìm $n$ nhỏ nhất để bán kính quỹ đạo Bohr lớn hơn $\qty{1}{\micro m}$. (b) Với $n$ này, tìm tần số và bước sóng của ánh sáng phát ra khi nhảy từ $n$ xuống $n - 1$, với hạt nhân đứng yên. (c) Tìm tần số quỹ đạo $f_n$, và so nó với tần số của ánh sáng.
 :::
 

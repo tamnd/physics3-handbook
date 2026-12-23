@@ -1,4 +1,7 @@
 # The labels of figs/Q1/q1-08-levels.py in Vietnamese.
+'Lyman': 'Lyman'
+'Balmer': 'Balmer'
+'Paschen': 'Paschen'
 'ionization': 'ion hoá'
 'ultraviolet': 'tử ngoại'
 'visible': 'nhìn thấy'

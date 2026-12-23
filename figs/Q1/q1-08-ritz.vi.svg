@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="371.62pt" height="70.48pt" viewBox="0 0 371.62 70.48">
 <!-- figure q1-08-ritz from figs/Q1/q1-08-ritz.py, function ritz; fig:bhr-ritz -->
-<metadata id="m3-figure">{"name": "q1-08-ritz", "source": "figs/Q1/q1-08-ritz.py", "function": "ritz", "labels": ["fig:bhr-ritz"], "sha256": "3809c2a2715081bf2d811129b3946f1936904106f3866bed10f75a6b8485ca72", "sidecar": "1cd8b17eb3efffca572c1d77e3c6ec61935a8de1ac17cac4d391a9969eea70bd", "alt": "A horizontal axis of the wave number from 0 to 21000 per centimetre. Two arrows start at zero. The upper one, labelled H beta, ends at 20565. The lower one, labelled H alpha, ends at 15233. A third arrow, labelled Paschen alpha, continues the lower row from the tip of H alpha to 20565, and its length is marked 5331 per centimetre. A dotted vertical line joins the tips of the H beta and Paschen alpha arrows."}</metadata>
+<metadata id="m3-figure">{"name": "q1-08-ritz", "source": "figs/Q1/q1-08-ritz.py", "function": "ritz", "labels": ["fig:bhr-ritz"], "sha256": "3809c2a2715081bf2d811129b3946f1936904106f3866bed10f75a6b8485ca72", "sidecar": "5f7c034239bfc3c29a4b4ca0b02f0ca13f0596e321f6328196dfaafae066fd63", "alt": "A horizontal axis of the wave number from 0 to 21000 per centimetre. Two arrows start at zero. The upper one, labelled H beta, ends at 20565. The lower one, labelled H alpha, ends at 15233. A third arrow, labelled Paschen alpha, continues the lower row from the tip of H alpha to 20565, and its length is marked 5331 per centimetre. A dotted vertical line joins the tips of the H beta and Paschen alpha arrows."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

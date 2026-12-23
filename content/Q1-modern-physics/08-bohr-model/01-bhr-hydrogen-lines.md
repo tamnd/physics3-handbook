@@ -35,7 +35,7 @@ This law is the **Rydberg formula**. Take $R_\mathrm{H}$ from H-alpha, the line 
 ::: example ex:bhr-lyman-alpha (The wavelength of Lyman-alpha)
 Predict the strongest line of hydrogen, with $m = 1$ and $n = 2$, from $R_\mathrm{H} = \qty{1.096791e7}{m^{-1}}$.
 
-By @eq:bhr-rydberg, $\tilde{\nu} = R_\mathrm{H}(1 - 1/4) = \frac{3}{4}R_\mathrm{H} = \qty{8.22594e6}{m^{-1}}$. So $\lambda = 4/(3R_\mathrm{H}) = \qty{121.5667}{nm}$, in the far ultraviolet. NIST gives $\qty{121.56701(21)}{nm}$ in vacuum. A constant taken from a red line predicts a line five times shorter to within 3 parts in a million.
+By @eq:bhr-rydberg, $\tilde{\nu} = R_\mathrm{H}(1 - 1/4) = \frac{3}{4}R_\mathrm{H} = \qty{8.2259e6}{m^{-1}}$. So $\lambda = 4/(3R_\mathrm{H}) = \qty{121.567}{nm}$, in the far ultraviolet. NIST gives $\qty{121.56701(21)}{nm}$ in vacuum. A constant taken from a red line predicts a line five times shorter to within 3 parts in a million.
 :::
 
 ## The series
@@ -68,7 +68,7 @@ In 1908 Walther Ritz noticed a rule that holds for the lines of many atoms [@rit
 $$
 \tilde{\nu}_{mn} = T_m - T_n = (T_k - T_n) - (T_k - T_m) = \tilde{\nu}_{kn} - \tilde{\nu}_{km},
 $$ {#eq:bhr-ritz}
-with $k < m < n$. Here $\tilde{\nu}_{mn}$ is the line between the terms $m$ and $n$. In the same year Friedrich Paschen found two lines of hydrogen in the infrared, near $\qty{1875}{nm}$ and $\qty{1282}{nm}$ [@paschen1908]. They are the first two lines with $m = 3$.
+with $k < m < n$. Here $\tilde{\nu}_{mn}$ is the line between the terms $m$ and $n$, @fig:bhr-ritz. In the same year Friedrich Paschen found two lines of hydrogen in the infrared, near $\qty{1875}{nm}$ and $\qty{1282}{nm}$ [@paschen1908]. They are the first two lines with $m = 3$.
 
 ::: example ex:bhr-ritz-paschen (Paschen-alpha from two Balmer lines)
 Predict the first Paschen line from the measured lines H-alpha, $\qty{656.279(3)}{nm}$ in air, and H-beta, $\qty{486.135(5)}{nm}$ in air.

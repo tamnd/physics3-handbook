@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/08-bohr-model/solutions.md
-source_hash: "16f9becd"
+source_hash: "0affd497"
 translator: agent
 reviewed_by: ""
 ---

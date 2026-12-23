@@ -1,7 +1,7 @@
 ---
 title: Mẫu nguyên tử Bohr
 source: content/Q1-modern-physics/08-bohr-model/02-bhr-bohr-model.md
-source_hash: "75d75f0b"
+source_hash: "4c95709b"
 translator: agent
 reviewed_by: ""
 ---
@@ -24,7 +24,7 @@ h\nu = E_i - E_f.
 $$ {#eq:bhr-frequency}
 :::
 
-Tiên đề thứ nhất giữ cơ học cổ điển và bỏ bức xạ cổ điển. Tiên đề thứ hai chọn ra các quỹ đạo. Tiên đề thứ ba nối nguyên tử với phôtôn của Einstein ở Chương 4 (@eq:pho-photon-energy). Tần số của ánh sáng không phải là tần số của quỹ đạo, như với một ăngten. Năm 1913, Bohr chưa có lí do sâu xa nào cho các quy tắc này. Ông đánh giá chúng qua những gì chúng dự đoán. Ở đây ta coi hạt nhân đứng yên; Mục 4 cho nó chuyển động.
+Tiên đề thứ nhất giữ cơ học cổ điển và bỏ bức xạ cổ điển. Tiên đề thứ hai chọn ra các quỹ đạo, @fig:bhr-orbits. Tiên đề thứ ba nối nguyên tử với phôtôn của Einstein ở Chương 4 (@eq:pho-photon-energy). Tần số của ánh sáng không phải là tần số của quỹ đạo, như với một ăngten. Năm 1913, Bohr chưa có lí do sâu xa nào cho các quy tắc này. Ông đánh giá chúng qua những gì chúng dự đoán. Ở đây ta coi hạt nhân đứng yên; Mục 4 cho nó chuyển động.
 
 ::: figure fig:bhr-orbits {fig=q1-08-orbits width=1}
 Các quỹ đạo Bohr của hiđrô. (a) Trên đường tròn bán kính $r$, lực Coulomb $F$ tạo cho electron gia tốc hướng tâm, còn vận tốc $v$ dọc theo đường tròn. (b) Các quỹ đạo với $n = 1$ đến 4, vẽ đúng tỉ lệ. Bán kính của chúng là $n^2a_0$, nên quỹ đạo $n = 4$ rộng gấp 16 lần quỹ đạo $n = 1$.
@@ -106,7 +106,7 @@ Như vậy, khi $n$ lớn, ánh sáng của một bước nhảy có đúng tầ
 Tần số ánh sáng của một bước nhảy, chia cho tần số quỹ đạo $f_n$ ở @eq:bhr-orbit-frequency, theo $n$. Với các bước nhảy từ $n$ xuống $n - 1$, tỉ số giảm từ 3 về 1 khi $n$ tăng. Với các bước nhảy từ $n$ xuống $n - 2$, tỉ số giảm về 2; nó bằng 12 ở $n = 3$ và 6 ở $n = 4$, nằm trên phạm vi của đồ thị. Khi $n$ lớn, ánh sáng có các tần số của một quỹ đạo cổ điển và các hoạ âm của nó (nét đứt).
 :::
 
-Những nguyên tử lớn như thế có thật. Các đám khí trong vũ trụ chứa nguyên tử hiđrô ở các trạng thái có $n$ trên 100, rộng cỡ một micromét. Năm 1965, Höglund và Mezger tìm thấy vạch của bước nhảy từ $n = 110$ xuống $n = 109$ bằng một kính thiên văn vô tuyến, ở $\qty{5009}{MHz}$ [@hoglund1965]. Công thức Bohr, với hiệu chỉnh nhỏ ở Mục 4, cho $\qty{5008.9}{MHz}$. Tần số quỹ đạo của $n = 110$ chỉ thấp hơn 1,4 phần trăm.
+Những nguyên tử lớn như thế có thật. Các đám khí trong vũ trụ chứa nguyên tử hiđrô ở các trạng thái có $n$ trên 100, rộng cỡ một micrômét. Năm 1965, Höglund và Mezger tìm thấy vạch của bước nhảy từ $n = 110$ xuống $n = 109$ bằng một kính thiên văn vô tuyến, ở $\qty{5009}{MHz}$ [@hoglund1965]. Công thức Bohr, với hiệu chỉnh nhỏ ở Mục 4, cho $\qty{5008.9}{MHz}$. Tần số quỹ đạo của $n = 110$ chỉ thấp hơn 1,4 phần trăm.
 
 ::: check chk:bhr-bohr-model
 1. Từ quỹ đạo $n = 1$ sang quỹ đạo $n = 3$, bán kính, tốc độ và năng lượng thay đổi theo những thừa số nào?

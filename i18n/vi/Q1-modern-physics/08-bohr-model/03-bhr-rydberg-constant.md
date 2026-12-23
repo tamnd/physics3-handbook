@@ -1,7 +1,7 @@
 ---
 title: Hằng số Rydberg
 source: content/Q1-modern-physics/08-bohr-model/03-bhr-rydberg-constant.md
-source_hash: "bb4984c4"
+source_hash: "73a2d79d"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ với độ bất định tương đối $4{,}2 \times 10^{-15}$. Mẫu Bohr v�
 
 Ở một trạng thái không có mômen động lượng, electron có một phần nhỏ thời gian nằm bên trong proton. Ở đó lực yếu hơn lực Coulomb của một điện tích điểm, nên mức năng lượng dịch lên một chút. Độ dịch tăng theo bình phương bán kính $r_\mathrm{p}$ của điện tích proton. Vì thế một vạch không thể xác định cả $R_\infty$ lẫn $r_\mathrm{p}$, nhưng hai vạch thì có thể.
 
-Năm 2010, Pohl và các cộng sự tạo ra hiđrô có một muon thế chỗ electron [@pohl2010]. Muon nặng gấp 207 lần electron, và quỹ đạo của nó nhỏ hơn 186 lần. Các mức của nó cảm nhận kích thước của proton mạnh hơn hàng triệu lần. Họ tìm được $r_\mathrm{p} = \qty{0.84184(67)}{fm}$. CODATA 2006 cho $\qty{0.8768(69)}{fm}$ từ hiđrô thường và từ sự tán xạ electron. Hai giá trị lệch nhau 5,0 lần độ bất định của hiệu giữa chúng.
+Năm 2010, Pohl và các cộng sự tạo ra hiđrô có một muon thế chỗ electron [@pohl2010]. Muon nặng gấp 207 lần electron, và quỹ đạo của nó nhỏ hơn 186 lần. Các mức của nó cảm nhận kích thước của proton mạnh hơn hàng triệu lần. Họ tìm được $r_\mathrm{p} = \qty{0.84184(67)}{fm}$. CODATA 2006 cho $\qty{0.8768(69)}{fm}$ từ hiđrô thường và từ sự tán xạ electron, @fig:bhr-rydberg-history. Hai giá trị lệch nhau 5,0 lần độ bất định của hiệu giữa chúng.
 
 ::: figure fig:bhr-rydberg-history {fig=q1-08-rydberg-history width=1}
 Các giá trị CODATA của hằng số Rydberg và của bán kính proton từ 1998 đến 2022 (bộ dữ liệu `codata-rydberg`), cùng độ bất định chuẩn của chúng. (a) $R_\infty$ trừ đi giá trị năm 2022, chia cho $R_\infty$. (b) Bán kính proton từ năm 2002, cùng giá trị từ hiđrô muon năm 2010 (hình vuông rỗng) [@pohl2010].

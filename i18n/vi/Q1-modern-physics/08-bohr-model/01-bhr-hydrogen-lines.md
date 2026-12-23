@@ -1,7 +1,7 @@
 ---
 title: Các vạch của hiđrô
 source: content/Q1-modern-physics/08-bohr-model/01-bhr-hydrogen-lines.md
-source_hash: "58487180"
+source_hash: "2eb88f0f"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,7 +39,7 @@ với cùng một hằng số $R_\mathrm{H}$ cho mọi vạch. Công thức đú
 ::: example ex:bhr-lyman-alpha (Bước sóng của Lyman-alpha)
 Dự đoán vạch mạnh nhất của hiđrô, có $m = 1$ và $n = 2$, từ $R_\mathrm{H} = \qty{1.096791e7}{m^{-1}}$.
 
-Theo @eq:bhr-rydberg, $\tilde{\nu} = R_\mathrm{H}(1 - 1/4) = \frac{3}{4}R_\mathrm{H} = \qty{8.22594e6}{m^{-1}}$. Vậy $\lambda = 4/(3R_\mathrm{H}) = \qty{121.5667}{nm}$, trong vùng tử ngoại xa. NIST cho $\qty{121.56701(21)}{nm}$ trong chân không. Một hằng số lấy từ vạch đỏ dự đoán được một vạch ngắn hơn năm lần, sai lệch không quá 3 phần triệu.
+Theo @eq:bhr-rydberg, $\tilde{\nu} = R_\mathrm{H}(1 - 1/4) = \frac{3}{4}R_\mathrm{H} = \qty{8.2259e6}{m^{-1}}$. Vậy $\lambda = 4/(3R_\mathrm{H}) = \qty{121.567}{nm}$, trong vùng tử ngoại xa. NIST cho $\qty{121.56701(21)}{nm}$ trong chân không. Một hằng số lấy từ vạch đỏ dự đoán được một vạch ngắn hơn năm lần, sai lệch không quá 3 phần triệu.
 :::
 
 ## Các dãy
@@ -72,7 +72,7 @@ Năm 1908, Walther Ritz nhận ra một quy tắc đúng cho các vạch của n
 $$
 \tilde{\nu}_{mn} = T_m - T_n = (T_k - T_n) - (T_k - T_m) = \tilde{\nu}_{kn} - \tilde{\nu}_{km},
 $$ {#eq:bhr-ritz}
-với $k < m < n$. Ở đây $\tilde{\nu}_{mn}$ là vạch giữa hai số hạng $m$ và $n$. Cùng năm ấy, Friedrich Paschen tìm thấy hai vạch hồng ngoại của hiđrô, gần $\qty{1875}{nm}$ và $\qty{1282}{nm}$ [@paschen1908]. Đó là hai vạch đầu tiên có $m = 3$.
+với $k < m < n$. Ở đây $\tilde{\nu}_{mn}$ là vạch giữa hai số hạng $m$ và $n$, @fig:bhr-ritz. Cùng năm ấy, Friedrich Paschen tìm thấy hai vạch hồng ngoại của hiđrô, gần $\qty{1875}{nm}$ và $\qty{1282}{nm}$ [@paschen1908]. Đó là hai vạch đầu tiên có $m = 3$.
 
 ::: example ex:bhr-ritz-paschen (Paschen-alpha từ hai vạch Balmer)
 Dự đoán vạch Paschen đầu tiên từ các vạch đo được H-alpha, $\qty{656.279(3)}{nm}$ trong không khí, và H-beta, $\qty{486.135(5)}{nm}$ trong không khí.

@@ -13,7 +13,7 @@ title: Solutions
 ::: answer chk:bhr-bohr-model
 1. By @eq:bhr-radius the radius grows by $3^2 = 9$. By @eq:bhr-speed the speed falls to one third. By @eq:bhr-energy the energy becomes one ninth as large and keeps its sign: it goes from $\qty{-13.606}{eV}$ to $\qty{-1.512}{eV}$.
 2. Each pair of levels gives one line. Four levels give $4 \times 3/2 = 6$ pairs, so six lines. Three end on $n = 1$ and belong to the Lyman series, from $n = 2$, 3 and 4. Two end on $n = 2$ and belong to the Balmer series, from $n = 3$ and 4. One, from $n = 4$ to $n = 3$, belongs to the Paschen series.
-3. The light of a jump does not come from the motion on one orbit. Its frequency follows from the energy difference of two orbits, whose orbit frequencies differ a lot when $n$ is small. For $n = 2$ the orbit frequency of $n = 1$ is eight times that of $n = 2$, and the light lies between them. Only for large $n$ do two neighbouring orbits have nearly the same frequency.
+3. The light of a jump does not come from the motion on one orbit. Its frequency follows from the energy difference of two orbits, whose orbit frequencies differ widely when $n$ is small. For $n = 2$ the orbit frequency of $n = 1$ is eight times that of $n = 2$, and the light lies between them. Only for large $n$ do two neighbouring orbits have nearly the same frequency.
 :::
 
 ::: answer chk:bhr-rydberg-constant
