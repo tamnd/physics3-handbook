@@ -79,6 +79,14 @@
   unit: N
   home: S14
 
+# S15 Energy, Momentum and Rotation
+
+- symbol: \theta
+  name: angle
+  dim: 1
+  unit: rad
+  home: S15
+
 # F2 Measurement and Uncertainty
 
 - symbol: m

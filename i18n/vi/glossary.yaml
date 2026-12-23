@@ -117,6 +117,12 @@ entries:
     vi: trường hợp giới hạn
     home: S14
     source: university textbooks
+  # S15, energy, momentum and rotation
+  - en: component
+    vi: thành phần
+    home: S15
+    source: GDPT 2018
+    note: the part of a vector along a stated axis, as F_x = F cos θ; S14 says thành phần vuông góc for two perpendicular parts
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên

@@ -4,6 +4,10 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ## Unreleased
 
+### Added
+
+- S15 Energy, Momentum and Rotation (Part of #45): the plan docs/plan/volumes/S15.md (13 chapters, label prefixes, figures, moving figures, home labs, Math 3.0 links, notation and data), volume.yaml in en and vi, the concepts component-of-a-force, launch-angle and time-of-flight, the notation with sine and cosine, the quantity angle and the vi term thành phần. Chapter 1, "Forces at an angle" (en, vi), complete: sine, cosine and tangent, components, slopes, pulling at an angle, the launch angle with the range table of Galileo (data/S15/galileo-1638-range-table), a phone lab on a tilted board with simulated readings, misconceptions, 17 problems with solutions, 32 figures and the moving figures fan-components, fan-launch and fan-slope. Its measured budget is 40 pages, so the volume plans 336 (#390) (#PR).
+
 ## [0.1.21] - 2026-12-23
 
 ### Added
