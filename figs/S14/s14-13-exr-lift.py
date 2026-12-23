@@ -19,18 +19,19 @@ R = 0.3
 TOP = 2.75
 
 
-@figure("s14-13-exr-lift", size=(3.2, 2.9), alt=ALT)
+@figure("s14-13-exr-lift", size=(4.1, 2.9), alt=ALT)
 def lift(c):
-    ph.ceiling(c, -0.95, 0.95, TOP)
+    ph.ceiling(c, -0.95, 1.55, TOP)
     ph.wall(c, -0.95, 0.0, TOP, side="left")
-    ph.wall(c, 0.95, 0.0, TOP, side="right")
-    ph.ground(c, -0.95, 0.95, 0.0)
+    ph.wall(c, 1.55, 0.0, TOP, side="right")
+    ph.ground(c, -0.95, 1.55, 0.0)
     pul = ph.pulley(c, (0.0, TOP - 0.45), r=R, support=(0.0, TOP))
-    car = ph.block(c, (-R, 1.05), 0.6, 0.95)
+    car = ph.block(c, (-R, 1.05), 0.8, 0.95)
     c.label((-R, 1.12), r"1120\,\mathrm{kg}", pos="center")
     c.text((-R, 0.92), "car", pos="center")
     cw = ph.block(c, (R + 0.02, 1.55), 0.22, 0.6, k=0.6)
     ph.rope_over(c, pul, tuple(car.side("top")), tuple(cw.side("top") + (-0.02, 0.0)))
-    c.label(tuple(cw.side("right")), r"1000\,\mathrm{kg}", pos="right", gap=4)
-    c.text(tuple(cw.side("bottom")), "counterweight", pos="below", gap=4)
-    c.view(-1.1, 1.1, -0.15, TOP + 0.15)
+    cx = float(cw.side("right")[0])
+    c.label((cx, 1.66), r"1000\,\mathrm{kg}", pos="right", gap=4)
+    c.text((cx, 1.44), "counterweight", pos="right", gap=4)
+    c.view(-1.1, 1.7, -0.15, TOP + 0.15)
