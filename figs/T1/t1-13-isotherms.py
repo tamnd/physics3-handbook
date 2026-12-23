@@ -22,10 +22,10 @@ ALT = ("Two graphs of the pressure of carbon dioxide in bar, from 30 to 120, aga
        "equation. The two lowest isotherms have a loop, a minimum and a maximum, inside a wider dashed hill.")
 
 
-@figure("t1-13-isotherms", size=(FULL, 2.7), panels=2, alt=ALT)
+@figure("t1-13-isotherms", size=(FULL, 3.2), panels=2, alt=ALT)
 def isotherms(a, b):
-    f = ph.Frame(a, (0, 400), (30, 120), box=(0, 0, 2.0, 2.0))
-    g = ph.Frame(b, (0, 400), (30, 120), box=(0, 0, 2.0, 2.0))
+    f = ph.Frame(a, (0, 400), (30, 120), box=(0, 0, 2.0, 2.5))
+    g = ph.Frame(b, (0, 400), (30, 120), box=(0, 0, 2.0, 2.5))
     for h in (f, g):
         h.axes(r"V_\mathrm{m}", "p", r"\mathrm{cm^3/mol}", r"\mathrm{bar}", xticks=[0, 100, 200, 300, 400],
                yticks=[40, 60, 80, 100, 120], over=0.1)
@@ -46,9 +46,10 @@ def isotherms(a, b):
         d = [(x, pvdw(t + 273.15, x * 1e-6, A_CO2, B_CO2) / 1e5) for x in xs]
         d = [q for q in d if q[1] <= 120]
         g.curve(([q[0] for q in d], [q[1] for q in d]), color=col, width=w)
-    for c, h, ys in ((a, f, (47, 57.5, 70, 85)), (b, g, (50, 57.5, 67, 82))):
-        for (t, col), y, x in zip(TS, ys, (330, 262, 215, 205), strict=True):
-            c.label(h(x, y), f"{t}" + (r"\ ^\circ\mathrm{C}" if t == 48.1 else ""),
-                    pos="above right", gap=1.5, color=col, size="footnotesize")
+    for c, h, at in ((a, f, ((150, 44), (110, 54), (90, 79), (190, 90))), (b, g, ((160, 51), None, None, (190, 90)))):
+        for (t, col), xy in zip(TS, at, strict=True):
+            if xy:
+                c.label(h(*xy), f"{t}" + (r"\ ^\circ\mathrm{C}" if t == 48.1 else ""), pos="right", gap=0, color=col,
+                        size="footnotesize")
     a.caption = "measured"
     b.caption = "van der Waals"

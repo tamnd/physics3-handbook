@@ -24,6 +24,7 @@ def pair(c):
     c.point((0, 0), r=1.6)
     c.point((2 * r, 0), r=1.6)
     ph.dimension(c, (0, 0), (0, r), "r", offset=0.0)
-    ph.dimension(c, (0, 0), (2 * r, 0), "2r", offset=-0.18, ext=False)
+    ph.dimension(c, (0, 0), (2 * r, 0), None, offset=-0.18, ext=False)
+    c.label((0.6 * r, -0.18), "2r", pos="below", gap=2)
     c.path([(-0.72, 0.42), (-1.15, 0.7)], color="muted", width=style.CONSTR)
     c.text((-1.15, 0.7), "closed to the centre", pos="left", gap=2)

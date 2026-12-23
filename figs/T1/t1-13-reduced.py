@@ -52,8 +52,8 @@ def reduced_units(a, b):
                     continue
                 h.point(x, t, color=col, r=1.5, hollow=hollow)
                 h.point(y, t, color=col, r=1.5, hollow=hollow)
-    for s, x, y, pos in (("Xe", 13, 284, "right"), ("Kr", 15, 206, "right"), ("CH4", 24, 160, "right"),
-                         ("Ar", 32, 118, "right"), ("Ne", 48, 40, "right")):
+    for s, x, y, pos in (("Xe", 13, 284, "right"), ("Kr", 24, 205, "right"), ("CH4", 24, 160, "right"),
+                         ("Ar", 32, 118, "right"), ("Ne", 40, 66, "right")):
         a.label(f(x, y), r"\mathrm{CH_4}" if s == "CH4" else r"\mathrm{%s}" % s, pos=pos, gap=3, size="footnotesize",
                 color=dict((k, v) for k, v, _ in SHOW)[s])
     a.caption = "eight fluids"

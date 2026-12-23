@@ -35,7 +35,7 @@ MID = next(x for x in XS if x > 100 and p(x) > PS)
 assert abs(fr(VL) - (PS - P1) * (VG - VL)) < 0.1
 
 ALT = ("(a) The isotherm of carbon dioxide at 280 kelvin from the van der Waals equation, the pressure in bar against "
-       "the molar volume. It falls steeply, has a minimum of 42 bar near 98, rises to a maximum of 59 bar near 185 "
+       "the molar volume. It falls steeply, has a minimum of 41 bar near 96, rises to a maximum of 57 bar near 186 "
        "and falls slowly. A level line at 52.6 bar runs from 81 to 267 cubic centimetres. The area under the line at "
        "the left and the area above it at the right are shaded and equal. (b) The Helmholtz energy, less a "
        "straight term, against the volume. The curve has two valleys with a hump between them. A dashed straight "
@@ -55,7 +55,7 @@ def maxwell(a, b):
     a.path([f(VL, 10 * PS), f(VG, 10 * PS)], color="ink", width=style.VECTOR)
     f.point(VL, 10 * PS, color="ink", r=1.9)
     f.point(VG, 10 * PS, color="ink", r=1.9)
-    a.label(f(VL, 10 * PS), r"V_\mathrm{l}", pos="below left", gap=2)
+    a.label(f(VL, 10 * PS), r"V_\mathrm{l}", pos="above right", gap=2)
     a.label(f(VG, 10 * PS), r"V_\mathrm{g}", pos="above right", gap=2)
     a.label(f(350, 10 * PS), r"p_\mathrm{s}", pos="right", gap=2)
     a.path([f(VG, 10 * PS), f(350, 10 * PS)], color="muted", width=style.CONSTR, dash="dashed")
@@ -69,6 +69,6 @@ def maxwell(a, b):
     b.path([g(VL - 20, fr(VL) - 20 * s), g(VG + 45, 45 * s)], color="ink", width=style.VECTOR, dash="dashed")
     g.point(VL, fr(VL), color="ink", r=1.9)
     g.point(VG, 0, color="ink", r=1.9)
-    b.text(g(VL, fr(VL)), "liquid", pos="below", gap=6)
+    b.text(g(105, 28), "liquid", pos="center")
     b.text(g(VG, 0), "gas", pos="above right", gap=4)
     b.caption = "one straight line below"

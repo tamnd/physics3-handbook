@@ -27,7 +27,7 @@ ALT = ("(a) The apparatus. A steel screw at the bottom enters a tube full of wat
        "level part, and at 35.5 and 48.1 degrees they rise more and more evenly.")
 
 
-@figure("t1-13-opening", size=(FULL, 3.0), panels=2, ratios=(0.55, 1.45), alt=ALT)
+@figure("t1-13-opening", size=(FULL, 3.0), panels=2, ratios=(0.75, 1.25), alt=ALT)
 def opening(a, b):
     rect(a, -0.42, 0.95, 0.42, 2.45, tint("series1", 0.88), color="muted")
     rect(a, -0.2, 0.0, 0.2, 0.75, tint("series1", 0.75), width=style.VECTOR)
@@ -48,16 +48,16 @@ def opening(a, b):
         a.text((0.55, y), name, pos="right", gap=2)
     a.text((-0.42, 1.7), "bath", pos="left", gap=3)
     a.caption = "the tube"
-    f = ph.Frame(b, (0, 500), (40, 120), box=(0, 0, 2.75, 2.45))
-    f.axes(r"V_\mathrm{m}", "p", r"\mathrm{cm^3/mol}", r"\mathrm{atm}", xticks=[0, 100, 200, 300, 400, 500],
+    f = ph.Frame(b, (0, 400), (40, 120), box=(0, 0, 2.55, 2.1))
+    f.axes(r"V_\mathrm{m}", "p", r"\mathrm{cm^3/mol}", r"\mathrm{atm}", xticks=[0, 100, 200, 300, 400],
            yticks=[40, 60, 80, 100, 120], over=0.1)
     for t, col, _ in SHOW:
         d = sorted((r["l"] * MOLE, r["air_ratio"]) for r in A if r["t_nominal_C"] == t)
-        d = [q for q in d if q[0] < 500 and q[1] <= 120]
+        d = [q for q in d if q[0] < 400 and q[1] <= 120]
         f.curve(([q[0] for q in d], [q[1] for q in d]), color=col, width=style.VECTOR)
         for q in d:
             f.point(*q, color=col, r=1.5)
-    for x, y, col, s in ((400, 47, "series1", "13.1"), (215, 58.5, "series3", "21.5"), (165, 76.5, "series5", "31.1"),
-                         (150, 88, "series2", "35.5"), (170, 100, "series4", r"48.1\ ^\circ\mathrm{C}")):
+    for x, y, col, s in ((150, 44.5, "series1", "13.1"), (100, 55.5, "series3", "21.5"), (75, 71, "series5", "31.1"),
+                         (150, 84.5, "series2", "35.5"), (150, 96, "series4", r"48.1\ ^\circ\mathrm{C}")):
         b.label(f(x, y), s, pos="right", gap=2, color=col, size="footnotesize")
     b.caption = "his readings"
