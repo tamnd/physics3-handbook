@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.37pt" height="175.96pt" viewBox="0 0 374.37 175.96">
-<!-- figure q1-09-vapour from figs/Q1/q1-09-vapour.py, function vapour; no label -->
-<metadata id="m3-figure">{"name": "q1-09-vapour", "source": "figs/Q1/q1-09-vapour.py", "function": "vapour", "labels": [], "sha256": "4422fd0585e8ee68e7ad8e5b81bdb7f5d093e88e5a517641877921dbbe8b7f7a", "alt": "Two panels against the temperature from 100 to 220 degrees Celsius. Panel a: the vapour pressure of mercury on a logarithmic axis from 10 to ten thousand pascal rises as a slightly bent line from about 40 Pa to about 4300 Pa. A narrow band near 112 degrees is labelled 1914, and a wide band from 140 to 200 degrees is labelled 2006. Panel b: the mean free path for exciting collisions on a logarithmic axis from 0.01 to 1 millimetre falls from about 0.6 mm to about 0.008 mm. A dot at 180 degrees marks 0.025 mm."}</metadata>
+<!-- figure q1-09-vapour from figs/Q1/q1-09-vapour.py, function vapour; fig:frh-vapour -->
+<metadata id="m3-figure">{"name": "q1-09-vapour", "source": "figs/Q1/q1-09-vapour.py", "function": "vapour", "labels": ["fig:frh-vapour"], "sha256": "4422fd0585e8ee68e7ad8e5b81bdb7f5d093e88e5a517641877921dbbe8b7f7a", "alt": "Two panels against the temperature from 100 to 220 degrees Celsius. Panel a: the vapour pressure of mercury on a logarithmic axis from 10 to ten thousand pascal rises as a slightly bent line from about 40 Pa to about 4300 Pa. A narrow band near 112 degrees is labelled 1914, and a wide band from 140 to 200 degrees is labelled 2006. Panel b: the mean free path for exciting collisions on a logarithmic axis from 0.01 to 1 millimetre falls from about 0.6 mm to about 0.008 mm. A dot at 180 degrees marks 0.025 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

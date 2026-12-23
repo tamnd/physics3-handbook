@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.85pt" height="148.38pt" viewBox="0 0 377.85 148.38">
-<!-- figure q1-09-energy-gain from figs/Q1/q1-09-energy-gain.py, function energy_gain; no label -->
-<metadata id="m3-figure">{"name": "q1-09-energy-gain", "source": "figs/Q1/q1-09-energy-gain.py", "function": "energy_gain", "labels": [], "sha256": "167786b1af8bd6bc3b548dbb00b33510617ebb07760a1c33fcdd42ce162fb6e7", "alt": "Two panels of the kinetic energy of an electron against its place from the cathode at 0 to the grid at L. A dashed horizontal line marks E x. Panel a, one collision: the energy rises in a straight line, passes E x, goes on rising over a stretch labelled l to E x plus delta 1 and falls to 0 at the grid. Panel b, two collisions: the line is steeper; it passes E x, rises over a stretch l to E x plus delta 2, falls to 0, rises again in the same way and falls to 0 at the grid. Delta 2 is larger than delta 1."}</metadata>
+<!-- figure q1-09-energy-gain from figs/Q1/q1-09-energy-gain.py, function energy_gain; fig:frh-energy-gain -->
+<metadata id="m3-figure">{"name": "q1-09-energy-gain", "source": "figs/Q1/q1-09-energy-gain.py", "function": "energy_gain", "labels": ["fig:frh-energy-gain"], "sha256": "167786b1af8bd6bc3b548dbb00b33510617ebb07760a1c33fcdd42ce162fb6e7", "alt": "Two panels of the kinetic energy of an electron against its place from the cathode at 0 to the grid at L. A dashed horizontal line marks E x. Panel a, one collision: the energy rises in a straight line, passes E x, goes on rising over a stretch labelled l to E x plus delta 1 and falls to 0 at the grid. Panel b, two collisions: the line is steeper; it passes E x, rises over a stretch l to E x plus delta 2, falls to 0, rises again in the same way and falls to 0 at the grid. Delta 2 is larger than delta 1."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

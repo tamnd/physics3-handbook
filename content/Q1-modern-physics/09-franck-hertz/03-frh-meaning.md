@@ -75,7 +75,7 @@ The spacings remove the offset, and a change of temperature changes $\ell$ while
 2. Compute $\ell = LS/(2E_\mathrm{x}/e)$ with $L = \qty{7}{mm}$ and $E_\mathrm{x} = \qty{4.67}{eV}$.
 3. Compute the vapour pressure $p$ from the formula of @ex:frh-free-path and the density $n = p/(k_\mathrm{B}T)$. By @eq:frh-free-path, $\sigma = 1/(n\ell)$ at each temperature. Then fit $1/\ell = \sigma n$, a line through the origin, to the four points.
 
-*Results.* The table gives the fits. Each standard error comes from the scatter of the points about their own line.
+*Results.* @tbl:frh-spacing-fits gives the fits. Each standard error comes from the scatter of the points about their own line.
 
 | $T$ (°C) | spacings | $S$ (V) | $\Delta V_{1/2}$ (V) | $\ell$ (mm) | $\sigma$ ($10^{-19}\ \mathrm{m^2}$) |
 |---|---|---|---|---|---|
@@ -83,6 +83,8 @@ The spacings remove the offset, and a change of temperature changes $\ell$ while
 | 160 | 4 | 0.0479(34) | 4.685(20) | 0.0359 | 2.90 |
 | 175 | 8 | 0.0380(34) | 4.585(25) | 0.0285 | 2.17 |
 | 190 | 7 | 0.0200(57) | 4.608(44) | 0.0150 | 2.54 |
+
+: The line through the spacings at each temperature, the mean free path from its slope and the cross-section, with $L = \qty{7}{mm}$ and $E_\mathrm{x} = \qty{4.67}{eV}$. {#tbl:frh-spacing-fits}
 
 The slope falls as the oven gets hotter, since a denser vapour gives a shorter $\ell$, @fig:frh-spacing. The four values of $\Delta V_{1/2}$ have the mean $\qty{4.632}{V}$ and the standard deviation $\qty{0.045}{V}$, so $E_\mathrm{x}/e = \qty{4.63(2)}{V}$. This lies close to $6^3P_0$ at $\qty{4.667}{eV}$ and far below $6^3P_1$ at $\qty{4.886}{eV}$. The line through the origin gives $\sigma = \qty{2.5e-19}{m^2}$. From all nine temperatures the paper finds $\qty{4.65(3)}{V}$ and $\sigma = \qty{2.1(1)e-19}{m^2}$, and it names $6^3P_0$ as the level that the electrons excite.
 

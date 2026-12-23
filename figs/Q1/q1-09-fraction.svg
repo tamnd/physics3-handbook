@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="360.72pt" height="194.96pt" viewBox="0 0 360.72 194.96">
-<!-- figure q1-09-fraction from figs/Q1/q1-09-fraction.py, function fraction; no label -->
-<metadata id="m3-figure">{"name": "q1-09-fraction", "source": "figs/Q1/q1-09-fraction.py", "function": "fraction", "labels": [], "sha256": "378b2b69b39d1d9aa45755b1a456ff7acfa41ad1e51c68b0c24ba1224dda560d", "alt": "A graph on logarithmic axes of the share of the kinetic energy given away in a head-on elastic collision, from ten to the minus 6 to 1, against the mass ratio M over m from 1 to one million. The curve starts at 1 for equal masses and then falls as a straight line of slope minus 1. Dots on the curve are labelled electron at 1, H near 1800, He near 7300, Ne near 37 000, Ar near 73 000 and Hg near 366 000, where the share is about ten to the minus 5."}</metadata>
+<!-- figure q1-09-fraction from figs/Q1/q1-09-fraction.py, function fraction; fig:frh-fraction -->
+<metadata id="m3-figure">{"name": "q1-09-fraction", "source": "figs/Q1/q1-09-fraction.py", "function": "fraction", "labels": ["fig:frh-fraction"], "sha256": "378b2b69b39d1d9aa45755b1a456ff7acfa41ad1e51c68b0c24ba1224dda560d", "alt": "A graph on logarithmic axes of the share of the kinetic energy given away in a head-on elastic collision, from ten to the minus 6 to 1, against the mass ratio M over m from 1 to one million. The curve starts at 1 for equal masses and then falls as a straight line of slope minus 1. Dots on the curve are labelled electron at 1, H near 1800, He near 7300, Ne near 37 000, Ar near 73 000 and Hg near 366 000, where the share is about ten to the minus 5."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

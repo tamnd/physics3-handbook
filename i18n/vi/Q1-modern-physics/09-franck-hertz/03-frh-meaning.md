@@ -1,7 +1,7 @@
 ---
 title: Ý nghĩa của các đỉnh
 source: content/Q1-modern-physics/09-franck-hertz/03-frh-meaning.md
-source_hash: "60887950"
+source_hash: "e5cf2e52"
 translator: agent
 reviewed_by: ""
 ---
@@ -79,7 +79,7 @@ Các khoảng cách khử được độ dịch, và khi đổi nhiệt độ th
 2. Tính $\ell = LS/(2E_\mathrm{x}/e)$ với $L = \qty{7}{mm}$ và $E_\mathrm{x} = \qty{4.67}{eV}$.
 3. Tính áp suất hơi $p$ theo công thức ở @ex:frh-free-path và mật độ $n = p/(k_\mathrm{B}T)$. Theo @eq:frh-free-path, ở mỗi nhiệt độ $\sigma = 1/(n\ell)$. Sau đó khớp $1/\ell = \sigma n$, một đường thẳng qua gốc toạ độ, với bốn điểm.
 
-*Kết quả.* Bảng cho các kết quả khớp. Mỗi sai số chuẩn lấy từ độ tản mát của các điểm quanh đường thẳng của chính chúng.
+*Kết quả.* @tbl:frh-spacing-fits cho các kết quả khớp. Mỗi sai số chuẩn lấy từ độ tản mát của các điểm quanh đường thẳng của chính chúng.
 
 | $T$ (°C) | số khoảng cách | $S$ (V) | $\Delta V_{1/2}$ (V) | $\ell$ (mm) | $\sigma$ ($10^{-19}\ \mathrm{m^2}$) |
 |---|---|---|---|---|---|
@@ -87,6 +87,8 @@ Các khoảng cách khử được độ dịch, và khi đổi nhiệt độ th
 | 160 | 4 | 0,0479(34) | 4,685(20) | 0,0359 | 2,90 |
 | 175 | 8 | 0,0380(34) | 4,585(25) | 0,0285 | 2,17 |
 | 190 | 7 | 0,0200(57) | 4,608(44) | 0,0150 | 2,54 |
+
+: Đường thẳng qua các khoảng cách ở mỗi nhiệt độ, quãng đường tự do trung bình suy từ hệ số góc của nó, và tiết diện, với $L = \qty{7}{mm}$ và $E_\mathrm{x} = \qty{4.67}{eV}$. {#tbl:frh-spacing-fits}
 
 Lò càng nóng thì hệ số góc càng nhỏ, vì hơi đặc hơn cho $\ell$ ngắn hơn, @fig:frh-spacing. Bốn giá trị $\Delta V_{1/2}$ có trung bình $\qty{4.632}{V}$ và độ lệch chuẩn $\qty{0.045}{V}$, nên $E_\mathrm{x}/e = \qty{4.63(2)}{V}$. Giá trị này gần mức $6^3P_0$ ở $\qty{4.667}{eV}$ và thấp hơn hẳn mức $6^3P_1$ ở $\qty{4.886}{eV}$. Đường thẳng qua gốc toạ độ cho $\sigma = \qty{2.5e-19}{m^2}$. Từ cả chín nhiệt độ, bài báo tìm được $\qty{4.65(3)}{V}$ và $\sigma = \qty{2.1(1)e-19}{m^2}$, và gọi $6^3P_0$ là mức mà electron kích thích.
 

@@ -1,7 +1,7 @@
 ---
 title: Va chạm đàn hồi và không đàn hồi của electron
 source: content/Q1-modern-physics/09-franck-hertz/01-frh-collisions.md
-source_hash: "44de1750"
+source_hash: "72222f9e"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Electron đi qua chất khí va vào hết nguyên tử này đến nguyên tử
 
 ## Electron nảy khỏi một nguyên tử nặng
 
-Cho electron khối lượng $m_\mathrm{e}$, động năng $K$ va trực diện vào một nguyên tử thuỷ ngân khối lượng $M$ đang đứng yên. Nếu bên trong nguyên tử không có gì thay đổi, va chạm là đàn hồi: cả động lượng lẫn động năng đều được bảo toàn. M1 đã giải trường hợp này. Với tỉ số khối lượng $q = M/m_\mathrm{e}$, electron bật ra với vận tốc bằng $(1 - q)/(1 + q)$ lần vận tốc cũ (@eq:elastic-at-rest). Khi đó động năng của nó nhân với $(1 - q)^2/(1 + q)^2$, và nguyên tử nhận phần còn lại.
+Quả bóng nảy khỏi bức tường nặng giữ nguyên tốc độ, và electron nảy khỏi nguyên tử thuỷ ngân cũng gần như vậy. Cho electron khối lượng $m_\mathrm{e}$, động năng $K$ va trực diện vào nguyên tử khối lượng $M$ đang đứng yên. Nếu bên trong nguyên tử không có gì thay đổi, va chạm là đàn hồi: cả động lượng lẫn động năng đều được bảo toàn. M1 đã giải trường hợp này. Với tỉ số khối lượng $q = M/m_\mathrm{e}$, electron bật ra với vận tốc bằng $(1 - q)/(1 + q)$ lần vận tốc cũ (@eq:elastic-at-rest). Khi đó động năng của nó nhân với $(1 - q)^2/(1 + q)^2$, và nguyên tử nhận phần còn lại.
 
 ::: theorem thm:frh-elastic-fraction (Năng lượng trao đi trong va chạm đàn hồi trực diện) {lean="none: the share is a target of the Lean list of Q1 (algebra from the collision tie of M1) that is not written yet"}
 Một electron khối lượng $m_\mathrm{e}$, động năng $K$ va trực diện vào một nguyên tử khối lượng $M$ đang đứng yên, và va chạm là đàn hồi. Khi đó electron trao cho nguyên tử phần
@@ -40,7 +40,7 @@ Vậy trong hơi thuỷ ngân, electron giữ được năng lượng qua rất 
 
 ## Electron kích thích nguyên tử
 
-Va chạm là không đàn hồi khi một phần động năng đi vào bên trong nguyên tử. Vật lí cổ điển hình dung nguyên tử như những điện tích gắn trên lò xo. Nguyên tử như vậy có thể nhận một ít năng lượng sau mỗi cú va chạm, và electron sẽ mất năng lượng một cách liên tục khi đi qua chất khí. Nguyên tử Bohr ở Chương 8 chỉ nhận năng lượng theo từng bậc: nó phải nhảy từ trạng thái cơ bản lên một trạng thái kích thích. Gọi $E_\mathrm{x}$ là năng lượng của trạng thái kích thích đầu tiên so với trạng thái cơ bản. Va chạm có thể trao cho nguyên tử $E_\mathrm{x}$ hoặc nhiều hơn, nhưng không bao giờ ít hơn.
+Những lần nảy như thế không giải thích được các chỗ giảm của dòng điện, vì mỗi lần chỉ tốn rất ít năng lượng. Va chạm là không đàn hồi khi một phần động năng đi vào bên trong nguyên tử. Vật lí cổ điển hình dung nguyên tử như những điện tích gắn trên lò xo. Nguyên tử như vậy có thể nhận một ít năng lượng sau mỗi cú va chạm, và electron sẽ mất năng lượng một cách liên tục khi đi qua chất khí. Nguyên tử Bohr ở Chương 8 chỉ nhận năng lượng theo từng bậc: nó phải nhảy từ trạng thái cơ bản lên một trạng thái kích thích. Gọi $E_\mathrm{x}$ là năng lượng của trạng thái kích thích đầu tiên so với trạng thái cơ bản. Va chạm có thể trao cho nguyên tử $E_\mathrm{x}$ hoặc nhiều hơn, nhưng không bao giờ ít hơn.
 
 Động lượng giới hạn phần năng lượng mà electron có thể trao. Trong hệ khối tâm, tổng động lượng bằng không, nên toàn bộ động năng trong hệ ấy có thể đi vào nguyên tử. Động năng đó bằng $KM/(m_\mathrm{e} + M)$ (@sec:centre-of-mass-frame), và nó phải đạt tới $E_\mathrm{x}$. Do đó electron chỉ kích thích được nguyên tử khi
 $$

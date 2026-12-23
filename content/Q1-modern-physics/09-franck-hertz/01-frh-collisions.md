@@ -6,7 +6,7 @@ An electron that crosses a gas hits one atom after another. To read the current 
 
 ## An electron bounces off a heavy atom
 
-Let an electron of mass $m_\mathrm{e}$ and kinetic energy $K$ hit a mercury atom of mass $M$ at rest, head-on. If nothing changes inside the atom, the collision is elastic: it keeps both the momentum and the kinetic energy. M1 solved this case. With the mass ratio $q = M/m_\mathrm{e}$, the electron leaves with $(1 - q)/(1 + q)$ times its old velocity (@eq:elastic-at-rest). Its kinetic energy is then multiplied by $(1 - q)^2/(1 + q)^2$, and the atom takes the rest.
+A ball that bounces off a heavy wall keeps its speed, and an electron that bounces off a mercury atom nearly does too. Let the electron, of mass $m_\mathrm{e}$ and kinetic energy $K$, hit the atom, of mass $M$ and at rest, head-on. If nothing changes inside the atom, the collision is elastic: it keeps both the momentum and the kinetic energy. M1 solved this case. With the mass ratio $q = M/m_\mathrm{e}$, the electron leaves with $(1 - q)/(1 + q)$ times its old velocity (@eq:elastic-at-rest). Its kinetic energy is then multiplied by $(1 - q)^2/(1 + q)^2$, and the atom takes the rest.
 
 ::: theorem thm:frh-elastic-fraction (Energy given away in a head-on elastic collision) {lean="none: the share is a target of the Lean list of Q1 (algebra from the collision tie of M1) that is not written yet"}
 An electron of mass $m_\mathrm{e}$ and kinetic energy $K$ hits an atom of mass $M$ at rest, head-on, and the collision is elastic. Then the electron gives the atom the share
@@ -36,7 +36,7 @@ So an electron in mercury vapour keeps its energy through many elastic collision
 
 ## An electron excites an atom
 
-A collision is inelastic when some kinetic energy goes into the inside of the atom. Classical physics pictured an atom as charges held by springs. Such an atom could take a little energy at every hit, and an electron would lose energy smoothly as it crossed the gas. Bohr's atom of Chapter 8 can take energy only in steps. It must jump from its ground state to an excited state. Let $E_\mathrm{x}$ be the energy of the first excited state above the ground state. A collision can give the atom $E_\mathrm{x}$ or more, and never less.
+Bounces cannot explain the falls of the current, since each one costs so little. A collision is inelastic when some kinetic energy goes into the inside of the atom. Classical physics pictured an atom as charges held by springs. Such an atom could take a little energy at every hit, and an electron would lose energy smoothly as it crossed the gas. Bohr's atom of Chapter 8 can take energy only in steps, by a jump from its ground state to an excited state. Let $E_\mathrm{x}$ be the energy of the first excited state above the ground state. A collision can give the atom $E_\mathrm{x}$ or more, and never less.
 
 Momentum limits how much the electron can give. In the centre-of-mass frame the total momentum is zero, so all the kinetic energy there can go into the atom. That energy is $KM/(m_\mathrm{e} + M)$ (@sec:centre-of-mass-frame), and it must reach $E_\mathrm{x}$. The electron therefore excites the atom only when
 $$

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.06pt" height="190.93pt" viewBox="0 0 377.06 190.93">
-<!-- figure q1-09-modern-curve from figs/Q1/q1-09-modern-curve.py, function modern_curve; no label -->
-<metadata id="m3-figure">{"name": "q1-09-modern-curve", "source": "figs/Q1/q1-09-modern-curve.py", "function": "modern_curve", "labels": [], "sha256": "65c18bfe5d2e3f328619943cf8a1e6fb76522d2c065861a9220788770299a529", "alt": "A graph of the collector current from 0 to 35 nA against the accelerating voltage from 0 to 60 V. The current stays below 1 nA up to about 15 V and then oscillates with a growing amplitude: small dips near 19 and 24 V, then larger ones, while the peaks rise to about 33 nA near 56 V. The dips from the 4th to the 12th are numbered. Dashed vertical lines mark the 4th dip at 19.4 V and the 12th at 58.6 V, and a double arrow between them is labelled 39.19 V = 8 × 4.90 V."}</metadata>
+<!-- figure q1-09-modern-curve from figs/Q1/q1-09-modern-curve.py, function modern_curve; fig:frh-modern-curve -->
+<metadata id="m3-figure">{"name": "q1-09-modern-curve", "source": "figs/Q1/q1-09-modern-curve.py", "function": "modern_curve", "labels": ["fig:frh-modern-curve"], "sha256": "65c18bfe5d2e3f328619943cf8a1e6fb76522d2c065861a9220788770299a529", "alt": "A graph of the collector current from 0 to 35 nA against the accelerating voltage from 0 to 60 V. The current stays below 1 nA up to about 15 V and then oscillates with a growing amplitude: small dips near 19 and 24 V, then larger ones, while the peaks rise to about 33 nA near 56 V. The dips from the 4th to the 12th are numbered. Dashed vertical lines mark the 4th dip at 19.4 V and the 12th at 58.6 V, and a double arrow between them is labelled 39.19 V = 8 × 4.90 V."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

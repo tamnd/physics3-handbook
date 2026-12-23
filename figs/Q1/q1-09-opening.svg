@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="376.63pt" height="190.77pt" viewBox="0 0 376.63 190.77">
-<!-- figure q1-09-opening from figs/Q1/q1-09-opening.py, function opening; no label -->
-<metadata id="m3-figure">{"name": "q1-09-opening", "source": "figs/Q1/q1-09-opening.py", "function": "opening", "labels": [], "sha256": "9d96083a4f3b8fa5a42d5b739f2b1884fc9b04f79416c4059068364049b93d72", "alt": "A graph of the current to the collector, from 0 to 350 scale divisions, against the accelerating voltage from 0 to 16 V. The current is zero up to about 1 V, rises to a peak of about 170 divisions near 4.8 V, falls steeply to about 40 divisions near 5.8 V, rises again to a peak of 270 divisions near 9.6 V, falls to about 75 divisions near 11.2 V and rises to a third peak of about 330 divisions near 14.6 V. Dashed vertical lines mark the three peaks, and double arrows between them are labelled 4.79 V and 5.04 V."}</metadata>
+<!-- figure q1-09-opening from figs/Q1/q1-09-opening.py, function opening; fig:frh-opening -->
+<metadata id="m3-figure">{"name": "q1-09-opening", "source": "figs/Q1/q1-09-opening.py", "function": "opening", "labels": ["fig:frh-opening"], "sha256": "afa3b6e7bdc46a3f96e0e1b280db039640da77a08620200668f74c3f3c5e93ed", "alt": "A graph of a current in scale divisions from 0 to 350 against the accelerating voltage from 0 to 16 V. Dots joined by straight lines rise from 0 to a peak of about 168 at 4.76 V, fall to about 40 near 5.8 V, rise to a higher peak of about 270 at 9.55 V, fall to about 76 near 11.2 V and rise to a third peak of about 335 at 14.59 V before they fall again. Dashed vertical lines mark the three peaks. Double arrows between them are labelled 4.79 V and 5.04 V."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

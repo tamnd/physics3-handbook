@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="368.4pt" height="114.1pt" viewBox="0 0 368.4 114.1">
-<!-- figure q1-09-free-paths from figs/Q1/q1-09-free-paths.py, function free_paths; no label -->
-<metadata id="m3-figure">{"name": "q1-09-free-paths", "source": "figs/Q1/q1-09-free-paths.py", "function": "free_paths", "labels": [], "sha256": "84ef5f7f1c2f83e5703a8f0f42c79fb70105fba74d369f37421bb4f1fcf51e20", "alt": "Two panels. Panel a: a strip with many small grey dots, the atoms, and a zigzag path of straight steps of different lengths from the left edge to the right edge; each step ends on a dot. Panel b: a falling curve of the share of electrons that go at least the distance x without a collision, from 1 at x equal to 0 down towards 0, against x in units of the mean free path from 0 to 5. A dashed line marks x equal to 1 mean free path, where the curve has fallen to 0.37."}</metadata>
+<!-- figure q1-09-free-paths from figs/Q1/q1-09-free-paths.py, function free_paths; fig:frh-free-paths -->
+<metadata id="m3-figure">{"name": "q1-09-free-paths", "source": "figs/Q1/q1-09-free-paths.py", "function": "free_paths", "labels": ["fig:frh-free-paths"], "sha256": "84ef5f7f1c2f83e5703a8f0f42c79fb70105fba74d369f37421bb4f1fcf51e20", "alt": "Two panels. Panel a: a strip with many small grey dots, the atoms, and a zigzag path of straight steps of different lengths from the left edge to the right edge; each step ends on a dot. Panel b: a falling curve of the share of electrons that go at least the distance x without a collision, from 1 at x equal to 0 down towards 0, against x in units of the mean free path from 0 to 5. A dashed line marks x equal to 1 mean free path, where the curve has fallen to 0.37."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

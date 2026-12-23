@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="361.77pt" height="121.38pt" viewBox="0 0 361.77 121.38">
-<!-- figure q1-09-collision from figs/Q1/q1-09-collision.py, function collision; no label -->
-<metadata id="m3-figure">{"name": "q1-09-collision", "source": "figs/Q1/q1-09-collision.py", "function": "collision", "labels": [], "sha256": "0ea3214ef46d05d2d03467f7f746eea9b151c99e52c494349c8a46367dcff7cd", "alt": "Two panels, each with an upper row labelled before and a lower row labelled after. In each upper row a small dark dot, the electron, moves right towards a large shaded circle, the mercury atom, with a long arrow. Panel a, elastic: in the lower row the electron moves left with an arrow as long as before, and the atom has a tiny arrow to the right. Panel b, inelastic: in the lower row the electron moves on to the right with an arrow less than half as long, and the atom has a ring around it labelled excited, 4.89 eV."}</metadata>
+<!-- figure q1-09-collision from figs/Q1/q1-09-collision.py, function collision; fig:frh-collision -->
+<metadata id="m3-figure">{"name": "q1-09-collision", "source": "figs/Q1/q1-09-collision.py", "function": "collision", "labels": ["fig:frh-collision"], "sha256": "0ea3214ef46d05d2d03467f7f746eea9b151c99e52c494349c8a46367dcff7cd", "alt": "Two panels, each with an upper row labelled before and a lower row labelled after. In each upper row a small dark dot, the electron, moves right towards a large shaded circle, the mercury atom, with a long arrow. Panel a, elastic: in the lower row the electron moves left with an arrow as long as before, and the atom has a tiny arrow to the right. Panel b, inelastic: in the lower row the electron moves on to the right with an arrow less than half as long, and the atom has a ring around it labelled excited, 4.89 eV."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

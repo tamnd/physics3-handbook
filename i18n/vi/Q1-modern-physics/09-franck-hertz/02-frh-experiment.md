@@ -1,7 +1,7 @@
 ---
 title: Thí nghiệm Franck-Hertz
 source: content/Q1-modern-physics/09-franck-hertz/02-frh-experiment.md
-source_hash: "c2500227"
+source_hash: "87fd722d"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Theo Mục 1, electron trong hơi thuỷ ngân giữ nguyên năng lượng cho 
 
 ## Ống thí nghiệm
 
-Một ống hiện đại có các bộ phận như ở @fig:frh-tube. Catôt được nung nóng phát ra electron. Lưới, một tấm lưới mịn đặt ở khoảng cách $L$, được giữ ở điện áp $V_\mathrm{a}$ cao hơn catôt, nên electron được tăng tốc về phía nó. Phần lớn electron bay qua lưới. Ngay sau lưới là một tấm cực góp, giữ ở điện áp thấp hơn lưới một lượng $V_\mathrm{r}$. Electron chỉ tới được cực góp nếu động năng của nó tại lưới lớn hơn $eV_\mathrm{r}$, còn những electron chậm hơn quay trở về lưới. Một đồng hồ đo dòng điện $I$ của các electron tới được cực góp. **Thí nghiệm Franck-Hertz** đo dòng điện này theo $V_\mathrm{a}$, với hơi thuỷ ngân hay một chất khí khác trong ống.
+Để bắt được khoảnh khắc va chạm, ống phân loại electron theo năng lượng còn lại ở cuối đường bay, @fig:frh-tube. Catôt được nung nóng phát ra electron. Lưới, một tấm lưới mịn đặt ở khoảng cách $L$, được giữ ở điện áp $V_\mathrm{a}$ cao hơn catôt, nên electron được tăng tốc về phía nó. Phần lớn electron bay qua lưới, và ngay sau lưới là một tấm cực góp, giữ ở điện áp thấp hơn lưới một lượng $V_\mathrm{r}$. Electron chỉ tới được cực góp nếu động năng tại lưới lớn hơn $eV_\mathrm{r}$, còn những electron chậm hơn quay trở lại. Một đồng hồ đo dòng điện $I$ của các electron tới được cực góp. **Thí nghiệm Franck-Hertz** đo dòng điện này theo $V_\mathrm{a}$, với hơi thuỷ ngân hay một chất khí khác trong ống.
 
 ::: figure fig:frh-tube {fig=q1-09-tube width=1}
 Phác hoạ một ống Franck-Hertz ngày nay, không theo tỉ lệ. Nguồn $V_\mathrm{a}$ tăng tốc electron từ catôt nung nóng về phía lưới. Nguồn $V_\mathrm{r}$ giữ cực góp thấp hơn lưới một chút, nên chỉ những electron có đủ năng lượng tại lưới mới được đếm. Lò nung quyết định áp suất của hơi thuỷ ngân.
@@ -36,7 +36,7 @@ Hãy theo dõi một electron trong mô hình đơn giản nhất, @fig:frh-pote
 
 Vậy dòng điện tăng theo $V_\mathrm{a}$ cho tới khi $eV_\mathrm{a}$ đạt $E_\mathrm{x}$. Khi đó electron mất năng lượng ngay trước lưới, và dòng điện giảm. Dòng điện tăng trở lại khi electron thu được hơn $eV_\mathrm{r}$ sau cú va chạm. Gần $V_\mathrm{a} = 2E_\mathrm{x}/e$, electron có thể kích thích hai nguyên tử trên đường đi, và dòng điện lại giảm. Mỗi đỉnh mới cần thêm một phần $E_\mathrm{x}$, nên các đỉnh cách nhau $E_\mathrm{x}/e$. Điện áp hãm làm các chỗ giảm sắc nét hơn: không có nó, electron vừa mất năng lượng vẫn trôi được tới cực góp.
 
-Đường cong thực thì trơn, không gãy góc. Electron rời catôt với năng lượng trải rộng vài phần mười electronvôn, và chúng không kích thích nguyên tử ở cùng một chỗ. Cả đường cong cũng có thể bị dịch đi. Catôt và lưới làm bằng hai kim loại khác nhau, và hai kim loại tiếp xúc nhau có hiệu điện thế $V_\mathrm{c} = (\phi_\mathrm{G} - \phi_\mathrm{K})/e$, chính là hiệu điện thế tiếp xúc ở @eq:pho-contact. Ở đây $\phi_\mathrm{G}$ là công thoát của lưới, còn $\phi_\mathrm{K}$ là công thoát của catôt. Khi đó electron tới lưới với $e(V_\mathrm{a} - V_\mathrm{c})$ chứ không phải $eV_\mathrm{a}$, và mọi đỉnh đều dịch đi $V_\mathrm{c}$.
+Đường cong thực thì trơn, không gãy góc. Electron rời catôt với năng lượng trải rộng vài phần mười electronvôn và chúng kích thích nguyên tử ở những chỗ khác nhau. Cả đường cong cũng có thể bị dịch đi. Catôt và lưới làm bằng hai kim loại khác nhau, và hai kim loại tiếp xúc nhau có hiệu điện thế $V_\mathrm{c} = (\phi_\mathrm{G} - \phi_\mathrm{K})/e$, chính là hiệu điện thế tiếp xúc ở @eq:pho-contact. Ở đây $\phi_\mathrm{G}$ là công thoát của lưới, còn $\phi_\mathrm{K}$ là công thoát của catôt. Khi đó electron tới lưới với $e(V_\mathrm{a} - V_\mathrm{c})$ chứ không phải $eV_\mathrm{a}$, và mọi đỉnh đều dịch đi $V_\mathrm{c}$.
 
 ::: law law:frh-peaks (Các đỉnh cách đều nhau) {evidence=xp:frh-1914 lean="none: an empirical law tested by measurement; Section 3 refines it"}
 Trong ống Franck-Hertz chứa hơi thuỷ ngân, dòng điện đạt đỉnh tại các điện áp tăng tốc
