@@ -17,7 +17,7 @@ Soap solution and oil are both clear, yet their films show strong colours. The c
 :::
 
 ::: misconception mis:ifr-thick-bright (A thicker film gives brighter colours)
-The brightest colours come from the thinnest films, a few hundred nanometres thick. In a thicker film many wavelengths reflect strongly at once, so their colours mix towards white. Above about \qty{1}{\micro m} a soap film looks a pale white (@sec:ifr-films). The coherence length of white light, about a micrometre, also sets a limit, since the two reflections stop interfering when the path difference exceeds it (@sec:ifr-two-beams).
+The brightest colours come from the thinnest films, a few hundred nanometres thick. In a thicker film many wavelengths reflect strongly at once, so their colours mix towards white. Above about \qty{1}{\micro m} a soap film looks a pale white (@sec:ifr-films). The coherence length of white light, about a micrometre, also sets a limit. The two reflections stop interfering when the path difference exceeds it (@sec:ifr-two-beams).
 :::
 
 ::: misconception mis:ifr-michelson-lambda (The Michelson measures the wavelength directly)

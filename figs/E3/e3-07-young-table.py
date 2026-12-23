@@ -28,7 +28,7 @@ assert v(424.2) < 0.01 and 0.02 < v(675.6) < 0.025 and v(555) == 1.0
 # where the name of each colour goes (nm, V), pos "center"
 PLACE = {"Violet": (447, 0.45), "Indigo": (472, 0.62), "Blue": (492, 0.80), "Green": (512, 0.97),
          "Yellow": (603, 0.99), "Orange": (636, 0.70), "Red": (664, 0.47)}
-EXTREME = {424.2: ("Extreme violet", (419, 0.93)), 675.6: ("Extreme red", (730, 0.62))}
+EXTREME = {424.2: ("Extreme violet", (430, 0.93)), 675.6: ("Extreme red", (730, 0.62))}
 assert [n for n, _ in YOUNG_TABLE if n not in ("Intermediate", "Extreme")] == \
     ["Red", "Orange", "Yellow", "Green", "Blue", "Indigo", "Violet"]
 

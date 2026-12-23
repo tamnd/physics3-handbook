@@ -223,7 +223,7 @@ In (a), put $e^{-iD} = -1$, write $r_1$ and $r_2$ with the indices, and clear th
 :::
 
 ::: solution exr:ifr-tilt
-(a) M1 and M2′ form a wedge of air of angle $\varepsilon$, with the thickness $d = \varepsilon s$ at the distance $s$ from the line where they cross. Near the axis $\cos\theta \approx 1$, so a fringe is bright where $2\varepsilon s = m\lambda$. Each fringe follows a line of constant $s$, so the fringes are straight. Neighbouring fringes differ by $\lambda$ in $2\varepsilon s$, so they lie $\lambda/(2\varepsilon)$ apart, as for the wedge of @eq:ifr-wedge.
+(a) M1 and M2′ form a wedge of air of angle $\varepsilon$. Its thickness is $d = \varepsilon s$ at the distance $s$ from the line where they cross. Near the axis $\cos\theta \approx 1$, so a fringe is bright where $2\varepsilon s = m\lambda$. Each fringe follows a line of constant $s$, so the fringes are straight. Neighbouring fringes differ by $\lambda$ in $2\varepsilon s$, so they lie $\lambda/(2\varepsilon)$ apart, as for the wedge of @eq:ifr-wedge.
 
 (b) $\varepsilon = \lambda/(2\Delta s) = \qty{632.8e-9}{m}/\qty{4.0e-3}{m} = \qty{1.6e-4}{rad}$, about $0.009^\circ$.
 
@@ -239,7 +239,7 @@ In (a), put $e^{-iD} = -1$, write $r_1$ and $r_2$ with the indices, and clear th
 
 (b) White-light fringes need the two paths to be equal within about \qty{1}{\micro m}. The arm of M1 is now \qty{156}{\micro m} longer in optical path. M2 must move away from BS by half of this, $(n - 1)t = \qty{78}{\micro m}$.
 
-(c) Suppose that $n$ changes by 0.01 across the visible. Then the path through the slip changes by $2 \times 0.01 \times \qty{150}{\micro m} = \qty{3}{\micro m}$ from violet to red. A move of M2 adds a path in air, the same for all colours, so it makes the paths equal for one colour at a time. The other colours stay out of step by up to \qty{3}{\micro m}, more than the coherence length of white light. A second slip in the other arm adds the same glass for each colour, so the paths become equal for all colours at once. This is the work of the compensator C.
+(c) Suppose that $n$ changes by 0.01 across the visible. Then the path through the slip changes by $2 \times 0.01 \times \qty{150}{\micro m} = \qty{3}{\micro m}$ from violet to red. A move of M2 adds a path in air, the same for all colours. So it makes the paths equal for one colour at a time. The other colours stay out of step by up to \qty{3}{\micro m}, more than the coherence length of white light. A second slip in the other arm adds the same glass for each colour, so the paths become equal for all colours at once. This is the work of the compensator C.
 :::
 
 ::: answer exr:ifr-ligo
@@ -291,7 +291,7 @@ The phase difference is $2\pi$ times the path difference divided by $\lambda$, a
 
 (b) In the evening $A + 2\sigma = 0.012 + 0.012 = 0.024$ fringe, so $v < \qty{29.8}{km/s} \times \sqrt{0.024/0.20} = \qty{10.3}{km/s}$.
 
-(c) The shift and the amplitude both go as $v^2$, so a fraction $f$ of the expected shift means the fraction $\sqrt{f}$ of the orbital speed. A twentieth gives $\sqrt{0.05} = 0.22$, about a fourth. A fortieth gives $\sqrt{0.025} = 0.16$, about a sixth.
+(c) The shift and the amplitude both go as $v^2$. So a fraction $f$ of the expected shift means the fraction $\sqrt{f}$ of the orbital speed. A twentieth gives $\sqrt{0.05} = 0.22$, about a fourth. A fortieth gives $\sqrt{0.025} = 0.16$, about a sixth.
 :::
 
 ## The lab

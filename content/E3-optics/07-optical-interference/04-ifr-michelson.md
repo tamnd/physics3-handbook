@@ -6,7 +6,7 @@ A film splits a wave into two beams, but both beams stay inside the film, and no
 
 ## Two arms
 
-Light from the source S meets the beam splitter BS, a glass plate with a thin layer of metal on one face, at $45^\circ$ (@fig:ifr-michelson (a)). The layer reflects about half of the amplitude and passes the rest, so BS splits the wave by amplitude division, as a film does. One beam goes to the mirror M1 and back, the other to the mirror M2 and back. At BS each returning beam splits again, and half of each goes on to the screen, where the two beams meet. This instrument is the **Michelson interferometer**.
+Light from the source S meets the beam splitter BS at $45^\circ$ (@fig:ifr-michelson (a)). BS is a glass plate with a thin layer of metal on one face. The layer reflects about half of the amplitude and passes the rest, so BS splits the wave by amplitude division, as a film does. One beam goes to the mirror M1 and back, the other to the mirror M2 and back. At BS each returning beam splits again, and half of each goes on to the screen, where the two beams meet. This instrument is the **Michelson interferometer**.
 
 ::: figure fig:ifr-michelson {fig=e3-07-michelson width=1}
 The Michelson interferometer, seen from above, not to scale. (a) The beam splitter BS sends half of the light from S to the mirror M1 and half to the mirror M2. The compensator C is a plate of the same glass as BS. The screen receives the two returning beams. (b) Seen from the screen, M2 lies at its image M2′ in BS. The two beams reflect as if from M1 and M2′, which form a film of air of thickness $d$.
@@ -14,7 +14,7 @@ The Michelson interferometer, seen from above, not to scale. (a) The beam splitt
 
 The beam to M1 crosses the glass of BS three times, and the beam to M2 only once. So a second plate C of the same glass and thickness, the compensator, sits in the arm of M2 without any metal layer. With it, both beams pass through the same glass, and only the lengths of the arms differ. For light of one colour the plate is not needed, since a fixed extra path moves all the fringes alike. For white light it matters, as the end of this section shows.
 
-The beam splitter is a mirror, so the screen sees M2 at its image M2′ (@fig:ifr-michelson (b)). The two beams then behave as if they reflected from M1 and from M2′, one behind the other. Let $d$ be the distance between M1 and M2′. The two mirrors act like the two faces of a film of air of thickness $d$, but a film that has no glass and whose thickness we can set with a screw. A ray at the angle $\theta$ to the axis of the arms sees the extra path of a film of index 1 (@eq:ifr-film-path):
+The beam splitter is a mirror, so the screen sees M2 at its image M2′ (@fig:ifr-michelson (b)). The two beams then behave as if they reflected from M1 and from M2′, one behind the other. Let $d$ be the distance between M1 and M2′. The two mirrors act like the two faces of a film of air of thickness $d$. This film has no glass, and a screw sets its thickness. A ray at the angle $\theta$ to the axis of the arms sees the extra path of a film of index 1 (@eq:ifr-film-path):
 $$ \Delta L_\mathrm{opt} = 2d\cos\theta . $$ {#eq:ifr-michelson-path}
 
 The two beams meet BS in different ways, and its reflections can add a fixed phase. This phase moves the whole pattern but does not change the spacing of the fringes, so we leave it out here.
@@ -40,7 +40,7 @@ $$ x = N\,\frac{\lambda}{2} . $$ {#eq:ifr-count}
 A count of fringes thus measures a length in half wavelengths (@fig:ifr-count). It also works the other way: a known move of the mirror and a count give the wavelength.
 
 ::: figure fig:ifr-count {fig=e3-07-count width=1 interactive=ifr-michelson}
-The count of fringes, for light of \qty{632.8}{nm}. (a) The rings when M2 has moved by 0, $\lambda/8$, $\lambda/4$ and $3\lambda/8$: the bright centre opens out into a new ring, and the centre turns dark. (b) The irradiance at the centre against the move $x$ of M2 from 0 to \qty{2}{\micro m}. Each peak is \qty{316.4}{nm} from the next. In the moving figure, drag the mirror and watch the rings run. The counter gives the move in half wavelengths.
+The count of fringes, for light of \qty{632.8}{nm}. (a) The rings when M2 has moved by 0, $\lambda/8$, $\lambda/4$ and $3\lambda/8$. The bright centre opens out into a new ring, and the centre turns dark. (b) The irradiance at the centre against the move $x$ of M2 from 0 to \qty{2}{\micro m}. Each peak is \qty{316.4}{nm} from the next. In the moving figure, drag the mirror and watch the rings run. The counter gives the move in half wavelengths.
 :::
 
 ::: example ex:ifr-michelson-count (A move of 10 µm)

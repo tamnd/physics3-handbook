@@ -9,7 +9,7 @@ In the 19th century light was a wave, and a wave seemed to need something to wav
 Let the apparatus move through the ether at the speed $v$, and let one arm of length $L$ point along the motion. Light in this arm goes against the stream on the way out and with it on the way back. The other arm, of the same length, lies across the motion.
 
 ::: derivation der:ifr-mm-times (The times in the two arms)
-In the frame of the apparatus the ether streams past at the speed $v$. Light in the arm along the motion moves at $c - v$ on the way out and at $c + v$ on the way back, so the round trip takes
+In the frame of the apparatus the ether streams past at the speed $v$. Light in the arm along the motion moves at $c - v$ on the way out and at $c + v$ on the way back. So the round trip takes
 $$ t_\parallel = \frac{L}{c - v} + \frac{L}{c + v} = \frac{2L}{c}\,\frac{1}{1 - \beta^2} , \qquad \beta = \frac{v}{c} . $$
 Light in the other arm must aim a little upstream, so that the stream does not carry it off the mirror. Its speed along the arm is then $\sqrt{c^2 - v^2}$ both ways, and
 $$ t_\perp = \frac{2L}{c}\,\frac{1}{\sqrt{1 - \beta^2}} . $$
@@ -22,7 +22,7 @@ $$ N = \frac{2L\beta^2}{\lambda} $$ {#eq:ifr-mm-shift}
 fringes. At an angle $\varphi$ between the arm and the motion, the same steps give the path difference $L\beta^2\cos 2\varphi$. So as the apparatus turns, the fringes should swing to and fro twice in each turn, with the amplitude $L\beta^2/\lambda$ (@fig:ifr-mm-layout (b)).
 
 ::: figure fig:ifr-mm-layout {fig=e3-07-mm-layout width=1}
-The apparatus of Michelson and Morley. (a) The plan of the stone, not to scale. Light from the lamp splits at the plate b, and mirrors at the corners of the stone send each beam to and fro across the stone before it returns. The compensator c sits in one beam, and the telescope receives both beams. (b) The expected fringe shift against the angle $\varphi$ of the turn, for $L = \qty{11}{m}$, $v = \qty{29.8}{km/s}$ and $\lambda = \qty{550}{nm}$. It swings by 0.4 fringe, twice in each turn.
+The apparatus of Michelson and Morley. (a) The plan of the stone, not to scale. Light from the lamp splits at the plate b. Mirrors at the corners of the stone send each beam to and fro across the stone before it returns. The compensator c sits in one beam, and the telescope receives both beams. (b) The expected fringe shift against the angle $\varphi$ of the turn, for $L = \qty{11}{m}$, $v = \qty{29.8}{km/s}$ and $\lambda = \qty{550}{nm}$. It swings by 0.4 fringe, twice in each turn.
 :::
 
 ::: example ex:ifr-mm-expected (The shift that Michelson and Morley expected)
@@ -39,19 +39,19 @@ The path difference in each position is $L\beta^2 = \qty{110}{nm}$, a fifth of a
 
 ## The interferometer on stone
 
-A shift of 0.4 fringe is easy to see, but the apparatus had to turn without bending, and the fringes are upset by the smallest strain or tremor. Michelson and Morley mounted the optics on a block of sandstone about \qty{1.5}{m} square and \qty{0.3}{m} thick [@michelson1887]. The stone sat on a ring of wood that floated on mercury in an iron trough, so that a gentle push now and then kept it turning slowly. Four mirrors at each corner folded the light to and fro, so that each arm was \qty{11}{m} long on a stone of \qty{1.5}{m} (@fig:ifr-mm-layout (a)). A wooden cover kept off draughts.
+A shift of 0.4 fringe is easy to see. But the apparatus had to turn without bending, and the smallest strain or tremor upsets the fringes. Michelson and Morley mounted the optics on a block of sandstone about \qty{1.5}{m} square and \qty{0.3}{m} thick [@michelson1887]. The stone sat on a ring of wood that floated on mercury in an iron trough. A gentle push now and then kept it turning slowly. Four mirrors at each corner folded the light to and fro, so that each arm was \qty{11}{m} long on a stone of \qty{1.5}{m} (@fig:ifr-mm-layout (a)). A wooden cover kept off draughts.
 
-The stone turned once in six minutes. Sixteen marks stood round the trough, and as each mark passed, an observer set the cross wire of a micrometer on a fringe and read the screw. Each set of readings covered six turns, and the tables give the mean of the six readings at each mark. The width of a fringe was about 50 divisions of the screw, so one division meant 0.02 of a wavelength.
+The stone turned once in six minutes. Sixteen marks stood round the trough. As each mark passed, an observer set the cross wire of a micrometer on a fringe and read the screw. Each set of readings covered six turns, and the tables give the mean of the six readings at each mark. The width of a fringe was about 50 divisions of the screw, so one division meant 0.02 of a wavelength.
 
 ## The 1887 readings
 
-The tables of 1887 give six sets: three near noon, on 8, 9 and 11 July, and three near six in the evening, on 8, 9 and 12 July. @fig:ifr-mm-data plots the readings of each set as fringe shifts against the mark. Two things stand out. Within each set the readings creep steadily up or down, by up to 0.65 fringe in one turn. And no swing of 0.4 fringe, twice in each turn, appears in any set.
+The tables of 1887 give six sets. Three are near noon, on 8, 9 and 11 July, and three near six in the evening, on 8, 9 and 12 July. @fig:ifr-mm-data plots the readings of each set as fringe shifts against the mark. Two things stand out. Within each set the readings creep steadily up or down, by up to 0.65 fringe in one turn. And no swing of 0.4 fringe, twice in each turn, appears in any set.
 
 ::: figure fig:ifr-mm-data {fig=e3-07-mm-data width=1}
-The readings of Michelson and Morley (1887), converted to fringes, against the mark of the turn. (a) The six sets as printed, near noon and in the evening, each with its own slow creep. (b) The noon and evening means after removing the straight-line creep, with the expected curve of amplitude 0.20 fringe and the fitted curves, whose amplitudes are 0.008 and 0.012 fringe. The error bars are the scatter about the fit, about 0.018 fringe.
+The readings of Michelson and Morley (1887), converted to fringes, against the mark of the turn. (a) The six sets as printed, near noon and in the evening, each with its own slow creep. (b) The noon and evening means after removing the straight-line creep. The expected curve has the amplitude 0.20 fringe, and the fitted curves have the amplitudes 0.008 and 0.012 fringe. The error bars are the scatter about the fit, about 0.018 fringe.
 :::
 
-The creep is not the ether. It runs in one direction through a whole turn, while the ether would give a swing that repeats every half turn. It comes from slow changes of temperature in the stone and the air, which change the lengths of the arms. A change of 1 part in $10^8$ in the length of one arm already moves the fringes by 0.4, as much as the whole effect that they sought. So we fit each set with a straight line for the creep plus a swing $A\cos 2(\varphi - \varphi_0)$, and we read off the amplitude $A$.
+The creep is not the ether. It runs in one direction through a whole turn, while the ether would give a swing that repeats every half turn. It comes from slow changes of temperature in the stone and the air, which change the lengths of the arms. A change of 1 part in $10^8$ in the length of one arm already moves the fringes by 0.4. This is as much as the whole effect that they sought. So we fit each set with a straight line for the creep plus a swing $A\cos 2(\varphi - \varphi_0)$, and we read off the amplitude $A$.
 
 | Set | Noon, 8 July | Noon, 9 July | Noon, 11 July | Evening, 8 July | Evening, 9 July | Evening, 12 July |
 | --- | --- | --- | --- | --- | --- | --- |

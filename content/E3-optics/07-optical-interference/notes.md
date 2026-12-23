@@ -13,7 +13,7 @@ Thomas Young read his Bakerian Lecture on the theory of light and colours to the
 :::
 
 ::: note {for=history}
-Albert Michelson built his first interferometer in 1881, at Berlin and Potsdam, with arms of about \qty{1.2}{m}. It found no swing, but the expected one was only 0.04 fringe [@michelson1887]. With Edward Morley in Cleveland he built the larger apparatus on stone, and they took the readings of this chapter at noon and in the evening in July 1887 [@michelson1887]. Michelson later used his interferometer to measure the standard metre at the International Bureau of Weights and Measures at Sèvres, in wavelengths of the red line of cadmium [@michelson1903]. In 1907 he received the Nobel Prize in Physics for his optical instruments of precision and the measurements that he made with them.
+Albert Michelson built his first interferometer in 1881, at Berlin and Potsdam, with arms of about \qty{1.2}{m}. It found no swing, but the expected one was only 0.04 fringe [@michelson1887]. With Edward Morley in Cleveland he built the larger apparatus on stone. In July 1887 they took the readings of this chapter at noon and in the evening [@michelson1887]. Michelson later used his interferometer at the International Bureau of Weights and Measures at Sèvres. There he measured the standard metre in wavelengths of the red line of cadmium [@michelson1903]. In 1907 he received the Nobel Prize in Physics for his optical instruments of precision and the measurements that he made with them.
 :::
 
 ## Where it goes

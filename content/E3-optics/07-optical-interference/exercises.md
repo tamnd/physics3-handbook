@@ -79,7 +79,7 @@ A Michelson with a glass cell of length $L$ in the arm of M2. A pump empties the
 :::
 
 ::: exercise exr:ifr-tilt {level=2 kind=derivation}
-In a Michelson lit by light of \qty{632.8}{nm}, the arms are equal, but M1 is tilted by the small angle $\varepsilon$ from the position parallel to M2′ (@fig:ifr-exr-tilt). (a) Show that the screen shows straight fringes, which lie $\lambda/(2\varepsilon)$ apart at the mirror. (b) The fringes at the mirror are \qty{2.0}{mm} apart. Find $\varepsilon$. (c) Describe what the fringes do when M2 moves by $\lambda/2$.
+A Michelson is lit by light of \qty{632.8}{nm}, and its arms are equal. But M1 is tilted by the small angle $\varepsilon$ from the position parallel to M2′ (@fig:ifr-exr-tilt). (a) Show that the screen shows straight fringes, which lie $\lambda/(2\varepsilon)$ apart at the mirror. (b) The fringes at the mirror are \qty{2.0}{mm} apart. Find $\varepsilon$. (c) Describe what the fringes do when M2 moves by $\lambda/2$.
 
 ::: figure fig:ifr-exr-tilt {fig=e3-07-exr-tilt width=0.75}
 The mirror M1 tilted by the angle $\varepsilon$ to the image M2′, not to scale. The two mirrors form a wedge of air, and the screen shows straight fringes.
@@ -109,7 +109,7 @@ An interferometer has arms folded to $L = \qty{30}{m}$ and is lit by a laser of 
 :::
 
 ::: exercise exr:ifr-mm-times {level=2 kind=derivation}
-(a) In the frame of the ether, the light in the arm across the motion runs along a slant line to the mirror and back, while the mirror moves on. Use the theorem of Pythagoras to find $t_\perp$ of @der:ifr-mm-times. (b) Show that the exact path difference is $c(t_\parallel - t_\perp) = L\beta^2(1 + \tfrac54\beta^2 + \ldots)$. Find by how much it differs from $L\beta^2$ for $L = \qty{11}{m}$ and $\beta = 10^{-4}$. (c) Suppose that the arm along the motion shrinks by the factor $\sqrt{1 - \beta^2}$. Show that the two times are then equal.
+(a) In the frame of the ether, the mirror of the arm across the motion moves on. So the light runs along a slant line to the mirror and back. Use the theorem of Pythagoras to find $t_\perp$ of @der:ifr-mm-times. (b) Show that the exact path difference is $c(t_\parallel - t_\perp) = L\beta^2(1 + \tfrac54\beta^2 + \ldots)$. Find by how much it differs from $L\beta^2$ for $L = \qty{11}{m}$ and $\beta = 10^{-4}$. (c) Suppose that the arm along the motion shrinks by the factor $\sqrt{1 - \beta^2}$. Show that the two times are then equal.
 :::
 
 ::: exercise exr:ifr-mm-speed {level=2 kind=computation}

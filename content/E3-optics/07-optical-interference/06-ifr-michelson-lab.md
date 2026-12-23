@@ -12,7 +12,7 @@ The set-up seen from above, not to scale. The laser and a short lens light the b
 
 A Michelson kit costs about 60 US dollars. It has a beam splitter, a compensator, two mirrors with fine tilt screws, and a micrometer screw that moves one mirror. On many kits a lever divides the move of the screw by a factor that the kit sheet gives. Here we take a kit whose screw moves the mirror by \qty{1}{\micro m} for each division. Read the sheet of your own kit and convert in the same way.
 
-The home build costs about 10 dollars. A microscope slide serves as the beam splitter, and two small mirrors from a make-up kit serve as M1 and M2. Glue them with dabs of hot glue to a heavy board, such as a thick chopping board or a paving slab. The plain glass of the slide reflects only about 4 percent at each face, so the beams are unequal, but even one percent of the power gives fringes with $\mathcal{V} = 0.2$ (@sec:ifr-two-beams). The home build has no fine screw, so it cannot do part 1. For part 2 it uses the wavelength on the label of the laser, often \qty{650}{nm}, which can be off by \qty{10}{nm}.
+The home build costs about 10 dollars. A microscope slide serves as the beam splitter, and two small mirrors from a make-up kit serve as M1 and M2. Glue them with dabs of hot glue to a heavy board, such as a thick chopping board or a paving slab. The plain glass of the slide reflects only about 4 percent at each face, so the beams are unequal. But even one percent of the power gives fringes with $\mathcal{V} = 0.2$ (@sec:ifr-two-beams). The home build has no fine screw, so it cannot do part 1. For part 2 it uses the wavelength on the label of the laser, often \qty{650}{nm}, which can be off by \qty{10}{nm}.
 
 ## The model
 
@@ -25,7 +25,7 @@ Aluminium has $\alpha = \qty{23.1e-6}{K^{-1}}$ near room temperature [@haynes201
 ::: lab lab:ifr-michelson-kitchen (A Michelson on the kitchen table) {kind=home kit=optics}
 *Goal.* Count the fringes for known moves of the mirror M2, and find the wavelength of the laser from the slope of $N$ against $x$. Count the fringes as a warm aluminium rod under M1 cools, and find the expansion coefficient of aluminium from @eq:ifr-lab-alpha.
 
-*Kit.* A Michelson kit, or the home build of a microscope slide and two small mirrors on a heavy board. A red laser pointer of class 2, with a power below 1 mW and a label that says so, in a clamp. A short lens, such as a magnifier lens of 25 to \qty{50}{mm} or a glass bead, to spread the beam. A round aluminium rod about \qty{100}{mm} long and 6 to \qty{10}{mm} across, with a small mirror glued to one end, and a clamp for its other end. A mug of hot water, a cloth, a kitchen thermometer with a probe, tape, a white card and a ruler. A phone with the free app phyphox, and a helper.
+*Kit.* A Michelson kit, or the home build of a microscope slide and two small mirrors on a heavy board. A red laser pointer of class 2, with a power below 1 mW and a label that says so, in a clamp. A short lens, such as a magnifier lens of 25 to \qty{50}{mm} or a glass bead, to spread the beam. A round aluminium rod about \qty{100}{mm} long and 6 to \qty{10}{mm} across, with a small mirror glued to one end. A clamp for its other end. A mug of hot water, a cloth, a kitchen thermometer with a probe, tape, a white card and a ruler. A phone with the free app phyphox, and a helper.
 
 *Steps.*
 
@@ -38,7 +38,7 @@ Aluminium has $\alpha = \qty{23.1e-6}{K^{-1}}$ near room temperature [@haynes201
 7. Start recording when the rod reads \qty{50}{°C}. Let the helper call out each step of \qty{3}{°C} as the rod cools, and mark the time of each call on the graph. Stop at \qty{32}{°C}, and count the peaks between the calls.
 
 ::: safety
-The laser is a red pointer of class 2, below 1 mW. Never look into the beam, and never look at its reflection in a mirror or in the beam splitter. A Michelson sends part of the light back towards the laser and part out to the card: look only at the card. Keep the beam below the height of the eyes, and never point it at a person or an animal. Hot water scalds: fill the mug below \qty{80}{°C}, keep it on a stable table away from the board, and wring out the cloth before you touch the rod. The edges of a microscope slide are sharp; cover them with tape.
+The laser is a red pointer of class 2, below 1 mW. Never look into the beam, and never look at its reflection in a mirror or in the beam splitter. A Michelson sends part of the light back towards the laser and part out to the card: look only at the card. Keep the beam below the height of the eyes, and never point it at a person or an animal. Hot water scalds. Fill the mug below \qty{80}{°C} and keep it on a stable table away from the board. Wring out the cloth before you touch the rod. The edges of a microscope slide are sharp; cover them with tape.
 :::
 :::
 
@@ -52,7 +52,7 @@ The laser is a red pointer of class 2, below 1 mW. Never look into the beam, and
 
 : Simulated counts of fringes for moves of the screw, from the start of the run. {#tbl:ifr-lab-screw}
 
-A straight line through the origin fits the counts of @tbl:ifr-lab-screw with the slope $3.068$ fringes per micrometre, and the counts scatter about it by less than one fringe. So $\lambda = 2/(\qty{3.068}{\micro m^{-1}}) = \qty{651.9}{nm}$ (@fig:ifr-lab-count (a)). The scatter gives an error of only \qty{0.9}{nm}. The screw is the weak point: a reading to half a division and a pitch known to 1 percent give $\lambda = (652 \pm 7)\ \mathrm{nm}$. Red laser pointers are sold at 635 to \qty{660}{nm}, and the label of this one said \qty{650}{nm}.
+A straight line through the origin fits the counts of @tbl:ifr-lab-screw with the slope $3.068$ fringes per micrometre. The counts scatter about it by less than one fringe. So $\lambda = 2/(\qty{3.068}{\micro m^{-1}}) = \qty{651.9}{nm}$ (@fig:ifr-lab-count (a)). The scatter gives an error of only \qty{0.9}{nm}. The screw is the weak point: a reading to half a division and a pitch known to 1 percent give $\lambda = (652 \pm 7)\ \mathrm{nm}$. Red laser pointers are sold at 635 to \qty{660}{nm}, and the label of this one said \qty{650}{nm}.
 
 | $T$ (°C) | 50 | 47 | 44 | 41 | 38 | 35 | 32 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ $$ \alpha = \frac{\qty{651.9e-9}{m}}{2 \times \qty{0.1000}{m}} \times \qty{7.07}
 The slope adds 0.6 percent to the error, the wavelength 1 percent and the length, read to \qty{0.5}{mm}, 0.5 percent. Together they give $\alpha = (23.0 \pm 0.3) \times 10^{-6}\ \mathrm{K^{-1}}$, against \qty{23.1e-6}{K^{-1}} from the tables.
 
 ::: figure fig:ifr-lab-count {fig=e3-07-lab-count width=1}
-The simulated readings of @tbl:ifr-lab-screw and @tbl:ifr-lab-rod, not a measurement. (a) The count $N$ against the move $x$ of the screw, with the line through the origin of slope $2/\lambda$ for $\lambda = \qty{651.9}{nm}$. (b) The count against the temperature of the rod as it cools from 50 to \qty{32}{°C}, with the fitted line of slope $-7.07$ fringes per kelvin.
+The simulated readings of @tbl:ifr-lab-screw and @tbl:ifr-lab-rod, not a measurement. (a) The count $N$ against the move $x$ of the screw, with the line through the origin of slope $2/\lambda$ for $\lambda = \qty{651.9}{nm}$. (b) The count against the temperature of the rod as it cools from 50 to \qty{32}{°C}. The fitted line has the slope $-7.07$ fringes per kelvin.
 :::
 
-*Uncertainty.* The error of $\pm 0.3 \times 10^{-6}$ counts only the scatter, the wavelength and the length. The thermometer reads the surface of the rod, which cools first, so it runs a little ahead of the metal inside. Cool the rod slowly, or wrap it loosely in paper, to make this lag small. Warm air near the rod also has a lower index, and as this air cools, its fringes add to those of the rod (@exr:ifr-lab-air). Run the count once more with a cold rod and a warm cloth held near it but not on it, and see whether the fringes move. The home build, with the wavelength from the label, reaches $\alpha$ to about 5 percent if the board stays at room temperature. A wooden board that warms creeps, and its creep adds fringes of its own.
+*Uncertainty.* The error of $\pm 0.3 \times 10^{-6}$ counts only the scatter, the wavelength and the length. The thermometer reads the surface of the rod, which cools first, so it runs a little ahead of the metal inside. Cool the rod slowly, or wrap it loosely in paper, to make this lag small. Warm air near the rod also has a lower index, and as this air cools, its fringes add to those of the rod (@exr:ifr-lab-air). Run the count once more with a cold rod and a warm cloth near it but not on it. See whether the fringes move. The home build, with the wavelength from the label, reaches $\alpha$ to about 5 percent if the board stays at room temperature. A wooden board that warms creeps, and its creep adds fringes of its own.
