@@ -11,7 +11,7 @@ from _f1_10 import SEDOV
 XI = [r[0] for r in SEDOV]
 CURVES = [(1, "series1", "solid", r"\rho/\rho_2", 0.93, "left"),
           (2, "series2", "dashed", r"u/u_2", 0.45, "above left"),
-          (3, "accent", "solid", r"p/p_2", 0.25, "above")]
+          (3, "series3", "dotted", r"p/p_2", 0.25, "above")]
 
 
 def at(k, xi):
@@ -27,7 +27,7 @@ ALT = ("A graph of three curves against xi = r over R, from 0 to 1 across, with 
        "over its value behind the front, marked rho over rho 2, is near zero over most of the radius and rises "
        "steeply to 1 in the last tenth. The speed over its value behind the front, marked u over u 2, dashed, rises "
        "nearly in a straight line from 0 at the centre to 1 at the front. The pressure over its value behind the "
-       "front, marked p over p 2, in the accent, is flat near 0.37 over the inner half and rises to 1 at the front.")
+       "front, marked p over p 2, dotted, is flat near 0.37 over the inner half and rises to 1 at the front.")
 
 
 @figure("f1-10-sedov", size=(WIDE, 2.7), alt=ALT)

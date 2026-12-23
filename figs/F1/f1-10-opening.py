@@ -25,7 +25,7 @@ ALT = ("Two groups of square grey frames, three for ink on the left, marked ink 
        "fireball on the right, marked Trinity fireball, each group in two rows. In the upper row the ink frames are "
        "marked 1 min, 4 min and 16 min, and hold a soft blue cloud of rings that grows from a small spot to a cloud "
        "that nearly fills the frame; a bar under them is marked 2 mm. The fireball frames are marked 0.94 ms, 3.80 "
-       "ms and 15.0 ms, and hold a disc in the accent with a dark edge that grows from a small disc to one that "
+       "ms and 15.0 ms, and hold an amber disc with a dark edge that grows from a small disc to one that "
        "nearly fills the frame; a bar under them is marked 50 m. In the lower row the three clouds are drawn the "
        "same size, and so are the three discs.")
 
@@ -42,7 +42,7 @@ def cloud(c, p, s):
 
 
 def fireball(c, p, r):
-    c.circle(p, r, color="accent", width=1.2, fill=tint("accent", 0.6))
+    c.circle(p, r, color="series2", width=1.2, fill=tint("series2", 0.6))
 
 
 @figure("f1-10-opening", size=(FULL, 2.6), alt=ALT)

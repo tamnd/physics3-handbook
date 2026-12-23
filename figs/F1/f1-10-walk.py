@@ -19,11 +19,11 @@ assert sum(COUNTS) == WALK_M
 
 ALT = ("Two graphs side by side, marked simulated. On the left, the place x of a walker, from minus 100 to 100 up, "
        "against the number of steps N, from 0 to 1000 across. Five jagged lines in five colours start at 0 and "
-       "wander up and down; at 1000 steps they end between about minus 50 and 50. Two smooth curves in the accent, "
+       "wander up and down; at 1000 steps they end between about minus 50 and 50. Two smooth dark curves, "
        "marked plus and minus the square root of N, open out from 0 to about plus and minus 32 at 1000 steps. On "
        "the right, a histogram of the end points of 2000 walks, from minus 120 to 120 across, with the number of "
        "walkers in each bin up to about 260. The bars rise to a peak at 0 and fall on both sides, and a smooth bell "
-       "curve in the accent follows their tops.")
+       "dark curve follows their tops.")
 
 
 @figure("f1-10-walk", size=(FULL, 2.6), alt=ALT)
@@ -35,9 +35,9 @@ def walk(c):
         c.path(f.pts(range(0, WALK_N + 1, 2), p[::2]), color=col, width=0.5)
     ns = list(range(0, WALK_N + 1, 10))
     for sgn in (1, -1):
-        c.path(f.pts(ns, [sgn * math.sqrt(n) for n in ns]), color="accent", width=1.2)
-    c.label(f(1000, math.sqrt(1000)), r"+\sqrt{N}", pos="above left", gap=6, color="accent")
-    c.label(f(1000, -math.sqrt(1000)), r"-\sqrt{N}", pos="below left", gap=6, color="accent")
+        c.path(f.pts(ns, [sgn * math.sqrt(n) for n in ns]), color="ink", width=1.2)
+    c.label(f(1000, math.sqrt(1000)), r"+\sqrt{N}", pos="above left", gap=6, color="ink")
+    c.label(f(1000, -math.sqrt(1000)), r"-\sqrt{N}", pos="below left", gap=6, color="ink")
     top = 280
     g = Frame(c, (-120, 120), (0, top), (3.0, 0, 5.1, 2.0))
     g.axes(xlabel="end", ylabel="walkers", xticks=[-100, 0, 100], yticks=[0, 100, 200],
@@ -49,6 +49,6 @@ def walk(c):
     s = math.sqrt(WALK_N)
     xs = [-120 + 240 * i / 240 for i in range(241)]
     c.path(g.pts(xs, [WALK_M * BIN * math.exp(-x * x / (2 * s * s)) / (s * math.sqrt(2 * math.pi)) for x in xs]),
-           color="accent", width=1.2)
+           color="ink", width=1.2)
     c.text(f(0, 100), "simulated", pos="below right", gap=4, color="mutedtext")
     c.text(g(-120, top), "simulated", pos="below right", gap=4, color="mutedtext")

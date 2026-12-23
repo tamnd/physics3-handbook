@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Diện tích, thể tích và độ bền
 
 ::: exercise exr:scl-flour {level=2 kind=computation}
-Bột mì gồm những hạt nhỏ (@fig:scl-exr-flour). (a) Hãy chứng tỏ rằng $N$ quả cầu bằng nhau có đường kính $d$ và khối lượng riêng $\rho$, với tổng khối lượng $M$, có tổng diện tích $6M/(\rho d)$. (b) Hãy tìm diện tích của các hạt trong 1,0 kg bột mì, với $d = \qty{50}{\micro m}$ và $\rho = \qty{1500}{kg/m^3}$. (c) Hãy so sánh nó với diện tích của một khối lập phương có cùng khối lượng và cùng khối lượng riêng. (d) Một bao bột mì cháy chậm, nhưng một đám mây bụi bột mì trong không khí có thể nổ. Vì sao?
+Bột mì gồm những hạt nhỏ (@fig:scl-exr-flour). (a) Hãy chứng tỏ rằng $N$ quả cầu bằng nhau có đường kính $d$ và khối lượng riêng $\rho$, với tổng khối lượng $M$, có tổng diện tích $6M/(\rho d)$. (b) Hãy tìm diện tích của các hạt trong 1,0 kg bột mì, với $d = \qty{50}{\mu m}$ và $\rho = \qty{1500}{kg/m^3}$. (c) Hãy so sánh nó với diện tích của một khối lập phương có cùng khối lượng và cùng khối lượng riêng. (d) Một bao bột mì cháy chậm, nhưng một đám mây bụi bột mì trong không khí có thể nổ. Vì sao?
 :::
 
 ::: figure fig:scl-exr-flour {fig=f1-07-exr-flour width=1}

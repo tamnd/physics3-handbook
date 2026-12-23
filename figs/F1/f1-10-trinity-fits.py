@@ -1,6 +1,6 @@
 """F1, Chapter 10, fig:ssm-trinity-fits. The radius of the Trinity fireball divided by t^(2/5), against the time on a
 log axis, from Table 1 of Taylor (1950) (data/F1/taylor-trinity). The first point is hollow and is not in the fits. The
-level line in the accent is the fit of lg R = A + (2/5) lg t (_f1_10.A_FIX); the grey line is the fit with the
+level line in the accent is the fit of log10 R = A + (2/5) log10 t (_f1_10.A_FIX); the grey line is the fit with the
 exponent free (_f1_04.fit), drawn as 10^a t^(b - 2/5).
 """
 
