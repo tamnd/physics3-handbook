@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: một chiếc ly ngân vang"
 source: content/F2-measurement-and-uncertainty/10-goodness-of-fit/07-gof-sound-decay-lab.md
-source_hash: "11be11a0"
+source_hash: "c91899a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -60,7 +60,7 @@ Bản ghi mô phỏng của chiếc ly ngân vang. (a) 46 mức âm từ 0 đế
 :::
 
 Phép khớp có trọng số cho
-$$ A = \qty{-11.83}{dB} , \quad u(A) = \qty{0.14}{dB} , \quad B = \qty{-10.320}{dB/s} , \quad u(B) = \qty{0.080}{dB/s} . $$
+$$ A = -11.83\ \mathrm{dB} , \quad u(A) = 0.14\ \mathrm{dB} , \quad B = -10.320\ \mathrm{dB/s} , \quad u(B) = 0.080\ \mathrm{dB/s} . $$
 Khi đó $\chi^2 = 140{,}7$ với $\nu = 29$, khi bình phương rút gọn bằng 4,85 và tỉ số Birge bằng 2,20. Xác suất có một khi bình phương lớn cỡ này, nếu đường thẳng và $u$ đều đúng, là $1{,}3 \times 10^{-16}$. Có điều gì đó sai.
 
 *Các phần dư.* @fig:gof-lab-level (b) chỉ ra lỗi. Các phần dư không tản ngẫu nhiên: chúng lên xuống theo một dạng sóng, các đỉnh cách nhau khoảng 0,8 s. Các dấu tạo thành 11 loạt trong khi kì vọng là 16,5, và xác suất có từ 11 loạt trở xuống là 0,033. Một sóng có chu kì 0,8 s là một phách ở $1/0{,}8 = 1{,}25$ Hz. Một chiếc ly thật không bao giờ tròn hoàn hảo, nên mode dao động chính của nó tách thành hai mode có tần số hơi khác nhau. Tổng của chúng to lên rồi nhỏ đi theo tần số hiệu. Đường thẳng là mô hình đúng cho sự tắt dần, nhưng không đúng cho toàn bộ âm.

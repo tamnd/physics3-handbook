@@ -56,7 +56,7 @@ The simulated record of the ringing glass. (a) The 46 sound levels from 0 to 4.5
 :::
 
 The weighted fit gives
-$$ A = \qty{-11.83}{dB} , \quad u(A) = \qty{0.14}{dB} , \quad B = \qty{-10.320}{dB/s} , \quad u(B) = \qty{0.080}{dB/s} . $$
+$$ A = -11.83\ \mathrm{dB} , \quad u(A) = 0.14\ \mathrm{dB} , \quad B = -10.320\ \mathrm{dB/s} , \quad u(B) = 0.080\ \mathrm{dB/s} . $$
 Then $\chi^2 = 140.7$ for $\nu = 29$, a reduced chi-square of 4.85 and a Birge ratio of 2.20. The probability of a chi-square this large, if the line and the $u$ were right, is $1.3 \times 10^{-16}$. Something is wrong.
 
 *The residuals.* @fig:gof-lab-level (b) shows the fault. The residuals are not scattered: they rise and fall in a wave, with crests about 0.8 s apart. The signs form 11 runs where 16.5 are expected, and the probability of 11 or fewer is 0.033. A wave with a period of 0.8 s is a beat at $1/0.8 = 1.25$ Hz. A real glass is never perfectly round, so its main mode of vibration splits into two with slightly different frequencies. Their sum swells and fades at the difference frequency. The line is the right model for the decay, but not for the whole sound.

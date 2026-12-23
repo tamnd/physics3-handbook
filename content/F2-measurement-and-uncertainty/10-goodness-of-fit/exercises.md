@@ -81,11 +81,11 @@ Add the term $Dx^3$ to the quadratic of @ex:gof-pontius, with the same data and 
 :::
 
 ::: exercise exr:gof-glass-tau {level=2 kind=computation}
-Use the simulated readings of the ringing glass in @sec:gof-sound-decay-lab, with $u = \qty{0.40}{dB}$. (a) From $B = \qty{-10.320}{dB/s}$ and $u(B) = \qty{0.080}{dB/s}$, find $\tau$ and $u(\tau)$ by @eq:gof-tau. (b) Fit only the 25 readings from 0 to 2.4 s, three periods of the beat. Find $B$, $\chi^2$, the Birge ratio, and $\tau$ with its scaled $u$. (c) Compare both results with the value 0.850 s used in the simulation. Why does the shorter fit do better, although it uses fewer readings?
+Use the simulated readings of the ringing glass in @sec:gof-sound-decay-lab, with $u = 0.40\ \mathrm{dB}$. (a) From $B = -10.320\ \mathrm{dB/s}$ and $u(B) = 0.080\ \mathrm{dB/s}$, find $\tau$ and $u(\tau)$ by @eq:gof-tau. (b) Fit only the 25 readings from 0 to 2.4 s, three periods of the beat. Find $B$, $\chi^2$, the Birge ratio, and $\tau$ with its scaled $u$. (c) Compare both results with the value 0.850 s used in the simulation. Why does the shorter fit do better, although it uses fewer readings?
 :::
 
 ::: exercise exr:gof-knee {level=2 kind=context}
-A second simulated glass has two modes that decay at different rates. @fig:gof-exr-knee shows its level against time and the residuals of a line fitted from 0 to 3.0 s: $B = \qty{-12.03}{dB/s}$, $\chi^2 = 1469$ for $\nu = 29$. (a) Describe the pattern of the residuals. What does it say about the model? (b) The modes start with amplitudes in the ratio 10 to 1 and have the decay times 0.40 s and 1.50 s. Find the time at which they are equally loud. (c) A line fitted from 0 to 0.8 s gives $B = \qty{-21.43}{dB/s}$, and one fitted from 2.0 to 3.0 s gives $B = \qty{-7.01}{dB/s}$. Find $\tau$ from each, and compare with the two decay times. Why is the second farther off?
+A second simulated glass has two modes that decay at different rates. @fig:gof-exr-knee shows its level against time and the residuals of a line fitted from 0 to 3.0 s: $B = -12.03\ \mathrm{dB/s}$, $\chi^2 = 1469$ for $\nu = 29$. (a) Describe the pattern of the residuals. What does it say about the model? (b) The modes start with amplitudes in the ratio 10 to 1 and have the decay times 0.40 s and 1.50 s. Find the time at which they are equally loud. (c) A line fitted from 0 to 0.8 s gives $B = -21.43\ \mathrm{dB/s}$, and one fitted from 2.0 to 3.0 s gives $B = -7.01\ \mathrm{dB/s}$. Find $\tau$ from each, and compare with the two decay times. Why is the second farther off?
 :::
 
 ::: figure fig:gof-exr-knee {fig=f2-10-exr-knee width=1}

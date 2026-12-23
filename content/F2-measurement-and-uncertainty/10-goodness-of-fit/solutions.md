@@ -155,7 +155,7 @@ The exact values, by @eq:gof-tail, are 0.092, 0.070, 0.981 and 0.029. Fits (a) a
 :::
 
 ::: solution exr:gof-glass-tau
-(a) $\tau = 20/(10.320 \ln 10) = \qty{0.8417}{s}$, and $u(\tau) = 0.8417 \times 0.080/10.320 = \qty{0.0066}{s}$. (b) The 25 readings give $B = \qty{-10.217}{dB/s}$ with $u(B) = \qty{0.111}{dB/s}$, and $\chi^2 = 117.1$ for $\nu = 23$. The Birge ratio is 2.26. Then $\tau = \qty{0.8501}{s}$, with $u(\tau) = \qty{0.0092}{s}$ from the fit and 0.021 s after scaling. (c) The full fit lies 0.0083 s below 0.850 s, the short one only 0.0001 s above it. The beat adds a wave to the level. Over a whole number of periods the wave has no trend, so it adds scatter but no tilt. From 0 to 3.0 s there are 3.75 periods, and the extra three quarters of a period tilt the line. The short fit has a larger $u$, but less bias.
+(a) $\tau = 20/(10.320 \ln 10) = \qty{0.8417}{s}$, and $u(\tau) = 0.8417 \times 0.080/10.320 = \qty{0.0066}{s}$. (b) The 25 readings give $B = -10.217\ \mathrm{dB/s}$ with $u(B) = 0.111\ \mathrm{dB/s}$, and $\chi^2 = 117.1$ for $\nu = 23$. The Birge ratio is 2.26. Then $\tau = \qty{0.8501}{s}$, with $u(\tau) = \qty{0.0092}{s}$ from the fit and 0.021 s after scaling. (c) The full fit lies 0.0083 s below 0.850 s, the short one only 0.0001 s above it. The beat adds a wave to the level. Over a whole number of periods the wave has no trend, so it adds scatter but no tilt. From 0 to 3.0 s there are 3.75 periods, and the extra three quarters of a period tilt the line. The short fit has a larger $u$, but less bias.
 :::
 
 ::: answer exr:gof-knee
@@ -163,7 +163,7 @@ The exact values, by @eq:gof-tail, are 0.092, 0.070, 0.981 and 0.029. Fits (a) a
 :::
 
 ::: solution exr:gof-knee
-(a) The residuals run from $+14$ down to about $-9$ near 1.2 s and back up to $+10$, with only 3 runs. The level bends: it falls fast at first, then slowly. The model of one exponential is wrong. (b) The amplitudes are equal when $e^{-t/0.40} = 0.10\, e^{-t/1.50}$, so $t = \ln 10/(1/0.40 - 1/1.50) = \qty{1.26}{s}$, close to the bottom of the U. (c) $\tau = 20/(21.43 \ln 10) = \qty{0.405}{s}$, with $u = \qty{0.010}{s}$, close to 0.40 s. $\tau = 20/(7.01 \ln 10) = \qty{1.24}{s}$, with $u = \qty{0.07}{s}$, 0.26 s short of 1.50 s. Two causes pull the second value. The fast mode still adds 0.27 dB to the level at 2.0 s and almost nothing at 3.0 s, which steepens the slope by about 0.24 dB/s. The rest, about 1.0 dB/s, is the scatter of only 11 readings over 1 s, 2.6 times $u(B) = \qty{0.38}{dB/s}$. A fit of both modes at once would use all the readings.
+(a) The residuals run from $+14$ down to about $-9$ near 1.2 s and back up to $+10$, with only 3 runs. The level bends: it falls fast at first, then slowly. The model of one exponential is wrong. (b) The amplitudes are equal when $e^{-t/0.40} = 0.10\, e^{-t/1.50}$, so $t = \ln 10/(1/0.40 - 1/1.50) = \qty{1.26}{s}$, close to the bottom of the U. (c) $\tau = 20/(21.43 \ln 10) = \qty{0.405}{s}$, with $u = \qty{0.010}{s}$, close to 0.40 s. $\tau = 20/(7.01 \ln 10) = \qty{1.24}{s}$, with $u = \qty{0.07}{s}$, 0.26 s short of 1.50 s. Two causes pull the second value. The fast mode still adds 0.27 dB to the level at 2.0 s and almost nothing at 3.0 s, which steepens the slope by about 0.24 dB/s. The rest, about 1.0 dB/s, is the scatter of only 11 readings over 1 s, 2.6 times $u(B) = 0.38\ \mathrm{dB/s}$. A fit of both modes at once would use all the readings.
 :::
 
 ::: answer exr:gof-lab-own

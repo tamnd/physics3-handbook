@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-measurement-and-uncertainty/10-goodness-of-fit/solutions.md
-source_hash: "c0b51d20"
+source_hash: "1f4cb001"
 translator: agent
 reviewed_by: ""
 ---
@@ -159,7 +159,7 @@ Các giá trị chính xác, theo @eq:gof-tail, là 0,092, 0,070, 0,981 và 0,02
 :::
 
 ::: solution exr:gof-glass-tau
-(a) $\tau = 20/(10{,}320 \ln 10) = \qty{0.8417}{s}$, và $u(\tau) = 0{,}8417 \times 0{,}080/10{,}320 = \qty{0.0066}{s}$. (b) 25 số đọc cho $B = \qty{-10.217}{dB/s}$ với $u(B) = \qty{0.111}{dB/s}$, và $\chi^2 = 117{,}1$ với $\nu = 23$. Tỉ số Birge là 2,26. Khi đó $\tau = \qty{0.8501}{s}$, với $u(\tau) = \qty{0.0092}{s}$ từ phép khớp và 0,021 s sau khi nhân hệ số. (c) Phép khớp đầy đủ nằm dưới 0,850 s một khoảng 0,0083 s, phép khớp ngắn chỉ nằm trên nó 0,0001 s. Phách cộng một sóng vào mức âm. Trên một số nguyên chu kì, sóng này không có xu hướng, nên nó thêm độ tản nhưng không làm nghiêng. Từ 0 đến 3,0 s có 3,75 chu kì, và ba phần tư chu kì dư ra làm nghiêng đường thẳng. Phép khớp ngắn có $u$ lớn hơn, nhưng độ chệch nhỏ hơn.
+(a) $\tau = 20/(10{,}320 \ln 10) = \qty{0.8417}{s}$, và $u(\tau) = 0{,}8417 \times 0{,}080/10{,}320 = \qty{0.0066}{s}$. (b) 25 số đọc cho $B = -10{,}217\ \mathrm{dB/s}$ với $u(B) = 0{,}111\ \mathrm{dB/s}$, và $\chi^2 = 117{,}1$ với $\nu = 23$. Tỉ số Birge là 2,26. Khi đó $\tau = \qty{0.8501}{s}$, với $u(\tau) = \qty{0.0092}{s}$ từ phép khớp và 0,021 s sau khi nhân hệ số. (c) Phép khớp đầy đủ nằm dưới 0,850 s một khoảng 0,0083 s, phép khớp ngắn chỉ nằm trên nó 0,0001 s. Phách cộng một sóng vào mức âm. Trên một số nguyên chu kì, sóng này không có xu hướng, nên nó thêm độ tản nhưng không làm nghiêng. Từ 0 đến 3,0 s có 3,75 chu kì, và ba phần tư chu kì dư ra làm nghiêng đường thẳng. Phép khớp ngắn có $u$ lớn hơn, nhưng độ chệch nhỏ hơn.
 :::
 
 ::: answer exr:gof-knee
@@ -167,7 +167,7 @@ Các giá trị chính xác, theo @eq:gof-tail, là 0,092, 0,070, 0,981 và 0,02
 :::
 
 ::: solution exr:gof-knee
-(a) Các phần dư đi từ $+14$ xuống khoảng $-9$ gần 1,2 s rồi lên lại $+10$, chỉ với 3 loạt. Mức âm bị cong: lúc đầu giảm nhanh, sau đó giảm chậm. Mô hình một hàm mũ là sai. (b) Các biên độ bằng nhau khi $e^{-t/0{,}40} = 0{,}10\, e^{-t/1{,}50}$, nên $t = \ln 10/(1/0{,}40 - 1/1{,}50) = \qty{1.26}{s}$, gần đáy của hình chữ U. (c) $\tau = 20/(21{,}43 \ln 10) = \qty{0.405}{s}$, với $u = \qty{0.010}{s}$, gần 0,40 s. $\tau = 20/(7{,}01 \ln 10) = \qty{1.24}{s}$, với $u = \qty{0.07}{s}$, thiếu 0,26 s so với 1,50 s. Hai nguyên nhân kéo lệch giá trị thứ hai. Mode nhanh vẫn cộng 0,27 dB vào mức âm ở 2,0 s và gần như không gì ở 3,0 s, điều này làm hệ số góc dốc thêm khoảng 0,24 dB/s. Phần còn lại, khoảng 1,0 dB/s, là độ tản của chỉ 11 số đọc trên 1 s, bằng 2,6 lần $u(B) = \qty{0.38}{dB/s}$. Một phép khớp cả hai mode cùng lúc sẽ dùng được mọi số đọc.
+(a) Các phần dư đi từ $+14$ xuống khoảng $-9$ gần 1,2 s rồi lên lại $+10$, chỉ với 3 loạt. Mức âm bị cong: lúc đầu giảm nhanh, sau đó giảm chậm. Mô hình một hàm mũ là sai. (b) Các biên độ bằng nhau khi $e^{-t/0{,}40} = 0{,}10\, e^{-t/1{,}50}$, nên $t = \ln 10/(1/0{,}40 - 1/1{,}50) = \qty{1.26}{s}$, gần đáy của hình chữ U. (c) $\tau = 20/(21{,}43 \ln 10) = \qty{0.405}{s}$, với $u = \qty{0.010}{s}$, gần 0,40 s. $\tau = 20/(7{,}01 \ln 10) = \qty{1.24}{s}$, với $u = \qty{0.07}{s}$, thiếu 0,26 s so với 1,50 s. Hai nguyên nhân kéo lệch giá trị thứ hai. Mode nhanh vẫn cộng 0,27 dB vào mức âm ở 2,0 s và gần như không gì ở 3,0 s, điều này làm hệ số góc dốc thêm khoảng 0,24 dB/s. Phần còn lại, khoảng 1,0 dB/s, là độ tản của chỉ 11 số đọc trên 1 s, bằng 2,6 lần $u(B) = 0{,}38\ \mathrm{dB/s}$. Một phép khớp cả hai mode cùng lúc sẽ dùng được mọi số đọc.
 :::
 
 ::: answer exr:gof-lab-own

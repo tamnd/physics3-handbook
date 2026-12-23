@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F2-measurement-and-uncertainty/10-goodness-of-fit/exercises.md
-source_hash: "2766c3a7"
+source_hash: "8412cb94"
 translator: agent
 reviewed_by: ""
 ---
@@ -85,11 +85,11 @@ Thêm số hạng $Dx^3$ vào đường bậc hai của @ex:gof-pontius, với c
 :::
 
 ::: exercise exr:gof-glass-tau {level=2 kind=computation}
-Dùng các số đọc mô phỏng của chiếc cốc đang ngân ở @sec:gof-sound-decay-lab, với $u = \qty{0.40}{dB}$. (a) Từ $B = \qty{-10.320}{dB/s}$ và $u(B) = \qty{0.080}{dB/s}$, tìm $\tau$ và $u(\tau)$ theo @eq:gof-tau. (b) Chỉ khớp 25 số đọc từ 0 đến 2,4 s, tức ba chu kì của phách. Tìm $B$, $\chi^2$, tỉ số Birge, và $\tau$ cùng $u$ đã nhân hệ số của nó. (c) So sánh cả hai kết quả với giá trị 0,850 s dùng trong mô phỏng. Vì sao phép khớp ngắn hơn lại tốt hơn, dù nó dùng ít số đọc hơn?
+Dùng các số đọc mô phỏng của chiếc cốc đang ngân ở @sec:gof-sound-decay-lab, với $u = 0{,}40\ \mathrm{dB}$. (a) Từ $B = -10{,}320\ \mathrm{dB/s}$ và $u(B) = 0{,}080\ \mathrm{dB/s}$, tìm $\tau$ và $u(\tau)$ theo @eq:gof-tau. (b) Chỉ khớp 25 số đọc từ 0 đến 2,4 s, tức ba chu kì của phách. Tìm $B$, $\chi^2$, tỉ số Birge, và $\tau$ cùng $u$ đã nhân hệ số của nó. (c) So sánh cả hai kết quả với giá trị 0,850 s dùng trong mô phỏng. Vì sao phép khớp ngắn hơn lại tốt hơn, dù nó dùng ít số đọc hơn?
 :::
 
 ::: exercise exr:gof-knee {level=2 kind=context}
-Một chiếc cốc mô phỏng thứ hai có hai mode tắt dần với tốc độ khác nhau. @fig:gof-exr-knee cho thấy mức âm của nó theo thời gian và các phần dư của một đường thẳng khớp từ 0 đến 3,0 s: $B = \qty{-12.03}{dB/s}$, $\chi^2 = 1469$ với $\nu = 29$. (a) Mô tả dạng của các phần dư. Nó nói gì về mô hình? (b) Hai mode bắt đầu với các biên độ theo tỉ lệ 10 trên 1 và có các thời gian tắt dần 0,40 s và 1,50 s. Tìm thời điểm chúng to bằng nhau. (c) Một đường thẳng khớp từ 0 đến 0,8 s cho $B = \qty{-21.43}{dB/s}$, và một đường khớp từ 2,0 đến 3,0 s cho $B = \qty{-7.01}{dB/s}$. Tìm $\tau$ từ mỗi đường, và so sánh với hai thời gian tắt dần. Vì sao giá trị thứ hai lệch xa hơn?
+Một chiếc cốc mô phỏng thứ hai có hai mode tắt dần với tốc độ khác nhau. @fig:gof-exr-knee cho thấy mức âm của nó theo thời gian và các phần dư của một đường thẳng khớp từ 0 đến 3,0 s: $B = -12{,}03\ \mathrm{dB/s}$, $\chi^2 = 1469$ với $\nu = 29$. (a) Mô tả dạng của các phần dư. Nó nói gì về mô hình? (b) Hai mode bắt đầu với các biên độ theo tỉ lệ 10 trên 1 và có các thời gian tắt dần 0,40 s và 1,50 s. Tìm thời điểm chúng to bằng nhau. (c) Một đường thẳng khớp từ 0 đến 0,8 s cho $B = -21{,}43\ \mathrm{dB/s}$, và một đường khớp từ 2,0 đến 3,0 s cho $B = -7{,}01\ \mathrm{dB/s}$. Tìm $\tau$ từ mỗi đường, và so sánh với hai thời gian tắt dần. Vì sao giá trị thứ hai lệch xa hơn?
 :::
 
 ::: figure fig:gof-exr-knee {fig=f2-10-exr-knee width=1}

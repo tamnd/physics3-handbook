@@ -1,9 +1,9 @@
 source: content/F2-measurement-and-uncertainty/10-goodness-of-fit/chapter.yaml
-source_hash: "849133e8"
+source_hash: "6bacf168"
 translator: agent
 reviewed_by: ""
 title: Độ phù hợp của phép khớp
-budget: 18  # set from the draft build of phb v0.1.8
+budget: 28  # the draft build of phb v0.1.8 counts 27 pages; the figures stay
 concepts: [goodness-of-fit, reduced-chi-square, residual-plot]
 figures: [f2-10-opening, f2-10-squares, f2-10-histograms, f2-10-reduced-band, f2-10-tail, f2-10-wrong-u, f2-10-patterns, f2-10-runs, f2-10-line-quad, f2-10-pontius, f2-10-lab-setup, f2-10-lab-level, f2-10-exr-chart, f2-10-exr-ohm, f2-10-exr-patterns, f2-10-exr-model, f2-10-exr-knee]
 sims: []
