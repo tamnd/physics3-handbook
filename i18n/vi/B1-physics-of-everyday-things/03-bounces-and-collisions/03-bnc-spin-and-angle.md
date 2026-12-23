@@ -1,7 +1,7 @@
 ---
 title: Độ xoáy và góc
 source: content/B1-physics-of-everyday-things/03-bounces-and-collisions/03-bnc-spin-and-angle.md
-source_hash: "7e3c8ab7"
+source_hash: "7cd8788b"
 translator: agent
 reviewed_by: ""
 ---
@@ -45,7 +45,7 @@ Một quả bóng không đặc có một số khác thay cho $5/7$. Viết $I =
 Độ xoáy mà quả bóng mang tới sàn làm thay đổi $u$, và do đó làm thay đổi lần nảy. @fig:bnc-three-spins cho thấy ba quả bóng tới với cùng vận tốc, $v_x = \qty{20}{m/s}$ và $v_y = \qty{6}{m/s}$, không xoáy, xoáy lên và xoáy xuống. Quả bóng mô hình là quả bóng đặc, với $e = 0{,}75$ và $\mu = 0{,}6$. Đây là các giá trị mô hình, không phải số đo của một quả bóng. Theo @eq:bnc-roll-condition quả bóng lăn khi rời sàn nếu $|u| \le \frac72 \times 0{,}6 \times 1{,}75 \times \qty{6}{m/s} = \qty{22.05}{m/s}$.
 
 ::: figure fig:bnc-three-spins {fig=b1-03-three-spins width=1 interactive=bnc-oblique}
-Ba lần nảy của một quả bóng đặc mô hình với $e = 0{,}75$ và $\mu = 0{,}6$, đều tới với $v_x = \qty{20}{m/s}$ và $v_y = \qty{6}{m/s}$, một góc $16{,}7^\circ$ so với sàn. Bên trái: không xoáy; nó rời sàn với $\qty{14.29}{m/s}$ dọc theo sàn, ở góc $17{,}5^\circ$. Ở giữa: xoáy lên với $a = \qty{30}{m/s}$; nó rời sàn với $\qty{22.86}{m/s}$, ở góc $11{,}1^\circ$, nhanh hơn và thấp hơn. Bên phải: xoáy xuống với $a = \qty{-20}{m/s}$; nó trượt suốt lần tiếp xúc và rời sàn với $\qty{13.70}{m/s}$, ở góc $18{,}2^\circ$. Các mũi tên quanh mỗi quả bóng cho thấy độ xoáy trước và sau.
+Ba lần nảy của một quả bóng đặc mô hình với $e = 0{,}75$ và $\mu = 0{,}6$, đều tới với $v_x = \qty{20}{m/s}$ và $v_y = \qty{6}{m/s}$, một góc $16{,}7^\circ$ so với sàn. Bên trái: không xoáy; nó rời sàn với $\qty{14.29}{m/s}$ dọc theo sàn, ở góc $17{,}5^\circ$. Ở giữa: xoáy lên với $a = \qty{30}{m/s}$; nó rời sàn với $\qty{22.86}{m/s}$, ở góc $11{,}1^\circ$, nhanh hơn và thấp hơn. Bên phải: xoáy xuống với $a = \qty{-20}{m/s}$; nó trượt suốt lần tiếp xúc và rời sàn với $\qty{13.70}{m/s}$, ở góc $18{,}2^\circ$. Các mũi tên quanh mỗi quả bóng cho thấy độ xoáy trước và sau. Trong hình động, các thanh trượt đặt tốc độ đi xuống, và cùng với nó là góc tới, độ xoáy và hệ số ma sát. Lần nảy thay đổi theo.
 :::
 
 - *Không xoáy.* Ở đây $u = \qty{20}{m/s}$, nên quả bóng lăn khi rời sàn, và @eq:bnc-roll-speed cho $v_x' = \qty{14.29}{m/s}$. Tốc độ hướng lên là $0{,}75 \times \qty{6}{m/s} = \qty{4.5}{m/s}$, nên quả bóng rời sàn ở góc $17{,}5^\circ$ so với sàn, dốc hơn một chút so với lúc tới.
