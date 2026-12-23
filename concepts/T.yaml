@@ -257,52 +257,58 @@
 - id: thermal-conduction
   term:
     en: thermal conduction
+    vi: sự dẫn nhiệt
   forms:
     en: [conduction of heat]
-  home: T1/05-heat-transfer
+  home: T1/05-heat-transfer/01-htr-conduction
   prerequisites: [heat]
 - id: thermal-conductivity
   term:
     en: thermal conductivity
+    vi: độ dẫn nhiệt
   forms:
     en: [thermal conductivities]
-  home: T1/05-heat-transfer
+  home: T1/05-heat-transfer/01-htr-conduction
   prerequisites: [thermal-conduction]
 - id: fouriers-law
   term:
     en: "Fourier's law"
+    vi: định luật Fourier
   forms:
     en: ["Fourier's law of conduction"]
-  home: T1/05-heat-transfer
+  home: T1/05-heat-transfer/01-htr-conduction
   prerequisites: [thermal-conductivity]
 - id: thermal-resistance
   term:
     en: thermal resistance
+    vi: nhiệt trở
   forms:
     en: [thermal resistances]
-  home: T1/05-heat-transfer
+  home: T1/05-heat-transfer/01-htr-conduction
   prerequisites: [fouriers-law]
 - id: convection
   term:
     en: convection
-  home: T1/05-heat-transfer
+    vi: đối lưu
+  home: T1/05-heat-transfer/03-htr-convection
   prerequisites: [heat]
 - id: heat-transfer-coefficient
   term:
     en: heat transfer coefficient
+    vi: hệ số truyền nhiệt
   forms:
     en: [heat transfer coefficients]
-  home: T1/05-heat-transfer
+  home: T1/05-heat-transfer/03-htr-convection
   prerequisites: [convection]
 - id: thermal-radiation
   term:
     en: thermal radiation
-  home: T1/05-heat-transfer
+  home: T1/05-heat-transfer/04-htr-radiation
   prerequisites: [heat, temperature]
 - id: heat-equation
   term:
     en: heat equation
-  home: T1/05-heat-transfer
+  home: T1/05-heat-transfer/05-htr-heat-equation
   prerequisites: [fouriers-law, heat-capacity]
 # Chapter 6, 06-engines
 - id: heat-reservoir

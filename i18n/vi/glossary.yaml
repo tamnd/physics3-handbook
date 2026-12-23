@@ -3858,6 +3858,39 @@ entries:
     vi: vật lí thống kê
     home: T1
     source: university textbooks
+  # T1, chapter 5
+  - en: thermal conduction
+    vi: sự dẫn nhiệt
+    home: T1
+    source: GDPT 2018
+    note: T1 Chapter 5 says độ dẫn nhiệt for the thermal conductivity, as B1 Chapter 6 does
+  - en: heat flow rate
+    vi: dòng nhiệt
+    home: T1
+    source: university textbooks
+    note: the heat that crosses a surface per unit of time, in watts; the flow per unit area is mật độ dòng nhiệt
+  - en: convection
+    vi: đối lưu
+    home: T1
+    source: GDPT 2018
+    note: natural convection is đối lưu tự nhiên, forced convection đối lưu cưỡng bức
+  - en: heat transfer coefficient
+    vi: hệ số truyền nhiệt
+    home: T1
+    source: university textbooks
+  - en: contact temperature
+    vi: nhiệt độ tiếp xúc
+    home: T1
+    source: translation of the English term
+  - en: thermal effusivity
+    vi: hệ số thâm nhập nhiệt
+    home: T1
+    source: translation of the English term
+    note: the root of the conductivity times the heat capacity of a unit volume
+  - en: thermal bridge
+    vi: cầu nhiệt
+    home: T1
+    source: university textbooks
   # F3, chapter 5
   - en: scalar field
     vi: trường vô hướng
@@ -3922,7 +3955,7 @@ entries:
     home: F3
     source: university textbooks
   - en: thermal conductivity
-    vi: hệ số dẫn nhiệt
+    vi: độ dẫn nhiệt
     home: F3
     source: GDPT 2018
   - en: thermal resistance
