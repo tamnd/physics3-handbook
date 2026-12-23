@@ -1,0 +1,10 @@
+key: nist-strd-pontius
+type: web
+authors: [National Institute of Standards and Technology]
+title: "Statistical Reference Datasets, Linear Least Squares Regression: Pontius"
+publisher: National Institute of Standards and Technology
+year: 2026
+url: https://www.itl.nist.gov/div898/strd/lls/data/LINKS/DATA/Pontius.dat
+accessed: 2026-12-23
+open: true
+note: The 40 pairs of the NIST load cell calibration by P. Pontius, two runs over 20 loads, with the certified parameters of the quadratic, their standard deviations, the residual standard deviation, R-squared and the analysis of variance, computed by NIST in 500-digit arithmetic and printed to 15 significant digits. The page carries no date; the year is that of reading. A work of the U.S. government. The data set nist-strd-pontius of F2 Chapter 10.

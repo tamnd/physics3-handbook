@@ -11,7 +11,7 @@ title: Summary
 - Globular clusters. The 157 globular clusters crowd toward Sagittarius (@fig:mwy-globulars-sky). Their RR Lyrae stars, with $M_V \approx +0.6$, give their distances (@ex:mwy-m3). In 1918 Shapley found that they surround a centre far away in Sagittarius (@fig:mwy-shapley). The Sun is not at the centre.
 - The parts. The galaxy has a disk with spiral arms, a bulge and bar at its centre and a round halo of old stars and globular clusters (@fig:mwy-structure). The Sun lies in the disk, $\qty{8.2}{kpc}$ from the centre and about 25 pc above the plane.
 - The Sun's orbit. Against far quasars, Sgr A* drifts by 6.4 mas a year, the reflex of the Sun's motion. The stars near the Sun go around the centre at about $\qty{230}{km/s}$, once in about 220 million years (@ex:mwy-sun-orbit, @fig:mwy-orbit).
-- The 21 cm line. Cold hydrogen gives off radio waves at 21 cm, which pass through the dust (@fig:mwy-21cm). The Doppler shift of the line gives the radial speed $v_\mathrm{r}$ of the gas along each line of sight (@eq:mwy-radial-velocity). At the tangent point the largest shift gives the circular speed there (@eq:mwy-tangent, @fig:mwy-tangent).
+- The 21 cm line. Cold hydrogen gives off radio waves at 21 cm, which pass through the dust (@fig:mwy-21cm). The Doppler shift of the line gives the radial velocity $v_\mathrm{r}$ of the gas along each line of sight (@eq:mwy-radial-velocity). At the tangent point the largest shift gives the circular speed there (@eq:mwy-tangent, @fig:mwy-tangent).
 - The rotation curve. The circular speed stays near 200 to $\qty{230}{km/s}$ from 5 to 25 kpc (@fig:mwy-rotation-curve). The curve is nearly flat. It neither falls like the speeds of the planets nor rises like a turning wheel.
 
 | Quantity | Symbol | Formula | Unit |
@@ -21,5 +21,5 @@ title: Summary
 | colour excess | $E(B-V)$ | $(B-V) - (B-V)_0$ | 1 |
 | extinction from the colour excess | $A_V$ | $R_V\, E(B-V)$ | 1 |
 | period of a circular orbit | $T$ | $2\pi R / v_\mathrm{c}$ | s |
-| radial speed of gas at radius $R$ | $v_\mathrm{r}$ | $R_0 \sin l\, (v_\mathrm{c}(R)/R - v_0/R_0)$ | km/s |
+| radial velocity of gas at radius $R$ | $v_\mathrm{r}$ | $R_0 \sin l\, (v_\mathrm{c}(R)/R - v_0/R_0)$ | km/s |
 | circular speed at the tangent point | $v_\mathrm{c}$ | $v_\mathrm{t} + v_0 \sin l$ | km/s |

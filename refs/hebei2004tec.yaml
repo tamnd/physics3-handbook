@@ -1,0 +1,12 @@
+key: hebei2004tec
+type: report
+authors: [Hebei I.T. (Shanghai) Co. Ltd.]
+last_names: [Hebei I.T.]
+title: "Thermoelectric cooler TEC1-12706, data sheet"
+publisher: Hebei I.T. (Shanghai) Co. Ltd.
+year: 2004
+number: revision 2.03
+url: https://peltiermodules.com/peltier.datasheet/TEC1-12706.pdf
+accessed: 2026-12-23
+open: true
+note: "The data sheet of a common Peltier module of 40 by 40 by 3.9 millimetres, undated, in a file made in 2004. With the hot side at 25 °C it gives a largest heat of 50 W, a largest difference of 66 K, 6.4 A, 14.4 V and a resistance of 1.98 ohms, and its solder melts at 138 °C. T1 Chapter 7 uses it in the lab."

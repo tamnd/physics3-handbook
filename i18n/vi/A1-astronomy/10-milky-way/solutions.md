@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/10-milky-way/solutions.md
-source_hash: 255cc7dd
+source_hash: 12b2e10a
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ reviewed_by: ""
 2. $5 \log_{10}(d/\qty{10}{pc}) = 10$, nên $d = \qty{10}{pc} \times 10^2 = \qty{1000}{pc}$.
 3. Vạch bị dịch về phía đỏ, nên nguồn đang đi ra xa, với $v = c\,\Delta\lambda/\lambda = \qty{2.998e5}{km/s} \times 0.4/656.3 = \qty{183}{km/s}$.
 4. $v = \sqrt{GM_\mathrm{E}/r} = \sqrt{\const{GM_E}/\qty{7.0e6}{m}} = \qty{7.5}{km/s}$.
-5. $a \propto P^{2/3}$, nên vệ tinh tự nhiên phía trong có bán kính bằng $(1/4)^{2/3} = 0.40$ lần bán kính của vệ tinh phía ngoài.
+5. $a \propto T^{2/3}$, nên vệ tinh tự nhiên phía trong có bán kính bằng $(1/4)^{2/3} = 0.40$ lần bán kính của vệ tinh phía ngoài.
 :::
 
 ::: answer chk:mwy-band
@@ -38,7 +38,7 @@ reviewed_by: ""
 
 ::: answer chk:mwy-rotation
 1. Các hạt bụi nhỏ hơn bước sóng 21 cm rất nhiều, nên chúng hầu như không tán xạ hay hấp thụ nó.
-2. $P = 2\pi R/v = 2\pi \times \qty{16.4}{kpc} / \qty{230}{km/s} = \qty{4.4e8}{yr}$, gấp đôi chu kì của Mặt Trời, $\qty{2.2e8}{yr}$.
+2. $T = 2\pi R/v = 2\pi \times \qty{16.4}{kpc} / \qty{230}{km/s} = \qty{4.4e8}{yr}$, gấp đôi chu kì của Mặt Trời, $\qty{2.2e8}{yr}$.
 3. $R = \qty{8.2}{kpc} \times \sin 60° = \qty{7.1}{kpc}$, và $v_\mathrm{c} = \qty{40}{km/s} + \qty{230}{km/s} \times 0.866 = \qty{239}{km/s}$.
 4. Với $v = \Omega R$, chu kì $2\pi R/v = 2\pi/\Omega$ như nhau ở mọi bán kính.
 :::

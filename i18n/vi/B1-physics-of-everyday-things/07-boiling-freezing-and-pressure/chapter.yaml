@@ -1,11 +1,11 @@
 title: Sôi, đông đặc và áp suất
-budget: 40
-concepts: [saturation-vapour-pressure, boiling-point]
-figures: [b1-07-opening, b1-07-column, b1-07-pressure-height, b1-07-heating-curve, b1-07-latent, b1-07-evaporation, b1-07-vapour-pressure, b1-07-bubble, b1-07-clausius, b1-07-boiling-height, b1-07-exr-trip]
+budget: 38
+concepts: [saturation-vapour-pressure, boiling-point, pressure-cooker, freezing-point-depression, eutectic-point]
+figures: [b1-07-opening, b1-07-column, b1-07-pressure-height, b1-07-heating-curve, b1-07-latent, b1-07-evaporation, b1-07-vapour-pressure, b1-07-bubble, b1-07-clausius, b1-07-boiling-height, b1-07-cooker, b1-07-cooker-curve, b1-07-brine, b1-07-freezing, b1-07-lab-boil, b1-07-lab-salt, b1-07-exr-trip]
 sims: []
 data: [water-properties]
-sources: [ussa1976, west1983, lemmon2026, wagner2002, bosch2021bmp280, staacks2018, pascal1648, clapeyron1834, clausius1850]
+sources: [ussa1976, west1983, lemmon2026, wagner2002, bosch2021bmp280, staacks2018, pascal1648, clapeyron1834, clausius1850, haynes2016, bodnar1993, papin1681, blagden1788]
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/chapter.yaml
-source_hash: "6a57d72d"
+source_hash: "7a2a5672"
 translator: agent
 reviewed_by: ""

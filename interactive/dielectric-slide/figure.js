@@ -25,7 +25,7 @@ phbFigure("dielectric-slide", (function () {
     return '<rect class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" width="' + f(w) + '" height="' + f(h) + '"/>';
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function sub(s, i) { return it(s) + '<tspan class="sub" dy="3">' + i + '</tspan><tspan dy="-3"></tspan>'; }
+  function sub(s, i) { return it(s) + '<tspan class="sub" dy="3">' + i + '</tspan><tspan dy="-3">\u200b</tspan>'; }
   function signs(n, y, s, c) {
     var out = [], i;
     for (i = 0; i < n; i++) out.push(tx(c, XA + (i + 0.5) * (XB - XA) / n, y, s));

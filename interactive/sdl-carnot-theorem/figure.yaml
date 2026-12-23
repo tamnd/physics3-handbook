@@ -1,0 +1,44 @@
+# T1, chapter 7, fig:sdl-theorem. Carnot's theorem (thm:sdl-carnot) with numbers. Between 400 K and 300 K a
+# reversible engine R has eta_R = 0.25. An engine X of efficiency eta_X takes 100 J; its work runs R backward. The
+# pair moves 400 eta_X - 100 J from the cold reservoir to the hot one with no work. At the start value 0.30 that is
+# the 20 J of the still picture figs/T1/t1-07-theorem.py, against Clausius.
+inputs:
+  - key: eta
+    label:
+      en: "Efficiency that X claims, <var>η</var><sub>X</sub>"
+      vi: "Hiệu suất X tự nhận, <var>η</var><sub>X</sub>"
+    min: 0.05
+    max: 0.45
+    step: 0.01
+    start: 0.30
+readout:
+  - key: w
+    label:
+      en: "Work from X into R"
+      vi: "Công X đưa vào R"
+    unit: "J"
+    digits: 0
+  - key: net
+    label:
+      en: "Net heat into the hot reservoir"
+      vi: "Nhiệt lượng thực đưa vào nguồn nóng"
+    unit: "J"
+    digits: 0
+say:
+  against:
+    en: "X beats the reversible engine. The pair takes {net} J from the cold reservoir and gives it to the hot one with no work, against Clausius. So no such X exists."
+    vi: "X vượt động cơ thuận nghịch. Cả cặp lấy {net} J từ nguồn lạnh đưa sang nguồn nóng mà không cần công, trái phát biểu Clausius. Vậy không có X nào như thế."
+  equal:
+    en: "X is as good as the reversible engine. The pair leaves both reservoirs as they were."
+    vi: "X tốt ngang động cơ thuận nghịch. Cả cặp để hai nguồn như cũ."
+  allowed:
+    en: "X is worse than the reversible engine. The pair lets {back} J flow from the hot reservoir to the cold one, which the second law allows."
+    vi: "X kém hơn động cơ thuận nghịch. Cả cặp để {back} J chảy từ nguồn nóng sang nguồn lạnh, điều mà nguyên lí thứ hai cho phép."
+checks:
+  # the still picture: 30 J of work, R gives 120 J to the hot side, net 20 J from cold to hot
+  - in: {}
+    out: {w: 30, rh: 120, rc: 90, net: 20, say: against}
+  - in: {eta: 0.25}
+    out: {net: 0, say: equal}
+  - in: {eta: 0.1}
+    out: {net: -60, back: 60, say: allowed}

@@ -86,6 +86,15 @@ entries:
     vi: giới hạn đàn hồi
     home: S14
     source: GDPT 2018
+  - en: limit of proportionality
+    vi: giới hạn tỉ lệ
+    home: S14
+    source: university textbooks
+  - en: Young's modulus
+    vi: suất Young
+    home: S14
+    source: university textbooks
+    note: the stress divided by the strain; suất đàn hồi is also in use
   - en: stress
     vi: ứng suất
     home: S14
@@ -4996,6 +5005,129 @@ entries:
     vi: quang trục của tinh thể
     home: E3
     source: university textbooks
+  - en: degree of polarization
+    vi: độ phân cực
+    home: E3
+    source: university textbooks
+  - en: extinction ratio
+    vi: tỉ số dập tắt
+    home: E3
+    source: university textbooks
+    note: T1/T2 of a polarizer, the fractions of the irradiance that it passes along and across its axis
+  - en: liquid crystal
+    vi: tinh thể lỏng
+    home: E3
+    source: GDPT 2018
+  - en: liquid-crystal display
+    vi: màn hình tinh thể lỏng
+    home: E3
+    source: university textbooks
+    note: LCD
+  - en: twisted nematic cell
+    vi: ô nematic xoắn
+    home: E3
+    source: translation of the English term
+    note: the pixel of a common LCD, a layer of liquid crystal that twists by 90 degrees between crossed polarizers
+  - en: rotator
+    vi: bộ quay phân cực
+    home: E3
+    source: translation of the English term
+    note: an element that turns linear light by an angle and keeps its irradiance
+  - en: calcite
+    vi: canxit
+    home: E3
+    source: university textbooks
+  - en: quartz
+    vi: thạch anh
+    home: E3
+    source: GDPT 2018
+  - en: uniaxial crystal
+    vi: tinh thể đơn trục
+    home: E3
+    source: university textbooks
+  - en: ordinary ray
+    vi: tia thường
+    home: E3
+    source: university textbooks
+  - en: extraordinary ray
+    vi: tia bất thường
+    home: E3
+    source: university textbooks
+  - en: ordinary index
+    vi: chiết suất thường
+    home: E3
+    source: university textbooks
+    note: n_o, the index for light with E at a right angle to the optic axis
+  - en: extraordinary index
+    vi: chiết suất bất thường
+    home: E3
+    source: university textbooks
+    note: n_e, the index for light with E along the optic axis
+  - en: principal plane of a crystal
+    vi: mặt phẳng chính của tinh thể
+    home: E3
+    source: university textbooks
+    note: the plane that holds the wave vector and the optic axis; not the principal planes of a lens
+  - en: walk-off angle
+    vi: góc lệch tia
+    home: E3
+    source: translation of the English term
+    note: the angle between the ray of the extraordinary wave and its wave vector
+  - en: fast axis
+    vi: trục nhanh
+    home: E3
+    source: university textbooks
+  - en: slow axis
+    vi: trục chậm
+    home: E3
+    source: university textbooks
+  - en: wave plate
+    vi: bản lệch pha
+    home: E3
+    source: university textbooks
+    note: a birefringent plate that sets a phase difference between two linear states; also called a retarder
+  - en: quarter-wave plate
+    vi: bản một phần tư bước sóng
+    home: E3
+    source: university textbooks
+  - en: half-wave plate
+    vi: bản nửa bước sóng
+    home: E3
+    source: university textbooks
+  - en: phase difference
+    vi: độ lệch pha
+    home: E3
+    source: university textbooks
+  - en: wave vector
+    vi: vectơ sóng
+    home: E3
+    source: university textbooks
+  - en: handedness
+    vi: chiều quay
+    home: E3
+    source: translation of the English term
+    note: of circular or elliptical light, right or left as the receiver sees it
+  - en: partly polarized light
+    vi: ánh sáng phân cực một phần
+    home: E3
+    source: university textbooks
+  - en: wire grid
+    vi: lưới dây
+    home: E3
+    source: translation of the English term
+    note: a polarizer of fine parallel metal wires
+  - en: Stokes parameters
+    vi: tham số Stokes
+    home: E3
+    source: university textbooks
+  - en: rotation matrix
+    vi: ma trận quay
+    home: E3
+    source: university textbooks
+  - en: complex conjugate
+    vi: liên hợp phức
+    home: E3
+    source: university textbooks
   - en: s-polarization
     vi: phân cực s
     home: E3
@@ -5357,3 +5489,63 @@ entries:
     home: F4
     source: control engineering textbooks
     note: the path of the poles in the s plane as one parameter of the system changes
+  - en: square-root spreading
+    vi: sự lan theo căn bậc hai
+    home: F4
+    source: university textbooks
+    note: the growth of the width of a diffusing cloud as the square root of the time, sqrt(2Dt) along one axis
+  - en: kinds of boundary condition
+    vi: loại điều kiện biên
+    home: F4
+    source: university textbooks
+    note: a set value on the edge (Dirichlet), a set flux (Neumann), or a mix of the two (Robin)
+  - en: diffusion equation
+    vi: phương trình khuếch tán
+    home: F4
+    source: university textbooks
+    note: the rate of change of a density equals the diffusivity times its Laplacian
+  - en: diffusivity
+    vi: hệ số khuếch tán
+    home: F4
+    source: university textbooks
+    note: the constant D of the diffusion equation, in m^2/s, for a solute or for heat
+  - en: heat kernel
+    vi: nhân nhiệt
+    home: F4
+    source: university textbooks
+    note: the spreading Gaussian of a unit point release, from which a sum gives every other start
+  - en: thermal skin depth
+    vi: độ sâu thấm nhiệt
+    home: F4
+    source: university textbooks
+    note: the depth sqrt(2D/omega) over which a periodic swing of temperature falls by the factor e
+  - en: explicit method
+    vi: phương pháp hiện
+    home: F4
+    source: university textbooks
+    note: a step in time that computes each new grid value from old values only, with no equation to solve
+  - en: absorbance
+    vi: độ hấp thụ
+    home: F4
+    source: university textbooks
+    note: minus the logarithm of the fraction of light that passes, in proportion to the dye on the line of sight
+  - en: boundary condition
+    vi: điều kiện biên
+    home: F4
+    source: university textbooks
+    note: what a field must do on the edge of its region
+  - en: initial condition
+    vi: điều kiện ban đầu
+    home: F4
+    source: university textbooks
+    note: the state of a field over its region at the start
+  - en: mean-value rule
+    vi: quy tắc giá trị trung bình
+    home: F4
+    source: university textbooks
+    note: a solution of Laplace's equation equals its mean on any circle or sphere round a point
+  - en: well-posed problem
+    vi: bài toán đặt chỉnh
+    home: F4
+    source: Vietnamese mathematics textbooks
+    note: a problem with an answer, only one, that changes little when the data change little (Hadamard)

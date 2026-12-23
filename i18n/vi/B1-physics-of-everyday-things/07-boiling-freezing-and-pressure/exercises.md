@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/exercises.md
-source_hash: "00019834"
+source_hash: "d25d88a7"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,4 +66,50 @@ Khí quyển chuẩn cho $\qty{89.88}{kPa}$ ở $\qty{1000}{m}$. (a) Dùng @eq:b
 
 ::: exercise exr:bol-everest-tea (Pha trà trên Everest) {level=2 kind=computation}
 Một nhà leo núi trên đỉnh Everest, nơi áp suất là $\qty{33.7}{kPa}$, làm tan tuyết ở $\qty{-10}{°C}$ để có $\qty{0.50}{kg}$ nước sôi. Lấy $c = \qty{2100}{J/(kg K)}$ cho nước đá. (a) Dùng @sec:bol-boiling-point để tìm nhiệt độ sôi ở đó. (b) Hãy tìm năng lượng biến tuyết thành nước sôi. (c) Bếp cho $\qty{1.5}{kW}$, và một nửa công suất đi vào nồi. Mất bao lâu? (d) Vì sao trà pha trên Everest bị nhạt?
+:::
+
+## Nồi áp suất
+
+::: exercise exr:bol-valve (Nồi áp suất điện ở Đà Lạt) {level=1 kind=computation}
+Một nồi áp suất điện không có quả nặng trên van. Một lò xo và một cảm biến giữ hơi ở áp suất dư $\qty{70}{kPa}$, một giá trị mô hình. (a) Ở Đà Lạt, khí quyển chuẩn cho $\qty{84.56}{kPa}$. Tìm áp suất bên trong. (b) Dùng @eq:bol-cc-boiling, xuất phát từ $\qty{99.97}{°C}$ ở $\qty{101.325}{kPa}$, để tìm nhiệt độ sôi bên trong. Dữ liệu cho $\qty{112.25}{°C}$. (c) Làm lại như vậy trên Phan Xi Păng, với $\qty{68.86}{kPa}$ bên ngoài, nơi dữ liệu cho $\qty{109.04}{°C}$. (d) Vì sao một nồi giữ áp suất dư cố định lại mất bớt độ nóng khi lên núi?
+:::
+
+::: exercise exr:bol-cooker-egg (Luộc trứng bằng nồi áp suất trên Phan Xi Păng) {level=1 kind=computation}
+Trên Phan Xi Păng, nồi áp suất của @ex:bol-cooker sôi ở $\qty{114.9}{°C}$. (a) Dùng @eq:cok-egg-time với $\tau = \qty{398.4}{s}$ để tìm khi nào tâm quả trứng của @ex:cok-egg-60 đạt $\qty{85}{°C}$, xuất phát từ $\qty{4}{°C}$. (b) So với $\qty{24.2}{min}$ trong nồi để hở trên Phan Xi Păng và $\qty{16.9}{min}$ trong nồi để hở ở $\qty{100}{°C}$.
+:::
+
+::: exercise exr:bol-flash (Mở nồi áp suất trên Phan Xi Păng) {level=2 kind=computation}
+Một nồi áp suất trên Phan Xi Păng chứa $\qty{2.0}{kg}$ nước ở $\qty{114.9}{°C}$, và nắp của nó bị cố mở ra. Dữ liệu cho entanpi của nước lỏng là $\qty{482.2}{kJ/kg}$ ở $\qty{114.9}{°C}$ và $\qty{374.9}{kJ/kg}$ ở $\qty{89.5}{°C}$ [@lemmon2026]. Ở $\qty{89.5}{°C}$, dữ liệu cho $L_\mathrm{v} = \qty{2283.8}{kJ/kg}$ và khối lượng riêng của hơi là $\qty{0.416}{kg/m^3}$. (a) Bao nhiêu phần nước biến thành hơi? (b) Tìm khối lượng và thể tích của lượng hơi ấy. (c) Ước lượng lại phần ấy với $c = \qty{4184}{J/(kg K)}$ thay cho các entanpi. (d) Vì sao phần này lớn hơn ở Hà Nội?
+:::
+
+::: exercise exr:bol-rate (Thức ăn mềm nhanh tới đâu?) {level=2 kind=derivation}
+@sec:bol-pressure-cooker lấy một tốc độ gấp đôi sau mỗi $\qty{10}{K}$. Giả sử thay vào đó tốc độ tăng theo $e^{-E/(RT)}$. (a) Tìm $E$ sao cho tốc độ gấp đôi từ $\qty{100}{°C}$ lên $\qty{110}{°C}$. (b) Với $E$ này, tìm thừa số mà tốc độ tăng lên từ $\qty{99.94}{°C}$ tới $\qty{120.38}{°C}$, tức từ nồi để hở tới nồi áp suất ở Hà Nội. So với $2^{2{,}05} = 4{,}1$. (c) Làm lại như vậy cho Phan Xi Păng, từ $\qty{89.50}{°C}$ tới $\qty{114.92}{°C}$. Ở đâu nồi áp suất tiết kiệm được nhiều thời gian hơn?
+:::
+
+## Đông đặc và muối
+
+::: exercise exr:bol-skater (Lưỡi giày trượt có làm tan băng không?) {level=1 kind=computation}
+Một người trượt băng $\qty{60}{kg}$ đứng trên một lưỡi giày, dài $\qty{10}{cm}$ và rộng $\qty{3}{mm}$. (a) Tìm áp suất dưới lưỡi giày. (b) Dùng $\mathrm{d}T/\mathrm{d}p = \qty{-7.41e-8}{K/Pa}$ từ @sec:bol-freezing để tìm độ thay đổi của điểm nóng chảy. (c) Khi vào cua, người ấy nghiêng lên một mép chỉ rộng $\qty{1}{mm}$. Tìm độ thay đổi lúc này. (d) Áp suất có làm tan được băng của một sân băng ở $\qty{-5}{°C}$ không?
+:::
+
+::: exercise exr:bol-sea (Nước biển) {level=1 kind=computation}
+Nước biển chứa khoảng 3,5 phần trăm muối theo khối lượng. Coi toàn bộ là muối ăn, với $M = \qty{0.05844}{kg/mol}$ và $i = 2$. (a) Tìm $b$. (b) Dùng @eq:bol-freezing để tìm điểm đông đặc, và so với dữ liệu, $\qty{-2.07}{°C}$. (c) Với $K_\mathrm{b} = \qty{0.513}{K kg/mol}$, tìm nhiệt độ sôi của nước biển ở $\qty{101.325}{kPa}$.
+:::
+
+::: exercise exr:bol-freezing-derive (Điểm đông đặc từ áp suất hơi) {level=3 kind=derivation}
+Trong nước muối, các phân tử nước chiếm phần $x_\mathrm{w}$ của tất cả các hạt, còn các ion chiếm phần $x_\mathrm{s} = 1 - x_\mathrm{w}$. Theo quy tắc Raoult, áp suất hơi của nước là $x_\mathrm{w}\,p_\mathrm{s}(T)$. Nước đá cân bằng với dung dịch khi áp suất hơi của chính nó bằng giá trị này. Gần $T_\mathrm{f}$, áp suất hơi của nước đá chia cho áp suất hơi của nước tinh khiết là $\exp[-(L_\mathrm{f}M/R)(1/T - 1/T_\mathrm{f})]$. (a) Chứng minh rằng sự cân bằng cho $\ln x_\mathrm{w} = -(L_\mathrm{f}M/R)(1/T - 1/T_\mathrm{f})$. (b) Với $x_\mathrm{s}$ nhỏ, chứng minh rằng $\Delta T_\mathrm{f} \approx RT_\mathrm{f}^2 x_\mathrm{s}/(L_\mathrm{f}M)$. (c) Trong dung dịch loãng, $x_\mathrm{s} \approx i b M$. Chứng minh rằng điều này cho @eq:bol-freezing. (d) Tính $x_\mathrm{s}$ và $\Delta T_\mathrm{f}$ theo (b) cho nước muối 5 phần trăm muối, và so với $\qty{3.34}{K}$ từ @ex:bol-brine.
+:::
+
+::: exercise exr:bol-can-ice (Lon nước trong đá) {level=1 kind=computation}
+Một lon chứa $\qty{0.35}{kg}$ nước ngọt ở $\qty{30}{°C}$. Coi nước ngọt là nước, và bỏ qua vỏ lon. (a) Tìm nhiệt lượng rời khỏi nước ngọt khi nó nguội tới $\qty{0}{°C}$. (b) Khối lượng nước đá tan ra để nhận nhiệt lượng này là bao nhiêu? (c) Vì sao lon nguội nhanh hơn trong đá trộn muối so với trong đá không trộn muối?
+:::
+
+## Bài thực hành
+
+::: exercise exr:bol-lab-i (Muối trong bài thực hành) {level=2 kind=data}
+Ở @sec:bol-lab, nước muối 5 phần trăm muối đông đặc ở $\qty{-2.8}{°C}$, một số đọc mô phỏng. (a) Dùng @eq:bol-freezing với $b = \qty{0.9006}{mol/kg}$ để tìm giá trị $i$ mà số đọc này cho. (b) Tìm $i$ từ dữ liệu, $\qty{-3.03}{°C}$. (c) Vì sao muối trong nước tác dụng như ít hơn hai hạt cho mỗi đơn vị công thức?
+:::
+
+::: exercise exr:bol-lab-pot (Đáy nồi) {level=1 kind=computation}
+Một nồi nấu nước dùng cao chứa nước tới độ sâu $\qty{20}{cm}$, với khối lượng riêng $\qty{958}{kg/m^3}$ ở $\qty{100}{°C}$. (a) Áp suất ở đáy lớn hơn áp suất ở mặt nước bao nhiêu? (b) Với độ dốc $\qty{3.62}{kPa/K}$ của @sec:bol-boiling-point, nhiệt độ sôi ở đáy cao hơn bao nhiêu? (c) Nhiệt kế của @sec:bol-lab có thấy được hiệu số này không?
 :::

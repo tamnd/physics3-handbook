@@ -9,7 +9,7 @@ title: Solutions
 2. $5 \log_{10}(d/\qty{10}{pc}) = 10$, so $d = \qty{10}{pc} \times 10^2 = \qty{1000}{pc}$.
 3. The line is shifted to the red, so the source is going away, at $v = c\,\Delta\lambda/\lambda = \qty{2.998e5}{km/s} \times 0.4/656.3 = \qty{183}{km/s}$.
 4. $v = \sqrt{GM_\mathrm{E}/r} = \sqrt{\const{GM_E}/\qty{7.0e6}{m}} = \qty{7.5}{km/s}$.
-5. $a \propto P^{2/3}$, so the inner moon has $(1/4)^{2/3} = 0.40$ times the radius of the outer one.
+5. $a \propto T^{2/3}$, so the inner moon has $(1/4)^{2/3} = 0.40$ times the radius of the outer one.
 :::
 
 ::: answer chk:mwy-band
@@ -34,7 +34,7 @@ title: Solutions
 
 ::: answer chk:mwy-rotation
 1. The grains of dust are far smaller than the wavelength of 21 cm, so they hardly scatter or absorb it.
-2. $P = 2\pi R/v = 2\pi \times \qty{16.4}{kpc} / \qty{230}{km/s} = \qty{4.4e8}{yr}$, twice the period of the Sun, $\qty{2.2e8}{yr}$.
+2. $T = 2\pi R/v = 2\pi \times \qty{16.4}{kpc} / \qty{230}{km/s} = \qty{4.4e8}{yr}$, twice the period of the Sun, $\qty{2.2e8}{yr}$.
 3. $R = \qty{8.2}{kpc} \times \sin 60° = \qty{7.1}{kpc}$, and $v_\mathrm{c} = \qty{40}{km/s} + \qty{230}{km/s} \times 0.866 = \qty{239}{km/s}$.
 4. With $v = \Omega R$, the period $2\pi R/v = 2\pi/\Omega$ is the same at every radius.
 :::

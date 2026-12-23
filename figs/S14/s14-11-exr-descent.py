@@ -59,5 +59,5 @@ def descent(c):
     corner = (a[0], b[1])
     c.path([tuple(a), corner, tuple(b)], color="ink", width=style.CTRL)
     c.right_angle(corner, tuple(a), tuple(b))
-    c.text((a[0], (a[1] + b[1]) / 2), "h = 1.0 m", pos="left", gap=4)
-    c.text(tuple(SL.at(0.8, 0.0)), "L = 20 m", pos="above right", gap=5)
+    c.label((a[0], (a[1] + b[1]) / 2), r"h = 1.0\,\mathrm{m}", pos="left", gap=4)
+    c.label(tuple(SL.at(0.8, 0.0)), r"L = 20\,\mathrm{m}", pos="above right", gap=5)

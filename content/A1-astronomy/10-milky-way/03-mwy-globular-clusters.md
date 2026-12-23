@@ -42,7 +42,7 @@ So the Sun lies in the disk, about 8 kpc from the centre, in the outer half. @fi
 The parts of the galaxy, to scale [@blandhawthorn2016]. (a) Edge-on: the disk, $\qty{30}{kpc}$ across, with the bulge at its centre and the Sun $\qty{8.2}{kpc}$ out, inside the halo of old stars, which reaches farther than drawn. (b) A slice of the disk $\qty{6}{kpc}$ long around the Sun: the thin disk, of scale height $\qty{0.3}{kpc}$, inside the thick disk, of scale height $\qty{0.9}{kpc}$.
 :::
 
-- The **galactic disk** holds most of the stars, and all of the gas and dust. Its stars thin out with the distance from the centre, falling by a factor of $e$ every $\qty{2.6}{kpc}$. Most of them lie within about $\qty{300}{pc}$ of the middle plane. The Sun is in the disk, about $\qty{25}{pc}$ above that plane.
+- The **galactic disk** holds most of the stars, and nearly all of the gas and dust. Its stars thin out with the distance from the centre, falling by a factor of $e$ every $\qty{2.6}{kpc}$. Most of them lie within about $\qty{300}{pc}$ of the middle plane. The Sun is in the disk, about $\qty{25}{pc}$ above that plane.
 - The bulge at the centre is a swarm of old stars a few kiloparsecs across. Seen from above, it is the thick middle of a bar, about $\qty{10}{kpc}$ long, whose near end points about $\qty{30}{°}$ away from the direction from the Sun to the centre.
 - The **galactic halo** is a thin, round cloud of old stars that reaches out to $\qty{100}{kpc}$ and more. The globular clusters belong to it, which is why they form a ball and not a disk.
 

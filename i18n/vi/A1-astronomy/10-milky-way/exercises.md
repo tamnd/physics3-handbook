@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/10-milky-way/exercises.md
-source_hash: 03413fed
+source_hash: 5e5da894
 translator: agent:m1ch08
 reviewed_by: ""
 ---

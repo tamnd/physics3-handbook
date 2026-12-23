@@ -1,0 +1,11 @@
+key: urone2022
+type: book
+authors: [Paul Peter Urone, Roger Hinrichs]
+title: College Physics
+edition: 2
+publisher: OpenStax
+year: 2022
+url: https://openstax.org/details/books/college-physics-2e
+accessed: 2026-12-23
+open: true
+note: A free first text of physics without calculus from OpenStax at Rice University. Section 5.3, Elasticity, Stress and Strain, gives Hooke's law with its limit (most materials follow it for a deformation of less than about 0.1 percent) and Table 5.3, Elastic Moduli, with Young's modulus of steel, aluminium, bone, nylon and tendon. S14 Chapter 12 uses them in sec:spr-materials.

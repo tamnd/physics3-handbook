@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300.66pt" height="200.92pt" viewBox="0 0 300.66 200.92">
 <!-- figure a1-08-exr-bv from figs/A1/a1-08-exr-bv.py, function exr_bv; fig:hrd-exr-bv -->
-<metadata id="m3-figure">{"name": "a1-08-exr-bv", "source": "figs/A1/a1-08-exr-bv.py", "function": "exr_bv", "labels": ["fig:hrd-exr-bv"], "sha256": "24a134941190757ff841dda0b76eb207099692f864e5c559ed6c5bdb2a1afef4", "sidecar": "318d0e9666de5da4e9e49f5ed388b3f6550eaf2a6b32e28fbae46a0aa6fbe9a6", "alt": "A graph of the B minus V colour of a black body, from minus 0.6 to 1.8, against temperature on a log scale from 3000 kelvin at the left to a million kelvin at the right. The line falls steeply from 1.6 at 3000 kelvin through 0.6 at 5800 kelvin and 0 near 12 000 kelvin, then flattens: it reads minus 0.27 at 30 000 kelvin and minus 0.37 at 100 000 kelvin, and creeps towards a dashed horizontal line at minus 0.41."}</metadata>
+<metadata id="m3-figure">{"name": "a1-08-exr-bv", "source": "figs/A1/a1-08-exr-bv.py", "function": "exr_bv", "labels": ["fig:hrd-exr-bv"], "sha256": "3a43986e6ac70ad53c08e06655b156fbc23a8e45afe06eef32ccfdb6897092d0", "sidecar": "318d0e9666de5da4e9e49f5ed388b3f6550eaf2a6b32e28fbae46a0aa6fbe9a6", "alt": "A graph of the B minus V colour of a black body, from minus 0.6 to 1.8, against temperature on a log scale from 3000 kelvin at the left to a million kelvin at the right. The line falls steeply from 1.6 at 3000 kelvin through 0.6 at 5800 kelvin and 0 near 12 000 kelvin, then flattens: it reads minus 0.27 at 30 000 kelvin and minus 0.37 at 100 000 kelvin, and creeps towards a dashed horizontal line at minus 0.41."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

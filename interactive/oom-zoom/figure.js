@@ -29,7 +29,7 @@ phbFigure("oom-zoom", (function () {
   function circ(c, x, y, r, extra) {
     return '<circle class="' + c + '"' + (extra || "") + ' cx="' + f(x) + '" cy="' + f(y) + '" r="' + f(r) + '"/>';
   }
-  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4"></tspan>'; }
+  function sup(s) { return '<tspan class="sup" dy="-4">' + s + '</tspan><tspan dy="4">\u200b</tspan>'; }
   function lg(x) { return Math.log(x) / Math.LN10; }
   // a small picture of each thing, centred at (x, y)
   function icon(k, x, y) {

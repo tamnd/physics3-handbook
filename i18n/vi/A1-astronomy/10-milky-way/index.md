@@ -1,7 +1,7 @@
 ---
 title: Ngân Hà
 source: content/A1-astronomy/10-milky-way/index.md
-source_hash: 0fa75351
+source_hash: 9d7389c2
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 Ngân Hà phía trên những bậc thang của kính VLT ở Paranal, Chile, với một người đứng trên bục ở trên cùng. Đường mảnh màu tối ở phía trên bên phải là chùm tia laser của một kính thiên văn. Ảnh được vẽ dạng âm bản, bầu trời sáng còn các ngôi sao tối. Ảnh: F. Millour/ESO [@eso2025stairs].
 :::
 
-Hãy ra ngoài vào một đêm quang đầu tháng 8, xa ánh đèn của thị trấn, và cho mắt hai mươi phút để thích nghi với bóng tối. Khoảng chín giờ tối, cái ấm trà của chòm Nhân Mã đứng thấp ở phía nam. Một dải sáng nhạt nhô lên từ đó, leo qua chòm Thiên Ưng và vắt ngang bầu trời tới chòm Thiên Nga ở phía đông bắc. Đó là Ngân Hà. Qua ống nhòm, dải sáng vỡ ra thành các ngôi sao, nhiều hơn bạn có thể đếm, với những vệt tối xen giữa. Ngày nay phần lớn mọi người chưa bao giờ thấy nó. Ánh đèn của các đô thị che nó khỏi mắt hơn một phần ba nhân loại [@falchi2016].
+Hãy ra ngoài vào một đêm quang đầu tháng 8, xa ánh đèn của thị trấn, và cho mắt hai mươi phút để thích nghi với bóng tối. Khoảng chín giờ tối, hình ấm trà của chòm Nhân Mã đứng thấp ở phía nam. Một dải sáng nhạt nhô lên từ đó, leo qua chòm Thiên Ưng và vắt ngang bầu trời tới chòm Thiên Nga ở phía đông bắc. Đó là Ngân Hà. Qua ống nhòm, dải sáng vỡ ra thành các ngôi sao, nhiều hơn bạn có thể đếm, với những vệt tối xen giữa. Ngày nay nhiều người chưa bao giờ thấy nó. Ánh đèn của các đô thị che nó khỏi mắt hơn một phần ba nhân loại [@falchi2016].
 
 Dải sáng ấy là **thiên hà** của chúng ta, **Ngân Hà**, một đĩa gồm sao, khí và bụi, nhìn từ bên trong. Câu hỏi của chương này là: Mặt Trời ở đâu trong thiên hà? Phải mất gần 150 năm mới trả lời được, từ những phép đếm sao năm 1785 đến bụi năm 1930. Các nhà thiên văn đếm sao theo mọi hướng, và hai lần họ đặt Mặt Trời gần tâm của đĩa. Cả hai lần họ đều sai, và lí do là bụi, thứ che phần lớn đĩa khỏi mắt chúng ta.
 

@@ -40,7 +40,7 @@ Herschel's cross-section of the Milky Way, traced from the plate of his paper of
 
 Herschel did not know how far away any star was. By the start of the twentieth century parallaxes gave the distances of a few hundred near stars, and photographs counted stars to faint magnitudes. Jacobus Kapteyn of Groningen joined the two. He took the counts of stars of each magnitude in many fields, with their proper motions and the few parallaxes. From them he found how the density of stars falls with the distance from the Sun. His model of 1922 holds 47 billion stars in a flattened disk. Its density falls to a hundredth of the density near the Sun at $\qty{8.5}{kpc}$ from the centre in the plane, and at $\qty{1.7}{kpc}$ toward the poles. So the disk is about $\qty{17}{kpc}$ across and $\qty{3.3}{kpc}$ thick. The Sun lies only about $\qty{650}{pc}$ from its centre [@kapteyn1922].
 
-@fig:mwy-kapteyn compares Kapteyn's model with the galaxy as we know it today, on the same scale. His disk is about the size of the part that we see around us in visible light. The real disk is far larger, and its centre is about 8 kiloparsecs away, in Sagittarius.
+@fig:mwy-kapteyn compares Kapteyn's model with the galaxy as we know it today, on the same scale. His disk is a picture of the part that we see around us in visible light. The real disk is far larger, and its centre is about 8 kiloparsecs away, in Sagittarius.
 
 ::: figure fig:mwy-kapteyn {fig=a1-10-kapteyn width=1}
 Kapteyn's universe and the galaxy of today, seen edge-on on one scale, with the Sun on one vertical line through both. (a) Three of Kapteyn's surfaces of equal star density, where it falls to 0.63, 0.1 and 0.01 of the density near the Sun; his centre lies $\qty{0.65}{kpc}$ from the Sun [@kapteyn1922]. (b) The thin and thick disks and the bulge of today, with the centre $\qty{8.2}{kpc}$ from the Sun [@blandhawthorn2016].
@@ -57,9 +57,9 @@ Both Herschel and Kapteyn found the Sun near the centre, for the same reason. In
 ## Count the stars yourself
 
 ::: lab lab:mwy-band-count (Star counts along and across the band) {kind=home kit=phone}
-*What you need.* A clear night without the Moon and a place far from town lights. A tube of card about $\qty{10}{cm}$ long and $\qty{4}{cm}$ across (the core of a roll of kitchen paper works). A sky map on paper or in a phone app, a pencil and paper. A phone on a small tripod, if you have one.
+*What you need.* A clear night without the Moon and a place far from town lights. A tube of card about $\qty{10}{cm}$ long and $\qty{4}{cm}$ across (the core of a toilet roll works). A sky map on paper or in a phone app, a pencil and paper. A phone on a small tripod, if you have one.
 
-*What to do.* Give your eyes 20 minutes to adapt, and read the map only by a dim red light. Look through the tube with one eye and count the stars that you see inside its circle. Count in five places along the band, from Sagittarius to Cygnus. Then count in five places more than $\qty{40}{°}$ from it, for example in the north of Pegasus or of Hercules. Write down each count.
+*What to do.* Give your eyes 20 minutes to adapt, and read the map only by a dim red light. Look through the tube with one eye and count the stars that you see inside its circle. Count in five places along the band, from Sagittarius to Cygnus. Then count in five places more than $\qty{40}{°}$ from it, for example around Arcturus, or in Pisces south of the Square of Pegasus. Write down each count.
 
 *What to compute.* Find the mean count along the band and the mean count away from it, and their ratio. By @eq:mwy-star-count, the cube root of the ratio is the ratio of the depths, if Herschel's assumptions held. Compare your ratio with the ratio of about 400 for the faint stars of Gaia. Your eye sees only stars brighter than about magnitude 5 or 6, and most of those are near. Why is your ratio much smaller?
 

@@ -5,7 +5,7 @@ title: Exercises
 ## Area, volume and strength
 
 ::: exercise exr:scl-flour {level=2 kind=computation}
-Flour is made of small grains (@fig:scl-exr-flour). (a) Show that $N$ equal spheres of diameter $d$ and density $\rho$, with the total mass $M$, have the total area $6M/(\rho d)$. (b) Find the area of the grains in 1.0 kg of flour, with $d = \qty{50}{\micro m}$ and $\rho = \qty{1500}{kg/m^3}$. (c) Compare it with the area of one cube of the same mass and density. (d) A bag of flour burns slowly, but a cloud of flour dust in air can explode. Why?
+Flour is made of small grains (@fig:scl-exr-flour). (a) Show that $N$ equal spheres of diameter $d$ and density $\rho$, with the total mass $M$, have the total area $6M/(\rho d)$. (b) Find the area of the grains in 1.0 kg of flour, with $d = \qty{50}{\mu m}$ and $\rho = \qty{1500}{kg/m^3}$. (c) Compare it with the area of one cube of the same mass and density. (d) A bag of flour burns slowly, but a cloud of flour dust in air can explode. Why?
 :::
 
 ::: figure fig:scl-exr-flour {fig=f1-07-exr-flour width=1}

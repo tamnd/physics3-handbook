@@ -86,7 +86,7 @@ phbFigure("mwy-disk", (function () {
         out.push(circ("fill-ink", CX, CY, rr * K, "fill-opacity:" + f(0.05 + 0.5 * Math.exp(-rr / HD))));
       }
       out.push(circ("muted", CX, CY, RE * K));
-      out.push(circ("dot", CX, CY, 2.5), tx("num", CX + 6, CY - 5, vi ? "tâm" : "centre", "start"));
+      out.push(circ("dot", CX, CY, 2.5), tx("lab", CX + 6, CY - 5, vi ? "tâm" : "centre", "start"));
       var sx = CX, sy = CY + v.r * K;
       out.push('<circle class="ref" cx="' + f(sx) + '" cy="' + f(sy) + '" r="' + f(reach(0) * K) + '"/>');
       out.push('<circle class="path" cx="' + f(sx) + '" cy="' + f(sy) + '" r="' + f(m.d * K) + '"/>');

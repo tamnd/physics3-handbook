@@ -76,7 +76,7 @@ phbFigure("mwy-galaxy", (function () {
       var ps = P(R0, -Math.PI / 2 - v.t * VK / R0), pr = P(v.R, -Math.PI / 2 - v.t * VK / v.R);
       out.push(circ("sun", ps[0], ps[1], 5), circ("dot", pr[0], pr[1], 3.5));
       out.push(tx("lab", ps[0], ps[1] - 9, vi ? "Mặt Trời" : "Sun"));
-      out.push(tx("lab", pr[0], pr[1] + 15, vi ? "sao" : "star"));
+      out.push(tx("lab", pr[0], pr[1] + (pr[1] > H - 22 ? -9 : 15), vi ? "sao" : "star"));
       out.push(tx("num", 14, H - 12, it("t") + " = " + mark(String(v.t), vi) + (vi ? " triệu năm" : " million years"),
         "start"));
 

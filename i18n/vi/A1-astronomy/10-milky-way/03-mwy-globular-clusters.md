@@ -1,7 +1,7 @@
 ---
 title: Tâm ở đâu?
 source: content/A1-astronomy/10-milky-way/03-mwy-globular-clusters.md
-source_hash: b14664b8
+source_hash: 13ca9e80
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -46,7 +46,7 @@ Vậy Mặt Trời nằm trong đĩa, cách tâm khoảng 8 kpc, ở nửa ngoà
 Các phần của thiên hà, theo tỉ lệ [@blandhawthorn2016]. (a) Nhìn nghiêng: đĩa rộng $\qty{30}{kpc}$, với vùng phình ở tâm và Mặt Trời ở cách tâm $\qty{8.2}{kpc}$, bên trong quầng gồm các ngôi sao già, vươn xa hơn phần được vẽ. (b) Một lát cắt của đĩa dài $\qty{6}{kpc}$ quanh Mặt Trời: đĩa mỏng, có độ cao đặc trưng $\qty{0.3}{kpc}$, nằm trong đĩa dày, có độ cao đặc trưng $\qty{0.9}{kpc}$.
 :::
 
-- **Đĩa thiên hà** chứa phần lớn các ngôi sao, và toàn bộ khí và bụi. Các ngôi sao của nó thưa dần theo khoảng cách tới tâm, giảm đi một hệ số $e$ sau mỗi $\qty{2.6}{kpc}$. Phần lớn chúng nằm trong khoảng $\qty{300}{pc}$ quanh mặt phẳng giữa. Mặt Trời ở trong đĩa, cao hơn mặt phẳng đó khoảng $\qty{25}{pc}$.
+- **Đĩa thiên hà** chứa phần lớn các ngôi sao, và gần như toàn bộ khí và bụi. Các ngôi sao của nó thưa dần theo khoảng cách tới tâm, giảm đi một hệ số $e$ sau mỗi $\qty{2.6}{kpc}$. Phần lớn chúng nằm trong khoảng $\qty{300}{pc}$ quanh mặt phẳng giữa. Mặt Trời ở trong đĩa, cao hơn mặt phẳng đó khoảng $\qty{25}{pc}$.
 - Vùng phình ở tâm là một bầy sao già rộng vài kiloparsec. Nhìn từ trên xuống, nó là phần giữa dày của một thanh dài khoảng $\qty{10}{kpc}$, có đầu gần lệch khoảng $\qty{30}{°}$ so với hướng từ Mặt Trời tới tâm.
 - **Quầng thiên hà** là một đám mây sao già tròn và thưa, vươn ra tới $\qty{100}{kpc}$ và hơn nữa. Các cụm sao cầu thuộc về quầng, vì thế chúng tạo thành một quả cầu chứ không phải một đĩa.
 

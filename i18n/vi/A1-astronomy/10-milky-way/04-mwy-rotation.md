@@ -36,7 +36,7 @@ Hình phác thiên hà nhìn từ trên xuống, theo tỉ lệ: thanh, bốn nh
 
 ## Bánh xe hay xoáy nước?
 
-Có phải cả đĩa quay cùng một nhịp, như một bánh xe? Khi đó tốc độ sẽ tăng tỉ lệ với $R$, và một ngôi sao ở bán kính gấp đôi bán kính của Mặt Trời sẽ đi nhanh gấp đôi. Hay nó quay như các hành tinh quanh Mặt Trời, với phần lớn khối lượng ở tâm? Khi đó theo @eq:circular-speed tốc độ sẽ giảm theo $1/\sqrt{R}$. Để biết, ta cần tốc độ của đĩa ở các bán kính khác. Nhưng bụi che các ngôi sao của đĩa ở xa hơn vài kiloparsec. Ta cần một thứ chiếu sáng xuyên qua bụi và cho thấy tốc độ của nó. Khí của đĩa làm được cả hai điều.
+Có phải cả đĩa quay cùng một nhịp, như một bánh xe? Khi đó tốc độ sẽ tăng tỉ lệ với $R$, và một ngôi sao ở bán kính gấp đôi bán kính của Mặt Trời sẽ đi nhanh gấp đôi. Hay nó quay như các hành tinh quanh Mặt Trời, với phần lớn khối lượng ở tâm? Khi đó theo @eq:circular-speed tốc độ sẽ giảm theo $1/\sqrt{R}$. Để biết, ta cần tốc độ của đĩa ở các bán kính khác. Nhưng bụi che các ngôi sao của đĩa ở xa hơn vài kiloparsec. Ta cần một thứ phát ra tín hiệu xuyên qua được bụi và cho thấy tốc độ của nó. Khí của đĩa làm được cả hai điều.
 
 ## Vạch 21 cm
 

@@ -1,7 +1,7 @@
 ---
 title: Dải sáng
 source: content/A1-astronomy/10-milky-way/01-mwy-band-of-light.md
-source_hash: f03bb5fe
+source_hash: c2dbd652
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -20,11 +20,11 @@ Toàn bộ bầu trời trong tọa độ thiên hà, với tâm Ngân Hà ở g
 
 ## Herschel đếm sao
 
-Một lớp dẹt giải thích được dải sáng, nhưng lớp ấy lớn đến đâu, và Mặt Trời ở đâu trong đó? Vào những năm 1780, William Herschel bắt tay đo hình dạng của nó. Với kính phản xạ 20 foot của ông, có thị trường rộng 15 phút cung, ông đếm sao trong hết trường này đến trường khác. Ông gọi mỗi lần đếm là một phép dò. Trường giàu sao nhất của ông có 588 ngôi sao [@herschel1785].
+Một lớp dẹt giải thích được dải sáng, nhưng lớp ấy lớn đến đâu, và Mặt Trời ở đâu trong đó? Vào những năm 1780, William Herschel bắt tay đo hình dạng của nó. Với kính phản xạ 20 foot của ông, có thị trường rộng 15 phút cung, ông đếm sao trong hết vùng trời này đến vùng trời khác. Ông gọi mỗi lần đếm là một phép dò. Vùng trời giàu sao nhất của ông có 588 ngôi sao [@herschel1785].
 
-Để biến số đếm thành hình dạng, Herschel đặt ra hai giả thiết. Các ngôi sao rải đều trong lớp, và kính thiên văn của ông nhìn thấy tới tận mép lớp. Khi đó số sao trong một trường cho biết lớp kéo dài bao xa theo hướng đó. Một trường có góc khối $\Omega$ nhìn vào một hình nón. Nếu lớp kết thúc ở khoảng cách $r$, hình nón chứa thể tích $\Omega r^3/3$. Với $n$ ngôi sao trong mỗi đơn vị thể tích, phép dò đếm được
+Để biến số đếm thành hình dạng, Herschel đặt ra hai giả thiết. Các ngôi sao rải đều trong lớp, và kính thiên văn của ông nhìn thấy tới tận mép lớp. Khi đó số sao trong một vùng trời cho biết lớp kéo dài bao xa theo hướng đó. Một vùng trời có góc khối $\Omega$ nhìn vào một hình nón. Nếu lớp kết thúc ở khoảng cách $r$, hình nón chứa thể tích $\Omega r^3/3$. Với $n$ ngôi sao trong mỗi đơn vị thể tích, phép dò đếm được
 $$ N = \frac{n\,\Omega\,r^3}{3} , \qquad r = \left( \frac{3N}{n\,\Omega} \right)^{1/3} . $$ {#eq:mwy-star-count}
-Khoảng cách tới mép chỉ tăng theo căn bậc ba của số đếm. Một trường có số sao gấp tám lần thì vươn xa gấp đôi.
+Khoảng cách tới mép chỉ tăng theo căn bậc ba của số đếm. Một vùng trời có số sao gấp tám lần thì vươn xa gấp đôi.
 
 ::: example ex:mwy-gauge (Từ số đếm đến độ sâu)
 Trong Gaia, một ô trong mặt phẳng Ngân Hà chứa số sao gấp khoảng 400 lần một ô gần cực thiên hà (@fig:dst-opening). Nếu hai giả thiết của Herschel đúng, lớp sao sẽ vươn xa hơn bao nhiêu lần trong mặt phẳng?
@@ -42,9 +42,9 @@ Mặt cắt Ngân Hà của Herschel, vẽ lại theo hình in trong bài báo n
 
 ## Vũ trụ của Kapteyn
 
-Herschel không biết bất kì ngôi sao nào ở xa bao nhiêu. Đến đầu thế kỉ hai mươi, thị sai đã cho khoảng cách của vài trăm ngôi sao gần, và các ảnh chụp đếm được sao đến những cấp sao mờ. Jacobus Kapteyn ở Groningen ghép hai điều đó lại. Ông lấy số sao ở mỗi cấp sao trong nhiều trường, cùng với chuyển động riêng của chúng và vài thị sai ít ỏi. Từ đó ông tìm ra mật độ sao giảm theo khoảng cách tới Mặt Trời như thế nào. Mô hình năm 1922 của ông chứa 47 tỉ ngôi sao trong một đĩa dẹt. Mật độ của nó giảm còn một phần trăm mật độ gần Mặt Trời ở $\qty{8.5}{kpc}$ tính từ tâm theo mặt phẳng, và ở $\qty{1.7}{kpc}$ về phía các cực. Vậy đĩa rộng khoảng $\qty{17}{kpc}$ và dày $\qty{3.3}{kpc}$. Mặt Trời chỉ cách tâm của nó khoảng $\qty{650}{pc}$ [@kapteyn1922].
+Herschel không biết bất kì ngôi sao nào ở xa bao nhiêu. Đến đầu thế kỉ hai mươi, thị sai đã cho khoảng cách của vài trăm ngôi sao gần, và các ảnh chụp đếm được sao đến những cấp sao mờ. Jacobus Kapteyn ở Groningen ghép hai điều đó lại. Ông lấy số sao ở mỗi cấp sao trong nhiều vùng trời, cùng với chuyển động riêng của chúng và vài thị sai ít ỏi. Từ đó ông tìm ra mật độ sao giảm theo khoảng cách tới Mặt Trời như thế nào. Mô hình năm 1922 của ông chứa 47 tỉ ngôi sao trong một đĩa dẹt. Mật độ của nó giảm còn một phần trăm mật độ gần Mặt Trời ở $\qty{8.5}{kpc}$ tính từ tâm theo mặt phẳng, và ở $\qty{1.7}{kpc}$ về phía các cực. Vậy đĩa rộng khoảng $\qty{17}{kpc}$ và dày $\qty{3.3}{kpc}$. Mặt Trời chỉ cách tâm của nó khoảng $\qty{650}{pc}$ [@kapteyn1922].
 
-@fig:mwy-kapteyn so sánh mô hình của Kapteyn với thiên hà như ta biết ngày nay, trên cùng một tỉ lệ. Đĩa của ông lớn cỡ phần mà ta thấy quanh mình trong ánh sáng nhìn thấy. Đĩa thật lớn hơn nhiều, và tâm của nó ở cách ta khoảng 8 kiloparsec, trong chòm Nhân Mã.
+@fig:mwy-kapteyn so sánh mô hình của Kapteyn với thiên hà như ta biết ngày nay, trên cùng một tỉ lệ. Đĩa của ông là hình ảnh của phần mà ta thấy quanh mình trong ánh sáng nhìn thấy. Đĩa thật lớn hơn nhiều, và tâm của nó ở cách ta khoảng 8 kiloparsec, trong chòm Nhân Mã.
 
 ::: figure fig:mwy-kapteyn {fig=a1-10-kapteyn width=1}
 Vũ trụ của Kapteyn và thiên hà ngày nay, nhìn nghiêng trên cùng một tỉ lệ, với Mặt Trời trên một đường thẳng đứng chạy qua cả hai. (a) Ba mặt có mật độ sao bằng nhau của Kapteyn, nơi mật độ giảm còn 0,63; 0,1 và 0,01 lần mật độ gần Mặt Trời; tâm theo ông cách Mặt Trời $\qty{0.65}{kpc}$ [@kapteyn1922]. (b) Đĩa mỏng, đĩa dày và vùng phình ngày nay, với tâm cách Mặt Trời $\qty{8.2}{kpc}$ [@blandhawthorn2016].
@@ -54,16 +54,16 @@ Cả Herschel và Kapteyn đều thấy Mặt Trời ở gần tâm, vì cùng m
 
 ::: check chk:mwy-band
 1. Vì sao các ngôi sao của Ngân Hà nằm thành một dải ngang bầu trời, chứ không trải khắp bầu trời?
-2. Một trường của phép dò sao đếm được số sao gấp 27 lần một trường khác cùng kích thước. Theo @eq:mwy-star-count, lớp sao vươn xa hơn bao nhiêu lần theo hướng đó, nếu các giả thiết của Herschel đúng?
+2. Một vùng trời của phép dò sao đếm được số sao gấp 27 lần một vùng trời khác cùng kích thước. Theo @eq:mwy-star-count, lớp sao vươn xa hơn bao nhiêu lần theo hướng đó, nếu các giả thiết của Herschel đúng?
 3. Nêu hai giả thiết của Herschel. Giả thiết nào sai, và vì sao điều đó đặt Mặt Trời gần tâm?
 :::
 
 ## Tự đếm sao
 
 ::: lab lab:mwy-band-count (Đếm sao dọc theo dải sáng và cắt ngang nó) {kind=home kit=phone}
-*Dụng cụ.* Một đêm quang không có Mặt Trăng và một nơi xa ánh đèn thị trấn. Một ống bìa dài khoảng $\qty{10}{cm}$ và rộng $\qty{4}{cm}$ (lõi của một cuộn giấy lau bếp là được). Một bản đồ sao trên giấy hoặc trong một ứng dụng điện thoại, bút chì và giấy. Một điện thoại trên một chân máy nhỏ, nếu bạn có.
+*Dụng cụ.* Một đêm quang không có Mặt Trăng và một nơi xa ánh đèn thị trấn. Một ống bìa dài khoảng $\qty{10}{cm}$ và rộng $\qty{4}{cm}$ (lõi của một cuộn giấy vệ sinh là được). Một bản đồ sao trên giấy hoặc trong một ứng dụng điện thoại, bút chì và giấy. Một điện thoại trên một chân máy nhỏ, nếu bạn có.
 
-*Cách làm.* Cho mắt 20 phút để thích nghi với bóng tối, và chỉ đọc bản đồ dưới một ánh đèn đỏ mờ. Nhìn qua ống bằng một mắt và đếm các ngôi sao bạn thấy trong vòng tròn của nó. Đếm ở năm chỗ dọc dải sáng, từ Nhân Mã đến Thiên Nga. Rồi đếm ở năm chỗ cách dải sáng hơn $\qty{40}{°}$, chẳng hạn ở phía bắc chòm Phi Mã hoặc chòm Vũ Tiên. Ghi lại từng số đếm.
+*Cách làm.* Cho mắt 20 phút để thích nghi với bóng tối, và chỉ đọc bản đồ dưới một ánh đèn đỏ mờ. Nhìn qua ống bằng một mắt và đếm các ngôi sao bạn thấy trong vòng tròn của nó. Đếm ở năm chỗ dọc dải sáng, từ Nhân Mã đến Thiên Nga. Rồi đếm ở năm chỗ cách dải sáng hơn $\qty{40}{°}$, chẳng hạn quanh sao Arcturus, hoặc trong chòm Song Ngư ở phía nam Hình Vuông Phi Mã. Ghi lại từng số đếm.
 
 *Tính toán.* Tìm số đếm trung bình dọc dải sáng và số đếm trung bình ở xa nó, cùng tỉ số của chúng. Theo @eq:mwy-star-count, căn bậc ba của tỉ số là tỉ số của các độ sâu, nếu các giả thiết của Herschel đúng. So tỉ số của bạn với tỉ số khoảng 400 của các sao mờ trong Gaia. Mắt bạn chỉ thấy các sao sáng hơn khoảng cấp 5 hoặc 6, và phần lớn các sao đó ở gần. Vì sao tỉ số của bạn nhỏ hơn nhiều?
 

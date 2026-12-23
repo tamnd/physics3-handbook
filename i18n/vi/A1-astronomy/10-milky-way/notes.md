@@ -8,7 +8,7 @@ reviewed_by: ""
 
 ## Lịch sử
 
-Năm 1610 Galileo viết rằng Ngân Hà "không là gì khác ngoài một khối vô số ngôi sao tụ lại thành từng cụm". Câu này nằm trong cuốn *Sidereus Nuncius*, giữa các hình vẽ chòm Tua Rua và các ngôi sao của chòm Lạp Hộ của ông [@galilei1880].
+Năm 1610 Galileo viết rằng Ngân Hà "không là gì khác ngoài một khối vô số ngôi sao tụ lại thành từng cụm". Câu này nằm trong cuốn *Sidereus Nuncius*, giữa các hình vẽ cụm Tua Rua và các ngôi sao của chòm Lạp Hộ của ông [@galilei1880].
 
 Thomas Wright đưa ra lớp sao phẳng như một cách giúp hình dung. Ông không khẳng định đó là sự thật, và ông cũng vẽ các ngôi sao trên một vỏ cầu khổng lồ [@wright1750]. Kant đã đọc về ý tưởng của Wright, và ông biến lớp sao thành một cái đĩa. Ông còn đi xa hơn và coi các tinh vân elip mờ là những Ngân Hà khác [@kant1900]. Phỏng đoán đó chỉ được xác nhận vào những năm 1920.
 
@@ -24,7 +24,7 @@ Van de Hulst tiên đoán vạch 21 cm năm 1944, theo gợi ý của Oort, và 
 
 Bland-Hawthorn và Gerhard tổng quan những gì ta biết về kích thước, hình dạng và khối lượng của thiên hà [@blandhawthorn2016]. Các con số của @fig:mwy-structure lấy từ bài tổng quan của họ.
 
-Cantat-Gaudin và các cộng sự tìm ra tuổi, khoảng cách và độ tắt sáng của gần 1900 cụm sao mở từ thị sai của Gaia [@cantatgaudin2020]. Danh mục của họ cho các độ tắt sáng của @fig:mwy-trumpler, gần một thế kỷ sau Trumpler.
+Cantat-Gaudin và các cộng sự tìm ra tuổi, khoảng cách và độ tắt sáng của gần 1900 cụm sao mở từ thị sai của Gaia [@cantatgaudin2020]. Danh mục của họ cho các độ tắt sáng của @fig:mwy-trumpler, gần một thế kỉ sau Trumpler.
 
 Tốc độ của Mặt Trời ngày nay được lấy từ chuyển động của Sgr A* so với các chuẩn tinh ở xa, đo bằng các kính thiên văn vô tuyến trong 18 năm [@reid2020]. Gaia còn đo được cả gia tốc của Hệ Mặt Trời hướng về tâm thiên hà, từ chuyển động biểu kiến của các chuẩn tinh ở xa [@gaia2021].
 

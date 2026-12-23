@@ -2,7 +2,7 @@
 title: The pressure of the air
 ---
 
-A sealed bag of crisps bought in Hanoi swells on the bus up to Đà Lạt. Nothing went into the bag. The air inside stayed the same, but the air outside pushes on it less. The boiling point of water depends on this push, so we need its size at every height. In this section we find it from the weight of the air above.
+Buy a sealed bag of crisps in Hanoi, take it on the bus up to Đà Lạt, and it swells like a pillow. Nothing went into the bag. The air inside is the same air, but the air outside pushes on it less. The boiling point of water hangs on this push, so we need its size at every height. The weight of the air above gives it.
 
 ## The weight of the air
 
@@ -28,7 +28,7 @@ The weight of ten tonnes of air presses on each square metre of your skin, and y
 
 ## Thinner air above
 
-Climb a little, and part of the air is now below you. So the pressure falls as you go up. How fast it falls depends on how much air a thin layer holds. Take the layer of @fig:bol-column, of thickness $\mathrm{d}z$ and density $\rho$. Its weight per square metre is $\rho g\,\mathrm{d}z$. The pressure under the layer must hold up this weight as well as the pressure over it, so
+Climb a little, and part of the air is now below you, so the pressure falls as you go up. How fast it falls depends on how much air a thin layer holds. Take the layer of @fig:bol-column, of thickness $\mathrm{d}z$ and density $\rho$. Its weight per square metre is $\rho g\,\mathrm{d}z$. The pressure under the layer must hold up this weight as well as the pressure over it, so
 $$ \frac{\mathrm{d}p}{\mathrm{d}z} = -\rho g . $$ {#eq:bol-hydrostatic}
 In water $\rho$ hardly changes, and the pressure grows in proportion to the depth. Air is different, because it is a gas. Squeeze it, and it gets denser. Near the ground the air is close to an ideal gas, with $\rho = pM/(RT)$ (T1, @eq:gas-density), where $M = \qty{0.0289644}{kg/mol}$ is the molar mass of dry air. Then @eq:bol-hydrostatic becomes
 $$ \frac{\mathrm{d}p}{\mathrm{d}z} = -\frac{Mg}{RT}\,p . $$
@@ -42,7 +42,7 @@ The scale height has a picture. Put $\rho_0 = p_0 M/(RT)$ into @eq:bol-scale-hei
 
 ## The standard atmosphere
 
-The air gets colder as you climb. On average it cools by $\qty{6.5}{K}$ in each kilometre, up to about $\qty{11}{km}$. Cold air is denser, so its pressure falls faster than @eq:bol-isothermal says. The U.S. Standard Atmosphere of 1976 fixes this mean: the temperature is $T = T_0 - Lz$ with $T_0 = \qty{288.15}{K}$ and $L = \qty{0.0065}{K/m}$ [@ussa1976]. Put this $T$ into the equation for $\mathrm{d}p/\mathrm{d}z$ and solve it. Below $\qty{11}{km}$ the result is
+Anyone who has ridden up to Đà Lạt knows that the air gets colder as you climb. On average it cools by $\qty{6.5}{K}$ in each kilometre, up to about $\qty{11}{km}$. Cold air is denser, so its pressure falls faster than @eq:bol-isothermal says. The U.S. Standard Atmosphere of 1976 fixes this mean: the temperature is $T = T_0 - Lz$ with $T_0 = \qty{288.15}{K}$ and $L = \qty{0.0065}{K/m}$ [@ussa1976]. Put this $T$ into the equation for $\mathrm{d}p/\mathrm{d}z$ and solve it. Below $\qty{11}{km}$ the result is
 $$ p = p_0\left(1 - \frac{Lz}{T_0}\right)^{gM/(RL)} , $$ {#eq:bol-standard}
 with the exponent $gM/(RL) = 5.2558$. The standard measures $z$ as a geopotential height, which is $z^2/r_0$ less than the height on a map, with $r_0 = \qty{6357}{km}$. On Fansipan the difference is $\qty{1.6}{m}$. @fig:bol-pressure-height compares the two models.
 
@@ -70,7 +70,7 @@ The standard atmosphere is a mean over the year and over the middle latitudes. T
 
 Many phones carry a small barometer, and an app such as phyphox shows its reading [@staacks2018]. Near the ground the air has the density $\qty{1.225}{kg/m^3}$, so by @eq:bol-hydrostatic the pressure falls by $\rho g = \qty{12.0}{Pa}$ for each metre up. Barometer chips of this kind resolve small changes well. One such chip, the BMP280, reads a change of pressure to within $\qty{12}{Pa}$, the pressure of one metre of air [@bosch2021bmp280]. So a phone can tell the floors of a house apart.
 
-A phone reads the pressure of the air where it is. The weather changes this pressure from day to day, so the phone cannot give the height from one reading. It can give the change of height over a few minutes, and the pressure itself, which @sec:bol-boiling-point needs for the boiling point.
+A phone reads the pressure of the air where it is, and the weather changes this pressure from day to day. So the phone cannot give the height from one reading. It can give the change of height over a few minutes, and the pressure itself, which @sec:bol-boiling-point needs for the boiling point.
 
 ::: check chk:bol-pressure
 1. A swimming pool has water to a depth of $\qty{2.0}{m}$. How much higher is the pressure at its bottom than at its surface?

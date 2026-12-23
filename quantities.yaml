@@ -4716,6 +4716,127 @@
   dim: M L^2 T^-3
   unit: W
   home: Q1/02-light-and-fast-particles
+# Q1 Modern Physics, chapter 7
+- symbol: '\lambda'
+  name: decay constant
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: A
+  name: activity of a sample
+  dim: T^-1
+  unit: Bq
+  home: Q1/07-radioactivity
+- symbol: N
+  name: number of nuclei or of counts
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: I
+  name: current or intensity relative to its first value
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: t_{1/2}
+  name: half-life
+  dim: T
+  unit: s
+  home: Q1/07-radioactivity
+- symbol: '\tau'
+  name: mean life
+  dim: T
+  unit: s
+  home: Q1/07-radioactivity
+- symbol: '\lambda_1'
+  name: decay constant of the parent
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: '\lambda_2'
+  name: decay constant of the daughter
+  dim: T^-1
+  unit: 1/s
+  home: Q1/07-radioactivity
+- symbol: N_1
+  name: number of nuclei of the parent
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: N_2
+  name: number of nuclei of the daughter
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: A_1
+  name: activity of the parent
+  dim: T^-1
+  unit: Bq
+  home: Q1/07-radioactivity
+- symbol: A_2
+  name: activity of the daughter
+  dim: T^-1
+  unit: Bq
+  home: Q1/07-radioactivity
+- symbol: 't_{\max}'
+  name: time at which the daughter has the most nuclei
+  dim: T
+  unit: s
+  home: Q1/07-radioactivity
+- symbol: 'Q'
+  name: Q value of a decay
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'Q_\alpha'
+  name: Q value of an alpha decay
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'Q_{\beta^-}'
+  name: Q value of a beta-minus decay
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'M'
+  name: mass of a neutral atom
+  dim: M
+  unit: kg
+  home: Q1/07-radioactivity
+- symbol: '\Delta'
+  name: mass excess of an atom
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'K_\alpha'
+  name: kinetic energy of the alpha particle
+  dim: M L^2 T^-2
+  unit: J
+  home: Q1/07-radioactivity
+- symbol: 'D'
+  name: absorbed dose
+  dim: L^2 T^-2
+  unit: Gy
+  home: Q1/07-radioactivity
+- symbol: 'H'
+  name: equivalent dose
+  dim: L^2 T^-2
+  unit: Sv
+  home: Q1/07-radioactivity
+- symbol: 'w_R'
+  name: radiation weighting factor
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: 'a_0'
+  name: ratio of lead-206 to lead-204 at the start
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
+- symbol: 'b_0'
+  name: ratio of lead-207 to lead-204 at the start
+  dim: 1
+  unit: 1
+  home: Q1/07-radioactivity
 
 # T1 Thermal Physics
 - symbol: T
@@ -4849,6 +4970,12 @@
   dim: 1
   unit: 1
   home: T1
+# T1 chapter 7, The second law
+- symbol: 'W_\mathrm{in}'
+  name: work into a fridge in one cycle
+  dim: M L^2 T^-2
+  unit: J
+  home: T1/07-the-second-law
 # T1 chapter 1, Temperature
 - symbol: X
   name: thermometric property, as a number in its own unit
@@ -5631,6 +5758,142 @@
   dim: M L^2 T^-2 Θ^-1
   unit: J/K
   home: T1/05-heat-transfer
+# F4 chapter 6, The equations of physics
+- symbol: u
+  name: concentration, an amount per volume; also the displacement of a string, which enters each wave equation linearly
+  dim: L^-3
+  unit: 1/m^3
+  home: F4/06-pde
+- symbol: J
+  name: flux, an amount that crosses a unit of area in a unit of time
+  dim: L^-2 T^-1
+  unit: 1/(m^2 s)
+  home: F4/06-pde
+- symbol: D
+  name: diffusivity
+  dim: L^2 T^-1
+  unit: m^2/s
+  home: F4/06-pde
+- symbol: A
+  name: area of the cross section of a tube or a slab
+  dim: L^2
+  unit: m^2
+  home: F4/06-pde
+- symbol: '\sigma'
+  name: width of a profile, the root of the mean square distance from its centre
+  dim: L
+  unit: m
+  home: F4/06-pde
+- symbol: L
+  name: length over which a profile spreads, or length of a pipe
+  dim: L
+  unit: m
+  home: F4/06-pde
+- symbol: T
+  name: temperature
+  dim: Θ
+  unit: K
+  home: F4/06-pde
+- symbol: k
+  name: thermal conductivity
+  dim: M L T^-3 Θ^-1
+  unit: W/(m K)
+  home: F4/06-pde
+- symbol: '\rho'
+  name: density
+  dim: M L^-3
+  unit: kg/m^3
+  home: F4/06-pde
+- symbol: 'c_p'
+  name: specific heat capacity at constant pressure
+  dim: L^2 T^-2 Θ^-1
+  unit: J/(kg K)
+  home: F4/06-pde
+- symbol: c
+  name: speed of a wave
+  dim: L T^-1
+  unit: m/s
+  home: F4/06-pde
+- symbol: '\mu'
+  name: mass per length of a string
+  dim: M L^-1
+  unit: kg/m
+  home: F4/06-pde
+- symbol: 'F_\mathrm{T}'
+  name: tension of a string
+  dim: M L T^-2
+  unit: N
+  home: F4/06-pde
+- symbol: d
+  name: diameter of a string; also the thermal skin depth of a periodic wave of heat
+  dim: L
+  unit: m
+  home: F4/06-pde
+- symbol: '\gamma'
+  name: ratio of the heat capacities of a gas
+  dim: 1
+  unit: 1
+  home: F4/06-pde
+- symbol: 'p_0'
+  name: pressure of the still air
+  dim: M L^-1 T^-2
+  unit: Pa
+  home: F4/06-pde
+- symbol: 'u_1'
+  name: rate of change of u at the start, the starting velocity of a string in the units of u per second
+  dim: L^-3 T^-1
+  unit: 1/(m^3 s)
+  home: F4/06-pde
+- symbol: p
+  name: heat released per unit volume and time
+  dim: M L^-1 T^-3
+  unit: W/m^3
+  home: F4/06-pde
+- symbol: h
+  name: heat transfer coefficient of a face
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: F4/06-pde
+- symbol: G
+  name: heat kernel, the profile of a unit point release
+  dim: L^-1
+  unit: 1/m
+  home: F4/06-pde
+- symbol: '\omega'
+  name: angular frequency of the swing of the surface temperature
+  dim: T^-1
+  unit: 1/s
+  home: F4/06-pde
+- symbol: 'A_0'
+  name: swing of the surface temperature, half the range from the coldest to the warmest
+  dim: Θ
+  unit: K
+  home: F4/06-pde
+- symbol: 'r'
+  name: ratio of the time step to the time in which heat crosses one grid cell
+  dim: 1
+  unit: 1
+  home: F4/06-pde
+- symbol: 'g'
+  name: factor by which one time step multiplies a pattern on a grid
+  dim: 1
+  unit: 1
+  home: F4/06-pde
+- symbol: 'T_\mathrm{a}'
+  name: temperature of the air beyond a face
+  dim: Θ
+  unit: K
+  home: F4/06-pde
+- symbol: '\varphi'
+  name: angle that a heater strip subtends
+  dim: 1
+  unit: rad
+  home: F4/06-pde
+- symbol: s
+  name: time in units of the diffusion time, D t/L^2
+  dim: 1
+  unit: 1
+  home: F4/06-pde
 - symbol: \varepsilon
   name: emissivity of a surface
   dim: 1
@@ -5666,3 +5929,13 @@
   dim: L
   unit: m
   home: T1/05-heat-transfer
+- symbol: S
+  name: entropy
+  dim: M L^2 T^-2 Θ^-1
+  unit: J/K
+  home: T1/08-entropy
+- symbol: \Delta S
+  name: change of the entropy
+  dim: M L^2 T^-2 Θ^-1
+  unit: J/K
+  home: T1/08-entropy

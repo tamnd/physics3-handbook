@@ -1,0 +1,120 @@
+# F2, chapter 10, fig:gof-tail. The chi-square density for nu degrees of freedom (eq:gof-tail), computed from a
+# formula, not simulated. The reader sets nu and drags two observed values of chi-square: the dark area is the tail
+# above the large value, P(chi^2 >= large), and the light area lies below the small value, P(chi^2 <= small). The
+# dashed lines are the 2.5th and 97.5th percentiles. The start, nu = 8 with 18 and 1.6, is the still picture
+# figs/F2/f2-10-tail.py: the tail 0.021, the light area 0.009 and the percentiles 2.18 and 17.53. The functions are
+# chi2_sf, chi2_cdf and chi2_quantile of figs/F2/_f2_10.py.
+inputs:
+  - key: nu
+    label:
+      en: "Degrees of freedom, <var>ν</var>"
+      vi: "Số bậc tự do, <var>ν</var>"
+    min: 1
+    max: 50
+    step: 1
+    start: 8
+  - key: hi
+    label:
+      en: "Large observed value of <var>χ</var><sup>2</sup>"
+      vi: "Giá trị quan sát lớn của <var>χ</var><sup>2</sup>"
+    min: 0
+    max: 100
+    step: 0.1
+    start: 18
+  - key: lo
+    label:
+      en: "Small observed value of <var>χ</var><sup>2</sup>"
+      vi: "Giá trị quan sát nhỏ của <var>χ</var><sup>2</sup>"
+    min: 0
+    max: 100
+    step: 0.1
+    start: 1.6
+readout:
+  - key: nu
+    label:
+      en: "degrees of freedom, <var>ν</var>"
+      vi: "số bậc tự do, <var>ν</var>"
+    digits: 0
+  - key: hi
+    label:
+      en: "large value"
+      vi: "giá trị lớn"
+    digits: 1
+  - key: rhi
+    label:
+      en: "its reduced chi-square, <var>χ</var><sup>2</sup>/<var>ν</var>"
+      vi: "khi bình phương rút gọn của nó, <var>χ</var><sup>2</sup>/<var>ν</var>"
+    digits: 2
+  - key: phi
+    label:
+      en: "dark area above it"
+      vi: "diện tích tô đậm phía trên nó"
+    digits: 3
+  - key: lo
+    label:
+      en: "small value"
+      vi: "giá trị nhỏ"
+    digits: 1
+  - key: rlo
+    label:
+      en: "its reduced chi-square"
+      vi: "khi bình phương rút gọn của nó"
+    digits: 2
+  - key: plo
+    label:
+      en: "light area below it"
+      vi: "diện tích tô nhạt phía dưới nó"
+    digits: 3
+  - key: q025
+    label:
+      en: "2.5th percentile"
+      vi: "phân vị thứ 2,5"
+    digits: 2
+  - key: q975
+    label:
+      en: "97.5th percentile"
+      vi: "phân vị thứ 97,5"
+    digits: 2
+say:
+  both:
+    en: "Computed from a formula. Both observed values lie outside the dashed lines: when the model and u are right, a chi-square as large as {hi}, or as small as {lo}, comes in fewer than 1 case in 40."
+    vi: "Tính từ công thức. Cả hai giá trị quan sát đều nằm ngoài hai đường nét đứt: khi mô hình và u đúng, khi bình phương lớn bằng {hi}, hay nhỏ bằng {lo}, xảy ra ít hơn 1 lần trong 40."
+  high:
+    en: "Computed from a formula. Only {hi} lies outside the dashed lines: when the model and u are right, so large a chi-square comes in fewer than 1 case in 40. The value {lo} is ordinary."
+    vi: "Tính từ công thức. Chỉ {hi} nằm ngoài hai đường nét đứt: khi mô hình và u đúng, khi bình phương lớn như vậy xảy ra ít hơn 1 lần trong 40. Giá trị {lo} là bình thường."
+  low:
+    en: "Computed from a formula. Only {lo} lies outside the dashed lines: when the model and u are right, so small a chi-square comes in fewer than 1 case in 40, so look at u. The value {hi} is ordinary."
+    vi: "Tính từ công thức. Chỉ {lo} nằm ngoài hai đường nét đứt: khi mô hình và u đúng, khi bình phương nhỏ như vậy xảy ra ít hơn 1 lần trong 40, nên hãy xem lại u. Giá trị {hi} là bình thường."
+  neither:
+    en: "Computed from a formula. Both observed values lie between the dashed lines: chance explains either one."
+    vi: "Tính từ công thức. Cả hai giá trị quan sát đều nằm giữa hai đường nét đứt: sự ngẫu nhiên giải thích được cả hai."
+checks:
+  # the start, the still picture figs/F2/f2-10-tail.py: RE_P, SM_P, Q8_LO and Q8_HI of figs/F2/_f2_10.py
+  - in: {}
+    out: {nu: 8, phi: 0.02122648630290889, plo: 0.009079857800153985, rhi: 2.25, rlo: 0.2, q025: 2.17973074725265, q975: 17.534546139484647, say: both}
+  # a check of the chapter: chi^2/nu = 1.4 for nu = 4 (CK_R4)
+  - in: {nu: 4, hi: 5.6}
+    out: {nu: 4, phi: 0.23107823797582816, plo: 0.1912078645890011, rhi: 1.4, rlo: 0.4, q025: 0.4844185570879299, q975: 11.14328678187779, say: neither}
+  # exr:gof-small-chi: 3.1 and 9.3 for nu = 12 (SC_P, SC_P3)
+  - in: {nu: 12, hi: 9.3, lo: 3.1}
+    out: {nu: 12, phi: 0.6771152935592493, plo: 0.0052041097919231965, rhi: 0.775, rlo: 0.25833333333333336, q025: 4.4037885069817015, q975: 23.336664158645334, say: low}
+  # a check of the chapter: 2.0 for nu = 12 (CK_SMALL)
+  - in: {nu: 12, lo: 2.0}
+    out: {nu: 12, phi: 0.1156905208410577, plo: 0.0005941848175816925, rhi: 1.5, rlo: 0.16666666666666666, q025: 4.4037885069817015, q975: 23.336664158645334, say: low}
+  # exr:gof-chart (a): CH_P[0]
+  - in: {nu: 4, hi: 8.0}
+    out: {nu: 4, phi: 0.0915781944436709, plo: 0.1912078645890011, rhi: 2.0, rlo: 0.4, q025: 0.4844185570879299, q975: 11.14328678187779, say: neither}
+  # exr:gof-chart (c): CH_PLO[2]
+  - in: {nu: 10, lo: 3.0}
+    out: {nu: 10, phi: 0.05496364149510501, plo: 0.0185759362221407, rhi: 1.8, rlo: 0.3, q025: 3.24697278023684, q975: 20.483177350807388, say: low}
+  # exr:gof-chart (b): CH_P[1]
+  - in: {nu: 20, hi: 30.0}
+    out: {nu: 20, phi: 0.06985366069941001, plo: 1.4331001899216675e-08, rhi: 1.5, rlo: 0.08, q025: 9.590777392264862, q975: 34.16960690283834, say: low}
+  # exr:gof-chart (d): CH_P[3]
+  - in: {nu: 3, hi: 9.0}
+    out: {nu: 3, phi: 0.029290886534888254, plo: 0.3406101802880152, rhi: 3.0, rlo: 0.5333333333333333, q025: 0.2157952826238978, q975: 9.348403604496141, say: neither}
+  # the ends of the sliders
+  - in: {nu: 1, hi: 100.0, lo: 0.0}
+    out: {nu: 1, phi: 1.5239706048320995e-23, plo: 0.0, rhi: 100.0, rlo: 0.0, q025: 0.0009820691171752573, q975: 5.023886187314883, say: both}
+  - in: {nu: 50, hi: 0.0, lo: 100.0}
+    out: {nu: 50, phi: 1.0, plo: 0.9999654506861702, rhi: 0.0, rlo: 2.0, q025: 32.35736369565865, q975: 71.42019518750641, say: neither}

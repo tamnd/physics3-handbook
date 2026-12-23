@@ -39,7 +39,7 @@ Trumpler's test with 40 model clusters, each about $\qty{4}{pc}$ across, behind 
 ## Where is the centre?
 
 ::: exercise exr:mwy-rr-lyrae (A cluster behind the dust) {level=2 kind=computation}
-A globular cluster lies in the direction of the centre of the galaxy, $5°$ from the plane. Its RR Lyrae stars have a mean magnitude $V = 17.1$, and its colour excess is $E(B-V) = 0.50$. (a) Find $A_V$ and the distance of the cluster. (b) Find the distance that Shapley would have found without a dust term. (c) Was the cluster nearer to the Sun or to the centre?
+A globular cluster lies in the direction of the centre of the galaxy, $5°$ from the plane. Its RR Lyrae stars have a mean magnitude $V = 17.1$, and its colour excess is $E(B-V) = 0.50$. (a) Find $A_V$ and the distance of the cluster. (b) Find the distance that Shapley would have found without a dust term. (c) Is the cluster nearer to the Sun or to the centre?
 :::
 
 ## The galaxy turns

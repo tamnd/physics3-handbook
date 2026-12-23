@@ -1,0 +1,4 @@
+# The labels of figs/F1/f1-10-exr-small-blast.py in Vietnamese.
+'$t$ (ms)': '$t$ (ms)'
+'made-up readings': 'số đọc giả định'
+'A graph on log axes of the radius R in metres, from 0.3 to 2 up, against the time t in milliseconds, from 0.05 to 2 across, marked made-up readings. Four dots rise from the lower left to the upper right: 0.53 m at 0.1 ms, 0.70 m at 0.2 ms, 1.00 m at 0.5 ms and 1.33 m at 1.0 ms.': 'Đồ thị trên các trục logarit của bán kính R theo mét, từ 0,3 đến 2 theo chiều dọc, theo thời gian t theo mili giây, từ 0,05 đến 2 theo chiều ngang, ghi số đọc giả định. Bốn chấm đi lên từ góc dưới bên trái tới góc trên bên phải: 0,53 m tại 0,1 ms, 0,70 m tại 0,2 ms, 1,00 m tại 0,5 ms và 1,33 m tại 1,0 ms.'
