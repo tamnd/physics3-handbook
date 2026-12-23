@@ -243,7 +243,7 @@ Backwards in time the mode $\sin(n\pi x/L)$ grows by $e^{n^2\pi^2 s}$. Set $0.00
 :::
 
 ::: solution exr:pde-backward-ripple
-(a) Forward in time the mode $n$ decays as $e^{-n^2\pi^2 s}$, so backward it grows as $e^{n^2\pi^2 s}$. The main mode is $e^{\pi^2 s}$ and the ripple is $0.001\,e^{100\pi^2 s}$. They are equal when $e^{99\pi^2 s} = 1000$, that is at $s = \ln 1000/(99\pi^2) = 6.9078/977.09 = 0.0070697$.
+(a) Forward in time the mode $n$ decays as $e^{-n^2\pi^2 s}$, so backward it grows as $e^{n^2\pi^2 s}$. The main mode is $e^{\pi^2 s}$ and the ripple is $0.001\,e^{100\pi^2 s}$. They are equal when $e^{99\pi^2 s} = 1000$, that is at $s = \ln 1000/(99\pi^2) = 6.90776/977.091 = 0.0070697$.
 
 (b) $t = sL^2/D = 0.0070697 \times (\qty{0.02}{m})^2/(\qty{5e-10}{m^2/s}) = \qty{5655.8}{s} = \qty{1.5710}{h}$.
 

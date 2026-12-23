@@ -1,7 +1,7 @@
 ---
 title: Sóng
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/02-pde-wave.md
-source_hash: "92caacc8"
+source_hash: "9daaf6b4"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Vì sao một cú gảy trên sợi dây chạy đi và giữ nguyên dạng, tr
 
 ## Sợi dây
 
-Đạo hàm bậc hai theo thời gian từ đâu ra? Cho sợi dây có mật độ khối lượng dài $\mu$ được căng với lực căng $F_\mathrm{T}$, và gọi $u(x, t)$ là độ dịch chuyển ngang nhỏ của dây. Ta viết $F_\mathrm{T}$ cho lực căng, như M2, vì trong chương này $T$ là nhiệt độ. Xét đoạn dây giữa $x$ và $x + \Delta x$ (@fig:pde-string). Với độ dốc nhỏ, lực căng có cùng độ lớn dọc theo dây. Thành phần ngang của lực căng tại một điểm bằng $F_\mathrm{T}$ nhân độ dốc $\partial u/\partial x$ tại đó. Đoạn dây chịu hiệu của hai lực kéo ở hai đầu, nên định luật Newton cho
+Đạo hàm bậc hai theo thời gian đến từ định luật Newton. Cho sợi dây có mật độ khối lượng dài $\mu$ được căng với lực căng $F_\mathrm{T}$, và gọi $u(x, t)$ là độ dịch chuyển ngang nhỏ của dây. Ta viết $F_\mathrm{T}$ cho lực căng, như M2, vì trong chương này $T$ là nhiệt độ. Xét đoạn dây giữa $x$ và $x + \Delta x$ (@fig:pde-string). Với độ dốc nhỏ, lực căng có cùng độ lớn dọc theo dây. Thành phần ngang của lực căng tại một điểm bằng $F_\mathrm{T}$ nhân độ dốc $\partial u/\partial x$ tại đó. Đoạn dây chịu hiệu của hai lực kéo ở hai đầu, nên định luật Newton cho
 $$ \mu\,\Delta x\,\frac{\partial^2 u}{\partial t^2} = F_\mathrm{T}\,\frac{\partial u}{\partial x}(x + \Delta x, t) - F_\mathrm{T}\,\frac{\partial u}{\partial x}(x, t) . $$
 Chia cho $\Delta x$ và cho đoạn dây co lại. Khi đó
 $$ \frac{\partial^2 u}{\partial t^2} = c^2\,\frac{\partial^2 u}{\partial x^2} , \qquad c = \sqrt{\frac{F_\mathrm{T}}{\mu}} , $$ {#eq:pde-wave}
@@ -36,7 +36,7 @@ Theo @eq:pde-wave, lực căng là $F_\mathrm{T} = \mu c^2 = \qty{3.9777e-4}{kg/
 
 ## Nghiệm d'Alembert
 
-Những dạng nào là nghiệm của @eq:pde-wave? Mọi dạng chuyển động với tốc độ $c$. Cho $u = f(x - ct)$. Theo quy tắc đạo hàm hàm hợp, $\partial^2 u/\partial t^2 = c^2 f''$ và $\partial^2 u/\partial x^2 = f''$, nên phương trình đúng với mọi $f$ có đạo hàm bậc hai. Dạng $g(x + ct)$ chạy sang trái cũng là nghiệm, và tổng của chúng cũng vậy. Thật ra mọi nghiệm đều có dạng này,
+Mọi dạng chuyển động với tốc độ $c$ đều là nghiệm của @eq:pde-wave. Cho $u = f(x - ct)$. Theo quy tắc đạo hàm hàm hợp, $\partial^2 u/\partial t^2 = c^2 f''$ và $\partial^2 u/\partial x^2 = f''$, nên phương trình đúng với mọi $f$ có đạo hàm bậc hai. Dạng $g(x + ct)$ chạy sang trái cũng là nghiệm, và tổng của chúng cũng vậy. Thật ra mọi nghiệm đều có dạng này,
 $$ u(x, t) = f(x - ct) + g(x + ct) , $$ {#eq:pde-dalembert-general}
 như d'Alembert tìm ra năm 1747 [@dalembert1747]. Cho sợi dây bắt đầu với dạng $u_0(x)$ và vận tốc $u_1(x)$. Khớp $f$ và $g$ với hai hàm ấy, như M2, Chương 6 làm, ta được
 $$ u(x, t) = \tfrac{1}{2}\bigl[u_0(x - ct) + u_0(x + ct)\bigr] + \frac{1}{2c}\int_{x - ct}^{x + ct} u_1(s)\,\mathrm{d}s . $$ {#eq:pde-dalembert}
@@ -49,7 +49,7 @@ Chỗ lồi cao \qty{2.0}{mm} và rộng \qty{1.5}{cm}, được giữ yên ở 
 
 ## Hai kiểu chuyển động
 
-Hai chuyển động khác nhau thế nào? Đặt hai phương trình cạnh nhau, như ở @fig:pde-xt. Chỗ lồi trên thanh đồng giữ tâm ở chỗ cũ. Độ rộng tăng theo $\sqrt{t}$, lúc đầu nhanh rồi chậm dần, còn độ cao giảm. Hai nửa của chỗ lồi trên sợi dây giữ nguyên độ cao và độ rộng, và chạy mãi với tốc độ $c$. Sóng mang theo dạng và tín hiệu, đến nơi vào thời điểm xác định. Khuếch tán không mang dạng nào. Một ít nhiệt tới mọi khoảng cách ngay lập tức, còn phần lớn nhiệt tới muộn.
+Đặt hai phương trình cạnh nhau, như ở @fig:pde-xt, thì thấy rõ hai chuyển động khác nhau. Chỗ lồi trên thanh đồng giữ tâm ở chỗ cũ. Độ rộng tăng theo $\sqrt{t}$, lúc đầu nhanh rồi chậm dần, còn độ cao giảm. Hai nửa của chỗ lồi trên sợi dây giữ nguyên độ cao và độ rộng, và chạy mãi với tốc độ $c$. Sóng mang theo dạng và tín hiệu, đến nơi vào thời điểm xác định. Khuếch tán không mang dạng nào. Một ít nhiệt tới mọi khoảng cách ngay lập tức, còn phần lớn nhiệt tới muộn.
 
 ::: figure fig:pde-xt {fig=f4-06-xt width=1}
 Hai kiểu chuyển động trong mặt phẳng $x$, $t$. (a) Nhiệt trên thanh đồng của @fig:pde-profiles. Dải trong phạm vi một độ rộng $\sigma$ quanh tâm (đậm) và hai độ rộng (nhạt) rộng ra theo $\sqrt{t}$. (b) Chỗ lồi trên dây đàn guitar của @fig:pde-dalembert: hai dải có độ rộng cố định chạy dọc các đường $x = \pm ct$.
@@ -57,7 +57,7 @@ Hai kiểu chuyển động trong mặt phẳng $x$, $t$. (a) Nhiệt trên than
 
 ## Âm trong ống
 
-Không khí trong ống có tuân theo cùng phương trình với sợi dây không? Có, với các thay đổi áp suất nhỏ. Gọi $p$ là độ thay đổi nhỏ của áp suất và $v$ là tốc độ của không khí dọc ống. Định luật Newton cho một lớp không khí khối lượng riêng $\rho_0$ cho $\rho_0\,\partial v/\partial t = -\partial p/\partial x$. Không khí chảy tách ra làm giảm áp suất. Với sự nén nhanh không trao đổi nhiệt, $\partial p/\partial t = -\gamma p_0\,\partial v/\partial x$, với tỉ số nhiệt dung riêng $\gamma$ và áp suất trung bình $p_0$. Lấy đạo hàm phương trình thứ nhất theo $x$ và phương trình thứ hai theo $t$, thì $v$ bị khử:
+Với các thay đổi áp suất nhỏ, không khí trong ống tuân theo cùng phương trình với sợi dây. Gọi $p$ là độ thay đổi nhỏ của áp suất và $v$ là tốc độ của không khí dọc ống. Định luật Newton cho một lớp không khí khối lượng riêng $\rho_0$ cho $\rho_0\,\partial v/\partial t = -\partial p/\partial x$. Không khí chảy tách ra làm giảm áp suất. Với sự nén nhanh không trao đổi nhiệt, $\partial p/\partial t = -\gamma p_0\,\partial v/\partial x$, với tỉ số nhiệt dung riêng $\gamma$ và áp suất trung bình $p_0$. Lấy đạo hàm phương trình thứ nhất theo $x$ và phương trình thứ hai theo $t$, thì $v$ bị khử:
 $$ \frac{\partial^2 p}{\partial t^2} = c^2\,\frac{\partial^2 p}{\partial x^2} , \qquad c = \sqrt{\frac{\gamma p_0}{\rho_0}} . $$ {#eq:pde-sound}
 Không khí khô ở \qty{20}{°C} có $\gamma = 1{,}400$, $p_0 = \qty{101325}{Pa}$ và $\rho_0 = \qty{1.204}{kg/m^3}$, nên $c = \qty{343.25}{m/s}$.
 

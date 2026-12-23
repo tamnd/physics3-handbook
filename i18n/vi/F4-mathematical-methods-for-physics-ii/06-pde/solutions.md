@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/solutions.md
-source_hash: "b079e155"
+source_hash: "d00f1905"
 translator: agent
 reviewed_by: ""
 ---
@@ -247,7 +247,7 @@ Ngược thời gian, mode $\sin(n\pi x/L)$ tăng theo $e^{n^2\pi^2 s}$. Đặt 
 :::
 
 ::: solution exr:pde-backward-ripple
-(a) Xuôi thời gian, mode $n$ tắt dần theo $e^{-n^2\pi^2 s}$, nên ngược thời gian nó tăng theo $e^{n^2\pi^2 s}$. Mode chính là $e^{\pi^2 s}$ và gợn sóng là $0{,}001\,e^{100\pi^2 s}$. Chúng bằng nhau khi $e^{99\pi^2 s} = 1000$, tức tại $s = \ln 1000/(99\pi^2) = 6{,}9078/977{,}09 = 0{,}0070697$.
+(a) Xuôi thời gian, mode $n$ tắt dần theo $e^{-n^2\pi^2 s}$, nên ngược thời gian nó tăng theo $e^{n^2\pi^2 s}$. Mode chính là $e^{\pi^2 s}$ và gợn sóng là $0{,}001\,e^{100\pi^2 s}$. Chúng bằng nhau khi $e^{99\pi^2 s} = 1000$, tức tại $s = \ln 1000/(99\pi^2) = 6{,}90776/977{,}091 = 0{,}0070697$.
 
 (b) $t = sL^2/D = 0{,}0070697 \times (\qty{0.02}{m})^2/(\qty{5e-10}{m^2/s}) = \qty{5655.8}{s} = \qty{1.5710}{h}$.
 
