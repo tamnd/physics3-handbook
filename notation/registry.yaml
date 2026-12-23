@@ -321,6 +321,9 @@ symbols:
     concept: electric-potential
     volume: E1
     local:
+      # A1 chapter 8, sections 01 to 03 (part A)
+      - scope: A1/08-hr-diagram
+        meaning: 'the magnitudes of a star in the bands $B$ and $V$'
       - scope: B1/02-running-and-jumping
         meaning: the landing speed without units
       # F3 chapter 4, Multiple integrals
@@ -4674,6 +4677,9 @@ symbols:
     meaning: Balmer's constant
     volume: Q1
     local:
+      # A1 chapter 8, sections 01 to 03 (part A)
+      - scope: A1/08-hr-diagram
+        meaning: 'the magnitudes of a star in the bands $B$ and $V$'
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the distance between two observers across the line of sight
@@ -4897,6 +4903,42 @@ symbols:
     meaning: 'the Kelvin-Helmholtz time of a star'
     concept: kelvin-helmholtz-time
     volume: A1
+  # A1 chapter 8, sections 01 to 03 (part A)
+  - latex: 'B - V'
+    macro: 'B - V'
+    meaning: 'the colour index of a star in the bands $B$ and $V$'
+    concept: colour-index
+    volume: A1
+  - latex: 'G_\mathrm{BP} - G_\mathrm{RP}'
+    macro: 'G_\mathrm{BP} - G_\mathrm{RP}'
+    meaning: 'the colour index of a star in the blue and red bands of Gaia'
+    concept: colour-index
+    volume: A1
+  - latex: 'M_G'
+    macro: 'M_G'
+    meaning: 'the absolute magnitude of a star in the band $G$ of Gaia'
+    volume: A1
+  - latex: 'M_\mathrm{bol}'
+    macro: 'M_\mathrm{bol}'
+    meaning: 'the absolute bolometric magnitude, of the light at all wavelengths'
+    volume: A1
+  - latex: 'BC_V'
+    macro: 'BC_V'
+    meaning: 'the bolometric correction of the band $V$'
+    concept: bolometric-correction
+    volume: A1
+  - latex: 'A_V'
+    macro: 'A_V'
+    meaning: 'the dimming by dust in the band $V$, in magnitudes'
+    volume: A1
+  - latex: '\Delta E'
+    macro: '\Delta E'
+    meaning: 'the energy of a level above the ground state'
+    volume: A1
+  - latex: 'T_\odot'
+    macro: 'T_\odot'
+    meaning: 'the effective temperature of the Sun'
+    volume: A1
   - latex: '\lambda_8'
     macro: '\lambda_8'
     meaning: 'the decay constant of uranium-238'
@@ -5010,10 +5052,6 @@ symbols:
   - latex: '\bar m'
     macro: '\bar m'
     meaning: 'the mean mass of a particle of a gas'
-    volume: A1
-  - latex: 'T_\odot'
-    macro: 'T_\odot'
-    meaning: 'the effective temperature of the Sun'
     volume: A1
   - latex: 'n_\mathrm{e}'
     macro: 'n_\mathrm{e}'
