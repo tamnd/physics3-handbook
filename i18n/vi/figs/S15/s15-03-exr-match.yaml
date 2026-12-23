@@ -1,0 +1,10 @@
+# The labels of figs/S15/s15-03-exr-match.py in Vietnamese.
+'(a)': '(a)'
+'(b)': '(b)'
+'(c)': '(c)'
+'$K$': '$K$'
+'$U_g$': '$U_g$'
+'$U_s$': '$U_s$'
+'before': 'trước'
+'after': 'sau'
+'Three energy bar charts, (a), (b) and (c), each with bars K, U_g and U_s before and after, and no numbers. (a): before, only U_s has a bar; after, only K has a bar of the same height. (b): before, only K has a bar; after, K and U_g each have a bar half as tall. (c): before, only U_g has a bar; after, only K has a bar of the same height.': 'Ba biểu đồ cột năng lượng, (a), (b) và (c), mỗi biểu đồ có các cột K, U_g và U_s trước và sau, không có số. (a): trước, chỉ U_s có cột; sau, chỉ K có cột cao bằng như vậy. (b): trước, chỉ K có cột; sau, K và U_g mỗi cái có một cột cao bằng một nửa. (c): trước, chỉ U_g có cột; sau, chỉ K có cột cao bằng như vậy.'

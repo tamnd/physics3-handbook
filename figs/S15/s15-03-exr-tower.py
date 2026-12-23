@@ -41,9 +41,9 @@ def tower(c):
     c.text((X0 - 0.3, top), "roof", pos="left")
     c.text((X0 - 0.3, 0.0), "ground floor", pos="left")
     c.text((X0 - 0.3, bot), "car park", pos="left")
-    ph.ground(c, X1, X1 + 4.7, 0.0)
+    ph.ground(c, X1, X1 + 5.6, 0.0)
     for y in (TW_H["flat"], top):
-        c.path([(X1, y), (X1 + 4.5, y)], color="muted", width=style.CONSTR, dash="dashed")
+        c.path([(X1, y), (X1 + 5.4, y)], color="muted", width=style.CONSTR, dash="dashed")
     ph.dimension(c, (X1 + 1.2, TW_H["flat"]), (X1 + 1.2, 0.0), r"15.0\,\mathrm{m}", ext=False)
-    ph.dimension(c, (X1 + 4.3, top), (X1 + 4.3, 0.0), r"21.0\,\mathrm{m}", ext=False)
+    ph.dimension(c, (X1 + 5.2, top), (X1 + 5.2, 0.0), r"21.0\,\mathrm{m}", ext=False)
     ph.dimension(c, (X1 + 1.2, 0.0), (X1 + 1.2, bot), r"3.0\,\mathrm{m}", ext=False)
