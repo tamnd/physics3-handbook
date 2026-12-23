@@ -45,7 +45,7 @@ The trial $1 - u^2$ is a warning. It bends the wrong way: it is flat at the lowe
 The same idea gives the frequency of a pendulum. @fig:stl-pendulum compares three bodies \qty{80}{cm} long: a bob on a light thread, a stiff rod and the chain. The bob, with all of its mass at the far end, has the period \qty{1.794}{s}. The rod and the chain carry their mass nearer the hook, so they swing faster, and the rod is the Rayleigh bound for the chain.
 
 ::: figure fig:stl-pendulum {fig=f4-08-pendulum width=1}
-Three bodies \qty{80}{cm} long that swing from a hook. (a) Their shapes at the end of a swing: a bob on a light thread and a stiff rod (dashed), both straight, and the chain in its first mode (accent), bent most near its lower end. (b) Their periods: \qty{1.794}{s} for the bob, \qty{1.465}{s} for the rod and \qty{1.492}{s} for the chain. The rod is the straight trial of @ex:stl-rayleigh-chain, so its period is a lower bound for the period of the chain.
+Three bodies \qty{80}{cm} long that swing from a hook. (a) Their shapes at the end of a swing. A bob on a light thread and a stiff rod (dashed) are both straight, and the chain in its first mode (accent) is bent most near its lower end. (b) Their periods: \qty{1.794}{s} for the bob, \qty{1.465}{s} for the rod and \qty{1.492}{s} for the chain. The rod is the straight trial of @ex:stl-rayleigh-chain, so its period is a lower bound for the period of the chain.
 :::
 
 ::: check chk:stl-rayleigh

@@ -1,7 +1,7 @@
 ---
 title: Các mode thực và trực giao
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/02-stl-eigen.md
-source_hash: "b3985da5"
+source_hash: "da121726"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Kiểm tra @eq:stl-orthogonality cho hai mode đầu tiên của sợi dây tron
 $$ \mu_1\int_0^a \sin\frac{\theta_1 x}{a}\,\sin\frac{\theta_2 x}{a}\,\mathrm{d}x = \mu_1\,\frac{a}{2}\,\frac{\sin 2\theta_1}{\pi - 2\theta_1} = \qty{1.0}{g/m}\times\qty{0.191478}{m} = \qty{0.19148}{g} , $$
 với $\sin 2\theta_1 = 2\sqrt{2}/3$. Trên nửa nặng, với $s = L - x$ và $C_1 C_2 = -3/4$,
 $$ \mu_2\,C_1 C_2\int_0^a \sin\frac{2\theta_1 s}{a}\,\sin\frac{2\theta_2 s}{a}\,\mathrm{d}s = \qty{4.0}{g/m}\times\bigl(-\tfrac{3}{4}\bigr)\times\qty{0.063826}{m} = \qty{-0.19148}{g} . $$
-Hai nửa triệt tiêu nhau, và tích phân chồng có trọng số bằng không. Không có hàm trọng, cũng các tích phân ấy cho $\qty{0.191478}{m} - \tfrac{3}{4}\times\qty{0.063826}{m} = \qty{0.14361}{m}$, khác không.
+Hai nửa triệt tiêu nhau, và tích phân chồng có trọng số bằng không (@fig:stl-weight). Không có hàm trọng, cũng các tích phân ấy cho $\qty{0.191478}{m} - \tfrac{3}{4}\times\qty{0.063826}{m} = \qty{0.14361}{m}$, khác không.
 
 *Kiểm tra.* Khối lượng trên đơn vị chiều dài của nửa nặng gấp bốn, và chính thừa số đó làm hai phần bằng nhau và ngược dấu. Một sợi dây đồng chất bằng một trong hai loại dây sẽ cho kết quả không mà chẳng cần hàm trọng, như các hàm sin của Chương 7.
 :::

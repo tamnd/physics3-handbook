@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/solutions.md
-source_hash: "1e934db8"
+source_hash: "ea4d36ac"
 translator: agent
 reviewed_by: ""
 ---
@@ -163,7 +163,7 @@ Hai phần triệt tiêu nhau.
 ::: solution exr:stl-knot-pluck
 (a) $\int_0^L \mu f X_n\,\mathrm{d}x = -(F_\mathrm{T}/\omega_n^2)\int_0^L f X_n''\,\mathrm{d}x$. Trên mỗi nửa $f'' = 0$, nên tích phân từng phần hai lần để lại các số hạng biên $[fX_n' - f'X_n]$. Tại $x = 0$ và $x = L$ cả $f$ lẫn $X_n$ đều bằng không. Tại chỗ nối $f$, $X_n$ và $X_n'$ liên tục, chỉ có $f'$ nhảy, từ $h/a$ xuống $-h/(L - a)$. Các số hạng cho $-\Delta\,X_n(a)$, nên $\int_0^L \mu f X_n\,\mathrm{d}x = F_\mathrm{T}\,\Delta\,X_n(a)/\omega_n^2$.
 
-(b) $\Delta = \qty{5}{mm}/\qty{0.5}{m} \times 2 = 0{,}02$, nên $F_\mathrm{T}\Delta = \qty{0.08}{N}$. Với $\omega_1 = 2\pi\times\qty{19.232}{Hz} = \qty{120.84}{s^{-1}}$ và $X_1(a) = \sin\theta_1 = 0{,}81650$, tích phân chồng là $\qty{0.08}{N}\times0{,}81650/\qty{14602}{s^{-2}} = \qty{4.4733e-6}{kg.m}$. Chia cho $N_1 = \qty{1.0e-3}{kg}$ được $c_1 = \qty{4.473}{mm}$.
+(b) $\Delta = \qty{5}{mm}/\qty{0.5}{m} \times 2 = 0{,}02$, nên $F_\mathrm{T}\Delta = \qty{0.08}{N}$. Với $\omega_1 = 2\pi\times\qty{19.232}{Hz} = \qty{120.84}{s^{-1}}$ và $X_1(a) = \sin\theta_1 = 0{,}81650$, tích phân chồng là $\qty{0.08}{N}\times0{,}81650/\qty{14602}{s^{-2}} = \qty{4.4734e-6}{kg.m}$. Chia cho $N_1 = \qty{1.0e-3}{kg}$ được $c_1 = \qty{4.473}{mm}$.
 
 (c) $X_3(a) = \sin\pi = 0$. Kéo tại một nút thì mode đó không nhận được gì, giống dây đàn ghi ta ở Chương 7.
 

@@ -159,7 +159,7 @@ They cancel.
 ::: solution exr:stl-knot-pluck
 (a) $\int_0^L \mu f X_n\,\mathrm{d}x = -(F_\mathrm{T}/\omega_n^2)\int_0^L f X_n''\,\mathrm{d}x$. On each half $f'' = 0$, so integrating by parts twice leaves the end terms $[fX_n' - f'X_n]$. At $x = 0$ and $x = L$ both $f$ and $X_n$ are zero. At the knot $f$, $X_n$ and $X_n'$ are continuous, and only $f'$ jumps, from $h/a$ to $-h/(L - a)$. The terms give $-\Delta\,X_n(a)$, so $\int_0^L \mu f X_n\,\mathrm{d}x = F_\mathrm{T}\,\Delta\,X_n(a)/\omega_n^2$.
 
-(b) $\Delta = \qty{5}{mm}/\qty{0.5}{m} \times 2 = 0.02$, so $F_\mathrm{T}\Delta = \qty{0.08}{N}$. With $\omega_1 = 2\pi\times\qty{19.232}{Hz} = \qty{120.84}{s^{-1}}$ and $X_1(a) = \sin\theta_1 = 0.81650$, the overlap is $\qty{0.08}{N}\times0.81650/\qty{14602}{s^{-2}} = \qty{4.4733e-6}{kg.m}$. Dividing by $N_1 = \qty{1.0e-3}{kg}$ gives $c_1 = \qty{4.473}{mm}$.
+(b) $\Delta = \qty{5}{mm}/\qty{0.5}{m} \times 2 = 0.02$, so $F_\mathrm{T}\Delta = \qty{0.08}{N}$. With $\omega_1 = 2\pi\times\qty{19.232}{Hz} = \qty{120.84}{s^{-1}}$ and $X_1(a) = \sin\theta_1 = 0.81650$, the overlap is $\qty{0.08}{N}\times0.81650/\qty{14602}{s^{-2}} = \qty{4.4734e-6}{kg.m}$. Dividing by $N_1 = \qty{1.0e-3}{kg}$ gives $c_1 = \qty{4.473}{mm}$.
 
 (c) $X_3(a) = \sin\pi = 0$. A pull at a node gives that mode nothing, as on the guitar string of Chapter 7.
 

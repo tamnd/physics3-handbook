@@ -37,7 +37,7 @@ Check @eq:stl-orthogonality for the first two modes of the string of @ex:stl-two
 $$ \mu_1\int_0^a \sin\frac{\theta_1 x}{a}\,\sin\frac{\theta_2 x}{a}\,\mathrm{d}x = \mu_1\,\frac{a}{2}\,\frac{\sin 2\theta_1}{\pi - 2\theta_1} = \qty{1.0}{g/m}\times\qty{0.191478}{m} = \qty{0.19148}{g} , $$
 with $\sin 2\theta_1 = 2\sqrt{2}/3$. On the heavy half, with $s = L - x$ and $C_1 C_2 = -3/4$,
 $$ \mu_2\,C_1 C_2\int_0^a \sin\frac{2\theta_1 s}{a}\,\sin\frac{2\theta_2 s}{a}\,\mathrm{d}s = \qty{4.0}{g/m}\times\bigl(-\tfrac{3}{4}\bigr)\times\qty{0.063826}{m} = \qty{-0.19148}{g} . $$
-The two halves cancel, and the weighted overlap is zero. Without the weight the same integrals give $\qty{0.191478}{m} - \tfrac{3}{4}\times\qty{0.063826}{m} = \qty{0.14361}{m}$, which is not zero.
+The two halves cancel, and the weighted overlap is zero (@fig:stl-weight). Without the weight the same integrals give $\qty{0.191478}{m} - \tfrac{3}{4}\times\qty{0.063826}{m} = \qty{0.14361}{m}$, which is not zero.
 
 *Check.* The heavy half holds four times the mass per length, and that factor is what makes the two parts equal and opposite. A uniform string of either cord would give zero without any weight, as the sines of Chapter 7 did.
 :::
