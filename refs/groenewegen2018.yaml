@@ -1,0 +1,12 @@
+key: groenewegen2018
+type: article
+authors: [M. A. T. Groenewegen]
+title: "The Cepheid period-luminosity-metallicity relation based on Gaia DR2 data"
+journal: Astronomy & Astrophysics
+volume: 619
+year: 2018
+pages: A8
+doi: 10.1051/0004-6361/201833478
+url: https://arxiv.org/abs/1808.05796
+open: true
+note: A list of Cepheids of the Galaxy with their mean magnitudes, colour excesses and Gaia DR2 parallaxes (Table 1). A1 Chapter 11 takes V and E(B-V) from it.

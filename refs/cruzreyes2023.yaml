@@ -1,0 +1,12 @@
+key: cruzreyes2023
+type: article
+authors: [Mauricio Cruz Reyes, Richard I. Anderson]
+title: "A 0.9% calibration of the Galactic Cepheid luminosity scale based on Gaia DR3 data of open clusters and Cepheids"
+journal: Astronomy & Astrophysics
+volume: 672
+year: 2023
+pages: A85
+doi: 10.1051/0004-6361/202244775
+url: https://arxiv.org/abs/2208.09403
+open: true
+note: The parallaxes of Gaia DR3 for Cepheids of the Galaxy and for open clusters that hold Cepheids, and the laws of Leavitt fitted to them; Table 11 gives the law in V. The data set data/A1/cepheids-gaia of A1 Chapter 11 takes its stars and corrected parallaxes from Table 7.

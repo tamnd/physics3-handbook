@@ -1,0 +1,173 @@
+"""A1, Chapter 11: the shared code of the figures of Galaxies and the Hubble law.
+
+Each part of the chapter keeps its helpers in its own block below.
+"""
+
+import math
+import os
+
+import numpy as np
+
+from _a1_01 import rows  # noqa: F401
+from _a1_06 import modulus  # noqa: F401
+from _a1_09 import negative, shrink  # noqa: F401
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.normpath(os.path.join(HERE, "..", ".."))
+DATA = os.path.join(ROOT, "data", "A1")
+
+
+# A1 chapter 11, sections 01 to 03 (part A) -----------------------------------------------------------------------
+LY_PER_PC = 3.2616           # light-years in a parsec (sec:dst-parsec)
+R_V = 3.1                    # A_V = R_V E(B-V), the mean law of the dust of the Galaxy
+LAW = (-3.96, -2.42)         # M_V = a + b (log10 P - 1), the fit of pl_fit() as the text rounds it
+LAW_CRA = (-4.377, -2.553)   # the same law of Cruz Reyes and Anderson (2023), Table 11 (cruzreyes2023)
+
+
+def distance(m: float, mabs: float) -> float:
+    """The distance in parsecs from m - M (eq:dst-distance-modulus), with no dust."""
+    return 10 ** ((m - mabs + 5) / 5)
+
+
+def law(p: float, coef=LAW) -> float:
+    """M_V of a Cepheid of period p days by the law coef = (a, b)."""
+    return coef[0] + coef[1] * (math.log10(p) - 1)
+
+
+# The images of data/A1/jwst-smacs0723: Webb's First Deep Field, SMACS 0723 (esawebb2022smacs), as grey grids of 0
+# to 255, row 0 at the top.
+SMACS = os.path.join(DATA, "jwst-smacs0723", "extract")
+
+
+def smacs_info(name: str) -> dict:
+    """The row of images.csv for the grid `name`: its size, scale, north angle and the place of galaxy 4590."""
+    for r in rows(os.path.join(SMACS, "images.csv")):
+        if r["file"] == name:
+            return r
+    raise KeyError(name)
+
+
+def smacs(name: str) -> np.ndarray:
+    """The grey grid `name` (as smacs0723-weic2209a.csv) as an array of 0 to 255, row 0 at the top."""
+    info = smacs_info(name)
+    img = np.zeros((int(info["grid_h"]), int(info["grid_w"])), dtype=float)
+    with open(os.path.join(SMACS, name), encoding="utf-8") as fh:
+        for line in fh:
+            if line.startswith("#") or line.startswith("row"):
+                continue
+            r, c0, h = line.strip().split(",")
+            v = list(bytes.fromhex(h))
+            img[int(r), int(c0): int(c0) + len(v)] = v
+    return img
+
+
+# Leavitt's 25 Cepheids of the Small Magellanic Cloud, Table I of Harvard Circular 173 (leavitt1912), as
+# data/A1/leavitt1912 transcribes it: photographic magnitudes at maximum and minimum and the period in days.
+def leavitt() -> list[dict]:
+    return rows(os.path.join(DATA, "leavitt1912", "extract", "leavitt1912.csv"))
+
+
+def leavitt_fit(col: str):
+    """The straight line m = a + b log10 P through the magnitudes `col` (mag_max, mag_min or "mid", the mean of the
+    two) by least squares: (a, b, rms)."""
+    d = leavitt()
+    x = np.array([math.log10(r["period_d"]) for r in d])
+    if col == "mid":
+        y = np.array([(r["mag_max"] + r["mag_min"]) / 2 for r in d])
+    else:
+        y = np.array([r[col] for r in d])
+    b, a = np.polyfit(x, y, 1)
+    return float(a), float(b), float(math.sqrt(np.mean((y - a - b * x) ** 2)))
+
+
+# The Cepheids of the Galaxy with Gaia DR3 parallaxes (data/A1/cepheids-gaia): Cruz Reyes and Anderson (2023), with
+# V and E(B-V) of Groenewegen (2018) (groenewegen2018) and the parallax errors of Gaia DR3 (vallenari2023).
+CEPHEIDS = os.path.join(DATA, "cepheids-gaia", "extract")
+PLX_SNR = 10                 # keep the stars whose parallax is at least ten times its error
+SCATTER = 0.1                # mag, the width of the strip, added to the error of each star in the weights
+
+
+def cepheids() -> list[dict]:
+    """The stars of the fit: name, period P (days), x = log10 P - 1, M = V - R_V E(B-V) + 5 log10(plx / mas) - 10,
+    and its error s = (5 / ln 10)(error of plx / plx), for the stars with plx / error >= PLX_SNR."""
+    out = []
+    for r in rows(os.path.join(CEPHEIDS, "cepheids-pl.csv")):
+        p, e = r["plx_corr_mas"], r["e_plx_mas"]
+        if p / e < PLX_SNR:
+            continue
+        out.append(dict(name=r["name"], P=r["period_d"], x=math.log10(r["period_d"]) - 1,
+                        M=r["vmag"] - R_V * r["ebv"] + 5 * math.log10(p) - 10,
+                        s=5 / math.log(10) * e / p, d=1000 / p))
+    return out
+
+
+def pl_fit():
+    """The weighted straight line M = a + b x through cepheids(), with the weights 1 / (s^2 + SCATTER^2):
+    (a, b, error of a, error of b, rms, number of stars)."""
+    st = cepheids()
+    x = np.array([s["x"] for s in st])
+    y = np.array([s["M"] for s in st])
+    w = np.array([1 / (s["s"] ** 2 + SCATTER ** 2) for s in st])
+    A = np.vstack([np.ones_like(x), x]).T
+    cov = np.linalg.inv(A.T @ (A * w[:, None]))
+    a, b = cov @ (A.T @ (w * y))
+    res = y - a - b * x
+    return (float(a), float(b), float(math.sqrt(cov[0, 0])), float(math.sqrt(cov[1, 1])),
+            float(math.sqrt(np.mean(res ** 2))), len(st))
+
+
+def zlac():
+    """The Gaia DR3 epoch photometry of Z Lac in G: times (days, JD - 2455197.5) and magnitudes, and the period PF
+    of Gaia DR3 vari_cepheid in days."""
+    d = rows(os.path.join(CEPHEIDS, "zlac-gaia-epochs.csv"))
+    t = np.array([r["time_g"] for r in d if r["gmag"] != ""])
+    g = np.array([r["gmag"] for r in d if r["gmag"] != ""])
+    return t, g, 10.8862175749
+
+
+def fold(t: np.ndarray, g: np.ndarray, period: float):
+    """The phases (0 to 1) of the times t for the period, with phase 0 at the brightest point."""
+    t0 = t[int(np.argmin(g))]
+    return ((t - t0) / period) % 1.0
+
+
+# The galaxies of the Local Group and around it, McConnachie (2012), data/A1/local-group (mcconnachie2012).
+def local_group() -> list[dict]:
+    return rows(os.path.join(DATA, "local-group", "extract", "local-group.csv"))
+
+
+def galaxy(name: str) -> dict:
+    for r in local_group():
+        if r["name"] == name:
+            return r
+    raise KeyError(name)
+
+
+def plane(r: dict):
+    """The place of a galaxy seen from the north pole of the Galaxy, in kpc from the Sun: x towards the centre of the
+    Galaxy (l = 0), y towards l = 90 degrees. The Sun is 8 kpc from the centre, less than a dot on a map of 1000 kpc,
+    so the map puts the Galaxy at the Sun."""
+    if r["d_kpc"] == "":
+        return 0.0, 0.0
+    l, b, d = math.radians(r["glon_deg"]), math.radians(r["glat_deg"]), r["d_kpc"]
+    return d * math.cos(b) * math.cos(l), d * math.cos(b) * math.sin(l)
+
+
+# The bright stars around Andromeda (data/A1/andromeda-field): the Bright Star Catalogue (hoffleit1991) and the places
+# of four galaxies of McConnachie (2012).
+def field() -> list[dict]:
+    return rows(os.path.join(DATA, "andromeda-field", "extract", "andromeda-field.csv"))
+
+
+def gnomonic(ra: float, dec: float, ra0: float, dec0: float):
+    """The gnomonic projection of (ra, dec) about (ra0, dec0), in degrees near the centre, east to the left."""
+    a, d, a0, d0 = map(math.radians, (ra, dec, ra0, dec0))
+    cosc = math.sin(d0) * math.sin(d) + math.cos(d0) * math.cos(d) * math.cos(a - a0)
+    x = math.cos(d) * math.sin(a - a0) / cosc
+    y = (math.cos(d0) * math.sin(d) - math.sin(d0) * math.cos(d) * math.cos(a - a0)) / cosc
+    return -math.degrees(x), math.degrees(y)
+
+
+# The SDSS slice (data/A1/sdss-slice): galaxies of the SDSS DR18 within 1.25 degrees of the equator (almeida2023).
+def sdss() -> list[dict]:
+    return rows(os.path.join(DATA, "sdss-slice", "extract", "sdss-slice.csv"))
