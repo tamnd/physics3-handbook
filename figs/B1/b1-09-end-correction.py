@@ -8,7 +8,8 @@ import math
 from phb.figlib import figure
 from phb.figlib import physics as ph
 
-ALT = ("A long pipe open at both ends, drawn as two horizontal lines, with its radius r marked at the right end. "
+ALT = ("A long pipe open at both ends, drawn as two horizontal lines with a dashed axis between them, and its radius r "
+       "marked at the right end. "
        "Above it a curve rises from the left, is highest over the middle of the pipe and falls to the right. It is "
        "solid over the pipe and dashed outside, and it reaches zero a little beyond each open end. At the right end "
        "two dotted vertical lines mark the rim and the zero of the curve, and the gap between them is labelled "
@@ -30,6 +31,7 @@ def end_correction(c):
     for s in (-1, 1):
         c.segment((0.0, s * R), (LEN, s * R), color="ink", width=1.4)
     c.segment((-E - 0.15, YB), (LEN + E + 0.15, YB), color="muted", width=0.6)
+    c.segment((-0.1, 0.0), (LEN + 0.4, 0.0), color="light", width=0.5, dash="dashed")
     c.curve([(LEN * k / 160, p(LEN * k / 160)) for k in range(161)], color="accent", width=1.3)
     for a, b in ((-E, 0.0), (LEN, LEN + E)):
         c.curve([(a + (b - a) * k / 20, p(a + (b - a) * k / 20)) for k in range(21)], color="accent", width=1.3,
@@ -42,4 +44,4 @@ def end_correction(c):
     c.label((LEN + 0.28, -R / 2), "r", pos="right")
     ph.dimension(c, (0.0, -R - 0.3), (LEN, -R - 0.3), label="L")
     ph.dimension(c, (-E, -R - 0.75), (LEN + E, -R - 0.75), label=r"L_\mathrm{eff}")
-    c.view(-0.4, LEN + 0.9, -R - 1.1, YB + P + 0.15)
+    c.view(-0.4, LEN + 0.9, -R - 0.98, YB + P + 0.15)

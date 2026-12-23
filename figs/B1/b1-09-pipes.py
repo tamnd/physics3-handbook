@@ -22,15 +22,15 @@ ROW = 1.0
 
 def pipe(c, y0, closed):
     for s in (-1, 1):
-        c.segment((0.0, y0 + s * HW), (LEN, y0 + s * HW), color="ink", width=1.0)
+        c.segment((0.0, y0 + s * HW), (LEN, y0 + s * HW), color="muted", width=1.8)
     if closed:
         c.segment((0.0, y0 - HW), (0.0, y0 + HW), color="ink", width=2.4)
 
 
 def pair(c, y0, f, color, dash="solid"):
     pts = [(LEN * k / 90, f(k / 90)) for k in range(91)]
-    c.curve([(x, y0 + 0.85 * HW * v) for x, v in pts], color=color, width=0.9, dash=dash)
-    c.curve([(x, y0 - 0.85 * HW * v) for x, v in pts], color=color, width=0.9, dash=dash)
+    c.curve([(x, y0 + 0.72 * HW * v) for x, v in pts], color=color, width=0.9, dash=dash)
+    c.curve([(x, y0 - 0.72 * HW * v) for x, v in pts], color=color, width=0.9, dash=dash)
 
 
 @figure("b1-09-pipes", size=(5.2, 2.6), panels=2, share=False, alt=ALT)

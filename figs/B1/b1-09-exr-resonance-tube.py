@@ -27,14 +27,14 @@ def exr_resonance_tube(c):
     c.segment((t0, 0.35), (t0, TOP), color="ink", width=1.1)
     c.segment((t1, 0.35), (t1, TOP), color="ink", width=1.1)
     c.segment((j0, WL), (j1, WL), color="accent", width=0.8)
-    # the fork: a stem and two prongs over the rim
-    c.segment((0.0, TOP + E + 0.75), (0.0, TOP + E + 1.05), color="ink", width=1.2)
-    c.polyline([(-0.12, TOP + 0.25), (-0.12, TOP + E + 0.75), (0.12, TOP + E + 0.75), (0.12, TOP + 0.25)],
+    # the fork: two prongs over the rim, above the dotted line, and a stem
+    c.segment((0.0, TOP + E + 0.85), (0.0, TOP + E + 1.15), color="ink", width=1.2)
+    c.polyline([(-0.12, TOP + E + 0.12), (-0.12, TOP + E + 0.85), (0.12, TOP + E + 0.85), (0.12, TOP + E + 0.12)],
                color="ink", width=1.2)
     c.segment((t0 - 0.15, TOP + E), (t1 + 0.15, TOP + E), color="muted", width=0.6, dash="dotted")
     ph.dimension(c, (t1 + 0.25, WL), (t1 + 0.25, TOP))
     c.label((t1 + 0.25, (WL + TOP) / 2), r"\ell", pos="right")
     ph.dimension(c, (t0 - 0.25, TOP), (t0 - 0.25, TOP + E))
     c.label((t0 - 0.25, TOP + E / 2), "e", pos="left")
-    c.arrow((j0 - 0.3, 1.9), (j0 - 0.3, 2.7), color="ink", width=1.0, both=True)
-    c.view(j0 - 0.6, j1 + 0.5, -0.1, TOP + E + 1.15)
+    c.arrow((t0 - 0.28, WL + 0.2), (t0 - 0.28, WL + 0.9), color="ink", width=1.0, both=True)
+    c.view(j0 - 0.3, j1 + 0.3, -0.1, TOP + E + 1.25)

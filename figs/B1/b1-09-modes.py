@@ -34,5 +34,5 @@ def modes(c):
             c.point((LEN * j / n, y0), color="ink", r=1.8)
         lab = "f_1" if n == 1 else "%d f_1" % n
         c.label((LEN + 0.25, y0), r"n = %d,\ %s" % (n, lab), pos="right")
-    ph.dimension(c, (0.0, -0.55), (LEN, -0.55), label="L")
-    c.view(-0.2, LEN + 1.6, -0.95, 3 * ROW + 0.45)
+    ph.dimension(c, (0.0, -0.68), (LEN, -0.68), label="L")
+    c.view(-0.2, LEN + 1.6, -0.9, 3 * ROW + 0.45)

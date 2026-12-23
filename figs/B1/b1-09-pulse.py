@@ -49,7 +49,7 @@ def pulse(c):
     c.arrow(pa, (pa[0] + ua[0], pa[1] + ua[1]), color="accent", width=1.1)
     c.arrow(pb, (pb[0] + ub[0], pb[1] + ub[1]), color="accent", width=1.1)
     c.label((pa[0] + ua[0], pa[1] + ua[1]), r"F_\mathrm{T}", pos="below left")
-    c.label((pb[0] + ub[0], pb[1] + ub[1]), r"F_\mathrm{T}", pos="above")
+    c.label((pb[0] + ub[0], pb[1] + ub[1]), r"F_\mathrm{T}", pos="below")
     net = (ua[0] + ub[0], ua[1] + ub[1])
     assert net[1] > 0      # the sum of the pulls points up; for a short piece of a gentle hump it is across the string
     mid = ((XA + XB) / 2, y((XA + XB) / 2))
