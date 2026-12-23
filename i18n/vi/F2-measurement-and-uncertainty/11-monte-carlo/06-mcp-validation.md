@@ -1,7 +1,7 @@
 ---
 title: Xác nhận luật lan truyền
 source: content/F2-measurement-and-uncertainty/11-monte-carlo/06-mcp-validation.md
-source_hash: "acfa10cd"
+source_hash: "ed4d5d22"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Một ví dụ thứ ba của JCGM 101 cho thấy trường hợp xấu nhất. 
 @fig:mcp-validation đặt các trường hợp của chương này trên cùng một thang, dưới dạng $d/\delta$ ứng với đầu có hiệu lớn hơn. Tòa tháp không đạt khi lấy hai chữ số ngay cả ở 30 độ, nơi $\delta = \qty{0.005}{m}$ và $d_\mathrm{low} = \qty{0.0094}{m}$. Nó đạt khi lấy một chữ số ở 30 độ, nhưng không đạt ở 60 và 80 độ với cả hai số chữ số. Con lắc của bài thực hành đạt khi lấy một chữ số và không đạt khi lấy hai chữ số, như @sec:mcp-milestone-lab cho thấy.
 
 ::: figure fig:mcp-validation {fig=f2-11-validation width=1}
-Phép kiểm tra xác nhận của JCGM 101 cho các trường hợp của chương này. (a) Tổng của bốn hình chữ nhật, trong đó một hình rộng gấp mười lần, từ $10^6$ lần thử mô phỏng. Biểu đồ tần suất chạy từ $-30$ đến $+30$, phẳng ở giữa với hai sườn dốc xuống, và mật độ chuẩn của luật lan truyền là một đường cong. Các thanh bên dưới đánh dấu khoảng của luật lan truyền, $\pm 19{,}89$, và khoảng của mô phỏng, từ $-17{,}00$ đến $+17{,}03$. (b) Giá trị lớn hơn trong $d_\mathrm{low}$ và $d_\mathrm{high}$ theo đơn vị $\delta$ cho hai chữ số có nghĩa, trên thang logarit từ 0,1 đến 100. Nó cho thấy bảy trường hợp: hai điện trở 9,7, bốn hình chữ nhật bằng nhau 0,93, hình chữ nhật rộng 5,8, tòa tháp ở 30 độ 1,9, ở 60 độ 16, ở 80 độ 54, và con lắc 1,8. Một đường nét đứt tại 1 phân tách các trường hợp được xác nhận với các trường hợp không được xác nhận.
+Phép kiểm tra xác nhận của JCGM 101 cho các trường hợp của chương này. (a) Tổng của bốn hình chữ nhật, trong đó một hình rộng gấp mười lần, từ $10^6$ lần thử mô phỏng. Biểu đồ tần suất chạy từ $-30$ đến $+30$, phẳng ở giữa với hai sườn dốc xuống, và mật độ chuẩn của luật lan truyền là một đường cong. Các thanh bên dưới đánh dấu khoảng của luật lan truyền, $\pm 19{,}89$, và khoảng của mô phỏng, từ $-17{,}00$ đến $+17{,}03$. (b) Giá trị lớn hơn trong $d_\mathrm{low}$ và $d_\mathrm{high}$ theo đơn vị $\delta$ cho hai chữ số có nghĩa, trên thang logarit từ 0,1 đến 100. Nó cho thấy bảy trường hợp. Hai điện trở cho 9,7, bốn hình chữ nhật bằng nhau 0,93 và hình chữ nhật rộng 5,8. Tòa tháp cho 1,9 ở 30 độ, 16 ở 60 độ và 54 ở 80 độ, và con lắc cho 1,8. Một đường nét đứt tại 1 phân tách các trường hợp được xác nhận với các trường hợp không được xác nhận.
 :::
 
 ## NIST Uncertainty Machine

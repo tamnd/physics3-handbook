@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-measurement-and-uncertainty/11-monte-carlo/solutions.md
-source_hash: "46e51d5b"
+source_hash: "81c128ad"
 translator: agent
 reviewed_by: ""
 ---
@@ -152,7 +152,7 @@ Với một đầu ra chuẩn, đầu nằm cách giá trị trung bình $1{,}96
 
 (b) $\partial^2 g/\partial T^2 = 24\pi^2 L/T^4 = 6g/T^2 = \qty{59.22}{m/s^4}$, nên độ dịch là $\tfrac{1}{2} \times 59{,}22 \times 0{,}05^2\ \mathrm{m/s^2} = \qty{0.074}{m/s^2}$. Giá trị trung bình mô phỏng nằm trên $g$ một khoảng $9{,}946 - 9{,}870 = \qty{0.076}{m/s^2}$.
 
-(c) Các đầu dưới chênh nhau $8{,}184 - 7{,}929 = \qty{0.255}{m/s^2}$ và các đầu trên chênh nhau $12{,}145 - 11{,}810 = \qty{0.334}{m/s^2}$. Với một chữ số, $u = \qty{1}{m/s^2}$ và $\delta = \qty{0.5}{m/s^2}$, và cả hai hiệu đều nhỏ hơn. Với hai chữ số, $u = \qty{0.99}{m/s^2}$ và $\delta = \qty{0.005}{m/s^2}$, và cả hai hiệu đều lớn hơn nhiều.
+(c) Tính từ các đầu chưa làm tròn, các đầu dưới chênh nhau 0,255 m/s² và các đầu trên chênh nhau 0,334 m/s². Với một chữ số, $u = \qty{1}{m/s^2}$ và $\delta = \qty{0.5}{m/s^2}$, và cả hai hiệu đều nhỏ hơn. Với hai chữ số, $u = \qty{0.99}{m/s^2}$ và $\delta = \qty{0.005}{m/s^2}$, và cả hai hiệu đều lớn hơn nhiều.
 
 (d) Bấm giờ liền 50 chu kì. Sai số do thời gian phản xạ giữ nguyên, nên $u(T)$ giảm xuống 0,001 s, tức 0,1 phần trăm của $T$, và $u(g)$ giảm xuống 0,081 m/s². Khi đó thừa số $1/T^2$ gần với một đường thẳng trên độ trải của $T$. Hai đầu của khoảng mô phỏng nằm trên hai đầu khoảng của luật lan truyền chưa tới 0,0002 m/s², nằm gọn trong $\delta = \qty{0.0005}{m/s^2}$. Với 20 chu kì, chúng vẫn cao hơn khoảng 0,0009 m/s², như thế là quá nhiều.
 :::

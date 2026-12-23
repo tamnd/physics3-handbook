@@ -148,7 +148,7 @@ For a normal output the end lies at $1.96\,u$ from the mean, where $g = 0.05844/
 
 (b) $\partial^2 g/\partial T^2 = 24\pi^2 L/T^4 = 6g/T^2 = \qty{59.22}{m/s^4}$, so the shift is $\tfrac{1}{2} \times 59.22 \times 0.05^2\ \mathrm{m/s^2} = \qty{0.074}{m/s^2}$. The simulated mean lies $9.946 - 9.870 = \qty{0.076}{m/s^2}$ above $g$.
 
-(c) The lower ends differ by $8.184 - 7.929 = \qty{0.255}{m/s^2}$ and the upper ends by $12.145 - 11.810 = \qty{0.334}{m/s^2}$. To one digit, $u = \qty{1}{m/s^2}$ and $\delta = \qty{0.5}{m/s^2}$, and both differences are smaller. To two digits, $u = \qty{0.99}{m/s^2}$ and $\delta = \qty{0.005}{m/s^2}$, and both are far larger.
+(c) From the unrounded ends, the lower ends differ by 0.255 m/s² and the upper ends by 0.334 m/s². To one digit, $u = \qty{1}{m/s^2}$ and $\delta = \qty{0.5}{m/s^2}$, and both differences are smaller. To two digits, $u = \qty{0.99}{m/s^2}$ and $\delta = \qty{0.005}{m/s^2}$, and both are far larger.
 
 (d) Time 50 periods at once. The reaction error stays the same, so $u(T)$ falls to 0.001 s, or 0.1 percent of $T$, and $u(g)$ to 0.081 m/s². The factor $1/T^2$ is then close to a line across the spread of $T$. The ends of the simulated interval lie less than 0.0002 m/s² above those of the law, well within $\delta = \qty{0.0005}{m/s^2}$. With 20 periods they still lie about 0.0009 m/s² above, which is too much.
 :::
@@ -212,7 +212,7 @@ For the simulated budget of @sec:mcp-milestone-lab: $\tilde{y} = \qty{9.8085}{m/
 :::
 
 ::: solution exr:mcp-lab-own
-(a) Readings of a scale or a tape are rectangles of half the smallest division, the class of an instrument a rectangle of its stated tolerance, and a judgement such as the balance point a rectangle of the range you trust. A mean of $n$ readings is a $t$ distribution with $n - 1$ degrees of freedom, scaled by $s/\sqrt{n}$. An error that two inputs share is drawn once for each trial and used in both.
+(a) Readings of a scale or a tape are rectangles of half the smallest division. The class of an instrument is a rectangle of its stated tolerance, and a judgement such as the balance point a rectangle of the range you trust. A mean of $n$ readings is a $t$ distribution with $n - 1$ degrees of freedom, scaled by $s/\sqrt{n}$. An error that two inputs share is drawn once for each trial and used in both.
 
 (b) With the simulated budget, $10^6$ trials give $\tilde{y} = \qty{9.808528}{m/s^2}$ and $u(\tilde{y}) = \qty{0.019332}{m/s^2}$. The symmetric interval runs from 9.771571 m/s² to 9.845477 m/s², and the shortest agrees with it to $10^{-5}$ m/s².
 
