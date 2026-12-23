@@ -1,7 +1,7 @@
 ---
 title: Kính phân cực và định luật Malus
 source: content/E3-optics/05-polarization/02-pol-polarizers.md
-source_hash: "509a2d21"
+source_hash: "edbd8bd0"
 translator: agent
 reviewed_by: ""
 ---
@@ -47,7 +47,7 @@ Nếu tấm thứ hai đặt bắt chéo, hai phần đổi chỗ cho nhau, và 
 :::
 
 ::: figure fig:pol-three-polarizers {fig=e3-05-three-polarizers width=1}
-Ba kính phân cực trong ánh sáng không phân cực. (a) Tấm thứ nhất và tấm thứ ba bắt chéo, và gần như không có ánh sáng nào đi qua. (b) Một tấm thứ ba đặt giữa chúng ở góc $45^\circ$ lại cho ánh sáng đi qua. Các vạch ngắn trên mỗi tấm cho biết trục, và các mũi tên cho $\mathbf{E}$ phía sau mỗi tấm. Các con số cho độ rọi năng lượng tính theo phần của $I_\mathrm{u}$, với các tấm lí tưởng.
+Ba kính phân cực trong ánh sáng không phân cực. (a) Tấm thứ nhất và tấm thứ ba bắt chéo, và không có ánh sáng nào đi qua. (b) Một tấm thứ ba đặt giữa chúng ở góc $45^\circ$ lại cho ánh sáng đi qua. Các vạch ngắn trên mỗi tấm cho biết trục, và các mũi tên cho $\mathbf{E}$ phía sau mỗi tấm. Các con số cho độ rọi năng lượng tính theo phần của $I_\mathrm{u}$, với các tấm lí tưởng.
 :::
 
 ## Màn hình tinh thể lỏng
@@ -57,7 +57,7 @@ Vì sao màn hình máy tính xách tay phát ra ánh sáng phân cực? Mỗi �
 Ánh sáng đi qua kính phân cực thứ nhất phân cực thẳng dọc theo các phân tử ở mặt đó. Khi ánh sáng đi qua lớp tinh thể lỏng, hướng phân cực đi theo độ xoắn và quay $90^\circ$. Vì vậy ánh sáng ra khỏi lớp theo trục của kính phân cực thứ hai, và điểm ảnh sáng. Điện áp vài vôn đặt vào lớp làm các phân tử quay dọc theo điện trường, và độ xoắn mất đi. Khi đó kính phân cực thứ hai chặn ánh sáng. Điện áp thấp hơn cho các sắc độ xám. Schadt và Helfrich mô tả ô nematic xoắn này năm 1971 [@schadt1971]. Phần tử cuối cùng của điểm ảnh là kính phân cực, nên ánh sáng tới mắt bạn phân cực thẳng.
 
 ::: figure fig:pol-lcd {fig=e3-05-lcd width=1}
-Một điểm ảnh của màn hình nematic xoắn, với ánh sáng từ phía sau đi lên theo trang giấy. (a) Không có điện áp: các phân tử xoắn $90^\circ$ qua bề dày của lớp, và sự phân cực của ánh sáng đi theo chúng. Ánh sáng đi qua kính phân cực thứ hai, đặt bắt chéo. (b) Có điện áp: các phân tử quay dọc theo điện trường, và sự phân cực không quay. Kính phân cực thứ hai chặn ánh sáng. Các vạch ngắn trên các kính phân cực cho biết trục của chúng.
+Một điểm ảnh của màn hình nematic xoắn, với ánh sáng từ phía sau đi lên theo trang giấy. (a) Không có điện áp: các phân tử xoắn $90^\circ$ qua bề dày của lớp, và sự phân cực của ánh sáng đi theo chúng. Ánh sáng đi qua kính phân cực thứ hai, đặt bắt chéo. (b) Có điện áp: các phân tử dựng đứng dọc theo điện trường, và sự phân cực không quay. Kính phân cực thứ hai chặn ánh sáng. Các vạch ngắn trên các kính phân cực cho biết trục của chúng.
 :::
 
 ::: check chk:pol-polarizers

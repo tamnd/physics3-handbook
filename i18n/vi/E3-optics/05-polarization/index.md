@@ -1,7 +1,7 @@
 ---
 title: Phân cực ánh sáng
 source: content/E3-optics/05-polarization/index.md
-source_hash: "f7aa972f"
+source_hash: "52692973"
 translator: agent
 reviewed_by: ""
 ---
@@ -41,7 +41,7 @@ Chương này dùng sóng phẳng và kính phân cực ở Chương 13 của E1
 ## Dự đoán
 
 ::: figure fig:pol-predict {fig=e3-05-predict width=0.75}
-Tinh thể canxit trong suốt đặt trên trang giấy có một chấm đen. (a) Nhìn từ trên xuống, chấm hiện thành hai. (b) Cũng tinh thể đó xoay $90^\circ$ trên trang, không vẽ các chấm.
+Tinh thể canxit trong suốt đặt trên trang giấy có một chấm đen. (a) Nhìn từ trên xuống, chấm hiện thành hai ảnh nằm sát nhau. (b) Cũng tinh thể đó xoay $90^\circ$ trên trang, không vẽ các chấm.
 :::
 
 Trước khi đọc tiếp, hãy viết ra câu trả lời của bạn cho câu hỏi về @fig:pol-predict. Trước hết bạn xoay chậm tinh thể trên trang giấy, rồi xoay một tấm kính phân cực đặt phía trên nó. Trong mỗi trường hợp, hai chấm thay đổi thế nào? @sec:pol-birefringence cho câu trả lời.

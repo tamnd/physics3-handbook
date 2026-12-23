@@ -37,7 +37,7 @@ This chapter uses the plane wave and the polarizer of E1 Chapter 13 and complex 
 ## Predict
 
 ::: figure fig:pol-predict {fig=e3-05-predict width=0.75}
-A clear crystal of calcite lies on a page with one black dot. (a) Seen from above, the dot shows twice. (b) The same crystal turned by $90^\circ$ on the page, with the dots left out.
+A clear crystal of calcite lies on a page with one black dot. (a) Seen from above, the dot shows twice, with the two images close together. (b) The same crystal turned by $90^\circ$ on the page, with the dots left out.
 :::
 
 Before you read on, write down your answer to this question about @fig:pol-predict. First you turn the crystal slowly on the page, and then you turn a polarizer sheet above it. What do the two dots do in each case? @sec:pol-birefringence gives the answer.

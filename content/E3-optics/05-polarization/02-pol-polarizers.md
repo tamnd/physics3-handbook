@@ -43,7 +43,7 @@ Unpolarized light falls on three sheets (@fig:pol-three-polarizers). The second 
 :::
 
 ::: figure fig:pol-three-polarizers {fig=e3-05-three-polarizers width=1}
-Three polarizers in unpolarized light. (a) The first and the third sheets are crossed, and almost no light passes. (b) A third sheet at $45^\circ$ between them lets light pass again. Short lines on each sheet show its axis, and the arrows show $\mathbf{E}$ behind each sheet. The numbers give the irradiance as a fraction of $I_\mathrm{u}$ for ideal sheets.
+Three polarizers in unpolarized light. (a) The first and the third sheets are crossed, and no light passes. (b) A third sheet at $45^\circ$ between them lets light pass again. Short lines on each sheet show its axis, and the arrows show $\mathbf{E}$ behind each sheet. The numbers give the irradiance as a fraction of $I_\mathrm{u}$ for ideal sheets.
 :::
 
 ## The liquid-crystal screen
@@ -53,7 +53,7 @@ Why does a laptop screen send polarized light? Each pixel of a common liquid-cry
 Light that passes the first polarizer is linear along the molecules on that side. As it crosses the layer, its direction of polarization follows the twist and turns by $90^\circ$. So it leaves along the axis of the second polarizer, and the pixel is bright. A voltage of a few volts across the layer turns the molecules along the field, the twist goes, and the second polarizer stops the light. Lower voltages give the shades of grey. Schadt and Helfrich described this twisted nematic cell in 1971 [@schadt1971]. The last element of the pixel is a polarizer, so the light that reaches you is linear.
 
 ::: figure fig:pol-lcd {fig=e3-05-lcd width=1}
-One pixel of a twisted nematic display, with the light from the back coming up the page. (a) No voltage: the molecules twist by $90^\circ$ across the layer, and the polarization of the light follows them. The light passes the second, crossed polarizer. (b) With a voltage: the molecules turn along the field, the polarization does not turn, and the second polarizer stops the light. The short lines on the polarizers show their axes.
+One pixel of a twisted nematic display, with the light from the back coming up the page. (a) No voltage: the molecules twist by $90^\circ$ across the layer, and the polarization of the light follows them. The light passes the second, crossed polarizer. (b) With a voltage: the molecules stand up along the field, the polarization does not turn, and the second polarizer stops the light. The short lines on the polarizers show their axes.
 :::
 
 ::: check chk:pol-polarizers
