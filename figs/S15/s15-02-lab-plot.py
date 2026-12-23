@@ -12,8 +12,8 @@ from phb.figlib import physics as ph
 
 assert [f"{w:.2f}" for w in LAB_WLIFT] == ["3.54", "5.33", "7.04", "8.89"]
 assert [f"{w:.2f}" for w in LAB_WBOARD["board"]] == ["9.96", "11.28", "13.20", "14.52"]
-assert [f"{w:.2f}" for w in LAB_WBOARD["cloth"]] == ["6.12", "7.56", "9.48", "11.28"]
-assert f"{sum(LAB_EXTRA['board']) / 4:.2f}" == "6.04" and f"{sum(LAB_EXTRA['cloth']) / 4:.2f}" == "2.41"
+assert [f"{w:.2f}" for w in LAB_WBOARD["sheet"]] == ["6.12", "7.56", "9.48", "11.28"]
+assert f"{sum(LAB_EXTRA['board']) / 4:.2f}" == "6.04" and f"{sum(LAB_EXTRA['sheet']) / 4:.2f}" == "2.41"
 
 ALT = ("A graph of simulated readings. The work up the board in joules, from 0 to 16, against the work to lift in "
        "joules, from 0 to 10. A dashed line through the origin marks equal works. Four dots for the bare board rise "
@@ -36,7 +36,7 @@ def lab_plot(c):
     c.text(f(7.5, 7.5), "equal works", pos="below right", color="muted")
     for x, y in zip(LAB_WLIFT, LAB_WBOARD["board"], strict=True):
         f.point(x, y, color="series1", r=2.2)
-    for x, y in zip(LAB_WLIFT, LAB_WBOARD["cloth"], strict=True):
+    for x, y in zip(LAB_WLIFT, LAB_WBOARD["sheet"], strict=True):
         square(c, f(x, y))
     c.text(f(2.9, 9.96), "bare board", pos="left", color="series1")
     c.text(f(9.25, 11.28), "plastic sheet", pos="right", color="series2")

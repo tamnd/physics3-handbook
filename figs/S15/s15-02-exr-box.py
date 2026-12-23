@@ -20,7 +20,7 @@ ALT = ("A person walks to the right on a level floor. Behind him a box marked 30
        "dotted level line. An open arrow above the box points right, marked d = 6.0 m.")
 
 W, H = 0.7, 0.42                    # the box, its bottom on the floor, centred at x = 0
-PH, ARM, LEAN = 1.7, -112.0, 0.05
+PH, ARM, BACK, LEAN = 1.7, -145.0, -70.0, 0.08
 
 
 @figure("s15-02-exr-box", size=(3.8, 1.9), alt=ALT)
@@ -31,7 +31,7 @@ def box(c):
     hy = 0.73 * PH + 0.32 * PH * unit(ARM)[1]
     hand = edge + (hy - edge[1]) / e[1] * e
     x = hand[0] - LEAN - 0.32 * PH * unit(ARM)[0]
-    got = person(c, (x, 0.0), PH, arm=ARM, lean=LEAN)
+    got = person(c, (x, 0.0), PH, arm=ARM, back=BACK, lean=LEAN)
     assert np.allclose(got, hand)
     ph.rope(c, [tuple(edge), tuple(hand)])
     c.path([tuple(edge), tuple(edge + (0.6, 0.0))], color="muted", width=style.CONSTR, dash="dotted")

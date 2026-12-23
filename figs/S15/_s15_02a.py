@@ -106,10 +106,10 @@ assert abs(PUSH_W - 70.0) < 1e-12
 # LAB (simulated readings)
 LAB_M, LAB_L = 1.80, 1.200
 LAB_W = LAB_M * G
-LAB_MU = {"board": 0.30, "cloth": 0.12}
+LAB_MU = {"board": 0.30, "sheet": 0.12}
 LAB_LIFT = 17.7  # the scale reading for a slow steady lift, N
 LAB_H = (0.200, 0.301, 0.398, 0.502)  # the measured heights of the mark, m
-LAB_F = {"board": (8.3, 9.4, 11.0, 12.1), "cloth": (5.1, 6.3, 7.9, 9.4)}  # scale readings up the board, N
+LAB_F = {"board": (8.3, 9.4, 11.0, 12.1), "sheet": (5.1, 6.3, 7.9, 9.4)}  # scale readings up the board, N
 
 
 def lab_true(h, mu):

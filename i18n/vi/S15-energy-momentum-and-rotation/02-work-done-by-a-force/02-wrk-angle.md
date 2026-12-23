@@ -46,7 +46,7 @@ Kiểm tra: cách đọc thứ hai ngắn hơn. Thành phần của độ dịch
 :::
 
 ::: figure fig:wrk-stairs {fig=s15-02-stairs width=0.9}
-Túi của @ex:wrk-stairs được xách lên cầu thang. Mũi tên đặc là lực đẩy lên của bàn tay. Mũi tên rỗng là độ dịch chuyển của túi, hợp với lực đẩy góc $\theta$. Đường nét đứt đánh dấu thành phần của độ dịch chuyển dọc theo lực đẩy: độ cao \qty{6.0}{m}.
+Túi của @ex:wrk-stairs được xách lên cầu thang. Mũi tên đặc là lực đẩy hướng lên tác dụng lên túi. Mũi tên rỗng là độ dịch chuyển của túi, hợp với lực đẩy góc $\theta$. Đường nét đứt đánh dấu thành phần của độ dịch chuyển dọc theo lực đẩy: độ cao \qty{6.0}{m}.
 :::
 
 ## Công dương, công bằng không và công âm

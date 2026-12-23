@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="306.64pt" height="178.86pt" viewBox="0 0 306.64 178.86">
 <!-- figure s15-02-lab-plot from figs/S15/s15-02-lab-plot.py, function lab_plot; fig:wrk-lab-plot -->
-<metadata id="m3-figure">{"name": "s15-02-lab-plot", "source": "figs/S15/s15-02-lab-plot.py", "function": "lab_plot", "labels": ["fig:wrk-lab-plot"], "sha256": "56461b346bd236e14d0974ba66353e12f20e5fc07ddeef1bf10713dc96fe7574", "sidecar": "7910569d1ab74a461f2c6626f8ecbea5c63a93bf84ee71728645c7a59f5fa638", "alt": "A graph of simulated readings. The work up the board in joules, from 0 to 16, against the work to lift in joules, from 0 to 10. A dashed line through the origin marks equal works. Four dots for the bare board rise from about 10 to 14.5 joules, about 6 joules above the dashed line. Four squares for the plastic sheet rise from about 6 to 11 joules, about 2.4 joules above the dashed line."}</metadata>
+<metadata id="m3-figure">{"name": "s15-02-lab-plot", "source": "figs/S15/s15-02-lab-plot.py", "function": "lab_plot", "labels": ["fig:wrk-lab-plot"], "sha256": "9e9a1d3886df94bbfab837fc4062d468cd62cf104f968eb0692a38e144462f21", "sidecar": "7910569d1ab74a461f2c6626f8ecbea5c63a93bf84ee71728645c7a59f5fa638", "alt": "A graph of simulated readings. The work up the board in joules, from 0 to 16, against the work to lift in joules, from 0 to 10. A dashed line through the origin marks equal works. Four dots for the bare board rise from about 10 to 14.5 joules, about 6 joules above the dashed line. Four squares for the plastic sheet rise from about 6 to 11 joules, about 2.4 joules above the dashed line."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

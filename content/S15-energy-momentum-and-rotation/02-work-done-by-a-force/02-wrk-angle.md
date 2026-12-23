@@ -42,7 +42,7 @@ Check: the second reading is shorter, since the component of the displacement al
 :::
 
 ::: figure fig:wrk-stairs {fig=s15-02-stairs width=0.9}
-The bag of @ex:wrk-stairs carried up the stairs. The solid arrow is the upward push of the hand. The open arrow is the displacement of the bag, at the angle $\theta$ to the push. The dashed line marks the component of the displacement along the push: the rise of \qty{6.0}{m}.
+The bag of @ex:wrk-stairs carried up the stairs. The solid arrow is the upward push on the bag. The open arrow is the displacement of the bag, at the angle $\theta$ to the push. The dashed line marks the component of the displacement along the push: the rise of \qty{6.0}{m}.
 :::
 
 ## Positive, zero and negative work

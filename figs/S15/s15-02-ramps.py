@@ -35,7 +35,7 @@ PLACE[90.0] = (PLACE[60.0][0] + TW + HX + LBL + GAP + BH + 0.6, 0.0)
 W = PLACE[90.0][0] + TW + HX + LBL
 PLACE[15.0] = (W - LBL - HX - TW, Y1)
 MARK = {   # the arc of each angle (points) and the distance of its label from the foot (m)
-    15.0: (40, 0.86), 30.0: (22, 0.49), 60.0: (14, 0.31)}
+    15.0: (44, 1.05), 30.0: (24, 0.6), 60.0: (12, 0.42)}
 
 ALT = ("Four drawings of a bag pushed up to a table top 0.80 m high, each marked 0.80 m by a measure right of the "
        "table. At the top a long gentle ramp at 15 degrees, with the bag half way up it and a very short arrow up "
@@ -57,7 +57,9 @@ def unit_ramp(c, a, px, y0):
     ph.block(c, foot + s * u + BH / 2 * n, BW, BH, angle=a)
     p = foot + (s + BW / 2) * u + BH / 2 * n
     ph.force(c, p, KF * push * u, kind="push")
-    c.label(tuple(p + KF * push / 2 * u), rf"{push:.2f}\,\mathrm{{N}}", pos=a + 90, gap=3)
+    # a short push has its label above its head, clear of the bag; a long one beside its middle
+    at, pos = (1.0, a + 75) if a < 45 else (0.5, a + 90)
+    c.label(tuple(p + at * KF * push * u), rf"{push:.2f}\,\mathrm{{N}}", pos=pos, gap=4)
     if a < 90:
         r, at = MARK[a]
         angle_mark(c, foot, foot + (1.0, 0.0), foot + u, rf"{a:.0f}^\circ", r=r, at=at)
