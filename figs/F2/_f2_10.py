@@ -530,6 +530,214 @@ XP_P_ORDER = runs_cdf(XP_RUNS_ORDER, XP_SIGNS_DRIFT.count(1), XP_SIGNS_DRIFT.cou
 CORD_U_BIG = 2.5
 CORD_CHI_BIG = OP_F2.chi2 * (OP_U / CORD_U_BIG) ** 2
 
+# ---- numbers of the solutions that need one more step ----
+OH_UI = 0.05                                           # mA, exr:gof-ohm (c)
+OH_UEFF = math.sqrt(0.010 ** 2 + (OH_FIT.B * OH_UI) ** 2)
+OH_CHI_EFF = OH_FIT.chi2 * (0.010 / OH_UEFF) ** 2
+OH_P_EFF = chi2_sf(OH_CHI_EFF, OH_FIT.nu)
+OH_SIGNS = [1 if d > 0 else -1 for d in OH_FIT.res]
+SC_P = chi2_cdf(3.1, 12)                               # exr:gof-small-chi
+SC_P3 = chi2_sf(3 * 3.1, 12)
+CK_SMALL = chi2_cdf(2.0, 12)                           # the checks
+CK_D15 = chi2_sf(1.5, 1)
+CK_D625 = chi2_sf(6.25, 1)
+CK_R4 = chi2_sf(1.4 * 4, 4)
+CK_R400 = chi2_sf(1.4 * 400, 400)
+KN_EARLY = Line(KN_T[:9], KN_L[:9], [GL_U] * 9)          # exr:gof-knee (c), 0 to 0.8 s
+KN_LATE = Line(KN_T[20:], KN_L[20:], [GL_U] * 11)        # 2.0 to 3.0 s
+KN_TAU_EARLY = -20 / (KN_EARLY.B * math.log(10))
+KN_TAU_LATE = -20 / (KN_LATE.B * math.log(10))
+KN_UTAU_EARLY = KN_TAU_EARLY * KN_EARLY.uB / abs(KN_EARLY.B)
+KN_UTAU_LATE = KN_TAU_LATE * KN_LATE.uB / abs(KN_LATE.B)
+
+
+def _kn_clean(t):
+    return -10.0 + 10 * math.log10(math.exp(-2 * t / KN_TAU1) + KN_A2 ** 2 * math.exp(-2 * t / KN_TAU2))
+
+
+KN_CLEAN_LATE = Line(KN_T[20:], [_kn_clean(t) for t in KN_T[20:]], [GL_U] * 11).B
+KN_CLEAN_EARLY = Line(KN_T[:9], [_kn_clean(t) for t in KN_T[:9]], [GL_U] * 9).B
+KN_SLOPE_SLOW = -20 / (KN_TAU2 * math.log(10))
+KN_SLOPE_FAST = -20 / (KN_TAU1 * math.log(10))
+KN_FAST_2 = 10 * math.log10(1 + math.exp(-2 * 2.0 / KN_TAU1) / (KN_A2 ** 2 * math.exp(-2 * 2.0 / KN_TAU2)))
+CORD_P_BIG = chi2_sf(CORD_CHI_BIG, OP_F2.nu)
+
+
+def _is(x, printed, nd):
+    assert round(x, nd) == printed, (x, printed)
+
+
+# ---- every number printed in the text, from the unrounded values ----
+# sec:gof-chi-square
+_is(PE_CHI2, 1.58, 2)
+assert PE_NU == 4
+_is(PE_P, 0.81, 2)
+_is(OP_F1.chi2, 11.6, 1)
+_is(OP_P1, 0.17, 2)
+_is(OP_F2.chi2, 50.2, 1)
+_is(OP_P2 * 1e8, 3.8, 1)
+assert OP_RUNS2 == 3
+_is(OP_RUNS2_P, 0.083, 3)
+_is(OP_RUNS2_MEAN, 5.2, 1)
+for _n, _m, _s in ((3, 2.964, 2.384), (10, 9.999, 4.443), (30, 29.961, 7.717)):
+    _is(CS_MEAN[_n], _m, 3)
+    _is(CS_SD[_n], _s, 3)
+# sec:gof-degrees-of-freedom
+for _n, _lo, _hi in ((4, 0.121, 2.786), (10, 0.325, 2.048), (30, 0.560, 1.566)):
+    _is(RD_LO[_n - 1], _lo, 3)
+    _is(RD_HI[_n - 1], _hi, 3)
+# sec:gof-reading
+_is(RE_P, 0.021, 3)
+_is(Q8_LO, 2.18, 2)
+_is(Q8_HI, 17.53, 2)
+_is(SM_CHI2, 1.6, 1)
+_is(SM_P, 0.009, 3)
+_is(SM_FACTOR, 2.2, 1)
+_is(UN_CHI_SMALL, 46.3, 1)
+_is(UN_CHI_LARGE, 1.85, 2)
+_is(UN_P_SMALL * 1e7, 2, 0)
+_is(Q8_LO / 8, 0.27, 2)
+_is(Q8_HI / 8, 2.19, 2)
+_is(1 / RE_P, 47, 0)
+_is(1 / SM_P, 110, 0)
+_is(OP_F1.res[8], 0.003, 3)
+# sec:gof-residual-patterns
+_is(PA_CURVE.chi2, 61.6, 1)
+_is(PA_FUNNEL.chi2, 42.0, 1)
+_is(PA_STEP.chi2, 25.8, 1)
+_is(PA_P["step"], 0.10, 2)
+_is(PA_LONE.chi2, 45.3, 1)
+assert (PA_RUNS["curve"], PA_RUNS["funnel"], PA_RUNS["step"]) == (9, 15, 8)
+_is(PA_LONE_OUT.chi2, 15.9, 1)
+assert PA_LONE_OUT.nu == 17
+_is(PA_LONE.B, 0.803, 3)
+_is(PA_LONE_OUT.B, 0.744, 3)
+_is((PA_LONE.B - PA_LONE_OUT.B) / PA_LONE.uB, 0.76, 2)
+# sec:gof-model-choice
+_is(OP_F2.A, 200.0, 1)
+_is(OP_F2.B, 401.7, 1)
+_is(OP_Q2.chi2, 11.3, 1)
+assert OP_Q2.nu == 7
+_is(OP_DCHI_1, 0.24, 2)
+_is(OP_DCHI_2, 38.8, 1)
+_is(OP_Q1.p[2], -8, 0)
+_is(math.sqrt(OP_Q1.cov[2][2]), 17, 0)
+# sec:gof-pontius
+assert PO_N == 40 and PO_NU_PE == 20 and PO_LIN.nu == 38 and PO_QUAD.nu == 37
+_is(PO_S_PE * 1e4, 2.147, 3)
+_is(PO_SS_PE * 1e7, 9.22, 2)
+_is(PO_LIN.chi2 * 1e4, 1.791, 3)
+_is(PO_QUAD.chi2 * 1e6, 1.558, 3)
+_is(PO_CHI_LIN, 3885, 0)
+_is(PO_CHI_QUAD, 33.8, 1)
+_is(PO_DCHI, 3852, 0)
+_is(PO_P_QUAD, 0.62, 2)
+_is(PO_C * 1e15, -3.1608, 4)
+_is(PO_UC * 1e15, 0.0487, 4)
+_is(PO_S_QUAD * 1e4, 2.052, 3)
+_is(PO_ZC, -65, 0)
+_is(PO_ZC_PE, -62.1, 1)
+assert abs(PO_ZC_PE ** 2 - PO_DCHI) < 1e-6 * PO_DCHI
+assert min(PO_LRE.values()) >= 11
+_is(max(abs(d) for d in PO_LIN.res), 0.0043, 4)
+_is(max(abs(z) for z in PO_NRES_LIN), 19.9, 1)
+assert (PO_RUNS_LIN, PO_RUNS_QUAD) == (5, 19)
+_is(PO_RUNS_LIN_MEAN, 20.2, 1)
+_is(PO_RUNS_LIN_P * 1e7, 1.1, 1)
+_is(PO_RUNS_QUAD_MEAN, 20.6, 1)
+_is(PO_NONLIN * 100, 1.3, 1)
+_is(PO_BEND, 0.0064, 4)
+_is(PO_BEND / PO_S_PE, 30, 0)
+_is(min(PO_Y), 0.110, 3)
+_is(max(PO_Y), 2.168, 3)
+_is(min(PO_NRES_QUAD), -2.1, 1)
+_is(max(PO_NRES_QUAD), 2.0, 1)
+_is(PO_R, 0.999994, 6)
+_is(PO_CHI_CUB, 32.7, 1)
+_is(PO_DCHI_CUB, 1.08, 2)
+_is(PO_ZD_PE, 1.04, 2)
+# sec:gof-sound-decay-lab
+assert len(GL_T_ALL) == 46 and len(GL_T) == 31 and GL_FIT.nu == 29
+_is(GL_FIT.A, -11.83, 2)
+_is(GL_FIT.uA, 0.14, 2)
+_is(GL_FIT.B, -10.320, 3)
+_is(GL_FIT.uB, 0.080, 3)
+_is(GL_FIT.chi2, 140.7, 1)
+_is(GL_FIT.chi2 / GL_FIT.nu, 4.85, 2)
+_is(GL_RB, 2.20, 2)
+_is(GL_P * 1e16, 1.3, 1)
+assert GL_RUNS == 11
+_is(GL_RUNS_MEAN, 16.5, 1)
+_is(GL_RUNS_P, 0.033, 3)
+_is(GL_TAU_FIT, 0.8417, 4)
+_is(GL_UTAU, 0.0066, 4)
+_is(GL_UTAU_RB, 0.014, 3)
+_is(GL_TAU - GL_TAU_FIT, 0.0083, 4)
+_is((GL_TAU - GL_TAU_FIT) / GL_UTAU_RB, 0.58, 2)
+_is((GL_TAU - GL_TAU_FIT) / GL_UTAU, 1.3, 1)
+_is(max(GL_ABOVE), 1.9, 1)
+_is(min(GL_FIT.nres), -3.4, 1)
+_is(max(GL_FIT.nres), 4.9, 1)
+_is(GL_TRUE_3 - GL_FLOOR, 21, 0)
+_is(GL_ROOM_3, 0.03, 2)
+_is(GL_TRUE_END - GL_FLOOR, 6, 0)
+_is(GL_ROOM_END, 1, 0)
+# sec:gof-misconceptions
+_is(CORD_CHI_BIG, 8.03, 2)
+_is(XP_RUNS_X, 10, 0)
+_is(XP_RUNS_ORDER, 2, 0)
+# the checks
+_is(CK_SMALL, 0.0006, 4)
+_is(CK_D15, 0.22, 2)
+_is(CK_D625, 0.012, 3)
+_is(CK_R4, 0.23, 2)
+_is(CK_R400 * 1e7, 2, 0)
+# the exercises
+assert [round(p, 3) for p in CH_P] == [0.092, 0.070, 0.981, 0.029]
+_is(CH_PLO[2], 0.02, 2)
+_is(XP_ARCH.chi2, 77.1, 1)
+_is(OH_FIT.chi2, 6.53, 2)
+_is(OH_P, 0.089, 3)
+assert [f"{z:+.2f}" for z in OH_FIT.nres] == ["-1.32", "+1.88", "-0.52", "+0.68", "-0.72"]
+assert runs(OH_SIGNS) == 5 and OH_SIGNS.count(1) == 2
+_is(OH_FIT.B, 0.0472, 4)
+_is(OH_UEFF, 0.01027, 5)
+_is(OH_CHI_EFF, 6.18, 2)
+_is(OH_P_EFF, 0.103, 3)
+_is(SC_P, 0.0052, 4)
+_is(SC_P3, 0.68, 2)
+_is(MO_LIN.A, 1.906, 3)
+_is(MO_LIN.B, 1.4476, 4)
+_is(MO_LIN.uA, 0.234, 3)
+_is(MO_LIN.uB, 0.0463, 4)
+_is(MO_LIN.chi2, 9.93, 2)
+_is(MO_P_LIN, 0.13, 2)
+_is(MO_QUAD.p[0], 8.710, 3)
+_is(MO_C, -0.0552, 4)
+_is(MO_UC, 0.0231, 4)
+_is(MO_QUAD.chi2, 4.24, 2)
+_is(MO_DCHI, 5.70, 2)
+_is(MO_C / MO_UC, -2.39, 2)
+assert RU_RUNS == 5 and RU_NPLUS == 10
+_is(RU_MEAN, 8.5, 1)
+_is(RU_P, 0.047, 3)
+_is(KN_T_EQUAL, 1.26, 2)
+assert runs([1 if d > 0 else -1 for d in KN_FIT.res]) == 3
+_is(KN_EARLY.B, -21.43, 2)
+_is(KN_TAU_EARLY, 0.405, 3)
+_is(KN_UTAU_EARLY, 0.010, 3)
+_is(KN_LATE.B, -7.01, 2)
+_is(KN_TAU_LATE, 1.24, 2)
+_is(KN_UTAU_LATE, 0.07, 2)
+_is(KN_LATE.uB, 0.38, 2)
+_is(KN_FAST_2, 0.27, 2)
+_is(KN_SLOPE_SLOW - KN_CLEAN_LATE, 0.24, 2)
+_is(KN_CLEAN_LATE - KN_LATE.B, 1.0, 1)
+_is((KN_CLEAN_LATE - KN_LATE.B) / KN_LATE.uB, 2.6, 1)
+_is(XP_SMALL.chi2, 1.26, 2)
+_is(XP_DRIFT.chi2, 23.1, 1)
+_is(XP_P_ORDER * 1e5, 1.1, 1)
+
 
 if __name__ == "__main__":
     print("PE", PE_CHI2, PE_NU, PE_RED, PE_P, PE_G_FIT, [round(z, 3) for z in PE_NRES], [round(z, 3) for z in PE_SQ])

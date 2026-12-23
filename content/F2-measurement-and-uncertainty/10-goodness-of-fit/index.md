@@ -8,7 +8,7 @@ Two sets of ten lengths under ten loads, from simulated readings, each length wi
 
 You hang ten loads on a steel spring and read its length each time. A friend does the same with a rubber cord. Both of you fit a line, and the two lines are the same to a tenth of a millimetre (@fig:gof-opening). On the plot of the lengths, both sets look straight. Yet everyone who has stretched a rubber band knows that it does not obey Hooke's law.
 
-The residuals tell the two sets apart. Those of the spring scatter about zero within their uncertainties. Those of the cord form an arch, up to four times their $u$. So a fit always returns a line, and the line by itself cannot say whether the model is right. This chapter asks how the data themselves can say it.
+The residuals tell the two sets apart. Those of the spring scatter about zero within their uncertainties, while those of the cord form an arch, up to four times their $u$. So a fit always returns a line, and the line by itself cannot say whether the model is right. How can the data themselves say it?
 
 The answer has two parts. The first is a number: the chi-square of the fit, which compares the residuals with their uncertainties. For the spring it is 11.6 with 8 degrees of freedom, and for the cord 50.2. The second part is a picture, the residual plot, which shows what kind of failure the number found. Neither part is enough without the other, and both rest on uncertainties that are right.
 

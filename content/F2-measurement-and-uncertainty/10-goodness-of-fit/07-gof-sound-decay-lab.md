@@ -31,7 +31,7 @@ Tap gently with wood, never with metal, and keep the glass on the towel. A thin 
 
 ## The analysis
 
-*Simulated readings.* The readings of this section are simulated, not measured. They were made for a decay time $\tau = \qty{0.850}{s}$ of the amplitude, a scatter of 0.40 dB in each reading, a level of the room of $-64$ dB and a start at $-12$ dB on the uncalibrated scale. The glass in the simulation also has a second mode of vibration, at 12 percent of the amplitude of the first and 1.25 Hz higher in frequency. The readings are rounded to 0.1 dB:
+*Simulated readings.* The readings of this section are simulated, not measured. They were made for a decay time $\tau = \qty{0.850}{s}$ of the amplitude and a scatter of 0.40 dB in each reading. The room is at $-64$ dB and the start at $-12$ dB, on the uncalibrated scale. The simulated glass also has a second mode of vibration, with 12 percent of the amplitude of the first and a frequency 1.25 Hz higher. The readings are rounded to 0.1 dB:
 
 | $t$ (s) | $+0.0$ | $+0.1$ | $+0.2$ | $+0.3$ | $+0.4$ | $+0.5$ | $+0.6$ | $+0.7$ | $+0.8$ | $+0.9$ |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ Tap gently with wood, never with metal, and keep the glass on the towel. A thin 
 | 3 | $-42.1$ | $-42.7$ | $-43.7$ | $-45.0$ | $-46.9$ | $-48.5$ | $-50.0$ | $-50.8$ | $-50.1$ | $-51.0$ |
 | 4 | $-51.7$ | $-52.2$ | $-55.4$ | $-55.9$ | $-57.0$ | $-57.6$ | | | | |
 
-Each row starts at the time in the first column, and the column heads add to it, so the reading at 2.8 s is $-42.1$ dB.
+The time of a reading is the start of its row plus its column head, so the reading at 2.8 s is $-42.1$ dB.
 
 *The model.* If the amplitude of the sound is $a(t) = a_0 e^{-t/\tau}$, its level is
 $$ L_p = 20 \log_{10}\frac{a}{a_\mathrm{ref}} = L_0 - \frac{20}{\ln 10}\,\frac{t}{\tau} , $$ {#eq:gof-level}
@@ -49,7 +49,7 @@ a line with slope $B = -20/(\tau \ln 10)$. So
 $$ \tau = \frac{20}{|B| \ln 10} , \qquad \frac{u(\tau)}{\tau} = \frac{u(B)}{|B|} . $$ {#eq:gof-tau}
 The reference $a_\mathrm{ref}$ only shifts $L_0$, so the uncalibrated scale does not touch $\tau$.
 
-*The cut.* The room adds its own sound power to that of the glass. At 3.0 s the glass is about 21 dB above the floor of $-64$ dB, and the room raises the level by only 0.03 dB. At 4.5 s the glass is about 6 dB above it, and the room raises the level by about 1 dB, so the record bends flat at the end (@fig:gof-lab-level). The fit keeps the 31 readings from 0 to 3.0 s.
+*The cut.* The room adds its own sound power to that of the glass. At 3.0 s the glass is about 21 dB above the floor of $-64$ dB, and the room raises the level by only 0.03 dB. At 4.5 s the glass is about 6 dB above it, and the room adds about 1 dB. The record therefore bends flat at the end (@fig:gof-lab-level). The fit keeps the 31 readings from 0 to 3.0 s.
 
 ::: figure fig:gof-lab-level {fig=f2-10-lab-level width=1}
 The simulated record of the ringing glass. (a) The 46 sound levels from 0 to 4.5 s, in decibels on the uncalibrated scale, against time, with error bars of 0.40 dB. The fitted line runs through the 31 filled points from 0 to 3.0 s; the 15 open points after 3.0 s lie mostly above it, by up to 1.9 dB. A dashed line marks the level of the room at $-64$ dB. (b) The normalized residuals of the 31 fitted points against time. They swing between about $-3.4$ and $+4.9$ in a wave with crests near 0.1, 0.7, 1.6, 2.4 and 3.0 s.
@@ -59,9 +59,9 @@ The weighted fit gives
 $$ A = \qty{-11.83}{dB} , \quad u(A) = \qty{0.14}{dB} , \quad B = \qty{-10.320}{dB/s} , \quad u(B) = \qty{0.080}{dB/s} . $$
 Then $\chi^2 = 140.7$ for $\nu = 29$, a reduced chi-square of 4.85 and a Birge ratio of 2.20. The probability of a chi-square this large, if the line and the $u$ were right, is $1.3 \times 10^{-16}$. Something is wrong.
 
-*The residuals.* @fig:gof-lab-level (b) shows the fault. The residuals are not scattered: they rise and fall in a wave, with crests about 0.8 s apart. The signs form 11 runs where 16.5 are expected, and the probability of 11 or fewer is 0.033. A wave with a period of 0.8 s is a beat at $1/0.8 = 1.25$ Hz. A real glass is never perfectly round, so its main mode of vibration splits into two with slightly different frequencies, and their sum swells and fades at the difference frequency. The line is the right model for the decay, but not for the whole sound.
+*The residuals.* @fig:gof-lab-level (b) shows the fault. The residuals are not scattered: they rise and fall in a wave, with crests about 0.8 s apart. The signs form 11 runs where 16.5 are expected, and the probability of 11 or fewer is 0.033. A wave with a period of 0.8 s is a beat at $1/0.8 = 1.25$ Hz. A real glass is never perfectly round, so its main mode of vibration splits into two with slightly different frequencies. Their sum swells and fades at the difference frequency. The line is the right model for the decay, but not for the whole sound.
 
-*The decay time.* With @eq:gof-tau, $\tau = \qty{0.8417}{s}$ and $u(\tau) = \qty{0.0066}{s}$ from the fit. That $u$ assumes independent scatter of 0.40 dB about the line, which the residuals deny. Scaling by the Birge ratio, as in @sec:cmb-consistency, gives $u(\tau) = \qty{0.014}{s}$, so $\tau = 0.842(14)$ s. The scaling assumes that the misfit acts like extra random scatter; a wave is not random, so the scaled $u$ is a rough patch, not a measured uncertainty.
+*The decay time.* With @eq:gof-tau, $\tau = \qty{0.8417}{s}$ and $u(\tau) = \qty{0.0066}{s}$ from the fit. That $u$ assumes independent scatter of 0.40 dB about the line, which the residuals deny. Scaling by the Birge ratio, as in @sec:cmb-consistency, gives $u(\tau) = \qty{0.014}{s}$, so $\tau = 0.842(14)$ s. The scaling assumes that the misfit acts like extra random scatter. A wave is not random, so the scaled $u$ is a rough patch, not a measured uncertainty.
 
 ## Comparison and limits
 
@@ -72,6 +72,6 @@ The fit rests on a model, and the model has limits:
 - The beat. A line through a whole number of beat periods averages the wave out, so the slope suffers less than the residuals suggest. A fit from 0 to 2.4 s, three periods, is a fair test of that, and @exr:gof-glass-tau asks for it. A fit of $a_0 e^{-t/\tau}$ times a beat, by a program that searches for the minimum of $\chi^2$, would describe the record with no misfit at all.
 - Two decay rates. If the two modes decay at different rates, the level is not one line but two, joined by a knee. @exr:gof-knee shows the residual pattern that it leaves.
 - The floor. Readings near the floor bend the record flat. The cut at 20 dB above it keeps that bias below 0.05 dB.
-- The blocks. Each reading averages 100 ms of sound, during which the level falls by about 1 dB. An average over a block that falls linearly in decibels is close to the level at its middle, so the time of each reading is the middle of its block. That shifts $A$ but not $B$.
+- The blocks. Each reading averages 100 ms of sound, during which the level falls by about 1 dB. An average over a block that falls linearly in decibels is close to the level at its middle. So the time of each reading is the middle of its block, which shifts $A$ but not $B$.
 
 A $\chi^2$ of 140 for 29 is not a failed lab. It is the glass telling you that it has two modes, and the residual plot names the beat between them.

@@ -10,7 +10,7 @@ A fit of $y = f(x)$ to $n$ points leaves the residuals $d_i = y_i - f(x_i)$. Div
 $$ \chi^2 = \sum_{i=1}^{n} z_i^2 = \sum_{i=1}^{n} \frac{(y_i - f(x_i))^2}{u^2(y_i)} . $$ {#eq:gof-chi2}
 This is the same weighted sum that the fit made smallest (@eq:lsq-chi2), now read at its minimum. It is the usual measure of the **goodness of fit**: how well a model with its stated uncertainties accounts for the points. For the line, $f(x_i) = A + Bx_i$. When $x$ also has an uncertainty, $u_\mathrm{eff}$ of @eq:lsq-effective-variance takes the place of $u(y_i)$.
 
-Each term says how far one point lies from the fit, in its own units. A term near 1 is ordinary. A term near 9 is a point three standard uncertainties away, which should be rare. The sum gathers all the terms into one number, and @fig:gof-squares shows how each point adds its share.
+Each term says how far one point lies from the fit, in its own units. A term near 1 is ordinary, while a term near 9 marks a point three standard uncertainties away, which should be rare. The sum gathers all the terms into one number, and @fig:gof-squares shows how each point adds its share.
 
 ::: figure fig:gof-squares {fig=f2-10-squares width=0.9}
 The squared normalized residuals $z_i^2$ of the six simulated pendulum points of Chapter 9, as bars against the length $L$ from 0.300 m to 1.500 m. The bars are 0.41, 0.92, 0.06, 0.03, 0.03 and 0.13. A dashed line at 1 marks the expected size of one term. The bars add up to $\chi^2 = 1.58$.
@@ -30,7 +30,7 @@ The weighted line of @sec:lsq-pendulum-lengths-lab fits six values of $T^2$ with
 
 ## The distribution of the chi-square
 
-Suppose the model is right, each $u(y_i)$ is right, and the errors are independent and Gaussian. Then each $z_i$ before the fit would be a standard Gaussian variable, with mean 0 and variance 1. Its square has the mean 1 and the variance 2. So a sum of $\nu$ such squares has the mean $\nu$ and the variance $2\nu$. Its distribution is the chi-square distribution with $\nu$ degrees of freedom:
+Suppose the model is right, each $u(y_i)$ is right, and the errors are independent and Gaussian. What value of $\chi^2$ should we expect then? Each $z_i$ before the fit would be a standard Gaussian variable, and its square has the mean 1 and the variance 2. So a sum of $\nu$ such squares has the mean $\nu$ and the variance $2\nu$. Its distribution is the chi-square distribution with $\nu$ degrees of freedom:
 $$ \langle \chi^2 \rangle = \nu , \qquad \sigma(\chi^2) = \sqrt{2\nu} . $$ {#eq:gof-mean-spread}
 A fit uses some of the information in the points, so $\nu$ is smaller than $n$. For a straight line, $\nu = n - 2$, and @sec:gof-degrees-of-freedom says why.
 
@@ -40,7 +40,7 @@ A simulation shows the distribution without any formula. Draw points from a true
 Histograms of $\chi^2$ from 4000 simulated line fits each, drawn as densities, with the chi-square density of $\nu$ degrees of freedom as a curve. (a) Five points, $\nu = 3$: the histogram peaks near 1 and has a long tail to the right. (b) Twelve points, $\nu = 10$: the peak moves to 8. (c) Thirty-two points, $\nu = 30$: the shape is close to a bell centred near 30. A dashed line marks the mean $\nu$ in each panel. In the moving version, sliders set the number of points and the ratio of the true scatter to the stated $u$.
 :::
 
-The shape changes with $\nu$. For small $\nu$ the distribution is skewed, and values well below $\nu$ are common. For large $\nu$ it approaches a Gaussian of mean $\nu$ and standard deviation $\sqrt{2\nu}$, as the central limit theorem of @sec:dis-clt predicts for a sum of many terms. In the moving version of @fig:gof-histograms, make the true scatter larger than the stated $u$. The whole histogram then slides to the right of the curve.
+The shape changes with $\nu$. For small $\nu$ the distribution is skewed, and values well below $\nu$ are common. For large $\nu$ it approaches a Gaussian of mean $\nu$ and standard deviation $\sqrt{2\nu}$. The central limit theorem of @sec:dis-clt predicts this for a sum of many terms. In the moving version of @fig:gof-histograms, make the true scatter larger than the stated $u$, and the histogram slides to the right of the curve.
 
 The rule $\langle \chi^2 \rangle = \nu$ has conditions, and each one matters. The model must be right, or the residuals hold a part of the model as well as the scatter. The $u(y_i)$ must be the true standard deviations, since $\chi^2$ scales as $1/u^2$. The errors must be independent. The Gaussian shape matters only for the tail probabilities of @sec:gof-reading, not for the mean.
 

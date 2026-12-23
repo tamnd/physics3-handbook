@@ -26,11 +26,11 @@ A line through ten points gives $\chi^2 = 18.0$. How often would a right model w
 *Meaning.* About one right fit in 47 does this badly. That is rare enough to look for a cause, but not rare enough to be sure that one exists. Look at the residual plot: a pattern there would name the cause, and plain scatter would suggest bad luck or uncertainties a little too small.
 :::
 
-No fixed line divides a good fit from a bad one. Many people flag a fit when the probability falls below 0.05 or 0.01. But a probability of 0.03 means that 3 percent of right fits do as badly, and a laboratory that fits hundreds of lines will meet them. Report the value, and let the reader judge.
+No fixed line divides a good fit from a bad one, although many people flag a fit when the probability falls below 0.05 or 0.01. Yet 3 percent of right fits give 0.03 or less, and a laboratory that fits hundreds of lines will meet them. Report the value, and let the reader judge.
 
 ## Too large
 
-A chi-square far above $\nu$ has two kinds of cause. Either the model is wrong, or the uncertainties are too small. The data cannot tell which from $\chi^2$ by itself. The residual plot can, often. A wrong model leaves a shape in the residuals, such as the arch of the rubber cord. Uncertainties that are too small leave plain scatter, only too wide.
+A chi-square far above $\nu$ has two kinds of cause: either the model is wrong, or the uncertainties are too small. Which one is it? The chi-square by itself cannot tell, but the residual plot often can. A wrong model leaves a shape in the residuals, such as the arch of the rubber cord. Uncertainties that are too small leave plain scatter, only too wide.
 
 @fig:gof-wrong-u shows the second cause. The spring of @fig:gof-opening has $\chi^2 = 11.6$ for 8 degrees of freedom when each length has its right $u$ of 1.0 mm. Suppose the student had stated $u = \qty{0.5}{mm}$, the half-width of the smallest scale division. Every term grows by a factor of 4, and $\chi^2 = 46.3$. The probability of so large a value is $2 \times 10^{-7}$, yet nothing is wrong with Hooke's law.
 
@@ -40,7 +40,7 @@ The simulated spring of @fig:gof-opening with three choices of the stated $u$, a
 
 ## Too small
 
-A chi-square far below $\nu$ is also a warning. The probability of a value at least as small is the area of the left tail, $P(\chi^2 \le \chi^2_\mathrm{obs})$. A small value has three common causes. The stated uncertainties may be too large, perhaps because a range or a limit of error went in as $u$. The points may be correlated, so that they scatter less about the fit than independent points would. Or the data may have been chosen, smoothed or copied.
+A chi-square far below $\nu$ is also a warning. The probability of a value at least as small is the area of the left tail, $P(\chi^2 \le \chi^2_\mathrm{obs})$. What can make the chi-square so small? The stated uncertainties may be too large, perhaps because a range or a limit of error went in as $u$. The points may be correlated, so that they scatter less about the fit than independent points would. Or the data may have been chosen, smoothed or copied.
 
 ::: example ex:gof-small (A reduced chi-square of 0.2 with ten points)
 A classmate fits a line to ten points and reports $\chi^2/\nu = 0.2$ as an excellent fit. What does it suggest?
@@ -51,12 +51,12 @@ A classmate fits a line to ten points and reports $\chi^2/\nu = 0.2$ as an excel
 
 *Check.* Uncertainties that are too large by a factor $k$ divide $\chi^2$ by $k^2$. To bring $\chi^2/\nu$ from 0.2 to 1 takes $k = 1/\sqrt{0.2} = 2.2$.
 
-*Meaning.* The fit is not excellent. It is suspicious: only about one right fit in 110 scatters so little. The most likely cause is that each stated $u$ is about twice too large. Then the uncertainties of $A$ and $B$ are also twice too large. Ask how each $u(y_i)$ was found before you shrink it, because a correlation between the points is the other common cause.
+*Meaning.* The fit is not excellent but suspicious: only about one right fit in 110 scatters so little. The most likely cause is that each stated $u$ is about twice too large, and then so are the uncertainties of $A$ and $B$. Ask how each $u(y_i)$ was found before you shrink it, because a correlation between the points is the other common cause.
 :::
 
 ## What the chi-square cannot tell
 
-A good chi-square is not evidence that the model is right. A wrong model can hide inside uncertainties that are too large, as the spring of @fig:gof-wrong-u, panel (c), would hide a small bend. A chi-square also cannot see an error that all points share. A tape that reads 1 percent long scales every length, the line stays straight, and $\chi^2$ barely changes. Such systematic effects belong in the budget of Chapter 5, not in the fit. Finally, $\chi^2$ is one number for all the points. It cannot say which point or which region is wrong, and that is the work of the residual plot.
+A good chi-square is not evidence that the model is right. A wrong model can hide inside uncertainties that are too large, as the spring of @fig:gof-wrong-u, panel (c), would hide a small bend. A chi-square also cannot see an error that all points share. A tape that reads 1 percent long scales every length, the line stays straight, and $\chi^2$ barely changes. Such systematic effects belong in the budget of Chapter 5, not in the fit. And $\chi^2$ is one number for all the points, so it cannot say which point or region is wrong; the residual plot does that.
 
 ::: check chk:gof-reading
 1. A fit gives $\chi^2 = 2.0$ with $\nu = 12$. Is that too large, too small or ordinary? Name one possible cause.
