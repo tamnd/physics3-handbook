@@ -13,7 +13,7 @@ The everyday word "work" pulls against its meaning in physics, and four wrong id
 :::
 
 ::: misconception mis:wrk-vector (Work is a vector)
-"Work has a direction, the direction of the force." Work is a number with a sign, and it has no direction (@sec:wrk-angle). The sign says only whether the force helps the motion or works against it. In @ex:wrk-net-sledge the rope does $+\qty{5196.15}{J}$ and friction does $-\qty{926.25}{J}$. The two works add as plain numbers to \qty{4269.90}{J}, with no arrows and no components. The four ramps of @ex:wrk-ramps point different ways, and the push does \qty{94.18}{J} on each.
+"Work has a direction, the direction of the force." Work is a number with a sign, and it has no direction (@sec:wrk-angle). The sign says only whether the force helps the motion or works against it. In @ex:wrk-net-sledge the rope does $+\qty{5196.15}{J}$ and friction does $-\qty{926.25}{J}$. The two works add as plain numbers to \qty{4269.90}{J}, with no arrows and no components. The three ramps and the straight lift of @ex:wrk-ramps point different ways, and the push does \qty{94.18}{J} on each.
 :::
 
 ::: misconception mis:wrk-normal (The normal force always does work)

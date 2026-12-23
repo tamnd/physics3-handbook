@@ -5,13 +5,15 @@
    (eq:wrk-gravity), so the net work is zero. The ramp and the table are drawn to scale, 80 px per metre, with the top
    of the ramp fixed at the left edge of the table, so a gentle ramp reaches far to the left; at 90 degrees the ramp
    is the side of the table and the push is a straight lift. The bag is a box on the ramp, not to scale, and the push
-   is a solid ink arrow behind it along the ramp, 0.35 px per newton, with its head on the bag. The arc of alpha is at
+   is a solid ink arrow up the ramp from the middle of the front face of the bag, 0.35 px per newton. A steep ramp
+   on a low table is shorter than the bag and the push together, so the arrow starts on the bag, never behind it,
+   and no part of it or of its label goes below the floor. The arc of alpha is at
    the foot of the ramp, L is marked beside the ramp, and h on a measure right of the table. Each label takes the
    first free place from a short list, clear of the other labels and of the lines. At 0.80 m and 15, 30 and
    60 degrees the drawing is one ramp of the still figs/S15/s15-02-ramps.py. */
 phbFigure("wrk-ramps", (function () {
   var G = 9.81, M = 12, FG = M * G, TOL = 1e-9;
-  var SW = 640, SH = 236, Y0 = 180, PX = 566, PR = 596, HX = 610, K = 80, BW = 24, BH = 16, KF = 0.35, AR = 30;
+  var SW = 640, SH = 236, Y0 = 180, PX = 566, PR = 596, HX = 610, K = 80, BW = 20, BH = 14, KF = 0.35, AR = 30;
   function f(x) { return Number(x).toFixed(2); }
   function ln(c, x1, y1, x2, y2, extra) {
     return '<line class="' + c + '" x1="' + f(x1) + '" y1="' + f(y1) + '" x2="' + f(x2) + '" y2="' + f(y2) + '"' +
@@ -91,7 +93,7 @@ phbFigure("wrk-ramps", (function () {
           cs.push([x - ey * d, y + ex * d + 4, -ey > 0.4 ? "start" : -ey < -0.4 ? "end" : "middle"]);
           cs.push([x + ey * d, y - ex * d + 4, ey > 0.4 ? "start" : ey < -0.4 ? "end" : "middle"]);
         });
-        place(cs, w, str, cls);
+        place(cs.filter(function (p) { return p[1] + 4 < Y0 - 1; }), w, str, cls);   // above the floor
       }
       var cs = trig(v.al), c = cs[0], sn = cs[1], rad = v.al * Math.PI / 180;
       var hp = K * v.h, Lp = K * m.L, ty = Y0 - hp, fx = PX - Lp * c;
@@ -115,17 +117,16 @@ phbFigure("wrk-ramps", (function () {
       out.push(ln("muted", HX, ty, HX, Y0), ln("muted", HX - 4, ty, HX + 4, ty), ln("muted", HX - 4, Y0, HX + 4, Y0));
       out.push(ln("muted", PR, ty, HX - 4, ty, ' style="stroke-dasharray:1.5 2.5"'));
       out.push(tx("lab", HX + 6, (ty + Y0) / 2 + 4, it("h")));
-      // the bag, half way up the ramp when there is room for it and the push behind it
-      var pl = KF * m.F, lo = BW / 2 + pl + 2, hi = Lp - BW / 2, s = Lp / 2;
-      s = lo <= hi ? Math.min(Math.max(s, lo), hi) : Math.max(hi, BW / 2);
+      // the bag, half way up the ramp, its lower end never below the foot
+      var pl = KF * m.F, s = Math.max(Lp / 2, BW / 2);
       var bx = fx + s * ux, by = Y0 + s * uy;
       var c0 = [bx - BW / 2 * ux, by - BW / 2 * uy], c1 = [bx + BW / 2 * ux, by + BW / 2 * uy];
       var c2 = [c1[0] + BH * nx, c1[1] + BH * ny], c3 = [c0[0] + BH * nx, c0[1] + BH * ny];
       out.push(poly("body", [c0, c1, c2, c3], ' style="stroke-width:1.3"'));
       segs.push([c0[0], c0[1], c1[0], c1[1]], [c1[0], c1[1], c2[0], c2[1]], [c2[0], c2[1], c3[0], c3[1]],
         [c3[0], c3[1], c0[0], c0[1]]);
-      // the push, along the ramp, with its head on the middle of the lower face of the bag
-      var qx = c0[0] + BH / 2 * nx, qy = c0[1] + BH / 2 * ny, px = qx - pl * ux, py = qy - pl * uy;
+      // the push, up the ramp from the middle of the front face of the bag
+      var px = c1[0] + BH / 2 * nx, py = c1[1] + BH / 2 * ny, qx = px + pl * ux, qy = py + pl * uy;
       out.push(arrow(px, py, qx, qy));
       segs.push([px, py, qx, qy]);
       // the mass and the weight, top left

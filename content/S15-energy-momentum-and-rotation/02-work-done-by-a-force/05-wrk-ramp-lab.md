@@ -82,11 +82,10 @@ Dragging the bag up the board always took more work than lifting it to the same 
 
 The extra work should fall a little as the board gets steeper, since the normal force falls with $\cos\alpha$. Between the lowest and the highest tilt, $\cos\alpha$ falls from 0.986 to 0.908, by 8 %. The scatter of the readings hides this small change.
 
-Four effects can change all the readings in the same way: they are systematic errors.
+Three effects can change all the readings in the same way: they are systematic errors.
 
-- A pull that is not along the board has a component across it. This lifts the bag a little and lowers the friction.
+- A pull at an angle to the board has a component across it. This lifts the bag a little and lowers the friction. The scale also reads the whole pull, but only the part along the board does work over $L$, so $F L$ comes out too large.
 - A pull that speeds the bag up reads too high. Read the scale only while the bag moves steadily.
-- A scale held at an angle to the board reads the whole pull. Only its component along the board does work over $L$, so $F L$ comes out too large.
 - A board that bends under the bag is not straight, so its tilt differs a little from $h/L$.
 
 ::: check chk:wrk-ramp-lab
