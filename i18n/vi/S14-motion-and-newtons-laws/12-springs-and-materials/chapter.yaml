@@ -1,0 +1,11 @@
+title: Lò xo, dây và vật liệu
+budget: 22
+concepts: [hookes-law-s14, spring-constant-s14, limit-of-proportionality, elastic-limit, tension-s14, stress, strain, youngs-modulus]
+figures: [s14-12-opening, s14-12-predict, s14-12-loads, s14-12-hooke-graph, s14-12-forcemeter, s14-12-k-example, s14-12-series-parallel, s14-12-car, s14-12-tug, s14-12-pulley, s14-12-box, s14-12-lamp, s14-12-thick-thin, s14-12-wire, s14-12-moduli, s14-12-copper, s14-12-lab-setup, s14-12-lab-fit, s14-12-mis-thick, s14-12-exr-table, s14-12-exr-unequal, s14-12-exr-roof, s14-12-exr-teams, s14-12-exr-slackline, s14-12-exr-zero]
+sims: []
+data: []
+sources: [ling2016, hooke1678, urone2022, young1807, sokoloff1997, hestenes1992]
+source: content/S14-motion-and-newtons-laws/12-springs-and-materials/chapter.yaml
+source_hash: "00000000"
+translator: agent
+reviewed_by: ""
