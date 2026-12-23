@@ -1,7 +1,7 @@
 ---
 title: Những quan niệm sai về lực cản
 source: content/S14-motion-and-newtons-laws/11-drag-and-terminal-speed/05-drg-misconceptions.md
-source_hash: "00000000"
+source_hash: "2c36e77f"
 translator: agent
 reviewed_by: ""
 ---

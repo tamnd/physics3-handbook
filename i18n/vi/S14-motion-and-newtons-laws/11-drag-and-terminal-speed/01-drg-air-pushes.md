@@ -1,7 +1,7 @@
 ---
 title: Không khí đẩy lại
 source: content/S14-motion-and-newtons-laws/11-drag-and-terminal-speed/01-drg-air-pushes.md
-source_hash: "00000000"
+source_hash: "6e347a28"
 translator: agent
 reviewed_by: ""
 ---

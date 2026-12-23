@@ -1,7 +1,7 @@
 ---
 title: Lực cản
 source: content/S14-motion-and-newtons-laws/11-drag-and-terminal-speed/index.md
-source_hash: "00000000"
+source_hash: "b2d4ed91"
 translator: agent
 reviewed_by: ""
 ---

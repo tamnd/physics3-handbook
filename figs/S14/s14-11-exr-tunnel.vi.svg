@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="272.14pt" height="133.27pt" viewBox="0 0 272.14 133.27">
 <!-- figure s14-11-exr-tunnel from figs/S14/s14-11-exr-tunnel.py, function tunnel; fig:drg-exr-tunnel -->
-<metadata id="m3-figure">{"name": "s14-11-exr-tunnel", "source": "figs/S14/s14-11-exr-tunnel.py", "function": "tunnel", "labels": ["fig:drg-exr-tunnel"], "sha256": "2916bb2819d7042366f2a4ae4d4c25ee3d867f1e99b8d404495957eb99508c3a", "sidecar": "d79d724f577a6f7d25655d596b92bf5a7c011e06e6f129fc7b273744c8ba9a45", "alt": "A wind tunnel seen from the side, between a floor and a ceiling. On the left, three thin arrows point to the right, marked air 15.0 m/s. A ball marked volleyball sits in the middle of the tunnel. A thin level rod runs from the right side of the ball to a box marked force probe, which stands on a post on the floor. The box shows 1.40 N."}</metadata>
+<metadata id="m3-figure">{"name": "s14-11-exr-tunnel", "source": "figs/S14/s14-11-exr-tunnel.py", "function": "tunnel", "labels": ["fig:drg-exr-tunnel"], "sha256": "2916bb2819d7042366f2a4ae4d4c25ee3d867f1e99b8d404495957eb99508c3a", "sidecar": "bd6e5fb3a34d857d4bdb8636a1c91ae95697a151e43cb8976ae1715851ee2c1c", "alt": "A wind tunnel seen from the side, between a floor and a ceiling. On the left, three thin arrows point to the right, marked air 15.0 m/s. A ball marked volleyball sits in the middle of the tunnel. A thin level rod runs from the right side of the ball to a box marked force probe, which stands on a post on the floor. The box shows 1.40 N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

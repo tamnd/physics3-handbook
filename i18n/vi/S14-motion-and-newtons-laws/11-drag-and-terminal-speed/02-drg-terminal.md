@@ -1,7 +1,7 @@
 ---
 title: Tốc độ giới hạn
 source: content/S14-motion-and-newtons-laws/11-drag-and-terminal-speed/02-drg-terminal.md
-source_hash: "00000000"
+source_hash: "5ebf76a3"
 translator: agent
 reviewed_by: ""
 ---

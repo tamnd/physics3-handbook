@@ -1,7 +1,7 @@
 ---
 title: Giọt mưa và dù
 source: content/S14-motion-and-newtons-laws/11-drag-and-terminal-speed/03-drg-raindrops.md
-source_hash: "00000000"
+source_hash: "6c4a0c18"
 translator: agent
 reviewed_by: ""
 ---

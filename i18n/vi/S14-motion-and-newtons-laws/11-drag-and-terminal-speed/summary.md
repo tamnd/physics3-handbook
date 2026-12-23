@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/S14-motion-and-newtons-laws/11-drag-and-terminal-speed/summary.md
-source_hash: "00000000"
+source_hash: "a0ece05e"
 translator: agent
 reviewed_by: ""
 ---

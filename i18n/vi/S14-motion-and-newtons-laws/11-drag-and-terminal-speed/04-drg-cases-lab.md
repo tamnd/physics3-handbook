@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: cốc giấy rơi"
 source: content/S14-motion-and-newtons-laws/11-drag-and-terminal-speed/04-drg-cases-lab.md
-source_hash: "00000000"
+source_hash: "1ce39e70"
 translator: agent
 reviewed_by: ""
 ---
