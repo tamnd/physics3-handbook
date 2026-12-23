@@ -16,7 +16,7 @@ $$ f(x) = \sum_{n=1}^{\infty} b_n \sin\frac{n\pi x}{L} , \qquad 0 < x < L . $$ {
 
 ## Tính trực giao
 
-Làm sao tìm được một trọng số khi mọi trọng số khác còn chưa biết? Nhân hai mode với nhau rồi lấy tích phân trên thanh. Công thức $2\sin a\sin b = \cos(a - b) - \cos(a + b)$ biến tích thành hai hàm côsin. Khi $m \ne n$, mỗi côsin chạy qua trọn các chu kì và có diện tích bằng không. Khi $m = n$, côsin thứ nhất bằng $1$, và
+Làm sao tìm được một trọng số khi mọi trọng số khác còn chưa biết? Nhân hai mode với nhau rồi lấy tích phân trên thanh. Công thức $2\sin a\sin b = \cos(a - b) - \cos(a + b)$ biến tích thành hai hàm cosin. Khi $m \ne n$, mỗi cosin chạy qua trọn các chu kì và có diện tích bằng không. Khi $m = n$, cosin thứ nhất bằng $1$, và
 $$ \int_0^L \sin\frac{m\pi x}{L}\,\sin\frac{n\pi x}{L}\,\mathrm{d}x = \frac{L}{2}\,\delta_{mn} , $$ {#eq:sep-orthogonality}
 với $\delta_{mn} = 1$ khi $m = n$ và bằng $0$ trong các trường hợp khác. Các mode trực giao trên thanh, như các vectơ vuông góc trong không gian (@fig:sep-orthogonality).
 
@@ -30,12 +30,12 @@ Mỗi trọng số là phần chồng lên nhau giữa trạng thái lúc đầu
 
 ## Thanh nóng ở giữa
 
-Một mỏ hàn giữ ở giữa thanh, với hai đầu nhúng nước đá, để lại một phân bố dừng. Thanh chỉ nhận nhiệt ở giữa và chỉ mất nhiệt ở hai đầu. Vậy mỗi nửa mang một thông lượng không đổi, và phân bố trên đó là một đường thẳng. Trạng thái lúc đầu là một hình mái nhà, cao nhất ở giữa.
+Một mỏ hàn giữ ở giữa thanh, với hai đầu nhúng nước đá, để lại một phân bố dừng. Thanh chỉ nhận nhiệt ở giữa và chỉ mất nhiệt ở hai đầu. Vậy mỗi nửa mang một thông lượng không đổi, và phân bố trên đó là một đường thẳng. Trạng thái lúc đầu là một hình lều, cao nhất ở giữa.
 
 ::: example ex:sep-tent (Một thanh nóng ở giữa)
-Thanh nhôm của @ex:sep-aluminium có hai đầu nhúng nước đá. Một mỏ hàn đã giữ điểm giữa của nó ở \qty{60}{°C} cho tới khi phân bố thành hình mái nhà. Tại $t = 0$ mỏ hàn được nhấc ra. Tìm trọng số của các mode, và nhiệt độ của điểm giữa một phút sau.
+Thanh nhôm của @ex:sep-aluminium có hai đầu nhúng nước đá. Một mỏ hàn đã giữ điểm giữa của nó ở \qty{60}{°C} cho tới khi phân bố thành hình lều. Tại $t = 0$ mỏ hàn được nhấc ra. Tìm trọng số của các mode, và nhiệt độ của điểm giữa một phút sau.
 
-*Ước lượng.* Hình mái nhà gần với mode đầu, cùng đỉnh và cùng hai đầu. Mode đầu giảm đi $e$ lần sau $\tau_1 = \qty{93.1}{s}$, nên sau một phút điểm giữa ở gần $\qty{60}{°C}\times e^{-60/93{,}1} \approx \qty{32}{°C}$.
+*Ước lượng.* Hình lều gần với mode đầu, cùng đỉnh và cùng hai đầu. Mode đầu giảm đi $e$ lần sau $\tau_1 = \qty{93.1}{s}$, nên sau một phút điểm giữa ở gần $\qty{60}{°C}\times e^{-60/93{,}1} \approx \qty{32}{°C}$.
 
 *Lời giải.* Trạng thái lúc đầu là $f(x) = 2u_0 x/L$ khi $x < L/2$ và $2u_0(L - x)/L$ ở phần còn lại, với $u_0 = \qty{60}{K}$. Phân bố đối xứng quanh điểm giữa, nên hai nửa cho hai phần bằng nhau của @eq:sep-coefficients. Tích phân từng phần một lần cho
 $$ b_n = \frac{8u_0}{n^2\pi^2}\,\sin\frac{n\pi}{2} . $$ {#eq:sep-tent}
@@ -43,18 +43,18 @@ Các mode chẵn bằng không, vì chúng lẻ quanh điểm giữa. Các mode 
 $$ T(L/2, t) = \qty{48.634}{K}\,e^{-t/\tau_1} + \qty{5.4038}{K}\,e^{-9t/\tau_1} + \dots = \qty{25.538}{K} + \qty{0.016}{K} = \qty{25.554}{K} . $$
 Điểm giữa ở \qty{25.554}{°C}.
 
-*Kiểm tra.* Tại $t = 0$ tổng $(8u_0/\pi^2)(1 + 1/9 + 1/25 + \dots)$ phải cho $u_0$, và quả thật tổng các $1/n^2$ với $n$ lẻ bằng $\pi^2/8$. Ước lượng đã quá cao, vì hình mái nhà chứa ít nhiệt hơn một mode cùng đỉnh, và $b_1$ chỉ bằng $0{,}81$ lần $u_0$.
+*Kiểm tra.* Tại $t = 0$ tổng $(8u_0/\pi^2)(1 + 1/9 + 1/25 + \dots)$ phải cho $u_0$, và quả thật tổng các $1/n^2$ với $n$ lẻ bằng $\pi^2/8$. Ước lượng đã quá cao, vì hình lều chứa ít nhiệt hơn một mode cùng đỉnh, và $b_1$ chỉ bằng $0{,}81$ lần $u_0$.
 :::
 
-@fig:sep-tent-sum dựng hình mái nhà từ các mode của nó. Riêng mode đầu cho \qty{48.6}{°C} ở điểm giữa, thấp hơn \qty{11.4}{K}. Ba số hạng lẻ cho \qty{56.0}{°C}, và ngay cả mười một số hạng, tới $n = 21$, vẫn để góc nhọn thiếu \qty{1.1}{K}. Các trọng số giảm theo $1/n^2$, chậm, vì khó dựng một góc nhọn từ các hàm sin trơn.
+@fig:sep-tent-sum dựng hình lều từ các mode của nó. Riêng mode đầu cho \qty{48.6}{°C} ở điểm giữa, thấp hơn \qty{11.4}{K}. Ba số hạng lẻ cho \qty{56.0}{°C}, và ngay cả mười một số hạng, tới $n = 21$, vẫn để góc nhọn thiếu \qty{1.1}{K}. Các trọng số giảm theo $1/n^2$, chậm, vì khó dựng một góc nhọn từ các hàm sin trơn.
 
 ::: figure fig:sep-tent-sum {fig=f4-07-tent-sum width=1}
-Hình mái nhà của @ex:sep-tent là tổng các mode. (a) Các mode 1, 3 và 5 với trọng số \qty{48.6}{K}, \qty{-5.40}{K} và \qty{1.95}{K}. (b) Hình mái nhà (nét đứt) và tổng của một, hai và ba mode lẻ đầu (tổng cuối màu nhấn). Các tổng gặp hình mái nhà gần hai đầu và thiếu ở góc nhọn.
+Hình lều của @ex:sep-tent là tổng các mode. (a) Các mode 1, 3 và 5 với trọng số \qty{48.6}{K}, \qty{-5.40}{K} và \qty{1.95}{K}. (b) Hình lều (nét đứt) và tổng của một, hai và ba mode lẻ đầu (tổng cuối màu nhấn). Các tổng gặp hình lều gần hai đầu và thiếu ở góc nhọn.
 :::
 
 ## Cần bao nhiêu số hạng
 
-Một chuỗi kém lúc đầu sẽ trở nên tốt chỉ sau vài giây. Mỗi trọng số được nhân với $e^{-n^2 t/\tau_1}$, nên các mode cao bị cắt trước, mà một góc nhọn là tổng của các mode cao. @fig:sep-tent theo dõi hình mái nhà. Sau \qty{10}{s} riêng mode đầu cho \qty{43.68}{°C} ở điểm giữa so với giá trị đầy đủ \qty{45.88}{°C}, còn ba số hạng lẻ đã sai chưa tới \qty{0.01}{K}. Sau một phút riêng mode đầu sai chưa tới \qty{0.02}{K}. Lúc ấy góc nhọn đã tròn, và phân bố là một vòm sin đang hạ dần.
+Một chuỗi kém lúc đầu sẽ trở nên tốt chỉ sau vài giây. Mỗi trọng số được nhân với $e^{-n^2 t/\tau_1}$, nên các mode cao bị cắt trước, mà một góc nhọn là tổng của các mode cao. @fig:sep-tent theo dõi hình lều. Sau \qty{10}{s} riêng mode đầu cho \qty{43.68}{°C} ở điểm giữa so với giá trị đầy đủ \qty{45.88}{°C}, còn ba số hạng lẻ đã sai chưa tới \qty{0.01}{K}. Sau một phút riêng mode đầu sai chưa tới \qty{0.02}{K}. Lúc ấy góc nhọn đã tròn, và phân bố là một vòm sin đang hạ dần.
 
 ::: figure fig:sep-tent {fig=f4-07-tent width=1}
 Thanh nhôm nóng ở giữa, sau khi nhấc mỏ hàn ra. (a) Phân bố tại $t = 0$ (nét đứt), \qty{10}{s}, \qty{30}{s} (màu nhấn) và \qty{120}{s}, tính từ năm mươi số hạng của chuỗi. (b) Điểm giữa theo thời gian, theo chuỗi đầy đủ (màu nhấn) và theo mode đầu (nét đứt). Chúng lệch nhau \qty{11.4}{K} lúc đầu và chưa tới \qty{0.02}{K} sau một phút.
@@ -65,5 +65,5 @@ Một trạng thái lúc đầu có bước nhảy còn tệ hơn. Một thanh �
 ::: check chk:sep-series
 1. Dùng @eq:sep-orthogonality để tìm $\int_0^L \sin^2(3\pi x/L)\,\mathrm{d}x$ và $\int_0^L \sin(\pi x/L)\sin(3\pi x/L)\,\mathrm{d}x$.
 2. Một thanh bắt đầu với $f(x) = \qty{10}{K}\,\sin(\pi x/L) + \qty{2}{K}\,\sin(4\pi x/L)$. Không tính tích phân, hãy cho mọi trọng số $b_n$ của nó.
-3. Vì sao các trọng số chẵn của hình mái nhà bằng không? Những trọng số nào triệt tiêu với một trạng thái lúc đầu đối xứng quanh điểm giữa?
+3. Vì sao các trọng số chẵn của hình lều bằng không? Những trọng số nào triệt tiêu với một trạng thái lúc đầu đối xứng quanh điểm giữa?
 :::

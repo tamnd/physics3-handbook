@@ -1,7 +1,7 @@
 ---
 title: Khi lực thay đổi
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/05-snd-changing-force.md
-source_hash: "93d08a1e"
+source_hash: "3b9b2882"
 translator: agent
 reviewed_by: ""
 ---
@@ -15,7 +15,7 @@ Một cảm biến lực ghi lại một lực nhiều lần trong mỗi giây. 
 @fig:snd-force-graph cho thấy một lực đẩy giả định lên một xe đẩy có khối lượng $m = \qty{2.0}{kg}$ trên một sàn nhà nằm ngang không có ma sát. Lực đẩy là lực duy nhất dọc theo sàn nhà, nên nó là hợp lực. Nó tăng đều từ 0 tới \qty{4.0}{N} trong \qty{2.0}{s} đầu tiên. Nó giữ ở \qty{4.0}{N} cho tới \qty{4.0}{s}, rồi nó dừng. Chia cho \qty{2.0}{kg}, các giá trị này cho một gia tốc tăng từ 0 tới \qty{2.0}{m/s^2}, giữ ở \qty{2.0}{m/s^2}, và giảm về 0 tại \qty{4.0}{s}.
 
 ::: figure fig:snd-force-graph {fig=s14-07-force-graph width=1 interactive=snd-force-graph}
-Một lực đẩy lên một xe đẩy \qty{2.0}{kg} trên một sàn nhà nằm ngang không có ma sát (các số liệu giả định), và chuyển động mà nó gây ra. Trên: đồ thị lực - thời gian. Giữa: đồ thị gia tốc - thời gian, cùng hình dạng đó chia cho khối lượng. Dưới: đồ thị vận tốc - thời gian. Hãy nhìn các thời điểm lực thay đổi: đồ thị vận tốc cong lên trong khi lực đẩy tăng, đi lên theo một đường thẳng trong khi lực đẩy đều, và nằm ngang khi lực đẩy dừng. Trên trang web, bạn có thể dùng chuột vẽ đồ thị lực của riêng bạn, và hai đồ thị bên dưới nó đi theo.
+Một lực đẩy lên một xe đẩy \qty{2.0}{kg} trên một sàn nhà nằm ngang không có ma sát (các số liệu giả định), và chuyển động mà nó gây ra. Trên: đồ thị lực - thời gian. Giữa: đồ thị gia tốc - thời gian, cùng hình dạng đó chia cho khối lượng. Dưới: đồ thị vận tốc - thời gian. Hãy nhìn các thời điểm lực thay đổi: đồ thị vận tốc cong lên trong khi lực đẩy tăng, đi lên theo một đường thẳng trong khi lực đẩy đều, và nằm ngang khi lực đẩy dừng. Trên trang web, các thanh trượt đặt lực đẩy lớn nhất, thời gian tăng, giữ và giảm của nó, cùng khối lượng. Hai đồ thị bên dưới đi theo.
 :::
 
 ## Một lực đẩy tăng lên

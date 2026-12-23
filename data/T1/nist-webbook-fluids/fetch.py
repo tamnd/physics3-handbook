@@ -1,4 +1,5 @@
-"""Fetch the heat capacities of helium, nitrogen, carbon dioxide and liquid water from the NIST Chemistry WebBook.
+"""Fetch the heat capacities of helium, nitrogen, carbon dioxide and liquid water, and the boiling line of isobutane,
+from the NIST Chemistry WebBook.
 
 Source: E. W. Lemmon, I. H. Bell, M. L. Huber and M. O. McLinden, "Thermophysical Properties of Fluid Systems", in
 NIST Chemistry WebBook, NIST Standard Reference Database Number 69, https://webbook.nist.gov/chemistry/fluid/.
@@ -9,8 +10,16 @@ The WebBook computes each property from the reference equation of state of the f
   water.csv  an isobar of liquid water (C7732185) at 0.101325 MPa, from 273.16 K (the WebBook starts at the triple point) to 368.16 K in steps of 5 K;
              C_V and C_p in J/(kg K).
 
-The extract keeps the temperature and the two heat capacities as the WebBook gives them, to five significant
-digits (the water values are the WebBook's J/(g K) times 1000).
+Fetched on 2026-12-23:
+
+  isobutane.csv  the saturated liquid and vapour of isobutane (C75285, the refrigerant R600a) from 203.15 K to
+                 403.15 K in steps of 5 K (the critical point is at 407.81 K): the pressure in MPa, and the specific
+                 enthalpy in kJ/kg, the specific entropy in kJ/(kg K) and the density in kg/m3 of each phase. The
+                 enthalpy and the entropy count from the reference state of the WebBook (200 kJ/kg and 1 kJ/(kg K)
+                 for the liquid at 273.15 K).
+
+The extract keeps the values as the WebBook gives them, to five significant digits (the heat capacities of water are
+the WebBook's J/(g K) times 1000; an entropy in J/(g K) is the same number in kJ/(kg K)).
 
 Run: python3 -I fetch.py  (standard library only). The cache is $XDG_CACHE_HOME/physics3/nist-webbook-fluids.
 """
@@ -29,6 +38,13 @@ def query(cas: str, low: str, high: str, inc: str, hunit: str, dunit: str) -> st
     q = {"Action": "Data", "Wide": "on", "ID": cas, "Type": "IsoBar", "Digits": "5", "P": "0.101325",
          "THigh": high, "TLow": low, "TInc": inc, "RefState": "DEF", "TUnit": "K", "PUnit": "MPa",
          "DUnit": dunit, "HUnit": hunit, "WUnit": "m/s", "VisUnit": "uPa*s", "STUnit": "N/m"}
+    return "https://webbook.nist.gov/cgi/fluid.cgi?" + urllib.parse.urlencode(q)
+
+
+def saturation(cas: str, low: str, high: str, inc: str) -> str:
+    q = {"Action": "Data", "Wide": "on", "ID": cas, "Type": "SatP", "Digits": "5", "THigh": high, "TLow": low,
+         "TInc": inc, "RefState": "DEF", "TUnit": "K", "PUnit": "MPa", "DUnit": "kg/m3", "HUnit": "kJ/kg",
+         "WUnit": "m/s", "VisUnit": "uPa*s", "STUnit": "N/m"}
     return "https://webbook.nist.gov/cgi/fluid.cgi?" + urllib.parse.urlencode(q)
 
 
@@ -66,7 +82,16 @@ def main():
     assert len(water) == 20 and all(r["Phase"] == "liquid" for r in water), len(water)
     water_rows = [(r["Temperature (K)"], f"{float(r['Cv (J/g*K)']) * 1000:.1f}", f"{float(r['Cp (J/g*K)']) * 1000:.1f}")
                   for r in water]
+    sat = fetch("C4H10", saturation("C75285", "203.15", "403.15", "5"))
+    assert len(sat) == 41, len(sat)
+    keys = ["Temperature (K)", "Pressure (MPa)", "Enthalpy (l, kJ/kg)", "Entropy (l, J/g*K)", "Density (l, kg/m3)",
+            "Enthalpy (v, kJ/kg)", "Entropy (v, J/g*K)", "Density (v, kg/m3)"]
+    sat_rows = [tuple(r[k] for k in keys) for r in sat]
     # checks against the values that the book prints
+    cold = [r for r in sat_rows if r[0] == "248.15"][0]
+    warm = [r for r in sat_rows if r[0] == "313.15"][0]
+    assert cold[1:4] == ("0.058427", "144.43", "0.78738") and cold[5:7] == ("520.99", "2.3048"), cold
+    assert warm[1:4] == ("0.53121", "296.28", "1.3263") and warm[5:7] == ("607.80", "2.3211"), warm
     he300 = [r for r in gas_rows if r[0] == "He" and r[1] == "300.00"][0]
     n2300 = [r for r in gas_rows if r[0] == "N2" and r[1] == "300.00"][0]
     assert he300[2:] == ("12.473", "20.786") and n2300[2:] == ("20.819", "29.172"), (he300, n2300)
@@ -79,17 +104,23 @@ def main():
             "water.csv", "liquid water at 0.101325 MPa from the NIST Chemistry WebBook (SRD 69; IAPWS-95), by"
             " data/T1/nist-webbook-fluids/fetch.py; T in K, c_V and c_p in J/(kg K)",
             ["T_K", "cv_J_kgK", "cp_J_kgK"], water_rows),
+        "extract/isobutane.csv": write(
+            "isobutane.csv", "saturated isobutane (R600a) from the NIST Chemistry WebBook (SRD 69), by"
+            " data/T1/nist-webbook-fluids/fetch.py; T in K, p in MPa, h in kJ/kg, s in kJ/(kg K), rho in kg/m3,"
+            " l the liquid and v the vapour",
+            ["T_K", "p_MPa", "h_l", "s_l", "rho_l", "h_v", "s_v", "rho_v"], sat_rows),
     }
     path = os.path.join(HERE, "SHA256SUMS")
-    if os.path.exists(path):
-        old = dict(reversed(ln.split()) for ln in open(path) if ln.strip())
-        for name, digest in sums.items():
-            print(name, "is as before" if old.get(name) == digest else
-                  f"changed: SHA-256 {digest}, before {old.get(name)}; check the WebBook")
-    else:
-        with open(path, "w") as f:
-            f.writelines(f"{d}  {n}\n" for n, d in sums.items())
-    print(f"{len(gas_rows)} rows of gases, {len(water_rows)} rows of water")
+    old = dict(reversed(ln.split()) for ln in open(path) if ln.strip()) if os.path.exists(path) else {}
+    for name, digest in sums.items():
+        if name in old:
+            print(name, "is as before" if old[name] == digest else
+                  f"changed: SHA-256 {digest}, before {old[name]}; check the WebBook")
+    new = {n: d for n, d in sums.items() if n not in old}
+    if new:
+        with open(path, "a") as f:
+            f.writelines(f"{d}  {n}\n" for n, d in new.items())
+    print(f"{len(gas_rows)} rows of gases, {len(water_rows)} rows of water, {len(sat_rows)} rows of isobutane")
 
 
 if __name__ == "__main__":

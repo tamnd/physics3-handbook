@@ -1,7 +1,7 @@
 ---
 title: Tóm tắt
 source: content/E3-optics/05-polarization/summary.md
-source_hash: "e42cedfe"
+source_hash: "ca636bdd"
 translator: agent
 reviewed_by: ""
 ---
@@ -22,6 +22,14 @@ reviewed_by: ""
 - Sóng bất thường hợp với quang trục góc $\theta$ có $1/n^2 = \cos^2\theta/n_\mathrm{o}^2 + \sin^2\theta/n_\mathrm{e}^2$. Năng lượng của sóng lệch đi góc $\rho$, với $\tan(\theta + \rho) = (n_\mathrm{o}/n_\mathrm{e})^2\tan\theta$. Trong canxit ở $45^\circ$, $\rho = 6{,}23^\circ$, nên tinh thể dày \qty{9.2}{mm} tách một chấm thành hai ảnh cách nhau \qty{1.0}{mm}.
 - Ảnh o và ảnh e phân cực thẳng theo hai hướng vuông góc với nhau. Kính phân cực quay làm một ảnh mờ đi khi làm ảnh kia sáng lên.
 - Bản có quang trục nằm trong mặt bản cho độ lệch pha $\Gamma = 2\pi\lvert\Delta n\rvert d/\lambda$ giữa trục chậm và trục nhanh. Khi trục nhanh theo $x$, ma trận Jones của bản có 1 và $e^{-i\Gamma}$ trên đường chéo. Thạch anh dày \qty{1.00}{mm} cho 14,29 bước sóng ở \qty{633}{nm}, và độ lệch pha một phần tư bước sóng cần bề dày \qty{17.5}{\micro m}.
+
+- Bản một phần tư bước sóng có $\Gamma = 90^\circ$, còn bản nửa bước sóng có $\Gamma = 180^\circ$. Bản thạch anh dày \qty{17.5}{\micro m} là bản một phần tư bước sóng bậc không ở \qty{632.8}{nm}.
+- Bản một phần tư bước sóng biến ánh sáng phân cực thẳng ở $45^\circ$ so với trục nhanh thành phân cực tròn. Bản cũng biến phân cực tròn trở lại thành phân cực thẳng. Các góc khác cho ánh sáng phân cực elip.
+- Bản nửa bước sóng có trục nhanh ở $\theta$ biến ánh sáng phân cực thẳng ở $\alpha$ thành phân cực thẳng ở $2\theta - \alpha$. Bản cũng đổi chiều quay của ánh sáng phân cực tròn.
+- Bản ở $\theta$ giữa hai kính phân cực bắt chéo cho qua $T = \sin^2 2\theta\,\sin^2(\Gamma/2)$. Trong ánh sáng trắng, mỗi màu đi qua với tỉ lệ riêng, nên tinh thể mỏng và nhựa bị ứng suất cho màu sắc. Hai kính phân cực song song cho các màu bù.
+- Ánh sáng tán xạ một lần ở góc $\gamma$ so với Mặt Trời có $P = \sin^2\gamma/(1 + \cos^2\gamma)$. Trường của ánh sáng này vuông góc với mặt phẳng đi qua Mặt Trời, không khí và mắt. Bầu trời thật phân cực yếu hơn, vì một phần ánh sáng tán xạ nhiều lần.
+- Ong và kiến sa mạc tìm Mặt Trời nhờ sự phân cực của bầu trời. Tôm tít thấy ánh sáng phân cực tròn nhờ một tế bào đóng vai trò bản một phần tư bước sóng. Tinh thể canxit đặt cho hai ảnh sáng bằng nhau tìm được Mặt Trời bị che khuất.
+- Trong bài thực hành, điện thoại đọc ánh sáng của màn hình máy tính xách tay qua tấm phân cực quay. Các số đo mô phỏng khớp với $E_\mathrm{v} = E_\mathrm{s}\cos^2(\theta - \theta_0) + E_\mathrm{d}$, với $E_\mathrm{s} = \qty{385}{lx}$ và $E_\mathrm{d} = \qty{3.20}{lx}$. Sau khi trừ ánh sáng của căn phòng, tỉ số dập tắt khoảng 670.
 
 ## Kí hiệu
 
@@ -45,3 +53,10 @@ reviewed_by: ""
 | $\rho$ | góc lệch tia | @sec:pol-birefringence |
 | $\Gamma$ | độ lệch pha của một bản | @sec:pol-birefringence |
 | $\mathsf{W}(\Gamma)$ | ma trận Jones của bản có trục nhanh theo $x$ | @sec:pol-birefringence |
+| $T$ | tỉ lệ mà bản đặt giữa hai kính phân cực bắt chéo cho qua | @sec:pol-wave-plates |
+| $\gamma$ | góc tán xạ, từ Mặt Trời tới điểm trên bầu trời | @sec:pol-nature |
+| $E_\mathrm{v}$ | độ rọi mà điện thoại đọc được | @sec:pol-malus-lab |
+| $E_\mathrm{s}$ | độ rọi mà tấm phân cực cho qua dọc theo trục | @sec:pol-malus-lab |
+| $E_\mathrm{d}$ | mức tối của đường khớp | @sec:pol-malus-lab |
+| $E_\mathrm{r}$ | ánh sáng của căn phòng khi gập màn hình | @sec:pol-malus-lab |
+| $\theta_0$ | góc mà tấm phân cực cho qua nhiều nhất | @sec:pol-malus-lab |

@@ -1,7 +1,7 @@
 ---
 title: Dây đàn được gảy
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/04-sep-string.md
-source_hash: "7df10c64"
+source_hash: "ff553223"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Các tần số là bội nguyên của $f_1 = c/(2L)$, tức các hoạ âm c�
 
 ## Cú gảy dưới dạng chuỗi sin
 
-Cú gảy kéo dây lệch ra tại một điểm rồi thả cho nó đi từ trạng thái nghỉ. Hình dạng lúc đầu là một tam giác cao $h$ với đỉnh tại $x = d$, và vận tốc bằng không, nên mọi $B_n$ đều triệt tiêu. Các $A_n$ là trọng số sin của tam giác, tính bằng @eq:sep-coefficients. Hình lều của @ex:sep-tent là trường hợp $d = L/2$, và cũng hai lần tích phân từng phần ấy cho, với $d$ bất kì,
+Cú gảy kéo dây lệch ra tại một điểm rồi thả cho nó đi từ trạng thái nghỉ. Hình dạng lúc đầu là một tam giác cao $h$ với đỉnh tại $x = d$, và vận tốc bằng không, nên mọi $B_n$ đều triệt tiêu. Các $A_n$ là trọng số sin của tam giác, tính bằng @eq:sep-coefficients. Hình lều của @ex:sep-tent là trường hợp $d = L/2$, và cũng phép tích phân từng phần ấy, làm ở mỗi bên của đỉnh, cho với $d$ bất kì,
 $$ A_n = \frac{2hL^2}{n^2\pi^2\,d(L - d)}\,\sin\frac{n\pi d}{L} . $$ {#eq:sep-pluck}
 Sau đó dây chuyển động theo $u(x, t) = \sum A_n \sin(n\pi x/L)\cos\omega_n t$. Mode nào có nút tại chỗ gảy thì có $\sin(n\pi d/L) = 0$, nên vắng mặt. Gảy ở giữa thì không có mode chẵn nào, còn gảy ở một phần năm chiều dài thì không có mode thứ năm, thứ mười hay thứ mười lăm.
 

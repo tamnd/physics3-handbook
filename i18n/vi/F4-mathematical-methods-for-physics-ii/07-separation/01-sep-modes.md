@@ -61,7 +61,7 @@ Trạng thái lúc đầu quyết định các trọng số $b_n$, vì tại $t 
 Mỗi số hạng nhạt dần với tốc độ riêng, nên hình dạng của tổng thay đổi dù không mode nào đổi hình. @fig:sep-mix cho thanh nhôm bắt đầu với ba mode, có trọng số \qty{20}{K}, \qty{8}{K} và \qty{5}{K} cho các mode 1, 3 và 5. Sau \qty{5}{s} mode thứ năm còn một phần tư, và sau \qty{20}{s} nó đã mất. Sau một phút mode thứ ba giữ chưa tới nửa phần trăm trọng số, trong khi mode đầu vẫn giữ hơn một nửa. Như vậy một tổng các mode, dù bắt đầu thế nào, cũng kết thúc thành mode đầu của nó, trừ khi lúc đầu không có mode ấy.
 
 ::: figure fig:sep-mix {fig=f4-07-mix width=1 interactive=sep-modes}
-Một phân bố là tổng các mode trên thanh nhôm của @ex:sep-aluminium. (a) Lúc đầu, với các trọng số \qty{20}{K}, \qty{8}{K} và \qty{5}{K} cho các mode 1, 3 và 5 (nét đứt). Phân bố sau \qty{5}{s} (màu nhấn), \qty{20}{s} và \qty{60}{s}. (b) Độ cao của mỗi mode sau \qty{5}{s}: \qty{18.95}{K}, \qty{4.93}{K} và \qty{1.31}{K}. Các mode ngắn tắt trước. Trong hình động, thanh trượt đặt trọng số của năm mode đầu, và một thanh trượt khác đặt thời gian từ \qty{0}{s} tới \qty{120}{s}.
+Một phân bố là tổng các mode trên thanh nhôm của @ex:sep-aluminium. (a) Lúc đầu, với các trọng số \qty{20}{K}, \qty{8}{K} và \qty{5}{K} cho các mode 1, 3 và 5 (nét đứt). Phân bố sau \qty{5}{s} (màu nhấn), \qty{20}{s} và \qty{60}{s}. (b) Độ cao của mỗi mode sau \qty{5}{s}: \qty{18.95}{K}, \qty{4.93}{K} và \qty{1.31}{K}. Các mode ngắn tắt trước. Trong hình động, năm thanh trượt đặt trọng số của năm mode đầu, và một thanh trượt khác đặt thời gian từ \qty{0}{s} tới \qty{120}{s}.
 :::
 
 ::: check chk:sep-modes

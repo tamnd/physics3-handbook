@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-11-intervals.py in Vietnamese.
+'$\text{law}$': '$\text{luật}$'
+'$\text{symmetric}$': '$\text{đối xứng}$'
+'$\text{shortest}$': '$\text{ngắn nhất}$'
+'A histogram of the ratio Y, from 0 to 6, drawn as a density from 0 to 0.9. The bars rise steeply from 0 to a peak of about 0.74 near 0.65 and fall in a long tail to the right that is still above zero at 6. Under the plot, three horizontal bars: law, from -0.354 to 2.354, reaching left of zero; symmetric, from 0.256 to 3.847; and shortest, from 0.116 to 3.113.': 'Một biểu đồ tần suất của tỉ số Y, từ 0 đến 6, vẽ dưới dạng mật độ từ 0 đến 0,9. Các cột tăng dốc từ 0 lên đỉnh khoảng 0,74 gần 0,65 rồi giảm thành một đuôi dài về bên phải, tại 6 vẫn còn trên không. Bên dưới đồ thị có ba thanh nằm ngang: luật, từ -0,354 đến 2,354, vươn sang trái số không; đối xứng, từ 0,256 đến 3,847; và ngắn nhất, từ 0,116 đến 3,113.'

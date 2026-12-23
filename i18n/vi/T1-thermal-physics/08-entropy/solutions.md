@@ -1,7 +1,7 @@
 ---
 title: "Lời giải"
 source: content/T1-thermal-physics/08-entropy/solutions.md
-source_hash: "49deeaac"
+source_hash: "31b7ea83"
 translator: agent
 reviewed_by: ""
 ---
@@ -37,6 +37,28 @@ reviewed_by: ""
 3. $\Delta S = nR\ln(1/3) = -2 \times 8{,}314 \times 1{,}099 = \qty{-18.3}{J/K}$. Khí bị nén nhường phần entropy ấy cho môi trường xung quanh.
 4. Nhiệt lượng nhận vào là $350 \times 2{,}0 = \qty{700}{J}$, công là $70 \times 2{,}0 = \qty{140}{J}$, và $\eta = 140/700 = 0{,}20$.
 5. Ít hơn. Độ chênh nhiệt độ nhỏ hơn, và nếu không có độ chênh nào thì không có entropy sinh ra. Thật ra nó là \qty{4.0}{J/K}, chỉ bằng một phần chín, dù độ chênh vẫn bằng một phần ba độ chênh trong ví dụ.
+:::
+
+::: answer chk:ent-increase
+1. $\Delta S = 2000/250 - 2000/500 = 8{,}0 - 4{,}0 = \qty{4.0}{J/K}$.
+2. $W_\mathrm{lost} = T_0\,S_\mathrm{made} = 300 \times 4{,}0 = \qty{1200}{J}$.
+3. Khí có thể nhả nhiệt, chẳng hạn khi bị nén ở nhiệt độ không đổi. Khi ấy môi trường xung quanh phải được thêm ít nhất \qty{3.0}{J/K}.
+4. Có. Đẩy khí về từ từ, và nó trở lại A mà không sinh ra entropy. Nếu trên đường đi đã có entropy sinh ra thì $S_\mathrm{B} > S_\mathrm{A}$. Khi còn cách nhiệt, entropy không thể giảm lại, nên khí không bao giờ về được A. Trước hết nó phải nhả nhiệt.
+5. Chỉ với đoạn thứ hai. Hai quả bi chạm nhau rồi rời nhau thì chiều nào trông cũng hợp lí. Còn mười lăm quả bi từ khắp nơi lăn lại rồi đứng yên thành một tam giác ngay ngắn thì cần một khởi đầu mà không ai chuẩn bị nổi.
+:::
+
+::: answer chk:ent-caratheodory
+1. Không. Nhiệt độ như cũ, và $\Delta S = nR\ln(2{,}0/2{,}5) = \qty{-0.186}{J/K}$ là số âm.
+2. Cho khí ùa vào một khoảng trống cho tới khi nó chiếm \qty{5.0}{L}. Hoặc kéo pit-tông ra từ từ, khí lạnh xuống \qty{227}{K}, rồi khuấy cho tới khi nó trở lại \qty{300}{K}.
+3. Không: đạo hàm của $y$ theo $y$ là 1, còn đạo hàm của $-x$ theo $x$ là $-1$. Chia cho $y^2$ thì nó là độ biến thiên của $x/y$.
+4. Mọi trạng thái. Khi nhiệt đi ra được, entropy có thể giảm bao nhiêu tuỳ ý.
+:::
+
+::: answer chk:ent-ice-lab
+1. Nước đá ướt thì ở \qty{0}{°C}. Đá khô lấy từ ngăn đá lạnh hơn, và nhận thêm nhiệt trước khi bắt đầu tan.
+2. $1286 \times 23{,}2 = \qty{29.84}{kJ}$ được nhả ra, và $0{,}080 \times 4186 \times 11{,}8 = \qty{3.95}{kJ}$ làm ấm phần nước mới tan. Vậy $L = 25{,}88/0{,}080 = \qty{324}{kJ/kg}$.
+3. Xuống dưới, và nhiều hơn lúc trước. Khi ấy những lần đo nhiều nước đá ở dưới nhiệt độ phòng rất lâu và nhận nhiều nhiệt nhất. Các điểm của chúng tụt xuống, và đường thẳng bớt dốc.
+4. Quá nhỏ. Với \qty{100}{g} nước đá, bình nhả $30 \times 28 = \qty{0.84}{kJ}$ mà không được tính, nên $L$ giảm khoảng \qty{8}{kJ/kg}.
 :::
 
 ## Bài tập
@@ -207,4 +229,106 @@ Nhân với $C_V$ ta được $U$.
 (c) Nhiệt lượng nhận vào là $0{,}8314 \times (1800 - 689{,}2) = \qty{923.5}{J}$, nhiệt lượng nhả ra là $0{,}8314 \times (783{,}5 - 300) = \qty{402.0}{J}$. Vậy $\eta = 1 - 402{,}0/923{,}5 = 0{,}565$, đúng bằng $1 - 8^{-0{,}40}$.
 
 (d) Giá trị Carnot là $1 - 300/1800 = 0{,}833$. Hình chữ nhật có cùng bề rộng, và suốt cạnh trên và cạnh đáy nó nằm đúng ở hai nhiệt độ cao nhất và thấp nhất. Chu trình Otto nhận phần lớn nhiệt ở dưới \qty{1800}{K} và nhả phần lớn nhiệt ở trên \qty{300}{K}. Vì thế nó bỏ mất hai góc của hình chữ nhật, và công của nó nhỏ hơn đúng bằng hai góc ấy.
+:::
+
+::: answer exr:ent-who-gains
+(a) Không khí trong bếp. (b) Không khí lạnh và mặt kính. (c) Không khí quanh người chạy. (d) Hồ nước.
+:::
+
+::: solution exr:ent-who-gains
+(a) Không khí trong bếp. Tủ lạnh chuyển nhiệt của sữa tới giàn nóng sau lưng nó, và thêm vào đó phần nhiệt do công của chính nó. (b) Không khí lạnh và tấm kính. Khi đóng băng, hơi nước truyền nhiệt cho chúng. (c) Không khí quanh người chạy. Nó nhận nhiệt từ làn da và nhận hơi nước từ mồ hôi. (d) Hồ nước. Không khí giữ được nhiệt độ của hồ chỉ vì nó truyền nhiệt cho hồ. Vì mọi việc diễn ra chậm, hồ được thêm đúng phần mà không khí mất.
+:::
+
+::: answer exr:ent-house
+(a) \qty{0.636}{J/K}. (b) \qty{171}{J}. (c) \qty{171}{W}, đúng bằng thế. Lò sưởi điện cần \qty{2000}{W}.
+:::
+
+::: solution exr:ent-house
+(a) Trong một giây, \qty{2000}{J} rời căn nhà ở \qty{293.15}{K} và tới không khí ở \qty{268.15}{K}. Vậy $S_\mathrm{made} = 2000/268{,}15 - 2000/293{,}15 = 7{,}4585 - 6{,}8224 = \qty{0.636}{J/K}$.
+
+(b) $W_\mathrm{lost} = 268{,}15 \times 0{,}636 = \qty{171}{J}$ trong mỗi giây.
+
+(c) Bơm nhiệt Carnot cần $2000 \times 25/293{,}15 = \qty{171}{W}$, đúng bằng thế. Mỗi giây máy bơm phải làm ngược lại điều mà nhiệt rò đã làm, và @eq:ent-lost-work cho công ít nhất để làm việc đó. Lò sưởi điện thì cần đủ \qty{2000}{W}.
+:::
+
+::: answer exr:ent-kettle
+(a) \qty{335}{kJ}. (b) \qty{1010}{J/K}, và toàn bộ là entropy sinh ra. (c) \qty{296}{kJ}. (d) \qty{39}{kJ}.
+:::
+
+::: solution exr:ent-kettle
+(a) $1{,}0 \times 4186 \times 80 = \qty{335}{kJ}$.
+
+(b) Nước được thêm $4186 \ln(373{,}15/293{,}15) = \qty{1010}{J/K}$. Gian bếp không được thêm và không mất gì, nên toàn bộ là entropy sinh ra.
+
+(c) $W_\mathrm{lost} = 293{,}15 \times 1010 = \qty{296}{kJ}$.
+
+(d) Ít nhất $335 - 296 = \qty{39}{kJ}$. Máy ấy là một bơm nhiệt thuận nghịch. Nó lấy nhiệt từ không khí trong bếp và đưa lên nước, trong khi nhiệt độ của nước tăng dần. Không bơm thật nào đạt tới giới hạn này, nhưng nó cho thấy một sợi đốt đơn giản phí phạm đến mức nào.
+:::
+
+::: answer exr:ent-three-bodies
+(a) Tổng ba nhiệt độ không đổi, còn tích của chúng không được giảm. (b) \qty{400}{K}, hai khối kia ở \qty{150}{K}. (c) Xem lời giải.
+:::
+
+::: hint exr:ent-three-bodies
+Viết ra những gì không đổi: tổng ba nhiệt độ, và trong trường hợp tốt nhất thì cả tích của chúng. Cho hai khối kết thúc ở cùng một nhiệt độ. Ở câu (c), hãy hỏi: trong các cặp số có tổng cho trước, cặp nào có tích lớn nhất?
+:::
+
+::: solution exr:ent-three-bodies
+(a) Không có nhiệt và công nào đi qua ranh giới, nên $\Delta U = C\,\Delta(T_1 + T_2 + T_3) = 0$, và tổng vẫn là \qty{700}{K}. Độ biến thiên entropy là tổng của ba lôgarit, $C\ln\dfrac{T_1T_2T_3}{300 \times 300 \times 100}$. Nó bằng không nếu tích vẫn là $\qty{9.0e6}{K^3}$.
+
+(b) $2T + T' = \qty{700}{K}$ và $T^2T' = \qty{9.0e6}{K^3}$. Thay $T' = 700 - 2T$ vào, ta được $T^2(700 - 2T) = 9{,}0 \times 10^6$, với $T$ tính bằng kelvin. Một nghiệm là lúc đầu, $T = 300$. Nghiệm dương còn lại là $T = 150$, nên cuối cùng hai khối ở \qty{150}{K} và một khối ở $T' = \qty{400}{K}$.
+
+(c) Nếu có entropy sinh ra thì tích lớn hơn $\qty{9.0e6}{K^3}$. Với một $T'$ cho trước, hai khối kia chia nhau $700 - T'$, và tích của chúng lớn nhất khi chúng bằng nhau. Vậy tích của cả ba nhiều nhất là $T'(700 - T')^2/4$. Biểu thức này giảm khi $T'$ vượt quá \qty{233}{K}, và ở \qty{400}{K} nó chỉ còn $\qty{9.0e6}{K^3}$. $T'$ cao hơn nữa đòi hỏi một tích nhỏ hơn, tức là entropy phải giảm.
+:::
+
+::: answer exr:ent-squeeze-reach
+(a) \qty{395.9}{K}. (b) Tới được \qty{400}{K}, không tới được \qty{390}{K}. (c) Nén chậm, rồi khuấy.
+:::
+
+::: solution exr:ent-squeeze-reach
+(a) Nhiệt độ thấp nhất nằm trên đường đoạn nhiệt: $T = 300 \times 2^{0{,}40} = \qty{395.9}{K}$.
+
+(b) Ở \qty{400}{K}, $\Delta S = 2{,}0785\ln(400/300) - 0{,}8314\ln 2 = \qty{+0.022}{J/K}$, nên được. Ở \qty{390}{K}, $\Delta S = \qty{-0.031}{J/K}$, nên không được.
+
+(c) Đẩy pit-tông vào từ từ tới \qty{1.25}{L}, ở đó không khí có \qty{395.9}{K}. Sau đó khuấy ở thể tích không đổi. Việc này tốn $2{,}0785 \times 4{,}15 = \qty{8.6}{J}$. Đẩy pit-tông quá nhanh cũng cho kết quả ấy, chỉ trong một bước.
+:::
+
+::: answer exr:ent-factor
+(a) Hai độ dốc là 2 và 1. (b) $f = x^2y$. (c) Tới được $(2, \tfrac14)$ nhưng không tới được $(2, 1)$. (d) Các đường cong ấy là đường đoạn nhiệt, còn $f$ là entropy.
+:::
+
+::: solution exr:ent-factor
+(a) Đạo hàm của $2y$ theo $y$ là 2, còn đạo hàm của $x$ theo $x$ là 1. Hai số khác nhau.
+
+(b) Nhân với $x$, ta được $2xy\,\mathrm{d}x + x^2\,\mathrm{d}y$. Bây giờ cả hai đạo hàm đều là $2x$. Hàm ấy là $f = x^2y$.
+
+(c) Trên một đường như thế, $f$ giữ nguyên. Ở $(1, 1)$ nó bằng 1, và ở $(2, \tfrac14)$ nó cũng bằng 1, nên bạn đi tới đó được, dọc theo đường cong $y = 1/x^2$. Ở $(2, 1)$ nó bằng 4, nên bạn không tới được.
+
+(d) Các đường cong $x^2y = \text{const}$ là những đường đoạn nhiệt, và $f$ là entropy. Chỉ thiếu một điều: khí thật còn khuấy được, và khuấy đưa nó rời đường cong về một phía.
+:::
+
+::: answer exr:ent-cold-ice
+(a) \qty{38}{kJ}. (b) \qty{11}{\%}. (c) Cả hai đều làm $L$ nhỏ đi, nên chúng có thể che mất sai số do nước đá quá lạnh.
+:::
+
+::: solution exr:ent-cold-ice
+(a) $2100 \times 18 = \qty{38}{kJ}$.
+
+(b) $38/334 = \qty{11}{\%}$.
+
+(c) Lớp nước bám và nhiệt rò đều làm $L$ quá nhỏ, nên cả hai đều ngược chiều với sai số do đá lạnh. Vì thế những viên đá hơi quá lạnh có thể che mất lớp nước bám: ở \qty{-2.4}{°C}, nước đá nhận thêm \qty{5}{kJ/kg}, đúng bằng phần mà lớp nước \qty{1.5}{\%} lấy đi. Kết quả trông sẽ hoàn hảo mà vẫn chỉ là may mắn, vì lần đo sau sẽ cho một con số khác.
+:::
+
+::: answer exr:ent-lab-run
+(a) Xem lời giải. (b) \qty{+48.7}{J/K}, \qty{+10.4}{J/K} và \qty{-54.8}{J/K}. (c) \qty{+4.4}{J/K}, tức \qty{0.106}{J/K} cho mỗi gam. (d) \qty{325}{kJ/kg} và \qty{1.19}{kJ/(kg.K)}.
+:::
+
+::: solution exr:ent-lab-run
+(a) Nước và bình nhả $1285{,}8 \times 12{,}625 = \qty{16.23}{kJ}$. Phần nước mới tan nhận $0{,}041 \times 4186 \times 17{,}0625 = \qty{2.93}{kJ}$. Còn lại \qty{13.30}{kJ}, đúng như trong bảng.
+
+(b) Nước đá khi tan: $13\,305/273{,}15 = \qty{+48.7}{J/K}$. Nước từ nó: $0{,}041 \times 4186 \ln(290{,}21/273{,}15) = \qty{+10.4}{J/K}$. Nước ấm và bình: $1285{,}8 \ln(290{,}21/302{,}84) = \qty{-54.8}{J/K}$.
+
+(c) Tổng là \qty{+4.4}{J/K}, tức \qty{0.106}{J/K} cho mỗi gam. Lần đo lớn hơn sinh ra $9{,}8/99 = \qty{0.099}{J/K}$ cho mỗi gam, gần như bằng thế. Nước của nó lúc đầu ấm hơn, nên sinh ra nhiều entropy hơn, nhưng lúc cuối lại lạnh hơn, nên sinh ra ít hơn.
+
+(d) $L = 13{,}305/0{,}041 = \qty{325}{kJ/kg}$, và $L/T = \qty{1.19}{kJ/(kg.K)}$. Cả hai đều thấp hơn giá trị tham khảo \qty{2.7}{\%}.
 :::

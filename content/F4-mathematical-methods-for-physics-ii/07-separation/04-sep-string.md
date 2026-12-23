@@ -14,7 +14,7 @@ The frequencies are whole multiples of $f_1 = c/(2L)$, the harmonics of M2, Chap
 
 ## The pluck as a sine series
 
-A pluck pulls the string aside at one point and lets it go from rest. The start is a triangle of height $h$ with its corner at $x = d$, and the velocity is zero, so all the $B_n$ vanish. The $A_n$ are the sine weights of the triangle, from @eq:sep-coefficients. The tent of @ex:sep-tent was the case $d = L/2$, and the same two integrations by parts give, for any $d$,
+A pluck pulls the string aside at one point and lets it go from rest. The start is a triangle of height $h$ with its corner at $x = d$, and the velocity is zero, so all the $B_n$ vanish. The $A_n$ are the sine weights of the triangle, from @eq:sep-coefficients. The tent of @ex:sep-tent was the case $d = L/2$, and the same integration by parts, on each side of the corner, gives for any $d$,
 $$ A_n = \frac{2hL^2}{n^2\pi^2\,d(L - d)}\,\sin\frac{n\pi d}{L} . $$ {#eq:sep-pluck}
 The string then moves as $u(x, t) = \sum A_n \sin(n\pi x/L)\cos\omega_n t$. Every mode with a node at the pluck has $\sin(n\pi d/L) = 0$, so it is missing. A pluck at the middle has no even modes, and a pluck at a fifth of the length has no fifth, tenth or fifteenth mode.
 

@@ -24,14 +24,18 @@ R. Clark Jones wrote his calculus in a series of eight papers from 1941 to 1956.
 Martin Schadt and Wolfgang Helfrich described the twisted nematic cell in 1971 [@schadt1971]. It needed only a few volts and almost no current, so a small battery could drive it. Watches and pocket calculators with such displays came in the 1970s, and the screens of laptops followed.
 :::
 
+::: note {for=history}
+François Arago found in 1809 that the light of the blue sky is polarized. Lord Rayleigh explained it in 1871 by the scattering of sunlight from particles much smaller than the wavelength, the model of @sec:pol-nature. Around 1815 David Brewster saw colours in strained glass between polarizers. Engineers later used such patterns in plastic models of bridges and machine parts to find where the stress is largest.
+:::
+
 ## Where it goes
 
-Chapter 6 derives the Fresnel equations and shows why the glare from a lake is horizontal: at Brewster's angle the reflection of one polarization vanishes. Later in this chapter, thin plates of crystal turn linear light into circular light, and the polarized light of the sky and of animals appears. E4 derives $n_\mathrm{o}$ and $n_\mathrm{e}$ from the dielectric tensor of a crystal. Q6 treats the polarization of a single photon as a state with two levels, written with the same vectors as @tbl:pol-jones-vectors.
+Chapter 6 derives the Fresnel equations and shows why the glare from a lake is horizontal: at Brewster's angle the reflection of one polarization vanishes. Chapter 13 explains why the sky of @sec:pol-nature is blue, and E4 derives its polarization from the field of a dipole. E4 derives $n_\mathrm{o}$ and $n_\mathrm{e}$ from the dielectric tensor of a crystal. Q6 treats the polarization of a single photon as a state with two levels, written with the same vectors as @tbl:pol-jones-vectors.
 
 ## Data
 
-The indices of calcite and quartz come from the Sellmeier formulas of Ghosh [@ghosh1999], $n^2 - 1 = C_1 + C_2\lambda^2/(\lambda^2 - C_3) + C_4\lambda^2/(\lambda^2 - C_5)$, with the coefficients as given by refractiveindex.info. The transmission of an HN38 sheet is that of its name. The value $T_2 = 0.001$ is assumed for green light, not measured. The degree of polarization of the clear sky comes from the all-sky images of Pust and Shaw [@pust2008].
+The indices of calcite and quartz come from the Sellmeier formulas of Ghosh [@ghosh1999], $n^2 - 1 = C_1 + C_2\lambda^2/(\lambda^2 - C_3) + C_4\lambda^2/(\lambda^2 - C_5)$, with the coefficients as given by refractiveindex.info. The transmission of an HN38 sheet is that of its name. The value $T_2 = 0.001$ is assumed for green light, not measured. The degree of polarization of the clear sky comes from the all-sky images of Pust and Shaw [@pust2008]. The readings of the lab (@tbl:pol-lab-readings) are simulated from @eq:pol-lab-model with the values given in @sec:pol-malus-lab, and nobody measured them. The colours of @fig:pol-colours are computed for a source with equal power at each wavelength. The value $\lvert\Delta n\rvert d = \qty{140}{nm}$ for one layer of tape in @exr:pol-tape-stair is assumed.
 
 ## Other books
 
-Hecht [@hecht2017, Chapter 8] treats polarization, polarizers, birefringence and retarders, and writes waves as $e^{i(kz - \omega t)}$. So his Jones vectors are the complex conjugates of those of this chapter, with the same names for the handedness. Pedrotti, Pedrotti and Pedrotti [@pedrotti2017, Chapters 14 and 15] give the Jones calculus and the production of polarized light.
+Hecht [@hecht2017, Chapter 8] treats polarization, polarizers, birefringence and retarders, and writes waves as $e^{i(kz - \omega t)}$. So his Jones vectors are the complex conjugates of those of this chapter, with the same names for the handedness. He also treats the polarization of the sky and the colours of stressed plastic. Pedrotti, Pedrotti and Pedrotti [@pedrotti2017, Chapters 14 and 15] give the Jones calculus and the production of polarized light.

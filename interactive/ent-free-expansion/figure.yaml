@@ -1,0 +1,78 @@
+# T1, chapter 8, fig:ent-free-expansion. One mole of an ideal gas at 300 K grows to r times its volume in a room at 300 K,
+# and gives out the share s of the largest work, R T ln r. The heat from the room is Q = W. The gas gains R ln r, the
+# room loses Q/T, the entropy made is (1 - s) R ln r, and the work lost is T times that. At s = 100 % the numbers are
+# those of panel (a) of the still picture, figs/T1/t1-08-free-expansion.py, and at s = 0 those of panel (b).
+inputs:
+  - key: r
+    label:
+      en: "Volume at the end, in units of the first volume"
+      vi: "Thể tích lúc cuối, so với thể tích đầu"
+    min: 1
+    max: 4
+    step: 0.1
+    start: 2
+  - key: s
+    label:
+      en: "Work done on the piston, in % of the largest possible"
+      vi: "Công đẩy pit-tông, tính bằng % của công lớn nhất có thể"
+    min: 0
+    max: 100
+    step: 5
+    start: 0
+readout:
+  - key: gas
+    label:
+      en: "Change of the entropy of the gas"
+      vi: "Độ biến thiên entropy của khí"
+    unit: "J/K"
+    digits: 2
+  - key: room
+    label:
+      en: "Change of the entropy of the room"
+      vi: "Độ biến thiên entropy của căn phòng"
+    unit: "J/K"
+    digits: 2
+  - key: made
+    label:
+      en: "Entropy made"
+      vi: "Entropy sinh ra"
+    unit: "J/K"
+    digits: 2
+  - key: work
+    label:
+      en: "Work that you get"
+      vi: "Công nhận được"
+    unit: "J"
+    digits: 0
+  - key: lost
+    label:
+      en: "Work that is lost"
+      vi: "Công bị mất"
+    unit: "J"
+    digits: 0
+say:
+  still:
+    en: "The volume does not change, so nothing happens. Give the gas more room."
+    vi: "Thể tích không đổi, nên không có gì xảy ra. Hãy cho khí thêm chỗ."
+  valve:
+    en: "The gas rushes through a valve and pushes nothing. The room does not change, and all the entropy that the gas gains is made. Now let it push."
+    vi: "Khí ùa qua van và không đẩy vật gì. Căn phòng không thay đổi, và toàn bộ entropy khí được thêm là entropy sinh ra. Bây giờ hãy cho nó đẩy pit-tông."
+  part:
+    en: "The gas gains as much as before, since its two end states are the same. The room pays for a part, and {made} J/K is made. That costs {lost} J of work."
+    vi: "Khí được thêm vẫn chừng ấy, vì trạng thái đầu và cuối vẫn thế. Căn phòng trả một phần, và {made} J/K sinh ra. Cái giá là {lost} J công."
+  slow:
+    en: "The piston moves slowly. The room loses what the gas gains, no entropy is made, and no work is lost."
+    vi: "Pit-tông dịch chuyển từ từ. Căn phòng mất đúng phần khí được thêm, không có entropy sinh ra và không mất chút công nào."
+checks:
+  # der:ent-lost-work and ex:ent-lost-work: 5.763 J/K and 1729 J
+  - in: {}
+    out: {gas: 5.763146321537762, room: 0, made: 5.763146321537762, work: 0, lost: 1728.9438964613287, say: valve}
+  - in: {s: 100}
+    out: {gas: 5.763146321537762, room: -5.763146321537762, made: 0, work: 1728.9438964613287, lost: 0, say: slow}
+  - in: {s: 50}
+    out: {room: -2.881573160768881, made: 2.881573160768881, work: 864.4719482306643, lost: 864.4719482306643, say: part}
+  # twice the doubling, twice the entropy
+  - in: {r: 4}
+    out: {gas: 11.526292643075524, made: 11.526292643075524, say: valve}
+  - in: {r: 1, s: 30}
+    out: {gas: 0, made: 0, say: still}

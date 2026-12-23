@@ -26,11 +26,11 @@ Thanh nhôm có một đầu ở \qty{0}{°C} và đầu kia ở \qty{100}{°C},
 
 ## Các đầu cách nhiệt
 
-Điều gì thay đổi khi một đầu được bọc xốp? Xốp không cho nhiệt đi qua, và theo định luật Fourier, không có thông lượng nghĩa là không có độ dốc, nên $\partial T/\partial x = 0$ ở đó, như trong @sec:pde-conditions. Khi cả hai đầu cách nhiệt, hình dạng của một mode cần $X'(0) = X'(L) = 0$. Hàm sin không thoả điều kiện thứ nhất, nhưng hàm côsin thoả cả hai:
+Điều gì thay đổi khi một đầu được bọc xốp? Xốp không cho nhiệt đi qua, và theo định luật Fourier, không có thông lượng nghĩa là không có độ dốc, nên $\partial T/\partial x = 0$ ở đó, như trong @sec:pde-conditions. Khi cả hai đầu cách nhiệt, hình dạng của một mode cần $X'(0) = X'(L) = 0$. Hàm sin không thoả điều kiện thứ nhất, nhưng hàm cosin thoả cả hai:
 $$ X_n(x) = \cos\frac{n\pi x}{L} , \qquad \lambda_n = D\left(\frac{n\pi}{L}\right)^2 , \qquad n = 0, 1, 2, \dots $$ {#eq:sep-cosine}
 Các tốc độ giống của các mode sin, nhưng giờ được phép có $n = 0$, và mode ấy là một hằng số với tốc độ bằng không (@fig:sep-cosine). Nó không bao giờ tắt, vì không có nhiệt nào rời thanh: nhiệt độ trung bình được giữ nguyên. Nghiệm là
 $$ T(x, t) = a_0 + \sum_{n=1}^{\infty} a_n \cos\frac{n\pi x}{L}\;e^{-\lambda_n t} , $$
-với $a_0$ là trung bình của trạng thái lúc đầu và $a_n = (2/L)\int_0^L f(x)\cos(n\pi x/L)\,\mathrm{d}x$, tìm được nhờ tính trực giao của các hàm côsin.
+với $a_0$ là trung bình của trạng thái lúc đầu và $a_n = (2/L)\int_0^L f(x)\cos(n\pi x/L)\,\mathrm{d}x$, tìm được nhờ tính trực giao của các hàm cosin.
 
 ::: figure fig:sep-cosine {fig=f4-07-cosine width=1}
 Các mode của một thanh có hai đầu cách nhiệt. (a) Các hình dạng $\cos(n\pi x/L)$ với $n = 0$, $1$ (màu nhấn), $2$ và $3$, hình nào cũng nằm ngang ở hai đầu, nơi không có nhiệt đi qua. (b) Lúc đầu nửa trái ở \qty{60}{°C} và nửa phải ở \qty{20}{°C} (nét đứt), cùng phân bố sau \qty{5}{s}, \qty{30}{s} (màu nhấn) và \qty{120}{s}. Nhiệt độ san bằng về giá trị trung bình, \qty{40}{°C}.
@@ -43,11 +43,11 @@ Thanh nhôm của @ex:sep-aluminium có nửa trái ở \qty{60}{°C} và nửa 
 
 *Lời giải.* Nhiệt độ cuối cùng là giá trị trung bình, $a_0 = \qty{40}{°C}$. Lúc đầu nửa trái ở $a_0 + \qty{20}{K}$ và nửa phải ở $a_0 - \qty{20}{K}$, nên
 $$ a_n = \frac{2}{L}\left(\int_0^{L/2} - \int_{L/2}^{L}\right) \qty{20}{K}\,\cos\frac{n\pi x}{L}\,\mathrm{d}x = \frac{\qty{80}{K}}{n\pi}\,\sin\frac{n\pi}{2} . $$
-Vậy $a_1 = \qty{25.465}{K}$, $a_2 = 0$ và $a_3 = \qty{-8.4883}{K}$. Mode thứ ba tắt nhanh gấp chín lần mode đầu, nên về cuối chỉ còn mode đầu. Tại $x = 0$ côsin bằng $1$, và điều kiện $\qty{25.465}{K}\times e^{-t/\tau_1} = \qty{1}{K}$ cho
+Vậy $a_1 = \qty{25.465}{K}$, $a_2 = 0$ và $a_3 = \qty{-8.4883}{K}$. Mode thứ ba tắt nhanh gấp chín lần mode đầu, nên về cuối chỉ còn mode đầu. Tại $x = 0$ cosin bằng $1$, và điều kiện $\qty{25.465}{K}\times e^{-t/\tau_1} = \qty{1}{K}$ cho
 $$ t = \tau_1 \ln 25.465 = \qty{93.145}{s}\times 3.2372 = \qty{301.5}{s} , $$
 khoảng năm phút. Cùng lúc ấy đầu phải tăng lên tới \qty{39}{°C}.
 
-*Kiểm tra.* Tại \qty{301.5}{s} mode thứ ba có thừa số $e^{-9 \times 3{,}2372} = 2\times10^{-13}$, nên bỏ nó đi là an toàn. Côsin đầu tắt với cùng tốc độ như sin đầu. Vậy một thanh cách nhiệt san bằng nhiệt độ nhanh đúng bằng một thanh nhúng nước đá nguội đi.
+*Kiểm tra.* Tại \qty{301.5}{s} mode thứ ba có thừa số $e^{-9 \times 3{,}2372} = 2\times10^{-13}$, nên bỏ nó đi là an toàn. Cosin đầu tắt với cùng tốc độ như sin đầu. Vậy một thanh cách nhiệt san bằng nhiệt độ nhanh đúng bằng một thanh nhúng nước đá nguội đi.
 :::
 
 ## Mode chậm nhất

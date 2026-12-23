@@ -1,0 +1,12 @@
+key: gillessen2017
+type: article
+authors: [S. Gillessen, P. M. Plewa, F. Eisenhauer, R. Sari, I. Waisberg, M. Habibi, others]
+title: "An Update on Monitoring Stellar Orbits in the Galactic Center"
+journal: Astrophysical Journal
+volume: 837
+year: 2017
+pages: "30"
+doi: 10.3847/1538-4357/aa5c41
+url: https://arxiv.org/abs/1611.09144
+open: true
+note: "25 years of positions and radial velocities of the S-stars from the NTT and the VLT, with the orbits of 40 stars; S2 has P = 16.00 yr, a = 0.1255 arcsec and e = 0.884, and a fit of 17 stars gives 4.28 million suns at R0 = 8.32 kpc. Its tables are VizieR J/ApJ/837/30, used in data/A1/gravity-s2."

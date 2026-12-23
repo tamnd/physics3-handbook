@@ -97,13 +97,13 @@ reviewed_by: ""
 :::
 
 ::: answer exr:sep-orthogonality
-(a) $0$. (b) Cùng quy tắc tích ấy cho cả ba trường hợp. (c) $2L/(3\pi) = 0{,}212L$. Trên nửa thanh các hàm côsin không còn chạy hết những chu kì trọn vẹn.
+(a) $0$. (b) Cùng quy tắc tích ấy cho cả ba trường hợp. (c) $2L/(3\pi) = 0{,}212L$. Trên nửa thanh các hàm cosin không còn chạy hết những chu kì trọn vẹn.
 :::
 
 ::: solution exr:sep-orthogonality
-(a) $\sin a\sin b = \tfrac{1}{2}[\cos(a - b) - \cos(a + b)]$ biến tích phân thành $\tfrac{1}{2}\int_0^L [\cos(\pi x/L) - \cos(3\pi x/L)]\,\mathrm{d}x$. Mỗi hàm côsin chạy hết những nửa chu kì trọn vẹn và kết thúc ở $\sin\pi = \sin 3\pi = 0$, nên tích phân bằng $0$.
+(a) $\sin a\sin b = \tfrac{1}{2}[\cos(a - b) - \cos(a + b)]$ biến tích phân thành $\tfrac{1}{2}\int_0^L [\cos(\pi x/L) - \cos(3\pi x/L)]\,\mathrm{d}x$. Mỗi hàm cosin chạy hết những nửa chu kì trọn vẹn và kết thúc ở $\sin\pi = \sin 3\pi = 0$, nên tích phân bằng $0$.
 
-(b) $\cos a\cos b = \tfrac{1}{2}[\cos(a - b) + \cos(a + b)]$. Với $m \ne n$, tích phân của cả hai hàm côsin trên thanh đều bằng không. Với $m = n \ge 1$, hàm thứ nhất bằng $1$ và cho $L/2$, còn hàm thứ hai cho $0$. Với $m = n = 0$, hàm dưới dấu tích phân bằng $1$ và tích phân bằng $L$.
+(b) $\cos a\cos b = \tfrac{1}{2}[\cos(a - b) + \cos(a + b)]$. Với $m \ne n$, tích phân của cả hai hàm cosin trên thanh đều bằng không. Với $m = n \ge 1$, hàm thứ nhất bằng $1$ và cho $L/2$, còn hàm thứ hai cho $0$. Với $m = n = 0$, hàm dưới dấu tích phân bằng $1$ và tích phân bằng $L$.
 
 (c) $\tfrac{1}{2}\int_0^{L/2}[\cos(\pi x/L) - \cos(3\pi x/L)]\,\mathrm{d}x = \tfrac{1}{2}\bigl[\tfrac{L}{\pi}\sin\tfrac{\pi}{2} - \tfrac{L}{3\pi}\sin\tfrac{3\pi}{2}\bigr] = \tfrac{1}{2}\bigl(\tfrac{L}{\pi} + \tfrac{L}{3\pi}\bigr) = \dfrac{2L}{3\pi} = 0{,}212L$. Tính trực giao cần cả đoạn mà trên đó các mode thoả điều kiện ở hai đầu. Trên nửa thanh, phần diện tích trên và dưới trục không còn triệt tiêu nhau.
 :::
@@ -151,17 +151,17 @@ reviewed_by: ""
 :::
 
 ::: answer exr:sep-ends-cosine
-(a) $a_1$ tới $a_5$ là \qty{9.0032}{K}, \qty{6.3662}{K}, \qty{3.0011}{K}, $0$ và \qty{-1.8006}{K}. (b) Đầu xa: \qty{10.747}{°C}, \qty{12.554}{°C} và \qty{14.641}{°C}. Đầu gần: \qty{20.221}{°C}, \qty{17.519}{°C} và \qty{15.359}{°C}. (c) Sau \qty{269.26}{s}. (d) Hàm côsin thứ tư chạy hết nửa chu kì trên một phần tư nóng, nơi các phần diện tích của nó triệt tiêu nhau.
+(a) $a_1$ tới $a_5$ là \qty{9.0032}{K}, \qty{6.3662}{K}, \qty{3.0011}{K}, $0$ và \qty{-1.8006}{K}. (b) Đầu xa: \qty{10.747}{°C}, \qty{12.554}{°C} và \qty{14.641}{°C}. Đầu gần: \qty{20.221}{°C}, \qty{17.519}{°C} và \qty{15.359}{°C}. (c) Sau \qty{269.26}{s}. (d) Hàm cosin thứ tư chạy hết nửa chu kì trên một phần tư nóng, nơi các phần diện tích của nó triệt tiêu nhau.
 :::
 
 ::: solution exr:sep-ends-cosine
-(a) Giá trị trung bình là $a_0 = \qty{10}{°C} + \tfrac{1}{4}\times\qty{20}{K} = \qty{15}{°C}$. Trạng thái lúc đầu là \qty{10}{°C} cộng \qty{20}{K} trên một phần tư thứ nhất. Hằng số không có trọng số côsin nào, nên $a_n = \dfrac{2}{L}\displaystyle\int_0^{L/4} \qty{20}{K}\,\cos\frac{n\pi x}{L}\,\mathrm{d}x = \frac{\qty{40}{K}}{n\pi}\,\sin\frac{n\pi}{4}$. Từ đó $a_1 = \qty{9.0032}{K}$, $a_2 = \qty{6.3662}{K}$, $a_3 = \qty{3.0011}{K}$, $a_4 = 0$ và $a_5 = \qty{-1.8006}{K}$.
+(a) Giá trị trung bình là $a_0 = \qty{10}{°C} + \tfrac{1}{4}\times\qty{20}{K} = \qty{15}{°C}$. Trạng thái lúc đầu là \qty{10}{°C} cộng \qty{20}{K} trên một phần tư thứ nhất. Hằng số không có trọng số cosin nào, nên $a_n = \dfrac{2}{L}\displaystyle\int_0^{L/4} \qty{20}{K}\,\cos\frac{n\pi x}{L}\,\mathrm{d}x = \frac{\qty{40}{K}}{n\pi}\,\sin\frac{n\pi}{4}$. Từ đó $a_1 = \qty{9.0032}{K}$, $a_2 = \qty{6.3662}{K}$, $a_3 = \qty{3.0011}{K}$, $a_4 = 0$ và $a_5 = \qty{-1.8006}{K}$.
 
-(b) Tại $x = L$ các hàm côsin bằng $(-1)^n$, còn tại $x = 0$ chúng bằng $1$. Với $\tau_n = \tau_1/n^2$ và 400 số hạng, đầu xa chỉ \qty{10.747}{°C} sau \qty{60}{s}, \qty{12.554}{°C} sau \qty{120}{s} và \qty{14.641}{°C} sau \qty{300}{s}. Đầu gần chỉ \qty{20.221}{°C}, \qty{17.519}{°C} và \qty{15.359}{°C}. Hai đầu tiến về \qty{15}{°C} từ hai phía.
+(b) Tại $x = L$ các hàm cosin bằng $(-1)^n$, còn tại $x = 0$ chúng bằng $1$. Với $\tau_n = \tau_1/n^2$ và 400 số hạng, đầu xa chỉ \qty{10.747}{°C} sau \qty{60}{s}, \qty{12.554}{°C} sau \qty{120}{s} và \qty{14.641}{°C} sau \qty{300}{s}. Đầu gần chỉ \qty{20.221}{°C}, \qty{17.519}{°C} và \qty{15.359}{°C}. Hai đầu tiến về \qty{15}{°C} từ hai phía.
 
 (c) Về sau, đầu xa ở $\qty{15}{°C} - \qty{9.0032}{K}\,e^{-t/\tau_1}$. Khoảng cách bằng \qty{0.5}{K} tại $t = \tau_1\ln(9{,}0032/0{,}5) = \qty{93.145}{s}\times2{,}89072 = \qty{269.26}{s}$. Chuỗi đầy đủ cho \qty{14.5003}{°C} tại \qty{269.3}{s}, nên các mode khác đã mất.
 
-(d) $\sin(4\pi/4) = \sin\pi = 0$. Hàm côsin thứ tư chạy hết nửa chu kì trên một phần tư nóng, từ $1$ xuống $-1$, nên độ chồng của nó với phần nóng bằng không.
+(d) $\sin(4\pi/4) = \sin\pi = 0$. Hàm cosin thứ tư chạy hết nửa chu kì trên một phần tư nóng, từ $1$ xuống $-1$, nên độ chồng của nó với phần nóng bằng không.
 :::
 
 ::: answer exr:sep-sensors

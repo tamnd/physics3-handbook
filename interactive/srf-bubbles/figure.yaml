@@ -1,0 +1,55 @@
+# B1, chapter 8, fig:srf-two-bubbles. Two soap bubbles on the ends of one tube with a tap in the middle. The reader
+# sets the two radii. The pressure in each bubble is above the air outside by dp = 4 gamma/R (eq:srf-bubble), with
+# gamma = 0.0370 N/m for soap water, the value of the caption. The arrow points from the higher pressure to the
+# lower one: when the tap opens, the smaller bubble empties into the larger. At the start values, 1 cm and 2 cm, it
+# is the "before" panel of the still picture figs/B1/b1-08-two-bubbles.py.
+inputs:
+  - key: r1
+    label:
+      en: "Radius of the left bubble, <var>R</var><sub>1</sub> (cm)"
+      vi: "Bán kính bong bóng bên trái, <var>R</var><sub>1</sub> (cm)"
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 1
+  - key: r2
+    label:
+      en: "Radius of the right bubble, <var>R</var><sub>2</sub> (cm)"
+      vi: "Bán kính bong bóng bên phải, <var>R</var><sub>2</sub> (cm)"
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 2
+readout:
+  - key: p1
+    label: "Δ<var>p</var><sub>1</sub>"
+    unit: "Pa"
+    digits: 1
+  - key: p2
+    label: "Δ<var>p</var><sub>2</sub>"
+    unit: "Pa"
+    digits: 1
+  - key: dp
+    label:
+      en: "difference of pressure"
+      vi: "hiệu áp suất"
+    unit: "Pa"
+    digits: 1
+say:
+  left:
+    en: "The left bubble is smaller, so its pressure is higher by {dp} Pa. Air flows from it into the right bubble, and the small bubble keeps shrinking."
+    vi: "Bong bóng bên trái nhỏ hơn, nên áp suất trong nó cao hơn {dp} Pa. Không khí chảy từ nó sang bong bóng bên phải, và bong bóng nhỏ cứ co lại."
+  right:
+    en: "The right bubble is smaller, so its pressure is higher by {dp} Pa. Air flows from it into the left bubble, and the small bubble keeps shrinking."
+    vi: "Bong bóng bên phải nhỏ hơn, nên áp suất trong nó cao hơn {dp} Pa. Không khí chảy từ nó sang bong bóng bên trái, và bong bóng nhỏ cứ co lại."
+  equal:
+    en: "The two bubbles have the same radius and the same pressure, so no air flows. A small push upsets this: the bubble that loses air gets a higher pressure and empties."
+    vi: "Hai bong bóng có cùng bán kính và cùng áp suất, nên không khí không chảy. Một cú đẩy nhỏ phá vỡ điều này: bong bóng mất khí có áp suất cao hơn và xẹp hẳn."
+# The caption of fig:srf-two-bubbles and ex:srf-drop-bubble: 4 x 0.0370/0.01 = 14.8 Pa at 1 cm, and 7.4 Pa at 2 cm.
+checks:
+  - in: {r1: 1, r2: 2}
+    out: {p1: 14.799999999999999, p2: 7.3999999999999995, dp: 7.3999999999999995, say: left}
+  - in: {r1: 2, r2: 1}
+    out: {p1: 7.3999999999999995, p2: 14.799999999999999, say: right}
+  - in: {r1: 1.5, r2: 1.5}
+    out: {say: equal}

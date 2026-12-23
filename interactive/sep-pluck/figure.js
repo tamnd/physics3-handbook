@@ -50,7 +50,7 @@ phbFigure("sep-pluck", (function () {
       out.push('<circle class="dot" cx="' + f(AX0) + '" cy="' + f(AY) + '" r="2.5"/>');
       out.push('<circle class="dot" cx="' + f(AX1) + '" cy="' + f(AY) + '" r="2.5"/>');
       out.push(tx("lab", xc, AY + 15, it("d")), tx("lab", AX1, AY + 15, it("L")));
-      out.push(tx("lab a", (AX0 + AX1) / 2, AY + 40, it("d") + "/" + it("L") + " = " + tr.num(d, 2)));
+      out.push(tx("num a", (AX0 + AX1) / 2, AY + 40, it("d") + "/" + it("L") + " = " + tr.num(d, 2)));
       // (b) the shares
       [20, 40, 60, 80, 100].forEach(function (q) {
         out.push(ln("grid", QX(0.3), QY(q), QX(NM + 0.7), QY(q)), tx("num", QX(0.3) - 4, QY(q) + 3.5, String(q), "end"));
@@ -65,7 +65,7 @@ phbFigure("sep-pluck", (function () {
         if (n === 1 || n % 2 === 0) { out.push(tx("num", QX(n), BB + 13, String(n))); }
       }
       out.push(tx("lab", QX(NM + 0.7), BB + 27, it("n"), "end"));
-      out.push(tx("lab", QX(0.3) + 6, BT - 6, it("E") + '<tspan class="sub" dy="3">' + it("n") + '</tspan><tspan dy="-3">/' +
+      out.push(tx("num", QX(0.3) + 6, BT - 6, it("E") + '<tspan class="sub" dy="3">' + it("n") + '</tspan><tspan dy="-3">/' +
         it("E") + " (%)</tspan>", "start"));
       out.push(tx("lab", 8, 14, "(a)", "start"), tx("lab", BX0 - 40, 14, "(b)", "start"));
       return out.join("");

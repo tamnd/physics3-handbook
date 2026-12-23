@@ -26,7 +26,7 @@ Hermann von Helmholtz giải thích âm sắc của một nốt nhạc bằng đ
 
 ## Đi tiếp đến đâu
 
-Chương này tách phương trình truyền nhiệt và phương trình sóng trên một đoạn thành các mode, rồi khớp trạng thái lúc đầu bằng chuỗi sin hay chuỗi côsin. Các bước ấy dùng được cho tấm phẳng và mặt trống, nơi các mode là tích các hàm sin theo hai hướng. Chương 8 cho thấy vì sao các mode luôn trực giao: chúng là nghiệm của một bài toán Sturm-Liouville. Trên mặt cầu, cùng phép tách ấy cho các đa thức Legendre và các hàm điều hoà cầu của Chương 9. Trên đĩa tròn, nó cho các hàm Bessel của Chương 10. Ở Q1, các mode của hạt trong hộp chính là các hàm sin của chương này. Các mức năng lượng ở đó tăng theo $n^2$, như các tốc độ trên thanh. Ở T1, mode chậm nhất quyết định thời gian một vật cần để đạt tới nhiệt độ của môi trường xung quanh.
+Chương này tách phương trình truyền nhiệt và phương trình sóng trên một đoạn thành các mode, rồi khớp trạng thái lúc đầu bằng chuỗi sin hay chuỗi cosin. Các bước ấy dùng được cho tấm phẳng và mặt trống, nơi các mode là tích các hàm sin theo hai hướng. Chương 8 cho thấy vì sao các mode luôn trực giao: chúng là nghiệm của một bài toán Sturm-Liouville. Trên mặt cầu, cùng phép tách ấy cho các đa thức Legendre và các hàm điều hoà cầu của Chương 9. Trên đĩa tròn, nó cho các hàm Bessel của Chương 10. Ở Q1, các mode của hạt trong hộp chính là các hàm sin của chương này. Các mức năng lượng ở đó tăng theo $n^2$, như các tốc độ trên thanh. Ở T1, mode chậm nhất quyết định thời gian một vật cần để đạt tới nhiệt độ của môi trường xung quanh.
 
 ## Dữ liệu
 
