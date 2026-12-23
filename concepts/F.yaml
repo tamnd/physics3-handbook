@@ -1094,14 +1094,16 @@
 - id: mode-decay-rate
   term:
     en: decay rate of a mode
+    vi: tốc độ tắt dần của mode
   forms:
     en: [decay rates of the modes]
-  home: F4/07-separation
+  home: F4/07-separation/01-sep-modes
   prerequisites: [mode-shape]
 - id: steady-plus-transient
   term:
     en: steady state plus transient
-  home: F4/07-separation
+    vi: trạng thái dừng cộng phần quá độ
+  home: F4/07-separation/03-sep-ends
   prerequisites: [mode-decay-rate]
 - id: weighted-orthogonality
   term:

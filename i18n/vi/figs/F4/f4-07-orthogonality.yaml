@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-07-orthogonality.py in Vietnamese.
+'(a)~modes 1 and 2': '(a)~mode 1 và mode 2'
+'(b)~modes 2 and 3': '(b)~mode 2 và mode 3'
+'(c)~mode 2 squared': '(c)~bình phương mode 2'
+'Three plots of products of sine modes along a rod of length L, with the area between curve and axis shaded. (a) The product of modes 1 and 2 (highlighted) is a hump above the axis followed by an equal dip below. (b) The product of modes 2 and 3 has several humps and dips with equal shaded areas above and below. (c) Mode 2 squared is two humps that never go below the axis; they fill half of a dashed box of height 1.': 'Ba đồ thị tích của các mode sin dọc một thanh dài L, phần diện tích giữa đường cong và trục được tô. (a) Tích của mode 1 và mode 2 (tô màu) là một chỗ lồi trên trục rồi một chỗ lõm bằng nó ở dưới. (b) Tích của mode 2 và mode 3 có vài chỗ lồi và chỗ lõm, với diện tích tô ở trên và ở dưới bằng nhau. (c) Bình phương của mode 2 là hai chỗ lồi không bao giờ xuống dưới trục; chúng lấp đầy một nửa khung nét đứt cao 1.'
