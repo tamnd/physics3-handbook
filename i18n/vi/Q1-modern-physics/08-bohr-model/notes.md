@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/08-bohr-model/notes.md
-source_hash: "7f25a5f1"
+source_hash: "69ec27b1"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,7 +51,8 @@ Krane dẫn ra mẫu nguyên tử Bohr ở mức của chương này, cùng các
 - Khối lượng rút gọn đã dự đoán vị trí các vạch của đơteri trước khi Urey thấy chúng. Một dự đoán đi trước có đáng giá hơn một phép khớp làm sau không?
 - Tâm của cấu trúc tinh tế khớp với các vạch đo được, nhưng các mức NIST đã được khớp với các vạch đo. Khi nào sự trùng khớp là phép thử một lí thuyết, và khi nào nó chỉ cho thấy các con số nhất quán?
 - Mẫu Bohr đúng tốt với hiđrô muon và kém với heli. Điều gì làm một hệ giống hiđrô?
+- Kirchhoff thấy các vạch D tối trước một ngọn đèn sáng và sáng trên nền tối. Làm sao cùng một chất khí vừa phát ra vừa lấy đi cùng một thứ ánh sáng?
 
 ## Đi tiếp đến đâu
 
-Ba mục đầu xếp các vạch của hiđrô thành dãy và viết chúng thành hiệu của các số hạng. Mẫu Bohr biến các số hạng thành các mức năng lượng và tính hằng số Rydberg từ $m_\mathrm{e}$, $e$, $\varepsilon_0$, $h$ và $c$. Khi hạt nhân cũng chuyển động, mỗi nguyên tử có hằng số riêng và hiđrô nặng xuất hiện. Khi đó bốn vạch nhìn thấy khớp với NIST trong phạm vi một đơn vị của chữ số thứ năm. Phần còn dư là cấu trúc tinh tế, một tỉ lệ cỡ $\alpha^2$. Mẫu thất bại với hai electron và với mômen động lượng của trạng thái cơ bản. Các mục tiếp theo tìm lại chính những vạch ấy trong Mặt Trời và trong ngọn lửa, và bài thực hành đo chúng. Tập Q2 thay các quỹ đạo bằng sóng của phương trình Schrödinger và giữ nguyên các năng lượng của Bohr.
+Ba mục đầu xếp các vạch của hiđrô thành dãy và viết chúng thành hiệu của các số hạng. Mẫu Bohr biến các số hạng thành các mức năng lượng và tính hằng số Rydberg từ $m_\mathrm{e}$, $e$, $\varepsilon_0$, $h$ và $c$. Khi hạt nhân cũng chuyển động, mỗi nguyên tử có hằng số riêng và hiđrô nặng xuất hiện. Khi đó bốn vạch nhìn thấy khớp với NIST trong phạm vi một đơn vị của chữ số thứ năm. Phần còn dư là cấu trúc tinh tế, một tỉ lệ cỡ $\alpha^2$. Mẫu thất bại với hai electron và với mômen động lượng của trạng thái cơ bản. Cũng những mức ấy giải thích vì sao Mặt Trời có vạch tối ở đúng chỗ ngọn lửa có vạch sáng, và độ hụt lượng tử đưa chúng sang natri. Với chiếc điện thoại, bạn đã đo các vạch trong ánh nắng và trong ngọn lửa có muối. Vạch D sáng và vạch D tối nằm cùng một chỗ. Tập Q2 thay các quỹ đạo bằng sóng của phương trình Schrödinger và giữ nguyên các năng lượng của Bohr.
