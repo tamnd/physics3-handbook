@@ -262,6 +262,27 @@ BL_Z = (1, 2, 3, 5, 10)
 BL_P = (0.42, 0.22, 0.14, 0.078, 0.029)
 BL_NORMAL = tuple(math.erfc(z / math.sqrt(2)) for z in BL_Z)
 
+# the speed of light from 1874 to 1958 (fig:sys-light), from the main series of light-speed-history with a stated
+# uncertainty. Birge's probable errors become standard uncertainties by 1/0.6745; the post-war uncertainties are
+# drawn as printed, since the sources mostly do not say what kind they are
+PE = 0.6745
+
+
+def _ls_rows(name):
+    with open(os.path.join(_DATA, "light-speed-history", "extract", name), newline="", encoding="utf-8") as fh:
+        return list(csv.DictReader(fh))
+
+
+LS_ROWS = [r for r in _ls_rows("measurements.csv")
+           if r["main_series"] == "1" and r["uncertainty_km_s"] and 1874 <= float(r["year"]) <= 1958]
+LS_PTS = [(float(r["year"]), float(r["value_km_s"]) - C_KMS,
+           float(r["uncertainty_km_s"]) / (PE if r["uncertainty_kind"] == "probable error" else 1.0),
+           r["id"]) for r in LS_ROWS]
+LS_BIRGE = [p for p in LS_PTS if p[3].startswith("birge-")]
+LS_LATE = [p for p in LS_PTS if p[0] >= 1947]
+LS_CLUSTER = [p for p in LS_BIRGE if 1932 <= p[0] <= 1940]          # four results from 1932 to 1940
+LS_REC = {r["id"]: r for r in _ls_rows("recommended.csv")}
+
 
 # ---- drawing ----
 def numline(c, f, ticks, name, y=0.0, fmt=None):
