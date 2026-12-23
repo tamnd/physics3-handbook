@@ -27,7 +27,7 @@ The refractive index of standard air by @eq:bhr-edlen. (a) $n_\mathrm{air} - 1$ 
 ::: example ex:bhr-halpha-air (H-alpha in air from its vacuum value)
 Convert the computed H-alpha, $\lambda_\mathrm{vac} = \qty{656.4696}{nm}$, to air.
 
-The wave number is $\sigma = 1/(\qty{0.6564696}{\micro m}) = \qty{1.523299}{\micro m^{-1}}$, so $\sigma^2 = \qty{2.32044}{\micro m^{-2}}$. Then @eq:bhr-edlen gives $(n_\mathrm{air} - 1) \times 10^8 = 8342.13 + 18844.15 + 437.31 = 27623.6$. So $n_\mathrm{air} = 1.000276236$, and $\lambda_\mathrm{air} = \qty{656.4696}{nm}/n_\mathrm{air} = \qty{656.2883}{nm}$. The air shortens the line by $\qty{0.1813}{nm}$, in the fourth figure. At $\qty{20}{°C}$ the index is lower, and the line would be longer by about $\qty{0.003}{nm}$. Tables use standard air for this reason.
+The wave number is $\sigma = 1/(\qty{0.6564696}{\micro m}) = \qty{1.523300}{\micro m^{-1}}$, so $\sigma^2 = \qty{2.32044}{\micro m^{-2}}$. Then @eq:bhr-edlen gives $(n_\mathrm{air} - 1) \times 10^8 = 8342.13 + 18844.15 + 437.31 = 27623.6$. So $n_\mathrm{air} = 1.000276236$, and $\lambda_\mathrm{air} = \qty{656.4696}{nm}/n_\mathrm{air} = \qty{656.2883}{nm}$. The air shortens the line by $\qty{0.1813}{nm}$, in the fourth figure. At $\qty{20}{°C}$ the index is lower, and the line would be longer by about $\qty{0.003}{nm}$. Tables use standard air for this reason.
 :::
 
 ## The comparison

@@ -1,7 +1,7 @@
 ---
 title: "Cột mốc: các vạch Balmer so với NIST"
 source: content/Q1-modern-physics/08-bohr-model/05-bhr-milestone.md
-source_hash: "8bead1fd"
+source_hash: "1248267d"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Chiết suất của không khí chuẩn theo @eq:bhr-edlen. (a) $n_\mathrm{air}
 ::: example ex:bhr-halpha-air (H-alpha trong không khí từ giá trị trong chân không)
 Chuyển H-alpha tính được, $\lambda_\mathrm{vac} = \qty{656.4696}{nm}$, sang không khí.
 
-Số sóng là $\sigma = 1/(\qty{0.6564696}{\micro m}) = \qty{1.523299}{\micro m^{-1}}$, nên $\sigma^2 = \qty{2.32044}{\micro m^{-2}}$. Khi đó @eq:bhr-edlen cho $(n_\mathrm{air} - 1) \times 10^8 = 8342{,}13 + 18844{,}15 + 437{,}31 = 27623{,}6$. Vậy $n_\mathrm{air} = 1{,}000276236$, và $\lambda_\mathrm{air} = \qty{656.4696}{nm}/n_\mathrm{air} = \qty{656.2883}{nm}$. Không khí làm vạch ngắn đi $\qty{0.1813}{nm}$, ở chữ số thứ tư. Ở $\qty{20}{°C}$ chiết suất thấp hơn, và vạch sẽ dài hơn khoảng $\qty{0.003}{nm}$. Vì lí do này các bảng dùng không khí chuẩn.
+Số sóng là $\sigma = 1/(\qty{0.6564696}{\micro m}) = \qty{1.523300}{\micro m^{-1}}$, nên $\sigma^2 = \qty{2.32044}{\micro m^{-2}}$. Khi đó @eq:bhr-edlen cho $(n_\mathrm{air} - 1) \times 10^8 = 8342{,}13 + 18844{,}15 + 437{,}31 = 27623{,}6$. Vậy $n_\mathrm{air} = 1{,}000276236$, và $\lambda_\mathrm{air} = \qty{656.4696}{nm}/n_\mathrm{air} = \qty{656.2883}{nm}$. Không khí làm vạch ngắn đi $\qty{0.1813}{nm}$, ở chữ số thứ tư. Ở $\qty{20}{°C}$ chiết suất thấp hơn, và vạch sẽ dài hơn khoảng $\qty{0.003}{nm}$. Vì lí do này các bảng dùng không khí chuẩn.
 :::
 
 ## Phép so sánh

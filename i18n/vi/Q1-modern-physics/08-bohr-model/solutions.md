@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/08-bohr-model/solutions.md
-source_hash: "59bed301"
+source_hash: "be020701"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,7 +34,7 @@ reviewed_by: ""
 
 ::: answer chk:bhr-milestone
 1. Với $n = 4$, @eq:bhr-balmer-vac cho $\lambda_\mathrm{vac} = 16/(3R_\mathrm{H}) = \qty{486.2738}{nm}$.
-2. Trong không khí, bước sóng là $\qty{486.2738}{nm}/1{,}000279 = \qty{486.1381}{nm}$. Công thức Edlén cho $\qty{486.1380}{nm}$, vì khi lấy thêm chữ số, chiết suất là $1{,}0002793$.
+2. Trong không khí, bước sóng là $\qty{486.2738}{nm}/1{,}000279 = \qty{486.1382}{nm}$. Công thức Edlén cho $\qty{486.1380}{nm}$, vì khi lấy thêm chữ số, chiết suất là $1{,}0002793$.
 3. Mẫu bỏ qua cấu trúc tinh tế. Cấu trúc này dời tâm của mỗi vạch về phía bước sóng ngắn, từ 10 đến 13 phần triệu. Vì thế mỗi vạch của Bohr tính ra dài quá cỡ chừng ấy.
 :::
 
@@ -223,7 +223,7 @@ Thừa số đầu bằng $\qty{27.211}{eV}$, và $r_\mathrm{p}/a_0 = 1{,}590 \t
 :::
 
 ::: solution exr:bhr-chi-square
-(a) Với các vạch của Bohr, bốn số hạng là $(14{,}19/4{,}57)^2 = 9{,}64$, $(6{,}14/10{,}29)^2 = 0{,}36$, $(8{,}74/1{,}38)^2 = 39{,}98$ và $(10{,}59/1{,}46)^2 = 52{,}43$. Tổng của chúng là 102,4. Với tâm của cấu trúc tinh tế, các độ lệch là 0,80; $-5{,}15$; $-1{,}97$ và 0,15 phần triệu. Các số hạng là 0,03; 0,25; 2,03 và 0,01, và tổng là 2,33. (b) Với $x = 102{,}4$, xác suất là $e^{-51{,}2} \times 52{,}2 = 3 \times 10^{-21}$. Vậy các độ lệch của các vạch Bohr không phải do ngẫu nhiên: mẫu thiếu một điều gì đó. Với $x = 2{,}33$, xác suất là 0,68, một giá trị bình thường. Khi đã tính cấu trúc tinh tế, bốn vạch khớp với dữ liệu trong phạm vi độ bất định của chúng.
+(a) Với các vạch của Bohr, bốn số hạng là $(14{,}194/4{,}5712)^2 = 9{,}64$, $(6{,}142/10{,}2852)^2 = 0{,}36$, $(8{,}738/1{,}3823)^2 = 39{,}96$ và $(10{,}593/1{,}4628)^2 = 52{,}44$. Tổng của chúng là 102,4. Với tâm của cấu trúc tinh tế, các độ lệch là 0,80; $-5{,}15$; $-1{,}97$ và 0,15 phần triệu. Các số hạng là 0,03; 0,25; 2,03 và 0,01, và tổng là 2,33. (b) Với $x = 102{,}4$, xác suất là $e^{-51{,}2} \times 52{,}2 = 3 \times 10^{-21}$. Vậy các độ lệch của các vạch Bohr không phải do ngẫu nhiên: mẫu thiếu một điều gì đó. Với $x = 2{,}33$, xác suất là 0,68, một giá trị bình thường. Khi đã tính cấu trúc tinh tế, bốn vạch khớp với dữ liệu trong phạm vi độ bất định của chúng.
 :::
 
 ::: answer exr:bhr-moseley-iron

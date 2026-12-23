@@ -1,4 +1,5 @@
 # The labels of figs/Q1/q1-08-pickering.py in Vietnamese.
+'$\lambda_\mathrm{air}\ (\mathrm{nm})$': '$\lambda_\mathrm{air}\ (\mathrm{nm})$'
 'hydrogen': 'hiđrô'
 'ionized helium': 'heli ion hoá'
 'Two rows of vertical lines on one wavelength axis from 400 nm to 700 nm in air. The upper row, labelled hydrogen, has lines at 656.3, 486.1, 434.1 and 410.2 nm. The lower row, labelled ionized helium, has lines at 656.0, 541.2, 485.9, 454.2, 433.9, 420.0 and 410.0 nm. Every second line of the lower row sits just left of a line of the upper row, and the others fall between them.': 'Hai hàng vạch thẳng đứng trên cùng một trục bước sóng trong không khí, từ 400 nm đến 700 nm. Hàng trên ghi hiđrô, có các vạch ở 656,3, 486,1, 434,1 và 410,2 nm. Hàng dưới ghi heli ion hoá, có các vạch ở 656,0, 541,2, 485,9, 454,2, 433,9, 420,0 và 410,0 nm. Cứ cách một vạch thì một vạch của hàng dưới nằm sát bên trái một vạch của hàng trên, các vạch còn lại rơi vào giữa.'

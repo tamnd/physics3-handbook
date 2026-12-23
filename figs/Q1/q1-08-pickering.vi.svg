@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="354.17pt" height="90.57pt" viewBox="0 0 354.17 90.57">
 <!-- figure q1-08-pickering from figs/Q1/q1-08-pickering.py, function pickering; fig:bhr-pickering -->
-<metadata id="m3-figure">{"name": "q1-08-pickering", "source": "figs/Q1/q1-08-pickering.py", "function": "pickering", "labels": ["fig:bhr-pickering"], "sha256": "e285bff1d1017d34b2e82e97191402474bf022e1fa35ec1f5ee9369b69c6f1d8", "sidecar": "4ecb674723f3df7a50c6d1d8f47708e00fe231fd49e054c100dfb5821e9ff126", "alt": "Two rows of vertical lines on one wavelength axis from 400 nm to 700 nm in air. The upper row, labelled hydrogen, has lines at 656.3, 486.1, 434.1 and 410.2 nm. The lower row, labelled ionized helium, has lines at 656.0, 541.2, 485.9, 454.2, 433.9, 420.0 and 410.0 nm. Every second line of the lower row sits just left of a line of the upper row, and the others fall between them."}</metadata>
+<metadata id="m3-figure">{"name": "q1-08-pickering", "source": "figs/Q1/q1-08-pickering.py", "function": "pickering", "labels": ["fig:bhr-pickering"], "sha256": "e285bff1d1017d34b2e82e97191402474bf022e1fa35ec1f5ee9369b69c6f1d8", "sidecar": "4dd599de76e2cd48cd1fc4a4dab0cc652a66d1f2bdad0aac7dd79ba606122f92", "alt": "Two rows of vertical lines on one wavelength axis from 400 nm to 700 nm in air. The upper row, labelled hydrogen, has lines at 656.3, 486.1, 434.1 and 410.2 nm. The lower row, labelled ionized helium, has lines at 656.0, 541.2, 485.9, 454.2, 433.9, 420.0 and 410.0 nm. Every second line of the lower row sits just left of a line of the upper row, and the others fall between them."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

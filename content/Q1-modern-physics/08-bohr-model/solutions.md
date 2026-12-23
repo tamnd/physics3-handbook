@@ -30,7 +30,7 @@ title: Solutions
 
 ::: answer chk:bhr-milestone
 1. With $n = 4$, @eq:bhr-balmer-vac gives $\lambda_\mathrm{vac} = 16/(3R_\mathrm{H}) = \qty{486.2738}{nm}$.
-2. In air the wavelength is $\qty{486.2738}{nm}/1.000279 = \qty{486.1381}{nm}$. Edlén's formula gives $\qty{486.1380}{nm}$, because the index is $1.0002793$ to more figures.
+2. In air the wavelength is $\qty{486.2738}{nm}/1.000279 = \qty{486.1382}{nm}$. Edlén's formula gives $\qty{486.1380}{nm}$, because the index is $1.0002793$ to more figures.
 3. The model leaves out the fine structure. It moves the centre of each line to the short side by 10 to 13 parts in a million. So each of Bohr's lines comes out too long by about that much.
 :::
 
@@ -219,7 +219,7 @@ The first factor is $\qty{27.211}{eV}$, and $r_\mathrm{p}/a_0 = 1.590 \times 10^
 :::
 
 ::: solution exr:bhr-chi-square
-(a) For Bohr's lines the four terms are $(14.19/4.57)^2 = 9.64$, $(6.14/10.29)^2 = 0.36$, $(8.74/1.38)^2 = 39.98$ and $(10.59/1.46)^2 = 52.43$. Their sum is 102.4. For the centres of the fine structure the residuals are 0.80, $-5.15$, $-1.97$ and 0.15 parts in a million. The terms are 0.03, 0.25, 2.03 and 0.01, and the sum is 2.33. (b) With $x = 102.4$ the chance is $e^{-51.2} \times 52.2 = 3 \times 10^{-21}$. So the residuals of Bohr's lines are not chance: something is missing from the model. With $x = 2.33$ the chance is 0.68, an ordinary value. Once the fine structure is in, the four lines agree with the data within their uncertainties.
+(a) For Bohr's lines the four terms are $(14.194/4.5712)^2 = 9.64$, $(6.142/10.2852)^2 = 0.36$, $(8.738/1.3823)^2 = 39.96$ and $(10.593/1.4628)^2 = 52.44$. Their sum is 102.4. For the centres of the fine structure the residuals are 0.80, $-5.15$, $-1.97$ and 0.15 parts in a million. The terms are 0.03, 0.25, 2.03 and 0.01, and the sum is 2.33. (b) With $x = 102.4$ the chance is $e^{-51.2} \times 52.2 = 3 \times 10^{-21}$. So the residuals of Bohr's lines are not chance: something is missing from the model. With $x = 2.33$ the chance is 0.68, an ordinary value. Once the fine structure is in, the four lines agree with the data within their uncertainties.
 :::
 
 ::: answer exr:bhr-moseley-iron
