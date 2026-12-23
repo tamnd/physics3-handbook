@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-01-scales-disagree.py in Vietnamese.
+'platinum': 'bạch kim'
+'type K': 'loại K'
+'(a)~platinum and type K': '(a)~bạch kim và loại K'
+'(b)~thermistor': '(b)~điện trở nhiệt'
+'Two graphs of a reading minus the reading of the gas thermometer, in kelvins, against the temperature from 0 to 100 degrees Celsius. (a) The platinum sensor lies above zero, with a hump of 0.37 kelvins at 50 degrees; the type K thermocouple lies below zero, with a dip of 0.61 kelvins at 50 degrees. (b) The thermistor on a straight-line scale of its resistance is off by up to 48 kelvins; on a scale of the logarithm of its resistance, by up to about 8 kelvins. All curves are zero at 0 and at 100 degrees.': 'Hai đồ thị của một số chỉ trừ số chỉ của nhiệt kế khí, tính bằng kelvin, theo nhiệt độ từ 0 đến 100 độ Celsius. (a) Cảm biến bạch kim nằm trên không, với một chỗ gồ 0,37 kelvin tại 50 độ; cặp nhiệt điện loại K nằm dưới không, với một chỗ trũng 0,61 kelvin tại 50 độ. (b) Điện trở nhiệt trên một thang tuyến tính theo điện trở của nó lệch tới 48 kelvin; trên một thang theo lôgarit của điện trở, lệch tới khoảng 8 kelvin. Mọi đường cong bằng không tại 0 và tại 100 độ.'

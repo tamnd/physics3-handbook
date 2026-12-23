@@ -1,15 +1,15 @@
 ---
 title: "Thực hành: máy biến áp đinh sắt và cộng hưởng LC"
 source: content/E1-electricity-and-magnetism/11-inductance-ac/07-lac-transformer-lab.md
-source_hash: "17a48e38"
+source_hash: "2426308e"
 translator: agent
 reviewed_by: ""
 ---
 
-Bài thực hành này kiểm tra hai kết quả của chương với hai cuộn dây quấn trên một cây [đinh sắt]{.idx sub="máy biến áp trên"}. Trong phần thứ nhất, điện thoại phát một âm vào một cuộn, và bạn so sánh điện áp của cuộn kia với tỉ số vòng dây của máy biến áp lí tưởng, @eq:far-transformer. Trong phần thứ hai, một cuộn dây và một tụ điện mắc song song chọn ra một tần số của âm, và bạn so sánh nó với $1/\sqrt{LC}$. @fig:lac-lab-setup cho thấy hai cách bố trí. Bạn cần bộ dụng cụ chế tạo cho các cuộn dây và đồng hồ vạn năng, và điện thoại làm nguồn. Bài này không có phiên bản chỉ dùng bộ dụng cụ điện thoại.
+Một cây [đinh sắt]{.idx sub="máy biến áp trên"}, một ít dây mảnh và điện thoại của bạn là đủ để kiểm tra hai kết quả của chương. Bạn quấn hai cuộn dây trên cây đinh. Trong phần thứ nhất, điện thoại phát một âm vào một cuộn, và bạn so sánh điện áp của cuộn kia với tỉ số vòng dây của máy biến áp lí tưởng, @eq:far-transformer. Trong phần thứ hai, một cuộn dây và một tụ điện mắc song song chọn ra một tần số của âm, và bạn so sánh nó với $1/\sqrt{LC}$. @fig:lac-lab-setup cho thấy hai cách bố trí. Bạn cần bộ dụng cụ chế tạo cho các cuộn dây và đồng hồ vạn năng, và điện thoại làm nguồn. Bài này không có phiên bản chỉ dùng bộ dụng cụ điện thoại.
 
 ::: figure fig:lac-lab-setup {fig=e1-11-lab-setup width=1}
-(a) Máy biến áp đinh sắt. Cây đinh và chiều dài của các cuộn dây đúng tỉ lệ, nhưng các lớp dây quấn được vẽ dày hơn thực tế. Cuộn sơ cấp 200 vòng là một lớp trên $\qty{7}{cm}$ của cây đinh. Cuộn thứ cấp 400 vòng gồm hai lớp quấn bên trên, với các đầu ra ở vòng 50, 100 và 200. Điện thoại cấp điện cho cuộn sơ cấp qua $R_\mathrm{s} = \qty{33}{\Omega}$, và đồng hồ vạn năng lần lượt đọc $V_R$, $V_1$ và $V_2$. (b) Mạch LC. Toàn bộ cuộn thứ cấp mắc song song với một tụ điện $C$, được cấp điện từ điện thoại qua $R_\mathrm{f} = \qty{1.0}{k\Omega}$. Đồng hồ vạn năng đọc điện áp ở hai đầu cặp này.
+(a) Máy biến áp đinh sắt. Cây đinh và chiều dài của các cuộn dây đúng tỉ lệ, nhưng các lớp dây quấn được vẽ dày hơn thực tế. Cuộn sơ cấp 200 vòng là một lớp trên $\qty{7}{cm}$ của cây đinh. Cuộn thứ cấp 400 vòng gồm hai lớp quấn bên trên, với các đầu ra ở vòng 50, 100 và 200. Điện thoại cấp điện cho cuộn sơ cấp qua $R_\mathrm{s} = \qty{33}{\Omega}$, và đồng hồ vạn năng lần lượt đo $V_R$, $V_1$ và $V_2$. (b) Mạch LC. Toàn bộ cuộn thứ cấp mắc song song với một tụ điện $C$, được cấp điện từ điện thoại qua $R_\mathrm{f} = \qty{1.0}{k\Omega}$. Đồng hồ vạn năng đo điện áp ở hai đầu cặp này.
 :::
 
 ::: lab lab:lac-nail-transformer (Tỉ số điện áp của máy biến áp đinh sắt) {kind=home kit=maker}
@@ -34,7 +34,7 @@ Chỉ dùng điện thoại, một pin AA, hoặc một bộ đổi điện xoay
 
 Nếu máy biến áp là lí tưởng, nó sẽ cho $V_2/V_1 = N_2/N_1$, như trong @sec:far-transformer. Vẽ $V_2/V_1$ theo $N_2/N_1$. Các điểm phải nằm trên một đường thẳng đi qua gốc tọa độ, và một máy biến áp lí tưởng cho hệ số góc bằng 1.
 
-*Một bản ghi mẫu.* Các số liệu của bài thực hành này đến từ một lần chạy mô phỏng, tính từ các công thức của chương này với các sai số ngẫu nhiên. Chúng không phải là một phép đo. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
+*Một bản ghi mẫu.* Các số liệu của bài thực hành này lấy từ một lần chạy mô phỏng, tính từ các công thức của chương này với các sai số ngẫu nhiên. Chúng không phải là một phép đo. Hãy tự làm các lần đo của bạn và dùng số liệu của chính bạn.
 
 Trong lần chạy mô phỏng, $R_1 = \qty{1.1}{\Omega}$, và các số đọc nằm trong bảng. Giá trị trung bình của $V_R$ là $\qty{0.4818}{V}$, và giá trị trung bình của $V_1$ là $\qty{46.4}{mV}$.
 
@@ -45,7 +45,7 @@ Trong lần chạy mô phỏng, $R_1 = \qty{1.1}{\Omega}$, và các số đọc 
 | 200 | 0,482 | 46,5 | 41,5 | 0,892 |
 | 400 | 0,482 | 46,4 | 83,1 | 1,791 |
 
-@fig:lac-lab-ratio cho thấy bốn tỉ số. Đường thẳng đi qua gốc tọa độ khớp với chúng nhất có hệ số góc 0,896, với sai số chuẩn 0,003. Các điểm nằm trên một đường thẳng, đúng như máy biến áp lí tưởng dự đoán, nhưng hệ số góc thấp hơn 1 mười phần trăm.
+@fig:lac-lab-ratio cho thấy bốn tỉ số. Đường thẳng đi qua gốc tọa độ khớp với chúng nhất có hệ số góc 0,896, với sai số chuẩn 0,003. Các điểm nằm trên một đường thẳng, đúng như máy biến áp lí tưởng dự đoán, nhưng hệ số góc nhỏ hơn 1 mười phần trăm.
 
 ::: figure fig:lac-lab-ratio {fig=e1-11-lab-ratio width=0.7}
 Một lần chạy mô phỏng của máy biến áp đinh sắt, không phải một phép đo. Tỉ số điện áp $V_2/V_1$ theo tỉ số vòng dây $N_2/N_1$, với thanh sai số từ sai số đọc $\qty{0.3}{mV}$. Đường liền đi qua gốc tọa độ khớp nhất, với hệ số góc 0,896. Đường nét đứt, với hệ số góc 1, là máy biến áp lí tưởng.
@@ -59,7 +59,7 @@ Thứ hai, một phần từ thông của cuộn sơ cấp thoát ra giữa các
 $$ \frac{V_2}{V_1} = k\,\frac{\omega L_1}{|Z_1|}\,\frac{N_2}{N_1} , $$ {#eq:lac-lab-ratio}
 và lần chạy mô phỏng cho $k = 0{,}896/0{,}938 = 0{,}955$. Số đọc $R_1$ đến $\qty{0.1}{\Omega}$ cho $k$ một độ bất định khoảng 0,012, lớn hơn nhiều so với độ phân tán của các điểm. Dòng điện Foucault trong cây đinh đặc làm nóng nó, và điều này cộng thêm vào phần thực của $Z_1$ ngoài $R_1$. Vì vậy $k$ thật lớn hơn 0,955 một chút. Một lõi gồm các sợi sắt mảnh, cách điện với nhau, có dòng điện Foucault nhỏ hơn.
 
-Đồng hồ vạn năng đọc $V_1$ và $V_2$ trên cùng một thang. Khi đó, sai số thang đo của nó ở $\qty{400}{Hz}$ triệt tiêu trong tỉ số. Nhiều đồng hồ rẻ tiền chỉ đọc đúng điện xoay chiều đến vài trăm héc, nên đừng dùng tần số cao hơn cho phần này. Trong bước 7 không bắt buộc, một dòng điện không đổi cho một từ thông không đổi. Khi đó định luật Faraday không cho suất điện động nào trong cuộn thứ cấp: máy biến áp cần một dòng điện biến thiên.
+Đồng hồ vạn năng đo $V_1$ và $V_2$ trên cùng một thang. Khi đó, sai số thang đo của nó ở $\qty{400}{Hz}$ triệt tiêu trong tỉ số. Nhiều đồng hồ rẻ tiền chỉ đo đúng điện xoay chiều đến vài trăm héc, nên đừng dùng tần số cao hơn cho phần này. Trong bước 7 không bắt buộc, một dòng điện không đổi cho một từ thông không đổi. Khi đó định luật Faraday không cho suất điện động nào trong cuộn thứ cấp: máy biến áp cần một dòng điện biến thiên.
 
 ::: lab lab:lac-nail-lc (Cộng hưởng của một cuộn dây và một tụ điện) {kind=home kit=maker}
 *Dụng cụ.* Máy biến áp đinh sắt và dây âm thanh của phần thứ nhất. Bốn tụ điện không phân cực, loại màng hoặc [điện phân lưỡng cực]{.idx key="tụ điện!điện phân lưỡng cực"}, khoảng $\qty{4.7}{\mu F}$, $\qty{10}{\mu F}$, $\qty{22}{\mu F}$ và $\qty{47}{\mu F}$. Điện trở $R_\mathrm{f} = \qty{1.0}{k\Omega}$, bảng mạch thử và đồng hồ vạn năng.
@@ -99,7 +99,7 @@ với độ bất định $\qty{0.05}{mH}$. Cuộn thứ cấp có số vòng g�
 Một lần chạy mô phỏng của cộng hưởng LC, không phải một phép đo. Bình phương của tần số cực đại theo $1/C$, cho cuộn thứ cấp 400 vòng và bốn tụ điện, với thanh sai số từ một cực đại được tìm đến 1 phần trăm. Đường thẳng đi qua gốc tọa độ khớp nhất. Hệ số góc của nó là $1/(4\pi^2L_2)$.
 :::
 
-Đồng hồ đọc ở $\qty{1}{kHz}$ thấp hơn ở $\qty{300}{Hz}$, nhưng số đọc giảm chậm theo tần số, còn cực đại thì nhọn, nên nó chỉ dịch cực đại đi một chút. Sắt là mối lo lớn hơn: độ từ thẩm của nó thay đổi theo tần số và theo độ lớn của từ trường. Vì vậy $L_2$ của bạn có thể thay đổi vài phần trăm từ tụ điện này sang tụ điện khác. Nếu các điểm trên đồ thị của bạn cong ra khỏi một đường thẳng, đó là lí do. Hãy giữ lại $L_1$, $L_2$ và $k$ cho @exr:lac-lab-mutual và @exr:lac-lab-tune.
+Ở $\qty{1}{kHz}$, đồng hồ chỉ giá trị thấp hơn ở $\qty{300}{Hz}$, nhưng số đọc giảm chậm theo tần số, còn cực đại thì nhọn, nên nó chỉ dịch cực đại đi một chút. Lõi sắt ảnh hưởng nhiều hơn: độ từ thẩm của nó thay đổi theo tần số và theo độ lớn của từ trường. Vì vậy $L_2$ của bạn có thể thay đổi vài phần trăm từ tụ điện này sang tụ điện khác. Nếu các điểm trên đồ thị của bạn cong ra khỏi một đường thẳng, đó là lí do. Hãy giữ lại $L_1$, $L_2$ và $k$ cho @exr:lac-lab-mutual và @exr:lac-lab-tune.
 
 ::: check chk:lac-lab
 1. Vì sao tỉ số $V_2/V_1$ không thay đổi khi bạn tăng hoặc giảm âm lượng của điện thoại?

@@ -1,0 +1,10 @@
+# The labels of figs/T1/t1-05-contact-curve.py in Vietnamese.
+'A graph of the contact temperature, from 20 to 33 degrees Celsius, against the thermal effusivity on a logarithmic axis from 10 to 100000. The curve starts near 33 degrees, falls steeply around 1000 and flattens out near 20 degrees. Dots mark polystyrene foam at 32.5 degrees, cork at 32.1, oak at 29.3, brick at 26.8, concrete at 25.4, stainless steel at 21.8, aluminium at 20.6 and copper at 20.4.': 'Đồ thị nhiệt độ tiếp xúc, từ 20 đến 33 độ Celsius, theo hệ số thâm nhập nhiệt trên trục lôgarit từ 10 đến 100000. Đường cong bắt đầu gần 33 độ, giảm dốc quanh 1000 rồi nằm ngang dần gần 20 độ. Các chấm đánh dấu xốp polystyren ở 32,5 độ, bần ở 32,1, gỗ sồi ở 29,3, gạch ở 26,8, bê tông ở 25,4, thép không gỉ ở 21,8, nhôm ở 20,6 và đồng ở 20,4.'
+'aluminium': 'nhôm'
+'brick': 'gạch'
+'concrete': 'bê tông'
+'copper': 'đồng'
+'cork': 'bần'
+'oak': 'gỗ sồi'
+'polystyrene foam': 'xốp polystyren'
+'stainless steel': 'thép không gỉ'

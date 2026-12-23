@@ -1,0 +1,3 @@
+# The labels of figs/Q1/q1-03-integrand.py in Vietnamese.
+'area $\pi^4/15 = 6.494$': 'diện tích $\pi^4/15 = 6{,}494$'
+'A plot of x cubed over e to the x minus 1, from 0 to 1.6, against x from 0 to 12. The curve starts at 0, rises to a top of 1.42 at x = 2.82, marked by a dot and a vertical dotted line, and falls toward 0 by x = 12. The area under the curve is shaded and labelled pi to the 4 over 15 = 6.494.': 'Một đồ thị của x mũ 3 chia cho e mũ x trừ 1, từ 0 đến 1,6, theo x từ 0 đến 12. Đường cong bắt đầu ở 0, đi lên đến đỉnh 1,42 tại x = 2,82, đánh dấu bằng một chấm và một đường chấm chấm thẳng đứng, và đi xuống về 0 khi x = 12. Diện tích dưới đường cong được tô bóng và có nhãn pi mũ 4 chia cho 15 = 6,494.'

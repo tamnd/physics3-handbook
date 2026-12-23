@@ -2,7 +2,8 @@
 # The checks of physics3-handbook. CI runs this script, and each pull request runs it on a server first, with the
 # host and the commit in the pull request body.
 #
-# Usage: scripts/ci.sh [--build] [--no-install] [--no-phb] [--no-go]
+# Usage: scripts/ci.sh [--vi] [--build] [--no-install] [--no-phb] [--no-go]
+#   --vi           only the Vietnamese check: `phb check --lang vi` at the pin, and no other step (the job check-vi)
 #   --build        also build a draft of every volume with `phb build --all --draft` (or PHB_BUILD=1)
 #   --no-install   use the `phb` on PATH as it is, and do not run the pinned release with uvx
 #   --no-phb       skip the phb steps: install, `phb check` and the build (or PHB_CHECK=0)
@@ -27,8 +28,10 @@ build="${PHB_BUILD:-0}"
 phb="${PHB_CHECK:-1}"
 sims="${SIMS_CHECK:-1}"
 install=1
+vi=0
 for arg in "$@"; do
   case "$arg" in
+    --vi) vi=1 ;;
     --build) build=1 ;;
     --no-install) install=0 ;;
     --no-phb) phb=0 ;;
@@ -96,6 +99,14 @@ if [ "$phb" = 1 ]; then
   phb --version 2>/dev/null || echo "phb on PATH: $(command -v phb)"
 fi
 
+if [ "$vi" = 1 ]; then
+  [ "$phb" = 1 ] || { echo "ci: --vi needs phb (PHB_CHECK=0 or --no-phb is set)" >&2; exit 2; }
+  step "phb check --lang vi"
+  phb check --lang vi
+  printf '\nci: the Vietnamese check passed\n'
+  exit 0
+fi
+
 py() { uv run --no-project --python "$python_version" "$@"; }
 
 step "roadmap.yaml is current"
@@ -145,6 +156,14 @@ elif [ "$rc" != 1 ]; then
   exit 1
 fi
 echo "none"
+
+# A program that reads a public source must not send the name of this project: use "Mozilla/5.0 (data check)".
+step "generic User-Agent in the data programs"
+if grep -rnIiE 'user-agent.*physics3' --include='*.py' data figs scripts; then
+  echo "ci: the lines above send the name of the project to another site" >&2
+  exit 1
+fi
+echo "ok"
 
 if [ "$sims" = 1 ]; then
   # The Go modules of the handbook: the simulations of sims/ (github.com/tamnd/physics3-handbook/sims, sims/README.md)

@@ -1,0 +1,13 @@
+key: pecaut2013
+type: article
+authors: [Mark J. Pecaut, Eric E. Mamajek]
+title: "Intrinsic Colors, Temperatures, and Bolometric Corrections of Pre-main-sequence Stars"
+journal: The Astrophysical Journal Supplement Series
+volume: 208
+number: 1
+year: 2013
+pages: "9"
+doi: 10.1088/0067-0049/208/1/9
+url: "http://www.pas.rochester.edu/~emamajek/EEM_dwarf_UBVIJHK_colors_Teff.txt"
+open: true
+note: "Table 5 of the paper is a sequence of mean main-sequence stars from O to M, with the effective temperature, the bolometric correction and the colours of each spectral type. E. Mamajek keeps it up to date online as \"A Modern Mean Dwarf Stellar Color and Effective Temperature Sequence\" (the url; A1 Chapter 8 uses version 2022.04.16), with the luminosity, the radius, M_V, B-V and the Gaia colour BP-RP added. A1 Chapter 8 takes from it the main sequence of its figures and the temperatures of the spectral types."

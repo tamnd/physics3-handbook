@@ -1,0 +1,72 @@
+# A1, chapter 6, fig:dst-neighbourhood. The stars, white dwarfs and brown dwarfs of the 10 parsec sample
+# (Reyle et al. 2021) within a sphere of radius R about the Sun, in three dimensions. The reader sets R, turns the
+# view about the pole of the Galaxy and brings the eye down from the pole to the plane, so that the heights of the
+# objects above and below the plane, which the still leaves out, come into sight. At the start values, R = 5 pc seen
+# from the north galactic pole with the galactic centre to the right, the figure is the still picture,
+# figs/A1/a1-06-neighbourhood.py. The readout counts the objects of each kind and the systems within R
+# (sec:dst-luminosity).
+inputs:
+  - key: R
+    label:
+      en: "Radius of the sphere about the Sun, <var>R</var> (pc)"
+      vi: "Bán kính của khối cầu quanh Mặt Trời, <var>R</var> (pc)"
+    min: 1.5
+    max: 10
+    step: 0.1
+    start: 5
+  - key: az
+    label:
+      en: "Turn of the view about the pole of the Galaxy (°)"
+      vi: "Góc quay của hướng nhìn quanh cực Thiên Hà (°)"
+    min: -180
+    max: 180
+    step: 1
+    start: 0
+  - key: el
+    label:
+      en: "Height of the eye above the plane of the Galaxy (°)"
+      vi: "Độ cao của mắt nhìn trên mặt phẳng Thiên Hà (°)"
+    min: 0
+    max: 90
+    step: 1
+    start: 90
+readout:
+  - key: n
+    label:
+      en: "Objects within <var>R</var>"
+      vi: "Số thiên thể trong vòng <var>R</var>"
+    digits: 0
+  - key: sys
+    label:
+      en: "Systems"
+      vi: "Số hệ"
+    digits: 0
+  - key: m
+    label:
+      en: "M dwarfs"
+      vi: "Sao lùn M"
+    digits: 0
+say:
+  count:
+    en: "Within {R_en} pc of the Sun lie {n} objects in {sys} systems. Stars of types A to K: {ak}; M dwarfs: {m}; white dwarfs: {wd}; brown dwarfs: {bd}."
+    vi: "Trong vòng {R_vi} pc quanh Mặt Trời có {n} thiên thể thuộc {sys} hệ. Sao loại A đến K: {ak}; sao lùn M: {m}; sao lùn trắng: {wd}; sao lùn nâu: {bd}."
+  one:
+    en: "Within {R_en} pc of the Sun lies only the system of Alpha Centauri: the stars A and B, of types G and K, and the M dwarf Proxima."
+    vi: "Trong vòng {R_vi} pc quanh Mặt Trời chỉ có hệ Alpha Centauri: hai sao A và B, loại G và K, và sao lùn M Proxima."
+checks:
+  # The start values, the still picture (sec:dst-luminosity): the 72 objects within 5 pc, in 52 systems, are 10 stars
+  # of types A to K, 48 M dwarfs, 4 white dwarfs and 10 brown dwarfs.
+  - in: {}
+    out: {n: 72, sys: 52, ak: 10, m: 48, wd: 4, bd: 10, R_en: "5", R_vi: "5", say: count}
+  # The view does not change the counts.
+  - in: {az: 120, el: 15}
+    out: {n: 72, sys: 52, say: count}
+  # The whole sphere of 10 pc: 459 of the 477 objects of the sample have 1000/plx at most 10 pc.
+  - in: {R: 10}
+    out: {n: 459, sys: 338, ak: 70, m: 280, wd: 21, bd: 88, say: count}
+  # Within 1.8 pc only Alpha Centauri A, B and Proxima (ex:dst-proxima, 1.302 pc); Barnard's Star comes in at
+  # 1.828 pc.
+  - in: {R: 1.8}
+    out: {n: 3, sys: 1, ak: 2, m: 1, R_en: "1.8", R_vi: "1,8", say: one}
+  - in: {R: 1.9}
+    out: {n: 4, sys: 2, ak: 2, m: 2, say: count}

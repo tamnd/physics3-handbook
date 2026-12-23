@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-06-sphere-field.py in Vietnamese.
+'surface': 'bề mặt'
+'inside, $\propto r$': 'bên trong, $\propto r$'
+'outside, $\propto 1/r^2$': 'bên ngoài, $\propto 1/r^2$'
+'A plot of the field E over its value at the surface, from 0 to 1.1, against the distance r over R, from 0 to 3. A straight line rises from the origin to the value 1 at r over R equal to 1, then a curve falls from 1 to about 0.11 at r over R equal to 3. A dotted vertical line at r over R equal to 1 is labelled surface. The rising part is labelled inside, proportional to r, and the falling part is labelled outside, proportional to 1 over r squared.': 'Đồ thị trường E chia giá trị ở bề mặt, từ 0 đến 1,1, theo khoảng cách r chia R, từ 0 đến 3. Một đường thẳng đi lên từ gốc toạ độ tới giá trị 1 ở r chia R bằng 1, rồi một đường cong đi xuống từ 1 tới khoảng 0,11 ở r chia R bằng 3. Một đường chấm chấm thẳng đứng ở r chia R bằng 1 có nhãn bề mặt. Phần đi lên có nhãn bên trong, tỉ lệ với r, và phần đi xuống có nhãn bên ngoài, tỉ lệ với 1 chia r bình phương.'

@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-04-balls.py in Vietnamese.
+'(a)~the density': '(a)~mật độ'
+'(b)~the charge inside $r$': '(b)~điện tích bên trong $r$'
+'(a) Three flat steps against the distance from the centre from 0 to 1.4: a low step of height 0.24 that ends at 1, a higher one of 0.81 that ends at 0.67, and the highest of 1.91 that ends at 0.5. (b) The charge inside the distance r: three curves that rise as a cube from 0 and level off at 1, at the distances 1, 0.67 and 0.5.': '(a) Ba bậc phẳng theo khoảng cách tới tâm từ 0 tới 1,4: bậc thấp cao 0,24 kết thúc tại 1, bậc cao hơn 0,81 kết thúc tại 0,67, và bậc cao nhất 1,91 kết thúc tại 0,5. (b) Điện tích bên trong khoảng cách r: ba đường tăng như lập phương từ 0 rồi nằm ngang ở 1, tại các khoảng cách 1, 0,67 và 0,5.'

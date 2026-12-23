@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-03-lab-loglog.py in Vietnamese.
+'distance (m)': 'quãng đường (m)'
+'thinking, slope 1': 'phản xạ, độ dốc 1'
+'braking, slope 2': 'phanh, độ dốc 2'
+'A graph on log axes of distance in metres, from 3 to 120 up, against speed in metres per second, from 7 to 40 across. Six grey dots marked thinking lie on a straight grey line marked slope 1. Six dots in the accent marked braking lie on a steeper line in the accent marked slope 2. The braking dots start below the thinking dots at 9 metres per second, at about the same height, and end far above them at 31 metres per second.': 'Một đồ thị trên các trục lôgarit, quãng đường tính bằng mét, từ 3 đến 120 theo chiều dọc, theo tốc độ tính bằng mét trên giây, từ 7 đến 40 theo chiều ngang. Sáu chấm xám ghi phản xạ nằm trên một đường thẳng xám ghi độ dốc 1. Sáu chấm màu nhấn ghi phanh nằm trên một đường dốc hơn màu nhấn ghi độ dốc 2. Các chấm phanh bắt đầu thấp hơn các chấm phản xạ ở 9 mét trên giây, gần cùng độ cao, và kết thúc cao hơn nhiều ở 31 mét trên giây.'

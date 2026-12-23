@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-04-gaussian-bands.py in Vietnamese.
+'(a)~bands': '(a)~các dải'
+'(b)~three widths': '(b)~ba độ rộng'
+'Two panels. (a) A bell curve against z from -4 to 4. The region under it between -1 and 1 is shaded dark, between -2 and 2 lighter, and between -3 and 3 lightest. Labels give the areas 0.683, 0.954 and 0.997. (b) Three bell curves with one centre: a tall narrow one labelled sigma/2, a middle one labelled sigma, and a low wide one labelled 2 sigma.': 'Hai hình. (a) Một đường cong hình chuông theo z từ -4 đến 4. Vùng dưới đường cong giữa -1 và 1 được tô đậm, giữa -2 và 2 nhạt hơn, và giữa -3 và 3 nhạt nhất. Các nhãn ghi các diện tích 0,683, 0,954 và 0,997. (b) Ba đường cong hình chuông có cùng một tâm: một đường cao và hẹp ghi sigma/2, một đường ở giữa ghi sigma, và một đường thấp và rộng ghi 2 sigma.'

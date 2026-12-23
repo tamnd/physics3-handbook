@@ -1,0 +1,8 @@
+# The labels of figs/T1/t1-01-lab-setup.py in Vietnamese.
+'pot of water': 'nồi nước'
+'weight': 'vật nặng'
+'lid': 'nắp'
+'BMP280': 'BMP280'
+'DS18B20': 'DS18B20'
+'Arduino': 'Arduino'
+'A sketch. A glass jar with a metal lid stands in a pot of water, with a weight on the lid. Inside the jar a small pressure sensor board and a thin temperature probe hang from cables that pass through a sealed hole in the lid. A second temperature probe dips into the water of the pot. The cables of the sensors run to an Arduino board beside the pot.': 'Một hình phác. Một bình thủy tinh có nắp kim loại đứng trong một nồi nước, có một vật nặng trên nắp. Trong bình, một bảng mạch cảm biến áp suất nhỏ và một đầu đo nhiệt độ mảnh treo trên các dây cáp đi qua một lỗ được bịt kín trên nắp. Một đầu đo nhiệt độ thứ hai nhúng vào nước của nồi. Dây cáp của các cảm biến chạy đến một bảng mạch Arduino bên cạnh nồi.'

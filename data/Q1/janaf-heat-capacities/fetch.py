@@ -1,9 +1,9 @@
-"""Fetch tables of the NIST-JANAF Thermochemical Tables and write the heat capacities that Q1, Chapter 1 uses.
+"""Fetch tables of the NIST-JANAF Thermochemical Tables and write the heat capacities that Q1, Chapters 1 and 3 use.
 
 Source: M. W. Chase Jr., NIST-JANAF Thermochemical Tables, 4th edition, J. Phys. Chem. Ref. Data Monograph 9 (1998),
 as served by NIST at https://janaf.nist.gov/tables/<id>.txt. Fetched on 2026-12-22.
 
-Two files:
+Three files:
 
   h2.csv      The molar heat capacity at constant pressure C_p of hydrogen gas, H2, as an ideal gas at 1 bar, from
               300 K to 6000 K (table H-050). The extract starts at 300 K: below it the table is for hydrogen in
@@ -11,6 +11,8 @@ Two files:
               data/Q1/webbook-h2). For an ideal gas C_V = C_p - R.
   298K.csv    C_p at 298.15 K of six gases (He, Ar, N2, O2, Cl2, CO2) and twelve solid elements in their standard state.
               For a solid C_p and C_V differ by a few percent at room temperature.
+  solids.csv  C_p of solid copper and lead from 100 K to 600 K (tables Cu-001 and Pb-001), for the heat capacity
+              of solids at low temperatures in Chapter 3. Lead melts at 600.6 K.
 
 Each row of the tables gives C_p in J/(mol K) to 0.001.
 
@@ -43,7 +45,7 @@ def table(tid: str) -> dict[float, float]:
     path = os.path.join(RAW, f"{tid}.txt")
     if not os.path.exists(path):
         req = urllib.request.Request(f"https://janaf.nist.gov/tables/{tid}.txt",
-                                     headers={"User-Agent": "physics3-handbook data"})
+                                     headers={"User-Agent": "Mozilla/5.0 (data check)"})
         with urllib.request.urlopen(req, timeout=300) as r, open(path, "wb") as f:
             f.write(r.read())
     lines = open(path, encoding="utf-8").read().splitlines()
@@ -83,7 +85,14 @@ def main():
     write("298K.csv", "# C_p at 298.15 K from the NIST-JANAF tables (Chase 1998), by "
           "data/Q1/janaf-heat-capacities/fetch.py; C_p in J/(mol K)", ["formula", "name", "phase", "janaf_table",
                                                                        "Cp_J_molK"], rows)
-    print(f"H2: {len(h2)} temperatures; 298.15 K: {len(rows)} substances")
+    n298 = len(rows)
+    rows = []
+    for tid, formula in (("Cu-001", "Cu"), ("Pb-001", "Pb")):
+        rows += [(formula, f"{t:g}", cp) for t, cp in sorted(table(tid).items()) if 0 < t <= 600]
+    assert ("Cu", "100", "16.010") in rows and ("Pb", "100", "24.426") in rows and len(rows) == 14, rows
+    write("solids.csv", "# C_p of solid copper and lead from the NIST-JANAF tables Cu-001 and Pb-001 (Chase 1998), "
+          "by data/Q1/janaf-heat-capacities/fetch.py; T in K, C_p in J/(mol K)", ["formula", "T_K", "Cp_J_molK"], rows)
+    print(f"H2: {len(h2)} temperatures; 298.15 K: {n298} substances; solids: {len(rows)} rows")
 
 
 def check(path, name):

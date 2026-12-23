@@ -1,0 +1,61 @@
+# E3, chapter 2, fig:rfr-huygens. Huygens' construction at the boundary of air and water, n = 1.333 (eq:rfr-huygens).
+# The reader sets the angle of incidence theta_1 and the side the light comes from: 0 from the air, 1 from the water.
+# At the start values, theta_1 = 50 degrees from the air, the picture is the still picture, figs/E3/e3-02-huygens.py,
+# and theta_2 = 35.1 degrees. From the water the critical angle is 48.6 degrees; beyond it the light is totally
+# reflected.
+inputs:
+  - key: th
+    label:
+      en: "Angle of incidence, <var>θ</var><sub>1</sub> (degrees)"
+      vi: "Góc tới, <var>θ</var><sub>1</sub> (độ)"
+    min: 0
+    max: 89
+    step: 0.1
+    start: 50
+  - key: side
+    label:
+      en: "The light comes from: 0 the air, 1 the water"
+      vi: "Ánh sáng đến từ: 0 không khí, 1 nước"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: bd
+    label: "BD/AD = sin <var>θ</var><sub>1</sub>"
+    unit: ""
+    digits: 3
+  - key: ae
+    label: "AE/AD"
+    unit: ""
+    digits: 3
+  - key: vr
+    label: "<var>v</var><sub>1</sub>/<var>v</var><sub>2</sub>"
+    unit: ""
+    digits: 3
+say:
+  in:
+    en: "From the air into the water. The light is slower in the water, so the wavelet from A grows only to AE = BD/{vr}. Then sin θ2 = AE/AD = {ae}, and θ2 = {th2}°."
+    vi: "Từ không khí vào nước. Ánh sáng trong nước chậm hơn, nên sóng con từ A chỉ lớn tới AE = BD/{vr}. Khi đó sin θ2 = AE/AD = {ae}, và θ2 = {th2}°."
+  out:
+    en: "From the water into the air. The light is faster in the air, so the wavelet from A grows larger than BD. Then sin θ2 = AE/AD = {ae}, and θ2 = {th2}°, more than θ1."
+    vi: "Từ nước ra không khí. Ánh sáng trong không khí nhanh hơn, nên sóng con từ A lớn hơn BD. Khi đó sin θ2 = AE/AD = {ae}, và θ2 = {th2}°, lớn hơn θ1."
+  graze:
+    en: "From the water at the critical angle, {tc}°. The wavelet from A reaches D, so AE = AD and the refracted ray grazes the surface."
+    vi: "Từ nước, ở góc giới hạn {tc}°. Sóng con từ A tới đúng D, nên AE = AD và tia khúc xạ đi sát mặt nước."
+  total:
+    en: "From the water beyond the critical angle, {tc}°. The wavelet from A, AE = {ae} AD, is larger than AD, and no line from D touches it. No light goes into the air: it is totally reflected."
+    vi: "Từ nước, quá góc giới hạn {tc}°. Sóng con từ A, AE = {ae} AD, lớn hơn AD, và không đường nào từ D tiếp xúc với nó. Ánh sáng không ra không khí mà phản xạ toàn phần."
+# The still picture: theta_1 = 50 degrees from the air gives theta_2 = 35.1 degrees. The text: from the water the
+# critical angle is asin(1/1.333) = 48.6 degrees.
+checks:
+  - in: {th: 50, side: 0}
+    out: {th2: 35.07701555734966, bd: 0.766044443118978, ae: 0.574677001589631, vr: 1.333, tc: 48.60662639169028, say: in}
+  - in: {th: 30, side: 1}
+    out: {th2: 41.79750445080677, ae: 0.6664999999999999, say: out}
+  - in: {th: 48.6, side: 1}
+    out: {th2: 89.18186957483572, ae: 0.9998980558174027, say: graze}
+  - in: {th: 60, side: 1}
+    out: {th2: null, ae: 1.1544118632446567, say: total}
+  - in: {th: 0, side: 0}
+    out: {th2: 0, ae: 0, say: in}

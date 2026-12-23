@@ -1,0 +1,47 @@
+# F1, chapter 1, fig:fer-shared-error. The errors of two guesses on the log scale, each with the spread s = ln 3, in
+# 400 simulated pairs, as figs/F1/f1-01-shared-error.py: (a) independent, (b) with the correlation rho that the
+# reader sets. The spread of the error of the product is s sqrt(2 + 2 rho) (eq:fer-spread-cov), so the product is
+# uncertain by the factor 3^sqrt(2 + 2 rho). At the start value, rho = 1, the graph is like the still picture; the
+# draws are simulated.
+inputs:
+  - key: rho
+    label:
+      en: "Correlation of the two errors, <var>ρ</var>"
+      vi: "Hệ số tương quan của hai sai số, <var>ρ</var>"
+    min: -1
+    max: 1
+    step: 0.05
+    start: 1
+readout:
+  - key: k
+    label:
+      en: "spread of the product, in units of <var>s</var>"
+      vi: "độ trải của tích, theo đơn vị <var>s</var>"
+    unit: ""
+    digits: 2
+  - key: F
+    label:
+      en: "factor of uncertainty of the product"
+      vi: "hệ số bất định của tích"
+    unit: ""
+    digits: 1
+say:
+  shared:
+    en: "A shared error adds up: the product is uncertain by a factor of {F}, against {F0} for independent errors."
+    vi: "Sai số chung cộng dồn: tích bất định theo hệ số {F}, so với {F0} khi các sai số độc lập."
+  independent:
+    en: "The errors are independent and partly cancel: the product is uncertain by a factor of {F}."
+    vi: "Các sai số độc lập và bù trừ nhau một phần: tích bất định theo hệ số {F}."
+  cancel:
+    en: "The errors tend to cancel: the product is uncertain by a factor of {F}, less than the {F0} of independent errors."
+    vi: "Các sai số có xu hướng bù trừ: tích bất định theo hệ số {F}, nhỏ hơn {F0} khi các sai số độc lập."
+checks:
+  # The start value, sec A shared error: with rho = 1 the spread is 2 s, and the product is uncertain by 3^2 = 9
+  - in: {}
+    out: {k: 2, F: 9, say: shared}
+  # Independent errors: the spread sqrt(2) s, and the factor 3^sqrt(2) = 4.7
+  - in: {rho: 0}
+    out: {k: 1.4142135623730951, F: 4.728804387837416, say: independent}
+  # The same guess above and below the line: rho = -1 in the sum of the errors, which cancel
+  - in: {rho: -1}
+    out: {k: 0, F: 1, say: cancel}

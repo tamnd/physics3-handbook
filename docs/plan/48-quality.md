@@ -68,6 +68,11 @@ The reviews of the M1 and E1 chapters found the same errors again and again. Wri
 8. An exercise that repeats a worked example with new numbers and no new idea, and a solution that skips a part that its exercise asks.
 9. Constants typed by hand that differ from constants.yaml. Write `\const` where the book has the constant.
 10. Claims wider than the source or the technology: a history name or date with no source, a device that does not work the way the text says.
+11. Uncertainties combined as if they were independent when they are not. Two values from the same fit, the same instrument zero or the same calibration are correlated. Add the covariance term, or derive the result from one measured quantity, or say why the term is small.
+12. An alt text that describes what is not in the drawing: a label, an arrow, a value or a curve that the program does not draw, or a shape that the expected physics has but the plot does not show. Write the alt text from the rendered picture, not from the caption or the plan.
+13. A rule that is used outside its condition in a later chapter, an exercise or a solution. The condition of item 2 must hold at each place of use, not only where the text states the rule.
+
+phb finds some errors of this kind (N002, N004 and N005 for numbers, F003 for stale pictures, F007 for small labels, S015 for a short summary, I007 and I008 for Vietnamese units and decimals). A check finds only a part of the errors in this list, or none of them. The writer checks each item by hand before review.
 
 ## Definition of done
 

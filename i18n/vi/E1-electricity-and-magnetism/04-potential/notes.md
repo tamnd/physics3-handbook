@@ -18,7 +18,7 @@ Năm 1938, Hahn và Strassmann tìm thấy bari trong các sản phẩm của ur
 
 Laplace viết phương trình mang tên ông vào những năm 1780, cho thế hấp dẫn của một vật trong khoảng không bên ngoài nó. Năm 1813, Poisson thêm số hạng của mật độ, cho thế bên trong vật. Bài tiểu luận năm 1828 của Green dùng chúng cho điện [@green1828]. Richardson là người đầu tiên giải những phương trình như vậy trên một lưới bằng các lượt quét lặp lại, làm bằng tay, năm 1911 [@richardson1911]. Hồi phục quá mức ra đời cùng những máy tính điện tử đầu tiên: David Young tìm ra hệ số tốt nhất trong luận án của ông, công bố năm 1954 [@young1954].
 
-Điện áp của các cơn giông rất khó đo: không có sợi dây nào chạm tới đám mây. Các quả bóng thám không đo điện trường trên đường đi lên, và tích phân trong @eq:pot-difference cho điện thế [@marshall2001]. Kết quả 1,3 GV từ các hạt muon [@hariharan2019] lớn hơn mọi phép đo bằng bóng thám không. Nó dựa vào một mô phỏng về việc điện trường làm thay đổi các hạt muon trên đường chúng đi xuống như thế nào, và các công trình sau đó đã đặt câu hỏi về độ lớn của nó.
+Điện áp của các cơn dông rất khó đo: không có sợi dây nào chạm tới đám mây. Các quả bóng thám không đo điện trường trên đường đi lên, và tích phân trong @eq:pot-difference cho điện thế [@marshall2001]. Kết quả 1,3 GV từ các hạt muon [@hariharan2019] lớn hơn mọi phép đo bằng bóng thám không. Nó dựa vào một mô phỏng về việc điện trường làm thay đổi các hạt muon trên đường chúng đi xuống như thế nào, và các công trình sau đó đã đặt câu hỏi về độ lớn của nó.
 
 ## Đi tiếp về đâu
 

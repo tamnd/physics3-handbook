@@ -1,0 +1,52 @@
+# Q1, chapter 3, fig:bbr-planck-family. The spectrum of a black body at the temperature that the reader sets, on the
+# fixed axes of the still picture figs/Q1/q1-03-planck-family.py. As T rises the curve grows at every wavelength, its
+# peak moves to shorter wavelengths along the dashed line (law:bbr-wien), and the share of the radiance in the
+# visible band grows; at 2800 K, the filament of sec:bbr-stefan-wien, it is about 6 percent.
+inputs:
+  - key: T
+    label:
+      en: "Temperature, <var>T</var> (K)"
+      vi: "Nhiệt độ, <var>T</var> (K)"
+    min: 2000
+    max: 6000
+    step: 2
+    start: 5772
+readout:
+  - key: lmax
+    label: "<var>λ</var><sub>max</sub>"
+    unit: "nm"
+    digits: 0
+  - key: bmax
+    label:
+      en: "Peak height"
+      vi: "Độ cao đỉnh"
+    unit: "MW m<sup>−2</sup> sr<sup>−1</sup> µm<sup>−1</sup>"
+    digits: 2
+  - key: vis
+    label:
+      en: "Share from 400 to 700 nm"
+      vi: "Phần từ 400 đến 700 nm"
+    unit: "%"
+    digits: 1
+say:
+  infrared:
+    en: "The peak at {lmax} nm lies in the infrared. Only {vis} percent of the radiance falls between 400 and 700 nm."
+    vi: "Đỉnh ở {lmax} nm nằm trong vùng hồng ngoại. Chỉ {vis} phần trăm độ chói nằm giữa 400 và 700 nm."
+  visible:
+    en: "The peak at {lmax} nm lies in the visible band, and {vis} percent of the radiance falls between 400 and 700 nm."
+    vi: "Đỉnh ở {lmax} nm nằm trong vùng nhìn thấy, và {vis} phần trăm độ chói nằm giữa 400 và 700 nm."
+checks:
+  # lambda_max = b/T, the peak height B_lambda(b/T, T) and the visible share by Simpson's rule with 600 steps,
+  # computed in Python with b_lambda() of figs/Q1/_q1_03.py; the peak of 5772 K is the 502 nm and 26.2 of the still
+  # picture
+  - in: {}
+    out: {lmax: 502.0394932432432, bmax: 26.239591216458475, vis: 36.63831713844649, say: visible}
+  # the filament lamp of sec:bbr-stefan-wien: 1035 nm and about 6 percent in the visible band
+  - in: {T: 2800}
+    out: {lmax: 1034.9185553571428, bmax: 0.7048806837937107, vis: 5.957224922177928, say: infrared}
+  - in: {T: 2000}
+    out: {lmax: 1448.8859775, bmax: 0.13106158962666423, vis: 0.7773954306198532, say: infrared}
+  - in: {T: 6000}
+    out: {lmax: 482.9619925, bmax: 31.847966279279415, vis: 37.57422936458985, say: visible}
+  - in: {T: 4000}
+    out: {lmax: 724.44298875, bmax: 4.193970868053255, vis: 20.817045634131556, say: infrared}

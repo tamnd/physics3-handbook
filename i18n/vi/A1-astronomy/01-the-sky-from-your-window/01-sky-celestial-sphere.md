@@ -1,28 +1,28 @@
 ---
 title: Thiên cầu
 source: content/A1-astronomy/01-the-sky-from-your-window/01-sky-celestial-sphere.md
-source_hash: "ed9dbc00"
+source_hash: "c0d3fde3"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Hãy ra ngoài vào một đêm quang, xa đèn đường, và quan sát trong vài giờ. Bạn thấy đúng điều mà con người đã thấy suốt hàng nghìn năm. Trong mục này, chúng ta mô tả điều đó, và chúng ta xây dựng mô hình đầu tiên của thiên văn học, quả cầu của bầu trời.
+Hãy ra ngoài vào một đêm quang, xa đèn đường, và ngắm bầu trời trong vài giờ. Điều bạn thấy cũng là điều con người đã thấy suốt hàng nghìn năm. Trước hết, ta mô tả nó. Rồi từ đó ta dựng mô hình đầu tiên của thiên văn học: quả cầu bầu trời.
 
 ## Điều bạn thấy trong một đêm
 
-Trước hết hãy quay mặt về phía nam. Các ngôi sao mọc ở bên trái, phía đông, leo lên theo những đường nghiêng, lên cao nhất khi đi qua phía nam, rồi hạ xuống ở bên phải, phía tây. Bây giờ hãy quay mặt về phía bắc. Một số ngôi sao ở đó không bao giờ lặn. Chúng đi quanh một điểm của bầu trời theo những đường tròn, ngược chiều kim đồng hồ, và Polaris, một ngôi sao sáng vừa phải, nằm gần như đúng ở điểm đó. @fig:sky-one-night cho thấy hai cảnh này, được tính cho sáu giờ của một đêm ở Hà Nội.
+Trước hết hãy quay mặt về phía nam. Các ngôi sao mọc ở bên trái, phía đông, rồi leo lên theo những đường xiên. Chúng lên cao nhất khi đi qua phía nam, rồi hạ dần xuống bên phải, phía tây. Giờ hãy quay mặt về phía bắc. Ở đây có những ngôi sao không bao giờ lặn. Chúng đi vòng tròn quanh một điểm trên bầu trời, ngược chiều kim đồng hồ. Polaris, một ngôi sao sáng vừa phải, nằm gần như đúng ở điểm đó. @fig:sky-one-night cho thấy hai cảnh này, tính cho sáu giờ của một đêm ở Hà Nội.
 
 ::: figure fig:sky-one-night {fig=a1-01-one-night width=1}
 Sáu giờ của bầu trời Hà Nội, từ 18:00 đến 24:00 ngày 1 tháng 1 năm 2027, tính bằng `skychart`. Mỗi đường là đường đi của một ngôi sao sáng, với một chấm ở vị trí của nó lúc 24:00. (a) Quay mặt về phía nam: các ngôi sao mọc ở phía đông (bên trái), lên cao nhất ở phía nam và lặn ở phía tây (bên phải). (b) Quay mặt về phía bắc: các ngôi sao quay ngược chiều kim đồng hồ quanh thiên cực, được đánh dấu bằng một chữ thập, cao $\qty{21}{°}$ trên đường chân trời.
 :::
 
-Có ba điều nổi bật. Thứ nhất, các ngôi sao giữ nguyên vị trí của chúng đối với nhau. Hình dạng của chòm Lạp Hộ vẫn như vậy suốt đêm và qua mọi năm; chỉ cả hình đó quay. Thứ hai, mọi ngôi sao quay quanh cùng một điểm với cùng một tốc độ, khoảng $\qty{15}{°}$ trong một giờ. Thứ ba, đêm hôm sau các ngôi sao trở lại cùng những vị trí đó sớm hơn khoảng bốn phút. Sau một tháng, bầu trời lúc 20:00 là bầu trời mà bạn đã thấy lúc 22:00 một tháng trước.
+Có ba điều nổi bật. Thứ nhất, các ngôi sao giữ nguyên vị trí đối với nhau. Hình chòm Lạp Hộ vẫn thế suốt đêm và qua mọi năm; chỉ cả hình đó quay. Thứ hai, mọi ngôi sao quay quanh cùng một điểm với cùng tốc độ, khoảng $\qty{15}{°}$ mỗi giờ. Thứ ba, đêm hôm sau các ngôi sao trở lại đúng những chỗ cũ sớm hơn khoảng bốn phút. Vì thế sau một tháng, bầu trời lúc 20:00 chính là bầu trời bạn đã thấy lúc 22:00 một tháng trước.
 
 ## Quả cầu như một mô hình
 
-Điều thứ nhất gợi ra một mô hình. Hãy hình dung các ngôi sao gắn cố định ở mặt trong của một quả cầu lớn, với bạn ở tâm. Quả cầu quay một vòng mỗi ngày quanh một trục đi qua bạn. Đây là **thiên cầu**. Nó là một mô hình của các hướng tới các ngôi sao, và không hơn thế. Mỗi ngôi sao có một hướng tính từ bạn, và một hướng là một điểm trên một mặt cầu bán kính bất kì có tâm ở bạn. Bán kính không quan trọng, nên ta có thể lấy nó bằng 1.
+Nếu các ngôi sao giữ nguyên chỗ của chúng, có lẽ chúng gắn trên cùng một vật đang quay. Hãy hình dung chúng gắn ở mặt trong của một quả cầu lớn, còn bạn ở tâm. Quả cầu quay mỗi ngày một vòng quanh một trục đi qua bạn. Đó là **thiên cầu**. Nó là mô hình của các hướng tới các ngôi sao, và không hơn thế. Mỗi ngôi sao có một hướng tính từ bạn, và mỗi hướng là một điểm trên mặt cầu có tâm ở bạn, bán kính bao nhiêu cũng được. Bán kính không quan trọng, nên ta lấy nó bằng 1.
 
-Thực ra quả cầu không quay. Trái Đất quay bên dưới nó, từ tây sang đông, mỗi ngày một vòng. Bầu trời có vẻ quay từ đông sang tây quanh trục của Trái Đất, giống như cây cối có vẻ chuyển động khi bạn nhìn ra cửa sổ một đoàn tàu. Đối với hướng của các ngôi sao, hai cách hình dung cho cùng một kết quả, và mô hình quả cầu quay dễ vẽ hơn.
+Nhưng quả cầu không quay. Chính Trái Đất quay bên dưới nó, từ tây sang đông, mỗi ngày một vòng. Vì thế bầu trời có vẻ quay từ đông sang tây quanh trục Trái Đất, giống như hàng cây có vẻ lướt qua cửa sổ con tàu. Với hướng của các ngôi sao, hai cách hình dung cho cùng kết quả, và quả cầu quay trên @fig:sky-sphere dễ vẽ hơn.
 
 ::: figure fig:sky-sphere {fig=a1-01-sphere width=1}
 Thiên cầu của một người quan sát O ở vĩ độ $\phi$ phía bắc. Đường chân trời là đường tròn lớn vuông góc với dây dọi; thiên đỉnh Z ở ngay phía trên. Trục của bầu trời đi qua O và các thiên cực P và P′; xích đạo trời là đường tròn lớn nằm chính giữa hai thiên cực. Kinh tuyến trời là đường tròn lớn đi qua thiên đỉnh và hai thiên cực, và nó cắt đường chân trời tại điểm bắc N và điểm nam S. Mũi tên chỉ chiều quay của bầu trời, từ đông sang tây.
@@ -36,7 +36,7 @@ Bầu trời quay quanh một trục song song với trục của Trái Đất. 
 
 ## Thiên cực và vĩ độ
 
-Trục của bầu trời song song với trục của Trái Đất, và các ngôi sao ở xa đến mức một đường thẳng song song đi qua bạn chỉ tới cùng một chỗ trên bầu trời. Vì vậy bạn có thể tìm góc của thiên cực trên đường chân trời của bạn từ một mặt cắt của Trái Đất đi qua hai cực và qua bạn, @fig:sky-pole-latitude.
+Thiên cực đứng cao bao nhiêu trên đường chân trời của bạn? Trục của bầu trời song song với trục Trái Đất. Các ngôi sao ở xa đến mức một đường thẳng song song đi qua bạn vẫn chỉ tới cùng một chỗ trên bầu trời. Vì vậy bạn tìm được góc đó từ một mặt cắt của Trái Đất đi qua hai cực và qua bạn, @fig:sky-pole-latitude.
 
 ::: derivation der:sky-pole-altitude (Độ cao của thiên cực bằng vĩ độ)
 Gọi O là người quan sát ở vĩ độ $\phi$, góc tại tâm Trái Đất giữa xích đạo và O. Dây dọi tại O hướng ra xa tâm, và đường chân trời tại O vuông góc với nó. Trục của Trái Đất vuông góc với mặt phẳng xích đạo. Vì vậy góc giữa dây dọi và trục bằng $\qty{90}{°} - \phi$, và đường thẳng từ O hướng tới thiên cực bắc hợp với dây dọi cùng góc đó. Khi đó góc của thiên cực trên đường chân trời là
@@ -48,7 +48,7 @@ $$ h_\mathrm{pole} = \qty{90}{°} - (\qty{90}{°} - \phi) = \phi . $$ {#eq:sky-p
 Một mặt cắt của Trái Đất đi qua hai cực và qua người quan sát O ở vĩ độ $\phi$, không theo tỉ lệ. Đường chân trời tại O vuông góc với dây dọi. Đường thẳng từ O tới thiên cực song song với trục của Trái Đất, nên nó hợp với đường chân trời góc $\phi$.
 :::
 
-Đây là điều chính của chương. Ở Bắc Cực, thiên cực ở thiên đỉnh. Ở xích đạo, nó nằm trên đường chân trời. Ở giữa hai nơi đó, độ cao của nó bằng vĩ độ. Một thủy thủ ở bán cầu bắc tìm vĩ độ của con tàu từ độ cao của sao Bắc Cực, từ rất lâu trước khi có những chiếc đồng hồ đủ tốt để tìm kinh độ. Trong @sec:sky-pole-lab, bạn làm điều tương tự bằng một điện thoại.
+Đây là điều chính của chương. Ở Bắc Cực, thiên cực ở thiên đỉnh. Ở xích đạo, nó nằm trên đường chân trời. Ở giữa hai nơi ấy, độ cao của nó bằng vĩ độ. Vì vậy người thủy thủ ở bán cầu bắc tìm được vĩ độ của con tàu từ độ cao của sao Bắc Cực. Cách này đã dùng được từ rất lâu trước khi có đồng hồ đủ tốt để tìm kinh độ. Trong @sec:sky-pole-lab, bạn làm điều tương tự bằng điện thoại.
 
 ::: example ex:sky-polaris-vietnam (Polaris nhìn từ Hà Nội và từ Thành phố Hồ Chí Minh)
 Hà Nội ở vĩ độ $\phi = \qty{21.03}{°}$ và Thành phố Hồ Chí Minh ở $\phi = \qty{10.82}{°}$. Theo @eq:sky-pole-altitude, thiên cực bắc đứng cao $\qty{21.03}{°}$ trên đường chân trời phía bắc của Hà Nội và $\qty{10.82}{°}$ trên đường chân trời phía bắc của Thành phố Hồ Chí Minh. Polaris không nằm đúng ở thiên cực. Năm 2027, xích vĩ của nó là $\qty{89.38}{°}$ (@sec:sky-coordinates), nên nó cách thiên cực $\qty{0.62}{°}$ và mỗi ngày vẽ một đường tròn nhỏ quanh thiên cực. Độ cao của nó dao động giữa $\phi - \qty{0.62}{°}$ và $\phi + \qty{0.62}{°}$: từ Hà Nội, giữa $\qty{20.41}{°}$ và $\qty{21.65}{°}$, và từ Thành phố Hồ Chí Minh, giữa $\qty{10.20}{°}$ và $\qty{11.44}{°}$. Lúc 20:00 ngày 1 tháng 1 năm 2027, Polaris ở gần đỉnh đường tròn của nó, và `skychart` cho $\qty{21.65}{°}$ từ Hà Nội và $\qty{11.44}{°}$ từ Thành phố Hồ Chí Minh.
@@ -56,7 +56,7 @@ Hà Nội ở vĩ độ $\phi = \qty{21.03}{°}$ và Thành phố Hồ Chí Minh
 
 ## Ba vĩ độ
 
-Độ nghiêng của trục quyết định các ngôi sao chuyển động như thế nào đối với bạn. @fig:sky-three-latitudes cho thấy thiên cầu ở ba nơi.
+Bầu trời quay như nhau với mọi người, nhưng trông không giống nhau ở mọi nơi. Trục của nó nghiêng bao nhiêu so với đường chân trời của bạn quyết định các ngôi sao chuyển động ra sao trước mắt bạn. @fig:sky-three-latitudes cho thấy thiên cầu ở ba nơi.
 
 ::: figure fig:sky-three-latitudes {fig=a1-01-three-latitudes width=1}
 Thiên cầu ở ba vĩ độ, với đường đi của bốn ngôi sao trong một ngày. Đường chân trời là đường đậm, và phần của mỗi đường đi nằm dưới nó được vẽ nét đứt. (a) Ở Bắc Cực, thiên cực ở thiên đỉnh, và mỗi ngôi sao chuyển động trên một đường tròn song song với đường chân trời; không ngôi sao nào mọc hay lặn. (b) Ở xích đạo, cả hai thiên cực nằm trên đường chân trời, và mỗi ngôi sao mọc thẳng đứng lên và ở trên bầu trời 12 giờ. (c) Ở vĩ độ $\qty{21}{°}$ B, vĩ độ của Hà Nội, các đường đi nghiêng; các ngôi sao gần thiên cực bắc không bao giờ lặn và các ngôi sao gần thiên cực nam không bao giờ mọc.
@@ -66,7 +66,7 @@ Thiên cầu ở ba vĩ độ, với đường đi của bốn ngôi sao trong m
 
 ## Sao quanh cực
 
-Ở một vĩ độ $\phi$ phía bắc, một ngôi sao gần thiên cực bắc chuyển động trên một đường tròn nhỏ quanh thiên cực. Nếu đường tròn này luôn ở trên đường chân trời, ngôi sao không bao giờ lặn. Đó là một **sao quanh cực**. Một ngôi sao gần thiên cực nam chuyển động trên một đường tròn luôn ở dưới đường chân trời, và nó không bao giờ mọc.
+Có những ngôi sao phía bắc không bao giờ lặn, như cảnh phía bắc trên @fig:sky-one-night cho thấy. Đó là những sao nào? Ở vĩ độ $\phi$ phía bắc, một ngôi sao gần thiên cực bắc chuyển động trên một đường tròn nhỏ quanh thiên cực. Nếu đường tròn này luôn ở trên đường chân trời, ngôi sao không bao giờ lặn: đó là một **sao quanh cực**. Tương tự, một ngôi sao gần thiên cực nam chuyển động trên một đường tròn luôn ở dưới đường chân trời, nên nó không bao giờ mọc.
 
 Xích vĩ $\delta$ của một ngôi sao là góc của nó về phía bắc tính từ xích đạo trời, mang dấu âm ở phía nam (@sec:sky-coordinates). Vì vậy ngôi sao cách thiên cực bắc $\qty{90}{°} - \delta$, và mỗi ngày nó đi quanh thiên cực trên một đường tròn có bán kính góc bằng góc đó.
 
@@ -90,7 +90,7 @@ Vậy câu trả lời cho câu hỏi thứ nhất của @fig:sky-predict là Ko
 
 ## Các ngôi sao không nằm trên một mặt cầu
 
-Thiên cầu là một mô hình của các hướng. Nó không nói gì về khoảng cách, và sẽ sai nếu hiểu nó như một cái vỏ có thật. Những ngôi sao trông gần nhau trên bầu trời có thể ở những khoảng cách chênh nhau nhiều lần. Trong chòm Lạp Hộ, Bellatrix cách chúng ta khoảng 250 năm ánh sáng và Rigel khoảng 860 năm ánh sáng. @fig:sky-star-distances đặt hai mươi ngôi sao sáng lên một thang khoảng cách.
+Thiên cầu là mô hình của các hướng. Nó không nói gì về khoảng cách, nên sẽ sai nếu coi nó là một cái vỏ có thật. Hai ngôi sao trông gần nhau trên bầu trời có thể ở những khoảng cách chênh nhau nhiều lần. Trong chòm Lạp Hộ, Bellatrix cách ta khoảng 250 năm ánh sáng, còn Rigel khoảng 860 năm ánh sáng. @fig:sky-star-distances đặt hai mươi ngôi sao sáng lên một thang khoảng cách.
 
 ::: figure fig:sky-star-distances {fig=a1-01-star-distances width=1}
 Khoảng cách của hai mươi ngôi sao sáng, trên một thang logarit tính bằng năm ánh sáng, làm tròn từ các bảng của @fraknoi2022. Chúng trải trên một khoảng gấp khoảng 600 lần, từ Alpha Centauri ở 4,4 năm ánh sáng đến Deneb ở khoảng 2600 năm ánh sáng. Khoảng cách của Betelgeuse, Antares và Deneb có độ bất định từ 20 phần trăm trở lên. Mặt Trăng và Mặt Trời, ở 1,3 giây ánh sáng và 8,3 phút ánh sáng, sẽ nằm xa ngoài mép trái.

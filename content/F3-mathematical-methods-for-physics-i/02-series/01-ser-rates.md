@@ -10,15 +10,15 @@ This limit is the derivative of $x$ with respect to $t$, the object of math3:N1,
 The position $x$ of a car against the time $t$. The chord between $t$ and $t + \Delta t$ has the slope $\Delta x / \Delta t$, the mean speed. As $\Delta t$ shrinks, the chord turns into the tangent at $t$ (accent), whose slope is the speed $v(t)$.
 :::
 
-Every rate in physics is a derivative of this kind. Examples are the speed of a car, the rate at which a cup of coffee cools, the current into a capacitor and the rate at which the pressure changes with height. The text writes the derivative of a function $f$ of $x$ as $\mathrm{d}f/\mathrm{d}x$ or $f'(x)$. The second derivative is $\mathrm{d}^2f/\mathrm{d}x^2$ or $f''(x)$. A dot is a derivative with respect to time: $\dot{x} = \mathrm{d}x/\mathrm{d}t$. A derivative has the units of the quotient: a position in metres and a time in seconds give a speed in metres per second.
+Every rate in physics is a derivative of this kind. The speed of a car is one. So are the cooling of a cup of coffee, the current into a capacitor and the change of pressure with height. The text writes the derivative of a function $f$ of $x$ as $\mathrm{d}f/\mathrm{d}x$ or $f'(x)$. The second derivative is $\mathrm{d}^2f/\mathrm{d}x^2$ or $f''(x)$. A dot is a derivative with respect to time: $\dot{x} = \mathrm{d}x/\mathrm{d}t$. A derivative has the units of the quotient: a position in metres and a time in seconds give a speed in metres per second.
 
 ## The slope of a measured curve
 
-In a measurement you do not have a formula for $x(t)$. You have a list of readings: the position at the times $t_0$, $t_0 + h$, $t_0 + 2h$, and so on, as a video gives them at a fixed number of frames each second. The step $h$ cannot shrink to zero. So you replace the derivative by a difference quotient with a finite step. The forward difference uses the reading at $t$ and the next one:
+In a measurement you do not have a formula for $x(t)$. You have a list of readings, as a video gives them at a fixed number of frames each second: the position at $t_0$, $t_0 + h$, $t_0 + 2h$, and so on. The step $h$ cannot shrink to zero. So you replace the derivative by a difference quotient with a finite step. The forward difference uses the reading at $t$ and the next one:
 $$ f'(t) \approx \frac{f(t + h) - f(t)}{h} . $$ {#eq:ser-forward}
 The central difference uses the readings on both sides of $t$:
 $$ f'(t) \approx \frac{f(t + h) - f(t - h)}{2h} . $$ {#eq:ser-central}
-Both tend to $f'(t)$ as $h \to 0$, but at a finite step they are not equally good. @fig:ser-differences a shows why. The forward chord starts at $t$ and leans toward the curve on one side, so on a bent curve its slope is the slope at a point near $t + h/2$, not at $t$. The central chord is balanced about $t$. On a parabola it is parallel to the tangent at $t$, and the central difference is exact.
+Both tend to $f'(t)$ as $h \to 0$, but at a finite step they are not equally good. @fig:ser-differences a shows why. The forward chord starts at $t$ and reaches to one side only. On a bent curve its slope is the slope at a point near $t + h/2$, not at $t$. The central chord is balanced about $t$. On a parabola it is parallel to the tangent at $t$, and the central difference is exact.
 
 ::: figure fig:ser-differences {fig=f3-02-differences width=1}
 (a) Three readings of a curve at $t - h$, $t$ and $t + h$. The forward chord (dashed) and the central chord (accent) against the tangent at $t$ (solid). (b) The error of the two differences for $f(t) = \sin t$ at $t = 1$, against the step $h$, on log-log axes. The error of the forward difference falls as $h$, and the error of the central difference as $h^2$. Below $h \approx 10^{-5}$ the rounding of the computer takes over, and the errors grow again.
@@ -32,10 +32,10 @@ The forward difference has an error in proportion to $h$: halve the step, and th
 
 A real reading has an error of its own. A ruler on a video gives a height to about half a centimetre, and a timer gives a time to its last digit. Call the error of a reading $\delta$. The central difference divides the difference of two readings by $2h$, so a reading error $\delta$ gives an error of about $\delta/h$ in the slope. The smaller the step, the larger this error: two close readings differ by little, and the noise is a large part of that little.
 
-Two errors pull in opposite directions. A large step bends the chord away from the tangent, with an error of about $h^2\lvert f''' \rvert/6$. A small step lets the noise in, with an error of about $\delta/h$. The total is smallest when the two are of the same size, near $h \approx (3\delta/\lvert f''' \rvert)^{1/3}$. A computer has the same problem with its own rounding, with $\delta$ near $10^{-16}$ of the value: @fig:ser-differences b shows the error first fall and then grow again as the step shrinks. @exr:ser-rounding-step finds the best step.
+Two errors pull in opposite directions. A large step bends the chord away from the tangent, with an error of about $h^2\lvert f''' \rvert/6$. A small step lets the noise in, with an error of about $\delta/h$. The total is smallest when the two are of the same size, near $h \approx (3\delta/\lvert f''' \rvert)^{1/3}$. A computer has the same problem with its own rounding, where $\delta$ is near $10^{-16}$ of the value. In @fig:ser-differences b the error first falls and then grows again as the step shrinks. @exr:ser-rounding-step finds the best step.
 
 ::: example ex:ser-phone-speed (The speed of a falling phone)
-You drop a phone from rest onto a cushion and film it with a second phone at 60 frames per second next to a metre rule. Every third frame, \qty{0.05}{s} apart, you read the height of the bottom of the phone above the cushion to the nearest millimetre. Three of the readings are $y_1 = \qty{1.015}{m}$ at $t_1 = \qty{0.40}{s}$, $y_2 = \qty{0.807}{m}$ at $t_2 = \qty{0.45}{s}$ and $y_3 = \qty{0.574}{m}$ at $t_3 = \qty{0.50}{s}$. Find the speed of the phone at $t_2$.
+You drop a phone from rest onto a cushion, next to a metre rule, and film it with a second phone at 60 frames per second. Every third frame, \qty{0.05}{s} apart, you read the height of the bottom of the phone above the cushion to the nearest millimetre. Three of the readings are $y_1 = \qty{1.015}{m}$ at $t_1 = \qty{0.40}{s}$, $y_2 = \qty{0.807}{m}$ at $t_2 = \qty{0.45}{s}$ and $y_3 = \qty{0.574}{m}$ at $t_3 = \qty{0.50}{s}$. Find the speed of the phone at $t_2$.
 
 *Estimate.* A body that falls from rest has the speed $g t_2$, about $10 \times 0.45 = 4.5$ metres per second, downward.
 
@@ -54,13 +54,13 @@ The heights of the falling phone of @ex:ser-phone-speed at three frames, \qty{0.
 
 The second derivative comes from three readings in the same way:
 $$ f''(t) \approx \frac{f(t + h) - 2f(t) + f(t - h)}{h^2} . $$ {#eq:ser-second-difference}
-With the readings of @ex:ser-phone-speed, $(0.574 - 2 \times 0.807 + 1.015)/0.05^2 = \qty{-10.0}{m/s^2}$. The true value is $-g = -\const{g}$. The error of 2 percent comes from the rounding of the heights to a millimetre: a reading error $\delta$ gives an error of up to $4\delta/h^2$, here $4 \times 0.0005 / 0.0025 = \qty{0.8}{m/s^2}$. A second derivative from data amplifies the noise much more than a first derivative does. To measure $g$ from a video, fit a parabola to many readings instead (@exr:ser-ball-video).
+With the readings of @ex:ser-phone-speed, $(0.574 - 2 \times 0.807 + 1.015)/0.05^2 = \qty{-10.0}{m/s^2}$. The true value is $-g = -\const{g}$. The error of 2 percent comes from the rounding of the heights to a millimetre. A reading error $\delta$ gives an error of up to $4\delta/h^2$, here $4 \times 0.0005 / 0.0025 = \qty{0.8}{m/s^2}$. A second derivative from data amplifies the noise much more than a first derivative does. To measure $g$ from a video, fit a parabola to many readings instead (@exr:ser-ball-video).
 
 ## The chain rule for a rate
 
 Often you know how a quantity changes with one variable, and that variable changes with time. The chain rule joins the two rates:
 $$ \frac{\mathrm{d}f}{\mathrm{d}t} = \frac{\mathrm{d}f}{\mathrm{d}x} \, \frac{\mathrm{d}x}{\mathrm{d}t} . $$ {#eq:ser-chain}
-Read it as a product of two rates. If the temperature of the air falls by \qty{6.5}{K} for each kilometre of height, and a balloon rises at \qty{5}{m/s}, the balloon feels the temperature fall at $(\qty{6.5}{K/km})(\qty{0.005}{km/s}) = \qty{0.033}{K/s}$, about \qty{2}{K} each minute.
+Read it as a product of two rates. The temperature of the air falls by \qty{6.5}{K} for each kilometre of height, say, and a balloon rises at \qty{5}{m/s}. Then the balloon feels the temperature fall at $(\qty{6.5}{K/km})(\qty{0.005}{km/s}) = \qty{0.033}{K/s}$, about \qty{2}{K} each minute.
 
 ::: example ex:ser-lift-pressure (The barometer of a phone in a lift)
 <!-- phb:allow U003 p is the pressure here, not a dipole moment -->

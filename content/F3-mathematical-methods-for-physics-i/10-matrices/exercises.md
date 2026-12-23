@@ -45,7 +45,7 @@ Three planes that go through one line, as in part (b) of @exr:mtx-planes. The co
 ## Matrices as maps
 
 ::: exercise exr:mtx-rotate {level=1 kind=computation}
-(a) Turn the vector $(2, 1)$ by $90^\circ$ and by $45^\circ$ anticlockwise, and check the lengths. (b) The matrix with the rows $(0.8, -0.6)$ and $(0.6, 0.8)$ is a rotation. Find its angle. (c) Show that $\mathsf{R}(\theta)\,\mathsf{R}(-\theta) = \mathsf{I}$.
+(a) Turn the vector $(2, 1)$ by $90^\circ$ and by $45^\circ$ counterclockwise, and check the lengths. (b) The matrix with the rows $(0.8, -0.6)$ and $(0.6, 0.8)$ is a rotation. Find its angle. (c) Show that $\mathsf{R}(\theta)\,\mathsf{R}(-\theta) = \mathsf{I}$.
 :::
 
 ::: exercise exr:mtx-order {level=1 kind=computation}
@@ -104,4 +104,18 @@ Take the system $x + y = 2$, $x + (1 + \varepsilon)\,y = 2 + \varepsilon$, with 
 
 ::: exercise exr:mtx-centring {level=2 kind=data}
 (a) Show that if the $x_i$ are measured from their mean, so that $\sum x_i = 0$, the normal equations @eq:mtx-normal give $a = \bar{y}$, the mean of the $y_i$, and $b = \sum x_i y_i / \sum x_i^2$. (b) Do the fit of @ex:mtx-co2 again with $x$ the years after 2005. Use $\sum x_i y_i = 4995.74$ and $\sum x_i^2 = 2480$, and compare with @ex:mtx-co2. (c) Find the condition number of each of the two matrices of the normal equations.
+:::
+
+## The network lab
+
+::: exercise exr:mtx-lab-analysis {level=2 kind=data}
+Use the readings of the table in @lab:mtx-network. (a) Find the current $V/R$ in each resistor. (b) Build the matrix of @eq:mtx-opening-system with the measured resistances, and solve it with the measured \qty{9.42}{V} of the battery. Find the current in each resistor and compare it with (a). (c) Check the loop rule round each of the five loops with the measured voltages, and the junction rule at the centre. Which reading would you take again?
+:::
+
+::: exercise exr:mtx-lab-tolerance {level=2 kind=computation}
+In the network of @fig:mtx-opening, with the marked values and \qty{9.0}{V}, the current in $R_8$ is \qty{0.188}{mA}. (a) Raise $R_3$ by 1 percent, solve again, and find the change of the current in $R_8$ in percent. Do the same for $R_1$, and find the change of the current in $R_1$ too. (b) Each resistor has a tolerance of 5 percent. Set each one to the end of its range that lowers the current in $R_8$, and then to the end that raises it. Find the two currents. (c) Why is the current in $R_8$ so much more sensitive than the current in $R_1$?
+:::
+
+::: exercise exr:mtx-lab-ammeter {level=2 kind=computation}
+You measure the current in $R_1$ of @lab:mtx-network with the meter on its range for current, which has a resistance of \qty{10}{Ω}. The meter goes in series with $R_1$. (a) Which entries of the matrix of @eq:mtx-opening-system change, and by how much? (b) With the marked values and \qty{9.0}{V}, find the current in $R_1$ with and without the meter. (c) Compare the change with the differences of the lab. Does the meter disturb the measurement?
 :::

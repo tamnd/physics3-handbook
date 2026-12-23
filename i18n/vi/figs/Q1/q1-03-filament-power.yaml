@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-03-filament-power.py in Vietnamese.
+'slope 4.78': 'hệ số góc 4,78'
+'slope 4': 'hệ số góc 4'
+'slope 5': 'hệ số góc 5'
+'A plot of the power of the bulb in watts, from 0.1 to 1 on a logarithmic axis, against the temperature of the filament from 1400 to 2400 K on a logarithmic axis. Six dots rise from 0.12 W at 1496 K to 0.85 W at 2232 K close to a solid line labelled slope 4.78. A dashed line labelled slope 4 and a dotted line labelled slope 5 cross the solid line in the middle of the dots; the dashed line is less steep and the dotted line is a little steeper.': 'Một đồ thị của công suất của bóng đèn theo oát, từ 0,1 đến 1 trên một trục logarit, theo nhiệt độ của dây tóc từ 1400 đến 2400 K trên một trục logarit. Sáu chấm đi lên từ 0,12 W tại 1496 K đến 0,85 W tại 2232 K gần một đường liền nét có nhãn hệ số góc 4,78. Một đường nét đứt có nhãn hệ số góc 4 và một đường chấm chấm có nhãn hệ số góc 5 cắt đường liền nét ở giữa các chấm; đường nét đứt ít dốc hơn và đường chấm chấm dốc hơn một chút.'

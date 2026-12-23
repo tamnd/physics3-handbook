@@ -1,0 +1,95 @@
+# A1, chapter 5, fig:spc-redshift-comb. Four Balmer lines of hydrogen at rest (top) and shifted by the motion of the
+# source (bottom), as dark lines on two strips from 400 to 700 nm, as the still program
+# figs/A1/a1-05-redshift-comb.py, with the air wavelengths of data/Q1/nist-h-lines and c = 299 792.458 km/s of
+# figs/A1/_a1_05.py. The reader sets the radial velocity v_r from -7000 to +7000 km/s. By eq:spc-radial-velocity
+# and eq:spc-redshift, z = v_r/c, and each line moves by z lambda_0, so the shift in nm grows with the wavelength
+# while z stays the same. A third strip shows H-alpha close up, so that the shifts of stars, a fraction of a
+# nanometre, show too. At the start value, 5995.85 km/s, z = 0.0200000 and the figure is the still.
+inputs:
+  - key: v
+    label:
+      en: "Radial velocity, <var>v</var><sub>r</sub> (km/s)"
+      vi: "Vận tốc xuyên tâm, <var>v</var><sub>r</sub> (km/s)"
+    min: -7000
+    max: 7000
+    step: 0.01
+    start: 5995.85
+readout:
+  - key: z
+    label:
+      en: "Redshift, <var>z</var> = <var>v</var><sub>r</sub>/<var>c</var>"
+      vi: "Dịch chuyển đỏ, <var>z</var> = <var>v</var><sub>r</sub>/<var>c</var>"
+    unit: ""
+    digits: 6
+  - key: d3
+    label:
+      en: "Shift of H<var>α</var>, <var>zλ</var><sub>0</sub>"
+      vi: "Độ dịch của H<var>α</var>, <var>zλ</var><sub>0</sub>"
+    unit: "nm"
+    digits: 4
+  - key: l3
+    label:
+      en: "H<var>α</var> is seen at"
+      vi: "H<var>α</var> được thấy ở"
+    unit: "nm"
+    digits: 3
+  - key: d6
+    label:
+      en: "Shift of H<var>δ</var>, <var>zλ</var><sub>0</sub>"
+      vi: "Độ dịch của H<var>δ</var>, <var>zλ</var><sub>0</sub>"
+    unit: "nm"
+    digits: 4
+say:
+  red:
+    en: "The source moves away at {vr} km/s, so z = v_r/c = {z}. Every line moves to the red by zλ₀: H-delta by {d6} nm and H-alpha by {d3} nm, to {l3} nm. The redder the line, the larger its shift, while z is the same for all four."
+    vi: "Nguồn ra xa với tốc độ {vr} km/s, nên z = v_r/c = {z}. Mọi vạch lệch về phía đỏ một lượng zλ₀: H-delta lệch {d6} nanômét và H-alpha lệch {d3} nanômét, tới {l3} nanômét. Vạch càng đỏ thì độ dịch càng lớn, còn z như nhau cho cả bốn vạch."
+  blue:
+    en: "The source comes closer, v_r = {vr} km/s, so z = v_r/c = {z}, a blueshift. Every line moves to the blue by zλ₀: H-delta by {d6} nm and H-alpha by {d3} nm, to {l3} nm. The redder the line, the larger its shift."
+    vi: "Nguồn lại gần, v_r = {vr} km/s, nên z = v_r/c = {z}, một dịch chuyển xanh. Mọi vạch lệch về phía lam một lượng zλ₀: H-delta lệch {d6} nanômét và H-alpha lệch {d3} nanômét, tới {l3} nanômét. Vạch càng đỏ thì độ dịch càng lớn."
+  rest:
+    en: "The source does not move along the line of sight, so z = 0 and every line sits at its place at rest: H-alpha at {l3} nm."
+    vi: "Nguồn không chuyển động dọc theo đường ngắm, nên z = 0 và mọi vạch nằm ở chỗ của nó khi đứng yên: H-alpha ở {l3} nanômét."
+checks:
+  # The start value is the still and the caption of fig:spc-redshift-comb: z = 0.02, H-delta moves by 8.2 nm and
+  # H-alpha by 13.1 nm; the still program asserts the shifts 8.20, 8.68, 9.72 and 13.13 nm.
+  - in: {}
+    out: {z: 0.0200000028019384, d6: 8.2034691492806, d5: 8.680945216173518, d4: 9.722701362120324, d3: 13.125581838853332, l3: 669.4045818388533, say: red}
+  # The caption of fig:spc-doppler-lines: a star that moves away at 100 km/s shifts H-alpha by 0.219 nm.
+  # 07-spc-misconceptions: at 100 km/s, z = 3.3e-4.
+  - in: {v: 100}
+    out: {z: 0.00033356409519815205, d3: 0.21891111083254802, say: red}
+  # The same caption: a star that comes closer at 100 km/s shifts it by -0.219 nm, to the blue.
+  - in: {v: -100}
+    out: {z: -0.00033356409519815205, d3: -0.21891111083254802, say: blue}
+  # ex:spc-star-halpha: H-alpha at 656.50 nm, 0.22 nm from 656.28 nm, gives v_r = 1.0e2 km/s; 100.5 km/s puts it there.
+  - in: {v: 100.5}
+    out: {d3: 0.22000566638671076, l3: 656.4990056663868, say: red}
+  # The text after ex:spc-star-halpha: Barnard's star, v_r = -110.47 km/s (Gaia DR3), shifts H-alpha by
+  # -0.2418 nm, to 656.04 nm.
+  - in: {v: -110.47}
+    out: {d3: -0.24183110413671582, l3: 656.0371688958633, say: blue}
+  # chk:spc-doppler, item 3, and its answer: z = 0.01 (v_r = c/100) shifts H-beta by 4.86 nm and H-alpha by 6.56 nm.
+  - in: {v: 2997.92}
+    out: {z: 0.00999998472276444, d4: 4.861342573201091, d3: 6.562779973871124}
+  # The text after eq:spc-radial-velocity: 3000 km/s is a hundredth of the speed of light.
+  - in: {v: 3000}
+    out: {z: 0.010006922855944561, d3: 6.567333324976441}
+  # exr:spc-earth-orbit (b) and its answer: the Earth at 29.8 km/s shifts H-alpha by 0.0652 nm.
+  - in: {v: 29.8}
+    out: {d3: 0.06523551102809931, say: red}
+  # exr:spc-galaxy-lines (b) and (d): v_r = 4.50e3 km/s, z = 0.01500, H-alpha at 666.12 nm, 9.84 nm from its place.
+  - in: {v: 4496.89}
+    out: {z: 0.015000010440556181, d3: 9.84419185191777, l3: 666.1231918519177}
+  # exr:spc-binary (e) and its answer: the two stars differ by 165 km/s, so their H-alpha lines are 0.361 nm apart.
+  - in: {v: 165}
+    out: {d3: 0.36120333287370426}
+  # ex:spc-sun-edge and fig:spc-sun-rotation: the edge of the Sun at 2.0 km/s shifts H-alpha by 0.0044 nm.
+  - in: {v: 2}
+    out: {d3: 0.00437822221665096}
+  # The text after eq:spc-redshift: a source that comes closer has z < 0, a blueshift. The comb of
+  # fig:spc-redshift-comb run the other way, z = -0.02.
+  - in: {v: -5995.85}
+    out: {z: -0.0200000028019384, d3: -13.125581838853332, say: blue}
+  # A source at rest along the line of sight (chk:spc-doppler, item 4): no shift.
+  - in: {v: 0}
+    out: {z: 0, d3: 0, l3: 656.279, say: rest}

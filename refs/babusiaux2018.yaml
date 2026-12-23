@@ -1,0 +1,12 @@
+key: babusiaux2018
+type: article
+authors: [Gaia Collaboration, C. Babusiaux, F. van Leeuwen, M. A. Barstow, C. Jordi, A. Vallenari, others]
+title: "Gaia Data Release 2: Observational Hertzsprung-Russell diagrams"
+journal: Astronomy and Astrophysics
+volume: 616
+year: 2018
+pages: "A10"
+doi: 10.1051/0004-6361/201832843
+url: "https://arxiv.org/abs/1804.09378"
+open: true
+note: "The HR diagrams of Gaia DR2, with lists of the members of nearby open clusters. A1 Chapter 6 takes the 515 members of the Hyades of its Table A1a (VizieR J/A+A/616/A10) for the data set gaia-dr3-hyades, and compares with its fit of the Hyades in Table A.3, a parallax of 21.052 plus or minus 0.065 mas from DR2 and a velocity towards RA 97.54 and Dec +6.81 degrees. Section 2.1 and appendix B give the filters on the parallax, the photometry and the astrometric fit that clean the diagram of the near stars; A1 Chapter 8 uses them for the Hess diagram of the data set gaia-dr3-100pc."

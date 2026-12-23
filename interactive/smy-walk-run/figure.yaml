@@ -1,0 +1,69 @@
+# F1, chapter 6, fig:smy-walk-run. The speed of the change from a walk to a run against the acceleration of gravity,
+# as figs/F1/f1-06-walk-run.py, with the curves of Fr = 0.5 and Fr = 1, the means of the tests of Kram, Domingo and
+# Ferris in simulated gravity and the mean of the people of De Witt and colleagues on the Moon. The reader sets the
+# gravity and the length of the leg. The curves follow the leg, the walker at the upper left is a pendulum upside
+# down with that leg, and a ring moves along the curve of Fr = 0.5. At the start values, 9.81 m/s^2 and 0.89 m, the
+# graph is the still picture with the ring at 2.09 m/s.
+inputs:
+  - key: g
+    label:
+      en: "Acceleration of gravity, <var>g</var> (m/s²)"
+      vi: "Gia tốc trọng trường, <var>g</var> (m/s²)"
+    min: 0.5
+    max: 10
+    step: 0.01
+    start: 9.81
+  - key: L
+    label:
+      en: "Length of the leg, <var>L</var> (m)"
+      vi: "Chiều dài chân, <var>L</var> (m)"
+    min: 0.3
+    max: 1.2
+    step: 0.01
+    start: 0.89
+readout:
+  - key: v
+    label:
+      en: "speed of the change at Fr = 0.5, <var>v</var>"
+      vi: "tốc độ chuyển dáng đi tại Fr = 0,5, <var>v</var>"
+    unit: "m/s"
+    digits: 2
+  - key: v1
+    label:
+      en: "limit of a walk at Fr = 1"
+      vi: "giới hạn của đi bộ tại Fr = 1"
+    unit: "m/s"
+    digits: 2
+  - key: gr
+    label:
+      en: "<var>g</var> over the gravity of the Earth"
+      vi: "<var>g</var> chia cho trọng lực của Trái Đất"
+    unit: ""
+    digits: 2
+say:
+  kram:
+    en: "This walker changes to a run near {v} m/s, at Fr = 0.5, and cannot walk faster than {v1} m/s, at Fr = 1. Down to 0.4 of the gravity of the Earth, the tests found the change at Fr from 0.45 to 0.56."
+    vi: "Người đi bộ này chuyển sang chạy ở gần {v} mét trên giây, tại Fr = 0,5, và không thể đi bộ nhanh hơn {v1} mét trên giây, tại Fr = 1. Xuống tới 0,4 trọng lực của Trái Đất, các phép thử thấy sự chuyển xảy ra tại Fr từ 0,45 đến 0,56."
+  low:
+    en: "Fr = 0.5 gives {v} m/s, and Fr = 1 gives {v1} m/s. Below 0.4 of the gravity of the Earth, the tests found the change at a higher Fr, up to 1.13 at 0.1 of it, and on the Moon at 1.42 m/s. Here the law of one Fr fails."
+    vi: "Fr = 0,5 cho {v} mét trên giây, còn Fr = 1 cho {v1} mét trên giây. Dưới 0,4 trọng lực của Trái Đất, các phép thử thấy sự chuyển xảy ra tại Fr cao hơn, tới 1,13 khi trọng lực chỉ còn 0,1 của nó, và trên Mặt Trăng ở 1,42 mét trên giây. Ở đây định luật một giá trị Fr không còn đúng."
+checks:
+  # The start values: ex:smy-walk-run (a), v = sqrt(0.5 x 9.81 x 0.89) = 2.09 m/s (figs/F1/_f1_06.py, walk_run(0.89))
+  - in: {}
+    out: {v: 2.089365932525942, v1: 2.9548096385384963, gr: 1, say: kram}
+  # ex:smy-walk-run (b), on the Moon: v = sqrt(0.5 x 1.62 x 0.89) = 0.85 m/s; at Fr = 1 it is 1.20 m/s (_f1_06.py)
+  - in: {g: 1.62}
+    out: {v: 0.8490583018850943, v1: 1.2007497657713702, gr: 0.1651376146788991, say: low}
+  # chk:smy-froude 1, a child with a leg of 0.50 m: 1.57 m/s with g_n, and 1.57 m/s with the 9.81 m/s^2 of the slider
+  - in: {L: 0.5}
+    out: {v: 1.5660459763365826, v1: 2.2147234590350102, gr: 1, say: kram}
+  # The bound of the tests at 0.4 of 9.81 m/s^2 (ex:smy-walk-run, The test, kram1997), on each side of it
+  - in: {g: 3.92}
+    out: {v: 1.3207573584879244, v1: 1.8678329689776867, gr: 0.39959225280326194, say: low}
+  - in: {g: 3.93}
+    out: {v: 1.3224409249565743, v1: 1.870213891510808, gr: 0.40061162079510704, say: kram}
+  # The corners of the sliders
+  - in: {g: 0.5, L: 0.3}
+    out: {v: 0.27386127875258304, v1: 0.3872983346207417, gr: 0.0509683995922528, say: low}
+  - in: {g: 10, L: 1.2}
+    out: {v: 2.449489742783178, v1: 3.4641016151377544, gr: 1.019367991845056, say: kram}

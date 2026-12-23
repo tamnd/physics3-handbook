@@ -43,7 +43,7 @@ Kilômét trên giờ (km/h) trên đồng hồ tốc độ của ô tô cũng l
 ## Đổi đơn vị
 
 Một phân số có tử số và mẫu số là cùng một đại lượng thì bằng một. Một kilômét là 1000 mét, nên
-$$ \frac{\qty{1000}{m}}{\qty{1}{km}} = 1 \quad \text{and} \quad \frac{\qty{1}{h}}{\qty{3600}{s}} = 1. $$
+$$ \frac{\qty{1000}{m}}{\qty{1}{km}} = 1 \quad \text{và} \quad \frac{\qty{1}{h}}{\qty{3600}{s}} = 1. $$
 Nhân với một không làm thay đổi một đại lượng. Vì vậy bạn có thể nhân một tốc độ tính bằng km/h với hai phân số này. Các đơn vị nằm ở cả tử số và mẫu số triệt tiêu nhau, giống như các số, và chỉ còn lại các đơn vị bạn muốn. @fig:msr-unit-chain cho thấy chuỗi thừa số này.
 
 ::: figure fig:msr-unit-chain {fig=s14-01-unit-chain width=0.95}

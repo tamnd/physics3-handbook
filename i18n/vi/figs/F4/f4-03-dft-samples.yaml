@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-03-dft-samples.py in Vietnamese.
+'(a)~the samples': '(a)~các mẫu'
+'(b)~the discrete transform': '(b)~biến đổi rời rạc'
+'(a) A graph against the time from minus 8 to 8 milliseconds: a dashed bell of height 1 and 32 dots on it, half a millisecond apart. (b) A graph against the frequency from minus 1 to 1 kilohertz: a coloured bell of height 1 with 32 dots on it, 62.5 hertz apart.': '(a) Đồ thị theo thời gian từ âm 8 tới 8 mili giây: một chuông nét đứt cao 1 với 32 chấm trên đó, cách nhau nửa mili giây. (b) Đồ thị theo tần số từ âm 1 tới 1 kilôhéc: một chuông có màu cao 1 với 32 chấm trên đó, cách nhau 62,5 héc.'

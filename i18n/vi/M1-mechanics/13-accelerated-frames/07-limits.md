@@ -1,12 +1,12 @@
 ---
 title: Giới hạn của cơ học Newton
 source: content/M1-mechanics/13-accelerated-frames/07-limits.md
-source_hash: "45fb172a"
+source_hash: "ef3f1012"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Tập này đã dùng các định luật Newton cho ô tô, hành tinh, con lắc và tên lửa, và chúng phù hợp với mỗi phép đo đến độ chính xác của phép đo. Chúng không chính xác tuyệt đối. Chúng sai với những vật chuyển động với tốc độ gần tốc độ ánh sáng $c$, với đồng hồ và quỹ đạo trong trường hấp dẫn mạnh, và với những vật nhỏ cỡ nguyên tử. Mục này chỉ ra mỗi chỗ sai bằng một con số, và cho biết sai số của cơ học Newton lớn đến đâu ở những nơi ta dùng nó.
+Bản đồ trên điện thoại của bạn hoạt động nhờ đồng hồ của các vệ tinh GPS, và các đồng hồ này đã được chỉnh cho chạy chậm đi trước khi phóng. Các định luật Newton không cho lí do nào để làm vậy. Trong tập này, ta đã dùng chúng cho ô tô, hành tinh, con lắc và tên lửa, và chúng phù hợp với mỗi phép đo trong phạm vi độ chính xác của nó. Nhưng chúng không chính xác tuyệt đối. Chúng sai với những vật chuyển động với tốc độ gần tốc độ ánh sáng $c$, với đồng hồ và quỹ đạo trong trường hấp dẫn mạnh, và với những vật nhỏ cỡ nguyên tử. Mục này chỉ ra mỗi chỗ sai bằng một con số, và cho biết sai số của cơ học Newton lớn đến đâu ở những nơi ta dùng nó.
 
 ## Tốc độ gần tốc độ ánh sáng {#sec:fast-electrons}
 

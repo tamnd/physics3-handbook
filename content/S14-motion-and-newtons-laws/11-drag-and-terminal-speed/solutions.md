@@ -198,7 +198,7 @@ title: Solutions
 
 (d) $b = m g / v_t^2 = \qty{0.00132}{kg} \times \const{g} / \qty{1.3225}{m^2/s^2} = \qty{0.00979}{kg/m}$. This lies inside the interval of (c), so the two values agree.
 
-(e) Eight filters have \qty{10.56}{g}. The line gives $v_t^2 = \qty{980}{m^2/(s^2 kg)} \times \qty{0.01056}{kg} = \qty{10.35}{m^2/s^2}$, so $v_t = \qty{3.22}{m/s}$. The reading of \qty{2.98}{m/s} is too low. The stack needs a fall of about $2 \times \qty{0.01056}{kg} / \qty{0.0100}{kg/m} = \qty{2.1}{m}$ to reach 99 percent of its terminal speed. That is more than the whole drop of \qty{1.50}{m}. So the stack is still speeding up below the mark, and its mean speed there is below $v_t$. This error shifts the reading one way, so it is systematic. A higher drop, such as down a stairwell, would fix it.
+(e) Eight filters have \qty{10.56}{g}. The line gives $v_t^2 = \qty{980}{m^2/(s^2 kg)} \times \qty{0.01056}{kg} = \qty{10.35}{m^2/s^2}$, so $v_t = \qty{3.22}{m/s}$. The reading of \qty{2.98}{m/s} is too low. The stack needs a fall of about $2 \times \qty{0.01056}{kg} / \qty{0.0100}{kg/m} = \qty{2.1}{m}$ to reach 99 percent of its terminal speed. That is more than the whole drop of \qty{1.50}{m}. So the stack is still speeding up below the mark, and its mean speed there is below $v_t$. This error shifts the reading one way, so it is systematic. A smaller stack, dropped from the same height, avoids it.
 :::
 
 ::: answer exr:drg-frame-rate

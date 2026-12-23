@@ -1,0 +1,63 @@
+# F2, chapter 5, fig:bdg-rss-triangle. The root sum of squares of two independent contributions as the hypotenuse
+# of a right triangle, computed from a formula, not simulated: u_c = sqrt(a^2 + b^2) (eq:bdg-rss-sum), against the
+# plain sum a + b, with the share of each in the variance. The start, a = 0.3 and b = 0.4, is panel (a) of the still
+# picture figs/F2/f2-05-rss-triangle.py.
+inputs:
+  - key: a
+    label:
+      en: "First contribution, <var>a</var>"
+      vi: "Thành phần thứ nhất, <var>a</var>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.3
+  - key: b
+    label:
+      en: "Second contribution, <var>b</var>"
+      vi: "Thành phần thứ hai, <var>b</var>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0.4
+readout:
+  - key: uc
+    label: "<var>u</var><sub>c</sub>"
+    digits: 3
+  - key: plain
+    label: "<var>a</var> + <var>b</var>"
+    digits: 3
+  - key: shareA
+    label:
+      en: "share of <var>a</var>"
+      vi: "phần của <var>a</var>"
+    unit: "%"
+    digits: 1
+  - key: shareB
+    label:
+      en: "share of <var>b</var>"
+      vi: "phần của <var>b</var>"
+    unit: "%"
+    digits: 1
+say:
+  sum:
+    en: "Computed from a formula. The squares of {a} and {b} add to the square of u_c = {uc}, shorter than the plain sum {plain}. The larger contribution holds the larger share of the variance."
+    vi: "Tính từ công thức. Bình phương của {a} và {b} cộng lại thành bình phương của u_c = {uc}, ngắn hơn tổng thường {plain}. Thành phần lớn hơn giữ phần lớn hơn của phương sai."
+  zero:
+    en: "Both contributions are zero, so u_c is zero."
+    vi: "Cả hai thành phần bằng không, nên u_c bằng không."
+checks:
+  # the start, panel (a): u_c = 0.5 against a + b = 0.7; the shares 9/25 and 16/25
+  - in: {}
+    out: {uc: 0.5, plain: 0.7, shareA: 36, shareB: 64, say: sum}
+  # a = 3b: a holds 90 percent of the variance
+  - in: {a: 0.6, b: 0.2}
+    out: {uc: 0.6324555320336759, plain: 0.8, shareA: 90, shareB: 10, say: sum}
+  # one contribution alone: u_c is that contribution
+  - in: {a: 0, b: 0.5}
+    out: {uc: 0.5, plain: 0.5, shareA: 0, shareB: 100, say: sum}
+  # two equal contributions: u_c = sqrt(2) a, each holds half
+  - in: {a: 1, b: 1}
+    out: {uc: 1.4142135623730951, plain: 2, shareA: 50, shareB: 50, say: sum}
+  # both zero
+  - in: {a: 0, b: 0}
+    out: {uc: 0, plain: 0, shareA: 0, shareB: 0, say: zero}

@@ -1,7 +1,7 @@
 ---
 title: Sóng nước
 source: content/M2-oscillations-and-waves/10-dispersion/04-dsp-water.md
-source_hash: "7b61ea20"
+source_hash: "7a9fa56f"
 translator: agent:m1ch13
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ Sóng trên mặt nước là loại sóng tán sắc quen thuộc nhất. Một
 $$ \omega^2 = \left(g k + \frac{\gamma_\mathrm{s} k^3}{\rho}\right)\tanh(k h), $$ {#eq:dsp-water}
 trong đó $\rho$ là khối lượng riêng của nước và $g = \const{g}$ [@lighthill2001]. Ở đây ta phát biểu hệ thức này mà không chứng minh. Việc suy ra nó cần đến dòng chảy của nước bên dưới sóng, và tập M5 (Cơ học chất lưu) sẽ suy ra nó. Trong mục này ta dùng nó như một hệ thức tán sắc cho trước và đọc ra vật lí từ nó. Với nước ở $\qty{20}{°C}$ ta lấy $\gamma_\mathrm{s} = \qty{0.0728}{N/m}$ và $\rho = \qty{998}{kg/m^3}$.
 
-Trước hết hãy kiểm tra đơn vị. Thừa số $\tanh(kh)$ là một số thuần tuý, vì $kh$ không có đơn vị. Số hạng thứ nhất $gk$ có đơn vị $\mathrm{m/s^2} \cdot \mathrm{m^{-1}} = \mathrm{s^{-2}}$. Số hạng thứ hai có đơn vị $(\mathrm{N/m}) \cdot \mathrm{m^{-3}}/(\mathrm{kg/m^3}) = \mathrm{N/(kg\,m)} = \mathrm{s^{-2}}$. Cả hai đều khớp với $\omega^2$. Hệ thức có ba phần: trọng lực, mạnh nhất với sóng dài; sức căng mặt ngoài, tăng theo $k^3$ và thắng thế với sóng ngắn; và độ sâu, chỉ có mặt qua $\tanh(kh)$.
+Trước hết hãy kiểm tra đơn vị. Thừa số $\tanh(kh)$ là một số thuần túy, vì $kh$ không có đơn vị. Số hạng thứ nhất $gk$ có đơn vị $\mathrm{m/s^2} \cdot \mathrm{m^{-1}} = \mathrm{s^{-2}}$. Số hạng thứ hai có đơn vị $(\mathrm{N/m}) \cdot \mathrm{m^{-3}}/(\mathrm{kg/m^3}) = \mathrm{N/(kg\,m)} = \mathrm{s^{-2}}$. Cả hai đều khớp với $\omega^2$. Hệ thức có ba phần: trọng lực, mạnh nhất với sóng dài; sức căng mặt ngoài, tăng theo $k^3$ và thắng thế với sóng ngắn; và độ sâu, chỉ xuất hiện trong $\tanh(kh)$.
 
 ## Nước sâu và nước nông {#sec:dsp-deep-shallow}
 
-@fig:dsp-water-tanh vẽ thừa số $\tanh(kh)$. Với $kh$ nhỏ nó gần bằng $kh$, với $kh$ lớn nó gần bằng 1. Tại $h = \lambda/2$, tức $kh = \pi$, nó đã bằng $0{,}996$. Vậy nước là sâu đối với một sóng khi độ sâu lớn hơn khoảng nửa bước sóng. Khi đó sóng không cảm nhận được đáy, và
+@fig:dsp-water-tanh vẽ thừa số $\tanh(kh)$. Với $kh$ nhỏ nó gần bằng $kh$, với $kh$ lớn nó gần bằng 1. Tại $h = \lambda/2$, tức $kh = \pi$, nó đã bằng $0{,}996$. Vậy nước là sâu đối với một sóng khi độ sâu lớn hơn khoảng nửa bước sóng. Khi đó đáy hầu như không ảnh hưởng đến sóng, và
 $$ \omega^2 = g k + \frac{\gamma_\mathrm{s} k^3}{\rho} \qquad (kh \gg 1). $$ {#eq:dsp-water-deep}
 
 ::: figure fig:dsp-water-tanh {fig=m2-10-water-tanh width=0.9}
@@ -23,7 +23,7 @@ Thừa số độ sâu $\tanh(kh)$ của @eq:dsp-water. Đường nét đứt l�
 
 Với sóng dài trên [nước nông]{.idx key="sóng nước!nước nông"}, $kh \ll 1$, và $\tanh(kh) \approx kh$. Sóng dài có $k$ nhỏ, nên số hạng sức căng mặt ngoài cũng nhỏ. Khi đó $\omega^2 = g h k^2$, và
 $$ \omega = \sqrt{g h}\,k, \qquad v_\mathrm{p} = v_\mathrm{g} = \sqrt{g h} \qquad (kh \ll 1). $$ {#eq:dsp-shallow}
-Đây là hệ thức $\omega = vk$ của Chương 6, không có tán sắc. Mọi sóng dài trên nước nông chạy cùng một tốc độ, và tốc độ đó chỉ phụ thuộc vào độ sâu. Tại $kh = 0{,}3$, tức $h = \lambda/21$, thừa số $\tanh(kh)/(kh)$ bằng $0{,}971$, nên tốc độ chỉ lệch khỏi $\sqrt{gh}$ 1,5 phần trăm. "Nông" là tuỳ theo sóng: đại dương là nước nông đối với một sóng dài hàng trăm kilômét.
+Đây là hệ thức $\omega = vk$ của Chương 6, không có tán sắc. Mọi sóng dài trên nước nông chạy cùng một tốc độ, và tốc độ đó chỉ phụ thuộc vào độ sâu. Tại $kh = 0{,}3$, tức $h = \lambda/21$, thừa số $\tanh(kh)/(kh)$ bằng $0{,}971$, nên tốc độ chỉ lệch khỏi $\sqrt{gh}$ 1,5 phần trăm. "Nông" là tùy theo sóng: đại dương là nước nông đối với một sóng dài hàng trăm kilômét.
 
 ::: example ex:dsp-tsunami (Tốc độ của sóng thần)
 Một trận động đất dưới biển nâng đáy của một đại dương sâu $\qty{4000}{m}$, và một sóng thần có chu kì khoảng 20 phút lan ra. Tìm tốc độ của nó, và kiểm tra rằng nó là sóng trên nước nông.

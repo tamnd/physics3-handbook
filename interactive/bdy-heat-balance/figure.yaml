@@ -1,0 +1,81 @@
+# B1, chapter 4, fig:bdy-heat-balance. The four heat flows of eq:bdy-heat-balance for the model person at rest of
+# figs/B1/b1-04-heat-balance.py: naked, standing in still air, A = 1.85 m^2, skin at 33 °C, walls at the temperature
+# of the air, P_m = 81.3 W, h_c = 3.4 and h_r = 4.5 W/(m^2 K), insensible evaporation 0.24 P_m. The reader sets the
+# air temperature and dry or humid air. In dry air below 30 °C the body loses the insensible 19.5 W; from 30 °C it
+# sweats as much as the balance needs. In humid air no water evaporates. The bars show the four flows, and the plot on
+# the right the stored power against the air temperature. At the start values it is panel (a) of the still picture.
+inputs:
+  - key: ta
+    label:
+      en: "Air temperature, <var>T</var><sub>a</sub> (°C)"
+      vi: "Nhiệt độ không khí, <var>T</var><sub>a</sub> (°C)"
+    min: 15
+    max: 45
+    step: 0.5
+    start: 20
+  - key: hum
+    label:
+      en: "Air: dry (0) or humid (1)"
+      vi: "Không khí: khô (0) hay ẩm (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 0
+readout:
+  - key: conv
+    label: "<var>P</var><sub>conv</sub>"
+    unit: "W"
+    digits: 1
+  - key: rad
+    label: "<var>P</var><sub>rad</sub>"
+    unit: "W"
+    digits: 1
+  - key: evap
+    label: "<var>P</var><sub>evap</sub>"
+    unit: "W"
+    digits: 1
+  - key: store
+    label: "<var>P</var><sub>store</sub>"
+    unit: "W"
+    digits: 1
+  - key: sw
+    label:
+      en: "sweat that evaporates"
+      vi: "mồ hôi bay hơi"
+    unit: "g/h"
+    digits: 0
+say:
+  cool:
+    en: "The body loses {loss} W more than it makes, and it cools. Clothes or a warmer room would keep the heat in."
+    vi: "Cơ thể mất nhiều hơn lượng nhiệt nó tạo ra {loss} W, và nó nguội đi. Quần áo hay một căn phòng ấm hơn sẽ giữ nhiệt lại."
+  balance:
+    en: "The losses nearly match the 81.3 W that the body makes. The exact balance is at 28.8 °C in dry air and at 27.4 °C in humid air."
+    vi: "Các phần mất gần bằng 81,3 W mà cơ thể tạo ra. Cân bằng đúng ở 28,8 °C trong không khí khô và ở 27,4 °C trong không khí ẩm."
+  sweat:
+    en: "The skin must lose all of the heat by sweat, {evapr} W, which needs {sw} g of sweat that evaporates each hour."
+    vi: "Da phải thải toàn bộ nhiệt bằng mồ hôi, {evapr} W, tức là {sw} g mồ hôi bay hơi mỗi giờ."
+  warm:
+    en: "The body stores {gain} W, and its temperature rises slowly. From 30 °C the model starts to sweat, and the store goes back to 0."
+    vi: "Cơ thể giữ lại {gain} W, và nhiệt độ của nó tăng chậm. Từ 30 °C mô hình bắt đầu đổ mồ hôi, và phần giữ lại trở về 0."
+  hot:
+    en: "No water evaporates, so the body stores {gain} W and its temperature rises."
+    vi: "Không có nước bay hơi, nên cơ thể giữ lại {gain} W và nhiệt độ của nó tăng lên."
+# The table of sec:bdy-keeping-warm: (a) 20 °C: 81.8, 108.2, 19.5, -128.2 W; (b) 29 °C: 25.2, 33.3, 19.5, 3.3 W;
+# (c) 37 °C, dry: -25.2, -33.3, 139.8, 0 W; (d) 37 °C, humid: -25.2, -33.3, 0, 139.8 W. The balance at 28.8 °C,
+# where the store is 0.4 W of a rounding; in humid air the balance is at 27.4 °C. In dry air at 29.5 °C the body still
+# loses the insensible 19.5 W and stores 10.6 W (warm); from 30 °C it sweats. The sweat rate is P_evap/L_v with L_v = 2.42 MJ/kg (eq:bdy-sweat).
+checks:
+  - in: {ta: 20, hum: 0}
+    out: {conv: 81.77, rad: 108.225, evap: 19.512, store: -128.207, loss: 128, say: cool}
+  - in: {ta: 29, hum: 0}
+    out: {conv: 25.16, rad: 33.3, evap: 19.512, store: 3.328, say: balance}
+  - in: {ta: 37, hum: 0}
+    out: {conv: -25.16, rad: -33.3, evap: 139.76, store: 0, sw: 207.90743801652893, say: sweat}
+  - in: {ta: 37, hum: 1}
+    out: {evap: 0, store: 139.76, gain: 140, say: hot}
+  - in: {ta: 28.8, hum: 0}
+    out: {store: 0.405, say: balance}
+  - in: {ta: 29.5, hum: 0}
+    out: {evap: 19.512, store: 10.6355, gain: 11, say: warm}
+  - in: {ta: 27.4, hum: 1}
+    out: {evap: 0, store: -0.544, say: balance}

@@ -7,4 +7,4 @@ year: 2026
 url: "https://webbook.nist.gov/chemistry/fluid/"
 accessed: 2026-12-22
 open: true
-note: "The fluid properties of the WebBook. Q1 Chapter 1 takes the heat capacities of normal hydrogen at 0.001 MPa from it, as data/Q1/webbook-h2."
+note: "The fluid properties of the WebBook. Q1 Chapter 1 takes the heat capacities of normal hydrogen at 0.001 MPa from it, as data/Q1/webbook-h2. B1 Chapter 4 takes the latent heat of evaporation of water at saturation, 2420.30 kJ/kg at 34 °C and 2417.92 kJ/kg at 35 °C, and the saturation vapour pressure of water, 5.0354 kPa at 33 °C, 5.6290 kPa at 35 °C and 5.9479 kPa at 36 °C. B1 Chapter 6 takes an isobar of liquid water at 0.101325 MPa, with the density, the heat capacity and the conductivity from 5 °C to 95 °C, and the saturation curve of water near 100 °C, as data/B1/water-properties. It also takes the latent heat of evaporation of water at 100 °C, 2256 kJ/kg, from the saturation table."

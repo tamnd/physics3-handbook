@@ -1,12 +1,12 @@
 ---
 title: Phổ điện từ và các nguồn của nó
 source: content/E1-electricity-and-magnetism/13-em-waves/05-emw-spectrum.md
-source_hash: "cdfb876c"
+source_hash: "3965fabc"
 translator: agent:e1ch13
 reviewed_by: ""
 ---
 
-Sóng vô tuyến, ánh sáng và tia X tuân theo cùng những phương trình và truyền với cùng tốc độ. Chúng chỉ khác nhau ở bước sóng, và bước sóng quyết định một sóng được tạo ra thế nào, được thu thế nào và làm gì với vật chất. Mục này xếp các sóng theo bước sóng, chỉ ra cách một ăng ten tạo ra chúng, và chỉ ra những sóng nào đi qua được không khí.
+Hãy chĩa điều khiển tivi vào camera của một chiếc điện thoại rồi bấm một nút. Với nhiều điện thoại, màn hình cho thấy một đốm sáng nhấp nháy, trong khi nhìn thẳng vào điều khiển bạn chẳng thấy gì. Bóng đèn nhỏ trong đó phát tia hồng ngoại, một sóng hơi quá dài đối với mắt. Sóng vô tuyến, hồng ngoại, ánh sáng và tia X tuân theo cùng những phương trình và truyền với cùng tốc độ. Chúng chỉ khác nhau ở bước sóng, và bước sóng quyết định một sóng được tạo ra thế nào, được thu thế nào và làm gì với vật chất. Mục này xếp các sóng theo bước sóng, chỉ ra cách một ăng ten tạo ra chúng, và chỉ ra những sóng nào đi qua được không khí.
 
 ## Từ sóng vô tuyến đến tia gamma
 
@@ -30,9 +30,9 @@ Cái gì tạo ra một sóng? Một điện tích đứng yên có trường $\
 
 ## Ăng ten lưỡng cực
 
-Một ăng ten lưỡng cực là một thanh kim loại thẳng, cắt ở giữa và được cấp một điện áp xoay chiều ở đó. Điện tích chạy lên chạy xuống dọc thanh. Ở một thời điểm, đầu trên dương và đầu dưới âm; nửa chu kì sau thì ngược lại. Thanh là một lưỡng cực điện (Chương 2) có mômen dao động theo $p_0\cos\omega t$.
+Muốn phát một sóng đều đặn, các điện tích phải đổi chiều hết lần này đến lần khác. Một ăng ten lưỡng cực làm được điều đó. Nó là một thanh kim loại thẳng, cắt ở giữa và được cấp một điện áp xoay chiều ở đó. Điện tích chạy lên chạy xuống dọc thanh. Ở một thời điểm, đầu trên dương và đầu dưới âm; nửa chu kì sau thì ngược lại. Thanh là một lưỡng cực điện (Chương 2) có mômen dao động theo $p_0\cos\omega t$.
 
-Gần thanh, các đường sức của $\mathbf{E}$ bắt đầu ở đầu dương và kết thúc ở đầu âm, như với một lưỡng cực tĩnh. Mỗi lần các điện tích đổi chiều, các đường sức gần thanh thắt lại và khép kín, và các vòng kín đi ra ngoài với tốc độ $c$ (@fig:emw-dipole-lines). Ở cách thanh vài bước sóng, các vòng là các đỉnh của một sóng. Ở đó, $\mathbf{E}$ nằm trong mặt phẳng chứa thanh và vuông góc với đường nối từ thanh; $\mathbf{B}$ vòng quanh thanh, và $\mathbf{E}\times\mathbf{B}$ hướng ra xa nó.
+Gần thanh, các đường sức của $\mathbf{E}$ bắt đầu ở đầu dương và kết thúc ở đầu âm, như với một lưỡng cực tĩnh. Mỗi lần các điện tích đổi chiều, các đường sức gần thanh thắt lại và khép kín, và các vòng kín đi ra ngoài với tốc độ $c$ (@fig:emw-dipole-lines). Ở cách thanh vài bước sóng, các vòng là các đỉnh của một sóng. Ở đó, $\mathbf{E}$ nằm trong mặt phẳng chứa thanh và vuông góc với đường thẳng nối thanh với điểm đang xét; $\mathbf{B}$ vòng quanh thanh, và $\mathbf{E}\times\mathbf{B}$ hướng ra xa nó.
 
 ::: figure fig:emw-dipole-lines {fig=e1-13-dipole-lines width=1 interactive=dipole-antenna}
 Các đường sức của $\mathbf{E}$ quanh một ăng ten lưỡng cực ngắn ở tâm, tính cho một thời điểm. Ăng ten thẳng đứng và mặt phẳng trang giấy chứa nó. Các đường tròn xám cách ăng ten một và hai bước sóng. Hãy dõi theo một vòng kín của đường sức khi nó đi ra ngoài.
@@ -48,11 +48,11 @@ Tập E4 suy ra trường ở xa một ăng ten ngắn. Độ lớn của nó, �
 Cường độ ở xa một ăng ten thẳng đứng ngắn theo hướng, vẽ thành khoảng cách tính từ tâm: một vành không có lỗ dọc theo trục của thanh. Các mũi tên cho thấy $\mathbf{E}$ vuông góc với đường nhìn, trong mặt phẳng chứa thanh. Cường độ bằng một nửa giá trị lớn nhất của nó ở đâu?
 :::
 
-Một thanh phát và thu tốt nhất khi chiều dài của nó khoảng nửa bước sóng. Khi đó các điện tích chạy dọc thanh nhịp nhàng với sóng, như một chiếc xích đu với một cú đẩy đúng lúc. Một đài FM ở \qty{100}{MHz} dùng một ăng ten nửa sóng dài \qty{1.5}{m}. Một điện thoại ở vài gigahéc có các ăng ten dài vài xentimét bên trong vỏ.
+Một thanh phát và thu tốt nhất khi chiều dài của nó khoảng nửa bước sóng. Khi đó các điện tích chạy dọc thanh nhịp nhàng với sóng, như một chiếc xích đu được đẩy đúng lúc. Một đài FM ở \qty{100}{MHz} dùng một ăng ten nửa sóng dài \qty{1.5}{m}. Một điện thoại ở vài gigahéc có các ăng ten dài vài xentimét bên trong vỏ.
 
 ## Các cửa sổ của không khí
 
-Không khí hấp thụ phần lớn phổ (@fig:emw-windows). [Ozon]{.idx key="ozon" sub="hấp thụ tử ngoại"}, oxi và nitơ hấp thụ toàn bộ tử ngoại dưới khoảng \qty{300}{nm}, và cùng với nó là tia X và tia gamma. Hơi nước và cacbon đioxit hấp thụ phần lớn hồng ngoại. Còn lại hai cửa sổ rộng: cửa sổ nhìn thấy, từ khoảng \qty{300}{nm} đến \qty{1}{\mu m}, và cửa sổ vô tuyến, từ khoảng \qty{1}{cm} đến khoảng \qty{20}{m}. Các sóng dài hơn bị phản xạ bởi [tầng điện li]{.idx}, lớp khí mang điện ở rất cao trên mặt đất, và sóng vô tuyến ngắn dùng điều này để đi vòng quanh Trái Đất. Vì thế các nhà thiên văn quan sát bầu trời bằng ánh sáng và bằng sóng vô tuyến từ mặt đất, và họ đưa các kính thiên văn tia X, tử ngoại và hồng ngoại xa lên không gian.
+Từ mặt đất bạn nhìn thấy các ngôi sao, vậy không khí cho ánh sáng nhìn thấy đi qua. Phần lớn còn lại của phổ thì bị nó hấp thụ (@fig:emw-windows). [Ozon]{.idx key="ozon" sub="hấp thụ tử ngoại"}, oxi và nitơ hấp thụ toàn bộ tử ngoại dưới khoảng \qty{300}{nm}, và cùng với nó là tia X và tia gamma. Hơi nước và cacbon đioxit hấp thụ phần lớn hồng ngoại. Còn lại hai cửa sổ rộng: cửa sổ nhìn thấy, từ khoảng \qty{300}{nm} đến \qty{1}{\mu m}, và cửa sổ vô tuyến, từ khoảng \qty{1}{cm} đến khoảng \qty{20}{m}. Các sóng dài hơn bị [tầng điện li]{.idx} phản xạ, đó là lớp khí mang điện ở rất cao trên mặt đất, và nhờ vậy sóng vô tuyến ngắn đi vòng được quanh Trái Đất. Vì thế các nhà thiên văn quan sát bầu trời bằng ánh sáng và bằng sóng vô tuyến từ mặt đất, và họ đưa các kính thiên văn tia X, tử ngoại và hồng ngoại xa lên không gian.
 
 ::: figure fig:emw-windows {fig=e1-13-windows width=1}
 Phần ánh sáng từ không gian đến được mặt đất, theo bước sóng. Đường cong là một phác họa: đường cong thật có nhiều vạch hẹp. Không khí cho qua hai cửa sổ rộng, ánh sáng nhìn thấy và vô tuyến, và vài cửa sổ hẹp trong vùng hồng ngoại. Các nhãn dưới đường cong gọi tên thứ chặn phần còn lại.
@@ -63,6 +63,6 @@ Mắt hoạt động bên trong cửa sổ nhìn thấy, nơi ánh nắng mạnh
 ::: check chk:emw-spectrum
 1. Một lò vi sóng hoạt động ở \qty{2.45}{GHz}. Bước sóng của nó là bao nhiêu, và nó thuộc vùng nào?
 2. Một ăng ten thẳng đứng đặt trên một ngọn đồi. Nó không phát sóng theo hướng nào?
-3. Vì sao một kính thiên văn tia X phải bay trên tầng không khí?
+3. Vì sao một kính thiên văn tia X phải bay bên trên lớp không khí?
 4. Một ăng ten nửa sóng cho Wi-Fi ở \qty{2.4}{GHz} dài bao nhiêu?
 :::

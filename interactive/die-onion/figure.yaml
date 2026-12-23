@@ -1,0 +1,127 @@
+# A1, chapter 9, fig:die-stages. The burning stages of a massive star as a clock, from Table I of Woosley, Heger and
+# Weaver 2002 (data/A1/burning-stages), as the still program figs/A1/a1-09-stages.py, for the four stars of the
+# table, 13, 15, 20 and 25 M_sun at birth. The reader chooses the star and moves the clock c on a log scale: the time
+# left until the end of silicon burning is 10^-c years, from 3.2e7 years (c = -7.5) to 53 minutes (c = 4). The time
+# axis shows the six stages, hydrogen, helium, carbon, neon, oxygen and silicon, as bars end to end, counted
+# backwards from the end, with the present marked; the onion shows the layers made so far, not to scale. A
+# simplification: the table gives no gaps between the stages, so the time left at the start of a stage is the sum of
+# its duration and the durations of the later stages; for 15 M_sun the clock starts 1.31e7 years before the end.
+# Before that the model shows the start of hydrogen burning. The readout gives the row of the table: T_c, rho_c (as
+# its log10, since it runs over seven powers of ten), L and R; the time left and rho_c in full are in the text. At the
+# start values, 15 M_sun with 10^7 years left, the star burns hydrogen.
+inputs:
+  - key: star
+    label:
+      en: "Star, by its mass at birth: 1, 2, 3, 4 are 13, 15, 20, 25 <var>M</var><sub>⊙</sub>"
+      vi: "Sao, theo khối lượng lúc sinh: 1, 2, 3, 4 là 13, 15, 20, 25 <var>M</var><sub>⊙</sub>"
+    min: 1
+    max: 4
+    step: 1
+    start: 2
+  - key: c
+    label:
+      en: "Clock, <var>c</var>: the time left until the end of silicon burning is 10<sup>−<var>c</var></sup> years, from 32 million years (−7.5) to 53 minutes (4)"
+      vi: "Đồng hồ, <var>c</var>: thời gian còn lại đến khi silic cháy hết là 10<sup>−<var>c</var></sup> năm, từ 32 triệu năm (−7,5) đến 53 phút (4)"
+    min: -7.5
+    max: 4
+    step: 0.01
+    start: -7
+readout:
+  - key: m0
+    label:
+      en: "Mass at birth"
+      vi: "Khối lượng lúc sinh"
+    unit: "<var>M</var><sub>⊙</sub>"
+    digits: 0
+  - key: n
+    label:
+      en: "Stage (1 H, 2 He, 3 C, 4 Ne, 5 O, 6 Si)"
+      vi: "Giai đoạn (1 H, 2 He, 3 C, 4 Ne, 5 O, 6 Si)"
+    unit: ""
+    digits: 0
+  - key: Tc
+    label:
+      en: "Central temperature, <var>T</var><sub>c</sub>"
+      vi: "Nhiệt độ ở tâm, <var>T</var><sub>c</sub>"
+    unit:
+      en: "million K"
+      vi: "triệu K"
+    digits: 0
+  - key: lrho
+    label:
+      en: "Central density, log<sub>10</sub> of <var>ρ</var><sub>c</sub> in kg/m³"
+      vi: "Khối lượng riêng ở tâm, log<sub>10</sub> của <var>ρ</var><sub>c</sub> theo kg/m³"
+    unit: ""
+    digits: 2
+  - key: L
+    label:
+      en: "Luminosity, <var>L</var>"
+      vi: "Độ trưng, <var>L</var>"
+    unit: "<var>L</var><sub>⊙</sub>"
+    digits: 0
+  - key: R
+    label:
+      en: "Radius, <var>R</var>"
+      vi: "Bán kính, <var>R</var>"
+    unit: "<var>R</var><sub>⊙</sub>"
+    digits: 0
+say:
+  h:
+    en: "Hydrogen burns to helium in the core, at {Tc_en} K and {rho_en} kg/m³ at the centre. This stage lasts {dur_en}, by far the longest. Time left until the end of silicon burning: {left_en}."
+    vi: "Hiđrô cháy thành heli trong lõi, ở tâm nhiệt độ {Tc_vi} K và khối lượng riêng {rho_vi} kg/m³. Giai đoạn này kéo dài {dur_vi}, lâu hơn hẳn các giai đoạn sau. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
+  he:
+    en: "Helium burns to carbon and oxygen in the core, at {Tc_en} K and {rho_en} kg/m³; hydrogen burns in a shell around it, and the star swells into a supergiant. This stage lasts {dur_en}. Time left until the end of silicon burning: {left_en}."
+    vi: "Heli cháy thành cacbon và ôxi trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³; hiđrô cháy trong một lớp vỏ bao quanh, và sao phồng thành sao siêu khổng lồ. Giai đoạn này kéo dài {dur_vi}. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
+  c:
+    en: "Carbon burns to neon and magnesium in the core, at {Tc_en} K and {rho_en} kg/m³. From here on neutrinos carry off most of the energy, so the later fuels are used up fast: this stage lasts {dur_en}. Time left until the end of silicon burning: {left_en}."
+    vi: "Cacbon cháy thành neon và magie trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³. Từ đây neutrino mang đi phần lớn năng lượng, nên các nhiên liệu sau cạn rất nhanh: giai đoạn này kéo dài {dur_vi}. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
+  ne:
+    en: "Neon breaks up into oxygen and magnesium in the core, at {Tc_en} K and {rho_en} kg/m³, in only {dur_en}. Time left until the end of silicon burning: {left_en}."
+    vi: "Neon vỡ thành ôxi và magie trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³, chỉ trong {dur_vi}. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
+  o:
+    en: "Oxygen burns to silicon and sulphur in the core, at {Tc_en} K and {rho_en} kg/m³, for {dur_en}. Time left until the end of silicon burning: {left_en}."
+    vi: "Ôxi cháy thành silic và lưu huỳnh trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³, trong {dur_vi}. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
+  si:
+    en: "Silicon burns to iron in the core, at {Tc_en} K and {rho_en} kg/m³, in {dur_en}. Fusing iron gives no energy, so when the silicon is gone the core collapses. Time left until the end of silicon burning: {left_en}."
+    vi: "Silic cháy thành sắt trong lõi, ở {Tc_vi} K và {rho_vi} kg/m³, trong {dur_vi}. Tổng hợp sắt không sinh ra năng lượng, nên khi silic cạn, lõi sụp đổ. Thời gian còn lại đến khi silic cháy hết: {left_vi}."
+  before:
+    en: "The clock has not started yet: the star of {m0} M⊙ burns hydrogen for {dur_en}, so at the start of its life it has {S0_en} left until the end of silicon burning. Move the clock to the right."
+    vi: "Đồng hồ chưa chạy: sao {m0} M⊙ đốt hiđrô trong {dur_vi}, nên lúc mới sinh nó còn {S0_vi} đến khi silic cháy hết. Hãy kéo đồng hồ sang phải."
+checks:
+  # The start values: 15 M_sun with 10^7 years left burns hydrogen (tbl:die-stages: 3.53e7 K, 5.81e3 kg/m^3, 11.1 Myr).
+  # The durations of the six stages of 15 M_sun as the table gives them: H 11.1 Myr, He 1.97 Myr, C 2.03 kyr,
+  # Ne 0.732 yr, O 2.58 yr, Si 18.3 days; the clock starts at their sum, 1.31e7 years.
+  - in: {}
+    out: {m0: 15, n: 1, Tc: 35.3, rho: 5810, lrho: 3.7641761323903307, L: 28000, R: 6.75, left: 10000000, left_en: "10.0 million years", left_vi: "10,0 triệu năm", dur_en: "11.1 million years", d_H: 11100000, d_He: 1970000, d_C: 2029.9999999999998, d_Ne: 0.732, d_O: 2.58, dSi_d: 18.3, d_Si: 0.05010266940451746, S0: 13072033.362102669, say: h}
+  # 15 M_sun, 10^6 years left: helium (1.78e8 K, 1.39e6 kg/m^3, 461 R_sun).
+  - in: {c: -6}
+    out: {n: 2, Tc: 178, rho: 1390000, L: 41300, R: 461, start_left: 1972033.3621026694, dur_en: "1.97 million years", say: he}
+  # 15 M_sun, 1000 years left: carbon, 2030 years in all.
+  - in: {c: -3}
+    out: {n: 3, Tc: 834, rho: 239000000, L: 83300, R: 803, start_left: 2033.3621026694043, dur_en: "2030 years", say: c}
+  # 15 M_sun, 3.16 years left: neon (it starts 3.36 years before the end).
+  - in: {c: -0.5}
+    out: {n: 4, Tc: 1630, rho: 7240000000, start_left: 3.3621026694045177, left_en: "3.16 years", say: ne}
+  # 15 M_sun, 1 year left: oxygen.
+  - in: {c: 0}
+    out: {n: 5, Tc: 1940, rho: 6660000000, L: 86600, R: 821, start_left: 2.6301026694045175, say: o}
+  # 15 M_sun, 11.6 days left: silicon, 18.3 days in all, at 3.34e9 K and 4.26e10 kg/m^3.
+  - in: {c: 1.5}
+    out: {n: 6, Tc: 3340, rho: 42600000000, lrho: 10.629409599102718, left_en: "11.6 days", left_vi: "11,6 ngày", dur_en: "18.3 days", say: si}
+  # The right end: 10^-4 years, 52.6 minutes left.
+  - in: {c: 4}
+    out: {n: 6, left: 0.0001, left_en: "52.6 minutes", left_vi: "52,6 phút", say: si}
+  # 25 M_sun: silicon lasts 0.733 days; 10^-3 years (8.77 hours) left is in it, 1.16 days left is still oxygen.
+  - in: {star: 4, c: 3}
+    out: {m0: 25, n: 6, Tc: 3650, rho: 30100000000, L: 246000, R: 1400, dSi_d: 0.733, d_Si: 0.0020068446269678303, left_en: "8.77 hours", dur_en: "0.733 days", say: si}
+  - in: {star: 4, c: 2.5}
+    out: {n: 5, Tc: 2090, start_left: 0.40400684462696784, left_en: "1.16 days", dur_en: "0.402 years", say: o}
+  # 25 M_sun before its clock starts, 7.54e6 years before the end: the start of hydrogen burning.
+  - in: {star: 4, c: -7.2}
+    out: {n: 1, Tc: 38.1, L: 110000, R: 9.17, left: 7539523.295006845, S0_en: "7.54 million years", say: before}
+  # 13 M_sun burns hydrogen for 13.5 Myr, so 10^7 years before the end it is on the main sequence; 20 M_sun, with
+  # 8.13 Myr of hydrogen and 9.30e6 years in all, has not started.
+  - in: {star: 1}
+    out: {m0: 13, n: 1, Tc: 34.4, L: 18300, R: 6.24, start_left: 16172825.159733744, dur_en: "13.5 million years", say: h}
+  - in: {star: 3}
+    out: {m0: 20, n: 1, Tc: 36.9, L: 62600, R: 8.03, left: 9300977.880485285, S0_en: "9.30 million years", say: before}

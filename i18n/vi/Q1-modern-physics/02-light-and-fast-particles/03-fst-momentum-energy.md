@@ -1,7 +1,7 @@
 ---
 title: Động lượng và năng lượng ở tốc độ cao
 source: content/Q1-modern-physics/02-light-and-fast-particles/03-fst-momentum-energy.md
-source_hash: "4af4dff4"
+source_hash: "ab5bf764"
 translator: agent
 reviewed_by: ""
 ---
@@ -89,7 +89,7 @@ Theo Newton, @eq:fst-newton-speed, $v/c = \sqrt{2K/(m_\mathrm{e}c^2)} = \sqrt{2 
 @fig:fst-bertozzi-beta so sánh năm lần chạy với cả hai công thức. Thời gian mà thuyết tương đối tiên đoán là $\qty{3.25e-8}{s}$, $\qty{2.98e-8}{s}$, $\qty{2.90e-8}{s}$, $\qty{2.82e-8}{s}$ và $\qty{2.80e-8}{s}$, từ năng lượng thấp nhất đến cao nhất. Bốn lần chạy khớp với nó đến $\qty{0.03e-8}{s}$ hoặc tốt hơn. Lần chạy ở $\qty{1.0}{MeV}$ chậm $\qty{0.10e-8}{s}$, 3,5 phần trăm. Thời gian theo Newton quá ngắn, nhỏ hơn từ 1,6 đến 7,7 lần. Bài thực hành số liệu của chương này (@sec:fst-bertozzi-lab) hỏi năm lần chạy xác định $m_\mathrm{e}c^2$ tốt đến mức nào.
 
 ::: figure fig:fst-bertozzi-beta {fig=q1-02-bertozzi-beta width=0.8 interactive=bertozzi-speed}
-Tốc độ $v/c$ của các electron của Bertozzi theo $K/(m_\mathrm{e}c^2)$, trên một trục lôga. Quy tắc của Newton (nét đứt) vượt qua $c$ ở $K = \frac{1}{2}m_\mathrm{e}c^2$. Đường cong của thuyết tương đối, @eq:fst-speed-from-k (nét liền), tiến dần đến $c$ và đi qua số liệu. Trong bản chuyển động bạn chọn $K$ và xem một electron đi qua quãng đường $\qty{8.4}{m}$ với đồng hồ của Newton và của thuyết tương đối.
+Tốc độ $v/c$ của các electron của Bertozzi theo $K/(m_\mathrm{e}c^2)$, trên một trục lôga. Quy tắc của Newton (nét đứt) vượt qua $c$ ở $K = \frac{1}{2}m_\mathrm{e}c^2$. Đường cong của thuyết tương đối, @eq:fst-speed-from-k (nét liền), tiến dần đến $c$ và đi qua số liệu. Trong bản động, bạn chọn $K$ và một thời điểm, rồi xem electron của Newton và electron của thuyết tương đối đang ở đâu trên quãng đường $\qty{8.4}{m}$.
 :::
 
 ## Các vật chậm: chuỗi Taylor
@@ -140,7 +140,7 @@ Mặt Trời phát ra công suất $\qty{3.828e26}{W}$ dưới dạng ánh sáng
 Trong một giây Mặt Trời phát ra năng lượng $\qty{3.828e26}{J}$, nên nó mất khối lượng $\qty{3.828e26}{J}/(\const{c})^2 = \qty{4.26e9}{kg}$, bốn triệu tấn mỗi giây. Khối lượng của Mặt Trời là $\qty{1.988e30}{kg}$. Trong $4{,}6 \times 10^9$ năm, với cùng công suất, nó mất $\qty{4.26e9}{kg/s} \times \qty{1.45e17}{s} = \qty{6.2e26}{kg}$, một phần $3{,}1 \times 10^{-4}$ khối lượng của nó. Năng lượng đến từ phản ứng tổng hợp hiđrô trong lõi, chủ đề của Chương 6.
 :::
 
-Trong hoá học, thay đổi của khối lượng quá nhỏ để cân được. Đốt $\qty{1}{kg}$ mêtan cho khoảng $\qty{50}{MJ}$ nhiệt, và các sản phẩm nhẹ hơn nhiên liệu và ôxi một lượng $\qty{50e6}{J}/(\const{c})^2 = \qty{5.6e-10}{kg}$, chưa đến một microgam.
+Trong hoá học, thay đổi của khối lượng quá nhỏ để cân được. Đốt $\qty{1}{kg}$ mêtan cho khoảng $\qty{50}{MJ}$ nhiệt, và các sản phẩm nhẹ hơn nhiên liệu và ôxi một lượng $\qty{50e6}{J}/(\const{c})^2 = \qty{5.6e-10}{kg}$, chưa đến một micrôgam.
 
 ::: check chk:fst-momentum-energy
 1. Tìm $\gamma$ ở $v = 0{,}6c$, và động lượng của một proton ở tốc độ đó theo đơn vị $m_\mathrm{p}c$.

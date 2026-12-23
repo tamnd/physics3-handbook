@@ -1,0 +1,13 @@
+# Measured (typed from the papers, see CITATION.md) and predicted. 8B fluxes in 1e6 cm^-2 s^-1 as the experiments derive them assuming no flavour change; rates in SNU (1e-36 captures per atom per second)
+# pred_b16_gs98: from the B16-GS98 fluxes; unc from the flux errors only. pred_bs05op_gs98: Bahcall, Serenelli and Basu 2006 (BS05(OP), GS98 abundances)
+experiment,reaction,quantity,unit,value,stat_plus,stat_minus,syst_plus,syst_minus,period,pred_b16_gs98,pred_b16_gs98_unc,ratio_meas_pred,pred_bs05op_gs98,ref,doi
+Homestake,nu_e + 37Cl -> e + 37Ar,capture rate,SNU,2.56,0.16,0.16,0.16,0.16,from 1970 (108 extractions),7.863,0.75,0.326,8.12,cleveland1998,10.1086/305343
+Kamiokande II+III,nu + e -> nu + e (water Cherenkov),8B flux,1e6 cm^-2 s^-1,2.80,0.19,0.19,0.33,0.33,1987-01 to 1995-02 (2079 days),5.46,0.66,0.513,5.69,fukuda1996,10.1103/PhysRevLett.77.1683
+Super-Kamiokande I,nu + e -> nu + e (water Cherenkov),8B flux,1e6 cm^-2 s^-1,2.35,0.02,0.02,0.08,0.08,1996-05-31 to 2001-07-15 (1496 days),5.46,0.66,0.430,5.69,hosaka2006,10.1103/PhysRevD.73.112001
+GALLEX+GNO,nu_e + 71Ga -> e + 71Ge,capture rate,SNU,69.3,4.1,4.1,3.6,3.6,1991-05-14 to 2003-04-09 (123 runs),125.6,2.7,0.552,126.08,altmann2005,10.1016/j.physletb.2005.04.068
+SAGE,nu_e + 71Ga -> e + 71Ge,capture rate,SNU,65.4,3.1,3.0,2.6,2.8,1990-01 to 2007-12 (168 extractions),125.6,2.7,0.521,126.08,abdurashitov2009,10.1103/PhysRevC.80.015807
+SNO CC,nu_e + d -> p + p + e,8B flux,1e6 cm^-2 s^-1,1.76,0.06,0.05,0.09,0.09,1999-11-02 to 2001-05-28 (306.4 live days),5.46,0.66,0.322,5.69,ahmad2002,10.1103/PhysRevLett.89.011301
+SNO ES,nu + e -> nu + e,8B flux,1e6 cm^-2 s^-1,2.39,0.24,0.23,0.12,0.12,1999-11-02 to 2001-05-28 (306.4 live days),5.46,0.66,0.438,5.69,ahmad2002,10.1103/PhysRevLett.89.011301
+SNO NC,nu + d -> nu + p + n,8B flux (all active flavours),1e6 cm^-2 s^-1,5.09,0.44,0.43,0.46,0.43,1999-11-02 to 2001-05-28 (306.4 live days),5.46,0.66,0.932,5.69,ahmad2002,10.1103/PhysRevLett.89.011301
+SNO (CC+ES+NC),derived,8B flux as nu_e,1e6 cm^-2 s^-1,1.76,0.05,0.05,0.09,0.09,1999-11-02 to 2001-05-28 (306.4 live days),5.46,0.66,0.322,5.69,ahmad2002,10.1103/PhysRevLett.89.011301
+SNO (CC+ES+NC),derived,8B flux as nu_mu + nu_tau,1e6 cm^-2 s^-1,3.41,0.45,0.45,0.48,0.45,1999-11-02 to 2001-05-28 (306.4 live days),0,0,,,ahmad2002,10.1103/PhysRevLett.89.011301

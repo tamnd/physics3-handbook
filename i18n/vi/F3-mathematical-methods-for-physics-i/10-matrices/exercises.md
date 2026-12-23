@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F3-mathematical-methods-for-physics-i/10-matrices/exercises.md
-source_hash: "95a73596"
+source_hash: "83be540a"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,11 +57,11 @@ Lấy $\mathsf{R}$ và $\mathsf{S}$ của @eq:mtx-order. (a) Tính $\mathsf{S}\m
 :::
 
 ::: exercise exr:mtx-tilted-axes {level=2 kind=computation}
-Một cái hộp \qty{5.0}{kg} nằm trên một mặt dốc nghiêng $25^\circ$, như trong @fig:mtx-exr-tilted-axes. Trục $x'$ hướng lên theo mặt dốc và trục $y'$ hướng ra khỏi mặt dốc, nên các trục mới là các trục cũ quay đi $25^\circ$. (a) Viết trọng lượng $(0, -mg)$ theo các trục cũ, với $g = \const{g}$. (b) Tìm các thành phần của nó theo $x'$ và $y'$ dưới dạng $\mathsf{R}(25^\circ)^\mathsf{T}$ nhân với trọng lượng. (c) Kiểm tra rằng độ lớn của trọng lượng là như nhau trong cả hai hệ trục.
+Một cái hộp \qty{5.0}{kg} nằm trên một mặt dốc nghiêng $25^\circ$, như trong @fig:mtx-exr-tilted-axes. Trục $x'$ hướng lên theo mặt dốc và trục $y'$ hướng ra khỏi mặt dốc, nên các trục mới là các trục cũ quay đi $25^\circ$. (a) Viết trọng lực $(0, -mg)$ theo các trục cũ, với $g = \const{g}$. (b) Tìm các thành phần của trọng lực theo $x'$ và $y'$ bằng cách lấy $\mathsf{R}(25^\circ)^\mathsf{T}$ nhân với vectơ trọng lực. (c) Kiểm tra rằng độ lớn của trọng lực là như nhau trong cả hai hệ trục.
 :::
 
 ::: figure fig:mtx-exr-tilted-axes {fig=f3-10-exr-tilted-axes width=0.7}
-Cái hộp trên mặt dốc của @exr:mtx-tilted-axes, với các trục $x$, $y$ và các trục đã quay $x'$, $y'$ (màu nhấn), và trọng lượng của hộp.
+Cái hộp trên mặt dốc của @exr:mtx-tilted-axes, với các trục $x$, $y$ và các trục đã quay $x'$, $y'$ (màu nhấn), và trọng lực của hộp.
 :::
 
 ## Định thức
@@ -108,4 +108,18 @@ Xét hệ $x + y = 2$, $x + (1 + \varepsilon)\,y = 2 + \varepsilon$, với $\var
 
 ::: exercise exr:mtx-centring {level=2 kind=data}
 (a) Chứng minh rằng nếu các $x_i$ được đo từ giá trị trung bình của chúng, sao cho $\sum x_i = 0$, thì hệ phương trình chuẩn @eq:mtx-normal cho $a = \bar{y}$, giá trị trung bình của các $y_i$, và $b = \sum x_i y_i / \sum x_i^2$. (b) Làm lại phép khớp của @ex:mtx-co2 với $x$ là số năm sau 2005. Dùng $\sum x_i y_i = 4995{,}74$ và $\sum x_i^2 = 2480$, và so sánh với @ex:mtx-co2. (c) Tìm số điều kiện của mỗi ma trận trong hai ma trận của hệ phương trình chuẩn.
+:::
+
+## Bài thực hành với mạng điện
+
+::: exercise exr:mtx-lab-analysis {level=2 kind=data}
+Dùng các số đọc của bảng trong @lab:mtx-network. (a) Tìm dòng điện $V/R$ trong mỗi điện trở. (b) Lập ma trận của @eq:mtx-opening-system với các điện trở đo được, và giải nó với \qty{9.42}{V} đo được của cục pin. Tìm dòng điện trong mỗi điện trở và so sánh nó với (a). (c) Kiểm tra quy tắc vòng quanh mỗi mạch vòng trong năm mạch vòng với các hiệu điện thế đo được, và quy tắc nút ở tâm. Bạn sẽ đo lại số đọc nào?
+:::
+
+::: exercise exr:mtx-lab-tolerance {level=2 kind=computation}
+Trong mạng điện của @fig:mtx-opening, với các giá trị ghi và \qty{9.0}{V}, dòng điện trong $R_8$ là \qty{0.188}{mA}. (a) Tăng $R_3$ thêm 1 phần trăm, giải lại, và tìm độ thay đổi của dòng điện trong $R_8$ tính bằng phần trăm. Làm tương tự với $R_1$, và cũng tìm độ thay đổi của dòng điện trong $R_1$. (b) Mỗi điện trở có dung sai 5 phần trăm. Đặt mỗi điện trở ở đầu khoảng của nó làm giảm dòng điện trong $R_8$, rồi ở đầu làm tăng dòng điện đó. Tìm hai dòng điện. (c) Vì sao dòng điện trong $R_8$ nhạy hơn nhiều so với dòng điện trong $R_1$?
+:::
+
+::: exercise exr:mtx-lab-ammeter {level=2 kind=computation}
+Bạn đo dòng điện trong $R_1$ của @lab:mtx-network bằng đồng hồ ở thang đo dòng điện, có điện trở \qty{10}{Ω}. Đồng hồ được mắc nối tiếp với $R_1$. (a) Những phần tử nào của ma trận của @eq:mtx-opening-system thay đổi, và thay đổi bao nhiêu? (b) Với các giá trị ghi và \qty{9.0}{V}, tìm dòng điện trong $R_1$ khi có và khi không có đồng hồ. (c) So sánh độ thay đổi đó với các độ chênh lệch của bài thực hành. Đồng hồ có làm nhiễu phép đo không?
 :::

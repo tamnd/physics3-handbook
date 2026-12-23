@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-motion-and-newtons-laws/11-drag-and-terminal-speed/solutions.md
-source_hash: "3bcf56f7"
+source_hash: "01bd81e4"
 translator: agent
 reviewed_by: ""
 ---
@@ -202,7 +202,7 @@ reviewed_by: ""
 
 (d) $b = m g / v_t^2 = \qty{0.00132}{kg} \times \const{g} / \qty{1.3225}{m^2/s^2} = \qty{0.00979}{kg/m}$. Giá trị này nằm trong khoảng ở (c), nên hai giá trị phù hợp với nhau.
 
-(e) Tám giấy lọc có khối lượng \qty{10.56}{g}. Đường thẳng cho $v_t^2 = \qty{980}{m^2/(s^2 kg)} \times \qty{0.01056}{kg} = \qty{10.35}{m^2/s^2}$, nên $v_t = \qty{3.22}{m/s}$. Số đọc \qty{2.98}{m/s} quá thấp. Chồng giấy lọc phải rơi khoảng $2 \times \qty{0.01056}{kg} / \qty{0.0100}{kg/m} = \qty{2.1}{m}$ mới đạt 99 phần trăm tốc độ giới hạn. Quãng đường này dài hơn cả độ cao thả \qty{1.50}{m}. Vì vậy dưới mốc, chồng giấy lọc vẫn đang nhanh dần, và tốc độ trung bình của nó ở đó nhỏ hơn $v_t$. Sai số này làm số đọc lệch về một phía, nên nó là sai số hệ thống. Thả từ cao hơn, chẳng hạn xuống giếng cầu thang, sẽ khắc phục được nó.
+(e) Tám giấy lọc có khối lượng \qty{10.56}{g}. Đường thẳng cho $v_t^2 = \qty{980}{m^2/(s^2 kg)} \times \qty{0.01056}{kg} = \qty{10.35}{m^2/s^2}$, nên $v_t = \qty{3.22}{m/s}$. Số đọc \qty{2.98}{m/s} quá thấp. Chồng giấy lọc phải rơi khoảng $2 \times \qty{0.01056}{kg} / \qty{0.0100}{kg/m} = \qty{2.1}{m}$ mới đạt 99 phần trăm tốc độ giới hạn. Quãng đường này dài hơn cả độ cao thả \qty{1.50}{m}. Vì vậy dưới mốc, chồng giấy lọc vẫn đang nhanh dần, và tốc độ trung bình của nó ở đó nhỏ hơn $v_t$. Sai số này làm số đọc lệch về một phía, nên nó là sai số hệ thống. Dùng chồng ít giấy lọc hơn, thả từ cùng độ cao này, sẽ tránh được nó.
 :::
 
 ::: answer exr:drg-frame-rate
@@ -222,13 +222,13 @@ reviewed_by: ""
 :::
 
 ::: answer exr:drg-claims
-(a) Trọng lượng và lực cản cùng tác dụng lên giọt mưa và cân bằng nhau. (b) Quả bóng thép có tốc độ giới hạn lớn hơn. (c) Lực cản tăng gấp bốn. (d) Người bạn vẫn chuyển động xuống; cô chỉ chậm lại.
+(a) Trọng lượng và lực cản cùng tác dụng lên giọt mưa và cân bằng nhau. (b) Quả cầu thép có tốc độ giới hạn lớn hơn. (c) Lực cản tăng gấp bốn. (d) Người bạn vẫn chuyển động xuống; cô chỉ chậm lại.
 :::
 
 ::: solution exr:drg-claims
 (a) Hai lực tác dụng lên giọt mưa. Trái Đất kéo nó xuống, và không khí đẩy nó lên bằng lực cản. Ở tốc độ không đổi, hai lực có cùng độ lớn, nên hợp lực bằng không (@law:inr-first-law, @mis:drg-no-forces).
 
-(b) Hai quả bóng có cùng kích thước và hình dạng, nên chúng có cùng $b$. Quả bóng thép có khối lượng lớn hơn, nên trọng lượng lớn hơn. Theo @eq:drg-terminal, $v_t = \sqrt{m g / b}$, nên quả bóng thép đạt tốc độ giới hạn lớn hơn và chạm đất trước (@mis:drg-same-speed). Các vật chỉ rơi như nhau khi không có không khí.
+(b) Hai quả cầu có cùng kích thước và hình dạng, nên chúng có cùng $b$. Quả cầu thép có khối lượng lớn hơn, nên trọng lượng lớn hơn. Theo @eq:drg-terminal, $v_t = \sqrt{m g / b}$, nên quả cầu thép đạt tốc độ giới hạn lớn hơn và chạm đất trước (@mis:drg-same-speed). Các vật chỉ rơi như nhau khi không có không khí.
 
 (c) Với ô tô, lực cản là $b v^2$, nên tốc độ gấp đôi cho lực cản gấp $2^2 = 4$ lần (@sec:drg-air-pushes). Lực cản tỉ lệ thuận với tốc độ chỉ đúng với vật nhỏ và chậm như bụi (@mis:drg-linear).
 

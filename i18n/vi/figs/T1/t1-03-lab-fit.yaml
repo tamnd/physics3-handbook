@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-03-lab-fit.py in Vietnamese.
+'no losses': 'không hao hụt'
+'fit': 'đường khớp'
+'Simulated readings, a graph. The temperature of the shot in degrees Celsius, from 20.4 to 22.7, against the number of turns, from 0 to 100. Five readings, every 25 turns, rise from 20.50 at 0 turns to 21.94 at 100 turns, on a straight line, the fit. A dashed line from the first reading, the warming with no losses, rises faster, to 22.58 at 100 turns.': 'Số đọc mô phỏng, một đồ thị. Nhiệt độ của bi tính bằng độ Celsius, từ 20,4 đến 22,7, theo số lần lật, từ 0 đến 100. Năm số đọc, sau mỗi 25 lần lật, tăng từ 20,50 ở 0 lần lật tới 21,94 ở 100 lần lật, trên một đường thẳng, đường khớp. Một đường nét đứt từ số đọc đầu tiên, độ ấm lên khi không có hao hụt, tăng nhanh hơn, tới 22,58 ở 100 lần lật.'

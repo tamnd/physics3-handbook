@@ -111,7 +111,7 @@ Subtract $1/2$ of the row 1 from the row 2, and $3/2$ of it from the row 3. The 
 
 (b) Subtract $10000$ times the row 1 from the row 2: $-9999\,y = -9998$, which rounds to $-1.00 \times 10^4\,y = -1.00 \times 10^4$. So $y = 1.00$, and $x = (1 - 1.00)/0.0001 = 0$. The value of $x$ is wrong.
 
-(c) After the swap, subtract $0.0001$ times the new row 1 from the new row 2: $0.9999\,y = 0.9998$, which rounds to $1.00\,y = 1.00$. So $y = 1.00$ and $x = 2 - 1.00 = 1.00$, correct to three digits. The small pivot gives a large multiplier. In (b) the rounding then removes the first row from the new row 2, and $x$ comes from the difference of two nearly equal numbers, divided by a small pivot.
+(c) After the swap, subtract $0.0001$ times the new row 1 from the new row 2: $0.9999\,y = 0.9998$, which rounds to $1.00\,y = 1.00$. So $y = 1.00$ and $x = 2 - 1.00 = 1.00$, correct to three digits. The small pivot of (b) gives a large multiplier, and the rounding then wipes out what the second equation said. The new row 2 holds only the first equation, and $x$ comes from the difference of two nearly equal numbers, divided by a small pivot.
 :::
 
 ::: answer exr:mtx-planes
@@ -264,4 +264,42 @@ With $x$ from $-15$ to 15, each sum of an odd power of $x$ is zero: $\sum x_i = 
 (b) $a = 11811.87/31 = 381.03$ and $b = 4995.74/2480 = 2.014$. The slope is the same as in @ex:mtx-co2, and $381.03 - 15 \times 2.014 = 350.81$ is the intercept of 1990. It is the same line, with the zero of $x$ moved by 15 years.
 
 (c) The matrix of @ex:mtx-co2 has the eigenvalues 9478 and 8.1, so $\kappa = 1170$. The diagonal matrix has $\kappa = 2480/31 = 80$.
+:::
+
+## The network lab
+
+::: answer exr:mtx-lab-analysis
+(a) The column $V/R$ of the table. (b) The loop currents are \qty{3.729}{mA}, \qty{2.524}{mA}, \qty{4.554}{mA}, \qty{4.772}{mA} and \qty{6.640}{mA}, and the readings are lower by 0.24 to 0.51 percent. (c) Loop 5 misses by \qty{0.030}{V}, the other loops by \qty{0.008}{V} or less; take the battery again.
+:::
+
+::: solution exr:mtx-lab-analysis
+(a) For example $\qty{3.68}{V}/\qty{0.990}{kΩ} = \qty{3.717}{mA}$ for $R_1$, and $\qty{1.432}{V}/\qty{6.61}{kΩ} = \qty{0.217}{mA}$ for $R_8$.
+
+(b) With the measured values the diagonal of the matrix is 6.713, 5.503, 10.301, 14.72 and 4.871. The entries off it are $-1.013$, $-4.71$, $-2.22$, $-6.61$, $-1.471$ and $-3.40$, at the same places as in @eq:mtx-opening-system. Elimination gives the loop currents of the answer. Then $R_8$ carries $I_4 - I_3 = \qty{0.218}{mA}$, $R_3$ carries $I_5 - I_3 = \qty{2.086}{mA}$, and so on, as in the column "System". Each reading is lower than the system, by 0.38 percent on the average.
+
+(c) Round loop 1, $V_1 + V_6 - V_5 = 3.68 + 1.218 - 4.89 = \qty{0.008}{V}$. Loops 2, 3 and 4 give $-0.008$, $-0.002$ and \qty{-0.008}{V}. Round loop 5, $9.42 - 6.33 - 3.06 = \qty{0.030}{V}$, almost four times the largest of the others. At the centre, \qty{2.240}{mA} comes in and \qty{2.240}{mA} goes out. Take the voltage of the battery again, and then $V_3$ and $V_4$.
+:::
+
+::: answer exr:mtx-lab-tolerance
+(a) $-1.27$ percent for $R_3$; $-0.71$ percent for $R_1$, and $-0.47$ percent in the current of $R_1$. (b) \qty{0.131}{mA} and \qty{0.248}{mA}, $-30$ and $+32$ percent.
+:::
+
+::: solution exr:mtx-lab-tolerance
+(a) With $R_3 = \qty{1.515}{kΩ}$ the entries $A_{33}$ and $A_{55}$ grow by 0.015, and $A_{35}$ and $A_{53}$ fall by 0.015. The current in $R_8$ falls by 1.27 percent. With $R_1 = \qty{1.01}{kΩ}$ only $A_{11}$ changes. The current in $R_8$ falls by 0.71 percent, and the current in $R_1$ by 0.47 percent.
+
+(b) Find the sign of the change for each resistor as in (a). The current in $R_8$ falls when $R_1$, $R_3$, $R_5$, $R_6$ or $R_8$ grows and when $R_2$, $R_4$ or $R_7$ shrinks. With each resistor 5 percent off in the direction that lowers it, the current is \qty{0.131}{mA}, 30 percent low. In the other directions it is \qty{0.248}{mA}, 32 percent high.
+
+(c) The current in $R_8$ is $I_4 - I_3$, the difference of \qty{4.59}{mA} and \qty{4.41}{mA}. A change of 1 percent in $I_3$ only, \qty{0.044}{mA}, is 23 percent of the difference. The current in $R_1$ is the loop current $I_1$, and its relative error is that of $I_1$.
+:::
+
+::: answer exr:mtx-lab-ammeter
+(a) Only $A_{11}$, by 0.010. (b) \qty{3.589}{mA} without and \qty{3.572}{mA} with the meter, 0.47 percent less. (c) As large as the differences of the lab, so it does.
+:::
+
+::: solution exr:mtx-lab-ammeter
+(a) $R_1$ is in loop 1 only, so the meter adds \qty{0.010}{kΩ} to the sum round loop 1. The entry $A_{11}$ grows from 6.7 to 6.71, and no other entry changes.
+
+(b) Without the meter, $I_1 = \qty{3.589}{mA}$, as in @sec:mtx-elimination. Solve again with $A_{11} = 6.71$: $I_1 = \qty{3.572}{mA}$. The current is 0.47 percent less.
+
+(c) The differences between the readings and the system in @lab:mtx-network are 0.24 to 0.51 percent. The meter on its range for current changes the current that it measures by as much. So the lab measures $V$ with the voltmeter, which takes less than \qty{1}{µA}, and finds $I$ as $V/R$.
 :::

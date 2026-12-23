@@ -125,7 +125,7 @@ Eight equal positive charges sit at the corners of a cube. A small positive test
 ## The lab and the misconceptions
 
 ::: exercise exr:pot-tray-lab {level=2 kind=context}
-In the lab of @sec:pot-tray-lab, the battery reads \qty{9.00}{V}. With the probe in the water next to the tins the meter reads $V_+ = \qty{7.86}{V}$ and $V_- = \qty{0.92}{V}$. On the centre line it reads \qty{4.96}{V} at $x = \qty{14}{cm}$, \qty{4.39}{V} at $x = \qty{15}{cm}$ and \qty{3.82}{V} at $x = \qty{16}{cm}$. (a) Is the reading at the centre what the symmetry predicts? (b) Find the field at the centre from the readings at $x = 14$ and $\qty{16}{cm}$. (c) Scale the two readings as in @sec:pot-tray-lab, and find the field again. Compare it with the model value \qty{0.73}{V/cm}. (d) How many volts are lost at each tin?
+In the lab of @sec:pot-tray-lab, the battery reads \qty{9.00}{V}. With the probe in the water next to the tins the meter reads $V_+ = \qty{7.86}{V}$ and $V_- = \qty{0.92}{V}$. On the centre line it reads \qty{4.96}{V} at $x = \qty{14}{cm}$, \qty{4.39}{V} at $x = \qty{15}{cm}$ and \qty{3.82}{V} at $x = \qty{16}{cm}$. (a) Is the reading at the centre what the symmetry predicts? (b) Find the field at the centre from the readings at $x = 14$ and $\qty{16}{cm}$. (c) Scale the two readings as in @sec:pot-tray-lab, and find the field again. Compare it with the model value \qty{0.75}{V/cm}. (d) How many volts are lost at each tin?
 :::
 
 ::: exercise exr:pot-mis-zero {level=1 kind=computation}

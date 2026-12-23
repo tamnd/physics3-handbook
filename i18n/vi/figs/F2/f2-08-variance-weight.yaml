@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-08-variance-weight.py in Vietnamese.
+'$\text{classmate}$': '$\text{bạn cùng lớp}$'
+'$\text{phone}$': '$\text{điện thoại}$'
+'$\text{plain mean},\ u = 0.0111$': '$\text{trung bình cộng},\ u = 0.0111$'
+'A plot of the standard uncertainty u in m/s^2, from 0 to 0.022, against the weight a from 0 to 1. A curve starts at 0.0108 at a = 0, labelled classmate, falls to a minimum of 0.00942 at a = 0.238, marked with a dot, and rises to 0.0193 at a = 1, labelled phone. A hollow dot on the curve at a = 0.5, labelled plain mean, sits at 0.0111, a little above the start of the curve.': 'Một đồ thị của độ bất định chuẩn u tính bằng m/s^2, từ 0 đến 0,022, theo trọng số a từ 0 đến 1. Một đường cong bắt đầu ở 0,0108 tại a = 0, ghi bạn cùng lớp, giảm tới cực tiểu 0,00942 tại a = 0,238, đánh dấu bằng một chấm, rồi tăng tới 0,0193 tại a = 1, ghi điện thoại. Một chấm rỗng trên đường cong tại a = 0,5, ghi trung bình cộng, nằm ở 0,0111, cao hơn điểm đầu của đường cong một chút.'

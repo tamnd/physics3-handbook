@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-02-critical.py in Vietnamese.
+'lamp': 'đèn'
+'air': 'không khí'
+'water': 'nước'
+'A lamp under water sends three rays up and to the right to the flat surface, each steeper than the one before. Ray 1 meets the surface at a small angle from the normal; it leaves into the air, bent away from the normal, and a faint part is reflected back down. Ray 2 meets the surface at the critical angle theta c, and the ray that leaves runs along the surface. Ray 3 meets the surface at a larger angle, and all of it is reflected back down into the water.': 'Ngọn đèn dưới nước gửi ba tia sáng lên phía bên phải tới mặt nước phẳng, tia sau xiên hơn tia trước. Tia 1 gặp mặt nước ở góc nhỏ so với pháp tuyến; nó đi ra không khí, lệch xa pháp tuyến, và một phần yếu phản xạ trở xuống. Tia 2 gặp mặt nước đúng góc giới hạn theta c, và tia ló đi sát dọc mặt nước. Tia 3 gặp mặt nước ở góc lớn hơn, và toàn bộ ánh sáng của nó phản xạ trở lại vào nước.'

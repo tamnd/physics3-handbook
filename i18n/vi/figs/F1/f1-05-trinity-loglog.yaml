@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-05-trinity-loglog.py in Vietnamese.
+'$t$ (ms)': '$t$ (ms)'
+'$R$ (m)': '$R$ (m)'
+'slope 2/5': 'độ dốc 2/5'
+'A graph on log axes of the radius R in metres, from 8 to 300 up, against the time t in milliseconds, from 0.05 to 100 across. Twenty-five dots rise from the lower left to the upper right: one hollow dot at 0.1 ms and 11 m, then a close group of thirteen dots from 0.24 to 1.9 ms, six dots from 3 to 5 ms, and five dots from 15 to 62 ms up to 185 m. A straight line in the accent, marked slope 2/5, runs through the dots from 0.2 ms to 70 ms. The hollow dot lies well below the line.': 'Đồ thị trên các trục logarit của bán kính R tính bằng mét, từ 8 đến 300 theo chiều dọc, theo thời gian t tính bằng miligiây, từ 0,05 đến 100 theo chiều ngang. Hai mươi lăm chấm đi lên từ góc dưới bên trái đến góc trên bên phải: một chấm rỗng tại 0,1 ms và 11 m, rồi một nhóm sát nhau gồm mười ba chấm từ 0,24 đến 1,9 ms, sáu chấm từ 3 đến 5 ms, và năm chấm từ 15 đến 62 ms, lên đến 185 m. Một đường thẳng màu nhấn, ghi độ dốc 2/5, đi qua các chấm từ 0,2 ms đến 70 ms. Chấm rỗng nằm khá xa dưới đường thẳng.'

@@ -1,0 +1,13 @@
+# The labels of figs/B1/b1-06-conductivity.py in Vietnamese.
+'air': 'không khí'
+'oak': 'gỗ sồi'
+'muscle': 'thịt nạc'
+'water': 'nước'
+'glass': 'thủy tinh'
+'ice': 'nước đá'
+'stainless steel': 'thép không gỉ'
+'carbon steel': 'thép cacbon'
+'aluminium': 'nhôm'
+'copper': 'đồng'
+? 'A horizontal bar chart of the thermal conductivity in watts per metre kelvin, on a logarithmic axis from 0.01 to 1000. From the top: air 0.026, oak 0.17, muscle 0.41, water 0.60, glass 1.4, ice 1.9, stainless steel 14.9, carbon steel 60.5, aluminium 237 and copper 401.'
+: 'Một biểu đồ cột nằm ngang của độ dẫn nhiệt tính bằng oát trên mét kelvin, trên một trục lôgarit từ 0,01 tới 1000. Từ trên xuống: không khí 0,026, gỗ sồi 0,17, thịt nạc 0,41, nước 0,60, thủy tinh 1,4, nước đá 1,9, thép không gỉ 14,9, thép cacbon 60,5, nhôm 237 và đồng 401.'

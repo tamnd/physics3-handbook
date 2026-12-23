@@ -10,14 +10,14 @@ Nâng một quyển sách từ sàn nhà lên một cái kệ. Trọng lực th�
 
 ## Công ở gần một điện tích điểm
 
-Một điện tích $Q$ được giữ cố định tại gốc toạ độ. Một điện tích nhỏ $q$ đi từ một điểm $A$ tới một điểm $B$ theo một đường nào đó. Lực tác dụng lên $q$ là $\mathbf{F} = kqQ\,\hat{\mathbf{r}}/r^2$, trong đó $\hat{\mathbf{r}}$ là vectơ đơn vị hướng từ $Q$ tới $q$. Công của lực này lên $q$ bằng bao nhiêu?
+Một điện tích $Q$ được giữ cố định tại gốc tọa độ. Một điện tích nhỏ $q$ đi từ một điểm $A$ tới một điểm $B$ theo một đường nào đó. Lực tác dụng lên $q$ là $\mathbf{F} = kqQ\,\hat{\mathbf{r}}/r^2$, trong đó $\hat{\mathbf{r}}$ là vectơ đơn vị hướng từ $Q$ tới $q$. Công của lực này lên $q$ bằng bao nhiêu?
 
 ::: derivation der:pot-path-independence (Công của lực do một điện tích điểm gây ra)
 Chia đường đi thành những bước nhỏ $\mathrm{d}\mathbf{l}$. Trên một bước, lực thực hiện công
 $$ \mathrm{d}W = \mathbf{F}\cdot\mathrm{d}\mathbf{l} = \frac{kqQ}{r^2}\,\hat{\mathbf{r}}\cdot\mathrm{d}\mathbf{l} . $$
 Tích $\hat{\mathbf{r}}\cdot\mathrm{d}\mathbf{l}$ là phần của bước nằm dọc theo đường thẳng đi ra từ $Q$, tức là độ biến thiên $\mathrm{d}r$ của khoảng cách tới $Q$. Một bước đi ngang qua đường thẳng đó, trên một vòng tròn quanh $Q$, không làm thay đổi $r$, và lực không thực hiện công trên bước đó. Vậy $\mathrm{d}W = kqQ\,\mathrm{d}r/r^2$. Cộng các bước từ $r_A$, khoảng cách từ $A$ tới $Q$, đến $r_B$:
 $$ W_{AB} = \int_{r_A}^{r_B} \frac{kqQ}{r^2}\,\mathrm{d}r = kqQ\left[-\frac{1}{r}\right]_{r_A}^{r_B} = kqQ\left(\frac{1}{r_A} - \frac{1}{r_B}\right) . $$ {#eq:pot-work-point}
-Trong kết quả chỉ có hai khoảng cách $r_A$ và $r_B$. Hình dạng của đường đi không có mặt.
+Trong kết quả chỉ có hai khoảng cách $r_A$ và $r_B$. Hình dạng của đường đi không xuất hiện ở đó.
 :::
 
 ::: lean der:pot-path-independence
@@ -32,7 +32,7 @@ Hai đường đi từ $A$ tới $B$ ở gần một điện tích cố định 
 
 ## Nhiều điện tích và các vòng kín
 
-Bây giờ cho $q$ chuyển động ở gần nhiều điện tích cố định $Q_1$, $Q_2$, và vân vân. Theo nguyên lí chồng chất (@law:chg-superposition), lực tác dụng lên $q$ là tổng các lực của từng điện tích, nên công là tổng các công của chúng. Mỗi công chỉ phụ thuộc vào hai đầu của đường đi, nên tổng cũng vậy. Một vật tích điện liên tục là giới hạn của nhiều điện tích nhỏ, và điều đó cũng đúng với nó. Vậy với mọi điện tích đứng yên, công của lực điện lên một điện tích đi từ $A$ tới $B$ không phụ thuộc vào đường đi.
+Bây giờ cho $q$ chuyển động ở gần nhiều điện tích cố định $Q_1$, $Q_2$, v.v. Theo nguyên lí chồng chất (@law:chg-superposition), lực tác dụng lên $q$ là tổng các lực của từng điện tích, nên công là tổng các công của chúng. Mỗi công chỉ phụ thuộc vào hai đầu của đường đi, nên tổng cũng vậy. Một vật tích điện liên tục là giới hạn của nhiều điện tích nhỏ, và điều đó cũng đúng với nó. Vậy với mọi điện tích đứng yên, công của lực điện lên một điện tích đi từ $A$ tới $B$ không phụ thuộc vào đường đi.
 
 Đi từ $A$ tới $B$ theo một đường và quay về $A$ theo một đường khác. Công trên đường về bằng trừ công trên đường đi, nên tổng công trên vòng kín bằng không. Với $\mathbf{F} = q\mathbf{E}$, trong đó $\mathbf{E}$ là điện trường của Chương 2, và sau khi chia cho $q$,
 $$ \oint \mathbf{E}\cdot\mathrm{d}\mathbf{l} = 0 \quad \text{với mọi vòng kín.} $$ {#eq:pot-loop}
@@ -48,13 +48,13 @@ Vì công không phụ thuộc vào đường đi, ta có thể định nghĩa m
 $$ U = \frac{k q_1 q_2}{r} . $$ {#eq:pot-pair-energy}
 Đây là **thế năng điện** của cặp điện tích: công mà lực điện thực hiện khi hai điện tích đi từ khoảng cách $r$ ra xa nhau vô cùng. Nó thuộc về cả cặp, không thuộc về riêng một điện tích nào.
 
-Dấu của nó kể lại câu chuyện, @fig:pot-pair-energy. Với hai điện tích cùng dấu, $U > 0$, và $U$ tăng khi chúng lại gần nhau: bạn phải đẩy chúng lại với nhau, và chúng trả lại năng lượng đó khi bay ra xa nhau. Với hai điện tích trái dấu, $U < 0$, và $U$ giảm khi chúng lại gần nhau: chúng kéo nhau lại, và bạn phải sinh công để tách chúng ra. Một cặp có $U < 0$ mà động năng quá nhỏ để thoát ra thì bị liên kết. Một nguyên tử hiđrô là một cặp như vậy.
+Dấu của $U$ cho biết hai điện tích hút hay đẩy nhau, @fig:pot-pair-energy. Với hai điện tích cùng dấu, $U > 0$, và $U$ tăng khi chúng lại gần nhau: bạn phải đẩy chúng lại với nhau, và chúng trả lại năng lượng đó khi bay ra xa nhau. Với hai điện tích trái dấu, $U < 0$, và $U$ giảm khi chúng lại gần nhau: chúng kéo nhau lại, và bạn phải sinh công để tách chúng ra. Một cặp có $U < 0$ mà động năng quá nhỏ để thoát ra thì bị liên kết. Một nguyên tử hiđrô là một cặp như vậy.
 
 ::: figure fig:pot-pair-energy {fig=e1-04-pair-energy width=0.8}
-Thế năng của hai điện tích theo khoảng cách $r$ giữa chúng, tính theo đơn vị $k|q_1 q_2|/r_0$, trong đó $r_0$ là một khoảng cách quy chiếu. Hai điện tích cùng dấu (đường liền) có $U > 0$, và đường cong đi xuống khi chúng ra xa nhau: lực đẩy chúng ra xa. Hai điện tích trái dấu (nét đứt) có $U < 0$, và đường cong đi lên về phía không: lực kéo chúng lại gần. Lực bằng trừ độ dốc của đường cong.
+Thế năng của hai điện tích theo khoảng cách $r$ giữa chúng, tính theo đơn vị $k|q_1 q_2|/r_0$, trong đó $r_0$ là một khoảng cách quy chiếu. Hai điện tích cùng dấu (đường liền) có $U > 0$, và đường cong đi xuống khi chúng ra xa nhau: lực đẩy chúng ra xa. Hai điện tích trái dấu (nét đứt) có $U < 0$, và đường cong đi lên về phía không: lực kéo chúng lại gần. Lực bằng trừ hệ số góc của đường cong.
 :::
 
-Lực bằng trừ độ dốc của $U$, như với mọi lực thế trong một chiều: $F_r = -\mathrm{d}U/\mathrm{d}r = kq_1q_2/r^2$, chính là định luật Coulomb. Một $F_r$ dương đẩy hai điện tích ra xa nhau.
+Lực bằng trừ hệ số góc của đồ thị $U$, như với mọi lực thế trong một chiều: $F_r = -\mathrm{d}U/\mathrm{d}r = kq_1q_2/r^2$, chính là định luật Coulomb. Một $F_r$ dương đẩy hai điện tích ra xa nhau.
 
 ::: example ex:pot-bead-work (Di chuyển một hạt cườm ở gần một quả cầu tích điện)
 Một quả cầu nhỏ có $Q = \qty{50}{nC}$ được giữ cố định trên một giá cách điện. Bạn mang một hạt cườm có $q = \qty{2.0}{nC}$ thật chậm từ $\qty{0.30}{m}$ tới $\qty{0.10}{m}$ cách tâm quả cầu. Lực điện thực hiện bao nhiêu công lên hạt cườm, và bạn thực hiện bao nhiêu công?

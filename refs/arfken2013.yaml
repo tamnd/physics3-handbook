@@ -1,0 +1,11 @@
+key: arfken2013
+type: book
+authors: [George B. Arfken, Hans J. Weber, Frank E. Harris]
+title: "Mathematical Methods for Physicists: A Comprehensive Guide"
+edition: 7
+publisher: Academic Press
+address: Amsterdam
+year: 2013
+isbn: 978-0-12-384654-9
+open: false
+note: A reference text on the mathematics of physics, with chapters on complex variables, integral transforms, special functions, Green functions and the calculus of variations.

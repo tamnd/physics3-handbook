@@ -1,7 +1,7 @@
 ---
 title: Năng lượng của hệ
 source: content/M1-mechanics/06-work-and-energy/07-energy-of-systems.md
-source_hash: "038b313f"
+source_hash: "c852ddde"
 translator: agent:m1ch06
 reviewed_by: ""
 ---
@@ -13,13 +13,13 @@ Cho đến giờ, mỗi vật là một điểm, và công của một lực lê
 Một hệ chất điểm có khối lượng $m_i$ và vận tốc $\mathbf{v}_i$ có tổng khối lượng $M$ và khối tâm $\mathbf{R}_\mathrm{cm}$. Khối tâm chuyển động với vận tốc $\mathbf{v}_\mathrm{cm}$ (Chương 5).
 
 ::: derivation der:k-cm-rel (Động năng của hệ)
-Viết vận tốc của mỗi chất điểm dưới dạng $\mathbf{v}_i = \mathbf{v}_\mathrm{cm} + \mathbf{v}_i'$, trong đó $\mathbf{v}_i'$ là vận tốc của nó so với khối tâm. Các vận tốc tương đối thoả mãn $\sum_i m_i\mathbf{v}_i' = \mathbf{0}$, vì khối tâm không chuyển động so với chính nó. Khi đó
+Viết vận tốc của mỗi chất điểm dưới dạng $\mathbf{v}_i = \mathbf{v}_\mathrm{cm} + \mathbf{v}_i'$, trong đó $\mathbf{v}_i'$ là vận tốc của nó so với khối tâm. Các vận tốc tương đối thỏa mãn $\sum_i m_i\mathbf{v}_i' = \mathbf{0}$, vì khối tâm không chuyển động so với chính nó. Khi đó
 $$ K = \sum_i \tfrac12 m_i \lvert\mathbf{v}_\mathrm{cm} + \mathbf{v}_i'\rvert^2 = \tfrac12 M v_\mathrm{cm}^2 + \mathbf{v}_\mathrm{cm}\cdot\sum_i m_i\mathbf{v}_i' + \sum_i \tfrac12 m_i v_i'^2 . $$
 Số hạng ở giữa bằng không. Vậy
 $$ K = K_\mathrm{cm} + K_\text{rel} , \qquad K_\mathrm{cm} = \tfrac12 M v_\mathrm{cm}^2 , \qquad K_\text{rel} = \sum_i \tfrac12 m_i v_i'^2 . $$ {#eq:k-cm-rel}
 :::
 
-[Động năng của một hệ]{.idx key="động năng!của một hệ"} bằng động năng của toàn bộ khối lượng chuyển động cùng khối tâm, cộng với động năng của chuyển động so với khối tâm. @fig:km-and-krel minh hoạ cách chia này cho hai xe.
+[Động năng của một hệ]{.idx key="động năng!của một hệ"} bằng động năng của toàn bộ khối lượng chuyển động cùng khối tâm, cộng với động năng của chuyển động so với khối tâm. @fig:km-and-krel minh họa cách chia này cho hai xe.
 
 ::: figure fig:km-and-krel {fig=m1-06-km-and-krel width=1}
 (a) Một xe \qty{1.0}{kg} chuyển động với tốc độ \qty{4.0}{m/s} về phía một xe \qty{3.0}{kg} đang đứng yên. Khối tâm chuyển động với tốc độ \qty{1.0}{m/s}. (b) Cũng hai xe đó nhìn từ khối tâm: chúng chuyển động về phía nhau với tốc độ \qty{3.0}{m/s} và \qty{1.0}{m/s}. (c) Các cột năng lượng: tổng $K = \qty{8.0}{J}$ được chia thành $K_\mathrm{cm} = \qty{2.0}{J}$ và $K_\text{rel} = \qty{6.0}{J}$.
@@ -45,10 +45,10 @@ $$ \Delta\left(\tfrac12 M v_\mathrm{cm}^2\right) = \int \mathbf{F}_\text{ext}\cd
 
 ## Người nhảy lên
 
-Một người ngồi xổm rồi nhảy thẳng lên, như trên @fig:jumper-forces. Các lực tác dụng lên người là trọng lượng và phản lực pháp tuyến của sàn. Trong khi người đạp, phản lực pháp tuyến lớn hơn trọng lượng, và khối tâm tăng tốc. Thế nhưng sàn không thực hiện công lên người. Lực của sàn đặt vào lòng bàn chân, và lòng bàn chân không chuyển động khi còn chạm sàn. Vậy động năng đến từ đâu? Từ bên trong. Cơ bắp biến năng lượng hoá học thành động năng của cơ thể và thành thế năng của nó.
+Một người ngồi xổm rồi nhảy thẳng lên, như trên @fig:jumper-forces. Các lực tác dụng lên người là trọng lượng và phản lực pháp tuyến của sàn. Trong khi người đạp, phản lực pháp tuyến lớn hơn trọng lượng, và khối tâm tăng tốc. Thế nhưng sàn không thực hiện công lên người. Lực của sàn đặt vào lòng bàn chân, và lòng bàn chân không chuyển động khi còn chạm sàn. Vậy động năng đến từ đâu? Từ bên trong. Cơ bắp biến năng lượng hóa học thành động năng của cơ thể và thành thế năng của nó.
 
 ::: figure fig:jumper-forces {fig=m1-06-jumper-forces width=1}
-(a) Giản đồ lực của một người đang đạp chân rời khỏi sàn: trọng lượng $\mathbf{F}_g$ đặt tại khối tâm và phản lực pháp tuyến $\mathbf{F}_N$ đặt vào bàn chân. Bàn chân không chuyển động, nên $\mathbf{F}_N$ không thực hiện công. (b) Một mô hình của cú nhảy trong @ex:jumper với lực đạp không đổi kéo dài \qty{0.26}{s}: phản lực pháp tuyến theo thời gian (trên) và tốc độ của khối tâm (dưới). Một bàn đo lực cho một cái bướu trơn thay cho dạng bậc, với cùng diện tích nằm trên đường $mg$.
+(a) Giản đồ lực của một người đang đạp chân rời khỏi sàn: trọng lượng $\mathbf{F}_g$ đặt tại khối tâm và phản lực pháp tuyến $\mathbf{F}_N$ đặt vào bàn chân. Bàn chân không chuyển động, nên $\mathbf{F}_N$ không thực hiện công. (b) Một mô hình của cú nhảy trong @ex:jumper với lực đạp không đổi kéo dài \qty{0.26}{s}: phản lực pháp tuyến theo thời gian (trên) và tốc độ của khối tâm (dưới). Bàn đo lực thật cho một đường cong trơn, nhô lên rồi hạ xuống, thay cho dạng bậc, với cùng diện tích nằm trên đường $mg$.
 :::
 
 ::: example ex:jumper (Nhảy lên từ tư thế ngồi xổm)
@@ -66,7 +66,7 @@ tức 2,25 lần trọng lượng. Sàn không thực hiện công, nên cơ b�
 Cú nhảy cho thấy một hệ có thể có năng lượng mà khối tâm của nó không thể hiện ra. Ta gom năng lượng đó vào một số hạng.
 
 ::: definition def:internal-energy-of-a-system (Nội năng của hệ)
-**Nội năng của hệ** là năng lượng của chuyển động hỗn loạn của các nguyên tử trong hệ, của các lực giữa chúng và của các liên kết hoá học trong các phân tử. Ta kí hiệu nó là $E_\text{int}$.
+**Nội năng của hệ** là năng lượng của chuyển động hỗn loạn của các nguyên tử trong hệ, của các lực giữa chúng và của các liên kết hóa học trong các phân tử. Ta kí hiệu nó là $E_\text{int}$.
 :::
 
 ::: definition def:energy (Năng lượng)
@@ -76,7 +76,7 @@ $$ E_\text{sys} = K + U + E_\text{int} . $$ {#eq:energy-of-system}
 
 Hết thí nghiệm này đến thí nghiệm khác, từ [bánh xe cánh khuấy của Joule]{.idx} đến thử nghiệm va chạm trong @lab:crash-pulse, đều cho cùng một kết quả. Năng lượng của một hệ chỉ thay đổi do công của các ngoại lực tác dụng lên hệ, và do [nhiệt lượng]{.idx} truyền vào hệ, phần mà tập T1 sẽ bổ sung:
 $$ \Delta E_\text{sys} = W_\text{ext} . $$ {#eq:energy-system-balance}
-Đó là sự [bảo toàn năng lượng]{.idx}. Chọn người và Trái Đất làm hệ trong một cú nhảy. Khi đó $W_\text{ext}$ bằng không trong lúc đạp, nên $\Delta K + \Delta U = -\Delta E_\text{int}$. Năng lượng hoá học của cơ bắp giảm \qty{618}{J} và còn hơn thế nữa, vì cơ bắp cũng nóng lên.
+Đó là sự [bảo toàn năng lượng]{.idx}. Chọn người và Trái Đất làm hệ trong một cú nhảy. Khi đó $W_\text{ext}$ bằng không trong lúc đạp, nên $\Delta K + \Delta U = -\Delta E_\text{int}$. Năng lượng hóa học của cơ bắp giảm \qty{618}{J} và còn hơn thế nữa, vì cơ bắp cũng nóng lên.
 
 ## Năng lượng của lực ma sát đi đâu
 
@@ -86,7 +86,7 @@ Một khối có khối lượng $M$ trượt trên sàn và dừng lại sau qu
 (a) Một khối trượt trên một mặt sàn nhám và dừng lại sau quãng đường $s$. Lực ma sát $\mathbf{F}_{f,k}$ của sàn lên khối và lực bằng và ngược chiều của khối lên sàn tác dụng tại chỗ tiếp xúc nhám. (b) Các cột năng lượng trước và sau: động năng $K$ của khối trở thành nội năng của khối và sàn cộng lại. Cơ học không cho biết nội năng này chia giữa chúng như thế nào (đường nét đứt).
 :::
 
-Năng lượng $F_{f,k} s$ chia giữa khối và sàn như thế nào là câu hỏi mà phương trình khối tâm không trả lời được. Điều đó phụ thuộc vào sự tiếp xúc của hai bề mặt nhám, vào tốc độ truyền nhiệt trong mỗi vật liệu, và vào thời gian. Tập T1 sẽ bàn đến vấn đề này. Một ô tô đang phanh cũng vậy. Phanh biến động năng của ô tô thành nội năng của đĩa phanh và má phanh. Mặt đường hầu như không nhận được phần nào, vì lực của nó lên các lốp đang lăn không thực hiện công.
+Phương trình khối tâm không cho bạn biết năng lượng $F_{f,k} s$ chia giữa khối và sàn như thế nào. Điều đó phụ thuộc vào sự tiếp xúc của hai bề mặt nhám, vào tốc độ truyền nhiệt trong mỗi vật liệu, và vào thời gian. Tập T1 sẽ bàn đến vấn đề này. Một ô tô đang phanh cũng vậy. Phanh biến động năng của ô tô thành nội năng của đĩa phanh và má phanh. Mặt đường hầu như không nhận được phần nào, vì lực của nó lên các lốp đang lăn không thực hiện công.
 
 ::: check chk:energy-of-systems
 1. Một vận động viên trượt băng đẩy vào tường rồi lướt ra xa. Bức tường có thực hiện công lên cô ấy không? Động năng của cô ấy đến từ đâu?

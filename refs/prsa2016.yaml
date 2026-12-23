@@ -8,4 +8,4 @@ year: 2016
 pages: "41"
 doi: 10.3847/0004-6256/152/2/41
 open: true
-note: The nominal values of GM for the Sun and the Earth and of the radii of the Sun and the Earth that constants.yaml uses.
+note: The nominal values of GM for the Sun and the Earth and of the radii of the Sun and the Earth that constants.yaml uses. It also fixes the nominal luminosity of the Sun, 3.828e26 W.

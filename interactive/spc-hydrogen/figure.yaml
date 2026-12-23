@@ -1,0 +1,118 @@
+# A1, chapter 5, fig:spc-hydrogen-levels. The levels of hydrogen in the Bohr model, E_n = -13.6 eV/n^2
+# (eq:spc-levels), to scale, as the still program figs/A1/a1-05-hydrogen-levels.py, with hc = 1239.84198 eV nm and
+# the lines of the NIST Atomic Spectra Database that the still uses (in vacuum for Lyman, in air for the others).
+# The reader picks the upper level n (2 to 12) and the lower level (1, 2 or 3). The jump is drawn in the accent
+# colour; the model gives the two levels, the energy of the photon (eq:spc-photon-energy), its wavelength hc/E in
+# vacuum, the NIST wavelength, the name of the series and the band. A log axis of wavelength below the diagram
+# shows where the line falls among the three series. An upper level that is not above the lower one is taken as
+# the lower one plus 1, and the words say so. At the start values, 3 to 2, the figure is the still with H-alpha in
+# the accent colour.
+inputs:
+  - key: nu
+    label:
+      en: "Upper level, <var>n</var>"
+      vi: "Mức trên, <var>n</var>"
+    min: 2
+    max: 12
+    step: 1
+    start: 3
+  - key: nl
+    label:
+      en: "Lower level, <var>n</var>"
+      vi: "Mức dưới, <var>n</var>"
+    min: 1
+    max: 3
+    step: 1
+    start: 2
+readout:
+  - key: n
+    label:
+      en: "Upper level used, <var>n</var>"
+      vi: "Mức trên được dùng, <var>n</var>"
+    unit: ""
+    digits: 0
+  - key: Eu
+    label:
+      en: "Upper level, <var>E</var><sub>upper</sub>"
+      vi: "Mức trên, <var>E</var><sub>trên</sub>"
+    unit: "eV"
+    digits: 3
+  - key: El
+    label:
+      en: "Lower level, <var>E</var><sub>lower</sub>"
+      vi: "Mức dưới, <var>E</var><sub>dưới</sub>"
+    unit: "eV"
+    digits: 3
+  - key: E
+    label:
+      en: "Photon energy, <var>E</var>"
+      vi: "Năng lượng photon, <var>E</var>"
+    unit: "eV"
+    digits: 3
+  - key: lam
+    label:
+      en: "Wavelength in vacuum, <var>hc</var>/<var>E</var>"
+      vi: "Bước sóng trong chân không, <var>hc</var>/<var>E</var>"
+    unit: "nm"
+    digits: 1
+  - key: nist
+    label:
+      en: "Wavelength from NIST"
+      vi: "Bước sóng theo NIST"
+    unit: "nm"
+    digits: 2
+say:
+  vis:
+    en: "The jump from n = {n} down to n = {nl} gives a photon of E = {E} eV, so λ = hc/E = {lam} nm in vacuum. NIST gives {nist} nm {med_en}. It is a line of the {ser} series, in the visible band."
+    vi: "Bước nhảy từ n = {n} xuống n = {nl} cho một photon có E = {E} electronvôn, nên λ = hc/E = {lam} nanômét trong chân không. NIST cho {nist} nanômét {med_vi}. Đây là một vạch của dãy {ser}, trong vùng nhìn thấy."
+  uv:
+    en: "The jump from n = {n} down to n = {nl} gives a photon of E = {E} eV, so λ = hc/E = {lam} nm in vacuum. NIST gives {nist} nm {med_en}. It is a line of the {ser} series, in the ultraviolet, below 400 nm."
+    vi: "Bước nhảy từ n = {n} xuống n = {nl} cho một photon có E = {E} electronvôn, nên λ = hc/E = {lam} nanômét trong chân không. NIST cho {nist} nanômét {med_vi}. Đây là một vạch của dãy {ser}, trong vùng tử ngoại, dưới 400 nanômét."
+  ir:
+    en: "The jump from n = {n} down to n = {nl} gives a photon of E = {E} eV, so λ = hc/E = {lam} nm in vacuum. NIST gives {nist} nm {med_en}. It is a line of the {ser} series, in the infrared, and the eye cannot see it."
+    vi: "Bước nhảy từ n = {n} xuống n = {nl} cho một photon có E = {E} electronvôn, nên λ = hc/E = {lam} nanômét trong chân không. NIST cho {nist} nanômét {med_vi}. Đây là một vạch của dãy {ser}, trong vùng hồng ngoại, và mắt không thấy được."
+  up:
+    en: "The upper level must lie above the lower one, so the figure takes n = {n}. The jump from n = {n} down to n = {nl} gives E = {E} eV and λ = hc/E = {lam} nm in vacuum. NIST gives {nist} nm {med_en}, a line of the {ser} series."
+    vi: "Mức trên phải nằm cao hơn mức dưới, nên hình lấy n = {n}. Bước nhảy từ n = {n} xuống n = {nl} cho E = {E} electronvôn và λ = hc/E = {lam} nanômét trong chân không. NIST cho {nist} nanômét {med_vi}, một vạch của dãy {ser}."
+checks:
+  # The start values are the jump of ex:spc-h-alpha: E_3 = -1.511 eV, E_2 = -3.40 eV, E = 1.889 eV, lambda = hc/E
+  # = 656 nm in vacuum, and NIST gives 656.279 nm in air. It is the red line H-alpha, in the visible band.
+  - in: {}
+    out: {n: 3, El: -3.4, Eu: -1.511111111111111, E: 1.8888888888888888, lam: 656.3869305882353, nist: 656.279, ser: "Balmer", say: vis}
+  # chk:spc-lines, item 4, and its answer in solutions.md: E_4 = -0.850 eV, the photon of 4 to 2 carries 2.55 eV,
+  # lambda = 486 nm, H-beta.
+  - in: {nu: 4, nl: 2}
+    out: {Eu: -0.85, E: 2.55, lam: 486.2125411764706, nist: 486.135, say: vis}
+  # chk:spc-lines, item 3, and its answer: the line n = 5 of Balmer is H-gamma, 434.047 nm in air by NIST.
+  - in: {nu: 5, nl: 2}
+    out: {E: 2.856, lam: 434.11834033613445, nist: 434.0472, say: vis}
+  # exr:spc-paschen and its answer: the jump 4 to 3 carries 0.661 eV, lambda = 1875 nm in vacuum, NIST gives
+  # 1875.13 nm in air, and the eye cannot see it (infrared).
+  - in: {nu: 4, nl: 3}
+    out: {El: -1.511111111111111, Eu: -0.85, E: 0.6611111111111111, lam: 1875.3912302521007, nist: 1875.13, ser: "Paschen", say: ir}
+  # The text after ex:spc-h-alpha: the jumps to the level 1 carry 10.2 eV or more and give the Lyman series in the
+  # ultraviolet from 122 nm. exr:spc-ionization (d): an atom must take up 10.2 eV before it can absorb H-alpha.
+  - in: {nu: 2, nl: 1}
+    out: {El: -13.6, E: 10.2, lam: 121.55313529411765, nist: 121.56701, lim: 91.16485147058823, ser: "Lyman", med_en: "in vacuum", say: uv}
+  # The same text: the Lyman series runs from 122 nm to 91 nm. exr:spc-ionization (a): its limit is
+  # 1239.84 eV nm / 13.6 eV = 91.2 nm.
+  - in: {nu: 12, nl: 1}
+    out: {E: 13.505555555555555, lam: 91.8023679144385, nist: 91.8125, lim: 91.16485147058823, say: uv}
+  # The same text: the Paschen series lies in the infrared, beyond 820 nm; its limit is 13.6 eV / 9 -> 820.5 nm.
+  - in: {nu: 12, nl: 3}
+    out: {E: 1.4166666666666665, lam: 875.182574117647, nist: 875.046, lim: 820.4836632352941, say: ir}
+  # der:spc-balmer-bohr: 4/B = 13.6 eV/(hc) gives B = 364.7 nm, the limit of the Balmer series.
+  # The line n = 12 of Balmer lies a little above it, in the ultraviolet.
+  - in: {nu: 12, nl: 2}
+    out: {E: 3.3055555555555554, lam: 375.07824605042015, nist: 375.0151, lim: 364.6594058823529, say: uv}
+  # The caption of fig:spc-hydrogen-series: each series crowds towards its limit on the side of the short wavelengths;
+  # the Balmer line n = 7 (397.008 nm in air) already lies below the visible band of the still, 400 nm.
+  - in: {nu: 7, nl: 2}
+    out: {E: 3.1224489795918364, lam: 397.0735752941177, nist: 397.0075, say: uv}
+  # The text of the level diagram: a jump goes down from an upper level to a lower one. An upper level at or below
+  # the lower one is taken as the lower one plus 1, here 3 to 2 again, H-alpha of ex:spc-h-alpha.
+  - in: {nu: 2, nl: 2}
+    out: {n: 3, E: 1.8888888888888888, nist: 656.279, say: up}
+  # The same, for the lower level 3: the jump becomes 4 to 3, Paschen alpha of exr:spc-paschen.
+  - in: {nu: 2, nl: 3}
+    out: {n: 4, E: 0.6611111111111111, nist: 1875.13, say: up}

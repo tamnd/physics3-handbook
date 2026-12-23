@@ -1,0 +1,32 @@
+source: content/T1-thermal-physics/volume.yaml
+source_hash: "b98550e0"
+translator: agent
+reviewed_by: ""
+code: T1
+title: Vật lí nhiệt
+description: >-
+  Vì sao một cốc cà phê nguội đi, một động cơ phí phần lớn nhiên liệu của nó và một tủ lạnh cần điện? Cuốn sách này xây dựng các định luật của nhiệt từ những phép đo mà bạn làm được trong bếp. Bạn bắt đầu với câu hỏi nhiệt kế đo cái gì, và bạn tìm độ không tuyệt đối với một lọ thủy tinh đậy kín. Bạn tìm tốc độ của các phân tử khí từ áp suất của nó, theo nhiệt lượng và công đến nguyên lí thứ nhất, và đo nhiệt dung của nước và nhiệt nóng chảy của nước đá. Rồi bạn theo dòng nhiệt qua một bức tường, quanh một cái nồi và từ Mặt Trời tới. Tiếp theo là các động cơ và nguyên lí thứ hai: giới hạn Carnot, entropy như một đại lượng mà bạn đo được bằng một nhiệt kế và một cái cân, và các tủ lạnh và máy bơm nhiệt chuyển nhiệt từ nơi lạnh sang nơi nóng. Các thế nhiệt động và các hệ thức Maxwell nối các đại lượng đo được với nhau, và giải thích vì sao nước sôi ở nhiệt độ thấp hơn trên núi cao và vì sao một khí thực lạnh đi khi giãn nở. Cuối sách, bạn đếm các trạng thái của phân tử và thấy nguyên lí thứ hai hiện ra từ thống kê. Mỗi chương có một bài thực hành ở nhà, với một ấm đun nước, một đầu đo nhiệt độ, một cảm biến áp suất, nước đá, một sợi dây chun hay một cái bơm xe đạp.
+slug: thermal-physics
+level: undergraduate
+year: 2
+budget: 410
+# The budget of the plan, docs/plan/volumes/T1.md: chapters of 376 pages and an apparatus of 34 pages. By the rule of #390 each chapter keeps its planned budget until its last pull request sets it from the draft build: chapter 1 has 40 pages, from 39 in the draft build of 2026-12-22, chapter 2 has 34 pages, from 33 in the draft build of 2026-12-22, chapter 3 has 34 pages, from 34 in the draft build of 2026-12-22, and chapter 4 has 34 pages, from 33 in the draft build of 2026-12-23.
+prerequisites: [M1]
+math3: [N2, P1]
+units: SI
+status: draft
+chapters:
+  - 01-temperature
+  - 02-the-ideal-gas
+  - 03-heat-and-work
+  - 04-heat-capacity-and-latent-heat
+  - 05-heat-transfer
+  - 06-engines
+  - 07-the-second-law
+  - 08-entropy
+  - 09-fridges-and-heat-pumps
+  - 10-free-energies
+  - 11-maxwell-relations
+  - 12-phase-equilibria
+  - 13-real-gases
+  - 14-statistics

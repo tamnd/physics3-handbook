@@ -1,0 +1,11 @@
+key: bergman2011
+type: book
+authors: [Theodore L. Bergman, Adrienne S. Lavine, Frank P. Incropera, David P. DeWitt]
+title: Fundamentals of Heat and Mass Transfer
+edition: 7
+publisher: Wiley
+address: Hoboken, NJ
+year: 2011
+isbn: 978-0-470-50197-9
+open: false
+note: The standard text on heat transfer by conduction, convection and radiation. Chapter 9 treats free convection, where the Nusselt number of a laminar boundary layer grows as the fourth root of the Rayleigh number, so the heat transfer coefficient grows as the fourth root of the difference of temperature. F3 Chapter 12 cites it for that law. B1 Chapter 6 takes from its tables of properties the thermal conductivity near 300 K of air (0.0263 W/(m K)), oak across the grain (0.17), human muscle (0.41), plate glass (1.4), stainless steel AISI 304 (14.9), plain carbon steel (60.5), aluminium (237) and copper (401), and of ice at 273 K (1.88). It also takes from Table 1.1 the typical ranges of the heat transfer coefficient, for free and forced convection of gases and liquids and for boiling and condensation. T1 Chapter 5 takes from Table 1.1 the usual ranges of the heat transfer coefficient, and from Appendix A the density, the specific heat and the thermal conductivity of common materials.

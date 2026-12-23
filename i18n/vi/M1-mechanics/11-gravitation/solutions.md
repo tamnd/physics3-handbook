@@ -18,8 +18,8 @@ reviewed_by: ""
 ::: answer chk:moon-test
 1. Khoảng cách lớn gấp đôi, nên gia tốc bằng $1/2^2 = 1/4$ của $g$, khoảng \qty{2.5}{m/s^2}.
 2. Mặt Trăng đi hết một vòng quanh Trái Đất, so với các ngôi sao, trong 27,3 ngày. Trong thời gian đó, Trái Đất và Mặt Trăng tiếp tục chuyển động quanh Mặt Trời. Vậy Mặt Trăng cần thêm khoảng hai ngày nữa để trở lại cùng vị trí so với Mặt Trời, tức là đến lần trăng tròn tiếp theo. Gia tốc phụ thuộc vào vòng quay so với các ngôi sao.
-3. Trong cùng phút đó, Mặt Trăng đi ngang được khoảng \qty{61}{km}. Đường thẳng theo vận tốc của nó đi ra xa Trái Đất, và độ rơi \qty{4.9}{m} chỉ đưa Mặt Trăng trở về đường tròn của nó. Mặt Trăng rơi liên tục, và cũng liên tục trượt qua Trái Đất.
-4. Độ dốc $-3$ có nghĩa là $\log a = -3\log r + c$, nên $a \propto 1/r^3$.
+3. Trong cùng phút đó, Mặt Trăng đi ngang được khoảng \qty{61}{km}. Đường thẳng theo vận tốc của nó đi ra xa Trái Đất, và độ rơi \qty{4.9}{m} chỉ đưa Mặt Trăng trở về đường tròn của nó. Mặt Trăng luôn luôn rơi, và cũng luôn luôn rơi trượt khỏi Trái Đất.
+4. Hệ số góc $-3$ có nghĩa là $\log a = -3\log r + c$, nên $a \propto 1/r^3$.
 :::
 
 ::: answer chk:law-of-gravitation
@@ -45,14 +45,14 @@ reviewed_by: ""
 
 ::: answer chk:g-on-the-earth
 1. Nó giảm $100 \times \qty{3.086e-6}{m/s^2} = \qty{3.1e-4}{m/s^2}$, khoảng 0,003 phần trăm.
-2. Một vật đứng yên trên mặt đất ở xích đạo chuyển động trên một đường tròn bán kính $R$ quanh trục. Một phần lực hút của trọng lực phải tạo cho nó gia tốc hướng tâm. Ở cực, vật nằm trên trục, và nó không chuyển động trên một đường tròn.
+2. Một vật đứng yên trên mặt đất ở xích đạo chuyển động trên một đường tròn bán kính $R$ quanh trục. Một phần của lực hấp dẫn phải tạo cho nó gia tốc hướng tâm. Ở cực, vật nằm trên trục, và nó không chuyển động trên một đường tròn.
 3. Số chỉ ở cực lớn hơn, theo tỉ lệ $0{,}052/9{,}780$, khoảng 0,5 phần trăm.
 4. Âm. Hang chứa ít khối lượng hơn lớp đá lẽ ra lấp đầy nó, nên khối lượng dư $\Delta M$ của nó âm.
 :::
 
 ::: answer chk:cavendish
 1. Theo @eq:torsion-period, chu kì của cân thứ hai ngắn bằng một nửa. Theo $\kappa\theta = GMmL/r^2$, độ lệch của nó nhỏ bằng một phần tư.
-2. Cả mômen lực của trọng lực và mômen quán tính của thanh đều tỉ lệ với $m$. Mômen lực cho góc lệch, và mômen quán tính cho hằng số xoắn từ chu kì, nên $m$ triệt tiêu.
+2. Cả mômen của lực hấp dẫn và mômen quán tính của thanh đều tỉ lệ với $m$. Mômen lực cho góc lệch, và mômen quán tính cho hằng số xoắn từ chu kì, nên $m$ triệt tiêu.
 3. Bên trong Trái Đất phải có khối lượng riêng lớn hơn ở bề mặt của nó. Khối lượng của nó tập trung về phía tâm, trong lõi có khối lượng riêng lớn của @fig:field-inside-earth.
 4. Chỉ $M_\oplus$. Giá trị đo được của $g$ và giá trị của $GM_\oplus$ không phụ thuộc vào giá trị $G$ mà ta dùng. Khối lượng $M_\oplus = GM_\oplus/G$ sẽ nhỏ hơn 1 phần trăm.
 :::
@@ -242,7 +242,7 @@ Khối lượng của khối cầu là $M = \tfrac43\pi R^3\rho$, khoảng $\tfr
 
 (b) Hiệu là $5{,}483 - 5{,}312 = 0{,}171$, với độ bất định $\sqrt{u_1^2 + u_2^2} = 0{,}126$. Nó bằng 1,4 lần độ bất định của nó, nhỏ hơn hai lần. Số liệu không cho thấy sợi dây thứ nhất cho các giá trị khác.
 
-(c) Cả 29 giá trị: không có gì trong số liệu cho thấy sáu giá trị đầu sai, và nhiều giá trị hơn cho $u$ nhỏ hơn; giá trị trung bình là 5,448(41). 23 giá trị cuối: dụng cụ đã thay đổi, và sáu giá trị đầu có thể chứa một sai số chưa biết của sợi dây thứ nhất; giá trị trung bình là 5,483(40). Cả hai lựa chọn đều bảo vệ được, nếu bạn nêu lựa chọn trước khi xem kết quả. Giá trị ngày nay, 5,513, nằm trong phạm vi một độ bất định của giá trị trung bình của 23 giá trị cuối, và cách giá trị trung bình của cả 29 giá trị 1,6 lần độ bất định.
+(c) Cả 29 giá trị: không có gì trong số liệu cho thấy sáu giá trị đầu sai, và nhiều giá trị hơn cho $u$ nhỏ hơn; giá trị trung bình là 5,448(41). 23 giá trị cuối: dụng cụ đã thay đổi, và sáu giá trị đầu có thể chứa một sai số chưa biết của sợi dây thứ nhất; giá trị trung bình là 5,483(40). Cả hai lựa chọn đều có thể chấp nhận, nếu bạn nêu lựa chọn trước khi xem kết quả. Giá trị ngày nay, 5,513, nằm trong phạm vi một độ bất định của giá trị trung bình của 23 giá trị cuối, và cách giá trị trung bình của cả 29 giá trị 1,6 lần độ bất định.
 :::
 
 ::: answer exr:lab-g-result

@@ -1,0 +1,11 @@
+key: riello2021
+type: article
+authors: [M. Riello, F. De Angeli, D. W. Evans, P. Montegriffo, J. M. Carrasco, G. Busso, L. Palaversa, P. W. Burgess, others]
+title: "Gaia Early Data Release 3: Photometric content and validation"
+journal: Astronomy and Astrophysics
+volume: 649
+year: 2021
+pages: "A3"
+doi: 10.1051/0004-6361/202039587
+open: true
+note: The photometry of Gaia EDR3 in the bands G, BP and RP, with the passbands that DR3 uses. A1 Chapter 4 draws the G band from the data set data/A1/passbands.

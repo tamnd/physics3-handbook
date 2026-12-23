@@ -2,7 +2,7 @@
 title: Taylor series
 ---
 
-Near a point, a smooth curve looks like a straight line. Zoom in on the graph of $\cos x$ near $x = 0.5$, and the curve and its tangent become hard to tell apart. The tangent is the best straight line through the point: it has the value and the slope of the function there,
+Many formulas of physics are too hard to use as they stand: the sine in the equation of a pendulum is one. Near one point, though, you can replace the function by something easier. Zoom in on the graph of $\cos x$ near $x = 0.5$, and the curve and its tangent become hard to tell apart. The tangent is the best straight line through the point: it has the value and the slope of the function there,
 <!-- phb:allow U003 f is a function of one variable and f(t) its value, not a product -->
 $$ f(x) \approx f(a) + f'(a)\,(x - a) . $$ {#eq:ser-tangent-line}
 This is the first idea of the chapter. A line is easy to work with, and near $a$ it is close to the function. How close? And can a better curve do better?
@@ -71,7 +71,7 @@ The terms of a series shrink only when the variable is small enough. For $e^x$, 
 The function $e^x$ (solid) and its Taylor polynomials of order 1, 2, 3 and 5 (dashed), for $x$ from $-3$ to $3$. Near $x = 0$ all of them agree with $e^x$. At $x = 3$ the polynomial of order 5 is still 8 percent low.
 :::
 
-So the order you need depends on the size of $x$ and on the accuracy you want. Physics asks for few terms, because physics chooses $x$ small: a ratio of two lengths, two speeds or two energies that is small in the problem at hand. @sec:ser-small-parameter turns this into a method, and @sec:ser-error says how to bound the error of the terms you leave out.
+So the order you need depends on the size of $x$ and on the accuracy you want. Physics asks for few terms, because it chooses $x$ small: a ratio of two lengths, two speeds or two energies. @sec:ser-small-parameter turns this into a method, and @sec:ser-error says how to bound the error of the terms you leave out.
 
 The Taylor series also explains the errors of the finite differences of @sec:ser-rates. Expand the two readings on each side of $t$:
 $$ f(t \pm h) = f(t) \pm h f'(t) + \frac{h^2}{2} f''(t) \pm \frac{h^3}{6} f'''(t) + \dots $$
@@ -79,7 +79,7 @@ The forward difference $\bigl(f(t + h) - f(t)\bigr)/h$ is $f'(t) + (h/2)f''(t) +
 
 ## Where a series fails
 
-A Taylor series need not tend to the function for all $x$. The series of $\ln(1 + x)$ is the clearest case. At $x = 0.5$ its terms fall by about half each time, and 15 terms give $\ln 1.5 = 0.405465$ with an error below $10^{-6}$. At $x = 1$ the terms $1$, $-\tfrac12$, $\tfrac13$, $-\tfrac14$ fall slowly, and the partial sums creep toward $\ln 2 = 0.693147$: ten terms give $0.6456$, and a thousand terms give $0.6926$, still wrong in the fourth digit. At $x = 1.5$ the terms grow, $(1.5)^n/n$, and the partial sums swing ever wider. The series fails, although $\ln 2.5$ exists (@fig:ser-log-radius).
+A Taylor series need not tend to the function for all $x$. The series of $\ln(1 + x)$ is the clearest case. At $x = 0.5$ its terms fall by about half each time, and 15 terms give $\ln 1.5 = 0.405465$ with an error below $10^{-6}$. At $x = 1$ the terms $1$, $-\tfrac12$, $\tfrac13$, $-\tfrac14$ fall slowly, and the partial sums creep toward $\ln 2 = 0.693147$. Ten terms give $0.6456$, and a thousand terms give $0.6926$, still wrong in the fourth digit. At $x = 1.5$ the terms grow, $(1.5)^n/n$, and the partial sums swing ever wider. The series fails, although $\ln 2.5$ exists (@fig:ser-log-radius).
 
 ::: figure fig:ser-log-radius {fig=f3-02-log-radius width=1}
 (a) The function $\ln(1 + x)$ (solid) and its Taylor polynomials of order 1, 2, 5 and 10 (dashed), for $x$ from $-1$ to $2$. Inside $-1 < x < 1$ the polynomials tend to the curve; beyond $x = 1$ they swing away. (b) The partial sums of the series at $x = 0.5$, $x = 1$ and $x = 1.5$, against the number of terms. At $x = 0.5$ they settle fast, at $x = 1$ slowly, and at $x = 1.5$ never.
@@ -87,9 +87,9 @@ A Taylor series need not tend to the function for all $x$. The series of $\ln(1 
 
 The series of $\ln(1 + x)$ tends to the function only for $-1 < x \le 1$. The distance from the centre to the edge of this range is the radius of convergence, here 1. The binomial series of $(1 + x)^n$ for a power $n$ that is not a whole number has the radius 1 too. The reason is a point where the function breaks down: $\ln(1 + x)$ and $(1 + x)^{-1}$ are infinite at $x = -1$, and $(1 + x)^{1/2}$ has an infinite slope there. A series about 0 cannot reach past the nearest such point, in either direction.
 
-Sometimes the point is hidden. The function $1/(1 + x^2)$ is smooth for every real $x$, but its series $1 - x^2 + x^4 - \dots$ fails for $\lvert x \rvert \ge 1$. The bad points are at $x = \pm i$, where $1 + x^2 = 0$. They lie off the real line, at the distance 1 from 0 in the complex plane of Chapter 1, and they set the radius. The series of $\sin x$, $\cos x$ and $e^x$ have no such points, and they tend to the function for every $x$: the factorials win in the end.
+Sometimes the point is hidden. The function $1/(1 + x^2)$ is smooth for every real $x$, but its series $1 - x^2 + x^4 - \dots$ fails for $\lvert x \rvert \ge 1$. The bad points are at $x = \pm i$, where $1 + x^2 = 0$. They lie off the real line, at the distance 1 from 0 in the complex plane of Chapter 1, and they set the radius. The series of $\sin x$, $\cos x$ and $e^x$ have no such points, and they tend to the function for every $x$. The factorials win in the end.
 
-In physics, the edge of the radius has a meaning. The series of the period of a pendulum in @sec:ser-pendulum is a series in $\sin^2(\theta_0/2)$, and it fails at $\theta_0 = 180^\circ$, where the pendulum stands upside down and its period is infinite.
+In physics, the edge of the radius has a meaning. The series of the period of a pendulum in @sec:ser-pendulum is a series in $\sin^2(\theta_0/2)$. It fails at $\theta_0 = 180^\circ$, where the pendulum stands upside down and its period is infinite.
 
 ::: check chk:ser-taylor
 1. Write the Taylor polynomial of order 3 of $\sin x$ about $x = 0$, and use it to find $\sin 0.2$. Compare with a calculator.

@@ -1,0 +1,8 @@
+# The labels of figs/A1/a1-06-parallax-ellipse.py in Vietnamese.
+'Mar': 'T3'
+'Jun': 'T6'
+'Sep': 'T9'
+'Dec': 'T12'
+'Jun, Dec': 'T6, T12'
+'east': 'đông'
+'Three panels show the path of a near star against the far stars over a year, with east on the left and the pole of the ecliptic up, in units of the parallax varpi. At ecliptic latitude 90 degrees the path is a circle of radius varpi. At latitude 30 degrees it is an ellipse, varpi wide along the ecliptic and half as tall. On the ecliptic, at latitude 0, it is a straight line of half-length varpi. Twelve dots mark the 21st day of each month; March, June, September and December are named.': 'Ba ô cho thấy đường đi của một ngôi sao gần trên nền các sao xa trong một năm, với phía đông ở bên trái và cực hoàng đạo ở trên, theo đơn vị thị sai varpi. Ở hoàng vĩ 90 độ, đường đi là một đường tròn bán kính varpi. Ở hoàng vĩ 30 độ, nó là một elip, rộng varpi dọc theo hoàng đạo và cao bằng một nửa. Trên hoàng đạo, ở hoàng vĩ 0, nó là một đoạn thẳng có nửa độ dài varpi. Mười hai chấm đánh dấu ngày 21 của mỗi tháng; tháng 3, tháng 6, tháng 9 và tháng 12 được ghi tên.'

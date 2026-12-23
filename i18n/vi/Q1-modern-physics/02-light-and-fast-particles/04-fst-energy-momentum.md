@@ -1,7 +1,7 @@
 ---
 title: Hệ thức giữa năng lượng và động lượng
 source: content/Q1-modern-physics/02-light-and-fast-particles/04-fst-energy-momentum.md
-source_hash: "4c536aa3"
+source_hash: "b5770780"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,7 +29,7 @@ $$ {#eq:fst-energy-momentum}
 Hệ thức có dạng của định lí Pythagoras. Vẽ một tam giác vuông với hai cạnh $pc$ và $mc^2$; cạnh thứ ba là $E$, @fig:fst-triangle. Với một vật đứng yên, $p = 0$ và tam giác dẹt lại, với $E = mc^2$. Khi vật tăng tốc, $pc$ tăng, và $E$ tăng theo. Với một vật nhanh, $pc$ dài hơn $mc^2$ rất nhiều, và $E$ gần bằng $pc$.
 
 ::: figure fig:fst-triangle {fig=q1-02-triangle width=0.8 interactive=energy-triangle}
-Hệ thức giữa năng lượng và động lượng dưới dạng một tam giác vuông, cho một electron ở ba giá trị động lượng. Cạnh $mc^2 = \qty{0.511}{MeV}$ giữ nguyên; $pc$ tăng theo tốc độ; $E$ là cạnh dài nhất. Trong bản chuyển động bạn kéo $pc$ và tam giác thay đổi; một công tắc đặt $m = 0$, và tam giác trở thành một đoạn thẳng với $E = pc$.
+Hệ thức giữa năng lượng và động lượng dưới dạng một tam giác vuông, cho một electron ở ba giá trị động lượng. Cạnh $mc^2 = \qty{0.511}{MeV}$ giữ nguyên; $pc$ tăng theo tốc độ; $E$ là cạnh dài nhất. Trong bản động, bạn đặt $pc$ và tam giác thay đổi; thanh trượt thứ hai đặt $m = 0$, và tam giác trở thành một đoạn thẳng với $E = pc$.
 :::
 
 ## Tốc độ từ năng lượng và động lượng

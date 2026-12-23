@@ -1,0 +1,7 @@
+title: The nucleus
+budget: 52
+concepts: [thomson-model, atomic-nucleus, rutherford-model, distance-of-closest-approach, cross-section, differential-cross-section, rutherford-scattering, nuclear-radius, isotope, mass-number, neutron, mass-defect]
+figures: [q1-06-opening, q1-06-thomson-atom, q1-06-sphere-field, q1-06-one-atom, q1-06-random-walk, q1-06-angle-tail, q1-06-gm1909, q1-06-two-atoms, q1-06-gm1909-counts, q1-06-orbit-geometry, q1-06-orbits, q1-06-b-theta, q1-06-ring-cone, q1-06-cross-section, q1-06-gm1913-angle, q1-06-gm1913-tests, q1-06-departure, q1-06-charge-radii, q1-06-nuclide-chart, q1-06-binding, q1-06-marble-board, q1-06-marble-angles]
+sims: []
+data: [geiger-marsden1913, charge-radii, ame2020]
+sources: [geiger1913, rutherford1938, thomson1904, rutherford1899, rutherford1911, geiger1910, geiger1909, krane2019, eisberg1985, chadwick1920, farwell1954, eisberg1961, hofstadter1956, angeli2013, aston1920, chadwick1932, wang2021, huang2021]

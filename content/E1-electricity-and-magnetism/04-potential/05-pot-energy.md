@@ -25,7 +25,7 @@ the sum over the three pairs, $+1 - 1 - 1$ times $\qty{3.60e-7}{J}$. The set is 
 The charges of @ex:pot-assemble brought in from far away, one at a time. Each step costs the new charge times the potential of the charges already in place: $0$, then $\qty{+0.36}{\mu J}$ against the push of $q_1$, then $\qty{-0.72}{\mu J}$ for $q_3$, which both pull in. The sum, $\qty{-0.36}{\mu J}$, is the energy of the set.
 :::
 
-The same sum holds the crystals of salt together. Their ions of $+e$ and $-e$ sit at the distance $\qty{0.28}{nm}$, so that each unlike pair has about $\qty{-5}{eV}$. The pairs of like ions farther apart add positive terms, and the sum over the whole crystal stays negative. @exr:pot-ion-chain carries out this sum for a row of ions.
+The same sum explains why a crystal of salt holds together. Its ions of $+e$ and $-e$ sit at the distance $\qty{0.28}{nm}$, so that each unlike pair has about $\qty{-5}{eV}$. Pairs of like ions farther apart add positive terms, but the sum over the whole crystal stays negative. @exr:pot-ion-chain carries out this sum for a row of ions.
 
 ## The energy of a charged sphere
 

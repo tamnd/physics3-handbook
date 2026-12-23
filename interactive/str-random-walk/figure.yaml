@@ -1,0 +1,97 @@
+# A1, chapter 7, fig:str-random-walk. A random walk of N steps of one length l, each in a random direction in the
+# plane, as a picture of a photon on its way out of the Sun, after the still program figs/A1/a1-07-random-walk.py
+# (sec:str-interior, "The slow walk of light"). The reader sets the number of steps N, the walk (a number that starts
+# the fixed generator of figure.js, so each walk is the same every time) and the step l of a photon in the Sun. The
+# left panel is the still: the path, its start and end, and the dashed circle of radius sqrt(N) l (eq:str-random-walk).
+# The right panel gives the distance from the start against the step n, beside sqrt(n) l and the root mean square
+# distance of the walks 1 to 1000. The model gives sqrt(N), the distance d of the end and d/sqrt(N), in units of l,
+# the root mean square of the 1000 walks over sqrt(N), and, for the Sun, the time t = R_sun^2/(l c) that the photon
+# takes to get out, R_sun = 6.957e8 m, in years of 365.25 days. At the start values, N = 400 and walk 27, the figure
+# is the still: a walk that ends close to the circle of radius 20 l, and l = 1 mm gives the text's 1.6e12 s.
+inputs:
+  - key: N
+    label:
+      en: "Number of steps, <var>N</var>"
+      vi: "Số bước, <var>N</var>"
+    min: 1
+    max: 2000
+    step: 1
+    start: 400
+  - key: seed
+    label:
+      en: "Walk number, to try another walk"
+      vi: "Số thứ tự của cuộc đi, để thử một cuộc đi khác"
+    min: 1
+    max: 1000
+    step: 1
+    start: 27
+  - key: l
+    label:
+      en: "Step of a photon in the Sun, <var>ℓ</var> (mm)"
+      vi: "Độ dài bước của photon trong Mặt Trời, <var>ℓ</var> (mm)"
+    min: 0.1
+    max: 5
+    step: 0.1
+    start: 1
+readout:
+  - key: sq
+    label:
+      en: "Typical distance, √<var>N</var> <var>ℓ</var>"
+      vi: "Khoảng cách điển hình, √<var>N</var> <var>ℓ</var>"
+    unit: "<var>ℓ</var>"
+    digits: 2
+  - key: d
+    label:
+      en: "Distance of the end, <var>d</var>"
+      vi: "Khoảng cách của điểm cuối, <var>d</var>"
+    unit: "<var>ℓ</var>"
+    digits: 2
+  - key: ratio
+    label:
+      en: "<var>d</var>/√<var>N</var> <var>ℓ</var>"
+      vi: "<var>d</var>/√<var>N</var> <var>ℓ</var>"
+    unit: ""
+    digits: 2
+  - key: rmsr
+    label:
+      en: "Root mean square of 1000 walks, over √<var>N</var> <var>ℓ</var>"
+      vi: "Căn quân phương của 1000 cuộc đi, chia cho √<var>N</var> <var>ℓ</var>"
+    unit: ""
+    digits: 3
+  - key: ty
+    label:
+      en: "Time to leave the Sun, <var>R</var><sub>⊙</sub><sup>2</sup>/(<var>ℓ</var> <var>c</var>)"
+      vi: "Thời gian để thoát khỏi Mặt Trời, <var>R</var><sub>⊙</sub><sup>2</sup>/(<var>ℓ</var> <var>c</var>)"
+    unit:
+      en: "years"
+      vi: "năm"
+    digits: 0
+say:
+  inside:
+    en: "After {path} steps of length ℓ, laid end to end {path} ℓ, this walk ends only {d} ℓ from the start, inside the circle of radius √N ℓ = {sq} ℓ. In the Sun, with steps of {l} mm, a photon needs N = (R⊙/ℓ)² = {nsun_en} steps to get out, and takes t = R⊙²/(ℓc) = {t_en} s, about {ty_en} years."
+    vi: "Sau {path} bước dài ℓ, nối thẳng hàng thì dài {path} ℓ, cuộc đi này chỉ kết thúc cách điểm xuất phát {d} ℓ, bên trong đường tròn bán kính √N ℓ = {sq} ℓ. Trong Mặt Trời, với bước dài {l} mm, photon cần N = (R⊙/ℓ)² = {nsun_vi} bước để thoát ra, và mất t = R⊙²/(ℓc) = {t_vi} s, khoảng {ty_vi} năm."
+  outside:
+    en: "After {path} steps of length ℓ, laid end to end {path} ℓ, this walk ends {d} ℓ from the start, outside the circle of radius √N ℓ = {sq} ℓ but far short of {path} ℓ. In the Sun, with steps of {l} mm, a photon needs N = (R⊙/ℓ)² = {nsun_en} steps to get out, and takes t = R⊙²/(ℓc) = {t_en} s, about {ty_en} years."
+    vi: "Sau {path} bước dài ℓ, nối thẳng hàng thì dài {path} ℓ, cuộc đi này kết thúc cách điểm xuất phát {d} ℓ, bên ngoài đường tròn bán kính √N ℓ = {sq} ℓ nhưng còn rất xa {path} ℓ. Trong Mặt Trời, với bước dài {l} mm, photon cần N = (R⊙/ℓ)² = {nsun_vi} bước để thoát ra, và mất t = R⊙²/(ℓc) = {t_vi} s, khoảng {ty_vi} năm."
+checks:
+  # The start values, the still (fig:str-random-walk): N = 400, so sqrt(N) l = 20 l, and walk 27 ends near the
+  # circle, as the still's walk does (its program asks 0.9 to 1.1 of sqrt(N) l). Over the 1000 walks the mean of
+  # d^2/N is within 3 percent of 1 (msqr), as the still program checks on 4000 walks.
+  # sec:str-interior, "The slow walk of light": with l = 1 mm, t = R_sun^2/(l c) = 1.6e12 s, about 51 000 years,
+  # which the text rounds to 50 000 years (ty1, one figure); N = (R_sun/l)^2 = 4.8e23 steps.
+  - in: {}
+    out: {sq: 20, path: 400, say: inside, t: 1614445183941.2185, ty: 51158.680759665454, ty1: 50000, t_en: "1.6 × 10¹²", t_vi: "1,6 × 10¹²", nsun_en: "4.8 × 10²³", ty_en: "51 159"}
+  # One step: the walk is one l from the start, whatever the direction
+  - in: {N: 1}
+    out: {sq: 1, d: 1, ratio: 1, path: 1}
+  # eq:str-random-walk: 100 steps go a typical 10 l, 2000 steps 44.7 l
+  - in: {N: 100}
+    out: {sq: 10}
+  - in: {N: 2000}
+    out: {sq: 44.721359549995796}
+  # chk:str-interior, item 3: a step half as long doubles the time, about 100 000 years
+  - in: {l: 0.5}
+    out: {t: 3228890367882.437, ty: 102317.36151933091, ty1: 100000}
+  # sec:str-interior: the careful sum over the layers, about 170 000 years [@mitalas1992], is a step of 0.30 mm
+  - in: {l: 0.3}
+    out: {ty: 170528.93586555152}

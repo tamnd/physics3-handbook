@@ -1,0 +1,5 @@
+# The labels of figs/B1/b1-02-model-vs-force.py in Vietnamese.
+'spring': 'lò xo'
+'half sine': 'nửa hình sin'
+? 'A graph of the ground force divided by the weight, from 0 to 4, against the time in milliseconds, from 0 to 250. A solid hump, the spring with gravity, starts at zero, peaks near 3.8 at the middle and ends at zero near 230 milliseconds. A dashed hump, the half sine, starts and ends at the same times and peaks a little lower, near 3.7. A dotted vertical line marks 186 milliseconds, the half period of the spring. A dashed level line marks 1, the weight.'
+: 'Một đồ thị của lực của mặt đất chia cho trọng lượng, từ 0 tới 4, theo thời gian tính bằng mili giây, từ 0 tới 250. Một bướu nét liền, lò xo có trọng lực, bắt đầu ở không, đạt đỉnh gần 3,8 ở giữa và kết thúc ở không gần 230 mili giây. Một bướu nét đứt, nửa hình sin, bắt đầu và kết thúc ở cùng các thời điểm và có đỉnh thấp hơn một chút, gần 3,7. Một đường thẳng đứng chấm chấm đánh dấu 186 mili giây, nửa chu kì của lò xo. Một đường nằm ngang nét đứt đánh dấu 1, trọng lượng.'

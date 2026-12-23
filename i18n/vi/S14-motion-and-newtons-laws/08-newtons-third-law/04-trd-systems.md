@@ -59,7 +59,7 @@ Lực đẩy giữa hai khối, \qty{6.0}{N}, nhỏ hơn lực đẩy của tay.
 ## Ô tô kéo rơ-moóc
 
 ::: example ex:trd-trailer (Ô tô kéo rơ-moóc)
-Ô tô khối lượng \qty{1200}{kg} kéo rơ-moóc khối lượng \qty{400}{kg} trên đường nằm ngang. Mặt đường đẩy các bánh chủ động của ô tô về phía trước với \qty{2200}{N}. Đây là lực ma sát (Chương 10), cùng kiểu với lực đẩy của mặt đất lên bàn chân người đi bộ (@sec:trd-walking). Lực cản của không khí cộng với lực cản lăn là \qty{400}{N} lên ô tô và \qty{200}{N} lên rơ-moóc (các giá trị bịa ra). Coi thanh nối là một phần của ô tô. Tìm gia tốc và lực kéo của thanh nối lên rơ-moóc.
+Ô tô khối lượng \qty{1200}{kg} kéo rơ-moóc khối lượng \qty{400}{kg} trên đường nằm ngang. Mặt đường đẩy các bánh chủ động của ô tô về phía trước với \qty{2200}{N}. Đây là lực ma sát (Chương 10), cùng kiểu với lực đẩy của mặt đất lên bàn chân người đi bộ (@sec:trd-walking). Lực cản của không khí cộng với lực cản lăn là \qty{400}{N} lên ô tô và \qty{200}{N} lên rơ-moóc (các số liệu giả định). Coi thanh nối là một phần của ô tô. Tìm gia tốc và lực kéo của thanh nối lên rơ-moóc.
 
 *Hệ gồm ô tô và rơ-moóc*, @fig:trd-car-trailer (b). Lực kéo của thanh nối lên rơ-moóc và lực kéo của rơ-moóc lên ô tô là nội lực. Dọc theo đường, các ngoại lực là lực đẩy của mặt đường và hai lực cản. Theo phương thẳng đứng, các lực cân bằng nhau. Lấy trục hướng về phía trước,
 $$ F_\text{net} = \qty{2200}{N} - \qty{400}{N} - \qty{200}{N} = \qty{1600}{N}, \qquad a = \frac{\qty{1600}{N}}{\qty{1200}{kg} + \qty{400}{kg}} = \qty{1.00}{m/s^2}. $$

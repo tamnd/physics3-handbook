@@ -1,0 +1,4 @@
+# The labels of figs/F2/f2-04-exr-qq.py in Vietnamese.
+'(a)~reaction times': '(a)~thời gian phản xạ'
+'(b)~two students': '(b)~hai học sinh'
+'Simulated data, in two panels, each with 40 points of a reading against a quantile z from -2.5 to 2.5 and a straight line. (a) Reaction times from about 0.15 s to 0.6 s: on the left the points lie flat, above the line, and on the right they curve up far above it. (b) Lengths from about 152.2 mm to 153.2 mm: two flat runs of points, one near 152.4 mm and one near 153.0 mm, joined by a step at z = 0.': 'Số liệu mô phỏng, trong hai hình, mỗi hình có 40 điểm của một số đọc theo một phân vị z từ -2,5 đến 2,5 và một đường thẳng. (a) Thời gian phản xạ từ khoảng 0,15 s đến 0,6 s: bên trái các điểm nằm phẳng, trên đường thẳng, và bên phải chúng cong lên cao hơn hẳn đường thẳng. (b) Độ dài từ khoảng 152,2 mm đến 153,2 mm: hai dãy điểm phẳng, một dãy gần 152,4 mm và một dãy gần 153,0 mm, nối với nhau bằng một bậc tại z = 0.'

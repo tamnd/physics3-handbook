@@ -6,22 +6,22 @@ translator: agent:m1ch13
 reviewed_by: ""
 ---
 
-Mỗi khối dưới đây nêu một [quan niệm sai]{.idx key="quan niệm sai!về sóng trong không gian"} thường gặp, giải thích vì sao nó có vẻ đúng, và đưa ra kiến thức vật lí thay thế nó.
+Mỗi khối dưới đây nêu một [quan niệm sai]{.idx key="quan niệm sai!về sóng trong không gian"} hay gặp, giải thích vì sao nó có vẻ đúng, rồi trình bày cách hiểu đúng.
 
 ::: misconception mis:wsp-drum-harmonics (Cái trống có một âm cơ bản và các họa âm, như một sợi dây)
-*Quan niệm.* Mọi nhạc cụ đều có một tần số thấp nhất và một dãy họa âm ở 2, 3 và 4 lần tần số đó. Cái trống là thêm một nhạc cụ nữa, nên các mode của nó theo cùng quy luật đó.
+*Quan niệm.* Mọi nhạc cụ đều có một tần số thấp nhất và một dãy họa âm ở 2, 3 và 4 lần tần số đó. Trống cũng là một nhạc cụ, nên các mode của nó tuân theo quy luật ấy.
 
-*Vì sao có vẻ đúng.* Dây đàn và cột không khí trong ống, mà Chương 8 đã nghiên cứu, quả thật có họa âm, và phần lớn các nhạc cụ chơi giai điệu dùng chúng. Trống tabla và trống timpani cũng cho một cao độ rõ.
+*Vì sao có vẻ đúng.* Dây đàn và cột không khí trong ống, mà Chương 8 đã nghiên cứu, quả thật có họa âm, và phần lớn các nhạc cụ chơi giai điệu dùng chúng. Trống tabla và trống định âm cũng cho một cao độ rõ.
 
-*Vật lí.* Các mode của một màng tròn nằm ở các không điểm của hàm Bessel, theo @eq:wsp-drum-frequencies, và các không điểm này không phải là bội nguyên của một số. Mode thứ hai của một mặt trống lí tưởng ở 1,593 lần mode thấp nhất, không phải 2 lần, như @sec:wsp-no-harmonics cho thấy, và @fig:wsp-drum-vs-string so sánh hai dãy. Vậy một cái trống trơn có các âm bội, nhưng không có họa âm, và nó không cho một cao độ rõ. Trống tabla và trống timpani có cao độ vì người làm trống thay đổi màng: một miếng phủ nặng hay không khí trong nồi trống dời các mode tới gần các bội nguyên, như @sec:wsp-tabla-timpani kể.
+*Vật lí.* Các mode của một màng tròn nằm ở các nghiệm của hàm Bessel, theo @eq:wsp-drum-frequencies, và các nghiệm này không phải là bội nguyên của một số. Mode thứ hai của một mặt trống lí tưởng ở 1,593 lần mode thấp nhất, không phải 2 lần, như @sec:wsp-no-harmonics cho thấy, và @fig:wsp-drum-vs-string so sánh hai dãy. Vậy một cái trống thường có các âm bội, nhưng không có họa âm, và nó không cho một cao độ rõ. Trống tabla và trống định âm có cao độ vì người làm trống thay đổi màng: một miếng phủ nặng hay không khí trong nồi trống dời các mode tới gần các bội nguyên, như @sec:wsp-tabla-timpani kể.
 :::
 
 ::: misconception mis:wsp-pitch-rises (Cao độ của một ô tô đang tới tăng dần khi nó tới gần)
-*Quan niệm.* Khi một ô tô tiến về phía bạn, cao độ của nó tăng lên mãi. Nó cao nhất khi ô tô ở gần nhất, rồi nó tụt xuống.
+*Quan niệm.* Khi một ô tô tiến về phía bạn, cao độ của tiếng còi cứ tăng dần. Nó cao nhất khi ô tô ở gần nhất, rồi tụt xuống.
 
-*Vì sao có vẻ đúng.* Âm quả thật to dần khi ô tô tới, và nhiều người nghe một âm to dần thành một âm cao dần. Phim hoạt hình và phim ảnh thường thêm một tiếng rít cao dần cho một ô tô đang tới gần.
+*Vì sao có vẻ đúng.* Âm quả thật to dần khi ô tô tới, và nhiều người nghe một âm to dần mà tưởng là cao dần. Phim hoạt hình và phim truyện thường thêm một tiếng rít cao dần cho một ô tô đang tới gần.
 
-*Vật lí.* Cao độ phụ thuộc vào phần của vận tốc dọc theo đường ngắm, theo @eq:wsp-doppler-angle. Một ô tô ở xa trên một con đường thẳng tiến gần như thẳng về phía bạn, nên bạn nghe gần như toàn bộ độ dịch, $\qty{438}{Hz}$ với còi của @ex:wsp-car-horn. Khi ô tô tới gần hơn, đường ngắm quay ra khỏi hướng con đường, nên cao độ giảm một chút, rồi nó giảm nhanh trong lúc ô tô đi qua. Nó không bao giờ tăng, như @fig:wsp-mis-car-level cho thấy và @sec:wsp-passing-car giải thích. Cái tăng là độ to: theo định luật nghịch đảo bình phương, cường độ tăng 400 lần khi ô tô đi từ $\qty{200}{m}$ tới $\qty{10}{m}$.
+*Vật lí.* Cao độ phụ thuộc vào phần của vận tốc dọc theo đường ngắm, theo @eq:wsp-doppler-angle. Một ô tô ở xa trên một con đường thẳng tiến gần như thẳng về phía bạn, nên bạn nghe gần như toàn bộ độ dịch, $\qty{438}{Hz}$ với còi của @ex:wsp-car-horn. Khi ô tô tới gần hơn, đường ngắm quay ra khỏi hướng con đường, nên cao độ giảm một chút, rồi nó giảm nhanh trong lúc ô tô đi qua. Nó không bao giờ tăng, như @fig:wsp-mis-car-level cho thấy và @sec:wsp-passing-car giải thích. Thứ tăng lên là độ to: theo định luật nghịch đảo bình phương, cường độ tăng 400 lần khi ô tô đi từ $\qty{200}{m}$ tới $\qty{10}{m}$.
 :::
 
 ::: figure fig:wsp-mis-car-level {fig=m2-11-mis-car-level width=1.0}
@@ -29,7 +29,7 @@ Một ô tô có còi $\qty{400}{Hz}$ chạy tới với $\qty{30}{m/s}$ và đi
 :::
 
 ::: misconception mis:wsp-shift-distance (Độ dịch Doppler phụ thuộc vào khoảng cách tới nguồn)
-*Quan niệm.* Một nguồn ở gần cho một độ dịch Doppler lớn, và một nguồn ở xa cho một độ dịch nhỏ. [Còi]{.idx key="còi"} của một xe cứu thương cách một kilômét nghe gần như đúng cao độ riêng của nó.
+*Quan niệm.* Một nguồn ở gần cho một độ dịch Doppler lớn, và một nguồn ở xa cho một độ dịch nhỏ. [Còi]{.idx key="còi"} của một xe cứu thương cách một kilômét nghe gần như đúng với cao độ khi xe đứng yên.
 
 *Vì sao có vẻ đúng.* Gần nguồn, độ dịch thay đổi nhanh, trong lúc nguồn đi qua. Ở xa, nó có vẻ thay đổi ít hơn, và âm nhỏ, nên độ dịch khó nhận ra hơn.
 
@@ -45,9 +45,9 @@ Một ô tô có còi $\qty{400}{Hz}$ chạy tới với $\qty{30}{m/s}$ và đi
 :::
 
 ::: misconception mis:wsp-observer-source-same (Người quan sát chuyển động và nguồn chuyển động với cùng tốc độ cho cùng độ dịch)
-*Quan niệm.* Chỉ chuyển động tương đối là quan trọng. Một nguồn tiến về phía bạn với $\qty{30}{m/s}$ và bạn tiến về phía nguồn với $\qty{30}{m/s}$ phải cho cùng một độ dịch.
+*Quan niệm.* Chỉ chuyển động tương đối mới đáng kể. Một nguồn tiến về phía bạn với $\qty{30}{m/s}$ và bạn tiến về phía nguồn với $\qty{30}{m/s}$ phải cho cùng một độ dịch.
 
-*Vì sao có vẻ đúng.* Trong cơ học, chỉ vận tốc tương đối là quan trọng, như Tập M1 cho thấy. Với tốc độ nhỏ, hai độ dịch gần như bằng nhau, nên các âm hằng ngày không cho thấy sự khác nhau.
+*Vì sao có vẻ đúng.* Trong cơ học, chỉ vận tốc tương đối mới đáng kể, như Tập M1 cho thấy. Với tốc độ nhỏ, hai độ dịch gần như bằng nhau, nên các âm hằng ngày không cho thấy sự khác nhau.
 
 *Vật lí.* Âm truyền qua không khí, và không khí là một hệ quy chiếu riêng, như @sec:wsp-medium-frame giải thích. Một nguồn chuyển động làm thay đổi bước sóng trong không khí, còn một người quan sát chuyển động thì không. Vậy @eq:wsp-doppler không đối xứng. Một nguồn tiến tới với $v/2$ làm tần số tăng gấp đôi, nhưng một người quan sát tiến tới với $v/2$ chỉ làm nó tăng thêm một nửa, như @fig:wsp-doppler-ratio cho thấy. Ở $\qty{30}{m/s}$, còi của @ex:wsp-car-horn cho $\qty{438.3}{Hz}$ khi ô tô chuyển động và $\qty{435.0}{Hz}$ khi người nghe chuyển động. Hai độ dịch khác nhau một số hạng cỡ $(u/v)^2$. Trong @lab:wsp-doppler-swing, số hạng này chỉ khoảng $\qty{1}{Hz}$, như @exr:wsp-lab-one-phone cho thấy.
 :::

@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-04-exr-yukawa.py in Vietnamese.
+'(a)~the potentials': '(a)~các điện thế'
+'(b)~the flux of the gradient': '(b)~thông lượng của gradient'
+'(a) Two curves against r from 0 to 4 that both rise steeply near 0: a dashed one for 1 over r and a coloured one that falls much faster beyond r equals 1. (b) A coloured curve against R that starts at minus 12.6 at R equals 0 and rises towards 0, with a dashed line at minus 12.6.': '(a) Hai đường theo r từ 0 tới 4, cả hai tăng vọt gần 0: đường nét đứt cho 1 chia r và đường có màu giảm nhanh hơn nhiều khi r vượt quá 1. (b) Một đường có màu theo R bắt đầu tại âm 12,6 khi R bằng 0 rồi tăng về 0, với một đường nét đứt tại âm 12,6.'

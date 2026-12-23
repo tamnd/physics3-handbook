@@ -1,0 +1,12 @@
+key: orear1982
+type: article
+authors: [Jay Orear]
+title: "Least squares when both variables have uncertainties"
+journal: American Journal of Physics
+volume: 50
+number: 10
+year: 1982
+pages: 912-916
+doi: 10.1119/1.12972
+open: false
+note: Orear derives the effective variance, the uncertainty of y plus the slope squared times the uncertainty of x, for a fit in which both variables have errors, and shows how to iterate the fit with it.

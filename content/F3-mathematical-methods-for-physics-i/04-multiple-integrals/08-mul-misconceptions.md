@@ -2,10 +2,10 @@
 title: Misconceptions
 ---
 
-Six wrong ideas about multiple integrals and the quantities they give are common, also among students who can do the integrals. Each one below comes with the evidence against it.
+Many students can do a multiple integral and still hold one of these six wrong ideas about it. Each one comes with the evidence against it.
 
 ::: misconception mis:mul-polar-element (In polar coordinates the area element is dr dφ)
-The small box between $r$ and $r + \mathrm{d}r$ and between $\varphi$ and $\varphi + \mathrm{d}\varphi$ has the sides $\mathrm{d}r$ and $r\,\mathrm{d}\varphi$, so $\mathrm{d}A = r\,\mathrm{d}r\,\mathrm{d}\varphi$ (@eq:mul-polar-element). Leave out the $r$ and the "area" of a disc comes out as $\int_0^{2\pi}\int_0^R \mathrm{d}r\,\mathrm{d}\varphi = 2\pi R$, a length. The units show that mistake, but not the factor of a disc, which comes out as $\tfrac13$ instead of $\tfrac12$. The same holds in three dimensions: the element has $s$ in cylindrical coordinates and $r^2\sin\theta$ in spherical ones, the Jacobians of @sec:mul-jacobian.
+The small box between $r$ and $r + \mathrm{d}r$ and between $\varphi$ and $\varphi + \mathrm{d}\varphi$ has the sides $\mathrm{d}r$ and $r\,\mathrm{d}\varphi$, so $\mathrm{d}A = r\,\mathrm{d}r\,\mathrm{d}\varphi$ (@eq:mul-polar-element). Leave out the $r$ and the "area" of a disc comes out as $\int_0^{2\pi}\int_0^R \mathrm{d}r\,\mathrm{d}\varphi = 2\pi R$, a length. The units show that mistake. They do not show it in the moment of inertia of a disc, where the $r$ is missing from the mass as well. The factor then comes out as $\tfrac13$ instead of $\tfrac12$. The same holds in three dimensions: the element has $s$ in cylindrical coordinates and $r^2\sin\theta$ in spherical ones, the Jacobians of @sec:mul-jacobian.
 :::
 
 ::: misconception mis:mul-cm-on-body (The centre of mass lies on the body)
@@ -17,15 +17,15 @@ Three bodies whose centre of mass (accent dot) is off the body. A ring has it at
 :::
 
 ::: misconception mis:mul-order-limits (Swapping the order of integration means swapping the integrals)
-When the order changes, the limits change, and they must be read again from the picture (@sec:mul-double). Over the triangle $0 \le y \le x \le 1$, in units with no name, $\int_0^1\int_0^x y\,\mathrm{d}y\,\mathrm{d}x = \tfrac16$. Swap the two integrals and swap the letters in the limits, and $\int_0^1\int_0^y y\,\mathrm{d}x\,\mathrm{d}y = \tfrac13$: that is the integral over the other half of the square, $x \le y$. The right limits for $x$ at a fixed $y$ run from the slanted edge to the right edge, and $\int_0^1\int_y^1 y\,\mathrm{d}x\,\mathrm{d}y = \tfrac16$ again. Only for a rectangle are the limits of both orders the same numbers.
+When the order changes, the limits change, and they must be read again from the picture (@sec:mul-double). Over the triangle $0 \le y \le x \le 1$, with $x$ and $y$ as pure numbers, $\int_0^1\int_0^x y\,\mathrm{d}y\,\mathrm{d}x = \tfrac16$. Swap the two integrals and the letters in the limits, and you find $\int_0^1\int_0^y y\,\mathrm{d}x\,\mathrm{d}y = \tfrac13$. That is the integral over the other half of the square, $x \le y$. The right limits for $x$ at a fixed $y$ run from the slanted edge to the right edge, and $\int_0^1\int_y^1 y\,\mathrm{d}x\,\mathrm{d}y = \tfrac16$ again. Only for a rectangle are the limits of both orders the same numbers.
 :::
 
 ::: misconception mis:mul-heavier-slower (A heavier body always rolls slower)
-In @eq:mul-rolling of @sec:mul-cylindrical-spherical the mass and the radius cancel, and only the factor $\beta$ is left. A steel ball and a glass marble take the same \qty{1.81}{s} down the slope of @ex:mul-rolling-race, if they roll without slipping, and so does a uniform ball of any size. A heavy ring loses to a light disc. A full can and an empty can do roll at different speeds, but because the soup in the full can hardly turns with it (@sec:mul-cylindrical-spherical), not because it is heavier.
+In @eq:mul-rolling of @sec:mul-cylindrical-spherical the mass and the radius cancel, and only the factor $\beta$ is left. A steel ball and a glass marble take the same \qty{1.81}{s} down the slope of @ex:mul-rolling-race, if they roll without slipping, and so does a uniform ball of any size. A heavy ring loses to a light disc. A full can and an empty can do roll at different speeds. The reason is not the weight: the thin soup in the full can hardly turns with it (@sec:mul-cylindrical-spherical).
 :::
 
 ::: misconception mis:mul-centre-larger (Where the mass sits does not matter for the moment of inertia)
-The moment of inertia weighs each piece of mass with the square of its distance from the axis (@eq:mul-plate-inertia). For the same mass and radius, a ring has $I = MR^2$, a disc $\tfrac12 MR^2$, a ball $\tfrac25 MR^2$ and the Earth $0.3307\,MR^2$. Mass at the rim counts fully, and mass near the axis hardly counts at all. That is why a skater spins faster with the arms pulled in, and why the moment of inertia of the Earth tells us about its core (@sec:mul-earth), which the mass by itself cannot do.
+The moment of inertia weighs each piece of mass with the square of its distance from the axis (@eq:mul-plate-inertia). For the same mass and radius, a ring has $I = MR^2$, a disc $\tfrac12 MR^2$, a ball $\tfrac25 MR^2$ and the Earth $0.3307\,MR^2$. Mass at the rim counts fully, and mass near the axis hardly counts at all. That is why a skater spins faster with the arms pulled in. It is also why the moment of inertia of the Earth tells us about its core (@sec:mul-earth), which the mass by itself cannot do.
 :::
 
 ::: misconception mis:mul-inertia-axis (A body has one moment of inertia)

@@ -1,0 +1,5 @@
+# Licence of the data
+
+NIST serves the CODATA recommended values of the fundamental physical constants on its Reference on Constants, Units, and Uncertainty (https://physics.nist.gov/cuu/), as Standard Reference Data (NIST SRD 121), and serves the reports of the CODATA adjustments of 2018 and 2022 as PDFs on the same site. Under the Standard Reference Data Act (15 U.S.C. 290e) NIST can keep a copyright on its databases, and it asks users to cite them. The measured values of G, their uncertainties and the correlation coefficients that the extract keeps are values of physical quantities as the tables print them, and facts are not under copyright. The extract keeps the 16 values of Table XXX of the 2022 report and the three coefficients of its caption.
+
+The files of `extract/` are under the licence of the book (LICENSE). `fetch.py` and `SHA256SUMS` are under the code licence of this repository (LICENSE-CODE). The files that the numbers were typed from are not in the repository: `fetch.py` keeps the SHA-256 sum of each file as it was read, and `python fetch.py --compare` reads the HTML versions again and compares their numbers with the table.

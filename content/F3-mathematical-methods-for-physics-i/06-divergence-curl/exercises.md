@@ -5,7 +5,7 @@ title: Exercises
 ## Sources and turning
 
 ::: exercise exr:dvc-predict-check {level=1 kind=computation}
-The three flows of @fig:dvc-predict are, with P at the distance \qty{1.0}{m} from the centre in flows (b) and (c): flow (a), $\mathbf{v} = (u_0 + sx)\,\hat{\mathbf{y}}$, with $u_0 = \qty{1.0}{m/s}$, $s = \qty{0.20}{s^{-1}}$ and P at $x = \qty{1.0}{m}$; flow (b), the vortex of @eq:dvc-vortex with $\Gamma = \qty{2.0}{m^2/s}$; flow (c), the rigid rotation $\Omega\,(-y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}})$ with $\Omega = \qty{0.50}{rad/s}$. (a) Find the speed of the water at P in each flow. (b) Find the divergence and the curl at P in each. (c) Which way, and at what rate, does the paddle wheel at P turn in each? Compare with your predictions.
+Here are numbers for the three flows of @fig:dvc-predict. Flow (a) is $\mathbf{v} = (u_0 + sx)\,\hat{\mathbf{y}}$, with $u_0 = \qty{1.0}{m/s}$, $s = \qty{0.20}{s^{-1}}$ and P at $x = \qty{1.0}{m}$. Flow (b) is the vortex of @eq:dvc-vortex with $\Gamma = \qty{2.0}{m^2/s}$. Flow (c) is the rigid rotation $\Omega\,(-y\,\hat{\mathbf{x}} + x\,\hat{\mathbf{y}})$ with $\Omega = \qty{0.50}{rad/s}$. In flows (b) and (c), P is at the distance \qty{1.0}{m} from the centre. (a) Find the speed of the water at P in each flow. (b) Find the divergence and the curl at P in each. (c) Which way, and at what rate, does the paddle wheel at P turn in each? Compare with your predictions.
 :::
 
 ::: exercise exr:dvc-div-practice {level=1 kind=computation}
@@ -17,7 +17,7 @@ Find the curl of each field. (a) $\mathbf{v} = x^2 y\,\hat{\mathbf{x}} - xy^2\,\
 :::
 
 ::: exercise exr:dvc-wall-flow {level=2 kind=derivation}
-A jet of water falls on a wide flat floor and spreads along it. Near the point where the jet lands, in the plane of @fig:dvc-exr-wall, the flow is $\mathbf{v} = ax\,\hat{\mathbf{x}} - ay\,\hat{\mathbf{y}}$, with $a = \qty{0.50}{s^{-1}}$ and the floor at $y = 0$. (a) Find the divergence and the curl. (b) Show that the lines of the flow are the curves $xy = C$. (c) A small square of water with its sides along the axes is carried by the flow. Show that its area stays the same, and find the time in which its width along $x$ grows ten times. (d) Does a small paddle wheel in the flow turn?
+A jet of water falls on a wide flat floor and spreads along it. Near the point where the jet lands, in the plane of @fig:dvc-exr-wall, the flow is $\mathbf{v} = ax\,\hat{\mathbf{x}} - ay\,\hat{\mathbf{y}}$, with $a = \qty{0.50}{s^{-1}}$ and the floor at $y = 0$. (a) Find the divergence and the curl. (b) Show that the lines of the flow are the curves $xy = C$. (c) The flow carries a small square of water with its sides along the axes. Show that its area stays the same, and find the time in which its width along $x$ becomes ten times as large. (d) Does a small paddle wheel in the flow turn?
 :::
 
 ::: figure fig:dvc-exr-wall {fig=f3-06-exr-wall width=0.7}
@@ -25,7 +25,7 @@ The flow $\mathbf{v} = ax\,\hat{\mathbf{x}} - ay\,\hat{\mathbf{y}}$ of @exr:dvc-
 :::
 
 ::: exercise exr:dvc-loop-circulation {level=2 kind=derivation}
-The flow $\mathbf{v} = a\,(-y^2\,\hat{\mathbf{x}} + x^2\,\hat{\mathbf{y}})$ has $a = \qty{0.20}{m^{-1} s^{-1}}$. (a) Find its curl. (b) Find the circulation round the square with the corners $(0, 0)$, $(L, 0)$, $(L, L)$ and $(0, L)$, traced counterclockwise, with $L = \qty{0.50}{m}$, side by side as in @fig:dvc-exr-loop. (c) Compare it with the curl at the centre of the square times its area. Why do the two agree here for a square of any size?
+The flow $\mathbf{v} = a\,(-y^2\,\hat{\mathbf{x}} + x^2\,\hat{\mathbf{y}})$ has $a = \qty{0.20}{m^{-1} s^{-1}}$. (a) Find its curl. (b) Find the circulation round the square with the corners $(0, 0)$, $(L, 0)$, $(L, L)$ and $(0, L)$, traced counterclockwise as in @fig:dvc-exr-loop, with $L = \qty{0.50}{m}$. Take one side after another. (c) Compare it with the curl at the centre of the square times its area. Why do the two agree here for a square of any size?
 :::
 
 ::: figure fig:dvc-exr-loop {fig=f3-06-exr-loop width=0.7}
@@ -33,7 +33,7 @@ The flow of @exr:dvc-loop-circulation and the square loop of side $L$ with one c
 :::
 
 ::: exercise exr:dvc-sector {level=2 kind=derivation}
-A loop is made of two arcs of circles about the origin, of the radii $r_1$ and $r_2 > r_1$, joined by two pieces of the radii at the angles $0$ and $\Delta\theta$. (a) Find the circulation of the vortex of @eq:dvc-vortex round the loop, traced counterclockwise, side by side. (b) Do the same for the rigid rotation with the angular velocity $\Omega$, and show that the circulation is $2\Omega$ times the area of the loop. (c) What do the two results say about the curl of each flow?
+A loop is made of two arcs of circles about the origin, of the radii $r_1$ and $r_2 > r_1$, joined by two pieces of the radii at the angles $0$ and $\Delta\theta$. (a) Find the circulation of the vortex of @eq:dvc-vortex round the loop, traced counterclockwise, one piece after another. (b) Do the same for the rigid rotation with the angular velocity $\Omega$, and show that the circulation is $2\Omega$ times the area of the loop. (c) What do the two results tell you about the curl of each flow?
 :::
 
 ::: exercise exr:dvc-tornado {level=2 kind=computation}
@@ -73,7 +73,7 @@ Use the test field of @sec:dvc-grids. (a) What step $kh$ gives the curl with an 
 :::
 
 ::: exercise exr:dvc-grid-wind {level=2 kind=computation}
-Four weather stations stand \qty{50}{km} east, west, north and south of a town, as in @fig:dvc-exr-grid. They report the winds, as the east and the north components in m/s: E $(-2.0, 6.0)$, W $(3.0, -5.0)$, N $(-6.0, -1.5)$ and S $(5.0, 2.5)$. (a) Estimate the divergence and the curl of the wind over the town. (b) Which way does the air turn, and is the town under a high or a low? (c) If the air does not change its density and the divergence holds up to \qty{1.0}{km}, find the upward speed of the air there, with zero at the ground. What weather does this bring?
+Four weather stations stand \qty{50}{km} east, west, north and south of a town, as in @fig:dvc-exr-grid. They report the east and the north component of the wind in m/s: E $(-2.0, 6.0)$, W $(3.0, -5.0)$, N $(-6.0, -1.5)$ and S $(5.0, 2.5)$. (a) Estimate the divergence and the curl of the wind over the town. (b) Which way does the air turn, and is the town under a high or a low? (c) If the air does not change its density and the divergence holds up to \qty{1.0}{km}, find the upward speed of the air there, with zero at the ground. What weather does this bring?
 :::
 
 ::: figure fig:dvc-exr-grid {fig=f3-06-exr-grid width=0.7}
@@ -91,7 +91,7 @@ A student uses the readings of @lab:dvc-magnet-map in one layer only, and takes 
 :::
 
 ::: exercise exr:dvc-lab-earth {level=2 kind=data}
-(a) A student forgets to take the field of the Earth away from the readings of @lab:dvc-magnet-map. Which of these change: the arrows of @fig:dvc-lab-field, the divergence, the curl? (b) At the point $(14, 0)$ of the table layer, the phone lay turned by $2.0^\circ$ counterclockwise, seen from above, by mistake. Its reading in the plane, with the Earth, would have been $(B_x, B_y) = (55.1, -4.6)$ in \unit{\mu T} with the phone straight. Find the change of the two components, and the change of the curl and of the divergence at $(12, 0)$. Is the change of the curl larger than its uncertainty?
+(a) A student forgets to take the field of the Earth away from the readings of @lab:dvc-magnet-map. Which of these change: the arrows of @fig:dvc-lab-field, the divergence, the curl? (b) At the point $(14, 0)$ of the table layer, the phone lay turned by $2.0^\circ$ counterclockwise, seen from above, by mistake. With the phone straight, its reading in the plane, with the field of the Earth, would have been $(B_x, B_y) = (55.1, -4.6)$ in \unit{\mu T}. Find the change of the two components, and the change of the curl and of the divergence at $(12, 0)$. Is the change of the curl larger than its uncertainty?
 :::
 
 ::: exercise exr:dvc-lab-step {level=3 kind=estimation}

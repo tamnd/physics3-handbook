@@ -35,7 +35,7 @@ reviewed_by: ""
 
 ::: answer chk:pot-continuous
 1. Mọi phần nhỏ của nửa vòng đều cách tâm một khoảng $R$, nên theo @eq:pot-continuous, $V = kQ/R$. Điện thế là một con số, nên hướng của từng phần không đóng vai trò gì. Để tìm điện trường, ta phải cộng các vectơ và tìm xem phần nào triệt tiêu.
-2. Không. Theo @eq:pot-ring, $V = kQ/R$ ở tâm. Điện trường là độ dốc của $V$. Ở tâm, độ dốc theo mọi hướng bằng không, nhưng $V$ thì không.
+2. Không. Theo @eq:pot-ring, $V = kQ/R$ ở tâm. Điện trường cho biết $V$ thay đổi nhanh thế nào. Ở tâm, độ thay đổi theo mọi hướng bằng không, nhưng $V$ thì không.
 3. Theo @eq:pot-line, $V_a - V_b = 2k\lambda\ln(b/a) = 2 \times \qty{8.99e9}{N m^2/C^2} \times \qty{2.0e-9}{C/m} \times \ln 4 = \qty{50}{V}$. Điểm cách dây $\qty{1.0}{cm}$ có điện thế cao hơn.
 :::
 
@@ -81,7 +81,7 @@ $$ V = 4\,\frac{kq}{r} = \frac{4 \times \qty{8.99e9}{N m^2/C^2} \times \qty{2.0e
 $$ \frac{k(2e)(79e)}{r_\text{min}} = K_0 , \qquad r_\text{min} = \frac{158\,ke^2}{K_0} . $$
 Với $K_0 = \qty{5.0e6}{eV} \times \qty{1.602e-19}{J/eV} = \qty{8.01e-13}{J}$ và $ke^2 = \qty{2.31e-28}{J m}$, ta có $r_\text{min} = 158 \times \qty{2.31e-28}{J m}/\qty{8.01e-13}{J} = \qty{4.6e-14}{m}$, tức $\qty{46}{fm}$.
 
-(b) $\qty{46}{fm}$ bằng khoảng 6,5 lần bán kính $\qty{7}{fm}$. Hạt alpha không bao giờ chạm vào hạt nhân, nên chỉ có lực điện tác dụng lên nó, và định luật Coulomb mô tả trọn vẹn cú bật ngược. Đó là lý do công thức của Rutherford, vốn chỉ dùng định luật Coulomb, khớp với số liệu. Hạt nhân vàng nặng gấp 49 lần hạt alpha và bị giật lùi một chút, làm $r_\text{min}$ thay đổi khoảng 2 %.
+(b) $\qty{46}{fm}$ bằng khoảng 6,5 lần bán kính $\qty{7}{fm}$. Hạt alpha không bao giờ chạm vào hạt nhân, nên chỉ có lực điện tác dụng lên nó, và định luật Coulomb mô tả trọn vẹn cú bật ngược. Đó là lí do công thức của Rutherford, vốn chỉ dùng định luật Coulomb, khớp với số liệu. Hạt nhân vàng nặng gấp 49 lần hạt alpha và bị giật lùi một chút, làm $r_\text{min}$ thay đổi khoảng 2 %.
 :::
 
 ::: answer exr:pot-loop
@@ -103,7 +103,7 @@ Làm một cạnh trước. Trên cạnh dưới, $y = -L/2$ và điện tích �
 
 (c) $N = Q/e = \qty{9.0e3}{C}/\const[4]{e} = 5{,}6 \times 10^{22}$.
 
-(d) $h = Q\,\Delta V/(mg) = \qty{1.35e4}{J}/(\qty{1.0}{kg} \times \const{g}) = \qty{1.4e3}{m}$. Một cục pin nhỏ chứa đủ năng lượng để nâng một túi đường lên cao hơn toà nhà cao nhất Trái Đất, $\qty{828}{m}$, nhưng nó nhả năng lượng ra chậm, trong nhiều giờ.
+(d) $h = Q\,\Delta V/(mg) = \qty{1.35e4}{J}/(\qty{1.0}{kg} \times \const{g}) = \qty{1.4e3}{m}$. Một cục pin nhỏ chứa đủ năng lượng để nâng một túi đường lên cao hơn tòa nhà cao nhất Trái Đất, $\qty{828}{m}$, nhưng nó nhả năng lượng ra chậm, trong nhiều giờ.
 :::
 
 ::: answer exr:pot-xray
@@ -123,7 +123,7 @@ Làm một cạnh trước. Trên cạnh dưới, $y = -L/2$ và điện tích �
 :::
 
 ::: solution exr:pot-zero-points
-(a) Gọi $r_1$ và $r_2$ là khoảng cách tới $+3q$ và tới $-q$. Khi đó $V = 3kq/r_1 - kq/r_2 = 0$ tại nơi $r_1 = 3r_2$. Giữa hai điện tích, với $x$ tính bằng cm, $x = 3(40 - x)$, nên $x = 30$. Phía sau $-q$, $x = 3(x - 40)$, nên $x = 60$. Bên trái gốc toạ độ, $r_1$ luôn nhỏ hơn $r_2$, nên không có điểm nào như vậy.
+(a) Gọi $r_1$ và $r_2$ là khoảng cách tới $+3q$ và tới $-q$. Khi đó $V = 3kq/r_1 - kq/r_2 = 0$ tại nơi $r_1 = 3r_2$. Giữa hai điện tích, với $x$ tính bằng cm, $x = 3(40 - x)$, nên $x = 30$. Phía sau $-q$, $x = 3(x - 40)$, nên $x = 60$. Bên trái gốc tọa độ, $r_1$ luôn nhỏ hơn $r_2$, nên không có điểm nào như vậy.
 
 (b) Với $r_1^2 = x^2 + y^2$ và $r_2^2 = (x - 40)^2 + y^2$, điều kiện $r_1^2 = 9r_2^2$ cho $8x^2 + 8y^2 - 720x + 14\,400 = 0$, hay $x^2 - 90x + y^2 + 1800 = 0$. Thêm bớt để được bình phương: $(x - 45)^2 + y^2 = 225$. Đây là đường tròn có tâm tại $x = 45$ và bán kính 15. Nó đi qua hai điểm của câu (a).
 
@@ -207,7 +207,7 @@ Với đĩa trong @ex:pot-disc tại $z = \qty{1.0}{m}$, $R^2/4z^2 = 0{,}01/4 = 
 $$ V = k\lambda\int_d^{d+L} \frac{\mathrm{d}x}{x} = k\lambda\ln\frac{L + d}{d} . $$
 (b) Trên đường thẳng chứa thanh, $r_1 = d$ và $r_2 = d + L$. Khi đó @eq:pot-rod cho $k\lambda\ln\left((2d + 2L)/(2d)\right)$, cùng kết quả.
 
-(c) $k\lambda = \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-8}{C/m} = \qty{449.5}{V}$, và $\ln(\qty{25}{cm}/\qty{5.0}{cm}) = \ln 5 = 1{,}609$, nên $V = \qty{723}{V}$. Điện trường bằng trừ độ dốc:
+(c) $k\lambda = \qty{8.99e9}{N m^2/C^2} \times \qty{5.0e-8}{C/m} = \qty{449.5}{V}$, và $\ln(\qty{25}{cm}/\qty{5.0}{cm}) = \ln 5 = 1{,}609$, nên $V = \qty{723}{V}$. Điện trường bằng trừ hệ số góc của $V$:
 $$ E = -\frac{\mathrm{d}V}{\mathrm{d}d} = k\lambda\left(\frac1d - \frac{1}{L + d}\right) = \frac{k\lambda L}{d(L + d)} = \frac{\qty{449.5}{V} \times \qty{0.20}{m}}{\qty{0.050}{m} \times \qty{0.25}{m}} = \qty{7.19e3}{V/m} . $$
 Nó hướng ra xa thanh, dọc theo đường thẳng chứa thanh.
 
@@ -307,7 +307,7 @@ với $2\pi\varepsilon_0k = 1/2$.
 $$ U = \frac35\,\frac{ke^2}{r_\mathrm{p}} = 0.6 \times \frac{\qty{1.440}{MeV fm}}{\qty{0.84075}{fm}} = \qty{1.03}{MeV} . $$
 (b) $\qty{1.03}{MeV}/\qty{938.3}{MeV} = 0{,}0011$, khoảng 0,11 %.
 
-(c) Nếu hai hạt giống hệt nhau trừ điện tích, proton sẽ nặng hơn khoảng $\qty{1}{MeV}$. Thực ra nó nhẹ hơn $\qty{1.29}{MeV}$. Vậy các phần năng lượng không đến từ điện tích khác nhau hơn $\qty{2}{MeV}$ giữa hai hạt. Chúng đến từ các quark bên trong, vốn khác nhau, và từ lực mạnh liên kết chúng. Năng lượng điện chỉ là một hiệu chỉnh nhỏ so với chúng.
+(c) Nếu hai hạt giống hệt nhau trừ điện tích, proton sẽ nặng hơn khoảng $\qty{1}{MeV}$. Thực ra nó nhẹ hơn $\qty{1.29}{MeV}$. Vậy các phần năng lượng không do điện tích của hai hạt chênh nhau hơn $\qty{2}{MeV}$. Chúng là do các quark bên trong, vốn khác nhau, và do lực mạnh liên kết các quark. Năng lượng điện chỉ là một hiệu chỉnh nhỏ so với chúng.
 :::
 
 ::: answer exr:pot-dome-spark
@@ -361,7 +361,7 @@ Vậy $\nabla^2(kQ/r) = 0$ ở mọi chỗ có $r \ne 0$. Tại $r = 0$, điện
 $$ 4a = 80 + a + b , \qquad 4b = b + a . $$
 Phương trình thứ hai cho $a = 3b$. Khi đó $12b = 80 + 4b$, nên $b = \qty{10}{V}$ và $a = \qty{30}{V}$.
 
-(c) Lấy nút trên bên trái. Khi cạnh trên ở \qty{80}{V}, nó là một nút sát cạnh nóng, nên nó có $a = \qty{30}{V}$. Khi cạnh trái ở \qty{80}{V}, nó lại sát cạnh nóng: \qty{30}{V}. Khi cạnh dưới hoặc cạnh phải ở \qty{80}{V}, nó là một nút xa cạnh nóng: mỗi lần \qty{10}{V}. Tổng là $30 + 30 + 10 + 10 = 80$, tính bằng vôn, đúng như phải thế, vì bốn bài toán cộng lại thành hộp có mọi cạnh ở \qty{80}{V}.
+(c) Lấy nút trên bên trái. Khi cạnh trên ở \qty{80}{V}, nó là một nút sát cạnh nóng, nên nó có $a = \qty{30}{V}$. Khi cạnh trái ở \qty{80}{V}, nó lại sát cạnh nóng: \qty{30}{V}. Khi cạnh dưới hoặc cạnh phải ở \qty{80}{V}, nó là một nút xa cạnh nóng: mỗi lần \qty{10}{V}. Tổng là $30 + 30 + 10 + 10 = 80$, tính bằng vôn, đúng như ta chờ đợi, vì bốn bài toán cộng lại thành hộp có mọi cạnh ở \qty{80}{V}.
 :::
 
 ::: answer exr:pot-earnshaw
