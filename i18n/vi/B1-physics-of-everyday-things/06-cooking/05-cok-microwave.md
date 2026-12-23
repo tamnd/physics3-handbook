@@ -1,7 +1,7 @@
 ---
 title: Lò vi sóng
 source: content/B1-physics-of-everyday-things/06-cooking/05-cok-microwave.md
-source_hash: "609d251f"
+source_hash: "c0b9030a"
 translator: agent
 reviewed_by: ""
 ---
@@ -29,8 +29,8 @@ Sóng dừng của @eq:cok-standing gần một thành kim loại ở $x = 0$. (
 
 Trong một cái hộp, sóng chạy theo cả ba hướng và cắt nhau theo nhiều góc. Mỗi hình mẫu sóng dừng vừa với hộp là một mode. Vollmer liệt kê các mode của hộp $\qty{29}{cm} \times \qty{29}{cm} \times \qty{19}{cm}$ có bước sóng gần $\qty{12.25}{cm}$ [@vollmer2004]. Hai trong số đó có 2 và 4 nửa bước sóng theo bề ngang của sàn và 1 nửa bước sóng từ sàn lên nóc. @fig:cok-hotspots cho sự làm nóng của hai mode này trong mặt phẳng của đĩa. Có 16 chỗ nóng, và các chỗ gần nhau nhất cách nhau $\qty{5.7}{cm}$. Trong hộp, các chỗ nóng cách nhau gần bằng $\lambda/2$ nhưng không đúng bằng.
 
-::: figure fig:cok-hotspots {fig=b1-06-hotspots width=1}
-Sự làm nóng trong mặt phẳng của đĩa trong một lò mô hình rộng $\qty{29}{cm}$, do hai mode của lò cộng lại. Màu càng đậm càng nóng. (a) Không có đĩa xoay: 16 chỗ nóng, các chỗ gần nhau nhất cách nhau $\qty{5.7}{cm}$. (b) Có đĩa xoay: mỗi phần thức ăn chạy theo một vòng tròn, và sự làm nóng là giá trị trung bình dọc vòng tròn ấy. Vòng tròn nét đứt là mép đĩa xoay. Mô hình do chúng tôi dựng, theo Vollmer [@vollmer2004].
+::: figure fig:cok-hotspots {fig=b1-06-hotspots width=1 interactive=cok-microwave}
+Sự làm nóng trong mặt phẳng của đĩa trong một lò mô hình rộng $\qty{29}{cm}$, do hai mode của lò cộng lại. Màu càng đậm càng nóng. (a) Không có đĩa xoay: 16 chỗ nóng, các chỗ gần nhau nhất cách nhau $\qty{5.7}{cm}$. (b) Có đĩa xoay: mỗi phần thức ăn chạy theo một vòng tròn, và sự làm nóng là giá trị trung bình dọc vòng tròn ấy. Vòng tròn nét đứt là mép đĩa xoay. Mô hình do chúng tôi dựng, theo Vollmer [@vollmer2004]. Trong hình động, người đọc bật đĩa xoay và đặt góc nó đã quay, và sự làm nóng mà thức ăn đã nhận thay đổi theo. Hình mẫu lặp lại sau một phần tư vòng, nên $\qty{90}{°}$ đã cho các vành tròn của (b).
 :::
 
 Đĩa xoay đưa mỗi phần thức ăn đi theo một vòng tròn qua các chỗ nóng và chỗ nguội, nên thức ăn trên cùng một vòng tròn nóng như nhau. Nó không san đều được giữa các vòng tròn. Trong mô hình, giữa đĩa vẫn nguội, nên thức ăn nóng tốt nhất trên một vành tròn. Một số lò khuấy sóng bằng một cánh quạt kim loại quay thay cho đĩa xoay [@vollmer2004].
