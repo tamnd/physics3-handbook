@@ -32,7 +32,7 @@ A pulley is a wheel with a groove for a rope, and it turns on an axle. A rope ov
 
 The bucket hangs at rest, so the tension in the rope that holds it equals its weight, $mg = \qty{49}{N}$. A light smooth pulley turns the rope without a change in its tension. "Light" means that the pulley needs almost no force to start it turning, and "smooth" means that its axle has almost no friction. The person must then pull down with \qty{49}{N}, and the tension is \qty{49}{N} on both sides of the pulley.
 
-The pulley itself feels two pulls of the rope, each of \qty{49}{N}. When the two parts of the rope hang straight down, both pulls point down. The pulley is at rest, so its support must pull it up with \qty{98}{N}, twice the tension. A rope over a pulley does not pull twice as hard on the bucket, but it does pull twice as hard on the support. Chapter 13 joins two bodies with a rope over a pulley, and uses these rules to find how fast they move.
+What holds the pulley up? The pulley itself feels two pulls of the rope, each of \qty{49}{N}. When the two parts of the rope hang straight down, both pulls point down. The pulley is at rest, so its support must pull it up with \qty{98}{N}, twice the tension. A rope over a pulley does not pull twice as hard on the bucket, but it does pull twice as hard on the support. Chapter 13 joins two bodies with a rope over a pulley, and uses these rules to find how fast they move.
 
 ## A rope that pulls a box
 
@@ -59,7 +59,7 @@ Check: the light rope has the same tension at each point, so it also pulls back 
 
 ## A lamp on two ropes
 
-A lamp of \qty{12}{N} hung from one cord needs a tension of \qty{12}{N}. Hang the same lamp from two equal ropes that run up to two hooks, @fig:spr-lamp (a). Each rope now holds half the weight, but the ropes slope, and the tension in each one is larger than half the weight. A scale drawing finds it with no new mathematics.
+A lamp of \qty{12}{N} hung from one cord needs a tension of \qty{12}{N}. Hang the same lamp from two equal ropes that run up to two hooks, @fig:spr-lamp (a). Each rope now holds half the weight, but the ropes slope, and the tension in each one is larger than half the weight. How much larger is it? A scale drawing finds it with no new mathematics.
 
 The lamp is at rest, so the three forces on it add to zero: the weight and the pulls of the two ropes. Drawn head to tail, three forces that add to zero close a triangle, as the three pulls on the ring of @fig:inr-ring did. @fig:spr-lamp (b) shows the method.
 

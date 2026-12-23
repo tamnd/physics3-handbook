@@ -6,7 +6,7 @@ Hang a spring from a hook and add equal loads to it, one at a time. Each new loa
 
 ## Stretch and load
 
-A spring with no load has its natural length. When a load hangs from it, the spring gets longer. The extension $x$ of the spring is its new length minus its natural length. In this chapter the symbol $x$ stands for this extension, not for a position.
+A spring with no load has its natural length, and it gets longer when a load hangs from it. The extension $x$ of the spring is its new length minus its natural length. In this chapter the symbol $x$ stands for this extension, not for a position.
 
 @fig:spr-loads shows a spring of natural length \qty{10.0}{cm} with up to three loads of \qty{100}{g}. The first load stretches it by \qty{3.9}{cm}. The second load adds another \qty{3.9}{cm}, and so does the third. Equal steps of load give equal steps of extension, so the extension grows in proportion to the load.
 
@@ -28,7 +28,7 @@ Below the limit of proportionality, the force that stretches a spring is proport
 
 $$ F = k x , $$ {#eq:spr-hooke}
 
-where $F$ is the size of the force on the spring and $x$ is its extension. The number $k$ is the **spring constant** of the spring. It is the force for each metre of extension, so its unit is the newton per metre, N/m. A stiff spring has a large $k$ and needs a large force for a small extension. A soft spring has a small $k$. The spring of @fig:spr-loads has $k = \qty{25}{N/m}$: a force of \qty{1}{N} stretches it by \qty{4}{cm}.
+where $F$ is the size of the force on the spring and $x$ is its extension. The number $k$ is the **spring constant** of the spring. It is the force for each metre of extension, so its unit is the newton per metre, N/m. A stiff spring has a large $k$ and needs a large force for a small extension, while a soft spring has a small $k$. The spring of @fig:spr-loads has $k = \qty{25}{N/m}$: a force of \qty{1}{N} stretches it by \qty{4}{cm}.
 
 The law also works when you press a spring. Then $x$ is how much shorter the spring gets, and the spring pushes back. In both cases the force of the spring on the body at its end points back toward the natural length. This is the push of the spring in @sec:wgt-normal, where the atoms of a table act like small, stiff springs.
 
@@ -36,7 +36,7 @@ Robert Hooke found the rule about 1660. In 1676 he printed it as a puzzle of mix
 
 ## The graph and its limits
 
-Plot the force on the spring up the page against its extension across. @eq:spr-hooke then gives a straight line through the origin, and its slope is the spring constant $k$, @fig:spr-hooke-graph. A stiff spring gives a steep line. This is how you find $k$ from many readings, with a line of best fit through the origin, as in the lab of @sec:drg-cases-lab.
+Plot the force on the spring up the page against its extension across. @eq:spr-hooke then gives a straight line through the origin, and its slope is the spring constant $k$, @fig:spr-hooke-graph. A stiff spring gives a steep line, and a soft spring gives a gentle one. This is how you find $k$ from many readings, with a line of best fit through the origin, as in the lab of @sec:drg-cases-lab.
 
 ::: figure fig:spr-hooke-graph {fig=s14-12-hooke-graph width=0.9 interactive=spr-hooke}
 The force on the spring of @fig:spr-loads against its extension. The dots mark one to seven loads of \qty{100}{g}. The line is straight up to P, the limit of proportionality, and bends after it. E is the elastic limit. The dashed line shows the spring as seven loads are taken off. Look at where it meets the extension axis.
@@ -50,13 +50,13 @@ The moving version of @fig:spr-hooke-graph lets you add loads one at a time and 
 
 ## A forcemeter
 
-A forcemeter, or spring balance, is a spring in a tube with a scale beside it, @fig:spr-forcemeter. Chapter 6 used it to measure forces (@sec:inr-force). Hooke's law explains why its scale works. The spring of a forcemeter for up to \qty{10}{N} has $k = \qty{100}{N/m}$, so each newton stretches it by \qty{1}{cm}. The marks for 1, 2, 3 newtons and so on are then equal steps of \qty{1}{cm} apart. A bag of \qty{0.50}{kg} pulls the pointer to \qty{4.9}{N}.
+A forcemeter, or spring balance, is a spring in a tube with a scale beside it, @fig:spr-forcemeter. Chapter 6 used it to measure forces (@sec:inr-force). Why does its scale have equal steps? Hooke's law gives the answer. The spring of a forcemeter for up to \qty{10}{N} has $k = \qty{100}{N/m}$, so each newton stretches it by \qty{1}{cm}. The marks for 1, 2, 3 newtons and so on are then equal steps of \qty{1}{cm} apart. A bag of \qty{0.50}{kg} pulls the pointer to \qty{4.9}{N}.
 
 ::: figure fig:spr-forcemeter {fig=s14-12-forcemeter width=0.9}
 (a) A forcemeter with its case cut open to show the spring, and a scale of equal steps from 0 to \qty{10}{N}. (b) The same forcemeter with a bag on its hook. Look at the pointer: the spring is longer, and the pointer has moved down the scale.
 :::
 
-The scale holds only up to the limit of proportionality of the spring. Never hang a load past the last mark. The spring could pass its elastic limit, and after that every reading would be wrong.
+The scale holds only up to the limit of proportionality of the spring. Never hang a load past the last mark, because the spring could pass its elastic limit and then every reading would be wrong.
 
 ## A spring constant from two loads
 
@@ -89,5 +89,5 @@ The spring of @ex:spr-k with its two loads, next to a ruler. (a) The load of \qt
 2. A spring stretches by \qty{3.0}{cm} under a force of \qty{6.0}{N}. Find its spring constant.
 3. Spring A has $k = \qty{20}{N/m}$ and spring B has $k = \qty{80}{N/m}$. Which one is stiffer, and how much further does the other one stretch under the same force?
 4. A spring is loaded past its elastic limit and then unloaded. What do you see?
-5. Why are the marks on the scale of a forcemeter evenly spaced?
+5. The spring of a forcemeter has $k = \qty{50}{N/m}$. How far apart are the marks for each newton on its scale?
 :::

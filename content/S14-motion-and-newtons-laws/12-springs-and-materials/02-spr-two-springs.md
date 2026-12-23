@@ -8,12 +8,12 @@ A spring that is too stiff or too soft for a job can be changed: join a second s
 
 Hang one spring from a hook, hang a second spring from its lower end, and put the load on the second spring. Two springs joined end to end in this way are *in series*. @fig:spr-series-parallel (b) shows two equal springs in series under a load.
 
-Each spring in the pair carries the whole load. The lower spring holds the load. The upper spring holds the lower spring and, through it, the load. If the springs are light, the upper spring feels the same force $F$ as the lower one. Each spring stretches by its own amount, and the stretches add:
+How far does the pair stretch? Each spring in the pair carries the whole load. The lower spring holds the load, and the upper spring holds the lower spring and, through it, the load. If the springs are light, the upper spring feels the same force $F$ as the lower one. Each spring stretches by its own amount, and the stretches add:
 $$ x = \frac{F}{k_1} + \frac{F}{k_2} , $$
 where $k_1$ and $k_2$ are the spring constants of the two springs. The pair acts as one spring with the spring constant $k = F/x$, so
 $$ \frac{1}{k} = \frac{1}{k_1} + \frac{1}{k_2} . $$ {#eq:spr-series}
 
-Two equal springs in series stretch twice as far as one of them, so the pair has half the spring constant. This answers the Predict of the chapter. A wire twice as long is like two short wires end to end. Each half carries the whole load and stretches as much as the short wire, so the long wire stretches twice as much. @sec:spr-materials builds on this idea.
+Two equal springs in series stretch twice as far as one of them, so the pair has half the spring constant. This answers the Predict of the chapter, because a wire twice as long is like two short wires end to end. Each half carries the whole load and stretches as much as the short wire, so the long wire stretches twice as much. @sec:spr-materials builds on this idea.
 
 ## Springs in parallel
 
@@ -52,7 +52,7 @@ In the moving version of @fig:spr-series-parallel you can switch between the two
 
 ## A car on four springs
 
-A car rests on four springs, one above each wheel, @fig:spr-car. The body of the car presses on all four at once, so the springs are in parallel and their spring constants add. Take a car whose springs each have $k = \qty{30000}{N/m}$. The four together have $k = \qty{120000}{N/m}$. When four people with a total mass of \qty{300}{kg} get in, their weight of \qty{2943}{N} makes the car sink by
+A car rests on four springs, one above each wheel, @fig:spr-car. The body of the car presses on all four at once, so the springs are in parallel and their spring constants add. Take a car whose springs each have $k = \qty{30000}{N/m}$, so the four together have $k = \qty{120000}{N/m}$. How far does the car sink when four people with a total mass of \qty{300}{kg} get in? Their weight of \qty{2943}{N} makes it sink by
 $$ x = \frac{\qty{2943}{N}}{\qty{120000}{N/m}} = \qty{0.0245}{m} , $$
 about \qty{2.5}{cm}.
 
