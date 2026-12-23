@@ -593,6 +593,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the absolute temperature
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the time of a run of counts'
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the fraction that a plate between crossed polarizers passes'
@@ -966,6 +969,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the mass of the air in a column, of water, or of the weight on a valve
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the number of intervals in a record'
   - latex: '\Gamma'
     macro: '\Gamma'
     meaning: the circulation round a closed curve
@@ -1849,7 +1855,7 @@ symbols:
         meaning: the slope of a line of $\ln p$ against $1/T$
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
-        meaning: 'the scatter of points about a fitted line'
+        meaning: 'the scatter of points about a fitted line, or the standard deviation of the counts in the intervals of a record'
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the distance of a point that is not in focus'
@@ -1858,6 +1864,10 @@ symbols:
     meaning: the critical resistance 2\sqrt{L/C}
     concept: rlc-circuit
     volume: E1
+    local:
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the counted rate of a counter with a dead time'
   - latex: 'X_L'
     macro: 'X_L'
     meaning: the reactance of a coil
@@ -3651,6 +3661,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the emissivity of a surface
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the efficiency of a counter'
   - latex: 'E_1'
     macro: 'E_1'
     meaning: the energy of the first oscillator
@@ -4289,6 +4302,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal resistance
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'a count rate, or the true rate of pulses at a counter'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the radius of a drop or a bubble
@@ -5439,6 +5455,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the series resistance of the model LED
+      # Q1 chapter 7, Radioactivity and the decay law
+      - scope: Q1/07-radioactivity
+        meaning: 'the count rate of the salt with the background'
   - latex: 'V_\mathrm{b}'
     macro: 'V_\mathrm{b}'
     meaning: the voltage across a lamp
@@ -5707,6 +5726,22 @@ symbols:
   - latex: 'w_R'
     macro: 'w_R'
     meaning: 'the radiation weighting factor'
+    volume: Q1
+  - latex: '\bar{n}'
+    macro: '\bar{n}'
+    meaning: 'the mean number of counts in an interval of a record'
+    volume: Q1
+  - latex: 'R_\mathrm{b}'
+    macro: 'R_\mathrm{b}'
+    meaning: 'the count rate of the background'
+    volume: Q1
+  - latex: 'A_\mathrm{KCl}'
+    macro: 'A_\mathrm{KCl}'
+    meaning: 'the activity per gram of potassium chloride'
+    volume: Q1
+  - latex: '\tau_\mathrm{d}'
+    macro: '\tau_\mathrm{d}'
+    meaning: 'the dead time of a counter'
     volume: Q1
   # S14 Motion and Newton's Laws, chapter 11
   - latex: 'F_D'

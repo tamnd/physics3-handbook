@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/07-radioactivity/solutions.md
-source_hash: "dd7f24bb"
+source_hash: "51a45ac9"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,6 +42,12 @@ reviewed_by: ""
 1. Tốc độ tạo ra cacbon 14 đã thay đổi theo thời gian, nên độ phóng xạ ban đầu không phải lúc nào cũng là $\qty{0.226}{Bq}$ cho mỗi gam. Ngoài ra, chu kì bán rã Libby ngắn hơn thực tế 2 phần trăm. Đường cong, được đo trên vòng năm của cây và các mẫu khác đã biết tuổi, hiệu chỉnh cả hai điều này. Sau 50 000 năm chỉ còn 0,23 phần trăm cacbon 14, và phông nền của máy đếm che lấp các phân rã của nó.
 2. Dung nham nóng chảy mất hết argon, nên khi dung nham đông cứng, đồng hồ bắt đầu với lượng argon 40 bằng không. Mẫu đá đã mất một nửa argon cho tỉ số $N_{\mathrm{Ar}}/N_{\mathrm{K}}$ chỉ bằng một nửa. Với đá trẻ, điều đó nghĩa là tuổi đo được chỉ khoảng một nửa tuổi thật: mẫu bazan của @ex:dcy-imnaha sẽ cho $\qty{8.74e6}{yr}$ thay vì $\qty{1.744e7}{yr}$.
 3. Thiên thạch sắt gần như không chứa urani, nên chì của chúng hầu như không tăng thêm kể từ khi hình thành. Các tỉ số của chúng nằm gần $a_0$ và $b_0$, tức chì lúc ban đầu, và cố định đầu dưới của đường thẳng. Các thiên thạch đá chứa nhiều urani hơn, nên đã dịch chuyển lên xa trên đường thẳng và cố định hệ số góc của nó.
+:::
+
+::: answer chk:dcy-lab
+1. Tốc độ đếm là $1200/\qty{3600}{s} = \qty{0.333}{s^{-1}}$. Số đếm có độ bất định $\sqrt{1200} = 34{,}6$, nên tốc độ đếm là $(0{,}333 \pm 0{,}010)\ \mathrm{s^{-1}}$.
+2. Hai số đếm độc lập với nhau, nên phương sai của chúng cộng lại, và phương sai của một hiệu bằng tổng hai phương sai. Bản thân các độ bất định chỉ cộng được khi hai sai số luôn lệch về cùng một phía.
+3. Không. Với $m = 100$, tỉ số có độ tản mạn $\sqrt{2/99} = 0{,}142$, và 1,25 nằm trên 1 một khoảng bằng 1,76 lần độ tản mạn. Một giá trị xa 1 như vậy xuất hiện ngẫu nhiên ở khoảng một trong mười ba bản ghi. Hãy đếm lâu hơn trước khi kết luận.
 :::
 
 ## Bài tập
@@ -277,4 +283,52 @@ Coi như sự tạo thành và sự phân rã cân bằng nhau. Ở trạng thá
 
 ::: solution exr:dcy-c14-inventory
 Trái Đất có bán kính $\qty{6371}{km}$, nên có diện tích $4\pi R^2 = \qty{5.10e18}{cm^2}$. Vậy mỗi giây Trái Đất tạo ra $P = 1{,}64 \times 5{,}10 \times 10^{18} = \qty{8.37e18}{s^{-1}}$ nguyên tử cacbon 14. Ở trạng thái ổn định $\lambda N = P$, nên $N = P\tau$ với thời gian sống trung bình $\tau = \qty{5700}{yr}/0{,}693147 = \qty{8223}{yr} = \qty{2.595e11}{s}$. Kết quả là $N = 2{,}17 \times 10^{30}$ nguyên tử. Với khối lượng mol $\qty{14.003}{g/mol}$, khối lượng của chúng là $\qty{5.05e7}{g}$, khoảng 50 tấn.
+:::
+
+::: answer exr:dcy-lab-time
+Khoảng $\qty{26000}{s}$, tức 7,2 giờ.
+:::
+
+::: solution exr:dcy-lab-time
+Số đếm $N$ có độ bất định tương đối $\sqrt{N}/N = 1/\sqrt{N}$. Để được 1 phần trăm, bạn cần $N = 10\,000$ số đếm. Với $\qty{0.384}{s^{-1}}$, chúng cần $10\,000/0{,}384 = \qty{26042}{s}$, tức 7,23 giờ.
+:::
+
+::: answer exr:dcy-lab-dead-time
+$\qty{556}{s^{-1}}$; ống bỏ sót 10 phần trăm số xung.
+:::
+
+::: solution exr:dcy-lab-dead-time
+Trong một thời gian dài $T$, ống đếm được $R_\mathrm{c}T$ xung và chết trong $R_\mathrm{c}T\tau_\mathrm{d}$ của thời gian đó. Ống sống trong $T(1 - R_\mathrm{c}\tau_\mathrm{d})$, và trong thời gian ấy tốc độ thật cho $RT(1 - R_\mathrm{c}\tau_\mathrm{d})$ số đếm. Đây chính là các xung được đếm, nên $R(1 - R_\mathrm{c}\tau_\mathrm{d}) = R_\mathrm{c}$. Giải theo $R_\mathrm{c}$, ta được $R_\mathrm{c} = R/(1 + R\tau_\mathrm{d})$. Giải theo $R$, ta được $R = R_\mathrm{c}/(1 - R_\mathrm{c}\tau_\mathrm{d})$. Với $R_\mathrm{c}\tau_\mathrm{d} = 500 \times 0{,}0002 = 0{,}1$, $R = 500/0{,}9 = \qty{555.6}{s^{-1}}$. Ở tốc độ $\qty{0.73}{s^{-1}}$ của thí nghiệm, phần bị mất chỉ là $R_\mathrm{c}\tau_\mathrm{d} = 1{,}5 \times 10^{-4}$.
+:::
+
+::: answer exr:dcy-lab-lite-salt
+Khoảng $\qty{2200}{Bq}$, và tốc độ đếm tăng thêm $\qty{0.23}{s^{-1}}$.
+:::
+
+::: solution exr:dcy-lab-lite-salt
+Muối chứa $0{,}66 \times \qty{200}{g} = \qty{132}{g}$ KCl. Theo @eq:dcy-kcl-activity, độ phóng xạ của nó là $132 \times \qty{16.634}{Bq} = \qty{2196}{Bq}$. Bản ghi mẫu cho $\varepsilon = 0{,}3433/3327 = 1{,}032 \times 10^{-4}$. Vậy tốc độ đếm tăng thêm khoảng $1{,}032 \times 10^{-4} \times \qty{2196}{s^{-1}} = \qty{0.227}{s^{-1}}$. Kết quả này đúng nếu muối lấp đầy đĩa tới cùng độ sâu và có cùng khối lượng riêng, để ống thấy cùng một lớp muối.
+:::
+
+::: answer exr:dcy-lab-1910-ratio
+Trung bình 3,872, phương sai 3,696, tỉ số 0,955; tỉ số nằm dưới 1 một khoảng bằng 1,6 lần độ tản mạn.
+:::
+
+::: solution exr:dcy-lab-1910-ratio
+2608 khoảng chứa 10 097 hạt, nên $\bar{n} = 10\,097/2608 = 3{,}8715$. Tổng các $(k - \bar{n})^2$ theo từng lớp, có trọng số là số khoảng của lớp, bằng 9636,0. Chia cho $m - 1 = 2607$, ta được $s^2 = 3{,}6962$. Tỉ số là $s^2/\bar{n} = 0{,}9547$. Độ tản mạn của nó là $\sqrt{2/2607} = 0{,}0277$, nên tỉ số nằm dưới 1 một khoảng $(1 - 0{,}9547)/0{,}0277 = 1{,}6$ lần độ tản mạn. Một giá trị xa 1 như thế xuất hiện ngẫu nhiên ở khoảng một trong mười bản ghi, nên số đếm năm 1910 phù hợp với định luật Poisson.
+:::
+
+::: answer exr:dcy-old-radon
+0,166 trong cả hai trường hợp.
+:::
+
+::: solution exr:dcy-old-radon
+Một hạt nhân sống sót qua một ngày với xác suất $2^{-1/3{,}8215} = 0{,}8341$, nên nó phân rã trong ngày đó với xác suất $0{,}1659$. Định luật phân rã không có trí nhớ (@sec:dcy-decay-law), nên hạt nhân đã sống 10 ngày cũng có xác suất ấy, 0,1659.
+:::
+
+::: answer exr:dcy-two-grams
+$\qty{1.24e4}{Bq}$, nhỏ hơn khoảng ba triệu lần.
+:::
+
+::: solution exr:dcy-two-grams
+Hằng số phóng xạ là $\lambda = 0{,}693147/(\qty{4.468e9}{yr} \times \qty{3.1557e7}{s/yr}) = \qty{4.916e-18}{s^{-1}}$. Một gam chứa $N = 6{,}02214 \times 10^{23}/238{,}051 = 2{,}5298 \times 10^{21}$ hạt nhân. Vậy $A = \lambda N = \qty{1.244e4}{Bq}$. Tỉ số với $\qty{3.658e10}{Bq}$ của radi là $2{,}94 \times 10^{6}$.
 :::
