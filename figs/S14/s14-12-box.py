@@ -16,12 +16,12 @@ from phb.figlib import physics as ph
 assert (BOX_M, BOX_A, BOX_T) == (5.0, 2.0, 10.0)
 del HAND
 
-ALT = ("Two panels. (a) A box stands on a level floor. A rope tied to the middle of its right side runs level to the "
-       "right, to a hand that holds it. An open arrow above the box points right, marked a. (b) Under the words on "
-       "the box, a rectangle. From its middle a long arrow points down, marked F g equals 49 N, the weight. From its "
-       "bottom face, a little left of the middle, an arrow of the same length points up, marked F N equals 49 N, the normal force of "
-       "the floor. From the middle of its right side a short arrow points right, marked F T equals 10 N, the pull of "
-       "the rope.")
+ALT = ("Two panels. (a) A box stands on a level floor. A rope tied to the middle of its right side runs level to the"
+       " right, to a hand that holds it. An open arrow above the box points right, marked a. (b) Under the words on "
+       "the box, a rectangle. From its middle a long arrow points down, marked F g equals 49 N, the weight. From its"
+       " bottom face, a little left of the middle, an arrow of the same length points up, marked F N equals 49 N, "
+       "the normal force of the floor. From the middle of its right side a short arrow points right, marked F T "
+       "equals 10 N, the pull of the rope.")
 
 K = 0.016                # inches for each newton
 
@@ -44,7 +44,7 @@ def box_fig(a, b):
     hand(a, q)
     open_arrow(a, (0.25, h + 0.22), (0.75, h + 0.22), color="ink", w=0.035, head=0.12)
     a.label((0.75, h + 0.22), "a", pos="right", gap=3)
-    a.text((0.45, 0.0), "smooth floor", pos="below", gap=4)
+    a.text((0.45, 0.0), "smooth floor", pos="below", gap=12)
     a.view(-0.2, 2.3, -0.4, 1.4)
 
     c = b

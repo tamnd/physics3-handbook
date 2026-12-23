@@ -79,7 +79,7 @@ Check: the triangle of forces has the same shape as the triangle of a rope, with
 :::
 
 ::: figure fig:spr-lamp {fig=s14-12-lamp width=1}
-(a) A lamp hangs from two equal ropes, each with its rise and its run. (b) The scale drawing: the weight and the two pulls of the ropes, drawn head to tail on squared paper, one square of \qty{1}{cm} for \qty{2}{N}, close a triangle. Look at the shape of the triangle in (b) and of the ropes in (a).
+(a) A lamp hangs from two equal ropes, each with its rise and its run. (b) The scale drawing on squared paper, one square of \qty{1}{cm} for \qty{2}{N}. The weight and the two pulls of the ropes, drawn head to tail, close a triangle. Look at the shape of the triangle in (b) and of the ropes in (a).
 :::
 
 The two triangles have the same shape because each rope pulls along its own line. As in @sec:frc-slope-parts, the ratio of matching sides is the same, so the vertical part of each pull is $F_T h / L$. The two ropes hold the weight between them, $2 F_T h/L = F_g$, and so

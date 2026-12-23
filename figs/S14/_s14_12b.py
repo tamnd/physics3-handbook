@@ -33,9 +33,11 @@ through the origin and all the error bars. E = L / (A s) from the slope s. Uncer
 of L and twice that of d add. The largest load (five bags and the bucket, 2.70 kg) gives a stress of 94 MPa, under a
 fifth of the stated strength (15 kg on the same area: 520 MPa).
 
-MIS (06, fig:spr-mis-thick): two steel wires 2.0 m long, 0.50 mm and 1.00 mm across, under 0 to 80 N in steps of
-20 N: (a) the extension against the load: two lines, the thick wire four times as stiff; (b) the stress against the
-strain: all points on the one line of slope E = 200 GPa.
+MIS (06, fig:spr-mis-thick): two steel wires 2.0 m long, 0.50 mm and 1.00 mm across, under 0 to 40 N in steps of
+10 N (COMPUTED from Delta L = F L / (E A) with E = 200 GPa; the largest stress, 204 MPa, stays below the 255 MPa of
+the example): (a) the extension against the load: two lines, the thick wire four times as stiff; (b) the stress
+against the strain: all points on the one line of slope E = 200 GPa. A copper wire 1.00 mm across (MIS_K_CU) is 2.2
+times as stiff as the thin steel wire, though copper has the smaller modulus.
 """
 import math
 
@@ -116,12 +118,14 @@ STRESS_TOP = M_TOP * G / A_LINE
 STRESS_BREAK = STRENGTH_KG * G / A_LINE
 
 # ------------------------------------------------------------------------------------------------ 06: two steel wires
-MIS_F = [0, 20, 40, 60, 80]                               # N
+MIS_F = [0, 10, 20, 30, 40]                               # N
 MIS_D = [0.50e-3, 1.00e-3]                                # m
 MIS_A = [math.pi * (d / 2) ** 2 for d in MIS_D]
 MIS_DL = [[F * W_L / (W_E * a) * 1e3 for F in MIS_F] for a in MIS_A]     # mm
 MIS_STRESS = [[F / a / 1e6 for F in MIS_F] for a in MIS_A]               # MPa
 MIS_STRAIN = [[d / (W_L * 1e3) * 1e3 for d in row] for row in MIS_DL]    # in units of 10^-3
+MIS_K = [W_E * a / W_L for a in MIS_A]                                   # N/m
+MIS_K_CU = 110 * GPA * MIS_A[1] / W_L                                    # N/m, copper 1.00 mm across
 
 
 # ------------------------------------------------------------------------------------------------ drawing
@@ -158,6 +162,10 @@ assert f"{2.00 / (_A_P * 1.794e-3) / GPA:.3f}" == "3.943" and f"{2.00 / (_A_P * 
 assert f"{(4.024 - 3.943) / 2:.3f}" == "0.040" and f"{0.040 / 3.972 * 100:.1f}" == "1.0"
 assert f"{0.01 / 2.00 * 100:.1f}" == "0.5" and f"{0.01 / 0.60 * 100:.1f}" == "1.7" and f"{2 * 0.01 / 0.60 * 100:.1f}" == "3.3"
 assert f"{1.0 + 0.5 + 3.3:.1f}" == "4.8" and f"{0.048 * 3.972:.2f}" == "0.19"
+assert f"{MIS_DL[0][-1]:.2f} {MIS_DL[1][-1]:.2f}" == "2.04 0.51" and f"{MIS_STRESS[1][-1]:.0f}" == "51"
+assert f"{MIS_STRESS[0][1]:.0f}" == "51" and f"{MIS_STRESS[0][-1]:.0f}" == "204"
+assert round(MIS_K[0]) == 19635 and round(MIS_K[1]) == 78540 and round(MIS_K_CU) == 43197
+assert f"{MIS_K_CU / MIS_K[0]:.1f}" == "2.2" and f"{43.0 / 9.0:.1f}" == "4.8"
 
 
 if __name__ == "__main__":
@@ -178,3 +186,5 @@ if __name__ == "__main__":
     print("mis thin/thick dL (mm):", [[round(x, 3) for x in r] for r in MIS_DL])
     print("mis stress (MPa):", [[round(x, 1) for x in r] for r in MIS_STRESS])
     print("mis strain (1e-3):", [[round(x, 4) for x in r] for r in MIS_STRAIN])
+    print("mis k steel thin/thick, copper thick (N/m):", [round(k) for k in MIS_K], round(MIS_K_CU),
+          "ratio cu/thin", round(MIS_K_CU / MIS_K[0], 3))

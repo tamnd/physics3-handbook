@@ -54,7 +54,7 @@ phbFigure("spr-series-parallel", (function () {
     out.push(ln("line", x, y, x, y + CORD, ' style="stroke-width:1"'));
     out.push(rect("ground", x - BW / 2, y + CORD, BW, BH), tx("num", x, y + CORD + BH / 2 + 3.5, s));
   }
-  // a dimension arrow at x from y1 down to y2 (a double arrow; just a tick when it is too short for heads)
+  // a dimension arrow at x from y1 down to y2 (a double arrow; only a tick when it is too short for heads)
   function dim(out, x, y1, y2) {
     var L = y2 - y1, h = Math.min(5, L / 2.2);
     out.push(ln("tick", x - 3, y1, x + 3, y1, THIN), ln("tick", x - 3, y2, x + 3, y2, THIN));

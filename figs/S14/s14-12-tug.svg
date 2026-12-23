@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="374.5pt" height="104.05pt" viewBox="0 0 374.5 104.05">
 <!-- figure s14-12-tug from figs/S14/s14-12-tug.py, function tug; fig:spr-tug -->
-<metadata id="m3-figure">{"name": "s14-12-tug", "source": "figs/S14/s14-12-tug.py", "function": "tug", "labels": ["fig:spr-tug"], "sha256": "d5e42e14748b08f00360fd06d387b389a6afc4148666ad6b7e531c9414b7ee4c", "alt": "Two stick people stand on the ground at the two ends of a level rope and lean back as they pull. Three small forcemeters sit in the rope: near the left end, in the middle and near the right end. Above each forcemeter stands the reading 200 N. From each hand, an arrow points along the rope toward the middle, marked pull of the rope, 200 N."}</metadata>
+<metadata id="m3-figure">{"name": "s14-12-tug", "source": "figs/S14/s14-12-tug.py", "function": "tug", "labels": ["fig:spr-tug"], "sha256": "f00cd6c39e8907ab85016d84a2144879ad2da12c3c0c2c195da0636f9104bc01", "alt": "Two stick people stand on the ground at the two ends of a level rope and lean back as they pull. Three small forcemeters sit in the rope: near the left end, in the middle and near the right end. Above each forcemeter stands the reading 200 N. From each hand, an arrow points along the rope toward the middle, marked pull of the rope, 200 N."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

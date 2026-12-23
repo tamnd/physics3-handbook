@@ -11,10 +11,10 @@ Chapter 9 gave a model of a solid: atoms held in their places by forces that act
 The thickness works the other way. All the chains share the load, so a wire with twice the area of cross-section has twice as many chains to carry it. Each chain carries half the load and stretches half as far, as two springs in parallel do. So the thick wire stretches half as much as the thin one, @fig:spr-thick-thin.
 
 ::: figure fig:spr-thick-thin {fig=s14-12-thick-thin width=0.9}
-A model of two wires of the same material and length as chains of atoms joined by springs, with the same load on each (not to scale). (a) A thin wire. (b) A wire with twice the area of cross-section. The dashed lines mark the lower end of each wire with no load. Compare the stretches of the two wires.
+A model of two wires as chains of atoms joined by springs (not to scale). The two wires have the same material, length and load. (a) A thin wire. (b) A wire with twice the area of cross-section. The dashed lines mark the lower end of each wire with no load. Compare the stretches of the two wires.
 :::
 
-The extension $\Delta L$ of a wire therefore grows in proportion to the load $F$ and to the length $L$, and it shrinks in proportion to the area $A$ of the cross-section. A wire of twice the diameter has four times the area, so it stretches a quarter as much.
+The extension $\Delta L$ of a wire therefore grows in proportion to the load $F$ and to the length $L$. It shrinks in proportion to the area $A$ of the cross-section. A wire of twice the diameter has four times the area, so it stretches a quarter as much.
 
 ## Stress and strain
 
@@ -102,7 +102,7 @@ At first the graph is a straight line through the origin, and its slope is Young
 Past the elastic limit, layers of atoms in the copper slide over each other, and the wire stretches for good. Take the load off, and the graph comes down along a line parallel to the first straight part. The wire keeps a permanent strain. Pull on, and the stress grows more slowly, reaches a largest value, and the wire grows thin at one place. There it breaks. The stress at the break is the breaking stress of the material [@ling2016, Section 12.4]. A designer keeps the stress in a lift cable far below the elastic limit, so that the cable always goes back to its length.
 
 ::: figure fig:spr-copper {fig=s14-12-copper width=0.9}
-The stress against the strain of a copper wire that is pulled until it breaks, sketched and not to scale: on a real graph the straight part is much steeper and shorter. The dashed line shows the wire as the load comes off past the elastic limit. Follow the graph from the straight part to the break.
+The stress against the strain of a copper wire that is pulled until it breaks. The graph is sketched and not to scale: on a real graph the straight part is much steeper and shorter. The dashed line shows the wire as the load comes off past the elastic limit. Follow the graph from the straight part to the break.
 :::
 
 ::: check chk:spr-materials

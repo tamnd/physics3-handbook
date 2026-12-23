@@ -132,7 +132,7 @@ phbFigure("spr-hooke", (function () {
         out.push(k < m.n ? dot("dot", PX(ext(Fk)), PY(Fk), 2.6) : dot("body", PX(ext(Fk)), PY(Fk), 2.4, ' style="stroke-width:0.8"'));
       }
       if (m.n > 0) out.push(dot("dot-a", PX(m.x), PY(m.F), 4.2, ' style="stroke:var(--paper, #fff);stroke-width:1"'));
-      // the key of P and E, at the top left of the graph
+      // the legend of P and E, at the top left of the graph
       out.push(tx("lab", X0 + 14, Y1 + 4, it("P"), "start"), tx("lab", X0 + 30, Y1 + 4, NAMES.P[vi], "start"));
       out.push(tx("lab", X0 + 14, Y1 + 21, it("E"), "start"), tx("lab", X0 + 30, Y1 + 21, NAMES.E[vi], "start"));
       return out.join("");

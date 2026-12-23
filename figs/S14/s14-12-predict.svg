@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="295.44pt" height="169.85pt" viewBox="0 0 295.44 169.85">
 <!-- figure s14-12-predict from figs/S14/s14-12-predict.py, function predict; fig:spr-predict -->
-<metadata id="m3-figure">{"name": "s14-12-predict", "source": "figs/S14/s14-12-predict.py", "function": "predict", "labels": ["fig:spr-predict"], "sha256": "9e619641134bce10b9f98214f61c8b50df5cbb47ad5750a07f0232bbd097831b", "alt": "Two panels. In each, a thin wire hangs from a beam with the same stack of slotted masses on a hook at its lower end, marked same load. (a) A short wire, with a dimension arrow beside it marked L. (b) A wire twice as long, with a dimension arrow beside it marked 2 L."}</metadata>
+<metadata id="m3-figure">{"name": "s14-12-predict", "source": "figs/S14/s14-12-predict.py", "function": "predict", "labels": ["fig:spr-predict"], "sha256": "873e4b574069df11e1f0deee49d807ea0768652952d4ef2bbbd2b090acd62bb7", "alt": "Two panels. In each, a thin wire hangs from a beam with the same stack of slotted masses on a hook at its lower end, marked same load. (a) A short wire, with a dimension arrow beside it marked L. (b) A wire twice as long, with a dimension arrow beside it marked 2 L."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

@@ -4,7 +4,7 @@ title: "Lab: a wire under load"
 
 The table of @sec:spr-materials gives Young's modulus of nylon. In this lab you measure it yourself, with a fishing line, a doorframe and a few bags of water. By @eq:spr-stretch the extension of a line grows in proportion to the load: $\Delta L = (L/EA)\,F$. A graph of the extension against the load is then a straight line through the origin, and its slope is $L/(EA)$. The slope, the length and the area of the line give $E$.
 
-A nylon fishing line works better than a copper wire for this. Copper is about 20 times as stiff as nylon, so a copper wire of the same size gives extensions too small for a ruler to read well.
+A nylon fishing line works better than a copper wire for this. Copper is about 20 times as stiff as nylon. A copper wire of the same size gives extensions too small for a ruler to read well.
 
 ## The lab
 
@@ -37,7 +37,7 @@ Wear safety goggles for the whole lab. A line that snaps whips back fast, so kee
 :::
 :::
 
-Write the prediction down before the first bag goes in. Students who predict first and then see the result learn more than those who only watch [@sokoloff1997].
+Write the prediction down before the first bag goes in. In classes where students wrote a prediction before they saw the result, they learned more than in usual lectures [@sokoloff1997].
 
 ## Results
 
@@ -47,7 +47,7 @@ The spool gives the diameter \qty{0.60}{mm} and a strength of \qty{15}{kg}. The 
 
 Is the line safe under the largest load? Five bags and the bucket have a mass of \qty{2.70}{kg}, less than a fifth of the \qty{15}{kg} on the spool. The largest stress is $\qty{2.70}{kg} \times \const{g} / \qty{2.827e-7}{m^2} = \qty{9.4e7}{Pa}$. The strength on the spool gives the breaking stress $\qty{15}{kg} \times \const{g} / \qty{2.827e-7}{m^2} = \qty{5.2e8}{Pa}$.
 
-The table gives each reading as an extension from the first reading, with the empty bucket. The load is the weight of the water alone, $n \times \qty{0.500}{kg} \times \const{g}$ for $n$ bags. The bucket already hung on the line at the first reading. Its weight shifts every reading by the same amount, so it does not change the slope.
+The table gives each reading as an extension from the first reading, with the empty bucket. The load counts only the weight of the water, $n \times \qty{0.500}{kg} \times \const{g}$ for $n$ bags. The bucket already hung on the line at the first reading. Its weight shifts every reading by the same amount, so it does not change the slope.
 
 | bags in the bucket | 0 | 1 | 2 | 3 | 4 | 5 |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -84,7 +84,7 @@ Check: the result lies close to the estimate, and it is of the same size as the 
 
 ## What the lab shows
 
-Five bags stretch the line about five times as far as one bag: \qty{43.0}{mm} against \qty{9.0}{mm}. The five points lie on one straight line through the origin, so the extension of the line is proportional to the load, up to a stress of \qty{9.4e7}{Pa}. This is Hooke's law (@law:spr-hooke), and the lab is evidence for it. The result, $\qty{4.0}{GPa} \pm \qty{0.2}{GPa}$, contains the value of the simulation. The table gives \qty{5}{GPa} for a typical nylon, not for this line, so the two need not agree.
+Five bags stretch the line about five times as far as one bag: \qty{43.0}{mm} against \qty{9.0}{mm}. The five points lie on one straight line through the origin. So the extension of the line is proportional to the load, up to a stress of \qty{9.4e7}{Pa}. This is Hooke's law (@law:spr-hooke), and the lab is evidence for it. The result, $\qty{4.0}{GPa} \pm \qty{0.2}{GPa}$, contains the value of the simulation. The table gives \qty{5}{GPa} for a typical nylon, not for this line, so the two need not agree.
 
 Most of the uncertainty comes from the diameter, because the area depends on its square. A micrometer that reads to \qty{0.001}{mm}, or a thicker line, would make $E$ more sure. A second set of readings would not help much, because the slope is already sure to 1 percent.
 

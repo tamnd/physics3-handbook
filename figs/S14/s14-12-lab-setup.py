@@ -8,7 +8,7 @@ from phb.figlib import figure, style
 from phb.figlib import physics as ph
 
 YT = 3.0                 # the top of the doorframe
-XP = -0.62               # the side post
+XP = -0.75               # the side post
 YD = 1.25                # the dot
 YH = 2.88                # the knot under the hook
 YB = 0.85                # the line ends at the handle of the bucket
@@ -39,7 +39,7 @@ def lab_setup(c):
     for k in range(1, 12):
         y = 0.95 + 0.05 * k
         c.path([(XP + 0.13, y), (XP + 0.13 - (0.07 if k % 2 == 0 else 0.04), y)], color="ink", width=style.GRID)
-    c.text((XP + 0.065, 0.95), "ruler", pos="below", gap=3)
+    c.text((XP + 0.02, 0.95), "ruler", pos="below right", gap=3)
     c.point((0.0, YD), color="ink", r=2.0)
     ph.dimension(c, (-0.25, YD), (-0.25, YH), None)
     c.label((-0.25, 0.5 * (YD + YH)), "L", pos="left", gap=4)
