@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.1pt" height="111.67pt" viewBox="0 0 378.1 111.67">
-<!-- figure a1-11-exr-local from figs/A1/a1-11-exr-local.py, function scale; no label -->
-<metadata id="m3-figure">{"name": "a1-11-exr-local", "source": "figs/A1/a1-11-exr-local.py", "function": "scale", "labels": [], "sha256": "a2ea480647ffb7a173841586175b98d9d34b61c5e3404630ed2e60e77816d240", "alt": "A horizontal line with a logarithmic scale of distance from 10 to 3000 kiloparsecs, with ticks at 10, 100 and 1000. Seven dots sit on it, each with its name and its distance in kiloparsecs: the Large Magellanic Cloud at 51 and the Small at 64 close together on the left; NGC 6822 at 459; Andromeda at 783 and Triangulum at 809 nearly on top of each other; NGC 3109 at 1300 and NGC 300 at 2080 on the right. Thin lines lead from the crowded dots up to their names."}</metadata>
+<!-- figure a1-11-exr-local from figs/A1/a1-11-exr-local.py, function scale; fig:hub-exr-local -->
+<metadata id="m3-figure">{"name": "a1-11-exr-local", "source": "figs/A1/a1-11-exr-local.py", "function": "scale", "labels": ["fig:hub-exr-local"], "sha256": "a2ea480647ffb7a173841586175b98d9d34b61c5e3404630ed2e60e77816d240", "alt": "A horizontal line with a logarithmic scale of distance from 10 to 3000 kiloparsecs, with ticks at 10, 100 and 1000. Seven dots sit on it, each with its name and its distance in kiloparsecs: the Large Magellanic Cloud at 51 and the Small at 64 close together on the left; NGC 6822 at 459; Andromeda at 783 and Triangulum at 809 nearly on top of each other; NGC 3109 at 1300 and NGC 300 at 2080 on the right. Thin lines lead from the crowded dots up to their names."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

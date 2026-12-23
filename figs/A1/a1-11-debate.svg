@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="366.89pt" height="101.13pt" viewBox="0 0 366.89 101.13">
-<!-- figure a1-11-debate from figs/A1/a1-11-debate.py, function debate; no label -->
-<metadata id="m3-figure">{"name": "a1-11-debate", "source": "figs/A1/a1-11-debate.py", "function": "debate", "labels": [], "sha256": "6f90d2a0a4ea1b79635b2bdd4d867e323e2285f006c6d82d9d0fed964e52172f", "alt": "Two sketches of the Galaxy edge on, drawn to one scale. On the left, Shapley's Galaxy is a long thin oval 60 kiloparsecs across, with a cloud of dots, the globular clusters, about its centre. The Sun is marked 20 kiloparsecs from the centre, and a few small spiral nebulae sit near the edge of the oval. On the right, Curtis's Galaxy is a small oval only 10 kiloparsecs across, with the Sun 3 kiloparsecs from its centre. Small spirals far beyond it stand for other galaxies like it. A bar of 10 kiloparsecs is drawn under each."}</metadata>
+<!-- figure a1-11-debate from figs/A1/a1-11-debate.py, function debate; fig:hub-debate -->
+<metadata id="m3-figure">{"name": "a1-11-debate", "source": "figs/A1/a1-11-debate.py", "function": "debate", "labels": ["fig:hub-debate"], "sha256": "6f90d2a0a4ea1b79635b2bdd4d867e323e2285f006c6d82d9d0fed964e52172f", "alt": "Two sketches of the Galaxy edge on, drawn to one scale. On the left, Shapley's Galaxy is a long thin oval 60 kiloparsecs across, with a cloud of dots, the globular clusters, about its centre. The Sun is marked 20 kiloparsecs from the centre, and a few small spiral nebulae sit near the edge of the oval. On the right, Curtis's Galaxy is a small oval only 10 kiloparsecs across, with the Sun 3 kiloparsecs from its centre. Small spirals far beyond it stand for other galaxies like it. A bar of 10 kiloparsecs is drawn under each."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

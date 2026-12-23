@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="378.46pt" height="163.52pt" viewBox="0 0 378.46 163.52">
-<!-- figure a1-11-tuning-fork from figs/A1/a1-11-tuning-fork.py, function fork; no label -->
-<metadata id="m3-figure">{"name": "a1-11-tuning-fork", "source": "figs/A1/a1-11-tuning-fork.py", "function": "fork", "labels": [], "sha256": "4378d2a6d57da73e7a7a2e56f94b3af1398f69e40beffcfab0917785a5c10cb5", "alt": "A sketch shaped like a tuning fork lying on its side. Along the handle on the left, three filled ovals labelled E0, E3 and E7 go from round to flat. At the fork, S0 is a flat disc with a large bright middle. The upper prong holds three spirals, Sa, Sb and Sc: Sa has a large middle and tightly wound arms, Sc a small middle and loose, open arms. The lower prong holds SBa, SBb and SBc, the same with a straight bar through the middle from whose ends the arms start. Apart, at the far right, a ragged patchy shape is labelled Irr."}</metadata>
+<!-- figure a1-11-tuning-fork from figs/A1/a1-11-tuning-fork.py, function fork; fig:hub-tuning-fork -->
+<metadata id="m3-figure">{"name": "a1-11-tuning-fork", "source": "figs/A1/a1-11-tuning-fork.py", "function": "fork", "labels": ["fig:hub-tuning-fork"], "sha256": "8c2d698b7e22607bf587bf9c41ed4b04a31d6178e29ac465dd288fa5a6c6e427", "alt": "A sketch shaped like a tuning fork lying on its side. Along the handle on the left, three filled ovals labelled E0, E3 and E7 go from round to flat. At the fork, S0 is a flat disc with a large bright middle. The upper prong holds three spirals, Sa, Sb and Sc: Sa has a large middle and tightly wound arms, Sc a small middle and loose, open arms. The lower prong holds SBa, SBb and SBc, the same with a straight bar through the middle from whose ends the arms start. Apart, at the far right, a ragged patchy shape is labelled Irr."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

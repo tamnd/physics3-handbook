@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="298.59pt" height="177.95pt" viewBox="0 0 298.59 177.95">
-<!-- figure a1-11-cosmic-web from figs/A1/a1-11-cosmic-web.py, function web; no label -->
-<metadata id="m3-figure">{"name": "a1-11-cosmic-web", "source": "figs/A1/a1-11-cosmic-web.py", "function": "web", "labels": [], "sha256": "5bb5347cd8b683491dc56d71a668f494bb05b013f75ccf6ce951d68d7abb8f26", "alt": "A fan-shaped slice 130 degrees wide, with its point at the bottom, where we are, and arcs at redshifts 0.035 and 0.07. Nearly six thousand tiny dots, the galaxies, are not spread evenly: they gather in long thin walls and threads and in dense knots, with empty holes between them, like a sponge or a web. The dots thin out towards the edge of the fan, where the survey sees only the brightest galaxies."}</metadata>
+<!-- figure a1-11-cosmic-web from figs/A1/a1-11-cosmic-web.py, function web; fig:hub-cosmic-web -->
+<metadata id="m3-figure">{"name": "a1-11-cosmic-web", "source": "figs/A1/a1-11-cosmic-web.py", "function": "web", "labels": ["fig:hub-cosmic-web"], "sha256": "5bb5347cd8b683491dc56d71a668f494bb05b013f75ccf6ce951d68d7abb8f26", "alt": "A fan-shaped slice 130 degrees wide, with its point at the bottom, where we are, and arcs at redshifts 0.035 and 0.07. Nearly six thousand tiny dots, the galaxies, are not spread evenly: they gather in long thin walls and threads and in dense knots, with empty holes between them, like a sponge or a web. The dots thin out towards the edge of the fan, where the survey sees only the brightest galaxies."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
