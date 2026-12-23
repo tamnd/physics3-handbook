@@ -1,9 +1,9 @@
 source: content/E3-optics/06-fresnel/chapter.yaml
-source_hash: "9aa73772"
+source_hash: "99d0b108"
 translator: agent
 reviewed_by: ""
 title: Công thức Fresnel
-budget: 27  # the first budget of the plan; the draft build sets it when the chapter is complete
+budget: 38  # the draft build of the whole chapter counts 37 pages
 concepts: [boundary-conditions-for-light, s-polarization, p-polarization, fresnel-equations, reflectance, transmittance, brewster-angle, evanescent-wave, frustrated-total-internal-reflection]
 figures: [e3-06-opening, e3-06-predict, e3-06-sp, e3-06-loop, e3-06-phase-match, e3-06-coefficients, e3-06-exr-stokes, e3-06-beam-area, e3-06-reflectance, e3-06-exr-window, e3-06-exr-plates, e3-06-dipole, e3-06-laser-window, e3-06-pile, e3-06-exr-brewster-window, e3-06-tir-phase, e3-06-rhomb, e3-06-ftir, e3-06-exr-tirf, e3-06-exr-fingerprint, e3-06-lab-setup, e3-06-lab-dark]
 sims: []
