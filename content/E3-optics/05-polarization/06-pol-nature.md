@@ -6,7 +6,7 @@ The eye hardly notices polarization, but a sheet of polarizer shows that much of
 
 ## The blue sky
 
-Sunlight is unpolarized. In the air its field makes the electrons of each molecule swing across the ray from the Sun, and each swinging electron sends out light. A swinging charge sends no light along the line of its swing. So light scattered at $90^\circ$ to the sunlight keeps only the swing at a right angle to the plane through the Sun, the air and the eye (@fig:pol-sky).
+Sunlight is unpolarized. In the air its field makes the electrons of each molecule swing across the ray from the Sun, and each swinging electron sends out light. A swinging charge sends no light along the line of its swing. So light scattered at $90^\circ$ keeps only the swing across the plane through the Sun, the air and the eye (@fig:pol-sky).
 
 To find the degree of polarization at any scattering angle $\gamma$, split the sunlight into two equal linear parts. The part with $\mathbf{E}$ across the plane of scattering is seen in full at every $\gamma$. The part with $\mathbf{E}$ in the plane is seen only through its projection, by the factor $\cos^2\gamma$ in irradiance. @eq:pol-degree then gives
 $$ P(\gamma) = \frac{1 - \cos^2\gamma}{1 + \cos^2\gamma} = \frac{\sin^2\gamma}{1 + \cos^2\gamma} . $$ {#eq:pol-sky}

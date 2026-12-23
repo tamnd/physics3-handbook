@@ -2,7 +2,7 @@
 title: "Lab: Malus's law with a phone"
 ---
 
-The lab of E1 (@lab:emw-malus-phone) tested Malus's law with two phones and a pair of sunglasses. This lab uses the screen of a laptop as the first polarizer and a sheet of the kit as the second. It goes one step further and measures the small leak of the crossed pair. The leak is about as large as the light of a dark room, so the fit must find the dark level $E_\mathrm{d}$ with the other unknowns. In a second part, stressed plastic between the screen and the sheet shows the colours of @sec:pol-wave-plates. A third part takes the phone outdoors to the blue sky of @sec:pol-nature. The tables and the graphs of this section show simulated readings, not a measurement. @fig:pol-lab-setup shows the set-up.
+The lab of E1 (@lab:emw-malus-phone) tested Malus's law with two phones and a pair of sunglasses. This lab uses the screen of a laptop as the first polarizer and a sheet of the kit as the second. It goes one step further and measures the small leak of the crossed pair. The leak is about as large as the light of a dark room, so the fit must also find the dark level $E_\mathrm{d}$. In a second part, stressed plastic between the screen and the sheet shows the colours of @sec:pol-wave-plates. A third part takes the phone outdoors to the blue sky of @sec:pol-nature. The tables and the graphs of this section show simulated readings, not a measurement. @fig:pol-lab-setup shows the set-up.
 
 ::: figure fig:pol-lab-setup {fig=e3-05-lab-setup width=1}
 The set-up seen from the side, not to scale. The laptop shows a white window, and its light leaves linear. About \qty{5}{cm} in front of the screen, the phone faces it with the sheet taped over its light sensor. The back of the phone lies flat on a card with a protractor, which stands on a stack of books. The phone turns about its sensor, and its long edge points to the angle $\theta$.
@@ -19,7 +19,7 @@ With $\cos^2 x = \tfrac12(1 + \cos 2x)$, the model becomes $a + b\cos 2\theta + 
 ::: lab lab:pol-malus-phone (Malus's law with a laptop and a phone) {kind=home kit=optics}
 *Goal.* Measure the illuminance through a polarizer sheet against its angle to the light of a laptop screen. Fit @eq:pol-lab-model, and find the extinction ratio of the pair. Look at stressed plastic between the screen and the sheet, and measure the polarization of the sky.
 
-*Kit.* A laptop. A phone with the free app phyphox, which reads the light sensor near the front camera. A polarizer sheet of the kit, about \qty{3}{cm} square, and clear tape. A paper protractor glued to a stiff card of A4 size, and a stack of books. For the second part: a clear plastic ruler, a plastic fork, a clear box of a CD, sticky tape and a glass slide or a clear sheet of glass. For the third part: a clear day.
+*Kit.* A laptop. A phone with the free app phyphox, which reads the light sensor near the front camera. A polarizer sheet of the kit, about \qty{3}{cm} square, and clear tape. A paper protractor glued to a stiff card of A4 size, and a stack of books. For the second part: a clear plastic ruler, a plastic fork, a clear CD box, sticky tape and a glass slide. For the third part: a clear day.
 
 *Steps.*
 

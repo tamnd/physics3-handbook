@@ -83,6 +83,10 @@ title: Solutions
 (d) $\tan 2\psi = 2 \times 3.0 \times 2.0 \times \cos 30^\circ/(9.0 - 4.0) = 2.08$, so $2\psi = 64.3^\circ$ and $\psi = 32.2^\circ$.
 :::
 
+::: answer exr:pol-helix
+(a) $\mathbf{E} = E_0(\cos kz,\ \sin kz)$, a right-handed helix of pitch $\lambda$. (b) $\mathbf{E} = E_0(\cos\omega t,\ -\sin\omega t)$, clockwise for the receiver. (c) The field depends only on $\omega t - kz$.
+:::
+
 ::: solution exr:pol-helix
 (a) At $t = 0$, $\mathbf{E} = E_0(\cos kz,\ \sin kz)$. The field makes the angle $kz$ with the $x$ axis. As $z$ grows, it turns from $x$ toward $y$, which is the turn of a right-handed screw that moves along $+z$. One full turn needs $kz = 2\pi$, so the pitch is $\lambda$.
 
@@ -311,7 +315,7 @@ $$ I_\mathrm{o} = \frac{I}{2}\left(1 + P\cos 2\alpha\right) , \qquad I_\mathrm{e
 :::
 
 ::: hint exr:pol-sunstone
-Split the light of the sky into an unpolarized part and a linear part. Each image gets half of the first, and the linear part follows Malus's law with $\alpha$ for the o image and $90^\circ - \alpha$ for the e image.
+Split the light of the sky into an unpolarized part and a linear part. Each image gets half of the first. The linear part follows Malus's law, with $\alpha$ for the o image and $90^\circ - \alpha$ for the e image.
 :::
 
 ## The lab

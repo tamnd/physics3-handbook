@@ -5,11 +5,11 @@ title: Misconceptions
 Six wrong ideas about polarized light are common. Each one below comes with the evidence against it.
 
 ::: misconception mis:pol-fence (A polarizer is a fence that lets a rope through only between its slats)
-The picture of a rope that swings through the gaps of a fence gets the direction wrong for real polarizers. A wire grid passes the field at a right angle to its wires, and absorbs the field along them, because the electrons move freely along the wires (@sec:pol-polarizers). The long dyed molecules of an H-sheet act in the same way. A polarizer also passes a part of linear light at any angle, by $\cos^2\theta$, which a fence and a rope do not show. And it passes part of light that is not linear at all, such as circular light.
+The picture of a rope that swings through the gaps of a fence gets the direction wrong for real polarizers. The electrons of a wire grid move freely along the wires, so the grid absorbs the field along them and passes the field across them (@sec:pol-polarizers). The long dyed molecules of an H-sheet act in the same way. A polarizer also passes a part of linear light at any angle, by $\cos^2\theta$, which a fence and a rope do not show. And it passes part of light that is not linear at all, such as circular light.
 :::
 
 ::: misconception mis:pol-no-field (Unpolarized light has no field, or its fields cancel)
-Unpolarized light carries the same irradiance as polarized light of the same brightness, so its field is as strong. At each instant the field has a direction, but the direction changes at random much faster than any sensor follows (@sec:pol-states). A polarizer passes half of it at every angle, which would be impossible if the fields cancelled. Turn the sheet of @sec:pol-malus-lab in front of a lamp: the lamp stays as bright at every angle, while the laptop screen goes dark at one angle.
+Unpolarized light carries the same irradiance as polarized light of the same brightness, so its field is as strong. At each instant the field has a direction, but the direction changes at random much faster than any sensor follows (@sec:pol-states). A polarizer passes half of it at every angle, which would be impossible if the fields cancelled. Turn the sheet of @sec:pol-malus-lab in front of a lamp, and the lamp stays as bright at every angle. The laptop screen goes dark at one angle.
 :::
 
 ::: misconception mis:pol-crossed-dark (Two crossed polarizers can never pass light)
@@ -25,5 +25,5 @@ An ideal wave plate passes the light along both its axes in full. It only slows 
 :::
 
 ::: misconception mis:pol-water-polarized (The glare is polarized because the water is)
-Water is not birefringent, and light that crosses it keeps its state. The glare is polarized by the act of reflection. At a surface the field along the plane of incidence is reflected less than the field across it, and at Brewster's angle not at all (@sec:pol-nature). Glass, a polished table and a wet road give the same horizontal glare. Light scattered by the clear air, which is not birefringent either, is polarized in the same way, by the angle of the scattering.
+Water is not birefringent, and light that crosses it keeps its state. The glare is polarized by the act of reflection. A surface reflects the field along the plane of incidence less than the field across it, and at Brewster's angle not at all (@sec:pol-nature). Glass, a polished table and a wet road give the same horizontal glare. Light scattered by the clear air, which is not birefringent either, is polarized in the same way, by the angle of the scattering.
 :::
