@@ -98,7 +98,7 @@ phbFigure("bbg-stretch", (function () {
               "fill:" + rgb(w)));
           }
         } else out.push(rect(j % 2 ? "fill-grid" : "fill-soft", x0, AY - 28, x1 - x0, 20));
-        out.push(b[2] === "uv" ? tx("num", x1 - 4, AY - 34, names.uv, "end")
+        out.push(b[2] === "uv" ? tx("num", x1 - 16, AY - 34, names.uv, "end")
           : tx("num", (x0 + x1) / 2, AY - 34, names[b[2]]));
       });
       out.push(ln("axis", AX0, AY, AX1 + 10, AY));

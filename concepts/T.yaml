@@ -575,47 +575,54 @@
 - id: phase
   term:
     en: phase
+    vi: pha
   forms:
     en: [phases]
-  home: T1/12-phase-equilibria
+  home: T1/12-phase-equilibria/01-phs-phases
   prerequisites: [thermal-equilibrium]
 - id: phase-diagram
   term:
     en: phase diagram
+    vi: giản đồ pha
   forms:
     en: [phase diagrams]
-  home: T1/12-phase-equilibria
+  home: T1/12-phase-equilibria/01-phs-phases
   prerequisites: [phase, pressure, temperature]
 - id: triple-point
   term:
     en: triple point
+    vi: điểm ba
   forms:
     en: [triple points]
-  home: T1/12-phase-equilibria
+  home: T1/12-phase-equilibria/01-phs-phases
   prerequisites: [phase-diagram]
 - id: critical-point
   term:
     en: critical point
+    vi: điểm tới hạn
   forms:
     en: [critical points]
-  home: T1/12-phase-equilibria
+  home: T1/12-phase-equilibria/01-phs-phases
   prerequisites: [phase-diagram]
 - id: chemical-potential
   term:
     en: chemical potential
+    vi: thế hóa học
   forms:
     en: [chemical potentials]
-  home: T1/12-phase-equilibria
+  home: T1/12-phase-equilibria/02-phs-equilibrium
   prerequisites: [gibbs-free-energy]
 - id: phase-equilibrium
   term:
     en: phase equilibrium
-  home: T1/12-phase-equilibria
+    vi: cân bằng pha
+  home: T1/12-phase-equilibria/02-phs-equilibrium
   prerequisites: [chemical-potential, phase]
 - id: clausius-clapeyron-equation
   term:
     en: Clausius-Clapeyron equation
-  home: T1/12-phase-equilibria
+    vi: phương trình Clausius-Clapeyron
+  home: T1/12-phase-equilibria/03-phs-clapeyron
   prerequisites: [phase-equilibrium, latent-heat]
 # Chapter 13, 13-real-gases
 - id: virial-expansion

@@ -1,7 +1,7 @@
 ---
 title: Một quá khứ nóng
 source: content/A1-astronomy/12-big-bang/03-bbg-hot-past.md
-source_hash: d6879233
+source_hash: 8da394c7
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -66,7 +66,7 @@ Sự kết hợp của electron và proton thành nguyên tử được gọi l�
 
 Hãy đứng trong một màn sương đang tan, và nhìn quanh. Ở gần không khí đã trong, nhưng ở xa bạn vẫn thấy bức tường sương, ở nơi ánh sáng đến với bạn bị tán xạ lần cuối. Vũ trụ sơ khai cho cùng một cảnh, vì nhìn ra xa theo một hướng bất kì cũng là nhìn ngược về quá khứ. Đủ xa, bạn thấy chất khí ở lúc nó trở nên trong suốt, ở $z \approx 1090$. Sau điểm đó vũ trụ không trong suốt, và không có ánh sáng nào từ xa hơn về trước đến được với ta.
 
-Nơi đó tạo thành một mặt cầu quanh ta, bề mặt tán xạ cuối cùng (@fig:bbg-last-scattering). Ánh sáng của nó rời đi cách đây khoảng 13,8 tỉ năm, từ chất khí khi đó cách ta khoảng 41 triệu năm ánh sáng. Ngày nay chất khí ấy cách ta khoảng $\qty{45e9}{ly}$, gần bờ của vũ trụ quan sát được. Một người quan sát ở thiên hà khác thấy mặt cầu của riêng mình, làm từ chất khí khác. Bề mặt này là một nơi trong thời gian cũng như trong không gian.
+Nơi đó tạo thành một mặt cầu quanh ta, bề mặt tán xạ cuối cùng (@fig:bbg-last-scattering). Ánh sáng của nó rời đi cách đây khoảng 13,8 tỉ năm, từ chất khí khi đó cách ta khoảng 41 triệu năm ánh sáng. Ngày nay chất khí ấy cách ta khoảng $\qty{45e9}{ly}$, gần rìa của vũ trụ quan sát được. Một người quan sát ở thiên hà khác thấy mặt cầu của riêng mình, làm từ chất khí khác. Bề mặt này là một nơi trong thời gian cũng như trong không gian.
 
 ::: figure fig:bbg-last-scattering {fig=a1-12-last-scattering width=0.8}
 Bề mặt tán xạ cuối cùng nhìn từ Trái Đất (không theo tỉ lệ). Ánh sáng từ lớp khí nóng bị ion hóa phía ngoài chỉ đến được với chúng ta từ bề mặt này, 370 000 năm sau Vụ Nổ Lớn. Ngày nay bề mặt ấy cách chúng ta khoảng 45 tỉ năm ánh sáng.

@@ -45,11 +45,11 @@ $$ n_\gamma = \frac{2\zeta(3)}{\pi^2} \left( \frac{k_\mathrm{B} T}{\hbar c} \rig
 photons in each unit of volume, where $\zeta(3) = 1.202$ is a pure number and $\hbar = h/(2\pi)$.
 
 ::: example ex:bbg-photons (Photons in a thimble)
-How many photons of the CMB are in each cubic centimetre around you?
+How many photons of the CMB are in each cubic centimetre of space?
 
 First, $k_\mathrm{B} T/(\hbar c) = (\qty{1.3806e-23}{J/K} \times \qty{2.7255}{K})/(\qty{1.0546e-34}{J.s} \times \qty{2.9979e8}{m/s}) = \qty{1190}{m^{-1}}$. By @eq:bbg-photon-density,
 $$ n_\gamma = \frac{2 \times 1.202}{\pi^2} \times (\qty{1190}{m^{-1}})^3 = \qty{4.10e8}{m^{-3}} = \qty{410}{cm^{-3}} . $$
-About 410 photons from the early universe fill each cubic centimetre, in this room as in space. Ordinary matter averages about one proton in each four cubic metres, so there are about 1.6 billion photons for each proton.
+About 410 photons from the early universe fill each cubic centimetre of space. Ordinary matter averages about one proton in each four cubic metres, so there are about 1.6 billion photons for each proton.
 :::
 
 ## The dipole: our own motion

@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/Q1-modern-physics/08-bohr-model/notes.md
-source_hash: "2c22db97"
+source_hash: "7f25a5f1"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,6 +16,10 @@ Từ năm 1906, Theodore Lyman ở Harvard chụp ảnh các vạch của hiđr�
 
 Năm 1912, một năm sau khi hạt nhân được tìm ra, Bohr đến Manchester làm việc với Rutherford. Bài báo năm 1913 của ông không xuất phát từ mômen động lượng [@bohr1913]. Nó xuất phát từ năng lượng và tần số quỹ đạo của electron. Bài báo xác định các mức bằng một quy tắc khớp với tần số cổ điển khi $n$ lớn. Điều kiện $L = n\hbar$ xuất hiện muộn hơn trong cùng bài báo, như một dạng tương đương. Bohr nhận giải Nobel Vật lí năm 1922 cho công trình về cấu trúc nguyên tử.
 
+Bohr trả lời Fowler năm 1913 bằng một lá thư ngắn gửi tạp chí Nature [@bohr1913b]. Chuyển động của hạt nhân giải thích hệ số nhỏ trong các vạch của heli. Nhiều nhà vật lí coi sự trùng khớp này là chỗ dựa mạnh và sớm cho mẫu.
+
+Lamb và Retherford gây ra bước nhảy giữa hai mức có $n = 2$ mà lí thuyết Dirac cho cùng một năng lượng [@lamb1947]. Họ dùng vi ba, một công cụ có được nhờ ra đa thời chiến. Lamb nhận giải Nobel Vật lí năm 1955. Martin Deutsch tìm ra positronium ở Viện Công nghệ Massachusetts [@deutsch1951].
+
 Trong nhiều thập kỉ, bán kính proton được đo bằng electron, qua tán xạ và qua quang phổ của hiđrô. Pohl và các cộng sự dựng một chùm muon ở Viện Paul Scherrer, Thuỵ Sĩ, để tạo hiđrô muon [@pohl2010]. Sự bất đồng với giá trị cũ, mà các nhà vật lí gọi là câu đố bán kính proton, đã dẫn tới những phép đo mới ở nhiều phòng thí nghiệm.
 
 ## Ứng dụng ngày nay
@@ -26,9 +30,15 @@ Các vạch vô tuyến giữa những quỹ đạo lớn, như vạch mà Högl
 
 Phép đo vạch 1S-2S dùng một lược tần số, tức một laser nối một tần số quang học với một đồng hồ xêsi. Ngày nay cùng phương pháp ấy vận hành các đồng hồ quang học của nhiều phòng thí nghiệm. Mỗi phép đo mới một vạch của hiđrô là một phép thử điện động lực học lượng tử, vì hằng số Rydberg lấy từ các vạch khác phải khớp với nó.
 
+Nước nặng, trong đó đơteri thay cho hiđrô, làm chậm neutron trong một số lò phản ứng hạt nhân mà không hấp thụ nhiều neutron. Các nhà hoá học dùng đơteri làm nguyên tử đánh dấu, vì phân tử chứa nó hoạt động gần như phân tử thường nhưng vẫn phân biệt được.
+
+Tia X của các nguyên tử muon đo bán kính điện tích của hạt nhân, như ở @sec:rth-size. Quỹ đạo của muon nằm sát hạt nhân. Vì thế kích thước hạt nhân làm dịch các mức nhiều hơn hẳn so với ở nguyên tử thường.
+
+Các bảng vạch cho bước sóng trong không khí ở trên $\qty{200}{nm}$ và trong chân không ở dưới mức ấy, như trong chương này. Vì vậy mỗi phép so sánh với một vạch tính được cần một công thức cho chiết suất của không khí, như @eq:bhr-edlen.
+
 ## Sách khác
 
-Krane dẫn ra mẫu nguyên tử Bohr ở mức của chương này, cùng các dãy và các mức năng lượng [@krane2019]. Eisberg và Resnick viết thêm về các tiên đề và về những gì mẫu không giải thích được [@eisberg1985]. Các giá trị hiện hành và tương quan giữa chúng có trong báo cáo CODATA năm 2022 [@mohr2025].
+Krane dẫn ra mẫu nguyên tử Bohr ở mức của chương này, cùng các dãy và các mức năng lượng [@krane2019]. Eisberg và Resnick viết thêm về các tiên đề và về những gì mẫu không giải thích được. Họ cũng bàn về khối lượng rút gọn, các ion có một electron, mẫu của Sommerfeld và nguyên lí tương ứng [@eisberg1985]. Các giá trị hiện hành và tương quan giữa chúng có trong báo cáo CODATA năm 2022 [@mohr2025].
 
 ## Thảo luận
 
@@ -38,7 +48,10 @@ Krane dẫn ra mẫu nguyên tử Bohr ở mức của chương này, cùng các
 - Mẫu dự đoán H-alpha tới 5 phần $10^4$, còn vạch 1S-2S được đo tới 4 phần $10^{15}$. Sai số $10^{-4}$ của một mẫu nói lên điều gì, khi dữ liệu tốt hơn rất nhiều?
 - CODATA 2014 đưa ra một độ bất định, và giá trị năm 2018 nằm cách đó 5,4 lần độ bất định ấy. Một độ bất định được công bố nên hứa hẹn điều gì, và nó không thể hứa hẹn điều gì?
 - Một muon làm các mức của hiđrô cảm nhận proton mạnh hơn hàng triệu lần. Vì sao một phép đo với một hạt không bền lại giải quyết được một câu hỏi về hiđrô thường?
+- Khối lượng rút gọn đã dự đoán vị trí các vạch của đơteri trước khi Urey thấy chúng. Một dự đoán đi trước có đáng giá hơn một phép khớp làm sau không?
+- Tâm của cấu trúc tinh tế khớp với các vạch đo được, nhưng các mức NIST đã được khớp với các vạch đo. Khi nào sự trùng khớp là phép thử một lí thuyết, và khi nào nó chỉ cho thấy các con số nhất quán?
+- Mẫu Bohr đúng tốt với hiđrô muon và kém với heli. Điều gì làm một hệ giống hiđrô?
 
 ## Đi tiếp đến đâu
 
-Phần này của chương xếp các vạch của hiđrô thành dãy và viết chúng thành hiệu của các số hạng. Mẫu Bohr biến các số hạng thành các mức năng lượng và tính hằng số Rydberg từ $m_\mathrm{e}$, $e$, $\varepsilon_0$, $h$ và $c$. Ngày nay hằng số được biết tới mười hai chữ số, và lần dịch gần nhất của nó đến từ kích thước của proton. Các mục tiếp theo cho proton chuyển động, điều đưa mẫu tới mức chỉ lệch vài phần $10^5$ so với các vạch và giải thích hiđrô nặng. Tập Q2 thay các quỹ đạo bằng sóng của phương trình Schrödinger và giữ nguyên các năng lượng của Bohr.
+Ba mục đầu xếp các vạch của hiđrô thành dãy và viết chúng thành hiệu của các số hạng. Mẫu Bohr biến các số hạng thành các mức năng lượng và tính hằng số Rydberg từ $m_\mathrm{e}$, $e$, $\varepsilon_0$, $h$ và $c$. Khi hạt nhân cũng chuyển động, mỗi nguyên tử có hằng số riêng và hiđrô nặng xuất hiện. Khi đó bốn vạch nhìn thấy khớp với NIST trong phạm vi một đơn vị của chữ số thứ năm. Phần còn dư là cấu trúc tinh tế, một tỉ lệ cỡ $\alpha^2$. Mẫu thất bại với hai electron và với mômen động lượng của trạng thái cơ bản. Các mục tiếp theo tìm lại chính những vạch ấy trong Mặt Trời và trong ngọn lửa, và bài thực hành đo chúng. Tập Q2 thay các quỹ đạo bằng sóng của phương trình Schrödinger và giữ nguyên các năng lượng của Bohr.

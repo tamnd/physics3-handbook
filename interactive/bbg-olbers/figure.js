@@ -73,7 +73,7 @@ phbFigure("bbg-olbers", (function () {
         discs: mu > NMAX ? NMAX : Math.round(mu),
         t_en: sci(t, false), t_vi: sci(t, true), f_en: sci(f, false), f_vi: sci(f, true),
         sun_en: sci(sun, false), sun_vi: sci(sun, true),
-        say: sun < 1 ? "dark" : f < 0.5 ? "grey" : "bright",
+        say: sun < 1e-6 ? "dark" : f < 0.5 ? "grey" : "bright",
       };
     },
     draw: function (v, m, t) {

@@ -1,7 +1,7 @@
 ---
 title: Bức xạ phông vi sóng vũ trụ
 source: content/A1-astronomy/12-big-bang/04-bbg-cmb.md
-source_hash: 6cf90149
+source_hash: 8597a0f3
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -16,13 +16,13 @@ Năm 1964 Arno Penzias và Robert Wilson là các nhà thiên văn vô tuyến �
 Ăng-ten loa của Bell Labs ở Holmdel, New Jersey, mà Penzias và Wilson đã dùng để phát hiện bức xạ phông vào các năm 1964 và 1965. Hình được vẽ theo tỉ lệ từ các kích thước đã công bố [@crawford1961].
 :::
 
-Họ thấy thừa khoảng $\qty{3.5}{K}$ so với mức họ giải thích được. Họ kiểm tra máy thu và ăng-ten, và họ đuổi một đôi chim bồ câu cùng đống chất bẩn mà chúng để lại trong loa. Nhiễu thừa vẫn còn, như nhau theo mọi hướng, ngày cũng như đêm, và từ tháng 7 năm 1964 đến tháng 4 năm 1965 [@penzias1965].
+Họ thấy thừa khoảng $\qty{3.5}{K}$ so với mức họ giải thích được. Họ kiểm tra máy thu và ăng-ten, và họ đuổi một đôi chim bồ câu và dọn sạch chất bẩn mà chúng để lại trong loa. Nhiễu thừa vẫn còn, như nhau theo mọi hướng, ngày cũng như đêm, và từ tháng 7 năm 1964 đến tháng 4 năm 1965 [@penzias1965].
 
 Cách đó năm mươi kilômét, ở Princeton, Robert Dicke và nhóm của ông đang chế tạo một ăng-ten nhỏ để tìm đúng tín hiệu này. Họ đã tính ra rằng một vũ trụ sơ khai nóng phải để lại một ánh sáng mờ vài kelvin. Khi nghe về kết quả ở Holmdel, họ giải thích nó trong một bài báo ở cùng số tạp chí [@dicke1965]. Penzias và Wilson cùng nhận giải Nobel Vật lí năm 1978.
 
 Ý tưởng này còn cũ hơn thế: năm 1948 Ralph Alpher và Robert Herman đã theo bức xạ của vũ trụ sơ khai nóng cho đến ngày nay. Họ tìm được "khoảng 5 K" [@alpher1948], nhưng bài báo của họ phần lớn bị lãng quên, và không ai tìm kiếm ánh sáng ấy.
 
-Ánh sáng này là **bức xạ phông vi sóng vũ trụ**, thường viết tắt là CMB. Đó là ánh sáng của bề mặt tán xạ cuối cùng, bị kéo giãn 1100 lần kể từ khi nó lên đường. Mắt bạn không thấy được nó, nhưng lớp tuyết của một chiếc ti vi đời cũ bắt được một chút.
+Ánh sáng này là **bức xạ phông vi sóng vũ trụ**, thường viết tắt là CMB. Đó là ánh sáng của bề mặt tán xạ cuối cùng, bị kéo giãn 1100 lần kể từ khi nó lên đường. Mắt bạn không thấy được nó, nhưng màn tuyết của một chiếc ti vi đời cũ bắt được một chút.
 
 ## Một vật đen hoàn hảo
 
@@ -49,11 +49,11 @@ $$ n_\gamma = \frac{2\zeta(3)}{\pi^2} \left( \frac{k_\mathrm{B} T}{\hbar c} \rig
 photon trong mỗi đơn vị thể tích, với $\zeta(3) = 1.202$ là một số thuần túy và $\hbar = h/(2\pi)$.
 
 ::: example ex:bbg-photons (Photon trong một cái đê khâu)
-Có bao nhiêu photon của CMB trong mỗi xentimét khối quanh bạn?
+Có bao nhiêu photon của CMB trong mỗi xentimét khối của không gian?
 
 Trước hết, $k_\mathrm{B} T/(\hbar c) = (\qty{1.3806e-23}{J/K} \times \qty{2.7255}{K})/(\qty{1.0546e-34}{J.s} \times \qty{2.9979e8}{m/s}) = \qty{1190}{m^{-1}}$. Theo @eq:bbg-photon-density,
 $$ n_\gamma = \frac{2 \times 1.202}{\pi^2} \times (\qty{1190}{m^{-1}})^3 = \qty{4.10e8}{m^{-3}} = \qty{410}{cm^{-3}} . $$
-Khoảng 410 photon từ vũ trụ sơ khai lấp đầy mỗi xentimét khối, trong căn phòng này cũng như trong không gian. Vật chất thường trung bình chỉ có khoảng một proton trong mỗi bốn mét khối, nên có khoảng 1,6 tỉ photon cho mỗi proton.
+Khoảng 410 photon từ vũ trụ sơ khai lấp đầy mỗi xentimét khối của không gian. Vật chất thường trung bình chỉ có khoảng một proton trong mỗi bốn mét khối, nên có khoảng 1,6 tỉ photon cho mỗi proton.
 :::
 
 ## Lưỡng cực: chuyển động của chính ta
@@ -66,7 +66,7 @@ Lưỡng cực của bức xạ phông. Bầu trời nóng hơn $\qty{3.36}{mK}$
 :::
 
 ::: example ex:bbg-dipole (Tốc độ của ta qua bức xạ phông)
-CMB ấm hơn giá trị trung bình $\qty{2.7255}{K}$ một lượng $\Delta T = \qty{3.362}{mK}$ theo hướng chòm sao Cự Tước (Crater), cạnh chòm Sư Tử [@planck2020i]. Ta chuyển động qua nó nhanh đến đâu?
+CMB ấm hơn giá trị trung bình $\qty{2.7255}{K}$ một lượng $\Delta T = \qty{3.362}{mK}$ theo hướng chòm sao Cái Chén (Crater), cạnh chòm Sư Tử [@planck2020i]. Ta chuyển động qua nó nhanh đến đâu?
 
 Theo @eq:bbg-dipole, ở $\theta = 0$ phần dư là $\Delta T = T_0\, v/c$, nên
 $$ v = c\, \frac{\Delta T}{T_0} = \qty{2.998e5}{km/s} \times \frac{\qty{3.362e-3}{K}}{\qty{2.7255}{K}} = \qty{370}{km/s} . $$

@@ -31,13 +31,13 @@ $$ \lambda = \frac{1}{n \sigma} $$ {#eq:bbg-mean-free-path}
 before it meets a star. This is the mean free path, the same quantity as for a molecule in a gas. Out to a distance $R$ much less than $\lambda$, the stars cover only the fraction $f = R/\lambda$ of the sky. The sum of the shells stops growing once $R$ passes $\lambda$, when the whole sky is covered. @fig:bbg-olbers-sum shows how the flux grows and then levels off.
 
 ::: figure fig:bbg-olbers-sum {fig=a1-12-olbers-sum width=0.8 interactive=bbg-olbers}
-(a) The light of the sky as shells of stars are added out to the distance $R$. There is one star like the Sun in each cube $\qty{4000}{ly}$ on a side. In an endless, unchanging universe it grows without limit (dashed). In a universe 13.8 billion years old the sum stops at $\qty{13.8e9}{ly}$ (solid). (b) The fraction of the sky covered by stars against the age $t$, $f = 1 - e^{-t/t_\mathrm{c}}$ with $t_\mathrm{c} = \qty{3.8e24}{yr}$. Today $f = 3.7 \times 10^{-15}$. In the moving version you set the age of the universe of stars. You watch a patch of sky fill with discs and read $f$ and the light of the sky.
+(a) The light of the sky as shells of stars are added out to the distance $R$, in units of the brightness $B_\odot$ of the face of the Sun. There is one star like the Sun in each cube $\qty{4000}{ly}$ on a side. In an endless, unchanging universe it grows without limit (dashed). In a universe 13.8 billion years old the sum stops at $\qty{13.8e9}{ly}$ (solid). (b) The fraction of the sky covered by stars against the age $t$, $f = 1 - e^{-t/t_\text{cover}}$ with $t_\text{cover} = \qty{3.8e24}{yr}$. Today $f = 3.7 \times 10^{-15}$. In the moving version you set the age of the universe of stars. You watch a patch of sky fill with discs and read $f$ and the light of the sky.
 :::
 
 ::: example ex:bbg-covered (The covered sky)
 Spread the stars of all the galaxies evenly through space. As a rough mean, take one star like the Sun in each cube $\qty{4000}{ly}$ on a side. Suppose the stars have shone for 10 billion years. What fraction of the sky do they cover?
 
-The density is $n = 1/(\qty{4000}{ly})^3 = \qty{1.56e-11}{ly^{-3}}$. The Sun has the radius $\qty{6.96e8}{m} = \qty{7.35e-8}{ly}$, so $\sigma = \pi R_\star^2 = \qty{1.70e-14}{ly^2}$. By @eq:bbg-mean-free-path,
+The density is $n = 1/(\qty{4000}{ly})^3 = \qty{1.56e-11}{ly^{-3}}$. The Sun has the radius $\qty{6.96e8}{m} = \qty{7.36e-8}{ly}$, so $\sigma = \pi R_\star^2 = \qty{1.70e-14}{ly^2}$. By @eq:bbg-mean-free-path,
 $$ \lambda = \frac{1}{n \sigma} = \frac{1}{\qty{1.56e-11}{ly^{-3}} \times \qty{1.70e-14}{ly^2}} = \qty{3.8e24}{ly} . $$
 In 10 billion years, light can reach us from at most $\qty{1.0e10}{ly}$ away. So the stars cover the fraction
 $$ f = \frac{R}{\lambda} = \frac{\qty{1.0e10}{ly}}{\qty{3.8e24}{ly}} = 2.6 \times 10^{-15} $$

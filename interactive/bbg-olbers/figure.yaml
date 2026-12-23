@@ -45,7 +45,7 @@ checks:
     out: {f: 2.6543889784017977e-22, say: dark}
   # 1e19 yr: still half the light of the Sun
   - in: {lt: 19}
-    out: {f: 0.0000026543854555144906, sun: 0.4909426897990792, say: dark}
+    out: {f: 0.0000026543854555144906, sun: 0.4909426897990792, say: grey}
   # 1e22 yr: brighter than sunlight, but most lines of sight still miss the stars
   - in: {lt: 22}
     out: {f: 0.00265086920295061, sun: 490.2923402094451, discs: 2, say: grey}

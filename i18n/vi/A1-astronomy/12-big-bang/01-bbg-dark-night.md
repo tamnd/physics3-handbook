@@ -1,7 +1,7 @@
 ---
 title: Vì sao đêm tối?
 source: content/A1-astronomy/12-big-bang/01-bbg-dark-night.md
-source_hash: faa1d8b0
+source_hash: 84f4afb5
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -35,13 +35,13 @@ $$ \lambda = \frac{1}{n \sigma} $$ {#eq:bbg-mean-free-path}
 trước khi gặp một ngôi sao. Đây là quãng đường tự do trung bình, cùng đại lượng như của một phân tử trong chất khí. Đến khoảng cách $R$ nhỏ hơn nhiều so với $\lambda$, các ngôi sao chỉ phủ phần $f = R/\lambda$ của bầu trời. Tổng của các lớp vỏ ngừng tăng khi $R$ vượt quá $\lambda$, lúc cả bầu trời đã bị phủ kín. @fig:bbg-olbers-sum cho thấy thông lượng tăng rồi chững lại.
 
 ::: figure fig:bbg-olbers-sum {fig=a1-12-olbers-sum width=0.8 interactive=bbg-olbers}
-(a) Ánh sáng của bầu trời khi cộng thêm các lớp vỏ sao tới khoảng cách $R$. Có một ngôi sao giống Mặt Trời trong mỗi khối lập phương cạnh $\qty{4000}{ly}$. Trong một vũ trụ vô tận, không đổi, nó tăng không giới hạn (nét đứt). Trong một vũ trụ 13,8 tỉ năm tuổi, tổng dừng ở $\qty{13.8e9}{ly}$ (nét liền). (b) Phần bầu trời bị sao che theo tuổi $t$, $f = 1 - e^{-t/t_\mathrm{c}}$ với $t_\mathrm{c} = \qty{3.8e24}{yr}$. Ngày nay $f = 3.7 \times 10^{-15}$. Trong bản chuyển động, bạn đặt tuổi của vũ trụ đầy sao. Bạn xem một mảnh trời kín dần các đĩa sao và đọc $f$ cùng ánh sáng của bầu trời.
+(a) Ánh sáng của bầu trời khi cộng thêm các lớp vỏ sao tới khoảng cách $R$, tính theo độ sáng $B_\odot$ của bề mặt Mặt Trời. Có một ngôi sao giống Mặt Trời trong mỗi khối lập phương cạnh $\qty{4000}{ly}$. Trong một vũ trụ vô tận, không đổi, nó tăng không giới hạn (nét đứt). Trong một vũ trụ 13,8 tỉ năm tuổi, tổng dừng ở $\qty{13.8e9}{ly}$ (nét liền). (b) Phần bầu trời bị sao che theo tuổi $t$, $f = 1 - e^{-t/t_\text{phủ}}$ với $t_\text{phủ} = \qty{3.8e24}{yr}$. Ngày nay $f = 3.7 \times 10^{-15}$. Trong bản động, bạn đặt tuổi của vũ trụ đầy sao. Bạn xem một mảnh trời kín dần các đĩa sao và đọc $f$ cùng ánh sáng của bầu trời.
 :::
 
 ::: example ex:bbg-covered (Bầu trời bị phủ kín)
 Hãy rải các ngôi sao của mọi thiên hà đều khắp không gian. Lấy trung bình thô là một ngôi sao giống Mặt Trời trong mỗi hình lập phương cạnh $\qty{4000}{ly}$. Giả sử các ngôi sao đã chiếu sáng trong 10 tỉ năm. Chúng phủ bao nhiêu phần của bầu trời?
 
-Mật độ là $n = 1/(\qty{4000}{ly})^3 = \qty{1.56e-11}{ly^{-3}}$. Mặt Trời có bán kính $\qty{6.96e8}{m} = \qty{7.35e-8}{ly}$, nên $\sigma = \pi R_\star^2 = \qty{1.70e-14}{ly^2}$. Theo @eq:bbg-mean-free-path,
+Mật độ là $n = 1/(\qty{4000}{ly})^3 = \qty{1.56e-11}{ly^{-3}}$. Mặt Trời có bán kính $\qty{6.96e8}{m} = \qty{7.36e-8}{ly}$, nên $\sigma = \pi R_\star^2 = \qty{1.70e-14}{ly^2}$. Theo @eq:bbg-mean-free-path,
 $$ \lambda = \frac{1}{n \sigma} = \frac{1}{\qty{1.56e-11}{ly^{-3}} \times \qty{1.70e-14}{ly^2}} = \qty{3.8e24}{ly} . $$
 Trong 10 tỉ năm, ánh sáng chỉ có thể đến với ta từ xa nhất $\qty{1.0e10}{ly}$. Vậy các ngôi sao phủ phần
 $$ f = \frac{R}{\lambda} = \frac{\qty{1.0e10}{ly}}{\qty{3.8e24}{ly}} = 2.6 \times 10^{-15} $$
@@ -62,7 +62,7 @@ Sự giãn nở của vũ trụ, mà @sec:bbg-expansion mô tả, làm ánh sán
 
 Bạn có thể tham gia lập luận này. Vào một đêm quang không trăng, xa thành phố, hãy để mắt quen với bóng tối trong hai mươi phút. Ngay cả khi đó, bầu trời giữa các ngôi sao cũng không đen hẳn. Một chút ánh sáng mờ đến từ chính không khí, từ bụi trong hệ Mặt Trời và từ những ngôi sao quá mờ để thấy từng ngôi một. Nhưng nó tối hơn rất nhiều so với 185 000 mặt trời. Bóng tối ấy là một phép đo, và nó nói rằng vũ trụ chưa chiếu sáng từ muôn đời.
 
-Còn một ánh sáng mờ khác mà mắt bạn không thấy được. Một chiếc ti vi analog đời cũ, dò giữa hai kênh, hiện ra một lớp tuyết những chấm nhấp nháy. Phần lớn lớp tuyết ấy là nhiễu từ chính chiếc máy và từ mặt đất và không khí ấm. Chưa đến một phần trăm của nó là nhiễu vô tuyến từ cả bầu trời. Đó là ánh sáng của vũ trụ sơ khai, mà @sec:bbg-cmb tìm thấy.
+Còn một ánh sáng mờ khác mà mắt bạn không thấy được. Một chiếc ti vi analog đời cũ, dò giữa hai kênh, hiện ra một màn tuyết gồm những chấm nhấp nháy. Phần lớn màn tuyết ấy là nhiễu từ chính chiếc máy và từ mặt đất và không khí ấm. Chưa đến một phần trăm của nó là nhiễu vô tuyến từ cả bầu trời. Đó là ánh sáng của vũ trụ sơ khai, mà @sec:bbg-cmb tìm thấy.
 
 ::: check chk:bbg-dark-night
 1. Liệt kê bốn giả thiết của nghịch lí Olbers. Câu trả lời hiện đại bỏ giả thiết nào?

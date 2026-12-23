@@ -62,7 +62,7 @@ The joining of electrons and protons into atoms is called **recombination**. The
 
 Stand in a fog that is lifting, and look around. Nearby the air is clear, but far away you still see the wall of fog, at the place where the light reaching you scattered last. The early universe gives the same view, because to look out in any direction is to look back in time. Far enough out, you see the gas at the moment it turned clear, at $z \approx 1090$. Beyond that point the universe is opaque, and no light from farther back reaches us.
 
-That place forms a sphere around us, the surface of last scattering (@fig:bbg-last-scattering). Its light left about 13.8 billion years ago, from gas that was then about 41 million light-years from us. That gas is about $\qty{45e9}{ly}$ away today, near the edge of the observable universe. An observer in another galaxy sees her own sphere, made of other gas. The surface is a place in time as much as in space.
+That place forms a sphere around us, the surface of last scattering (@fig:bbg-last-scattering). Its light left about 13.8 billion years ago, from gas that was then about 41 million light-years from us. That gas is about $\qty{45e9}{ly}$ away today, near the edge of the observable universe. An observer in another galaxy sees a sphere of their own, made of other gas. The surface is a place in time as much as in space.
 
 ::: figure fig:bbg-last-scattering {fig=a1-12-last-scattering width=0.8}
 The surface of last scattering, seen from the Earth (not to scale). Light from the hot, ionized gas beyond it reaches us only from this surface, 370 000 years after the Big Bang. The surface is now about 45 billion light-years away.

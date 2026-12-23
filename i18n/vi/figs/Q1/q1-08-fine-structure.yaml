@@ -1,0 +1,5 @@
+# The labels of figs/Q1/q1-08-fine-structure.py in Vietnamese.
+'relative strength': 'cường độ tương đối'
+'Bohr': 'Bohr'
+'NIST': 'NIST'
+'A plot against the wave number minus Bohr''s wave number of H alpha, from minus 0.2 to 0.6 per centimetre. Seven vertical sticks have heights from 0.01 to 1: the tallest stands at 0.073 and the second tallest, 0.56, at 0.403, with smaller sticks at minus 0.061, 0.037, 0.259, 0.305 and 0.368. A smooth curve over them has two peaks near 0.07 and 0.39. A dashed line at 0 is labelled Bohr, and a dashed line at 0.216 is labelled NIST.': 'Một đồ thị theo số sóng trừ số sóng Bohr của H anpha, từ âm 0,2 đến 0,6 trên xentimét. Bảy vạch đứng có chiều cao từ 0,01 đến 1: vạch cao nhất đứng ở 0,073, vạch cao thứ hai, 0,56, ở 0,403, các vạch nhỏ hơn ở âm 0,061, 0,037, 0,259, 0,305 và 0,368. Một đường cong trơn phủ lên chúng có hai đỉnh gần 0,07 và 0,39. Một đường nét đứt tại 0 ghi Bohr, một đường nét đứt tại 0,216 ghi NIST.'

@@ -36,8 +36,8 @@ As the balloon grows, the dots keep their size and every distance between them g
 
 ## The cosmological redshift
 
-Light from a far galaxy travels for a long time before it reaches us. All that time space grows, and the wave grows with it, because its crests are carried apart like two galaxies. So the wavelength grows in proportion to the scale factor (@fig:bbg-stretch). Light that left the galaxy with wavelength $\lambda_\mathrm{e}$, when the scale factor was $a$, reaches us today with $\lambda_0 = \lambda_\mathrm{e}/a$. By @eq:spc-redshift, the redshift is $z = (\lambda_0 - \lambda_\mathrm{e})/\lambda_\mathrm{e}$, so
-$$ 1 + z = \frac{\lambda_0}{\lambda_\mathrm{e}} = \frac{1}{a} . $$ {#eq:bbg-redshift}
+Light from a far galaxy travels for a long time before it reaches us. All that time space grows, and the wave grows with it, because its crests are carried apart like two galaxies. So the wavelength grows in proportion to the scale factor (@fig:bbg-stretch). Light that left the galaxy with wavelength $\lambda_\mathrm{em}$, when the scale factor was $a$, reaches us today with $\lambda_\mathrm{obs} = \lambda_\mathrm{em}/a$. By @eq:spc-redshift, the redshift is $z = (\lambda_\mathrm{obs} - \lambda_\mathrm{em})/\lambda_\mathrm{em}$, so
+$$ 1 + z = \frac{\lambda_\mathrm{obs}}{\lambda_\mathrm{em}} = \frac{1}{a} . $$ {#eq:bbg-redshift}
 This is the **cosmological redshift**. It is not a Doppler shift at the moment the light left. It counts how much the universe has grown while the light was on its way.
 
 ::: figure fig:bbg-stretch {fig=a1-12-stretch width=0.8 interactive=bbg-stretch}
@@ -48,7 +48,7 @@ Light emitted when the scale factor was 1/2 and received when it is 1. The wave 
 A galaxy sent out its light when the universe was half its present size. What redshift do we see? Its hydrogen line of rest wavelength $\qty{121.6}{nm}$, in the ultraviolet, reaches us at what wavelength?
 
 The scale factor was $a = 1/2$. By @eq:bbg-redshift, $1 + z = 1/a = 2$, so $z = 1$. Every wavelength has doubled:
-$$ \lambda_0 = \frac{\lambda_\mathrm{e}}{a} = \frac{\qty{121.6}{nm}}{0.5} = \qty{243.2}{nm} . $$
+$$ \lambda_\mathrm{obs} = \frac{\lambda_\mathrm{em}}{a} = \frac{\qty{121.6}{nm}}{0.5} = \qty{243.2}{nm} . $$
 The line is still in the ultraviolet. For $z = 1$ the formula $v = cz$ would give a speed equal to that of light. It does not apply, because the redshift measures the growth of $a$, not a speed.
 :::
 
@@ -56,7 +56,7 @@ The redshift goes as $1/a$ with no limit. The James Webb Space Telescope sees ga
 
 ## Distances in an expanding universe
 
-How far away is a galaxy at $z = 1$? In a growing universe the question has more than one answer, because the distance changes while the light travels. @ex:bbg-z1 compares three of them. To compute them, one needs $a(t)$, which depends on what the universe holds. The numbers here come from the model that fits the data of the Planck satellite [@planck2020]. This model returns in @fig:bbg-scale-factor and later in the chapter.
+How far away is a galaxy at $z = 1$? In a growing universe the question has more than one answer, because the distance changes while the light travels. @ex:bbg-z1 compares three of them. To compute them, one needs $a(t)$, which depends on what the universe holds. The numbers here come from the model that fits the data of the Planck satellite [@planck2020]. It is the model with matter and dark energy in @fig:bbg-scale-factor, and it returns later in the chapter.
 
 ::: example ex:bbg-z1 (Three distances to one galaxy)
 A galaxy has $z = 1$. In the Planck model its light left 7.95 billion years ago, when the universe was 5.84 billion years old. How far has the light travelled, how far away was the galaxy then, and how far is it now?
