@@ -1,7 +1,7 @@
 ---
 title: Xác nhận luật lan truyền
 source: content/F2-measurement-and-uncertainty/11-monte-carlo/06-mcp-validation.md
-source_hash: "ed4d5d22"
+source_hash: "3c0a8fe5"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Vì sao lại so sánh các khoảng chứ không so sánh các độ bất đ�
 
 ## Các ví dụ của JCGM 101
 
-JCGM 101 kiểm tra luật lan truyền trên tổng $Y = X_1 + X_2 + X_3 + X_4$ của bốn đầu vào độc lập có kì vọng bằng không [@jcgm2008mc]. Với bốn đầu vào có phân bố Gauss với độ lệch chuẩn 1, luật lan truyền là chính xác, và cả hai phương pháp cho khoảng từ $-3{,}92$ đến $+3{,}92$. Với bốn phân bố chữ nhật có độ lệch chuẩn 1, luật lan truyền cho $u(y) = 2{,}00$ và cùng khoảng đó, còn mô phỏng cho từ $-3{,}88$ đến $+3{,}88$. Nửa độ rộng chính xác là $2\sqrt{3}\,[2 - (3/5)^{1/4}] = 3{,}879$. Với $\delta = 0{,}05$, luật lan truyền đạt trong một lần chạy thích nghi của JCGM 101, với các $d$ bằng 0,04 và 0,03. Nó không đạt trong một lần chạy khác, với 0,05 và 0,05. Đó là một trường hợp nằm ở ranh giới.
+JCGM 101 kiểm tra luật lan truyền trên tổng $Y = X_1 + X_2 + X_3 + X_4$ của bốn đầu vào độc lập có kì vọng bằng không [@jcgm2008mc]. Với bốn đầu vào có phân bố Gauss với độ lệch chuẩn 1, luật lan truyền là chính xác, và cả hai phương pháp cho khoảng từ $-3{,}92$ đến $+3{,}92$. Với bốn phân bố chữ nhật có độ lệch chuẩn 1, luật lan truyền cho $u(y) = 2{,}00$ và cùng khoảng đó, còn mô phỏng cho từ $-3{,}88$ đến $+3{,}88$. Nửa độ rộng chính xác là $2\sqrt{3}\,[2 - (3/5)^{1/4}] = 3{,}879$. Với $\delta = 0{,}05$, luật lan truyền đạt trong một lần chạy thích nghi của JCGM 101, với các $d$ bằng 0,04 và 0,03. Nó không đạt trong một lần chạy khác, ở đó cả hai được in là 0,05, vậy ít nhất một hiệu lớn hơn thế một chút. Đó là một trường hợp nằm ở ranh giới.
 
 Điều gì xảy ra khi một đầu vào chiếm ưu thế? Hãy làm hình chữ nhật thứ tư rộng gấp mười lần, với độ lệch chuẩn 10. Luật lan truyền cho $u(y) = 10{,}1$ và khoảng từ $-19{,}9$ đến $+19{,}9$. Mô phỏng cho từ $-17{,}0$ đến $+17{,}0$, vì hình chữ nhật rộng chiếm ưu thế và hình dạng của nó truyền sang $Y$. Cả hai hiệu đều vào khoảng 2,9, vượt xa $\delta = 0{,}5$, nên luật lan truyền không đạt khi lấy hai chữ số. Với một chữ số, $\delta = 5$, và nó đạt.
 

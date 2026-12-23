@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/05-polarization/notes.md
-source_hash: "4e52320f"
+source_hash: "2eb6e2bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -28,14 +28,18 @@ R. Clark Jones viết phép tính của ông trong một loạt tám bài báo t
 Martin Schadt và Wolfgang Helfrich mô tả ô nematic xoắn năm 1971 [@schadt1971]. Ô này chỉ cần vài vôn và gần như không cần dòng điện, nên một pin nhỏ có thể nuôi nó. Đồng hồ đeo tay và máy tính bỏ túi có màn hình như vậy ra đời trong những năm 1970. Màn hình máy tính xách tay đến sau.
 :::
 
+::: note {for=history}
+Năm 1809, François Arago phát hiện rằng ánh sáng của bầu trời xanh bị phân cực. Năm 1871, Lord Rayleigh giải thích hiện tượng này bằng sự tán xạ ánh Mặt Trời trên các hạt nhỏ hơn bước sóng rất nhiều. Đó là mô hình ở @sec:pol-nature. Khoảng năm 1815, David Brewster thấy màu sắc trong thủy tinh bị biến dạng đặt giữa hai kính phân cực. Về sau các kĩ sư dùng những hình màu như vậy trong mô hình nhựa của cầu và chi tiết máy. Nhờ đó họ tìm ra chỗ ứng suất lớn nhất.
+:::
+
 ## Đi tiếp đến đâu
 
-Chương 6 dẫn ra các công thức Fresnel và chỉ ra vì sao ánh chói từ mặt hồ nằm ngang. Ở góc Brewster, phản xạ của một trạng thái phân cực biến mất. Ở phần sau của chương này, các bản tinh thể mỏng biến ánh sáng phân cực thẳng thành phân cực tròn. Ta cũng gặp ánh sáng phân cực của bầu trời và của động vật. E4 dẫn ra $n_\mathrm{o}$ và $n_\mathrm{e}$ từ tenxơ điện môi của tinh thể. Q6 xem sự phân cực của một photon như trạng thái hai mức, viết bằng chính các vectơ ở @tbl:pol-jones-vectors.
+Chương 6 dẫn ra các công thức Fresnel và chỉ ra vì sao ánh chói từ mặt hồ nằm ngang. Ở góc Brewster, phản xạ của một trạng thái phân cực biến mất. Chương 13 giải thích vì sao bầu trời ở @sec:pol-nature có màu xanh. E4 dẫn ra sự phân cực của bầu trời từ trường của lưỡng cực. E4 dẫn ra $n_\mathrm{o}$ và $n_\mathrm{e}$ từ tenxơ điện môi của tinh thể. Q6 xem sự phân cực của một photon như trạng thái hai mức, viết bằng chính các vectơ ở @tbl:pol-jones-vectors.
 
 ## Dữ liệu
 
-Chiết suất của canxit và thạch anh lấy từ các công thức Sellmeier của Ghosh [@ghosh1999], $n^2 - 1 = C_1 + C_2\lambda^2/(\lambda^2 - C_3) + C_4\lambda^2/(\lambda^2 - C_5)$, với các hệ số theo refractiveindex.info. Độ truyền qua của tấm HN38 là giá trị mà tên của tấm cho biết. Giá trị $T_2 = 0{,}001$ với ánh sáng lục là giả định, không phải số đo. Độ phân cực của bầu trời quang lấy từ các ảnh chụp toàn bầu trời của Pust và Shaw [@pust2008].
+Chiết suất của canxit và thạch anh lấy từ các công thức Sellmeier của Ghosh [@ghosh1999], $n^2 - 1 = C_1 + C_2\lambda^2/(\lambda^2 - C_3) + C_4\lambda^2/(\lambda^2 - C_5)$, với các hệ số theo refractiveindex.info. Độ truyền qua của tấm HN38 là giá trị mà tên của tấm cho biết. Giá trị $T_2 = 0{,}001$ với ánh sáng lục là giả định, không phải số đo. Độ phân cực của bầu trời quang lấy từ các ảnh chụp toàn bầu trời của Pust và Shaw [@pust2008]. Các số đọc của bài thực hành (@tbl:pol-lab-readings) là số đo mô phỏng từ @eq:pol-lab-model, với các giá trị cho ở @sec:pol-malus-lab. Không ai đo chúng. Màu sắc ở @fig:pol-colours được tính cho nguồn có công suất bằng nhau ở mọi bước sóng. Giá trị $\lvert\Delta n\rvert d = \qty{140}{nm}$ cho một lớp băng dính ở @exr:pol-tape-stair là giả định.
 
 ## Các sách khác
 
-Hecht [@hecht2017, Chapter 8] trình bày sự phân cực, kính phân cực, lưỡng chiết và các bản lệch pha, và viết sóng dưới dạng $e^{i(kz - \omega t)}$. Vì vậy các vectơ Jones của Hecht là liên hợp phức của các vectơ ở chương này, với cùng tên gọi cho chiều quay. Pedrotti, Pedrotti và Pedrotti [@pedrotti2017, Chapters 14 and 15] trình bày phép tính Jones và cách tạo ra ánh sáng phân cực.
+Hecht [@hecht2017, Chapter 8] trình bày sự phân cực, kính phân cực, lưỡng chiết và các bản lệch pha, và viết sóng dưới dạng $e^{i(kz - \omega t)}$. Vì vậy các vectơ Jones của Hecht là liên hợp phức của các vectơ ở chương này, với cùng tên gọi cho chiều quay. Hecht cũng trình bày sự phân cực của bầu trời và màu sắc của nhựa bị ứng suất. Pedrotti, Pedrotti và Pedrotti [@pedrotti2017, Chapters 14 and 15] trình bày phép tính Jones và cách tạo ra ánh sáng phân cực.

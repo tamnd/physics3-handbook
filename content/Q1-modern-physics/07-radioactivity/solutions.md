@@ -40,6 +40,12 @@ title: Solutions
 3. The irons hold almost no uranium, so their lead has hardly grown since they formed. Their ratios lie close to $a_0$ and $b_0$, the lead at the start, and fix the low end of the line. The stones, with more uranium, have moved far up the line and fix its slope.
 :::
 
+::: answer chk:dcy-lab
+1. The rate is $1200/\qty{3600}{s} = \qty{0.333}{s^{-1}}$. The count has the uncertainty $\sqrt{1200} = 34.6$, so the rate is $(0.333 \pm 0.010)\ \mathrm{s^{-1}}$.
+2. The two counts are independent, so their variances add, and the variance of a difference is the sum of the two variances. The uncertainties themselves add only when the two errors always go the same way.
+3. No. For $m = 100$ the ratio has the spread $\sqrt{2/99} = 0.142$, and 1.25 lies 1.76 spreads above 1. A value this far from 1 comes by chance in about one record in thirteen. Count longer before you decide.
+:::
+
 ## Problems
 
 ::: answer exr:dcy-equations
@@ -273,4 +279,52 @@ Take the production and the decay to balance. In that steady state the number of
 
 ::: solution exr:dcy-c14-inventory
 The Earth, with the radius $\qty{6371}{km}$, has the area $4\pi R^2 = \qty{5.10e18}{cm^2}$. So it makes $P = 1.64 \times 5.10 \times 10^{18} = \qty{8.37e18}{s^{-1}}$ atoms of carbon-14 each second. In the steady state $\lambda N = P$, so $N = P\tau$ with the mean life $\tau = \qty{5700}{yr}/0.693147 = \qty{8223}{yr} = \qty{2.595e11}{s}$. That gives $N = 2.17 \times 10^{30}$ atoms. With the molar mass $\qty{14.003}{g/mol}$ their mass is $\qty{5.05e7}{g}$, about 50 tonnes.
+:::
+
+::: answer exr:dcy-lab-time
+About $\qty{26000}{s}$, or 7.2 hours.
+:::
+
+::: solution exr:dcy-lab-time
+A count $N$ has the relative uncertainty $\sqrt{N}/N = 1/\sqrt{N}$. For 1 percent you need $N = 10\,000$ counts. At $\qty{0.384}{s^{-1}}$ they take $10\,000/0.384 = \qty{26042}{s}$, which is 7.23 hours.
+:::
+
+::: answer exr:dcy-lab-dead-time
+$\qty{556}{s^{-1}}$; the tube loses 10 percent of the pulses.
+:::
+
+::: solution exr:dcy-lab-dead-time
+In a long time $T$ the tube counts $R_\mathrm{c}T$ pulses and is dead for $R_\mathrm{c}T\tau_\mathrm{d}$ of the time. It is alive for $T(1 - R_\mathrm{c}\tau_\mathrm{d})$, and in that time the true rate gives $RT(1 - R_\mathrm{c}\tau_\mathrm{d})$ counts. These are the counted pulses, so $R(1 - R_\mathrm{c}\tau_\mathrm{d}) = R_\mathrm{c}$. Solved for $R_\mathrm{c}$, this is $R_\mathrm{c} = R/(1 + R\tau_\mathrm{d})$. Solved for $R$, it is $R = R_\mathrm{c}/(1 - R_\mathrm{c}\tau_\mathrm{d})$. With $R_\mathrm{c}\tau_\mathrm{d} = 500 \times 0.0002 = 0.1$, $R = 500/0.9 = \qty{555.6}{s^{-1}}$. At the $\qty{0.73}{s^{-1}}$ of the lab the loss is only $R_\mathrm{c}\tau_\mathrm{d} = 1.5 \times 10^{-4}$.
+:::
+
+::: answer exr:dcy-lab-lite-salt
+About $\qty{2200}{Bq}$, and an extra rate of $\qty{0.23}{s^{-1}}$.
+:::
+
+::: solution exr:dcy-lab-lite-salt
+The salt holds $0.66 \times \qty{200}{g} = \qty{132}{g}$ of KCl. By @eq:dcy-kcl-activity its activity is $132 \times \qty{16.634}{Bq} = \qty{2196}{Bq}$. The sample record gave $\varepsilon = 0.3433/3327 = 1.032 \times 10^{-4}$. So the extra rate is about $1.032 \times 10^{-4} \times \qty{2196}{s^{-1}} = \qty{0.227}{s^{-1}}$. This holds if the salt fills the dish to the same depth and has the same density, so that the tube sees the same layer.
+:::
+
+::: answer exr:dcy-lab-1910-ratio
+Mean 3.872, variance 3.696, ratio 0.955; the ratio lies 1.6 spreads below 1.
+:::
+
+::: solution exr:dcy-lab-1910-ratio
+The 2608 intervals hold 10 097 particles, so $\bar{n} = 10\,097/2608 = 3.8715$. The sum of $(k - \bar{n})^2$ over the classes, weighted by their numbers of intervals, is 9636.0. Divided by $m - 1 = 2607$ this gives $s^2 = 3.6962$. The ratio is $s^2/\bar{n} = 0.9547$. Its spread is $\sqrt{2/2607} = 0.0277$, so the ratio lies $(1 - 0.9547)/0.0277 = 1.6$ spreads below 1. A value this far from 1 comes by chance in about one record in ten, so the counts of 1910 agree with the Poisson law.
+:::
+
+::: answer exr:dcy-old-radon
+0.166 in both cases.
+:::
+
+::: solution exr:dcy-old-radon
+A nucleus survives one day with the probability $2^{-1/3.8215} = 0.8341$, so it decays within the day with the probability $0.1659$. The law has no memory (@sec:dcy-decay-law), so the nucleus that has lived 10 days has the same probability, 0.1659.
+:::
+
+::: answer exr:dcy-two-grams
+$\qty{1.24e4}{Bq}$, about three million times smaller.
+:::
+
+::: solution exr:dcy-two-grams
+The decay constant is $\lambda = 0.693147/(\qty{4.468e9}{yr} \times \qty{3.1557e7}{s/yr}) = \qty{4.916e-18}{s^{-1}}$. One gram holds $N = 6.02214 \times 10^{23}/238.051 = 2.5298 \times 10^{21}$ nuclei. So $A = \lambda N = \qty{1.244e4}{Bq}$. The ratio to the $\qty{3.658e10}{Bq}$ of radium is $2.94 \times 10^{6}$.
 :::

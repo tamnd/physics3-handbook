@@ -1,0 +1,9 @@
+# The labels of figs/S14/s14-13-atwood.py in Vietnamese.
+'on bottle 1': 'lên chai 1'
+'on bottle 2': 'lên chai 2'
+'$F_T = 5.4\,\mathrm{N}$': '$F_T = 5{,}4\,\mathrm{N}$'
+'$F_g = 4.9\,\mathrm{N}$': '$F_g = 4{,}9\,\mathrm{N}$'
+'$F_g = 5.9\,\mathrm{N}$': '$F_g = 5{,}9\,\mathrm{N}$'
+'$m_1 = 0.50\,\mathrm{kg}$': '$m_1 = 0{,}50\,\mathrm{kg}$'
+'$m_2 = 0.60\,\mathrm{kg}$': '$m_2 = 0{,}60\,\mathrm{kg}$'
+'Three panels. (a) A pulley hangs from a beam, with a string over it. A bottle of water hangs from each end: on the left the bottle marked m 1 equals 0.50 kg, higher up, with a thin arrow beside it pointing up, marked a; on the right the bottle marked m 2 equals 0.60 kg, lower down, with a thin arrow beside it pointing down, marked a. (b) Under the words on bottle 1, a dot with an arrow up, marked F T equals 5.4 N, and a slightly shorter arrow down, marked F g equals 4.9 N. Beside it an axis arrow up marked plus. (c) Under the words on bottle 2, a dot with an arrow up, marked F T equals 5.4 N, and a slightly longer arrow down, marked F g equals 5.9 N. Beside it an axis arrow down marked plus.': 'Ba hình. (a) Một ròng rọc treo dưới một thanh dầm, có một sợi dây vắt qua. Mỗi đầu dây treo một chai nước: bên trái là chai ghi m 1 bằng 0,50 kg, ở cao hơn, cạnh nó có một mũi tên mảnh chỉ lên, ghi a; bên phải là chai ghi m 2 bằng 0,60 kg, ở thấp hơn, cạnh nó có một mũi tên mảnh chỉ xuống, ghi a. (b) Dưới dòng chữ lên chai 1 là một chấm có một mũi tên chỉ lên, ghi F T bằng 5,4 N, và một mũi tên ngắn hơn một chút chỉ xuống, ghi F g bằng 4,9 N. Bên cạnh có một mũi tên trục chỉ lên, ghi dấu cộng. (c) Dưới dòng chữ lên chai 2 là một chấm có một mũi tên chỉ lên, ghi F T bằng 5,4 N, và một mũi tên dài hơn một chút chỉ xuống, ghi F g bằng 5,9 N. Bên cạnh có một mũi tên trục chỉ xuống, ghi dấu cộng.'
