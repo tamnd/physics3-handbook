@@ -50,7 +50,8 @@ def barycentre(c):
     o = f(0, 0)
     c.path([o + (-0.07, -0.07), o + (0.07, 0.07)], color="ink", width=style.VECTOR)
     c.path([o + (-0.07, 0.07), o + (0.07, -0.07)], color="ink", width=style.VECTOR)
-    c.text(f(*place(2012.0, -Q)), "Sirius A", pos="below right", gap=4, size="footnotesize", color="series2",
+    west = min(years, key=lambda y: place(y, -Q)[0])
+    c.text(f(*place(west, -Q)), "Sirius A", pos="right", gap=4, size="footnotesize", color="series2",
            halo=True)
     c.text(f(*place(2030.0, 1 - Q)), "Sirius B", pos="below", gap=4, size="footnotesize", color="series1",
            halo=True)

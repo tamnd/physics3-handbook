@@ -10,6 +10,11 @@ title: Summary
 - Luminosity classes. At one spectral class a giant has thinner gas and narrower lines than a dwarf. The classes I to V of Morgan, Keenan and Kellman read the size of a star from its lines. The Sun is G2 V and Betelgeuse M2 Ib (@fig:hrd-luminosity-classes).
 - The HR diagram. Luminosity against temperature, with the temperature growing to the left (@fig:hrd-russell, @fig:hrd-gaia-100pc). Within $\qty{100}{pc}$, about 94 percent of the stars lie on the main sequence. Some 5 to 6 percent are white dwarfs at the lower left, and fewer than 1 percent are giants at the upper right. The stars near the Sun are mostly cool M dwarfs; the bright stars of the sky are mostly rare, luminous ones seen from far away.
 - Radii. From $L = 4\pi R^2 \sigma T_\mathrm{eff}^4$, $R/R_\odot = \sqrt{L/L_\odot}\,(T_\odot/T_\mathrm{eff})^2$ (@eq:hrd-radius). The stars of one radius lie on a straight line of slope 4 in $\log L$ against $\log T_\mathrm{eff}$ (@fig:hrd-radius-lines). Betelgeuse has about $800\,R_\odot$, some $\qty{3.8}{au}$ (@ex:hrd-betelgeuse-radius), and Sirius B $0.0081\,R_\odot$, a little smaller than the Earth (@ex:hrd-sirius-b-radius, @fig:hrd-to-scale).
+- Weighing stars. Mass shows only through gravity, so we weigh stars in binaries. The two stars orbit their barycentre, the heavier on the smaller ellipse (@eq:hrd-orbit-ratio), and the third law gives the total mass (@eq:hrd-third-law). Sirius A has $2.06\,M_\odot$ and Sirius B, a white dwarf, $1.02\,M_\odot$ (@ex:hrd-sirius-mass).
+- Spectroscopic and eclipsing binaries. Two velocity curves give the ratio of the masses, $K_2/K_1$, and their sum times $\sin^3 i$ (@eq:hrd-sb-mass, @fig:hrd-velocity-curves). An eclipse shows that $i$ is near $\qty{90}{°}$, and the durations of its dips give the two radii (@eq:hrd-eclipse-radii, @fig:hrd-light-curve). Torres and others list 190 stars weighed in this way to about 1 percent.
+- Mass and luminosity. On the main sequence $L/L_\odot = (M/M_\odot)^a$ (@eq:hrd-mass-luminosity). The stars of the list give $a = 3.86$ (@fig:hrd-mass-luminosity), with a slope that falls from about 4.2 for light stars to 3.2 for heavy ones. The main sequence is a sequence of mass, from $0.08\,M_\odot$ to about $150\,M_\odot$ (@fig:hrd-ms-mass).
+- Lifetimes. The fuel goes as $M$ and is spent at the rate $L$, so $t_\mathrm{MS} \propto M^{-2.5}$, about ten billion years for the Sun (@eq:hrd-lifetime, @fig:hrd-lifetime). A star of $2\,M_\odot$ lives 1.8 billion years, and one of $0.5\,M_\odot$ 57 billion years, longer than the age of the Universe (@ex:hrd-lifetimes).
+- Clusters. The stars of a cluster share one age and one distance. Its main sequence ends at the turn-off, where the stars whose lifetime equals the age are leaving it (@eq:hrd-turn-off-mass, @fig:hrd-clusters). The turn-off of M67 gives an age of about 3.4 billion years (@ex:hrd-cluster-age).
 
 | Quantity | Symbol | Formula | Unit |
 | --- | --- | --- | --- |
@@ -18,6 +23,13 @@ title: Summary
 | bolometric correction | $BC_V$ | $M_\mathrm{bol} - M_V$ | mag |
 | Boltzmann factor of a level | | $e^{-\Delta E / k_\mathrm{B} T}$ | 1 |
 | radius from luminosity and temperature | $R/R_\odot$ | $\sqrt{L/L_\odot}\,(T_\odot/T_\mathrm{eff})^2$ | 1 |
+| total mass of a visual binary | $(m_1 + m_2)/M_\odot$ | $(a/\qty{1}{au})^3/(P/\qty{1}{yr})^2$ | 1 |
+| ratio of the masses | $m_1/m_2$ | $K_2/K_1$ | 1 |
+| masses of a spectroscopic binary | $(m_1 + m_2) \sin^3 i$ | $P\,(K_1 + K_2)^3/(2\pi G)$ | kg |
+| radii from an eclipse | $R_\mathrm{L}$, $R_\mathrm{S}$ | $(v/4)\,(t_{14} \pm t_{23})$ | m |
+| mass-luminosity relation | $L/L_\odot$ | $(M/M_\odot)^a$ | 1 |
+| main-sequence lifetime | $t_\mathrm{MS}$ | $\qty{1.0e10}{yr} \times (M/M_\odot)^{-2.5}$ | yr |
+| mass at the turn-off | $M_\mathrm{to}/M_\odot$ | $(t/\qty{1.0e10}{yr})^{-0.4}$ | 1 |
 
 ## Symbols
 
@@ -32,3 +44,15 @@ title: Summary
 | $A_V$ | the dimming by dust in the band $V$, in magnitudes | @sec:hrd-colour-temperature |
 | $\Delta E$ | the energy of a level above the ground state | @sec:hrd-spectral-classes |
 | $T_\odot$ | the effective temperature of the Sun | @sec:hrd-the-diagram |
+| $m_1$, $m_2$ | the masses of the two stars of a binary | @sec:hrd-binary-masses |
+| $a_1$, $a_2$ | the semi-major axes of the orbits of the two stars around their barycentre | @sec:hrd-binary-masses |
+| $a$ | the semi-major axis of the orbit of one star around the other | @sec:hrd-binary-masses |
+| $P$ | the period of a binary | @sec:hrd-binary-masses |
+| $i$ | the inclination of an orbit to the plane of the sky | @sec:hrd-binary-masses |
+| $K_1$, $K_2$ | the half swings of the two velocity curves of a binary | @sec:hrd-binary-masses |
+| $R_\mathrm{L}$, $R_\mathrm{S}$ | the radii of the larger and the smaller star of an eclipsing binary | @sec:hrd-binary-masses |
+| $t_{14}$, $t_{23}$ | the times from the first to the fourth and from the second to the third contact of an eclipse | @sec:hrd-binary-masses |
+| $M$ | the mass of a star | @sec:hrd-mass-luminosity |
+| $a$ | the exponent of the mass-luminosity relation | @sec:hrd-mass-luminosity |
+| $t_\mathrm{MS}$ | the main-sequence lifetime of a star | @sec:hrd-lifetimes |
+| $M_\mathrm{to}$ | the mass of the stars at the turn-off of a cluster | @sec:hrd-lifetimes |

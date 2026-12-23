@@ -47,27 +47,28 @@ ALT = ("Top: two sine curves of radial velocity in kilometres per second against
 
 @figure("a1-08-velocity-curves", size=(5.3, 3.6), aspect="auto", alt=ALT)
 def velocity_curves(c):
-    f = ph.Frame(c, (0.0, 2 * P), (-130.0, 130.0), box=(0.0, 2.1, 4.6, 3.9))
-    f.axes("t", "v_r", "d", "km/s", xticks=[0, 2, 4, 6, 8, 10], yticks=[-100, 0, 100], grid=False, over=(0.2, 0.15))
+    f = ph.Frame(c, (0.0, 2 * P), (-130.0, 170.0), box=(0.0, 2.1, 4.6, 3.9))
+    f.axes("t", r"v_\mathrm{r}", "d", "km/s", xticks=[0, 2, 4, 6, 8, 10],
+           yticks=[-100, 0, 100], grid=False, over=(0.2, 0.15))
     c.path([f(0, 0), f(2 * P, 0)], color="muted", width=style.CONSTR)
     f.curve(v1, color="series1", width=style.CURVE)
     f.curve(v2, color="series2", width=style.CURVE, dash="dashed")
-    c.text(f(1.25, K1), "star 1", pos="above right", gap=3, size="footnotesize", color="series1", halo=True)
-    c.text(f(3.75, K2), "star 2", pos="above right", gap=3, size="footnotesize", color="series2", halo=True)
+    c.text(f(6.25, K1), "star 1", pos="above right", gap=3, size="footnotesize", color="series1", halo=True)
+    c.text(f(8.75, K2), "star 2", pos="above right", gap=3, size="footnotesize", color="series2", halo=True)
     for name, x in MOMENTS:
-        c.path([f(x, -130), f(x, 130)], color="muted", width=style.CTRL, dash="dashed")
-        c.label(f(x, 130), name, pos="above", gap=2, size="footnotesize")
+        c.path([f(x, -130), f(x, 125)], color="muted", width=style.CTRL, dash="dashed")
+        c.label(f(x, 125), name, pos="above", gap=2, size="footnotesize")
     lo, hi = t.H_ALPHA - 0.5, t.H_ALPHA + 0.5
     for k, (name, x) in enumerate(MOMENTS):
         x0 = k * 1.2
-        g = ph.Frame(c, (lo, hi), (0.45, 1.05), box=(x0, 0.0, x0 + 0.95, 1.2))
+        g = ph.Frame(c, (lo, hi), (0.3, 1.05), box=(x0, 0.0, x0 + 0.95, 1.2))
         lams = np.linspace(lo, hi, 301)
         c.path(g.pts(lams, [flux(l, x) for l in lams]), color="ink", width=style.VECTOR)
-        c.path([g(lo, 0.45), g(hi, 0.45)], color="ink", width=style.AXIS)
-        c.path([g(t.H_ALPHA, 0.45), g(t.H_ALPHA, 1.05)], color="muted", width=style.CTRL, dash="dashed")
+        c.path([g(lo, 0.3), g(hi, 0.3)], color="ink", width=style.AXIS)
+        c.path([g(t.H_ALPHA, 0.3), g(t.H_ALPHA, 1.05)], color="muted", width=style.CTRL, dash="dashed")
         for lam in (t.H_ALPHA - 0.4, t.H_ALPHA, t.H_ALPHA + 0.4):
-            c.tick(g(lam, 0.45), (0, 1))
-        c.label(g(t.H_ALPHA - 0.4, 0.45), "655.9", pos="below", gap=2.6, size="footnotesize", tick=True)
-        c.label(g(t.H_ALPHA + 0.4, 0.45), "656.7", pos="below", gap=2.6, size="footnotesize", tick=True)
+            c.tick(g(lam, 0.3), (0, 1))
+        c.label(g(t.H_ALPHA - 0.4, 0.3), "655.9", pos="below", gap=2.6, size="footnotesize", tick=True)
+        c.label(g(t.H_ALPHA + 0.4, 0.3), "656.7", pos="below", gap=2.6, size="footnotesize", tick=True)
         c.label(g(lo, 1.05), name, pos="right", gap=1, size="footnotesize")
     c.label((4.8, 0.0), r"\lambda\;(\mathrm{nm})", pos="right", gap=2)
