@@ -547,13 +547,16 @@
 - id: limiting-case
   term:
     en: limiting case
+    vi: trường hợp giới hạn
   forms:
     en: [limiting cases]
+    vi: [các trường hợp giới hạn]
   home: S14/13-laws-at-work/01-nla-method
   prerequisites: []
 - id: connected-bodies
   term:
     en: connected bodies
+    vi: hệ vật liên kết
   home: S14/13-laws-at-work/02-nla-connected
   prerequisites: [newtons-second-law-s14, tension-s14]
 - id: atwood-machine

@@ -17,7 +17,7 @@ Estimate: the friction and the part of the weight along the board both grow with
 
 *The body and the forces.* The two books move together, so take them as one body. Three forces act on it, as @fig:nla-ms-slope (a) shows. They are its weight $mg$ down, the normal force $F_N$ of the board, and the static friction $F_{f,s}$ up the board. Take one axis along the board and one at right angles to it.
 
-*The second law.* Just before the slip the stack is at rest, so the forces along each axis balance (@sec:frc-slope-parts):
+*The second law.* At the moment before the slip the stack is at rest, so the forces along each axis balance (@sec:frc-slope-parts):
 $$ F_N = m g \,\frac{d}{L} , \qquad F_{f,s} = m g \,\frac{h}{L} . $$ {#eq:nla-ms-board}
 
 *The condition.* At the slip the friction reaches its largest value, $\mu_s F_N$ (@eq:frc-static). Put this into the second part of @eq:nla-ms-board: $\mu_s m g d / L = m g h / L$. The mass and $g$ cancel, and $h/d = \mu_s$, as @eq:frc-slip says for one book. So the stack slips at $h/d = 0.35 \pm 0.02$.

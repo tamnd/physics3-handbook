@@ -108,6 +108,15 @@ entries:
     vi: máy Atwood
     home: S14
     source: university textbooks
+  - en: connected bodies
+    vi: hệ vật liên kết
+    home: S14
+    source: university textbooks
+    note: bodies joined by a string, a bar or a contact that move with the same acceleration
+  - en: limiting case
+    vi: trường hợp giới hạn
+    home: S14
+    source: university textbooks
   # F1, units and dimensions
   - en: dimension
     vi: thứ nguyên

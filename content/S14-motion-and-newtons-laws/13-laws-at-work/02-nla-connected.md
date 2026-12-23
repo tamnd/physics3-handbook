@@ -2,7 +2,7 @@
 title: Bodies that move together
 ---
 
-A toy train, a car with a trailer and two bottles on one string have one thing in common: a link between the bodies makes them move together. This section shows how to treat such bodies with the method of @sec:nla-method, one body at a time or all of them as one.
+A toy train, a car with a trailer and two bottles on one string have one thing in common. A link between the bodies makes them move together. This section shows how to treat such bodies with the method of @sec:nla-method, one body at a time or all of them as one.
 
 ## One system or several
 

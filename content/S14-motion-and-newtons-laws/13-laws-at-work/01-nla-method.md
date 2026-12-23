@@ -2,7 +2,7 @@
 title: A method for any problem
 ---
 
-A bucket on a rope, a train of toy carts and two bottles over a rod look like three new problems. Under the surface they are one problem: some bodies, the forces on each, and the second law for each body. This section turns the five steps of @sec:snd-method into one method for any number of bodies, and it gives two ways to test an answer before you trust it.
+A bucket on a rope, a train of toy carts and two bottles over a rod look like three new problems. Under the surface they are one problem: some bodies, the forces on each, and the second law for each body. This section turns the five steps of @sec:snd-method into one method for any number of bodies. It also gives two ways to test an answer before you trust it.
 
 ## Seven steps
 
