@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/solutions.md
-source_hash: "d00f1905"
+source_hash: "3c681f39"
 translator: agent
 reviewed_by: ""
 ---
@@ -40,6 +40,24 @@ reviewed_by: ""
 2. Điều kiện thông lượng: nhiệt không đi qua lớp xốp, nên ở đó $\partial T/\partial x = 0$.
 3. Vô số. Các thông lượng cân bằng, nên trạng thái dừng tồn tại, nhưng có thể cộng thêm vào nó một hằng số bất kì.
 4. $k/h = \qty{0.72}{W/(m.K)}/\qty{8}{W/(m^2 K)} = \qty{0.090}{m} = \qty{9.0}{cm}$.
+:::
+
+::: answer chk:pde-spreading
+1. Độ rộng tăng theo $\sqrt{t}$, nên thời gian gấp bốn cho độ rộng gấp đôi, \qty{3.3941}{mm}. Diện tích giữ nguyên, nên đỉnh giảm còn một nửa.
+2. $d = \sqrt{2D/\omega} = \sqrt{2\times\qty{5e-7}{m^2/s}/\qty{1.99102e-7}{s^{-1}}} = \qty{2.2411}{m}$.
+3. $e^{-z/d} = 1/3$ cho $z = d\ln 3 = \qty{3.2958}{m}$. Độ trễ là $\ln 3 = 1{,}0986$ radian, tức \qty{63.864}{d}.
+:::
+
+::: answer chk:pde-grids
+1. $(1{,}1^3 - 2 + 0{,}9^3)/0{,}01 = (1{,}331 - 2 + 0{,}729)/0{,}01 = 6$, đúng bằng $u''(1)$. Số hạng sai số có $u'''' = 0$.
+2. Trung bình của bốn điểm lân cận, $(20 + 20 + 20 + 60)/4 = \qty{30}{°C}$.
+3. $h^2/(2D) = (\qty{1e-3}{m})^2/(2\times\qty{1.16e-4}{m^2/s}) = \qty{4.3103e-3}{s}$, khoảng \qty{4.3}{ms}.
+:::
+
+::: answer chk:pde-dye-lab
+1. Hàm Gauss có $\ln A = \ln A_\mathrm{p} - z^2/(2\sigma^2)$, một đường thẳng theo $z^2$ với hệ số góc $-1/(2\sigma^2)$.
+2. Thời gian thật ngắn hơn hai giờ, nên $\sigma^2$ nằm dưới đường thẳng $2D\times\qty{2}{h} = \qty{2.860}{mm^2/h}\times\qty{2}{h} = \qty{5.72}{mm^2}$, khoảng \qty{4}{\%} của \qty{138}{mm^2} ở đó.
+3. Nhìn ngang qua cốc, thành tròn đóng vai một thấu kính và kéo giãn ảnh theo chiều ngang. Dọc đường thẳng đứng qua tâm, thành cốc thẳng, nên thước và đám màu có cùng tỉ lệ.
 :::
 
 ## Bài tập
@@ -252,4 +270,141 @@ Ngược thời gian, mode $\sin(n\pi x/L)$ tăng theo $e^{n^2\pi^2 s}$. Đặt 
 (b) $t = sL^2/D = 0{,}0070697 \times (\qty{0.02}{m})^2/(\qty{5e-10}{m^2/s}) = \qty{5655.8}{s} = \qty{1.5710}{h}$.
 
 (c) Lùi một giờ, tại $s = 0{,}0045$, gợn sóng đã bằng \qty{8.1}{\%} chỗ lồi, gấp 81 lần tỉ lệ hiện nay. Mọi nhiễu \qty{0.1}{\%} ở $n = 10$ cũng sẽ như vậy, và các gợn mịn hơn còn tăng nhanh hơn nữa. Dữ liệu hiện nay không thể xác định phân bố của hai giờ trước, và đó chính là ý nghĩa của bài toán không đặt chỉnh.
+:::
+
+::: answer exr:pde-daily-wave
+(a) $d = \qty{0.24092}{m}$ theo biên độ và \qty{0.23873}{m} theo độ trễ, nên $D = \qty{2.110e-6}{m^2/s}$ và \qty{2.072e-6}{m^2/s}. (b) $d = \qty{0.05440}{m}$ và \qty{0.06366}{m}, nên $D = \qty{1.076e-7}{m^2/s}$ và \qty{1.474e-7}{m^2/s}. (c) $\qty{4.2}{m}/\sqrt{365{,}25} = \qty{0.21976}{m}$. Lớp từ \qty{10}{cm} tới \qty{20}{cm} phù hợp với nó; lớp trên cùng dẫn nhiệt kém hơn nhiều.
+:::
+
+::: solution exr:pde-daily-wave
+Sóng theo ngày có $\omega = 2\pi/\qty{86400}{s} = \qty{7.2722e-5}{s^{-1}}$. Giữa hai độ sâu cách nhau $\Delta z$, @eq:pde-thermal-wave cho tỉ số biên độ $e^{\Delta z/d}$ và độ trễ $\Delta z/d$ radian, trong đó một giờ là $2\pi/24 = 0{,}26180$ radian.
+
+(a) Từ \qty{10}{cm} tới \qty{20}{cm} biên độ giảm $1{,}045/0{,}69$ lần, nên $d = \qty{0.10}{m}/\ln(1{,}5145) = \qty{0.10}{m}/0{,}41508 = \qty{0.24092}{m}$. Độ trễ là \qty{1.6}{h}, tức $0{,}41888$ radian, nên $d = \qty{0.10}{m}/0{,}41888 = \qty{0.23873}{m}$. Hai giá trị khớp nhau tới \qty{1}{\%}. Khi đó $D = \omega d^2/2 = \qty{2.110e-6}{m^2/s}$ và \qty{2.072e-6}{m^2/s}.
+
+(b) Từ \qty{5}{cm} tới \qty{10}{cm} biên độ giảm $2{,}62/1{,}045$ lần, nên $d = \qty{0.05}{m}/0{,}91916 = \qty{0.05440}{m}$. Độ trễ \qty{3.0}{h} là $0{,}78540$ radian, nên $d = \qty{0.05}{m}/0{,}78540 = \qty{0.06366}{m}$. Khi đó $D = \qty{1.076e-7}{m^2/s}$ và \qty{1.474e-7}{m^2/s}, nhỏ hơn quá mười lần, và hai giá trị chênh nhau \qty{37}{\%}.
+
+(c) Độ sâu thấm nhiệt tỉ lệ với $1/\sqrt{\omega}$, nên $d$ theo năm dự đoán $\qty{4.2}{m}/\sqrt{365{,}25} = \qty{0.21976}{m}$ cho sóng theo ngày. Lớp từ \qty{10}{cm} tới \qty{20}{cm} cho các giá trị lớn hơn nó khoảng \qty{9}{\%}. Vài centimét trên cùng khô đi vào mùa hè, và đất khô đầy không khí dẫn nhiệt kém, nên $D$ ở đó nhỏ. Mặt trời cũng chỉ đốt nóng bề mặt trong một phần của ngày, nên sóng gần mặt đất không phải là một hàm cosin thuần.
+:::
+
+::: answer exr:pde-point-release
+(b) $t^* = \qty{43.103}{s}$. (c) Lúc \qty{1}{ms} tỉ số là $e^{-21552}$, khoảng $10^{-9360}$; lúc \qty{1}{s} nó là $4{,}367\times10^{-10}$. Nhiệt tới \qty{10}{cm} ngay lập tức chỉ trên giấy.
+:::
+
+::: solution exr:pde-point-release
+(a) Tại một $x$ cố định, viết $\ln G = -\tfrac{1}{2}\ln(4\pi Dt) - x^2/(4Dt)$. Đạo hàm của nó theo $t$ là $-1/(2t) + x^2/(4Dt^2)$, bằng không tại $t^* = x^2/(2D)$. Trước thời điểm đó hàm mũ tăng, và sau đó thừa số $1/\sqrt{t}$ thắng.
+
+(b) $t^* = (\qty{0.10}{m})^2/(2\times\qty{1.16e-4}{m^2/s}) = \qty{43.103}{s}$.
+
+(c) Ở cùng một thời điểm, tỉ số của $G$ tại $x$ với $G$ ở tâm là $e^{-x^2/(4Dt)}$. Lúc \qty{1}{ms} số mũ là $(\qty{0.10}{m})^2/(4\times\qty{1.16e-4}{m^2/s}\times\qty{1e-3}{s}) = 21552$, nên tỉ số là $10^{-9360}$. Lúc \qty{1}{s} số mũ là $21{,}552$ và tỉ số là $4{,}367\times10^{-10}$. Không nhiệt kế nào thấy được một phần $10^{9}$ nhiệt ở tâm, nên trong thực tế nhiệt đến sau vài chục giây.
+:::
+
+::: answer exr:pde-cold-snap
+(b) \qty{0.19826}{m}, \qty{0.52454}{m} và \qty{1.04909}{m}. (c) \qty{25.441}{d}. (d) Độ sâu của một nhiệt độ cố định tăng theo $\sqrt{t}$.
+:::
+
+::: solution exr:pde-cold-snap
+(a) Tại $z = 0$ hàm sai số bằng $0$, nên $T = \qty{-5}{°C}$ ở bề mặt với mọi $t > 0$. Khi $t \to 0$ tại một $z > 0$ cố định, đối số của nó tiến tới vô cùng và $\mathrm{erf} \to 1$, nên $T \to \qty{5}{°C}$, giá trị lúc đầu. Hàm sai số của $z/(2\sqrt{Dt})$ là một tổng các nhân theo @eq:pde-superposition, như với dải ở @sec:pde-spreading, nên $T$ là nghiệm của phương trình nhiệt.
+
+(b) $T = 0$ đòi hỏi $\mathrm{erf}\bigl(z/(2\sqrt{Dt})\bigr) = 0{,}5$, nên $z = 2\times0{,}476936\sqrt{Dt} = 0{,}953873\sqrt{Dt}$. Một ngày là \qty{86400}{s}, nên $\sqrt{Dt} = \qty{0.20785}{m}$ và $z = \qty{0.19826}{m}$. Một tuần cho \qty{0.52454}{m}, và bốn tuần cho \qty{1.04909}{m}.
+
+(c) $t = (\qty{1}{m}/0{,}953873)^2/D = \qty{2.1981e6}{s} = \qty{25.441}{d}$.
+
+(d) Độ sâu chỉ xuất hiện qua $z/\sqrt{Dt}$, nên mỗi nhiệt độ nằm ở một độ sâu tăng theo $\sqrt{t}$. Độ sâu gấp đôi cần thời gian gấp bốn, như mọi sự lan rộng do khuếch tán.
+:::
+
+::: answer exr:pde-pipe-depth
+(a) $z = \pi d/2 = \qty{6.5973}{m}$, nơi biên độ là \qty{2.349}{K}. (b) \qty{3.994}{°C}, vào ngày 38 của năm sau, đầu tháng Hai. (c) Trong mô hình thì có, với \qty{4}{K} dư ra. Mô hình bỏ qua các đợt rét, tuyết, và lớp trên cùng khô hoặc đóng băng.
+:::
+
+::: solution exr:pde-pipe-depth
+(a) Ba tháng là một phần tư chu kì, độ trễ $\pi/2$ radian. Với $z/d = \pi/2$, $z = \pi\times\qty{4.2}{m}/2 = \qty{6.5973}{m}$. Biên độ ở đó là $\qty{11.3}{K}\times e^{-\pi/2} = \qty{11.3}{K}\times0{,}20788 = \qty{2.349}{K}$.
+
+(b) Ở \qty{1}{m} biên độ là $\qty{11.3}{K}\times e^{-1/4{,}2} = \qty{11.3}{K}\times0{,}78813 = \qty{8.906}{K}$, nên nhiệt độ thấp nhất là $\qty{12.9}{°C} - \qty{8.906}{K} = \qty{3.994}{°C}$. Cực tiểu ở bề mặt đến nửa năm sau ngày 207, vào ngày $207 + 182{,}625 - 365{,}25 = 24{,}375$ của năm sau. Độ trễ ở \qty{1}{m} là $(1/4{,}2)\times\qty{58.131}{d} = \qty{13.841}{d}$, nên cực tiểu đến vào ngày 38,216, đầu tháng Hai.
+
+(c) Mô hình giữ ống cao hơn điểm đóng băng \qty{4}{K}. Đất thật còn theo cả thời tiết. Hai tuần giá rét đậm đưa một đợt rét xuống, chồng lên sóng theo năm, như ở @exr:pde-cold-snap. Tuyết cách nhiệt, và lớp trên cùng đóng băng làm $D$ thay đổi.
+:::
+
+::: answer exr:pde-quadratic-exact
+(a) $2a$. (b) $6x$, chính xác. (c) $2h^2$ so với $u'' = 0$; số hạng sai số cho $\tfrac{1}{12}h^2\times24 = 2h^2$, toàn bộ sai số.
+:::
+
+::: solution exr:pde-quadratic-exact
+(a) $u(x + h) + u(x - h) - 2u(x) = a\bigl((x + h)^2 + (x - h)^2 - 2x^2\bigr) + b\,(h - h) = 2ah^2$, nên sai phân bậc hai bằng $2a = u''$ với mọi $h$.
+
+(b) Với $u = x^3$, $(x + h)^3 + (x - h)^3 - 2x^3 = 6xh^2$, vì các luỹ thừa lẻ của $h$ triệt tiêu. Sai phân bậc hai là $6x = u''$. Hàm bậc ba có $u'''' = 0$, nên số hạng sai số của @eq:pde-second-difference bằng không.
+
+(c) Với $u = x^4$ tại $x = 0$, $(h^4 + h^4 - 0)/h^2 = 2h^2$, trong khi $u''(0) = 0$. Với $u'''' = 24$, số hạng $\tfrac{1}{12}h^2u''''$ bằng $2h^2$. Các số hạng tiếp theo của chuỗi chứa đạo hàm bậc cao hơn, bằng không với $x^4$, nên số hạng này là toàn bộ sai số.
+:::
+
+::: answer exr:pde-jacobi-hand
+(a) Sau một lượt quét hàng trên là $25, 25, 25$ và phần còn lại là $0$. Sau hai lượt hàng trên là $31{,}25, 37{,}5, 31{,}25$, hàng giữa mỗi điểm $6{,}25$ và hàng dưới $0$. (b) $a = \qty{42.857}{°C}$, $b = \qty{52.679}{°C}$, $c = \qty{18.75}{°C}$, $d = \qty{25}{°C}$, $e = \qty{7.143}{°C}$ và $f = \qty{9.821}{°C}$. (c) Bốn bản quay cộng lại thành một tấm có mọi cạnh ở \qty{100}{°C}.
+:::
+
+::: solution exr:pde-jacobi-hand
+(a) Một lượt quét thay mỗi giá trị bên trong bằng trung bình của bốn điểm lân cận cũ. Ở lượt đầu chỉ hàng trên có điểm lân cận ở \qty{100}{°C}, nên nó thành $100/4 = 25$. Ở lượt thứ hai, $a = (100 + 0 + 25 + 0)/4 = 31{,}25$ và $b = (100 + 25 + 25 + 0)/4 = 37{,}5$. Ở hàng giữa mỗi điểm thấy một giá trị $25$ phía trên, nên $c = d = 6{,}25$, còn hàng dưới vẫn ở $0$.
+
+(b) Quy tắc năm điểm tại mỗi loại điểm cho
+$$ 4a = 100 + b + c , \quad 4b = 100 + 2a + d , \quad 4c = a + d + e , $$
+$$ 4d = b + 2c + f , \quad 4e = c + f , \quad 4f = d + 2e . $$
+Khử lần lượt cho $a = 300/7 = 42{,}857$, $b = 52{,}679$, $c = 18{,}75$, $d = 25$, $e = 50/7 = 7{,}143$ và $f = 9{,}821$, tất cả theo \unit{°C}. Mỗi giá trị là trung bình của các điểm lân cận: với $d$, $(52{,}679 + 18{,}75 + 18{,}75 + 9{,}821)/4 = 25$.
+
+(c) Quay tấm một góc vuông ba lần và cộng bốn bài toán, như ở @sec:pde-grids. Tổng có mọi cạnh ở \qty{100}{°C}, nên nó bằng \qty{100}{°C} ở mọi nơi. Tâm là cùng một điểm trong cả bốn bài, nên mỗi bài cho một phần tư, \qty{25}{°C}.
+:::
+
+::: answer exr:pde-halve-cost
+(a) Với \qty{1}{mm}: \qty{0.125}{s}, 800 bước và 99 điểm. Với \qty{0.5}{mm}: \qty{0.03125}{s}, 3200 bước và 199 điểm. (b) Công sức tăng $8{,}04$ lần, khoảng 8, và sai số giảm 4 lần. (c) 16 với tấm phẳng và 32 với khối.
+:::
+
+::: solution exr:pde-halve-cost
+(a) Theo @eq:pde-stability, bước lớn nhất là $h^2/(2D)$. Với $h = \qty{1}{mm}$ nó là $(\qty{1e-3}{m})^2/(\qty{8e-6}{m^2/s}) = \qty{0.125}{s}$, nên \qty{100}{s} cần 800 bước trên 99 điểm bên trong của thanh. Với $h = \qty{0.5}{mm}$ bước chỉ còn một phần tư, \qty{0.03125}{s}, và lần chạy cần 3200 bước trên 199 điểm.
+
+(b) Công sức là số lần cập nhật, $99\times800 = 79200$ so với $199\times3200 = 636800$, gấp $8{,}04$ lần. Sai số của sai phân bậc hai tỉ lệ với $h^2$, nên nó giảm 4 lần. Mỗi lần giảm một nửa, độ chính xác tăng 4 lần với công sức gấp 8.
+
+(c) Trên tấm phẳng, số điểm tăng 4 lần và số bước tăng 4 lần, tức gấp 16. Trong một khối, số điểm tăng 8 lần, tức gấp 32. Chính chi phí này khiến người ta dùng các phương pháp ổn định với mọi bước, như phương pháp của Crank và Nicolson, trên lưới mịn.
+:::
+
+::: hint exr:pde-stability-2d
+Với hình bàn cờ, mỗi điểm trong bốn điểm lân cận của P có giá trị $-u_\mathrm{P}$, nên biểu thức trong ngoặc bằng $-8u_\mathrm{P}$.
+:::
+
+::: answer exr:pde-stability-2d
+(a) $g = 1 - 8r$. (b) $|g| \le 1$ đòi hỏi $r \le 1/4$. (c) $\Delta t_\mathrm{max} = h^2/(4D) = \qty{1.7483}{s}$, bằng nửa bước của thanh ở @ex:pde-grid-step.
+:::
+
+::: solution exr:pde-stability-2d
+(a) Với $u_{ij} = (-1)^{i+j}$, mỗi điểm lân cận của P khác P một đơn vị ở $i$ hoặc ở $j$, nên có dấu ngược lại. Biểu thức trong ngoặc là $-4u_\mathrm{P} - 4u_\mathrm{P} = -8u_\mathrm{P}$, và một bước cho $u_\mathrm{P}^{n+1} = (1 - 8r)\,u_\mathrm{P}^n$. Hình bàn cờ giữ nguyên dạng và được nhân với $g = 1 - 8r$.
+
+(b) Lần chạy chỉ bị chặn nếu $|1 - 8r| \le 1$, tức là $0 \le r \le 1/4$. Mọi dạng khác trên lưới có thừa số nằm giữa thừa số này và $1$, như trong một chiều, nên hình bàn cờ đặt giới hạn. Trong một chiều hình răng cưa cho $1 - 4r$ và giới hạn $1/2$. Mỗi chiều thêm vào cho thêm hai điểm lân cận, nên một khối chỉ cho phép $r \le 1/6$.
+
+(c) $\Delta t_\mathrm{max} = h^2/(4D) = (\qty{1e-3}{m})^2/(4\times\qty{1.43e-7}{m^2/s}) = \qty{1.7483}{s}$. Thanh ở @ex:pde-grid-step cho phép \qty{3.4965}{s}, gấp đôi.
+:::
+
+::: answer exr:pde-wave-cfl
+(a) $c = 2Lf = \qty{427.20}{m/s}$. (b) $h = \qty{6.48}{mm}$ và $\Delta t_\mathrm{max} = \qty{1.51685e-5}{s}$, nên mỗi giây cần 65926 bước. (c) 200 bước. (d) Bước của sóng giảm một nửa; bước của nhiệt giảm 4 lần.
+:::
+
+::: solution exr:pde-wave-cfl
+(a) Mode cơ bản có bước sóng $2L$, nên $c = 2Lf = 2\times\qty{0.648}{m}\times\qty{329.63}{Hz} = \qty{427.20}{m/s}$.
+
+(b) $h = \qty{0.648}{m}/100 = \qty{6.48}{mm}$, và $c\,\Delta t \le h$ cho $\Delta t \le \qty{6.48e-3}{m}/\qty{427.20}{m/s} = \qty{1.51685e-5}{s}$. Một giây âm thanh cần 65926 bước.
+
+(c) Chu kì là $1/f = 2L/c = \qty{3.0337e-3}{s}$. Tính theo bước, nó là $(2L/c)/(h/c) = 2L/h = 200$, thời gian để sóng đi qua 100 ô rồi quay lại.
+
+(d) Giới hạn của sóng là $\Delta t \le h/c$, nên giảm $h$ một nửa thì bước giảm một nửa và số bước gấp đôi. Giới hạn của nhiệt là $\Delta t \le h^2/(2D)$, giảm 4 lần. Lưới mịn tốn kém với khuếch tán hơn với sóng, vì khuếch tán qua một ô nhỏ diễn ra nhanh.
+:::
+
+::: hint exr:pde-lab-edge
+Viết $s = \sigma^2$ và $r_\mathrm{e}^2 = 2s\ln(\sigma_*^2/s)$. Cho đạo hàm theo $s$ bằng không.
+:::
+
+::: answer exr:pde-lab-edge
+(a) $\sigma = \sigma_*/\sqrt{e} = \qty{18.196}{mm}$, và $r_\mathrm{e} = \sigma_*\sqrt{2/e} = \qty{25.733}{mm}$. (b) Lúc $t = \qty{115.37}{h}$, khoảng \qty{4.8}{d}. (c) Khi $\sigma = \sigma_*$, lúc \qty{314.3}{h}, khoảng \qty{13.1}{d}.
+:::
+
+::: solution exr:pde-lab-edge
+(a) Đạo hàm của $2s\ln(\sigma_*^2/s)$ theo $s$ là $2\ln(\sigma_*^2/s) - 2$, bằng không tại $s = \sigma_*^2/e$. Ở đó $\sigma = \qty{30}{mm}/\sqrt{e} = \qty{18.196}{mm}$, và $r_\mathrm{e}^2 = 2\sigma_*^2/e$, nên $r_\mathrm{e} = \qty{30}{mm}\times\sqrt{2/e} = \qty{25.733}{mm}$.
+
+(b) $\sigma^2 = \qty{900}{mm^2}/e = \qty{331.09}{mm^2}$ đạt được lúc $t = (331{,}09 - 1{,}14)/2{,}860 = \qty{115.37}{h}$, khoảng \qty{4.8}{d}. Đó là chỗ đổi chiều mà bài thực hành thấy sau khoảng năm ngày.
+
+(c) Mép ở $r_\mathrm{e} = 0$ khi $\sigma = \sigma_*$: chính đỉnh đã giảm xuống mức nhạt. Điều đó xảy ra lúc $t = (900 - 1{,}14)/2{,}860 = \qty{314.3}{h}$, khoảng \qty{13.1}{d}. Thuốc nhuộm vẫn còn cả trong cốc, nhưng quá loãng để nhìn thấy, nên đám màu như biến mất. Độ rộng từ phép khớp phân bố không có giới hạn ấy, chừng nào camera còn đọc được độ hấp thụ.
 :::

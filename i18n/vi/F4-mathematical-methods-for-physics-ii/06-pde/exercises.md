@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/exercises.md
-source_hash: "de42dc7e"
+source_hash: "1a489398"
 translator: agent
 reviewed_by: ""
 ---
@@ -98,4 +98,62 @@ Tấm nhôm \qty{10}{cm} nhân \qty{10}{cm}, dày \qty{2}{mm}, có hai mặt cá
 
 ::: exercise exr:pde-backward-ripple {level=3 kind=computation}
 Phân bố chất màu trong gel, trên $0 \le x \le L$ với hai đầu giữ ở không, đo được là $\sin(\pi x/L) + 0{,}001\sin(10\pi x/L)$. Đó là một chỗ lồi trơn với gợn sóng \qty{0.1}{\%}. (a) Cho phương trình khuếch tán chạy ngược thời gian. Tại $s = Dt/L^2$ nào thì gợn sóng lớn bằng mode chính? (b) Với $L = \qty{2}{cm}$ và $D = \qty{5e-10}{m^2/s}$, thời điểm đó cách đây bao nhiêu giờ? (c) Điều này nói gì về việc tìm phân bố của một giờ trước từ phép đo phân bố hiện nay?
+:::
+
+## Sự lan rộng và sóng nhiệt
+
+::: exercise exr:pde-daily-wave {level=2 kind=data}
+Cũng trạm ấy còn ghi được sóng theo ngày. @fig:pde-exr-daily cho thấy mùa hè năm 2024 ở Lincoln, từ 1 tháng 6 tới 31 tháng 8, đã trừ đi trung bình của từng ngày. Khớp một hàm cosin theo ngày cho các biên độ \qty{2.62}{K}, \qty{1.045}{K} và \qty{0.69}{K} ở \qty{5}{cm}, \qty{10}{cm} và \qty{20}{cm}, với đỉnh lúc 16,0, 19,0 và 20,6 giờ theo giờ địa phương. (a) Giữa \qty{10}{cm} và \qty{20}{cm}, tìm độ sâu thấm nhiệt của sóng theo ngày từ sự giảm biên độ, rồi từ độ trễ. Tìm $D$ từ mỗi giá trị. (b) Làm lại như vậy giữa \qty{5}{cm} và \qty{10}{cm}. (c) Phép khớp theo năm cho $d = \qty{4.2}{m}$. Nó dự đoán độ sâu thấm nhiệt theo ngày là bao nhiêu? Lớp đất nào phù hợp với nó, và vì sao lớp trên cùng có thể không phù hợp?
+:::
+
+::: figure fig:pde-exr-daily {fig=f4-06-exr-daily width=1}
+Sóng theo ngày ở Lincoln vào mùa hè năm 2024, nhiệt độ đất theo giờ trừ đi trung bình của từng ngày. Các chấm là trung bình của mỗi giờ theo giờ địa phương ở \qty{5}{cm}, \qty{10}{cm} và \qty{20}{cm}, còn các đường cong là hàm cosin theo ngày khớp được. Biên độ nhỏ dần và đỉnh đến muộn dần theo độ sâu, như sóng theo năm, nhưng trên vài centimét thay vì vài mét.
+:::
+
+::: exercise exr:pde-point-release {level=1 kind=computation}
+Một xung nhiệt ngắn được đưa vào một thanh đồng mảnh tại $x = 0$, với $D = \qty{1.16e-4}{m^2/s}$. (a) Dùng @eq:pde-kernel để chứng tỏ rằng tại một điểm cố định $x$, nhiệt độ lớn nhất vào thời điểm $t^* = x^2/(2D)$. (b) Tìm $t^*$ tại \qty{10}{cm}. (c) Lúc \qty{1}{ms} và lúc \qty{1}{s}, so nhiệt độ tại \qty{10}{cm} với nhiệt độ ở tâm. Tốc độ vô hạn ở @sec:pde-spreading có quan trọng trong thực tế không?
+:::
+
+::: exercise exr:pde-cold-snap {level=2 kind=computation}
+Đất ở \qty{5}{°C} khắp nơi có bề mặt bị một đợt rét giữ ở \qty{-5}{°C} từ $t = 0$. Với $D = \qty{5e-7}{m^2/s}$, nhiệt độ là $T = \qty{-5}{°C} + (\qty{10}{K})\,\mathrm{erf}\bigl(z/(2\sqrt{Dt})\bigr)$, vẽ trong @fig:pde-exr-cold-snap. (a) Kiểm tra rằng $T$ thoả điều kiện ở bề mặt và điều kiện đầu. (b) Dùng $\mathrm{erf}(0{,}476936) = 0{,}5$ để tìm độ sâu của \qty{0}{°C} sau một ngày, một tuần và bốn tuần. (c) Băng giá cần bao lâu để xuống tới \qty{1}{m}? (d) Vì sao độ sâu gấp đôi lại cần thời gian gấp bốn?
+:::
+
+::: figure fig:pde-exr-cold-snap {fig=f4-06-exr-cold-snap width=1}
+Một đợt rét đi xuống lòng đất, với $D = \qty{5e-7}{m^2/s}$. Các phân bố sau một ngày, một tuần và bốn tuần (màu nhấn) đều bắt đầu từ \qty{-5}{°C} ở bề mặt. Các chấm đánh dấu độ sâu của \qty{0}{°C}, ở \qty{0.20}{m}, \qty{0.52}{m} và \qty{1.05}{m}.
+:::
+
+::: exercise exr:pde-pipe-depth {level=2 kind=computation}
+Dùng mô hình Lincoln ở @fig:pde-ground-wave, với $\bar{T} = \qty{12.9}{°C}$, $A_0 = \qty{11.3}{K}$, $d = \qty{4.2}{m}$ và đỉnh ở bề mặt vào ngày 207. (a) Ở độ sâu nào thì đỉnh theo năm đến muộn ba tháng, và biên độ ở đó là bao nhiêu? (b) Tìm nhiệt độ thấp nhất ở \qty{1}{m} và ngày nó xảy ra. (c) Trong mô hình này, ống nước ở \qty{1}{m} có an toàn trước băng giá không? Mô hình bỏ qua những gì?
+:::
+
+## Lưới
+
+::: exercise exr:pde-quadratic-exact {level=1 kind=derivation}
+(a) Chứng tỏ rằng sai phân bậc hai của $u = ax^2 + bx + c$ bằng $2a$ với mọi $h$. (b) Chứng tỏ rằng nó cũng chính xác với $u = x^3$. (c) Với $u = x^4$ tại $x = 0$, tìm sai phân bậc hai và so sai số của nó với số hạng $\tfrac{1}{12}h^2u''''$ của @eq:pde-second-difference.
+:::
+
+::: exercise exr:pde-jacobi-hand {level=2 kind=computation}
+Một tấm vuông có cạnh trên ở \qty{100}{°C} và ba cạnh kia ở \qty{0}{°C}. Đặt nó lên lưới bốn khoảng, như ở @fig:pde-exr-jacobi. (a) Bắt đầu từ \qty{0}{°C} bên trong và làm hai lượt quét Jacobi bằng tay. (b) Tính đối xứng gương để lại sáu ẩn. Viết sáu phương trình của quy tắc năm điểm và giải chúng. (c) Chứng tỏ rằng tâm ở \qty{25}{°C} mà không cần giải, bằng lập luận của @sec:pde-grids.
+:::
+
+::: figure fig:pde-exr-jacobi {fig=f4-06-exr-jacobi width=0.6}
+Một tấm vuông trên lưới bốn khoảng, với cạnh trên ở \qty{100}{°C} và ba cạnh kia ở \qty{0}{°C}. Quy tắc năm điểm không bao giờ dùng các góc (chấm rỗng). Nhờ đối xứng gương, chín điểm bên trong chỉ mang sáu giá trị, từ $a$ tới $f$.
+:::
+
+::: exercise exr:pde-halve-cost {level=2 kind=computation}
+Một thanh thép dài \qty{10}{cm}, với $D = \qty{4e-6}{m^2/s}$, được chạy \qty{100}{s} bằng phương pháp hiện với bước ổn định lớn nhất. (a) Tìm bước, số bước và số điểm bên trong với $h = \qty{1}{mm}$ và với $h = \qty{0.5}{mm}$. (b) Công sức tăng bao nhiêu lần, và sai số của @eq:pde-second-difference giảm bao nhiêu lần? (c) Với một tấm phẳng, và với một khối, thừa số đó là bao nhiêu?
+:::
+
+::: exercise exr:pde-stability-2d {level=3 kind=derivation}
+Phương pháp hiện trên lưới vuông dùng toán tử Laplace năm điểm @eq:pde-five-point: $u_\mathrm{P}^{n+1} = u_\mathrm{P}^n + r\,(u_\mathrm{E}^n + u_\mathrm{W}^n + u_\mathrm{N}^n + u_\mathrm{S}^n - 4u_\mathrm{P}^n)$. (a) Tìm thừa số $g$ cho hình bàn cờ $u_{ij} = (-1)^{i+j}$, dạng tệ nhất trên lưới. (b) Chứng tỏ rằng phương pháp chỉ ổn định khi $r \le 1/4$. (c) Tìm bước lớn nhất cho nhiệt trong nước, $D = \qty{1.43e-7}{m^2/s}$, trên lưới \qty{1}{mm}, và so nó với @ex:pde-grid-step.
+:::
+
+::: exercise exr:pde-wave-cfl {level=2 kind=computation}
+Một dây đàn guitar dài \qty{0.648}{m} phát nốt E ở \qty{329.63}{Hz}. (a) Tìm tốc độ sóng $c$ từ $f = c/(2L)$. (b) Đặt dây lên lưới 100 khoảng. Tìm bước lớn nhất mà $c\,\Delta t \le h$ cho phép, và số bước trong một giây. (c) Một chu kì của nốt nhạc gồm bao nhiêu bước? (d) Giảm $h$ một nửa. Bước thay đổi thế nào ở đây, và thế nào với phương trình nhiệt?
+:::
+
+## Bài thực hành
+
+::: exercise exr:pde-lab-edge {level=3 kind=data}
+Dùng kết quả của @lab:pde-dye-spread, $\sigma^2 = \qty{1.14}{mm^2} + (\qty{2.860}{mm^2/h})\,t$. Đỉnh $A_\mathrm{p}$ giảm theo $1/\sigma^2$, nên mép ở @sec:pde-dye-lab là $r_\mathrm{e}^2 = 2\sigma^2\ln(\sigma_*^2/\sigma^2)$. Mức nhạt $A_*$ xác định $\sigma_*$, ở đây khoảng \qty{30}{mm}. (a) Tìm độ rộng $\sigma$ tại đó mép lớn nhất, và $r_\mathrm{e}$ lớn nhất. (b) Khi nào thì điều đó xảy ra? (c) Khi nào mép biến mất, dù thuốc nhuộm vẫn còn đó?
 :::

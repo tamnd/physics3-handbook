@@ -8,7 +8,7 @@ A cellar a few metres down stays cool in summer and does not freeze in winter, a
 
 The simplest start is an amount $N$ of dye put down at one point, $x = 0$, at the time $t = 0$. Its later profile is the Gaussian of @exr:pde-gaussian-solves,
 $$ u(x, t) = N\,G(x, t) , \qquad G(x, t) = \frac{1}{\sqrt{4\pi Dt}}\,\exp\!\left(-\frac{x^2}{4Dt}\right) , $$ {#eq:pde-kernel}
-with the width $\sigma = \sqrt{2Dt}$ and the area $1$ under $G$. $G$ is the heat kernel. The dye of the opening has $D = \qty{4.0e-10}{m^2/s}$. Its kernel is \qty{1.6971}{mm} wide after an hour, \qty{8.3138}{mm} after a day and \qty{14.400}{mm} after three days (@fig:pde-kernel).
+with the width $\sigma = \sqrt{2Dt}$ and the area $1$ under the heat kernel $G$. The dye of the opening has $D = \qty{4.0e-10}{m^2/s}$. Its kernel is \qty{1.6971}{mm} wide after an hour, \qty{8.3138}{mm} after a day and \qty{14.400}{mm} after three days (@fig:pde-kernel).
 
 The kernel builds the answer to every other start, because the equation is linear. A sum of solutions is a solution, and so is a solution times a number. Cut a starting profile $u_0(x)$ into thin strips. The strip at $y$ holds the amount $u_0(y)\,\mathrm{d}y$, and it spreads as its own kernel, centred at $y$. Add the strips:
 $$ u(x, t) = \int_{-\infty}^{\infty} G(x - y, t)\,u_0(y)\,\mathrm{d}y . $$ {#eq:pde-superposition}
@@ -24,7 +24,7 @@ The heat kernel and the sum of kernels, for a dye in gelatine with $D = \qty{4.0
 
 Does the dye then reach every point at once? The kernel is positive at every $x$ for every $t > 0$, so in the model it does. The amount far out, though, is tiny. After a day the dye kernel is \qty{48.511}{\%} of its peak at \qty{1}{cm}, \qty{5.5381}{\%} at \qty{2}{cm} and $9.4068\times10^{-6}$ of it at \qty{4}{cm}. For heat in copper, \qty{10}{cm} from a point release, the kernel after one second is $4.37\times10^{-10}$ of its peak.
 
-A Gaussian has thin tails. Beyond $\sigma$ on one side lies \qty{15.866}{\%} of the area, beyond $2\sigma$ lies \qty{2.275}{\%}, and beyond $3\sigma$ only \qty{0.13499}{\%}. So the reach of diffusion is a few times $\sqrt{2Dt}$, and it grows as the square root of the time. There is no front that moves at a speed. Far out in the tails the model fails, since a molecule would have to outrun its own thermal speed. The amounts there are far below anything a sensor could detect.
+A Gaussian has thin tails: beyond $\sigma$ on one side lies \qty{15.866}{\%} of the area, beyond $2\sigma$ lies \qty{2.275}{\%}, and beyond $3\sigma$ only \qty{0.13499}{\%}. So the reach of diffusion is a few times $\sqrt{2Dt}$, and it grows as the square root of the time. There is no front that moves at a speed. Far out in the tails the model fails, since a molecule would have to outrun its own thermal speed. The amounts there are far below anything a sensor could detect.
 
 ## The yearly wave in the ground
 
@@ -32,7 +32,7 @@ The surface of the ground warms in summer and cools in winter, nearly as a cosin
 $$ T(z, t) = \bar{T} + A_0\,e^{-z/d}\cos\!\left(\omega t - \frac{z}{d}\right) , \qquad d = \sqrt{\frac{2D}{\omega}} . $$ {#eq:pde-thermal-wave}
 To check it, write the cosine as the real part of $e^{i\omega t}e^{-qz}$. The heat equation asks for $i\omega = Dq^2$, so $q = (1 + i)\sqrt{\omega/(2D)} = (1 + i)/d$. The real part of $q$ gives the fall and the imaginary part the lag.
 
-The length $d$ is the **thermal skin depth**. With each $d$ of depth the swing shrinks by the factor $e$. The lag grows by one radian, which is $P/(2\pi) = \qty{58.131}{d}$ for the yearly wave. The crests run down at $\omega d$, but this is the speed of a pattern that the seasons keep up. No heat flows at that speed, and the wave dies out within a few $d$. A daily swing has $\omega$ larger by $365.25$, so its skin depth is $\sqrt{365.25} = 19.111$ times smaller.
+The length $d$ is the **thermal skin depth**. With each $d$ of depth the swing shrinks by the factor $e$, and the lag grows by one radian, $P/(2\pi) = \qty{58.131}{d}$ for the yearly wave. The crests run down at $\omega d$, but this is the speed of a pattern that the seasons keep up. No heat flows at that speed, and the wave dies out within a few $d$. A daily swing has $\omega$ larger by $365.25$, so its skin depth is $\sqrt{365.25} = 19.111$ times smaller.
 
 ## Five depths at Lincoln
 
@@ -46,7 +46,7 @@ The U.S. Climate Reference Network records the soil temperature each hour at fiv
 | \qty{50}{cm} | 13.045 | 10.032 | 214.56 |
 | \qty{100}{cm} | 12.829 | 8.963 | 220.31 |
 
-@eq:pde-thermal-wave makes two predictions. The logarithm of the swing falls in a straight line, $\ln A = \ln A_0 - z/d$, and the peak day rises in a straight line, by $P/(2\pi d)$ for each metre. Both lines must give the same $d$. A fit of the first gives $d = \qty{4.1778}{m}$, and the slope of the second, \qty{13.629}{d/m}, gives $d = \qty{4.2653}{m}$ (@fig:pde-ground-fit). The two agree to \qty{2}{\%}. With $D = \omega d^2/2$ the soil has $D = \qty{1.74e-6}{m^2/s}$ from the swing and \qty{1.81e-6}{m^2/s} from the lag.
+Does the real ground follow @eq:pde-thermal-wave? It makes two predictions. The logarithm of the swing falls in a straight line, $\ln A = \ln A_0 - z/d$, and the peak day rises in a straight line, by $P/(2\pi d)$ for each metre. Both lines must give the same $d$. A fit of the first gives $d = \qty{4.1778}{m}$, and the slope of the second, \qty{13.629}{d/m}, gives $d = \qty{4.2653}{m}$ (@fig:pde-ground-fit). The two agree to \qty{2}{\%}. With $D = \omega d^2/2$ the soil has $D = \qty{1.74e-6}{m^2/s}$ from the swing and \qty{1.81e-6}{m^2/s} from the lag.
 
 ::: figure fig:pde-ground {fig=f4-06-ground width=1}
 A year of soil temperature at Lincoln 11 SW, Nebraska, in 2024, from the U.S. Climate Reference Network (data set uscrn-soil). Daily means at \qty{5}{cm}, \qty{10}{cm}, \qty{20}{cm}, \qty{50}{cm} and \qty{100}{cm}, each with its own line, named at the right. The weather ripples fade with depth, the swing shrinks from \qty{11.6}{K} to \qty{9.0}{K}, and the peak comes \qty{15}{d} later at \qty{1}{m}.

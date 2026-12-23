@@ -26,11 +26,11 @@ Differences on a grid. (a) In one dimension the second difference uses a point a
 
 ## Relaxation
 
-The rule of the mean suggests a way to solve it. Guess the inner values, then replace each one by the mean of its four neighbours, and sweep again and again. This is Jacobi's method. Lewis Fry Richardson used such sweeps, done by hand, for the stresses in a dam in 1911 [@richardson1911].
+The rule of the mean suggests a way to solve it. Guess the inner values, then replace each one by the mean of its four neighbours, and sweep again and again: this is Jacobi's method. Lewis Fry Richardson used such sweeps, done by hand, for the stresses in a dam in 1911 [@richardson1911].
 
 Take a square plate with three edges at \qty{20}{°C} and the fourth at \qty{60}{°C}, and start all the inner values at \qty{20}{°C}. The centre must end at \qty{30}{°C}. Turn the plate by a right angle three times, and add the four problems. Every edge of the sum is at $60 + 3\times20 = \qty{120}{°C}$, so the sum is \qty{120}{°C} everywhere. Each turn gives the centre the same value, a quarter of that. With 8 intervals on each side, the centre is at \qty{22.968}{°C} after 10 sweeps, \qty{29.698}{°C} after 50 and \qty{29.994}{°C} after 100 (@fig:pde-relax).
 
-After the first few sweeps, the error falls by the same factor in each sweep. For $n$ intervals on a side the factor is $\cos(\pi/n)$, $0.92388$ for 8 and $0.98079$ for 16. With 8 intervals the centre is within \qty{0.1}{K} of the answer after 64 sweeps, and with 16 intervals after 262. For large $n$ the factor is about $1 - \pi^2/(2n^2)$, so half the spacing needs four times as many sweeps, each on four times as many points. Better methods exist, but the plain sweep shows the idea.
+How many sweeps are enough? After the first few, the error falls by the same factor in each sweep. For $n$ intervals on a side the factor is $\cos(\pi/n)$, $0.92388$ for 8 and $0.98079$ for 16. With 8 intervals the centre is within \qty{0.1}{K} of the answer after 64 sweeps, and with 16 intervals after 262. For large $n$ the factor is about $1 - \pi^2/(2n^2)$, so half the spacing needs four times as many sweeps, each on four times as many points. Better methods exist, but the plain sweep shows the idea.
 
 ::: figure fig:pde-relax {fig=f4-06-relax width=1}
 Jacobi sweeps on a square plate with one edge at \qty{60}{°C} and three at \qty{20}{°C}. (a) The temperatures in \unit{°C} on a grid of 8 intervals after 100 sweeps, rounded, with the hot edge at the top. Each inner value is close to the mean of its four neighbours, and the centre (accent) is at \qty{30}{°C}. (b) The centre against the number of sweeps, for 8 intervals (accent) and 16 intervals (dashed). Both rise to \qty{30}{°C}, but the finer grid takes about four times as many sweeps.
@@ -40,9 +40,9 @@ Jacobi sweeps on a square plate with one edge at \qty{60}{°C} and three at \qty
 
 The heat equation needs a step in time as well. Let $u_i^n$ be the value at $x_i$ and the time $t_n = n\,\Delta t$. Replace $\partial u/\partial t$ by the forward difference $(u_i^{n+1} - u_i^n)/\Delta t$, and $\partial^2 u/\partial x^2$ by @eq:pde-second-difference at the time $t_n$. Then
 $$ u_i^{n+1} = u_i^n + r\,\bigl(u_{i+1}^n - 2u_i^n + u_{i-1}^n\bigr) , \qquad r = \frac{D\,\Delta t}{h^2} . $$ {#eq:pde-explicit}
-Each new value comes from three old ones, with no equation to solve. This is the explicit method. The number $r$ compares the time step with the time $h^2/D$ in which heat crosses one grid cell.
+Each new value comes from three old ones, with no equation to solve, so this is called the explicit method. The number $r$ compares the time step with the time $h^2/D$ in which heat crosses one grid cell.
 
-Take a spike \qty{40}{K} high at one point of 41, with the ends held at zero, and run 50 steps (@fig:pde-stability). For $r = 0.45$ the result is a smooth bump. Its peak is \qty{2.3677}{K}, against \qty{2.3788}{K} for the true Gaussian of the width $\sqrt{2r \cdot 50}\,h = 6.7082\,h$. For $r = 0.55$ the run is useless: the values flip sign from point to point, and the largest is \qty{21351}{K}.
+Does any step work? Take a spike \qty{40}{K} high at one point of 41, with the ends held at zero, and run 50 steps (@fig:pde-stability). For $r = 0.45$ the result is a smooth bump. Its peak is \qty{2.3677}{K}, against \qty{2.3788}{K} for the true Gaussian of the width $\sqrt{2r \cdot 50}\,h = 6.7082\,h$. For $r = 0.55$ the run is useless: the values flip sign from point to point, and the largest is \qty{21351}{K}.
 
 ## The largest stable step
 
