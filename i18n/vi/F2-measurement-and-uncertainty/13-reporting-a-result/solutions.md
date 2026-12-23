@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-measurement-and-uncertainty/13-reporting-a-result/solutions.md
-source_hash: "15084dad"
+source_hash: "67afacf2"
 translator: agent
 reviewed_by: ""
 ---
@@ -39,14 +39,32 @@ reviewed_by: ""
 3. Không. Các thanh chồng lên nhau có $\Delta < u_1 + u_2$, và $u_1 + u_2 \le \sqrt{2}\sqrt{u_1^2 + u_2^2}$. Vậy $\lvert \zeta \rvert < 1{,}41$.
 :::
 
+::: answer chk:rpt-notebook
+1. Mười số đọc, nên không ai tính lại được giá trị trung bình hay độ tản của chúng, và không ai biết có số đọc nào bị bỏ ra hay không và vì sao. Các điều kiện, như vị trí của điện thoại, cũng bị mất.
+2. Một mục bị gạch vẫn đọc được. Người đọc thấy điều gì đã được sửa và vì sao, và có thể đánh giá việc sửa đó có công bằng không. Một mục bị tẩy không để lại dấu vết nào.
+3. Phiên bản của bảng tính đã cho mỗi giá trị, tệp dữ liệu mà nó đọc, và một chữ về mỗi thay đổi. Khi đó hai phiên bản có thể được so sánh từng dòng một.
+:::
+
+::: answer chk:rpt-gravity
+1. Thay đổi $9{,}832185 - 9{,}780325 = \qty{0.051860}{m/s^2}$, khoảng 5 phần nghìn. Xích đạo nằm xa tâm Trái Đất hơn, và sự quay kéo ra ngoài mạnh nhất ở đó.
+2. Giảm $\qty{3.086e-6}{s^{-2}} \times \qty{120}{m} = \qty{3.70e-4}{m/s^2}$. Gradien hầu như không phụ thuộc vĩ độ.
+3. Nó phải tìm nhiễu ở nơi đo của nó. $u_\mathrm{c}$ của nó nhỏ hơn $u_\mathrm{d}$, nên chính mô hình, chứ không phải phép đo, sẽ quyết định độ nhạy của phép kiểm tra.
+:::
+
+::: answer chk:rpt-milestone
+1. Một sai số của cấp chính xác đi vào $\ell$, $d$ và $H$ như nhau. Nếu là ba hàng, nó sẽ được tính như ba sai số độc lập, và hiệp phương sai sẽ bị mất. Là một hàng, với tổng các hệ số độ nhạy đã nhân trọng số, nó chính xác, và các hàng vẫn độc lập, như @eq:rpt-welch cần.
+2. Phép kiểm tra Monte Carlo xác nhận $\pm 2u_\mathrm{c}$ ở hai chữ số và loại $\pm 1{,}969\,u_\mathrm{c}$, với $d$ bằng 0,00086 và 0,00093 m/s² so với $\delta = \qty{0.0005}{m/s^2}$. Các lần thử rộng hơn $u_\mathrm{c}$ 4 phần trăm.
+3. Không. Nó chỉ cho thấy khoảng cách nhỏ so với độ bất định. Một bảng ngân sách lớn gấp đôi cũng qua được, và dải $g \pm U$ gặp đường cong $\gamma_0$ từ 30,4° đến cực.
+:::
+
 ## Độ phủ và số bậc tự do
 
 ::: answer exr:rpt-predict-check
-(a) Không: chỉ với một đầu ra gần phân bố chuẩn và có nhiều bậc tự do hiệu dụng. (b) Nhiều nhất hai chữ số có nghĩa. (c) Không: các thanh $\pm u$ tách rời nhau từ $\zeta = 1{,}41$ trở đi, còn phép kiểm định cho phép tới 2.
+(a) Không: chỉ với một đầu ra gần phân bố chuẩn và có nhiều bậc tự do hiệu dụng. (b) Nhiều nhất hai chữ số có nghĩa. (c) Không: các thanh $\pm u$ tách rời nhau từ $\zeta = 1{,}41$ trở đi, còn phép kiểm tra cho phép tới 2. (d) Không: sự khớp chỉ cho thấy khoảng cách nhỏ so với độ bất định.
 :::
 
 ::: solution exr:rpt-predict-check
-(a) Không. Quy tắc cần một đầu ra gần phân bố chuẩn và một $u_\mathrm{c}$ được biết rõ (@sec:rpt-expanded). Một phân bố $t$ với bốn bậc tự do chỉ cho 88,4 phần trăm với $\pm 2u$, còn một phân bố chữ nhật nằm trọn trong $\pm 2u$. (b) Nhiều nhất hai chữ số có nghĩa, vì bản thân một độ bất định chuẩn bất định khoảng $1/\sqrt{2\nu}$ (@sec:rpt-rounding). (c) Không nhất thiết. Các thanh $\pm u$ thôi chạm nhau tại $\zeta = 1{,}41$, nhưng phép kiểm định của @eq:cmb-compatible cho phép $\lvert \zeta \rvert$ tới 2 (@sec:rpt-plots).
+(a) Không. Quy tắc cần một đầu ra gần phân bố chuẩn và một $u_\mathrm{c}$ được biết rõ (@sec:rpt-expanded). Một phân bố $t$ với bốn bậc tự do chỉ cho 88,4 phần trăm với $\pm 2u$, còn một phân bố chữ nhật nằm trọn trong $\pm 2u$. (b) Nhiều nhất hai chữ số có nghĩa, vì bản thân một độ bất định chuẩn bất định khoảng $1/\sqrt{2\nu}$ (@sec:rpt-rounding). (c) Không nhất thiết. Các thanh $\pm u$ thôi chạm nhau tại $\zeta = 1{,}41$, nhưng phép kiểm định của @eq:cmb-compatible cho phép $\lvert \zeta \rvert$ tới 2 (@sec:rpt-plots). (d) Không. Dải $g \pm U$ của cột mốc gặp đường cong $\gamma_0$ ở mọi vĩ độ từ 30,4° đến cực. Một bảng ngân sách lớn gấp đôi cũng qua được (@sec:rpt-milestone-lab).
 :::
 
 ::: answer exr:rpt-rectangular
@@ -117,4 +135,42 @@ reviewed_by: ""
 
 ::: solution exr:rpt-overlap
 (a) Các thanh $\pm ku$ quanh hai giá trị cách nhau một khoảng $\Delta$ chồng lên nhau khi $\lvert \Delta \rvert < 2ku$. Với $\zeta = \Delta/(\sqrt{2}\,u)$, điều này thành $\lvert \zeta \rvert < 2k/\sqrt{2} = k\sqrt{2}$. (b) Các thanh $\pm u$ chồng lên nhau khi $\lvert \Delta \rvert < u_1 + u_2$. Vì $(u_1 + u_2)^2 \le 2(u_1^2 + u_2^2)$, điều này cho $\lvert \Delta \rvert < \sqrt{2}\sqrt{u_1^2 + u_2^2}$, nên $\lvert \zeta \rvert < \sqrt{2}$. (c) Một chỉ dẫn lỏng hơn. Theo @eq:cmb-u-difference, $u^2(d) = u_1^2 + u_2^2 - 2u(x_1, x_2)$, nhỏ hơn so với các kết quả độc lập. Vậy $\zeta$ lớn hơn mức các thanh gợi ý, và các thanh chồng lên nhau có thể che giấu một khác biệt không qua phép kiểm định.
+:::
+
+## Sổ ghi chép, trọng lực và cột mốc
+
+::: answer exr:rpt-normal-data
+(a) 0,032128 m/s², hay $3{,}283 \times 10^{-3}$. (b) Nó giảm 3,29 ms, từ 2,00842 s xuống 2,00514 s. (c) Khoảng 0,53°.
+:::
+
+::: solution exr:rpt-normal-data
+(a) Bảng cho 9,786978 m/s² ở Hà Nội và 9,819106 m/s² ở Oslo. Hiệu là 0,032128 m/s², và $0{,}032128/9{,}786978 = 3{,}283 \times 10^{-3}$. (b) $T = 2\pi\sqrt{L/g}$ cho 2,008425 s ở Hà Nội và 2,005136 s ở Oslo, nên chu kì giảm 3,29 ms. Để kiểm tra, $\Delta T/T = -\tfrac{1}{2}\,\Delta g/g = -1{,}64 \times 10^{-3}$. (c) $0{,}00048/0{,}00091 = 0{,}53$°. Một vĩ độ đọc từ bản đồ tới 0,01° tốt hơn thế năm mươi lần.
+:::
+
+::: answer exr:rpt-free-air
+(a) $g(h) = g\,(1 - 2h/R + 3h^2/R^2)$. (b) $\qty{3.078e-3}{m/s^2}$ và $\qty{7.25e-7}{m/s^2}$. (c) Ít hơn $\qty{0.002555}{m/s^2}$.
+:::
+
+::: solution exr:rpt-free-air
+(a) $g(h) = GM/R^2 \times (1 + h/R)^{-2}$, và $(1 + x)^{-2} = 1 - 2x + 3x^2 - \dots$ khi $x$ nhỏ. Vậy $g(h) = g\,(1 - 2h/R + 3h^2/R^2)$. (b) Số hạng thứ nhất bớt đi $2gh/R = 2 \times 9{,}806198 \times 1000/6\,371\,000 = \qty{3.078e-3}{m/s^2}$ ở 1 km, ứng với gradien $\qty{3.078e-6}{s^{-2}}$. Elipxoit cho $\qty{3.086e-6}{s^{-2}}$, nhiều hơn 0,2 phần trăm, do hình dạng và sự quay của nó. Số hạng thứ hai thêm $3gh^2/R^2 = \qty{7.25e-7}{m/s^2}$, so với $\qty{7.2e-7}{m/s^2}$ khi dùng $a$ thay cho $R$. (c) Số hạng không khí tự do ở 25,2° bớt đi $\qty{0.002556}{m/s^2}$ cho 828 m, và số hạng chứa $h^2$ trả lại $\qty{4.9e-7}{m/s^2}$. Vậy trọng lực kế đọc ít hơn 0,002555 m/s² trên đỉnh. Khối lượng của chính tòa tháp bị bỏ qua.
+:::
+
+::: answer exr:rpt-improve
+(a) $u_\mathrm{c} = \qty{0.012395}{m/s^2}$, $u_\mathrm{r} = 1{,}26 \times 10^{-3}$, $\nu_\mathrm{eff} = 142{,}9$, $U = \qty{0.025}{m/s^2}$. (b) $u_\mathrm{c} = \qty{0.011601}{m/s^2}$, $u_\mathrm{r} = 1{,}18 \times 10^{-3}$, $\nu_\mathrm{eff} = 109{,}7$. (c) Không. Độ cao $H$ là hàng tiếp theo.
+:::
+
+::: solution exr:rpt-improve
+(a) Thay hàng của $d$ trong tổng các bình phương: $u_\mathrm{c}^2 = 0{,}014313^2 - 0{,}007840^2 + 0{,}003201^2$, nên $u_\mathrm{c} = \qty{0.012395}{m/s^2}$ khi giữ mọi chữ số. Khi đó $u_\mathrm{r} = 0{,}012395/9{,}822150 = 1{,}26 \times 10^{-3}$. Tổng $\sum u_i^4/\nu_i$ không đổi, vì $d$ có $\nu = \infty$, nên @eq:rpt-welch cho $\nu_\mathrm{eff} = 142{,}9$. Nó giảm vì các hàng có $\nu$ hữu hạn giờ chiếm phần lớn hơn. $U = 2u_\mathrm{c} = \qty{0.025}{m/s^2}$. (b) Hàng cấp chính xác giảm từ 0,005041 xuống 0,002520 m/s². Khi đó $u_\mathrm{c} = \qty{0.011601}{m/s^2}$, $u_\mathrm{r} = 1{,}18 \times 10^{-3}$ và $\nu_\mathrm{eff} = 109{,}7$. (c) Mục tiêu cần $u_\mathrm{c} \le \qty{0.0098}{m/s^2}$, nên nó vẫn chưa đạt. Hàng lớn nhất giờ là $H$, 0,005707 m/s², phần lớn đến từ viên bi được đọc tới $\pm 2$ mm. Sau nó là ba giá trị trung bình của các lần thả, mà thêm lần thả sẽ làm nhỏ đi.
+:::
+
+::: answer exr:rpt-mc-spread
+(a) $\operatorname{Var}(sT) = s^2 \nu/(\nu - 2)$. (b) 0,014908 m/s². (c) Nó khớp với các lần thử tới $10^{-6}$ m/s². Công thức đánh giá $u_\mathrm{c}$ được biết rõ đến đâu, còn JCGM 101 mở rộng mỗi đầu vào Loại A.
+:::
+
+::: solution exr:rpt-mc-spread
+(a) $T = Z/\sqrt{W/\nu}$, trong đó $Z$ là một biến chuẩn tắc và $W$ là một biến khi bình phương độc lập với $\nu$ bậc tự do. Khi đó $E(T^2) = \nu\,E(Z^2)\,E(1/W) = \nu/(\nu - 2)$, vì $E(1/W) = 1/(\nu - 2)$ khi $\nu > 2$. Giá trị trung bình của $T$ bằng không, nên $\operatorname{Var}(sT) = s^2 \nu/(\nu - 2)$. (b) Trong các lần thử, chỉ các đầu vào Loại A là biến $t$ đã co giãn. Đó là độ tản của $T_0$ với $\nu = 4$ và ba giá trị trung bình của các lần thả với $\nu = 9$. Các đánh giá của $r_\mathrm{g}^2$ và $C_\mathrm{b}$ là phân bố chữ nhật, như ở @sec:mcp-milestone-lab, dù @tbl:rpt-final cho chúng $\nu = 8$. Hàng của $T_0$ thêm $0{,}000946^2 \times (2 - 1) = 8{,}95 \times 10^{-7}$ m²/s⁴. Các lần thả thêm $0{,}007595^2 \times (9/7 - 1) = 1{,}648 \times 10^{-5}$ m²/s⁴. Với $u_\mathrm{c}^2 = 2{,}0486 \times 10^{-4}$ m²/s⁴, phương sai là $2{,}2224 \times 10^{-4}$ m²/s⁴, và căn của nó là 0,014908 m/s². (c) Các lần thử cũng cho 0,014908 m/s², và hình dạng vẫn gần với phân bố chuẩn. Hai phương pháp trả lời hai câu hỏi khác nhau. Welch và Satterthwaite giữ nguyên $u_\mathrm{c}$ và hỏi nó được biết rõ đến đâu, điều đó cho $\nu_\mathrm{eff} = 254$ và $t_{95} = 1{,}969$. JCGM 101 đưa sự nghi ngờ về mỗi $s$ vào độ rộng của đầu vào tương ứng, làm cho đầu ra rộng hơn.
+:::
+
+::: hint exr:rpt-mc-spread
+Với (a), dùng tỉ số $Z/\sqrt{W/\nu}$ và giá trị trung bình của $1/W$. Với (b), xem các lần thử rút những đầu vào nào từ phân bố $t$ và những đầu vào nào từ phân bố chữ nhật.
 :::

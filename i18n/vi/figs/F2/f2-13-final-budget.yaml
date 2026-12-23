@@ -1,0 +1,12 @@
+# The labels of figs/F2/f2-13-final-budget.py in Vietnamese.
+'$d \text{, balance and ends}$': '$d \text{, điểm cân bằng và hai đầu}$'
+'$H \text{, ends and ball}$': '$H \text{, hai đầu và viên bi}$'
+'$\text{tape class } (\ell, d, H)$': '$\text{cấp chính xác của thước } (\ell, d, H)$'
+'$\bar{t} \text{ at } h_\mathrm{p} = 0.5\ \mathrm{m}$': '$\bar{t} \text{ tại } h_\mathrm{p} = 0.5\ \mathrm{m}$'
+'$\bar{t} \text{ at } h_\mathrm{p} = 0$': '$\bar{t} \text{ tại } h_\mathrm{p} = 0$'
+'$\bar{t} \text{ at } h_\mathrm{p} = 1\ \mathrm{m}$': '$\bar{t} \text{ tại } h_\mathrm{p} = 1\ \mathrm{m}$'
+'$\ell \text{, ends}$': '$\ell \text{, hai đầu}$'
+'$T_0 \text{, scatter}$': '$T_0 \text{, độ tản}$'
+'$\text{clock}$': '$\text{đồng hồ}$'
+'$u_\mathrm{c} = 0.014313\ \mathrm{m/s^2}, \quad \nu_\mathrm{eff} = 254.1$': '$u_\mathrm{c} = 0.014313\ \mathrm{m/s^2}, \quad \nu_\mathrm{eff} = 254.1$'
+'Eleven horizontal bars of the contribution to u of g, in units of 10^-3 m/s^2, on an axis marked 0, 2, 4, 6 and 8, each named on the left and with a percentage at its end. From the top: d, balance and ends, 7.8, 30.0 percent; H, ends and ball, 5.7, 15.9 percent; tape class, 5.0, 12.4 percent; t bar at h_p = 0.5 m, 4.7, 10.8 percent, coloured; t bar at h_p = 0, 4.5, 9.8 percent, coloured; r_g squared, 4.2, 8.5 percent, coloured; t bar at h_p = 1 m, 3.9, 7.5 percent, coloured; ell, ends, 2.6, 3.3 percent; C_b, 1.6, 1.2 percent, coloured; T_0, scatter, 0.9, 0.4 percent, coloured; clock, 0.3, 0.0 percent. Above the bars: u_c = 0.014313 m/s^2 and nu_eff = 254.1.': 'Mười một thanh nằm ngang của đóng góp vào u của g, theo đơn vị 10^-3 m/s^2, trên một trục đánh dấu 0, 2, 4, 6 và 8, mỗi thanh có tên ở bên trái và một phần trăm ở cuối. Từ trên xuống: d, điểm cân bằng và hai đầu, 7,8; 30,0 phần trăm; H, hai đầu và viên bi, 5,7; 15,9 phần trăm; cấp chính xác của thước, 5,0; 12,4 phần trăm; t gạch ngang tại h_p = 0,5 m, 4,7; 10,8 phần trăm, có màu; t gạch ngang tại h_p = 0, 4,5; 9,8 phần trăm, có màu; r_g bình phương, 4,2; 8,5 phần trăm, có màu; t gạch ngang tại h_p = 1 m, 3,9; 7,5 phần trăm, có màu; ell, hai đầu, 2,6; 3,3 phần trăm; C_b, 1,6; 1,2 phần trăm, có màu; T_0, độ tản, 0,9; 0,4 phần trăm, có màu; đồng hồ, 0,3; 0,0 phần trăm. Phía trên các thanh: u_c = 0,014313 m/s^2 và nu_eff = 254,1.'

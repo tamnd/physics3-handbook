@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F2-measurement-and-uncertainty/13-reporting-a-result/exercises.md
-source_hash: "620c27d1"
+source_hash: "d67916b6"
 translator: agent
 reviewed_by: ""
 ---
@@ -9,7 +9,7 @@ reviewed_by: ""
 ## Độ phủ và số bậc tự do
 
 ::: exercise exr:rpt-predict-check {level=1 kind=context}
-Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Một khoảng $\pm 2u_\mathrm{c}$ có luôn chứa giá trị với xác suất 95 phần trăm không? (b) Bạn nên in bao nhiêu chữ số của một độ bất định chuẩn? (c) Hai kết quả có các thanh bằng một độ bất định chuẩn không chồng lên nhau thì có mâu thuẫn không?
+Hãy quay lại các dự đoán của bạn ở đầu chương. (a) Một khoảng $\pm 2u_\mathrm{c}$ có luôn chứa giá trị với xác suất 95 phần trăm không? (b) Bạn nên in bao nhiêu chữ số của một độ bất định chuẩn? (c) Hai kết quả có các thanh bằng một độ bất định chuẩn không chồng lên nhau thì có mâu thuẫn không? (d) Sự khớp với trọng lực chuẩn ở thành phố của bạn có cho thấy bảng ngân sách của bạn là đúng không?
 :::
 
 ::: exercise exr:rpt-rectangular {level=2 kind=derivation}
@@ -44,4 +44,22 @@ Một sinh viên làm lại @ex:rpt-book nhưng làm tròn giá trị trung bìn
 
 ::: exercise exr:rpt-overlap {level=2 kind=derivation}
 Hai kết quả độc lập cách nhau $\Delta$. (a) Với $u$ bằng nhau, chứng tỏ rằng các thanh $\pm k u$ chồng lên nhau đúng khi $\lvert \zeta \rvert < k\sqrt{2}$. (b) Với $u_1$ và $u_2$ khác nhau, chứng tỏ rằng các thanh $\pm u$ chồng lên nhau luôn có $\lvert \zeta \rvert < \sqrt{2}$. (c) Hai kết quả có chung một đầu vào, nên $u(x_1, x_2) > 0$. Sự chồng lên nhau của các thanh trở thành một chỉ dẫn chặt hơn hay lỏng hơn so với $\zeta$? Hãy dùng @eq:cmb-u-difference.
+:::
+
+## Sổ ghi chép, trọng lực và cột mốc
+
+::: exercise exr:rpt-normal-data {level=1 kind=data}
+Dùng bảng của `normal-gravity` (trong `data/S14/normal-gravity/extract/`). (a) Tìm hiệu của $\gamma_0$ giữa Hà Nội và Oslo, tính bằng m/s² và theo tỉ lệ với giá trị ở Hà Nội. (b) Một con lắc dài 1 m được mang từ Hà Nội đến Oslo. Chu kì của nó thay đổi bao nhiêu? (c) Gần 45°, $\gamma_0$ tăng 0,00091 m/s² cho mỗi độ. Sai số vĩ độ nào dời nó đi $u_\mathrm{d} = \qty{0.00048}{m/s^2}$?
+:::
+
+::: exercise exr:rpt-free-air {level=2 kind=derivation}
+Coi Trái Đất là một quả cầu bán kính $R$ và khối lượng $M$, không quay, sao cho $g(h) = GM/(R + h)^2$. (a) Khai triển $g(h)$ đến bậc hai theo $h/R$. (b) Với $g = \qty{9.806198}{m/s^2}$ và $R = \qty{6371}{km}$, tìm hai số hạng tại $h = \qty{1}{km}$, và so chúng với $\qty{3.086e-6}{s^{-2}}$ và $\qty{7.2e-7}{m/s^2}$ của @sec:rpt-gravity-model. (c) Tháp Burj Khalifa ở Dubai, tại vĩ độ 25,2° Bắc, cao 828 m. Dùng @eq:rpt-gamma-h để tìm một trọng lực kế trên đỉnh tháp đọc ít hơn ở chân tháp bao nhiêu.
+:::
+
+::: exercise exr:rpt-improve {level=2 kind=computation}
+Bảng ngân sách cuối cùng của @tbl:rpt-final không đạt mục tiêu $u_\mathrm{r} = 10^{-3}$. (a) Điểm cân bằng của điện thoại được tìm với sai số không quá $\pm 0{,}5$ mm thay vì $\pm 2$ mm. Hàng của $d$ giảm từ 0,007840 xuống 0,003201 m/s². Tìm $u_\mathrm{c}$, $u_\mathrm{r}$, $\nu_\mathrm{eff}$ mới và $U$ với $k = 2$. (b) Một thước dây có cấp chính xác tốt hơn cũng làm hàng cấp chính xác giảm một nửa. Tìm lại $u_\mathrm{c}$, $u_\mathrm{r}$ và $\nu_\mathrm{eff}$. (c) Mục tiêu có đạt được không? Bạn sẽ cải thiện hàng nào tiếp theo?
+:::
+
+::: exercise exr:rpt-mc-spread {level=3 kind=derivation}
+Các lần thử của @sec:rpt-milestone-lab có độ lệch chuẩn 0,014908 m/s², cao hơn $u_\mathrm{c}$ 4 phần trăm. (a) Một biến $t$ đã co giãn là $s\,T$, trong đó $T$ có phân bố $t$ Student với $\nu$ bậc tự do. Chứng minh rằng phương sai của nó là $s^2 \nu/(\nu - 2)$ khi $\nu > 2$. (b) Dùng @tbl:rpt-final để dự đoán độ lệch chuẩn của các lần thử. (c) So câu trả lời của bạn với các lần thử. Vì sao công thức Welch-Satterthwaite cho $t_{95}$ nhỏ hơn 2 trong khi các lần thử cần một hệ số lớn hơn 2?
 :::

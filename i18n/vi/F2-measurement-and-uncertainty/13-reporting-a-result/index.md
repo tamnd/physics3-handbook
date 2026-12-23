@@ -1,7 +1,7 @@
 ---
 title: Báo cáo một kết quả
 source: content/F2-measurement-and-uncertainty/13-reporting-a-result/index.md
-source_hash: "d530d782"
+source_hash: "6d5c6d76"
 translator: agent
 reviewed_by: ""
 ---
@@ -23,7 +23,9 @@ Sau chương này bạn có thể:
 - lập một độ bất định mở rộng $U = k\,u_\mathrm{c}$, và nêu xác suất phủ mà nó mang cùng các điều kiện để xác suất đó đúng;
 - tìm số bậc tự do hiệu dụng của một bảng ngân sách bằng công thức Welch-Satterthwaite, và chọn hệ số phủ từ phân bố $t$;
 - làm tròn một độ bất định tới hai chữ số có nghĩa và làm tròn giá trị cho khớp, viết một kết quả theo cách viết gọn, và giữ mọi chữ số trong các bước trung gian;
-- vẽ một đồ thị có các thanh sai số nói rõ chúng là gì, và đánh giá hai kết quả bằng $\zeta$ chứ không bằng việc các thanh của chúng có chồng lên nhau hay không.
+- vẽ một đồ thị có các thanh sai số nói rõ chúng là gì, và đánh giá hai kết quả bằng $\zeta$ chứ không bằng việc các thanh của chúng có chồng lên nhau hay không;
+- giữ một sổ ghi chép mà từ đó người khác kiểm tra được một kết quả: các điều kiện, các số đọc thô, các lỗi bị gạch đi, mô hình và các phiên bản của các tệp;
+- tìm trọng lực chuẩn ở một vĩ độ và một độ cao, và báo cáo một giá trị $g$ đo được với bảng ngân sách cuối cùng của nó, độ bất định mở rộng của nó được kiểm tra bằng mô phỏng, và $\zeta$ của nó so với mô hình.
 
 ## Bạn đã sẵn sàng chưa?
 
@@ -38,4 +40,4 @@ Chương này dùng độ bất định chuẩn tổng hợp (@sec:bdg-combining
 
 ## Dự đoán
 
-Trước khi đọc tiếp, hãy viết ra các câu trả lời của bạn. (1) Một khoảng $\pm 2u_\mathrm{c}$ có luôn chứa giá trị với xác suất 95 phần trăm không? (2) Một độ bất định chuẩn ra khỏi máy tính là 0,014312944 m/s². Bạn nên in bao nhiêu chữ số của nó? (3) Hai kết quả được vẽ với các thanh bằng một độ bất định chuẩn, và các thanh không chồng lên nhau. Hai kết quả có mâu thuẫn không? @sec:rpt-expanded, @sec:rpt-rounding và @sec:rpt-plots đưa ra câu trả lời, và @exr:rpt-predict-check yêu cầu bạn kiểm tra câu trả lời của mình.
+Trước khi đọc tiếp, hãy viết ra các câu trả lời của bạn. (1) Một khoảng $\pm 2u_\mathrm{c}$ có luôn chứa giá trị với xác suất 95 phần trăm không? (2) Một độ bất định chuẩn ra khỏi máy tính là 0,014312944 m/s². Bạn nên in bao nhiêu chữ số của nó? (3) Hai kết quả được vẽ với các thanh bằng một độ bất định chuẩn, và các thanh không chồng lên nhau. Hai kết quả có mâu thuẫn không? (4) Giá trị $g$ của bạn khớp với trọng lực chuẩn ở thành phố của bạn. Điều đó có cho thấy bảng ngân sách của bạn là đúng không? @sec:rpt-expanded, @sec:rpt-rounding, @sec:rpt-plots và @sec:rpt-milestone-lab đưa ra câu trả lời, và @exr:rpt-predict-check yêu cầu bạn kiểm tra câu trả lời của mình.

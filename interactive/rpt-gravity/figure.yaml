@@ -62,8 +62,8 @@ say:
     en: "|ζ| ≤ 2: the measured value is compatible with normal gravity at this place."
     vi: "|ζ| ≤ 2: giá trị đo được tương thích với trọng lực chuẩn tại nơi này."
   differ:
-    en: "|ζ| > 2: the measured value is not compatible with normal gravity here. Look for a missing effect or a budget that is too small."
-    vi: "|ζ| > 2: giá trị đo được không tương thích với trọng lực chuẩn tại đây. Hãy tìm một hiệu ứng bị bỏ sót hoặc một bảng ngân sách quá nhỏ."
+    en: "|ζ| is above 2: the measured value is not compatible with normal gravity here. Look for a missing effect or a budget that is too small."
+    vi: "|ζ| lớn hơn 2: giá trị đo được không tương thích với trọng lực chuẩn tại đây. Hãy tìm một hiệu ứng bị bỏ sót hoặc một bảng ngân sách quá nhỏ."
 checks:
   # the start: the simulated reader of the lab, as the still picture
   - in: {}

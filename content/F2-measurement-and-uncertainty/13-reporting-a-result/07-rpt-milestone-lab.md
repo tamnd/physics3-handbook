@@ -49,7 +49,7 @@ The combined value is $g = w_\mathrm{p}\, g_\text{pend} + w_\mathrm{b}\, g_\text
 The sum of the squares gives $u_\mathrm{c} = \qty{0.014313}{m/s^2}$, the value of Chapter 12, now without a covariance term. @fig:rpt-final-budget sorts the rows. The lengths lead: the four rows of lengths give 0.011237 m/s², 62 percent of $u_\mathrm{c}^2$. The three means of the drops give 28 percent.
 
 ::: figure fig:rpt-final-budget {fig=f2-13-final-budget width=1}
-The final budget of $g$ from the lab of Chapter 12, with simulated readings. Each bar is the contribution $u_i(g)$ of one independent input, in units of $10^{-3}$ m/s², sorted from the largest; the number at its end is its share of $u_\mathrm{c}^2$. Coloured bars are inputs with finite degrees of freedom, grey bars inputs taken as exactly known. The top line gives $u_\mathrm{c}$ and $\nu_\mathrm{eff}$.
+The final budget of $g$ from the lab of Chapter 12, with simulated readings. Each bar is the contribution $u_i(g)$ of one independent input, in units of $10^{-3}$ m/s², sorted from the largest. The number at its end is its share of $u_\mathrm{c}^2$. Coloured bars are inputs with finite degrees of freedom, grey bars inputs taken as exactly known. The top line gives $u_\mathrm{c}$ and $\nu_\mathrm{eff}$.
 :::
 
 Only six rows have finite $\nu_i$. Their terms $u_i^4/\nu_i$ add up to $1.652 \times 10^{-10}\ \mathrm{m^4/s^8}$, and the three means of the drops make 76 percent of that sum. With $u_\mathrm{c}^4 = 4.197 \times 10^{-8}\ \mathrm{m^4/s^8}$, @eq:rpt-welch gives $\nu_\mathrm{eff} = 254.1$. Then $t_{95}(254) = 1.969$, and $k = 2$ covers 95.34 percent. The rule of thumb of @sec:rpt-dof applies: with $\nu_\mathrm{eff}$ above 61, $k = 2$ gives at least 95 percent.
