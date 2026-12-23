@@ -1,7 +1,7 @@
 ---
 title: Các mode thực và trực giao
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/02-stl-eigen.md
-source_hash: "7f5d800f"
+source_hash: "b3985da5"
 translator: agent
 reviewed_by: ""
 ---

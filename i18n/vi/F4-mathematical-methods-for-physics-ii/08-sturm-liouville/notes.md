@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/notes.md
-source_hash: "3bad9e95"
+source_hash: "c65a3768"
 translator: agent
 reviewed_by: ""
 ---

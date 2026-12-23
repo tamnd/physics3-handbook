@@ -9,7 +9,7 @@ The hanging chain is older than the wave equation. In a paper printed in 1738 Da
 :::
 
 ::: note {for=history}
-Charles Sturm and Joseph Liouville came to the general form through heat. Fourier had solved the heat equation in a uniform bar. Sturm treated a bar whose section and conductivity change along it, and that led him to the equation $(py')' + (\lambda w - q)y = 0$. In 1836 he showed how the zeros of its solutions move as $\lambda$ grows, which gives the count of zeros of @sec:stl-eigen [@sturm1836]. In the same volume of the new journal that Liouville had founded, Liouville showed how to expand a function in these modes, with weighted overlaps [@liouville1836]. Lützen tells the story of their papers [@lutzen1984].
+Charles Sturm and Joseph Liouville came to the general form through heat. Fourier had solved the heat equation in a uniform bar. Sturm treated a bar whose section and conductivity change along it, and that led him to the equation $(py')' + (\lambda w - q)y = 0$. In 1836 he showed how the zeros of its solutions move as $\lambda$ grows, which gives the count of zeros of @sec:stl-eigen [@sturm1836]. In the same volume of his new journal, Liouville showed how to expand a function in these modes, with weighted overlaps [@liouville1836]. Lützen tells the story of their papers [@lutzen1984].
 :::
 
 ::: note {for=history}
@@ -18,7 +18,7 @@ Lord Rayleigh found frequencies from energies [@rayleigh1877]. He guessed the sh
 
 ## Where it goes
 
-The rest of this chapter meets the polynomials of Legendre, Hermite and Laguerre as the modes of further Sturm-Liouville problems, and finds the modes of any chain by shooting. Chapter 9 uses the Legendre modes on a sphere, and Chapter 10 the Bessel modes of a drum, among them the series $S$ of the chain. In Q1 and Q2 the time-independent Schrödinger equation has the Sturm-Liouville form, with the energy as the eigenvalue, so the states of a particle are orthogonal and their energies real. The Rayleigh quotient becomes the variational method, which bounds the ground-state energy of an atom from above.
+The rest of this chapter meets the polynomials of Legendre, Hermite and Laguerre as the modes of further Sturm-Liouville problems. It also finds the modes of any chain by shooting. Chapter 9 uses the Legendre modes on a sphere. Chapter 10 uses the Bessel modes of a drum, among them the series $S$ of the chain. In Q1 and Q2 the time-independent Schrödinger equation has the Sturm-Liouville form, with the energy as the eigenvalue. So the states of a particle are orthogonal and their energies real. The Rayleigh quotient becomes the variational method, which bounds the ground-state energy of an atom from above.
 
 ## Data
 

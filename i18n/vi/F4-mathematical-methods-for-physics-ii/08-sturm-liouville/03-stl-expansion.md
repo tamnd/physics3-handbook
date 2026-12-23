@@ -1,7 +1,7 @@
 ---
 title: Khai triển theo các mode
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/03-stl-expansion.md
-source_hash: "c248f215"
+source_hash: "77788aba"
 translator: agent
 reviewed_by: ""
 ---

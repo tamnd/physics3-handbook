@@ -1,7 +1,7 @@
 ---
 title: Một dạng cho nhiều bài toán
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/01-stl-form.md
-source_hash: "b120ee3c"
+source_hash: "8112d683"
 translator: agent
 reviewed_by: ""
 ---

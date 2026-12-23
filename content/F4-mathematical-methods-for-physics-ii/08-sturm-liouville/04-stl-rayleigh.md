@@ -10,7 +10,7 @@ Multiply @eq:stl-form by $X$ and integrate over the interval. Integrate the firs
 $$ \int_a^b \bigl(pX'\bigr)'X\,\mathrm{d}x = \Bigl[p\,X X'\Bigr]_a^b - \int_a^b p\,X'^2\,\mathrm{d}x . $$
 The bracket vanishes at a held end, at a free end and where $p = 0$, as in @sec:stl-eigen. What is left can be solved for $\lambda$:
 $$ \lambda = \frac{\int_a^b \bigl(p\,X'^2 + q\,X^2\bigr)\,\mathrm{d}x}{\int_a^b w\,X^2\,\mathrm{d}x} . $$
-For a string the top is $F_\mathrm{T}\int X'^2\,\mathrm{d}x$, which is twice the largest stretch energy of the mode, and the bottom is $\int\mu X^2\,\mathrm{d}x$, which is twice its largest kinetic energy divided by $\omega^2$. The quotient states that the two energies are equal. It also shows that $\lambda > 0$ whenever $q \ge 0$, unless $X$ is a constant, so every string and chain swings at a real frequency.
+For a string the top is $F_\mathrm{T}\int X'^2\,\mathrm{d}x$, twice the largest stretch energy of the mode. The bottom is $\int\mu X^2\,\mathrm{d}x$, twice its largest kinetic energy divided by $\omega^2$. The quotient states that the two energies are equal. It also shows that $\lambda > 0$ whenever $q \ge 0$, unless $X$ is a constant, so every string and chain swings at a real frequency.
 
 Now put any shape $Y$ in place of $X$:
 $$ R[Y] = \frac{\int_a^b \bigl(p\,Y'^2 + q\,Y^2\bigr)\,\mathrm{d}x}{\int_a^b w\,Y^2\,\mathrm{d}x} \;\ge\; \lambda_1 . $$ {#eq:stl-rayleigh}
@@ -40,7 +40,7 @@ A trial with a free number in it can be tuned. Take $Y = (1 - u)(1 + a u)$, whic
 The Rayleigh quotient of the hanging chain for the trials $Y = (1 - u)(1 + a u)$, with $u = x/L$. (a) The first mode (accent) and the trials for $a = 0$ (dashed) and $a = 1$ (dotted), with the height up the page. (b) The quotient $RL$ against $a$, which never drops below $\lambda_1 L = 1.4458$ (dashed line) and comes closest, $1.44603$, at $a = -0.39$. In the moving figure, the slider sets $a$ from $-1$ to $2$ and the readout gives $RL$ and the frequency of a chain \qty{80}{cm} long.
 :::
 
-The trial $1 - u^2$ is a warning. It bends the wrong way: it is flat at the lower end and steep at the hook, while the first mode is steep at the lower end and flat near the hook. Its quotient is $1.875$, \qty{30}{\percent} high. A good trial follows the physics: the chain bends most where the tension is least, near its lower end.
+The trial $1 - u^2$ is a warning. It bends the wrong way: it is flat at the lower end and steep at the hook. The first mode is steep at the lower end and flat near the hook. Its quotient is $1.875$, \qty{30}{\percent} high. A good trial follows the physics: the chain bends most where the tension is least, near its lower end.
 
 The same idea gives the frequency of a pendulum. @fig:stl-pendulum compares three bodies \qty{80}{cm} long: a bob on a light thread, a stiff rod and the chain. The bob, with all of its mass at the far end, has the period \qty{1.794}{s}. The rod and the chain carry their mass nearer the hook, so they swing faster, and the rod is the Rayleigh bound for the chain.
 

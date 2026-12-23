@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/exercises.md
-source_hash: "f741b5fe"
+source_hash: "80a9b077"
 translator: agent
 reviewed_by: ""
 ---

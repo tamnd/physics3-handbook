@@ -2,11 +2,11 @@
 title: One form for many problems
 ---
 
-Chapter 7 separated a uniform rod and a uniform string, and each time the shape obeyed $X'' = -k^2 X$. Few real systems are that uniform. A string may be made of two cords, a chain carries its own weight so its tension grows toward the top, and a rod may be thicker at one end. This section separates all three and finds that they share one form.
+Chapter 7 separated a uniform rod and a uniform string, and each time the shape obeyed $X'' = -k^2 X$. Few real systems are that uniform. A string may be made of two cords. A chain carries its own weight, so its tension grows toward the top. A rod may be thicker at one end. This section separates all three and finds that they share one form.
 
 ## A string of two densities
 
-Tie a light cord to a heavier one and stretch the pair between two fixed points. In the school lab one end is tied to a vibrator, and the other runs over a pulley to a hanging mass that sets the tension. The argument of @sec:pde-wave holds piece by piece. A piece between $x$ and $x + \Delta x$ has the mass $\mu(x)\,\Delta x$, so the mass per length now depends on the place:
+Tie a light cord to a heavier one and stretch the pair between two fixed points. In the school lab one end is tied to a vibrator. The other runs over a pulley to a hanging mass that sets the tension. The argument of @sec:pde-wave holds piece by piece. A piece between $x$ and $x + \Delta x$ has the mass $\mu(x)\,\Delta x$, so the mass per length now depends on the place:
 $$ \mu(x)\,\frac{\partial^2 u}{\partial t^2} = F_\mathrm{T}\,\frac{\partial^2 u}{\partial x^2} . $$ {#eq:stl-string}
 The tension $F_\mathrm{T}$ is the same along the string, because nothing pulls the string along its length except at the ends. A mode swings as $u = X(x)\cos\omega t$ with one frequency at every point. Put it into @eq:stl-string:
 $$ F_\mathrm{T}\,X'' + \omega^2\,\mu(x)\,X = 0 . $$ {#eq:stl-string-modes}
@@ -22,10 +22,10 @@ $$ \sin\theta = C\sin 2\theta , \qquad k_1\cos\theta = -2k_1 C\cos 2\theta . $$
 If $\sin\theta \ne 0$, divide the first equation by the second. This gives $\tan\theta = -\tfrac{1}{2}\tan 2\theta = -\tan\theta/(1 - \tan^2\theta)$, so $1 - \tan^2\theta = -1$ and $\tan^2\theta = 2$. The roots are $\theta = 0.95532$ and $\theta = \pi - 0.95532 = 2.18628$. If $\sin\theta = 0$, then $\theta = \pi$, and the knot is a node. With $f = \theta c_1/(2\pi a)$ the first three frequencies are
 $$ f_1 = \qty{19.232}{Hz} , \qquad f_2 = \qty{44.013}{Hz} , \qquad f_3 = \qty{63.246}{Hz} . $$
 
-*Check.* The first frequency lies between \qty{15.8}{Hz} and \qty{31.6}{Hz}, and nearer the heavy one, since the heavy half holds four fifths of the mass. The ratios are $1 : 2.289 : 3.289$, not $1 : 2 : 3$. In the third mode the knot stands still, so each half swings on its own: one half-wave of the light cord and two of the heavy cord, both at \qty{63.246}{Hz}.
+*Check.* The first frequency lies between \qty{15.8}{Hz} and \qty{31.6}{Hz}, and nearer the heavy one, since the heavy half holds four fifths of the mass. The ratios are $1 : 2.289 : 3.289$, not $1 : 2 : 3$. In the third mode the knot stands still, so each half swings on its own. The light cord holds one half-wave and the heavy cord two, both at \qty{63.246}{Hz}.
 :::
 
-@fig:stl-two-density draws the three modes. The heavy half has the shorter waves, so the hump of the first mode leans into it, and its largest swing is \qty{0.59}{m} from the light end.
+@fig:stl-two-density draws the three modes. The heavy half has the shorter waves, so the hump of the first mode leans into it. Its largest swing is \qty{0.59}{m} from the light end.
 
 ::: figure fig:stl-two-density {fig=f4-08-two-density width=1 interactive=stl-string}
 The first three modes of the string of @ex:stl-two-densities, with the light cord of \qty{1.0}{g/m} on the left half and the cord of \qty{4.0}{g/m} on the right half (shaded). (a) Mode 1 at \qty{19.232}{Hz} (accent), (b) mode 2 at \qty{44.013}{Hz}, (c) mode 3 at \qty{63.246}{Hz}, with a node at the knot. On the heavy half each wave is half as long. In the moving figure, two sliders set the two densities from \qty{0.5}{g/m} to \qty{8}{g/m}.

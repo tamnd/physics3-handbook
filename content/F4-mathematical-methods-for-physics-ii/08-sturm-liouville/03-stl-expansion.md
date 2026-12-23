@@ -18,15 +18,15 @@ The frequencies are no longer whole multiples of $\omega_1$, so the shape of the
 
 ## The tilted chain
 
-Lay a straight stick along a chain \qty{80}{cm} long, turn the stick about the hook until the lower end sits a few centimetres aside, and pull the stick away. With $u = x/L$ and the swing at the lower end as the unit, the chain starts in the shape $f = 1 - u$. Its weight is $w = 1$, so the coefficients need only the norms of @fig:stl-zeros and one integral each. @eq:stl-coefficients gives
+Lay a straight stick along a chain \qty{80}{cm} long. Turn the stick about the hook until the lower end sits a few centimetres aside, and pull the stick away. With $u = x/L$ and the swing at the lower end as the unit, the chain starts in the shape $f = 1 - u$. Its weight is $w = 1$, so the coefficients need only the norms of @fig:stl-zeros and one integral each. @eq:stl-coefficients gives
 $$ c_1 = 1.10802 , \qquad c_2 = -0.13978 , \qquad c_3 = 0.04548 , \qquad c_4 = -0.02099 , $$
-with the norms $N_n/L = 0.26951$, $0.11578$, $0.07369$ and $0.05404$. The coefficients fall fast, and they change sign, because the higher modes correct the first one in turn. At the lower end every mode has the value $1$, so the sum there is $c_1 + c_2 + \dots$, which is $1.108$, $0.968$, $1.014$ and $0.993$ after one to four terms (@fig:stl-expansion).
+with the norms $N_n/L = 0.26951$, $0.11578$, $0.07369$ and $0.05404$. The coefficients fall fast, and they change sign, because the higher modes correct the first one in turn. At the lower end every mode has the value $1$, so the sum there is $c_1 + c_2 + \dots$. After one to four terms it is $1.108$, $0.968$, $1.014$ and $0.993$ (@fig:stl-expansion).
 
 ::: figure fig:stl-expansion {fig=f4-08-expansion width=1}
 The straight chain of the tilt, $f = 1 - u$, written as a sum of the modes of the chain, with the height $u = x/L$ up the page. (a) The shape (accent) and the sums of one and two modes (dashed and dotted). (b) The error of the sums of one, two and three modes. The largest error sits at the lower end, $0.108$, $0.032$ and $0.014$ of the starting swing.
 :::
 
-So the chain swings almost wholly in its first mode. Mode 2 starts with $0.126$ of the swing of mode 1 at the lower end, and it shows as a small wiggle that runs over the swing at $\qty{1.54}{Hz}$.
+So the chain swings almost wholly in its first mode. Mode 2 starts with $0.126$ of the swing of mode 1 at the lower end. It shows as a small wiggle that runs over the swing at $\qty{1.54}{Hz}$.
 
 ## The mean-square error
 

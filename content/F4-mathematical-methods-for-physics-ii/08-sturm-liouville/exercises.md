@@ -15,7 +15,7 @@ Go back to @fig:stl-predict and to your prediction. The string is the one of @ex
 ## One form for many problems
 
 ::: exercise exr:stl-cone {level=2 kind=derivation}
-A copper rod is turned to a slim cone cut off at both ends, so that its section grows as $A \propto x^2$ from $x_0 = \qty{0.10}{m}$ to $x_1 = \qty{0.30}{m}$, measured from the tip of the full cone (@fig:stl-exr-cone). It is wrapped in foam, and both ends are held in ice water. Copper has $D = \qty{1.16e-4}{m^2/s}$. (a) Write the mode equation of @sec:stl-form, and put $X = Y/x$ to show that $Y'' + (\lambda/D)\,Y = 0$. (b) Show that the modes are $X_n = \sin\bigl(n\pi(x - x_0)/\ell\bigr)/x$, with $\ell = x_1 - x_0$, and find $\tau_1 = 1/\lambda_1$ and $\tau_2$. (c) Where does the first mode have its peak? (d) Show that $X_1$ and $X_2$ are orthogonal with the weight $x^2$, and find their overlap without it.
+A copper rod is turned to a slim cone cut off at both ends (@fig:stl-exr-cone). Its section grows as $A \propto x^2$ from $x_0 = \qty{0.10}{m}$ to $x_1 = \qty{0.30}{m}$, measured from the tip of the full cone. It is wrapped in foam, and both ends are held in ice water. Copper has $D = \qty{1.16e-4}{m^2/s}$. (a) Write the mode equation of @sec:stl-form, and put $X = Y/x$ to show that $Y'' + (\lambda/D)\,Y = 0$. (b) Show that the modes are $X_n = \sin\bigl(n\pi(x - x_0)/\ell\bigr)/x$, with $\ell = x_1 - x_0$, and find $\tau_1 = 1/\lambda_1$ and $\tau_2$. (c) Where does the first mode have its peak? (d) Show that $X_1$ and $X_2$ are orthogonal with the weight $x^2$, and find their overlap without it.
 :::
 
 ::: figure fig:stl-exr-cone {fig=f4-08-exr-cone width=0.8}
@@ -37,7 +37,7 @@ The zeros of $S$ are $1.4458$, $7.6178$, $18.7218$ and $34.7601$. (a) Find the t
 :::
 
 ::: exercise exr:stl-springs {level=2 kind=derivation}
-The cord of \qty{1.0}{g/m} of @ex:stl-two-densities, \qty{1.0}{m} long at \qty{4.0}{N}, is tied along its length to a bed of soft springs with $s = \qty{40}{N/m^2}$, the last row of the table of @sec:stl-form. (a) Show that the modes are still $\sin(n\pi x/L)$, with $\omega_n^2 = \bigl(F_\mathrm{T}(n\pi/L)^2 + s\bigr)/\mu$. (b) Find $f_1$, $f_2$ and $f_3$, and their ratios. (c) Use the quotient of @sec:stl-rayleigh to show that $\omega^2 > 0$ for every mode whenever $s \ge 0$. (d) What would a negative $s$ mean, and what would the string do if $\omega_1^2 < 0$?
+The cord of \qty{1.0}{g/m} of @ex:stl-two-densities, \qty{1.0}{m} long at \qty{4.0}{N}, is tied along its length to a bed of soft springs. Their stiffness is $s = \qty{40}{N/m^2}$, as in the last row of the table of @sec:stl-form. (a) Show that the modes are still $\sin(n\pi x/L)$, with $\omega_n^2 = \bigl(F_\mathrm{T}(n\pi/L)^2 + s\bigr)/\mu$. (b) Find $f_1$, $f_2$ and $f_3$, and their ratios. (c) Use the quotient of @sec:stl-rayleigh to show that $\omega^2 > 0$ for every mode whenever $s \ge 0$. (d) What would a negative $s$ mean, and what would the string do if $\omega_1^2 < 0$?
 :::
 
 ## Expanding in modes

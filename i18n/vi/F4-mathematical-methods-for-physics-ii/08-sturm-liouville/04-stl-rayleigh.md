@@ -1,7 +1,7 @@
 ---
 title: Thương Rayleigh
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/04-stl-rayleigh.md
-source_hash: "6a32ddbc"
+source_hash: "00a0f50c"
 translator: agent
 reviewed_by: ""
 ---
