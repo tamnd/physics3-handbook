@@ -1,7 +1,7 @@
 ---
 title: Điều kiện cân bằng
 source: content/T1-thermal-physics/12-phase-equilibria/02-phs-equilibrium.md
-source_hash: "93223586"
+source_hash: "31fad08c"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Nó đo bằng jun trên mol. Dạng thứ hai là phần năng lượng Gibbs m
 
 Chia @eq:fre-dg cho $n$. Với $S_\mathrm{m} = S/n$ và $V_\mathrm{m} = V/n$, entropy và thể tích của một mol,
 $$ \mathrm{d}\mu = -S_\mathrm{m}\,\mathrm{d}T + V_\mathrm{m}\,\mathrm{d}p . $$ {#eq:phs-dmu}
-Vậy $\mu$ giảm khi nhiệt độ tăng, và giảm nhanh hơn với pha có entropy lớn hơn. Nó tăng theo áp suất, nhanh hơn với pha có thể tích lớn hơn. Với khí lí tưởng ở nhiệt độ không đổi, $V_\mathrm{m} = RT/p$, và @eq:phs-dmu cộng dồn thành
+Vậy $\mu$ giảm khi nhiệt độ tăng, giảm nhanh hơn với pha có entropy lớn hơn, còn theo áp suất thì tăng, tăng nhanh hơn với pha có thể tích lớn hơn. Với khí lí tưởng ở nhiệt độ không đổi, $V_\mathrm{m} = RT/p$, và @eq:phs-dmu cộng dồn thành
 $$ \mu(T, p) = \mu(T, p_0) + RT\ln\frac{p}{p_0} . $$ {#eq:phs-mu-gas}
 Chất lỏng có thể tích nhỏ và hầu như không đổi, nên $\mu$ của nó chỉ tăng thêm $V_\mathrm{m}(p - p_0)$. Với nước, $V_\mathrm{m} = \qty{1.81e-5}{m^3/mol}$, và thêm một atmôtphe chỉ cộng chưa tới \qty{2}{J/mol}.
 
@@ -49,13 +49,13 @@ Ba pha cân bằng cần cùng lúc $\mu_1 = \mu_2$ và $\mu_2 = \mu_3$. Đó l�
 
 ## Hai đường của nước
 
-@eq:phs-dmu cho biết mỗi đường $\mu$ cong ra sao. Ở áp suất không đổi, độ dốc của $\mu$ theo $T$ là $-S_\mathrm{m}$. Một mol hơi nước ở \qty{100}{°C} có $S_\mathrm{m} = \qty{132.5}{J/(mol.K)}$, còn một mol nước lỏng có \qty{23.5}{J/(mol.K)}. Vậy đường của hơi dốc xuống mạnh hơn năm lần. Hai đường cắt nhau một lần, ở nhiệt độ sôi (@fig:phs-gibbs). Dưới điểm ấy, chất lỏng có $\mu$ thấp hơn và là bền; trên điểm ấy, hơi là bền.
+@eq:phs-dmu cho biết mỗi đường $\mu$ cong ra sao. Ở áp suất không đổi, độ dốc của $\mu$ theo $T$ là $-S_\mathrm{m}$. Một mol hơi nước ở \qty{100}{°C} có $S_\mathrm{m} = \qty{132.5}{J/(mol.K)}$, còn một mol nước lỏng có \qty{23.5}{J/(mol.K)}. Vậy đường của hơi dốc xuống mạnh hơn năm lần, và hai đường cắt nhau một lần, ở nhiệt độ sôi (@fig:phs-gibbs). Dưới điểm ấy, chất lỏng có $\mu$ thấp hơn và là bền; trên điểm ấy, hơi là bền.
 
 ::: figure fig:phs-gibbs {fig=t1-12-gibbs width=0.9 interactive=phs-gibbs}
 Thế hóa học của nước lỏng và của hơi nước theo nhiệt độ, từ số liệu NIST [@lemmon2026]. Cả hai tính từ mốc của bộ số liệu, trong đó chất lỏng ở điểm ba có năng lượng bằng không và entropy bằng không. Đường liền của hơi ứng với \qty{101.325}{kPa}, đường nét đứt ứng với \qty{33.7}{kPa}, áp suất trên đỉnh Everest [@west1983]. Đường của chất lỏng hầu như không dịch chuyển. Các giao điểm đánh dấu nhiệt độ sôi, \qty{99.97}{°C} và \qty{71.8}{°C}.
 :::
 
-Hạ áp suất xuống thì @eq:phs-mu-gas dời đường của hơi xuống một lượng $RT\ln(p/p_0)$. Ở \qty{33.7}{kPa} và gần \qty{345}{K}, lượng ấy là \qty{-3.16}{kJ/mol}. Đường của chất lỏng dịch chừng một jun. Giao điểm trượt sang trái, về nhiệt độ thấp hơn, và trượt xa vì hai đường gặp nhau dưới một góc nhỏ. Đây là lời đáp đầu tiên cho câu hỏi của chương. Trên núi, hơi có thế thấp hơn, nên chất lỏng nhường chỗ cho nó sớm hơn. @sec:phs-clapeyron tìm xem giao điểm dời đi bao xa.
+Hạ áp suất xuống thì @eq:phs-mu-gas dời đường của hơi xuống một lượng $RT\ln(p/p_0)$. Ở \qty{33.7}{kPa} và gần \qty{345}{K}, lượng ấy là \qty{-3.16}{kJ/mol}, trong khi đường của chất lỏng dịch chừng một jun. Giao điểm trượt sang trái, về nhiệt độ thấp hơn, và trượt xa vì hai đường gặp nhau dưới một góc nhỏ. Đây là lời đáp đầu tiên cho câu hỏi của chương: trên núi, hơi có thế thấp hơn, nên chất lỏng nhường chỗ cho nó sớm hơn. @sec:phs-clapeyron tìm xem giao điểm dời đi bao xa.
 
 ::: example ex:phs-steam-table (Hai thế bằng nhau trong bảng hơi nước)
 Ở \qty{373.15}{K}, số liệu NIST cho chất lỏng $h_\mathrm{l} = \qty{419.17}{kJ/kg}$ và $s_\mathrm{l} = \qty{1.3072}{kJ/(kg.K)}$. Với hơi, số liệu cho $h_\mathrm{v} = \qty{2675.6}{kJ/kg}$ và $s_\mathrm{v} = \qty{7.3541}{kJ/(kg.K)}$ [@lemmon2026]. Hãy thử @eq:phs-equal-g trên các số này.
@@ -79,7 +79,7 @@ Hơi ở $p_\mathrm{s}$ có $\mu$ bằng của chất lỏng. Vậy hơi trong p
 *Kiểm tra.* Chất lỏng nằm dưới không khí ở \qty{101.3}{kPa}, chứ không ở $p_\mathrm{s}$. Điều ấy nâng $\mu$ của nó thêm $V_\mathrm{m}(p - p_\mathrm{s}) = 1{,}81 \times 10^{-5} \times 98155 = \qty{1.78}{J/mol}$, chỉ bằng một phần nghìn hiệu số.
 :::
 
-Ở độ ẩm tương đối 100 %, hiệu số bằng không, và vũng nước trong bóng râm vẫn ướt. Trên mức ấy, hơi có $\mu$ cao hơn, và nước từ không khí đọng thành sương trên cốc lạnh. Tốc độ khô lại là chuyện khác. Nó phụ thuộc vào việc hơi rời khỏi mặt nước nhanh tới đâu, và gió giúp điều đó. Thế hóa học chỉ quyết định chiều đi và trạng thái cuối.
+Ở độ ẩm tương đối 100 %, hiệu số bằng không, và vũng nước trong bóng râm vẫn ướt. Trên mức ấy, hơi có $\mu$ cao hơn, và nước từ không khí đọng thành sương trên cốc lạnh. Tốc độ khô lại là chuyện khác: nó phụ thuộc vào việc hơi rời khỏi mặt nước nhanh tới đâu, vì thế gió giúp khô nhanh. Thế hóa học chỉ quyết định chiều đi và trạng thái cuối.
 
 ::: check chk:phs-equilibrium
 1. Một viên nước đá ở \qty{-5}{°C} nằm trên một tảng nước đá ở \qty{-5}{°C}. Cái nào có $\mu$ cao hơn, và có gì xảy ra không?
