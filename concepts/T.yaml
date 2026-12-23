@@ -628,37 +628,42 @@
 - id: virial-expansion
   term:
     en: virial expansion
-  home: T1/13-real-gases
+    vi: khai triển virial
+  home: T1/13-real-gases/01-rgs-virial
   prerequisites: [ideal-gas-law]
 - id: compressibility-factor
   term:
     en: compressibility factor
-  home: T1/13-real-gases
+    vi: hệ số nén
+  home: T1/13-real-gases/01-rgs-virial
   prerequisites: [ideal-gas-law]
 - id: van-der-waals-equation
   term:
     en: van der Waals equation
-  home: T1/13-real-gases
+    vi: phương trình van der Waals
+  home: T1/13-real-gases/02-rgs-van-der-waals
   prerequisites: [equation-of-state]
 - id: maxwell-construction
   term:
     en: Maxwell construction
-  home: T1/13-real-gases
+    vi: phép dựng Maxwell
+  home: T1/13-real-gases/02-rgs-van-der-waals
   prerequisites: [van-der-waals-equation, gibbs-free-energy]
 - id: law-of-corresponding-states
   term:
     en: law of corresponding states
-  home: T1/13-real-gases
+    vi: định luật các trạng thái tương ứng
+  home: T1/13-real-gases/03-rgs-critical
   prerequisites: [critical-point, van-der-waals-equation]
 - id: joule-thomson-effect
   term:
     en: Joule-Thomson effect
-  home: T1/13-real-gases
+  home: T1/13-real-gases/05-rgs-joule-thomson
   prerequisites: [enthalpy]
 - id: inversion-temperature
   term:
     en: inversion temperature
-  home: T1/13-real-gases
+  home: T1/13-real-gases/05-rgs-joule-thomson
   prerequisites: [joule-thomson-effect]
 # Chapter 14, 14-statistics
 - id: microstate

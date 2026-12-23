@@ -1473,6 +1473,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat capacity of a body
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the third virial coefficient'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the number in the law of the moving edge'
@@ -2093,6 +2096,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the compressibility factor of a gas
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the compressibility factor of a gas'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the charge number, the number of protons'
@@ -3026,6 +3032,9 @@ symbols:
     local:
       - scope: B1/02-running-and-jumping
         meaning: the take-off speed
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the volume of one molecule'
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the speed of the particle far from the nucleus'
@@ -3465,6 +3474,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the side of the cube that one molecule takes up
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the van der Waals constant of the attraction'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the length of a step of a random walk'
@@ -3802,6 +3814,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the amount of dissolved substance per kilogram of water
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the van der Waals constant of the size'
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the diameter of a blur disc'
@@ -4680,6 +4695,9 @@ symbols:
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the distance from the touching edge of two plates
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the share of the moles that is gas'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the height above the layer, the place along a line, or $h/h_\text{J}$'
@@ -5664,6 +5682,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the binding energy of a nucleus'
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the second virial coefficient'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the magnetic field'
@@ -6336,6 +6357,9 @@ symbols:
       # T1 chapter 12, Phase equilibria
       - scope: T1/12-phase-equilibria
         meaning: 'the temperature of the critical point'
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the critical temperature'
   - latex: '\bar m'
     macro: '\bar m'
     meaning: 'the mean mass of a particle of a gas'
@@ -6438,6 +6462,10 @@ symbols:
     meaning: the contact potential of two metals
     concept: contact-potential
     volume: Q1
+    local:
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the critical molar volume'
   - latex: '\phi_\mathrm{E}'
     macro: '\phi_\mathrm{E}'
     meaning: the work function of the emitter
@@ -7787,6 +7815,34 @@ symbols:
     macro: 'W_\mathrm{av}'
     meaning: 'the available work'
     volume: T1
+  - latex: 'T_\mathrm{B}'
+    macro: 'T_\mathrm{B}'
+    meaning: 'the Boyle temperature, at which the second virial coefficient is zero'
+    volume: T1
+  - latex: 'V_\mathrm{l}'
+    macro: 'V_\mathrm{l}'
+    meaning: 'the molar volume of a liquid in equilibrium with its gas'
+    volume: T1
+  - latex: 'V_\mathrm{g}'
+    macro: 'V_\mathrm{g}'
+    meaning: 'the molar volume of a gas in equilibrium with its liquid'
+    volume: T1
+  - latex: 'Z_\mathrm{c}'
+    macro: 'Z_\mathrm{c}'
+    meaning: 'the compressibility factor at the critical point'
+    volume: T1
+  - latex: 'T_\mathrm{r}'
+    macro: 'T_\mathrm{r}'
+    meaning: 'the reduced temperature, $T/T_\mathrm{c}$'
+    volume: T1
+  - latex: 'p_\mathrm{r}'
+    macro: 'p_\mathrm{r}'
+    meaning: 'the reduced pressure, $p/p_\mathrm{c}$'
+    volume: T1
+  - latex: 'V_\mathrm{r}'
+    macro: 'V_\mathrm{r}'
+    meaning: 'the reduced molar volume, $V_\mathrm{m}/V_\mathrm{c}$'
+    volume: T1
   - latex: 'F_\mathrm{c}'
     macro: 'F_\mathrm{c}'
     meaning: 'the Faraday constant, the charge of one mole of electrons'
@@ -7900,6 +7956,10 @@ symbols:
     macro: 'p_\mathrm{s}'
     meaning: the saturation vapour pressure
     volume: B1
+    local:
+      # T1 chapter 13, Real gases
+      - scope: T1/13-real-gases
+        meaning: 'the pressure at which liquid and gas are in equilibrium'
   - latex: 'h_\mathrm{v}'
     macro: 'h_\mathrm{v}'
     meaning: the enthalpy per kilogram of the vapour
