@@ -4747,6 +4747,86 @@ entries:
     vi: thấu kính tiêu sắc
     home: E3
     source: university textbooks
+  - en: magnifier
+    vi: kính lúp
+    home: E3
+    source: university textbooks
+  - en: microscope
+    vi: kính hiển vi
+    home: E3
+    source: university textbooks
+  - en: telescope
+    vi: kính thiên văn
+    home: E3
+    source: university textbooks
+  - en: myopia
+    vi: cận thị
+    home: E3
+    source: university textbooks
+  - en: hyperopia
+    vi: viễn thị
+    home: E3
+    source: university textbooks
+  - en: presbyopia
+    vi: lão thị
+    home: E3
+    source: university textbooks
+  - en: far point
+    vi: điểm cực viễn
+    home: E3
+    source: university textbooks
+  - en: retina
+    vi: màng lưới
+    home: E3
+    source: university textbooks
+  - en: cornea
+    vi: giác mạc
+    home: E3
+    source: university textbooks
+  - en: crystalline lens
+    vi: thể thủy tinh
+    home: E3
+    source: university textbooks
+  - en: iris
+    vi: mống mắt
+    home: E3
+    source: university textbooks
+  - en: ciliary muscle
+    vi: cơ mi
+    home: E3
+    source: university textbooks
+  - en: astigmatism
+    vi: loạn thị
+    home: E3
+    source: university textbooks
+  - en: tube length
+    vi: độ dài quang học
+    home: E3
+    source: university textbooks
+  - en: field stop
+    vi: lỗ chắn trường
+    home: E3
+    source: university textbooks
+  - en: apparent field
+    vi: thị trường biểu kiến
+    home: E3
+    source: university textbooks
+  - en: amplitude of accommodation
+    vi: biên độ điều tiết
+    home: E3
+    source: university textbooks
+  - en: reduced eye
+    vi: mắt rút gọn
+    home: E3
+    source: university textbooks
+  - en: normal adjustment
+    vi: ngắm chừng ở vô cực
+    home: E3
+    source: university textbooks
+  - en: afocal system
+    vi: hệ vô tiêu
+    home: E3
+    source: university textbooks
   - en: accommodation
     vi: sự điều tiết của mắt
     home: E3
