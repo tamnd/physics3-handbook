@@ -1,12 +1,12 @@
 ---
 title: Sự dâng mao dẫn
 source: content/B1-physics-of-everyday-things/08-water-at-small-scales/03-srf-capillary-rise.md
-source_hash: "2d73ac9c"
+source_hash: "cf06f321"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy nhìn mép nước trong một cái cốc thủy tinh sạch. Chỗ nước gặp thủy tinh, nó không nằm phẳng mà cong lên thành cốc một hai milimét. Trong một nhiệt kế thủy ngân kiểu cũ, sợi bạc cong theo chiều ngược lại, cong xuống ở thành ống. Đặt một ống thủy tinh mảnh vào nước, và nước bên trong leo lên cao hơn hẳn mức nước bên ngoài. Cả ba đều đến từ một chỗ gặp: đường mà chất lỏng, chất rắn và không khí chạm nhau. Điều xảy ra trên đường ấy quyết định một chất lỏng leo lên trong ống hay bị đẩy xuống, và đi xa tới đâu.
+Hãy nhìn mép nước trong một cái cốc thủy tinh sạch. Chỗ nước gặp thủy tinh, nó không nằm phẳng mà cong lên thành cốc vài milimét. Trong một nhiệt kế thủy ngân kiểu cũ, sợi bạc cong theo chiều ngược lại, cong xuống ở thành ống. Đặt một ống thủy tinh mảnh vào nước, và nước bên trong leo lên cao hơn hẳn mức nước bên ngoài. Cả ba đều đến từ một chỗ gặp: đường mà chất lỏng, chất rắn và không khí chạm nhau. Điều xảy ra trên đường ấy quyết định một chất lỏng leo lên trong ống hay bị đẩy xuống, và đi xa tới đâu.
 
 ## Góc tiếp xúc
 
@@ -43,13 +43,13 @@ với độ dài mao dẫn của @eq:srf-capillary-length. Một vũng nước t
 
 ## Định luật Jurin
 
-Bây giờ dựng một ống thủy tinh hẹp có bán kính trong $r$ vào nước. Nước dính ướt thủy tinh, nên gần thành ống mặt nước cong lên. Trong một ống hẹp hơn $\ell_\mathrm{c}$, cả mặt nước ngang qua ống cong thành một chỗ lõm, gọi là *mặt khum*. Mặt nước kéo lên thành ống dọc khắp đường tiếp xúc, và thành ống kéo nước lên lại. Nước leo lên cho tới khi trọng lượng của cột nước cân bằng với lực kéo này (@fig:srf-tubes).
+Bây giờ dựng một ống thủy tinh hẹp có bán kính trong $r$ vào nước. Nước dính ướt thủy tinh, nên gần thành ống mặt nước cong lên. Trong một ống hẹp hơn $\ell_\mathrm{c}$, cả mặt nước ngang qua ống cong thành một chỗ lõm, gọi là *mặt khum*. Mặt nước kéo thành ống xuống dọc khắp đường tiếp xúc, và ngược lại thành ống kéo nước lên. Nước leo lên cho tới khi trọng lượng của cột nước cân bằng với lực kéo này (@fig:srf-tubes).
 
 ::: figure fig:srf-tubes {fig=b1-08-tubes width=1}
-Sự dâng mao dẫn trong ba ống thủy tinh có bán kính trong khác nhau. Nước đứng cao nhất trong ống hẹp nhất. Bên phải: các lực lên cột nước được nâng lên, bán kính $r$ và chiều cao $h$. Mặt nước kéo lên với $\gamma\cos\theta_\mathrm{c}$ trên mỗi mét của đường tiếp xúc dài $2\pi r$, còn trọng lượng $\rho g\,\pi r^2 h$ kéo xuống. Chiều rộng không vẽ theo tỉ lệ.
+Sự dâng mao dẫn trong ba ống thủy tinh có bán kính trong khác nhau. Nước đứng cao nhất trong ống hẹp nhất. Bên phải: các lực lên cột nước được nâng lên, bán kính $r$ và chiều cao $h$. Ở thành ống, cột nước bị kéo lên với $\gamma\cos\theta_\mathrm{c}$ trên mỗi mét của đường tiếp xúc dài $2\pi r$, còn trọng lượng $\rho g\,\pi r^2 h$ kéo xuống. Chiều rộng không vẽ theo tỉ lệ.
 :::
 
-Đường tiếp xúc chạy vòng bên trong ống, dài $2\pi r$. Trên mỗi mét của nó, mặt nước kéo với $\gamma$ dọc theo chính nó. Mặt nước rời thành ống dưới góc $\theta_\mathrm{c}$, nên phần hướng lên của lực kéo này là $\gamma\cos\theta_\mathrm{c}$. Cột nước phía trên mức bên ngoài có thể tích $\pi r^2 h$ và trọng lượng $\rho g\,\pi r^2 h$. Khi đứng yên, hai lực bằng nhau: $2\pi r\,\gamma\cos\theta_\mathrm{c} = \rho g\,\pi r^2 h$. Vậy chiều cao dâng lên là
+Đường tiếp xúc chạy vòng bên trong ống, dài $2\pi r$. Trên mỗi mét của nó, mặt nước kéo với $\gamma$ dọc theo chính nó. Mặt nước rời thành ống dưới góc $\theta_\mathrm{c}$, nên phần hướng lên của lực mà thành ống kéo nước là $\gamma\cos\theta_\mathrm{c}$. Cột nước phía trên mức bên ngoài có thể tích $\pi r^2 h$ và trọng lượng $\rho g\,\pi r^2 h$. Khi đứng yên, hai lực bằng nhau: $2\pi r\,\gamma\cos\theta_\mathrm{c} = \rho g\,\pi r^2 h$. Vậy chiều cao dâng lên là
 $$ h = \frac{2\gamma\cos\theta_\mathrm{c}}{\rho g r} = \frac{2\ell_\mathrm{c}^2\cos\theta_\mathrm{c}}{r} . $$ {#eq:srf-jurin}
 Năm 1718 Jurin tìm ra rằng chiều cao tỉ lệ nghịch với bán kính của ống [@jurin1718], và @eq:srf-jurin mang tên ông. Áp suất Laplace cho cùng đáp số. Mặt khum là một phần của mặt cầu bán kính $r/\cos\theta_\mathrm{c}$. Theo @eq:srf-laplace, nước ngay dưới nó có áp suất thấp hơn áp suất không khí một lượng $2\gamma\cos\theta_\mathrm{c}/r$. Lực hút ấy đỡ một cột nước có $\rho g h$ bằng nó.
 
@@ -72,6 +72,8 @@ $$ r = \frac{2\gamma}{\rho g h} = \frac{2 \times \qty{0.0727}{N/m}}{\qty{998.2}{
 *Kiểm tra.* Ống $\qty{0.50}{mm}$ bằng khoảng một phần năm $\ell_\mathrm{c}$, đủ hẹp cho @eq:srf-jurin. Một ống $\qty{0.148}{µm}$ mảnh hơn một sợi tóc vài trăm lần.
 :::
 
+Kết quả này cũng trả lời hai câu hỏi ở đầu chương. Nước đứng cao nhất trong ống hẹp nhất, còn trong một ống rộng bằng ngón tay nó hầu như không dâng. Một giọt nước rửa bát hạ $\gamma$ xuống khoảng một nửa, và nước trong mỗi ống hẹp tụt xuống còn khoảng một nửa chiều cao.
+
 Thủy ngân làm điều ngược lại. Nó không dính ướt thủy tinh, với $\theta_\mathrm{c} = \qty{140}{°}$, và mặt khum của nó phồng lên ở giữa. Trong một ống thủy tinh bán kính $\qty{0.50}{mm}$, @eq:srf-jurin cho $h = 2 \times \qty{0.465}{N/m} \times \cos\qty{140}{°}/(\qty{13600}{kg/m^3} \times \qty{9.81}{m/s^2} \times \qty{5.0e-4}{m}) = \qty{-1.07}{cm}$. Thủy ngân đứng thấp hơn mức bên ngoài $\qty{1.07}{cm}$.
 
 @fig:srf-jurin-log vẽ @eq:srf-jurin trên các trục lôgarit. Ở đó quan hệ tỉ lệ nghịch với bán kính là một đường thẳng: chiều cao giảm mười lần khi bán kính tăng mười lần. Đường ấy đúng khi $r$ nhỏ hơn hẳn $\ell_\mathrm{c}$. Gần $\ell_\mathrm{c}$ sự dâng lên thôi bám theo nó, và giảm xuống thành chỗ cong nhỏ ở thành của một cái cốc rộng.
@@ -82,7 +84,7 @@ Chiều cao của sự dâng mao dẫn của nước ở $\qty{20}{°C}$ trong m
 
 ## Nước giữa hai tấm kính
 
-Hai tấm kính phẳng đặt đối mặt nhau với một khe hẹp $d$ cư xử như một cái ống, nhưng với đường tiếp xúc thẳng. Lấy một mét dọc theo hai tấm. Mặt nước kéo lên với $\gamma\cos\theta_\mathrm{c}$ dọc theo một đường trên mỗi tấm, nên tổng cộng là $2\gamma\cos\theta_\mathrm{c}$. Phần nước được nâng lên là một lớp dày $d$ và cao $h$, có trọng lượng $\rho g\,d h$ cho mỗi mét. Sự cân bằng cho
+Hai tấm kính phẳng đặt đối mặt nhau với một khe hẹp $d$ cư xử như một cái ống, nhưng với đường tiếp xúc thẳng. Lấy một mét dọc theo hai tấm. Nước bị kéo lên với $\gamma\cos\theta_\mathrm{c}$ dọc theo một đường trên mỗi tấm, nên tổng cộng là $2\gamma\cos\theta_\mathrm{c}$. Phần nước được nâng lên là một lớp dày $d$ và cao $h$, có trọng lượng $\rho g\,d h$ cho mỗi mét. Sự cân bằng cho
 $$ h = \frac{2\gamma\cos\theta_\mathrm{c}}{\rho g d} , $$ {#eq:srf-plates}
 tức là chiều cao trong một ống tròn bán kính $d$. Một khe $\qty{0.20}{mm}$ nâng nước lên $\qty{7.42}{cm}$.
 

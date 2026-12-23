@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="375.43pt" height="141.24pt" viewBox="0 0 375.43 141.24">
 <!-- figure f4-06-xt from figs/F4/f4-06-xt.py, function xt; fig:pde-xt -->
-<metadata id="m3-figure">{"name": "f4-06-xt", "source": "figs/F4/f4-06-xt.py", "function": "xt", "labels": ["fig:pde-xt"], "sha256": "77482760f67451f16f8cc54325c12df8c168f039fce3801dce3b7bebff4b3719", "sidecar": "25516d1d76d602a78ae48efc6f2c0341618e1462d974a76432701213e412ed51", "alt": "(a) Time upwards from 0 to 1 s, position across in millimetres. A shaded band about the middle, narrow at the bottom, widens quickly at first and then more and more slowly, to about plus and minus 15 mm for one width and 30 mm for two widths at 1 s. (b) Time upwards from 0 to 0.6 ms, position across in centimetres. Two shaded bands of fixed width start together at the middle and run apart along straight lines to plus and minus 26 cm."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-xt", "source": "figs/F4/f4-06-xt.py", "function": "xt", "labels": ["fig:pde-xt"], "sha256": "6cfb0594a335de661a0c46417294af4f1adfdc834597da890c4e1a7b3a75e6e5", "sidecar": "25516d1d76d602a78ae48efc6f2c0341618e1462d974a76432701213e412ed51", "alt": "(a) Time upwards from 0 to 1 s, position across in millimetres. A shaded band about the middle, narrow at the bottom, widens quickly at first and then more and more slowly, to about plus and minus 15 mm for one width and 30 mm for two widths at 1 s. (b) Time upwards from 0 to 0.6 ms, position across in centimetres. Two shaded bands of fixed width start together at the middle and run apart along straight lines to plus and minus 26 cm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

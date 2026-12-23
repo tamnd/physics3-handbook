@@ -1,7 +1,7 @@
 ---
 title: Áp suất trong giọt và bong bóng
 source: content/B1-physics-of-everyday-things/08-water-at-small-scales/02-srf-pressure-in-drops.md
-source_hash: "2fd662b3"
+source_hash: "6f588c88"
 translator: agent
 reviewed_by: ""
 ---
@@ -20,7 +20,7 @@ Một áp suất như nhau trên khắp một mặt kín không cho lực tổng
 $$ \Delta p = \frac{2\gamma}{R} . $$ {#eq:srf-laplace}
 
 ::: definition def:srf-laplace-pressure (Áp suất Laplace)
-**Áp suất Laplace** là độ chênh áp suất qua một mặt cong của chất lỏng. Áp suất cao hơn ở phía lõm, phía mà mặt ngoài cong vòng quanh. Với một hình cầu bán kính $R$, nó là $\Delta p = 2\gamma/R$, như trong @eq:srf-laplace.
+**Áp suất Laplace** là độ chênh áp suất qua một mặt cong của chất lỏng. Áp suất cao hơn ở phía lõm, phía có tâm của mặt cong. Với một hình cầu bán kính $R$, nó là $\Delta p = 2\gamma/R$, như trong @eq:srf-laplace.
 :::
 
 Một bong bóng xà phòng khác một giọt nước ở một điểm: màng của nó có hai mặt sát nhau, một mặt phía ngoài và một mặt phía trong. Mỗi mặt cho độ chênh $2\gamma/R$, nên áp suất của không khí bên trong bong bóng cao hơn bên ngoài một lượng

@@ -2,7 +2,7 @@
 title: Capillary rise
 ---
 
-Look at the edge of the water in a clean glass. Where the water meets the glass it does not stay flat, but curves up the wall by a millimetre or two. In an old mercury thermometer the silver thread curves the other way, down at the wall. Put a thin glass tube into the water, and the water inside climbs well above the level outside. All three come from one meeting: the line where the liquid, the solid and the air touch. What happens on that line decides whether a liquid climbs a tube or is pushed down in it, and how far.
+Look at the edge of the water in a clean glass. Where the water meets the glass it does not stay flat, but curves up the wall by a few millimetres. In an old mercury thermometer the silver thread curves the other way, down at the wall. Put a thin glass tube into the water, and the water inside climbs well above the level outside. All three come from one meeting: the line where the liquid, the solid and the air touch. What happens on that line decides whether a liquid climbs a tube or is pushed down in it, and how far.
 
 ## The contact angle
 
@@ -39,13 +39,13 @@ with the capillary length of @eq:srf-capillary-length. A puddle of water on wax 
 
 ## Jurin's law
 
-Now stand a narrow glass tube of inner radius $r$ in water. The water wets the glass, so near the wall its surface turns up. In a tube narrower than $\ell_\mathrm{c}$ the whole surface across the tube curves into a hollow, the *meniscus*. The surface pulls up on the wall all round the contact line, and the wall pulls the water up in return. The water climbs until the weight of the column balances this pull (@fig:srf-tubes).
+Now stand a narrow glass tube of inner radius $r$ in water. The water wets the glass, so near the wall its surface turns up. In a tube narrower than $\ell_\mathrm{c}$ the whole surface across the tube curves into a hollow, the *meniscus*. The surface pulls the wall down all round the contact line, and the wall pulls the water up in return. The water climbs until the weight of the column balances this pull (@fig:srf-tubes).
 
 ::: figure fig:srf-tubes {fig=b1-08-tubes width=1}
-Capillary rise in three glass tubes of different inner radii. The water stands highest in the narrowest tube. Right: the forces on the raised column of radius $r$ and height $h$. The surface pulls up with $\gamma\cos\theta_\mathrm{c}$ on each metre of the contact line of length $2\pi r$, and the weight $\rho g\,\pi r^2 h$ pulls down. The widths are not to scale.
+Capillary rise in three glass tubes of different inner radii. The water stands highest in the narrowest tube. Right: the forces on the raised column of radius $r$ and height $h$. At the wall the column is pulled up with $\gamma\cos\theta_\mathrm{c}$ on each metre of the contact line of length $2\pi r$, and the weight $\rho g\,\pi r^2 h$ pulls down. The widths are not to scale.
 :::
 
-The contact line runs round the inside of the tube, with the length $2\pi r$. On each metre of it the surface pulls with $\gamma$ along itself. The surface leaves the wall at the angle $\theta_\mathrm{c}$, so the upward part of this pull is $\gamma\cos\theta_\mathrm{c}$. The column above the outside level has the volume $\pi r^2 h$ and the weight $\rho g\,\pi r^2 h$. At rest the two are equal: $2\pi r\,\gamma\cos\theta_\mathrm{c} = \rho g\,\pi r^2 h$. So the height of the rise is
+The contact line runs round the inside of the tube, with the length $2\pi r$. On each metre of it the surface pulls with $\gamma$ along itself. The surface leaves the wall at the angle $\theta_\mathrm{c}$, so the upward part of the wall's pull on the water is $\gamma\cos\theta_\mathrm{c}$. The column above the outside level has the volume $\pi r^2 h$ and the weight $\rho g\,\pi r^2 h$. At rest the two are equal: $2\pi r\,\gamma\cos\theta_\mathrm{c} = \rho g\,\pi r^2 h$. So the height of the rise is
 $$ h = \frac{2\gamma\cos\theta_\mathrm{c}}{\rho g r} = \frac{2\ell_\mathrm{c}^2\cos\theta_\mathrm{c}}{r} . $$ {#eq:srf-jurin}
 Jurin found in 1718 that the height goes as one over the radius of the tube [@jurin1718], and @eq:srf-jurin bears his name. The Laplace pressure gives the same answer. The meniscus is a part of a sphere of radius $r/\cos\theta_\mathrm{c}$. By @eq:srf-laplace the water under it is below the pressure of the air by $2\gamma\cos\theta_\mathrm{c}/r$. That suction holds up a column with $\rho g h$ equal to it.
 
@@ -68,6 +68,8 @@ $$ r = \frac{2\gamma}{\rho g h} = \frac{2 \times \qty{0.0727}{N/m}}{\qty{998.2}{
 *Check.* The tube of $\qty{0.50}{mm}$ is about a fifth of $\ell_\mathrm{c}$, narrow enough for @eq:srf-jurin. A tube of $\qty{0.148}{µm}$ is several hundred times thinner than a hair.
 :::
 
+This also answers the two questions at the start of the chapter. The water stands highest in the thinnest tube, and in a tube as wide as a finger it hardly rises. A drop of washing-up liquid lowers $\gamma$ to about half, and the water in each narrow tube sinks to about half its height.
+
 Mercury does the opposite. It does not wet glass, with $\theta_\mathrm{c} = \qty{140}{°}$, and its meniscus bulges up in the middle. In a glass tube of radius $\qty{0.50}{mm}$, @eq:srf-jurin gives $h = 2 \times \qty{0.465}{N/m} \times \cos\qty{140}{°}/(\qty{13600}{kg/m^3} \times \qty{9.81}{m/s^2} \times \qty{5.0e-4}{m}) = \qty{-1.07}{cm}$. The mercury stands $\qty{1.07}{cm}$ below the outside level.
 
 @fig:srf-jurin-log draws @eq:srf-jurin on log axes, where one over the radius is a straight line falling one decade in height for each decade in radius. The line holds for $r$ well below $\ell_\mathrm{c}$. Near $\ell_\mathrm{c}$ the rise stops following it and falls to the small curl at the wall of a wide glass.
@@ -78,7 +80,7 @@ The height of capillary rise of water at $\qty{20}{°C}$ in a clean glass tube a
 
 ## Water between two plates
 
-Two flat glass plates held face to face with a narrow gap $d$ behave like a tube, but with a straight contact line. Take one metre along the plates. The surface pulls up with $\gamma\cos\theta_\mathrm{c}$ along a line on each plate, so with $2\gamma\cos\theta_\mathrm{c}$ in all. The raised water is a sheet of thickness $d$ and height $h$, with the weight $\rho g\,d h$ for each metre. The balance gives
+Two flat glass plates held face to face with a narrow gap $d$ behave like a tube, but with a straight contact line. Take one metre along the plates. The water is pulled up with $\gamma\cos\theta_\mathrm{c}$ along a line on each plate, so with $2\gamma\cos\theta_\mathrm{c}$ in all. The raised water is a sheet of thickness $d$ and height $h$, with the weight $\rho g\,d h$ for each metre. The balance gives
 $$ h = \frac{2\gamma\cos\theta_\mathrm{c}}{\rho g d} , $$ {#eq:srf-plates}
 the height in a round tube of radius $d$. A gap of $\qty{0.20}{mm}$ lifts water $\qty{7.42}{cm}$.
 

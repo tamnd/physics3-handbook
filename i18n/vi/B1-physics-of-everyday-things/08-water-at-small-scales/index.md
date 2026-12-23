@@ -10,7 +10,7 @@ reviewed_by: ""
 Bên trái: một giọt nước bán kính $\qty{1}{mm}$ nằm tròn trên một chiếc lá, và một vũng nước $\qty{3}{cm}$ nằm phẳng bên cạnh. Bên phải: một con gọng vó đứng trên mặt nước, và mỗi chân của nó ấn một vết lõm nhỏ vào mặt nước. Một thang đo $\qty{5}{mm}$ nằm bên dưới hình vẽ, và một vạch chỉ độ dài mao dẫn của nước, $\qty{2.7}{mm}$. Hình vẽ theo tỉ lệ, trừ con gọng vó.
 :::
 
-Nhúng một góc khăn giấy vào cốc trà. Vệt nâu bò dần lên khăn, vài xentimét trong một phút. Không có gì bơm nó cả. Nước leo lên ngược với chính trọng lượng của nó, cái trọng lượng kéo mưa rơi xuống và giữ biển nằm yên trong lòng của nó. Gần chiếc lá trong @fig:srf-opening, một giọt nước vẫn tròn như hạt cườm, còn một vũng lớn hơn thì nằm phẳng. Một con côn trùng nhỏ đi trên mặt ao mà không bị ướt.
+Nhúng một góc khăn giấy vào cốc trà. Vệt nâu bò dần lên khăn, vài xentimét trong một phút. Không có gì bơm nó cả. Nước leo lên ngược với chính trọng lượng của nó, chính trọng lượng đã kéo mưa rơi xuống và giữ biển nằm yên trong lòng của nó. Gần chiếc lá trong @fig:srf-opening, một giọt nước vẫn tròn như hạt cườm, còn một vũng lớn hơn thì nằm phẳng. Một con côn trùng nhỏ đi trên mặt ao mà không bị ướt.
 
 Vậy câu hỏi của chương này là: vì sao nước leo được lên khăn giấy, ngược với trọng lực? Câu trả lời bắt đầu ở mặt nước. Một phân tử ở đó có ít hàng xóm hơn một phân tử ở bên trong, và mặt nước cư xử như thể nó bị kéo căng. Lực kéo này nhỏ, nhưng độ lớn của nó không phụ thuộc vào kích thước của giọt nước. Ở kích thước lớn, trọng lượng thắng, và nước nằm phẳng. Dưới vài milimét, lực kéo của mặt nước thắng, và nước làm những việc mà cả một xô nước không bao giờ làm.
 

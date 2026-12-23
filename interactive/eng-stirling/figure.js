@@ -4,7 +4,8 @@
    with no regenerator the flame must also warm the air at a fixed volume, C_V (T_h - T_c) with C_V = 5/2 n R, and a
    regenerator of share e gives back e of that. At the start values (70 °C, 20 °C, e = 1) the work is 32.2 mJ and the
    efficiency 0.146, as in ex:eng-toy and figs/T1/t1-06-stirling.py; e = 0 gives 0.0093. With the bottom plate
-   the colder one the loop runs the other way and the engine turns backward, as on ice in lab:eng-stirling. */
+   the colder one, an engine turned the old way would run its loop anticlockwise and take work. So it turns backward,
+   and the loop runs clockwise again and gives work, as on ice in lab:eng-stirling. */
 phbFigure("eng-stirling", (function () {
   var R = 8.314, VA = 80, VB = 82, N = 101e3 * 82e-6 / (R * 318), LN = Math.log(VB / VA);
   var W = 380, H = 232, GX0 = 46, GX1 = 362, YB = 200, YT = 26, V0 = 79.5, V1 = 82.5, P0 = 80, P1 = 130;
@@ -59,6 +60,9 @@ phbFigure("eng-stirling", (function () {
       out.push(tx("lab", X(VB) + 6, Y(P(VB, tc)) + 4, t.num(v.tc, 0) + " °C", "start"));
       out.push(tx("lab a", GX1, YT, it("W") + " = " + t.num(m.w, 1) + " mJ,  " + it("η") + " = " + t.num(m.eta, 3), "end"));
       out.push(tx("lab", GX1, YT + 16, it("η") + sub("C") + " = " + t.num(m.etac, 3), "end"));
+      if (m.say === "backward") {
+        out.push(tx("lab", GX1, YT + 32, vi ? "quay ngược: vòng vẫn theo chiều kim đồng hồ" : "turning backward: the loop is clockwise again", "end"));
+      }
       return out.join("");
     },
   };

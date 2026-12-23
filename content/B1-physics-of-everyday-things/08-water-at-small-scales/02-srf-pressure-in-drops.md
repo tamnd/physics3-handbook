@@ -16,7 +16,7 @@ A pressure that is the same all over a closed surface gives no net force. So the
 $$ \Delta p = \frac{2\gamma}{R} . $$ {#eq:srf-laplace}
 
 ::: definition def:srf-laplace-pressure (Laplace pressure)
-The **Laplace pressure** is the step in pressure across a curved surface of a liquid. The pressure is higher on the side to which the surface curves round. For a sphere of radius $R$ it is $\Delta p = 2\gamma/R$, as in @eq:srf-laplace.
+The **Laplace pressure** is the step in pressure across a curved surface of a liquid. The pressure is higher on the inner side of the curve, the side where its centre lies. For a sphere of radius $R$ it is $\Delta p = 2\gamma/R$, as in @eq:srf-laplace.
 :::
 
 A soap bubble differs from a drop in one way: its film has two surfaces, an outer one and an inner one, close together. Each gives the step $2\gamma/R$, so the air inside a bubble is above the air outside by

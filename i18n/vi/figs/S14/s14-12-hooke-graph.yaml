@@ -1,0 +1,8 @@
+# The labels of figs/S14/s14-12-hooke-graph.py in Vietnamese.
+'$0.1$': '$0{,}1$'
+'$0.2$': '$0{,}2$'
+'$0.3$': '$0{,}3$'
+'loads taken off': 'khi bỏ dần vật nặng'
+'limit of proportionality': 'giới hạn tỉ lệ'
+'elastic limit': 'giới hạn đàn hồi'
+'A graph of the force in newtons, from 0 to 7, against the extension in metres, from 0 to 0.35. Seven dots lie on a line. The line is straight from the origin to a point marked P, then bends to the right, and a point marked E lies a little further along it. The words P, limit of proportionality and E, elastic limit stand at the top left. A dashed line runs from the last dot down to the extension axis, parallel to the straight part, and meets the axis to the right of the origin. It is marked loads taken off.': 'Đồ thị của lực tính bằng niutơn, từ 0 đến 7, theo độ giãn tính bằng mét, từ 0 đến 0,35. Bảy chấm nằm trên một đường. Đường này thẳng từ gốc tọa độ tới một điểm ghi P, rồi cong sang phải, và một điểm ghi E nằm xa hơn một chút trên đường đó. Dòng chữ P, giới hạn tỉ lệ và E, giới hạn đàn hồi nằm ở góc trên bên trái. Một đường nét đứt chạy từ chấm cuối cùng xuống trục độ giãn, song song với phần thẳng, và gặp trục ở bên phải gốc tọa độ. Nó được ghi khi bỏ dần vật nặng.'

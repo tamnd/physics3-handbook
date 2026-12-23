@@ -2,7 +2,8 @@ key: fermi1937
 type: book
 authors: [Enrico Fermi]
 title: Thermodynamics
-publisher: Prentice-Hall, New York
+publisher: Prentice-Hall, New York; reprinted by Dover, New York, 1956
 year: 1937
+isbn: 978-0-486-60361-2
 open: false
-note: "A short book of lectures, in print again at Dover as ISBN 978-0-486-60361-2. Its fourth chapter goes from cycles to the entropy. Further reading for T1 Chapter 8."
+note: Short lectures on classical thermodynamics. Its third chapter states the second law in the forms of Kelvin and Clausius, proves them equivalent, and builds the absolute scale of temperature from the reversible engine. T1 Chapter 7 follows the same path.

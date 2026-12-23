@@ -1,0 +1,12 @@
+key: cardelli1989
+type: article
+authors: [Jason A. Cardelli, Geoffrey C. Clayton, John S. Mathis]
+title: "The relationship between infrared, optical, and ultraviolet extinction"
+journal: Astrophysical Journal
+volume: 345
+year: 1989
+pages: "245-256"
+doi: 10.1086/167900
+url: https://ui.adsabs.harvard.edu/abs/1989ApJ...345..245C
+open: true
+note: The mean extinction law A(lambda)/A(V) as a function of R_V, with R_V = 3.1 for the diffuse medium. A1 Chapter 10 takes the infrared law of eq. (2) and A(K)/A(V) = 0.114 from Table 3.

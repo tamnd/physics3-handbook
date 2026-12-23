@@ -6,7 +6,7 @@ translator: agent
 reviewed_by: ""
 ---
 
-Đặt một chiếc kẹp giấy bằng thép lên một cái nĩa rồi hạ nó nằm phẳng xuống một bát nước. Nếu tay bạn vững, chiếc kẹp nằm lại trên mặt nước. Thép đặc gần gấp tám lần nước, nên chiếc kẹp đáng lẽ phải chìm như một đồng xu. Nhìn kĩ, bạn thấy nước dưới nó bị ấn xuống thành một rãnh nông. Chiếc kẹp nằm như trên một tấm cao su mỏng. Mặt nước đỡ nó lên, và mục này tìm xem một mặt ngoài kéo mạnh được tới đâu.
+Đặt một chiếc kẹp giấy bằng thép lên một cái nĩa rồi hạ nó nằm phẳng xuống một bát nước. Nếu tay bạn vững, chiếc kẹp nằm lại trên mặt nước. Thép nặng gần gấp tám lần nước cùng thể tích, nên chiếc kẹp đáng lẽ phải chìm như một đồng xu. Nhìn kĩ, bạn thấy nước dưới nó bị ấn xuống thành một rãnh nông. Chiếc kẹp nằm như trên một tấm cao su mỏng. Mặt nước đỡ nó lên, và mục này tìm xem một mặt ngoài kéo mạnh được tới đâu.
 
 ## Các phân tử ở mặt ngoài
 
@@ -76,7 +76,7 @@ Sức căng mặt ngoài của nước theo nhiệt độ, từ $\qty{0}{°C}$ �
 
 ## Xà phòng
 
-Nhỏ một giọt nước rửa bát ở mép bát, và chiếc kẹp giấy đang nổi chìm ngay. Một phân tử xà phòng có hai đầu. Một đầu ưa nước, còn đầu kia tránh nước. Các phân tử chen nhau ở mặt ngoài, với đầu ưa dầu chĩa ra ngoài không khí. Ở đó chúng chiếm chỗ của các phân tử nước và làm yếu lực kéo của mặt ngoài. Một nước xà phòng điển hình có $\gamma = \qty{0.0370}{N/m}$ (@tbl:srf-gamma), khoảng một nửa giá trị của nước tinh khiết. Xà phòng cũng giúp nước loang ra trên thép, và chiếc kẹp tuột qua mặt nước.
+Nhỏ một giọt nước rửa bát ở mép bát, và chiếc kẹp giấy đang nổi chìm ngay. Một phân tử xà phòng có hai đầu. Một đầu ưa nước, còn đầu kia tránh nước. Các phân tử chen nhau ở mặt ngoài, với đầu ưa dầu chĩa ra ngoài không khí. Ở đó chúng chiếm chỗ của các phân tử nước và làm yếu lực kéo của mặt ngoài. Nước xà phòng điển hình có $\gamma = \qty{0.0370}{N/m}$ (@tbl:srf-gamma), khoảng một nửa giá trị của nước tinh khiết. Xà phòng cũng giúp nước loang ra trên thép, và chiếc kẹp tuột qua mặt nước.
 
 Xà phòng không phải là thứ làm cho màng kéo, vì nước tinh khiết kéo mạnh hơn. Điều xà phòng làm là giúp màng bền lâu. Kéo căng một màng xà phòng ở một chỗ, và ở đó còn ít phân tử xà phòng hơn. Sức căng mặt ngoài ở đó tăng lên một chút và kéo chỗ mỏng ấy về. Một màng nước tinh khiết không có cách tự vá như vậy, và nó vỡ ngay khi vừa hình thành. Một bong bóng nước xà phòng sống được vài giây hay vài phút. Nó vỡ khi trọng lực kéo nước chảy xuống làm đỉnh của nó mỏng đi, hoặc khi nước bay hơi.
 
