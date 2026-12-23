@@ -45,7 +45,7 @@ A lab group fits a line to 14 readings of a digital scale and gets $\chi^2 = 3.1
 :::
 
 ::: figure fig:gof-exr-patterns {fig=f2-10-exr-patterns width=1}
-Four residual plots of simulated line fits with twenty points and the stated $u = 1$, each with a grey band from $-1$ to $+1$. (a) Against $x$ from 0.5 to 10: the residuals are high at both ends, up to $+4.3$, and low in the middle, down to $-2.8$; $\chi^2 = 77.1$. (b) Against $x$: the residuals rise and fall three times over the range, between $-3.4$ and $+3.6$; $\chi^2 = 77.7$. (c) Against $x$: every residual lies within $\pm 0.6$; $\chi^2 = 1.26$. (d) The same residuals as a set with $\chi^2 = 23.1$, plotted against the order of reading from 1 to 20: the first ten lie between $-1.7$ and 0, and the last ten between 0.1 and $+2.0$.
+Four residual plots of simulated line fits with twenty points and the stated $u = 1$, each with a grey band from $-1$ to $+1$. (a) Against $x$ from 0.5 to 10: the residuals are high at both ends, up to $+4.3$, and low in the middle, down to $-2.8$; $\chi^2 = 77.1$. (b) Against $x$: the residuals rise and fall three times over the range, between $-3.4$ and $+3.6$; $\chi^2 = 77.7$. (c) Against $x$: every residual lies between $-0.64$ and $+0.37$; $\chi^2 = 1.26$. (d) The same residuals as a set with $\chi^2 = 23.1$, plotted against the order of reading from 1 to 20: the first ten lie between $-1.7$ and 0, and the last ten between 0.1 and $+2.0$.
 :::
 
 ::: exercise exr:gof-runs {level=1 kind=computation}

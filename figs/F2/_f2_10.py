@@ -4,7 +4,7 @@ Every number the text prints is computed here from unrounded inputs and checked 
 and the rubber cord of the opening, the residual patterns, the simulated chi-square values, the ringing glass of the
 lab and the data of the exercises are simulated, as the text and the captions say; each comes from random.Random with
 the seed given beside it. The pendulum of Chapter 9 is made again here from its seed 9007. The NIST data set Pontius
-is read from data/F2/nist-strd-pontius.
+is read from the folder nist-strd-pontius in the data of this volume.
 
 A line is y = A + B x, as in Chapter 9; the quadratic is y = A + B x + C x^2.
 """
@@ -17,6 +17,7 @@ import random
 
 _ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..")
 _DATA = os.path.join(_ROOT, "data")
+_VOL = os.path.basename(os.path.dirname(os.path.abspath(__file__)))
 TWO_PI2 = 4 * math.pi ** 2
 
 
@@ -344,9 +345,9 @@ PA_LONE_OUT = Line(_x, _y, [1.0] * len(_x))
 
 
 def pontius():
-    with open(os.path.join(_DATA, "F2", "nist-strd-pontius", "extract", "pontius.csv")) as f:
+    with open(os.path.join(_DATA, _VOL, "nist-strd-pontius", "extract", "pontius.csv")) as f:
         rows = list(csv.DictReader(f))
-    with open(os.path.join(_DATA, "F2", "nist-strd-pontius", "extract", "certified.json")) as f:
+    with open(os.path.join(_DATA, _VOL, "nist-strd-pontius", "extract", "certified.json")) as f:
         cert = json.load(f)["certified"]
     return [float(r["x"]) for r in rows], [float(r["y"]) for r in rows], cert
 

@@ -21,7 +21,7 @@ Every added parameter lowers $\chi^2$, because the fit has one more way to follo
 :::
 
 ::: misconception mis:gof-high-r (A correlation coefficient near 1 shows a good fit)
-The coefficient $r$ compares the scatter of the points about the best line with the spread of the $y_i$. It never meets the uncertainties, so it cannot test a fit. The load cell of @sec:gof-pontius has $r = 0.999994$, closer to 1 than any lab line, yet its line has $\chi^2 = 3885$ for $\nu = 38$. The residuals form a wave up to 20 times $s_\mathrm{pe}$, and the quadratic is needed. Chapter 9 met the same trap in the pendulum, with $r = 0.9948$ (@mis:lsq-high-r). Judge a fit by its $\chi^2$ and its residual plot.
+The coefficient $r$ compares the scatter of the points about the best line with the spread of the $y_i$. It never meets the uncertainties, so it cannot test a fit. The load cell of @sec:gof-pontius has $r = 0.999994$, closer to 1 than any lab line, yet its line has $\chi^2 = 3885$ for $\nu = 38$. The residuals form an arch up to 20 times $s_\mathrm{pe}$, and the quadratic is needed. Chapter 9 met the same trap in the pendulum, with $r = 0.9948$ (@mis:lsq-high-r). Judge a fit by its $\chi^2$ and its residual plot.
 :::
 
 ::: misconception mis:gof-drop-point (A point far from the line should be dropped)
