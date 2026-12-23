@@ -1,7 +1,7 @@
 ---
 title: Sao có khối lượng lớn
 source: content/A1-astronomy/09-how-stars-die/03-die-massive-stars.md
-source_hash: d0f712b6
+source_hash: 359feb61
 translator: agent:m1ch08
 reviewed_by: ""
 ---
