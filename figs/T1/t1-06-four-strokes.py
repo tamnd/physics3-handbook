@@ -80,7 +80,7 @@ def stroke(c, name, phi, way, flow, gas):
     if flow == "out":
         c.arrow((0.21, HEAD - 0.32), (0.21, HEAD - 0.12), color="ink", width=style.VECTOR)
     if name == "power":
-        c.text((0.11, HEAD + 0.3), "spark", pos="above right", gap=2)
+        c.text((0.0, HEAD + 0.42), "spark", pos="above", gap=2)
     c.caption = name
 
 

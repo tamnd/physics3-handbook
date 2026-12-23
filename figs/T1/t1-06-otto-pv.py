@@ -53,8 +53,7 @@ ALT = ("A p-V diagram of the Otto cycle: the pressure from 0 to 9 megapascals ag
 @figure("t1-06-otto-pv", size=(WIDE, 2.7), alt=ALT)
 def otto_pv(c):
     f = ph.Frame(c, (0, 0.65), (0, 9), box=(0, 0, 3.3, 2.3))
-    f.axes("V", "p", "L", "MPa", xticks=[0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6], yticks=[0, 2, 4, 6, 8], grid=True,
-           over=0.12)
+    f.axes("V", "p", "L", "MPa", xticks=[0, 0.2, 0.4, 0.6], yticks=[0, 2, 4, 6, 8], grid=True, over=0.12)
     vs = [V2 * L + i * (V1 - V2) * L / 200 for i in range(201)]
     lo = [(v, LOW(v)) for v in vs]
     hi = [(v, HIGH(v)) for v in vs]
@@ -66,8 +65,7 @@ def otto_pv(c):
     mid_arrow(c, f, (0.21, LOW(0.21)), (0.19, LOW(0.19)))
     mid_arrow(c, f, (0.19, HIGH(0.19)), (0.21, HIGH(0.21)))
     mid_arrow(c, f, (V2 * L, P2 / 1e6), (V2 * L, P3 / 1e6))
-    mid_arrow(c, f, (V1 * L, P4 / 1e6), (V1 * L, P1 / 1e6))
-    for v, p, k, pos in ((V1, P1, "1", "below"), (V2, P2, "2", "left"), (V2, P3, "3", "above right"),
+    for v, p, k, pos in ((V1, P1, "1", "below right"), (V2, P2, "2", "left"), (V2, P3, "3", "above right"),
                          (V1, P4, "4", "above")):
         f.point(v * L, p / 1e6, r=1.9, color="ink")
         c.label(f(v * L, p / 1e6), k, pos=pos)
@@ -75,5 +73,5 @@ def otto_pv(c):
     c.label(f(0.2, 6.0), r"Q_\mathrm{h}", pos="right", gap=2)
     c.arrow(f(0.51, 0.21), f(0.6, 0.21), color="ink", width=style.VECTOR)
     c.label(f(0.6, 0.21), r"Q_\mathrm{c}", pos="above", gap=3)
-    c.label(f(0.165, 1.07), r"W_\mathrm{out}", pos="center")
+    c.label(f(0.135, 1.25), r"W_\mathrm{out}", pos="center")
 

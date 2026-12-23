@@ -1,7 +1,7 @@
 ---
 title: Động cơ thật và nhà máy điện
 source: content/T1-thermal-physics/06-engines/05-eng-real.md
-source_hash: "00000000"
+source_hash: "e8e57371"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ Các nhà máy điện thật tới gần giới hạn Carnot đến đâu? Các
 
 ## Hiệu suất của các nhà máy điện trong một nước
 
-Mỗi năm, Cơ quan Thông tin Năng lượng Hoa Kì (EIA) công bố *suất tiêu hao nhiệt* của các nhà máy điện nước này [@eia2025]. Đó là nhiệt lượng của nhiên liệu, tính bằng Btu, mà nhà máy đốt cho mỗi kilôoát giờ điện năng nó phát ra. Một kilôoát giờ bằng 3412,14 Btu, nên hiệu suất bằng 3412,14 chia cho suất tiêu hao nhiệt. EIA tính nhiệt lượng của nhiên liệu khi hơi nước trong khói đã ngưng lại, nên con số này lớn hơn phần nhà máy dùng được tới một phần mười.
+Mỗi năm, Cơ quan Thông tin Năng lượng Hoa Kì (EIA) công bố *suất tiêu hao nhiệt* của các nhà máy điện nước này [@eia2025]. Đó là nhiệt lượng của nhiên liệu, tính bằng Btu, mà nhà máy đốt cho mỗi kilôoát giờ điện năng nó phát ra. Một kilôoát giờ bằng 3412,14 Btu, nên hiệu suất bằng 3412,14 chia cho suất tiêu hao nhiệt. EIA tính nhiệt lượng của nhiên liệu khi hơi nước trong khói đã ngưng lại, nên con số này có thể lớn hơn tới một phần mười so với nhiệt lượng mà nhà máy dùng được.
 
 | Loại nhà máy | Suất tiêu hao nhiệt (Btu mỗi kW.h) | Hiệu suất |
 | --- | --- | --- |
@@ -35,7 +35,7 @@ Vì sao nhà máy điện hạt nhân kém hơn nhà máy điện than? Hơi nư
 
 Xét thái cực ngược lại. Nếu khí của động cơ ở nhiệt độ của nguồn lạnh, nhiệt sẽ chảy vào nhanh, nhưng động cơ chạy giữa hai nhiệt độ bằng nhau và không sinh công. Giữa hai thái cực có một công suất lớn nhất. Năm 1975, Curzon và Ahlborn xét một động cơ lí tưởng bên trong, có nhiệt chảy vào và chảy ra với tốc độ tỉ lệ với độ chênh nhiệt độ. Hai ông tìm ra hiệu suất của nó ở điểm ấy [@curzon1975]:
 $$ \eta_\mathrm{CA} = 1 - \sqrt{\frac{T_\mathrm{c}}{T_\mathrm{h}}} . $$ {#eq:eng-ca}
-@exr:eng-ca-derive dẫn bạn qua phép suy ra công thức này. Cũng như hiệu suất Carnot, kết quả chỉ phụ thuộc vào hai nhiệt độ, ngoài ra không phụ thuộc gì khác.
+@exr:eng-ca-derive dẫn bạn qua phép suy ra công thức này. Cũng như hiệu suất Carnot, kết quả chỉ phụ thuộc vào hai nhiệt độ.
 
 | Nhà máy | $T_\mathrm{c}$ | $T_\mathrm{h}$ | $\eta_\mathrm{C}$ | $\eta_\mathrm{CA}$ | Đo được |
 | --- | --- | --- | --- | --- | --- |

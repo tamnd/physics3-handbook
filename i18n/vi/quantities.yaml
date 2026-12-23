@@ -704,6 +704,16 @@ heat capacity at constant volume: nhiệt dung đẳng tích
 heat capacity at constant pressure: nhiệt dung đẳng áp
 enthalpy: entanpi
 latent heat: ẩn nhiệt
+temperature of the hot reservoir: nhiệt độ của nguồn nóng
+temperature of the cold reservoir: nhiệt độ của nguồn lạnh
+heat from the hot reservoir in one cycle: nhiệt lượng lấy từ nguồn nóng trong một chu trình
+heat to the cold reservoir in one cycle: nhiệt lượng nhả cho nguồn lạnh trong một chu trình
+work out of an engine in one cycle: công động cơ sinh ra trong một chu trình
+thermal efficiency of an engine: hiệu suất nhiệt của động cơ
+compression ratio of an engine: tỉ số nén của động cơ
+cutoff ratio of the Diesel cycle: tỉ số giãn nở sớm của chu trình Diesel
+Carnot efficiency: hiệu suất Carnot
+Curzon-Ahlborn efficiency: hiệu suất Curzon-Ahlborn
 thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
 resistance of a sensor: điện trở của một cảm biến
 first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin

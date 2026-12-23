@@ -1,7 +1,7 @@
 ---
 title: Động cơ và chu trình
 source: content/T1-thermal-physics/06-engines/01-eng-cycles.md
-source_hash: "00000000"
+source_hash: "1949af87"
 translator: agent
 reviewed_by: ""
 ---
@@ -34,9 +34,9 @@ Trên giản đồ $p$-$V$, chu trình là một đường kín. @sec:hwk-pv-wor
 **Động cơ nhiệt** là thiết bị làm việc theo chu trình. Mỗi vòng, nó lấy nhiệt lượng $Q_\mathrm{h}$ từ nguồn nóng ở $T_\mathrm{h}$, sinh công $W_\mathrm{out}$, và nhả nhiệt lượng $Q_\mathrm{c}$ cho nguồn lạnh ở $T_\mathrm{c}$.
 :::
 
-Trong chương này $Q_\mathrm{h}$, $Q_\mathrm{c}$ và $W_\mathrm{out}$ là những số dương, và mũi tên trên sơ đồ cho biết mỗi đại lượng đi theo chiều nào (@fig:eng-energy-diagram). Sau một vòng, $\Delta U = 0$. Nhiệt lượng vào động cơ là $Q_\mathrm{h} - Q_\mathrm{c}$, còn công thực hiện lên nó là $-W_\mathrm{out}$, nên định luật I $\Delta U = Q + W$ cho
+Trong chương này $Q_\mathrm{h}$, $Q_\mathrm{c}$ và $W_\mathrm{out}$ là những số dương, và mũi tên trên sơ đồ cho biết mỗi đại lượng đi theo chiều nào (@fig:eng-energy-diagram). Sau một vòng, $\Delta U = 0$. Nhiệt lượng thực vào động cơ là $Q_\mathrm{h} - Q_\mathrm{c}$, còn công thực hiện lên nó là $-W_\mathrm{out}$, nên định luật I $\Delta U = Q + W$ cho
 $$ W_\mathrm{out} = Q_\mathrm{h} - Q_\mathrm{c} . $$ {#eq:eng-first-law}
-Công lấy từ nhiệt lượng. Mỗi jun nguồn nóng cho đi hoặc ra ngoài dưới dạng công, hoặc đi tiếp sang nguồn lạnh.
+Công được lấy ra từ nhiệt lượng. Mỗi jun nguồn nóng cho đi hoặc ra ngoài dưới dạng công, hoặc đi tiếp sang nguồn lạnh.
 
 ::: figure fig:eng-energy-diagram {fig=t1-06-energy-diagram width=0.8 interactive=eng-energy-flows}
 Sơ đồ năng lượng của động cơ nhiệt. Mỗi vòng, động cơ (hình tròn) lấy nhiệt lượng $Q_\mathrm{h}$ từ nguồn nóng ở trên. Nó sinh công $W_\mathrm{out}$ sang bên phải và nhả nhiệt lượng $Q_\mathrm{c}$ cho nguồn lạnh ở dưới. Bề rộng mỗi mũi tên tỉ lệ với năng lượng của nó, ở đây ứng với hiệu suất 0,34.
@@ -44,7 +44,7 @@ Sơ đồ năng lượng của động cơ nhiệt. Mỗi vòng, động cơ (h�
 
 ## Hiệu suất
 
-Nhiên liệu trả giá cho $Q_\mathrm{h}$, còn công là thứ ta muốn có. Tỉ số của hai đại lượng cho biết động cơ tốt đến đâu.
+Ta trả tiền nhiên liệu để có $Q_\mathrm{h}$, còn công là thứ ta muốn có. Tỉ số của hai đại lượng cho biết động cơ tốt đến đâu.
 
 ::: definition def:eng-efficiency (Hiệu suất nhiệt)
 **Hiệu suất nhiệt** $\eta$ của động cơ nhiệt là công nó sinh ra cho mỗi jun nhiệt lượng nó lấy từ nguồn nóng,
@@ -59,7 +59,7 @@ Dạng thứ hai suy ra từ @eq:eng-first-law. Hiệu suất của động cơ 
 
 Từ năm 1712, máy của Thomas Newcomen bơm nước ra khỏi các mỏ ở Anh [@thurston1878]. Hơi nước ở áp suất xấp xỉ áp suất khí quyển nạp đầy một xilanh lớn dưới pit-tông. Một tia nước lạnh phun vào xilanh làm hơi nước ngưng lại. Khi đó không khí bên trên đẩy pit-tông xuống và kéo máy bơm qua một đòn gánh. Mỗi tia nước làm nguội cả xilanh, và mẻ hơi sau phải làm nó nóng lại. Phần lớn nhiệt của lò đi vào việc làm nóng rồi làm nguội ấy, và không phần nào sinh công.
 
-James Watt thấy chỗ lãng phí. Trong bằng sáng chế năm 1769, ông cho hơi nước ngưng trong một bình riêng luôn giữ lạnh, còn xilanh thì vẫn nóng [@thurston1878]. Phần nóng và phần lạnh của máy giờ tách rời nhau, như trong @fig:eng-energy-diagram. Các kĩ sư thời ấy đánh giá máy bằng *suất công*: số pao nước máy nâng lên cao một bộ cho mỗi giạ than, mà một giạ nặng \qty{84}{lb}.
+James Watt thấy chỗ lãng phí. Trong bằng sáng chế năm 1769, ông cho hơi nước ngưng trong một bình riêng luôn giữ lạnh, còn xilanh thì vẫn nóng [@thurston1878]. Phần nóng và phần lạnh của máy giờ tách rời nhau, như trong @fig:eng-energy-diagram. Các kĩ sư thời ấy đánh giá máy bằng *suất công*: số pao nước máy nâng lên cao một bộ cho mỗi giạ than, với một giạ than nặng \qty{84}{lb}.
 
 ::: example ex:eng-duty (Suất công của các máy Newcomen)
 Mười lăm máy Smeaton đo có suất công trung bình 5,59 triệu pao nâng lên một bộ [@thurston1878]. Tìm hiệu suất của chúng. Lấy một pao-bộ bằng \qty{1.356}{J}, một pao bằng \qty{0.4536}{kg}, và nhiệt lượng than toả ra khi cháy là \qty{30}{MJ/kg}.

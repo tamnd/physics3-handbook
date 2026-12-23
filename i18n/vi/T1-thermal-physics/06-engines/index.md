@@ -1,7 +1,7 @@
 ---
 title: Động cơ nhiệt
 source: content/T1-thermal-physics/06-engines/index.md
-source_hash: "00000000"
+source_hash: "c11aec0b"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,11 +12,11 @@ Năng lượng của nhiên liệu đi về đâu trong bốn loại động cơ
 
 Năm 1767, kĩ sư John Smeaton đi xem mười lăm máy hơi nước bơm nước ra khỏi các mỏ than gần Newcastle. Cứ đốt một giạ than, các máy ấy nâng trung bình 5,6 triệu pao nước lên cao một bộ [@thurston1878]. Như vậy là chưa tới một phần trăm năng lượng của than. Một thế hệ sau, máy của James Watt tốt hơn khoảng năm lần. Nhà máy điện khí ngày nay biến gần một nửa năng lượng của nhiên liệu thành điện năng (@fig:eng-opening).
 
-Ô tô còn kém hơn nhà máy ấy. Xe đốt xăng, và chưa tới một phần ba năng lượng của nhiên liệu dùng để làm xe chạy. Phần còn lại thoát ra dưới dạng nhiệt, qua két nước làm mát và ống xả. Hai trăm năm mươi năm kĩ thuật đã nâng tỉ lệ ấy từ một phần trăm lên khoảng một nửa, và không hơn được nữa. Vì sao không động cơ nào dùng được hết năng lượng của nhiên liệu?
+Ô tô còn kém hơn nhà máy ấy. Xe đốt xăng, nhưng chưa tới một phần ba năng lượng của xăng được dùng để đẩy xe đi. Phần còn lại thoát ra dưới dạng nhiệt, qua két nước làm mát và ống xả. Hai trăm năm mươi năm kĩ thuật đã nâng tỉ lệ ấy từ một phần trăm lên khoảng một nửa, và không hơn được nữa. Vì sao không động cơ nào dùng được hết năng lượng của nhiên liệu?
 
 Chương này trả lời bằng vật lí của chính động cơ. Động cơ lấy nhiệt từ một vật nóng, biến một phần thành công và nhả phần còn lại cho một vật lạnh. Nó làm như vậy lặp đi lặp lại, theo một chu trình. Mục đầu tiên dựng nên bức tranh này và định nghĩa hiệu suất. Sau đó ta theo một khối khí đi qua chu trình của ba loại động cơ thật: động cơ xăng, động cơ diesel và động cơ Stirling, loại chạy được trên một cốc nước nóng. Chu trình Carnot đặt ra giới hạn cho mọi động cơ chạy giữa hai nhiệt độ. Tiếp theo là các nhà máy điện thật, được so với giới hạn ấy. Chương kết thúc bằng bài thực hành với một động cơ Stirling đồ chơi.
 
-Chương này dùng định luật I, công $W = -\int p\,\mathrm{d}V$ và quá trình đẳng nhiệt của Chương 3. Nó cũng dùng nhiệt dung đẳng tích $C_V$, tỉ số $\gamma$ và đường đoạn nhiệt của Chương 4.
+Chương này dùng định luật I, công $W = -\int p\,\mathrm{d}V$ và đường đẳng nhiệt của Chương 3. Nó cũng dùng nhiệt dung đẳng tích $C_V$, tỉ số $\gamma$ và đường đoạn nhiệt của Chương 4.
 
 ## Mục tiêu
 

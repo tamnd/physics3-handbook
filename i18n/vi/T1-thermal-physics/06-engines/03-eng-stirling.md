@@ -1,7 +1,7 @@
 ---
 title: Động cơ Stirling
 source: content/T1-thermal-physics/06-engines/03-eng-stirling.md
-source_hash: "00000000"
+source_hash: "550d1f17"
 translator: agent
 reviewed_by: ""
 ---

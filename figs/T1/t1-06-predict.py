@@ -31,8 +31,8 @@ def scene(c, hot):
         c.label((0.0, -0.78), r"0\,^\circ\mathrm{C}", pos="below")
         cx, cy = w["wheel"]
         c.label((cx + w["r"] + 0.2, cy), "?", pos="right", size="large")
-    c.text((0.95, 1.85), "air", pos="left", gap=2)
-    c.label((0.95, 1.85), r"21\,^\circ\mathrm{C}", pos="right", gap=2)
+    c.text((0.5, 1.95), "air", pos="right", gap=0)
+    c.label((0.5, 1.68), r"21\,^\circ\mathrm{C}", pos="right", gap=0)
 
 
 @figure("t1-06-predict", size=(WIDE, 2.2), panels=2, alt=ALT)

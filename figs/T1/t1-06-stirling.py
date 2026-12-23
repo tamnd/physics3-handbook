@@ -68,6 +68,6 @@ def stirling(a, b):
                          (82, TH, "4", "above right")):
         f.point(v, P(v, t), r=1.9, color="ink")
         b.label(f(v, P(v, t)), k, pos=pos)
-    b.label(f(81, P(81, TH)), r"343\,\mathrm{K}", pos="above", gap=3)
-    b.label(f(81, P(81, TC)), r"293\,\mathrm{K}", pos="below", gap=3)
+    b.label(f(80.55, P(80.55, TH)), r"343\,\mathrm{K}", pos="above", gap=3)
+    b.label(f(81.45, P(81.45, TC)), r"293\,\mathrm{K}", pos="above", gap=3)
     b.caption = "the ideal cycle"

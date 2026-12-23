@@ -128,6 +128,9 @@ symbols:
     meaning: the viscosity of a fluid
     volume: E1
     local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the thermal efficiency of an engine
       - scope: M2/06-wave-equation
         meaning: the variable x + vt
       # F3 chapter 4, Multiple integrals
@@ -415,6 +418,9 @@ symbols:
     meaning: a distance from a point
     volume: E1
     local:
+      # T1 chapter 6, Engines
+      - scope: T1/06-engines
+        meaning: the compression ratio
       # F2 chapter 4, Distributions
       - scope: F2/04-distributions
         meaning: 'the centre of a rectangular distribution, the reading'
@@ -3346,6 +3352,9 @@ symbols:
     meaning: the density, mass per unit volume
     volume: F3
     local:
+      # T1 chapter 6, Engines
+      - scope: T1/06-engines
+        meaning: the cutoff ratio of the Diesel cycle
       # F2 chapter 7, Correlation
       - scope: F2/07-correlation
         meaning: 'the density of the metal of a coin'
@@ -4814,6 +4823,9 @@ symbols:
     meaning: 'the temperature at the centre'
     volume: A1
     local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the temperature of the cold reservoir
       - scope: B1
         meaning: the temperature at the centre of a piece of food
   - latex: '\bar m'
@@ -5734,6 +5746,36 @@ symbols:
     macro: 'C_\mathrm{m}'
     meaning: the molar heat capacity
     concept: molar-heat-capacity
+    volume: T1
+  # T1 Thermal Physics, chapter 6
+  - latex: 'T_\mathrm{h}'
+    macro: 'T_\mathrm{h}'
+    meaning: the temperature of the hot reservoir
+    concept: heat-reservoir
+    volume: T1
+  - latex: 'Q_\mathrm{h}'
+    macro: 'Q_\mathrm{h}'
+    meaning: the heat from the hot reservoir in one cycle
+    concept: heat-engine
+    volume: T1
+  - latex: 'Q_\mathrm{c}'
+    macro: 'Q_\mathrm{c}'
+    meaning: the heat to the cold reservoir in one cycle
+    concept: heat-engine
+    volume: T1
+  - latex: 'W_\mathrm{out}'
+    macro: 'W_\mathrm{out}'
+    meaning: the work out in one cycle
+    concept: heat-engine
+    volume: T1
+  - latex: '\eta_\mathrm{C}'
+    macro: '\eta_\mathrm{C}'
+    meaning: the Carnot efficiency
+    concept: carnot-efficiency
+    volume: T1
+  - latex: '\eta_\mathrm{CA}'
+    macro: '\eta_\mathrm{CA}'
+    meaning: the Curzon-Ahlborn efficiency
     volume: T1
   # A1 Astronomy, chapter 7
   - latex: 'F_\oplus'

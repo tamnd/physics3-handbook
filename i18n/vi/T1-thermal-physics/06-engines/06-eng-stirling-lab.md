@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: động cơ Stirling đồ chơi"
 source: content/T1-thermal-physics/06-engines/06-eng-stirling-lab.md
-source_hash: "00000000"
+source_hash: "e2668de0"
 translator: agent
 reviewed_by: ""
 ---

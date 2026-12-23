@@ -367,3 +367,64 @@ symbols:
     concept: ""
     volume: T1/04-heat-capacity-and-latent-heat
     local: true
+  # T1 Thermal Physics, chapter 6
+  - latex: 'T_\mathrm{h}'
+    macro: ""
+    meaning: temperature of the hot reservoir
+    concept: heat-reservoir
+    volume: T1/06-engines
+    local: false
+  - latex: 'T_\mathrm{c}'
+    macro: ""
+    meaning: temperature of the cold reservoir
+    concept: heat-reservoir
+    volume: T1/06-engines
+    local: false
+  - latex: 'Q_\mathrm{h}'
+    macro: ""
+    meaning: heat from the hot reservoir in one cycle
+    concept: heat-engine
+    volume: T1/06-engines
+    local: false
+  - latex: 'Q_\mathrm{c}'
+    macro: ""
+    meaning: heat to the cold reservoir in one cycle
+    concept: heat-engine
+    volume: T1/06-engines
+    local: false
+  - latex: 'W_\mathrm{out}'
+    macro: ""
+    meaning: work out of an engine in one cycle
+    concept: heat-engine
+    volume: T1/06-engines
+    local: false
+  - latex: '\eta'
+    macro: ""
+    meaning: thermal efficiency of an engine
+    concept: thermal-efficiency
+    volume: T1/06-engines
+    local: false
+  - latex: 'r'
+    macro: ""
+    meaning: compression ratio
+    concept: otto-cycle
+    volume: T1/06-engines
+    local: true
+  - latex: '\rho'
+    macro: ""
+    meaning: cutoff ratio of the Diesel cycle
+    concept: ""
+    volume: T1/06-engines
+    local: true
+  - latex: '\eta_\mathrm{C}'
+    macro: ""
+    meaning: Carnot efficiency
+    concept: carnot-efficiency
+    volume: T1/06-engines
+    local: false
+  - latex: '\eta_\mathrm{CA}'
+    macro: ""
+    meaning: Curzon-Ahlborn efficiency
+    concept: ""
+    volume: T1/06-engines
+    local: false

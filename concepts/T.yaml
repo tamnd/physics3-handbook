@@ -308,52 +308,60 @@
 - id: heat-reservoir
   term:
     en: heat reservoir
+    vi: nguồn nhiệt
   forms:
     en: [heat reservoirs]
-  home: T1/06-engines
+  home: T1/06-engines/01-eng-cycles
   prerequisites: [temperature, heat]
 - id: heat-engine
   term:
     en: heat engine
+    vi: động cơ nhiệt
   forms:
     en: [heat engines]
-  home: T1/06-engines
+  home: T1/06-engines/01-eng-cycles
   prerequisites: [heat, work]
 - id: thermodynamic-cycle
   term:
     en: thermodynamic cycle
+    vi: chu trình nhiệt động
   forms:
     en: [thermodynamic cycles]
-  home: T1/06-engines
+  home: T1/06-engines/01-eng-cycles
   prerequisites: [function-of-state]
 - id: thermal-efficiency
   term:
     en: thermal efficiency
+    vi: hiệu suất nhiệt
   forms:
     en: [efficiency of an engine]
-  home: T1/06-engines
+  home: T1/06-engines/01-eng-cycles
   prerequisites: [heat-engine]
 - id: otto-cycle
   term:
     en: Otto cycle
-  home: T1/06-engines
+    vi: chu trình Otto
+  home: T1/06-engines/02-eng-otto-diesel
   prerequisites: [thermodynamic-cycle, adiabatic-process]
 - id: stirling-cycle
   term:
     en: Stirling cycle
-  home: T1/06-engines
+    vi: chu trình Stirling
+  home: T1/06-engines/03-eng-stirling
   prerequisites: [thermodynamic-cycle, isothermal-process]
 - id: carnot-cycle
   term:
     en: Carnot cycle
+    vi: chu trình Carnot
   forms:
     en: [Carnot cycles]
-  home: T1/06-engines
+  home: T1/06-engines/04-eng-carnot
   prerequisites: [thermodynamic-cycle, isothermal-process, adiabatic-process]
 - id: carnot-efficiency
   term:
     en: Carnot efficiency
-  home: T1/06-engines
+    vi: hiệu suất Carnot
+  home: T1/06-engines/04-eng-carnot
   prerequisites: [carnot-cycle, thermal-efficiency]
 # Chapter 7, 07-the-second-law
 - id: reversible-process

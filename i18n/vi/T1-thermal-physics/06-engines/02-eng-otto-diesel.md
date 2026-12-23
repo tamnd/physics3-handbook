@@ -1,12 +1,12 @@
 ---
 title: Chu trình Otto và chu trình Diesel
 source: content/T1-thermal-physics/06-engines/02-eng-otto-diesel.md
-source_hash: "00000000"
+source_hash: "776fc0b3"
 translator: agent
 reviewed_by: ""
 ---
 
-Động cơ ô tô không có lò và cũng không có dòng sông. Nó đốt nhiên liệu ngay trong xilanh rồi thải khí nóng ra không khí. Bức tranh của @sec:eng-cycles còn mô tả được nó không? Được, nếu ta thay động cơ thật bằng một chu trình lí tưởng của chất khí. Chu trình ấy cho thấy điều gì quyết định hiệu suất của ô tô, và vì sao động cơ diesel hơn động cơ xăng.
+Động cơ ô tô không có lò và cũng không có dòng sông. Nó đốt nhiên liệu ngay trong xilanh rồi thải khí nóng ra không khí. Bức tranh của @sec:eng-cycles còn mô tả được nó không? Được, nếu ta thay động cơ thật bằng một chu trình lí tưởng của chất khí. Chu trình ấy cho thấy điều gì quyết định hiệu suất của ô tô, và vì sao động cơ diesel tốt hơn động cơ xăng.
 
 ## Bốn kì
 
@@ -47,7 +47,7 @@ Lấy đẳng thức thứ hai trừ đẳng thức thứ nhất. Khi đó $T_3 
 $$ \eta = 1 - \frac{1}{r^{\gamma - 1}} . $$ {#eq:eng-otto}
 :::
 
-Hiệu suất của chu trình Otto chỉ phụ thuộc vào tỉ số nén và $\gamma$, ngoài ra không phụ thuộc gì khác. Nó không phụ thuộc vào việc sự cháy làm khí nóng đến đâu, cũng không phụ thuộc vào nhiên liệu. Tỉ số nén $r$ càng lớn thì hiệu suất càng lớn.
+Hiệu suất của chu trình Otto chỉ phụ thuộc vào tỉ số nén và $\gamma$. Nó không phụ thuộc vào việc sự cháy làm khí nóng đến đâu, cũng không phụ thuộc vào nhiên liệu. Tỉ số nén $r$ càng lớn thì hiệu suất càng lớn.
 
 ::: example ex:eng-otto-ten (Động cơ xăng có tỉ số nén 10)
 Tìm hiệu suất của chu trình Otto với $r = 10$ cho không khí, với $\gamma = 1{,}40$. Tìm công trong một vòng của chu trình ở @fig:eng-otto-pv, và so hiệu suất với hiệu suất của ô tô.
@@ -67,7 +67,7 @@ Năm 1892, Rudolf Diesel tìm ra cách tránh kích nổ. Động cơ của ông
 
 *Chu trình Diesel* lí tưởng khác chu trình Otto ở một bước. Nhiệt được cấp ở áp suất không đổi, trong khi thể tích tăng từ $V_2$ lên $V_3$ (@fig:eng-diesel a). Tỉ số $\rho = V_3/V_2$ là *tỉ số giãn nở sớm*. Làm theo cùng các bước như ở @der:eng-otto, như trong @exr:eng-diesel-derive, ta được
 $$ \eta = 1 - \frac{1}{r^{\gamma - 1}}\,\frac{\rho^\gamma - 1}{\gamma\,(\rho - 1)} . $$ {#eq:eng-diesel}
-Thừa số cuối lớn hơn 1 với mọi $\rho > 1$. Vậy ở cùng $r$, chu trình Diesel có hiệu suất thấp hơn chu trình Otto. Với $r = 18$ và $\rho = 2$, nó cho 0,632, còn chu trình Otto với $r = 18$ sẽ cho 0,685. Nhưng không động cơ xăng nào chạy được ở $r = 18$. Động cơ diesel vẫn hơn động cơ xăng có $r = 10$, loại cho 0,602 (@fig:eng-diesel b).
+Thừa số cuối lớn hơn 1 với mọi $\rho > 1$. Vậy ở cùng $r$, chu trình Diesel có hiệu suất thấp hơn chu trình Otto. Với $r = 18$ và $\rho = 2$, nó cho 0,632, còn chu trình Otto với $r = 18$ sẽ cho 0,685. Nhưng không động cơ xăng nào chạy được ở $r = 18$. Động cơ diesel vẫn tốt hơn động cơ xăng có $r = 10$, loại cho 0,602 (@fig:eng-diesel b).
 
 ::: figure fig:eng-diesel {fig=t1-06-diesel width=1}
 (a) Chu trình Diesel trên giản đồ $p$-$V$, với $r = 18$ và $\rho = 2$: nhiệt được cấp ở áp suất không đổi từ 2 sang 3. (b) Hiệu suất theo tỉ số nén của chu trình Otto và của chu trình Diesel với $\rho = 2$, cả hai với $\gamma = 1{,}40$. Các dải tô màu là những tỉ số nén thường gặp của động cơ xăng và động cơ diesel [@heywood1988].

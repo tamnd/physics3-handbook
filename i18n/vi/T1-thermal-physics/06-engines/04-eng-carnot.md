@@ -1,7 +1,7 @@
 ---
 title: Chu trình Carnot
 source: content/T1-thermal-physics/06-engines/04-eng-carnot.md
-source_hash: "00000000"
+source_hash: "6ff4bcc3"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,7 +18,7 @@ Carnot thấy động cơ bỏ phí cơ hội ở đâu. Mỗi khi nhiệt chả
 **Chu trình Carnot** gồm hai đường đẳng nhiệt và hai đường đoạn nhiệt, tất cả đều chuẩn tĩnh. Từ A sang B, khí nở ra ở $T_\mathrm{h}$ và lấy nhiệt lượng $Q_\mathrm{h}$ từ nguồn nóng. Từ B sang C, khí giãn đoạn nhiệt và nguội xuống $T_\mathrm{c}$. Từ C sang D, khí bị nén ở $T_\mathrm{c}$ và nhả nhiệt lượng $Q_\mathrm{c}$ cho nguồn lạnh. Từ D sang A, khí bị nén đoạn nhiệt và nóng lên trở lại $T_\mathrm{h}$.
 :::
 
-@fig:eng-carnot-pv vẽ chu trình này cho khí lí tưởng. Mỗi đường đẳng nhiệt đều thoải hơn mỗi đường đoạn nhiệt, nên đường đi là một tứ giác cong theo chiều kim đồng hồ.
+@fig:eng-carnot-pv vẽ chu trình này cho khí lí tưởng. Mỗi đường đẳng nhiệt đều thoải hơn mỗi đường đoạn nhiệt, nên đường đi là một tứ giác cong, đi theo chiều kim đồng hồ.
 
 ::: figure fig:eng-carnot-pv {fig=t1-06-carnot-pv width=0.8 interactive=eng-carnot}
 Chu trình Carnot của \qty{0.096}{mol} không khí giữa \qty{500}{K} và \qty{300}{K}. A ở \qty{1.0}{L} và \qty{400}{kPa}, B ở \qty{2.0}{L}, C ở \qty{7.17}{L} và D ở \qty{3.59}{L}. Các đường đẳng nhiệt vẽ liền, các đường đoạn nhiệt vẽ nét đứt. Mỗi vòng, khí nhận \qty{277}{J} ở \qty{500}{K} và nhả \qty{166}{J} ở \qty{300}{K}. Phần tô màu là công, \qty{111}{J}.

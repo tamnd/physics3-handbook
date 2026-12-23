@@ -65,8 +65,7 @@ def diesel_fig(a, b):
     mid_arrow(a, f, (0.21, LOW(0.21)), (0.19, LOW(0.19)))
     mid_arrow(a, f, (V2 * L, P2 / 1e6), (V3 * L, P2 / 1e6))
     mid_arrow(a, f, (0.19, HIGH(0.19)), (0.21, HIGH(0.21)))
-    mid_arrow(a, f, (V1 * L, P4 / 1e6), (V1 * L, P1 / 1e6))
-    for v, p, k, pos in ((V1, P1, "1", "below"), (V2, P2, "2", "left"), (V3, P2, "3", "above right"),
+    for v, p, k, pos in ((V1, P1, "1", "below right"), (V2, P2, "2", "below right"), (V3, P2, "3", "above right"),
                          (V1, P4, "4", "above")):
         f.point(v * L, p / 1e6, r=1.9, color="ink")
         a.label(f(v * L, p / 1e6), k, pos=pos)
@@ -82,6 +81,6 @@ def diesel_fig(a, b):
     g.curve(diesel, 4, 26, color="ink", width=style.VECTOR)
     g.point(10, otto(10), color="accent", r=1.9)
     g.point(18, diesel(18), color="ink", r=1.9)
-    b.text(g(6, otto(6)), "Otto", pos="above left", gap=3)
-    b.text(g(6.5, diesel(6.5)), "Diesel", pos="below right", gap=3)
+    b.text(g(22, otto(22)), "Otto", pos="above left", gap=3)
+    b.text(g(22, diesel(22)), "Diesel", pos="below right", gap=3)
     b.caption = "the efficiency"
