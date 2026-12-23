@@ -54,7 +54,7 @@ $$ \ln\frac{p}{p_0} = \frac{M}{R}\left[(L_0 - \lambda T_0)\left(\frac{1}{T_0} - 
 With $\lambda = 0$ this is @eq:bol-cc.
 :::
 
-Start from the normal boiling point, $T_0 = \qty{373.124}{K}$ and $p_0 = \qty{101.325}{kPa}$, with $L_0 = \qty{2256.4}{kJ/kg}$. @fig:phs-curve compares both forms with the data. At \qty{20}{°C} the fixed latent heat gives a pressure 21.4 percent too high, and @eq:phs-cc-linear 1.3 percent. Down to \qty{1}{°C}, and up to \qty{120}{°C}, the new form stays within 1.6 percent. The error that is left comes from the vapour, which is not quite ideal, and above \qty{150}{°C} from the latent heat, which falls faster than a line.
+Start from the normal boiling point, $T_0 = \qty{373.124}{K}$ and $p_0 = \qty{101.325}{kPa}$, with $L_0 = \qty{2256.4}{kJ/kg}$. @fig:phs-curve compares both forms with the data. At \qty{20}{°C} the fixed latent heat gives a pressure 21.4 percent too high, and @eq:phs-cc-linear 1.3 percent. Down to \qty{1}{°C}, and up to \qty{120}{°C}, the new form stays within 1.6 percent. The error that is left comes from the vapour, which is not an ideal gas, and above \qty{150}{°C} from the latent heat, which falls faster than a line.
 
 ::: figure fig:phs-curve {fig=t1-12-curve width=1}
 The saturation vapour pressure of water from the integrated forms, against the NIST data [@lemmon2026]. Both start at the normal boiling point. (a) The pressure of the data, as dots, and of the two forms, as lines, from \qty{1}{°C} to \qty{200}{°C}, on a scale of powers of ten. (b) The error of each form in percent: @eq:bol-cc with $L_0 = \qty{2256.4}{kJ/kg}$, dashed, and @eq:phs-cc-linear with $\lambda = \qty{-2.65}{kJ/(kg.K)}$, solid.
@@ -82,7 +82,7 @@ Find the boiling point of water at \qty{33.7}{kPa} from @eq:phs-cc-linear, with 
 
 *Solve.* The boiling point is the $T$ at which $\ln(p/p_0) = \ln(33.7/101.325) = -1.10084$. @eq:phs-cc-linear cannot be solved for $T$ in closed form, but two trials find it. With $M/R = \qty{2.16674e-3}{kg.K/J}$ and $L_0 - \lambda T_0 = \qty{3.24518e6}{J/kg}$, it gives $-1.12241$ at \qty{344.15}{K} and $-1.07988$ at \qty{345.15}{K}. The target lies at the fraction $0.02157/0.04253 = 0.507$ of the step, so $T_\mathrm{b} = \qty{344.66}{K}$, or \qty{71.51}{°C}.
 
-*Check.* The fixed latent heat, with @eq:bol-cc-boiling, gives \qty{71.06}{°C}. The data give \qty{71.79}{°C} [@lemmon2026]. The falling latent heat closes more than half of the gap, and the steam, which is not quite ideal, explains most of the rest.
+*Check.* The fixed latent heat, with @eq:bol-cc-boiling, gives \qty{71.06}{°C}. The data give \qty{71.79}{°C} [@lemmon2026]. The falling latent heat closes more than half of the gap, and the steam, which is not an ideal gas, explains most of the rest.
 :::
 
 @fig:phs-height draws the boiling point against the height in the standard atmosphere, with the five places of @fig:phs-opening. Near sea level, @eq:phs-clapeyron turned over gives $\mathrm{d}T/\mathrm{d}p = 1/3619.4 = \qty{0.276}{K/kPa}$. At sea level the air loses \qty{12.0}{Pa} in each metre of height, as B1 found, so the boiling point falls by $12.0 \times 0.276 = \qty{3.3}{K}$ for each kilometre. Higher up the air thins more slowly, but the curve of the vapour is flatter, and the two nearly cancel. On the top of Everest the rate is \qty{3.43}{K} for each kilometre, and from Hanoi to the top the fall is \qty{29.7}{K}.

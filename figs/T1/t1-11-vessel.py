@@ -33,14 +33,14 @@ def vessel(a, b):
     a.caption = "sealed bottle"
     f = ph.Frame(b, (0, 10), (0, 6), box=(0, 0, 3.2, 1.9))
     f.axes("V", "p", "", "", xticks=[], yticks=[], grid=False, over=0.12)
-    p1, p2, p3 = (3.0, 1.5), (7.0, 1.5), (3.0, 4.8)
+    p1, p2, p3 = (4.3, 1.5), (7.6, 1.5), (4.3, 4.8)
     b.path([f(*p1), f(*p3)], color="muted", width=style.CONSTR, dash="dashed")
     b.path([f(*p1), f(*p2)], color="series5", width=style.CURVE, arrow="->")
-    b.path(f.fn(lambda v: 1.5 + 3.3 * (7.0 - v) ** 1.6 / 4.0 ** 1.6, 3.0, 7.0)[::-1], color="series1",
+    b.path(f.fn(lambda v: 1.5 + 3.3 * (7.6 - v) ** 1.6 / 3.3 ** 1.6, 4.3, 7.6)[::-1], color="series1",
            width=style.CURVE, arrow="->")
     for p, n, pos in ((p1, "1", "below left"), (p2, "2", "below right"), (p3, "3", "above left")):
         f.point(*p, n, pos=pos, r=1.9)
-    b.label(f(5.0, 1.5), r"V\alpha_V\,\mathrm{d}T", pos="below", gap=3)
-    b.label(f(5.6, 3.0), r"\alpha_V\,\mathrm{d}T/\kappa_T", pos="above right", gap=3)
-    b.text(f(3.0, 3.2), "fixed volume", pos="left", gap=3)
+    b.label(f(5.95, 1.5), r"V\alpha_V\,\mathrm{d}T", pos="below", gap=3)
+    b.label(f(6.4, 3.0), r"\alpha_V\,\mathrm{d}T/\kappa_T", pos="above right", gap=3)
+    b.text(f(4.3, 3.2), "fixed volume", pos="left", gap=3)
     b.caption = "two steps"

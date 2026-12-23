@@ -68,7 +68,7 @@ title: Solutions
 
 (b) At \qty{303}{K} the same balance gives $V_\mathrm{l} = (0.600 - 0.339)/260.86 = \qty{1.0005e-3}{m^3}$, more than the cylinder. The mean density, \qty{600}{kg/m^3}, exceeds that of the liquid on the line, \qty{599.86}{kg/m^3}. So the warming liquid has pushed the vapour out of existence and fills the cylinder.
 
-(c) Above \qty{304.13}{K} there is no line, and the cylinder holds one fluid at the mean density. Its pressure is no longer set by the temperature alone but by the temperature and the density, and it rises by $(\partial p/\partial T)_V$ for each kelvin, as for the water of @ex:mxr-vessel. The more is packed into each litre, the higher that pressure climbs in a hot car. A limit near \qty{0.7}{kg} for each litre keeps it below the pressure for which the cylinder is tested.
+(c) Above \qty{304.13}{K} there is no line, and the cylinder holds one fluid at the mean density. Its pressure no longer follows from the temperature; it depends on the temperature and the density, and it rises by $(\partial p/\partial T)_V$ for each kelvin, as for the water of @ex:mxr-vessel. The more is packed into each litre, the higher that pressure climbs in a hot car. A limit near \qty{0.7}{kg} for each litre keeps it below the pressure for which the cylinder is tested.
 :::
 
 ::: answer exr:phs-steam-g

@@ -1298,6 +1298,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the stretch $L/L_0$ of a band'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the slope of the latent heat against the temperature'
   - latex: '\mathbf{k}'
     macro: '\mathbf{k}'
     meaning: the wave vector
@@ -1443,6 +1446,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the number in the law of the moving edge'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the number of substances in the phase rule'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -2207,6 +2213,9 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the degree of polarization'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the number of phases in the phase rule'
   - latex: 'V_\mathrm{rms}'
     macro: 'V_\mathrm{rms}'
     meaning: the RMS value of a voltage
@@ -2419,6 +2428,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the pressure of the surroundings'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the pressure at the start of the integration'
   - latex: 't_\text{d}'
     macro: 't_\text{d}'
     meaning: 'the drain time of a bottle'
@@ -3029,6 +3041,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the temperature of the surroundings'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the temperature at the start of the integration'
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -3085,6 +3100,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the shear modulus of rubber'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the chemical potential, the Gibbs energy of a mole'
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -4305,6 +4323,9 @@ symbols:
       # B1 chapter 7, Boiling, freezing and pressure
       - scope: B1/07-boiling-freezing-and-pressure
         meaning: the change in volume per kilogram in a change of phase
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the change of the volume of a kilogram, from phase 1 to phase 2'
   - latex: 't_r'
     macro: 't_r'
     meaning: thinking time of the driver, from seeing a hazard to the start of braking
@@ -5218,6 +5239,9 @@ symbols:
       # T1 chapter 11, Maxwell relations
       - scope: T1/11-maxwell-relations
         meaning: 'the length of a band, stretched and unstretched'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the latent heat at the start of the integration'
   - latex: 's_\mathrm{e}'
     macro: 's_\mathrm{e}'
     meaning: the sag of the leg under the weight
@@ -5585,6 +5609,9 @@ symbols:
       # T1 chapter 10, Free energies
       - scope: T1/10-free-energies
         meaning: 'the Helmholtz energy, $U - TS$'
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the number of free variables in the phase rule'
   - latex: '\mathrm{u}'
     macro: '\mathrm{u}'
     meaning: the unified atomic mass unit
@@ -6178,6 +6205,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the contact temperature
+      # T1 chapter 12, Phase equilibria
+      - scope: T1/12-phase-equilibria
+        meaning: 'the temperature of the critical point'
   - latex: '\bar m'
     macro: '\bar m'
     meaning: 'the mean mass of a particle of a gas'
@@ -7970,4 +8000,34 @@ symbols:
   - latex: 'C_L'
     macro: 'C_L'
     meaning: 'the heat capacity of a band at a fixed length'
+    volume: T1
+  # T1 Thermal Physics, chapter 12
+  - latex: 'p_\mathrm{c}'
+    macro: 'p_\mathrm{c}'
+    meaning: 'the pressure of the critical point'
+    concept: critical-point
+    volume: T1
+  - latex: 'V_\mathrm{l}'
+    macro: 'V_\mathrm{l}'
+    meaning: 'the volume of the liquid in a vessel'
+    volume: T1
+  - latex: 'S_\mathrm{m}'
+    macro: 'S_\mathrm{m}'
+    meaning: 'the entropy of a mole'
+    volume: T1
+  - latex: 'V_\mathrm{m}'
+    macro: 'V_\mathrm{m}'
+    meaning: 'the volume of a mole'
+    volume: T1
+  - latex: 's_\mathrm{l}'
+    macro: 's_\mathrm{l}'
+    meaning: 'the entropy per kilogram of the liquid'
+    volume: T1
+  - latex: 's_\mathrm{v}'
+    macro: 's_\mathrm{v}'
+    meaning: 'the entropy per kilogram of the vapour'
+    volume: T1
+  - latex: '\Delta s'
+    macro: '\Delta s'
+    meaning: 'the change of the entropy of a kilogram, from phase 1 to phase 2'
     volume: T1
