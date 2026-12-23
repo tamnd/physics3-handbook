@@ -1,0 +1,123 @@
+{
+ "source": "ANSS Comprehensive Earthquake Catalog (ComCat), U.S. Geological Survey, public domain",
+ "service": "https://earthquake.usgs.gov/fdsnws/event/1/query",
+ "query": {
+  "format": "csv",
+  "minmagnitude": 4.0,
+  "eventtype": "earthquake",
+  "orderby": "time-asc",
+  "the time": "each quarter of 2019 to 2023, UTC"
+ },
+ "downloaded_utc": "2026-12-22",
+ "queries": [
+  {
+   "start": "2019-01-01",
+   "end": "2019-04-01",
+   "events": 3375
+  },
+  {
+   "start": "2019-04-01",
+   "end": "2019-07-01",
+   "events": 3381
+  },
+  {
+   "start": "2019-07-01",
+   "end": "2019-10-01",
+   "events": 3273
+  },
+  {
+   "start": "2019-10-01",
+   "end": "2020-01-01",
+   "events": 3527
+  },
+  {
+   "start": "2020-01-01",
+   "end": "2020-04-01",
+   "events": 3471
+  },
+  {
+   "start": "2020-04-01",
+   "end": "2020-07-01",
+   "events": 3576
+  },
+  {
+   "start": "2020-07-01",
+   "end": "2020-10-01",
+   "events": 3511
+  },
+  {
+   "start": "2020-10-01",
+   "end": "2021-01-01",
+   "events": 3407
+  },
+  {
+   "start": "2021-01-01",
+   "end": "2021-04-01",
+   "events": 4741
+  },
+  {
+   "start": "2021-04-01",
+   "end": "2021-07-01",
+   "events": 3816
+  },
+  {
+   "start": "2021-07-01",
+   "end": "2021-10-01",
+   "events": 4845
+  },
+  {
+   "start": "2021-10-01",
+   "end": "2022-01-01",
+   "events": 3893
+  },
+  {
+   "start": "2022-01-01",
+   "end": "2022-04-01",
+   "events": 4286
+  },
+  {
+   "start": "2022-04-01",
+   "end": "2022-07-01",
+   "events": 3735
+  },
+  {
+   "start": "2022-07-01",
+   "end": "2022-10-01",
+   "events": 4072
+  },
+  {
+   "start": "2022-10-01",
+   "end": "2023-01-01",
+   "events": 3655
+  },
+  {
+   "start": "2023-01-01",
+   "end": "2023-04-01",
+   "events": 4147
+  },
+  {
+   "start": "2023-04-01",
+   "end": "2023-07-01",
+   "events": 3870
+  },
+  {
+   "start": "2023-07-01",
+   "end": "2023-10-01",
+   "events": 3314
+  },
+  {
+   "start": "2023-10-01",
+   "end": "2024-01-01",
+   "events": 4888
+  }
+ ],
+ "m5.csv": {
+  "rows": 8840,
+  "magnitude": "the preferred magnitude of ComCat, rounded half up to 0.1",
+  "magnitude_type": "the type of that magnitude as ComCat gives it (mww, mwc, mwb, mb, ...)"
+ },
+ "counts.csv": {
+  "rows": 43,
+  "cells": "the number of earthquakes of the year with the magnitude of the row (to 0.1)"
+ }
+}

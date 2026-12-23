@@ -188,25 +188,25 @@
     vi: luật lũy thừa
   forms:
     en: [power laws]
-  home: F1/09-power-laws
+  home: F1/09-power-laws/01-pwl-log-log
   prerequisites: [scaling-exponent, logarithmic-scale]
 - id: power-law-tail
   term:
     en: power-law tail
     vi: đuôi lũy thừa
-  home: F1/09-power-laws
+  home: F1/09-power-laws/04-pwl-likelihood
   prerequisites: [power-law]
 - id: gutenberg-richter-law
   term:
     en: Gutenberg-Richter law
     vi: định luật Gutenberg-Richter
-  home: F1/09-power-laws
+  home: F1/09-power-laws/03-pwl-gutenberg-richter
   prerequisites: [power-law-tail]
 - id: fractal-dimension
   term:
     en: fractal dimension
     vi: số chiều fractal
-  home: F1/09-power-laws
+  home: F1/09-power-laws/05-pwl-fractals
   prerequisites: [power-law]
 - id: similarity-variable
   term:
