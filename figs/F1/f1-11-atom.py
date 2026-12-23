@@ -51,7 +51,7 @@ def atom(c):
         c.path(f.pts(*zip(*pts)), color="ink", width=0.9, dash=dash)
     c.curve(f.pts(*zip(*samples(total, 0.2, 4.0))))
     f.mark(1.0, -RY / EV, color="accent", r=2.2)
-    c.label(f(1.0, -RY / EV), r"-13.6\ \mathrm{eV}", pos="below right", gap=4)
+    c.label(f(1.0, -RY / EV), r"-13.6\ \mathrm{eV}", pos="below left", gap=4)
     c.text(f(1.6, kinetic(1.6)), "kinetic", pos="above right", gap=4)
     c.text(f(1.6, electric(1.6)), "electric", pos="below right", gap=4)
     c.text(f(3.0, total(3.0)), "sum", pos="above", gap=4, color="accent")

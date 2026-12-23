@@ -356,7 +356,7 @@
   unit: m/s^2
   home: F1/11-physics-estimates
 - symbol: m
-  name: mass of an insect or of a drop
+  name: mass of an insect, a drop, a fuel or a car
   dim: M
   unit: kg
   home: F1/11-physics-estimates
@@ -434,6 +434,26 @@
   name: speed of sound in a solid
   dim: L T^-1
   unit: m/s
+  home: F1/11-physics-estimates
+- symbol: E
+  name: energy of a fuel or of a moving body
+  dim: M L^2 T^-2
+  unit: J
+  home: F1/11-physics-estimates
+- symbol: v
+  name: speed of a car
+  dim: L T^-1
+  unit: m/s
+  home: F1/11-physics-estimates
+- symbol: P
+  name: power of a person or of the Sun
+  dim: M L^2 T^-3
+  unit: W
+  home: F1/11-physics-estimates
+- symbol: t
+  name: time of an effort or life of the Sun
+  dim: T
+  unit: s
   home: F1/11-physics-estimates
 
 # F3 Mathematical Methods for Physics I

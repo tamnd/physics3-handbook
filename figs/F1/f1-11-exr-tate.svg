@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="270.72pt" height="195.84pt" viewBox="0 0 270.72 195.84">
 <!-- figure f1-11-exr-tate from figs/F1/f1-11-exr-tate.py, function exr_tate; fig:phe-exr-tate -->
-<metadata id="m3-figure">{"name": "f1-11-exr-tate", "source": "figs/F1/f1-11-exr-tate.py", "function": "exr_tate", "labels": ["fig:phe-exr-tate"], "sha256": "adec43867d44240c49955867fae181b40192aa49092a6e7224eacbf989f4e1b7", "alt": "A graph of the mass of 20 drops, in grams, from 0 to 2.5 up, against the outer radius of the tip, in millimetres, from 0 to 3 across. Five dots with short bars lie close to a straight line through the origin: 0.29 g at 0.5 mm, 0.57 g at 1.0 mm, 0.88 g at 1.5 mm, 1.15 g at 2.0 mm and 1.45 g at 2.5 mm. A dashed straight line from the origin, marked Tate's law, rises more steeply, to 2.33 g at 2.5 mm."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-exr-tate", "source": "figs/F1/f1-11-exr-tate.py", "function": "exr_tate", "labels": ["fig:phe-exr-tate"], "sha256": "30022ffeaf5d8964d3fbc6bce758d7167f9a5a0592d3053c2bebf8aed7c06ceb", "alt": "A graph of the mass of 20 drops, in grams, from 0 to 2.5 up, against the outer radius of the tip, in millimetres, from 0 to 3 across. Five dots with short bars lie close to a straight line through the origin: 0.29 g at 0.5 mm, 0.57 g at 1.0 mm, 0.88 g at 1.5 mm, 1.15 g at 2.0 mm and 1.45 g at 2.5 mm. A dashed straight line from the origin, marked Tate's law, rises more steeply, to 2.33 g at 2.5 mm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
