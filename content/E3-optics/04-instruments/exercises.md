@@ -133,5 +133,5 @@ An oil objective has $\mathrm{NA} = 1.25$. (a) Find the smallest distance that i
 ## The lab
 
 ::: exercise exr:opi-kit-microscope {level=2 kind=computation}
-The lenses of the lab of @sec:opi-telescope-lab have $f = \qty{101.8}{mm}$ and $f = \qty{25.9}{mm}$. Use them as a microscope, with the stronger lens as the objective and an object \qty{30.0}{mm} in front of it. (a) Find the image of the objective and its lateral magnification. (b) The weaker lens is the eyepiece, with the final image at infinity. Find the angular magnification of the microscope and the distance between the lenses. (c) Compare it with the stronger lens used by itself as a magnifier. What would make the microscope better?
+The lenses of the lab of @sec:opi-telescope-lab have $f = \qty{101.8}{mm}$ and $f = \qty{25.9}{mm}$. Use them as a microscope, with the stronger lens as the objective and an object \qty{30.0}{mm} in front of it. (a) Find the image that the objective makes and its lateral magnification. (b) The weaker lens is the eyepiece, with the final image at infinity. Find the angular magnification of the microscope and the distance between the lenses. (c) Compare it with the stronger lens used by itself as a magnifier. What would make the microscope better?
 :::

@@ -64,7 +64,7 @@ The exit pupil, \qty{10}{mm} wide, is wider than the pupil of the eye by day, ab
 
 ## The uncertainty
 
-The count of the bricks depends on how still the two views lie. The eyes move a little, and the brain does not always fuse the views at once, so take each count with a relaxed gaze. The mortar lines are easier to count than the bricks. A wall of large panels or a fence with even posts works as well. The width of the exit pupil is hard to read, because the edge of the disc is soft. The lens of \qty{25}{mm} has a short focal length for its width, so it adds aberrations at the edge of the field (@sec:lns-aberrations). Read the disc in the middle of the field.
+The count of the bricks depends on how still the two views lie. The eyes move a little, and the brain does not always fuse the views at once, so take each count with a relaxed gaze. The mortar lines are easier to count than the bricks. A wall of large panels or a fence with even posts works as well. The width of the exit pupil is hard to read, because the edge of the disc is soft. The lens of \qty{25}{mm} has a short focal length for its width, so its aberrations soften that edge further (@sec:lns-aberrations). Read the width at the middle of the soft edge, on both sides of the disc.
 
 ::: check chk:opi-telescope-lab
 1. Why is the distance between the lenses a little more than $f_\mathrm{o} + f_\mathrm{e}$ for a wall at \qty{25}{m}?
