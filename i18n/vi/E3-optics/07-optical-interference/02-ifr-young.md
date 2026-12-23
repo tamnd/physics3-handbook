@@ -1,7 +1,7 @@
 ---
 title: Hai khe Young
 source: content/E3-optics/07-optical-interference/02-ifr-young.md
-source_hash: "e19ef0d5"
+source_hash: "0757b544"
 translator: agent
 reviewed_by: ""
 ---
@@ -46,10 +46,10 @@ Giờ hãy trở lại @fig:ifr-predict, nơi riêng mỗi chùm cho $I_1$ trên
 Ngọn đèn phát mọi màu cùng lúc, và mỗi màu tạo ra các vân riêng, với khoảng vân riêng $\lambda L/d$. Ở $y = 0$, hai đường đi bằng nhau, và mọi màu đều có vân sáng ở đó, nên vân trung tâm màu trắng. Bên cạnh vân trung tâm, các vân của ánh sáng lam đến trước, các vân của ánh sáng đỏ đến sau cùng. Vì vậy vân sáng thứ nhất có mép trong màu lam và mép ngoài màu đỏ (@fig:ifr-white-fringes).
 
 ::: figure fig:ifr-white-fringes {fig=e3-07-white-fringes width=1}
-Vân Young với $d = \qty{0.25}{mm}$ và $L = \qty{2.0}{m}$, với các màu tính từ phổ. (a) Ánh sáng đỏ \qty{632.8}{nm} cho các vân đều nhau, cách nhau \qty{5.06}{mm}. (b) Ánh sáng trắng có công suất bằng nhau từ 380 tới \qty{780}{nm} cho vân trung tâm $m = 0$ màu trắng. Vài vân có màu nằm bên cạnh, rồi đến vùng sáng nhạt đều.
+Vân Young với $d = \qty{0.25}{mm}$ và $L = \qty{2.0}{m}$, với các màu tính từ phổ. (a) Ánh sáng đỏ \qty{632.8}{nm} cho các vân đều nhau, cách nhau \qty{5.06}{mm}. (b) Ánh sáng trắng có công suất bằng nhau từ 380 tới \qty{780}{nm} cho vân trung tâm $m = 0$ màu trắng. Vài vân có màu đậm nằm bên cạnh, và xa hơn thì các màu nhạt dần.
 :::
 
-Xa hơn nữa, các vân sáng của màu này rơi vào các vân tối của màu khác. Sau hai hay ba vân, các màu trộn lẫn và màn trông như được chiếu sáng đều. Điều này phù hợp với độ dài kết hợp của ánh sáng trắng, khoảng \qty{1}{\micro m} (@sec:ifr-two-beams). Hiệu đường đi $dy/L$ đạt \qty{1}{\micro m} ở $y = \qty{8}{mm}$, chưa tới hai vân tính từ giữa. Vân trung tâm màu trắng đánh dấu chỗ hai đường đi bằng nhau. Nửa sau của chương dùng vân này để chỉnh hai đường đi bằng nhau trong giao thoa kế.
+Xa hơn nữa, các vân sáng của màu này rơi vào các vân tối của màu khác. Sau hai hay ba vân, các màu trộn lẫn và nhạt dần, và xa hơn nữa màn trông như được chiếu sáng đều. Điều này phù hợp với độ dài kết hợp của ánh sáng trắng, khoảng \qty{1}{\micro m} (@sec:ifr-two-beams). Hiệu đường đi $dy/L$ đạt \qty{1}{\micro m} ở $y = \qty{8}{mm}$, chưa tới hai vân tính từ giữa. Vân trung tâm màu trắng đánh dấu chỗ hai đường đi bằng nhau. Nửa sau của chương dùng vân này để chỉnh hai đường đi bằng nhau trong giao thoa kế.
 
 ## Gương Lloyd
 

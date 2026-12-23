@@ -42,10 +42,10 @@ Now return to @fig:ifr-predict, where each beam by itself would give $I_1$ on th
 A lamp sends out all colours at once, and each colour makes its own fringes, with its own spacing $\lambda L/d$. At $y = 0$ the two paths are equal, and every colour has a bright fringe there, so the central fringe is white. Beside it the fringes of blue light come first and those of red light come last. So the first bright fringe has a blue inner edge and a red outer edge (@fig:ifr-white-fringes).
 
 ::: figure fig:ifr-white-fringes {fig=e3-07-white-fringes width=1}
-Young's fringes for $d = \qty{0.25}{mm}$ and $L = \qty{2.0}{m}$, with colours computed from the spectrum. (a) Red light of \qty{632.8}{nm} gives equal fringes \qty{5.06}{mm} apart. (b) White light with equal power from 380 to \qty{780}{nm} gives a white central fringe $m = 0$. A few coloured fringes lie beside it, and then an even pale light.
+Young's fringes for $d = \qty{0.25}{mm}$ and $L = \qty{2.0}{m}$, with colours computed from the spectrum. (a) Red light of \qty{632.8}{nm} gives equal fringes \qty{5.06}{mm} apart. (b) White light with equal power from 380 to \qty{780}{nm} gives a white central fringe $m = 0$. A few strongly coloured fringes lie beside it, and farther out the colours grow pale.
 :::
 
-Farther out, the bright fringes of one colour fall on the dark fringes of another. After two or three fringes the colours mix and the screen looks evenly lit. This fits the coherence length of white light, about \qty{1}{\micro m} (@sec:ifr-two-beams). The path difference $dy/L$ reaches \qty{1}{\micro m} at $y = \qty{8}{mm}$, less than two fringes from the middle. The white central fringe marks the place where the two paths are equal. The second half of the chapter uses it to set two paths equal in an interferometer.
+Farther out, the bright fringes of one colour fall on the dark fringes of another. After two or three fringes the colours mix and grow pale, and farther out the screen looks evenly lit. This fits the coherence length of white light, about \qty{1}{\micro m} (@sec:ifr-two-beams). The path difference $dy/L$ reaches \qty{1}{\micro m} at $y = \qty{8}{mm}$, less than two fringes from the middle. The white central fringe marks the place where the two paths are equal. The second half of the chapter uses it to set two paths equal in an interferometer.
 
 ## Lloyd's mirror
 
