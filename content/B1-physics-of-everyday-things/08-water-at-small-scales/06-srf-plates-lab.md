@@ -15,10 +15,10 @@ Clear plastic straws would test @eq:srf-jurin in round tubes. Water hardly wets 
 Handle the glass by its edges, and cover sharp edges with tape before you start. Work on a table, away from the stove and from electric sockets. Wipe up spilled water at once, so that nobody slips. If a plate cracks, stop and put the pieces in a box, not in the bin.
 :::
 
-@fig:srf-lab-setup shows the plates in the tray and the phone in front of them.
+@fig:srf-lab-setup shows the plates in the tray and the phone in front of them, seen from above.
 
 ::: figure fig:srf-lab-setup {fig=b1-08-lab-setup width=1}
-Left: two glass plates stand in a tray of coloured water. They touch along their left edge, a coin holds them apart at $x_0 = \qty{10}{cm}$, and a ruler stands behind them. The phone faces the plates from $\qty{30}{cm}$ away. Right: the same plates held parallel by stacks of playing cards at both edges. The drawing is to scale, except for the gaps between the plates.
+Left: seen from above, two glass plates stand in a tray of coloured water. They touch along their left edge, a coin holds them apart at $x_0 = \qty{10}{cm}$, and a ruler stands behind them. The phone faces the plates from $\qty{30}{cm}$ away. Right: the same plates, seen from above, held parallel by stacks of playing cards at both edges. The drawing is to scale, except for the gaps between the plates.
 :::
 
 *Method, part 1.* @fig:srf-lab-wedge shows the readings you will compare.
