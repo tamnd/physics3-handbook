@@ -281,7 +281,7 @@ Sóng theo ngày có $\omega = 2\pi/\qty{86400}{s} = \qty{7.2722e-5}{s^{-1}}$. G
 
 (a) Từ \qty{10}{cm} tới \qty{20}{cm} biên độ giảm $1{,}045/0{,}69$ lần, nên $d = \qty{0.10}{m}/\ln(1{,}5145) = \qty{0.10}{m}/0{,}41508 = \qty{0.24092}{m}$. Độ trễ là \qty{1.6}{h}, tức $0{,}41888$ radian, nên $d = \qty{0.10}{m}/0{,}41888 = \qty{0.23873}{m}$. Hai giá trị khớp nhau tới \qty{1}{\%}. Khi đó $D = \omega d^2/2 = \qty{2.110e-6}{m^2/s}$ và \qty{2.072e-6}{m^2/s}.
 
-(b) Từ \qty{5}{cm} tới \qty{10}{cm} biên độ giảm $2{,}62/1{,}045$ lần, nên $d = \qty{0.05}{m}/0{,}91916 = \qty{0.05440}{m}$. Độ trễ \qty{3.0}{h} là $0{,}78540$ radian, nên $d = \qty{0.05}{m}/0{,}78540 = \qty{0.06366}{m}$. Khi đó $D = \qty{1.076e-7}{m^2/s}$ và \qty{1.474e-7}{m^2/s}, nhỏ hơn quá mười lần, và hai giá trị chênh nhau \qty{37}{\%}.
+(b) Từ \qty{5}{cm} tới \qty{10}{cm} biên độ giảm $2{,}62/1{,}045$ lần, nên $d = \qty{0.05}{m}/0{,}91916 = \qty{0.05440}{m}$. Độ trễ \qty{3.0}{h} là $0{,}78540$ radian, nên $d = \qty{0.05}{m}/0{,}78540 = \qty{0.06366}{m}$. Khi đó $D = \qty{1.076e-7}{m^2/s}$ và \qty{1.474e-7}{m^2/s}, chưa bằng một phần mười giá trị ở lớp dưới, và hai giá trị chênh nhau \qty{37}{\%}.
 
 (c) Độ sâu thấm nhiệt tỉ lệ với $1/\sqrt{\omega}$, nên $d$ theo năm dự đoán $\qty{4.2}{m}/\sqrt{365{,}25} = \qty{0.21976}{m}$ cho sóng theo ngày. Lớp từ \qty{10}{cm} tới \qty{20}{cm} cho các giá trị lớn hơn nó khoảng \qty{9}{\%}. Vài xentimét trên cùng khô đi vào mùa hè, và đất khô đầy không khí dẫn nhiệt kém, nên $D$ ở đó nhỏ. Mặt trời cũng chỉ đốt nóng bề mặt trong một phần của ngày, nên sóng gần mặt đất không phải là một hàm cosin thuần.
 :::

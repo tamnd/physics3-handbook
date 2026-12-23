@@ -1,0 +1,108 @@
+{
+  "cut": 0.1,
+  "sources": 12665,
+  "no_colour": 1654,
+  "no_g": 27,
+  "kept": 7765,
+  "main_sequence": 6523,
+  "white_dwarfs": 1218,
+  "giants": 24,
+  "median_sigma_mg": 0.00839068198790976,
+  "max_sigma_mg": 0.2170810240657899,
+  "sun_bp_rp": 0.823,
+  "sun_mg": 4.635,
+  "sun_band": {
+    "bp_rp": 0.823,
+    "half": 0.05,
+    "lo": 3.985149043146351,
+    "mid": 4.628153764262668,
+    "hi": 4.93524774300503,
+    "n": 146
+  },
+  "hyades": 510,
+  "hyades_white_dwarfs": 9,
+  "hyades_giants": 2,
+  "hyades_max_sigma_mg": 0.055042716009016765,
+  "cuts": [
+    {
+      "max_rel_err": 0.005,
+      "n": 4382,
+      "main_sequence": 4286,
+      "white_dwarfs": 85,
+      "giants": 11,
+      "median_sigma_mg": 0.00383359145195516,
+      "max_sigma_mg": 0.010846098791144338,
+      "median_g": 14.15465
+    },
+    {
+      "max_rel_err": 0.01,
+      "n": 5381,
+      "main_sequence": 5192,
+      "white_dwarfs": 169,
+      "giants": 20,
+      "median_sigma_mg": 0.0046934404106107695,
+      "max_sigma_mg": 0.021703016174349256,
+      "median_g": 14.5592
+    },
+    {
+      "max_rel_err": 0.02,
+      "n": 6019,
+      "main_sequence": 5730,
+      "white_dwarfs": 265,
+      "giants": 24,
+      "median_sigma_mg": 0.005460285898951528,
+      "max_sigma_mg": 0.043417236088390626,
+      "median_g": 14.7541
+    },
+    {
+      "max_rel_err": 0.05,
+      "n": 6515,
+      "main_sequence": 6099,
+      "white_dwarfs": 392,
+      "giants": 24,
+      "median_sigma_mg": 0.006208727524649656,
+      "max_sigma_mg": 0.10837940999108349,
+      "median_g": 14.9244
+    },
+    {
+      "max_rel_err": 0.1,
+      "n": 7765,
+      "main_sequence": 6523,
+      "white_dwarfs": 1218,
+      "giants": 24,
+      "median_sigma_mg": 0.00839068198790976,
+      "max_sigma_mg": 0.2170810240657899,
+      "median_g": 15.478
+    },
+    {
+      "max_rel_err": 0.2,
+      "n": 10479,
+      "main_sequence": 7246,
+      "white_dwarfs": 3209,
+      "giants": 24,
+      "median_sigma_mg": 0.01956228044935616,
+      "max_sigma_mg": 0.43413020413992043,
+      "median_g": 16.9937
+    },
+    {
+      "max_rel_err": 0.5,
+      "n": 11011,
+      "main_sequence": 7345,
+      "white_dwarfs": 3642,
+      "giants": 24,
+      "median_sigma_mg": 0.023901349887302654,
+      "max_sigma_mg": 0.9174013910265062,
+      "median_g": 17.4015
+    },
+    {
+      "max_rel_err": 1,
+      "n": 11011,
+      "main_sequence": 7345,
+      "white_dwarfs": 3642,
+      "giants": 24,
+      "median_sigma_mg": 0.023901349887302654,
+      "max_sigma_mg": 0.9174013910265062,
+      "median_g": 17.4015
+    }
+  ]
+}

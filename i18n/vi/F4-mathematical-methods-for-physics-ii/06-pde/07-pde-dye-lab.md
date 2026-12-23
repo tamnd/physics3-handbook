@@ -63,7 +63,7 @@ Hệ số khuếch tán từ các độ rộng. (a) $\sigma^2$ theo $t$ cho bả
 
 Các độ rộng theo định luật căn bậc hai. Bảy điểm nằm trên một đường thẳng theo $\sigma^2$, và $\chi^2 = 8{,}76$ cho 5 bậc tự do là một phép khớp tốt vừa phải. $D$ khớp được cách giá trị dùng để tạo số liệu $0{,}44$ độ bất định chuẩn. Tung độ gốc cho độ rộng ban đầu $\sigma_0 = \qty{1.07}{mm}$, cỡ một giọt nhỏ.
 
-Mép đọc bằng mắt kể một câu chuyện khác. Mắt thấy thuốc nhuộm ở nơi độ hấp thụ vượt một mức nhạt cố định $A_*$, nên mép nằm ở chỗ $A_\mathrm{p}\,e^{-r^2/(2\sigma^2)} = A_*$:
+Mép đọc bằng mắt lại cho kết quả khác hẳn. Mắt thấy thuốc nhuộm ở nơi độ hấp thụ vượt một mức nhạt cố định $A_*$, nên mép nằm ở chỗ $A_\mathrm{p}\,e^{-r^2/(2\sigma^2)} = A_*$:
 
 $$ r_\mathrm{e}^2 = 2\sigma^2\ln\frac{A_\mathrm{p}}{A_*} . $$
 

@@ -1,0 +1,8 @@
+# The labels of figs/B1/b1-07-cooker-curve.py in Vietnamese.
+'$p_\mathrm{s}\;(\mathrm{kPa})$': '$p_\mathrm{s}\;(\mathrm{kPa})$'
+'Fansipan, open pot': 'Phan Xi Păng, nồi hở'
+'Hanoi, open pot': 'Hà Nội, nồi hở'
+'Fansipan, cooker': 'Phan Xi Păng, nồi áp suất'
+'Hanoi, cooker': 'Hà Nội, nồi áp suất'
+? 'A graph of the saturation vapour pressure of water in kilopascals, from 0 to 280, against the temperature in degrees Celsius, from 60 to 130. The curve rises more and more steeply, from about 20 kPa at 60 °C to about 270 kPa at 130 °C. Four dotted horizontal lines run from the left to dots on the curve, each labelled above its line: Fansipan, open pot at 68.86 kPa; Hanoi, open pot at 101.2 kPa; Fansipan, cooker at 168.76 kPa; and Hanoi, cooker at 201.1 kPa. From each dot a dotted line drops to the temperature axis: at 89.5, 99.9, 114.9 and 120.4 °C.'
+: 'Một đồ thị của áp suất hơi bão hòa của nước tính bằng kilôpascal, từ 0 tới 280, theo nhiệt độ tính bằng độ C, từ 60 tới 130. Đường cong đi lên ngày càng dốc, từ khoảng 20 kPa ở 60 °C tới khoảng 270 kPa ở 130 °C. Bốn đường ngang chấm chấm chạy từ bên trái tới các chấm trên đường cong, mỗi đường có nhãn ở phía trên: Phan Xi Păng, nồi hở ở 68,86 kPa; Hà Nội, nồi hở ở 101,2 kPa; Phan Xi Păng, nồi áp suất ở 168,76 kPa; và Hà Nội, nồi áp suất ở 201,1 kPa. Từ mỗi chấm, một đường chấm chấm đi xuống trục nhiệt độ: ở 89,5, 99,9, 114,9 và 120,4 °C.'

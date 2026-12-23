@@ -1,0 +1,113 @@
+# A1, chapter 8, fig:hrd-velocity-curves. The binary of ex:hrd-sb-masses and ex:hrd-eclipse-radii, as the still
+# programs figs/A1/a1-08-velocity-curves.py and figs/A1/a1-08-light-curve.py with the numbers of figs/A1/_a1_08.py.
+# The reader sets the mass ratio m2/m1 and the inclination i; the period of 5.00 d and the sum of the masses, 3.50 M_sun,
+# stay fixed, and so does the distance of 18.7 R_sun. The figure draws the orbits seen from the Earth with the stars at
+# the deep dip, the two velocity curves over two periods, the light on the same time axis, and the two dips close up.
+# The swings follow the mass ratio and sin i; the dips follow i alone: eclipses need a cos i < 3.2 R_sun, i above
+# 80.15 degrees, and flat bottoms need a cos i < 0.4 R_sun, i above 88.77 degrees. At the start, the ratio 0.75 and
+# i = 90 degrees, the velocity curves are the top of the still.
+inputs:
+  - key: q
+    label:
+      en: "Mass ratio <var>m</var><sub>2</sub>/<var>m</var><sub>1</sub>"
+      vi: "Tỉ số khối lượng <var>m</var><sub>2</sub>/<var>m</var><sub>1</sub>"
+    min: 0.2
+    max: 1
+    step: 0.01
+    start: 0.75
+  - key: i
+    label:
+      en: "Inclination <var>i</var> (°)"
+      vi: "Góc nghiêng <var>i</var> (°)"
+    min: 0
+    max: 90
+    step: 0.25
+    start: 90
+readout:
+  - key: K1
+    label:
+      en: "Half swing <var>K</var><sub>1</sub>"
+      vi: "Nửa biên độ <var>K</var><sub>1</sub>"
+    unit: "km/s"
+    digits: 1
+  - key: K2
+    label:
+      en: "Half swing <var>K</var><sub>2</sub>"
+      vi: "Nửa biên độ <var>K</var><sub>2</sub>"
+    unit: "km/s"
+    digits: 1
+  - key: m1
+    label:
+      en: "Mass <var>m</var><sub>1</sub>"
+      vi: "Khối lượng <var>m</var><sub>1</sub>"
+    unit: "M☉"
+    digits: 2
+  - key: m2
+    label:
+      en: "Mass <var>m</var><sub>2</sub>"
+      vi: "Khối lượng <var>m</var><sub>2</sub>"
+    unit: "M☉"
+    digits: 2
+  - key: ms
+    label:
+      en: "From the swings alone, (<var>m</var><sub>1</sub> + <var>m</var><sub>2</sub>) sin<sup>3</sup> <var>i</var>"
+      vi: "Chỉ từ biên độ, (<var>m</var><sub>1</sub> + <var>m</var><sub>2</sub>) sin<sup>3</sup> <var>i</var>"
+    unit: "M☉"
+    digits: 2
+  - key: t14
+    label:
+      en: "Length of a dip, <var>t</var><sub>14</sub>"
+      vi: "Thời gian một lần che khuất, <var>t</var><sub>14</sub>"
+    unit: "h"
+    digits: 2
+  - key: dd
+    label:
+      en: "Depth of the deep dip"
+      vi: "Độ sâu của lần che khuất sâu"
+    unit: ""
+    digits: 3
+  - key: ds
+    label:
+      en: "Depth of the shallow dip"
+      vi: "Độ sâu của lần che khuất nông"
+    unit: ""
+    digits: 3
+say:
+  total:
+    en: "At i = {i_en}°, the small star passes wholly across the disk of the large one, and both dips have flat bottoms. The swings give (m1 + m2) sin³ i = {ms_en} M☉, close to the true 3.50 M☉."
+    vi: "Với i = {i_vi}°, ngôi sao nhỏ đi trọn qua đĩa của ngôi sao lớn, và cả hai lần che khuất đều có đáy phẳng. Các biên độ cho (m1 + m2) sin³ i = {ms_vi} M☉, gần với giá trị thật 3,50 M☉."
+  partial:
+    en: "At i = {i_en}°, the disks overlap only in part: the dips lose their flat bottoms and fall by {dd_en} and {ds_en} of the light. The swings give (m1 + m2) sin³ i = {ms_en} M☉ of the true 3.50 M☉."
+    vi: "Với i = {i_vi}°, hai đĩa chỉ che nhau một phần: các lần che khuất mất đáy phẳng và lấy đi {dd_vi} và {ds_vi} của độ sáng. Các biên độ cho (m1 + m2) sin³ i = {ms_vi} M☉ trong 3,50 M☉ thật."
+  none:
+    en: "At i = {i_en}°, the stars pass each other without covering, and the light stays flat. The swings give only (m1 + m2) sin³ i = {ms_en} M☉ of the true 3.50 M☉, and nothing here tells you i."
+    vi: "Với i = {i_vi}°, hai ngôi sao đi qua nhau mà không che nhau, và độ sáng không đổi. Các biên độ chỉ cho (m1 + m2) sin³ i = {ms_vi} M☉ trong 3,50 M☉ thật, và ở đây không có gì cho bạn biết i."
+checks:
+  # The start, ex:hrd-sb-masses: K1 = 81.0 and K2 = 108.0 km/s, m1 + m2 = 3.50 M_sun, m1 = 2.00 and m2 = 1.50 M_sun,
+  # a = 18.7 R_sun; ex:hrd-eclipse-radii and fig:hrd-light-curve: t14 = 6.54 h, t23 = 0.82 h, the depths 0.484 and
+  # 0.200, the shares 0.80 and 0.20 of the light.
+  - in: {}
+    out: {K1: 81, K2: 108, m1: 1.998070167292621, m2: 1.4985526254694659, ms: 3.496622792762087,
+          a: 18.678572363902646, t14: 6.543915343915344, t23: 0.8179894179894183, dd: 0.48368884560242364,
+          ds: 0.2004327246164016, s1: 0.7995672753835985, ms_en: "3.50", t14_en: "6.54", dd_en: "0.484",
+          ds_en: "0.200", say: total}
+  # The text after ex:hrd-sb-masses: an orbit seen at i = 30 degrees hides seven eighths of the mass; sin^3 i = 1/8.
+  - in: {i: 30}
+    out: {s3: 0.125, ms: 0.4370778490952609, K1: 40.5, K2: 54, say: none}
+  # The text after ex:hrd-eclipse-radii: eclipses only if the tilt from edge on is below asin(3.2/18.7), about 10
+  # degrees; at i = 80 degrees the disks miss, sin^3 i = 0.955, and at 80.25 degrees they touch.
+  - in: {i: 80}
+    out: {b: 3.243500052411583, s3: 0.9551121657052656, t14: 0, dd: 0, say: none}
+  - in: {i: 80.25}
+    out: {t14: 0.9894834631918729, t23: 0, say: partial}
+  # Flat bottoms need a cos i below R1 - R2 = 0.4 R_sun: i = 88.75 degrees is just short of it, 89 degrees beyond.
+  - in: {i: 88.75}
+    out: {t23: 0, dd: 0.4834508069698613, say: partial, i_en: "88.75", i_vi: "88,75"}
+  - in: {i: 89}
+    out: {t23: 0.4740330897437232, t14: 6.509871635490211, say: total}
+  # eq:hrd-mass-ratio: equal masses swing equally, half of 189 km/s each; the light does not change with the ratio.
+  - in: {q: 1}
+    out: {K1: 94.5, K2: 94.5, m1: 1.7483113963810435, m2: 1.7483113963810435, dd: 0.48368884560242364, q_en: "1.00"}
+  - in: {q: 0.2, i: 85}
+    out: {K1: 31.380132989889987, K2: 156.90066494944995, m1: 2.9138523273017394, m2: 0.5827704654603479,
+          ms: 3.4568573806122367, dd: 0.2367948512690652, dd_en: "0.237", ds_vi: "0,0981", say: partial}

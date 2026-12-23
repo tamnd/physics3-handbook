@@ -17,7 +17,7 @@ Bỏ hết mọi hao hụt do ma sát và mọi chỗ rò, chu trình vẫn ph�
 :::
 
 ::: misconception mis:eng-waste-heat-fault (Nhiệt lượng nhả cho phía lạnh là lỗi thiết kế)
-Không chu trình nào biến được nhiệt thành công mà không nhả gì cho một vật lạnh hơn. Đó là định luật II theo cách phát biểu của Kelvin, điều mà @sec:eng-cycles coi là giả thiết và Chương 7 phát biểu đầy đủ. Nhà máy sinh công \qty{1}{GW} với $\eta = 0{,}34$ phải nhả khoảng \qty{1.94}{GW} vào sông hay tháp giải nhiệt (@ex:eng-river). Kĩ sư có thể làm phần ấy nhỏ đi bằng cách nâng $T_\mathrm{h}$ hay hạ $T_\mathrm{c}$, nhưng không bao giờ làm nó bằng không. Nhà máy chu trình hỗn hợp dùng khí xả nóng của tuabin khí để chạy một chu trình hơi nước, nhờ vậy mà nó đạt khoảng $0{,}45$.
+Không chu trình nào biến được nhiệt thành công mà không nhả gì cho một vật lạnh hơn. Đó là nguyên lí thứ hai theo cách phát biểu của Kelvin, điều mà @sec:eng-cycles coi là giả thiết và Chương 7 phát biểu đầy đủ. Nhà máy sinh công \qty{1}{GW} với $\eta = 0{,}34$ phải nhả khoảng \qty{1.94}{GW} vào sông hay tháp giải nhiệt (@ex:eng-river). Kĩ sư có thể làm phần ấy nhỏ đi bằng cách nâng $T_\mathrm{h}$ hay hạ $T_\mathrm{c}$, nhưng không bao giờ làm nó bằng không. Nhà máy chu trình hỗn hợp dùng khí xả nóng của tuabin khí để chạy một chu trình hơi nước, nhờ vậy mà nó đạt khoảng $0{,}45$.
 :::
 
 ::: misconception mis:eng-carnot-fastest (Nhà máy điện thật nên chạy càng gần chu trình Carnot càng tốt)

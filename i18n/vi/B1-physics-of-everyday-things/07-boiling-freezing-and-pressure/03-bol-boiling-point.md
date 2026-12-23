@@ -1,12 +1,12 @@
 ---
 title: Nhiệt độ sôi
 source: content/B1-physics-of-everyday-things/07-boiling-freezing-and-pressure/03-bol-boiling-point.md
-source_hash: "4f75f791"
+source_hash: "714fdd15"
 translator: agent
 reviewed_by: ""
 ---
 
-Chương 6 lấy nhiệt độ sôi trên Phan Xi Păng, $\qty{89.5}{°C}$, từ một bảng. Từ đó chương ấy thấy luộc trứng ở đó lâu hơn 43 phần trăm (@ex:cok-fansipan). Chương ấy chưa nói vì sao nước sôi ở nhiệt độ thấp hơn. Hai mục trước đã có câu trả lời. Trên núi, không khí ép ít hơn, và hơi nước có áp suất tăng theo nhiệt độ. Trong mục này ta ghép hai điều đó lại với nhau.
+Chương 6 lấy nhiệt độ sôi trên Phan Xi Păng, $\qty{89.5}{°C}$, từ một bảng. Từ đó chương ấy thấy luộc trứng ở đó lâu hơn 43 phần trăm (@ex:cok-fansipan). Chương ấy chưa nói vì sao nước sôi ở nhiệt độ thấp hơn, nhưng hai mục trước đã có đủ các mảnh ghép. Trên núi, không khí ép ít hơn, và hơi nước có áp suất tăng theo nhiệt độ. Đặt hai điều ấy cạnh nhau, và nhiệt độ sôi hiện ra.
 
 ## Áp suất hơi bão hòa
 
@@ -46,7 +46,7 @@ Với bọt bán kính $\qty{1}{µm}$, mặt ngoài thêm $\qty{118}{kPa}$, và 
 
 ## Phương trình Clausius-Clapeyron
 
-Dữ liệu cho $p_\mathrm{s}$ dưới dạng bảng, nhưng một công thức cho thấy điều gì quyết định hình dạng của nó. Clausius và Clapeyron đã tìm ra cách $p_\mathrm{s}$ thay đổi theo $T$ từ các định luật nhiệt động lực học. Phần chứng minh thuộc về T1, ở đây ta chỉ nêu kết quả. Coi hơi là khí lí tưởng, và thể tích chất lỏng nhỏ so với thể tích hơi. Khi đó độ dốc của đường cong là
+Dữ liệu cho $p_\mathrm{s}$ dưới dạng bảng, nhưng một bảng không nói vì sao đường cong uốn như vậy. Clausius và Clapeyron đã tìm ra cách $p_\mathrm{s}$ thay đổi theo $T$ từ các định luật nhiệt động lực học. Phần chứng minh thuộc về T1, nên ở đây ta nêu kết quả rồi kiểm tra nó. Coi hơi là khí lí tưởng, và thể tích chất lỏng nhỏ so với thể tích hơi. Khi đó độ dốc của đường cong là
 $$ \frac{\mathrm{d}p_\mathrm{s}}{\mathrm{d}T} = \frac{L_\mathrm{v}M\,p_\mathrm{s}}{RT^2} . $$ {#eq:bol-cc-slope}
 Nếu $L_\mathrm{v}$ cũng không đổi giữa hai nhiệt độ $T_1$ và $T_2$, ta lấy tích phân được phương trình:
 $$ \ln\frac{p_2}{p_1} = -\frac{L_\mathrm{v}M}{R}\left(\frac{1}{T_2} - \frac{1}{T_1}\right) . $$ {#eq:bol-cc}
@@ -63,7 +63,7 @@ Kiểm tra phương trình Clausius-Clapeyron. Các chấm là lôgarit tự nhi
 
 ## Sôi trên núi
 
-Giờ câu hỏi của chương đã có lời đáp. Trên Phan Xi Păng, không khí ép với khoảng $\qty{69}{kPa}$ (@ex:bol-fansipan-pressure). Nước ở đó sôi khi $p_\mathrm{s}$ đạt giá trị này, và điều đó xảy ra dưới $\qty{100}{°C}$.
+Giờ ta đã trả lời được câu hỏi của chương. Trên Phan Xi Păng, không khí ép với khoảng $\qty{69}{kPa}$ (@ex:bol-fansipan-pressure). Nước ở đó sôi khi $p_\mathrm{s}$ đạt giá trị này, và điều đó xảy ra dưới $\qty{100}{°C}$.
 
 ::: example ex:bol-fansipan-boiling (Nhiệt độ sôi trên Phan Xi Păng)
 Hãy tìm nhiệt độ sôi của nước trên đỉnh Phan Xi Păng, nơi khí quyển chuẩn cho $p = \qty{68.86}{kPa}$. Dùng @eq:bol-cc-boiling, xuất phát từ nhiệt độ sôi $\qty{99.97}{°C}$ ở $p_1 = \qty{101.325}{kPa}$, với $L_\mathrm{v} = \qty{2256}{kJ/kg}$. Sau đó dùng dữ liệu.

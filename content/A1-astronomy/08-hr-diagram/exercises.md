@@ -115,3 +115,17 @@ The HR diagram of a made-up open cluster, absolute magnitude $M_G$ against colou
 ::: exercise exr:hrd-globular (An old turn-off) {level=2 kind=computation}
 The stars at the turn-off of a globular cluster have a mass of $0.9\,M_\odot$. (a) Find the age of the cluster from @eq:hrd-lifetime. (b) Compare it with the age of the Universe, 13.8 billion years [@planck2020]. (c) Near $1\,M_\odot$, @eq:hrd-lifetime is good to about 15 percent. What range of ages does that allow, and what does the range say about the rule?
 :::
+
+## The lab
+
+::: exercise exr:hrd-faint-source (A source between the groups) {level=1 kind=computation sim=hrdiagram}
+A source of Gaia DR3 has $G = 19.50$, $\varpi = 12.5$ mas, $\sigma_\varpi = 1.0$ mas and $G_\mathrm{BP} - G_\mathrm{RP} = 2.23$. (a) Find $M_G$ and $\sigma_{M_G}$ from @eq:hrd-gaia-mg and @eq:hrd-gaia-error. (b) Does it pass the cut of @lab:hrd-gaia, and in which group do the borders of the lab put it? (c) The mean M2 V dwarf has the same colour and $M_G = 9.29$ [@pecaut2013]. Find how many times $\sigma_{M_G}$ the source lies below it, and say what it suggests.
+:::
+
+::: exercise exr:hrd-cut-shares (The share of white dwarfs) {level=2 kind=data sim=hrdiagram}
+Use the table of the cuts in @lab:hrd-gaia. (a) Find the share of white dwarfs among the stars kept at each of the five cuts. (b) From the cut of 5 percent to that of 10 percent, find how many stars join. Find what fraction of them fall below the line of the white dwarfs. (c) Run the program `hrdiagram` with `-cut 0.075` and with `-cut 0.08`. Find the share at each, and compare it with the 5 to 6 percent of @fig:hrd-gaia-100pc.
+:::
+
+::: exercise exr:hrd-hyades-depth (Each star needs its own parallax) {level=2 kind=estimation}
+The Hyades lie at $\qty{47.15}{pc}$ and spread in depth by $\qty{5.4}{pc}$ on each side, @lab:dst-hyades. (a) Suppose you gave every member the distance of the cluster. Find the spread in $M_G$ that the depth would cause, from @eq:hrd-gaia-error with $\sigma_d/d$ in place of $\sigma_\varpi/\varpi$. (b) Compare it with the spread of about 0.16 mag on each side in @lab:hrd-gaia. (c) A pair of equal stars that Gaia sees as one source lies 0.75 mag from the single stars of its colour. Say on which side of the band, and look for such pairs in @fig:hrd-lab-hyades.
+:::

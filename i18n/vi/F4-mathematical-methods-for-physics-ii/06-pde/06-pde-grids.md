@@ -54,7 +54,7 @@ $$ u_i^{n+1} = u_i^n + r\,\bigl(u_{i+1}^n - 2u_i^n + u_{i-1}^n\bigr) , \qquad r 
 
 Mỗi giá trị mới đến từ ba giá trị cũ, không có phương trình nào phải giải, nên cách này được gọi là phương pháp hiện. Số $r$ so bước thời gian với thời gian $h^2/D$ mà nhiệt đi qua một ô lưới.
 
-Bước nào cũng dùng được chăng? Lấy một gai cao \qty{40}{K} tại một điểm trong 41 điểm, với hai đầu giữ ở không, và chạy 50 bước (@fig:pde-stability). Với $r = 0{,}45$ kết quả là một chỗ lồi trơn. Đỉnh của nó là \qty{2.3677}{K}, so với \qty{2.3788}{K} của hàm Gauss thật có độ rộng $\sqrt{2r \cdot 50}\,h = 6{,}7082\,h$. Với $r = 0{,}55$ lần chạy vô dụng: các giá trị đổi dấu từ điểm này sang điểm kia, và giá trị lớn nhất là \qty{21351}{K}.
+Bước nào cũng dùng được chăng? Lấy một gai cao \qty{40}{K} tại một điểm trong 41 điểm, với hai đầu giữ ở giá trị $0$, và chạy 50 bước (@fig:pde-stability). Với $r = 0{,}45$ kết quả là một chỗ lồi trơn. Đỉnh của nó là \qty{2.3677}{K}, so với \qty{2.3788}{K} của hàm Gauss thật có độ rộng $\sqrt{2r \cdot 50}\,h = 6{,}7082\,h$. Với $r = 0{,}55$ lần chạy vô dụng: các giá trị đổi dấu từ điểm này sang điểm kia, và giá trị lớn nhất là \qty{21351}{K}.
 
 ## Bước ổn định lớn nhất
 

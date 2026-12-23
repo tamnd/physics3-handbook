@@ -1,0 +1,83 @@
+# T1, chapter 8, fig:ent-mixing. Hot water of mass m_1 is mixed with 1.0 kg of cold water in a bowl that lets no heat out.
+# c = 4186 J/(kg K). T_f is the mean weighted by the masses, the heat is Q = m_2 c (T_f - T_2), and each part changes
+# its entropy by m c ln(T_f/T_start). At the start values, 80 °C, 20 °C and 1.0 kg, the picture is the still one,
+# figs/T1/t1-08-mixing.py and ex:ent-mixing: 50 °C, 125.6 kJ, -371.6 J/K and +407.9 J/K, sum 36.2 J/K.
+inputs:
+  - key: t1
+    label:
+      en: "Temperature of the hot water (°C)"
+      vi: "Nhiệt độ của nước nóng (°C)"
+    min: 40
+    max: 95
+    step: 1
+    start: 80
+  - key: t2
+    label:
+      en: "Temperature of the cold water (°C)"
+      vi: "Nhiệt độ của nước lạnh (°C)"
+    min: 0
+    max: 40
+    step: 1
+    start: 20
+  - key: m1
+    label:
+      en: "Mass of the hot water (kg), with 1.0 kg of cold water"
+      vi: "Khối lượng nước nóng (kg), pha với 1,0 kg nước lạnh"
+    min: 0.2
+    max: 3
+    step: 0.1
+    start: 1
+readout:
+  - key: tf
+    label:
+      en: "Temperature at the end"
+      vi: "Nhiệt độ lúc cuối"
+    unit: "°C"
+    digits: 1
+  - key: q
+    label:
+      en: "Heat from the hot water to the cold"
+      vi: "Nhiệt lượng từ nước nóng sang nước lạnh"
+    unit: "kJ"
+    digits: 1
+  - key: sh
+    label:
+      en: "Change of the entropy of the hot water"
+      vi: "Độ biến thiên entropy của nước nóng"
+    unit: "J/K"
+    digits: 1
+  - key: sc
+    label:
+      en: "Change of the entropy of the cold water"
+      vi: "Độ biến thiên entropy của nước lạnh"
+    unit: "J/K"
+    digits: 1
+  - key: sum
+    label:
+      en: "Sum of the two, the entropy made"
+      vi: "Tổng của hai phần, tức entropy sinh ra"
+    unit: "J/K"
+    digits: 1
+say:
+  none:
+    en: "Both parts are at the same temperature. No heat flows, and no entropy is made."
+    vi: "Hai phần có cùng nhiệt độ. Không có nhiệt nào truyền đi, và không có entropy nào sinh ra."
+  small:
+    en: "The temperatures are close, so the two bars of the entropy almost cancel. Make the difference twice as large, and about four times as much entropy is made."
+    vi: "Hai nhiệt độ gần nhau, nên hai thanh entropy gần như triệt tiêu. Tăng độ chênh lên gấp đôi thì entropy sinh ra tăng khoảng bốn lần."
+  large:
+    en: "The bars of heat cancel, and those of the entropy do not: {sum} J/K is left over. Try other temperatures and other masses, and look for a sum below zero."
+    vi: "Hai thanh nhiệt lượng triệt tiêu nhau, hai thanh entropy thì không: còn dư {sum} J/K. Hãy thử nhiệt độ khác và khối lượng khác, và tìm xem có lúc nào tổng nhỏ hơn không."
+checks:
+  # ex:ent-mixing: 50 °C, 125.6 kJ, -371.6, +407.9 and 36.2 J/K
+  - in: {}
+    out: {tf: 50.0, q: 125.58, sh: -371.6175254352683, sc: 407.85114021827593, sum: 36.233614783007624, say: large}
+  - in: {t1: 40, t2: 40}
+    out: {q: 0, sum: 0, say: none}
+  - in: {t1: 50, t2: 40}
+    out: {sum: 1.0340201830775015, say: small}
+  # twice the difference, about four times the entropy
+  - in: {t1: 60, t2: 40}
+    out: {sum: 4.0105037828023455, say: small}
+  - in: {t1: 95, t2: 0, m1: 3}
+    out: {tf: 71.25, sum: 132.79082004427664, say: large}

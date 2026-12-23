@@ -1,0 +1,95 @@
+# A1, chapter 8, fig:hrd-radius-lines. Luminosity against effective temperature on log scales, with the lines of
+# equal radius from 0.001 to 1000 R_sun (eq:hrd-radius), the mean dwarfs of Pecaut and Mamajek (2013) and five named
+# stars, as the still program figs/A1/a1-08-radius-lines.py with the numbers of figs/A1/_a1_08.py. The reader places
+# a star by log10 of its effective temperature (from 2630 K to 44 668 K, the range of the mean dwarfs) and log10 of
+# its luminosity (the range of the still). The model gives its radius by eq:hrd-radius with T_sun = 5772 K, the line
+# of that radius (dashed), its colour (blackbody_colour of _a1_05.py), its spectrum with the peak at b/T, and its
+# place against the main sequence. The formula holds over the whole range, since T_eff is defined by
+# L = 4 pi R^2 sigma T_eff^4 (eq:str-luminosity-radius). The temperature is rounded to 1 K, so the start value
+# 3.7613 gives 5772 K. At the start values the star is the Sun, and the figure is the still with the Sun marked.
+inputs:
+  - key: lt
+    label:
+      en: "Temperature, log<sub>10</sub>(<var>T</var><sub>eff</sub>/K)"
+      vi: "Nhiệt độ, log<sub>10</sub>(<var>T</var><sub>eff</sub>/K)"
+    min: 3.42
+    max: 4.65
+    step: 0.0001
+    start: 3.7613
+  - key: lL
+    label:
+      en: "Luminosity, log<sub>10</sub>(<var>L</var>/<var>L</var><sub>☉</sub>)"
+      vi: "Độ trưng, log<sub>10</sub>(<var>L</var>/<var>L</var><sub>☉</sub>)"
+    min: -4.5
+    max: 6.2
+    step: 0.001
+    start: 0
+readout:
+  - key: T
+    label:
+      en: "Effective temperature, <var>T</var><sub>eff</sub>"
+      vi: "Nhiệt độ hiệu dụng, <var>T</var><sub>eff</sub>"
+    unit: "K"
+    digits: 0
+  - key: lam
+    label:
+      en: "Peak of the spectrum, <var>λ</var><sub>max</sub> = <var>b</var>/<var>T</var><sub>eff</sub>"
+      vi: "Đỉnh của phổ, <var>λ</var><sub>max</sub> = <var>b</var>/<var>T</var><sub>eff</sub>"
+    unit: "nm"
+    digits: 0
+say:
+  ms:
+    en: "At T = {T_en} K and L = {L_en} L☉ the star lies on the main sequence. Its radius is R = {R_en} R☉, and the mean dwarf of this temperature has {Rms_en} R☉."
+    vi: "Ở T = {T_vi} K và L = {L_vi} L☉, ngôi sao nằm trên dãy chính. Bán kính của nó là R = {R_vi} R☉, còn sao lùn trung bình ở nhiệt độ này có {Rms_vi} R☉."
+  giant:
+    en: "At T = {T_en} K and L = {L_en} L☉ the star lies above the main sequence, among the giants. Its radius is R = {R_en} R☉, {k_en} times that of the mean dwarf of this temperature."
+    vi: "Ở T = {T_vi} K và L = {L_vi} L☉, ngôi sao nằm trên dãy chính, giữa các sao khổng lồ. Bán kính của nó là R = {R_vi} R☉, gấp {k_vi} lần bán kính của sao lùn trung bình ở nhiệt độ này."
+  supergiant:
+    en: "At T = {T_en} K and L = {L_en} L☉ the star lies high above the main sequence, among the supergiants. Its radius is R = {R_en} R☉, or {au_en} au."
+    vi: "Ở T = {T_vi} K và L = {L_vi} L☉, ngôi sao nằm cao hẳn trên dãy chính, giữa các sao siêu khổng lồ. Bán kính của nó là R = {R_vi} R☉, tức {au_vi} au."
+  wd:
+    en: "At T = {T_en} K and L = {L_en} L☉ the star lies far below the main sequence, where the white dwarfs lie. Its radius is R = {R_en} R☉, {RE_en} times the radius of the Earth."
+    vi: "Ở T = {T_vi} K và L = {L_vi} L☉, ngôi sao nằm thấp hẳn dưới dãy chính, nơi có các sao lùn trắng. Bán kính của nó là R = {R_vi} R☉, gấp {RE_vi} lần bán kính Trái Đất."
+  below:
+    en: "At T = {T_en} K and L = {L_en} L☉ the star lies below the main sequence, where few stars lie. Its radius is R = {R_en} R☉, against {Rms_en} R☉ for the mean dwarf of this temperature."
+    vi: "Ở T = {T_vi} K và L = {L_vi} L☉, ngôi sao nằm dưới dãy chính, nơi có ít sao. Bán kính của nó là R = {R_vi} R☉, so với {Rms_vi} R☉ của sao lùn trung bình ở nhiệt độ này."
+checks:
+  # The start values: the Sun, 5772 K and 1 L_sun, of radius 1 R_sun by eq:hrd-radius, on the main sequence, with its
+  # peak at 502 nm (ex:spc-sun-peak of chapter 5).
+  - in: {}
+    out: {T: 5772, L: 1, R: 1, lam: 502.0394932432432, R_en: "1.00", T_en: "5772", say: ms}
+  # ex:hrd-betelgeuse-radius: L = 1.05e5 L_sun and 3650 K give R = 324.0 x 2.501 = 810 R_sun, and 810 x 0.004651 au
+  # = 3.77 au.
+  - in: {lt: 3.5622928644564746, lL: 5.021189299069938}
+    out: {T: 3650, R: 810.3293429022523, R_en: "810", au_en: "3.77", L_en: "105 000", say: supergiant}
+  # ex:hrd-sirius-b-radius: 0.02448 L_sun and 25 369 K give R = 0.1565 x 0.05177 = 0.00810 R_sun, 0.88 times the radius
+  # of the Earth.
+  - in: {lt: 4.404303348457783, lL: -1.6111885865264763}
+    out: {T: 25369, R: 0.008099377749963508, R_en: "0.00810", RE: 0.8844352692904743, T_en: "25 369", say: wd}
+  # chk:hrd-the-diagram, item 4: 4e-4 L_sun at 11 544 K gives 0.02 x 0.25 = 0.005 R_sun, among the white dwarfs.
+  - in: {lt: 4.062356318085437, lL: -3.3979400086720375}
+    out: {T: 11544, R: 0.005000000000000001, R_en: "0.00500", say: wd}
+  # chk:hrd-the-diagram, item 3: at the same temperature, 400 times the luminosity gives sqrt(400) = 20 times the
+  # radius.
+  - in: {lt: 3.7613, lL: 2.6020599913279625}
+    out: {T: 5772, R: 20.000000000000004, R_en: "20.0", say: giant}
+  # exr:hrd-five-stars and its solution, (a) and (b): A, 20 000 K and 0.001 L_sun, a white dwarf of 0.0026 R_sun; B,
+  # 4000 K and 300 L_sun, a giant of 36 R_sun; C, 3500 K and 2e5 L_sun, a supergiant of 1200 R_sun (the solution
+  # gives 5.6 au from the rounded 1200); D, 6000 K and 1.2 L_sun, on the main sequence with 1.0 R_sun; E, 3200 K and
+  # 0.005 L_sun, on the main sequence with 0.23 R_sun.
+  - in: {lt: 4.301029995663981, lL: -3}
+    out: {T: 20000, R: 0.002633859798243179, R_en: "0.00263", say: wd}
+  - in: {lt: 3.6020599913279625, lL: 2.4771212547196626}
+    out: {T: 4000, R: 36.06561062009487, R_en: "36.1", say: giant}
+  - in: {lt: 3.5440680443502757, lL: 5.301029995663981}
+    out: {T: 3500, R: 1216.2743667150264, R_en: "1220", say: supergiant}
+  - in: {lt: 3.778151250383644, lL: 0.07918124604762482}
+    out: {T: 6000, R: 1.0137731090156217, R_en: "1.01", say: ms}
+  - in: {lt: 3.505149978319906, lL: -2.3010299956639813}
+    out: {T: 3200, R: 0.23005818562795427, R_en: "0.230", say: ms}
+  # The still program and its caption: Rigel (12 000 K, log L = 5.34) near 108 R_sun, a supergiant; Sirius A (9845 K,
+  # 24.74 L_sun) near 1.7 R_sun, on the main sequence.
+  - in: {lt: 4.079181246047625, lL: 5.34}
+    out: {T: 12000, R: 108.21567002334743, say: supergiant}
+  - in: {lt: 3.993215720474137, lL: 1.3933996952931018}
+    out: {T: 9845, R: 1.7097044872782092, R_en: "1.71", say: ms}

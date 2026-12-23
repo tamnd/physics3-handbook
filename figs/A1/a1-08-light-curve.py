@@ -10,6 +10,7 @@ t23 = 2 (R1 - R2)/v = 0.82 h, as in ex:hrd-eclipse-radii.
 
 (a) The light over one period, the deep dip at 30 h and the shallow one at 90 h, with the disks at mid-eclipse
 beside each dip. (b) The deep dip from -5 h to 5 h, with dashed lines at the four contacts and the disks at each.
+The drawing has one scale in both directions (aspect "equal"), so that the disks come out round.
 """
 
 import numpy as np
@@ -62,7 +63,7 @@ ALT = ("Two panels. (a) The light of the pair against time in hours over one per
        "at 2 and 3, and from outside at 4. Braces mark t 1 4 between contacts 1 and 4 and t 2 3 between 2 and 3.")
 
 
-@figure("a1-08-light-curve", size=(5.3, 3.4), aspect="auto", alt=ALT)
+@figure("a1-08-light-curve", size=(5.3, 3.4), aspect="equal", alt=ALT)
 def light_curve(c):
     fa = ph.Frame(c, (0.0, PERIOD), (0.3, 1.1), box=(0.0, 0.0, 2.3, 1.7))
     fa.axes("t", r"\mathrm{light}", "h", "", xticks=[0, 30, 60, 90, 120], yticks=[0.5, 0.75, 1.0],

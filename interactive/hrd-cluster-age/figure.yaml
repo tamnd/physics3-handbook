@@ -1,0 +1,85 @@
+# A1, chapter 8, fig:hrd-clusters. The HR diagrams of the Pleiades, the Hyades and M67 from Gaia DR3, as the still
+# program figs/A1/a1-08-clusters.py with the numbers of figs/A1/_a1_08.py: the members of Babusiaux and others (2018)
+# in data/A1/gaia-dr3-clusters, the grey main sequence of the mean dwarfs of Pecaut and Mamajek (2013), and the dashed
+# turn-offs of the still. The reader sets the age of a cluster, on a log scale up to the age of the Universe. The model
+# runs eq:hrd-turn-off-mass, eq:hrd-mass-luminosity with a = 3.5 and the M_G of the mean dwarf of that luminosity, and
+# the solid line draws the turn-off across the three panels; the main sequence above it turns dotted. At the start,
+# log t = 9.54, the 3.5 billion years of M67, the solid line lies on the dashed turn-off of M67.
+inputs:
+  - key: lt
+    label:
+      en: "Age, log<sub>10</sub>(<var>t</var>/yr)"
+      vi: "Tuổi, log<sub>10</sub>(<var>t</var>/năm)"
+    min: 7.9
+    max: 10.14
+    step: 0.01
+    start: 9.54
+readout:
+  - key: age
+    label:
+      en: "Age <var>t</var>"
+      vi: "Tuổi <var>t</var>"
+    unit:
+      en: "million years"
+      vi: "triệu năm"
+    digits: 0
+  - key: M
+    label:
+      en: "Mass at the turn-off <var>M</var><sub>to</sub>"
+      vi: "Khối lượng tại điểm rẽ <var>M</var><sub>to</sub>"
+    unit: "M☉"
+    digits: 2
+  - key: L
+    label:
+      en: "Luminosity at the turn-off <var>L</var>"
+      vi: "Độ trưng tại điểm rẽ <var>L</var>"
+    unit: "L☉"
+    digits: 2
+  - key: mg
+    label:
+      en: "Turn-off <var>M</var><sub>G</sub>"
+      vi: "<var>M</var><sub>G</sub> của điểm rẽ"
+    unit: "mag"
+    digits: 2
+say:
+  match:
+    en: "At {t_en}, the age that Babusiaux and others find for {name_en}, the turn-off mass is {m_en} M☉. Its luminosity of {l_en} L☉ puts the solid line at M_G = {g_en}, on the dashed line of the cluster."
+    vi: "Ở {t_vi}, tuổi mà Babusiaux và cộng sự tìm cho {name_vi}, khối lượng tại điểm rẽ là {m_vi} M☉. Độ trưng {l_vi} L☉ của nó đặt đường liền tại M_G = {g_vi}, trên đường nét đứt của cụm."
+  ms:
+    en: "At {t_en}, the stars of {m_en} M☉ are leaving the main sequence. They shine with {l_en} L☉, so the turn-off lies at M_G = {g_en}, and the heavier stars above it have gone."
+    vi: "Ở {t_vi}, các sao {m_vi} M☉ đang rời dãy chính. Chúng có độ trưng {l_vi} L☉, nên điểm rẽ nằm tại M_G = {g_vi}, và các sao nặng hơn ở trên đã rời đi."
+  low:
+    en: "At {t_en}, the turn-off mass is {m_en} M☉, less than the Sun, as in the globular clusters. Below the Sun the lifetime rule is good only to a factor of two, so M_G = {g_en} is a rough guess."
+    vi: "Ở {t_vi}, khối lượng tại điểm rẽ là {m_vi} M☉, nhỏ hơn Mặt Trời, như ở các cụm cầu. Dưới Mặt Trời, quy tắc tuổi thọ chỉ đúng trong khoảng hai lần, nên M_G = {g_vi} chỉ là ước lượng thô."
+checks:
+  # The start, M67 at log t = 9.54 [@babusiaux2018]: the dashed turn-off of the still, turn_off_mg("M67") = 3.05 at
+  # turn_off_mass = 1.53 M_sun.
+  - in: {}
+    out: {M: 1.527566058238074, mg: 3.052799999999997, L: 4.4055486350655455, t_en: "3.47 billion years",
+          t_vi: "3,47 tỉ năm", name_en: "M67", g_en: "3.05", say: match}
+  # The Pleiades at log t = 8.04, 110 million years: the turn-off at about 6 M_sun of the text, M_G = -0.80.
+  - in: {lt: 8.04}
+    out: {M: 6.081350012787184, mg: -0.801285714285716, t_en: "110 million years", t_vi: "110 triệu năm",
+          name_en: "the Pleiades", name_vi: "Tua Rua", g_en: "−0.80", say: match}
+  # The Hyades at log t = 8.90, 790 million years: turn_off_mg("Hyades") = 1.07 at 2.75 M_sun.
+  - in: {lt: 8.9}
+    out: {M: 2.754228703338166, mg: 1.0690000000000008, name_en: "the Hyades", say: match}
+  # ex:hrd-cluster-age backwards: 3.4 billion years gives 1.54 M_sun and L = 4.5 L_sun, and M_G = 3.0 of the turn-off.
+  - in: {lt: 9.53}
+    out: {M: 1.5417004529495604, L: 4.5498806015004964, mg: 3.018266666666664, m_en: "1.54", l_en: "4.55",
+          t_en: "3.39 billion years", say: match}
+  # chk:hrd-lifetimes 3: a cluster of 1 billion years has 10^(0.4) = 2.5 M_sun at its turn-off.
+  - in: {lt: 9}
+    out: {age: 1000, M: 2.51188643150958, m_en: "2.51", t_en: "1.00 billion years", say: ms}
+  # ex:hrd-lifetimes: a star of 2 M_sun lives 1.8 billion years and shines like 11 Suns.
+  - in: {lt: 9.25}
+    out: {M: 1.9952623149688795, L: 11.220184543019629, m_en: "2.00", l_en: "11.2", t_en: "1.78 billion years", say: ms}
+  # The globular clusters of the text: 11 billion years puts the turn-off at 0.96 M_sun, below the Sun.
+  - in: {lt: 10.04}
+    out: {M: 0.9638290236239713, m_en: "0.964", t_en: "11.0 billion years", t_vi: "11,0 tỉ năm", say: low}
+  # The age of the Universe, 13.8 billion years: 0.88 M_sun at the turn-off.
+  - in: {lt: 10.14}
+    out: {M: 0.8790225168308838, mg: 5.16758823529412, t_en: "13.8 billion years", say: low}
+  # Just outside the window of M67: 9.51 is 0.03 from 9.54.
+  - in: {lt: 9.51}
+    out: {M: 1.570362804333553, name_en: "", say: ms}

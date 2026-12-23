@@ -29,5 +29,5 @@ Với phương pháp hiện, bước thời gian phải thoả $D\,\Delta t/h^2 
 :::
 
 ::: misconception mis:pde-scale-free (Khuếch tán nhanh như nhau ở kích thước nhỏ và lớn)
-Thời gian tăng theo bình phương độ dài (@sec:pde-diffusion). Oxy đi qua một tế bào \qty{10}{\mu m} trong nước mất khoảng \qty{24}{ms}, nhưng sẽ cần bảy năm rưỡi để đi qua \qty{1}{m}. Thuốc nhuộm của bài thực hành lan tới độ rộng \qty{14.4}{mm} trong ba ngày, và tới gấp đôi độ rộng ấy chỉ sau mười hai ngày (@sec:pde-dye-lab). Vì thế động vật lớn phải bơm máu, và cốc nước được khuấy thì hoà đều trong vài giây.
+Thời gian tăng theo bình phương độ dài (@sec:pde-diffusion). Oxy đi qua một tế bào \qty{10}{\mu m} trong nước mất khoảng \qty{24}{ms}, nhưng sẽ cần bảy năm rưỡi để đi qua \qty{1}{m}. Thuốc nhuộm của bài thực hành lan tới độ rộng \qty{14.4}{mm} trong ba ngày, và phải mười hai ngày mới tới gấp đôi độ rộng ấy (@sec:pde-dye-lab). Vì thế động vật lớn phải bơm máu, và cốc nước được khuấy thì hoà đều trong vài giây.
 :::
