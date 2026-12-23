@@ -291,3 +291,27 @@ assert [round(b, 2) for b, _ in YEAR_BM.values()] == [1.03, 1.07, 1.08, 1.09, 1.
 _YM = [b for b, _ in YEAR_BM.values()]
 YEAR_SDM = math.sqrt(sum((b - sum(_YM) / 5) ** 2 for b in _YM) / 4)
 assert round(YEAR_SDM, 3) == 0.027
+
+# ------------------------------------------------------------------------------------------ the lab: simulated readings
+SHEET_G = 0.210 * 0.297 * 80                                         # g, one sheet of A4 paper of 80 g/m^2
+LAB_FRAC = [1 / 16, 1 / 8, 1 / 4, 1 / 2, 1]
+LAB_DF = 2.5                                                         # the exponent of the simulation
+_lr = random.Random(1987)
+LAB = [(fr * SHEET_G, 60.0 * fr ** (1 / LAB_DF) * math.exp(_lr.gauss(0, 0.05)))   # (mass in g, diameter in mm)
+       for fr in LAB_FRAC for _ in range(3)]
+LAB_S, LAB_US, LAB_K, _ = fit([lg(m) for m, _ in LAB], [lg(d) for _, d in LAB])   # lg d = k + s lg m
+LAB_D = 1 / LAB_S
+LAB_UD = LAB_US / LAB_S ** 2
+assert round(SHEET_G, 2) == 4.99 and abs(LAB_S - 0.4122) < 5e-5 and abs(LAB_US - 0.0145) < 5e-5
+assert round(LAB_D, 2) == 2.43 and round(LAB_UD, 2) == 0.09
+
+# ------------------------------------------------------------------------------------------ the boxes of an exercise
+def exr_curve(t: float):
+    """A made-up wavy line across the unit square, for the count of boxes of an exercise."""
+    return t, (0.5 + 0.2 * math.sin(2 * math.pi * 1.3 * t) + 0.08 * math.sin(2 * math.pi * 4.7 * t + 1)
+               + 0.04 * math.sin(2 * math.pi * 11 * t + 2))
+
+
+EXR_PTS = [exr_curve(i / 20000) for i in range(20001)]
+EXR_BOX = {n: sorted({(min(int(x * n), n - 1), int(y * n)) for x, y in EXR_PTS}) for n in (8, 16)}
+assert [len(EXR_BOX[n]) for n in (8, 16)] == [23, 46]
