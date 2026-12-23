@@ -21,7 +21,7 @@ TOP = max(COUNT.values())
 assert TOP <= 10
 
 ALT = ("Two panels. (a) Forty dots of the reading in g, from 199.98 to 200.08, against the time in minutes from 0 to 40:"
-       " the dots climb from about 200.00 at the start to about 200.06 at the end, with some scatter about a rising line."
+       " the dots climb from about 200.00 at the start to about 200.06 at the end, with some scatter from dot to dot."
        " (b) A histogram of the same readings in g from 199.99 to 200.07 in cells of 0.01 g, counts from 0 to 10: the "
        "bars spread over the whole range with no single peak.")
 

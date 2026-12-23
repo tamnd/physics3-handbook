@@ -11,7 +11,7 @@ Chương 3 cho thấy giá trị trung bình của $n$ số đọc tản ít hơ
 
 Viết mỗi số đọc thành giá trị của đại lượng đo cộng với hai sai số:
 $$ x_k = \mu + b + e_k , \qquad k = 1, \dots, n . $$ {#eq:sys-model}
-Ở đây $\mu$ là giá trị của đại lượng đo và $b$ là một sai số như nhau trong mọi số đọc. Các $e_k$ là những sai số độc lập có trung bình bằng không và độ lệch chuẩn $\sigma$. VIM gọi $b$ là **sai số hệ thống**, phần sai số giữ không đổi trong các số đọc lặp lại hoặc thay đổi theo một cách có thể đoán trước [@jcgm2012vim]. Các $e_k$ là các sai số ngẫu nhiên. Một ước lượng của $b$ được gọi là độ chệch.
+Ở đây $\mu$ là giá trị của đại lượng đo và $b$ là một sai số như nhau trong mọi số đọc. Các $e_k$ là những sai số độc lập có trung bình bằng không và độ lệch chuẩn $\sigma$. VIM gọi $b$ là **sai số hệ thống** [@jcgm2012vim]. Đó là phần sai số giữ không đổi trong các số đọc lặp lại, hoặc thay đổi theo một cách có thể đoán trước. Các $e_k$ là các sai số ngẫu nhiên. Một ước lượng của $b$ được gọi là độ chệch.
 
 Lấy trung bình các số đọc. Giá trị trung bình là $\bar{x} = \mu + b + \bar{e}$, và vì mỗi $e_k$ có trung bình bằng không,
 $$ \langle \bar{x} \rangle = \mu + b , \qquad \sigma(\bar{x}) = \frac{\sigma}{\sqrt{n}} . $$ {#eq:sys-mean}
@@ -28,7 +28,7 @@ Mười số đọc mô phỏng của một chiều dài bằng thước dây th
 @fig:sys-offset cho thấy @eq:sys-mean khi áp dụng. Giá trị trung bình của các số đọc mô phỏng ổn định dần khi $n$ tăng, và nó ổn định ở một giá trị sai. Dải $\pm 2\sigma/\sqrt{n}$ của nó hẹp lại quanh $\mu + b$, và không bao giờ phủ $\mu$.
 
 ::: figure fig:sys-offset {fig=f2-12-offset width=1 interactive=sys-offset}
-Giá trị trung bình tích lũy của tối đa 1000 số đọc mô phỏng bằng thước ở 35 °C, với $\sigma = 1{,}5$ mm và $b = -4{,}91$ mm, theo số lần đọc $n$ trên một trục logarit từ 1 đến 1000. Lúc đầu giá trị trung bình dao động rồi ổn định gần $b$. Một dải tô màu $\pm 2\sigma/\sqrt{n}$ quanh $b$ hẹp lại khi $n$ tăng. Một đường nét đứt tại không đánh dấu chiều dài thật, và dải không bao giờ chạm tới nó.
+Giá trị trung bình tích lũy của tối đa 1000 số đọc mô phỏng bằng thước ở 35 °C, với $\sigma = 1{,}5$ mm và $b = -4{,}91$ mm. Nó được vẽ theo số lần đọc $n$ trên một trục logarit từ 1 đến 1000. Lúc đầu giá trị trung bình dao động rồi ổn định gần $b$. Một dải tô màu $\pm 2\sigma/\sqrt{n}$ quanh $b$ hẹp lại khi $n$ tăng. Một đường nét đứt tại không đánh dấu chiều dài thật, và dải không bao giờ chạm tới nó.
 :::
 
 ## Hiệu chính và độ bất định của nó

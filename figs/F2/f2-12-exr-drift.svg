@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="373.87pt" height="152.7pt" viewBox="0 0 373.87 152.7">
-<!-- figure f2-12-exr-drift from figs/F2/f2-12-exr-drift.py, function drift; no label -->
-<metadata id="m3-figure">{"name": "f2-12-exr-drift", "source": "figs/F2/f2-12-exr-drift.py", "function": "drift", "labels": [], "sha256": "503350b227eb6aa647ffa6c159088786054dfb9ae77827306d9d7b53a1f86a40", "alt": "Two panels. (a) Forty dots of the reading in g, from 199.98 to 200.08, against the time in minutes from 0 to 40: the dots climb from about 200.00 at the start to about 200.06 at the end, with some scatter about a rising line. (b) A histogram of the same readings in g from 199.99 to 200.07 in cells of 0.01 g, counts from 0 to 10: the bars spread over the whole range with no single peak."}</metadata>
+<!-- figure f2-12-exr-drift from figs/F2/f2-12-exr-drift.py, function drift; fig:sys-exr-drift -->
+<metadata id="m3-figure">{"name": "f2-12-exr-drift", "source": "figs/F2/f2-12-exr-drift.py", "function": "drift", "labels": ["fig:sys-exr-drift"], "sha256": "4fb7d0439db770c6fe550f6f55ea99ef43b8c237b51d583e5dbc0eca783ca288", "alt": "Two panels. (a) Forty dots of the reading in g, from 199.98 to 200.08, against the time in minutes from 0 to 40: the dots climb from about 200.00 at the start to about 200.06 at the end, with some scatter from dot to dot. (b) A histogram of the same readings in g from 199.99 to 200.07 in cells of 0.01 g, counts from 0 to 10: the bars spread over the whole range with no single peak."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

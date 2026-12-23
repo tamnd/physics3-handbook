@@ -8,7 +8,7 @@ Chapter 3 showed that the mean of $n$ readings scatters $\sqrt{n}$ times less th
 
 Write each reading as the value of the measurand plus two errors:
 $$ x_k = \mu + b + e_k , \qquad k = 1, \dots, n . $$ {#eq:sys-model}
-Here $\mu$ is the value of the measurand and $b$ is an error that is the same in every reading. The $e_k$ are independent errors with mean zero and standard deviation $\sigma$. The VIM calls $b$ the **systematic error**, the part of the error that stays constant in repeated readings or changes in a way you could predict [@jcgm2012vim]. The $e_k$ are the random errors. An estimate of $b$ is called the bias.
+Here $\mu$ is the value of the measurand and $b$ is an error that is the same in every reading. The $e_k$ are independent errors with mean zero and standard deviation $\sigma$. The VIM calls $b$ the **systematic error** [@jcgm2012vim]. It is the part of the error that stays constant in repeated readings, or that changes in a way you could predict. The $e_k$ are the random errors. An estimate of $b$ is called the bias.
 
 Average the readings. The mean is $\bar{x} = \mu + b + \bar{e}$, and since each $e_k$ has mean zero,
 $$ \langle \bar{x} \rangle = \mu + b , \qquad \sigma(\bar{x}) = \frac{\sigma}{\sqrt{n}} . $$ {#eq:sys-mean}
@@ -25,7 +25,7 @@ Ten simulated readings of one length with a steel tape, as dots on a line in mil
 @fig:sys-offset shows @eq:sys-mean at work. The mean of the simulated readings settles as $n$ grows, and it settles on the wrong value. Its band of $\pm 2\sigma/\sqrt{n}$ narrows round $\mu + b$, and it never covers $\mu$.
 
 ::: figure fig:sys-offset {fig=f2-12-offset width=1 interactive=sys-offset}
-The running mean of up to 1000 simulated readings of the tape at 35 °C, with $\sigma = 1.5$ mm and $b = -4.91$ mm, against the number of readings $n$ on a logarithmic axis from 1 to 1000. The mean wanders at first and settles near $b$. A shaded band of $\pm 2\sigma/\sqrt{n}$ about $b$ narrows as $n$ grows. A dashed line at zero marks the true length, and the band never reaches it.
+The running mean of up to 1000 simulated readings of the tape at 35 °C, with $\sigma = 1.5$ mm and $b = -4.91$ mm. It is drawn against the number of readings $n$ on a logarithmic axis from 1 to 1000. The mean wanders at first and settles near $b$. A shaded band of $\pm 2\sigma/\sqrt{n}$ about $b$ narrows as $n$ grows. A dashed line at zero marks the true length, and the band never reaches it.
 :::
 
 ## The correction and its uncertainty

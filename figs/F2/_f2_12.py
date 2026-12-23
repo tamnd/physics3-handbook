@@ -6,7 +6,9 @@ normal draws are those of _f2_11.normals(seed, n): MT19937 with the Box-Muller r
 chapter draws in the same way. The values of the history come from the data sets named beside them.
 """
 
+import csv
 import math
+import os
 
 import numpy as np
 
@@ -14,6 +16,7 @@ import _f2_07 as _c7
 from _f2_11 import normals
 
 DEG = math.pi / 180
+_DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "data", "F2")
 
 
 # ---- a steel tape in the sun (sec:sys-what, ex:sys-tape) ----
@@ -109,6 +112,40 @@ _A = np.vstack([np.ones(EXD_N), EXD_T]).T
 EXD_SR = float(math.sqrt(((EXD_X - EXD_A - EXD_B * EXD_T) ** 2).sum() / (EXD_N - 2)))
 EXD_UB = EXD_SR / math.sqrt(((EXD_T - EXD_T.mean()) ** 2).sum())
 
+# ---- Michelson 1879 (sec:sys-michelson), from data/F2/michelson-1879 ----
+with open(os.path.join(_DATA, "michelson-1879", "extract", "observations.csv"), newline="") as _f:
+    MI_ROWS = list(csv.DictReader(_f))
+MI_V = np.array([float(r["V_air_km_s"]) for r in MI_ROWS])        # km/s in air, as printed in the table
+MI_TF = np.array([float(r["temperature_F"]) for r in MI_ROWS])    # degrees Fahrenheit
+MI_DATE = [r["date"] for r in MI_ROWS]
+MI_N = len(MI_V)
+MI_MEAN = float(MI_V.mean())
+MI_S = float(MI_V.std(ddof=1))
+MI_U = MI_S / math.sqrt(MI_N)
+MI_COR_T, MI_COR_VAC = 12.0, 80.0          # km/s, the corrections of p. 141: temperature and vacuum
+MI_FINAL, MI_LIMIT = 299944.0, 51.0        # km/s, the result in vacuum and its limiting error
+MI_REVISED, MI_REV_LIMIT = 299910.0, 50.0  # km/s, the result as revised in 1891
+C_KMS = 299792.458                         # km/s, exact since 1983
+MI_GAP = MI_FINAL - C_KMS
+MI_REV_GAP = MI_REVISED - C_KMS
+MI_VAC = MI_MEAN + MI_COR_T + MI_COR_VAC        # the mean with both corrections, in vacuum
+# the first set of the table: the angle of eq:sys-michelson from its deflection and radius
+MI_FT = 0.3048
+MI_L = 1986.23 * MI_FT                     # m, the distance between the mirrors
+MI_PHI1 = math.atan(114.0e-3 / (28.672 * MI_FT))
+MI_V1 = 8 * math.pi * 257.36 * MI_L / MI_PHI1 / 1e3   # km/s
+# the days: the mean of each day, and the one-way analysis of variance over the 18 days
+MI_DAYS = sorted(set(MI_DATE))
+MI_DAY_V = [MI_V[[d == e for d in MI_DATE]] for e in MI_DAYS]
+MI_DAY_MEAN = np.array([float(v.mean()) for v in MI_DAY_V])
+_ssb = sum(len(v) * (v.mean() - MI_MEAN) ** 2 for v in MI_DAY_V)
+_ssw = sum(((v - v.mean()) ** 2).sum() for v in MI_DAY_V)
+MI_DF1, MI_DF2 = len(MI_DAYS) - 1, MI_N - len(MI_DAYS)
+MI_SW = float(math.sqrt(_ssw / MI_DF2))                 # the scatter within a day
+MI_F = float((_ssb / MI_DF1) / (_ssw / MI_DF2))
+MI_DAY_S = float(MI_DAY_MEAN.std(ddof=1))
+MI_DAY_U = MI_DAY_S / math.sqrt(len(MI_DAYS))           # u of the mean from the 18 daily means
+
 
 # ---- drawing ----
 def numline(c, f, ticks, name, y=0.0, fmt=None):
@@ -152,8 +189,25 @@ _is(EXD_MEAN, "200.0302", 4); _is(EXD_S, "0.0187", 4); _is(EXD_UM, "0.0030", 4)
 _is(EXD_A, "200.0020", 4); _is(EXD_B * 1e3, "1.45", 2); _is(EXD_UB * 1e3, "0.11", 2); _is(EXD_SR, "0.0081", 4)
 assert EXD_X.min() == 199.99 and EXD_X.max() == 200.07
 
+_is(MI_MEAN, "299852.4", 1); _is(MI_S, "79.0", 1); _is(MI_U, "7.9", 1); assert MI_N == 100 and len(MI_DAYS) == 18
+_is(MI_GAP, "151.542", 3); _is(MI_GAP / MI_U, "19.2", 1); _is(MI_GAP / MI_LIMIT, "2.97", 2)
+_is(MI_REV_GAP / MI_U, "14.9", 1); _is(MI_REV_GAP / MI_REV_LIMIT, "2.35", 2)
+_is(MI_VAC, "299944.4", 1); _is(MI_VAC - C_KMS, "151.9", 1); _is((MI_VAC - C_KMS) / MI_U, "19.2", 1)
+_is(MI_L, "605.4", 1); _is(28.672 * MI_FT, "8.739", 3); _is(MI_PHI1, "0.0130", 4); _is(MI_V1 / 1e5, "3.0", 1)
+_is(MI_SW, "62.5", 1); _is(MI_DAY_S, "58.6", 1); _is(MI_DAY_U, "13.8", 1); _is((MI_VAC - C_KMS) / MI_DAY_U, "11.0", 1)
+_is(float(np.sqrt(np.mean([MI_SW ** 2 / len(v) for v in MI_DAY_V]))), "32.1", 1)
+_is(float(MI_DAY_MEAN.min()), "299740.0", 1); _is(float(MI_DAY_MEAN.max()), "299958.0", 1)
+_r1, _r2 = MI_V[:54], MI_V[54:]
+_is(float(_r1.mean() - _r2.mean()), "45.1", 1)
+_is(float((_r1.mean() - _r2.mean()) / math.hypot(_r1.std(ddof=1) / math.sqrt(54), _r2.std(ddof=1) / math.sqrt(46))), "3.1", 1)
+assert math.erfc((MI_VAC - C_KMS) / MI_U / math.sqrt(2)) < 1e-80
+_is(MI_REV_GAP, "117.542", 3); _is(150 / C_KMS * 1e4, "5.0", 1); _is(114 * 150 / C_KMS, "0.057", 3)
+assert MI_MEAN + MI_COR_T + MI_COR_VAC - MI_FINAL < 0.5
+
+
 if __name__ == "__main__":
     print("dots a", DOTS_A_MEAN, DOTS_A_S, "b", DOTS_B_MEAN, DOTS_B_S)
     print("offset band reaches zero", band_reaches_zero(), "run at 10, 100, 1000", OFF_RUN[9], OFF_RUN[99], OFF_RUN[-1])
     print("amp ucorr 10, 30", amp_ucorr(10), amp_ucorr(30))
     print("coin", CN_RHO, CN_U, 2 * CN_U, CN_CYL_RHO, 2 * CN_CYL_U)
+    print("michelson F", MI_F, MI_DF1, MI_DF2, "sw", MI_SW, "day s", MI_DAY_S, "day u", MI_DAY_U)

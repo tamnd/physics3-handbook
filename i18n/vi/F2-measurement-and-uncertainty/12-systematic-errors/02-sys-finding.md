@@ -16,7 +16,7 @@ $$ T = T_0 \left( 1 + \frac{\theta_0^2}{16} \right) , $$ {#eq:sys-amplitude}
 trong đó $T_0$ là chu kì của một dao động nhỏ và $\theta_0$ tính bằng radian. Số hạng tiếp theo của chuỗi là $11\theta_0^4/3072$, và Chương 2 của F3 dẫn ra cả chuỗi. Một giá trị $g$ tìm từ $T$ mà không có thừa số này thấp đi khoảng $\theta_0^2/8$, vì $g$ tỉ lệ với $1/T^2$. @fig:sys-amplitude vẽ $g$ tìm theo cách đó ở các biên độ từ 5 đến 30 độ, tính từ chu kì chính xác. Không có hiệu chính, $g$ giảm theo biên độ: 0,38 phần trăm ở 10 độ và 3,4 phần trăm ở 30 độ. Với thừa số $(1 + \theta_0^2/16)^2$ của @eq:bdg-pendulum-model, đường thẳng phẳng tới 0,001 phần trăm ở 10 độ và tới 0,054 phần trăm ở 30 độ.
 
 ::: figure fig:sys-amplitude {fig=f2-12-amplitude width=1}
-Sai số tương đối của $g$ tìm từ chu kì của một con lắc, tính bằng phần trăm, theo biên độ từ 0 đến 30 độ, tính từ chu kì chính xác chứ không đo. Không có hiệu chính, sai số giảm từ 0 xuống $-3{,}39$ phần trăm, qua $-0{,}38$ phần trăm ở 10 độ. Với thừa số $(1 + \theta_0^2/16)^2$, sai số nằm trong khoảng 0,06 phần trăm quanh không, và bằng $-0{,}054$ phần trăm ở 30 độ.
+Sai số tương đối của $g$ tìm từ chu kì của một con lắc, tính bằng phần trăm, theo biên độ từ 0 đến 30 độ. Nó được tính từ chu kì chính xác chứ không đo. Không có hiệu chính, sai số giảm từ 0 xuống $-3{,}39$ phần trăm, qua $-0{,}38$ phần trăm ở 10 độ. Với thừa số $(1 + \theta_0^2/16)^2$, sai số nằm trong khoảng 0,06 phần trăm quanh không, và bằng $-0{,}054$ phần trăm ở 30 độ.
 :::
 
 Phép thử này chỉ tìm ra một hiệu ứng nếu bạn thay đổi điều kiện của nó. Một con lắc luôn được bấm giờ ở 10 độ không cho thấy xu hướng nào, và sai số 0,38 phần trăm vẫn ẩn. Sự rơi tự do của Chương 8 cũng vậy. Mọi lần thả đều để điện thoại trên bàn, cao 1 m so với sàn, nên mọi thời gian đều dài hơn cùng 2,9 ms (@sec:cmb-free-fall-lab). Đặt điện thoại xuống sàn thì độ trễ của âm thanh thay đổi. @sec:sys-amplitude-lab làm cả hai việc.
@@ -48,12 +48,12 @@ Sự khớp nhau là bằng chứng yếu hơn vẻ ngoài của nó. Hai phươ
 :::
 
 ::: figure fig:sys-coin {fig=f2-12-coin width=1}
-Khối lượng riêng của đồng xu của Chương 7 theo hai cách, tính bằng g/cm³, trên một trục từ 7,0 đến 9,2, mỗi giá trị có một thanh $\pm 2$ độ bất định chuẩn. Chồng xu coi như một hình trụ (mô phỏng): $7{,}256 \pm 0{,}051$. Các đồng xu trong nước (mô phỏng): $8{,}912 \pm 0{,}092$. Một đường nét đứt đánh dấu khoảng 8,9, khối lượng riêng của hợp kim 75 phần trăm đồng và 25 phần trăm niken. Hình trụ nằm xa về bên trái của nước và của hợp kim.
+Khối lượng riêng của đồng xu của Chương 7 theo hai cách, tính bằng g/cm³, trên một trục từ 7,0 đến 9,2. Mỗi giá trị có một thanh $\pm 2$ độ bất định chuẩn. Chồng xu coi như một hình trụ (mô phỏng): $7{,}256 \pm 0{,}051$. Các đồng xu trong nước (mô phỏng): $8{,}912 \pm 0{,}092$. Một đường nét đứt đánh dấu khoảng 8,9, khối lượng riêng của hợp kim 75 phần trăm đồng và 25 phần trăm niken. Hình trụ nằm xa về bên trái của nước và của hợp kim.
 :::
 
 ## Vẽ theo thời gian
 
-Vẽ các kết quả theo thứ tự bạn đã lấy chúng. Một độ trôi chậm, một bước nhảy sau một lần nghỉ, hay một thay đổi giữa các ngày hiện ra trên đồ thị như thế, và bị mất trong một biểu đồ tần suất của cùng các giá trị. Các số đọc của Michelson trong @sec:sys-michelson khác nhau từ ngày này sang ngày khác, và đồ thị theo ngày cho thấy điều đó.
+Vẽ các kết quả theo thứ tự bạn đã lấy chúng. Một độ trôi chậm, một bước nhảy sau một lần nghỉ, hay một thay đổi giữa các ngày hiện ra trên đồ thị như thế. Một biểu đồ tần suất của cùng các giá trị che mất nó. Các số đọc của Michelson trong @sec:sys-michelson khác nhau từ ngày này sang ngày khác, và đồ thị theo ngày cho thấy điều đó.
 
 Không cách nào trong bốn cách là đầy đủ. Mỗi cách thử các hiệu ứng mà thay đổi điều kiện, phương pháp thứ hai hay giá trị đã biết của nó có thể làm lộ ra. Một hiệu ứng mà mọi phương pháp của bạn cùng chịu, và không điều kiện nào bạn thay đổi ảnh hưởng tới nó, sẽ qua được mọi phép thử.
 

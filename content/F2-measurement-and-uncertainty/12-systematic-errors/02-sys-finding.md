@@ -13,7 +13,7 @@ $$ T = T_0 \left( 1 + \frac{\theta_0^2}{16} \right) , $$ {#eq:sys-amplitude}
 where $T_0$ is the period of a small swing and $\theta_0$ is in radians. The next term of the series is $11\theta_0^4/3072$, and Chapter 2 of F3 derives the whole series. A $g$ found from $T$ without the factor is low by about $\theta_0^2/8$, since $g$ goes as $1/T^2$. @fig:sys-amplitude shows $g$ found that way at amplitudes from 5 to 30 degrees, computed from the exact period. Without the correction, $g$ falls with the amplitude: by 0.38 percent at 10 degrees and by 3.4 percent at 30 degrees. With the factor $(1 + \theta_0^2/16)^2$ of @eq:bdg-pendulum-model, the line is flat to 0.001 percent at 10 degrees and to 0.054 percent at 30 degrees.
 
 ::: figure fig:sys-amplitude {fig=f2-12-amplitude width=1}
-The relative error of $g$ from the period of a pendulum, in percent, against the amplitude from 0 to 30 degrees, computed from the exact period, not measured. Without the correction the error falls from 0 to $-3.39$ percent, through $-0.38$ percent at 10 degrees. With the factor $(1 + \theta_0^2/16)^2$ it stays within 0.06 percent of zero, and is $-0.054$ percent at 30 degrees.
+The relative error of $g$ from the period of a pendulum, in percent, against the amplitude from 0 to 30 degrees. It is computed from the exact period, not measured. Without the correction the error falls from 0 to $-3.39$ percent, through $-0.38$ percent at 10 degrees. With the factor $(1 + \theta_0^2/16)^2$ it stays within 0.06 percent of zero, and is $-0.054$ percent at 30 degrees.
 :::
 
 This test finds an effect only if you vary its condition. A pendulum always timed at 10 degrees shows no trend, and the error of 0.38 percent stays hidden. The free fall of Chapter 8 is the same. Every drop had the phone on the table, 1 m above the floor, so every time was long by the same 2.9 ms (@sec:cmb-free-fall-lab). Move the phone to the floor, and the delay of the sound changes. @sec:sys-amplitude-lab does both.
@@ -45,12 +45,12 @@ The coin of Chapter 7 failed such a test. Its density came out 7.26 g/cm³, with
 :::
 
 ::: figure fig:sys-coin {fig=f2-12-coin width=1}
-The density of the coin of Chapter 7 by two routes, in g/cm³, on a line from 7.0 to 9.2, each value with a bar of $\pm 2$ standard uncertainties. The stack as a cylinder (simulated): $7.256 \pm 0.051$. The coins in water (simulated): $8.912 \pm 0.092$. A dashed line marks about 8.9, the density of the alloy of 75 percent copper and 25 percent nickel. The cylinder lies far to the left of the water and of the alloy.
+The density of the coin of Chapter 7 by two routes, in g/cm³, on a line from 7.0 to 9.2. Each value has a bar of $\pm 2$ standard uncertainties. The stack as a cylinder (simulated): $7.256 \pm 0.051$. The coins in water (simulated): $8.912 \pm 0.092$. A dashed line marks about 8.9, the density of the alloy of 75 percent copper and 25 percent nickel. The cylinder lies far to the left of the water and of the alloy.
 :::
 
 ## Plot against time
 
-Plot the results in the order that you took them. A slow drift, a jump after a pause or a change between days shows up on such a plot, and it is lost in a histogram of the same values. Michelson's readings of @sec:sys-michelson differ from day to day, and the plot against the date shows it.
+Plot the results in the order that you took them. A slow drift, a jump after a pause or a change between days shows up on such a plot. A histogram of the same values hides it. Michelson's readings of @sec:sys-michelson differ from day to day, and the plot against the date shows it.
 
 None of the four ways is complete. Each tests the effects that its change of condition, its second method or its known value can expose. An effect that all your methods share, and that no condition you vary affects, passes every test.
 
