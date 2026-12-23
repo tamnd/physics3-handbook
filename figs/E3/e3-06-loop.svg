@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="244.03pt" height="117.7pt" viewBox="0 0 244.03 117.7">
 <!-- figure e3-06-loop from figs/E3/e3-06-loop.py, function loop; fig:frs-loop -->
-<metadata id="m3-figure">{"name": "e3-06-loop", "source": "figs/E3/e3-06-loop.py", "function": "loop", "labels": ["fig:frs-loop"], "sha256": "3a8e0c113ac1dbc52ae1f139a7eb6eff447ff08ffaf311c24d0892a6a2b93bae", "alt": "A horizontal boundary between material 1 above and material 2 below. A thin rectangle straddles the boundary: its long sides, of length l, run along the surface, one in each material, and its short sides, of height h, cross it. Arrows on the rectangle show the way round the loop: to the right along the side in material 1 and to the left along the side in material 2. Above the loop an arrow E parallel 1 points along the surface, and below it an arrow E parallel 2."}</metadata>
+<metadata id="m3-figure">{"name": "e3-06-loop", "source": "figs/E3/e3-06-loop.py", "function": "loop", "labels": ["fig:frs-loop"], "sha256": "da927c6f2d16d8f093ccf13578d060e1141fb2b113a3c4cdb544dce76e2ae21d", "alt": "A horizontal boundary between material 1 above and material 2 below. A thin rectangle straddles the boundary: its long sides, of length l, run along the surface, one in each material, and its short sides, of height h, cross it. Arrows on the rectangle show the way round the loop: to the right along the side in material 1 and to the left along the side in material 2. Above the loop an arrow E parallel 1 points along the surface, and below it an arrow E parallel 2."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
