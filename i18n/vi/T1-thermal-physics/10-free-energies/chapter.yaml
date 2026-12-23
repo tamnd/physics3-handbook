@@ -1,11 +1,11 @@
 source: content/T1-thermal-physics/10-free-energies/chapter.yaml
-source_hash: "c76784a8"
+source_hash: "20ffe084"
 translator: agent
 reviewed_by: ""
 title: Năng lượng tự do
 budget: 22
 concepts: [available-work, helmholtz-free-energy, gibbs-free-energy, thermodynamic-potential]
-figures: [t1-10-opening, t1-10-predict, t1-10-room, t1-10-push, t1-10-water, t1-10-slope, t1-10-minimum, t1-10-ice-water, t1-10-square, t1-10-legendre, t1-10-exr-wall, t1-10-exr-diamond]
+figures: [t1-10-opening, t1-10-predict, t1-10-room, t1-10-push, t1-10-water, t1-10-slope, t1-10-minimum, t1-10-ice-water, t1-10-square, t1-10-legendre, t1-10-halves, t1-10-budget, t1-10-fuel-cell, t1-10-engine, t1-10-lab-setup, t1-10-lab-curves, t1-10-exr-wall, t1-10-exr-diamond, t1-10-exr-button, t1-10-exr-weston]
 sims: []
 data: []
-sources: [helmholtz1882, gibbs1878, massieu1869, rant1956, robie1995, cox1989, feistel2006, fermi1937, schroeder2000, blundell2010, callen1985]
+sources: [helmholtz1882, gibbs1878, massieu1869, rant1956, robie1995, cox1989, energizer2026, hamer1965, volta1800, grove1842, feistel2006, fermi1937, schroeder2000, blundell2010, callen1985]

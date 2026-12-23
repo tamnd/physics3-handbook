@@ -1,0 +1,4 @@
+# The labels of figs/T1/t1-10-lab-setup.py in Vietnamese.
+'AA cell': 'pin AA'
+'computer': 'máy tính'
+'A cell lies in a holder. Two wires lead from it to the ends of a resistor that lies on a plate. From the same two ends two thin wires run on to an Arduino, one to the pin A0 and one to the pin GND. A cable joins the Arduino to a computer.': 'Một viên pin nằm trong đế. Hai sợi dây dẫn từ nó tới hai đầu của một điện trở đặt trên đĩa. Từ chính hai đầu ấy, hai sợi dây mảnh đi tiếp tới mạch Arduino, một sợi tới chân A0 và một sợi tới chân GND. Một sợi cáp nối Arduino với máy tính.'
