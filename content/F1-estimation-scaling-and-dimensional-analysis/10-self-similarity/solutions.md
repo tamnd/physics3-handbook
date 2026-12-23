@@ -28,6 +28,24 @@ title: Solutions
 3. A stronger front pushes the air harder, but it also heats the air more. The hotter air pushes back harder, so the density behind the front tends to a limit. The jump conditions give this limit, and $U$ cancels from the ratio $\rho_2/\rho_0$.
 :::
 
+::: answer chk:ssm-rising-liquids
+1. The time grows as $h^{2}$, so 3 cm takes $3^{2} = 9$ times as long, 0.09 s.
+2. By @eq:ssm-jurin, $h_\text{J} = 2 \times 0.072/(998 \times 9.81 \times 10^{-4})\ \unit{m} = \qty{0.147}{m}$, about 15 cm.
+3. The time grows as $R^{10}$, so twice the radius takes $2^{10} = 1024$ times as long from the start.
+:::
+
+::: answer chk:ssm-limits
+1. $R_0 = (4 \times 10^{9}/10^{5})^{1/3}\ \unit{m} = \qty{34}{m}$.
+2. $t/\tau_\text{J} = -0.5 - \ln 0.5 = 0.193$.
+3. The late points lie outside the window. A scale of the problem has come back there and slows the growth, so they pull the slope of the line down.
+:::
+
+::: answer chk:ssm-wicking-lab
+1. $t = (4/0.5)^{2}\ \unit{s} = \qty{64}{s}$.
+2. The late points lie outside the window of @eq:ssm-window. Near $h_\text{J}$ the front slows more than the root law, so these points lie below the line and pull its slope down.
+3. $h^{2}/t = (0.02)^{2}/25\ \unit{m^2/s} = \qty{1.6e-5}{m^2/s}$.
+:::
+
 ## Exercises
 
 ::: answer exr:ssm-which-scale

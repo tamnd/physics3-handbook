@@ -8,11 +8,11 @@ from phb.figlib import WIDE, figure
 from _f1_01 import Frame
 from _f1_10 import drop_angle, drop_radius
 
-XR, YR = (1, 10000), (1, 5)
+XR, YR = (0.3, 30000), (1, 5)
 MARKS = (1, 10, 100, 1000)
 
 ALT = ("A graph on log axes of the radius R of a drop in millimetres, from 1 to 5 up, against the time t in "
-       "seconds, from 1 to 10000 across. A straight line in the accent rises slowly from about 1.5 mm at 1 s to "
+       "seconds, from 0.3 to 30000 across. A straight line in the accent rises slowly from about 1.5 mm at 1 s to "
        "about 3.7 mm at 10000 s, and is marked slope 1/10. Four dots on the line at 1, 10, 100 and 1000 s are "
        "marked with the angle at the edge: 23, 12, 5.8 and 2.9 degrees.")
 

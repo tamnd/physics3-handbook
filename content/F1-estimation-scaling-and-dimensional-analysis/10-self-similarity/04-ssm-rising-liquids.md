@@ -42,6 +42,14 @@ The height of water in two clean glass tubes against the time, from the equation
 
 A paper towel is a tangle of fibres, with gaps of a few tens of micrometres between them. It acts like a bundle of narrow, crooked tubes. The law keeps its form $h \propto \sqrt{t}$, but the coefficient depends on the size and the shape of the gaps and cannot be calculated from a ruler. You measure it, in @sec:ssm-wicking-lab. The narrow gaps give a high $h_\text{J}$, so the paper stays in the self-similar regime for minutes, and a phone can film it.
 
+::: example ex:ssm-strip-five (Five centimetres of paper)
+The wet front in a strip of paper towel is 1 cm above the water after 4 s. Find when it is 5 cm above the water, if the strip stays in the self-similar regime.
+
+**Solution.** By @eq:ssm-washburn, $t$ grows as $h^{2}$. Five times the height takes $5^{2} = 25$ times the time, so $t = 25 \times \qty{4}{s} = \qty{100}{s}$. The coefficient does not have to be known. One reading fixes it, and the law gives all the other times.
+
+*Check.* The front covers the first centimetre in 4 s and the fifth in $100 - 64 = 36$ s. The rise slows down, as the root law says.
+:::
+
 ## A drop that spreads
 
 Put a small drop of silicone oil on a clean glass plate. The oil wets the glass completely, and the drop spreads into a thin round cap. Its radius $R$ grows for hours, and each hour adds less than the one before. Tanner measured this spreading in 1979 [@tanner1979]. He found that $R$ grows as the tenth root of the time:
@@ -55,7 +63,13 @@ $$ R^{9} \frac{\mathrm{d}R}{\mathrm{d}t} = \frac{\gamma_\mathrm{s}}{C \mu} \left
 and $R^{10}$ grows in proportion to the time. The exponent comes from the power 3 in the law of the edge and the power 3 in the angle of the cap.
 
 ::: figure fig:ssm-tanner {fig=f1-10-tanner width=0.8}
-The radius of a drop of silicone oil of 1 mm³ on glass against the time, from the law of the edge with $C = 90$, on log scales. The line has the slope 1/10. The angle at the edge is given at four times.
+The radius of a drop of silicone oil of $\qty{1}{mm^3}$ on glass against the time, from the law of the edge with $C = 90$, on log scales. The line has the slope 1/10. The angle at the edge is given at four times.
 :::
 
-@fig:ssm-tanner shows how slow this is. For a drop of 1 mm³ of an oil with $\gamma_\mathrm{s}/\mu = \qty{0.2}{m/s}$, the radius is 2.3 mm after 100 s and 2.9 mm after 1000 s. Ten times more time gives only 26 % more radius, since $10^{1/10} = 1.26$. The angle at the edge falls from about 6° to about 3° in the same time. The spreading is self-similar, since the shape of the cap stays the same while it widens. But its exponent is not the one that the dimensions alone give, as @sec:ssm-limits explains.
+@fig:ssm-tanner shows how slow this is. For a drop of $\qty{1}{mm^3}$ of an oil with $\gamma_\mathrm{s}/\mu = \qty{0.2}{m/s}$, the radius is 2.3 mm after 100 s and 2.9 mm after 1000 s. Ten times more time gives only 26 % more radius, since $10^{1/10} = 1.26$. The angle at the edge falls from about 6° to about 3° in the same time. The spreading is self-similar, since the shape of the cap stays the same while it widens. But its exponent is not the one that the dimensions alone give, as @sec:ssm-limits explains.
+
+::: check chk:ssm-rising-liquids
+1. Water rises 1 cm in a tube in 0.01 s. How long does it take to rise 3 cm, while the weight is small?
+2. Find the height of Jurin of a clean glass tube of the inner radius 0.1 mm, for water.
+3. A spreading drop has the radius 2 mm. How much longer must you wait for it to reach 4 mm than for it to reach 2 mm?
+:::

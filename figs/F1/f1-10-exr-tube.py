@@ -21,4 +21,4 @@ def exr_tube(c):
            xticklabels=["0", "4", "8", "12"], yticklabels=["0", "25", "50", "75", "100"])
     for t, h in EXR_TUBE:
         f.mark(t, h * h, r=2.0)
-    c.text(f(0, 100), "made-up readings", pos="below right", gap=6, color="mutedtext")
+    c.text(f(XR[1], YR[0]), "made-up readings", pos="above left", gap=6, color="mutedtext")

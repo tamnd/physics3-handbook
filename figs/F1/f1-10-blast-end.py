@@ -30,6 +30,6 @@ def blast_end(c):
     f.hline(R0_BLAST, color="muted", width=0.6, dash="dotted")
     for t, r in TRINITY:
         f.mark(t, r, r=1.6)
-    c.text(f(3e-4, law_radius(3e-4, E_KT)), "strong blast", pos="above left", gap=6, color="accent")
+    c.text(f(0.3, law_radius(0.3, E_KT)), "strong blast", pos="below right", gap=6, color="accent")
     c.text(f(2.0, R_CS + C_SOUND * (2.0 - T_CS)), "speed of sound", pos="above left", gap=6, halo=True)
     c.text(f(1e-4, R0_BLAST), r"$R_0$", pos="below right", gap=3, color="mutedtext")

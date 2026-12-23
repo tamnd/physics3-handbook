@@ -21,4 +21,4 @@ def exr_drop(c):
            xticklabels=["10", "100", "1000"], yticklabels=["2", "3", "4", "5"])
     for t, r in EXR_DROP:
         f.mark(t, r, r=2.0)
-    c.text(f(5, 5), "made-up readings", pos="below right", gap=6, color="mutedtext")
+    c.text(f(XR[1], YR[0]), "made-up readings", pos="above left", gap=6, color="mutedtext")

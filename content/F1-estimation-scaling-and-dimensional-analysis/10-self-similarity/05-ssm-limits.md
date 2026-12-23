@@ -47,3 +47,9 @@ where $t_\text{c}$ is the time when the front reaches the centre. For $\gamma = 
 Why do the dimensions not give $\beta$? For the outgoing blast, the energy $E$ stays in the flow, and it brings its own unit into the list. In the shock that runs inward, no quantity of this kind stays fixed. The energy near the front grows, and the energy that started the shell is spread over air far behind it. What stays from the start is a constant with a unit that contains the power $\beta$. Its unit is not known until $\beta$ is known. The exponent comes out of the equations of the flow, as the one value for which the profile behind the front is smooth. Barenblatt calls this **self-similarity of the second kind** [@barenblatt2003]. In the first kind, the dimensions give the exponent, as in @eq:ssm-blast.
 
 The spreading drop of @sec:ssm-rising-liquids lies between the two. The dimensions gave a function of two groups, and one more law, the law of the edge, made it a power with the exponent 1/10. In such cases a data collapse, as in @sec:ssm-similarity-variable, finds the exponent from measurements. You change the exponent until the curves of all the times fall onto one curve.
+
+::: check chk:ssm-limits
+1. Find $R_0$ of @eq:ssm-r0 for a blast of $\qty{4e9}{J}$ in air with $p_0 = \qty{1e5}{Pa}$.
+2. The column in a tube stands at half of $h_\text{J}$. Find the time in units of $\tau_\text{J}$ from @eq:ssm-rise-full.
+3. A fit of a law of growth over all the points gives a smaller exponent than a fit over the early points. What does that say about the window?
+:::

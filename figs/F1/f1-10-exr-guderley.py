@@ -21,4 +21,4 @@ def exr_guderley(c):
            xticklabels=["1", "10", "100"], yticklabels=["1", "3", "10", "30"])
     for t, r in EXR_GUD:
         f.mark(t, r, r=2.0)
-    c.text(f(0.5, 30), "made-up readings", pos="below right", gap=6, color="mutedtext")
+    c.text(f(XR[1], YR[0]), "made-up readings", pos="above left", gap=6, color="mutedtext")
