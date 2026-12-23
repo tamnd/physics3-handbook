@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: góc Brewster từ màn hình"
 source: content/E3-optics/06-fresnel/06-frs-brewster-lab.md
-source_hash: "b17ea7e2"
+source_hash: "38f8b71d"
 translator: agent
 reviewed_by: ""
 ---
@@ -56,7 +56,7 @@ Bài thực hành không dùng laser và không dùng điện lưới, trừ b�
 Độ cao trung bình là $\bar h = \qty{26.75}{cm}$, và các số đọc tản mát với độ lệch chuẩn \qty{1.75}{cm}. Sai số của giá trị trung bình là $1{,}75/\sqrt{8} = \qty{0.62}{cm}$. @eq:frs-lab-model cho $n = 40{,}0/26{,}75 = 1{,}495$, và $\theta_\mathrm{B} = 56{,}2^\circ$. Độ cao góp sai số tương đối $0{,}62/26{,}75 = 2{,}3$ phần trăm vào $n$. Khoảng cách, đọc chính xác tới \qty{0.5}{cm}, góp thêm 1,3 phần trăm. Gộp lại, ta có $n = 1{,}50 \pm 0{,}04$ (@fig:frs-lab-dark).
 
 ::: figure fig:frs-lab-dark {fig=e3-06-lab-dark width=1}
-Số đo mô phỏng ở @tbl:frs-lab-readings, không phải phép đo. (a) $R_\mathrm{p}$ theo $\theta_1$ với thủy tinh có $n = 1{,}52$, ở thang cho thấy thung lũng tối rộng gần $56{,}7^\circ$. (b) Tám góc tối $\arctan(x/h)$, giá trị trung bình $56{,}2^\circ$ của chúng, và dải sai số của giá trị trung bình.
+Số đo mô phỏng ở @tbl:frs-lab-readings, không phải phép đo. (a) $R_\mathrm{p}$ theo $\theta_1$ với thủy tinh có $n = 1{,}52$, ở thang cho thấy thung lũng tối rộng gần $56{,}7^\circ$. (b) Tám góc tối $\arctan(x/h)$, góc $56{,}2^\circ$ ứng với độ cao trung bình, và dải sai số của giá trị trung bình.
 :::
 
 Kính cửa sổ có $n \approx 1{,}52$, nên kết quả khớp trong phạm vi sai số. Ở độ cao tối, xoay tấm phân cực $90^\circ$ làm ảnh phản xạ sáng lên. Khi đó tấm cho qua ánh sáng s, với $R_\mathrm{s} \approx 0{,}15$ ở mỗi mặt.

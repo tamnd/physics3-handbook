@@ -52,7 +52,7 @@ The lab uses no laser and no mains power apart from the charger of the laptop. G
 The mean height is $\bar h = \qty{26.75}{cm}$, and the readings scatter with the standard deviation \qty{1.75}{cm}. The error of the mean is $1.75/\sqrt{8} = \qty{0.62}{cm}$. @eq:frs-lab-model gives $n = 40.0/26.75 = 1.495$, and $\theta_\mathrm{B} = 56.2^\circ$. The height adds a relative error of $0.62/26.75 = 2.3$ percent to $n$, and the distance, read to \qty{0.5}{cm}, adds 1.3 percent. Together they give $n = 1.50 \pm 0.04$ (@fig:frs-lab-dark).
 
 ::: figure fig:frs-lab-dark {fig=e3-06-lab-dark width=1}
-The simulated readings of @tbl:frs-lab-readings, not a measurement. (a) $R_\mathrm{p}$ against $\theta_1$ for glass with $n = 1.52$, on a scale that shows the broad dark valley near $56.7^\circ$. (b) The eight dark angles $\arctan(x/h)$, their mean $56.2^\circ$, and the band of the error of the mean.
+The simulated readings of @tbl:frs-lab-readings, not a measurement. (a) $R_\mathrm{p}$ against $\theta_1$ for glass with $n = 1.52$, on a scale that shows the broad dark valley near $56.7^\circ$. (b) The eight dark angles $\arctan(x/h)$, the angle $56.2^\circ$ at the mean height, and the band of the error of the mean.
 :::
 
 Window glass has $n \approx 1.52$, so the result agrees within its error. At the dark height, turning the polarizer by $90^\circ$ makes the reflection bright: now it passes the s light, with $R_\mathrm{s} \approx 0.15$ at each face.
