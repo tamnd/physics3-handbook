@@ -1,7 +1,7 @@
 ---
 title: Truyền nhiệt
 source: content/T1-thermal-physics/05-heat-transfer/index.md
-source_hash: "f5a312bb"
+source_hash: "e72dd99e"
 translator: agent
 reviewed_by: ""
 ---

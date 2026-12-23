@@ -9,10 +9,10 @@ On a cold night, lay one hand on the inside of a window pane and the other on th
 Heat goes through a solid wall although nothing in the wall travels. The molecules on the warm side shake harder than those on the cold side. Each one jostles its neighbours and passes on some energy, and so the energy moves down the line from warm to cold. In a metal the free electrons do most of this work. They run between the atoms and carry energy much further at each step.
 
 ::: definition def:htr-conduction (Thermal conduction)
-**Thermal conduction** is the flow of heat through a body from its hotter to its colder parts, passed on by its molecules and electrons, with no flow of the material itself.
+**Thermal conduction** is the flow of heat through a body from its hotter to its colder parts. Molecules and electrons pass it on, and the material itself does not flow.
 :::
 
-Take a flat slab of area $A$ and thickness $d$, with one face held at $T_1$ and the other at the lower temperature $T_2$ (@fig:htr-slab). After a while the temperatures inside stop changing. In this *steady state* no layer of the slab stores heat, so as much heat leaves the cold face each second as enters the warm one. Call this the heat flow rate $\Phi$. It is the heat $Q$ that crosses per unit of time, and its unit is the watt.
+Take a flat slab of area $A$ and thickness $d$, with one face held at $T_1$ and the other at the lower temperature $T_2$ (@fig:htr-slab). After a while the temperatures inside stop changing. In this *steady state* no layer of the slab stores heat, so each second as much heat leaves the cold face as enters the warm one. Call this the heat flow rate $\Phi$. It is the heat $Q$ that crosses per unit of time, and its unit is the watt.
 
 ::: figure fig:htr-slab {fig=t1-05-slab width=1}
 Conduction through a slab in the steady state. (a) The heat flow rate $\Phi$ enters the warm face and leaves the cold one, through the area $A$. (b) The temperature falls along a straight line from $T_1$ to $T_2$ over the thickness $d$.
@@ -54,7 +54,7 @@ Now try the law on a window. A pane is \qty{4.0}{mm} thick, and glass has $k = \
 $$ q = \frac{\qty{1.4}{W/(m.K)} \times \qty{20}{K}}{\qty{0.0040}{m}} = \qty{7000}{W/m^2} . $$
 A window of \qty{2}{m^2} would lose \qty{14}{kW}, the power of seven kettles. No house needs so much. Your hand has already found the mistake: the inner face of the pane is cold, far below \qty{20}{°C}. The two faces of the glass are nearly at the same temperature, so the glass is not what holds the heat back.
 
-What does? On each side a thin layer of air clings to the pane and hardly moves, and heat has to cross it to reach the glass and to leave it. Most of the \qty{20}{K} is spent there. We need a way to add up layers, one behind another.
+What does? On each side a thin layer of air clings to the pane and hardly moves. Heat has to cross it to reach the glass and to leave it. Most of the \qty{20}{K} is spent there. We need a way to add up layers, one behind another.
 
 ## Layers in series
 

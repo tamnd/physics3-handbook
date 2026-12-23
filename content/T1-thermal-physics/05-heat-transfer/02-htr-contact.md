@@ -35,7 +35,7 @@ $$ T_\mathrm{c} = \frac{b_1 T_1 + b_2 T_2}{b_1 + b_2} , \qquad b = \sqrt{k \rho 
 The time has dropped out. So $T_\mathrm{c}$ is reached at once and then stays, which is why we could speak of one contact temperature. It is the mean of the two temperatures, weighted with $b$. The body with the larger $b$ pulls the contact towards its own temperature. If $b_1 = b_2$ the contact is halfway between them.
 
 ::: example ex:htr-spoons (A finger on steel and on oak)
-A finger at \qty{33}{°C} touches stainless steel at \qty{20}{°C}, and then oak at \qty{20}{°C}. Find the contact temperature in each case. The values are in the table; those of the skin are from a study of the heating of tissue [@carluccio2013] and the others from Bergman and co-authors [@bergman2011].
+A finger at \qty{33}{°C} touches stainless steel at \qty{20}{°C}, and then oak at \qty{20}{°C}. Find the contact temperature in each case. The values are in the table. Those of the skin are from a study of the heating of tissue [@carluccio2013], the others from Bergman and co-authors [@bergman2011].
 
 | Material | $k$ in \unit{W/(m.K)} | $\rho$ in \unit{kg/m^3} | $c$ in \unit{J/(kg.K)} | $b$ in \unit{J/(m^2.K.s^{0.5})} |
 | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ There is the answer to the drawer. The hand compares two temperatures of its own
 
 ## From foam to copper
 
-@fig:htr-contact-curve shows the contact temperature for a finger on any material at \qty{20}{°C}. Foam and cork leave the skin almost at its own temperature, so they feel neutral, even a little warm. Brick and glass lie in the middle. For the metals the curve flattens out near \qty{20}{°C}. Copper takes up heat five times as fast as stainless steel, but a finger can hardly tell the two apart, since both bring it within \qty{2}{K} of their own temperature.
+@fig:htr-contact-curve shows the contact temperature for a finger on any material at \qty{20}{°C}. Foam and cork leave the skin almost at its own temperature, so they feel neutral, even a little warm. Brick and glass lie in the middle. For the metals the curve flattens out near \qty{20}{°C}. Copper takes up heat five times as fast as stainless steel, but a finger can hardly tell the two apart. Both bring it within \qty{2}{K} of their own temperature.
 
 ::: figure fig:htr-contact-curve {fig=t1-05-contact-curve width=0.85}
 The contact temperature of a finger at \qty{33}{°C} with a thick body at \qty{20}{°C}, against the effusivity $b$ of the body on a logarithmic axis, after @eq:htr-contact. The dots are materials [@bergman2011].
@@ -65,11 +65,11 @@ The same formula works for hot bodies. On a day when everything in the garden is
 
 The formula has its limits. It holds for thick bodies, and only as long as the warmth has not reached their far side. By @eq:htr-depth heat crosses a steel spoon of \qty{1.5}{mm} in about
 $$ t \approx \frac{\rho c\,\delta^2}{k} = \frac{\qty{7900}{kg/m^3} \times \qty{477}{J/(kg.K)} \times (\qty{0.0015}{m})^2}{\qty{14.9}{W/(m.K)}} = \qty{0.57}{s} . $$
-After that the spoon has only its own small mass to give, and it warms in the hand. A sheet of aluminium foil is crossed in a few microseconds, so foil fresh from a hot oven does little harm, while the pan under it does a lot. In the finger the blood also brings new heat after some seconds. The first impression is the one that the formula describes.
+After that the spoon has only its own small mass to give, and it warms in the hand. Heat crosses a sheet of aluminium foil in a few microseconds. So foil fresh from a hot oven does little harm, while the pan under it does a lot. In the finger the blood also brings new heat after some seconds. The first impression is the one that the formula describes.
 
 ## The ice on the pan
 
-Now the two ice cubes of @fig:htr-predict. Many people expect the cube on the pan to last longer, because the pan feels colder. But the pan feels cold for the reason that it takes heat from the hand so fast, and it gives heat to the ice as fast. Aluminium has $b = 24000$ in the units of the table, 51 times the value of oak. The surface of the ice stays at \qty{0}{°C} while it melts, and pan and board both start at \qty{20}{°C}. So by @eq:htr-uptake the thick pan gives up to 51 times as much heat in the first seconds. The cube on the pan is soon standing in a pool, and the cube on the board has hardly changed. Later a film of water slows the pan down, but it wins by far. Frozen food thaws fastest on a metal tray for the same reason.
+Now the two ice cubes of @fig:htr-predict. Many people expect the cube on the pan to last longer, because the pan feels colder. But the pan feels cold because it takes heat from the hand so fast, and it gives heat to the ice as fast. Aluminium has $b = 24000$ in the units of the table, 51 times the value of oak. The surface of the ice stays at \qty{0}{°C} while it melts, and pan and board both start at \qty{20}{°C}. So by @eq:htr-uptake the thick pan gives up to 51 times as much heat in the first seconds. The cube on the pan is soon standing in a pool, and the cube on the board has hardly changed. Later a film of water slows the pan down, but it wins by far. Frozen food thaws fastest on a metal tray for the same reason.
 
 ::: check chk:htr-contact
 1. Two blocks of the same steel, at \qty{80}{°C} and \qty{20}{°C}, are pressed together. Find the contact temperature.

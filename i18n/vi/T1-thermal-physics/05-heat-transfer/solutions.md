@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/05-heat-transfer/solutions.md
-source_hash: "e0677d15"
+source_hash: "f91bbdb7"
 translator: agent
 reviewed_by: ""
 ---

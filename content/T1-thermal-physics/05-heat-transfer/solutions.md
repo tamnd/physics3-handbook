@@ -29,7 +29,7 @@ title: Solutions
 :::
 
 ::: answer chk:htr-convection
-1. The radiator warms the air near the floor, which rises and stirs the whole room, and it meets the cold air that sinks from the window. The air conditioner cools the air near the ceiling, which sinks and stirs the room too. The other way round, the warm air would stay at the ceiling and the cold air on the floor.
+1. The radiator warms the air near the floor. This air rises, meets the cold air that sinks from the window, and stirs the whole room. The air conditioner cools the air near the ceiling, which sinks and stirs the room too. The other way round, the warm air would stay at the ceiling and the cold air on the floor.
 2. $\Phi = 8.0 \times 0.50 \times 40 = \qty{160}{W}$.
 3. By $\delta = k/h$ it is $0.026/8.0 = \qty{3.3}{mm}$ before and $0.026/40 = \qty{0.65}{mm}$ after.
 4. $C = 0.33 \times 4186 = \qty{1380}{J/K}$, so $\tau = 1380/(10 \times 0.030) = \qty{4600}{s}$, about 77 minutes.
@@ -109,7 +109,7 @@ For one square metre the resistances are \qty{0.13}{m^2.K/W} inside, $0.30/0.19 
 ::: solution exr:htr-uptake-ratio
 (a) By @eq:htr-uptake the finger loses about $b_1(T_1 - T_\mathrm{c})\sqrt{t}$ from each square metre. From @eq:htr-contact,
 $$ T_1 - T_\mathrm{c} = \frac{(b_1 + b_2)T_1 - b_1T_1 - b_2T_2}{b_1 + b_2} = \frac{b_2\,(T_1 - T_2)}{b_1 + b_2} , $$
-and the product is the formula. (b) The factor $b_1b_2/(b_1 + b_2)$ is $1180 \times 7490/8670 = 1019$ for steel and $1180 \times 470/1650 = 336$ for oak. The ratio is 3.0, not 88. (c) For large $b_2$ the factor becomes $b_1$. The surface of the skin then has the temperature of the metal, and the loss is limited by how fast the finger itself can bring heat to its surface. No metal can take more.
+and the product is the formula. (b) The factor $b_1b_2/(b_1 + b_2)$ is $1180 \times 7490/8670 = 1019$ for steel and $1180 \times 470/1650 = 336$ for oak. The ratio is 3.0, not 88. (c) For large $b_2$ the factor becomes $b_1$. The surface of the skin then has the temperature of the metal. What limits the loss is how fast the finger itself can bring heat to its surface. No metal can take more.
 :::
 
 ::: answer exr:htr-flask

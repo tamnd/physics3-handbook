@@ -1,7 +1,7 @@
 ---
 title: Dẫn nhiệt
 source: content/T1-thermal-physics/05-heat-transfer/01-htr-conduction.md
-source_hash: "ffc5fce0"
+source_hash: "211b3519"
 translator: agent
 reviewed_by: ""
 ---
@@ -13,7 +13,7 @@ Vào một đêm lạnh, hãy áp một tay lên mặt trong của ô kính và 
 Nhiệt đi xuyên qua bức tường đặc, dù trong tường chẳng có gì di chuyển. Phân tử ở phía ấm rung mạnh hơn phân tử ở phía lạnh. Mỗi phân tử xô đẩy các phân tử bên cạnh và chuyền cho chúng chút năng lượng, nên năng lượng được chuyền dần từ phía ấm sang phía lạnh. Trong kim loại, các electron tự do làm phần lớn việc này. Chúng chạy giữa các nguyên tử và mỗi bước mang năng lượng đi xa hơn nhiều.
 
 ::: definition def:htr-conduction (Sự dẫn nhiệt)
-**Sự dẫn nhiệt** là dòng nhiệt đi trong một vật từ phần nóng sang phần lạnh hơn, do các phân tử và electron chuyền cho nhau, còn bản thân vật liệu thì không chảy đi đâu.
+**Sự dẫn nhiệt** là dòng nhiệt đi trong một vật từ phần nóng sang phần lạnh hơn. Các phân tử và electron chuyền nhiệt cho nhau, còn bản thân vật liệu thì không chảy đi đâu.
 :::
 
 Xét một tấm phẳng có diện tích $A$ và bề dày $d$, một mặt giữ ở $T_1$ và mặt kia ở nhiệt độ thấp hơn $T_2$ (@fig:htr-slab). Sau một lúc, nhiệt độ bên trong thôi thay đổi. Ở *trạng thái dừng* này không lớp nào của tấm tích thêm nhiệt, nên mỗi giây nhiệt rời mặt lạnh đúng bằng nhiệt đi vào mặt ấm. Ta gọi lượng này là *dòng nhiệt* $\Phi$. Đó là nhiệt lượng $Q$ đi qua trong một đơn vị thời gian, và đơn vị của nó là oát.

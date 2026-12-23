@@ -1,7 +1,7 @@
 ---
 title: Vì sao kim loại cho cảm giác lạnh
 source: content/T1-thermal-physics/05-heat-transfer/02-htr-contact.md
-source_hash: "303591f7"
+source_hash: "1dbd6c47"
 translator: agent
 reviewed_by: ""
 ---

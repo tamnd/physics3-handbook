@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T1-thermal-physics/05-heat-transfer/notes.md
-source_hash: "345646fc"
+source_hash: "318e85ac"
 translator: agent
 reviewed_by: ""
 ---
