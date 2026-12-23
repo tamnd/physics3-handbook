@@ -1,9 +1,9 @@
 source: content/T1-thermal-physics/12-phase-equilibria/chapter.yaml
-source_hash: "3482ac50"
+source_hash: "30115bc5"
 translator: agent
 reviewed_by: ""
 title: Cân bằng pha
-budget: 24
+budget: 32
 concepts: [phase, phase-diagram, triple-point, critical-point, chemical-potential, phase-equilibrium, clausius-clapeyron-equation]
 figures: [t1-12-opening, t1-12-predict, t1-12-water-diagram, t1-12-densities, t1-12-co2-diagram, t1-12-gibbs, t1-12-slope, t1-12-curve, t1-12-height, t1-12-melting, t1-12-wire, t1-12-lab-setup, t1-12-lab-readings]
 sims: []
