@@ -1,5 +1,5 @@
 title: Power laws in data
-budget: 20
+budget: 36
 concepts: [power-law, gutenberg-richter-law, power-law-tail, fractal-dimension]
 figures: [f1-09-opening, f1-09-planets, f1-09-three-laws, f1-09-lsq, f1-09-slope-band, f1-09-map, f1-09-gr-cumulative, f1-09-exr-residuals, f1-09-hist-bins, f1-09-mle-ccdf, f1-09-hundred, f1-09-b-cutoff, f1-09-coastline, f1-09-richardson, f1-09-box-count, f1-09-koch, f1-09-lab-setup, f1-09-crumpled, f1-09-exr-cantor, f1-09-exr-sierpinski, f1-09-exr-boxes, f1-09-exr-outlier]
 sims: []
