@@ -5688,6 +5688,10 @@ symbols:
     macro: '\mathsf{R}(\theta)'
     meaning: 'the rotation by the angle $\theta$'
     volume: F3
+    local:
+      # E3 chapter 5, Polarization
+      - scope: E3/05-polarization
+        meaning: 'the rotation matrix, the Jones matrix of a rotator'
   - latex: '\mathsf{A}^\mathsf{T}'
     macro: '\mathsf{A}^\mathsf{T}'
     meaning: 'the transpose of $\mathsf{A}$'
@@ -6684,10 +6688,6 @@ symbols:
   - latex: '\mathsf{P}(\theta)'
     macro: '\mathsf{P}(\theta)'
     meaning: 'the Jones matrix of an ideal polarizer with its axis at $\theta$'
-    volume: E3
-  - latex: '\mathsf{R}(\alpha)'
-    macro: '\mathsf{R}(\alpha)'
-    meaning: 'the rotation matrix, the Jones matrix of a rotator'
     volume: E3
   - latex: 'n_\mathrm{o}'
     macro: 'n_\mathrm{o}'

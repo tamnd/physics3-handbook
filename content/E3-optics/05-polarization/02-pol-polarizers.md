@@ -18,7 +18,7 @@ A real sheet absorbs some of the light along its axis and passes some of the lig
 
 Linear light at the angle $\theta$ to the axis has the part $\cos^2\theta$ of its irradiance along the axis and $\sin^2\theta$ across it (@sec:pol-states). The sheet passes the fraction $T_1$ of the first part and $T_2$ of the second, so
 $$ I = I_0\left(T_1\cos^2\theta + T_2\sin^2\theta\right) . $$ {#eq:pol-malus-real}
-The smallest irradiance comes at $\theta = 90^\circ$ and is not zero. The ratio $T_1/T_2$ is the extinction ratio of the sheet. Unpolarized light gives equal shares to the two directions, so a real sheet passes the fraction $(T_1 + T_2)/2$ of it.
+The smallest irradiance comes at $\theta = 90^\circ$ and is not zero (@fig:pol-real-malus). The ratio $T_1/T_2$ is the extinction ratio of the sheet. Unpolarized light gives equal shares to the two directions, so a real sheet passes the fraction $(T_1 + T_2)/2$ of it.
 
 A common grey sheet is sold as HN38, because it passes \qty{38}{\%} of unpolarized light [@hecht2017]. So $T_1 \approx 0.76$. Here we assume $T_2 = 0.001$ for green light, which gives the extinction ratio 760. Good sheets reach ratios of some thousands in the green but much less at the ends of the spectrum. The leak in the violet is the colour that you see through crossed sunglasses.
 
@@ -33,7 +33,7 @@ $$ I_\parallel = \frac{I_\mathrm{u}}{2}\left(T_1^2 + T_2^2\right) . $$
 If the second sheet is crossed, the two parts change places, and $I_\perp = I_\mathrm{u}T_1T_2$. With the numbers above, $I_\parallel = 0.289\,I_\mathrm{u}$ and $I_\perp = 0.00076\,I_\mathrm{u}$. The pair has a contrast of 380, half the extinction ratio of one sheet, and this is what the lab of this chapter measures.
 
 ::: example ex:pol-three (Three real sheets)
-Unpolarized light falls on three sheets. The second sheet is at $45^\circ$ to the first, and the third is at $90^\circ$ to the first. What fraction of $I_\mathrm{u}$ passes for ideal sheets, and for HN38 sheets with $T_1 = 0.76$?
+Unpolarized light falls on three sheets (@fig:pol-three-polarizers). The second sheet is at $45^\circ$ to the first, and the third is at $90^\circ$ to the first. What fraction of $I_\mathrm{u}$ passes for ideal sheets, and for HN38 sheets with $T_1 = 0.76$?
 
 *Estimate.* The first and the third sheets are crossed, so without the middle sheet almost nothing passes. With it, each sheet passes about half of the light that falls on it, so roughly $\tfrac18$ passes.
 
@@ -48,7 +48,7 @@ Three polarizers in unpolarized light. (a) The first and the third sheets are cr
 
 ## The liquid-crystal screen
 
-Why does a laptop screen send polarized light? Each pixel of a common liquid-crystal display (LCD) is a valve for light between two crossed polarizers. Between the polarizers lies a layer of liquid crystal a few micrometres thick. Its long molecules line up along fine grooves in the glass on each side, and the two sets of grooves are at a right angle. So the molecules twist by $90^\circ$ from one side of the layer to the other.
+Why does a laptop screen send polarized light? Each pixel of a common liquid-crystal display (LCD) is a valve for light between two crossed polarizers (@fig:pol-lcd). Between the polarizers lies a layer of liquid crystal a few micrometres thick. Its long molecules line up along fine grooves in the glass on each side, and the two sets of grooves are at a right angle. So the molecules twist by $90^\circ$ from one side of the layer to the other.
 
 Light that passes the first polarizer is linear along the molecules on that side. As it crosses the layer, its direction of polarization follows the twist and turns by $90^\circ$. So it leaves along the axis of the second polarizer, and the pixel is bright. A voltage of a few volts across the layer turns the molecules along the field, the twist goes, and the second polarizer stops the light. Lower voltages give the shades of grey. Schadt and Helfrich described this twisted nematic cell in 1971 [@schadt1971]. The last element of the pixel is a polarizer, so the light that reaches you is linear.
 

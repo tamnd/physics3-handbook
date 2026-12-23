@@ -153,7 +153,7 @@ Each image of the lower plate is linear. Split it into the o wave and the e wave
 :::
 
 ::: solution exr:pol-split-angle
-(a) $\tan(\theta + \rho) = (1.54421/1.55331)^2 = 0.98834$, so $\theta + \rho = 44.66^\circ$ and $\rho = -0.34^\circ$. The split is $10 \times \tan 0.34^\circ = \qty{0.059}{mm}$.
+(a) $\tan(\theta + \rho) = (1.54421/1.55331)^2 = 0.98832$, so $\theta + \rho = 44.66^\circ$ and $\rho = -0.34^\circ$. The split is $10 \times \tan 0.34^\circ = \qty{0.059}{mm}$.
 
 (b) In quartz $n_\mathrm{e} > n_\mathrm{o}$, so the e wavelet is an ellipse inside the o circle, flattened at a right angle to the optic axis. The point of contact then lies closer to the axis than the wave vector. In calcite the ellipse lies outside the circle, and the point lies further from the axis.
 
