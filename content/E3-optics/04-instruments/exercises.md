@@ -59,7 +59,7 @@ The glass bead of @exr:lns-bead is \qty{1.0}{mm} across with $n = 1.52$. Both of
 ## The telescope
 
 ::: exercise exr:opi-reversed {level=1 kind=context}
-A telescope has $f_\mathrm{o} = \qty{900}{mm}$ and $f_\mathrm{e} = \qty{10}{mm}$ (@fig:opi-predict). (a) Find its angular magnification. (b) You turn it round and look in through the objective. Which lens now does the work of the objective? Find the new angular magnification. (c) Is the image upright, and does a far house show more detail than to the eye?
+A telescope has $f_\mathrm{o} = \qty{900}{mm}$ and $f_\mathrm{e} = \qty{10}{mm}$ (@fig:opi-predict). (a) Find its angular magnification. (b) You turn it round and look in through the objective. Which lens now does the work of the objective? Find the new angular magnification. (c) Is the image upright? Does a far house show more detail than it does to the eye?
 :::
 
 ::: exercise exr:opi-telescope-matrix {level=3 kind=derivation}

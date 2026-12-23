@@ -21,7 +21,7 @@ $$ \mathsf{M} = \mathsf{L}(f_\mathrm{e})\,\mathsf{T}(f_\mathrm{o} + f_\mathrm{e}
 The entry $M_{21} = 0$ means that the system has no focal length. Parallel rays go in and parallel rays come out, so the system is afocal. The entry $M_{22} = -f_\mathrm{o}/f_\mathrm{e}$ turns each angle into the new angle, as @eq:opi-telescope says.
 
 ::: example ex:opi-telescope (A telescope of 900 mm and 10 mm)
-A small refractor has an objective of focal length \qty{900}{mm}. Find its angular magnification with an eyepiece of \qty{10}{mm}, given that near opposition Jupiter covers $47''$, or 47 arcseconds. How large does it look in the telescope, and how long is the tube?
+A small refractor has an objective of focal length \qty{900}{mm}. Find its angular magnification with an eyepiece of \qty{10}{mm}. Near opposition Jupiter covers $47''$, or 47 arcseconds. How large does it look in the telescope, and how long is the tube?
 
 *Estimate.* $900/10 \approx 100$, so Jupiter grows to about $4700''$, or about $80'$, more than the full Moon.
 
