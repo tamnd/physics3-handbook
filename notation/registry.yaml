@@ -28,6 +28,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat flux density, the heat flow rate per unit area
+      # T1 chapter 9, Fridges and heat pumps
+      - scope: T1/09-fridges-and-heat-pumps
+        meaning: the heat for each kilogram of a steady flow
   - latex: 'Q'
     meaning: electric charge
     concept: electric-charge
@@ -754,6 +757,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the wheelbase, the distance between the two contacts
+      # T1 chapter 9, Fridges and heat pumps
+      - scope: T1/09-fridges-and-heat-pumps
+        meaning: the work for each kilogram of a steady flow
   - latex: 't'
     meaning: time
     volume: E1
@@ -1752,6 +1758,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the distance of a point that is not in focus'
+      # T1 chapter 9, Fridges and heat pumps
+      - scope: T1/09-fridges-and-heat-pumps
+        meaning: the specific entropy, the entropy of one kilogram
   - latex: 'R_\mathrm{c}'
     macro: 'R_\mathrm{c}'
     meaning: the critical resistance 2\sqrt{L/C}
@@ -2916,6 +2925,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the constant of Meeh''s formula'
+      # T1 chapter 9, Fridges and heat pumps
+      - scope: T1/09-fridges-and-heat-pumps
+        meaning: the coefficient of performance
   - latex: 'm_\mathrm{d}'
     macro: 'm_\mathrm{d}'
     meaning: the mass of a tuned mass damper
@@ -3222,6 +3234,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat transfer coefficient
+      # T1 chapter 9, Fridges and heat pumps
+      - scope: T1/09-fridges-and-heat-pumps
+        meaning: the specific enthalpy, the enthalpy of one kilogram
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -4132,6 +4147,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the thickness of an absorber'
+      # T1 chapter 9, Fridges and heat pumps
+      - scope: T1/09-fridges-and-heat-pumps
+        meaning: the vapour fraction, the share of the mass of a mixture that is vapour
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -6604,6 +6622,17 @@ symbols:
     macro: 'W_\mathrm{in}'
     meaning: the work into a fridge in one cycle
     concept: second-law-of-thermodynamics
+    volume: T1
+  # T1 Thermal Physics, chapter 9
+  - latex: 'K_\mathrm{fr}'
+    macro: 'K_\mathrm{fr}'
+    meaning: the coefficient of performance of a fridge, the heat from the cold body for each joule of work
+    concept: coefficient-of-performance
+    volume: T1
+  - latex: 'K_\mathrm{hp}'
+    macro: 'K_\mathrm{hp}'
+    meaning: the coefficient of performance of a heat pump, the heat to the warm body for each joule of work
+    concept: coefficient-of-performance
     volume: T1
   # A1 Astronomy, chapter 7
   - latex: 'F_\oplus'

@@ -473,21 +473,33 @@
 - id: refrigerator
   term:
     en: refrigerator
+    vi: tủ lạnh
   forms:
     en: [refrigerators, fridge]
-  home: T1/09-fridges-and-heat-pumps
+    vi: [máy làm lạnh]
+  home: T1/09-fridges-and-heat-pumps/01-frg-backward
   prerequisites: [heat-engine]
 - id: heat-pump
   term:
     en: heat pump
+    vi: bơm nhiệt
   forms:
     en: [heat pumps]
-  home: T1/09-fridges-and-heat-pumps
+  home: T1/09-fridges-and-heat-pumps/01-frg-backward
   prerequisites: [refrigerator]
+- id: coefficient-of-performance
+  term:
+    en: coefficient of performance
+    vi: hệ số hiệu năng
+  forms:
+    en: [coefficients of performance]
+  home: T1/09-fridges-and-heat-pumps/01-frg-backward
+  prerequisites: [refrigerator, heat, work]
 - id: vapour-compression-cycle
   term:
     en: vapour-compression cycle
-  home: T1/09-fridges-and-heat-pumps
+    vi: chu trình nén hơi
+  home: T1/09-fridges-and-heat-pumps/03-frg-vapour-compression
   prerequisites: [refrigerator, latent-heat]
 # Chapter 10, 10-free-energies
 - id: available-work
