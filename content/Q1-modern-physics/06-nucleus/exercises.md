@@ -7,7 +7,7 @@ Level 1 exercises use one idea of a section, and level 2 exercises join two or t
 ## Thomson's atom and what it predicts
 
 ::: exercise exr:rth-thick-thomson (A thicker foil of Thomson atoms) {level=1 kind=computation}
-Alpha particles of $\qty{7.7}{MeV}$ cross a gold foil $\qty{1.0}{\micro m}$ thick made of Thomson atoms. Use $R = \qty{0.1593}{nm}$ and $\theta_\mathrm{max} = 0.00531°$ from @sec:rth-thomson-atom. Find the number of atoms that a particle crosses, the width $\theta_0$, the most likely angle and the share turned through more than $1°$.
+Alpha particles of $\qty{7.7}{MeV}$ cross a gold foil $\qty{1.0}{\micro m}$ thick made of Thomson atoms. Use $R = \qty{0.1593}{nm}$ and $\theta_\mathrm{max} = 0.00531°$ from @sec:rth-thomson-atom. Find the number of atoms crossed, the width $\theta_0$, the most likely angle and the share turned through more than $1°$.
 :::
 
 ::: exercise exr:rth-heavy-light (A heavy body hits a light one) {level=2 kind=derivation}
@@ -62,4 +62,44 @@ A beam of $10^5$ alpha particles of $\qty{7.7}{MeV}$ per second falls on a gold 
 
 ::: exercise exr:rth-single (When is one push enough?) {level=3 kind=derivation}
 @eq:rth-rutherford assumes that each particle is turned by at most one nucleus. For alpha particles of $\qty{7.7}{MeV}$ on Rutherford's gold foil of $\qty{0.4}{\micro m}$, find the angles at which $nt\sigma(>\theta)$ is 1, 0.1 and 0.01. Above which angle would you trust the formula to a few percent? Then explain why the total cross section of a screened atom is about $\pi R^2$.
+:::
+
+## The 1913 data
+
+::: exercise exr:rth-z-precision (How well does one count give the charge?) {level=1 kind=computation}
+In @ex:rth-gm-charge the charge $Z$ follows from one count, the number of particles in the beam, the thickness of the foil and the energy. (a) Show that $Z$ is in proportion to the energy and to the square root of the count divided by the beam. (b) The beam is known to 10 percent and all else exactly. Find the uncertainty of $Z$ in percent. (c) The beam and the thickness are each known to 10 percent, and their errors are independent. Find the uncertainty of $Z$ again.
+:::
+
+## The size of the nucleus
+
+::: exercise exr:rth-radii (Three radii against the law) {level=1 kind=data}
+Angeli and Marinova give the charge radii $r_\mathrm{rms} = \qty{2.6991}{fm}$ for oxygen 16, $\qty{3.4776}{fm}$ for calcium 40 and $\qty{5.5012}{fm}$ for lead 208 [@angeli2013]. Find $R$ for each from @eq:rth-equivalent-radius, and compare it with @eq:rth-radius-law with $r_0 = \qty{1.2248}{fm}$. Which of the three lies farthest from the law, and on which side?
+:::
+
+::: exercise exr:rth-departure-scaling (Where gold and silver should depart) {level=2 kind=computation}
+On lead at $60°$, alpha particles depart from @eq:rth-rutherford at $r_\mathrm{min} = \qty{12.88}{fm}$. Assume that the departure begins when $r_\mathrm{min} = r_1\left(A^{1/3} + 4^{1/3}\right)$. This is the sum of the radii of the nucleus and of the alpha particle, scaled by one constant $r_1$. (a) Find $r_1$ from lead 208. (b) Predict the energy at which the departure begins at $60°$ for gold 197 and for silver 108. (c) Why is $r_1$ larger than $r_0$?
+:::
+
+## Protons, neutrons and binding
+
+::: exercise exr:rth-neutron-recoil (Chadwick's two recoils) {level=2 kind=computation}
+Chadwick found protons with speeds up to about $\qty{3.2e7}{m/s}$ [@chadwick1932]. (a) Find their largest kinetic energy with $mv^2/2$, and check that this is good to 1 percent. (b) Assume that a neutron of $\qty{1.008665}{u}$ hit these protons head on. What is the least energy the neutron had? (c) Find the largest energy that the same neutron can give a nitrogen 14 nucleus of $\qty{13.9992}{u}$. Compare it with the $\qty{0.4}{MeV}$ that a gamma ray of $\qty{52}{MeV}$ could give.
+:::
+
+::: exercise exr:rth-deuteron-helium (A loose nucleus and a tight one) {level=2 kind=computation}
+AME2020 gives $m(^{2}\mathrm{H}) = \qty{2.014101777844}{u}$ and $m(^{3}\mathrm{He}) = \qty{3.01602932197}{u}$ [@wang2021]. Take the other masses from @ex:rth-helium-binding. (a) Find the binding energy of hydrogen 2 and its share per nucleon. (b) Find the energy needed to take one neutron out of helium 4, leaving helium 3. Compare it with $B/A$ of helium 4.
+:::
+
+::: exercise exr:rth-fission-estimate (The energy of fission) {level=2 kind=computation}
+A nucleus of uranium 238, with $B/A = \qty{7.5701}{MeV}$, splits into two nuclei of palladium 119, each with $B/A = \qty{8.3690}{MeV}$ [@wang2021]. (a) Check that the protons and the neutrons add up. (b) Find the energy set free. (c) Find this energy per kilogram of uranium, with the atomic mass $\qty{238.05}{u}$.
+:::
+
+## The marble lab
+
+::: exercise exr:rth-marble-square (A square that faces the marbles) {level=1 kind=computation}
+A square of side $S = \qty{10}{cm}$ faces the marbles of @lab:rth-hidden-shape, with $r = \qty{0.8}{cm}$ and $W = \qty{50}{cm}$. (a) Find the share of rolls that hit. (b) A marble whose centre line crosses the flat face goes straight back. What share of the hits does this?
+:::
+
+::: exercise exr:rth-marble-rolls (How many rolls?) {level=1 kind=computation}
+In the sample record of @lab:rth-hidden-shape, 200 rolls give $f = 0.230$ and $u_R = \qty{0.74}{cm}$ on a board of $W = \qty{50}{cm}$. How many rolls give $u_R = \qty{0.3}{cm}$ for the same hit share?
 :::

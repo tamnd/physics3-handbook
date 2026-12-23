@@ -1,20 +1,20 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/07-the-sun-as-a-star/notes.md
-source_hash: 19fe9da1
+source_hash: 38650835
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
 ## Lịch sử
 
-Năm 1838, Pouillet công bố các phép đo ánh sáng Mặt Trời bằng trực xạ kế. Dufresne kể lại cách ông đi từ các số đọc ở nhiều độ cao Mặt Trời ngược về ánh sáng phía trên không khí, và vì sao kết quả của ông thấp đi chừng 10 phần trăm [@dufresne2008].
+Năm 1838, Pouillet công bố các phép đo ánh sáng Mặt Trời bằng trực xạ kế. Dufresne kể lại cách ông đi từ các số đọc ở nhiều độ cao Mặt Trời ngược về ánh sáng phía trên không khí. Ông cũng giải thích vì sao kết quả thấp đi chừng 10 phần trăm [@dufresne2008].
 
 Helmholtz nêu ý tưởng Mặt Trời co lại trong một bài giảng phổ thông ở Königsberg năm 1854. Kragh lần theo thuyết này từ Helmholtz, qua Kelvin, đến lúc nó bị bỏ, kể cả thuyết sao băng có trước và những ý tưởng về phóng xạ, về thế giới hạ nguyên tử có sau [@kragh2016]. Bài viết năm 1862 của Kelvin về tuổi của nhiệt Mặt Trời đăng trên *Macmillan's Magazine*, viết cho bạn đọc phổ thông [@thomson1862sun].
 
 England, Molnar và Richter kể lại cuộc tranh luận về tuổi Trái Đất từ phía Kelvin lẫn phía Perry. Theo họ, phản bác năm 1895 của Perry đúng về mặt vật lí: nếu lòng Trái Đất nóng hơn và chảy được thì Trái Đất già hơn nhiều so với quả cầu rắn đang nguội [@england2007]. Ước tính của Darwin cho vùng Weald nằm ở Chương 9 trong lần in đầu của *Nguồn gốc các loài*, chương bàn về chỗ khuyết của hồ sơ địa chất [@darwin1859].
 
-Chỉ trong tám trang, bài báo năm 1956 của Patterson trình bày năm thiên thạch, chì ở đáy đại dương và tuổi tìm được [@patterson1956]; đến nay giá trị ấy vẫn đúng trong phạm vi 1 phần trăm. Dalrymple kể tuổi Trái Đất đã tăng dần ra sao từ Holmes đến Patterson, và vì sao Trái Đất cùng tuổi với thiên thạch [@dalrymple2001].
+Chỉ trong tám trang, bài báo năm 1956 của Patterson trình bày năm thiên thạch, chì ở đáy đại dương và tuổi tìm được [@patterson1956]. Đến nay giá trị ấy vẫn đúng trong phạm vi 1 phần trăm. Dalrymple kể tuổi Trái Đất đã tăng dần ra sao từ Holmes đến Patterson, và vì sao Trái Đất cùng tuổi với thiên thạch [@dalrymple2001].
 
 Khối lượng nguyên tử do Aston đo năm 1920 [@aston1920] và bài diễn văn của Eddington ở Cardiff [@eddington1920] ra đời chỉ cách nhau vài tháng. Đến năm 1939, Bethe mới tìm ra cụ thể các phản ứng mà Eddington chỉ đoán được [@bethe1939].
 
@@ -36,13 +36,13 @@ Neutrino của chu trình CNO là loại yếu nhất trong các loại chính. 
 
 Mô hình trong @fig:str-model là mô hình B16-GS98 của Vinyoles và cộng sự [@vinyoles2017]. Các tệp của nó được đọc từ những bản sao đi kèm hai chương trình, SolarAxionFlux [@hoof2021] và PEANUTS [@gonzalo2024]. Phổ của các neutrino lấy từ Bahcall [@bahcall1997], riêng phổ của bo-8 lấy từ Winter và cộng sự [@winter2006]. Bahcall chỉ ra rằng các thông lượng neutrino đo được phải cộng lại khớp với độ trưng của Mặt Trời [@bahcall2002]. Trước B16 là các mô hình của Bahcall và cộng sự [@bahcall2001; @bahcall2006].
 
-Đường đẳng thời chì đến nay vẫn là đồng hồ đo tuổi các vật rắn cổ nhất. Connelly và cộng sự định tuổi các bao thể màu trắng trong thiên thạch bằng phương pháp chì-chì, có hiệu chỉnh theo tỉ số $k$ giữa urani-238 và urani-235 đo riêng cho từng mẫu [@connelly2012]. Các hạt zircon ở Jack Hills, Tây Úc, được định tuổi bằng đồng hồ urani-chì nằm ngay trong mỗi hạt [@wilde2001].
+Đường đẳng thời chì đến nay vẫn là đồng hồ đo tuổi các vật rắn cổ nhất. Connelly và cộng sự định tuổi các bao thể màu trắng trong thiên thạch bằng phương pháp chì-chì. Họ hiệu chỉnh mỗi tuổi theo tỉ số $k$ giữa urani-238 và urani-235 đo riêng trong từng mẫu [@connelly2012]. Các hạt zircon ở Jack Hills, Tây Úc, được định tuổi bằng đồng hồ urani-chì nằm ngay trong mỗi hạt [@wilde2001].
 
-Năm 2015, SILSO hiệu chỉnh lại toàn bộ chuỗi số vết đen, sau khi phát hiện những bước nhảy ở những chỗ người quan sát chính thay đổi. Clette và cộng sự trình bày các hiệu chỉnh và thang mới [@clette2016]. Thiết bị HMI của SDO chụp ảnh toàn đĩa cứ 45 giây một lần [@scherrer2012], còn NOAA đánh số từng nhóm vết mới và lập danh sách các nhóm mỗi ngày [@swpc2026srs].
+Năm 2015, SILSO hiệu chỉnh lại toàn bộ chuỗi số vết đen, sau khi phát hiện những bước nhảy ở những chỗ người quan sát chính thay đổi. Clette và cộng sự trình bày các hiệu chỉnh và thang mới [@clette2016]. Thiết bị HMI của SDO chụp ảnh toàn đĩa cứ 45 giây một lần [@scherrer2012]. NOAA đánh số từng nhóm vết mới và lập danh sách các nhóm mỗi ngày [@swpc2026srs].
 
 ## Sách khác
 
-- Giáo trình miễn phí của OpenStax dành hai chương cho Mặt Trời như một ngôi sao: các lớp ngoài ở Chương 15, nguồn năng lượng ở Chương 16. Mục 16.1 lần lượt xét năng lượng nhiệt và năng lượng hấp dẫn giống như chương này [@fraknoi2022, Mục 16.1 và 16.2].
+- Giáo trình miễn phí của OpenStax trình bày các lớp ngoài của Mặt Trời ở Chương 15 và nguồn năng lượng ở Chương 16. Mục 16.1 lần lượt xét năng lượng nhiệt và năng lượng hấp dẫn giống như chương này [@fraknoi2022, Mục 16.1 và 16.2].
 - Carroll và Ostlie suy ra thời gian Kelvin-Helmholtz và năng lượng của quả cầu khí ở trình độ giáo trình năm hai [@carroll2007, Mục 10.3].
 - Bài viết của Dalrymple trình bày ngắn gọn về tuổi Trái Đất cho bạn đọc đã biết chút vật lí [@dalrymple2001].
 - Kragh kể lịch sử các ý tưởng về năng lượng Mặt Trời từ năm 1840 đến năm 1910, trước khi có vật lí hạt nhân [@kragh2016].
@@ -68,6 +68,6 @@ Năm 2015, SILSO hiệu chỉnh lại toàn bộ chuỗi số vết đen, sau kh
 
 ## Đi tiếp đến đâu
 
-Mục tiếp theo theo dõi phản ứng nhiệt hạch biến hiđrô thành heli trong lõi, chuỗi proton-proton và thời gian sống của Mặt Trời, còn @sec:str-energy-source đã cho mức $\qty{2.8e13}{J/kg}$ mà nguồn ấy phải đáp ứng. Mục sau nữa nhìn vào bên trong Mặt Trời qua sự cân bằng giữa áp suất và trọng lượng, và A2 chứng minh rằng quả cầu co lại bức xạ đi một nửa năng lượng nó giải phóng. Chương 8 dùng $L = 4\pi R^2\sigma T_\mathrm{eff}^4$ để vẽ các đường cùng bán kính trên biểu đồ Hertzsprung-Russell, còn thời gian Kelvin-Helmholtz trở lại ở Chương 9 với những ngôi sao co lại khi cạn hiđrô.
+@sec:str-fusion đáp ứng mức $\qty{2.8e13}{J/kg}$ mà @sec:str-energy-source đặt ra bằng phản ứng nhiệt hạch biến hiđrô thành heli trong lõi. Sau đó @sec:str-interior nhìn vào bên trong Mặt Trời qua sự cân bằng giữa áp suất và trọng lượng. A2 dựng cả ngôi sao từ sự cân bằng ấy, và chỉ ra rằng quả cầu co lại bức xạ đi một nửa năng lượng nó giải phóng. Chương 8 dùng $L = 4\pi R^2\sigma T_\mathrm{eff}^4$ để vẽ các đường cùng bán kính trên biểu đồ Hertzsprung-Russell. Thời gian Kelvin-Helmholtz trở lại ở Chương 9 với những ngôi sao co lại khi cạn hiđrô.
 
 Các sao lùn đỏ, chiếm phần lớn số sao ở gần Mặt Trời, @sec:str-misconceptions, nằm ở đầu dưới của dãy chính trong Chương 8.

@@ -1,0 +1,9 @@
+# The labels of figs/B1/b1-06-lab-fit.py in Vietnamese.
+'model': 'mô hình'
+'$\text{egg}$': '$\text{trứng}$'
+'$\text{mean}$': '$\text{trung bình}$'
+'$\text{model}$': '$\text{mô hình}$'
+'(a)~the core against the model': '(a)~lõi so với mô hình'
+'(b)~$D$ from each egg': '(b)~$D$ từ mỗi quả trứng'
+? 'Two graphs of simulated readings. (a) a over R, from 0.4 to 0.9, against D t over R squared, from 0.04 to 0.12: a falling model curve from about 0.81 to 0.51, and nine dots that lie close to it, a few above and a few below. (b) D in units of 10 to the minus 7 square metres per second, from 1.2 to 2.0, against the number of the egg, 1 to 9: nine dots between 1.34 and 1.83, a solid line at the mean 1.53 inside a shaded band from 1.48 to 1.58, and a dashed line at 1.5.'
+: 'Hai đồ thị của các số đọc mô phỏng. (a) a chia R, từ 0,4 tới 0,9, theo D t chia R bình phương, từ 0,04 tới 0,12: một đường cong mô hình đi xuống từ khoảng 0,81 tới 0,51, và chín chấm nằm gần nó, vài chấm ở trên và vài chấm ở dưới. (b) D theo đơn vị 10 mũ trừ 7 mét vuông trên giây, từ 1,2 tới 2,0, theo số thứ tự của quả trứng, từ 1 tới 9: chín chấm từ 1,34 tới 1,83, một đường liền ở giá trị trung bình 1,53 nằm trong một dải tô màu từ 1,48 tới 1,58, và một đường nét đứt ở 1,5.'

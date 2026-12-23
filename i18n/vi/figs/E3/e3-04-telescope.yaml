@@ -1,0 +1,5 @@
+# The labels of figs/E3/e3-04-telescope.py in Vietnamese.
+'objective': 'vật kính'
+'eyepiece': 'thị kính'
+'focal plane': 'mặt phẳng tiêu'
+'A refracting telescope, not to scale. A parallel beam from a far point comes down at the small angle theta to the axis. The objective brings it to a point in the focal plane, at the height f o theta below the axis. The rays spread to the eyepiece, which sends them out parallel again, going up at the larger angle theta prime. A beam along the axis, drawn thin, meets at the focal point. Both beams cross the axis at the exit pupil E behind the eyepiece.': 'Kính thiên văn khúc xạ, không theo tỉ lệ. Một chùm tia song song từ một điểm ở xa đi xuống, hợp với trục một góc nhỏ thêta. Vật kính hội tụ chùm tia tại một điểm trên mặt phẳng tiêu, cách trục một khoảng f o thêta về phía dưới. Các tia tỏa ra tới thị kính, thị kính lại cho chúng ra song song, đi lên với góc lớn hơn thêta phẩy. Một chùm tia dọc theo trục, vẽ bằng nét mảnh, hội tụ tại tiêu điểm. Cả hai chùm đều cắt trục tại đồng tử ra E ở sau thị kính.'

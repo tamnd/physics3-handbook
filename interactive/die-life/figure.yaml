@@ -1,0 +1,162 @@
+# A1, chapter 9, fig:die-track-sun. The life of a star on the HR diagram, in the MIST v1.2 tracks of
+# data/A1/mist-tracks ([Fe/H] = 0, v/vcrit = 0.4), as the still program figs/A1/a1-09-track-sun.py, for five masses
+# at birth: 1, 2, 5, 15 and 25 M_sun. The reader chooses the star and moves through its life, from the zero-age main
+# sequence to the end of the track: the start of the white dwarf for 1, 2 and 5 M_sun, the ignition of carbon in the
+# core for 15 and 25 M_sun, a few thousand years or less before the core collapses (sec:die-massive-stars). The
+# slider runs in stages, not in age, since the late stages are short: each stretch between two primary EEPs of MIST
+# has a fixed share of it (figure.js gives the shares). The tracks in figure.js are cut from the CSV files to 190 or
+# 130 rows that keep the primary EEPs and the events of events.csv exactly; between rows the model is linear in the
+# slider. At the start values, 1 M_sun at 4.57e9 yr, the slider value 15, the star is the Sun today in this model:
+# L = 1.106 L_sun, T_eff = 5848 K, R = 1.025 R_sun (MIST, linear in age between EEP 354 and 355; the row of EEP 355,
+# at 4.582e9 yr, has L = 1.108 and T_eff = 5849 K).
+inputs:
+  - key: star
+    label:
+      en: "Star, by its mass at birth: 1, 2, 3, 4, 5 are 1, 2, 5, 15, 25 <var>M</var><sub>⊙</sub>"
+      vi: "Sao, theo khối lượng lúc sinh: 1, 2, 3, 4, 5 là 1, 2, 5, 15, 25 <var>M</var><sub>⊙</sub>"
+    min: 1
+    max: 5
+    step: 1
+    start: 1
+  - key: p
+    label:
+      en: "Stage of life, from the start of the main sequence (0) to the end of the track (100); not in time"
+      vi: "Giai đoạn của đời sao, từ đầu dãy chính (0) đến cuối đường tiến hóa (100); không theo thời gian"
+    min: 0
+    max: 100
+    step: 0.05
+    start: 15
+readout:
+  - key: m0
+    label:
+      en: "Mass at birth"
+      vi: "Khối lượng lúc sinh"
+    unit: "<var>M</var><sub>⊙</sub>"
+    digits: 0
+  - key: age
+    label:
+      en: "Age"
+      vi: "Tuổi"
+    unit:
+      en: "million years"
+      vi: "triệu năm"
+    digits: 2
+  - key: mass
+    label:
+      en: "Mass now"
+      vi: "Khối lượng hiện tại"
+    unit: "<var>M</var><sub>⊙</sub>"
+    digits: 3
+  - key: L
+    label:
+      en: "Luminosity, <var>L</var>"
+      vi: "Độ trưng, <var>L</var>"
+    unit: "<var>L</var><sub>⊙</sub>"
+    digits: 2
+  - key: T
+    label:
+      en: "Effective temperature, <var>T</var><sub>eff</sub>"
+      vi: "Nhiệt độ hiệu dụng, <var>T</var><sub>eff</sub>"
+    unit: "K"
+    digits: 0
+  - key: R
+    label:
+      en: "Radius, <var>R</var>"
+      vi: "Bán kính, <var>R</var>"
+    unit: "<var>R</var><sub>⊙</sub>"
+    digits: 3
+say:
+  ms:
+    en: "Main sequence, age {age_en}. Hydrogen burns to helium in the core, and the star changes only slowly: this stage lasts {seg_en}, most of the life of the star."
+    vi: "Dãy chính, tuổi {age_vi}. Hiđrô cháy thành heli trong lõi, và sao chỉ đổi rất chậm: giai đoạn này kéo dài {seg_vi}, phần lớn cuộc đời của sao."
+  rgb:
+    en: "Red giant branch, age {age_en}. The core has run out of hydrogen and shrinks; hydrogen burns in a shell around it, and the envelope swells and cools. From the end of the main sequence to the tip of the branch takes {seg_en}."
+    vi: "Nhánh khổng lồ đỏ, tuổi {age_vi}. Lõi đã hết hiđrô và co lại; hiđrô cháy trong một lớp vỏ bao quanh lõi, còn lớp bao phồng to và nguội đi. Từ cuối dãy chính đến đỉnh nhánh mất {seg_vi}."
+  cross:
+    en: "Age {age_en}. The core has run out of hydrogen; hydrogen burns in a shell around it, and the star swells and moves fast to the right, towards the cool side. This stretch takes only {seg_en}, so few stars are seen in it."
+    vi: "Tuổi {age_vi}. Lõi đã hết hiđrô; hiđrô cháy trong một lớp vỏ bao quanh lõi, và sao phồng to, dịch nhanh sang phải, về phía lạnh. Chặng này chỉ mất {seg_vi}, nên ta ít nhìn thấy sao ở chặng này."
+  flash:
+    en: "Helium flash, age {age_en}. At the tip of the red giant branch helium ignites all at once in the dense core; then the star shrinks from 173 to about 11 solar radii in {seg_en}. MIST does not follow the flash itself, so this part is dashed."
+    vi: "Chớp heli, tuổi {age_vi}. Ở đỉnh nhánh khổng lồ đỏ, heli bùng cháy cùng lúc trong lõi đặc; sau đó sao co lại từ 173 còn khoảng 11 lần bán kính Mặt Trời trong {seg_vi}. MIST không tính chính chớp heli, nên đoạn này vẽ nét đứt."
+  ignite:
+    en: "Age {age_en}. In this model helium ignites in the core without a flash, and the star shrinks and heats a little; this takes {seg_en}."
+    vi: "Tuổi {age_vi}. Trong mô hình này heli bắt đầu cháy trong lõi mà không có chớp heli, và sao co lại, nóng lên một chút; việc này mất {seg_vi}."
+  ignite-hot:
+    en: "Age {age_en}. Helium ignites in the hot core, without a flash, while the star is still crossing the diagram; this takes {seg_en}."
+    vi: "Tuổi {age_vi}. Heli bắt đầu cháy trong lõi nóng, không có chớp heli, khi sao còn đang băng ngang biểu đồ; việc này mất {seg_vi}."
+  cheb:
+    en: "Age {age_en}. Helium burns to carbon and oxygen in the core, and hydrogen in a shell around it; the star is smaller and steady for {seg_en}."
+    vi: "Tuổi {age_vi}. Heli cháy thành cacbon và ôxi trong lõi, hiđrô cháy trong một lớp vỏ bao quanh; sao nhỏ lại và ổn định trong {seg_vi}."
+  cheb-massive:
+    en: "Age {age_en}. Helium burns to carbon and oxygen in the core for {seg_en}, about a tenth of the main sequence, and hydrogen in a shell. The star swells into a red supergiant and loses mass in its wind: {mass_en} solar masses are left."
+    vi: "Tuổi {age_vi}. Heli cháy thành cacbon và ôxi trong lõi trong {seg_vi}, cỡ một phần mười thời gian ở dãy chính, còn hiđrô cháy trong một lớp vỏ. Sao phồng thành sao siêu khổng lồ đỏ và mất khối lượng theo gió sao: nay còn {mass_vi} lần khối lượng Mặt Trời."
+  eagb:
+    en: "Early asymptotic giant branch, age {age_en}. The core of carbon and oxygen has run out of helium; helium and hydrogen burn in two shells around it, and the star swells again, up and to the right, for {seg_en}."
+    vi: "Đầu nhánh khổng lồ tiệm cận, tuổi {age_vi}. Lõi cacbon và ôxi đã hết heli; heli và hiđrô cháy trong hai lớp vỏ bao quanh lõi, và sao lại phồng to, đi lên và sang phải, trong {seg_vi}."
+  tpagb:
+    en: "Thermal pulses, age {age_en}. The helium shell burns in short bursts, and a slow, strong wind blows the envelope away: {mass_en} solar masses are left. This stage lasts {seg_en}."
+    vi: "Xung nhiệt, tuổi {age_vi}. Lớp vỏ heli cháy thành từng đợt ngắn, và một luồng gió chậm mà mạnh thổi bay lớp bao: nay còn {mass_vi} lần khối lượng Mặt Trời. Giai đoạn này kéo dài {seg_vi}."
+  post:
+    en: "Leaving the AGB, age {age_en}. The envelope is almost gone; the star shrinks and heats up fast, first at nearly the same luminosity, then it fades. The gas it has shed can glow as a planetary nebula. This takes {seg_en}."
+    vi: "Rời nhánh khổng lồ tiệm cận, tuổi {age_vi}. Lớp bao gần như đã hết; sao co lại và nóng lên rất nhanh, lúc đầu với độ trưng gần như không đổi, rồi mờ dần. Khí nó đã thổi ra có thể phát sáng thành một tinh vân hành tinh. Việc này mất {seg_vi}."
+  core:
+    en: "Age {age_en}. The core has run out of helium; the core of carbon and oxygen shrinks and heats, while helium and hydrogen burn in shells around it, for {seg_en}."
+    vi: "Tuổi {age_vi}. Lõi đã hết heli; lõi cacbon và ôxi co lại và nóng lên, còn heli và hiđrô cháy trong các lớp vỏ bao quanh, trong {seg_vi}."
+  wd:
+    en: "White dwarf, age {age_en}: the bare core of carbon and oxygen, {mass_en} solar masses in a ball of about {Re_en} times the radius of the Earth. Of its {m0} M⊙ at birth the star has lost {lost_en} M⊙; from here on it only cools."
+    vi: "Sao lùn trắng, tuổi {age_vi}: lõi cacbon và ôxi trơ trọi, {mass_vi} lần khối lượng Mặt Trời trong một quả cầu có bán kính chừng {Re_vi} lần bán kính Trái Đất. Sao sinh ra với {m0} lần khối lượng Mặt Trời đã mất {lost_vi}; từ đây nó chỉ nguội dần."
+  c-burn:
+    en: "Carbon ignites in the core, age {age_en}: the end of this track. The star, born with {m0} solar masses, has kept {mass_en}. Carbon, neon, oxygen and silicon now burn in turn, and the core collapses within a few thousand years or less."
+    vi: "Cacbon bắt đầu cháy trong lõi, tuổi {age_vi}: hết đường tiến hóa này. Sao sinh ra với {m0} lần khối lượng Mặt Trời nay còn {mass_vi}. Cacbon, neon, ôxi rồi silic lần lượt cháy, và lõi sụp đổ trong vòng vài nghìn năm hoặc ít hơn."
+checks:
+  # The start values: 1 M_sun at 4.57e9 yr, the Sun today in MIST (linear in age between EEP 354 and 355).
+  - in: {}
+    out: {m0: 1, age: 4570, mass: 0.9998393, L: 1.1063689528184193, T: 5848.29134787247, R: 1.024634465276789, age_en: "4.57 billion years", age_vi: "4,57 tỉ năm", say: ms}
+  # The zero-age main sequence of the Sun, EEP 202.
+  - in: {p: 0}
+    out: {age: 41.87347233, mass: 0.9999974, L: 0.7460903107935026, T: 5707.054238485662, R: 0.8835852145400633, say: ms}
+  # 1 M_sun, the end of the main sequence (EEP 454): the main sequence lasts 9.88e9 yr.
+  - in: {p: 30}
+    out: {age: 9919.423943, mass: 0.9994383, L: 2.282765498283709, T: 5683.986005715824, R: 1.5581264499835712, say: rgb}
+  # 1 M_sun, the tip of the red giant branch (EEP 605, events.csv): L 2387, T_eff 3070 K, R 172.7, mass 0.954.
+  - in: {p: 50}
+    out: {age: 11336.17629, mass: 0.9536023, L: 2386.838310654054, T: 3070.280116003666, R: 172.67640564571872, say: flash, seg_en: "1.74 million years"}
+  # 1 M_sun, helium burning starts in the core (ZACHeB, EEP 631).
+  - in: {p: 54}
+    out: {age: 11337.91245, mass: 0.9534597, L: 47.142650912274995, T: 4609.714198075852, R: 10.765519699720466, say: cheb, seg_en: "109.7 million years"}
+  # 1 M_sun, helium burning ends in the core (TACHeB, EEP 707).
+  - in: {p: 68}
+    out: {age: 11447.58072, mass: 0.9510415, L: 102.07937445085777, T: 4322.490027719443, R: 18.01685569075185, say: eagb}
+  # 1 M_sun, the largest radius on the AGB (EEP 1338, events.csv): R 352.3, L 5657, mass 0.738.
+  - in: {p: 86.8186}
+    out: {age: 11462.83304, mass: 0.7377938, L: 5656.528765345711, T: 2666.9691988542054, R: 352.30272306434443, say: tpagb}
+  # 1 M_sun, the end: the white dwarf starts (EEP 1710), mass 0.540, T_eff 47 623 K, L 1.585; 0.460 M_sun lost.
+  - in: {p: 100}
+    out: {age: 11465.47148, mass: 0.5398318, L: 1.5847333589280868, T: 47622.58876846577, R: 0.018493878495755175, lost_en: "0.460", lost_vi: "0,460", Re_en: "2.0", say: wd}
+  # 2 M_sun, the tip of the red giant branch (EEP 605): helium ignites without a flash in this model.
+  - in: {star: 2, p: 50}
+    out: {m0: 2, age: 1145.352347, mass: 1.994327, L: 670.4324088185525, T: 3892.100088736718, R: 56.948986564777506, say: ignite}
+  # 2 M_sun, the white dwarf starts: 0.589 M_sun.
+  - in: {star: 2, p: 100}
+    out: {age: 1354.395153, mass: 0.5890936, L: 4.923260320783343, T: 63426.09884097427, R: 0.01837667776306773, say: wd}
+  # 5 M_sun, the end of the main sequence (EEP 454), then the crossing.
+  - in: {star: 3, p: 30}
+    out: {m0: 5, age: 102.4553272, mass: 4.996828, L: 1322.2665149170346, T: 13315.485315796655, R: 6.833164878368853, say: cross}
+  # 5 M_sun, the white dwarf starts: 0.898 M_sun at 169 500 K.
+  - in: {star: 3, p: 100}
+    out: {age: 118.6461583, mass: 0.8979444, L: 143.80500449434695, T: 169503.23843179306, R: 0.013906216933898739, say: wd}
+  # 15 M_sun, the end of the main sequence (EEP 454) and the ignition of helium (EEP 605), still hot.
+  - in: {star: 4, p: 40}
+    out: {m0: 15, age: 12.75390229, mass: 14.5554, L: 49904.18874707522, T: 25568.014268701292, R: 11.385523394413827, say: cross}
+  - in: {star: 4, p: 52}
+    out: {age: 12.76798949, mass: 14.55155, L: 53625.95013339997, T: 19393.62528006878, R: 20.513794472027666, say: ignite-hot}
+  # 15 M_sun, the end of the track: carbon ignites in the core (EEP 808, C_burn_start), a red supergiant of
+  # 11.55 M_sun, 101 000 L_sun and 974 R_sun at 14.17 Myr.
+  - in: {star: 4, p: 100}
+    out: {age: 14.17250042, mass: 11.55129, L: 101494.14748489289, T: 3301.6573526008215, R: 973.7175552163537, say: c-burn, stage_en: "carbon ignites"}
+  # 25 M_sun, the end of helium burning in the core (EEP 707), then the shrinking core.
+  - in: {star: 5, p: 88}
+    out: {m0: 25, age: 7.923537204, mass: 14.26968, L: 210097.07202904264, T: 3906.9513198430936, R: 1000.485963496641, say: core}
+  # 25 M_sun, the end of the track: carbon ignites in the core (EEP 808), 14.07 M_sun, 256 000 L_sun, 917 R_sun.
+  - in: {star: 5, p: 100}
+    out: {age: 7.933697293, mass: 14.07453, L: 256316.7572308185, T: 4288.555155987499, R: 917.1555532538559, say: c-burn}

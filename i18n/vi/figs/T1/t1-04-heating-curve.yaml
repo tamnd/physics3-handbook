@@ -1,0 +1,5 @@
+# The labels of figs/T1/t1-04-heating-curve.py in Vietnamese.
+'melting': 'nóng chảy'
+'water warms': 'nước ấm lên'
+'boiling': 'sôi'
+'A graph of the temperature in degrees Celsius, from minus 20 to 110, against the time in seconds, from 0 to 1600, for one kilogram of ice on a heater of 2 kilowatts. The line climbs from minus 20 to 0 degrees in 21 seconds. It stays flat at 0 degrees while the ice melts, up to 188 seconds. It climbs again to 100 degrees at 397 seconds. Then it stays flat at 100 degrees while the water boils, up to 1525 seconds. The flat part at 100 degrees is almost seven times as long as the flat part at 0 degrees.': 'Đồ thị nhiệt độ tính bằng độ Celsius, từ âm 20 đến 110, theo thời gian tính bằng giây, từ 0 đến 1600, của 1 kilôgam nước đá trên bếp 2 kilôoát. Đường đồ thị tăng từ âm 20 lên 0 độ trong 21 giây. Nó nằm ngang ở 0 độ trong khi nước đá tan, tới giây thứ 188. Nó lại tăng lên 100 độ ở giây thứ 397. Rồi nó nằm ngang ở 100 độ trong khi nước sôi, tới giây thứ 1525. Đoạn nằm ngang ở 100 độ dài gần gấp bảy lần đoạn nằm ngang ở 0 độ.'

@@ -1,0 +1,110 @@
+# F1, chapter 1, fig:fer-tuner-tree. The tree of ex:fer-tuners, as figs/F1/f1-01-tuner-tree.py. The reader sets the
+# two bounds of each guessed factor. Each factor is the geometric mean of its bounds (eq:fer-geomean); the root is
+# N = P h q t / k, with the factor of uncertainty from the four spreads (eq:fer-spread-sum). The readout names the
+# factor with the largest spread and its share of the variance (ex:fer-tuner-spread). At the start values, the
+# bounds of the text, the graph is the still picture.
+inputs:
+  - key: h1
+    label:
+      en: "People per home, one bound"
+      vi: "Số người mỗi hộ, một cận"
+    min: 1
+    max: 6
+    step: 0.5
+    start: 2
+  - key: h2
+    label:
+      en: "People per home, other bound"
+      vi: "Số người mỗi hộ, cận kia"
+    min: 1
+    max: 6
+    step: 0.5
+    start: 3
+  - key: q1
+    label:
+      en: "Homes per piano, one bound"
+      vi: "Số hộ cho mỗi đàn piano, một cận"
+    min: 2
+    max: 60
+    step: 1
+    start: 10
+  - key: q2
+    label:
+      en: "Homes per piano, other bound"
+      vi: "Số hộ cho mỗi đàn piano, cận kia"
+    min: 2
+    max: 60
+    step: 1
+    start: 30
+  - key: t1
+    label:
+      en: "Tunings of a piano a year, one bound"
+      vi: "Số lần lên dây một đàn mỗi năm, một cận"
+    min: 0.05
+    max: 2
+    step: 0.05
+    start: 0.25
+  - key: t2
+    label:
+      en: "Tunings of a piano a year, other bound"
+      vi: "Số lần lên dây một đàn mỗi năm, cận kia"
+    min: 0.05
+    max: 2
+    step: 0.05
+    start: 1
+  - key: k1
+    label:
+      en: "Tunings of one tuner a year, one bound"
+      vi: "Số lần lên dây một thợ làm mỗi năm, một cận"
+    min: 100
+    max: 2000
+    step: 50
+    start: 500
+  - key: k2
+    label:
+      en: "Tunings of one tuner a year, other bound"
+      vi: "Số lần lên dây một thợ làm mỗi năm, cận kia"
+    min: 100
+    max: 2000
+    step: 50
+    start: 1000
+readout:
+  - key: N
+    label:
+      en: "piano tuners, <var>N</var>"
+      vi: "số thợ lên dây đàn, <var>N</var>"
+    unit: ""
+    digits: 0
+  - key: F
+    label:
+      en: "factor of uncertainty"
+      vi: "hệ số bất định"
+    unit: ""
+    digits: 2
+say:
+  h:
+    en: "The homes per person have the largest spread: {share} % of the variance of ln N."
+    vi: "Số hộ trên mỗi người có độ trải lớn nhất: {share} % phương sai của ln N."
+  q:
+    en: "The pianos per home have the largest spread: {share} % of the variance of ln N."
+    vi: "Số đàn piano trên mỗi hộ có độ trải lớn nhất: {share} % phương sai của ln N."
+  t:
+    en: "The tunings of a piano have the largest spread: {share} % of the variance of ln N. Improve that guess first."
+    vi: "Số lần lên dây một đàn có độ trải lớn nhất: {share} % phương sai của ln N. Hãy cải thiện ước đoán đó trước."
+  k:
+    en: "The tunings of one tuner have the largest spread: {share} % of the variance of ln N."
+    vi: "Số lần lên dây của một thợ có độ trải lớn nhất: {share} % phương sai của ln N."
+  none:
+    en: "Each pair of bounds is one value, so the estimate has no spread."
+    vi: "Mỗi cặp cận chỉ là một giá trị, nên ước lượng không có độ trải."
+checks:
+  # The start values, ex:fer-tuners and ex:fer-tuner-spread: N = 156.8, about 157, with the factor 2.64; the tunings
+  # of a piano give 0.480 of the total variance 0.943 (ex:fer-tuner-spread)
+  - in: {}
+    out: {N: 156.83333333333334, F: 2.641349239114569, share: 50.927600043833074, say: t}
+  # Bounds in the other order give the same tree
+  - in: {h1: 3, h2: 2, t1: 1, t2: 0.25}
+    out: {N: 156.83333333333334, F: 2.641349239114569, say: t}
+  # Every pair of bounds one value: no spread
+  - in: {h1: 2, h2: 2, q1: 10, q2: 10, t1: 1, t2: 1, k1: 500, k2: 500}
+    out: {N: 941, F: 1, say: none}

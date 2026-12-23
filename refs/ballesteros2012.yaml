@@ -1,0 +1,13 @@
+key: ballesteros2012
+type: article
+authors: [F. J. Ballesteros]
+title: "New insights into black bodies"
+journal: Europhysics Letters
+volume: 97
+number: 3
+year: 2012
+pages: "34008"
+doi: 10.1209/0295-5075/97/34008
+url: "https://arxiv.org/abs/1201.1809"
+open: true
+note: "A formula for the temperature of a star from its colour B-V, found by treating the star as a black body seen through two narrow bands and then fitting the wavelengths of the bands to real stars: T = 4600 K [1/(0.92(B-V) + 1.7) + 1/(0.92(B-V) + 0.62)], equation (14). A1 Chapter 8 uses it in the section on colour and temperature."

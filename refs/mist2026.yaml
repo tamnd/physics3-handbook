@@ -1,0 +1,10 @@
+key: mist2026
+type: web
+authors: [MIST team]
+title: "MIST: MESA Isochrones and Stellar Tracks, packaged model grids and web interpolator (v1.2)"
+publisher: mist.science
+url: https://mist.science/model_grids.html
+year: 2026
+accessed: 2026-12-23
+open: true
+note: The download page of the MIST v1.2 EEP tracks ([Fe/H] = 0, v/vcrit = 0.4) and the web interpolator that gave the 25 solar mass track, fetched by data/A1/mist-tracks/fetch.py. No licence is stated for the model files; the site asks users to cite Dotter 2016 and Choi et al. 2016.

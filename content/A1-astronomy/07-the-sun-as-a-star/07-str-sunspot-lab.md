@@ -10,7 +10,7 @@ The five images of the lab, north up and west to the right [@sdo2026]. They show
 
 ## From the disk to the Sun
 
-An image shows the spot on a flat disk, but the spot sits on a sphere. Measure its place from the centre in radii of the disk: $X$ to the west, at the right of the image, and $Y$ to the north. Find the centre and the radius $R$ in pixels from the edges of the disk. If the spot lies at the pixel $(x, y)$, with $y$ counted downwards as in most photo editors, and the centre at $(x_0, y_0)$, then
+An image shows the spot on a flat disk, but the spot sits on a sphere. Measure its place from the centre in radii of the disk: $X$ to the west, at the right, and $Y$ to the north. Find the centre and the radius $R$ in pixels from the edges of the disk. If the spot lies at the pixel $(x, y)$, with $y$ counted downwards as in most photo editors, and the centre at $(x_0, y_0)$, then
 $$ X = \frac{x - x_0}{R} , \qquad Y = \frac{y_0 - y}{R} . $$ {#eq:str-lab-xy}
 
 Take the axis of the Sun to lie in the plane of the sky, with its north pole at the top of the image. SDO turns its images so that the north of the Sun is up. A circle of latitude then appears as a straight line across the disk, @fig:str-lab-coords. A spot at the latitude $\phi$ lies at the height $\sin\phi$ of the radius, so
@@ -39,7 +39,7 @@ $$ \frac{1}{T_\mathrm{sid}} = \frac{1}{T_\mathrm{syn}} + \frac{1}{T_\mathrm{yr}}
 
 *Kit.* A phone or a computer with a photo editor that shows the position of the pointer in pixels. The five images of HMI of 4 to 12 May 2024 from the data set `sdo-hmi`, or the same images on the website of SDO [@sdo2026]. A calculator or a spreadsheet that fits a straight line. For the live option, a long box or tube, a piece of foil, a pin, tape and a white card.
 
-*Set-up.* Open the first image at full size. Note its time, and check that north is up: on these images the spots of 13664 lie south of the equator, below the middle of the disk.
+*Set-up.* Open the first image at full size. Note its time, and check that north is up. On these images the spots of 13664 lie south of the equator, below the middle of the disk.
 
 *Steps.*
 

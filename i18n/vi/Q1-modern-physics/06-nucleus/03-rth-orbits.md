@@ -1,12 +1,12 @@
 ---
 title: Quỹ đạo hypebol trong trường Coulomb
 source: content/Q1-modern-physics/06-nucleus/03-rth-orbits.md
-source_hash: "78f3be97"
+source_hash: "ca1f9553"
 translator: agent
 reviewed_by: ""
 ---
 
-Ý tưởng của Rutherford biến bài toán tán xạ hạt alpha thành một bài toán cơ học. Một điện tích điểm chuyển động ngang qua một điện tích điểm cố định, và lực giảm theo nghịch đảo bình phương khoảng cách. Newton đã giải đúng bài toán này cho sao chổi đi ngang qua Mặt Trời, và M1 giải nó trong @sec:orbit-shape. Chỉ có một chỗ khác là dấu của lực: hạt nhân đẩy hạt alpha ra xa. Mục này tìm quỹ đạo, góc mà hạt bị lệch, và khoảng cách gần nhất mà hạt alpha tới được hạt nhân.
+Ý tưởng của Rutherford biến bài toán tán xạ hạt alpha thành một bài toán cơ học. Một điện tích điểm chuyển động ngang qua một điện tích điểm cố định, và lực giảm theo nghịch đảo bình phương khoảng cách. Newton đã giải đúng bài toán này cho sao chổi đi ngang qua Mặt Trời, và M1 giải nó trong @sec:orbit-shape. Chỉ có một chỗ khác là dấu của lực: hạt nhân đẩy hạt alpha ra xa. Ta sẽ tìm quỹ đạo, góc mà hạt bị lệch, và khoảng cách gần nhất mà hạt alpha tới được hạt nhân.
 
 ## Lực và các đại lượng bảo toàn
 
@@ -27,7 +27,7 @@ $$ {#eq:rth-closest}
 Đây là **khoảng cách tiến gần nhất**: khoảng cách nhỏ nhất mà hạt có động năng $K$ có thể tiến tới một điện tích điểm. Hạt có $b > 0$ còn giữ một phần năng lượng ở chuyển động theo phương ngang so với đường hướng vào hạt nhân, nên nó luôn ở xa hơn.
 
 ::: example ex:rth-closest (Hạt alpha tiến gần đến mức nào?)
-Tìm khoảng cách tiến gần nhất của hạt alpha $\qty{7.7}{MeV}$ tới hạt nhân vàng, $Z = 79$, và tới hạt nhân nhôm, $Z = 13$.
+Tìm khoảng cách tiến gần nhất của hạt alpha $\qty{7.7}{MeV}$ tới hạt nhân vàng, $Z = 79$. Rồi tìm khoảng cách ấy với hạt nhân nhôm, $Z = 13$.
 
 Với $e^2/(4\pi\varepsilon_0) = \qty{1.440}{MeV.fm}$ và $z = 2$, @eq:rth-closest cho $d = 2 \times 79 \times \qty{1.440}{MeV.fm}/\qty{7.7}{MeV} = \qty{29.55}{fm}$ với vàng. Với nhôm, nó cho $\qty{4.86}{fm}$, gần hơn sáu lần, vì điện tích nhỏ hơn sáu lần. Cả hai khoảng cách đều cỡ $10^{-4}$ kích thước nguyên tử, và lực ở những khoảng cách này rất lớn. Mục 6 cho thấy hạt nhân nhôm không nhỏ hơn $\qty{4.86}{fm}$ là bao, nên ở đó hạt alpha gần như chạm vào nó.
 :::
@@ -60,7 +60,7 @@ $$ {#eq:rth-eccentricity}
 Đây là @eq:eccentricity-energy của M1 áp dụng cho lực này, với năng lượng $K$ và $L^2 = 2mKb^2$.
 :::
 
-Hạt đi tới dọc theo đường thẳng ở góc $-\varphi_\infty$ và đi ra dọc theo đường thẳng ở góc $+\varphi_\infty$, @fig:rth-orbit-geometry. Nhìn từ hạt nhân, góc giữa hai đường là $2\varphi_\infty$. Trên đường thứ nhất hạt đi vào, trên đường thứ hai hạt đi ra. Nên hướng chuyển động của hạt đã quay một góc
+Hạt đi tới dọc theo đường thẳng ở góc $-\varphi_\infty$ và đi ra dọc theo đường thẳng ở góc $+\varphi_\infty$, @fig:rth-orbit-geometry. Nhìn từ hạt nhân, góc giữa hai đường là $2\varphi_\infty$. Trên đường thứ nhất hạt đi vào, trên đường thứ hai hạt đi ra. Vì vậy hướng chuyển động của hạt đã quay một góc
 
 $$
 \theta = \pi - 2\varphi_\infty.
@@ -108,7 +108,7 @@ Với $\cot 45° = 1$, @eq:rth-impact cho $b = d/2 = \qty{14.77}{fm}$, bằng m�
 
 ## Sự giật lùi của hạt nhân
 
-Thực ra hạt nhân không cố định. Nó nặng nhưng không nặng vô hạn, nên nó giật lùi. M1 xử lí hệ hai vật bằng vị trí tương đối và khối lượng rút gọn $\mu = mM/(m + M)$ (@eq:reduced-mass, @sec:centre-of-mass-frame). Vị trí tương đối chuyển động như một vật khối lượng $\mu$ quanh một tâm cố định, dưới tác dụng của cùng lực ấy. Nên quỹ đạo tìm ở mục này vẫn đúng cho vị trí tương đối. Trong đó, $K$ được thay bằng động năng trong hệ quy chiếu khối tâm, $\frac{1}{2}\mu v_0^2 = KM/(m + M)$, và khoảng cách tiến gần nhất trở thành
+Thực ra hạt nhân không cố định. Nó nặng nhưng không nặng vô hạn, nên nó giật lùi. M1 xử lí hệ hai vật bằng vị trí tương đối và khối lượng rút gọn $\mu = mM/(m + M)$ (@eq:reduced-mass, @sec:centre-of-mass-frame). Vị trí tương đối chuyển động như một vật khối lượng $\mu$ quanh một tâm cố định, dưới tác dụng của cùng lực ấy. Vì thế quỹ đạo tìm ở mục này vẫn đúng cho vị trí tương đối. Trong đó, $K$ được thay bằng động năng trong hệ quy chiếu khối tâm, $\frac{1}{2}\mu v_0^2 = KM/(m + M)$, và khoảng cách tiến gần nhất trở thành
 
 $$
 d_\mathrm{cm} = d\left(1 + \frac{m}{M}\right).

@@ -1,0 +1,88 @@
+# S14, chapter 11, fig:drg-steps (sec:drg-terminal). The step-by-step computation of the fall of the shuttlecock of
+# the text, m = 5.0 g and b = 1.0e-3 kg/m (SH_M, SH_B and step_rows of figs/S14/_s14_11a.py), from rest, with down
+# taken as the positive direction. Each step has four parts: the drag b v^2 at the speed v at the start of the step
+# (eq:drg-quadratic, a body of everyday size in air), the net force m g - b v^2, the acceleration a = F_net / m, and
+# the speed at the end v + a dt, with a taken as constant within the step. The reader takes the steps one at a time
+# with the first slider and sets the time step dt with the second. The start values, six steps of 0.1 s, give the
+# table of the text to every printed digit; the bars are those of the still figs/S14/s14-11-steps.py.
+inputs:
+  - key: n
+    label:
+      en: "Number of steps taken"
+      vi: "Số bước đã tính"
+    min: 0
+    max: 20
+    step: 1
+    start: 6
+  - key: dt
+    label:
+      en: "Time step, <var>Δt</var> (s)"
+      vi: "Bước thời gian, <var>Δt</var> (s)"
+    min: 0.05
+    max: 0.2
+    step: 0.05
+    start: 0.1
+readout:
+  - key: t
+    label: "<var>t</var>"
+    unit: "s"
+    digits: 2
+  - key: v
+    label: "<var>v</var>"
+    unit: "m/s"
+    digits: 2
+  - key: FD
+    label: "<var>F</var><sub>D</sub> = <var>b</var><var>v</var><sup>2</sup>"
+    unit: "mN"
+    digits: 2
+  - key: Fnet
+    label: "<var>F</var><sub>net</sub>"
+    unit: "mN"
+    digits: 2
+  - key: a
+    label: "<var>a</var>"
+    unit: "m/s²"
+    digits: 2
+say:
+  start:
+    en: "No step yet. At the release the speed is zero, so there is no drag, and the first step uses the acceleration g."
+    vi: "Chưa có bước nào. Lúc thả, tốc độ bằng không, nên không có lực cản, và bước đầu tiên dùng gia tốc g."
+  steps:
+    en: "After {n} steps of {dt} s the speed is {v} m/s. Each step takes the acceleration at its start as constant, with the drag b v²."
+    vi: "Sau {n} bước, mỗi bước {dt} s, tốc độ là {v} m/s. Mỗi bước coi gia tốc lúc đầu bước là không đổi, với lực cản b v²."
+# The values, from python3 with g = 9.81 m/s^2, m = 5.0e-3 kg, b = 1.0e-3 kg/m and the steps of step_rows: in each row
+# the drag b v v, the net force m g - drag (both times 1000 for mN), a = net / m, and v + a dt. Rounded as the text
+# prints them, the six rows give 0.0 0.00 0.00 49.05 9.81 0.98, 0.1 0.98 0.96 48.09 9.62 1.94,
+# 0.2 1.94 3.77 45.28 9.06 2.85, 0.3 2.85 8.11 40.94 8.19 3.67, 0.4 3.67 13.45 35.60 7.12 4.38 and
+# 0.5 4.38 19.18 29.87 5.97 4.98, the table of the text.
+checks:
+  # the start values: the six rows of the table of the text (r<i>t, r<i>v, r<i>D, r<i>N, r<i>a, r<i>w: t, v at the
+  # start, F_D, F_net, a and v at the end), then the state after them, at 0.6 s
+  - in: {}
+    out: {r0t: 0, r0v: 0, r0D: 0, r0N: 49.050000000000004, r0a: 9.81, r0w: 0.9810000000000001,
+      r1t: 0.1, r1v: 0.9810000000000001, r1D: 0.9623610000000002, r1N: 48.087639, r1a: 9.6175278, r1w: 1.9427527800000002,
+      r2t: 0.2, r2v: 1.9427527800000002, r2D: 3.774288364197729, r2N: 45.275711635802274, r2a: 9.055142327160455,
+      r2w: 2.848267012716046,
+      r3t: 0.30000000000000004, r3v: 2.848267012716046, r3D: 8.112624975726387, r3N: 40.937375024273614,
+      r3a: 8.187475004854724, r3w: 3.667014513201518,
+      r4t: 0.4, r4v: 3.667014513201518, r4D: 13.446995440030568, r4N: 35.60300455996944, r4a: 7.120600911993888,
+      r4w: 4.379074604400907,
+      r5t: 0.5, r5v: 4.379074604400907, r5D: 19.17629439090896, r5N: 29.873705609091044, r5a: 5.974741121818208,
+      r5w: 4.9765487165827285,
+      t: 0.6000000000000001, v: 4.9765487165827285, FD: 24.766037128521205, Fnet: 24.2839628714788,
+      a: 4.85679257429576, Fg: 49.050000000000004, say: steps}
+  # no step yet: the release
+  - in: {n: 0}
+    out: {t: 0, v: 0, FD: 0, Fnet: 49.050000000000004, a: 9.81, r0t: null, say: start}
+  # ex:drg-three-steps: v_1 = 0.981 m/s, v_2 = 1.94 m/s, v_3 = 2.85 m/s
+  - in: {n: 3}
+    out: {r0w: 0.9810000000000001, r1w: 1.9427527800000002, r2w: 2.848267012716046, v: 2.848267012716046, r3t: null}
+  # the text at 0.6 s: steps of 0.05 s give 4.89 m/s
+  - in: {n: 12, dt: 0.05}
+    out: {t: 0.6000000000000001, v: 4.888897785811674, r0w: 0.49050000000000005, say: steps}
+  # the end of the still: twenty steps of 0.1 s, to 2.0 s
+  - in: {n: 20}
+    out: {t: 2.0, v: 6.978387476569438, FD: 48.69789177314117, Fnet: 0.3521082268588341, a: 0.07042164537176682}
+  # the longest run: twenty steps of 0.2 s, to 4.0 s, close to v_t = 7.00 m/s
+  - in: {n: 20, dt: 0.2}
+    out: {t: 4.0, v: 7.003568361081615, a: 6.0423313172353055e-06}

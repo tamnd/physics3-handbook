@@ -2,7 +2,7 @@
 title: The cross section
 ---
 
-Section 3 links the angle to the impact parameter, but no one can aim an alpha particle at a nucleus. An impact parameter of $\qty{15}{fm}$ is ten thousand times smaller than an atom. A beam falls on the foil at random, with every impact parameter. What a counter measures is the share of particles that arrive at a given angle. This section turns the orbit into that share. The tool is the cross section, an area that each nucleus offers to the beam.
+Section 3 links the angle to the impact parameter, but no one can aim an alpha particle at a nucleus. An impact parameter of $\qty{15}{fm}$ is ten thousand times smaller than an atom. A beam falls on the foil at random, with every impact parameter. What a counter measures is the share of particles that arrive at a given angle. Here we turn the orbit into that share. The tool is the cross section, an area that each nucleus offers to the beam.
 
 ## Beam, target and count
 
@@ -38,7 +38,7 @@ $$
 \mathrm{d}\Omega = 2\pi\sin\theta\,\mathrm{d}\theta.
 $$ {#eq:rth-solid-angle}
 
-::: figure fig:rth-ring-cone {fig=q1-06-ring-cone width=1 alt="A scheme in perspective. On the left a thin ring, drawn as an ellipse with two edges, lies in a plane across a horizontal axis. Its inner radius is marked b and its width d b. Lines from the ring go to the right towards a dot on the axis, the nucleus. From the nucleus a thin cone opens to the right around the axis. Its half angle is marked theta and its width d theta. Where the cone meets a sphere drawn around the nucleus it cuts a thin band, labelled d Omega."}
+::: figure fig:rth-ring-cone {fig=q1-06-ring-cone width=1 alt="A scheme in perspective. On the left a thin ring, drawn as an ellipse with two edges, lies in a plane across a horizontal axis. Its inner radius is marked b and its width d b. Lines from the ring go to the right towards a dot on the axis. A thin line joins the dot to its label, nucleus, below it. From the nucleus a thin cone opens to the right around the axis. Its half angle is marked theta and its width d theta. Where the cone meets a sphere drawn around the nucleus it cuts a thin band, labelled d Omega."}
 The ring and the cone. Particles that cross the ring between $b$ and $b + \mathrm{d}b$ leave between the angles $\theta$ and $\theta + \mathrm{d}\theta$. On a sphere around the nucleus they cross a band of solid angle $\mathrm{d}\Omega = 2\pi\sin\theta\,\mathrm{d}\theta$. A smaller $b$ gives a larger $\theta$.
 :::
 

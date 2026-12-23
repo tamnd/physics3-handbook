@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/B1-physics-of-everyday-things/06-cooking/exercises.md
-source_hash: "43ebef55"
+source_hash: "19f22bee"
 translator: agent
 reviewed_by: ""
 ---
@@ -66,4 +66,50 @@ Trong nồi áp suất, nước sôi ở khoảng $\qty{120}{°C}$, đây là gi
 Khi nhiệt độ trong hình cầu chỉ phụ thuộc vào khoảng cách $r$ tới tâm, phương trình truyền nhiệt có dạng
 $$ \frac{\partial T}{\partial t} = \frac{D}{r^2}\,\frac{\partial}{\partial r}\!\left(r^2\,\frac{\partial T}{\partial r}\right) . $$
 (a) Hãy chứng tỏ $\theta_1 = \dfrac{\sin(\beta r)}{\beta r}\,e^{-D\beta^2 t}$ là nghiệm với mọi số $\beta$. Gợi ý: trước hết chứng tỏ $u = r\theta_1$ thoả mãn $\partial u/\partial t = D\,\partial^2 u/\partial r^2$. (b) Giá trị nào của $\beta$ làm $\theta_1$ bằng không ở bề mặt $r = R$ mà không có điểm không nào bên trong? Hãy chứng tỏ nó cho số hạng đầu của @eq:cok-sphere-series và thời gian $\tau = R^2/(\pi^2 D)$. (c) Hãy chứng tỏ số hạng thứ hai của chuỗi giảm theo thừa số $e^{-3t/\tau}$ so với số hạng đầu. Thừa số này bằng bao nhiêu ở $t = 2\tau$?
+:::
+
+## Bề mặt
+
+::: exercise exr:cok-potato-oven (Củ khoai tây trong lò nướng và trong nồi) {level=1 kind=computation}
+Một củ khoai tây có bán kính $\qty{3.0}{cm}$ và $k = \qty{0.6}{W/(m K)}$, là các giá trị mô hình. (a) Tìm số Biot của nó trong lò nướng, với $h = \qty{20}{W/(m^2 K)}$. (b) Tìm số Biot trong nước sôi, với $h = \qty{1500}{W/(m^2 K)}$. (c) Mô hình của @sec:cok-egg đúng cho trường hợp nào trong hai trường hợp? Trong trường hợp kia, điều gì quyết định tốc độ?
+:::
+
+::: exercise exr:cok-grape (Quả nho trong tủ lạnh và trong nước đá) {level=2 kind=computation}
+Một quả nho có bán kính $\qty{1.0}{cm}$, $\rho = \qty{1000}{kg/m^3}$, $c_p = \qty{3700}{J/(kg K)}$ và $k = \qty{0.6}{W/(m K)}$, là các giá trị mô hình. Nó bắt đầu ở $\qty{25}{°C}$, và bạn muốn nó ở $\qty{10}{°C}$. (a) Trong không khí lặng của tủ lạnh ở $\qty{4}{°C}$, $h = \qty{8}{W/(m^2 K)}$. Tìm $\mathrm{Bi}$ và $\tau$ theo @eq:cok-lumped-tau, và thời gian để đạt $\qty{10}{°C}$. (b) Trong nước đá ở $\qty{0}{°C}$, $h = \qty{500}{W/(m^2 K)}$. Tìm $\mathrm{Bi}$, và dùng @eq:cok-egg-time với $D = \qty{1.6e-7}{m^2/s}$ để tìm khi nào tâm đạt $\qty{10}{°C}$. (c) Nước đá nhanh hơn bao nhiêu lần?
+:::
+
+::: exercise exr:cok-tea-60 (Chờ trà nguội) {level=1 kind=computation}
+Lấy tách trà của @ex:cok-tea, với $\tau = \qty{25}{min}$ trong căn phòng ở $\qty{20}{°C}$. Bạn thích uống trà ở $\qty{60}{°C}$. (a) Trà chưa có sữa cần bao lâu để nguội từ $\qty{90}{°C}$ xuống $\qty{60}{°C}$? (b) Nếu cho sữa trước, bắt đầu từ $\qty{82.27}{°C}$ với $\tau = \qty{27.5}{min}$ của hỗn hợp, thì cần bao lâu? (c) Nếu cho sữa sau, bạn phải thêm sữa khi trà ở nhiệt độ nào để hỗn hợp ở $\qty{60}{°C}$? Đó là lúc nào?
+:::
+
+::: exercise exr:cok-two-times (Thời gian khối và thời gian khuếch tán) {level=3 kind=derivation}
+Một hình cầu bán kính $R$ có thể chậm vì hai lý do. Bề mặt của nó có thể truyền nhiệt chậm, với thời gian $\tau_\mathrm{l} = \rho c_p R/(3h)$ của @eq:cok-lumped-tau. Bên trong của nó có thể dẫn nhiệt chậm, với thời gian $\tau_\mathrm{d} = R^2/(\pi^2 D)$ của @sec:cok-egg. (a) Hãy chứng tỏ $\tau_\mathrm{l}/\tau_\mathrm{d} = \pi^2/(3\,\mathrm{Bi})$, với $D = k/(\rho c_p)$. (b) Ở số Biot nào thì hai thời gian bằng nhau? (c) Tìm tỉ số này cho hạt đậu trong không khí ở @ex:cok-pea. Hạt đậu theo thời gian nào?
+:::
+
+## Lò vi sóng
+
+::: exercise exr:cok-ready-meal (Một suất ăn làm sẵn) {level=1 kind=computation}
+Một suất ăn làm sẵn $\qty{0.40}{kg}$ chứa 79 phần trăm nước. Nó đi từ tủ lạnh ở $\qty{5}{°C}$ vào một lò $\qty{800}{W}$, và thức ăn hấp thụ 70 phần trăm công suất này, một giá trị mô hình. (a) Tìm $c_p$ bằng @eq:cok-mix và năng lượng để đưa suất ăn tới $\qty{75}{°C}$. (b) Tìm thời gian. (c) Nhãn ghi phải đảo suất ăn ở giữa chừng và để yên một phút. Dựa vào @sec:cok-microwave, hãy nêu lý do cho mỗi việc.
+:::
+
+::: exercise exr:cok-defrost (Vì sao nước đá tan chậm) {level=2 kind=computation}
+Lấy $\varepsilon'' = 0{,}003$ cho nước đá ở $\qty{2.45}{GHz}$, một giá trị mô hình nằm trong khoảng của @sec:cok-microwave. (a) Tìm công suất trên mỗi đơn vị thể tích trong nước đá, trong trường của @ex:cok-mug-water, $E^2 = \qty{2.21e6}{V^2/m^2}$, bằng @eq:cok-dielectric. (b) Nó nhỏ hơn trong nước lỏng ở cùng trường bao nhiêu lần? (c) Một suất ăn đông lạnh có vài chỗ nước đã tan. Công suất đi vào đâu, và vì sao lò nghỉ giữa các đợt?
+:::
+
+::: exercise exr:cok-depth (Lớp ngoài lấy bao nhiêu công suất) {level=2 kind=computation}
+Lấy mô hình công suất của sóng trong nước giảm theo độ sâu $z$ như $P/P_0 = e^{-z/\delta}$, trong đó $\delta$ là độ sâu ở @sec:cok-microwave tại đó công suất đã giảm còn $1/e$ (@fig:cok-exr-depth). (a) Phần công suất đi vào nước ở $\qty{23}{°C}$ được hấp thụ trong $\qty{10}{mm}$ đầu tiên là bao nhiêu? (b) Trong $\qty{20}{mm}$ đầu tiên? (c) Phần được hấp thụ trong $\qty{20}{mm}$ đầu tiên của nước ở $\qty{120}{°C}$ là bao nhiêu? Sự khác nhau này có ý nghĩa gì với một món ăn dày?
+:::
+
+::: figure fig:cok-exr-depth {fig=b1-06-exr-depth width=0.75}
+Công suất của sóng theo độ sâu trong nước, dạng $e^{-z/\delta}$, với $\delta = \qty{19}{mm}$ ở $\qty{23}{°C}$ và $\delta = \qty{118}{mm}$ ở $\qty{120}{°C}$ [@gezahegn2021]. Dải tô màu là $\qty{20}{mm}$ đầu tiên. Đường chấm đánh dấu $z = \qty{19}{mm}$.
+:::
+
+## Bài thực hành
+
+::: exercise exr:cok-lab-predict (Dùng hệ số khuếch tán đo được) {level=2 kind=data}
+Bài thực hành ở @sec:cok-egg-lab cho $D = \qty{1.53(5)e-7}{m^2/s}$ từ các số đọc mô phỏng. (a) Quả trứng mô hình $\qty{60}{g}$ lấy từ tủ lạnh chín lòng đào sau $\qty{4.8}{min}$ và chín cứng sau $\qty{1016}{s}$, với $D = \qty{1.5e-7}{m^2/s}$. Tìm cả hai thời gian với $D$ đo được. (b) Độ bất định của $D$ cho thời gian chín cứng độ bất định bao nhiêu? (c) Quả trứng nào trong bảng số đọc mô phỏng nằm xa mô hình nhất, và xa gấp bao nhiêu lần sai số đọc $\qty{1}{mm}$?
+:::
+
+::: exercise exr:cok-other-chocolate (Một thanh sô cô la thứ hai) {level=2 kind=data}
+Một bạn đọc khác làm phần 2 của bài thực hành với một lò ghi nhãn $\qty{2.45}{GHz}$ và tìm được các khoảng cách 5,8, 6,0, 5,6, 5,9 và $\qty{5.7}{cm}$. (a) Tìm trung bình, độ lệch chuẩn và sai số chuẩn của $\ell$. (b) Tìm $v$ bằng @eq:cok-chocolate, và độ bất định của nó khi tính cả 2,0 phần trăm của tần số, như trong bài thực hành. (c) $v$ cách $\const[4]{c}$ bao nhiêu lần độ bất định? Điều gì có thể đã sai?
 :::

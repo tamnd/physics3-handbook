@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/03-heat-radiation/solutions.md
-source_hash: "94fc2125"
+source_hash: "ade228ff"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,7 +10,7 @@ reviewed_by: ""
 
 ::: answer chk:bbr-black-body
 1. Hệ số hấp thụ là $1 - 0{,}30 = 0{,}70$, vì không có ánh sáng nào đi qua. Theo định luật Kirchhoff, hệ số phát xạ ở tần số đó cũng là 0,70.
-2. Ánh sáng đi vào lỗ gặp lớp sơn xám nhiều lần trước khi nó có thể tìm lại được lỗ, và mỗi lần lớp sơn hấp thụ một phần của nó. Chỉ ít ánh sáng đi ra, nên hệ số hấp thụ của lỗ gần bằng 1 (@eq:bbr-hole).
+2. Ánh sáng đi vào lỗ gặp lớp sơn xám nhiều lần trước khi nó có thể tìm lại được lỗ. Mỗi lần, lớp sơn hấp thụ một phần của nó. Chỉ ít ánh sáng đi ra, nên hệ số hấp thụ của lỗ gần bằng 1 (@eq:bbr-hole).
 3. $B_\nu = \lambda^2B_\lambda/c$ với $\lambda = \qty{1}{\micro m}$, tức là $B_\lambda$ nhân với $\qty{3.34e-21}{m s}$.
 :::
 
@@ -29,7 +29,7 @@ reviewed_by: ""
 ::: answer chk:bbr-planck
 1. $1/(e - 1) = 0{,}582$.
 2. Khi $x = hc/(\lambda k_\mathrm{B}T)$ nhỏ, $e^{x} - 1 \approx x$, nên $B_\lambda \approx (2hc^2/\lambda^5)(\lambda k_\mathrm{B}T/(hc)) = 2ck_\mathrm{B}T/\lambda^4$.
-3. Hằng số của định luật dịch chuyển Wien của Lummer và Pringsheim, $\lambda_\mathrm{max}T = \qty{0.294}{cm K}$, và hằng số $a$ của mật độ năng lượng của hốc từ các phép đo của Kurlbaum.
+3. Thứ nhất là hằng số của định luật dịch chuyển Wien của Lummer và Pringsheim, $\lambda_\mathrm{max}T = \qty{0.294}{cm K}$. Thứ hai là hằng số $a$ của mật độ năng lượng của hốc, từ các phép đo của Kurlbaum.
 :::
 
 ::: answer chk:bbr-integrals
@@ -40,14 +40,14 @@ reviewed_by: ""
 
 ::: answer chk:bbr-cmb
 1. Hiệu của hai phổ gần bằng nhau gần như không phụ thuộc vào sự hiệu chuẩn của đầu thu. Một phép đo chỉ riêng bầu trời sẽ cần độ nhạy tuyệt đối của đầu thu ở mỗi tần số, một đại lượng khó biết chính xác.
-2. $\qty{7.6}{\micro K}$ là độ bất định thống kê của phép khớp trên thang của tệp. $\qty{0.57}{mK}$ bao gồm sai số hệ thống của sự hiệu chuẩn các nhiệt kế, vốn chung cho mọi điểm và không lộ ra trong độ phân tán của chúng.
+2. $\qty{7.6}{\micro K}$ là độ bất định thống kê của phép khớp trên thang của tệp. $\qty{0.57}{mK}$ bao gồm sai số hệ thống của sự hiệu chuẩn các nhiệt kế. Sai số này chung cho mọi điểm, nên không lộ ra trong độ phân tán của chúng.
 3. Kéo dài các bước sóng và tăng thể tích biến một phổ Planck ở $T$ thành một phổ Planck ở $T/s$ (@ex:bbr-redshift-shape). Một bóng đèn phát ra hệ số phát xạ của nó nhân với phổ Planck, và hệ số phát xạ là một tính chất của vật liệu ở mỗi bước sóng. Phổ bị kéo dài mang hệ số phát xạ sang các bước sóng khác, nên nó không phải là phổ của cùng bóng đèn đó ở bất kì nhiệt độ nào.
 :::
 
 ::: answer chk:bbr-solids
-1. Khi $k_\mathrm{B}T$ lớn so với bậc $h\nu_\mathrm{E}$, nhiều mức của mỗi dao động tử được lấp đầy, và năng lượng trung bình của nó tiến đến $k_\mathrm{B}T$, như sự phân bố đều nói. Khi đó $U \to 3RT$ và $C_V \to 3R$. Giá trị của $\Theta_\mathrm{E}$ chỉ đặt nhiệt độ mà tại đó điều này xảy ra.
+1. Khi $k_\mathrm{B}T$ lớn so với bậc $h\nu_\mathrm{E}$, nhiều mức của mỗi dao động tử được lấp đầy. Vậy năng lượng trung bình của mỗi dao động tử tiến đến $k_\mathrm{B}T$, như sự phân bố đều nói. Khi đó $U \to 3RT$ và $C_V \to 3R$. Giá trị của $\Theta_\mathrm{E}$ chỉ đặt nhiệt độ mà tại đó điều này xảy ra.
 2. Kim cương. $\Theta_\mathrm{E} = \qty{1296}{K}$ của nó đặt nhiệt độ phòng tại $T/\Theta_\mathrm{E} = 0{,}23$, nơi $C_V = 0{,}25 \times 3R$. Chì, với $\Theta_\mathrm{E} = \qty{50}{K}$, ở $T/\Theta_\mathrm{E} = 6$ và gần $3R$. Các liên kết cứng và các nguyên tử nhẹ cho kim cương một bậc $h\nu_\mathrm{E}$ lớn.
-3. Độ bất định hình thức giả thiết rằng các phần dư là tản mát ngẫu nhiên quanh một đường cong đúng. Một quy luật cho thấy đường cong có hình dạng sai, nên các phần dư không độc lập, và giá trị của $\Theta_\mathrm{E}$ phụ thuộc vào các điểm bạn dùng: $\qty{1296}{K}$ từ cả mười hai điểm, $\qty{1302}{K}$ khi bỏ một điểm, và $\qty{1317}{K}$ từ một điểm.
+3. Độ bất định hình thức giả thiết rằng các phần dư là tản mát ngẫu nhiên quanh một đường cong đúng. Một quy luật cho thấy đường cong có hình dạng sai, nên các phần dư không độc lập. Khi đó giá trị của $\Theta_\mathrm{E}$ phụ thuộc vào các điểm bạn dùng: $\qty{1296}{K}$ từ cả mười hai điểm, $\qty{1302}{K}$ khi bỏ một điểm, và $\qty{1317}{K}$ từ một điểm.
 :::
 
 ## Bài tập
@@ -65,7 +65,7 @@ $M_\nu = \pi B_\nu$.
 :::
 
 ::: solution exr:bbr-exitance
-Từ @eq:bbr-radiance, công suất trên một đơn vị diện tích và trên một đơn vị tần số là $\int B_\nu\cos\theta\,\mathrm{d}\Omega = B_\nu\int_0^{2\pi}\mathrm{d}\phi\int_0^{\pi/2}\cos\theta\sin\theta\,\mathrm{d}\theta = B_\nu \times 2\pi \times \tfrac{1}{2} = \pi B_\nu$. Góc khối của nửa không gian là $2\pi$, nhưng thừa số $\cos\theta$ làm bề mặt trông nhỏ hơn khi nhìn xiên, và giá trị trung bình của nó trên nửa không gian là $\tfrac{1}{2}$.
+Từ @eq:bbr-radiance, công suất trên một đơn vị diện tích và trên một đơn vị tần số là $\int B_\nu\cos\theta\,\mathrm{d}\Omega = B_\nu\int_0^{2\pi}\mathrm{d}\phi\int_0^{\pi/2}\cos\theta\sin\theta\,\mathrm{d}\theta = B_\nu \times 2\pi \times \tfrac{1}{2} = \pi B_\nu$. Góc khối của nửa không gian là $2\pi$, nhưng thừa số $\cos\theta$ làm bề mặt trông nhỏ hơn khi nhìn xiên. Giá trị trung bình của thừa số này trên nửa không gian là $\tfrac{1}{2}$.
 :::
 
 ::: answer exr:bbr-firas-per-length
@@ -81,7 +81,7 @@ Thuỷ tinh trong suốt hấp thụ ít ánh sáng nhìn thấy, nên hệ số
 :::
 
 ::: solution exr:bbr-hot-glass
-Theo định luật Kirchhoff (@law:bbr-kirchhoff), một vật ở nhiệt độ $T$ phát ra, ở mỗi tần số, hệ số hấp thụ của nó nhân với độ chói của một vật đen. Ánh sáng của dải nhìn thấy đi qua thuỷ tinh trong suốt với ít hao hụt, nên hệ số hấp thụ và hệ số phát xạ của thuỷ tinh ở đó nhỏ, và thuỷ tinh phát sáng yếu. Miếng sắt hấp thụ phần lớn ánh sáng nhìn thấy chiếu lên nó, và vì vậy nó phát sáng mạnh. Trong vùng hồng ngoại, xa hơn khoảng $\qty{5}{\micro m}$, vài milimét thuỷ tinh hấp thụ gần hết ánh sáng, nên hệ số phát xạ của nó ở đó gần bằng 1, và thuỷ tinh phát ra bằng miếng sắt hoặc nhiều hơn. Ở $\qty{1300}{K}$ đỉnh của $B_\lambda$ ở $\qty{2.23}{\micro m}$, nên một phần lớn công suất nằm trong dải này.
+Theo định luật Kirchhoff (@law:bbr-kirchhoff), một vật ở nhiệt độ $T$ phát ra, ở mỗi tần số, hệ số hấp thụ của nó nhân với độ chói của một vật đen. Ánh sáng của dải nhìn thấy đi qua thuỷ tinh trong suốt với ít hao hụt. Vì vậy hệ số hấp thụ và hệ số phát xạ của thuỷ tinh ở đó nhỏ, và thuỷ tinh phát sáng yếu. Miếng sắt hấp thụ phần lớn ánh sáng nhìn thấy chiếu lên nó, và vì vậy nó phát sáng mạnh. Trong vùng hồng ngoại, xa hơn khoảng $\qty{5}{\micro m}$, vài milimét thuỷ tinh hấp thụ gần hết ánh sáng. Vì vậy hệ số phát xạ của thuỷ tinh ở đó gần bằng 1, và nó phát ra bằng miếng sắt hoặc nhiều hơn. Ở $\qty{1300}{K}$ đỉnh của $B_\lambda$ ở $\qty{2.23}{\micro m}$, nên một phần lớn công suất nằm trong dải này.
 :::
 
 ::: answer exr:bbr-tyndall
@@ -105,7 +105,7 @@ $P = \varepsilon\sigma AT^4 = 0{,}33 \times \const{sigma} \times \qty{5.0e-5}{m^
 :::
 
 ::: solution exr:bbr-earth
-(a) Trái Đất hấp thụ $(1 - 0{,}30)S\pi R^2$ và phát ra $\sigma T^4 \times 4\pi R^2$. Hai đại lượng này bằng nhau khi $T = ((1 - 0{,}30)S/(4\sigma))^{1/4} = \qty{254.6}{K}$. Bán kính bị triệt tiêu. Mô hình lấy một nhiệt độ cho toàn bộ bề mặt, và hệ số phát xạ 1 trong vùng hồng ngoại. (b) Không khí hấp thụ phần lớn bức xạ hồng ngoại từ mặt đất, chủ yếu trong hơi nước và cacbon điôxit, và gửi một phần của nó trở lại xuống dưới. Khi đó mặt đất ấm hơn, khoảng $\qty{33}{K}$, so với nhiệt độ mà ở đó Trái Đất gửi nhiệt của nó ra không gian.
+(a) Trái Đất hấp thụ $(1 - 0{,}30)S\pi R^2$ và phát ra $\sigma T^4 \times 4\pi R^2$. Hai đại lượng này bằng nhau khi $T = ((1 - 0{,}30)S/(4\sigma))^{1/4} = \qty{254.6}{K}$. Bán kính bị triệt tiêu. Mô hình lấy một nhiệt độ cho toàn bộ bề mặt, và hệ số phát xạ 1 trong vùng hồng ngoại. (b) Không khí hấp thụ phần lớn bức xạ hồng ngoại từ mặt đất, chủ yếu trong hơi nước và cacbon điôxit. Nó gửi một phần bức xạ này trở lại xuống dưới. Khi đó mặt đất ấm hơn, khoảng $\qty{33}{K}$, so với nhiệt độ mà ở đó Trái Đất gửi nhiệt của nó ra không gian.
 :::
 
 ::: answer exr:bbr-stars
@@ -133,7 +133,7 @@ $\lambda_\mathrm{max} = b/T = \qty{9.439}{\micro m}$. $\nu_\mathrm{max} = \qty{5
 :::
 
 ::: solution exr:bbr-solar-fractions
-(a) Quy tắc hình thang trên mọi hàng, từ $\qty{0.1195}{\micro m}$ đến $\qty{1000}{\micro m}$, cho $\qty{1366.1}{W/m^2}$. (b) Các mép dải $\qty{0.4}{\micro m}$ và $\qty{0.7}{\micro m}$ rơi vào giữa các hàng của tệp, nên lấy độ rọi ở mỗi mép bằng nội suy tuyến tính giữa hai hàng kề nó. Ba phần là $\qty{106.6}{W/m^2}$, $\qty{530.1}{W/m^2}$ và $\qty{729.4}{W/m^2}$, hay 7,8, 38,8 và 53,4 phần trăm của tổng. (c) Vật đen ở $\qty{5772}{K}$ có 12,2 phần trăm dưới $\qty{0.4}{\micro m}$, nhiều hơn Mặt Trời. Trong vùng tử ngoại, nhiều vạch của các kim loại trong các lớp ngoài của Mặt Trời hấp thụ ánh sáng (@sec:bbr-stefan-wien). Cùng công suất toàn phần đó khi ấy xuất hiện trong hai dải còn lại.
+(a) Quy tắc hình thang trên mọi hàng, từ $\qty{0.1195}{\micro m}$ đến $\qty{1000}{\micro m}$, cho $\qty{1366.1}{W/m^2}$. (b) Các mép dải $\qty{0.4}{\micro m}$ và $\qty{0.7}{\micro m}$ rơi vào giữa các hàng của tệp. Vậy lấy độ rọi ở mỗi mép bằng nội suy tuyến tính giữa hai hàng kề nó. Ba phần là $\qty{106.6}{W/m^2}$, $\qty{530.1}{W/m^2}$ và $\qty{729.4}{W/m^2}$, hay 7,8, 38,8 và 53,4 phần trăm của tổng. (c) Vật đen ở $\qty{5772}{K}$ có 12,2 phần trăm dưới $\qty{0.4}{\micro m}$, nhiều hơn Mặt Trời. Trong vùng tử ngoại, nhiều vạch của các kim loại trong các lớp ngoài của Mặt Trời hấp thụ ánh sáng (@sec:bbr-stefan-wien). Cùng công suất toàn phần đó khi ấy xuất hiện trong hai dải còn lại.
 :::
 
 ::: answer exr:bbr-rj-divergence
@@ -169,7 +169,7 @@ $\lambda_\mathrm{max} = b/T = \qty{9.439}{\micro m}$. $\nu_\mathrm{max} = \qty{5
 :::
 
 ::: solution exr:bbr-rubens-line
-(a) Với sáu điểm từ $\qty{523}{K}$ đến $\qty{1773}{K}$, phương pháp bình phương tối thiểu cho hệ số góc $\qty{0.13290}{K^-1}$ và giá trị $-38{,}09$ tại $T = 0$, nên đường thẳng cho 0 ở $38{,}09/\qty{0.13290}{K^-1} = \qty{286.6}{K}$. Các phần dư, số đọc trừ đường thẳng, là $-0{,}42$, $-0{,}14$, $0{,}23$, $0{,}90$, $0{,}18$ và $-0{,}75$. (b) Định luật Rayleigh-Jeans có hệ số góc $132/(\qty{980}{K}) = \qty{0.13469}{K^-1}$. Hệ số góc của các số đọc nhỏ hơn 1,3 phần trăm. Đường thẳng qua các số đọc thẳng với sai lệch dưới 1 đơn vị, như định luật Rayleigh-Jeans tiên đoán, nhưng hơi kém dốc hơn. (c) Dời điểm không đi $\qty{6.4}{K}$ với cùng hệ số góc làm thay đổi mỗi giá trị của đường thẳng $0{,}13290 \times 6{,}4 = 0{,}85$. Con số này cỡ phần dư lớn nhất, nên sáu số đọc này không thể phân biệt một điểm không ở $\qty{286.6}{K}$ với một điểm không ở $\qty{293}{K}$.
+(a) Với sáu điểm từ $\qty{523}{K}$ đến $\qty{1773}{K}$, phương pháp bình phương tối thiểu cho hệ số góc $\qty{0.13290}{K^-1}$ và giá trị $-38{,}09$ tại $T = 0$. Vậy đường thẳng cho 0 ở $38{,}09/\qty{0.13290}{K^-1} = \qty{286.6}{K}$. Các phần dư, số đọc trừ đường thẳng, là $-0{,}42$, $-0{,}14$, $0{,}23$, $0{,}90$, $0{,}18$ và $-0{,}75$. (b) Định luật Rayleigh-Jeans có hệ số góc $132/(\qty{980}{K}) = \qty{0.13469}{K^-1}$. Hệ số góc của các số đọc nhỏ hơn 1,3 phần trăm. Đường thẳng qua các số đọc thẳng với sai lệch dưới 1 đơn vị, như định luật Rayleigh-Jeans tiên đoán, nhưng hơi kém dốc hơn. (c) Dời điểm không đi $\qty{6.4}{K}$ với cùng hệ số góc làm thay đổi mỗi giá trị của đường thẳng $0{,}13290 \times 6{,}4 = 0{,}85$. Con số này cỡ phần dư lớn nhất, nên sáu số đọc này không thể phân biệt một điểm không ở $\qty{286.6}{K}$ với một điểm không ở $\qty{293}{K}$.
 :::
 
 ::: answer exr:bbr-mean-energy-values
@@ -193,7 +193,7 @@ $h/k_\mathrm{B} = \qty{4.79924e-11}{s K}$, $k_\mathrm{B} = \qty{1.38065e-23}{J/K
 :::
 
 ::: solution exr:bbr-planck-constants
-Từ $\lambda_\mathrm{max}T = hc/(4{,}9651142\,k_\mathrm{B})$, $h/k_\mathrm{B} = 4{,}9651142\,b/c = \qty{4.79924e-11}{s K}$. @eq:bbr-sigma là $\sigma = 2\pi^5k_\mathrm{B}/(15c^2(h/k_\mathrm{B})^3)$, nên $k_\mathrm{B} = 15\sigma c^2(h/k_\mathrm{B})^3/(2\pi^5) = \qty{1.38065e-23}{J/K}$, và $h = k_\mathrm{B} \times (h/k_\mathrm{B}) = \qty{6.62607e-34}{J s}$. Từ năm 2019 hệ SI cố định $h$, $k_\mathrm{B}$ và $c$, và các giá trị của $b$ và $\sigma$ được tính từ chúng theo @eq:bbr-sigma và @eq:bbr-root-five. Phép tính đi ngược lại cùng các hệ thức đó, nên nó trả lại đúng các giá trị chính xác. Năm 1901 chiều đi ngược lại: $b$ và $a$ được đo, và $h$ và $k_\mathrm{B}$ ra đời cùng các sai số của các phép đo.
+Từ $\lambda_\mathrm{max}T = hc/(4{,}9651142\,k_\mathrm{B})$, $h/k_\mathrm{B} = 4{,}9651142\,b/c = \qty{4.79924e-11}{s K}$. @eq:bbr-sigma là $\sigma = 2\pi^5k_\mathrm{B}/(15c^2(h/k_\mathrm{B})^3)$, nên $k_\mathrm{B} = 15\sigma c^2(h/k_\mathrm{B})^3/(2\pi^5) = \qty{1.38065e-23}{J/K}$, và $h = k_\mathrm{B} \times (h/k_\mathrm{B}) = \qty{6.62607e-34}{J s}$. Từ năm 2019 hệ SI cố định $h$, $k_\mathrm{B}$ và $c$. Các giá trị của $b$ và $\sigma$ được tính từ chúng theo @eq:bbr-sigma và @eq:bbr-root-five. Phép tính đi ngược lại cùng các hệ thức đó, nên nó trả lại đúng các giá trị chính xác. Năm 1901 chiều đi ngược lại: $b$ và $a$ được đo, và $h$ và $k_\mathrm{B}$ ra đời cùng các sai số của các phép đo.
 :::
 
 ::: answer exr:bbr-rk-planck
@@ -201,7 +201,7 @@ Từ $\lambda_\mathrm{max}T = hc/(4{,}9651142\,k_\mathrm{B})$, $h/k_\mathrm{B} =
 :::
 
 ::: hint exr:bbr-rk-planck
-(a) Ở một bước sóng cố định, $B_\lambda(T)$ là một hằng số nhân với $1/(e^{\theta/T} - 1)$, và hằng số triệt tiêu trong @eq:bbr-isochromat. Đường thẳng Rayleigh-Jeans là $132(T - \qty{293}{K})/(\qty{980}{K})$ (@exr:bbr-fluorspar). (b) Cả hai định luật cho 0 tại $\qty{293}{K}$ và 132 tại $\qty{1273}{K}$ do cách chọn thang, nên hai trong chín phần dư bằng 0 với cả hai.
+(a) Ở một bước sóng cố định, $B_\lambda(T)$ là một hằng số nhân với $1/(e^{\theta/T} - 1)$, và hằng số triệt tiêu trong @eq:bbr-isochromat. Đường thẳng Rayleigh-Jeans là $132(T - \qty{293}{K})/(\qty{980}{K})$ (@exr:bbr-fluorspar). (b) Cả hai định luật cho 0 tại $\qty{293}{K}$ và 132 tại $\qty{1273}{K}$ do cách chọn thang. Vậy hai trong chín phần dư bằng 0 với cả hai.
 :::
 
 ::: solution exr:bbr-rk-planck
@@ -249,7 +249,7 @@ Với $g(x) = 5(1 - e^{-x})$, các bước là $4{,}966310$; $4{,}965156$; $4{,}
 :::
 
 ::: solution exr:bbr-firas-chi2
-(a) Với mô hình tuyến tính, $\chi^2(\Delta) = \sum r_i^2/\sigma_i^2 - 2\Delta\sum J_ir_i/\sigma_i^2 + \Delta^2\sum J_i^2/\sigma_i^2$. Cực tiểu của nó ở $\Delta^* = \sum J_ir_i/\sigma_i^2 / \sum J_i^2/\sigma_i^2$, chính là @eq:bbr-fit-t, và phép bổ sung bình phương cho $\chi^2 = \chi^2_\mathrm{min} + (\Delta - \Delta^*)^2\sum J_i^2/\sigma_i^2$. Tổng cuối là $1/\sigma_T^2$. Tại $\qty{2.725}{K}$, $(15{,}33/7{,}578)^2 = 4{,}09$, bằng $49{,}19 - 45{,}10$. Đây là quy tắc của @fig:bbr-firas-fit: $\chi^2$ tăng 1 khi cách cực tiểu một $\sigma_T$. (b) Khi mọi $\sigma_i$ tăng gấp đôi, mọi trọng số nhân với $1/4$. $T$ tốt nhất là tỉ số của hai tổng có trọng số và giữ nguyên. $\sigma_T$ tăng gấp đôi thành $\qty{15.16}{\micro K}$, và $\chi^2_\mathrm{min}$ thành $45{,}10/4 = 11{,}3$. Với 42 bậc tự do, một $\chi^2$ gần 11 nói rằng các điểm phân tán ít hơn nhiều so với độ bất định của chúng, và các độ bất định khi đó là quá lớn. (c) Phép khớp cho $T = \qty{2.7250003}{K}$ và $\chi^2 = 45{,}02$. Sự thay đổi của $c_2$ thay đổi mọi giá trị của mô hình giống như một thay đổi $\qty{15}{\micro K}$ của $T$, nên phép khớp đưa thay đổi đó vào $T$, và các phần dư gần như giữ nguyên. Một sai số tác động như một độ dịch của tham số của phép khớp không lộ ra trong $\chi^2$. Chỉ một phép so sánh với một thang độc lập, ở đây là các hằng số ngày nay, mới tìm ra nó.
+(a) Với mô hình tuyến tính, $\chi^2(\Delta) = \sum r_i^2/\sigma_i^2 - 2\Delta\sum J_ir_i/\sigma_i^2 + \Delta^2\sum J_i^2/\sigma_i^2$. Cực tiểu của nó ở $\Delta^* = \sum J_ir_i/\sigma_i^2 / \sum J_i^2/\sigma_i^2$, chính là @eq:bbr-fit-t, và phép bổ sung bình phương cho $\chi^2 = \chi^2_\mathrm{min} + (\Delta - \Delta^*)^2\sum J_i^2/\sigma_i^2$. Tổng cuối là $1/\sigma_T^2$. Tại $\qty{2.725}{K}$, $(15{,}33/7{,}578)^2 = 4{,}09$, bằng $49{,}19 - 45{,}10$. Đây là quy tắc của @fig:bbr-firas-fit: $\chi^2$ tăng 1 khi cách cực tiểu một $\sigma_T$. (b) Khi mọi $\sigma_i$ tăng gấp đôi, mọi trọng số nhân với $1/4$. $T$ tốt nhất là tỉ số của hai tổng có trọng số và giữ nguyên. $\sigma_T$ tăng gấp đôi thành $\qty{15.16}{\micro K}$, và $\chi^2_\mathrm{min}$ thành $45{,}10/4 = 11{,}3$. Với 42 bậc tự do, một $\chi^2$ gần 11 nói rằng các điểm phân tán ít hơn nhiều so với độ bất định của chúng, và các độ bất định khi đó là quá lớn. (c) Phép khớp cho $T = \qty{2.7250003}{K}$ và $\chi^2 = 45{,}02$. Sự thay đổi của $c_2$ thay đổi mọi giá trị của mô hình giống như một thay đổi $\qty{15}{\micro K}$ của $T$. Vậy phép khớp đưa thay đổi đó vào $T$, và các phần dư gần như giữ nguyên. Một sai số tác động như một độ dịch của tham số của phép khớp không lộ ra trong $\chi^2$. Chỉ một phép so sánh với một thang độc lập, ở đây là các hằng số ngày nay, mới tìm ra nó.
 :::
 
 ::: answer exr:bbr-einstein-limits
@@ -265,7 +265,7 @@ Với $g(x) = 5(1 - e^{-x})$, các bước là $4{,}966310$; $4{,}965156$; $4{,}
 :::
 
 ::: solution exr:bbr-copper-theta
-(a) $C/3R = 16{,}010/24{,}943 = 0{,}6419$. Với $g(y) = y^2e^{y}/(e^{y} - 1)^2$, $g(2{,}3) = 0{,}6552$ và $g(2{,}4) = 0{,}6320$. Một đường thẳng giữa chúng cho $y = 2{,}3574$, và phương pháp Newton giữ nguyên bốn chữ số đó. Vậy $\Theta_\mathrm{E} = 2{,}3574 \times \qty{100}{K} = \qty{235.7}{K}$. (b) Tại $\qty{200}{K}$, $y = 1{,}1787$ và $C_V = \qty{22.25}{J/(mol.K)}$; tại $\qty{300}{K}$, $y = 0{,}7858$ và $C_V = \qty{23.70}{J/(mol.K)}$. JANAF cho $C_p$, lớn hơn $C_V$ vài phần trăm đối với một kim loại gần nhiệt độ phòng, và một tần số duy nhất của mô hình không chính xác (@sec:bbr-solids).
+(a) $C/3R = 16{,}010/24{,}943 = 0{,}6419$. Với $g(y) = y^2e^{y}/(e^{y} - 1)^2$, $g(2{,}3) = 0{,}6552$ và $g(2{,}4) = 0{,}6320$. Một đường thẳng giữa chúng cho $y = 2{,}3574$, và phương pháp Newton giữ nguyên bốn chữ số đó. Vậy $\Theta_\mathrm{E} = 2{,}3574 \times \qty{100}{K} = \qty{235.7}{K}$. (b) Tại $\qty{200}{K}$, $y = 1{,}1787$ và $C_V = \qty{22.25}{J/(mol.K)}$; tại $\qty{300}{K}$, $y = 0{,}7858$ và $C_V = \qty{23.70}{J/(mol.K)}$. JANAF cho $C_p$, lớn hơn $C_V$ vài phần trăm đối với kim loại gần nhiệt độ phòng. Ngoài ra, tần số duy nhất của mô hình không chính xác (@sec:bbr-solids).
 :::
 
 ::: answer exr:bbr-einstein-weber
@@ -285,7 +285,7 @@ Với $g(x) = 5(1 - e^{-x})$, các bước là $4{,}966310$; $4{,}965156$; $4{,}
 :::
 
 ::: solution exr:bbr-filament-slope
-(a) Với $x = \ln(T/\mathrm{K})$ và $y = \ln(P/\mathrm{W})$, đường bình phương tối thiểu có hệ số góc $4{,}784$, và các phần dư cho sai số chuẩn $0{,}019$. (b) Phép khớp của $\ln W'$ cho hệ số góc $4{,}987$. Bức xạ đi theo $\varepsilon(T)T^4$, và hệ số phát xạ của vonfram tăng gần tỉ lệ với $T$, từ 0,195 tại $\qty{1500}{K}$ đến 0,286 tại $\qty{2200}{K}$, nên công suất đi gần theo $T^5$. Hệ số góc của bóng đèn nhỏ hơn vì các dây dẫn lấy một phần công suất lớn hơn ở nhiệt độ thấp. (c) Với $R_{295}$ lớn hơn 1 phần trăm, mọi tỉ số $R_\mathrm{f}/R_{295}$ nhỏ hơn 1 phần trăm, và sáu nhiệt độ trở thành 1483,2, 1647,6, 1746,6, 1955,8, 2128,5 và $\qty{2213.0}{K}$, mỗi giá trị thấp hơn khoảng 0,8 phần trăm. Một thay đổi của mọi $T$ theo gần cùng một thừa số cộng gần cùng một hằng số vào mỗi $\ln T$. Nó làm dịch đường thẳng nhưng không làm thay đổi hệ số góc của nó: phép khớp cho $4{,}7837$ thay cho $4{,}7838$.
+(a) Với $x = \ln(T/\mathrm{K})$ và $y = \ln(P/\mathrm{W})$, đường bình phương tối thiểu có hệ số góc $4{,}784$, và các phần dư cho sai số chuẩn $0{,}019$. (b) Phép khớp của $\ln W'$ cho hệ số góc $4{,}987$. Bức xạ đi theo $\varepsilon(T)T^4$. Hệ số phát xạ của vonfram tăng gần tỉ lệ với $T$, từ 0,195 tại $\qty{1500}{K}$ đến 0,286 tại $\qty{2200}{K}$. Vì vậy công suất đi gần theo $T^5$. Hệ số góc của bóng đèn nhỏ hơn vì các dây dẫn lấy một phần công suất lớn hơn ở nhiệt độ thấp. (c) Với $R_{295}$ lớn hơn 1 phần trăm, mọi tỉ số $R_\mathrm{f}/R_{295}$ nhỏ hơn 1 phần trăm. Sáu nhiệt độ trở thành 1483,2, 1647,6, 1746,6, 1955,8, 2128,5 và $\qty{2213.0}{K}$, mỗi giá trị thấp hơn khoảng 0,8 phần trăm. Một thay đổi của mọi $T$ theo gần cùng một thừa số cộng gần cùng một hằng số vào mỗi $\ln T$. Nó làm dịch đường thẳng nhưng không làm thay đổi hệ số góc của nó: phép khớp cho $4{,}7837$ thay cho $4{,}7838$.
 :::
 
 ::: answer exr:bbr-filament-size
@@ -301,5 +301,5 @@ Với $g(x) = 5(1 - e^{-x})$, các bước là $4{,}966310$; $4{,}965156$; $4{,}
 :::
 
 ::: solution exr:bbr-spectrum-ratio
-(a) $\ln(118/65) = 0{,}5963$ và $\ln(970/983) = -0{,}0133$. Với $1/\lambda = 2{,}2222$ và $\qty{1.5385}{\micro m^-1}$, hệ số góc là $(0{,}5963 + 0{,}0133)/(2{,}2222 - 1{,}5385) = \qty{0.8916}{\micro m}$. Khi đó $1/T_4 = 1/2231{,}5 + 0{,}8916/14388$, và $T_4 = \qty{1960}{K}$, gần giá trị $\qty{1963}{K}$ của phép khớp với năm bước sóng. (b) Định luật Wien phải đúng, $c_2/(\lambda T)$ lớn, điều này đúng ở đây đến 1 phần $10^4$. Hệ số phát xạ tại mỗi bước sóng phải thay đổi giữa hai nhiệt độ theo cùng một thừa số, hoặc sự thay đổi của nó phải được biết. Điện thoại không được di chuyển giữa các ảnh, để mỗi bước sóng rơi vào cùng các điểm ảnh. Đáp ứng của camera tại mỗi bước sóng triệt tiêu trong tỉ số của hai số đọc tại cùng một bước sóng, và thời gian phơi sáng cũng vậy trong số hạng không phụ thuộc vào $\lambda$.
+(a) $\ln(118/65) = 0{,}5963$ và $\ln(970/983) = -0{,}0133$. Với $1/\lambda = 2{,}2222$ và $\qty{1.5385}{\micro m^-1}$, hệ số góc là $(0{,}5963 + 0{,}0133)/(2{,}2222 - 1{,}5385) = \qty{0.8916}{\micro m}$. Khi đó $1/T_4 = 1/2231{,}5 + 0{,}8916/14388$, và $T_4 = \qty{1960}{K}$, gần giá trị $\qty{1963}{K}$ của phép khớp với năm bước sóng. (b) Định luật Wien phải đúng, $c_2/(\lambda T)$ lớn, điều này đúng ở đây đến 1 phần $10^4$. Hệ số phát xạ tại mỗi bước sóng phải thay đổi giữa hai nhiệt độ theo cùng một thừa số, hoặc sự thay đổi của nó phải được biết. Điện thoại không được di chuyển giữa các ảnh, để mỗi bước sóng rơi vào cùng các điểm ảnh. Đáp ứng của camera tại mỗi bước sóng triệt tiêu trong tỉ số của hai số đọc tại cùng một bước sóng. Thời gian phơi sáng cũng không ảnh hưởng đến hệ số góc, vì nó chỉ nằm trong số hạng không phụ thuộc vào $\lambda$.
 :::

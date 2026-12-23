@@ -2,7 +2,7 @@
 title: The energy-momentum relation
 ---
 
-The energy and the momentum of the last section both contain $\gamma$. Remove $\gamma$, and one relation is left between $E$, $p$ and $m$ that holds at every speed. This section derives it, draws it as a triangle, finds the speed from $E$ and $p$, and lets the mass go to zero. With zero mass it gives back the momentum of light of @sec:fst-momentum-of-light.
+A detector often measures the momentum of a particle, from the bend of its track in a magnet, and not its speed. So we want a relation between energy and momentum with no speed in it. The energy and the momentum of the last section both contain $\gamma$. Remove $\gamma$, and one relation is left between $E$, $p$ and $m$. It holds at every speed. We derive it, draw it as a triangle, and find the speed from $E$ and $p$. Then we let the mass go to zero. With zero mass the relation gives back the momentum of light of @sec:fst-momentum-of-light.
 
 ## The relation
 
@@ -25,12 +25,12 @@ This is the **energy-momentum relation**. It holds for a free body, at each spee
 The relation has the form of Pythagoras's theorem. Draw a right triangle with the sides $pc$ and $mc^2$; the third side is $E$, @fig:fst-triangle. For a body at rest, $p = 0$ and the triangle is flat, with $E = mc^2$. As the body speeds up, $pc$ grows, and $E$ grows with it. For a fast body, $pc$ is much longer than $mc^2$, and $E$ is nearly equal to $pc$.
 
 ::: figure fig:fst-triangle {fig=q1-02-triangle width=0.8 interactive=energy-triangle alt="Three right triangles for an electron, one above the other, all to one scale. Each has a vertical side m c squared of the same length 0.511 MeV, a horizontal side p c, and a slanted side E. In the first, p c is 0.3 MeV; in the second, 1.42 MeV; in the third, 5.49 MeV. The longer p c is, the closer the slanted side E is to p c in length."}
-The energy-momentum relation as a right triangle, for an electron at three momenta. The side $mc^2 = \qty{0.511}{MeV}$ stays the same; $pc$ grows with the speed; $E$ is the longest side. In the moving version you drag $pc$ and the triangle changes; a switch sets $m = 0$, and the triangle becomes a line with $E = pc$.
+The energy-momentum relation as a right triangle, for an electron at three momenta. The side $mc^2 = \qty{0.511}{MeV}$ stays the same; $pc$ grows with the speed; $E$ is the longest side. In the moving version you set $pc$ and the triangle changes; a second control sets $m = 0$, and the triangle becomes a line with $E = pc$.
 :::
 
 ## The speed from energy and momentum
 
-Divide $p = \gamma mv$ by $E = \gamma mc^2$:
+Often we know the energy and the momentum and want the speed. Divide $p = \gamma mv$ by $E = \gamma mc^2$:
 
 ::: derivation der:fst-velocity (The speed from the energy and the momentum)
 $$
@@ -73,7 +73,7 @@ This is the momentum of light of @eq:fst-light-momentum, which E1 found from Max
 ::: example ex:fst-photon-momentum (A photon with the momentum of the electron)
 Find the energy of a photon that has the momentum of the electron of @ex:fst-five-mev.
 
-For the photon $E = pc = \qty{5.487}{MeV}$. The electron with the same momentum has the energy $\qty{5.511}{MeV}$, more than the photon by $\qty{0.024}{MeV}$, and the kinetic energy $\qty{5.00}{MeV}$, less than the photon. At this momentum the rest energy of the electron makes only a small difference to its energy.
+For the photon $E = pc = \qty{5.487}{MeV}$. The electron with the same momentum has the energy $\qty{5.511}{MeV}$, more than the photon by $\qty{0.024}{MeV}$. Its kinetic energy, $\qty{5.00}{MeV}$, is less than the energy of the photon. At this momentum the rest energy of the electron makes only a small difference to its energy.
 :::
 
 ## Bodies near the speed of light

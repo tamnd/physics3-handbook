@@ -697,6 +697,23 @@ Celsius temperature: nhiệt độ Celsius
 pressure: áp suất
 heat: nhiệt lượng
 internal energy: nội năng
+heat capacity: nhiệt dung
+specific heat capacity: nhiệt dung riêng
+molar heat capacity: nhiệt dung mol
+heat capacity at constant volume: nhiệt dung đẳng tích
+heat capacity at constant pressure: nhiệt dung đẳng áp
+enthalpy: entanpi
+latent heat: ẩn nhiệt
+temperature of the hot reservoir: nhiệt độ của nguồn nóng
+temperature of the cold reservoir: nhiệt độ của nguồn lạnh
+heat from the hot reservoir in one cycle: nhiệt lượng lấy từ nguồn nóng trong một chu trình
+heat to the cold reservoir in one cycle: nhiệt lượng nhả cho nguồn lạnh trong một chu trình
+work out of an engine in one cycle: công động cơ sinh ra trong một chu trình
+thermal efficiency of an engine: hiệu suất nhiệt của động cơ
+compression ratio of an engine: tỉ số nén của động cơ
+cutoff ratio of the Diesel cycle: tỉ số giãn nở sớm của chu trình Diesel
+Carnot efficiency: hiệu suất Carnot
+Curzon-Ahlborn efficiency: hiệu suất Curzon-Ahlborn
 thermometric property, as a number in its own unit: đại lượng nhiệt kế, tính bằng một số theo đơn vị riêng của nó
 resistance of a sensor: điện trở của một cảm biến
 first coefficient of the curve of a platinum sensor: hệ số thứ nhất của đường cong của cảm biến platin
@@ -816,6 +833,18 @@ pressure of the blood: áp suất của máu
 volume flow rate, the cardiac output: lưu lượng thể tích, cung lượng tim
 respiratory quotient: thương số hô hấp
 energy set free by each litre of oxygen: năng lượng giải phóng bởi mỗi lít oxi
+complex rate, the variable of the Laplace transform: tốc độ phức, biến của phép biến đổi Laplace
+real part of a complex rate or of a pole: phần thực của tốc độ phức hay của cực
+decay rate of an exponential: tốc độ tắt của hàm mũ
+decay rate of an RLC circuit: tốc độ tắt của mạch RLC
+pole of a transform: cực của ảnh
+voltage across a capacitor: hiệu điện thế trên tụ
+voltage of a step: hiệu điện thế của bậc thang
+initial voltage: hiệu điện thế ban đầu
+angular frequency: tần số góc
+voltage: hiệu điện thế
+delay of a signal: độ trễ của tín hiệu
+length of a pulse: độ dài của xung
 lean angle of a bicycle: góc nghiêng của xe đạp
 distance of the centre of mass from the contact line: khoảng cách từ khối tâm đến đường tiếp xúc
 time constant of the fall of a still bicycle: hằng số thời gian của sự đổ của xe đạp đứng yên

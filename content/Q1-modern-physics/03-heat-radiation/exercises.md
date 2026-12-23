@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Give each answer with the number of significant figures of the data. Take $\sigma = \const{sigma}$, $b = \const{b}$ and $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. The data of Rubens and Kurlbaum are in `data/Q1/rubens-kurlbaum1901/`, the spectrum of the Sun is in `data/Q1/solar-am0/`, the spectrum of FIRAS is in `data/Q1/cobe-firas/`, Weber's diamond is in `data/Q1/weber1875-diamond/`, and the table of tungsten of Forsythe and Worthing is in `data/Q1/forsythe-worthing1925/`.
+Give each answer with the number of significant figures of the data. Take $\sigma = \const{sigma}$, $b = \const{b}$ and $c_2 = hc/k_\mathrm{B} = \qty{1.4388e-2}{m K}$. The data of Rubens and Kurlbaum are in `data/Q1/rubens-kurlbaum1901/`, and the spectrum of the Sun is in `data/Q1/solar-am0/`. The spectrum of FIRAS is in `data/Q1/cobe-firas/`, and Weber's diamond is in `data/Q1/weber1875-diamond/`. The table of tungsten of Forsythe and Worthing is in `data/Q1/forsythe-worthing1925/`.
 
 ## Black bodies and cavities
 
@@ -41,7 +41,7 @@ Take two stars as black bodies at $\qty{10000}{K}$ and $\qty{3500}{K}$. Find $\l
 :::
 
 ::: exercise exr:bbr-skin-peaks (Two peaks of the skin) {level=2 kind=computation}
-For the skin at $\qty{307}{K}$, taken as a black body, find $\lambda_\mathrm{max}$ of $B_\lambda$, the frequency $\nu_\mathrm{max} = \qty{5.879e10}{Hz/K} \times T$ of the peak of $B_\nu$, and the wavelength of light of the frequency $\nu_\mathrm{max}$. A camera for heat works from $\qty{8}{\micro m}$ to $\qty{14}{\micro m}$. Are both peaks inside its band?
+For the skin at $\qty{307}{K}$, taken as a black body, find $\lambda_\mathrm{max}$ of $B_\lambda$ and the frequency $\nu_\mathrm{max} = \qty{5.879e10}{Hz/K} \times T$ of the peak of $B_\nu$. Also find the wavelength of light of the frequency $\nu_\mathrm{max}$. A camera for heat works from $\qty{8}{\micro m}$ to $\qty{14}{\micro m}$. Are both peaks inside its band?
 :::
 
 ::: exercise exr:bbr-solar-fractions (Where the power of the Sun is) {level=3 kind=data}
@@ -125,7 +125,7 @@ Use the twelve points of `weber1875-diamond/extract/diamond.csv`, $T$ and $C$ in
 ## Lab: the temperature of a torch filament
 
 ::: exercise exr:bbr-filament-slope (The slope of the power) {level=2 kind=data}
-(a) Fit a straight line to $\ln P$ against $\ln T$ for the six settings of the sample record of @lab:bbr-filament, and give the slope with its standard error. (b) Fit $\ln W'$ against $\ln T$ for the eight rows of the table of Forsythe and Worthing from $\qty{1500}{K}$ to $\qty{2200}{K}$ (`forsythe-worthing1925/extract/tungsten.csv`). Why is this slope near 5? (c) Make $R_{295}$ 1 percent larger, find the six temperatures again, and fit again. Explain why the slope does not change.
+(a) For the six settings of the sample record of @lab:bbr-filament, fit a straight line to $\ln P$ against $\ln T$. Give the slope with its standard error. (b) Fit $\ln W'$ against $\ln T$ for the eight rows of the table of Forsythe and Worthing from $\qty{1500}{K}$ to $\qty{2200}{K}$ (`forsythe-worthing1925/extract/tungsten.csv`). Why is this slope near 5? (c) Make $R_{295}$ 1 percent larger, find the six temperatures again, and fit again. Explain why the slope does not change.
 :::
 
 ::: exercise exr:bbr-filament-size (The size of a filament from two readings) {level=2 kind=computation}
