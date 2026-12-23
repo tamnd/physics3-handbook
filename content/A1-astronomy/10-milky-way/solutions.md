@@ -70,7 +70,7 @@ title: Solutions
 :::
 
 ::: solution exr:mwy-extinction-inverse
-(a) With $A_V = (\qty{1.0}{mag/kpc})\,d$, the two forms of the distance modulus give $5 \log_{10}(d'/d) = A_V$, so $d' = d \times 10^{A_V/5} = d \times 10^{d/5}$ with $d$ in kiloparsecs. (b) $d = 2$ gives $2 \times 2.51 = 5.0$, too large. $d = 1.7$ gives $1.7 \times 2.19 = 3.72$, too small. $d = 1.8$ gives $1.8 \times 2.29 = 4.12$. Between them, $d = 1.77$ gives $1.77 \times 2.26 = 4.00$. (c) $A_V = \qty{1.0}{mag/kpc} \times \qty{1.77}{kpc} = 1.77$ magnitudes. The dust more than doubles the distance.
+(a) With $A_V = (1.0\ \mathrm{mag/kpc})\,d$, the two forms of the distance modulus give $5 \log_{10}(d'/d) = A_V$, so $d' = d \times 10^{A_V/5} = d \times 10^{d/5}$ with $d$ in kiloparsecs. (b) $d = 2$ gives $2 \times 2.51 = 5.0$, too large. $d = 1.7$ gives $1.7 \times 2.19 = 3.72$, too small. $d = 1.8$ gives $1.8 \times 2.29 = 4.12$. Between them, $d = 1.77$ gives $1.77 \times 2.26 = 4.00$. (c) $A_V = 1.0\ \mathrm{mag/kpc} \times \qty{1.77}{kpc} = 1.77$ magnitudes. The dust more than doubles the distance.
 :::
 
 ::: answer exr:mwy-reddening
@@ -82,11 +82,11 @@ title: Solutions
 :::
 
 ::: answer exr:mwy-trumpler-sizes
-(a) About $\qty{7.8}{pc}$. (b) About $\qty{2.1}{kpc}$. (c) About 1.45 magnitudes, so about $\qty{0.7}{mag/kpc}$. (d) Clusters of one kind should be the same size at every distance, so the distances must be wrong.
+(a) About $\qty{7.8}{pc}$. (b) About $\qty{2.1}{kpc}$. (c) About 1.45 magnitudes, so about $0.7\ \mathrm{mag/kpc}$. (d) Clusters of one kind should be the same size at every distance, so the distances must be wrong.
 :::
 
 ::: solution exr:mwy-trumpler-sizes
-(a) Near $d' = \qty{4}{kpc}$ the points lie at about $D' = \qty{7.8}{pc}$. (b) $D = \theta d$ and $D' = \theta d'$ with the same $\theta$, so $D'/D = d'/d = 7.8/4 = 1.95$. Then $d = \qty{4}{kpc}/1.95 = \qty{2.05}{kpc}$. (c) $A_V = 5 \log_{10}(d'/d) = 5 \log_{10} 1.95 = 1.45$, and $\qty{1.45}{mag} / \qty{2.05}{kpc} = \qty{0.71}{mag/kpc}$. The model was made with $\qty{0.70}{mag/kpc}$. (d) Nothing makes the far clusters larger than the near ones, since the Sun has no special place among them. A diameter that grows with the distance shows an error in the distances, which grows with the distance too. The dust gives such an error: a farther cluster lies behind more dust, so $D'/D = 10^{kd/5}$ grows with $d$.
+(a) Near $d' = \qty{4}{kpc}$ the points lie at about $D' = \qty{7.8}{pc}$. (b) $D = \theta d$ and $D' = \theta d'$ with the same $\theta$, so $D'/D = d'/d = 7.8/4 = 1.95$. Then $d = \qty{4}{kpc}/1.95 = \qty{2.05}{kpc}$. (c) $A_V = 5 \log_{10}(d'/d) = 5 \log_{10} 1.95 = 1.45$, and $1.45\ \mathrm{mag} / \qty{2.05}{kpc} = 0.71\ \mathrm{mag/kpc}$. The model was made with $0.70\ \mathrm{mag/kpc}$. (d) Nothing makes the far clusters larger than the near ones, since the Sun has no special place among them. A diameter that grows with the distance shows an error in the distances, which grows with the distance too. The dust gives such an error: a farther cluster lies behind more dust, so $D'/D = 10^{kd/5}$ grows with $d$.
 :::
 
 ::: answer exr:mwy-rr-lyrae
@@ -106,15 +106,19 @@ title: Solutions
 :::
 
 ::: answer exr:mwy-sgr-motion
-(a) About $\qty{-6.4}{mas/yr}$ along the plane and $\qty{-0.22}{mas/yr}$ across it. (b) About $\qty{248}{km/s}$ and $\qty{8.5}{km/s}$. (c) Sgr A* moves across the plane by at most about $\qty{1}{km/s}$.
+(a) About $-6.4\ \mathrm{mas/yr}$ along the plane and $-0.22\ \mathrm{mas/yr}$ across it. (b) About $\qty{248}{km/s}$ and $\qty{8.5}{km/s}$. (c) Sgr A* moves across the plane by at most about $\qty{1}{km/s}$.
 :::
 
 ::: solution exr:mwy-sgr-motion
-(a) Along the plane the points fall by about $\qty{115}{mas}$ in 18 years, or $\qty{-6.4}{mas/yr}$. Across it they fall by about $\qty{4}{mas}$, or $\qty{-0.22}{mas/yr}$. (b) $v = 4.74 \times 0.0064 \times 8150 = \qty{248}{km/s}$, and $4.74 \times 0.00022 \times 8150 = \qty{8.5}{km/s}$. (c) The drift is the motion of the Sun seen in reverse. Take away the $\qty{7.3}{km/s}$ of the Sun, and about $\qty{1}{km/s}$ is left, close to the error of the slope. So Sgr A* itself sits nearly still across the plane. A black hole of millions of solar masses, pulled by the stars around it from all sides, should hardly move.
+(a) Along the plane the points fall by about $115\ \mathrm{mas}$ in 18 years, or $-6.4\ \mathrm{mas/yr}$. Across it they fall by about $4\ \mathrm{mas}$, or $-0.22\ \mathrm{mas/yr}$. (b) $v = 4.74 \times 0.0064 \times 8150 = \qty{248}{km/s}$, and $4.74 \times 0.00022 \times 8150 = \qty{8.5}{km/s}$. (c) The drift is the motion of the Sun seen in reverse. Take away the $\qty{7.3}{km/s}$ of the Sun, and about $\qty{1}{km/s}$ is left, close to the error of the slope. So Sgr A* itself sits nearly still across the plane. A black hole of millions of solar masses, pulled by the stars around it from all sides, should hardly move.
 :::
 
 ::: answer exr:mwy-solid-wheel
 (a) See the solution. (b) In a wheel no distance between two points changes. (c) One peak at $v_\mathrm{r} = 0$ in every direction. @eq:mwy-tangent gives $v_\mathrm{c} = v_0 \sin l$, the wheel, but the line could no longer tell where along the line of sight the gas lies.
+:::
+
+::: hint exr:mwy-solid-wheel
+For (a), put $v_\mathrm{c}(R) = \Omega R$ into @eq:mwy-radial-velocity and compare $v_\mathrm{c}(R)/R$ with $v_0/R_0$. For (c), the line of each cloud is shifted by its radial velocity.
 :::
 
 ::: solution exr:mwy-solid-wheel

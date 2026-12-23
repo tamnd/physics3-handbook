@@ -21,7 +21,7 @@ The dark cloud Barnard 68 has a radius of about $\qty{12500}{au}$. It lies $\qty
 :::
 
 ::: exercise exr:mwy-extinction-inverse (Taking the dust away) {level=2 kind=computation}
-A star in the plane of the galaxy seems to lie at $d' = \qty{4.0}{kpc}$, when its distance is found from @eq:mwy-modulus-extinction with the dust term left out. The dust takes $\qty{1.0}{mag/kpc}$ along this line of sight. (a) Show that the true distance $d$ in kiloparsecs obeys $d \times 10^{d/5} = 4.0$. (b) Find $d$ by trying values. (c) How many magnitudes does the dust take?
+A star in the plane of the galaxy seems to lie at $d' = \qty{4.0}{kpc}$, when its distance is found from @eq:mwy-modulus-extinction with the dust term left out. The dust takes $1.0\ \mathrm{mag/kpc}$ along this line of sight. (a) Show that the true distance $d$ in kiloparsecs obeys $d \times 10^{d/5} = 4.0$. (b) Find $d$ by trying values. (c) How many magnitudes does the dust take?
 :::
 
 ::: exercise exr:mwy-reddening (A reddened B star) {level=2 kind=computation}

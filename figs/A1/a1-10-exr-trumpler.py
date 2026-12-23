@@ -1,4 +1,4 @@
-"""A1, Chapter 10, fig:mwy-exr-trumpler (exr:mwy-trumpler-sizes). Trumpler's test with model clusters, not
+"""A1, Chapter 10, fig:mwy-exr-trumpler (exr:mwy-trumpler-sizes). Trumpler's test, with model clusters and not
 measurements: the diameter D' = theta d' of each cluster against its distance d' from the distance modulus with the
 dust left out.
 

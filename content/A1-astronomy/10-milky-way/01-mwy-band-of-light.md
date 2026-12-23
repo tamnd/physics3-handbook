@@ -33,7 +33,7 @@ The layer would be about 7 times longer than it is thick. Herschel's own gauges 
 @fig:mwy-herschel shows the cross-section that Herschel drew from his gauges. The layer is long and ragged. Along the plane his deepest gauge reached 497 times the distance of Sirius. Toward the poles the layer ends before 160 times that distance [@herschel1785]. The Sun sits near the middle. The split on one side is the dark rift that runs through the band from Cygnus to Sagittarius.
 
 ::: figure fig:mwy-herschel {fig=a1-10-herschel width=0.8}
-HERSCHEL-CAPTION
+Herschel's cross-section of the Milky Way, traced from the plate of his paper of 1785 [@herschel1785]. It is a slice through the Sun at right angles to the band. The long axis lies along the plane, and the short one points to the poles of the galaxy. The Sun is the star a little right of the middle. On the left the layer splits in two.
 :::
 
 ## Kapteyn's universe
@@ -57,7 +57,7 @@ Both Herschel and Kapteyn found the Sun near the centre, for the same reason. In
 ## Count the stars yourself
 
 ::: lab lab:mwy-band-count (Star counts along and across the band) {kind=home kit=phone}
-*What you need.* A clear night without the Moon, a place far from town lights, a tube of card about $\qty{10}{cm}$ long and $\qty{4}{cm}$ across (the core of a roll of kitchen paper works), a sky map on paper or in a phone app, a pencil and paper. A phone on a small tripod, if you have one.
+*What you need.* A clear night without the Moon and a place far from town lights. A tube of card about $\qty{10}{cm}$ long and $\qty{4}{cm}$ across (the core of a roll of kitchen paper works). A sky map on paper or in a phone app, a pencil and paper. A phone on a small tripod, if you have one.
 
 *What to do.* Give your eyes 20 minutes to adapt, and read the map only by a dim red light. Look through the tube with one eye and count the stars that you see inside its circle. Count in five places along the band, from Sagittarius to Cygnus. Then count in five places more than $\qty{40}{°}$ from it, for example in the north of Pegasus or of Hercules. Write down each count.
 

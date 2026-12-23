@@ -6,9 +6,10 @@ The planets go around the Sun, held by its pull. The stars of the disk feel the 
 
 ## The speed of the Sun
 
-The radio source Sgr A* marks the centre of the galaxy, and @sec:mwy-centre shows why. Far quasars, at the edge of the visible universe, show no motion on the sky at all. Against them, Sgr A* drifts along the plane of the galaxy by $\qty{6.411}{mas}$ each year [@reid2020]. Sgr A* itself sits still at the centre, so this drift is the motion of the Sun, seen in reverse. By @eq:dst-tangential, at the distance of $\qty{8.15}{kpc}$ that Reid and Brunthaler used, the drift is a speed of
+The radio source Sgr A* marks the centre of the galaxy, and @sec:mwy-centre shows why. Far quasars, at the edge of the visible universe, show no motion on the sky at all. Against them, Sgr A* drifts along the plane of the galaxy by $6.411\ \mathrm{mas}$ each year [@reid2020]. Sgr A* itself sits still at the centre, so this drift is the motion of the Sun, seen in reverse. By @eq:dst-tangential, at the distance of $\qty{8.15}{kpc}$ that Reid and Brunthaler used, the drift is a speed of
 $$ v = 4.74\,\mu d = 4.74 \times 0.006411 \times 8150 = \qty{247.7}{km/s} , $$
 with $\mu$ in arcseconds a year and $d$ in parsecs.
+
 The Sun also moves a little against the stars around it, by about $\qty{12}{km/s}$ in the direction of the turn [@schoenrich2010]. Take that away, and the stars near the Sun go around the centre at about $\qty{235}{km/s}$. This is the circular speed $v_0$ at the radius of the Sun.
 
 Gaia found the same speed in a second way. A body that moves on a circle at the speed $v$ has the acceleration $v^2/R$ toward the centre. Over nearly three years Gaia saw the far quasars shift in a pattern that the acceleration of the solar system makes. The acceleration is $\qty{2.32e-10}{m/s^2}$, toward a point close to the centre of the galaxy [@gaia2021]. With $R_0 = \qty{8.2}{kpc} = \qty{2.53e20}{m}$,
@@ -19,7 +20,7 @@ close to the first value. Other methods give values from 229 to $\qty{238}{km/s}
 How long does the Sun take to go once around the centre?
 
 The orbit is a circle of radius $R_0 = \qty{8.2}{kpc} = \qty{2.53e17}{km}$. At $v_0 = \qty{230}{km/s}$,
-$$ T = \frac{2\pi R_0}{v_0} = \frac{2\pi \times \qty{2.53e17}{km}}{\qty{230}{km/s}} = \qty{6.9e15}{s} = \qty{220}{Myr} . $$
+$$ T = \frac{2\pi R_0}{v_0} = \frac{2\pi \times \qty{2.53e17}{km}}{\qty{230}{km/s}} = \qty{6.9e15}{s} = \qty{2.2e8}{yr} . $$
 In the 4.6 billion years since it formed, the Sun has gone around about 21 times.
 :::
 

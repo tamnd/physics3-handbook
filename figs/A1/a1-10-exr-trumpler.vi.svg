@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="297.52pt" height="164.57pt" viewBox="0 0 297.52 164.57">
-<!-- figure a1-10-exr-trumpler from figs/A1/a1-10-exr-trumpler.py, function exr_trumpler; no label -->
-<metadata id="m3-figure">{"name": "a1-10-exr-trumpler", "source": "figs/A1/a1-10-exr-trumpler.py", "function": "exr_trumpler", "labels": [], "sha256": "f835b75dab1286fac39d19e3fc0c9c81fc6e201bcb8a82389c8ca3fe4e0629c4", "sidecar": "7475078e28a2c8029e6d9d90cf5caf795335b3ee4a61f3ea5ccec4b8b8806235", "alt": "A graph of 40 model clusters, not measurements. The horizontal axis is the distance with the dust left out, from 0 to 7 kiloparsecs; the vertical axis is the diameter worked out from that distance, from 0 to 14 parsecs. A dashed horizontal line marks the true diameter of 4 parsecs. The dots start near 4 parsecs for the near clusters and rise, steeply at first and then more slowly, to about 10 parsecs near 7 kiloparsecs."}</metadata>
+<!-- figure a1-10-exr-trumpler from figs/A1/a1-10-exr-trumpler.py, function exr_trumpler; fig:mwy-exr-trumpler -->
+<metadata id="m3-figure">{"name": "a1-10-exr-trumpler", "source": "figs/A1/a1-10-exr-trumpler.py", "function": "exr_trumpler", "labels": ["fig:mwy-exr-trumpler"], "sha256": "e7667d66097de4a4dd37453c1b38f15d7650608010c5cdefe01383cfb2f54ff6", "sidecar": "7475078e28a2c8029e6d9d90cf5caf795335b3ee4a61f3ea5ccec4b8b8806235", "alt": "A graph of 40 model clusters, not measurements. The horizontal axis is the distance with the dust left out, from 0 to 7 kiloparsecs; the vertical axis is the diameter worked out from that distance, from 0 to 14 parsecs. A dashed horizontal line marks the true diameter of 4 parsecs. The dots start near 4 parsecs for the near clusters and rise, steeply at first and then more slowly, to about 10 parsecs near 7 kiloparsecs."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

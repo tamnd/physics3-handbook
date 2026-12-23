@@ -3,7 +3,7 @@ title: The Milky Way
 ---
 
 ::: figure fig:mwy-opening {fig=a1-10-opening width=0.8}
-The Milky Way over the stairs of the Very Large Telescope at Paranal, in Chile, with a person on the platform at the top. The thin dark line at the upper right is the laser beam of a telescope. The picture is shown as a negative, with the sky light and the stars dark. Photograph: F. Millour/ESO [@eso2025stairs].
+The Milky Way over the stairs of the VLT at Paranal, in Chile, with a person on the platform at the top. The thin dark line at the upper right is the laser beam of a telescope. The picture is shown as a negative, with the sky light and the stars dark. Photograph: F. Millour/ESO [@eso2025stairs].
 :::
 
 Go out on a clear night in early August, far from the lights of a town, and give your eyes twenty minutes to adapt. Around nine in the evening the teapot of Sagittarius stands low in the south. A pale band of light rises from it, climbs past Aquila and crosses the sky to Cygnus in the north-east. This is the Milky Way. Through binoculars the band breaks up into stars, more than you can count, with dark lanes between them. Most people today never see it. The light of towns hides it from more than a third of humanity [@falchi2016].
