@@ -1,0 +1,52 @@
+# T1, chapter 9, fig:frg-fridge-door. A fridge with its door open in a closed kitchen (sec:frg-backward). It draws
+# the power P with the coefficient K_fr: it takes K_fr P from the air at its door and gives K_fr P + P back at its
+# coils, so the kitchen gains P. At the start values, 100 W and 1.5, it is the still picture
+# figs/T1/t1-09-fridge-door.py.
+inputs:
+  - key: p
+    label:
+      en: "Electrical power, <var>P</var> (W)"
+      vi: "Công suất điện, <var>P</var> (W)"
+    min: 50
+    max: 200
+    step: 10
+    start: 100
+  - key: k
+    label:
+      en: "Coefficient of the fridge, <var>K</var><sub>fr</sub>"
+      vi: "Hệ số của tủ lạnh, <var>K</var><sub>fr</sub>"
+    min: 0.5
+    max: 3
+    step: 0.1
+    start: 1.5
+readout:
+  - key: qc
+    label:
+      en: "Heat taken at the door"
+      vi: "Nhiệt lấy ở cửa tủ"
+    unit: "W"
+    digits: 0
+  - key: qh
+    label:
+      en: "Heat given at the coils"
+      vi: "Nhiệt toả ra ở dàn nóng"
+    unit: "W"
+    digits: 0
+  - key: gain
+    label:
+      en: "Net gain of the kitchen"
+      vi: "Nhiệt nhà bếp nhận thêm"
+    unit: "W"
+    digits: 0
+say:
+  gain:
+    en: "The fridge takes {qc} W from the air at its door and gives {qh} W back at its coils. The kitchen gains {gain} W, the electrical power, whatever the coefficient."
+    vi: "Tủ lạnh lấy {qc} W từ không khí ở cửa tủ và trả lại {qh} W ở dàn nóng. Nhà bếp nhận thêm {gain} W, đúng bằng công suất điện, dù hệ số là bao nhiêu."
+checks:
+  # the still picture: 150 W in at the door, 250 W out at the coils, a gain of 100 W
+  - in: {}
+    out: {qc: 150, qh: 250, gain: 100, say: gain}
+  - in: {k: 3}
+    out: {qc: 300, qh: 400, gain: 100}
+  - in: {p: 200, k: 0.5}
+    out: {qc: 100, qh: 300, gain: 200}

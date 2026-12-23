@@ -1,0 +1,6 @@
+# The labels of figs/T1/t1-09-winter-day.py in Vietnamese.
+'heat needed': 'nhiệt cần'
+'electrical': 'điện'
+'(a)~power': '(a)~công suất'
+'(b)~coefficient': '(b)~hệ số'
+'A model, not readings: two graphs against the hour of the day, from 0 to 24. (a) Two curves in kilowatts. The heat that the house needs is highest, 6.75, at three in the morning and lowest, 4.75, at three in the afternoon. The electrical power of the heat pump follows the same shape lower down, from 2.5 at night to 1.5 in the afternoon. (b) The coefficient of performance rises from 2.71 at three in the morning to 3.20 at three in the afternoon and falls again.': 'Một mô hình, không phải số đo: hai đồ thị theo giờ trong ngày, từ 0 đến 24. (a) Hai đường cong tính bằng kilôoát. Nhiệt mà ngôi nhà cần cao nhất, 6,75, lúc ba giờ sáng và thấp nhất, 4,75, lúc ba giờ chiều. Công suất điện của bơm nhiệt có cùng hình dạng ở thấp hơn, từ 2,5 vào ban đêm xuống 1,5 vào buổi chiều. (b) Hệ số hiệu năng tăng từ 2,71 lúc ba giờ sáng lên 3,20 lúc ba giờ chiều rồi lại giảm.'
