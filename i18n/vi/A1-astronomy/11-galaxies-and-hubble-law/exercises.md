@@ -6,7 +6,7 @@ translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu. Lấy $\qty{1}{pc} = 3{,}2616$ năm ánh sáng và bỏ qua độ mờ đi do bụi, trừ khi bài tập nói khác. Dùng @eq:hub-period-luminosity làm định luật của các sao Cepheid.
+Ghi mỗi đáp số với số chữ số có nghĩa của dữ liệu. Lấy $\qty{1}{pc} = 3{,}2616$ năm ánh sáng và bỏ qua độ tắt sáng do bụi, trừ khi bài tập nói khác. Dùng @eq:hub-period-luminosity làm định luật của các sao Cepheid.
 
 ## Những vũ trụ đảo
 

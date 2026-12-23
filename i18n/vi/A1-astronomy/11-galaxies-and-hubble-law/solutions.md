@@ -27,12 +27,12 @@ reviewed_by: ""
 1. Mọi sao trong Đám Mây Magellan Nhỏ ở cách ta gần như cùng một khoảng. Vì thế tỉ số thông lượng của chúng bằng tỉ số độ trưng.
 2. $\log_{10} P$ tăng thêm 1, nên sao thứ hai sáng hơn 2,42 cấp sao.
 3. Ở cùng khối lượng, bán kính lớn hơn nghĩa là khối lượng riêng trung bình nhỏ hơn. Theo @eq:hub-pulsation, chu kì tăng như $1/\sqrt{G \bar\rho}$.
-4. Đó là cấp sao tuyệt đối của sao Cepheid ở một chu kì cho trước, chẳng hạn $M_V = -3{,}96$ ở 10 ngày. Gaia đo thị sai của các sao Cepheid gần, và @eq:hub-mv-parallax đổi mỗi bộ thị sai, cấp sao và độ mờ đi do bụi thành một cấp sao tuyệt đối.
+4. Đó là cấp sao tuyệt đối của sao Cepheid ở một chu kì cho trước, chẳng hạn $M_V = -3{,}96$ ở 10 ngày. Gaia đo thị sai của các sao Cepheid gần, và @eq:hub-mv-parallax đổi mỗi bộ thị sai, cấp sao và độ tắt sáng thành một cấp sao tuyệt đối.
 :::
 
 ::: answer chk:hub-galaxies
 1. $n = 10 \times (2 - 1)/2 = 5$, nên lớp là E5.
-2. Cỡ của chỗ phình, mức độ các cánh tay duỗi ra và mức độ chúng vỡ thành các nút sao.
+2. Cỡ của vùng phình, mức độ các nhánh xoắn ốc duỗi ra và mức độ chúng vỡ thành các nút sao.
 3. Phần lớn chúng là thiên hà lùn mờ. Trong 98 thiên hà có cấp sao tuyệt đối trong danh sách của McConnachie, 75 thiên hà mờ hơn $M_V = -14$ [@mcconnachie2012]. Danh sách của Hubble chỉ chứa các thiên hà sáng.
 4. Dịch chuyển đỏ của một thiên hà tăng theo khoảng cách, như các mục sau của chương này cho thấy. Vì thế dịch chuyển đỏ đứng thay cho khoảng cách, và khuôn mẫu của các thiên hà hiện ra theo dịch chuyển đỏ.
 :::
