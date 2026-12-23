@@ -1,0 +1,9 @@
+key: laplace1806
+type: book
+authors: [Pierre-Simon Laplace]
+title: "Supplément au dixième livre du Traité de mécanique céleste: Sur l'action capillaire"
+publisher: Courcier
+address: Paris
+year: 1806
+open: false
+note: Laplace derives the rise of liquids in narrow tubes from an attraction between particles that acts only at very short range. He finds that the pressure under a curved surface differs from that under a flat one by a term that goes as the sum of the inverse radii of curvature. B1 Chapter 8 cites it for the Laplace pressure.

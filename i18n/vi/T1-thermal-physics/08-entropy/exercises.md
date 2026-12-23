@@ -1,7 +1,7 @@
 ---
 title: "Bài tập"
 source: content/T1-thermal-physics/08-entropy/exercises.md
-source_hash: "021c26ab"
+source_hash: "c091a4a0"
 translator: agent
 reviewed_by: ""
 ---
@@ -80,4 +80,42 @@ Một chu trình Otto lí tưởng dùng \qty{0.040}{mol} không khí với $\ga
 
 ::: figure fig:ent-exr-otto {fig=t1-08-exr-otto width=0.7}
 Chu trình Otto của @exr:ent-otto-ts trên giản đồ $T$-$S$. Hai đường đoạn nhiệt thẳng đứng. Hai bước nhận nhiệt và nhả nhiệt ở thể tích không đổi là hai đường cong, còn hình chữ nhật nét đứt là chu trình Carnot giữa hai nhiệt độ cao nhất và thấp nhất ấy.
+:::
+
+## Entropy luôn tăng
+
+::: exercise exr:ent-who-gains {level=1 kind=context}
+Trong mỗi trường hợp, entropy của vật đầu tiên giảm. Hãy nêu một vật được thêm ít nhất chừng ấy, và cho biết entropy tới đó bằng cách nào. (a) Sữa nguội đi trong tủ lạnh. (b) Hơi nước biến thành sương giá trên cửa kính. (c) Một người chạy bộ đổ mồ hôi trong ngày mát trời. (d) Không khí bị nén chậm trong một xilanh đặt dưới hồ nước.
+:::
+
+::: exercise exr:ent-house {level=1 kind=computation}
+Một ngày mùa đông, căn nhà ở \qty{20}{°C} mất \qty{2.0}{kW} nhiệt ra không khí ở \qty{-5}{°C}. (a) Trong một giây, các bức tường sinh ra bao nhiêu entropy? (b) Trong một giây, bao nhiêu công bị mất, nếu coi không khí ngoài trời là môi trường xung quanh? (c) Một bơm nhiệt Carnot có thể đưa \qty{2.0}{kW} từ ngoài trời vào nhà. Nó cần công suất bao nhiêu? So sánh với (b).
+:::
+
+::: exercise exr:ent-kettle {level=2 kind=context}
+Ấm điện đun \qty{1.0}{kg} nước từ \qty{20}{°C} đến \qty{100}{°C} trong gian bếp ở \qty{20}{°C}. (a) Tìm điện năng cần dùng, nếu không có nhiệt thoát ra không khí. (b) Tìm entropy sinh ra. Dòng điện không mang theo entropy nào. (c) Tìm công bị mất. (d) Muốn đun chỗ nước này, công ít nhất là bao nhiêu? Máy nào làm được như thế?
+:::
+
+::: exercise exr:ent-three-bodies {level=3 kind=computation}
+Ba khối giống nhau, mỗi khối có nhiệt dung $C$, ở các nhiệt độ \qty{300}{K}, \qty{300}{K} và \qty{100}{K}. Bạn được đặt động cơ và máy lạnh giữa chúng, nhưng không có nhiệt và không có công nào từ ngoài vào, cũng không có gì ra ngoài. (a) Chứng tỏ rằng tổng của ba nhiệt độ không đổi, và tích của chúng cũng không đổi chừng nào không có entropy sinh ra. (b) Cuối cùng, hai khối ở nhiệt độ $T$ và một khối ở $T'$. Không có entropy nào sinh ra. Tìm $T'$ cao nhất mà bạn đạt được. (c) Vì sao không quá trình nào khác làm tốt hơn được?
+:::
+
+## Dạng Carathéodory
+
+::: exercise exr:ent-squeeze-reach {level=2 kind=computation}
+Không khí ở @fig:ent-reach lại ở trạng thái A, \qty{300}{K} trong \qty{2.5}{L}, và không có nhiệt đi qua vách. Bạn muốn đưa nó tới \qty{1.25}{L}. (a) Ở đó, nhiệt độ thấp nhất nó có thể có là bao nhiêu? (b) Nó có thể ở đó với \qty{400}{K} không? Với \qty{390}{K} thì sao? Hãy dùng entropy. (c) Mô tả một quá trình kết thúc ở \qty{400}{K}, và tìm công bạn đưa vào bằng cách khuấy.
+:::
+
+::: exercise exr:ent-factor {level=2 kind=derivation}
+Xét biểu thức $2y\,\mathrm{d}x + x\,\mathrm{d}y$, với $x > 0$ và $y > 0$. (a) Chứng tỏ rằng nó không phải là độ biến thiên của một hàm. (b) Chứng tỏ rằng $x$ là một thừa số tích phân, và tìm hàm $f(x, y)$. (c) Bạn chỉ được đi sao cho $2y\,\mathrm{d}x + x\,\mathrm{d}y = 0$. Từ điểm $(1, 1)$, bạn có tới được $(2, \tfrac14)$ không? Có tới được $(2, 1)$ không? (d) Trong trò chơi này, cái gì đóng vai đường đoạn nhiệt, và cái gì đóng vai entropy?
+:::
+
+## Thí nghiệm
+
+::: exercise exr:ent-cold-ice {level=2 kind=estimation}
+Trong @lab:ent-ice-fusion, có người lấy đá thẳng từ ngăn đá, ở \qty{-18}{°C}, và coi nó là nước đá ở \qty{0}{°C}. Nước đá có $c_\mathrm{i} \approx \qty{2100}{J/(kg.K)}$. (a) Mỗi kilôgam đá này nhận bao nhiêu nhiệt lượng trước khi bắt đầu tan? (b) Nhiệt nóng chảy riêng tìm được sẽ lớn hơn bao nhiêu phần trăm? (c) Trong hai nguồn sai số của thí nghiệm, nguồn nào tác động theo chiều ngược lại? Các sai số có thể tình cờ triệt tiêu nhau không, và kết quả khi ấy có tốt không?
+:::
+
+::: exercise exr:ent-lab-run {level=2 kind=data source=feistel2006}
+Dùng lần đo đầu tiên trong bảng của @lab:ent-ice-fusion, với \qty{41}{g} nước đá. Bình có nhiệt dung \qty{30}{J/K} và chứa \qty{0.300}{kg} nước. (a) Kiểm tra nhiệt lượng $Q_\mathrm{melt}$ trong bảng. (b) Tìm entropy mà nước đá được thêm khi tan, mà nước từ nó được thêm khi ấm lên, và độ biến thiên của nước ấm cùng chiếc bình. (c) Tìm entropy sinh ra cho mỗi gam nước đá, rồi làm như vậy với \qty{9.8}{J/K} của lần đo \qty{99}{g}. (d) Chỉ dùng lần đo này, tìm nhiệt nóng chảy riêng và entropy nóng chảy. Mỗi số cách giá trị tham khảo ở @sec:ent-ice-lab bao xa [@feistel2006]?
 :::

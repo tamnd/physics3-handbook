@@ -1,0 +1,7 @@
+title: Water at small scales
+budget: 40
+concepts: [surface-tension, laplace-pressure, capillary-length, contact-angle, capillary-rise]
+figures: [b1-08-opening, b1-08-molecules, b1-08-frame, b1-08-gamma-temperature, b1-08-half-drop, b1-08-two-bubbles, b1-08-drop-size, b1-08-contact-angle, b1-08-tubes, b1-08-jurin-log, b1-08-wedge, b1-08-exr-ring]
+sims: []
+data: [water-properties]
+sources: [urone2022, lemmon2026, wagner2002, iapws2014, young1805, laplace1806, jurin1718, degennes2004, koch2004]

@@ -1,0 +1,12 @@
+key: lelli2016
+type: article
+authors: [Federico Lelli, Stacy S. McGaugh, James M. Schombert]
+title: "SPARC: Mass Models for 175 Disk Galaxies with Spitzer Photometry and Accurate Rotation Curves"
+journal: Astronomical Journal
+volume: 152
+year: 2016
+pages: "157"
+doi: 10.3847/0004-6256/152/6/157
+url: https://arxiv.org/abs/1606.09251
+open: true
+note: "The SPARC sample: HI and Halpha rotation curves of 175 disk galaxies with the speeds that their gas, disk and bulge would give alone. The data, from https://astroweb.case.edu/SPARC/ (no licence stated; the page asks users to cite this paper), are in data/A1/rotation-galaxies."

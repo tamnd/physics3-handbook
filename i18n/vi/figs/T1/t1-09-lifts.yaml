@@ -1,0 +1,9 @@
+# The labels of figs/T1/t1-09-lifts.py in Vietnamese.
+'air outside': 'ngoài trời'
+'cold coils': 'dàn lạnh'
+'house': 'ngôi nhà'
+'water out': 'nước ra'
+'hot side': 'phía nóng'
+'(a)~underfloor heating': '(a)~sưởi dưới sàn'
+'(b)~radiators': '(b)~bộ tản nhiệt'
+'Two scales of temperature in degrees Celsius, from minus 20 to 70, with marks on each. In both, the air outside is at minus 5, the cold coils at minus 11 and the house at 21. (a) Underfloor heating: the water flows out at 35 and the hot side of the fluid runs at 40. A double arrow from minus 11 to 40 marks a lift of 51 kelvins. (b) Radiators: the water flows out at 55 and the hot side runs at 60, and the double arrow marks a lift of 71 kelvins.': 'Hai thang nhiệt độ tính bằng độ C, từ âm 20 đến 70, mỗi thang có các vạch đánh dấu. Ở cả hai, không khí ngoài trời ở âm 5, dàn lạnh ở âm 11 và ngôi nhà ở 21. (a) Sưởi dưới sàn: nước chảy ra ở 35 và phía nóng của chất lỏng ở 40. Một mũi tên hai đầu từ âm 11 tới 40 đánh dấu độ nâng 51 kelvin. (b) Bộ tản nhiệt: nước chảy ra ở 55 và phía nóng ở 60, mũi tên hai đầu đánh dấu độ nâng 71 kelvin.'

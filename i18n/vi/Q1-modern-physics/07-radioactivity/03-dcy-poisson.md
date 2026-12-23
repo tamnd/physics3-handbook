@@ -1,12 +1,12 @@
 ---
 title: Phân rã ngẫu nhiên và số đếm Poisson
 source: content/Q1-modern-physics/07-radioactivity/03-dcy-poisson.md
-source_hash: "5413215a"
+source_hash: "7cca4098"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy đặt ống đếm Geiger gần một nguồn phóng xạ yếu và lắng nghe. Các tiếng lách cách đến vào những lúc không đều, có khi ba tiếng sát nhau rồi lặng đi một lúc lâu. Đếm trong mười giây được 38, lần sau được 45, lần sau nữa được 31. Nếu mỗi hạt nhân phân rã ngẫu nhiên theo định luật của Mục 2, thì các số đếm như vậy phải tản mạn đến mức nào? F2 đã trả lời câu hỏi này bằng một quy tắc cho số đếm, đó là định luật Poisson (@sec:dis-poisson). Mục này suy ra định luật ấy từ sự phân rã của từng hạt nhân riêng lẻ. Sau đó mục này kiểm tra định luật trên các số đếm năm 1910 bằng một con số duy nhất, đại lượng $\chi^2$ của bảng.
+Hãy đặt ống đếm Geiger gần một nguồn phóng xạ yếu và lắng nghe. Các tiếng lách cách đến vào những lúc không đều, có khi ba tiếng sát nhau rồi lặng đi một lúc lâu. Đếm trong mười giây được 38, lần sau được 45, lần sau nữa được 31. Nếu mỗi hạt nhân phân rã ngẫu nhiên theo định luật của @sec:dcy-decay-law, thì các số đếm như vậy phải tản mạn đến mức nào? F2 đã trả lời câu hỏi này bằng một quy tắc cho số đếm, đó là định luật Poisson (@sec:dis-poisson). Mục này suy ra định luật ấy từ sự phân rã của từng hạt nhân riêng lẻ. Sau đó mục này kiểm tra định luật trên các số đếm năm 1910 bằng một con số duy nhất, đại lượng $\chi^2$ của bảng.
 
 ## Từ từng phân rã đến số đếm
 

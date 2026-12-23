@@ -1,7 +1,7 @@
 ---
 title: Phân cực ánh sáng
 source: content/E3-optics/05-polarization/index.md
-source_hash: "52692973"
+source_hash: "806a32f6"
 translator: agent
 reviewed_by: ""
 ---
@@ -14,7 +14,7 @@ Mặt hồ dưới nắng chiều, nhìn qua tấm kính phân cực. (a) Trục
 
 Với mắt, ánh chói và ánh sáng từ cây cối trông giống nhau, vì cả hai đều trắng và đều có thể rất sáng. Chỗ khác nhau nằm ở một tính chất mà mắt không thấy: hướng dao động của điện trường trong ánh sáng. E1 gọi tính chất này là sự phân cực của sóng (@def:emw-polarization). Trong ánh chói từ mặt nước, điện trường dao động chủ yếu theo phương ngang. Tấm phân cực trong kính râm cho qua phần thẳng đứng của trường và hấp thụ phần nằm ngang. Vì vậy nó loại bỏ phần lớn ánh chói, nhưng chỉ bớt một nửa ánh sáng còn lại.
 
-Vậy ánh chói khác ở chỗ nào, và làm sao một tấm nhựa phân loại được những ánh sáng mà mắt thấy như nhau? Chương này đưa câu trả lời đi xa hơn E1. Trước hết, chương mô tả mọi trạng thái phân cực bằng ba con số (@sec:pol-states), rồi đo xem kính phân cực thật làm gì (@sec:pol-polarizers). Tiếp theo, chương viết mỗi trạng thái thành vectơ gồm hai số phức, và mỗi phần tử quang học thành ma trận (@sec:pol-jones). Cuối cùng, chương giải thích vì sao tinh thể canxit cho hai ảnh của cùng một chấm (@sec:pol-birefringence). Nửa sau của chương biến tinh thể thành bản lệch pha và tìm ánh sáng phân cực trong tự nhiên. Nó cũng đo định luật Malus bằng điện thoại và máy tính xách tay.
+Vậy ánh chói khác ở chỗ nào, và làm sao một tấm nhựa phân loại được những ánh sáng mà mắt thấy như nhau? Chương này đưa câu trả lời đi xa hơn E1. Trước hết, chương mô tả mọi trạng thái phân cực bằng ba con số (@sec:pol-states), rồi đo xem kính phân cực thật làm gì (@sec:pol-polarizers). Tiếp theo, chương viết mỗi trạng thái thành vectơ gồm hai số phức, và mỗi phần tử quang học thành ma trận (@sec:pol-jones). Cuối cùng, chương giải thích vì sao tinh thể canxit cho hai ảnh của cùng một chấm (@sec:pol-birefringence). Sau đó, các bản tinh thể mỏng biến trạng thái này thành trạng thái khác (@sec:pol-wave-plates). Chương tìm ánh sáng phân cực trên bầu trời và ở động vật (@sec:pol-nature). Sau cùng, chương đo định luật Malus bằng điện thoại và máy tính xách tay (@sec:pol-malus-lab).
 
 ## Mục tiêu
 

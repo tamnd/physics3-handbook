@@ -35,6 +35,28 @@ title: Solutions
 5. Less. The difference of temperature is smaller, and with no difference at all no entropy would be made. In fact it is \qty{4.0}{J/K}, one ninth, though the difference is still a third of the one in the example.
 :::
 
+::: answer chk:ent-increase
+1. $\Delta S = 2000/250 - 2000/500 = 8.0 - 4.0 = \qty{4.0}{J/K}$.
+2. $W_\mathrm{lost} = T_0\,S_\mathrm{made} = 300 \times 4.0 = \qty{1200}{J}$.
+3. The gas can give out heat, for example when it is squeezed at a fixed temperature. The surroundings must then gain at least \qty{3.0}{J/K}.
+4. Yes. Push the gas back slowly, and it returns to A with no entropy made. If entropy was made on the way, $S_\mathrm{B} > S_\mathrm{A}$. With the insulation on, the entropy cannot fall again, so the gas can never come back to A. It has to give out heat first.
+5. Only of the second. Two balls that meet and part look right in both directions. Fifteen balls that roll together from all sides and come to rest in a neat triangle would need a start that nobody can prepare.
+:::
+
+::: answer chk:ent-caratheodory
+1. No. The temperature is the same, and $\Delta S = nR\ln(2.0/2.5) = \qty{-0.186}{J/K}$ is negative.
+2. Let the gas rush into an empty space until it fills \qty{5.0}{L}. Or pull the piston out slowly, which cools the gas to \qty{227}{K}, and then stir until it is back at \qty{300}{K}.
+3. No: the slope of $y$ along $y$ is 1, and the slope of $-x$ along $x$ is $-1$. Divided by $y^2$ it is the change of $x/y$.
+4. All of them. With heat out, the entropy can fall as far as you like.
+:::
+
+::: answer chk:ent-ice-lab
+1. Wet ice is at \qty{0}{°C}. Dry ice cubes from the freezer are colder, and they take extra heat before they begin to melt.
+2. $1286 \times 23.2 = \qty{29.84}{kJ}$ comes out, and $0.080 \times 4186 \times 11.8 = \qty{3.95}{kJ}$ warms the new water. So $L = 25.88/0.080 = \qty{324}{kJ/kg}$.
+3. Downward, more than before. The runs with much ice are then far below the room for a long time and take in the most heat. Their points sink, and the line gets flatter.
+4. Too small. With \qty{100}{g} of ice the flask gives out $30 \times 28 = \qty{0.84}{kJ}$ that is not counted, so $L$ falls by about \qty{8}{kJ/kg}.
+:::
+
 ## Exercises
 
 ::: answer exr:ent-three-claims
@@ -203,4 +225,106 @@ Multiply by $C_V$ to get $U$.
 (c) The heat in is $0.8314 \times (1800 - 689.2) = \qty{923.5}{J}$, the heat out $0.8314 \times (783.5 - 300) = \qty{402.0}{J}$. So $\eta = 1 - 402.0/923.5 = 0.565$, which is $1 - 8^{-0.40}$.
 
 (d) The Carnot value is $1 - 300/1800 = 0.833$. The rectangle has the same width and touches both extreme temperatures all along its top and its base. The Otto cycle takes in most of its heat below \qty{1800}{K} and gives most of it out above \qty{300}{K}. So it leaves out the two corners of the rectangle, and its work is smaller by both of them.
+:::
+
+::: answer exr:ent-who-gains
+(a) The air of the kitchen. (b) The cold air and the glass. (c) The air around the runner. (d) The lake.
+:::
+
+::: solution exr:ent-who-gains
+(a) The air of the kitchen. The fridge moves the heat of the milk to the coils at its back and adds the heat of its own work. (b) The cold air and the glass. The vapour gives them its latent heat as it freezes. (c) The air around the runner. It takes in heat from the skin and the sweat that evaporates. (d) The lake. The air stays at the temperature of the lake only because it gives out heat to it. As this is done slowly, the lake gains exactly what the air loses.
+:::
+
+::: answer exr:ent-house
+(a) \qty{0.636}{J/K}. (b) \qty{171}{J}. (c) \qty{171}{W}, the same. An electric heater needs \qty{2000}{W}.
+:::
+
+::: solution exr:ent-house
+(a) In one second \qty{2000}{J} leave the house at \qty{293.15}{K} and reach the air at \qty{268.15}{K}. So $S_\mathrm{made} = 2000/268.15 - 2000/293.15 = 7.4585 - 6.8224 = \qty{0.636}{J/K}$.
+
+(b) $W_\mathrm{lost} = 268.15 \times 0.636 = \qty{171}{J}$ in each second.
+
+(c) A Carnot heat pump needs $2000 \times 25/293.15 = \qty{171}{W}$, the same. The pump has to undo in each second what the leak did, and @eq:ent-lost-work is the least work for that. An electric heater needs the full \qty{2000}{W}.
+:::
+
+::: answer exr:ent-kettle
+(a) \qty{335}{kJ}. (b) \qty{1010}{J/K}, and all of it is made. (c) \qty{296}{kJ}. (d) \qty{39}{kJ}.
+:::
+
+::: solution exr:ent-kettle
+(a) $1.0 \times 4186 \times 80 = \qty{335}{kJ}$.
+
+(b) The water gains $4186 \ln(373.15/293.15) = \qty{1010}{J/K}$. The kitchen gains and loses nothing, so all of it is made.
+
+(c) $W_\mathrm{lost} = 293.15 \times 1010 = \qty{296}{kJ}$.
+
+(d) At least $335 - 296 = \qty{39}{kJ}$. The machine is a reversible heat pump. It draws heat from the air of the kitchen and lifts it to the water, whose temperature grows all the time. No real pump reaches this limit, but it shows how much a plain heating element wastes.
+:::
+
+::: answer exr:ent-three-bodies
+(a) The sum of the three temperatures stays fixed, and their product must not fall. (b) \qty{400}{K}, with the other two at \qty{150}{K}. (c) See the solution.
+:::
+
+::: hint exr:ent-three-bodies
+Write down what stays fixed: the sum of the three temperatures, and in the best case their product as well. Let two of the blocks end at the same temperature. For (c), ask which two numbers with a given sum have the largest product.
+:::
+
+::: solution exr:ent-three-bodies
+(a) No heat and no work crosses the border, so $\Delta U = C\,\Delta(T_1 + T_2 + T_3) = 0$, and the sum stays at \qty{700}{K}. The change of the entropy is the sum of three logarithms, $C\ln\dfrac{T_1T_2T_3}{300 \times 300 \times 100}$. It is zero if the product stays at $\qty{9.0e6}{K^3}$.
+
+(b) $2T + T' = \qty{700}{K}$ and $T^2T' = \qty{9.0e6}{K^3}$. Put in $T' = 700 - 2T$, and $T^2(700 - 2T) = 9.0 \times 10^6$, with $T$ in kelvins. One solution is the start, $T = 300$. The other positive one is $T = 150$, so two blocks end at \qty{150}{K} and one at $T' = \qty{400}{K}$.
+
+(c) If entropy is made, the product is larger than $\qty{9.0e6}{K^3}$. For a given $T'$ the other two blocks share $700 - T'$, and their product is largest when they are equal. So the product of all three is at most $T'(700 - T')^2/4$. This falls as $T'$ rises beyond \qty{233}{K}, and at \qty{400}{K} it is down to $\qty{9.0e6}{K^3}$. A higher $T'$ would need a smaller product, and so a fall of the entropy.
+:::
+
+::: answer exr:ent-squeeze-reach
+(a) \qty{395.9}{K}. (b) \qty{400}{K} can be reached, \qty{390}{K} cannot. (c) Squeeze slowly, then stir.
+:::
+
+::: solution exr:ent-squeeze-reach
+(a) The lowest one lies on the adiabat: $T = 300 \times 2^{0.40} = \qty{395.9}{K}$.
+
+(b) At \qty{400}{K}, $\Delta S = 2.0785\ln(400/300) - 0.8314\ln 2 = \qty{+0.022}{J/K}$, so it can. At \qty{390}{K}, $\Delta S = \qty{-0.031}{J/K}$, so it cannot.
+
+(c) Push the piston in slowly to \qty{1.25}{L}, where the air is at \qty{395.9}{K}. Then stir at a fixed volume. That takes $2.0785 \times 4.15 = \qty{8.6}{J}$. A push that is too fast does the same in one step.
+:::
+
+::: answer exr:ent-factor
+(a) The two slopes are 2 and 1. (b) $f = x^2y$. (c) You can reach $(2, \tfrac14)$ but not $(2, 1)$. (d) The curves are the adiabats, and $f$ is the entropy.
+:::
+
+::: solution exr:ent-factor
+(a) The slope of $2y$ along $y$ is 2, and the slope of $x$ along $x$ is 1. They differ.
+
+(b) Times $x$ it reads $2xy\,\mathrm{d}x + x^2\,\mathrm{d}y$. Now both slopes are $2x$. The function is $f = x^2y$.
+
+(c) On such a path $f$ stays the same. At $(1, 1)$ it is 1, and at $(2, \tfrac14)$ it is 1 as well, so you can go there along the curve $y = 1/x^2$. At $(2, 1)$ it is 4, so you cannot.
+
+(d) The curves $x^2y = \text{const}$ are the adiabats, and $f$ is the entropy. Only one thing is missing: real gases can also be stirred, which leads off the curve to one side.
+:::
+
+::: answer exr:ent-cold-ice
+(a) \qty{38}{kJ}. (b) \qty{11}{\%}. (c) Both make $L$ too small, so they can hide the error of the cold ice.
+:::
+
+::: solution exr:ent-cold-ice
+(a) $2100 \times 18 = \qty{38}{kJ}$.
+
+(b) $38/334 = \qty{11}{\%}$.
+
+(c) Both the wet film and the leak make $L$ too small, so both work against the error of the cold ice. Cubes that are a little too cold can thus hide a wet film: at \qty{-2.4}{°C} the ice takes \qty{5}{kJ/kg} more, as much as a film of \qty{1.5}{\%} takes away. The result would look perfect and would still be luck, since the next run would give another number.
+:::
+
+::: answer exr:ent-lab-run
+(a) See the solution. (b) \qty{+48.7}{J/K}, \qty{+10.4}{J/K} and \qty{-54.8}{J/K}. (c) \qty{+4.4}{J/K}, or \qty{0.106}{J/K} for each gram. (d) \qty{325}{kJ/kg} and \qty{1.19}{kJ/(kg.K)}.
+:::
+
+::: solution exr:ent-lab-run
+(a) The water and the flask give out $1285.8 \times 12.625 = \qty{16.23}{kJ}$. The new water takes $0.041 \times 4186 \times 17.0625 = \qty{2.93}{kJ}$. The rest is \qty{13.30}{kJ}, as in the table.
+
+(b) The ice as it melts: $13\,305/273.15 = \qty{+48.7}{J/K}$. Its water: $0.041 \times 4186 \ln(290.21/273.15) = \qty{+10.4}{J/K}$. The warm water and the flask: $1285.8 \ln(290.21/302.84) = \qty{-54.8}{J/K}$.
+
+(c) The sum is \qty{+4.4}{J/K}, or \qty{0.106}{J/K} for each gram. The larger run makes $9.8/99 = \qty{0.099}{J/K}$ for each gram, nearly the same. Its water starts warmer, which makes more entropy, but it also ends colder, which makes less.
+
+(d) $L = 13.305/0.041 = \qty{325}{kJ/kg}$, and $L/T = \qty{1.19}{kJ/(kg.K)}$. Both lie \qty{2.7}{\%} below the reference values.
 :::

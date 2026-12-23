@@ -42,7 +42,7 @@ Hình động của @fig:spr-wire cho bạn chọn chiều dài, đường kính
 
 ## Suất Young
 
-Hãy đo ứng suất và biến dạng tỉ đối của một dây dưới các tải ngày càng lớn. Dưới giới hạn tỉ lệ, biến dạng tỉ đối tăng tỉ lệ thuận với ứng suất. Độ giãn của lò xo cũng tăng như vậy theo lực (@law:spr-hooke). Khi đó tỉ số của ứng suất và biến dạng tỉ đối là một hằng số của vật liệu, gọi là **suất Young** $E$:
+Hãy đo ứng suất và biến dạng tỉ đối của một dây dưới các tải ngày càng lớn. Dưới giới hạn tỉ lệ, biến dạng tỉ đối tăng tỉ lệ thuận với ứng suất. Độ giãn của lò xo cũng tăng như vậy theo lực (@law:spr-hooke). Khi đó tỉ số của ứng suất và biến dạng tỉ đối là một hằng số của vật liệu, gọi là **suất Young** $E$ (còn gọi là suất đàn hồi):
 
 $$ E = \frac{\sigma}{\varepsilon} . $$ {#eq:spr-modulus}
 

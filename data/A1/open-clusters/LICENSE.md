@@ -1,0 +1,9 @@
+# Licence of the data
+
+The table comes from VizieR, the library of catalogues of the Strasbourg astronomical Data Center (CDS), through its mirror at the Harvard-Smithsonian Center for Astrophysics. It is table1 of catalogue J/A+A/640/A1 (Cantat-Gaudin et al. 2020).
+
+The General Terms and Conditions of the CDS (<https://cds.unistra.fr/legals/>, read on 23 December 2026) say: "The use of the CDS Web Site is free of charge." They say: "All Users must comply with the User licence specific to each Dataset." And: "Datasets containing only Public Information are distributed under an Open Licence or ODbL (see: https://www.data.gouv.fr/licences) or CC-BY." The catalogue J/A+A/640/A1 states no licence of its own in the columns and notes that the CfA mirror gives; its ReadMe page at CDS could not be read (the CDS site answered "Page unavailable" on 22 and 23 December 2026).
+
+The article is published by EDP Sciences for ESO. Its record at Crossref gives as its licence the page <https://www.edpsciences.org/en/authors/copyright-and-licensing>, the usual copyright of the publisher, not a Creative Commons licence. The arXiv e-print (arXiv:2004.07274) carries the arXiv.org perpetual, non-exclusive license to distribute (<https://arxiv.org/licenses/nonexclusive-distrib/1.0/>), which grants rights to arXiv only. So no source states an open licence for this table: the book relies on the CDS terms above and on the fact that the places, parallaxes, ages, extinctions and distance moduli of clusters are measurements, and facts are not under copyright.
+
+The extract keeps 1867 of the 2017 rows of the table (those with all the needed columns) and 11 of its columns, and adds two computed columns (`inv_plx_pc`, `d_noext_pc`). Cite the data as CITATION.md gives. `fetch.py` is under the code licence of this repository (LICENSE-CODE).

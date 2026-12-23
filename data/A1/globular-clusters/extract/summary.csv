@@ -1,0 +1,8 @@
+quantity,value,meaning
+n_clusters,157,clusters in the catalogue
+n_within_30deg,86,"angular distance from (l, b) = (0, 0) below 30 deg"
+n_box_30deg,92,|l| < 30 deg and |b| < 30 deg
+n_inner_half,141,"|l| < 90 deg, the half of the sky toward the Galactic centre"
+mean_x_kpc,6.014,mean of X over all clusters (X toward the Galactic centre)
+mean_r_sun_kpc,15.420,mean of R_Sun over all clusters
+r0_kpc,8.0,the R_0 that the catalogue assumes for R_gc
