@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="303.06pt" height="227.96pt" viewBox="0 0 303.06 227.96">
-<!-- figure a1-11-exr-halpha from figs/A1/a1-11-exr-halpha.py, function plot; no label -->
-<metadata id="m3-figure">{"name": "a1-11-exr-halpha", "source": "figs/A1/a1-11-exr-halpha.py", "function": "plot", "labels": [], "sha256": "3ea28b6fa0db834adb49194de80c30c0ac6415481afb95cf4bc9c0b849840543", "alt": "Three stacked graphs of flux against wavelength from 655 to 700 nanometres, with a fine grid every nanometre and labels every 5. Each graph, A, B and C, has a dashed line at 656.46, where H-alpha lies at rest, and one tall narrow peak with two small peaks beside it. The tall peak of A stands near 662.5, that of B near 677.8 and that of C near 693.7 nanometres."}</metadata>
+<!-- figure a1-11-exr-halpha from figs/A1/a1-11-exr-halpha.py, function plot; fig:hub-exr-halpha -->
+<metadata id="m3-figure">{"name": "a1-11-exr-halpha", "source": "figs/A1/a1-11-exr-halpha.py", "function": "plot", "labels": ["fig:hub-exr-halpha"], "sha256": "3ea28b6fa0db834adb49194de80c30c0ac6415481afb95cf4bc9c0b849840543", "alt": "Three stacked graphs of flux against wavelength from 655 to 700 nanometres, with a fine grid every nanometre and labels every 5. Each graph, A, B and C, has a dashed line at 656.46, where H-alpha lies at rest, and one tall narrow peak with two small peaks beside it. The tall peak of A stands near 662.5, that of B near 677.8 and that of C near 693.7 nanometres."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

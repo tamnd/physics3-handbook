@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/A1-astronomy/11-galaxies-and-hubble-law/notes.md
-source_hash: "5fdaaeee"
+source_hash: "0c1c35aa"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -38,7 +38,7 @@ Nhóm SH0ES dựng thang từ sao Cepheid đến siêu tân tinh [@riess2022], v
 
 Van der Marel và cộng sự đo chuyển động của M31 trên bầu trời bằng Kính thiên văn Không gian Hubble. Kết hợp với vận tốc dọc theo hướng nhìn, họ thấy M31 tiến gần như thẳng về phía Ngân Hà [@vandermarel2012].
 
-Bài thực hành ở @sec:hub-sdss-lab dùng quang phổ của Khảo sát Bầu trời Số Sloan. Theo yêu cầu của khảo sát, cuốn sách này ghi: "Funding for the SDSS and SDSS-II has been provided by the Alfred P. Sloan Foundation, the Participating Institutions, the National Science Foundation, the U.S. Department of Energy, the National Aeronautics and Space Administration, the Japanese Monbukagakusho, the Max Planck Society, and the Higher Education Funding Council for England. The SDSS Web Site is http://www.sdss.org/.\"
+Bài thực hành ở @sec:hub-sdss-lab dùng quang phổ của Khảo sát Bầu trời Số Sloan. Theo yêu cầu của khảo sát, cuốn sách này ghi: "Funding for the SDSS and SDSS-II has been provided by the Alfred P. Sloan Foundation, the Participating Institutions, the National Science Foundation, the U.S. Department of Energy, the National Aeronautics and Space Administration, the Japanese Monbukagakusho, the Max Planck Society, and the Higher Education Funding Council for England. The SDSS Web Site is http://www.sdss.org/."
 
 ## Sách khác
 

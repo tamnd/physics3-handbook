@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="226.58pt" height="167.76pt" viewBox="0 0 226.58 167.76">
-<!-- figure a1-11-raisin from figs/A1/a1-11-raisin.py, function bread; no label -->
-<metadata id="m3-figure">{"name": "a1-11-raisin", "source": "figs/A1/a1-11-raisin.py", "function": "bread", "labels": [], "sha256": "23a7e80c30d0cda7598f4b92afd50e5fa2f2022a004b9867ee85af2b5ba60f2f", "alt": "Three rows, each a long loaf of bread with five raisins in a line, named A to E. (a) Now: the raisins are 1 centimetre apart. (b) One hour later, seen from raisin A at the left end: the raisins are 1.5 centimetres apart, and arrows show their speeds away from A: B 0.5, C 1, D 1.5 and E 2 centimetres per hour, so the speed grows in step with the distance from A. (c) The same loaf one hour later, seen from the middle raisin C: B and D move away from C at 0.5 and A and E at 1 centimetre per hour, the same law seen from C."}</metadata>
+<!-- figure a1-11-raisin from figs/A1/a1-11-raisin.py, function bread; fig:hub-raisin -->
+<metadata id="m3-figure">{"name": "a1-11-raisin", "source": "figs/A1/a1-11-raisin.py", "function": "bread", "labels": ["fig:hub-raisin"], "sha256": "23a7e80c30d0cda7598f4b92afd50e5fa2f2022a004b9867ee85af2b5ba60f2f", "alt": "Three rows, each a long loaf of bread with five raisins in a line, named A to E. (a) Now: the raisins are 1 centimetre apart. (b) One hour later, seen from raisin A at the left end: the raisins are 1.5 centimetres apart, and arrows show their speeds away from A: B 0.5, C 1, D 1.5 and E 2 centimetres per hour, so the speed grows in step with the distance from A. (c) The same loaf one hour later, seen from the middle raisin C: B and D move away from C at 0.5 and A and E at 1 centimetre per hour, the same law seen from C."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

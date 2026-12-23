@@ -34,7 +34,7 @@ The SH0ES team builds the ladder from Cepheids to supernovae [@riess2022], and t
 
 Van der Marel and others measure the motion of M31 across the sky with the Hubble Space Telescope. With its velocity along the line of sight, they find that M31 comes nearly straight towards the Milky Way [@vandermarel2012].
 
-The lab of @sec:hub-sdss-lab uses spectra of the Sloan Digital Sky Survey. As the survey asks, this book states: "Funding for the SDSS and SDSS-II has been provided by the Alfred P. Sloan Foundation, the Participating Institutions, the National Science Foundation, the U.S. Department of Energy, the National Aeronautics and Space Administration, the Japanese Monbukagakusho, the Max Planck Society, and the Higher Education Funding Council for England. The SDSS Web Site is http://www.sdss.org/.\"
+The lab of @sec:hub-sdss-lab uses spectra of the Sloan Digital Sky Survey. As the survey asks, this book states: "Funding for the SDSS and SDSS-II has been provided by the Alfred P. Sloan Foundation, the Participating Institutions, the National Science Foundation, the U.S. Department of Energy, the National Aeronautics and Space Administration, the Japanese Monbukagakusho, the Max Planck Society, and the Higher Education Funding Council for England. The SDSS Web Site is http://www.sdss.org/."
 
 ## Other books
 
