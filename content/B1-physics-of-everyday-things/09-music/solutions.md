@@ -15,7 +15,7 @@ title: Solutions
 ::: answer chk:mus-sound
 1. The data give $v = \qty{343.36}{m/s}$ at $\qty{20}{°C}$, so the distance is $\qty{343.36}{m/s} \times \qty{6.0}{s} = \qty{2.1e3}{m}$, or $\qty{2.1}{km}$. The rule of three seconds for each kilometre gives $\qty{2}{km}$.
 2. At $\qty{0}{°C}$, $v = \qty{331.45}{m/s}$, and by @eq:mus-wave-speed $\lambda = v/f = \qty{331.45}{m/s}/\qty{82.4}{Hz} = \qty{4.02}{m}$.
-3. The levels differ by $\qty{40}{dB}$. By @eq:mus-decibel that is $20\log_{10}(p_1/p_2) = 40$, so $p_1/p_2 = 10^2 = 100$. The street has 100 times the pressure amplitude.
+3. The levels differ by 40 dB. By @eq:mus-decibel that is $20\log_{10}(p_1/p_2) = 40$, so $p_1/p_2 = 10^2 = 100$. The street has 100 times the pressure amplitude.
 :::
 
 ::: answer chk:mus-strings
@@ -80,9 +80,9 @@ $$ \frac{\qty{343.36}{m/s}}{\qty{20}{Hz}} = \qty{17}{m} , \qquad \frac{\qty{343.
 ::: solution exr:mus-decibel
 (a) Solve @eq:mus-decibel for $p$: $p = p_0 \times 10^{L_p/20} = \qty{20}{µPa} \times 10^{94/20} = \qty{1.0}{Pa}$. Sound meters are checked with a source of this level.
 
-(b) The levels differ by $\qty{50}{dB}$, so $p_1/p_2 = 10^{50/20} = 316$.
+(b) The levels differ by 50 dB, so $p_1/p_2 = 10^{50/20} = 316$.
 
-(c) At $\qty{120}{dB}$, $p = \qty{20}{µPa} \times 10^{6} = \qty{20}{Pa}$, and $\qty{20}{Pa}/\qty{101325}{Pa} = 1.97 \times 10^{-4}$. Even a sound that hurts changes the pressure of the air by two parts in ten thousand.
+(c) At 120 dB, $p = \qty{20}{µPa} \times 10^{6} = \qty{20}{Pa}$, and $\qty{20}{Pa}/\qty{101325}{Pa} = 1.97 \times 10^{-4}$. Even a sound that hurts changes the pressure of the air by two parts in ten thousand.
 :::
 
 ::: answer exr:mus-bass

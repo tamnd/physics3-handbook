@@ -22,7 +22,7 @@ less than half a gram. Pulled with $\qty{73}{N}$, as @ex:mus-high-e finds, it ca
 
 ## Fixed ends and modes
 
-A guitar string is held at the nut and at the bridge, and these two points cannot move. A wave that reaches an end comes back upside down. The waves going each way add up to a [[standing-wave|standing wave]], a shape that swings in place without moving along. Only some shapes fit: the string must be at rest at both ends, so its length must hold a whole number of half wavelengths. @fig:mus-modes shows the first four.
+A guitar string is held at the nut and at the bridge, and these two points cannot move. A wave that reaches an end comes back upside down. The waves going each way add up to a [standing wave]{.idx}, a shape that swings in place without moving along. Only some shapes fit: the string must be at rest at both ends, so its length must hold a whole number of half wavelengths. @fig:mus-modes shows the first four.
 
 ::: figure fig:mus-modes {fig=b1-09-modes width=0.85}
 The first four modes of a string of length $L$ fixed at both ends. Each mode is drawn at its two extremes. Mode $n$ has $n$ half wavelengths along the string, $n - 1$ points in between that stay at rest, and the frequency $n f_1$.
@@ -30,7 +30,7 @@ The first four modes of a string of length $L$ fixed at both ends. Each mode is 
 
 Mode $n$ has the wavelength $\lambda_n = 2L/n$. Its frequency is the speed over the wavelength, $f_n = v/\lambda_n$, and with @eq:mus-string-speed this gives
 $$ f_n = \frac{n}{2L}\sqrt{\frac{F_\mathrm{T}}{\mu}}, \qquad n = 1, 2, 3, \dots $$ {#eq:mus-string-modes}
-This is the law of the string, as M2 derives it (@eq:stw-string-frequencies). It holds for a thin, flexible string of one mass per length, fixed at both ends and swinging with a small amplitude. The frequencies are whole multiples of the lowest one, the fundamental $f_1$. These multiples are the [[harmonic|harmonics]] of the string, and the [[fundamental-frequency|fundamental frequency]] is the pitch we hear.
+This is the law of the string, as M2 derives it (@eq:stw-string-frequencies). It holds for a thin, flexible string of one mass per length, fixed at both ends and swinging with a small amplitude. The frequencies are whole multiples of the lowest one, the fundamental $f_1$. These multiples are the [harmonics]{.idx} of the string, and the [fundamental frequency]{.idx} is the pitch we hear.
 
 A plucked string swings in many of its modes at once. @fig:mus-harmonics shows the frequencies of the first modes of the A string of a guitar. They lie on a straight line through zero. The ear hears the mix as one note at the pitch of $f_1$, coloured by the others. Later in this chapter the mix becomes the timbre of the note.
 
@@ -50,7 +50,7 @@ The high E string of a guitar is tuned to $\qty{329.6}{Hz}$. Its swinging length
 *Estimate.* The wave makes a round trip of $2L = \qty{1.3}{m}$ in each period, so its speed is about $1.3 \times 330$, some $\qty{430}{m/s}$. The tension is $\mu v^2$, about $4 \times 10^{-4} \times 1.8 \times 10^{5}$, some $\qty{70}{N}$.
 
 *Solution.* Solve @eq:mus-fundamental for the tension:
-$$ F_\mathrm{T} = \mu\,(2Lf_1)^2 = \qty{3.98e-4}{kg/m} \times (2 \times \qty{0.650}{m} \times \qty{329.6}{Hz})^2 = \qty{73.0}{N} . $$
+$$ F_\mathrm{T} = \mu\,(2Lf_1)^2 = \qty{3.98e-4}{kg/m} \times (2 \times \qty{0.650}{m} \times \qty{329.6}{Hz})^2 = \qty{73.1}{N} . $$
 
 *Check.* That is the weight of a mass of $\qty{7.4}{kg}$, a heavy bag of shopping, hung on a wire a quarter of a millimetre across. A guitar has six such strings, so its neck carries some $\qty{400}{N}$.
 :::

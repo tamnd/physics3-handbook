@@ -19,7 +19,7 @@ Use the extract `speed.csv` of the data set `speed-of-sound-air` [@cramer1993]. 
 :::
 
 ::: exercise exr:mus-decibel (Loud and soft) {level=1 kind=computation}
-Use @eq:mus-decibel. (a) What pressure amplitude does a sound of $\qty{94}{dB}$ have? (b) A rock concert is at $\qty{110}{dB}$ and a talk at $\qty{60}{dB}$. By what factor do their pressure amplitudes differ? (c) What fraction of $\const{atm}$ is the pressure amplitude of a sound of $\qty{120}{dB}$?
+Use @eq:mus-decibel. (a) What pressure amplitude does a sound of 94 dB have? (b) A rock concert is at 110 dB and a talk at 60 dB. By what factor do their pressure amplitudes differ? (c) What fraction of $\const{atm}$ is the pressure amplitude of a sound of 120 dB?
 :::
 
 ## Strings

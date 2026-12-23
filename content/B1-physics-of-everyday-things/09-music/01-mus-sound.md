@@ -63,10 +63,10 @@ A loud note and a soft note can have the same pitch. What changes is the size of
 
 So loudness is given on a log scale, in decibels. The sound level of a sound with the pressure amplitude $p$ is
 $$ L_p = 20\log_{10}\frac{p}{p_0}\ \mathrm{dB}, \qquad p_0 = \qty{20}{µPa} . $$ {#eq:mus-decibel}
-Here $p$ and $p_0$ are both amplitudes of the same kind, and the scale is the one that sound meters use. The faintest sound is $\qty{0}{dB}$, a talk at $\qty{0.02}{Pa}$ is $\qty{60}{dB}$, and the sound that hurts is $\qty{120}{dB}$. A sound with twice the pressure amplitude is $\qty{6}{dB}$ louder. The decibel and the way the ear weighs each frequency belong to acoustics, and M6 treats them in full. For this chapter, loudness and pitch are separate: one is the amplitude, the other the frequency.
+Here $p$ and $p_0$ are both amplitudes of the same kind, and the scale is the one that sound meters use. The faintest sound is 0 dB, a talk at $\qty{0.02}{Pa}$ is 60 dB, and the sound that hurts is 120 dB. A sound with twice the pressure amplitude is 6 dB louder. The decibel and the way the ear weighs each frequency belong to acoustics, and M6 treats them in full. For this chapter, loudness and pitch are separate: one is the amplitude, the other the frequency.
 
 ::: check chk:mus-sound
 1. You see lightning and hear the thunder $\qty{6.0}{s}$ later, in air at $\qty{20}{°C}$. How far away was the flash?
 2. Find the wavelength of the lowest note of a guitar, $\qty{82.4}{Hz}$, in air at $\qty{0}{°C}$.
-3. A street is at $\qty{80}{dB}$ and a quiet room at $\qty{40}{dB}$. By what factor do their pressure amplitudes differ?
+3. A street is at 80 dB and a quiet room at 40 dB. By what factor do their pressure amplitudes differ?
 :::

@@ -8,7 +8,7 @@ title: Summary
 - In dry air the speed of sound grows as $\sqrt{T}$, $v = \qty{331.45}{m/s}\,\sqrt{T/\qty{273.15}{K}}$ (@eq:mus-sound-speed): $\qty{343.36}{m/s}$ at $\qty{20}{°C}$, and $\qty{0.59}{m/s}$ more for each degree.
 - A wave moves one wavelength in each period, so $v = f\lambda$ (@eq:mus-wave-speed). The source sets $f$, and the air sets $v$.
 - The ear hears the frequency as the pitch, from about $\qty{20}{Hz}$ to $\qty{20}{kHz}$. An octave is a factor of 2 in frequency.
-- Loudness is the amplitude. The sound level is $L_p = 20\log_{10}(p/p_0)\ \mathrm{dB}$ with $p_0 = \qty{20}{µPa}$ (@eq:mus-decibel); twice the amplitude adds $\qty{6}{dB}$.
+- Loudness is the amplitude. The sound level is $L_p = 20\log_{10}(p/p_0)\ \mathrm{dB}$ with $p_0 = \qty{20}{µPa}$ (@eq:mus-decibel); twice the amplitude adds 6 dB.
 
 *Strings.*
 
@@ -58,7 +58,8 @@ title: Summary
 | $\mu$ | the mass per length of a string | @sec:mus-strings |
 | $L$ | the swinging length of a string, or the length of a pipe | @sec:mus-strings |
 | $n$ | the number of a mode | @sec:mus-strings |
-| $f_n$, $f_1$ | the frequency of mode $n$, and the fundamental | @sec:mus-strings |
+| $f_n$ | the frequency of mode $n$ of a string or a pipe | @sec:mus-strings |
+| $f_1$ | the fundamental frequency, the lowest frequency of a string or a pipe | @sec:mus-strings |
 | $\lambda_n$ | the wavelength of mode $n$ | @sec:mus-strings |
 | $\rho$ | the density of a wire, or of air | @sec:mus-strings |
 | $d$ | the width of a wire | @sec:mus-strings |
