@@ -466,6 +466,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the ratio of the water of a city to the water of its homes
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the radius of a raindrop
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the size of the region of an electron; the distance to the Sun
@@ -2386,6 +2389,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: an area
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the area of the cross-section of a body, the circle that faces the air
       # F1 chapter 2, Orders of magnitude
       - scope: F1/02-orders-of-magnitude
         meaning: the factor of a power law
@@ -2908,6 +2914,9 @@ symbols:
       # F2 chapter 1, Why measure
       - scope: F2/01-why-measure
         meaning: the speed of the coil of a Kibble balance
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the speed of a body relative to the air
       # A1 chapter 6, sections 03 and 04 (part B)
       - scope: A1/06-distances-to-the-stars
         meaning: the space velocity of a star relative to the Sun
@@ -3113,6 +3122,9 @@ symbols:
       # F1 chapter 1, Fermi problems
       - scope: F1/01-fermi-problems
         meaning: the upper bound of a guess
+      # S14 chapter 11, Drag
+      - scope: S14/11-drag-and-terminal-speed
+        meaning: the drag factor of a body in F_D = b v^2, in kg/m
       # Q1 chapter 3, Heat radiation and Planck's law
       - scope: Q1/03-heat-radiation
         meaning: the Wien displacement constant
@@ -4467,6 +4479,9 @@ symbols:
     macro: 'v_t'
     meaning: the terminal speed of the ball
     volume: B1
+    local:
+      - scope: S14
+        meaning: the terminal speed, at which the drag balances the weight
   - latex: "v'"
     macro: "v'"
     meaning: the speed of the ball at the end of the bounce
@@ -5094,6 +5109,12 @@ symbols:
     local:
       - scope: S14
         meaning: the part of the weight across the slope, into it
+  # S14 Motion and Newton's Laws, chapter 11
+  - latex: 'F_D'
+    macro: 'F_D'
+    meaning: the drag force of the air on a body, against its velocity relative to the air
+    concept: drag-force-s14
+    volume: S14
   - latex: '\theta_\mathrm{max}'
     macro: '\theta_\mathrm{max}'
     meaning: 'the largest angle of turn by one Thomson atom'
