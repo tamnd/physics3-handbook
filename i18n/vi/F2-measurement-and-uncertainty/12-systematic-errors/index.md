@@ -1,7 +1,7 @@
 ---
 title: Sai số hệ thống và lịch sử của các hằng số
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/index.md
-source_hash: "51fd9254"
+source_hash: "462f6181"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,7 +12,7 @@ reviewed_by: ""
 
 Năm 1917 Millikan công bố điện tích của electron với độ bất định một phần nghìn [@millikan1917, tr. 235]. Giá trị mà ngày nay ta coi là đúng nằm cách đó gần sáu lần độ bất định ấy. @fig:sys-opening cho thấy ông không phải trường hợp duy nhất. Các bài tổng quan năm 1955 và 1963 lệch gần bốn lần độ bất định chuẩn của chúng. Giá trị năm 1969 thì nhảy một khoảng lớn hơn bốn lần. Mỗi kết quả này là công trình của những người cẩn thận. Mỗi kết quả đều qua mọi phép thử độ lặp lại mà các Chương 3 đến 10 mô tả.
 
-Lấy trung bình các số đọc lặp lại thì loại bỏ được phần ngẫu nhiên của sai số, và chỉ phần đó. Một sai số như nhau trong mọi số đọc thì ở lại trong giá trị trung bình, dù có bao nhiêu số đọc. GUM yêu cầu hiệu chính cho mỗi hiệu ứng như thế đã được biết. Độ bất định của hiệu chính đi vào bảng ngân sách. Mối nguy là hiệu ứng mà không ai biết, vốn không có dòng nào trong bảng ngân sách. Tốc độ ánh sáng năm 1879 của Michelson, điện tích của Millikan và các giá trị khuyến nghị của các hằng số đều mang những hiệu ứng như thế. Lịch sử của chúng cho thấy điều đó xảy ra thường đến đâu, và các sai số đã được tìm ra như thế nào.
+Lấy trung bình các số đọc lặp lại thì loại bỏ được phần ngẫu nhiên của sai số, và chỉ phần đó. Một sai số như nhau trong mọi số đọc thì ở lại trong giá trị trung bình, dù có bao nhiêu số đọc. GUM yêu cầu hiệu chính cho mỗi hiệu ứng như thế đã được biết. Độ bất định của hiệu chính đi vào bảng ngân sách. Mối nguy là hiệu ứng mà không ai biết, vốn không có dòng nào trong bảng ngân sách. Tốc độ ánh sáng năm 1879 của Michelson, điện tích của Millikan và các giá trị khuyến nghị của các hằng số đều mang những hiệu ứng như thế. Lịch sử của chúng cho thấy điều đó xảy ra thường đến đâu, và các sai số đã được tìm ra như thế nào. Một cách phòng ngừa là **phân tích mù**, trong đó những người phân tích không được thấy kết quả cho tới khi mọi hiệu chính đã được ấn định.
 
 Chúng ta bắt đầu với câu hỏi sai số hệ thống là gì, và một hiệu chính làm gì với độ bất định. Sau đó là các cách tìm ra nó: thay đổi một điều kiện, dùng một phương pháp thứ hai, đo một giá trị đã biết, vẽ theo thời gian. 100 giá trị năm 1879 của Michelson là trường hợp nghiên cứu thứ nhất. Các hằng số đã dịch chuyển từ năm 1929 là trường hợp thứ hai.
 

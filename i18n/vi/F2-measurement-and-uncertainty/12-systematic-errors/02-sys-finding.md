@@ -1,7 +1,7 @@
 ---
 title: Tìm sai số hệ thống
 source: content/F2-measurement-and-uncertainty/12-systematic-errors/02-sys-finding.md
-source_hash: "559ae686"
+source_hash: "66e9b57b"
 translator: agent
 reviewed_by: ""
 ---
@@ -26,7 +26,7 @@ Phép thử này chỉ tìm ra một hiệu ứng nếu bạn thay đổi điề
 
 Hai phương pháp dựa trên vật lí khác nhau có các sai số hệ thống khác nhau. Nếu cả hai khớp nhau trong phạm vi độ bất định, không phương pháp nào có sai số đủ lớn để lộ ra. Nếu chúng không khớp, ít nhất một trong hai có sai số, và phép kiểm tra tính tương thích của Chương 8 cho biết bạn có thể chắc chắn đến đâu. Phép kiểm tra đó đã tìm ra độ trễ của âm thanh: quả bóng rơi và con lắc cho $\zeta = -3{,}45$ (@sec:cmb-free-fall-lab).
 
-Sự khớp nhau là bằng chứng yếu hơn vẻ ngoài của nó. Hai phương pháp có thể chung một sai số, chẳng hạn một thước dây đọc cả hai chiều dài, hoặc một hằng số mà cả hai cùng dùng. Và một kết quả khớp với điều bạn chờ đợi ít bị kiểm tra lại hơn một kết quả không khớp. Một **phân tích mù** giấu kết quả khỏi những người phân tích cho tới khi mọi hiệu chính đã được ấn định. Nó chống lại mối nguy đó, và nó xuất hiện ở phần sau của chương này.
+Sự khớp nhau là bằng chứng yếu hơn vẻ ngoài của nó. Hai phương pháp có thể chung một sai số, chẳng hạn một thước dây đọc cả hai chiều dài, hoặc một hằng số mà cả hai cùng dùng. Và một kết quả khớp với điều bạn chờ đợi ít bị kiểm tra lại hơn một kết quả không khớp. Một phân tích mù giấu kết quả khỏi những người phân tích cho tới khi mọi hiệu chính đã được ấn định. Nó chống lại mối nguy đó, và nó xuất hiện ở phần sau của chương này.
 
 ## Một giá trị đã biết
 
