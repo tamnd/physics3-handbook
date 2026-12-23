@@ -94,7 +94,7 @@ def sketch(c):
     pts = [f(0, ROOM), f(T0, ROOM)] + [f(T0 + (TEND - T0) * k / 120, sketch_level(T0 + (TEND - T0) * k / 120))
                                        for k in range(121)]
     c.path(pts, color="accent", width=style.CURVE)
-    c.label(f(T0, PEAK), r"\text{tap}", pos="left", gap=4)
+    c.label(f(T0, PEAK), r"\text{tap}", pos="above right", gap=3)
     c.label(f(TEND, ROOM), r"\text{room}", pos="below left", gap=3)
 
 

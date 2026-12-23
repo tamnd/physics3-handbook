@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/Q1-modern-physics/07-radioactivity/solutions.md
-source_hash: "69226ae7"
+source_hash: "dd7f24bb"
 translator: agent
 reviewed_by: ""
 ---
@@ -36,6 +36,12 @@ reviewed_by: ""
 1. Nguyên tử mẹ có $Z$ electron, còn nguyên tử con có $Z + 1$ electron. Electron phát ra bù vào phần chênh lệch, nên khối lượng nguyên tử ở hai vế ứng với cùng số electron. Chỉ có năng lượng liên kết nhỏ của các electron là bị bỏ qua.
 2. Trên đường thẳng, $\log_{10}(t_{1/2}/\mathrm{s}) = -54{,}459 + 142{,}005/\sqrt{Q_\alpha/\mathrm{MeV}}$. Đường này cho 9,05 ở $\qty{5}{MeV}$ và $-4{,}25$ ở $\qty{8}{MeV}$. Chất phát có $\qty{8}{MeV}$ có chu kì bán rã ngắn hơn, khoảng $10^{13}$ lần. Đường thẳng này lập cho poloni, nên với các nguyên tố khác, kết quả chỉ là ước lượng thô.
 3. Hai vật có tổng động lượng bằng không chỉ chia một năng lượng cố định theo một cách duy nhất. Vì vậy mọi hạt alpha đều nhận cùng một năng lượng. Electron có năng lượng trải rộng nghĩa là ở mỗi phân rã, một vật thứ ba lấy đi phần còn lại.
+:::
+
+::: answer chk:dcy-dating
+1. Tốc độ tạo ra cacbon 14 đã thay đổi theo thời gian, nên độ phóng xạ ban đầu không phải lúc nào cũng là $\qty{0.226}{Bq}$ cho mỗi gam. Ngoài ra, chu kì bán rã Libby ngắn hơn thực tế 2 phần trăm. Đường cong, được đo trên vòng năm của cây và các mẫu khác đã biết tuổi, hiệu chỉnh cả hai điều này. Sau 50 000 năm chỉ còn 0,23 phần trăm cacbon 14, và phông nền của máy đếm che lấp các phân rã của nó.
+2. Dung nham nóng chảy mất hết argon, nên khi dung nham đông cứng, đồng hồ bắt đầu với lượng argon 40 bằng không. Mẫu đá đã mất một nửa argon cho tỉ số $N_{\mathrm{Ar}}/N_{\mathrm{K}}$ chỉ bằng một nửa. Với đá trẻ, điều đó nghĩa là tuổi đo được chỉ khoảng một nửa tuổi thật: mẫu bazan của @ex:dcy-imnaha sẽ cho $\qty{8.74e6}{yr}$ thay vì $\qty{1.744e7}{yr}$.
+3. Thiên thạch sắt gần như không chứa urani, nên chì của chúng hầu như không tăng thêm kể từ khi hình thành. Các tỉ số của chúng nằm gần $a_0$ và $b_0$, tức chì lúc ban đầu, và cố định đầu dưới của đường thẳng. Các thiên thạch đá chứa nhiều urani hơn, nên đã dịch chuyển lên xa trên đường thẳng và cố định hệ số góc của nó.
 :::
 
 ## Bài tập
@@ -211,4 +217,64 @@ Theo @eq:dcy-q-beta, $Q_{\beta^-} = \qty{3019.89}{keV} - \qty{2863.42}{keV} = \q
 ::: solution exr:dcy-potassium-branches
 1. Với nhánh beta trừ, @eq:dcy-q-beta cho $Q = -33535{,}5 + 34846{,}4 = \qty{1310.9}{keV}$. Khi bắt electron, nguyên tử kali 40 biến thành nguyên tử argon 40, và số electron ở hai vế bằng nhau. Vậy $Q = -33535{,}5 + 35039{,}9 = \qty{1504.4}{keV}$.
 2. Trong phân rã pozitron, hạt nhân mất một điện tích, nên nguyên tử con phải bỏ đi một trong $Z$ electron của nó. Cả electron đó và pozitron được tạo ra đều phải trả bằng hiệu khối lượng. Vì vậy các khối lượng nguyên tử phải chênh nhau hơn $2m_ec^2$, và động năng lớn nhất của pozitron là $\qty{1504.4}{keV} - \qty{1022.0}{keV} = \qty{482.4}{keV}$. Kali 40 phát được pozitron, và NUBASE2020 ghi rằng nhánh này cùng với bắt electron chiếm 10,72 phần trăm số phân rã của nó [@kondev2021].
+:::
+
+::: answer exr:dcy-charcoal
+$\qty{8041}{yr}$, và tuổi quy ước là $\qty{7855}{yr}$ BP.
+:::
+
+::: solution exr:dcy-charcoal
+Tỉ số là $A_0/A = 0{,}226/0{,}085 = 2{,}6588$, và $\ln 2{,}6588 = 0{,}97788$. Theo @eq:dcy-age, $t = (\qty{5700}{yr}/0{,}693147) \times 0{,}97788 = \qty{8041}{yr}$. Cũng công thức đó với 5568 năm cho $\qty{7855}{yr}$ BP. Tuổi quy ước ngắn hơn 2,3 phần trăm, đúng bằng mức chênh lệch giữa hai chu kì bán rã.
+:::
+
+::: answer exr:dcy-young-lava
+$\qty{1.72e5}{yr}$.
+:::
+
+::: solution exr:dcy-young-lava
+Với $\lambda/\lambda_{\mathrm{e}} = 5{,}543/0{,}581 = 9{,}540$, @eq:dcy-kar-age cho $t = \ln(1 + 9{,}540 \times 10^{-5})/\qty{5.543e-10}{yr^{-1}} = \qty{1.721e5}{yr}$.
+:::
+
+::: answer exr:dcy-kar-short
+Dạng rút gọn cho $\qty{1.752e7}{yr}$ so với $\qty{1.744e7}{yr}$, tức lớn hơn 0,5 phần trăm.
+:::
+
+::: solution exr:dcy-kar-short
+Đặt $x = (\lambda/\lambda_{\mathrm{e}})(N_{\mathrm{Ar}}/N_{\mathrm{K}})$. Khi $\lambda t \ll 1$ thì $x$ cũng nhỏ, và $\ln(1 + x) \approx x$. Khi đó $t \approx x/\lambda = N_{\mathrm{Ar}}/(\lambda_{\mathrm{e}} N_{\mathrm{K}})$. Trong thời gian ngắn, lượng kali hầu như không giảm, nên argon tích tụ với tốc độ không đổi $\lambda_{\mathrm{e}} N_{\mathrm{K}}$. Với mẫu bazan, $N_{\mathrm{Ar}}/N_{\mathrm{K}} = 1{,}0179 \times 10^{-3}$, và dạng rút gọn cho $1{,}0179 \times 10^{-3}/\qty{5.81e-11}{yr^{-1}} = \qty{1.752e7}{yr}$. Công thức đầy đủ cho $\qty{1.744e7}{yr}$, nên dạng rút gọn lớn hơn 0,5 phần trăm, vì $x = 0{,}0097$ nhỏ nhưng không bằng không.
+:::
+
+::: answer exr:dcy-patterson-slope
+$t = \qty{4.557e9}{yr}$.
+:::
+
+::: solution exr:dcy-patterson-slope
+Gọi vế phải của @eq:dcy-isochron là $f(t)$, với $\lambda_{235} = \qty{9.72e-10}{yr^{-1}}$ và $\lambda_{238} = \qty{1.537e-10}{yr^{-1}}$. Khi đó $f(\qty{4.55e9}{yr}) = 0{,}5900$ và $f(\qty{4.56e9}{yr}) = 0{,}5940$. Hệ số góc 0,5927 nằm giữa hai giá trị này, và chia đôi khoảng thêm vài lần nữa cho $t = \qty{4.557e9}{yr}$. Bài báo của Patterson cho $(4{,}55 \pm 0{,}07) \times 10^{9}$ năm.
+:::
+
+::: answer exr:dcy-background-energy
+$\qty{0.168}{J}$.
+:::
+
+::: solution exr:dcy-background-energy
+Với tia gamma $w_R = 1$, và với liều phân bố đều khắp cơ thể thì liều hiệu dụng bằng liều tương đương. Vậy $D = \qty{2.4}{mGy} = \qty{2.4e-3}{J/kg}$, và trong năm đó cơ thể hấp thụ $\qty{2.4e-3}{J/kg} \times \qty{70}{kg} = \qty{0.168}{J}$. Đó là năng lượng cần để nâng một quả táo $\qty{100}{g}$ lên cao $\qty{17}{cm}$. Năng lượng ít như vậy vẫn có thể gây hại, vì mỗi tia để lại năng lượng của nó trong một số ít phân tử và có thể làm chúng vỡ ra.
+:::
+
+::: answer exr:dcy-alpha-weight
+$\qty{20}{mSv}$; $\qty{20}{mGy}$ tia gamma.
+:::
+
+::: solution exr:dcy-alpha-weight
+Với $w_R = 20$ cho hạt alpha, $H = 20 \times \qty{1}{mGy} = \qty{20}{mSv}$. Tia gamma có $w_R = 1$, nên cần liều hấp thụ $\qty{20}{mGy}$ để có cùng liều tương đương.
+:::
+
+::: answer exr:dcy-c14-inventory
+Khoảng $2{,}2 \times 10^{30}$ nguyên tử, tức 50 tấn.
+:::
+
+::: hint exr:dcy-c14-inventory
+Coi như sự tạo thành và sự phân rã cân bằng nhau. Ở trạng thái ổn định đó, số nguyên tử được tạo ra mỗi giây bằng độ phóng xạ $\lambda N$.
+:::
+
+::: solution exr:dcy-c14-inventory
+Trái Đất có bán kính $\qty{6371}{km}$, nên có diện tích $4\pi R^2 = \qty{5.10e18}{cm^2}$. Vậy mỗi giây Trái Đất tạo ra $P = 1{,}64 \times 5{,}10 \times 10^{18} = \qty{8.37e18}{s^{-1}}$ nguyên tử cacbon 14. Ở trạng thái ổn định $\lambda N = P$, nên $N = P\tau$ với thời gian sống trung bình $\tau = \qty{5700}{yr}/0{,}693147 = \qty{8223}{yr} = \qty{2.595e11}{s}$. Kết quả là $N = 2{,}17 \times 10^{30}$ nguyên tử. Với khối lượng mol $\qty{14.003}{g/mol}$, khối lượng của chúng là $\qty{5.05e7}{g}$, khoảng 50 tấn.
 :::

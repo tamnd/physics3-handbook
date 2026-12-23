@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="302.12pt" height="180.42pt" viewBox="0 0 302.12 180.42">
 <!-- figure q1-07-geiger-nuttall from figs/Q1/q1-07-geiger-nuttall.py, function geiger_nuttall; fig:dcy-geiger-nuttall -->
-<metadata id="m3-figure">{"name": "q1-07-geiger-nuttall", "source": "figs/Q1/q1-07-geiger-nuttall.py", "function": "geiger_nuttall", "labels": ["fig:dcy-geiger-nuttall"], "sha256": "38ffdedd101dc379dcb8bb89a82707b4899e94980a9e0d29b5d8d2fbebe2e21d", "sidecar": "50b43aa37004e6801e5c44eea725f8c1194d3fbb2bc6dd7ebd73b1a66ea23b7f", "alt": "The vertical axis is the base-ten logarithm of the half-life in seconds, from minus 8 to 9. The horizontal axis is one over the square root of the Q value in MeV, from 0.32 to 0.45. Six dots labelled Po-212, Po-214, Po-216, Po-218, Po-210 and Po-208 rise from the lower left to the upper right. A straight fitted line passes among them; the dots lie within 0.7 of it."}</metadata>
+<metadata id="m3-figure">{"name": "q1-07-geiger-nuttall", "source": "figs/Q1/q1-07-geiger-nuttall.py", "function": "geiger_nuttall", "labels": ["fig:dcy-geiger-nuttall"], "sha256": "6b3aa13bdcb684b6e272eea964a8746612f8211ebde0f655f13cd4f5e60fdd2b", "sidecar": "50b43aa37004e6801e5c44eea725f8c1194d3fbb2bc6dd7ebd73b1a66ea23b7f", "alt": "The vertical axis is the base-ten logarithm of the half-life in seconds, from minus 8 to 9. The horizontal axis is one over the square root of the Q value in MeV, from 0.32 to 0.45. Six dots labelled Po-212, Po-214, Po-216, Po-218, Po-210 and Po-208 rise from the lower left to the upper right. A straight fitted line passes among them; the dots lie within 0.7 of it."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -271,21 +271,21 @@
 <use xlink:href="#glyph-3-4" x="71.265" y="126.953"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="96.474" y="98.481"/>
-<use xlink:href="#glyph-2-1" x="99.244" y="98.481"/>
-<use xlink:href="#glyph-2-7" x="102.015" y="98.481"/>
+<use xlink:href="#glyph-2-4" x="121.107" y="112.02"/>
+<use xlink:href="#glyph-2-1" x="123.878" y="112.02"/>
+<use xlink:href="#glyph-2-7" x="126.648" y="112.02"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="105.282" y="101.833"/>
-<use xlink:href="#glyph-3-4" x="110.117" y="101.833"/>
+<use xlink:href="#glyph-3-7" x="129.915" y="115.372"/>
+<use xlink:href="#glyph-3-4" x="134.751" y="115.372"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="136.428" y="71.949"/>
-<use xlink:href="#glyph-2-1" x="139.198" y="71.949"/>
-<use xlink:href="#glyph-2-5" x="141.969" y="71.949"/>
+<use xlink:href="#glyph-2-4" x="161.032" y="85.51"/>
+<use xlink:href="#glyph-2-1" x="163.803" y="85.51"/>
+<use xlink:href="#glyph-2-5" x="166.574" y="85.51"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-3-7" x="145.236" y="75.301"/>
-<use xlink:href="#glyph-3-4" x="150.071" y="75.301"/>
+<use xlink:href="#glyph-3-7" x="169.841" y="88.862"/>
+<use xlink:href="#glyph-3-4" x="174.676" y="88.862"/>
 </g>
 </svg>

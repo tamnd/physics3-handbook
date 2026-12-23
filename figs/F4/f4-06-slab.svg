@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="377.92pt" height="94.36pt" viewBox="0 0 377.92 94.36">
 <!-- figure f4-06-slab from figs/F4/f4-06-slab.py, function slab; fig:pde-slab -->
-<metadata id="m3-figure">{"name": "f4-06-slab", "source": "figs/F4/f4-06-slab.py", "function": "slab", "labels": ["fig:pde-slab"], "sha256": "4d328dae591faaa8c1fcb42c2ed3d1e6bda85827fbc2592a2d681ca71dbd947e", "alt": "(a) A long tube drawn from the side. A thin slice of it is shaded, with its left face at x and its right face at x plus delta x. An arrow labelled J of x enters the left face, and an arrow labelled J of x plus delta x leaves the right face. (b) A bell-shaped profile of the concentration u against x. Under the axis, small horizontal arrows point away from the centre on both sides, longest under the steepest parts of the bell and zero at its top."}</metadata>
+<metadata id="m3-figure">{"name": "f4-06-slab", "source": "figs/F4/f4-06-slab.py", "function": "slab", "labels": ["fig:pde-slab"], "sha256": "22e4fc5156a1905f2db2e9d833d9d5456fcd42ce462494640a7b9d82d8b4e1e9", "alt": "(a) A long tube drawn from the side. A thin slice of it is shaded, with its left face at x and its right face at x plus delta x. An arrow labelled J of x enters the left face, and an arrow labelled J of x plus delta x leaves the right face. (b) A bell-shaped profile of the concentration u against x. Under the axis, small horizontal arrows point away from the centre on both sides, longest under the steepest parts of the bell and zero at its top."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

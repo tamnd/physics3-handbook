@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/Q1-modern-physics/07-radioactivity/exercises.md
-source_hash: "97ec06ed"
+source_hash: "41cf9006"
 translator: agent
 reviewed_by: ""
 ---
@@ -93,4 +93,34 @@ Kali 40 phân rã theo hai cách: phân rã beta trừ thành canxi 40, và bắ
 
 1. Tìm năng lượng toả ra Q của mỗi nhánh từ các khối lượng nguyên tử.
 2. Phân rã pozitron tạo ra một pozitron và để lại nguyên tử con với một electron thừa. Chứng tỏ rằng phân rã này chỉ xảy ra được nếu hiệu các khối lượng nguyên tử lớn hơn $2m_ec^2 = \qty{1022.0}{keV}$. Kali 40 có phát được pozitron không, và nếu có thì động năng lớn nhất của pozitron là bao nhiêu?
+:::
+
+## Định tuổi và liều bức xạ
+
+::: exercise exr:dcy-charcoal (Than củi trong bếp lửa) {level=1 kind=computation}
+Than củi của một bếp lửa cổ cho $\qty{0.085}{Bq}$ trên mỗi gam cacbon, còn cacbon sống cho $\qty{0.226}{Bq}$ trên mỗi gam. Tìm tuổi của than với chu kì bán rã 5700 năm. Sau đó tìm tuổi cacbon phóng xạ quy ước của nó, tức tuổi tính với chu kì bán rã Libby 5568 năm.
+:::
+
+::: exercise exr:dcy-young-lava (Dung nham trẻ) {level=1 kind=computation}
+Một mẫu dung nham chứa $1{,}0 \times 10^{-5}$ nguyên tử argon 40 sinh ra do phân rã cho mỗi nguyên tử kali 40. Tìm tuổi của nó với các hằng số phóng xạ của @sec:dcy-dating.
+:::
+
+::: exercise exr:dcy-kar-short (Khoảng thời gian ngắn trên đồng hồ kali) {level=2 kind=derivation}
+Chứng tỏ rằng @eq:dcy-kar-age trở thành $t \approx N_{\mathrm{Ar}}/(\lambda_{\mathrm{e}} N_{\mathrm{K}})$ khi $\lambda t \ll 1$, và giải thích dạng rút gọn này bằng lời. Sai số của nó lớn bao nhiêu đối với mẫu bazan của @ex:dcy-imnaha?
+:::
+
+::: exercise exr:dcy-patterson-slope (Đường thẳng của chính Patterson) {level=2 kind=computation}
+Phép khớp của chính Patterson cho hệ số góc 0,5927. Dùng các hằng số phóng xạ của ông, tìm tuổi mà @eq:dcy-isochron cho với hệ số góc này. Một bảng giá trị thử hoặc một chương trình ngắn sẽ giúp ích.
+:::
+
+::: exercise exr:dcy-background-energy (Năng lượng của phông nền) {level=1 kind=computation}
+Một người nặng $\qty{70}{kg}$ nhận $\qty{2.4}{mSv}$ trong một năm. Giả sử toàn bộ liều này đến từ tia gamma phân bố đều khắp cơ thể. Cơ thể hấp thụ bao nhiêu năng lượng trong năm đó?
+:::
+
+::: exercise exr:dcy-alpha-weight (Liều alpha) {level=1 kind=computation}
+Hạt alpha từ các hạt nhân con của radon để lại liều hấp thụ $\qty{1}{mGy}$ trong mô của đường hô hấp. Tìm liều tương đương. Liều hấp thụ của tia gamma phải bằng bao nhiêu để cho cùng liều tương đương?
+:::
+
+::: exercise exr:dcy-c14-inventory (Toàn bộ cacbon 14 trên Trái Đất) {level=3 kind=estimation}
+Ước lượng khối lượng của toàn bộ cacbon 14 trên Trái Đất từ tốc độ tạo thành ở @sec:dcy-dating.
 :::

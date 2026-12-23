@@ -2,15 +2,15 @@
 title: Conditions for one answer
 ---
 
-How much must we know to predict a temperature? The diffusion equation has endless solutions: every straight line, every spreading bump of @sec:pde-diffusion, and every sum of them. The equation is a rule for how $u$ changes, and a rule needs a start and an edge to act on. This section asks which data fix one answer, and shows that they are enough.
+An equation by itself does not predict a temperature. The diffusion equation has endless solutions: every straight line, every spreading bump of @sec:pde-diffusion, and every sum of them. The equation is a rule for how $u$ changes, and a rule needs a start and an edge to act on. This section asks which data fix one answer, and shows that they are enough.
 
 ## What happened first
 
-How much must we know at the start? The diffusion equation has one derivative in time, so it needs one initial condition, the profile $u(x, 0)$ at the start. From it the equation gives the rate $\partial u/\partial t$ at every point, and so the next profile, and the one after. The wave equation has two derivatives in time. Like a mass on a spring, which needs a position and a velocity, a string needs its shape $u(x, 0)$ and its velocity $\partial u/\partial t(x, 0)$. The solution of d'Alembert (@eq:pde-dalembert) uses both. Laplace's equation has no time in it and needs no initial condition at all. Its only data are on the edge.
+The number of starting data follows from the derivatives in time. The diffusion equation has one derivative in time, so it needs one initial condition, the profile $u(x, 0)$ at the start. From it the equation gives the rate $\partial u/\partial t$ at every point, and so the next profile, and the one after. The wave equation has two derivatives in time. Like a mass on a spring, which needs a position and a velocity, a string needs its shape $u(x, 0)$ and its velocity $\partial u/\partial t(x, 0)$. The solution of d'Alembert (@eq:pde-dalembert) uses both. Laplace's equation has no time in it and needs no initial condition at all. Its only data are on the edge.
 
 ## What happens at the edge
 
-What can be fixed at the edge? There are three **kinds of boundary condition**, and @fig:pde-boundary-kinds draws one of each.
+At the edge there are three **kinds of boundary condition**, and @fig:pde-boundary-kinds draws one of each.
 
 1. A value: $u$ is given on the edge, a Dirichlet condition. A face pressed against a large bath of ice water has $T = \qty{0}{°C}$, and a string tied at its ends has $u = 0$ there.
 2. A flux: the slope $\partial u/\partial n$ along the outward normal is given, a Neumann condition. A heater film that delivers \qty{200}{W/m^2} into a face gives $-k\,\partial T/\partial n = \qty{-200}{W/m^2}$. An insulated face gives $\partial T/\partial n = 0$, and so does the free end of a string, held by a ring that slides on a smooth rod.
@@ -44,7 +44,7 @@ So $\nabla w = 0$, and $w$ is a constant, zero on the edge, so zero everywhere. 
 
 ## Too few conditions, or too many
 
-What goes wrong when a condition is missing, or one too many is given? Give the flux on the whole edge and nothing else, a pure Neumann problem. Then the argument above ends with $\nabla w = 0$, so $w$ is a constant, which need not be zero. The answer is fixed only up to a constant: $T$ and $T + \qty{5}{K}$ have the same fluxes. A steady state also needs the fluxes to balance. Integrate @eq:pde-laplace over the region, and the divergence theorem gives $\oint \partial u/\partial n\,\mathrm{d}s = 0$. If a plate takes in \qty{3}{W} and loses \qty{2}{W}, it warms without end and never reaches a steady state, as @exr:pde-neumann computes.
+A missing condition, or one too many, spoils the answer. Give the flux on the whole edge and nothing else, a pure Neumann problem. Then the argument above ends with $\nabla w = 0$, so $w$ is a constant, which need not be zero. The answer is fixed only up to a constant: $T$ and $T + \qty{5}{K}$ have the same fluxes. A steady state also needs the fluxes to balance. Integrate @eq:pde-laplace over the region, and the divergence theorem gives $\oint \partial u/\partial n\,\mathrm{d}s = 0$. If a plate takes in \qty{3}{W} and loses \qty{2}{W}, it warms without end and never reaches a steady state, as @exr:pde-neumann computes.
 
 Too many conditions harm too. Give Laplace's equation in $x > 0$ both the value and the slope on the line $x = 0$, as for a wave. Take $u(0, y) = 0$ and $\partial u/\partial x(0, y) = \sin(ny)/n$. The solution is $u = \sin(ny)\sinh(nx)/n^2$. As $n$ grows the data shrink, but the answer at $x = 1$ swells. For $n = 20$ the slope on the line is at most $0.05$, while $u$ at $x = 1$ reaches $\sinh 20/400 = 6.0646 \times 10^5$.
 

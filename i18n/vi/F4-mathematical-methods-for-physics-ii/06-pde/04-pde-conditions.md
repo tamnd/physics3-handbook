@@ -1,20 +1,20 @@
 ---
 title: Điều kiện cho đúng một đáp số
 source: content/F4-mathematical-methods-for-physics-ii/06-pde/04-pde-conditions.md
-source_hash: "7b2cc729"
+source_hash: "6d9f3b83"
 translator: agent
 reviewed_by: ""
 ---
 
-Phải biết bao nhiêu để dự đoán được nhiệt độ? Phương trình khuếch tán có vô số nghiệm: mọi đường thẳng, mọi chỗ lồi lan rộng ở @sec:pde-diffusion, và mọi tổng của chúng. Phương trình là quy tắc cho biết $u$ thay đổi ra sao, và quy tắc cần điểm khởi đầu và biên để tác động lên. Mục này hỏi dữ kiện nào chọn ra đúng một đáp số, và chứng tỏ chúng là đủ.
+Riêng phương trình thì chưa dự đoán được nhiệt độ. Phương trình khuếch tán có vô số nghiệm: mọi đường thẳng, mọi chỗ lồi lan rộng ở @sec:pde-diffusion, và mọi tổng của chúng. Phương trình là quy tắc cho biết $u$ thay đổi ra sao, và quy tắc cần điểm khởi đầu và biên để tác động lên. Mục này hỏi dữ kiện nào chọn ra đúng một đáp số, và chứng tỏ chúng là đủ.
 
 ## Điều đã xảy ra lúc đầu
 
-Lúc đầu cần biết bao nhiêu? Phương trình khuếch tán có một đạo hàm theo thời gian, nên cần một điều kiện ban đầu, phân bố $u(x, 0)$ lúc đầu. Từ đó phương trình cho tốc độ $\partial u/\partial t$ tại mọi điểm, rồi cho phân bố kế tiếp, rồi phân bố sau nữa. Phương trình sóng có hai đạo hàm theo thời gian. Giống vật nặng trên lò xo cần vị trí và vận tốc, sợi dây cần dạng $u(x, 0)$ và vận tốc $\partial u/\partial t(x, 0)$. Nghiệm d'Alembert (@eq:pde-dalembert) dùng cả hai. Phương trình Laplace không chứa thời gian và không cần điều kiện ban đầu nào. Dữ kiện duy nhất nằm trên biên.
+Số dữ kiện lúc đầu suy ra từ các đạo hàm theo thời gian. Phương trình khuếch tán có một đạo hàm theo thời gian, nên cần một điều kiện ban đầu, phân bố $u(x, 0)$ lúc đầu. Từ đó phương trình cho tốc độ $\partial u/\partial t$ tại mọi điểm, rồi cho phân bố kế tiếp, rồi phân bố sau nữa. Phương trình sóng có hai đạo hàm theo thời gian. Giống vật nặng trên lò xo cần vị trí và vận tốc, sợi dây cần dạng $u(x, 0)$ và vận tốc $\partial u/\partial t(x, 0)$. Nghiệm d'Alembert (@eq:pde-dalembert) dùng cả hai. Phương trình Laplace không chứa thời gian và không cần điều kiện ban đầu nào. Dữ kiện duy nhất nằm trên biên.
 
 ## Điều xảy ra ở biên
 
-Ở biên có thể cho trước điều gì? Có ba **loại điều kiện biên**, và @fig:pde-boundary-kinds vẽ mỗi loại một hình.
+Ở biên có ba **loại điều kiện biên**, và @fig:pde-boundary-kinds vẽ mỗi loại một hình.
 
 1. Giá trị: $u$ cho trước trên biên, gọi là điều kiện Dirichlet. Mặt áp vào bể nước đá lớn có $T = \qty{0}{°C}$, còn sợi dây buộc chặt hai đầu có $u = 0$ tại đó.
 2. Thông lượng: độ dốc $\partial u/\partial n$ theo pháp tuyến hướng ra ngoài cho trước, gọi là điều kiện Neumann. Màng đốt nóng đưa \qty{200}{W/m^2} vào một mặt cho $-k\,\partial T/\partial n = \qty{-200}{W/m^2}$. Mặt cách nhiệt cho $\partial T/\partial n = 0$, và đầu tự do của sợi dây cũng vậy, khi đầu ấy gắn với vòng trượt trên thanh trơn.
@@ -48,7 +48,7 @@ Vậy $\nabla w = 0$, và $w$ là hằng số, bằng không trên biên, nên b
 
 ## Quá ít điều kiện, hay quá nhiều
 
-Điều gì hỏng khi thiếu một điều kiện, hay thừa một điều kiện? Chỉ cho thông lượng trên toàn bộ biên và không gì khác, đó là bài toán Neumann thuần túy. Khi đó lập luận trên kết thúc với $\nabla w = 0$, nên $w$ là hằng số, không nhất thiết bằng không. Đáp số chỉ xác định sai khác một hằng số: $T$ và $T + \qty{5}{K}$ có cùng thông lượng. Trạng thái dừng còn đòi các thông lượng phải cân bằng. Lấy tích phân @eq:pde-laplace trên miền, và định lí divergence cho $\oint \partial u/\partial n\,\mathrm{d}s = 0$. Nếu tấm nhận vào \qty{3}{W} và mất \qty{2}{W}, nó nóng lên mãi và không bao giờ đạt trạng thái dừng, như @exr:pde-neumann tính.
+Thiếu một điều kiện, hay thừa một điều kiện, đều làm hỏng đáp số. Chỉ cho thông lượng trên toàn bộ biên và không gì khác, đó là bài toán Neumann thuần túy. Khi đó lập luận trên kết thúc với $\nabla w = 0$, nên $w$ là hằng số, không nhất thiết bằng không. Đáp số chỉ xác định sai khác một hằng số: $T$ và $T + \qty{5}{K}$ có cùng thông lượng. Trạng thái dừng còn đòi các thông lượng phải cân bằng. Lấy tích phân @eq:pde-laplace trên miền, và định lí divergence cho $\oint \partial u/\partial n\,\mathrm{d}s = 0$. Nếu tấm nhận vào \qty{3}{W} và mất \qty{2}{W}, nó nóng lên mãi và không bao giờ đạt trạng thái dừng, như @exr:pde-neumann tính.
 
 Quá nhiều điều kiện cũng gây hại. Cho phương trình Laplace trong $x > 0$ cả giá trị lẫn độ dốc trên đường $x = 0$, như với sóng. Lấy $u(0, y) = 0$ và $\partial u/\partial x(0, y) = \sin(ny)/n$. Nghiệm là $u = \sin(ny)\sinh(nx)/n^2$. Khi $n$ tăng, dữ kiện co lại, nhưng đáp số tại $x = 1$ phình ra. Với $n = 20$, độ dốc trên đường ấy nhiều nhất là $0{,}05$, trong khi $u$ tại $x = 1$ đạt $\sinh 20/400 = 6{,}0646 \times 10^5$.
 

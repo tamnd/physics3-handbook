@@ -6,11 +6,11 @@ What is left of heat flow and waves once nothing changes any more? A wall betwee
 
 ## When nothing changes
 
-What is left of the equation once the profile stops changing? In space the diffusion equation reads $\partial u/\partial t = D\,\nabla^2 u$, as in @sec:pde-diffusion. In a steady state $\partial u/\partial t = 0$, and $D$ is not zero, so
+Let the profile stop changing. In space the diffusion equation reads $\partial u/\partial t = D\,\nabla^2 u$, as in @sec:pde-diffusion. In a steady state $\partial u/\partial t = 0$, and $D$ is not zero, so
 $$ \nabla^2 u = \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} + \frac{\partial^2 u}{\partial z^2} = 0 , $$ {#eq:pde-laplace}
 Laplace's equation. The wave equation $\partial^2 u/\partial t^2 = c^2\,\nabla^2 u$ of @sec:pde-wave gives the same equation for a membrane at rest. E1, Chapter 4 met it for the electric potential in a region with no charge. A function that obeys it is harmonic, as in Chapter 1.
 
-What does @eq:pde-laplace say? The rate of change of $u$ follows the sum of the three curvatures, so in a steady state they cancel. Where the profile bends down along $x$, it bends up along $y$ or $z$. In one dimension only one curvature is left, so $\mathrm{d}^2 u/\mathrm{d}x^2 = 0$ and the profile is a straight line. The heat flux $q = -k\,\mathrm{d}T/\mathrm{d}x$ is then the same at every depth, and the heat that enters one face leaves by the other.
+@eq:pde-laplace is a statement about curvature. The rate of change of $u$ follows the sum of the three curvatures, so in a steady state they cancel. Where the profile bends down along $x$, it bends up along $y$ or $z$. In one dimension only one curvature is left, so $\mathrm{d}^2 u/\mathrm{d}x^2 = 0$ and the profile is a straight line. The heat flux $q = -k\,\mathrm{d}T/\mathrm{d}x$ is then the same at every depth, and the heat that enters one face leaves by the other.
 
 ::: example ex:pde-wall (Heat through a brick wall)
 A brick wall is \qty{0.20}{m} thick, with $k = \qty{0.72}{W/(m.K)}$. After a day of steady weather its inner face is at \qty{20}{°C} and its outer face at \qty{5}{°C}. Find the temperature in the middle of the wall, and the heat lost through \qty{10}{m^2} of it.
@@ -32,7 +32,7 @@ The steady temperature in the brick wall of @ex:pde-wall (accent), from \qty{20}
 
 ## Sources: Poisson's equation
 
-What changes when heat is made inside the body? A wire that carries a current, setting concrete and rock with radioactive atoms all release heat. Let $p$ be the heat released in each cubic metre in each second, in \unit{W/m^3}. The energy count of @sec:pde-diffusion gains $p$ on its right side, $\rho c_p\,\partial T/\partial t = k\,\nabla^2 T + p$. In a steady state $k\,\nabla^2 T = -p$. The electric potential of E1, Chapter 4 obeys $\nabla^2 V = -\rho/\varepsilon_0$ in a region with the charge density $\rho$. Both have the form
+Heat made inside the body adds one term. A wire that carries a current, setting concrete and rock with radioactive atoms all release heat. Let $p$ be the heat released in each cubic metre in each second, in \unit{W/m^3}. The energy count of @sec:pde-diffusion gains $p$ on its right side, $\rho c_p\,\partial T/\partial t = k\,\nabla^2 T + p$. In a steady state $k\,\nabla^2 T = -p$. The electric potential of E1, Chapter 4 obeys $\nabla^2 V = -\rho/\varepsilon_0$ in a region with the charge density $\rho$. Both have the form
 $$ \nabla^2 u = -f , $$ {#eq:pde-poisson}
 Poisson's equation, with the source $f = p/k$ or $f = \rho/\varepsilon_0$. Where $f = 0$ it is Laplace's equation again.
 
@@ -40,7 +40,7 @@ A source bends the profile. In one dimension $u'' = -f$, so a positive source ma
 
 ## Heat in a plate
 
-Can a steady state in two dimensions be found without the methods of later chapters? Most cannot, but one can be written down at once. A large thin plate fills the half plane $y \ge 0$, and its faces are insulated, so heat flows only in the plane. Its edge $y = 0$ is held at \qty{20}{°C}, except a heater strip $|x| < a$ at \qty{60}{°C}, with $a = \qty{1}{cm}$. Seen from a point $(x, y)$ of the plate, the heater fills the angle $\varphi$ between the lines to its two ends. The steady temperature is
+Most steady states in two dimensions need the methods of later chapters, but one can be written down at once. A large thin plate fills the half plane $y \ge 0$, and its faces are insulated, so heat flows only in the plane. Its edge $y = 0$ is held at \qty{20}{°C}, except a heater strip $|x| < a$ at \qty{60}{°C}, with $a = \qty{1}{cm}$. Seen from a point $(x, y)$ of the plate, the heater fills the angle $\varphi$ between the lines to its two ends. The steady temperature is
 $$ T = \qty{20}{°C} + \qty{40}{K}\,\frac{\varphi}{\pi} . $$ {#eq:pde-plate}
 
 Test the edge first. A point on the heater sees its two ends in opposite directions, so $\varphi = \pi$ and $T = \qty{60}{°C}$. A point on the edge outside the heater sees both ends in the same direction, so $\varphi = 0$ and $T = \qty{20}{°C}$. Now test the equation. With $z = x + iy$, the angle is $\varphi = \arg(z - a) - \arg(z + a)$, the imaginary part of $\ln\bigl((z - a)/(z + a)\bigr)$. That function is analytic in the plate, and Chapter 1 showed that its imaginary part is harmonic. So @eq:pde-plate obeys @eq:pde-laplace and meets the edge, and @sec:pde-conditions shows that no other temperature does.
@@ -53,7 +53,7 @@ The steady temperature of a plate with a heater strip of half-width $a = \qty{1}
 
 ## The mean-value rule
 
-What does a harmonic function do on average? Pick a point of the plate and draw a circle of radius $r$ round it. If $u$ is harmonic on the whole disc, its mean on the circle equals its value at the centre:
+A harmonic function obeys a rule of averages. Pick a point of the plate and draw a circle of radius $r$ round it. If $u$ is harmonic on the whole disc, its mean on the circle equals its value at the centre:
 $$ u(x_0, y_0) = \frac{1}{2\pi}\int_0^{2\pi} u(x_0 + r\cos\theta,\ y_0 + r\sin\theta)\,\mathrm{d}\theta . $$ {#eq:pde-mean-value}
 In @fig:pde-mean-value the centre is at $(\qty{1.5}{cm}, \qty{1.5}{cm})$, where $T = \qty{29.02}{°C}$. On the circle of radius \qty{1}{cm} round it, $T$ runs from \qty{24.31}{°C} to \qty{38.00}{°C}, and its mean is \qty{29.02}{°C}.
 
@@ -61,7 +61,7 @@ In @fig:pde-mean-value the centre is at $(\qty{1.5}{cm}, \qty{1.5}{cm})$, where 
 The mean-value rule in the plate of @fig:pde-plate. (a) A circle of radius $r = \qty{1}{cm}$ (accent) round the point $(\qty{1.5}{cm}, \qty{1.5}{cm})$, where $T = \qty{29.02}{°C}$. (b) The temperature on the circle against the angle $\theta$ from the $x$ direction (accent). It peaks at \qty{38.00}{°C} on the side towards the heater and falls to \qty{24.31}{°C}, and its mean (dashed) is \qty{29.02}{°C}, the value at the centre.
 :::
 
-Why does the rule hold? Let $M(r)$ be the mean on the circle of radius $r$. Differentiate under the integral:
+The rule follows from a short calculation. Let $M(r)$ be the mean on the circle of radius $r$. Differentiate under the integral:
 $$ M'(r) = \frac{1}{2\pi}\int_0^{2\pi} \frac{\partial u}{\partial r}\,\mathrm{d}\theta = \frac{1}{2\pi r}\oint \nabla u \cdot \mathbf{n}\,\mathrm{d}s = \frac{1}{2\pi r}\iint \nabla^2 u\,\mathrm{d}A = 0 . $$
 The middle step writes $\mathrm{d}s = r\,\mathrm{d}\theta$, and the next one is the divergence theorem of F3, Chapter 8. So $M$ does not depend on $r$. As $r \to 0$ the circle shrinks onto its centre, and $M$ tends to $u(x_0, y_0)$. In space the same steps give the mean over a sphere.
 

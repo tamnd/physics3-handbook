@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="319.53pt" height="193.11pt" viewBox="0 0 319.53 193.11">
 <!-- figure b1-07-lab-salt from figs/B1/b1-07-lab-salt.py, function lab_salt; fig:bol-lab-salt -->
-<metadata id="m3-figure">{"name": "b1-07-lab-salt", "source": "figs/B1/b1-07-lab-salt.py", "function": "lab_salt", "labels": ["fig:bol-lab-salt"], "sha256": "abe1194db8593e0c3694bd5e4a3059cab83e02f4a5c23405289197b8596e2cba", "sidecar": "4dbcf6ceae086a43092e9e0e64b8bcf7a341939bed4139e2df6a7beff809dfc8", "alt": "A graph of the freezing temperature of salt water in degrees Celsius, from 0 down to -25, against the salt by mass in percent, from 0 to 25. A solid curve falls from 0 °C at no salt, bending down, to a horizontal line at -21.2 °C, which it meets at 23.2 %; the meeting is labelled eutectic point. A dashed curve runs close to the solid one. Four dots lie near the solid curve, at 5, 10, 15 and 20 %, at -2.8, -7.0, -10.9 and -16.8 °C. An open circle at 23.2 % and -20.6 °C sits a little above the line. At the top right a dot explains the dots, simulated readings, and an open circle explains the open circle, salt in excess."}</metadata>
+<metadata id="m3-figure">{"name": "b1-07-lab-salt", "source": "figs/B1/b1-07-lab-salt.py", "function": "lab_salt", "labels": ["fig:bol-lab-salt"], "sha256": "abe1194db8593e0c3694bd5e4a3059cab83e02f4a5c23405289197b8596e2cba", "sidecar": "325f1da765be0cffdd213f597d744477d4eaa32a73d683ef4b22260d1e6b1da3", "alt": "A graph of the freezing temperature of salt water in degrees Celsius, from 0 down to -25, against the salt by mass in percent, from 0 to 25. A solid curve falls from 0 °C at no salt, bending down, to a horizontal line at -21.2 °C, which it meets at 23.2 %; the meeting is labelled eutectic point. A dashed curve runs close to the solid one. Four dots lie near the solid curve, at 5, 10, 15 and 20 %, at -2.8, -7.0, -10.9 and -16.8 °C. An open circle at 23.2 % and -20.6 °C sits a little above the line. At the top right a dot explains the dots, simulated readings, and an open circle explains the open circle, salt in excess."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">
@@ -77,7 +77,7 @@
 <path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.23 0.09 C 2.81 0.09 3.25 -0.11 3.55 -0.41 C 3.95 -0.8 4.12 -1.36 4.12 -1.91 C 4.12 -2.84 3.62 -3.92 2.25 -3.92 C 1.67 -3.92 1.19 -3.67 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.36 -2.91 3.36 -1.62 C 3.36 -0.5 2.78 -0.22 2.36 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.39 -5.89 C 2.3 -5.92 2.2 -5.91 2.11 -5.89 C 1.84 -5.48 1.44 -5 1.11 -4.64 C 1.17 -4.56 1.23 -4.5 1.31 -4.48 C 1.66 -4.69 1.95 -4.94 2.23 -5.23 C 2.5 -4.95 2.81 -4.7 3.16 -4.48 C 3.23 -4.5 3.31 -4.58 3.36 -4.64 C 3.05 -5 2.66 -5.47 2.39 -5.89 Z M 3.59 -6.36 L 3.12 -5.52 C 3.06 -5.42 3.05 -5.39 3.05 -5.31 C 3.05 -5.27 3.09 -5.22 3.14 -5.22 C 3.17 -5.22 3.23 -5.25 3.33 -5.36 L 4.05 -6.14 L 4.03 -6.22 C 3.88 -6.38 3.72 -6.38 3.67 -6.38 C 3.66 -6.38 3.61 -6.38 3.59 -6.36 Z M 3.59 -6.36 "/>
 </g>
 <g id="glyph-2-13">
-<path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.23 0.09 C 2.81 0.09 3.25 -0.11 3.55 -0.41 C 3.95 -0.8 4.12 -1.36 4.12 -1.91 C 4.12 -2.84 3.62 -3.92 2.25 -3.92 C 1.67 -3.92 1.19 -3.67 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.36 -2.91 3.36 -1.62 C 3.36 -0.5 2.78 -0.22 2.36 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.12 -3.61 "/>
+<path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.23 0.09 C 2.81 0.09 3.25 -0.11 3.55 -0.41 C 3.95 -0.8 4.12 -1.36 4.12 -1.91 C 4.12 -2.84 3.62 -3.92 2.25 -3.92 C 1.67 -3.92 1.19 -3.67 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.36 -2.91 3.36 -1.62 C 3.36 -0.5 2.78 -0.22 2.36 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 1.73 1.39 C 1.73 1.62 1.94 1.86 2.16 1.86 C 2.41 1.86 2.62 1.61 2.62 1.42 C 2.62 1.22 2.44 0.97 2.19 0.97 C 1.98 0.97 1.73 1.17 1.73 1.39 Z M 1.73 1.39 "/>
 </g>
 <g id="glyph-2-14">
 <path d="M 0.36 -1.83 C 0.36 -0.92 0.97 0.09 2.23 0.09 C 2.81 0.09 3.25 -0.11 3.55 -0.41 C 3.95 -0.8 4.12 -1.36 4.12 -1.91 C 4.12 -2.84 3.62 -3.92 2.25 -3.92 C 1.67 -3.92 1.19 -3.67 0.86 -3.3 C 0.53 -2.91 0.36 -2.39 0.36 -1.83 Z M 2.12 -3.61 C 2.89 -3.61 3.36 -2.91 3.36 -1.62 C 3.36 -0.5 2.78 -0.22 2.36 -0.22 C 1.44 -0.22 1.14 -1.34 1.14 -2.03 C 1.14 -2.81 1.33 -3.61 2.12 -3.61 Z M 2.39 -5.89 C 2.3 -5.92 2.2 -5.91 2.11 -5.89 C 1.84 -5.48 1.44 -5 1.11 -4.64 C 1.17 -4.56 1.23 -4.5 1.31 -4.48 C 1.66 -4.69 1.95 -4.94 2.23 -5.23 C 2.5 -4.95 2.81 -4.7 3.16 -4.48 C 3.23 -4.5 3.31 -4.58 3.36 -4.64 C 3.05 -5 2.66 -5.47 2.39 -5.89 Z M 2.39 -5.89 "/>
@@ -220,17 +220,18 @@
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-1" x="171.861" y="35.646"/>
 <use xlink:href="#glyph-2-13" x="176.377" y="35.646"/>
+<use xlink:href="#glyph-2-5" x="180.875" y="35.646"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-4" x="183.106" y="35.646"/>
-<use xlink:href="#glyph-2-14" x="190.157" y="35.646"/>
+<use xlink:href="#glyph-2-4" x="186.926" y="35.646"/>
+<use xlink:href="#glyph-2-14" x="193.977" y="35.646"/>
 </g>
 <g fill="#1f2328">
-<use xlink:href="#glyph-2-15" x="196.887" y="35.646"/>
-<use xlink:href="#glyph-2-10" x="201.519" y="35.646"/>
-<use xlink:href="#glyph-2-16" x="206.321" y="35.646"/>
-<use xlink:href="#glyph-2-7" x="210.819" y="35.646"/>
-<use xlink:href="#glyph-2-8" x="215.657" y="35.646"/>
+<use xlink:href="#glyph-2-15" x="200.707" y="35.646"/>
+<use xlink:href="#glyph-2-10" x="205.339" y="35.646"/>
+<use xlink:href="#glyph-2-16" x="210.141" y="35.646"/>
+<use xlink:href="#glyph-2-7" x="214.639" y="35.646"/>
+<use xlink:href="#glyph-2-8" x="219.477" y="35.646"/>
 </g>
 <g fill="#1f2328">
 <use xlink:href="#glyph-2-4" x="161.65" y="52.875"/>

@@ -50,5 +50,5 @@ def tritium(c):
     c.segment(g(MEAN, 0), g(MEAN, shape(MEAN) / TOP), color="muted", width=style.CTRL, dash="dashed")
     c.text(g(MEAN, 0.25), "mean", pos="right")
     c.arrow(g(Q, 0), g(Q, 1.0), color="series2", width=style.VECTOR)
-    c.text(g(Q, 1.0), "one line without a neutrino", pos="left", color="series2")
+    c.text(g(Q, 1.0), "one line without a neutrino", pos="left", color="series2", halo=True)
     c.label(g(Q, 0.08), "Q", pos="right")

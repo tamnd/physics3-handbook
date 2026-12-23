@@ -1,0 +1,12 @@
+key: lafarge2015
+type: article
+authors: [Thomas Lafarge, Antonio Possolo]
+title: "The NIST Uncertainty Machine"
+journal: "NCSLI Measure"
+volume: 10
+number: 3
+year: 2015
+pages: 20-27
+doi: 10.1080/19315775.2015.11721732
+open: false
+note: The paper that describes the free web application of NIST that evaluates a measurement model both by the law of propagation of the GUM and by the Monte Carlo method of its first supplement.

@@ -114,11 +114,11 @@ reviewed_by: ""
 ## Kính phân cực và định luật Malus
 
 ::: answer exr:pol-many-sheets
-(a) 0,250, 0,422, 0,605 và 0,781. (b) 0,921 với $N = 30$. (c) 0,050.
+(a) 0,250; 0,422; 0,605 và 0,781. (b) 0,921 với $N = 30$. (c) 0,050.
 :::
 
 ::: solution exr:pol-many-sheets
-(a) Ánh sáng gặp mỗi tấm ở góc $90^\circ/N$ so với trục, nên mỗi tấm cho qua $\cos^2(90^\circ/N)$, và $N$ tấm cho qua $\cos^{2N}(90^\circ/N)$. Với $N = 2$, 3, 5 và 10, tỉ lệ này là 0,250, 0,422, 0,605 và 0,781.
+(a) Ánh sáng gặp mỗi tấm ở góc $90^\circ/N$ so với trục, nên mỗi tấm cho qua $\cos^2(90^\circ/N)$, và $N$ tấm cho qua $\cos^{2N}(90^\circ/N)$. Với $N = 2$, 3, 5 và 10, tỉ lệ này là 0,250; 0,422; 0,605 và 0,781.
 
 (b) Với $x = \pi/(2N)$, $\ln\cos x \approx -x^2/2$. Vậy lôgarit của tỉ lệ xấp xỉ $2N \times (-\pi^2/8N^2) = -\pi^2/(4N)$. Với $N = 30$, $e^{-0{,}0822} = 0{,}921$, khớp với $\cos^{60}(3^\circ) = 0{,}921$.
 
@@ -126,7 +126,7 @@ reviewed_by: ""
 :::
 
 ::: answer exr:pol-real-pair
-(b) 0,289, 0,145 và 0,00076, so với 0,5, 0,25 và 0 khi tấm lí tưởng.
+(b) 0,289; 0,145 và 0,00076, so với 0,5; 0,25 và 0 khi tấm lí tưởng.
 :::
 
 ::: solution exr:pol-real-pair
@@ -276,23 +276,23 @@ $\mathsf{W}(90^\circ)$ nhân $J_y$ với $-i$ và giữ nguyên $J_x$.
 :::
 
 ::: answer exr:pol-tape-stair
-(a) 0,687, 0,514, 0,392 với một lớp; 0,860, 0,999, 0,953 với hai lớp; 0,043, 0,457, 0,804 với ba lớp; 0,483, 0,003, 0,178 với bốn lớp. (b) Bậc bốn lớp, màu tím. (c) Bậc hai lớp, gần nửa bước sóng với mọi màu. (d) 0,140, 0,001 và 0,047.
+(a) Một lớp: 0,687; 0,514 và 0,392. Hai lớp: 0,860; 0,999 và 0,953. Ba lớp: 0,043; 0,457 và 0,804. Bốn lớp: 0,483; 0,003 và 0,178. (b) Bậc bốn lớp, màu tím. (c) Bậc hai lớp, gần nửa bước sóng với mọi màu. (d) 0,140; 0,001 và 0,047.
 :::
 
 ::: solution exr:pol-tape-stair
-(a) Theo @eq:pol-crossed-plate ở $45^\circ$, bậc có $n$ lớp cho qua $\sin^2(\pi n \times \qty{140}{nm}/\lambda)$. Ở \qty{450}{nm}, \qty{550}{nm} và \qty{650}{nm}, bậc một lớp cho qua 0,687, 0,514 và 0,392, còn bậc hai lớp cho qua 0,860, 0,999 và 0,953. Bậc ba lớp cho qua 0,043, 0,457 và 0,804, còn bậc bốn lớp cho qua 0,483, 0,003 và 0,178.
+(a) Theo @eq:pol-crossed-plate ở $45^\circ$, bậc có $n$ lớp cho qua $\sin^2(\pi n \times \qty{140}{nm}/\lambda)$. Ở \qty{450}{nm}, \qty{550}{nm} và \qty{650}{nm}, bậc một lớp cho qua 0,687; 0,514 và 0,392, còn bậc hai lớp cho qua 0,860; 0,999 và 0,953. Bậc ba lớp cho qua 0,043; 0,457 và 0,804, còn bậc bốn lớp cho qua 0,483; 0,003 và 0,178.
 
 (b) Bậc bốn lớp có \qty{560}{nm}, đúng một bước sóng với ánh sáng lục. Bậc này chặn màu lục và cho qua màu lam cùng một phần màu đỏ, nên trông có màu tím.
 
 (c) Bậc hai lớp có \qty{280}{nm}, gần nửa bước sóng với mọi màu từ lam đến đỏ. Bậc này cho qua gần hết ánh sáng và trông sáng, gần như trắng.
 
-(d) Giữa hai kính phân cực song song, mỗi bậc cho qua $1 - T$. Bậc hai lớp cho qua 0,140, 0,001 và 0,047, nên trông tối và hơi ánh lam.
+(d) Giữa hai kính phân cực song song, mỗi bậc cho qua $1 - T$. Bậc hai lớp cho qua 0,140; 0,001 và 0,047, nên trông tối và hơi ánh lam.
 :::
 
 ## Phân cực trong tự nhiên
 
 ::: answer exr:pol-sky-sheet
-(a) 0,14, 0,60 và 1,00. (b) 4,9. (c) Gần Mặt Trời, $P$ tiến về 0.
+(a) 0,14; 0,60 và 1,00. (b) 4,9. (c) Gần Mặt Trời, $P$ tiến về 0.
 :::
 
 ::: solution exr:pol-sky-sheet
@@ -325,13 +325,13 @@ Tách ánh sáng của bầu trời thành phần không phân cực và phần 
 ## Bài thực hành
 
 ::: answer exr:pol-lab-fit
-(a) \qty{5.1}{lx}, vì góc tối nhất là $94^\circ$. (b) 162, nhỏ khoảng bốn lần so với giá trị đúng. (c) 216.
+(a) \qty{5.1}{lx}, vì góc tối nhất là $94^\circ$. (b) 162, nhỏ hơn giá trị đúng khoảng bốn lần. (c) 216.
 :::
 
 ::: solution exr:pol-lab-fit
 (a) $385\cos^2(86^\circ) + 3{,}20 = 385 \times 0{,}00487 + 3{,}20 = \qty{5.1}{lx}$. Góc tối nhất nằm ở $\theta_0 + 90^\circ = 94^\circ$. Ở $90^\circ$, tấm lệch khỏi góc đó $4^\circ$, và cho qua thêm $E_\mathrm{s}\sin^2 4^\circ = \qty{1.9}{lx}$.
 
-(b) $385/(5{,}0 - 2{,}63) = 162$, nhỏ khoảng bốn lần so với giá trị đúng.
+(b) $385/(5{,}0 - 2{,}63) = 162$, nhỏ hơn giá trị đúng khoảng bốn lần.
 
 (c) Phần lọt qua là $900/760 = \qty{1.18}{lx}$. Số đọc lớn nhất là $900 + 1{,}18 + 3{,}0 = \qty{904}{lx}$, và số đọc nhỏ nhất là $1{,}18 + 3{,}0 = \qty{4.18}{lx}$. Tỉ số của chúng là 216, chưa bằng một phần ba giá trị đúng 760.
 :::

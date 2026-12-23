@@ -18,7 +18,7 @@ GROUND, ROCK = 3.0, 1.3            # the top of the soil and the top of the rock
 SLAB = 3.25                        # the top of the floor slab
 X0, X1, EAVE, APEX = 2.0, 8.0, 5.6, 7.2
 CRACK = (3.95, 4.15)               # the crack in the slab
-PIPE, GAP = (6.55, 6.75), (6.25, 7.05)  # the pipe and the hole in the slab around it
+PIPE, GAP = (6.55, 6.75), (6.25, 6.85)  # the pipe and the hole in the slab around it
 
 # the daughters in the room: the chain from radon-222 down to polonium-214, by alpha (A - 4) and beta (A same) steps
 DAUGHTERS = [(84, 218), (82, 214), (83, 214), (84, 214)]
@@ -61,8 +61,8 @@ def house(c):
     c.path([(PIPE[0], 4.0), (PIPE[0], 1.75), (10, 1.75)], color="ink", width=style.VECTOR)
     c.path([(PIPE[1], 4.0), (PIPE[1], 1.95), (10, 1.95)], color="ink", width=style.VECTOR)
     # radon from the rock, through the soil, into the house
-    wavy(c, 4.05, 0.95, 4.15, 0.6)
-    wavy(c, 6.4, 0.95, 4.15, 0.6)
+    wavy(c, 4.05, 0.95, 4.15, 1.4)      # three waves in the soil, straight through the slab
+    wavy(c, 6.4, 0.95, 4.15, 1.4)
     c.label((5.22, 2.15), r"{}^{222}\mathrm{Rn}", pos="center", color="series2", halo=True)
     # the room
     c.text((5.0, 5.2), "Rn and its daughters", pos="center")

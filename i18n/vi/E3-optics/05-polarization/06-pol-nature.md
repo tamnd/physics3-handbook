@@ -32,7 +32,7 @@ Nhiều loài côn trùng, như ong và kiến sa mạc, tìm đường nhờ h�
 
 ## Con người dùng sự phân cực
 
-Các truyện saga kể về một viên đá mặt trời chỉ cho thủy thủ thấy Mặt Trời dưới mây. Tinh thể canxit làm được việc này. Nhìn một mảng trời qua tinh thể, rồi xoay tinh thể cho đến khi hai ảnh sáng như nhau. Khi đó mặt phẳng chính của tinh thể hợp với trường của phần phân cực góc $45^\circ$. Ropars và nhóm của ông chỉ ra rằng cách đặt này tìm được hướng của Mặt Trời bị che khuất. Điều này đúng cả khi bầu trời phân cực yếu [@ropars2012].
+Các truyện saga kể về một viên đá mặt trời chỉ cho thủy thủ thấy Mặt Trời dưới mây. Tinh thể canxit làm được việc này. Nhìn một mảng trời qua tinh thể, rồi xoay tinh thể cho đến khi hai ảnh sáng như nhau. Khi đó mặt phẳng chính của tinh thể hợp với trường của phần phân cực góc $45^\circ$. Ropars và các cộng sự chỉ ra rằng cách đặt này tìm được hướng của Mặt Trời bị che khuất. Điều này đúng cả khi bầu trời phân cực yếu [@ropars2012].
 
 Rạp chiếu phim chiếu phim 3D bằng ánh sáng phân cực. Máy chiếu gửi hình cho mắt trái ở một trạng thái phân cực tròn, và hình cho mắt phải ở trạng thái kia. Mỗi mắt kính có bản một phần tư bước sóng và kính phân cực. Vì vậy mỗi mắt kính cho qua một chiều quay và chặn chiều kia (@sec:pol-wave-plates). Với các trạng thái phân cực thẳng, khi nghiêng đầu mỗi mắt sẽ thấy một phần hình của mắt kia. Ánh sáng phân cực tròn không có hướng nào vuông góc với tia, nên nghiêng đầu không thay đổi gì.
 

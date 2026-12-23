@@ -65,6 +65,6 @@ Căn phòng cho $E_\mathrm{r} = \qty{2.63}{lx}$, nên cặp kính bắt chéo đ
 
 Ở phần thứ hai, nhựa cho thấy các màu ở @fig:pol-colours. Màu của bậc thang băng dính phụ thuộc vào loại băng dính. Mỗi lớp thêm cùng một lượng $\lvert\Delta n\rvert d$, nên bậc thang đi từng bước dọc theo dải màu ở @fig:pol-colours. Mỗi màu chuyển thành màu bù khi tấm phân cực xoay đi $90^\circ$. Các màu không đổi khi vật xoay. Nhưng chúng tối đi ở chỗ các trục của vật nằm dọc theo các trục của kính phân cực, như @eq:pol-crossed-plate dự đoán.
 
-Ở phần thứ ba, @eq:pol-degree biến số đọc lớn nhất và nhỏ nhất ở mỗi góc thành $P$. So sánh các giá trị của bạn với @fig:pol-sky. Cảm biến nhìn thấy một mảng trời rộng, gộp ánh sáng từ nhiều góc tán xạ. Vì vậy hãy chờ đợi các giá trị thấp hơn đường cong.
+Ở phần thứ ba, @eq:pol-degree biến số đọc lớn nhất và nhỏ nhất ở mỗi góc thành $P$. So sánh các giá trị của bạn với @fig:pol-sky. Cảm biến nhìn thấy một mảng trời rộng, gộp ánh sáng từ nhiều góc tán xạ. Vì vậy các giá trị của bạn thường sẽ thấp hơn đường cong.
 
 *Độ bất định.* Góc chỉ đọc được chính xác tới $2^\circ$. Khi đó số đọc gần $45^\circ$ có thể lệch khoảng \qty{13}{lx}, tức ba đến bốn phần trăm của $E_\mathrm{s}$. Cảm biến của điện thoại làm tròn số đọc và không hoàn toàn tuyến tính khi ánh sáng yếu. Vì vậy mức tối là phần kém chắc chắn nhất. Các số đọc gần $90^\circ$, lấy từng bước $5^\circ$, tìm $\theta_0$ và $E_\mathrm{d}$ tốt hơn so với thêm nhiều số đọc gần $0^\circ$.
