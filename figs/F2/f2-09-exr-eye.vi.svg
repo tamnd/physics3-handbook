@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="269.89pt" height="220.86pt" viewBox="0 0 269.89 220.86">
 <!-- figure f2-09-exr-eye from figs/F2/f2-09-exr-eye.py, function exr_eye; fig:lsq-exr-eye -->
-<metadata id="m3-figure">{"name": "f2-09-exr-eye", "source": "figs/F2/f2-09-exr-eye.py", "function": "exr_eye", "labels": ["fig:lsq-exr-eye"], "sha256": "94b559fd449c8344a69bea130340aaafcf471ff61a8361372f79c54c3d5a2a3f", "sidecar": "2a5c9b7127b8777d358c78aac8ea29f17298bf7e20f97a521a99e7679284d354", "alt": "A plot of y from 0 to 10 against x from 0 to 9 on graph paper, with a fine grid every 0.2 and a stronger grid every 1. Eight dots at x = 1 to 8, each with a vertical bar of plus or minus 0.40, rise from about 2.9 at x = 1 to about 8.1 at x = 8; no line is drawn. The word simulated stands in the lower right corner."}</metadata>
+<metadata id="m3-figure">{"name": "f2-09-exr-eye", "source": "figs/F2/f2-09-exr-eye.py", "function": "exr_eye", "labels": ["fig:lsq-exr-eye"], "sha256": "4d456e031f9a32401c783a8ceae800474cad4765de7e3039d6973e489ef0ed98", "sidecar": "2a5c9b7127b8777d358c78aac8ea29f17298bf7e20f97a521a99e7679284d354", "alt": "A plot of y from 0 to 10 against x from 0 to 9 on graph paper, with a fine grid every 0.2 and a stronger grid every 1. Eight dots at x = 1 to 8, each with a vertical bar of plus or minus 0.40, rise from about 2.9 at x = 1 to about 8.1 at x = 8; no line is drawn. The word simulated stands in the lower right corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

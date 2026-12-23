@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F2-measurement-and-uncertainty/09-straight-line-fit/solutions.md
-source_hash: "3bf37696"
+source_hash: "6c62d908"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,7 +58,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lsq-predict-check
-(a) Theo @eq:lsq-band, $u^2(y_0) = 1/W + (x_0 - \bar{x}_\mathrm{w})^2/S_{xx}$ nhỏ nhất tại $x_0 = \bar{x}_\mathrm{w} = \qty{0.737}{m}$, nơi $u = 1/\sqrt{W} = \qty{0.00289}{s^2}$. Các độ dài ngắn có trọng số lớn nhất, nên trọng tâm nằm bên trái điểm giữa 0,9 m. (b) Mười tám điểm vẫn có trung bình ở 0,9 m, nên $S_{xx}$ tăng từ 1,008 lên 1,055. Khi đó $u(B)$ giảm theo thừa số $\sqrt{1{,}008/1{,}055} = 0{,}977$, chỉ 2,3 phần trăm. (c) Phép khớp tự do cho $A = \qty{0.3268}{s^2}$ với $u = \qty{0.0060}{s^2}$, cách không 54 lần $u$ của nó. Buộc nó bằng không là sai, và @ex:lsq-origin cho thấy hậu quả.
+(a) Theo @eq:lsq-band, $u^2(y_0) = 1/W + (x_0 - \bar{x}_\mathrm{w})^2/S_{xx}$ nhỏ nhất tại $x_0 = \bar{x}_\mathrm{w} = \qty{0.737}{m}$, nơi $u = 1/\sqrt{W} = \qty{0.00289}{s^2}$. Các chiều dài ngắn có trọng số lớn nhất, nên trọng tâm nằm bên trái điểm giữa 0,9 m. (b) Mười tám điểm vẫn có trung bình ở 0,9 m, nên $S_{xx}$ tăng từ 1,008 lên 1,055. Khi đó $u(B)$ giảm theo thừa số $\sqrt{1{,}008/1{,}055} = 0{,}977$, chỉ 2,3 phần trăm. (c) Phép khớp tự do cho $A = \qty{0.3268}{s^2}$ với $u = \qty{0.0060}{s^2}$, cách không 54 lần $u$ của nó. Buộc nó bằng không là sai, và @ex:lsq-origin cho thấy hậu quả.
 :::
 
 ::: answer exr:lsq-linearize
@@ -66,7 +66,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lsq-linearize
-(a) Lấy lôgarit: $\ln R = \ln R_0 - \lambda t$. (b) $1/d_\mathrm{i} = 1/f - 1/d_\mathrm{o}$, một đường thẳng có hệ số góc $-1$; tung độ gốc của nó cho $f$. (c) Bình phương lên: $T^2 = (4\pi^2/k)\,m + 4\pi^2 m_\mathrm{s}/k$, nên $k = 4\pi^2/B$ và $m_\mathrm{s} = A/B$. (d) $u(1/d) = u(d)/d^2 = 0{,}002/0{,}09 = \qty{0.0222}{m^{-1}}$, độ bất định tương đối 0,67 phần trăm, bằng của $d$.
+(a) Lấy logarit: $\ln R = \ln R_0 - \lambda t$. (b) $1/d_\mathrm{i} = 1/f - 1/d_\mathrm{o}$, một đường thẳng có hệ số góc $-1$; tung độ gốc của nó cho $f$. (c) Bình phương lên: $T^2 = (4\pi^2/k)\,m + 4\pi^2 m_\mathrm{s}/k$, nên $k = 4\pi^2/B$ và $m_\mathrm{s} = A/B$. (d) $u(1/d) = u(d)/d^2 = 0{,}002/0{,}09 = \qty{0.0222}{m^{-1}}$, độ bất định tương đối 0,67 phần trăm, bằng của $d$.
 :::
 
 ::: answer exr:lsq-normal-derive
@@ -116,7 +116,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:lsq-design
-(a) Với cùng một $u$, $u(B) \propto 1/\sqrt{S_{xx}}$. Cách trải đều có $S_{xx} = 2(0{,}6^2 + 0{,}36^2 + 0{,}12^2) = \qty{1.008}{m^2}$, còn cách dồn ở hai đầu có $6 \times 0{,}6^2 = \qty{2.16}{m^2}$. Tỉ số là $\sqrt{2{,}16/1{,}008} = 1{,}46$. (b) Hai cụm điểm khớp với mọi đường cong cũng tốt như với đường thẳng, nên phần dư của chúng không kiểm tra được mô hình. Điện thoại của @exr:lsq-phone-size sẽ làm đường thẳng cong nhiều nhất ở các độ dài ngắn, và chỉ những điểm nằm giữa hai đầu mới cho thấy điều đó.
+(a) Với cùng một $u$, $u(B) \propto 1/\sqrt{S_{xx}}$. Cách trải đều có $S_{xx} = 2(0{,}6^2 + 0{,}36^2 + 0{,}12^2) = \qty{1.008}{m^2}$, còn cách dồn ở hai đầu có $6 \times 0{,}6^2 = \qty{2.16}{m^2}$. Tỉ số là $\sqrt{2{,}16/1{,}008} = 1{,}46$. (b) Hai cụm điểm khớp với mọi đường cong cũng tốt như với đường thẳng, nên phần dư của chúng không kiểm tra được mô hình. Các điểm nằm giữa hai đầu có thể cho thấy một đường cong mà đường thẳng không theo được. Một số hạng trơn như kích thước của điện thoại ở @exr:lsq-phone-size vẫn ẩn vào đường thẳng ngay cả khi đó, nên hãy hiệu chính nó trước khi khớp.
 :::
 
 ## Phần dư và mô hình
@@ -146,15 +146,15 @@ reviewed_by: ""
 :::
 
 ::: answer exr:lsq-phone-size
-(a) $k = \qty{0.0510}{m}$. (b) Khoảng $\qty{0.0276}{s^2}$ tại 0,380 m và $\qty{0.0066}{s^2}$ tại 1,580 m. (c) Điểm ngắn nhất nhô lên 5,0 lần $u_\mathrm{eff}$ của nó. Các phần dư sẽ cong, cao ở đầu ngắn. (d) Điện thoại trong túi không xoay trọn theo sợi chỉ.
+(a) $r_\mathrm{g} = \qty{0.0510}{m}$. (b) Khoảng $\qty{0.0276}{s^2}$ tại 0,380 m và $\qty{0.0066}{s^2}$ tại 1,580 m. (c) Điểm ngắn nhất nhô lên 5,0 lần $u_\mathrm{eff}$ của nó, nhưng không phần dư nào dịch đi quá 0,55 lần $u_\mathrm{eff}$ của nó. Phép khớp giấu số hạng này trong $A$ và $B$. (d) Trừ $(4\pi^2/g)\,r_\mathrm{g}^2/\ell$ khỏi mỗi $T^2$ trước khi khớp, với $\ell = L + c$.
 :::
 
 ::: solution exr:lsq-phone-size
-(a) $k^2 = (0{,}160^2 + 0{,}075^2)/12 = \qty{0.002602}{m^2}$, nên $k = \qty{0.0510}{m}$. (b) Với $g = \qty{9.81}{m/s^2}$, số hạng thêm ở độ dài ngắn nhất là $(4\pi^2/g)\,k^2/\ell = 39{,}478 \times 0{,}002602/(9{,}81 \times 0{,}380) = \qty{0.0276}{s^2}$. Tại 1,580 m, nó bằng $\qty{0.0066}{s^2}$. (c) Tỉ số $0{,}0276/0{,}0055$ bằng 5,0, nên điểm ngắn nhất sẽ nằm cao hơn đường thẳng năm lần độ bất định chuẩn. Phép khớp hấp thụ một phần số hạng thêm vào $A$ và $B$. Phần còn lại hiện ra thành một đường cong trong các phần dư, cao ở đầu ngắn. (d) Điện thoại nằm trong túi treo trên sợi chỉ, nên nó không xoay cứng cùng sợi chỉ. Một phần chuyển động quay của nó là tự do, và số hạng thêm thật sự nhỏ hơn.
+(a) $r_\mathrm{g}^2 = (0{,}160^2 + 0{,}075^2)/12 = \qty{0.002602}{m^2}$, nên $r_\mathrm{g} = \qty{0.0510}{m}$. (b) Với $g = \qty{9.81}{m/s^2}$, số hạng thêm ở chiều dài ngắn nhất là $(4\pi^2/g)\,r_\mathrm{g}^2/\ell = 39{,}478 \times 0{,}002602/(9{,}81 \times 0{,}380) = \qty{0.0276}{s^2}$. Tại 1,580 m, nó bằng $\qty{0.0066}{s^2}$. (c) Tỉ số $0{,}0276/0{,}0055$ bằng 5,0, nên điểm ngắn nhất sẽ nằm cao hơn đường thẳng cũ năm lần độ bất định chuẩn. Nhưng số hạng này giảm trơn theo $\ell$, và một đường thẳng theo được phần lớn của nó. Hãy cộng nó vào sáu giá trị $T^2$ của bài thực hành và khớp lại với cùng các trọng số. Khi đó $g$ tăng $\qty{0.045}{m/s^2}$, gấp 2,5 lần $u(g)$, và $c$ tăng 7,9 mm. Không phần dư nào dịch đi quá 0,55 lần $u_\mathrm{eff}$ của nó, nên đồ thị phần dư không thể cho thấy số hạng này. (d) Trừ $(4\pi^2/g)\,r_\mathrm{g}^2/\ell$ khỏi mỗi $T^2$ trước khi khớp. Lấy $\ell = L + c$, với $c$ tìm được bằng cách đặt túi thăng bằng trên một chiếc bút chì, như ở Chương 5. Số hạng này nhỏ, nên dùng $g = \qty{9.81}{m/s^2}$ trong nó là đủ tốt. Tấm cứng cũng chỉ là một mô hình. Trên một sợi chỉ mềm, túi xoay nhiều hơn sợi chỉ một chút, và số hạng thật lớn hơn vài phần trăm: 0,0295 so với 0,0276 s² tại 0,380 m, và 0,0068 so với 0,0066 s² tại 1,580 m.
 :::
 
 ::: hint exr:lsq-phone-size
-$k^2 = (0{,}160^2 + 0{,}075^2)/12 = \qty{0.00260}{m^2}$. Phần $T^2$ thêm vào là $(4\pi^2/g)\,k^2/\ell$; nó vào khoảng $\qty{0.028}{s^2}$ tại 0,380 m. Với (d), hãy tự hỏi điện thoại có xoay theo sợi chỉ hay không.
+$r_\mathrm{g}^2 = (0{,}160^2 + 0{,}075^2)/12 = \qty{0.00260}{m^2}$. Phần $T^2$ thêm vào là $(4\pi^2/g)\,r_\mathrm{g}^2/\ell$; nó vào khoảng $\qty{0.028}{s^2}$ tại 0,380 m. Với (c), hãy cộng số hạng này vào sáu giá trị $T^2$ của bài thực hành, khớp lại, rồi so sánh các phần dư.
 :::
 
 ## Millikan, Norris và bài thực hành
@@ -188,5 +188,5 @@ Các đáp số phụ thuộc vào số đọc của bạn. Một báo cáo tố
 :::
 
 ::: solution exr:lsq-lab-own
-Làm theo @sec:lsq-pendulum-lengths-lab. Với sáu độ dài, hãy chờ $u(g)$ vào khoảng $\qty{0.02}{m/s^2}$ và $r(g, c)$ vào khoảng $+0{,}9$. Nếu các phần dư cong ở độ dài ngắn nhất, kích thước của điện thoại có thể là nguyên nhân (@exr:lsq-phone-size). Dự đoán đạt nếu $\lvert\zeta\rvert \le 2$.
+Làm theo @sec:lsq-pendulum-lengths-lab. Với sáu chiều dài, hãy chờ $u(g)$ vào khoảng $\qty{0.02}{m/s^2}$ và $r(g, c)$ vào khoảng $+0{,}9$. Hãy trừ số hạng kích thước của điện thoại trước khi khớp (@exr:lsq-phone-size), vì các phần dư sẽ không cho thấy nó. Dự đoán đạt nếu $\lvert\zeta\rvert \le 2$.
 :::

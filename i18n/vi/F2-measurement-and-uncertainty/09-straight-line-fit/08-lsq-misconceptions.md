@@ -25,7 +25,7 @@ Nó đến từ độ bất định của các điểm, qua trọng số của c
 :::
 
 ::: misconception mis:lsq-independent (Hệ số góc và tung độ gốc là hai kết quả độc lập)
-Chúng đến từ cùng các điểm, và sai số của chúng tương quan mỗi khi trọng tâm của các điểm không nằm ở $x = 0$. Với con lắc, $r(A, B) = -0{,}88$, và đường thẳng cắt $L = 0$ ở xa các điểm (@sec:lsq-parameter-uncertainty). Đây là lời giải cho câu hỏi thứ nhất của phần Dự đoán: dải hẹp nhất tại trọng tâm có trọng số, $L = \qty{0.74}{m}$. Điểm đó nằm bên trái điểm giữa của các điểm, vì các độ dài ngắn có trọng số lớn nhất. Nếu coi $g$ và $c$ của bài thực hành là độc lập, chu kì dự đoán ở 0,900 m nhận $u = \qty{0.00255}{s}$ thay vì $\qty{0.00081}{s}$, lớn gấp ba (@sec:lsq-pendulum-lengths-lab).
+Chúng đến từ cùng các điểm, và sai số của chúng tương quan mỗi khi trọng tâm của các điểm không nằm ở $x = 0$. Với con lắc, $r(A, B) = -0{,}88$, và đường thẳng cắt $L = 0$ ở xa các điểm (@sec:lsq-parameter-uncertainty). Đây là lời giải cho câu hỏi thứ nhất của phần Dự đoán: dải hẹp nhất tại trọng tâm có trọng số, $L = \qty{0.74}{m}$. Điểm đó nằm bên trái điểm giữa của các điểm, vì các chiều dài ngắn có trọng số lớn nhất. Nếu coi $g$ và $c$ của bài thực hành là độc lập, chu kì dự đoán ở 0,900 m nhận $u = \qty{0.00255}{s}$ thay vì $\qty{0.00081}{s}$, lớn gấp ba (@sec:lsq-pendulum-lengths-lab).
 :::
 
 ::: misconception mis:lsq-high-r (Hệ số tương quan gần 1 nghĩa là phép khớp tốt)

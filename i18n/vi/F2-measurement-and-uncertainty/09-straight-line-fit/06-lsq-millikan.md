@@ -1,12 +1,12 @@
 ---
 title: Hằng số Planck từ năm 1916
 source: content/F2-measurement-and-uncertainty/09-straight-line-fit/06-lsq-millikan.md
-source_hash: "ff811b6e"
+source_hash: "d98df4f5"
 translator: agent
 reviewed_by: ""
 ---
 
-Năm 1916, Robert Millikan công bố các thế hãm của ánh sáng chiếu lên natri, để kiểm tra định luật quang điện của Einstein [@millikan1916]. Định luật này là một đường thẳng, $V = (h/e)\nu - \phi/e$, với hệ số góc $h/e$. Các số đọc của ông xác định hệ số góc ấy tốt đến đâu, và phép khớp nên cân chúng thế nào?
+Năm 1916, Robert Millikan công bố các hiệu điện thế hãm của ánh sáng chiếu lên natri, để kiểm tra định luật quang điện của Einstein [@millikan1916]. Định luật này là một đường thẳng, $V = (h/e)\nu - \phi/e$, với hệ số góc $h/e$. Các số đọc của ông xác định hệ số góc ấy tốt đến đâu, và phép khớp nên cân chúng thế nào?
 
 ## Hai giai đoạn khớp
 
@@ -16,7 +16,7 @@ Các phép khớp đầu tiên còn cho độ bất định của mỗi $P_\math
 $$ u^2(P_\mathrm{s}) = \frac{u^2(A_1) + P_\mathrm{s}^2\, u^2(B_1) + 2 P_\mathrm{s}\, u(A_1, B_1)}{B_1^2} . $$ {#eq:lsq-u-ps}
 Sáu giá trị của $u(P_\mathrm{s})$ nằm giữa 0,014 và 0,034 V, và chính Millikan ước sai số của một số đọc hãm vào khoảng 0,02 V. Bỏ số hạng hiệp phương sai, sáu giá trị sẽ là 0,05 đến 0,26 V, lớn gấp mười đến hai mươi lần với ba vạch đầu. Các số đọc nằm xa $P = 0$, nên $A_1$ và $B_1$ gần như tương quan hoàn toàn, và chỉ hiệp phương sai mới triệt tiêu được sai số chung đó.
 
-Mỗi phép khớp đầu tiên chỉ có 2 hoặc 3 bậc tự do, nên bản thân các $u(P_\mathrm{s})$ này bất định cỡ 40 phần trăm. Chúng vẫn dùng được để đặt trọng số, vì đường thẳng khớp chỉ phụ thuộc vào tỉ số giữa các trọng số.
+Mỗi phép khớp đầu tiên chỉ có 2 hoặc 3 bậc tự do, nên bản thân các $u(P_\mathrm{s})$ này bất định từ 40 đến 50 phần trăm. Chúng vẫn dùng được để đặt trọng số, vì đường thẳng khớp chỉ phụ thuộc vào tỉ số giữa các trọng số.
 
 ## Phép khớp có trọng số
 
@@ -48,10 +48,10 @@ Tung độ gốc và hệ số góc tương quan mạnh, $r = -0{,}976$, vì cá
 
 Phép khớp do chương trình tính, và chương trình có thể sai. Làm sao biết chương trình của bạn đúng? NIST công bố các bộ dữ liệu có kết quả được chứng nhận, tính bằng số học với 500 chữ số [@nist-strd-norris]. Bộ Norris, lấy từ việc hiệu chuẩn các máy đo ozon, có 36 điểm với $x$ từ 0,2 đến 999,0. Đường thẳng được chứng nhận của nó có tung độ gốc $-0{,}262323073774029$ và hệ số góc $1{,}00211681802045$, với các độ bất định chuẩn $u = 0{,}232818234301152$ và $u = 0{,}000429796848199937$, cùng $s = 0{,}884796396144373$.
 
-Phép khớp của chương này, với trọng số bằng nhau và @eq:lsq-s, cho $-0{,}26232307377404$ và $1{,}00211681802045$, với $u = 0{,}23281823430115$ và $u = 0{,}00042979684819994$, cùng $s = 0{,}88479639614438$. Mọi giá trị đều khớp với giá trị được chứng nhận đến ít nhất 13 chữ số có nghĩa (@fig:lsq-norris). Một chương trình qua được phép kiểm tra này tính đúng các công thức của @sec:lsq-parameter-uncertainty. Nó không nói gì về việc đường thẳng có phải là mô hình đúng cho dữ liệu của bạn hay không.
+Phép khớp của chương này, với trọng số bằng nhau và @eq:lsq-s, cho $-0{,}26232307377404$ và $1{,}00211681802045$, với $u = 0{,}23281823430115$ và $u = 0{,}00042979684819994$, cùng $s = 0{,}88479639614438$. Mọi giá trị đều khớp với giá trị được chứng nhận đến ít nhất 13 chữ số có nghĩa (@fig:lsq-norris). Một chương trình qua được phép kiểm tra này tính đúng các công thức của @sec:lsq-parameter-uncertainty. Nó không nói gì về việc đường thẳng có phải là mô hình đúng cho dữ liệu của bạn hay không. Nó cũng không nói rằng trọng số bằng nhau hợp với Norris. Các phần dư của bộ này nằm giữa $-0{,}66$ và $+0{,}56$ dưới $x = 20$, nhưng nằm giữa $-2{,}35$ và $+1{,}79$ trên $x = 700$. Đó là hình phễu của @sec:lsq-residuals, và các trọng số giảm dần theo $x$ sẽ hợp với dữ liệu này hơn. NIST chứng nhận phép khớp với trọng số bằng nhau, nên phép so sánh chỉ kiểm tra phần số học.
 
 ::: figure fig:lsq-norris {fig=f2-09-norris width=1}
-Bộ dữ liệu Norris của NIST. (a) 36 điểm và đường thẳng khớp; ở thang này, mọi điểm đều nằm trên đường thẳng. (b) Các phần dư theo $x$, giữa $-2{,}35$ và $+1{,}79$, không theo dạng nào. (c) Năm giá trị được chứng nhận là tung độ gốc, hệ số góc, hai độ bất định chuẩn của chúng và $s$. Với mỗi giá trị, một cột cho biết số chữ số có nghĩa mà phép khớp của chương này lặp lại được, từ 13,3 đến 14,4. Một đường ở mức 15 đánh dấu số chữ số mà NIST in ra.
+Bộ dữ liệu Norris của NIST. (a) 36 điểm và đường thẳng khớp; ở thang này, mọi điểm đều nằm trên đường thẳng. (b) Các phần dư theo $x$, giữa $-2{,}35$ và $+1{,}79$. Độ tản của chúng tăng theo $x$, từ khoảng $\pm 0{,}6$ gần $x = 0$ đến khoảng $\pm 2$ gần $x = 1000$. (c) Năm giá trị được chứng nhận là tung độ gốc $A$, hệ số góc $B$, các độ bất định chuẩn $u(A)$ và $u(B)$ của chúng, và $s$. Với mỗi giá trị, một cột cho biết số chữ số có nghĩa mà phép khớp của chương này lặp lại được, từ 13,3 đến 14,4. Một đường ở mức 15 đánh dấu số chữ số mà NIST in ra.
 :::
 
 Norris là bộ dễ nhất trong các bộ của NIST, và ngay cả công thức @eq:lsq-ab, không tính quanh trọng tâm, cũng cho hệ số góc của nó đến 14 chữ số. Các bộ khó hơn có $x$ lớn với độ trải nhỏ. Ở đó các tổng không tính quanh trọng tâm mất phần lớn chữ số, nên hãy dùng @eq:lsq-b-centred.

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="304.55pt" height="142.86pt" viewBox="0 0 304.55 142.86">
 <!-- figure f2-09-exr-ohm from figs/F2/f2-09-exr-ohm.py, function exr_ohm; fig:lsq-exr-ohm -->
-<metadata id="m3-figure">{"name": "f2-09-exr-ohm", "source": "figs/F2/f2-09-exr-ohm.py", "function": "exr_ohm", "labels": ["fig:lsq-exr-ohm"], "sha256": "35ba8da246764c9f2822c8a3ed7e55b387de1174657442f014dc9f54102b1b0a", "alt": "Two panels. (a) A circuit of one loop with a cell, an ammeter A on the top wire and a resistor R on the right side, and a voltmeter V joined across the resistor. (b) A plot of V in V, from 0 to 2.5, against I in mA, from 0 to 50, with five dots at 10, 20, 30, 40 and 50 mA rising in a straight row from 0.456 to 2.350 V. Their bars of 0.010 V are hidden by the dots. The word simulated stands in the lower right corner."}</metadata>
+<metadata id="m3-figure">{"name": "f2-09-exr-ohm", "source": "figs/F2/f2-09-exr-ohm.py", "function": "exr_ohm", "labels": ["fig:lsq-exr-ohm"], "sha256": "972dc3c9524c8a9b0ff2c0dba1c8f22c7742e5da720f96c2f5c930f7c9ec3895", "alt": "Two panels. (a) A circuit of one loop with a cell, an ammeter A on the top wire and a resistor R on the right side, and a voltmeter V joined across the resistor. (b) A plot of V in V, from 0 to 2.5, against I in mA, from 0 to 50, with five dots at 10, 20, 30, 40 and 50 mA rising in a straight row from 0.456 to 2.350 V. Their bars of 0.010 V are hidden by the dots. The word simulated stands in the lower right corner."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

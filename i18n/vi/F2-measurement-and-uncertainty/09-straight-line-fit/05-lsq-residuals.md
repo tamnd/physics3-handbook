@@ -27,7 +27,7 @@ Hình (b) còn chứa bài học thứ hai. Hệ số tương quan của $T$ và
 
 ## Khi $x$ cũng có độ bất định
 
-Phép khớp đặt toàn bộ sai số lên $y$, đó là điều kiện thứ nhất của @sec:lsq-weighted. Thế nhưng thước dây đọc mỗi độ dài của con lắc với $u(L) = \qty{0.5}{mm}$. Một sai số $\delta x$ dời điểm dọc theo đường thẳng, nên nó tác động như một sai số $B\,\delta x$ ở $y$ (@fig:lsq-both-errors). Khi hai sai số độc lập, chúng cộng theo bình phương, và phương sai hiệu dụng là
+Phép khớp đặt toàn bộ sai số lên $y$, đó là điều kiện thứ nhất của @sec:lsq-weighted. Thế nhưng thước dây đọc mỗi chiều dài của con lắc với $u(L) = \qty{0.5}{mm}$. Một sai số $\delta x$ dời điểm dọc theo đường thẳng, nên nó tác động như một sai số $B\,\delta x$ ở $y$ (@fig:lsq-both-errors). Khi hai sai số độc lập, chúng cộng theo bình phương, và phương sai hiệu dụng là
 $$ u_\mathrm{eff}^2(y_i) = u^2(y_i) + B^2 u^2(x_i) . $$ {#eq:lsq-effective-variance}
 Hãy khớp với các trọng số $1/u_\mathrm{eff}^2$. Hệ số góc có mặt trong các trọng số, nên bắt đầu từ phép khớp bỏ qua $u(x)$, tính các trọng số, khớp lại, và lặp cho đến khi hệ số góc ổn định. Hai hoặc ba vòng là đủ khi $B\,u(x)$ nhỏ. Orear mô tả phương pháp này năm 1982 [@orear1982].
 
@@ -35,7 +35,7 @@ Hãy khớp với các trọng số $1/u_\mathrm{eff}^2$. Hệ số góc có m�
 Một điểm có thanh sai số theo cả hai hướng, gần một đường thẳng có hệ số góc $B$; các thanh được vẽ lớn hơn nhiều so với thanh của con lắc. Thanh ngang $u(x)$, mang dọc theo đường thẳng, phủ một chiều cao thẳng đứng $B\,u(x)$, được ghi bên cạnh. Thanh đứng $u(y)$ và chiều cao $B\,u(x)$ là hai cạnh góc vuông của một tam giác vuông, và cạnh huyền của nó là độ bất định hiệu dụng $u_\mathrm{eff}$.
 :::
 
-Với con lắc, $B\,u(L) = 4{,}022 \times 0{,}0005 = \qty{0.00201}{s^2}$. Lượng này làm sáu độ bất định tăng từ 1,9 đến 7,4 phần trăm, nhiều nhất ở độ dài ngắn nhất, nơi $u(T^2)$ nhỏ nhất. Hệ số góc dời từ 4,02241 sang 4,02217 s²/m, và $g$ từ 9,8146 sang 9,8152 m/s², bằng một phần ba mươi độ bất định của nó. Điều kiện của @sec:lsq-weighted được thỏa mãn khá tốt, nhưng chỉ phép kiểm tra mới cho biết được điều đó. Từ đây trở đi, con lắc dùng các trọng số $1/u_\mathrm{eff}^2$.
+Với con lắc, $B\,u(L) = 4{,}022 \times 0{,}0005 = \qty{0.00201}{s^2}$. Lượng này làm sáu độ bất định tăng từ 1,9 đến 7,4 phần trăm, nhiều nhất ở chiều dài ngắn nhất, nơi $u(T^2)$ nhỏ nhất. Hệ số góc dời từ 4,02241 sang 4,02217 s²/m, và $g$ từ 9,8146 sang 9,8152 m/s², bằng một phần ba mươi độ bất định của nó. Điều kiện của @sec:lsq-weighted được thỏa mãn khá tốt, nhưng chỉ phép kiểm tra mới cho biết được điều đó. Từ đây trở đi, con lắc dùng các trọng số $1/u_\mathrm{eff}^2$.
 
 ## Đường thẳng đi qua gốc tọa độ
 

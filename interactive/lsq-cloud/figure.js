@@ -160,7 +160,14 @@ phbFigure("lsq-cloud", (function () {
           Math.sqrt(1 - rho * rho) * Math.sin(th)))));
       }
       out.push('<polyline class="path" points="' + e.join(" ") + '"/>');
-      out.push(ln("line", X(BT) - 5, Y(it0), X(BT) + 5, Y(it0)), ln("line", X(BT), Y(it0) - 5, X(BT), Y(it0) + 5));
+      // the true values: an accent plus with a paper halo, on top of the dots and the ellipse
+      var px = X(BT), py = Y(it0);
+      function rc(c, x, y, w, h) {
+        return '<rect class="' + c + '" x="' + f(x) + '" y="' + f(y) + '" width="' + f(w) + '" height="' + f(h) +
+          '"/>';
+      }
+      out.push(rc("bg", px - 9.5, py - 2.7, 19, 5.4), rc("bg", px - 2.7, py - 9.5, 5.4, 19),
+        rc("fill-a", px - 8, py - 1.2, 16, 2.4), rc("fill-a", px - 1.2, py - 8, 2.4, 16));
       // the results in words
       out.push(tx("lab a", 8, 276, it("r") + " = " + t.num(m.r, 3) + (vi ? " (công thức: " : " (formula: ") +
         t.num(m.rP, 2) + "), " + (vi ? "độ tản " : "spread ") + it("B") + " " + t.num(m.sB, 4) + ", " +

@@ -360,6 +360,9 @@ NO_R = NO_FIT.r
 NO_MAXRES = max(NO_FIT.res, key=abs)
 NO_MAXRES_X = NO_X[NO_FIT.res.index(NO_MAXRES)]
 NO_XMIN, NO_XMAX = min(NO_X), max(NO_X)
+# the funnel: the residuals below x = 20 and above x = 700
+NO_RES_LO = [d for x, d in zip(NO_X, NO_FIT.res) if x < 20]
+NO_RES_HI = [d for x, d in zip(NO_X, NO_FIT.res) if x > 700]
 
 # ---- exercises (all simulated) ----
 # exr:lsq-ohm: a resistor, five currents and voltages (seed 9005)
@@ -382,7 +385,7 @@ EY_FIT = Line(EY_X, EY_Y, [EY_U] * 8)
 # exr:lsq-residual-plots: four residual plots (seed 9017); the figure draws them
 RP_SEED = 9017
 # exr:lsq-cooling uses CO_*; exr:lsq-seconds uses PE_LS; exr:lsq-millikan-five uses MI_W5 and MI_U5
-# exr:lsq-phone-size: a phone as a rigid plate, k^2 = (a^2 + b^2)/12
+# exr:lsq-phone-size: a phone as a rigid plate, r_g^2 = (a^2 + b^2)/12 (PH_K2 is r_g^2)
 PH_A, PH_B = 0.160, 0.075                             # m
 PH_K2 = (PH_A ** 2 + PH_B ** 2) / 12
 PH_K = math.sqrt(PH_K2)
@@ -390,6 +393,31 @@ PH_ELL = PE_L[0] + PE_C                               # m, the pivot to the cent
 PH_DT2 = TWO_PI2 / PE_G * PH_K2 / PH_ELL              # s^2
 PH_DT2_LONG = TWO_PI2 / PE_G * PH_K2 / (PE_L[-1] + PE_C)
 PH_Z = PH_DT2 / PE_UEFF[0]
+
+
+def _slow_t2(a, d, k2, g):
+    """T^2 of the slow mode of a thread of length a to the top of a rigid body with its centre of mass d below
+    and the radius of gyration sqrt(k2): the double pendulum, linearized."""
+    m11, m12, m22 = a * a, a * d, d * d + k2
+    k11, k22 = g * a, g * d
+    qa, qb, qc = m11 * m22 - m12 * m12, -(k11 * m22 + k22 * m11), k11 * k22
+    return TWO_PI2 / ((-qb - math.sqrt(qb * qb - 4 * qa * qc)) / (2 * qa))
+
+
+# the same plate on a flexible thread: the extra T^2 over a point at L + c
+PH_FLEX = _slow_t2(PE_L[0], PE_C, PH_K2, PE_G) - TWO_PI2 * (PE_L[0] + PE_C) / PE_G
+PH_FLEX_LONG = _slow_t2(PE_L[-1], PE_C, PH_K2, PE_G) - TWO_PI2 * (PE_L[-1] + PE_C) / PE_G
+# the rigid term added to the six T^2 of the lab, refitted with the same u_eff: it hides in A and B
+PH_ADD = [TWO_PI2 / PE_G * PH_K2 / (x + PE_C) for x in PE_L]
+PH_FIT = Line(PE_L, [y + a for y, a in zip(PE_T2, PH_ADD)], PE_UEFF)
+PH_DG = TWO_PI2 / PH_FIT.B - PE_GFIT                  # m/s^2
+PH_DG_U = PH_DG / PE_UG
+PH_DC = PH_FIT.A / PH_FIT.B - PE_CFIT                 # m
+PH_DRES = max(abs(d1 - d0) / u for d0, d1, u in zip(F.res, PH_FIT.res, PE_UEFF))
+# the correction of step 7, with c from the fit and g = 9.81, gives back the fit without the term
+_y = [y + a for y, a in zip(PE_T2, PH_ADD)]
+PH_CORR = Line(PE_L, [y - TWO_PI2 / 9.81 * PH_K2 / (x + PE_CFIT) for x, y in zip(PE_L, _y)], PE_UEFF)
+assert abs(TWO_PI2 / PH_CORR.B - PE_GFIT) < 0.05 * PE_UG and abs(PH_CORR.A / PH_CORR.B - PE_CFIT) < 0.05 * PE_UC
 
 
 def _is(x, printed, nd):
@@ -553,6 +581,18 @@ _is(PH_K2, 0.00260, 5)
 _is(PH_DT2, 0.0276, 4)
 _is(PH_DT2_LONG, 0.0066, 4)
 _is(PH_Z, 5.0, 1)
+_is(PH_FLEX, 0.0295, 4)
+_is(PH_FLEX_LONG, 0.0068, 4)
+assert 1.01 < PH_FLEX_LONG / PH_DT2_LONG < PH_FLEX / PH_DT2 < 1.10   # a few percent larger than the rigid plate
+_is(PH_DG, 0.045, 3)
+_is(PH_DG_U, 2.5, 1)
+_is(PH_DC * 1e3, 7.9, 1)
+_is(PH_DRES, 0.55, 2)
+_is(min(NO_RES_LO), -0.66, 2)
+_is(max(NO_RES_LO), 0.56, 2)
+_is(min(NO_RES_HI), -2.35, 2)
+_is(max(NO_RES_HI), 1.79, 2)
+assert max(abs(d) for d in NO_RES_LO) < 0.7 and max(abs(d) for d in NO_RES_HI) > 1.7
 
 
 if __name__ == "__main__":

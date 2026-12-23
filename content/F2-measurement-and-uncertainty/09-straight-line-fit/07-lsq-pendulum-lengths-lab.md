@@ -21,7 +21,7 @@ The set-up of the lab, not to scale. (a) A heavy book holds the thread on a shel
 4. From the record of the rotation rate, read the times of successive peaks, and skip the first swing. Take 20 periods, and find their mean $\bar{T}$ and their experimental standard deviation $s$.
 5. Repeat steps 2 to 4 at $L = 0.540$, 0.780, 1.020, 1.260 and 1.500 m.
 6. Find $u(\bar{T}) = s/\sqrt{20}$, $T^2$ and $u(T^2)$ by @eq:lsq-u-t2. Find $u(L)$ from the tape and your reading, and check $B\,u(L)$ against $u(T^2)$.
-7. Fit $T^2 = A + BL$ with the weights $1/u_\mathrm{eff}^2$ of @eq:lsq-effective-variance. Plot the residuals.
+7. Subtract $(4\pi^2/g)\,r_\mathrm{g}^2/(L + c)$ from each $T^2$ for the size of the phone, with $r_\mathrm{g}^2$ and $c$ from Chapter 5 and $g = \qty{9.81}{m/s^2}$. Fit $T^2 = A + BL$ with the weights $1/u_\mathrm{eff}^2$ of @eq:lsq-effective-variance. Plot the residuals.
 8. Find $g$, $c$ and their uncertainties. Predict the period at $L = \qty{0.900}{m}$ with its uncertainty, and then measure it.
 
 ::: safety
@@ -31,7 +31,7 @@ Hold the thread with a heavy book that cannot slide, and keep the cushion under 
 
 ## The analysis
 
-*Simulated readings.* The readings of this section are simulated, not measured. They were made for $g = \qty{9.8100}{m/s^2}$ and $c = \qty{0.0800}{m}$, with a scatter of 0.010 s in each period and of 0.5 mm in each length. The simulation ignores the size of the phone and the amplitude of the swing. The mean periods are those of @sec:lsq-linear-laws:
+*Simulated readings.* The readings of this section are simulated, not measured. They were made for $g = \qty{9.8100}{m/s^2}$ and $c = \qty{0.0800}{m}$, with a scatter of 0.010 s in each period and of 0.5 mm in each length. The simulation ignores the size of the phone and the amplitude of the swing, so the analysis skips the correction of step 7. The mean periods are those of @sec:lsq-linear-laws:
 
 | $L$ (m) | $\bar{T}$ (s) | $s$ (ms) | $u(\bar{T})$ (ms) | $u_\mathrm{eff}(T^2)$ (s²) |
 | --- | --- | --- | --- | --- |
@@ -72,8 +72,8 @@ The simulated readings return $g$ within 0.28 standard uncertainties of the valu
 
 The fit rests on a model, and the model has limits:
 
-- The phone is not a point. A rigid body with the radius of gyration $k$ adds $k^2/\ell$ to the length, most at the shortest length. A curve in the residuals there is the sign, and @exr:lsq-phone-size estimates the size.
+- The phone is not a point. A rigid body with the radius of gyration $r_\mathrm{g}$ adds $(4\pi^2/g)\,r_\mathrm{g}^2/\ell$ to $T^2$, with $\ell = L + c$, most at the shortest length. The residual plot does not show it. For the phone of Chapter 5, the term would raise $g$ by $\qty{0.045}{m/s^2}$, 2.5 times $u(g)$, and $c$ by 7.9 mm. Yet no residual would move by more than 0.55 of its $u_\mathrm{eff}$, because the fit hides the term in $A$ and $B$. With a real phone, subtract the term before the fit, as in step 7 and @exr:lsq-phone-size.
 - The period grows with the amplitude, by about $\theta_0^2/16$ for a swing of $\theta_0$ radians. At 3 degrees that is 0.017 percent, and it lowers $g$ by 0.034 percent if every swing has that amplitude.
 - One tape reads all six lengths, so an error in its scale changes every $L$ in proportion. The fit cannot see it, because such errors of the $x_i$ are shared, not independent. It moves $g$ by the same relative amount, so add it as a Type B input.
 
-A result far from the accepted value is not a failed lab. Look at the residual plot first: it tells you whether the problem is in one point, in the model, or in the uncertainties.
+A result far from the accepted value is not a failed lab. Look at the residual plot first: it shows one bad point, a wrong model or wrong uncertainties when the effect is large. A small smooth term, like the size of the phone, hides in the parameters, so check each term of the model as well.

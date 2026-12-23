@@ -81,7 +81,7 @@ Eight simulated points for @exr:lsq-eye, $y$ against $x$ from 1 to 8, each with 
 :::
 
 ::: exercise exr:lsq-phone-size {level=3 kind=estimation}
-The lab treats the phone as a point. Suppose instead that the phone, 0.160 m by 0.075 m, swings as a rigid plate about the pivot (@fig:lsq-exr-phone). A rigid body with the radius of gyration $k$ about its centre of mass has $T^2 = (4\pi^2/g)(\ell + k^2/\ell)$. A thin plate of sides $a$ and $b$ has $k^2 = (a^2 + b^2)/12$. (a) Find $k$. (b) Find the extra $T^2$ at the shortest length, $\ell = \qty{0.380}{m}$, and at the longest, $\ell = \qty{1.580}{m}$. (c) Compare them with $u_\mathrm{eff} = \qty{0.0055}{s^2}$ at the shortest length. What would the residual plot show? (d) Why is this an upper bound for a phone in a bag on a string?
+The lab treats the phone as a point. Suppose instead that the phone, 0.160 m by 0.075 m, swings as a rigid plate about the pivot (@fig:lsq-exr-phone). A rigid body with the radius of gyration $r_\mathrm{g}$ about its centre of mass has $T^2 = (4\pi^2/g)(\ell + r_\mathrm{g}^2/\ell)$, as in @sec:bdg-measurement-model. A thin plate of sides $a$ and $b$ has $r_\mathrm{g}^2 = (a^2 + b^2)/12$. (a) Find $r_\mathrm{g}$. (b) Find the extra $T^2$ at the shortest length, $\ell = \qty{0.380}{m}$, and at the longest, $\ell = \qty{1.580}{m}$. (c) Compare them with $u_\mathrm{eff} = \qty{0.0055}{s^2}$ at the shortest length. Would the residual plot of the lab show the term? (d) How would you correct the readings of the lab for this effect?
 :::
 
 ::: figure fig:lsq-exr-phone {fig=f2-09-exr-phone width=0.7}

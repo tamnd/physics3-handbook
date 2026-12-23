@@ -112,7 +112,7 @@ title: Solutions
 :::
 
 ::: solution exr:lsq-design
-(a) With a common $u$, $u(B) \propto 1/\sqrt{S_{xx}}$. The even design has $S_{xx} = 2(0.6^2 + 0.36^2 + 0.12^2) = \qty{1.008}{m^2}$, and the ends have $6 \times 0.6^2 = \qty{2.16}{m^2}$. The ratio is $\sqrt{2.16/1.008} = 1.46$. (b) Two clusters fit any curve as well as a line, so their residuals cannot test the model. The phone of @exr:lsq-phone-size would bend the line most at short lengths, and only points between the ends would show it.
+(a) With a common $u$, $u(B) \propto 1/\sqrt{S_{xx}}$. The even design has $S_{xx} = 2(0.6^2 + 0.36^2 + 0.12^2) = \qty{1.008}{m^2}$, and the ends have $6 \times 0.6^2 = \qty{2.16}{m^2}$. The ratio is $\sqrt{2.16/1.008} = 1.46$. (b) Two clusters fit any curve as well as a line, so their residuals cannot test the model. Points between the ends can show a curve that a line cannot follow. A smooth term like the size of the phone in @exr:lsq-phone-size hides in the line even then, so correct it before the fit.
 :::
 
 ## Residuals and models
@@ -142,15 +142,15 @@ title: Solutions
 :::
 
 ::: answer exr:lsq-phone-size
-(a) $k = \qty{0.0510}{m}$. (b) About $\qty{0.0276}{s^2}$ at 0.380 m and $\qty{0.0066}{s^2}$ at 1.580 m. (c) The shortest point rises by 5.0 times its $u_\mathrm{eff}$. The residuals would curve, high at the short end. (d) The phone in its bag does not turn fully with the string.
+(a) $r_\mathrm{g} = \qty{0.0510}{m}$. (b) About $\qty{0.0276}{s^2}$ at 0.380 m and $\qty{0.0066}{s^2}$ at 1.580 m. (c) The shortest point rises by 5.0 times its $u_\mathrm{eff}$, but no residual moves by more than 0.55 of its $u_\mathrm{eff}$. The fit hides the term in $A$ and $B$. (d) Subtract $(4\pi^2/g)\,r_\mathrm{g}^2/\ell$ from each $T^2$ before the fit, with $\ell = L + c$.
 :::
 
 ::: solution exr:lsq-phone-size
-(a) $k^2 = (0.160^2 + 0.075^2)/12 = \qty{0.002602}{m^2}$, so $k = \qty{0.0510}{m}$. (b) With $g = \qty{9.81}{m/s^2}$, the extra term at the shortest length is $(4\pi^2/g)\,k^2/\ell = 39.478 \times 0.002602/(9.81 \times 0.380) = \qty{0.0276}{s^2}$. At 1.580 m it is $\qty{0.0066}{s^2}$. (c) The ratio $0.0276/0.0055$ is 5.0, so the shortest point would sit five standard uncertainties above a straight line. The fit absorbs part of the extra term in $A$ and $B$. The rest shows as a curve in the residuals, high at the short end. (d) The phone hangs in a bag on a thread, so it does not turn rigidly with the thread. Part of its rotation is free, and the true extra term is smaller.
+(a) $r_\mathrm{g}^2 = (0.160^2 + 0.075^2)/12 = \qty{0.002602}{m^2}$, so $r_\mathrm{g} = \qty{0.0510}{m}$. (b) With $g = \qty{9.81}{m/s^2}$, the extra term at the shortest length is $(4\pi^2/g)\,r_\mathrm{g}^2/\ell = 39.478 \times 0.002602/(9.81 \times 0.380) = \qty{0.0276}{s^2}$. At 1.580 m it is $\qty{0.0066}{s^2}$. (c) The ratio $0.0276/0.0055$ is 5.0, so the shortest point would sit five standard uncertainties above the old line. But the term falls smoothly with $\ell$, and a line follows most of it. Add it to the six $T^2$ of the lab and refit with the same weights. Then $g$ rises by $\qty{0.045}{m/s^2}$, 2.5 times $u(g)$, and $c$ by 7.9 mm. No residual moves by more than 0.55 of its $u_\mathrm{eff}$, so the residual plot cannot show the term. (d) Subtract $(4\pi^2/g)\,r_\mathrm{g}^2/\ell$ from each $T^2$ before the fit. Take $\ell = L + c$, with $c$ from balancing the bag on a pencil, as in Chapter 5. The term is small, so $g = \qty{9.81}{m/s^2}$ is good enough inside it. The rigid plate is a model too. On a flexible thread the bag turns a little more than the thread, and the true term is a few percent larger. It is 0.0295 against 0.0276 s² at 0.380 m, and 0.0068 against 0.0066 s² at 1.580 m.
 :::
 
 ::: hint exr:lsq-phone-size
-$k^2 = (0.160^2 + 0.075^2)/12 = \qty{0.00260}{m^2}$. The extra $T^2$ is $(4\pi^2/g)\,k^2/\ell$; it is near $\qty{0.028}{s^2}$ at 0.380 m. For (d), ask whether the phone turns with the string.
+$r_\mathrm{g}^2 = (0.160^2 + 0.075^2)/12 = \qty{0.00260}{m^2}$. The extra $T^2$ is $(4\pi^2/g)\,r_\mathrm{g}^2/\ell$; it is near $\qty{0.028}{s^2}$ at 0.380 m. For (c), add the term to the six $T^2$ of the lab, refit, and compare the residuals.
 :::
 
 ## Millikan, Norris and the lab
@@ -184,5 +184,5 @@ The answers depend on your readings. A good report gives $g$ and $c$ with $u$ an
 :::
 
 ::: solution exr:lsq-lab-own
-Follow @sec:lsq-pendulum-lengths-lab. Expect $u(g)$ near $\qty{0.02}{m/s^2}$ and $r(g, c)$ near $+0.9$ with six lengths. If the residuals curve at the shortest length, the size of the phone may be the cause (@exr:lsq-phone-size). The prediction passes if $\lvert\zeta\rvert \le 2$.
+Follow @sec:lsq-pendulum-lengths-lab. Expect $u(g)$ near $\qty{0.02}{m/s^2}$ and $r(g, c)$ near $+0.9$ with six lengths. Subtract the term of the phone size before the fit (@exr:lsq-phone-size), since the residuals will not show it. The prediction passes if $\lvert\zeta\rvert \le 2$.
 :::

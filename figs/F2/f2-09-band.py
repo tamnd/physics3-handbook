@@ -49,7 +49,7 @@ def u_curve(c):
            yticklabels=["0", "0.005", "0.010", "0.015", "0.020"], grid=False, over=0.12)
     f.curve(lambda x: P.u_at(x, cov=False), 0, 2, color="ink", width=style.VECTOR, dash="dashed")
     f.curve(P.u_at, 0, 2, color="accent")
-    for x, v, pos, gap in ((0.0, P_UY_0, "above right", 20), (P.xm, P_UYM, "below", 5), (P_X0, P_UY0, "right", 4)):
+    for x, v, pos, gap in ((0.0, P_UY_0, 65, 9), (P.xm, P_UYM, "below", 5), (P_X0, P_UY0, "right", 4)):
         f.point(x, v, color="accent", r=2.0)
         c.label(f(x, v), f"{v:.4f}", pos=pos, gap=gap, color="accent")
     # above the whole dashed curve and clear of the ticks, since the vi words are long

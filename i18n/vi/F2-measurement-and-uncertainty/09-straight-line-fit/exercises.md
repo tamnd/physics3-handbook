@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F2-measurement-and-uncertainty/09-straight-line-fit/exercises.md
-source_hash: "c9919a18"
+source_hash: "3738316e"
 translator: agent
 reviewed_by: ""
 ---
@@ -55,11 +55,11 @@ Khớp lại lò xo của @ex:lsq-spring với khối lượng dời gốc $m' =
 :::
 
 ::: exercise exr:lsq-design {level=2 kind=computation}
-Bạn được đặt sáu độ dài trong khoảng 0,3 m đến 1,5 m, mỗi độ dài có cùng $u(T^2)$ (@fig:lsq-exr-design). (a) So sánh $u(B)$ khi sáu độ dài trải đều với $u(B)$ khi ba độ dài dồn ở mỗi đầu. (b) Cách bố trí dồn ở hai đầu cho $u(B)$ nhỏ hơn. Vậy vì sao bài thực hành của @sec:lsq-pendulum-lengths-lab vẫn trải đều các độ dài?
+Bạn được đặt sáu chiều dài trong khoảng 0,3 m đến 1,5 m, mỗi chiều dài có cùng $u(T^2)$ (@fig:lsq-exr-design). (a) So sánh $u(B)$ khi sáu chiều dài trải đều với $u(B)$ khi ba chiều dài dồn ở mỗi đầu. (b) Cách bố trí dồn ở hai đầu cho $u(B)$ nhỏ hơn. Vậy vì sao bài thực hành của @sec:lsq-pendulum-lengths-lab vẫn trải đều các chiều dài?
 :::
 
 ::: figure fig:lsq-exr-design {fig=f2-09-exr-design width=0.8}
-Hai cách bố trí độ dài của @exr:lsq-design, trên cùng một trục độ dài từ 0,3 m đến 1,5 m. Phía trên: sáu chấm trải đều. Phía dưới: ba chấm chồng lên nhau ở 0,3 m và ba chấm ở 1,5 m.
+Hai cách bố trí chiều dài của @exr:lsq-design, trên cùng một trục chiều dài từ 0,3 m đến 1,5 m. Phía trên: sáu chấm trải đều. Phía dưới: ba chấm chồng lên nhau ở 0,3 m và ba chấm ở 1,5 m.
 :::
 
 ## Phần dư và mô hình
@@ -81,11 +81,11 @@ Tám điểm mô phỏng của @exr:lsq-eye, $y$ theo $x$ từ 1 đến 8, mỗi
 :::
 
 ::: exercise exr:lsq-effective-variance {level=2 kind=derivation}
-(a) Một điểm có sai số độc lập ở $x_i$ và $y_i$. Áp dụng định luật truyền độ bất định cho $d_i = y_i - A - Bx_i$, với $A$ và $B$ giữ cố định, để suy ra $u_\mathrm{eff}^2 = u^2(y_i) + B^2 u^2(x_i)$. (b) Với con lắc tại $L = \qty{0.300}{m}$, $u(T^2) = \qty{0.00512}{s^2}$, $u(L) = \qty{0.0005}{m}$ và $B = \qty{4.022}{s^2/m}$. Tìm $u_\mathrm{eff}$ và số phần trăm mà nó vượt $u(T^2)$. (c) Vì sao một thước dây ngắn đi 1 mm ở mọi độ dài lại không thuộc về $u(x_i)$?
+(a) Một điểm có sai số độc lập ở $x_i$ và $y_i$. Áp dụng định luật truyền độ bất định cho $d_i = y_i - A - Bx_i$, với $A$ và $B$ giữ cố định, để suy ra $u_\mathrm{eff}^2 = u^2(y_i) + B^2 u^2(x_i)$. (b) Với con lắc tại $L = \qty{0.300}{m}$, $u(T^2) = \qty{0.00512}{s^2}$, $u(L) = \qty{0.0005}{m}$ và $B = \qty{4.022}{s^2/m}$. Tìm $u_\mathrm{eff}$ và số phần trăm mà nó vượt $u(T^2)$. (c) Vì sao một thước dây ngắn đi 1 mm ở mọi chiều dài lại không thuộc về $u(x_i)$?
 :::
 
 ::: exercise exr:lsq-phone-size {level=3 kind=estimation}
-Bài thực hành coi điện thoại là một điểm. Giả sử thay vào đó điện thoại, kích thước 0,160 m nhân 0,075 m, dao động như một tấm cứng quanh điểm treo (@fig:lsq-exr-phone). Một vật rắn có bán kính quán tính $k$ đối với khối tâm có $T^2 = (4\pi^2/g)(\ell + k^2/\ell)$. Một tấm mỏng có các cạnh $a$ và $b$ có $k^2 = (a^2 + b^2)/12$. (a) Tìm $k$. (b) Tìm phần $T^2$ tăng thêm ở độ dài ngắn nhất, $\ell = \qty{0.380}{m}$, và ở độ dài lớn nhất, $\ell = \qty{1.580}{m}$. (c) So sánh chúng với $u_\mathrm{eff} = \qty{0.0055}{s^2}$ ở độ dài ngắn nhất. Đồ thị phần dư sẽ cho thấy gì? (d) Vì sao đây là một cận trên với chiếc điện thoại trong túi treo trên sợi chỉ?
+Bài thực hành coi điện thoại là một điểm. Giả sử thay vào đó điện thoại, kích thước 0,160 m nhân 0,075 m, dao động như một tấm cứng quanh điểm treo (@fig:lsq-exr-phone). Một vật rắn có bán kính quán tính $r_\mathrm{g}$ đối với khối tâm có $T^2 = (4\pi^2/g)(\ell + r_\mathrm{g}^2/\ell)$, như ở @sec:bdg-measurement-model. Một tấm mỏng có các cạnh $a$ và $b$ có $r_\mathrm{g}^2 = (a^2 + b^2)/12$. (a) Tìm $r_\mathrm{g}$. (b) Tìm phần $T^2$ tăng thêm ở chiều dài ngắn nhất, $\ell = \qty{0.380}{m}$, và ở chiều dài lớn nhất, $\ell = \qty{1.580}{m}$. (c) So sánh chúng với $u_\mathrm{eff} = \qty{0.0055}{s^2}$ ở chiều dài ngắn nhất. Đồ thị phần dư của bài thực hành có cho thấy số hạng này không? (d) Bạn sẽ hiệu chính các số đọc của bài thực hành cho hiệu ứng này như thế nào?
 :::
 
 ::: figure fig:lsq-exr-phone {fig=f2-09-exr-phone width=0.7}
@@ -103,7 +103,7 @@ Lấy bộ dữ liệu Norris của NIST [@nist-strd-norris], tức thư mục `
 :::
 
 ::: exercise exr:lsq-seconds {level=2 kind=computation}
-Một con lắc giây có chu kì 2 s. Hãy dùng kết quả của bài thực hành, $A = \qty{0.327035}{s^2}$, $B = \qty{4.022173}{s^2/m}$, $u(A) = \qty{0.0064064}{s^2}$, $u(B) = \qty{0.0075298}{s^2/m}$ và $u(A, B) = \qty{-4.2515e-5}{s^4/m}$ (@fig:lsq-exr-seconds). (a) Tìm độ dài $L_\mathrm{s}$ cho $T^2 = \qty{4}{s^2}$. (b) Tìm $u(L_\mathrm{s})$, có và không có hiệp phương sai. (c) Vì sao hiệp phương sai lại quan trọng đến thế ở đây?
+Một con lắc giây có chu kì 2 s. Hãy dùng kết quả của bài thực hành, $A = \qty{0.327035}{s^2}$, $B = \qty{4.022173}{s^2/m}$, $u(A) = \qty{0.0064064}{s^2}$, $u(B) = \qty{0.0075298}{s^2/m}$ và $u(A, B) = \qty{-4.2515e-5}{s^4/m}$ (@fig:lsq-exr-seconds). (a) Tìm chiều dài $L_\mathrm{s}$ cho $T^2 = \qty{4}{s^2}$. (b) Tìm $u(L_\mathrm{s})$, có và không có hiệp phương sai. (c) Vì sao hiệp phương sai lại quan trọng đến thế ở đây?
 :::
 
 ::: figure fig:lsq-exr-seconds {fig=f2-09-exr-seconds width=0.8}
@@ -111,5 +111,5 @@ Một con lắc giây có chu kì 2 s. Hãy dùng kết quả của bài thực 
 :::
 
 ::: exercise exr:lsq-lab-own {level=2 kind=context}
-Làm bài thực hành của @sec:lsq-pendulum-lengths-lab bằng điện thoại của chính bạn. (a) Báo cáo $g$ và $c$ cùng các độ bất định chuẩn và hệ số tương quan của chúng. (b) Vẽ đồ thị phần dư, và nói mô hình có đạt không. (c) Dự đoán chu kì ở một độ dài bạn chưa dùng, cùng $u$ của nó, và kiểm tra dự đoán bằng phương pháp của @sec:cmb-two-results.
+Làm bài thực hành của @sec:lsq-pendulum-lengths-lab bằng điện thoại của chính bạn. (a) Báo cáo $g$ và $c$ cùng các độ bất định chuẩn và hệ số tương quan của chúng. (b) Vẽ đồ thị phần dư, và nói mô hình có đạt không. (c) Dự đoán chu kì ở một chiều dài bạn chưa dùng, cùng $u$ của nó, và kiểm tra dự đoán bằng phương pháp của @sec:cmb-two-results.
 :::

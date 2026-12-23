@@ -1,12 +1,13 @@
 """F2, Chapter 9, fig:lsq-norris. The NIST data set Norris and the digits the fit reproduces (sec:lsq-millikan).
 
 Real data, data/F2/nist-strd-norris read by _f2_09. (a) The 36 points NO_X, NO_Y and the line NO_FIT, the unweighted
-fit of this chapter. (b) The residuals NO_FIT.res against NO_X, with a dashed zero line. (c) A bar for each of the five
-certified values, B0, B1, u(B0), u(B1) and s, of its log relative error NO_LRE, the number of significant digits the
+fit of this chapter. (b) The residuals NO_FIT.res against NO_X, with a dashed zero line; their spread grows with x
+(NO_RES_LO below x = 20, NO_RES_HI above x = 700). (c) A bar for each of the five certified values, the intercept A,
+the slope B, u(A), u(B) and s (NIST calls them B0, B1, u(B0), u(B1)), of its log relative error NO_LRE, the number of significant digits the
 fit reproduces, and a dashed line at 15, the digits that NIST prints. The asserts check the numbers of the caption.
 """
 
-from _f2_09 import NO_FIT, NO_LRE, NO_N, NO_X, NO_Y
+from _f2_09 import NO_FIT, NO_LRE, NO_N, NO_RES_HI, NO_RES_LO, NO_X, NO_Y
 
 from phb.figlib import figure, style, tint
 from phb.figlib import physics as ph
@@ -14,7 +15,9 @@ from phb.figlib import physics as ph
 assert NO_N == 36 == len(NO_X) == len(NO_Y)
 assert (f"{min(NO_FIT.res):.2f}", f"{max(NO_FIT.res):.2f}") == ("-2.35", "1.79")
 KEYS = ["B0", "B1", "u_B0", "u_B1", "s"]
-NAMES = [r"B_0", r"B_1", r"u(B_0)", r"u(B_1)", "s"]
+NAMES = ["A", "B", "u(A)", "u(B)", "s"]
+assert [f"{v:+.2f}" for v in (min(NO_RES_LO), max(NO_RES_LO), min(NO_RES_HI), max(NO_RES_HI))] == [
+    "-0.66", "+0.56", "-2.35", "+1.79"]
 assert list(NO_LRE) == KEYS
 assert (f"{min(NO_LRE.values()):.1f}", f"{max(NO_LRE.values()):.1f}") == ("13.3", "14.4")
 assert [f"{NO_LRE[k]:.1f}" for k in KEYS] == ["13.3", "14.4", "13.9", "14.0", "14.0"]
@@ -22,8 +25,9 @@ assert 0 <= min(NO_X) and max(NO_X) < 1000 and 0 <= min(NO_Y) and max(NO_Y) < 10
 
 ALT = ("Three panels. (a) A plot of y from 0 to 1000 against x from 0 to 1000: 36 dots spread along a straight "
        "line from near the origin to near (1000, 1000), every dot on the line. (b) The residuals d, from -3 to 3, "
-       "against x from 0 to 1000, with a dashed line at 0: 36 dots scattered between -2.35 and +1.79 with no "
-       "pattern. (c) Five bars, labelled B_0, B_1, u(B_0), u(B_1) and s, on a scale of digits from 0 to 16, with "
+       "against x from 0 to 1000, with a dashed line at 0: 36 dots between -2.35 and +1.79 that spread wider "
+       "as x grows, from -0.66 to +0.56 below x = 20 and from -2.35 to +1.79 above x = 700. (c) Five bars, "
+       "labelled A, B, u(A), u(B) and s, on a scale of digits from 0 to 16, with "
        "heights 13.3, 14.4, 13.9, 14.0 and 14.0, and a dashed level line at 15, labelled NIST.")
 
 

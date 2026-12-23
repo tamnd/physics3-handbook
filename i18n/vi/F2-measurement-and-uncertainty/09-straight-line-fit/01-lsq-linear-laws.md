@@ -24,7 +24,7 @@ Một định luật viết thành đường thẳng theo những biến thích 
 - Trong hiệu ứng quang điện, hiệu điện thế hãm là $V = (h/e)\nu - \phi/e$, đường thẳng theo tần số $\nu$ với hệ số góc $h/e$. @sec:lsq-millikan khớp đường này.
 - Một lò xo giãn tỉ lệ với tải. Chiều dài của nó là $L = L_0 + (g/k) m$ khi treo khối lượng $m$, đường thẳng với hệ số góc $g/k$.
 
-Con lắc và lò xo là đường thẳng theo chính các đại lượng đo. Sự nguội chỉ thành đường thẳng sau khi lấy lôgarit các số đọc (@fig:lsq-cooling). Lôgarit cần một số thuần túy, nên $\theta$ phải chia cho đơn vị của nó trước.
+Con lắc và lò xo là đường thẳng theo chính các đại lượng đo. Sự nguội chỉ thành đường thẳng sau khi lấy logarit các số đọc (@fig:lsq-cooling). Logarit cần một số thuần túy, nên $\theta$ phải chia cho đơn vị của nó trước.
 
 ::: figure fig:lsq-cooling {fig=f2-09-cooling width=1}
 Một cốc nước nguội dần trong phòng, từ các số đọc mô phỏng cứ 2 phút một lần trong 20 phút. (a) Nhiệt độ vượt $\theta$ theo thời gian, trên thang tuyến tính: các điểm nằm trên một đường cong thoải dần. (b) Cũng các điểm ấy với $\ln(\theta/\mathrm{K})$ trên trục đứng: chúng nằm trên một đường thẳng. Các thanh của hình (b), vẽ dài gấp mười lần, lớn dần từ trái sang phải, từ 0,004 đến 0,015.
@@ -34,7 +34,7 @@ Một cốc nước nguội dần trong phòng, từ các số đọc mô phỏn
 
 Biến mới thừa hưởng độ bất định của các số đọc. Với một đầu vào, quy tắc của @sec:prp-one-input cho $u(y) = \lvert f'(x) \rvert\, u(x)$. Với bình phương chu kì, $f(T) = T^2$, nên
 $$ u(T^2) = 2T\, u(T) . $$ {#eq:lsq-u-t2}
-Độ bất định tương đối tăng gấp đôi: $u(T^2)/T^2 = 2\, u(T)/T$. Với lôgarit, $f(\theta) = \ln \theta$, và
+Độ bất định tương đối tăng gấp đôi: $u(T^2)/T^2 = 2\, u(T)/T$. Với logarit, $f(\theta) = \ln \theta$, và
 $$ u(\ln \theta) = \frac{u(\theta)}{\theta} . $$ {#eq:lsq-u-ln}
 Cả hai quy tắc đều là bậc nhất, và chúng đúng khi $u(T)/T$ và $u(\theta)/\theta$ dưới vài phần trăm. Khi đó đường cong của $f$ gần như thẳng trên khoảng của sai số (@sec:prp-nonlinear).
 
@@ -76,5 +76,5 @@ Chiều dài của lò xo theo khối lượng treo, năm số đọc mô phỏn
 ::: check chk:lsq-linear-laws
 1. Những trục nào biến sự rơi tự do $h = \tfrac{1}{2} g t^2$ thành đường thẳng, khi bạn đo $h$ và $t$? Hệ số góc là gì?
 2. Một chu kì có $T = \qty{1.00}{s}$ và $u(T) = \qty{0.004}{s}$. Tìm $u(T^2)$ và độ bất định tương đối của $T^2$.
-3. Một tốc độ đếm giảm từ 400 xuống 25 số đếm mỗi giây, mỗi giá trị có $u = \qty{2}{s^{-1}}$. Độ bất định $u$ của lôgarit của nó tăng lên bao nhiêu lần?
+3. Một tốc độ đếm giảm từ 400 xuống 25 số đếm mỗi giây, mỗi giá trị có $u = \qty{2}{s^{-1}}$. Độ bất định $u$ của logarit của nó tăng lên bao nhiêu lần?
 :::

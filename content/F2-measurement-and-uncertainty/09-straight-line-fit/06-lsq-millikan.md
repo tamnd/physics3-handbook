@@ -12,7 +12,7 @@ The first fits also give the uncertainty of each $P_\mathrm{s}$, which Volume Q1
 $$ u^2(P_\mathrm{s}) = \frac{u^2(A_1) + P_\mathrm{s}^2\, u^2(B_1) + 2 P_\mathrm{s}\, u(A_1, B_1)}{B_1^2} . $$ {#eq:lsq-u-ps}
 The six values of $u(P_\mathrm{s})$ lie between 0.014 and 0.034 V, and Millikan himself put the error of a stopping reading near 0.02 V. Without the covariance term the six values would be 0.05 to 0.26 V, ten to twenty times too large for the first three lines. The readings lie far from $P = 0$, so $A_1$ and $B_1$ are almost fully correlated, and only the covariance cancels that shared error.
 
-Each first fit has only 2 or 3 degrees of freedom, so these $u(P_\mathrm{s})$ are themselves uncertain by about 40 percent. They still serve to set the weights, since the fitted line depends only on their ratios.
+Each first fit has only 2 or 3 degrees of freedom, so these $u(P_\mathrm{s})$ are themselves uncertain by 40 to 50 percent. They still serve to set the weights, since the fitted line depends only on their ratios.
 
 ## The weighted fit
 
@@ -44,10 +44,10 @@ The intercept and the slope are strongly correlated, $r = -0.976$, because the f
 
 A program computes the fit, and a program can be wrong. How do you know that yours is right? NIST publishes data sets with certified results, computed in arithmetic with 500 digits [@nist-strd-norris]. The set Norris, from a calibration of ozone monitors, has 36 points with $x$ from 0.2 to 999.0. Its certified line has the intercept $-0.262323073774029$ and the slope $1.00211681802045$, with standard uncertainties $u = 0.232818234301152$ and $u = 0.000429796848199937$, and $s = 0.884796396144373$.
 
-The fit of this chapter, with equal weights and @eq:lsq-s, gives $-0.26232307377404$ and $1.00211681802045$, with $u = 0.23281823430115$ and $u = 0.00042979684819994$, and $s = 0.88479639614438$. Every value agrees with the certified one to at least 13 significant digits (@fig:lsq-norris). A program that passes this check computes the formulas of @sec:lsq-parameter-uncertainty correctly. It says nothing about whether a line is the right model for your data.
+The fit of this chapter, with equal weights and @eq:lsq-s, gives $-0.26232307377404$ and $1.00211681802045$, with $u = 0.23281823430115$ and $u = 0.00042979684819994$, and $s = 0.88479639614438$. Every value agrees with the certified one to at least 13 significant digits (@fig:lsq-norris). A program that passes this check computes the formulas of @sec:lsq-parameter-uncertainty correctly. It says nothing about whether a line is the right model for your data. Nor does it say that equal weights suit Norris. Its residuals lie between $-0.66$ and $+0.56$ below $x = 20$, but between $-2.35$ and $+1.79$ above $x = 700$. That is the funnel of @sec:lsq-residuals, and weights that fall with $x$ would suit these data better. NIST certifies the fit with equal weights, so the comparison tests the arithmetic only.
 
 ::: figure fig:lsq-norris {fig=f2-09-norris width=1}
-The NIST data set Norris. (a) The 36 points and the fitted line; on this scale every point lies on the line. (b) The residuals against $x$, between $-2.35$ and $+1.79$, with no pattern. (c) The five certified values are the intercept, the slope, their two standard uncertainties and $s$. For each, a bar shows the number of significant digits that the fit of this chapter reproduces, between 13.3 and 14.4. A line at 15 marks the digits that NIST prints.
+The NIST data set Norris. (a) The 36 points and the fitted line; on this scale every point lies on the line. (b) The residuals against $x$, between $-2.35$ and $+1.79$. Their spread grows with $x$, from about $\pm 0.6$ near $x = 0$ to about $\pm 2$ near $x = 1000$. (c) The five certified values are the intercept $A$, the slope $B$, their standard uncertainties $u(A)$ and $u(B)$, and $s$. For each, a bar shows the number of significant digits that the fit of this chapter reproduces, between 13.3 and 14.4. A line at 15 marks the digits that NIST prints.
 :::
 
 Norris is the easiest of the NIST sets, and even the uncentred formula @eq:lsq-ab gives its slope to 14 digits. The harder sets have large $x$ with a small spread. There the uncentred sums lose most of their digits, so use @eq:lsq-b-centred.
