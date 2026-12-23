@@ -1,6 +1,6 @@
 title: Sturm-Liouville problems
-budget: 34
+budget: 36
 concepts: [weighted-orthogonality, rayleigh-quotient-estimate]
-figures: [f4-08-opening, f4-08-predict, f4-08-two-density, f4-08-chain-forces, f4-08-chain-series, f4-08-systems, f4-08-weight, f4-08-zeros, f4-08-sweep, f4-08-expansion, f4-08-energy, f4-08-rayleigh, f4-08-pendulum, f4-08-exr-cone, f4-08-exr-knot-pluck, f4-08-exr-trials, f4-08-exr-bead]
+figures: [f4-08-opening, f4-08-predict, f4-08-two-density, f4-08-chain-forces, f4-08-chain-series, f4-08-systems, f4-08-weight, f4-08-zeros, f4-08-sweep, f4-08-expansion, f4-08-energy, f4-08-rayleigh, f4-08-pendulum, f4-08-exr-cone, f4-08-exr-knot-pluck, f4-08-exr-trials, f4-08-exr-bead, f4-08-polynomials, f4-08-gram, f4-08-shoot, f4-08-shoot-error, f4-08-lab-setup, f4-08-lab-periods, f4-08-lab-node, f4-08-exr-secant, f4-08-exr-node]
 sims: []
-sources: [bernoulli1738, sturm1836, liouville1836, lutzen1984, rayleigh1877, webster1919, boas2006, riley2006, arfken2013]
+sources: [bernoulli1738, sturm1836, liouville1836, lutzen1984, rayleigh1877, webster1919, boas2006, riley2006, arfken2013, press2007]
