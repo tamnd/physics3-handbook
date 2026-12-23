@@ -13,7 +13,7 @@ from phb.figlib import FULL, figure, style, tint
 from phb.figlib import physics as ph
 
 A = rows("andrews-1869", "isotherms")
-SHOW = [(13.1, "series1", (300, 62)), (21.5, "series3", None), (31.1, "accent", None), (35.5, "series2", None),
+SHOW = [(13.1, "series1", (300, 62)), (21.5, "series3", None), (31.1, "series5", None), (35.5, "series2", None),
         (48.1, "series4", None)]
 MOLE = 22263.0 / 17000
 assert any(r["air_ratio"] == 48.89 and r["t_nominal_C"] == 13.1 for r in A)
@@ -57,7 +57,7 @@ def opening(a, b):
         f.curve(([q[0] for q in d], [q[1] for q in d]), color=col, width=style.VECTOR)
         for q in d:
             f.point(*q, color=col, r=1.5)
-    for x, y, col, s in ((400, 47, "series1", "13.1"), (215, 58.5, "series3", "21.5"), (165, 76.5, "accent", "31.1"),
+    for x, y, col, s in ((400, 47, "series1", "13.1"), (215, 58.5, "series3", "21.5"), (165, 76.5, "series5", "31.1"),
                          (150, 88, "series2", "35.5"), (170, 100, "series4", r"48.1\ ^\circ\mathrm{C}")):
         b.label(f(x, y), s, pos="right", gap=2, color=col, size="footnotesize")
     b.caption = "his readings"

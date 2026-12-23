@@ -17,8 +17,8 @@ ALT = ("Two equal balls of radius r touch each other. A dashed circle of radius 
 @figure("t1-13-pair", size=(WIDE, 2.2), alt=ALT)
 def pair(c):
     r = 0.5
-    c.polygon(arc(0, 0, 2 * r, 0, 360, 72), fill=tint("accent", 0.88), color=None)
-    c.path(arc(0, 0, 2 * r, 0, 360, 72), color="accent", width=style.VECTOR, dash="dashed")
+    c.polygon(arc(0, 0, 2 * r, 0, 360, 72), fill=tint("series2", 0.88), color=None)
+    c.path(arc(0, 0, 2 * r, 0, 360, 72), color="series2", width=style.VECTOR, dash="dashed")
     c.polygon(arc(0, 0, r, 0, 360, 60), fill=tint("series1", 0.6), color="ink", width=style.VECTOR)
     c.polygon(arc(2 * r, 0, r, 0, 360, 60), fill=tint("series1", 0.8), color="ink", width=style.VECTOR)
     c.point((0, 0), r=1.6)

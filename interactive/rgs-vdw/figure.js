@@ -100,7 +100,9 @@ phbFigure("rgs-vdw", (function () {
       if (m.ps > 0) {
         out.push(ln("line", sx(m.vl), sy(m.ps), sx(Math.min(m.vg, VMAX)), sy(m.ps)));
         out.push('<circle class="dot-a" cx="' + f(sx(m.vl)) + '" cy="' + f(sy(m.ps)) + '" r="3.6"/>');
-        out.push(tx("lab", sx(m.vl) - 4, sy(m.ps) + 16, sub("V", "l"), "end"));
+        var far = sx(m.vl) > X0 + 25;
+        out.push(tx("lab", sx(m.vl) + (far ? -4 : 7), sy(m.ps) + (far ? 16 : -9), sub("V", "l"),
+          far ? "end" : "start"));
         if (m.vg < VMAX) {
           out.push('<circle class="dot-a" cx="' + f(sx(m.vg)) + '" cy="' + f(sy(m.ps)) + '" r="3.6"/>');
           out.push(tx("lab", sx(m.vg) + 2, sy(m.ps) - 9, sub("V", "g"), "start"));

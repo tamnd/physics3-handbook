@@ -11,7 +11,7 @@ from _t1_13 import CRIT, NIST, equal_areas, rows
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
-SHOW = [("Ne", "series1", False), ("Ar", "accent", False), ("Kr", "series2", False), ("Xe", "series4", False),
+SHOW = [("Ne", "series1", False), ("Ar", "series5", False), ("Kr", "series2", False), ("Xe", "series4", False),
         ("N2", "series3", True), ("O2", "series1", True), ("CO", "series5", True), ("CH4", "ink", True)]
 ROWS = rows(NIST, "coexistence")
 D = {g: [(r["T_K"], r["rho_l"], r["rho_v"]) for r in ROWS if r["formula"] == g] for g, _, _ in SHOW}

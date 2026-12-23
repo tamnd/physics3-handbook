@@ -21,7 +21,7 @@ DATA = os.path.join(HERE, "..", "..", "data", "T1")
 NIST = "nist-webbook-real-gases"
 R = 8.314462618                 # J/(mol K)
 GASES = [("He", "series1", "solid"), ("H2", "series2", "dashed"), ("N2", "series3", "solid"),
-         ("CH4", "series4", "dash dot"), ("CO2", "accent", "solid")]
+         ("CH4", "series4", "dash dot"), ("CO2", "series5", "solid")]
 NAME = {"He": r"\mathrm{He}", "H2": r"\mathrm{H_2}", "N2": r"\mathrm{N_2}", "CH4": r"\mathrm{CH_4}",
         "CO2": r"\mathrm{CO_2}"}
 GLASS, FLUID, STEEL = tint("series1", 0.85), tint("series1", 0.6), tint("muted", 0.6)

@@ -10,7 +10,7 @@ from _t1_13 import A_CO2, B_CO2, CRIT, NIST, PC, TC, VC, equal_areas, pvdw, rows
 from phb.figlib import FULL, figure, style
 from phb.figlib import physics as ph
 
-TS = [(13.1, "series1"), (21.5, "series3"), (31.1, "accent"), (48.1, "series4")]
+TS = [(13.1, "series1"), (21.5, "series3"), (31.1, "series5"), (48.1, "series4")]
 M = rows(NIST, "co2-andrews")
 S = [(r["p_MPa"], 1000 / r["rho_l"], 1000 / r["rho_v"]) for r in rows(NIST, "coexistence") if r["formula"] == "CO2"]
 VCM = 1000 / CRIT["CO2"]["rhoc_mol_L"]

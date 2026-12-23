@@ -19,7 +19,7 @@ ALT = ("Three equal steel bottles side by side, labelled helium, nitrogen and ca
 
 @figure("t1-13-predict", size=(WIDE, 2.3), alt=ALT)
 def predict(c):
-    for k, (name, col) in enumerate((("helium", "series1"), ("nitrogen", "series3"), ("carbon dioxide", "accent"))):
+    for k, (name, col) in enumerate((("helium", "series1"), ("nitrogen", "series3"), ("carbon dioxide", "series5"))):
         x = 1.35 * k
         body = [(x - 0.27, 0), (x + 0.27, 0), (x + 0.27, 0.95)] + arc(x, 0.95, 0.27, 0, 75, 10)[1:]
         body += [(x + 0.07, 1.36), (x - 0.07, 1.36)] + arc(x, 0.95, 0.27, 105, 180, 10)
