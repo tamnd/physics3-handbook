@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/07-separation/solutions.md
-source_hash: "0bcc96f3"
+source_hash: "a9074c94"
 translator: agent
 reviewed_by: ""
 ---
@@ -155,8 +155,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:sep-ends-cosine
-(a) Giá trị trung bình là $a_0 = \qty{10}{°C} + \tfrac{1}{4}\times\qty{20}{K} = \qty{15}{°C}$. Trạng thái lúc đầu là \qty{10}{°C} cộng \qty{20}{K} trên một phần tư thứ nhất. Hằng số không có trọng số côsin nào, nên
-$a_n = \dfrac{2}{L}\displaystyle\int_0^{L/4} \qty{20}{K}\,\cos\frac{n\pi x}{L}\,\mathrm{d}x = \frac{\qty{40}{K}}{n\pi}\,\sin\frac{n\pi}{4}$. Từ đó $a_1 = \qty{9.0032}{K}$, $a_2 = \qty{6.3662}{K}$, $a_3 = \qty{3.0011}{K}$, $a_4 = 0$ và $a_5 = \qty{-1.8006}{K}$.
+(a) Giá trị trung bình là $a_0 = \qty{10}{°C} + \tfrac{1}{4}\times\qty{20}{K} = \qty{15}{°C}$. Trạng thái lúc đầu là \qty{10}{°C} cộng \qty{20}{K} trên một phần tư thứ nhất. Hằng số không có trọng số côsin nào, nên $a_n = \dfrac{2}{L}\displaystyle\int_0^{L/4} \qty{20}{K}\,\cos\frac{n\pi x}{L}\,\mathrm{d}x = \frac{\qty{40}{K}}{n\pi}\,\sin\frac{n\pi}{4}$. Từ đó $a_1 = \qty{9.0032}{K}$, $a_2 = \qty{6.3662}{K}$, $a_3 = \qty{3.0011}{K}$, $a_4 = 0$ và $a_5 = \qty{-1.8006}{K}$.
 
 (b) Tại $x = L$ các hàm côsin bằng $(-1)^n$, còn tại $x = 0$ chúng bằng $1$. Với $\tau_n = \tau_1/n^2$ và 400 số hạng, đầu xa chỉ \qty{10.747}{°C} sau \qty{60}{s}, \qty{12.554}{°C} sau \qty{120}{s} và \qty{14.641}{°C} sau \qty{300}{s}. Đầu gần chỉ \qty{20.221}{°C}, \qty{17.519}{°C} và \qty{15.359}{°C}. Hai đầu tiến về \qty{15}{°C} từ hai phía.
 
@@ -234,8 +233,7 @@ Vì lúc đầu dây thẳng, các trọng số $A_n$ suy ra từ $u(x, 0) = 0$.
 :::
 
 ::: solution exr:sep-struck
-(a) Tại $t = 0$ dây thẳng, $\sum A_n\sin(n\pi x/L) = 0$, nên mọi $A_n$ đều triệt tiêu. Vận tốc tại $t = 0$ là $\sum \omega_n B_n\sin(n\pi x/L)$. Theo @eq:sep-coefficients,
-$\omega_n B_n = \dfrac{2}{L}\displaystyle\int_{d - w/2}^{d + w/2} v_0\sin\frac{n\pi x}{L}\,\mathrm{d}x = \frac{2v_0}{n\pi}\Bigl[\cos\frac{n\pi(d - w/2)}{L} - \cos\frac{n\pi(d + w/2)}{L}\Bigr] = \frac{4v_0}{n\pi}\sin\frac{n\pi d}{L}\,\sin\frac{n\pi w}{2L}$.
+(a) Tại $t = 0$ dây thẳng, $\sum A_n\sin(n\pi x/L) = 0$, nên mọi $A_n$ đều triệt tiêu. Vận tốc tại $t = 0$ là $\sum \omega_n B_n\sin(n\pi x/L)$. Theo @eq:sep-coefficients, $\omega_n B_n = \dfrac{2}{L}\displaystyle\int_{d - w/2}^{d + w/2} v_0\sin\frac{n\pi x}{L}\,\mathrm{d}x = \frac{2v_0}{n\pi}\Bigl[\cos\frac{n\pi(d - w/2)}{L} - \cos\frac{n\pi(d + w/2)}{L}\Bigr] = \frac{4v_0}{n\pi}\sin\frac{n\pi d}{L}\,\sin\frac{n\pi w}{2L}$.
 
 (b) Cú gõ truyền động năng $\tfrac{1}{2}\mu w v_0^2 = \tfrac{1}{2}\times\qty{3.9777e-4}{kg/m}\times\qty{0.010}{m}\times(\qty{1.0}{m/s})^2 = \qty{1.9888}{\mu J}$. Với $n = 1$, $\omega_1 B_1 = (4v_0/\pi)\sin(\pi/8)\sin(\pi w/(2L)) = \qty{0.011810}{m/s}$, và $\omega_1 = \qty{2071.1}{s^{-1}}$, nên $B_1 = \qty{5.7022}{\mu m}$.
 

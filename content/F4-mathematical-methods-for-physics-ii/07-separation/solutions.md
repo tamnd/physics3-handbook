@@ -151,8 +151,7 @@ title: Solutions
 :::
 
 ::: solution exr:sep-ends-cosine
-(a) The mean is $a_0 = \qty{10}{°C} + \tfrac{1}{4}\times\qty{20}{K} = \qty{15}{°C}$. The start is \qty{10}{°C} plus \qty{20}{K} on the first quarter. The constant has no cosine weights, so
-$a_n = \dfrac{2}{L}\displaystyle\int_0^{L/4} \qty{20}{K}\,\cos\frac{n\pi x}{L}\,\mathrm{d}x = \frac{\qty{40}{K}}{n\pi}\,\sin\frac{n\pi}{4}$. This gives $a_1 = \qty{9.0032}{K}$, $a_2 = \qty{6.3662}{K}$, $a_3 = \qty{3.0011}{K}$, $a_4 = 0$ and $a_5 = \qty{-1.8006}{K}$.
+(a) The mean is $a_0 = \qty{10}{°C} + \tfrac{1}{4}\times\qty{20}{K} = \qty{15}{°C}$. The start is \qty{10}{°C} plus \qty{20}{K} on the first quarter. The constant has no cosine weights, so $a_n = \dfrac{2}{L}\displaystyle\int_0^{L/4} \qty{20}{K}\,\cos\frac{n\pi x}{L}\,\mathrm{d}x = \frac{\qty{40}{K}}{n\pi}\,\sin\frac{n\pi}{4}$. This gives $a_1 = \qty{9.0032}{K}$, $a_2 = \qty{6.3662}{K}$, $a_3 = \qty{3.0011}{K}$, $a_4 = 0$ and $a_5 = \qty{-1.8006}{K}$.
 
 (b) At $x = L$ the cosines are $(-1)^n$, and at $x = 0$ they are $1$. With $\tau_n = \tau_1/n^2$ and 400 terms, the far end reads \qty{10.747}{°C} after \qty{60}{s}, \qty{12.554}{°C} after \qty{120}{s} and \qty{14.641}{°C} after \qty{300}{s}. The near end reads \qty{20.221}{°C}, \qty{17.519}{°C} and \qty{15.359}{°C}. The two ends close in on \qty{15}{°C} from both sides.
 
@@ -230,8 +229,7 @@ With the start straight, the weights $A_n$ come from $u(x, 0) = 0$. The velocity
 :::
 
 ::: solution exr:sep-struck
-(a) At $t = 0$ the string is straight, $\sum A_n\sin(n\pi x/L) = 0$, so every $A_n$ vanishes. The velocity at $t = 0$ is $\sum \omega_n B_n\sin(n\pi x/L)$. By @eq:sep-coefficients,
-$\omega_n B_n = \dfrac{2}{L}\displaystyle\int_{d - w/2}^{d + w/2} v_0\sin\frac{n\pi x}{L}\,\mathrm{d}x = \frac{2v_0}{n\pi}\Bigl[\cos\frac{n\pi(d - w/2)}{L} - \cos\frac{n\pi(d + w/2)}{L}\Bigr] = \frac{4v_0}{n\pi}\sin\frac{n\pi d}{L}\,\sin\frac{n\pi w}{2L}$.
+(a) At $t = 0$ the string is straight, $\sum A_n\sin(n\pi x/L) = 0$, so every $A_n$ vanishes. The velocity at $t = 0$ is $\sum \omega_n B_n\sin(n\pi x/L)$. By @eq:sep-coefficients, $\omega_n B_n = \dfrac{2}{L}\displaystyle\int_{d - w/2}^{d + w/2} v_0\sin\frac{n\pi x}{L}\,\mathrm{d}x = \frac{2v_0}{n\pi}\Bigl[\cos\frac{n\pi(d - w/2)}{L} - \cos\frac{n\pi(d + w/2)}{L}\Bigr] = \frac{4v_0}{n\pi}\sin\frac{n\pi d}{L}\,\sin\frac{n\pi w}{2L}$.
 
 (b) The blow gives the kinetic energy $\tfrac{1}{2}\mu w v_0^2 = \tfrac{1}{2}\times\qty{3.9777e-4}{kg/m}\times\qty{0.010}{m}\times(\qty{1.0}{m/s})^2 = \qty{1.9888}{\mu J}$. For $n = 1$, $\omega_1 B_1 = (4v_0/\pi)\sin(\pi/8)\sin(\pi w/(2L)) = \qty{0.011810}{m/s}$, and $\omega_1 = \qty{2071.1}{s^{-1}}$, so $B_1 = \qty{5.7022}{\mu m}$.
 
