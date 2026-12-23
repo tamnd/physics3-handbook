@@ -196,6 +196,10 @@ title: Solutions
 (b) $2/3$. (c) $0.951/H_0$, or 13.8 billion years. (d) About 6.1 billion years ago.
 :::
 
+::: hint exr:bbg-program
+Step in $\ln a$ rather than in time: a step $h$ in $\ln a$ takes the time $h\,a/\dot a$. For (d), stop the sum at the $a$ where $\dot a$ is smallest.
+:::
+
 ::: solution exr:bbg-program
 (a) A simple way steps in $\ln a$ rather than in time. Each step of size $h$ in $\ln a$ takes the time $h\, a/\dot a$, so add up $h\, a/\dot a$ from $\ln a = 0$ down to $\ln 10^{-4}$. A step of $h = 10^{-4}$ gives four figures. (b) For matter only, $a/\dot a = a^{3/2}$, and the sum tends to $\int_0^1 a^{1/2}\,\mathrm{d}a = 2/3$. (c) The program gives 0.951, and $0.951 \times \qty{14.5e9}{yr} = \qty{13.8e9}{yr}$. (d) $\dot a$ is smallest at $a = (\Omega_\mathrm{m}/2\Omega_\Lambda)^{1/3} = 0.613$. The sum up to that $a$ gives 7.7 billion years after the start, so 6.1 billion years ago.
 :::
@@ -205,7 +209,7 @@ title: Solutions
 :::
 
 ::: solution exr:bbg-sensitive
-(a) $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times \qty{2.725}{K} = \qty{160.2}{GHz}$, and $\qty{160.2}{GHz}/\qty{29.98}{GHz.cm} = \qty{5.34}{cm^{-1}}$. The points near it lie at 4.99 and $\qty{5.45}{cm^{-1}}$, and the second is nearer. (b) $(2.735/2.725)^3 = 1.011$, a rise of 1.1 percent. (c) $0.011 \times \qty{383.5}{MJy/sr} = \qty{4.2}{MJy/sr}$, and $\qty{4240}{kJy/sr}/\qty{18}{kJy/sr} = 235$. A change of 10 millikelvins would stand out at once, which is why the fit pins the temperature to a few microkelvins.
+(a) $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times \qty{2.725}{K} = \qty{160.2}{GHz}$, and $\qty{160.2}{GHz}/\qty{29.98}{GHz.cm} = \qty{5.34}{cm^{-1}}$. The points near it lie at 4.99 and $\qty{5.45}{cm^{-1}}$, and the second is nearer. (b) $(2.735/2.725)^3 = 1.011$, a rise of 1.1 percent. (c) $0.011 \times 383.5 = 4.2$ megajanskys per steradian, which is 4240 kilojanskys per steradian, and $4240/18 = 235$. A change of 10 millikelvins would stand out at once, which is why the fit pins the temperature to a few microkelvins.
 :::
 
 ::: answer exr:bbg-chi2-errors

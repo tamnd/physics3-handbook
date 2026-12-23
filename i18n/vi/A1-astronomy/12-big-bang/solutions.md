@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/12-big-bang/solutions.md
-source_hash: 20ec7c6d
+source_hash: fe311ed3
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -200,6 +200,10 @@ reviewed_by: ""
 (b) $2/3$. (c) $0.951/H_0$, tức 13,8 tỉ năm. (d) Khoảng 6,1 tỉ năm trước.
 :::
 
+::: hint exr:bbg-program
+Hãy bước theo $\ln a$ thay vì theo thời gian: một bước $h$ theo $\ln a$ mất khoảng thời gian $h\,a/\dot a$. Ở (d), dừng tổng tại giá trị $a$ mà ở đó $\dot a$ nhỏ nhất.
+:::
+
 ::: solution exr:bbg-program
 (a) Một cách đơn giản là đi từng bước theo $\ln a$ thay vì theo thời gian. Mỗi bước cỡ $h$ theo $\ln a$ mất thời gian $h\, a/\dot a$, nên cộng các $h\, a/\dot a$ từ $\ln a = 0$ xuống tới $\ln 10^{-4}$. Bước $h = 10^{-4}$ cho bốn chữ số. (b) Khi chỉ có vật chất, $a/\dot a = a^{3/2}$, và tổng tiến tới $\int_0^1 a^{1/2}\,\mathrm{d}a = 2/3$. (c) Chương trình cho 0,951, và $0.951 \times \qty{14.5e9}{yr} = \qty{13.8e9}{yr}$. (d) $\dot a$ nhỏ nhất ở $a = (\Omega_\mathrm{m}/2\Omega_\Lambda)^{1/3} = 0.613$. Tổng tới giá trị $a$ đó cho 7,7 tỉ năm sau lúc bắt đầu, tức 6,1 tỉ năm trước.
 :::
@@ -209,7 +213,7 @@ reviewed_by: ""
 :::
 
 ::: solution exr:bbg-sensitive
-(a) $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times \qty{2.725}{K} = \qty{160.2}{GHz}$, và $\qty{160.2}{GHz}/\qty{29.98}{GHz.cm} = \qty{5.34}{cm^{-1}}$. Các điểm gần nó nằm ở 4,99 và $\qty{5.45}{cm^{-1}}$, và điểm thứ hai gần hơn. (b) $(2.735/2.725)^3 = 1.011$, tức tăng 1,1 phần trăm. (c) $0.011 \times \qty{383.5}{MJy/sr} = \qty{4.2}{MJy/sr}$, và $\qty{4240}{kJy/sr}/\qty{18}{kJy/sr} = 235$. Một thay đổi 10 milikelvin sẽ nổi bật ngay, vì thế phép khớp ghim nhiệt độ tới vài micrôkelvin.
+(a) $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times \qty{2.725}{K} = \qty{160.2}{GHz}$, và $\qty{160.2}{GHz}/\qty{29.98}{GHz.cm} = \qty{5.34}{cm^{-1}}$. Các điểm gần nó nằm ở 4,99 và $\qty{5.45}{cm^{-1}}$, và điểm thứ hai gần hơn. (b) $(2.735/2.725)^3 = 1.011$, tức tăng 1,1 phần trăm. (c) $0.011 \times 383.5 = 4.2$ megajansky trên steradian, tức 4240 kilojansky trên steradian, và $4240/18 = 235$. Một thay đổi 10 milikelvin sẽ nổi bật ngay, vì thế phép khớp ghim nhiệt độ tới vài micrôkelvin.
 :::
 
 ::: answer exr:bbg-chi2-errors

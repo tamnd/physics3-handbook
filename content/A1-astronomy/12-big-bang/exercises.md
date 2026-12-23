@@ -119,7 +119,7 @@ Write a short program that integrates the growth of the scale factor back from t
 ## Lab: the temperature of the universe
 
 ::: exercise exr:bbg-sensitive (How sensitive is the peak?) {level=2 kind=data}
-(a) For the intensity per unit of frequency, the peak of a black body lies at $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times T$. Find it at $T = \qty{2.725}{K}$, in GHz and as a wavenumber in $\mathrm{cm^{-1}}$. Which FIRAS point lies nearest? (b) At a fixed $h\nu/k_\mathrm{B}T$, @eq:bbg-planck-nu grows as $T^3$. By how many percent does the peak intensity grow if $T$ rises from $\qty{2.725}{K}$ to $\qty{2.735}{K}$? (c) The peak is about $\qty{383.5}{MJy/sr}$ and its uncertainty $\qty{18}{kJy/sr}$. How many times the uncertainty is the change of (b)?
+(a) For the intensity per unit of frequency, the peak of a black body lies at $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times T$. Find it at $T = \qty{2.725}{K}$, in GHz and as a wavenumber in $\mathrm{cm^{-1}}$. Which FIRAS point lies nearest? (b) At a fixed $h\nu/k_\mathrm{B}T$, @eq:bbg-planck-nu grows as $T^3$. By how many percent does the peak intensity grow if $T$ rises from $\qty{2.725}{K}$ to $\qty{2.735}{K}$? (c) The peak is about 383.5 megajanskys per steradian, and its uncertainty 18 kilojanskys per steradian. How many times the uncertainty is the change of (b)?
 :::
 
 ::: exercise exr:bbg-chi2-errors (If the errors were wrong) {level=2 kind=data}

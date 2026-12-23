@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/A1-astronomy/12-big-bang/exercises.md
-source_hash: a6507789
+source_hash: 6a88768b
 translator: agent:m1ch08
 reviewed_by: ""
 ---
@@ -123,7 +123,7 @@ Viết một chương trình ngắn lấy tích phân sự tăng trưởng của
 ## Thực hành: nhiệt độ của vũ trụ
 
 ::: exercise exr:bbg-sensitive (Đỉnh nhạy tới mức nào?) {level=2 kind=data}
-(a) Với cường độ trên mỗi đơn vị tần số, đỉnh của một vật đen nằm ở $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times T$. Tìm nó ở $T = \qty{2.725}{K}$, theo GHz và theo số sóng tính bằng $\mathrm{cm^{-1}}$. Điểm FIRAS nào nằm gần nhất? (b) Ở một giá trị $h\nu/k_\mathrm{B}T$ cố định, @eq:bbg-planck-nu tăng theo $T^3$. Cường độ đỉnh tăng bao nhiêu phần trăm nếu $T$ tăng từ $\qty{2.725}{K}$ lên $\qty{2.735}{K}$? (c) Đỉnh vào khoảng $\qty{383.5}{MJy/sr}$ và sai số của nó là $\qty{18}{kJy/sr}$. Thay đổi ở (b) gấp bao nhiêu lần sai số?
+(a) Với cường độ trên mỗi đơn vị tần số, đỉnh của một vật đen nằm ở $\nu_\mathrm{max} = \qty{58.79}{GHz/K} \times T$. Tìm nó ở $T = \qty{2.725}{K}$, theo GHz và theo số sóng tính bằng $\mathrm{cm^{-1}}$. Điểm FIRAS nào nằm gần nhất? (b) Ở một giá trị $h\nu/k_\mathrm{B}T$ cố định, @eq:bbg-planck-nu tăng theo $T^3$. Cường độ đỉnh tăng bao nhiêu phần trăm nếu $T$ tăng từ $\qty{2.725}{K}$ lên $\qty{2.735}{K}$? (c) Đỉnh vào khoảng 383,5 megajansky trên steradian, và sai số của nó là 18 kilojansky trên steradian. Thay đổi ở (b) gấp bao nhiêu lần sai số?
 :::
 
 ::: exercise exr:bbg-chi2-errors (Nếu các sai số sai) {level=2 kind=data}
