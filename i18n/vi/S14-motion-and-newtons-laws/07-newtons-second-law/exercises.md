@@ -85,7 +85,7 @@ Hãy ước lượng hợp lực tác dụng lên một máy bay chở khách kh
 ## Khi lực thay đổi
 
 ::: exercise exr:snd-step-push (Một lực đẩy theo từng bậc) {level=2 kind=computation}
-Một xe đẩy có khối lượng \qty{0.50}{kg} xuất phát từ trạng thái đứng yên tại $t = 0$ trên một đường ray nằm ngang không có ma sát. @fig:snd-exr-step-push cho thấy hợp lực tác dụng lên nó (số liệu giả định). (a) Hãy vẽ đồ thị gia tốc - thời gian. (b) Hãy dùng diện tích dưới đồ thị đó, @sec:snd-changing-force, để tìm vận tốc tại 1,0; 2,0; 3,0 và \qty{4.0}{s}. (c) Khi nào lực lớn nhất, và khi nào tốc độ lớn nhất? (d) Tại \qty{4.0}{s} xe đẩy chuyển động theo chiều nào? Nếu lực cuối cùng vẫn tiếp tục, khi nào xe đẩy sẽ dừng lại?
+Một xe đẩy có khối lượng \qty{0.50}{kg} xuất phát từ trạng thái đứng yên tại $t = 0$ trên một đường ray nằm ngang không có ma sát. @fig:snd-exr-step-push cho thấy hợp lực tác dụng lên nó (số liệu giả định). (a) Hãy vẽ đồ thị gia tốc theo thời gian. (b) Hãy dùng diện tích dưới đồ thị đó, @sec:snd-changing-force, để tìm vận tốc tại 1,0; 2,0; 3,0 và \qty{4.0}{s}. (c) Khi nào lực lớn nhất, và khi nào tốc độ lớn nhất? (d) Tại \qty{4.0}{s} xe đẩy chuyển động theo chiều nào? Nếu lực cuối cùng vẫn tiếp tục, khi nào xe đẩy sẽ dừng lại?
 :::
 
 ::: figure fig:snd-exr-step-push {fig=s14-07-exr-step-push width=0.9}

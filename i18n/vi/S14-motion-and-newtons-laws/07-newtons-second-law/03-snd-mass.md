@@ -1,7 +1,7 @@
 ---
 title: Khối lượng là số đo của quán tính
 source: content/S14-motion-and-newtons-laws/07-newtons-second-law/03-snd-mass.md
-source_hash: "2f804ff1"
+source_hash: "1e6c2910"
 translator: agent
 reviewed_by: ""
 ---
@@ -12,33 +12,33 @@ Một xe đẩy siêu thị chất đầy chai khó cho chuyển động hơn m�
 
 Hãy giải định luật 2 Newton, @eq:snd-second-law, để tìm khối lượng:
 $$ m = \frac{F_\text{net}}{a}. $$
-Vậy một hợp lực đã biết và một gia tốc đo được cho khối lượng của một vật. Một vật có khối lượng lớn có gia tốc nhỏ dưới một hợp lực cho trước. Vận tốc của nó khó thay đổi, nên quán tính của nó lớn. **Khối lượng** của một vật là số đo quán tính của nó: hợp lực tác dụng lên vật chia cho gia tốc mà lực này gây ra cho vật. Định luật 2 Newton nói rằng tỉ số này như nhau với mọi hợp lực, nên một vật có một khối lượng.
+Vậy một hợp lực đã biết và một gia tốc đo được cho khối lượng của một vật. Một vật có khối lượng lớn có gia tốc nhỏ dưới một hợp lực cho trước. Vận tốc của nó khó thay đổi, nên quán tính của nó lớn. **Khối lượng** của một vật là số đo quán tính của nó: hợp lực tác dụng lên vật chia cho gia tốc mà lực này gây ra cho vật. Định luật 2 Newton nói rằng tỉ số này như nhau với mọi hợp lực, nên mỗi vật chỉ có một khối lượng.
 
-Xe đẩy đầy hàng có khối lượng lớn hơn xe trống. Cùng một lực đẩy cho nó một gia tốc nhỏ hơn, và cùng một lực kéo của bàn tay làm nó dừng lại chậm hơn. Trong phần B của thí nghiệm trên lớp (@sec:snd-pull-and-response) mỗi thanh kim loại thêm \qty{0.250}{kg} vào xe đẩy, và cùng một lực kéo cho một gia tốc nhỏ hơn mỗi lần.
+Xe đẩy đầy hàng có khối lượng lớn hơn xe trống. Cùng một lực đẩy cho nó một gia tốc nhỏ hơn, và cùng một lực kéo của bàn tay làm nó dừng lại chậm hơn. Ở phần B (@sec:snd-pull-and-response), mỗi thanh kim loại thêm \qty{0.250}{kg} vào xe đẩy, và cùng một lực kéo cho gia tốc nhỏ dần sau mỗi lần.
 
 ## Khối lượng từ một cái cân
 
-Trong một cửa hàng hay một nhà bếp, ta tìm một khối lượng theo một cách khác, bằng một cái cân. Một cái cân so sánh lực kéo của Trái Đất lên một vật với lực kéo của Trái Đất lên các quả cân chuẩn. Khi hai lực kéo bằng nhau, vật và các quả cân chuẩn có cùng khối lượng. @fig:snd-balance-push cho thấy hai cách này đặt cạnh nhau.
+Ở cửa hàng hay trong bếp, ta tìm khối lượng theo cách khác: dùng cân. Cái cân so sánh lực kéo của Trái Đất lên vật với lực kéo của Trái Đất lên các quả cân chuẩn. Khi hai lực kéo bằng nhau, vật và các quả cân chuẩn có cùng khối lượng. @fig:snd-balance-push cho thấy hai cách này đặt cạnh nhau.
 
 ::: figure fig:snd-balance-push {fig=s14-07-balance-push width=1}
 Hai cách tìm một khối lượng. (a) Một cái cân so sánh lực kéo của Trái Đất lên vật với lực kéo của Trái Đất lên các quả cân chuẩn. (b) Một hợp lực đã biết kéo vật, và gia tốc được đo. Khối lượng là lực chia cho gia tốc.
 :::
 
-Đây là hai ý khác nhau. Cái cân đo Trái Đất kéo một vật mạnh đến đâu. Lực đẩy đo vận tốc của vật khó thay đổi đến đâu. Không có lí do gì để chờ đợi rằng hai cách cho cùng một câu trả lời, nhưng chúng cho cùng một câu trả lời. Năm 2022, một vệ tinh, MICROSCOPE, đã kiểm tra các vật bằng titan và bằng platin trên quỹ đạo. Tỉ số của hai loại khối lượng như nhau với cả hai kim loại, tới vài phần $10^{15}$ [@touboul2022]. Với các đơn vị được chọn sao cho tỉ số này bằng 1, một cái cân và một lực đẩy cho cùng một khối lượng, và tập sách này dùng một từ cho cả hai. Chương 9 giải thích lực kéo của Trái Đất lên một vật, trọng lượng của vật.
+Đây là hai ý khác nhau. Cái cân đo Trái Đất kéo vật mạnh đến đâu, còn lực đẩy đo vận tốc của vật khó thay đổi đến đâu. Chẳng có lí do gì để chờ đợi hai cách cho cùng một kết quả, nhưng thực tế chúng cho cùng kết quả. Vệ tinh MICROSCOPE đã kiểm tra các vật bằng titan và bằng platin trên quỹ đạo, và báo cáo cuối cùng của nó ra đời năm 2022. Tỉ số của hai loại khối lượng như nhau với cả hai kim loại, tới vài phần $10^{15}$ [@touboul2022]. Với các đơn vị làm cho tỉ số này bằng 1, cái cân và lực đẩy cho cùng một khối lượng, và tập sách này dùng một từ cho cả hai. Chương 9 giải thích lực kéo của Trái Đất lên một vật, trọng lượng của vật.
 
 ## Kilôgam
 
-Đơn vị của khối lượng là kilôgam, một trong các đơn vị cơ bản của @sec:msr-units. Cho tới năm 2019, kilôgam là khối lượng của một khối trụ kim loại được cất giữ gần Paris. Từ ngày 20 tháng 5 năm 2019, một giá trị cố định của hằng số Planck, một hằng số của tự nhiên, định nghĩa nó [@bipm2019]. Ngày nay một phòng thí nghiệm tìm một khối lượng \qty{1}{kg} bằng một cân Kibble, một cái cân so sánh lực kéo của Trái Đất lên khối lượng đó với một lực điện. Niutơn của @sec:snd-law dựa trên kilôgam, mét và giây.
+Đơn vị của khối lượng là kilôgam, một trong các đơn vị cơ bản của @sec:msr-units. Cho tới năm 2019, kilôgam là khối lượng của một khối trụ kim loại được cất giữ gần Paris. Từ ngày 20 tháng 5 năm 2019, một giá trị cố định của hằng số Planck, một hằng số của tự nhiên, định nghĩa nó [@bipm2019]. Ngày nay cân Kibble tìm khối lượng \qty{1}{kg} bằng cách so sánh lực kéo của Trái Đất lên khối lượng đó với một lực điện. Niutơn của @sec:snd-law dựa trên kilôgam, mét và giây.
 
 ## Khối lượng không phải là trọng lượng
 
-Một khối lượng không phải là một lực. Nó có đơn vị kg, và nó như nhau ở bất cứ nơi nào vật ở. Lực kéo của Trái Đất lên một vật là một lực, tính bằng niutơn, và nó thay đổi từ nơi này sang nơi khác. Trên Mặt Trăng một hòn đá bị kéo xuống yếu hơn nhiều so với trên Trái Đất. Nhưng ở đó nó vẫn khó đẩy sang ngang như vậy, vì khối lượng của nó, quán tính của nó, không thay đổi. Trong một trạm vũ trụ đang bay trên quỹ đạo, một cái cân sức khỏe chỉ số không (Chương 9 giải thích vì sao). Các nhà du hành trên trạm vẫn có khối lượng của họ, và họ vẫn cần một lực đẩy để bắt đầu chuyển động.
+Khối lượng không phải là lực: nó có đơn vị kg, và vật ở đâu thì khối lượng cũng như nhau. Lực kéo của Trái Đất lên một vật là một lực, tính bằng niutơn, và nó thay đổi từ nơi này sang nơi khác. Trên Mặt Trăng một hòn đá bị kéo xuống yếu hơn nhiều so với trên Trái Đất. Nhưng ở đó nó vẫn khó đẩy sang ngang như vậy, vì khối lượng của nó, quán tính của nó, không thay đổi. Trong một trạm vũ trụ đang bay trên quỹ đạo, một cái cân sức khỏe chỉ số không (Chương 9 giải thích vì sao). Các nhà du hành trên trạm vẫn có khối lượng của họ, và họ vẫn cần một lực đẩy để bắt đầu chuyển động.
 
 ## Một khối lượng trên trạm vũ trụ
 
 Các nghiên cứu về chế độ ăn và sức khỏe của phi hành đoàn Trạm Vũ trụ Quốc tế cần khối lượng cơ thể của mỗi nhà du hành. Một cái cân sức khỏe không đo được khối lượng đó ở đây, nên một thiết bị trên trạm đo khối lượng bằng định luật 2 Newton. Thiết bị đó là Space Linear Acceleration Mass Measurement Device, SLAMMD [@nlsp2026].
 
-Nhà du hành bám vào một cánh tay dẫn hướng nhô ra từ một ngăn kéo trong một giá thiết bị của trạm. Hai chân quấn quanh một giá đỡ, bụng tựa vào một tấm đệm, và đầu tựa vào một cái tựa đầu. Hai lò xo bên trong ngăn kéo kéo cánh tay vào trong. Một cam làm cho lực kéo như nhau, \qty{23.3}{N}, suốt cả hành trình. Một cảm biến quang ghi lại vị trí của cánh tay theo thời gian, và một máy tính khớp các số đọc này để tìm gia tốc trung bình. Sau đó $m = F/a$ cho khối lượng. Thiết bị đo được các khối lượng từ \qty{41}{kg} tới \qty{109}{kg}, với sai lệch không quá \qty{0.23}{kg} [@nlsp2026]. @fig:snd-slammd là một hình phác họa. Trong lần kéo ngắn đó, trạm là một hệ quy chiếu tốt cho định luật 2. Trạm và mọi vật trong nó cùng rơi quanh Trái Đất, nên chuyển động của chúng so với trạm do các lực khác quyết định (Chương 9).
+Nhà du hành bám vào cánh tay dẫn hướng nhô ra từ một ngăn kéo trên giá thiết bị của trạm, @fig:snd-slammd. Hai chân quấn quanh một giá đỡ, bụng tựa vào một tấm đệm, và đầu tựa vào một cái tựa đầu. Hai lò xo trong ngăn kéo kéo cánh tay vào trong, và một cam giữ lực kéo ở \qty{23.3}{N} suốt cả hành trình. Một cảm biến quang ghi lại vị trí của cánh tay theo thời gian, và một máy tính khớp các số đọc này để tìm gia tốc trung bình. Sau đó $m = F/a$ cho khối lượng. Thiết bị đo được các khối lượng từ \qty{41}{kg} tới \qty{109}{kg}, với sai lệch không quá \qty{0.23}{kg} [@nlsp2026]. Trong lần kéo ngắn đó, trạm là hệ quy chiếu tốt cho định luật 2 Newton, vì trạm cùng mọi vật trong nó rơi quanh Trái Đất. Khi đó chuyển động của các vật so với trạm do các lực khác quyết định (Chương 9).
 
 ::: figure fig:snd-slammd {fig=s14-07-slammd width=1}
 Hình phác họa SLAMMD trên trạm vũ trụ, không theo tỉ lệ. Nhà du hành bám vào cánh tay dẫn hướng, và các lò xo trong ngăn kéo kéo cánh tay và nhà du hành về phía ngăn kéo với một lực đều. Mũi tên mảnh là gia tốc.

@@ -42,7 +42,7 @@ Write the prediction first, before any ride. In classes where students wrote pre
 
 The readings in this section are simulated: a computer made them to show what a lab of this kind gives. It took a made-up ride up five floors of \qty{3.2}{m}, \qty{16.0}{m} in all. The lift speeds up smoothly to a steady speed, moves steadily, and slows smoothly to a stop. The computer added an offset of \qty{0.03}{m/s^2} and a scatter of about \qty{0.05}{m/s^2} to each reading of the acceleration. It added a scatter of about \qty{1}{Pa} to each reading of the pressure. Your own readings will differ.
 
-@fig:wgt-lab-accel shows the 500 readings of the acceleration in \qty{20}{s}. The lift rests for \qty{3}{s}. Then the readings rise smoothly to a flat top, and fall back to near zero. For about \qty{7}{s} they stay near zero while the lift moves steadily. Then they fall to a flat bottom, and come back to near zero when the lift stops. The steps of the made-up ride of @fig:wgt-lift-ride have rounded edges here.
+@fig:wgt-lab-accel shows the 500 readings of the acceleration in \qty{20}{s}. The lift rests for \qty{3}{s}, and then the readings rise smoothly to a flat top and fall back to near zero. For about \qty{7}{s} they stay near zero while the lift moves steadily. Then they fall to a flat bottom, and come back to near zero when the lift stops. The steps of the made-up ride of @fig:wgt-lift-ride have rounded edges here.
 
 ::: figure fig:wgt-lab-accel {fig=s14-09-lab-accel width=1}
 The acceleration of the lift from the phone, on a ride up five floors (simulated readings). The thin line joins the readings. Each thick line marks the mean of the readings in one stage. Compare the means at rest with zero.
@@ -66,7 +66,7 @@ Use the flat top of @fig:wgt-lab-accel to find the reading of a scale under a pe
 $$ F_N = m(g + a) = \qty{60}{kg} \times (\qty{9.81}{m/s^2} + \qty{0.91}{m/s^2}) = \qty{643.2}{N}. $$
 A scale in kilograms shows $\qty{643.2}{N} / \const{g} = \qty{65.6}{kg}$.
 
-*The speed.* The hump starts at \qty{3.0}{s}. It reaches half its height at about \qty{3.3}{s}, and falls back to half its height at about \qty{5.1}{s}. So its width at half its height is about \qty{1.8}{s}. The area under it is about $\qty{0.91}{m/s^2} \times \qty{1.8}{s} = \qty{1.6}{m/s}$. The lift starts at rest, so its steady speed is about \qty{1.6}{m/s}.
+*The speed.* The hump starts at \qty{3.0}{s}, reaches half its height at about \qty{3.3}{s}, and falls back to half its height at about \qty{5.1}{s}. So its width at half its height is about \qty{1.8}{s}. The area under it is about $\qty{0.91}{m/s^2} \times \qty{1.8}{s} = \qty{1.6}{m/s}$. The lift starts at rest, so its steady speed is about \qty{1.6}{m/s}.
 
 Check: the reading is \qty{54.6}{N} more than the weight, and $ma = \qty{60}{kg} \times \qty{0.91}{m/s^2} = \qty{54.6}{N}$. The area of the flat bottom gives the same speed, back to zero.
 :::
@@ -99,7 +99,7 @@ The reading of a scale follows the acceleration, as @eq:wgt-lift says. While the
 
 The scatter of single readings is large. One reading of the acceleration can differ from the mean of its stage by \qty{0.1}{m/s^2}. One reading of the pressure can be off by \qty{1}{Pa}, which is \qty{0.08}{m} of height. The means of many readings are much steadier, so the lab uses means.
 
-Four effects can change all the readings in the same way. They are systematic errors, and more readings do not remove them.
+Four effects can change all the readings in the same way: they are systematic errors, and more readings do not remove them.
 
 - The accelerometer has an offset: it reads \qty{0.02}{m/s^2} at rest. The offset adds the same amount to each reading, so subtract the mean at rest. After the ride the mean at rest is \qty{0.03}{m/s^2}, so the offset is known to about \qty{0.01}{m/s^2}.
 - A phone that is not flat measures only a part of the acceleration. At a tilt of \qty{10}{\degree} the readings are about 1.5 % too small. Lay the phone on a flat part of the floor.

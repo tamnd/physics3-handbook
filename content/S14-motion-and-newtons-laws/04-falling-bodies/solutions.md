@@ -59,7 +59,7 @@ title: Solutions
 :::
 
 ::: solution exr:ffa-strobe-photo
-(a) Subtract each reading from the next one: $1.2 - 0 = 1.2$, $4.9 - 1.2 = 3.7$, $11.0 - 4.9 = 6.1$, $19.6 - 11.0 = 8.6$ and $30.7 - 19.6 = 11.1$, in centimetres. Divided by the first gap they give 1, 3.1, 5.1, 7.2 and 9.3. The ruler is read to \qty{0.1}{cm}, so the first gap is known only to about one part in twelve, and the ratios agree with 1, 3, 5, 7 and 9 within that.
+(a) Subtract each reading from the next one: $1.2 - 0 = 1.2$, $4.9 - 1.2 = 3.7$, $11.0 - 4.9 = 6.1$, $19.6 - 11.0 = 8.6$ and $30.7 - 19.6 = 11.1$, in centimetres. Divided by the first gap they give 1, 3.1, 5.1, 7.2 and 9.3. The ruler is read to \qty{0.1}{cm}, so the first gap is known only to about one part in twelve. The ratios agree with 1, 3, 5, 7 and 9 within that.
 
 (b) The last place is at $y = \qty{-0.307}{m}$, five flashes after the start, so at $t = 5 \times \qty{0.05}{s} = \qty{0.25}{s}$. @eq:ffa-drop-y gives $g = -2y/t^2 = 2 \times \qty{0.307}{m} / (\qty{0.25}{s})^2 = \qty{9.82}{m/s^2}$, so about \qty{9.8}{m/s^2}. Check with @eq:ffa-odd-gaps: the gaps grow by $(\qty{11.1}{cm} - \qty{1.2}{cm})/4 = \qty{2.48}{cm}$ per flash, and $\qty{0.0248}{m} / (\qty{0.05}{s})^2 = \qty{9.9}{m/s^2}$.
 :::
@@ -93,7 +93,7 @@ title: Solutions
 :::
 
 ::: solution exr:ffa-drips
-(a) Each drop starts from rest at the tap. At the instant of the figure, B has fallen for one interval, C for two, D for three and E for four. The distances from the tap go as 1, 4, 9 and 16, so the gaps AB, BC, CD and DE go as the odd numbers 1, 3, 5 and 7, as @eq:ffa-odd-gaps says.
+(a) Each drop starts from rest at the tap. At the instant of the figure, B has fallen for one interval, C for two, D for three and E for four. The distances from the tap go as 1, 4, 9 and 16. So the gaps AB, BC, CD and DE go as the odd numbers 1, 3, 5 and 7, as @eq:ffa-odd-gaps says.
 
 (b) Drop E has fallen for four intervals. @eq:ffa-fall-time gives $4\,\Delta t = \sqrt{2 \times \qty{0.785}{m} / \const{g}} = \qty{0.400}{s}$, so $\Delta t = \qty{0.100}{s}$.
 
@@ -175,7 +175,7 @@ Take the axis $y$ up, with the origin at the hand, so $a_y = -g$.
 
 (b) $t = \sqrt{2h/g_\mathrm{M}} = \sqrt{2 \times \qty{1.13}{m} / \qty{1.62}{m/s^2}} = \qty{1.181}{s}$, which is $1.181 \times 30 = 35.4$ frames.
 
-(c) The film takes one picture each $\frac{1}{30}$ s. The release and the impact fall at any instant between two frames, so a count gives the time only to about one frame at each end. A change of one frame changes $g_\mathrm{M}$ by about 6 percent.
+(c) The film takes one picture each $\frac{1}{30}$ s. The release and the impact can fall at any instant between two frames. So a count gives the time only to about one frame at each end. A change of one frame changes $g_\mathrm{M}$ by about 6 percent.
 :::
 
 ::: answer exr:ffa-video
@@ -185,7 +185,7 @@ Take the axis $y$ up, with the origin at the hand, so $a_y = -g$.
 ::: solution exr:ffa-video
 (a) The differences of the readings are $0.050 - 0 = 0.050$, $0.195 - 0.050 = 0.145$, $0.440 - 0.195 = 0.245$ and $0.785 - 0.440 = 0.345$, in metres. Divided by \qty{0.050}{m} they are 1, 2.9, 4.9 and 6.9, close to 1, 3, 5 and 7.
 
-(b) The times are 0.1, 0.2, 0.3 and \qty{0.4}{s}, so $t^2$ is 0.01, 0.04, 0.09 and \qty{0.16}{s^2}. The points lie on a straight line through the origin. The slope of the best line through the origin is $\sum t^2 d / \sum t^4 = \qty{4.90}{m/s^2}$; a line drawn by eye gives about the same, and the last point by itself gives $\qty{0.785}{m} / \qty{0.16}{s^2} = \qty{4.91}{m/s^2}$.
+(b) The times are 0.1, 0.2, 0.3 and \qty{0.4}{s}, so $t^2$ is 0.01, 0.04, 0.09 and \qty{0.16}{s^2}. The points lie on a straight line through the origin. The slope of the best line through the origin is $\sum t^2 d / \sum t^4 = \qty{4.90}{m/s^2}$. A line drawn by eye gives about the same, and the last point by itself gives $\qty{0.785}{m} / \qty{0.16}{s^2} = \qty{4.91}{m/s^2}$.
 
 (c) With the axis $y$ up, a drop from rest falls $d = \frac{1}{2} g t^2$, so the slope of $d$ against $t^2$ is $g/2$, and $g = 2 \times \qty{4.901}{m/s^2} = \qty{9.80}{m/s^2}$.
 :::
@@ -195,7 +195,7 @@ Take the axis $y$ up, with the origin at the hand, so $a_y = -g$.
 :::
 
 ::: solution exr:ffa-steel-paper
-(a) The gaps of the steel ball are 0.012, 0.037, 0.061, 0.086, 0.111 and \qty{0.134}{m}. Each gap is about \qty{0.024}{m} longer than the one before, so the speed grows by the same amount in each equal time: the acceleration is constant. From rest, $d = \frac{1}{2} a t^2$, so at \qty{0.30}{s} the acceleration is $a = 2 \times \qty{0.441}{m} / (\qty{0.30}{s})^2 = \qty{9.80}{m/s^2}$, equal to $g$ within the readings. The steel ball is in free fall.
+(a) The gaps of the steel ball are 0.012, 0.037, 0.061, 0.086, 0.111 and \qty{0.134}{m}. Each gap is about \qty{0.024}{m} longer than the one before. So the speed grows by the same amount in each equal time, and the acceleration is constant. From rest, $d = \frac{1}{2} a t^2$, so at \qty{0.30}{s} the acceleration is $a = 2 \times \qty{0.441}{m} / (\qty{0.30}{s})^2 = \qty{9.80}{m/s^2}$, equal to $g$ within the readings. The steel ball is in free fall.
 
 (b) Steel: $(\qty{0.441}{m} - \qty{0.307}{m}) / \qty{0.05}{s} = \qty{2.68}{m/s}$. Paper: $(\qty{0.338}{m} - \qty{0.251}{m}) / \qty{0.05}{s} = \qty{1.74}{m/s}$.
 
@@ -237,7 +237,7 @@ Take the axis $y$ up, with the origin at the hand, so $a_y = -g$.
 
 (c) False. The weight of the ball acts at every place, also at the top. The force of the hand acted only while the hand touched the ball.
 
-(d) True. Free fall means a motion under the weight with the air left out, and that holds on the way up, at the top and on the way down.
+(d) True. Free fall means a motion under the weight with the air left out. That holds on the way up, at the top and on the way down.
 :::
 
 ::: answer exr:ffa-deep-well

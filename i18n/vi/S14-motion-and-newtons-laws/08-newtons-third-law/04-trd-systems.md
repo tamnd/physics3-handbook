@@ -1,16 +1,16 @@
 ---
 title: Chọn hệ
 source: content/S14-motion-and-newtons-laws/08-newtons-third-law/04-trd-systems.md
-source_hash: "53bdc095"
+source_hash: "d417e63c"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy đứng trong một xe đẩy nhỏ có bánh rồi đẩy mạnh vào thành trước của xe. Xe không lăn đi. Giờ hãy bước ra, đứng trên sàn và đẩy xe với cùng lực đó. Xe lăn đi. Lực đẩy của tay bạn ở hai lần là như nhau. Cái khác là lực đẩy đến từ đâu: từ trong xe, hay từ ngoài xe.
+Lực đẩy xuất phát từ đâu có thể quan trọng không kém độ lớn của nó. Hãy đứng trong một xe đẩy có bánh rồi đẩy mạnh vào thành trước của xe: xe không lăn đi. Giờ hãy bước ra, đứng trên sàn và đẩy xe với cùng lực đó: xe lăn đi. Lực đẩy của tay bạn ở hai lần là như nhau. Cái khác là lực đẩy đến từ đâu: từ trong xe, hay từ ngoài xe.
 
 ## Hệ và môi trường xung quanh
 
-Cho tới giờ, ta chọn một vật và vẽ các lực tác dụng lên vật đó. Ta cũng có thể chọn một nhóm vật và coi cả nhóm như một vật. Vật hay các vật được chọn để nghiên cứu là **hệ**. Mọi thứ còn lại là môi trường xung quanh hệ. Trên hình vẽ, đường nét đứt bao quanh hệ đánh dấu biên của hệ, như ở @fig:trd-internal.
+Cho tới giờ, ta chọn một vật và vẽ các lực tác dụng lên vật đó. Ta cũng có thể chọn một nhóm vật và coi cả nhóm như một vật. Vật hay các vật được chọn để nghiên cứu là **hệ**, còn mọi thứ khác là môi trường xung quanh hệ. Trên hình vẽ, đường nét đứt bao quanh hệ đánh dấu biên của hệ, như ở @fig:trd-internal.
 
 Mỗi lực tác dụng lên một phần của hệ thuộc một trong hai loại.
 
@@ -21,11 +21,11 @@ Mỗi lực tác dụng lên một phần của hệ thuộc một trong hai lo�
 Một lực đẩy, hai hệ (H là hai tay, W là thành xe, C là xe đẩy). (a) Hệ gồm cô bé và xe đẩy. Lực đẩy của hai tay cô lên thành xe, $\mathbf{F}_\text{HW}$, và lực đẩy của thành xe lên hai tay cô, $\mathbf{F}_\text{WH}$, đều nằm trong biên. Vậy chúng là nội lực. (b) Hệ là xe đẩy. Cô bé đứng ngoài xe, nên lực đẩy của hai tay cô lên xe, $\mathbf{F}_\text{HC}$, là ngoại lực, và xe tăng tốc.
 :::
 
-Nội lực luôn đi thành cặp. Theo định luật 3, mỗi nội lực có lực cùng cặp cùng độ lớn và ngược chiều. Lực cùng cặp tác dụng lên phần khác của cùng hệ, nên cũng là nội lực. Vì vậy các nội lực của hệ có tổng bằng không, và trong tổng chỉ còn lại ngoại lực.
+Nội lực luôn đi thành cặp: theo định luật 3, mỗi nội lực có lực cùng cặp cùng độ lớn và ngược chiều. Lực cùng cặp tác dụng lên phần khác của cùng hệ, nên cũng là nội lực. Vì vậy các nội lực của hệ có tổng bằng không, và trong tổng chỉ còn lại ngoại lực.
 
-Hãy nhìn cô bé trong xe đẩy, @fig:trd-internal (a). Hai tay cô đẩy thành xe về phía trước, và thành xe đẩy hai tay cô về phía sau. Bàn chân cô đẩy sàn xe về phía sau, và sàn xe đẩy bàn chân cô về phía trước. Cả hai cặp đều là nội lực của hệ gồm cô bé và xe đẩy. Không có ngoại lực nào đẩy hệ này dọc theo sàn nhà, nên cả hệ không tăng tốc. Ở (b), lực đẩy của hai tay cô là ngoại lực tác dụng lên xe. Bỏ qua ma sát ở bánh xe: khi đó lực đẩy là lực duy nhất lên xe dọc theo sàn, nên xe tăng tốc.
+Ở @fig:trd-internal (a), hai tay cô bé đẩy thành xe về phía trước, và thành xe đẩy hai tay cô về phía sau. Bàn chân cô đẩy sàn xe về phía sau, và sàn xe đẩy bàn chân cô về phía trước. Cả hai cặp đều là nội lực của hệ gồm cô bé và xe đẩy. Không có ngoại lực nào đẩy hệ này dọc theo sàn nhà, nên cả hệ không tăng tốc. Ở (b), lực đẩy của hai tay cô là ngoại lực tác dụng lên xe. Bỏ qua ma sát ở bánh xe: khi đó lực đẩy là lực duy nhất lên xe dọc theo sàn, nên xe tăng tốc.
 
-Ở @sec:trd-third-law, hai lực trong một cặp không triệt tiêu nhau, vì chúng tác dụng lên hai vật khác nhau. Ở đây chúng triệt tiêu nhau, vì cả hai vật nằm trong một hệ. Cả hai ý đều đúng: lực nào triệt tiêu tùy vào hệ bạn chọn.
+Ở @sec:trd-third-law, hai lực trong một cặp không triệt tiêu nhau, vì chúng tác dụng lên hai vật khác nhau. Ở đây chúng triệt tiêu nhau, vì cả hai vật nằm trong một hệ, và cả hai ý đều đúng: lực nào triệt tiêu tùy vào hệ bạn chọn.
 
 ## Định luật 2 cho hệ
 
@@ -33,7 +33,7 @@ Vì sao lại coi cả nhóm như một vật? Vì các nội lực biến mất
 
 $$ F_\text{net} = (m_1 + m_2 + \dots)\,a. $$ {#eq:trd-system}
 
-Giản đồ lực của hệ vẽ cả hệ thành một dấu chấm, hay một hình hộp nhỏ, cùng các ngoại lực tác dụng lên hệ. Nội lực không có trong giản đồ. Trong chương này, các phần của mỗi hệ đều chuyển động cùng nhau.
+Giản đồ lực của hệ vẽ cả hệ thành một dấu chấm, hay một hình hộp nhỏ, chỉ cùng các ngoại lực tác dụng lên hệ. Trong chương này, các phần của mỗi hệ đều chuyển động cùng nhau.
 
 Chọn hệ nào là tùy bạn. Hệ tốt chứa các vật mà bạn đã biết chuyển động, và giữ bên trong những lực bạn không cần. Muốn tìm lực giữa hai vật, hãy dời biên vào giữa chúng. Khi đó lực ấy trở thành ngoại lực của một trong hai hệ, và định luật 2 cho ta lực đó.
 
@@ -45,7 +45,7 @@ Hai khối đặt sát nhau trên sàn nhẵn. Khối A có khối lượng $m_\
 *Hệ gồm A và B*, @fig:trd-two-blocks (a). Biên bao quanh cả hai khối. Dọc theo sàn, ngoại lực duy nhất là lực đẩy của tay, \qty{10}{N} sang phải. Lực đẩy của A lên B và lực đẩy của B lên A là nội lực, nên triệt tiêu nhau. Theo phương thẳng đứng, các trọng lượng và lực đẩy của sàn cân bằng nhau. Lấy trục dọc theo sàn, chiều dương sang phải. Hai khối chuyển động cùng nhau, nên theo @eq:trd-system
 $$ a = \frac{F_\text{net}}{m_\text{A} + m_\text{B}} = \frac{\qty{10}{N}}{\qty{2.0}{kg} + \qty{3.0}{kg}} = \qty{2.0}{m/s^2}. $$
 
-*Hệ là B* (b). Giờ biên chỉ bao quanh B. Lực đẩy của A lên B đi qua biên, nên là ngoại lực. Đó là lực duy nhất lên B dọc theo sàn. Theo định luật 2, $F_\text{AB} = m_\text{B}\, a = \qty{3.0}{kg} \times \qty{2.0}{m/s^2} = \qty{6.0}{N}$, sang phải.
+*Hệ là B* (b). Giờ biên chỉ bao quanh B. Lực đẩy của A lên B đi qua biên, nên là ngoại lực, và đó là lực duy nhất lên B dọc theo sàn. Theo định luật 2, $F_\text{AB} = m_\text{B}\, a = \qty{3.0}{kg} \times \qty{2.0}{m/s^2} = \qty{6.0}{N}$, sang phải.
 
 Kiểm tra bằng hệ là A (c). Các lực lên A dọc theo sàn là lực đẩy của tay, \qty{10}{N} sang phải, và lực đẩy của B lên A. Theo định luật 3, lực đẩy của B lên A là \qty{6.0}{N} sang trái. Hợp lực lên A là $\qty{10}{N} - \qty{6.0}{N} = \qty{4.0}{N}$, và $m_\text{A}\, a = \qty{2.0}{kg} \times \qty{2.0}{m/s^2} = \qty{4.0}{N}$. Hai kết quả khớp nhau.
 :::
@@ -61,12 +61,12 @@ Lực đẩy giữa hai khối, \qty{6.0}{N}, nhỏ hơn lực đẩy của tay.
 ::: example ex:trd-trailer (Ô tô kéo rơ-moóc)
 Ô tô khối lượng \qty{1200}{kg} kéo rơ-moóc khối lượng \qty{400}{kg} trên đường nằm ngang. Mặt đường đẩy các bánh chủ động của ô tô về phía trước với \qty{2200}{N}. Đây là lực ma sát (Chương 10), cùng kiểu với lực đẩy của mặt đất lên bàn chân người đi bộ (@sec:trd-walking). Lực cản của không khí cộng với lực cản lăn là \qty{400}{N} lên ô tô và \qty{200}{N} lên rơ-moóc (các số liệu giả định). Coi thanh nối là một phần của ô tô. Tìm gia tốc và lực kéo của thanh nối lên rơ-moóc.
 
-*Hệ gồm ô tô và rơ-moóc*, @fig:trd-car-trailer (b). Lực kéo của thanh nối lên rơ-moóc và lực kéo của rơ-moóc lên ô tô là nội lực. Dọc theo đường, các ngoại lực là lực đẩy của mặt đường và hai lực cản. Theo phương thẳng đứng, các lực cân bằng nhau. Lấy trục hướng về phía trước,
+*Hệ gồm ô tô và rơ-moóc*, @fig:trd-car-trailer (b). Lực kéo của thanh nối lên rơ-moóc và lực kéo của rơ-moóc lên ô tô là nội lực. Dọc theo đường, các ngoại lực là lực đẩy của mặt đường và hai lực cản, còn theo phương thẳng đứng, các lực cân bằng nhau. Lấy trục hướng về phía trước,
 $$ F_\text{net} = \qty{2200}{N} - \qty{400}{N} - \qty{200}{N} = \qty{1600}{N}, \qquad a = \frac{\qty{1600}{N}}{\qty{1200}{kg} + \qty{400}{kg}} = \qty{1.00}{m/s^2}. $$
 
 *Hệ là rơ-moóc* (c). Các lực lên rơ-moóc dọc theo đường là lực kéo của thanh nối, hướng về phía trước, và lực cản \qty{200}{N}, hướng về phía sau. Theo định luật 2, lực kéo của thanh nối trừ \qty{200}{N} bằng $\qty{400}{kg} \times \qty{1.00}{m/s^2} = \qty{400}{N}$. Vậy thanh nối kéo rơ-moóc về phía trước với \qty{600}{N}.
 
-Kiểm tra bằng hệ là ô tô (d). Theo định luật 3, rơ-moóc kéo ô tô về phía sau với \qty{600}{N}. Hợp lực lên ô tô là $\qty{2200}{N} - \qty{400}{N} - \qty{600}{N} = \qty{1200}{N}$, và $\qty{1200}{kg} \times \qty{1.00}{m/s^2} = \qty{1200}{N}$. Hai kết quả khớp nhau.
+Kiểm tra bằng hệ là ô tô (d): theo định luật 3, rơ-moóc kéo ô tô về phía sau với \qty{600}{N}. Hợp lực lên ô tô là $\qty{2200}{N} - \qty{400}{N} - \qty{600}{N} = \qty{1200}{N}$, và $\qty{1200}{kg} \times \qty{1.00}{m/s^2} = \qty{1200}{N}$. Hai kết quả khớp nhau.
 :::
 
 ::: figure fig:trd-car-trailer {fig=s14-08-car-trailer width=1}

@@ -6,7 +6,7 @@ The class experiment of @sec:snd-pull-and-response found one rule: the accelerat
 
 ## The law
 
-In the class experiment the pull of the string was not the only force on the cart. The pull of the Earth and the push of the track acted on it too, but they were up and down, and they balanced. We left the small friction out. So the pull of the string was the net force on the cart (@sec:inr-force). A body in general has many forces on it, and its acceleration follows their sum. Measurements on carts, cars, balls and planets all agree with one law.
+In the class experiment the pull of the string was not the only force on the cart. The pull of the Earth and the push of the track acted on it too, but they were up and down, and they balanced. With the small friction left out, the pull of the string was the net force on the cart (@sec:inr-force). In general a body has many forces on it, and its acceleration follows their sum. Measurements on carts, cars, balls and planets all agree with one law.
 
 ::: law law:snd-second-law (Newton's second law) {evidence=lab:snd-band-cart lean="none: an empirical law; the evidence is the class cart of section 1, the band and cart of the lab, and every body whose forces and acceleration are measured"}
 In an inertial frame, the acceleration of a body has the direction of the net force on it. The size of the acceleration is the size of the net force divided by the mass of the body.
@@ -18,7 +18,7 @@ This statement is **Newton's second law**. In it $F_\text{net}$ is the net force
 
 Read the conditions of the law with care.
 
-- The force is the net force. It is the sum of all the forces on the body, each with its sign (@eq:inr-net-line), not the largest force or the force that we see. A push of \qty{10}{N} on a box against a friction of \qty{4}{N} gives the box the acceleration of a net force of \qty{6}{N}.
+- The force is the net force. It is the sum of all the forces on the body, each with its sign (@eq:inr-net-line), not the largest force or the one we see. A push of \qty{10}{N} on a box against a friction of \qty{4}{N} gives the box the acceleration of a net force of \qty{6}{N}.
 - The forces act on one body, and $m$ is the mass of that body. A force that the body exerts on something else does not count. Chapter 8 shows how to pick out the forces on one body.
 - The acceleration is measured in an inertial frame (@sec:inr-frames). In a bus that brakes, a cart on the floor speeds up toward the front with no net force on it. The law does not hold in the frame of the bus.
 - The mass stays the same. A cart, a car or a ball keeps its mass while it moves. A rocket that burns its fuel loses mass as it goes, and it needs more care.
@@ -27,9 +27,9 @@ Read the conditions of the law with care.
 
 A force has a direction, and so has an acceleration. In vector form the law is
 $$ \mathbf{F}_\text{net} = m\mathbf{a}. $$
-A mass is a positive number. So $\mathbf{a}$ points the same way as $\mathbf{F}_\text{net}$, and it is $1/m$ times as long. The acceleration has the direction of the net force, and not the direction of the velocity.
+Since a mass is a positive number, $\mathbf{a}$ points the same way as $\mathbf{F}_\text{net}$ and is $1/m$ times as long. The acceleration has the direction of the net force, and not the direction of the velocity.
 
-@fig:snd-law-picture shows three cases. In (a) a puck slides across the page, and a net force pushes it toward the right. Its acceleration points to the right, not along its motion, so its path bends to the right. In (b) a cart rolls to the right, and the net force on it points to the left. Its acceleration points to the left too, so the cart slows down, as in @sec:acc-changing-velocity. In (c) the forces on the cart balance. The net force is zero, and so is the acceleration.
+@fig:snd-law-picture shows three cases. In (a) a puck slides across the page, and a net force pushes it toward the right. Its acceleration points to the right, not along its motion, so its path bends to the right. In (b) a cart rolls to the right, and the net force on it points to the left. Its acceleration points to the left too, so the cart slows down, as in @sec:acc-changing-velocity. In (c) the forces on the cart balance, so the net force is zero, and so is the acceleration.
 
 ::: figure fig:snd-law-picture {fig=s14-07-law-picture width=1}
 The second law as a picture. The open arrow is the velocity, the solid arrows are forces, and the thin arrow is the acceleration. (a) A net force across the motion. (b) A net force against the motion. (c) Forces that balance.
@@ -37,19 +37,19 @@ The second law as a picture. The open arrow is the velocity, the solid arrows ar
 
 ## The first law as a special case
 
-Put $F_\text{net} = 0$ into the second law. Then $m a = 0$, and since the mass is not zero, $a = 0$. A body with no net force on it keeps its velocity. This is the first law (@law:inr-first-law), and case (c) of @fig:snd-law-picture shows it. So the second law contains the first. The first law still has its own job: it picks out the frames in which the second law holds, the inertial frames of @sec:inr-frames.
+Put $F_\text{net} = 0$ into the second law. Then $m a = 0$, and since the mass is not zero, $a = 0$. A body with no net force on it keeps its velocity, which is the first law (@law:inr-first-law) and case (c) of @fig:snd-law-picture. So the second law contains the first. The first law still has its own job: it picks out the frames in which the second law holds, the inertial frames of @sec:inr-frames.
 
 ## The newton
 
-The force sensor of the class experiment read its forces in newtons. Where does this unit come from? @sec:inr-force used a spring scale to measure a force, and said that this chapter would define the newton. The second law gives the definition. We choose the unit of force so that the law has no extra number in it. One **newton** (\qty{1}{N}) is the net force that gives a mass of \qty{1}{kg} an acceleration of \qty{1}{m/s^2}.
+The force sensor of the class experiment read its forces in newtons. Where does this unit come from? @sec:inr-force used a spring scale to measure a force, and said that this chapter would define the newton. The second law gives the definition: we choose the unit of force so that the law has no extra number in it. One **newton** (\qty{1}{N}) is the net force that gives a mass of \qty{1}{kg} an acceleration of \qty{1}{m/s^2}.
 
-So $\qty{1}{N} = \qty{1}{kg\,m/s^2}$, as @sec:msr-units said. @fig:snd-newton shows the definition at work. A net force of \qty{1}{N} acts on a body of \qty{1}{kg} that starts from rest. After each second its velocity is \qty{1}{m/s} larger. A spring scale or a force sensor reads in newtons because its scale has been set against forces known in this unit.
+So $\qty{1}{N} = \qty{1}{kg\,m/s^2}$, as @sec:msr-units said. In @fig:snd-newton a net force of \qty{1}{N} acts on a body of \qty{1}{kg} starting from rest, and each second its velocity grows by \qty{1}{m/s}. A spring scale or a force sensor reads in newtons because its scale has been set against forces known in this unit.
 
 ::: figure fig:snd-newton {fig=s14-07-newton width=1}
 The definition of the newton. A net force of 1 N acts on a body of 1 kg on ice with no friction. The pictures are at equal steps of time, and the open arrows show the velocity.
 :::
 
-The newton is a small force. In @sec:inr-force a hand holds a small apple of \qty{100}{g} still with a push of about \qty{1}{N}.
+The newton is a small force: in @sec:inr-force a hand holds a small apple of \qty{100}{g} still with a push of about \qty{1}{N}.
 
 ## A check of the units
 

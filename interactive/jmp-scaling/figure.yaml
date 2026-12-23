@@ -16,7 +16,7 @@ inputs:
   - key: lm
     label:
       en: "Mass of a jumper of the model, log<sub>10</sub>(<var>m</var>/kg)"
-      vi: "Khối lượng của một người nhảy trong mô hình, log<sub>10</sub>(<var>m</var>/kg)"
+      vi: "Khối lượng của một cơ thể nhảy trong mô hình, log<sub>10</sub>(<var>m</var>/kg)"
     min: -7
     max: 2
     step: 0.1

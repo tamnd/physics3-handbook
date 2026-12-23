@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/E3-optics/02-reflection-refraction/solutions.md
-source_hash: "6d9428d9"
+source_hash: "69717e3e"
 translator: agent
 reviewed_by: ""
 ---
@@ -72,6 +72,10 @@ reviewed_by: ""
 
 ## Bài tập
 
+::: answer exr:rfr-mirror-walk
+(a) Các độ cao từ \qty{0.50}{m} tới \qty{1.50}{m}: từ đầu gối tới mắt. (b) Không, khoảng cách không ảnh hưởng. (c) Ở \qty{0.75}{m} hoặc thấp hơn.
+:::
+
 ::: solution exr:rfr-mirror-walk
 (a) Tia từ một điểm ở độ cao $h$ tới mắt cô qua điểm của gương ở độ cao $(h + 1{,}50)/2$. Điểm này phải nằm trên gương, giữa \qty{1.00}{m} và \qty{1.50}{m}. Vậy $h$ nằm giữa $2 \times 1{,}00 - 1{,}50 = \qty{0.50}{m}$ và $2 \times 1{,}50 - 1{,}50 = \qty{1.50}{m}$: cô thấy mình từ đầu gối tới mắt. Để thấy đỉnh đầu, ở độ cao \qty{1.60}{m}, gương phải lên tới \qty{1.55}{m}.
 
@@ -80,12 +84,20 @@ reviewed_by: ""
 (c) Tia từ bàn chân, tại $h = 0$, phản xạ ở độ cao $1{,}50/2 = \qty{0.75}{m}$. Mép dưới phải treo ở \qty{0.75}{m} hoặc thấp hơn.
 :::
 
+::: answer exr:rfr-light-lever
+(a) $\qty{6.0e-3}{rad} = 0{,}34^\circ$. (b) \qty{2.5e-4}{rad}, khoảng 0,9 phút cung. (c) Chùm sáng không có khối lượng và không cong, và nó quay gấp đôi góc quay của gương.
+:::
+
 ::: solution exr:rfr-light-lever
 (a) Chùm sáng quay góc $0{,}012/1{,}00 = \qty{0.012}{rad}$, gấp đôi góc quay của gương, nên gương đã quay góc $\qty{6.0e-3}{rad} = 0{,}34^\circ$.
 
 (b) $0{,}5 \times 10^{-3}/(2 \times 1{,}00) = \qty{2.5e-4}{rad}$, tức khoảng 0,9 phút cung.
 
 (c) Chùm sáng không có khối lượng, nên nó không thêm trọng lượng hay quán tính nào cho sợi dây. Nó cũng không bị uốn cong. Nó còn quay góc gấp đôi góc của gương, nên số đọc được gấp đôi so với kim chỉ cùng chiều dài.
+:::
+
+::: answer exr:rfr-corner-proof
+(a) $\hat{\mathbf{u}}' = (-u_x, u_y, u_z)$. (b) $-\hat{\mathbf{u}}$. (c) $-\hat{\mathbf{u}}$, theo thứ tự nào cũng vậy. (d) Tia quay một góc $2\beta$, dù nó đi theo hướng nào.
 :::
 
 ::: solution exr:rfr-corner-proof
@@ -102,6 +114,10 @@ reviewed_by: ""
 Chọn các trục dọc theo pháp tuyến của các gương. Mỗi lần phản xạ chỉ đổi dấu một thành phần của hướng.
 :::
 
+::: answer exr:rfr-ptolemy-data
+(a) 1,248; 1,280; 1,307; 1,326; 1,336; 1,333; 1,317 và 1,286. (b) Trung bình là 1,304 với độ lệch chuẩn 0,031; bốn hàng từ $30^\circ$ tới $60^\circ$ cho 1,325, gần 1,333 hơn. (c) Các bước trong bảng của Ptolemy giảm đều $0{,}5^\circ$, còn các bước của định luật Snell giảm ngày càng nhanh. (d) Ông đã tính một số hàng từ một quy tắc bậc hai.
+:::
+
 ::: solution exr:rfr-ptolemy-data
 (a) Từ $10^\circ$ tới $80^\circ$: 1,248; 1,280; 1,307; 1,326; 1,336; 1,333; 1,317 và 1,286.
 
@@ -112,6 +128,10 @@ Chọn các trục dọc theo pháp tuyến của các gương. Mỗi lần ph�
 (d) Các góc đo được sẽ phân tán quanh đường cong thực. Các bước giảm đúng cùng một lượng nghĩa là sai phân bậc hai không đổi. Vậy Ptolemy đã tính một số hàng từ một quy tắc, một hàm bậc hai của góc. Có thể ông đã đo vài góc rồi điền các góc còn lại.
 :::
 
+::: answer exr:rfr-layers
+(a) $25{,}0^\circ$ trong thủy tinh và $28{,}8^\circ$ trong nước. (b) $28{,}8^\circ$, như nhau. (c) Tích $n\sin\theta$ giữ nguyên tại mỗi mặt phân cách phẳng.
+:::
+
 ::: solution exr:rfr-layers
 (a) Trong kính, $\sin\theta = \sin 40^\circ/1{,}52 = 0{,}4229$, nên $\theta = 25{,}0^\circ$. Trong nước, $\sin\theta = 1{,}52 \times 0{,}4229/1{,}333 = 0{,}4822$, nên $\theta = 28{,}8^\circ$.
 
@@ -120,12 +140,20 @@ Chọn các trục dọc theo pháp tuyến của các gương. Mỗi lần ph�
 (c) Tại mỗi mặt phân cách phẳng, $n\sin\theta$ giữ nguyên, nên tích này trong nước bằng tích trong không khí, $\sin 40^\circ$. Kính chỉ làm tia dịch ngang.
 :::
 
+::: answer exr:rfr-diver
+(a) $48{,}6^\circ$ so với phương thẳng đứng. (b) Một hình tròn, tức hình nón có nửa góc ở đỉnh $48{,}6^\circ$ quanh phương thẳng đứng. (c) Ánh sáng từ phần nước dưới mặt nước, bị mặt nước phản xạ như gương.
+:::
+
 ::: solution exr:rfr-diver
 (a) Tia đi sát mặt nước có $\theta_1 = 90^\circ$, nên trong nước $\sin\theta_2 = 1/1{,}333 = 0{,}750$ và $\theta_2 = 48{,}6^\circ$. Cô thấy Mặt Trời đang lặn ở góc $48{,}6^\circ$ so với phương thẳng đứng.
 
 (b) Mọi tia từ bầu trời tới cô dưới góc nhỏ hơn $48{,}6^\circ$ so với phương thẳng đứng. Vì vậy cô thấy toàn bộ bầu trời trong một vòng tròn. Đó là hình nón có nửa góc ở đỉnh $48{,}6^\circ$ quanh phương thẳng đứng.
 
 (c) Không có tia nào từ không khí tới cô dưới góc $60^\circ$. Theo hướng đó, cô thấy ánh sáng từ phần nước dưới mặt nước, bị mặt nước phản xạ như gương. @sec:rfr-tir giải thích sự phản xạ này.
+:::
+
+::: answer exr:rfr-snell-from-time
+(a) $L_\mathrm{opt}(x) = n_1\sqrt{a^2 + x^2} + n_2\sqrt{b^2 + (D - x)^2}$. (b) Đạo hàm bằng không khi $n_1\sin\theta_1 = n_2\sin\theta_2$. (c) Đạo hàm bậc hai dương, nên điểm này là cực tiểu duy nhất. (d) $\sin\theta_\mathrm{i} = \sin\theta_\mathrm{r}$, nên hai góc bằng nhau.
 :::
 
 ::: solution exr:rfr-snell-from-time
@@ -138,6 +166,10 @@ Chọn các trục dọc theo pháp tuyến của các gương. Mỗi lần ph�
 (d) Với cả hai điểm ở trên gương, tại $(0, a)$ và $(D, b)$, và một chiết suất, $L_\mathrm{opt} = n\big(\sqrt{a^2 + x^2} + \sqrt{b^2 + (D - x)^2}\big)$. Đạo hàm bằng không khi $x/\sqrt{a^2 + x^2} = (D - x)/\sqrt{b^2 + (D - x)^2}$, nên $\sin\theta_\mathrm{i} = \sin\theta_\mathrm{r}$ và hai góc bằng nhau.
 :::
 
+::: answer exr:rfr-mirage-road
+(a) $\qty{3.0e-3}{rad} = 0{,}17^\circ$. (b) $\Delta n = 4{,}5 \times 10^{-6}$. (c) \qty{298}{K}, ấm hơn không khí ở ngang mắt khoảng \qty{5}{K}. (d) Nó luôn ở trước xe \qty{400}{m}.
+:::
+
 ::: solution exr:rfr-mirage-road
 (a) $\alpha = 1{,}2/400 = \qty{3.0e-3}{rad}$, tức $0{,}17^\circ$.
 
@@ -148,6 +180,10 @@ Chọn các trục dọc theo pháp tuyến của các gương. Mỗi lần ph�
 (d) Ảo ảnh bắt đầu ở nơi đường thẳng nghiêng góc $\alpha$ từ mắt cô gặp mặt đường. Góc này chỉ phụ thuộc các nhiệt độ. Vì vậy điểm bắt đầu của ảo ảnh luôn ở phía trước xe \qty{400}{m}, dù xe chạy bao xa.
 :::
 
+::: answer exr:rfr-block
+(a) Dưới mặt trên \qty{3.3}{cm}. (b) \qty{1.7}{cm}. (c) $s = \qty{1.68}{cm}$.
+:::
+
 ::: solution exr:rfr-block
 (a) $d' = 5{,}0/1{,}52 = \qty{3.3}{cm}$ dưới mặt trên.
 
@@ -156,12 +192,20 @@ Chọn các trục dọc theo pháp tuyến của các gương. Mỗi lần ph�
 (c) Trong thủy tinh, $\theta_2 = 27{,}7^\circ$, như với cửa kính ở @sec:rfr-plates-prisms. Theo @eq:rfr-plate, $s = 5{,}0 \times \sin 17{,}3^\circ/\cos 27{,}7^\circ = \qty{1.68}{cm}$.
 :::
 
+::: answer exr:rfr-thin-prism
+(a) $\delta \approx (n - 1)A$, không phụ thuộc góc tới. (b) $2{,}6^\circ$, sai khác chưa tới 0,2 phần trăm so với giá trị chính xác $2{,}60^\circ$. (c) 4,5 điôp lăng kính.
+:::
+
 ::: solution exr:rfr-thin-prism
 (a) Với góc nhỏ, định luật Snell thành $\theta_1 \approx n\theta_2$ và $\theta_4 \approx n\theta_3$. Khi đó @eq:rfr-deviation cho $\delta \approx n(\theta_2 + \theta_3) - A = nA - A = (n - 1)A$. Góc tới không còn có mặt.
 
 (b) $\delta \approx 0{,}52 \times 5^\circ = 2{,}6^\circ$. Góc lệch cực tiểu chính xác, $2{,}60^\circ$, sai khác chưa tới 0,2 phần trăm.
 
 (c) $100 \times \tan 2{,}60^\circ = \qty{4.5}{cm}$ ở khoảng cách \qty{1}{m}, nên độ tụ là 4,5 điôp lăng kính. Lăng kính quay ánh sáng từ vật một góc cố định. Vì vậy ảnh rơi vào giữa võng mạc của con mắt hơi lệch sang một bên.
+:::
+
+::: answer exr:rfr-prism-index
+(a) $n = 1{,}5973$. (b) Thay đổi $0{,}1^\circ$ làm $n$ đổi $0{,}0010$ với $\delta_\mathrm{m}$ và $-0{,}0014$ với $A$. (c) $n = 1{,}597 \pm 0{,}002$. (d) Thủy tinh flint.
 :::
 
 ::: solution exr:rfr-prism-index
@@ -178,6 +222,10 @@ Chọn các trục dọc theo pháp tuyến của các gương. Mỗi lần ph�
 Tính lại $n$ với $\delta_\mathrm{m}$ lớn hơn $0{,}1^\circ$, rồi với $A$ lớn hơn $0{,}1^\circ$.
 :::
 
+::: answer exr:rfr-critical-angles
+(a) $49{,}8^\circ$. (b) $61{,}3^\circ$. (c) $33{,}4^\circ$. (d) Góc giới hạn tăng lên $33{,}4^\circ$, nên nhiều ánh sáng thoát ra qua các mặt sau hơn.
+:::
+
 ::: solution exr:rfr-critical-angles
 (a) $\sin\theta_\mathrm{c} = 1/1{,}31 = 0{,}763$, nên $\theta_\mathrm{c} = 49{,}8^\circ$.
 
@@ -186,6 +234,10 @@ Tính lại $n$ với $\delta_\mathrm{m}$ lớn hơn $0{,}1^\circ$, rồi với 
 (c) $\sin\theta_\mathrm{c} = 1{,}333/2{,}42 = 0{,}551$, nên $\theta_\mathrm{c} = 33{,}4^\circ$.
 
 (d) Dưới nước, góc giới hạn của kim cương tăng từ $24{,}4^\circ$ lên $33{,}4^\circ$. Nhiều tia bên trong viên đá hơn gặp mặt sau dưới góc nhỏ hơn góc giới hạn. Chúng thoát ra phía sau chứ không ló ra ở mặt trên.
+:::
+
+::: answer exr:rfr-pool-lamp
+(a) \qty{2.27}{m}. (b) Đường kính ít nhất \qty{4.5}{m}. (c) \qty{3.40}{m}, tỉ lệ với độ sâu. (d) Cả hai là cùng một hình nón tia, với bán kính $h\tan\theta_\mathrm{c}$.
 :::
 
 ::: solution exr:rfr-pool-lamp
@@ -198,6 +250,10 @@ Tính lại $n$ với $\delta_\mathrm{m}$ lớn hơn $0{,}1^\circ$, rồi với 
 (d) Hai hình cho thấy cùng các tia, chỉ đảo chiều. Các tia từ đèn ló khỏi nước chính là các tia từ không khí tới được đèn. Cả hai đều lấp đầy hình nón có nửa góc ở đỉnh $\theta_\mathrm{c}$, nên cả hai vòng tròn có bán kính $h\tan\theta_\mathrm{c}$.
 :::
 
+::: answer exr:rfr-prism-water
+(a) Có: $45^\circ$ lớn hơn góc giới hạn $41{,}1^\circ$. (b) $\theta_\mathrm{c} = 61{,}3^\circ$, và ánh sáng đi tiếp vào nước dưới góc $\theta_2 = 53{,}7^\circ$. (c) Mọi chất lỏng có $n > 1{,}075$. (d) Các đường vân da cho ánh sáng thoát ra nên trông tối; lớp không khí giữa chúng giữ cho phản xạ sáng.
+:::
+
 ::: solution exr:rfr-prism-water
 (a) Chùm sáng gặp mặt dài dưới góc $45^\circ$, còn góc giới hạn của thủy tinh với không khí là $41{,}1^\circ$. Vì $45^\circ > 41{,}1^\circ$, chùm sáng bị phản xạ toàn phần.
 
@@ -206,6 +262,10 @@ Tính lại $n$ với $\delta_\mathrm{m}$ lớn hơn $0{,}1^\circ$, rồi với 
 (c) Chùm sáng chỉ bị phản xạ toàn phần khi $\sin 45^\circ > n/1{,}52$, tức $n < 1{,}52 \times 0{,}7071 = 1{,}075$. Mọi chất lỏng có $n > 1{,}075$ đều để ánh sáng thoát ra. Nước, dầu và da đều như vậy.
 
 (d) Các đường vân da chạm vào thủy tinh, và ở đó ánh sáng thoát khỏi lăng kính, nên chùm phản xạ tối. Giữa các đường vân còn lớp không khí mỏng, và chùm sáng bị phản xạ toàn phần, nên sáng. Hình các đường vân hiện ra trong chùm phản xạ.
+:::
+
+::: answer exr:rfr-bent-jet
+(a) $\sin\theta = r_0/(R + a)$. (b) Tia sát mặt trong, $r_0 = R - a$. (c) $R/a \ge (n + 1)/(n - 1)$. (d) $R \ge \qty{14}{mm}$ với nước và $R \ge \qty{9.7}{mm}$ với thủy tinh.
 :::
 
 ::: solution exr:rfr-bent-jet
@@ -222,6 +282,10 @@ Tính lại $n$ với $\delta_\mathrm{m}$ lớn hơn $0{,}1^\circ$, rồi với 
 Vẽ đường thẳng từ $O$ tới điểm tia gặp mặt ngoài, và đường thẳng từ $O$ vuông góc với tia. Sau mỗi lần phản xạ, tia vẫn cách $O$ cùng một khoảng nhỏ nhất.
 :::
 
+::: answer exr:rfr-plastic-fibre
+(a) $\mathrm{NA} = 0{,}510$ và $\theta_\mathrm{a} = 30{,}7^\circ$. (b) $22{,}5^\circ$. (c) $\Delta t = \qty{16.0}{ns}$, khoảng $6 \times 10^7$ xung mỗi giây. (d) Sợi thủy tinh làm xung giãn \qty{3.4}{ns} trên \qty{50}{m}, ít hơn gần năm lần.
+:::
+
 ::: solution exr:rfr-plastic-fibre
 (a) $\mathrm{NA} = \sqrt{1{,}49^2 - 1{,}40^2} = \sqrt{0{,}2601} = 0{,}510$, nên $\theta_\mathrm{a} = 30{,}7^\circ$.
 
@@ -232,6 +296,10 @@ Vẽ đường thẳng từ $O$ tới điểm tia gặp mặt ngoài, và đư�
 (d) Sợi thủy tinh làm xung giãn \qty{67.6}{ns} trên \qty{1000}{m}, nên giãn \qty{3.4}{ns} trên \qty{50}{m}, ít hơn gần năm lần. Khẩu độ số lớn đến từ hiệu chiết suất lớn. Nó cho các tia dốc đi vào, và đường đi của chúng dài hơn nhiều so với trục.
 :::
 
+::: answer exr:rfr-fibre-loss
+(a) 17 dB. (b) 2,0 phần trăm. (c) \qty{40}{\micro W}, nên đường truyền hoạt động được. (d) \qty{160}{km}.
+:::
+
 ::: solution exr:rfr-fibre-loss
 (a) $80 \times 0{,}20 + 2 \times 0{,}5 = 16 + 1 = 17\ \mathrm{dB}$.
 
@@ -240,6 +308,10 @@ Vẽ đường thẳng từ $O$ tới điểm tia gặp mặt ngoài, và đư�
 (c) $\qty{2.0}{mW} \times 0{,}020 = \qty{40}{\micro W}$, gấp bốn mươi lần mức máy thu cần. Tuyến hoạt động.
 
 (d) Tỉ số $\qty{2.0}{mW}/\qty{1.0}{\micro W} = 2000$ cho phép $10\log_{10}2000 = 33\ \mathrm{dB}$. Trừ 1 dB của các đầu nối, còn 32 dB cho sợi quang, tức $32/0{,}20 = \qty{160}{km}$.
+:::
+
+::: answer exr:rfr-lab-data
+(a) Trung bình là 1,3309, độ lệch chuẩn 0,0064 và sai số chuẩn 0,0023. (b) 0,08 ở $10^\circ$ và 0,010 ở $80^\circ$. (c) Phép khớp gán trọng số cho các hàng theo sai số của chúng; ở đây nó cho $1{,}3323 \pm 0{,}0023$. (d) $\theta_\mathrm{c} = 48{,}6^\circ$, phù hợp với số đọc $48{,}5^\circ \pm 0{,}5^\circ$.
 :::
 
 ::: solution exr:rfr-lab-data

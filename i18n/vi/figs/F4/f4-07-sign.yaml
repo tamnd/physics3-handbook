@@ -1,0 +1,5 @@
+# The labels of figs/F4/f4-07-sign.py in Vietnamese.
+'(a)~positive': '(a)~dương'
+'(b)~zero': '(b)~bằng không'
+'(c)~negative': '(c)~âm'
+'Three small plots of shapes along a rod from one end to the other, with dots marking zero at both ends. (a) Exponential curves, which rise or fall steadily; each crosses the zero line at most once, so none is zero at both ends. (b) Straight lines; only the flat line along zero passes through both end dots. (c) Three sine curves with one, two and three half-waves (the first highlighted), each zero at both ends.': 'Ba đồ thị nhỏ về các hình dạng dọc một thanh từ đầu này tới đầu kia, với hai chấm đánh dấu giá trị 0 ở hai đầu. (a) Các đường hàm mũ, tăng hoặc giảm đều; mỗi đường cắt đường 0 nhiều nhất một lần, nên không đường nào bằng 0 ở cả hai đầu. (b) Các đường thẳng; chỉ có đường nằm ngang trùng với trục 0 đi qua cả hai chấm. (c) Ba đường sin với một, hai và ba nửa sóng (đường đầu tô màu), đường nào cũng bằng 0 ở hai đầu.'

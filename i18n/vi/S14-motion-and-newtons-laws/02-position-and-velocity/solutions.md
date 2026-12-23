@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/S14-motion-and-newtons-laws/02-position-and-velocity/solutions.md
-source_hash: "856a2a5b"
+source_hash: "b4a41823"
 translator: agent
 reviewed_by: ""
 ---
@@ -131,7 +131,7 @@ reviewed_by: ""
 
 (c) Từ 0 đến 4 s, $\bar v = \qty{8.0}{m} / \qty{4}{s} = \qty{2.0}{m/s}$. Hai khoảng thời gian dài bằng nhau, nên đây là trung bình cộng của hai đáp số của (b).
 
-(d) Độ dốc của một dây cung là vận tốc trung bình. Dây cung từ 2 đến 4 s ít dốc hơn dây cung từ 0 đến 2 s, nên quả bóng chuyển động chậm hơn trong khoảng thời gian thứ hai.
+(d) Độ dốc của một dây cung là vận tốc trung bình. Dây cung từ 2 đến 4 s ít dốc hơn dây cung từ 0 đến 2 s. Vậy quả bóng chậm hơn trong khoảng thời gian thứ hai.
 :::
 
 ::: answer exr:vel-two-legs
@@ -195,7 +195,7 @@ Tìm quãng đường mà người thứ nhất đi được trong \qty{2.0}{min
 :::
 
 ::: solution exr:vel-lab-frames
-(a) 15 khung hình với 30 khung hình mỗi giây mất $15 / 30 = \qty{0.50}{s}$. Vận tốc là $\qty{0.12}{m} / \qty{0.50}{s} = \qty{0.24}{m/s}$. (b) Bây giờ Tracker cho rằng 15 khung hình kéo dài $15 / 60 = \qty{0.25}{s}$, bằng một nửa thời gian thật. Cùng \qty{0.12}{m} trong một nửa thời gian cho $\qty{0.12}{m} / \qty{0.25}{s} = \qty{0.48}{m/s}$, gấp đôi vận tốc thật. Mọi thời gian trong bảng đều sai cùng một hệ số, nên các điểm vẫn nằm trên một đường thẳng và đồ thị không cho thấy lỗi này.
+(a) 15 khung hình với 30 khung hình mỗi giây mất $15 / 30 = \qty{0.50}{s}$. Vận tốc là $\qty{0.12}{m} / \qty{0.50}{s} = \qty{0.24}{m/s}$. (b) Bây giờ Tracker cho rằng 15 khung hình kéo dài $15 / 60 = \qty{0.25}{s}$, bằng một nửa thời gian thật. Cùng \qty{0.12}{m} trong một nửa thời gian cho $\qty{0.12}{m} / \qty{0.25}{s} = \qty{0.48}{m/s}$, gấp đôi vận tốc thật. Mọi thời gian trong bảng đều sai cùng một hệ số. Vì vậy các điểm vẫn nằm trên một đường thẳng, và đồ thị không cho thấy lỗi này.
 :::
 
 ::: answer exr:vel-lab-fit

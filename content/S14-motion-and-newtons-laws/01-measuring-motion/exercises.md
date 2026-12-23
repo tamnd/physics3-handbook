@@ -2,7 +2,7 @@
 title: Problems
 ---
 
-Give each answer with its unit and with the number of significant figures that the data allow. For a set of repeated readings, use the mean and half the range, as in @sec:msr-how-sure. Level 1 problems use one idea of the chapter, level 2 problems join two or more, and level 3 problems ask you to plan or to judge.
+Give each answer with its unit and with the number of significant figures that the data allow. For a set of repeated readings, use the mean and half the range, as in @sec:msr-how-sure. Level 1 problems use one idea of the chapter, and level 2 problems join two or more. Level 3 problems ask you to plan or to judge.
 
 ## Units and powers of ten
 
@@ -15,7 +15,7 @@ Write each length or time in scientific notation, and then with a prefix so that
 :::
 
 ::: exercise exr:msr-log-scale (Times on a log scale) {level=1 kind=estimation}
-@fig:msr-exr-log-scale shows a time axis on a log scale with five marks, P to T. Give the order of magnitude of each time below, and name the mark that is closest to it. (a) one beat of the heart, about \qty{0.8}{s}; (b) a 400 m run of a school student, about \qty{70}{s}; (c) a night's sleep of 8 hours.
+@fig:msr-exr-log-scale shows a time axis on a log scale with five marks, P to T. Give the order of magnitude of each time below, and name the mark that is closest to it. (a) a heartbeat, about \qty{0.8}{s}; (b) a 400 m run by a school student, about \qty{70}{s}; (c) a night's sleep of 8 hours.
 :::
 
 ::: figure fig:msr-exr-log-scale {fig=s14-01-exr-log-scale width=0.9}
@@ -75,7 +75,7 @@ A cyclist rides \qty{1.50}{km} in 3 min 12 s. Find her average speed in m/s and 
 :::
 
 ::: exercise exr:msr-add (Adding lengths) {level=2 kind=computation}
-A student walks \qty{12.5}{m} along a corridor, measured with a tape, then \qty{0.37}{m} through a door, measured with a ruler, then \qty{104}{m} across a field, measured by counting steps. Find the total length with the right number of figures. Which of the three lengths limits the result?
+A student walks \qty{12.5}{m} along a corridor, measured with a tape, and then \qty{0.37}{m} through a door, measured with a ruler. Then she walks \qty{104}{m} across a field, measured by counting steps. Find the total length with the right number of figures. Which of the three lengths limits the result?
 :::
 
 ::: exercise exr:msr-walk (A walk on a graph) {level=2 kind=data}

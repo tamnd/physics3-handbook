@@ -1,12 +1,12 @@
 ---
 title: Bài tập
 source: content/S14-motion-and-newtons-laws/03-acceleration-on-a-line/exercises.md
-source_hash: "a7983a2e"
+source_hash: "3102254b"
 translator: agent
 reviewed_by: ""
 ---
 
-Hãy cho mỗi đáp số kèm đơn vị, kèm dấu khi đại lượng có dấu, và với số chữ số có nghĩa mà dữ liệu cho phép. Hãy lấy chiều dương mà bài cho, hoặc nói rõ chiều mà bạn chọn. Bài tập mức 1 dùng một ý của chương, bài tập mức 2 nối hai ý trở lên, và bài tập mức 3 yêu cầu bạn lập kế hoạch hoặc đánh giá.
+Hãy cho mỗi đáp số kèm đơn vị, kèm dấu khi đại lượng có dấu, và với số chữ số có nghĩa mà dữ liệu cho phép. Hãy lấy chiều dương mà bài cho, hoặc nói rõ chiều mà bạn chọn. Bài tập mức 1 dùng một ý của chương, còn bài tập mức 2 nối hai ý trở lên. Bài tập mức 3 yêu cầu bạn lập kế hoạch hoặc đánh giá.
 
 ## Gia tốc và dấu của nó
 
@@ -26,34 +26,34 @@ Bốn sơ đồ chuyển động, với thời gian tính bằng giây ghi trên
 Một quả bóng đập vào tường với tốc độ \qty{6.0}{m/s} và bật ngược lại theo cùng đường thẳng với tốc độ \qty{4.0}{m/s}. Bóng chạm tường trong \qty{0.050}{s}. Lấy chiều hướng vào tường là chiều dương. (a) Tìm độ biến thiên vận tốc của quả bóng. (b) Tìm gia tốc trung bình của nó trong lúc chạm tường. (c) Một bạn nói rằng độ biến thiên vận tốc chỉ là \qty{2.0}{m/s}, vì tốc độ giảm từ \qty{6.0}{m/s} xuống \qty{4.0}{m/s}. Hãy giải thích chỗ sai.
 :::
 
-## Đồ thị vận tốc - thời gian và diện tích
+## Đồ thị vận tốc theo thời gian và diện tích
 
 ::: exercise exr:acc-graph-read (Chiếc xe máy trên đồ thị) {level=1 kind=data}
-@fig:acc-exr-graph-read là đồ thị vận tốc - thời gian của một chiếc xe máy trên một con đường thẳng. (a) Tìm gia tốc trong từng phần trong bốn phần của đồ thị. (b) Ở những phần nào gia tốc bằng 0? (c) Tìm độ dịch chuyển từ \qty{0}{s} đến \qty{4}{s}. (d) Tìm độ dịch chuyển từ \qty{0}{s} đến \qty{16}{s}.
+@fig:acc-exr-graph-read là đồ thị vận tốc theo thời gian của một chiếc xe máy trên một con đường thẳng. (a) Tìm gia tốc trong từng phần trong bốn phần của đồ thị. (b) Ở những phần nào gia tốc bằng 0? (c) Tìm độ dịch chuyển từ \qty{0}{s} đến \qty{4}{s}. (d) Tìm độ dịch chuyển từ \qty{0}{s} đến \qty{16}{s}.
 :::
 
 ::: figure fig:acc-exr-graph-read {fig=s14-03-exr-graph-read width=0.9}
-Đồ thị vận tốc - thời gian của một chiếc xe máy trên một con đường thẳng, gồm bốn đoạn thẳng (@exr:acc-graph-read).
+Đồ thị vận tốc theo thời gian của một chiếc xe máy trên một con đường thẳng, gồm bốn đoạn thẳng (@exr:acc-graph-read).
 :::
 
 ::: exercise exr:acc-lift (Thang máy đi lên và đi xuống) {level=2 kind=data}
-@fig:acc-exr-lift là đồ thị vận tốc - thời gian của một thang máy, với chiều dương hướng lên. Thang máy xuất phát ở tầng trệt. (a) Trong những khoảng thời gian nào thang máy đi lên, đứng yên và đi xuống? (b) Tìm gia tốc từ \qty{0}{s} đến \qty{2}{s} và từ \qty{12}{s} đến \qty{14}{s}. Trong khoảng thứ hai gia tốc âm, nhưng thang máy lại nhanh dần. Hãy giải thích tại sao. (c) Tìm độ dịch chuyển và quãng đường đi được từ \qty{0}{s} đến \qty{18}{s}. Thang máy ở đâu lúc \qty{18}{s}?
+@fig:acc-exr-lift là đồ thị vận tốc theo thời gian của một thang máy, với chiều dương hướng lên. Thang máy xuất phát ở tầng trệt. (a) Trong những khoảng thời gian nào thang máy đi lên, đứng yên và đi xuống? (b) Tìm gia tốc từ \qty{0}{s} đến \qty{2}{s} và từ \qty{12}{s} đến \qty{14}{s}. Trong khoảng thứ hai gia tốc âm, nhưng thang máy lại nhanh dần. Hãy giải thích tại sao. (c) Tìm độ dịch chuyển và quãng đường đi được từ \qty{0}{s} đến \qty{18}{s}. Thang máy ở đâu lúc \qty{18}{s}?
 :::
 
 ::: figure fig:acc-exr-lift {fig=s14-03-exr-lift width=0.9}
-Đồ thị vận tốc - thời gian của một thang máy, với chiều dương hướng lên (@exr:acc-lift).
+Đồ thị vận tốc theo thời gian của một thang máy, với chiều dương hướng lên (@exr:acc-lift).
 :::
 
 ::: exercise exr:acc-match (Ghép các đồ thị) {level=2 kind=data}
-@fig:acc-exr-match cho thấy ba đồ thị vận tốc - thời gian (a), (b) và (c), và ba đồ thị vị trí - thời gian (d), (e) và (f). Mỗi vật xuất phát ở $x = 0$ lúc $t = 0$. Hãy ghép mỗi đồ thị vận tốc - thời gian với đồ thị vị trí - thời gian của cùng chuyển động, và cho một lí do cho mỗi cặp.
+@fig:acc-exr-match cho thấy ba đồ thị vận tốc theo thời gian (a), (b) và (c), và ba đồ thị vị trí theo thời gian (d), (e) và (f). Mỗi vật xuất phát ở $x = 0$ lúc $t = 0$. Hãy ghép mỗi đồ thị vận tốc theo thời gian với đồ thị vị trí theo thời gian của cùng chuyển động, và cho một lí do cho mỗi cặp.
 :::
 
 ::: figure fig:acc-exr-match {fig=s14-03-exr-match width=0.9}
-Ba đồ thị vận tốc - thời gian (hàng trên) và ba đồ thị vị trí - thời gian (hàng dưới), không có số (@exr:acc-match).
+Ba đồ thị vận tốc theo thời gian (hàng trên) và ba đồ thị vị trí theo thời gian (hàng dưới), không có số (@exr:acc-match).
 :::
 
 ::: exercise exr:acc-train (Đoàn tàu giữa hai ga) {level=2 kind=context}
-Một đoàn tàu rời ga từ trạng thái đứng yên và tăng tốc với gia tốc không đổi \qty{0.50}{m/s^2} cho đến khi đạt \qty{20}{m/s}. Nó giữ tốc độ này trong \qty{60}{s}. Sau đó nó phanh với gia tốc hãm không đổi \qty{1.0}{m/s^2} và dừng ở ga kế tiếp. (a) Phác họa đồ thị vận tốc - thời gian của chuyến đi. (b) Tìm thời gian của cả chuyến đi. (c) Tìm khoảng cách giữa hai ga.
+Một đoàn tàu rời ga từ trạng thái đứng yên và tăng tốc với gia tốc không đổi \qty{0.50}{m/s^2} cho đến khi đạt \qty{20}{m/s}. Nó giữ tốc độ này trong \qty{60}{s}. Sau đó nó phanh với gia tốc hãm không đổi \qty{1.0}{m/s^2} và dừng ở ga kế tiếp. (a) Phác họa đồ thị vận tốc theo thời gian của chuyến đi. (b) Tìm thời gian của cả chuyến đi. (c) Tìm khoảng cách giữa hai ga.
 :::
 
 ## Các phương trình của gia tốc không đổi
@@ -71,7 +71,7 @@ Một quả bóng được lăn lên một mặt dốc thẳng, với vận tố
 :::
 
 ::: exercise exr:acc-catch-up (Ô tô và người đi xe đạp) {level=3 kind=context}
-Một ô tô chờ đèn đỏ. Khi đèn chuyển xanh, ô tô xuất phát từ trạng thái đứng yên với gia tốc không đổi \qty{2.0}{m/s^2}. Cùng lúc đó, một người đi xe đạp vượt qua ô tô với tốc độ đều \qty{6.0}{m/s} theo cùng chiều. (a) Khi nào và ở đâu ô tô đuổi kịp người đi xe đạp? (b) Chứng tỏ rằng lúc đó ô tô chạy với tốc độ gấp đôi tốc độ của người đi xe đạp. Hãy giải thích kết quả này bằng diện tích dưới hai đồ thị vận tốc - thời gian.
+Một ô tô chờ đèn đỏ. Khi đèn chuyển xanh, ô tô xuất phát từ trạng thái đứng yên với gia tốc không đổi \qty{2.0}{m/s^2}. Cùng lúc đó, một người đi xe đạp vượt qua ô tô với tốc độ đều \qty{6.0}{m/s} theo cùng chiều. (a) Khi nào và ở đâu ô tô đuổi kịp người đi xe đạp? (b) Chứng tỏ rằng lúc đó ô tô chạy với tốc độ gấp đôi tốc độ của người đi xe đạp. Hãy giải thích kết quả này bằng diện tích dưới hai đồ thị vận tốc theo thời gian.
 :::
 
 ## Quãng đường dừng xe
@@ -81,7 +81,7 @@ Một ô tô chạy với tốc độ 50 dặm/giờ (mph) (\qty{22.35}{m/s}) tr
 :::
 
 ::: exercise exr:acc-stop-graph (Một lần dừng xe trên đồ thị) {level=1 kind=data}
-@fig:acc-exr-stop-graph là đồ thị vận tốc - thời gian của một ô tô dừng lại trên một con đường thẳng, tính từ lúc người lái xe nhìn thấy mối nguy. (a) Đọc thời gian phản xạ và tìm quãng đường phản xạ. (b) Tìm độ lớn của gia tốc hãm trong lúc ô tô phanh. (c) Tìm quãng đường phanh từ diện tích dưới đồ thị. (d) Tìm quãng đường dừng xe.
+@fig:acc-exr-stop-graph là đồ thị vận tốc theo thời gian của một ô tô dừng lại trên một con đường thẳng, tính từ lúc người lái xe nhìn thấy mối nguy. (a) Đọc thời gian phản xạ và tìm quãng đường phản xạ. (b) Tìm độ lớn của gia tốc hãm trong lúc ô tô phanh. (c) Tìm quãng đường phanh từ diện tích dưới đồ thị. (d) Tìm quãng đường dừng xe.
 :::
 
 ::: figure fig:acc-exr-stop-graph {fig=s14-03-exr-stop-graph width=0.9}
@@ -105,7 +105,7 @@ Bảng cho quãng đường dừng xe \qty{12}{m} ở 20 mph (\qty{8.94}{m/s}) v
 :::
 
 ::: exercise exr:acc-two-second (Khoảng cách hai giây) {level=3 kind=context}
-Quy tắc 126 của Bộ luật Giao thông Đường bộ Anh yêu cầu người lái xe giữ khoảng cách ít nhất hai giây với xe phía trước trên đường cao tốc. (a) Tìm chiều dài của khoảng cách hai giây ở 70 mph (\qty{31.29}{m/s}), và so sánh nó với quãng đường dừng xe trong bảng ở tốc độ đó. (b) Khoảng cách này ngắn hơn quãng đường dừng xe. Hãy giải thích tại sao quy tắc này vẫn có thể giữ an toàn cho người lái xe, và tìm phần khoảng cách còn lại khi cả hai xe phanh như nhau. (c) Quy tắc này tăng gấp đôi khoảng cách trên đường ướt. Khi đó khoảng cách dài bao nhiêu?
+Quy tắc 126 của Bộ luật Giao thông Đường bộ Anh yêu cầu người lái xe giữ khoảng cách ít nhất hai giây với xe phía trước trên đường cao tốc. (a) Tìm chiều dài của khoảng cách hai giây ở 70 mph (\qty{31.29}{m/s}), và so sánh nó với quãng đường dừng xe trong bảng ở tốc độ đó. (b) Khoảng cách này ngắn hơn quãng đường dừng xe. Hãy giải thích tại sao quy tắc này vẫn có thể giữ an toàn cho người lái xe. Tìm phần khoảng cách còn lại khi cả hai xe phanh như nhau. (c) Quy tắc này tăng gấp đôi khoảng cách trên đường ướt. Khi đó khoảng cách dài bao nhiêu?
 :::
 
 ## Bài thực hành
@@ -137,5 +137,5 @@ Quãng đường theo bình phương của thời gian trung bình với tấm v
 :::
 
 ::: exercise exr:acc-lab-late (Đồng hồ bấm giờ dừng muộn) {level=3 kind=data}
-Trong bài thực hành mặt dốc, một học sinh bấm đồng hồ đúng lúc nhưng luôn dừng nó muộn \qty{0.10}{s}. Gia tốc thật của quả bóng là \qty{0.40}{m/s^2}. (a) Tìm các thời gian mà học sinh đọc được ở \qty{0.30}{m} và ở \qty{1.50}{m}. (b) Hãy giải thích việc dừng muộn làm thay đổi đồ thị của $\Delta x$ theo $t^2$ như thế nào. (c) Tìm gia tốc mà học sinh thu được từ một đường xu hướng đi qua năm vạch của bài thực hành, và cho biết đồ thị cho thấy có điều gì sai như thế nào.
+Trong bài thực hành máng nghiêng, một học sinh bấm đồng hồ đúng lúc nhưng luôn dừng nó muộn \qty{0.10}{s}. Gia tốc thật của quả bóng là \qty{0.40}{m/s^2}. (a) Tìm các thời gian mà học sinh đọc được ở \qty{0.30}{m} và ở \qty{1.50}{m}. (b) Hãy giải thích việc dừng muộn làm thay đổi đồ thị của $\Delta x$ theo $t^2$ như thế nào. (c) Tìm gia tốc mà học sinh thu được từ một đường xu hướng đi qua năm vạch của bài thực hành. Hãy cho biết đồ thị cho thấy có điều gì sai như thế nào.
 :::

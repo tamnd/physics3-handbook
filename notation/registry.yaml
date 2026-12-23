@@ -245,6 +245,12 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the number of decays or counts in one interval'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the intercept of the line on log scales'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the constant of the fitted hyperbola, the product of height and distance
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -294,6 +300,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the rate of precession
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the angular speed of the water in a cup
   - latex: 'q_\text{enc}'
     macro: 'q_\text{enc}'
     meaning: the charge enclosed by a closed surface
@@ -394,6 +403,9 @@ symbols:
       # Q1 chapter 5, X-rays and the Compton effect
       - scope: Q1/05-compton-effect
         meaning: the voltage of an X-ray tube
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the volume of the drop'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the volume of a drop
@@ -483,6 +495,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the angle that an object covers at the eye'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the contact angle, or the angle at the edge of a drop'
   - latex: 'r'
     meaning: a distance from a point
     volume: E1
@@ -551,7 +566,7 @@ symbols:
         meaning: the radius of a bubble
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
-        meaning: the inner radius of a tube
+        meaning: the inner radius of a tube, or the radius of a sphere
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the distance from the centre of the blast'
@@ -602,6 +617,9 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the fraction that a plate between crossed polarizers passes'
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmittance, and its values for s and p light'
   - latex: '\omega_\mathrm{c}'
     macro: '\omega_\mathrm{c}'
     meaning: the cyclotron angular frequency
@@ -808,6 +826,12 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the wheelbase, the distance between the two contacts
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the weight per unit volume of the liquid'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the width of a river
       # T1 chapter 9, Fridges and heat pumps
       - scope: T1/09-fridges-and-heat-pumps
         meaning: the work for each kilogram of a steady flow
@@ -895,6 +919,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the height of the glass'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the depth of the water in a cup
   - latex: '\lambda_\mathrm{m}'
     macro: '\lambda_\mathrm{m}'
     meaning: the magnetic latitude
@@ -1070,6 +1097,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the number of throws of the dice game, or the number of nuclei watched'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the slope of the line on log scales'
   - latex: '\mathbf{J}'
     macro: '\mathbf{J}'
     meaning: the current density
@@ -1374,6 +1404,9 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the heat capacity of a body
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the number in the law of the moving edge'
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -1555,7 +1588,7 @@ symbols:
         meaning: 'the length of a slope, along its surface'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
-        meaning: the length of a needle
+        meaning: the length of a needle, or the size of a body in a fluid
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the thickness of the steak'
@@ -1701,6 +1734,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the mean life'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the time for a stirred cup to lose its spin
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1874,6 +1910,9 @@ symbols:
       # E3 chapter 4, Optical instruments
       - scope: E3/04-instruments
         meaning: 'the distance of a point that is not in focus'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the constant of the fit of height against one over the gap
       # T1 chapter 9, Fridges and heat pumps
       - scope: T1/09-fridges-and-heat-pumps
         meaning: the specific entropy, the entropy of one kilogram
@@ -2261,6 +2300,10 @@ symbols:
     macro: '\gamma_\mathrm{s}'
     meaning: 'the surface tension of water'
     volume: F1
+    local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the surface tension'
   - latex: 'T_1'
     macro: 'T_1'
     meaning: 'the period of the pendulum of 1 m in a fit'
@@ -2299,6 +2342,10 @@ symbols:
     macro: 'r_\text{t}'
     meaning: 'the inner radius of a tube'
     volume: F1
+    local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the inner radius of the tube'
   - latex: '\rho_0'
     macro: '\rho_0'
     meaning: 'the density of the air ahead of the shock'
@@ -2364,6 +2411,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the neutrino'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the kinematic viscosity, the viscosity over the density
   - latex: '\mathrm{Ma}'
     macro: '\mathrm{Ma}'
     meaning: 'the Mach number'
@@ -2427,6 +2477,9 @@ symbols:
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the temperature of the bath'
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmittance, and its values for s and p light'
   - latex: 'T_\mathrm{a}'
     macro: 'T_\mathrm{a}'
     meaning: the temperature of the air
@@ -2477,6 +2530,9 @@ symbols:
     meaning: the pressure difference across a pump
     volume: B1
     local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the pressure difference across the curved surface'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
         meaning: the pressure step across a curved surface
@@ -2624,6 +2680,10 @@ symbols:
     meaning: the tangential velocity of a star, across the line of sight
     concept: tangential-velocity
     volume: A1
+    local:
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the terminal speed of a sphere in a fluid
   - latex: 'v_\mathrm{r}'
     macro: 'v_\mathrm{r}'
     meaning: the radial velocity of a star, along the line of sight
@@ -2953,6 +3013,9 @@ symbols:
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the attenuation coefficient, or the mean number of counts in one interval'
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the viscosity of the liquid'
   - latex: 'm_\mathrm{s}'
     macro: 'm_\mathrm{s}'
     meaning: the mass of a spring
@@ -2979,6 +3042,10 @@ symbols:
     meaning: the logarithmic decrement
     concept: logarithmic-decrement
     volume: M2
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the trace, the spacing of the crests along the surface'
   - latex: 'x_\mathrm{f}'
     macro: 'x_\mathrm{f}'
     meaning: the half width of the dead zone of dry friction
@@ -3073,6 +3140,9 @@ symbols:
       # E3 chapter 5, Polarization
       - scope: E3/05-polarization
         meaning: 'the phase by which the $y$ part leads the $x$ part'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the thickness of the slow layer at the bottom of a cup
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -3294,6 +3364,9 @@ symbols:
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the speed of light in a material'
+      # B1 chapter 8, Water at small scales
+      - scope: B1/08-water-at-small-scales
+        meaning: the speed of a plate or of a body in a fluid
   - latex: 'F_\mathrm{T}'
     macro: 'F_\mathrm{T}'
     meaning: the tension of a string
@@ -3432,7 +3505,7 @@ symbols:
         meaning: 'the rise of a slope, the height of its top above its foot'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
-        meaning: 'the profile of the pressure'
+        meaning: 'the profile of the pressure, or the height of a column of liquid'
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -3943,7 +4016,7 @@ symbols:
         meaning: 'the factor of the radius of a tube from one level to the next'
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
-        meaning: 'a trial exponent of the growth'
+        meaning: 'a trial exponent of the growth, or the exponent of an inward shock'
   # F3 Mathematical Methods for Physics I, chapter 2
   - latex: 'R_n'
     macro: 'R_n'
@@ -4329,12 +4402,18 @@ symbols:
       # T1 chapter 5, Heat transfer
       - scope: T1/05-heat-transfer
         meaning: the thermal resistance
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the radius of the front of a blast, or of a spreading drop'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'a count rate, or the true rate of pulses at a counter'
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
-        meaning: the radius of a drop or a bubble
+        meaning: the radius of a drop, a bubble or a cup, or of a river bend
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the reflectance, and its values for s and p light'
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -4395,7 +4474,7 @@ symbols:
         meaning: the distance from the touching edge of two plates
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
-        meaning: 'the height above the layer, or the place along a line'
+        meaning: 'the height above the layer, the place along a line, or $h/h_\text{J}$'
   - latex: '\alpha'
     macro: '\alpha'
     meaning: the angle of a slope
@@ -4666,6 +4745,9 @@ symbols:
       # A1 chapter 3, Planets and Kepler's laws
       - scope: A1/03-planets-and-keplers-laws
         meaning: the period of a planet about the Sun
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmittance, and its values for s and p light'
   - latex: 'RC'
     macro: 'RC'
     meaning: the time constant of a circuit
@@ -4760,6 +4842,10 @@ symbols:
     macro: 't_\mathrm{p}'
     meaning: the push time of a jump
     volume: B1
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmission coefficients of the field for s and p light'
   - latex: 't_\mathrm{off}'
     macro: 't_\mathrm{off}'
     meaning: the moment of take-off
@@ -4829,6 +4915,10 @@ symbols:
   - latex: 't_\mathrm{s}'
     meaning: 'the counting time with the source'
     volume: F2
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the transmission coefficients of the field for s and p light'
   - latex: 'N_\mathrm{b}'
     meaning: 'the count of the background'
     volume: F2
@@ -5060,6 +5150,10 @@ symbols:
     macro: 'R_0'
     meaning: the still reading of the phone
     volume: B1
+    local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the radius of the ball that the energy fills at the pressure $p_0$'
   - latex: 'v_k'
     macro: 'v_k'
     meaning: the vertical speed from the sum of the readings
@@ -5127,6 +5221,10 @@ symbols:
     macro: 't_1'
     meaning: the time to fall from one lean to another
     volume: B1
+    local:
+      # F1 chapter 10, Self-similar solutions
+      - scope: F1/10-self-similarity
+        meaning: 'the longest time of the start'
   - latex: 'F_\mathrm{f}'
     macro: 'F_\mathrm{f}'
     meaning: the friction force of the ground across the wheels
@@ -5364,7 +5462,7 @@ symbols:
         meaning: the flux
       # B1 chapter 8, Water at small scales
       - scope: B1/08-water-at-small-scales
-        meaning: the force of a film on a wire
+        meaning: the force of a film on a wire, or a viscous drag
       # F1 chapter 10, Self-similar solutions
       - scope: F1/10-self-similarity
         meaning: 'the function of the similarity variable'
@@ -5485,6 +5583,9 @@ symbols:
       # Q1 chapter 4, The photoelectric effect
       - scope: Q1/04-photoelectric-effect
         meaning: the series resistance of the model LED
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the reflectance, and its values for s and p light'
       # Q1 chapter 7, Radioactivity and the decay law
       - scope: Q1/07-radioactivity
         meaning: 'the count rate of the salt with the background'
@@ -6745,18 +6846,34 @@ symbols:
     macro: 'n_1'
     meaning: 'the index on the side of the incident ray'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the indices of the first and the second material'
   - latex: 'n_2'
     macro: 'n_2'
     meaning: 'the index on the side of the refracted ray'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the indices of the first and the second material'
   - latex: '\theta_1'
     macro: '\theta_1'
     meaning: 'the angle of the incident ray from the normal'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the angles of incidence and of refraction'
   - latex: '\theta_2'
     macro: '\theta_2'
     meaning: 'the angle of the refracted ray from the normal'
     volume: E3
+    local:
+      # E3 chapter 6, The Fresnel equations
+      - scope: E3/06-fresnel
+        meaning: 'the angles of incidence and of refraction'
   - latex: 'v_1'
     macro: 'v_1'
     meaning: 'the speed of light on the side of the incident ray'
@@ -7357,6 +7474,22 @@ symbols:
     macro: '\xi_0'
     meaning: 'the constant of the blast law'
     volume: F1
+  - latex: 'h_\text{J}'
+    macro: 'h_\text{J}'
+    meaning: 'the height of Jurin'
+    volume: F1
+  - latex: '\tau_\text{J}'
+    macro: '\tau_\text{J}'
+    meaning: 'the time scale of the rise'
+    volume: F1
+  - latex: 't_2'
+    macro: 't_2'
+    meaning: 'the shortest time of the walls'
+    volume: F1
+  - latex: 't_\text{c}'
+    macro: 't_\text{c}'
+    meaning: 'the time when the inward front reaches the centre'
+    volume: F1
   # B1 chapter 7, Boiling, freezing and pressure
   - latex: 'p_\mathrm{s}'
     macro: 'p_\mathrm{s}'
@@ -7491,7 +7624,7 @@ symbols:
     volume: B1
   - latex: '\rho_\mathrm{s}'
     macro: '\rho_\mathrm{s}'
-    meaning: the density of steel
+    meaning: the density of a solid body, such as steel or sand
     volume: B1
   - latex: 'h_{20}'
     macro: 'h_{20}'
@@ -7500,6 +7633,14 @@ symbols:
   - latex: 'h_{60}'
     macro: 'h_{60}'
     meaning: the height of capillary rise at 60 degrees Celsius
+    volume: B1
+  - latex: '\rho_\mathrm{f}'
+    macro: '\rho_\mathrm{f}'
+    meaning: the density of a fluid around a body
+    volume: B1
+  - latex: '\Delta z'
+    macro: '\Delta z'
+    meaning: the dip of the surface of a stirred cup
     volume: B1
   # E3 chapter 5, Polarization
   - latex: 'E_{0x}'
@@ -7537,4 +7678,45 @@ symbols:
   - latex: '\mathsf{W}(\Gamma)'
     macro: '\mathsf{W}(\Gamma)'
     meaning: 'the Jones matrix of a plate with its fast axis along $x$'
+    volume: E3
+  # E3 chapter 6, The Fresnel equations
+  - latex: 'E_\parallel'
+    macro: 'E_\parallel'
+    meaning: 'the part of the electric field along the surface'
+    volume: E3
+  - latex: 'H_\parallel'
+    macro: 'H_\parallel'
+    meaning: 'the part of the magnetic field along the surface'
+    volume: E3
+  - latex: 'E_\mathrm{I}'
+    macro: 'E_\mathrm{I}'
+    meaning: 'the amplitude of the incident field'
+    volume: E3
+  - latex: 'E_\mathrm{R}'
+    macro: 'E_\mathrm{R}'
+    meaning: 'the amplitude of the reflected field'
+    volume: E3
+  - latex: 'E_\mathrm{T}'
+    macro: 'E_\mathrm{T}'
+    meaning: 'the amplitude of the transmitted field'
+    volume: E3
+  - latex: 'r_\mathrm{s}'
+    macro: 'r_\mathrm{s}'
+    meaning: 'the reflection coefficient of the field for s light'
+    volume: E3
+  - latex: 'r_\mathrm{p}'
+    macro: 'r_\mathrm{p}'
+    meaning: 'the reflection coefficient of the field for p light'
+    volume: E3
+  - latex: "r'"
+    macro: "r'"
+    meaning: 'the reflection coefficient for light that goes the other way'
+    volume: E3
+  - latex: "t'"
+    macro: "t'"
+    meaning: 'the transmission coefficient for light that goes the other way'
+    volume: E3
+  - latex: 'R_\mathrm{p}'
+    macro: 'R_\mathrm{p}'
+    meaning: 'the reflectance for p light'
     volume: E3

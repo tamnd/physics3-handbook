@@ -1,12 +1,12 @@
 ---
 title: Những quan niệm sai về trọng lượng
 source: content/S14-motion-and-newtons-laws/09-weight/06-wgt-misconceptions.md
-source_hash: "72efd754"
+source_hash: "4efa575d"
 translator: agent
 reviewed_by: ""
 ---
 
-Trọng lượng là từ của đời thường, và nhiều ý sai mọc lên quanh nó. Phần lớn các ý sai lẫn lộn ba thứ: lực hút của Trái Đất lên vật, lực đẩy của bề mặt lên vật, và khối lượng của vật. Cân chỉ cho thấy lực đẩy, tức phản lực pháp tuyến. Mỗi khung dưới đây nêu một ý sai, đưa ra bằng chứng phản bác, và chỉ tới mục giải quyết nó.
+Trọng lượng là từ của đời thường, và nhiều ý sai mọc lên quanh nó. Phần lớn các ý sai lẫn lộn ba thứ: lực hút của Trái Đất, lực đẩy của bề mặt, và khối lượng của vật. Cân chỉ cho thấy lực đẩy, tức phản lực pháp tuyến. Mỗi khung dưới đây nêu một ý sai, đưa ra bằng chứng phản bác, và chỉ tới mục giải quyết nó.
 
 ::: misconception mis:wgt-normal-equals-weight (Phản lực pháp tuyến luôn bằng trọng lượng)
 "Sàn đẩy vật lên với lực bằng trọng lượng của vật. Lúc nào cũng thế." Ý này rất phổ biến. Có người coi hai lực này là một cặp lực theo định luật 3, @mis:trd-weight-normal-pair. Maloney đã nghiên cứu các quy tắc mà học sinh dùng để trả lời câu hỏi về định luật 3 [@maloney1984]. Nhưng hai lực chỉ bằng nhau trong một trường hợp. Vật đứng yên hoặc chuyển động với vận tốc không đổi, và không có lực nào khác đẩy nó lên hay xuống. Thay đổi một trong hai điều kiện, và phản lực pháp tuyến thay đổi. Ấn quyển sách \qty{2.0}{kg} xuống với \qty{5.0}{N}, và mặt bàn đẩy với \qty{24.6}{N}, không phải \qty{19.6}{N}, @ex:wgt-book-push. Trong thang máy nhanh dần hướng lên, sàn đẩy người \qty{60}{kg} với \qty{660.6}{N}. Trong thang máy chậm dần, sàn đẩy với \qty{516.6}{N}, @ex:wgt-lift-60. Điện thoại trong bài thực hành cho \qty{643.2}{N} và \qty{535.8}{N}, @sec:wgt-lift-lab. Trong thang máy đang rơi, lực đẩy bằng không, còn trọng lượng vẫn là \qty{588.6}{N}. Trọng lượng giữ nguyên ở mọi trường hợp đó, còn phản lực pháp tuyến tuân theo định luật 2, @eq:wgt-lift. Vậy hãy tìm phản lực pháp tuyến từ giản đồ lực và gia tốc. Đừng bao giờ viết $F_N = mg$ trước khi kiểm tra cả hai.
@@ -25,7 +25,7 @@ Cường độ trường hấp dẫn của Trái Đất ở bốn độ cao so v
 :::
 
 ::: misconception mis:wgt-scale-mass (Cân đo khối lượng)
-"Cân sức khỏe đo khối lượng của tôi. Nó hiện kilôgam cơ mà." Cân không đo khối lượng. Nó đo lực ép của vật lên cân, mà theo định luật 3 lực này bằng phản lực pháp tuyến, @sec:wgt-scales. Rồi cân chia lực này cho giá trị $g$ mà nhà sản xuất đã đặt, gần \const{g}, và hiện kết quả theo kilôgam. Kết quả chỉ là khối lượng khi cân nằm ngang trên Trái Đất, đứng yên hoặc chuyển động với vận tốc không đổi, và không có gì khác đẩy lên vật. @fig:wgt-mis-mass vẽ cùng một người \qty{60}{kg} trên cùng một cái cân ở bốn nơi. Trên Mặt Trăng, cân hiện $\qty{60}{kg} \times \qty{1.62}{m/s^2} / \const{g} = \qty{9.9}{kg}$. Trong thang máy nhanh dần hướng lên với \qty{1.2}{m/s^2}, cân hiện \qty{67.3}{kg}, và trong thang máy đang rơi, cân hiện số không. Ở cả bốn nơi, khối lượng đều là \qty{60}{kg}, @mis:snd-mass-weight. Cân hai đĩa so sánh trọng lượng của vật với trọng lượng của các quả cân đã biết khối lượng. Cả hai đĩa chịu cùng một $g$, nên cân hai đĩa cho cùng kết quả trên Mặt Trăng và trên Trái Đất. Trên trạm vũ trụ, nơi cân chỉ số không, các nhà du hành đo khối lượng bằng định luật 2. Các lò xo kéo họ với lực đã biết, và gia tốc của họ cho khối lượng, @sec:snd-mass.
+"Cân sức khỏe đo khối lượng của tôi. Nó hiện kilôgam cơ mà." Cân không đo khối lượng. Nó đo lực ép của vật lên cân, mà theo định luật 3 lực này bằng phản lực pháp tuyến, @sec:wgt-scales. Rồi cân chia lực này cho giá trị $g$ mà nhà sản xuất đã đặt, gần \const{g}, và hiện kết quả theo kilôgam. Kết quả chỉ là khối lượng khi cân nằm ngang trên Trái Đất và không có gì khác đẩy lên vật. Cân cũng phải đứng yên hoặc chuyển động với vận tốc không đổi. @fig:wgt-mis-mass vẽ cùng một người \qty{60}{kg} trên cùng một cái cân ở bốn nơi. Trên Mặt Trăng, cân hiện $\qty{60}{kg} \times \qty{1.62}{m/s^2} / \const{g} = \qty{9.9}{kg}$. Trong thang máy nhanh dần hướng lên với \qty{1.2}{m/s^2}, cân hiện \qty{67.3}{kg}, và trong thang máy đang rơi, cân hiện số không. Ở cả bốn nơi, khối lượng đều là \qty{60}{kg}, @mis:snd-mass-weight. Cân hai đĩa so sánh trọng lượng của vật với trọng lượng của các quả cân đã biết khối lượng. Cả hai đĩa chịu cùng một $g$, nên cân hai đĩa cho cùng kết quả trên Mặt Trăng và trên Trái Đất. Trên trạm vũ trụ, nơi cân chỉ số không, các nhà du hành đo khối lượng bằng định luật 2. Các lò xo kéo họ với lực đã biết, và gia tốc của họ cho khối lượng, @sec:snd-mass.
 :::
 
 ::: figure fig:wgt-mis-mass {fig=s14-09-mis-mass width=0.9}

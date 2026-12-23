@@ -8,7 +8,7 @@ A person walks, and the back foot pushes on the ground. (a) The dashed circle ma
 
 Stand still, then take a step forward. Your body was at rest and now it moves, so a forward force acted on it (@law:snd-second-law). Where did this force come from? Your feet pushed back on the ground, but a push of your feet on the ground does not act on you. The answer is in @fig:trd-opening: while your foot pushes the ground back, the ground pushes your foot forward. The forward push of the ground is the force that moves you.
 
-The first law of Chapter 6 and the second law of Chapter 7 are about one body and the forces on it. But every force is a push or a pull of one body on another, and the second body always pushes or pulls back. How are the two forces of such a pair related? Newton's third law gives the answer. With it comes a tool for every later chapter: the free-body diagram. It shows one body and all the forces on it. The chapter ends with a lab in which two spring scales pull on each other.
+The first law of Chapter 6 and the second law of Chapter 7 are about one body and the forces on it. But every force is a push or a pull of one body on another, and the second body always pushes or pulls back. How are the two forces of such a pair related? Newton's third law gives the answer. With it comes a tool for every later chapter: the free-body diagram, which shows one body and all the forces on it. The chapter ends with a lab in which two spring scales pull on each other.
 
 ::: note {for=teachers}
 Goal: a force is one half of an interaction between two bodies. Ideas that learners bring: the larger, faster or more active body pushes harder. In the Force Concept Inventory, many students answer that a heavy truck exerts a larger force on a small car in a crash [@hestenes1992]. Many also take the weight of a book and the push of the table for a pair of the third law. How to help: name every force "of A on B", with two bodies, from the first lesson. Then a pair of the third law is easy to find: it is the same two names in the other order. Ask for the Predict before @sec:trd-third-law, and keep the answers of the class on the board.
@@ -39,7 +39,7 @@ This chapter uses the net force and the equilibrium of Chapter 6, and the second
 
 ## Predict
 
-A truck drives along a road at high speed, and a fly hangs in the air in front of it, @fig:trd-predict. The fly hits the windscreen. During the hit, the truck pushes on the fly and the fly pushes on the truck. Which push is larger: the push of the truck on the fly, or the push of the fly on the truck? Or are they the same? Write your answer and one reason for it. @sec:trd-third-law gives the answer.
+A truck drives along a road at high speed, and a fly hangs in the air in front of it, @fig:trd-predict. When the fly hits the windscreen, the truck pushes on the fly and the fly pushes on the truck. Which push is larger: the push of the truck on the fly, or the push of the fly on the truck? Or are they the same? Write your answer and one reason for it. @sec:trd-third-law gives the answer.
 
 ::: figure fig:trd-predict {fig=s14-08-predict width=0.9}
 A truck drives toward a fly that hangs in the air. Not to scale. During the hit, which force is larger: the force of the truck on the fly, or the force of the fly on the truck?

@@ -1,7 +1,7 @@
 ---
 title: Chuyển động trong hai chiều
 source: content/S14-motion-and-newtons-laws/05-two-dimensions/index.md
-source_hash: "8088893d"
+source_hash: "b4130e02"
 translator: agent
 reviewed_by: ""
 ---
@@ -10,12 +10,12 @@ reviewed_by: ""
 Một quả bóng lăn khỏi một cái bàn cao \qty{0.80}{m} với \qty{1.5}{m/s} (tình huống giả định, vẽ theo tỉ lệ). Quả bóng được vẽ sau mỗi \qty{0.1}{s}, và mũi tên rỗng là vận tốc của nó ở mép bàn. Dấu chấm hỏi là khoảng cách từ điểm nằm ngay dưới mép bàn tới vết chạm sàn.
 :::
 
-Một quả bóng lăn dọc một cái bàn với \qty{1.5}{m/s} và rời mép bàn, @fig:tdm-opening. Cái bàn cao \qty{0.80}{m}. Trong mỗi \qty{0.1}{s}, quả bóng đi được cùng một quãng đường theo phương ngang, nhưng đi xuống một quãng dài hơn trong khoảng trước đó, như trong lần rơi của Chương 4. Vì vậy đường đi của nó là một đường cong.
+Một quả bóng lăn dọc một cái bàn với \qty{1.5}{m/s} và rời mép bàn, @fig:tdm-opening. Cái bàn cao \qty{0.80}{m}. Trong mỗi \qty{0.1}{s}, quả bóng đi được cùng một quãng đường theo phương ngang. Theo phương thẳng đứng, mỗi bước nó đi xuống xa hơn bước trước, như trong lần rơi của Chương 4. Vì vậy đường đi của nó là một đường cong.
 
 Câu hỏi của chương này là: quả bóng chạm sàn ở đâu? Để trả lời, bạn cần các vectơ, những đại lượng có một hướng cũng như một độ lớn. Chương này cộng các vectơ bằng hình vẽ theo tỉ lệ, và tách một vectơ thành hai thành phần vuông góc với nhau. Chương dùng vectơ cho một chiếc thuyền trên một dòng sông và một chiếc máy bay trong gió. Sau đó chương chỉ ra rằng chuyển động theo phương ngang và chuyển động theo phương thẳng đứng không làm thay đổi nhau. Cuối chương, bạn kiểm tra dự đoán bằng một viên bi, một cái máng và một chiếc điện thoại.
 
 ::: note {for=teachers}
-Mục tiêu: hai chuyển động vuông góc không làm thay đổi nhau. Chương này không dùng lượng giác: một hướng có được từ một hình vẽ theo tỉ lệ hoặc từ một tỉ số như "sang ngang 3 ứng với lên 4". Những ý mà học sinh mang tới: một quả bóng bị đẩy khỏi bàn rơi chậm hơn một quả bóng được thả, và một "đà" (impetus) giữ một quả bóng trên một đường cong sau khi nó rời một ống cong [@mccloskey1980]. Cách giúp: buông hai quả bóng cùng lúc, một quả được thả và một quả bị đẩy sang ngang, và yêu cầu lớp học lắng nghe xem có một tiếng hay hai tiếng. Hãy vẽ mỗi chuyển động trên trục riêng của nó trước.
+Mục tiêu: hai chuyển động vuông góc không làm thay đổi nhau. Chương này không dùng lượng giác: một hướng có được từ một hình vẽ theo tỉ lệ hoặc từ một tỉ số như "sang ngang 3 ứng với lên 4". Những ý mà học sinh mang tới: một quả bóng bị đẩy khỏi bàn rơi chậm hơn quả bóng được thả. Học sinh cũng nghĩ rằng một "đà" (impetus) giữ quả bóng trên đường cong sau khi nó rời một ống cong [@mccloskey1980]. Cách giúp: buông hai quả bóng cùng lúc, một quả được thả và một quả bị đẩy sang ngang, và yêu cầu lớp học lắng nghe xem có một tiếng hay hai tiếng. Hãy vẽ mỗi chuyển động trên trục riêng của nó trước.
 :::
 
 ## Mục tiêu
