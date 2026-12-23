@@ -1,0 +1,7 @@
+# The labels of figs/S14/s14-11-lab-track.py in Vietnamese.
+'$0.70\,\mathrm{m}$': '$0{,}70\,\mathrm{m}$'
+'one case': 'một cốc'
+'four cases': 'bốn cốc'
+'$\text{slope }{-1.01}\,\mathrm{m/s}$': '$\text{độ dốc }{-1{,}01}\,\mathrm{m/s}$'
+'$\text{slope }{-1.96}\,\mathrm{m/s}$': '$\text{độ dốc }{-1{,}96}\,\mathrm{m/s}$'
+'A graph of the height y in metres, from 0 to 1.6, against the time t in seconds, from 0 to 1.6. Two rows of dots start at 1.5 m at time zero, curve down and then fall along straight lines. The row marked four cases reaches the floor near 0.85 s, the row marked one case near 1.5 s. A dashed level line at 0.70 m is marked 0.70 m. Each row has a solid straight line through its points below the dashed line, drawn back to time zero; the lines are marked slope minus 1.96 m/s and slope minus 1.01 m/s. Near the start the dots lie below the lines.': 'Đồ thị độ cao y tính bằng mét, từ 0 đến 1,6, theo thời gian t tính bằng giây, từ 0 đến 1,6. Hai dãy chấm bắt đầu ở 1,5 m tại thời điểm không, cong xuống rồi rơi theo các đường thẳng. Dãy ghi bốn cốc chạm sàn gần 0,85 s, dãy ghi một cốc gần 1,5 s. Một đường nằm ngang nét đứt ở 0,70 m ghi 0,70 m. Mỗi dãy có một đường thẳng liền đi qua các điểm của nó nằm dưới đường nét đứt, kéo dài về thời điểm không; các đường ghi độ dốc âm 1,96 m/s và độ dốc âm 1,01 m/s. Gần lúc bắt đầu, các chấm nằm dưới các đường thẳng.'

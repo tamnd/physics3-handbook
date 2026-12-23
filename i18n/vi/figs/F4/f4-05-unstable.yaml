@@ -1,0 +1,6 @@
+# The labels of figs/F4/f4-05-unstable.py in Vietnamese.
+'(a)~the stick': '(a)~cây gậy'
+'(b)~the poles $\pm 2$': '(b)~các cực $\pm 2$'
+'$\theta\;(\mathrm{mrad})$': '$\theta\;(\mathrm{mrad})$'
+'(c)~the tilt from $1\,\mathrm{mrad}$': '(c)~độ nghiêng từ $1\,\mathrm{mrad}$'
+'(a) A sketch of a thin stick standing on a pivot with a ball on top, tilted a little from the vertical by the angle theta. (b) A plane with the axes Re s and Im s, two crosses on the real axis at minus 2 and plus 2, the left half shaded. (c) A graph of the tilt in milliradians against time from 0 to about 2.6 seconds: a coloured curve that stays near 1 for a second and then shoots up to a dot at 100.': '(a) Hình vẽ một cây gậy mảnh dựng trên một chốt với một quả cầu ở đầu, nghiêng khỏi phương thẳng đứng một chút một góc theta. (b) Mặt phẳng với các trục Re s và Im s, hai dấu chéo trên trục thực tại âm 2 và cộng 2, nửa bên trái được tô. (c) Đồ thị độ nghiêng theo miliradian theo thời gian từ 0 tới khoảng 2,6 giây: một đường màu ở gần 1 trong một giây rồi vọt lên tới một chấm ở 100.'

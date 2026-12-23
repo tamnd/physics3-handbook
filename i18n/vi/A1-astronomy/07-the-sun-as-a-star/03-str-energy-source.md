@@ -1,12 +1,12 @@
 ---
 title: Điều gì có thể nuôi Mặt Trời?
 source: content/A1-astronomy/07-the-sun-as-a-star/03-str-energy-source.md
-source_hash: 50070aa6
+source_hash: 88885586
 translator: agent:m1ch08
 reviewed_by: ""
 ---
 
-Mặt Trời phát ra $\qty{3.83e26}{W}$, và đã phát như thế từ rất lâu. Lâu đến đâu, và cái gì nuôi nó? Vào thế kỉ mười chín, câu hỏi này đẩy các nhà vật lí vào thế đối đầu với các nhà địa chất và sinh học. Vật lí khi ấy chỉ biết hai nguồn nhiệt là hóa học và hấp dẫn. Nhưng không nguồn nào giữ cho Mặt Trời sáng được lâu như đá và hóa thạch dường như đòi hỏi. Để giải quyết, trước hết ta xác định tuổi Trái Đất, rồi thử hai nguồn cũ, sau đó đi theo lối ra đã mở vào năm 1920.
+Mặt Trời phát ra $\qty{3.83e26}{W}$, và đã phát như thế từ rất lâu, nên phải có gì đó nuôi nó. Vào thế kỉ mười chín, tuổi của Mặt Trời đẩy các nhà vật lí vào thế đối đầu với các nhà địa chất và sinh học. Vật lí khi ấy chỉ biết hai nguồn nhiệt là hóa học và hấp dẫn. Nhưng không nguồn nào giữ cho Mặt Trời sáng được lâu như đá và hóa thạch dường như đòi hỏi. Để giải quyết, trước hết ta xác định tuổi Trái Đất, rồi thử hai nguồn cũ, sau đó đi theo lối ra đã mở vào năm 1920.
 
 ## Trái Đất bao nhiêu tuổi?
 
@@ -20,7 +20,7 @@ $$ \frac{y - y_0}{x - x_0} = \frac{e^{\lambda_5 t} - 1}{k \left( e^{\lambda_8 t}
 Vế phải chỉ phụ thuộc vào $t$. Vậy những vật thể hình thành cùng lúc từ cùng một loại chì sẽ nằm trên một đường thẳng qua $(x_0, y_0)$, dù chúng chứa bao nhiêu urani. Hệ số góc của đường thẳng cho biết tuổi của chúng.
 :::
 
-Năm 1956, Clair Patterson đo chì trong ba thiên thạch đá và hai thiên thạch sắt [@patterson1956]. Thiên thạch sắt hầu như không có urani, nên chì trong đó gần với chì lúc ban đầu. Năm điểm nằm trên cùng một đường thẳng, @fig:str-isochron, có hệ số góc 0,603. Với các chu kì bán rã ngày nay và $k = 137.88$, @eq:str-isochron cho $t = \qty{4.51e9}{yr}$. Dùng các chu kì bán rã thời đó, Patterson đưa ra $\qty{4.55e9}{yr} \pm \qty{0.07e9}{yr}$. Ông còn chỉ ra rằng chì ở đáy đại dương, vốn là hỗn hợp chì của cả Trái Đất, cũng nằm trên đường thẳng ấy. Vậy Trái Đất và các thiên thạch đã hình thành cùng nhau.
+Năm 1956, Clair Patterson đo chì trong ba thiên thạch đá và hai thiên thạch sắt [@patterson1956]. Thiên thạch sắt hầu như không có urani, nên chì trong đó gần với chì lúc ban đầu. Năm điểm nằm trên cùng một đường thẳng có hệ số góc 0,603, @fig:str-isochron. Với các chu kì bán rã ngày nay và $k = 137{,}88$, @eq:str-isochron cho $t = \qty{4.51e9}{yr}$, còn Patterson, dùng các chu kì bán rã thời đó, đưa ra $\qty{4.55e9}{yr} \pm \qty{0.07e9}{yr}$. Ông còn chỉ ra rằng chì ở đáy đại dương, vốn là hỗn hợp chì của cả Trái Đất, cũng nằm trên đường thẳng ấy. Vậy Trái Đất và các thiên thạch đã hình thành cùng nhau.
 
 ::: figure fig:str-isochron {fig=a1-07-isochron width=0.8}
 Đường đẳng thời chì của Patterson [@patterson1956]. Tỉ số chì-207 trên chì-204 theo tỉ số chì-206 trên chì-204, trong ba thiên thạch đá (Nuevo Laredo, Forest City và Modoc) và hai thiên thạch sắt (Henbury và Canyon Diablo). Đường liền là đường khớp với năm điểm, hệ số góc 0,603. Các đường nét đứt đi qua chì của thiên thạch sắt, với hệ số góc theo @eq:str-isochron ứng với tuổi 3,0 và 6,0 tỉ năm.
@@ -76,9 +76,9 @@ Mặt Trời thật đặc ở tâm hơn ở mép nhiều, nên khí đã rơi x
 
 Năm 1862, William Thomson, về sau là Lord Kelvin, đi sâu vào sự co lại. Ông viết rằng có vẻ "nhìn chung rất có thể Mặt Trời chưa chiếu sáng Trái Đất đến 100 000 000 năm, và gần như chắc chắn là chưa đến 500 000 000 năm" [@thomson1862sun]. Cùng năm đó, ông tìm tuổi Trái Đất từ sự nguội đi của nó. Nhiệt thoát ra qua lớp vỏ, cùng với việc nhiệt độ tăng theo độ sâu trong hầm mỏ, cho tuổi từ 20 đến 400 triệu năm. Về sau ông thu hẹp lại còn 20 đến 40 triệu năm [@england2007].
 
-Các nhà địa chất và sinh học cần nhiều thời gian hơn thế. Năm 1859, trong lần xuất bản đầu tiên của *Nguồn gốc các loài*, Charles Darwin xem xét vùng Weald, một thung lũng ở miền nam nước Anh. Ông ước tính rằng sự bào mòn vùng này đã mất khoảng 300 triệu năm [@darwin1859]. Tiến hóa bằng chọn lọc tự nhiên cần thời gian dài, mà vật lí của Kelvin dường như không cho phép. Các con số của Kelvin dựa trên vật lí trông có vẻ vững chắc, nên phần lớn các nhà vật lí đứng về phía ông.
+Các nhà địa chất và sinh học cần nhiều thời gian hơn thế. Năm 1859, trong lần xuất bản đầu tiên của *Nguồn gốc các loài*, Charles Darwin xem xét vùng Weald, một thung lũng ở miền nam nước Anh. Ông ước tính rằng sự bào mòn vùng này đã mất khoảng 300 triệu năm [@darwin1859]. Tiến hóa bằng chọn lọc tự nhiên cần thời gian dài như thế, nhưng vật lí của Kelvin dường như không cho phép. Các con số của Kelvin dựa trên vật lí trông có vẻ vững chắc, nên phần lớn các nhà vật lí đứng về phía ông.
 
-Nhưng vật lí của ông có hai chỗ hổng. Năm 1895, kĩ sư John Perry chỉ ra rằng bên trong Trái Đất có thể dẫn nhiệt tốt hơn lớp vỏ, chẳng hạn nhờ dòng chảy chậm. Khi đó sự nguội đi kéo dài hơn nhiều, tới hàng tỉ năm [@england2007]. Năm 1896, Henri Becquerel phát hiện ra phóng xạ, và năm 1903, Pierre Curie cùng Albert Laborde thấy rằng rađi tỏa nhiệt không ngừng [@kragh2016]. Đá phóng xạ làm nóng Trái Đất từ bên trong, đồng thời cũng cho biết tuổi của nó. Năm 1913, từ sự phân rã của urani, Arthur Holmes đưa ra tuổi 1,6 tỉ năm [@dalrymple2001]. Các con số tuổi cứ thế tăng dần cho tới kết quả của Patterson, @fig:str-age-history.
+Nhưng vật lí của ông có hai chỗ hổng. Năm 1895, kĩ sư John Perry chỉ ra rằng bên trong Trái Đất có thể dẫn nhiệt tốt hơn lớp vỏ, chẳng hạn nhờ dòng chảy chậm. Khi đó sự nguội đi kéo dài hơn nhiều, tới hàng tỉ năm [@england2007]. Năm 1896, Henri Becquerel phát hiện ra phóng xạ, và năm 1903, Pierre Curie cùng Albert Laborde thấy rằng rađi tỏa nhiệt không ngừng [@kragh2016]. Đá phóng xạ làm nóng Trái Đất từ bên trong, đồng thời cũng cho biết tuổi của nó. Năm 1913, từ sự phân rã của urani, Arthur Holmes đưa ra tuổi 1,6 tỉ năm [@dalrymple2001], và các con số tuổi cứ thế tăng dần cho tới kết quả của Patterson, @fig:str-age-history.
 
 ::: figure fig:str-age-history {fig=a1-07-age-history width=1}
 Các ước tính tuổi Trái Đất và thời gian Mặt Trời đã sáng, theo năm đưa ra ước tính, trên thang lôgarit của thời gian. Thời gian của Darwin cho vùng Weald (1859) [@darwin1859]. Các tuổi của Kelvin cho Mặt Trời và cho Trái Đất nguội dần (1862), cùng khoảng giá trị về sau của ông (1897) [@thomson1862sun; @england2007]. Holmes (1913) [@dalrymple2001]; Patterson (1956) [@patterson1956]; những hạt cổ nhất của Hệ Mặt Trời (2012) [@connelly2012]. Các thanh cho thấy khoảng giá trị mà tác giả đưa ra.

@@ -67,6 +67,21 @@ entries:
     home: S14
     source: GDPT 2018
     note: the weight split into a part along a slope and a part across it; S14 calls the weight trọng lượng
+  - en: drag factor
+    vi: thừa số cản
+    home: S14
+    source: translation of the English term
+    note: the factor b in F_D = b v^2, in kg/m; not hệ số cản, which is the drag coefficient C_D of M1
+  - en: quadratic drag
+    vi: lực cản bậc hai
+    home: S14
+    source: translation of the English term
+    note: drag that grows as the square of the speed
+  - en: linear drag
+    vi: lực cản tuyến tính
+    home: S14
+    source: translation of the English term
+    note: drag that grows in proportion to the speed
   - en: elastic limit
     vi: giới hạn đàn hồi
     home: S14
@@ -3858,6 +3873,39 @@ entries:
     vi: vật lí thống kê
     home: T1
     source: university textbooks
+  # T1, chapter 5
+  - en: thermal conduction
+    vi: sự dẫn nhiệt
+    home: T1
+    source: GDPT 2018
+    note: T1 Chapter 5 says độ dẫn nhiệt for the thermal conductivity, as B1 Chapter 6 does
+  - en: heat flow rate
+    vi: dòng nhiệt
+    home: T1
+    source: university textbooks
+    note: the heat that crosses a surface per unit of time, in watts; the flow per unit area is mật độ dòng nhiệt
+  - en: convection
+    vi: đối lưu
+    home: T1
+    source: GDPT 2018
+    note: natural convection is đối lưu tự nhiên, forced convection đối lưu cưỡng bức
+  - en: heat transfer coefficient
+    vi: hệ số truyền nhiệt
+    home: T1
+    source: university textbooks
+  - en: contact temperature
+    vi: nhiệt độ tiếp xúc
+    home: T1
+    source: translation of the English term
+  - en: thermal effusivity
+    vi: hệ số thâm nhập nhiệt
+    home: T1
+    source: translation of the English term
+    note: the root of the conductivity times the heat capacity of a unit volume
+  - en: thermal bridge
+    vi: cầu nhiệt
+    home: T1
+    source: university textbooks
   # F3, chapter 5
   - en: scalar field
     vi: trường vô hướng
@@ -3922,7 +3970,7 @@ entries:
     home: F3
     source: university textbooks
   - en: thermal conductivity
-    vi: hệ số dẫn nhiệt
+    vi: độ dẫn nhiệt
     home: F3
     source: GDPT 2018
   - en: thermal resistance
@@ -4521,6 +4569,21 @@ entries:
     home: F2
     source: translation of the English term
     note: R_B = sqrt(chi^2/(n - 1)), the scatter of results compared with their stated uncertainties; tỉ số as for other ratios
+  - en: linearized law
+    vi: định luật tuyến tính hóa
+    home: F2
+    source: translation of the English term
+    note: a law rewritten so that two measured quantities lie on a straight line
+  - en: weighted least-squares fit
+    vi: phép khớp bình phương tối thiểu có trọng số
+    home: F2
+    source: university textbooks
+    note: the line that minimizes chi^2 = sum w_i d_i^2 with w_i = 1/u^2(y_i); khớp as for curve fitting
+  - en: covariance of the fit parameters
+    vi: hiệp phương sai của các tham số khớp
+    home: F2
+    source: translation of the English term
+    note: u(A, B) = -x_w/S_xx for a straight line
   # F3, chapter 12
   - en: "Newton's law of cooling"
     vi: định luật làm nguội Newton
@@ -4750,6 +4813,102 @@ entries:
     source: university textbooks
   - en: achromat
     vi: thấu kính tiêu sắc
+    home: E3
+    source: university textbooks
+  - en: magnifier
+    vi: kính lúp
+    home: E3
+    source: university textbooks
+  - en: microscope
+    vi: kính hiển vi
+    home: E3
+    source: university textbooks
+  - en: telescope
+    vi: kính thiên văn
+    home: E3
+    source: university textbooks
+  - en: myopia
+    vi: cận thị
+    home: E3
+    source: university textbooks
+  - en: hyperopia
+    vi: viễn thị
+    home: E3
+    source: university textbooks
+  - en: presbyopia
+    vi: lão thị
+    home: E3
+    source: university textbooks
+  - en: far point
+    vi: điểm cực viễn
+    home: E3
+    source: university textbooks
+  - en: retina
+    vi: màng lưới
+    home: E3
+    source: university textbooks
+  - en: cornea
+    vi: giác mạc
+    home: E3
+    source: university textbooks
+  - en: crystalline lens
+    vi: thể thủy tinh
+    home: E3
+    source: university textbooks
+  - en: iris
+    vi: mống mắt
+    home: E3
+    source: university textbooks
+  - en: ciliary muscle
+    vi: cơ mi
+    home: E3
+    source: university textbooks
+  - en: astigmatism
+    vi: loạn thị
+    home: E3
+    source: university textbooks
+  - en: tube length
+    vi: độ dài quang học
+    home: E3
+    source: university textbooks
+  - en: field stop
+    vi: lỗ chắn trường
+    home: E3
+    source: university textbooks
+  - en: apparent field
+    vi: thị trường biểu kiến
+    home: E3
+    source: university textbooks
+  - en: amplitude of accommodation
+    vi: biên độ điều tiết
+    home: E3
+    source: university textbooks
+  - en: reduced eye
+    vi: mắt rút gọn
+    home: E3
+    source: university textbooks
+  - en: normal adjustment
+    vi: ngắm chừng ở vô cực
+    home: E3
+    source: university textbooks
+  - en: afocal system
+    vi: hệ vô tiêu
+    home: E3
+    source: university textbooks
+  - en: fovea
+    vi: điểm vàng
+    home: E3
+    source: university textbooks
+  - en: optic nerve
+    vi: dây thần kinh thị giác
+    home: E3
+    source: university textbooks
+  - en: contact lens
+    vi: kính áp tròng
+    home: E3
+    source: university textbooks
+  - en: binoculars
+    vi: ống nhòm
     home: E3
     source: university textbooks
   - en: accommodation
@@ -5101,3 +5260,28 @@ entries:
     home: F4
     source: university textbooks
     note: a smooth function that is zero outside a bounded interval
+  - en: transfer function
+    vi: hàm truyền
+    home: F4
+    source: university textbooks
+    note: the ratio Y(s)/X(s) of the Laplace transforms of the output and the input of a linear system at rest
+  - en: pole of a response
+    vi: cực của đáp ứng
+    home: F4
+    source: translation of the English term
+    note: a root of the denominator of a transfer function; each pole gives a mode e^{pt} of the response
+  - en: step response
+    vi: đáp ứng bậc thang
+    home: F4
+    source: university textbooks
+    note: the answer of a linear system at rest to an input that switches on at t = 0 and stays on
+  - en: critical resistance
+    vi: điện trở tới hạn
+    home: F4
+    source: university textbooks
+    note: the resistance 2 sqrt(L/C) at which the two poles of a series RLC circuit meet on the real axis
+  - en: root locus
+    vi: quỹ đạo nghiệm số
+    home: F4
+    source: control engineering textbooks
+    note: the path of the poles in the s plane as one parameter of the system changes

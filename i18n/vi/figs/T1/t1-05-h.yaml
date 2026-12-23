@@ -1,0 +1,7 @@
+# The labels of figs/T1/t1-05-h.py in Vietnamese.
+'A chart of five bars on a logarithmic scale from 1 to 100000 watts per square metre and kelvin. Natural convection in a gas runs from 2 to 25, forced convection in a gas from 25 to 250, natural convection in a liquid from 50 to 1000, forced convection in a liquid from 100 to 20000, and boiling and condensing from 2500 to 100000.': 'Biểu đồ năm thanh trên thang lôgarit từ 1 đến 100000 oát trên mét vuông và kelvin. Đối lưu tự nhiên trong chất khí từ 2 đến 25, đối lưu cưỡng bức trong chất khí từ 25 đến 250, đối lưu tự nhiên trong chất lỏng từ 50 đến 1000, đối lưu cưỡng bức trong chất lỏng từ 100 đến 20000, sôi và ngưng tụ từ 2500 đến 100000.'
+'boiling, condensing': 'sôi, ngưng tụ'
+'gas, forced': 'khí, cưỡng bức'
+'gas, natural': 'khí, tự nhiên'
+'liquid, forced': 'lỏng, cưỡng bức'
+'liquid, natural': 'lỏng, tự nhiên'

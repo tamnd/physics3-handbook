@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-05-lab-setup.py in Vietnamese.
+'pin': 'chân'
+'GND': 'GND'
+'A circuit diagram. A terminal marked pin on the left feeds a resistor R and a coil L along the top wire to a junction. From the junction a capacitor C goes down to the bottom wire. Further right, two resistors of 100 kilo-ohm in series go from the top wire down to the bottom wire, and the point between them leads to a terminal marked A0. The bottom wire ends on the left at a terminal marked GND.': 'Sơ đồ mạch. Một đầu nối ghi chân ở bên trái cấp cho điện trở R và cuộn cảm L dọc dây trên tới một điểm nút. Từ điểm nút, tụ điện C đi xuống dây dưới. Xa hơn về bên phải, hai điện trở 100 kilô ôm mắc nối tiếp đi từ dây trên xuống dây dưới, và điểm giữa chúng dẫn tới một đầu nối ghi A0. Dây dưới kết thúc ở bên trái tại một đầu nối ghi GND.'

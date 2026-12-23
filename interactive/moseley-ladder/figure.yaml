@@ -1,0 +1,80 @@
+# Q1, chapter 5, fig:xry-moseley-ladder. The reader steps through the 21 elements of Moseley's K table
+# (data/Q1/moseley1914), from aluminium, 13, to silver, 47. The strip shows the alpha and beta lines of the element,
+# and the point of the element joins the plot of sqrt(nu) against Z, on the least-squares line of all 21 points.
+# Q_K = sqrt(nu/(3/4 nu_R)) of eq:xry-qk is computed from the wavelength with today's nu_R; it differs from the Q_K
+# that Moseley printed by 0.02 or less, except for molybdenum (41.05 against 41.2). Q_K stays near Z - 1 and drifts
+# above it for the shortest wavelengths, as law:xry-moseley says.
+inputs:
+  - key: n
+    label:
+      en: "Element, in the order of Moseley's K table"
+      vi: "Nguyên tố, theo thứ tự trong bảng K của Moseley"
+    min: 1
+    max: 21
+    step: 1
+    start: 1
+readout:
+  - key: Z
+    label:
+      en: "Atomic number, <var>Z</var>"
+      vi: "Số hiệu nguyên tử, <var>Z</var>"
+    unit: ""
+    digits: 0
+  - key: lam
+    label: "<var>λ</var><sub>Kα</sub>"
+    unit: "pm"
+    digits: 1
+  - key: sq
+    label: "√<var>ν</var>"
+    unit: "10<sup>8</sup> Hz<sup>1/2</sup>"
+    digits: 3
+  - key: Q
+    label:
+      en: "<var>Q</var><sub>K</sub> from the wavelength"
+      vi: "<var>Q</var><sub>K</sub> tính từ bước sóng"
+    unit: ""
+    digits: 2
+say:
+  first:
+    en: "{el}, Z = {Z}, is the first element of Moseley's K table. Its Q is {Q}, close to Z − 1 = {zm}."
+    vi: "{el}, Z = {Z}, là nguyên tố đầu tiên trong bảng K của Moseley. Số Q bằng {Q}, gần với Z − 1 = {zm}."
+  step:
+    en: "The point of {el} lies one step further along the line. Q is {Q}, close to Z − 1 = {zm}."
+    vi: "Điểm của {el} nằm thêm một bậc dọc theo đường thẳng. Q bằng {Q}, gần với Z − 1 = {zm}."
+  skipone:
+    en: "Moseley measured no element with Z = {za}, so the plot skips one place to {el}. Its point is still on the line."
+    vi: "Moseley không đo nguyên tố nào có Z = {za}, nên đồ thị bỏ qua một chỗ để tới {el}. Điểm này vẫn nằm trên đường thẳng."
+  skip:
+    en: "Moseley measured no element from Z = {za} to {zb}, so the plot skips to {el}. Its point is still on the line."
+    vi: "Moseley không đo nguyên tố nào từ Z = {za} đến {zb}, nên đồ thị nhảy tới {el}. Điểm này vẫn nằm trên đường thẳng."
+  missing:
+    en: "No element with Z = 43 was known in 1914. Moseley left the place empty, and {el} at 44 falls on the line."
+    vi: "Năm 1914 chưa biết nguyên tố nào có Z = 43. Moseley để trống chỗ này, và {el} ở 44 nằm trên đường thẳng."
+  order:
+    en: "Nickel has a smaller atomic weight than cobalt, but its line puts it at 28, after cobalt."
+    vi: "Niken có khối lượng nguyên tử nhỏ hơn coban, nhưng vạch K của niken đặt nó ở 28, sau coban."
+  drift:
+    en: "Q is {Q} and Z − 1 is {zm}. For the shortest wavelengths Q drifts above Z − 1, as Moseley noted."
+    vi: "Q bằng {Q} còn Z − 1 bằng {zm}. Ở các bước sóng ngắn nhất, Q lệch dần lên trên Z − 1, như Moseley đã ghi nhận."
+checks:
+  # sqrt(nu) = sqrt(c/lambda) and Q = sqrt(nu/(0.75 nu_R)) of the K-alpha wavelengths of data/Q1/moseley1914,
+  # computed in Python with C and NU_R of figs/Q1/_q1_05.py; aluminium gives the 12.05 that the text quotes after
+  # eq:xry-qk
+  - in: {}
+    out: {Z: 13, lam: 836.4000000000001, sq: 5.986918407109847, Q: 12.052723399013018, say: first}
+  - in: {n: 2}
+    out: {Z: 14, lam: 714.2, sq: 6.478887345659633, Q: 13.043143701084425, say: step}
+  - in: {n: 3}
+    out: {Z: 17, lam: 475, sq: 7.944444705843859, Q: 15.993569326847272, say: skip}
+  - in: {n: 4}
+    out: {Z: 19, lam: 375.9, sq: 8.930467382631956, Q: 17.978607000714355, say: skipone}
+  - in: {n: 9}
+    out: {Z: 25, lam: 211.10000000000002, sq: 11.916980667646687, Q: 23.990985340297737, say: step}
+  - in: {n: 12}
+    out: {Z: 28, lam: 166.2, sq: 13.430582277506664, Q: 27.038132520102018, say: order}
+  - in: {n: 15}
+    out: {Z: 39, lam: 83.8, sq: 18.914215903542587, Q: 38.07765482888252, say: skip}
+  - in: {n: 19}
+    out: {Z: 44, lam: 63.800000000000004, sq: 21.677041652315893, Q: 43.639710678865434, say: missing}
+  - in: {n: 21}
+    out: {Z: 47, lam: 56.00000000000001, sq: 23.1374950027007, Q: 46.57986103208319, say: drift}

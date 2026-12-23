@@ -294,6 +294,73 @@ symbols:
     concept: specific-heat-capacity
     volume: T1/03-heat-and-work
     local: true
+  # T1 Thermal Physics, chapter 5
+  - latex: '\Phi'
+    macro: ""
+    meaning: heat flow rate
+    concept: thermal-conduction
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: 'q'
+    macro: ""
+    meaning: heat flux density, the heat flow rate per unit area
+    concept: thermal-conduction
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: 'k'
+    macro: ""
+    meaning: thermal conductivity
+    concept: thermal-conductivity
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: 'A'
+    macro: ""
+    meaning: area that the heat crosses
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'd'
+    macro: ""
+    meaning: thickness of a slab
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'R'
+    macro: ""
+    meaning: thermal resistance
+    concept: thermal-resistance
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'b'
+    macro: ""
+    meaning: thermal effusivity, the square root of k rho c
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: '\delta'
+    macro: ""
+    meaning: depth that the warmth has reached, or the thickness of a layer of still fluid
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'T_\mathrm{c}'
+    macro: ""
+    meaning: contact temperature
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'h'
+    macro: ""
+    meaning: heat transfer coefficient
+    concept: heat-transfer-coefficient
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: 'T_\mathrm{s}'
+    macro: ""
+    meaning: temperature of a surface
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
   # T1 Thermal Physics, chapter 4
   - latex: 'C'
     macro: ""
@@ -307,6 +374,18 @@ symbols:
     concept: specific-heat-capacity
     volume: T1/04-heat-capacity-and-latent-heat
     local: false
+  - latex: '\rho'
+    macro: ""
+    meaning: density
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
+  - latex: '\tau'
+    macro: ""
+    meaning: time constant of the cooling of a body
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: false
   - latex: 'C_\mathrm{m}'
     macro: ""
     meaning: molar heat capacity
@@ -318,6 +397,24 @@ symbols:
     meaning: final temperature of a mixture
     concept: calorimetry
     volume: T1/04-heat-capacity-and-latent-heat
+    local: true
+  - latex: 'T_\mathrm{f}'
+    macro: ""
+    meaning: temperature of a fluid away from a surface
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'T_\mathrm{a}'
+    macro: ""
+    meaning: temperature of the air around a body
+    concept: ""
+    volume: T1/05-heat-transfer
+    local: true
+  - latex: 'T_0'
+    macro: ""
+    meaning: temperature of a body at the start of its cooling
+    concept: ""
+    volume: T1/05-heat-transfer
     local: true
   - latex: 'C_\mathrm{cal}'
     macro: ""

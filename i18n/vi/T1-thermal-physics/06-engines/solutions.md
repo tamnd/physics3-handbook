@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/T1-thermal-physics/06-engines/solutions.md
-source_hash: "794d659d"
+source_hash: "b9ee8c67"
 translator: agent
 reviewed_by: ""
 ---
@@ -42,7 +42,7 @@ reviewed_by: ""
 1. $\eta_\mathrm{C} = 1 - 300/600 = 0{,}50$.
 2. $\eta_\mathrm{C} = 1 - 293{,}15/373{,}15 = 0{,}214$.
 3. Theo @eq:eng-carnot-ratio, $Q_\mathrm{c} = 1000 \times 300/500 = \qty{600}{J}$, nên $W_\mathrm{out} = \qty{400}{J}$.
-4. Nguồn nóng nóng hơn cho $1 - 300/510 = 0{,}412$. Nguồn lạnh lạnh hơn cho $1 - 290/500 = 0{,}420$. Nguồn lạnh lạnh hơn thắng, vì $T_\mathrm{c}$ được chia cho nhiệt độ lớn hơn.
+4. Nguồn nóng nóng hơn cho $1 - 300/510 = 0{,}412$. Nguồn lạnh lạnh hơn cho $1 - 290/500 = 0{,}420$. Nguồn lạnh lạnh hơn thắng. Cả hai thay đổi đều tác động lên tỉ số $T_\mathrm{c}/T_\mathrm{h}$, và \qty{10}{K} là một phần lớn hơn của \qty{300}{K} so với của \qty{500}{K}.
 :::
 
 ::: answer chk:eng-real

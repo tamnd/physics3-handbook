@@ -1,0 +1,98 @@
+# F1, chapter 3, fig:dim-columns. The columns of the exponents of L, M and T of ten quantities of mechanics, as
+# figs/F1/f1-03-columns.py. The reader picks two quantities by their place in the figure, 0 to 9 from the top left,
+# and multiplies or divides them. A product adds the columns and a quotient subtracts them (sec Products add the
+# columns). At the start values, a force times a length, the result is the column (2, 1, -2) of an energy.
+inputs:
+  - key: a
+    label:
+      en: "First quantity, its place 0 to 9 from the top left"
+      vi: "Đại lượng thứ nhất, vị trí 0 đến 9 từ góc trên bên trái"
+    min: 0
+    max: 9
+    step: 1
+    start: 7
+  - key: b
+    label:
+      en: "Second quantity, its place 0 to 9 from the top left"
+      vi: "Đại lượng thứ hai, vị trí 0 đến 9 từ góc trên bên trái"
+    min: 0
+    max: 9
+    step: 1
+    start: 0
+  - key: op
+    label:
+      en: "Divide (0) or multiply (1)"
+      vi: "Chia (0) hay nhân (1)"
+    min: 0
+    max: 1
+    step: 1
+    start: 1
+readout:
+  - key: rl
+    label:
+      en: "exponent of L in the result"
+      vi: "số mũ của L trong kết quả"
+    unit: ""
+    digits: 0
+  - key: rm
+    label:
+      en: "exponent of M in the result"
+      vi: "số mũ của M trong kết quả"
+    unit: ""
+    digits: 0
+  - key: rt
+    label:
+      en: "exponent of T in the result"
+      vi: "số mũ của T trong kết quả"
+    unit: ""
+    digits: 0
+say:
+  length:
+    en: "The result has the column of a length."
+    vi: "Kết quả có cột của một độ dài."
+  volume:
+    en: "The result has the column of a volume."
+    vi: "Kết quả có cột của một thể tích."
+  mass:
+    en: "The result has the column of a mass."
+    vi: "Kết quả có cột của một khối lượng."
+  time:
+    en: "The result has the column of a time."
+    vi: "Kết quả có cột của một thời gian."
+  frequency:
+    en: "The result has the column of a frequency."
+    vi: "Kết quả có cột của một tần số."
+  speed:
+    en: "The result has the column of a speed."
+    vi: "Kết quả có cột của một tốc độ."
+  acceleration:
+    en: "The result has the column of an acceleration."
+    vi: "Kết quả có cột của một gia tốc."
+  force:
+    en: "The result has the column of a force."
+    vi: "Kết quả có cột của một lực."
+  energy:
+    en: "The result has the column of an energy."
+    vi: "Kết quả có cột của một năng lượng."
+  power:
+    en: "The result has the column of a power."
+    vi: "Kết quả có cột của một công suất."
+  none:
+    en: "The columns cancel, so the result is a pure number."
+    vi: "Các cột triệt tiêu nhau, nên kết quả là một số thuần."
+  other:
+    en: "The result is not one of the ten columns of the figure."
+    vi: "Kết quả không phải là một trong mười cột của hình."
+checks:
+  # The start values: a force times a length is an energy, (1, 1, -2) + (1, 0, 0) = (2, 1, -2)
+  - in: {}
+    out: {rl: 2, rm: 1, rt: -2, say: energy}
+  # An energy divided by a time is a power, (2, 1, -2) - (0, 0, 1) = (2, 1, -3)
+  - in: {a: 8, b: 3, op: 0}
+    out: {rl: 2, rm: 1, rt: -3, say: power}
+  # A speed divided by a speed is a pure number
+  - in: {a: 5, b: 5, op: 0}
+    out: {rl: 0, rm: 0, rt: 0, say: none}
+  # A mass times a speed, a momentum, is not one of the ten
+  - in: {a: 2, b: 5, op: 1}
+    out: {rl: 1, rm: 1, rt: -1, say: other}

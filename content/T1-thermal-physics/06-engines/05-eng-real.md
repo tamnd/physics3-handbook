@@ -48,7 +48,7 @@ Find the Curzon-Ahlborn efficiency of the station of @ex:eng-steam-limit, with s
 
 *Solve.* By @eq:eng-ca, $\eta_\mathrm{CA} = 1 - \sqrt{290/820} = 1 - \sqrt{0.354} = 1 - 0.595 = 0.405$.
 
-*Check.* The Carnot limit was 0.646. The coal stations of the United States reach 0.34 [@eia2025], a little below $\eta_\mathrm{CA}$, as the stations of @tbl:eng-ca do.
+*Check.* The Carnot limit was 0.646. The coal stations of the United States reach 0.34 [@eia2025], a little below $\eta_\mathrm{CA}$, as West Thurrock and Larderello do in @tbl:eng-ca.
 :::
 
 ## The combined cycle
@@ -57,7 +57,7 @@ A gas turbine burns its fuel at a far higher temperature than a steam boiler can
 
 The combined cycle puts that hot exhaust to use. It raises steam for a second engine, a steam turbine, which gives its heat to a river or the air. Let the gas turbine have the efficiency $\eta_1$. It turns $\eta_1 Q_\mathrm{h}$ into work and sends $(1 - \eta_1)Q_\mathrm{h}$ to the steam cycle. That cycle turns a share $\eta_2$ of it into work. The two works add, so the efficiency of the pair is
 $$ \eta = \eta_1 + \eta_2\,(1 - \eta_1) . $$ {#eq:eng-combined}
-A gas turbine with $\eta_1 = 0.35$ and a steam cycle with $\eta_2 = 0.30$ give $0.35 + 0.30 \times 0.65 = 0.545$, more than either. The pair works between the flame of the gas turbine and the cold water of the steam cycle. So its Carnot limit is the higher of the two. The mean of the EIA, 0.453, includes older stations and stations that run below full load.
+A gas turbine with $\eta_1 = 0.35$ and a steam cycle with $\eta_2 = 0.30$ give $0.35 + 0.30 \times 0.65 = 0.545$, more than either. The pair works between the flame of the gas turbine and the cold water of the steam cycle. So its Carnot limit is higher than that of either engine by itself. The mean of the EIA, 0.453, is lower. It includes older stations, and it counts the heat of the water in the smoke, which no station can use.
 
 ::: check chk:eng-real
 1. A station has a heat rate of 9000 British thermal units for each kilowatt hour. Find its efficiency.

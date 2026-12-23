@@ -38,7 +38,7 @@ title: Solutions
 1. $\eta_\mathrm{C} = 1 - 300/600 = 0.50$.
 2. $\eta_\mathrm{C} = 1 - 293.15/373.15 = 0.214$.
 3. By @eq:eng-carnot-ratio, $Q_\mathrm{c} = 1000 \times 300/500 = \qty{600}{J}$, so $W_\mathrm{out} = \qty{400}{J}$.
-4. A hotter reservoir gives $1 - 300/510 = 0.412$. A colder one gives $1 - 290/500 = 0.420$. The colder sink wins, because $T_\mathrm{c}$ is divided by the larger temperature.
+4. A hotter reservoir gives $1 - 300/510 = 0.412$. A colder one gives $1 - 290/500 = 0.420$. The colder sink wins. Both changes act on the ratio $T_\mathrm{c}/T_\mathrm{h}$, and \qty{10}{K} is a larger share of \qty{300}{K} than of \qty{500}{K}.
 :::
 
 ::: answer chk:eng-real

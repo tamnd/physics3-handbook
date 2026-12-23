@@ -1,7 +1,7 @@
 ---
 title: Động cơ thật và nhà máy điện
 source: content/T1-thermal-physics/06-engines/05-eng-real.md
-source_hash: "faff0f28"
+source_hash: "5296c9da"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ Tìm hiệu suất Curzon-Ahlborn của nhà máy ở @ex:eng-steam-limit, với
 
 *Giải.* Theo @eq:eng-ca, $\eta_\mathrm{CA} = 1 - \sqrt{290/820} = 1 - \sqrt{0{,}354} = 1 - 0{,}595 = 0{,}405$.
 
-*Kiểm tra.* Giới hạn Carnot là 0,646. Các nhà máy điện than ở Hoa Kì đạt 0,34 [@eia2025], thấp hơn $\eta_\mathrm{CA}$ một chút, giống như các nhà máy ở @tbl:eng-ca.
+*Kiểm tra.* Giới hạn Carnot là 0,646. Các nhà máy điện than ở Hoa Kì đạt 0,34 [@eia2025], thấp hơn $\eta_\mathrm{CA}$ một chút, giống như West Thurrock và Larderello ở @tbl:eng-ca.
 :::
 
 ## Chu trình hỗn hợp
@@ -61,7 +61,7 @@ Tuabin khí đốt nhiên liệu ở nhiệt độ cao hơn nhiều so với m�
 
 Chu trình hỗn hợp tận dụng khí xả nóng ấy. Khí xả tạo hơi nước cho một động cơ thứ hai là tuabin hơi, và tuabin hơi nhả nhiệt vào sông hay không khí. Gọi hiệu suất của tuabin khí là $\eta_1$. Nó biến $\eta_1 Q_\mathrm{h}$ thành công và chuyển $(1 - \eta_1)Q_\mathrm{h}$ sang chu trình hơi nước. Chu trình ấy biến một phần $\eta_2$ của nhiệt lượng này thành công. Hai công cộng lại, nên hiệu suất của cả cặp là
 $$ \eta = \eta_1 + \eta_2\,(1 - \eta_1) . $$ {#eq:eng-combined}
-Tuabin khí với $\eta_1 = 0{,}35$ và chu trình hơi nước với $\eta_2 = 0{,}30$ cho $0{,}35 + 0{,}30 \times 0{,}65 = 0{,}545$, cao hơn từng cái. Cặp này chạy giữa ngọn lửa của tuabin khí và nước lạnh của chu trình hơi nước, nên giới hạn Carnot của nó là giới hạn cao hơn trong hai giới hạn. Giá trị trung bình 0,453 của EIA tính cả những nhà máy cũ và những nhà máy chạy dưới đầy tải.
+Tuabin khí với $\eta_1 = 0{,}35$ và chu trình hơi nước với $\eta_2 = 0{,}30$ cho $0{,}35 + 0{,}30 \times 0{,}65 = 0{,}545$, cao hơn từng cái. Cặp này chạy giữa ngọn lửa của tuabin khí và nước lạnh của chu trình hơi nước, nên giới hạn Carnot của nó cao hơn giới hạn của từng động cơ riêng lẻ. Giá trị trung bình 0,453 của EIA thấp hơn, vì nó gồm cả những nhà máy cũ, và tính cả phần nhiệt của hơi nước trong khói mà không nhà máy nào dùng được.
 
 ::: check chk:eng-real
 1. Một nhà máy có suất tiêu hao nhiệt 9000 Btu cho mỗi kilôoát giờ. Tìm hiệu suất của nó.

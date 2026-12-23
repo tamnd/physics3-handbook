@@ -25,5 +25,5 @@ def sphere_field(c):
     g.curve(field, 0, 3, n=301)
     c.segment(g(1, 0), g(1, 1.1), color="ink", width=style.CTRL, dash="dotted")
     c.text(g(1, 1.1), "surface", pos="above", gap=2)
-    c.text(g(0.3, 0.1), r"inside, $\propto r$", pos="right", gap=3)
+    c.text(g(0.2, 0.07), r"inside, $\propto r$", pos="right", gap=3)
     c.text(g(1.7, 1 / 1.7 ** 2), r"outside, $\propto 1/r^2$", pos="above right", gap=3)

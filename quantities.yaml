@@ -5344,6 +5344,117 @@
   dim: M L^-1 T^-2
   unit: J/m^3
   home: B1/04-the-body-as-an-engine
+# F4 chapter 5, The Laplace transform
+- symbol: s
+  name: complex rate, the variable of the Laplace transform
+  dim: T^-1
+  unit: 1/s
+  home: F4/05-laplace
+- symbol: '\sigma'
+  name: real part of a complex rate or of a pole
+  dim: T^-1
+  unit: 1/s
+  home: F4/05-laplace
+- symbol: '\omega'
+  name: angular frequency
+  dim: T^-1
+  unit: rad/s
+  home: F4/05-laplace
+- symbol: a
+  name: decay rate of an exponential
+  dim: T^-1
+  unit: 1/s
+  home: F4/05-laplace
+- symbol: '\alpha'
+  name: decay rate of an RLC circuit
+  dim: T^-1
+  unit: 1/s
+  home: F4/05-laplace
+- symbol: 'p_k'
+  name: pole of a transform
+  dim: T^-1
+  unit: 1/s
+  home: F4/05-laplace
+- symbol: '\tau'
+  name: time constant
+  dim: T
+  unit: s
+  home: F4/05-laplace
+- symbol: R
+  name: resistance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: F4/05-laplace
+- symbol: L
+  name: self-inductance
+  dim: M L^2 T^-2 I^-2
+  unit: H
+  home: F4/05-laplace
+- symbol: C
+  name: capacitance
+  dim: M^-1 L^-2 T^4 I^2
+  unit: F
+  home: F4/05-laplace
+- symbol: v
+  name: voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F4/05-laplace
+- symbol: 'v_C'
+  name: voltage across a capacitor
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F4/05-laplace
+- symbol: 'V_0'
+  name: voltage of a step
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F4/05-laplace
+- symbol: 'v_0'
+  name: initial voltage
+  dim: M L^2 T^-3 I^-1
+  unit: V
+  home: F4/05-laplace
+- symbol: d
+  name: delay of a signal
+  dim: T
+  unit: s
+  home: F4/05-laplace
+- symbol: T
+  name: length of a pulse
+  dim: T
+  unit: s
+  home: F4/05-laplace
+- symbol: Z
+  name: impedance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: F4/05-laplace
+- symbol: I
+  name: electric current
+  dim: I
+  unit: A
+  home: F4/05-laplace
+- symbol: 'R_\mathrm{c}'
+  name: critical resistance
+  dim: M L^2 T^-3 I^-2
+  unit: '\Omega'
+  home: F4/05-laplace
+- symbol: Q
+  name: quality factor of a resonant circuit
+  dim: 1
+  unit: 1
+  home: F4/05-laplace
+- symbol: '\Lambda'
+  name: logarithmic decrement
+  dim: 1
+  unit: 1
+  home: F4/05-laplace
+- symbol: 'T_\mathrm{d}'
+  name: period of a damped oscillator
+  dim: T
+  unit: s
+  home: F4/05-laplace
 - symbol: \phi
   name: lean angle of a bicycle
   dim: 1
@@ -5449,3 +5560,74 @@
   dim: M L^2 T^-2
   unit: N m
   home: B1/05-bicycles-and-balance
+# T1 chapter 5, Heat transfer
+- symbol: \Phi
+  name: heat flow rate
+  dim: M L^2 T^-3
+  unit: W
+  home: T1/05-heat-transfer
+- symbol: q
+  name: heat flux density
+  dim: M T^-3
+  unit: W/m^2
+  home: T1/05-heat-transfer
+- symbol: k
+  name: thermal conductivity
+  dim: M L T^-3 Θ^-1
+  unit: W/(m K)
+  home: T1/05-heat-transfer
+- symbol: A
+  name: area that the heat crosses
+  dim: L^2
+  unit: m^2
+  home: T1/05-heat-transfer
+- symbol: d
+  name: thickness of a slab
+  dim: L
+  unit: m
+  home: T1/05-heat-transfer
+- symbol: R
+  name: thermal resistance
+  dim: M^-1 L^-2 T^3 Θ
+  unit: K/W
+  home: T1/05-heat-transfer
+- symbol: b
+  name: thermal effusivity
+  dim: M T^-5/2 Θ^-1
+  unit: J m^-2 K^-1 s^-1/2
+  home: T1/05-heat-transfer
+- symbol: \delta
+  name: depth that the warmth has reached
+  dim: L
+  unit: m
+  home: T1/05-heat-transfer
+- symbol: T_\mathrm{c}
+  name: contact temperature
+  dim: Θ
+  unit: K
+  home: T1/05-heat-transfer
+- symbol: h
+  name: heat transfer coefficient
+  dim: M T^-3 Θ^-1
+  unit: W/(m^2 K)
+  home: T1/05-heat-transfer
+- symbol: T_\mathrm{s}
+  name: temperature of a surface
+  dim: Θ
+  unit: K
+  home: T1/05-heat-transfer
+- symbol: T_\mathrm{f}
+  name: temperature of a fluid away from a surface
+  dim: Θ
+  unit: K
+  home: T1/05-heat-transfer
+- symbol: T_\mathrm{a}
+  name: temperature of the air around a body
+  dim: Θ
+  unit: K
+  home: T1/05-heat-transfer
+- symbol: C
+  name: heat capacity of a body
+  dim: M L^2 T^-2 Θ^-1
+  unit: J/K
+  home: T1/05-heat-transfer

@@ -53,7 +53,7 @@ The speed should grow in a straight line with $\Delta T$. The engine should stop
 | 80 | 31.0625 | 22.5625 | 8.5000 | 1 | 0.05 |
 
 *The fit.* @fig:eng-lab-readings a shows the two temperatures against the time, and @fig:eng-lab-readings b the speed against $\Delta T$. A least-squares line through the nine points has the slope $0.0544(10)$ turns a second for each kelvin and the intercept $-0.43(3)$ turns a second. The residuals stay within $0.07$ turns a second, a turn and a half in the \qty{20}{s} of a film. The line crosses $f = 0$ at
-$$ \Delta T_0 = \frac{0.43}{0.0544} = \qty{7.8(4)}{K} . $$
+$$ \Delta T_0 = \frac{0.426}{0.0544} = \qty{7.8(4)}{K} . $$
 Below about \qty{8}{K} the engine cannot pay for its friction, and soon after the last reading it stops.
 
 ::: figure fig:eng-lab-readings {fig=t1-06-lab-readings width=1}

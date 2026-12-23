@@ -1,0 +1,10 @@
+key: heaviside1893
+type: article
+authors: [Oliver Heaviside]
+title: "On Operators in Physical Mathematics. Part I"
+journal: "Proceedings of the Royal Society of London"
+volume: 52
+year: 1893
+pages: 504-529
+open: false
+note: Heaviside's operational calculus, which replaces the derivative by an operator p and solves the equations of circuits by algebra, without proofs. F4 Chapter 5 uses it for the history of the Laplace transform.

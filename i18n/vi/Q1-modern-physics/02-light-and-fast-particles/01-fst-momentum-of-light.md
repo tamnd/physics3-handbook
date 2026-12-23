@@ -1,7 +1,7 @@
 ---
 title: Ánh sáng mang động lượng
 source: content/Q1-modern-physics/02-light-and-fast-particles/01-fst-momentum-of-light.md
-source_hash: "791d3936"
+source_hash: "45624988"
 translator: agent
 reviewed_by: ""
 ---
@@ -67,7 +67,7 @@ Các lực rất nhỏ. Theo @eq:fst-light-force, một chùm $\qty{1}{W}$ trên
 Trong không gian không có chất khí nào đẩy, và lực đẩy của ánh sáng Mặt Trời tác dụng trong nhiều năm. Một buồm Mặt Trời là một gương lớn và nhẹ mà lực đẩy của ánh sáng Mặt Trời làm chuyển động. Năm 2010 cơ quan vũ trụ Nhật Bản JAXA đã phóng buồm IKAROS về phía Sao Kim [@tsuda2011]. Cánh buồm vuông của nó, mỗi cạnh $\qty{14}{m}$, là một màng chất dẻo dày chưa đến một phần trăm milimét, và con tàu tự quay để giữ cho buồm phẳng. Qua nhiều tháng lực đẩy của ánh sáng Mặt Trời đã thay đổi tốc độ và đường đi của nó, và IKAROS là con tàu đầu tiên cho thấy một cánh buồm hoạt động được giữa các hành tinh.
 
 ::: figure fig:fst-sail {fig=q1-02-sail width=0.8 interactive=light-push}
-Một cánh buồm phản xạ ánh sáng Mặt Trời. Ánh sáng đến từ bên trái và đi ra theo hướng phản xạ gương. Cánh buồm nhận hiệu của hai động lượng, nên lực vuông góc với cánh buồm. Trong bản chuyển động bạn chọn công suất của một chùm và khối lượng của một cánh buồm và đọc tốc độ sau một ngày.
+Một cánh buồm phản xạ ánh sáng Mặt Trời. Ánh sáng đến từ bên trái và đi ra theo hướng phản xạ gương. Cánh buồm nhận hiệu của hai động lượng, nên lực vuông góc với cánh buồm. Trong bản động, bạn chọn công suất của chùm sáng, khối lượng của cánh buồm và góc tới của chùm. Bạn đọc lực và tốc độ sau một ngày.
 :::
 
 Lực của ánh sáng lên một gương luôn vuông góc với gương. Một cánh buồm hướng về phía Mặt Trời nhận toàn bộ lực $2P/c$ dọc theo ánh sáng Mặt Trời. Một cánh buồm nghiêng nhận một lực nhỏ hơn, vuông góc với cánh buồm và do đó nghiêng với ánh sáng Mặt Trời, @fig:fst-sail, và đó là cách một cánh buồm lái hướng. E1 đã tính lực lên một cánh buồm $\qty{200}{m^2}$ hướng về phía Mặt Trời, $\qty{1.82e-3}{N}$ (@ex:emw-solar-sail). Lực lên IKAROS nhỏ hơn, vì màng không phản xạ toàn bộ ánh sáng và cánh buồm không luôn hướng về phía Mặt Trời.

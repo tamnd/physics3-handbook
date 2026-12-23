@@ -1,7 +1,7 @@
 ---
 title: "Thực hành: động cơ Stirling đồ chơi"
 source: content/T1-thermal-physics/06-engines/06-eng-stirling-lab.md
-source_hash: "bd57688c"
+source_hash: "fc55f8fc"
 translator: agent
 reviewed_by: ""
 ---
@@ -57,7 +57,7 @@ Tốc độ quay phải tăng tuyến tính theo $\Delta T$, và động cơ ph�
 | 80 | 31,0625 | 22,5625 | 8,5000 | 1 | 0,05 |
 
 *Phép khớp.* @fig:eng-lab-readings a vẽ hai nhiệt độ theo thời gian, còn @fig:eng-lab-readings b vẽ tốc độ quay theo $\Delta T$. Đường thẳng bình phương tối thiểu qua chín điểm có hệ số góc $0{,}0544(10)$ vòng mỗi giây cho mỗi kelvin và tung độ gốc $-0{,}43(3)$ vòng mỗi giây. Các phần dư nằm trong $0{,}07$ vòng mỗi giây, tức một vòng rưỡi trong \qty{20}{s} của một đoạn video. Đường thẳng cắt $f = 0$ tại
-$$ \Delta T_0 = \frac{0.43}{0.0544} = \qty{7.8(4)}{K} . $$
+$$ \Delta T_0 = \frac{0.426}{0.0544} = \qty{7.8(4)}{K} . $$
 Dưới khoảng \qty{8}{K}, động cơ không bù nổi ma sát, và nó dừng ngay sau số đo cuối cùng.
 
 ::: figure fig:eng-lab-readings {fig=t1-06-lab-readings width=1}
