@@ -11,7 +11,7 @@ A nylon fishing line works better than a copper wire for this. Copper is about 2
 ::: lab lab:spr-wire-modulus (Young's modulus of a fishing line) {kind=home kit=kitchen}
 *Goal.* Measure the extension of a nylon fishing line under one to five bags of water. Test that the extension is proportional to the load, and find Young's modulus of the nylon from the slope of the graph.
 
-*Kit.* About \qty{2.5}{m} of nylon fishing line, with its diameter and its strength printed on the spool. A micrometer screw gauge, if you have one. A strong hook or screw eye in the top of a doorframe. A light bucket with a handle, five bags that seal, and water. A kitchen scale, a ruler, a fine marker, tape and a tape measure. Safety goggles and a cushion.
+*Kit.* About \qty{2.5}{m} of nylon fishing line, with its diameter and its strength printed on the spool. A strong hook or screw eye in the top of a doorframe. A light bucket with a handle, five bags that seal, and water. A kitchen scale, a ruler, a fine marker, tape and a tape measure. Safety goggles, a cushion and, if you have one, a micrometer screw gauge.
 
 *Set-up.* @fig:spr-lab-setup shows the set-up. Wind one end of the line three times around the hook, and tie it tight. Tie the bucket to the other end, so that it hangs about \qty{10}{cm} above a cushion on the floor. Make a small dot on the line about \qty{2}{m} below the hook. Tape the ruler upright to the doorframe, with its scale close beside the dot.
 
@@ -41,7 +41,7 @@ Write the prediction down before the first bag goes in. In classes where student
 
 ## Results
 
-The readings in this section are simulated: a computer made them to show what the lab gives. It took a nylon line with $E = \qty{4.0}{GPa}$, a scatter of \qty{0.4}{mm} in each reading of the dot, and readings rounded to the millimetre. It also let the line creep, so that the readings on the way down are \qty{0.8}{mm} larger on average. Your own readings will differ.
+The readings in this section are simulated: a computer made them to show what the lab gives, and your own readings will differ. The computer took a nylon line with $E = \qty{4.0}{GPa}$, a scatter of \qty{0.4}{mm} in each reading of the dot, and readings rounded to the millimetre. It also let the line creep, so that the readings on the way down are \qty{0.8}{mm} larger on average.
 
 The spool gives the diameter \qty{0.60}{mm} and a strength of \qty{15}{kg}. The micrometer reads \qty{0.60}{mm} at all five places, and it reads to \qty{0.01}{mm}. So $d = \qty{0.60}{mm} \pm \qty{0.01}{mm}$, and the area of the cross-section is $A = \pi \times (\qty{0.30e-3}{m})^2 = \qty{2.827e-7}{m^2}$. The length from the knot to the dot is $L = \qty{2.00}{m}$. The knot does not give a sharp end, so this length is sure only to \qty{0.01}{m}.
 
@@ -88,7 +88,7 @@ Five bags stretch the line about five times as far as one bag: \qty{43.0}{mm} ag
 
 Most of the uncertainty comes from the diameter, because the area depends on its square. A micrometer that reads to \qty{0.001}{mm}, or a thicker line, would make $E$ more sure. A second set of readings would not help much, because the slope is already sure to 1 percent.
 
-Three effects shift the readings in one direction. They are systematic errors, and more readings do not remove them.
+Three effects shift the readings in one direction: they are systematic errors, and more readings do not remove them.
 
 - A knot can slip under load. The dot then jumps down, the extension comes out too large, and $E$ too small. Wind the line around the hook before the knot, and watch the knot during the lab.
 - Nylon creeps: under a steady load it goes on stretching slowly. The readings with bags coming out are up to \qty{1}{mm} larger than with bags going in, and the empty bucket reads \qty{1}{mm} at the end. Read each load after the same wait, and take the mean of the two readings.

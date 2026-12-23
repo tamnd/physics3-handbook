@@ -63,7 +63,7 @@ def opening(a, b):
     b.text((2.97, yc + 0.58), "bridge", pos="right", gap=2)
 
     ys = 0.12
-    x0, x1 = 0.06, 2.62
+    x0, x1 = -0.15, 2.8
     b.path([(x0, ys), (x1, ys)], color="ink", width=style.VECTOR)
     F = 0.3
     ph.force(b, (x0, ys), (-F, 0.0), kind="tension")
@@ -71,4 +71,4 @@ def opening(a, b):
     b.text((x0 - F, ys + 0.04), "pull of the peg", pos="above right", gap=2, color="series4")
     b.text((x1 + F, ys + 0.04), "pull of the bridge", pos="above left", gap=2, color="series4")
     b.text((0.5 * (x0 + x1), ys), "on the string", pos="below", gap=4)
-    b.view(-0.35, 3.5, -0.15, 1.75)
+    b.view(-0.5, 3.5, -0.15, 1.75)
