@@ -17,7 +17,7 @@ Each law holds only in a window of time. The blast law needs a strong shock, and
 :::
 
 ::: misconception mis:ssm-wider-tube (A wider tube lifts the water higher)
-A wider tube fills faster at the start, since the coefficient of @eq:ssm-washburn grows with $r_\text{t}$. But the height of Jurin falls as $1/r_\text{t}$. A tube of 0.5 mm stops at 2.9 cm, and one of 0.25 mm at 5.9 cm (@sec:ssm-rising-liquids).
+A wider tube fills faster at the start, since the coefficient of @eq:ssm-washburn grows with $r_\text{t}$. But the height of Jurin falls as $1/r_\text{t}$. A tube of 0.1 mm stops at 15 cm, and one of 0.05 mm at 29 cm (@sec:ssm-rising-liquids).
 :::
 
 ::: misconception mis:ssm-energy-exact (The photographs give the exact energy of the bomb)

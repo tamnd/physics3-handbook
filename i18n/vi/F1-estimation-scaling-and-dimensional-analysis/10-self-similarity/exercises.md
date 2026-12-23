@@ -1,7 +1,7 @@
 ---
 title: Bài tập
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/exercises.md
-source_hash: "880274c1"
+source_hash: "9a635493"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -75,7 +75,7 @@ Một giọt dầu silicone trên kính có bán kính 3,0 mm sau 10 phút. (a) 
 :::
 
 ::: exercise exr:ssm-tube-data {level=2 kind=data}
-@fig:ssm-exr-tube cho các số đọc giả định của nước dâng lên trong một ống thủy tinh sạch, trong 10 ms đầu tiên. (a) Hãy tìm hệ số góc của $h^{2}$ theo $t$, theo mét vuông trên giây. (b) Dùng @eq:ssm-washburn với $\gamma_\mathrm{s} = \qty{0.072}{N/m}$, $\mu = \qty{1.0e-3}{Pa.s}$ và $\theta = 0$ để tìm bán kính trong của ống. (c) Hãy tìm độ cao Jurin và $\tau_\text{J}$ của ống này. (d) Các số đọc có nằm trong cửa sổ của định luật căn bậc hai không?
+@fig:ssm-exr-tube cho các số đọc giả định của nước dâng lên trong một ống thủy tinh sạch, trong nửa giây đầu tiên. (a) Hãy tìm hệ số góc của $h^{2}$ theo $t$, theo mét vuông trên giây. (b) Dùng @eq:ssm-washburn với $\gamma_\mathrm{s} = \qty{0.072}{N/m}$, $\mu = \qty{1.0e-3}{Pa.s}$ và $\theta = 0$ để tìm bán kính trong của ống. (c) Hãy tìm độ cao Jurin và $\tau_\text{J}$ của ống này. (d) Các số đọc có nằm trong cửa sổ của định luật căn bậc hai không?
 :::
 
 ::: figure fig:ssm-exr-tube {fig=f1-10-exr-tube width=0.6}

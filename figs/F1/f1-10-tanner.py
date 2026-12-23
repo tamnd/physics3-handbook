@@ -28,4 +28,4 @@ def tanner(c):
         a = drop_angle(t)
         lab = f"{a:.0f}°" if a >= 10 else f"{a:.1f}°"
         c.text(f(t, 1e3 * drop_radius(t)), lab, pos="above", gap=5)
-    c.text(f(3000, 1e3 * drop_radius(3000)), "slope 1/10", pos="below right", gap=6, color="accent")
+    c.text(f(300, 1e3 * drop_radius(300)), "slope 1/10", pos="below right", gap=6, color="accent")

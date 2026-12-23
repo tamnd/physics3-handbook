@@ -12,9 +12,9 @@ XR, YR = (1e-4, 3), (10, 2000)
 
 ALT = ("A graph on log axes of the radius R of the front in metres, from 10 to 2000 up, against the time t in "
        "seconds, from 0.0001 to 3 across. A straight line in the accent, marked strong blast, rises from about 15 m "
-       "at 0.0001 s to about 900 m at 3 s. A hollow dot on it at 0.53 s and 450 m starts a dashed curve, marked "
+       "at 0.0001 s to about 900 m at 3 s. A hollow dot on it at 0.53 s and 452 m starts a dashed curve, marked "
        "speed of sound, that bends up above the line to about 1300 m at 3 s. Dots of Taylor's table lie on the accent line "
-       "between 0.0001 s and 0.06 s. A dotted level line near 890 m is marked R0.")
+       "between 0.0001 s and 0.06 s. A dotted level line near 885 m is marked R0.")
 
 
 @figure("f1-10-blast-end", size=(FULL, 2.7), alt=ALT)

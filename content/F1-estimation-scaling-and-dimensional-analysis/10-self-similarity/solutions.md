@@ -29,8 +29,8 @@ title: Solutions
 :::
 
 ::: answer chk:ssm-rising-liquids
-1. The time grows as $h^{2}$, so 3 cm takes $3^{2} = 9$ times as long, 0.09 s.
-2. By @eq:ssm-jurin, $h_\text{J} = 2 \times 0.072/(998 \times 9.81 \times 10^{-4})\ \unit{m} = \qty{0.147}{m}$, about 15 cm.
+1. The time grows as $h^{2}$, so 3 cm takes $3^{2} = 9$ times as long, 0.45 s.
+2. By @eq:ssm-jurin, $h_\text{J} = 2 \times 0.072/(998 \times 9.81 \times 2 \times 10^{-5})\ \unit{m} = \qty{0.735}{m}$, about 74 cm.
 3. The time grows as $R^{10}$, so twice the radius takes $2^{10} = 1024$ times as long from the start.
 :::
 
@@ -222,17 +222,17 @@ By @eq:ssm-tanner, the time goes as $R^{10}$.
 :::
 
 ::: answer exr:ssm-tube-data
-(a) About $\qty{7.3e-3}{m^2/s}$. (b) 0.20 mm. (c) $h_\text{J} = \qty{7.4}{cm}$ and $\tau_\text{J} = \qty{1.5}{s}$. (d) Yes.
+(a) About $\qty{1.8e-3}{m^2/s}$. (b) 0.050 mm. (c) $h_\text{J} = \qty{29}{cm}$ and $\tau_\text{J} = \qty{96}{s}$. (d) Yes.
 :::
 
 ::: solution exr:ssm-tube-data
-(a) The points lie on a line through the origin. The point at 10 ms has $h^{2} = \qty{72}{mm^2}$, so the slope is $\qty{7.2}{mm^2/ms}$. A fit through the origin of all five points gives $\qty{7.28e-3}{m^2/s}$.
+(a) The points lie on a line through the origin. The point at 0.5 s has $h^{2} = \qty{8.88}{cm^2}$, so the slope is $\qty{17.8}{cm^2/s}$. A fit through the origin of all five points gives $\qty{1.79e-3}{m^2/s}$.
 
-(b) @eq:ssm-washburn gives $h^{2}/t = \gamma_\mathrm{s} r_\text{t}/(2\mu)$. So $r_\text{t} = 2 \times 10^{-3} \times 7.28 \times 10^{-3}/0.072\ \unit{m} = \qty{2.0e-4}{m}$, or 0.20 mm.
+(b) @eq:ssm-washburn gives $h^{2}/t = \gamma_\mathrm{s} r_\text{t}/(2\mu)$. So $r_\text{t} = 2 \times 10^{-3} \times 1.79 \times 10^{-3}/0.072\ \unit{m} = \qty{5.0e-5}{m}$, or 0.050 mm.
 
-(c) By @eq:ssm-jurin, $h_\text{J} = 2 \times 0.072/(998 \times 9.81 \times 2 \times 10^{-4})\ \unit{m} = \qty{0.0735}{m}$. By @eq:ssm-tau-jurin, $\tau_\text{J} = 8 \times 10^{-3} \times 0.0735/(9790 \times 4 \times 10^{-8})\ \unit{s} = \qty{1.50}{s}$.
+(c) By @eq:ssm-jurin, $h_\text{J} = 2 \times 0.072/(998 \times 9.81 \times 5 \times 10^{-5})\ \unit{m} = \qty{0.294}{m}$. By @eq:ssm-tau-jurin, $\tau_\text{J} = 8 \times 10^{-3} \times 0.294/(9790 \times 2.5 \times 10^{-9})\ \unit{s} = \qty{96}{s}$.
 
-(d) The last reading is 8.5 mm at 10 ms. That is 12 % of $h_\text{J}$, and less than 1 % of $\tau_\text{J}$. The meniscus forms in a time of the order of $\rho r_\text{t}^{2}/\mu = \qty{0.04}{ms}$, far below the first reading. So the readings lie inside the window. At the last point the weight lengthens the time by about 8 %, so a real tube would give a slightly lower point there.
+(d) The flow of Poiseuille sets up in the start time $\rho r_\text{t}^{2}/(8\mu) = \qty{0.31}{ms}$, far below the first reading at 0.1 s. The last reading is 29.8 mm at 0.5 s. That is 10 % of $h_\text{J}$, and 0.5 % of $\tau_\text{J}$. So the readings lie inside the window. At the last point the weight lengthens the time by about 7 %, so a real tube would give a slightly lower point there.
 :::
 
 ::: answer exr:ssm-drop-data

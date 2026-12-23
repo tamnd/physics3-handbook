@@ -1,7 +1,7 @@
 ---
 title: Nơi tự đồng dạng kết thúc
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/05-ssm-limits.md
-source_hash: "fa0f3f9c"
+source_hash: "161705aa"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -12,9 +12,9 @@ Mỗi nghiệm tự đồng dạng trong chương này đúng trong một khoả
 
 Định luật của vụ nổ đã bỏ qua áp suất $p_0$ của không khí phía trước. Khi đưa $p_0$ trở lại danh sách, bài toán có một chiều dài riêng. Năng lượng $E$ lấp đầy một quả cầu có bán kính
 $$ R_0 = \left( \frac{E}{p_0} \right)^{1/3} $$ {#eq:ssm-r0}
-với áp suất $p_0$. Với 16,6 kt của Trinity, $E = \qty{6.9e13}{J}$, và $R_0$ bằng 890 m. Khi $R$ còn nhỏ hơn nhiều so với $R_0$, không khí bên trong mặt sóng chứa năng lượng trên mỗi thể tích lớn hơn nhiều so với không khí phía trước. Khi đó sóng xung kích là mạnh. Tại $R = \qty{37}{m}$, 1 ms sau lúc bắt đầu, @eq:ssm-jump cho $p_2 = 2200\,p_0$. Tại 25 ms mặt sóng ở 134 m, và $p_2 = 46\,p_0$. Tại 0,1 s nó giảm xuống $9\,p_0$, như @ex:ssm-fireball-later đã tìm.
+với áp suất $p_0$. Với 16,6 kt của Trinity, $E = \qty{6.93e13}{J}$. Với $p_0 = \qty{1e5}{Pa}$, $R_0$ bằng 885 m. Khi $R$ còn nhỏ hơn nhiều so với $R_0$, không khí bên trong mặt sóng chứa năng lượng trên mỗi thể tích lớn hơn nhiều so với không khí phía trước. Khi đó sóng xung kích là mạnh. Tại $R = \qty{37}{m}$, 1 ms sau lúc bắt đầu, @eq:ssm-jump cho $p_2 = 2200\,p_0$. Tại 25 ms mặt sóng ở 134 m, và $p_2 = 46\,p_0$. Tại 0,1 s nó giảm xuống $9\,p_0$, như @ex:ssm-fireball-later đã tìm.
 
-Ở xa, mặt sóng là một sóng áp suất yếu, và một sóng áp suất yếu đi với tốc độ âm thanh, 343 m/s ở 20 °C. Khi đó $R$ tăng thêm khoảng 343 m mỗi giây, và hình dạng của sóng không còn co giãn theo $R$. Theo @eq:ssm-blast, $U = \frac{2}{5} R/t$ giảm xuống bằng tốc độ âm thanh tại 0,53 s và 450 m, vào khoảng một nửa $R_0$. Mặt sóng thật chuyển từ định luật này sang định luật kia trong khoảng thời gian đó.
+Ở xa, mặt sóng là một sóng áp suất yếu, và một sóng áp suất yếu đi với tốc độ âm thanh, 343 m/s ở 20 °C. Khi đó $R$ tăng thêm khoảng 343 m mỗi giây, và hình dạng của sóng không còn co giãn theo $R$. Theo @eq:ssm-blast, $U = \frac{2}{5} R/t$ giảm xuống bằng tốc độ âm thanh tại 0,53 s và 452 m, vào khoảng một nửa $R_0$. Mặt sóng thật chuyển từ định luật này sang định luật kia trong khoảng thời gian đó.
 
 @fig:ssm-blast-end cho thấy hai giới hạn. Mọi điểm trong bảng của Taylor đều dưới 190 m, tức là nằm sâu bên trong $R_0$. Đó là lí do định luật khớp với chúng tốt đến vậy. Định luật cũng sai ở lúc đầu, vì một lí do khác. Quả bom có kích thước khoảng một mét và khối lượng vài tấn. Khi mặt sóng mới quét được ít không khí hơn khối lượng này, vật liệu của quả bom mang năng lượng, và danh sách thiếu nó. Không khí trong một quả cầu 10 m nặng khoảng 5 t. Vậy định luật đúng trong khoảng từ chừng 10 m tới chừng 400 m, tức là bán kính thay đổi khoảng 40 lần.
 
@@ -38,7 +38,7 @@ với $h_\text{J}$ từ @eq:ssm-jurin và $\tau_\text{J}$ từ @eq:ssm-tau-jurin
 
 Ba trường hợp có cùng một dạng. Nghiệm đúng khi $t$ dài so với mỗi thời gian của lúc bắt đầu và ngắn so với mỗi thời gian của các thành chắn:
 $$ t_1 \ll t \ll t_2 . $$ {#eq:ssm-window}
-Ở đây $t_1$ là thời gian dài nhất của lúc bắt đầu, và $t_2$ là thời gian ngắn nhất của các thành chắn. Trong cửa sổ này, bài toán đã quên nó bắt đầu thế nào, và chưa cảm thấy nó kết thúc ở đâu. Barenblatt gọi một nghiệm như vậy là một **tiệm cận trung gian** [@barenblatt2003]. Với đường, $t_1$ là thời gian để hòa tan, và $t_2$ là $H^{2}/D$. Với vụ nổ, chúng là các thời gian để mặt sóng tới khoảng 10 m và tới khoảng 400 m. Với ống, chúng là thời gian của mặt khum và $\tau_\text{J}$.
+Ở đây $t_1$ là thời gian dài nhất của lúc bắt đầu, và $t_2$ là thời gian ngắn nhất của các thành chắn. Trong cửa sổ này, bài toán đã quên nó bắt đầu thế nào, và chưa cảm thấy nó kết thúc ở đâu. Barenblatt gọi một nghiệm như vậy là một **tiệm cận trung gian** [@barenblatt2003]. Với đường, $t_1$ là thời gian để hòa tan, và $t_2$ là $H^{2}/D$. Với vụ nổ, chúng là các thời gian để mặt sóng tới khoảng 10 m và tới khoảng 400 m. Với ống, $t_1$ là thời gian khởi đầu $\rho r_\text{t}^{2}/(8\mu)$ của @sec:ssm-rising-liquids, và $t_2$ là $\tau_\text{J}$.
 
 Cửa sổ cũng cho bạn biết cách kiểm tra một định luật lớn lên. Trên một đồ thị log-log, dữ liệu chỉ đi theo một đường thẳng ở bên trong cửa sổ. Một phép khớp trên mọi điểm, gồm cả lúc đầu và lúc cuối, cho một số mũ sai, như Chương 9 đã thấy với đuôi của các phân bố.
 
@@ -48,7 +48,7 @@ Với mực, vụ nổ và ống, danh sách các đại lượng đã cố đ�
 $$ R \propto (t_\text{c} - t)^{\beta} , $$ {#eq:ssm-guderley}
 trong đó $t_\text{c}$ là thời điểm mặt sóng tới tâm. Với $\gamma = 1.4$, $\beta = 0.717$.
 
-Vì sao thứ nguyên không cho $\beta$? Với vụ nổ đi ra ngoài, năng lượng $E$ ở lại trong dòng chảy, và nó mang đơn vị của mình vào danh sách. Trong sóng xung kích chạy vào trong, không có đại lượng nào loại này giữ cố định. Năng lượng gần mặt sóng tăng lên, còn năng lượng đã khởi động vỏ khí thì trải ra trên phần không khí ở xa phía sau. Cái còn lại từ lúc đầu là một hằng số có đơn vị chứa lũy thừa $\beta$. Chưa biết $\beta$ thì chưa biết đơn vị của nó. Số mũ được tìm từ các phương trình của dòng chảy, như giá trị duy nhất làm cho phân bố phía sau mặt sóng trơn. Barenblatt gọi điều này là **tự đồng dạng loại hai** [@barenblatt2003]. Ở loại một, thứ nguyên cho số mũ, như trong @eq:ssm-blast.
+Vì sao thứ nguyên không cho $\beta$? Với vụ nổ đi ra ngoài, năng lượng $E$ ở lại trong dòng chảy, và nó mang đơn vị của mình vào danh sách. Trong sóng xung kích chạy vào trong, không có đại lượng nào loại này giữ cố định. Áp suất tại mặt sóng tăng lên. Nhưng năng lượng trong vùng co lại gần mặt sóng thì giảm, vì phần lớn năng lượng ở lại trong chất khí xa hơn ở phía ngoài. Cái còn lại từ lúc đầu là một hằng số có đơn vị chứa lũy thừa $\beta$. Chưa biết $\beta$ thì chưa biết đơn vị của nó. Số mũ được tìm từ các phương trình của dòng chảy, như giá trị duy nhất làm cho phân bố phía sau mặt sóng trơn. Barenblatt gọi điều này là **tự đồng dạng loại hai** [@barenblatt2003]. Ở loại một, thứ nguyên cho số mũ, như trong @eq:ssm-blast.
 
 Giọt loang của @sec:ssm-rising-liquids nằm giữa hai loại. Thứ nguyên cho một hàm của hai nhóm, và thêm một định luật, định luật của mép, biến nó thành một lũy thừa với số mũ 1/10. Trong những trường hợp như vậy, một phép thu gọn dữ liệu, như ở @sec:ssm-similarity-variable, tìm số mũ từ các phép đo. Bạn thay đổi số mũ cho tới khi các đường cong của mọi thời điểm rơi vào một đường cong.
 

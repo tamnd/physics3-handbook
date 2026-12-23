@@ -1,7 +1,7 @@
 ---
 title: "Các quan niệm sai"
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/07-ssm-misconceptions.md
-source_hash: "bf3febec"
+source_hash: "f7c4a729"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -21,7 +21,7 @@ Mỗi định luật chỉ đúng trong một cửa sổ thời gian. Định lu
 :::
 
 ::: misconception mis:ssm-wider-tube (Một ống rộng hơn đưa nước lên cao hơn)
-Lúc đầu một ống rộng hơn đầy nhanh hơn, vì hệ số của @eq:ssm-washburn tăng theo $r_\text{t}$. Nhưng độ cao Jurin giảm theo $1/r_\text{t}$. Một ống 0,5 mm dừng ở 2,9 cm, còn một ống 0,25 mm dừng ở 5,9 cm (@sec:ssm-rising-liquids).
+Lúc đầu một ống rộng hơn đầy nhanh hơn, vì hệ số của @eq:ssm-washburn tăng theo $r_\text{t}$. Nhưng độ cao Jurin giảm theo $1/r_\text{t}$. Một ống 0,1 mm dừng ở 15 cm, còn một ống 0,05 mm dừng ở 29 cm (@sec:ssm-rising-liquids).
 :::
 
 ::: misconception mis:ssm-energy-exact (Các bức ảnh cho năng lượng chính xác của quả bom)

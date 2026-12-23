@@ -28,5 +28,5 @@ def lab_data(c):
     for t, h in LAB:
         f.mark(t, h, r=2.0)
     c.text(f(1000, 10 ** LAB_K * 1000 ** LAB_N), f"slope {LAB_N:.3f}", pos="above left", gap=8, color="accent")
-    c.text(f(1500, 10 ** LAB_KA * 1500 ** LAB_NA), f"slope {LAB_NA:.2f}", pos="below right", gap=8)
+    c.text(f(300, 10 ** LAB_KA * 300 ** LAB_NA), f"slope {LAB_NA:.2f}", pos="below right", gap=8)
     c.text(f(1, 20), "simulated", pos="below right", gap=6, color="mutedtext")

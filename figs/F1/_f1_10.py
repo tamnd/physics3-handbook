@@ -273,7 +273,8 @@ def spread_profile(x: float, t: float) -> float:
 GS_W = 0.072                                       # N/m, the surface tension of water at 20 C
 MU_W = 1.0e-3                                      # Pa s, the viscosity of water at 20 C
 W_W = 998.0 * 9.81                                 # N/m^3, the weight per unit volume of water
-TUBES = (0.25e-3, 0.5e-3)                          # m, the inner radii of the two glass tubes
+TUBES = (0.05e-3, 0.1e-3)                          # m, the inner radii of the two glass tubes
+RHO_W = 998.0                                      # kg/m^3, the density of water
 
 
 def washburn_k(r: float, gs: float = GS_W, mu: float = MU_W) -> float:
@@ -287,6 +288,11 @@ def jurin(r: float) -> float:
 
 def tau_jurin(r: float) -> float:
     return 8 * MU_W * jurin(r) / (W_W * r * r)
+
+
+def settle_time(r: float) -> float:
+    """The time rho r^2 / (8 mu) that the flow of Poiseuille needs to set up in a tube of the radius r."""
+    return RHO_W * r * r / (8 * MU_W)
 
 
 def rise_time(x: float) -> float:
@@ -308,11 +314,13 @@ def rise_height(t: float, hj: float, tau: float) -> float:
 
 K_TUBE = washburn_k(TUBES[0])
 T_1CM = 0.01 ** 2 / K_TUBE
-H_1S = rise_height(1.0, jurin(TUBES[0]), tau_jurin(TUBES[0]))
-assert abs(K_TUBE - 9.0e-3) < 1e-9 and abs(T_1CM - 0.0111) < 5e-5
-assert abs(jurin(TUBES[0]) - 0.0588) < 5e-4 and abs(jurin(TUBES[1]) - 0.0294) < 5e-4
-assert abs(tau_jurin(TUBES[0]) - 0.77) < 5e-3 and abs(tau_jurin(TUBES[1]) - 0.096) < 5e-4
-assert abs(H_1S - 0.0522) < 5e-4 and abs(math.sqrt(K_TUBE * 1.0) - 0.0949) < 5e-4
+H_60S = rise_height(60.0, jurin(TUBES[0]), tau_jurin(TUBES[0]))
+assert abs(K_TUBE - 1.8e-3) < 1e-9 and abs(T_1CM - 0.0556) < 5e-5 and abs(16 * T_1CM - 0.889) < 5e-4
+assert abs(jurin(TUBES[0]) - 0.294) < 5e-4 and abs(jurin(TUBES[1]) - 0.147) < 5e-4
+assert abs(tau_jurin(TUBES[0]) - 96.1) < 0.05 and abs(tau_jurin(TUBES[1]) - 12.0) < 0.05
+assert abs(settle_time(TUBES[0]) - 3.1e-4) < 5e-6 and abs(settle_time(TUBES[1]) - 1.25e-3) < 5e-6
+assert abs(settle_time(0.5e-3) - 0.031) < 5e-4
+assert abs(H_60S - 0.219) < 5e-4 and abs(math.sqrt(K_TUBE * 60.0) - 0.329) < 5e-4
 
 PAPER_HJ = 0.12                                    # m, made-up values that look like a paper towel
 PAPER_TAU = 1150.0                                 # s
@@ -364,10 +372,12 @@ for _t, _h in LAB:
 
 # ------------------------------------------------------------------------------------------ exercises of part 2, made up
 EXR_DROP = [(10, 2.27), (30, 2.55), (100, 2.85), (300, 3.18), (1000, 3.57), (3000, 4.01)]   # s, mm; V = 2 mm^3
-EXR_TUBE = [(2, 3.9), (4, 5.4), (6, 6.7), (8, 7.6), (10, 8.5)]                                # ms, mm; r = 0.2 mm
+EXR_TUBE = [(0.1, 13.5), (0.2, 18.9), (0.3, 23.1), (0.4, 26.9), (0.5, 29.8)]                  # s, mm; r = 0.05 mm
 EXR_GUD = [(1, 0.96), (2, 1.52), (5, 3.09), (10, 5.05), (20, 8.3), (50, 15.32)]              # us before t_c, mm
 DROP_N, DROP_UN, _, _ = fit([lg(t) for t, _ in EXR_DROP], [lg(r) for _, r in EXR_DROP])
 GUD_N, GUD_UN, _, _ = fit([lg(t) for t, _ in EXR_GUD], [lg(r) for _, r in EXR_GUD])
-TUBE_K = sum(t * h * h for t, h in EXR_TUBE) / sum(t * t for t, _ in EXR_TUBE) * 1e-3        # m^2/s, h^2 = k t
-assert abs(DROP_N - 0.099) < 5e-4 and abs(GUD_N - 0.716) < 5e-4 and abs(TUBE_K - 7.28e-3) < 5e-5
-assert abs(jurin(0.2e-3) - 0.0735) < 5e-4 and abs(tau_jurin(0.2e-3) - 1.50) < 5e-3
+TUBE_K = sum(t * h * h for t, h in EXR_TUBE) / sum(t * t for t, _ in EXR_TUBE) * 1e-6        # m^2/s, h^2 = k t
+TUBE_R = 2 * MU_W * TUBE_K / GS_W
+assert abs(DROP_N - 0.099) < 5e-4 and abs(GUD_N - 0.716) < 5e-4 and abs(TUBE_K - 1.79e-3) < 5e-6
+assert abs(TUBE_R - 0.050e-3) < 5e-7 and abs(jurin(0.05e-3) - 0.294) < 5e-4 and abs(tau_jurin(0.05e-3) - 96.1) < 0.05
+assert abs(rise_time(0.1) / 0.005 - 1.07) < 5e-3

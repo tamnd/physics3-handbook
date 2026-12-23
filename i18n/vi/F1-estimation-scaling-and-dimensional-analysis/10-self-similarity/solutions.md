@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/solutions.md
-source_hash: "528d9430"
+source_hash: "bc705c3b"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -33,8 +33,8 @@ reviewed_by: ""
 :::
 
 ::: answer chk:ssm-rising-liquids
-1. Thời gian tăng theo $h^{2}$, nên 3 cm cần thời gian gấp $3^{2} = 9$ lần, tức là 0,09 s.
-2. Theo @eq:ssm-jurin, $h_\text{J} = 2 \times 0.072/(998 \times 9.81 \times 10^{-4})\ \unit{m} = \qty{0.147}{m}$, khoảng 15 cm.
+1. Thời gian tăng theo $h^{2}$, nên 3 cm cần thời gian gấp $3^{2} = 9$ lần, tức là 0,45 s.
+2. Theo @eq:ssm-jurin, $h_\text{J} = 2 \times 0.072/(998 \times 9.81 \times 2 \times 10^{-5})\ \unit{m} = \qty{0.735}{m}$, khoảng 74 cm.
 3. Thời gian tăng theo $R^{10}$, nên bán kính gấp đôi cần thời gian gấp $2^{10} = 1024$ lần, tính từ lúc bắt đầu.
 :::
 
@@ -226,17 +226,17 @@ Theo @eq:ssm-tanner, thời gian tỉ lệ với $R^{10}$.
 :::
 
 ::: answer exr:ssm-tube-data
-(a) Khoảng $\qty{7.3e-3}{m^2/s}$. (b) 0,20 mm. (c) $h_\text{J} = \qty{7.4}{cm}$ và $\tau_\text{J} = \qty{1.5}{s}$. (d) Có.
+(a) Khoảng $\qty{1.8e-3}{m^2/s}$. (b) 0,050 mm. (c) $h_\text{J} = \qty{29}{cm}$ và $\tau_\text{J} = \qty{96}{s}$. (d) Có.
 :::
 
 ::: solution exr:ssm-tube-data
-(a) Các điểm nằm trên một đường thẳng qua gốc tọa độ. Điểm tại 10 ms có $h^{2} = \qty{72}{mm^2}$, nên hệ số góc là $\qty{7.2}{mm^2/ms}$. Một phép khớp qua gốc tọa độ với cả năm điểm cho $\qty{7.28e-3}{m^2/s}$.
+(a) Các điểm nằm trên một đường thẳng qua gốc tọa độ. Điểm tại 0,5 s có $h^{2} = \qty{8.88}{cm^2}$, nên hệ số góc là $\qty{17.8}{cm^2/s}$. Một phép khớp qua gốc tọa độ với cả năm điểm cho $\qty{1.79e-3}{m^2/s}$.
 
-(b) @eq:ssm-washburn cho $h^{2}/t = \gamma_\mathrm{s} r_\text{t}/(2\mu)$. Vậy $r_\text{t} = 2 \times 10^{-3} \times 7.28 \times 10^{-3}/0.072\ \unit{m} = \qty{2.0e-4}{m}$, tức là 0,20 mm.
+(b) @eq:ssm-washburn cho $h^{2}/t = \gamma_\mathrm{s} r_\text{t}/(2\mu)$. Vậy $r_\text{t} = 2 \times 10^{-3} \times 1.79 \times 10^{-3}/0.072\ \unit{m} = \qty{5.0e-5}{m}$, tức là 0,050 mm.
 
-(c) Theo @eq:ssm-jurin, $h_\text{J} = 2 \times 0.072/(998 \times 9.81 \times 2 \times 10^{-4})\ \unit{m} = \qty{0.0735}{m}$. Theo @eq:ssm-tau-jurin, $\tau_\text{J} = 8 \times 10^{-3} \times 0.0735/(9790 \times 4 \times 10^{-8})\ \unit{s} = \qty{1.50}{s}$.
+(c) Theo @eq:ssm-jurin, $h_\text{J} = 2 \times 0.072/(998 \times 9.81 \times 5 \times 10^{-5})\ \unit{m} = \qty{0.294}{m}$. Theo @eq:ssm-tau-jurin, $\tau_\text{J} = 8 \times 10^{-3} \times 0.294/(9790 \times 2.5 \times 10^{-9})\ \unit{s} = \qty{96}{s}$.
 
-(d) Số đọc cuối cùng là 8,5 mm tại 10 ms. Đó là 12 % của $h_\text{J}$, và nhỏ hơn 1 % của $\tau_\text{J}$. Mặt khum hình thành trong một thời gian cỡ $\rho r_\text{t}^{2}/\mu = \qty{0.04}{ms}$, nhỏ hơn nhiều so với số đọc đầu tiên. Vậy các số đọc nằm trong cửa sổ. Tại điểm cuối cùng, trọng lượng làm thời gian dài thêm khoảng 8 %, nên một ống thật sẽ cho một điểm thấp hơn một chút ở đó.
+(d) Dòng chảy Poiseuille hình thành trong thời gian khởi đầu $\rho r_\text{t}^{2}/(8\mu) = \qty{0.31}{ms}$, nhỏ hơn nhiều so với số đọc đầu tiên tại 0,1 s. Số đọc cuối cùng là 29,8 mm tại 0,5 s. Đó là 10 % của $h_\text{J}$, và 0,5 % của $\tau_\text{J}$. Vậy các số đọc nằm trong cửa sổ. Tại điểm cuối cùng, trọng lượng làm thời gian dài thêm khoảng 7 %, nên một ống thật sẽ cho một điểm thấp hơn một chút ở đó.
 :::
 
 ::: answer exr:ssm-drop-data

@@ -18,12 +18,16 @@ This is the **law of Lucas and Washburn**. Lucas found it in 1918 [@lucas1918], 
 
 The group under the root has the unit of $D$, square metres per second. So the front of the column moves as the front of the ink in @eq:ssm-width, with the coefficient $\gamma_\mathrm{s} r_\text{t} \cos\theta/(2\mu)$ in place of $2D$. The reason is the same as for diffusion. The push is fixed, and the resistance grows in proportion to the distance already covered. Each new millimetre takes longer than the one before.
 
+The law needs one more condition. At the start the water must first get moving, and the flow of Poiseuille needs time to set up. With $\rho$ the density of the water, this start time is about $\rho r_\text{t}^{2}/(8\mu)$. Before it, the inertia of the water limits the rise, and @eq:ssm-washburn holds only after it. In a tube of 0.05 mm the start time is 0.3 ms, but in a tube of 0.5 mm it is 31 ms. That is why the tubes in this section are narrow.
+
 ::: example ex:ssm-tube-rise (Water in a thin tube)
-Water at 20 °C rises in a clean glass tube of the inner radius 0.25 mm. Find the time to reach 1 cm and the time to reach 4 cm, if the weight of the column is small.
+Water at 20 °C rises in a clean glass tube of the inner radius 0.05 mm. Find the time to reach 1 cm and the time to reach 4 cm, if the weight of the column is small.
 
 *Solution.* For water, $\gamma_\mathrm{s} = \qty{0.072}{N/m}$ and $\mu = \qty{1.0e-3}{Pa.s}$, and $\theta$ is near zero in clean glass. The coefficient of @eq:ssm-washburn is
-$$ \frac{\gamma_\mathrm{s} r_\text{t}}{2 \mu} = \frac{\qty{0.072}{N/m} \times \qty{0.25e-3}{m}}{2 \times \qty{1.0e-3}{Pa.s}} = \qty{9.0e-3}{m^2/s} . $$
-For 1 cm, $t = h^{2}/\qty{9.0e-3}{m^2/s} = \qty{1.1e-2}{s}$. For 4 cm, $t$ grows by the factor $4^{2} = 16$, to 0.18 s. The water fills the first centimetre in about a hundredth of a second.
+$$ \frac{\gamma_\mathrm{s} r_\text{t}}{2 \mu} = \frac{\qty{0.072}{N/m} \times \qty{0.05e-3}{m}}{2 \times \qty{1.0e-3}{Pa.s}} = \qty{1.8e-3}{m^2/s} . $$
+For 1 cm, $t = h^{2}/\qty{1.8e-3}{m^2/s} = \qty{0.056}{s}$. For 4 cm, $t$ grows by the factor $4^{2} = 16$, to 0.89 s.
+
+*Check.* The start time $\rho r_\text{t}^{2}/(8\mu)$ is 0.3 ms, far below 0.056 s, so the law holds from the first centimetre on.
 :::
 
 ## Gravity stops the rise
@@ -34,10 +38,10 @@ With the weight, the problem has a length of its own, $h_\text{J}$. It also has 
 $$ \tau_\text{J} = \frac{8 \mu h_\text{J}}{w r_\text{t}^{2}} , $$ {#eq:ssm-tau-jurin}
 the time that the column needs to rise a distance of the order of $h_\text{J}$ at the speed of the start.
 
-@fig:ssm-tubes plots the rise in tubes of the radii 0.25 mm and 0.5 mm. In the narrow tube, $h_\text{J} = \qty{5.9}{cm}$ and $\tau_\text{J} = \qty{0.77}{s}$. For the wide tube, $h_\text{J}$ is half as large, and $\tau_\text{J}$ is 8 times shorter. In the first hundredths of a second the narrow tube follows @eq:ssm-washburn. After 1 s it stands at 5.2 cm, near $h_\text{J}$, while @eq:ssm-washburn would give 9.5 cm. The wide tube fills faster at the start, but it stops lower and sooner.
+@fig:ssm-tubes plots the rise in tubes of the radii 0.05 mm and 0.1 mm. In the narrow tube, $h_\text{J} = \qty{29}{cm}$ and $\tau_\text{J} = \qty{96}{s}$. For the wide tube, $h_\text{J}$ is half as large, and $\tau_\text{J}$ is 8 times shorter, 12 s. In the first second the narrow tube stays within 5 % of @eq:ssm-washburn. After 60 s it stands at 22 cm, while @eq:ssm-washburn would give 33 cm. The wide tube fills faster at the start, but it stops lower and sooner.
 
 ::: figure fig:ssm-tubes {fig=f1-10-tubes width=0.8}
-The height of water in two clean glass tubes against the time, from the equation of the flow with the weight of the column. Dashed: the law of Lucas and Washburn, @eq:ssm-washburn. Dotted: the heights of Jurin, 5.9 cm and 2.9 cm.
+The height of water in two clean glass tubes against the time, from the equation of the flow with the weight of the column. Dashed: the law of Lucas and Washburn, @eq:ssm-washburn. Dotted: the heights of Jurin, 29 cm and 15 cm.
 :::
 
 A paper towel is a tangle of fibres, with gaps of a few tens of micrometres between them. It acts like a bundle of narrow, crooked tubes. The law keeps its form $h \propto \sqrt{t}$. But the coefficient depends on the size and the shape of the gaps, and a ruler cannot give it. You measure it, in @sec:ssm-wicking-lab. The narrow gaps give a high $h_\text{J}$, so the paper stays in the self-similar regime for minutes, and a phone can film it.
@@ -69,7 +73,7 @@ The radius of a drop of silicone oil of $\qty{1}{mm^3}$ on glass against the tim
 :::
 
 ::: check chk:ssm-rising-liquids
-1. Water rises 1 cm in a tube in 0.01 s. How long does it take to rise 3 cm, while the weight is small?
-2. Find the height of Jurin of a clean glass tube of the inner radius 0.1 mm, for water.
+1. Water rises 1 cm in a tube in 0.05 s. How long does it take to rise 3 cm, while the weight is small?
+2. Find the height of Jurin of a clean glass tube of the inner radius 0.02 mm, for water.
 3. A spreading drop has the radius 2 mm. How much longer must you wait for it to reach 4 mm than for it to reach 2 mm?
 :::

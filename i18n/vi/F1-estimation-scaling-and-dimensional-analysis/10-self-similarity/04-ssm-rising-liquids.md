@@ -1,7 +1,7 @@
 ---
 title: Chất lỏng dâng lên và giọt chất lỏng loang ra
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/04-ssm-rising-liquids.md
-source_hash: "8a7e3001"
+source_hash: "4bb89312"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -22,12 +22,16 @@ $$ h = \sqrt{\frac{\gamma_\mathrm{s} r_\text{t} \cos\theta}{2 \mu}\, t} . $$ {#e
 
 Nhóm dưới dấu căn có đơn vị của $D$, mét vuông trên giây. Vậy mặt của cột nước đi giống như mặt của đám mực trong @eq:ssm-width, với hệ số $\gamma_\mathrm{s} r_\text{t} \cos\theta/(2\mu)$ thay cho $2D$. Lí do cũng giống như với khuếch tán. Lực đẩy không đổi, còn lực cản tăng tỉ lệ với quãng đường đã đi. Mỗi milimét mới mất nhiều thời gian hơn milimét trước.
 
+Định luật cần thêm một điều kiện. Lúc bắt đầu, nước phải chuyển động được đã, và dòng chảy Poiseuille cần thời gian để hình thành. Với $\rho$ là khối lượng riêng của nước, thời gian khởi đầu này vào khoảng $\rho r_\text{t}^{2}/(8\mu)$. Trước thời điểm đó, quán tính của nước giới hạn sự dâng lên, và @eq:ssm-washburn chỉ đúng sau thời điểm đó. Trong một ống 0,05 mm, thời gian khởi đầu là 0,3 ms, nhưng trong một ống 0,5 mm nó là 31 ms. Đó là lí do các ống trong mục này đều hẹp.
+
 ::: example ex:ssm-tube-rise (Nước trong một ống mảnh)
-Nước ở 20 °C dâng lên trong một ống thủy tinh sạch có bán kính trong 0,25 mm. Hãy tìm thời gian để nước lên tới 1 cm và thời gian để nước lên tới 4 cm, khi trọng lượng của cột nước còn nhỏ.
+Nước ở 20 °C dâng lên trong một ống thủy tinh sạch có bán kính trong 0,05 mm. Hãy tìm thời gian để nước lên tới 1 cm và thời gian để nước lên tới 4 cm, khi trọng lượng của cột nước còn nhỏ.
 
 *Lời giải.* Với nước, $\gamma_\mathrm{s} = \qty{0.072}{N/m}$ và $\mu = \qty{1.0e-3}{Pa.s}$, và $\theta$ gần bằng không trong thủy tinh sạch. Hệ số của @eq:ssm-washburn là
-$$ \frac{\gamma_\mathrm{s} r_\text{t}}{2 \mu} = \frac{\qty{0.072}{N/m} \times \qty{0.25e-3}{m}}{2 \times \qty{1.0e-3}{Pa.s}} = \qty{9.0e-3}{m^2/s} . $$
-Với 1 cm, $t = h^{2}/\qty{9.0e-3}{m^2/s} = \qty{1.1e-2}{s}$. Với 4 cm, $t$ tăng theo thừa số $4^{2} = 16$, thành 0,18 s. Nước lấp đầy xentimét đầu tiên trong khoảng một phần trăm giây.
+$$ \frac{\gamma_\mathrm{s} r_\text{t}}{2 \mu} = \frac{\qty{0.072}{N/m} \times \qty{0.05e-3}{m}}{2 \times \qty{1.0e-3}{Pa.s}} = \qty{1.8e-3}{m^2/s} . $$
+Với 1 cm, $t = h^{2}/\qty{1.8e-3}{m^2/s} = \qty{0.056}{s}$. Với 4 cm, $t$ tăng theo thừa số $4^{2} = 16$, thành 0,89 s.
+
+*Kiểm tra.* Thời gian khởi đầu $\rho r_\text{t}^{2}/(8\mu)$ là 0,3 ms, nhỏ hơn nhiều so với 0,056 s, nên định luật đúng ngay từ xentimét đầu tiên.
 :::
 
 ## Trọng lực làm cột nước dừng lại
@@ -38,10 +42,10 @@ Khi có trọng lượng, bài toán có một chiều dài riêng, $h_\text{J}$
 $$ \tau_\text{J} = \frac{8 \mu h_\text{J}}{w r_\text{t}^{2}} , $$ {#eq:ssm-tau-jurin}
 thời gian mà cột nước cần để dâng lên một khoảng cỡ $h_\text{J}$ với tốc độ lúc đầu.
 
-@fig:ssm-tubes vẽ sự dâng lên trong các ống có bán kính 0,25 mm và 0,5 mm. Trong ống hẹp, $h_\text{J} = \qty{5.9}{cm}$ và $\tau_\text{J} = \qty{0.77}{s}$. Với ống rộng, $h_\text{J}$ chỉ bằng một nửa, và $\tau_\text{J}$ ngắn hơn 8 lần. Trong vài phần trăm giây đầu, ống hẹp đi theo @eq:ssm-washburn. Sau 1 s nước đứng ở 5,2 cm, gần $h_\text{J}$, trong khi @eq:ssm-washburn sẽ cho 9,5 cm. Lúc đầu ống rộng đầy nhanh hơn, nhưng nó dừng thấp hơn và sớm hơn.
+@fig:ssm-tubes vẽ sự dâng lên trong các ống có bán kính 0,05 mm và 0,1 mm. Trong ống hẹp, $h_\text{J} = \qty{29}{cm}$ và $\tau_\text{J} = \qty{96}{s}$. Với ống rộng, $h_\text{J}$ chỉ bằng một nửa, và $\tau_\text{J}$ ngắn hơn 8 lần, tức là 12 s. Trong giây đầu tiên, ống hẹp không lệch quá 5 % so với @eq:ssm-washburn. Sau 60 s nước đứng ở 22 cm, trong khi @eq:ssm-washburn sẽ cho 33 cm. Lúc đầu ống rộng đầy nhanh hơn, nhưng nó dừng thấp hơn và sớm hơn.
 
 ::: figure fig:ssm-tubes {fig=f1-10-tubes width=0.8}
-Độ cao của nước trong hai ống thủy tinh sạch theo thời gian, từ phương trình của dòng chảy có tính trọng lượng của cột nước. Nét đứt: định luật Lucas và Washburn, @eq:ssm-washburn. Nét chấm: các độ cao Jurin, 5,9 cm và 2,9 cm.
+Độ cao của nước trong hai ống thủy tinh sạch theo thời gian, từ phương trình của dòng chảy có tính trọng lượng của cột nước. Nét đứt: định luật Lucas và Washburn, @eq:ssm-washburn. Nét chấm: các độ cao Jurin, 29 cm và 15 cm.
 :::
 
 Một tờ giấy ăn là một mớ sợi đan rối, với các khe rộng vài chục micrômét giữa chúng. Nó giống như một bó ống hẹp và cong queo. Định luật giữ dạng $h \propto \sqrt{t}$ của nó. Nhưng hệ số phụ thuộc vào kích thước và hình dạng của các khe, và một cây thước không cho được hệ số đó. Bạn đo nó trong @sec:ssm-wicking-lab. Các khe hẹp cho một $h_\text{J}$ lớn, nên giấy ở trong chế độ tự đồng dạng trong nhiều phút, và một điện thoại quay phim được.
@@ -73,7 +77,7 @@ Bán kính của một giọt dầu silicone $\qty{1}{mm^3}$ trên kính theo th
 :::
 
 ::: check chk:ssm-rising-liquids
-1. Nước dâng 1 cm trong một ống sau 0,01 s. Nước cần bao lâu để dâng 3 cm, khi trọng lượng còn nhỏ?
-2. Hãy tìm độ cao Jurin của một ống thủy tinh sạch có bán kính trong 0,1 mm, với nước.
+1. Nước dâng 1 cm trong một ống sau 0,05 s. Nước cần bao lâu để dâng 3 cm, khi trọng lượng còn nhỏ?
+2. Hãy tìm độ cao Jurin của một ống thủy tinh sạch có bán kính trong 0,02 mm, với nước.
 3. Một giọt đang loang có bán kính 2 mm. Bạn phải chờ để nó đạt 4 mm lâu hơn bao nhiêu lần so với thời gian để nó đạt 2 mm?
 :::

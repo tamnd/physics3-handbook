@@ -71,7 +71,7 @@ A drop of silicone oil on glass has a radius of 3.0 mm after 10 minutes. (a) Use
 :::
 
 ::: exercise exr:ssm-tube-data {level=2 kind=data}
-@fig:ssm-exr-tube gives made-up readings of water that rises in a clean glass tube, in the first 10 ms. (a) Find the slope of $h^{2}$ against $t$ in square metres per second. (b) Use @eq:ssm-washburn with $\gamma_\mathrm{s} = \qty{0.072}{N/m}$, $\mu = \qty{1.0e-3}{Pa.s}$ and $\theta = 0$ to find the inner radius of the tube. (c) Find the height of Jurin and $\tau_\text{J}$ of this tube. (d) Are the readings inside the window of the root law?
+@fig:ssm-exr-tube gives made-up readings of water that rises in a clean glass tube, in the first half second. (a) Find the slope of $h^{2}$ against $t$ in square metres per second. (b) Use @eq:ssm-washburn with $\gamma_\mathrm{s} = \qty{0.072}{N/m}$, $\mu = \qty{1.0e-3}{Pa.s}$ and $\theta = 0$ to find the inner radius of the tube. (c) Find the height of Jurin and $\tau_\text{J}$ of this tube. (d) Are the readings inside the window of the root law?
 :::
 
 ::: figure fig:ssm-exr-tube {fig=f1-10-exr-tube width=0.6}
