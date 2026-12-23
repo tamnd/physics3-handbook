@@ -23,10 +23,14 @@ M31 = plane(galaxy("Andromeda"))
 assert len(G) == 102 and galaxy("Andromeda")["d_kpc"] == 783
 assert sum(1 for r in G if r["d_kpc"] != "" and r["d_kpc"] < 300) == 27
 assert abs(math.hypot(*M31) - 783 * math.cos(math.radians(galaxy("Andromeda")["glat_deg"]))) < 1
-NAMES = {"The Galaxy": "below right", "Andromeda": "above left", "Triangulum": "left", "NGC 6822": "right",
+NAMES = {"NGC 6822": "right",
          "IC 1613": "left", "WLM (Wolf-Lundmark-Melotte)": "above right", "NGC 3109": "right", "Sextans A": "left",
          "Leo A": "left"}
-SHORT = {"WLM (Wolf-Lundmark-Melotte)": "WLM", "The Galaxy": "the Galaxy"}
+HOSTS = ("The Galaxy", "Andromeda")
+SHORT = {"WLM (Wolf-Lundmark-Melotte)": "WLM"}
+# the names in the crowded groups sit in empty parts of the map (x, y in kpc), with a short leader to their dot
+LEAD = {"The Galaxy": ("the Galaxy", "right", (330.0, -230.0)), "Andromeda": ("Andromeda", "left", (-720.0, 880.0)),
+        "Triangulum": ("Triangulum", "left", (-730.0, 390.0))}
 
 ALT = ("A map of the Local Group to scale, about 2000 by 2600 kiloparsecs, with a bar of 500 kiloparsecs. The "
        "Galaxy sits in the middle, with a crowd of blue dots, its companions, inside a dashed circle of 300 "
@@ -43,9 +47,18 @@ def lg(c):
         c.circle(centre, 300.0, color="muted", width=style.CTRL, dash="dashed")
     for r in NEAR:
         p = plane(r)
-        c.point(p, color=COL[r["subgroup"]], r=1.3 if r["name"] not in ("The Galaxy", "Andromeda") else 2.4)
+        c.point(p, color=COL[r["subgroup"]], r=1.3 if r["name"] not in HOSTS else 2.4)
         if r["name"] in NAMES:
             c.text(p, SHORT.get(r["name"], r["name"]), pos=NAMES[r["name"]], gap=3, size="footnotesize")
+        if r["name"] in LEAD:
+            lab, pos, q = LEAD[r["name"]]
+            ux, uy = q[0] - p[0], q[1] - p[1]
+            s = (20.0 if r["name"] in HOSTS else 12.0) / math.hypot(ux, uy)    # from the rim of the dot
+            c.path([(p[0] + s * ux, p[1] + s * uy), q], color="ink", width=style.CTRL)
+            c.text(q, lab, pos=pos, gap=1.5, size="footnotesize", halo=True)
+    for r in NEAR:    # the two hosts again, on top of their crowds of companions
+        if r["name"] in HOSTS:
+            c.point(plane(r), color=COL[r["subgroup"]], r=2.6)
     c.path([(450, -1250), (950, -1250)], color="ink", width=style.CURVE)
     c.text((700, -1250), "500 kpc", pos="above", gap=2, size="footnotesize")
     c.arrow((800, 1250), (1000, 1250), color="ink", width=style.CTRL)
