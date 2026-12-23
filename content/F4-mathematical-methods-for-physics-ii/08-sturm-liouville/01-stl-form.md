@@ -48,7 +48,7 @@ The top is held at the hook, so $X(L) = 0$. At the lower end the tension is zero
 
 The equation has no sines. Try a power series instead, $X = \sum_k a_k x^k$. Then $(xX')' = \sum_k k^2 a_k x^{k-1}$, and the powers $x^{k-1}$ cancel only if $k^2 a_k = -\lambda a_{k-1}$. Start with $a_0 = 1$, the lower end at the height $1$:
 $$ X(x) = S(\lambda x) , \qquad S(z) = \sum_{k=0}^{\infty} \frac{(-z)^k}{(k!)^2} = 1 - z + \frac{z^2}{4} - \frac{z^3}{36} + \dots $$ {#eq:stl-chain-series}
-The series converges for every $z$, because each term is $z/k^2$ times the one before. Chapter 10 meets $S$ again as the Bessel function $J_0(2\sqrt{z})$. The top condition $S(\lambda L) = 0$ picks the modes. Sum the terms, and $S$ changes sign between $z = 1.4$ and $z = 1.5$, at $z = 1.4458$ (@fig:stl-chain-series). The next zeros are at $7.6178$ and $18.7218$.
+The series converges for every $z$, because each term is $z/k^2$ times the one before. Chapter 10 meets $S$ again as the Bessel function $J_0(2\sqrt{z})$ (math3:N23). The top condition $S(\lambda L) = 0$ picks the modes. Sum the terms, and $S$ changes sign between $z = 1.4$ and $z = 1.5$, at $z = 1.4458$ (@fig:stl-chain-series). The next zeros are at $7.6178$ and $18.7218$.
 
 ::: figure fig:stl-chain-series {fig=f4-08-chain-series width=1}
 The series of @eq:stl-chain-series for the modes of the hanging chain. (a) $S(z)$ from $z = 0$ to $z = 22$ (accent), with its first three zeros at $1.4458$, $7.6178$ and $18.7218$, and the sums of its first two, four and eight terms (dashed). Each partial sum follows $S$ for a while and then runs off. (b) The terms $z^k/(k!)^2$ at $z = 1.5$, which fall fast after the first two.

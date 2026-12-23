@@ -1,7 +1,7 @@
 ---
 title: Một dạng cho nhiều bài toán
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/01-stl-form.md
-source_hash: "8112d683"
+source_hash: "b51bb94a"
 translator: agent
 reviewed_by: ""
 ---
@@ -52,7 +52,7 @@ $$ \bigl(x\,X'\bigr)' + \lambda X = 0 , \qquad X(L) = 0 . $$ {#eq:stl-chain-mode
 
 Phương trình này không có nghiệm sin. Thay vào đó hãy thử một chuỗi luỹ thừa, $X = \sum_k a_k x^k$. Khi đó $(xX')' = \sum_k k^2 a_k x^{k-1}$, và các luỹ thừa $x^{k-1}$ chỉ triệt tiêu khi $k^2 a_k = -\lambda a_{k-1}$. Bắt đầu với $a_0 = 1$, đầu dưới ở độ cao $1$:
 $$ X(x) = S(\lambda x) , \qquad S(z) = \sum_{k=0}^{\infty} \frac{(-z)^k}{(k!)^2} = 1 - z + \frac{z^2}{4} - \frac{z^3}{36} + \dots $$ {#eq:stl-chain-series}
-Chuỗi hội tụ với mọi $z$, vì mỗi số hạng bằng $z/k^2$ lần số hạng trước. Chương 10 sẽ gặp lại $S$ dưới tên hàm Bessel $J_0(2\sqrt{z})$. Điều kiện ở đầu trên $S(\lambda L) = 0$ chọn ra các mode. Cộng các số hạng thì thấy $S$ đổi dấu giữa $z = 1{,}4$ và $z = 1{,}5$, tại $z = 1{,}4458$ (@fig:stl-chain-series). Các không điểm tiếp theo ở $7{,}6178$ và $18{,}7218$.
+Chuỗi hội tụ với mọi $z$, vì mỗi số hạng bằng $z/k^2$ lần số hạng trước. Chương 10 sẽ gặp lại $S$ dưới tên hàm Bessel $J_0(2\sqrt{z})$ (math3:N23). Điều kiện ở đầu trên $S(\lambda L) = 0$ chọn ra các mode. Cộng các số hạng thì thấy $S$ đổi dấu giữa $z = 1{,}4$ và $z = 1{,}5$, tại $z = 1{,}4458$ (@fig:stl-chain-series). Các không điểm tiếp theo ở $7{,}6178$ và $18{,}7218$.
 
 ::: figure fig:stl-chain-series {fig=f4-08-chain-series width=1}
 Chuỗi @eq:stl-chain-series cho các mode của sợi xích treo. (a) $S(z)$ từ $z = 0$ tới $z = 22$ (màu nhấn), với ba không điểm đầu tại $1{,}4458$, $7{,}6178$ và $18{,}7218$, cùng tổng của hai, bốn và tám số hạng đầu (nét đứt). Mỗi tổng riêng bám theo $S$ một quãng rồi chạy đi. (b) Các số hạng $z^k/(k!)^2$ tại $z = 1{,}5$, giảm nhanh sau hai số hạng đầu.
