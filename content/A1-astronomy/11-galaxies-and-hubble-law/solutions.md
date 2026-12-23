@@ -30,7 +30,7 @@ title: Solutions
 1. $n = 10 \times (2 - 1)/2 = 5$, so the class is E5.
 2. The size of the bulge, how far the arms are unwound and how far they break up into knots of stars.
 3. Most of them are faint dwarfs. Of the 98 with an absolute magnitude in McConnachie's list, 75 are fainter than $M_V = -14$ [@mcconnachie2012]. Hubble's list held only bright galaxies.
-4. The redshift of a galaxy grows with its distance, as the later sections of this chapter show. So the redshift stands in for the distance, and the pattern of the galaxies shows up in redshift.
+4. The redshift of a galaxy grows with its distance, as @sec:hub-hubble-law shows. So the redshift stands in for the distance, and the pattern of the galaxies shows up in redshift.
 :::
 
 ::: answer chk:hub-hubble-law

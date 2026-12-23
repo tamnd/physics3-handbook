@@ -28,7 +28,7 @@ The 24 nebulae of Hubble's Table 1 [@hubble1929, p. 169], in the data set `hubbl
 
 ## The slope of a line through the origin
 
-Write the law as $v = H d$, a line through the origin with the slope $H$. Take $n$ galaxies with distances $d_i$ and velocities $v_i$. The best slope makes the sum of the squared residuals, $S = \sum (v_i - H d_i)^2$, as small as it can be. At the minimum $\mathrm{d}S/\mathrm{d}H = -2 \sum d_i (v_i - H d_i) = 0$, so
+Write the law as $v = H d$, a line through the origin with the slope $H$. Take $n$ galaxies with distances $d_i$ and velocities $v_i$. Which slope fits them best? The best slope makes the sum of the squared residuals, $S = \sum (v_i - H d_i)^2$, as small as it can be. At the minimum $\mathrm{d}S/\mathrm{d}H = -2 \sum d_i (v_i - H d_i) = 0$, so
 $$ H = \frac{\sum d_i v_i}{\sum d_i^2} , \qquad \sigma_H = \frac{s}{\sqrt{\sum d_i^2}} , $$ {#eq:hub-slope}
 where $s$ is the spread of the residuals $v_i - H d_i$, with $n - 1$ in its mean. The error $\sigma_H$ comes from the scatter of the points about the line.
 
@@ -56,7 +56,7 @@ The velocities of 1929 were good, but the distances were not. Cosmicflows-4 give
 Hubble's distances against those of today, in the data set `cf4-hubble`. (a) The distance $d$ of each of the 24 objects in Cosmicflows-4 [@tully2023] against Hubble's distance $r$ [@hubble1929, p. 169], on logarithmic axes. The dashed line is $d = r$ and the solid line $d = 7.3\,r$, the median ratio. (b) Hubble's velocities against the modern distances. The solid line is the fit through the origin, $\qty{51.1}{km/(s Mpc)}$; the dashed line is the slope of today's law, $\qty{73.4}{km/(s Mpc)}$.
 :::
 
-Two errors made the distances short. In @sec:hub-cepheids, the zero point of the Cepheids was more than a magnitude too faint. And many of the "brightest stars" of Hubble's farther nebulae are knots of glowing gas, which outshine the brightest stars by about 1.8 magnitudes. In 1958 Allan Sandage put the two errors together at about 4.1 magnitudes [@sandage1958, p. 513]. That is a factor of $10^{4.1/5} = 6.6$ in distance, close to the median factor of 7.3.
+Why were all of them too short? Two errors worked in the same direction. In @sec:hub-cepheids, the zero point of the Cepheids was more than a magnitude too faint. And many of the "brightest stars" of Hubble's farther nebulae are knots of glowing gas, which outshine the brightest stars by about 1.8 magnitudes. In 1958 Allan Sandage put the two errors together at about 4.1 magnitudes [@sandage1958, p. 513]. That is a factor of $10^{4.1/5} = 6.6$ in distance, close to the median factor of 7.3.
 
 Panel (b) puts Hubble's own velocities against the modern distances. The fit through the origin gives $\qty{51.1}{km/(s Mpc)} \pm \qty{4.0}{km/(s Mpc)}$, and with the motion of the Sun $K = \qty{53}{km/(s Mpc)} \pm \qty{5}{km/(s Mpc)}$. Hubble's slope was too large by a factor near 8, because his distances were too short by that factor. The points scatter by $\qty{183}{km/s}$ about the line. Within $\qty{18}{Mpc}$ the expansion gives at most about $\qty{1300}{km/s}$, so the peculiar velocities of the galaxies are a large part of each velocity. Hubble saw the law in data that barely showed it.
 
@@ -76,7 +76,7 @@ In symbols the **Hubble law** reads
 $$ v = H_0\, d , $$ {#eq:hub-hubble-law}
 where $v$ is the velocity of recession and $d$ the distance. The weighted fit of @fig:hub-modern-law gives $H_0 = \qty{73.39}{km/(s Mpc)} \pm \qty{0.17}{km/(s Mpc)}$. It gives each galaxy an extra spread of $\qty{300}{km/s}$ for its peculiar velocity, and the plain fit gives 72.88. The 771 galaxies within $\qty{200}{Mpc}$ give 73.83. The subscript 0 says that this is the value today: Chapter 12 shows that the rate of expansion changes with time.
 
-The error of 0.17 is tiny, and it is not the real uncertainty. Every distance of Cosmicflows-4 rests on one zero point, from Cepheids and the tip of the red giant branch. That zero point is uncertain by about 4 percent, and it moves every distance, and so $H_0$, together. Cosmicflows-4 itself gives $H_0 = \qty{74.6}{km/(s Mpc)} \pm \qty{0.8}{km/(s Mpc)}$, with a possible systematic error of about 3 [@tully2023]. @sec:hub-distance-ladder follows the zero point down the ladder.
+Is $H_0$ then known to 0.2 percent? No: the error of 0.17 comes only from the scatter of the points. Every distance of Cosmicflows-4 rests on one zero point, from Cepheids and the tip of the red giant branch. That zero point is uncertain by about 4 percent, and it moves every distance, and so $H_0$, together. Cosmicflows-4 itself gives $H_0 = \qty{74.6}{km/(s Mpc)} \pm \qty{0.8}{km/(s Mpc)}$, with a possible systematic error of about 3 [@tully2023]. @sec:hub-distance-ladder follows the zero point down the ladder.
 
 The law also bends at large distances. At $\qty{400}{Mpc}$ the redshift is near 0.1, and $c z$ is no longer the plain velocity of @eq:hub-hubble-law. The first correction for an expanding universe raises the fit to 75.77. Chapter 12 returns to it.
 

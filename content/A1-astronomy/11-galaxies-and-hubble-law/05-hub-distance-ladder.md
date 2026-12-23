@@ -30,12 +30,12 @@ The fourth rung is the type Ia supernovae of @sec:die-supernovae. At its peak a 
 
 Type Ia supernovae are not all alike. @fig:hub-snia-curves (a) shows 11 normal ones from the Carnegie Supernova Project [@krisciunas2017], in the data set `csp-snia`. Each distance here comes from the redshift and the Hubble law with $H_0 = \qty{70}{km/(s Mpc)}$. The time is the time at the supernova, $t/(1 + z)$; Chapter 12 explains the factor. The peaks run from $M_B = -19.17$ to $-18.65$, a spread of 0.142 magnitudes. The bright ones fade more slowly.
 
-In 1993 Mark Phillips turned this into a rule [@phillips1993]. He measured the fall $\Delta m_{15}$ of the B magnitude in the 15 days after the peak. A supernova that fades fast is fainter at its peak. A straight line through the 11 peaks gives
+Can the speed of the fading then tell how bright the peak was? In 1993 Mark Phillips showed that it can [@phillips1993]. He measured the fall $\Delta m_{15}$ of the B magnitude in the 15 days after the peak. A supernova that fades fast is fainter at its peak. A straight line through the 11 peaks gives
 $$ M_B = -18.950 + 0.592\,(\Delta m_{15} - 1.1) , $$ {#eq:hub-phillips}
 with $\Delta m_{15}$ in magnitudes. Subtract the line from each peak, and the spread falls from 0.142 to 0.087 magnitudes. One corrected supernova then gives its distance to about 4 percent. The zero point $-18.950$ is only as good as the 70 that went into it. On the ladder it comes from the Cepheid galaxies instead.
 
 ::: figure fig:hub-snia-curves {fig=a1-11-snia-curves width=1}
-The light curves in B of 11 normal type Ia supernovae [@krisciunas2017], 244 nights in all, in the data set `csp-snia`. The distances come from the redshifts and the Hubble law with $H_0 = \qty{70}{km/(s Mpc)}$, and the time is $t/(1 + z)$ from the peak in B. (a) As measured: the peaks spread by 0.142 magnitudes, and the slow curves, with $\Delta m_{15}$ below 1.1, lie higher. (b) Each curve moved by $-0.592\,(\Delta m_{15} - 1.1)$ by @eq:hub-phillips, and its time divided by its stretch $s$, the width of the light curve. The peaks now spread by 0.087 magnitudes.
+The light curves in B of 11 normal type Ia supernovae [@krisciunas2017], 244 nights in all, in the data set `csp-snia`. The distances come from the redshifts and the Hubble law with $H_0 = \qty{70}{km/(s Mpc)}$, and the time is $t/(1 + z)$ from the peak in B. (a) As measured: the peaks spread by 0.142 magnitudes, and the slow curves, with $\Delta m_{15}$ below 1.1, lie higher. (b) Each curve moved by $-0.592\,(\Delta m_{15} - 1.1)$ by @eq:hub-phillips, and its time divided by its stretch, the width of the light curve. The peaks now spread by 0.087 magnitudes.
 :::
 
 ## The error of each rung
@@ -44,7 +44,7 @@ Each rung passes its zero point up to the next one, and its error goes along wit
 $$ \frac{\sigma_d}{d} = \frac{\ln 10}{5}\,\sigma , \qquad \sigma^2 = \sigma_1^2 + \sigma_2^2 + \sigma_3^2 . $$ {#eq:hub-error-sum}
 Here $\sigma_1$, $\sigma_2$ and $\sigma_3$ are the errors of three rungs in magnitudes, and $\ln 10/5 = 0.46$. Three rungs of 0.03 magnitudes each give $\sigma = 0.052$ magnitudes, a distance good to 2.4 percent. SH0ES puts the whole error of its $H_0$ at 1.4 percent, or 0.031 magnitudes [@riess2022].
 
-Random errors shrink when many objects are averaged, but a zero point does not. The 0.32 magnitudes of one Cepheid drop to 0.064 for 25 stars. But if the parallaxes of the Cepheids are off, every rung above moves with them. In @sec:hub-cepheids, another law of dust and an offset of 0.022 mas in the parallaxes moved the zero point of our fit by 0.37 magnitudes. That is 19 percent in distance. Much of the work on the ladder is the hunt for errors of this kind.
+Why not average the error away with more objects? Random errors shrink when many objects are averaged, but a zero point does not. The 0.32 magnitudes of one Cepheid drop to 0.064 for 25 stars. But if the parallaxes of the Cepheids are off, every rung above moves with them. In @sec:hub-cepheids, another law of dust and an offset of 0.022 mas in the parallaxes moved the zero point of our fit by 0.37 magnitudes. That is 19 percent in distance. Much of the work on the ladder is the hunt for errors of this kind.
 
 Other methods give other ladders. The brightest red giants, at the helium flash of @sec:die-giants, all reach nearly the same luminosity. This tip of the red giant branch can replace the Cepheids. Surface brightness fluctuations measure how grainy an elliptical galaxy looks, since a farther galaxy looks smoother. The Tully-Fisher relation ties the luminosity of a spiral to its speed of rotation, @sec:mwy-rotation. The fundamental plane does the same for ellipticals, with the spread of the speeds of their stars. These methods reach tens of thousands of galaxies, and Cosmicflows-4 joins them all on one zero point [@tully2023].
 
@@ -60,17 +60,17 @@ Since then a second method has come in. The cosmic microwave background is light
 
 Other ladders fall on both sides. Cosmicflows-4 gives $\qty{74.6}{km/(s Mpc)} \pm \qty{0.8}{km/(s Mpc)}$, with a possible systematic error of about 3 [@tully2023]. Our fit of @fig:hub-modern-law, 73.39, uses its distances. With the tip of the red giant branch in place of the Cepheids, the result is 69.8 [@freedman2019]. Its errors are 0.8 from chance and 1.7 from the method, and it lies between the two.
 
-The gap matters for the age of the universe. The Hubble time is 14.5 billion years for 67.4 and 13.4 billion years for 73.04. Either the ladder has an error larger than its makers think, or the model behind the Planck value lacks something; the question is open.
+The gap matters for the age of the universe. The Hubble time is 14.5 billion years for 67.4 and 13.4 billion years for 73.04. Which value is right? Either the ladder has an error larger than its makers think, or the model behind the Planck value lacks something; the question is open.
 
-The zero point of the Cepheids is the first suspect. If the true absolute magnitude of every Cepheid is larger by $\delta$, then by @eq:dst-distance-modulus every distance shrinks by the factor $10^{-0.2\delta}$. Since $H_0 = v/d$,
-$$ H_0' = 10^{0.2\,\delta}\, H_0 , $$ {#eq:hub-zero-point}
-where $H_0'$ is the new value. A negative $\delta$, brighter Cepheids, makes every distance larger and $H_0$ smaller.
+The zero point of the Cepheids is the first suspect. If the true absolute magnitude of every Cepheid is larger by $\Delta M$, then by @eq:dst-distance-modulus every distance shrinks by the factor $10^{-0.2\Delta M}$. Since $H_0 = v/d$,
+$$ H_0' = 10^{0.2\,\Delta M}\, H_0 , $$ {#eq:hub-zero-point}
+where $H_0'$ is the new value. A negative $\Delta M$, brighter Cepheids, makes every distance larger and $H_0$ smaller.
 
 ::: example ex:hub-zero-point (The shift that would close the tension)
-How large a shift $\delta$ of the zero point of the Cepheids brings the SH0ES value, 73.04, down to the Planck value, 67.4?
+How large a shift $\Delta M$ of the zero point of the Cepheids brings the SH0ES value, 73.04, down to the Planck value, 67.4?
 
 By @eq:hub-zero-point,
-$$ \delta = 5 \log_{10} \frac{67.4}{73.04} = -0.175 . $$
+$$ \Delta M = 5 \log_{10} \frac{67.4}{73.04} = -0.175 . $$
 The Cepheids would have to be 0.175 magnitudes brighter than SH0ES takes them, and every distance 8.4 percent larger. That is 17 times the error of 0.01 in the zero point of @eq:hub-period-luminosity, and nearly 6 times the whole error of SH0ES. Our own fit of @sec:hub-cepheids moved by twice this much with a change of dust law. SH0ES checks such choices in many ways and still finds a gap of about 5 standard deviations [@riess2022].
 :::
 
