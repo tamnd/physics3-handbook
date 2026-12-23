@@ -37,7 +37,7 @@ def opening(a, b):
     mid = np.array([0.0, yb + h / 2])
     ph.force(a, mid, (0.0, -F), kind="weight")
     a.point(tuple(mid), r=1.6)
-    a.text((0.04, yb + h / 2 - F + 0.06), "weight", pos="right", gap=3, color="series1")
+    a.text((w / 2, yb + h / 2 - F + 0.06), "weight", pos="right", gap=3, color="series1")
     a.view(-0.6, 1.45, 0.0, 2.35)
 
     b.caption = "guitar string"
