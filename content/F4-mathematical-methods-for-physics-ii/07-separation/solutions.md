@@ -155,7 +155,7 @@ title: Solutions
 
 (b) At $x = L$ the cosines are $(-1)^n$, and at $x = 0$ they are $1$. With $\tau_n = \tau_1/n^2$ and 400 terms, the far end reads \qty{10.747}{°C} after \qty{60}{s}, \qty{12.554}{°C} after \qty{120}{s} and \qty{14.641}{°C} after \qty{300}{s}. The near end reads \qty{20.221}{°C}, \qty{17.519}{°C} and \qty{15.359}{°C}. The two ends close in on \qty{15}{°C} from both sides.
 
-(c) Late on, the far end is $\qty{15}{°C} - \qty{9.0032}{K}\,e^{-t/\tau_1}$. The gap is \qty{0.5}{K} at $t = \tau_1\ln(9.0032/0.5) = \qty{93.145}{s}\times2.8907 = \qty{269.26}{s}$. The full series gives \qty{14.5003}{°C} at \qty{269.3}{s}, so the other modes are gone.
+(c) Late on, the far end is $\qty{15}{°C} - \qty{9.0032}{K}\,e^{-t/\tau_1}$. The gap is \qty{0.5}{K} at $t = \tau_1\ln(9.0032/0.5) = \qty{93.145}{s}\times2.89072 = \qty{269.26}{s}$. The full series gives \qty{14.5003}{°C} at \qty{269.3}{s}, so the other modes are gone.
 
 (d) $\sin(4\pi/4) = \sin\pi = 0$. The fourth cosine runs over half a period on the hot quarter, from $1$ down to $-1$, so its overlap with the hot part is zero.
 :::
