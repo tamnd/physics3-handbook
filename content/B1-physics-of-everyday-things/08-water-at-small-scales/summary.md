@@ -27,6 +27,34 @@ title: Summary
 - Two plates with the gap $d$ lift water to $h = 2\gamma\cos\theta_\mathrm{c}/(\rho g d)$ (@eq:srf-plates); a wedge between plates gives the hyperbola $h x$ = constant (@eq:srf-wedge).
 - Vessels of $\qty{25}{µm}$ lift water only $\qty{0.59}{m}$; trees pull water up from the leaves instead.
 
+*Slow flows.*
+
+- Viscosity is the drag between layers of a fluid that slide over one another. Plates of area $A$ a gap $d$ apart, sliding at $v$, need $F = \eta A v/d$ (@eq:srf-viscosity).
+- Water has $\eta = \qty{1.00e-3}{Pa.s}$ at $\qty{20}{°C}$, and it falls by a factor of 2.15 by $\qty{60}{°C}$. Honey is ten thousand times as viscous, but only forty percent denser.
+- The Reynolds number $\mathrm{Re} = \rho v L/\eta$ (@eq:srf-reynolds) compares the push of the fluid with the viscous drag: $3.0 \times 10^{6}$ for a swimmer, $6.0 \times 10^{-5}$ for a bacterium.
+- For $\mathrm{Re} \ll 1$ a sphere feels Stokes's drag $F = 6\pi\eta r v$ (@eq:srf-stokes) and falls at $v_\mathrm{t} = 2(\rho_\mathrm{s} - \rho_\mathrm{f})g r^2/(9\eta)$ (@eq:srf-terminal).
+- A drop of fog of $\qty{10}{µm}$ falls at $\qty{1.20}{cm/s}$. A raindrop of $\qty{1}{mm}$ falls at $\qty{6.49}{m/s}$, far below Stokes's law, since its $\mathrm{Re}$ is near 860.
+
+*Tea leaves.*
+
+- The surface of a stirred cup dips at the centre by $\Delta z = \Omega^2 R^2/(2g)$ (@eq:srf-dip), $\qty{3.22}{mm}$ for one turn each second in a cup of $\qty{4.0}{cm}$. The pressure at the wall is higher by $\rho g\,\Delta z$ at every depth.
+- The bottom slows a layer $\delta = \sqrt{\nu/\Omega}$ thick (@eq:srf-layer), $\qty{0.40}{mm}$ in the cup. The pressure step pushes this slow water inwards.
+- The secondary flow runs inwards along the bottom, up at the centre, out near the top and down the wall. It sweeps the leaves to the centre.
+- The loop carries the water through the slow layer. So the cup stops in about $H/\sqrt{\nu\Omega} = \qty{23.9}{s}$, not in the hour that viscosity by itself would need.
+- In a river bend the same flow cuts the outer bank and builds a point bar on the inner one. So bends grow into meanders.
+
+*Lab: water between glass plates.*
+
+- Two plates that form a wedge hold water along a hyperbola $h x = k$. The fit gives $\gamma\cos\theta_\mathrm{c} = k\rho g d_0/(2x_0)$.
+- Parallel plates with gaps of playing cards give $h = s/d$ and $\gamma\cos\theta_\mathrm{c} = s\rho g/2$.
+- The simulated readings give $\qty{0.0621}{N/m}$ and $\qty{0.0613}{N/m}$, which agree. Both lie below $\qty{0.0727}{N/m}$, as for glass with a contact angle near $\qty{32}{°}$.
+
+*Misconceptions.*
+
+- Surface tension is no skin, and small drops are round despite gravity, not because of it.
+- Water climbs higher in a narrow tube, and trees do not lift their water by capillary rise.
+- Honey is thick from viscosity, not weight, and tea leaves go to the centre on the secondary flow.
+
 ## Quantities
 
 | Quantity | Symbol | Formula | Unit |
@@ -39,6 +67,14 @@ title: Summary
 | thickness of a wide puddle | $e$ | $2\ell_\mathrm{c}\sin(\theta_\mathrm{c}/2)$ | $\mathrm{m}$ |
 | height of capillary rise in a tube | $h$ | $2\gamma\cos\theta_\mathrm{c}/(\rho g r)$ | $\mathrm{m}$ |
 | height of rise between two plates | $h$ | $2\gamma\cos\theta_\mathrm{c}/(\rho g d)$ | $\mathrm{m}$ |
+| viscous force between two plates | $F$ | $\eta A v/d$ | $\mathrm{N}$ |
+| Reynolds number | $\mathrm{Re}$ | $\rho v L/\eta$ | 1 |
+| Stokes's drag on a sphere | $F$ | $6\pi\eta r v$ | $\mathrm{N}$ |
+| terminal speed of a sphere | $v_\mathrm{t}$ | $2(\rho_\mathrm{s} - \rho_\mathrm{f})g r^2/(9\eta)$ | $\mathrm{m/s}$ |
+| kinematic viscosity | $\nu$ | $\eta/\rho$ | $\mathrm{m^2/s}$ |
+| dip of a stirred cup | $\Delta z$ | $\Omega^2 R^2/(2g)$ | $\mathrm{m}$ |
+| thickness of the slow layer | $\delta$ | $\sqrt{\nu/\Omega}$ | $\mathrm{m}$ |
+| spin-down time | $\tau$ | $H/\sqrt{\nu\Omega}$ | $\mathrm{s}$ |
 
 ## Symbols
 
@@ -62,3 +98,19 @@ title: Summary
 | $d$ | the gap between two plates | @sec:srf-capillary-rise |
 | $x$ | the distance from the touching edge of two plates | @sec:srf-capillary-rise |
 | $d_0$, $x_0$ | the thickness of the coin and its distance from the edge | @sec:srf-capillary-rise |
+| $\eta$ | the viscosity of a fluid | @sec:srf-viscosity |
+| $v$ | the speed of a plate or of a body in a fluid | @sec:srf-viscosity |
+| $A$ | the area of a plate | @sec:srf-viscosity |
+| $\mathrm{Re}$ | the Reynolds number | @sec:srf-viscosity |
+| $L$ | the size of a body in a fluid | @sec:srf-viscosity |
+| $\rho_\mathrm{s}$, $\rho_\mathrm{f}$ | the densities of a sphere and of the fluid around it | @sec:srf-viscosity |
+| $v_\mathrm{t}$ | the terminal speed of a sphere | @sec:srf-viscosity |
+| $\Omega$ | the angular speed of the water in a cup | @sec:srf-tea-leaves |
+| $\Delta z$ | the dip of the surface of a stirred cup | @sec:srf-tea-leaves |
+| $\nu$ | the kinematic viscosity | @sec:srf-tea-leaves |
+| $\delta$ | the thickness of the slow layer at the bottom | @sec:srf-tea-leaves |
+| $H$ | the depth of the water in a cup | @sec:srf-tea-leaves |
+| $\tau$ | the spin-down time | @sec:srf-tea-leaves |
+| $w$ | the width of a river | @sec:srf-tea-leaves |
+| $k$ | the product $h x$ of the fitted hyperbola | @sec:srf-plates-lab |
+| $s$ | the product $h d$ of the fit for parallel plates | @sec:srf-plates-lab |
