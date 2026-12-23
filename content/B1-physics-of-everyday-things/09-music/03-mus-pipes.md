@@ -27,7 +27,7 @@ $$ L_\mathrm{eff} = L + 0.6r \quad \text{for each open end} . $$ {#eq:mus-end-co
 The rule holds when the wavelength is much longer than the radius, as for the low notes of an instrument. M2 treats it in @sec:stw-end-correction. The correction is small, but the ear hears a change of a few tenths of a percent, so instrument makers must allow for it.
 
 ::: figure fig:mus-end-correction {fig=b1-09-end-correction width=0.85}
-The motion of the air in the lowest mode near the open end of a pipe of radius $r$. The curve does not stop at the rim. It runs on outside, and its node of pressure lies about $0.6r$ beyond the end. So the pipe sounds as if it had the length $L_\mathrm{eff}$.
+The change of pressure in the lowest mode near the open end of a pipe of radius $r$. The curve does not stop at the rim. It runs on outside and reaches zero about $0.6r$ beyond the end. So the pipe sounds as if it had the length $L_\mathrm{eff}$.
 :::
 
 ::: example ex:mus-flute (A flute and a closed pipe)

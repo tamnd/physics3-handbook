@@ -3,7 +3,7 @@ title: Music
 ---
 
 ::: figure fig:mus-opening {fig=b1-09-opening width=1}
-Top: a plucked guitar string as a fast camera would catch it, bent into a few gentle curves between the nut and the bridge. Bottom: the spectrum of its note, a row of peaks at one, two, three and more times the lowest frequency of $\qty{110}{Hz}$. The heights of the peaks come from a model of a string plucked a fifth of the way along. The string is drawn with its sideways motion enlarged.
+Top: a plucked guitar string as a fast camera would catch it, bent into a few gentle curves between the nut and the bridge. Bottom: the spectrum of its note, a row of peaks at one, two, three and more times the lowest frequency of $\qty{110}{Hz}$. The heights of the peaks come from a model of a string plucked a fifth of the way along, so the fifth peak is missing. The string is drawn with its sideways motion enlarged.
 :::
 
 Pluck the open A string of a guitar and listen. Then turn its tuning peg a little, so that the string pulls harder on the neck, and pluck again. The note is higher. Turn the peg the other way and the note sinks, until the string flaps and buzzes on the frets. Press the string onto a fret and the note rises once more. Each guitarist does this many times a day without a thought. To the eye the string in @fig:mus-opening is a blur. A fast camera shows that it bends into a few smooth curves at once.
