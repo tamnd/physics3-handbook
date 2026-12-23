@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="283.45pt" height="154.54pt" viewBox="0 0 283.45 154.54">
 <!-- figure t1-13-pair from figs/T1/t1-13-pair.py, function pair; fig:rgs-pair -->
-<metadata id="m3-figure">{"name": "t1-13-pair", "source": "figs/T1/t1-13-pair.py", "function": "pair", "labels": ["fig:rgs-pair"], "sha256": "61b13c68352afd2743936e93c439646bcf779db6a2934fea63cbfab3b27b5e88", "sidecar": "a3c87f5d21ef3dfcdf5c3e0ae506604d4908e92053c82b6693a3e464e3b7d396", "alt": "Two equal balls of radius r touch each other. A dashed circle of radius 2 r has its centre at the centre of the first ball and passes through the centre of the second. The ring between the first ball and the dashed circle is shaded."}</metadata>
+<metadata id="m3-figure">{"name": "t1-13-pair", "source": "figs/T1/t1-13-pair.py", "function": "pair", "labels": ["fig:rgs-pair"], "sha256": "feaab8adf49388bcd711e61ae14f0307d07b340377b38f1c88e0992c573b6cc3", "sidecar": "a3c87f5d21ef3dfcdf5c3e0ae506604d4908e92053c82b6693a3e464e3b7d396", "alt": "Two equal balls of radius r touch each other. A dashed circle of radius 2 r has its centre at the centre of the first ball and passes through the centre of the second. The ring between the first ball and the dashed circle is shaded."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

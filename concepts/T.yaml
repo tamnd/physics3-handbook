@@ -658,11 +658,13 @@
 - id: joule-thomson-effect
   term:
     en: Joule-Thomson effect
+    vi: hiệu ứng Joule-Thomson
   home: T1/13-real-gases/05-rgs-joule-thomson
   prerequisites: [enthalpy]
 - id: inversion-temperature
   term:
     en: inversion temperature
+    vi: nhiệt độ nghịch đảo
   home: T1/13-real-gases/05-rgs-joule-thomson
   prerequisites: [joule-thomson-effect]
 # Chapter 14, 14-statistics

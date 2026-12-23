@@ -1,7 +1,7 @@
 ---
 title: Điểm tới hạn
 source: content/T1-thermal-physics/13-real-gases/03-rgs-critical.md
-source_hash: "577d8534"
+source_hash: "cbeb5bac"
 translator: agent
 reviewed_by: ""
 ---
@@ -51,11 +51,11 @@ Trong đó không có $a$, cũng không có $b$. Heli và nước có cùng mộ
 Hai chất khí có cùng nhiệt độ rút gọn và cùng áp suất rút gọn thì có hệ số nén gần bằng nhau và thể tích rút gọn gần bằng nhau. Đó là **định luật các trạng thái tương ứng**. Nó đúng tốt với các chất khí có phân tử nhỏ, tròn, không có cực điện. Nó kém đúng hơn với phân tử dài và phân tử có cực như nước, và nó sai với heli và hiđrô ở nhiệt độ thấp, nơi vật lí lượng tử lên tiếng.
 :::
 
+Định luật nói nhiều hơn phương trình đã dẫn tới nó. @eq:rgs-reduced chỉ là một trong những phương trình không còn hằng số riêng của chất khí. Phương trình thật có dạng khác, nhưng nó cũng gần như một với argon, krypton, metan và ôxi (@fig:rgs-reduced). Chỉ cần tất cả chúng có phân tử cùng một kiểu hình dạng và cùng một kiểu lực là đủ. Khi đó một chất khí chỉ có hai thang đo của riêng mình, một cho kích thước và một cho độ mạnh của lực, và hai giá trị tới hạn đã dùng hết chúng.
+
 ::: figure fig:rgs-reduced {fig=t1-13-reduced width=1 interactive=rgs-corresponding}
 Định luật các trạng thái tương ứng [@lemmon2026]. (a) Mật độ của chất lỏng và chất khí khi cân bằng, vẽ theo nhiệt độ, cho tám chất lưu. (b) Cũng những điểm ấy theo đơn vị rút gọn. Chúng rơi gần như lên cùng một đường. Đường nét đứt là phương trình van der Waals. Trong hình động, bạn tự chọn chất lưu và kéo giãn hai trục.
 :::
-
-Định luật nói nhiều hơn phương trình đã dẫn tới nó. @eq:rgs-reduced chỉ là một trong những phương trình không còn hằng số riêng của chất khí. Phương trình thật có dạng khác, nhưng nó cũng gần như một với argon, krypton, metan và ôxi (@fig:rgs-reduced). Chỉ cần tất cả chúng có phân tử cùng một kiểu hình dạng và cùng một kiểu lực là đủ. Khi đó một chất khí chỉ có hai thang đo của riêng mình, một cho kích thước và một cho độ mạnh của lực, và hai giá trị tới hạn đã dùng hết chúng.
 
 ::: example ex:rgs-methane (Metan suy từ argon)
 Argon và metan có điểm tới hạn lần lượt ở \qty{150.7}{K}, \qty{4.863}{MPa} và \qty{190.6}{K}, \qty{4.599}{MPa}. Điểm sôi của argon đã biết ở mọi áp suất. Dự đoán điểm sôi của metan ở \qty{1}{atm}.

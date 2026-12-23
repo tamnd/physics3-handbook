@@ -1,7 +1,7 @@
 ---
 title: Phương trình van der Waals
 source: content/T1-thermal-physics/13-real-gases/02-rgs-van-der-waals.md
-source_hash: "0ac9ffcd"
+source_hash: "20bc9b7d"
 translator: agent
 reviewed_by: ""
 ---
@@ -58,13 +58,13 @@ Khí lí tưởng có cùng một năng lượng ở mọi thể tích. Khí th�
 $$ \left(\frac{\partial U}{\partial V}\right)_T = \frac{RT}{V_\mathrm{m} - b} - p = \frac{a}{V_\mathrm{m}^2} . $$ {#eq:rgs-internal}
 Chỉ có lực hút xuất hiện. Với một mol, năng lượng là $U = C_VT - a/V_\mathrm{m}$ cộng một hằng số, đúng như @exr:mxr-vdw-energy đã yêu cầu bạn chứng minh. Một chất khí giãn ra mà không trao đổi nhiệt và công thì phải lạnh đi, vì các phân tử của nó phải trèo ra khỏi lực hút của nhau. Độ lạnh này nhỏ khi khí loãng và lớn khi khí đặc. Cũng chính lực hút ấy làm lạnh không khí trong các máy sản xuất nitơ lỏng, khi nó chảy qua van tiết lưu ở áp suất cao.
 
-::: figure fig:rgs-isotherms {fig=t1-13-isotherms width=1 interactive=rgs-vdw}
-Các đường đẳng nhiệt của cacbon điôxit. (a) Đo được [@lemmon2026]. Dưới đường nét đứt, chất khí và chất lỏng nằm cùng nhau, và áp suất giữ nguyên. (b) Theo phương trình van der Waals ở cùng các nhiệt độ. Dưới nhiệt độ tới hạn, đường đẳng nhiệt có một chỗ uốn. Trong hình động, bạn chọn $a$, $b$ và nhiệt độ.
-:::
-
 ## Chỗ uốn
 
 Giờ hãy vẽ các đường đẳng nhiệt theo @eq:rgs-vdw (@fig:rgs-isotherms). Ở nhiệt độ cao, chúng giống như của khí lí tưởng. Dưới \qty{304}{K}, đường của cacbon điôxit có một chỗ uốn. Hãy đi từ bên phải, bắt đầu với khí loãng, và làm cho nó đặc dần. Áp suất tăng tới một cực đại, giảm xuống một cực tiểu, rồi tăng dốc đứng. Phần dốc đứng ở bên trái gần như không nhượng bộ khi bị ép. Chất lỏng xử sự đúng như vậy. Một phương trình mô tả cả chất khí lẫn chất lỏng.
+
+::: figure fig:rgs-isotherms {fig=t1-13-isotherms width=1 interactive=rgs-vdw}
+Các đường đẳng nhiệt của cacbon điôxit. (a) Đo được [@lemmon2026]. Dưới đường nét đứt, chất khí và chất lỏng nằm cùng nhau, và áp suất giữ nguyên. (b) Theo phương trình van der Waals ở cùng các nhiệt độ. Dưới nhiệt độ tới hạn, đường đẳng nhiệt có một chỗ uốn. Trong hình động, bạn chọn $a$, $b$ và nhiệt độ.
+:::
 
 Nhưng phần nằm giữa cực đại và cực tiểu không thể có thật. Ở đó áp suất tăng khi thể tích tăng. Giả sử một nửa lượng chất tình cờ co lại một chút, còn nửa kia phình ra. Áp suất giảm trong nửa bị co và tăng trong nửa phình ra. Thế là nửa phình ra ép nửa kia mạnh thêm, và sự chênh lệch lớn dần. Một trạng thái như thế tan rã ngay lập tức. Trong ống của Andrews, nó tách thành chất lỏng và chất khí.
 

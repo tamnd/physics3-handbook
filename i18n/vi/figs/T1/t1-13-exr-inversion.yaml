@@ -1,0 +1,3 @@
+# The labels of figs/T1/t1-13-exr-inversion.py in Vietnamese.
+'measured': 'số đo'
+'Pressure from 0 to 400 bar against temperature from 0 to 900 kelvin. The measured dots rise steeply from 100 kelvin to 380 bar at 234 kelvin and fall from 380 bar at 326 kelvin to zero at 607. The van der Waals line rises from zero at 95 kelvin to 306 bar at 379 and falls to zero at 852 kelvin.': 'Áp suất từ 0 tới 400 bar vẽ theo nhiệt độ từ 0 tới 900 kelvin. Các chấm đo được lên dốc đứng từ 100 kelvin tới 380 bar ở 234 kelvin, và hạ từ 380 bar ở 326 kelvin xuống không ở 607. Đường van der Waals lên từ không ở 95 kelvin tới 306 bar ở 379 rồi hạ xuống không ở 852 kelvin.'
