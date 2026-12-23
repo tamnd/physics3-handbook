@@ -47,13 +47,13 @@ The mass of one drop of water and of soapy water from the simulated readings of 
 
 The ratio of the masses is
 $$ \frac{\qty{16.0}{mg}}{\qty{37.6}{mg}} = 0.426 \pm 0.005 . $$
-By Tate's law it is the ratio of the surface tensions, $0.030/0.0728 = 0.41$. With $\gamma = \qty{0.0728}{N/m}$ for water, the readings give $\gamma = \qty{0.031}{N/m}$ for the soapy water. This is the drop weight method of measuring a surface tension: you compare a liquid with water from the same tip, and the unknown factor drops out.
+By Tate's law it is the ratio of the surface tensions, $0.030/0.0728 = 0.41$. With $\gamma = \qty{0.0728}{N/m}$ for water, the readings give $\gamma = \qty{0.031}{N/m}$ for the soapy water. This is the drop weight method of measuring a surface tension. You compare a liquid with water from the same tip, and the unknown factor drops out.
 
 Last, the size. A drop of 37.6 mg of water has a volume of $\qty{37.7}{mm^3}$. As a ball it has the radius 2.08 mm, a little less than $\ell_\mathrm{c} = \qty{2.7}{mm}$. A drop that hangs from a tip is held by its surface, so it cannot grow much past the capillary length.
 
 ## What your own drops may give
 
-A plastic dropper often gives lighter drops than its outer radius says, because water does not wet the plastic to the outer edge. Then the radius in Tate's law is smaller, and you can find it from your drops of water. Soapy water can give heavier drops than its surface tension at rest says. The soap needs some time to reach a new surface, and a drop that forms in one second can have a surface tension above 0.03 N/m. Let the drops form more slowly and see if the mass falls. A larger tip gives larger drops, nearly in proportion to $r$, as @exr:phe-tate-fit shows.
+A plastic dropper often gives lighter drops than its outer radius says, because water does not wet the plastic to the outer edge. Then the radius in Tate's law is smaller, and you can find it from your drops of water. Soapy water can give heavier drops than its surface tension at rest says. The soap needs some time to reach a new surface. A drop that forms in one second can have a surface tension above 0.03 N/m. Let the drops form more slowly and see if the mass falls. A larger tip gives larger drops, nearly in proportion to $r$, as @exr:phe-tate-fit shows.
 
 ::: check chk:phe-drops-lab
 1. 100 drops of a liquid weigh 2.45 g. Find the mass of one drop.

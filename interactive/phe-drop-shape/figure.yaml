@@ -1,0 +1,55 @@
+# F1, chapter 11, fig:phe-drops. A drop of water on wax from the equation of Young and Laplace, with the contact
+# angle 105 degrees, as figs/F1/f1-11-drops.py. The reader sets the widest half width a of the drop. The figure draws
+# the drop to a scale that fits it, with a scale bar, and dashes the thickness 2 l_c sin(theta/2) = 4.33 mm of a wide
+# puddle when it fits. At the start value, 2 mm, the drop is the second drop of the still picture, 2.18 mm high.
+inputs:
+  - key: a
+    label:
+      en: "Half width of the drop, <var>a</var> (mm)"
+      vi: "Nửa bề rộng của giọt, <var>a</var> (mm)"
+    min: 0.2
+    max: 25
+    step: 0.05
+    start: 2
+readout:
+  - key: h
+    label:
+      en: "height of the drop, <var>h</var>"
+      vi: "độ cao của giọt, <var>h</var>"
+    unit: "mm"
+    digits: 2
+  - key: bo
+    label:
+      en: "Bond number, (<var>a</var>/<var>ℓ</var><sub>c</sub>)<sup>2</sup>"
+      vi: "số Bond, (<var>a</var>/<var>ℓ</var><sub>c</sub>)<sup>2</sup>"
+    unit: ""
+    digits: 2
+  - key: ratio
+    label:
+      en: "height over half width, <var>h</var>/<var>a</var>"
+      vi: "độ cao chia cho nửa bề rộng, <var>h</var>/<var>a</var>"
+    unit: ""
+    digits: 2
+say:
+  cap:
+    en: "The Bond number is small, so the surface wins. The drop is a part of a sphere, and its height is close to 1.26 times its half width at any size."
+    vi: "Số Bond nhỏ, nên bề mặt thắng. Giọt là một phần của mặt cầu, và độ cao của nó gần bằng 1,26 lần nửa bề rộng ở mọi kích thước."
+  middle:
+    en: "The drop is near the capillary length, 2.73 mm, so its surface and its weight both matter. Its top is flattened, and it is {h} mm high."
+    vi: "Giọt có kích thước gần độ dài mao dẫn, 2,73 mm, nên cả bề mặt và trọng lượng của nó đều quan trọng. Đỉnh của nó bị dẹt, và nó cao {h} mm."
+  puddle:
+    en: "The weight wins. The drop is a flat puddle {h} mm thick, near the 4.33 mm of a wide puddle, however much water it holds."
+    vi: "Trọng lượng thắng. Giọt là một vũng dẹt dày {h} mm, gần 4,33 mm của một vũng rộng, dù nó chứa bao nhiêu nước."
+checks:
+  # The drops of fig:phe-drops: 0.62, 2.18, 3.79 and 4.57 mm high at the half widths 0.5, 2, 5 and 20 mm
+  - in: {}
+    out: {h: 2.1774552093635187, say: middle}
+  - in: {a: 0.5}
+    out: {h: 0.6222236210283123, say: cap}
+  - in: {a: 5}
+    out: {h: 3.78527887692026, say: middle}
+  - in: {a: 20}
+    out: {h: 4.573268113562678, say: puddle}
+  # A small drop is nearly a cap of a sphere, with h/a near 1 - cos 105 degrees = 1.26
+  - in: {a: 0.2}
+    out: {ratio: 1.2564605060689034, say: cap}

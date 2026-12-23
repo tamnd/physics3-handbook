@@ -1,0 +1,57 @@
+# F1, chapter 11, fig:phe-peaks. The highest mountain that rock holds, sigma_y/(rho g), against the gravity at the
+# surface, with the tallest mountains of the eleven bodies of data/F1/planet-peaks as dots, as figs/F1/f1-11-peaks.py
+# but with g in place of 1/g. The reader sets g. A ring marks the bound at g, and the body with the nearest gravity
+# is named. At the start value, the gravity of the Earth, the bound is 11.3 km.
+inputs:
+  - key: g
+    label:
+      en: "Gravity at the surface, <var>g</var> (m/s²)"
+      vi: "Gia tốc trọng trường ở bề mặt, <var>g</var> (m/s²)"
+    min: 0.1
+    max: 30
+    step: 0.01
+    start: 9.81
+readout:
+  - key: hmax
+    label:
+      en: "highest mountain, <var>h</var><sub>max</sub>"
+      vi: "ngọn núi cao nhất, <var>h</var><sub>max</sub>"
+    unit: "km"
+    digits: 1
+  - key: kea
+    label:
+      en: "times the height of Mauna Kea"
+      vi: "số lần độ cao của Mauna Kea"
+    unit: ""
+    digits: 2
+say:
+  earth:
+    en: "With this gravity, near that of the Earth and Venus, rock stands at most {hmax} km high. Mauna Kea, 10.2 km from its base, comes close to the bound."
+    vi: "Với gia tốc trọng trường này, gần với của Trái Đất và Sao Kim, đá đứng cao tối đa {hmax} km. Mauna Kea, cao 10,2 km tính từ chân, gần tới giới hạn."
+  mars:
+    en: "With this gravity, near that of Mars and Mercury, rock stands at most {hmax} km high. Olympus Mons, 21.9 km, reaches about three quarters of the bound."
+    vi: "Với gia tốc trọng trường này, gần với của Sao Hỏa và Sao Thủy, đá đứng cao tối đa {hmax} km. Olympus Mons, 21,9 km, đạt khoảng ba phần tư giới hạn."
+  small:
+    en: "With this gravity rock could stand {hmax} km high. A body of rock with this gravity is smaller than R_round, so it need not be round."
+    vi: "Với gia tốc trọng trường này, đá có thể đứng cao {hmax} km. Một thiên thể bằng đá có gia tốc trọng trường này nhỏ hơn R_round, nên nó không cần tròn."
+  strong:
+    en: "With this gravity rock stands at most {hmax} km high. A large rocky planet has low mountains."
+    vi: "Với gia tốc trọng trường này, đá đứng cao tối đa {hmax} km. Một hành tinh đá lớn có các ngọn núi thấp."
+  other:
+    en: "The bound is {hmax} km. A body also needs volcanoes or moving plates to build a mountain near it."
+    vi: "Giới hạn là {hmax} km. Một thiên thể còn cần núi lửa hoặc các mảng chuyển động để dựng một ngọn núi gần tới nó."
+checks:
+  # The start value, about the gravity of the Earth: 11.3 km, as sec:phe-mountains
+  - in: {}
+    out: {hmax: 11.326311020500624, kea: 1.1104226490686886, say: earth}
+  # sec:phe-mountains: 30 km on Mars, with g = 3.72 m/s^2
+  - in: {g: 3.72}
+    out: {hmax: 29.868578255675033, say: mars}
+  # A tenth of the gravity of the Earth gives ten times the height
+  - in: {g: 0.981}
+    out: {hmax: 113.26311020500623, say: other}
+  # Vesta, g = 0.25 m/s^2
+  - in: {g: 0.25}
+    out: {hmax: 444.44444444444446, say: small}
+  - in: {g: 25}
+    out: {hmax: 4.444444444444445, say: strong}

@@ -5,7 +5,7 @@ title: Misconceptions
 Six wrong ideas about the estimates of this chapter are common.
 
 ::: misconception mis:phe-same-shape (A large drop has the same shape as a small one)
-A drop much smaller than $\ell_\mathrm{c}$ is a part of a sphere, and a drop much wider is a flat puddle about 4 mm thick on wax. The Bond number $(L/\ell_\mathrm{c})^{2}$ sets the shape, so drops of different sizes are not scaled copies (@sec:phe-capillary).
+A drop much smaller than $\ell_\mathrm{c}$ is a part of a sphere. A drop much wider is a flat puddle about 4 mm thick on wax. The Bond number $(L/\ell_\mathrm{c})^{2}$ sets the shape, so drops of different sizes are not scaled copies (@sec:phe-capillary).
 :::
 
 ::: misconception mis:phe-skin (Surface tension is a skin on the water)

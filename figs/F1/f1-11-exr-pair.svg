@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="265.55pt" height="195.69pt" viewBox="0 0 265.55 195.69">
 <!-- figure f1-11-exr-pair from figs/F1/f1-11-exr-pair.py, function exr_pair; fig:phe-exr-pair -->
-<metadata id="m3-figure">{"name": "f1-11-exr-pair", "source": "figs/F1/f1-11-exr-pair.py", "function": "exr_pair", "labels": ["fig:phe-exr-pair"], "sha256": "c3cb311eeb0fb1f5e3d5708b47ddf0b86b25a98b0327e6387346dd096b763c29", "alt": "A graph of the energy in electronvolts, from minus 2.5 to 2 up, against the distance r in nanometres, from 0.15 to 0.6 across. A curve in the accent comes down steeply from the top near 0.19 nm, reaches its lowest point, minus 2 eV at 0.25 nm, and rises slowly toward zero at large r. A dashed parabola touches the bottom of the curve and rises on both sides, close to the curve only near 0.25 nm."}</metadata>
+<metadata id="m3-figure">{"name": "f1-11-exr-pair", "source": "figs/F1/f1-11-exr-pair.py", "function": "exr_pair", "labels": ["fig:phe-exr-pair"], "sha256": "1a7f3f1c1f98aeb2f2f75fa993374e3a22c3fe6f40bdcffb09f48c5d114207e3", "alt": "A graph of the energy in electronvolts, from minus 2.5 to 2 up, against the distance r in nanometres, from 0.15 to 0.6 across. A curve in the accent comes down steeply from the top near 0.19 nm, reaches its lowest point, minus 2 eV at 0.25 nm, and rises slowly toward zero at large r. A dashed parabola touches the bottom of the curve and rises on both sides, close to the curve only near 0.25 nm."}</metadata>
 <defs>
 <g>
 <g id="glyph-0-0">

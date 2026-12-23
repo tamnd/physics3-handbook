@@ -2,7 +2,7 @@
 title: Estimates of energy
 ---
 
-A kilogram of butter, a kilogram of petrol and a kilogram of uranium all hold energy, but in very different amounts. The amounts follow from the sizes of the atomic energies of @sec:phe-atoms. This section puts them on one ladder, and then uses the ladder for a car, a person and the Sun.
+A kilogram of butter, of petrol or of uranium holds energy, but the amounts differ by a factor of millions. The amounts follow from the sizes of the atomic energies of @sec:phe-atoms. This section puts them on one ladder, and then uses the ladder for a car, a person and the Sun.
 
 ## Energy for each kilogram
 
@@ -34,7 +34,7 @@ Is there more energy in a kilogram of butter or in a kilogram of TNT?
 
 ## A car and a person
 
-A car of 1500 kg at 100 km/h has the kinetic energy $\frac{1}{2}mv^{2} = \qty{0.58}{MJ}$. This is the energy of 13.5 g of petrol or of 19 g of butter. An engine turns about a quarter of the energy of its fuel into work, so a start to 100 km/h uses about 50 g of petrol. When the car brakes, all of this energy goes into its brakes as heat.
+A car of 1500 kg at 100 km/h has the kinetic energy $\frac{1}{2}mv^{2} = \qty{0.58}{MJ}$. This is the energy of 13.5 g of petrol or of 19 g of butter. An engine turns about a quarter of the energy of its fuel into work. So a start to 100 km/h uses about 50 g of petrol. When the car brakes, all of this energy goes into its brakes as heat.
 
 A person eats about 2000 kcal a day, or 8.4 MJ. Spread over a day this is a power of
 $$ P = \frac{\qty{8.4e6}{J}}{\qty{86400}{s}} \approx \qty{97}{W} , $$
@@ -65,7 +65,7 @@ Find how long the Sun can shine if it burns hydrogen to helium, and if it were a
 In the 19th century Kelvin had no nuclear energy. He took the energy that the Sun frees as it slowly shrinks under its own gravity, about $GM_\odot^{2}/R_\odot$. This gives a life of about 31 million years, still too short for the rocks. @fig:phe-sun puts the three lives on one axis. Each fuel gives a different life, and only the nuclear one is longer than the age of the Earth.
 
 ::: figure fig:phe-sun {fig=f1-11-sun width=0.8}
-The life of the Sun at its present power for three fuels, on a log axis of time in years: a chemical fuel like butter (about 4900 years), the energy of gravity that Kelvin used (31 million years) and hydrogen to helium in a tenth of the mass (10.5 billion years). The dashed line is the age of the Earth, 4.5 billion years.
+The life of the Sun at its present power for three fuels, on a log axis of time in years. A chemical fuel like butter lasts about 4900 years. The energy of gravity that Kelvin used lasts 31 million years, and hydrogen to helium in a tenth of the mass 10.5 billion years. The dashed line is the age of the Earth, 4.5 billion years.
 :::
 
 ::: check chk:phe-energy
