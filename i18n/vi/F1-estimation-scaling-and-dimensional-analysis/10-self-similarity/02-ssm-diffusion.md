@@ -1,7 +1,7 @@
 ---
 title: Khuếch tán và căn bậc hai của thời gian
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/02-ssm-diffusion.md
-source_hash: "1cf4e969"
+source_hash: "0a19792f"
 translator: agent:f1
 reviewed_by: ""
 ---
@@ -10,11 +10,11 @@ Mực trong nước, đường trong trà và nhiệt trong miếng thịt bò �
 
 ## Phương trình khuếch tán
 
-Xét một chất chỉ lan dọc theo $x$, như trong một ống dài hay qua một lớp rộng. Gọi $u(x, t)$ là lượng chất trên mỗi đơn vị chiều dài. Ở chỗ $u$ thay đổi dọc theo $x$, chất chảy từ nơi nhiều sang nơi ít, với thông lượng $-D\,\partial u/\partial x$. Đây là định luật Fick. Lượng chất trong một đoạn ngắn thay đổi bằng phần chảy vào trừ phần chảy ra. Gộp lại, ta được *phương trình khuếch tán*
+Xét một chất chỉ lan dọc theo $x$, như trong một ống dài hay qua một lớp rộng. Gọi $u(x, t)$ là lượng chất trên mỗi đơn vị chiều dài. Ở chỗ $u$ thay đổi dọc theo $x$, chất chảy từ nơi nhiều sang nơi ít, với thông lượng $-D\,\partial u/\partial x$ của định luật Fick. Lượng chất trong một đoạn ngắn thay đổi bằng phần chảy vào trừ phần chảy ra. Gộp lại, ta được *phương trình khuếch tán*
 $$ \frac{\partial u}{\partial t} = D\,\frac{\partial^{2} u}{\partial x^{2}} . $$ {#eq:ssm-diffusion}
 B1 suy ra cùng phương trình này cho nhiệt, @eq:cok-heat-equation, với hệ số khuếch tán nhiệt $D = k/(\rho c_p)$. Phương trình đúng khi $D$ như nhau ở mọi chỗ và mọi lúc, và khi bản thân nước không chuyển động. Một dòng chảy hay một chiếc thìa khuấy mang chất đi nhanh hơn nhiều so với khuếch tán.
 
-Phương trình không chứa chiều dài hay thời gian nào, chỉ có $D$. Điều đó thể hiện qua một phép đổi thang đo. Giả sử $u(x, t)$ là nghiệm của @eq:ssm-diffusion, và lấy một số $\lambda > 0$. Khi đó $u(\lambda x, \lambda^{2} t)$ cũng là nghiệm, vì theo quy tắc đạo hàm hàm hợp, mỗi vế nhận cùng một thừa số $\lambda^{2}$. Kéo giãn vị trí với hệ số $\lambda$ và thời gian với hệ số $\lambda^{2}$, thì một nghiệm vẫn là nghiệm. Căn bậc hai của thời gian đã có sẵn trong phương trình.
+Phương trình không chứa chiều dài hay thời gian nào, chỉ có $D$, và điều đó thể hiện qua một phép đổi thang đo. Giả sử $u(x, t)$ là nghiệm của @eq:ssm-diffusion, và lấy một số $\lambda > 0$. Khi đó $u(\lambda x, \lambda^{2} t)$ cũng là nghiệm, vì theo quy tắc đạo hàm hàm hợp, mỗi vế nhận cùng một thừa số $\lambda^{2}$. Kéo giãn vị trí với hệ số $\lambda$ và thời gian với hệ số $\lambda^{2}$, thì một nghiệm vẫn là nghiệm. Căn bậc hai của thời gian đã có sẵn trong phương trình.
 
 ## Thả chất tại một điểm
 
@@ -75,9 +75,9 @@ Phần của bước nhảy nhiệt độ đã tới qua một miếng thịt b�
 
 ## Bước đi ngẫu nhiên
 
-Vì sao khuếch tán lan theo $\sqrt{t}$? Hãy nhìn một phân tử. Nó bị các phân tử bên cạnh đẩy, lúc theo hướng này, lúc theo hướng kia. Lấy một mô hình đơn giản của điều này, một *bước đi ngẫu nhiên* trên một đường thẳng. Cứ sau mỗi thời gian $\tau$, phần tử đi một bước dài $a$ sang trái hoặc sang phải, với cơ hội bằng nhau.
+Vì sao khuếch tán lan theo $\sqrt{t}$? Hãy nhìn một phân tử, bị các phân tử bên cạnh đẩy lúc theo hướng này, lúc theo hướng kia. Lấy một mô hình đơn giản của điều này, một *bước đi ngẫu nhiên* trên một đường thẳng. Cứ sau mỗi thời gian $\tau$, phần tử đi một bước dài $a$ sang trái hoặc sang phải, với cơ hội bằng nhau.
 
-Các bước độc lập với nhau, và mỗi bước có trung bình 0 và phương sai $a^{2}$. Phương sai của các bước độc lập cộng lại. Vậy sau $N$ bước, trung bình của bình phương khoảng cách tới điểm xuất phát là $N a^{2}$, và khoảng cách căn quân phương là $a\sqrt{N}$. Với $N = t/\tau$, nó bằng $\sqrt{2Dt}$ của @eq:ssm-width khi
+Các bước độc lập với nhau, mỗi bước có trung bình 0 và phương sai $a^{2}$, và phương sai của các bước độc lập cộng lại. Vậy sau $N$ bước, trung bình của bình phương khoảng cách tới điểm xuất phát là $N a^{2}$, và khoảng cách căn quân phương là $a\sqrt{N}$. Với $N = t/\tau$, nó bằng $\sqrt{2Dt}$ của @eq:ssm-width khi
 $$ D = \frac{a^{2}}{2\tau} . $$ {#eq:ssm-walk-d}
 Nhiều phần tử được thả tại một điểm sẽ lan theo hàm Gauss của @eq:ssm-gauss. @fig:ssm-walk cho thấy điều này với 2000 phần tử mô phỏng, mỗi phần tử đi 1000 bước.
 

@@ -1,12 +1,12 @@
 ---
 title: Sóng nổ
 source: content/F1-estimation-scaling-and-dimensional-analysis/10-self-similarity/03-ssm-blast.md
-source_hash: "01350a94"
+source_hash: "1a14c5bb"
 translator: agent:f1
 reviewed_by: ""
 ---
 
-Chương 5 đã tìm ra định luật của quả cầu lửa chỉ từ các nhóm, $R = S(\gamma)(E t^{2}/\rho_0)^{1/5}$ trong @eq:bpi-blast. Với $S = 1$, các bán kính của Taylor cho 19,5 kt TNT. Các nhóm không cho được $S$. Nó ẩn trong dòng chảy của không khí phía sau mặt sóng, và dòng chảy đó là tự đồng dạng. Mục này tìm dòng chảy và hằng số, rồi tìm năng lượng của vụ thử Trinity.
+Chương 5 đã tìm ra định luật của quả cầu lửa chỉ từ các nhóm, $R = S(\gamma)(E t^{2}/\rho_0)^{1/5}$ trong @eq:bpi-blast. Với $S = 1$, các bán kính của Taylor cho 19,5 kt TNT. Các nhóm không cho được $S$: nó ẩn trong dòng chảy của không khí phía sau mặt sóng, và dòng chảy đó là tự đồng dạng. Mục này tìm dòng chảy và hằng số, rồi tìm năng lượng của vụ thử Trinity.
 
 ## Dòng chảy giữ nguyên hình dạng
 
@@ -62,7 +62,7 @@ Hãy khớp @eq:ssm-blast với 24 điểm của `taylor-trinity` từ 19,9 m tr
 *Kiểm tra.* Với $\xi_0 = 1$, Chương 5 tìm được 19,5 kt (@ex:bpi-trinity-energy), và $19.5/1.175 = 16.6$ kt. Taylor cho 16,8 kt [@taylor1950b].
 :::
 
-Độ bất định 0,4 kt chỉ đến từ độ phân tán của các điểm. Các điểm còn cho thấy một xu hướng chậm. Khi để số mũ tự do, Chương 5 tìm được $0.390 \pm 0.002$, thấp hơn $\frac{2}{5}$ khoảng bốn độ bất định. @fig:ssm-trinity-fits cho thấy xu hướng đó trên một đồ thị đã loại bỏ định luật. Nó chia mỗi bán kính cho $t^{2/5}$, nên một định luật có số mũ $\frac{2}{5}$ là một đường nằm ngang. Các điểm giảm chậm trên toàn khoảng.
+Độ bất định 0,4 kt chỉ đến từ độ phân tán của các điểm, nhưng các điểm còn cho thấy một xu hướng chậm. Khi để số mũ tự do, Chương 5 tìm được $0.390 \pm 0.002$, thấp hơn $\frac{2}{5}$ khoảng bốn độ bất định. @fig:ssm-trinity-fits cho thấy xu hướng đó trên một đồ thị đã loại bỏ định luật. Nó chia mỗi bán kính cho $t^{2/5}$, nên một định luật có số mũ $\frac{2}{5}$ là một đường nằm ngang. Các điểm giảm chậm trên toàn khoảng.
 
 ::: figure fig:ssm-trinity-fits {fig=f1-10-trinity-fits width=1}
 Bán kính của quả cầu lửa Trinity chia cho $t^{2/5}$, theo thời gian trên một trục log, từ `taylor-trinity`. Điểm đầu tiên là điểm rỗng và không có trong các phép khớp. Đường nằm ngang màu nhấn là phép khớp với số mũ $\frac{2}{5}$. Đường màu xám là phép khớp với số mũ tự do, 0,390.
@@ -76,7 +76,7 @@ Vậy năng lượng phụ thuộc vào phần của khoảng mà bạn khớp. 
 Các ước lượng năng lượng của vụ thử Trinity, theo kilôtấn TNT. Từ trên xuống: định luật sóng nổ với $\xi_0 = 1$ của Chương 5, và với $\xi_0 = 1.033$ của mục này. Thanh của ước lượng thứ hai là khoảng giữa các điểm sớm và các điểm muộn. Tiếp theo là ước lượng năm 1950 của Taylor, giá trị của Bộ Năng lượng Hoa Kỳ, và giá trị của Selby và các cộng sự cùng độ bất định của nó.
 :::
 
-Hai điều kiện là yếu. Điều kiện thứ nhất là chất khí. Trong quả cầu lửa, không khí đủ nóng để các phân tử của nó bị tách ra. Việc đó tốn năng lượng, và khi đó không khí hoạt động như một chất khí có $\gamma$ nhỏ hơn. Với $\gamma = 1.3$ và $\xi_0 = 0.974$, cùng phép khớp đó cho 22,3 kt. Điều kiện thứ hai là chính năng lượng. Định luật chỉ tính năng lượng mà không khí mang. Năng lượng rời quả cầu lửa dưới dạng ánh sáng không nằm trong $E$. Các bức ảnh không phân biệt được hai điều này. Dù vậy, chúng cho năng lượng sai khác trong khoảng một phần ba, chỉ từ một trang lập luận và một bảng các bán kính.
+Hai điều kiện là yếu. Điều kiện thứ nhất là chất khí: trong quả cầu lửa, không khí đủ nóng để các phân tử của nó bị tách ra. Việc đó tốn năng lượng, và khi đó không khí hoạt động như một chất khí có $\gamma$ nhỏ hơn. Với $\gamma = 1.3$ và $\xi_0 = 0.974$, cùng phép khớp đó cho 22,3 kt. Điều kiện thứ hai là chính năng lượng, vì định luật chỉ tính năng lượng mà không khí mang. Năng lượng rời quả cầu lửa dưới dạng ánh sáng không nằm trong $E$. Các bức ảnh không phân biệt được hai điều này. Dù vậy, chúng cho năng lượng sai khác trong khoảng một phần ba, chỉ từ một trang lập luận và một bảng các bán kính.
 
 ::: example ex:ssm-fireball-later (Quả cầu lửa tại 0,1 s)
 Dùng @eq:ssm-blast với $E = 16.6$ kt, $\rho_0 = \qty{1.2}{kg/m^3}$ và $\xi_0 = 1.033$. Hãy tìm bán kính của mặt sóng tại $t = \qty{0.1}{s}$, và kiểm tra điều kiện sóng xung kích mạnh tại đó, với $p_0 = \qty{1e5}{Pa}$.

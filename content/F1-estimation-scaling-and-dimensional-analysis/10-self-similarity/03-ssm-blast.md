@@ -2,7 +2,7 @@
 title: The blast wave
 ---
 
-Chapter 5 found the law of the fireball from the groups only, $R = S(\gamma)(E t^{2}/\rho_0)^{1/5}$ in @eq:bpi-blast. With $S = 1$, Taylor's radii gave 19.5 kt of TNT. The groups could not give $S$. It hides in the flow of the air behind the front, and that flow is self-similar. This section finds the flow and the constant, and then the energy of the Trinity test.
+Chapter 5 found the law of the fireball from the groups only, $R = S(\gamma)(E t^{2}/\rho_0)^{1/5}$ in @eq:bpi-blast. With $S = 1$, Taylor's radii gave 19.5 kt of TNT. The groups could not give $S$: it hides in the flow of the air behind the front, and that flow is self-similar. This section finds the flow and the constant, and then the energy of the Trinity test.
 
 ## The flow keeps its shape
 
@@ -58,7 +58,7 @@ Fit @eq:ssm-blast to the 24 points of `taylor-trinity` from 19.9 m on, with the 
 *Check.* With $\xi_0 = 1$, Chapter 5 found 19.5 kt (@ex:bpi-trinity-energy), and $19.5/1.175 = 16.6$ kt. Taylor gave 16.8 kt [@taylor1950b].
 :::
 
-The uncertainty of 0.4 kt comes from the scatter of the points only. The points also show a slow trend. With the exponent free, Chapter 5 found $0.390 \pm 0.002$, about four uncertainties below $\frac{2}{5}$. @fig:ssm-trinity-fits shows the trend in a plot that removes the law. It divides each radius by $t^{2/5}$, so a law with the exponent $\frac{2}{5}$ is a level line. The points fall slowly across the range.
+The uncertainty of 0.4 kt comes from the scatter of the points only, but the points also show a slow trend. With the exponent free, Chapter 5 found $0.390 \pm 0.002$, about four uncertainties below $\frac{2}{5}$. @fig:ssm-trinity-fits shows the trend in a plot that removes the law. It divides each radius by $t^{2/5}$, so a law with the exponent $\frac{2}{5}$ is a level line. The points fall slowly across the range.
 
 ::: figure fig:ssm-trinity-fits {fig=f1-10-trinity-fits width=1}
 The radius of the Trinity fireball divided by $t^{2/5}$, against the time on a log axis, from `taylor-trinity`. The first point is hollow and is not in the fits. The level line in the accent is the fit with the exponent $\frac{2}{5}$. The grey line is the fit with the exponent free, 0.390.
@@ -72,7 +72,7 @@ So the energy depends on the part of the range that you fit. The 13 points from 
 Estimates of the energy of the Trinity test, in kilotons of TNT. From the top: the blast law with $\xi_0 = 1$ from Chapter 5, and with $\xi_0 = 1.033$ of this section. The bar of the second is the range of the early and the late points. Then come Taylor's estimate of 1950, the value of the Department of Energy, and the value of Selby and colleagues with its uncertainty.
 :::
 
-Two conditions are weak. The first is the gas. In the fireball the air is hot enough to break its molecules apart. That takes energy, and the air then acts as a gas with a smaller $\gamma$. With $\gamma = 1.3$ and $\xi_0 = 0.974$, the same fit gives 22.3 kt. The second is the energy itself. The law counts only the energy that the air carries. Energy that leaves the fireball as light is not in $E$. The photographs cannot tell these two apart. Still, they give the energy to within about a third, from one page of reasoning and a table of radii.
+Two conditions are weak. The first is the gas: in the fireball the air is hot enough to break its molecules apart. That takes energy, and the air then acts as a gas with a smaller $\gamma$. With $\gamma = 1.3$ and $\xi_0 = 0.974$, the same fit gives 22.3 kt. The second is the energy itself, as the law counts only the energy that the air carries. Energy that leaves the fireball as light is not in $E$. The photographs cannot tell these two apart. Still, they give the energy to within about a third, from one page of reasoning and a table of radii.
 
 ::: example ex:ssm-fireball-later (The fireball at 0.1 s)
 Use @eq:ssm-blast with $E = 16.6$ kt, $\rho_0 = \qty{1.2}{kg/m^3}$ and $\xi_0 = 1.033$. Find the radius of the front at $t = \qty{0.1}{s}$, and test the condition of a strong shock there, with $p_0 = \qty{1e5}{Pa}$.

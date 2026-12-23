@@ -6,11 +6,11 @@ Ink in water, sugar in tea and heat in a steak all spread in the same way. Each 
 
 ## The diffusion equation
 
-Take a substance that spreads along $x$ only, as in a long tube or across a wide layer. Let $u(x, t)$ be its amount per unit length. Where $u$ changes along $x$, the substance flows from more to less, with the flux $-D\,\partial u/\partial x$. This is Fick's law. The amount in a short piece changes by what flows in minus what flows out. Together these give the *diffusion equation*
+Take a substance that spreads along $x$ only, as in a long tube or across a wide layer. Let $u(x, t)$ be its amount per unit length. Where $u$ changes along $x$, the substance flows from more to less, with the flux $-D\,\partial u/\partial x$ of Fick's law. The amount in a short piece changes by what flows in minus what flows out. Together these give the *diffusion equation*
 $$ \frac{\partial u}{\partial t} = D\,\frac{\partial^{2} u}{\partial x^{2}} . $$ {#eq:ssm-diffusion}
 B1 derives the same equation for heat, @eq:cok-heat-equation, with the thermal diffusivity $D = k/(\rho c_p)$. The equation holds when $D$ is the same everywhere and at all times, and when the water itself does not move. A current or a stirring spoon carries the substance much faster than diffusion does.
 
-The equation has no length and no time in it, only $D$. That shows in a change of scale. Suppose that $u(x, t)$ solves @eq:ssm-diffusion, and take a number $\lambda > 0$. Then $u(\lambda x, \lambda^{2} t)$ solves it too, because each side gets the same factor $\lambda^{2}$ by the chain rule. Stretch the place by $\lambda$ and the time by $\lambda^{2}$, and a solution stays a solution. The square root of the time is already in the equation.
+The equation has no length and no time in it, only $D$, and that shows in a change of scale. Suppose that $u(x, t)$ solves @eq:ssm-diffusion, and take a number $\lambda > 0$. Then $u(\lambda x, \lambda^{2} t)$ solves it too, because each side gets the same factor $\lambda^{2}$ by the chain rule. Stretch the place by $\lambda$ and the time by $\lambda^{2}$, and a solution stays a solution. The square root of the time is already in the equation.
 
 ## A point release
 
@@ -71,9 +71,9 @@ The part of the step of temperature that has arrived across a steak 3 cm thick, 
 
 ## A random walk
 
-Why does diffusion spread as $\sqrt{t}$? Look at one molecule. It is pushed by its neighbours, now one way and now the other. Take a simple model of this, a *random walk* on a line. Each time $\tau$ the walker steps a distance $a$ to the left or to the right, with equal chances.
+Why does diffusion spread as $\sqrt{t}$? Look at one molecule, pushed by its neighbours now one way and now the other. Take a simple model of this, a *random walk* on a line. Each time $\tau$ the walker steps a distance $a$ to the left or to the right, with equal chances.
 
-The steps are independent, and each has the mean 0 and the variance $a^{2}$. Variances of independent steps add. After $N$ steps the mean square distance from the start is therefore $N a^{2}$, and the root mean square distance is $a\sqrt{N}$. With $N = t/\tau$, this is $\sqrt{2Dt}$ of @eq:ssm-width when
+The steps are independent, each with the mean 0 and the variance $a^{2}$, and variances of independent steps add. After $N$ steps the mean square distance from the start is therefore $N a^{2}$, and the root mean square distance is $a\sqrt{N}$. With $N = t/\tau$, this is $\sqrt{2Dt}$ of @eq:ssm-width when
 $$ D = \frac{a^{2}}{2\tau} . $$ {#eq:ssm-walk-d}
 Many walkers released at one point spread as the Gaussian of @eq:ssm-gauss. @fig:ssm-walk shows this for 2000 simulated walkers of 1000 steps each.
 
