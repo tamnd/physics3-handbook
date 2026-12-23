@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/E3-optics/06-fresnel/notes.md
-source_hash: "ded35ee2"
+source_hash: "40517a61"
 translator: agent
 reviewed_by: ""
 ---
@@ -18,11 +18,11 @@ Năm 1815, David Brewster đo góc phân cực của nhiều vật trong suốt,
 
 ## Đi tiếp đến đâu
 
-Nửa sau của chương này tìm góc Brewster, nơi $r_\mathrm{p} = 0$, cùng với pha và sóng phù du trong phản xạ toàn phần. Chương 7 cộng các trường phản xạ từ hai mặt của màng mỏng. Khi đó cần tính đến sự đổi dấu của $r$ ở vật liệu chiết quang hơn. Điều này giải thích thấu kính có lớp phủ và bong bóng xà phòng. Chương 13 cho chiết suất thay đổi theo bước sóng và là số phức trong kim loại, nên gương phản xạ phần lớn ánh sáng. E4 dẫn ra điều kiện biên trong trường hợp tổng quát, khi có điện tích mặt và dòng điện mặt.
+Góc Brewster làm phân cực ánh chói và giúp laser giữ lại một phân cực (@sec:frs-brewster). Pha của phản xạ toàn phần tạo nên khối thoi Fresnel. Sóng phù du trong phản xạ toàn phần chiếu sáng một lớp mỏng trong kính hiển vi (@sec:frs-tir). Chương 7 cộng các trường phản xạ từ hai mặt của màng mỏng. Khi đó cần tính đến sự đổi dấu của $r$ ở vật liệu chiết quang hơn. Điều này giải thích thấu kính có lớp phủ và bong bóng xà phòng. Chương 13 cho chiết suất thay đổi theo bước sóng và là số phức trong kim loại, nên gương phản xạ phần lớn ánh sáng. E4 dẫn ra điều kiện biên trong trường hợp tổng quát, khi có điện tích mặt và dòng điện mặt.
 
 ## Dữ liệu
 
-Chiết suất của thủy tinh N-BK7, $n = 1{,}5168$ ở \qty{587.6}{nm} và 1,51509 ở \qty{632.8}{nm}, lấy từ catalô của Schott [@schott2014nbk7]. Chiết suất của nước, 1,3334, là giá trị của Daimon và Masumura gần \qty{589}{nm} [@daimon2007]. Cả hai đều lấy từ bộ dữ liệu `refractive-index`, bộ này dùng các công thức liệt kê trên refractiveindex.info [@polyanskiy2024]. Độ rọi của căn phòng và của đường phố ở @sec:frs-energy và @exr:frs-window là giá trị điển hình, không phải số đo.
+Chiết suất của thủy tinh N-BK7, $n = 1{,}5168$ ở \qty{587.6}{nm} và 1,51509 ở \qty{632.8}{nm}, lấy từ catalô của Schott [@schott2014nbk7]. Chiết suất của nước, 1,3334, là giá trị của Daimon và Masumura gần \qty{589}{nm} [@daimon2007]. Cả hai đều lấy từ bộ dữ liệu `refractive-index`, bộ này dùng các công thức liệt kê trên refractiveindex.info [@polyanskiy2024]. Chiết suất của N-BK7 trong ánh sáng lam, 1,52238 ở \qty{486.1}{nm}, và trong ánh sáng đỏ, 1,51432 ở \qty{656.3}{nm}, lấy từ cùng catalô đó. Chiết suất của silica nung chảy, 1,4570 ở \qty{632.8}{nm}, lấy từ Malitson [@malitson1965]. Độ rọi của căn phòng và của đường phố ở @sec:frs-energy và @exr:frs-window là giá trị điển hình, không phải số đo. Các số đo ở @sec:frs-brewster-lab là số đo mô phỏng.
 
 ## Các sách khác
 

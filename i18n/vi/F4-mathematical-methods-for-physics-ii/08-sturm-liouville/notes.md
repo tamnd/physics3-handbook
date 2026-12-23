@@ -9,11 +9,11 @@ reviewed_by: ""
 ## Lịch sử
 
 ::: note {for=history}
-Sợi xích treo có trước phương trình sóng. Trong một bài báo in năm 1738, Daniel Bernoulli xét một sợi chỉ xâu các hạt, rồi một sợi xích treo từ một đầu [@bernoulli1738]. Với sợi xích, ông tìm ra dạng của mỗi mode là chuỗi $S$ của @eq:stl-chain-series, và tần số thấp nhất từ nghiệm đầu tiên của chuỗi ấy. Đó là lần đầu xuất hiện hàm mà Chương 10 viết là $J_0$. Ông cũng thấy rằng sợi chỉ có $n$ hạt thì có $n$ mode.
+Sợi xích treo có trước phương trình sóng. Trong một bài báo in năm 1738, Daniel Bernoulli xét một sợi chỉ xâu các hạt, rồi một sợi xích treo từ một đầu [@bernoulli1738]. Với sợi xích, ông tìm ra dạng của mỗi mode là chuỗi $S$ của @eq:stl-chain-series, và tần số thấp nhất từ không điểm đầu tiên của chuỗi ấy. Đó là lần đầu xuất hiện hàm mà Chương 10 viết là $J_0$. Ông cũng thấy rằng sợi chỉ có $n$ hạt thì có $n$ mode.
 :::
 
 ::: note {for=history}
-Charles Sturm và Joseph Liouville đi tới dạng tổng quát qua bài toán nhiệt. Fourier đã giải phương trình truyền nhiệt trong một thanh đồng đều. Sturm xét một thanh có tiết diện và độ dẫn nhiệt thay đổi dọc theo thanh, và từ đó đi tới phương trình $(py')' + (\lambda w - q)y = 0$. Năm 1836 ông chỉ ra các không điểm của nghiệm dịch chuyển ra sao khi $\lambda$ tăng, và từ đó có cách đếm số nghiệm trong @sec:stl-eigen [@sturm1836]. Trong cùng tập của tạp chí mới do chính Liouville sáng lập, Liouville chỉ ra cách khai triển một hàm theo các mode này, với các tích phân chồng có trọng số [@liouville1836]. Lützen kể lại câu chuyện các bài báo của hai ông [@lutzen1984].
+Charles Sturm và Joseph Liouville đi tới dạng tổng quát qua bài toán nhiệt. Fourier đã giải phương trình truyền nhiệt trong một thanh đồng đều. Sturm xét một thanh có tiết diện và độ dẫn nhiệt thay đổi dọc theo thanh, và từ đó đi tới phương trình $(py')' + (\lambda w - q)y = 0$. Năm 1836 ông chỉ ra các không điểm của nghiệm dịch chuyển ra sao khi $\lambda$ tăng, và từ đó có cách đếm số không điểm trong @sec:stl-eigen [@sturm1836]. Trong cùng tập của tạp chí mới do chính Liouville sáng lập, Liouville chỉ ra cách khai triển một hàm theo các mode này, với các tích phân chồng có trọng số [@liouville1836]. Lützen kể lại câu chuyện các bài báo của hai ông [@lutzen1984].
 :::
 
 ::: note {for=history}

@@ -78,7 +78,7 @@ phbFigure("stl-rayleigh", (function () {
       out.push('<polyline class="line" points="' + pts.join(" ") + '"/>');
       out.push('<circle class="dot-a" cx="' + f(QX(a)) + '" cy="' + f(QY(m.r)) + '" r="3.5"/>');
       out.push(tx("lab", BX1 + 6, BB + 27, it("a"), "end"), tx("lab", BX0 + 6, BT - 10, it("RL"), "start"));
-      out.push(tx("num", BX1, QY(LAM1) + 13, tr.num(LAM1, 4), "end"));
+      out.push(tx("num", BX1, QY(LAM1) - 5, tr.num(LAM1, 4), "end"));
       out.push(tx("lab", 8, 14, "(a)", "start"), tx("lab", BX0 - 40, 14, "(b)", "start"));
       out.push(tx("lab a", BX1, 14, it("a") + " = " + minus(tr.num(a, 2)), "end"));
       return out.join("");

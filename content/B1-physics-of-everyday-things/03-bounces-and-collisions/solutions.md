@@ -40,7 +40,7 @@ title: Solutions
 
 ::: answer chk:bnc-stacked-balls
 1. The big ball leaves the floor at $v$ upward and meets the small ball, which still moves down at $v$. Their relative speed is $2v$. In an elastic collision with a much heavier ball the relative speed reverses, so the small ball leaves at $2v$ relative to the big ball, which moves up at $v$: $3v$ in all.
-2. By @eq:bnc-stack, $v_\mathrm{top} = (3 - 1)v/2 = v$, so the top ball rises to the drop height. The bottom ball stops: it gives all its upward speed to the top ball.
+2. By @eq:bnc-stack, $v_\mathrm{top} = (3 - 1)v/2 = v$, so the top ball rises to the drop height. The bottom ball does not stop. Balls of equal mass in an elastic collision exchange their velocities, so it moves down again at $v$, and the total momentum stays zero. The bottom ball stops at $r = 1/3$, where the top ball leaves at $2v$.
 3. $H = 9h = \qty{4.5}{m}$.
 :::
 

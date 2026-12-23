@@ -1,0 +1,67 @@
+# E3, chapter 6, fig:frs-ftir. Frustrated total internal reflection (eq:frs-ftir), computed from the boundary
+# conditions at both faces of the gap, not simulated. The reader sets the width d of the gap of air between two
+# blocks of glass with n = 1.51509 (N-BK7 at 632.8 nm) and the angle of incidence theta_1, from just past the
+# critical angle 41.3 degrees up to 80 degrees. At the start values, theta_1 = 45 degrees and d = 100 nm, the
+# picture matches the still picture, figs/E3/e3-06-ftir.py: T_s = 0.726 and 1/kappa = 262 nm.
+inputs:
+  - key: d
+    label:
+      en: "Width of the gap, <var>d</var> (nm)"
+      vi: "Bề rộng khe, <var>d</var> (nm)"
+    min: 0
+    max: 1000
+    step: 1
+    start: 100
+  - key: th
+    label:
+      en: "Angle of incidence, <var>θ</var><sub>1</sub> (degrees)"
+      vi: "Góc tới, <var>θ</var><sub>1</sub> (độ)"
+    min: 42
+    max: 80
+    step: 0.1
+    start: 45
+readout:
+  - key: kinv
+    label:
+      en: "decay length 1/<var>κ</var>"
+      vi: "độ dài suy giảm 1/<var>κ</var>"
+    unit: "nm"
+    digits: 1
+  - key: Ts
+    label:
+      en: "transmittance <var>T</var><sub>s</sub>"
+      vi: "độ truyền qua <var>T</var><sub>s</sub>"
+    unit: ""
+    digits: 4
+  - key: Tp
+    label:
+      en: "transmittance <var>T</var><sub>p</sub>"
+      vi: "độ truyền qua <var>T</var><sub>p</sub>"
+    unit: ""
+    digits: 4
+say:
+  touch:
+    en: "With no gap the two blocks act as one piece of glass: all the light goes straight on, and nothing reflects."
+    vi: "Khi không có khe, hai khối thủy tinh như một khối liền: toàn bộ ánh sáng đi thẳng, không có gì phản xạ."
+  cross:
+    en: "The field in the gap falls by e in 1/κ = {kinv} nm. It still reaches the second block, so part of the light crosses the gap and the rest reflects."
+    vi: "Trường trong khe giảm e lần sau 1/κ = {kinv} nm. Trường vẫn tới được khối thứ hai, nên một phần ánh sáng đi qua khe và phần còn lại phản xạ."
+  gone:
+    en: "The gap is many times 1/κ = {kinv} nm wide. The field dies out before the second block, and the reflection is total again."
+    vi: "Khe rộng gấp nhiều lần 1/κ = {kinv} nm. Trường tắt hẳn trước khi tới khối thứ hai, và sự phản xạ lại là toàn phần."
+# The values come from the formulas of figure.js, which are those of ftir in figs/E3/_e3_06b.py, and match the
+# text: at 45 degrees 1/kappa = 262.01 nm, T_s = 0.72556 at 100 nm and 0.077543 at 400 nm, T_p = 0.86303 at
+# 100 nm and 0.16691 at 400 nm.
+checks:
+  - in: {d: 100, th: 45}
+    out: {kinv: 262.0140267156016, Ts: 0.7255578606477541, Tp: 0.8630320446454967, Rs: 0.27444213935224593,
+          Rp: 0.13696795535450335, say: cross}
+  - in: {d: 400, th: 45}
+    out: {kinv: 262.0140267156016, Ts: 0.07754341832903713, Tp: 0.16690848421133814, say: cross}
+  - in: {d: 1000, th: 45}
+    out: {Ts: 0.0007827996138491833, Tp: 0.0018636624773428843, say: gone}
+  - in: {d: 0, th: 45}
+    out: {Ts: 1, Tp: 1, Rs: 0, Rp: 0, say: touch}
+  - in: {d: 200, th: 60}
+    out: {kinv: 118.55812822602788, Ts: 0.1266448193034583, Tp: 0.06275608706973605, say: cross}
+

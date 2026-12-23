@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/solutions.md
-source_hash: "ea4d36ac"
+source_hash: "8febed06"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,13 +31,13 @@ reviewed_by: ""
 ::: answer chk:stl-expansion
 1. Mỗi hệ số là tích phân chồng của hình dạng với mode tương ứng, chia cho chuẩn của mode đó. Các mode khác bị loại theo @eq:stl-orthogonality.
 2. $c_2 = 1$ và mọi $c_n$ khác bằng $0$. Khi đó $E_1 = \int w f^2\,\mathrm{d}x - c_1^2 N_1 = N_2$, vì mode 1 không nắm được phần nào.
-3. Năng lượng của mode $n$ mang thừa số $\omega_n^2$, tăng theo $z_n$. Mode 2 giữ \qty{0.68}{\%} trung bình bình phương, và trong năng lượng nó có trọng số lớn gấp $z_2/z_1 = 5{,}27$ lần, nên nó giữ \qty{3.45}{\%} năng lượng.
+3. Năng lượng của mode $n$ mang thừa số $\omega_n^2$, tăng theo $z_n$. Mode 2 giữ \qty{0.68}{\%} bình phương trung bình, và trong năng lượng nó có trọng số lớn gấp $z_2/z_1 = 5{,}27$ lần, nên nó giữ \qty{3.45}{\%} năng lượng.
 :::
 
 ::: answer chk:stl-rayleigh
-1. Giá trị này thấp hơn $f_1 = \qty{0.6701}{Hz}$ thật, điều mà không hàm thử nào cho được. Phép tính có chỗ sai, hoặc hàm thử không bằng không tại móc.
-2. Không, độ dốc ở đầu dưới để tự do. Có, hàm thử phải bằng không tại đầu được giữ.
-3. $(1 - u)^2$, với $RL = 1{,}667$ so với $1{,}875$. Nó dốc ở đầu dưới và phẳng ở móc, giống mode thứ nhất.
+1. Giá trị này thấp hơn $f_1 = \qty{0.6701}{Hz}$ thật, điều mà không dạng thử nào cho được. Phép tính có chỗ sai, hoặc dạng thử không bằng không tại móc.
+2. Không, độ dốc ở đầu dưới để tự do. Có, dạng thử phải bằng không tại đầu được giữ.
+3. $(1 - u)^2$, với $RL = 1{,}667$ so với $1{,}875$. Nó dốc nhất ở đầu dưới và thoải dần về phía móc, giống mode thứ nhất.
 :::
 
 ## Bài tập
@@ -108,12 +108,12 @@ Khai triển $(AP')'$ bằng quy tắc tích rồi chia cho $A$. Các nghiệm c
 
 ::: solution exr:stl-orth-1-3
 (a) Trên nửa nhẹ, với $\theta_1 + \pi$ và $\pi - \theta_1$ trong công thức tích,
-$$ \mu_1\int_0^a \sin\frac{\theta_1 x}{a}\sin\frac{\pi x}{a}\,\mathrm{d}x = \mu_1\,\frac{a}{2}\,\frac{2\pi\sin\theta_1}{\pi^2 - \theta_1^2} = \qty{1.0}{g/m}\times\qty{0.143189}{m} = \qty{0.14319}{g} . $$
+$$ \mu_1\int_0^a \sin\frac{\theta_1 x}{a}\sin\frac{\pi x}{a}\,\mathrm{d}x = \mu_1\,\frac{a}{2}\,\frac{2\pi\sin\theta_1}{\pi^2 - \theta_1^2} = \qty{1.0}{g/m}\times\qty{0.143190}{m} = \qty{0.14319}{g} . $$
 Trên nửa nặng, với $C_1C_3 = 0{,}43301$,
-$$ \mu_2\,C_1C_3\int_0^a \sin\frac{2\theta_1 s}{a}\sin\frac{2\pi s}{a}\,\mathrm{d}s = -\mu_2\,C_1C_3\,\frac{a}{2}\,\frac{\pi\sin 2\theta_1}{\pi^2 - \theta_1^2} = \qty{4.0}{g/m}\times0.43301\times\bigl(\qty{-0.082670}{m}\bigr) = \qty{-0.14319}{g} . $$
+$$ \mu_2\,C_1C_3\int_0^a \sin\frac{2\theta_1 s}{a}\sin\frac{2\pi s}{a}\,\mathrm{d}s = -\mu_2\,C_1C_3\,\frac{a}{2}\,\frac{\pi\sin 2\theta_1}{\pi^2 - \theta_1^2} = \qty{4.0}{g/m}\times0.43301\times\bigl(\qty{-0.082671}{m}\bigr) = \qty{-0.14319}{g} . $$
 Hai phần triệt tiêu nhau.
 
-(b) Không có hàm trọng, $\qty{0.143189}{m} - 0{,}43301\times\qty{0.082670}{m} = \qty{0.10739}{m}$.
+(b) Không có hàm trọng, $\qty{0.143190}{m} - 0{,}43301\times\qty{0.082671}{m} = \qty{0.10739}{m}$.
 
 (c) Vì $\sin\pi = 0$, cả hai đoạn đều bằng không tại chỗ nối, và giá trị khớp nhau với mọi $C_3$. Độ dốc cũng phải khớp: $k_1\cos\pi = -k_1$ ở phía nhẹ, và $-C_3k_2\cos 2\pi = -2C_3k_1$ ở phía nặng. Vậy $C_3 = \tfrac{1}{2}$. Nửa nặng có số sóng gấp đôi, nên chỉ cần độ lệch bằng một nửa để có cùng độ dốc.
 :::
@@ -145,7 +145,7 @@ Hai phần triệt tiêu nhau.
 :::
 
 ::: answer exr:stl-tilt-energy
-(a) $\int_0^1 (1 - u)\,u^k\,\mathrm{d}u = 1/\bigl((k + 1)(k + 2)\bigr)$. (b) $0{,}29863$, nên $c_1 = 1{,}1080$. (c) \qty{99.27}{\%} trung bình bình phương và \qty{95.68}{\%} năng lượng.
+(a) $\int_0^1 (1 - u)\,u^k\,\mathrm{d}u = 1/\bigl((k + 1)(k + 2)\bigr)$. (b) $0{,}29863$, nên $c_1 = 1{,}1080$. (c) \qty{99.27}{\%} bình phương trung bình và \qty{95.68}{\%} năng lượng.
 :::
 
 ::: solution exr:stl-tilt-energy
@@ -165,7 +165,7 @@ Hai phần triệt tiêu nhau.
 
 (b) $\Delta = \qty{5}{mm}/\qty{0.5}{m} \times 2 = 0{,}02$, nên $F_\mathrm{T}\Delta = \qty{0.08}{N}$. Với $\omega_1 = 2\pi\times\qty{19.232}{Hz} = \qty{120.84}{s^{-1}}$ và $X_1(a) = \sin\theta_1 = 0{,}81650$, tích phân chồng là $\qty{0.08}{N}\times0{,}81650/\qty{14602}{s^{-2}} = \qty{4.4734e-6}{kg.m}$. Chia cho $N_1 = \qty{1.0e-3}{kg}$ được $c_1 = \qty{4.473}{mm}$.
 
-(c) $X_3(a) = \sin\pi = 0$. Kéo tại một nút thì mode đó không nhận được gì, giống dây đàn ghi ta ở Chương 7.
+(c) $X_3(a) = \sin\pi = 0$. Kéo tại một nút thì mode đó không nhận được gì, giống dây đàn guitar ở Chương 7.
 
 (d) Độ dốc của $f$ là $\pm 0{,}01$ trên cả hai nửa, nên công là $\tfrac{1}{2}\times\qty{4.0}{N}\times10^{-4}\times\qty{1.0}{m} = \qty{2.0e-4}{J}$. Mode 1 giữ $\tfrac{1}{2}\omega_1^2c_1^2N_1 = \tfrac{1}{2}\times\qty{14602}{s^{-2}}\times(\qty{4.4733e-3}{m})^2\times\qty{1.0e-3}{kg} = \qty{1.461e-4}{J}$, tức \qty{73.0}{\%}.
 :::
@@ -183,7 +183,7 @@ Hai phần triệt tiêu nhau.
 :::
 
 ::: answer exr:stl-trials
-(a) $RL = 5/3$. (b) $15/8$. (c) $3/2$. (d) \qty{0.7195}{Hz}, \qty{0.7632}{Hz} và \qty{0.6826}{Hz}. (e) Các tích phân hữu hạn, và hàm thử bằng không tại móc.
+(a) $RL = 5/3$. (b) $15/8$. (c) $3/2$. (d) \qty{0.7195}{Hz}, \qty{0.7632}{Hz} và \qty{0.6826}{Hz}. (e) Các tích phân hữu hạn, và dạng thử bằng không tại móc.
 :::
 
 ::: solution exr:stl-trials
@@ -199,11 +199,11 @@ Hai phần triệt tiêu nhau.
 :::
 
 ::: hint exr:stl-bead
-Ở (a), hạt có trọng lượng $Mg$ và bị lực căng ở đầu dưới, $F_\mathrm{T}(0) = Mg$, kéo sang ngang. Ở (b), hàm thử thẳng có $Y(0) = 1$ và $Y' = -1/L$.
+Ở (a), hạt có trọng lượng $Mg$ và bị lực căng ở đầu dưới, $F_\mathrm{T}(0) = Mg$, kéo sang ngang. Ở (b), dạng thử thẳng có $Y(0) = 1$ và $Y' = -1/L$.
 :::
 
 ::: answer exr:stl-bead
-(a) $F_\mathrm{T} = \mu g x + Mg$, và $-M\omega^2X(0) = MgX'(0)$. (b) $RL = (1/2 + m)/(1/3 + m)$. (c) $1{,}2$, $1{,}125$, $1{,}07143$ và $1{,}01613$, cao hơn trong $\lambda$ lần lượt \qty{1.62}{\%}, \qty{0.80}{\%}, \qty{0.31}{\%} và \qty{0.02}{\%}. (d) Cả hai tiến về $1$, con lắc đơn.
+(a) $F_\mathrm{T} = \mu g x + Mg$, và $-M\omega^2X(0) = MgX'(0)$. (b) $RL = (1/2 + m)/(1/3 + m)$. (c) $1{,}2$, $1{,}125$, $1{,}07143$ và $1{,}01613$, tức $\lambda$ cao hơn lần lượt \qty{1.62}{\%}, \qty{0.80}{\%}, \qty{0.31}{\%} và \qty{0.02}{\%}. (d) Cả hai tiến về $1$, con lắc đơn.
 :::
 
 ::: solution exr:stl-bead
@@ -213,5 +213,5 @@ Hai phần triệt tiêu nhau.
 
 (c) Với $m = 0{,}5$, $1{,}2$ so với $1{,}18083$, cao hơn \qty{1.62}{\%}. Với $m = 1$, $1{,}125$ so với $1{,}11603$, cao hơn \qty{0.80}{\%}; trên sợi xích dài \qty{80}{cm} đó là \qty{0.5911}{Hz} so với \qty{0.5888}{Hz}. Với $m = 2$, $1{,}07143$ so với $1{,}06807$, \qty{0.31}{\%}. Với $m = 10$, $1{,}01613$ so với $1{,}01593$, \qty{0.02}{\%}.
 
-(d) Cả hai tiến về $\lambda_1 L = 1$, tức $\omega^2 = g/L$, con lắc đơn. Hạt nặng mang gần hết khối lượng, và trọng lượng của nó giữ lực căng gần như không đổi dọc sợi xích. Khi đó sợi xích treo thẳng trong lúc đung đưa, nên hàm thử thẳng trở thành hình dạng thật.
+(d) Cả hai tiến về $\lambda_1 L = 1$, tức $\omega^2 = g/L$, con lắc đơn. Hạt nặng mang gần hết khối lượng, và trọng lượng của nó giữ lực căng gần như không đổi dọc sợi xích. Khi đó sợi xích treo thẳng trong lúc đung đưa, nên dạng thử thẳng trở thành hình dạng thật.
 :::

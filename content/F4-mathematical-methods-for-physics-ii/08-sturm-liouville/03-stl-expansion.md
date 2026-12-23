@@ -18,7 +18,7 @@ The frequencies are no longer whole multiples of $\omega_1$, so the shape of the
 
 ## The tilted chain
 
-Lay a straight stick along a chain \qty{80}{cm} long. Turn the stick about the hook until the lower end sits a few centimetres aside, and pull the stick away. With $u = x/L$ and the swing at the lower end as the unit, the chain starts in the shape $f = 1 - u$. Its weight is $w = 1$, so the coefficients need only the norms of @fig:stl-zeros and one integral each. @eq:stl-coefficients gives
+Lay a straight stick along a chain \qty{80}{cm} long. Turn the stick about the hook until the lower end sits a few centimetres aside, and pull the stick away. With $u = x/L$ and the swing at the lower end as the unit, the chain starts in the shape $f = 1 - u$. The weight function is $w = 1$, so the coefficients need only the norms of @fig:stl-zeros and one integral each. @eq:stl-coefficients gives
 $$ c_1 = 1.10802 , \qquad c_2 = -0.13978 , \qquad c_3 = 0.04548 , \qquad c_4 = -0.02099 , $$
 with the norms $N_n/L = 0.26951$, $0.11578$, $0.07369$ and $0.05404$. The coefficients fall fast, and they change sign, because the higher modes correct the first one in turn. At the lower end every mode has the value $1$, so the sum there is $c_1 + c_2 + \dots$. After one to four terms it is $1.108$, $0.968$, $1.014$ and $0.993$ (@fig:stl-expansion).
 
@@ -44,7 +44,7 @@ How the tilt of @fig:stl-expansion shares out among the modes of the chain. (a) 
 
 ## Completeness
 
-Does the error go to zero as $N$ grows? For every Sturm-Liouville problem on a finite interval with $p > 0$ and $w > 0$, it does. Then the modes are called complete: $E_N \to 0$ for every $f$ with a finite $\int w f^2\,\mathrm{d}x$, and Bessel's inequality turns into an equality. The proof is in math3:N12, and we use the result without it. The sum converges in the mean square, which allows it to miss $f$ at single points. At a jump of $f$ it lands on the middle, and near the jump it overshoots, as the sine series of Chapter 7 did.
+Does the error go to zero as $N$ grows? For every Sturm-Liouville problem on a finite interval with $p > 0$ and $w > 0$ inside it, the error does. Then the modes are called complete: $E_N \to 0$ for every $f$ with a finite $\int w f^2\,\mathrm{d}x$, and Bessel's inequality turns into an equality. The proof is in math3:N12, and we use the result without it. The sum converges in the mean square, which allows it to miss $f$ at single points. At a jump of $f$ it lands on the middle, and near the jump it overshoots, as the sine series of Chapter 7 did.
 
 ::: check chk:stl-expansion
 1. Why can you find $c_3$ of the tilt without finding $c_1$ and $c_2$ first?

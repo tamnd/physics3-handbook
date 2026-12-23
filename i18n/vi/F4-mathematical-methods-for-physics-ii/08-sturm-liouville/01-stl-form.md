@@ -55,7 +55,7 @@ $$ X(x) = S(\lambda x) , \qquad S(z) = \sum_{k=0}^{\infty} \frac{(-z)^k}{(k!)^2}
 Chuỗi hội tụ với mọi $z$, vì mỗi số hạng bằng $z/k^2$ lần số hạng trước. Chương 10 sẽ gặp lại $S$ dưới tên hàm Bessel $J_0(2\sqrt{z})$ (math3:N23). Điều kiện ở đầu trên $S(\lambda L) = 0$ chọn ra các mode. Cộng các số hạng thì thấy $S$ đổi dấu giữa $z = 1{,}4$ và $z = 1{,}5$, tại $z = 1{,}4458$ (@fig:stl-chain-series). Các không điểm tiếp theo ở $7{,}6178$ và $18{,}7218$.
 
 ::: figure fig:stl-chain-series {fig=f4-08-chain-series width=1}
-Chuỗi @eq:stl-chain-series cho các mode của sợi xích treo. (a) $S(z)$ từ $z = 0$ tới $z = 22$ (màu nhấn), với ba không điểm đầu tại $1{,}4458$, $7{,}6178$ và $18{,}7218$, cùng tổng của hai, bốn và tám số hạng đầu (nét đứt). Mỗi tổng riêng bám theo $S$ một quãng rồi chạy đi. (b) Các số hạng $z^k/(k!)^2$ tại $z = 1{,}5$, giảm nhanh sau hai số hạng đầu.
+Chuỗi @eq:stl-chain-series cho các mode của sợi xích treo. (a) $S(z)$ từ $z = 0$ tới $z = 22$ (màu nhấn), với ba không điểm đầu tại $1{,}4458$, $7{,}6178$ và $18{,}7218$, cùng tổng của hai, bốn và tám số hạng đầu (nét đứt). Mỗi tổng riêng bám theo $S$ một quãng rồi rời xa nó. (b) Các số hạng $z^k/(k!)^2$ tại $z = 1{,}5$, giảm nhanh sau hai số hạng đầu.
 :::
 
 ::: example ex:stl-chain (Các mode của sợi xích treo)
@@ -74,7 +74,7 @@ Chu kì của mode thứ nhất là \qty{1.4922}{s}. Mode 2 bằng không ở ch
 
 Nhiệt trong một thanh cũng cho cùng loại phương trình khi tiết diện thay đổi dọc thanh. Cho thanh có diện tích $A(x)$ và được bọc xốp, để nhiệt chỉ truyền dọc theo nó. Dòng nhiệt qua một tiết diện là $-kA\,\partial T/\partial x$. Một lát giữa $x$ và $x + \Delta x$ nhận hiệu các dòng nhiệt qua hai mặt, và nhiệt dung của lát là $\rho c_p A\,\Delta x$. Vậy
 $$ \frac{\partial T}{\partial t} = \frac{D}{A}\,\frac{\partial}{\partial x}\Bigl(A\,\frac{\partial T}{\partial x}\Bigr) , \qquad D = \frac{k}{\rho c_p} . $$
-Với $A$ không đổi, đây là phương trình truyền nhiệt của Chương 7. Một mode tắt dần theo $T = X(x)\,e^{-\lambda t}$, và khi đó $(AX')' + (\lambda/D)\,A X = 0$. Diện tích xuất hiện hai lần: trong số hạng đầu nó là độ dẫn nhiệt của thanh, trong số hạng thứ hai nó là nhiệt dung. Mô hình này tốt khi tiết diện thay đổi chậm dọc thanh, để nhiệt độ gần như như nhau trên mỗi tiết diện.
+Với $A$ không đổi, đây là phương trình truyền nhiệt của Chương 7. Một mode tắt dần theo $T = X(x)\,e^{-\lambda t}$, và khi đó $(AX')' + (\lambda/D)\,A X = 0$. Diện tích xuất hiện hai lần: trong số hạng đầu nó quyết định khả năng dẫn nhiệt của thanh, trong số hạng thứ hai nó là nhiệt dung. Mô hình này tốt khi tiết diện thay đổi chậm dọc thanh, để nhiệt độ gần như như nhau trên mỗi tiết diện.
 
 ## Dạng Sturm-Liouville
 

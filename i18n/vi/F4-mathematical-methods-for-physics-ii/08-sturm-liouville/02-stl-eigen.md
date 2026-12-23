@@ -1,12 +1,12 @@
 ---
 title: Các mode thực và trực giao
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/02-stl-eigen.md
-source_hash: "da121726"
+source_hash: "1ac57b00"
 translator: agent
 reviewed_by: ""
 ---
 
-Chuỗi sin của Chương 7 dựa trên một sự kiện: hai hàm sin khác nhau có tích phân chồng lên nhau bằng không trên thanh. Các mode của sợi xích không phải hàm sin, còn các mode của sợi dây có hai mật độ bị gãy góc tại chỗ nối. Phần này chỉ ra rằng dạng @eq:stl-form cho chúng cùng tính chất ấy, miễn là đặt hàm trọng vào trong tích phân. Nó còn cho không thêm hai điều: các giá trị riêng là số thực, và mode $n$ có $n - 1$ nghiệm.
+Chuỗi sin của Chương 7 dựa trên một sự kiện: hai hàm sin khác nhau có tích phân chồng bằng không trên thanh. Các mode của sợi xích không phải hàm sin, còn mỗi mode của sợi dây có hai mật độ được ghép từ hai hàm sin khác nhau. Phần này chỉ ra rằng dạng @eq:stl-form cho chúng cùng tính chất ấy, miễn là đặt hàm trọng vào trong tích phân. Nó còn cho thêm hai điều: các giá trị riêng là số thực, và mode $n$ có $n - 1$ không điểm.
 
 ## Một toán tử đối xứng
 

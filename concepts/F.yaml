@@ -260,7 +260,7 @@
   term:
     en: Bond number
     vi: số Bond
-  home: F1/11-physics-estimates
+  home: F1/11-physics-estimates/01-phe-capillary
   prerequisites: [capillary-length, dimensionless-group]
 - id: weisskopf-estimate
   term:
@@ -268,8 +268,20 @@
     vi: ước lượng Weisskopf
   forms:
     en: [Weisskopf estimates]
-  home: F1/11-physics-estimates
+  home: F1/11-physics-estimates/03-phe-atoms
   prerequisites: [order-of-magnitude]
+- id: tates-law
+  term:
+    en: Tate's law
+    vi: định luật Tate
+  home: F1/11-physics-estimates/01-phe-capillary
+  prerequisites: [surface-tension, weight]
+- id: yield-stress
+  term:
+    en: yield stress
+    vi: giới hạn chảy
+  home: F1/11-physics-estimates/02-phe-mountains
+  prerequisites: [stress, pressure]
 - id: unit-check
   term:
     en: unit check
@@ -681,20 +693,23 @@
 - id: systematic-error
   term:
     en: systematic error
+    vi: sai số hệ thống
   forms:
     en: [systematic errors]
-  home: F2/12-systematic-errors
+  home: F2/12-systematic-errors/01-sys-what
   prerequisites: [measurement-error, measurement-correction]
 - id: unknown-systematic-effect
   term:
     en: unknown systematic effect
+    vi: hiệu ứng hệ thống chưa biết
   forms:
     en: [unknown systematic effects]
-  home: F2/12-systematic-errors
+  home: F2/12-systematic-errors/01-sys-what
   prerequisites: [systematic-error, metrological-compatibility]
 - id: blind-analysis
   term:
     en: blind analysis
+    vi: phân tích mù
   forms:
     en: [blind analyses]
   home: F2/12-systematic-errors

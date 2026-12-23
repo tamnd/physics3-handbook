@@ -1,0 +1,5 @@
+# The labels of figs/F2/f2-12-michelson-hist.py in Vietnamese.
+'$\text{count}$': '$\text{số lần}$'
+'$\text{mean} \pm 2u$': '$\text{trung bình} \pm 2u$'
+'$\text{limiting error}$': '$\text{sai số giới hạn}$'
+'A histogram of 100 values of the speed of light in km/s from 299700 to 300200 in cells of 50, counts from 0 to 30, with its peak of 30 in the cell from 299900 to 299950. Under it two horizontal bars about 299944: a short one labelled mean with 2u, and a longer one labelled limiting error, from 299893 to 299995. A dashed vertical line labelled c stands at 299792.458, in the left tail of the histogram.': 'Một biểu đồ tần suất của 100 giá trị tốc độ ánh sáng tính bằng km/s từ 299700 đến 300200 với các ô rộng 50, số lần từ 0 đến 30, đỉnh 30 ở ô từ 299900 đến 299950. Bên dưới có hai thanh nằm ngang quanh 299944: một thanh ngắn ghi trung bình với 2u, và một thanh dài hơn ghi sai số giới hạn, từ 299893 đến 299995. Một đường thẳng đứng nét đứt ghi c nằm tại 299792,458, ở đuôi bên trái của biểu đồ tần suất.'

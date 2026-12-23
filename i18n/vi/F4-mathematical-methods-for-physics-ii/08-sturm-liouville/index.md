@@ -35,7 +35,7 @@ Chương này dựa trên bốn công cụ đã học. Tích phân từng phần
 1. Với hai hàm $u$ và $v$ trên $0 \le x \le L$, hãy chứng tỏ $\int_0^L (u''v - uv'')\,\mathrm{d}x = \bigl[u'v - uv'\bigr]_0^L$. (F3, Chương 3, Tích phân từng phần)
 2. Tìm các giá trị riêng và vectơ riêng của ma trận đối xứng có các hàng $(2, 1)$ và $(1, 2)$. Kiểm tra rằng các vectơ riêng vuông góc với nhau. (F3, Chương 11, Trị riêng thực, vectơ riêng vuông góc)
 3. Một thanh cứng đồng chất dài \qty{80}{cm} dao động quanh một đầu, với $I = mL^2/3$. Tìm chu kì khi thanh lắc nhỏ. (M2, Chương 1, Con lắc vật lí)
-4. Tách biến $\partial T/\partial t = D\,\partial^2 T/\partial x^2$ trên một thanh có hai đầu ở \qty{0}{°C}. Dạng của thanh tuân theo phương trình nào, và những dạng nào khớp với hai đầu? (Chương 7, Phép đoán dạng tích)
+4. Tách biến $\partial T/\partial t = D\,\partial^2 T/\partial x^2$ trên một thanh có hai đầu ở \qty{0}{°C}. Phần phụ thuộc vào $x$ tuân theo phương trình nào, và những dạng nào khớp với hai đầu? (Chương 7, Phép đoán dạng tích)
 5. Một sợi dây căng với lực \qty{4.0}{N} có khối lượng \qty{1.0}{g} trên mỗi mét. Tìm tốc độ sóng, và tần số của mode thứ nhất của một đoạn \qty{1.0}{m} giữ ở hai đầu. (M2, Chương 8, Các mode của dây)
 :::
 

@@ -2,7 +2,7 @@
 title: Real and orthogonal modes
 ---
 
-The sine series of Chapter 7 rested on one fact: two different sines have a zero overlap on the rod. The modes of the chain are not sines, and the modes of the string of two densities have a kink at the knot. This section shows that the form @eq:stl-form gives them the same property, once the weight is put inside the integral. It gives two more facts for free: the eigenvalues are real, and mode $n$ has $n - 1$ zeros.
+The sine series of Chapter 7 rested on one fact: two different sines have a zero overlap on the rod. The modes of the chain are not sines, and each mode of the string of two densities is pieced together from two different sines. This section shows that the form @eq:stl-form gives them the same property, once the weight is put inside the integral. It gives two more facts for free: the eigenvalues are real, and mode $n$ has $n - 1$ zeros.
 
 ## A symmetric operator
 

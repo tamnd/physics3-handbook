@@ -1,0 +1,7 @@
+# Licence of the data
+
+The spectrum comes from the Legacy Archive for Microwave Background Data Analysis (LAMBDA) of NASA, <https://lambda.gsfc.nasa.gov/product/cobe/firas_monopole_get.html>. LAMBDA is part of the NASA Goddard Space Flight Center, an agency of the government of the United States. The LAMBDA pages state no licence. The acknowledgement page of LAMBDA (<https://lambda.gsfc.nasa.gov/contact/>, read on 2026-12-23) says: "There is no cost involved in the use of LAMBDA; however, if your research benefits from its use then we request that you include the following acknowledgement in your publications". CITATION.md gives that acknowledgement.
+
+The NASA page on images and media (<https://www.nasa.gov/nasa-brand-center/images-and-media/>, read on 2026-12-23) says that NASA content "generally are not subject to copyright in the United States." It also says: "You may use this material for educational or informational purposes, including photo collections, textbooks, public exhibits, computer graphical simulations and Internet Web pages." The values of the spectrum are measurements, and facts are not under copyright. The extract keeps all 43 rows and all 5 columns of the file as they stand.
+
+The CSV file of `extract/` is under the licence of the book (LICENSE). `fetch.py` and `SHA256SUMS` are under the code licence of this repository (LICENSE-CODE). The raw file is not in the repository: `fetch.py` downloads it from LAMBDA, checks its SHA-256 and writes the extract again.

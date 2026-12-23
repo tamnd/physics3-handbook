@@ -6,7 +6,7 @@ inputs:
   - key: a
     label:
       en: "Shape of the trial, <var>a</var>"
-      vi: "Dạng của hàm thử, <var>a</var>"
+      vi: "Tham số của dạng thử, <var>a</var>"
     min: -1
     max: 2
     step: 0.01
@@ -33,13 +33,13 @@ readout:
 say:
   best:
     en: "Computed from the formula. The trial lies almost on the first mode, and the quotient is only {excess} % above the true value 1.4458."
-    vi: "Tính từ công thức. Hàm thử gần như trùng với mode thứ nhất, và thương chỉ cao hơn giá trị đúng 1,4458 có {excess} %."
+    vi: "Tính từ công thức. Dạng thử gần như trùng với mode thứ nhất, và thương chỉ cao hơn giá trị đúng 1,4458 có {excess} %."
   good:
     en: "Computed from the formula. The trial misses the shape a little, and the quotient misses by {excess} %, always on the high side."
-    vi: "Tính từ công thức. Hàm thử lệch khỏi dạng mode một chút, và thương cao hơn {excess} %, lúc nào cũng lệch về phía trên."
+    vi: "Tính từ công thức. Dạng thử lệch khỏi dạng mode một chút, và thương cao hơn {excess} %, lúc nào cũng lệch về phía trên."
   poor:
     en: "Computed from the formula. The trial bends where the chain does not, and the quotient is {excess} % too high. A wrong shape still gives an upper bound."
-    vi: "Tính từ công thức. Hàm thử uốn ở chỗ sợi xích không uốn, và thương cao quá {excess} %. Một dạng sai vẫn cho một cận trên."
+    vi: "Tính từ công thức. Dạng thử uốn ở chỗ sợi xích không uốn, và thương cao hơn {excess} %. Một dạng sai vẫn cho một cận trên."
 # a = 0 is the stiff rod: RL = 1.5, 3.75 % high, 0.6826 Hz against 0.6701 Hz. The least value, 1.44603, is near
 # a = -0.39. a = 1 is 1 - u^2: 1.875, 30 % high.
 checks:

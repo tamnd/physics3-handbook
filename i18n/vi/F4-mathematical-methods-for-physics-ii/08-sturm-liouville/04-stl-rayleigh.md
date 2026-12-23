@@ -1,7 +1,7 @@
 ---
 title: Thương Rayleigh
 source: content/F4-mathematical-methods-for-physics-ii/08-sturm-liouville/04-stl-rayleigh.md
-source_hash: "e91bf848"
+source_hash: "07a932ce"
 translator: agent
 reviewed_by: ""
 ---
@@ -31,7 +31,7 @@ Dùng dạng thử thẳng $Y = 1 - x/L$ trong @eq:stl-rayleigh cho một sợi 
 
 *Lời giải.* Với sợi xích $p = x$, $q = 0$ và $w = 1$. Với $u = x/L$,
 $$ R = \frac{\int_0^L x\,(1/L)^2\,\mathrm{d}x}{\int_0^L (1 - x/L)^2\,\mathrm{d}x} = \frac{1}{L}\,\frac{\int_0^1 u\,\mathrm{d}u}{\int_0^1 (1 - u)^2\,\mathrm{d}u} = \frac{1}{L}\,\frac{1/2}{1/3} = \frac{1.5}{L} . $$
-Vậy $\lambda_1 L \le 1{,}5$, so với giá trị đúng $1{,}4458$, thấp hơn \qty{3.7}{\%}. Tần số tỉ lệ với căn bậc hai, $f = \sqrt{g R}/(2\pi) = \qty{0.6826}{Hz}$, cao hơn \qty{1.9}{\%} so với giá trị đúng \qty{0.6701}{Hz}.
+Vậy $\lambda_1 L \le 1{,}5$, so với giá trị đúng $1{,}4458$, tức là cao hơn \qty{3.7}{\%}. Tần số tỉ lệ với căn bậc hai, $f = \sqrt{g R}/(2\pi) = \qty{0.6826}{Hz}$, cao hơn \qty{1.9}{\%} so với giá trị đúng \qty{0.6701}{Hz}.
 
 *Kiểm tra.* Một sợi xích thẳng lắc như một khối là một thanh cứng treo ở một đầu. Định luật con lắc của nó, $\omega^2 = mg(L/2)/(mL^2/3) = 3g/(2L)$, cho cùng $1{,}5/L$, và chu kì \qty{1.4650}{s} so với \qty{1.4922}{s} của sợi xích. Thanh cứng lắc nhanh hơn vì nó bị buộc theo một dạng không phải dạng tự do.
 :::
@@ -44,7 +44,7 @@ Một dạng thử có chứa một số tự do thì có thể chỉnh được
 Thương Rayleigh của sợi xích treo với các dạng thử $Y = (1 - u)(1 + a u)$, trong đó $u = x/L$. (a) Mode thứ nhất (màu nhấn) và các dạng thử với $a = 0$ (nét đứt) và $a = 1$ (nét chấm), độ cao hướng lên trên trang. (b) Thương $RL$ theo $a$, không bao giờ xuống dưới $\lambda_1 L = 1{,}4458$ (đường nét đứt) và đến gần nhất, $1{,}44603$, tại $a = -0{,}39$. Trong hình động, thanh trượt đặt $a$ từ $-1$ tới $2$, và ô số liệu cho $RL$ cùng tần số của một sợi xích dài \qty{80}{cm}.
 :::
 
-Dạng thử $1 - u^2$ là một lời cảnh báo. Nó cong sai chiều: phẳng ở đầu dưới và dốc ở móc, trong khi mode thứ nhất dốc ở đầu dưới và phẳng gần móc. Thương của dạng này là $1{,}875$, cao hơn \qty{30}{\%}. Một dạng thử tốt đi theo vật lí: sợi xích cong nhiều nhất nơi lực căng nhỏ nhất, gần đầu dưới.
+Dạng thử $1 - u^2$ là một lời cảnh báo. Nó cong sai chiều: phẳng ở đầu dưới và dốc ở móc, trong khi mode thứ nhất dốc nhất ở đầu dưới và bớt dốc gần móc. Thương của dạng này là $1{,}875$, cao hơn \qty{30}{\%}. Một dạng thử tốt đi theo vật lí: sợi xích cong nhiều nhất nơi lực căng nhỏ nhất, gần đầu dưới.
 
 Cùng ý tưởng ấy cho tần số của một con lắc. @fig:stl-pendulum so sánh ba vật dài \qty{80}{cm}: một quả nặng trên sợi chỉ nhẹ, một thanh cứng và sợi xích. Quả nặng, với toàn bộ khối lượng ở đầu xa, có chu kì \qty{1.794}{s}. Thanh và sợi xích mang khối lượng gần móc hơn, nên chúng lắc nhanh hơn, và thanh là cận Rayleigh của sợi xích.
 

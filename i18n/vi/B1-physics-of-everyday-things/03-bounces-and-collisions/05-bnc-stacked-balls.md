@@ -1,7 +1,7 @@
 ---
 title: Những quả bóng chồng lên nhau
 source: content/B1-physics-of-everyday-things/03-bounces-and-collisions/05-bnc-stacked-balls.md
-source_hash: "d027b9df"
+source_hash: "217c1b5c"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,7 +30,7 @@ Với các quả bóng đàn hồi, $e = 1$, @eq:bnc-stack cho $v_\mathrm{top} =
 @fig:bnc-stack-ratio cho thấy @eq:bnc-stack-height theo tỉ số khối lượng với ba giá trị của $e$. Độ cao giảm nhanh khi $e$ giảm, vì $e$ xuất hiện hai lần, một lần ở sàn và một lần giữa hai quả bóng, và sau đó tốc độ còn được bình phương.
 
 ::: figure fig:bnc-stack-ratio {fig=b1-03-stack-ratio width=0.8 interactive=bnc-stack}
-Độ cao $H$ của quả bóng trên, tính theo số lần độ cao thả $h$, theo tỉ số khối lượng $r = m/M$, từ @eq:bnc-stack-height khi không có không khí. Ba đường cong ứng với $e = 1$, $0{,}9$ và $0{,}8$. Tại $r = 0$ chúng bắt đầu ở $9$, $6{,}81$ và $5{,}02$. Tại $r = 1$, quả bóng trên đàn hồi lại nâng lên tới $h$, như thể nó đã nảy lên từ sàn.
+Độ cao $H$ của quả bóng trên, tính theo số lần độ cao thả $h$, theo tỉ số khối lượng $r = m/M$, từ @eq:bnc-stack-height khi không có không khí. Ba đường cong ứng với $e = 1$, $0{,}9$ và $0{,}8$. Tại $r = 0$ chúng bắt đầu ở $9$, $6{,}81$ và $5{,}02$. Tại $r = 1$, quả bóng trên đàn hồi lại nảy lên tới $h$, như thể nó đã nảy lên từ sàn. Trong hình động, các thanh trượt đặt $r$ và $e$. Các tốc độ sau va chạm và độ cao của quả bóng trên thay đổi theo.
 :::
 
 ::: example ex:bnc-pingpong (Một quả bóng bàn trên một quả bóng rổ)

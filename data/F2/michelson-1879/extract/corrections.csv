@@ -1,0 +1,42 @@
+number,quantity,value_printed,unit,page,what
+1,preliminary result 1878,186500 ± 300,miles per second,115,"Mean of the preliminary experiments of 1878, printed also as 300140 kilometers per second."
+2,preliminary result 1878,300140,km/s,115,The same mean in kilometers per second.
+3,"steel tape, corrected length",100.006,feet,125,Length of the nominal 100 foot tape after its comparison with the copy of the standard yard.
+4,correction for length of tape,+0.12,feet,127,Correction to the distance for the tape length.
+5,correction for stretch of tape,+0.33,feet,128,Correction for the whole distance; the stretch for 10 pounds is 5.1 mm = 0.0167 feet per tape length.
+6,mean of five measurements of the distance,1985.082,feet,128,Caps of the piers; allowance made for temperature in each measurement.
+7,cap of pier to revolving mirror,+.70,feet,128,Added to the mean distance.
+8,true distance between mirrors,1986.23,feet,128,"1985.082 + .70 + .33 + .12 = 1986.232, printed to two decimals."
+9,"D, twice the distance between the mirrors",3972.46,feet,133,Used in the formulae.
+10,"rate of standard Ut3 fork, first determination",256.072,vibrations per second at 65° Fahr.,129,Mean of the first determination; repeated as the result of the first determination on p. 132.
+11,"rate of standard fork, second determination",256.094,vibrations per second,132,Mean of the second determination before the correction for support and scrape.
+12,effect of support and scrape,- .026,vibrations per second,132,"Correction applied to the second determination, giving the corrected mean 256.068."
+13,"rate of standard fork, final value",256.070,vibrations per second at 65° Fahr.,132,Mean of 256.072 and 256.068; used in the formulae of p. 133.
+14,rate of standard fork including earlier work,256.089,vibrations per second,132,Mean if earlier work and Mayer's first result are included; Michelson does not use it.
+15,log sec alpha,.00008,,133,"Included in log c′; alpha is the inclination of the plane of rotation, tan alpha = 0.02 (0.015 in the last twelve observations)."
+16,log c′,.51607,,133,"Constant of formula (3), tan phi = c′ d T / r; .51603 in the last twelve observations. The characteristic is not printed; tan phi comes out right with log c′ = .51607 - 3."
+17,log c,.49670,,133,"Constant of formula (4), V = c n / phi in seconds of arc, with V in km/s. The characteristic is not printed; V comes out right with log c = 6.49670."
+18,error of D,.00004,fraction of the result,140,Greatest error due to the distance.
+19,probable error of the fork rate,.000016,fraction of the result,140,
+20,error of n,.00002,fraction of the result,140,The error in the measurement of n was less than this.
+21,error of the value of one turn of the screw,.00005,fraction of the result,140,
+22,error of r,.00004,fraction of the result,141,"Greatest error of the radius, as for D."
+23,temperature correction to tan phi,-.000003 t,per degree Fahr.,141,"Screw -.0000066, brass scale +.0000105, steel tape +.0000066 per degree."
+24,temperature difference,75.6-62.5 = 13.1,degrees Fahr.,141,Average temperature of the experiments minus 62.5.
+25,correction to phi,-.000003×13.1 = -.00004,fraction,141,"phi is divided by 1.00004, so the result is multiplied by 1.00004."
+26,correction for temperature,+12,km/s,141,"Added to the mean of the table. Michelson withdrew it in 1891 (Vol. II, p. 243)."
+27,greatest error of phi,.00009,fraction of the result,141,Excluding the temperature correction.
+28,total constant error,.00015,fraction of the result,141,"In the most unfavorable case, all errors in the same direction."
+29,probable error of the result,.00002,fraction of the result,141,
+30,limiting value of the error of the final result,±.00017,fraction of the result,141,Total constant error plus the probable error.
+31,limiting error,±51,km/s,141,The same in kilometers per second.
+32,correction for vacuo,+80,km/s,141,Speed in air times the index of refraction of air at the temperature of the experiments.
+33,mean value of V from the tables,299852,km/s in air,141,
+34,velocity of light in air,299864,km/s,141,299852 + 12.
+35,velocity of light in vacuo,299944±51,km/s,141,299864 + 80.
+36,final value,299940,km/s,141,Printed also as 186380 miles per second.
+37,final value,186380,miles per second,141,
+38,first error of 1879,hypothenuse,,"Vol. II, 243",In measuring r the hypothenuse of a triangle was measured instead of the base.
+39,second error of 1879,correction on page 141 for phi,,"Vol. II, 243",The correction on page 141 for phi should be omitted.
+40,correction for the two errors,34,km/s,"Vol. II, 244",Reduces the result by 34 kilometers.
+41,revised result of 1879,299910 ± 50,km/s,"Vol. II, 244","Printed as the previous result, beside the present result 299853 ± 60 of Cleveland, 1882."

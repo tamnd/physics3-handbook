@@ -33,7 +33,7 @@ title: Solutions
 ::: answer chk:stl-rayleigh
 1. It is below the true $f_1 = \qty{0.6701}{Hz}$, which no trial can give. The sum has a slip, or the trial is not zero at the hook.
 2. No, the slope at the lower end is free. Yes, the trial must vanish at the held end.
-3. $(1 - u)^2$, with $RL = 1.667$ against $1.875$. It is steep at the lower end and flat at the hook, as the first mode is.
+3. $(1 - u)^2$, with $RL = 1.667$ against $1.875$. It is steepest at the lower end and flattens toward the hook, as the first mode does.
 :::
 
 ## Exercises
@@ -104,12 +104,12 @@ Expand $(AP')'$ with the product rule and divide by $A$. The roots of $s^2 + s/\
 
 ::: solution exr:stl-orth-1-3
 (a) On the light half, with $\theta_1 + \pi$ and $\pi - \theta_1$ in the product formula,
-$$ \mu_1\int_0^a \sin\frac{\theta_1 x}{a}\sin\frac{\pi x}{a}\,\mathrm{d}x = \mu_1\,\frac{a}{2}\,\frac{2\pi\sin\theta_1}{\pi^2 - \theta_1^2} = \qty{1.0}{g/m}\times\qty{0.143189}{m} = \qty{0.14319}{g} . $$
+$$ \mu_1\int_0^a \sin\frac{\theta_1 x}{a}\sin\frac{\pi x}{a}\,\mathrm{d}x = \mu_1\,\frac{a}{2}\,\frac{2\pi\sin\theta_1}{\pi^2 - \theta_1^2} = \qty{1.0}{g/m}\times\qty{0.143190}{m} = \qty{0.14319}{g} . $$
 On the heavy half, with $C_1C_3 = 0.43301$,
-$$ \mu_2\,C_1C_3\int_0^a \sin\frac{2\theta_1 s}{a}\sin\frac{2\pi s}{a}\,\mathrm{d}s = -\mu_2\,C_1C_3\,\frac{a}{2}\,\frac{\pi\sin 2\theta_1}{\pi^2 - \theta_1^2} = \qty{4.0}{g/m}\times0.43301\times\bigl(\qty{-0.082670}{m}\bigr) = \qty{-0.14319}{g} . $$
+$$ \mu_2\,C_1C_3\int_0^a \sin\frac{2\theta_1 s}{a}\sin\frac{2\pi s}{a}\,\mathrm{d}s = -\mu_2\,C_1C_3\,\frac{a}{2}\,\frac{\pi\sin 2\theta_1}{\pi^2 - \theta_1^2} = \qty{4.0}{g/m}\times0.43301\times\bigl(\qty{-0.082671}{m}\bigr) = \qty{-0.14319}{g} . $$
 They cancel.
 
-(b) Without the weight, $\qty{0.143189}{m} - 0.43301\times\qty{0.082670}{m} = \qty{0.10739}{m}$.
+(b) Without the weight, $\qty{0.143190}{m} - 0.43301\times\qty{0.082671}{m} = \qty{0.10739}{m}$.
 
 (c) Since $\sin\pi = 0$, both pieces are zero at the knot, and the values agree for any $C_3$. The slopes must also agree: $k_1\cos\pi = -k_1$ on the light side, and $-C_3k_2\cos 2\pi = -2C_3k_1$ on the heavy side. So $C_3 = \tfrac{1}{2}$. The heavy half has twice the wave number, so it needs half the swing for the same slope.
 :::

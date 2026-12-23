@@ -1,0 +1,5 @@
+# The labels of figs/F1/f1-11-exr-tate.py in Vietnamese.
+'$r$ (mm)': '$r$ (mm)'
+'$m_{20}$ (g)': '$m_{20}$ (g)'
+'Tate''s law': 'định luật Tate'
+'A graph of the mass of 20 drops, in grams, from 0 to 2.5 up, against the outer radius of the tip, in millimetres, from 0 to 3 across. Five dots with short bars lie close to a straight line through the origin: 0.29 g at 0.5 mm, 0.57 g at 1.0 mm, 0.88 g at 1.5 mm, 1.15 g at 2.0 mm and 1.45 g at 2.5 mm. A dashed straight line from the origin, marked Tate''s law, rises more steeply, to 2.33 g at 2.5 mm.': 'Đồ thị của khối lượng của 20 giọt, tính bằng gam, từ 0 đến 2,5 theo chiều dọc, theo bán kính ngoài của đầu ống, tính bằng milimét, từ 0 đến 3 theo chiều ngang. Năm điểm có các thanh ngắn nằm gần một đường thẳng qua gốc: 0,29 g ở 0,5 mm, 0,57 g ở 1,0 mm, 0,88 g ở 1,5 mm, 1,15 g ở 2,0 mm và 1,45 g ở 2,5 mm. Một đường thẳng nét đứt từ gốc, ghi định luật Tate, đi lên dốc hơn, tới 2,33 g ở 2,5 mm.'
