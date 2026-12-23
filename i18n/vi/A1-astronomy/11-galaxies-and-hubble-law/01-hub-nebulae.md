@@ -1,12 +1,12 @@
 ---
 title: Những vũ trụ đảo
 source: content/A1-astronomy/11-galaxies-and-hubble-law/01-hub-nebulae.md
-source_hash: "8f35e17d"
+source_hash: "7543db9c"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Vào một đêm thu tối trời, xa ánh đèn thành phố, một vệt mờ hình bầu dục treo giữa các ngôi sao của chòm Tiên Nữ. Nó trông như một đám mây nhỏ không bao giờ di chuyển. Đó là một thiên hà, ở cách $\qty{783}{kpc}$ [@mcconnachie2012]. Ánh sáng từ nó đã đi 2,55 triệu năm để đến chỗ bạn. Nó là một trong những vật xa nhất mà mắt thường nhìn thấy được không cần kính thiên văn. Một trăm năm trước, không ai biết khoảng cách ấy, hay thậm chí vệt mờ có nằm trong Ngân Hà hay không. Mục này kể câu hỏi ấy đã được giải quyết như thế nào.
+Vào một đêm thu tối trời, xa ánh đèn thành phố, một vệt mờ hình bầu dục treo giữa các ngôi sao của chòm Tiên Nữ. Nó trông như một đám mây nhỏ không bao giờ di chuyển, nhưng đó là một thiên hà, ở cách $\qty{783}{kpc}$ [@mcconnachie2012]. Ánh sáng từ nó đã đi 2,55 triệu năm để đến chỗ bạn. Nó là một trong những vật xa nhất mà mắt thường nhìn thấy được không cần kính thiên văn. Một trăm năm trước, không ai biết khoảng cách ấy, hay thậm chí vệt mờ có nằm trong Ngân Hà hay không. Mục này kể câu hỏi ấy đã được giải quyết như thế nào.
 
 ## Các tinh vân xoắn ốc
 
@@ -18,7 +18,7 @@ Các manh mối chỉ về cả hai phía. Ánh sáng của một tinh vân xo�
 
 Tháng 4 năm 1920, Viện Hàn lâm Khoa học Quốc gia Hoa Kì họp ở Washington. Theo gợi ý của George Ellery Hale, viện nghe hai bài nói về "kích thước của vũ trụ". Harlow Shapley ở Mount Wilson nói trước, và Heber Curtis ở Đài thiên văn Lick nói sau [@trimble1995, pp. 1133, 1136 and 1137]. Mỗi người trình bày một bài giảng chứ không tranh luận theo nghĩa ngày nay, nhưng sự kiện được nhớ đến với tên Cuộc Tranh luận Lớn.
 
-Shapley đã đo khoảng cách đến các cụm sao cầu. Tâm của chúng ở cách Mặt Trời chừng $\qty{20}{kpc}$, và ông cho rằng Ngân Hà rộng ít nhất gấp ba lần thế, từ $\qty{60}{kpc}$ trở lên [@trimble1995, p. 1139]. Chương 10 kể ông đã làm điều đó như thế nào. Một tinh vân xoắn ốc nằm trong một hệ rộng lớn như vậy chỉ là một đám mây nhỏ. Kể cả khi các tinh vân xoắn ốc là thiên hà, thiên hà của ta vẫn lớn hơn chúng rất nhiều: theo lời ông, nếu các tinh vân xoắn ốc là những hòn đảo thì Ngân Hà là một lục địa [@trimble1995, p. 1139].
+Shapley đã đo khoảng cách đến các cụm sao cầu, bằng một phương pháp mà Chương 10 mô tả. Tâm của chúng ở cách Mặt Trời chừng $\qty{20}{kpc}$, và ông cho rằng Ngân Hà rộng ít nhất gấp ba lần thế, từ $\qty{60}{kpc}$ trở lên [@trimble1995, p. 1139]. Một tinh vân xoắn ốc nằm trong một hệ rộng lớn như vậy chỉ là một đám mây nhỏ. Kể cả khi các tinh vân xoắn ốc là thiên hà, thiên hà của ta vẫn lớn hơn chúng rất nhiều: theo lời ông, nếu các tinh vân xoắn ốc là những hòn đảo thì Ngân Hà là một lục địa [@trimble1995, p. 1139].
 
 Curtis giữ quan điểm về một Ngân Hà nhỏ, rộng chừng $\qty{10}{kpc}$, với Mặt Trời ở cách tâm $\qty{3}{kpc}$ [@trimble1995, p. 1139]. Khi đó các tinh vân xoắn ốc có thể là những thiên hà cùng cỡ, ở xa bên ngoài. @fig:hub-debate vẽ hai bức tranh theo cùng một tỉ lệ.
 
@@ -32,9 +32,9 @@ Hai người bất đồng ở ít nhất 14 điểm [@trimble1995, p. 1140]. M�
 
 Một manh mối đến từ các sao mới, những ngôi sao bùng sáng trong vài tuần. Năm 1917, George Ritchey tìm thấy hai sao mới mờ trên những tấm ảnh cũ hơn của tinh vân Andromeda, M31 [@hubble1929m31, p. 105]. Các sao mới trong Ngân Hà có khoảng cách đã biết, nên đo được độ trưng cực đại của chúng. Curtis thấy rằng các sao mới trong tinh vân xoắn ốc đạt cùng độ trưng cực đại, với điều kiện các tinh vân xoắn ốc là thiên hà ở xa bên ngoài thiên hà của ta [@trimble1995, p. 1141]. Shapley cho rằng các độ trưng suy ra từ đó là vô lí.
 
-Lập luận ấy có một chỗ hở mà cả hai người đều thấy. Năm 1885, một ngôi sao đã bùng sáng ngay trong M31, sao S Andromedae, và nó sáng hơn các sao mới về sau rất nhiều. Nếu M31 ở xa như Curtis nói, S Andromedae đã tỏa sáng với một độ trưng vô lí. Curtis viết rằng "một sự chia thành hai lớp không phải là không thể" [@trimble1995, p. 1141]. Ông đã đúng. Năm 1934, Walter Baade và Fritz Zwicky đặt tên cho lớp sáng hơn là siêu tân tinh [@baade1934; @trimble1995, p. 1141], và @sec:die-supernovae mô tả chúng là gì.
+Lập luận ấy có một chỗ hở mà cả hai người đều thấy. Năm 1885, một ngôi sao đã bùng sáng ngay trong M31, sao S Andromedae, và nó sáng hơn các sao mới về sau rất nhiều. Nếu M31 ở xa như Curtis nói, S Andromedae đã tỏa sáng với một độ trưng vô lí. Curtis viết rằng "một sự chia thành hai lớp không phải là không thể" [@trimble1995, p. 1141], và ông đã đúng. Năm 1934, Walter Baade và Fritz Zwicky đặt tên cho lớp sáng hơn là siêu tân tinh [@baade1934; @trimble1995, p. 1141], và @sec:die-supernovae mô tả chúng là gì.
 
-Một manh mối thứ hai dường như chỉ về phía ngược lại. Adriaan van Maanen ở Mount Wilson so sánh những tấm ảnh tinh vân xoắn ốc chụp cách nhau nhiều năm. Ông báo rằng các nút sáng trên cánh tay quay đi những lượng đo được trong vài chục năm. Shapley gọi kết quả ấy là đòn chí mạng cho ý tưởng về các thiên hà khác [@trimble1995, p. 1142]. Một chuyển động $\qty{0.01}{″}$ mỗi năm ở khoảng cách $\qty{783}{kpc}$ ứng với tốc độ $\qty{37000}{km/s}$ theo @eq:dst-tangential, nhanh hơn mọi ngôi sao rất nhiều. Curtis không tin một chuyển động nhỏ như thế trên những ảnh nhòe trong 25 năm hoặc ít hơn [@trimble1995, p. 1142]. Ông lại đúng, vì sự quay ấy là một sai số đo [@trimble1995, p. 1138].
+Một manh mối thứ hai dường như chỉ về phía ngược lại, từ Adriaan van Maanen ở Mount Wilson. Ông so sánh những tấm ảnh tinh vân xoắn ốc chụp cách nhau nhiều năm, và báo rằng các nút sáng trên cánh tay quay đi những lượng đo được trong vài chục năm. Shapley gọi kết quả ấy là đòn chí mạng cho ý tưởng về các thiên hà khác [@trimble1995, p. 1142]. Một chuyển động $\qty{0.01}{″}$ mỗi năm ở khoảng cách $\qty{783}{kpc}$ ứng với tốc độ $\qty{37000}{km/s}$ theo @eq:dst-tangential, nhanh hơn mọi ngôi sao rất nhiều. Curtis không tin một chuyển động nhỏ như thế trên những ảnh nhòe trong 25 năm hoặc ít hơn [@trimble1995, p. 1142]. Ông lại đúng, vì sự quay ấy là một sai số đo [@trimble1995, p. 1138].
 
 Nhà thiên văn Estonia Ernst Öpik đi con đường thứ ba vào năm 1922. Ông so sánh tốc độ quay của M31 với độ sáng. Với những ngôi sao giống các sao gần Mặt Trời, M31 phải ở cách $\qty{450}{kpc}$ [@opik1922]. Phương pháp của ông đúng đắn, nhưng ít người coi đó là kết luận cuối cùng.
 
@@ -57,7 +57,7 @@ Bạn có thể tự nhìn thấy M31, và bài thực hành dưới đây chỉ
 
 *Khi nào và ở đâu.* Một đêm quang từ tháng 10 đến tháng 12, ít nhất một giờ sau hoàng hôn, khi không có Mặt Trăng. Hãy đến nơi an toàn tối nhất mà bạn đến được, xa ánh đèn thành phố.
 
-::: figure fig:hub-finder {fig=a1-11-andromeda-finder width=0.8}
+::: figure fig:hub-finder {fig=a1-11-andromeda-finder width=0.91}
 Bản đồ để tìm Thiên hà Andromeda, phía bắc ở trên và phía đông ở bên trái, như bầu trời hiện ra khi bạn nhìn lên. Các sao sáng hơn cấp 4,6 trong vòng $\qty{28}{°}$ quanh M31 [@hoffleit1991], cùng vị trí của M31 và M33 [@mcconnachie2012]; chấm càng lớn thì sao càng sáng. Các đường nối chữ W của chòm Tiên Hậu, chuỗi sao của chòm Tiên Nữ và bước nhảy từ Mirach qua $\mu$ And đến $\nu$ And. Các hình bầu dục của hai thiên hà cho thấy hình dạng, không phải kích thước. Thanh đo dài $\qty{5}{°}$.
 :::
 

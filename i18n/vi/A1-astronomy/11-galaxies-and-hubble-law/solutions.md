@@ -1,7 +1,7 @@
 ---
 title: Lời giải
 source: content/A1-astronomy/11-galaxies-and-hubble-law/solutions.md
-source_hash: "b7bf4a66"
+source_hash: "d4a7cf52"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
@@ -107,12 +107,20 @@ reviewed_by: ""
 (a) Thừa số 1,047, tức chừng 5 phần trăm. (b) 11 sao Cepheid, và 41. (c) Các sai số chung cho tất cả các sao.
 :::
 
+::: hint exr:hub-many-cepheids
+Môđun khoảng cách $\mu$ cho khoảng cách bằng $10^{\mu/5}$ nhân $\qty{10}{pc}$. Ở câu (b), giải $0{,}32/\sqrt{N} = 0{,}1$ để tìm $N$ rồi làm tròn lên.
+:::
+
 ::: solution exr:hub-many-cepheids
 (a) Theo @eq:hub-cepheid-distance, khoảng cách tỉ lệ với $10^{\mu/5}$, nên 0,1 cấp sao cho $10^{0{,}02} = 1{,}047$. (b) $0{,}32/\sqrt{N} = 0{,}1$ cần $N = 3{,}2^2 = 10{,}24$, nên 11 sao Cepheid. Với 0,05, $N = 6{,}4^2 = 40{,}96$, nên 41. (c) Sai số của điểm không, một định luật bụi sai hay một độ lệch của các thị sai làm mọi sao Cepheid dịch đi cùng một lượng. Lấy trung bình không làm giảm sai số như thế.
 :::
 
 ::: answer exr:hub-pulsation-radius
 (a) Thừa số 2,83. (b) 1,51 cấp sao. (c) 1,09 cấp sao.
+:::
+
+::: hint exr:hub-pulsation-radius
+Khối lượng riêng trung bình tỉ lệ với $M/R^3$. Ở câu (c), @eq:hub-period-luminosity cho 2,42 cấp sao với mỗi lần chu kì tăng gấp 10.
 :::
 
 ::: solution exr:hub-pulsation-radius

@@ -2,7 +2,7 @@
 title: A zoo of galaxies
 ---
 
-Look again at @fig:hub-opening. The spots are not all alike. Some are smooth round blurs, some are thin streaks, and some are ragged patches with knots of light. Once the spirals were known to be galaxies, the next task was to sort them. This section sorts the galaxies by shape, finds how large and how massive they are, and then maps how they gather in space.
+Look again at @fig:hub-opening: the spots are not all alike. Some are smooth round blurs, some are thin streaks, and some are ragged patches with knots of light. Once the spirals were known to be galaxies, the next task was to sort them. This section sorts the galaxies by shape, finds how large and how massive they are, and then maps how they gather in space.
 
 ## Hubble's classes
 
@@ -30,7 +30,7 @@ Our own neighbours show the range in numbers [@mcconnachie2012]. The Large Magel
 
 ## The Local Group
 
-Our Galaxy belongs to a small family. The **Local Group** is the group of galaxies, bound together by gravity, to which our Galaxy and Andromeda belong. They are its two largest members, and with M33 they are its only spirals [@fraknoi2022, Section 28.3]. The rest are dwarfs.
+Our Galaxy belongs to a small family. The **Local Group** is the group of galaxies, bound together by gravity, to which our Galaxy and Andromeda belong. They are its two largest members, and with M33 its only spirals [@fraknoi2022, Section 28.3]; the rest are dwarfs.
 
 @fig:hub-local-group maps the galaxies within $\qty{1500}{kpc}$ of the Sun from the list of McConnachie [@mcconnachie2012]. The list holds 102 galaxies out to $\qty{3}{Mpc}$, of which 70 lie within $\qty{1000}{kpc}$ of the Sun. He counts 28 of them as companions of our Galaxy and 33 as companions of Andromeda. The companions crowd within about $\qty{300}{kpc}$ of their host, like moons around two planets. Of all 102, 92 are dwarf spheroidal or dwarf irregular galaxies.
 
@@ -38,7 +38,7 @@ Our Galaxy belongs to a small family. The **Local Group** is the group of galaxi
 The Local Group to scale: the galaxies within $\qty{1500}{kpc}$ of the Sun [@mcconnachie2012], in the data set `local-group`. The view is from above the north pole of our Galaxy. Each distance is projected onto the plane of our Galaxy, and the arrow points towards its centre. Blue: the companions of our Galaxy. Orange: the companions of Andromeda. Grey: the rest. The dashed circles of $\qty{300}{kpc}$ about our Galaxy and Andromeda mark the reach of their companions. The bar is $\qty{500}{kpc}$.
 :::
 
-Andromeda is not moving away from us. Its spectrum is shifted to the blue, and it comes towards the Sun at $\qty{300}{km/s}$ [@mcconnachie2012]. Part of that speed is the motion of the Sun around the centre of our Galaxy, which Chapter 10 measures.
+Does Andromeda move away from us, like most spirals? No: its spectrum is shifted to the blue, and it comes towards the Sun at $\qty{300}{km/s}$ [@mcconnachie2012]. Part of that speed is the motion of the Sun around the centre of our Galaxy, which Chapter 10 measures.
 
 ## Clusters of galaxies
 
@@ -56,7 +56,7 @@ The Sloan Digital Sky Survey covers more than a quarter of the sky. It took imag
 A slice of the universe from the Sloan Digital Sky Survey, data release 18 [@almeida2023; @york2000], in the data set `sdss-slice`. The 5704 galaxies with spectra within $\qty{1.25}{°}$ of the celestial equator, between right ascensions of $\qty{120}{°}$ and $\qty{250}{°}$, with a redshift below 0.07. Each dot sits at its right ascension, the angle, and at its redshift, the distance from the point. The thin slice is drawn as if laid flat. We are at the point.
 :::
 
-The galaxies do not scatter at random. They lie along thin walls and threads, with knots where the threads meet, and between them lie empty regions, the voids. A typical void is about 150 million light-years across. About 90 percent of the galaxies fill less than 10 percent of the space [@fraknoi2022, Section 28.3]. This pattern of threads, walls and voids is called the cosmic web. The rich clusters sit at its knots.
+The galaxies do not scatter at random. They lie along thin walls and threads, with knots where the threads meet, and between them lie empty regions, the voids. A typical void is about 150 million light-years across. About 90 percent of the galaxies fill less than 10 percent of the space [@fraknoi2022, Section 28.3]. This pattern of threads, walls and voids is called the cosmic web, and the rich clusters sit at its knots.
 
 ::: check chk:hub-galaxies
 1. An elliptical galaxy appears with axes in the ratio 2 to 1. What is its class?

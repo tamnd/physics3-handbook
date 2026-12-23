@@ -896,17 +896,17 @@
 - id: hubble-law
   term:
     en: Hubble law
-  home: A1/11-galaxies-and-hubble-law
+  home: A1/11-galaxies-and-hubble-law/04-hub-hubble-law
   prerequisites: [redshift, distance-modulus]
 - id: hubble-constant
   term:
     en: Hubble constant
-  home: A1/11-galaxies-and-hubble-law
+  home: A1/11-galaxies-and-hubble-law/04-hub-hubble-law
   prerequisites: [hubble-law]
 - id: hubble-time
   term:
     en: Hubble time
-  home: A1/11-galaxies-and-hubble-law
+  home: A1/11-galaxies-and-hubble-law/04-hub-hubble-law
   prerequisites: [hubble-constant]
 - id: standard-candle
   term:
@@ -918,7 +918,7 @@
 - id: distance-ladder
   term:
     en: distance ladder
-  home: A1/11-galaxies-and-hubble-law
+  home: A1/11-galaxies-and-hubble-law/05-hub-distance-ladder
   prerequisites: [parallax, standard-candle]
 - id: olbers-paradox
   term:

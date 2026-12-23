@@ -103,12 +103,20 @@ Light covers one light-year in one year. (a) $783\,000 \times 3.2616 = 2\,554\,0
 (a) A factor of 1.047, or about 5 percent. (b) 11 Cepheids, and 41. (c) The errors shared by all of them.
 :::
 
+::: hint exr:hub-many-cepheids
+A distance modulus $\mu$ gives the distance $10^{\mu/5}$ times $\qty{10}{pc}$. For (b), solve $0.32/\sqrt{N} = 0.1$ for $N$ and round up.
+:::
+
 ::: solution exr:hub-many-cepheids
 (a) By @eq:hub-cepheid-distance the distance goes as $10^{\mu/5}$, so 0.1 magnitudes give $10^{0.02} = 1.047$. (b) $0.32/\sqrt{N} = 0.1$ needs $N = 3.2^2 = 10.24$, so 11 Cepheids. For 0.05, $N = 6.4^2 = 40.96$, so 41. (c) An error of the zero point, a wrong law of dust or an offset of the parallaxes moves every Cepheid by the same amount. Averaging does not reduce such an error.
 :::
 
 ::: answer exr:hub-pulsation-radius
 (a) A factor of 2.83. (b) 1.51 magnitudes. (c) 1.09 magnitudes.
+:::
+
+::: hint exr:hub-pulsation-radius
+The mean density goes as $M/R^3$. For (c), @eq:hub-period-luminosity gives 2.42 magnitudes for each factor of 10 in the period.
 :::
 
 ::: solution exr:hub-pulsation-radius

@@ -2,7 +2,7 @@
 title: Island universes
 ---
 
-On a dark autumn night, far from the lights of a town, a faint oval smudge hangs among the stars of Andromeda. It looks like a small cloud that never moves. It is a galaxy of stars, $\qty{783}{kpc}$ away [@mcconnachie2012]. Its light has travelled 2.55 million years to reach you. It is one of the farthest things that the eye can see without a telescope. A hundred years ago nobody knew that distance, or even whether the smudge lay inside our Galaxy. This section tells how that question was settled.
+On a dark autumn night, far from the lights of a town, a faint oval smudge hangs among the stars of Andromeda. It looks like a small cloud that never moves, yet it is a galaxy of stars, $\qty{783}{kpc}$ away [@mcconnachie2012]. Its light has travelled 2.55 million years to reach you. It is one of the farthest things that the eye can see without a telescope. A hundred years ago nobody knew that distance, or even whether the smudge lay inside our Galaxy. This section tells how that question was settled.
 
 ## The spiral nebulae
 
@@ -14,7 +14,7 @@ The clues pointed both ways. The light of a spiral had the colour and the spectr
 
 In April 1920 the National Academy of Sciences met in Washington. On the suggestion of George Ellery Hale, it heard two talks on "the scale of the universe". Harlow Shapley of Mount Wilson spoke first and Heber Curtis of Lick Observatory second [@trimble1995, pp. 1133, 1136 and 1137]. Each gave a lecture rather than a debate in the modern sense, but the event is remembered as the Great Debate.
 
-Shapley had measured the distances of the globular clusters. Their centre lay about $\qty{20}{kpc}$ from the Sun, and he made the Galaxy at least three times as wide, $\qty{60}{kpc}$ or more [@trimble1995, p. 1139]. Chapter 10 tells how he did it. A spiral nebula inside such a vast system would be a small cloud. Even if the spirals were galaxies, ours dwarfed them: in his words, if the spirals are islands, the Galaxy is a continent [@trimble1995, p. 1139].
+Shapley had measured the distances of the globular clusters, by a method that Chapter 10 describes. Their centre lay about $\qty{20}{kpc}$ from the Sun, and he made the Galaxy at least three times as wide, $\qty{60}{kpc}$ or more [@trimble1995, p. 1139]. A spiral nebula inside such a vast system would be a small cloud. Even if the spirals were galaxies, ours dwarfed them: in his words, if the spirals are islands, the Galaxy is a continent [@trimble1995, p. 1139].
 
 Curtis held to a small Galaxy, about $\qty{10}{kpc}$ across, with the Sun $\qty{3}{kpc}$ from its centre [@trimble1995, p. 1139]. Then the spirals could be galaxies of the same size, far outside it. @fig:hub-debate draws the two pictures to one scale.
 
@@ -28,9 +28,9 @@ The two men disagreed on at least 14 points [@trimble1995, p. 1140]. Each was ri
 
 One clue came from novae, stars that flare up for a few weeks. In 1917 George Ritchey found two faint novae on his older photographs of the Andromeda nebula, M31 [@hubble1929m31, p. 105]. Novae in our Galaxy had known distances, so their peak luminosity could be measured. Curtis found that the novae of the spirals reach the same peak luminosity, provided the spirals are galaxies far outside our own [@trimble1995, p. 1141]. Shapley thought the luminosities that this implied were absurd.
 
-The argument had a flaw that both men saw. In 1885 a star had flared up in M31 itself, S Andromedae, and it had been far brighter than the later novae. If M31 lay as far as Curtis said, S Andromedae had shone with an absurd luminosity. Curtis wrote that "a division into two classes is not impossible" [@trimble1995, p. 1141]. He was right. In 1934 Walter Baade and Fritz Zwicky named the brighter class super-novae [@baade1934; @trimble1995, p. 1141], and @sec:die-supernovae describes what they are.
+The argument had a flaw that both men saw. In 1885 a star had flared up in M31 itself, S Andromedae, and it had been far brighter than the later novae. If M31 lay as far as Curtis said, S Andromedae had shone with an absurd luminosity. Curtis wrote that "a division into two classes is not impossible" [@trimble1995, p. 1141], and he was right. In 1934 Walter Baade and Fritz Zwicky named the brighter class super-novae [@baade1934; @trimble1995, p. 1141], and @sec:die-supernovae describes what they are.
 
-A second clue seemed to point the other way. Adriaan van Maanen at Mount Wilson compared photographs of spirals taken years apart. He reported that the knots in their arms turned by measurable amounts in a few decades. Shapley called the result fatal to the idea of other galaxies [@trimble1995, p. 1142]. A motion of $\qty{0.01}{″}$ a year at a distance of $\qty{783}{kpc}$ would be a speed of $\qty{37000}{km/s}$ by @eq:dst-tangential, far faster than any star. Curtis did not trust a motion that small on fuzzy images over 25 years or less [@trimble1995, p. 1142]. He was right again, since the turning was an error of measurement [@trimble1995, p. 1138].
+A second clue seemed to point the other way, from Adriaan van Maanen at Mount Wilson. He compared photographs of spirals taken years apart, and reported that the knots in their arms turned by measurable amounts in a few decades. Shapley called the result fatal to the idea of other galaxies [@trimble1995, p. 1142]. A motion of $\qty{0.01}{″}$ a year at a distance of $\qty{783}{kpc}$ would be a speed of $\qty{37000}{km/s}$ by @eq:dst-tangential, far faster than any star. Curtis did not trust a motion that small on fuzzy images over 25 years or less [@trimble1995, p. 1142]. He was right again, since the turning was an error of measurement [@trimble1995, p. 1138].
 
 The Estonian astronomer Ernst Öpik took a third road in 1922. He compared the speed of rotation of M31 with its brightness. With stars like those near the Sun, M31 had to lie at $\qty{450}{kpc}$ [@opik1922]. His method was sound, but few took it as final.
 
@@ -53,7 +53,7 @@ You can see M31 yourself, and the lab below shows how to find it. From Vietnam i
 
 *When and where.* A clear night from October to December, at least an hour after sunset, with no Moon. Go to the darkest safe place you can reach, away from the lights of a town.
 
-::: figure fig:hub-finder {fig=a1-11-andromeda-finder width=0.8}
+::: figure fig:hub-finder {fig=a1-11-andromeda-finder width=0.91}
 A chart for finding the Andromeda Galaxy, north up and east to the left, as the sky looks when you face it. The stars brighter than magnitude 4.6 within $\qty{28}{°}$ of M31 [@hoffleit1991], and the places of M31 and M33 [@mcconnachie2012]; a larger dot is a brighter star. The lines join the W of Cassiopeia, the chain of Andromeda and the hop from Mirach through $\mu$ And to $\nu$ And. The ovals of the two galaxies show their shapes, not their sizes. The bar is $\qty{5}{°}$.
 :::
 

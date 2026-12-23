@@ -50,7 +50,7 @@ def galaxy(c, x0: float, model: dict, label: str):
     c.text((x0, 15), label, pos="center")
 
 
-@figure("a1-11-debate", size=(5.3, 2.0), aspect="equal", alt=ALT)
+@figure("a1-11-debate", size=(5.2, 2.0), aspect="equal", alt=ALT)
 def debate(c):
     galaxy(c, 0.0, SHAPLEY, "Shapley")
     for x, y in GC:

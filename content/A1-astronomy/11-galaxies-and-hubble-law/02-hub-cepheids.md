@@ -2,7 +2,7 @@
 title: Leavitt's law
 ---
 
-The star Z Lacertae, in the small constellation of the Lizard, never holds still. Gaia measured it 52 times in 992 days, and @fig:hub-light-curve folds those points onto one period of 10.886 days. The star brightens fast and fades slowly, and then the cycle repeats as regularly as a clock. A star with such a steady beat can measure the distance of a galaxy. This section shows how.
+The star Z Lacertae, in the small constellation of the Lizard, never holds still. Gaia measured it 52 times in 992 days, and @fig:hub-light-curve folds those points onto one period of 10.886 days. The star brightens fast and fades slowly, and then the cycle repeats as regularly as a clock. This section shows how a star with such a steady beat can measure the distance of a galaxy.
 
 ::: figure fig:hub-light-curve {fig=a1-11-light-curve width=0.8}
 The light curve of the Cepheid Z Lacertae from Gaia DR3 [@vallenari2023]. The 52 magnitudes in the band $G$, measured over 992 days, are folded with the period of 10.886 days. Phase 0 is the brightest point. Each point is drawn twice, at its phase and one cycle later, so that two cycles show. The points span 0.73 magnitudes, from $G = 7.65$ to 8.38.
@@ -12,13 +12,13 @@ The light curve of the Cepheid Z Lacertae from Gaia DR3 [@vallenari2023]. The 52
 
 A **Cepheid variable** is a giant or supergiant star that swells and shrinks with a fixed period. Its light rises and falls in a regular cycle. The class takes its name from $\delta$ Cephei, whose changes John Goodricke found in 1784. It goes through one cycle in 5.4 days [@fraknoi2022, Section 19.3]. Most Cepheids have periods between 3 and 50 days, and their light changes by anything from a few percent to a factor of 10 [@fraknoi2022, Section 19.3].
 
-Z Lac is a typical member of the class. Over its cycle its flux in $G$ changes by a factor of 2, by @eq:tel-flux-ratio with 0.73 magnitudes. The 52 measurements span 91 cycles. A small error in the period adds up over the cycles and smears the curve, as @exr:hub-trial-period shows.
+Z Lac is a typical member of the class. Over its cycle its flux in $G$ changes by a factor of 2, by @eq:tel-flux-ratio with 0.73 magnitudes. The 52 measurements span 91 cycles, so a small error in the period adds up and smears the curve, as @exr:hub-trial-period shows.
 
 ## Leavitt's 25 stars
 
 At Harvard College Observatory, Henrietta Swan Leavitt searched photographs of the two Magellanic Clouds for variable stars. In 1908 she listed 1777 of them, and she noticed that "the brighter variables have the longer periods" [@leavitt1908, p. 107]. In 1912 she gave the periods of 25 variables in the Small Magellanic Cloud, from 1.25 to 127 days [@leavitt1912].
 
-Her reasoning is short. The stars of one cloud lie at nearly the same distance from us, so their fluxes compare as their luminosities. In her words, "their periods are apparently associated with their actual emission of light" [@leavitt1912, p. 3]. @fig:hub-leavitt plots her table in two ways. Against the period itself, the points bend in a curve. Against the logarithm of the period, they fall close to a straight line.
+Her reasoning is short: the stars of one cloud lie at nearly the same distance from us, so their fluxes compare as their luminosities. In her words, "their periods are apparently associated with their actual emission of light" [@leavitt1912, p. 3]. @fig:hub-leavitt plots her table in two ways. Against the period itself, the points bend in a curve. Against the logarithm of the period, they fall close to a straight line.
 
 ::: figure fig:hub-leavitt {fig=a1-11-leavitt width=1}
 Leavitt's 25 Cepheids of the Small Magellanic Cloud, from Table I of Harvard Circular 173 [@leavitt1912], in the data set `leavitt1912`. The dots give the photographic magnitude at maximum light (filled) and at minimum light (hollow), brighter upwards. (a) Against the period $P$, as in her first figure. (b) Against $\log_{10}(P/\qty{1}{d})$, as in her second figure. The lines are the least-squares fits of @lab:hub-leavitt, which are curves in (a).
@@ -37,31 +37,31 @@ Such a link between period and brightness is the **period-luminosity relation**:
 $$ m_\mathrm{max} = 15.56 - 2.02\,x , \qquad m_\mathrm{min} = 16.77 - 2.05\,x , $$
 with spreads of 0.26 and 0.28 magnitudes. At mean light the line is $m = 16.16 - 2.03\,x$, with a spread of 0.22 magnitudes. The slopes agree within their errors, so the stars keep about the same range of light at all periods. A star with ten times the period is about 2.0 magnitudes brighter, a factor of 6.4 in flux at maximum. One magnitude of brightness goes with a step of $1/2.02 = 0.50$ in $\log_{10} P$.
 
-*Comparison.* Leavitt found that the logarithm of the period increases by about 0.48 for each magnitude of brightness [@leavitt1912, p. 2]. Your fit gives 0.50. Her brightest star, of period 127 days, peaks at magnitude 11.2, and her shortest, of 1.25 days, at 14.8. That is a factor of 27.5 in luminosity. She hoped that "the parallaxes of some variables of this type may be measured" [@leavitt1912, p. 3]. The last part of this section shows what came of that hope.
+*Comparison.* Leavitt found that the logarithm of the period increases by about 0.48 for each magnitude of brightness [@leavitt1912, p. 2], and your fit gives 0.50. Her brightest star, of period 127 days, peaks at magnitude 11.2, and her shortest, of 1.25 days, at 14.8, a factor of 27.5 in luminosity. She hoped that "the parallaxes of some variables of this type may be measured" [@leavitt1912, p. 3]. The last part of this section shows what came of that hope.
 :::
 
 ## Why the stars pulse
 
 A Cepheid changes its size as well as its light. Its spectral lines shift back and forth by the Doppler effect of @eq:spc-radial-velocity, as its surface moves out and in. Its colour changes too, so its temperature rises and falls through the cycle [@fraknoi2022, Section 19.3]. The star rings like a bell, with sound waves that run through it from the surface to the centre and back.
 
-A ringing star loses energy to friction, so something must push it at each cycle. In a Cepheid the push comes from a layer near the surface where helium is partly ionized [@carroll2007, Chapter 14]. When the star is squeezed, this layer grows more opaque and traps the outflowing heat. The trapped heat raises the pressure and drives the layer out. As it expands it grows clear, lets the heat escape and falls back, and the cycle starts again. The layer works like a valve on a steam engine.
+A ringing star loses energy to friction, so what pushes it at each cycle? In a Cepheid the push comes from a layer near the surface where helium is partly ionized [@carroll2007, Chapter 14]. When the star is squeezed, this layer grows more opaque and traps the outflowing heat. The trapped heat raises the pressure and drives the layer out. As it expands it grows clear, lets the heat escape and falls back, and the cycle starts again. The layer works like a valve on a steam engine.
 
 The period follows from the time that sound takes to cross the star. A sound wave moves at a speed set by the pressure and the density of the gas. In a star held up by its own gravity, that crossing time comes out near the time of a free fall. Both depend only on the mean density $\bar\rho$ [@carroll2007, Chapter 14]:
 $$ P \sim \frac{1}{\sqrt{G \bar\rho}} , \qquad \bar\rho = \frac{3 M}{4 \pi R^3} . $$ {#eq:hub-pulsation}
-For the Sun, with $\bar\rho = \qty{1410}{kg/m^3}$, the time is $\qty{3260}{s}$, or 54 minutes. Take a star with 5 times the mass of the Sun and 50 times its radius. Its mean density is 25 000 times lower. Its period is 158 times longer, about 6 days, as for real Cepheids.
+For the Sun, with $\bar\rho = \qty{1410}{kg/m^3}$, the time is $\qty{3260}{s}$, or 54 minutes. Take a star with 5 times the mass of the Sun and 50 times its radius. Its mean density is 25 000 times lower, so its period is 158 times longer, about 6 days, as for real Cepheids.
 
-Now the law makes sense. A Cepheid of larger radius has a larger surface, so it is more luminous at the same temperature (@eq:str-luminosity-radius). It also has a lower mean density, so it pulses more slowly. Luminous Cepheids therefore have long periods.
+Now the law makes sense: a Cepheid of larger radius has a larger surface, so it is more luminous at the same temperature (@eq:str-luminosity-radius). It also has a lower mean density, so it pulses more slowly. Luminous Cepheids therefore have long periods.
 
 ## The zero point
 
-Leavitt's law compares Cepheids with each other. It says that a star of 30 days is so many times brighter than a star of 3 days. To get a distance, we need the absolute magnitude of at least one Cepheid, the zero point of the law. Parallaxes would give it, as Leavitt hoped. But the Cepheids of @fig:hub-pl-gaia all have parallaxes below 1.5 mas, far too small for the telescopes of that time [@trimble1995, p. 1141].
+Leavitt's law compares Cepheids with each other: it says that a star of 30 days is so many times brighter than one of 3 days. To get a distance, we need the absolute magnitude of at least one Cepheid, the zero point of the law. Parallaxes would give it, as Leavitt hoped. But the Cepheids of @fig:hub-pl-gaia all have parallaxes below 1.5 mas, far too small for the telescopes of that time [@trimble1995, p. 1141].
 
 In 1913 Ejnar Hertzsprung used the proper motions of nearby Cepheids in place of parallaxes [@hertzsprung1913]. Stars that are nearer move faster across the sky on average, so the motions of a group give its mean distance. With this zero point he gave the first distance of the Small Magellanic Cloud. Shapley later fixed the zero point in the same statistical way, from a handful of Cepheids in the disc of our Galaxy [@trimble1995, p. 1140]. This is the zero point that Hubble used for M31.
 
-The zero point was wrong. Walter Baade found the error after he turned the new telescope of 200 inches towards M31. The Cepheids of the disc of our Galaxy turned out brighter than the old zero point by more than a magnitude [@trimble1995, p. 1141]. Every distance from Cepheids had been too small, M31 included, as the examples below show.
+The zero point was wrong, as Walter Baade found after he turned the new telescope of 200 inches towards M31. The Cepheids of the disc of our Galaxy turned out brighter than the old zero point by more than a magnitude [@trimble1995, p. 1141]. Every distance from Cepheids had been too small, M31 included, as the examples below show.
 
 Gaia now measures the parallaxes of hundreds of Cepheids in our Galaxy directly. @fig:hub-pl-gaia uses 230 of them, each with a parallax at least ten times larger than its error [@cruzreyes2023; @vallenari2023]. With the parallax $\varpi$ in milliarcseconds, @eq:dst-parallax and @eq:dst-distance-modulus give the absolute magnitude
-$$ M_V = m_V - A_V + 5 \log_{10}(\varpi/\qty{1}{mas}) - 10 , $$ {#eq:hub-mv-parallax}
+$$ M_V = m_V - A_V + 5 \log_{10}\varpi - 10 , $$ {#eq:hub-mv-parallax}
 where $A_V$ is the dimming by dust. Here $A_V = 3.1\,E(B-V)$, from the reddening $E(B-V)$ of each star, the amount by which dust has raised its colour index $B - V$ (@sec:hrd-colour-temperature) [@groenewegen2018].
 
 ::: figure fig:hub-pl-gaia {fig=a1-11-pl-gaia width=0.8}
@@ -78,9 +78,9 @@ The fit, with the period $P$ in days, is
 $$ M_V = -3.96 - 2.42 \left[ \log_{10}(P/\qty{1}{d}) - 1 \right] , $$ {#eq:hub-period-luminosity}
 with errors of 0.01 in the zero point and 0.04 in the slope. A Cepheid of 10 days has $M_V = -3.96$, and each factor of ten in period makes it 2.42 magnitudes brighter, a factor of 9.3 in luminosity. The spread of 0.32 magnitudes about the line is real, since the errors of the parallaxes are smaller, with a median of 0.09 magnitudes. Real Cepheids of one period differ a little in temperature and in mass.
 
-Z Lac lies close to the line. Its parallax of 0.510 mas gives $\qty{1961}{pc}$, and with $A_V = 1.09$ its absolute magnitude is $-4.13$. The law gives $-4.05$ for its period, and so a distance of $\qty{1886}{pc}$, 4 percent less.
+Z Lac lies close to the line: its parallax of 0.510 mas gives $\qty{1961}{pc}$, and with $A_V = 1.09$ its absolute magnitude is $-4.13$. The law gives $-4.05$ for its period, and so a distance of $\qty{1886}{pc}$, 4 percent less.
 
-The dashed line of @fig:hub-pl-gaia is the published law from the same stars, and it lies 0.41 magnitudes higher. Our fit is simple. Cruz Reyes and Anderson use another law of dust, which makes $A_V$ larger for these stars. They also find a small offset in the parallaxes of bright stars, 0.022 mas, which they subtract [@cruzreyes2023]. In our fit, their law of dust makes the zero point brighter by 0.25 magnitudes and their offset by 0.12 more. A choice that looks small changes a distance by 21 percent, which is why careful work checks every step.
+The dashed line of @fig:hub-pl-gaia is the published law from the same stars, and it lies 0.41 magnitudes higher. Our fit is simple, while Cruz Reyes and Anderson use another law of dust, which makes $A_V$ larger for these stars. They also find a small offset in the parallaxes of bright stars, 0.022 mas, which they subtract [@cruzreyes2023]. In our fit, their law of dust makes the zero point brighter by 0.25 magnitudes and their offset by 0.12 more. A choice that looks small changes a distance by 21 percent, which is why careful work checks every step.
 
 ## Standard candles
 

@@ -1,12 +1,12 @@
 ---
 title: Vườn bách thú thiên hà
 source: content/A1-astronomy/11-galaxies-and-hubble-law/03-hub-galaxies.md
-source_hash: "d2927eba"
+source_hash: "34922c03"
 translator: agent:m1ch12
 reviewed_by: ""
 ---
 
-Hãy nhìn lại @fig:hub-opening. Các đốm không giống nhau. Có đốm là vệt nhòe tròn và mịn, có đốm là vệt mảnh, và có đốm là mảng lởm chởm với những nút sáng. Khi đã biết các tinh vân xoắn ốc là thiên hà, việc tiếp theo là phân loại chúng. Mục này phân loại các thiên hà theo hình dạng, tìm xem chúng lớn và nặng đến đâu, rồi vẽ bản đồ cách chúng tụ họp trong không gian.
+Hãy nhìn lại @fig:hub-opening: các đốm không giống nhau. Có đốm là vệt nhòe tròn và mịn, có đốm là vệt mảnh, và có đốm là mảng lởm chởm với những nút sáng. Khi đã biết các tinh vân xoắn ốc là thiên hà, việc tiếp theo là phân loại chúng. Mục này phân loại các thiên hà theo hình dạng, tìm xem chúng lớn và nặng đến đâu, rồi vẽ bản đồ cách chúng tụ họp trong không gian.
 
 ## Các lớp của Hubble
 
@@ -34,7 +34,7 @@ Các láng giềng của ta cho thấy khoảng ấy bằng con số [@mcconnach
 
 ## Nhóm Địa phương
 
-Ngân Hà thuộc về một gia đình nhỏ. **Nhóm Địa phương** là nhóm thiên hà liên kết với nhau bằng hấp dẫn, gồm cả Ngân Hà và Andromeda. Hai thiên hà này là các thành viên lớn nhất, và cùng với M33 là các thiên hà xoắn ốc duy nhất của nhóm [@fraknoi2022, Section 28.3]. Các thành viên còn lại là thiên hà lùn.
+Ngân Hà thuộc về một gia đình nhỏ. **Nhóm Địa phương** là nhóm thiên hà liên kết với nhau bằng hấp dẫn, gồm cả Ngân Hà và Andromeda. Hai thiên hà này là các thành viên lớn nhất, và cùng với M33 là các thiên hà xoắn ốc duy nhất của nhóm [@fraknoi2022, Section 28.3]; các thành viên còn lại là thiên hà lùn.
 
 @fig:hub-local-group vẽ bản đồ các thiên hà trong vòng $\qty{1500}{kpc}$ quanh Mặt Trời theo danh sách của McConnachie [@mcconnachie2012]. Danh sách chứa 102 thiên hà ra đến $\qty{3}{Mpc}$, trong đó 70 thiên hà nằm trong vòng $\qty{1000}{kpc}$ quanh Mặt Trời. Ông xếp 28 thiên hà là đồng hành của Ngân Hà và 33 là đồng hành của Andromeda. Các thiên hà đồng hành tụ lại trong vòng chừng $\qty{300}{kpc}$ quanh thiên hà chủ, như các mặt trăng quanh hai hành tinh. Trong cả 102 thiên hà, 92 là thiên hà lùn dạng cầu hoặc thiên hà lùn không đều.
 
@@ -42,7 +42,7 @@ Ngân Hà thuộc về một gia đình nhỏ. **Nhóm Địa phương** là nh�
 Nhóm Địa phương theo tỉ lệ: các thiên hà trong vòng $\qty{1500}{kpc}$ quanh Mặt Trời [@mcconnachie2012], trong bộ dữ liệu `local-group`. Hình nhìn từ phía trên cực bắc của Ngân Hà. Mỗi khoảng cách được chiếu lên mặt phẳng Ngân Hà, và mũi tên chỉ về phía tâm Ngân Hà. Màu lam: các thiên hà đồng hành của Ngân Hà. Màu cam: các thiên hà đồng hành của Andromeda. Màu xám: các thiên hà còn lại. Các vòng tròn đứt nét bán kính $\qty{300}{kpc}$ quanh Ngân Hà và Andromeda đánh dấu tầm với của các thiên hà đồng hành. Thanh đo dài $\qty{500}{kpc}$.
 :::
 
-Andromeda không chạy ra xa ta. Quang phổ của nó dịch về phía lam, và nó tiến về phía Mặt Trời với tốc độ $\qty{300}{km/s}$ [@mcconnachie2012]. Một phần tốc độ ấy là chuyển động của Mặt Trời quanh tâm Ngân Hà, mà Chương 10 đo.
+Andromeda có chạy ra xa ta như phần lớn các tinh vân xoắn ốc không? Không: quang phổ của nó dịch về phía lam, và nó tiến về phía Mặt Trời với tốc độ $\qty{300}{km/s}$ [@mcconnachie2012]. Một phần tốc độ ấy là chuyển động của Mặt Trời quanh tâm Ngân Hà, mà Chương 10 đo.
 
 ## Các đám thiên hà
 
@@ -60,7 +60,7 @@ Cuộc Khảo sát Bầu trời Số Sloan phủ hơn một phần tư bầu tr�
 Một lát vũ trụ từ Cuộc Khảo sát Bầu trời Số Sloan, bản dữ liệu 18 [@almeida2023; @york2000], trong bộ dữ liệu `sdss-slice`. 5704 thiên hà có quang phổ trong vòng $\qty{1.25}{°}$ quanh xích đạo trời, với xích kinh từ $\qty{120}{°}$ đến $\qty{250}{°}$, có dịch chuyển đỏ dưới 0,07. Mỗi chấm nằm ở xích kinh của nó, là góc, và ở dịch chuyển đỏ của nó, là khoảng cách tính từ đỉnh. Lát mỏng được vẽ như thể trải phẳng. Chúng ta ở đỉnh.
 :::
 
-Các thiên hà không rải ngẫu nhiên. Chúng nằm dọc các bức tường và sợi mảnh, với các nút ở chỗ các sợi gặp nhau, và giữa chúng là những vùng trống, gọi là các khoảng trống. Một khoảng trống điển hình rộng chừng 150 triệu năm ánh sáng. Chừng 90 phần trăm thiên hà chiếm chưa đến 10 phần trăm không gian [@fraknoi2022, Section 28.3]. Khuôn mẫu gồm các sợi, các bức tường và các khoảng trống này được gọi là mạng lưới vũ trụ. Các đám giàu nằm ở các nút của mạng.
+Các thiên hà không rải ngẫu nhiên. Chúng nằm dọc các bức tường và sợi mảnh, với các nút ở chỗ các sợi gặp nhau, và giữa chúng là những vùng trống, gọi là các khoảng trống. Một khoảng trống điển hình rộng chừng 150 triệu năm ánh sáng. Chừng 90 phần trăm thiên hà chiếm chưa đến 10 phần trăm không gian [@fraknoi2022, Section 28.3]. Khuôn mẫu gồm các sợi, các bức tường và các khoảng trống này được gọi là mạng lưới vũ trụ, và các đám giàu nằm ở các nút của mạng.
 
 ::: check chk:hub-galaxies
 1. Một thiên hà elip có ảnh với hai trục theo tỉ lệ 2 trên 1. Nó thuộc lớp nào?
