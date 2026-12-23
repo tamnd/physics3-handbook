@@ -30,6 +30,7 @@ All notable changes to the handbook are recorded in this file. The versions foll
 
 ### Fixed
 
+- In 64 moving figures (en, vi) the text after a subscript or an exponent stood 2 to 4 pixels too low or too high, because a browser ignores the shift of a `tspan` with no character in it. Each of these now holds a zero-width space, and `scripts/ci.sh` refuses an empty one. In four of them labels that ran out of the picture or touched each other are moved.
 - B1 chapter 6 (en, vi) (#790): the text of section 4 now names fig:cok-tea before the figure, and the Vietnamese labels of fig:cok-biot now list the label "Newton" of the dotted curve, which stays the same in Vietnamese. Part of #191.
 
 ## [0.1.17] - 2026-12-23

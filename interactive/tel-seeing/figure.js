@@ -258,7 +258,7 @@ phbFigure("tel-seeing", (function () {
       s + "</text>";
   }
   function it(s) { return '<tspan class="it">' + s + "</tspan>"; }
-  function r0() { return it("r") + '<tspan class="sub" dy="3">0</tspan><tspan dy="-3"></tspan>'; }
+  function r0() { return it("r") + '<tspan class="sub" dy="3">0</tspan><tspan dy="-3">\u200b</tspan>'; }
 
   // one panel, +-WIN lambda/D about the centre: runs of the points of each row at the same level, then the frame
   function panel(img, x0) {
