@@ -30,7 +30,7 @@ reviewed_by: ""
 | $\nabla f$ | gradient của $f$ | @sec:grd-gradient |
 | $\mathrm{d}\mathbf{r}$ | một bước nhỏ | @sec:grd-gradient |
 | $\mathbf{q}$ | mật độ dòng nhiệt | @sec:grd-gradient |
-| $\lambda$ | hệ số dẫn nhiệt | @sec:grd-gradient |
+| $\lambda$ | độ dẫn nhiệt | @sec:grd-gradient |
 | $\hat{\mathbf{u}}$ | vectơ đơn vị của một hướng | @sec:grd-directional |
 | $D_{\hat{\mathbf{u}}} f$ | đạo hàm theo hướng của $f$ theo $\hat{\mathbf{u}}$ | @sec:grd-directional |
 | $G$ | độ dốc của một lối đi bộ | @sec:grd-directional |

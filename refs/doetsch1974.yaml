@@ -1,0 +1,9 @@
+key: doetsch1974
+type: book
+authors: [Gustav Doetsch]
+title: Introduction to the Theory and Application of the Laplace Transformation
+publisher: Springer
+address: Berlin
+year: 1974
+open: false
+note: The English translation of Doetsch's introduction to the Laplace transform, whose German books from 1937 on made the transform the standard tool for linear equations. F4 Chapter 5 cites it for the history and for the proofs of existence and uniqueness.

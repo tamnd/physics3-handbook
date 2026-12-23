@@ -1,0 +1,83 @@
+# T1, chapter 5, fig:htr-wall. A brick wall with glass wool outside, between a room at 20 °C and the outdoor air. The
+# resistances of one square metre add (eq:htr-series): 0.13 m²·K/W for the air indoors, brick/0.72, wool/0.038 and
+# 0.04 m²·K/W for the air outdoors. The flux density is the difference of temperature over the sum. The start values,
+# 22 cm of brick, 10 cm of wool and 0 °C, are those of ex:htr-room-wall: 51.5 W on 8.0 m² are 6.44 W/m², 15.3 percent
+# of the 42.1 W/m² of the bare wall. figs/T1/t1-05-wall.py draws the same two walls.
+inputs:
+  - key: brick
+    label:
+      en: "Thickness of the brick (cm)"
+      vi: "Bề dày lớp gạch (cm)"
+    min: 5
+    max: 50
+    step: 1
+    start: 22
+  - key: wool
+    label:
+      en: "Thickness of the glass wool (cm)"
+      vi: "Bề dày lớp bông thủy tinh (cm)"
+    min: 0
+    max: 25
+    step: 1
+    start: 10
+  - key: To
+    label:
+      en: "Temperature outdoors (°C)"
+      vi: "Nhiệt độ ngoài trời (°C)"
+    min: -20
+    max: 45
+    step: 1
+    start: 0
+readout:
+  - key: q
+    label:
+      en: "Heat flux density out of the room"
+      vi: "Mật độ dòng nhiệt ra khỏi phòng"
+    unit: "W/m²"
+    digits: 1
+  - key: ts
+    label:
+      en: "Inner face of the wall"
+      vi: "Mặt trong của tường"
+    unit: "°C"
+    digits: 1
+  - key: part
+    label:
+      en: "Flow compared with the wall without glass wool"
+      vi: "Dòng nhiệt so với tường không có bông thủy tinh"
+    unit: "%"
+    digits: 0
+say:
+  bare:
+    en: "With no glass wool, {q} W go out through each square metre, and the inner face of the wall is at {ts} °C. Add some centimetres of glass wool."
+    vi: "Khi không có bông thủy tinh, mỗi mét vuông để {q} W thoát ra, và mặt trong của tường ở {ts} °C. Hãy thêm vài xentimét bông thủy tinh."
+  wool:
+    en: "The glass wool takes most of the difference of temperature, so the brick stays warm. The flow is {part} % of that through the wall without glass wool."
+    vi: "Bông thủy tinh gánh phần lớn hiệu nhiệt độ, nên lớp gạch vẫn ấm. Dòng nhiệt bằng {part} % dòng qua bức tường không có bông thủy tinh."
+  thin:
+    en: "The glass wool is thin, but it already takes the flow down to {part} %. The first centimetres save the most."
+    vi: "Lớp bông thủy tinh còn mỏng, nhưng đã giảm dòng nhiệt xuống còn {part} %. Những xentimét đầu tiên tiết kiệm nhiều nhất."
+  summer:
+    en: "It is hotter outdoors than in the room, so the heat flows in and the flux density is negative. The same glass wool now keeps the room cool."
+    vi: "Ngoài trời nóng hơn trong phòng, nên nhiệt chảy vào và mật độ dòng nhiệt mang dấu âm. Cũng lớp bông thủy tinh ấy giờ giữ cho phòng mát."
+  level:
+    en: "Both sides are at 20 °C. No heat flows, whatever the wall is made of."
+    vi: "Hai phía cùng ở 20 °C. Không có dòng nhiệt, dù tường làm bằng gì."
+checks:
+  # the wall of ex:htr-room-wall with 10 cm of glass wool: 51.5 W on 8.0 m², and an inner face at 19.2 °C
+  - in: {}
+    out: {q: 6.43679891590755, ts: 19.16321614093202, part: 15.305277422269066, say: wool}
+  # the bare wall: 336 W on 8.0 m², with the inner face at 14.5 °C
+  - in: {wool: 0}
+    out: {q: 42.05607476635513, ts: 14.532710280373832, part: 100, say: bare}
+  # 3 cm of wool have 62 percent of the resistance and leave 38 percent of the flow; 20 cm leave 8 percent
+  - in: {wool: 3}
+    out: {q: 15.809911242603551, part: 37.59245562130178, say: wool}
+  - in: {wool: 20}
+    out: {q: 3.4851016997513553, part: 8.286797374964335, say: wool}
+  - in: {wool: 1}
+    out: {say: thin}
+  - in: {To: 40}
+    out: {q: -6.43679891590755, say: summer}
+  - in: {To: 20}
+    out: {q: 0, ts: 20, say: level}

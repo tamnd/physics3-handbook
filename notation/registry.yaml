@@ -25,6 +25,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the heat flux, the power per unit area
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the heat flux density, the heat flow rate per unit area
   - latex: 'Q'
     meaning: electric charge
     concept: electric-charge
@@ -203,6 +206,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'a factor by which x grows'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the thermal conductivity
   - latex: '\varepsilon_0'
     macro: '\varepsilon_0'
     meaning: the vacuum permittivity
@@ -592,6 +598,9 @@ symbols:
       # F1 chapter 8, Scaling in biology
       - scope: F1/08-biological-scaling
         meaning: 'the diameter of a limb'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the thickness of a slab
   - latex: 'I'
     meaning: the electric current
     concept: electric-current
@@ -742,6 +751,9 @@ symbols:
         meaning: height of the table top above the floor, in the lab
       - scope: B1/03-bounces-and-collisions
         meaning: the height of the rise of the top ball
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the enthalpy
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the first principal plane'
@@ -928,6 +940,9 @@ symbols:
       # F3 chapter 6, Divergence and curl
       - scope: F3/06-divergence-curl
         meaning: the rate of turning of a paddle wheel
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the imaginary part of $s$ or of a pole, an angular frequency'
       # E3 chapter 1, part 2
       - scope: E3/01-what-light-is
         meaning: 'the angular speed of the turning mirror; the angular frequency of light'
@@ -954,11 +969,17 @@ symbols:
       # T1 chapter 3, Heat and work
       - scope: T1/03-heat-and-work
         meaning: the specific heat capacity of the shot
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the specific heat capacity
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the trail
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
+        meaning: the specific heat capacity
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
         meaning: the specific heat capacity
   - latex: '\nabla^2'
     macro: '\nabla^2'
@@ -1143,6 +1164,9 @@ symbols:
       # F4 chapter 2, Contour integration
       - scope: F4/02-contour
         meaning: 'a path in the complex plane'
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity of a body
       # E3 chapter 3, Lenses and mirrors
       - scope: E3/03-lenses-mirrors
         meaning: 'the centre of curvature'
@@ -1155,6 +1179,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the constant of a power law'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the heat capacity of a body
   - latex: 'T_\mathrm{C}'
     macro: 'T_\mathrm{C}'
     meaning: the Curie temperature
@@ -1201,6 +1228,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the width of a Gaussian pulse'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the real part of $s$ or of a pole'
       # A1 chapter 5, sections 01 and 02 (part A)
       - scope: A1/05-spectra
         meaning: the Stefan-Boltzmann constant
@@ -1286,6 +1316,9 @@ symbols:
       # T1 chapter 2, The ideal gas
       - scope: T1/02-the-ideal-gas
         meaning: the side of a cubic box
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the latent heat of a change of phase
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the size of a body, any one of its lengths'
@@ -1413,6 +1446,12 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the decay time of the amplitude of a mode'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the time constant $RC$ of an RC circuit'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the time constant of the cooling of a body
   - latex: 'I_\mathrm{f}'
     macro: 'I_\mathrm{f}'
     meaning: the final current of an LR circuit
@@ -1541,6 +1580,9 @@ symbols:
       # F4 chapter 3, The Fourier transform
       - scope: F4/03-fourier-transform
         meaning: 'the distance between the centres of two slits'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the complex variable of the Laplace transform'
       # F1 chapter 7, Scaling laws
       - scope: F1/07-scaling-laws
         meaning: 'the side of a cube'
@@ -1899,6 +1941,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the temperature of the lower face of a wall
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the temperature of the warm side of a layer, or of the first body
   - latex: 'L_1'
     macro: 'L_1'
     meaning: 'the length 1 m'
@@ -2028,6 +2073,9 @@ symbols:
       # F4 chapter 4, The Dirac delta
       - scope: F4/04-delta
         meaning: 'the spacing of the kicks of a comb'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the temperature of a surface
   - latex: 'T_\mathrm{a}'
     macro: 'T_\mathrm{a}'
     meaning: the temperature of the air
@@ -2051,6 +2099,13 @@ symbols:
     macro: 'L_\mathrm{v}'
     meaning: the latent heat of evaporation of water
     volume: B1
+    local:
+      - scope: T1
+        meaning: the latent heat of vaporisation
+  - latex: 'C_\mathrm{k}'
+    macro: 'C_\mathrm{k}'
+    meaning: the heat capacity of the kettle
+    volume: T1
   - latex: 'R_\mathrm{cl}'
     macro: 'R_\mathrm{cl}'
     meaning: the thermal resistance of the clothes
@@ -2292,6 +2347,9 @@ symbols:
       # Q1 chapter 6, The nucleus
       - scope: Q1/06-nucleus
         meaning: 'the atomic weight, or the area of a counter'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the area that the heat crosses
   - latex: '\varphi'
     meaning: the phase constant
     concept: phase-constant
@@ -2415,6 +2473,9 @@ symbols:
       # B1 chapter 6, Cooking
       - scope: B1/06-cooking
         meaning: the temperature of the food at the start
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the temperature of a body at the start of its cooling
   - latex: '\theta_0'
     macro: '\theta_0'
     meaning: the amplitude of a pendulum
@@ -2560,6 +2621,9 @@ symbols:
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the steer angle of the front wheel
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the depth that the warmth has reached, or the thickness of a layer of still fluid
   - latex: '\langle P\rangle'
     macro: '\langle P\rangle'
     meaning: the mean power that a drive gives to an oscillator
@@ -2862,6 +2926,9 @@ symbols:
       # T1 chapter 3, Heat and work
       - scope: T1/03-heat-and-work
         meaning: the height of one fall of the shot
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the heat transfer coefficient
   - latex: '\ell'
     meaning: the half-length of the struck part of a string
     volume: M2
@@ -2955,6 +3022,9 @@ symbols:
       # F1 chapter 9, Power laws in data
       - scope: F1/09-power-laws
         meaning: 'the slope of a fitted line, or the b-value of earthquakes'
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the thermal effusivity
   # M2 Oscillations and Waves, chapter 4
   - latex: 'x_1'
     macro: 'x_1'
@@ -3645,12 +3715,18 @@ symbols:
       # T1 chapter 1, Temperature
       - scope: T1/01-temperature
         meaning: the resistance of a sensor
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the resistance'
       # B1 chapter 5, Bicycles and balance
       - scope: B1/05-bicycles-and-balance
         meaning: the radius of a turn
       # T1 Thermal Physics
       - scope: T1
         meaning: the molar gas constant
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the thermal resistance
   - latex: 'x'
     macro: 'x'
     meaning: the first Cartesian coordinate
@@ -3715,6 +3791,9 @@ symbols:
       # F1 chapter 3, Units and dimensions
       - scope: F1/03-units-and-dimensions
         meaning: 'the fine-structure constant'
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the decay rate $R/2L$ of an RLC circuit'
       # E3 chapter 2, Reflection and refraction
       - scope: E3/02-reflection-refraction
         meaning: 'the angle by which a mirror turns; the angle of a ray from the horizontal'
@@ -3902,6 +3981,9 @@ symbols:
       # F4 chapter 1, Analytic functions
       - scope: F4/01-analytic
         meaning: the complex potential
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the heat flow rate
   - latex: '\mathrm{d}\mathbf{A}'
     macro: '\mathrm{d}\mathbf{A}'
     meaning: the vector area element of a surface
@@ -4357,6 +4439,21 @@ symbols:
     macro: 'T_\mathrm{f}'
     meaning: the time constant of the fall of a still bicycle
     volume: B1
+    local:
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the temperature of a fluid away from a surface
+      - scope: T1
+        meaning: the final temperature of a mixture
+  - latex: 'C_\mathrm{cal}'
+    macro: 'C_\mathrm{cal}'
+    meaning: the heat capacity of the vessel
+    volume: T1
+  - latex: 'L_\mathrm{f}'
+    macro: 'L_\mathrm{f}'
+    meaning: the latent heat of fusion
+    concept: latent-heat
+    volume: T1
   - latex: '\phi_0'
     macro: '\phi_0'
     meaning: the lean at the start of a fall
@@ -4478,10 +4575,18 @@ symbols:
     macro: 'C_V'
     meaning: the molar heat capacity at constant volume
     volume: Q1
+    local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity at a fixed volume
   - latex: 'C_p'
     macro: 'C_p'
     meaning: the molar heat capacity at constant pressure
     volume: Q1
+    local:
+      # T1 Thermal Physics
+      - scope: T1
+        meaning: the heat capacity at a fixed pressure
   - latex: 'N(\nu)'
     macro: 'N(\nu)'
     meaning: the number of modes of a cavity below the frequency $\nu$
@@ -4840,6 +4945,9 @@ symbols:
     local:
       - scope: B1
         meaning: the temperature at the centre of a piece of food
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the contact temperature
   - latex: '\bar m'
     macro: '\bar m'
     meaning: 'the mean mass of a particle of a gas'
@@ -5544,6 +5652,10 @@ symbols:
     macro: 'V(\lambda)'
     meaning: 'the luminous efficiency function of the eye'
     volume: E3
+    local:
+      # F4 chapter 5, The Laplace transform
+      - scope: F4/05-laplace
+        meaning: 'the transform of a voltage $v(t)$'
   - latex: 'K_\mathrm{cd}'
     macro: 'K_\mathrm{cd}'
     meaning: 'the luminous efficacy of light of 540 THz, 683 lm/W, fixed by the SI'
@@ -5626,6 +5738,10 @@ symbols:
     macro: 'T_2'
     meaning: the temperature of the upper face of a wall
     volume: B1
+    local:
+      # T1 chapter 5, Heat transfer
+      - scope: T1/05-heat-transfer
+        meaning: the temperature of the cold side of a layer, or of the second body
   - latex: '\theta'''
     macro: '\theta'''
     meaning: 'the angle of the ray in the core, from the axis'
@@ -5753,6 +5869,12 @@ symbols:
   - latex: 'W'''
     meaning: the work done by a system, in books on engines
     volume: T1
+  # T1 Thermal Physics, chapter 4
+  - latex: 'C_\mathrm{m}'
+    macro: 'C_\mathrm{m}'
+    meaning: the molar heat capacity
+    concept: molar-heat-capacity
+    volume: T1
   # A1 Astronomy, chapter 7
   - latex: 'F_\oplus'
     macro: 'F_\oplus'
@@ -5821,6 +5943,32 @@ symbols:
   - latex: '\langle T, \varphi\rangle'
     macro: '\langle T, \varphi\rangle'
     meaning: 'the number that the distribution $T$ gives the test function $\varphi$'
+    volume: F4
+  # F4 chapter 5, The Laplace transform
+  - latex: 'F(s)'
+    macro: 'F(s)'
+    meaning: 'the Laplace transform of $f(t)$'
+    volume: F4
+  - latex: '\mathcal{L}'
+    macro: '\mathcal{L}'
+    meaning: 'the Laplace transform'
+    volume: F4
+  - latex: 'v_C'
+    macro: 'v_C'
+    meaning: 'the voltage on the capacitor'
+    volume: F4
+  - latex: 'H(s)'
+    macro: 'H(s)'
+    meaning: 'the transfer function'
+    concept: transfer-function
+    volume: F4
+  - latex: 'X(s)'
+    macro: 'X(s)'
+    meaning: 'the transform of the input $x(t)$'
+    volume: F4
+  - latex: 'Y(s)'
+    macro: 'Y(s)'
+    meaning: 'the transform of the output $y(t)$'
     volume: F4
   # F1 Estimation, Scaling and Dimensional Analysis, chapter 7
   - latex: '\sigma_\text{max}'

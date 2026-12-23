@@ -1,0 +1,4 @@
+# The labels of figs/F4/f4-05-initial.py in Vietnamese.
+'from $v_0$ (solid), from $i_0$ (dashed)': 'từ $v_0$ (liền), từ $i_0$ (nét đứt)'
+'from both': 'từ cả hai'
+'A graph of the capacitor voltage against time from 0 to 6 milliseconds. A solid curve starts at 5 volts with a flat start and swings down below zero, ringing and shrinking. A dashed curve starts at 0 with a steep rise to about 2 volts and rings the same way. A coloured curve, their sum, starts at 5 volts with the steep slope of the dashed one. All three ring at the same rate and fade out together.': 'Đồ thị điện áp trên tụ theo thời gian từ 0 tới 6 mili giây. Một đường liền bắt đầu ở 5 vôn với tiếp tuyến nằm ngang và đi xuống dưới không, dao động và nhỏ dần. Một đường nét đứt bắt đầu ở 0, tăng dốc lên khoảng 2 vôn và dao động theo cùng cách. Một đường màu, tổng của chúng, bắt đầu ở 5 vôn với độ dốc lớn của đường nét đứt. Cả ba dao động cùng nhịp và tắt dần cùng nhau.'

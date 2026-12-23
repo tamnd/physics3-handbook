@@ -1,0 +1,9 @@
+key: laplace1812
+type: book
+authors: [Pierre-Simon Laplace]
+title: Théorie analytique des probabilités
+publisher: Courcier
+address: Paris
+year: 1812
+open: false
+note: Laplace's treatise on probability, which uses integrals of the form of the transform as generating functions to solve difference and differential equations. F4 Chapter 5 uses it for the history of the Laplace transform.
