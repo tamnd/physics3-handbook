@@ -2,7 +2,7 @@
 title: "Lab: a Peltier module"
 ---
 
-A Peltier module is a flat square of ceramic, four centimetres across, with pairs of small semiconductor blocks inside. Put it between a hot body and a cold one, and it gives out an electric current: it is an engine. Drive a current through it, and it moves heat from one face to the other: it is a fridge. The same module, a resistor and the Arduino of @lab:tem-jar-zero measure it both ways against the limits of @sec:sdl-carnot-theorem.
+A Peltier module is a flat square of ceramic, four centimetres across, with pairs of small semiconductor blocks inside. Put it between a hot body and a cold one, and it gives out an electric current: it is an engine. Drive a current through it, and it moves heat from one face to the other: it is a fridge. The same module, a resistor and the Arduino of @lab:tem-jar-zero measure it both ways against the limits of @sec:sdl-carnot-theorem, and @fig:sdl-lab-setup shows the kit.
 
 ::: figure fig:sdl-lab-setup {fig=t1-07-lab-setup width=1}
 The kit of @lab:sdl-peltier, not to scale. A heat sink stands in a bowl of water, with the module on its top face and a steel cup of water on the module. Probe 1 is in the cup and probe 2 in the bowl. (a) As an engine, the module drives a current through a resistor, and the Arduino reads the voltage. (b) As a fridge, a supply of \qty{5}{V} drives the module through a meter.
@@ -58,7 +58,7 @@ Never drive the module without the heat sink in water. Its hot face passes \qty{
 *The work out.* At minute 3 the voltage is \qty{1.027}{V}, so the resistor takes the power $P = V^2/R = 1.027^2/3.3 = \qty{0.320}{W}$. That power is the work of the engine each second. The efficiency is
 $$ \eta = \frac{P}{\Phi_\mathrm{h}} = \frac{0.320}{23.4} = 0.0137 . $$
 
-*Against Carnot.* The cup is at \qty{343.96}{K} and the bowl at \qty{288.65}{K}. By @eq:sdl-limit, no engine between them can beat $1 - 288.65/343.96 = 0.161$. The module reaches $0.0137/0.161 = 0.085$ of the limit, less than a tenth. Where does the rest of the heat go? Most of it crosses the module by plain conduction, from the hot face to the cold one. That is heat across a finite difference, the irreversible process of @sec:sdl-irreversible, and it gives no work. The current also heats the resistance of the module, which wastes more.
+*Against Carnot.* The cup is at \qty{343.96}{K} and the bowl at \qty{288.65}{K}. By @eq:sdl-limit, no engine between them can beat $1 - 288.65/343.96 = 0.161$. The module reaches $0.0137/0.161 = 0.085$ of the limit, less than a tenth. Where does the rest of the heat go? Most of it crosses the module by plain conduction, from the hot face to the cold one. That is heat across a finite difference, the irreversible process of @sec:sdl-irreversible, and it gives no work. The current also heats the resistance of the module, which wastes more. @fig:sdl-lab-readings draws the readings of both parts.
 
 ::: figure fig:sdl-lab-readings {fig=t1-07-lab-readings width=1}
 Simulated readings of @lab:sdl-peltier. (a) Part 1: the temperatures of the cup and the bowl against the time. (b) Part 1: the voltage across the resistor. (c) Part 2: the module driven as a fridge. The cup falls below the bowl after a few seconds and ends at \qty{10.5}{°C}, while the bowl warms to \qty{22.5}{°C}.

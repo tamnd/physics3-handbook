@@ -1,7 +1,7 @@
 ---
 title: Ghi chú
 source: content/T1-thermal-physics/07-the-second-law/notes.md
-source_hash: "e8326071"
+source_hash: "98daeb21"
 translator: agent
 reviewed_by: ""
 ---
@@ -30,4 +30,4 @@ Chương 8 biến tỉ số $Q_\mathrm{c}/Q_\mathrm{h} = T_\mathrm{c}/T_\mathrm{
 
 ## Các sách khác
 
-Fermi [@fermi1937] phát biểu các dạng của Kelvin và Clausius, chứng minh chúng tương đương và dựng thang nhiệt động lực học từ chúng trong vài trang sáng sủa. Schroeder [@schroeder2000] đi tới nguyên lí thứ hai từ phép đếm, rồi suy ra các giới hạn của động cơ và tủ lạnh ở chương thứ tư. Blundell và Blundell [@blundell2010] trình bày chứng minh sự tương đương và định lí Carnot với các giản đồ động cơ ghép giống như của chương này. Chang [@chang2004] kể hai thang đo của Thomson đã nảy ra từ chất nhiệt và nhiệt kế không khí như thế nào. Feynman [@feynman1963] trình bày lập luận của Carnot với các máy thuận nghịch trong chương của ông về các định luật nhiệt động lực học.
+Fermi [@fermi1937] phát biểu các dạng của Kelvin và Clausius, chỉ ra rằng chúng tương đương và dựng thang nhiệt động lực học từ chúng trong vài trang sáng sủa. Schroeder [@schroeder2000] đi tới nguyên lí thứ hai từ phép đếm, rồi suy ra các giới hạn của động cơ và tủ lạnh ở chương thứ tư. Blundell và Blundell [@blundell2010] trình bày chứng minh sự tương đương và định lí Carnot với các giản đồ động cơ ghép giống như của chương này. Chang [@chang2004] kể hai thang đo của Thomson đã nảy ra từ chất nhiệt và nhiệt kế không khí như thế nào. Feynman [@feynman1963] trình bày lập luận của Carnot với các máy thuận nghịch trong chương của ông về các định luật nhiệt động lực học.

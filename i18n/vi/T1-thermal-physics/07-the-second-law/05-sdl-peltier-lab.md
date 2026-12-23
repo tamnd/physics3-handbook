@@ -1,12 +1,12 @@
 ---
 title: "Thực hành: mô-đun Peltier"
 source: content/T1-thermal-physics/07-the-second-law/05-sdl-peltier-lab.md
-source_hash: "d169d21a"
+source_hash: "cff942e7"
 translator: agent
 reviewed_by: ""
 ---
 
-Mô-đun Peltier là một tấm gốm phẳng hình vuông, cạnh bốn xentimét, bên trong có từng cặp khối bán dẫn nhỏ. Đặt nó giữa một vật nóng và một vật lạnh, nó cho ra dòng điện: nó là một động cơ. Cho dòng điện chạy qua nó, nó chuyển nhiệt từ mặt này sang mặt kia: nó là một tủ lạnh. Cùng một mô-đun, một điện trở và chiếc Arduino của @lab:tem-jar-zero đo nó theo cả hai cách, rồi so với các giới hạn của @sec:sdl-carnot-theorem.
+Mô-đun Peltier là một tấm gốm phẳng hình vuông, cạnh bốn xentimét, bên trong có từng cặp khối bán dẫn nhỏ. Đặt nó giữa một vật nóng và một vật lạnh, nó cho ra dòng điện: nó là một động cơ. Cho dòng điện chạy qua nó, nó chuyển nhiệt từ mặt này sang mặt kia: nó là một tủ lạnh. Cùng một mô-đun, một điện trở và chiếc Arduino của @lab:tem-jar-zero đo nó theo cả hai cách, rồi so với các giới hạn của @sec:sdl-carnot-theorem, và @fig:sdl-lab-setup vẽ bộ dụng cụ.
 
 ::: figure fig:sdl-lab-setup {fig=t1-07-lab-setup width=1}
 Bộ dụng cụ của @lab:sdl-peltier, không theo tỉ lệ. Tấm tản nhiệt đặt trong bát nước, mô-đun nằm trên mặt trên của nó, và một cốc thép đựng nước đặt trên mô-đun. Đầu dò 1 trong cốc, đầu dò 2 trong bát. (a) Khi là động cơ, mô-đun cho dòng điện chạy qua một điện trở, và Arduino đọc hiệu điện thế. (b) Khi là tủ lạnh, một nguồn điện \qty{5}{V} chạy mô-đun qua một ampe kế.
@@ -62,7 +62,7 @@ Không bao giờ chạy mô-đun khi tấm tản nhiệt không nằm trong nư�
 *Công ra.* Ở phút thứ 3, hiệu điện thế là \qty{1.027}{V}, nên điện trở nhận công suất $P = V^2/R = 1{,}027^2/3{,}3 = \qty{0.320}{W}$. Công suất ấy là công của động cơ trong mỗi giây. Hiệu suất là
 $$ \eta = \frac{P}{\Phi_\mathrm{h}} = \frac{0.320}{23.4} = 0.0137 . $$
 
-*So với Carnot.* Cốc ở \qty{343.96}{K} và bát ở \qty{288.65}{K}. Theo @eq:sdl-limit, không động cơ nào giữa hai nhiệt độ ấy vượt được $1 - 288{,}65/343{,}96 = 0{,}161$. Mô-đun đạt $0{,}0137/0{,}161 = 0{,}085$ giới hạn, chưa tới một phần mười. Phần nhiệt còn lại đi đâu? Phần lớn đi qua mô-đun bằng dẫn nhiệt thông thường, từ mặt nóng sang mặt lạnh. Đó là nhiệt chảy qua một độ chênh hữu hạn, quá trình không thuận nghịch của @sec:sdl-irreversible, và nó không cho công. Dòng điện cũng làm nóng điện trở của chính mô-đun, gây thêm hao phí.
+*So với Carnot.* Cốc ở \qty{343.96}{K} và bát ở \qty{288.65}{K}. Theo @eq:sdl-limit, không động cơ nào giữa hai nhiệt độ ấy vượt được $1 - 288{,}65/343{,}96 = 0{,}161$. Mô-đun đạt $0{,}0137/0{,}161 = 0{,}085$ giới hạn, chưa tới một phần mười. Phần nhiệt còn lại đi đâu? Phần lớn đi qua mô-đun bằng dẫn nhiệt thông thường, từ mặt nóng sang mặt lạnh. Đó là nhiệt chảy qua một độ chênh hữu hạn, quá trình không thuận nghịch của @sec:sdl-irreversible, và nó không cho công. Dòng điện cũng làm nóng điện trở của chính mô-đun, gây thêm hao phí. @fig:sdl-lab-readings vẽ số đọc của cả hai phần.
 
 ::: figure fig:sdl-lab-readings {fig=t1-07-lab-readings width=1}
 Số đọc mô phỏng của @lab:sdl-peltier. (a) Phần 1: nhiệt độ của cốc và của bát theo thời gian. (b) Phần 1: hiệu điện thế giữa hai đầu điện trở. (c) Phần 2: mô-đun chạy như tủ lạnh. Cốc xuống dưới nhiệt độ của bát sau vài giây và kết thúc ở \qty{10.5}{°C}, còn bát ấm lên tới \qty{22.5}{°C}.

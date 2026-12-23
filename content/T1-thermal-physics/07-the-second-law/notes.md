@@ -9,7 +9,7 @@ Carnot's book of 1824 rested on the caloric, a fluid of heat that falls from a h
 :::
 
 ::: note {for=history}
-Joule's experiments of the 1840s showed that work makes heat at a fixed rate, and so heat cannot be a fluid that is never used up. Thomson saw the clash and could not resolve it, and Rudolf Clausius did so in 1850 [@clausius1850]. Part of the heat that enters an engine becomes work, and the rest falls to the cold body. Carnot's principle, that the best engine depends only on the two temperatures, could be kept if heat never passes by itself from a colder body to a hotter one. In 1854 Clausius put this as a principle of its own [@clausius1854].
+Joule's experiments of the 1840s showed that work makes heat at a fixed rate, and so heat cannot be a fluid that is never used up. Thomson saw the clash and could not resolve it. Rudolf Clausius did so in 1850 [@clausius1850]. Part of the heat that enters an engine becomes work, and the rest falls to the cold body. Carnot's principle, that the best engine depends only on the two temperatures, could be kept if heat never passes by itself from a colder body to a hotter one. In 1854 Clausius put this as a principle of its own [@clausius1854].
 :::
 
 ::: note {for=history}
@@ -26,4 +26,4 @@ Chapter 8 turns the ratio $Q_\mathrm{c}/Q_\mathrm{h} = T_\mathrm{c}/T_\mathrm{h}
 
 ## Other books
 
-Fermi [@fermi1937] states the forms of Kelvin and Clausius, proves them equivalent and builds the thermodynamic scale from them in a few clear pages. Schroeder [@schroeder2000] reaches the second law from counting, and then derives the limits of engines and fridges in his fourth chapter. Blundell and Blundell [@blundell2010] give the equivalence proof and Carnot's theorem with diagrams of joined engines like those of this chapter. Chang [@chang2004] tells how Thomson's two scales grew out of the caloric and the air thermometer. Feynman [@feynman1963] gives Carnot's argument with reversible machines in his chapter on the laws of thermodynamics.
+Fermi [@fermi1937] states the forms of Kelvin and Clausius, shows that they are equivalent and builds the thermodynamic scale from them in a few clear pages. Schroeder [@schroeder2000] reaches the second law from counting, and then derives the limits of engines and fridges in his fourth chapter. Blundell and Blundell [@blundell2010] give the equivalence proof and Carnot's theorem with diagrams of joined engines like those of this chapter. Chang [@chang2004] tells how Thomson's two scales grew out of the caloric and the air thermometer. Feynman [@feynman1963] gives Carnot's argument with reversible machines in his chapter on the laws of thermodynamics.
