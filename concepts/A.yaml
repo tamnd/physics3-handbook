@@ -923,7 +923,7 @@
 - id: olbers-paradox
   term:
     en: "Olbers's paradox"
-  home: A1/12-big-bang
+  home: A1/12-big-bang/01-bbg-dark-night
   prerequisites: [radiative-flux]
 - id: big-bang
   term:
@@ -933,42 +933,42 @@
 - id: scale-factor
   term:
     en: scale factor
-  home: A1/12-big-bang
+  home: A1/12-big-bang/02-bbg-expansion
   prerequisites: [hubble-law]
 - id: cosmological-redshift
   term:
     en: cosmological redshift
-  home: A1/12-big-bang
+  home: A1/12-big-bang/02-bbg-expansion
   prerequisites: [scale-factor, redshift]
 - id: observable-universe
   term:
     en: observable universe
-  home: A1/12-big-bang
+  home: A1/12-big-bang/02-bbg-expansion
   prerequisites: [speed-of-light, big-bang]
 - id: recombination-epoch
   term:
     en: recombination
-  home: A1/12-big-bang
+  home: A1/12-big-bang/03-bbg-hot-past
   prerequisites: [scale-factor, temperature]
 - id: cosmic-microwave-background
   term:
     en: cosmic microwave background
-  home: A1/12-big-bang
+  home: A1/12-big-bang/04-bbg-cmb
   prerequisites: [recombination-epoch, cosmological-redshift]
 - id: big-bang-nucleosynthesis
   term:
     en: Big Bang nucleosynthesis
-  home: A1/12-big-bang
+  home: A1/12-big-bang/05-bbg-light-elements
   prerequisites: [big-bang, nuclear-fusion]
 - id: accelerating-expansion
   term:
     en: accelerating expansion
-  home: A1/12-big-bang
+  home: A1/12-big-bang/06-bbg-age-and-fate
   prerequisites: [scale-factor, type-ia-supernova]
 - id: dark-energy
   term:
     en: dark energy
-  home: A1/12-big-bang
+  home: A1/12-big-bang/06-bbg-age-and-fate
   prerequisites: [accelerating-expansion]
 - id: exoplanet
   term:

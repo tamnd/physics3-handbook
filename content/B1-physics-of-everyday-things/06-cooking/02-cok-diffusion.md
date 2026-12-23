@@ -52,8 +52,8 @@ A steak in a water bath is a slab of thickness $L$. It starts at $T_0$ everywher
 $$ \theta = \sum_{n=0}^{\infty} \frac{4\,(-1)^n}{(2n+1)\pi}\,\cos\frac{(2n+1)\pi x}{L}\,e^{-(2n+1)^2\pi^2 Dt/L^2} . $$ {#eq:cok-slab-series}
 We state it without proof; it comes from the separation of variables (math3:N9). Each term solves @eq:cok-heat-equation and is zero at the faces, $x = \pm L/2$, and at $t = 0$ the terms add up to 1 inside the slab. @fig:cok-slab-profiles shows $\theta$ at five times.
 
-::: figure fig:cok-slab-profiles {fig=b1-06-slab-profiles width=0.8}
-The temperature in a slab whose two faces are held at $T_\mathrm{s}$ from $t = 0$, at five times, from @eq:cok-slab-series. The axis across is the place from one face to the other, in units of $L$. The step reaches the centre last, and the curves become arches of the cosine.
+::: figure fig:cok-slab-profiles {fig=b1-06-slab-profiles width=0.8 interactive=cok-slab}
+The temperature in a slab whose two faces are held at $T_\mathrm{s}$ from $t = 0$, at five times, from @eq:cok-slab-series. The axis across is the place from one face to the other, in units of $L$. The step reaches the centre last, and the curves become arches of the cosine. In the moving figure, sliders set the thickness of the steak of @ex:cok-steak and the time. The temperature across the slab and at the centre changes, with the time at which the centre reaches $\qty{55}{°C}$ (dashed line).
 :::
 
 The higher terms die out fast, because their rates grow as $(2n+1)^2$. Once the centre has warmed a little, only the first term is left. At the centre, $x = 0$, it gives $\theta_\mathrm{c} = (4/\pi)\,e^{-\pi^2 Dt/L^2}$. Solve for the time at which the centre reaches $T_\mathrm{c}$:

@@ -1,0 +1,6 @@
+# The labels of figs/B1/b1-09-intervals.py in Vietnamese.
+'fourth, 4/3': 'quãng bốn, 4/3'
+'fifth, 3/2': 'quãng năm, 3/2'
+'octave, 2': 'quãng tám, 2'
+? 'Four rows of short vertical ticks along a frequency axis from 0 to 1000 hertz. The top row, A2, has nine ticks evenly spaced from 110 to 990. The rows below are D3, labelled fourth, 4/3, with ticks every 146.7 hertz; E3, labelled fifth, 3/2, with ticks every 165 hertz; and A3, labelled octave, 2, with ticks every 220 hertz. Dots sit on the ticks that line up with a tick of A2: two on the D3 row, at 440 and 880, three on the E3 row, at 330, 660 and 990, and all four on the A3 row.'
+: 'Bốn hàng vạch ngắn thẳng đứng dọc theo một trục tần số từ 0 tới 1000 héc. Hàng trên cùng, A2, có chín vạch cách đều từ 110 tới 990. Các hàng bên dưới là D3, có nhãn quãng bốn, 4/3, với các vạch cách nhau 146,7 héc; E3, có nhãn quãng năm, 3/2, với các vạch cách nhau 165 héc; và A3, có nhãn quãng tám, 2, với các vạch cách nhau 220 héc. Các chấm nằm trên những vạch trùng với một vạch của A2: hai chấm ở hàng D3, ở 440 và 880; ba chấm ở hàng E3, ở 330, 660 và 990; và cả bốn vạch ở hàng A3.'

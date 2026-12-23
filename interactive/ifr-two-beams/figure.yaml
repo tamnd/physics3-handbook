@@ -7,7 +7,7 @@ inputs:
   - key: I1
     label:
       en: "Irradiance of wave 1, <var>I</var><sub>1</sub>"
-      vi: "Độ rọi của sóng 1, <var>I</var><sub>1</sub>"
+      vi: "Độ rọi năng lượng của sóng 1, <var>I</var><sub>1</sub>"
     min: 0
     max: 1
     step: 0.01
@@ -15,7 +15,7 @@ inputs:
   - key: I2
     label:
       en: "Irradiance of wave 2, <var>I</var><sub>2</sub>"
-      vi: "Độ rọi của sóng 2, <var>I</var><sub>2</sub>"
+      vi: "Độ rọi năng lượng của sóng 2, <var>I</var><sub>2</sub>"
     min: 0
     max: 1
     step: 0.01
@@ -23,7 +23,7 @@ inputs:
   - key: delta
     label:
       en: "Phase difference, <var>δ</var> (degrees)"
-      vi: "Hiệu pha, <var>δ</var> (độ)"
+      vi: "Độ lệch pha, <var>δ</var> (độ)"
     min: 0
     max: 720
     step: 1
@@ -32,7 +32,7 @@ readout:
   - key: I
     label:
       en: "irradiance <var>I</var>"
-      vi: "độ rọi <var>I</var>"
+      vi: "độ rọi năng lượng <var>I</var>"
     unit: ""
     digits: 3
   - key: Imax
@@ -50,19 +50,19 @@ readout:
   - key: V
     label:
       en: "visibility <var>V</var>"
-      vi: "độ rõ nét <var>V</var>"
+      vi: "độ rõ của vân <var>V</var>"
     unit: ""
     digits: 3
 say:
   bright:
-    en: "The two waves are in step, δ close to a whole number of turns: the phasors line up and I = {I} is near I_max = {Imax}."
-    vi: "Hai sóng cùng nhịp, δ gần một số nguyên vòng: các vectơ quay xếp thẳng hàng và I = {I} gần I_max = {Imax}."
+    en: "The two waves are in step, δ close to a whole number of turns: the phasors line up, and I = {I} is near its largest value, {Imax}."
+    vi: "Hai sóng cùng nhịp, δ gần một số nguyên vòng: các phasor xếp thẳng hàng, và I = {I} gần giá trị lớn nhất {Imax}."
   dark:
-    en: "The two waves are out of step by about half a turn: the phasors point against each other and I = {I} is near I_min = {Imin}, which is zero only when I_1 = I_2."
-    vi: "Hai sóng lệch nhau khoảng nửa vòng: các vectơ quay ngược chiều nhau và I = {I} gần I_min = {Imin}, giá trị này chỉ bằng không khi I_1 = I_2."
+    en: "The two waves are out of step by about half a turn: the phasors point against each other, and I = {I} is near its smallest value, {Imin}. This value is zero only when the two irradiances are equal."
+    vi: "Hai sóng lệch nhau khoảng nửa vòng: các phasor ngược chiều nhau, và I = {I} gần giá trị nhỏ nhất {Imin}. Giá trị này chỉ bằng không khi hai độ rọi năng lượng bằng nhau."
   between:
-    en: "I = I_1 + I_2 + 2√(I_1 I_2) cos δ = {I}, between I_min = {Imin} and I_max = {Imax}. The fringes have the visibility V = {V}."
-    vi: "I = I_1 + I_2 + 2√(I_1 I_2) cos δ = {I}, nằm giữa I_min = {Imin} và I_max = {Imax}. Các vân có độ rõ nét V = {V}."
+    en: "I = I₁ + I₂ + 2√(I₁I₂) cos δ = {I}, between the smallest value {Imin} and the largest value {Imax}. The fringes have the visibility {V}."
+    vi: "I = I₁ + I₂ + 2√(I₁I₂) cos δ = {I}, nằm giữa giá trị nhỏ nhất {Imin} và giá trị lớn nhất {Imax}. Độ rõ của vân là {V}."
 # The values come from the formulas of figure.js and match the text: at the start values I = 1.75, I_max = 2.25,
 # I_min = 0.25 and V = 0.8; two equal waves give V = 1 and I from 0 to 4 I_1; with one wave alone V = 0.
 checks:

@@ -1,0 +1,7 @@
+# The labels of figs/F1/f1-11-atom.py in Vietnamese.
+'$r/a_0$': '$r/a_0$'
+'$E$ (eV)': '$E$ (eV)'
+'kinetic': 'động năng'
+'electric': 'thế năng điện'
+'sum': 'tổng'
+'A graph of the energy in electronvolts, from minus 30 to 30 up, against r over a_0, from 0 to 4 across. A dashed curve, marked kinetic, falls from the top near r = 0.7 a_0 toward zero. A dotted curve, marked electric, rises from the bottom near r = 0.9 a_0 toward zero from below. A curve in the accent, marked sum, comes down from the top, reaches its lowest point, minus 13.6 eV at r = a_0, marked with a dot, and rises slowly toward zero.': 'Đồ thị của năng lượng tính bằng electronvôn, từ âm 30 đến 30 theo chiều dọc, theo r chia cho a_0, từ 0 đến 4 theo chiều ngang. Một đường nét đứt, ghi động năng, đi xuống từ đỉnh gần r = 0,7 a_0 về phía không. Một đường chấm, ghi thế năng điện, đi lên từ đáy gần r = 0,9 a_0 về phía không từ bên dưới. Một đường màu nhấn, ghi tổng, đi xuống từ đỉnh, đạt điểm thấp nhất, âm 13,6 eV tại r = a_0, đánh dấu bằng một điểm, rồi đi lên chậm về phía không.'

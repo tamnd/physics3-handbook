@@ -124,7 +124,7 @@ phbFigure("ifr-film", (function () {
     view: "0 0 " + W + " " + H,
     model: function (v0) {
       var v = inputs(v0), peaks = maxima(v.d, v.n);
-      var say = v.d < 20 ? "black" : peaks.length >= 4 ? "pale" : "coloured";
+      var say = v.d < 20 ? "black" : !peaks.length ? "nomax" : peaks.length >= 4 ? "pale" : "coloured";
       return { nmax: peaks.length, R550: refl(550, v.d, v.n), col: colour(v.d, v.n),
         peaks: peaks.length ? peaks.map(function (x) { return Math.round(x); }).join(", ") : "none", say: say };
     },

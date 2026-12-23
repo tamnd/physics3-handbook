@@ -1,7 +1,7 @@
 title: Monte Carlo propagation
 budget: 32  # the draft build of phb v0.1.8 counts 32 pages; the figures stay
 concepts: [monte-carlo-propagation, coverage-probability, coverage-interval]
-figures: [f2-11-opening, f2-11-sum, f2-11-flow, f2-11-draws, f2-11-trials, f2-11-settle, f2-11-intervals, f2-11-sorted, f2-11-tower-angles, f2-11-ratio, f2-11-coin, f2-11-validation, f2-11-lab-pendulum, f2-11-exr-lcg, f2-11-exr-sphere, f2-11-exr-square, f2-11-exr-pendulum, f2-11-exr-angle]
+figures: [f2-11-opening, f2-11-sum, f2-11-flow, f2-11-draws, f2-11-trials, f2-11-settle, f2-11-intervals, f2-11-sorted, f2-11-tower-angles, f2-11-ratio, f2-11-coin, f2-11-coin-rho, f2-11-validation, f2-11-lab-pendulum, f2-11-exr-lcg, f2-11-exr-sphere, f2-11-exr-square, f2-11-exr-pendulum, f2-11-exr-angle]
 sims: []
 data: []
 sources: [jcgm2008mc, matsumoto1998, box1958, jcgm2012vim, lafarge2015, marsaglia1968, metropolis1949, jcgm2011gum2, taylor1997]

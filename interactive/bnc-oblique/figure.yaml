@@ -1,0 +1,73 @@
+# B1, chapter 3, fig:bnc-three-spins. An oblique bounce of a model solid ball with e = 0.75 that arrives at
+# v_x = 20 m/s along the floor, by eq:bnc-roll-condition, eq:bnc-roll-speed and eq:bnc-slide. The reader sets the
+# speed down, the spin and the friction. The readout gives the angles in and out, the speed along the floor and the
+# spin after the bounce. At v_y = 6 m/s and mu = 0.6, the spins 0, 30 and -20 m/s are the three panels of the still
+# picture.
+inputs:
+  - key: vy
+    label:
+      en: "Speed down, <var>v</var><sub>y</sub> (m/s)"
+      vi: "Tốc độ đi xuống, <var>v</var><sub>y</sub> (m/s)"
+    min: 1
+    max: 15
+    step: 0.5
+    start: 6
+  - key: a
+    label:
+      en: "Spin, <var>a</var> = <var>Rω</var> (m/s; topspin is positive)"
+      vi: "Độ xoáy, <var>a</var> = <var>Rω</var> (m/s; xoáy lên là dương)"
+    min: -40
+    max: 40
+    step: 1
+    start: 0
+  - key: mu
+    label:
+      en: "Coefficient of sliding friction, <var>μ</var>"
+      vi: "Hệ số ma sát trượt, <var>μ</var>"
+    min: 0.1
+    max: 1
+    step: 0.05
+    start: 0.6
+readout:
+  - key: ain
+    label:
+      en: "angle in"
+      vi: "góc tới"
+    unit: "°"
+    digits: 1
+  - key: vxo
+    label: "<var>v</var><sub>x</sub>′"
+    unit: "m/s"
+    digits: 2
+  - key: ao
+    label: "<var>a</var>′"
+    unit: "m/s"
+    digits: 2
+  - key: aout
+    label:
+      en: "angle out"
+      vi: "góc nảy"
+    unit: "°"
+    digits: 1
+say:
+  roll:
+    en: "The bottom of the ball slides at {us} m/s, not more than {lim} m/s, so the ball rolls when it leaves."
+    vi: "Đáy quả bóng trượt với tốc độ {us} m/s, không quá {lim} m/s, nên quả bóng lăn khi rời sàn."
+  slide:
+    en: "The bottom of the ball slides at {us} m/s, more than {lim} m/s, so the ball slides through the whole contact."
+    vi: "Đáy quả bóng trượt với tốc độ {us} m/s, lớn hơn {lim} m/s, nên quả bóng trượt suốt lần tiếp xúc."
+  still:
+    en: "The bottom of the ball does not slide, so the friction does nothing and the ball keeps its speed along the floor."
+    vi: "Đáy quả bóng không trượt, nên ma sát không làm gì và quả bóng giữ nguyên tốc độ dọc theo sàn."
+# fig:bnc-three-spins: the ball arrives at 16.7 degrees and rolls if |u| <= 22.05 m/s. No spin: 14.29 m/s at 17.5
+# degrees. Topspin a = 30 m/s: 22.86 m/s at 11.1 degrees. Backspin a = -20 m/s: it slides and leaves at 13.70 m/s,
+# at 18.2 degrees, with a' = -4.25 m/s. chk:bnc-spin-and-angle: with u = 0 the friction does nothing.
+checks:
+  - in: {vy: 6, a: 0, mu: 0.6}
+    out: {ain: 16.69924423399362, vxo: 14.285714285714286, ao: 14.285714285714286, aout: 17.484427323220704, lim: 22.05, say: roll}
+  - in: {vy: 6, a: 30, mu: 0.6}
+    out: {vxo: 22.857142857142858, aout: 11.137666668644767, say: roll}
+  - in: {vy: 6, a: -20, mu: 0.6}
+    out: {vxo: 13.7, ao: -4.25, aout: 18.183653155713063, say: slide}
+  - in: {vy: 6, a: 20, mu: 0.6}
+    out: {vxo: 20, ao: 20, aout: 12.68038349181982, say: still}

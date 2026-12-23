@@ -26,7 +26,7 @@ For elastic balls, $e = 1$, @eq:bnc-stack gives $v_\mathrm{top} = (3 - r)v/(1 + 
 @fig:bnc-stack-ratio shows @eq:bnc-stack-height against the ratio of the masses for three values of $e$. The height falls fast as $e$ falls, because $e$ enters twice, once at the floor and once between the balls, and the speed is then squared.
 
 ::: figure fig:bnc-stack-ratio {fig=b1-03-stack-ratio width=0.8 interactive=bnc-stack}
-The height $H$ of the top ball, as a multiple of the drop height $h$, against the mass ratio $r = m/M$, from @eq:bnc-stack-height with no air. The three curves are for $e = 1$, $0.9$ and $0.8$. At $r = 0$ they start at $9$, $6.81$ and $5.02$. At $r = 1$ the elastic top ball rises to $h$ again, as if it had bounced from the floor.
+The height $H$ of the top ball, as a multiple of the drop height $h$, against the mass ratio $r = m/M$, from @eq:bnc-stack-height with no air. The three curves are for $e = 1$, $0.9$ and $0.8$. At $r = 0$ they start at $9$, $6.81$ and $5.02$. At $r = 1$ the elastic top ball rises to $h$ again, as if it had bounced from the floor. In the moving figure, sliders set $r$ and $e$. The speeds after the collision and the height of the top ball change with them.
 :::
 
 ::: example ex:bnc-pingpong (A ping-pong ball on a basketball)

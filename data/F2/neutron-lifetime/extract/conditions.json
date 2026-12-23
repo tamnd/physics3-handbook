@@ -1,0 +1,689 @@
+{
+ "source": "Particle Data Group, S. Navas et al., Review of Particle Physics, Phys. Rev. D 110, 030001 (2024), doi:10.1103/PhysRevD.110.030001; listing n MEAN LIFE",
+ "where": {
+  "values": "rpp2024-list-n.pdf, page 3",
+  "footnotes_and_ideogram": "page 4",
+  "references": "pages 16 to 19",
+  "averaging_rules": "rpp2024-rev-rpp-intro.pdf, Sec. 5.2.1 and 5.2.2, pages 14 and 15"
+ },
+ "read_on": "2026-12-23",
+ "unit": "s",
+ "uncertainty_note": "Statistical and systematic uncertainties are combined in quadrature, as PDG does. 'symmetric': u = (u+ + u-)/2 for each row. 'pdg': the asymmetric rule and the cutoff of the scale factor of the PDG Introduction; it reproduces the printed numbers.",
+ "pdg_printed": {
+  "our_average": "878.4 +- 0.5",
+  "our_average_value_s": "878.4",
+  "our_average_error_s": "0.5",
+  "scale_factor": "1.8",
+  "ideogram_chi2": {
+   "GONZALEZ 21": "3.7",
+   "EZHOV 18": "0.0",
+   "PATTIE 18": "0.9",
+   "SEREBROV 18": "11.0",
+   "ARZUMANOV 15": "2.2",
+   "STEYERL 12": "3.9",
+   "PICHLMAIER 10": "1.6",
+   "SEREBROV 05": "0.0"
+  },
+  "ideogram_chi2_total": "23.3",
+  "confidence_level": "0.0015",
+  "with_yue13": {
+   "average_s": "878.6",
+   "error_s": "0.6",
+   "scale_factor": "2.2"
+  },
+  "head_text": [
+   "We average eight of the best nine measurements, those made with ultracold neutrons (UCN's). If we include the one in-beam measurement with a comparable error (YUE 13), we get 878.6 +- 0.6 s, where the scale factor is now 2.2.",
+   "For a recent discussion of the long-standing disagreement between in-beam and UCN results, see CZARNECKI 18 (Physical Review Letters 120 202002 (2018)). For a full review of all matters concerning the neutron lifetime until about 2010, see WIETFELDT 11, F.E. Wietfeldt and G.L. Greene, 'The neutron lifetime,' Reviews of Modern Physics 83 1173 (2011)."
+  ]
+ },
+ "footnotes": {
+  "1": "PATTIE 18 uses a new technique, a semi-toroidal magneto-gravitational asymmetric trap and an in situ detector.",
+  "2": "ARZUMANOV 15 reanalyses the 2008-2010 data set, with improved systematic corrections of ARZUMANOV 00 and 12.",
+  "3": "STEYERL 12 reanalyses the storage loss corrections of the raw data of MAMPE 89 and replaces that value.",
+  "4": "WILSON 21 takes the value from the flux of neutrons escaping the Moon (Lunar Prospector Neutron Spectrometer).",
+  "5": "YUE 13 differs from NICO 05 by a better measurement of the neutron density in the fiducial volume; this shifted the lifetime by +1.4 s and cut the largest systematic uncertainty by a factor of five.",
+  "6": "ARZUMANOV 12 reanalyses its systematic corrections in ARZUMANOV 00.",
+  "7": "IGNATOVICH 95 calls into question corrections and averaging of MAMPE 93; BONDARENKO 96 denies the criticisms.",
+  "8": "The NESVIZHEVSKII 92 measurement has been withdrawn by A. Serebrov.",
+  "9": "The BYRNE 80 measurement has been withdrawn (J. Byrne, private communication, 1990)."
+ },
+ "sets": {
+  "a_bottle_pdg_used": {
+   "what": "The eight UCN bottle values that PDG 2024 averages",
+   "members": [
+    "GONZALEZ 21",
+    "EZHOV 18",
+    "PATTIE 18",
+    "SEREBROV 18",
+    "ARZUMANOV 15",
+    "STEYERL 12",
+    "PICHLMAIER 10",
+    "SEREBROV 05"
+   ],
+   "symmetric": {
+    "n": 8,
+    "weighted_mean_s": 878.3942076538924,
+    "u_s": 0.2597705196806107,
+    "chi2": 23.76122695158675,
+    "dof": 7,
+    "birge_ratio": 1.8424063051031445,
+    "p_value": 0.0012548201156098449,
+    "u_times_birge_if_above_1_s": 0.47860284333947767,
+    "errors_used_s": {
+     "GONZALEZ 21": 0.3392900931136196,
+     "EZHOV 18": 1.886796226411321,
+     "PATTIE 18": 0.7671183818789533,
+     "SEREBROV 18": 0.9219544457292886,
+     "ARZUMANOV 15": 1.2,
+     "STEYERL 12": 2.051828452868319,
+     "PICHLMAIER 10": 1.7691806012954132,
+     "SEREBROV 05": 0.7615773105863908
+    },
+    "chi2_terms": {
+     "GONZALEZ 21": 3.6050343150414905,
+     "EZHOV 18": 0.0024930005763821295,
+     "PATTIE 18": 0.8189436431414292,
+     "SEREBROV 18": 11.348171878988824,
+     "ARZUMANOV 15": 2.2645041647645305,
+     "STEYERL 12": 4.0041640829823475,
+     "PICHLMAIER 10": 1.698619279031489,
+     "SEREBROV 05": 0.019296587060255947
+    }
+   },
+   "pdg": {
+    "n": 8,
+    "weighted_mean_s": 878.4387659909726,
+    "u_s": 0.2685003849962561,
+    "chi2": 23.33039494185718,
+    "dof": 7,
+    "birge_ratio": 1.8256268959243709,
+    "p_value": 0.0014927826986884662,
+    "u_times_birge_if_above_1_s": 0.49018152441521357,
+    "errors_used_s": {
+     "GONZALEZ 21": 0.35608987629529715,
+     "EZHOV 18": 1.886796226411321,
+     "PATTIE 18": 0.8027867016202882,
+     "SEREBROV 18": 0.9219544457292886,
+     "ARZUMANOV 15": 1.2,
+     "STEYERL 12": 2.051828452868319,
+     "PICHLMAIER 10": 1.7691806012954132,
+     "SEREBROV 05": 0.7615773105863908
+    },
+    "chi2_terms": {
+     "GONZALEZ 21": 3.7413138037888496,
+     "EZHOV 18": 0.00540898883444156,
+     "PATTIE 18": 0.8468635675047349,
+     "SEREBROV 18": 11.024886656501359,
+     "ARZUMANOV 15": 2.154128635107635,
+     "STEYERL 12": 3.9177248636772006,
+     "PICHLMAIER 10": 1.6336035921988719,
+     "SEREBROV 05": 0.006464834244088616
+    },
+    "pdg_cutoff_s": 2.2783013157846175,
+    "pdg_rows_in_scale_factor": [
+     "GONZALEZ 21",
+     "EZHOV 18",
+     "PATTIE 18",
+     "SEREBROV 18",
+     "ARZUMANOV 15",
+     "STEYERL 12",
+     "PICHLMAIER 10",
+     "SEREBROV 05"
+    ],
+    "pdg_chi2_for_scale_factor": 23.33039494185718,
+    "pdg_scale_factor": 1.8256268959243709,
+    "pdg_scaled_error_s": 0.49018152441521357
+   }
+  },
+  "b_beam": {
+   "what": "The two beam values of the listing that are neither superseded nor withdrawn and have u below 5 s (YUE 13, BYRNE 96); PDG uses neither. They are the beam set of Czarnecki et al. (2018), Table I",
+   "members": [
+    "YUE 13",
+    "BYRNE 96"
+   ],
+   "symmetric": {
+    "n": 2,
+    "weighted_mean_s": 887.965882765883,
+    "u_s": 2.0383477021502867,
+    "chi2": 0.07897507897507897,
+    "dof": 1,
+    "birge_ratio": 0.28102505044048826,
+    "p_value": 0.7786911862762962,
+    "u_times_birge_if_above_1_s": 2.0383477021502867,
+    "errors_used_s": {
+     "YUE 13": 2.247220505424423,
+     "BYRNE 96": 4.841487374764082
+    },
+    "chi2_terms": {
+     "YUE 13": 0.013998741622484087,
+     "BYRNE 96": 0.06497633735259488
+    }
+   },
+   "pdg": {
+    "n": 2,
+    "weighted_mean_s": 887.965882765883,
+    "u_s": 2.0383477021502867,
+    "chi2": 0.07897507897507897,
+    "dof": 1,
+    "birge_ratio": 0.28102505044048826,
+    "p_value": 0.7786911862762962,
+    "u_times_birge_if_above_1_s": 2.0383477021502867,
+    "errors_used_s": {
+     "YUE 13": 2.247220505424423,
+     "BYRNE 96": 4.841487374764082
+    },
+    "chi2_terms": {
+     "YUE 13": 0.013998741622484087,
+     "BYRNE 96": 0.06497633735259488
+    },
+    "pdg_cutoff_s": 8.647976895638909,
+    "pdg_rows_in_scale_factor": [
+     "YUE 13",
+     "BYRNE 96"
+    ],
+    "pdg_chi2_for_scale_factor": 0.07897507897507897,
+    "pdg_scale_factor": 0.28102505044048826,
+    "pdg_scaled_error_s": 2.0383477021502867
+   }
+  },
+  "b2_beam_all_current": {
+   "what": "Every beam row with no 'See' comment and not withdrawn: YUE 13, BYRNE 96, KOSSAKOWSKI 89, LAST 88, SPIVAK 88",
+   "members": [
+    "YUE 13",
+    "BYRNE 96",
+    "KOSSAKOWSKI 89",
+    "LAST 88",
+    "SPIVAK 88"
+   ],
+   "symmetric": {
+    "n": 5,
+    "weighted_mean_s": 887.968723231117,
+    "u_s": 1.9753517543855885,
+    "chi2": 0.610588173345625,
+    "dof": 4,
+    "birge_ratio": 0.39070070813399643,
+    "p_value": 0.9618798640937088,
+    "u_times_birge_if_above_1_s": 1.9753517543855885,
+    "errors_used_s": {
+     "YUE 13": 2.247220505424423,
+     "BYRNE 96": 4.841487374764082,
+     "KOSSAKOWSKI 89": 30.4138126514911,
+     "LAST 88": 21.470910553583888,
+     "SPIVAK 88": 9.0
+    },
+    "chi2_terms": {
+     "YUE 13": 0.014299440582561237,
+     "BYRNE 96": 0.06467758027265705,
+     "KOSSAKOWSKI 89": 0.10743291119849913,
+     "LAST 88": 0.3107382554947498,
+     "SPIVAK 88": 0.1134399857971578
+    }
+   },
+   "pdg": {
+    "n": 5,
+    "weighted_mean_s": 887.968723231117,
+    "u_s": 1.9753517543855885,
+    "chi2": 0.610588173345625,
+    "dof": 4,
+    "birge_ratio": 0.39070070813399643,
+    "p_value": 0.9618798640937088,
+    "u_times_birge_if_above_1_s": 1.9753517543855885,
+    "errors_used_s": {
+     "YUE 13": 2.247220505424423,
+     "BYRNE 96": 4.841487374764082,
+     "KOSSAKOWSKI 89": 30.4138126514911,
+     "LAST 88": 21.470910553583888,
+     "SPIVAK 88": 9.0
+    },
+    "chi2_terms": {
+     "YUE 13": 0.014299440582561237,
+     "BYRNE 96": 0.06467758027265705,
+     "KOSSAKOWSKI 89": 0.10743291119849913,
+     "LAST 88": 0.3107382554947498,
+     "SPIVAK 88": 0.1134399857971578
+    },
+    "pdg_cutoff_s": 13.251062406838933,
+    "pdg_rows_in_scale_factor": [
+     "YUE 13",
+     "BYRNE 96",
+     "SPIVAK 88"
+    ],
+    "pdg_chi2_for_scale_factor": 0.1924170066523761,
+    "pdg_scale_factor": 0.31017495599449685,
+    "pdg_scaled_error_s": 1.9753517543855885
+   }
+  },
+  "c_all_pdg_used": {
+   "what": "All the values that PDG 2024 uses; the same eight as set a, since PDG uses no beam value",
+   "members": [
+    "GONZALEZ 21",
+    "EZHOV 18",
+    "PATTIE 18",
+    "SEREBROV 18",
+    "ARZUMANOV 15",
+    "STEYERL 12",
+    "PICHLMAIER 10",
+    "SEREBROV 05"
+   ],
+   "symmetric": {
+    "n": 8,
+    "weighted_mean_s": 878.3942076538924,
+    "u_s": 0.2597705196806107,
+    "chi2": 23.76122695158675,
+    "dof": 7,
+    "birge_ratio": 1.8424063051031445,
+    "p_value": 0.0012548201156098449,
+    "u_times_birge_if_above_1_s": 0.47860284333947767,
+    "errors_used_s": {
+     "GONZALEZ 21": 0.3392900931136196,
+     "EZHOV 18": 1.886796226411321,
+     "PATTIE 18": 0.7671183818789533,
+     "SEREBROV 18": 0.9219544457292886,
+     "ARZUMANOV 15": 1.2,
+     "STEYERL 12": 2.051828452868319,
+     "PICHLMAIER 10": 1.7691806012954132,
+     "SEREBROV 05": 0.7615773105863908
+    },
+    "chi2_terms": {
+     "GONZALEZ 21": 3.6050343150414905,
+     "EZHOV 18": 0.0024930005763821295,
+     "PATTIE 18": 0.8189436431414292,
+     "SEREBROV 18": 11.348171878988824,
+     "ARZUMANOV 15": 2.2645041647645305,
+     "STEYERL 12": 4.0041640829823475,
+     "PICHLMAIER 10": 1.698619279031489,
+     "SEREBROV 05": 0.019296587060255947
+    }
+   },
+   "pdg": {
+    "n": 8,
+    "weighted_mean_s": 878.4387659909726,
+    "u_s": 0.2685003849962561,
+    "chi2": 23.33039494185718,
+    "dof": 7,
+    "birge_ratio": 1.8256268959243709,
+    "p_value": 0.0014927826986884662,
+    "u_times_birge_if_above_1_s": 0.49018152441521357,
+    "errors_used_s": {
+     "GONZALEZ 21": 0.35608987629529715,
+     "EZHOV 18": 1.886796226411321,
+     "PATTIE 18": 0.8027867016202882,
+     "SEREBROV 18": 0.9219544457292886,
+     "ARZUMANOV 15": 1.2,
+     "STEYERL 12": 2.051828452868319,
+     "PICHLMAIER 10": 1.7691806012954132,
+     "SEREBROV 05": 0.7615773105863908
+    },
+    "chi2_terms": {
+     "GONZALEZ 21": 3.7413138037888496,
+     "EZHOV 18": 0.00540898883444156,
+     "PATTIE 18": 0.8468635675047349,
+     "SEREBROV 18": 11.024886656501359,
+     "ARZUMANOV 15": 2.154128635107635,
+     "STEYERL 12": 3.9177248636772006,
+     "PICHLMAIER 10": 1.6336035921988719,
+     "SEREBROV 05": 0.006464834244088616
+    },
+    "pdg_cutoff_s": 2.2783013157846175,
+    "pdg_rows_in_scale_factor": [
+     "GONZALEZ 21",
+     "EZHOV 18",
+     "PATTIE 18",
+     "SEREBROV 18",
+     "ARZUMANOV 15",
+     "STEYERL 12",
+     "PICHLMAIER 10",
+     "SEREBROV 05"
+    ],
+    "pdg_chi2_for_scale_factor": 23.33039494185718,
+    "pdg_scale_factor": 1.8256268959243709,
+    "pdg_scaled_error_s": 0.49018152441521357
+   }
+  },
+  "d_used_plus_yue13": {
+   "what": "The eight used values and YUE 13, the variant that the head of the listing prints",
+   "members": [
+    "GONZALEZ 21",
+    "EZHOV 18",
+    "PATTIE 18",
+    "SEREBROV 18",
+    "ARZUMANOV 15",
+    "STEYERL 12",
+    "PICHLMAIER 10",
+    "SEREBROV 05",
+    "YUE 13"
+   ],
+   "symmetric": {
+    "n": 9,
+    "weighted_mean_s": 878.5169167814163,
+    "u_s": 0.2580521278612874,
+    "chi2": 40.68318052171895,
+    "dof": 8,
+    "birge_ratio": 2.2550826071820227,
+    "p_value": 2.3890686542404893e-06,
+    "u_times_birge_if_above_1_s": 0.5819288652863006,
+    "errors_used_s": {
+     "GONZALEZ 21": 0.3392900931136196,
+     "EZHOV 18": 1.886796226411321,
+     "PATTIE 18": 0.7671183818789533,
+     "SEREBROV 18": 0.9219544457292886,
+     "ARZUMANOV 15": 1.2,
+     "STEYERL 12": 2.051828452868319,
+     "PICHLMAIER 10": 1.7691806012954132,
+     "SEREBROV 05": 0.7615773105863908,
+     "YUE 13": 2.247220505424423
+    },
+    "chi2_terms": {
+     "GONZALEZ 21": 5.10921435925298,
+     "EZHOV 18": 0.013217103949443811,
+     "PATTIE 18": 1.1340464831359671,
+     "SEREBROV 18": 10.469159398818563,
+     "ARZUMANOV 15": 1.9672007782487995,
+     "STEYERL 12": 3.768397132105276,
+     "PICHLMAIER 10": 1.5226365301156652,
+     "SEREBROV 05": 0.0004934094715282002,
+     "YUE 13": 16.69881532662073
+    }
+   },
+   "pdg": {
+    "n": 9,
+    "weighted_mean_s": 878.5699328442774,
+    "u_s": 0.26672938962836995,
+    "chi2": 40.065606170493574,
+    "dof": 8,
+    "birge_ratio": 2.2379009744203824,
+    "p_value": 3.114815506410906e-06,
+    "u_times_birge_if_above_1_s": 0.5969139609558829,
+    "errors_used_s": {
+     "GONZALEZ 21": 0.35608987629529715,
+     "EZHOV 18": 1.886796226411321,
+     "PATTIE 18": 0.8062257748298549,
+     "SEREBROV 18": 0.9219544457292886,
+     "ARZUMANOV 15": 1.2,
+     "STEYERL 12": 2.051828452868319,
+     "PICHLMAIER 10": 1.7691806012954132,
+     "SEREBROV 05": 0.7615773105863908,
+     "YUE 13": 2.247220505424423
+    },
+    "chi2_terms": {
+     "GONZALEZ 21": 5.301970576694813,
+     "EZHOV 18": 0.020467342814532687,
+     "PATTIE 18": 1.1642817746962584,
+     "SEREBROV 18": 10.100345337698895,
+     "ARZUMANOV 15": 1.8452214806705316,
+     "STEYERL 12": 3.668747707479613,
+     "PICHLMAIER 10": 1.4495802197725767,
+     "SEREBROV 05": 0.008432073635747396,
+     "YUE 13": 16.506559657030607
+    },
+    "pdg_cutoff_s": 2.4005645066553294,
+    "pdg_rows_in_scale_factor": [
+     "GONZALEZ 21",
+     "EZHOV 18",
+     "PATTIE 18",
+     "SEREBROV 18",
+     "ARZUMANOV 15",
+     "STEYERL 12",
+     "PICHLMAIER 10",
+     "SEREBROV 05",
+     "YUE 13"
+    ],
+    "pdg_chi2_for_scale_factor": 40.065606170493574,
+    "pdg_scale_factor": 2.2379009744203824,
+    "pdg_scaled_error_s": 0.5969139609558829
+   }
+  },
+  "e_used_plus_beam": {
+   "what": "The eight used values and the two beam values of set b",
+   "members": [
+    "GONZALEZ 21",
+    "EZHOV 18",
+    "PATTIE 18",
+    "SEREBROV 18",
+    "ARZUMANOV 15",
+    "STEYERL 12",
+    "PICHLMAIER 10",
+    "SEREBROV 05",
+    "YUE 13",
+    "BYRNE 96"
+   ],
+   "symmetric": {
+    "n": 10,
+    "weighted_mean_s": 878.5471804694482,
+    "u_s": 0.25768635574917353,
+    "chi2": 45.538340827070506,
+    "dof": 9,
+    "birge_ratio": 2.2494033981152155,
+    "p_value": 7.334550501392201e-07,
+    "u_times_birge_if_above_1_s": 0.5796405642701172,
+    "errors_used_s": {
+     "GONZALEZ 21": 0.3392900931136196,
+     "EZHOV 18": 1.886796226411321,
+     "PATTIE 18": 0.7671183818789533,
+     "SEREBROV 18": 0.9219544457292886,
+     "ARZUMANOV 15": 1.2,
+     "STEYERL 12": 2.051828452868319,
+     "PICHLMAIER 10": 1.7691806012954132,
+     "SEREBROV 05": 0.7615773105863908,
+     "YUE 13": 2.247220505424423,
+     "BYRNE 96": 4.841487374764082
+    },
+    "chi2_terms": {
+     "GONZALEZ 21": 5.520405023979514,
+     "EZHOV 18": 0.017162411369849917,
+     "PATTIE 18": 1.2196271715232767,
+     "SEREBROV 18": 10.257815505891797,
+     "ARZUMANOV 15": 1.897091944842744,
+     "STEYERL 12": 3.7113497009766236,
+     "PICHLMAIER 10": 1.480713077036861,
+     "SEREBROV 05": 0.0038379253402665084,
+     "YUE 13": 16.588931754227904,
+     "BYRNE 96": 4.841406311881671
+    }
+   },
+   "pdg": {
+    "n": 10,
+    "weighted_mean_s": 878.6020993568821,
+    "u_s": 0.26632552319194885,
+    "chi2": 44.87176639003368,
+    "dof": 9,
+    "birge_ratio": 2.2328797148782673,
+    "p_value": 9.744412653445167e-07,
+    "u_times_birge_if_above_1_s": 0.5946728582896441,
+    "errors_used_s": {
+     "GONZALEZ 21": 0.35608987629529715,
+     "EZHOV 18": 1.886796226411321,
+     "PATTIE 18": 0.8062257748298549,
+     "SEREBROV 18": 0.9219544457292886,
+     "ARZUMANOV 15": 1.2,
+     "STEYERL 12": 2.051828452868319,
+     "PICHLMAIER 10": 1.7691806012954132,
+     "SEREBROV 05": 0.7615773105863908,
+     "YUE 13": 2.247220505424423,
+     "BYRNE 96": 4.841487374764082
+    },
+    "chi2_terms": {
+     "GONZALEZ 21": 5.726130236584959,
+     "EZHOV 18": 0.025635961075459502,
+     "PATTIE 18": 1.2519742302878554,
+     "SEREBROV 18": 9.879797808685709,
+     "ARZUMANOV 15": 1.7731156008865174,
+     "STEYERL 12": 3.608938105372578,
+     "PICHLMAIER 10": 1.4061300665797063,
+     "SEREBROV 05": 0.017972894268531964,
+     "YUE 13": 16.39045467565248,
+     "BYRNE 96": 4.791616810639876
+    },
+    "pdg_cutoff_s": 2.5265857569676666,
+    "pdg_rows_in_scale_factor": [
+     "GONZALEZ 21",
+     "EZHOV 18",
+     "PATTIE 18",
+     "SEREBROV 18",
+     "ARZUMANOV 15",
+     "STEYERL 12",
+     "PICHLMAIER 10",
+     "SEREBROV 05",
+     "YUE 13"
+    ],
+    "pdg_chi2_for_scale_factor": 40.0801495793938,
+    "pdg_scale_factor": 2.238307105252589,
+    "pdg_scaled_error_s": 0.5961183108706524
+   }
+  }
+ },
+ "gap_bottle_minus_beam": {
+  "what": "set a minus set b; u = sqrt(u_a^2 + u_b^2); ratio = difference/u. The 'with_birge_scaling' variant multiplies u_a and u_b by their Birge ratios where these exceed 1 (only set a)",
+  "symmetric": {
+   "bottle_minus_beam_s": -9.571675111990544,
+   "u_s": 2.0548338321520037,
+   "ratio": -4.658126103543,
+   "u_with_birge_scaling_s": 2.0937817547476114,
+   "ratio_with_birge_scaling": -4.571476989083006
+  },
+  "pdg": {
+   "bottle_minus_beam_s": -9.527116774910382,
+   "u_s": 2.055955693006173,
+   "ratio": -4.633911522178789,
+   "u_with_birge_scaling_s": 2.096458747922166,
+   "ratio_with_birge_scaling": -4.544385518843555
+  }
+ },
+ "czarnecki2018_table1": {
+  "trap": [
+   [
+    "SEREBROV 18",
+    "881.5",
+    "0.92"
+   ],
+   [
+    "PATTIE 18",
+    "877.7",
+    "0.76"
+   ],
+   [
+    "EZHOV 18",
+    "878.3",
+    "1.9"
+   ],
+   [
+    "ARZUMANOV 15",
+    "880.2",
+    "1.2"
+   ],
+   [
+    "STEYERL 12",
+    "882.5",
+    "2.1"
+   ],
+   [
+    "PICHLMAIER 10",
+    "880.7",
+    "1.8"
+   ],
+   [
+    "SEREBROV 05",
+    "878.5",
+    "0.76"
+   ],
+   [
+    "MAMPE 93",
+    "882.6",
+    "2.7"
+   ]
+  ],
+  "trap_average": [
+   "879.4",
+   "0.6",
+   "1.5"
+  ],
+  "beam": [
+   [
+    "YUE 13",
+    "887.7",
+    "2.2"
+   ],
+   [
+    "BYRNE 96",
+    "889.2",
+    "4.9"
+   ]
+  ],
+  "beam_average": [
+   "888.0",
+   "2.0"
+  ],
+  "text": "Czarnecki et al. (abstract, p. 1) speak of a roughly 4 sigma difference between the beam average 888.0(2.0) s and the trap average 879.4(6) s. Yue et al. (2013, p. 4) give beam minus bottle as (888.0 +- 2.1) s - (879.6 +- 0.8) s = (8.4 +- 2.2) s, a 3.8 sigma discrepancy, from the 2013 PDG data.",
+  "quadrature_computed_here_s": {
+   "YUE 13": 2.247220505424423,
+   "BYRNE 96": 4.841487374764082,
+   "SEREBROV 18": 0.9219544457292886,
+   "PATTIE 18": 0.7615773105863908,
+   "EZHOV 18": 1.886796226411321,
+   "ARZUMANOV 15": 1.2,
+   "STEYERL 12": 2.051828452868319,
+   "PICHLMAIER 10": 1.7691806012954132,
+   "SEREBROV 05": 0.7615773105863908,
+   "MAMPE 93": 2.7
+  },
+  "note": "Every row agrees with stat and syst in quadrature to the printed digits except BYRNE 96: sqrt(3.0^2 + 3.8^2) = 4.84 s, printed 4.9 s."
+ },
+ "pdg_2025_update": "Same rows, average 878.4 +- 0.5 s, scale factor 1.8 and ideogram as 2024.",
+ "pdg_2026_edition": {
+  "new_row": [
+   "MUSEDINOVIC 25",
+   "877.82",
+   "0.22",
+   "0.20",
+   "0.17",
+   "PR C111 045501",
+   "10.1103/PhysRevC.111.045501",
+   "UCN magneto-gravit. trap"
+  ],
+  "footnote": "MUSEDINOVIC 25 is the average of the 2018-2019 data of GONZALEZ 21 with new 2020-2022 data; the new data alone give 877.96 +- 0.37 s. GONZALEZ 21 is superseded and no longer used.",
+  "our_average": "878.3 +- 0.4",
+  "scale_factor": "1.8",
+  "ideogram_chi2_total": "19.7",
+  "confidence_level": "0.0031",
+  "api_value_s": "878.347449550673",
+  "api_error_positive_s": "0.4357406107292319",
+  "api_error_negative_s": "0.4128178886402047",
+  "api_scale_factor": "1.811531",
+  "computed_here_with_pdg_rule": {
+   "weighted_mean_s": 878.3474511280812,
+   "u_s": 0.240319273025669,
+   "chi2": 23.78573312849186,
+   "pdg_cutoff_s": 2.039176651275263,
+   "pdg_rows_in_scale_factor": [
+    "MUSEDINOVIC 25",
+    "EZHOV 18",
+    "PATTIE 18",
+    "SEREBROV 18",
+    "ARZUMANOV 15",
+    "PICHLMAIER 10",
+    "SEREBROV 05"
+   ],
+   "pdg_chi2_for_scale_factor": 19.68985138652644,
+   "pdg_scale_factor": 1.8115302641011566,
+   "pdg_scaled_error_s": 0.4353456361327881
+  },
+  "note": "STEYERL 12 (u = 2.052 s) lies above the cutoff 3 sqrt(8) u = 2.039 s in 2026, so PDG leaves it out of the scale factor: chi2 19.7 over 7 rows, S = 1.8115. In 2024 the cutoff is 2.278 s and every row counts."
+ },
+ "wmean_input_note": "For a plain weighted mean take value_s and u_s of measurements.csv, grouped by method, with pdg_used = yes for the bottle set and the document ids of set b for the beam set.",
+ "source_sha256_as_read": {
+  "https://pdg.lbl.gov/2024/listings/rpp2024-list-n.pdf": "00a79d84c74a348be420d68c52bdc378e761cd5d8f068b4b985c99c9e7f1f025",
+  "https://pdg.lbl.gov/2024/reviews/rpp2024-rev-rpp-intro.pdf": "5cebf499e6900841642e86a2dd88bbcf1a87e557ad9ce8489d35d3ada6def084",
+  "https://pdg.lbl.gov/2025/listings/rpp2025-list-n.pdf": "1b6c8d581fc88667d24259377fab5ef2ce890bedc500c19f88bebe6497ad9ef8",
+  "https://pdg.lbl.gov/2026/listings/rpp2026-list-n.pdf": "c115909d8985f30e1109eaf669a52b03f515e5d36df9b028aff4be3be37595ff",
+  "https://pdgapi.lbl.gov/listings/S017T": "df406e9c813137dccc9de3f13f21f6c01a4d7772504573ac53b417cadb9e76cc",
+  "https://pdgapi.lbl.gov/summaries/S017T": "504c46d6c25f9d14583900b198d51381f4164bc9b65d02460df4dedef0311f65",
+  "https://arxiv.org/pdf/2106.10375v2": "0d3af7568a4a66e5343088c15b3f30f2028672c110f47996e342dd1646e99c9b",
+  "https://arxiv.org/pdf/1309.2623v2": "d0c75875849c988b259a1b6381297739f3c6c2e705f1d239f0a1724f5e25d15a",
+  "https://arxiv.org/pdf/1707.01817v2": "c7010f585708cda352906ad0468b9197f44ce3c4240c5ca87e754bfe369ac3d2",
+  "https://arxiv.org/pdf/1712.05663": "d0840fb0278f5114411ce326d8c7058ee0abe84e7f5d21eefca0df3f1daf332b",
+  "https://arxiv.org/pdf/nucl-ex/0408009": "ddd444fbb644edbd60f3f600d9a186a63ee4e72bcf22fd8341d63e37cc1721d1",
+  "https://arxiv.org/pdf/1412.7434v1": "952fe5ecf19304c75ee39c18a7e0935e22cff89b0afdf9f20484c278a6d93c38",
+  "https://arxiv.org/pdf/1802.01804v3": "3ea65d3fdfd68f65be7a4567cf93ef1e4c36cb75c1cc46fd53a4443474b64987",
+  "https://api.crossref.org/works/10.1103/PhysRevD.110.030001": "4b4bd50358c302c8b5cdf2d5976243f4084cb31e744fcbe658cde291e9579c67"
+ }
+}

@@ -1,7 +1,7 @@
 ---
 title: Các đầu vào tương quan
 source: content/F2-measurement-and-uncertainty/11-monte-carlo/05-mcp-correlated.md
-source_hash: "7ccebeec"
+source_hash: "dbc70b03"
 translator: agent
 reviewed_by: ""
 ---
@@ -32,10 +32,14 @@ Nên chọn cách nào? Cách thứ nhất tốt hơn khi đã biết nguyên nh
 
 @tbl:mcp-coin cho $10^6$ lần thử với mỗi cách rút. Các cặp chuẩn với $r = 0{,}941$ tái tạo kết quả của luật lan truyền có hiệp phương sai, 0,05254 g/cm³. Các cặp độc lập tái tạo kết quả của luật lan truyền không có hiệp phương sai. Số không chung cho cùng $u$ như các cặp tương quan, 0,05251 g/cm³, nên hai cách thống nhất về độ bất định chuẩn. Chúng có thống nhất cả về khoảng không? Không. Khi rút sai số $Z_0$ từ phân bố chữ nhật, khoảng 95 phần trăm là $\pm 0{,}090$ g/cm³ quanh giá trị trung bình. Khoảng đó ngắn hơn 12 phần trăm so với $\pm 0{,}103$ g/cm³ của các cặp chuẩn.
 
-Lí do nằm ở hình dạng. Số không chiếm ưu thế trong bảng tổng hợp, và hình chữ nhật của nó truyền sang $\rho$. Khi đó khoảng 95 phần trăm của $\rho$ vào khoảng $\pm 1{,}72\,u$ thay vì $\pm 1{,}96\,u$. Các cặp chuẩn chỉ giữ lại $r$ nên mất hình dạng (@fig:mcp-coin). Cả hai cách đều cho $u$ đúng, nhưng chỉ mô hình số không chung mới cho khoảng đúng.
+Lí do nằm ở hình dạng. Số không chiếm ưu thế trong bảng tổng hợp, và hình chữ nhật của nó truyền sang $\rho$. Khi đó khoảng 95 phần trăm của $\rho$ vào khoảng $\pm 1{,}72\,u$ thay vì $\pm 1{,}96\,u$. Các cặp chuẩn chỉ giữ lại $r$ nên mất hình dạng (@fig:mcp-coin-rho). Cả hai cách đều cho $u$ đúng, nhưng chỉ mô hình số không chung mới cho khoảng đúng.
 
 ::: figure fig:mcp-coin {fig=f2-11-coin width=1}
-Đồng xu của Chương 7 bằng mô phỏng. (a) 2000 cặp chuẩn mô phỏng của $D - \qty{21.21}{mm}$ và $H - \qty{1.95}{mm}$ với $r = 0{,}941$, từ $-0{,}045$ mm đến $+0{,}045$ mm trên cả hai trục. Chúng tạo thành một elip điểm dọc theo đường chéo đi lên. (b) 2000 cặp mô phỏng từ số không chung và hai lần đọc dạng hình chữ nhật. Chúng tạo thành một dải hẹp dọc theo cùng đường chéo đó, với các cạnh thẳng kết thúc tại $\pm 0{,}025$ mm. (c) Các biểu đồ tần suất của $\rho$ từ $10^6$ lần thử mô phỏng của mỗi cách, vẽ như mật độ từ 7,0 g/cm³ đến 7,5 g/cm³. Các cặp chuẩn cho một hình chuông, số không chung cho một hình dạng phẳng hơn với hai sườn dốc hơn, và các cặp độc lập cho một hình chuông hẹp hơn. Các thanh dưới các biểu đồ tần suất đánh dấu ba khoảng 95 phần trăm của @tbl:mcp-coin.
+Đồng xu của Chương 7 bằng mô phỏng. (a) 2000 cặp chuẩn mô phỏng của $D - \qty{21.21}{mm}$ và $H - \qty{1.95}{mm}$ với $r = 0{,}941$, từ $-0{,}045$ mm đến $+0{,}045$ mm trên cả hai trục. Chúng tạo thành một elip điểm dọc theo đường chéo đi lên. (b) 2000 cặp mô phỏng từ số không chung và hai lần đọc dạng hình chữ nhật. Chúng tạo thành một dải hẹp dọc theo cùng đường chéo đó, với các cạnh thẳng kết thúc tại $\pm 0{,}025$ mm.
+:::
+
+::: figure fig:mcp-coin-rho {fig=f2-11-coin-rho width=1}
+Khối lượng riêng của đồng xu từ các lần thử của @fig:mcp-coin. Các biểu đồ tần suất của $\rho$ từ $10^6$ lần thử mô phỏng của mỗi cách, vẽ như mật độ từ 7,0 g/cm³ đến 7,5 g/cm³. Các cặp chuẩn cho một hình chuông, số không chung cho một hình dạng phẳng hơn với hai sườn dốc hơn, và các cặp độc lập cho một hình chuông hẹp hơn. Các thanh dưới các biểu đồ tần suất đánh dấu ba khoảng 95 phần trăm của @tbl:mcp-coin.
 :::
 
 ::: check chk:mcp-correlated

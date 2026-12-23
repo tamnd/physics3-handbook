@@ -1,0 +1,49 @@
+# B1, chapter 9, fig:mus-pluck. A string between the nut and the bridge, plucked at the point beta L from the nut
+# and let go at t = 0. The modes have the amplitudes b_n of eq:mus-pluck, and the string at the time t is the sum of
+# its first 60 modes, each swinging as cos(2 pi n t/T_1). The bars give the levels of the first twelve harmonics
+# against the fundamental, and a harmonic with a node at the pluck point has none. The reader sets beta and t/T_1;
+# at t = 0 the string is the two straight pieces of the still picture, and at t = T_1/2 it is the same shape upside
+# down and mirrored. The readout gives b_2/b_1 and b_3/b_1.
+inputs:
+  - key: beta
+    label:
+      en: "Pluck point, as a fraction of the length from the nut, <var>β</var>"
+      vi: "Điểm gảy, tính theo phần của chiều dài từ lược đàn, <var>β</var>"
+    min: 0.05
+    max: 0.95
+    step: 0.01
+    start: 0.5
+  - key: t
+    label:
+      en: "Time after the release, as a fraction of a period, <var>t</var>/<var>T</var><sub>1</sub>"
+      vi: "Thời gian sau khi buông, tính theo phần của một chu kì, <var>t</var>/<var>T</var><sub>1</sub>"
+    min: 0
+    max: 1
+    step: 0.01
+    start: 0
+readout:
+  - key: r2
+    label: "<var>b</var><sub>2</sub>/<var>b</var><sub>1</sub>"
+    digits: 3
+  - key: r3
+    label: "<var>b</var><sub>3</sub>/<var>b</var><sub>1</sub>"
+    digits: 3
+say:
+  some:
+    en: "Missing among the first twelve harmonics: {miss}. Each has a node at the pluck point."
+    vi: "Các hoạ âm vắng mặt trong mười hai hoạ âm đầu: {miss}. Mỗi hoạ âm này có một nút ở điểm gảy."
+  none:
+    en: "None of the first twelve harmonics has a node at the pluck point, so none is missing."
+    vi: "Không hoạ âm nào trong mười hai hoạ âm đầu có nút ở điểm gảy, nên không hoạ âm nào vắng mặt."
+# sec:mus-timbre: a pluck at the middle has no even harmonics, and b_3/b_1 = 1/9, or -19.1 dB. A pluck a tenth of
+# the way from the bridge, beta = 0.9: b_2/b_1 = 0.4755 (-6.5 dB) and b_3/b_1 = 0.2909 (-10.7 dB), only n = 10
+# missing. exr:mus-pluck-fifth: beta = 0.2 gives 5 and 10 missing, b_2/b_1 = 0.405 and b_3/b_1 = 0.180.
+checks:
+  - in: {beta: 0.5}
+    out: {r2: 0, r3: 0.1111111111111111, say: some, miss: "2, 4, 6, 8, 10, 12"}
+  - in: {beta: 0.9}
+    out: {r2: 0.4755282581475769, r3: 0.2908926654166549, say: some, miss: "10"}
+  - in: {beta: 0.2}
+    out: {r2: 0.40450849718747367, r3: 0.17978155430554388, say: some, miss: "5, 10"}
+  - in: {beta: 0.37}
+    out: {r2: 0.19857394531739028, r3: 0.041010467984153, say: none, miss: ""}

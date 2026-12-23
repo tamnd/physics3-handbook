@@ -1,0 +1,14 @@
+key: cohen1987
+type: article
+authors: [E. Richard Cohen, Barry N. Taylor]
+title: "The 1986 adjustment of the fundamental physical constants"
+journal: Reviews of Modern Physics
+volume: 59
+number: 4
+year: 1987
+pages: "1121-1148"
+doi: 10.1103/RevModPhys.59.1121
+url: https://physics.nist.gov/cuu/pdf/1986RMP.pdf
+accessed: 2026-12-23
+open: true
+note: The CODATA 1986 adjustment. Table VI on p. 1139 gives the recommended values. F2 uses it in Chapter 12 through the data set codata-history.

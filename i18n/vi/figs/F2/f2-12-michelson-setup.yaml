@@ -1,0 +1,6 @@
+# The labels of figs/F2/f2-12-michelson-setup.py in Vietnamese.
+'$\text{slit}$': '$\text{khe}$'
+'$\text{rotating mirror}$': '$\text{gương quay}$'
+'$\text{lens}$': '$\text{thấu kính}$'
+'$\text{fixed mirror}$': '$\text{gương cố định}$'
+'A schematic. A slit on the left sends a ray down and to the right to a small rotating mirror with a curved arrow beside it. The mirror reflects the ray to the right, through a lens, to a fixed mirror at the right end, with a break in the line marked 605 m. A dashed ray returns from the rotating mirror to a point just beside the slit. The distance from the slit to that point is marked d, the distance from the mirror to the slit is marked r, and the angle between the two rays at the mirror is marked phi.': 'Một sơ đồ. Một khe ở bên trái gửi một tia chéo xuống bên phải tới một gương quay nhỏ, cạnh đó có một mũi tên cong. Gương phản xạ tia sang phải, qua một thấu kính, tới một gương cố định ở đầu bên phải, với một chỗ ngắt trên đường đi ghi 605 m. Một tia nét đứt trở về từ gương quay tới một điểm ngay cạnh khe. Khoảng cách từ khe tới điểm đó ghi d, khoảng cách từ gương tới khe ghi r, và góc giữa hai tia tại gương ghi phi.'

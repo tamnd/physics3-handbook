@@ -1,0 +1,6 @@
+# The labels of figs/S15/s15-01-exr-ring.py in Vietnamese.
+'rope A': 'dây A'
+'rope B': 'dây B'
+'east': 'đông'
+'north': 'bắc'
+'A view from above. A small ring sits at the centre, with a short axis x pointing right, marked east, and a short axis y pointing up, marked north. Rope A runs from the ring to the right, to a post, and a solid arrow along it is marked 300 N. Rope B runs from the ring up and a little to the left, to a post, and a longer solid arrow along it is marked 400 N. An arc from the axis x to rope B is marked 100 degrees.': 'Hình nhìn từ trên xuống. Một chiếc vòng nhỏ nằm ở giữa, có một trục x ngắn hướng sang phải, ghi đông, và một trục y ngắn hướng lên, ghi bắc. Dây A chạy từ vòng sang phải tới một cái cọc, và một mũi tên liền nét dọc theo dây được ghi 300 N. Dây B chạy từ vòng lên trên và hơi sang trái tới một cái cọc, và một mũi tên liền nét dài hơn dọc theo dây được ghi 400 N. Một cung từ trục x tới dây B được ghi 100 độ.'

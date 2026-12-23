@@ -1,7 +1,7 @@
 ---
 title: Quang phổ hiđrô và mẫu nguyên tử Bohr
 source: content/Q1-modern-physics/08-bohr-model/index.md
-source_hash: "90b10643"
+source_hash: "47749e49"
 translator: agent
 reviewed_by: ""
 ---
@@ -16,7 +16,7 @@ Câu hỏi của chương: nguyên tử hiđrô phát sáng ở $\qty{656.28}{nm
 
 Năm 1913 Niels Bohr đưa ra câu trả lời [@bohr1913]. Ông giữ hạt nhân của Chương 6 và phá vỡ vật lí cổ điển ở hai chỗ. Electron chỉ ở trên những quỹ đạo nhất định, và chỉ phát sáng khi nhảy từ quỹ đạo này sang quỹ đạo khác. Với hai quy tắc ấy và hằng số Planck, ông tính ra hằng số trong công thức Balmer, một hằng số đã chờ lời giải thích suốt 28 năm. Hình ảnh electron chạy trên đường tròn của Bohr là sai, như Tập Q2 sẽ cho thấy. Nhưng các năng lượng của hiđrô mà ông tìm ra đúng tới khoảng một phần $10^5$. Hằng số trong công thức của ông nay là một trong những hằng số được biết chính xác nhất của vật lí.
 
-Mục 1 xếp các vạch của hiđrô thành dãy và tìm ra quy tắc của Rydberg và của Ritz (@sec:bhr-hydrogen-lines). Mục 2 dựng mẫu nguyên tử Bohr và suy ra bán kính, tốc độ và năng lượng của các quỹ đạo (@sec:bhr-bohr-model). Mục 3 tính hằng số Rydberg từ các hằng số tự nhiên và kể cách đo nó ngày nay (@sec:bhr-rydberg-constant). Mục 4 cho proton chuyển động và tìm ra hiđrô nặng. Ở Mục 5, bạn tính bốn vạch nhìn thấy và so chúng với các vạch đo được, cột mốc của tập này. Mục 6 chỉ ra chỗ mẫu thất bại, còn Mục 7 tìm thấy chính những vạch ấy trong Mặt Trời và trong ngọn lửa. Trong bài thí nghiệm của Mục 8, bạn đo chúng trong ánh nắng và trong ngọn lửa có muối, và Mục 9 gom lại sáu quan niệm sai.
+Mục 1 xếp các vạch của hiđrô thành dãy và tìm ra quy tắc của Rydberg và của Ritz (@sec:bhr-hydrogen-lines). Mục 2 dựng mẫu nguyên tử Bohr và suy ra bán kính, tốc độ và năng lượng của các quỹ đạo (@sec:bhr-bohr-model). Mục 3 tính hằng số Rydberg từ các hằng số tự nhiên và kể cách đo nó ngày nay (@sec:bhr-rydberg-constant). Mục 4 cho proton chuyển động và tìm ra hiđrô nặng (@sec:bhr-reduced-mass). Ở Mục 5, bạn tính bốn vạch nhìn thấy và so chúng với các vạch đo được, cột mốc của tập này (@sec:bhr-milestone). Mục 6 chỉ ra chỗ mẫu thất bại (@sec:bhr-limits), còn Mục 7 tìm thấy chính những vạch ấy trong Mặt Trời và trong ngọn lửa. Trong bài thí nghiệm của Mục 8, bạn đo chúng trong ánh nắng và trong ngọn lửa có muối, và Mục 9 gom lại sáu quan niệm sai.
 
 ## Mục tiêu
 
